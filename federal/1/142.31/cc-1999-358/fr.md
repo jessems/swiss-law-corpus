@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/358"
 title: "Loi du 26 juin 1998 sur l'asile (LAsi)"
 short: "LAsi"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/358/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-358-20070101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/358/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-358-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Loi sur l’asile
 142.31
 
 (LAsi)
-du 26 juin 1998 (Etat le 27 décembre 2006)
+du 26 juin 1998 (Etat le 1er janvier 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 69ter de la constitution1,
@@ -73,9 +73,10 @@ FF 1996 II 1
 1
 
 142.31
-Art. 4
 
 Droit de cité. Etablissement. Séjour
+
+Art. 4
 
 Octroi de la protection provisoire
 
@@ -111,6 +112,46 @@ Section 1
 Requérants
 Généralités
 
+Art. 6a7
+
+Autorité compétente
+
+1 L’Office fédéral des migrations (office) décide de l’octroi ou du refus de l’asile,
+
+ainsi que du renvoi d’un requérant de Suisse.
+2 Le Conseil fédéral désigne:
+
+a.
+
+les Etats d’origine ou de provenance sûrs, à savoir ceux dans lesquels il
+estime que le requérant est à l’abri de toute persécution;
+
+b.
+
+les Etats tiers sûrs, à savoir ceux dans lesquels il estime qu’il y a effectivement respect du principe de non-refoulement au sens de l’art. 5, al. 1.
+
+3 Il soumet à un contrôle périodique les décisions prises conformément à l’al. 2.
+
+3
+4
+5
+6
+7
+
+2
+
+Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+RS 172.021
+RS 173.32
+RS 173.110
+Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2008
+(RO 2006 4745, 2007 5573; FF 2002 6359).
+
+142.31
+
+Loi sur l’asile
+
 Art. 7
 
 Preuve de la qualité de réfugié
@@ -125,24 +166,6 @@ hautement probable.
 
 tiels, ne sont pas suffisamment fondées, qui sont contradictoires, qui ne correspondent pas aux faits ou qui reposent de manière déterminante sur des moyens de
 preuve faux ou falsifiés.
-
-3
-4
-5
-6
-
-2
-
-Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-RS 172.021
-RS 173.32
-RS 173.110
-
-142.31
-
-Loi sur l’asile
-
 Art. 8
 
 Obligation de collaborer
@@ -164,8 +187,10 @@ exposer, lors de l’audition, les raisons qui l’ont incité à demander l’a
 d.
 
 désigner de façon complète les éventuels moyens de preuve dont il dispose
-et les fournir sans retard, ou s’efforcer de se les procurer dans un délai approprié, pour autant qu’on puisse raisonnablement l’exiger de lui.
+et les fournir sans retard, ou s’efforcer de se les procurer dans un délai
+approprié, pour autant qu’on puisse raisonnablement l’exiger de lui;
 
+e.8 collaborer à la saisie de ses données biométriques.
 2 Il peut être exigé du requérant qu’il fasse traduire dans une langue officielle des
 
 documents rédigés dans une langue autre.
@@ -182,17 +207,30 @@ Fouille
 
 1 L’autorité compétente peut fouiller un requérant hébergé dans un centre d’enre-
 
-gistrement ou dans un logement collectif, ainsi que ses biens, pour rechercher des
-documents de voyage, des pièces d’identité ou des objets dangereux.
+gistrement ou dans un logement privé ou collectif, ainsi que ses biens, pour rechercher des documents de voyage, des pièces d’identité ou des objets dangereux, des
+drogues ou des valeurs patrimoniales de provenance douteuse.9
 2 Le requérant ne peut être fouillé que par une personne du même sexe.
 
+8
+9
+
+Introduite par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+
+3
+
+142.31
 Art. 10
+
+Droit de cité. Etablissement. Séjour
 
 Saisie et confiscation de documents
 
-1 L’Office fédéral des migrations7 (office) verse au dossier les documents de voyage
+1 L’office verse au dossier les documents de voyage et les pièces d’identité du requé-
 
-et les pièces d’identité du requérant.
+rant.10
 2 Les autorités et les services administratifs saisissent et transmettent à l’office les
 
 documents de voyage, les pièces d’identité ou tout autre papier pouvant fournir des
@@ -204,18 +242,10 @@ résultat de cet examen.
 4 L’office ou l’autorité de recours peuvent confisquer ou saisir des documents faux
 ou falsifiés ou les documents authentiques utilisés abusivement et les remettre à
 l’ayant droit le cas échéant.
+5 Les passeports ou pièces d’identité qui ont été établis à l’intention des réfugiés
 
-7
-
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-
-3
-
-142.31
+reconnus en Suisse par leur pays d’origine sont saisis et transmis à l’office.11
 Art. 11
-
-Droit de cité. Etablissement. Séjour
 
 Procédure d’administration des preuves
 
@@ -238,7 +268,7 @@ d’adresse commune de notification, l’autorité remet ses communications au m
 
 3 La personne qui dépose une demande d’asile de l’étranger n’a pas l’obligation
 
-d’indiquer une adresse de notification en Suisse.8
+d’indiquer une adresse de notification en Suisse.12
 Art. 13
 
 Notification et motivation des décisions
@@ -246,6 +276,24 @@ Notification et motivation des décisions
 1 Les décisions peuvent, si la situation le justifie, être notifiées oralement et motivées
 
 sommairement.
+
+10
+11
+12
+
+4
+
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2008
+(RO 2006 4745, 2007 5573; FF 2002 6359).
+Introduit par le ch. 4 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+
+142.31
+
+Loi sur l’asile
+
 2 La notification orale et la motivation doivent être consignées dans un procès-ver-
 
 bal. Le requérant en reçoit un extrait.
@@ -253,12 +301,12 @@ bal. Le requérant en reçoit un extrait.
 
 la frontière ou au poste de contrôle d’un aéroport suisse (art. 21 à 23) les décisions
 signées qui leur ont été transmises par télécopie. Le requérant en confirme la réception par écrit; à défaut, l’autorité compétente enregistre la réception. L’art. 11, al. 3,
-de la loi fédérale sur la procédure administrative9 n’est pas applicable. La notification est communiquée au mandataire.
+de la loi fédérale sur la procédure administrative13 n’est pas applicable. La notification est communiquée au mandataire.
 4 Dans d’autres cas urgents, l’office peut habiliter soit une autorité cantonale, soit
 une mission diplomatique suisse ou un poste consulaire à l’étranger (représentation
 suisse) à notifier des décisions signées qui leur ont été transmises par télécopie.
 
-Art. 1410
+Art. 1414
 
 Relation avec la procédure relevant du droit des étrangers
 
@@ -266,23 +314,6 @@ Relation avec la procédure relevant du droit des étrangers
 
 l’octroi d’une autorisation de séjour relevant du droit des étrangers entre le moment
 où il dépose une demande d’asile et celui où il quitte la Suisse suite à une décision
-
-8
-9
-10
-
-4
-
-Introduit par le ch. 4 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-RS 172.021
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
-1er janv. 2007 (RO 2006 4745 4767; FF 2002 6359).
-
-142.31
-
-Loi sur l’asile
-
 de renvoi exécutoire, après le retrait de sa demande ou si le renvoi ne peut être
 exécuté et qu’une mesure de substitution est ordonnée.
 2 Sous réserve de l’approbation de l’office, le canton peut octroyer une autorisation
@@ -314,7 +345,20 @@ séjour est annulée par le dépôt d’une demande d’asile.
 6 L’autorisation de séjour qui a été octroyée conserve sa validité et peut être prolon-
 
 gée conformément au droit des étrangers.
+
+13
+14
+
+RS 172.021
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2007 (RO 2006 4745 4767; FF 2002 6359).
+
+5
+
+142.31
 Art. 15
+
+Droit de cité. Etablissement. Séjour
 
 Services intercantonaux
 
@@ -332,43 +376,65 @@ quelle langue officielle.
 
 officielle dans laquelle l’audition cantonale a eu lieu ou dans la langue officielle du
 lieu de résidence du requérant.
-3 ... 11
+3 ...15
 
 Art. 17
 
 Dispositions de procédure particulières
 
-1 La disposition de la loi fédérale sur la procédure administrative12 concernant les
+1 La disposition de la loi fédérale sur la procédure administrative16 concernant les
 
 féries ne s’applique pas à la procédure d’asile.
-
-11
-12
-
-Abrogé par le ch. 4 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
-RS 172.021
-
-5
-
-142.31
-
-Droit de cité. Etablissement. Séjour
-
 2 Le Conseil fédéral édicte des dispositions complémentaires concernant la procé-
 
 dure d’asile, notamment pour qu’il soit tenu compte dans la procédure de la situation
 particulière des femmes et des mineurs.
-3 Si un requérant mineur non accompagné est attribué à un canton, celui-ci nomme
+3 Les autorités cantonales compétentes désignent immédiatement une personne de
 
-immédiatement une personne de confiance chargée de représenter les intérêts de
-l’enfant pendant la durée de la procédure. Le Conseil fédéral règle les exceptions.
-Art. 17a13
+confiance chargée de représenter les intérêts des requérants mineurs non accompagnés aussi longtemps que dure:
+a.
+
+la procédure à l’aéroport si des actes de procédure déterminants pour la décision d’asile y sont accomplis;
+
+b.
+
+le séjour dans un centre d’enregistrement si, outre l’audition sommaire visée
+à l’art. 26, al. 2, des actes de procédure déterminants pour la décision d’asile
+y sont accomplis;
+
+c.
+
+la procédure, après l’attribution des intéressés à un canton.17
+
+4 Le Conseil fédéral définit les moyens de faire appel à un conseiller juridique ou à
+
+un représentant légal dans les centres d’enregistrement et aux aéroports.18
+
+15
+16
+17
+18
+
+6
+
+Abrogé par le ch. 4 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+RS 172.021
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2008
+(RO 2006 4745, 2007 5573; FF 2002 6359).
+
+142.31
+
+Loi sur l’asile
+
+Art. 17a19
 
 Emoluments pour prestations
 
 L’office peut facturer aux tiers les émoluments et les frais occasionnés par les prestations qu’il leur fournit.
-Art. 17b14
+Art. 17b20
 
 Emoluments
 
@@ -413,20 +479,6 @@ Demande d’asile
 
 Est considérée comme une demande d’asile toute manifestation de volonté par
 laquelle une personne demande à la Suisse de la protéger contre des persécutions.
-13
-14
-
-6
-
-Introduit par le ch. I de la LF du 16 déc. 2005, pas encore en vigueur (RO 2006 4745
-4767; FF 2002 6359).
-Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2007
-(RO 2006 4745 4767; FF 2002 6359).
-
-142.31
-
-Loi sur l’asile
-
 Art. 19
 
 Dépôt de la demande
@@ -437,9 +489,23 @@ l’entrée en Suisse, à un poste-frontière ouvert ou dans un centre d’enreg
 2 Quiconque a obtenu, en Suisse, une autorisation de résidence dans un canton doit
 
 adresser sa demande aux autorités de ce canton.
-3 Lors du dépôt de sa demande, le requérant est informé de ses droits et de ses de-
+19
+20
 
-voirs pendant la procédure d’asile.
+Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2008
+(RO 2006 4745, 2007 5573; FF 2002 6359).
+Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2007
+(RO 2006 4745 4767; FF 2002 6359).
+
+7
+
+142.31
+
+Droit de cité. Etablissement. Séjour
+
+3 Lors du dépôt de sa demande, le requérant est informé de ses droits et de ses
+
+devoirs pendant la procédure d’asile.
 Art. 20
 
 Demande d’asile présentée à l’étranger et autorisation
@@ -490,71 +556,77 @@ d’asile.
 
 3 Le Conseil fédéral décide dans quels autres cas il autorise l’entrée en Suisse.
 
-Art. 22
-
-Procédure à l’aéroport
-
-1 Les personnes qui déposent une demande d’asile dans un aéroport suisse et pour
-
-lesquelles il n’est pas immédiatement possible de déterminer si les conditions
-
-7
+8
 
 142.31
 
-Droit de cité. Etablissement. Séjour
+Loi sur l’asile
 
-d’obtention d’une autorisation d’entrée conformément à l’art. 21 sont remplies se
-voient refuser provisoirement l’entrée en Suisse.
-2 Lorsqu’il notifie le refus provisoire aux requérants d’asile, l’office leur assigne un
+Art. 2221
 
-lieu de séjour à l’aéroport pour la durée probable de la procédure, mais pour quinze
-jours au plus; il leur fournit un logement adéquat.
-3 Le refus provisoire et l’assignation d’un lieu de séjour à l’aéroport doivent être
+Procédure à l’aéroport
 
-notifiées au requérant d’asile dans les 48 heures suivant le dépôt de sa demande; les
-voies de droit doivent lui être indiquées simultanément. Le requérant a le droit d’être
-entendu préalablement et doit avoir la possibilité de se faire représenter.
-Art. 23
+1 S’agissant
 
-Renvoi préventif à l’aéroport
+des personnes qui déposent une demande d’asile dans un aéroport
+suisse, l’autorité compétente recueille les données personnelles du requérant et, en
+règle générale, relève ses empreintes digitales et le photographie. Elle peut aussi
+saisir d’autres données biométriques le concernant et l’interroger sommairement sur
+les motifs qui l’ont poussé à quitter son pays et sur l’itinéraire qu’il a emprunté.
 
-1 Lorsque l’office n’autorise pas le requérant à entrer en Suisse à l’aéroport, il peut
+2 Lorsque les mesures énoncées à l’al. 1 ne permettent pas de déterminer si les
 
-le renvoyer préventivement si la poursuite de son voyage vers un Etat tiers est possible et licite et qu’elle peut raisonnablement être exigée de lui, notamment:
+conditions d’obtention d’une autorisation d’entrée prévues à l’art. 21 sont remplies,
+l’entrée en Suisse est provisoirement refusée.
+3 Lorsque l’office notifie au requérant que son entrée en Suisse est refusée, il lui
+
+assigne un lieu de séjour et lui fournit un logement adéquat.
+4 Le refus de l’entrée en Suisse et l’assignation d’un lieu de séjour doivent être
+
+notifiés au requérant d’asile dans les deux jours suivant le dépôt de sa demande; les
+voies de droit doivent lui être indiquées simultanément. Le droit d’être entendu doit
+lui être préalablement octroyé et il doit avoir la possibilité de se faire représenter.
+5 Le requérant peut être retenu à l’aéroport ou, à titre exceptionnel, dans un autre lieu
+
+approprié pour une durée maximale de 60 jours. S’il fait l’objet d’une décision de
+renvoi exécutoire, il peut être détenu dans un centre de détention en vue de
+l’exécution du renvoi.
+6 L’office peut ensuite attribuer le requérant à un canton. Dans les autres cas, la
+
+procédure à l’aéroport s’applique conformément aux art. 23, 29, 30, 36 et 37.
+Art. 2322
+
+Décisions à l’aéroport
+
+1 S’il refuse l’entrée en Suisse, l’office peut:
+
 a.
 
-si cet Etat est compétent pour traiter sa demande d’asile en vertu d’une convention;
+rejeter la demande d’asile conformément aux art. 40 et 41;
 
 b.
 
-si le requérant y a séjourné auparavant et qu’il peut y retourner et y demander protection;
+ne pas entrer en matière sur la demande d’asile conformément aux art. 32 à
+35a.
 
-c.
+2 La décision doit être notifiée dans les 20 jours suivant le dépôt de la demande. Si la
 
-si le requérant possède un visa pour cet Etat tiers;
+procédure est plus longue, l’office attribue le requérant à un canton.
 
-d.
+21
+22
 
-si de proches parents ou d’autres personnes avec lesquelles il a des liens
-étroits y vivent.
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
 
-2 Le renvoi préventif est immédiatement exécutoire si l’office n’en décide pas autre-
+9
 
-ment.
-3 Lorsque le requérant n’est pas autorisé par l’office à entrer en Suisse à l’aéroport et
-
-qu’il ne peut être renvoyé dans un Etat tiers, l’exécution immédiate de son renvoi
-dans l’Etat d’origine ou de provenance peut être ordonnée si l’office et le Haut Commissariat des Nations Unies pour les réfugiés estiment d’un commun accord qu’il
-n’y est manifestement pas menacé de persécution.
-4 La décision prononcée en vertu des al. 1 ou 3 doit être notifiée dans les quinze
-
-jours suivant le dépôt de la demande. Si la procédure dure plus longtemps, l’office
-autorise le requérant à entrer dans le pays. Si le requérant est renvoyé, il ne peut être
-détenu à l’aéroport que jusqu’au prochain vol régulier à destination de son Etat
-d’origine ou de provenance ou encore d’un Etat tiers, mais au plus sept jours.
-L’art. 112 est réservé.
+142.31
 Art. 24
+
+Droit de cité. Etablissement. Séjour
 
 Interception en Suisse lors de l’entrée illégale près de la frontière
 
@@ -562,13 +634,6 @@ Interception en Suisse lors de l’entrée illégale près de la frontière
 
 qui est entrée illégalement en Suisse et qui entend y demander l’asile, ils lui indiquent où elle peut déposer sa demande et la remettent aux autorités compétentes de
 l’Etat limitrophe.
-
-8
-
-142.31
-
-Loi sur l’asile
-
 2 S’il n’est pas possible de la remettre à l’Etat limitrophe ou qu’elle semble y être
 
 exposée à un danger pour l’un des motifs énoncés à l’art. 3, al. 1, ou menacée de
@@ -578,11 +643,7 @@ Section 3
 
 Procédure de première instance
 
-Art. 25
-
-Autorité compétente
-
-L’office statue sur la demande d’asile et sur le renvoi du requérant de Suisse.
+Art. 2523
 Art. 26
 
 Centres d’enregistrement
@@ -592,9 +653,13 @@ Centres d’enregistrement
 l’office.
 2 Le centre d’enregistrement recueille les données personnelles du requérant; en
 
-règle générale, il relève ses empreintes digitales et le photographie. Il peut interroger
-sommairement ce dernier sur les motifs qui l’ont fait quitter son pays et sur
-l’itinéraire qu’il a emprunté.
+règle générale, il relève ses empreintes digitales et le photographie. Il peut aussi
+saisir d’autres données biométriques le concernant et l’interroger sommairement sur
+les motifs qui l’ont poussé à quitter son pays et sur l’itinéraire qu’il a emprunté.24
+2bis Si, dans le cadre d’une procédure pénale ou relevant du droit des étrangers, des
+indices laissent supposer qu’un étranger prétendument mineur a atteint l’âge de la
+majorité, le centre d’enregistrement ordonne une expertise visant à déterminer son
+âge.25
 3 Le département édicte des dispositions relatives aux centres d’enregistrement afin
 
 d’en assurer le bon fonctionnement et de garantir une procédure rapide.
@@ -606,7 +671,25 @@ Répartition entre les cantons
 2 Si les cantons ne peuvent trouver un accord, le Conseil fédéral fixe, après les avoir
 
 entendus, les critères de répartition dans une ordonnance.
-3 L’office attribue le requérant à un canton (canton d’attribution).15 Ce faisant, il
+
+23
+24
+25
+
+10
+
+Abrogé par le ch. I de la LF du 16 déc. 2005, avec effet au 1er janv. 2008
+(RO 2006 4745, 2007 5573; FF 2002 6359).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2008
+(RO 2006 4745, 2007 5573; FF 2002 6359).
+
+142.31
+
+Loi sur l’asile
+
+3 L’office attribue le requérant à un canton (canton d’attribution).26 Ce faisant, il
 
 prend en considération les intérêts légitimes du canton et du requérant. Le requérant
 ne peut attaquer cette décision que pour violation du principe de l’unité de la famille.
@@ -614,11 +697,6 @@ ne peut attaquer cette décision que pour violation du principe de l’unité de
 
 tre d’enregistrement a fait l’objet d’une décision de non-entrée en matière (art. 32
 à 34). Cette règle ne concerne notamment pas les personnes:
-
-15
-
-16
-
 a.
 
 dont le recours n’a pas fait l’objet d’une décision dans un délai approprié
@@ -631,36 +709,32 @@ ou un délit commis en Suisse, ou
 
 c.
 
-dont l’exécution du renvoi est imminente.16
+dont l’exécution du renvoi est imminente.27
 
-Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2003 sur le programme d’allégement
-budgétaire 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1633 1647;
-FF 2003 5091).
-Introduit par le ch. I 2 de la LF du 19 déc. 2003 sur le programme d’allégement
-budgétaire 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1633 1647;
-FF 2003 5091).
-
-9
-
-142.31
 Art. 28
-
-Droit de cité. Etablissement. Séjour
 
 Assignation d’un lieu de séjour et d’un logement
 
 1 L’office ou les autorités cantonales peuvent assigner un lieu de séjour au requérant.
 2 Ils peuvent lui assigner un logement, en particulier l’héberger dans un logement
 
-collectif.
+collectif. Les cantons en garantissent la sécurité et, pour ce faire, peuvent édicter des
+dispositions et prendre des mesures.28
 Art. 29
 
 Audition sur les motifs de la demande d’asile
 
-1 L’autorité cantonale entend le requérant sur ses motifs dans les 20 jours ouvrables
+1 L’office entend le requérant sur ses motifs d’asile:
 
-qui suivent la date de la décision de l’office de l’attribuer à un canton. Au besoin,
-elle fait appel à un interprète.
+a.
+
+soit dans le centre d’enregistrement;
+
+b.
+
+soit dans les 20 jours suivant la décision d’attribution à un canton.29
+
+1bis Au besoin, l’office fait appel à un interprète.30
 2 Le requérant peut se faire accompagner d’un mandataire et de l’interprète de son
 
 choix pour autant que ni l’un ni l’autre ne soient un requérant d’asile.
@@ -668,9 +742,38 @@ choix pour autant que ni l’un ni l’autre ne soient un requérant d’asile.
 
 sonnes qui ont participé à l’audition, à l’exception du représentant des œuvres
 d’entraide.
-4 L’office peut entendre directement le requérant s’il en résulte une accélération sen-
 
-sible de la procédure. Les al. 1 à 3 sont applicables.
+26
+
+27
+
+28
+29
+30
+
+Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2003 sur le programme d’allégement
+budgétaire 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1633 1647;
+FF 2003 5091).
+Introduit par le ch. I 2 de la LF du 19 déc. 2003 sur le programme d’allégement
+budgétaire 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1633 1647;
+FF 2003 5091).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2008
+(RO 2006 4745, 2007 5573; FF 2002 6359).
+
+11
+
+142.31
+
+Droit de cité. Etablissement. Séjour
+
+4 L’office peut charger l’autorité cantonale d’entendre elle-même certains requérants
+
+si cette mesure permet d’accélérer sensiblement la procédure. Les al. 1 à 3 sont
+applicables.31
 Art. 30
 
 Représentant des œuvres d’entraide
@@ -708,16 +811,17 @@ Motifs de la non-entrée en matière
 1 Il n’est pas entré en matière sur la demande d’asile qui ne satisfait pas aux condi-
 
 tions fixées à l’art. 18.
-10
-
-Loi sur l’asile
-
-142.31
-
 2 Il n’est pas entré en matière sur une demande d’asile si le requérant:
 
-a.17 ne remet pas aux autorités, dans un délai de 48 heures après le dépôt de sa
+a.32 ne remet pas aux autorités, dans un délai de 48 heures après le dépôt de sa
 demande d’asile, ses documents de voyage ou ses pièces d’identité;
+
+31
+32
+33
+
+12
+
 b.
 
 a trompé les autorités sur son identité, le dol étant constaté sur la base de
@@ -729,29 +833,28 @@ s’est rendu coupable d’une autre violation grave de son obligation de collab
 
 d.
 
-peut se rendre dans un pays où une procédure d’asile est encore pendante ou
-qui est compétent pour mener la procédure d’asile et de renvoi en vertu
-d’une convention et ne le contraindrait pas à se rendre dans un pays où il serait exposé à des persécutions ou à des traitements inhumains;
+...33
 
-e.
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2007 (RO 2006 4745 4767; FF 2002 6359).
+Abrogée par le ch. I de la LF du 16 déc. 2005, avec effet au 1er janv. 2008
+(RO 2006 4745, 2007 5573; FF 2002 6359).
 
-a déjà fait l’objet d’une procédure d’asile en Suisse qui s’est terminée par
-une décision négative, a retiré sa demande ou est rentré, durant la procédure
-d’asile, dans son Etat d’origine ou de provenance, à moins que l’audition ne
-fasse apparaître que des faits propres à motiver la qualité de réfugié ou déterminants pour l’octroi de la protection provisoire se sont produits dans
-l’intervalle;
+142.31
 
-f.18 a déjà fait l’objet, dans un Etat membre de l’Union européenne (UE) ou de
+Loi sur l’asile
+
+e.34 a déjà fait l’objet d’une procédure d’asile en Suisse qui s’est terminée par
+une décision négative ou est rentré dans son Etat d’origine ou de provenance
+alors que la procédure était en suspens, à moins que des faits propres à motiver la qualité de réfugié ou déterminants pour l’octroi de la protection provisoire se soient produits dans l’intervalle;
+f.35 a déjà fait l’objet, dans un Etat membre de l’Union européenne (UE) ou de
 l’Espace économique européen (EEE), d’une procédure d’asile qui a débouché sur une décision négative, à moins que l’audition ne révèle des indices
 donnant lieu de penser que des faits propres à motiver la qualité de réfugié
 ou déterminants pour l’octroi de la protection provisoire se sont produits
 dans l’intervalle.
 3 L’al. 2, let. a, n’est pas applicable dans les cas suivants:
-
-17
-18
-
-19
 
 a.
 
@@ -766,24 +869,10 @@ art. 3 et 7;
 
 c.
 
-l’audition fait apparaître la nécessité d’introduire d’autres mesures
-d’instruction pour établir la qualité de réfugié ou pour constater l’existence
-d’un empêchement à l’exécution du renvoi.19
+l’audition fait apparaître la nécessité d’introduire d’autres mesures d’instruction pour établir la qualité de réfugié ou pour constater l’existence d’un
+empêchement à l’exécution du renvoi.36
 
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
-1er janv. 2007 (RO 2006 4745 4767; FF 2002 6359).
-Introduite par le ch. I 2 de la LF du 19 déc. 2003 sur le programme d’allégement
-budgétaire 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1633 1647;
-FF 2003 5091).
-Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2007
-(RO 2006 4745 4767; FF 2002 6359).
-
-11
-
-142.31
 Art. 33
-
-Droit de cité. Etablissement. Séjour
 
 Non-entrée en matière en cas de dépôt ultérieur abusif
 d’une demande d’asile
@@ -796,6 +885,11 @@ galement en Suisse, présentée dans l’intention manifeste de se soustraire à
 peu une arrestation, une procédure pénale ou l’exécution d’une peine ou une décision de renvoi.
 3 L’al. 1 n’est pas applicable:
 
+34
+35
+
+36
+
 a.
 
 lorsqu’il n’aurait pas été possible au requérant de déposer sa demande plus
@@ -805,18 +899,70 @@ b.
 
 qu’il existe des indices de persécution.
 
-Art. 34
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+Introduite par le ch. I 2 de la LF du 19 déc. 2003 sur le programme d’allégement
+budgétaire 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1633 1647;
+FF 2003 5091).
+Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2007
+(RO 2006 4745 4767; FF 2002 6359).
 
-Non-entrée en matière sur la demande déposée par un requérant
-venant d’un Etat où il ne risque pas d’être persécuté
+13
 
-1 Le Conseil fédéral peut désigner les Etats dans lesquels il n’y a, selon ses constata-
+142.31
 
-tions, pas de persécutions; il revoit périodiquement les décisions qu’il prend sur ce
-point.
-2 Si le requérant vient de l’un de ces Etats, il n’est pas entré en matière sur sa de-
+Droit de cité. Etablissement. Séjour
 
-mande ou son recours, à moins qu’il n’existe des indices de persécution.
+Art. 3437
+
+Non-entrée en matière en l’absence de risque de persécution
+à l’étranger
+
+1 Si le requérant vient d’un Etat où il ne risque pas d’être persécuté, au sens de
+
+l’art. 6a, al. 2, let. a, l’office n’entre pas en matière sur sa demande, à moins qu’il
+n’existe des indices de persécution.
+2 En règle générale, l’office n’entre pas en matière sur une demande d’asile lorsque
+
+le requérant:
+a.
+
+peut retourner dans un Etat tiers sûr au sens de l’art. 6a, al. 2, let. b, dans
+lequel il a séjourné auparavant;
+
+b.
+
+peut retourner dans un Etat tiers dans lequel il a séjourné auparavant et qui
+respecte dans le cas d’espèce le principe du non-refoulement visé à l’art. 5,
+al. 1;
+
+c.
+
+peut poursuivre son voyage vers un Etat tiers pour lequel il possède déjà un
+visa et dans lequel il peut demander protection;
+
+d.
+
+peut se rendre dans un Etat tiers compétent, en vertu d’un accord international, pour mener la procédure d’asile et de renvoi;
+
+e.
+
+peut poursuivre son voyage vers un Etat tiers dans lequel vivent des proches
+parents ou des personnes avec lesquelles il entretient des liens étroits.
+
+3 L’al. 2 n’est pas applicable lorsque:
+
+a.
+
+des proches parents du requérant ou des personnes avec lesquelles il entretient des liens étroits vivent en Suisse;
+
+b.
+
+le requérant a manifestement la qualité de réfugié au sens de l’art. 3;
+
+c.
+l’office est en présence d’indices d’après lesquels l’Etat tiers n’offre pas
+une protection efficace au regard du principe du non-refoulement visé à l’art. 5, al. 1.
 Art. 35
 
 Non-entrée en matière après la levée de la protection provisoire
@@ -824,36 +970,72 @@ Non-entrée en matière après la levée de la protection provisoire
 Si la protection provisoire a été levée et qu’aucun indice de persécution n’est apparu
 au moment où l’intéressé a fait usage de son droit d’être entendu, il n’est pas entré
 en matière sur sa demande d’asile.
-Art. 36
+Art. 35a38
 
-Procédure en cas de décision de non-entrée en matière
+Classement de la demande et non-entrée en matière
+après la réouverture de la procédure
 
-1 Dans les cas relevant des art. 32, al. 1 et 2, let. a et f, 33 et 34, une audition a lieu
+1 La procédure d’asile est rouverte lorsqu’un requérant dont la demande d’asile a été
 
-conformément aux art. 29 et 30. Il en va de même dans les cas relevant de l’art. 32,
-al. 2, let. e, lorsque le requérant est revenu en Suisse après être retourné dans son
-Etat d’origine ou de provenance.20
-2 Dans les autres cas énoncés à l’art. 32, le requérant a le droit d’être entendu.
+classée dépose une nouvelle demande.
+2 L’office n’entre pas en matière sur la demande visée à l’al. 1, sauf s’il existe des
 
-20
+indices propres à motiver la qualité de réfugié ou déterminants pour l’octroi de la
+protection provisoire.
+37
+38
 
-12
+14
 
-Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2003 sur le programme d’allégement
-budgétaire 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1633 1647;
-FF 2003 5091).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2008
+(RO 2006 4745, 2007 5573; FF 2002 6359).
 
 142.31
 
 Loi sur l’asile
 
-Art. 3721
+Art. 3639
 
-Décision de non-entrée en matière
+Procédure précédant les décisions de non-entrée en matière
 
-En règle générale, la décision de non-entrée en matière doit être prise dans les
-dix jours ouvrables qui suivent la date du dépôt de la demande; elle doit être motivée
-sommairement.
+1 Une audition a lieu conformément aux art. 29 et 30 dans les cas relevant:
+
+a.
+
+des art. 32, al. 1 et 2, let. a et f, 33 et 34;
+
+b.
+
+à l’art. 32, al. 2, let. e, lorsque le requérant est revenu en Suisse après être
+retourné dans son Etat d’origine ou de provenance;
+
+c.
+
+à l’art. 35a, al. 2, lorsqu’une telle audition n’a pas eu lieu dans le cadre de la
+procédure précédente ou que la personne concernée, usant de son droit d’être
+entendue, fait valoir de nouveaux motifs et qu’il existe des indices propres à
+motiver la qualité de réfugié ou déterminants pour l’octroi de la protection
+provisoire.
+
+2 Dans les autres cas prévus aux art. 32 et 35a, le droit d’être entendu est octroyé au
+
+requérant.
+Art. 3740
+
+Délais concernant la procédure de première instance
+
+1 En règle générale, la décision de non-entrée en matière doit être prise dans les dix
+
+jours ouvrables qui suivent le dépôt de la demande; elle doit être motivée sommairement.
+2 Les décisions prises en vertu des art. 38 à 40 doivent, en règle générale, être ren-
+
+dues dans les vingt jours ouvrables qui suivent le dépôt de la demande.
+3 Lorsque d’autres mesures d’instruction s’imposent conformément à l’art. 41, la
+
+décision doit, en règle générale, être prise dans les trois mois qui suivent le dépôt de
+la demande.
 Art. 38
 
 Octroi de l’asile sans autres mesures d’instruction
@@ -869,7 +1051,21 @@ Si les informations recueillies au centre d’enregistrement ou lors de l’audi
 manifestement apparaître que le requérant appartient à un groupe de personnes à
 protéger visé à l’art. 66, la protection provisoire lui est accordée sans autres mesures
 d’instruction.
+
+39
+40
+
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+
+15
+
+142.31
 Art. 40
+
+Droit de cité. Etablissement. Séjour
 
 Rejet sans autres mesures d’instruction
 
@@ -878,9 +1074,8 @@ Rejet sans autres mesures d’instruction
 prouver sa qualité de réfugié ni à la rendre vraisemblable et si aucun motif ne
 s’oppose à son renvoi de Suisse, sa demande est rejetée sans autres mesures
 d’instruction.
-2 En règle générale, la décision doit être prise dans les 20 jours ouvrables qui suivent
+2 La décision doit être motivée au moins sommairement.41
 
-la date de l’audition; elle doit être motivée au moins sommairement.
 Art. 41
 
 Autres mesures d’instruction
@@ -892,50 +1087,21 @@ demander à l’autorité cantonale de lui poser des questions complémentaires.
 procédure est régie par les art. 29 et 30.
 2 Si le requérant attend à l’étranger le résultat de la procédure, l’office établit les
 faits par l’entremise de la représentation suisse compétente.
+3 Le Conseil fédéral peut conclure des accords de coopération avec des Etats tiers et
 
-21
-
-Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2003 sur le programme d’allégement
-budgétaire 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1633 1647;
-FF 2003 5091). Voir aussi les disp. fin. de cette modification à la fin du présent texte.
-
-13
-
-142.31
-
-Droit de cité. Etablissement. Séjour
+des organisations internationales dans le but de faciliter l’établissement des faits. Ces
+accords peuvent notamment prévoir l’échange d’informations dans le but de déterminer les motifs qui ont poussé le requérant à fuir son Etat d’origine ou de provenance, l’itinéraire qu’il a emprunté ainsi que les Etats tiers dans lesquels il a séjourné.42
 
 Section 4
 
 Statut du requérant pendant la procédure d’asile
 
-Art. 42
+Art. 4243
 
-Séjour et renvoi préventif
+Séjour pendant la procédure d’asile
 
-1 Quiconque a déposé une demande d’asile en Suisse est autorisé à y séjourner
-
-jusqu’à la fin de la procédure, sous réserve de l’al. 3 et de l’art. 45, al. 2. 22
-2 L’office peut toutefois renvoyer préventivement le requérant si la poursuite de son
-
-voyage dans un Etat tiers est possible et licite et qu’elle peut raisonnablement être
-exigée de lui, notamment:
-a.
-
-si cet Etat est compétent pour traiter sa demande d’asile en vertu d’une convention;
-
-b.
-
-si le requérant y a séjourné un certain temps auparavant;
-
-c.
-
-si de proches parents ou d’autres personnes avec lesquelles il a des liens
-étroits y vivent.
-
-3 Le renvoi préventif est immédiatement exécutoire si l’office n’en décide pas autre-
-
-ment.
+Quiconque dépose une demande d’asile en Suisse peut y séjourner jusqu’à la clôture
+de la procédure.
 Art. 43
 
 Autorisation d’exercer une activité lucrative
@@ -945,6 +1111,26 @@ Autorisation d’exercer une activité lucrative
 requérant n’a pas le droit d’exercer d’activité lucrative. Si une décision négative est
 rendue en première instance avant l’expiration de ce délai, le canton peut lui refuser
 l’autorisation d’exercer une activité lucrative pendant trois mois de plus.
+
+41
+42
+43
+
+16
+
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2008
+(RO 2006 4745, 2007 5573; FF 2002 6359).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+
+142.31
+
+Loi sur l’asile
+
+1bis Les conditions de l’admission en vue de l’exercice d’une activité lucrative sont
+régies par la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)44.45
 2 Lorsqu’une
 
 demande d’asile a été rejetée par une décision exécutoire, l’autorisation d’exercer une activité lucrative s’éteint à l’expiration du délai fixé au requérant pour quitter le pays (délai de départ), même si cette personne a fait usage d’une
@@ -952,31 +1138,20 @@ voie de droit extraordinaire ou d’un moyen de recours et que l’exécution du
 été suspendue. Si l’office prolonge ce délai dans le cadre de la procédure ordinaire,
 l’exercice d’une activité lucrative peut être autorisé.
 
-3 Le département peut, en accord avec le Département fédéral de l’économie23,
+3 Le département peut, en accord avec le Département fédéral de l’économie46,
 
 habiliter les cantons à prolonger, au-delà du délai de départ, les autorisations
 d’exercer une activité lucrative de certaines catégories de personnes si des circonstances particulières le justifient.
+3bis Le Conseil fédéral peut édicter une interdiction temporaire d’exercer une activité
+lucrative pour certaines catégories de requérants d’asile.47
 4 Le requérant qui est autorisé à exercer une activité lucrative conformément aux dis-
 
 positions de la police des étrangers ou qui participe à des programmes d’occupation
 d’utilité publique ne tombe pas sous le coup de l’interdiction de travailler.
 
-22
-23
-
-14
-
-Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
-
-142.31
-
-Loi sur l’asile
-
 Section 5
 
-Renvoi
+Exécution du renvoi et mesures de substitution48
 
 Art. 44
 
@@ -988,17 +1163,39 @@ prononce, en règle générale, le renvoi de Suisse et en ordonne l’exécution
 compte du principe de l’unité de la famille.
 2 Si l’exécution du renvoi n’est pas possible, est illicite ou ne peut être raisonnable-
 
-ment exigée, l’office règle les conditions de résidence conformément aux dispositions de la loi fédérale du 26 mars 1931 sur le séjour et l’établissement des étrangers
-(LSEE)24 relatives à l’admission provisoire.
-3 à 5 ... 25
+ment exigée, l’office règle les conditions de résidence conformément aux dispositions de la LEtr49 concernant l’admission provisoire.50
+3 à 5 ... 51
 
-Art. 44a26
+44
+45
+46
+47
+48
+49
+50
+51
 
-Statut juridique des personnes dont la demande d’asile a fait l’objet
-d’une décision de non-entrée en matière
+RS 142.20
+Introduit par le ch. II 1 de l’annexe à la LF du 16 déc. 2005 sur les étrangers, en vigueur
+depuis le 1er janv. 2008 (RS 142.20).
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
+Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2008
+(RO 2006 4745, 2007 5573; FF 2002 6359).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+RS 142.20
+Nouvelle teneur selon le ch. II 1 de l’annexe à la LF du 16 déc. 2005 sur les étrangers,
+en vigueur depuis le 1er janv. 2008 (RS 142.20).
+Abrogés par le ch. I de la LF du 16 déc. 2005, avec effet au 1er janv. 2007
+(RO 2006 4745 4767; FF 2002 6359).
 
-Les personnes dont la demande d’asile a fait l’objet, en vertu des art. 32 à 34, d’une
-décision de non-entrée en matière passée en force et d’une décision de renvoi exécutoire sont soumises aux dispositions de la LSEE27. L’art. 14 est réservé.
+17
+
+142.31
+
+Droit de cité. Etablissement. Séjour
+
+Art. 44a52
 Art. 45
 
 Teneur de la décision de renvoi
@@ -1030,39 +1227,17 @@ f.
 
 le canton compétent pour exécuter le renvoi ou la mesure qui le remplace.
 
-2 ...28
+2 ...53
 
-24
-25
-26
-
-27
-28
-
-RS 142.20
-Abrogés par le ch. I de la LF du 16 déc. 2005, avec effet au 1er janv. 2007 (RO 2006 4745
-4767; FF 2002 6359).
-Introduit par le ch. I 2 de la LF du 19 déc. 2003 sur le programme d’allégement
-budgétaire 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1633 1647;
-FF 2003 5091). Voir aussi les disp. fin. de cette modification à la fin du présent texte.
-RS 142.20
-Abrogé par le ch. I 2 de la LF du 19 déc. 2003 sur le programme d’allégement budgétaire
-2003, avec effet au 1er avril 2004 (RO 2004 1633 1647; FF 2003 5091).
-
-15
-
-142.31
 Art. 46
-
-Droit de cité. Etablissement. Séjour
 
 Exécution par les cantons
 
-1 Le canton d’attribution est tenu d’exécuter la décision de renvoi.29
+1 Le canton d’attribution est tenu d’exécuter la décision de renvoi.54
 1bis Pour les personnes qui, en vertu de l’art. 27, al. 4, n’ont pas été attribuées à un
 canton, l’exécution du renvoi relève de la compétence du canton indiqué dans la
 décision de renvoi en vertu de l’art. 45, al. 1, let. f. La clé de répartition des requérants entre les cantons s’applique par analogie à la désignation du canton compétent
-pour l’exécution du renvoi.30
+pour l’exécution du renvoi.55
 2 S’il s’avère que l’exécution du renvoi n’est pas possible, le canton demande à
 
 l’office d’ordonner l’admission provisoire.
@@ -1073,6 +1248,32 @@ Lieu de séjour inconnu
 Si la personne renvoyée se soustrait à l’exécution du renvoi en dissimulant son lieu
 de séjour, le canton ou l’office peuvent ordonner son inscription au système de
 recherche de la police.
+
+52
+
+53
+54
+
+55
+
+18
+
+Introduit par le ch. I 2 de la LF du 19 déc. 2003 sur le programme d’allégement
+budgétaire 2003 (RO 2004 1633; FF 2003 5091). Abrogé par le ch. I de la LF du 16 déc.
+2005, avec effet au 1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+Abrogé par le ch. I 2 de la LF du 19 déc. 2003 sur le programme d’allégement budgétaire
+2003, avec effet au 1er avril 2004 (RO 2004 1633 1647; FF 2003 5091).
+Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2003 sur le programme d’allégement
+budgétaire 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1633 1647;
+FF 2003 5091).
+Introduit par le ch. I 2 de la LF du 19 déc. 2003 sur le programme d’allégement
+budgétaire 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1633 1647;
+FF 2003 5091).
+
+142.31
+
+Loi sur l’asile
+
 Art. 48
 
 Collaboration entre les cantons
@@ -1098,25 +1299,8 @@ Art. 50
 
 Second asile
 
-L’asile peut être accordé à un réfugié qui a été admis par un autre Etat et qui séjourne légalement en Suisse sans interruption depuis au moins deux ans.
-
-29
-
-30
-
-16
-
-Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2003 sur le programme d’allégement
-budgétaire 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1633 1647;
-FF 2003 5091).
-Introduit par le ch. I 2 de la LF du 19 déc. 2003 sur le programme d’allégement
-budgétaire 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1633 1647;
-FF 2003 5091).
-
-142.31
-
-Loi sur l’asile
-
+L’asile peut être accordé à un réfugié qui a été admis par un autre Etat et qui
+séjourne légalement en Suisse sans interruption depuis au moins deux ans.
 Art. 51
 
 Asile accordé aux familles
@@ -1124,31 +1308,44 @@ Asile accordé aux familles
 1 Le conjoint ou le partenaire enregistré d’un réfugié et leurs enfants mineurs sont
 
 reconnus comme réfugiés et obtiennent l’asile, pour autant qu’aucune circonstance
-particulière ne s’y oppose.31
+particulière ne s’y oppose.56
 2 D’autres proches parents d’un réfugié vivant en Suisse peuvent obtenir l’asile
 
 accordé à la famille, si des raisons particulières plaident en faveur du regroupement
 familial.
-3 L’enfant né en Suisse de parents réfugiés obtient également le statut de réfugié.
+3 L’enfant né en Suisse de parents réfugiés obtient également le statut de réfugié,
+
+pour autant qu’aucune circonstance particulière ne s’y oppose.57
 4 Si les ayants droit définis aux al. 1 et 2 ont été séparés par la fuite et se trouvent à
 
 l’étranger, leur entrée en Suisse sera autorisée sur demande.
-5 ... 32
+5 ...58
 
 Art. 52
 
 Admission dans un Etat tiers
 
-1 En règle générale, l’asile n’est pas accordé à la personne qui se trouve en Suisse et:
+1 ...59
 
-a.
+56
+57
+58
+59
 
-qui a séjourné, avant d’entrer en Suisse, un certain temps dans un Etat tiers
-où elle peut retourner ou
+Nouvelle teneur selon le ch. 3 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
+en vigueur depuis le 1er janv. 2007 (RS 211.231).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+Abrogé par le ch. I de la LF du 16 déc. 2005, avec effet au 1er janv. 2007
+(RO 2006 4745 4767; FF 2002 6359).
+Abrogé par le ch. I de la LF du 16 déc. 2005, avec effet au 1er janv. 2008 (RO 2006 4745,
+2007 5573; FF 2002 6359).
 
-b.
+19
 
-qui peut se rendre dans un Etat tiers où vivent des proches parents.
+142.31
+
+Droit de cité. Etablissement. Séjour
 
 2 L’asile peut être refusé à une personne qui se trouve à l’étranger et dont on peut
 
@@ -1174,21 +1371,6 @@ Situations d’exception
 la Suisse n’est pas engagée, ou lorsqu’a lieu, en temps de paix, un afflux inhabituel
 de requérants d’asile, la Suisse accorde l’asile à des réfugiés aussi longtemps que les
 circonstances le permettent.
-
-31
-32
-
-Nouvelle teneur selon le ch. 3 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
-en vigueur depuis le 1er janv. 2007 (RS 211.231).
-Abrogé par le ch. I de la LF du 16 déc. 2005, avec effet au 1er janv. 2007 (RO 2006 4745
-4767; FF 2002 6359).
-
-17
-
-142.31
-
-Droit de cité. Etablissement. Séjour
-
 2 Le Conseil fédéral arrête les mesures nécessaires. Il peut, en dérogeant à la loi,
 
 régler de manière restrictive les conditions d’octroi de l’asile et le statut des réfugiés,
@@ -1221,6 +1403,11 @@ Répartition et première intégration
 2 La Confédération peut, dans les limites de la première intégration, assigner à des
 
 groupes de réfugiés un logement temporaire, notamment dans un centre d’intégration.
+20
+
+142.31
+
+Loi sur l’asile
 
 Section 3
 
@@ -1232,7 +1419,7 @@ Principe
 
 Le statut des réfugiés en Suisse est régi par la législation applicable aux étrangers, à
 moins que ne priment des dispositions particulières, notamment celles de la présente
-loi ou celles de la Convention du 28 juillet 1951 relative au statut des réfugiés33.
+loi ou celles de la Convention du 28 juillet 1951 relative au statut des réfugiés60.
 Art. 59
 
 Effets
@@ -1240,31 +1427,29 @@ Effets
 Quiconque a obtenu l’asile en Suisse ou y a été admis provisoirement au titre de
 réfugié est considéré, à l’égard de toutes les autorités fédérales et cantonales, comme
 un réfugié au sens de la présente loi et de la Convention du 28 juillet 1951 relative
-au statut des réfugiés34.
-
-33
-34
-
-18
-
-RS 0.142.30
-RS 0.142.30
-
-142.31
-
-Loi sur l’asile
-
-Art. 60
+au statut des réfugiés61.
+Art. 6062
 
 Règlement des conditions de résidence
 
 1 Quiconque a obtenu l’asile en Suisse a droit à une autorisation de séjour dans le
 
 canton où il séjourne légalement.
-2 Quiconque a obtenu l’asile en Suisse et y séjourne légalement depuis au moins
+2 Quiconque a obtenu l’asile en Suisse et y séjourne légalement depuis cinq ans au
 
-cinq ans a droit à une autorisation d’établissement s’il n’existe contre lui aucun
-motif d’expulsion au sens de l’art. 10, al. 1, let. a ou b, de la LSEE35.
+moins a droit à une autorisation d’établissement sauf:
+a.
+
+s’il a été condamné à une peine privative de liberté de longue durée en
+Suisse ou à l’étranger ou s’il a fait l’objet d’une mesure pénale au sens de
+l’art. 61 ou 64 du code pénal63;
+
+b.
+
+s’il attente, de manière grave ou répétée à la sécurité et à l’ordre publics en
+Suisse ou à l’étranger, les met en danger ou représente une menace pour la
+sûreté intérieure ou extérieure de la Suisse.
+
 Art. 61
 
 Activité lucrative
@@ -1277,6 +1462,23 @@ Examens pour les professions médicales
 Le réfugié auquel la Suisse a accordé l’asile est autorisé à se présenter aux examens
 fédéraux pour les professions médicales; le Département fédéral de l’intérieur fixe
 les conditions d’admission.
+
+60
+61
+62
+63
+
+RS 0.142.30
+RS 0.142.30
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+RS 311.0
+
+21
+
+142.31
+
+Droit de cité. Etablissement. Séjour
 
 Section 4
 
@@ -1296,35 +1498,17 @@ faisant de fausses déclarations ou en dissimulant des faits essentiels;
 b.
 
 pour les motifs mentionnés à l’art. 1, section C, ch. 1 à 6, de la Convention
-du 28 juillet 1951 relative au statut des réfugiés36.
+du 28 juillet 1951 relative au statut des réfugiés64.
 
 2 L’office révoque l’asile si le réfugié a porté atteinte à la sécurité intérieure ou exté-
 
-rieure de la Suisse, s’il les compromet ou s’il a commis des actes délictueux particulièrement répréhensibles.37
+rieure de la Suisse, s’il les compromet ou s’il a commis des actes délictueux particulièrement répréhensibles.65
 3 La révocation de l’asile ou le retrait de la qualité de réfugié déploient leurs effets à
 
 l’égard de toutes les autorités fédérales et cantonales.
 4 La révocation de l’asile ou le retrait de la qualité de réfugié ne s’étendent pas au
 
-conjoint ou au partenaire enregistré ni aux enfants.38
-
-35
-36
-37
-38
-
-RS 142.20
-RS 0.142.30
-Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC – RO 1974 1051].
-Nouvelle teneur selon le ch. 3 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
-en vigueur depuis le 1er janv. 2007 (RS 211.231).
-
-19
-
-142.31
-
-Droit de cité. Etablissement. Séjour
-
+conjoint ou au partenaire enregistré ni aux enfants.66
 Art. 64
 
 Extinction
@@ -1349,13 +1533,36 @@ d.
 par l’exécution de l’expulsion administrative ou judiciaire.
 
 2 Dans certaines circonstances, l’office peut prolonger le délai fixé à l’al. 1, let. a.
+3 Le statut de réfugié et l’asile prennent fin lorsque l’étranger acquiert la nationalité
 
+suisse conformément à l’art. 1, section C, ch. 3, de la Convention du 28 juillet 1951
+relative au statut des réfugiés67.68
 Art. 65
 
 Expulsion
 
 Le réfugié ne peut être expulsé que s’il compromet la sûreté intérieure ou extérieure
 de la Suisse ou s’il a porté gravement atteinte à l’ordre public. L’art. 5 est réservé.
+
+64
+65
+66
+67
+68
+
+22
+
+RS 0.142.30
+Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC – RO 1974 1051].
+Nouvelle teneur selon le ch. 3 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
+en vigueur depuis le 1er janv. 2007 (RS 211.231).
+RS 0.142.30
+Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2008
+(RO 2006 4745, 2007 5573; FF 2002 6359).
+
+142.31
+
+Loi sur l’asile
 
 Chapitre 4
 Octroi de la protection provisoire et statut des personnes à protéger
@@ -1397,12 +1604,6 @@ Personnes à protéger se trouvant à l’étranger
 
 peut bénéficier de la protection provisoire en Suisse. Il tient compte du principe de
 l’unité de la famille.
-20
-
-142.31
-
-Loi sur l’asile
-
 2 Sa décision ne peut être attaquée que pour violation du principe de l’unité de la
 
 famille.
@@ -1420,8 +1621,18 @@ personnes à protéger se trouvant à la frontière ou en Suisse.
 2 Lorsqu’il n’y a pas manifestement persécution au sens de l’art. 3, l’office déter-
 
 mine, une fois que les personnes ont été interrogées au centre d’enregistrement
-conformément à l’art. 26, celles qui appartiennent à un groupe de personnes à protéger et celles qui peuvent bénéficier de la protection provisoire en Suisse.39 L’octroi
+conformément à l’art. 26, celles qui appartiennent à un groupe de personnes à protéger et celles qui peuvent bénéficier de la protection provisoire en Suisse.69 L’octroi
 de la protection provisoire ne peut pas être attaqué.
+69
+
+Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC – RO 1974 1051].
+
+23
+
+142.31
+
+Droit de cité. Etablissement. Séjour
+
 3 Lorsque la protection provisoire a été accordée, la procédure d’examen d’une
 
 éventuelle demande en reconnaissance de la qualité de réfugié est suspendue.
@@ -1443,7 +1654,7 @@ Octroi de la protection provisoire aux familles
 
 1 La protection provisoire est également accordée au conjoint ou au partenaire enre-
 
-gistré des personnes à protéger et à leurs enfants mineurs:40
+gistré des personnes à protéger et à leurs enfants mineurs:70
 a.
 
 s’ils demandent ensemble la protection de la Suisse et qu’il n’existe pas de
@@ -1452,26 +1663,16 @@ motifs d’exclusion au sens de l’art. 73;
 b.
 
 si la famille a été séparée par des événements mentionnés à l’art. 4, qu’elle
-entend se réunir en Suisse et qu’aucune circonstance particulière ne s’y oppose.
+entend se réunir en Suisse et qu’aucune circonstance particulière ne s’y
+oppose.
 
 2 L’enfant né en Suisse de personnes à protéger reçoit également la protection provi-
 
 soire.
 3 Si les ayants droit se trouvent à l’étranger, leur entrée en Suisse est autorisée.
 4 Le Conseil fédéral fixe les conditions du regroupement familial dans d’autres cas.
-39
-40
 
-Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC – RO 1974 1051].
-Nouvelle teneur selon le ch. 3 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
-en vigueur depuis le 1er janv. 2007 (RS 211.231).
-
-21
-
-142.31
 Art. 72
-
-Droit de cité. Etablissement. Séjour
 
 Procédure
 
@@ -1483,6 +1684,17 @@ Motifs d’exclusion
 La protection provisoire n’est pas accordée à la personne à protéger qui tombe sous
 le coup de l’art. 53, qui a porté atteinte à l’ordre et à la sécurité publics ou qui les
 compromet gravement.
+
+70
+
+24
+
+Nouvelle teneur selon le ch. 3 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
+en vigueur depuis le 1er janv. 2007 (RS 211.231).
+
+142.31
+
+Loi sur l’asile
 
 Section 3
 
@@ -1506,8 +1718,9 @@ Autorisation d’exercer une activité lucrative
 
 1 Pendant les trois premiers mois qui suivent son entrée en Suisse, la personne à
 
-protéger n’a pas le droit d’exercer d’activité lucrative. Ce délai passé, les autorités
-cantonales l’autorisent à exercer une activité, pour autant que la conjoncture économique et la situation sur le marché du travail le permettent.
+protéger n’a pas le droit d’exercer d’activité lucrative. Ce délai passé, les conditions
+de l’admission en vue de l’exercice d’une activité lucrative sont régies par la
+LEtr71.72
 2 Le Conseil fédéral peut édicter des conditions moins sévères quant à l’exercice
 
 d’une activité lucrative par les personnes à protéger.
@@ -1527,15 +1740,7 @@ Levée de la protection provisoire et renvoi
 1 Le Conseil fédéral arrête, après avoir consulté des représentants des cantons, des
 
 œuvres d’entraide et, le cas échéant, d’autres organisations non gouvernementales, le
-Haut Commissariat des Nations Unies pour les réfugiés et des organisations inter-
-
-22
-
-142.31
-
-Loi sur l’asile
-
-nationales, la date de la levée de la protection provisoire accordée à certains groupes
+Haut Commissariat des Nations Unies pour les réfugiés et des organisations internationales, la date de la levée de la protection provisoire accordée à certains groupes
 de personnes à protéger; il s’agit d’une décision de portée générale.
 2 L’office accorde le droit d’être entendu aux personnes concernées par la décision
 
@@ -1543,9 +1748,25 @@ prise en vertu de l’al. 1.
 3 Si l’exercice du droit d’être entendu révèle des indices de persécution, une audition
 
 a lieu en application des art. 29 et 30. A moins qu’il ne dispose d’indices de persécution, l’office tranche conformément à l’art. 35.
+
+71
+72
+
+RS 142.20
+Nouvelle teneur de la phrase selon le ch. II 1 de l’annexe à la LF du 16 déc. 2005 sur les
+étrangers, en vigueur depuis le 1er janv. 2008 (RS 142.20).
+
+25
+
+142.31
+
+Droit de cité. Etablissement. Séjour
+
 4 Si, le droit d’être entendu ayant été accordé, la personne concernée ne prend pas
 
-position, l’office décide alors de la renvoyer. Les art. 10, al. 4, et 46 à 48 de la présente loi, ainsi que l’art. 22a LSEE41 s’appliquent par analogie à l’exécution du renvoi.
+position, l’office rend une décision de renvoi. Les art. 10, al. 4, et 46 à 48 de la
+présente loi, ainsi que l’art. 71 LEtr73 s’appliquent par analogie à l’exécution du
+renvoi.74
 Art. 77
 
 Retour
@@ -1583,84 +1804,171 @@ dans lequel elle peut retourner.
 son Etat d’origine ou de provenance avec l’accord des autorités compétentes.
 3 La révocation de la protection provisoire ne s’étend pas au conjoint ou au parte-
 
-naire enregistré ni aux enfants, sauf s’il s’avère qu’ils n’ont plus besoin d’être protégés.42
+naire enregistré ni aux enfants, sauf s’il s’avère qu’ils n’ont plus besoin d’être protégés.75
 4 Lorsqu’il est prévu de révoquer la protection provisoire, une audition a lieu en
 
 application des art. 29 et 30.
-
-41
-42
-
-RS 142.20
-Nouvelle teneur selon le ch. 3 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
-en vigueur depuis le 1er janv. 2007 (RS 211.231).
-
-23
-
-142.31
-
-Droit de cité. Etablissement. Séjour
-
-Art. 79
+Art. 7976
 
 Extinction
 
 La protection provisoire s’éteint lorsque la personne à protéger transfère son centre
-de vie dans un autre pays, qu’elle renonce à la protection provisoire ou qu’elle a
-obtenu une autorisation d’établissement en vertu de la LSEE43.
+de vie dans un autre pays, renonce à la protection provisoire ou a obtenu une autorisation d’établissement en vertu de la LEtr77.
 
-Chapitre 5 Assistance
-Section 1
-Octroi de prestations d’assistance et d’allocations pour enfants
-Art. 80
+73
+74
+75
+76
+77
 
-Compétence
+26
 
-1 Les cantons assurent l’assistance des personnes qui séjournent en Suisse sur la base
-
-de la présente loi. Ils peuvent déléguer tout ou partie de cette tâche à des tiers, et
-notamment aux œuvres d’entraide autorisées conformément à l’art. 30, al. 2.
-2 Tant que les personnes précitées se trouvent dans un centre d’enregistrement ou un
-
-centre d’intégration pour groupes de réfugiés, l’assistance est fournie par la Confédération.
-Art. 81
-
-Droit aux prestations
-
-Les personnes qui séjournent en Suisse sur la base de la présente loi et qui ne peuvent subvenir à leur entretien par leurs propres moyens reçoivent l’assistance nécessaire, à moins qu’un tiers ne soit tenu de le faire en vertu d’une obligation légale ou
-contractuelle.
-Art. 82
-
-Prestations d’assistance
-
-1 L’octroi de prestations d’assistance est régi par le droit cantonal.
-2 L’assistance aux requérants et aux personnes à protéger qui ne bénéficient pas
-
-d’une autorisation de séjour doit être fournie, autant que possible, sous forme de
-prestations en nature.
-3 La situation particulière des réfugiés et des personnes à protéger qui ont droit à une
-
-autorisation de séjour sera prise en considération; leur intégration sociale, professionnelle et culturelle sera notamment facilitée.
-Art. 83
-
-Limitations des prestations d’assistance
-
-Les services compétents peuvent refuser d’allouer tout ou partie des prestations
-d’assistance, les réduire ou les supprimer si le bénéficiaire:
-a.
-
-43
-
-24
-
-les a obtenues ou a cherché à les obtenir en faisant des déclarations inexactes
-ou incomplètes;
-
+RS 142.20
+Nouvelle teneur selon le ch. II 1 de l’annexe à la LF du 16 déc. 2005 sur les étrangers,
+en vigueur depuis le 1er janv. 2008 (RS 142.20).
+Nouvelle teneur selon le ch. 3 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
+en vigueur depuis le 1er janv. 2007 (RS 211.231).
+Nouvelle teneur selon le ch. II 1 de l’annexe à la LF du 16 déc. 2005 sur les étrangers,
+en vigueur depuis le 1er janv. 2008 (RS 142.20).
 RS 142.20
 
 142.31
 
 Loi sur l’asile
+
+Chapitre 5 Aide sociale et aide d’urgence78
+Section 1
+Octroi de prestations d’aide sociale, de l’aide d’urgence et d’allocations
+pour enfants79
+Art. 8080
+
+Compétence
+
+1 L’aide sociale ou l’aide d’urgence est fournie aux personnes qui séjournent en
+
+Suisse en vertu de la présente loi par le canton auquel elles ont été attribuées.
+S’agissant des personnes qui n’ont pas été attribuées à un canton, l’aide d’urgence
+est fournie par le canton désigné pour exécuter le renvoi. Les cantons peuvent déléguer tout ou partie de cette tâche à des tiers, notamment aux œuvres d’entraide
+autorisées conformément à l’art. 30, al. 2.
+2 Tant que les personnes précitées séjournent dans un centre d’enregistrement ou un
+
+centre d’intégration pour groupes de réfugiés, l’aide sociale est fournie par la Confédération. Cette dernière peut confier tout ou partie de cette tâche à des tiers.
+Art. 8181
+
+Droit à l’aide sociale ou à l’aide d’urgence
+
+Les personnes qui séjournent en Suisse en vertu de la présente loi et qui ne peuvent
+subvenir à leur entretien par leurs propres moyens reçoivent l’aide sociale nécessaire, à moins qu’un tiers ne soit tenu d’y pourvoir en vertu d’une obligation légale
+ou contractuelle, ou l’aide d’urgence, à condition qu’elles en fassent la demande.
+Art. 8282
+
+Aide sociale et aide d’urgence
+
+1 L’octroi de l’aide sociale et de l’aide d’urgence est régi par le droit cantonal. Les
+
+personnes frappées d’une décision de renvoi exécutoire auxquelles un délai de
+départ a été imparti peuvent être exclues du régime d’aide sociale.
+2 Lorsque l’autorité sursoit à l’exécution du renvoi pour la durée d’une procédure
+
+ouverte par une voie de droit extraordinaire, les requérants d’asile déboutés reçoivent, sur demande, l’aide d’urgence.
+3 L’aide sociale accordée aux requérants et aux personnes à protéger qui ne bénéfi-
+
+cient pas d’une autorisation de séjour doit être fournie, dans la mesure du possible,
+sous la forme de prestations en nature. Elle peut différer de celle accordée aux
+résidents suisses. L’octroi de l’aide d’urgence et la durée de celle-ci doivent être
+justifiés.
+78
+79
+80
+81
+82
+
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+
+27
+
+142.31
+
+Droit de cité. Etablissement. Séjour
+
+4 L’aide d’urgence est octroyée sous la forme de prestations en nature ou de presta-
+
+tions pécuniaires journalières aux lieux désignés par les cantons. Le paiement peut
+être limité aux jours de travail.
+5 La situation particulière des réfugiés et des personnes à protéger qui ont droit à une
+
+autorisation de séjour sera prise en considération; leur intégration sociale, professionnelle et culturelle sera notamment facilitée.
+Art. 82a83
+
+Assurance-maladie pour requérants d’asile et personnes à protéger
+qui ne sont pas titulaires d’une autorisation de séjour
+
+1 L’assurance-maladie pour les requérants d’asile et les personnes à protéger qui ne
+
+sont pas titulaires d’une autorisation de séjour doit être, sous réserve des dispositions
+suivantes, adaptée en vertu de celles de la loi fédérale du 18 mars 1994 sur
+l’assurance-maladie (LAMal)84.
+2 Les cantons peuvent limiter les requérants d’asile et les personnes à protéger qui ne
+
+sont pas titulaires d’une autorisation de séjour dans le choix de leur assureur et
+désigner à leur intention un ou plusieurs assureurs offrant une forme particulière
+d’assurance en vertu de l’art. 41, al. 4, LAMal.
+3 Ils peuvent limiter les requérants d’asile et les personnes à protéger qui ne sont pas
+
+titulaires d’une autorisation de séjour dans le choix des fournisseurs de prestations
+visés aux art. 36 à 40 LAMal. Ils peuvent le faire avant d’avoir désigné un assureur
+au sens de l’al. 2.
+4 Ils peuvent désigner un ou plusieurs assureurs qui n’offrent qu’aux requérants
+
+d’asile et qu’aux personnes à protéger qui ne sont pas titulaires d’une autorisation de
+séjour une assurance assortie d’un choix limité des fournisseurs de prestations au
+sens de l’art. 41, al. 4, LAMal.
+5 Le Conseil fédéral règle les modalités visant à limiter le choix des fournisseurs de
+
+prestations.
+6 Les cantons et les assureurs peuvent convenir de la suppression de la participation
+
+aux coûts visée à l’art. 64, al. 2, LAMal.
+7 Les requérants d’asile et les personnes à protéger qui ne sont pas titulaires d’une
+
+autorisation de séjour voient leur droit à une réduction des primes visé à l’art. 65
+LAMal suspendu aussi longtemps qu’ils bénéficient d’une aide sociale partielle ou
+totale. Le droit renaît lorsqu’ils sont reconnus comme réfugiés ou qu’ils ne bénéficient plus de l’aide sociale, ou encore que, s’agissant des personnes à protéger, elles
+ont droit à une autorisation de séjour.
+
+83
+84
+
+28
+
+Introduit par le ch. II de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2008
+(RO 2006 4823, 2007 5575; FF 2002 6359).
+RS 832.10
+
+142.31
+
+Loi sur l’asile
+
+Art. 83
+
+Limitations des prestations d’aide sociale85
+
+1 Les services compétents peuvent refuser d’allouer tout ou partie des prestations
+
+d’aide sociale, les réduire ou les supprimer si le bénéficiaire:
+a.
+
+les a obtenues ou a cherché à les obtenir en faisant des déclarations inexactes
+ou incomplètes;
 
 b.
 
@@ -1673,7 +1981,8 @@ ne communique pas les modifications essentielles de sa situation;
 
 d.
 
-ne fait manifestement pas d’efforts pour améliorer sa situation, refusant notamment le travail ou l’hébergement convenables qui lui ont été attribués;
+ne fait manifestement pas d’efforts pour améliorer sa situation, refusant
+notamment le travail ou l’hébergement convenables qui lui ont été attribués;
 
 e.
 
@@ -1682,31 +1991,65 @@ ou provoque par sa faute cette résiliation, aggravant de ce fait sa situation;
 
 f.
 
-fait un usage abusif des prestations d’assistance;
+fait un usage abusif des prestations d’aide sociale;
 
 g.
 
 ne se conforme pas aux ordres du service compétent, bien que celui-ci l’ait
-menacé de supprimer les prestations.
+menacé de supprimer les prestations d’aide sociale.
 
-Art. 84
+2 Les prestations d’aide sociale perçues indûment doivent être intégralement rem-
+
+boursées. Le montant à rembourser peut être déduit des prestations d’aide sociale à
+venir. Le canton fait valoir le droit au remboursement. L’art. 85, al. 3, est applicable.86
+Art. 83a87
+
+Octroi de l’aide d’urgence
+
+La personne concernée doit collaborer à l’exécution de la décision de renvoi exécutoire lorsque celle-ci est licite, raisonnablement exigible et possible, ainsi qu’à
+l’enquête visant à déterminer si les conditions d’octroi de l’aide d’urgence sont
+remplies.
+Art. 8488
 
 Allocations pour enfants
 
-Dans le cas de requérants dont les enfants vivent à l’étranger, les allocations sont
-retenues pendant la durée de la procédure. Elles sont versées lorsque le requérant est
-reconnu comme réfugié ou admis provisoirement en vertu de l’art. 14a, al. 3, 4 ou
-4bis, de la LSEE44.
+Pour les requérants dont les enfants vivent à l’étranger, les allocations sont retenues
+pendant la durée de la procédure. Elles sont versées lorsque le requérant est reconnu
+comme réfugié ou admis à titre provisoire au sens de l’art. 83, al. 3 à 5, LEtr89.
+
+85
+
+86
+87
+88
+89
+
+Nouveau terme selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2008
+(RO 2006 4745, 2007 5573; FF 2002 6359. Il a été tenu compte de cette modification
+dans tout le présent texte.
+Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2008
+(RO 2006 4745, 2007 5573; FF 2002 6359).
+Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2008
+(RO 2006 4745, 2007 5573; FF 2002 6359).
+Nouvelle teneur selon le ch. IV 1 de l’annexe à la LF du 16 déc. 2005 sur les étrangers,
+en vigueur depuis le 1er janv. 2008 (RS 142.20).
+RS 142.20
+
+29
+
+142.31
+
+Droit de cité. Etablissement. Séjour
 
 Section 2
 
-Obligation de rembourser et sûretés
+Obligation de rembourser et taxe spéciale90
 
 Art. 85
 
 Obligation de rembourser
 
-1 Dans la mesure où l’on peut l’exiger, les frais d’assistance, de départ et d’exé-
+1 Dans la mesure où l’on peut l’exiger, les frais d’aide sociale91, de départ et d’exé-
 
 cution, ainsi que les frais occasionnés par la procédure de recours, doivent être remboursés.
 2 La Confédération fait valoir le droit au remboursement. Le département peut délé-
@@ -1714,170 +2057,167 @@ cution, ainsi que les frais occasionnés par la procédure de recours, doivent �
 guer cette tâche aux cantons.
 3 Le droit au remboursement se prescrit par un an à compter du jour où l’autorité
 
-compétente en a eu connaissance, mais dans tous les cas par dix ans à compter de la
-naissance de ce droit. La prescription est suspendue tant qu’existe un compte sûretés
-au sens de l’art. 86, al. 2. Ces créances ne portent pas intérêt.
+compétente en a eu connaissance, mais dans tous les cas par dix ans à partir de la
+naissance de ce droit. Ces créances ne portent pas intérêt.92
 4 Le Conseil fédéral règle les modalités et définit les dérogations à l’obligation de
 
-rembourser. Lorsqu’il détermine les frais à rembourser, il peut se fonder sur des présomptions.
-Art. 86
+rembourser les frais.93
+Art. 8694
 
-Sûretés
+Taxe spéciale
 
-1 Les requérants d’asile et les personnes à protéger qui ne bénéficient pas d’une
+1 Les requérants et les personnes à protéger qui ne sont pas titulaires d’une autori-
 
-autorisation de séjour sont tenus de fournir des sûretés pour garantir le remboursement des frais d’assistance, de départ et d’exécution, ainsi que les frais occasionnés
-par la procédure de recours.
-44
+sation de séjour et exercent une activité lucrative sont tenus de rembourser les frais
+visés à l’art. 85, al. 1 (taxe spéciale). La taxe spéciale permet de couvrir l’ensemble
+des frais occasionnés par ces personnes et les proches qu’elles assistent. L’autorité
+cantonale soumet l’octroi du permis de travail à l’acquittement de la taxe spéciale.
+2 La taxe spéciale ne peut dépasser 10 % du revenu de la personne concernée.
 
-RS 142.20
+L’employeur la déduit directement de son revenu et la verse à la Confédération.
+3 Les intéressés sont assujettis à cette taxe pendant dix ans au plus à compter du
 
-25
+début de leur première activité lucrative en Suisse.
+4 Le Conseil fédéral règle les modalités. Il fixe notamment le montant de la taxe
 
-142.31
+spéciale et édicte des dispositions relatives aux modalités de paiement et de sommation. Il peut, en particulier, dispenser les personnes à bas revenus de l’obligation de
+s’en acquitter.
+5 La Confédération peut confier à des tiers les tâches liées à la perception de la taxe
 
-Droit de cité. Etablissement. Séjour
+spéciale.
 
-2 La Confédération ouvre des comptes sûretés exclusivement à cette fin. Les frais de
+90
+91
+92
+93
+94
 
-gestion sont à la charge de la personne astreinte à fournir des sûretés.
-3 Le
+30
 
-Conseil fédéral détermine quelle part du revenu de la personne astreinte
-l’employeur doit verser sur le compte sûretés. L’autorité cantonale lie l’autorisation
-provisoire d’exercer une activité lucrative à cette condition.
-
-4 Les requérants d’asile et les personnes à protéger qui ne bénéficient pas d’une
-autorisation de séjour doivent déclarer les valeurs patrimoniales qui ne proviennent
-pas du revenu de leur activité lucrative. Les autorités compétentes peuvent faire
-créditer le compte sûretés de ces valeurs patrimoniales, jusqu’à concurrence du
-montant probable des frais d’assistance, de départ et d’exécution, ainsi que des frais
-occasionnés par la procédure de recours, et en déduire les frais encourus:
-
-a.
-
-si les personnes concernées ne peuvent prouver l’origine des valeurs patrimoniales ou
-
-b.
-
-si ces valeurs dépassent un montant fixé par le Conseil fédéral.
-
-5 La Confédération peut confier à des tiers les tâches en rapport avec l’exécution de
-
-l’obligation de fournir des sûretés.
-6 Le Conseil fédéral règle les modalités.
-
-Art. 87
-
-Restitution des montants perçus au titre des sûretés
-
-1 Les sûretés sont restituées après déduction des frais imputables et sur demande:
-
-a.
-
-s’il est prouvé ou probable que la personne qui avait à fournir des sûretés a
-quitté la Suisse définitivement;
-
-b.
-
-si cette personne a, en tant que requérant ou que réfugié, obtenu une autorisation de séjour;
-
-c.
-
-si cette personne a, en tant que bénéficiaire de la protection provisoire, obtenu une autorisation d’établissement ou séjourne en Suisse depuis au moins
-dix ans.
-
-2 Le solde actif éventuel revient à la Confédération s’il n’a pas été réclamé en bonne
-et due forme dix ans après la naissance du droit à la restitution. Si l’ayant droit n’a
-pas pu exercer son droit pour des motifs valables, la Confédération lui verse le solde
-même après échéance de dix ans.
-3 La Confédération peut confier à des tiers les tâches d’exécution en rapport avec la
-
-fermeture des comptes sûretés.
-4 Le Conseil fédéral règle les modalités.
-
-26
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+Nouveau terme selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2008
+(RO 2006 4745, 2007 5573; FF 2002 6359).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
 
 142.31
 
 Loi sur l’asile
 
+Art. 8795
+
+Saisie des valeurs patrimoniales
+
+1 Les requérants et les personnes à protéger qui ne sont pas titulaires d’une autori-
+
+sation de séjour doivent déclarer leurs valeurs patrimoniales ne provenant pas du
+revenu d’une activité lucrative.
+2 Les autorités compétentes peuvent saisir ces valeurs afin de garantir le rembourse-
+
+ment des frais au sens de l’art. 85, al. 1, si les requérants ou les personnes à protéger
+qui ne sont pas titulaires d’une autorisation de séjour:
+a.
+
+ne parviennent pas à prouver que les valeurs patrimoniales proviennent
+d’une activité lucrative, d’un revenu de substitution ou de prestations de
+l’aide sociale;
+
+b.
+
+ne parviennent pas à prouver l’origine des valeurs, ou
+
+c.
+
+parviennent à prouver l’origine des valeurs patrimoniales mais que la valeur
+de celles-ci dépasse le montant fixé par le Conseil fédéral.
+
+3 Le Conseil fédéral détermine dans quelle mesure la saisie des valeurs patrimoniales
+
+réduit la durée de l’obligation en cours ou future de s’acquitter de la taxe spéciale.
+4 Les valeurs patrimoniales d’un requérant qui n’est plus soumis à la taxe spéciale ne
+
+peuvent être saisies.
+5 Sur demande, les saisies sont intégralement restituées si le requérant ou la personne
+
+à protéger quitte la Suisse de façon régulière dans les sept mois suivant le dépôt de
+sa demande d’asile ou de sa demande de protection provisoire.
+
 Chapitre 6
 
 Subventions fédérales
 
-Art. 88
+Art. 8896
 
-Forfaits
+Indemnités forfaitaires
 
-1 Pour les requérants d’asile et les personnes à protéger qui ne bénéficient pas d’une
+1 La
 
-autorisation de séjour, la Confédération verse aux cantons, au plus tard jusqu’au jour
-où leur renvoi devient exécutoire ou jusqu’au jour où ils reçoivent une autorisation
-de séjour ou obtiennent le droit d’en avoir une:
-a.
+Confédération verse des indemnités forfaitaires aux cantons pour les frais
+résultant de l’application de la présente loi. Ces indemnités n’englobent pas les
+contributions fédérales visées aux art. 91 à 93.
 
-un forfait pour les frais d’assistance;
+2 Les indemnités forfaitaires pour les requérants et les personnes à protéger qui ne
 
-b.
+sont pas titulaires d’une autorisation de séjour couvrent notamment les coûts de
+l’aide sociale et de l’assurance-maladie obligatoire et comprennent une contribution
+aux frais d’encadrement.
+3 Les indemnités forfaitaires pour les réfugiés et les personnes à protéger qui sont
 
-une subvention forfaitaire pour les frais d’encadrement et d’administration.
+titulaires d’une autorisation de séjour couvrent notamment les coûts de l’aide sociale
+et comprennent une contribution aux frais d’encadrement et aux frais administratifs.
+4 Les indemnités forfaitaires uniques pour les personnes dont la décision de renvoi
 
-1bis Pour les personnes visées à l’art. 44a, le versement de subventions fédérales aux
+est exécutoire et auxquelles un délai de départ a été imparti constituent une indemnisation des coûts de l’aide sociale ou de l’aide d’urgence.
+95
+96
 
-cantons est régi par l’art. 14f LSEE45.46
-2 Pour les personnes à protéger qui ont droit à une autorisation de séjour en vertu de
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
 
-l’art. 74, al. 2, la Confédération verse aux cantons la moitié du forfait prévu à l’al. 1,
-let. a, et ce, jusqu’au jour où leur renvoi devient exécutoire, jusqu’à l’octroi de
-l’autorisation d’établissement ou, au plus tard, jusqu’au jour où une telle autorisation
-pourrait être délivrée en vertu de l’art. 74, al. 3.
-3 Pour les réfugiés, la Confédération verse aux cantons un forfait pour les frais
-
-d’assistance, d’encadrement et d’administration, et ce, jusqu’à l’octroi de l’autorisation d’établissement ou jusqu’au jour où naît le droit d’établissement en vertu de
-l’art. 60, al. 2.
-4 Le Conseil fédéral peut ordonner le versement de forfaits dans d’autres cas lorsque
-
-des circonstances particulières le justifient, notamment lorsqu’il s’agit de réfugiés
-établis ou de personnes à protéger qui bénéficient d’une autorisation de séjour ou
-d’établissement qui sont âgés ou handicapés.
-5 Ces montants ne sont pas alloués si la Confédération verse un forfait conformé-
-
-ment à l’art. 14e, al. 2, de la LSEE.
-Art. 89
-
-Fixation des forfaits
-
-1 Le Conseil fédéral fixe le montant des forfaits définis à l’art. 88, al. 1, let. a, al. 2 et
-
-3, sur la base des frais probables résultant de mesures économiques.
-2 Il peut notamment fixer le montant de ces forfaits en fonction du degré d’indigence
-
-ou de la durée du séjour du bénéficiaire et le faire varier selon les cantons.
-3 Le Conseil fédéral règle:
-
-45
-46
-
-a.
-
-le remboursement des prestations d’assistance spéciales qui ne sont pas remboursées de manière forfaitaire;
-
-b.
-
-la suite de la procédure.
-
-RS 142.20
-Introduit par le ch. I 2 de la LF du 19 déc. 2003 sur le programme d’allégement
-budgétaire 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1633 1647;
-FF 2003 5091). Voir aussi les disp. fin. de cette modification à la fin du présent texte.
-
-27
+31
 
 142.31
-Art. 90
 
 Droit de cité. Etablissement. Séjour
+
+5 Les indemnités forfaitaires uniques pour les personnes dont la demande d’asile a
+
+fait l’objet d’une décision exécutoire de non-entrée en matière constituent une
+indemnisation des coûts de l’aide d’urgence et de l’exécution du renvoi.
+Art. 8997
+
+Fixation des indemnités forfaitaires
+
+1 Le Conseil fédéral fixe le montant des indemnités forfaitaires en regard des frais
+
+probables calculés au plus juste.
+2 Il définit la forme que revêtent les indemnités forfaitaires ainsi que la durée et les
+
+conditions de leur octroi. Il peut en particulier:
+a.
+
+fixer les indemnités forfaitaires en fonction du statut des requérants et de la
+durée de leur séjour en Suisse;
+
+b.
+
+moduler les indemnités forfaitaires selon les cantons en fonction de leurs
+frais.
+
+3 L’office peut faire dépendre le versement d’une partie des indemnités forfaitaires
+
+de la réalisation d’objectifs socio-politiques.
+4 Les indemnités forfaitaires sont adaptées régulièrement au renchérissement et sont
+
+réexaminées au besoin.
+Art. 90
 
 Financement des logements collectifs
 
@@ -1895,20 +2235,39 @@ Art. 91
 
 Autres contributions
 
-1 La Confédération peut encourager la mise sur pied de programmes d’occupation et
-
-de formation d’utilité publique.
-2 Elle peut rembourser aux cantons les bourses de formation ou de perfectionnement
-
-professionnels.
+1 et 2 ...98
+2bis La Confédération verse aux cantons une contribution forfaitaire pour les frais
+administratifs occasionnés par les requérants d’asile et les personnes à protéger qui
+ne sont pas titulaires d’une autorisation de séjour.99
 3 Elle peut verser des subventions à des institutions qui prennent en charge des per-
 
 sonnes traumatisées séjournant en Suisse sur la base de la présente loi.
-4 Elle peut verser des subventions pour favoriser l’intégration sociale, profession-
+97
+98
+99
 
-nelle et culturelle des réfugiés et des personnes à protéger ayant droit à une autorisation de séjour; en règle générale, elle ne le fera que si les cantons, les communes ou
-des tiers participent de manière adéquate à la couverture des frais.
-5 Elle peut verser aux cantons une subvention destinée aux primes de caisse-maladie.
+32
+
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+Abrogés par le ch. I de la LF du 16 déc. 2005, avec effet au 1er janv. 2008
+(RO 2006 4745, 2007 5573; FF 2002 6359).
+Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2008
+(RO 2006 4745, 2007 5573; FF 2002 6359).
+
+142.31
+
+Loi sur l’asile
+
+4 Elle peut octroyer des contributions destinées à favoriser l’intégration sociale,
+
+professionnelle et culturelle des réfugiés, des personnes à protéger titulaires d’une
+autorisation de séjour et des personnes admises provisoirement; en règle générale,
+ces contributions ne sont versées que si les cantons, les communes ou des tiers
+participent aux coûts de manière appropriée. La coordination et le financement des
+activités liées à ces projets peuvent être confiés à des tiers dans le cadre d’un mandat
+de prestations.100
+5 ...101
 6 Elle rembourse aux cantons les frais de personnel qu’ils encourent lors de la prépa-
 
 ration des décisions visée à l’art. 31.
@@ -1927,49 +2286,71 @@ Frais d’entrée et de départ
 giés et de personnes à protéger.
 2 Si ces personnes sont indigentes, elle prend à sa charge les frais de départ des
 
-requérants, des personnes dont la demande d’asile a été rejetée ou qui l’ont retirée et
-des personnes renvoyées après la levée de la protection provisoire.
+requérants, des personnes dont la demande d’asile a été rejetée ou a fait l’objet d’une
+décision de non-entrée en matière ou qui l’ont retirée ainsi que des personnes renvoyées après la levée de la protection provisoire.102
 3 Elle peut verser aux cantons des subventions pour les frais qui sont en rapport
 
 direct avec l’organisation du départ.
 4 Le Conseil fédéral fixe les conditions et règle la procédure de versement et de
 
 décompte des subventions. Si possible, il fixe des forfaits.
+Art. 93103
 
-28
-
-142.31
-
-Loi sur l’asile
-
-Art. 93
-
-Aide au retour et réintégration
+Aide au retour et prévention de la migration irrégulière
 
 1 La Confédération fournit une aide au retour. A cette fin, elle peut prévoir les mesu-
 
 res suivantes:
 a.
 
-le financement intégral ou partiel de projets, en Suisse, visant à maintenir
-l’aptitude des intéressés au retour;
+le financement partiel ou intégral de services-conseils en vue du retour;
 
 b.
 
-le financement intégral ou partiel de projets, dans l’Etat d’origine ou de provenance des intéressés ou dans un Etat tiers, visant à faciliter leur retour et
-leur réintégration;
+le financement partiel ou intégral de projets, en Suisse, visant à maintenir
+l’aptitude des intéressés au retour;
+
+100
+
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+101 Abrogé par le ch. I de la LF du 16 déc. 2005, avec effet au 1er janv. 2008
+(RO 2006 4745, 2007 5573; FF 2002 6359).
+102 Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+103 Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+
+33
+
+142.31
+
+Droit de cité. Etablissement. Séjour
 
 c.
 
-l’octroi, dans certains cas, d’une aide financière destinée à faciliter l’intégration des intéressés ou à assurer des soins médicaux dans leur Etat d’origine
-ou de provenance ou dans un Etat tiers.
+le financement partiel ou intégral de programmes réalisés dans l’Etat
+d’origine ou de provenance des intéressés ou dans un Etat tiers et visant à faciliter et à mener à bien leur retour, leur rapatriement et leur réintégration
+(programmes à l’étranger);
 
-2 Dans le cadre de l’aide au retour et de la réintégration, la Confédération peut colla-
+d.
 
-borer avec des organisations internationales et instituer un bureau de coordination.
-3 Le Conseil fédéral fixe les conditions et règle la procédure de versement et de
+l’octroi, selon le cas, d’une aide financière destinée à faciliter l’intégration
+des intéressés ou à leur procurer, durant une période limitée des soins médicaux dans leur Etat d’origine ou de provenance ou dans un Etat tiers.
 
-décompte des subventions.
+2 Les
+
+programmes à l’étranger peuvent également viser à prévenir la migration
+irrégulière. Les programmes visant à prévenir la migration irrégulière sont ceux qui
+contribuent à réduire à court terme le risque d’une migration primaire ou secondaire
+en Suisse.
+
+3 Dans le cadre de l’aide au retour, la Confédération peut collaborer avec des orga-
+
+nisations internationales et instituer un bureau de coordination.
+4 Le Conseil fédéral fixe les conditions et règle la procédure de versement et de
+
+décompte des contributions.
 Art. 94
 
 Subventions aux œuvres d’entraide
@@ -1984,34 +2365,34 @@ ticipation à l’audition prévue à l’art. 30.
 
 Conseil fédéral fixe le montant des subventions prévues à l’al. 1 et de
 l’indemnité forfaitaire mentionnée à l’al. 2.
-Art. 95
+Art. 95104
 
 Surveillance
 
 1 La Confédération vérifie que ses contributions sont utilisées conformément à la
 
-législation sur les subventions et que les décomptes sont établis correctement. Elle
-peut aussi confier cette tâche à des tiers.
-2 Sur demande, les bénéficiaires de subventions fédérales fournissent aux organes
+législation sur les subventions, qu’elles permettent d’atteindre le but dans lequel
+elles ont été allouées et que les décomptes sont établis correctement. Elle peut également confier cette tâche à des tiers et faire appel aux contrôles cantonaux des
+finances.
+2 Les bénéficiaires de contributions fédérales sont tenus d’assurer la transparence de
 
-chargés de la surveillance financière les dossiers et les pièces comptables nécessaires
-ainsi que les renseignements requis et leur donnent accès à leurs documents sur
-place. Les violations de cette obligation sont sanctionnées par l’art. 40 de la loi fédérale du 5 octobre 1990 sur les subventions47.
-3 Le Contrôle fédéral des finances exerce sa surveillance sur les questions financiè-
+leur organisation et de fournir toutes les données, y compris les chiffres-clé relatifs à
+leurs dépenses et à leurs recettes dans le domaine de l’asile.
+3 Le Contrôle fédéral des finances, l’office et les contrôles cantonaux des finances
 
-res liées à l’asile conformément à la loi du 28 juin 1967 sur le Contrôle des finances48. Il peut aussi effectuer des contrôles sur place.
+exercent leur surveillance sur la gestion financière conformément aux dispositions
+applicables. Ils déterminent la marche à suivre, coordonnent leurs activités et échangent les informations qu’ils détiennent.
 
-47
-48
+104
 
-RS 616.1
-RS 614.0
+34
 
-29
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
 
 142.31
 
-Droit de cité. Etablissement. Séjour
+Loi sur l’asile
 
 Chapitre 7
 
@@ -2021,10 +2402,16 @@ Art. 96
 
 Traitement de données personnelles
 
-Dans la mesure où l’accomplissement de leur mandat légal l’exige, l’office, les autorités de recours et les organisations privées chargées de tâches en vertu de la présente loi peuvent traiter ou faire traiter des données personnelles relatives à un
+1 Dans la mesure où l’accomplissement de leur mandat légal l’exige, l’office, les
+
+autorités de recours et les organisations privées chargées de tâches en vertu de la
+présente loi peuvent traiter ou faire traiter des données personnelles relatives à un
 requérant ou à une personne à protéger et à leurs proches, y compris des données
 sensibles ou des profils de la personnalité, tels qu’ils sont définis à l’art. 3, let. c et d,
-de la loi fédérale du 19 juin 1992 sur la protection des données49.
+de la loi fédérale du 19 juin 1992 sur la protection des données105.
+2 Les données nécessaires à la lutte contre le travail au noir peuvent être communiquées par les autorités visées à l’al. 1 conformément aux art. 11 et 12 de la loi du
+17 juin 2005 sur le travail au noir106.107
+
 Art. 97
 
 Communication de données personnelles à l’Etat d’origine
@@ -2035,30 +2422,70 @@ ou de provenance
 personnelles relatives à un requérant, un réfugié reconnu ou une personne à protéger
 lorsque cette communication mettrait en danger l’intéressé ou ses proches. De
 même, il est interdit de divulguer des informations se rapportant à une demande
-d’asile. 50
+d’asile.108
 2 L’autorité chargée d’organiser le départ de la personne concernée peut prendre
 
 contact avec son Etat d’origine ou de provenance afin de se procurer les documents
 de voyage nécessaires à l’exécution du renvoi si la qualité de réfugié n’a pas été
-reconnue en première instance.51
+reconnue en première instance.109
 3 En vue de l’exécution du renvoi dans l’Etat d’origine ou de provenance, l’autorité
 
-chargée de l’organisation du départ peut communiquer aux autorités étrangères les
-données suivantes:
+chargée d’organiser le départ peut communiquer aux autorités étrangères les données
+suivantes:
 a.
 
-les nom, prénoms, noms d’emprunt, date de naissance, sexe, nationalité,
-noms et prénoms des parents et dernière adresse connue dans l’Etat d’origine
-ou de provenance de la personne concernée;
+données personnelles (nom, prénom, noms d’emprunt, date et lieu de naissance, sexe, nationalité, dernière adresse connue dans l’Etat d’origine ou de
+provenance) de la personne concernée et, pour autant qu’elles soient nécessaires à son identification, les données personnelles de ses proches;
 
 b.
 
-le cas échéant, ses empreintes digitales et photographies;
+indications relatives au passeport ou à d’autres pièces d’identité;
 
 c.
 
-des indications sur son état de santé, à condition que cette mesure soit dans
-l’intérêt de la personne concernée.
+empreintes digitales, photographies et autres données biométriques éventuelles;
+
+105
+106
+107
+
+RS 235.1
+RS 822.41
+Introduit par le ch. 2 de l’annexe à la loi du 17 juin 2005 sur le travail au noir,
+en vigueur depuis le 1er janv. 2008 (RS 822.41).
+108 Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2007 (RO 2006 4745 4767; FF 2002 6359).
+109 Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2007 (RO 2006 4745 4767; FF 2002 6359).
+
+35
+
+142.31
+
+Droit de cité. Etablissement. Séjour
+
+d.
+
+données concernant d’autres documents permettant d’identifier la personne
+concernée;
+
+e.
+
+indications sur l’état de santé de la personne, à condition que cela soit dans
+son intérêt;
+
+f.
+
+toute autre donnée nécessaire pour garantir l’entrée de la personne concernée
+dans l’Etat de destination et pour assurer la sécurité des agents d’escorte;
+
+g.
+
+indications sur des procédures pénales pour autant que, dans le cas d’espèce,
+la procédure de réadmission et le maintien de la sécurité et de l’ordre publics
+dans l’Etat d’origine l’exigent et qu’il n’en découle aucun danger pour la
+personne concernée; l’art. 2 de la loi du 20 mars 1981 sur l’entraide pénale
+internationale110 est applicable par analogie.111
 
 Art. 98
 
@@ -2071,27 +2498,17 @@ autorisés à communiquer des données personnelles aux autorités étrangères 
 organisations internationales chargées de tâches dans ce cadre, pour autant que l’Etat
 ou l’organisation internationale en question garantisse une protection équivalente
 des données transmises.
-49
-50
-51
-
-30
-
-RS 235.1
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
-1er janv. 2007 (RO 2006 4745 4767; FF 2002 6359).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
-1er janv. 2007 (RO 2006 4745 4767; FF 2002 6359).
-
-142.31
-
-Loi sur l’asile
-
 2 Les données personnelles suivantes peuvent être communiquées:
+
+110
+111
+
+36
 
 a.
 
-identité (nom, prénoms, noms d’emprunt, date de naissance, sexe, nationalité) de la personne concernée et, si nécessaire, de ses proches;
+données personnelles (nom, prénom, noms d’emprunt, date et lieu de naissance, sexe, nationalité, dernière adresse connue dans l’Etat d’origine ou de
+provenance) de la personne concernée et, pour autant qu’elles soient nécessaires à son identification, les données personnelles de ses proches;
 
 b.
 
@@ -2099,20 +2516,63 @@ indications relatives au passeport ou à d’autres pièces d’identité;
 
 c.
 
-autres données permettant d’établir l’identité d’une personne;
+empreintes digitales, photographies et autres données biométriques éventuelles;
 
 d.
 
-indications sur ses lieux de séjour et les itinéraires empruntés;
+données concernant d’autres documents permettant d’identifier la personne
+concernée;
 
 e.
 
-indications sur les autorisations de résidence et les visas accordés;
+indications sur l’état de santé de la personne, à condition que cela soit dans
+son intérêt;
 
 f.
 
-indications sur le dépôt éventuel d’une demande d’asile (lieu et date du dépôt, stade de la procédure, indications sommaires sur la teneur d’une éventuelle décision).
+toute autre donnée nécessaire pour garantir l’entrée de la personne dans
+l’Etat de destination et pour assurer la sécurité des agents d’escorte;
 
+g.
+
+indications relatives aux itinéraires empruntés par la personne, ainsi qu’à ses
+lieux de séjour;
+
+h.
+
+indications relatives aux autorisations de résidence et aux visas accordés;
+
+RS 351.1
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+
+142.31
+
+Loi sur l’asile
+
+i.
+
+indications relatives à une demande d’asile (lieu et date du dépôt, état de la
+procédure, indications sommaires sur la teneur d’une éventuelle décision).112
+
+Art. 98a113
+
+Coopération avec les autorités de poursuite
+
+L’office ou le Tribunal administratif fédéral transmet aux autorités de poursuite
+pénale compétentes les informations et les moyens de preuve concernant le requérant fortement soupçonné d’avoir enfreint le droit international public, notamment
+en commettant un crime contre la paix, un crime de guerre ou un crime contre
+l’humanité, en participant à un génocide ou en pratiquant la torture.
+Art. 98b114
+
+Données biométriques
+
+1 Les autorités compétentes peuvent traiter les données biométriques d’un requérant
+
+d’asile ou d’une personne à protéger afin d’établir son identité.
+2 Le Conseil fédéral fixe les données biométriques qui peuvent être relevées et en
+
+réglemente l’accès.
 Art. 99
 
 Empreintes digitales et photographies
@@ -2124,16 +2584,46 @@ d’asile ou personne à protéger. Le Conseil fédéral règle les exceptions.
 
 2 Les empreintes digitales et les photographies sont enregistrées dans une banque de
 
-données sans mention de l’identité de la personne concernée.
-3 Le département compare les nouvelles empreintes digitales aux empreintes déjà
+données gérée par l’Office fédéral de la police et l’office, sans mention des données
+personnelles de l’intéressé.115
+3 Les empreintes digitales relevées sont comparées avec celles qui ont été enregis-
 
-enregistrées par lui-même et par l’Office fédéral de la police.
-4 S’il constate une concordance entre les empreintes enregistrées par l’office et cel-
+trées par l’Office fédéral de la police.116
+4 Si l’Office fédéral de la police constate que de nouvelles empreintes digitales
 
-les enregistrées par l’Office fédéral de la police, le département en informe les deux
-offices, ainsi que les autorités cantonales de police concernées, en indiquant l’identité de l’intéressé (nom, prénom, nom d’emprunt, date de naissance, sexe et numéro
-de référence). En outre, s’il s’agit de données saisies par la police, la date, le lieu et
-le motif de l’examen dactyloscopique sont indiqués sous forme de code.
+concordent avec des empreintes précédemment enregistrées, il en informe l’office et
+les autorités de police cantonale concernées, ainsi que le Corps des gardes-frontière
+en mentionnant les données personnelles de l’intéressé (nom, prénom, noms
+d’emprunt, date de naissance, sexe, numéro de référence, numéro personnel, nationalité, numéro de contrôle du processus et canton auquel il a été attribué). S’il s’agit
+
+112
+113
+
+114
+115
+116
+
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 5599 2007 5573, 2007 5573; FF 2006 7351).
+Introduit par le ch. I 3 de l’O de l’Ass. fed. du 20 déc. 2006 concernant l’adaptation
+d’actes législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi sur le
+Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2008 (RO 2006 4745,
+2007 5573; FF 2002 6359).
+Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2008
+(RO 2006 4745, 2007 5573; FF 2002 6359).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+
+37
+
+142.31
+
+Droit de cité. Etablissement. Séjour
+
+de données saisies par la police, il indique en outre, sous forme codée, la date, le lieu
+et le motif de l’examen dactyloscopique.117
 5 L’office utilise ces données afin de:
 
 a.
@@ -2160,18 +2650,7 @@ faciliter l’assistance administrative entre l’office et les autorités de po
 6 Il est interdit de communiquer à l’étranger les données personnelles transmises en
 
 vertu de l’al. 4 sans l’accord du maître du fichier. L’art. 6, al. 1, de la loi fédérale du
-19 juin 1992 sur la protection des données52 s’applique par analogie.
-
-52
-
-RS 235.1
-
-31
-
-142.31
-
-Droit de cité. Etablissement. Séjour
-
+19 juin 1992 sur la protection des données118 s’applique par analogie.
 7 Les données sont détruites:
 
 a.
@@ -2182,12 +2661,8 @@ b.
 
 dix ans au plus tard après le rejet passé en force, après le retrait ou le classement d’une demande d’asile ou après une décision de non-entrée en matière;
 
-c.
-
-pour les personnes à protéger, dix ans au plus tard après leur entrée en
-Suisse.
-
-Art. 10053
+c.119 pour les personnes à protéger, dix ans au plus tard après la levée de la protection provisoire.
+Art. 100120
 
 Système d’information
 
@@ -2197,7 +2672,36 @@ les recours déposés auprès d’elles, de contrôler les affaires et d’étab
 2 Ce système peut contenir des données sensibles et des profils de la personnalité
 
 pour autant que l’accomplissement des tâches prévues par la loi en dépende.
-Art. 10154
+2bis Les données incorrectes doivent être corrigées d’office. La personne qui est à
+
+l’origine de ces erreurs parce qu’elle a manqué à son obligation de collaborer peut se
+voir imputer les frais découlant de la correction.121
+
+117
+118
+119
+120
+
+121
+
+38
+
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+RS 235.1
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+Nouvelle teneur selon l’art. 18 ch. 2 de la LF du 20 juin 2003 sur le système
+d’information commun au domaine des étrangers et de l’asile, en vigueur depuis le
+29 mai 2006 (RS 142.51).
+Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2008
+(RO 2006 4745, 2007 5573; FF 2002 6359).
+
+142.31
+
+Loi sur l’asile
+
+Art. 101122
 
 Système de gestion électronique des dossiers personnels et
 de la documentation
@@ -2213,36 +2717,11 @@ Système d’information et de documentation
 
 tème d’information et de documentation automatisé. Ce système contient des informations et des documents provenant de différentes banques de données et concernant les tâches de l’office et du Tribunal administratif fédéral. Si nécessaire, les
 données personnelles figurant dans les textes peuvent également être saisies, notamment les renseignements sur l’identité d’une personne, les données sensibles et
-les profils de la personnalité.55
+les profils de la personnalité.123
 2 Seuls les collaborateurs de l’office et du Tribunal administratif fédéral ont accès
 
 aux banques de données qui contiennent des données sensibles et des profils de la
-personnalité.56
-
-53
-
-54
-
-55
-56
-
-32
-
-Nouvelle teneur selon l’art. 18 ch. 2 de la LF du 20 juin 2003 sur le système
-d’information commun au domaine des étrangers et de l’asile, en vigueur depuis le
-29 mai 2006 (RS 142.51).
-Nouvelle teneur selon l’art. 18 ch. 2 de la LF du 20 juin 2003 sur le système
-d’information commun au domaine des étrangers et de l’asile, en vigueur depuis le
-29 mai 2006 (RS 142.51).
-Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-
-142.31
-
-Loi sur l’asile
-
+personnalité.124
 3 L’accès, par une procédure d’appel, aux banques de données qui contiennent sur-
 
 tout des informations techniques provenant de sources publiques peut être accordé,
@@ -2250,6 +2729,32 @@ sur demande, à des utilisateurs externes.
 4 Le Conseil fédéral règle les modalités, notamment l’accès au système et la protec-
 
 tion des données personnelles qui y sont enregistrées.
+Art. 102a125
+
+Statistiques sur les bénéficiaires de l’aide sociale
+
+Afin que l’office puisse gérer les indemnités versées aux cantons, l’Office fédéral de
+la statistique lui transmet régulièrement des données anonymes et agrégées relatives
+aux personnes soumises à la législation sur l’asile qui touchent des prestations d’aide
+sociale.
+
+122
+
+Nouvelle teneur selon l’art. 18 ch. 2 de la LF du 20 juin 2003 sur le système
+d’information commun au domaine des étrangers et de l’asile, en vigueur depuis le
+29 mai 2006 (RS 142.51).
+123 Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+124 Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+125 Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2008
+(RO 2006 4745, 2007 5573; FF 2002 6359).
+
+39
+
+142.31
+
+Droit de cité. Etablissement. Séjour
 
 Chapitre 8
 Section 1
@@ -2270,18 +2775,14 @@ Section 2
 
 Procédure de recours au niveau fédéral
 
-Art. 10457
-Art. 10558
+Art. 104126
+Art. 105127
 
-Recours au Tribunal administratif fédéral
+Recours contre les décisions de l’office
 
-1 Les décisions de l’office peuvent faire l’objet d’un recours devant le Tribunal
-
-administratif fédéral conformément à la loi du 17 juin 2005 sur le Tribunal administratif fédéral59. Celui-ci statue de manière définitive.
-2 Le canton a qualité pour recourir lorsque l’office n’a pas donné suite à une de-
-
-mande faite en vertu de l’art. 44, al. 5.
-Art. 10660
+Le recours contre les décisions de l’office est régi par la loi du 17 juin 2005 sur le
+Tribunal administratif fédéral128.
+Art. 106129
 
 Motifs de recours
 
@@ -2289,27 +2790,8 @@ Motifs de recours
 
 a.
 
-57
-58
-59
-60
-
 violation du droit fédéral, notamment pour abus ou excès dans l’exercice du
 pouvoir d’appréciation;
-
-Abrogé par le ch. 4 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
-Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-RS 173.32
-Nouvelle teneur selon le ch. I 2 de l'O de l'Ass. féd. du 20 déc. 2006 concernant l'adaptation d'actes législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi sur le
-Tribunal administratif fédéral (RO 2006 5599; FF 2006 7351).
-
-33
-
-142.31
-
-Droit de cité. Etablissement. Séjour
 
 b.
 
@@ -2325,12 +2807,38 @@ Art. 107
 
 Décisions incidentes susceptibles de recours
 
-1 Les décisions incidentes prises en application de l’art. 10,
+1 Les décisions incidentes prises en application de l’art. 10, al. 1 à 3, et des art. 18
 
-al. 1 à 3, et des art. 18 à
-48 de la présente loi, ainsi que de l’art. 22a de la LSEE61, ne peuvent être contestées
-que dans le cadre d’un recours contre la décision finale. Le recours contre les décisions prises en application de l’art. 27, al. 3, est réservé.
+à 48 de la présente loi, ainsi que de l’art. 71 LEtr130, ne peuvent être contestées que
 
+126
+127
+
+128
+129
+
+130
+
+40
+
+Abrogé par le ch. 4 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+Nouvelle teneur selon le ch. I 3 de l’O de l’Ass. fed. du 20 déc. 2006 concernant
+l’adaptation d’actes législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi
+sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2008 (RO 2006 4745,
+2007 5573; FF 2002 6359).
+RS 173.32; RO 2006 2197
+Nouvelle teneur selon le ch. I 2 de l’O de l’Ass. féd. du 20 déc. 2006 concernant
+l’adaptation d’actes législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi
+sur le Tribunal administratif fédéral (RO 2006 5599; FF 2006 7351).
+RS 142.20
+
+142.31
+
+Loi sur l’asile
+
+dans le cadre d’un recours contre la décision finale. Le recours contre les décisions
+prises en application de l’art. 27, al. 3, est réservé.131
 2 Peuvent en outre être contestées par la voie d’un recours distinct si elles risquent
 
 d’entraîner un préjudice irréparable:
@@ -2343,84 +2851,127 @@ b.
 les décisions qui entraînent une suspension de la procédure, à l’exception des
 décisions prévues à l’art. 69, al. 3.
 
-3 Peuvent également être contestées par la voie d’un recours distinct les décisions
+3 ... 132
 
-relatives au refus provisoire de l’entrée en Suisse et à l’assignation d’un lieu de
-séjour à l’aéroport (art. 22, al. 1 et 2).
-Art. 108
+Art. 108133
 
-Examen de la décision relative au refus de l’entrée en Suisse et
-à l’assignation de l’aéroport comme lieu de séjour
+Délais de recours
 
-1 Le requérant d’asile peut déposer un recours contre la décision relative au refus
+1 Le délai de recours commence à courir dès la notification de la décision; il est de
 
-provisoire de l’entrée en Suisse et à l’assignation de l’aéroport comme lieu de séjour
-(art. 22, al. 1 et 2) jusqu’au moment de la notification du renvoi et conformément à
-l’art. 23, al. 1 et 3.
-2 Le Tribunal administratif fédéral se prononce sur le recours, en règle générale sur
+30 jours pour les décisions et de dix jours pour les décisions incidentes.
+2 Le délai de recours contre les décisions de non-entrée en matière et contre les
 
-la base du dossier, dans les 48 heures.62
-Art. 108a63
+décisions prises en vertu de l’art. 23, al. 1, est de cinq jours ouvrables.
+3 Le refus de l’entrée en Suisse prononcé en vertu de l’art. 22, al. 2, peut faire l’objet
 
-Délai de recours contre une décision de non-entrée en matière
+d’un recours tant que la décision prise en vertu de l’art. 23, al. 1, n’a pas été notifiée.
+4 L’examen de la légalité et de l’adéquation de l’assignation d’un lieu de séjour à
 
-Le délai de recours contre une décision de non-entrée en matière prise en vertu des
-art. 32 à 34 est de cinq jours ouvrables.
+l’aéroport ou d’un autre lieu approprié conformément à l’art. 22, al. 3 et 4, et de la
+détention prononcée en vertu de l’art. 76, al. 1, let. b, ch. 5, LEtr134 peut être demandé en tout temps au moyen d’un recours.
+5 Toute pièce transmise par télécopie est considérée comme ayant été valablement
 
-61
-62
-63
+déposée si elle parvient au Tribunal administratif fédéral dans les délais et que
+l’original signé lui parvient conformément aux règles prévues à l’art. 52, al. 2 et 3,
+de la loi fédérale du 20 décembre 1968 sur la procédure administrative135.136
 
-34
+131
+132
+133
+134
+135
+136
 
+Nouvelle teneur selon le ch. II 1 de l’annexe à la LF du 16 déc. 2005 sur les étrangers,
+en vigueur depuis le 1er janv. 2008 (RS 142.20).
+Abrogé par le ch. I de la LF du 16 déc. 2005, avec effet au 1er janv. 2008
+(RO 2006 4745, 2007 5573; FF 2002 6359).
+Nouvelle teneur selon les ch. I et IV 1 de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
 RS 142.20
-Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-Introduit par le ch. I 2 de la LF du 19 déc. 2003 sur le programme d’allégement
-budgétaire 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1633 1647;
-FF 2003 5091).
+RS 172.021
+Nouvelle teneur selon le ch. I 3 de l’O de l’Ass. fed. du 20 déc. 2006 concernant
+l’adaptation d’actes législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi
+sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2008 (RO 2006 4745,
+2007 5573; FF 2002 6359).
+
+41
 
 142.31
 
-Loi sur l’asile
+Droit de cité. Etablissement. Séjour
 
-Art. 10964
+Art. 108a137
+Art. 109138
 
-Délai de traitement des recours contre les décisions de non-entrée
-en matière
+Délais de traitement des recours
 
-1 Le Tribunal administratif fédéral tranche en règle générale dans un délai de six
+1 En règle générale, le Tribunal administratif fédéral statue dans un délai de six
 
-semaines les recours déposés contre les décisions prises en vertu des art. 32 à 35 et
-40, al. 1.
-2 S’il est renoncé à un échange d’écritures et si aucun autre acte de procédure n’est
+semaines sur les recours déposés contre les décisions prises en vertu des art. 32 à
+35a et 40, al. 1.
+2 S’il est renoncé à un échange d’écritures et qu’il n’est pas nécessaire de procéder à
 
-nécessaire, le Tribunal administratif fédéral statue dans un délai de cinq jours ouvrables sur les recours déposés contre les décisions prises en vertu des art. 32 à 34.
+d’autres actes de procédure, le Tribunal administratif fédéral statue dans les cinq
+jours ouvrables sur les recours déposés contre des décisions prises en vertu des
+art. 23, al. 1, et 32 à 35a.
+3 Le Tribunal administratif fédéral statue sans délai, et en règle générale sur dossier,
+sur les recours contre les décisions prises en vertu de l’art. 22, al. 2 à 4, et en vertu
+de l’art. 76, al. 1, let. b, ch. 5, LEtr139.
+4 Le Tribunal administratif fédéral statue en règle générale dans les deux mois sur
+
+les recours déposés contre des décisions matérielles lorsque d’autres investigations
+au sens de l’art. 41 sont nécessaires.
 Art. 110
 
 Délais de procédure
 
-1 Un délai supplémentaire de sept jours est imparti pour régulariser un recours; il est
+1 Le délai supplémentaire accordé pour régulariser un recours est de sept jours; il est
 
-de trois jours pour les recours contre les décisions au sens des art. 32 à 34.65
+de trois jours pour le recours déposé contre une décision de non-entrée en matière ou
+contre une décision rendue en vertu de l’art. 23, al. 1.140
 2 Le délai imparti pour fournir des moyens de preuve est de sept jours si ces moyens
 
 sont en Suisse et de 30 jours s’ils sont à l’étranger. Les expertises doivent être fournies dans un délai de 30 jours.
 3 Un délai supplémentaire peut être accordé si le recourant ou son mandataire ont été
 
 empêchés d’agir dans le délai imparti, notamment pour cause de maladie ou d’accident.
-4 Dans les procédures prévues à l’art. 108, les délais sont de 24 heures.
+4 Le délai est de deux jours ouvrables au plus pour les procédures concernant:
 
-Art. 111
+a.
 
-Procédure simplifiée
+137
 
-1 Lorsqu’un recours est manifestement infondé ou qu’il s’agit d’un recours visé à
+le refus de l’entrée en Suisse et l’assignation d’un lieu de séjour dans le
+cadre de la procédure à l’aéroport prévus à l’art. 22, al. 2 à 4;
 
-l’art. 108 ou d’un recours contre une décision prise en vertu de l’art. 23, il peut être
-renoncé à l’échange d’écritures.66
-2 Les juges statuent en qualité de juge unique en cas de:
+Introduit par le ch. I 2 de la LF du 19 déc. 2003 sur le programme d’allégement
+budgétaire 2003 (RO 2004 1633; FF 2003 5091). Abrogé par le ch. I de la LF du
+16 déc. 2005, avec effet au 1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+138 Nouvelle teneur selon le ch. I 3 de l’O de l’Ass. fed. du 20 déc. 2006 concernant
+l’adaptation d’actes législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi
+sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2008 (RO 2006 4745,
+2007 5573; FF 2002 6359).
+139 RS 142.20
+140 Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
 
+42
+
+142.31
+
+Loi sur l’asile
+
+b.
+
+la mise en détention conformément à l’art. 76, al. 1, let. b, ch. 5, LEtr141.142
+
+Art. 111143
+
+Compétences du juge unique
+
+Un juge unique statue dans les cas suivants:
 a.
 
 classement de recours devenus sans objet;
@@ -2432,45 +2983,31 @@ non-entrée en matière sur des recours manifestement irrecevables;
 c.
 
 décision relative au refus provisoire de l’entrée en Suisse et à l’assignation
-d’un lieu de séjour à l’aéroport.
+d’un lieu de séjour à l’aéroport;
 
-3 Le prononcé sur recours n’est motivé que sommairement.
+d.
 
-64
-65
+mise en détention au sens de l’art. 76, al. 1, let. b, ch. 5, LEtr144;
 
-66
+e.
 
-Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2003 sur le programme d’allégement
-budgétaire 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1633 1647;
-FF 2003 5091).
-Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+recours manifestement fondés ou infondés, à condition qu’un second juge
+donne son accord.
 
-35
+Art. 111a145
 
-142.31
-Art. 112
+Procédure et décision
 
-Droit de cité. Etablissement. Séjour
+1 Le Tribunal administratif fédéral peut renoncer à un échange d’écritures.146
+2 Le prononcé sur recours au sens de l’art. 111 n’est motivé que sommairement.
 
-Effet suspensif et exécution immédiate
+Art. 112147
 
-1 Si l’exécution immédiate du renvoi a été ordonnée conformément à l’art. 23, al. 2,
+Effets d’une voie de droit extraordinaire
 
-ou à l’art. 42, al. 3, la personne concernée peut déposer auprès du Tribunal administratif fédéral, dans les 24 heures, une demande en restitution de l’effet suspensif. Il
-doit être informé de ses droits.67
-2 Le Tribunal administratif fédéral doit traiter dans les 48 heures les demandes en
-
-restitution de l’effet suspensif.68
-3 Le recourant peut être arrêté par l’autorité compétente jusqu’à ce qu’une décision
-
-soit prise au sujet de sa demande, mais pas plus de 72 heures.
-4 L’usage d’une voie de droit extraordinaire ou d’un moyen de recours ne suspend
-
-pas l’exécution, sauf si l’autorité compétente pour les traiter en décide autrement.
+Le recours à des voies et à des moyens de droit extraordinaires ne suspend pas
+l’exécution du renvoi à moins que l’autorité compétente pour le traitement de la
+demande n’en décide autrement.
 
 Chapitre 9
 
@@ -2482,6 +3019,39 @@ Collaboration internationale
 
 La Confédération participe à l’harmonisation de la politique européenne à l’égard
 des réfugiés au niveau international et aux efforts entrepris à l’étranger pour résoudre les problèmes relatifs aux réfugiés. Elle soutient l’activité d’œuvres d’entraide
+141
+142
+
+143
+144
+145
+146
+
+147
+
+FF 2005 6885
+Nouvelle teneur selon le ch. I 3 et II de l’O de l’Ass. fed. du 20 déc. 2006 concernant
+l’adaptation d’actes législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi
+sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2008 (RO 2006 4745,
+2007 5573; FF 2002 6359).
+Nouvelle teneur selon les ch. I et IV 1 de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+RS 142.20
+Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2008
+(RO 2006 4745, 2007 5573; FF 2002 6359).
+Nouvelle teneur selon le ch. I 3 de l’O de l’Ass. fed. du 20 déc. 2006 concernant
+l’adaptation d’actes législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi
+sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2008 (RO 2006 4745,
+2007 5573; FF 2002 6359).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+
+43
+
+142.31
+
+Droit de cité. Etablissement. Séjour
+
 internationales. Elle collabore notamment avec le Haut Commissariat des Nations
 Unies pour les réfugiés.
 Art. 114
@@ -2491,49 +3061,30 @@ Commission consultative
 Le Conseil fédéral institue une commission consultative pour les questions relatives
 aux réfugiés.
 
-Chapitre 10 Dispositions pénales69 concernant le chap. 5, section 2
-Art. 115
+Chapitre 10 Dispositions pénales concernant le chap. 5, section 2
+Art. 115148
 
 Délits
 
-Sera puni de l’emprisonnement jusqu’à six mois ou de l’amende jusqu’à 20 000
-francs, pour autant qu’il ne s’agisse pas d’un crime ou d’un délit pour lequel le code
-pénal70 prévoit une peine plus sévère, celui qui:
-
-67
-68
-69
-
-70
-
-36
-
-Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
-selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
-de la LF du 13 déc. 2002 (RO 2006 3459).
-RS 311.0
-
-142.31
-
-Loi sur l’asile
-
+Est puni d’une peine pécuniaire de 180 jours-amende au plus, pour autant qu’il ne
+s’agisse pas d’un crime ou d’un délit pour lequel le code pénal149 prévoit une peine
+plus sévère, quiconque:
 a.
 
-aura obtenu abusivement un avantage pécuniaire pour lui-même ou pour autrui, sur la base de la présente loi, en faisant des déclarations inexactes ou incomplètes ou de toute autre manière;
+obtient abusivement un avantage pécuniaire pour lui-même ou pour autrui,
+sur la base de la présente loi, en faisant des déclarations inexactes ou
+incomplètes ou de toute autre manière;
 
 b.
 
-se sera soustrait totalement ou en partie à l’obligation de fournir des sûretés
-conformément à l’art. 86, en faisant des déclarations inexactes ou incomplètes ou de toute autre manière;
+se soustrait totalement ou en partie à l’obligation de s’acquitter de la taxe
+spéciale au sens de l’art. 86, en faisant des déclarations inexactes ou
+incomplètes ou de toute autre manière;
 
 c.
 
-en tant qu’employeur, aura déduit des sûretés du salaire d’un employé sans
-les avoir utilisées aux fins prévues.
+en tant qu’employeur, déduit des taxes spéciales du salaire d’un employé
+sans les utiliser aux fins prévues.
 
 Art. 116
 
@@ -2547,7 +3098,33 @@ inexactes ou en refusant de donner un renseignement;
 
 b.
 
-se sera opposé à un contrôle ordonné par l’autorité compétente ou l’aura empêché de toute autre manière.
+se sera opposé à un contrôle ordonné par l’autorité compétente ou l’aura
+empêché de toute autre manière.
+
+Art. 116a150
+
+Amendes d’ordre
+
+1 Celui qui aura enfreint les modalités de paiement prévues à l’art. 86, al. 4, pourra,
+
+après avoir été sommé de s’exécuter, être puni d’une amende d’ordre de 1000 francs
+au plus. En cas de récidive dans les deux ans, une amende d’ordre de 5000 francs au
+plus pourra lui être infligée.
+2 L’office est compétent pour infliger une amende d’ordre.
+
+148
+
+Nouvelle teneur selon l'art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+149 RS 311.0
+150 Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2008
+(RO 2006 4745, 2007 5573; FF 2002 6359).
+
+44
+
+142.31
+
+Loi sur l’asile
 
 Art. 117
 
@@ -2555,7 +3132,7 @@ Délits et contraventions commis dans une entreprise
 
 Les délits et les contraventions commis dans la gestion d’une personne morale,
 d’une société de personnes ou d’une entreprise individuelle, ou encore dans la gestion d’une collectivité ou institution de droit public, sont régis par les art. 6 et 7 de la
-loi fédérale du 22 mars 1974 sur le droit pénal administratif71.
+loi fédérale du 22 mars 1974 sur le droit pénal administratif151.
 Art. 118
 
 Poursuite pénale
@@ -2575,25 +3152,12 @@ Abrogation du droit en vigueur
 Sont abrogés:
 a.
 
-71
-72
+la loi du 5 octobre 1979 sur l’asile152;
 
-la loi du 5 octobre 1979 sur l’asile72;
-
-RS 313.0
-[RO 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 art. 3 al. 1,
-1994 1634 ch. I 8.1 2876, 1995 146 ch. II 1126 ch. II 1 4356, 1997 2372 2394,
-1998 1582]
-
-37
-
-142.31
 b.
 
-Droit de cité. Etablissement. Séjour
-
 l’arrêté fédéral du 16 décembre 1994 sur les mesures d’économie dans le
-domaine de l’asile et des étrangers73.
+domaine de l’asile et des étrangers153.
 
 Art. 121
 
@@ -2609,18 +3173,33 @@ des étrangers au sens de l’actuel art. 17, al. 2, deviennent sans objet.
 
 res de recours pendantes qui les concernent à l’entrée en vigueur de la présente loi.
 L’al. 2 est réservé.
+
+151
+152
+
+RS 313.0
+[RO 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 art. 3 al. 1,
+1994 1634 ch. I 8.1 2876, 1995 146 ch. II 1126 ch. II 1 4356, 1997 2372 2394,
+1998 1582]
+153 [RO 1994 2876]
+
+45
+
+142.31
+
+Droit de cité. Etablissement. Séjour
+
 4 Dès l’entrée en vigueur de la présente loi, les étrangers admis provisoirement en
 
-groupe en vertu de l’actuel art. 14a, al. 5, de la LSEE74 sont soumis aux dispositions
-du chapitre 4. La durée du séjour des personnes admises provisoirement en groupe
-est prise en compte pour le calcul des délais prévus à l’art. 74, al. 2 et 3.
+groupe en vertu de l’actuel art. 14a, al. 5, de la LSEE154 sont soumis aux dispositions du chapitre 4. La durée du séjour des personnes admises provisoirement en
+groupe est prise en compte pour le calcul des délais prévus à l’art. 74, al. 2 et 3.
 5 Le versement de prestations d’assistance à des réfugiés détenteurs d’une autorisa-
 
 tion de séjour est régi par le droit en vigueur pendant deux ans à compter de l’entrée
 en vigueur de la présente loi.
-Art. 12275
+Art. 122155
 
-Relation avec l’arrêté fédéral du 26 juin 199876 sur les mesures
+Relation avec l’arrêté fédéral du 26 juin 1998156 sur les mesures
 d’urgence dans le domaine de l’asile et des étrangers
 
 Si une demande de référendum est déposée contre l’arrêté fédéral du 26 juin 1998
@@ -2628,13 +3207,14 @@ sur les mesures d’urgence dans le domaine de l’asile et des étrangers et qu
 est rejeté en votation populaire, les dispositions suivantes seront considérées comme
 caduques:
 
-73
-74
-75
-76
-77
+154
 
-38
+155
+156
+157
+158
+
+46
 
 a.
 
@@ -2647,32 +3227,38 @@ art. 32, al. 2, let. a (non-entrée en matière en cas de non-remise de document
 
 c.
 
-art. 33 (non-entrée en matière en cas de dépôt ultérieur abusif d’une demande d’asile);
+art. 33 (non-entrée en matière en cas de dépôt ultérieur abusif d’une
+demande d’asile);
 
 d.
 
 art. 32, al. 2, let. b (non-entrée en matière en cas de tromperie sur l’identité);
 dans ce cas, la teneur de l’art. 16, al. 1, let. b, dans la version du ch. I de
-l’arrêté fédéral du 22 juin 199077 sur la procédure d’asile sera incorporée à la
-place de la disposition biffée de l’art. 32, al. 2, let. b;
+l’arrêté fédéral du 22 juin 1990157 sur la procédure d’asile sera incorporée à
+la place de la disposition biffée de l’art. 32, al. 2, let. b;
 
-[RO 1994 2876]
-RS 142.20
+e.
+
+art. 45, al. 2 (exécution immédiate en cas de décision de non-entrée en
+matière); dans ce cas, la teneur de l’art. 17a, al. 2, dans la version du ch. II
+de la loi fédérale du 18 mars 1994158 sur les mesures de contrainte en matière de droit des étrangers sera incorporée à la place de la disposition biffée
+de l’art. 45, al. 2, après adaptation des renvois aux articles.
+
+[RS 1 113; RO 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 al. 2, 1991 362 ch. II 11
+1034 ch. III, 1995 146, 1999 1111 2262 annexe ch. 1 2253 , 2000 1891 ch. IV 2, 2002
+685 ch. I 1 701 ch. I 1 3988 annexe ch. 3, 2003 4557 annexe ch. II 2, 2004 1633 ch. I 1
+4655 ch. I 1, 2005 5685 annexe ch. 2, 2006 979 art. 2 ch. 1 1931 art. 18 ch. 1 2197 annexe
+ch. 3 3459 annexe ch. 1 4745 annexe ch. 1, 2007 359 annexe ch. 1. RO 2007 5437 annexe
+ch. I]. Voir actuellement la LF du 16 déc. 2005 sur les étrangers, LEtr (RS 142.20).
 Sans objet (voir RO 1998 1582 ch. III).
 RO 1998 1582. En raison de l’adoption de cet AF en votation populaire du 13 juin 1999,
 l’art. 122 est sans objet.
 RO 1990 938
+RO 1995 146 151
 
 142.31
 
 Loi sur l’asile
-
-e.
-
-art. 45, al. 2 (exécution immédiate en cas de décision de non-entrée en matière); dans ce cas, la teneur de l’art. 17a, al. 2, dans la version du ch. II de la
-loi fédérale du 18 mars 199478 sur les mesures de contrainte en matière de
-droit des étrangers sera incorporée à la place de la disposition biffée de
-l’art. 45, al. 2, après adaptation des renvois aux articles.
 
 Art. 123
 
@@ -2681,46 +3267,79 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er octobre 199979
+Date de l’entrée en vigueur: 1er octobre 1999159
 
-Dispositions transitoires de la modification du 19 décembre 200380
+Dispositions transitoires relatives à la modification du 19 décembre
+2003160
 1 Le délai de traitement des demandes d’asile déposées avant l’entrée en vigueur de
 
 la présente modification est régi par l’art. 37 de l’ancien droit.
 2 Le délai de recours contre une décision de non-entrée en matière rendue en pre-
 
 mière instance en vertu des art. 32 à 34 avant l’entrée en vigueur de la présente
-modification est régi par l’art. 50 de la loi fédérale sur la procédure administrative81.
+modification est régi par l’art. 50 de la loi fédérale sur la procédure administrative161.
 3 Le délai de traitement des recours déposés avant l’entrée en vigueur de la présente
 
 modification contre des décisions de non-entrée en matière prises en vertu des art. 32
 à 34 est régi par l’art. 109 de l’ancien droit.
-4 Les art. 44a et 88, al. 1bis, s’appliquent aussi aux décisions de non-entrée en matière prises en vertu des art. 32 à 34 et devenues exécutoires avant l’entrée en vigueur de la présente modification. Les cantons reçoivent un soutien en vertu de
+4 Les art. 44a et 88, al. 1bis, s’appliquent aussi aux décisions de non-entrée en
+matière prises en vertu des art. 32 à 34 et devenues exécutoires avant l’entrée en
+vigueur de la présente modification. Les cantons reçoivent un soutien en vertu de
 l’art. 88, al. 1, pendant neuf mois au maximum à compter de l’entrée en vigueur de
 la présente modification si l’office a fourni aux cantons un soutien en matière
 d’exécution du renvoi jusqu’à l’entrée en vigueur de la présente modification.
 
-78
-79
-80
-81
+Dispositions transitoires relatives à la modification du 16 décembre
+2005162
+1 Les procédures pendantes à l’entrée en vigueur de la modification de la présente loi
 
-RO 1995 146 151
+sont régies par le nouveau droit.
+2 Si une raison de procéder au décompte final en vertu de l’art. 87 de la présente loi
+
+dans sa version du 26 juin 1998163 apparaît avant l’entrée en vigueur de la présente
+modification de loi, le décompte et la liquidation du compte seront effectués selon
+l’ancien droit.
+
+159
+160
+161
+162
+
 ACF du 11 août 1999 (RO 1999 2298; FF 1996 II 1)
 RO 2004 1633; FF 2003 5091
 RS 172.021
+RO 2006 4745 2007 5573; FF 2002 6359. Al. 1 en vigueur depuis le 1er janv. 2007,
+al. 2 à 4 en vigueur depuis le 1er janv, 2008.
+163 RO 1999 2262
 
-39
+47
 
 142.31
 
 Droit de cité. Etablissement. Séjour
 
+3 S’agissant de personnes qui exerçaient une activité lucrative avant l’entrée en
+
+vigueur de la présente modification de loi et pour lesquelles il n’a été procédé à
+aucun décompte intermédiaire ou final selon l’al. 2 avant l’entrée en vigueur de la
+présente modification, le Conseil fédéral règle la procédure de décompte, le montant
+de la taxe spéciale et la durée de validité de celle-ci, ainsi que la nature et la durée de
+la saisie des valeurs patrimoniales.
+4 Pour les personnes ayant fait l’objet d’une décision en matière d’asile et de renvoi
+
+devenue exécutoire avant l’entrée en vigueur de la présente modification, la Confédération verse aux cantons une somme forfaitaire unique de 15 000 francs, pour
+autant qu’elles n’aient pas encore quitté le territoire suisse.
+
+48
+
+Loi sur l’asile
+
+142.31
 Annexe
 
 Modification du droit en vigueur
 1. La loi fédérale du 26 mars 1931 sur le séjour et l’établissement
-des étrangers82 est modifiée comme suit:
+des étrangers164 est modifiée comme suit:
 Art. 14a, al. 2 à 6
 2 à 4bis ...
 5 Abrogé
@@ -2737,35 +3356,33 @@ Art. 20, al. 1, let. b
 ...
 
 2. La loi fédérale du 24 juin 1977 sur la compétence en matière
-d’assistance des personnes dans le besoin83 est modifiée comme suit:
+d’assistance des personnes dans le besoin165 est modifiée comme suit:
 Art. 1, al. 3
 ...
 
-82
-83
+164
 
-40
+[RS 1 113; RO 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 al. 2, 1991 362 ch. II 11
+1034 ch. III, 1995 146, 1999 1111 2253, 2000 1891 ch. IV 2, 2002 685 ch. I 1 701 ch. I 1
+3988 annexe ch. 3, 2003 4557 annexe ch. II 2, 2004 1633 ch. I 1 4655 ch. I 1, 2005 5685
+annexe ch. 2, 2006 979 art. 2 ch. 1 1931 art. 18 ch. 1 2197 annexe ch. 3 3459 annexe ch.
+1 4745 annexe ch. 1, 2007 359 annexe ch. 1. RO 2007 5437 annexe
+ch. I].
+165 RS 851.1. La disposition mentionnée ci-dessous est insérée dans ladite loi.
 
-RS 142.20. Les dispositions mentionnées ci-dessous sont insérées dans ladite loi.
-RS 851.1. La disposition mentionnée ci-dessous est insérée dans ladite loi.
-
-Loi sur l’asile
+49
 
 142.31
 
+Droit de cité. Etablissement. Séjour
+
 3. L’arrêté fédéral du 27 avril 1972 approuvant la convention relative
-au statut des apatrides84 est modifié comme suit:
+au statut des apatrides166 est modifié comme suit:
 Art. unique, al. 3
 ...
 
-84
+166
+
+50
 
 RS 855.1. La disposition mentionnée ci-dessous est insérée dans ledit arrêté.
-
-41
-
-142.31
-
-42
-
-Droit de cité. Etablissement. Séjour
