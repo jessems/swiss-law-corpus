@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "211.2.1"
 title: "Zivilstandsgesetz"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/18648/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/18650/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4354"
 format: "pdf"
 ---
@@ -81,9 +81,11 @@ compétence de l’officier ou de l’officière cantonal-e de l’état civil.
 2 Il leur incombe en outre de délivrer les actes d’origine.
 Art. 6
 Officier ou officière cantonal-e de l’état civil
-1 Le Conseil d’Etat peut désigner une ou plusieurs personnes comme
+Le Conseil d’Etat peut désigner une ou plusieurs personnes comme
 officiers cantonaux ou officières cantonales de l’état civil en vue de
 l’accomplissement d’actes particuliers relevant de l’état civil.
+1
+
 2
 
 211.2.1
@@ -94,6 +96,7 @@ Etat civil – L
 3 Les dispositions applicables aux officiers et officières de l’état civil leur
 
 sont au surplus applicables.
+
 Art. 7
 Partage des compétences
 Le Conseil d’Etat règle le partage des compétences entre les officiers et
@@ -120,13 +123,17 @@ leurs fonctions.
 suppléante sont empêchés d’exercer leurs fonctions, le Service désigne un
 suppléant ou une suppléante extraordinaire.
 Art. 10
+
 Conditions de nomination
+
 1 Pour être nommée en qualité d’officier ou d’officière de l’état civil, la
+
 personne candidate doit, outre les conditions fixées par le droit fédéral, être
 au bénéfice d’un certificat fédéral de capacité d’employé de commerce ou
 d’une formation jugée équivalente.
-2 Elle doit en outre s’engager à suivre les cours et à se présenter à l’examen
-conduisant au certificat fédéral de capacité d’officier de l’état civil.
+2 Elle doit en outre s’engager à suivre les cours et à se présenter à
+l’examen conduisant au certificat fédéral de capacité d’officier de l’état
+civil.
 
 3
 
@@ -168,9 +175,9 @@ disciplinaires prévues par le droit fédéral.
 
 4
 
-Etat civil – L
-
 211.2.1
+
+Etat civil – L
 
 Art. 15
 Compétences
@@ -184,15 +191,17 @@ a) Principe et compétence
 ouverte au plus tard dans les six mois dès la découverte du manquement
 reproché.
 2 L’enquête est ouverte et instruite par la Direction.
-
 Art. 17
 b) Ouverture de l’enquête
 L’ouverture de l’enquête disciplinaire fait l’objet d’une communication
 écrite à la personne concernée. Cette communication indique le
 manquement qui lui est reproché.
 Art. 18
+
 c) Instruction
+
 1 La Direction entend la personne concernée, lui donne l’occasion de se
+
 prononcer sur les faits qui lui sont reprochés et administre les preuves
 pertinentes.
 2 Lorsque les faits ne peuvent être élucidés autrement, la Direction peut
@@ -216,14 +225,15 @@ tenu secret à l’égard de la personne concernée ;
 b) si l’intérêt d’une autre enquête l’exige.
 5
 
-Etat civil – L
-
 211.2.1
+
+Etat civil – L
 
 4 Une pièce dont la consultation a été refusée à la personne concernée ne
 
 peut être utilisée à son détriment que si l’autorité lui en a communiqué le
 contenu essentiel et lui a donné l’occasion de se déterminer à son sujet.
+
 Art. 20
 b) Mémoire justificatif et complément d’enquête
 Dans les trente jours dès réception de l’avis de clôture d’enquête, la
@@ -238,8 +248,11 @@ Art. 21
 Prononcé disciplinaire
 Le prononcé disciplinaire est notifié par écrit, avec indication des motifs.
 Art. 22
+
 Prescription
+
 1 Le droit de prononcer une mesure disciplinaire se prescrit par dix-huit
+
 mois dès l’ouverture de l’enquête.
 2 Ce délai est suspendu pendant la durée d’une procédure pénale ainsi que
 pendant celle d’une procédure de recours contre le prononcé disciplinaire.
@@ -257,7 +270,6 @@ qui fait l’objet d’un prononcé de mesures disciplinaires.
 les frais peuvent être mis à la charge de la personne qui, par sa faute ou sa
 légèreté, a provoqué l’ouverture de l’enquête ou a rendu celle-ci plus
 difficile.
-
 Art. 24
 b) Contenu
 Constituent des frais, au sens de l’article 23, les dépenses occasionnées
@@ -266,9 +278,9 @@ traduction et de publication, ainsi que les indemnités de déplacement et de
 subsistance.
 6
 
-Etat civil – L
-
 211.2.1
+
+Etat civil – L
 
 Art. 25
 Indemnité de partie
@@ -292,25 +304,34 @@ Autres répertoires
 Le Conseil d’Etat peut prescrire la tenue d’autres répertoires que ceux qui
 sont prévus par le droit fédéral.
 Art. 28
+
 Moments pour la célébration des mariages
+
 1 Le Conseil d’Etat fixe les moments durant lesquels les mariages et les
+
 enregistrements des partenariats peuvent avoir lieu.
+
 2 Ce faisant, il tient équitablement compte des attentes de la population.
+
 Art. 29
 Cas avec élément d’extranéité
 Le Conseil d’Etat peut prévoir que les cas comprenant un élément
 d’extranéité soient soumis à l’examen de la Direction ou du Service.
 Art. 30
+
 Enfant trouvé
+
 1 La personne qui trouve un enfant de filiation inconnue en informe la
+
 Direction.
+
 2 Cette autorité procède selon le prescrit du droit fédéral.
 
 7
 
-Etat civil – L
-
 211.2.1
+
+Etat civil – L
 
 Art. 31
 Inhumation, incinération ou transport de corps
@@ -326,10 +347,15 @@ dépôt des pièces justificatives.
 CHAPITRE 5
 Responsabilité civile
 Art. 33
+
 Autorité compétente et procédure
-1 Le Tribunal administratif est compétent pour connaître des prétentions en
+
+1 Le Tribunal cantonal est compétent pour connaître des prétentions en
+
 responsabilité civile fondées sur l’article 46 CC.
+
 2 La procédure de l’action est applicable à ces prétentions.
+
 Art. 34
 Action récursoire
 L’action récursoire de l’Etat contre la personne qui a causé le préjudice est
@@ -356,7 +382,7 @@ Voies de droit
 ou de l’officière cantonal-e de l’état civil ainsi que celles du Service
 peuvent faire l’objet d’un recours auprès de la Direction.
 2 Les décisions rendues par la Direction peuvent faire l’objet d’un recours
-au Tribunal administratif.
+au Tribunal cantonal.
 Art. 37
 
 Collaboration avec d’autres autorités
@@ -368,8 +394,8 @@ a) au Service et à l’autorité cantonale de police des étrangers 1), les fai
 d’état civil concernant les personnes étrangères ;
 b) au ou à la juge de paix du domicile de la personne défunte, les décès
 survenus dans son arrondissement ;
-c) à l’autorité chargée de la perception de l’impôt sur les successions 2), les
-inscriptions opérées dans le registre des décès ;
+c) à l’autorité chargée de la perception de l’impôt sur les successions 2),
+les inscriptions opérées dans le registre des décès ;
 d) au service chargé des naturalisations 3), les faits d’état civil qui se
 rapportent aux personnes ayant déposé une demande de naturalisation ;
 e) au contrôle des habitants de la commune intéressée, les faits d’état civil
@@ -390,7 +416,6 @@ a) de l’action en inscription, en rectification ou en radiation de données
 litigieuses relatives à l’état civil (art. 42 CC) ;
 b) de l’action générale en constatation en matière d’état civil.
 2 Le code de procédure civile est applicable.
-
 9
 
 Etat civil – L
