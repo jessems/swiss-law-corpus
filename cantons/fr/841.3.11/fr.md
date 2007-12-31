@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "841.3.11"
 title: "Ausführungsverordnung zum Gesetz vom 16. November 1965 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, abgeändert durch das Gesetz vom 11. November 1970"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/23670/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/23671/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5362"
 format: "pdf"
 ---
@@ -63,7 +63,7 @@ conseil communal qui les a placées.
 établissement du canton, la demande doit être présentée à ce service.
 Art. 2
 Tâches et obligations des communes
-1 A la demande de l’intéressé, le conseil communal aide à remplir la
+A la demande de l’intéressé, le conseil communal aide à remplir la
 requête. Au besoin, il la complète, demande des pièces justificatives
 manquantes et procède aux enquêtes nécessaires, en application de l’article
 12 de la loi. Il peut confier cette tâche à une personne ou à un service.
@@ -77,6 +77,8 @@ b) tout changement important dont il a connaissance dans le revenu ou la
 fortune ;
 c) tout changement de domicile avec indication du nouveau domicile, le
 cas échéant, de l’établissement hospitalier ou du lieu de séjour.
+1
+
 Art. 3
 Décision de la Caisse AVS
 La Caisse AVS examine la requête et rend une décision. Elle la notifie par
@@ -86,9 +88,13 @@ b) à la personne ou à l’autorité qui a présenté la requête ou à qui la
 prestation est versée ;
 c) au conseil communal ou à l’organe qui a attesté la requête.
 Art. 4
+
 Paiement
+
 1 En règle générale, la prestation complémentaire est payée à l’ayant droit
+
 ou à son représentant légal mensuellement par la poste.
+
 2
 
 Prestations complémentaires à l'AVS/AI – A
@@ -104,41 +110,55 @@ sur le paiement et la garantie d’une utilisation rationnelle de la rente sont
 applicables par analogie aux prestations complémentaires.
 Art. 5
 Frais de maladie
-1 Pour la prise en considération des frais de maladie, de médecin, de
+Pour la prise en considération des frais de maladie, de médecin, de
 dentiste, de pharmacie, d’hospitalisation et de moyens auxiliaires est, en
 principe, déterminante, la date de la facturation. Restent réservés les cas où
 le droit à la prestation complémentaire naît, respectivement prend fin, en
 cours d’année et les cas de changement de domicile d’un canton à l’autre,
 avec critères différents.
 2 La Caisse AVS règle les modalités de paiement.
+1
+
 Art. 5bis
 ...
 
 Déduction pour loyer
 
 Art. 5ter Dépenses personnelles
-Pour le calcul de la prestation complémentaire selon l’article premier
-alinéa 2 de la loi, le montant laissé à la disposition des pensionnaires de
-homes pour leurs dépenses personnelles est fixé à 320 francs par mois et
-par personne.
+Pour le calcul de la prestation complémentaire selon l’article 2 let. b de la
+loi, le montant laissé à la disposition des pensionnaires de homes pour
+leurs dépenses personnelles est fixé à 320 francs par mois et par personne.
 Art. 5quater Frais de séjour en établissement
-Les frais de séjour en établissement sont pris en considération de la façon
-suivante :
+1 Les taxes journalières sont prises en considération jusqu’à concurrence
+des maxima suivants :
+Fr.
+
+a) Etablissements médico-sociaux pour personnes
+âgées (EMS)
+160.–
+b) Institutions spécialisées pour personnes
+handicapées ou inadaptées
+140.–
+c) Autres établissements
+106.–
+2 Dans les limites maximales fixées à l’alinéa 1 ci-dessus, les critères
+suivants sont également applicables :
 a) pour les EMS reconnus au sens de l’article 5 LEMS, les frais de
 pension sont admis jusqu’à concurrence d’une taxe journalière de
 référence s’élevant à :
-– 94 francs pour les personnes indépendantes et celles qui requièrent
-un niveau de soins A ;
-– 95 francs pour les personnes requérant un niveau de soins B ;
-– 96 francs pour les personnes requérant un niveau de soins C ;
-– 97 francs pour les personnes requérant un niveau de soins D.
-
 3
 
 Prestations complémentaires à l'AVS/AI – A
 
 841.3.11
 
+–
+
+95 francs pour les personnes indépendantes et celles qui requièrent
+un niveau de soins A ;
+– 96 francs pour les personnes requérant un niveau de soins B ;
+– 97 francs pour les personnes requérant un niveau de soins C ;
+– 98 francs pour les personnes requérant un niveau de soins D.
 Les frais d’accompagnement sont pris en considération jusqu’à
 concurrence du montant fixé selon les critères définis à l’article 22
 LEMS ;
@@ -146,14 +166,11 @@ b) pour les établissements relevant de la loi du 20 mai 1986 d’aide aux
 institutions spécialisées pour personnes handicapées ou inadaptées, est
 prise en compte la taxe de référence fixée par la Direction de la santé et
 des affaires sociales ;
-c) pour les établissements qui n’entrent pas dans les catégories dont il est
-question sous les lettres a et b ci-dessus, les frais de séjour sont pris en
-considération jusqu’à concurrence de 105 francs par jour. Cette taxe de
-référence inclut la pension et les soins. Des frais supplémentaires de
-soins facturés pour des pensionnaires bénéficiant d’une allocation pour
-impotents de l’assurance-vieillesse, de l’assurance-invalidité ou de
-l’assurance-accidents peuvent être pris en compte, jusqu’à concurrence
-du montant de ladite allocation.
+c) pour les autres établissements, au sens de l’alinéa 1 let. c, des frais de
+soins facturés pour les pensionnaires bénéficiant d’une allocation pour
+impotent de l’AVS, de l’AI ou de l’AA peuvent être pris en compte, en
+plus de la limite fixée, jusqu’à concurrence du montant de ladite
+allocation.
 Art. 5quinquies Part de fortune prise en compte
 Pour les bénéficiaires de rentes de vieillesse séjournant dans un home ou
 un établissement hospitalier, la fortune nette dépassant le montant non
@@ -175,23 +192,25 @@ Art. 8
 Comptabilité, révision et rapport de gestion
 1 La Caisse AVS a l’obligation de tenir une comptabilité des prestations
 complémentaires, conformément aux dispositions fédérales.
-2 L’organe de révision de la Caisse AVS fonctionne également pour le
-contrôle des prestations complémentaires, qui a lieu une fois par année,
-conformément aux dispositions fédérales.
 4
 
 Prestations complémentaires à l'AVS/AI – A
 
 841.3.11
 
-3 La Caisse AVS présente chaque année un rapport de gestion au Conseil
+2 L’organe de révision de la Caisse AVS fonctionne également pour le
 
+contrôle des prestations complémentaires, qui a lieu une fois par année,
+conformément aux dispositions fédérales.
+3 La Caisse AVS présente chaque année un rapport de gestion au Conseil
 d’Etat à l’intention du Grand Conseil et à l’Office fédéral des assurances
 sociales.
-
 Art. 9
+
 Financement
+
 1 La part de chaque commune est calculée annuellement, en proportion
+
 inverse de sa classification, le coefficient étant fourni par la population de
 résidence, sur la base des résultats officiels du dernier recensement fédéral.
 2 Les communes versent à l’Administration des finances, au plus tard à la
@@ -219,15 +238,14 @@ janvier 1966, modifié par les arrêtés des 15 juillet 1966, 30 septembre
 1966, 3 novembre 1967 et 7 février 1969. Il sera publié dans la Feuille
 officielle, inséré au Bulletin des lois et imprimé en livrets.
 
-Approbation
-Cet arrêté a été approuvé par le Conseil fédéral le 16.4.1971.
-
 5
 
 Prestations complémentaires à l'AVS/AI – A
 
 841.3.11
 
+Approbation
+Cet arrêté a été approuvé par le Conseil fédéral le 16.4.1971.
 La modification du 12.5.1975 a été approuvée par le Département fédéral
 de l’intérieur le 30.6.1975.
 
