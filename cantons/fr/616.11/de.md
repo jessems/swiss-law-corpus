@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "616.11"
 title: "Subventionsreglement"
 lang: "de"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/23002/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/23003/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5232"
 format: "pdf"
 ---
@@ -140,25 +140,16 @@ entsprechend Absatz 1 Bst. a–d.
 3…
 4 Das kantonale Steueraufkommen entspricht dem Betrag in der
 Kontenklasse 40 des Kontenplans des Staates.
-5 Sollten
-die veranschlagten Nettosubventionen die 25%-Grenze
-überschreiten, so beantragt der Staatsrat dem Grossen Rat vor Ende des auf
+5 Sollten die veranschlagten Nettosubventionen die in Artikel 21 Abs. 2 des
+Gesetzes festgelegte Obergrenze überschreiten, so beantragt der Staatsrat
 3
-
-616.11
 
 Subventionsreglement
 
-den
-betreffenden
-Voranschlag
-folgenden
-Bestimmungen über Subventionen zu ändern.
+616.11
 
-Jahres,
-
-gesetzliche
-
+dem Grossen Rat vor Ende des auf den betreffenden Voranschlag
+folgenden Jahres, gesetzliche Bestimmungen über Subventionen zu ändern.
 4. Voraussetzungen für die Gewährung und die Verwaltung der
 Subventionen
 Art. 11
@@ -345,7 +336,7 @@ Art. 26 Abs. 4 und 169 sowie Buchstabe C des
 Anhangs: Beitrag an die Deckung der Sekretariatsund Betriebskosten der Fraktionen
 Gesetz vom 27. November 1973 über die
 Jugendstrafrechtspflege
-Art. 80 Abs. 1: Kostgelder jugendlicher Straftäter
+Art. 80 Abs. 2: Kostgelder jugendlicher Straftäter
 Dekret vom 11. November 1999 über die Förderung
 der Gemeindezusammenschlüsse
 Art.
@@ -379,7 +370,6 @@ Subventionsreglement
 414.4
 
 414.5
-
 420.1
 
 Einführungsgesetz vom 22. November 1911 zum
@@ -417,19 +407,21 @@ April
 den
 Mittelschulunterricht
 Art. 71 Abs. 1: Subventionen an Privatschulen
-Dekret vom 10. Februar 1976 über Beiträge an den
-Bau von Primarschulen und Kindergärten
-Art. 1 Abs. 1: Subventionen an den Bau und den
-Umbau von Primarschulen und Kindergärten
-Gesetz vom 14. Februar 1951 über den Mittelschulund Sekundarunterricht
-[Schulbauten und freie öffentliche Schulen]
-Art. 9 Abs. 1: Subventionen an den Bau und den
-Umbau von Orientierungsschulen
-Art. 9 Abs. 2: Subventionen für den Kauf und das
-Mieten von provisorischen Schulräumen der
-Orientierungsschule
-Einführungsgesetz vom 19. September 1985 zum
-Bundesgesetz über die Berufsbildung
+Gesetz vom 11. Oktober 2005 über Beiträge an
+Schulbauten für den Kindergarten, die Primarschule
+und die Orientierungsschule
+Art. 1 Abs. 1: Beiträge des Kantons an die Gemeinden
+und Gemeindeverbände für Schulbauten
+…
+Gesetz vom 13. Dezember 2007 über die
+Berufsbildung (BBiG)
+Art. 23 Abs. 3: Finanzhilfen zugunsten von Anbietern
+der Bildung in beruflicher Praxis (Lernende mit
+grösseren Schwierigkeiten)
+Art. 66 Abs. 1: Beiträge des Staates für die
+Verwaltung, den Unterhalt und den Betrieb der
+Infrastrukturen für die betrieblich organisierte
+Weiterbildung
 
 616.11
 
@@ -444,7 +436,7 @@ FH
 
 A
 
-A
+FH
 
 A
 
@@ -464,19 +456,10 @@ Subventionsreglement
 
 482.1
 
-Art. 30 Abs. 1 Bst. a: Beiträge an die Ausgaben für
-den Bau, den Unterhalt und den Betrieb der
-Räumlichkeiten und Einrichtungen der Berufsschulen
-Art.
-36
-Abs.
-1:
-Subventionen
-für
-die
-Einführungskurse
-Art. 36 Abs. 1: Subventionen für die Vorlehre und für
-die berufliche Weiterbildung
+Art. 67 Abs. 1: Beitrag des Staates für den Erwerb und
+den Bau neuer Infrastrukturen
+Art. 71 Abs. 1: Beiträge für die überbetrieblichen
+Kurse, die berufliche Weiter- und Fortbildung
 Gesetz vom 28. November 1990 über die Stipendien
 und Ausbildungsdarlehen
 Art. 1: Persönliche Stipendien und Darlehen an die
@@ -506,10 +489,10 @@ Gesetz vom 7. November 1991 über den Schutz der
 Kulturgüter
 Art. 13 Abs. 1 und 2: Beteiligung des Staates an den
 Kosten der Erhaltung geschützter Kulturgüter
+Art. 13 Abs. 1 und 2: Beteiligung des Staates an den
+Kosten der Restauration geschützter Kulturgüter
 
 616.11
-
-A
 A
 FH
 
@@ -526,6 +509,7 @@ IB
 FH
 
 A
+FH
 
 9
 
@@ -536,15 +520,16 @@ Subventionsreglement
 514.2
 
 52.1
+616.12
+
 741.1
+
 743.0.1
 
 770.1
 
 780.1
 
-Art. 13 Abs. 1 und 2: Beteiligung des Staates an den
-Kosten der Restauration geschützter Kulturgüter
 Art. 33 Bst. d: Beteiligung des Staates an der
 Finanzierung der Einrichtung und des Baus von
 Schutzräumen, die für geschützte Kulturgüter
@@ -563,7 +548,12 @@ Gesetz vom 31. Dezember 1913 zur Subventionierung
 der Schiessübungen
 Art. 1: Subventionen für die Schiessübungen
 …
-…
+Verordnung vom 10. Oktober 2006 über bestimmte
+geringfügige Subventionen
+Art. 1: Geringfügige Finanzhilfen
+Strassengesetz vom 15. Dezember 1967
+Art. 136 Abs. 1: Beiträge des Staates an die Kosten für
+die Sanierung von gefährlichen Bahnübergängen
 Gesetz vom 26. November 1975 über den Wasserbau
 Art. 41 Abs. 1: Subventionen für die Ausbau- und die
 Instandsetzungsarbeiten der Wasserläufe
@@ -580,16 +570,8 @@ Art. 35 Bst. a: Beiträge für die Untersuchungen, die
 für die Erstellung der Rahmenentwürfe und die
 Verwirklichung der Investitionen im Verkehrsbereich
 notwendig sind
-Art.
-36:
-Beiträge
-für
-Investitionen
-der
-Transportunternehmen des Regionalverkehrs
 
 616.11
-FH
 
 A
 FH
@@ -598,6 +580,10 @@ FH
 
 FH
 
+FH
+
+FH
+
 A
 A
 
@@ -605,8 +591,6 @@ FH
 FH
 
 FH
-FH
-
 10
 
 Subventionsreglement
@@ -618,7 +602,15 @@ Subventionsreglement
 821.0.1
 
 822.0.1
+823.1
 
+Art.
+36:
+Beiträge
+für
+Investitionen
+der
+Transportunternehmen des Regionalverkehrs
 Art. 37: Beiträge für die von regionalen
 Verkehrsverbunden vorgesehenen Investitionen
 Art. 39 und 40 Abs. 1: Betriebsbeiträge an
@@ -662,15 +654,13 @@ Ausund
 Weiterbildungsprogramme
 im
 Gesundheitssektor
-Spitalgesetz vom 23. Februar 1984
-Art. 24 Abs. 1: Subventionen für die Kosten von Bau-,
-Vergrösserungsund
-Renovationsarbeiten
-der
-Bezirksspitäler
+…
+Gesetz vom 8. September 2005 über die Hilfe und
+Pflege zu Hause (HPflG)
 
 616.11
 FH
+FH
 A
 
 FH
@@ -685,14 +675,10 @@ A
 FH
 
 FH
-
-A
 
 11
 
 Subventionsreglement
-
-823.1
 
 831.0.1
 
@@ -703,19 +689,12 @@ Subventionsreglement
 834.2.2
 835.1
 
-836.1
+835.5
 
-Art.
-26:
-Anteil
-des
-Staates
-am
-Betriebskostenüberschuss der Bezirksspitäler
-Gesetz vom 27. September 1990 über die spitalexterne
-Krankenpflege und die Familienhilfe
-Art. 15 Abs. 1: Subventionen für die spitalexterne
-Krankenpflege und die Familienhilfe
+Art. 16 Abs. 2: Beiträge für die Hilfe und Pflege zu
+Hause
+Art. 17: Subventionen für weitere Massnahmen für
+den Verbleib zu Hause
 Sozialhilfegesetz vom 14. November 1991
 Art. 32: Sozialhilfebeiträge an die Gemeinden für
 Personen mit Wohnsitz im Kanton
@@ -744,13 +723,19 @@ Vorschulalter
 Art. 3 Abs. 3: Subventionen für die Ausbildung des
 Erziehungspersonals der Einrichtungen zur Betreuung
 von Kindern im Vorschulalter
-Gesetz vom 26. September 1990 über die
-Familienzulagen
+Jugendgesetz vom 12. Mai 2006 (JuG)
+Art.
+11
+Bst.
+e:
+Subventionen
+an
+die
+Jugendorganisationen
 
 616.11
 A
-
-A
+FH
 
 A
 A
@@ -764,10 +749,14 @@ IB
 FH
 
 A
+
+FH
 
 12
 
 Subventionsreglement
+
+836.1
 
 836.3
 
@@ -776,7 +765,6 @@ Subventionsreglement
 842.1.1
 
 842.2.4
-
 866.1.1
 
 866.1.4
@@ -784,6 +772,11 @@ Subventionsreglement
 
 900.1
 
+Art. 27 Abs. 1: Finanzielle Unterstützung von
+Massnahmen der sozialpädagogischen Betreuung im
+Familienumfeld
+Gesetz vom 26. September 1990 über die
+Familienzulagen
 Art. 24 Abs. 1: Familienzulagen zugunsten der
 nichterwerbstätigen Personen in bescheidenen
 Verhältnissen
@@ -811,10 +804,7 @@ Ausführungsgesetz vom 24. November 1995 zum
 Bundesgesetz über die Krankenversicherung (KVGG)
 Art. 10 Abs.1: Subventionen zur Prämienverbilligung
 in der Krankenversicherung
-Gesetz vom 18. November 1971 betreffend Errichtung
-einer Schülerunfallversicherung
-Art. 6 und 7: Anteil des Staates an den Prämien der
-Schülerunfallversicherung
+…
 Gesetz vom 13. November 1996 über die
 Beschäftigung und die Arbeitslosenhilfe (BAHG)
 Art. 22 Abs. 1: Subventionen für die kantonalen
@@ -832,23 +822,18 @@ zur
 Sozialwohnbauförderung
 Gesetz vom 3. Oktober 1996 über die
 Wirtschaftsförderung (WFG)
-Art. 7 Abs. 1 und 11: Finanzielle Beiträge für die
-Gründung, die Ansiedlung und die Erweiterung von
-Unternehmen und für die Innovationsförderung
 
 616.11
 
-IB
-
-IB
-
-IB
-
-IB
-
-IB
-
 FH
+
+IB
+
+IB
+
+IB
+
+IB
 
 FH
 
@@ -858,8 +843,15 @@ FH
 
 Subventionsreglement
 
+Art. 7 Abs. 1 und 11: Finanzielle Beiträge für die
+Gründung, die Ansiedlung und die Erweiterung von
+Unternehmen und für die Innovationsförderung
+Art. 9 Abs. 1: Verbürgung von Investitionskrediten
 Art. 14 Abs. 1: Investitionshilfe zur Verbesserung der
 regionalen Attraktivität
+Art. 15 Abs. 2: Beiträge für den Erwerb und die
+Erschliessung von Grundstücken, für den Erwerb, den
+Bau und die Bereitstellung von Gebäuden
 Art.
 16:
 Subventionen
@@ -867,18 +859,15 @@ an
 die
 regionalen
 Entwicklungsverbände in den Flachlandregionen
+Art. 19b Abs. 2: Finanzielle Beiträge für Initiativen,
+Programme und Projekte für die regionale Innovation
 900.3
 Dekret vom 20. November 1997 über die Förderung
 von regionalen Gründerzentren
 Art. 1 Abs. 1: Beiträge für die Schaffung von
 regionalen Gründerzentren
 901.1
-Ausführungsgesetz vom 27. November 1998 zum
-Bundesgesetz über Investitionshilfe für Berggebiete
-(IHGG)
-Art. 6: Investitionshilfe für Berggebiete
-Art. 8 Abs. 1: Subventionen an die regionalen
-Entwicklungsverbände in den Berggebieten
+…
 910.1
 Gesetz vom 3. Oktober 2006 über die Landwirtschaft
 (LandwG)
@@ -899,18 +888,17 @@ Art. 14 Abs. 1: Beiträge an die Infrastruktur-,
 Betriebs- und Entsorgungskosten tierischer Abfälle
 914.20.1 Gesetz vom 13. Februar 2003 über die
 Nutztierversicherung (NTVG)
-Art. 21 Abs. 2: Beteiligung des Staats an den Kosten
-der Tierseuchenbekämpfung und der ausgerichteten
-Entschädigungen sowie an den Verwaltungskosten der
-Sanima
 
 616.11
+
+FH
 FH
 FH
 
 FH
-
 FH
+FH
+
 FH
 
 FH
@@ -923,7 +911,6 @@ FH
 
 A
 
-A
 14
 
 Subventionsreglement
@@ -936,6 +923,10 @@ Subventionsreglement
 
 951.1
 
+Art. 21 Abs. 2: Beteiligung des Staats an den Kosten
+der Tierseuchenbekämpfung und der ausgerichteten
+Entschädigungen sowie an den Verwaltungskosten der
+Sanima
 Gesetz
 vom
 30.
@@ -966,15 +957,18 @@ und die Waldverbesserungen
 Gesetz vom 15. Mai 1979 über die Fischerei
 Art. 41 Bst. d: Finanzielle Massnahmen zur Förderung
 des Absatzes inländischer Fische
-Gesetz vom 20. September 1990 über den Tourismus
-Art. 21 Bst. a: Jährlicher Beitrag des Staates an den
+Gesetz vom 13. Oktober 2005 über den Tourismus
+(TG)
+Art. 9 Bst. a: Jährlicher Beitrag des Kantons an den
 Freiburger Tourismusverband (FTV)
-Art. 23 Abs. 1: Jährliche Beiträge an die regionalen
-Tourismusverbände
-Art. 40 Abs. 1 Bst. a und 2: Subventionen über den
+Art. 24 Bst. a: Jährlicher Beitrag des Kantons an den
+Marketingfonds
+Art. 48 Abs. 1: Jährlicher Beitrag des Kantons an den
 Tourismusförderungsfonds
 
 616.11
+
+A
 
 FH
 A
