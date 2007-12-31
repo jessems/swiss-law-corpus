@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/817"
 title: "Verordnung vom 10. Dezember 2004 über das militärische Kontrollwesen (VmK)"
 short: "VmK"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/817/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-817-20050101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/817/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-817-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,14 +16,15 @@ Verordnung
 511.22
 
 (VmK)
-vom 10. Dezember 2004 (Stand am 28. Dezember 2004)
+vom 10. Dezember 2004 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 4 Absatz 5, 27 Absatz 2, 146 Absatz 4, 147 Absatz 4, 148h
 und 150 Absatz 1 des Militärgesetzes vom 3. Februar 19951 (MG),
 sowie Artikel 13 Absatz 1 der Armeeorganisation vom 4. Oktober 20022 (AO),
 Artikel 235 des Militärstrafgesetzes vom 13. Juni 19273 (MStG)
-und Artikel 16 Absatz 2 des Bundesgesetzes vom 19. Juni 19924 über den Datenschutz (DSG),
+und Artikel 16 Absatz 2 des Bundesgesetzes vom 19. Juni 19924
+über den Datenschutz (DSG),
 verordnet:
 
 1. Kapitel: Gegenstand und Geltungsbereich
@@ -61,6 +62,11 @@ Geltungsbereich
 
 Armee, die Personen, die sich der Armee freiwillig zur Verfügung stellen sowie die
 beteiligten Behörden der Kantone und des Bundes.
+2 Vorbehalten bleiben die besonderen Bestimmungen für:
+
+a.
+
+die Wehrpflichtigen, die zum Zivildienst zugelassen werden (Zivildienstpflichtige);
 
 AS 2004 5299
 1
@@ -77,12 +83,6 @@ SR 235.1
 511.22
 
 Wehrpflicht
-
-2 Vorbehalten bleiben die besonderen Bestimmungen für:
-
-a.
-
-die Wehrpflichtigen, die zum Zivildienst zugelassen werden (Zivildienstpflichtige);
 
 b.
 
@@ -136,28 +136,32 @@ c.
 
 haben das Recht, die Ausbildungsdienste zu besuchen.
 
-Art. 4
+Art. 45
 
 Korpskontrollführer
 
-1 Die
+Die eidgenössische Verwaltungseinheit, der nach der Armeeorganisation eine Formation oder ein Stab Bundesrat zur Kontrollführung zugewiesen ist:
 
-eidgenössische Verwaltungseinheit, der nach der Armeeorganisation eine
-Formation oder ein Stab Bundesrat zur Kontrollführung zugewiesen ist:
+5
+
+2
+
 a.
 
 führt die Korpskontrolle;
 
 b.
 
-ist zuständig für die Neueinteilung von Angehörigen der Armee mit Mannschaftsgraden und von Unteroffizieren innerhalb der gleichen Truppengattung, des gleichen Dienstzweiges oder der Reserve.
+ist zuständig für die Neueinteilung von Angehörigen der Armee mit Mannschaftsgraden und von Unteroffizieren innerhalb dergleichen Truppengattung, des gleichen Dienstzweiges oder der Reserve;
 
-2 Der übernehmende Korpskontrollführer sorgt für den Vollzug von Neueinteilungen
+c.
 
-und Versetzungen von Angehörigen der Armee mit Mannschaftsgraden und von
-Unteroffizieren.
+kann Aufgaben der Kontrollführung für Betriebsdetachemente an diejenigen
+eidgenössischen Stellen abtreten, denen die Betriebsdetachemente zur
+Dienstleistung zugewiesen oder unterstellt sind.
 
-2
+Fassung gemäss Beilage 2 Ziff. 2 der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6751).
 
 Militärisches Kontrollwesen
 
@@ -198,7 +202,7 @@ Militärdienste eingerückten Angehörigen der Armee;
 e.
 
 die nicht in Formationen eingeteilten Angehörigen der Armee nach Artikel 3
-Absatz 1 der Verordnung vom 26. November 20035 über die Organisation
+Absatz 1 der Verordnung vom 26. November 20036 über die Organisation
 der Armee (VOA);
 
 f.
@@ -209,10 +213,10 @@ g.
 
 die Wiederaufnahme in militärische Kontrollen.
 
-2 Für Angehörige des Rotkreuzdienstes erfüllt die Dienststelle Rotkreuzdienst und
+2 Für Angehörige des Rotkreuzdienstes erfüllt die Geschäftsstelle Rotkreuzdienst
 
-für Angehörige der Feldpost die Feldpostdirektion die Aufgaben nach Absatz 1
-Buchstaben a–d.
+und für Angehörige der Feldpost die Feldpostdirektion die Aufgaben nach Absatz 1
+Buchstaben a–d.7
 
 3. Kapitel: Dienstbüchlein
 Art. 7
@@ -227,9 +231,12 @@ lung der Wehrpflicht und der Militärdienstpflicht.
 sichtnahme und die Datenbekanntgabe ist ebenfalls nur zu dienstlichen Zwecken
 gestattet.
 
-5
+6
+7
 
 SR 513.11
+Fassung gemäss Beilage 2 Ziff. 2 der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6751).
 
 3
 
@@ -521,51 +528,22 @@ Art. 26
 
 Dauer der Führung von Daten über Strafen und Massnahmen
 
-1 Die Daten über die Strafen oder Massnahmen werden vorbehältlich Artikel 25
+1 Die Daten über Freiheitsstrafen, Geldstrafen und gemeinnützige Arbeit oder frei-
 
-Absatz 1 geführt:
+heitsentziehende Massnahmen werden vorbehältlich Artikel 25 Absatz 1 geführt:
 a.
 
-bei bedingt vollziehbaren Strafen bis zum Ablauf der Probezeit, bei Widerruf des bedingten Strafvollzugs nach Buchstabe b;
+bei bedingt oder teilbedingt vollziehbaren Strafen bis zum Ablauf der Probezeit;
 
 b.
 
-bei unbedingt vollziehbaren Strafen und Massnahmen, bis folgende Fristen
-nach dem richterlichen Urteil über die Dauer der Strafe verstrichen sind:
-1. bei Zuchthaus und Verwahrung nach Artikel 42 des Strafgesetzbuches6
-(StGB): 20 Jahre,
-2. bei Gefängnis und bei den übrigen Massnahmen: 15 Jahre,
-3. bei Gefängnisstrafen, die in Anwendung von Artikel 37bis Ziffer 1
-StGB nach den Bestimmungen über die Haft vollzogen werden: zehn
-Jahre;
-
-c.
-
-bei Massnahmen gegenüber Jugendlichen, bis folgende Fristen nach dem
-Urteil verstrichen sind:
-1. bei Einweisung in eine Anstalt nach Artikel 91 Ziffer 2 StGB: zehn
-Jahre,
-2. in den übrigen Fällen: fünf Jahre;
-
-d.
-
-bis das Bundesamt für Justiz die Löschung der Strafe oder der Massnahme
-meldet.
+bei Widerruf des bedingten oder teilbedingten Strafvollzugs und in allen
+anderen Fällen bis zum Ablauf der Fristen nach Artikel 369 des Strafgesetzbuches (StGB)8.9
 
 2 Die Daten über Disziplinarstrafen nach Militärstrafrecht oder nach dieser Verord-
 
 nung, die von einer Militärbehörde oder einer zivilen Behörde mit militärischen
 Aufgaben ausgesprochen werden, werden im PISA während fünf Jahren ab Rechtskraft der Strafverfügung geführt.
-
-6
-
-8
-
-SR 311.0
-
-Militärisches Kontrollwesen
-
-511.22
 
 2. Abschnitt: Meldepflichtige Behörden
 Art. 27
@@ -582,6 +560,12 @@ Einwohnerkontrollen
 1 Die Einwohnerkontrollen melden dem zuständigen Kreiskommandanten bezüglich
 
 Stellungspflichtigen oder Meldepflichtigen nach Artikel 12:
+
+8
+9
+
+8
+
 a.
 
 am Ende eines Jahres die männlichen Schweizer Bürger, die während des
@@ -594,8 +578,15 @@ die Hinterlegung oder die Herauslösung der Ausweisschriften;
 c.
 
 die Änderung der Wohnadresse innerhalb der Gemeinde;
+SR 311.0
+Fassung gemäss Beilage 2 Ziff. 2 der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6751).
+
+Militärisches Kontrollwesen
 
 d.
+
+511.22
 
 die Aufnahme von Männern im wehrpflichtigen Alter in das Schweizer Bürgerrecht;
 
@@ -644,13 +635,7 @@ unverzüglich Unteroffiziere, Offiziere und Fachoffiziere, die leichtsinnig oder
 
 hängige Betreibungs- und Konkursverfahren, die gegen Militärdienstpflichtige
 eröffnet wurden.
-
-9
-
-511.22
 Art. 31
-
-Wehrpflicht
 
 Behörden mit strafrechtlichen Aufgaben
 
@@ -664,10 +649,7 @@ Grad Auskunft über hängige oder abgeschlossene Strafverfahren, die gegen Angeh
 gen und Militärdienstpflichtigen:
 a.
 
-angeordnete militärgerichtliche
-Beweisaufnahmen;
-
-Voruntersuchungen
+angeordnete militärgerichtliche Voruntersuchungen und vorläufige Beweisaufnahmen;
 
 b.
 
@@ -685,22 +667,20 @@ e.
 
 von der Militärjustiz verhängte Disziplinarstrafen.
 
-und
+9
 
-vorläufige
+511.22
+
+Wehrpflicht
 
 3 Das Bundesamt für Justiz meldet dem Führungsstab der Armee über männliche
 
 Schweizer Bürger vom 18.–50. Altersjahr und über weibliche Militärdienstpflichtige
 unverzüglich:
-a.
-
-die rechtskräftigen Freiheitsstrafen, sowie die freiheitsentziehenden Massnahmen;
-
-b.
-
-den Widerruf eines bedingten Strafvollzuges;
-
+a.10 die rechtskräftigen Verurteilungen zu Freiheitsstrafen, Geldstrafen und
+gemeinnütziger Arbeit wegen eines Verbrechens oder Vergehens sowie die
+freiheitsentziehenden Massnahmen;
+b.11 den Widerruf eines bedingten oder teilbedingten Strafvollzuges;
 c.
 
 die Aufhebung einer freiheitsentziehenden Massnahme, deren Ersatz durch
@@ -725,8 +705,6 @@ Benützern mittels Abrufverfahren zur Verfügung gestellt.
 3 Der Führungsstab der Armee erlässt ein Bearbeitungsreglement.
 4 Der Bund trägt die Kosten:
 
-10
-
 a.
 
 für den Betrieb und die Wartung des Informationssystems PISA und der
@@ -736,10 +714,6 @@ b.
 
 der gesicherten Datenfernübermittlung zwischen den Kantonen und dem
 Bund.
-
-Militärisches Kontrollwesen
-
-511.22
 
 5 Die Kantone tragen die restlichen Kosten, die ihnen durch die Anwendung sowie
 
@@ -755,6 +729,20 @@ nalien, die militärische Ausbildung und die geleisteten Dienste der Militärdie
 Kommandanten der Lehrverbände für die von Ihnen betriebenen Simulatoren und
 technischen Ausbildungssystemen mit einem Abrufverfahren zur Verfügung gestellt
 werden.
+10
+11
+
+10
+
+Fassung gemäss Beilage 2 Ziff. 2 der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6751).
+Fassung gemäss Beilage 2 Ziff. 2 der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6751).
+
+Militärisches Kontrollwesen
+
+511.22
+
 2 Die Datenschutzberater für das PISA haben für diese Systeme dieselben Kontroll-
 
 rechte wie für PISA.
@@ -804,18 +792,9 @@ b.
 Daten über die Truppenkörper und Formationen, insbesondere:
 1. Formationstypendaten mit Typenbezeichnungen, Gliederungen, Texten
 und Nummern, Funktionen, Graden, Sollbeständen;
-11
-
-511.22
-
-Wehrpflicht
-
-2.
-3.
-
-Einheitsdaten mit Sprachcode, Angabe der verwaltenden und kontrollführenden Stellen sowie der für die besonderen Aufgaben zuständigen
+2. Einheitsdaten mit Sprachcode, Angabe der verwaltenden und kontrollführenden Stellen sowie der für die besonderen Aufgaben zuständigen
 Kantone;
-einheitsbezogene Daten mit Angabe von Dienstleistungs- und Sprachcodes sowie die Strukturen;
+3. einheitsbezogene Daten mit Angabe von Dienstleistungs- und Sprachcodes sowie die Strukturen;
 
 c.
 
@@ -829,7 +808,12 @@ sowie Material.
 3 Die anonymen Grunddaten der ZDA bilden die Grundlage für die Kontrollführung
 
 im PISA.
+11
+
+511.22
 Art. 36
+
+Wehrpflicht
 
 Zuständigkeiten
 
@@ -845,7 +829,7 @@ Art. 37
 
 Verhältnis zum Militärstrafgesetz und zum Strafgesetzbuch
 
-Erfüllt eine strafbare Handlung gegen diese Verordnung oder ihre Ausführungsbestimmungen zugleich einen Straftatbestand nach dem MStG oder dem StGB7, so
+Erfüllt eine strafbare Handlung gegen diese Verordnung oder ihre Ausführungsbestimmungen zugleich einen Straftatbestand nach dem MStG oder dem StGB12, so
 wird der Fehlbare ausschliesslich nach diesen Gesetzen bestraft.
 Art. 38
 
@@ -859,18 +843,7 @@ schen Kontrollwesen missachten, sind wegen Nichtbefolgung von Dienstvorschriften
 führung dieser Verordnung oder ihrer Ausführungsbestimmungen unter Hinweis auf
 die Strafdrohung dieses Artikels ergangenen ist, unentschuldigt nicht Folge leistet
 oder sich gegenüber diesen Stellen ungebührlich benimmt, wird mit einer Disziplinarbusse oder mit Arrest bis zu zehn Tagen bestraft.
-
-7
-
-12
-
-SR 311.0
-
-Militärisches Kontrollwesen
-
 Art. 39
-
-511.22
 
 Zuständigkeit
 
@@ -885,21 +858,31 @@ b.
 den Verwaltungseinheiten des VBS, die mit dem Vollzug dieser Verordnung
 und ihrer Ausführungsbestimmungen betraut sind;
 
-c.
-
-der Dienststelle Rotkreuzdienst für Angehörige des Rotkreuzdienstes;
-
+c.13 der Geschäftsstelle Rotkreuzdienst für Angehörige des Rotkreuzdienstes;
 d.
+
+12
+13
+
+12
 
 der Feldpostdirektion für Angehörige der Feldpost.
 
+SR 311.0
+Fassung gemäss Beilage 2 Ziff. 2 der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6751).
+
+Militärisches Kontrollwesen
+
 Art. 40
+
+511.22
 
 Gebühren und Kosten
 
 Strafverfügungen, Verfügungen über die Umwandlung von Disziplinarbussen in
 Arrest und Beschwerdeentscheide sind gebühren- und kostenfrei. Vorbehalten
-bleiben die Bestimmungen des Militärstrafprozesses vom 23. März 19798 bei der
+bleiben die Bestimmungen des Militärstrafprozesses vom 23. März 197914 bei der
 Disziplinargerichtsbeschwerde.
 Art. 41
 
@@ -928,25 +911,13 @@ Art. 43
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 7. Dezember 19989 über das militärische Kontrollwesen wird
+Die Verordnung vom 7. Dezember 199815 über das militärische Kontrollwesen wird
 aufgehoben.
-
-8
-9
-
-SR 322.1
-[AS 1999 941 2903 Art. 121 Ziff. 1, 2001 190 Ziff. I Art. 121 Ziff. 1]
-
-13
-
-511.22
 Art. 44
-
-Wehrpflicht
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 10. April 200210 über die Rekrutierung (VREK)
+Die Verordnung vom 10. April 200216 über die Rekrutierung (VREK)
 wird wie folgt geändert:
 Art. 6 Abs. 2 Einleitungssatz
 Betrifft nur den französischen Text.
@@ -954,6 +925,20 @@ Art. 9 Abs. 1bis und 3
 ...
 Art. 10 Abs. 4 und 5
 ...
+14
+15
+16
+
+SR 322.1
+[AS 1999 941 2903 Art. 121 Ziff. 1, 2001 190 Ziff. I Art. 121 Ziff. 1]
+SR 511.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+
+13
+
+511.22
+
+Wehrpflicht
+
 Art. 16 Abs. 4
 ...
 Art. 22 Abs. 2 und 4
@@ -964,23 +949,19 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 
-10
-
 14
-
-SR 511.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 Militärisches Kontrollwesen
 
 511.22
-Anhang
+Anhang17
 (Art. 22 Abs. 1)
 
 Daten des militärischen Kontrollwesen
 Personalien
 1.
 
-AHV-Nummer
+Versichertennummer der Alters- und Hinterlassenenversicherung (AHVVersichertennummer)
 
 2.
 
@@ -994,6 +975,7 @@ Familienname
 
 Vorname
 
+4bis. Geschlecht
 5.
 
 Ausgeübter Beruf
@@ -1025,6 +1007,18 @@ Kontrolldaten
 17. Nachforschung Aufenthalt im Ausland
 18. Ausschreibung im automatisierten Fahndungsregister bei unbekanntem
 Aufenthalt
+
+17
+
+Bereinigt gemäss Beilage 2 Ziff. 2 der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6751).
+
+15
+
+511.22
+
+Wehrpflicht
+
 Rekrutierungsdaten
 19. Daten zur Ausstellung des Marschbefehls für den Orientierungstag und die
 Rekrutierung
@@ -1034,18 +1028,12 @@ Rekrutierung
 23. Kaderpotential Stufe I
 24. Truppengattung, Dienstzweig oder Dienst sowie Funktion
 25. Verwaltende Stelle
-15
-
-511.22
-
-Wehrpflicht
-
 26. Zeitpunkt der Rekrutenschule und Zuteilung in eine Rekrutenschule
 27. Anzahl geleistete Rekrutierungstage
 28. Tauglichkeit für den Zivilschutz, mit Datum und Angabe der Grundfunktion
 im Zivilschutz
 29. Zulassung zum Zivildienst nach Artikel 10 des Zivildienstgesetzes vom
-6. Oktober 199511, mit Datum
+6. Oktober 199518, mit Datum
 Einteilung, Grad, Funktion und Ausbildung
 30. Zugehörigkeit zu einer Truppengattung, einem Dienst oder einem Dienstzweig sowie zum Generalstab, mit Datum
 31. Einteilungsformation mit Datum der Einteilung und zuständigem Kanton
@@ -1062,15 +1050,8 @@ Erneuerung
 41. Eignungsprüfung und Personensicherheitsprüfung mit Datum der Prüfung
 42. Daten zur Ausstellung des militärischen Führerausweises sowie Ausschluss
 vom Erwerb oder Besitz eines militärischen Führerausweises
-43. Besondere Bezeichnung der Angehörigen der Armee, die Einsätze im Friedensförderungsdienst leisten
-44. Zugehörigkeit zu den nicht in Formationen Eingeteilten nach Artikel 3 VOA
-45. Erfüllung der ausserdienstlichen Schiesspflicht
-46. Aufgebot vor eine sanitarische Untersuchungskommission
-47. Verfügungen Sanitarischer Untersuchungskommissionen über die Tauglichkeit nach der Rekrutierung
-48. Einreichung eines Gesuchs um Zulassung zum waffenlosen Militärdienst
-oder zum Zivildienst, mit Datum des Eingangs des Gesuches bei der Entscheidstelle
 
-11
+18
 
 16
 
@@ -1080,6 +1061,13 @@ Militärisches Kontrollwesen
 
 511.22
 
+43. Besondere Bezeichnung der Angehörigen der Armee, die Einsätze im Friedensförderungsdienst leisten
+44. Zugehörigkeit zu den nicht in Formationen Eingeteilten nach Artikel 3 VOA
+45. Erfüllung der ausserdienstlichen Schiesspflicht
+46. Aufgebot vor eine sanitarische Untersuchungskommission
+47. Verfügungen Sanitarischer Untersuchungskommissionen über die Tauglichkeit nach der Rekrutierung
+48. Einreichung eines Gesuchs um Zulassung zum waffenlosen Militärdienst
+oder zum Zivildienst, mit Datum des Eingangs des Gesuches bei der Entscheidstelle
 49. Prüfung eines Ausschlusses von der Militärdienstleistung oder einer Enthebung vom Kommando oder von der Funktion (Ausschluss pendent)
 50. Daten für die Vorbereitung der Entlassung aus der Militärdienstpflicht
 51. Entlassung aus der Militärdienstpflicht
@@ -1101,6 +1089,13 @@ Funktion und Einteilung im höheren Grad
 60. Gesamtnote der Qualifikationen von Angehörigen der Armee mit Mannschaftsgraden sowie von Unteroffizieren und Offizieren
 61. Anzahl der Diensttage, die der Militärdienstpflichtige bereits geleistet hat
 und noch leisten muss
+
+17
+
+511.22
+
+Wehrpflicht
+
 Status nach Militärgesetz
 62. Befreiung von der Militärdienstpflicht nach den Artikeln 4, 18, 19 und 49
 MG; bei Artikel 18 MG mit Angabe der Nummer des Antragstellers
@@ -1112,19 +1107,13 @@ MG; bei Artikel 18 MG mit Angabe der Nummer des Antragstellers
 68. Befreiung vom Ausbildungsdienst und vom Assistenzdienst nach Artikel 17
 MG
 69. Ausschluss von der Militärdienstleistung nach den Artikeln 21–24 MG
-17
-
-511.22
-
-Wehrpflicht
-
 70. Enthebung vom Kommando oder von der Funktion nach Artikel 24 MG
 71. Freistellung vom Militärdienst nach Artikel 61 MG
 72. Dispensation vom Assistenz- und Aktivdienst nach Artikel 145 MG, mit
 Angabe des Datums der Anordnung, der Nummer des Antragstellers und der
 unentbehrlichen Tätigkeit
 73. Zulassung zum Zivildienst nach Artikel 10 des Zivildienstgesetzes vom
-6. Oktober 199512
+6. Oktober 199519
 74. Aufhebung einer Zuweisung zu den nicht eingeteilten Doppelbürgern oder
 einer Befreiung von der Militärdienstpflicht
 75. Wiederzulassung zur Militärdienstpflicht
@@ -1134,8 +1123,19 @@ Wehrpflichtersatz
 Strafen, Nebenstrafen und strafrechtliche Massnahmen
 78. Rechtskräftige Disziplinarstrafen nach Artikel 38, mit Art der Disziplinarstrafe und Strafmass
 79. Militärgerichtliche Handlungen (Beweisaufnahmen, Voruntersuchungen)
-80. Rechtskräftige Verurteilungen zu Gefängnis, Zuchthaus oder freiheitsentziehenden Massnahmen, mit verletztem Gesetz, Art der Strafe, Strafmass und
-Vollzugskanton
+80. Rechtskräftige Verurteilungen zu Freiheitsstrafen, Geldstrafen und gemeinnütziger Arbeit wegen Verbrechen oder Vergehen sowie freiheitsentziehende Massnahmen, mit verletztem Gesetz, Art der Strafe, Strafmass, Art des
+Vollzuges und Vollzugskanton
+
+19
+
+18
+
+SR 824.0
+
+Militärisches Kontrollwesen
+
+511.22
+
 81. Ausschluss aus der Armee gestützt auf das Militärstrafgesetz
 82. Degradation
 83. Antritt des Strafvollzuges und Entlassung aus dem Strafvollzug
@@ -1150,8 +1150,10 @@ Mit Einwilligung erhobene Daten
 Geschäftskontrolle
 91. Geschäftskontrolle, mit Datum der einzelnen Geschäftsvorfälle
 
-12
+19
 
-18
+511.22
 
-SR 824.0
+20
+
+Wehrpflicht

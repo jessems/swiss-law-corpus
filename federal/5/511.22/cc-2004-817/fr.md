@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/817"
 title: "Ordonnance du 10 décembre 2004 sur les contrôles militaires (OCoM)"
 short: "OCoM"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/817/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-817-20050101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/817/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-817-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les contrôles militaires
 511.22
 
 (OCoM)
-du 10 décembre 2004 (Etat le 28 décembre 2004)
+du 10 décembre 2004 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 4, al. 5, 27, al. 2, 146, al. 4, 147, al. 4, 148h et 150, al. 1, de la loi fédérale
@@ -146,13 +146,17 @@ c.
 
 ont le droit de faire des visites des services d’instruction.
 
-Art. 4
+Art. 45
 
 Teneur du contrôle de corps
 
-1 L’unité administrative de la Confédération à laquelle l’organisation de l’armée
-
+L’unité administrative de la Confédération à laquelle l’organisation de l’armée
 attribue une formation ou un état-major du Conseil fédéral pour la tenue du contrôle:
+
+5
+
+2
+
 a.
 
 tient le contrôle de corps;
@@ -160,19 +164,22 @@ tient le contrôle de corps;
 b.
 
 est responsable de la nouvelle incorporation des militaires avec grades de
-troupe ainsi que des sous-officiers au sein de la même arme, du même service auxiliaire ou de la réserve.
+troupe ainsi que des sous-officiers au sein de la même arme, du même service auxiliaire ou de la réserve;
 
-2 Le teneur du contrôle de corps veille à l’exécution des nouvelles incorporations et
-
-des transferts de militaires avec grades de troupe et de sous-officiers.
-
-2
+Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 21 nov. 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 6751).
 
 Contrôles militaires
 
-Art. 5
+c.
 
 511.22
+
+peut céder des tâches concernant la tenue du contrôle pour les détachements
+d’exploitation aux organes auxquels les détachements d’exploitation sont
+attribués ou subordonnés pour le service.
+
+Art. 5
 
 Commandants
 
@@ -209,7 +216,7 @@ qui ne sont pas entrés au service auquel ils ont été convoqués;
 e.
 
 les militaires qui, conformément à l’art. 3, al. 1, de l’ordonnance du
-26 novembre 2003 sur l’organisation de l’armée (OOA)5, ne sont pas incorporés dans une formation;
+26 novembre 2003 sur l’organisation de l’armée (OOA)6, ne sont pas incorporés dans une formation;
 
 f.
 
@@ -221,8 +228,7 @@ la réintégration dans les contrôles militaires.
 
 2 Pour les membres du Service de la Croix-Rouge et de la poste de campagne, les
 
-tâches précisées à l’al. 1, let. a à d, sont remplies respectivement par l’Office du
-Service de la Croix-Rouge et par la direction de la poste de campagne.
+tâches précisées à l’al. 1, let. a à d, sont remplies par l’Office du Service de la CroixRouge respectivement par la direction de la poste de campagne.7
 
 Chapitre 3
 
@@ -238,7 +244,19 @@ ce qui concerne l’accomplissement des obligations et du service militaires.
 2 Il doit être remis et utilisé exclusivement à des fins de service; il en va de même
 
 pour la consultation et la publication des données.
+6
+7
+
+RS 513.11
+Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 21 nov. 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 6751).
+
+3
+
+511.22
 Art. 8
+
+Obligations militaires
 
 Force probante des inscriptions
 
@@ -247,16 +265,6 @@ Force probante des inscriptions
 militaires, à des décisions de l’assurance militaire, à des changements de grade et de
 fonction ainsi qu’à des services accomplis doivent être contresignées par l’organe
 compétent en matière d’exécution.
-5
-
-RS 513.11
-
-3
-
-511.22
-
-Obligations militaires
-
 2 En cas de divergence entre les inscriptions dans le livret de service et les inscrip-
 
 tions dans les contrôles, les éventuelles inscriptions selon l’al. 1 sont présumées
@@ -314,7 +322,6 @@ qu’elle est constatée, afin que celle-ci puisse établir un duplicata.
 2 Pour l’établissement d’un duplicata, l’autorité militaire cantonale peut percevoir un
 
 émolument de 300 francs au maximum, calculé en fonction de la dépense occasionnée.
-
 4
 
 Contrôles militaires
@@ -550,54 +557,36 @@ Art. 26
 Durée de la conservation des données concernant les peines et les
 mesures
 
-1 Sous réserve de l’art. 25, al. 1, les données concernant les peines et les mesures
-sont conservées:
+1 Sous réserve de l’art. 25, al. 1, les données concernant les peines privatives de
 
-6
-
-8
-
+liberté, les peines pécuniaires ou le travail d’intérêt général et les mesures entraînant
+une privation de liberté sont conservées:
 a.
 
-pour les peines assorties du sursis: jusqu’à échéance du délai d’épreuve; si le
-sursis est révoqué, les données sont conservées conformément à la let. b;
+pour les peines assorties du sursis et pour les peines assorties du sursis partiel: jusqu’à l’échéance du délai d’épreuve;
 
 b.
 
-pour les peines et les mesures sans sursis: jusqu’à ce que les délais ci-après
-se soient écoulés après le prononcé du jugement sur la durée de la peine:
-1. vingt ans en cas de condamnation à la réclusion ou à l’internement
-selon l’art. 42 du code pénal suisse (CP)6,
-2. quinze ans en cas de condamnation à l’emprisonnement ou à une autre
-mesure,
-
-RS 311.0
-
-Contrôles militaires
-
-3.
-
-511.22
-
-dix ans en cas de condamnation à l’emprisonnement exécutable selon
-les dispositions sur les arrêts, en vertu de l’art. 37bis, ch. 1, CP;
-
-c.
-
-en cas de mesures prises à l’encontre de jeunes adultes: jusqu’à ce que les
-délais ci-après se soient écoulés depuis le jugement:
-1. dix ans en cas de placement dans un établissement selon l’art. 91, ch. 2,
-CP,
-2. cinq ans dans les autres cas;
-
-d.
-
-jusqu’à ce que l’Office fédéral de la justice annonce la radiation de la peine
-ou de la mesure.
+si le sursis est révoqué et dans tous les autres cas: jusqu’à l’échéance des
+délais conformément à l’article 369 du code pénal (CP)8.9
 
 2 Les données concernant les sanctions disciplinaires prononcées par une autorité
 
 militaire ou par une autorité civile chargée de tâches militaires en vertu du code
+
+8
+9
+
+8
+
+RS 311.0
+Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 21 nov. 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 6751).
+
+Contrôles militaires
+
+511.22
+
 pénal militaire ou de la présente ordonnance sont conservées dans le système PISA
 jusqu’à expiration d’un délai de cinq ans depuis l’entrée en vigueur de la décision.
 
@@ -658,12 +647,7 @@ tutelle.
 2 Le commandant d’arrondissement transmet les données citées à l’al. 1, let. h à
 
 l’Etat-major de conduite de l’armée.
-9
-
-511.22
 Art. 29
-
-Obligations militaires
 
 Représentations suisses
 
@@ -684,6 +668,13 @@ Offices des poursuites et faillites
 1 Les offices des poursuites et faillites annoncent immédiatement à l’Etat-major de
 
 conduite de l’armée les sous-officiers, officiers et officiers spécialistes tombés en
+
+9
+
+511.22
+
+Obligations militaires
+
 faillite par négligence ou fraude et ceux contre lesquels il existe un acte de défaut de
 biens.
 2 Sur
@@ -729,30 +720,31 @@ les peines disciplinaires infligées par la justice militaire.
 
 de l’armée, s’agissant des citoyens suisses de sexe masculin âgés de 18 à 50 ans et
 des femmes astreintes au service militaire:
-
-10
-
-a.
-
-les peines privatives de liberté exécutoires et les mesures entraînant une privation de liberté;
-
-b.
-
-la révocation d’un sursis à l’exécution d’une peine;
-
+a.10 les condamnations définitives à des peines privatives de liberté, à des peines
+pécuniaires ou à un travail d’intérêt général pour un crime ou un délit ainsi
+que les mesures entraînant une peine privative de liberté;
+b.11 la révocation d’un sursis ou d’un sursis partiel à l’exécution d’une peine;
 c.
 
 l’annulation d’une mesure entraînant une privation de liberté, son remplacement par une autre mesure similaire et l’exécution d’une peine résiduelle.
-
-Contrôles militaires
-
-511.22
 
 4 Les institutions chargées de faire exécuter des peines et des mesures entraînant une
 
 privation de liberté annoncent immédiatement à l’Etat-major de conduite de l’armée
 la mise en détention et la libération d’une personne astreinte aux obligations ou au
 service militaires.
+
+10
+11
+
+10
+
+Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 21 nov. 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 6751).
+Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 21 nov. 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 6751).
+
+Contrôles militaires
 
 Section 3
 
@@ -761,6 +753,8 @@ Système de gestion du personnel de l’armée (PISA)
 Art. 32
 
 Exploitation
+
+511.22
 
 1 Le système de gestion du personnel de l’armée (PISA) est exploité par le DDPS et
 
@@ -807,17 +801,17 @@ But
 
 l’évolution de la couverture de l’effectif réglementaire et de la réserve de disponibilité des corps de troupe et des formations ainsi que de mettre à disposition les bases
 décisionnelles nécessaires à la gestion.
-11
-
-511.22
-
-Obligations militaires
-
 2 L’exploitation de l’effectif en personnel de l’armée a pour objectif de:
 
 a.
 
 couvrir de manière optimale l’effectif réglementaire et la réserve de disponibilité de tous les corps de troupe et de toutes les formations;
+
+11
+
+511.22
+
+Obligations militaires
 
 b.
 
@@ -891,7 +885,7 @@ Rapport avec le code pénal militaire et le code pénal
 
 511.22
 
-Si une infraction commise à l’encontre de la présente ordonnance ou de ses dispositions d’exécution constitue également un délit pénal au sens du CPM ou du CP7, le
+Si une infraction commise à l’encontre de la présente ordonnance ou de ses dispositions d’exécution constitue également un délit pénal au sens du CPM ou du CP12, le
 fautif est sanctionné exclusivement selon ces deux lois.
 Art. 38
 
@@ -935,11 +929,11 @@ Art. 40
 Emoluments et frais
 
 Les décisions pénales, les décisions concernant la conversion d’amendes disciplinaires en jours d’arrêt et les décisions sur recours sont exemptes d’émoluments et de
-frais. Les dispositions de la procédure pénale militaire du 23 mars 19798 concernant
+frais. Les dispositions de la procédure pénale militaire du 23 mars 197913 concernant
 les recours disciplinaires sont réservées.
 
-7
-8
+12
+13
 
 RS 311.0
 RS 322.1
@@ -987,13 +981,13 @@ Art. 43
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 7 décembre 1998 sur les contrôles militaires9 est abrogée.
+L’ordonnance du 7 décembre 1998 sur les contrôles militaires14 est abrogée.
 Art. 44
 
 Modification du droit en vigueur
 
-L’ordonnance du 10 avril 2002 sur le recrutement (OREC)10 est modifiée
-comme suit:
+L’ordonnance du 10 avril 2002 sur le recrutement (OREC)15 est modifiée comme
+suit:
 Art. 6, al. 2, phrase introductive
 ...
 Art. 9, al. 1bis et 3
@@ -1002,9 +996,11 @@ Art. 10, al. 4 et 5
 ...
 Art. 16, al. 4
 ...
+Art. 22, al. 2 et 4
+...
 
-9
-10
+14
+15
 
 14
 
@@ -1014,11 +1010,9 @@ ordonnance.
 
 Contrôles militaires
 
-511.22
-
-Art. 22, al. 2 et 4
-...
 Art. 45
+
+511.22
 
 Entrée en vigueur
 
@@ -1030,14 +1024,15 @@ La présente ordonnance entre en vigueur le 1er janvier 2005.
 
 Obligations militaires
 
-Appendice
+Appendice16
 (art. 22, al. 1)
 
 Données des contrôles militaires
 Données personnelles
 1.
 
-Numéro AVS
+Numéro d’assuré de l’assurance-vieillesse et survivants (numéro d’assuré
+AVS)17
 
 2.
 
@@ -1051,6 +1046,7 @@ Nom de famille
 
 Prénom
 
+4bis. Sexe18
 5.
 
 Profession exercée
@@ -1084,24 +1080,35 @@ Données de contrôle
 lieu de séjour inconnu
 Données du recrutement
 19. Données pour l’établissement de l’ordre de marche pour la journée d’information et le recrutement
-20. Date et centre de recrutement
-21. Aptitude avec date et indication de l’aptitude à marcher, à porter et à soulever des charges
-22. Test de la vue réussi
-23. Potentiel de cadre niveau I
-24. Arme, service auxiliaire ou service, fonction
 16
+17
+18
+
+16
+
+Mis à jour par le ch. 2 de l’annexe 2 à l’O du 21 nov. 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 6751).
+Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 21 nov. 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 6751).
+Introduit par le ch. 2 de l’annexe 2 à l’O du 21 nov. 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 6751).
 
 Contrôles militaires
 
 511.22
 
+20. Date et centre de recrutement
+21. Aptitude avec date et indication de l’aptitude à marcher, à porter et à soulever des charges
+22. Test de la vue réussi
+23. Potentiel de cadre niveau I
+24. Arme, service auxiliaire ou service, fonction
 25. Organe chargé de l’administration
 26. Date de l’école de recrues et affectation à une école de recrues
 27. Nombre de jours de recrutement effectués
 28. Aptitude à la protection civile, avec date et indication de la fonction de base
 dans la protection civile
 29. Admission au service civil selon l’art. 10 de la loi du 6 octobre 1995 sur le
-service civil (LSC)11, avec la date
+service civil (LSC)19, avec la date
 Incorporation, grade, fonction et formation
 30. Affectation à une arme, à un service, à un service auxiliaire ou à l’Etat-major
 général, avec la date
@@ -1114,21 +1121,15 @@ affectation à un détachement de mobilisation
 36. Instruction militaire particulière
 37. Equipement militaire particulier, le cas échéant avec indication du numéro
 des objets
-38. Distinction spéciale ou certificat de capacité militaire, avec année
-d’obtention et de renouvellement
+38. Distinction spéciale ou certificat de capacité militaire, avec année d’obtention et de renouvellement
 39. Première remise d’une distinction
 40. Potentiel de cadre niveaux II–IV et Z
 41. Examen d’aptitude et contrôle de sécurité sur la personne, avec date de
 l’examen
 42. Données sur l’établissement du permis de conduire militaire et interdiction
 d’obtention ou de détention d’un permis de conduire militaire
-43. Désignation particulière des militaires accomplissant un service de promotion de la paix
-44. Appartenance à la catégorie des militaires non incorporés dans des formations selon art. 3 OOA
-45. Accomplissement des tirs obligatoires hors du service
-46. Convocation devant une commission de visite sanitaire
-47. Décisions des commissions de visite sanitaire quant à l’aptitude après le
-recrutement
-11
+
+19
 
 RS 824.0
 
@@ -1138,6 +1139,12 @@ RS 824.0
 
 Obligations militaires
 
+43. Désignation particulière des militaires accomplissant un service de promotion de la paix
+44. Appartenance à la catégorie des militaires non incorporés dans des formations selon art. 3 OOA
+45. Accomplissement des tirs obligatoires hors du service
+46. Convocation devant une commission de visite sanitaire
+47. Décisions des commissions de visite sanitaire quant à l’aptitude après le
+recrutement
 48. Présentation d’une demande pour l’admission à un service militaire non
 armé ou au service civil, avec la date du dépôt de la demande auprès de
 l’organe de décision
@@ -1165,12 +1172,6 @@ l’incorporation au grade supérieur
 60. Note générale de qualification des militaires (soldats, sous-officiers et officiers)
 61. Nombre des jours de service accomplis et des jours de service encore dus par
 le militaire
-Statut au regard de la loi sur l’armée
-62. Exemption du service militaire selon les art. 4, 18, 19 et 49 LAAM; pour
-l’art. 18 LAAM, avec indication du numéro du demandeur
-63. Attribution aux doubles citoyens non incorporés selon l’art. 5 LAAM
-64. Attribution et affectation de personnes à l’armée selon l’art. 6 LAAM
-65. Exemption du recrutement selon l’art. 8 LAAM
 
 18
 
@@ -1178,6 +1179,12 @@ Contrôles militaires
 
 511.22
 
+Statut au regard de la loi sur l’armée
+62. Exemption du service militaire selon les art. 4, 18, 19 et 49 LAAM; pour
+l’art. 18 LAAM, avec indication du numéro du demandeur
+63. Attribution aux doubles citoyens non incorporés selon l’art. 5 LAAM
+64. Attribution et affectation de personnes à l’armée selon l’art. 6 LAAM
+65. Exemption du recrutement selon l’art. 8 LAAM
 66. Prolongation du service militaire selon l’art. 13 LAAM
 67. Admission au service militaire sans arme selon l’art. 16 LAAM
 68. Exemption du service d’instruction et du service d’appui selon l’art. 17
@@ -1198,10 +1205,22 @@ Taxe d’exemption de l’obligation de servir
 Peines, peines accessoires et mesures pénales
 78. Peines disciplinaires exécutoires selon l’art. 38, avec nature de la peine disciplinaire et de la mesure pénale
 79. Actes de la justice militaire (administration des preuves, instruction judiciaire)
-80. Condamnations exécutoires à des peines d’emprisonnement, de réclusion ou
-de privation de liberté, avec indication de la loi enfreinte, de la nature de la
-peine, de la mesure pénale et du canton chargé de l’exécution
+80. Condamnations définitives à des peines privatives de liberté, à des peines
+pécuniaires ou à un travail d’intérêt général pour un crime ou un délit ainsi
+que les mesures entraînant une peine privative de liberté, avec la loi enfreinte, la nature de la peine, de la mesure pénale, le type d’exécution et le
+canton chargé de l’exécution20
 81. Exclusion de l’armée en vertu du code pénal militaire
+20
+
+Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 21 nov. 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 6751).
+
+19
+
+511.22
+
+Obligations militaires
+
 82. Dégradation
 83. Début de l’exécution de la peine et libération de l’exécution de la peine
 84. Date du jugement
@@ -1209,10 +1228,6 @@ Données recueillies avec l’approbation de la personne
 85. Connaissances civiles particulières (langues, formation spécialisée)
 86. Numéros de téléphone et de télécopie
 87. Adresse électronique
-
-19
-
-511.22
 88. Adresse d’acheminement du courrier (le cas échéant)
 89. Données sur la planification de la carrière et de la relève
 90. Prolongation volontaire du service militaire
@@ -1220,5 +1235,3 @@ Contrôle des affaires
 91. Contrôle des affaires, avec date des différents incidents
 
 20
-
-Obligations militaires
