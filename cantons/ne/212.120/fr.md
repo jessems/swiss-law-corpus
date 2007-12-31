@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "212.120"
 title: "Règlement sur l'état civil"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/59068/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/59070/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11181"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Règlement
 sur l'état civil (REC)
 
 Etat au
-24 mai 2006
+er
+1 janvier 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 39 à 49 et 97 à 103 du code civil suisse1), ainsi que 52 et 54 de
@@ -397,15 +398,15 @@ ainsi que le changement ou la modification du système de traitement pour la
 gestion de l'état civil sont soumis à l'autorisation de l'autorité de surveillance.
 9)
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 10 décembre 2007 (FO 2007 N° 94)
 
 5
 
 212.120
 2
 
-L'installation des systèmes sera étudiée en collaboration avec le service du
-traitement de l'information.
+L'installation des systèmes sera étudiée en collaboration avec le service
+informatique de l'Entité neuchâteloise.
 
 CHAPITRE 7
 Dispositions finales
