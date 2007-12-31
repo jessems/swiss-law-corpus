@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "610.100"
 title: "Gesetz über den kantonalen Finanzhaushalt"
 lang: "de"
-version: "2006-07-09"
-source: "https://www.lexfind.ch/tolv/11712/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/11713/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3007"
 format: "pdf"
 ---
@@ -42,10 +42,10 @@ zuständigen Organ gefassten Beschluss oder Entscheid beruht.
 
 1)
 
-SG 111.100.
+Diese Verfassung ist aufgehoben. Massgebend ist jetzt die Verfassung des Kantons Basel-Stadt vom 23. 3. 2005 (SG 111.100).
 
 1
-1. 10. 2006 74
+1. 1. 2008 78
 
 610.100
 
@@ -129,7 +129,7 @@ Der Bilanzfehlbetrag besteht aus jenem Teil der Verpflichtungen, der
 die Vermögenswerte übersteigt.
 
 3
-1. 10. 2006 74
+1. 1. 2008 78
 
 610.100
 
@@ -222,7 +222,7 @@ der Kosten- und Leistungsabgrenzung vorgenommen werden, sind nur
 in der Kostenrechnung zu berücksichtigen.
 
 5
-1. 10. 2006 74
+1. 1. 2008 78
 
 610.100
 
@@ -314,7 +314,7 @@ Höhe der Ausgabe ohne Berücksichtigung der Drittleistungen nach
 den Gesamtausgaben.
 
 7
-1. 10. 2006 74
+1. 1. 2008 78
 
 610.100
 
@@ -396,7 +396,7 @@ Regierungsrates bis spätestens Ende April einen ausdrücklichen Kreditübertrag
 Bei über mehrere Jahre verteilten Krediten wird nur die letzte Jahresquote übertragen.
 
 9
-1. 10. 2006 74
+1. 1. 2008 78
 
 610.100
 
@@ -457,6 +457,13 @@ Prozessführung
 von Prozessen befugt. Er kann sich dabei durch ein Departement vertreten lassen.
 2
 Im Rahmen seiner spezifischen Verwaltungstätigkeit fällt die Prozessführung dem einzelnen Departement zu.
+Programmvereinbarung mit dem Bund 7)
+§ 36a.7) Für den Abschluss von Programmvereinbarungen mit dem
+Bund ist der Regierungsrat im Rahmen seiner vollziehenden und
+finanzrechtlichen Kompetenzen zuständig.
+2
+Er kann durch Verordnung die Kompetenz auf die Departemente
+übertragen.
 Ausnahmen
 § 37. In Spezialgesetzen können die Ausgabenkompetenzen erweitert und besondere Kompetenzträger bezeichnet werden.
 
@@ -468,6 +475,21 @@ und verfügt darüber, soweit seine Befugnisse nicht durch die nachfolgenden Bes
 2
 Das Finanzvermögen umfasst die Finanzanlagen und die frei verfügbaren Finanzmittel. Gleich behandelt werden auch die von Dritten geäufneten Fonds und treuhänderische Anlagen, soweit hierfür keine
 Spezialvorschriften bestehen.
+
+6)
+7)
+
+§ 35 in der Fassung des GRB vom 4. 6. 2003 (wirksam seit 20. 7. 2003).
+§ 36a eingefügt durch GRB vom 7. 11. 2007 (wirksam seit 1. 1. 2008; Ratschlag
+Nr. 06.2111.01).
+
+11
+1. 1. 2008 78
+
+610.100
+
+Finanzordnung
+
 Finanzanlagen
 § 39. Als Finanzanlagen gelten realisierbare Vermögenswerte, die für
 einen mittel- bis langfristigen Zeitraum erworben werden und der
@@ -476,18 +498,6 @@ Liegenschaften, Hypotheken, Guthaben und Wertschriften.
 2
 Mittelfristige Finanzanlagen haben eine Laufzeit zwischen ein und
 fünf Jahren, langfristige eine solche von über fünf Jahren.
-
-6)
-
-§ 35 in der Fassung des GRB vom 4. 6. 2003 (wirksam seit 20. 7. 2003).
-
-11
-1. 10. 2006 74
-
-610.100
-
-Finanzordnung
-
 Frei verfügbare Finanzmittel
 § 40. Als frei verfügbare Finanzmittel gelten Vermögenswerte, die
 der Zahlungsbereitschaft während längstens eines Jahres dienen.
@@ -513,9 +523,6 @@ Verwaltung der übrigen Werte
 § 44. Für die Verwaltung sämtlicher übrigen Werte des Finanzvermögens ist eine vom Regierungsrat bezeichnete Abteilung zuständig.
 2
 Sie überwacht das Gesamtengagement des Staates bei jedem Geldnehmer und bei jeder Finanzanlage laufend und orientiert den Regierungsrat über das zuständige Departement quartalweise.
-Aufgaben und Grundsätze für die Verwaltung
-§ 45. Die Aufgaben und Grundsätze für die Verwaltung des Finanzvermögens werden je in einer Verordnung für die vom Regierungsrat
-bezeichneten Abteilungen festgelegt.
 
 12
 
@@ -523,6 +530,9 @@ Finanzhaushaltgesetz
 
 610.100
 
+Aufgaben und Grundsätze für die Verwaltung
+§ 45. Die Aufgaben und Grundsätze für die Verwaltung des Finanzvermögens werden je in einer Verordnung für die vom Regierungsrat
+bezeichneten Abteilungen festgelegt.
 Informationspflicht
 § 46. Der Regierungsrat informiert den Grossen Rat jährlich
 a) im Verwaltungsbericht über sämtliche abgewickelten Liegenschaftsgeschäfte einzeln,
@@ -530,7 +540,7 @@ b) mit der Rechnungsablage über sämtliche Anlagen und übrigen
 Transaktionen.
 
 VI. Finanzkontrolle
-§ 47–52.7)
+§ 47–52.8)
 
 VII. Besondere Bestimmungen
 Interessenkollisionen
@@ -549,13 +559,13 @@ Als Anleihen gelten die auf dem Kapitalmarkt aufgenommenen
 langfristigen Schulden, nicht jedoch die kurzfristigen Verpflichtungen
 mit einer Laufzeit von höchstens zwölf Monaten, insbesondere zur vorübergehenden Sicherung der Zahlungsbereitschaft des Kantons.
 
-7)
+8)
 
 §§ 47–52 aufgehoben durch § 25 des Finanzkontrollgesetzes vom 17. 9. 2003
 (wirksam seit 2. 11. 2003).
 
 13
-1. 10. 2006 74
+1. 1. 2008 78
 
 610.100
 
@@ -588,11 +598,11 @@ d) Gesetz betreffend Ausgaben- und Vollzugskompetenzen vom
 e) Gesetz betreffend die Zuständigkeit des Regierungsrates im Bereiche des Finanzvermögens vom 29. Juni 1978.
 Änderung bestehender Gesetze
 § 58. § 3 Abs. 1 des Subventionsgesetzes vom 18. Oktober 1984 erhält
-folgende Fassung:8)
+folgende Fassung:9)
 Übergangsbestimmung
 § 59. Die Anpassungen des Rechnungswesens an die §§ 8–17 haben
 spätestens innert 5 Jahren seit Inkrafttreten dieses Gesetzes zu erfolgen.
-8)
+9)
 
 § 58: Diese Änderung wird hier nicht abgedruckt.
 
@@ -607,4 +617,4 @@ Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und
 wird auf den 1. Januar 1998 wirksam.
 
 15
-1. 10. 2006 74
+1. 1. 2008 78
