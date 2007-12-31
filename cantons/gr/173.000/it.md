@@ -1,258 +1,1160 @@
 ---
 jurisdiction: "GR"
 number: "173.000"
-title: "Gesetz über die Gehälter und die berufliche Vorsorge der Mitglieder der kantonalen Gerichte"
+title: "Gerichtsorganisationsgesetz"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/51192/it"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/51204/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9702"
 format: "pdf"
 ---
 
-173.000 Legge sugli stipendi e la previdenza professionale dei membri dei Tribunali cantonali (LSPT)
-del 19 ottobre 2006
-Il Gran Consiglio del Cantone dei Grigioni 1 ,
-visto l'art. 31 della Costituzione cantonale 2 ;
-visto il messaggio del Governo del 4 luglio 2006 3 ,
-decide:
+173.000 Legge sull'organizzazione giudiziaria (LOG)
+del 31 agosto 2006
+Il Gran Consiglio del Cantone dei Grigioni,
+visto l'art. 31 della Costituzione cantonale 1 ;
+visto il messaggio del Governo del 30 maggio 2006 2 ,
+decide 3 :
 I.
 Art.
 
-Membri a tempo pieno dei Tribunali
+Introduzione
 1
 
-Stipendio annuo
+Campo d'applicazione
 
-1 Lo stipendio annuo del presidente del Tribunale cantonale e del presidente del Tribunale amministrativo ammonta al
+1 La presente legge disciplina l'organizzazione delle autorità giudiziarie e contiene prescrizioni generali sulla procedura
 
-107 percento, quello dei vicepresidenti al 102 percento del massimo della classe di stipendio più alta, inclusa la
-tredicesima mensilità, secondo la legge cantonale sul personale.
-2 Lo stipendio annuo viene versato in dodici rate mensili uguali.
+giudiziaria.
+2 Le competenze dei tribunali, la procedura e le disposizioni complementari alla presente legge sono oggetto della
 
+legislazione sulla giustizia civile, penale e amministrativa.
 Art.
 
 2
 
-Indennità sociali, prestazioni in caso di decesso
+Conflitti di competenza
 
-La regolamentazione dell'indennità sociale speciale, degli assegni per i figli e delle prestazioni in caso di decesso si
-conforma alle legislazione cantonale sul personale
+1 L'autorità di conflitto decide in caso di conflitti di competenza tra organi giudiziari, per la cui soluzione la legge non
+
+prevede altre norme.
+2 Essa è composta:
+
+a)
+
+dal direttore del Dipartimento competente in materia di giustizia (presidenza) e
+
+b)
+
+dai presidenti del Tribunale cantonale e del Tribunale amministrativo.
+
+3 Ad essa si appella un organo giudiziario in caso di unanimità circa l'esistenza di un conflitto di competenza.
+
 Art.
 
 3
 
-Stipendio in caso di impedimento al lavoro
+Capacità di stare in giudizio e rappresentanza legale
 
-Lo stipendio in caso di impedimento al lavoro, in particolare in seguito a malattia, infortunio professionale e non
-professionale, nonché durante la gravidanza e dopo il parto si conforma alle disposizioni della legislazione cantonale sul
-personale.
+La capacità di stare in giudizio e la rappresentanza legale si conformano alle disposizioni della legge cantonale sugli
+avvocati.
+II.
+
+Autorità giudiziarie
+
+1.
+
+DISPOSIZIONI GENERALI
+
 Art.
 
 4
 
-Rimborso spese
+Sede
 
-Le spese che si presentano nell'esercizio dell'attività giudiziaria vengono rimborsate secondo le disposizioni della
-legislazione cantonale sul personale.
+Il Tribunale cantonale e il Tribunale amministrativo hanno la propria sede a Coira, i tribunali distrettuali e gli uffici di
+circolo nel capoluogo del distretto e nel capoluogo del circolo.
 Art.
 
 5
 
-Previdenza professionale
+Costituzione
 
-1 Per quanto riguarda la previdenza professionale, i membri a tempo pieno dei Tribunali sono assicurati presso la Cassa
+1 Fatte salve le competenze dell'organo di elezione, i tribunali si costituiscono da sé.
+2 Essi assegnano in particolare i giudici alle singole camere, delle quali designano i presidenti.
 
-cantonale pensioni dei Grigioni (CPG).
-2 Al momento del pensionamento gli averi a risparmio vengono aumentati del 25 percento a carico del Cantone.
-3 Al momento dell'uscita dalla CPG la prestazione d'uscita viene aumentata. Il supplemento ammonta al 2,5 percento per
-
-ogni anno compiuto a partire dai 50 anni, tuttavia al massimo al 25 percento. Il supplemento è a carico del Cantone.
 Art.
 
 6
 
-Disposizioni transitorie
+Giuramento e promessa solenne
 
-1 Le prestazioni sorte in base al vecchio diritto rimangono invariate. Se i capitali a risparmio individuali accumulati non
+1 Prima della loro entrata in carica, i giudici e gli attuari prestano giuramento o promessa solenne per un adempimento
 
-sono sufficienti per finanziare queste prestazioni, il Cantone si assume il loro finanziamento secondo un sistema di
-ripartizione.
-2 I capitali a risparmio individuali dei membri a tempo pieno dei Tribunali, accumulati nella previdenza professionale
+coscienzioso degli obblighi assunti.
+2 Prestano giuramento o promessa solenne:
 
-precedente, vengono trasferiti alla CPG a favore di ogni membro quale prestazione di libero passaggio. L'importo delle
-loro rendite di vecchiaia rimane garantito. Gli aumenti dell'avere a risparmio necessari per garantire la rendita sono a
-carico del Cantone.
-II.
+a)
+
+i presidenti del Tribunale cantonale e del Tribunale amministrativo dinanzi al Gran Consiglio;
+
+b)
+
+i membri del Tribunale cantonale e del Tribunale amministrativo dinanzi al presidente del rispettivo Tribunale;
+
+c)
+
+i presidenti dei tribunali distrettuali dinanzi al Tribunale cantonale (Corte plenaria);
+
+d)
+
+i membri del tribunale distrettuale dinanzi al presidente del tribunale distrettuale;
+
+e)
+
+i presidenti di circolo e i loro supplenti dinanzi all'assemblea degli elettori o al consiglio di circolo;
+
+f)
+
+gli attuari dinanzi al presidente del tribunale;
+
+3 Il giuramento e la promessa solenne hanno la seguente formula:
+
+"Lei, eletta/-o quale Presidente (giudice, attuario/a) del (Tribunale cantonale, amministrativo, tribunale distrettuale o di
+circolo), giura innanzi a Dio (promette) di adempiere a tutti i doveri del suo ufficio secondo scienza e coscienza."
+"Lo giuro (prometto)."
 Art.
 
-Membri a titolo accessorio dei Tribunali
 7
 
-Indennità di lavoro
+Destituzione
 
-1 I giudici a titolo accessorio del Tribunale cantonale e del Tribunale amministrativo ricevono una diaria di 300 franchi per
+1 L'autorità di vigilanza può destituire un giudice prima della scadenza del suo mandato se:
 
-le sedute, i sopralluoghi e lo studio degli atti. I giudici che dedicano più di venti giorni all'anno a sedute, sopralluoghi e
-studio degli atti hanno inoltre diritto a un'indennità per perdita di guadagno, che ammonta a 300 franchi per il
-ventunesimo giorno e per ogni giorno seguente. La commissione competente per la giustizia può adeguare
-periodicamente al rincaro questi importi.
-2 Se l'intervento inclusa la trasferta non dura più di quattro ore al giorno, vengono versate una mezza diaria e una mezza
+a)
 
-indennità per perdita di guadagno.
-3 I giudici che hanno superato il limite d'età secondo la legge federale sull'assicurazione per la vecchiaia e per i superstiti
+intenzionalmente o per negligenza grave, ha violato in modo grave i suoi doveri d'ufficio;
 
-(LAVS) 4 non hanno diritto all'indennità per perdita di guadagno.
-4 In linea di massima l'indennità per perdita di guadagno viene versata al giudice. Se i datori di lavoro versano lo
+b)
 
-stipendio durante l'esercizio dell'attività giudiziaria, essi ricevono l'indennità per perdita di guadagno, nella misura in cui
-essa non superi l'indennità di lavoro secondo il capoverso 1.
+ha durevolmente perso la capacità di esercitare il suo ufficio o
+
+c)
+
+è stato condannato con sentenza definitiva a causa di un crimine.
+
+2 Il Gran Consiglio decide a una maggioranza di tre quarti dei membri.
+3 La procedura si conforma per analogia alle disposizioni sulla destituzione di membri del Gran Consiglio o del Governo.
+
 Art.
 
 8
 
-Casi speciali di indennità di lavoro
+Direzione
 
-1 Se a seduta ultimata il domicilio non può più essere raggiunto con i mezzi di trasporto pubblici, viene versato un terzo di
-
-una diaria. Lo stesso vale se un giudice, usando i mezzi di trasporto pubblici, non può presenziare per tempo a una
-seduta mattutina e deve quindi partire dal domicilio il giorno precedente.
-2 In caso di più giorni di seduta consecutivi il capoverso 1 si applica solo per il primo e l'ultimo giorno di seduta
-3 Se vengono versate diarie in virtù dell'articolo 8, non vi è diritto all'indennità per perdita di guadagno.
+1 Il presidente dirige il tribunale, sorveglia l'intera attività del tribunale e rappresenta il tribunale verso l'esterno.
+2 La cancelleria controlla gli affari ed esegue i lavori generali di cancelleria.
 
 Art.
 
 9
 
-Indennità di lavoro secondo il tempo impiegato
+Direzione della procedura
 
-Lo studio degli atti e la redazione di decisioni, rapporti e simili vengono retribuiti a seconda del tempo impiegato. La
-quota oraria corrisponde a un ottavo della diaria e dell'indennità per perdita di guadagno.
+1 I presidenti delle camere o i giudici da essi designati dirigono in qualità di giudici dell'istruzione le procedure fino alla
+
+decisione e adottano se necessario decisioni provvisionali.
+2 Essi stralciano la procedura perché considerata evasa, se nel corso della procedura viene meno l'interesse
+
+giuridicamente rilevante ad una decisione, in particolare in seguito al ritiro, al riconoscimento o ad una transazione.
+3 Essi firmano le copie della sentenza e delle decisioni.
+
 Art.
 
 10
 
-Rimborso spese
-1. Spese di viaggio
+Attuariato
 
-1 Il rimborso delle spese di viaggio e l'utilizzo di veicoli privati per trasferte di servizio si conformano in linea di principio
+1 Gli attuari redigono il verbale dei dibattimenti del tribunale e le sentenze, nonché firmano le copie della sentenza.
+2 Su incarico del presidente della camera competente essi possono collaborare alla preparazione dei casi e a procedure
 
-alle disposizioni della legislazione cantonale sul personale.
-2 Se il domicilio civile è fuori Coira, viene rimborsato il tragitto per recarsi al lavoro.
+con giudice unico, nonché avere voto consultivo nei dibattimenti del tribunale.
+3 Il tribunale può assegnare loro altri compiti.
+
+2.
+
+TRIBUNALE CANTONALE E TRIBUNALE AMMINISTRATIVO
+
+A.
+
+Organizzazione generale
 
 Art.
 
 11
 
-2. Spese per il vitto
+Camere
 
-1 Ai giudici domiciliati a Coira non vengono rimborsate le spese per il vitto.
-2 Ai giudici che con i mezzi di trasporto pubblici possono presenziare per tempo alla seduta senza dover partire dal loro
+1 La Corte plenaria costituisce le camere per un periodo di carica e rende pubblica la sua composizione.
+2 Per motivi importanti, la composizione di una camera può essere modificata prima della scadenza del periodo di carica.
 
-domicilio prima delle ore 07.30 e che a seduta conclusa possono rientrare al loro domicilio entro le ore 19.30 viene
-rimborsato un pasto principale.
-3 Se la partenza ai sensi del capoverso 2 deve avvenire prima delle ore 07.30 e non è possibile rientrare al domicilio
-
-entro le ore 19.30, vengono rimborsati due pasti principali.
-4 Il rimborso delle spese per il vitto si conforma alle disposizioni della legislazione cantonale sul personale.
+La modifica deve essere resa pubblica.
+3 Nella ripartizione delle camere occorre badare ad una ripartizione la più equa possibile dei lavori.
 
 Art.
 
 12
 
-3. Casi speciali di spese per il vitto
+Composizione
 
-1 Per attività esterne non contemplate dall'articolo 11 vengono rimborsati un pasto principale se l'assenza dal domicilio è
+1
 
-di almeno cinque ore, inclusa la trasferta, e due pasti principali se l'assenza è di almeno dodici ore.
-2 Se sono dati i presupposti di cui all'articolo 8 capoverso 1, oltre all'indennità di pernottamento viene rimborsato anche
+4 Le camere giudicano di regola nella composizione di tre giudici.
 
-un pasto principale, se in caso di utilizzo di mezzi di trasporto pubblici la partenza dal domicilio deve avvenire prima delle
-ore 18.00 del giorno precedente la seduta e il rientro al domicilio avviene solo dopo le ore 12.00 del giorno seguente la
-seduta.
+2
+
+5 In merito a questioni giuridiche di importanza fondamentale o su ordine del presidente della camera competente esse
+
+giudicano nella composizione di cinque giudici.
+
+3 Qualora un rimedio giuridico sia evidentemente inammissibile o evidentemente fondato o infondato, il presidente della
+
+camera competente decide in qualità di giudice unico.
+4 In determinati ambiti la legge può prevedere una composizione di cinque giudici o una competenza di giudice unico.
+
 Art.
 
 13
 
-4. Spese di pernottamento
+Supplenza
 
-Le spese di pernottamento si conformano alle disposizioni della legislazione cantonale sul personale.
+1 I giudici sono obbligati a sostituire i giudici in altre camere.
+2 Se il Tribunale cantonale o il Tribunale amministrativo non possono sedere al completo per motivi d'impedimento o di
+
+ricusa, subentrano i membri dell'altro tribunale.
+3 Su decisione della commissione del Gran Consiglio competente per la giustizia possono, se necessario, subentrare
+
+quali giudici supplenti anche i presidenti dei tribunali distrettuali.
 Art.
 
 14
 
-Incompatibilità
+Corte plenaria
 
-I membri a titolo accessorio dei Tribunali non possono essere contemporaneamente impiegati dell'Amministrazione
-cantonale o di istituti cantonali autonomi. Fanno eccezione gli impieghi con un volume di lavoro totale di al massimo il 40
-percento.
-III.
-Art.
-
-Disposizioni finali
-15
-
-Con l'entrata in vigore dell'art. 15 della legge sull'organizzazione giudiziaria (LOG; CSC 310.000) 5 entrano
-contemporaneamente in vigore le seguenti modifiche della presente legge:
-
-Titolo della sezione prima dell'art. 1
-Abrogato
-Art. 1
-1 Lo stipendio annuo, inclusa la tredicesima mensilità, secondo la legge cantonale sul personale ammonta
+1 La Corte plenaria si riunisce sotto la direzione del presidente.
+2 Le competono:
 
 a)
 
-per il presidente al 107 percento;
+l'emanazione di ordinanze giudiziarie;
 
 b)
 
-per il vicepresidente al 105 percento;
+6 la regolamentazione dei dettagli dell'organizzazione e dell'amministrazione del tribunale;
 
 c)
 
-per il giudice al 102 percento
+7 la composizione delle camere;
 
-del massimo della classe di stipendio più alta.
-Art. 5 cpv. 1
-Per quanto riguarda la previdenza professionale, i membri dei Tribunali sono assicurati presso la Cassa cantonale
-pensioni dei Grigioni (CPG).
-Titolo della sezione prima dell'art. 7 e art. 7-14
-Abrogato
-Titolo della sezione prima dell'art. 15
-Abrogato
+d)
+
+8 la nomina dei presidenti delle camere e la regolamentazione della supplenza;
+
+e)
+
+9 l'assunzione e il licenziamento di personale assunto a tempo indeterminato;
+
+f)
+
+10 la decisione sulla destituzione e la sospensione temporanea dalle funzioni;
+
+g)
+
+11 altri compiti assegnatigli per legge o ordinanza.
+
+3 Esso procede con scrutinio aperto alle votazioni ed elezioni. Se però un membro del tribunale chiede lo scrutinio
+
+segreto, la sua domanda deve essere accolta.
+B.
+
+Giudici
+
+Art.
+
+15 12
+
+Effettivo e volume d'impiego
+
+1 Il Tribunale cantonale e il Tribunale amministrativo si compongono ognuno di cinque giudici a tempo pieno.
+2 D'intesa con i titolari del posto, il Tribunale può modificare durante il periodo di carica il volume d'impiego.
+
 Art.
 
 16
 
+Procedura di elezione
+
+1 La commissione del Gran Consiglio competente per la giustizia mette a pubblico concorso i posti che divengono
+
+vacanti.
+2 Essa esamina le competenze professionali e l'idoneità personale dei candidati; nel fare ciò può coinvolgere il rispettivo
+
+Tribunale o altri organi. Essa fornisce una raccomandazione a destinazione del Gran Consiglio.
+3 Il Gran Consiglio elegge in scrutini separati il presidente, il vicepresidente e gli altri membri del rispettivo Tribunale.
+
+Art.
+
+17
+
+Requisiti di eleggibilità
+
+1 I giudici dispongono della necessaria idoneità personale e delle necessarie competenze professionali, nonché di regola
+
+di una patente d'avvocato.
+2 Essi prendono domicilio nel Cantone al più tardi al momento dell'assunzione della funzione.
+
+Art.
+
+18
+
+Retribuzione e previdenza professionale
+
+La retribuzione e la previdenza professionale si conformano alla legislazione speciale. 13
+Art.
+
+19 14
+
+Attività accessorie
+
+I giudici non possono esercitare un'attività accessoria. In caso di dubbio la commissione del Gran Consiglio competente
+
+per la giustizia decide se si tratta di un'attività accessoria.
+Art.
+
+20
+
+Abbandono della carica
+
+1 I giudici devono comunicare le loro dimissioni almeno sei mesi in anticipo alla commissione del Gran Consiglio
+
+competente per la giustizia.
+2 Essi abbandonano la loro carica al più tardi alla fine dell'anno nel quale compiono il 68° anno di età.
+
+Art.
+
+21
+
+Non rielezione
+
+1 Se la commissione competente per la giustizia non vuole proporre un giudice per la rielezione, essa lo deve
+
+comunicare alla persona interessata prima della scadenza del periodo di carica e dare a questa e al Tribunale
+interessato la possibilità di prendere posizione.
+2 La commissione trasmette le prese di posizione al Gran Consiglio per conoscenza.
+
+C.
+Art.
+
+Attuariato
+22
+
+Effettivo e requisiti per l'assunzione
+
+1 Il Tribunale assume il numero necessario di attuari secondo le disposizioni cantonali in materia di diritto del personale.
+
+Esso stabilisce il volume di lavoro.
+2 Può essere assunto come attuario chi dispone di una formazione conclusa in diritto e di regola di una patente
+
+d'avvocato.
+Art.
+
+23
+
+Assunzione e previdenza professionale
+
+Le condizioni di assunzione e la previdenza professionale si conformano al diritto cantonale del personale
+rispettivamente al diritto cantonale sulla Cassa pensioni. Sono fatte salve disposizioni derogatorie contenute nella
+presente legge.
+Art.
+
+24
+
+Attività accessorie
+
+1 Gli attuari non possono esercitare un'attività accessoria che potrebbe pregiudicare l'esercizio della funzione o
+
+l'indipendenza e la reputazione del Tribunale.
+2 Sono vietate segnatamente:
+
+a)
+
+la rappresentanza di parti nei contenziosi dinanzi al rispettivo Tribunale;
+
+b)
+
+l'attività nel medesimo campo specifico nell'amministrazione competente per il rispettivo Tribunale;
+
+c)
+
+agli attuari del Tribunale amministrativo l'attività presso un'autorità cantonale o comunale, le cui decisioni vengono
+giudicate dal Tribunale amministrativo in caso di controversie.
+
+3 Le attività lucrative indipendenti e dipendenti necessitano dell'autorizzazione del rispettivo Tribunale.
+4 Le attività accessorie non retribuite devono essere notificate al rispettivo Tribunale.
+
+Art.
+
+25
+
+Attuari ad hoc
+
+1 Il presidente del Tribunale e i presidenti delle camere decidono se fare capo ad attuari ad hoc.
+2 Qualora il loro volume d'impiego presso il Tribunale superi il 40 percento, per quanto riguarda le attività accessorie per
+
+loro fanno stato le medesime disposizioni valide per gli attuari a tempo pieno e a titolo principale.
+D.
+Art.
+
+Cancelleria dei Tribunali
+26
+
+Effettivo e funzione
+
+1 La cancelleria si compone di un capo cancelleria e dell'altro personale necessario.
+2 Le condizioni di assunzione e la previdenza professionale si conformano al diritto cantonale del personale
+
+rispettivamente al diritto cantonale sulla Cassa pensioni. Sono fatte salve disposizioni derogatorie contenute nella
+presente legge.
+
+3.
+
+TRIBUNALI DISTRETTUALI
+
+Art.
+
+27
+
+Distretto
+
+Nell'ambito del suo potere giurisdizionale e dei compiti conferitigli dalla legge, il distretto ha capacità giuridica e di agire.
+Art.
+
+28
+
+Effettivo
+
+1 I tribunali distrettuali si compongono di un presidente a tempo pieno e di otto giudici a titolo accessorio.
+2 I tribunali distrettuali Albula e Inn si compongono ognuno di un presidente a titolo principale e di otto giudici a titolo
+
+accessorio.
+3 Il tribunale distrettuale Bernina si compone di un presidente a titolo accessorio e di otto giudici a titolo accessorio.
+4 Il tribunale distrettuale Plessur si compone di un presidente e di un vicepresidente a tempo pieno, nonché di otto giudici
+
+a titolo accessorio.
+5 Il Tribunale cantonale stabilisce per ogni tribunale il volume d'impiego del presidente e del vicepresidente, per quanto
+
+essi non siano attivi a tempo pieno.
+Art.
+
+29
+
+Elezione
+
+1 Gli aventi diritto di voto eleggono con scrutinio separato:
+
+a)
+
+il presidente;
+
+b)
+
+il vicepresidente a tempo pieno;
+
+c)
+
+gli altri giudici.
+
+2 I tribunali distrettuali eleggono i vicepresidenti a titolo accessorio dalla cerchia dei giudici a titolo accessorio.
+
+Art.
+
+30
+
+Attività accessorie
+
+Ai membri a tempo pieno dei tribunali distrettuali si applicano le disposizioni sulle attività accessorie per i giudici del
+Tribunale cantonale e del Tribunale amministrativo.
+Art.
+
+31
+
+Camere
+
+1 La giurisprudenza viene esercitata da collegi giudicanti composti da cinque (tribunale distrettuale) o tre (commissione
+
+del tribunale distrettuale) giudici o da parte del giudice unico.
+2 Ogni tribunale distrettuale costituisce una camera civile e una camera penale.
+
+Art.
+
+32
+
+Supplenza
+
+1 I giudici sono obbligati a sostituire i giudici nell'altra camera o nella commissione. Il tribunale disciplina la supplenza.
+2 Qualora un tribunale distrettuale non possa sedere al completo con i propri giudici, il Tribunale cantonale lo può
+
+completare con giudici del tribunale di un distretto confinante o può dichiarare competente un altro tribunale.
+Art.
+
+33
+
+Compiti presidenziali
+
+Il presidente dirige tutte le sedute, per quanto la presidenza di una camera non venga delegata ad un vicepresidente o
+ad un altro giudice.
+Art.
+
+34
+
+Amministrazione della giustizia
+
+1 Ogni tribunale distrettuale costituisce una commissione amministrativa composta da cinque membri che, fatte salve
+
+disposizioni derogatorie, è competente per elezioni, per questioni in materia di personale e per altri affari
+dell'amministrazione della giustizia.
+2 Le decisioni concernenti il diritto del personale possono essere impugnate al Tribunale cantonale.
+
+Art.
+
+35
+
+Attuariato
+
+1 Gli attuari non possono essere giudici a titolo accessorio presso il medesimo tribunale.
+2 Qualora il loro volume d'impiego presso il tribunale superi il 40 percento, per quanto riguarda le attività accessorie per
+
+essi fanno stato le medesime disposizioni valide per gli attuari a tempo pieno e a titolo principale del Tribunale cantonale
+e del Tribunale amministrativo.
+3 Il presidente decide se fare capo ad attuari ad hoc.
+
+Art.
+
+36
+
+Funzione e retribuzione
+
+1 La retribuzione dei presidenti e dei vicepresidenti a tempo pieno si conforma al diritto cantonale del personale. Per
+
+quanto riguarda il rapporto di impiego fanno stato le medesime disposizioni valide per i giudici del Tribunale cantonale e
+del Tribunale amministrativo.
+2 I tribunali distrettuali stabiliscono le retribuzioni dei vicepresidenti a titolo accessorio, degli altri giudici e degli attuari a
+
+titolo accessorio.
+3 Le condizioni di retribuzione e di assunzione degli attuari a tempo pieno e a titolo principale, nonché del personale di
+
+cancelleria si conformano al diritto cantonale del personale.
+4 Il Tribunale cantonale classifica i posti nelle classi di stipendio secondo il diritto cantonale sul personale, sulla base di
+
+rispettive proposte dell'Ufficio cantonale del personale e dell'organizzazione e dopo aver sentito i tribunali distrettuali.
+Esso disciplina le competenze, la procedura e altri dettagli in un'ordinanza.
+5 La previdenza professionale dei membri a tempo pieno e a titolo principale, nonché di tutti i collaboratori si conforma al
+
+diritto cantonale sulla Cassa pensioni.
+
+4.
+Art.
+
+PRESIDENTI DI CIRCOLO
+37
+
+Elezione e competenze giudiziarie
+
+1 L'elezione dei presidenti di circolo e dei loro supplenti si conforma al diritto cantonale e dei circoli.
+2 Le competenze giudiziarie risultano dal diritto cantonale.
+
+Art.
+
+38
+
+Supplenza
+
+Quando il presidente di circolo non può essere sostituito dal supplente, il Tribunale cantonale designa un supplente
+straordinario.
+Art.
+
+39
+
+Retribuzione
+
+La retribuzione dei presidenti di circolo compete ai circoli. Il Tribunale cantonale può allestire direttive unitarie al riguardo.
+III.
+
+Disposizioni procedurali generali
+
+1.
+
+NUMERO LEGALE E RICUSA
+
+Art.
+
+40
+
+Numero legale
+
+1 I tribunali possono dibattere e deliberare validamente solo se siedono al completo.
+2 Solo in caso di assenza o ritiro imprevisto di singoli giudici, salvo che una parte chieda il completamento del tribunale,
+
+un collegio di cinque giudici può giudicare validamente se siedono almeno tre giudici e un collegio di tre giudici può
+giudicare validamente se siedono almeno due giudici.
+Art.
+
+41
+
+Motivi di esclusione
+
+1 I coniugi, i partner registrati, le persone che vivono in una convivenza di fatto e i fidanzati, nonché i parenti e gli affini
+
+fino al secondo grado non possono fungere contemporaneamente da giudici o attuari in una seduta di tribunale.
+2 Fa stato l'ordine di precedenza risultante dall'elezione.
+
+Art.
+
+42
+
+Motivi di ricusa
+
+I giudici e gli attuari (membri del tribunale) devono ricusarsi in tutte le pratiche:
+a)
+
+nelle quali essi stessi, il coniuge, il partner registrato, la persona con cui vivono in una convivenza di fatto o il
+fidanzato, i parenti o gli affini fino al terzo grado o le persone sotto la loro protezione partecipano al procedimento,
+sono danneggiati da un reato da giudicarsi o in altro modo interessati immediatamente all'esito del procedimento;
+
+b)
+
+nelle quali hanno rapporti particolari di amicizia o di inimicizia con una parte o un danneggiato o con un'altra
+persona interessata dal procedimento;
+
+c)
+
+nelle quali hanno speciali obblighi o un rapporto speciale di dipendenza nei confronti di una delle parti o un
+
+danneggiato o verso un'altra persona interessata dal procedimento;
+d)
+
+nelle quali hanno dato consigli a una parte o a un danneggiato o ad un'altra persona interessata dal procedimento
+per la stessa pratica;
+
+e)
+
+nelle quali hanno collaborato ad una decisione di autorità inferiori o sono stati conciliatori in materia;
+
+f)
+
+nelle quali sono stati testimoni o periti;
+
+g)
+
+nelle quali appaiono prevenuti per altri motivi.
+
+Art.
+
+43
+
+Obbligo di denuncia
+
+1 Ogni membro del tribunale che riconosce in sé un motivo di ricusa, deve comunicarlo al presidente della camera
+
+competente.
+2 Se il motivo di ricusa concerne il presidente della camera competente, il suo supplente provvede allo svolgimento
+
+dell'ulteriore procedimento.
+Art.
+
+44
+
+Domanda di ricusa
+
+1 Le parti possono far valere un motivo di ricusa presso il presidente della camera competente entro dieci giorni dal
+
+momento in cui ne hanno preso atto.
+2 Se il motivo di ricusa è diventato noto soltanto con o dopo la pronuncia della sentenza, esso deve essere fatto valere
+
+tramite i rimedi legali.
+Art.
+
+45
+
+Procedura
+
+1 Riguardo a questioni di ricusa contestate, il presidente della camera competente deve sentire il membri del tribunale
+
+interessato.
+2 Il presidente della camera competente può udire anche le altre parti nella procedura ed esegue, se necessario, una
+
+procedura probatoria sommaria.
+Art.
+
+46
+
+Decisione
+
+1 Le questioni di ricusa contestate vengono decise dal tribunale competente per la causa principale in assenza dei
+
+membri del tribunale contestati.
+2 Se in un collegio di cinque giudici ne restano meno di tre o in un collegio di tre giudici ne restano meno di due, vengono
+
+chiamati i necessari supplenti.
+3 Questioni di ricusa contestate che concernono i presidenti di circolo o i loro supplenti, vengono decise dal Tribunale
+
+cantonale.
+4 Decisioni dei tribunali civili e penali di prima istanza relative a questioni di ricusa contestate possono essere impugnate
+
+entro dieci gironi al Tribunale cantonale.
+Art.
+
+47
+
+Effetto di un motivo di ricusa
+a posteriori
+
+1 Se un motivo di ricusa è subentrato soltanto a posteriori, gli atti di procedura già conclusi non possono per questo
+
+venire annullati.
+2 Se un motivo di ricusa già esistente viene alla luce soltanto a posteriori, la stessa l'autorità che decide sulla ricusa
+
+decide anche quali atti del procedimento debbano essere ripetuti.
+
+2.
+Art.
+
+DIBATTIMENTO IN TRIBUNALE
+48
+
+Consegna del voto
+
+1 Ogni giudice è obbligato a pronunciarsi per le sentenze.
+2 Il tribunale procede con scrutinio aperto alle votazioni.
+3 In caso di parità di voti, il voto del presidente della camera competente conta doppio.
+
+Art.
+
+49
+
+Lingue ufficiali
+
+La determinazione delle lingue ufficiali si conforma alla legge cantonale sulle lingue 15 .
+Art.
+
+50
+
+Segreto d'ufficio
+
+1 I giudici, gli attuari e il personale di cancelleria sono obbligati al segreto.
+2 Il segreto d'ufficio vale anche per esperti, interpreti e altre persone coinvolte. Essi devono essere resi attenti dal
+
+presidente della camera competente all'obbligo di serbare il segreto e alle conseguenze di diritto penale in caso di
+violazione dello stesso.
+3 Il Tribunale cantonale rispettivamente il Tribunale amministrativo decide sullo scioglimento dal segreto d'ufficio per la
+
+testimonianza dinnanzi a un tribunale e per l'edizione di atti.
+
+3.
+Art.
+
+PUBBLICITà
+51
+
+Pubblicità dei dibattimenti
+
+1 Fatta eccezione per le deliberazioni relative alle sentenze, i dibattimenti in tribunale sono pubblici. Sono fatte salve
+
+disposizioni legali derogatorie.
+2 Per motivi importanti, il presidente della camera competente può escludere il pubblico, segnatamente se ciò è
+
+necessario per salvaguardare l'ordine e la morale pubblici o i diritti della personalità degli interessati.
+3 Sono vietate riprese e registrazioni dei dibattimenti in tribunale.
+
+Art.
+
+52
+
+Pubblicità delle decisioni
+
+1 Il tribunale rende le decisioni accessibili al pubblico in forma adeguata, per quanto ciò sia previsto dal diritto di rango
+
+superiore o se esiste un interesse pubblico giustificato.
+2 Il Tribunale cantonale e il Tribunale amministrativo pubblicano sentenze importanti.
+
+IV.
+
+Vigilanza e assistenza giudiziaria
+
+1.
+
+VIGILANZA E ALTA VIGILANZA
+
+A.
+
+Disposizioni generali
+
+Art.
+
+53
+
+Principio
+
+1 La vigilanza e l'alta vigilanza sui tribunali si limitano unicamente alla gestione e all'amministrazione della giustizia.
+2 In questioni di giurisprudenza non possono essere dettate norme o date istruzioni ai tribunali né da autorità giudiziarie
+
+superiori né da autorità amministrative. Fanno eccezione le decisioni di rinvio in procedure di ricorso.
+Art.
+
+54
+
+Competenze
+
+1 L'autorità di vigilanza procede d'ufficio o su ricorso contro irregolarità.
+2 Essa può segnatamente:
+
+a)
+
+intimare alle autorità colpevoli di fare il loro dovere, se necessario fissando un termine;
+
+b)
+
+in caso di ripetuta trasgressione dei doveri o di insubordinazione, incaricare un altro membro del tribunale o un'altra
+autorità giudiziaria dell'adempimento del loro dovere;
+
+c)
+
+ordinare sanzioni disciplinari contro gli organi responsabili in caso di violazione colposa dei loro doveri.
+
+Art.
+
+55
+
+Sanzioni disciplinari
+
+1 Esperite le indagini e udita la persona interessata, l'autorità di vigilanza competente può infliggere le seguenti sanzioni
+
+disciplinari a seconda della gravità della colpa:
+a)
+
+diffida;
+
+b)
+
+multa fino a 10 000 franchi;
+
+c)
+
+sospensione dalle funzioni fino a sei mesi;
+
+d)
+
+destituzione.
+
+2 È fatta salva la responsabilità civile e penale.
+
+B.
+Art.
+
+Vigilanza del Tribunale cantonale
+56
+
+Principio
+
+1 Il Tribunale cantonale chiede a tutti i rami dell'amministrazione della giustizia civile e penale di stendere un rapporto
+
+annuale sulla loro attività.
+2 Esso esercita in maniera opportuna la vigilanza sul loro funzionamento e può impartire loro istruzioni generali.
+
+Art.
+
+57
+
+Ricorso di vigilanza
+
+1 I ricorsi di vigilanza contro un tribunale distrettuale o un presidente di circolo devono essere inoltrati al Tribunale
+
+cantonale.
+2 Per il resto, per la procedura di ricorso fanno stato le disposizioni della legge sulla giustizia amministrativa 16 .
+
+Art.
+
+58
+
+Competenza
+
+1 La Corte plenaria è competente per decisioni con le quali i giudici dei distretti e dei circoli possono venire sospesi
+
+temporaneamente nelle loro funzioni o destituiti.
+2 Mediante ordinanza il Tribunale può affidare gli altri affari della vigilanza sulla giustizia ad un altro organo interno al
+
+Tribunale.
+C.
+Art.
+
+Vigilanza e alta vigilanza del Gran Consiglio
+59
+
+Principio
+
+1 Il Gran Consiglio esercita la vigilanza sul Tribunale cantonale e sul Tribunale amministrativo, come pure l'alta vigilanza
+
+sugli altri settori della giustizia.
+2 Il Tribunale cantonale e il Tribunale amministrativo gli presentano ogni anno rapporto sulla loro attività.
+3 Il rapporto del Tribunale cantonale tratta anche dell'attività degli altri organi giudiziari soggetti alla sua vigilanza.
+4 I diritti d'informazione speciali si conformano alla legislazione sul Gran Consiglio.
+
+Art.
+
+60
+
+Competenza
+
+1 Il Gran Consiglio è competente per sanzioni disciplinari con le quali i giudici cantonali possono venire sospesi
+
+temporaneamente nelle loro funzioni o destituiti.
+2 Le ulteriori sanzioni disciplinari possono essere pronunciate dalla commissione del Gran Consiglio competente per la
+
+giustizia.
+Art.
+
+61
+
+Ricorso di vigilanza
+
+I ricorsi di vigilanza contro il Tribunale cantonale o il Tribunale amministrativo devono essere inoltrati al Gran Consiglio.
+
+2.
+Art.
+
+ASSISTENZA GIUDIZIARIA
+62
+
+Assistenza giudiziaria cantonale, intercantonale e internazionale
+
+1 I tribunali sono tenuti a prestare assistenza giuridica reciproca. La competenza delle autorità tenute a prestare
+
+assistenza giudiziaria si conforma al diritto cantonale.
+2 L'assistenza giudiziaria nei confronti di autorità inquirenti e giudiziarie di altri Cantoni si conforma alle disposizioni del
+
+diritto cantonale e di quello di rango superiore.
+3 L'assistenza giudiziaria deve essere prestata anche a tribunali e uffici esteri, qualora ciò sia previsto da trattati
+
+internazionali o dal diritto federale.
+V.
+Art.
+
+Contabilità
+63
+
+Finanze e contabilità
+
+1 Ogni tribunale gestisce le finanze e la contabilità secondo i principi del diritto cantonale sulla gestione finanziaria.
+2 Il Tribunale cantonale approva il preventivo e il conto annuale dei tribunali distrettuali dopo l'esame da parte del
+
+Controllo cantonale delle finanze e su proposta di quest'ultimo.
+3 Esso disciplina in un'ordinanza i dettagli relativi alle finanze e alla contabilità dei tribunali distrettuali. Il Dipartimento
+
+competente per le finanze, il Controllo delle finanze e i tribunali distrettuali devono essere sentiti preventivamente.
+Art.
+
+64
+
+Spese giudiziarie
+
+1 Per il loro lavoro, i tribunali riscuotono dalle parti spese giudiziarie secondo le relative norme procedurali e i regolamenti
+
+tariffari.
+2 Le spese vengono addebitate nelle sentenze e nelle decisioni.
+3 Le pene pecuniarie e le multe inflitte dalle autorità giudiziarie spettano alla cassa del tribunale competente di prima
+
+istanza.
+Art.
+
+65
+
+Assunzione delle spese
+
+1 Per quanto le spese della giurisprudenza non siano coperte da spese giudiziarie, pene pecuniarie, multe ed eventuali
+
+ulteriori introiti, esse sono a carico:
+a)
+
+del Cantone per quanto riguarda il Tribunale cantonale e il Tribunale amministrativo;
+
+b)
+
+in misura della metà ciascuno del Cantone e dei comuni facenti capo ai rispettivi tribunali per quanto riguarda i
+tribunali distrettuali.
+
+2 Le aliquote dei comuni si conformano al numero di abitanti secondo il censimento federale.
+
+VI.
+Art.
+
+Disposizioni finali
+66
+
+Abrogazioni
+
+1 Con l'entrata in vigore della presente legge sono abrogati i seguenti atti normativi:
+
+a)
+
+legge statutaria sui tribunali del 24 settembre 1978 17 (CSC 310.000);
+
+b)
+
+legge sull'incompatibilità di funzionari ufficiali nel Cantone dei Grigioni del 3 marzo 1968 18 (CSC 170.010).
+
+2 Se atti normativi vigenti rinviano a disposizioni che vengono sostituite dalla presente legge, vengono applicate le
+
+prescrizioni corrispondenti della presente legge.
+Art.
+
+67
+
+Modifica di atti normativi
+
+1 La modifica di leggi è disciplinata nell'appendice 19 .
+2 Se ordinanze emanate dal Gran Consiglio che non corrispondono alle disposizioni dell'articolo 32 capoverso 1 della
+
+Costituzione cantonale sono in contraddizione con la regolamentazione della presente legge sulla composizione del
+tribunale, il Gran Consiglio può adeguarle alla presente legge tramite ordinanza 20 .
+Art.
+
+68
+
+Coordinamento con la revisione parziale LGP del 24 aprile 2006
+
+Se disposizioni della legge sulla giustizia penale vengono modificate con la revisione parziale del 24 aprile 2006 e con la
+presente legge e se la revisione parziale entra in vigore contemporaneamente alla presente legge o dopo di essa, il testo
+di queste disposizioni si conforma al numero 8 dell'appendice alla presente legge.
+Art.
+
+69
+
 Referendum ed entrata in vigore
 
-1 La presente legge è soggetta a referendum facoltativo 6 .
-2 Il Governo stabilisce l'entrata in vigore 7 .
+1 La presente legge è soggetta a referendum facoltativo.
+2 Il Governo stabilisce l'entrata in vigore 21 .
+3 L'articolo 15 entra in vigore con il prossimo periodo di carica 2009-2012.
+4 L'articolo 7, l'articolo 14 capoverso 2 lettere a e f, l'articolo 17 capoverso 2, l'articolo 36 capoverso 4 frase 2, l'articolo 39
+
+frase 2, l'articolo 55 capoverso 1 lettere c e d, l'articolo 58, l'articolo 60 e l'articolo 63 capoverso 3 della presente legge,
+nonché l'articolo 21 capoverso 2 della legge sulla gestione finanziaria secondo il numero 11 dell'appendice alla presente
+legge entrano in vigore soltanto quando la revisione parziale della Costituzione cantonale del 31 agosto 2006 sarà stata
+approvata.
+
+5 Se la revisione parziale della Costituzione cantonale del 31 agosto 2006 verrà respinta, la Commissione di redazione
+
+del Gran Consiglio adegua la numerazione degli articoli e dei capoversi e il testo delle disposizioni sottostanti sarà il
+seguente:
+a)
+
+articolo 36 capoverso 4 e frase 2: Il Gran Consiglio disciplina le competenze, la procedura e altri dettagli in
+un'ordinanza;
+
+b)
+
+articolo 39 frase 2: Il Gran Consiglio può allestire direttive unitarie al riguardo;
+
+c)
+
+articolo 60: La commissione del Gran Consiglio competente per la giustizia è competente per le sanzioni
+disciplinari;
+
+d)
+
+articolo 63 capoverso 3: Il Gran Consiglio disciplina in un'ordinanza i dettagli relativi alla contabilità dei tribunali
+distrettuali.
 
 Note finali
 1
 
-PGC 2006/2007, 400
+CSC 110.100
 
 2
 
-CSC 110.100
+Pagina 457
 
 3
 
-Pagina 1079
+PGC 2006/2007, 208
 
 4
 
-RS 831.10
+Conformemente al DG del 20 mar. 2007, il capoverso 1 entra in vigore il 1° gen. 2009.
 
 5
 
-La LOG non è ancora stata posta in vigore.
+Conformemente al DG del 20 mar. 2007, il capoverso 2 entra in vigore il 1° gen. 2009.
 
 6
 
-Il termine di referendum è scaduto inutilizzato il 24 gennaio 2007.
+Conformemente al DG del 20 mar. 2007, il capoverso 2 lettera b entra in vigore il 1° gen. 2009.
 
 7
 
-Posta in vigore con DG del 30 gen. 2007 con effetto retroattivo al 1° gen. 2007.
+Conformemente al DG del 20 mar. 2007, il capoverso 2 lettera c entra in vigore il 1° gen. 2009.
+
+8
+
+Conformemente al DG del 20 mar. 2007, il capoverso 2 lettera d entra in vigore il 1° gen. 2009.
+
+9
+
+Conformemente al DG del 20 mar. 2007, il capoverso 2 lettera e entra in vigore il 1° gen. 2009.
+
+10
+
+Conformemente al DG del 20 mar. 2007, il capoverso 2 lettera f entra in vigore il 1° gen. 2009.
+
+11
+
+Conformemente al DG del 20 mar. 2007, il capoverso 2 lettera g entra in vigore il 1° gen. 2009.
+
+12
+
+Conformemente al DG del 20 mar. 2007, l'articolo 15 entra in vigore il 1° gen. 2009.
+
+13
+
+CSC 173.050
+
+14
+
+Conformemente al DG del 20 mar. 2007, l'articolo 19 entra in vigore il 1° gen. 2009.
+
+15
+
+CSC 492.100
+
+16
+
+CSC 370.100
+
+17
+
+AGS 1978, 344 e AGS 2006, FUC 702
+
+18
+
+AGS 1968, 21
+
+19
+
+L'appendice non è contenuta nel CSC, cfr. AGS 2006, FUC 4634
+
+20
+
+AGS 2007, FUC 1042
+
+21
+
+Posta in vigore il 1° gen. 2008 con DG del 20 mar. 2007.
