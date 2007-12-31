@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "672.33"
 title: "Regierungsratsbeschluss über die Bezeichnung der zuständigen Stelle des Staates für den Vollzug des Grossratsbeschlusses über Luftreinhaltemassnahmen"
 lang: "de"
-version: "1987-01-08"
-source: "https://www.lexfind.ch/tolv/76258/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/76259/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15260"
 format: "pdf"
 ---
@@ -22,19 +22,16 @@ Luftreinhaltemassnahmen vom 8. Januar 19872
 als Beschluss:
 
 Zuständige Stelle
-Art. 1.
-1 Zuständige Stelle des Staates für den Vollzug des Grossratsbeschlusses über
-Luftreinhaltemassnahmen3 ist die Fachstelle für Luftreinhaltung.
+Art. 1.3
+1 Zuständige Stelle des Kantons für den Vollzug des Grossratsbeschlusses
+über Luftreinhaltemassnahmen4 ist die das Amt für Umwelt und Energie.
 Vollzugsbeginn
 Art. 2.
 1 Dieser Beschluss wird ab 8. Januar 1987 angewendet.
-Der Landammann:
-Edwin Koller
-Im Namen des Regierungsrates,
-Für den Staatsschreiber:
-Fürsprecher Georg Wanner
 
-1 Im Amtsblatt veröffentlicht am 26. Januar 1987, ABl 1987, 118; in
-Vollzug ab 8. Januar 1987.
+1 nGS 22–18. Im Amtsblatt veröffentlicht am 26. Januar 1987, ABl 1987,
+118; in Vollzug ab 8. Januar 1987. Geändert durch Abschnitt II Ziff. 35 des
+VI. Nachtrags zum GeschR vom 30. Oktober 2007, nGS 42–101 (sGS 141.3).
 2 sGS 672.32.
-3 sGS 672.32.
+3 Geändert durch VI. Nachtrag zum GeschR.
+4 sGS 672.32.
