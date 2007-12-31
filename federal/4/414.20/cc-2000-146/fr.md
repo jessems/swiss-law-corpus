@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/146"
 title: "Loi fédérale du 8 octobre 1999 sur l'aide aux universités et la coopération dans le domaine des hautes écoles (Loi sur l'aide aux universités, LAU)"
 short: "LAU"
 lang: "fr"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/146/20040501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-146-20040501-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/146/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-146-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dans le domaine des hautes écoles
 414.20
 
 (Loi sur l’aide aux universités, LAU)
-du 8 octobre 1999 (Etat le 20 avril 2004)
+du 8 octobre 1999 (Etat le 1er janvier 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 63 et 64 de la Constitution fédérale1;
@@ -81,7 +81,7 @@ RS 101
 2
 FF 1999 271
 3
-RS 414.23
+RO 1999 1503
 
 1
 
@@ -458,9 +458,10 @@ Art. 176
 
 Contributions forfaitaires allouées aux institutions
 
-Le Groupement de la science et de la recherche peut conclure des contrats de prestations avec les institutions ayant droit à des subventions et leur allouer une contribution forfaitaire pour la couverture de leurs frais en lieu et place d’une subvention au
-sens de l’art. 15. La contribution ne peut excéder 45 % des frais d’exploitation
-effectifs.
+Le Secrétariat d’Etat à l’éducation et à la recherche7 peut conclure des contrats de
+prestations avec les institutions ayant droit à des subventions et leur allouer une
+contribution forfaitaire pour la couverture de leurs frais en lieu et place d’une subvention au sens de l’art. 15. La contribution ne peut excéder 45 % des frais
+d’exploitation effectifs.
 
 Section 4
 
@@ -473,26 +474,31 @@ Principes
 1 Dans les limites des crédits ouverts, des contributions aux investissements sont
 
 allouées pour l’enseignement, la recherche et d’autres services dans les universités.
-2 Les contributions sont versées pour:
-
-a.
 
 6
 
-6
+7
 
-l’achat, la construction ou la transformation de bâtiments lorsque le montant
-des dépenses dépasse 3 millions de francs;
+6
 
 Nouvelle teneur selon le ch. II 3 de l’annexe à la LF du 22 mars 2002 sur l’adaptation des
 dispositions du droit fédéral en matière d’organisation, en vigueur depuis le 1er fév. 2003
 (RO 2003 187 188; FF 2001 3657).
+La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du
+17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
 Aide aux universités - Loi
 
-b.
-
 414.20
+
+2 Les contributions sont versées pour:
+
+a.
+
+l’achat, la construction ou la transformation de bâtiments lorsque le montant
+des dépenses dépasse 3 millions de francs;
+
+b.
 
 l’acquisition et l’installation d’appareils scientifiques, de machines et
 d’engins et de moyens informatiques lorsque le montant des dépenses
@@ -501,10 +507,9 @@ dépasse 300 000 francs.
 3 Les contributions sont versées pour des projets rationnels qui satisfont aux princi-
 
 pes de la répartition des tâches et de la collaboration entre les hautes écoles.
-4 La contribution maximale de la Confédération s’échelonne entre 30 % et 55 % des
+4 La contribution maximale de la Confédération s’élève à 30 % des dépenses; elle
 
-dépenses selon la capacité financière du canton; elle ne peut dépasser 45 % lorsqu’il
-s’agit d’une institution ayant droit aux subventions.
+s’élève à 45 % lorsqu’il s’agit d’une institution ayant droit aux subventions.8
 5 Ne donnent pas droit à une contribution, en particulier:
 
 a.
@@ -552,15 +557,21 @@ projet durant une période déterminée.
 2 Les cantons universitaires, les universités et les institutions participant au projet
 
 doivent fournir, en principe, une contribution appropriée.
-3 Le Conseil fédéral règle le calcul des dépenses donnant droit à une subvention. Il
+8
 
-évalue la contribution que le bénéficiaire est tenu d’apporter en vertu de l’al. 2.
+Nouvelle teneur selon le ch. II 5 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
+vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
 
 7
 
 414.20
 
 Haute école
+
+3 Le Conseil fédéral règle le calcul des dépenses donnant droit à une subvention. Il
+
+évalue la contribution que le bénéficiaire est tenu d’apporter en vertu de l’al. 2.
 
 Chapitre 4
 
@@ -607,18 +618,18 @@ Art. 24
 
 Abrogation du droit en vigueur
 
-La loi fédérale du 22 mars 1991 sur l’aide aux universités7 est abrogée.
+La loi fédérale du 22 mars 1991 sur l’aide aux universités9 est abrogée.
 Art. 25
 
 Modification du droit en vigueur
 
-La loi fédérale du 9 octobre 1992 sur la statistique fédérale8 est modifiée comme
+La loi fédérale du 9 octobre 1992 sur la statistique fédérale10 est modifiée comme
 suit:
 Art. 10, al. 3ter
 ...
 
-7
-8
+9
+10
 
 8
 
@@ -656,7 +667,7 @@ manière progressive.
 
 troisième année 75 % et la quatrième année 100 % sont versés conformément à
 l’art. 15. La fraction restante est répartie entre les ayants droit conformément aux
-art. 5 et 6 de la loi fédérale du 22 mars 1991 sur l’aide aux universités9.
+art. 5 et 6 de la loi fédérale du 22 mars 1991 sur l’aide aux universités11.
 Art. 28
 
 Investissements en cours
@@ -664,7 +675,7 @@ Investissements en cours
 Les investissements décidés de bonne foi par un canton universitaire avant l’entrée
 en vigueur de la présente loi, en vertu d’un décret voté par un parlement cantonal,
 sont subventionnés pour les années 2000 à 2002 conformément à la loi du 22 mars
-1991 sur l’aide aux universités10.
+1991 sur l’aide aux universités12.
 
 Section 3
 
@@ -674,15 +685,19 @@ Art. 29
 1 La présente loi est sujette au référendum facultatif.
 2 Elle a effet jusqu’au 31 décembre 2007.
 3 Le Conseil fédéral fixe la date de l’entrée en vigueur.
+4 La présente loi est prorogée jusqu’au 31 décembre 2011.13
 
-Date de l’entrée en vigueur: 1er avril 200011
+Date de l’entrée en vigueur: 1er avril 200014
 
-9
-10
 11
+12
+13
+14
 
 [RO 1992 1027, 1993 2080 annexe ch. 8, 1994 1634 ch. I 2, 1996 565]
 [RO 1992 1027, 1993 2080 annexe ch. 8, 1994 1634 ch. I 2, 1996 565]
+Introduit par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2008 307; FF 2007 1149).
 ACF du 13 mars 2000 (RO 2000 957)
 
 9
@@ -690,17 +705,5 @@ ACF du 13 mars 2000 (RO 2000 957)
 414.20
 
 10
-
-Haute école
-
-Aide aux universités - Loi
-
-414.20
-
-11
-
-414.20
-
-12
 
 Haute école

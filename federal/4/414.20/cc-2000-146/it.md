@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/146"
 title: "Legge federale dell' 8 ottobre 1999 sull'aiuto alle università e la cooperazione nel settore universitario (Legge sull'aiuto alle università, LAU)"
 short: "LAU"
 lang: "it"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/146/20040501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-146-20040501-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/146/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-146-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,8 +16,8 @@ nel settore universitario
 
 414.20
 
-(Legge sull’aiuto alle università; LAU)
-dell’8 ottobre 1999 (Stato 20 aprile 2004)
+(Legge sull’aiuto alle università, LAU)
+dell’8 ottobre 1999 (Stato 1° gennaio 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 63 e 64 della Costituzione federale1;
@@ -77,7 +77,7 @@ RS 101
 2
 FF 1999 243
 3
-RS 414.23
+RU 1999 1503
 
 1
 
@@ -395,15 +395,16 @@ funzione delle loro prestazioni in materia d’insegnamento e di ricerca.
 
 studente. Questi contributi sono calcolati in particolare sulla base della durata regolamentare degli studi e dell’appartenenza degli studenti a determinate discipline
 accademiche.
-3 Per il calcolo della quota relativa alla ricerca si tiene conto segnatamente di presta-
 
-zioni nel campo della ricerca e dell’acquisizione di fondi di terzi (Fondo nazionale
 5
 
 414.20
 
 Scuola universitaria
 
+3 Per il calcolo della quota relativa alla ricerca si tiene conto segnatamente di presta-
+
+zioni nel campo della ricerca e dell’acquisizione di fondi di terzi (Fondo nazionale
 svizzero, fondi di progetti dell’Unione europea, fondi della Commissione della tecnologia e dell’innovazione, fondi privati e pubblici).
 4 Al massimo il 10 per cento dell’importo globale annuo va ripartito in funzione del
 
@@ -429,9 +430,11 @@ Art. 175
 
 Contributi fissi agli istituti
 
-Il Gruppo della scienza e della ricerca può concludere contratti di prestazioni con gli
-istituti che hanno diritto a un sussidio e versare loro un contributo fisso alle spese di
-gestione invece di un sussidio calcolato conformemente all’articolo 15. Questo contributo non deve superare il 45 per cento delle spese di gestione effettive.
+La Segreteria di Stato per l’educazione e la ricerca6 può concludere contratti di
+prestazioni con gli istituti che hanno diritto a un sussidio e versare loro un contributo
+fisso alle spese di gestione invece di un sussidio calcolato conformemente
+all’articolo 15. Questo contributo non deve superare il 45 per cento delle spese di
+gestione effettive.
 
 Sezione 4: Sussidi agli investimenti
 Art. 18
@@ -445,10 +448,26 @@ all’insegnamento, alla ricerca e ad altre installazioni universitarie.
 
 a.
 
+5
+
+6
+
+6
+
 l’acquisto, la costruzione o la trasformazione di edifici che comportano una
 spesa superiore a 3 milioni di franchi per il singolo caso;
 
+Nuovo testo giusta il n. II 3 dell’all. alla LF del 22 mar. 2002 concernente l’adeguamento
+di disposizioni organizzative del diritto federale, in vigore dal 1° feb. 2003
+(RU 2003 187 188; FF 2001 3431).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+
+Aiuto alle università - LF
+
 b.
+
+414.20
 
 l’acquisto e l’installazione di apparecchi scientifici, macchine e attrezzature,
 come pure di mezzi informatici, che comportano una spesa superiore a
@@ -457,23 +476,10 @@ come pure di mezzi informatici, che comportano una spesa superiore a
 3 I sussidi sono concessi per progetti economici e conformi alle esigenze della ripar-
 
 tizione dei compiti e della collaborazione tra le scuole universitarie.
+4 La quota finanziata dalla Confederazione ammonta al massimo al 30 per cento
 
-5
-
-6
-
-Nuovo testo giusta il n. II 3 dell’all. alla LF del 22 mar. 2002 concernente l’adeguamento
-di disposizioni organizzative del diritto federale, in vigore dal 1° feb. 2003
-(RU 2003 187 188; FF 2001 3431).
-
-Aiuto alle università - LF
-
-414.20
-
-4 La quota finanziata dalla Confederazione ammonta al massimo al 30–55 per cento
-
-delle spese, a seconda della capacità finanziaria del Cantone universitario; ammonta
-al 45 per cento al massimo per gli istituti che hanno diritto a un sussidio.
+delle spese; ammonta al massimo al 45 per cento per gli istituti che hanno diritto a
+un sussidio.7
 5 Non sono sussidiabili, in particolare:
 
 a.
@@ -521,6 +527,10 @@ partecipano ai progetti devono fornire un proprio contributo adeguato.
 3 Il Consiglio federale disciplina il calcolo delle spese sussidiabili. Valuta il contri-
 
 buto che il beneficiario è tenuto a fornire conformemente al capoverso 2.
+7
+
+Nuovo testo giusta il n. II 5 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore
+dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
 
 7
 
@@ -566,17 +576,17 @@ Art. 24
 
 Diritto previgente: abrogazione
 
-La legge federale del 22 marzo 19916 sull’aiuto alle università è abrogata.
+La legge federale del 22 marzo 19918 sull’aiuto alle università è abrogata.
 Art. 25
 
 Modifica del diritto vigente
 
-La legge del 9 ottobre 19927 sulla statistica federale è modificata come segue:
+La legge del 9 ottobre 19929 sulla statistica federale è modificata come segue:
 Art. 10 cpv. 3ter
 ...
 
-6
-7
+8
+9
 
 8
 
@@ -609,7 +619,7 @@ progressivamente.
 
 terzo anno il 75 per cento e nel quarto anno il 100 per cento dei sussidi di base
 conformemente all’articolo 15. L’importo rimanente è ripartito tra gli aventi diritto
-conformemente agli articoli 5 e 6 della legge federale del 22 marzo 19918 sull’aiuto
+conformemente agli articoli 5 e 6 della legge federale del 22 marzo 199110 sull’aiuto
 alle università.
 Art. 28
 
@@ -618,22 +628,26 @@ Investimenti correnti
 Gli impegni contratti in buona fede da un Cantone universitario sulla base di un atto
 normativo emanato da un Parlamento cantonale, prima dell’entrata in vigore della
 presente legge, sono sussidiati per gli anni 2000–2002 conformemente alla legge
-federale del 22 marzo 19919 sull’aiuto alle università.
+federale del 22 marzo 199111 sull’aiuto alle università.
 
 Sezione 3: Referendum, entrata in vigore e durata di validità
 Art. 29
 1 La presente legge sottostà al referendum facoltativo.
 2 La presente legge rimane in vigore fino al 31 dicembre 2007.
 3 Il Consiglio federale ne determina l’entrata in vigore.
+4 La validità della presente legge è prorogata sino al 31 dicembre 2011.12
 
-Data dell’entrata in vigore: dal 1° aprile 200010
+Data dell’entrata in vigore: dal 1° aprile 200013
 
-8
-9
 10
+11
+12
+13
 
 [RU 1992 1027, 1993 2080 all. n. 8, 1994 1634 I 2, 1996 565]
 [RU 1992 1027, 1993 2080 all. n. 8, 1994 1634 I 2, 1996 565]
+Introdotto dal n. I della LF del 5 ott. 2007, in vigore dal 1° gen. 2008 (RU 2008 307;
+FF 2007 1131).
 DCF del 13 mar. 2000 (RU 2000 957).
 
 9
