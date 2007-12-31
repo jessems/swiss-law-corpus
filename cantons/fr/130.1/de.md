@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "130.1"
 title: "Gesetz über den Justizrat"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/29823/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/29824/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6238"
 format: "pdf"
 ---
@@ -54,6 +54,8 @@ b) Er übt die disziplinarische Aufsicht über die Mitglieder der
 richterlichen Gewalt und der Staatsanwaltschaft aus.
 c) Er beantwortet die Fragen über die Gerichtsverwaltung, die an den
 Grossen Rat gerichtet werden.
+d) Er übt des Weiteren alle Befugnisse aus, die ihm vom
+Gerichtsorganisationsgesetz übertragen werden.
 2 Er nimmt Stellung zuhanden des Grossen Rates zu den Bewerbungen für
 die Stellen der richterlichen Gewalt und der Staatsanwaltschaft.
 3 Die Unabhängigkeit der Gerichtsbehörden in der Ausübung ihrer
@@ -79,7 +81,6 @@ Stellungnahme bei Richterwahlen
 Die Aufgaben des Justizrats bei der Vorbereitung der Wahlen der
 Mitglieder der richterlichen Gewalt und der Staatsanwaltschaft werden in
 einem Spezialgesetz geregelt.
-
 2
 
 Justizrat – G

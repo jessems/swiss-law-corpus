@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "130.1"
 title: "Gesetz über den Justizrat"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/29823/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/29824/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6238"
 format: "pdf"
 ---
@@ -51,7 +51,9 @@ Ministère public ;
 b) il exerce la surveillance disciplinaire des membres du Pouvoir
 judiciaire et du Ministère public ;
 c) il répond aux questions posées au Grand Conseil portant sur
-l'administration de la justice.
+l'administration de la justice ;
+d) il exerce en outre les attributions qui lui sont dévolues par la loi
+d’organisation judiciaire.
 2 Il préavise, à l’intention du Grand Conseil, les candidatures aux postes du
 Pouvoir judiciaire et du Ministère public.
 3 L’indépendance des autorités judiciaires dans l’exercice de leurs
@@ -82,14 +84,14 @@ Exercice de la surveillance
 suit :
 a) il examine les rapports annuels du Tribunal cantonal, des autres
 autorités judiciaires et du Ministère public ;
-b) il procède, au moins une fois par année, à l’inspection des autorités
-judiciaires et du Ministère public ;
 2
 
 Conseil de la magistrature – L
 
 130.1
 
+b) il procède, au moins une fois par année, à l’inspection des autorités
+judiciaires et du Ministère public ;
 c) il traite les dénonciations et les plaintes concernant les membres du
 Pouvoir judiciaire et du Ministère public.
 2 Il est l’autorité compétente pour procéder à des enquêtes administratives.
@@ -125,7 +127,6 @@ qu'ils représentent.
 2 Les dispositions du code de procédure et de juridiction administrative
 relatives à la récusation s’appliquent par analogie aux membres du Conseil
 de la magistrature.
-
 3
 
 Conseil de la magistrature – L
