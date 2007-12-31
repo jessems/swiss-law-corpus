@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "921.111"
 title: "Kantonale Waldverordnung"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/100560/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/100571/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19615"
 format: "pdf"
 ---
@@ -708,87 +708,72 @@ sich die Empfängerinnen und Empfänger an den Selbsthilfemassnahmen der Wald- u
 beteiligen.
 2 Abgeltungen werden nur für angeordnete oder vertraglich vereinbarte Massnahmen geleistet.
 
-Art. 43
-Beitragshöhe
-1 Für gesamtkantonale Rahmenprojekte kann der Beitragssatz einheitlich festgelegt werden.
-2 Wird der Beitragssatz im Einzelfall festgelegt, kann dessen Höhe bestimmt werden nach
+Art. 43 [Fassung vom 24. 10. 2007]
+Beitragshöhe und Beitragsart
+1 Die Beitragshöhe richtet sich nach einem oder mehreren der folgenden Kriterien:
 
 a
 
-der wirtschaftlichen Leistungsfähigkeit der Trägerschaft,
+Aufwand, der bei wirtschaftlicher Ausführung der Massnahme entsteht,
 
 b
 
-der Bedeutung der Massnahme aus Sicht der Öffentlichkeit,
+Bedeutung der Massnahme aus Sicht der Öffentlichkeit,
 
 c
 
-dem Schwierigkeitsgrad der Massnahme und
+finanzielle Belastung für die Trägerschaft,
 
 d
 
-dem Eigeninteresse sowie den Vorleistungen der Trägerschaft.
+Kostenwirksamkeit und Qualität der Massnahme,
 
-3 Die beitragsberechtigten Kosten sind aufgrund von Pauschalen zu bestimmen; von diesem Grundsatz
+e
 
-kann bei Spezialarbeiten, für die keine verlässlichen Pauschalansätze bestimmt werden können,
-abgewichen werden.
+Eigeninteresse sowie Vorleistungen der Trägerschaft.
+
+2 Soweit zuverlässige Erfahrungswerte vorliegen und keine besonderen Schwierigkeiten bei der
+
+Ermittlung des wirtschaftlich begründeten Aufwands bestehen, werden die Beiträge in Form von
+leistungsabhängigen Pauschalen ausgerichtet.
+3 Für standardisierte Projekte kann die Pauschale oder der Beitragssatz einheitlich festgelegt werden.
+
 Art. 44
 Gesuchseinreichung
 Die Beitragsgesuche sind zusammen mit den erforderlichen Unterlagen bei der Waldabteilung
 einzureichen.
 5.2 Abgeltungen und Finanzhilfen mit Bundesbeteiligung
-Art. 45
-1 Der Kanton leistet Abgeltungen bis zu 50 Prozent der Kosten folgender Massnahmen im Sinne von
+Art. 45 [Fassung vom 24. 10. 2007]
+1 Der Kanton leistet Abgeltungen bis zu 100 Prozent der beitragsberechtigten Kosten folgender
 
-Artikel 36 bis 38 Absatz 1 WaG [SR 921.0]:
+Massnahmen im Sinne von Artikel 36, Artikel 37 und Artikel 38 Absatz 1 Buchstaben a, c, d und e WaG
+[SR 921.0]:
 a
 
-Massnahmen zum Schutz vor Naturereignissen,
+Massnahmen, die Menschen und erhebliche Sachwerte vor Naturereignissen schützen,
 
 b
 
-Massnahmen zur Verhütung und Behebung von Waldschäden und
+Massnahmen, die für die Erfüllung der Funktion des Schutzwaldes notwendig sind,
 
 c
 
-waldbauliche Massnahmen in Wäldern mit Schutzfunktion.
+Massnahmen, die zur Erhaltung und Verbesserung der biologischen Vielfalt im Wald beitragen.
 
-2 Er kann Finanzhilfen bis zu 50 Prozent der Kosten folgender Massnahmen im Sinne von Artikel 38
+2 Er kann Finanzhilfen bis zu 70 Prozent der beitragsberechtigten Kosten folgender Massnahmen im
 
-Absätze 2 und 3 sowie Artikel 39 WaG [SR 921.0] leisten:
+Sinne von Artikel 38 Absatz1 Buchstabe b, Artikel 38a sowie Artikel 39 WaG leisten::
 a
 
-Erarbeitung von Betriebsplänen und der dafür erforderlichen Planungsgrundlagen,
+Jungwaldpflege,
 
 b
 
-befristete waldbauliche Massnahmen,
+Massnahmen, welche die Wirtschaftlichkeit der Waldbewirtschaftung verbessern,
 
 c
 
-Gewinnung von forstlichem Vermehrungsgut,
-
-d
-
-Erstellung, Anschaffung sowie Wiederinstandstellung von Erschliessungsanlagen,
-
-e
-
-Massnahmen zur Verbesserung der Bewirtschaftungsbedingungen,
-
-f
-
-befristete gemeinsame Massnahmen der Wald- und Holzwirtschaft bei aussergewöhnlichem
-Holzanfall,
-
-g
-
-Schutz- und Unterhaltsmassnahmen für Waldreservate und
-
-h
-
-nicht der Berufsbildungsgesetzgebung unterliegende forstliche Bildung. [Fassung vom 9. 11. 2005]
+nicht der Berufsbildungsgesetzgebung unterliegende forstliche Bildung.
 
 5.3 Investitionskredite des Bundes
 Art. 46
@@ -800,6 +785,7 @@ und formellen Anforderungen die Kreditgewährung.
 4 Werden Bedingungen und Auflagen nicht eingehalten, kann sie in Absprache mit dem KAWA oder auf
 
 dessen Antrag die vorzeitige Rückforderung oder die Kündigung des Kredites verfügen.
+
 5 Mit der Gewährung des Investitionskredites verpflichtet sich der Kanton gegenüber dem Bund zur
 
 Rückzahlung, soweit die Schuldnerin oder der Schuldner seiner Rückzahlungspflicht nicht nachkommt.
@@ -811,41 +797,21 @@ Wo sich die erforderliche Waldverjüngung trotz jagdlicher und waldbaulicher Mas
 lässt, werden an die Kosten für technische Massnahmen zur Wildschadenverhütung im Rahmen des
 Voranschlages Abgeltungen geleistet, soweit die Arbeitsleistungen der Jägerschaft und die aus dem
 kantonalen Wildschadenfonds stammenden Mittel nicht ausreichen.
+Art. 47a [Eingefügt am 24. 10. 2007]
+2. Waldbauliche Massnahmen in Schutzwäldern
+An die Kosten der waldbaulichen Massnahmen in Schutzwäldern können Abgeltungen bis zu 100 Prozent
+der beitragsberechtigten Kosten gewährt werden.
 Art. 48
-2. Aufwendungen für die Berufsbildung
+3. Aufwendungen für die Berufsbildung [Fassung vom 24. 10. 2007]
 Lohnausfälle von nicht kantonalen forstlichen Lehrkräften in anerkannten Kursen der Grund- und
 Weiterbildung sowie von Prüfungsexpertinnen und -experten sind angemessen abzugelten. [Fassung vom
 9. 11. 2005]
 
-Art. 49
+Art. 49 [Fassung vom 24. 10. 2007]
 Finanzhilfen
-1. Gemeinsame Bewirtschaftung
-1 An die Kosten der Vorbereitungsarbeiten für Massnahmen zur gemeinsamen Bewirtschaftung und zur
-
-Zusammenführung von Waldeigentum zwecks gemeinsamer Bewirtschaftung können Finanzhilfen von 20
-bis 50 Prozent geleistet werden.
-2 Zu diesen Arbeiten gehören namentlich folgende Massnahmen:
-
-a
-
-Flächenermittlung und Ermittlung der Eigentumsverhältnisse,
-
-b
-
-Bewertung des Waldeigentums und des Holzvorrates,
-
-c
-
-Bildung der Trägerschaft,
-
-d
-
-Ausarbeitung der Bewirtschaftungspläne und
-
-e
-
-Bereinigung von Dienstbarkeiten und Grundbucheinträgen.
-
+1. Bau von Waldstrassen
+An die Kosten für die Ergänzung, den Ausbau und die Wiederinstandstellung von Waldstrassen können
+Finanzhilfen bis zu 70 Prozent der beitragsberechtigten Kosten gewährt werden.
 Art. 50
 2. Unterhalt von Waldstrassen
 1 An die Kosten des periodischen Unterhalts von Waldstrassen können pauschal Finanzhilfen von 20 bis
@@ -877,13 +843,31 @@ der Unterhaltsbedarf von der Waldabteilung bestätigt ist.
 
 Art. 51
 3. Absatzförderung von Holz
-
 1 An langfristig wirksame Absatzförderungsmassnahmen wie Information und Holzwerbung können
 
 Finanzhilfen bis zu 50 Prozent gewährt werden.
 2 Beitragsberechtigt sind nicht gewinnorientierte Fachorganisationen, die im Kanton Bern tätig sind.
 3 Massnahmen im Zusammenhang mit ausserordentlichen Schadenereignissen bleiben vorbehalten.
 
+Art. 51a [Eingefügt am 24. 10. 2007]
+4. Seilkraneinsatz
+An die Kosten für den Einsatz von Seilkrananlagen können Finanzhilfen bis zu 70 Prozent der
+beitragsberechtigten Kosten gewährt werden.
+
+Art. 51b [Eingefügt am 24. 10. 2007]
+5. Verbesserung der Bewirtschaftungsbedingungen
+An die Kosten für Massnahmen zur Verbesserung der Bewirtschaftungsbedingungen können Finanzhilfen
+bis zu 70 Prozent der beitragsberechtigten Kosten gewährt werden.
+Art. 51c [Eingefügt am 24. 10. 2007]
+6. Forstliche Planungsgrundlagen
+1 An die Kosten für die Erstellung von forstlichen Planungsgrundlagen, die der Gewährleistung öffentlicher
+
+Interessen dienen, können Finanzhilfen bis zu 70 Prozent der beitragsberechtigten Kosten gewährt
+werden.
+2 Als forstliche Planungsgrundlagen im Sinne von Absatz 1 gelten insbesondere regionale
+
+Bestandesaufnahmen nach einheitlichen kantonalen Kriterien und gestützt darauf ausgearbeitete
+Massnahmenpläne.
 6. Kantonaler Forstdienst
 6.1 Übertragung kantonaler Aufgaben
 Art. 52
@@ -953,6 +937,7 @@ Abgeltungen
 
 Buchstaben a bis c KWaG [BSG 921.11] wird pauschal abgegolten. Die Pauschale schliesst auch
 allgemeine Leistungen im Sinne von Artikel 40 Absatz 1 Buchstabe d und f KWaG mit ein.
+
 2 Massgebend für die Berechnung der Pauschalen sind ein für die gesamte Vertragsdauer festgelegter
 
 Zeitrichtwert sowie ein einheitlich festgelegter Verrechnungstarif für diplomierte Försterinnen und Förster,
@@ -1125,7 +1110,6 @@ c
 fördern die Zusammenarbeit der Waldeigentümerinnen und -eigentümer innerhalb des Reviers.
 
 Art. 66
-
 Neuberechnung der Revierbeiträge
 Ab Inkrafttreten des KWaG werden die Revierbeiträge nach den Grundsätzen und Kriterien der Abgeltung
 des Leistungsauftrages nach Artikel 54 ff. berechnet und ausgerichtet.
@@ -1182,11 +1166,11 @@ Die Präsidentin: Zölch
 Der Staatsschreiber: Nuspliger
 Vom Eidgenössischen Departement des Innern genehmigt am 4. Dezember 1997
 Anhang
+
 29.10.1997 V
 BAG 97–105, in Kraft am 1. 1. 1998
 Änderungen
 27.11.2002 V
-
 über die Organisation und die Aufgaben der Erziehungsdirektion, BAG 03–5 (Art. 18), in Kraft am 1. 1.
 2003
 26.2.2003 V
@@ -1196,3 +1180,6 @@ Abfallverordnung, BAG 04–21 (Art. 40), in Kraft am 1. 6. 2004
 9.11.2005 V
 über die Berufsbildung, die Weiterbildung und die Berufsberatung, BAG 05–136 (Art. 151), in Kraft am 1.
 1. 2006
+24.10.2007 EV
+zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen im
+Bereich Wald, BAG 07–129 (Art. 5), in Kraft am 1. 1. 2008

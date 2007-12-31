@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "921.111"
 title: "Kantonale Waldverordnung"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/100560/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/100571/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19615"
 format: "pdf"
 ---
@@ -723,90 +723,72 @@ Conditions de subventionnement
 que si les allocataires participent aux mesures d'entraide de l'économie forestière et de l'industrie du bois.
 2 Des indemnités ne sont versées que pour des mesures ordonnées ou convenues contractuellement.
 
-Art. 43
-Montant des subventions
-1 Pour les projets-cadres touchant l'ensemble du canton, le taux de subventionnement peut être fixé de
+Art. 43 [Teneur du 24. 10. 2007]
+Montant et nature des subventions [Teneur du 24. 10. 2007]
+1 Le montant des subventions est déterminé en fonction de l’un ou de plu-sieurs des critères suivants:
 
-manière uniforme.
-2 Lorsqu'il s'agit de fixer les taux de subventionnement de cas en cas, leur montant peut être défini en
-
-fonction
 a
 
-de la capacité économique de l'organisme responsable,
+la dépense engendrée par l’exécution économe de la mesure,
 
 b
 
-de l'importance de la mesure du point de vue de l'intérêt public,
+l’importance de la mesure du point de vue de l’intérêt public,
 
 c
 
-du degré de difficulté de la mesure et
+la charge financière supportée par l’organisme responsable,
 
 d
 
-des propres intérêts et des prestations préalables de l'organisme responsable.
+l’efficacité du coût et la qualité de la mesure,
 
-3 Les frais subventionnables sont fixés sur la base de forfaits; il peut être dérogé à ce principe en cas de
+e
 
-travaux spéciaux pour lesquels aucun taux forfaitaire fiable ne peut être défini.
+les propres intérêts et les prestations préalables de l’organisme responsable.
+
+2 Les subventions sont versées sous forme de forfaits liés aux prestations pour autant qu’elles puissent
+
+être basées sur des valeurs fiables tirées de la pratique et que l’évaluation des dépenses économiquement
+justifiées ne présente pas de difficulté particulière.
+3 Le forfait ou le taux de subvention alloué aux projets standardisés peut être déterminé de manière
+
+uniforme.
 Art. 44
 Dépôts des demandes
 Les demandes de subvention doivent être présentées à la division forestière avec le dossier requis.
 5.2 Indemnités et aides financières avec participation fédérale
-Art. 45
-1 Le canton alloue des indemnités allant jusqu'à 50 pour cent des coûts des mesures au sens des articles
+Art. 45 [Teneur du 24. 10. 2007]
+1 Le canton alloue des indemnités jusqu’à concurrence de 100 pour cent des frais subventionnables des
 
-36 à 38, 1er alinéa LFo [RS 921.0] énoncées ci-après:
+mesures suivantes au sens des articles 36, 37 et 38, alinéa 1, lettres a, c, d et e LFo [RS 921.0]:
 a
 
-mesures de protection contre les catastrophes naturelles,
+les mesures visant la protection de la population et des valeurs matérielles considérables contre
+les catastrophes naturelles,
 
 b
 
-mesures de prévention et d'élimination des dégâts aux forêts et
+les mesures indispensables à l’exercice de sa fonction par la forêt protectrice,
 
 c
 
-mesures sylvicoles dans des forêts qui ont une fonction protectrice.
+les mesures qui contribuent à la conservation et à l’amélioration de la biodiversité en forêt.
 
-2 Il peut allouer des aides financières jusqu’à concurrence de 50 pour cent des frais occasionnés par
+2 Il peut allouer des aides financières jusqu’à concurrence de 70 pour cent des frais subventionnables des
 
-l’exécution des mesures suivantes au sens de l’article 38, alinéas 2 et 3, ainsi que de l’article 39 LFo [RS
-921.0]: [Teneur du 9. 11. 2005]
+mesures suivantes au sens des articles 38, alinéa 1, lettre b, 38a et 39 LFo:
 a
 
-établissement de plans de gestion et des bases de planification nécessaires à cet effet,
+les soins aux jeunes forêts,
 
 b
 
-mesures sylvicoles temporaires,
+les mesures améliorant la rentabilité de la gestion forestière,
 
 c
 
-production de matériel forestier de reproduction,
-
-d
-
-construction, acquisition ainsi que remise en état d'équipements de desserte,
-
-e
-
-mesures visant à améliorer les conditions de gestion,
-
-f
-
-mesures temporaires prises en commun par l'économie forestière et l'industrie du bois en cas de
-surproduction exceptionnelle,
-
-g
-
-mesures de protection et d'entretien pour les réserves forestières et
-
-h
-
-formation forestière non soumise à la législation sur la formation professionnelle. [Teneur du 9.
-11. 2005]
+la formation forestière ne relevant pas de la législation sur la formation professionnelle.
 
 5.3 Crédits d'investissement de la Confédération
 Art. 46
@@ -829,40 +811,20 @@ sylviculture, des indemnités sont allouées, dans les limites du budget, pour l
 techniques de prévention des dégâts causés par le gibier, dans la mesure où les prestations des
 chasseurs et chasseuses et les moyens issus du Fonds cantonal des dommages causés par le gibier ne
 suffisent pas.
+Art. 47a [Introduit le 24. 10. 2007]
+2. Mesures sylvicoles dans les forêts protectrices
+Des indemnités peuvent être accordées jusqu’à concurrence de 100 pour cent des frais subventionnables
+pour les coûts des mesures sylvicoles dans des forêts protectrices.
 Art. 48
-2. Dépenses pour la formation professionnelle
+3. Dépenses liées à la formation professionnelle [Teneur du 24. 10. 2007]
 Les pertes de salaire des enseignants et enseignantes du secteur forestier privé engagés dans des cours
 de formation de base et de perfectionnement reconnus ainsi que celles des experts et expertes d'examens
 doivent être indemnisées de manière appropriée. [Teneur du 9. 11. 2005]
-Art. 49
+Art. 49 [Teneur du 24. 10. 2007]
 Aides financières
-1. Gestion commune
-1 Des aides financières allant de 20 à 50 pour cent peuvent être accordées pour les frais des travaux
-
-préliminaires effectués soit dans le cadre de mesures visant une gestion commune, soit dans le cadre d'un
-regroupement de propriétés forestières amenant une gestion commune.
-2 Font notamment partie desdits travaux préliminaires
-
-a
-
-l'arpentage et le recensement des conditions de propriété,
-
-b
-
-l'évaluation des propriétés forestières et des réserves de bois,
-
-c
-
-la création d'un organisme responsable,
-
-d
-
-l'établissement de plans de gestion et
-
-e
-
-l'apurement des servitudes et des inscriptions au registre foncier.
-
+1. Construction de routes forestières [Teneur du 24. 10. 2007]
+Des aides financières peuvent être accordées jusqu’à concurrence de 70 pour cent des frais
+subventionnables résultant de l’aménagement, de l’extension et de la réparation de routes forestières.
 Art. 50
 2. Entretien des routes forestières
 1 Des aides financières forfaitaires allant de 20 à 40 pour cent peuvent être accordées pour les frais de
@@ -902,6 +864,23 @@ efficaces à long terme encourageant la vente du bois, telles qu'information et 
 canton de Berne.
 3 Les mesures en relation avec des dégâts extraordinaires sont réservées.
 
+Art. 51a [Introduit le 24. 10. 2007]
+4. Utilisation de grues à câbles
+Des aides financières peuvent être accordées jusqu’à concurrence de 70 pour cent des frais
+subventionnables résultant de l’utilisation de grues à câbles.
+Art. 51b [Introduit le 24. 10. 2007]
+5. Amélioration des conditions de gestion
+Des aides financières peuvent être accordées jusqu’à concurrence de 70 pour cent des frais
+subventionnables résultant des mesures d’amélioration des conditions de gestion.
+Art. 51c [Introduit le 24. 10. 2007]
+6. Bases de planification forestière
+1 Des aides financières peuvent être accordées jusqu’à concurrence de 70 pour cent des frais
+
+subventionnables occasionnés par l’élaboration de bases de planification forestière répondant à un intérêt
+public.
+2 Sont réputés bases de planification forestière au sens de l’alinéa 1 notamment les inventaires régionaux
+
+établis sur la base de critères cantonaux uniformisés et les plans de mesures fondés sur ces inventaires.
 6. Service forestier cantonal
 6.1 Délégation de tâches cantonales
 Art. 52
@@ -951,6 +930,7 @@ droit public, des syndicats ainsi que d'autres regroupements durables de propri�
 2 L'organisme responsable doit disposer du personnel qualifié nécessaire au sens de l'article 51 LFo [RS
 
 921.0].
+
 3 Est réputée périmètre, pour l'exécution des tâches, une zone qui en règle générale
 
 a
@@ -1029,6 +1009,7 @@ objectifs et mesures d'application à moyen et à long terme.
 Art. 58
 Vulgarisation gratuite
 D'ordinaire, la vulgarisation est gratuite dans les domaines suivants:
+
 a
 
 martelage du bois et sylviculture,
@@ -1124,7 +1105,6 @@ ont droit à une indemnité en cas d'intempéries au sens de la législation sur
 Art. 64
 Constatations de la nature forestière avant l'entrée en vigueur de la LFo
 L'article premier, 3e alinéa n'est pas applicable aux constatations de la nature forestière entreprises avant
-
 le 1er janvier 1993.
 Art. 65
 Organismes responsables des triages
@@ -1189,6 +1169,7 @@ Les textes législatifs suivants sont abrogés:
 5. ordonnance du 31 juillet 1928 sur les ventes aux enchères de bois de l'Etat,
 6. ordonnance du 2 décembre 1905 concernant l'organisation du service forestier dans le canton de
 Berne,
+
 7. ordonnance du 5 février 1974 sur l'organisation et les attributions de la commission de triage
 forestier,
 8. ordonnance du 22 novembre 1984 sur l'apprentissage des forestiers-bûcherons,
@@ -1196,7 +1177,6 @@ forestier,
 soins à donner à la forêt,
 10. ordonnance du 5 février 1974 sur la répartition des frais entre les propriétaires de forêts et l'Etat.
 Art. 69
-
 Entrée en vigueur
 1 La présente ordonnance entre en vigueur le 1er janvier 1998, sous réserve du 2e alinéa.
 2 Les articles 49 et 50 entrent en vigueur le 1er janvier 2001.
@@ -1220,3 +1200,7 @@ ROB 04–21 (art. 40); O sur les déchets (OD); en vigueur dès le 1. 6. 2004
 9.11.2005 O
 ROB 05–136 (art. 151); O sur la formation professionnelle, la formation continue et l'orientation
 professionnelle (OFOP); en vigueur dès le 1. 1. 2006
+24.10.2007 Oi
+ROB 07–129 (art. 5); O portant introduction de la réforme de la péréquation financière et de la répartition
+des tâches entre la Confédération et les cantons dans le domaine des forêts (OiNPF forêts); en vigueur
+dès le 1. 1. 2008
