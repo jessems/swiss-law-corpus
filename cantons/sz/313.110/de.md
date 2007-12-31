@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "313.110"
 title: "Kantonale Verordnung zum Bundesgesetz über den Wald"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/82591/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/82593/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16749"
 format: "pdf-layout"
 ---
@@ -127,15 +127,11 @@ Bei anhaltender Trockenheit kann das zuständige Amt das Entfachen von Feuern un
 
 Der Kanton kann Untersuchungen über den Zustand und die Bewirtschaftung des Waldes durchführen lassen und Aufträge erteilen für die Information der Behörden und der Öffentlichkeit.
 
-###### § 16 Beiträge
+###### § 16[^10] Beiträge
 
 <sup>1</sup> Der Kanton leistet im Rahmen der bewilligten Kredite Beiträge an Massnahmen nach der Waldgesetzgebung des Bundes.
 
-<sup>2</sup> Diese sind höchstens so anzusetzen, dass damit der maximale Bundesbeitrag ausgelöst werden kann.
-
-<sup>3</sup> Der oberste Beitragssatz nach Absatz 2 kann ausnahmsweise überschritten werden, wenn für den Projektträger unzumutbare Restkosten entstehen.
-
-<sup>4</sup> Bei der Beitragsbemessung sind die regionalen Besonderheiten, besondere Schwierigkeiten bei der Durchführung der Massnahme, die wirtschaftliche Leistungsfähigkeit des Beitragsempfängers sowie das Gewicht des öffentlichen Interesses an der Massnahme zu berücksichtigen (Art. 40 Abs. 2 WaV).
+<sup>2</sup> Bei der Beitragsbemessung sind die regionalen Besonderheiten, besondere Schwierigkeiten bei der Durchführung der Massnahme, die wirtschaftliche Leistungsfähigkeit des Beitragsempfängers sowie das Gewicht des öffentlichen Interesses an der Massnahme zu berücksichtigen (Art. 40 Abs. 2 WaV).
 
 ###### § 17 Investitionskredite
 
@@ -149,7 +145,7 @@ Der Regierungsrat regelt die Beitragsvoraussetzungen sowie die Zuständigkeit f�
 
 # Vl. Organisation und Verfahren
 
-###### § 19[^10] Regierungsrat
+###### § 19[^11] Regierungsrat
 
 <sup>1</sup> Der Regierungsrat übt die Aufsicht über den Vollzug der Waldgesetzgebung aus und erlässt die erforderlichen Ausführungsbestimmungen.
 
@@ -187,17 +183,17 @@ Das zuständige Amt vollzieht die Waldgesetzgebung, soweit diese Verordnung oder
 
 ###### § 22 Verfahren
 
-<sup>1</sup> Soweit diese Verordnung keine abweichende Regelung enthält, bestimmt sich das Verfahren nach der Verordnung über die Verwaltungsrechtspflege (VRP[^11]).
+<sup>1</sup> Soweit diese Verordnung keine abweichende Regelung enthält, bestimmt sich das Verfahren nach der Verordnung über die Verwaltungsrechtspflege (VRP[^12]).
 
 <sup>2</sup> Vorbehalten bleiben die Bestimmungen des Bundesrechts.
 
-###### § 23[^12] Gebühren und Entschädigungen
+###### § 23[^13] Gebühren und Entschädigungen
 
-Die Erhebung von Gebühren und Entschädigungen richtet sich nach der kantonalen Gebührenordnung.[^13]
+Die Erhebung von Gebühren und Entschädigungen richtet sich nach der kantonalen Gebührenordnung.<sup>14</sup>
 
 # Vll. Schlussbestimmungen
 
-###### § 23a[^14] Strafbestimmung
+###### § 23a[^15] Strafbestimmung
 
 Wer einem Feuer- oder Feuerwerksverbot nach § 14a zuwiderhandelt, wird mit Haft oder Busse bestraft, sofern nicht ein mit einer höheren Strafe bedrohter Straftatbestand des Bundesrechts erfüllt ist.
 
@@ -221,12 +217,12 @@ Die beim Inkrafttreten dieser Verordnung hängigen Verfahren werden von den nach
 
 Es werden aufgehoben:
 
-- a) die Kantonale Vollzugsverordnung zum Bundesgesetz betreffend die Oberaufsicht über die Forstpolizei vom 14. April 1967;[^15]
-- b) die Verordnung zum Bundesgesetz über Investitionskredite für die Forstwirtschaft im Berggebiet und zu den Artikeln 35 bis 40 des Bundesgesetzes über den Wald vom 27. September 1994.[^16]
+- a) die Kantonale Vollzugsverordnung zum Bundesgesetz betreffend die Oberaufsicht über die Forstpolizei vom 14. April 1967;[^16]
+- b) die Verordnung zum Bundesgesetz über Investitionskredite für die Forstwirtschaft im Berggebiet und zu den Artikeln 35 bis 40 des Bundesgesetzes über den Wald vom 27. September 1994.[^17]
 
 ###### § 27 Änderung bisherigen Rechts
 
-- a) Die Kantonale Jagd- und Wildschutzverordnung vom 20. Dezember 1989[^17] wird wie folgt geändert:
+- a) Die Kantonale Jagd- und Wildschutzverordnung vom 20. Dezember 1989[^18] wird wie folgt geändert:
 
 § 4 Abs. 1 und 2
 
@@ -245,7 +241,7 @@ Es werden aufgehoben:
 
 <sup>2</sup> Der Regierungsrat setzt die Gebühren für die Jagdpatente nach Abs. 1 fest. Sie haben mittelfristig den Aufwand für die Jagd und Wildhut zu decken.
 
-- b) Die Verordnung über die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege vom 9. September 1974[^18] wird wie folgt geändert:
+- b) Die Verordnung über die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege vom 9. September 1974[^19] wird wie folgt geändert:
 
 § 1 Abs. 2 (neu)
 
@@ -259,11 +255,11 @@ Es werden aufgehoben:
 
 <sup>1</sup> Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung unterstellt.
 
-<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten[^19] in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten[^20] in die Gesetzsammlung aufgenommen.
 
 <sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
-[^1]: GS 19-329 mit Änderungen vom 16. Oktober 2002 (Gesundheitsverordnung, Abl 2002 1817) und vom 14. November 2004 (Abl 2004 2026)..
+[^1]: GS 19-329 mit Änderungen vom 16. Oktober 2002 (GesundheitsV, GS 20-379) und vom 14. November 2004 (GS 20-604) und vom 28. März 2007 (Umsetzung NFA, GS 115d).
 [^2]: SR 921.0 (WaV: SR 921.1).
 [^3]: SRSZ 100.000.
 [^4]: SRSZ 210.100.
@@ -272,13 +268,14 @@ Es werden aufgehoben:
 [^7]: SR 211.412.41.
 [^8]: SRSZ 312.110.
 [^9]: Neu eingefügt am 14. November 2004.
-[^10]: Abs. 2 Ziffer 9 am 14. November 2004 aufgehoben; Abs. 3 Ziffer 5 in der Fassung vom 16. Oktober 2002.
-[^11]: SRSZ 234.110.
-[^12]: Fassung vom 14. November 2004 (Bisherige Abs. 2 und 3 aufgehoben).
-[^13]: SRSZ 173.111.
-[^14]: Neu eingefügt am 14. November 2004.
-[^15]: GS 15-399.
-[^16]: GS 18-357.
-[^17]: SRSZ 761.110.
-[^18]: SRSZ 782.120.
-[^19]: Am 1. Januar 1999 (Abl 1999 8) in Kraft getreten; Änderungen vom 16. Oktober 2002 am 1. Januar 2004 (Abl 2003 1514) und vom 14. November 2004 am 1. Januar 2005 (Abl 2005 147).
+[^10]: Abs. 2 und 3 in der Fassung vom 28. März 2007 aufgehoben; bisheriger Abs. 4 wird zu Abs. 2.
+[^11]: Abs. 2 Ziffer 9 am 14. November 2004 aufgehoben; Abs. 3 Ziffer 5 in der Fassung vom 16. Oktober 2002.
+[^12]: SRSZ 234.110.
+[^13]: Fassung vom 14. November 2004 (Bisherige Abs. 2 und 3 aufgehoben).
+[^14]: SRSZ 173.111.
+[^15]: Neu eingefügt am 14. November 2004.
+[^16]: GS 15-399.
+[^17]: GS 18-357.
+[^18]: SRSZ 761.110.
+[^19]: SRSZ 782.120.
+[^20]: Am 1. Januar 1999 (Abl 1999 8) in Kraft getreten; Änderungen vom 16. Oktober 2002 am 1. Januar 2004 (Abl 2003 1514), vom 14. November 2004 am 1. Januar 2005 (Abl 2005 147) und vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398).
