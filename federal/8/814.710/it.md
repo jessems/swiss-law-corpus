@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/38"
 title: "Ordinanza del 23 dicembre 1999 sulla protezione dalle radiazioni non ionizzanti (ORNI)"
 short: "ORNI"
 lang: "it"
-version: "2000-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/38/20000201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-38-20000201-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/38/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-38-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,16 +16,20 @@ sulla protezione dalle radiazioni non ionizzanti
 814.710
 
 (ORNI)
-del 23 dicembre 1999 (Stato 1° febbraio 2000)
+del 23 dicembre 1999 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 12 capoverso 2, 13 capoverso 1, 16 capoverso 2, 38 capoverso 3 e
-39 capoverso 1 della legge federale del 7 ottobre 19831 sulla protezione dell’ambiente (legge);
+39 capoverso 1 della legge federale del 7 ottobre 19831 sulla protezione
+dell’ambiente (legge);
 visto l’articolo 3 della legge federale del 22 giugno 19792 sulla pianificazione del
 territorio,
 ordina:
 
-Capitolo 1: Disposizioni generali
+Capitolo 1
+
+Disposizioni generali
+
 Art. 1
 
 Scopo
@@ -69,21 +73,20 @@ c.
 da impianti militari, nella misura in cui le radiazioni agiscono su militari;
 
 RU 2000 213
-RS 814.01
-RS 700
-RS 819.124
-
 1
+RS 814.01
 2
+RS 700
 3
+[RU 1996 987 1868, 1998 1496 n. I, II. AS 2001 3487 art. 28 lett. a]. Vedi ora: l’O del
+17 ott. 2001 (RS 812.213).
 
 1
 
 814.710
-
 d.
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 da apparecchi elettrici quali forni a microonde, cucine elettriche, attrezzi
 elettrici oppure telefoni cellulari.
@@ -103,7 +106,8 @@ già passata in giudicato.
 
 a.
 
-all’entrata in vigore della presente ordinanza, la decisione che autorizza i lavori di costruzione o l’inizio dell’esercizio non era ancora passata in giudicato;
+all’entrata in vigore della presente ordinanza, la decisione che autorizza i
+lavori di costruzione o l’inizio dell’esercizio non era ancora passata in giudicato;
 
 b.
 
@@ -111,8 +115,7 @@ sono trasferiti in un altro sito; oppure
 
 c.
 
-sono sostituiti nel medesimo sito; fanno eccezione le ferrovie e i tram
-(allegato 1 numero 5).
+sono sostituiti nel medesimo sito; fanno eccezione le ferrovie e i tram (allegato 1 numero 5).
 
 3 Sono considerati luoghi a utilizzazione sensibile:
 
@@ -123,15 +126,17 @@ persone;
 
 b.
 
-i terreni da gioco per bambini, pubblici o privati, definiti come tali nella legislazione sulla pianificazione del territorio;
+i terreni da gioco per bambini, pubblici o privati, definiti come tali nella
+legislazione sulla pianificazione del territorio;
 
 c.
 
-le superfici di parcelle non occupate da costruzioni, per le quali sono ammesse le utilizzazioni giusta le lettere a e b.
+le superfici di parcelle non occupate da costruzioni, per le quali sono
+ammesse le utilizzazioni giusta le lettere a e b.
 
 4 Sono definite possibili dal punto di vista tecnico e dell’esercizio le misure per la
-limitazione delle emissioni che:
 
+limitazione delle emissioni che:
 a.
 
 sono state sperimentate con successo su impianti comparabili in Svizzera o
@@ -143,10 +148,13 @@ sono state impiegate con successo in via sperimentale e possono, secondo le
 regole della tecnica, essere applicate ad altri impianti.
 
 5 Sono economicamente sopportabili le misure per la limitazione delle emissioni che
+
 si possono ragionevolmente esigere da un’azienda media ed economicamente sana
 del ramo in questione. Se in un ramo vi sono aziende di categorie molto differenti, si
 fa riferimento ad un’azienda media della rispettiva categoria.
-6 Il valore limite dell’impianto è la limitazione delle emissioni relativa alle radiazioni prodotte da un singolo impianto.
+6 Il valore limite dell’impianto è la limitazione delle emissioni relativa alle radia-
+
+zioni prodotte da un singolo impianto.
 7 La corrente di contatto è la corrente elettrica che scorre quando una persona tocca
 
 un oggetto conduttore non collegato alla sorgente di tensione, il quale si carica attraverso un campo elettrico o magnetico.
@@ -161,10 +169,16 @@ Radiazioni non ionizzanti
 
 una persona situata in un campo elettrico, senza che vi sia contatto con un oggetto
 conduttore.
-9 La potenza equivalente irradiata (ERP) è la potenza immessa in un’antenna, moltiplicata per il fattore di guadagno dell’antenna nella direzione principale d’irradiazione, riferito al dipolo semionda.
+9 La potenza equivalente irradiata (ERP) è la potenza immessa in un’antenna, molti-
 
-Capitolo 2: Emissioni
-Sezione 1: Prescrizioni comuni ai vecchi e ai nuovi impianti
+plicata per il fattore di guadagno dell’antenna nella direzione principale d’irradiazione, riferito al dipolo semionda.
+
+Capitolo 2
+Sezione 1
+
+Emissioni
+Prescrizioni comuni ai vecchi e ai nuovi impianti
+
 Art. 4
 
 Limitazione preventiva delle emissioni
@@ -172,8 +186,9 @@ Limitazione preventiva delle emissioni
 1 Gli impianti devono essere costruiti e fatti funzionare in modo tale da rispettare le
 
 limitazioni preventive delle emissioni definite nell’allegato 1.
-2 Nel caso di impianti per i quali l’allegato 1 non prevede prescrizioni, l’autorità ordina limitazioni delle emissioni nella misura massima consentita dal progresso tecnico, dalle condizioni d’esercizio e dalle possibilità economiche.
+2 Nel caso di impianti per i quali l’allegato 1 non prevede prescrizioni, l’autorità
 
+ordina limitazioni delle emissioni nella misura massima consentita dal progresso tecnico, dalle condizioni d’esercizio e dalle possibilità economiche.
 Art. 5
 
 Limitazione completiva e più severa delle emissioni
@@ -190,7 +205,7 @@ rispettati i valori limite d’immissione.
 d’immissione giusta l’allegato 2 numero 13 o 225 è superato al contatto di oggetti
 conduttori, l’autorità ordina in primo luogo misure concernenti tali oggetti.
 
-Sezione 2:
+Sezione 2
 
 Prescrizioni speciali per i nuovi impianti
 
@@ -198,7 +213,7 @@ Art. 6
 Se, dopo la sua messa in servizio, un nuovo impianto è modificato ai sensi dell’allegato 1, si applicano le prescrizioni sulla limitazione delle emissioni per gli impianti
 nuovi.
 
-Sezione 3:
+Sezione 3
 
 Prescrizioni speciali per i vecchi impianti
 
@@ -213,10 +228,12 @@ articoli 4 e 5 siano risanati.
 
 814.710
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 2 Essa emana le decisioni necessarie e vi fissa il termine di risanamento giusta
-l’articolo 8. Se necessario decide la riduzione dell’attività o la disattivazione dell’impianto durante il risanamento.
+
+l’articolo 8. Se necessario decide la riduzione dell’attività o la disattivazione
+dell’impianto durante il risanamento.
 3 Il titolare può essere dispensato dal risanamento se s’impegna a disattivare l’im-
 
 pianto entro il termine di risanamento.
@@ -242,16 +259,16 @@ Modifica di vecchi impianti
 determinante devono essere soddisfatte le seguenti condizioni:
 a.
 
-la densità del flusso magnetico, rispettivamente l’intensità del campo elettrico non possono aumentare nei luoghi a utilizzazione sensibile in cui,
-prima della modifica, il valore limite dell’impianto era già superato;
+la densità del flusso magnetico, rispettivamente l’intensità del campo elettrico non possono aumentare nei luoghi a utilizzazione sensibile in cui, prima della modifica, il valore limite dell’impianto era già superato;
 
 b.
 
-il valore limite dell’impianto giusta l’allegato 1 non può essere superato negli altri luoghi a utilizzazione sensibile.
+il valore limite dell’impianto giusta l’allegato 1 non può essere superato
+negli altri luoghi a utilizzazione sensibile.
 
 2 L’autorità accorda deroghe conformemente all’allegato 1.
 
-Sezione 4:
+Sezione 4
 
 Collaborazione e controllo
 
@@ -260,16 +277,16 @@ Art. 10
 Obbligo di collaborazione
 
 Il titolare di un impianto è tenuto a fornire all’autorità, su richiesta della stessa, le
-informazioni necessarie all’esecuzione, segnatamente le indicazioni giusta l’articolo 11 capoverso 2. All’occorrenza, deve effettuare o tollerare misurazioni o altri accertamenti.
+informazioni necessarie all’esecuzione, segnatamente le indicazioni giusta l’articolo 11 capoverso 2. All’occorrenza, deve effettuare o tollerare misurazioni o altri
+accertamenti.
 Art. 11
-1
 
 Obbligo di notifica
 
-Nel corso della procedura per il rilascio dell’autorizzazione o della concessione, il
-titolare di un impianto, per il quale l’allegato 1 fissa limitazioni delle emissioni,
-deve inoltrare all’autorità una scheda dei dati sul sito se viene costruito un nuovo
-impianto, se l’impianto è stato trasferito in un altro sito, se è stato sostituito nel me-
+1 Nel corso della procedura per il rilascio dell’autorizzazione o della concessione, il
+
+titolare di un impianto, per il quale l’allegato 1 fissa limitazioni delle emissioni, deve
+inoltrare all’autorità una scheda dei dati sul sito se viene costruito un nuovo impianto, se l’impianto è stato trasferito in un altro sito, se è stato sostituito nel medesimo
 
 4
 
@@ -277,8 +294,7 @@ Radiazioni non ionizzanti
 
 814.710
 
-desimo sito oppure se è stato modificato ai sensi dell’allegato 1. Fanno eccezione le
-installazioni elettriche domestiche (allegato 1 n. 4).
+sito oppure se è stato modificato ai sensi dell’allegato 1. Fanno eccezione le installazioni elettriche domestiche (allegato 1 n. 4).
 2 La scheda dei dati sul sito deve contenere:
 
 a.
@@ -293,7 +309,8 @@ lo stato di esercizio determinante giusta l’allegato 1;
 c.
 
 indicazioni sulle radiazioni prodotte dall’impianto:
-1. nel luogo accessibile alle persone in cui tali radiazioni registrano il valore massimo,
+1. nel luogo accessibile alle persone in cui tali radiazioni registrano il
+valore massimo,
 2. nei tre luoghi a utilizzazione sensibile in cui tali radiazioni registrano il
 valore massimo, e
 3. in tutti i luoghi a utilizzazione sensibile in cui il valore limite dell’impianto giusta l’allegato 1 è superato;
@@ -310,10 +327,13 @@ Controllo
 2 Per controllare che sia rispettato il valore limite dell’impianto giusta l’allegato 1,
 
 essa effettua misurazioni o calcoli, li fa eseguire oppure si basa sui rilevamenti di
-terzi. L’Ufficio federale dell’ambiente, delle foreste e del paesaggio (UFAFP) raccomanda metodi di misurazione e di calcolo idonei.
-3 Se, a causa delle deroghe accordate, il valore limite dell’impianto giusta l’allegato 1 è superato negli impianti nuovi o modificati, l’autorità misura o fa misurare periodicamente le radiazioni prodotte da detto impianto. Entro sei mesi dalla messa in
-esercizio dello stesso controlla se:
+terzi. L’Ufficio federale dell’ambiente (UFAM)4 raccomanda metodi di misurazione
+e di calcolo idonei.
+3 Se, a causa delle deroghe accordate, il valore limite dell’impianto giusta l’allega-
 
+to 1 è superato negli impianti nuovi o modificati, l’autorità misura o fa misurare
+periodicamente le radiazioni prodotte da detto impianto. Entro sei mesi dalla messa
+in esercizio dello stesso controlla se:
 a.
 
 le indicazioni relative all’esercizio, che sono alla base della decisione, sono
@@ -323,7 +343,10 @@ b.
 
 le decisioni emanate sono rispettate.
 
-Capitolo 3: Immissioni
+Capitolo 3
+
+Immissioni
+
 Art. 13
 
 Validità dei valori limite d’immissione
@@ -334,14 +357,18 @@ possano trattenersi persone.
 2 Essi si applicano soltanto alle radiazioni che agiscono in modo omogeneo su tutto
 
 il corpo umano.
+4
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
+modifica è stato tenuto conto in tutto il presente testo.
 
 5
 
 814.710
-
 Art. 14
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 Rilevamento delle immissioni
 
@@ -349,16 +376,19 @@ Rilevamento delle immissioni
 
 limite d’immissione giusta l’allegato 2.
 2 A tale scopo essa effettua misurazioni o calcoli, li fa eseguire oppure si basa sui
-rilevamenti di terzi. L’UFAFP raccomanda metodi di misurazione e di calcolo idonei.
+
+rilevamenti di terzi. L’UFAM raccomanda metodi di misurazione e di calcolo idonei.
 3 Nel rilevamento di radiazioni in locali aziendali, le immissioni provenienti da fonti
+
 appartenenti alla stessa azienda non sono prese in considerazione.
 4 Le immissioni sono rilevate come intensità del campo elettrico, intensità del campo
+
 magnetico, densità del flusso magnetico, corrente indotta attraverso il corpo oppure
 corrente di contatto per lo stato di esercizio dell’impianto in cui esse registrano il
 valore massimo.
 5 Nella misura in cui l’allegato 2 stabilisce una durata d’apprezzamento, si calcola la
-media quadratica delle immissioni durante la durata d’apprezzamento; in caso contrario è determinante il valore efficace massimo.
 
+media quadratica delle immissioni durante la durata d’apprezzamento; in caso contrario è determinante il valore efficace massimo.
 Art. 15
 
 Valutazione delle immissioni
@@ -366,12 +396,21 @@ Valutazione delle immissioni
 L’autorità valuta se le immissioni superano uno o più valori limite d’immissione
 giusta l’allegato 2.
 
-Capitolo 4: Esigenze relative alla delimitazione delle zone edificabili
-Art. 16
-Le zone edificabili possono essere delimitate soltanto dove i valori limite dell’impianto giusta l’allegato 1 vengono rispettati da impianti esistenti e pianificati, definiti come tali nella legislazione sulla pianificazione del territorio, oppure dove possono essere rispettati mediante misure di tipo pianificatorio o edile.
+Capitolo 4
 
-Capitolo 5: Disposizioni finali
-Sezione 1: Esecuzione
+Esigenze relative alla delimitazione delle zone edificabili
+
+Art. 16
+Le zone edificabili possono essere delimitate soltanto dove i valori limite dell’impianto giusta l’allegato 1 vengono rispettati da impianti esistenti e pianificati, definiti
+come tali nella legislazione sulla pianificazione del territorio, oppure dove possono
+essere rispettati mediante misure di tipo pianificatorio o edile.
+
+Capitolo 5
+Sezione 1
+
+Disposizioni finali
+Esecuzione
+
 Art. 17
 
 Esecuzione da parte dei Cantoni
@@ -382,17 +421,18 @@ Art. 18
 Esecuzione da parte della Confederazione
 
 Se autorità federali applicano altre leggi federali o accordi di diritto internazionale
-oppure altri decreti che concernono oggetti descritti nella presente ordinanza, ad
-esse compete anche l’esecuzione di quest’ultima. Per la collaborazione dell’UFAFP
-e dei Cantoni si applica l’articolo 41 capoversi 2 e 4 della legge; restano riservati gli
-obblighi legali di segretezza.
+oppure altri decreti che concernono oggetti descritti nella presente ordinanza, ad esse
+compete anche l’esecuzione di quest’ultima. Per la collaborazione dell’UFAM e dei
+
 6
 
 Radiazioni non ionizzanti
 
-Art. 19
-
 814.710
+
+Cantoni si applica l’articolo 41 capoversi 2 e 4 della legge; restano riservati gli
+obblighi legali di segretezza.
+Art. 19
 
 Autorità di coordinamento
 
@@ -401,35 +441,31 @@ Autorità di coordinamento
 sta l’allegato 2 e se l’esecuzione della presente ordinanza, per tali impianti, compete
 a diverse autorità, queste designano l’autorità responsabile del coordinamento.
 2 L’autorità coordinatrice procede secondo i principi di coordinamento previsti nella
+legge federale del 22 giugno 1979 sulla pianificazione del territorio.
 
-legge federale del 22 giugno 19794 sulla pianificazione del territorio.
-
-Sezione 2:
+Sezione 2
 
 Disposizione transitoria ed entrata in vigore
 
-Art. 20
-
-Disposizione transitoria
-
-L’autorità emana la decisione di risanamento giusta l’articolo 7 entro due anni dall’entrata in vigore della presente ordinanza. A tale proposito, tiene conto dell’urgenza del risanamento. Per i casi non urgenti, il termine di due anni può eccezionalmente essere superato.
+Art. 205
 Art. 21
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° febbraio 2000.
 
-4
+5
 
-RS 700
+Abrogato dal n. IV 34 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
 7
 
 814.710
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
-Allegato 1
+Allegato 16
 (Art. 4, 6, 8 cpv. 1, 9, 11, 12 e 16)
 
 Limitazioni preventive delle emissioni
@@ -441,8 +477,9 @@ Campo d’applicazione
 
 11
 
-1 Le disposizioni del presente numero si applicano ai seguenti impianti con una tensione nominale di almeno 1000 V:
+1 Le disposizioni del presente numero si applicano ai seguenti impianti con una ten-
 
+sione nominale di almeno 1000 V:
 a.
 
 linee aeree a corrente alternata;
@@ -459,27 +496,40 @@ Definizioni
 
 1 Un conduttore di fase è un conduttore singolo sotto tensione.
 2 Un tratto di linea comprende tutti i conduttori di fase appartenenti al medesimo
+
 circuito. Nel caso di sistemi trifase si tratta dei tre conduttori di fase R, S e T; nel
 caso di sistemi monofase di entrambi i conduttori di fase U e V.
 3 Una linea è costituita dalla totalità di tutti i conduttori di fase e dei conduttori di
 
 terra montati su un traliccio o situati in un impianto di cavi interrati. Essa può comprendere uno o più tratti di linea.
 4 All’interno della sezione di linea sottoposta a valutazione, l’impianto comprende
+
 tutti i tratti di linea che si trovano in un’area circoscritta e facilmente delimitabile.
 5 Il tracciato della linea è l’area sottostante a una linea aerea o sovrastante una linea
+
 di cavi interrati. Esso è delimitato lateralmente dai conduttori di fase più esterni.
 6 La modifica della disposizione dei conduttori, dell’occupazione di fase oppure
+
 dello stato di esercizio determinante è considerata una modifica dell’impianto.
 
+6
+
+8
+
+Aggiornato dal n. IV 34 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477).
+
+Radiazioni non ionizzanti
+
 13
+
+814.710
 
 Stato di esercizio determinante
 
 1 È considerato stato di esercizio determinante dell’impianto l’esercizio simultaneo
+
 di tutti i tratti di linea, nella misura in cui ogni tratto di linea è in funzione:
-
-8
-
 a.
 
 con la sua corrente limite termica a 40 °C; e
@@ -488,11 +538,8 @@ b.
 
 nella direzione di carico più frequente.
 
-Radiazioni non ionizzanti
-
-814.710
-
 2 Se nella decisione relativa all’approvazione del piano, per la corrente massima è
+
 fissato un valore che differisce dalla corrente limite termica, quest’ultimo può servire quale base per stabilire lo stato di esercizio determinante.
 
 14
@@ -500,13 +547,15 @@ fissato un valore che differisce dalla corrente limite termica, quest’ultimo p
 Valore limite dell’impianto
 
 Il valore limite dell’impianto per il valore efficace della densità del flusso magnetico
-è di 1 µT.
+è di 1 μT.
 
 15
 
 Nuovi impianti
 
-1 Nei luoghi a utilizzazione sensibile, i nuovi impianti nello stato di esercizio determinante devono rispettare il valore limite dell’impianto.
+1 Nei luoghi a utilizzazione sensibile, i nuovi impianti nello stato di esercizio deter-
+
+minante devono rispettare il valore limite dell’impianto.
 2 L’autorità accorda deroghe se il titolare dell’impianto dimostra che:
 
 16
@@ -520,9 +569,8 @@ linea è minimizzata; e
 b.
 
 sono state adottate tutte le altre misure per la limitazione delle radiazioni,
-quali un altro sito, un’altra disposizione dei conduttori, il cablaggio o
-schermature, consentite dal progresso tecnico, dalle condizioni d’esercizio e
-dalle possibilità economiche.
+quali un altro sito, un’altra disposizione dei conduttori, il cablaggio o schermature, consentite dal progresso tecnico, dalle condizioni d’esercizio e dalle
+possibilità economiche.
 
 Vecchi impianti
 
@@ -538,26 +586,27 @@ Modifica di vecchi impianti
 
 In caso di modifica di un vecchio impianto, l’autorità accorda deroghe alle esigenze
 giusta l’articolo 9 capoverso 1 se il titolare dell’impianto dimostra che sono soddisfatte le condizioni di cui al numero 15 capoverso 2.
+9
+
+814.710
 
 2
 21
+
+Protezione dell'equilibrio ecologico
 
 Stazioni di trasformazione
 Campo d’applicazione
 
 Le disposizioni del presente numero si applicano agli impianti di trasformazione
 dall’alta alla bassa tensione.
-9
-
-814.710
 
 22
-
-Protezione dell’equilibrio ecologico
 
 Definizioni
 
 1 Sono considerati un impianto le parti conduttrici di una stazione di trasformazione,
+
 compresi i collegamenti a bassa tensione e il distributore a bassa tensione.
 2 È considerato una modifica dell’impianto l’aumento della potenza nominale.
 
@@ -572,7 +621,7 @@ Stato di esercizio determinante
 Valore limite dell’impianto
 
 Il valore limite dell’impianto per il valore efficace della densità del flusso magnetico
-è di 1 µT.
+è di 1 μT.
 
 25
 
@@ -597,20 +646,24 @@ Le disposizioni della presente cifra si applicano agli impianti di trasformazion
 due diversi livelli di alta tensione come pure agli impianti di distribuzione ad alta
 tensione.
 
-32
-
-Definizioni
-
-1 Sono considerate un impianto le parti di una sottostazione o di un impianto di distribuzione che sono sotto alta tensione.
-2 È considerato una modifica l’aumento della potenza nominale oppure lo spostamento o l’ampliamento di parti che sono sotto alta tensione.
-
 10
 
 Radiazioni non ionizzanti
 
-33
+32
 
 814.710
+
+Definizioni
+
+1 Sono considerate un impianto le parti di una sottostazione o di un impianto di
+
+distribuzione che sono sotto alta tensione.
+2 È considerato una modifica l’aumento della potenza nominale oppure lo sposta-
+
+mento o l’ampliamento di parti che sono sotto alta tensione.
+
+33
 
 Stato di esercizio determinante
 
@@ -621,7 +674,7 @@ Stato di esercizio determinante
 Valore limite dell’impianto
 
 Il valore limite dell’impianto per il valore efficace della densità del flusso magnetico
-è di 1 µT.
+è di 1 μT.
 
 35
 
@@ -629,6 +682,7 @@ Nuovi e vecchi impianti
 
 1 Nei luoghi a utilizzazione sensibile, i nuovi e i vecchi impianti nello stato d’esercizio determinante devono rispettare il valore limite dell’impianto.
 2 L’autorità accorda deroghe se il titolare dell’impianto dimostra che sono state
+
 adottate tutte le misure per la limitazione delle radiazioni, quali un altro sito o
 schermature, consentite dal progresso tecnico, dalle condizioni d’esercizio e dalle
 possibilità economiche.
@@ -647,17 +701,24 @@ Installazioni elettriche domestiche
 Campo d’applicazione
 
 Le disposizioni del presente numero si applicano alle installazioni domestiche giusta
-l’articolo 16 della legge del 24 giugno 19025 sugli impianti elettrici, ad esclusione
+l’articolo 14 della legge del 24 giugno 19027 sugli impianti elettrici, ad esclusione
 degli apparecchi allacciati in modo fisso come pure di quelli fissi inseriti.
 
+7
+
+RS 734.0
+
+11
+
+814.710
+
 42
+
+Protezione dell'equilibrio ecologico
 
 Nuovi impianti
 
 Le nuove installazioni domestiche devono essere eseguite secondo lo stato della tecnica riconosciuto. Segnatamente devono essere adottate le seguenti misure:
-
-5
-
 a.
 
 le linee d’alimentazione che partono dai quadri di distribuzione devono possibilmente essere disposte a stella;
@@ -670,16 +731,8 @@ c.
 
 i quadri di distribuzione principali non devono essere collocati nelle immediate vicinanze delle camere da letto.
 
-RS 734.0
-
-11
-
-814.710
-
 5
 51
-
-Protezione dell’equilibrio ecologico
 
 Ferrovie e tram
 Campo d’applicazione
@@ -691,7 +744,8 @@ Le disposizioni del presente numero si applicano alle ferrovie e ai tram che fun
 Definizioni
 
 1 Sono considerati un impianto l’impianto della linea di contatto giusta l’articolo 3
-dell’ordinanza del 5 dicembre 19946 sulle installazioni elettriche della ferrovia, nonché i conduttori di ritorno della corrente di trazione.
+
+dell’ordinanza del 5 dicembre 19948 sulle installazioni elettriche della ferrovia, nonché i conduttori di ritorno della corrente di trazione.
 2 È considerato una modifica l’aumento del numero di binari.
 
 53
@@ -706,18 +760,29 @@ passeggeri e treni merci.
 Valore limite dell’impianto
 
 Il valore limite dell’impianto per il valore efficace della densità del flusso magnetico
-è di 1 µT, misurato come valore medio durante 24 ore.
+è di 1 μT, misurato come valore medio durante 24 ore.
 
 55
 
 Nuovi impianti
 
-1 Nei luoghi a utilizzazione sensibile, i nuovi impianti nello stato di esercizio determinante devono rispettare il valore limite dell’impianto.
-2 L’autorità accorda deroghe se il titolare dell’impianto dimostra che:
+1 Nei luoghi a utilizzazione sensibile, i nuovi impianti nello stato di esercizio deter-
 
-6
+minante devono rispettare il valore limite dell’impianto.
+
+8
 
 12
+
+RS 734.42
+
+Radiazioni non ionizzanti
+
+814.710
+
+2 L’autorità accorda deroghe se il titolare dell’impianto dimostra che:
+
+56
 
 a.
 
@@ -729,18 +794,11 @@ b.
 sono state adottate tutte le altre misure per la limitazione delle radiazioni,
 quali un altro sito o schermature, consentite dal progresso tecnico, dalle condizioni d’esercizio e dalle possibilità economiche.
 
-RS 734.42
-
-Radiazioni non ionizzanti
-
-56
-
-814.710
-
 Vecchi impianti
 
 Se, nei luoghi a utilizzazione sensibile, le radiazioni prodotte dall’impianto nello
-stato di esercizio determinante superano il valore limite dell’impianto, occorre equipaggiare l’impianto con un conduttore di ritorno il più vicino possibile al filo di linea.
+stato di esercizio determinante superano il valore limite dell’impianto, occorre equipaggiare l’impianto con un conduttore di ritorno il più vicino possibile al filo di
+linea.
 
 57
 
@@ -768,26 +826,26 @@ complessiva di almeno 6 W.
 Definizioni
 
 1 Sono considerate un impianto tutte le antenne di trasmissione per i servizi radio
-
 giusta il numero 61, che sono montate sullo stesso traliccio oppure situate in uno
 spazio ristretto, segnatamente sul tetto dello stesso edificio.
 2 È considerato una modifica l’aumento della potenza equivalente irradiata (ERP)
+
 massima o il cambiamento delle direzioni d’emissione.
 
+13
+
+814.710
+
 63
+
+Protezione dell'equilibrio ecologico
 
 Stato di esercizio determinante
 
 È considerato stato d’esercizio determinante il numero massimo di conversazioni e
 di scambi di dati effettuabili alla potenza massima di trasmissione.
 
-13
-
-814.710
-
 64
-
-Protezione dell’equilibrio ecologico
 
 Valore limite dell’impianto
 
@@ -821,6 +879,7 @@ applicazioni radiofoniche
 Campo d’applicazione
 
 1 Le disposizioni del presente numero sono applicabili agli impianti di trasmissione
+
 per la radiodiffusione e per altre applicazioni radiofoniche, che hanno una potenza
 equivalente irradiata (ERP) complessiva di almeno 6 W e che trasmettono dallo
 stesso sito durante almeno 800 ore all’anno.
@@ -831,25 +890,26 @@ stesso sito durante almeno 800 ore all’anno.
 Definizioni
 
 1 Sono considerate un impianto tutte le antenne di trasmissione delle applicazioni
-
-radiofoniche giusta il numero 71, che sono montate sullo stesso traliccio oppure situate in uno spazio ristretto.
+radiofoniche giusta il numero 71, che sono montate sullo stesso traliccio oppure
+situate in uno spazio ristretto.
 2 È considerato una modifica l’aumento della potenza equivalente irradiata (ERP)
+
 massima o il cambiamento delle direzioni d’emissione.
 
+14
+
+Radiazioni non ionizzanti
+
 73
+
+814.710
 
 Stato di esercizio determinante
 
 È considerato stato di esercizio determinante l’esercizio dell’impianto alla potenza
 massima di trasmissione.
 
-14
-
-Radiazioni non ionizzanti
-
 74
-
-814.710
 
 Valore limite dell’impianto
 
@@ -880,8 +940,7 @@ per adempiere allo scopo previsto dell’impianto; e
 b.
 
 sono state adottate tutte le altre misure per la limitazione delle radiazioni,
-quali un altro sito o schermature, consentite dal progresso tecnico, dalle
-condizioni d’esercizio e dalle possibilità economiche.
+quali un altro sito o schermature, consentite dal progresso tecnico, dalle condizioni d’esercizio e dalle possibilità economiche.
 
 76
 
@@ -907,16 +966,17 @@ Definizioni
 1 Sono considerate un impianto tutte le antenne con funzione radar situate in uno
 
 spazio ristretto.
-2 È considerato una modifica l’aumento della potenza equivalente irradiata (ERP)
-massima oppure il cambiamento delle direzioni di emissione o dei cicli di scansione.
-
 15
 
 814.710
 
-83
+Protezione dell'equilibrio ecologico
 
-Protezione dell’equilibrio ecologico
+2 È considerato una modifica l’aumento della potenza equivalente irradiata (ERP)
+
+massima oppure il cambiamento delle direzioni di emissione o dei cicli di scansione.
+
+83
 
 Stato di esercizio determinante
 
@@ -974,11 +1034,10 @@ Valori limite d’immissione per le grandezze di campo
 dell’intensità del campo magnetico e della densità del flusso magnetico sono:
 Frequenza
 
-Valore limite d’immissione per il valore efficace della
-
 Durata
 d’apprezzamento
 
+Valore limite d’immissione per il valore efficace della
 intensità del
 campo elettrico
 EG,f (V/m)
@@ -991,15 +1050,17 @@ densità del
 flusso magnetico
 BG,f (µT)
 
+(minuti)
+
 –
 
 32 000
 
 40 000
 
-–7
+–9
 
-1-8 Hz
+1–8 Hz
 
 10 000
 
@@ -1009,17 +1070,17 @@ BG,f (µT)
 
 –7
 
-8-25 Hz
+8–25 Hz
 
 10 000
 
-4 000 / f
+4000 / f
 
-5 000 / f
+5000 / f
 
 –7
 
-0,025-0,8 kHz
+0,025–0,8 kHz
 
 250 / f
 
@@ -1029,7 +1090,7 @@ BG,f (µT)
 
 –7
 
-0,8-3 kHz
+0,8–3 kHz
 
 250 / f
 
@@ -1039,7 +1100,7 @@ BG,f (µT)
 
 –7
 
-3-100 kHz
+3–100 kHz
 
 87
 
@@ -1049,11 +1110,7 @@ BG,f (µT)
 
 –7
 
-< 1 Hz
-
-(minuti)
-
-100-150 kHz
+100–150 kHz
 
 87
 
@@ -1063,7 +1120,7 @@ BG,f (µT)
 
 6
 
-0,15-1 MHz
+0,15–1 MHz
 
 87
 
@@ -1073,7 +1130,7 @@ BG,f (µT)
 
 6
 
-1-10 MHz
+1–10 MHz
 
 87 / f
 
@@ -1083,7 +1140,7 @@ BG,f (µT)
 
 6
 
-10-400 MHz
+10–400 MHz
 
 28
 
@@ -1093,16 +1150,33 @@ BG,f (µT)
 
 6
 
-400-2000 MHz
-2-10 GHz
-10-300 GHz
+400–2000 MHz
 
 1,375 ·
 
-f
+2–10 GHz
 
 61
+
+0,16
+
+0,20
+
+6
+
+10–300 GHz
+
 61
+
+0,16
+
+0,20
+
+68 / f 1.05
+
+< 1 Hz
+
+f
 
 0,0037 ·
 
@@ -1110,24 +1184,13 @@ f
 
 0,0046 ·
 
-0,16
-0,16
-
-6
-
 f
 
-0,20
-
 6
-
-0,20
-
-68 / f 1.05
 
 f è la frequenza espressa nell’unità di misura indicata nella prima colonna della tabella.
 
-7
+9
 
 È determinante il valore efficace più elevato (art. 14 cpv. 5).
 
@@ -1135,18 +1198,15 @@ f è la frequenza espressa nell’unità di misura indicata nella prima colonna 
 
 814.710
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 2 In aggiunta al capoverso 1, in caso di immissioni pulsate, per il valore efficace
+
 dell’intensità del campo elettrico, dell’intensità del campo magnetico e della densità
 del flusso magnetico – calcolato come media durante la durata dell’impulso – valgono i seguenti valori limite d’immissione:
 Frequenza
 
 Valore limite d’immissione per il valore efficace della
-
-Durata
-d’apprezzamento
-
 intensità del
 campo elettrico
 EP,f (V/m)
@@ -1159,41 +1219,43 @@ densità del
 flusso magnetico
 BP,f (µT)
 
+10–400 MHz
+
 900
 
 2,3
 
 2,9
 
-durata
-dell’impulso
-
-f
-
-durata
-dell’impulso
-
-6,4
-
-durata
-dell’impulso
-
-10-400 MHz
-400-2000 MHz
+400–2000 MHz
 
 44 ·
 
-2-300 GHz
+2–300 GHz
 
-f
 1950
 
-0,12 ·
-
 f
+
+0,12 ·
 5,1
 
+f
+
 0,15 ·
+6,4
+
+Durata
+d’apprezzamento
+
+durata
+dell’impulso
+f
+
+durata
+dell’impulso
+durata
+dell’impulso
 
 f è la frequenza in MHz.
 
@@ -1202,7 +1264,7 @@ f è la frequenza in MHz.
 Valore limite d’immissione per la corrente indotta
 attraverso il corpo
 
-Per le frequenze tra 10 e 110 MHz il valore limite d’immissione per il valore efficace della corrente elettrica scaricata attraverso un'estremità del corpo è 45 mA.
+Per le frequenze tra 10 e 110 MHz il valore limite d’immissione per il valore efficace della corrente elettrica scaricata attraverso un’estremità del corpo è 45 mA.
 L’intervallo di tempo durante il quale si calcola la media è di 6 minuti.
 
 13
@@ -1247,6 +1309,7 @@ Radiazioni non ionizzanti
 
 zione della frequenza e sommate giusta il numero 22.
 3 Il valore limite d’immissione per ognuna delle somme calcolate giusta il numero 22
+
 è 1.
 
 22
@@ -1259,9 +1322,12 @@ Intervallo di frequenza
 
 222 100 kHz-300 GHz
 
-Grandezza fisica
+223 inoltre in caso
+di immissioni
+pulsate
+10 MHz-300 GHz
 
-Prescrizioni sulla somma
+Grandezza fisica
 
 Durata
 d’apprezzamento
@@ -1270,214 +1336,110 @@ intensità
 del campo
 elettrico
 
-1MHz
+–10
+
+intensità
+del campo
+magnetico
+
+–8
+
+densità
+del flusso
+magnetico
 
 –8
 
 intensità
 del campo
-magnetico
-
-65kHz
-
-densità
-del flusso
-magnetico
-
-65kHz
-
-intensità
-del campo
 elettrico
-intensità
-del campo
-magnetico
-densità
-del flusso
-magnetico
-
-223 inoltre in caso
-di immissioni
-pulsate
-10 MHz-300 GHz
-
-intensità
-del campo
-elettrico
-intensità
-del campo
-magnetico
-densità
-del flusso
-magnetico
-
-8
-
-∑
-1Hz
-
-Ef
-EG , f
-
-∑
-1Hz
-
-∑
-1Hz
-
-Hf
-H G, f
-Bf
-BG , f
-
-10 MHz
-
-Ef
-
->1MHz
-
-87
-
-10 MHz
-
-∑
-
-+
-
-10 MHz
-
-∑
-
-+
-
-> 65kHz
-
-–8
-
-Hf
-
-> 65kHz
-
- Ef 
 
 1 MHz
 
-∑
+⎛ Ef ⎞
 
-+
-
-5
-
-–8
-
-Bf
-6,25
-
-2
-
-6 minuti
-
-2
-
-6 minuti
-
-2
-
-6 minuti
-
- Ef 
-
+⎛ Ef ⎞
+⎟⎟
 > 1 MHz
-G, f 
+G, f ⎠
 
 2
 
 300 GHz
 
-2
-
-300GHz 
-
-∑  87  ⋅ f + ∑  E
+∑ ⎜⎝ 87 ⎟⎠ ⋅ f + ∑ ⎜⎜⎝ E
 
 100 kHz
 
-H
-
-1MHz
-
-
-
-H
-
-
-
-∑  0,73f  ⋅ f 2 + ∑  HGf. f 
->1MHz 
-
-100 kHz
-
-1MHz
-
- Bf 
-
 2
 
- Bf 
-
-
->1 MHz  G . f 
+6 minuti
 
-300GHz
+intensità
+del campo
+magnetico
 
-∑  0,92  ⋅ f + ∑  B
+6 minuti
 
-100kHz
+densità
+del flusso
+magnetico
 
-
+6 minuti
 
-2
+intensità
+del campo
+elettrico
+intensità
+del campo
+magnetico
+densità
+del flusso
+magnetico
 
-
+10
 
-
+Prescrizioni sulla somma
 
- Ef 
-
-10 M Hz
-P, f 
-
-2
-
-durata dell’impulso
-
- Hf 
-
+⎛ Ef ⎞
+⎟⎟
 10 MHz
-P, f 
+P, f ⎠
 
 2
 
-durata dell’impulso
+durata
+dell’impulso
 
- Bf 
-
-∑ 
-10 M Hz  B P , f 
+⎛ Hf ⎞
+⎟⎟
+10 MHz
+P, f ⎠
 
 2
 
-durata dell’impulso
+durata
+dell’impulso
+
+⎛ Bf ⎞
+⎟⎟
+∑ ⎜⎜
+10 M Hz ⎝ B P , f ⎠
+
+2
+
+durata
+dell’impulso
 
 300 GHz
 
-∑  E
+∑ ⎜⎜⎝ E
 
 300 GHz
 
-∑  H
+∑ ⎜⎜⎝ H
 
-300 GH z
+300 GHz
 
 Sono determinanti i valori efficaci più elevati (art. 14 cpv. 5).
 
@@ -1487,13 +1449,13 @@ Sono determinanti i valori efficaci più elevati (art. 14 cpv. 5).
 
 N.
 
+Protezione dell'equilibrio ecologico
+
 Intervallo di frequenza
 
 224 10 MHz-110 MHz
 
 225 1 Hz-110 MHz
-
-Protezione dell’equilibrio ecologico
 
 Grandezza fisica
 
@@ -1508,9 +1470,9 @@ Prescrizioni sulla somma
 
 110 MHz
 
- IK, f 
+⎛ IK, f ⎞
 
-∑  45 
+∑ ⎜⎝ 45 ⎟⎠
 
 2
 
@@ -1520,6 +1482,9 @@ d’apprezzamento
 6 minuti
 
 10 MHz
+
+(Stato 1° gennaio
+2008)
 
 110 MHz
 
@@ -1531,10 +1496,10 @@ B,G, f
 
 ∑I
 
-–9
+– 11
 
-La somma va calcolata all’interno di ciascun intervallo di frequenza indicato nel segno di sommatoria, su tutte le frequenze f alle quali avvengono immissioni simultanee.
-
+La somma va calcolata all’interno di ciascun intervallo di frequenza indicato nel
+segno di sommatoria, su tutte le frequenze f alle quali avvengono immissioni simultanee.
 Spiegazione dei simboli:
 f
 
@@ -1574,11 +1539,13 @@ valore efficace della densità del flusso magnetico in µT alla frequenza f
 
 BG,f
 
-valore limite d’immissione per il valore efficace della densità del flusso magnetico in µT alla frequenza f giusta il numero 11 capoverso 1
+valore limite d’immissione per il valore efficace della densità del flusso
+magnetico in µT alla frequenza f giusta il numero 11 capoverso 1
 
 BP,f
 
-valore limite d’immissione per il valore efficace della densità del flusso magnetico in µT alla frequenza f giusta il numero 11 capoverso 2
+valore limite d’immissione per il valore efficace della densità del flusso
+magnetico in µT alla frequenza f giusta il numero 11 capoverso 2
 
 IK,f
 
@@ -1591,10 +1558,10 @@ valore efficace della corrente di contatto in mA alla frequenza f
 
 IB,G,f
 
-valore limite d’immissione per il valore efficace della corrente di contatto in
-mA alla frequenza f giusta il numero 13
+valore limite d’immissione per il valore efficace della corrente di contatto
+in mA alla frequenza f giusta il numero 13
 
-9
+11
 
 20
 
