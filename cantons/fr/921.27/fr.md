@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.27"
 title: "Reglement über die besonderen Entschädigungen für das Personal des Amts für Wald, Wild und Fischerei"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/18265/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/18266/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4269"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ en montagne qui donnent droit à l’indemnité.
 détermine les ayants droit à l’indemnité.
 Art. 2
 Montant
-1 L’indemnité est égale à 115 francs par mois, versée à la fin de chaque
+1 L’indemnité est égale à 127 francs par mois, versée à la fin de chaque
 mois.
 1
 
@@ -97,8 +97,11 @@ d’une indemnité de repas.
 2 La pause consacrée à la prise du repas ne compte pas comme temps de
 travail.
 Art. 6
+
 Montant
+
 1 Le montant de l’indemnité de repas est de 20 francs par jour. L’ingénieur
+
 forestier ou l’ingénieure forestière d’arrondissement détermine les ayants
 droit sur le préavis du forestier ou de la forestière et vise les décomptes
 établis à ce sujet.
@@ -111,8 +114,11 @@ forestiers-bûcherons et apprenties forestières-bûcheronnes reçoivent une
 indemnité annuelle pour couvrir les frais de l’équipement individuel de
 sécurité.
 Art. 8
+
 Montant
+
 1 L’indemnité est égale à 970 francs par année. Pour les travailleurs et
+
 travailleuses ayant peu ou pas l’usage de l’équipement de sécurité,
 l’indemnité peut être réduite ou supprimée.
 2 L’ingénieur forestier ou l’ingénieure forestière d’arrondissement
@@ -149,16 +155,24 @@ Montant et versement
 2 L’indemnité est versée chaque année en décembre, la première fois en
 décembre 1991.
 5a. Indemnité pour l’utilisation de matériel informatique personnel
-Art. 10a Ayants droit
+Art. 10a
+
+Ayants droit
+
 1 Les forestiers et forestières qui utilisent dans le cadre de leurs fonctions
+
 leur matériel informatique personnel pour exercer leur activité (travail de
 bureau) bénéficient d’une indemnité.
 2 L’ingénieur forestier ou l’ingénieure forestière d’arrondissement
 détermine les ayants droit selon les critères suivants : équipement adéquat
 à disposition, travail administratif important et régulier à fournir,
 impossibilité d’effectuer ce travail dans le bureau de l’arrondissement.
-Art. 10b Montant et versement
+Art. 10b
+
+Montant et versement
+
 1 Le montant de l’indemnité est fixé par le Service des forêts et de la faune,
+
 sur la base d’une directive approuvée par le Service de l’informatique et
 des télécommunications. Le montant de l’indemnité est notamment
 fonction de la configuration et de la fréquence d’utilisation de
@@ -177,11 +191,12 @@ Art. 11
 réel de l’équipement selon la SUVA. Elle est adaptée chaque année par
 rapport au montant figurant dans la brochure «Equipement de protection
 individuel du personnel forestier» éditée annuellement par la SUVA.
-2 Le montant de l’indemnité fixé à l’article 6 correspond à l’indice des prix
-à la consommation de novembre 2006. Les montants des autres indemnités
-fixés dans le présent règlement correspondent à l’indice des prix à la
-consommation de novembre 1996. Tous ces montants sont adaptés
-conformément à l’article 132 RPers, applicable par analogie.
+2 Le montant de l’indemnité fixé à l’article 2 correspond à l’indice des prix
+à la consommation de novembre 2007 et le montant de l’indemnité fixé à
+l’article 6, à l’indice de novembre 2006. Les montants des autres
+indemnités fixés dans le présent règlement correspondent à l’indice des
+prix à la consommation de novembre 1996. Tous ces montants sont
+adaptés conformément à l’article 132 RPers, applicable par analogie.
 6a. Surveillance de la faune, de la flore, de la chasse et de la pêche
 Art. 11a Gardes-faune
 1 Les gardes-faune qui ne peuvent pas prendre un repas principal à leur
@@ -205,13 +220,13 @@ bureau) bénéficient de l’indemnité fixée à l’article 10b du présent
 règlement.
 5 Les gardes-faune qui utilisent leur véhicule privé pour effectuer les
 déplacements nécessaires à l’accomplissement de leur travail touchent une
-indemnité kilométrique calculée selon le barème figurant dans l’annexe 2
 5
 
 Personnel forestier, indemnités spéciales – R
 
 921.27
 
+indemnité kilométrique calculée selon le barème figurant dans l’annexe 2
 du RPers, augmentée de 10 centimes. Pour les transports lourds (p. ex.
 appareils de pêche électrique, bacs à poissons) ou lorsque le véhicule tracte
 une remorque, l’indemnité kilométrique est de 80 centimes.
