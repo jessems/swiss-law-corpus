@@ -5,578 +5,350 @@ eli: "https://fedlex.data.admin.ch/eli/cc/33/913_943_962"
 title: "Ordonnance du 30 octobre 1917 sur l'engagement du bétail"
 short: "OEnB"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/33/913_943_962/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-33-913_943_962-20070101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/33/913_943_962/20080101/fr/xml/fedlex-data-admin-ch-eli-cc-33-913_943_962-20080101-fr-xml-7.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur l’engagement du bétail
-
 211.423.1
 
-du 30 octobre 1917 (Etat le 12 décembre 2006)
+Ordonnance <br>sur l’engagement du bétail
+
+du 30 octobre 1917 (État le 1<sup>er</sup> janvier 2008)
 
 Le Conseil fédéral suisse,
-en exécution de l’article 885 du code civil suisse1 et de l’article 16 de la loi fédérale
-du 11 avril 18892 sur la poursuite pour dettes et la faillite,
+
+en exécution de l’art. 885 du code civil suisse[^1] et de l’art. 16 de la loi fédérale du 11 avril 1889[^2] sur la poursuite pour dettes et la faillite,
+
 arrête:
 
-I. Dispositions générales
-Art. 1
-I. Constitution de
-droits de gage
-sur
-le bétail
+# I. Dispositions générales
 
-En garantie des créances mentionnées à l’article 885 du code civil
-suisse3 , des droits de gage sur le bétail peuvent être constitués, sans
-transfert de possession, par une inscription dans le registre pour l’engagement du bétail.
+## I. Constitution de droits de gage sur le bétail
 
-II. Créanciers
-gagistes
-1. Autorisation
+###### Art. 1
 
-1 Peuvent seuls être créanciers gagistes les établissements de crédit et
+En garantie des créances mentionnées à l’art. 885 du code civil suisse[^3], des droits de gage sur le bétail peuvent être constitués, sans transfert de possession, par une inscription dans le registre pour l’engagement du bétail.
 
-Art. 2
-sociétés coopératives qui ont obtenu de l’autorité compétente du canton où ils ont leur siège l’autorisation de faire les opérations d’engagement du bétail.
-2 Cette autorisation ne peut être accordée qu’à des établissements de
+## II. Créanciers <br>gagistes
 
-crédit et sociétés coopératives dignes de confiance et qui s’obligent à
-ne pas accepter, à côté du droit de gage, des cautionnements, des engagements solidaires ou d’autres garanties.
-3 L’autorisation
-
-est retirée aux établissements de crédit et sociétés
-coopératives qui ne satisfont pas à cette obligation ou formulent des
-prétentions évidemment inéquitables vis-à-vis du débiteur ou dont la
-manière d’agir donne lieu de quelque autre façon à des plaintes.
-
-4 Les
-
-décisions prises en dernière instance cantonale peuvent être
-déférées au Tribunal fédéral par un recours de droit administratif.4
-
-RO 33 943 et RS 2 658
-1
-RS 210
-2
-RS 281.1
-3
-RS 210
-4
-Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er fév. 1996
-(RO 1995 5149).
+### 1. Autorisation
 
-1
+###### Art. 2
 
-211.423.1
+<sup>1</sup> Peuvent seuls être créanciers gagistes les établissements de crédit et sociétés coopératives qui ont obtenu de l’autorité compétente du canton où ils ont leur siège l’autorisation de faire les opérations d’engagement du bétail.
 
-Dispositions complémentaires et d'exécution du CC
+<sup>2</sup> Cette autorisation ne peut être accordée qu’à des établissements de crédit et sociétés coopératives dignes de confiance et qui s’obligent à ne pas accepter, à côté du droit de gage, des cautionnements, des engagements solidaires ou d’autres garanties.
 
-Art. 35
-2. Etat des
-autorisations
+<sup>3</sup> L’autorisation est retirée aux établissements de crédit et sociétés coopératives qui ne satisfont pas à cette obligation ou formulent des prétentions évidemment inéquitables vis-à-vis du débiteur ou dont la manière d’agir donne lieu de quelque autre façon à des plaintes.
 
-1 Les cantons tiennent un état des établissements de crédit et sociétés
+<sup>4</sup> Le recours contre les décisions prises en dernière instance cantonale est régi par les dispositions générales de la procédure fédérale.[^4]
 
-coopératives auxquels ils ont accordé l’autorisation.
-2 L’octroi et l’extinction de l’autorisation sont publiés dans les feuilles
+### 2. Etat des autorisations
 
-officielles désignées par les cantons.
-Art. 46
-III. Autorités en 1 Les cantons organisent l’office chargé de la tenue du registre pour
-matière
-d’engagement du l’engagement du bétail (ci-après: «office») et désignent l’autorité
-bétail
-chargée de la surveillance en la matière.
-1. Organisation
-2 La haute surveillance incombe à la Confédération. Celle-ci délègue
-et surveillance
+###### Art. 3[^5]
 
-cette tâche à l’Office chargé du droit du registre foncier et du droit
-foncier.
-Art. 57
-2. Recours8
+<sup>1</sup> Les cantons tiennent un état des établissements de crédit et sociétés coopératives auxquels ils ont accordé l’autorisation.
 
-1 L’autorité
+<sup>2</sup> L’octroi et l’extinction de l’autorisation sont publiés dans les feuilles officielles désignées par les cantons.
 
-cantonale de surveillance statue sur les recours dirigés
-contre la gestion de l’office. Le délai de recours est de 30 jours.9
+## III. Autorités en matière d’engagement du bétail
 
-2 La
+### 1. Organisation et surveillance
 
-décision de l’autorité cantonale de surveillance peut, dans les
-trente jours dès la réception de la communication écrite, être déférée
-au Tribunal fédéral par la voie du recours de droit administratif.
+###### Art. 4[^6]
 
-3 L’autorité
+<sup>1</sup> Les cantons organisent l’office chargé de la tenue du registre pour l’engagement du bétail (ci-après: «office») et désignent l’autorité chargée de la surveillance en la matière.
 
-cantonale de surveillance communique sa décision à
-l’Office fédéral de la justice. Celui-ci peut interjeter contre cette décision un recours de droit administratif devant le Tribunal fédéral.10
+<sup>2</sup> La haute surveillance incombe à la Confédération. Celle-ci délègue cette tâche à l’Office chargé du droit du registre foncier et du droit foncier.
 
-Art. 6
-IV. Registre pour 1 Le registre pour l’engagement du bétail (plus loin appelé brièvement
-l’engagement du
-«registre») est tenu d’après un formulaire uniforme.
-bétail
-1. Tenue
-2
+### 2. Recours<sup>[^7]</sup>
 
-Les engagements sont inscrits au registre dans l’ordre chronologique.
+###### Art. 5[^8]
 
-3 Un répertoire alphabétique des constituants et des créanciers gagistes
+<sup>1</sup> L’autorité cantonale de surveillance statue sur les recours dirigés contre la gestion de l’office. Le délai de recours est de 30 jours.[^9]
 
-est annexé au registre.
+<sup>2</sup> Le recours contre les décisions prises en dernière instance cantonale est régi par les dispositions générales de la procédure fédérale.[^10]
 
-5
-6
-7
-8
-9
-10
+<sup>3</sup> Les décisions prises en dernière instance cantonale sont notifiées à l’Office fédéral de la justice. Celui-ci peut adresser au Tribunal fédéral un recours contre ces décisions.[^11]
 
-2
+## IV. Registre pour l’engagement du bétail
 
-Nouvelle teneur selon le ch. I de l’O du 27 mars 1985, en vigueur depuis le 1er janv. 1986
-(RO 1985 386).
-Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er fév. 1996
-(RO 1995 5149).
-Nouvelle teneur selon l’art. 1er ch. 6 de l’ACF du 30 déc. 1947 (RO 63 1475).
-Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er fév. 1996
-(RO 1995 5149).
-Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er fév. 1996
-(RO 1995 5149).
-Introduit par le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er fév. 1996
-(RO 1995 5149).
+### 1. Tenue
 
-211.423.1
+###### Art. 6
 
-Engagement du bétail
+<sup>1</sup> Le registre pour l’engagement du bétail (plus loin appelé brièvement «registre») est tenu d’après un formulaire uniforme.
 
-Art. 7
-2. Publicité
+<sup>2</sup> Les engagements sont inscrits au registre dans l’ordre chronologique.
 
-Quiconque rend un intérêt vraisemblable peut se faire donner par le
-préposé:
-1.
+<sup>3</sup> Un répertoire alphabétique des constituants et des créanciers gagistes est annexé au registre.
 
-Des renseignements verbaux ou écrits sur une inscription
-déterminée du registre ou
+### 2. Publicité
 
-2.
+###### Art. 7
 
-Une déclaration verbale ou écrite qu’une inscription déterminée ne figure pas dans le registre.
+Quiconque rend un intérêt vraisemblable peut se faire donner par le préposé:
 
-Art. 8
-V. Commu
-nications
+- 1. Des renseignements verbaux ou écrits sur une inscription déterminée du registre ou
+- 2. Une déclaration verbale ou écrite qu’une inscription déterminée ne figure pas dans le registre.
 
-Les communications officielles prévues dans la présente ordonnance
-sont faites par lettre recommandée.
+## V. Communications
 
-II. Inscription au registre pour l’engagement du bétail
-1. Inscription de l’engagement
-Art. 9
-I. Inscriptions de
-la constitution
-1. Lieu de
-l’inscription
+###### Art. 8
 
-1 L’engagement est inscrit au registre de l’arrondissement dans lequel
+Les communications officielles prévues dans la présente ordonnance sont faites par lettre recommandée.
 
-le bétail constitué en gage est ordinairement stationné.
-2 Le bétail constitué en gage a son stationnement ordinaire là où il est
+# II. Inscription au registre pour l’engagement du bétail
 
-fixé d’une façon durable par la volonté du propriétaire.
-3 Dans
+## 1. Inscription de l’engagement
 
-le doute, c’est le domicile du propriétaire qui est considéré
-comme lieu de stationnement ordinaire.
-Art. 10
+### I. Inscriptions de la constitution
 
-2. Conditions de
-l’inscription
+#### 1. Lieu de l’inscription
 
-1 L’engagement est inscrit lorsqu’il a été communiqué à l’office com-
+###### Art. 9
 
-pétent par transmission d’une réquisition d’inscription revêtue des signatures du créancier gagiste, du constituant et de l’inspecteur du bétail.
-2 L’inspecteur
+<sup>1</sup> L’engagement est inscrit au registre de l’arrondissement dans lequel le bétail constitué en gage est ordinairement stationné.
 
-du bétail s’assure sur les lieux, avant d’apposer sa
-signature sur la réquisition d’inscription, de l’existence et des signes
-distinctifs du bétail constitué en gage, il inscrit la valeur d’estimation
-dans ladite réquisition et corrige ou complète dans celle-ci les indications inexactes ou insuffisantes.
+<sup>2</sup> Le bétail constitué en gage a son stationnement ordinaire là où il est fixé d’une façon durable par la volonté du propriétaire.
 
-3 La réquisition d’inscription est conservée par l’office.
+<sup>3</sup> Dans le doute, c’est le domicile du propriétaire qui est considéré comme lieu de stationnement ordinaire.
 
-Art. 11
-3. Nature de
-l’inscription
+#### 2. Conditions de l’inscription
 
-1 Chaque animal constitué en gage est inscrit au registre avec indica-
+###### Art. 10
 
-tion de son espèce, de son sexe et de ses signes distinctifs (race, âge,
-robe, estimation et autres qualifications individuelles).
+<sup>1</sup> L’engagement est inscrit lorsqu’il a été communiqué à l’office compétent par transmission d’une réquisition d’inscription revêtue des signatures du créancier gagiste, du constituant et de l’inspecteur du bétail.
 
-3
+<sup>2</sup> L’inspecteur du bétail s’assure sur les lieux, avant d’apposer sa signature sur la réquisition d’inscription, de l’existence et des signes distinctifs du bétail constitué en gage, il inscrit la valeur d’estimation dans ladite réquisition et corrige ou complète dans celle-ci les indications inexactes ou insuffisantes.
 
-211.423.1
+<sup>3</sup> La réquisition d’inscription est conservée par l’office.
 
-Dispositions complémentaires et d'exécution du CC
+#### 3. Nature de l’inscription
 
-2 Lorsque les animaux sont assurés, l’assureur et si possible la somme
+###### Art. 11
 
-assurée font l’objet d’une annotation au registre.
-Art. 12
-II. Nouvelle
-inscription lors
-du changement
-du lieu de
-stationnement
-ordinaire
+<sup>1</sup> Chaque animal constitué en gage est inscrit au registre avec indication de son espèce, de son sexe et de ses signes distinctifs (race, âge, robe, estimation et autres qualifications individuelles).
 
-1 Si le lieu de stationnement ordinaire est transféré au dehors de l’ar-
+<sup>2</sup> Lorsque les animaux sont assurés, l’assureur et si possible la somme assurée font l’objet d’une annotation au registre.
 
-rondissement du registre où le bétail était inscrit jusque-là, le constituant en informe sans retard l’office de l’ancien lieu de stationnement.
-2 Cet office porte l’engagement et le changement du lieu de station-
+### II. Nouvelle inscription lors du changement du lieu de stationnement ordinaire
 
-nement à la connaissance de l’office du nouveau lieu de stationnement.
-3 Celui-ci inscrit l’engagement dans son registre et porte cette nouvelle
+###### Art. 12
 
-inscription à la connaissance de l’office de l’ancien lieu de stationnement.
-4 Ce dernier opère, ensuite de cette communication, la radiation de
+<sup>1</sup> Si le lieu de stationnement ordinaire est transféré au dehors de l’arrondissement du registre où le bétail était inscrit jusque-là, le constituant en informe sans retard l’office de l’ancien lieu de stationnement.
 
-l’ancienne inscription.
-Art. 13
-III. Renouvelle
-ment
-d’inscription
-lors de la
-mise à jour du
-registre
+<sup>2</sup> Cet office porte l’engagement et le changement du lieu de stationnement à la connaissance de l’office du nouveau lieu de stationnement.
 
-1 L’office du lieu de stationnement ordinaire notifie au mois de no-
+<sup>3</sup> Celui-ci inscrit l’engagement dans son registre et porte cette nouvelle inscription à la connaissance de l’office de l’ancien lieu de stationnement.
 
-vembre de chaque année aux créanciers gagistes dont le droit de gage a
-été inscrit au cours de l’avant-dernière année civile que l’inscription
-sera radiée le 31 décembre prochain, si son renouvellement n’est pas
-requis jusqu’à cette date.
-2 Si le créancier gagiste requiert dans le délai indiqué le renouvelle-
+<sup>4</sup> Ce dernier opère, ensuite de cette communication, la radiation de l’ancienne inscription.
 
-ment d’inscription, l’engagement est inscrit à nouveau dans le registre
-et l’ancienne inscription est radiée.
-3 S’il ne requiert pas ce renouvellement dans le délai indiqué, l’enga-
+### III. Renouvellement d’inscription lors de la mise à jour du registre
 
-gement est radié.
+###### Art. 13
 
-2. Inscription de modifications
-Art. 14
-I. Modifications
+<sup>1</sup> L’office du lieu de stationnement ordinaire notifie au mois de novembre de chaque année aux créanciers gagistes dont le droit de gage a été inscrit au cours de l’avant-dernière année civile que l’inscription sera radiée le 31 décembre prochain, si son renouvellement n’est pas requis jusqu’à cette date.
 
-1 L’office du lieu de stationnement ordinaire corrige par l’inscription
+<sup>2</sup> Si le créancier gagiste requiert dans le délai indiqué le renouvellement d’inscription, l’engagement est inscrit à nouveau dans le registre et l’ancienne inscription est radiée.
 
-de modifications les mentions inexactes contenues dans son registre.
-2 L’inscription de modifications est particulièrement nécessaire dans
+<sup>3</sup> S’il ne requiert pas ce renouvellement dans le délai indiqué, l’engagement est radié.
 
-les cas où un animal constitué en gage est remplacé en cette qualité par
-un autre animal.
-Art. 15
-II. Conditions de
-l’inscription
-d’une modification
+## 2. Inscription de modifications
 
-4
+### I. Modifications
 
-1 La modification est inscrite lorsqu’elle a été communiquée à l’office
+###### Art. 14
 
-compétent par le tribunal ou par l’office des poursuites ou encore par
-transmission d’une réquisition d’inscription revêtue des signatures du
+<sup>1</sup> L’office du lieu de stationnement ordinaire corrige par l’inscription de modifications les mentions inexactes contenues dans son registre.
 
-Engagement du bétail
+<sup>2</sup> L’inscription de modifications est particulièrement nécessaire dans les cas où un animal constitué en gage est remplacé en cette qualité par un autre animal.
 
-211.423.1
+### II. Conditions de l’inscription d’une modification
 
-créancier gagiste, du constituant et, pour autant qu’il s’agit de l’existence et des signes distinctifs du bétail constitué en gage, de l’inspecteur du bétail.
-2 L’inspecteur du bétail s’assure au besoin et sur les lieux, avant d’ap-
+###### Art. 15
 
-poser sa signature sur la réquisition d’inscription, de l’existence et des
-signes distinctifs du bétail constitué en gage, il inscrit la valeur d’estimation dans ladite réquisition et corrige ou complète dans celle-ci les
-indications inexactes ou insuffisantes.
-3 La communication officielle et la réquisition d’inscription sont conservées par l’office.
+<sup>1</sup> La modification est inscrite lorsqu’elle a été communiquée à l’office compétent par le tribunal ou par l’office des poursuites ou encore par transmission d’une réquisition d’inscription revêtue des signatures du créancier gagiste, du constituant et, pour autant qu’il s’agit de l’existence et des signes distinctifs du bétail constitué en gage, de l’inspecteur du bétail.
 
-3. Inscription de radiation
-Art. 16
-I. Radiation de
-l’engagement
+<sup>2</sup> L’inspecteur du bétail s’assure au besoin et sur les lieux, avant d’apposer sa signature sur la réquisition d’inscription, de l’existence et des signes distinctifs du bétail constitué en gage, il inscrit la valeur d’estimation dans ladite réquisition et corrige ou complète dans celle-ci les indications inexactes ou insuffisantes.
 
-L’office du lieu de stationnement ordinaire procède à la radiation de
-l’engagement, si un tribunal a reconnu, par jugement passé en force,
-que cet engagement est inexistant ou annulé, si l’engagement a été
-éteint par la réalisation du gage, s’il s’agit du cas prévu à l’article 13,
-3e alinéa, ou enfin si le créancier gagiste a accordé par écrit
-l’autorisation de radier.
-Art. 17
+<sup>3</sup> La communication officielle et la réquisition d’inscription sont conservées par l’office.
 
-II. Radiation de
-l’inscription
+## 3. Inscription de radiation
 
-L’office du lieu de stationnement ordinaire procède à la radiation de
-l’inscription dans les cas des articles 12, 4e alinéa, et 13, 2e alinéa.
+### I. Radiation de l’engagement
 
-4. Inscription spéciale au domicile du constituant
-Art. 18
-I. Inscription
-spéciale
-1. Conditions
+###### Art. 16
 
-Si le domicile du constituant se trouve ou s’il est transféré dans un arrondissement d’office autre que celui du stationnement ordinaire, l’office du lieu de stationnement ordinaire communique l’engagement à
-l’office du domicile du constituant.
-Art. 19
+L’office du lieu de stationnement ordinaire procède à la radiation de l’engagement, si un tribunal a reconnu, par jugement passé en force, que cet engagement est inexistant ou annulé, si l’engagement a été éteint par la réalisation du gage, s’il s’agit du cas prévu à l’art. 13, al. 3, ou enfin si le créancier gagiste a accordé par écrit l’autorisation de radier.
 
-2. Nature de
-l’inscription
+### II. Radiation de l’inscription
 
-1 L’inscription est faite dans une partie spéciale du registre; elle est
+###### Art. 17
 
-désignée comme copie.
-2 Les dispositions de l’article 6 sont applicables en ce qui concerne la
+L’office du lieu de stationnement ordinaire procède à la radiation de l’inscription dans les cas des art. 12, al. 4, et 13, al. 2.
 
-partie spéciale du registre.
+## 4. Inscription spéciale au domicile du constituant
 
-5
+### I. Inscription spéciale
 
-211.423.1
+#### 1. Conditions
 
-Dispositions complémentaires et d'exécution du CC
+###### Art. 18
 
-Art. 20
-II. Nouvelle
-inscription,
-modification
-et radiation
+Si le domicile du constituant se trouve ou s’il est transféré dans un arrondissement d’office autre que celui du stationnement ordinaire, l’office du lieu de stationnement ordinaire communique l’engagement à l’office du domicile du constituant.
 
-1 L’office du lieu de stationnement ordinaire communique la nouvelle
+#### 2. Nature de l’inscription
 
-inscription, la modification et la radiation de l’engagement à l’office
-du domicile du constituant, pour l’inscription dans son registre.
-2 La communication d’une nouvelle inscription faite en conformité de
+###### Art. 19
 
-l’article 12 est annotée comme modification.
-Art. 21
-III. Changement
-du domicile du
-constituant
+<sup>1</sup> L’inscription est faite dans une partie spéciale du registre; elle est désignée comme copie.
 
-L’office du lieu de stationnement ordinaire autorise l’office de l’ancien
-domicile du constituant à radier l’inscription si le domicile de celui-ci
-a été transféré dans un autre arrondissement.
+<sup>2</sup> Les dispositions de l’art. 6 sont applicables en ce qui concerne la partie spéciale du registre.
 
-III. Communications des tribunaux et des préposés aux
-poursuites et aux faillites
-Art. 22
-I. Tribunaux
+### II. Nouvelle inscription, modification et radiation
 
-Lorsqu’un tribunal a reconnu, par jugement passé en force, qu’une indication du registre est inexacte ou que l’engagement est inexistant ou
-annulé, il en donne communication sans frais à l’office du lieu de stationnement ordinaire.
-Art. 23
+###### Art. 20
 
-II. Préposés aux
-poursuites et aux
-faillites
+<sup>1</sup> L’office du lieu de stationnement ordinaire communique la nouvelle inscription, la modification et la radiation de l’engagement à l’office du domicile du constituant, pour l’inscription dans son registre.
+
+<sup>2</sup> La communication d’une nouvelle inscription faite en conformité de l’art. 12 est annotée comme modification.
+
+### III. Changement du domicile du constituant
+
+###### Art. 21
+
+L’office du lieu de stationnement ordinaire autorise l’office de l’ancien domicile du constituant à radier l’inscription si le domicile de celui-ci a été transféré dans un autre arrondissement.
+
+# III. Communications des tribunaux et des préposés aux poursuites et aux faillites
+
+## I. Tribunaux
+
+###### Art. 22
+
+Lorsqu’un tribunal a reconnu, par jugement passé en force, qu’une indication du registre est inexacte ou que l’engagement est inexistant ou annulé, il en donne communication sans frais à l’office du lieu de stationnement ordinaire.
+
+## II. Préposés aux poursuites et aux faillites
+
+###### Art. 23
 
 Pour autant que les fonctions ne sont pas réunies, le préposé aux poursuites ou aux faillites informe l’office du lieu de stationnement ordinaire des cas dans lesquels le droit de gage sur un animal ou l’engagement sont éteints par voie d’exécution forcée.
 
-IV. Communications des offices
-1. Aux préposés aux poursuites
-Art. 24
-I. Constitution,
-nouvelle
-inscriptions, renouvellement
-d’inscriptions,
-modification et
-radiation
+# IV. Communications des offices
 
-6
+## 1. Aux préposés aux poursuites
 
-1 Pour autant que les fonctions ne sont pas réunies, l’office du lieu de
+### I. Constitution, nouvelle inscriptions, renouvellement d’inscriptions, modification et radiation
 
-stationnement ordinaire communique sans retard, en vue de l’inscription, la constitution du gage, la nouvelle inscription, le renouvellement
-d’inscription, la modification et la radiation de l’engagement:
-a.
+###### Art. 24
 
-Au préposé aux poursuites du lieu où le bétail est stationné à
-ce moment, et
+<sup>1</sup>
 
-b.
+Pour autant que les fonctions ne sont pas réunies, l’office du lieu de stationnement ordinaire communique sans retard, en vue de l’inscription, la constitution du gage, la nouvelle inscription, le renouvellement d’inscription, la modification et la radiation de l’engagement:
 
-Au préposé aux poursuites du lieu où le constituant est domicilié à ce moment, lorsque le domicile du constituant est situé
+- a. Au préposé aux poursuites du lieu où le bétail est stationné à ce moment, et
+- b. Au préposé aux poursuites du lieu où le constituant est domicilié à ce moment, lorsque le domicile du constituant est situé dans un arrondissement de poursuites autre que celui où le bétail se trouve stationné.
 
-211.423.1
+<sup>2</sup> La communication d’une nouvelle inscription effectuée en conformité de l’art. 12 est annotée comme modification.
 
-Engagement du bétail
+<sup>3</sup> La communication à l’office du domicile du constituant effectuée suivant l’art. 18 est considérée comme étant également adressée au préposé aux poursuites, lorsque ces fonctions sont réunies.
 
-dans un arrondissement de poursuites autre que celui où le
-bétail se trouve stationné.
-2 La communication d’une nouvelle inscription effectuée en confor-
+### II. Changement du lieu de stationnement ou du domicile du constituant
 
-mité de l’article 12 est annotée comme modification.
-3 La communication à l’office du domicile du constituant effectuée
+###### Art. 25
 
-suivant l’article 18 est considérée comme étant également adressée au
-préposé aux poursuites, lorsque ces fonctions sont réunies.
-Art. 25
-II. Changement
-du lieu de
-stationnement
-ou du domicile
-du constituant
+Lorsque le lieu de stationnement ou le domicile du constituant ont été transférés dans un autre arrondissement de poursuites, l’office du lieu de stationnement ordinaire autorise le préposé aux poursuites de l’ancien lieu de stationnement ou de l’ancien domicile du constituant à radier l’inscription.
 
-Lorsque le lieu de stationnement ou le domicile du constituant ont été
-transférés dans un autre arrondissement de poursuites, l’office du lieu
-de stationnement ordinaire autorise le préposé aux poursuites de l’ancien lieu de stationnement ou de l’ancien domicile du constituant à
-radier l’inscription.
+### III. Répertoire
 
-III. Répertoire
+###### Art. 26
 
-1 Dans les arrondissements où les fonctions ne sont pas réunies, le
+<sup>1</sup> Dans les arrondissements où les fonctions ne sont pas réunies, le préposé aux poursuites tient un répertoire des communications qui lui parviennent de l’office.
 
-Art. 26
-préposé aux poursuites tient un répertoire des communications qui lui
-parviennent de l’office.
-2 Le formulaire de registre (art. 6, 1er al.) est utilisé pour ce répertoire.
-3 Le préposé aux poursuites tient, comme annexe au répertoire, une
+<sup>2</sup> Le formulaire de registre (art. 6, al. 1) est utilisé pour ce répertoire.
 
-liste alphabétique des constituants.
-4 Il appartient aux autorités de surveillance en matière d’engagement
+<sup>3</sup> Le préposé aux poursuites tient, comme annexe au répertoire, une liste alphabétique des constituants.
 
-du bétail de surveiller la tenue du répertoire des préposés aux poursuites.
-Art. 27
-IV. Prise en
-considération de
-l’engagement
-dans les cas de
-saisie
+<sup>4</sup> Il appartient aux autorités de surveillance en matière d’engagement du bétail de surveiller la tenue du répertoire des préposés aux poursuites.
 
-1 Dans les cas de saisie, le préposé aux poursuites constate d’office, au
+### IV. Prise en considération de l’engagement dans les cas de saisie
 
-moyen de son répertoire, s’il existe un engagement de bétail.
-2 Si le préposé aux poursuites a des doutes fondés quant à l’identité de
+###### Art. 27
 
-l’animal saisi avec celui qui a été constitué en gage, il informe par écrit
-le créancier gagiste de la saisie, en lui fixant un délai pour annoncer
-ses prétentions à l’office des poursuites.
-3 S’il existe un engagement, le préposé aux poursuites opère dans le
+<sup>1</sup> Dans les cas de saisie, le préposé aux poursuites constate d’office, au moyen de son répertoire, s’il existe un engagement de bétail.
 
-procès-verbal de saisie une annotation de l’engagement de l’animal
-saisi et il indique quels sont le créancier gagiste, le montant de la
-créance garantie par le gage et la date de la constitution du gage et de
-l’inscription au registre. Au reste, le préposé aux poursuites procède en
-conformité des articles 106 et 107 de la loi fédérale du 11 avril 188911
-sur la poursuite pour dettes et la faillite.
-11
+<sup>2</sup> Si le préposé aux poursuites a des doutes fondés quant à l’identité de l’animal saisi avec celui qui a été constitué en gage, il informe par écrit le créancier gagiste de la saisie, en lui fixant un délai pour annoncer ses prétentions à l’office des poursuites.
 
-RS 281.1
+<sup>3</sup> S’il existe un engagement, le préposé aux poursuites opère dans le procès-verbal de saisie une annotation de l’engagement de l’animal saisi et il indique quels sont le créancier gagiste, le montant de la créance garantie par le gage et la date de la constitution du gage et de l’inscription au registre. Au reste, le préposé aux poursuites procède en conformité des art. 106 et 107 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite.
 
-7
+## 2. …
 
-211.423.1
+###### Art. 28 à 32[^12]
 
-Dispositions complémentaires et d'exécution du CC
+## 3. A l’assurance du bétail
 
-2.12 ...
-Art. 28 à 32
+### I. Constitution, nouvelle inscription, renouvellement d’inscription, modification et radiation
 
-3. A l’assurance du bétail
-Art. 33
-I. Constitution,
-nouvelle
-inscription,
-renouvellement
-d’inscription,
-modification et
-radiation
+###### Art. 33
 
-Si l’animal constitué en gage est assuré, l’office du lieu de stationnement ordinaire communique sans retard à l’assureur la constitution du
-gage, la nouvelle inscription, le renouvellement d’inscription, la modification et la radiation de l’engagement.
-Art. 34
+Si l’animal constitué en gage est assuré, l’office du lieu de stationnement ordinaire communique sans retard à l’assureur la constitution du gage, la nouvelle inscription, le renouvellement d’inscription, la modification et la radiation de l’engagement.
 
-II. Indemnité
-pour dommage
+### II. Indemnité pour dommage
 
-1 Toute indemnité pour dommage est versée, à l’intention de l’ayant
+###### Art. 34
 
-droit, à l’office du lieu de stationnement ordinaire.
-2 L’indemnité est payée ou au constituant ou au créancier gagiste, sui-
+<sup>1</sup> Toute indemnité pour dommage est versée, à l’intention de l’ayant droit, à l’office du lieu de stationnement ordinaire.
 
-vant que l’un ou l’autre prouve y avoir droit.
+<sup>2</sup> L’indemnité est payée ou au constituant ou au créancier gagiste, suivant que l’un ou l’autre prouve y avoir droit.
 
-4. Aux intéressés
-Art. 35
-I. Engagement
+## 4. Aux intéressés
+
+### I. Engagement
+
+###### Art. 35
 
 L’office du lieu de stationnement ordinaire porte l’inscription de l’engagement (art. 9 à 11) à la connaissance du constituant.
-Art. 36
 
-II. Nouvelle
-inscription,
-renouvellement
-d’inscription et
-radiation
+### II. Nouvelle inscription, renouvellement d’inscription et radiation
 
-1 Dans le cas de l’article 12, l’office du nouveau lieu de stationnement
+###### Art. 36
 
-ordinaire informe le créancier gagiste de la nouvelle inscription.
-2 Dans le cas de l’article 13, l’office du lieu de stationnement ordinaire
+<sup>1</sup> Dans le cas de l’article 12, l’office du nouveau lieu de stationnement ordinaire informe le créancier gagiste de la nouvelle inscription.
 
-communique le renouvellement d’inscription ou la radiation au constituant et au débiteur qui n’est pas constituant.
+<sup>2</sup> Dans le cas de l’article 13, l’office du lieu de stationnement ordinaire communique le renouvellement d’inscription ou la radiation au constituant et au débiteur qui n’est pas constituant.
 
-V. ...
-Art. 37 à 4413
+# V. …
 
-12
-13
+###### Art. 37 à 44[^13]
 
-8
+# VI. Dispositions transitoires et finales
 
-Abrogé par le ch. 1 de l’annexe à l’O du 15 nov. 2006, avec effet au 1er janv. 2007
-(RO 2006 5217).
-Abrogés par l’art. 6 let. d de l’O du 4 oct. 1993 sur le droit foncier rural (RS 211.412.110).
+## I. …
 
-Engagement du bétail
+###### Art. 45 à 47[^14]
 
-211.423.1
+## II. Dispositions finales
 
-VI. Dispositions transitoires et finales ...
-Art. 45 à 4714
+###### Art. 48
 
-I. ...
+<sup>1</sup> L’entrée en vigueur de la présente ordonnance est fixée au 10 novembre 1917 en ce qui concerne les art. 45 à 47 et au 1<sup>er</sup> mai 1918 pour les autres dispositions.
 
-Art. 48
-II. Dispositions
-finales
+<sup>2</sup> Cesseront de déployer leurs effets à partir du 1<sup>er</sup> mai 1918 en particulier l’ordonnance du 25 avril 1911[^15] sur l’engagement du bétail et l’arrêté du Conseil fédéral du 24 avril 1914[^16] concernant l’établissement de certificats de santé pour le bétail engagé.
 
-1 L’entrée en vigueur de la présente ordonnance est fixée au 10 no-
-
-vembre 1917 en ce qui concerne les articles 45 à 47 et au 1er mai 1918
-pour les autres dispositions.
-2 Cesseront de déployer leurs effets à partir du 1er mai 1918 en parti-
-
-culier l’ordonnance du 25 avril 191115 sur l’engagement du bétail et
-l’arrêté du Conseil fédéral du 24 avril 191416 concernant l’établissement de certificats de santé pour le bétail engagé.
-
-14
-15
-16
-
-Disp. trans. sans objet.
-[RO 27 205]
-[RO 30 163]
-
-9
-
-211.423.1
-
-10
-
-Dispositions complémentaires et d'exécution du CC
+[^1]: RS 210
+[^2]: RS 281.1
+[^3]: RS 210
+[^4]: Nouvelle teneur selon le ch. IV 9 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er janv. 2008 (RO 2007 4477).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 27 mars 1985, en vigueur depuis le 1er janv. 1986 (RO 1985 386).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er fév. 1996 (RO 1995 5149).
+[^7]: Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er fév. 1996 (RO 1995 5149).
+[^8]: Nouvelle teneur selon l’art. 1 ch. 6 de l’ACF du 30 déc. 1947, en vigueur depuis le 30 déc. 1947 (RO 63 1475).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er fév. 1996 (RO 1995 5149).
+[^10]: Nouvelle teneur selon le ch. IV 9 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er janv. 2008 (RO 2007 4477).
+[^11]: Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 5149). Nouvelle teneur selon le ch. IV 9 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er janv. 2008 (RO 2007 4477).
+[^12]: Abrogé par le ch. 1 de l’annexe à l’O du 15 nov. 2006, avec effet au 1er janv. 2007 (RO 2006 5217).
+[^13]: Abrogés par l’art. 6 let. d de l’O du 4 oct. 1993 sur le droit foncier rural, avec effet au 1er janv. 1994 (RO 1993 2904).
+[^14]: Disp. trans. sans objet.
+[^15]: [RO 27 205]
+[^16]: [RO 30 163]
