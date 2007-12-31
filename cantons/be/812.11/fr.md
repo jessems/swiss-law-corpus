@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "812.11"
 title: "Spitalversorgungsgesetz"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/105522/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/105529/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20147"
 format: "pdf"
 ---
@@ -364,7 +364,11 @@ les conditions fixées pour la conclusion du contrat,
 
 b
 
-les objectifs de prestations et de qualité convenus,
+les droits et les devoirs du prestataire, [Teneur du 30. 11. 2007]
+
+c
+
+les objectifs de prestations et de qualité convenus, [Teneur du 30. 11. 2007]
 
 d
 
@@ -381,8 +385,8 @@ publique et de la prévoyance sociale peut supprimer tout ou partie de la rétri
 2 En cas de violation grave, le contrat peut être résilié avec effet immédiat.
 
 Art. 26
-Modification des circonstances
 
+Modification des circonstances
 1 Lorsque le prestataire n’est pas en mesure de remplir les obligations qui lui incombent en raison de
 
 changements importants et imprévisibles, le contrat est adapté aux circonstances.
@@ -448,6 +452,7 @@ dans les tarifs négociés conformément à la LAMal.
 
 Art. 31
 Rétribution des investissements
+
 1 Les investissements des prestataires sont rétribués par le canton sous forme de contributions distinctes
 
 ou de rétribution incluse dans les forfaits axés sur les prestations au sens de l’article 30, alinéa 1.
@@ -515,6 +520,7 @@ Art. 36
 Participation
 1 Le canton participe aux CHR.
 2 Il détient au moins la majorité du capital et des voix de l’institution.
+
 3 Le Conseil-exécutif peut exceptionnellement arrêter des modalités de participation dérogeant à celles
 
 spécifiées à l’alinéa 2, lorsqu’il forme avec d’autres collectivités publiques au moins un groupe détenant la
@@ -573,7 +579,6 @@ Hôpital de l’Ile
 2 Le Grand Conseil peut décider de confier la direction de l’hôpital universitaire à une société anonyme au
 
 sens des articles 620 ss CO.
-
 3 En pareil cas, le canton détient au moins la majorité du capital et des voix de l’institution. Les
 
 dispositions relatives à l’organisation des CHR sont applicables par analogie.
@@ -1411,3 +1416,6 @@ L'ACE no 2458 du 17 août 2005 est abrogé et remplacé par le présent arrêté
 Appendice
 5.6.2005 L
 ROB 05–106; en vigueur dès le 1. 1. 2006 et le 1. 1. 2007
+Modification
+30.11.2007 L
+ROB 08–3; en vigueur dès le 1. 2. 2008
