@@ -3,371 +3,203 @@ jurisdiction: "NW"
 number: "165.116"
 title: "Vollzugsverordnung zum Personalgesetz betreffend das Vorschlagswesen"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/67620/de"
+version: "2008-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/165.116/versions/798/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13181"
-format: "pdf"
+format: "lexwork"
 ---
 
-165.116 Vollzugsverordnung zum Personalgesetz betreffend das Vorschlagswesen
+165.116
+
+Vollzugsverordnung<br>zum Personalgesetz betreffend das Vorschlagswesen
+
 (Verordnung über das Vorschlagswesen)
-vom 1. Dezember 1998 1
+
+vom 01.12.1998 (Stand 01.01.2008)
+
 Der Regierungsrat von Nidwalden,
-gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung von Art. 84 Ziff. 14 des Gesetzes vom 3. Juni
-1998 über das öffentlichrechtliche Arbeitsverhältnis (Personalgesetz) 2 ,
+
+gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung von Art. 84 Ziff. 14 des Gesetzes vom 3. Juni 1998 über das öffentlichrechtliche Arbeitsverhältnis (Personalgesetz)[^1],
+
 beschliesst:
-I.
 
-ALLGEMEINE BESTIMMUNGEN
+# 1 Allgemeine Bestimmungen
 
-§ 1
+###### § 1 Zweck
 
-Zweck
+<sup>1</sup> Das Vorschlagswesen bezweckt die Verbesserung der Aufgabenerfüllung durch:
 
-Das Vorschlagswesen bezweckt die Verbesserung der Aufgabenerfüllung durch:
-1.
+- 1. die Förderung und Nutzung der Kreativität und der Innovationsfähigkeit der Mitarbeiterinnen und Mitarbeiter sowie die Einräumung von Handlungsspielräumen;
+- 2. das gemeinsame Erzielen wirtschaftlicher Verbesserungen durch das Zusammenwirken;
+- 3. die Entwicklung und Bewahrung eines positiven Betriebsklimas;
+- 4. die speditive Realisierung prämierter Vorschläge.
 
-die Förderung und Nutzung der Kreativität und der Innovationsfähigkeit der Mitarbeiterinnen und Mitarbeiter sowie
-die Einräumung von Handlungsspielräumen;
+###### § 2 Begriff
 
-2.
+<sup>1</sup> Der Vorschlag erläutert eine Vereinfachung oder Verbesserung des Behandlungs- oder Lösungsweges für die der Verwaltung des Kantons erteilten Aufträge.
 
-das gemeinsame Erzielen wirtschaftlicher Verbesserungen durch das Zusammenwirken;
+<sup>2</sup> Er zielt auf die Steigerung der Wirtschaftlichkeit staatlichen Handelns ab und kann sämtliche Bereiche der Verwaltung betreffen, insbesondere jedoch:
 
-3.
+- 1. die Struktur und Ablauforganisation;
+- 2. Arbeit und Arbeitsabläufe;
+- 3. den Materialeinsatz und die Materialbewirtschaftung;
+- 4. die Arbeitssicherheit und die Gesundheitsvorsorge;
+- 5. das Arbeitsklima, Motivation und Leistungsfähigkeit;
+- 6. kundenfreundliches Handeln;
+- 7. die Imagepflege.
 
-die Entwicklung und Bewahrung eines positiven Betriebsklimas;
+###### § 3 Prämienberechtigung
 
-4.
+<sup>1</sup> Jeder Vorschlag, der von der Fachkommission gutgeheissen wird, ist prämienberechtigt.
 
-die speditive Realisierung prämierter Vorschläge.
+<sup>2</sup> Wird der Vorschlag unter Mithilfe der vorgesetzten Person ausgearbeitet, ist sie zusätzlich prämienberechtigt.
 
-§ 2
+# 2 Organisation und Zuständigkeiten
 
-Begriff
+###### § 4 Personalamt
 
-1 Der Vorschlag erläutert eine Vereinfachung oder Verbesserung des Behandlungs- oder Lösungsweges für die der
-Verwaltung des Kantons erteilten Aufträge.
-2 Er zielt auf die Steigerung der Wirtschaftlichkeit staatlichen Handelns ab und kann sämtliche Bereiche der
-Verwaltung betreffen, insbesondere jedoch:
+<sup>1</sup> Das Personalamt ist die Stabsstelle der Fachgruppe Vorschlagswesen. \*
 
-1.
+<sup>2</sup> Es ist die Sammelstelle für sämtliche Vorschläge.
 
-die Struktur und Ablauforganisation;
+###### § 5 Fachkommission
 
-2.
+<sup>1</sup> Der Fachgruppe Vorschlagswesen gehören als Mitglieder an: \*
 
-Arbeit und Arbeitsabläufe;
+- 1. Finanzdirektorin oder Finanzdirektor, Vorsitz;
+- 2. Finanzverwalterin oder Finanzverwalter;
+- 3. drei Vertreterinnen oder Vertreter der Personalverbände in der Paritätischen Personalkommission;
+- 4. Vorsteherin oder Vorsteher des Personalamts, Sekretariat.
 
-3.
+<sup>2</sup> Sie kann die Einsenderin oder den Einsender zur mündlichen Erläuterung des Vorschlags einladen und Fachpersonen mit beratender Stimme beiziehen.
 
-den Materialeinsatz und die Materialbewirtschaftung;
+<sup>3</sup> Sie beurteilt eingereichte Vorschläge in der Regel binnen dreier Monate auf ihre grundsätzliche Prämienberechtigung und den zu erwartenden Nutzen und legt die Prämie fest.
 
-4.
+###### § 6 Finanzdirektion
 
-die Arbeitssicherheit und die Gesundheitsvorsorge;
+<sup>1</sup> Das Vorschlagswesen wird von der Finanzdirektion geleitet.
 
-5.
+<sup>2</sup> … \*
 
-das Arbeitsklima, Motivation und Leistungsfähigkeit;
+# 3 Verfahren
 
-6.
+###### § 7 Einreichung
 
-kundenfreundliches Handeln;
+<sup>1</sup> Vorschläge sind bei der vorgesetzten Person oder dem Personalamt einzureichen.
 
-7.
+<sup>2</sup> Formulare werden vom Personalamt zur Verfügung gestellt.
 
-die Imagepflege.
+<sup>3</sup> Der Empfang eines Vorschlages ist zu bestätigen.
 
-§ 3
+<sup>4</sup> Ein nach einem mündlichen Vorschlag bereits realisierter Vorschlag kann binnen zwölf Monaten nachträglich schriftlich eingereicht werden.
 
-Prämienberechtigung
+###### § 8 Wirkung
 
-1
+<sup>1</sup> Mit der Einreichung eines Vorschlages gehen alle Rechte ins Eigentum des Kantons über. Für patentfähige Erfindungen bleiben die Bestimmungen gemäss Art. 332 OR[^2] vorbehalten.
 
-Jeder Vorschlag, der von der Fachkommission gutgeheissen wird, ist prämienberechtigt.
+<sup>2</sup> Die Weitergabe von Vorschlägen an Dritte bedarf der Einwilligung des Regierungsrates.
 
-2
+###### § 9 Originalitätsprüfung
 
-Wird der Vorschlag unter Mithilfe der vorgesetzten Person ausgearbeitet, ist sie zusätzlich prämienberechtigt.
+<sup>1</sup> Das Personalamt prüft jeden Vorschlag bezüglich seiner Originalität.
 
-II.
+<sup>2</sup> Originalität ist gegeben, wenn der Vorschlag tatsächlich eine Neuheit darstellt und er nicht bereits von dritter Seite eingebracht worden ist.
 
-ORGANISATION UND ZUSTÄNDIGKEITEN
+<sup>3</sup> Hat der Vorschlag Urheberqualität, bleiben Ansprüche der Einsenderin oder des Einsenders für drei Jahre ab Einreichedatum geschützt.
 
-§ 4
+###### § 10 Prämienberechnung 1. Grundsatz
 
-Personalamt
+<sup>1</sup> Die Prämie für einen Vorschlag wird berechnet aufgrund der folgenden Faktoren: Grundprämie, Funktionsbereich und Verwendungsreife.
 
-1
+<sup>2</sup> Ist ein Vorschlag nicht bewertbar, legt die Fachgruppe einen Pauschalbetrag fest. \*
 
-Das Personalamt ist die Stabsstelle der Fachkommission Vorschlagswesen.
+###### § 11 2. Grundprämie
 
-2
+<sup>1</sup> Die Grundprämie beträgt 20 Prozent des wirtschaftlichen Nettonutzens, der sich aus dem Bruttonutzen unter Abzug der Abschreibung und der wiederkehrenden Betriebskosten ergibt.
 
-Es ist die Sammelstelle für sämtliche Vorschläge.
+<sup>2</sup> Sie ist höchstens auf Fr. 10'000.– beschränkt.
 
-§ 5
-1
+<sup>3</sup> Lässt sich ein wirtschaftlicher Nutzen nicht direkt ermitteln, wird die Grundprämie nach folgendem Punktesystem, errechnet:
 
-Fachkommission
-Der Fachkommission Vorschlagswesen gehören als Mitglieder an:
+| Grad der Häufigkeit | Grad der Verbesserung: gering | Grad der Verbesserung: merklich | Grad der Verbesserung: wesentlich | Grad der Verbesserung: ausserordentlich |
+|---|---|---|---|---|
+| einmalig / selten | 10 | 15 | 30 | 50 |
+| gelegentlich / zeitweise | 15 | 30 | 50 | 70 |
+| häufig / regelmässig | 30 | 50 | 70 | 100 |
+| andauernd | 50 | 70 | 100 | 140 |
 
-1.
+<sup>4</sup> 1 Punkt entspricht dem Gegenwert von Fr. 15.– (Stand November 1994).
 
-Finanzdirektorin oder Finanzdirektor, Vorsitz;
+###### § 12 3. Funktionsbereich
 
-2.
+<sup>1</sup> Der Faktor Funktionsbereich wird nach folgender Matrix bestimmt:
 
-Finanzverwalterin oder Finanzverwalter;
+| Funktionsbereich | ausserhalb Arbeitsbereich | innerhalb Arbeitsbereich | Innerhalb Pflicht |
+|---|---|---|---|
+| Ab Funktionsstufe 8 | 1.2 | 0.8 | 0 (Generell keine Prämie) |
+| Funktionsstufe 6 und 7 | 1.4 | 1.0 | 0 (Generell keine Prämie) |
+| Übrige | 1.6 | 1.4 | 0 (Generell keine Prämie) |
+| Lehrtöchter/ Lehrlinge | 1.7 | 1.5 | 0 (Generell keine Prämie) |
 
-3.
+###### § 13 4. Verwendungsreife
 
-drei Vertreterinnen oder Vertreter des Personals;
+<sup>1</sup> Der Faktor Verwendungsreife beträgt:
 
-4.
+- 1. Ohne wesentliche Bearbeitung direkt verwendbar:
+- 2. Kleine Ergänzungen erforderlich:
+- 3. Nur Idee verwendbar, grosse Ergänzungen Dritter notwendig:
 
-Vorsteherin oder Vorsteher des Personalamts, Sekretariat.
+###### § 14 Prämienaufteilung
 
-2 Sie kann die Einsenderin oder den Einsender zur mündlichen Erläuterung des Vorschlags einladen und
-Fachpersonen mit beratender Stimme beiziehen.
-3 Sie beurteilt eingereichte Vorschläge in der Regel binnen dreier Monate auf ihre grundsätzliche
-Prämienberechtigung und den zu erwartenden Nutzen und legt die Prämie fest.
+<sup>1</sup> Wurde ein Vorschlag von zwei oder mehreren Mitarbeiterinnen und Mitarbeitern eingereicht, wird das Prämientotal in der Regel gleichmässig aufgeteilt.
 
-§ 6
+<sup>2</sup> Vorgesetzte können höchstens 15% der an Mitarbeiterinnen oder Mitarbeiter ausbezahlten Prämien erhalten. Bei direkt an das Personalamt eingereichten Vorschlägen wird an Vorgesetzte keine Prämie ausbezahlt.
 
-Finanzdirektion
+###### § 15 Nachberechnung der Prämien
 
-1
+<sup>1</sup> Stellt sich mit der Realisierung des Vorschlages ein grösserer Nutzen heraus, als bei der Prämienfestlegung berechnet worden ist, können Prämien nachbezahlt werden.
 
-Das Vorschlagswesen wird von der Finanzdirektion geleitet.
+###### § 16 Auszahlung
 
-2
+<sup>1</sup> Prämien gelten als Lohnbestandteile. Es erfolgen die üblichen Sozialabzüge.
 
-Sie wählt die Fachkommission auf die verfassungsmässige Amtsdauer.
+<sup>2</sup> Die Auszahlung der Prämie erfolgt mit dem nächsten Lohn. Einsenderinnen oder Einsender, die vor der abschliessenden Bearbeitung ihres Vorschlags aus dem Arbeitsverhältnis ausscheiden, bleiben prämienberechtigt.
 
-III.
+<sup>3</sup> Stellt sich später ein geringerer als der errechnete Nutzen heraus, können ausbezahlte Prämien nicht zurückgefordert werden.
 
-VERFAHREN
+###### § 17 Verbuchung
 
-§ 7
+<sup>1</sup> Prämien werden zu Lasten der nutzniessenden Direktion beziehungsweise des Amtes verausgabt.
 
-Einreichung
+# 4 Schlussbestimmung
 
-1
+###### § 18 Inkrafttreten
 
-Vorschläge sind bei der vorgesetzten Person oder dem Personalamt einzureichen.
+<sup>1</sup> Diese Verordnung tritt auf den 1. Januar 1999 in Kraft; sie ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
 
-2
+<sup>2</sup> Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Reglement vom 1. September 1995 betreffend das Vorschlagswesen.
 
-Formulare werden vom Personalamt zur Verfügung gestellt.
+A 1998, 2249
 
-3
+# Änderungstabelle - Nach Beschluss
 
-Der Empfang eines Vorschlages ist zu bestätigen.
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 01.12.1998 | 01.01.1999 | Erlass | Erstfassung | A 1998, 2249 |
+| 13.11.2007 | 01.01.2008 | § 4 Abs. 1 | geändert | A 2007, 1879 |
+| 13.11.2007 | 01.01.2008 | § 5 Abs. 1 | geändert | A 2007, 1879 |
+| 13.11.2007 | 01.01.2008 | § 6 Abs. 2 | aufgehoben | A 2007, 1879 |
+| 13.11.2007 | 01.01.2008 | § 10 Abs. 2 | geändert | A 2007, 1879 |
 
-4 Ein nach einem mündlichen Vorschlag bereits realisierter Vorschlag kann binnen zwölf Monaten nachträglich
-schriftlich eingereicht werden.
+# Änderungstabelle - Nach Artikel
 
-§ 8
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 01.12.1998 | 01.01.1999 | Erstfassung | A 1998, 2249 |
+| § 4 Abs. 1 | 13.11.2007 | 01.01.2008 | geändert | A 2007, 1879 |
+| § 5 Abs. 1 | 13.11.2007 | 01.01.2008 | geändert | A 2007, 1879 |
+| § 6 Abs. 2 | 13.11.2007 | 01.01.2008 | aufgehoben | A 2007, 1879 |
+| § 10 Abs. 2 | 13.11.2007 | 01.01.2008 | geändert | A 2007, 1879 |
 
-Wirkung
-
-1 Mit der Einreichung eines Vorschlages gehen alle Rechte ins Eigentum des Kantons über. Für patentfähige
-Erfindungen bleiben die Bestimmungen gemäss Art. 332 OR vorbehalten.
-2
-
-§ 9
-1
-
-Die Weitergabe von Vorschlägen an Dritte bedarf der Einwilligung des Regierungsrates.
-Originalitätsprüfung
-Das Personalamt prüft jeden Vorschlag bezüglich seiner Originalität.
-
-2 Originalität ist gegeben, wenn der Vorschlag tatsächlich eine Neuheit darstellt und er nicht bereits von dritter Seite
-eingebracht worden ist.
-3 Hat der Vorschlag Urheberqualität, bleiben Ansprüche der Einsenderin oder des Einsenders für drei Jahre ab
-Einreichedatum geschützt.
-
-§ 10
-
-Prämienberechnung
-1. Grundsatz
-
-1 Die Prämie für einen Vorschlag wird berechnet aufgrund der folgenden Faktoren: Grundprämie, Funktionsbereich
-und Verwendungsreife.
-2
-
-§ 11
-
-Ist ein Vorschlag nicht bewertbar, legt die Fachkommission einen Pauschalbetrag fest.
-2. Grundprämie
-
-1 Die Grundprämie beträgt 20 Prozent des wirtschaftlichen Nettonutzens, der sich aus dem Bruttonutzen unter Abzug
-der Abschreibung und der wiederkehrenden Betriebskosten ergibt.
-2
-
-Sie ist höchstens auf Fr. 10’000.- beschränkt.
-
-3 Lässt sich ein wirtschaftlicher Nutzen nicht direkt ermitteln, wird die Grundprämie nach folgendem Punktesystem,
-errechnet:
-
-Grad der Verbesserung
-Grad der Häufigkeit
-
-gering
-
-merklich
-
-wesentlich
-
-ausserordentlich
-
-Einmalig / selten
-
-10
-
-15
-
-30
-
-50
-
-Gelegentlich /
-zeitweise
-
-15
-
-30
-
-50
-
-70
-
-Häufig / regelmässig
-
-30
-
-50
-
-70
-
-100
-
-Andauernd
-
-50
-
-70
-
-100
-
-140
-
-4
-
-1 Punkt entspricht dem Gegenwert von Fr. 15.- (Stand November 1994).
-
-§ 12
-
-3. Funktionsbereich
-
-Der Faktor Funktionsbereich wird nach folgender Matrix bestimmt:
-Funktionsbereich
-
-ausserhalb
-Arbeitsbereich
-
-innerhalb
-Arbeitsbereich
-
-Innerhalb Pflicht
-
-Ab Funktionsstufe 8
-
-1.2
-
-0.8
-
-0
-
-Funktionsstufe 6 und 7 1.4
-
-1.0
-
-(Generell keine
-
-Übrige
-
-1.6
-
-1.4
-
-Prämie)
-
-Lehrtöchter / Lehrlinge 1.7
-
-1.5
-
-§ 13
-
-4. Verwendungsreife
-
-Der Faktor Verwendungsreife beträgt:
-Faktor
-Ohne wesentliche Bearbeitung direkt verwendbar
-
-1.2
-
-Kleine Ergänzungen erforderlich
-
-0.8
-
-Nur Idee verwendbar, grosse Ergänzungen Dritter notwendig
-
-0.5
-
-§ 14
-
-Prämienaufteilung
-
-1 Wurde ein Vorschlag von zwei oder mehreren Mitarbeiterinnen und Mitarbeitern eingereicht, wird das Prämientotal
-in der Regel gleichmässig aufgeteilt.
-2 Vorgesetzte können höchstens 15% der an Mitarbeiterinnen oder Mitarbeiter ausbezahlten Prämien erhalten. Bei
-direkt an das Personalamt eingereichten Vorschlägen wird an Vorgesetzte keine Prämie ausbezahlt.
-
-§ 15
-
-Nachberechnung der Prämien
-
-Stellt sich mit der Realisierung des Vorschlages ein grösserer Nutzen heraus, als bei der Prämienfestlegung berechnet
-worden ist, können Prämien nachbezahlt werden.
-§ 16
-1
-
-Auszahlung
-Prämien gelten als Lohnbestandteile. Es erfolgen die üblichen Sozialabzüge.
-
-2 Die Auszahlung der Prämie erfolgt mit dem nächsten Lohn. Einsenderinnen oder Einsender, die vor der
-abschliessenden Bearbeitung ihres Vorschlags aus dem Arbeitsverhältnis ausscheiden, bleiben prämienberechtigt.
-3 Stellt sich später ein geringerer als der errechnete Nutzen heraus, können ausbezahlte Prämien nicht
-zurückgefordert werden.
-
-§ 17
-
-Verbuchung
-
-Prämien werden zu Lasten der nutzniessenden Direktion beziehungsweise des Amtes verausgabt.
-IV.
-§ 18
-
-SCHLUSSBESTIMMUNG
-Inkrafttreten
-
-1 Diese Verordnung tritt auf den 1. Januar 1999 in Kraft; sie ist im Amtsblatt zu veröffentlichen und in die
-Gesetzessammlung aufzunehmen.
-2
-
-Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Reglement vom 1.
-
-September 1995 betreffend das Vorschlagswesen.
+[^1]: NG 165.1
+[^2]: SR 220
