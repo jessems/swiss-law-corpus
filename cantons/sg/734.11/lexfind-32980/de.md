@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "734.11"
 title: "Wasserbaugesetz"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/191348/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/191349/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32980"
 format: "pdf"
 ---
@@ -408,59 +408,54 @@ b) Perimeterbeiträge
 Art. 43.
 1 Das Perimeterunternehmen deckt die Unterhalts- und Baukosten durch die
 Beiträge der Perimeterpflichtigen.
-Gemeinde- und Staatsbeiträge
+Beiträge
 a) Gemeinde
-Art. 44.
+Art. 44.22
 1 Übersteigen die Kosten des Ausbaus eines Gewässers die Kräfte der
-Pflichtigen, so hat die politische Gemeinde, in deren Gebiet die auszubauende
-Gewässerstrecke oder das perimeterpflichtige Gebiet liegt, Beiträge zu
-leisten.
-2 Die Beiträge der Gemeinde sind so hoch zu bemessen, dass sie zusammen
-mit den Leistungen des Bundes und des Staates sowie allfälligen weiteren
-Beiträgen jene Kosten decken, deren Übernahme für die Pflichtigen nicht
-tragbar ist.
-3
-Anstände über die Kostenteilung zwischen Perimeterunternehmen und
+Pflichtigen, leistet die politische Gemeinde, in deren Gebiet die auszubauende
+Gewässerstrecke oder das perimeterpflichtige Gebiet liegt, Beiträge.
+2 Die Beiträge der Gemeinde sind so zu bemessen, dass sie zusammen mit
+den Leistungen des Kantons sowie allfälligen weiteren Beiträgen jene Kosten
+decken, deren Übernahme für die Pflichtigen nicht tragbar ist.
+3 Anstände über die Kostenteilung zwischen Perimeterunternehmen und
 Gemeinde oder zwischen Gemeinden entscheidet das zuständige
-Departement22.
-b) Staat
-Art. 45.
-1
-Der Staat gewährt an den Ausbau von Gewässern Beiträge von 20 bis 30
-Prozent unter der Voraussetzung, dass die Gemeinde Beiträge gemäss Art. 44
-Abs. 2 dieses Gesetzes leistet.
-2
-Die Höhe der Staatsbeiträge richtet sich nach der Belastung der Gemeinde
-durch den Wasserbau, nach deren Finanzkraft sowie nach dem Interesse an
-der Ausführung.
-3
-Der Staatsbeitrag kann bei besonders schwer finanzierbaren, grossen
-Gewässerkorrektionen bis auf 40 Prozent erhöht werden, wenn sonst die
-Belastung für die politische Gemeinde untragbar würde.
+Departement.
+b) Kanton
+Art. 45.23
+1 Der Kanton gewährt an den Ausbau von Gewässern Beiträge von 20 bis 40
+Prozent der anrechenbaren Kosten unter der Voraussetzung, dass die
+Gemeinde Beiträge gemäss Art. 44 Abs. 2 dieses Erlasses leistet.
+2 Die Höhe der Kantonsbeiträge richtet sich nach dem Interesse an der
+Ausführung.
+3 Soweit Bundesbeiträge zur Verfügung stehen, kann der Kanton Beiträge
+gewähren, die zusammen mit den Bundesbeiträgen höchstens 75 Prozent der
+anrechenbaren Kosten betragen.
 4 Vorbehalten bleibt die Bewilligung der erforderlichen Kredite, über die der
-Grosse Rat endgültig entscheidet.
+Kantonsrat endgültig entscheidet.
+b bis) Bund
+Art. 45bis.24
+1 Bundesbeiträge für den Ausbau von Gewässern werden den Kostenträgern
+der beitragsberechtigten Vorhaben ausbezahlt.
 c) anrechenbare Kosten
 Art. 46.
-1 Die Beiträge der politischen Gemeinden und des Staates werden an die
+1
+Die Beiträge der politischen Gemeinden und des Staates werden an die
 Kosten der Projektierung, des Landerwerbes, des Baus, der Bauleitung und
 der Verlegung des Perimeters ausgerichtet.
-2 Keine Staatsbeiträge werden ausgerichtet an Verwaltungskosten, an
+2
+Keine Staatsbeiträge werden ausgerichtet an Verwaltungskosten, an
 Gebühren und an Bauzinsen.
 Ausserordentliche Beiträge
+
 a) Hochwasserkatastrophen
 Art. 47.
-
-1
-
-Bei Hochwasserkatastrophen kann der Regierungsrat ausserordentliche
+1 Bei Hochwasserkatastrophen kann der Regierungsrat ausserordentliche
 Beiträge gewähren, um die sofortige Einleitung sichernder Massnahmen und
 den unverzüglichen Beginn der Wiederinstandstellungsarbeiten zu
 erleichtern.
-
 b) Unterhalt
 Art. 48.
-1
-Sind die Kosten des Ausschöpfens von Gerinnen und Kiesfängen wegen
+1 Sind die Kosten des Ausschöpfens von Gerinnen und Kiesfängen wegen
 Hochwasserkatastrophen oder ganz ausserordentlicher wasserbaulicher
 Verhältnisse für die Unterhaltspflichtigen untragbar, so werden unter der
 Voraussetzung, dass die politische Gemeinde gleich hohe Beiträge gewährt,
@@ -470,26 +465,28 @@ V. Wasserbaupolizei
 Eingriffe
 a) Verbot
 Art. 49.
-1 Es ist untersagt, im Gerinne oder am Ufer eines öffentlichen Gewässers
+1
+Es ist untersagt, im Gerinne oder am Ufer eines öffentlichen Gewässers
 Material abzulagern oder sonstwie den freien Abfluss zu behindern.
 b) Ausnahmen
 Art. 50.
-1
-Die Erstellung, die Änderung und die Beseitigung von Bauwerken in oder
+1 Die Erstellung, die Änderung und die Beseitigung von Bauwerken in oder
 senkrecht über dem Hochwasserprofil eines Gewässers sowie andere
 Massnahmen, die auf den Wasserstand, auf den Lauf des Gewässers oder auf
 die Sicherheit von Sohle und Ufer einen Einfluss haben können, sind nur mit
-Bewilligung der zuständigen Stelle des Staates23 zulässig.
+Bewilligung der zuständigen Stelle des Staates25 zulässig.
 2 Die Bewilligung ist nicht erforderlich, wenn die Bauwerke und
 Massnahmen Gegenstand eines genehmigten Wassernutzungs- oder
 Ausbauprojektes sind oder dem ordentlichen Unterhalt des Gewässers dienen.
 c) Eindecken öffentlicher Gewässer
 Art. 51.
-1 Das Eindecken öffentlicher Gewässer bedarf einer Bewilligung der
-zuständigen Stelle des Staates24.
-2 ...25
+1
+Das Eindecken öffentlicher Gewässer bedarf einer Bewilligung der
+zuständigen Stelle des Staates26.
+2 27
+...
 d) Rekurse
-Art. 52. 26
+Art. 52. 28
 1
 
 e) Strafen
@@ -502,33 +499,31 @@ Gewässers Bauwerke erstellt, ändert oder beseitigt oder andere
 Massnahmen trifft, die auf den Wasserstand, auf den Lauf des Gewässers
 oder auf die Sicherheit von Sohle und Ufer einen Einfluss haben können;
 c) wer unbefugt ein öffentliches Gewässer eindeckt.
-2
-In leichten Fällen kann eine Verwarnung ausgesprochen werden.
+2 In leichten Fällen kann eine Verwarnung ausgesprochen werden.
 
 VI. Schlussbestimmungen
 Übergangsbestimmungen
 Art. 54.
-1
-Bestehende Wuhrkorporationen sind innert fünf Jahren in
+1 Bestehende Wuhrkorporationen sind innert fünf Jahren in
 Perimeterunternehmen überzuführen.
 Aufhebung bisherigen Rechts
 Art. 55.
-1
-Es werden aufgehoben:
+1 Es werden aufgehoben:
 a) das Gesetz über die Verbauung der Wildbäche und Rüfen vom 12. August
-186927,
+186929,
 b) das Nachtragsgesetz über Verbauung der Wildbäche und Rüfen vom 3.
-April 187728,
+April 187730,
 c) das Gesetz über die Reglierung des Wuhrwesens an der Thur vom 28.
-Januar 186929,
 
-d) Art. 119 des Gesetzes über das Strassenwesen vom 17. März 1930 30,
+Januar 186931,
+d) Art. 119 des Gesetzes über das Strassenwesen vom 17. März 1930 32,
 e) Art. 9 Ziff. 5 des Gesetzes über die Gewässernutzung vom 5. Dezember
-196031.
+196033.
 
 Anpassung bisherigen Rechtes
 Art. 56.
-1 Das Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965 32 wird in
+1
+Das Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965 34 wird in
 Art. 41 lit. c durch folgende Ziff. 4bis ergänzt: «Bei der
 Verwaltungsrekurskommission können mit Rekurs angefochten werden:
 c) Schätzungen:
@@ -538,22 +533,21 @@ Vollzugsvorschriften
 Art. 57.
 1 Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen
 Vorschriften.
-2
-Soweit dieses Gesetz und andere kantonale Gesetze keine Regelung treffen,
+2 Soweit dieses Gesetz und andere kantonale Gesetze keine Regelung treffen,
 erlässt der Regierungsrat auch die weiteren kantonalen Vorschriften, die zur
-Ausführung der Bundesgesetzgebung33 und der Staatsverträge 34 über den
+Ausführung der Bundesgesetzgebung35 und der Staatsverträge 36 über den
 Wasserbau erforderlich sind.
 3 Der Regierungsrat kann im Rahmen dieser Befugnisse mit anderen
 Kantonen und Staaten Vereinbarungen abschliessen.
 Vollzugsbeginn
 Art. 58.
-1
-Der Regierungsrat bestimmt nach der Genehmigung durch den Bundesrat,
+1 Der Regierungsrat bestimmt nach der Genehmigung durch den Bundesrat,
 wann dieses Gesetz in Vollzug tritt.
 Finanzreferendum
 Art. 59.
-1 Dieses Gesetz untersteht gemäss Art. 6 des Gesetzes über Referendum und
-Initiative vom 27. November 196735 dem obligatorischen Finanzreferendum.
+1
+Dieses Gesetz untersteht gemäss Art. 6 des Gesetzes über Referendum und
+Initiative vom 27. November 196737 dem obligatorischen Finanzreferendum.
 
 1 nGS 6, 258. Vom Grossen Rat erlassen am 23. Oktober 1968; in der
 Volksabstimmung angenommen worden und rechtsgültig geworden am 23.
@@ -561,9 +555,11 @@ März 1969; vom Bundesrat genehmigt am 5. September 1969; in Vollzug ab
 1. Juli 1969. Geändert durch Art. 116 StrG vom 12. Juni 1988, nGS 23-81
 (sGS 732.1); Abschnitt II Ziff. 21 des III. NG zum VRP vom 9. November
 1995, nGS 31-27 (sGS 951.1); Art. 57 GschVG vom 11. April 1996, nGS 3222 (sGS 752.2); Art. 9 des Linthgesetzes vom 4. April 2002, nGS 38-110
-(sGS 734.31).
+(sGS 734.31); Art. 12 des G über die Umsetzung der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen
+vom 23. September 2007, nGS 43-40 (sGS 813.6).
 2 ABl 1967, 1141.
-3 sGS 111.1.
+3 Aufgehoben, nGS 25-61 (sGS 111.1).
 4 Nunmehr BG über die Wasserbaupolizei vom 22. Juni 1877, SR 721.10.
 5 Geändert durch Linthgesetz, sGS 734.31.
 6 Baudepartement; Art. 25 lit. b, c, d und d bis GeschR, sGS 141.3.
@@ -582,26 +578,23 @@ März 1969; vom Bundesrat genehmigt am 5. September 1969; in Vollzug ab
 19 Geändert durch III. NG zum VRP.
 20 Geändert durch III. NG zum VRP.
 21 Geändert durch III. NG zum VRP.
-22 Geändert durch III. NG zum VRP.
-23 Geändert durch III. NG zum VRP.
-24 Geändert durch III. NG zum VRP.
-25 Aufgehoben durch GschVG.
-26 Aufgehoben durch III. NG zum VRP.
-27 bGS 3, 447.
-28 bGS 3, 450.
+22 Geändert durch G über die Umsetzung der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen.
+23 Geändert durch G über die Umsetzung der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen.
 
-29
-30
-31
-32
-33
-34
-35
-
-bGS 3, 496.
-nGS 8, 461 (sGS 732.1).
-nGS 12-100 (sGS 751.1).
-sGS 951.1.
-Wasserbau und Wasserwirtschaft, SR 721.
-Wasserbau und Wasserwirtschaft, SR 0.721.
-sGS 125.1.
+24 Eingefügt durch G über die Umsetzung der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen.
+25 Geändert durch III. NG zum VRP.
+26 Geändert durch III. NG zum VRP.
+27 Aufgehoben durch GschVG.
+28 Aufgehoben durch III. NG zum VRP.
+29 bGS 3, 447.
+30 bGS 3, 450.
+31 bGS 3, 496.
+32 nGS 8, 461 (sGS 732.1).
+33 nGS 12-100 (sGS 751.1).
+34 sGS 951.1.
+35 Wasserbau und Wasserwirtschaft, SR 721.
+36 Wasserbau und Wasserwirtschaft, SR 0.721.
+37 sGS 125.1.
