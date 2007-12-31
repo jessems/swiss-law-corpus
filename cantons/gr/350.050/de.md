@@ -3,370 +3,271 @@ jurisdiction: "GR"
 number: "350.050"
 title: "Verordnung über die Organisation und Geschäftsführung der Staatsanwaltschaft"
 lang: "de"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/48267/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/48276/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9093"
 format: "pdf"
 ---
 
-350.050 Verordnung über die Organisation und Geschäftsführung der Staatsanwaltschaft (OV)
-Gestützt auf Art. 227 Abs. 2 des Gesetzes über die Strafrechtspflege (StPO) 1
+350.050
+
+Verordnung über die Organisation und Geschäftsführung der Staatsanwaltschaft (OV)
+Gestützt auf Art. 227 Abs. 2 des Gesetzes über die Strafrechtspflege
+(StPO) 1)
 von der Regierung erlassen am 16. Dezember 1974
-Art.
+Art. 1
+1
+Die Staatsanwaltschaft ist als Organ der Rechtspflege oberste kantonale
+Strafverfolgungs- und Anklagebehörde. 2)
+2 3)
+Administrativ untersteht sie dem Departement.
+Art. 2
+1
+Der Staatsanwaltschaft unterstehen die Untersuchungsrichterämter und
+die Jugendanwaltschaft.
+2 4)
+Ihr sind ferner die Untersuchungsgefängnisse unterstellt. 5)
+3 6)
+Die Mitwirkung der Organe der Kantonspolizei richtet sich nach den
+einschlägigen Bestimmungen der StPO 7) und des Polizeigesetzes 8).
+Art. 3
+Amtssitz der Staatsanwaltschaft ist Chur. Die Regierung setzt den Sitz der
+auswärtigen Untersuchungsrichterämter fest.
+Art. 4
+Die Leitung der Staatsanwaltschaft obliegt dem 1. Staatsanwalt.
+2
+Die Regierung bestimmt die Zahl der übrigen Staatsanwälte, der Untersuchungsrichter, der Jugendanwälte und der Kanzleimitarbeiter.
+1
+
+1) BR 350.000
+2) Vgl. dazu Art. 43 StPO, BR 350.000
+3) Fassung gemäss RB vom 27. Oktober 1998
+4) Fassung gemäss RB vom 27. Oktober 1998
+5) Siehe dazu RV über die Unterbringung und Betreuung der Untersuchungsgefan-
+
+genen, BR 350.450
+6) Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverord-
+
+nungen an das Gerichtsorganisationsgesetz Art. 1, Ziff. 3, AGS 2007, KA 1047;
+am 1. April 2007 in Kraft getreten.
+7) BR 350.000
+8) BR 613.000
+1.01.2008
 
 1
 
-1 Die Staatsanwaltschaft ist als Organ der Rechtspflege oberste kantonale Strafverfolgungs- und Anklagebehörde. 2
+350.050
+
+Vüber die Organisation und Geschäftsführung der Staatsanwaltschaft
+Bei Bedarf kann die Regierung ausserordentliche Staatsanwälte, Untersuchungsrichter und Jugendanwälte bestellen.
+3
+
+Art. 5
+1
+Der I. Staatsanwalt vertritt als Geschäftsleiter die Staatsanwaltschaft
+nach aussen. Ihm obliegen im weiteren insbesondere:
+a) die Organisation des Amtes und Dienstbetriebes
+b) die Erteilung von mündlichen und schriftlichen Weisungen
+c) die Arbeitsüberwachung
+d) die Regelung von Stellvertretungen innerhalb der Staatsanwaltschaft
+e) die Weiterausbildung.
+2
+Im übrigen übt er die ordentlichen Funktionen eines Staatsanwaltes aus.
+Art. 6
+Die Staatsanwälte erledigen die ihnen durch Gesetz und Verordnungen
+übertragenen Aufgaben in der Strafverfolgung, im Anklage-, Gerichtsund Beschwerdeverfahren sowie die ihnen besonders zugeteilten Geschäfte. Sie sind für deren ordnungsgemässe und beförderliche Behandlung verantwortlich.
+2
+Ausnahmsweise kann ein Staatsanwalt vom I. Staatsanwalt mit der
+Durchführung einer Strafuntersuchung betraut werden.
+3 1)
+Um die Untersuchung und die Geschäftsführung zu verbessern und zu
+vereinfachen, kann die Staatsanwaltschaft den Bezirksämtern und Kreisämtern in administrativen Belangen Anleitungen geben.
+1
+
+Art. 7
+Die Staatsanwälte üben in der Strafuntersuchung das Aufsichts- und Weisungsrecht aus.
+2
+Sie teilen den Untersuchungsrichtern die Straffälle zu und sorgen dafür,
+dass sie rasch an die Hand genommen und ohne Verzögerung bearbeitet
+werden. Sie lassen sich über den Gang der Untersuchung Bericht erstatten.
+3
+Sofern der Geschäftsgang oder die Interessen der Untersuchung es verlangen, können sie eine Untersuchung auf einen andern Untersuchungsrichter übertragen.
+4
+... 2)
+1
+
+1) Fassung gemäss RB vom 27. März 2000
+2) Aufgehoben gemäss RB vom 27. Oktober 1998
+
 2
 
-3 Administrativ untersteht sie dem Departement.
+1.01.2008
 
-Art.
+Vüber die Organisation und Geschäftsführung der Staatsanwaltschaft
 
+350.050
+
+Art. 8
+Die Untersuchungsrichter erledigen die ihnen durch Gesetz und Verordnungen übertragenen Aufgaben sowie die ihnen besonders zugeteilten Geschäfte.
 2
+Insbesondere sind sie für die Leitung und Durchführung der Strafuntersuchungen und für die Anklagevertretung im Rahmen von Artikel 100
+StPO 1) verantwortlich. Sie sorgen für eine ordnungsgemässe und beförderliche Behandlung der ihnen übertragenen Aufgaben. Haftfälle sind beförderlichst zu erledigen.
+3
+In der Zusammenarbeit mit der Polizei geht die Leitung des Verfahrens
+an den Untersuchungsrichter über, sobald dieser seine Funktion aufgenommen hat.
+4 2)
+Die Untersuchungsrichter sind für einen zweckmässigen Einsatz des
+ihnen zugeteilten Sekretariatspersonals sowie der in der Strafuntersuchung
+mitwirkenden Polizeiorgane besorgt.
+1
 
-1 Der Staatsanwaltschaft unterstehen die Untersuchungsrichterämter und die Jugendanwaltschaft.
+Art. 9
+1
+Nebst den in Gesetzen und Verordnungen vorgesehenen Kompetenzen
+ist der Untersuchungsrichter zuständig für Massnahmen gegenüber renitenten Zeugen (Art. 89 Abs. 5 StPO 3)) und für die Festsetzung der Kostenvorschüsse von Geschädigten (Art. 129 Abs. 1 StPO).
 2
+Der Untersuchungsrichter lässt Vorführungsbefehle gemäss Artikel 80
+StPO in gleicher Weise wie Haftbefehle vollziehen, jedoch ohne Wegnahme der Effekten, mit Ausnahme von Waffen und waffenartigen Gegenständen.
+3
+Er bestimmt im Einzelfall nach dem Haftzweck und der Gefängnisordnung, wie weit die Freiheit des Untersuchungsgefangenen einzuschränken
+ist (Art. 85 StPO).
+Art. 10
+1
+Im Strafverfahren gegen Jugendliche übt der Jugendanwalt die Funktionen des Untersuchungsrichters und des Einzelrichters aus. Mit Bezug auf
+seine Untersuchungstätigkeit gelten sinngemäss Artikel 8 und 9 dieser
+Verordnung.
+2
+Der Jugendanwalt kann neben seinen Obliegenheiten in der Jugendstrafrechtspflege von den Staatsanwälten auch als Untersuchungsrichter in Fällen des Erwachsenenstrafrechts eingesetzt werden, vor allem wenn sich
+eine Untersuchung auf Jugendliche und Erwachsene erstreckt.
 
-4 Ihr sind ferner die Untersuchungsgefängnisse unterstellt. 5
+1) BR 350.000
+2) Fassung gemäss RB vom 27. Oktober 1998
+3) BR 350.000
+
+1.01.2008
 
 3
 
-6 Die Mitwirkung der Organe der Kantonspolizei richtet sich nach den einschlägigen Bestimmungen der StPO 7 und
+350.050
 
-des Polizeigesetzes 8 .
-Art.
+Vüber die Organisation und Geschäftsführung der Staatsanwaltschaft
+Die Einzelrichterkompetenz des Jugendanwaltes unterliegt nicht der
+Weisungsbefugnis der Staatsanwälte.
 
 3
 
-Amtssitz der Staatsanwaltschaft ist Chur. Die Regierung setzt den Sitz der auswärtigen Untersuchungsrichterämter fest.
-Art.
+Art. 11
+1)Das Kanzleipersonal der Staatsanwaltschaft und der Untersuchungsrichterämter besorgt unter der Führung der Kanzleileitung die Sekretariatsgeschäfte, insbesondere die allgemeinen Protokollierungs-, Korrespondenz- und Schreibarbeiten, das Rechnungswesen, die Führung und Kontrollen der Register, die Speditionen sowie Archiv und Bibliothek.
+2
+... 2)
+1
+
+Art. 12
+Für die Wählbarkeit als Staatsanwalt sind abgeschlossenes juristisches
+Studium und der kantonale Fähigkeitsausweis als Rechtsanwalt erforderlich.
+2
+Diese Voraussetzungen gelten in der Regel auch für die Wählbarkeit als
+Untersuchungsrichter und Jugendanwalt.
+3 3)
+Die Staatsanwälte legen bei ihrem Amtsantritt vor der Regierung, Untersuchungsrichter und Jugendanwalt vor dem Vorsteher des Departementes das Dienstgelübde ab.
+4
+Alle Funktionäre der Staatsanwaltschaft sind im Rahmen von Artikel 77
+StPO 4) zur Verschwiegenheit verpflichtet.
+1
+
+Art. 13 5)
+1
+Die Staatsanwaltschaft unterhält einen Pikettdienst.
+2
+Der Pikettdienst leistende Untersuchungsrichter oder Jugendanwalt wird
+von der Kantonspolizei unverzüglich über schwere Fälle orientiert. Er
+rückt nötigenfalls zum Tatort aus oder erteilt den Polizeiorganen die notwendigen Anweisungen.
+3
+Er vertritt die Staatsanwaltschaft dabei in den Kompetenzbereichen der
+Strafuntersuchung.
+4
+Er unterrichtet die Staatsanwälte über die Vorkommnisse während des
+Pikettdienstes.
+Art. 14
+1
+Die Strafuntersuchung beginnt mit dem ersten Eingreifen der Strafverfolgungsorgane. Die Eröffnungsverfügung hat nur administrativen Cha1) Fassung gemäss RB vom 27. Oktober 1998
+2) Aufgehoben gemäss RB vom 27. Oktober 1998
+3) Fassung gemäss RB vom 27. Oktober 1998
+4) BR 350.000
+5) Fassung gemäss RB vom 27. Oktober 1998
 
 4
 
-1 Die Leitung der Staatsanwaltschaft obliegt dem 1. Staatsanwalt.
-2 Die Regierung bestimmt die Zahl der übrigen Staatsanwälte, der Untersuchungsrichter, der Jugendanwälte und der
+1.01.2008
 
-Kanzleimitarbeiter.
-3 Bei Bedarf kann die Regierung ausserordentliche Staatsanwälte, Untersuchungsrichter und Jugendanwälte bestellen.
+Vüber die Organisation und Geschäftsführung der Staatsanwaltschaft
+
+350.050
+
+rakter. Ihr können polizeiliche Ermittlungen oder Untersuchungshandlungen der Staatsanwaltschaft vorausgehen.
+2 1)
+Die bei Strafuntersuchungen mitwirkenden Organe der Kantonspolizei
+sind im Rahmen dieser Tätigkeit sachlich den Organen der Staatsanwaltschaft unterstellt und haben die direkt gestellten Aufträge zu erfüllen, bleiben aber mit Bezug auf Disziplin und allgemeinen Dienstbetrieb den polizeilichen Vorgesetzten untergeordnet. 2)
+Art. 15
+Wird Anklage erhoben, erlässt der zuständige Staatsanwalt die Anklageverfügung. 3)
+2
+Er bezeichnet darin die eingeklagten strafbaren Handlungen und das zuständige Gericht. Wird die Anklage mündlich vertreten, sind auch die Namen des Anklagevertreters und eines allfällig bereits bestimmten oder des
+frei gewählten Verteidigers zu nennen.
+3
+Die Anklageverfügung wird zusammen mit der Anklageschrift und den
+Untersuchungsakten dem Gericht überwiesen. Anklageverfügung und Anklageschrift sind auch dem Angeklagten zuzustellen, der darüber zu belehren ist, dass er gegen die Anklageverfügung gemäss Artikel 138 StPO 4)
+Beschwerde führen kann.
+1
 
 Art.
+
+16 5)
+
+Art. 17
+1
+Die Staatsanwälte entscheiden, welche Akten gemäss Artikel 87 StPO 6)
+in die Sprache des Gerichts übersetzt werden.
+2 7)
+Die Akten abgeschlossener Straffälle, welche die Untersuchungsrichter
+oder der Jugendanwalt untersucht haben, werden bei der Staatsanwaltschaft archiviert.
+3
+... 8)
+
+1) Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverord-
+
+nungen an das Gerichtsorganisationsgesetz Art. 1, Ziff. 3, AGS 2007, KA 1047;
+am 1. April 2007 in Kraft getreten.
+2) Vgl. zu diesen Bestimmungen Art. 71 StPO, BR 350.000
+3) Vgl. dazu Art. 98 StPO, BR 350.000
+4) BR 350.000
+5) Aufgehoben gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das Gerichtsorganisationsgesetz Art. 1, Ziff. 3, AGS 2007, KA
+1047; am 1. Januar 2008 in Kraft getreten.
+6) BR 350.000
+7) Fassung gemäss RB vom 27. Oktober 1998
+8) Aufgehoben gemäss RB vom 27. Oktober 1998
+1.01.2008
 
 5
 
-1 Der I. Staatsanwalt vertritt als Geschäftsleiter die Staatsanwaltschaft nach aussen. Ihm obliegen im weiteren
-
-insbesondere:
-a)
-
-die Organisation des Amtes und Dienstbetriebes
-
-b)
-
-die Erteilung von mündlichen und schriftlichen Weisungen
-
-c)
-
-die Arbeitsüberwachung
-
-d)
-
-die Regelung von Stellvertretungen innerhalb der Staatsanwaltschaft
-
-e)
-
-die Weiterausbildung.
-
-2 Im übrigen übt er die ordentlichen Funktionen eines Staatsanwaltes aus.
-
-Art.
-
-6
-
-1 Die Staatsanwälte erledigen die ihnen durch Gesetz und Verordnungen übertragenen Aufgaben in der Strafverfolgung,
-
-im Anklage-, Gerichts- und Beschwerdeverfahren sowie die ihnen besonders zugeteilten Geschäfte. Sie sind für deren
-ordnungsgemässe und beförderliche Behandlung verantwortlich.
-2 Ausnahmsweise kann ein Staatsanwalt vom I. Staatsanwalt mit der Durchführung einer Strafuntersuchung betraut
-
-werden.
-3 9 Um die Untersuchung und die Geschäftsführung zu verbessern und zu vereinfachen, kann die Staatsanwaltschaft den
-
-Bezirksämtern und Kreisämtern in administrativen Belangen Anleitungen geben.
-Art.
-
-7
-
-1 Die Staatsanwälte üben in der Strafuntersuchung das Aufsichts- und Weisungsrecht aus.
-2 Sie teilen den Untersuchungsrichtern die Straffälle zu und sorgen dafür, dass sie rasch an die Hand genommen und
-
-ohne Verzögerung bearbeitet werden. Sie lassen sich über den Gang der Untersuchung Bericht erstatten.
-
-3 Sofern der Geschäftsgang oder die Interessen der Untersuchung es verlangen, können sie eine Untersuchung auf
-
-einen andern Untersuchungsrichter übertragen.
-4 ... 10
-
-Art.
-
-8
-
-1 Die Untersuchungsrichter erledigen die ihnen durch Gesetz und Verordnungen übertragenen Aufgaben sowie die ihnen
-
-besonders zugeteilten Geschäfte.
-2 Insbesondere sind sie für die Leitung und Durchführung der Strafuntersuchungen und für die Anklagevertretung im
-
-Rahmen von Artikel 100 StPO 11 verantwortlich. Sie sorgen für eine ordnungsgemässe und beförderliche Behandlung
-der ihnen übertragenen Aufgaben. Haftfälle sind beförderlichst zu erledigen.
-3 In der Zusammenarbeit mit der Polizei geht die Leitung des Verfahrens an den Untersuchungsrichter über, sobald
-
-dieser seine Funktion aufgenommen hat.
-4
-
-12 Die Untersuchungsrichter sind für einen zweckmässigen Einsatz des ihnen zugeteilten Sekretariatspersonals sowie
-
-der in der Strafuntersuchung mitwirkenden Polizeiorgane besorgt.
-Art.
-
-9
-
-1 Nebst den in Gesetzen und Verordnungen vorgesehenen Kompetenzen ist der Untersuchungsrichter zuständig für
-
-Massnahmen gegenüber renitenten Zeugen (Art. 89 Abs. 5 StPO 13 ) und für die Festsetzung der Kostenvorschüsse von
-Geschädigten (Art. 129 Abs. 1 StPO).
-2 Der Untersuchungsrichter lässt Vorführungsbefehle gemäss Artikel 80 StPO in gleicher Weise wie Haftbefehle
-
-vollziehen, jedoch ohne Wegnahme der Effekten, mit Ausnahme von Waffen und waffenartigen Gegenständen.
-3 Er bestimmt im Einzelfall nach dem Haftzweck und der Gefängnisordnung, wie weit die Freiheit des
-
-Untersuchungsgefangenen einzuschränken ist (Art. 85 StPO).
-Art.
-
-10
-
-1 Im Strafverfahren gegen Jugendliche übt der Jugendanwalt die Funktionen des Untersuchungsrichters und des
-
-Einzelrichters aus. Mit Bezug auf seine Untersuchungstätigkeit gelten sinngemäss Artikel 8 und 9 dieser Verordnung.
-2 Der Jugendanwalt kann neben seinen Obliegenheiten in der Jugendstrafrechtspflege von den Staatsanwälten auch als
-
-Untersuchungsrichter in Fällen des Erwachsenenstrafrechts eingesetzt werden, vor allem wenn sich eine Untersuchung
-auf Jugendliche und Erwachsene erstreckt.
-3 Die Einzelrichterkompetenz des Jugendanwaltes unterliegt nicht der Weisungsbefugnis der Staatsanwälte.
-
-Art.
-1
-
-11
-
-14 Das Kanzleipersonal der Staatsanwaltschaft und der Untersuchungsrichterämter besorgt unter der Führung der
-
-Kanzleileitung die Sekretariatsgeschäfte, insbesondere die allgemeinen Protokollierungs-, Korrespondenz- und
-Schreibarbeiten, das Rechnungswesen, die Führung und Kontrollen der Register, die Speditionen sowie Archiv und
-Bibliothek.
-2 ... 15
-
-Art.
-
-12
-
-1 Für die Wählbarkeit als Staatsanwalt sind abgeschlossenes juristisches Studium und der kantonale Fähigkeitsausweis
-
-als Rechtsanwalt erforderlich.
-2 Diese Voraussetzungen gelten in der Regel auch für die Wählbarkeit als Untersuchungsrichter und Jugendanwalt.
-3
-
-16 Die Staatsanwälte legen bei ihrem Amtsantritt vor der Regierung, Untersuchungsrichter und Jugendanwalt vor dem
-
-Vorsteher des Departementes das Dienstgelübde ab.
-4 Alle Funktionäre der Staatsanwaltschaft sind im Rahmen von Artikel 77 StPO 17 zur Verschwiegenheit verpflichtet.
-
-Art.
-
-13 18
-
-1 Die Staatsanwaltschaft unterhält einen Pikettdienst.
-2 Der Pikettdienst leistende Untersuchungsrichter oder Jugendanwalt wird von der Kantonspolizei unverzüglich über
-
-schwere Fälle orientiert. Er rückt nötigenfalls zum Tatort aus oder erteilt den Polizeiorganen die notwendigen
-Anweisungen.
-3 Er vertritt die Staatsanwaltschaft dabei in den Kompetenzbereichen der Strafuntersuchung.
-4 Er unterrichtet die Staatsanwälte über die Vorkommnisse während des Pikettdienstes.
-
-Art.
-
-14
-
-1 Die Strafuntersuchung beginnt mit dem ersten Eingreifen der Strafverfolgungsorgane. Die Eröffnungsverfügung hat nur
-
-administrativen Charakter. Ihr können polizeiliche Ermittlungen oder Untersuchungshandlungen der Staatsanwaltschaft
-vorausgehen.
-2
-
-19 Die bei Strafuntersuchungen mitwirkenden Organe der Kantonspolizei sind im Rahmen dieser Tätigkeit sachlich den
-
-Organen der Staatsanwaltschaft unterstellt und haben die direkt gestellten Aufträge zu erfüllen, bleiben aber mit Bezug
-auf Disziplin und allgemeinen Dienstbetrieb den polizeilichen Vorgesetzten untergeordnet. 20
-Art.
-
-15
-
-1 Wird Anklage erhoben, erlässt der zuständige Staatsanwalt die Anklageverfügung. 21
-2 Er bezeichnet darin die eingeklagten strafbaren Handlungen und das zuständige Gericht. Wird die Anklage mündlich
-
-vertreten, sind auch die Namen des Anklagevertreters und eines allfällig bereits bestimmten oder des frei gewählten
-Verteidigers zu nennen.
-3 Die Anklageverfügung wird zusammen mit der Anklageschrift und den Untersuchungsakten dem Gericht überwiesen.
-
-Anklageverfügung und Anklageschrift sind auch dem Angeklagten zuzustellen, der darüber zu belehren ist, dass er
-gegen die Anklageverfügung gemäss Artikel 138 StPO 22 Beschwerde führen kann.
-Art.
-
-16 23
-
-Die Staatsanwaltschaft wird ermächtigt, iher internationale Rechtshilfegeschäfte ohne Vermittlung des Departementes
-direkt mit den zuständigen eidgenössischen Amtsstellen vorzunehmen. 24
-Art.
-
-17
-
-1 Die Staatsanwälte entscheiden, welche Akten gemäss Artikel 87 StPO 25 in die Sprache des Gerichts übersetzt
-
-werden.
-2
-
-26 Die Akten abgeschlossener Straffälle, welche die Untersuchungsrichter oder der Jugendanwalt untersucht haben,
-
-werden bei der Staatsanwaltschaft archiviert.
-3 ... 27
-4 Einsicht in die Akten abgeschlossener Straffälle dürfen die Staatsanwälte nur Personen gewähren, die ein
-
-schutzwürdiges Interesse nachweisen.
-5 Akten, die zur Ablehnung einer Strafuntersuchung geführt haben (Art. 81 StPO 28 ), werden beim Polizeikommando
-
-archiviert. Über die Einsicht in diese Akten entscheidet in sinngemässer Anwendung von Absatz 4 der
+350.050
+
+Vüber die Organisation und Geschäftsführung der Staatsanwaltschaft
+Einsicht in die Akten abgeschlossener Straffälle dürfen die Staatsanwälte
+nur Personen gewähren, die ein schutzwürdiges Interesse nachweisen.
+5
+Akten, die zur Ablehnung einer Strafuntersuchung geführt haben (Art. 81
+StPO 1)), werden beim Polizeikommando archiviert. Über die Einsicht in
+diese Akten entscheidet in sinngemässer Anwendung von Absatz 4 der
 Polizeikommandant.
-Art.
-
-18
-
-Diese Verordnung tritt mit der Revision des Gesetzes über die Strafrechtspflege des Kantons Graubünden auf 1. Januar
-1975 in Kraft. Sie ersetzt die Verordnung über die Organisation der Staatsanwaltschaft von Graubünden vom 29. Mai
-1958 29 .
-Endnoten
-1
-
-BR 350.000
-
-2
-
-Vgl. dazu Art. 43 StPO, BR 350.000
-
-3
-
-Fassung gemäss RB vom 27. Oktober 1998
-
 4
 
-Fassung gemäss RB vom 27. Oktober 1998
+Art. 18
+Diese Verordnung tritt mit der Revision des Gesetzes über die Strafrechtspflege des Kantons Graubünden auf 1. Januar 1975 in Kraft. Sie ersetzt
+die Verordnung über die Organisation der Staatsanwaltschaft von Graubünden vom 29. Mai 1958 2).
 
-5
-
-Siehe dazu RV über die Unterbringung und Betreuung der Untersuchungsgefangenen, BR 350.450
+1) BR 350.000
+2) AGS 1958, 88
 
 6
 
-Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das
-Gerichtsorganisationsgesetz Art. 1, Ziff. 3, AGS 2007, KA 1047; am 1. April 2007 in Kraft getreten.
-
-7
-
-BR 350.000
-
-8
-
-BR 613.000
-
-9
-
-Fassung gemäss RB vom 27. März 2000
-
-10
-
-Aufgehoben gemäss RB vom 27. Oktober 1998
-
-11
-
-BR 350.000
-
-12
-
-Fassung gemäss RB vom 27. Oktober 1998
-
-13
-
-BR 350.000
-
-14
-
-Fassung gemäss RB vom 27. Oktober 1998
-
-15
-
-Aufgehoben gemäss RB vom 27. Oktober 1998
-
-16
-
-Fassung gemäss RB vom 27. Oktober 1998
-
-17
-
-BR 350.000
-
-18
-
-Fassung gemäss RB vom 27. Oktober 1998
-
-19
-
-Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das
-Gerichtsorganisationsgesetz Art. 1, Ziff. 3, AGS 2007, KA 1047; am 1. April 2007 in Kraft getreten.
-
-20
-
-Vgl. zu diesen Bestimmungen Art. 71 StPO, BR 350.000
-
-21
-
-Vgl. dazu Art. 98 StPO, BR 350.000
-
-22
-
-BR 350.000
-
-23
-
-Fassung gemäss RB vom 27. Oktober 1998
-
-24
-
-Vgl. dazu Art. 61 StPO, BR 350.000
-
-25
-
-BR 350.000
-
-26
-
-Fassung gemäss RB vom 27. Oktober 1998
-
-27
-
-Aufgehoben gemäss RB vom 27. Oktober 1998
-
-28
-
-BR 350.000
-
-29
-
-AGS 1958, 88
+1.01.2008
