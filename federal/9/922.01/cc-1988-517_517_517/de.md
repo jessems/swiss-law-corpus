@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/517_517_517"
 title: "Verordnung vom 29. Februar 1988 über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdverordnung, JSV)"
 short: "JSV"
 lang: "de"
-version: "2003-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20030201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20030201-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ wildlebender Säugetiere und Vögel
 922.01
 
 (Jagdverordnung, JSV)
-vom 29. Februar 1988 (Stand am 4. Februar 2003)
+vom 29. Februar 1988 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 24 des Bundesgesetzes vom 20. Juni 19861
@@ -61,8 +61,8 @@ Schlingen, Drahtschnüre, Netze, Leimruten sowie Haken, Zangen und Bohrer für d
 
 b.
 
-Tonwiedergabegeräte, Funkgeräte, elektrische Geräte mit tödlicher oder betäubender Wirkung; künstliche Lichtquellen, Spiegel oder andere blendende
-Vorrichtungen, Geräte zum Beleuchten von Zielen, Visiervorrichtungen mit
+Tonwiedergabegeräte, Funkgeräte, elektrische Geräte mit tödlicher oder
+betäubender Wirkung; künstliche Lichtquellen, Spiegel oder andere blendende Vorrichtungen, Geräte zum Beleuchten von Zielen, Visiervorrichtungen
 
 AS 1988 517
 1
@@ -77,7 +77,7 @@ SR 922.0
 
 Jagd
 
-elektronischen Bildumwandlern (Infrarotgeräte, Restlichtaufheller) und
+mit elektronischen Bildumwandlern (Infrarotgeräte, Restlichtaufheller) und
 Schalldämpfer;
 c.
 
@@ -109,9 +109,10 @@ Art. 3
 
 Ausnahmebewilligungen
 
-1 Die Kantone können speziell ausgebildeten Angehörigen der Jagdpolizei oder Jä-
+1 Die
 
-gern die Verwendung verbotener Hilfsmittel gestatten, sofern dies nötig ist, um:
+Kantone können speziell ausgebildeten Angehörigen der Jagdpolizei oder
+Jägern die Verwendung verbotener Hilfsmittel gestatten, sofern dies nötig ist, um:
 a.
 
 bestimmte Tierarten oder Lebensräume zu erhalten;
@@ -129,28 +130,29 @@ d.
 verletzte Tiere aufzufinden.
 
 2 Sie führen eine Liste der berechtigten Personen.
-3 Das Bundesamt für Umwelt, Wald und Landschaft4 (Bundesamt) kann den Einsatz
+3 Das Bundesamt für Umwelt4 (Bundesamt) kann den Einsatz verbotener Hilfsmittel
+für wissenschaftliche Untersuchungen und für Markierungsaktionen bewilligen.
 
-verbotener Hilfsmittel für wissenschaftliche Untersuchungen und für Markierungsaktionen bewilligen.
-Art. 3 bis 5
+Art. 3bis 5
 
 Beschränkung und Erweiterung jagdbarer Arten und Schonzeiten
 
 1 Die Moorente ist geschützt.
-2 Zur Verhütung von Wildschäden können Wildschweine, die im laufenden Jahr
+2 Zur Verhütung von Wildschäden können Wildschweine, die im laufenden Jahr oder
 
-oder im Vorjahr geboren wurden, während der Schonzeit ausserhalb des Waldes gejagt werden. Die Kantone erlassen die entsprechenden Richtlinien.
+im Vorjahr geboren wurden, während der Schonzeit ausserhalb des Waldes gejagt
+werden. Die Kantone erlassen die entsprechenden Richtlinien.
+
 3
 4
-
 5
 
 2
 
 Eingefügt durch Ziff. I der V vom 15. Dez. 1997, in Kraft seit 1. April 1998
 (AS 1998 708).
-Bezeichnung gemäss Art. 1 des nicht veröffentlichten BRB vom 23. April 1980 über die
-Anpassung von bundesrechtlichen Erlassen an die neuen Bezeichnungen der Departemente und Ämter.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 Eingefügt durch Ziff. I der V vom 15. Dez. 1997, in Kraft seit 1. April 1998
 (AS 1998 708).
 
@@ -216,9 +218,9 @@ Präparation von geschützten Tieren
 1 Tiere geschützter Arten dürfen nur präpariert werden, wenn sie tot aufgefunden
 
 oder aufgrund einer kantonalen Bewilligung erlegt oder gefangen worden sind.
-2 Wer Tiere geschützter Arten präparieren will, muss sich in seinem Kanton registrie-
+2 Wer Tiere geschützter Arten präparieren will, muss sich in seinem Kanton regis-
 
-ren lassen.
+trieren lassen.
 3 Wer ein Tier der folgenden geschützten Arten präparieren will, muss dies der Jagd-
 
 verwaltung des Kantons melden, aus dem das Tier stammt:
@@ -243,19 +245,19 @@ d.
 
 Sing- und Zwergschwan, alle Wildgänse, Marmelente, Scheckente, Kragenente, Ruderente, Kolbenente, alle Sägerarten;
 
+e.
+
+Auerhuhn, Haselhuhn, Steinhuhn, Wachtel;
 Fassung gemäss Ziff. I der V vom 28. März 2001 (AS 2001 1005).
 Fassung gemäss Ziff. I der V vom 28. März 2001 (AS 2001 1005).
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 
 3
 
 922.01
 
 Jagd
-
-e.
-
-Auerhuhn, Haselhuhn, Steinhuhn, Wachtel;
 
 f.
 
@@ -277,12 +279,12 @@ k.
 
 Seidenschwanz, Blaumerle, Mauerläufer, Raubwürger, Rotkopfwürger.
 
-4 Die Meldung muss innert 14 Tagen nach Eintreffen des Tieres im Präparationsbe-
+4 Die Meldung muss innert 14 Tagen nach Eintreffen des Tieres im Präparations-
 
-trieb erstattet werden.
+betrieb erstattet werden.
 5 Der gewerbsmässige Handel mit Präparaten geschützter Tiere und die Werbung
 
-dafür sind verboten. Für den Handel- mit alten, restaurierten Präparaten können die
+dafür sind verboten. Für den Handel mit alten, restaurierten Präparaten können die
 Kantone Ausnahmen vorsehen.
 Art. 6
 
@@ -299,6 +301,7 @@ b.
 nachgewiesen ist, dass Erwerb, Haltung oder Pflege der Tiere der Gesetzgebung über Tierschutz sowie über Jagd und Artenschutz genügt.
 
 2 Die Bewilligung zur Pflege wird ausserdem nur erteilt, wenn ein Tier nachweislich
+
 pflegebedürftig ist. Sie ist zu befristen.
 3 Das Bundesamt erlässt Richtlinien über die Pflege von Taggreifvögeln und Eulen.
 
@@ -326,19 +329,18 @@ Deutsch
 
 Oryctolagus cuniculus
 Sylvilagus spec.
-Tamias sibiricus
-Ondatra zibethicus
 
 Wildkaninchen
 nordamerikanisches Baumwollschwanzkaninchen
-Streifenhörnchen
-Bisamratte
 
 9
 
 4
 
-SR 453
+[AS 1981 1248 2072, 1987 1480, 1988 517 Art. 20 Ziff. 1, 1990 867, 1991 1635, 1993
+879 Anhang 3 Ziff. 11, 1998 708 Ziff. II 1822 Art. 27, 2000 312, 2001 1191 Art. 51
+Ziff. 1, 2006 4705 Ziff. II 33, 2007 1469 Anhang 4 Ziff. 8. AS 2007 2661 Art. 42]. Siehe
+heute: V vom 18. April 2007 (SR 453).
 
 922.01
 
@@ -348,6 +350,8 @@ Lateinisch
 
 Deutsch
 
+Tamias sibiricus
+Ondatra zibethicus
 Myocastor coypus
 Nyctereutes procyonoides
 Procyon lotor
@@ -358,6 +362,8 @@ Ovis ammon musimon
 Alectoris chukar
 Alectoris rufa
 
+Streifenhörnchen
+Bisamratte
 Nutria
 Marderhund
 Waschbär
@@ -386,11 +392,15 @@ rechtliche Vorkehren zum Schutz der Art getroffen worden sind;
 
 c.
 
-weder Nachteile für die Erhaltung der Artenvielfalt und die genetische Eigenart noch für die Land- und Forstwirtschaft entstehen.
+weder Nachteile für die Erhaltung der Artenvielfalt und die genetische
+Eigenart noch für die Land- und Forstwirtschaft entstehen.
 
-4 Das Bundesamt kann mit Zustimmung der Kantone bewilligen, dass Tiere ge-
+4 Das
 
-schützter Arten, die in der Schweiz bereits vorkommen und in ihrem Bestand bedroht sind, ausgesetzt werden. Die Bewilligung wird nur erteilt, wenn die Voraussetzungen gemäss Absatz 3 erfüllt sind.
+Bundesamt kann mit Zustimmung der Kantone bewilligen, dass Tiere
+geschützter Arten, die in der Schweiz bereits vorkommen und in ihrem Bestand
+bedroht sind, ausgesetzt werden. Die Bewilligung wird nur erteilt, wenn die Voraussetzungen gemäss Absatz 3 erfüllt sind.
+
 5 Wer Tiere aussetzen will, muss sie markieren und melden (Art. 13 Abs. 4).
 
 3. Abschnitt: Wildschaden
@@ -402,7 +412,14 @@ Selbsthilfemassnahmen gegen Tiere geschützter Arten
 
 und Haussperlinge, Stare, Wacholderdrosseln und Amseln.
 2 Die Kantone bezeichnen die zulässigen Hilfsmittel und legen fest, wer in welchem
+
 Gebiet und in welchem Zeitraum Selbsthilfemassnahmen ergreifen darf.
+
+5
+
+922.01
+
+Jagd
 
 Art. 1010
 
@@ -411,17 +428,6 @@ Entschädigung und Schadenverhütung
 1 Der Bund leistet den Kantonen an die Entschädigung von Wildschäden die folgen-
 
 den Abgeltungen:
-
-10
-
-Fassung gemäss Ziff. I der V vom 28. März 2001 (AS 2001 1005).
-
-5
-
-922.01
-
-Jagd
-
 a.
 
 80 Prozent der Kosten von Schäden, die von Luchsen, Bären und Wölfen
@@ -440,10 +446,9 @@ um Wildschäden durch Luchse, Bären oder Wölfe zu verhüten.
 5 Das Bundesamt kann Massnahmen gegen Biber, Fischotter und Adler verfügen, die
 
 erheblichen Schaden anrichten.11
-6 Das Bundesamt erstellt Konzepte für die Tierarten nach Absatz 1. Sie enthalten na-
-
-mentlich Grundsätze über den Schutz, den Abschuss oder Fang, die Verhütung und
-Ermittlung von Schäden sowie die Entschädigung von Verhütungsmassnahmen.
+6 Das Bundesamt erstellt Konzepte für die Tierarten nach Absatz 1. Sie enthalten
+namentlich Grundsätze über den Schutz, den Abschuss oder Fang, die Verhütung
+und Ermittlung von Schäden sowie die Entschädigung von Verhütungsmassnahmen.
 
 4. Abschnitt: Forschung
 Art. 11
@@ -455,6 +460,7 @@ Forschung über wildlebende Säugetiere und Vögel
 Bedeutung für ihre Tätigkeit im öffentlichen Interesse Finanzhilfen gewähren. Diese
 können mit Auflagen verbunden werden.
 2 Das Bundesamt unterstützt im Rahmen der bewilligten Kredite die praxisorientierte
+
 wildbiologische und ornithologische Forschung, insbesondere Untersuchungen über
 den Artenschutz, die Beeinträchtigung von Lebensräumen, über Wildschäden und
 Krankheiten wildlebender Tiere.
@@ -467,6 +473,19 @@ Schweizerische Dokumentationsstelle für Wildforschung
 
 Das Departement legt die Aufgaben der Schweizerischen Dokumentationsstelle für
 Wildforschung fest.
+
+10
+11
+
+6
+
+Fassung gemäss Ziff. I der V vom 28. März 2001 (AS 2001 1005).
+Fassung gemäss Ziff. I der V vom 15. Jan. 2003 (AS 2003 269).
+
+922.01
+
+Verordnung
+
 Art. 13
 
 Markierung wildlebender Säugetiere und Vögel
@@ -474,22 +493,12 @@ Markierung wildlebender Säugetiere und Vögel
 1 Die Kantone können Aktionen zur Markierung jagdbarer Säugetiere und Vögel
 
 bewilligen, sofern sie wissenschaftlichen Zwecken, der Jagdplanung oder der Erhaltung der Artenvielfalt dienen.
-
-11
-
-6
-
-Fassung gemäss Ziff. I der V vom 15. Jan. 2003 (AS 2003 269).
-
-922.01
-
-Verordnung
-
 2 Aktionen zur Markierung geschützter Säugetiere und Vögel kann das Bundesamt
 
 nach Anhören der Kantone bewilligen, sofern sie wissenschaftlichen Zwecken oder
 der Erhaltung der Artenvielfalt dienen.
 3 Das Bundesamt bezeichnet Stellen, welche die Markierungsaktionen koordinieren.
+
 Diese Stellen legen die Art der Markierung, die Meldung und Rückmeldung markierter Tiere fest und informieren die beteiligten Stellen und Personen. Sie erstellen
 jährlich einen Bericht zuhanden des Bundesamtes.
 4 Alle Tiere, die markiert und freigelassen werden, müssen den Koordinationsstellen
@@ -521,13 +530,12 @@ Eidgenössische Jagdstatistik
 1 Die Kantone melden dem Bundesamt jährlich bis zum 30. Juni den Bestand der
 
 wichtigsten jagdbaren und geschützten Tierarten, die Anzahl der erlegten und der
-eingegangenen Tiere sowie die gemeldeten präparierten geschützten Tiere. Sie machen zudem Angaben über die Anzahl der Jäger, die verwendeten verbotenen Hilfsmittel und über die zur Verhütung und Vergütung von Wildschäden aufgewendeten
-Mittel.
-
+eingegangenen Tiere sowie die gemeldeten präparierten geschützten Tiere. Sie
 12
 13
 
-Eingefügt durch Ziff. II 19 der V vom 2. Feb. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+Eingefügt durch Ziff. II 19 der V vom 2. Feb. 2000 zum Bundesgesetz über die
+Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
 SR 172.010
 
 7
@@ -536,9 +544,12 @@ SR 172.010
 
 Jagd
 
+machen zudem Angaben über die Anzahl der Jäger, die verwendeten verbotenen
+Hilfsmittel und über die zur Verhütung und Vergütung von Wildschäden aufgewendeten Mittel.
 2 Das Bundesamt kann in besonderen Fällen, insbesondere wenn der Bestand einer
 
-Art stark zu- oder abnimmt, von den Kantonen weitere statistische Unterlagen verlangen und Richtlinien über die Erhebung der Bestände erlassen. Es hört die Kantone vorher an.
+Art stark zu- oder abnimmt, von den Kantonen weitere statistische Unterlagen verlangen und Richtlinien über die Erhebung der Bestände erlassen. Es hört die Kantone
+vorher an.
 Art. 17
 
 Entzug der Jagdberechtigung
@@ -550,9 +561,10 @@ Art. 18
 Bundesamt14
 
 1 Das Bundesamt hat die Aufsicht über den Vollzug des Gesetzes.
-2 Es erlässt die Verfügungen nach den Artikeln 10 Absätze 1 und 3 sowie 11 Ab-
+2 Es
 
-satz 1.15
+erlässt die Verfügungen nach den Artikeln 10 Absätze 1 und 3 sowie 11
+Absatz 1.15
 
 7. Abschnitt: Schlussbestimmungen
 Art. 19
@@ -570,58 +582,49 @@ Ingress, dritte Zeile
 ...
 Art. 1 Abs. 1 Einleitung und Bst. c. sowie Abs. 2
 ...
-Art. 5 Bst. d–f
-...
 
 14
+
 15
+
 16
 17
 
 8
 
-Fassung gemäss Ziff. I 28 der V vom 26. Juni 1996 über die Neuzuordnung von Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996 (AS 1996 2243).
-Eingefügt durch Ziff. I 28 der V vom 26. Juni 1996 über die Neuzuordnung von Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996 (AS 1996 2243).
+Fassung gemäss Ziff. I 28 der V vom 26. Juni 1996 über die Neuzuordnung von
+Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996
+(AS 1996 2243).
+Eingefügt durch Ziff. I 28 der V vom 26. Juni 1996 über die Neuzuordnung von
+Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996
+(AS 1996 2243).
 [AS 1971 848]
-SR 453. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+[AS 1981 1248 2072, 1987 1480, 1990 867, 1991 1635, 1993 879 Anhang 3 Ziff. 11, 1998
+708 Ziff. II 1822 Art. 27, 2000 312, 2001 1191 Art. 51 Ziff. 1, 2006 4705 Ziff. II 33,
+2007 1469 Anhang 4 Ziff. 8. AS 2007 2661 Art. 42]
 
 922.01
 
 Verordnung
 
+Art. 5 Bst. d–f
+...
 Art. 7
 ...
 Art. 7a
 ...
 2. ...18
-3. Die Verordnung vom 19. August 198119 über die eidgenössischen Jagdbanngebiete wird wie folgt geändert:
+3. Die Verordnung vom 19. August 198119 über die eidgenössischen
+Jagdbanngebiete wird wie folgt geändert:
 Art. 1 Abs. 2
 ...
 Art. 21
 
 Übergangsrecht
 
-1 Solange ein Kanton die Ausführungsbestimmungen zum Gesetz noch nicht in Kraft
-
-gesetzt hat, sind zur Ausübung der Jagdpolizei verpflichtet:
-a.
-
-die Wildhüter und die Jagd- und Fischereiaufseher;
-
-b.
-
-das Forstpersonal;
-
-c.
-
-die Polizeibeamten der Kantone und Gemeinden;
-
-d.
-
-die eidgenössischen Grenzwächter, soweit die Mitwirkung ohne Beeinträchtigung ihrer übrigen dienstlichen Aufgaben möglich ist.
-
-2 Das Rebhuhn darf bis zum 1. April 2008 nicht gejagt werden.20
-3 ...21
+1 ...20
+2 Das Rebhuhn darf bis zum 1. April 2008 nicht gejagt werden.21
+3 ...22
 
 Art. 22
 
@@ -633,10 +636,13 @@ Diese Verordnung tritt am 1. April 1988 in Kraft.
 19
 20
 21
+22
 
 Aufgehoben durch Art. 6 Abs. 2 der V vom 1. Nov. 1989 über die Mitteilung kantonaler
 Strafentscheide [AS 1989 2328].
 [AS 1981 1452, 1986 1440. AS 1991 2304 Art. 18]
+Aufgehoben durch Ziff. IV 77 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 Eingefügt durch Ziff. I der V vom 15. Dez. 1997, in Kraft seit 1. April 1998
 (AS 1998 708).
 Eingefügt durch Ziff. I der V vom 28. März 2001 (AS 2001 1005). Aufgehoben durch

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/517_517_517"
 title: "Ordonnance du 29 février 1988 sur la chasse et la protection des mammifères et oiseaux sauvages (Ordonnance sur la chasse, OChP)"
 short: "OChP"
 lang: "fr"
-version: "2003-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20030201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20030201-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,13 +17,16 @@ et oiseaux sauvages
 922.01
 
 (Ordonnance sur la chasse, OChP)
-du 29 février 1988 (Etat le 4 février 2003)
+du 29 février 1988 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
-vu l’article 24 de la loi du 20 juin 19861 sur la chasse (loi),
+vu l’art. 24 de la loi du 20 juin 19861 sur la chasse (loi),
 arrête:
 
-Chapitre premier: Chasse
+Chapitre 1
+
+Chasse
+
 Art. 1
 
 Engins de chasse prohibés
@@ -34,7 +37,8 @@ quer, de les importer, de les faire transiter ou de les exporter ainsi que de le
 a.
 
 Pièges, à l’exception des chatières pour la capture d’animaux vivants ainsi
-que des pièges pour la lutte contre les petits rongeurs, le rat musqué et le ragondin;
+que des pièges pour la lutte contre les petits rongeurs, le rat musqué et le
+ragondin;
 
 b.
 
@@ -45,9 +49,9 @@ Armes à feu, à l’exception des armes de poing,
 4. Dont le canon est dévissable en plusieurs parties.
 
 2 Dans le cas d’armes à feu qui ne sont pas clairement reconnaissables comme armes
+
 de chasse par le spécialiste, la loi fédérale du 30 juin 19722 sur le matériel de guerre
 est applicable.
-
 Art. 2
 
 Moyens et engins interdits dans l’exercice de la chasse
@@ -59,6 +63,10 @@ a.
 
 Collets, lacets de fil de fer, filets, gluaux, ainsi que hameçons, pinces et pals
 pour la chasse au terrier;
+
+b.
+
+Appareils de reproduction de son, appareils radio-émetteurs, appareils électriques capables de tuer ou d’étourdir; sources lumineuses artificielles,
 
 RO 1988 517
 1
@@ -73,11 +81,8 @@ RS 922.0
 
 Chasse
 
-b.
-
-Appareils de reproduction de son, appareils radio-émetteurs, appareils électriques capables de tuer ou d’étourdir; sources lumineuses artificielles, miroirs ou autres objets éblouissants, appareils d’éclairage de cibles, dispositifs
-de visée avec convertisseur d’image électronique (appareil infrarouge, appareil d’intensification de la lumière résiduelle) et silencieux;
-
+miroirs ou autres objets éblouissants, appareils d’éclairage de cibles, dispositifs de visée avec convertisseur d’image électronique (appareil infrarouge,
+appareil d’intensification de la lumière résiduelle) et silencieux;
 c.
 
 Explosifs, poisons, soporifiques, appâts empoisonnés ou tranquillisants;
@@ -131,8 +136,10 @@ d.
 Retrouver des animaux blessés.
 
 2 Ils dressent une liste des personnes autorisées.
-3 L’Office fédéral de l’environnement, des forêts et du paysage4 (Office fédéral) peut
-autoriser l’utilisation de moyens et engins de chasse prohibés en vue d’études scientifiques et d’actions de marquage.
+3 L’Office fédéral de l’environnement4 (Office fédéral) peut autoriser l’utilisation de
+
+moyens et engins de chasse prohibés en vue d’études scientifiques et d’actions de
+marquage.
 
 3
 4
@@ -141,28 +148,27 @@ autoriser l’utilisation de moyens et engins de chasse prohibés en vue d’ét
 
 Introduite par le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er avril 1998
 (RO 1998 708).
-Nouvelle dénomination selon l’art. 1er de l’ACF du 23 avril 1980 concernant l’adaptation
-des dispositions du droit fédéral aux nouvelles dénominations des départements et des
-offices (non publié).
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
 922.01
 
 Ordonnance
 
-Art. 3bis5
-1
+Art. 3bis 5
 
 Limitation et extension de la liste des espèces pouvant être chassées
 et des périodes de protection
 
-Le fuligule nyroca est protégé.
+1 Le fuligule nyroca est protégé.
+2 Pour prévenir les dégâts causés par la faune, les sangliers nés au cours de l’année
 
-2
-
-Pour prévenir les dégâts causés par la faune, les sangliers nés au cours de l’année
 ou l’année précédente peuvent être chassés hors des forêts durant la période de protection. Les cantons édictent les directives nécessaires.
 
-Chapitre 2: Protection
+Chapitre 2
+
+Protection
+
 Art. 4
 
 Régulation de populations d’espèces protégées
@@ -215,6 +221,13 @@ des interventions.
 4 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
 
 communication8 (Département) détermine dans une ordonnance le mode de régulation des populations de bouquetins. Il prend au préalable l’avis des cantons.
+Art. 5
+
+Naturalisation d’animaux protégés
+
+1 Il n’est permis de naturaliser des animaux protégés que lorsque ceux-ci ont été
+
+trouvés morts ou ont été tués ou capturés en vertu d’une autorisation cantonale.
 
 5
 6
@@ -225,8 +238,8 @@ Introduit par le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er avril
 (RO 1998 708).
 Nouvelle teneur selon le ch. I de l’O du 28 mars 2001 (RO 2001 1005).
 Nouvelle teneur selon le ch. I de l’O du 28 mars 2001 (RO 2001 1005).
-La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du 15 juin
-1998 sur les publications officielles (RS 170.512.1).
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
 3
 
@@ -234,13 +247,6 @@ La désignation de l’unité administrative a été adaptée selon l’art. 4a 
 
 Chasse
 
-Art. 5
-
-Naturalisation d’animaux protégés
-
-1 Il n’est permis de naturaliser des animaux protégés que lorsque ceux-ci ont été
-
-trouvés morts ou ont été tués ou capturés en vertu d’une autorisation cantonale.
 2 Celui qui souhaite naturaliser des animaux protégés doit se faire enregistrer dans
 
 son canton.
@@ -291,11 +297,12 @@ Le jaseur boréal, le merle bleu, le tichodrome échelette, la pie-grièche gris
 la pie-grièche à tête rousse.
 
 4 La déclaration doit se faire dans les quatorze jours qui suivent l’arrivée de l’animal
+
 dans l’atelier de naturalisation.
 5 Le commerce à des fins lucratives d’animaux protégés naturalisés et toute publicité
+
 les concernant sont interdits. Les cantons peuvent prévoir des exceptions pour
 d’anciens produits de naturalisation qui ont été restaurés.
-
 Art. 6
 
 Détention d’animaux protégés et soins à leur prodiguer
@@ -313,8 +320,10 @@ Qu’il est prouvé que l’acquisition et la détention des animaux ainsi que l
 soins prodigués répondent à la législation en matière de protection des animaux ainsi qu’en matière de chasse et de conservation des espèces.
 
 2 L’autorisation de prodiguer des soins n’est en outre accordée que lorsqu’il peut être
+
 prouvé que l’animal nécessite des soins. Sa durée sera limitée.
 3 L’Office fédéral édicte des directives sur les soins à prodiguer aux rapaces diurnes
+
 et nocturnes.
 
 4
@@ -330,7 +339,8 @@ Commerce d’animaux protégés
 1 Il est interdit de mettre en vente et d’aliéner des animaux vivants d’espèces proté-
 
 gées. Font exception les animaux qui sont nés en captivité et pour lesquels il existe
-une attestation d’élevage, ou qui portent une marque distinctive correspondante, ainsi que les bouquetins qui ont été capturés en vertu de l’article 4, 4e alinéa.
+une attestation d’élevage, ou qui portent une marque distinctive correspondante, ainsi
+que les bouquetins qui ont été capturés en vertu de l’art. 4, al. 4.
 2 Les dispositions de l’ordonnance du 19 août 19819 sur la conservation des espèces
 relatives à l’importation, au transit et à l’exportation restent réservées.
 
@@ -374,11 +384,14 @@ perdrix rouge
 
 2 Les cantons prennent des mesures pour empêcher la propagation et la multiplica-
 
-tion des animaux énumérés au 1er alinéa et qui seraient retournés à l’état sauvage.
+tion des animaux énumérés à l’al. 1 et qui seraient retournés à l’état sauvage.
 3 Le Département peut, avec l’approbation des cantons concernés, autoriser le lâcher
 
 d’animaux qui faisaient autrefois partie de l’ensemble des espèces indigènes mais
 qu’on ne rencontre plus en Suisse. Pour ce faire, il faut qu’il soit prouvé
+
+9
+
 a.
 
 Qu’il existe des biotopes de grandeur suffisante spécifiques à l’espèce;
@@ -393,13 +406,9 @@ c.
 Que cela ne portera pas préjudice à la sauvegarde de la diversité des espèces
 et aux particularités génétiques, ni à l’agriculture et à la sylviculture.
 
-4 L’Office fédéral peut, avec l’approbation des cantons, autoriser le lâcher d’animaux
-appartenant à des espèces protégées qu’on rencontre déjà en Suisse et qui sont menacées d’extinction. L’autorisation n’est accordée que si les conditions du 3e alinéa
-sont remplies.
-
-9
-
-RS 453
+[RO 1981 1248 2072, 1987 1480, 1988 517 art. 20 ch. 1, 1990 867, 1991 1635, 1998 708
+ch. II 1822 art. 27, 2000 312, 2001 1191 art. 51 ch. 1, 2006 4705 ch. II 33, 2007 1469
+annexe 4 ch. 8. RO 2007 2661 art. 42]. Voir actuellement l’O du 18 avril 2007 (RS 453).
 
 5
 
@@ -407,21 +416,29 @@ RS 453
 
 Chasse
 
-5 Celui qui veut lâcher des animaux doit les marquer et les annoncer (art. 13, 4e al.).
+4 L’Office fédéral peut, avec l’approbation des cantons, autoriser le lâcher d’animaux
 
-Chapitre 3: Dommages causés par la faune sauvage
+appartenant à des espèces protégées qu’on rencontre déjà en Suisse et qui sont menacées d’extinction. L’autorisation n’est accordée que si les conditions de l’al. 3 sont
+remplies.
+5 Celui qui veut lâcher des animaux doit les marquer et les annoncer (art. 13, al. 4).
+
+Chapitre 3
+
+Dommages causés par la faune sauvage
+
 Art. 9
 
 Mesures individuelles de protection contre des animaux
 appartenant à des espèces protégées
 
-1 Des mesures individuelles de protection peuvent être prises contre les animaux ap-
+1 Des mesures individuelles de protection peuvent être prises contre les animaux
 
-partenant aux espèces suivantes:
+appartenant aux espèces suivantes:
 le moineau friquet et le moineau domestique, l’étourneau, la grive litorne et le merle
 noir.
-2 Les cantons désignent les moyens et engins autorisés et déterminent qui peut prendre des mesures individuelles de protection, dans quelle région et à quel moment.
+2 Les cantons désignent les moyens et engins autorisés et déterminent qui peut pren-
 
+dre des mesures individuelles de protection, dans quelle région et à quel moment.
 Art. 1010
 
 Indemnisation et prévention des dégâts
@@ -443,14 +460,17 @@ loutres et des aigles.
 3 La Confédération ne verse l’indemnité que si le canton prend à sa charge les frais
 
 restants.
-4 La Confédération peut encourager des mesures prises dans le cadre de projets ré-
+4 La Confédération peut encourager des mesures prises dans le cadre de projets
 
-gionaux pour prévenir des dégâts causés par des lynx, des ours ou des loups.
-5 L’Office fédéral peut ordonner des mesures contre les castors, les loutres et les ai-
+régionaux pour prévenir des dégâts causés par des lynx, des ours ou des loups.
+5 L’Office fédéral peut ordonner des mesures contre les castors, les loutres et les
 
-gles si ces animaux causent des dommages importants.11
-6 L’Office fédéral établit des conceptions applicables aux espèces animales énumérées au 1er alinéa. Celles-ci contiennent notamment des principes régissant la protection, le tir ou la capture des animaux, la prévention et la constatation des dégâts ainsi
-que le versement d’indemnités pour les mesures de prévention.
+aigles si ces animaux causent des dommages importants.11
+6 L’Office fédéral établit des conceptions applicables aux espèces animales énumé-
+
+rées à l’al. 1. Celles-ci contiennent notamment des principes régissant la protection,
+le tir ou la capture des animaux, la prévention et la constatation des dégâts ainsi que
+le versement d’indemnités pour les mesures de prévention.
 
 10
 11
@@ -458,13 +478,16 @@ que le versement d’indemnités pour les mesures de prévention.
 6
 
 Nouvelle teneur selon le ch. I de l’O du 28 mars 2001 (RO 2001 1005).
-Nouvelle teneur selon le ch. I de l'O du 15 janv. 2003 (RO 2003 269).
+Nouvelle teneur selon le ch. I de l’O du 15 janv. 2003 (RO 2003 269).
 
 922.01
 
 Ordonnance
 
-Chapitre 4: Recherche
+Chapitre 4
+
+Recherche
+
 Art. 11
 
 Recherche sur les mammifères et oiseaux sauvages
@@ -474,12 +497,13 @@ Recherche sur les mammifères et oiseaux sauvages
 des institutions d’importance nationale pour l’activité qu’ils déploient dans l’intérêt
 public. Cette aide peut être liée à des conditions.
 2 Dans le cadre des crédits qui lui sont alloués, l’Office fédéral soutient la recherche
+
 en matière de biologie de la faune sauvage et d’ornithologie, orientée vers la pratique, en particulier les recherches sur la protection des espèces, les atteintes portées
 aux biotopes, les dégâts dus au gibier et les maladies des animaux sauvages.
 3 Pour le soutien de recherches scientifiques, l’Office fédéral peut, avec l’accord des
+
 autorités cantonales de la chasse, faire appel à des organes de surveillance de la
 chasse ou à des titulaires d’une autorisation de chasser.
-
 Art. 12
 
 Centre suisse de documentation sur la recherche concernant
@@ -491,11 +515,11 @@ Art. 13
 
 Marquage de mammifères et oiseaux sauvages
 
-1 Les cantons peuvent autoriser des campagnes de marquage des mammifères et oi-
+1 Les cantons peuvent autoriser des campagnes de marquage des mammifères et
 
-seaux pouvant être chassés, pour autant que celles-ci servent à des buts scientifiques,
-à la planification de la chasse ou à la conservation de la diversité des espèces.
+oiseaux pouvant être chassés, pour autant que celles-ci servent à des buts scientifiques, à la planification de la chasse ou à la conservation de la diversité des espèces.
 2 L’Office fédéral peut, après avoir pris l’avis des cantons, autoriser des campagnes
+
 de marquage de mammifères et oiseaux protégés, pour autant que celles-ci servent à
 des buts scientifiques ou à la conservation de la diversité des espèces.
 3 L’Office fédéral désigne les organes qui coordonnent les campagnes de marquage.
@@ -506,7 +530,10 @@ chaque année un rapport à l’intention de l’Office fédéral.
 
 dination.
 
-Chapitre 5: Responsabilité
+Chapitre 5
+
+Responsabilité
+
 Art. 14
 Le montant minimal de la couverture de l’assurance responsabilité civile est de
 2 millions de francs.
@@ -517,19 +544,23 @@ Le montant minimal de la couverture de l’assurance responsabilité civile est 
 
 Chasse
 
-Chapitre 6: Exécution
+Chapitre 6
+
+Exécution
+
 Art. 15
 
 Exécution de la loi par les cantons
 
-Les cantons édictent des dispositions d’exécution dans un délai de cinq ans à dater
-de l’entrée en vigueur de la loi.
+Les cantons édictent des dispositions d’exécution dans un délai de cinq ans à dater de
+l’entrée en vigueur de la loi.
 Art. 15a12
 
 Exécution de la loi par la Confédération
 
 Lorsque les autorités fédérales appliquent d’autres lois fédérales, des accords internationaux ou des décisions internationales qui touchent des objets relevant de la présente ordonnance, elles exécutent également la présente ordonnance. Elles consultent
-les cantons avant de rendre leur décision. La collaboration de l’Office fédéral est régie par les art. 62a et 62b de la loi fédérale du 21 mars 1997 sur l’organisation du
+les cantons avant de rendre leur décision. La collaboration de l’Office fédéral est
+régie par les art. 62a et 62b de la loi fédérale du 21 mars 1997 sur l’organisation du
 gouvernement et de l’administration13.
 Art. 16
 
@@ -538,25 +569,27 @@ Statistique fédérale de la chasse
 1 Chaque année, les cantons informent jusqu’au 30 juin l’Office fédéral sur la popu-
 
 lation des espèces animales chassables et protégées les plus importantes, le nombre
-des animaux tués et péris ainsi que sur les animaux naturalisés qui leur ont été annoncés. Ils donnent en outre des indications sur le nombre des chasseurs, les engins
-et moyens de chasse prohibés qui ont été utilisés et les moyens affectés à la prévention et à l’indemnisation de dégâts dus au gibier.
+des animaux tués et péris ainsi que sur les animaux naturalisés qui leur ont été
+annoncés. Ils donnent en outre des indications sur le nombre des chasseurs, les
+engins et moyens de chasse prohibés qui ont été utilisés et les moyens affectés à la
+prévention et à l’indemnisation de dégâts dus au gibier.
 2 Dans des cas particuliers, lorsque la population d’une espèce augmente ou diminue
+
 fortement, l’Office fédéral peut exiger des cantons d’autres informations statistiques
 et édicter des directives sur le relevé des populations. Auparavant, il prend l’avis des
 cantons.
-
 Art. 17
 
 Retrait de l’autorisation de chasser
 
 L’Office fédéral remet chaque année aux cantons une liste des personnes auxquelles
-l’autorisation de chasser a été retirée en vertu de l’article 20, 1er alinéa, de la loi.
+l’autorisation de chasser a été retirée en vertu de l’art. 20, al. 1, de la loi.
 Art. 18
 
 Office fédéral14
 
 1 La surveillance de l’exécution de la loi incombe à l’Office fédéral.
-2 Il prend les décisions citées aux articles 10, 1er et 3e alinéas, et 11, 1er alinéa.15
+2 Il prend les décisions citées aux art. 10, al. 1 et 3, et 11, al. 1.15
 
 12
 13
@@ -570,8 +603,8 @@ Introduit par le ch. II 19 de l’O du 2 fév. 2000 relative à la loi fédéral
 et la simplification des procédures de décision (RO 2000 703).
 RS 172.010
 Nouvelle teneur selon le ch. I 28 de l’O du 26 juin 1996 sur l’attribution de nouvelles
-compétences de décision dans l’administration fédérale, en vigueur depuis le 1er août
-1996 (RO 1996 2243).
+compétences de décision dans l’administration fédérale, en vigueur depuis le 1er août 1996
+(RO 1996 2243).
 Introduit par le ch. I 28 de l’O du 26 juin 1996 sur l’attribution de nouvelles compétences
 de décision dans l’administration fédérale, en vigueur depuis le 1er août 1996
 (RO 1996 2243).
@@ -580,7 +613,10 @@ de décision dans l’administration fédérale, en vigueur depuis le 1er août 
 
 Ordonnance
 
-Chapitre 7: Dispositions finales
+Chapitre 7
+
+Dispositions finales
+
 Art. 19
 
 Abrogation du droit en vigueur
@@ -594,7 +630,7 @@ Modification du droit en vigueur
 comme il suit:
 Préambule, 3e point18
 ...
-Art. 1er, 1er al., phrase introductive, let. c, et 2e al.
+Art. 1, al. 1, phrase introductive, let. c, et al. 2
 ...
 Art. 5, let. d à f
 ...
@@ -603,19 +639,23 @@ Art. 7
 Art. 7a19
 ...
 2. ....20
-3. L’ordonnance du 19 août 198121 concernant les districts francs fédéraux est modifiée comme il suit:
-Art. 1er, 2e al.
+3. L’ordonnance du 19 août 198121 concernant les districts francs fédéraux est
+modifiée comme il suit:
+Art. 1, al. 2
 ...
 
 16
 17
+
 18
 19
 20
 21
 
 [RO 1971 850]
-RS 453. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
+[RO 1981 1248 2072, 1987 1480, 1990 867, 1991 1635, 1998 708 ch. II 1822 art. 27,
+2000 312, 2001 1191 art. 51 ch. 1, 2006 4705 ch. II 33, 2007 1469
+annexe 4 ch. 8. RO 2007 2661 art. 42].
 Le préambule a actuellement une nouvelle teneur.
 La let. d du 4e al. a une nouvelle teneur.
 Abrogé par l’art. 6 al. 2 de l’O du 1er nov. 1989 sur la communication [RO 1989 2328].
@@ -624,40 +664,15 @@ Abrogé par l’art. 6 al. 2 de l’O du 1er nov. 1989 sur la communication [RO 
 9
 
 922.01
-
 Art. 21
 
 Chasse
 
 Législation transitoire
 
-1
-
-Aussi longtemps qu’un canton n’a pas mis en vigueur les dispositions d’exécution
-de la loi,
-
-2
-
-a.
-
-Les agents chargés de la surveillance du gibier, les gardes-chasse et les gardes-pêche;
-
-b.
-
-Le personnel forestier;
-
-c.
-
-Les agents de police des cantons et des communes;
-
-d.
-
-Les gardes-frontière pour autant que leur service n’a pas à en souffrir;
-sont tenus de surveiller l’exercice de la chasse.
-
-La chasse à la perdrix est interdite jusqu’au 1er avril 2008.22
-
-3 ...23
+1 ...22
+2 La chasse à la perdrix est interdite jusqu’au 1er avril 2008.23
+3 ...24
 
 Art. 22
 
@@ -667,10 +682,13 @@ La présente ordonnance entre en vigueur le 1er avril 1988.
 
 22
 23
+24
 
 10
 
+Abrogé par le ch. IV 77 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 Introduit par le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er avril 1998
 (RO 1998 708).
-Introduit par le ch. I de l’O du 28 mars 2001 (RO 2001 1005). Abrogé par le ch. I de l'O
+Introduit par le ch. I de l’O du 28 mars 2001 (RO 2001 1005). Abrogé par le ch. I de l’O
 du 15 janv. 2003 (RO 2003 269).
