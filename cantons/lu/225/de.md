@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "225"
 title: "Grundbuch-Gesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/55889/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/55892/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10528"
 format: "pdf"
 ---
@@ -22,40 +22,32 @@ beschliesst:
 §1
 Jeder der sechs Amtsgerichtsbezirke des Kantons bildet einen Grundbuchkreis.
 §2
-1
+1 Zur Führung des Grundbuches wird für jeden Grundbuchkreis ein Grundbuchverwalter gewählt.
 
-Zur Führung des Grundbuches wird für jeden Grundbuchkreis ein Grundbuchverwalter gewählt.
-
-2
-
-Das Obergericht wählt die Grundbuchverwalter. 4
+2 Das Obergericht wählt die Grundbuchverwalter. 4
 
 Absatz 3 5
 §3
-1
+1 Das Obergericht bezeichnet für jeden Grundbuchverwalter einen Stellvertreter.
 
-Das Obergericht bezeichnet für jeden Grundbuchverwalter einen Stellvertreter.
+2 Der Stellvertreter tritt in Tätigkeit, wenn der Grundbuchverwalter sich im Ausstande befindet, in der
 
-Der Stellvertreter tritt in Tätigkeit, wenn der Grundbuchverwalter sich im Ausstande befindet, in der
 Ausübung seines Amtes verhindert oder eingestellt ist oder wenn infolge Ablebens eine Stelle unbesetzt ist.
-2
-
 §4
 Der Regierungsrat erlässt auf den Vorschlag des Obergerichtes die Vorschriften über die Anstellung des
 Personals des Grundbuchverwalters.
 §5
-Als Grundbuchverwalter und Stellvertreter ist wählbar, wer im Besitze eines obergerichtlichen
+1 Als Grundbuchverwalter und Stellvertreter ist wählbar, wer im Besitze eines obergerichtlichen
+
 Fähigkeitszeugnisses für die Führung des Grundbuches ist.
-1
 
-Das Obergericht wird solche Fähigkeitszeugnisse in der Regel auf Grund einer abgelegten Prüfung
+2 Das Obergericht wird solche Fähigkeitszeugnisse in der Regel auf Grund einer abgelegten Prüfung
+
 ausstellen. Über die Prüfungsvorschriften erlässt es ein Reglement.
-2
 
-Ausnahmsweise kann das Obergericht einem Bewerber um die Stelle des Grundbuchverwalters die Prüfung
+3 Ausnahmsweise kann das Obergericht einem Bewerber um die Stelle des Grundbuchverwalters die Prüfung
+
 erlassen, wenn er sich sonstwie über seine Fähigkeit zur Grundbuchführung hinreichend ausweisen kann.
-3
-
 §6
 Das Grundbuchamt befindet sich in der Regel am Sitze des Amtsgerichtes. In Ausnahmefällen kann der
 Grosse Rat einen andern Sitz des Grundbuchverwalters bestimmen.
@@ -64,78 +56,68 @@ Grosse Rat einen andern Sitz des Grundbuchverwalters bestimmen.
 Die Bereinigung der bestehenden Eintragungen und die Anlage des Grundbuches erfolgen nach
 Einwohnergemeinden, in der Stadt Luzern gesondert für die beiden Stadtteile rechts und links der Reuss.
 §97
-Ist das Grundbuch für eine Einwohnergemeinde angelegt, so bestimmt das Obergericht den Zeitpunkt des
-Inkrafttretens.
-1
+1 Ist das Grundbuch für eine Einwohnergemeinde angelegt, so bestimmt das Obergericht den Zeitpunkt des
 
-Wenn die Verhältnisse es rechtfertigen, kann das Obergericht das Grundbuch für Teilgebiete der
+Inkrafttretens.
+
+2 Wenn die Verhältnisse es rechtfertigen, kann das Obergericht das Grundbuch für Teilgebiete der
+
 Einwohnergemeinde in Kraft setzen und in solchen Fällen die Weiterführung des Handänderungs- und
 Hypothekarprotokolls für das übrige Gemeindegebiet dem Grundbuchamt übertragen.
-2
 
-3
+3 Das Obergericht macht diese Beschlüsse öffentlich bekannt.
 
-Das Obergericht macht diese Beschlüsse öffentlich bekannt.
+4 Dingliche Rechte, die noch nicht eingetragen, aber eintragspflichtig sind, erlöschen, wenn sie nicht binnen
 
-Dingliche Rechte, die noch nicht eingetragen, aber eintragspflichtig sind, erlöschen, wenn sie nicht binnen
 zweier Jahre zur Eintragung angemeldet werden. Das Obergericht hat in seiner Bekanntmachung den
 Zeitpunkt anzugeben, von dem an diese Verwirkungsfrist zu laufen beginnt, und die Folge ihrer
 Nichtbeachtung anzudrohen.
-4
-
 § 10
-Das Obergericht kann die Vorarbeiten für die Einführung des Grundbuches und die Aufsicht über die
-Anlage und Verwaltung der Grundbücher einem besondern Beamten – Grundbuchinspektor – übertragen.
-1
+1 Das Obergericht kann die Vorarbeiten für die Einführung des Grundbuches und die Aufsicht über die
 
-Es ist befugt, diesen Beamten auch mit der unmittelbaren Aufsicht über die Hypothekarbehörden zu
+Anlage und Verwaltung der Grundbücher einem besondern Beamten – Grundbuchinspektor – übertragen.
+
+2 Es ist befugt, diesen Beamten auch mit der unmittelbaren Aufsicht über die Hypothekarbehörden zu
+
 betrauen, die nach Massgabe des kantonalen Einführungsgesetzes zum Zivilgesetzbuch 8 bis zur Einführung
 des Grundbuches Amtshandlungen mit grundbuchlicher Wirkung vorzunehmen haben.
-2
-
 § 11
 Die nicht im Privateigentum stehenden und die dem öffentlichen Gebrauche dienenden Grundstücke sind in
 das Grundbuch aufzunehmen.
 § 12
-Die öffentlich-rechtlichen Beschränkungen des Grundeigentums bestehen ohne Eintragung im Grundbuche.
 
+Die öffentlich-rechtlichen Beschränkungen des Grundeigentums bestehen ohne Eintragung im Grundbuche.
 Dagegen sind sie auf Verlangen der zuständigen Behörden im Grundbuche anzumerken.
 § 13
 Unter der alten Rechtsordnung entstandene dingliche Rechte, die nach Grundbuchrecht nicht mehr begründet
 werden können, wie Stockwerkeigentum, Eigentum an Bäumen auf fremdem Boden und dergl., sind
 während des Bereinigungsverfahrens in eine nach Grundbuchrecht eintragsfähige Form überzuführen.
 § 14
-1
+1 Die Einzinsereien und die überlangenden Pfandrechte sind während des Bereinigungsverfahrens abzulösen.
 
-Die Einzinsereien und die überlangenden Pfandrechte sind während des Bereinigungsverfahrens abzulösen.
-
-2
-
-Das Nähere über die Ablösung und die Mitwirkung der Einzinserkasse regelt ein Dekret des Grossen Rates.
+2 Das Nähere über die Ablösung und die Mitwirkung der Einzinserkasse regelt ein Dekret des Grossen Rates.
 
 § 15
-Der Bereinigungsbeamte kann die Umwandlung bestehender Pfandtitel des alten Rechtes in Pfandtitel des
-Zivilgesetzbuches verfügen, wenn die Verhältnisse es erfordern.
-1
+1 Der Bereinigungsbeamte kann die Umwandlung bestehender Pfandtitel des alten Rechtes in Pfandtitel des
 
-Ebenso ist er berechtigt, eine Neuausfertigung bestehender Pfandtitel des Zivilgesetzbuches zu verfügen,
+Zivilgesetzbuches verfügen, wenn die Verhältnisse es erfordern.
+
+2 Ebenso ist er berechtigt, eine Neuausfertigung bestehender Pfandtitel des Zivilgesetzbuches zu verfügen,
+
 wenn die Titel mit den grundbuchlichen Eintragungen nicht mehr übereinstimmen und eine Berichtigung im
 Titel selbst nicht möglich ist.
-2
 
-Das Obergericht ordnet das Verfahren und setzt die Gebühren fest für die Umwandlung alt-rechtlicher Titel
+3 Das Obergericht ordnet das Verfahren und setzt die Gebühren fest für die Umwandlung alt-rechtlicher Titel
+
 und die Neuausfertigung bestehender Titel des Zivilgesetzbuches.
-3
-
 § 16
-Die alten Reallasten, wie Grundzinsen und Zehnten, sind, soweit sie nicht infolge ihrer Bedeutung als
+1 Die alten Reallasten, wie Grundzinsen und Zehnten, sind, soweit sie nicht infolge ihrer Bedeutung als
+
 Grundlasten in das Grundbuch aufgenommen werden, im Bereinigungsverfahren abzulösen.
-1
 
-Ablösungskapitalien, mit denen Gegenverpflichtungen verbunden sind, müssen in bisheriger Weise
+2 Ablösungskapitalien, mit denen Gegenverpflichtungen verbunden sind, müssen in bisheriger Weise
+
 sichergestellt werden.
-2
-
 § 17
 Gegen die vom Bereinigungsbeamten nach Massgabe der §§ 13, 15 und 16 getroffenen Verfügungen kann
 binnen einer Frist von 10 Tagen seit der schriftlichen Mitteilung bei der Justizkommission des Obergerichtes
@@ -145,19 +127,18 @@ Die Prioritätsgülten sind inskünftig unter die Pfandrechte einzustellen, sofe
 nicht abbezahlt und gelöscht werden.
 § 19
 Der Staat und die Gemeinden leisten an die Kosten, die bei der Ablösung der Einzinsereien und der alten
+
 Reallasten sowie bei der in § 15 vorgesehenen Umwandlung oder Neuausfertigung von Pfandtiteln entstehen,
 die gleichen Beiträge wie an die Kosten der Bereinigung der dinglichen Rechte überhaupt.
-
 § 20
-Die Kosten der Bereinigung der dinglichen Rechte und der Einführung des Grundbuches sind, soweit damit
-die Grundeigentümer belastet werden, vom Gemeinderate, spätestens nachdem das Grundbuch für die
-Gemeinde in Kraft gesetzt ist, einzuziehen.
-1
+1 Die Kosten der Bereinigung der dinglichen Rechte und der Einführung des Grundbuches sind, soweit damit
 
-Für die Betreffnisse der Grundeigentümer besteht zugunsten der Gemeinde ein gesetzliches
+die Grundeigentümer belastet werden, von der Gemeinde, spätestens nachdem das Grundbuch für die
+Gemeinde in Kraft gesetzt ist, einzuziehen. 8a
+
+2 Für die Betreffnisse der Grundeigentümer besteht zugunsten der Gemeinde ein gesetzliches
+
 Grundpfandrecht ohne Eintragung auf die Dauer von zwei Jahren seit Verfall.
-2
-
 § 21 9
 Das Obergericht erlässt durch Verordnung nähere Vorschriften über
 a. das Verfahren für die Einführung des Grundbuchs, die Bereinigung der dinglichen Rechte sowie die
@@ -170,99 +151,89 @@ Grundbuchs.
 Der Grundbuchinspektor und die Grundbuchverwalter beziehen eine durch Dekret des Grossen Rates
 festzusetzende Besoldung.
 § 23 10
-1
+1 Die Grundbuchämter beziehen für ihre grundbuchlichen Verrichtungen Gebühren.
 
-Die Grundbuchämter beziehen für ihre grundbuchlichen Verrichtungen Gebühren.
+2 Die Gebühren gemäss den Abs. 3, 4 und 5 haben den Charakter einer Gemengsteuer. Im übrigen sind es
 
-Die Gebühren gemäss den Abs. 3, 4 und 5 haben den Charakter einer Gemengsteuer. Im übrigen sind es
 eigentliche Gebühren.
-2
 
-Für die Eintragung von Eigentum und Grundpfandrechten an Grundstücken beträgt die Gebühr je zwei
+3 Für die Eintragung von Eigentum und Grundpfandrechten an Grundstücken beträgt die Gebühr je zwei
+
 Promille der Vertragssumme beziehungsweise der Pfandsumme. Sie berechnet sich nach dem Katasterwert,
 wenn die Vertragssumme niedriger oder nicht angegeben ist.
-3
 
-Wird Eigentum zu Lebzeiten durch Ehe- oder Erbvertrag oder durch Veräusserung an den Ehegatten, an den
-eingetragenen Partner oder an Verwandte in auf und absteigender Linie übertragen, beträgt die Gebühr die
-Hälfte des Ansatzes gemäss Absatz 3. Wechselt das Eigentum infolge Erbgangs, beträgt die Gebühr ein
+4 Wird Eigentum zu Lebzeiten durch Ehe- oder Erbvertrag oder durch Veräusserung an den Ehegatten, an
+
+den eingetragenen Partner oder an Verwandte in auf und absteigender Linie übertragen, beträgt die Gebühr
+die Hälfte des Ansatzes gemäss Absatz 3. Wechselt das Eigentum infolge Erbgangs, beträgt die Gebühr ein
 Promille des Katasterwertes, höchstens aber 5000 Franken. 10a
-4
 
-Für die Eintragung einer Wasserrechtskonzession oder eines Bergwerks beträgt die Gebühr 100 bis 1 0000
+5 Für die Eintragung einer Wasserrechtskonzession oder eines Bergwerks beträgt die Gebühr 100 bis 1 0000
+
 Franken.
-5
 
-Für die übrigen Verrichtungen setzt der Regierungsrat unter Würdigung der rechtlichen und wirtschaftlichen
-Bedeutung des Vorgangs die Gebühren in einer Verordnung fest.
-6
+6 Für die übrigen Verrichtungen setzt der Regierungsrat unter Würdigung der rechtlichen und
 
-Das Grundbuchamt ist berechtigt, vor der Eintragung Bezahlung oder Sicherstellung der Gebühren und
+wirtschaftlichen Bedeutung des Vorgangs die Gebühren in einer Verordnung fest.
+
+7 Das Grundbuchamt ist berechtigt, vor der Eintragung Bezahlung oder Sicherstellung der Gebühren und
+
 Auslagen zu verlangen. 11
-7
 
-8
-
-Für die Gebühren und Auslagen haften die Parteien solidarisch. 11
+8 Für die Gebühren und Auslagen haften die Parteien solidarisch. 11
 
 § 23a 12
-Für die Gebühren und Auslagen besteht ein den übrigen Pfandrechten im Rang vorgehendes gesetzliches
-Pfandrecht für die Dauer von zwei Jahren seit Fälligkeit.
-1
+1 Für die Gebühren und Auslagen besteht ein den übrigen Pfandrechten im Rang vorgehendes gesetzliches
 
-Wer ein konkretes Kaufinteresse an einem Grundstück nachweist, kann vom Grundbuchamt Auskunft über
+Pfandrecht für die Dauer von zwei Jahren seit Fälligkeit.
+
+2 Wer ein konkretes Kaufinteresse an einem Grundstück nachweist, kann vom Grundbuchamt Auskunft über
+
 den Bestand und die mutmassliche Höhe der auf dem Grundstück haftenden Pfandrechte für Gebühren und
 Auslagen verlangen.
-2
-
 § 24
 Die Grundbuchverwalter haben dem Staate Sicherheit im Betrage von 10000 bis 20000 Franken zu leisten,
 die im einzelnen Falle durch das Obergericht festzusetzen ist.
 § 25
-Die Amtsgerichtspräsidenten haben im Sinne von Art. 857 Abs. 2 des Zivilgesetzbuches 13 neben dem
+1 Die Amtsgerichtspräsidenten haben im Sinne von Art. 857 Abs. 2 des Zivilgesetzbuches 13 neben dem
+
 Grundbuchverwalter die Gülten und Schuldbriefe zu unterzeichnen.
-1
 
-Das Obergericht kann die vorübergehende oder dauernde Übertragung dieser Obliegenheit an ein anderes
+2 Das Obergericht kann die vorübergehende oder dauernde Übertragung dieser Obliegenheit an ein anderes
+
 Mitglied des Amtsgerichtes verfügen.
-2
-
 § 26 14
 § 27
 Absatz 1 15
 
-Dem Grundbuchverwalter ist die Besorgung von Nebengeschäften verboten, insbesondere auch der Handel
+2 Dem Grundbuchverwalter ist die Besorgung von Nebengeschäften verboten, insbesondere auch der Handel
+
 mit Liegenschaften, Grundpfandtiteln, grundversicherten Forderungen, Börsenpapieren sowie die
 Vermittlung des An- und Verkaufes von Grundstücken.
-2
-
 § 28
-Die Grundbuchämter sind verpflichtet, den Gemeinderatskanzleien 16 kostenlos die für die Durchführung
-der Verwaltungsaufgaben der Gemeindebehörden erforderlichen Mitteilungen über den Grundstückverkehr
-und die Grundbucheintragungen zu machen.
-1
+1 Die Grundbuchämter sind verpflichtet, den Gemeinden kostenlos die für die Durchführung ihrer
 
-2
+Verwaltungsaufgaben erforderlichen Mitteilungen über den Grundstückverkehr und die
+Grundbucheintragungen zu machen. 16
 
-Das Nähere bestimmt eine Verordnung des Regierungsrates.
+2 Das Nähere bestimmt eine Verordnung des Regierungsrates.
 
 § 29 17
 § 30 18
 § 31
-Das Obergericht ist die kantonale Aufsichtsbehörde für die Grundbuchämter, den Grundbuchinspektor und
-die Tätigkeit der öffentlichen Urkundspersonen im Grundstückverkehr.
-1
+1 Das Obergericht ist die kantonale Aufsichtsbehörde für die Grundbuchämter, den Grundbuchinspektor und
 
-Es erlässt die für den Vollzug der kantonalen Gesetzesbestimmungen über das Grundbuch erforderlichen
+die Tätigkeit der öffentlichen Urkundspersonen im Grundstückverkehr.
+
+2 Es erlässt die für den Vollzug der kantonalen Gesetzesbestimmungen über das Grundbuch erforderlichen
+
 Weisungen und Reglemente, beeidigt die Grundbuchverwalter und den Grundbuchinspektor und verfügt die
 in Art. 957 des Zivilgesetzbuches 19 vorgesehenen Ordnungsstrafen.
-2
 
-Ebenso regelt es auf dem Verordnungswege die Übertragung des Eigentums an kleinen Grundstücken und
+3 Ebenso regelt es auf dem Verordnungswege die Übertragung des Eigentums an kleinen Grundstücken und
+
 setzt die Gebühren fest für die öffentliche Beurkundung und die grundbuchliche Behandlung dieser
 Eigentumsübertragungen.
-3
-
 § 32 20
 § 33 21
 § 34
@@ -280,7 +251,6 @@ Volksabstimmung – zur Vollziehung mitzuteilen und urschriftlich in das Staatsa
 Luzern, 14. Juli 1930
 
 Namens des Grossen Rates
-
 Der Präsident: J. Wismer
 Die Sekretäre: Jos. Theiler, J. Wüest
 
@@ -293,6 +263,7 @@ Die Sekretäre: Jos. Theiler, J. Wüest
 6 Aufgehoben durch Änderung vom 25. Januar 1965, in Kraft seit dem 1. April 1965 (G XVI 617).
 7 Fassung gemäss Änderung vom 25. Januar 1965, in Kraft seit dem 1. April 1965 (G XVI 617).
 8 SRL Nr. 200
+8a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 9 Fassung gemäss Änderung vom 17. September 1996, in Kraft seit dem 1. Januar 1997 (G 1996 287). Vom Bund genehmigt am 2. Juni
 1998.
 10 Fassung gemäss Änderung vom 2. Dezember 1991, in Kraft seit dem 1. April 1992 (G 1992 34).
@@ -303,8 +274,7 @@ eingefügt.
 13 SR 210
 14 Aufgehoben durch Beurkundungsgesetz vom 18. September 1973, in Kraft seit dem 1. Januar 1974 (SRL Nr. 255).
 15 Aufgehoben durch G über die öffentlichen Beurkundungen vom 8. Mai 1944, in Kraft seit dem 1. Januar 1945 (G XIII 107).
-16 Gemäss Gemeindegesetz vom 9. Oktober 1962 (SRL Nr. 150) ist der Ausdruck «Gemeinderatskanzlei» überholt; neue Bezeichnung:
-«Gemeindekanzlei».
+16 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 17 Aufgehoben durch Änderung vom 14. Juni 1999, in Kraft seit dem 1. September 1999 (G 1999 245).
 18 Aufgehoben durch G über die Abänderung des G über die Stempelabgaben (Stempelgesetz) vom 10. April 1972, in Kraft seit dem 1. Juli
 1972 (G XVIII 162).
@@ -314,6 +284,7 @@ eingefügt.
 Kraft seit dem 1. Juli 1969 (SRL Nr. 260).
 22 G IX 186
 23 G X 461
+
 24 Dieses Gesetz wurde am 18. Juli 1930 im Kantonsblatt veröffentlicht (K 1930 740). Die Referendumsfrist lief am 27. August 1930
 unbenützt ab (K 1930 1125).
 
@@ -465,18 +436,23 @@ G 1999 245
 
 12.
 13.
+14.
 
 Personalgesetz
+Änderung
 Änderung
 
 26. 6. 01
 11. 9. 06
+19. 3. 07
 
 K 2001 1707
 K 2006 2196
+K 2007 740
 
 G 2002 305
 G 2006 316
+G 2007 108
 
 § 23
 §2
@@ -486,6 +462,7 @@ G 2006 316
 § 23a
 §2
 § 23
+§§ 20, 28
 
 geändert
 geändert
@@ -493,6 +470,7 @@ geändert
 aufgehoben
 geändert
 eingefügt
+geändert
 geändert
 geändert
 
