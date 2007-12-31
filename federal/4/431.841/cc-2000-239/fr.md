@@ -4,8 +4,8 @@ sr: "431.841"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/239"
 title: "Ordonnance du 31 mai 2000 sur le Registre fédéral des bâtiments et des logements"
 lang: "fr"
-version: "2007-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/239/20070801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-239-20070801-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/239/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-239-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ et des logements
 
 431.841
 
-du 31 mai 2000 (Etat le 1er août 2007)
+du 31 mai 2000 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 10, al. 3bis, de la loi fédérale du 9 octobre 1992 sur la statistique
@@ -622,15 +622,6 @@ h.20 l’Office vétérinaire fédéral: type A.21
 2 Conformément à l’art. 12, al. 1, les services publics suivants peuvent, pour exécu-
 
 ter des tâches que leur assigne la loi, être raccordés au RegBL et accéder aux données de ce dernier aux conditions définies dans l’annexe:
-
-18
-19
-20
-21
-22
-
-8
-
 a.
 
 les offices cantonaux et communaux de statistique: type F;
@@ -663,6 +654,17 @@ g.
 les offices cantonaux et communaux de la protection de l’environnement:
 type D;
 
+h.23 les offices cantonaux et communaux de l’agriculture: type D;
+
+18
+19
+20
+21
+22
+23
+
+8
+
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 Nouvelle teneur selon le ch. I de l’O du 22 juin 2005, en vigueur depuis le 1er août 2005
@@ -673,12 +675,13 @@ Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1e
 (RO 2004 3367).
 Nouvelle teneur selon le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
 (RO 2007 3399).
+Nouvelle teneur selon le ch. I de l’O du 22 juin 2005, en vigueur depuis le 1er août 2005
+(RO 2005 3381).
 
 Registre fédéral des bâtiments et des logements
 
 431.841
 
-h.23 les offices cantonaux et communaux de l’agriculture: type D;
 i.24 les assurances immobilières cantonales: type D.25
 3 L’étendue et les modalités de l’accès aux données sont déterminées en détail dans
 
@@ -728,7 +731,7 @@ La sécurité des données est régie par les dispositions de l’ordonnance du 
 1993 relative à la loi fédérale sur la protection des données27 et par l’ordonnance du
 10 juin 1991 concernant la protection des applications et des systèmes informatiques
 dans l’administration fédérale28.
-23
+
 24
 25
 26
@@ -736,8 +739,6 @@ dans l’administration fédérale28.
 27
 28
 
-Nouvelle teneur selon le ch. I de l’O du 22 juin 2005, en vigueur depuis le 1er août 2005
-(RO 2005 3381).
 Introduite par le ch. I de l’O du 22 juin 2005, en vigueur depuis le 1er août 2005
 (RO 2005 3381).
 Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er août 2004
@@ -769,23 +770,29 @@ L’ordonnance du 30 juin 1993 sur les émoluments pour les prestations de servi
 statistiques des unités administratives fédérales29 est modifiée comme suit:
 Art. 1, al. 2
 ...
-Art. 19
+Art. 1930
 
 Entrée en vigueur
 
-La présente ordonnance entre en vigueur le 1er juillet 2000.
+1 Sous réserve de l’al. 2, la présente ordonnance entre en vigueur le 1er juillet 2000.
+2 Les modifications du 21 novembre 2007 de l’art. 7, al. 1 et 2, entrent en vigueur le
+
+1er janvier 2010.
 
 29
+30
 
 10
 
 [RO 1993 2243, 1995 153 annexe 1 ch. 3, 2000 667, 2003 2197 art. 23].
+Nouvelle teneur selon le ch. 7 de l’annexe à l’O du 21 nov. 2007 sur l’harmonisation de
+registres, en vigueur depuis le 1er janv. 2008 (RS 431.021).
 
 431.841
 
 Registre fédéral des bâtiments et des logements
 
-Annexe30
+Annexe31
 (art. 12 et 15)
 
 Accès en ligne aux données du Registre fédéral des bâtiments
@@ -999,7 +1006,7 @@ X = accès en ligne
 L’accès en ligne pour l’exécution de tâches assignées par la loi est limité au territoire du canton
 concerné.
 
-30
+31
 
 Nouvelle teneur selon le ch. II de l’O du 22 juin 2005, en vigueur depuis le 1er août 2005
 (RO 2005 3381).

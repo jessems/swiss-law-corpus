@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/239"
 title: "Verordnung vom 31. Mai 2000 über das eidgenössische Gebäude- und Wohnungsregister"
 short: "GWR-VO"
 lang: "de"
-version: "2007-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/239/20070801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-239-20070801-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/239/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-239-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 
 431.841
 
-vom 31. Mai 2000 (Stand am 1. August 2007)
+vom 31. Mai 2000 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 10 Absatz 3bis des Bundesstatistikgesetzes vom
@@ -740,23 +740,29 @@ Art. 18
 Die Verordnung vom 30. Juni 199328 über die Gebühren für statistische Dienstleistungen von Verwaltungseinheiten des Bundes wird wie folgt geändert:
 Art. 1 Abs. 2
 ...
-Art. 19
+Art. 1929
 
 Inkrafttreten
 
-Diese Verordnung tritt am 1. Juli 2000 in Kraft.
+1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Juli 2000 in Kraft.
+2 Die Änderung vom 21. November 2007 von Artikel 7 Absätze 1 und 2 tritt am
+
+1. Januar 2010 in Kraft.
 
 28
+29
 
 10
 
 [AS 1993 2243, 1995 153 Anhang 1 Ziff. 3, 2000 667, 2003 2197 Art. 23].
+Fassung gemäss Anhang Ziff. 7 der Registerharmonisierungsverordnung vom 21. Nov.
+2007, in Kraft seit 1. Jan. 2008 (SR 431.021).
 
 431.841
 
 Eidgenössisches Gebäude- und Wohnungsregister
 
-Anhang29
+Anhang30
 (Art. 12 und 15)
 
 Online-Zugriff auf die Daten
@@ -975,7 +981,7 @@ X
 X = Online-Zugriff
 Der Online-Zugriff zum Vollzug gesetzlicher Aufgaben ist begrenzt auf das jeweilige
 Kantonsgebiet.
-29
+30
 
 Fassung gemäss Ziff. II der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005
 (AS 2005 3381).

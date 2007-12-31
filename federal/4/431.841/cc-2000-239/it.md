@@ -4,8 +4,8 @@ sr: "431.841"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/239"
 title: "Ordinanza del 31 maggio 2000 sul Registro federale degli edifici e delle abitazioni"
 lang: "it"
-version: "2007-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/239/20070801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-239-20070801-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/239/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-239-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sul Registro federale degli edifici e delle abitazioni
 
 431.841
 
-del 31 maggio 2000 (Stato 1° agosto 2007)
+del 31 maggio 2000 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 10 capoverso 3bis della legge federale del 9 ottobre 19921
@@ -750,23 +750,29 @@ L’ordinanza del 30 giugno 199344 sugli emolumenti per le prestazioni di serviz
 statistici delle unità amministrative della Confederazione è modificata come segue:
 Art. 1 cpv. 2
 ...
-Art. 19
+Art. 1945
 
 Entrata in vigore
 
-La presente ordinanza entra in vigore il 1° luglio 2000.
+1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° luglio 2000.
+2 La modifica del 21 novembre 2007 dell’articolo 7 capoversi 1 e 2 entra in vigore il
+
+1° gennaio 2010.
 
 44
+45
 
 10
 
 [RU 1993 2243, 1995 153 all .1 n. 3, 2000 667. RU 2003 2197 art. 23].
+Nuovo testo giusta il n. 7 dell’all. all’O del 21 nov. 2007 sull’armonizzazione dei registri,
+in vigore dal 1° gen. 2008 (RS 431.021).
 
 431.841
 
 Registro federale degli edifici e delle abitazioni
 
-Allegato45
+Allegato46
 (art. 12 e 15)
 
 Accesso in linea ai dati del Registro federale degli edifici
@@ -987,7 +993,7 @@ X
 – = accesso in linea impossibile
 X = accesso in linea
 L’accesso in linea per l’esecuzione di compiti legali è limitato al rispettivo territorio cantonale.
-45
+46
 
 Nuovo testo giusta il n. II dell’O del 22 giu. 2005, in vigore dal 1° ago. 2005
 (RU 2005 3381).
