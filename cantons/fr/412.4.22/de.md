@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.4.22"
 title: "Reglement über das Mittelschuldiplom der Kantonalen Diplommittelschule"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/25238/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/25239/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5605"
 format: "pdf"
 ---
@@ -52,9 +52,10 @@ Mittelschuldiplom der KDMS – R
 Nach Abschluss jeder Prüfungssession erstattet der Präsident der
 Prüfungskommission der Direktion Bericht über den Verlauf der
 Prüfungen.
+
 Art. 3
 Mitglieder der Prüfungskommission, Prüfungsausschuss
-1 Bei der Zusammensetzung der Prüfungskommission sind folgende
+Bei der Zusammensetzung der Prüfungskommission sind folgende
 Regeln zu beachten:
 a) der Direktor, die Abteilungsverantwortlichen und der Sekretär sind von
 Amtes wegen Mitglieder der Prüfungskommission der Schule;
@@ -77,9 +78,14 @@ Sekretär
 bilden
 den
 Prüfungsausschuss.
+1
+
 Art. 4
+
 Ausstand
+
 1 Ist ein Examinator oder ein Experte mit dem Kandidaten in gerader Linie
+
 in allen Graden oder in der Seitenlinie bis zum sechsten Grad
 einschliesslich verwandt oder verschwägert, so hat er in den Ausstand zu
 treten; wenn ernsthafte Gründe an der Unparteilichkeit eines Examinators
@@ -163,18 +169,20 @@ ausserordentlichen Prüfungen beantragen.
 IV. Diplomprüfungen
 Art. 11
 Prüfungsarten
-1 Die Abschlussprüfungen bestehen aus schriftlichen und mündlichen
+Die Abschlussprüfungen bestehen aus schriftlichen und mündlichen
 Prüfungen.
 2 Sie erstrecken sich im wesentlichen auf den Stoff der zwei letzten
 Schuljahre.
-3 Für die Wahlfächer (Art. 13 Bst. d und Art. 17 Bst. d und e) erstreckt
-sich die Prüfung:
+3 Für die Wahlfächer (Art. 13 Bst. d und Art. 17 Bst. d und e) erstreckt sich
+die Prüfung:
 – für ein Fach mit zwei Wochenstunden: auf den Stoff des dritten
 Schuljahres oder eine Auswahl gleichwertiger Kapitel;
 – für ein Fach mit einer Wochenstunde: auf den Stoff der zwei letzten
 Schuljahre oder eine Auswahl gleichwertiger Kapitel.
 4 Nach Absprache mit den Fachlehrern bestimmt der Prüfungsausschuss,
 welche Hilfswerke und Arbeitsmittel für die Prüfungen erlaubt sind.
+1
+
 Art. 12
 Organisation
 Der Präsident der Prüfungskommission trifft im Einvernehmen mit der
@@ -221,8 +229,11 @@ Im Falle von Betrug an einer schriftlichen Prüfung wird der Kandidat
 durch den Präsidenten der Prüfungskommission von den weiteren
 Prüfungen ausgeschlossen.
 Art. 16
+
 Korrektur
+
 1 Jede Arbeit wird von zwei Mitgliedern der Prüfungskommission (dem
+
 Examinator und dem Experten) korrigiert; sie legen die Note fest, die der
 Kandidat verdient hat.
 5
@@ -247,11 +258,8 @@ c) Mathematik;
 d) ein Fach zu wählen aus Physik oder Chemie;
 e) ein Fach zu wählen aus Menschenkunde oder Biologie.
 Art. 18
-
 Prüfungsfragen
-
 1 Die Fragen werden vom Examinator, der für die Befragung zuständig ist,
-
 ausgearbeitet und im voraus auf Zettel geschrieben, die vom Kandidaten
 ausgelost werden. Vorgängig sind die Fragen mit den Fachexperten zu
 besprechen.
@@ -389,11 +397,8 @@ Die Noten werden nach folgender Skala erteilt:
 2 = schlecht
 1 = sehr schlecht
 Art. 28
-
 Noten, Durchschnitte, Bruchteile
-
 1 Die Jahresnote ist der Durchschnitt aller Noten des betreffenden Jahres,
-
 welches Bewertungsverfahren man auch anwenden mag.
 
 9
@@ -437,8 +442,11 @@ b) In der Gesamtheit aller für den Diplomdurchschnitt zählenden Noten:
 – dürfen die ungenügenden Noten zusammen höchstens einen Wert
 von 3 Punkten unter 4,0 ausmachen.
 Art. 31
+
 Mitteilung der Ergebnisse
+
 1 Nach Abschluss der Prüfungen erstellt und unterzeichnet der Präsident
+
 der Prüfungskommission für jeden Kandidaten eine Zusammenstellung
 seiner Noten. Die Übergabe dieses Protokolls an den Kandidaten gilt als
 Mitteilung des Ergebnisses.
@@ -455,12 +463,14 @@ bekanntgegeben werden.
 VI. Wiederholung der Diplomprüfungen
 Art. 32
 Wiederholungsbedingungen
-1 Hat ein Kandidat die Abschlussprüfungen gemäss Artikel 30 nicht
+Hat ein Kandidat die Abschlussprüfungen gemäss Artikel 30 nicht
 bestanden, so kann er zu einer zweiten Prüfung nur zugelassen werden,
 wenn er das letzte Schuljahr in allen Fächern wiederholt hat.
 2 Ein Kandidat kann sich den Prüfungen nicht mehr als zweimal stellen.
 3 Der Rückzug ohne triftigen Grund während der Prüfungen oder der
 Ausschluss wegen Betrugs gelten als Misserfolg.
+1
+
 VII. Rechtsmittel
 Art. 33
 Einsprache
@@ -480,7 +490,7 @@ Beschwerde
 Gegen den Einspracheentscheid des Prüfungsausschusses kann innert zehn
 Tagen ab Mitteilung bei der Direktion Beschwerde eingereicht werden. Die
 Direktion entscheidet unter Vorbehalt der Beschwerde an das
-Verwaltungsgericht.
+Kantonsgericht.
 
 11
 
