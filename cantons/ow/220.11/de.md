@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "220.11"
 title: "Verordnung über die Einführung des Bundesgesetzes über das Obligationenrecht"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/68826/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/68827/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13441"
 format: "pdf"
 ---
@@ -74,8 +74,7 @@ erst nach schriftlicher Ermächtigung durch das kantonale Handelsregisteramt erf
 
 Art. 3 und 45
 
-Verordnung über die Einführung des Bundesgesetzes
-über das Obligationenrecht
+Verordnung über die Einführung des BG über das Obligationenrecht
 
 220.11
 
@@ -156,8 +155,8 @@ Art. 9
 Die Anordnung von Massnahmen und der Erlass von Verfügungen auf
 einseitigen Antrag, die im Obligationenrecht vorgesehen sind, erfolgen,
 
-Verordnung über die Einführung des Bundesgesetzes
-über das Obligationenrecht
+Verordnung über die Einführung des BG über das Obligationenrecht
+
 soweit diese Verordnung
 Kantonsgerichtspräsidenten.
 2
@@ -173,12 +172,12 @@ insbesondere
 
 anderes
 
-220.11
-
 bestimmt,
 
 folgende
 der
+
+220.11
 
 durch
 
@@ -311,8 +310,7 @@ für
 
 die
 
-Verordnung über die Einführung des Bundesgesetzes
-über das Obligationenrecht
+Verordnung über die Einführung des BG über das Obligationenrecht
 
 220.11
 
@@ -411,8 +409,7 @@ der
 Dem Rekurs kommt keine aufschiebende Wirkung zu, sofern sie von der
 Rekursbehörde nicht ausdrücklich verfügt wird.
 
-Verordnung über die Einführung des Bundesgesetzes
-über das Obligationenrecht
+Verordnung über die Einführung des BG über das Obligationenrecht
 
 220.11
 
@@ -503,8 +500,7 @@ unverzüglich bei der Obwaldner Kantonalbank anzulegen bzw. ihr zur
 Aufbewahrung zu übergeben. Die aus dieser Anlage erwachsenden Zinse
 sind dem Hinterleger gutzuschreiben.
 
-Verordnung über die Einführung des Bundesgesetzes
-über das Obligationenrecht
+Verordnung über die Einführung des BG über das Obligationenrecht
 
 220.11
 
@@ -565,8 +561,7 @@ Der Regierungsrat bestimmt den Registerführer und einen Stellvertreter.18
 
 Die Geschäftsführung des Handelsregisteramtes wird dem Volkswirtschaftsdepartement unterstellt.19
 
-Verordnung über die Einführung des Bundesgesetzes
-über das Obligationenrecht
+Verordnung über die Einführung des BG über das Obligationenrecht
 
 220.11
 
@@ -585,8 +580,7 @@ Er hat für getreue Pflichterfüllung beim Landammannamt das Handgelübde
 abzulegen.
 Art. 26
 Die Ausstandsverhältnisse der Mitglieder der Aufsichtsbehörde und des
-Registerführers regeln sich nach den Vorschriften für Urkundspersonen
-(Art. 11 Beurkundungsgesetz20). 21
+Registerführers regeln sich nach dem Gesetz über die Gerichtsorganisation20. 21
 Art. 27
 Der Handelsregisterführer hat sich nach Weisung der Aufsichtsbehörde an
 bestimmten Werktagen und Stunden dem Publikum zur Verfügung zu
@@ -626,8 +620,7 @@ Wird die Führung des Registers einem kantonalen Kanzleibeamten
 zuhanden der kantonalen Finanzdirektion bzw. Bundeskasse genaue
 Rechnung zu führen.
 
-Verordnung über die Einführung des Bundesgesetzes
-über das Obligationenrecht
+Verordnung über die Einführung des BG über das Obligationenrecht
 
 220.11
 
@@ -680,10 +673,12 @@ Handelsregister vom 23. Wintermonat 188232.
 Art. 41
 Diese Verordnung tritt mit der Genehmigung durch den Bundesrat in Kraft.33
 
-Verordnung über die Einführung des Bundesgesetzes
-über das Obligationenrecht
-
 1
+
+LB VII, 261; geändert durch die Gebührenordnung für die Staatsverwaltung vom
+26. Januar 1979, in Kraft seit 1. April 1979 (LB XVII, 8), die Verordnung über die
+
+Verordnung über die Einführung des BG über das Obligationenrecht
 
 2
 3
@@ -720,17 +715,16 @@ Verordnung über die Einführung des Bundesgesetzes
 
 220.11
 
-LB VII, 261; geändert durch die Gebührenordnung für die Staatsverwaltung vom
-26. Januar 1979, in Kraft seit 1. April 1979 (LB XVII, 8), die Verordnung über die
 Beurkundungs-, Grundbuch- und Schatzungsgebühren vom 29. Februar 1980, in Kraft
 seit 1. Januar 1981 (LB XVII, 232), die Verordnung über die öffentliche Beurkundung
 (Beurkundungsverordnung) vom 19. Dezember 1980, in Kraft seit 1. März 1981
 (LB XVII, 313), die Versteigerungsverordnung vom 4. September 1987, in Kraft seit
 1. Januar 1988 (LB XX, 63), den Nachtrag zur Verordnung über den Zivilprozess
 (Zivilprozessordnung) vom 22. November 1996, in Kraft seit 15. Februar 1997
-(LB XXIV, 150), und das Gesetz über die Bereinigung der amtlichen
-Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August
-2007 (ABl 2007, 420)
+(LB XXIV, 150), das Gesetz über die Bereinigung der amtlichen Gesetzessammlung
+(Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (ABl 2007,
+420), und das Einführungsgesetz zum Partnerschaftsgesetz vom 25. Oktober 2007, in
+Kraft seit 1. Januar 2008 (ABl 2007, 1755)
 SR 220
 SR 210
 SR 220
@@ -751,8 +745,9 @@ SR 221.213.2
 Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 9.)
 Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 9.)
 Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 9.)
-GDB 210.3
-Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 9.)
+GDB 134.1
+Geändert durch EG zum Partnerschaftsgesetz vom 25. Oktober 2007 (Anhang,
+Ziff. II. 5.)
 Aufgehoben durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 9.)
 GDB 134.15
 Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 9.)
