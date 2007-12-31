@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "A 4 05.01"
 title: "Règlement d'application de la loi sur la nationalité genevoise"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/172794/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/172796/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31177"
 format: "pdf"
 ---
 
 Règlement d'application de la loi sur la nationalité
 genevoise
+(RNat)
 
 A 4 05.01
 
@@ -25,7 +26,7 @@ arrête :
 Chapitre I Autorités compétentes
 Art. 1 (9) Département des institutions
 1 Le département des institutions (ci-après : département) est chargé de l'application de la loi sur la nationalité genevoise, du 13 mars 1992 (ci-après : loi), sous réserve des
-attributions conférées à la Chancellerie d'Etat.
+attributions conférées à la chancellerie d'Etat.
 2 Le département délègue cette tâche au service cantonal des naturalisations (ci-après : service) sous réserve des attributions conférées à la direction cantonale de l'état civil.
 Art. 2 (9) Autres autorités
 1 Le service des passeports et de la nationalité est l'autorité compétente pour :
@@ -33,7 +34,7 @@ a) déterminer la nationalité genevoise d'une personne;
 b) tenir le registre des citoyens genevois;
 c) enregistrer les cas d'acquisition et de perte de la nationalité genevoise intervenant par seul effet de la loi;
 d) délivrer les certificats de nationalité portant la preuve de l'acquisition de l'origine genevoise.
-2 La Chancellerie d'Etat règle la procédure de la prestation de serment des nouveaux citoyens majeurs.
+2 La chancellerie d'Etat règle la procédure de la prestation de serment des nouveaux citoyens majeurs.
 Art. 3 (9) Direction cantonale de l'état civil
 La direction cantonale de l'état civil est chargée :
 a) de traiter la requête en réintégration d'un Genevois dans son droit de cité;
@@ -74,14 +75,14 @@ c) le candidat ou les candidats sont au bénéfice d'un titre de séjour ou d'é
 d) le séjour en Suisse du candidat n'a pas subi d'interruption de fait de plus de 6 mois.
 3 Le candidat accomplissant des études doit les effectuer sur le territoire de la Confédération.
 4 Dès le dépôt de la requête, le département soumet le dossier aux diverses instances chargées de se prononcer sur la naturalisation.
-Art. 12(6) Taxes
+Art. 12(10) Taxes
 1 Le département perçoit, au moment du dépôt de la requête, une taxe ordinaire destinée à couvrir les frais de procédure de :
-a) 660 F pour l'étranger de plus de 25 ans; (9)
-b) 360 F pour l'étranger de moins de 25 ans. (9)
-2 La taxe ordinaire est doublée pour l'étranger dont l'ensemble des revenus bruts annuels, sous déduction des cotisations AVS, AI, chômage, de la caisse de pension, du troisième
-pilier, des pensions alimentaires envers un ex-conjoint et/ou des enfants, sont compris entre 40 001 F et 80 000 F.
-3 La taxe est triplée, sous les mêmes déductions, pour des revenus bruts annuels compris entre 80 001 F et 120 000 F.
-4 La taxe est quadruplée, sous les mêmes déductions, au-delà de revenus bruts annuels de 120 001 F.
+a) 920 F pour l'étranger de plus de 25 ans;
+b) 500 F pour l'étranger de moins de 25 ans.
+2 La taxe ordinaire est doublée pour l'étranger dont le revenu déterminant, au sens de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 19 mai 2005, est
+compris entre 40 001 F et 80 000 F.
+3 La taxe est triplée lorsque le revenu déterminant est compris entre 80 001 F et 120 000 F.
+4 La taxe est quadruplée au-delà d'un revenu déterminant de 120 001 F.
 Art. 13 Procédure
 1 Le département procède à l'enquête prescrite par la loi. Il adresse ensuite le dossier à l'autorité fédérale, avec le préavis cantonal.
 2 Si le préavis cantonal est favorable, le département adresse le rapport d'enquête, à titre confidentiel, au conseil administratif ou au maire de la commune choisie :
@@ -91,8 +92,8 @@ b) si le candidat est âgé de plus de 25 ans, le conseil administratif ou le ma
 4 Une procédure engagée conformément à l'article 15 de la loi est valable tant que le candidat n'est pas entré dans sa 28 e année, à moins que la prolongation de la procédure ne lui
 soit pas imputable.
 5 La procédure peut être suspendue à l'échéance du titre de séjour ou d'établissement jusqu'à son renouvellement.
-Art. 14 Classement de la procédure
 
+Art. 14 Classement de la procédure
 1 Une procédure est classée, soit à la demande du candidat, soit par décision du département, si la requête est déclarée irrecevable ou si elle a été suspendue pendant plus de 3 ans.
 2 Elle ne peut être réengagée que si le candidat dépose une nouvelle requête.
 Art. 15 Enquête
@@ -174,7 +175,6 @@ Art. 31 Autorité compétente
 Le Conseil d'Etat est compétent pour annuler et retirer la nationalité genevoise.
 
 Section 4 Annulation et retrait par décision de l'autorité fédérale
-
 Art. 32 Autorité compétente
 Le Département fédéral de justice et police est compétent pour annuler et retirer la nationalité suisse et, d'entente avec le Conseil d'Etat, la nationalité genevoise.
 
@@ -236,6 +236,10 @@ Entrée en vigueur
 01.01.2007
 01.01.2007
 
+17.12.2007
+
+01.01.2008
+
 Modifications :
 1. n.t. : 33/c
 2. n.t. : dénomination du département (1/1,
@@ -249,5 +253,4 @@ Modifications :
 9. n. : 33/e;
 n.t. : 1, 2, 3, 5 (note), 5/3, 12/1a, 12/1b, 33/d;
 a. : 7, 8, 9
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+10. n.t. : 12
