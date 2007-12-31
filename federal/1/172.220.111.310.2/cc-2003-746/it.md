@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/746"
 title: "Ordinanza del DDPS del 9 dicembre 2003 concernente il personale militare (OPers mil)"
 short: "OPers mil"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/746/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-746-20070101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/746/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-746-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente il personale militare
 172.220.111.310.2
 
 (OPers mil)
-del 9 dicembre 2003 (Stato 19 dicembre 2006)
+del 9 dicembre 2003 (Stato 1° gennaio 2008)
 
 Il Dipartimento federale della difesa, della protezione della popolazione
 e dello sport (DDPS),
@@ -134,16 +134,16 @@ e.
 
 hanno ottenuto buone qualificazioni nei servizi militari precedenti;
 
-f.
-
-godono di una reputazione incensurabile;
-
 Nuovo testo giusta il n. I dell’O del DDPS del 12 dic. 2006 (RU 2006 5273).
 RS 412.10
 
 Personale militare
 
 172.220.111.310.2
+
+f.
+
+godono di una reputazione incensurabile;
 
 g.
 
@@ -210,19 +210,14 @@ Condizioni per l’assunzione dei sottufficiali di professione
 
 essere assunte come sottufficiali di professione a partire dall’inizio
 dell’istruzione di base le persone che:
+a.
 
 6
 7
 8
 
-a.
-
 dispongono di un certificato di capacità relativo a un tirocinio della durata di
 almeno tre anni conformemente alla LFPr8 o almeno di un diploma equivalente di una scuola riconosciuta dallo Stato;
-
-b.
-
-possiedono conoscenze di una seconda lingua nazionale;
 
 RS 512.271
 RS 412.10
@@ -231,13 +226,21 @@ RS 412.10
 3
 
 172.220.111.310.2
-c.
 
 Personale federale
 
+b.
+
+possiedono conoscenze di una seconda lingua nazionale;
+
+c.
+
 hanno superato l’esame d’idoneità per sottufficiali di professione;
 
-d.9 rivestono un grado di sottufficiale;
+d.9
+
+rivestono un grado di sottufficiale;
+
 e.
 
 hanno ottenuto buone qualificazioni nei servizi militari precedenti;
@@ -300,6 +303,7 @@ possiedono la licenza di condurre della categoria B.
 Sezione 3: Soldati di professione
 Art. 9
 Possono essere assunte come soldati di professione le persone che:
+a.
 
 9
 10
@@ -307,14 +311,8 @@ Possono essere assunte come soldati di professione le persone che:
 
 4
 
-a.
-
 dispongono di un certificato di capacità relativo a un tirocinio della durata di
 almeno tre anni conformemente alla LFPr11 o almeno di un diploma equivalente di una scuola riconosciuta dallo Stato;
-
-b.
-
-hanno superato l’esame d’idoneità per soldati di professione delle formazioni di professionisti;
 
 Nuovo testo giusta il n. I dell’O del DDPS del 12 dic. 2006 (RU 2006 5273).
 RS 412.10
@@ -322,7 +320,11 @@ RS 412.10
 
 Personale militare
 
+b.
+
 172.220.111.310.2
+
+hanno superato l’esame d’idoneità per soldati di professione delle formazioni di professionisti;
 
 c.
 
@@ -379,17 +381,12 @@ i fotografi di bordo di professione, comprende il corso di studi di bachelor per
 dell’Accademia militare del PF di Zurigo conformemente all’ordinanza del
 24 settembre 200412 concernente l’Accademia militare presso il Politecnico federale
 di Zurigo. In casi eccezionali debitamente motivati, il capo dell’esercito può derogare a questa regola.13
-2 L’istruzione di base dei piloti militari di professione, degli operatori di bordo di
-
-professione, degli operatori FLIR di professione e dei fotografi di bordo di professione è disciplinata nell’OSVM14.
 
 12
 13
-14
 
 RS 414.131.1
 Nuovo testo giusta il n. I dell’O del DDPS del 12 dic. 2006 (RU 2006 5273).
-RS 512.271
 
 5
 
@@ -397,6 +394,9 @@ RS 512.271
 
 Personale federale
 
+2 L’istruzione di base dei piloti militari di professione, degli operatori di bordo di
+
+professione, degli operatori FLIR di professione e dei fotografi di bordo di professione è disciplinata nell’OSVM14.
 3 L’istruzione di base dei sottufficiali di professione consiste nel corso d’istruzione
 
 di base conformemente all’ordinanza del 9 dicembre 199615 concernente la Scuola
@@ -438,24 +438,27 @@ Gruppi d’impiego
 gli operatori di bordo di professione, gli operatori FLIR di professione e i fotografi
 di bordo di professione, nonché le funzioni dei sottufficiali di professione sono
 suddivise in gruppi d’impiego.
-2 La valutazione delle funzioni e la loro assegnazione a un gruppo d’impiego sono
 
-disciplinate nelle prescrizioni concernenti la valutazione.
-3 Questa disposizione non si applica agli aspiranti.
-
+14
 15
 16
 
 6
 
+RS 512.271
 [RU 1997 553. RU 2005 2505 art. 11]. Vedi ora l’O del DDPS del 23 giu. 2005 concernente la Scuola per sottufficiali di professione dell’esercito (RS 512.413).
 Introdotto dal n. I dell’O del DDPS del 5 lug. 2005 (RU 2005 2693).
 
 Personale militare
 
-Art. 14
-
 172.220.111.310.2
+
+2 La valutazione delle funzioni e la loro assegnazione a un gruppo d’impiego sono
+
+disciplinate nelle prescrizioni concernenti la valutazione.
+3 Questa disposizione non si applica agli aspiranti.
+
+Art. 14
 
 Perfezionamento
 
@@ -502,11 +505,7 @@ funzione è esercitata di regola durante almeno tre anni.
 2 Agli ufficiali e ai sottufficiali di professione è assegnato un nuovo luogo di lavoro
 se presumibilmente vi svolgeranno la loro funzione per più di un anno. L’assegnazione è comunicata per scritto sei mesi prima dell’entrata in servizio nel nuovo
 luogo di lavoro.
-3 Agli ufficiali e ai sottufficiali di professione sono assegnati per principio posti
 
-militari. È determinante il piano dei posti in organico approvato dal capo
-dell’esercito. Gli ufficiali e i sottufficiali di professione che occupano un posto non
-militare perdono lo statuto di ufficiale o di sottufficiale di professione dopo tre anni.
 17
 18
 19
@@ -521,6 +520,11 @@ Nuovo testo giusta il n. I dell’O del DDPS del 12 dic. 2006 (RU 2006 5273).
 
 Personale federale
 
+3 Agli ufficiali e ai sottufficiali di professione sono assegnati per principio posti
+
+militari. È determinante il piano dei posti in organico approvato dal capo
+dell’esercito. Gli ufficiali e i sottufficiali di professione che occupano un posto non
+militare perdono lo statuto di ufficiale o di sottufficiale di professione dopo tre anni.
 4 I trasferimenti di ufficiali e di sottufficiali di professione nel quadro di un lavoro di
 
 progetto approvato dal capo dell’esercito o di un perfezionamento professionale non
@@ -566,6 +570,12 @@ calcolata sull’arco dell’anno.
 
 media annuale, a 45 ore.
 
+8
+
+Personale militare
+
+172.220.111.310.2
+
 Capitolo 6: Vacanze
 (art. 67 OPers)
 
@@ -577,12 +587,6 @@ dei desideri individuali.
 2 Ai piloti militari di professione delle Forze aeree è concessa una settimana di
 
 vacanze supplementare per compensare l’impegno fisico e psichico.
-8
-
-Personale militare
-
-172.220.111.310.2
-
 3 Il personale militare con figli in età scolastica ha diritto ogni anno ad almeno due
 
 settimane di vacanza durante il periodo delle vacanze scolastiche.
@@ -618,7 +622,17 @@ mesi al massimo se resta prenotato e deve essere pagato.
 4 Dopo l’assegnazione di un nuovo luogo di lavoro, eccettuato il primo luogo di
 
 lavoro dopo l’istruzione di base, gli aventi diritto di cui al capoverso 1 hanno diritto
-durante tre anni al massimo a un’indennità supplementare per spese supplementari.
+di principio durante sei anni al massimo a un’indennità supplementare per spese
+supplementari. Se, per mancanza di un successore idoneo, il trasferimento si protrae,
+
+9
+
+172.220.111.310.2
+
+Personale federale
+
+la durata del diritto all’indennità è prorogata di volta in volta di un anno, ma al più
+tardi fino al termine del trasferimento.20
 5 L’ammontare delle indennità si fonda sull’allegato 1.
 6 Gli aspiranti hanno diritto unicamente all’indennità di cui al capoverso 1.
 
@@ -632,20 +646,24 @@ professione hanno diritto all’alloggio in caserme o in altri edifici della Con
 2 Per l’alloggio in caserme o in altri edifici della Confederazione è versata un’inden-
 
 nità conformemente all’allegato 1.
+Art. 2421
 
-9
-
-172.220.111.310.2
-Art. 24
-
-Personale federale
-
-Indennità per pasti in caso di lavoro notturno
+Indennità per pasti intermedi in caso di lavoro notturno
 
 Gli ufficiali di professione, compresi gli alti ufficiali superiori, e i sottufficiali di
 professione in servizio comandato in scuole o corsi durante almeno tre ore, tra le ore
-20.00 e le 06.30, hanno diritto all’indennità per pasti in caso di lavoro notturno
-conformemente all’allegato 1.
+20.00 e le 06.30, hanno diritto all’indennità per pasti intermedi in caso di lavoro
+notturno conformemente all’allegato 1.
+Art. 24a22
+
+Indennità per pasti presso il luogo di lavoro in caso di lavoro la
+mattina presto e di lavoro serale
+
+Gli ufficiali di professione, compresi gli alti ufficiali superiori, e i sottufficiali di
+professione in servizio comandato in scuole, corsi o corsi di formazione presso il
+luogo di lavoro prima delle ore 05.30 o dopo le 20.30, hanno diritto all’indennità per
+pasti conformemente all’allegato 1. Gli aspiranti non hanno alcun diritto a detta
+indennità.
 Art. 25
 
 Tragitti tra il luogo di residenza, di lavoro e di impiego e viaggi di
@@ -663,7 +681,21 @@ figli fino ai 18 anni al luogo di lavoro o d’impiego.
 
 viaggi del fine settimana, soltanto a un’indennità per una corsa di servizio supplementare alla settimana al luogo di residenza o per un viaggio di visita del coniuge,
 del partner e dei suoi figli fino ai 18 anni al luogo di lavoro.
+20
+21
+22
+
+10
+
+Nuovo testo giusta il n. I dell’O del DDPS del 6 dic. 2007 (RU 2007 6631).
+Nuovo testo giusta il n. I dell’O del DDPS del 6 dic. 2007 (RU 2007 6631).
+Introdotto dal n. I dell’O del DDPS del 6 dic. 2007 (RU 2007 6631).
+
+Personale militare
+
 Art. 26
+
+172.220.111.310.2
 
 Indennità per l’utilizzazione di veicoli privati per piloti militari di
 professione, operatori di bordo di professione, operatori FLIR di
@@ -685,18 +717,17 @@ Art. 27
 1 Gli ufficiali e i sottufficiali di professione specialisti nonché i soldati di professione
 hanno diritto all’alloggio in caserme o in altri edifici della Confederazione, sempre
 che il servizio lo richieda e vi siano posti disponibili.
-
-10
-
-Personale militare
-
-172.220.111.310.2
-
 2 Per
 
 l’alloggio in caserme o in altri edifici della Confederazione è versata
 un’indennità conformemente all’allegato 1.
 
+2bis Gli ufficiali e i sottufficiali di professione specialisti nonché i soldati di professi-
+
+one in servizio comandato in scuole, corsi o corsi di formazione presso il luogo di
+lavoro prima delle ore 05.30 o dopo le 20.30, hanno diritto all’indennità per pasti
+conformemente all’allegato 1. Durante l’istruzione di base non sussiste alcun diritto
+a detta indennità.23
 3 Le rimanenti indennità per spese si fondano sull’OPers.
 
 Sezione 3: Militari a contratto temporaneo
@@ -709,9 +740,23 @@ L’indennità si fonda sull’allegato 1.
 2 In occasione di impieghi con la truppa al di fuori del luogo di lavoro e durante
 l’istruzione di base e il perfezionamento, il datore di lavoro assegna un alloggio
 appropriato e disciplina la sussistenza.
+23
+
+Introdotto dal n. I dell’O del DDPS del 6 dic. 2007 (RU 2007 6631).
+
+11
+
+172.220.111.310.2
+
+Personale federale
+
 3 Per i pasti presso la truppa necessari per ragioni di servizio sono rimborsati i costi
 
-effettivi conformemente all’ordinanza del DDPS del 12 dicembre 199520 concernente l’amministrazione dell’esercito (OAE–DDPS).
+effettivi conformemente all’ordinanza del DDPS del 12 dicembre 199524 concernente l’amministrazione dell’esercito (OAE–DDPS).
+3bis I militari a contratto temporaneo in servizio comandato in scuole, corsi o corsi di
+formazione presso il luogo di lavoro prima delle ore 05.30 o dopo le 20.30, hanno
+diritto all’indennità per pasti conformemente all’allegato 1. Durante l’istruzione di
+base non sussiste alcun diritto a detta indennità.25
 4 Le rimanenti indennità per spese si fondano sull’OPers.
 
 Capitolo 8: Veicoli di servizio personali
@@ -734,8 +779,6 @@ Attribuzione di veicoli di servizio personali
 
 1 Un veicolo di servizio personale è attribuito alle persone seguenti:
 
-20
-
 a.
 
 ufficiali di professione, eccettuati i piloti militari di professione, gli operatori
@@ -745,14 +788,6 @@ bordo di professione;
 b.
 
 sottufficiali di professione;
-
-RS 510.301.1
-
-11
-
-172.220.111.310.2
-
-Personale federale
 
 c.
 
@@ -773,7 +808,20 @@ Servizio preposto alle autovetture
 
 Il Servizio preposto alle autovetture (SPA) provvede all’acquisto e all’amministrazione dei veicoli. Il capo dell’esercito, d’intesa con la Segreteria generale del DDPS
 e l’Amministrazione federale delle finanze, emana le pertinenti istruzioni tecniche.
+
+24
+25
+
+12
+
+RS 510.301.1
+Introdotto dal n. I dell’O del DDPS del 6 dic. 2007 (RU 2007 6631).
+
+Personale militare
+
 Art. 32
+
+172.220.111.310.2
 
 Livelli di attribuzione
 
@@ -814,13 +862,6 @@ mercato.
 2 Per la durata dell’attribuzione di un veicolo di servizio personale sussiste l’obbligo
 
 di utilizzare il veicolo attribuito per scopi di servizio e di provvedere alla sua manutenzione.
-
-12
-
-Personale militare
-
-172.220.111.310.2
-
 3 In caso di passaggio a un livello di attribuzione superiore, il veicolo rimane al
 
 detentore. In caso di passaggio al livello di attribuzione 3, il veicolo può essere
@@ -832,7 +873,13 @@ egli ne assume i costi che ne derivano.
 
 zione 3 e nei casi di cui al capoverso 4, vi siano contestazioni, il SPA emana una
 decisione sui costi, segnatamente sulla differenza dell’ammortamento lineare rispetto al valore di mercato. Il SPA può richiedere una perizia a un perito dell’Associazione svizzera dei periti d’autoveicoli.
+
+13
+
+172.220.111.310.2
 Art. 35
+
+Personale federale
 
 Corse di servizio e corse private
 
@@ -870,29 +917,34 @@ militari.
 4 Le targhe di controllo non possono essere utilizzate come targhe trasferibili per
 
 altri veicoli a motore.
-
-13
-
-172.220.111.310.2
 Art. 38
-
-Personale federale
 
 Responsabilità
 
 1 La responsabilità del detentore in caso di utilizzazione privata del veicolo si fonda
 
-sulle disposizioni della legge federale del 19 dicembre 195821 sulla circolazione
+sulle disposizioni della legge federale del 19 dicembre 195826 sulla circolazione
 stradale.
 2 La Confederazione si assume il rischio in materia di responsabilità civile e casco
 
 per le corse di servizio e private.
 3 Durante l’utilizzazione per scopi professionali del veicolo di servizio personale, il
 
-detentore risponde nei confronti della Confederazione conformemente alle disposizioni della legge sulla responsabilità del 14 marzo 195822.
+detentore risponde nei confronti della Confederazione conformemente alle disposizioni della legge sulla responsabilità del 14 marzo 195827.
 4 In servizio di milizia, la responsabilità del detentore nei confronti della Confedera-
 
-zione si fonda sulle disposizioni della legge militare del 3 febbraio 199523.
+zione si fonda sulle disposizioni della legge militare del 3 febbraio 199528.
+26
+27
+
+14
+
+RS 741.01
+RS 170.32
+
+Personale militare
+
+172.220.111.310.2
 
 Capitolo 9: Disposizioni finali
 Art. 39
@@ -902,16 +954,16 @@ Diritto previgente: abrogazione
 Le seguenti ordinanze sono abrogate:
 1.
 
-ordinanza del DDPS del 24 ottobre 200124 concernente il Corpo degli istruttori (OI-DDPS);
+ordinanza del DDPS del 24 ottobre 200129 concernente il Corpo degli istruttori (OI-DDPS);
 
 2.
 
-ordinanza del DDPS del 3 dicembre 199125 sulla squadra di vigilanza (O sq
+ordinanza del DDPS del 3 dicembre 199130 sulla squadra di vigilanza (O sq
 vig DDPS);
 
 3.
 
-ordinanza del DDPS del 30 novembre 199526 concernente le automobili per
+ordinanza del DDPS del 30 novembre 199531 concernente le automobili per
 istruttori (OAI-DDPS).
 
 Art. 40
@@ -932,26 +984,6 @@ servizio personali
 stata raggiunta al momento dell’entrata in vigore della presente ordinanza, il veicolo
 rimane al detentore, anche se il suo livello di attribuzione cambia. Del rimanente è
 applicabile il nuovo diritto.
-21
-22
-23
-24
-25
-26
-
-14
-
-RS 741.01
-RS 170.32
-RS 510.10
-[RU 2002 49]
-[RU 1992 21]
-[RU 1996 573, 2002 2833]
-
-Personale militare
-
-172.220.111.310.2
-
 2 I piloti militari di professione con statuto di istruttori che detengono un veicolo di
 
 servizio, un veicolo d’occasione o un veicolo noleggiato personale e ai quali dal
@@ -968,20 +1000,35 @@ I contratti dei militari a contratto temporaneo conclusi con una durata di valid
 massima fino al 31 dicembre 2004, sono eseguiti conformemente al diritto anteriore,
 sempre che le parti contraenti non li adeguino, mediante contratto di lavoro scritto,
 al rapporto di lavoro secondo il nuovo diritto.
+
+28
+29
+30
+31
+
+RS 510.10
+[RU 2002 49]
+[RU 1992 21]
+[RU 1996 573, 2002 2833]
+
+15
+
+172.220.111.310.2
 Art. 43
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-15
-
-172.220.111.310.2
+16
 
 Personale federale
 
-Allegato 1
-(art. 22–24, 26–28)
+Personale militare
+
+172.220.111.310.2
+Allegato 132
+(art. 22–24a, 26–28)
 
 Aliquote delle indennità
 Fr.
@@ -1000,34 +1047,55 @@ mensilmente al massimo (spese effettive secondo fattura o contratto di locazione
 – secondo l’articolo 22 capoverso 4, mensilmente a un importo
 forfetario di
 
-600.–
+750.–
 
-L’indennità per l’alloggio in caserme o altri edifici della Confederazione secondo gli articoli 23 e 27 ammonta a
+L’indennità per l’alloggio in caserme o altri edifici
+della Confederazione secondo gli articoli 23 e 27 ammonta a
 
-12.50
-
-L’indennità per pasti in caso di lavoro notturno secondo l’articolo 24
-ammonta a
-
-12.50
+15.50
 
 1.2
 2
 3
+
+L’indennità per pasti ammonta a:
+
+3.1
+
+– in caso di lavoro notturno secondo l’articolo 24
+
+15.50
+
+3.2
+
+– in caso di lavoro la mattina presto e di lavoro serale secondo gli
+articoli 24a, 27 capoverso 2bis e 28 capoverso 3bis:
+– se vi è una possibilità di sussistenza presso la truppa:
+– colazione
+– cena
+– se non vi è alcuna possibilità di sussistenza presso la truppa:
+– colazione
+– cena
+
+7.—
+10.—
+
 4
+
+12.50
+25.—
 
 L’indennità per l’utilizzazione di veicoli a motore privati da parte di
 piloti militari di professione, operatori di bordo di professione,
 operatori FLIR di professione e fotografi di bordo di professione
-4800.–
 secondo l’articolo 26 ammonta a un importo annuale forfetario di
+4800.–
 
 Per le spese rimanenti sono applicabili gli articoli 41 e seguenti dell’ordinanza del
-DFF del 6 dicembre 200127 concernente l’ordinanza sul personale federale (OOPers), segnatamente:
+DFF del 6 dicembre 200133 concernente l’ordinanza sul personale federale (OOPers), segnatamente:
 
-27
-
-16
+32
+33
 
 –
 
@@ -1041,11 +1109,15 @@ il rimborso dei pernottamenti secondo l’articolo 44;
 
 il rimborso in caso di trasloco per motivi di servizio secondo l’articolo 49.
 
+Aggiornato dal n. II dell’O del DDPS del 6 dic. 2007 (RU 2007 6631) e dal n. I dell'O del
+DDPS del 15 ott. 2008, in vigore dal 1° gen. 2008 (RU 2008 4957).
 RS 172.220.111.31
+
+17
 
 172.220.111.310.2
 
-Personale militare
+Personale federale
 
 Allegato 2
 (art. 32)
@@ -1074,6 +1146,8 @@ Gruppo d’impiego 3
 Gruppo d’impiego 2
 Gruppo d’impiego 1
 
+18
+
 Sottufficiali di professione
 
 Gruppo d’impiego 5
@@ -1081,11 +1155,3 @@ Gruppo d’impiego 4
 Gruppo d’impiego 3
 Gruppo d’impiego 2
 Gruppo d’impiego 1
-
-17
-
-172.220.111.310.2
-
-18
-
-Personale federale
