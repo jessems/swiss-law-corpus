@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "321.1"
 title: "Gesetz über das Strafverfahren"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/119841/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/119862/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21711"
 format: "pdf"
 ---
@@ -223,8 +223,8 @@ Art. 26
 Autorités de poursuite pénale
 Sont autorités de poursuite pénale
 
-1. les organes des polices cantonale et communales pour autant qu'ils exercent leurs fonctions au
-sein de la police judiciaire;
+1. les organes de police du canton et des communes [Teneur du 11. 3. 2007] pour autant qu'ils
+exercent leurs fonctions au sein de la police judiciaire;
 2. d'autres personnes compétentes en vertu d'attributions de police que leur confère la législation
 spéciale, notamment les gardes-faune, les surveillants et surveillantes de la protection de la
 nature et les gardes-pêche;
@@ -539,7 +539,7 @@ chiffre 1.
 preuves en première instance.
 4 Quiconque entend participer à la procédure pénale au sens de l'article 8, 1er alinéa de la loi fédérale du
 
-4 octobre 1991 sur l'aide aux victimes d'infractions [RS 312.5] (LAVI) a qualité de partie plaignante ou
+4 octobre 1991 sur l'aide aux victimes d'infractions (LAVI) [RS 312.5] a qualité de partie plaignante ou
 civile.
 Art. 48
 Succession au droit d'intervention
@@ -682,7 +682,8 @@ Police de l'audience
 2 Il ou elle peut expulser toute personne qui perturbe les débats ou blesse les convenances par son
 
 comportement ou qui n'observe pas les instructions qui lui ont été données ou, si cette personne s'oppose
-à son exclusion, ordonner de la remettre aux mains de la police jusqu'à la fin de l'audience.
+à son exclusion, ordonner de la remettre aux mains de la Police cantonale [Teneur du 11. 3. 2007] jusqu'à
+la fin de l'audience.
 3 Il ou elle peut en outre faire évacuer la salle d'audience en cas de besoin.
 
 Art. 60
@@ -696,8 +697,8 @@ toute inobservation des ordonnances de procédure de même que toute inconvenanc
 59 et dans la correspondance avec les autorités.
 7.2 Langue judiciaire
 Art. 62
-Langue judiciaire
 
+Langue judiciaire
 1 La procédure a lieu en allemand dans les districts germanophones, en français dans les districts du Jura
 
 bernois, et en allemand ou en français dans le district de Bienne.
@@ -759,7 +760,6 @@ Délibérations et votations des tribunaux
 1 Les tribunaux de répression délibèrent et votent à huis clos. Aucun membre du tribunal ne peut
 
 s'abstenir de voter. Les décisions sont prises à la majorité des voix.
-
 2 Les décisions peuvent être prises par voie de circulation si la loi le prévoit.
 
 Art. 68
@@ -813,15 +813,14 @@ public, de même que pour le ou la juge qui dirige la procédure aux débats et 
 passer par les médias afin de demander exceptionnellement au public de participer à la recherche et à
 l'appréhension de personnes sur lesquelles pèsent de fortes présomptions. La Direction de la justice, des
 affaires communales et des affaires ecclésiastiques peut fixer une récompense.
-4 Le Commandement de la police du canton de Berne et celui de la ville de Berne sont habilités à publier
+4 Le Commandement de la Police du canton de Berne est habilité [Teneur du 11. 3. 2007] à publier de
 
-de brefs avis sur les accidents se produisant à l'intérieur du canton sans désigner nommément les
-personnes impliquées. La publication de données statistiques sur la criminalité et d'avertissements
-destinés à la population est en outre admise.
+brefs avis sur les accidents se produisant à l'intérieur du canton sans désigner nommément les personnes
+impliquées. La publication de données statistiques sur la criminalité et d'avertissements destinés à la
+population est en outre admise.
 5 La Chambre d'accusation édicte des directives pour l'information du public.
 
 Art. 72
-
 Comptes rendus judiciaires
 Au sujet des comptes rendus judiciaires, il est renvoyé aux articles 97 ss LOJ [RSB 161.1].
 7.5 Délais et termes; restitution
@@ -878,10 +877,10 @@ Contenu du procès-verbal
 En procédure préliminaire, en procédure des débats et en procédure de recours, le déroulement de la
 procédure est consigné dans son intégralité au dossier. Le procès-verbal indique notamment
 1. la nature de l'acte de procédure, le lieu et la date;
+
 2. le nom du ou de la juge qui dirige la procédure, des membres du tribunal, de la personne qui
 rédige le procès-verbal et des personnes participant à la procédure;
 3. les déclarations et les requêtes des parties et des tiers intervenant dans la procédure;
-
 4. les dépositions des personnes entendues;
 5. les constatations relatives à l'observation des prescriptions de forme;
 6. les ordonnances, décisions et jugements ainsi que la façon dont ils sont prononcés ou notifiés, et
@@ -916,9 +915,9 @@ Tenue du procès-verbal
 1 La personne chargée par le ou la juge qui dirige la procédure ou par le tribunal de rédiger le procès-
 
 verbal en est responsable. Les modalités de détail sont réglées dans un règlement de la Cour suprême.
-2 En cas de circonstances particulières, l'autorité d'instruction peut faire appel à un ou une fonctionnaire
+2 En cas de circonstances particulières, l'autorité d'instruction peut faire appel à un ou une membre de la
 
-de police en tant que rédacteur ou rédactrice extraordinaire du procès-verbal.
+Police cantonale [Teneur du 11. 3. 2007] en tant que rédacteur ou rédactrice extraordinaire du procèsverbal.
 3 Les modifications, suppressions et adjonctions qui sont opérées le sont de manière à ce que le texte
 
 d'origine reste lisible. Elles sont authentifiées par la signature de l'auteur du procès-verbal.
@@ -935,13 +934,13 @@ transcription intégrale des dépositions tient lieu de procès-verbal au sens d
 
 7.7 Actes judiciaires; consultation et édition du dossier
 Art. 81
+
 Dossier
 1 Il est établi pour chaque affaire pénale un dossier qui, outre tous les procès-verbaux selon l'article 77,
 
 comporte les justificatifs qui y ont été versés, les procurations, les mémoires, la correspondance, les
 copies de citations et les récépissés de même que, pour les affaires d'envergure, un répertoire et un état
 des frais.
-
 2 Le plenum des chambres pénales peut édicter des directives concernant la tenue des dossiers.
 3 La conservation des dossiers de procédures pénales closes est régie par les prescriptions concernant
 
@@ -997,7 +996,6 @@ laquelle le moyen de recours doit être adressé ainsi que le délai de recours.
 8. Notification et communication des jugements, décisions et ordonnances
 Art. 87
 Notification
-
 1 La notification des jugements, des décisions et des ordonnances des autorités a lieu oralement ou par
 
 écrit conformément à la loi.
@@ -1036,9 +1034,10 @@ a Principe
 1 Les communications écrites sont en général notifiées par la poste conformément aux dispositions de la
 
 législation fédérale.
-2 Si cela s'avère opportun, la notification se fait par les soins de la police. Sans ordonnance spéciale du
+2 Si cela s'avère opportun, la notification se fait par les soins des organes de police du canton et des
 
-ou de la juge, elle a lieu entre 7 et 20 heures.
+communes [Teneur du 11. 3. 2007] . Sans ordonnance spéciale du ou de la juge, elle a lieu entre 7 et 20
+heures.
 3 Si le ou la destinataire est absent(e), la communication est remise à ses proches ou à ses familiers,
 
 contre un reçu, sous pli fermé et revêtue de l'adresse de la personne intéressée. Si elle ne peut être
@@ -1064,18 +1063,17 @@ c Domicile de notification
 1 Les personnes participant à la procédure ont le droit, ou peuvent être contraintes si les circonstances
 
 l'exigent, de désigner par écrit un domicile de notification dans la région où s'instruit la cause.
-2 Si le domicile est constitué chez un avocat ou une avocate ou chez un ou une fonctionnaire de police, il
+2 Si le domicile est constitué chez un avocat ou une avocate ou auprès d’une unité de la Police cantonale
 
-peut l'être également en dehors de la région d'instruction. La personne désignée doit confirmer son accord
-par écrit.
+[Teneur du 11. 3. 2007] , il peut l'être également en dehors de la région d'instruction. La personne désignée
+doit confirmer son accord par écrit.
 3 Il incombe à la personne l'ayant désignée de veiller à ce que celle-ci connaisse en toute circonstance
 
 son lieu de séjour.
-
 Art. 91
 d Recherche du lieu de séjour
 Si le lieu de séjour d'une personne dont la présence est requise dans la procédure pénale est inconnu, un
-avis de recherche peut être lancé par la police.
+avis de recherche peut être lancé par la Police cantonale [Teneur du 11. 3. 2007] .
 Art. 92
 e Notification publique
 1 Un avis unique est publié dans la Feuille officielle s'il n'est pas possible de notifier par la voie habituelle
@@ -1124,13 +1122,13 @@ d Obligation de comparaître
 
 empêchement, elle le fait savoir sans tarder en indiquant les motifs et en présentant le cas échéant des
 pièces justificatives.
+
 Art. 97
 e Suites du défaut
 1 Toute personne dûment citée qui ne comparaît pas sans excuse suffisante peut être condamnée par le
 
 ou la juge qui dirige la procédure à une amende d'ordre conformément à l'article 61 et au paiement des
 frais de procédure que son défaut a engendrés.
-
 2 En outre, il peut être décerné un mandat d'amener exécutoire immédiatement ou à une date ultérieure.
 3 Une amende d'ordre peut être prononcée en cas de comparution tardive non justifiée.
 
@@ -1174,12 +1172,12 @@ d'expertes;
 6. mesures de surveillance, notamment dans le domaine des postes et télécommunications;
 7. mesures spéciales à l'égard des parties et des tiers intervenant dans la procédure (examen de
 personnes et autres mesures similaires);
+
 8. renseignements écrits émanant d'autorités, de médecins et, à titre exceptionnel, d'autres
 personnes, en particulier des extraits des registres pénaux, des rapports de conduite et de bonne
 vie et mours, de même que des rapports sur les recherches de police effectuées en Suisse et à
 l'étranger;
 9. autres documents et dossiers provenant d'autres procédures.
-
 2 Il peut être renoncé à l'audition de témoins si les renseignements au sens du chiffre 8 semblent
 
 suffisants.
@@ -1232,12 +1230,12 @@ Audition de la partie plaignante ou civile
 
 une fois en procédure des débats. S'il n'est pas nécessaire de l'entendre pour établir les faits, il peut y être
 renoncé avec son consentement.
+
 2 La personne qui se constitue partie civile indiquera le plus tôt possible au ou à la juge sur quoi se fonde
 
 son action ainsi que les moyens de preuve qu'elle entend invoquer.
 Art. 107a [Introduit le 20. 11. 2001]
 Audition d'enfants victimes
-
 L'audition d'enfants victimes est régie par l'article 10c LAVI [RS 312.5].
 Art. 108
 Audition des témoins
@@ -1289,13 +1287,13 @@ elle est liée par partenariat enregistré ou avec laquelle elle mène de fait u
 2. les parents et alliés de la personne inculpée en ligne directe;
 3. les frères et sœurs de la personne inculpée ainsi que leurs conjoints, leurs partenaires
 enregistrés et leurs enfants; [Teneur du 8. 9. 2005]
+
 4. les frères et sœurs de l'époux ou de l'épouse ou du ou de la partenaire enregistrée de la
 personne inculpée ainsi que leurs conjoints, leurs partenaires enregistrés et leurs enfants;
 [Teneur du 8. 9. 2005]
 
 5. les parents nourriciers de la personne inculpée et les enfants placés chez elle;
 6. le tuteur ou la tutrice, le curateur ou la curatrice et le conseil légal de la personne inculpée.
-
 2 La parenté par alliance ou par adoption est assimilée à la parenté.
 3 Le droit de refuser de témoigner selon les chiffres 1 à 4 existe également en cas de dissolution du
 
@@ -1393,8 +1391,9 @@ Protection des témoins
 1 Si un agent infiltré ou une agente infiltrée (art. 214) est entendu(e) comme témoin, il est admis qu'il ou
 
 elle ne dévoile son identité (art. 103, 1er al.) qu'au tribunal et que celle-ci ne soit pas consignée au dossier.
-La personne responsable de la mission au sein de la police doit en outre confirmer par écrit que l'agent
-infiltré ou l'agente infiltrée en question agissait dans le cadre d'une opération dûment autorisée.
+La personne responsable de la mission au sein de la Police cantonale [Teneur du 11. 3. 2007] doit en outre
+confirmer par écrit que l'agent infiltré ou l'agente infiltrée en question agissait dans le cadre d'une
+opération dûment autorisée.
 2 Des mesures peuvent être prises pour entendre l'agent infiltré ou l'agente infiltrée sans qu'il ou elle soit
 
 vu(e) par les parties et le public.
@@ -1413,7 +1412,6 @@ fournir des renseignements.
 10.3 Inspection
 Art. 126
 Généralités
-
 1 Sont soumis à l'inspection les lieux, objets et événements dont la perception directe revêt de
 
 l'importance pour établir la vérité.
@@ -1460,6 +1458,7 @@ secret;
 
 l'expertise.
 Art. 132
+
 Exécution de l'expertise
 1 L'expert ou l'experte est personnellement responsable de l'expertise.
 2 Sa présence à des mesures probatoires peut être requise et il ou elle peut être habilité(e) à poser des
@@ -1512,13 +1511,13 @@ dans un délai déterminé en attirant son attention sur les conséquences péna
 2 La personne concernée est tenue de remettre les objets, sous réserve de l'article 141. En cas de refus
 
 injustifié, l'article 121 s'applique.
+
 Art. 139a [Introduit le 14. 12. 2004]
 Devoir de collaboration de l’entreprise
 L’entreprise est tenue de collaborer à l’élucidation de l’acte punissable qu’elle est soupçonnée d’avoir
 commis. Elle déposera, sur sommation de l’autorité judiciaire, les objets pouvant servir de moyens de
 preuve.
 Art. 140
-
 Saisie pour les besoins de la preuve
 1 La saisie peut être ordonnée lorsque le détenteur ou la détentrice présumé(e) prétend ne pas posséder
 
@@ -1568,6 +1567,7 @@ nécessaires à l'administration de la preuve ou à des fins de sûreté.
 2 Le sort des objets et valeurs mis en sûreté ou saisis est fixé au plus tard dans l'ordonnance de non-lieu
 
 ou dans le jugement final. Les autorités compétentes appliquent les dispositions des articles 69 à 73 CPS
+
 [RS 311.0] [Teneur du 14. 12. 2004] et celles concernant le droit de rétention (art. 117 de la loi du 28 mai
 1911 sur l'introduction du Code civil suisse, LiCCS [RSB 211.1]).
 3 Les objets qui ont été enlevés à leur détenteur ou détentrice légitime par un acte punissable lui sont
@@ -1576,7 +1576,6 @@ restitués dès que le jugement est entré en force à moins qu'ils n'aient ét�
 préalable requiert le consentement de la personne inculpée. Si le droit du détenteur ou de la détentrice est
 douteux ou contesté, l'autorité judiciaire ordonne la consignation des objets.
 Art. 145
-
 Réalisation anticipée
 Les objets et valeurs saisis qui risquent de se déprécier rapidement ou qui exigent un entretien coûteux
 peuvent faire l'objet d'une réalisation anticipée de gré à gré si leur restitution n'entre pas en ligne de
@@ -1626,19 +1625,20 @@ Perquisition
 a Principe
 Une perquisition dans les maisons, appartements et endroits clos peut avoir lieu sans le consentement de
 l'ayant droit uniquement s'il y a lieu de présumer
+
 1. qu'une personne recherchée y séjourne;
 2. qu'il s'y trouve des traces de l'acte punissable ou de l'auteur;
 3. qu'il s'y trouve des objets soumis à l'obligation de dépôt ou susceptibles d'être saisis;
 4. qu'un acte punissable y est commis.
 Art. 151
 b Ordonnance
-
 1 L'autorité judiciaire ordonne par écrit la perquisition. En cas d'urgence, il est admis d'ordonner oralement
 
 la perquisition, qui sera confirmée par écrit. Le mandat de perquisition énonce les motifs et le but de la
 perquisition et indique les locaux à fouiller.
-2 L'autorité judiciaire décide si elle procède elle-même à la perquisition ou si elle en charge la police.
+2 L'autorité judiciaire décide si elle procède elle-même à la perquisition ou si elle en charge la Police
 
+cantonale [Teneur du 11. 3. 2007] .
 Art. 152
 c Exécution
 1 Sauf cas d'urgence, une perquisition ne peut avoir lieu entre 20 heures et 6 heures ni être commencée
@@ -1680,6 +1680,7 @@ b Autorité chargée du tri [Teneur du 20. 11. 2002]
 Le président ou la présidente de la Chambre d'accusation de la Cour suprême est compétente pour
 exécuter le tri au sens de l'article 4, alinéa 6 LSCPT [RS 780.1].
 Art. 157 [Teneur du 20. 11. 2002]
+
 c Autorité habilitée à ordonner la surveillance [Teneur du 20. 11. 2002]
 L'autorité habilitée à ordonner la surveillance au sens de l'article 6 LSCPT [RS 780.1] est l'autorité
 d'instruction en procédure préliminaire, et le juge qui dirige la procédure dans le tribunal compétent en
@@ -1688,7 +1689,6 @@ Art. 158 [Teneur du 20. 11. 2002]
 d Autorité habilitée à autoriser la surveillance [Teneur du 20. 11. 2002]
 L'autorité habilitée à autoriser la surveillance au sens de l'article 7 LSCPT [RS 780.1] est le président ou la
 présidente de la Chambre d'accusation de la Cour suprême.
-
 Art. 159 [Teneur du 20. 11. 2002]
 e Voies de droit [Teneur du 20. 11. 2002]
 La Chambre d'accusation de la Cour suprême connaît des recours contre la surveillance conformément à
@@ -1737,6 +1737,7 @@ Echantillon d'écriture
 1 Les parties, les personnes appelées à fournir des renseignements et les personnes tenues de
 
 témoigner peuvent être enjointes de produire un échantillon de leur écriture aux fins de comparaison.
+
 2 Les personnes tenues de témoigner qui refusent de s'exécuter peuvent être condamnées à une amende
 
 d'ordre de 1000 francs au plus.
@@ -1747,7 +1748,6 @@ a Morts suspectes
 
 médicale (Institut de médecine légale IML ou médecin d'arrondissement) procède à un premier examen du
 cadavre (examen externe) en règle générale sur les lieux mêmes, en présence du ou de la juge
-
 d'instruction. Des médecins traitants peuvent être appelés à fournir des renseignements.
 2 Si l'examen externe du cadavre ne révèle pas la commission d'un acte punissable, l'autorité d'instruction
 
@@ -1782,18 +1782,19 @@ Art. 168
 Pénétration dans des locaux
 1 Si l'exécution d'une appréhension ou d'une arrestation nécessite d'entrer dans des bâtiments ou des
 
-locaux fermés, les organes de police demanderont un mandat écrit à l'autorité d'instruction à moins qu'ils
-aient reçu le consentement de l'ayant droit.
-2 Dans les cas d'urgence, les organes de police peuvent pénétrer dans des locaux même sans mandat
+locaux fermés, la Police cantonale demandera [Teneur du 11. 3. 2007] un mandat écrit à l'autorité
+d'instruction à moins qu'elle ait reçu [Teneur du 11. 3. 2007] le consentement de l'ayant droit.
+2 Dans les cas d'urgence, la Police cantonale peut [Teneur du 11. 3. 2007] pénétrer dans des locaux même
 
-lorsque des personnes, des animaux ou des objets de relativement grande valeur courent un danger
-considérable qu'il est impossible d'écarter autrement. Dans ce cas, ils établissent un rapport sur la
-procédure suivie et ses motifs.
+sans mandat lorsque des personnes, des animaux ou des objets de relativement grande valeur courent un
+danger considérable qu'il est impossible d'écarter autrement. Dans ce cas, elle établit [Teneur du 11. 3.
+2007] un rapport sur la procédure suivie et ses motifs.
 Art. 169
 Suite de la procédure en cas d'arrestation
 Tant que dure l'arrestation ou qu'une procédure de mise en liberté est pendante, l'autorité saisie du cas
 doit poursuivre ses investigations. Des copies du dossier seront établies en cas de besoin.
 11.2 Appréhension, arrestation provisoire, garde à vue
+
 Art. 170
 Droit d'appréhender
 a Particuliers
@@ -1801,26 +1802,30 @@ a Particuliers
 
 prendre la fuite après en avoir commis un. Il en va de même lorsqu'une personne est l'objet d'un avis de
 recherche public conformément à l'article 71, 3e alinéa.
-2 La personne appréhendée est remise immédiatement aux mains de la police.
+2 La personne appréhendée est remise immédiatement aux mains de la Police cantonale [Teneur du 11. 3.
+
+2007].
 
 Art. 171
-b Organes de police
-1 En cas de suspicion de la commission d'un acte punissable, la police peut appréhender une personne,
+b Police cantonale [Teneur du 11. 3. 2007]
+1 En cas de suspicion de la commission d'un acte punissable, la Police cantonale [Teneur du 11. 3. 2007]
 
-établir son identité et déterminer si cette personne, son véhicule ou tout autre objet qu'elle détient sont
-recherchés.
-2 La police appréhende toute personne qu'elle surprend en train de commettre un acte punissable ou
+peut appréhender une personne, établir son identité et déterminer si cette personne, son véhicule ou tout
+autre objet qu'elle détient sont recherchés.
+2 La Police cantonale [Teneur du 11. 3. 2007] appréhende toute personne qu'elle surprend en train de
 
-immédiatement après. S'il y a danger de fuite, la police peut de même appréhender des personnes qui,
-d'après ses propres constatations, le signalement de mandats d'arrêt ou des renseignements dignes de foi
-provenant de tiers, sont soupçonnées d'avoir commis un acte punissable.
+commettre un acte punissable ou immédiatement après. S'il y a danger de fuite, la Police cantonale
+[Teneur du 11. 3. 2007] peut de même appréhender des personnes qui, d'après ses propres constatations,
+le signalement de mandats d'arrêt ou des renseignements dignes de foi provenant de tiers, sont
+soupçonnées d'avoir commis un acte punissable.
 3 Sur demande, la personne appréhendée est tenue de décliner son identité, de présenter ses papiers
 
 d'identité et tout objet qu'elle détient. A des fins d'identification, elle ouvre tout véhicule et objet mobilier.
-4 La police peut inviter des particuliers à lui prêter main-forte lors de l'appréhension d'une personne prise
+4 La Police cantonale [Teneur du 11. 3. 2007] peut inviter des particuliers à lui prêter main-forte lors de
 
-en flagrant délit; les proches et les familiers de la personne concernée sont libérés de cette obligation. Le
-canton est responsable des dommages non couverts subis par un particulier ayant prêté main-forte.
+l'appréhension d'une personne prise en flagrant délit; les proches et les familiers de la personne
+concernée sont libérés de cette obligation. Le canton est responsable des dommages non couverts subis
+par un particulier ayant prêté main-forte.
 Art. 172
 Arrestation provisoire
 a Conduite au poste de police
@@ -1837,9 +1842,10 @@ convenablement son identité;
 une sûreté suffisante quant à l'exécution du jugement attendu;
 3. lorsque cela est nécessaire en vue d'empêcher la personne appréhendée de continuer à troubler
 la paix et l'ordre publics.
-3 Si dans les cas prévus au 2e alinéa, chiffre 2, la sûreté réclamée n'est pas fournie, la police peut garder
+3 Si dans les cas prévus au 2e alinéa, chiffre 2, la sûreté réclamée n'est pas fournie, la Police cantonale
 
-les objets de valeur ou les véhicules de la personne appréhendée.
+[Teneur du 11. 3. 2007] peut garder les objets de valeur ou les véhicules de la personne appréhendée.
+
 Art. 173
 b Recherches
 1 Les recherches nécessaires concernant la personne appréhendée et les faits dont elle est soupçonnée
@@ -1855,20 +1861,21 @@ immédiatement.
 4 Les personnes signalées pour arrestation à la police sont amenées à l'office qui en a émis le
 
 signalement.
+
 Art. 174
 Garde à vue au poste de police
 a Principe
 1 S'il ressort des recherches effectuées et de l'interrogatoire de la personne appréhendée que les
 
-conditions de l'arrestation (art. 176) sont remplies, un cadre de la police (échelon 3 ou rang supérieur) ou
-la personne qui le supplée peut ordonner la garde à vue. [Teneur du 25. 6. 2003]
+conditions de l'arrestation (art. 176) sont remplies, un cadre de la Police cantonale [Teneur du 11. 3. 2007]
+(échelon 3 ou rang supérieur) ou la personne qui le supplée peut ordonner la garde à vue. [Teneur du 25.
+6. 2003]
 2 Il est établi un rapport indiquant le lieu, la date et les circonstances de l'appréhension de même que le
 
 moment de l'arrestation provisoire et les motifs de la décision de la garde à vue.
 3 La personne provisoirement arrêtée est habilitée à aviser ou faire aviser ses proches dès que possible
 
 et à informer un défenseur ou une défenseuse de son arrestation provisoire et des motifs de celle-ci.
-
 Art. 175
 b Durée de la garde à vue et procédure ultérieure
 1 La garde à vue ne peut durer plus de 24 heures à compter du moment de l'appréhension.
@@ -1877,10 +1884,11 @@ b Durée de la garde à vue et procédure ultérieure
 concernée est relâchée; dans le cas contraire, elle est amenée devant l'autorité d'instruction avant
 l'expiration du délai de garde à vue de manière à ce que celle-ci puisse procéder à temps au premier
 interrogatoire prévu à l'article 182, 1er alinéa.
-3 Lorsque la personne concernée n'est pas amenée devant l'autorité d'instruction et que la police ne
+3 Lorsque la personne concernée n'est pas amenée devant l'autorité d'instruction et que la Police
 
-poursuit pas ses investigations pour d'autres raisons, les rapports et dossiers sont remis à la fin de chaque
-trimestre à l'autorité d'instruction pour qu'elle en prenne connaissance.
+cantonale [Teneur du 11. 3. 2007] ne poursuit pas ses investigations pour d'autres raisons, les rapports et
+dossiers sont remis à la fin de chaque trimestre à l'autorité d'instruction pour qu'elle en prenne
+connaissance.
 11.3 Arrestation, détention, mise en liberté
 Art. 176
 Conditions de la détention provisoire
@@ -1910,6 +1918,7 @@ moins sévères, notamment par
 ordonner son arrestation. La procédure devant le juge de l'arrestation selon les articles 184 et 185 n'a pas
 lieu.
 Art. 178
+
 b Fourniture de sûretés
 1 S'il existe un danger de fuite, la personne inculpée peut fournir des sûretés garantissant qu'elle se
 
@@ -1942,9 +1951,9 @@ décerne par écrit un mandat d'arrêt qui contient
 mention dans le dossier.
 Art. 180
 Exécution
-1 La police procède à l'arrestation. Elle présente le mandat d'arrêt à la personne qui en fait l'objet et lui en
+1 La Police cantonale [Teneur du 11. 3. 2007] procède à l'arrestation. Elle présente le mandat d'arrêt à la
 
-remet un double.
+personne qui en fait l'objet et lui en remet un double.
 2 L'arrestation s'opère entre 6 heures et 20 heures à moins que le mandat d'arrêt n'en dispose autrement.
 
 L'article 171, 4e alinéa concernant l'assistance de tiers est applicable.
@@ -1955,21 +1964,22 @@ Art. 181
 Mandat d'arrêt public
 Si la personne faisant l'objet d'un mandat d'arrêt n'a pas de lieu de séjour connu en Suisse, un mandat
 d'arrêt public sera décerné contre elle par l'intermédiaire des services de télécommunications et d'avis de
-recherche de la police. La personne arrêtée sera immédiatement amenée au service qui a décerné le
-mandat d'arrêt public.
+recherche de la Police cantonale [Teneur du 11. 3. 2007] . La personne arrêtée sera immédiatement
+amenée au service qui a décerné le mandat d'arrêt public.
 Art. 182
 Premier interrogatoire
 1 La personne arrêtée ou amenée devant l'autorité d'instruction conformément à l'article 175, 2e alinéa,
 
 doit être interrogée par le ou la juge d'instruction dès que possible, et en tout cas dans les 24 heures qui
-suivent son arrestation ou son arrestation provisoire par la police. Elle est informée des motifs de
-l'arrestation et a la possibilité de les contester. Les preuves à décharge immédiatement disponibles sont
-vérifiées sans délai.
+suivent son arrestation ou son arrestation provisoire [Teneur du 11. 3. 2007] . Elle est informée des motifs
+de l'arrestation et a la possibilité de les contester. Les preuves à décharge immédiatement disponibles
+sont vérifiées sans délai.
 2 La personne inculpée est informée de ses droits et habilitée à aviser ses proches et un défenseur ou
 
 une défenseuse conformément à l'article 174, 3e alinéa, applicable par analogie. Il lui est en outre
 demandé s'il y a lieu d'informer d'autres personnes ou services de son arrestation, notamment son
 employeur ou employeuse et, s'il s'agit d'un ressortissant étranger ou d'une ressortissante étrangère, le
+
 consulat compétent. S'il y a danger de collusion, l'information des proches et d'autres personnes ou
 services peut être différée de 24 heures au plus à compter de l'arrestation provisoire ou de l'arrestation.
 Art. 183
@@ -1983,7 +1993,6 @@ soient ordonnées la détention provisoire ou éventuellement des mesures de sub
 3 La proposition, motivée et accompagnée du dossier nécessaire, est présentée au juge de l'arrestation.
 
 Un double de la proposition motivée est adressé à la personne inculpée, à son défenseur ou sa
-
 défenseuse et au Ministère public.
 Art. 184
 Procédure devant le juge de l'arrestation
@@ -2035,6 +2044,7 @@ d'instruction.
 personne désignée par l'autorité d'instruction, à moins que celle-ci n'autorise expressément une exception.
 Les visites d'ecclésiastiques sont en règle générale autorisées sans surveillance si le but de l'instruction
 n'est pas compromis et que la personne inculpée ou ses proches le demandent.
+
 3 L'autorité d'instruction contrôle la correspondance de la personne incarcérée.
 4 L'article 246 est réservé.
 
@@ -2047,7 +2057,6 @@ inculpée en liberté.
 2 Dans les cas où la personne inculpée est passible d'une peine privative de liberté d'une durée
 
 supérieure à cinq ans, l'approbation du Ministère public est nécessaire.
-
 3 Si l'autorité d'instruction estime qu'une libération moyennant des mesures de substitution est opportune,
 
 elle en fait la proposition au juge de l'arrestation.
@@ -2097,6 +2106,7 @@ Celui-ci statue après avoir entendu les parties conformément à l'article 190.
 procédure peut proposer au juge de l'arrestation la mise en liberté assortie ou non de mesures de
 substitution.
 Art. 193
+
 b Après le jugement
 1 Une personne détenue dont l'acquittement a été prononcé est immédiatement mise en liberté par le
 
@@ -2110,7 +2120,6 @@ y a danger de fuite.
 
 peine privative de liberté ou à une mesure à commencer immédiatement à purger sa peine ou à subir la
 mesure.
-
 Art. 194
 Mesures en cas de mise en liberté
 1 A sa libération, la personne inculpée doit désigner un domicile de notification conformément à l'article
@@ -2158,20 +2167,22 @@ délivrance du sauf-conduit, la personne inculpée ou condamnée par défaut est
 conséquences en cas de non-respect.
 II. Procédure préliminaire
 1. Ouverture de la procédure
+
 1.1 Dénonciation
 Art. 199
 Droit de dénoncer
 1 Toute personne qui acquiert connaissance d'un acte punissable se poursuivant d'office ou qui se croit
 
-lésée par un tel acte est en droit de le dénoncer à la police ou à une autre autorité de poursuite pénale.
-2 La dénonciation ne requiert aucune forme particulière. La police est tenue de l'enregistrer. La personne
+lésée par un tel acte est en droit de le dénoncer aux organes de police du canton et des communes
+[Teneur du 11. 3. 2007] ou à une autre autorité de poursuite pénale.
+2 La dénonciation ne requiert aucune forme particulière. Les organes de police du canton et des
 
-qui reçoit une dénonciation verbale en dresse acte et fait signer l'auteur; si celui-ci refuse de signer, il en
-est fait mention au procès-verbal.
+communes sont tenus [Teneur du 11. 3. 2007] de l'enregistrer. La personne qui reçoit une dénonciation
+verbale en dresse acte et fait signer l'auteur; si celui-ci refuse de signer, il en est fait mention au procèsverbal.
+3 L'autorité d'instruction et le Ministère public peuvent faire suivre les dénonciations qu'ils reçoivent aux
 
-3 L'autorité d'instruction et le Ministère public peuvent faire suivre les dénonciations qu'ils reçoivent à la
-
-police pour qu'elle entreprenne des recherches.
+organes de police du canton et des communes pour qu’ils entreprennent [Teneur du 11. 3. 2007] des
+recherches.
 Art. 200
 Obligation pour les autorités de poursuite pénale de dénoncer
 Les autorités de poursuite pénale sont tenues de dénoncer ou d'ouvrir d'elles-mêmes la procédure
@@ -2212,24 +2223,28 @@ attesté par signature.
 Art. 204
 But de l'enquête
 L'enquête de police tend à découvrir des actes punissables, à en établir les faits, à en découvrir, mettre
+
 en sûreté et évaluer les traces et moyens de preuve de même qu'à rechercher, et éventuellement arrêter
 provisoirement les personnes soupçonnées d'en être les auteurs.
 Art. 205
 Compétences
-1 L'enquête relève de la police qui est compétente dans les limites de ses attributions légales.
+1 L'enquête relève de la Police cantonale [Teneur du 11. 3. 2007] qui est compétente dans les limites de
+
+ses attributions légales.
 2 Il sera fait appel à la police criminelle si l'enquête exige des connaissances en criminalistique; les
 
 compétences de celle-ci sont réglementées dans la législation concernant la police.
 3 L'autorité d'instruction peut ordonner une enquête policière et certains actes d'enquête déterminés.
 
 Art. 206
-
 Généralités
-1 Lors de son enquête, la police prend toute mesure légale qui lui paraît indiquée. Elle applique par
+1 Lors de son enquête, la Police cantonale [Teneur du 11. 3. 2007] prend toute mesure légale qui lui paraît
 
-analogie les dispositions générales en matière de procédure et de moyens de preuve.
-2 La police a notamment les attributions énoncées dans les dispositions ci-après.
+indiquée. Elle applique par analogie les dispositions générales en matière de procédure et de moyens de
+preuve.
+2 La Police cantonale [Teneur du 11. 3. 2007] a notamment les attributions énoncées dans les dispositions
 
+ci-après.
 Art. 207
 Mesures d'identification judiciaire
 1 Toutes les mesures d'identification judiciaire telles que la prise de photographies et d'empreintes
@@ -2249,9 +2264,9 @@ l'établissement des faits l'exige;
 d'instruction statue.
 Art. 208
 Interrogatoire de police
-1 La police peut interroger toute personne dont les connaissances revêtent de l'importance pour
+1 La Police cantonale [Teneur du 11. 3. 2007] peut interroger toute personne dont les connaissances
 
-l'éclaircissement d'un acte punissable.
+revêtent de l'importance pour l'éclaircissement d'un acte punissable.
 2 Dans les interrogatoires de police, il y a également lieu d'observer l'article 56 de même que le droit de
 
 ne pas répondre pour les personnes appelées à fournir des renseignements (art. 125) et pour les
@@ -2264,29 +2279,32 @@ interrogatoire.
 
 articles 77 à 79, applicables par analogie.
 Art. 209
-Citation de la police et conduite au poste de police
-1 La police peut citer une personne en lui indiquant le motif de la convocation si celle-ci est nécessaire
+Citation et conduite au poste de police [Teneur du 11. 3. 2007]
+1 La Police cantonale [Teneur du 11. 3. 2007] peut citer une personne en lui indiquant le motif de la
 
-pour l'accomplissement de mesures d'identification judiciaire ou pour un interrogatoire de police.
-2 Si la personne citée ne se présente pas sans motif impérieux, un cadre de la police (échelon 3 ou rang
+convocation si celle-ci est nécessaire pour l'accomplissement de mesures d'identification judiciaire ou pour
+un interrogatoire de police.
+2 Si la personne citée ne se présente pas sans motif impérieux, un cadre de la Police cantonale [Teneur
 
-supérieur) peut ordonner qu'elle soit amenée. [Teneur du 25. 6. 2003]
+du 11. 3. 2007] (échelon 3 ou rang supérieur) peut ordonner qu'elle soit amenée. [Teneur du 25. 6. 2003]
+
 Art. 210
-Fouille effectuée par la police
-1 La fouille par la police de personnes et de biens mobiliers, véhicules compris, est autorisée
+Fouille effectuée par la Police cantonale [Teneur du 11. 3. 2007]
+1 La fouille par la Police cantonale de personnes et de biens mobiliers, véhicules compris, est autorisée.
 
-1. si elle est nécessaire pour établir l'identité d'une personne ou pour la protection de fonctionnaires
-de police ou de tiers;
+[Teneur du 11. 3. 2007]
+
+1. si elle est nécessaire pour établir l'identité d'une personne ou pour la protection des membres de
+la Police cantonale [Teneur du 11. 3. 2007] ou de tiers;
 2. s'il y a lieu d'admettre qu'une personne dissimule des objets qui proviennent d'un acte punissable
 ou qui ont servi ou peuvent servir à en commettre un.
 2 Il y a lieu d'observer les dispositions des articles 146 et 147.
 
 Art. 211
-
 Mise en sûreté d'objets et séquestre provisoire
-1 La police met en sûreté les objets pouvant servir de moyens de preuve (art. 138) et les séquestre
+1 La Police cantonale [Teneur du 11. 3. 2007] met en sûreté les objets pouvant servir de moyens de
 
-provisoirement.
+preuve (art. 138) et les séquestre provisoirement.
 2 Elle peut en outre mettre en sûreté des objets afin d'empêcher qu'ils servent à commettre un acte
 
 punissable ou pour prévenir un danger.
@@ -2311,23 +2329,25 @@ des objets en sûreté. La procédure suivie et les motifs de la perquisition se
 
 Art. 213
 Surveillance policière
-1 S'il existe des indices sérieux de la commission ou de la préparation d'un crime ou d'un délit, la police
+1 S'il existe des indices sérieux de la commission ou de la préparation d'un crime ou d'un délit, la Police
 
-peut surveiller les personnes qu'elles soupçonnent d'y avoir participé ou d'y participer, de même que leurs
-véhicules, et elle peut consigner tout renseignement pertinent.
+cantonale [Teneur du 11. 3. 2007] peut surveiller les personnes qu'elles soupçonnent d'y avoir participé ou
+d'y participer, de même que leurs véhicules, et elle peut consigner tout renseignement pertinent.
 2 Si l'établissement des faits l'exige, la surveillance peut être étendue à des tiers non impliqués.
 
 Art. 214
 Agents et agentes infiltrés
 a Principes
-1 La police peut engager à titre d'agents ou d'agentes infiltrés ses propres fonctionnaires ou d'autres
+1 La Police cantonale [Teneur du 11. 3. 2007] peut engager à titre d'agents ou d'agentes infiltrés ses
 
-personnes dignes de confiance dont les tiers ignorent l'identité et la mission lorsque la gravité et les
-caractéristiques du crime ou du délit qui a été commis ou qui est en préparation justifient cette intervention
-et que des mesures moins radicales ne sont pas suffisantes pour la poursuite pénale.
+propres fonctionnaires ou d'autres personnes dignes de confiance dont les tiers ignorent l'identité et la
+mission lorsque la gravité et les caractéristiques du crime ou du délit qui a été commis ou qui est en
+préparation justifient cette intervention et que des mesures moins radicales ne sont pas suffisantes pour la
+poursuite pénale.
 2 Le commandant ou la commandante de police décide de l'engagement des agents ou agentes infiltrés
 
 sur la base d'une demande écrite et motivée. La durée de l'engagement est limitée dans le temps; elle ne
+
 saurait dépasser douze mois.
 3 La décision est soumise à l'approbation de l'autorité d'instruction dans les 24 heures. Si l'approbation est
 
@@ -2342,32 +2362,32 @@ restreindre considérablement la liberté de choix de la personne concernée.
 
 relatives à leur activité.
 Art. 216
-Mandat d'arrêt public décerné par la police
+Mandat d'arrêt public décerné par la Police cantonale [Teneur du 11. 3. 2007]
 Dans les cas énoncés à l'article 171 et lorsque des personnes se sont évadées d'une prison ou d'un
-établissement pénitentiaire, la police est autorisée à lancer des mandats d'arrêt publics par l'intermédiaire
-de ses services de télécommunications et des feuilles d'avis de recherche.
-
+établissement pénitentiaire, la Police cantonale [Teneur du 11. 3. 2007] est autorisée à lancer des mandats
+d'arrêt publics par l'intermédiaire de ses services de télécommunications et des feuilles d'avis de
+recherche.
 Art. 217
 Protection des données
-1 Le traitement des données par la police est régi par la loi sur la protection des données, sous réserve de
+1 Le traitement des données par la Police cantonale [Teneur du 11. 3. 2007] est régi par la loi sur la
 
-dispositions divergentes du présent Code concernant en particulier l'acquisition des données. Le présent
-Code est applicable à la procédure et aux voies de droit.
+protection des données, sous réserve de dispositions divergentes du présent Code concernant en
+particulier l'acquisition des données. Le présent Code est applicable à la procédure et aux voies de droit.
 2 Dans la mesure nécessaire, les renseignements de nature à compromettre le but d'une enquête peuvent
 
 être refusés, ou leur transmission peut être différée.
 3 Tout renseignement concernant une procédure judiciaire pendante ne peut être fourni qu'avec l'accord
 
 de l'autorité d'instruction ou du tribunal compétents.
-4 Toute décision rendue par la police en application de la loi sur la protection des données est susceptible
+4 Toute décision rendue par la Police cantonale [Teneur du 11. 3. 2007] en application de la loi sur la
 
-de recours à la Chambre d'accusation.
+protection des données est susceptible de recours à la Chambre d'accusation.
 Art. 218
 Destruction de données
-1 Les données de la police sont détruites d'office, dans la mesure nécessaire, lorsque la personne
+1 Les données de la Police cantonale [Teneur du 11. 3. 2007] sont détruites d'office, dans la mesure
 
-concernée n'a pas été condamnée et pour autant que 15 ans se soient écoulés depuis le dernier acte
-d'enquête.
+nécessaire, lorsque la personne concernée n'a pas été condamnée et pour autant que 15 ans se soient
+écoulés depuis le dernier acte d'enquête.
 2 Les données sont détruites dans la mesure nécessaire sur requête de la personne concernée lorsque
 
 cette dernière a été acquittée par un jugement entré en force ou que l'exécution de la peine prononcée est
@@ -2382,9 +2402,9 @@ concernant des victimes, des personnes disparues, des personnes représentant un
 personnes irresponsables.
 Art. 219
 Information de l'autorité d'instruction
-La police porte immédiatement à la connaissance de l'autorité d'instruction les crimes passibles d'une
-peine privative de liberté [Teneur du 14. 12. 2004] d'une durée supérieure à cinq ans et les cas énoncés
-aux articles 165 et 237.
+La Police cantonale [Teneur du 11. 3. 2007] porte immédiatement à la connaissance de l'autorité
+d'instruction les crimes passibles d'une peine privative de liberté [Teneur du 14. 12. 2004] d'une durée
+supérieure à cinq ans et les cas énoncés aux articles 165 et 237.
 Art. 220
 Transmission à l'autorité d'instruction
 1 Les dénonciations, rapports, procès-verbaux et tout autre résultat d'enquête, les moyens de preuve mis
@@ -2397,9 +2417,11 @@ rédigées.
 1.3 Amendes d'ordre
 Art. 221
 Principe
-1 La police a le droit d'infliger et de percevoir elle-même une amende dans les cas prévus par la
+1 Les organes de police du canton et des communes ont le droit d’infliger et de percevoir eux-mêmes
 
-législation de la Confédération et du canton.
+[Teneur du 11. 3. 2007] une amende dans les cas prévus par la législation de la Confédération et du
+
+canton.
 2 Si la personne inculpée ne reconnaît pas l'acte punissable ou qu'elle n'est pas d'accord avec la
 
 procédure de l'amende d'ordre, il y a lieu d'établir une dénonciation et d'ouvrir la procédure ordinaire.
@@ -2414,8 +2436,9 @@ incombent aux communes, qui en supportent les frais.
 1.4 Ouverture de l'action publique
 Art. 223
 Examen des dénonciations et communications
-L'autorité d'instruction examine sans retard les dénonciations ainsi que les rapports et communications de
-la police qui lui ont été transmis, puis décide de la marche à suivre.
+L'autorité d'instruction examine sans retard les dénonciations ainsi que les rapports et communications
+qui lui ont été transmis par les organes de police du canton et des communes [Teneur du 11. 3. 2007] , puis
+décide de la marche à suivre.
 Art. 224
 Enquête de police
 1 L'autorité d'instruction peut ordonner une enquête de police si elle estime que ce mode de procéder est
@@ -2424,8 +2447,9 @@ nécessaire
 1. en vue d'élucider les faits qui sont à la base de rumeurs ou d'actes suspects parvenus à sa
 connaissance dans l'exercice de ses fonctions;
 2. dans les cas prévus à l'article 165.
-2 Elle est habilitée à donner à la police des instructions pour le déroulement de l'enquête.
+2 Elle est habilitée à donner à la Police cantonale [Teneur du 11. 3. 2007] des instructions pour le
 
+déroulement de l'enquête.
 Art. 225
 Compétence à raison du lieu
 L'autorité d'instruction qui ne s'estime pas compétente à raison du lieu procède selon l'article 7 en matière
@@ -2461,7 +2485,6 @@ recherches qu'il ne s'agit pas d'un acte susceptible d'être poursuivi ou que l'
 l'autorité d'instruction adresse au Ministère public une proposition brièvement motivée de ne pas ouvrir
 l'action publique.
 Art. 229
-
 c Dispositions communes
 1 Si le Ministère public adhère à cette proposition, il en est ainsi décidé. S'il n'y adhère pas, l'action
 
@@ -2492,6 +2515,7 @@ Réquisitions du Ministère public
 Le Ministère public peut requérir de l'autorité d'instruction
 1. l'ouverture d'une procédure d'enquête de police;
 2. l'ouverture de l'action publique;
+
 3. l'ouverture d'une instruction dans les cas énoncés à l'article 230, chiffre 3.
 Art. 233
 Procédure après l'ouverture de l'action publique
@@ -2511,7 +2535,6 @@ Ouverture de l’action publique et de l’instruction dans une procédure péna
 2 Elle peut, à titre exceptionnel, décerner un mandat de répression ou renvoyer l’affaire, avec l’accord du
 
 Ministère public, au président ou à la présidente du tribunal.
-
 3 Une instruction ouverte contre une personne inculpée ou contre inconnu dans une affaire connexe peut
 
 être jointe à l’instruction dirigée contre une entreprise.
@@ -2539,13 +2562,14 @@ Lorsque l'enquête exige des connaissances spéciales en criminalistique ou qu'e
 relevant de la médecine légale ou de la chimie, l'autorité d'instruction fait appel immédiatement à la police
 criminelle et, si besoin est, à l'IML ou à d'autres experts ou expertes qualifiés.
 Art. 238
-Réquisitions de l'autorité d'instruction à la police
-1 Après l'ouverture de l'action publique également, l'autorité d'instruction peut délivrer à la police le
+Réquisitions de l'autorité d'instruction à la Police cantonale [Teneur du 11. 3. 2007]
+1 Après l'ouverture de l'action publique également, l'autorité d'instruction peut délivrer à la Police
 
-mandat d'élucider certains faits déterminés.
-2 L'autorité d'instruction peut charger la police d'interroger les personnes inculpées et les tiers intervenant
+cantonale [Teneur du 11. 3. 2007] le mandat d'élucider certains faits déterminés.
+2 L'autorité d'instruction peut charger la Police cantonale [Teneur du 11. 3. 2007] d'interroger les personnes
 
-dans la procédure, notamment dans le cas de procédures impliquant un grand nombre de délits.
+inculpées et les tiers intervenant dans la procédure, notamment dans le cas de procédures impliquant un
+grand nombre de délits.
 3 L'article 208 est applicable par analogie à ces interrogatoires. Il est fait appel à une seconde personne,
 
 qui tient le procès-verbal. Les parties et leurs mandataires peuvent prendre part à la procédure
@@ -2567,7 +2591,6 @@ inconvénients majeurs.
 2 L'autorité d'instruction demande l'accord du Ministère public avant d'ordonner la disjonction de
 
 procédures jusqu'alors réunies.
-
 Art. 241
 Dénonciations réciproques; accidents de la circulation
 1 Les procédures pénales provoquées par des dénonciations réciproques peuvent être réunies si elles ont
@@ -2626,7 +2649,6 @@ L'indisponibilité des parties ou de leurs mandataires ne constitue pas un motif
 l'instruction.
 Art. 246
 c Droit pour les personnes arrêtées de communiquer avec leur défenseur ou défenseuse
-
 La personne arrêtée peut en tout temps communiquer sans aucune surveillance avec son défenseur ou
 sa défenseuse, que ce soit verbalement ou par écrit.
 Art. 247
@@ -2662,6 +2684,7 @@ conformément au 1er alinéa pour tout nouvel acte d'instruction important qui a
 3 L'autorité d'instruction clôt ensuite l'instruction.
 
 3. Non-lieu et renvoi au tribunal de répression
+
 3.1 Dispositions communes
 Art. 250
 Proposition de l'autorité d'instruction
@@ -2686,7 +2709,6 @@ d'instruction saisit la Chambre d'accusation, qui tranche.
 
 avant de se déterminer.
 Art. 252
-
 Notification de l'ordonnance
 1 L'autorité d'instruction notifie l'ordonnance qu'elle rend conjointement avec le Ministère public ou, le cas
 
@@ -2718,6 +2740,7 @@ si de nouveaux moyens de preuve ou de nouveaux faits à sa charge sont découver
 
 prononcé ensemble le non-lieu.
 3.3 Renvoi au tribunal de répression
+
 Art. 257
 Teneur de l'ordonnance de renvoi
 1 L'ordonnance de renvoi désigne
@@ -2741,7 +2764,6 @@ Tribunal de répression
 
 punissables contre le patrimoine ou des faux dans les titres sont en cause et que, pour leur appréciation,
 des connaissances économiques spéciales sont requises ou qu'un grand nombre de moyens de preuve
-
 écrits doivent être appréciés.
 3 Le Parquet général règle les modalités de détail par voie de directives.
 
@@ -2766,14 +2788,16 @@ Art. 262
 Conditions
 1 L’autorité d’instruction applique la procédure du mandat de répression si elle se propose de prononcer
 
-une amende, une peine pécuniaire de 30 jours-amende au plus, une peine privative de liberté ne
-dépassant pas un mois ou une exemption de peine. [Teneur du 14. 12. 2004]
+une amende, une peine pécuniaire de 90 jours-amende [Teneur du 5. 9. 2007] au plus, une peine privative
+de liberté ne dépassant pas trois mois [Teneur du 5. 9. 2007] ou une exemption de peine. [Teneur du 14. 12.
+2004]
 2 Le mandat de répression peut en outre ordonner la confiscation conformément aux articles 69 à 72 CPS
 
 [RS 311.0] [Teneur du 14. 12. 2004] et la rétention au sens de l'article 117 LiCCS [RSB 211.1] . [Teneur du
 20. 11. 2002]
 
 Art. 263
+
 Exclusion de la procédure du mandat de répression
 La procédure du mandat de répression est exclue
 1. lorsque des prétentions civiles sont présentées ou réservées dans la dénonciation;
@@ -2795,7 +2819,6 @@ Contenu du mandat de répression
 1. la spécification de l'acte punissable, la date et le lieu où il a été commis ainsi que la date de la
 dénonciation;
 2. les dispositions légales appliquées;
-
 3. la sanction ordonnée;
 4. la décision concernant des points secondaires (frais de procédure, montant des droits éludés,
 confiscation éventuelle);
@@ -2806,10 +2829,10 @@ confiscation éventuelle);
 décision ou que le droit fédéral l’exige. [Teneur du 14. 12. 2004]
 Art. 265a [Introduit le 14. 12. 2004]
 Travail d’intérêt général
-1 L’autorité d’instruction peut, avec le consentement de la personne inculpée, ordonner dans le mandat de
+1 Dans la procédure du mandat de répression, l'autorité d'instruction peut, avec le consentement de la
 
-répression un travail d’intérêt général de 120 heures au plus en lieu et place d’une amende ou d’une peine
-pécuniaire.
+personne inculpée, ordonner un travail d'intérêt général en lieu et place d'une amende ou d'une peine
+pécuniaire. [Teneur du 5. 9. 2007]
 2 Si l’autorité d’instruction envisage d’ordonner un travail d’intérêt général,mais ne dispose pas encore du
 
 consentement de la personne inculpée, elle informe cette dernière, dans le mandat de répression, de la
@@ -2824,12 +2847,13 @@ procès-verbal.
 Art. 266
 Opposition de la personne inculpée
 La personne inculpée peut, dans les dix jours, former opposition par écrit ou oralement devant l'autorité
-d'instruction. L'opposition peut être motivée par écrit. Si la notification est effectuée par un ou une
-fonctionnaire de police, l'opposition pourra être formée oralement devant celui-ci ou celle-ci, qui en
-prendra acte dans le procès-verbal de notification.
+d'instruction. L'opposition peut être motivée par écrit. Si la notification est effectuée par les organes de
+police du canton et des communes [Teneur du 11. 3. 2007] , l'opposition pourra être formée oralement
+devant ceux-ci, qui en prendront [Teneur du 11. 3. 2007] acte dans le procès-verbal de notification.
 Art. 267 [Teneur du 14. 12. 2004]
 Opposition du Ministère public
 Exception faite des mandats de répression sanctionnant une contravention, tous ceux non frappés
+
 d'opposition sont communiqués au Ministère public dans les dix jours qui suivent l'expiration du délai
 d'opposition. Celui-ci peut former opposition dans un délai de dix jours dès réception du dossier.
 Art. 268
@@ -2849,7 +2873,6 @@ S'il est formé opposition, l'autorité d'instruction transmet le dossier au ou 
 public a fait opposition, elle en informe la personne inculpée.
 IV. Procédure des débats
 1. Opérations préliminaires aux débats
-
 Art. 271
 Par le ou la juge unique
 a Première audition
@@ -2884,6 +2907,7 @@ c Fixation des débats
 Le ou la juge fixe la date des débats
 1. lorsqu'une affaire est renvoyée en jugement après clôture de l'instruction;
 2. lorsque la procédure selon les articles 271 et 272 n'a pas abouti au règlement de l'affaire;
+
 3. lorsque, suite à une opposition au mandat de répression, cela lui semble plus opportun que de
 procéder à une première audition.
 Art. 274
@@ -2942,6 +2966,7 @@ e Administration anticipée des preuves
 1 S'il est vraisemblable qu'il sera impossible d'administrer des preuves aux débats, le ou la juge qui dirige
 
 la procédure peut, au préalable, les administrer ou les faire administrer par un membre du tribunal ou par
+
 voie d'entraide judiciaire.
 2 Les parties ont le droit de participer à l'administration des preuves.
 
@@ -2967,7 +2992,6 @@ son indisponibilité.
 
 Art. 281
 g Réquisition de preuves des parties
-
 1 Chaque partie peut demander au ou à la juge qui dirige la procédure d'administrer des preuves. Elle
 
 présentera sa requête, brièvement motivée, assez tôt pour qu'il n'y ait pas lieu d'ajourner les débats sous
@@ -3002,6 +3026,7 @@ Comparution des parties; dispense
 ou la juge qui dirige la procédure ou le tribunal peut, sur requête, les dispenser pour des motifs importants
 de participer aux débats ou à une partie de ceux-ci; dans ce cas, elles peuvent se faire représenter par un
 ou une mandataire.
+
 Art. 285
 Défaut des parties
 1 Lorsqu'une partie qui fait défaut ne peut être amenée séance tenante, les débats sont interrompus et le
@@ -3027,7 +3052,6 @@ Art. 287
 Poursuite des débats après exclusion en vertu de la police de l'audience
 Les débats peuvent suivre leur cours quand bien même la personne inculpée ou la partie plaignante ou
 civile en ont été exclues en vertu de la police d'audience. La partie concernée reçoit au préalable un
-
 avertissement et est rendue attentive au fait que les débats pourront avoir lieu en son absence.
 Art. 288
 Transaction sur l'action civile
@@ -3058,6 +3082,7 @@ Art. 290
 Appel contre le jugement sur questions préjudicielles ou incidentes
 a Principe
 Les jugements sur questions préjudicielles ou incidentes sont susceptibles d'appel lorsqu'ils ont mis fin à
+
 l'instance.
 Art. 291
 b En cas d'exclusion de la partie plaignante ou civile
@@ -3084,7 +3109,6 @@ interruption.
 2 Les débats qui sont ajournés pour des raisons particulières, notamment lorsque des mesures
 
 d'administration de preuves supplémentaires sont ordonnées, doivent reprendre leur cours dès que
-
 possible.
 Art. 294
 Scission des débats
@@ -3142,7 +3166,6 @@ d Fondement de la preuve [Teneur du 20. 11. 2002]
 5. les procès-verbaux des phases antérieures de la procédure, en particulier de l'instruction, d'une
 inspection des lieux, d'une saisie, d'une perquisition, d'une enquête et des résultats des mesures
 de surveillance;
-
 6. les procès-verbaux d'audition pendant l'instruction,
 
 2
@@ -3191,6 +3214,7 @@ consentement des parties présentes.
 de participants ou de participantes, le tribunal a la faculté soit de retourner le dossier à l'autorité
 d'instruction pour complément d'instruction, soit de vider la cause telle qu'elle lui a été déférée. Les actes
 punissables nouvellement découverts sont alors l'objet d'une procédure distincte.
+
 Art. 301
 Jonction, disjonction, suspension
 Les articles 240 à 242 s'appliquent par analogie en ce qui concerne la jonction, la disjonction et la
@@ -3244,6 +3268,7 @@ dans la dénonciation.
 3 S'il a été fait opposition à un mandat de répression, le tribunal fixe librement la peine.
 
 Art. 309
+
 Teneur du jugement
 1 Tout jugement final sur le fond comporte l'acquittement ou un verdict de culpabilité avec ou sans
 
@@ -3271,7 +3296,6 @@ civile est renvoyée. La partie civile conserve le droit de faire valoir ses pr�
 L'article 163, 1er alinéa CPC [RSB 271.1] est applicable par analogie.
 Art. 311
 Dispositif du jugement
-
 Le dispositif du jugement indique
 1. le jugement rendu sur la culpabilité;
 2. la sanction prononcée (peine, mesure thérapeutique, internement); [Teneur du 14. 12. 2004]
@@ -3313,6 +3337,7 @@ Considérants écrits du jugement
 1 Le rédacteur ou la rédactrice du procès-verbal rédige dans un délai de 60 jours les considérants du
 
 jugement qui portent sur tous les points du dispositif.
+
 2 Le rédacteur ou la rédactrice du procès-verbal est responsable de la rédaction des considérants; le ou la
 
 juge qui a dirigé la procédure veille au respect du délai.
@@ -3374,6 +3399,7 @@ a Débats
 Si des débats ont lieu, les dispositions concernant l'audience des débats s'appliquent par analogie à la
 procédure.
 Art. 320
+
 b Défense
 Les articles 50 et 51 s'appliquent par analogie en ce qui concerne la défense obligatoire et la défense
 d'office.
@@ -3441,6 +3467,7 @@ recourante.
 3 Dans le cas de l'article 323, 1er alinéa, chiffre 2, elle donne la possibilité à la personne inculpée de se
 
 prononcer dans un délai de dix jours. Cette possibilité est également accordée aux autres parties et aux
+
 tiers intervenant dans la procédure qui pourraient être personnellement touchés par la décision sur
 recours.
 4 Le dossier est ensuite envoyé immédiatement à la Chambre d'accusation.
@@ -3456,7 +3483,6 @@ Décision
 général pour qu'il dépose des conclusions. Dans le cas énoncé à l'article 248, elle peut demander aux
 procureurs et procureures régionaux ou aux procureurs et procureures cantonaux de se prononcer. Elle
 peut ordonner un deuxième échange des mémoires si elle procède à un complément d'instruction.
-
 2 Le dossier et la décision sont retournés à l'autorité d'instruction ou au tribunal compétents. Cette autorité
 
 notifie le jugement au recourant ou à la recourante et, si besoin est, aux autres parties et aux tiers
@@ -3497,6 +3523,7 @@ l'omission faisant l'objet de la prise à partie.
 
 exceptionnel, tenir une audience ou ordonner un second échange des mémoires.
 Art. 332
+
 Effet suspensif, mesures provisoires
 Le dépôt de la prise à partie n'a d'effet suspensif que lorsque le président ou la présidente de la Chambre
 d'accusation l'ordonne. En cas de besoin, celui-ci ou celle-ci peut prendre des mesures provisoires afin de
@@ -3511,7 +3538,6 @@ nécessaires. L'article 27, 1er alinéa est applicable par analogie.
 la loi du 5 novembre 1992 sur le statut général de la fonction publique (loi sur le personnel) [Abrogée par L
 du 16. 9. 2004 sur le personnel (LPers); RSB 153.01] ou une procédure pénale.
 3. Appel
-
 3.1 Généralités
 Art. 334
 Principe
@@ -3552,6 +3578,7 @@ Appel du Ministère public
 Tout appel interjeté par le Ministère public permet de réformer le jugement attaqué en faveur ou en
 défaveur de la personne inculpée ou de l'annuler.
 Art. 338
+
 Etendue et limites de l'appel
 1 L'appel peut viser le jugement dans son ensemble ou se limiter à certaines de ses parties.
 2 Est recevable l'appel limité
@@ -3564,7 +3591,6 @@ Etendue et limites de l'appel
 
 5. aux prétentions civiles; en cas de cumul de prétentions, à certaines d'entre elles;
 6. à l'indemnité;
-
 7. aux frais;
 8. à d'autres prestations publiques.
 3 L'appelant ou l'appelante indique les parties du jugement sur lesquelles porte son appel. S'il ou elle
@@ -3607,6 +3633,7 @@ L'appel peut être retiré jusqu'à la fin de l'audience d'appel et, en procédu
 l'échange des mémoires.
 3.2 Procédure d'appel
 Art. 343
+
 Principe
 Les prescriptions sur la procédure des débats s'appliquent par analogie à la procédure de recours, à
 moins qu'il en soit disposé autrement ci-après.
@@ -3617,7 +3644,6 @@ circulation. Il ou elle est habilité(e)
 1. à fixer la durée des plaidoiries des parties lors des débaux oraux;
 2. à limiter, d'office ou sur requête d'une partie, la procédure à la question de l'annulation du
 jugement rendu en première instance (art. 360).
-
 Art. 345
 Recevabilité
 1 Si le ou la juge qui dirige la procédure estime que l'appel est tardif ou irrecevable pour tout autre motif, il
@@ -3665,6 +3691,7 @@ Invitation à prendre position
 
 compléments de preuve (art. 338, 3e al.), ou s'il ou elle l'a fait de manière insuffisante, le ou la juge qui
 dirige la procédure l'invite à prendre position dans un délai qu'il ou elle fixe. En outre, une motivation écrite
+
 de l'appel peut être exigée, en particulier dans les cas complexes.
 2 Si aucune réponse n'est donnée ou que la motivation demandée n'est pas produite dans le délai imparti,
 
@@ -3717,6 +3744,7 @@ procédure qui ont interjeté appel
 2. de se faire représenter par un ou une mandataire, ou
 3. de produire un mémoire écrit.
 3 Le ou la juge qui dirige la procédure peut ordonner la comparution personnelle.
+
 4 Le Parquet général peut comparaître personnellement ou produire un mémoire écrit.
 5 Les mémoires écrits des parties sont notifiés dans la forme requise aux autres parties; ils sont
 
@@ -3730,7 +3758,6 @@ prévues à l'article 354.
 
 à comparaître conformément aux dispositions légales, l'audience se poursuit malgré leur absence.
 Art. 356
-
 c Plaidoiries
 Après exécution d'un éventuel complément de preuve, l'appelant ou l'appelante plaide en premier sur le
 fond; le Parquet général plaide avant la partie plaignante ou civile et celle-ci avant la personne inculpée.
@@ -3778,6 +3805,7 @@ besoin être éliminées du dossier.
 
 par analogie au nouveau jugement.
 Art. 361
+
 d Communication du dispositif du jugement et des considérants
 1 Le dispositif et les considérants du jugement sont toujours communiqués par écrit aux parties.
 2 Ils sont également adressés au tribunal de première instance et au Ministère public.
@@ -3834,6 +3862,7 @@ tant que le délai continue à courir, mais il ne sera entré en matière sur l'
 du défaut est rejetée.
 5. Revision
 Art. 368
+
 Motifs de revision
 1 La revision de tout jugement final entré en force peut être demandée
 
@@ -3844,7 +3873,6 @@ personne acquittée;
 2. lorsque le résultat de la procédure pénale a été influencé par un acte punissable, ce qui doit, en
 règle générale, être constaté par un jugement pénal;
 3. lorsqu'un jugement pénal rendu postérieurement est en contradiction manifeste avec le premier;
-
 4. lorsque la Cour européenne des droits de l'homme ou le Comité des ministres du Conseil de
 l'Europe admet un recours individuel pour violation de la Convention de sauvegarde des droits de
 l'homme et des libertés fondamentales du 4 novembre 1950 [RS 0.101] et de ses protocoles et
@@ -3892,6 +3920,7 @@ Art. 373
 Procédure
 a Généralités
 Le ou la juge qui dirige la procédure désigne deux rapporteurs ou rapporteuses et fait circuler le dossier.
+
 Art. 374
 b Non-entrée en matière
 La Cour de cassation n'entre pas en matière si la demande est manifestement irrecevable ou dénuée de
@@ -3901,7 +3930,6 @@ Art. 375
 c Invitation à prendre position
 Dans les autres cas, le ou la juge qui dirige la procédure impartit un délai pour prendre position à la partie
 adverse et au Parquet général, si la demande n'émane pas du Ministère public, ainsi qu'aux personnes
-
 participant à la procédure au sens de l'article 370, 3e alinéa.
 Art. 376
 d Administration des preuves
@@ -3945,6 +3973,7 @@ Des preuves sont administrées au cours de la nouvelle procédure dans la mesure
 procédure antérieure et les preuves administrées en procédure de revision ne suffisent pas pour statuer.
 Art. 382
 b Condamnation
+
 1 Si la personne inculpée est derechef condamnée, la peine déjà subie est déduite de la nouvelle. Si cette
 
 dernière est notablement inférieure, une indemnité peut être versée à la personne condamnée.
@@ -4005,6 +4034,7 @@ personne inculpée. Les personnes concernées ont au préalable la possibilité 
 Art. 388
 Action civile
 Les frais de procédure causés uniquement par le jugement de l'action civile sont par principe à la charge
+
 de la partie qui succombe dans cette action. Les articles 58 et 59 CPC [RSB 271.1] s'appliquent par
 analogie.
 Art. 389
@@ -4012,7 +4042,6 @@ Frais mis à la charge du canton
 Réserve faite de l'article 390, le canton supporte les frais de procédure
 1. lorsqu'il n'est pas donné suite à une dénonciation (art. 227);
 2. lorsque l'action publique n'est pas ouverte (art. 228);
-
 3. lorsqu'il y a non-lieu (art. 250, 2e al.);
 4. lorsqu'il y a acquittement (art. 309, 1er al.);
 5. lorsqu'il n'est pas donné d'autre suite à la procédure (art. 309, 2e al.).
@@ -4062,13 +4091,13 @@ joints au fond.
 3 Si le Tribunal fédéral annule un jugement cantonal de dernière instance, les frais de la procédure
 
 cantonale sont mis à la charge soit du canton, soit des parties, selon le principe de l'équité.
+
 Art. 394
 c Application par analogie
 Pour le surplus, les dispositions générales concernant les frais de procédure s'appliquent par analogie
 également à la procédure de recours.
 Art. 395
 Autres cas
-
 Le canton supporte les frais de procédure dans tous les autres cas qui ne sont pas réglés ci-dessus.
 2. Dépens
 Art. 396
@@ -4117,13 +4146,13 @@ Ampleur
 L'indemnité comprend en règle générale
 1. le remboursement des frais et débours engendrés par l'exercice justifié des droits de partie,
 notamment une indemnisation équitable des frais de défense;
+
 2. l'indemnisation du préjudice résultant de la participation nécessaire à la procédure pénale et du
 dommage matériel causé par l'exécution du jugement tels que pertes de salaire et de gains;
 3. la réparation du tort moral pour l'atteinte particulièrement grave portée aux intérêts personnels,
 notamment en cas de privation de liberté.
 Art. 401
 Indemnité refusée ou réduite
-
 1 L'indemnité est refusée ou réduite
 
 1. lorsque le préjudice causé par la procédure pénale est insignifiant;
@@ -4171,6 +4200,7 @@ indemnité équitable pour avoir participé à la procédure de recours.
 Art. 406
 c Annulation par la juridiction d'appel
 Si l'instance d'appel annule le jugement de première instance conformément à l'article 360, les parties se
+
 voient allouer une indemnité équitable pour les frais et débours découlant de la procédure d'appel et de la
 partie annulée de la procédure de première instance.
 Art. 407
@@ -4179,7 +4209,6 @@ Versement par le canton; recours
 2 Le jugement peut condamner la partie plaignante ou civile, la partie ayant porté plainte ou le
 
 dénonciateur ou la dénonciatrice au versement d'une partie ou de la totalité de l'indemnité s'ils ont fait
-
 preuve de mauvaise foi ou de négligence grave. Le canton ne dispose pas de ce droit de recours à l'égard
 des autorités de poursuite pénale.
 VII. Entrée en force et exécution
@@ -4211,7 +4240,7 @@ dossier.
 3 La date de l'entrée en force est communiquée aux parties et, si besoin est, aux tiers qui sont intervenus
 
 dans la procédure, pour autant que le dépôt du recours ait été porté à leur connaissance.
-Art. 410 [Teneur du14. 12. 2004]
+Art. 410 [Teneur du 14. 12. 2004]
 Transmission des jugements et des dossiers pénaux [Teneur du 25. 6. 2003]
 1 Les autorités d’instruction, ainsi que les tribunaux de première instance et d’instance supérieure
 
@@ -4297,6 +4326,7 @@ l'exécution par voie de poursuite pour dettes. La personne condamnée qui est i
 d'une poursuite, réserve faite d'un retour à meilleure fortune. [Ancien alinéa 3]
 Art. 430
 Prescription des prétentions du canton
+
 Les prétentions du canton au paiement des frais de procédure et son droit de recours concernant les
 indemnités se prescrivent par dix ans à compter de l'entrée en force du jugement ou de la décision.
 Art. 431
@@ -4316,9 +4346,11 @@ a En cas d’autres mesures [Teneur du 14. 12. 2004]
 3. la publication de l’interdiction d’exercer une profession prononcée en application de l’article 67
 CPS; [Teneur du 14. 12. 2004]
 4. ... [Abrogé le 14. 12. 2004]
-2 En cas de nécessité, le préfet ou la préfète fait appel à des fonctionnaires de police pour procéder à
+2 En cas de nécessité, le préfet ou la préfète fait appel aux organes de police du canton et des communes
 
-l'exécution. Il ou elle peut les autoriser à pénétrer dans des maisons, appartements et locaux clos.
+[Teneur du 11. 3. 2007] pour procéder à l'exécution. Il ou elle peut les autoriser à pénétrer dans des
+maisons, appartements et locaux clos.
+
 Art. 433
 b En cas de condamnation à fournir une prestation
 1 Si le jugement condamne à fournir une prestation, le préfet ou la préfète somme la personne
@@ -4350,6 +4382,7 @@ peines pécuniaires de dix jours-amende au plus; [Teneur du 14. 12. 2004]
 Art. 436
 Recours en grâce
 1 Le droit de recourir en grâce est régi par l'article 395 CPS [RS 311.0].
+
 2 Le recours en grâce sera formé par écrit ou oralement devant le préfet ou la préfète ou la direction de
 
 l'établissement pénitentiaire. Le recours formé oralement fera l'objet d'un procès-verbal signé par le
@@ -4362,7 +4395,6 @@ condamnation et à la direction de l'établissement pénitentiaire. Il soumet en
 compétente.
 Art. 437
 Effet suspensif
-
 1 Le recours en grâce n'a pas d'effet suspensif.
 2 En règle générale, l’autorité d’exécution ajourne cependant l’exécution de la peine lorsqu’il s’agit d’une
 
@@ -4422,7 +4454,6 @@ saisie. Le tribunal d'arrondissement compétent intervient à la place de la Cou
 criminelle ou du tribunal de district et le président ou la présidente du tribunal d'arrondissement compétent
 intervient à la place de celui ou de celle d'un tribunal de district. Le présent Code fait règle en ce qui
 concerne les voies de recours.
-
 2 Si les citations aux débats n'ont pas encore été envoyées, la cause est renvoyée d'office au tribunal
 
 compétent en vertu du présent Code.
@@ -4467,6 +4498,7 @@ Les actes législatifs suivants sont modifiés:
 Art. 448
 Abrogation d'un acte législatif
 Le Code de procédure pénale du canton de Berne du 20 mai 1928 est abrogé.
+
 Art. 449
 Entrée en vigueur
 1 Le Conseil-exécutif fixe la date d'entrée en vigueur du présent Code.
@@ -4477,7 +4509,6 @@ Au nom du Grand Conseil,
 le président: Marthaler
 le chancelier: Krähenbühl
 ACE No 2348 du 6 septembre 1995:
-
 entrée en vigueur le 1er janvier 1997 à l'exception du titre IVa, c'est-à-dire l'article 31 de la loi du 6 octobre
 1940 sur l'introduction du Code pénal suisse.
 Appendice
@@ -4507,3 +4538,7 @@ ROB 06–39; L concernant l'adaptation de lois à la législation fédérale sur
 personnes du même sexe; en vigueur dès le 1. 1. 2007
 28.3.2006 L
 ROB 06–94 (art. 47); L sur les avocats et les avocates (LA); en vigueur dès le 1. 1. 2007
+11.3.2007 L
+ROB 07–91 (II.); L sur la police (LPol); en vigueur dès le 1. 1. 2008
+5.9.2007 L
+ROB 08–22; en vigueur dès le 1. 4. 2008
