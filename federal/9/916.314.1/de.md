@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/787_787_787"
 title: "Verordnung vom 27. Juni 1984 über die Unterstützung des Beratungs- und Gesundheitsdienstes in der Schweinehaltung (SGDV)"
 short: "SGDV"
 lang: "de"
-version: "2003-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/787_787_787/20030501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-787_787_787-20030501-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/787_787_787/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-787_787_787-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,16 +16,18 @@ Verordnung
 916.314.1
 
 (SGDV)
-vom 27. Juni 1984 (Stand am 6. Mai 2003)
+vom 27. Juni 1984 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 142 Absatz 1 Buchstabe b des Landwirtschaftsgesetzes1 2
+gestützt auf Artikel 142 Absatz 1 Buchstabe b des Landwirtschaftsgesetzes vom
+29. April 19981 2
 und auf Artikel 11a des Tierseuchengesetzes vom 1. Juli 19663,
 verordnet:
 
 1. Abschnitt: Grundsätze
 Art. 1
 1 Der Bund unterstützt den Aufbau und die Erhaltung gesunder, wirtschaftlicher
+
 Schweinebestände.
 2 Er leistet dem Schweizerischen Beratungs- und Gesundheitsdienst in der Schwei-
 
@@ -43,7 +45,8 @@ Beratung (4. Abschnitt) erfüllt sind.
 2 Ausserdem hängt der Bundesbeitrag davon ab, dass der Kanton einen jährlichen
 
 Beitrag von mindestens 90 Prozent des Bundesbeitrags an den Träger bezahlt, der
-für sein Gebiet zuständig ist. Der Beitrag des Kantons bemisst sich zu gleichen Teilen nach der Zahl:
+für sein Gebiet zuständig ist. Der Beitrag des Kantons bemisst sich zu gleichen
+Teilen nach der Zahl:
 a.
 
 der SGD-Betriebe;
@@ -149,7 +152,7 @@ Mitgliedschaft
 
 Mitglied eines Trägers sein. Die Träger sind verpflichtet, diese Schweinehalter ihres
 Einzugsgebiets aufzunehmen.
-2 Im übrigen umschreiben die Träger den Kreis ihrer Mitglieder.
+2 Im Übrigen umschreiben die Träger den Kreis ihrer Mitglieder.
 
 Art. 9
 
@@ -157,11 +160,12 @@ Koordination
 
 1 Bestehen mehrere Träger des SGD, so müssen sie sich über die Einzugsgebiete
 
-verständigen, damit diese sich nicht überschneiden und das Gebiet der Schweiz lükkenlos abdecken. Die Kantone sind anzuhören.
+verständigen, damit diese sich nicht überschneiden und das Gebiet der Schweiz
+lückenlos abdecken. Die Kantone sind anzuhören.
 2 Die Träger müssen durch ein geeignetes Koordinationsorgan sicherstellen, dass die
+
 Beratung und die Massnahmen in der ganzen Schweiz nach den gleichen fachlichen
 Grundsätzen durchgeführt werden.
-
 Art. 10
 
 Finanzierung
@@ -213,7 +217,6 @@ die Kosten aufkommen.
 3
 
 916.314.1
-
 Art. 12
 
 Landwirtschaft
@@ -273,27 +276,18 @@ wie reinfizierte Bestände betreut werden.
 ment) zur Genehmigung vorgelegt werden. Das Departement kann von den Trägem
 verlangen, dass sie das Reglement neuen Bedürfnissen und Erkenntnissen anpassen.
 
-5. Abschnitt: Aufsicht und SGD-Kommission6
-Art. 15
-
-Aufsicht
-
-1 Der SGD untersteht der Aufsicht des Bundesamtes für Veterinärwesen.7
-
-6
-7
-
 4
-
-Fassung gemäss Art. 15 Abs. 2 der V vom 13. Jan. 1999 über die Unterstützung
-des Beratungs- und Gesundheitsdienstes für Kleinwiederkäuer (SR 916.405.4).
-Fassung gemäss Art. 15 Abs. 2 der V vom 13. Jan. 1999 über die Unterstützung
-des Beratungs- und Gesundheitsdienstes für Kleinwiederkäuer (SR 916.405.4).
 
 Beratungs- und Gesundheitsdienst in der Schweinehaltung
 
 916.314.1
 
+5. Abschnitt: Aufsicht6
+Art. 15
+
+...7
+
+1 Der SGD untersteht der Aufsicht des Bundesamtes für Veterinärwesen.8
 2 Die Organe des SGD müssen die erforderlichen Auskünfte erteilen:
 
 a.
@@ -304,7 +298,7 @@ Fachberatung;
 b.
 
 dem Bundesamt für Veterinärwesen in fachtechnischen Belangen der Veterinärmedizin und des Tierschutzes sowie in Belangen der Ausrichtung des
-Bundesbeitrags.8
+Bundesbeitrags.9
 
 3 Die Bundesämter werden zu den Sitzungen und Versammlungen der Organe des
 
@@ -312,53 +306,31 @@ SGD eingeladen. Sie erhalten die Sitzungsunterlagen und -protokolle.
 4 Den Bundesämtern und den Kantonen sind der Geschäftsbericht, die Jahresrech-
 
 nung, der Voranschlag, das Reglement und die Tarife zuzustellen.
-Art. 16
+Art. 1610
+Art. 1711
 
-SGD-Kommission
+6
 
-1 Das Departement wählt eine SGD-Kommission aus 7-9 Mitgliedern. Es bestimmt
-
-den Präsidenten und den Sekretär aus dem Kreis der Kommissionsmitglieder.
-2 Die Bundesämter für Landwirtschaft und für Veterinärwesen nehmen an den Sit-
-
-zungen der Kommission teil.
-3 Die Kommission:
-
-a.
-
-überwacht die Einhaltung dieser Verordnung und des SGD-Reglements;
-
-b.
-
-berät den SGD;
-
-c.9
-
-beantragt dem Bundesamt für Veterinärwesen gegebenenfalls die Verweigerung, Kürzung oder Rückforderung des Bundesbeitrags sowie aufsichtsrechtliche Massnahmen;
-
-d.10 erstattet dem Bundesamt für Veterinärwesen jährlich Bericht über ihre
-Tätigkeiten und ihre Feststellungen.
-4 Die Mitglieder der Kommission werden vom Bund nach den Ansätzen der Ver-
-
-ordnung vom 12. Dezember 199611 über die Taggelder und Vergütungen der Mitglieder ausserparlamentarischer Kommissionen entschädigt.12
-Art. 1713
+7
 
 8
 9
 10
-11
-12
-13
 
+11
+
+Fassung gemäss Ziff. II 11 der V vom 12. Sept. 2007 über die Aufhebung und Anpassung von Verordnungen im Rahmen der Neuordnung der ausserparlamentarischen
+Kommissionen, in Kraft seit 1. Jan. 2008 (AS 2007 4525).
+Aufgehoben durch Ziff. II 11 der V vom 12. Sept. 2007 über die Aufhebung und
+Anpassung von Verordnungen im Rahmen der Neuordnung der ausserparlamentarischen
+Kommissionen, mit Wirkung seit 1. Jan. 2008 (AS 2007 4525).
 Fassung gemäss Art. 15 Abs. 2 der V vom 13. Jan. 1999 über die Unterstützung
 des Beratungs- und Gesundheitsdienstes für Kleinwiederkäuer (SR 916.405.4).
 Fassung gemäss Art. 15 Abs. 2 der V vom 13. Jan. 1999 über die Unterstützung
 des Beratungs- und Gesundheitsdienstes für Kleinwiederkäuer (SR 916.405.4).
-Fassung gemäss Art. 15 Abs. 2 der V vom 13. Jan. 1999 über die Unterstützung
-des Beratungs- und Gesundheitsdienstes für Kleinwiederkäuer (SR 916.405.4).
-SR 172.311
-Fassung gemäss Art. 15 Abs. 2 der V vom 13. Jan. 1999 über die Unterstützung
-des Beratungs- und Gesundheitsdienstes für Kleinwiederkäuer (SR 916.405.4).
+Aufgehoben durch Ziff. II 11 der V vom 12. Sept. 2007 über die Aufhebung und
+Anpassung von Verordnungen im Rahmen der Neuordnung der ausserparlamentarischen
+Kommissionen, mit Wirkung seit 1. Jan. 2008 (AS 2007 4525).
 Aufgehoben durch Art. 15 Abs. 2 der V vom 13. Jan. 1999 über die Unterstützung
 des Beratungs- und Gesundheitsdienstes für Kleinwiederkäuer (SR 916.405.4).
 
@@ -369,7 +341,7 @@ des Beratungs- und Gesundheitsdienstes für Kleinwiederkäuer (SR 916.405.4).
 Landwirtschaft
 
 6. Abschnitt: Schlussbestimmungen
-Art. 1814
+Art. 1812
 
 Vollzug
 
@@ -379,7 +351,7 @@ Art. 19
 
 Aufhebung bisherigen Rechts
 
-Der Bundesratsbeschluss vom 2. Juli 196515 über die Unterstützung des Beratungsund Gesundheitsdienstes in der Schweinezucht sowie die Bekämpfung gemeingefährlicher Krankheiten der Schweine wird aufgehoben.
+Der Bundesratsbeschluss vom 2. Juli 196513 über die Unterstützung des Beratungsund Gesundheitsdienstes in der Schweinezucht sowie die Bekämpfung gemeingefährlicher Krankheiten der Schweine wird aufgehoben.
 Art. 20
 
 Übergangsbestimmung
@@ -393,8 +365,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1985 in Kraft.
 
-14
-15
+12
+13
 
 6
 
