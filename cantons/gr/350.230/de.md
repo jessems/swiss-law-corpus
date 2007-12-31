@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.230"
 title: "Verordnung über Gebühren und Entschädigung der im Strafverfahren mitwirkenden Personen sowie das Rechnungswesen"
 lang: "de"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/48178/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/48185/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9071"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ a)
 
 Art.
 
-2 7)
+2 7
 
 Untersuchungsverfahren
 
@@ -72,19 +72,15 @@ Gerichts-, Beschwerde- und Berufungsverfahren
 
 a)
 
-Verfahren vor Kantonsgericht
-
-Fr. 150.– bis 10000.–
+9 Verfahren vor Kantonsgericht als Berufungsinstanz
 
 b)
 
-Verfahren vor Kantonsgerichtsausschuss
-
-Fr. 80.– bis 4000.–
+... 10
 
 c)
 
-Verfahren vor Beschwerdekammer
+11 Verfahren vor Kantonsgericht als Beschwerdeinstanz
 
 Fr. 80.– bis 5000.–
 
@@ -102,22 +98,21 @@ Fr. 80.– bis 5000.–
 
 f)
 
-9 Verfahren vor Haftrichter
+12 Verfahren vor Haftrichter
 
 Fr. 80.– bis 500.–
 
 Art.
 
-4 10
+4 13
 
-a)
+Fr. 150.– bis 10000.–
 
 Jugendstrafverfahren
 
-Verfahren vor Schulbehörden nach Massgabe von Art.
-209 StPO 11)
+a)
 
-Fr. 20.– bis 200.–
+... 14
 
 b)
 
@@ -127,19 +122,19 @@ Fr. 30.– bis 300.–
 
 c)
 
-Verfahren vor Jugendgericht
+15 Verfahren vor Bezirksgerichtsausschuss als
+Jugendgericht
 
 Fr. 80.– bis 1300.–
 
-d)
-
-Verfahren vor Jugendkammer
+16 Verfahren vor Kantonsgericht
 
 Fr. 80.– bis 2000.–
 
+d)
 Art.
 
-5 12
+5 17
 
 Verfahren wegen Vergehen gegen die Ehre, und unlauteren Wettbewerbs
 
@@ -180,11 +175,11 @@ Art.
 Besondere Fälle
 
 In Straverfahren von ausserordentlichem Umfang, von besonderer Schwierigkeit oder mit mehreren Angeklagten können
-die Maximalgebühren entsprechend erhöht werden.
 
+die Maximalgebühren entsprechend erhöht werden.
 Art.
 
-7 13
+7 18
 
 Besondere Gebühren ausserhalb des Strafverfahrens
 
@@ -194,11 +189,11 @@ Fr. 10.– bis 150.–
 
 Abschriften, je Seite
 
-5.–
+Fr. 5.–
 
 Fotokopien, je Blatt
 
-1.50
+Fr. 1.50
 
 Auszüge und Bescheinigungen
 
@@ -210,7 +205,7 @@ Art.
 
 Strafverfahren vor Verwaltungsbehörden
 
-1 Im Strafverfahren vor Verwaltungsbehörden (Art. 177 ff. StPO 14 ) findet deren Gebührenordnung Anwendung.
+1 Im Strafverfahren vor Verwaltungsbehörden (Art. 177 ff. StPO 19 ) findet deren Gebührenordnung Anwendung.
 2 Die Auslagen werden sinngemäss nach den Bestimmungen dieser Verordnung berechnet.
 
 II.
@@ -219,7 +214,7 @@ Entschädigung der amtlichen Verteidiger
 
 Art.
 
-9 15
+9 20
 
 Grundsatz
 
@@ -231,7 +226,7 @@ Ansätze als Richtlinie. Die Entschädigung wird durch die mit der Sache befasst
 
 Art.
 
-10 16
+10 21
 
 Bemessung
 
@@ -240,7 +235,7 @@ Zeitaufwand, die Art der Bemühungen sowie die Schwierigkeit des Falles in tats�
 angemessen zu berücksichtigen.
 Art.
 
-11 17
+11 22
 
 Entschädigung nach Ermessen
 
@@ -262,60 +257,63 @@ Entschädigung an Zeugen und Sachverständige
 
 Zeugen, Auskunftspersonen
 
-18 Den Zeugen, welche in einem Strafverfahren zur Einvernahme vorgeladen werden, sind als Zeugengeld 20 Franken
+23 Den Zeugen, welche in einem Strafverfahren zur Einvernahme vorgeladen werden, sind als Zeugengeld 20 Franken
 
 je Stunde, jedoch im ganzen nicht mehr als 100 Franken für den Tag zu bezahlen.
+24 Bei erheblichem Verdienstausfall kann das Zeugengeld bis auf höchstens 200 Franken erhöht werden. Für jede
+auswärts einzunehmende Hauptmahlzeit, für das Übernachten und die Reiseauslagen gelten die jeweils für die Beamten
+des Kantons festgelegten Entschädigungsansätze. 25
 2
 
-19 Bei erheblichem Verdienstausfall kann das Zeugengeld bis auf höchstens 200 Franken erhöht werden. Für jede
-
-auswärts einzunehmende Hauptmahlzeit, für das Übernachten und die Reiseauslagen gelten die jeweils für die Beamten
-des Kantons festgelegten Entschädigungsansätze. 20
 3 Die gleichen Ansätze gelten für Auskunftspersonen, sofern die Untersuchung nicht auf sie ausgedehnt werden muss.
 4 Keinen Anspruch auf Zeugengeld haben der Kläger im Strafverfahren wegen Vergehen gegen die Ehre,
 
 Kreditschädigung oder unlauteren Wettbewerbs sowie der Geschädigte, wenn er adhäsionsweise eine zivilrechtliche
 Forderung geltend gemacht hat.
 Art.
+1
 
 14
 
 Sachverständige
 
-1 Das Honorar der Sachverständigen ist in der Regel vor Erteilung des Auftrages vom Untersuchungsrichter,
+26 Das Honorar der Sachverständigen ist in der Regel vor Erteilung des Auftrages vom Untersuchungsrichter,
 
-Jugendanwalt beziehungsweise Gerichtspräsidenten festzusetzen. Soweit bei umfangreichen Erhebungen und
+Jugendanwalt beziehungsweise Gerichtsvorsitzenden festzusetzen. Soweit bei umfangreichen Erhebungen und
 Expertisen das Honorar nicht im voraus festgesetzt werden kann, ist in der Regel ein Kostenvoranschlag über die
 mutmassliche Höhe der Honoraransprüche einzuholen.
 2
 
-21 Bevor der Untersuchungsrichter den Auftrag zu einem Gutachten erteilt, das voraussichtlich auf mehr als 5 000
+27 Bevor der Untersuchungsrichter den Auftrag zu einem Gutachten erteilt, das voraussichtlich auf mehr als 5 000
 
 Franken zu stehen kommt, hat er, soweit die Umstände es erlauben, die Genehmigung des Staatsanwaltes einzuholen.
+
 IV.
 
 Entschädigung der nicht festbesoldeten Gerichtspersonen und Strafuntersuchungsorgane
 
 Art.
 
-15 22
+15 28
 
 Art.
 
-16 23
+16 29
 
 Art.
 
-17 24
+17 30
 
 Art.
 
-18 25
+18 31
 
 V.
-Art.
 
 Rechnungswesen
+
+Art.
+
 19
 
 Rechnungsführung
@@ -338,11 +336,11 @@ des Kantons übernommen. Mit den Akten wird eine Kostenmeldung über die entstan
 Gericht weitergeleitet.
 2
 
-26 Eine Ausfertigung der Kostenmeldung ist der Finanzverwaltung einzusenden.
+32 Eine Ausfertigung der Kostenmeldung ist der Finanzverwaltung einzusenden.
 
 3
 
-27 Sicherstellungen nach Artikel 73 StPO 28 und Sicherheitsleistungen nach Artikel 83b StPO sind unverzüglich der
+33 Sicherstellungen nach Artikel 73 StPO 34 und Sicherheitsleistungen nach Artikel 83b StPO sind unverzüglich der
 
 Finanzverwaltung zu überweisen. Nach Schluss der Untersuchungen macht ihr die Staatsanwaltschaft Mitteilung über
 die weitere Verwendung des sichergestellten Gutes.
@@ -352,11 +350,11 @@ Staatsanwaltschaft direkt ab.
 Art.
 1
 
-21 29
+21 35
 
 Bezirks- und Kreisamt
 
-30 Bezirksamt und Kreisamt sorgen für den Einzug der den am Verfahren Beteiligten überbundenen Kosten. Sie
+36 Bezirksamt und Kreisamt sorgen für den Einzug der den am Verfahren Beteiligten überbundenen Kosten. Sie
 
 rechnen mit der Finanzverwaltung über die vom Kanton vorschussweise bezahlten Untersuchungskosten ab.
 2 Werden die Kosten im Urteil nur teilweise den Beteiligten überbunden oder sind sie nicht in vollem Umfang
@@ -366,18 +364,19 @@ verbleibender Betrag ist im Verhältnis der Untersuchungs- und Verteidigungskost
 Staats- und Bezirksgerichts- beziehungsweise Kreiskasse zu verteilen.
 3
 
-31 Bezirksamt und Kreisamt haben über den nicht erhältlichen Teil der Verfahrenskosten der Finanzverwaltung eine
+37 Bezirksamt und Kreisamt haben über den nicht erhältlichen Teil der Verfahrenskosten der Finanzverwaltung eine
 
 Verlustanzeige unter Beilage der Eintreibungsdokumente oder einer begründeten Abschreibungsverfügung einzureichen.
 Die Abschreibung darf erst erfolgen, wenn der Schuldner erfolglos betrieben worden oder die Einleitung des
 Betreibungsverfahrens aussichtslos ist.
-32 Die Entschädigung für den amtlichen Verteidiger ist durch die Bezirksgerichts- beziehungsweise Kreiskasse
+4
+
+38 Die Entschädigung für den amtlichen Verteidiger ist durch die Bezirksgerichts- beziehungsweise Kreiskasse
+
 auszuzahlen. Sind die Verfahrenskosten vom Staat zu übernehmen oder sind sie nicht innert 30 Tagen erhältlich, so
 kann das Bezirks- beziehungsweise Kreisamt dem Kanton für die Entschädigung des amtlichen Verteidigers Rechnung
 stellen. Werden die auferlegten Verfahrenskosten nachträglich ganz oder teilweise bezahlt, so ist die vergütete
 Entschädigung für den amtlichen Verteidiger dem Kanton anteilsmässig zu erstatten.
-4
-
 5 Erbringt der Kanton Leistungen, deren Kosten entsprechend der Vorschusspflicht von der Bezirksgerichtskasse oder
 
 der Kreiskasse zu tragen sind, wird dem Bezirk beziehungsweise Kreis für diese Aufwendungen Rechnung gestellt.
@@ -385,23 +384,24 @@ Diese Rechnungen sind auch dann zu begleichen, wenn die Kosten nicht einem am Ve
 werden können oder nicht erhältlich sind.
 Art.
 
-22 33
+22 39
 
 Art.
 
-23 34
+23 40
 
 Kantonsgericht
 
 Die Auszahlung der Entschädigungen veranlasst die Kantonsgerichtskanzlei, während der Einzug der Bussen, Kosten
 und andern Geldleistungen zugunsten der Staatskasse durch die Finanzverwaltung erfolgt.
+
 Art.
 
-24 35
+24 41
 
 Abrechnung über Sicherstellungen und Sicherheitsleistungen
 
-1 Bei Verbrechen und Vergehen verfallen die geleisteten Sicherstellungen (Art. 73 StPO 36 ) und die
+1 Bei Verbrechen und Vergehen verfallen die geleisteten Sicherstellungen (Art. 73 StPO 42 ) und die
 
 Sicherheitsleistungen (Art. 83b StPO) nach Eintritt der Verfolgungsverjährung dem Staate, bei Übertretungen dem für die
 Behandlung des Falles zuständigen Kreisamt.
@@ -411,7 +411,7 @@ Artikel 73 StPO sind zur Bezahlung einer allfälligen Busse und sodann zur Bezah
 verwenden.
 Art.
 
-25 37
+25 43
 
 Zustellung der Entscheide
 
@@ -437,7 +437,7 @@ Art.
 Beschwerde
 
 Da Beschwerdeverfahren richtet sich nach den bezüglichen Bestimmungen von Artikel 7 der grossrätlichen Verordnung
-über die Kosten im Strafverfahren. 38
+über die Kosten im Strafverfahren. 44
 Art.
 
 28
@@ -445,8 +445,8 @@ Art.
 Inkrafttreten
 
 Diese Verordnung tritt auf den 1. Januar 1975 in Kraft. Sie ersetzt die Verordnung über die Entschädigung der im
-Strafverfahren mitwirkenden Personen und das Rechnungswesen im Strafverfahren vom 13. Dezember 1958 39 ,
-revidiert am 14. September 1964 40 und am 6. Dezember 1971. 41
+Strafverfahren mitwirkenden Personen und das Rechnungswesen im Strafverfahren vom 13. Dezember 1958 45 ,
+revidiert am 14. September 1964 46 und am 6. Dezember 1971. 47
 Endnoten
 1
 
@@ -482,39 +482,45 @@ Fassung gemäss RB vom 13. August 2002
 
 9
 
-Einfügung gemäss RB vom 27. März 2000
+Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das
+Gerichtsorganisationsgesetz Art. 1, Ziff. 5, AGS 2007, KA 1048; am 1. Januar 2008 in Kraft getreten.
 
 10
 
-Fassung gemäss RB vom 13. August 2002
+Aufgehoben gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das
+Gerichtsorganisationsgesetz Art. 1, Ziff. 5, AGS 2007, KA 1048; am 1. Januar 2008 in Kraft getreten.
 
 11
 
-BR 350.000
+Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das
+Gerichtsorganisationsgesetz Art. 1, Ziff. 5, AGS 2007, KA 1048; am 1. Januar 2008 in Kraft getreten.
 
 12
 
-Fassung gemäss RB vom 13. August 2002
+Einfügung gemäss RB vom 27. März 2000
 
 13
 
-Fassung gemäss RB vom 9. Dezember 1996
+Fassung gemäss RB vom 13. August 2002
 
 14
 
-BR 350.000
+Aufgehoben gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das
+Gerichtsorganisationsgesetz Art. 1, Ziff. 5, AGS 2007, KA 1048; am 1. Januar 2008 in Kraft getreten.
 
 15
 
-Fassung gemäss RB vom 9. Dezember 1996
+Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das
+Gerichtsorganisationsgesetz Art. 1, Ziff. 5, AGS 2007, KA 1048; am 1. Januar 2008 in Kraft getreten.
 
 16
 
-Fassung gemäss RB vom 9. Dezember 1996
+Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das
+Gerichtsorganisationsgesetz Art. 1, Ziff. 5, AGS 2007, KA 1048; am 1. Januar 2008 in Kraft getreten.
 
 17
 
-Fassung gemäss RB vom 9. Dezember 1996
+Fassung gemäss RB vom 13. August 2002
 
 18
 
@@ -522,11 +528,11 @@ Fassung gemäss RB vom 9. Dezember 1996
 
 19
 
-Fassung gemäss RB vom 9. Dezember 1996
+BR 350.000
 
 20
 
-Art. 26 ff. Personalverordnung, BR 170.410
+Fassung gemäss RB vom 9. Dezember 1996
 
 21
 
@@ -534,65 +540,65 @@ Fassung gemäss RB vom 9. Dezember 1996
 
 22
 
-Aufhebung gemäss RB vom 27. März 2000
+Fassung gemäss RB vom 9. Dezember 1996
 
 23
 
-Aufhebung gemäss RB vom 27. März 2000
+Fassung gemäss RB vom 9. Dezember 1996
 
 24
 
-Aufhebung gemäss RB vom 27. März 2000
+Fassung gemäss RB vom 9. Dezember 1996
 
 25
 
-Aufhebung gemäss RB vom 27. März 2000
+Art. 26 ff. Personalverordnung, BR 170.410
 
 26
 
-Fassung gemäss RB vom 13. August 2002
+Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das
+Gerichtsorganisationsgesetz Art. 1, Ziff. 5, AGS 2007, KA 1048; am 1. Januar 2008 in Kraft getreten.
 
 27
 
-Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das
-Gerichtsorganisationsgesetz Art. 1, Ziff. 5, AGS 2007, KA 1049; am 1. April 2007 in Kraft getreten.
+Fassung gemäss RB vom 9. Dezember 1996
 
 28
 
-BR 350.000
+Aufhebung gemäss RB vom 27. März 2000
 
 29
 
-Fassung gemäss RB vom 27. März 2000
+Aufhebung gemäss RB vom 27. März 2000
 
 30
 
-Fassung gemäss RB vom 13. August 2002
+Aufhebung gemäss RB vom 27. März 2000
 
 31
 
-Fassung gemäss RB vom 13. August 2002
+Aufhebung gemäss RB vom 27. März 2000
 
 32
+
+Fassung gemäss RB vom 13. August 2002
+
+33
 
 Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das
 Gerichtsorganisationsgesetz Art. 1, Ziff. 5, AGS 2007, KA 1049; am 1. April 2007 in Kraft getreten.
 
-33
-
-Aufhebung gemäss RB vom 27. März 2000
-
 34
 
-Fassung gemäss RB vom 13. August 2002
+BR 350.000
 
 35
 
-Fassung gemäss RB vom 13. August 2002
+Fassung gemäss RB vom 27. März 2000
 
 36
 
-BR 350.000
+Fassung gemäss RB vom 13. August 2002
 
 37
 
@@ -600,16 +606,41 @@ Fassung gemäss RB vom 13. August 2002
 
 38
 
-BR 350.200
+Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das
+Gerichtsorganisationsgesetz Art. 1, Ziff. 5, AGS 2007, KA 1049; am 1. April 2007 in Kraft getreten.
 
 39
 
-AGS 1958, 208
+Aufhebung gemäss RB vom 27. März 2000
 
 40
 
-AGS 1964, 523 (Art. 1 und 5)
+Fassung gemäss RB vom 13. August 2002
 
 41
+
+Fassung gemäss RB vom 13. August 2002
+
+42
+
+BR 350.000
+
+43
+
+Fassung gemäss RB vom 13. August 2002
+
+44
+
+BR 350.200
+
+45
+
+AGS 1958, 208
+
+46
+
+AGS 1964, 523 (Art. 1 und 5)
+
+47
 
 AGS 1971, 141 (Art. l, 4, 5, 7 und 8)
