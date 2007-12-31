@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "831.2"
 title: "Gesetz welches die Anwendung des Bundesgesetzes über die Invalidenversicherung regelt"
 lang: "fr"
-version: "1994-01-20"
-source: "https://www.lexfind.ch/tolv/98730/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/98734/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19332"
 format: "pdf"
 ---
@@ -15,6 +15,7 @@ format: "pdf"
 Loi d'application
 de la loi fédérale sur l'assurance invalidité
 du 9 novembre 1993
+_______________________________________________________________
 
 Le Grand Conseil du canton du Valais
 vu la loi fédérale du 22 mars 1991 modifiant celle du 19 juin 1959 sur l'assurance invalidité;
@@ -49,14 +50,15 @@ représente l'Office envers les tiers.
 L'organisation interne de l'Office AI est régie par un règlement interne édicté
 par le directeur ou la directrice et approuvé par l'Office fédéral des assurances
 sociales.
-
-831.2
--2Art. 4
+Art. 4
 Personnel
 1
 Le directeur ou la directrice, les collaborateurs et les collaboratrices sont
 employés de l'Office AI.
-2
+
+831.2
+-22
+
 Les dispositions relatives au personnel de l'Etat s'appliquent par analogie en
 ce qui concerne les rapports de service, le traitement et ses composantes, les
 allocations sociales, la durée du travail, le droit aux vacances et l'appartenance
@@ -103,14 +105,8 @@ Le conseil de surveillance se prononce notamment sur le règlement interne
 de l'Office AI, sur les nominations et les promotions du personnel, sur le budget, sur le décompte des frais d'administration et sur le rapport de gestion.
 
 3. Financement de la contribution cantonale à l'AI
-Art. 8
-La contribution due par le canton au financement de l'assurance invalidité,
-conformément à la loi fédérale, est répartie entre le canton et les communes
-sur la base du décret cantonal réglant l'application de la loi fédérale du 20
-décembre 1946 sur l'assurance vieillesse et survivants.
-
-831.2
--3-
+Art. 81
+Abrogé
 
 4. Autres dispositions
 Art. 9
@@ -118,10 +114,12 @@ Procédure pénale
 1
 La poursuite et le jugement des actes punissables selon la législation fédérale
 sur l'AI incombent aux autorités ordinaires de poursuite pénale.
-2
+
+831.2
+-32
+
 Tous les jugements passés en force, ainsi que les ordonnances de non-lieu,
-doivent être communiqués immédiatement au Ministère public de la
-Confédération.
+doivent être communiqués immédiatement au Ministère public de la Confédération.
 Art. 10
 Responsabilité
 La responsabilité pour les dommages découlant de l'exécution des tâches fédérales de l'Office AI est réglée par le droit fédéral.
@@ -162,3 +160,24 @@ Les secrétaires: Florian Boisset, Hermann Fux
 1
 
 Approuvé par le Département fédéral de l'intérieur le 20 janvier 1994.
+
+831.2
+-4Intitulé et modifications
+L d’application de la LF sur l’assurance invali dité du 9 novembre 1993
+1
+Modification du 13 septembre 2007: a.: art. 8
+(valable jusqu’au 31.12.2010)
+a.: abrogé; n .: nouveau; n.t.: nouvelle teneur
+
+Publication
+
+Entrée en
+vigueur
+
+RO/VS 1994 9
+
+1. 1. 1995
+
+BO No 52/2007
+
+1.1.2008
