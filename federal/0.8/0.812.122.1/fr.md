@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Convention du 16 novembre 1989 contre le dopage (avec annexe)"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20070101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approuvée par l’Assemblée fédérale le 22 septembre 19921
 Instrument de ratification déposé par la Suisse le 5 novembre 1992
 Entrée en vigueur pour la Suisse le 1er janvier 1993
 
-(Etat le 24 avril 2007)
+(Etat le 1er janvier 2008)
 
 Préambule
 Les Etats membres du Conseil de l’Europe, les autres Etats parties à la Convention
@@ -556,14 +556,14 @@ Dopage - conv.
 0.812.122.1
 Annexe4
 
-La liste des interdictions 2007: substances et méthodes interdites
+La liste des interdictions 2008: substances et méthodes interdites
 en permanence (en et hors compétition)
 
 4
 
 Non publiée au RO, cette annexe ne figure pas dans le présent recueil. Elle peut être
 obtenue auprès de l’Office fédéral du sport, 2532 Macolin
-(voir RO 2007 4465)
+(voir RO 2008 3705)
 
 11
 
@@ -571,7 +571,7 @@ obtenue auprès de l’Office fédéral du sport, 2532 Macolin
 
 Substances thérapeutiques. Matériel médical et de laboratoire
 
-Champ d'application le 24 avril 20075
+Champ d’application le 24 avril 20075
 Etats parties
 
 Ratification
@@ -620,8 +620,8 @@ Finlande
 26 avril
 France*
 21 janvier
-Départements européens, départements d'outre-mer, territoires
-d'outre-mer
+Départements européens, départements d’outre-mer, territoires
+d’outre-mer
 21 janvier
 Géorgie
 22 mai
