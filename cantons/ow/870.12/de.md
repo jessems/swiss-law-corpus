@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "870.12"
 title: "Verordnung über das Inkasso und die Bevorschussung von Unterhaltsbeiträgen"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/67478/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/67480/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13154"
 format: "pdf"
 ---
@@ -73,10 +73,7 @@ c. das Kind sich dauernd im Ausland aufhält;
 d. die Eltern zusammenwohnen;
 e. die erforderlichen Auskünfte vorenthalten werden;
 
-Verordnung über das Inkasso und die Bevorschussung von
-Unterhaltsbeiträgen
-
-870.12
+V über das Inkasso und die Bevorschussung von Unterhaltsbeiträgen 870.12
 
 f. aus den Umständen zu entnehmen ist, dass durch ausdrückliche oder
 stillschweigende Übereinkunft zwischen den beiden Elternteilen eine
@@ -96,11 +93,10 @@ einfachen Waisenrente der eidgenössischen Alters- und Hinterlassenenversicherun
 Ein Vorschuss wird ausgerichtet, soweit der Elternteil, der für das Kind
 sorgt, den Lebensbedarf mit seinem Einkommen nicht zu decken vermag.
 Bei der Berechnung des Lebensbedarfs sind das anrechenbare Einkommen
-und die anrechenbaren Ausgaben eines beistandspflichtigen Stiefelternteils,
-eines eingetragenen Partners oder einer eingetragenen Partnerin bzw. eines
-Partners oder einer Partnerin in einer gefestigten Beziehung (Konkubinat,
-gleichgeschlechtliche Partnerschaft) zu berücksichtigen. Massgebend sind
-anrechenbare Einkommen und Ausgaben nach den Bestimmungen über die
+und die anrechenbaren Ausgaben eines beistandspflichtigen Stiefelternteils
+bzw. eines Partners oder einer Partnerin in einer faktischen
+Lebensgemeinschaft zu berücksichtigen. Massgebend sind anrechenbare
+Einkommen und Ausgaben nach den Bestimmungen über die
 Ergänzungsleistungen zur eidgenössischen Alters-, Hinterlassenen- und
 Invalidenversicherung.5
 3
@@ -132,7 +128,6 @@ Art. 6
 Rückforderung und Rückerstattung
 
 1
-
 Bevorschusste Unterhaltsbeiträge werden beim pflichtigen Elternteil
 zurückgefordert.
 2
@@ -145,9 +140,9 @@ Vorbehalten bleibt die Pflicht zur Rückerstattung, wenn ein Vorschuss
 unrechtmässig bezogen wurde oder das Kind durch Beerben des pflichtigen
 Elternteils zu Vermögen kommt.
 4
+
 Der Rückerstattungsanspruch ist unverzinslich, wenn der Vorschuss
 rechtmässig bezogen wurde.
-
 Art. 6a7
 
 Inkasso8
@@ -159,7 +154,6 @@ dem Ehegatten nicht, so ist der berechtigten Person auf Gesuch hin bei der
 Vollstreckung des Unterhaltsanspruchs in geeigneter Weise und
 unentgeltlich zu helfen.
 2
-
 Bei der unentgeltlichen Inkassohilfe werden insbesondere Kostenvorschüsse für Betreibungskosten geleistet.
 3
 
@@ -168,11 +162,9 @@ und für anspruchsberechtigte Ehegatten obliegt der Einwohnergemeinde am
 zivilrechtlichen Wohnsitz des anspruchsberechtigten Ehegatten oder
 Kindes.9
 
-Verordnung über das Inkasso und die Bevorschussung von
-Unterhaltsbeiträgen
-Art. 7
+V über das Inkasso und die Bevorschussung von Unterhaltsbeiträgen 870.12
 
-870.12
+Art. 7
 
 Ergänzende Erlasse
 
@@ -198,11 +190,13 @@ Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.10
 
 Geändert durch Nachtrag vom 5. Mai 2006
 LB XVIII, 280; geändert durch Nachtrag vom 15. Oktober 1999, in Kraft seit 1. Januar
-2000 (LB XXV, 351), und Nachtrag vom 5. Mai 2006, in Kraft seit 1. Juli 2006
-(ABl 2006, 682)
+2000 (LB XXV, 351), Nachtrag vom 5. Mai 2006, in Kraft seit 1. Juli 2006 (ABl 2006,
+682), und das Einführungsgesetz zum Partnerschaftsgesetz vom 25. Oktober 2007, in
+Kraft seit 1. Januar 2008 (ABl 2007, 1755)
 SR 210
 GDB 870.1
-Geändert durch Nachtrag vom 5. Mai 2006
+Geändert durch EG zum Partnerschaftsgesetz vom 25. Oktober 2007 (Anhang,
+Ziff. II. 12.)
 Geändert durch Nachtrag vom 5. Mai 2006
 Eingefügt durch Nachtrag vom 15. Oktober 1999
 Geändert durch Nachtrag vom 5. Mai 2006
