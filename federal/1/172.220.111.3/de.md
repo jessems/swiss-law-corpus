@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/319"
 title: "Bundespersonalverordnung vom 3. Juli 2001 (BPV)"
 short: "BPV"
 lang: "de"
-version: "2007-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/319/20070201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-319-20070201-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/319/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-319-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bundespersonalverordnung
 172.220.111.3
 
 (BPV)
-vom 3. Juli 2001 (Stand am 1. Februar 2007)
+vom 3. Juli 2001 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 37 des Bundespersonalgesetzes vom 24. März 20001 (BPG),
@@ -2639,7 +2639,8 @@ Art. 88
 Leistungen bei Einsatz in internationalen Organisationen
 (Art. 17 und Art. 18 Abs. 2 BPG)
 
-Zur Förderung des Einsatzes von Angestellten in internationalen Organisationen
+1 Zur Förderung des Einsatzes von Angestellten in internationalen Organisationen
+
 kann insbesondere:
 a.
 
@@ -2650,6 +2651,11 @@ b.
 
 der Anteil der mit dem Einsatz der Angestellten bei internationalen Organisationen zusammenhängenden Kosten übernommen werden, der nicht durch
 die internationalen Organisationen abgegolten wird.
+
+2 Als internationale Organisationen im Sinne dieser Bestimmung gelten institutionel-
+
+le Begünstigte nach Artikel 2 Absatz 1 Buchstaben a, b, c, h, i, j, k, l und m des
+Gaststaatgesetzes vom 22. Juni 200741, die ihren Sitz in der Schweiz oder im Ausland haben.42
 
 5. Kapitel: Pflichten des Personals
 Art. 89
@@ -2669,6 +2675,19 @@ Dienstwohnung
 den dafür zu entrichtenden Betrag.
 2 Die Departemente regeln die Einzelheiten für ihren Bereich.
 
+41
+42
+
+36
+
+SR 192.12
+Eingefügt durch Anhang Ziff. 4 der Gaststaatverordnung vom 7. Dez. 2007
+(SR 192.121).
+
+172.220.111.3
+
+Verordnung
+
 Art. 91
 
 Nebenbeschäftigung
@@ -2679,14 +2698,8 @@ Nebenbeschäftigung
 ausserhalb ihres Arbeitsverhältnisses mit dem Bund einer Bewilligung, wenn:
 a.
 
-36
-
 die Tätigkeit gegen Entgelt ausgeübt wird und sie in einem Umfang beansprucht, der ihre Leistungsfähigkeit im Arbeitsverhältnis mit dem Bund
 vermindern kann;
-
-172.220.111.3
-
-Verordnung
 
 b.
 
@@ -2739,7 +2752,13 @@ sagen.
 3 In Zweifelsfällen klären die Angestellten die Zulässigkeit der Annahme von Vor-
 
 teilen zusammen mit ihren Vorgesetzten ab.
+
+37
+
+172.220.111.3
 Art. 94
+
+Bundespersonal
 
 Berufs-, Geschäfts- und Amtsgeheimnis
 (Art. 22 BPG)
@@ -2752,12 +2771,6 @@ Angelegenheiten verpflichtet, die nach ihrer Natur oder auf Grund von Rechtsvors
 2 Die Pflicht zur Wahrung des Amts- und Berufsgeheimnisses bleibt auch nach
 
 Beendigung des Arbeitsverhältnisses bestehen.
-37
-
-172.220.111.3
-
-Bundespersonal
-
 3 Die Angestellten dürfen sich als Partei, Zeuginnen oder Zeugen oder gerichtliche
 
 Sachverständige über Wahrnehmungen, die sie auf Grund ihrer Aufgaben oder in
@@ -2766,7 +2779,7 @@ Ausübung ihrer Funktion gemacht haben und die sich auf ihre dienstlichen Aufgab
 
 bleibt Artikel 47bis des Geschäftsverkehrsgesetzes vom 23. März
 
-196241.
+196243.
 Art. 95
 
 Besondere Pflichten des im Ausland eingesetzten Personals
@@ -2799,7 +2812,7 @@ Die Ausübung des Streikrechts ist denjenigen Angehörigen der folgenden Persona
 die Wahrung von wichtigen Interessen in auswärtigen Angelegenheiten oder für die
 Sicherstellung der Landesversorgung mit lebensnotwendigen Gütern und Dienstleistungen erfüllen:
 
-41
+43
 
 38
 
@@ -2810,15 +2823,6 @@ den Angehörigen der zivilen und militärischen Führungsstäbe der Departemente
 b.
 
 den Strafverfolgungsbehörden des Bundes;
-
-c.
-
-den der Versetzungspflicht unterstehenden, im Ausland tätigen Angestellten
-des EDA;
-
-d.
-
-dem Grenzwachtkorps und dem zivilen Zollpersonal;
 
 [AS 1962 811, 1966 1375, 1970 1249, 1972 245 1514, 1974 1051 Ziff. II 1,
 1978 688 Art. 88 Ziff. 2, 1979 114 Art. 66 679 1318, 1984 768, 1985 452, 1986 1712,
@@ -2833,10 +2837,19 @@ AS 2003 3543 Anhang Ziff. I 3]. Heute: das Parlamentsgesetz vom 13. Dez. 2002
 
 Verordnung
 
-e.42 den Angehörigen des Überwachungsgeschwaders, des militärischen Flugsicherungspersonals und der Berufsformation der Militärischen Sicherheit.
+c.
+
+den der Versetzungspflicht unterstehenden, im Ausland tätigen Angestellten
+des EDA;
+
+d.
+
+dem Grenzwachtkorps und dem zivilen Zollpersonal;
+
+e.44 den Angehörigen des Überwachungsgeschwaders, des militärischen Flugsicherungspersonals und der Berufsformation der Militärischen Sicherheit.
 
 6. Kapitel: Verletzung der arbeitsrechtlichen Pflichten
-Art. 9743
+Art. 9745
 Art. 98
 
 Disziplinaruntersuchung
@@ -2848,7 +2861,7 @@ bezeichnet die Person, die mit der Untersuchung beauftragt wird. Mit der Diszipl
 werden.
 2 Das erstinstanzliche Disziplinarverfahren wird durch das Verwaltungsverfahrens-
 
-gesetz vom 20. Dezember 196844 geregelt.
+gesetz vom 20. Dezember 196846 geregelt.
 3 Mit
 
 Beendigung des Arbeitsverhältnisses endigt die Disziplinaruntersuchung
@@ -2872,6 +2885,12 @@ werden.
 2 Gegen Angestellte, die ihre arbeitsrechtlichen Pflichten fahrlässig verletzen, kön-
 
 nen folgende Disziplinarmassnahmen ergriffen werden:
+
+44
+
+45
+46
+
 a.
 
 Verwarnung;
@@ -2884,16 +2903,6 @@ c.
 
 Änderung des Aufgabenkreises.
 
-3 Gegen Angestellte, die ihre arbeitsrechtlichen Pflichten vorsätzlich oder grobfahr-
-
-lässig verletzen, können neben den Massnahmen nach Absatz 2 folgende Disziplinarmassnahmen ergriffen werden:
-a.
-42
-
-43
-44
-
-Lohnkürzung von höchstens 10 Prozent während längstens eines Jahres;
 Fassung gemäss Ziff. II 1 der V vom 5. Dez. 2003 über die Aufhebung und Änderung
 von Verordnungen im Zusammenhang mit der Neuregelung des militärischen Personals
 (AS 2003 5011).
@@ -2905,6 +2914,13 @@ SR 172.021
 172.220.111.3
 
 Bundespersonal
+
+3 Gegen Angestellte, die ihre arbeitsrechtlichen Pflichten vorsätzlich oder grobfahr-
+
+lässig verletzen, können neben den Massnahmen nach Absatz 2 folgende Disziplinarmassnahmen ergriffen werden:
+a.
+
+Lohnkürzung von höchstens 10 Prozent während längstens eines Jahres;
 
 b.
 
@@ -2940,7 +2956,7 @@ Haftung der Angestellten
 
 Die Haftung der Angestellten für Schaden, den sie dem Bund oder einem Dritten
 zufügen, sowie das Verfahren zur Geltendmachung dieses Schadens richten sich
-nach dem Verantwortlichkeitsgesetz vom 14. März 195845.
+nach dem Verantwortlichkeitsgesetz vom 14. März 195847.
 Art. 102
 
 Strafrechtliche Verantwortlichkeit
@@ -2951,7 +2967,7 @@ einer strafbaren Handlung nach eidgenössischem oder kantonalem Strafrecht in
 Betracht kommt, überweisen die Departemente die Akten mit den Einvernahmeprotokollen der Bundesanwaltschaft.
 2 Die Einleitung von Strafverfahren gegen Angestellte richtet sich nach Artikel 7 der
 
-Verordnung vom 30. Dezember 195846 zum Verantwortlichkeitsgesetz.
+Verordnung vom 30. Dezember 195848 zum Verantwortlichkeitsgesetz.
 Art. 103
 
 Freistellung vom Dienst
@@ -2963,7 +2979,18 @@ Artikel 2 die angestellte Person sofort vorsorglich vom Dienst freistellen oder 
 einer andern Funktion verwenden, wenn:
 a.
 
+47
+48
+
+40
+
 schwere strafrechtlich oder disziplinarisch relevante Vorkommnisse festgestellt oder vermutet werden;
+SR 170.32
+SR 170.321
+
+172.220.111.3
+
+Verordnung
 
 b.
 
@@ -2974,18 +3001,6 @@ c.
 ein laufendes Verfahren behindert wird.
 
 2 Sie kann zudem den Lohn und weitere Leistungen kürzen oder streichen.
-
-45
-46
-
-40
-
-SR 170.32
-SR 170.321
-
-172.220.111.3
-
-Verordnung
 
 7. Kapitel: Umstrukturierungen
 Art. 104
@@ -3057,17 +3072,18 @@ aufgehoben wird.
 2 Der angestellten Person werden eine Rente der PUBLICA und eine nichtrückzahl-
 
 bare Überbrückungsrente ausgerichtet. Der Berechnung der Leistungen wird die
+41
+
+172.220.111.3
+
+Bundespersonal
+
 Versicherungsdauer zu Grunde gelegt, die die angestellte Person bis zur Vollendung
 des 65. Altersjahres erreicht hätte.
 3 Die Departemente erstatten der PUBLICA den nicht finanzierten Teil der Leistungen nach Absatz 2 im Zeitpunkt des vorzeitigen Ausscheidens der Angestellten
 zurück.
 
-41
-
-172.220.111.3
 Art. 106
-
-Bundespersonal
 
 Zusätzliche Leistungen des Arbeitgebers
 (Art. 31 Abs. 5 BPG)
@@ -3115,6 +3131,12 @@ Begleitung bezieht sich grundsätzlich auf überindividuelle Daten zu allen
 Funktionen und Lohnklassen. Als überindividuelle Daten gelten anonymisierte,
 verallgemeinerte Aussagen über die Anwendung der Bestimmungen bezüglich Mitarbeitergespräch, Personalbeurteilung und Entlöhnung.
 
+42
+
+172.220.111.3
+
+Verordnung
+
 4 Liegen in Einzelfällen konkrete Anhaltspunkte für eine unsachgerechte Anwen-
 
 dung der Führungsinstrumente vor, so kann der Begleitausschuss die Verantwortlichen aus dem betreffenden Bereich zu einer Anhörung einladen und Verbesserungen vorschlagen.
@@ -3122,13 +3144,6 @@ dung der Führungsinstrumente vor, so kann der Begleitausschuss die Verantwortli
 
 Behandlung von Einzelfällen kann der Begleitausschuss einen paritätisch
 zusammengesetzten Ausschuss einsetzen. Diesem können auch Personen angehören,
-
-42
-
-172.220.111.3
-
-Verordnung
-
 die nicht Mitglied des Begleitausschusses sind. Der paritätische Ausschuss gibt seine
 Empfehlungen zu Handen des Begleitausschusses ab.
 Art. 109
@@ -3175,9 +3190,9 @@ b.
 die Oberzolldirektion oder die Gruppen für erstinstanzliche Verfügungen
 nachgeordneter Organe.
 
-Art. 11147
+Art. 11149
 
-47
+49
 
 Aufgehoben durch Anhang Ziff. 1 der V vom 7. Sept. 2005, mit Wirkung seit 1. Jan. 2007
 (AS 2005 4595).
@@ -3194,8 +3209,8 @@ Verfahren
 
 1 Das Verfahren vor der internen Beschwerdeinstanz richtet sich nach dem Verwal-
 
-tungsverfahrensgesetz vom 20. Dezember 196848.49
-2 ...50
+tungsverfahrensgesetz vom 20. Dezember 196850.51
+2 ...52
 3 Versetzungsentscheide oder andere dienstliche Anweisungen an das einer Verset-
 
 zungspflicht unterstehende Personal stellen keine beschwerdefähigen Verfügungen
@@ -3206,7 +3221,7 @@ Verjährung
 (Art. 34 BPG)
 
 Die Verjährungsfristen für Ansprüche aus dem Arbeitsverhältnis richten sich nach
-den Artikeln 127 und 128 OR51.
+den Artikeln 127 und 128 OR53.
 
 10. Kapitel: Ausführungsbestimmungen
 Art. 114
@@ -3223,10 +3238,10 @@ Eidgenössisches Departement für Auswärtige Angelegenheiten
 das der Versetzungspflicht unterstehende und das im Ausland eingesetzte Personal
 erlassen im Bereich von:
 
-48
-49
 50
 51
+52
+53
 
 44
 
@@ -3306,7 +3321,7 @@ q.
 
 Artikel 79 Absatz 2: Entschädigungen an Personal der DEZA bei Beendigung des Arbeitsverhältnisses im gegenseitigen Einvernehmen;
 
-r.52 Artikel 52a: Tieferbewertung einer Funktion.
+r.54 Artikel 52a: Tieferbewertung einer Funktion.
 3 Bei der Festlegung der Abgeltungen und sonstiger Massnahmen zugunsten des
 
 Personals nach den Artikeln 63 und 81–88 wird der persönlichen Situation des
@@ -3322,7 +3337,7 @@ und Sport (VBS)
 Das VBS kann im Einvernehmen mit dem EFD abweichende Bestimmungen für das
 militärische Personal erlassen im Bereich von:
 
-52
+54
 
 a.
 
@@ -3401,8 +3416,8 @@ Steuerverwaltung in den Bereichen:
 3. Artikel 65: Mehrarbeit und Überzeit,
 4. Artikel 72: Spesen.
 
-11. Kapitel: Schlussbestimmungen53
-Art. 116a54
+11. Kapitel: Schlussbestimmungen55
+Art. 116a56
 
 Übergangsbestimmung für die vor dem 1. Juni 1948 geborenen
 Angestellten bei Einreihung in eine höhere Lohnklasse
@@ -3426,8 +3441,8 @@ lungsstufe A der Lohnklasse für die bisherige Funktion und dem Höchstbetrag de
 Beurteilungsstufe A der neuen Funktion nicht überschreiten. Für die Entwicklung
 der Zulage gilt Artikel 39 sinngemäss.
 
-53
-54
+55
+56
 
 46
 
@@ -3438,7 +3453,7 @@ Eingefügt durch Ziff. I der V vom 22. Dez. 2004 (AS 2005 3).
 
 Verordnung
 
-Art. 116b55
+Art. 116b57
 
 Übergangsbestimmungen über Leistungen bei Kündigungen von
 Personen nach Artikel 26 Absatz 1
@@ -3472,7 +3487,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
-55
+57
 
 Eingefügt durch Ziff. I der V vom 22. Dez. 2004 (AS 2005 3).
 
