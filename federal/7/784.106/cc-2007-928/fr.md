@@ -1,0 +1,647 @@
+---
+jurisdiction: "CH"
+sr: "784.106"
+eli: "https://fedlex.data.admin.ch/eli/cc/2007/928"
+title: "Ordonnance du 7 décembre 2007 sur les redevances et émoluments dans le domaine des télécommunications (OREDT)"
+short: "OREDT"
+lang: "fr"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/928/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-928-20080101-fr-pdf-a.pdf"
+format: "pdf"
+---
+
+Ordonnance
+sur les redevances et émoluments
+dans le domaine des télécommunications
+
+784.106
+
+(OREDT)
+du 7 décembre 2007 (Etat le 1er janvier 2008)
+
+Le Conseil fédéral suisse,
+vu les art. 39, al. 5, 41, al. 1, 56, al. 4, et 62, al. 1, de la loi du 30 avril 1997
+sur les télécommunications (LTC)1,
+arrête:
+
+Section 1
+
+Objet
+
+Art. 1
+1 La présente ordonnance règle les redevances de concession de radiocommunication
+
+et les émoluments relevant du droit des télécommunications. Les tarifs des émoluments sont fixés par le Département fédéral de l’environnement, des transports, de
+l’énergie et de la communication.
+2 Dans la mesure où la présente ordonnance n’en dispose pas autrement, l’ordon-
+
+nance générale du 8 septembre 2004 sur les émoluments2 s’appliquent.
+
+Section 2
+
+Dispositions générales
+
+Art. 2
+
+Perception des redevances et émoluments périodiques
+
+1 L’autorité compétente perçoit les redevances et émoluments périodiques à l’avance
+
+sur une base annuelle.
+2 Lorsque les redevances et émoluments périodiques sont calculés sur la base des
+
+indications fournies par les assujettis, l’autorité compétente peut les percevoir
+annuellement et rétroactivement.
+3 La personne assujettie fournit à l’autorité compétente les indications requises pour
+
+le calcul des redevances et émoluments dans les 30 jours qui suivent l’expiration de
+la période de perception. A défaut, l’autorité compétente détermine les redevances et
+émoluments sur la base d’une estimation.
+
+RO 2007 7091
+1
+RS 784.10
+2
+RS 172.041.1
+
+1
+
+784.106
+Art. 3
+
+Télécommunications
+
+Période déterminante pour le calcul des redevances et émoluments
+
+1 Les redevances et les émoluments sont dus à partir du premier jour du mois qui suit
+
+le jour où la cause de la perception des redevances et des émoluments a pris naissance.
+2 Elles sont dues jusqu’au dernier jour du mois où la cause de la perception des
+
+redevances et des émoluments a pris fin.
+3 Lorsqu’une modification des circonstances a des effets sur le montant des redevan-
+
+ces et des émoluments, les nouvelles redevances et les nouveaux émoluments sont
+dus à partir du premier jour du mois qui suit la modification.
+Art. 4
+
+Concessions de courte durée
+
+Lorsqu’une concession est limitée à 30 jours au plus, les redevances et émoluments
+mensuels sont dus:
+a.
+
+à raison d’un tiers pour une validité de 10 jours au plus: un tiers des redevances et émoluments calculés pour un mois;
+
+b.
+
+à raison de deux tiers pour une validité de 20 jours au plus: deux tiers des
+redevances et émoluments calculés pour un mois;
+
+c.
+
+en totalité pour une validité de plus de 20 jours: les redevances et émoluments calculés pour un mois.
+
+Art. 5
+
+Redevances et émoluments en cas d’utilisation illicite du spectre
+des fréquences sans concession ou en violation de la concession
+
+1 Quiconque utilise le spectre des fréquences sans concession ou en violation de la
+
+concession attribuée doit payer les redevances et émoluments qui auraient été dus si
+le spectre des fréquences avait été utilisé de manière licite.
+2 Pour déterminer la période durant laquelle les redevances et émoluments sont dus,
+
+l’exploitation des installations de télécommunication est réputée cause de la perception des redevances et émoluments au sens de l’art. 3.
+3 Les redevances sont dues dès la mise en service des installations de télécommuni-
+
+cation.
+Art. 6
+
+Exceptions au remboursement
+
+Les émoluments annuels perçus à l’avance ne sont pas remboursés en cas de:
+
+3
+
+2
+
+a.
+
+révocation de ressources d’adressage au sens des art. 11, al. 1, let. b à d, et
+24g de l’ordonnance du 6 octobre 1997 sur les ressources d’adressage dans
+le domaine des télécommunications3;
+
+b.
+
+renonciation à un numéro attribué individuellement.
+
+RS 784.104
+
+784.106
+
+Redevances et émoluments
+
+Art. 7
+
+Emoluments de la Commission de la communication
+
+1 Les émoluments prélevés par la Commission de la communication servent à cou-
+
+vrir ses frais ainsi que les activités correspondantes de l’Office fédéral de la communication (OFCOM).
+2 L’OFCOM encaisse les émoluments.
+
+Section 3
+
+Redevances de concession de radiocommunication
+
+Art. 8
+
+Liaisons par faisceau hertzien
+
+1 Sont réputés liaisons par faisceau hertzien:
+
+a.
+
+le trajet point-à-point entre un émetteur et un récepteur, indépendamment de
+l’emploi éventuel de répéteurs passifs;
+
+b.
+
+les trajets en direction et en provenance d’un répéteur actif;
+
+c.
+
+la liaison aller et retour entre deux installations émettrices et réceptrices qui
+occupent en alternance le même canal.
+
+2 La redevance de concession de radiocommunication pour une liaison par faisceau
+
+hertzien se calcule en multipliant le prix de base pour les fréquences par les coefficients de gamme de fréquences, de largeur de bande et de catégorie de bande de
+fréquences.
+3 Le prix de base annuel pour les fréquences s’élève à 2 francs. Pour les liaisons
+
+transfrontalières où seul l’émetteur ou le récepteur est situé en Suisse, le prix de base
+pour les fréquences est inférieur de moitié.
+4 Le coefficient de gamme de fréquences se détermine comme suit:
+Gamme de fréquences
+
+Coefficient
+
+moins de 1 GHz
+de 1 à moins de 10 GHz
+de 10 à moins de 20 GHz
+de 20 à moins de 30 GHz
+de 30 à moins de 40 GHz
+de 40 à moins de 50 GHz
+de 50 à moins de 70 GHz
+70 GHz et plus
+
+10,0
+1,4
+1,2
+1,0
+0,8
+0,6
+0,4
+0,02
+
+5 Le coefficient de largeur de bande se calcule en divisant la largeur de bande attri-
+
+buée par 25 kHz. Pour les installations à plusieurs canaux, la largeur de bande
+déterminante se calcule en additionnant les canaux.
+
+3
+
+784.106
+
+Télécommunications
+
+6 Le coefficient de catégorie de bande de fréquences se détermine comme suit:
+Mécanisme d’assignation des fréquences
+
+Coefficient
+
+Assignation des fréquences coordonnée
+Assignation des fréquences non coordonnée
+
+1,0
+0,3
+
+Art. 9
+
+Raccordement sans fil à large bande
+
+1 La redevance de concession de radiocommunication pour une concession pour le
+
+raccordement sans fil à large bande se calcule en multipliant le prix de base pour les
+fréquences par les coefficients de gamme de fréquences, de largeur de bande et de
+territoire.
+2 Le prix de base annuel pour les fréquences s’élève à 0,018 franc.
+3 Le coefficient de gamme de fréquences se détermine comme suit:
+Gamme de fréquences
+
+Coefficient
+
+3,5GHz
+26GHz
+26 GHz et au-delà
+
+0,5
+0,3
+0,2
+
+4 Le coefficient de largeur de bande se calcule en divisant la largeur de bande attri-
+
+buée par 25 kHz et en arrondissant le résultat au nombre entier supérieur.
+5 Le coefficient de territoire pour les concessions nationales est de 42 000. Pour les
+
+concessions régionales, il se calcule en multipliant le coefficient de superficie et le
+coefficient d’attraction:
+
+4
+
+a.
+
+le coefficient de superficie correspond à la superficie du territoire couvert
+qui doit rester libre pour l’utilisation des fréquences exclusives du concessionnaire, exprimée en km2 et arrondie aux 100 km2 supérieurs;
+
+b.
+
+le coefficient d’attraction se détermine comme suit:
+Nombre d’habitants dans la zone de concession au km2
+
+Coefficient d’attraction
+
+1– 99
+100– 199
+200– 399
+400– 599
+600– 799
+800– 999
+1000– 1199
+1200– 1399
+1400– 1599
+1600– 1799
+1800– 1999
+2000– 2199
+
+1,0
+1,1
+1,3
+2,1
+3,1
+4,4
+6,0
+7,8
+9,9
+12,1
+14,6
+17,3
+
+784.106
+
+Redevances et émoluments
+
+Art. 10
+
+Nombre d’habitants dans la zone de concession au km2
+
+Coefficient d’attraction
+
+2200–2399
+2400–2599
+2600–2799
+2800–2999
+3000–3199
+3200–3399
+3400–3599
+3600–3799
+3800–3999
+4000–4199
+4200–4399
+4400–4599
+4600–4799
+4800–4999
+5000 et plus
+
+20,1
+23,2
+26,4
+29,9
+33,4
+37,2
+41,1
+45,2
+49,5
+53,9
+58,5
+63,2
+68,1
+73,1
+80,0
+
+Radiocommunications fixes par satellite
+
+1 Sont réputées des liaisons fixes par satellite:
+
+a.
+
+la liaison menant, sur la même fréquence, d’une station spatiale vers une ou
+plusieurs stations terriennes;
+
+b.
+
+la liaison menant, sur la même fréquence, d’une ou plusieurs stations terriennes vers une station spatiale.
+
+2 La redevance de concession de radiocommunication pour une liaison fixe par
+
+satellite se calcule en multipliant le prix de base pour les fréquences par les coefficients de gamme de fréquences, de largeur de bande et de territoire.
+3 Le prix de base annuel pour les fréquences s’élève à 2 francs.
+4 Le coefficient de gamme de fréquences se détermine comme suit:
+Gamme de fréquences
+
+Coefficient
+
+de 3 à moins de 10 GHz
+de 10 à moins de 20 GHz
+de 20 à moins de 30 GHz
+30 GHz et plus
+
+1,5
+3,0
+1,0
+0,25
+
+5 Le coefficient de largeur de bande se calcule en divisant la largeur de bande attri-
+
+buée par 25 kHz. Pour les installations à plusieurs canaux, la largeur de bande
+déterminante se calcule en additionnant des canaux.
+
+5
+
+784.106
+
+Télécommunications
+
+6 Le coefficient de territoire se détermine comme suit:
+Orbite
+
+Coefficient
+
+Orbite géostationnaire
+Orbite géostationnaire virtuelle
+Orbite non-géostationnaire
+
+0,05
+0,1
+1,0
+
+Art. 11
+
+Radiocommunications mobiles par satellite
+
+1 La redevance de concession de radiocommunication pour une concession pour les
+
+radiocommunications mobiles par satellite se calcule en multipliant le prix de base
+pour les fréquences par les coefficients de gamme de fréquences, de largeur de
+bande et de classe de fréquences.
+2 Le prix de base annuel pour les fréquences s’élève à 15 francs.
+3 Le coefficient de gamme de fréquences se détermine comme suit:
+Gamme de fréquences
+
+Coefficient
+
+moins de 1 GHz
+de 1 à moins de 3 GHz
+de 3 à moins de 15 GHz
+de 15 à moins de 40 GHz
+40 GHz et plus
+
+1,2
+1,7
+1,1
+1,4
+1,0
+
+4 Le coefficient de largeur de bande se calcule en divisant la largeur de bande attri-
+
+buée par 25 kHz.
+5 Le coefficient de classe de fréquences se détermine comme suit:
+
+a.
+
+lorsque la largeur de bande est attribuée à un seul réseau de satellites, le
+coefficient est de 1;
+
+b.
+
+lorsque la largeur de bande est attribuée à plusieurs réseaux de satellites ou
+qu’elle est utilisée conjointement avec des fonctions de radiocommunication
+terrestres, le coefficient est de 0,2.
+
+Art. 12
+
+Radiocommunications mobiles terrestres
+
+1 La redevance de concession de radiocommunication pour une concession pour les
+
+radiocommunications mobiles terrestres de la classe de fréquences A se calcule en
+multipliant le prix de base pour les fréquences par les coefficients de largeur de
+bande et de territoire.
+2 Le prix de base annuel pour les fréquences s’élève à 156 francs.
+3 Le coefficient de largeur de bande se calcule en divisant la largeur de bande par
+
+12,5 kHz et en arrondissant le résultat au nombre entier supérieur. Pour les installations à plusieurs canaux, la largeur de bande déterminante se calcule en additionnant
+les canaux.
+6
+
+784.106
+
+Redevances et émoluments
+
+4 Le coefficient de territoire se détermine comme suit:
+Etendue du territoire couvert
+
+Coefficient
+
+Utilisation des fréquences à l’échelle nationale:
+avec plus de 30 appareils
+avec 11 à 30 appareils
+avec 1 à 10 appareils
+
+5,0
+3,5
+1,0
+
+Utilisation des fréquences à l’échelle régionale:
+avec plus de 30 appareils
+avec 11 à 30 appareils
+avec 1 à 10 appareils
+
+1,0
+0,7
+0,2
+
+5 La redevance de concession de radiocommunication pour une concession pour
+
+les radiocommunications mobiles terrestres de la classe de fréquences B s’élève à
+48 francs par année.
+Art. 13
+
+Transmission numérique de données à sens unique dans le domaine
+VHF/UHF
+
+1 La redevance de concession de radiocommunication pour la transmission numérique de données à sens unique dans le domaine VHF/UHF4 se calcule en multipliant
+le prix de base pour les fréquences par les coefficients de largeur de bande et de
+territoire.
+2 Le prix de base annuel pour les fréquences s’élève à 5200 francs.
+3 Le coefficient de largeur de bande correspond à la part de la largeur de bande
+
+attribuée dans la concession de radiocommunication qui n’est pas affectée à la
+diffusion de programmes de radio ou de télévision, divisée par 1 MHz.
+4 Le coefficient de territoire correspond au nombre de canaux attribués pour desser-
+
+vir une région prédéfinie5.
+Art. 14
+
+Radiocommunications sur ondes courtes et sur ondes longues
+
+La redevance de concession de radiocommunication pour une concession pour les
+radiocommunications sur ondes courtes ou pour les radiocommunications sur ondes
+longues se détermine comme suit, en fonction de la largeur de bande totale attribuée:
+Largeur de bande totale
+
+Redevance
+
+jusqu’à 1 kHz
+plus de 1 et jusqu’à 2 kHz
+plus de 2 et jusqu’à 4 kHz
+plus de 4 et jusqu’à 8 kHz
+plus de 8 et jusqu’à 16 kHz
+
+150 francs
+180 francs
+210 francs
+255 francs
+300 francs
+
+4
+5
+
+Cf. Lignes directrices VHF/UHF du Conseil fédéral du 2 mai 2007 (FF 2007 3241).
+Cf. art. 2, let. c, des Lignes directrices VHF/UHF du Conseil fédéral.
+
+7
+
+784.106
+
+Télécommunications
+
+Largeur de bande totale
+
+Redevance
+
+plus de 16 et jusqu’à 32 kHz
+plus de 32 et jusqu’à 64 kHz
+plus de 64 et jusqu’à 125 kHz
+plus de 125 et jusqu’à 250 kHz
+plus de 250 et jusqu’à 500 kHz
+plus de 500 et jusqu’à 1 MHz
+plus de 1 et jusqu’à 2 MHz
+plus de 2 et jusqu’à 4 MHz
+plus de 4 et jusqu’à 8 MHz
+plus de 8 MHz
+
+360 francs
+420 francs
+495 francs
+600 francs
+705 francs
+840 francs
+1005 francs
+1200 francs
+1425 francs
+1680 francs
+
+Art. 15
+
+Autres concessions de radiocommunication
+
+La redevance de concession de radiocommunication s’élève pour chaque concession
+annuellement à:
+a.6 48 francs pour les radars terrestres, les radiocommunications aériennes,
+maritimes ou rhénanes, les radars sur les bateaux de navigation intérieure,
+les essais de radiocommunication, les présentations ainsi que les contrôles de
+fonctionnement;
+b.
+
+24 francs pour les radiocommunications d’amateurs;
+
+c.
+
+12 francs pour les radiocommunications à usage général.
+
+Art. 16
+
+Exonération
+
+1 Aucune redevance de concession de radiocommunication n’est perçue pour la
+
+diffusion de programmes de radio ou de télévision, conformément à l’art. 39, al. 1,
+LTC; sont par ailleurs exemptées les organisations et les personnes mentionnées à
+l’art. 39, al. 5, LTC.
+2 Sont réputées entreprises de transport public au sens de l’art. 39, al. 5, let. b, LTC:
+
+6
+7
+8
+
+8
+
+a.
+
+les entreprises de transport régies par la loi fédérale du 18 juin 1993 sur le
+transport des voyageurs7 et qui disposent d’une concession fédérale ou d’une
+autorisation cantonale pour transporter des voyageurs;
+
+b.
+
+les entreprises de transport aérien qui disposent de l’autorisation d’exploitation requise à l’art. 27 de la loi fédérale du 21 décembre 1948 sur l’aviation8.
+
+RO 2009 803
+RS 744.10
+RS 748.0
+
+Redevances et émoluments
+
+Section 4
+
+Dispositions finales
+
+Art. 17
+
+Abrogation du droit en vigueur
+
+784.106
+
+L’ordonnance du 6 octobre 1997 sur les redevances dans le domaine des télécommunications9 est abrogée.
+Art. 18
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 2008.
+
+9
+
+[RO 1997 2895, 1999 381 1695, 2000 1097 3030, 2002 152, 2003 4777,
+2005 3387, 2007 1047]
+
+9
+
+784.106
+
+10
+
+Télécommunications
