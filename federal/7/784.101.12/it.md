@@ -4,8 +4,8 @@ sr: "784.101.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/483_483_483"
 title: "Ordinanza del DATEC del 15 dicembre 1997 sui collegamenti di telecomunicazione al di fuori dei centri abitati"
 lang: "it"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/483_483_483/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-483_483_483-20030101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/483_483_483/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-483_483_483-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,41 +15,36 @@ dei centri abitati
 
 784.101.12
 
-del 15 dicembre 1997 (Stato 5 febbraio 2002)
+del 15 dicembre 1997 (Stato 14 novembre 2006)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia
 e delle comunicazioni,
 visto l’articolo 22 dell’ordinanza del 31 ottobre 20011 sui servizi
 di telecomunicazione (OST),2
 ordina:
-
-Art. 1
+Art. 13
 
 Collegamenti al di fuori dei centri abitati in luoghi serviti
-dalla telefonia mobile
+da una tecnica di telecomunicazione
 
-1 In luoghi serviti dalla telefonia mobile situati al di fuori dei centri abitati, il con-
+1 In luoghi serviti da una tecnica di telecomunicazione situati al di fuori dei centri
 
-cessionario del servizio universale stabilisce generalmente un collegamento di telefonia mobile (installazione fissa o mobile).
-2 Se il concessionario del servizio universale decide di stabilire il collegamento con
+abitati, il concessionario del servizio universale stabilisce un collegamento scelto
+dall’utente secondo l’articolo 20 capoverso 2 OST.
+2 Se l’utente chiede una tecnica di collegamento diversa da quella offerta dal conces-
 
-un’altra tecnica (in particolare un collegamento radio punto-punto o una linea),
-assume i costi per l’approntamento del collegamento alla rete.3
-3 Se un utente chiede una tecnica di collegamento diversa dalla telefonia mobile (in
-
-particolare un collegamento radio punto-punto oppure una linea), deve egli stesso
-assumere la parte dei costi che supera l’importo previsto per l’approntamento di un
-collegamento secondo il capoverso 1.
+sionario del servizio universale, deve egli stesso assumere la parte dei costi che
+supera l’approntamento di un collegamento secondo il capoverso 1.
 Art. 24
 
 Collegamenti al di fuori dei centri abitati in luoghi non serviti
-dalla telefonia mobile
+da una tecnica di telecomunicazione
 
-In luoghi non serviti dalla telefonia mobile situati al di fuori dei centri abitati, di
-regola il concessionario del servizio universale stabilisce un collegamento optando
-per la soluzione più vantaggiosa dal punto di vista finanziario e tecnico, d’intesa con
-il committente. Se l’approntamento del collegamento alla rete provoca costi superiori a 20 000 franchi, il committente può essere obbligato ad assumere la parte dei
-costi che eccede tale importo.
+In luoghi situati al di fuori dei centri abitati e non serviti da una tecnica di telecomunicazione, il concessionario del servizio universale stabilisce un collegamento,
+secondo l’articolo 20 capoverso 2 OST, optando per la soluzione più vantaggiosa dal
+punto di vista finanziario e tecnico, d’intesa con il committente. Se l’approntamento
+del collegamento alla rete provoca costi superiori a 20 000 franchi, il committente
+può essere obbligato ad assumere la parte dei costi che eccede tale importo.
 
 RU 1998 483
 1
@@ -58,16 +53,15 @@ RS 784.101.1
 Nuovo testo giusta il n. I dell’O del DATEC del 19 dic. 2001, in vigore dal 1° gen. 2003
 (RU 2002 209).
 3
-Nuovo testo giusta il n. I dell’O del DATEC del 19 dic. 2001, in vigore dal 1° gen. 2003
-(RU 2002 209).
+Nuovo testo giusta il n. I dell’O del DATEC del 30 ott. 2006, in vigore dal 1° gen. 2008
+(RU 2006 4393).
 4
-Nuovo testo giusta il n. I dell’O del DATEC del 19 dic. 2001, in vigore dal 1° gen. 2003
-(RU 2002 209).
+Nuovo testo giusta il n. I dell’O del DATEC del 30 ott. 2006, in vigore dal 1° gen. 2008
+(RU 2006 4393).
 
 1
 
 784.101.12
-
 Art. 2a5
 
 Telecomunicazioni
@@ -76,14 +70,6 @@ Fatturazione delle prestazioni
 
 Per la fatturazione delle tasse di collegamento e delle comunicazioni per i collegamenti stabiliti conformemente agli articoli 1 e 2, il concessionario del servizio universale applica gli stessi criteri (art. 26 OST) validi per gli utenti del servizio universale nei centri abitati.
 Art. 2b6
-
-Collegamento digitale
-
-L’obbligo del concessionario del servizio universale di fornire tutte le prestazioni
-del servizio universale mediante un’interfaccia digitale su filo conformemente
-all’articolo 20 capoverso 2 OST sussiste al di fuori dei centri abitati unicamente nei
-luoghi in cui tali prestazioni vengono già fornite mediante un’interfaccia analogica
-su filo conformemente all’articolo 20 capoverso 1 OST.
 Art. 3
 
 Durata minima del contratto
@@ -111,6 +97,6 @@ La presente ordinanza entra in vigore il 1° gennaio 1998.
 
 Introdotto dal n. I dell’O del DATEC del 19 dic. 2001, in vigore dal 1° gen. 2003
 (RU 2002 209).
-Introdotto dal n. I dell’O del DATEC del 19 dic. 2001, in vigore dal 1° gen. 2003
-(RU 2002 209).
+Introdotto dal n. I dell’O del DATEC del 19 dic. 2001 (RU 2002 209). Abrogato dal n. I
+dell’O del DATEC del 30 ott. 2006, con effetto dal 1° gen. 2008 (RU 2006 4393).
 [RU 1996 173 2434]
