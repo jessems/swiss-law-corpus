@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "137.1"
 title: "Gesetz über den Anwaltsberuf"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/27646/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/27647/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5931"
 format: "pdf"
 ---
@@ -72,14 +72,13 @@ a) Composition
 1 La Commission du barreau est composée de sept membres et de cinq
 membres suppléants. Elle comprend deux avocats ou avocates inscrits au
 registre proposés par l’Ordre des avocats fribourgeois, deux membres
-proposés par le Tribunal cantonal et le Tribunal administratif et deux
-autres membres, ainsi que le conseiller d’Etat-Directeur ou la conseillère
-d’Etat-Directrice.
+proposés par le Tribunal cantonal et deux autres membres, ainsi que le
+conseiller d’Etat-Directeur ou la conseillère d’Etat-Directrice.
 2 La Commission est présidée par le conseiller d’Etat-Directeur ou la
 conseillère d’Etat-Directrice ou par un vice-président ou une viceprésidente désigné-e par la commission parmi ses membres.
 Art. 5
 b) Attributions
-1 La Commission exerce la surveillance générale sur les personnes
+La Commission exerce la surveillance générale sur les personnes
 soumises à la présente loi.
 2 Elle a en outre les attributions suivantes :
 a) elle décide des inscriptions et des radiations ;
@@ -87,6 +86,8 @@ b) elle décide de l’admission à pratiquer des ressortissants d’Etats non
 membres de l’Union européenne (UE) ou de l’Association européenne
 de libre-échange (AELE) ;
 c) elle exerce le pouvoir disciplinaire ;
+1
+
 2
 
 Profession d'avocat – L
@@ -120,8 +121,11 @@ au barreau ainsi que les épreuves d’aptitude et les entretiens de vérificati
 prévus par la loi fédérale sur les avocats. Elle statue sur le résultat des
 épreuves.
 Art. 8
+
 Service de la justice
+
 1 Le Service de la justice prépare et exécute les décisions prises par la
+
 Commission du barreau et par la Commission d’examen, et assure leur
 secrétariat.
 2 En particulier, il exerce les attributions suivantes :
@@ -166,12 +170,13 @@ barreau copie des actes de défaut de biens provisoires ou définitifs dont
 fait l’objet une personne qui exerce la profession d’avocat.
 Art. 12
 Consultation des données
-1 La consultation des données contenues dans le registre a lieu
+La consultation des données contenues dans le registre a lieu
 conformément aux dispositions de la loi fédérale sur les avocats. Ces
 dispositions s’appliquent par analogie à la consultation du tableau.
 2 L’accès des autorités judiciaires et des autorités de surveillance au
 registre et au tableau peut être accordé au moyen d’une procédure d’appel.
 3 La législation sur la protection des données s’applique pour le surplus.
+1
 
 4
 
@@ -200,8 +205,11 @@ concernent, conformément à la législation sur la protection des données.
 CHAPITRE IV
 Avocats ressortissants d’Etats non membres de l’UE ou de l’AELE
 Art. 15
+
 Avocats prestataires de service
+
 1 Les avocats ressortissants d’Etats non membres de l’UE ou de l’AELE
+
 peuvent être autorisés à assister et à représenter une partie devant les
 autorités fribourgeoises pour une cause déterminée.
 2 La personne concernée doit établir sa qualité d’avocat en produisant une
@@ -211,8 +219,11 @@ dispositions de la loi fédérale sur les avocats concernant la prestation de
 services par des avocats des Etats membres de l’UE ou de l’AELE
 s’appliquent par analogie.
 Art. 16
+
 Avocats établis dans le canton
+
 1 Les ressortissants d’Etats non membres de l’UE ou de l’AELE qui sont
+
 titulaires d’un brevet fribourgeois de capacité d’avocat peuvent être
 autorisés à exercer la profession d’avocat dans le canton s’ils :
 a) y sont légalement établis ;
@@ -232,16 +243,21 @@ Profession d'avocat – L
 
 dispositions de la loi fédérale sur les avocats et de la présente loi,
 applicables par analogie.
-
 CHAPITRE V
 Brevet de capacité d’avocat
 Art. 17
+
 Principes
+
 1 Pour obtenir le brevet de capacité d’avocat, la personne concernée doit
+
 accomplir un stage et réussir un examen.
-2 L’admission au stage fait l’objet d’une autorisation délivrée par la
+L’admission au stage fait l’objet d’une autorisation délivrée par la
 Commission du barreau. L’autorisation est valable cinq ans ; elle peut être
 prolongée sur requête motivée.
+
+2
+
 Art. 18
 Admission au stage
 Pour être admise au stage, la personne concernée doit :
@@ -253,19 +269,27 @@ Suisse un accord de reconnaissance mutuelle des diplômes ;
 c) répondre aux conditions prévues à l’article 8 al. 1 let. a à c de la loi
 fédérale sur les avocats.
 Art. 19
+
 Registre des stagiaires
+
 1 Le Service de la justice tient le registre des stagiaires.
 2 Le Conseil d’Etat détermine les données contenues dans le registre et les
+
 personnes habilitées à le consulter.
+
 3 Les dispositions des articles 12, 13 et 14 s’appliquent par analogie à la
+
 consultation du registre, à la publication des données qui y figurent ainsi
 qu’à la renonciation et à la rectification des données.
 Art. 20
+
 Durée du stage
+
 1 La durée minimale du stage est de dix-huit mois.
 2 Toutefois, la Commission du barreau peut réduire cette durée de six mois
 au plus pour la personne qui a exercé une activité juridique utile à la
 formation d’avocat.
+
 6
 
 Profession d'avocat – L
@@ -284,18 +308,25 @@ encore, auprès d’avocats ou avocates ou d’autorités judiciaires d’autres
 cantons ou de la Confédération.
 3 Le maître de stage prend soin de la formation de ses stagiaires.
 Art. 22
+
 Statut des stagiaires
+
 1 Les stagiaires exercent leur activité sous la direction et la responsabilité
+
 du maître de stage.
+
 2 Les règles relatives aux avocats s’appliquent par analogie aux stagiaires.
-3 La rétribution des stagiaires est régie par une convention collective
+3
+
+La rétribution des stagiaires est régie par une convention collective
 passée entre l’Ordre des avocats fribourgeois et l’Association des avocats
 stagiaires ; celle-ci fixe notamment des minima en fonction de
 l’avancement de la formation. A défaut, la rétribution des stagiaires est
 fixée par un contrat type arrêté par le Conseil d’Etat.
+
 Art. 23
 Examen
-1 L’examen a pour but d’établir si la personne concernée possède les
+L’examen a pour but d’établir si la personne concernée possède les
 connaissances et les aptitudes nécessaires à l’exercice de la profession
 d’avocat.
 2 L’examen porte sur les branches principales du droit et sur la législation
@@ -303,6 +334,8 @@ relative aux avocats. Il comprend des épreuves écrites et des épreuves
 orales.
 3 Après un troisième échec, la personne concernée n’est plus admise à se
 présenter aux épreuves.
+1
+
 Art. 24
 Droit complémentaire
 Le Conseil d’Etat règle les modalités du stage, établit un règlement
@@ -328,28 +361,39 @@ unique, au président de l’autorité judiciaire ou à la section du Tribunal
 cantonal qui a connu de la cause.
 2 Les contestations relatives à des affaires portées ou susceptibles d’êtres
 portées devant une autorité de la juridiction administrative cantonale
-ressortissent au Tribunal administratif.
+ressortissent au Tribunal cantonal.
 3 Si une contestation concerne une affaire civile ou pénale qui n’a pas été
 portée devant une autorité juridictionnelle, elle ressortit à la Cour de
 modération du Tribunal cantonal.
 Art. 27
+
 Procédure
+
 1 La procédure applicable à ces contestations est régie par les articles 382
+
 et suivants du code de procédure civile.
+
 2 Toutefois, lorsque seul le montant des honoraires et débours est contesté,
+
 des débats n’ont lieu que si l’une des parties le requiert.
 Art. 28
+
 Recours
+
 1 Les jugements rendus par le juge unique ou le président de l’autorité
+
 judiciaire visés à l’article 26 al. 1 peuvent faire l’objet d’un recours auprès
 de la Cour de modération.
 2 L’article 390 du code de procédure civile est applicable.
+
 Art. 29
 Force exécutoire
-1 Les jugements rendus selon les dispositions qui précèdent ont force
+Les jugements rendus selon les dispositions qui précèdent ont force
 exécutoire au sens de l’article 80 de la loi fédérale sur la poursuite pour
 dettes et la faillite.
 2 L’article 135 du code de procédure civile est réservé.
+1
+
 8
 
 Profession d'avocat – L
@@ -371,24 +415,31 @@ spéciale. Celle-ci règle également la procédure en cas de contestation.
 CHAPITRE VII
 Procédure disciplinaire
 Art. 32
+
 Principes
+
 1 La Commission du barreau intervient d’office ou sur dénonciation.
 2 La procédure disciplinaire est régie par la loi fédérale sur les avocats, par
+
 les règles du présent Chapitre et par le code de procédure et de juridiction
 administrative.
+
 Art. 33
 Décision sommaire
-1 La Commission du barreau peut classer les dénonciations qui
+La Commission du barreau peut classer les dénonciations qui
 apparaissent d’emblée irrecevables ou manifestement mal fondées.
 2 La décision de classement est sommairement motivée.
+1
+
 Art. 34
 Droit d’être entendu
-1 Sauf circonstances particulières, la Commission du barreau entend
+Sauf circonstances particulières, la Commission du barreau entend
 oralement la personne concernée avant de prononcer le retrait provisoire de
 l’autorisation de pratiquer.
 2 Si elle envisage de prononcer une interdiction définitive ou temporaire de
 pratiquer, elle impartit à la personne concernée un délai pour déposer un
 mémoire justificatif et demander un complément d’instruction.
+1
 
 9
 
@@ -405,8 +456,11 @@ personne dénonciatrice qui, par un comportement irréfléchi, répréhensible
 ou incorrect, a donné lieu à la procédure peut être condamnée à payer tout
 ou partie des frais.
 Art. 36
+
 Publication
+
 1 L’interdiction définitive de pratiquer est publiée dans la Feuille officielle.
+
 La Commission du barreau peut publier le retrait provisoire ou
 l’interdiction temporaire de pratiquer.
 2 L’interdiction temporaire ou définitive de pratiquer communiquée à la
@@ -421,6 +475,7 @@ CHAPITRE IX
 Dispositions pénales
 Art. 38
 1 La personne qui, sans droit, offre ses services au public en se prévalant
+
 du titre d’avocat ou d’un autre titre protégé par la législation sur les
 avocats est punie de l’amende.
 2 Le juge peut ordonner la publication du jugement.
