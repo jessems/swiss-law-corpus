@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "310.050"
 title: "Verordnung über die Organisation, Besoldung und Geschäftsführung der Bezirksgerichte"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/48610/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/48613/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9170"
 format: "pdf"
 ---
@@ -13,49 +13,19 @@ format: "pdf"
 Vom Grossen Rat erlassen am 5. Oktober 1999 1
 Art.
 
-1
+1 –3 2
 
-Bestand
-
-1 Die Bezirksgerichte Albula, Bernina und Inn bestehen je aus einer Präsidentin oder einem Präsidenten im Nebenamt
-
-und acht nebenamtlichen Richterinnen und Richtern.
-2 Das Bezirksgericht Plessur besteht aus einer Präsidentin oder einem Präsidenten und einer Vizepräsidentin oder einem
-
-Vizepräsidenten im Vollamt sowie acht nebenamtlichen Richterinnen und Richtern.
-3 Die übrigen Bezirksgerichte bestehen je aus einer Präsidentin oder einem Präsidenten im Vollamt und acht
-
-nebenamtlichen Richterinnen und Richtern.
-Art.
-
-2
-
-Kammern und Ausschuss
-
-1 Zu Beginn jeder Amtsperiode konstituiert sich das Bezirksgericht und wählt die Vizepräsidentin oder den
-
-Vizepräsidenten im Nebenamt.
-2 Jedes Bezirksgericht bestellt eine Zivil- und eine Strafkammer.
-
-Art.
-
-3
-
-Stellvertretung
-
-Die Mitglieder der Kammern und des Ausschusses vertreten sich im Verhinderungsfalle gegenseitig. Die Vertretung kann
-generell oder im Einzelfall bestimmt werden. Die Präsidentin beziehungsweise der Präsident sorgt dafür, dass die
-einzelnen Mitglieder möglichst gleichmässig Einsitz nehmen.
 Art.
 
 4
 
+1 ...
+
 Besoldung
 a) Präsidentinnen und Präsidenten sowie vollamtliche Vizepräsidentinnen und -präsidenten
 
-1 Die Besoldung der Präsidentinnen und Präsidenten sowie der vollamtlichen Vizepräsidentinnen und -präsidenten richtet
+3
 
-sich nach den Vorschriften über das Dienstverhältnis der Mitarbeiter des Kantons Graubünden 2 .
 2 Das Kantonsgericht reiht sie gestützt auf entsprechende Vorschläge des kantonalen Personal- und Organisationsamtes
 
 und nach Anhörung der Bezirksgerichte in die entsprechenden Gehaltsklassen ein und setzt im Einzelfall die Gehälter
@@ -83,32 +53,19 @@ Art.
 
 c) Mitarbeiterinnen und Mitarbeiter
 
-1 Für die Aktuarinnen und Aktuare sowie das Kanzleipersonal sind die kantonale Personalverordnung 3 und die
-
-dazugehörigen Ausführungsbestimmungen 4 sinngemäss anwendbar.
-2 Das Kantonsgericht reiht die Stellen gestützt auf entsprechende Vorschläge des kantonalen Personal- und
-
-Organisationsamtes und nach Anhörung der Bezirksgerichte in die Gehaltsklassen gemäss kantonalem Personalrecht
-ein.
+1 ... 4
+2 ... 5
 3 Die Wahl der Aktuare und Aktuarinnen sowie des Kanzleipersonals erfolgt im Rahmen der vorgegebenen
 
 Gehaltsklassen. Für die Entschädigung der nebenamtlichen Aktuarinnen und Aktuare gelten die Bestimmungen von
 Artikel 5 Absätze 2 und 3 dieser Verordnung sinngemäss.
-4 Die personalrechtlichen Zuständigkeiten der Verwaltungskommission und der Gerichtspräsidentin oder des
+4 ... 6
+5 ... 7
 
-Gerichtspräsidenten richten sich sinngemäss nach der kantonalen Personalverordnung.
-5 Das Bezirksgericht ist Beschwerde- und Disziplinarbehörde im Sinne der kantonalen Personalverordnung. Sein
-
-Entscheid kann im Sinne von Artikel 73 PV beim Kantonsgericht angefochten werden.
 Art.
 
-7
+7 8
 
-Versicherungsschutz
-
-Für die wirtschaftlichen Folgen von Alter, Invalidität und Tod für die vollamtlichen Mitglieder und für alle Mitarbeiterinnen
-und Mitarbeiter der Bezirksgerichte ist Artikel 3 der Verordnung über die kantonale Pensionskasse Graubünden 5
-massgeblich.
 Art.
 
 8
@@ -116,7 +73,7 @@ Art.
 Spesen
 
 Für die Bestimmung der Reiseauslagen, der Spesen und dergleichen sind die Vorschriften der kantonalen
-Personalverordnung 6 und der dazugehörigen Ausführungsbestimmungen 7 sinngemäss anwendbar.
+Personalverordnung 9 und der dazugehörigen Ausführungsbestimmungen 10 sinngemäss anwendbar.
 Art.
 
 9
@@ -140,14 +97,11 @@ die Rechnung nach Prüfung durch die kantonale Finanzkontrolle und auf deren Ant
 5 Der genehmigte Voranschlag ist für die Bezirksgerichte verbindlich. Mutmassliche Überschreitungen des Defizites sind
 
 vorgängig dem Kantonsgericht zur Prüfung und Genehmigung vorzulegen.
+
 Art.
 
-10
+10 11
 
-Weitere Vorschriften
-
-Soweit diese Verordnung keine Bestimmungen enthält, sind für die Organisation und Geschäftsführung der
-Bezirksgerichte die für das Kantonsgericht 8 geltenden Vorschriften sinngemäss anwendbar.
 Endnoten
 1
 
@@ -155,28 +109,48 @@ B vom 23. Februar 1999, 57; GRP 1999/2000, 179 (1. Lesung), 417 (2. Lesung)
 
 2
 
-BR 170.400
+Aufgehoben gemäss Verordnung über die Aufhebung und Anpassung grossrät¬licher Verordnungen im
+Zusammenhang mit dem Erlass des GOG; AGS 2007, KA 2007 1042; am 1. Januar 2008 in Kraft getreten.
 
 3
 
-BR 170.400
+Aufgehoben gemäss Verordnung über die Aufhebung und Anpassung grossrät¬licher Verordnungen im
+Zusammenhang mit dem Erlass des GOG; AGS 2007, KA 2007 1042; am 1. Januar 2008 in Kraft getreten.
 
 4
 
-BR 170.410
+Aufgehoben gemäss Verordnung über die Aufhebung und Anpassung grossrät¬licher Verordnungen im
+Zusammenhang mit dem Erlass des GOG; AGS 2007, KA 2007 1042; am 1. Januar 2008 in Kraft getreten.
 
 5
 
-BR 170.450
+Aufgehoben gemäss Verordnung über die Aufhebung und Anpassung grossrät¬licher Verordnungen im
+Zusammenhang mit dem Erlass des GOG; AGS 2007, KA 2007 1042; am 1. Januar 2008 in Kraft getreten.
 
 6
 
-BR 170.400
+Aufgehoben gemäss Verordnung über die Aufhebung und Anpassung grossrät¬licher Verordnungen im
+Zusammenhang mit dem Erlass des GOG; AGS 2007, KA 2007 1042; am 1. Januar 2008 in Kraft getreten.
 
 7
 
-BR 170.410
+Aufgehoben gemäss Verordnung über die Aufhebung und Anpassung grossrät¬licher Verordnungen im
+Zusammenhang mit dem Erlass des GOG; AGS 2007, KA 2007 1042; am 1. Januar 2008 in Kraft getreten.
 
 8
 
-BR 173.110
+Aufgehoben gemäss Verordnung über die Aufhebung und Anpassung grossrät¬licher Verordnungen im
+Zusammenhang mit dem Erlass des GOG; AGS 2007, KA 2007 1042; am 1. Januar 2008 in Kraft getreten.
+
+9
+
+nun Personalgesetz, BR 170.400
+
+10
+
+nun Personalverordnung, BR 170.410
+
+11
+
+Aufgehoben gemäss Verordnung über die Aufhebung und Anpassung grossrät¬licher Verordnungen im
+Zusammenhang mit dem Erlass des GOG; AGS 2007, KA 2007 1042; am 1. Januar 2008 in Kraft getreten.
