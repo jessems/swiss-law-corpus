@@ -4,8 +4,8 @@ sr: "221.411.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1954/1165_1189_1090"
 title: "Ordinanza del 3 dicembre 1954 sulle tasse in materia di registro di commercio"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/1165_1189_1090/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1954-1165_1189_1090-20070101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/1165_1189_1090/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1954-1165_1189_1090-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,169 +14,174 @@ in materia di registro di commercio1
 
 221.411.1
 
-del 3 dicembre 1954 (Stato 27 dicembre 2006)
+del 3 dicembre 1954 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 929 e 936 del Codice delle obbligazioni (CO)2,
 decreta:
 
-I. Iscrizioni degli uffici cantonali del registro di commercio
+I. Tasse per l’iscrizione nel registro cantonale
+di commercio3
 A. Prime iscrizioni
-Art. 13
-Uffici cantonali
+Art. 14
 A. Prime
 iscrizioni
-1. Alla sede
-principale
+1. Sede
+principale degli
+enti giuridici5
 
-1 Per la loro iscrizione nel registro di commercio devono pagare:
+1 Per la loro iscrizione gli enti giuridici seguenti devono pagare:
 Fr.
 
-1.
+a.
 
 le ditte individuali
 
 120
 
-2.
+b.
 
 le società in nome collettivo o in accomandita
 
 240
 
-3.
+c.
 
-le società anonime e le società in accomandita per
-azioni
+le società anonime
 
 600
 
-4.
+d.
+
+le società in accomandita per azioni
+
+600
+
+e.
 
 le società a garanzia limitata
 
 600
 
-5.
+f.
 
 le società cooperative
 
 400
 
-6.
+g.
 
 le associazioni
 
 400
 
-7.
+h.
 
 le fondazioni
 
 300
 
-7bis.4le società di investimento a capitale variabile
+i.
+
+le società in accomandita per investimenti collettivi di ca- 600
+pitale
+
+j.
+
+le società di investimento a capitale fisso
 
 600
 
-7ter.5 le società in accomandita per investimenti
-collettivi di capitale
+k.
+
+le società di investimento a capitale variabile
 
 600
 
-7quater.6 le società di investimento a capitale fisso
+l.
 
-600
-
-8.
+gli istituti di diritto pubblico
 
 500
 
-gli istituti esercitati per conto di enti pubblici
-
-RU 1954 1090
+AS 1954 1090
 1
 Nuovo testo giusta il n. I dell’O del 9 giu. 1992 (RU 1992 1223).
 2
 RS 220
 3
-Nuovo testo giusta il n. I dell’O dell’11 dic. 1972 (RU 1972 2609).
+Nuovo testo giusta il n. II 2 dell’all. all’O del 17 ott. 2007 sul registro di commercio,
+in vigore dal 1° gen. 2008 (RS 221.411).
 4
-Introdotto dal n. II 2 dell’all. 3 all’O del 22 nov. 2006 sugli investimenti collettivi di
-capitale, in vigore dal 1° gen. 2007 (RS 951.311).
+Nuovo testo giusta il n. I dell’O dell’11 dic. 1972 (RU 1972 2609).
 5
-Introdotto dal n. II 2 dell’all. 3 all’O del 22 nov. 2006 sugli investimenti collettivi di
-capitale, in vigore dal 1° gen. 2007 (RS 951.311).
-6
-Introdotto dal n. II 2 dell’all. 3 all’O del 22 nov. 2006 sugli investimenti collettivi di
-capitale, in vigore dal 1° gen. 2007 (RS 951.311).
+Nuovo testo giusta il n. II 2 dell’all. all’O del 17 ott. 2007 sul registro di commercio,
+in vigore dal 1° gen. 2008 (RS 221.411).
 
 1
 
 221.411.1
 
-Disposizioni di complemento e d'applicazione del CO
+Disposizioni di complemento e d’applicazione del CO
 
-9.
+Fr.
 
-i rappresentanti d’indivisioni
-
-10. le persone che non sono commercianti e che designano
-un procuratore
+m. i rappresentanti di indivisioni
+n.
 
 80
-80.7
 
-2 Se il capitale sociale o di dotazione delle persone giuridiche indicate
+le persone che non sono commercianti e che designano un 806
+procuratore
 
-nei numeri 3, 4, 5, 7quater e 8 è superiore a 200 000 franchi, alla tassa di
-base è aggiunto un supplemento pari allo 0,2 per mille della somma
-eccedente tale importo; la tassa complessiva non può tuttavia eccedere
-10 000 franchi.8
+2 Se il capitale sociale o di dotazione degli enti giuridici indicati nelle
+
+lettere c, d, e, j e l è superiore a 200 000 franchi, alla tassa di base è
+aggiunto un supplemento pari allo 0,2 per mille della somma eccedente tale importo; la tassa complessiva non può tuttavia eccedere 10 000
+franchi.7
 3 Se il conferimento minimo delle società di investimento a capitale
 
-variabile indicate nel numero 7bis è superiore a 250 000 franchi, alla
+variabile indicate nella lettera k è superiore a 250 000 franchi, alla
 tassa di base è aggiunto un supplemento pari allo 0,2 per mille della
 somma eccedente tale importo; la tassa complessiva non può tuttavia
-eccedere 10 000 franchi.9
-4È
+eccedere 10 000 franchi.8
+4 È inoltre riscossa una tassa di 30 franchi per l’iscrizione di ogni
 
-inoltre riscossa una tassa di 30 franchi per l’iscrizione di ogni
-autorizzazione a firmare e una tassa di 20 franchi per l’iscrizione di una
-funzione.10
+autorizzazione a firmare e una tassa di 20 franchi per l’iscrizione di
+una funzione.9
+5 …10
 
-5 Per il trasferimento della sede di una ditta dall’estero in Svizzera è
-
-riscossa una tassa uguale a quella per una nuova iscrizione.11
 Art. 2
 2. Succursali
 
-1 Per
+1 Per l’iscrizione di una succursale, la tassa è pari al 50 per cento
 
-l’iscrizione di una succursale, la tassa è pari al 50 per cento
 dell’importo previsto nell’articolo 1 per la sede principale, ma è di
-2500 franchi al massimo.12
+2500 franchi al massimo.11
+2 Se la sede principale è all’estero, per l’iscrizione della prima succursale nella Svizzera è riscossa la medesima tassa che per una sede
+principale. Il capoverso 1 è applicabile alle altre succursali nella Svizzera.
 
-2 Se la sede principale è all’estero, per l’iscrizione della prima succur-
-
-sale nella Svizzera è riscossa la medesima tassa che per una sede principale. Il capoverso 1 è applicabile alle altre succursali nella Svizzera.
-
+6
 7
 8
 9
 10
+
 11
-12
 
 2
 
-Nuovo testo giusta il n. I dell’O del 9 giu. 1992 (RU 1992 1223).
-Nuovo testo giusta il n. II 2 dell’all. 3 all’O del 22 nov. 2006 sugli investimenti collettivi di
-capitale, in vigore dal 1° gen. 2007 (RS 951.311).
-Nuovo testo giusta il n. II 2 dell’all. 3 all’O del 22 nov. 2006 sugli investimenti collettivi di
-capitale, in vigore dal 1° gen. 2007 (RS 951.311).
-Nuovo testo giusta il n. I dell’O del 9 giu. 1992 (RU 1992 1223).
-Introdotto dal n. I dell’O del 21 dic. 1973, in vigore dal 1° feb. 1974 (RU 1974 191).
+Nuovo testo giusta il n. II 2 dell’all. all’O del 17 ott. 2007 sul registro di commercio,
+in vigore dal 1° gen. 2008 (RS 221.411).
+Nuovo testo giusta il n. II 2 dell’all. all’O del 17 ott. 2007 sul registro di commercio,
+in vigore dal 1° gen. 2008 (RS 221.411).
+Nuovo testo giusta il n. II 2 dell’all. 3 all’O del 22 nov. 2006 sugli investimenti collettivi
+di capitale, in vigore dal 1° gen. 2007 (RS 951.311).
+Nuovo testo giusta il n. II 2 dell’all. all’O del 17 ott. 2007 sul registro di commercio,
+in vigore dal 1° gen. 2008 (RS 221.411).
+Introdotto dal n. I dell’O del 21 dic. 1973 (RU 1974 191). Abrogato dal n. II 2 dell’all.
+all’O del 17 ott. 2007 sul registro di commercio, con effetto dal 1° gen. 2008
+(RS 221.411).
 Nuovo testo giusta il n. I dell’O del 10 nov. 1982, in vigore dal 1° gen. 1983
 (RU 1982 1998).
 
@@ -185,75 +190,64 @@ Registro di commercio. Tasse
 221.411.1
 
 B. Modificazioni e cancellazioni
-Art. 313
-B. Modificazioni
+Art. 312
+B. Modificazioni 1 Se più modificazioni sono iscritte simultaneamente, la tassa è pari
 e cancellazioni
-1. Alla sede
-principale
+alla somma degli importi dovuti per ciascuna modificazione.
+1. Alla sede principale
+2 Se per la completazione o la modificazione di un’iscrizione non è
 a. In generale
 
-1 Se più modificazioni sono iscritte simultaneamente, la tassa è pari alla
+prevista tassa alcuna, questa è fissata conformemente alla prassi seguita in casi analoghi.
+Art. 4
 
 b. Modificazioni
 di statuti
 
 1 Per l’iscrizione di modificazioni di statuti sono riscossi, arrotondati
 
-somma degli importi dovuti per ciascuna modificazione.
-2 Se per la completazione o la modificazione di un’iscrizione non è
-
-prevista tassa alcuna, questa è fissata conformemente alla prassi seguita
-in casi analoghi.
-Art. 4
-per eccesso:14
+per eccesso:13
 a.
 
 il 50 per cento della tassa di base in caso di aumento o di riduzione del capitale;
 
 b.
 
-il 40 per cento della tassa di base in tutti gli altri casi, sempreché
-non sia applicabile la lettera c;
+il 40 per cento della tassa di base in tutti gli altri casi, sempreché non sia applicabile la lettera c;
 
 c.
 
-il 20 per cento della tassa di base in caso di modificazioni di lieve importanza.15
+il 20 per cento della tassa di base in caso di modificazioni di
+lieve importanza.14
 
-2 Quando il capitale è aumentato o ridotto, il supplemento è computato,
+2 Quando il capitale è aumentato o ridotto, il supplemento è compu-
 
-conformemente all’articolo 1 capoverso 2, in base al nuovo capitale.
-Art. 4a16
+tato, conformemente all’articolo 1 capoverso 2, in base al nuovo capitale.
+Art. 4a15
 c. Fusione
+
+12
+13
+14
+15
 
 L’Ufficio del registro di commercio della sede del soggetto giuridico
 assuntore riscuote le seguenti tasse per l’iscrizione di una fusione:
 1.
 
-dalla società assuntrice, 600 franchi e, se la fusione comporta un
-aumento di capitale, la tassa di cui all’articolo 4 capoverso 1 lettera a o, in caso di fusione mediante combinazione, la tassa di
-prima iscrizione di cui all’articolo 1;
+dalla società assuntrice, 600 franchi e, se la fusione comporta
+un aumento di capitale, la tassa di cui all’articolo 4 capoverso
+1 lettera a o, in caso di fusione mediante combinazione, la tassa di prima iscrizione di cui all’articolo 1;
 
 2.
 
 dalla società trasferente, 120 franchi per la cancellazione.
 
-Art. 4b17
-Scissione
-
-13
-14
-15
-16
-17
-
-L’Ufficio del registro di commercio della sede della società trasferente
-riscuote le seguenti tasse per l’iscrizione di una scissione:
-
-Nuovo testo giusta il n. I dell’O del 21 dic. 1973, in vigore dal 1° feb. 1974 (RU 1974 191).
+Nuovo testo giusta il n. I dell’O del 21 dic. 1973, in vigore dal 1° feb. 1974
+(RU 1974 191).
 Nuovo testo giusta il n. I dell’O del 9 giu. 1992 (RU 1992 1223).
-Nuovo testo giusta il n. I dell’O del 21 dic. 1973, in vigore dal 1° feb. 1974 (RU 1974 191).
-Introdotto dal n. 1 dell’all. all’O del 21 apr. 2004, in vigore dal 1° lug. 2004
-(RU 2004 2669).
+Nuovo testo giusta il n. I dell’O del 21 dic. 1973, in vigore dal 1° feb. 1974
+(RU 1974 191).
 Introdotto dal n. 1 dell’all. all’O del 21 apr. 2004, in vigore dal 1° lug. 2004
 (RU 2004 2669).
 
@@ -261,8 +255,13 @@ Introdotto dal n. 1 dell’all. all’O del 21 apr. 2004, in vigore dal 1° lug.
 
 221.411.1
 
-Disposizioni di complemento e d'applicazione del CO
+Disposizioni di complemento e d’applicazione del CO
 
+Art. 4b16
+Scissione
+
+L’Ufficio del registro di commercio della sede della società trasferente
+riscuote le seguenti tasse per l’iscrizione di una scissione:
 1.
 
 per la verifica della scissione, 600 franchi per ciascuna società
@@ -270,21 +269,21 @@ assuntrice partecipante alla scissione;
 
 2.
 
-la tassa di prima iscrizione di cui all’articolo 1 e, nel caso in cui
-la scissione comporti un aumento o una riduzione di capitale, la
-tassa di cui all’articolo 4 capoverso 1 lettera a;
+la tassa di prima iscrizione di cui all’articolo 1 e, nel caso in
+cui la scissione comporti un aumento o una riduzione di capitale, la tassa di cui all’articolo 4 capoverso 1 lettera a;
 
 3.
 
 in caso di divisione, 120 franchi per la cancellazione.
 
-Art. 4c18
+Art. 4c17
 Trasformazione
 e trasferimento
 di patrimonio
 
-1 Le seguenti tasse sono riscosse per l’iscrizione di una trasformazione:
+1 Le seguenti tasse sono riscosse per l’iscrizione di una trasforma-
 
+zione:
 1.
 
 per la trasformazione di un soggetto giuridico in una persona
@@ -299,70 +298,70 @@ società in accomandita e viceversa, 300 franchi.
 
 di commercio della sede del soggetto giuridico trasferente riscuote una
 tassa di 400 franchi.
-Art. 4d19
-Tassa
-supplementare
+Art. 4d18
+Tassa supplementare
 
-Se l’iscrizione necessita di accertamenti particolari, l’Ufficio del registro di commercio può aumentare le tasse di cui agli articoli 4a–4c
+Se l’iscrizione necessita di accertamenti particolari, l’Ufficio del
+registro di commercio può aumentare le tasse di cui agli articoli 4a–4c
 tenendo conto dell’articolo 929 capoverso 2 del CO. L’importo della
 tassa supplementare viene determinato conformemente all’articolo 9
 capoverso 1 numero 4.
-Art. 520
+Art. 519
 
-d. Altre
-modificazioni
+d. Altre modificazioni
 
+16
+17
 18
 19
 20
 
 4
 
-Per le seguenti operazioni sono riscosse:
-a.
+Per le le iscrizioni elencate qui di seguito sono riscosse le tasse seguenti:20
 
-da tutti i soggetti giuridici:
-1. per l’iscrizione, la modificazione o la cancellazione del
-domicilio legale o di un domicilio supplementare,
-40 franchi,
-2. per l’iscrizione, la modificazione o la cancellazione dei dati
-personali o di una funzione, 20 franchi,
-3. per l’iscrizione, la modificazione o la cancellazione
-dell’autorizzazione a firmare, 30 franchi,
-4. per l’iscrizione, la modificazione o la cancellazione della
-menzione del deposito dei documenti concernenti i requi-
-
+Introdotto dal n. 1 dell’all. all’O del 21 apr. 2004, in vigore dal 1° lug. 2004
+(RU 2004 2669).
 Introdotto dal n. 1 dell’all. all’O del 21 apr. 2004, in vigore dal 1° lug. 2004
 (RU 2004 2669).
 Introdotto dal n. 1 dell’all. all’O del 21 apr. 2004, in vigore dal 1° lug. 2004
 (RU 2004 2669).
 Nuovo testo giusta il n. 1 dell’all. all’O del 21 apr. 2004, in vigore dal 1° lug. 2004
 (RU 2004 2669).
+Nuovo testo giusta il n. II 2 dell’all. all’O del 17 ott. 2007 sul registro di commercio,
+in vigore dal 1° gen. 2008 (RS 221.411).
 
 Registro di commercio. Tasse
 
-221.411.1
-
-siti professionali dei revisori particolarmente qualificati,
-40 franchi,
-5. per l’iscrizione o la modificazione di un’insegna o della
-designazione dell’impresa, 100 franchi, e per la loro cancellazione, 40 franchi,
-6. per l’iscrizione di un concordato con abbandono dell’attivo, 100 franchi,
-7. per l’iscrizione dell’assunzione di un patrimonio o di
-un’azienda ai sensi dell’articolo 181 CO, 50 franchi, purché non siano applicabili le norme della legge del 3 ottobre
-200321 sulla fusione concernenti il trasferimento di patrimonio,
-8. per la reiscrizione di un soggetto giuridico cancellato, 100
-franchi,
-9. per l’iscrizione di un soggetto giuridico straniero che si sottomette al diritto svizzero conformemente all’articolo 161
-della legge federale del 18 dicembre 198722 sul diritto
-internazionale privato (LDIP), 600 franchi, cui si aggiunge
-la tassa di nuova iscrizione di cui all’articolo 1,
-10. per la cancellazione di un soggetto giuridico svizzero che si
-sottomette al diritto straniero conformemente all’articolo
-163 LDIP, 300 franchi;
-
 21
 22
+23
+24
+
+221.411.1
+
+a.
+
+da tutti gli enti giuridici:21
+1. per l’iscrizione, la modificazione o la cancellazione del
+domicilio legale o di un domicilio supplementare,
+40 franchi,
+2. per l’iscrizione, la modificazione o la cancellazione dei
+dati personali o di una funzione, 20 franchi,
+3. per l’iscrizione, la modificazione o la cancellazione
+dell’autorizzazione a firmare, 30 franchi,
+4. e 5. …22
+6. per l’iscrizione di un concordato con abbandono dell’attivo, 100 franchi,
+7. per l’iscrizione dell’assunzione di un patrimonio o di
+un’azienda ai sensi dell’articolo 181 CO, 50 franchi, purché non siano applicabili le norme della legge del 3 ottobre 200323 sulla fusione concernenti il trasferimento di
+patrimonio,
+8. per la reiscrizione di un soggetto giuridico cancellato, 100
+franchi,
+9. per l’iscrizione di un soggetto giuridico straniero che si
+sottomette al diritto svizzero conformemente all’articolo
+161 della legge federale del 18 dicembre 198724 sul diritto internazionale privato (LDIP), 600 franchi, cui si aggiunge la tassa di nuova iscrizione di cui all’articolo 1,
+10. per la cancellazione di un soggetto giuridico svizzero che
+si sottomette al diritto straniero conformemente all’articolo 163 LDIP, 300 franchi;
 
 b.
 
@@ -380,14 +379,11 @@ dalle società in nome collettivo e in accomandita:
 1. per il trasferimento della sede nello stesso distretto del
 registro, 40 franchi, o in un altro distretto del registro,
 80 franchi (compresa l’iscrizione del nuovo indirizzo),
-2. per la modificazione della ditta, come pure l’iscrizione, la
-modificazione o la cancellazione di traduzioni, 80 franchi,
-3. per la modificazione dello scopo aziendale, 80 franchi,
-4. per l’iscrizione di un nuovo socio o la cancellazione di un
-socio, 80 franchi,
-5. per la modificazione del capitale accomandato, 80 franchi,
-6. per la trasformazione di un accomandante in socio illimitatamente responsabile e viceversa, 80 franchi,
 
+Nuovo testo giusta il n. II 2 dell’all. all’O del 17 ott. 2007 sul registro di commercio,
+in vigore dal 1° gen. 2008 (RS 221.411).
+Abrogati dal n. II 2 dell’all. all’O del 17 ott. 2007 sul registro di commercio,
+con effetto dal 1° gen. 2008 (RS 221.411).
 RS 221.301
 RS 291
 
@@ -395,38 +391,52 @@ RS 291
 
 221.411.1
 
-Disposizioni di complemento e d'applicazione del CO
+Disposizioni di complemento e d’applicazione del CO
 
+2.
+3.
+4.
+5.
+6.
 7.
 
 8.
 9.
 
+25
+
+6
+
+per la modificazione della ditta, come pure l’iscrizione, la
+modificazione o la cancellazione di traduzioni, 80 franchi,
+per la modificazione dello scopo aziendale, 80 franchi,
+per l’iscrizione di un nuovo socio o la cancellazione di un
+socio, 80 franchi,
+per la modificazione del capitale accomandato, 80 franchi,
+per la trasformazione di un accomandante in socio illimitatamente responsabile e viceversa, 80 franchi,
 per lo scioglimento e la cancellazione di una società in
 nome collettivo o in accomandita e la continuazione
 dell’azienda da parte di un socio come ditta individuale ai
 sensi dell’articolo 579 CO, 200 franchi,
 per lo scioglimento a scopo di liquidazione, 100 franchi,
-per la revoca dello scioglimento per decisione della società,
-100 franchi;
+per la revoca dello scioglimento per decisione della società, 100 franchi;
 
 d.
 
 dalle società di capitali e le società cooperative:
 1. per la riduzione e l’aumento simultaneo del capitale senza
 modificazione degli statuti, 300 franchi,
-2. per l’iscrizione o la cancellazione dell’organo di revisione,
-40 franchi,
+2. per l’iscrizione o la cancellazione dell’organo di revisione, 40 franchi,
 3. per l’iscrizione o la cancellazione di un organo di pubblicazione, 40 franchi,
-4. per l’iscrizione dell’emissione di buoni di godimento dopo
-la costituzione, come pure per la modificazione o la cancellazione di tale iscrizione, 100 franchi,
-5. per il trasferimento di una quota sociale di una società a
-garanzia limitata, 100 franchi,
+4. per l’iscrizione dell’emissione di buoni di godimento dopo la costituzione, come pure per la modificazione o la
+cancellazione di tale iscrizione, 100 franchi,
+5.25 per il cambiamento di un socio di una società a garanzia
+limitata, 100 franchi;
 6. per lo scioglimento a scopo di liquidazione, 100 franchi,
 7. per la revoca dello scioglimento disposto d’ufficio,
 100 franchi,
-8. per la revoca dello scioglimento disposto dalla società, 300
-franchi;
+8. per la revoca dello scioglimento disposto dalla società,
+300 franchi;
 
 e.
 
@@ -434,377 +444,298 @@ dalle associazioni e fondazioni:
 1. per il trasferimento della sede nello stesso distretto del
 registro, 40 franchi, o in un altro distretto del registro,
 80 franchi (compresa l’iscrizione del nuovo indirizzo),
-purché gli statuti o l’atto pubblico non prevedano una sede
-fissa,
-2. per l’iscrizione o la cancellazione di un organo di revisione, 40 franchi,
-3. per lo scioglimento a scopo di liquidazione, 100 franchi,
-4. per la revoca di uno scioglimento disposto d’ufficio,
-100 franchi,
-5. per la revoca dello scioglimento dell’associazione per decisione dell’assemblea sociale, 200 franchi.
+purché gli statuti o l’atto pubblico non prevedano una sede fissa,
 
-Art. 623
-2. Succursali
-
-23
-
-6
-
-Nel caso di succursali, la tassa è calcolata, in tutti i casi, secondo gli
-articoli 3 e 5.
-
-Nuovo testo giusta il n. I dell’O del 21 dic. 1973, in vigore dal 1° feb. 1974 (RU 1974 191).
-
-Registro di commercio. Tasse
+Nuovo testo giusta il n. II 2 dell’all. all’O del 17 ott. 2007 sul registro di commercio,
+in vigore dal 1° gen. 2008 (RS 221.411).
 
 221.411.1
 
-Art. 724
+Registro di commercio. Tasse
+
+2.
+3.
+4.
+5.
+
+per l’iscrizione o la cancellazione di un organo di revisione, 40 franchi,
+per lo scioglimento a scopo di liquidazione, 100 franchi,
+per la revoca di uno scioglimento disposto d’ufficio,
+100 franchi,
+per la revoca dello scioglimento dell’associazione per decisione dell’assemblea sociale, 200 franchi.
+
+Art. 626
+2. Succursali
+
+Nel caso di succursali, la tassa è calcolata, in tutti i casi, secondo gli
+articoli 3 e 5.
+Art. 727
+
 3. Prestiti in
 obbligazioni
 
 Per la menzione del deposito di documenti concernenti prestiti in
 obbligazioni, è riscossa una tassa di 25 franchi.
-Art. 825
+Art. 828
 
 4. Cancellazione
 
-Per la cancellazione completa delle iscrizioni previste negli articoli 1 e
-2, la tassa è di 40 franchi per le ditte individuali e di 120 franchi negli
+Per la cancellazione definitiva delle iscrizioni di cui agli articoli 1 e 2,
+la tassa è di 40 franchi per le ditte individuali e di 120 franchi negli
 altri casi.
 
-II. Attribuzioni speciali degli uffici cantonali del registro
-di commercio
-Art. 926
-Uffici cantonali.
-Tasse speciali
+II. Tasse per prestazioni degli uffici cantonali del registro di
+commercio29
+Art. 930
 a. In generale
 
-1 Gli uffici cantonali del registro di commercio riscuotono per le ope-
-
-razioni qui di seguito le seguenti tasse:
-1.
-
-per la compilazione di una notificazione, da 10 a 100 franchi;
-
-2.
-
-per l’autenticazione di una firma, 10 franchi; per l’autenticazione simultanea della firma personale e della firma della ditta,
-10 franchi ciascuna;
-
-3.
-
-per il rifiuto di un’iscrizione, quando esso sia motivato per scritto con l’indicazione dei mezzi di ricorso, da 50 a 500 franchi;
-
-4.27 per informazioni, pareri e perizie giuridici e per l’esame preliminare di documenti giustificativi, da 100 a 250 franchi
-all’ora;
-
-24
-25
 26
 27
 28
+29
+30
 
-5.
+1 Gli
 
-per l’autenticazione o l’allestimento di documenti giustificativi
-secondo l’articolo 28 capoverso 3 dell’ordinanza del 7 giugno
-193728 sul registro di commercio (ORC), da 10 a 120 franchi;
+uffici cantonali del registro di commercio riscuotono per le
+prestazioni qui di seguito le tasse seguenti:
+a.
 
-6.
+per la compilazione di una notificazione, da 10 a 100 franchi;
 
-per copie di atti de registro come anche per un estratto del registro o un’attestazione, in cui sia certificato che una ditta determinata non è iscritta, da 10 a 120 franchi;
+b.
 
-7.
+per l’autenticazione di una firma, 10 franchi;
 
-per le informazioni orali o telefoniche, 6 franchi per ogni ditta;
-per le informazioni che richiedono lunghe ricerche, la tassa può
-essere aumentata fino a 30 franchi;
+c.
 
+per l’autenticazione o l’allestimento di documenti giustificativi, da 10 a 120 franchi;
+
+Nuovo testo giusta il n. I dell’O del 21 dic. 1973, in vigore dal 1° feb. 1974
+(RU 1974 191).
 Nuovo testo giusta il n. I dell’O del 10 nov. 1982, in vigore dal 1° gen. 1983
 (RU 1982 1998).
-Nuovo testo giusta il n. I dell’O del 9 giu. 1992 (RU 1992 1223).
-Nuovo testo giusta il n. I dell’O del 9 giu. 1992 (RU 1992 1223).
-Nuovo testo giusta il n. I dell’O del 29 set. 1997, in vigore dal 1° gen. 1998
-(RU 1997 2233).
-RS 221.411
+Nuovo testo giusta il n. II 2 dell’all. all’O del 17 ott. 2007 sul registro di commercio,
+in vigore dal 1° gen. 2008 (RS 221.411).
+Nuovo testo giusta il n. II 2 dell’all. all’O del 17 ott. 2007 sul registro di commercio,
+in vigore dal 1° gen. 2008 (RS 221.411).
+Nuovo testo giusta il n. II 2 dell’all. all’O del 17 ott. 2007 sul registro di commercio,
+in vigore dal 1° gen. 2008 (RS 221.411).
 
 7
 
 221.411.1
 
-Disposizioni di complemento e d'applicazione del CO
+Disposizioni di complemento e d’applicazione del CO
 
-8.
+d.
 
-per la diffida scritta a procedere ad una notificazione o per la
-seconda diffida scritta a pagare una tassa dovuta, 50 franchi;
+per l’esame dell’ammissibilità di ditte o di nomi che richieda
+ricerche speciali, da 100 a 500 franchi;
 
-9.
+e.
+
+per informazioni, pareri e perizie giuridici e per l’esame preliminare di documenti giustificativi da 100 a 250 franchi
+all’ora;
+
+f.
+
+per il rifiuto di una notificazione, quando esso sia motivato per
+scritto con l’indicazione dei mezzi di ricorso, fino all’importo
+della tassa d’iscrizione dell’ente giuridico di cui agli articoli
+1–8;
+
+g.
 
 per ottenere l’approvazione anticipata di una iscrizione presso
-l’Ufficio federale del registro di commercio, da 100 a 200 franchi;
+l’Ufficio federale del registro di commercio, da 100 a 200
+franchi;
 
-10.29 per l’esame dell’ammissibilità di ditte o di nomi che richieda
-ricerche speciali, da 100 a 500 franchi.
+h.
+
+per la diffida scritta a procedere a una notificazione o per la
+seconda diffida scritta a pagare una tassa dovuta, 100 franchi;
+
+i.
+
+per l’allestimento di estratti certificati conformi, copie di notificazioni e di documenti giustificativi e di attestazioni, in cui
+sia certificato che un ente giuridico determinato non è iscritto,
+da 10 a 120 franchi;
+
+j.
+
+per le informazioni orali o telefoniche, 6 franchi per ogni ente
+giuridico; per le informazioni che richiedono lunghe ricerche,
+la tassa può essere aumentata fino a 30 franchi.
+
 2 Per prestazioni di eccezionale entità, particolare difficoltà o urgenza,
 
-l’Ufficio cantonale del registro di commercio può riscuotere supplementi che possono ammontare fino al 50 per cento della tassa di cui al
-capoverso 1 numero 4.30
+l’ufficio cantonale del registro di commercio può riscuotere supplementi che possono ammontare fino al 50 per cento della tassa di cui al
+capoverso 1 lettera e.
 Art. 1031
-b. Aggiornamento
-dell’elenco
+b. Elenchi
 dei soci
 
-1 Per l’allestimento e l’aggiornamento dell’elenco dei soci personal-
+1 Per la conservazione degli elenchi dei soci di società cooperative e di
 
-mente responsabili o tenuti a versamenti suppletivi di società cooperative o di associazioni sono riscossi, per ogni socio, 5 franchi in caso
-d’iscrizione e di cancellazione.
-2 Una tassa di 20 franchi è riscossa per la comunicazione all’ammini-
+associazioni non è riscossa alcuna tassa.
+2 Una tassa di 20 franchi è riscossa dall’ufficio del registro di com-
 
-strazione che uno o più soci sono stati cancellati a loro richiesta o a
-domanda di un erede.
+mercio per la comunicazione all’amministrazione di una società cooperativa o alla direzione di un’associazione ai sensi dell’articolo 877
+capoverso 2 CO.
 Art. 1132
-c. ...
+c. …
+
+31
+32
+
+8
+
+Nuovo testo giusta il n. II 2 dell’all. all’O del 17 ott. 2007 sul registro di commercio,
+in vigore dal 1° gen. 2008 (RS 221.411).
+Abrogato dal n. I dell’O del 9 giu. 1992 (RU 1992 1223).
+
+Registro di commercio. Tasse
+
+221.411.1
 
 Art. 1233
 d. Diffida a
 ristabilire la
 situazione legale
 
-1 Per tutte le diffide secondo gli articoli 57, 60, 86, 88a e 91 capover-
+Per tutte le diffide secondo gli articoli 152–155 ORC è riscossa una
+tassa da 50 a 200 franchi. La tassa è dovuta soltanto se ha luogo
+l’iscrizione corrispondente.
 
-so 2 dell’ORC34 è riscossa una tassa da 50 a 200 franchi.
-2 Nei casi di cui agli articoli 57 e 60 dell’ORC, la tassa è dovuta soltanto
-
-se ha luogo l’iscrizione corrispondente.
-
-29
-30
-31
-32
-33
-34
-
-8
-
-Introdotto dal n. I dell’O del 29 set. 1997, in vigore dal 1° gen. 1998 (RU 1997 2233).
-Introdotto dal n. I dell’O del 29 set. 1997 (RU 1997 2233). Nuovo testo giusta il n. I dell’O
-del 5 lug. 2006, in vigore dal 1° gen. 2007 (RU 2006 3387).
-Nuovo testo giusta il n. I dell’O del 9 giu. 1992 (RU 1992 1223).
-Abrogato dal n. I dell’O del 9 giu. 1992 (RU 1992 1223).
-Nuovo testo giusta il n. I dell’O del 9 giu. 1992 (RU 1992 1223).
-RS 221.411
-
-Registro di commercio. Tasse
-
-221.411.1
-
-III. Decisioni delle autorità cantonali di vigilanza
+III.34 Tasse per decisioni delle autorità cantonali di
+vigilanza
 Art. 13
 Autorità
 cantonali di
 vigilanza
-a. Debitori
+a. Risarcimento
 
-Devono essere addossate:
-1.
+Le spese causate dalla procedura prevista all’articolo 18 capoverso 5
+ORC in caso di una notificazione che non è stata firmata conformemente alla legge sono addossate all’ente giuridico.
+Art. 14
 
-alla ditta di cui si tratta, le spese della procedura prevista
-nell’articolo 31 dell’ORC35;
-
-2.
-
-al ricorrente, nella misura in cui è soccombente, le spese della
-procedura prevista nell’articolo 3 capoverso 3 dell’ORC;
-
-3.
-
-le spese della procedura prevista negli articoli 58 capoverso 1,
-60 capoverso 2, 61 dell’ORC:
-a. chi non ha dato seguito alla diffida, se l’obbligo di notificazione è stato stabilito;
-b. agli eventuali richiedenti, se l’obbligo di notificazione non
-è stato stabilito ed essi hanno avviato la procedura per
-malanimo o per leggerezza,
-
-4.
-
-alla ditta di cui si tratta, nella misura in cui è soccombente, le
-spese della procedura prevista nell’articolo 85 capoverso 3
-dell’ORC;
-
-5.
-
-ai gerenti in ritardo, le spese della procedura prevista nell’articolo 91 capoverso 2 dell’ORC.
-
-Art. 1436
 b. Natura delle
 spese
 
-35
-36
-37
-
-Le autorità di vigilanza riscuotono:
+Le autorità cantonali di vigilanza riscuotono:
 a.
 
 le spese;
 
-b.37
+b.
 
-una tassa di decisione sino a 1500 franchi, secondo l’importanza
-del caso e del lavoro richiesto;
+una tassa di decisione sino a 1 500 franchi, secondo l’importanza del caso e del lavoro richiesto.
+
+IV.35 Tasse per le prestazioni dell’Ufficio federale del
+registro di commerci
+Art. 15
+1 L’Ufficio federale del registro di commercio riscuote per le presta-
+
+zioni qui di seguito le tasse seguenti:
+
+33
+34
+35
+
+a.
+
+per le informazioni sul contenuto del registro centrale, da 30 a
+50 franchi per ogni ditta od ogni nome oggetto di ricerche;
+
+b.
+
+per pareri concernenti l’ammissibilità di ditte o di nomi, da
+100 a 500 franchi;
 
 c.
 
-una tassa di cancelleria, in virtù del diritto cantonale, per ogni
-stesura di decisione e per ogni copia.
+per informazioni, pareri e perizie giuridici e per l’esame preliminare di documenti giustificativi, da 100 a 250 franchi
+all’ora;
 
-RS 221.411
-Nuovo testo giusta il n. I dell’O dell’11 dic. 1972 (RU 1972 2609).
-Nuovo testo giusta il n. I dell’O del 9 giu. 1992 (RU 1992 1223).
+d.
+
+per l’attestazione che un’iscrizione non ancora pubblicata è
+stata approvata, 50 franchi.
+
+Nuovo testo giusta il n. II 2 dell’all. all’O del 17 ott. 2007 sul registro di commercio,
+in vigore dal 1° gen. 2008 (RS 221.411).
+Nuovo testo giusta il n. II 2 dell’all. all’O del 17 ott. 2007 sul registro di commercio,
+in vigore dal 1° gen. 2008 (RS 221.411).
+Nuovo testo giusta il n. II 2 dell’all. all’O del 17 ott. 2007 sul registro di commercio,
+in vigore dal 1° gen. 2008 (RS 221.411).
 
 9
 
 221.411.1
 
-Disposizioni di complemento e d'applicazione del CO
+Disposizioni di complemento e d’applicazione del CO
 
-IV. Attribuzioni dell’Ufficio federale del registro
-di commercio
-Art. 1538
-1 L’Ufficio federale del registro di commercio riscuote le seguenti tasse:
-
-1.
-
-per le informazioni sul contenuto del registro centrale, da 30 a
-50 franchi per ogni ditta che è oggetto di ricerche;
-
-2.39 per pareri concernenti l’ammissibilità di ditte o di nomi, da 100
-a 500 franchi;
-3.
-
-per l’attestazione che un’iscrizione non ancora pubblicata è stata
-approvata, 50 franchi, comprese le spese;
-
-4.
-
-per informazioni non previste sotto il numero 1, concernenti un
-fatto iscritto o no nel registro di commercio, da 10 a 20 franchi;
-
-5.40 per informazioni, pareri e perizie giuridici e per l’esame preliminare di documenti giustificativi, da 100 a 250 franchi all’ora;
-6.41 per la prima messa a disposizione dell’insieme dei dati del registro centrale, 10 000 franchi;
-7.42 per ogni ulteriore messa a disposizione dell’insieme dei dati del
-registro centrale, 2000 franchi all’anno.
 2 Per prestazioni di eccezionale entità, particolare difficoltà o urgenza,
 
-l’Ufficio federale del registro di commercio può riscuotere supplementi
-che possono ammontare fino al 50 per cento della tassa di cui al capoverso 1 numero 5.43
-3 Per giustificati motivi, le tasse stabilite nel capoverso 1 numeri 6 e 7
+può riscuotere supplementi che possono ammontare fino al 50 per
+cento della tassa di cui al capoverso 1 lettera c.
 
-possono essere ridotte o condonate.44
+V. 36 Esenzione dalle tasse
+Art. 16
+a. Principio
 
-38
-39
-40
-41
-42
-43
-44
+Le tasse dovute non possono essere né condonate né ridotte. Sono
+salvi gli articoli 17–20.
+Art. 17
+
+b. Ritiro della
+notificazione
+
+1 Se una notificazione è ritirata dopo l’iscrizione nel registro giornalie-
+
+ro ma prima che sia ordinata la pubblicazione, la tassa è ridotta del
+25 per cento.
+2 Se il ritiro avviene prima dell’iscrizione nel registro giornaliero ma
+
+dopo l’esame dei documenti giustificativi, si applica per analogia
+l’articolo 9 capoverso 1 lettera e.
+Art. 18
+c. Iscrizioni
+d’ufficio
+
+Le iscrizioni d’ufficio sono esenti da tassa. Ne sono escluse le iscrizioni che sono eseguite in virtù degli articoli 152–155 ORC.
+Art. 19
+
+d. Informazioni
+date alle autorità
+
+Le autorità e gli altri uffici con carattere ufficiale sono esentati dal
+pagamento delle tasse previste all’articolo 9 capoverso 1 lettera j.
+
+e. Impossibilità
+di riscuotere le
+tasse
+
+1 Se il debitore è comprovatamente nullatenente, senza indirizzo noto
+
+Art. 20
+o all’estero, l’ufficio cantonale del registro di commercio può defalcare la tassa come irrecuperabile.
+2 A domanda dell’ufficio del registro di commercio, le autorità del
+
+luogo di domicilio del debitore sono tenute a fornire, per scritto e
+senza spese, informazioni sulla sua situazione personale.
+
+36
 
 10
 
-Nuovo testo giusta il n. I dell’O del 9 giu. 1992 (RU 1992 1223).
-Nuovo testo giusta il n. I dell’O del 29 set. 1997, in vigore dal 1° gen. 1998
-(RU 1997 2233).
-Nuovo testo giusta il n. I dell’O del 29 set. 1997, in vigore dal 1° gen. 1998
-(RU 1997 2233).
-Introdotto dal n. II 2 dell’all. all’O sulle pubblicazioni ufficiali del 17 nov. 2004, in vigore
-dal 1° gen. 2005 (RS 170.512.1).
-Introdotto dal n. II 2 dell’all. all’O del 17 nov. 2004 sulle pubblicazioni ufficiali, in vigore
-dal 1° gen. 2005 (RS 170.512.1).
-Introdotto dal n. I dell’O del 29 set. 1997 (RU 1997 2233). Nuovo testo giusta il n. I dell’O
-del 5 lug. 2006, in vigore dal 1° gen. 2007 (RU 2006 3387).
-Introdotto dal n. II 2 dell’all. all’O del 17 nov. 2004 sulle pubblicazioni ufficiali, in vigore
-dal 1° gen. 2005 (RS 170.512.1).
+Nuovo testo giusta il n. II 2 dell’all. all’O del 17 ott. 2007 sul registro di commercio,
+in vigore dal 1° gen. 2008 (RS 221.411).
 
 Registro di commercio. Tasse
 
 221.411.1
-
-V. Esenzione dalle tasse
-Art. 1645
-Esenzione dalle
-tasse
-a. Ritiro della
-notificazione
-
-1 Se
-
-una notificazione è ritirata dopo l’iscrizione ma prima che sia
-ordinata la pubblicazione, la tassa è ridotta di un quarto.
-
-2 Se il ritiro avviene prima dell’iscrizione ma dopo l’esame dei docu-
-
-menti d’iscrizione, l’articolo 9 numero 4 è applicabile per analogia.46
-Art. 1747
-b. Iscrizioni
-d’ufficio
-
-Le iscrizioni d’ufficio sono esenti da tassa, sempreché non siano eseguite in virtù degli articoli 57, 58, 60, 86, 88bis 48 e 104 dell’ORC49.
-Art. 1850
-
-c. Informazioni
-date ad autorità
-
-Le autorità e gli uffici con carattere ufficiale sono esentati dal pagamento delle tasse previste agli articoli 9 numero 7, e 15 numero 4.
-Art. 1951
-
-d. Riduzione
-di tasse
-
-A domanda, l’Ufficio federale del registro di commercio può, d’intesa
-con l’ufficio cantonale del registro di commercio, ridurre fino a 500
-franchi le tasse eccedenti tale importo se il fatto di esigere il pagamento
-integrale dovesse costituire una misura manifestamente troppo rigorosa.
-Art. 20
-
-e. Condono
-
-1 Con riserva dell’articolo 19, le tasse dovute non possono essere né
-
-condonate né ridotte.
-2 Se il debitore è nullatenente, senza indirizzo noto o all’estero, la tassa
-
-può, d’intesa con l’Ufficio federale del registro di commercio, essere
-diffalcata come irrecuperabile.52
-3 A domanda dell’Ufficio federale del registro di commercio, le autorità
-
-del luogo di domicilio del debitore sono tenute a fornire, senza spese e
-per iscritto, informazioni sulla sua situazione personale.
-
-45
-46
-47
-48
-49
-50
-51
-52
-
-Nuovo testo giusta il n. I dell’O del 9 dic. 1966 (RU 1966 1563).
-Introdotto dal n. I dell’O del 21 dic. 1973, in vigore dal 1° feb. 1974 (RU 1974 191).
-Nuovo testo giusta il n. I dell’O del 21 dic. 1973, in vigore dal 1° feb. 1974 (RU 1974 191).
-Ora: 88a
-RS 221.411
-Nuovo testo giusta il n. I dell’O del 21 dic. 1973, in vigore dal 1° feb. 1974 (RU 1974 191).
-Nuovo testo giusta il n. I dell’O del 9 dic. 1966 (RU 1966 1563).
-Nuovo testo giusta il n. I dell’O del 9 dic. 1966 (RU 1966 1563).
-
-11
-
-221.411.1
-
-Disposizioni di complemento e d'applicazione del CO
 
 VI. Pagamento delle spese ed esecuzione
 Art. 21
@@ -813,16 +744,14 @@ spese ed
 esecuzione
 a. Pagamento
 
-1 Chiunque è autorizzato od obbligato a notificare un’iscrizione, chiun-
+1 Chiunque è autorizzato od obbligato a notificare un’iscrizione,
+chiunque presenta una notificazione per l’iscrizione o fa capo ai servigi del registro di commercio risponde personalmente del pagamento
+delle tasse e delle spese. Più persone rispondono solidalmente. Risponde solidalmente anche la ditta cui si riferisce l’iscrizione validamente notificata od ordinata d’ufficio.
+2 Le
 
-que presenta una notificazione per l’iscrizione o fa capo ai servigi del
-registro di commercio risponde personalmente del pagamento delle
-tasse e delle spese. Più persone rispondono solidalmente. Risponde
-solidalmente anche la ditta cui si riferisce l’iscrizione validamente
-notificata od ordinata d’ufficio.
-2 Le spese derivanti dal rifiuto di una notificazione sono messe a carico
+spese derivanti dal rifiuto di una notificazione sono messe a
+carico dei notificanti; la ditta che ha cagionato la notificazione risponde solidalmente.
 
-dei notificanti; la ditta che ha cagionato la notificazione risponde solidalmente.
 3 Le
 
 tasse devono essere pagate anticipatamente. Le iscrizioni e le
@@ -837,61 +766,43 @@ delle autorità cantonali di vigilanza e dell’Ufficio federale del registro
 di commercio concernenti il pagamento di tasse o di ammende come
 pure il rimborso di spese e di sborsi sono parificate in tutta la Svizzera
 alle sentenze esecutive nel senso dell’articolo 80 della legge federale
-dell’11 aprile 188953 sulla esecuzione e sul fallimento.
+dell’11 aprile 188937 sulla esecuzione e sul fallimento.
 
 VII. Ripartizione delle tasse tra la Confederazione
 e i Cantoni
-Art. 2354
-1 Le tasse riscosse per le iscrizioni nel registro di commercio che sono
+Art. 2338
+1 Le tasse riscosse per le iscrizioni nel registro di commercio spettano
 
-pubblicate, interamente o parzialmente, nel Foglio ufficiale svizzero di
-commercio in virtù di una prescrizione di diritto federale o cantonale
-spettano in ragione del 20 per cento alla Confederazione e dell’80 per
-cento al Cantone che ha proceduto all’iscrizione. La stessa norma vale
-parimenti per le iscrizioni previste dall’articolo 5 numero 14 che non
-sono soggette alla pubblicazione.
-2 Il Cantone riceve l’85 per cento delle tasse, se tutte le iscrizioni nel
+in ragione dell’85 per cento al Cantone che ha proceduto all’iscrizione
+e del 15 per cento alla Confederazione.
+2 Le altre tasse spettano al Cantone o alla Confederazione, a seconda
 
-giornale sono trasmesse elettronicamente all’Ufficio federale del registro di commercio (art. 114 cpv. 1 ORC55 ) in modo tale da poter essere
-ulteriormente trattate elettronicamente da quest’ultimo. Inoltre, tale
-53
-54
-55
+dell’autorità che è intervenuta. Le ammende spettano ai Cantoni.
+3 La parte spettante alla Confederazione delle tasse riscosse nel corso
 
-12
+dell’anno precedente dagli uffici cantonali del registro di commercio
+deve esserle versata all’inizio di ogni anno.
+
+37
+38
 
 RS 281.1
-Nuovo testo giusta il n. I dell’O del 9 giu. 1992, in vigore dal 1° gen. 1993 (RU 1992 1223).
-RS 221.411
+Nuovo testo giusta il n. II 2 dell’all. all’O del 17 ott. 2007 sul registro di commercio,
+in vigore dal 1° gen. 2008 (RS 221.411).
 
-Registro di commercio. Tasse
+11
 
 221.411.1
 
-registro deve essere tenuto interamente su supporti elettronici di dati
-(art. 15a ORC) ed essere accessibile all’Ufficio federale del registro di
-commercio per ulteriori trattamenti.
-3 Le altre tasse spettano alla Confederazione o al Cantone, a seconda
-
-dell’autorità che è intervenuta. Le ammende spettano ai Cantoni.
-4 La parte della Confederazione alle tasse riscosse dagli uffici cantonali
-
-del registro di commercio deve essere versata alla Cassa federale
-all’inizio di ogni anno.
+Disposizioni di complemento e d’applicazione del CO
 
 VIII. Disposizione finale
 Art. 24
 La presente ordinanza entra in vigore il 1° gennaio 1955. A contare da
-questa data, è abrogata la tariffa delle tasse del 21 giugno 193756.
+questa data, è abrogata la tariffa delle tasse del 21 giugno 193739.
 
-56
+39
+
+12
 
 [CS 2 704]
-
-13
-
-221.411.1
-
-14
-
-Disposizioni di complemento e d'applicazione del CO
