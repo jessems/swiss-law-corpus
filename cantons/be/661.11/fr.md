@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.11"
 title: "Steuergesetz"
 lang: "fr"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/109909/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/109967/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20589"
 format: "pdf"
 ---
@@ -1720,7 +1720,7 @@ en pour mille
 Fortune imposable
 en francs
 
-0,0 pour les premiers
+0,00 pour les premiers
 
 20 000
 
@@ -3401,21 +3401,28 @@ Majoration
 [Alinéa 1 selon teneur du 24. 2. 2008]
 
 70 pour cent
+
+pour une durée de possession inférieure à un an
+
 50 pour cent
+
+pour une durée de possession d’un an ou plus
+mais inférieure à deux ans
+
 35 pour cent
+
+pour une durée de possession de deux ans ou
+plus mais inférieure à trois ans
+
 20 pour cent
+
+pour une durée de possession de trois ans ou
+plus mais inférieure à quatre ans
+
 10 pour cent
 
-pour une durée de possession inférieure
-à un an
-pour une durée de possession d’un an
-ou plus mais inférieure à deux ans
-pour une durée de possession de deux
-ans ou plus mais inférieure à trois ans
-pour une durée de possession de trois
-ans ou plus mais inférieure à quatre ans
-pour une durée de possession de quatre
-ans ou plus mais inférieure à cinq ans.
+pour une durée de possession de quatre ans ou
+plus mais inférieure à cinq ans.
 
 2 Cette majoration n'est pas perçue
 
@@ -3480,6 +3487,7 @@ Récusation
 
 décision formelle, d'une décision sur réclamation ou d'une décision sur recours conformément à la
 présente loi est tenue de se récuser
+
 a
 
 si elle a un intérêt personnel dans l'affaire;
@@ -3561,6 +3569,7 @@ vertu de la présente loi de manière conjointe.
 
 un délai est accordé à l'époux qui n'a pas signé. Si le délai expire sans avoir été utilisé, la représentation
 contractuelle entre époux est présumée.
+
 3 Pour que les recours et autres écrits soient réputés introduits en temps utile, il suffit que l'un des époux
 
 ait agi dans les délais. Lorsque les deux époux font usage conjointement d'un moyen de droit ou que l'un
@@ -3630,7 +3639,6 @@ l'informer et le surveiller.
 3 Elle est également autorisée à se faire représenter contractuellement par une personne non titulaire
 
 d'un brevet d'avocat dans la procédure de taxation et dans la procédure devant la Commission des
-
 recours en matière fiscale.
 4 Sur demande, les représentants contractuels doivent produire une procuration écrite.
 
@@ -3709,8 +3717,8 @@ analogie.
 la taxation est entrée en force.
 4. Procédure de taxation
 4.1 Généralités
-Art. 164
 
+Art. 164
 Registres d'impôts
 1 Les communes tiennent le registre de l'impôt sur le revenu et de l'impôt sur la fortune ainsi que le
 
@@ -4133,7 +4141,7 @@ dans la mesure où ces modifications ont une influence déterminante sur la vale
 
 commune établit qu'en raison de circonstances particulières une nouvelle évaluation de l'immeuble aurait
 pour résultat une valeur officielle d'au moins dix pour cent plus élevée ou plus basse.
-2 La commune veille à la vérification périodique des valeurs officielles des immeubles et des forces
+3 La commune veille à la vérification périodique des valeurs officielles des immeubles et des forces
 
 hydrauliques. Elle communique spontanément à l'Intendance cantonale des impôts les modifications
 énoncées au 1er alinéa.
@@ -5745,9 +5753,9 @@ personne contribuable.
 Art. 284
 Cessions à titre d'avancement d'hoirie antérieures à 1975
 Pour les cessions à titre d'avancement d'hoirie au sens de l'article 80, lettre f de la loi du 29 octobre 1944
-sur les impôts directs de l'Etat et des communes [RSB 661.11] qui ont été inscrites au registre foncier
-avant le 1er janvier 1975, la déduction pour durée de possession se calcule, en cas de revente, selon
-l'article 144, 2e alinéa.
+sur les impôts directs de l'Etat et des communes qui ont été inscrites au registre foncier avant le 1er
+janvier 1975, la déduction pour durée de possession se calcule, en cas de revente, selon l'article 144, 2e
+alinéa.
 Art. 285
 Prestations périodiques antérieures à 1975
 1 Le produit constitué de prestations périodiques (rente, droit d'habitation et autres prestations
@@ -6198,6 +6206,7 @@ alinéa.
 4 La charge maximale des époux vivant en ménage commun est calculée sur la base de l’ensemble de
 leur fortune et du rendement de leur fortune.
 Art. 146
+L'impôt simple sur les gains immobiliers est calculé d'après les taux unitaires suivants:
 Taux unitaire en pour cent
 
 Gain imposable en francs
