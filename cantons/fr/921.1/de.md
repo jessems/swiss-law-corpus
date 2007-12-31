@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.1"
 title: "Gesetz über den Wald und den Schutz vor Naturereignissen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/26732/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/26735/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5816"
 format: "pdf"
 ---
@@ -99,11 +99,13 @@ Vereinbarungen.
 
 Art. 6
 Direktion und Amt
-1 Die Direktion, die für den Wald und die Schutzmassnahmen gegen
+Die Direktion, die für den Wald und die Schutzmassnahmen gegen
 Naturkatastrophen zuständig ist 1) (die Direktion), vollzieht dieses Gesetz
 über ihr Amt für Wald, Wild und Fischerei (Amt).
 2 Zusätzlich zu den Aufgaben, die ihm durch dieses Gesetz übertragen
 werden, erbringt das Amt die von der Direktion festgelegten Leistungen.
+1
+
 1) Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
 
 B. Forstorganisation
@@ -153,9 +155,12 @@ festgelegt. Gegebenenfalls entscheidet die Direktion.
 4 Jedes Revier wird der Verantwortung einer Revierförsterin oder eines
 Revierförsters unterstellt.
 Art. 11
+
 b) Revierkörperschaft
+
 1 Jedes Revier bildet gleichzeitig eine Revierkörperschaft.
 2 Die Eigentümerinnen und Eigentümer der öffentlichen Wälder, die eine
+
 Betriebseinheit bilden, geben sich die geeignete rechtliche Organisation.
 Der Staatsrat erlässt Mindestvorschriften und regelt die Beteiligung des
 Staates an den Kosten der von der Körperschaft wahrgenommenen
@@ -192,10 +197,13 @@ Aufgaben im Hinblick auf die Beratung der Eigentümerinnen und
 Eigentümer, die Ausbildung, die Versuche und wissenschaftlichen
 Beobachtungen, die Öffentlichkeitsarbeit oder die Förderung der Waldund Holzwirtschaft beauftragen.
 Art. 15
+
 Beseitigung rechtswidriger Zustände
+
 1 Das Amt verlangt die Beseitigung rechtswidriger Zustände.
 2 Die Direktion kann die Beseitigung von Amtes wegen anordnen.
 3 Die Beseitigungskosten werden durch ein im Grundbuch eingetragenes
+
 gesetzliches Grundpfandrecht gesichert, das allen bereits eingetragenen
 Pfandrechten vorgeht. Die Grundpfandgläubiger und -gläubigerinnen
 werden vorgängig informiert.
@@ -307,11 +315,8 @@ die Raumplanung kann nur mit der Zustimmung des Amtes erteilt werden.
 2 Die Bestimmungen des kantonalen Raumplanungs- und Baugesetzes und
 Artikel 31 dieses Gesetzes bleiben vorbehalten.
 Art. 26
-
 Waldabstand
-
 1 Die Errichtung von nichtforstlichen Bauten und Anlagen sowie ständige
-
 oder vorübergehende Ablagerungen im Abstand von weniger als 20 m vom
 Waldrand sind verboten.
 2 Die für die Baubewilligung zuständige Behörde kann Ausnahmen
@@ -511,22 +516,24 @@ Bewirtschaftungseinheit über das notwendige qualifizierte Personal, so
 überträgt ihr das Amt diese Aufgabe. Der Staatsrat regelt die Einzelheiten.
 Art. 44
 Forstliches Vermehrungsgut
-Das Amt gewährleistet die Versorgung mit geeignetem forstlichem
+1 Das Amt gewährleistet die Versorgung mit geeignetem forstlichem
 Vermehrungsgut. Es kann zu diesem Zweck mit den öffentlichen und
 privaten Klenganstalten und Baumschulen zusammenarbeiten.
 2 Für die Gewinnung von forstlichem Vermehrungsgut, wie Samen,
 Wildlingen und Stecklingen, ist die Zustimmung der Waldeigentümerin
 oder des Waldeigentümers und eine Bewilligung des Amtes erforderlich.
-1
-
 Art. 45
+
 Veräusserung und Teilung von Wald
+
 1 Das Amt kann die Veräusserung von öffentlichem Wald und die Teilung
+
 von Wald nach Massgabe des Bundesrechts bewilligen.
 2 Nicht bewilligte Veräusserungen und Teilungen sind nichtig.
 3 Die Gesetzgebung über das bäuerliche Bodenrecht bleibt vorbehalten.
 2. ABSCHNITT
 Forstliche Planung
+
 Art. 46
 Zweck und Elemente
 1 Die forstliche Planung hat zum Zweck, die Entwicklungs- und
@@ -574,8 +581,11 @@ erstellt.
 2 Die Eigentümerinnen und Eigentümer, die Vertreterinnen und Vertreter
 anderer interessierter Kreise und die Bevölkerung werden beigezogen.
 Art. 50
+
 c) Genehmigungsverfahren
+
 1 Der Entwurf des Plans wird vorgängig von den betroffenen Dienststellen
+
 des Staates geprüft.
 2 Der
 Entwurf des Plans wird während einer zweimonatigen
@@ -599,14 +609,10 @@ regionalen Waldentwicklungsplans und unterbreitet ihn, sofern wesentliche
 Änderungen vorgenommen wurden, den Gemeinderäten, die zuhanden des
 Staatsrates Stellung nehmen.
 Art. 51
-
 d) Genehmigung und Wirkung
-
 1 Der Staatsrat genehmigt den regionalen Waldentwicklungsplan.
 2 Der Waldentwicklungsplan ist für die Kantons- und Gemeindebehörden
-
 verbindlich.
-
 Art. 52
 e) Änderung
 Der regionale Waldentwicklungsplan wird angepasst, sobald es die
@@ -621,8 +627,11 @@ zu gewährleisten.
 2 Er legt die Bewirtschaftungsziele, die Massnahmen und die
 erforderlichen Kontrollkriterien fest.
 Art. 54
+
 b) Erstellung
+
 1 Für alle öffentlichen Wälder wird ein Betriebsplan erstellt. Der Staatsrat
+
 kann für kleine Flächen Ausnahmen vorsehen.
 2 Wenn ein überwiegendes öffentliches Interesse dies erfordert, kann ein
 Betriebsplan für die Privatwälder erstellt werden.
@@ -711,6 +720,7 @@ Förderungsmassnahmen
 Förderung der Wald- und Holzwirtschaft
 Art. 63
 1 Der Staat kann die Massnahmen unterstützen, die zur Restrukturierung
+
 und Stärkung der für die Erhaltung der Waldfunktionen erforderlichen
 Forstbetriebe unentbehrlich sind, wenn deren Existenz bedroht ist.
 2 Der Staat unterstützt die Anstrengungen zur vermehrten Verwendung von
@@ -732,38 +742,31 @@ Holzverwertung und neue Technologien unterstützt.
 und die Verwendung von einheimischem Holz fördern.
 2. ABSCHNITT
 Förderungsmassnahmen und Finanzierung
+A. Subventionen
 Art. 64
+Kantonale Produkte
+Der Staat kann für folgende Produkte, die vom Bund nicht finanziell
+unterstützt werden, Subventionen gewähren:
+a) die Verjüngung und die Jungwaldpflege;
+b) Massnahmen im Zusammenhang mit der Erholungsfunktion in den
+Wäldern;
+c) Massnahmen zur Gewährleistung der Qualität von Grundwasser und
+Trinkwasserquellen im Wald;
+d) die Erstellung und regelmässige Instandstellung forstlicher
+Infrastrukturanlagen ausserhalb von Schutzwäldern;
+e) Massnahmen zur Verbesserung der Bewirtschaftungsbedingungen;
+f) die Verhütung und Behebung von Schäden im Nichtschutzwald sowie
+die Planung und Verwirklichung der Massnahmen gemäss Artikel 38;
+g) die Förderung der vermehrten Verwendung von einheimischem Holz
+als Rohstoff und als Energiequelle;
+h) die Beratung der Waldeigentümerinnen und Waldeigentümer;
+i) die Signalisation von Waldstrassen.
+Art. 64a
 
-Beiträge
+Produkte des Bundes
 a) Grundsatz
-1 Der Staat leistet grundsätzlich Beiträge an die Massnahmen, die vom
-Bund finanziell unterstützt werden.
-2 Der Staat kann zudem Beiträge ausrichten:
-a) an die Kosten für die Bewirtschaftung der öffentlichen Wälder, nach
-einem System der Abgeltung der erbrachten Leistungen;
-b) für die Förderung der Verwendung von einheimischem Holz als
-Rohstoff und Energiequelle;
-c) für die Beratung der Waldeigentümerinnen und -eigentümer;
-d) für
-die
-Erstellung
-und
-Wiederinstandstellung
-forstlicher
-Infrastrukturanlagen;
-e) für die Umlegung von Waldparzellen;
-f) für die Signalisation von Waldstrassen.
-
-Art. 65
-b) Bedingungen
-1 Der Staat kann seine finanziellen Leistungen davon abhängig machen,
-dass:
-a) der Bund sich an den Kosten beteiligt;
-b) die Empfängerinnen und Empfänger eine angemessene Eigenleistung
-erbringen;
-c) die Massnahmen den technischen, wirtschaftlichen und ökologischen
-Anforderungen entsprechen;
-d) die Massnahmen der Planung entsprechen;
+Der Staat gewährt Subventionen für Produkte, die vom Bund nach den
+Artikeln 64b–64e unterstützt werden.
 
 17
 
@@ -771,33 +774,127 @@ Wald und Schutz vor Naturereignissen – G
 
 921.1
 
+Art. 64b b) Schutz vor Naturereignissen
+Der Staat gewährt Subventionen an Massnahmen zum Schutz von
+Menschen und erheblichen Sachwerten vor Naturereignissen:
+a) wenn es sich um Massnahmen nach Artikel 36 des Bundesgesetzes
+über den Wald handelt, und wenn
+b) die Massnahmen den Zielsetzungen und Prioritäten der
+Programmvereinbarung zwischen Bund und Kanton für den
+betreffenden Umsetzungszeitraum entsprechen, oder wenn
+c) die Massnahmen den Bedingungen der von der Bundesbehörde in
+Anwendung von Artikel 36 Abs. 2 des Bundesgesetzes über den Wald
+erlassenen Verfügung entsprechen.
+Art. 64c c) Schutzwald
+Der Staat gewährt Subventionen für Massnahmen, die für die Erfüllung der
+Funktion des Schutzwaldes erforderlich sind:
+a) wenn es sich um Massnahmen nach Artikel 37 des Bundesgesetzes
+über den Wald handelt, und wenn
+b) die Massnahmen den Zielsetzungen und Prioritäten der
+Programmvereinbarung zwischen Bund und Kanton für den
+betreffenden Umsetzungszeitraum entsprechen.
+Art. 64d d) Biologische Vielfalt des Waldes
+Der Staat gewährt Subventionen für Massnahmen, die zur Erhaltung und
+Verbesserung der biologischen Vielfalt im Wald beitragen:
+a) wenn es sich um Massnahmen nach Artikel 38 des Bundesgesetzes
+über den Wald handelt, und wenn
+b) die Massnahmen nach Artikel 38 Abs. 1 Bst. a–d des Bundesgesetzes
+über den Wald den Zielsetzungen und Prioritäten der
+Programmvereinbarung zwischen Bund und Kanton für den
+betreffenden Umsetzungszeitraum entsprechen oder wenn
+c) die Massnahmen nach Artikel 38 Abs. 1 Bst. e des Bundesgesetzes
+über den Wald den Bedingungen der Verfügung der Bundesbehörde
+entsprechen.
+Art. 64e e) Waldwirtschaft
+Der Staat gewährt Subventionen für Massnahmen,
+Wirtschaftlichkeit der Waldbewirtschaftung verbessern:
+
+die
+
+die
+
+18
+
+Wald und Schutz vor Naturereignissen – G
+
+921.1
+
+a) wenn es sich um Massnahmen nach Artikel 38a des Bundesgesetzes
+über den Wald handelt, und wenn
+b) die Massnahmen nach Artikel 38a Abs. 1 Bst. a, b und d des
+Bundesgesetzes über den Wald den Zielsetzungen und Prioritäten der
+Programmvereinbarung zwischen Bund und Kanton für den
+betreffenden Umsetzungszeitraum entsprechen oder wenn
+c) die Massnahmen nach Artikel 38a Abs. 1 Bst. c des Bundesgesetzes
+über den Wald den Bedingungen der Verfügung der Bundesbehörde
+entsprechen.
+Art. 65
+Bedingungen
+1 Der Staat kann seine finanziellen Leistungen davon abhängig machen,
+dass:
+a) der Bund sich an den Kosten beteiligt;
+b) die Empfängerinnen und Empfänger eine Eigenleistung erbringen, die
+in einem angemessenen Verhältnis zu ihrer wirtschaftlichen
+Leistungsfähigkeit, den übrigen Finanzierungsquellen und der ihnen
+zumutbaren Selbsthilfe steht;
+c) die Massnahmen den technischen, wirtschaftlichen und ökologischen
+Anforderungen entsprechen;
+d) die Massnahmen der Planung entsprechen;
 e) die Empfängerinnen und Empfänger nach den Grundsätzen eines
 Mehrzweckunternehmens im Sinne der Gesetzgebung über die
 Bodenverbesserungen arbeiten;
 f) Dritte, insbesondere Nutzniesserinnen und Nutzniesser und
 Schadenverursacherinnen und -verursacher, zur Mitfinanzierung
 herangezogen werden;
-g) der Begünstigte der Bewirtschaftungseinheit beitritt.
+g) die Empfängerinnen und Empfänger der Bewirtschaftungseinheit
+beitreten oder mit ihr zusammenarbeiten.
 2 Der Staatsrat kann vorsehen, dass bestimmte finanzielle Leistungen nur
 an Empfängerinnen und Empfänger ausgerichtet werden, die sich an
 Selbsthilfemassnahmen der Wald- und Holzwirtschaft beteiligen oder eine
 analytische Buchhaltung führen.
 Art. 66
 
-c) Arten und Kriterien
+Arten und Kriterien
 
 1 Der Beitrag wird grundsätzlich in der Form einer Pauschale oder global
 
 ausgerichtet.
+
+19
+
+Wald und Schutz vor Naturereignissen – G
+
+921.1
+
 2 Der Staatsrat setzt die Kriterien für die Berechnung des Beitrags fest und
+
 berücksichtigt dabei die folgenden Kriterien:
 a) die regionalen Besonderheiten;
 b) die besonderen Schwierigkeiten bei der Ausführung der Massnahmen;
 c) die Finanzkraft der Beitragsempfängerinnen und -empfänger;
 d) das öffentliche Interesse einer Massnahme.
+3 Das Amt erfüllt und verwaltet die vertraglichen Verpflichtungen im
+Zusammenhang mit den gesetzlichen Förderungsmassnahmen (Verträge,
+Programmvereinbarungen,
+Projekte)
+unter
+Vorbehalt
+des
+Voranschlagsverfahrens.
+Art. 66a Anhören der interessierten Körperschaften
+Die Programmvereinbarungen, die die Interessen der Gemeinden
+berühren, werden den Gemeinden zur Stellungnahme unterbreitet. Die
+Interessen der Gemeinden werden berührt, wenn diese im entsprechenden
+Bereich Leistungen erbringen.
+2 Betrifft die Programmvereinbarung viele Gemeinden, so kann das
+Dossier dem Freiburger Gemeindeverband unterbreitet werden.
+3 Das Amt kann zudem die interessierten Revierkörperschaften anhören.
+4 Die Anhörung dauert mindestens zwei Monate.
+1
+
 Art. 67
 
-d) Kontrolle der Ausführung
+Kontrolle der Ausführung
 
 1 Die zuständige Behörde sorgt dafür, dass die Massnahmen, an die sie
 
@@ -806,6 +903,7 @@ entsprechend den Beitragsbedingungen ausgeführt werden.
 2 Wird die Massnahme nicht oder mangelhaft ausgeführt, so kann sie den
 Beitrag widerrufen und die Rückerstattung der ausgerichteten Beiträge
 fordern.
+B. Weitere Förderungsmassnahmen
 Art. 68
 Projekte von Mehrzweckunternehmen
 Der Staat übernimmt, unter Abzug der Bundesbeiträge, die gesamten
@@ -813,7 +911,7 @@ Kosten für die Ausarbeitung von Projekten von Mehrzweckunternehmen
 im Sinne der Gesetzgebung über die Bodenverbesserungen, wenn diese
 hauptsächlich Aufgaben zum Schutz vor Naturgefahren wahrnehmen.
 
-18
+20
 
 Wald und Schutz vor Naturereignissen – G
 
@@ -858,7 +956,7 @@ Form eines Budgetrahmens zur Verfügung gestellt werden.
 2 Der durch die Bewirtschaftung des Staatswaldes entstandene Ertrags- und
 Aufwandüberschuss wird in die neue Rechnung übertragen.
 
-19
+21
 
 Wald und Schutz vor Naturereignissen – G
 
@@ -897,9 +995,9 @@ Beschwerde im Sinne des Gesetzes über die Verwaltungsrechtspflege
 angefochten werden.
 2 Die in Anwendung der Artikel 28 Abs. 1, 31, 32 Abs. 1 und 45 dieses
 Gesetzes getroffenen Entscheide des Amtes können mit Beschwerde an das
-Verwaltungsgericht angefochten werden.
+Kantonsgericht angefochten werden.
 
-20
+22
 
 Wald und Schutz vor Naturereignissen – G
 
@@ -942,7 +1040,7 @@ juristischen Person, einer Personengesellschaft oder einer Einzelfirma oder
 im Betrieb einer Körperschaft oder Anstalt des öffentlichen Rechts
 begangen, so sind die Strafbestimmungen auf diejenige natürliche Person
 anwendbar, die in ihrem Namen gehandelt hat oder hätte handeln müssen.
-21
+23
 
 Wald und Schutz vor Naturereignissen – G
 
@@ -987,17 +1085,28 @@ c) Aufhebung und Sanierung widerrechtlicher Deponien im Wald (Art. 33
 und 34): 5 Jahre;
 d) Ausbildung der Waldarbeiterinnen und Waldarbeiter (Art. 61 Abs. 2):
 3 Jahre.
-Art. 84
-Aufhebung bisherigen Rechts
-Das Forstgesetzbuch des Kantons Freiburg vom 5. Mai 1954 (SGF 921.1)
-wird aufgehoben.
-
-22
+Art. 83a d) Aufgabenteilung zwischen Bund und Kantonen
+1 Beitragsleistungen, die der Staat vor dem Inkrafttreten der neuen
+Aufgabenteilung zwischen Bund und Kantonen rechtskräftig zugesichert
+hat, sind nur noch geschuldet, wenn die Schlussabrechnung für das
+realisierte Vorhaben bis zum 31. Dezember 2010 unterbreitet wird.
+24
 
 Wald und Schutz vor Naturereignissen – G
 
 921.1
 
+2
+
+Beitragsleistungen, die der Staat im Rahmen der Schaffung von
+Waldreservaten zugesichert hat, werden entsprechend den verfügbaren
+Mitteln kapitalisiert und im Jahr nach dem Inkrafttreten des Gesetzes vom
+1. Juli 2008 zur Änderung des Gesetzes über den Wald und den Schutz vor
+Naturkatastrophen ausgerichtet.
+Art. 84
+Aufhebung bisherigen Rechts
+Das Forstgesetzbuch des Kantons Freiburg vom 5. Mai 1954 (SGF 921.1)
+wird aufgehoben.
 Art. 85
 
 Änderung bisherigen Rechts
@@ -1028,6 +1137,13 @@ e) Raumplanungs- und Baugesetz
 Das Raumplanungs- und Baugesetz vom 9. Mai 1983 (SGF 710.1) wird
 wie folgt geändert:
 ...
+
+25
+
+Wald und Schutz vor Naturereignissen – G
+
+921.1
+
 Art. 90
 f) Strassengesetz
 Das Strassengesetz vom 15. Dezember 1967 (SGF 741.1) wird wie folgt
@@ -1038,12 +1154,6 @@ g) Gesetz über die öffentlichen Sachen
 Das Gesetz vom 4. Februar 1972 über die öffentlichen Sachen (SGF 750.1)
 wird wie folgt geändert:
 ...
-23
-
-Wald und Schutz vor Naturereignissen – G
-
-921.1
-
 Art. 92
 h) Gesetz über das Landwirtschaftliche Institut Grangeneuve
 Das Gesetz vom 19. Februar 1992 über das Landwirtschaftliche Institut
@@ -1065,4 +1175,4 @@ Die Artikel 26, 31, 39, 40, 41 Abs. 1 und 2 und 46 bis 57 sind vom
 Eidgenössischen Departement für Umwelt, Verkehr, Energie und
 Kommunikation am 13.7.1999 genehmigt worden.
 
-24
+26
