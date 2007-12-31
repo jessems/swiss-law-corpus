@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "131.0.16"
 title: "Beschluss betreffend die Festsetzung der Entschädigungen der Mitglieder der Gerichtsbehörden"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/19338/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/19340/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4485"
 format: "pdf"
 ---
@@ -35,18 +35,17 @@ vom Grossen Rat bewilligten Kredite.
 Auf Antrag der Direktion der Justiz, der Gemeinden und Pfarreien,
 
 beschliesst:
-
-1
-
-Gerichtsbehörden, Entschädigungen der Miglieder – B
-
-131.0.16
-
 I. KAPITEL
 Entschädigungen der nichtständigen Mitglieder
 Art. 1
 1 Nichtständige Mitglieder der Gerichtsbehörden im Sinne dieses
 Beschlusses sind:
+1
+
+Gerichtsbehörden, Entschädigungen der Mitglieder – B
+
+131.0.16
+
 a) die Ersatzrichter des Kantonsgerichtes;
 b) die Ersatzrichter, die Beisitzer und die Ersatzbeisitzer des
 Verwaltungsgerichts;
@@ -55,6 +54,7 @@ der Vormundschaftskammern, sofern sie nicht vollamtliche
 Behördemitglieder oder Staatsangestellte sind;
 d) die Beisitzer des Wirtschaftsstrafgerichts;
 e) die Beisitzer und die Ersatzbeisitzer der Jugendstrafkammer;
+ebis)die Beisitzer und die Ersatzbeisitzer der Friedensgerichte;
 f) die Richter der vom Gesetz vorgesehenen Spezialgerichte, wie jene der
 Gewerbekammern und jene der in den Artikeln 57 und 58 des
 Gerichtsorganisationsgesetzes vorgesehenen Spezialgerichte, sofern sie
@@ -63,7 +63,7 @@ g) die Beisitzer und Stellvertreter der Aufsichtskommission im Bereich
 der fürsorgerischen Freiheitsentziehung.
 2 Sonderbeschlüsse bleiben vorbehalten.
 Art. 2
-1 Die nichtständigen Mitglieder der Gerichtsbehörden erhalten 188
+Die nichtständigen Mitglieder der Gerichtsbehörden erhalten 188
 Franken je ganztägige und 122 Franken je halbtätige Sitzung.
 2 Dauert eine ganztägige Sitzung weniger als sechs Stunden und eine
 halbtägige weniger als drei Stunden, so wird das Sitzungsgeld je fehlende
@@ -71,19 +71,22 @@ Stunde um 29 Franken herabgesetzt.
 3 Die Beteiligung an Sitzungen, die im Gewerbegerichtsverfahren am
 Abend und in den anderen Fällen nach dem Nachtessen angesetzt werden,
 wird nach den Prinzipien, die für halbtägige Sitzungen gelten, entschädigt.
+1
+
 Art. 2bis
 Für die in Artikel 1 Bst. a und b genannten Personen richtet sich die
 Entschädigung für das Vorbereiten der Sitzungen und das Verfassen von
 Berichten nach dem im Beschluss vom 28. Dezember 1984 festgelegten
 Tarif über die Stundenentschädigungen der Mitglieder gewisser
+Kommissionen des Staates für die ausserhalb von Sitzungen geleisteten
+Arbeiten sowie der mit einem Auftrag betrauten Personen.
+
 2
 
-Gerichtsbehörden, Entschädigungen der Miglieder – B
+Gerichtsbehörden, Entschädigungen der Mitglieder – B
 
 131.0.16
 
-Kommissionen des Staates für die ausserhalb von Sitzungen geleisteten
-Arbeiten sowie der mit einem Auftrag betrauten Personen.
 Art. 3
 Die nichtständigen Mitglieder der Gerichtsbehörden haben Anspruch auf
 die gleiche Entschädigung, wenn sie den Präsidenten in seinen Funktionen
@@ -123,23 +126,26 @@ diese Tätigkeit ausüben.
 Art. 7
 1 Die ständigen Mitglieder der Gerichtsbehörden haben Anrecht auf
 Sitzungsgelder nur für Sitzungen, die im Gewerbegerichtsverfahren auf
+den Abend, in den anderen Verfahren nach dem Nachtessen angesetzt
+werden.
+
 3
 
-Gerichtsbehörden, Entschädigungen der Miglieder – B
+Gerichtsbehörden, Entschädigungen der Mitglieder – B
 
 131.0.16
 
-den Abend, in den anderen Verfahren nach dem Nachtessen angesetzt
-werden.
-2 Die Teilnahme an diesen Sitzungen gibt Anspruch auf eine
+2
+
+Die Teilnahme an diesen Sitzungen gibt Anspruch auf eine
 Entschädigung von 122 Franken, sofern die Sitzung mindestens drei
 Stunden gedauert hat. Diese Entschädigung wird für jede fehlende Stunde
 um 29 Franken herabgesetzt.
+
 Art. 8
-1 Die Entschädigung für Dienstreisen und Verpflegung der ständigen
-Mitglieder der Gerichtsbehörden bestimmen sich gemäss den Artikeln 99
-und folgende des Beschlusses betreffend die Ausführung des Gesetzes über
-das Dienstverhältnis des Staatspersonals.
+1 Die Entschädigungen für Dienstreisen und Verpflegung der ständigen
+Mitglieder der Gerichtsbehörden bestimmen sich nach dem Gesetz über
+das Staatspersonal.
 2…
 3 Hingegen werden die Dienstreisen, die im Verlauf von Zivil-, Straf- oder
 Verwaltungsjustizverfahren gemacht werden, gemäss den einschlägigen
@@ -151,32 +157,32 @@ III. KAPITEL
 Gemeinsame und Schlussbestimmungen
 Art. 9
 1 Die aufgrund dieses Beschlusses geschuldeten Entschädigungen werden
-den Berechtigten durch die entsprechenden Gerichtsschreibereien
-ausbezahlt, welche für die Rückzahlung dem Amt für Justiz alle drei
-Monate eine Abrechnung zustellen.
+
+den
+Berechtigten
+durch
+die
+entsprechenden
+Gerichtsund
+Friedensgerichtsschreibereien ausbezahlt, welche für die Rückzahlung dem
+Amt für Justiz alle drei Monate eine Abrechnung zustellen.
 2 Die Sicherheits- und Justizdirektion wird beauftragt, die in den Artikeln 2
 Abs. 1 und 2, 5 Abs. 1 und 7 Abs. 2 des vorliegenden Beschlusses
 festgelegten Beträge periodisch der Entwicklung der Lebenshaltungskosten
 anzupassen.
 Art. 10
-Alle diesem Beschluss
+Alle diesem Beschluss entgegenstehenden Bestimmungen sind
 aufgehoben, insbesondere:
-
-entgegenstehenden
-
-Bestimmungen
-
-sind
-
-4
-
-Gerichtsbehörden, Entschädigungen der Miglieder – B
-
-131.0.16
-
 a) der Beschluss vom 29. Dezember 1972 betreffend die Festsetzung der
 Entschädigungen der ständigen und nichtständigen Mitglieder der
 Gerichtsbehörden;
+
+4
+
+Gerichtsbehörden, Entschädigungen der Mitglieder – B
+
+131.0.16
+
 b) der Beschluss vom 18. Juni 1974 betreffend die Änderung des
 Beschlusses vom 29. Dezember 1972 betreffend die Festsetzung der
 Entschädigungen der ständigen und nichtständigen Mitglieder der
