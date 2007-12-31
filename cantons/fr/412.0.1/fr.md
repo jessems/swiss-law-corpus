@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.1"
 title: "Gesetz über den Mittelschulunterricht"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/18790/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/18792/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4380"
 format: "pdf"
 ---
@@ -31,8 +31,8 @@ Art. 1
 Champ d’application
 1 La présente loi s’applique à l’enseignement secondaire supérieur
 dispensé dans les écoles publiques.
-2 L’enseignement secondaire supérieur fait suite à l’enseignement donné en
-scolarité obligatoire et comprend :
+2 L’enseignement secondaire supérieur fait suite à l’enseignement donné
+en scolarité obligatoire et comprend :
 a) les études gymnasiales ;
 b) ...
 c) les études commerciales ;
@@ -77,8 +77,11 @@ h) la surveillance de l’enseignement privé ;
 i) les services auxiliaires ;
 j) les voies de droit.
 Art. 5
+
 Rôle de l’école et orientation de l’enseignement
+
 1 L’école assure l’instruction des élèves en collaboration avec leurs parents
+
 et elle seconde ceux-ci dans l’éducation de leurs enfants. Elle tient compte
 de l’aptitude croissante des élèves à assumer des responsabilités.
 
@@ -91,15 +94,18 @@ Enseignement secondaire supérieur – L
 2 L’enseignement est fondé sur la conception chrétienne de la personne et
 
 sur le respect de ses droits fondamentaux.
+
 3 L’école amène l’élève à connaître son pays dans sa diversité culturelle et
+
 à s’ouvrir sur l’ensemble de la communauté humaine, à la lumière des
 valeurs et des principes sur lesquels l’enseignement est fondé.
+
 Art. 6
 Buts de l’enseignement
 L’enseignement secondaire supérieur contribue :
 a) à donner à l’élève une formation générale ;
-b) à promouvoir la maturité de son esprit, l’indépendance de son jugement
-et l’épanouissement de sa personnalité ;
+b) à promouvoir la maturité de son esprit, l’indépendance de son
+jugement et l’épanouissement de sa personnalité ;
 c) à développer ses facultés intellectuelles, sa volonté, sa sensibilité, sa
 créativité et ses aptitudes physiques ;
 d) à renforcer le sens de ses responsabilités envers lui-même, autrui et la
@@ -109,11 +115,13 @@ lui donner une formation professionnelle ou à approfondir sa formation
 générale.
 Art. 7
 Langue de l’enseignement
-1 L’enseignement est donné dans chaque école dans les deux langues
+L’enseignement est donné dans chaque école dans les deux langues
 officielles du canton.
 2 Au Collège du Sud, l’enseignement est donné en langue française.
 3 Dans le cas d’ouverture d’école ou de classe (art. 3 al. 2), le Conseil
 d’Etat détermine la langue de l’enseignement.
+1
+
 Art. 8
 Formation des adultes
 Les écoles publiques du degré secondaire supérieur peuvent, sur décision
@@ -136,23 +144,32 @@ a) But
 études supérieures.
 2 Les études gymnasiales conduisent au certificat de maturité.
 Art. 10
+
 b) Structure
+
 1 Les études gymnasiales se font dans les collèges cantonaux.
 2 Le Conseil d’Etat détermine l’organisation des collèges cantonaux et les
+
 types d’études que comprend chaque collège.
 Art. 11 à 13
 ...
+
 Art. 14
 Etudes commerciales
-1 Les études commerciales ont pour but spécifique de donner une
+Les études commerciales ont pour but spécifique de donner une
 formation commerciale professionnelle.
-2 Elles conduisent soit au diplôme d’études commerciales, soit à la maturité
-professionnelle commerciale, au sens de la loi fédérale sur la formation
-professionnelle.
+2 Elles conduisent soit au diplôme d’études commerciales, soit à la
+maturité professionnelle commerciale, au sens de la loi fédérale sur la
+formation professionnelle.
 3 Le Conseil d’Etat détermine les écoles où se font ces études.
+1
+
 Art. 15
+
 Formation générale préparatoire
+
 1 La formation générale préparatoire a pour but spécifique de préparer les
+
 élèves à suivre une formation professionnelle ou à accéder à des études
 dans certains domaines.
 2 Cette formation conduit à un diplôme. Le Conseil d’Etat détermine
@@ -163,7 +180,6 @@ Voies de formation complémentaires
 Le Conseil d’Etat peut, au besoin, organiser des voies de formation
 complémentaires à l’intention de titulaires d’un diplôme de degré
 secondaire supérieur.
-
 4
 
 Enseignement secondaire supérieur – L
@@ -196,14 +212,21 @@ fériés.
 à des classes ou à des élèves.
 Art. 20
 Plans d’études
-1 La Direction fixe les plans d’études et le nombre de leçons
+La Direction fixe les plans d’études et le nombre de leçons
 hebdomadaires attribué à chaque branche d’enseignement.
 2 Les plans d’études sont publiés.
+1
+
 Art. 21
+
 Langue maternelle et deuxième langue
+
 1 L’accent est mis sur l’étude de la langue maternelle de l’élève et de la
+
 culture de la communauté linguistique à laquelle il appartient.
+
 2 La connaissance de la langue et de la culture de l’autre communauté
+
 linguistique du canton est favorisée.
 
 5
@@ -226,10 +249,15 @@ Art. 23
 Effectif des classes
 Le Conseil d’Etat édicte des dispositions sur l’effectif des classes.
 Art. 24
+
 Matériel scolaire
+
 1 L’école met à la disposition des élèves le matériel scolaire aux meilleures
+
 conditions.
+
 2 Les frais de matériel scolaire sont à la charge des parents.
+
 Art. 25
 Bibliothèque et médiathèque scolaires
 Chaque école crée et entretient une bibliothèque et une médiathèque
@@ -239,15 +267,24 @@ Réfectoire
 Une école peut, au besoin et sur décision du Conseil d’Etat, disposer d’un
 réfectoire.
 Art. 27
+
 Examens finals
+
 1 Le Conseil d’Etat fixe les conditions d’obtention des diplômes.
 2 La Direction règle l’organisation des examens finals.
+
 Art. 28
+
 Utilisation des locaux scolaires par des tiers
+
 1 L’utilisation des locaux scolaires par des tiers peut être autorisée lorsqu’il
+
 n’en résulte aucun préjudice pour l’école.
+
 2 La direction de l’école est compétente pour délivrer l’autorisation.
-3 Le Conseil d’Etat édicte les dispositions d’exécution nécessaires et
+3
+
+Le Conseil d’Etat édicte les dispositions d’exécution nécessaires et
 détermine les conditions de perception d’une taxe d’utilisation.
 
 6
@@ -315,30 +352,49 @@ requises.
 2 ...
 3 La Direction édicte les dispositions d’exécution nécessaires.
 Art. 34
+
 Information, demandes et propositions
+
 1 Les élèves sont informés par la direction de l’école sur les questions les
+
 concernant.
-2 L’élève, seul ou avec d’autres élèves, et les associations d’élèves
+L’élève, seul ou avec d’autres élèves, et les associations d’élèves
 reconnues par la direction de l’école ont le droit de formuler une demande
 ou de faire une proposition.
+
+2
+
 Art. 35
+
 Obligations des élèves
+
 1 Les élèves sont tenus de fréquenter les cours, de travailler avec sérieux et
+
 régularité et de participer activement à la vie de l’école.
+
 2 Ils sont tenus de suivre les instructions que les professeurs et les autorités
+
 scolaires leur donnent dans les limites des compétences attribuées à leur
 fonction et dans le respect de la personnalité de l’élève.
 3 Les élèves se comportent de manière correcte et ils ont des égards pour
 autrui.
 Art. 36
+
 Evaluation
+
 1 Le travail scolaire est l’objet d’une évaluation périodique, communiquée
+
 à l’élève et à ses parents.
+
 2 La Direction édicte les dispositions d’exécution nécessaires.
+
 Art. 37
+
 Promotion
+
 1 La promotion d’un élève dépend de ses résultats scolaires.
 2 ...
+
 8
 
 Enseignement secondaire supérieur – L
@@ -350,8 +406,11 @@ Enseignement secondaire supérieur – L
 Le Conseil d’Etat édicte des dispositions sur les conditions et la
 procédure de promotion.
 Art. 38
+
 Santé des élèves
+
 1 Les professeurs et les autorités de chaque école veillent à la santé des
+
 élèves, en collaboration avec les parents. Les thèmes et les problèmes
 relatifs à la santé et à la prévention des comportements nocifs, notamment
 des toxicomanies et de la violence, sont traités selon des programmes
@@ -412,24 +471,32 @@ d’éducateur conformément aux principes énoncés dans la présente loi.
 4 Il s’abstient à l’égard des élèves de toute propagande idéologique et de
 tout acte discriminatoire.
 Art. 44
+
 b) Autres tâches
+
 1 La direction d’école peut confier au professeur qui a les aptitudes et les
+
 connaissances professionnelles nécessaires la charge de professeur de
 classe ou, dans la mesure où les buts ou le fonctionnement de l’école le
 justifient, une autre tâche particulière.
 2 Le professeur veille à sa formation permanente.
 Art. 45
+
 Statut
+
 1 Les professeurs sont soumis à la législation sur le personnel de l’Etat.
 2 Ils sont engagés, en principe, dans une seule école.
+
 Art. 46
 Engagement et nomination
-1 Les professeurs sont engagés par la Direction, sur le préavis de la
+Les professeurs sont engagés par la Direction, sur le préavis de la
 direction de l’école et de la commission d’école.
 2 L’engagement des professeurs pour une durée limitée ou pour un
 remplacement relève de la direction de l’école.
 3 Les candidats doivent être au bénéfice d’une formation scientifique et
 pédagogique adéquate.
+1
+
 10
 
 Enseignement secondaire supérieur – L
@@ -462,7 +529,7 @@ Les professeurs ont droit à sept semaines de vacances au moins, dont
 quatre semaines consécutives en été.
 Art. 52
 Cours de perfectionnement
-1 La Direction peut astreindre les professeurs à suivre des cours de
+La Direction peut astreindre les professeurs à suivre des cours de
 perfectionnement, sous réserve de l’article 51.
 2 L’Etat prend en charge les frais des cours de perfectionnement
 obligatoires et de leur fréquentation. Il peut prendre en charge tout ou
@@ -470,10 +537,16 @@ partie des frais des cours de perfectionnement facultatifs et de leur
 fréquentation ou subventionner de tels cours.
 3 La Direction édicte les dispositions d’exécution relatives au
 perfectionnement obligatoire et facultatif.
+1
+
 Art. 53
+
 Consultation des professeurs
+
 1 Les professeurs doivent être consultés par les autorités de leur école dans
+
 les affaires importantes.
+
 2 Ils peuvent soumettre des propositions aux autorités scolaires.
 
 11
@@ -486,8 +559,11 @@ Enseignement secondaire supérieur – L
 
 d’école avec voix consultative.
 Art. 54
+
 Associations professionnelles
+
 1 Les associations professionnelles reconnues par le Conseil d’Etat sont
+
 consultées par la Direction dans les affaires importantes et de portée
 générale et dans les affaires concernant le statut des professeurs. Elles
 peuvent soumettre des propositions à la Direction.
@@ -496,13 +572,21 @@ l’organisation de cours de perfectionnement.
 TITRE SIXIÈME
 Organisation des écoles
 Art. 55
+
 Statut des écoles
+
 1 Les écoles du degré secondaire supérieur sont des établissements d’Etat
+
 sans personnalité morale.
+
 2 Elles relèvent de la Direction.
+
 Art. 56
+
 Autorités scolaires
+
 1 Chaque école est pourvue des autorités scolaires suivantes :
+
 a) une commission d’école ;
 b) une direction de l’école.
 2 Le Conseil d’Etat institue, selon les besoins, un ou plusieurs proviseurs.
@@ -535,21 +619,31 @@ prendre part aux séances de la commission d’école avec voix consultative.
 commission d’école.
 Art. 58
 b) Attributions
-1 La commission d’école est un organe consultatif de la Direction. La
+La commission d’école est un organe consultatif de la Direction. La
 direction de l’école peut également la consulter.
 2 La commission d’école veille à la bonne marche de l’école.
 3 Le détail des attributions de la commission d’école est fixé par le Conseil
 d’Etat.
+1
+
 Art. 59
+
 c) Conférence des présidents de commission d’école
+
 1 Le conseiller d’Etat-Directeur ou le représentant qu’il désigne réunit les
+
 présidents de commission d’école en conférence.
+
 2 La conférence est un organe consultatif de la Direction.
+
 Art. 60
+
 Direction de l’école
+
 1 La direction de l’école est assumée par un directeur d’école.
 2 Le directeur d’un collège est dénommé recteur.
 3 ...
+
 Art. 61
 
 Directeurs
@@ -594,9 +688,13 @@ administratifs qui leur sont directement subordonnés.
 2 Les collaborateurs administratifs sont soumis à la législation sur le
 personnel de l’Etat.
 Art. 64
+
 d) Collaboration entre les directeurs
+
 1 Les directeurs forment une conférence.
-2 La conférence sert à l’information réciproque des directeurs et à la
+2
+
+La conférence sert à l’information réciproque des directeurs et à la
 coordination de leurs activités.
 3 Les recteurs forment en outre une conférence spéciale pour la discussion
 des problèmes particuliers aux études gymnasiales.
@@ -619,11 +717,17 @@ Les proviseurs sont soumis à la législation sur le personnel de l’Etat. Ils
 sont engagés sur le préavis de la direction de l’école et de la commission
 d’école.
 Art. 66
+
 b) Attributions
+
 1 Les proviseurs collaborent à la direction de l’école sous l’autorité et sous
+
 la responsabilité du directeur.
+
 2 Ils consacrent une partie de leur temps à l’enseignement.
-3 Le Conseil d’Etat fixe les attributions générales des proviseurs. Les
+3
+
+Le Conseil d’Etat fixe les attributions générales des proviseurs. Les
 attributions des proviseurs propres à chaque école sont fixées par la
 Direction.
 TITRE SEPTIÈME
@@ -633,8 +737,11 @@ Principe
 L’Etat supporte les frais d’investissement et les frais de fonctionnement
 des écoles du degré secondaire supérieur.
 Art. 68
+
 Ecolages et taxes
+
 1 La fréquentation d’une école du degré secondaire supérieur est soumise à
+
 un écolage, sous réserve d’accords intercantonaux pour un élève dont les
 parents ne sont pas domiciliés dans le canton.
 2 Les prestations particulières de l’école et les examens finals font l’objet
@@ -644,8 +751,11 @@ Conseil d’Etat et perçus par l’école.
 TITRE HUITIÈME
 Enseignement privé
 Art. 69
+
 Obligation d’annoncer
+
 1 L’ouverture d’une école privée du degré secondaire supérieur doit être
+
 annoncée à la Direction.
 
 15
@@ -658,13 +768,17 @@ Enseignement secondaire supérieur – L
 
 délivre.
 Art. 70
+
 Surveillance
+
 1 La Direction exerce la haute surveillance sur les écoles privées.
 2 Elle peut interdire l’exploitation d’une école privée, en tout ou en partie,
+
 lorsque l’ordre public l’exige.
+
 Art. 71
 Subventions
-1 L’Etat peut subventionner une école privée, notamment lorsque la
+L’Etat peut subventionner une école privée, notamment lorsque la
 formation dispensée par cette école n’est pas offerte par une école publique
 du canton ou lorsque l’Etat confie à une école privée la tâche de dispenser
 une formation.
@@ -672,6 +786,8 @@ une formation.
 elle peut être assortie de conditions et comprendre des charges particulières
 pour l’école, relatives notamment à son fonctionnement, à l’admission des
 élèves et à la surveillance de l’Etat.
+1
+
 TITRE NEUVIÈME
 Services auxiliaires
 Art. 72
@@ -719,13 +835,15 @@ peut être revue que sous l’angle de l’arbitraire.
 4 Le Conseil d’Etat règle la procédure de réclamation.
 Art. 77
 b) Décisions des directeurs
-1 Toute décision d’un directeur d’école, qui affecte ou peut affecter le
+Toute décision d’un directeur d’école, qui affecte ou peut affecter le
 statut d’un élève, peut, dans les dix jours, faire l’objet d’un recours des
 parents ou de l’élève à la Direction. L’élève mineur ne peut toutefois
 recourir lui-même qu’avec l’accord de ses parents.
 2 ...
 3 ...
 4 ...
+1
+
 Art. 78
 Décisions relatives aux examens finals
 1 Toute décision relative aux examens finals peut, dans les cinq jours, faire
@@ -734,9 +852,11 @@ l’objet d’une réclamation à l’autorité qui décide de l’octroi du dip
 recours à la Direction.
 3 ...
 Art. 78a Décisions de la Direction
-1 Les décisions de la Direction peuvent faire l’objet d’un recours au
-Tribunal administratif.
-2 …
+Les décisions de la Direction peuvent faire l’objet d’un recours au
+Tribunal cantonal.
+2…
+
+1
 
 17
 
@@ -772,13 +892,14 @@ TITRE ONZIÈME
 Autorités scolaires cantonales
 Art. 82
 Conseil d’Etat
-1 Le Conseil d’Etat exerce la haute surveillance sur l’enseignement
+Le Conseil d’Etat exerce la haute surveillance sur l’enseignement
 secondaire supérieur.
 2 Il exerce les compétences que lui confèrent la présente loi et les
 règlements.
 3 Il édicte les dispositions d’exécution nécessaires et peut déléguer à la
 Direction la compétence d’édicter des dispositions d’exécution dans des
 domaines particuliers.
+1
 
 18
 
