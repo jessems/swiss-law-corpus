@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "930.1"
 title: "Gesetz über Handel und Gewerbe"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/100031/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/100040/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19534"
 format: "pdf"
 ---
@@ -525,3 +525,5 @@ Artikel 17 dieses Gesetzes tritt drei Jahre nach dem Inkrafttreten dieser Änder
 2010].
 2. Die Änderungen der Artikel 9 bis 14b treten zusammen mit dem Normalarbeitsvertrag für den
 Detailhandel/Verkauf in Kraft [1. 1. 2007].
+11.3.2007 G
+Polizeigesetz, BAG 07–91 (II.), in Kraft am 1. 1. 2008
