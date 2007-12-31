@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "910.111"
 title: "Ordonnance concernant la nomination, les tâches et l'indemnisation des préposés à l'agriculture et de leurs suppléants"
 lang: "fr"
-version: "2004-05-01"
-source: "https://www.lexfind.ch/tolv/45231/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/45233/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8430"
 format: "pdf"
 ---
@@ -54,7 +54,6 @@ Art. 4 1 La période de fonction correspond à la législature.
 
 Les préposés sont rééligibles, à l'exception toutefois de ceux âgés de 65 ans
 ou plus.
-
 3. Retrait du
 mandat
 
@@ -100,6 +99,11 @@ Une indemnité de 10 francs est octroyée lorsque le détenteur n'a pas
 l'obligation de remplir le set de formules, notamment dans le cas où l'activité
 du préposé se limite à la perception de cotisations en faveur de la Caisse des
 épizooties.
+
+3bis
+
+Pour chaque constat d'érosion selon l'ordonnance sur la protection des
+sols6), les préposés reçoivent une indemnité forfaitaire de 30 francs.7)
 4
 
 Les préposés fonctionnant à l'extérieur de leur commune de domicile ont
@@ -108,6 +112,7 @@ concernant les indemnités journalières et de déplacement des membres de
 commissions cantonales4). Lorsque plusieurs déplacements sont nécessaires
 dans une même commune, le Service de l'économie rurale peut fixer une
 indemnité forfaitaire.
+
 2. Cours de
 formation
 
@@ -116,6 +121,10 @@ l'économie rurale ou le Service vétérinaire est indemnisée conformément aux
 dispositions de l'ordonnance concernant les indemnités journalières et de
 déplacement des membres de commissions cantonales4).
 
+2
+
+910.111
+
 3. Mandats
 particuliers
 
@@ -123,10 +132,6 @@ Art. 10 1 Pour les mandats particuliers confiés par le Service de l'économie
 rurale, les préposés sont rémunérés conformément à l'article 10 de
 l'ordonnance concernant l'organisation, le fonctionnement et l'indemnisation
 des commissions cantonales d'experts en matière d'appréciation d'animaux5).
-
-2
-
-910.111
 2
 
 Pour les mandats particuliers confiés par le Service vétérinaire, les préposés
@@ -151,7 +156,6 @@ du bénéficiaire.
 Les préposés sont en droit d'exiger un supplément de 20 francs, à charge
 des bénéficiaires des paiements directs, par set de formules rendu après le
 délai fixé.
-
 3
 
 Les formules qui ne sont pas attestées par les préposés ne peuvent pas être
@@ -165,6 +169,11 @@ pièces justificatives.
 
 Les indemnités visées par les articles 8, alinéa 4, 9 et 10 sont à la charge
 exclusive de l'Etat.
+
+3
+
+910.111
+
 Entrée en
 vigueur
 
@@ -176,19 +185,21 @@ REPUBLIQUE ET CANTON DU JURA
 Le président : Jean-François Roth
 Le chancelier : Sigismond Jacquod
 
-3
-
-910.111
 1)
 2)
 3)
 4)
 5)
+6)
+7)
 
 RSJU 910.1
 RSJU 910.11
 RSJU 916.51
 RSJU 172.356
 RSJU 916.411.1
+RSJU 814.12
+Introduit par l'article 14 de l'ordonnance du 11 décembre 2007 sur la protection des sols
+(RSJU 814.12), en vigueur depuis le 1er janvier 2008
 
 4
