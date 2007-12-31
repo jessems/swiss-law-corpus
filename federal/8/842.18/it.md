@@ -4,8 +4,8 @@ sr: "842.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/325"
 title: "Ordinanza del DEFR del 19 maggio 2004 sulle cooperative di costruzione di alloggi per il personale della Confederazione"
 lang: "it"
-version: "2004-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/325/20040601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-325-20040601-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/325/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-325-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ il personale della Confederazione
 
 842.18
 
-del 19 maggio 2004 (Stato 1° giugno 2004)
+del 19 maggio 2004 (Stato 1° gennaio 2008)
 
 Il Dipartimento federale dell’economia,
 visto l’articolo 60 capoverso 1 dell’ordinanza del 26 novembre 20031 concernente
@@ -93,9 +93,8 @@ dipendenti di organizzazioni affiliate alla cassa pensioni PUBLICA;
 
 c.
 
-persone che, prima del pensionamento, erano impiegate presso
-l’Amministrazione federale generale o presso aziende e organizzazioni di cui
-alle lettere a e b.
+persone che, prima del pensionamento, erano impiegate presso l’Amministrazione federale generale o presso aziende e organizzazioni di cui alle
+lettere a e b.
 
 Art. 5
 
@@ -192,12 +191,10 @@ emana una decisione formale.
 
 sconsideratamente, le spese procedurali possono essere totalmente o parzialmente a
 carico della parte temeraria.
-3 Le decisioni dell’Ufficio federale sono impugnabili dinnanzi alla Commissione di
-
-ricorso del DFE.
+3 Le decisioni dell’Ufficio federale sono impugnabili dinanzi al Tribunale amministrativo federale.4
 4 Per la verifica delle spese accessorie sono competenti le autorità di conciliazione
 
-secondo il Codice delle obbligazioni4 (CO).
+secondo il Codice delle obbligazioni5 (CO).
 5 Le cooperative informano in forma adeguata i locatari in merito a queste compe-
 
 tenze.
@@ -211,7 +208,19 @@ forniscono all’Ufficio federale informazioni sul progetto e sui costi probabil
 2 A conclusione dei lavori di rinnovo, le cooperative informano l’Ufficio federale in
 
 merito ai costi sostenuti e alle nuove pigioni.
+
+4
+5
+
+Nuovo testo giusta il n. I dell’O del DFE del 6 dic. 2007 (RU 2007 7127).
+RS 220
+
+3
+
+842.18
 Art. 11
+
+Condizioni d'abitazione
 
 Interessi e ammortamento dei mutui
 
@@ -219,19 +228,9 @@ Interessi e ammortamento dei mutui
 
 tasso d’interesse massimo per i mutui concessi a una cooperativa dalla
 PUBLICA corrisponde al tasso più basso della fascia di tassi applicati dalla Banca
-
-4
-
-RS 220
-
-3
-
-842.18
-
-Condizioni d'abitazione
-
 cantonale bernese alle ipoteche di primo grado a tasso variabile, aumentato di
 0,25 punti percentuali.
+
 2 Il tasso d’interesse massimo per i mutui della Confederazione secondo il para-
 
 grafo 1, è diminuito al massimo di un punto percentuale. Nel caso di importanti
@@ -264,26 +263,21 @@ Rendiconto
 
 1 Le cooperative presentano una relazione sulla gestione conformemente ai principi
 
-di cui agli articoli 662–670 CO5, composta dal conto annuale (conto economico,
+di cui agli articoli 662–670 CO6, composta dal conto annuale (conto economico,
 bilancio e allegato) e da un rapporto annuale.
 2 La struttura del conto annuale deve rispettare, in linea di principio, le raccomandazioni del piano contabile tipo elaborato dall’Ufficio federale all’attenzione delle
 organizzazioni di utilità pubblica attive nella costruzione di abitazioni.
 
 Art. 15
+1 Le
 
 Obbligo di fornire informazioni
-
-1 Le
 
 cooperative sono tenute a partecipare alle inchieste condotte ogni anno
 dall’Ufficio federale, a compilare a tale scopo l’apposito questionario dell’Ufficio e
 a inoltrarlo insieme alla relazione sulla gestione e al rapporto di revisione.
 
-2 Le cooperative forniscono all’Ufficio federale tutte le informazioni riguardanti i
-
-mutui concessi o i terreni messi a disposizione in diritto di superficie e, su domanda,
-mettono a disposizione del medesimo la documentazione pertinente.
-5
+6
 
 4
 
@@ -291,9 +285,13 @@ RS 220
 
 Cooperative di costruzione di alloggi per il personale della Confederazione
 
-Art. 16
-
 842.18
+
+2 Le cooperative forniscono all’Ufficio federale tutte le informazioni riguardanti i
+
+mutui concessi o i terreni messi a disposizione in diritto di superficie e, su domanda,
+mettono a disposizione del medesimo la documentazione pertinente.
+Art. 16
 
 Indennizzo degli organi
 
@@ -304,32 +302,22 @@ compiti e dell’onere di lavoro e non possono superare gli importi usuali.
 3 L’importo totale delle indennità deve rimanere entro limiti ragionevoli e figurare
 
 nella contabilità.
-Art. 17
+Art. 177
 
-Ufficio di revisione
+Obbligo di revisione
 
-1 Le cooperative sono tenute a designare un ufficio di revisione indipendente, che
+1 L’obbligo di revisione è disciplinato dal CO8.
+2 L’Ufficio
 
-disponga dei requisiti necessari per l’esercizio della funzione, conformemente
-all’articolo 727a CO6.
-2 Possono essere designati:
+federale esige una revisione limitata di cooperative che nell’ambito
+dell’articolo 727a CO hanno rinunciato a una revisione. La revisione deve essere
+effettuata da una persona indipendente munita di un’abilitazione dell’Autorità federale di sorveglianza dei revisori.
 
-a.
+3 Se una cooperativa secondo il capoverso 2 dispone al massimo di 30 abitazioni che
 
-due o tre persone fisiche competenti che dispongono di esperienza e conoscenze professionali sufficienti in ambito finanziario e contabile per soddisfare le esigenze di una seria revisione contabile. I revisori hanno almeno
-una formazione commerciale e una corrispondente esperienza pluriennale in
-ambito finanziario, contabile, fiduciario o di revisione contabile. Non devono essere membri della cooperativa; oppure
-
-b.
-
-una società fiduciaria o di revisione che pratica professionalmente la revisione dei conti e garantisce un lavoro ineccepibile. Di norma essa deve aderire ad un’associazione professionale svizzera riconosciuta.
-
-3 Non possono essere nominati revisori i membri della direzione, gli impiegati della
-
-cooperativa o di un membro della direzione, nonché le persone che svolgono per
-conto della cooperativa da verificare lavori incompatibili con il mandato di verifica.
-4 I risultati della revisione devono essere presentati in un rapporto scritto.
-
+beneficiano dell’aiuto della Confederazione, l’Ufficio federale può autorizzare un
+controllo sommario del conto annuale conformemente alle disposizioni dell’Ufficio
+stesso, se la persona esaminante è in possesso delle conoscenze necessarie.
 Art. 18
 
 Mantenimento della destinazione
@@ -350,8 +338,14 @@ rizzato dall’Ufficio federale.
 all’UFCL.
 3 L’autorizzazione è accordata in presenza di motivi importanti.
 4 Di norma deve essere pattuito un prezzo corrispondente al prezzo di mercato.
-6
+5 Le autorità che accordano l’autorizzazione si accertano che le condizioni giuridi-
 
+che, statutarie e contrattuali siano rispettate.
+
+7
+8
+
+Nuovo testo giusta il n. I dell’O del DFE del 6 dic. 2007 (RU 2007 7127).
 RS 220
 
 5
@@ -360,9 +354,6 @@ RS 220
 
 Condizioni d'abitazione
 
-5 Le autorità che accordano l’autorizzazione si accertano che le condizioni giuridi-
-
-che, statutarie e contrattuali siano rispettate.
 6 Sono equiparate al trapasso di proprietà modifiche importanti allo stato dell’im-
 
 mobile, segnatamente la parcellizzazione e la suddivisione in proprietà per piani.
@@ -416,16 +407,20 @@ Diritto previgente: abrogazione
 
 Le direttive del 7 settembre 1977 del Dipartimento federale delle finanze e delle
 dogane per la costruzione di alloggi su base cooperativistica a favore del personale
+federale9, nonché le pertinenti disposizioni esecutive del 1° novembre 1985 sono
+abrogate.
+
+9
 
 6
 
+Non pubblicate nella RU.
+
 Cooperative di costruzione di alloggi per il personale della Confederazione
 
-842.18
-
-federale7, nonché le pertinenti disposizioni esecutive del 1° novembre 1985 sono
-abrogate.
 Art. 25
+
+842.18
 
 Disposizioni transitorie
 
@@ -444,10 +439,6 @@ Art. 26
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° giugno 2004.
-
-7
-
-Non pubblicate nella RU.
 
 7
 

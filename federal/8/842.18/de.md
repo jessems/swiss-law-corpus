@@ -4,15 +4,18 @@ sr: "842.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/325"
 title: "Verordnung des WBF vom 19. Mai 2004 über Wohnbaugenossenschaften des Bundespersonals"
 lang: "de"
-version: "2004-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/325/20040601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-325-20040601-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/325/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-325-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-842.18
 Verordnung des EVD
-über Wohnbaugenossenschaften des Bundespersonals
-vom 19. Mai 2004 (Stand am 1. Juni 2004)
+über Wohnbaugenossenschaften
+des Bundespersonals
+
+842.18
+
+vom 19. Mai 2004 (Stand am 1. Januar 2008)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf Artikel 60 Absatz 1 der Wohnraumförderungsverordnung vom
@@ -56,7 +59,6 @@ der Darlehen, die den WBG nach Artikel 2 gewährt wurden, sowie den Geschäftsve
 
 tung der Baurechte, namentlich das Inkasso der Baurechtszinsen, die Anpassung der
 Baurechtszinsen, die Überwachung der Fälligkeit der Baurechtsverträge, die Durchführung des vertraglich vereinbarten Heimfalls sowie die Genehmigung von Veränderungen im rechtlichen Bestand der Baurechtsgrundstücke.
-
 AS 2004 2699
 1
 SR 842.1
@@ -85,8 +87,7 @@ Bedienstete von Organisationen, die PUBLICA angeschlossen sind;
 
 c.
 
-Personen, die vor ihrer Pensionierung bei der allgemeinen Bundesverwaltung sowie Betrieben und Organisationen nach den Buchstaben a und b
-angestellt waren.
+Personen, die vor ihrer Pensionierung bei der allgemeinen Bundesverwaltung sowie Betrieben und Organisationen nach den Buchstaben a und b angestellt waren.
 
 Art. 5
 
@@ -114,6 +115,10 @@ Kostenmiete
 
 1 Die WBG vermieten ihre Wohnungen grundsätzlich zu den Selbstkosten.
 2 Als Selbstkosten können namentlich geltend gemacht werden:
+
+3
+
+2
 
 a.
 
@@ -143,19 +148,15 @@ g.
 
 mit der Sache verbundene Lasten und öffentliche Abgaben.
 
-3 Für Personen nach Artikel 4 ist für das vom Bund gewährte Fremdkapital der
-
-Zinssatz gemäss Darlehensvertrag des Bundes mit der WBG massgebend. Für alle
-3
-
-2
-
 SR 641.10
 
 Wohnbaugenossenschaften des Bundespersonals
 
 842.18
 
+3 Für Personen nach Artikel 4 ist für das vom Bund gewährte Fremdkapital der
+
+Zinssatz gemäss Darlehensvertrag des Bundes mit der WBG massgebend. Für alle
 anderen Personen kann der Höchstzinssatz nach Artikel 11 Absatz 1 berechnet
 werden.
 4 Das von der WBG investierte Eigenkapital darf höchstens zum Zinssatz der markt-
@@ -181,12 +182,12 @@ so erlässt das Bundesamt eine Verfügung.
 2 Das Verfahren vor dem Bundesamt ist kostenlos; bei mutwilliger Prozessführung
 
 kann die fehlbare Partei zur gänzlichen oder teilweisen Übernahme der Verfahrenskosten verpflichtet werden.
-3 Verfügungen des Bundesamtes unterliegen der Beschwerde an die Rekurskommis-
+3 Verfügungen des Bundesamtes unterliegen der Beschwerde an das Bundesverwal-
 
-sion EVD.
+tungsgericht.4
 4 Für die Überprüfung der Nebenkosten sind die Schlichtungsbehörden nach dem
 
-Obligationenrecht4 (OR) zuständig.
+Obligationenrecht5 (OR) zuständig.
 5 Die WBG haben die Mieterschaft über die Zuständigkeiten in geeigneter Form zu
 
 informieren.
@@ -208,12 +209,10 @@ Verzinsung und Amortisation der Darlehen
 
 Darlehen gilt der untere Rand des Zinsbandes der Berner Kantonalbank für variable
 Hypotheken im ersten Rang, erhöht um 0,25 Prozentpunkte.
-2 Für die Darlehen des Bundes wird der Höchstzinssatz nach Absatz 1 um höchstens
-
-1 Prozent reduziert. Bei wesentlichen Änderungen der Wirtschaftslage kann das
-Bundesamt die Verbilligung anpassen.
 4
+5
 
+Fassung gemäss Ziff. I der V des EVD vom 6. Dez. 2007 (AS 2007 7127).
 SR 220
 
 3
@@ -222,6 +221,10 @@ SR 220
 
 Wohnverhältnisse
 
+2 Für die Darlehen des Bundes wird der Höchstzinssatz nach Absatz 1 um höchstens
+
+1 Prozent reduziert. Bei wesentlichen Änderungen der Wirtschaftslage kann das
+Bundesamt die Verbilligung anpassen.
 3 Besteht bei Darlehen des Bundes zum Zeitpunkt des Inkrafttretens dieser Verord-
 
 nung noch eine höhere Zinsvergünstigung, wird der Zinssatz ab 2005 um 0,5 Prozent pro Jahr angehoben, bis der Satz nach Absatz 2 erreicht ist.
@@ -246,7 +249,7 @@ Rechnungslegung
 
 1 Die WBG haben einen Geschäftsbericht nach den Grundsätzen der Artikel 662
 
-bis 670 OR5 zu erstellen, bestehend aus der Jahresrechnung (Erfolgsrechnung,
+bis 670 OR6 zu erstellen, bestehend aus der Jahresrechnung (Erfolgsrechnung,
 Bilanz und Anhang) und einem Jahresbericht.
 2 Für die Gliederung der Jahresrechnung sind grundsätzlich die vom Bundesamt in
 
@@ -271,11 +274,7 @@ Entschädigung der Organe
 1 Die Entschädigung der Organe der WBG richtet sich nach den Aufgaben und der
 
 Arbeitsbelastung und darf die üblichen Ansätze nicht übersteigen.
-2 Die Ausrichtung von Tantiemen ist ausgeschlossen.
-3 Die Gesamtsumme der Entschädigungen muss sich in einem vertretbaren Rahmen
-
-halten und ist in der Rechnung auszuweisen.
-5
+6
 
 4
 
@@ -283,37 +282,25 @@ SR 220
 
 Wohnbaugenossenschaften des Bundespersonals
 
-Art. 17
-
 842.18
 
-Kontrollstelle
+2 Die Ausrichtung von Tantiemen ist ausgeschlossen.
+3 Die Gesamtsumme der Entschädigungen muss sich in einem vertretbaren Rahmen
 
-1 Die
+halten und ist in der Rechnung auszuweisen.
+Art. 177
 
-WBG sind verpflichtet, eine unabhängige Kontrollstelle mit anerkannter
-Befähigung im Sinne von Artikel 727a OR6 einzusetzen.
+Revisionspflicht
 
-2 Es können gewählt werden:
+1 Die Revisionspflicht richtet sich nach dem OR8.
+2 Das Bundesamt verlangt eine eingeschränkte Revision von WBG, die im Rahmen
 
-a.
+von Artikel 727a OR auf eine Revision verzichtet haben. Die Revision ist durch eine
+unabhängige Person mit einer Zulassung durch die Eidgenössische Revisionsaufsichtsbehörde durchzuführen.
+3 Verfügt eine WBG nach Absatz 2 über höchstens 30 mit Bundeshilfe geförderte
 
-zwei oder drei natürliche Personen, die sachkundig sind und über genügend
-Kenntnisse und berufliche Erfahrung im Finanz- und Rechnungswesen verfügen, um den Anforderungen für eine seriöse Prüfung der Rechnung zu
-genügen. Die Revisorinnen und Revisoren haben mindestens eine kaufmännische Ausbildung und entsprechende mehrjährige Erfahrung im Bereich des
-Finanz- und Rechnungswesens oder im Treuhand- oder Revisionswesen vorzuweisen. Sie müssen nicht Mitglieder der Genossenschaft sein; oder
-
-b.
-
-eine Treuhand- oder Revisionsfirma, die das Revisionsgeschäft geschäftsmässig betreibt und Gewähr für eine einwandfreie Arbeit bietet. In der Regel
-muss sie Mitglied eines anerkannten schweizerischen Fachverbandes sein.
-
-3 Vorstandsmitglieder, Angestellte der Genossenschaft oder eines Mitgliedes des
-
-Vorstandes sowie Personen, die für die zu prüfende Genossenschaft Arbeiten ausführen, die mit dem Prüfungsauftrag unvereinbar sind, dürfen nicht als Revisorinnen
-oder Revisoren eingesetzt werden.
-4 Die Prüfungsergebnisse sind in einem schriftlichen Bericht festzuhalten.
-
+Wohnungen, so kann das Bundesamt eine prüferische Durchsicht der Jahresrechnung nach den Vorgaben des Bundesamtes gestatten, wenn die prüfende Person die
+nötige Sachkunde hat.
 Art. 18
 
 Zweckerhaltung
@@ -337,17 +324,7 @@ vertraglichen Bedingungen eingehalten werden.
 
 Handänderung gleichgestellt sind massgebliche Änderungen im Bestand,
 namentlich Parzellierungen und Aufteilung in Stockwerkeigentum.
-
-6
-
-SR 220
-
-5
-
-842.18
 Art. 20
-
-Wohnverhältnisse
 
 Liquidationserlös und Gewinn
 
@@ -357,6 +334,19 @@ gemeinnützigen Wohnungsbaus abgeliefert werden.
 2 Beim Verkauf von Wohnungen muss der resultierende Gewinn dem Bund abgelie-
 
 fert werden.
+
+7
+8
+
+Fassung gemäss Ziff. I der V des EVD vom 6. Dez. 2007 (AS 2007 7127).
+SR 220
+
+5
+
+842.18
+
+Wohnverhältnisse
+
 3 Der resultierende Gewinn muss nicht rückerstattet werden, wenn die WBG nach-
 
 weist, dass sie ihn für die Erhaltung der Substanz anderer geförderter Wohnungen
@@ -392,7 +382,7 @@ Art. 24
 
 Aufhebung bisherigen Rechts
 
-Die Richtlinien des Eidgenössischen Finanz- und Zolldepartements vom 7. September 19777 für den genossenschaftlichen Wohnungsbau zugunsten des Bundespersonals sowie die dazugehörigen Ausführungsbestimmungen vom 1. November 1985
+Die Richtlinien des Eidgenössischen Finanz- und Zolldepartements vom 7. September 19779 für den genossenschaftlichen Wohnungsbau zugunsten des Bundespersonals sowie die dazugehörigen Ausführungsbestimmungen vom 1. November 1985
 werden durch diese Verordnung ersetzt.
 Art. 25
 
@@ -402,17 +392,6 @@ Art. 25
 
 Geschäftsjahr 2005 zu erstellen.
 2 Die WBG müssen die bestehenden Statuten bis zum 31. Dezember 2005 anpassen.
-
-7
-
-6
-
-In der AS nicht veröffentlicht.
-
-Wohnbaugenossenschaften des Bundespersonals
-
-842.18
-
 3 Die Zinsvergünstigungen für die bestehenden aus Mitteln von PUBLICA an WBG
 
 gewährten Darlehen gelten bis zum 31. Dezember 2004. Anschliessend werden die
@@ -422,11 +401,8 @@ Art. 26
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juni 2004 in Kraft.
+9
 
-7
+6
 
-842.18
-
-8
-
-Wohnverhältnisse
+In der AS nicht veröffentlicht.
