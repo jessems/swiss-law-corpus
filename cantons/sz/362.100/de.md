@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "362.100"
 title: "Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung"
 lang: "de"
-version: "1995-01-01"
-source: "https://www.lexfind.ch/tolv/82569/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/82571/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16746"
 format: "pdf-layout"
 ---
@@ -67,11 +67,7 @@ Das Dienstverhältnis des Leiters und der Mitarbeiter der Ausgleichskasse und de
 
 <sup>2</sup> Die Führung der Ausgleichskasse und der IV-Stelle kann in Personalunion durch einen Leiter erfolgen.
 
-###### § 8 Kostenteilung zwischen Kanton und Gemeinden
-
-<sup>1</sup> Die Leistungen des Kantons an den Bund für die Alters- und Hinterlassenenversicherung und die Invalidenversicherung werden zu zwei Dritteln vom Kanton und zu einem Drittel von den Gemeinden getragen.
-
-<sup>2</sup> Der auf die Gemeinden entfallende Anteil wird nach der Einwohnerzahl berechnet.
+###### § 8[^5]
 
 ###### § 9 Übertragene Aufgaben
 
@@ -145,9 +141,9 @@ Die Verwaltungskosten der IV-Stelle trägt die eidgenössische Invalidenversiche
 
 # IV. Rechtspflege
 
-###### § 20 Beschwerden
+###### § 20[^6] Beschwerden
 
-<sup>1</sup> Gegen Verfügungen der Ausgleichskasse und der IV-Stelle, die in Anwendung des Bundesrechts getroffen werden, kann innert 30 Tagen seit der Zustellung Beschwerde beim Verwaltungsgericht erhoben werden.
+<sup>1</sup> Gegen Einspracheentscheide der Ausgleichskasse und Verfügungen der IV-Stelle, die in Anwendung des Bundesrechts getroffen werden, kann innert 30 Tagen seit der Zustellung Beschwerde beim Verwaltungsgericht erhoben werden.
 
 <sup>2</sup> Soweit das Bundesrecht keine abweichenden Bestimmungen enthält, richtet sich das Verfahren nach der Verordnung über die Verwaltungsrechtspflege im Kanton Schwyz.
 
@@ -161,15 +157,19 @@ Widerhandlungen gegen die Bundesgesetze über die Alters- und Hinterlassenenvers
 
 Der Kantonsrat ist befugt, dieses Gesetz unter Vorbehalt des fakultativen Referendums den jeweiligen Änderungen des Bundesrechtes anzupassen.
 
+###### § 22a[^7] Übergangsbestimmung
+
+Soweit der Kanton nach dem 1. Januar 2008 Beiträge für die Invalidenversicherung zu leisten hat, gilt die Regelung von § 8 dieses Gesetzes in der Fassung vom 24. März 1994 für die Kostenteilung zwischen Kanton und Gemeinden weiterhin.
+
 ###### § 23 Aufhebung und Änderung von Erlassen
 
 <sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 
-- a) das Gesetz vom 16. September 1947 betreffend die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung;[^5]
-- b) die Vollziehungsverordnung vom 23. Januar 1948 zum Gesetz betreffend die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung;[^6]
-- c) das Einführungsgesetz vom 10. Dezember 1959 zum Bundesgesetz über die Invalidenversicherung.[^7]
+- a) das Gesetz vom 16. September 1947 betreffend die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung;[^8]
+- b) die Vollziehungsverordnung vom 23. Januar 1948 zum Gesetz betreffend die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung;[^9]
+- c) das Einführungsgesetz vom 10. Dezember 1959 zum Bundesgesetz über die Invalidenversicherung.[^10]
 
-<sup>2</sup> Das Gesetz über die Familienzulagen vom 11. September 1991[^8] wird wie folgt geändert:
+<sup>2</sup> Das Gesetz über die Familienzulagen vom 11. September 1991[^11] wird wie folgt geändert:
 
 § 23
 
@@ -187,15 +187,18 @@ Der Kantonsrat ist befugt, dieses Gesetz unter Vorbehalt des fakultativen Refere
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt, nach Genehmigung durch den Bundesrat[^9], den Zeitpunkt des Inkrafttretens.[^10]
+<sup>3</sup> Der Regierungsrat bestimmt, nach Genehmigung durch den Bundesrat[^12], den Zeitpunkt des Inkrafttretens.[^13]
 
-[^1]: GS 18-475.
+[^1]: GS 18-475 mit Änderung vom 28. März 2007 (Umsetzung NFA, GS 21-115e).
 [^2]: Angenommen in der Volksabstimmung vom 25. September 1994 mit 21 179 Ja gegen 10 314 Nein (Abl 1994 1470).
 [^3]: SR 831.10.
 [^4]: SR 831.20.
-[^5]: GS 12-696.
-[^6]: GS 13-10.
-[^7]: GS 14-341.
-[^8]: SRSZ 370.100.
-[^9]: Genehmigt am 24. November 1994.
-[^10]: 1. Januar 1995 (Abl 1994 1922).
+[^5]: Aufgehoben am 28. März 2007.
+[^6]: Abs. 1 in der Fassung vom 28. März 2007.
+[^7]: Neu eingefügt am 28. März 2007.
+[^8]: GS 12-696.
+[^9]: GS 13-10.
+[^10]: GS 14-341.
+[^11]: SRSZ 370.100.
+[^12]: Genehmigt am 24. November 1994.
+[^13]: 1. Januar 1995 (Abl 1994 1922). Änderung vom 28. März 2007 ist am 1. Januar 2008 (Abl 2007 2398) in Kraft getreten.
