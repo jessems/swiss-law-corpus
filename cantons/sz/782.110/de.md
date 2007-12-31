@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "782.110"
 title: "Kantonale Vollzugsverordnung zum Bundesgesetz über den Strassenverkehr"
 lang: "de"
-version: "1990-01-01"
-source: "https://www.lexfind.ch/tolv/82555/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/82556/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16742"
 format: "pdf-layout"
 ---
@@ -62,28 +62,19 @@ Die zuständige Strassenaufsichtsbehörde erteilt die in Art. 20 Abs. 1 und 2 un
 - b) die Anordnung von Massnahmen gegenüber Radfahrern und Fuhrleuten (Art. 19 Abs. 2-4 und Art. 21 SVG);
 - c) den Erlass neuer Verfügungen, wenn die gegen einen Fahrzeugführer gerichtete Massnahme fünf Jahre gedauert hat (Art. 23 Abs. 3 SVG).
 
-<sup>2</sup> Im übrigen findet die Verordnung über die Verwaltungsrechtspflege Anwendung.
+<sup>2</sup> Im Übrigen findet die Verordnung über die Verwaltungsrechtspflege Anwendung.
 
-# II. Motorfahrräder und Fahrräder[^7]
+# II. Fahrräder[^7]
 
 ###### § 5[^8] Bezugsstellen
 
-<sup>1</sup> Kontrollschild und Vignette für Motorfahrräder werden von der Kantonspolizei abgegeben.
+<sup>1</sup> Die Vignette für Fahrräder kann bei den Postämtern bezogen werden. Das kantonale Verkehrsamt kann, wenn dafür ein Bedürfnis besteht, andere Abgabestellen bezeichnen.
 
-<sup>2</sup> Vor der Abgabe des Kontrollschildes und der Vignette prüft die Polizei, ob das Motorfahrrad den bundesrechtlichen Vorschriften entspricht.
+<sup>2</sup> Die Vignetten werden den Postämtern und anderen Abgabestellen vom kantonalen Verkehrsamt zur Verfügung gestellt.
 
-<sup>3</sup> Die Vignette für Fahrräder kann bei den Postämtern bezogen werden. Das kantonale Verkehrsamt kann, wenn dafür ein Bedürfnis besteht, andere Abgabestellen bezeichnen.
+###### § 6[^9] Gebühr
 
-<sup>4</sup> Die Kontrollschilder, Vignetten und Drucksachen werden den kantonalen Polizeistationen und den Postämtern vom kantonalen Verkehrsamt zur Verfügung gestellt.
-
-###### § 6[^9] Gebühren
-
-<sup>1</sup> Der Halter eines Motorfahrrades hat zu entrichten:
-
-- a) für den Bezug eines Kontrollschildes mit Vignette und das Ausfüllen des Fahrzeugausweises Fr. 10.-;
-- b) die Prämie der kantonalen Kollektiv-Haftpflichtversicherung, sofern kein anderer Versicherungsnachweis vorgelegt wird.
-
-<sup>2</sup> Der Regierungsrat setzt die Gebühr für die Fahrradvignette fest. Sie richtet sich nach den Selbstkosten des Kantons, die auf den nächsten ganzen Franken gerundet werden.
+Der Regierungsrat setzt die Gebühr für die Fahrradvignette fest. Sie richtet sich nach den Selbstkosten des Kantons, die auf den nächsten ganzen Franken aufgerundet werden.
 
 # III. Schlussbestimmungen
 
@@ -103,15 +94,15 @@ Mit Inkrafttreten dieser Verordnung sind die ihr widersprechenden Vorschriften d
 
 <sup>2</sup> Der Regierungsrat wird mit dem Vollzug beauftragt.
 
-[^1]: GS 15-407 mit Änderungen vom 30. November 1972 (GS 16-206) und vom 25. Oktober 1989 (GS 17-850).
+[^1]: GS 15-407 mit Änderungen vom 30. November 1972 (GS 16-206), vom 25. Oktober 1989 (GS 17-850) und vom 25. Oktober 2006 (GS 21-92).
 [^2]: SRSZ 100.000.
 [^3]: Abs. 2 Buchstabe c in der Fassung vom 25. Oktober 1989; in Kraft getreten am 1. Januar 1990 (Abl 1989 1203).
 [^4]: Fassung vom 25. Oktober 1989.
 [^5]: Aufgehoben am 25. Oktober 1989.
 [^6]: Neu eingefügt am 25. Oktober 1989.
-[^7]: Fassung vom 25. Oktober 1989.
-[^8]: Fassung vom 25. Oktober 1989.
-[^9]: Fassung vom 25. Oktober 1989.
+[^7]: Fassung vom 25. Oktober 2006; in Kraft getreten am 1. Januar 2008 (Abl 2007 1883).
+[^8]: Abs. 1 und 2 in der Fassung vom und Abs. 3 und 4 aufgehoben am 25. Oktober 2006.
+[^9]: Überschrift und Abs. 1 in der Fassung vom und Abs. 2 aufgehoben am 25. Oktober 2006.
 [^10]: GS 11-135.
 [^11]: GS 11-294.
 [^12]: GS 13-472.
