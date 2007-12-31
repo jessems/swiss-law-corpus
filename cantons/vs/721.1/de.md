@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "721.1"
-title: "Gesetz über die Wasserläufe"
+title: "Gesetz über den Wasserbau"
 lang: "de"
-version: "1996-05-01"
-source: "https://www.lexfind.ch/tolv/94067/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/94069/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18681"
 format: "pdf"
 ---
@@ -13,350 +13,885 @@ format: "pdf"
 -1-
 
 Gesetz
-über die Wasserläufe
-vom 6. Juli 1932
+über den Wasserbau
+vom 15. März 2007
+______________________________________________________________
 
 Der Grosse Rat des Kantons Wallis
-eingesehen die Artikel 5 und 7 des Bundesgesetzes vom 22. Juni 1877 betreffend die Wasserbaupolizei im Hochgebirge;
-eingesehen Artikel 17 der Verfassung des Kantons Wallis;
-eingesehen das Interesse, alle für den Bau, die Korrektion und den Unterhalt
-der Wasserläufe veröffentlichten Vorschriften im einem Hauptgesetze zusammenzufassen, zu vereinheitlichen und zu ergänzen;
+eingesehen die Artikel 17 Absatz 2, 31 und 42 der Kantonsverfassung;
+eingesehen das Bundesgesetz über den Wasserbau vom 21. Juni 1991;
 auf Antrag des Staatsrates,
-beschliesst:
+verordnet:
 
-1. Kapitel: Allgemeine Bestimmungen
+1. Abschnitt: Allgemeine Bestimmungen
 Art. 1
-Die Erstellung, die Verbauung und der Unterhalt der in das öffentliche Eigentum gehörenden Wasserläufe und ihrer Ufer unterstehen dem gegenwärtigen
-Gesetze.
-Art. 1bis2 Vorbehalt des Subventionsgesetzes
-Die Bestimmungen des Subventionsgesetzes vom 13. November 1995 sind
-auf alle in diesem Erlass vorgesehenen Subventionen unmittelbar und vollumfänglich anwendbar. Die Bestimmungen des vorliegenden Erlasses bleiben
-nur insoweit anwendbar, als sie den Bestimmungen des Subventionsgesetzes
-nicht entgegenstehen.
-Art. 2
-Zum öffentlichen Eigentum des Kantons gehören: die Rhone und Lemansee.
-Die Flüsse, die Bäche und die von den Gemeinden erstellten Entsumpfungskanäle gehören in das öffentliche Eigentum der Gemeinden.
-Der Haupt-Entsumpfungskanal ist derjenige, der sich direkt in den Leman
-oder in die Rhone ergiesst.
-Art. 3
-Das Baudepartement hat unter der Aufsicht des Staatsrates die technische und
-administrative Leitung für alle in Ausführung dieses Gesetzes zu treffenden
-Massnahmen.
-
-721.1
--2Art. 4
-Die Rechtsverhältnisse der anstossenden Grundstücke, besonders was die
-Auflandungen, Anschwemmungen und die Ufer und Inselbildung betrifft,
-werden durch das Zivilrecht geregelt.
-
-2. Kapitel: Aufsicht und Polizei
-Art. 5
-Die Aufsicht und Polizei über die Wasserläufe wird unter der Kontrolle des
-Baudepartementes von den Gemeinden ausgeübt.
-Art. 6
-Zu diesem Zwecke ernennt der Staat in jedem der drei Kantonsteile einen
-Kommissaren für die Bäche und Flüsse, und Aufseher für die Rhone, den Lemansee und die Entsumpfungskanäle.
-Art. 7
-Die Kommissare und Aufseher haben wenigstens einmal im Jahre, entweder
-im Herbst oder im Frühjahr, alle Wasserläufe ihres Kreises einer Inspektion zu
-unterziehen; in Dringlichkeitsfällen haben sie sich unverzüglich an Ort und
-Stelle zu begeben und werden hiezu einen Vertreter der interessierten Gemeinden einberufen.
-Das Baudepartement ist von jeder Inspektion in Kenntnis zu setzen und kann
-sich von einem seiner Ingenieure vertreten lassen.
-Art. 8
-Jede Inspektion bildet Gegenstand eines Berichtes, der innert Monatsfrist dem
-Baudepartement zuzustellen ist und von diesem auch den interessierten Gemeinden übermittelt wird.
-Art. 9
-Über einem Wasserlauf und in der unmittelbaren Nähe eines solchen darf ein
-Bau nur mit Bewilligung des Departements, das seinerseits auch die Gemeinde anhört, errichtet werden.
-Das Departement kann den Abbruch jeder ohne Ermächtigung ausgeführten
-Baute oder Arbeit auf Kosten des Zuwiderhandelnden anordnen.
-Art. 10
-Unter Vorbehalt bestehender Rechte ist es untersagt, ohne Bewilligung der
-Gemeindebehörde Material aus dem Bette der Wasserläufe zu nehmen oder
-solches in dasselbe zu führen, das Wasser zu Bewässerungszwecken oder für
-jeden andern Gebrauch abzuleiten, oder Wasser mittels Kanälen oder andern
-Einrichtungen zuzuführen.
-Diese Erlaubnis wird im Rahmen der vom Baudepartemente erhaltenen Weisungen und Reglemente von der Gemeindebehörde erteilt.
-
-721.1
--3Art. 11
-Führt ein Zweigkanal, ein Wasserlauf oder ein Graben, die in einen Hauptkanal münden, Geschiebe mit sich, so muss dasselbe unverzüglich durch die
-Gemeinde oder die Gemeinden, auf deren Gebiet diese Zuflüsse liegen, weggeschafft werden. Die daherigen Kosten sind von den beteiligten Gemeinden
-zu tragen, das heisst von den Gemeinden, auf deren Gebiet sich der Hauptkanal und die Nebenkanäle befinden. Wenn die Gemeinden sich über die Verteilung nicht einigen können, so entscheidet der Staatsrat. Die Eigentümer, denen der Unterhalt solcher Zuflüsse obliegt, können zur Bezahlung der Kosten
-ebenfalls herbeigezogen werden.
-Art. 12
-Bewaldeter Grund und Boden am Ufer entlang, sowie anderer Grund und Boden, dessen Erträgnisse gemäss Rechtstitel oder Brauch für den Unterhalt der
-Wasserarbeiten dienen, dürfen ohne Entscheid des Baudepartementes nicht für
-andere Zwecke verwendet werden.
-Die bewaldeten Terrains am Ufer entlang, sowie die auf dem Bett eines Wasserlaufes gewonnenen Terrains können durch Staatsratsbeschluss für eine
-beschränkte Zeit mit bestimmten Dienstbarkeiten belastet werden.
-Den privatrechtlichen Eigentümern wird jedoch auf dem Expropriationswege
-eine Entschädigung bezahlt. Wo die Sicherheit es verlangt, kann der Staatsrat
-die Verwendung der am Ufer liegenden Immobilien für die Anpflanzung von
-Holz für die Dämme, sowie deren Expropriation zu diesem Zwecke anordnen.
-Die Kulturart und die Ausbeutung dieses Bodens stehen unter der Kontrolle
-des Baudepartementes, das diesbezüglich Reglemente ausarbeiten und Instruktionen erlassen kann.
-Die Vorschriften dieses Artikels sind auch auf den am Ufer liegenden bewaldeten Boden, der Eigentum des Staates ist, anwendbar.
-Art. 13
-Die Eigentümer am Ufer entlang sind gehalten, die durch die Aufsicht, die
-Erstellung oder den Unterhalt der wasserbaulichen Werke bedingten Durchgänge und -fuhren durch ihren Grund und Boden zu dulden, sowie das für die
-Ausführung des Werkes erforderliche Material ablagern zu lassen. Auf jedem
-Ufer eines Hauptkanals wird, soweit sich dies rechtfertigt, ein Weg erstellt
-werden.
-Den in Betracht fallenden Eigentümern wird eine angemessene Entschädigung
-bezahlt. Wenn sich die Parteien hierüber nicht einigen können, wird die Entschädigung nach den Grundsätzen des Gesetzes über die Expropriation festgesetzt.
-Art. 14
-Das Flössen von Einzelstämmen ist auf jedem Wasserlaufe, wo Schutzarbeiten mit Bundes-, Staats- und Gemeindesubsidien ausgeführt worden sind,
-untersagt.
-In den andern Fällen kann das Baudepartement das Flössen gestatten und zu
-diesem Zwecke eine Gebühr erheben, die für den Unterhalt der Bäche verwendet wird.
-
-721.1
--4-
-
-3. Kapitel: Expropriationen
-Art. 15
-Staat oder Gemeinden sind berechtigt, die zur Ausführung der projektierten
-Arbeiten nötigen Terrains auf dem Expropriationswege zu erwerben.
-Art. 16
-Die Bestimmungen des kantonalen Gesetzes betreffend Expropriation zum
-Zwecke öffentlichen Nutzens sind anwendbar.
-
-4. Kapitel: Bau- und Korrektionsarbeiten
-Art. 171
-Die Korrektion oder die Erstellung von Wasserläufen werden durch den Grossen Rat dekretiert, wenn die vorgesehenen Kosten den Totalbetrag von
-Fr. 500 000.– übersteigen. Der Grosse Rat kann diesen Betrag, für den der
-Staatsrat zuständig ist, abändern.
-Art. 18
-Das Baudepartement lässt ein Vorprojekt der auszuführenden Arbeiten und
-dessen Kostenvoranschlag ausarbeiten.
-Die Pläne und Kostenvoranschläge werden im allgemeinen alle Arbeiten umfassen, welche in der am betreffenden Werke interessierten Gegend vorauszusehen sind.
-Diesem Vorprojekt müssen die zum Verständnis und zur Rechtfertigung der
-beantragten Vorkehren notwendigen Karten. Pläne, Profile und Dokumente,
-sowie ein Forstbericht betreffend Bewirtschaftung und Aufforstung beigelegt
-werden. Der Aktenstoss wird dem Staatsrat eingehändigt, der denselben zur
-Genehmigung des Projektes und Beteiligung an den Werkskosten gemäss dem
-Bundesgesetz vom 22. Juni 1877 und dem Ausführungsreglement vom
-8. März 1879 der Bundesbehörde übermittelt.
-Art. 19
-Die Korrektions- und Erstellungsarbeiten gehen unter Vorbehalt des Artikels
-42 dieses Gesetzes zu Lasten derjenigen Gemeinden, auf deren Gebiet dieselben ausgeführt werden.
-Art. 20
-Die Arbeiten werden vom Staate mit 25% der tatsächlichen Auslagen und
-vom Bund in dem von den Bundesbehörden festgesetzten Verhältnis subventioniert.
-Art. 21
-Weisen die ausführenden Arbeiten jedoch für das Abflussverhältnis der Rhone
-einen allgemeinen Nutzen auf, kann der Beitrag des Staates höchstens 30%
-der tatsächlichen Kosten des Werkes erreichen.
-
-721.1
--5Diese Erhöhung kann auch den Gemeinden für diejenigen Arbeiten zuerkannt
-werden, die sie nicht ausführen können, ohne dadurch ihre Finanzlage zu gefährden.
-Art. 22
-Mit Ausnahme der Wasserleitungsgeteilschaften und der Eigentümer von Bewässerungsanlagen haben die öffentlich- oder privatrechtlichen juristischen
-Personen und die Industrien, insofern sie aus den Arbeiten einen unmittelbaren Vorteil ziehen, an die Kosten einer Erstellung oder einer Verbauung
-beizutragen, wenn sie sich im Wasserbereiche befinden oder Rechte auf den
-Wasserlauf besitzen.
-Art. 23
-Der Wasserbereich umfasst:
-a) alle Berghänge, deren Wasser sich in den Talweg, d. h. in das hydrographische Einzugsgebiet des Wasserlaufes ergiesst;
-b) den ganzen überschwemmten Boden, d. h. durch die Anschwemmungen
-der Bäche gebildeten Schuttkegel.
-Art. 24
-Der Grosse Rat wird auf dem Dekretswege die gemäss dem Artikel 22 an das
-Werk beitragenden juristischen Personen und Industrien bezeichnen. In den
-im zweiten Alinea des Artikels 17 vorgesehenen Fällen fällt diese Aufgabe
-dem Staatsrate zu.
-Art. 25
-Der Staatsrat wird nach Kenntnisnahme der Vormeinung der RhoneKommission den Anteil der Interessenten festsetzen, indem der Beitragsmöglichkeit und dem Interessengrade jedes Einzelnen Rechnung getragen wird.
-Art. 26
-Bei der Erstellung eines Haupt-Entsumpfungskanals können die interessierten
-Gemeinden die aus diesen Arbeiten Vorteil ziehenden Grundeigentümer verhalten, an das Werk beizutragen.
-In diesem Falle benachrichtigen sie den Staatsrat hievon vor Inangriffnahme
-der Arbeiten.
-Art. 27
-Der Beitrag der Grundeigentümer wird unter Vorbehalt des Rekurses an den
-Staatsrat vom Gemeinderat festgesetzt. Er darf in keinem Falle 50% der der
-Gemeinde obliegenden Kosten, abgesehen von den Zinsen, und 60% des
-Mehrwertes des Bodens übersteigen.
-Art. 28
-Der Beitrag der Eigentümer soll im Verhältnis zum erzielten Mehrwert stehen.
-
-721.1
--6Art. 29
-Der Mehrwert wird bestimmt durch die Differenz zwischen dem bei Beginn
-der Arbeiten geltenden und dem nach deren Vollendung revidierten Katasterwerte.
-Art. 30
-Dieser Wert wird von den Gemeinden festgesetzt; der Rekurs an den Staatsrat
-innert zwanzig Tagen seit der Zustellung des Entscheides der Gemeinde ist
-vorbehalten.
-
-5. Kapitel: Unterhaltsarbeiten
-Art. 31
-Der Unterhalt der Wasserläufe obliegt auf ihrem Gebiet den Gemeinden.
-Die Bestimmungen des Artikels 43 des gegenwärtigen Gesetzes bleiben vorbehalten.
-Art. 32
-Der Staat gewährt zu diesem Zwecke für die Wasserläufe, die Gegenstand
-einer durch den Grossen Rat dekretierten Korrektion gebildet haben, oder vom
-Staatsrate beschlossen wurden, einen Beitrag von 50%. In den andern Fällen
-wird die Beisteuer auf 20% festgesetzt.
-Art. 33
-Die juristischen Personen und die Industrien, die verhalten wurden, an das
-Werk beizusteuern, können auch dazu verhalten werden, sich an den Unterhaltskosten zu beteiligen.
-Art. 34
-Die Wasserläufe, deren Erstellung oder Korrektion subventioniert worden ist,
-müssen von dem am Ufer liegenden oder belasteten Gemeinden gemäss dem
-Ausführungsprofil in ihrer Breite und Tiefe erhalten werden.
-Art. 35
-Die Böschungen der Entsumpfungskanäle müssen auf die alljährliche Inspektionsperiode durch Abmähen oder Ausreissen der kraut- oder holzartigen
-Pflanzen gesäubert werden.
-Die Kanalsohle wird von Kräutern, Pflanzen oder jeder andern natürlichen
-oder künstlichen Ablagerung, die sich dort gebildet und ein Steigen des Wassers und dessen Zurückdrängen verursacht hat, gesäubert.
-Art. 36
-Die Gemeindebehörde ist verpflichtet, dem Baudepartement jedes für den
-Wasserlauf nachteilige Vorkommnis unverzüglich zur Kenntnis zu bringen.
-Das Departement prüft im Einverständnis mit den Gemeinden die auszuführenden Arbeiten.
-
-721.1
--7Art. 37
-Auf Grund der Berichte der Kommissare oder Aufseher stellt das Departement
-jeder interessierten Gemeinde in Form einer Verordnung eine detaillierte Aufstellung der auf ihrem Gebiete auszuführenden Arbeiten zu.
-Art. 38
-Bei Nichtausführung oder nachteiliger Verspätung in der Ausführung der erteilten Aufträge wird das Baudepartement diejenigen Massnahmen treffen, die
-es gegenüber den saumseligen Gemeinden als notwendig erachtet. Nötigenfalls lässt es die Arbeiten auf Kosten derselben ausführen.
-
-6. Kapitel: Verschiedene Bestimmungen
-Art. 39
-Die Studienkosten für die Erstellung und den Unterhalt der Wasserläufe werden vom Staate und den Gemeinden zu gleichen Teilen getragen.
-Bei Ausführung der Arbeiten werden diese Kosten mit denjenigen des Werkes
-verbucht.
-Art. 40
-Nötigenfalls kann das Departement während der Dauer der Arbeiten den Betrieb von wasserbaulichen Werken einstellen.
-Art. 41
-Die interessierten Gemeinden, Burgerschaften oder Geteilschaften haben den
-unbebauten Boden und die Steine und Steinbrüche, die ihnen gehören, unentgeltlich abzutreten, und zwar in dem Masse als diese für die Erstellung der
-Korrektionsarbeiten und für deren Unterhalt notwendig sind.
-Art. 42
-Die dem Staate, den Eisenbahnen oder Dritten gemäss Urteil, Vertrag oder
-gehörig festgestelltem Brauch obliegende Eindämmungspflicht bleibt vorbehalten, was die Kosten für Bau, Korrektion und Unterhalt der Wasserläufe
-betrifft.
-Art. 43
-Bei drohender Überschwemmungsgefahr sind alle Gemeinden und die Privatpersonen aus der Nachbarschaft gehalten, unverzüglich Hilfe zu leisten durch
-Stellung von Arbeitern und des notwendigen Materials.
-In Abwesenheit des Vertreters des Baudepartementes übernehmen die Gemeindebehörden die Leitung der Arbeiten. Ein jeder hat sich ohne Vorbehalt
-den erteilten Anordnungen zu fügen; später kann jedoch für die gelieferten
-oder von der Behörde verlangten Materialien Entschädigung verlangt werden.
-Art. 44
-Wenn das Wasser über die Ufer tritt und eine Richtung einschlägt, die für die
-Strasse gefährlich werden kann, sind die Gemeinden gehalten, unverzüglich
-
-721.1
--8die nötigen Schutzmassnahmen zu treffen. Sie beziehen dafür die im Gesetze
-vorgesehenen Beisteuern.
-Art. 45
-Das Baudepartement ist ermächtigt, für die Ausführung teilweiser Eindämmungsarbeiten die Anregung zu machen, sofern diese Arbeiten für den Schutz
-einer Strasse, einer Brücke, eines öffentlichen Platzes, von Besitzungen oder
-von Eigentum, die vom Wasser bedroht sind, unbedingt notwendig und dringend sind. Die Kosten werden nach den in diesem Gesetze aufgestellten
-Grundsätzen verteilt.
-Art. 46
-Die Aufforstung und Berasung aller Berghänge, die sich hiefür eignen, ist
-vom Staate und den Gemeinden möglichst rasch durchzuführen.
-Der Weidgang in diesen Gebieten wird von der zuständigen Behörde geregelt.
-
-7. Kapitel: Strafbestimmungen
-Art. 47
-Es ist untersagt:
-a) Wegweiser, Pflöcke, Pfähle, Wassermesser und andere ähnliche Gegenstände, die mit Erlaubnis der zuständigen Behörde angebracht und für die
-wasserbaulichen Arbeiten bestimmt sind, zu versetzen, zu entfernen oder
-zu zerstören;
-b) die Eindämmungsarbeiten zu beschädigen;
-c) Schutzarbeiten oder auch nur provisorische Arbeiten abzubrechen oder zu
-beschädigen;
-d) auf den Abhängen und Ufern der Wasserläufe ohne Ermächtigung der zuständigen Behörde Sachen abzulagern;
-e) die zum Schutze des Wasserlaufes bestimmten Pflanzungen abzuschneiden
-oder zu fällen;
-f) ohne besondere Ermächtigung der zuständigen Behörde in der Nähe Ausgrabungen zu machen, durch welche die Ufer oder der Wasserlauf selbst
-gefährdet werden könnten.
-Die Zuwiderhandlungen werden, unbeschadet des Ersatzes des angerichteten
-Schadens, mit einer Busse von Fr. 1.– bis 200.– bestraft.
-Art. 48
-Unbeschadet des Ersatzes des angerichteten Schadens werden zudem mit einer Busse von Fr. 1.– bis 200.– bestraft:
-a) diejenigen, die entgegen dem Artikel 9 dieses Gesetzes ohne die im Gesetze vorgeschriebene Ermächtigung Bauten und Arbeiten ausgeführt haben,
-die geeignet sind, den Wasserlauf zu ändern;
-b) diejenigen, die entgegen dem Artikel 10 dieses Gesetzes Materialien weggeschafft oder abgelagert, oder ohne Ermächtigung Wasser ab- oder zugeleitet haben;
-
-721.1
--9c) diejenigen, die entgegen dem Artikel 12 ohne Ermächtigung des Staates
-die Kulturen oder die Verwendung des erwähnten Bodens ändern;
-d) diejenigen, die entgegen dem Artikel 14 dieses Gesetzes flössen;
-e) diejenigen, die bei drohender Überschwemmungsgefahr und entgegen dem
-Artikel 43 sich den Anordnungen der Behörden und Angestellten nicht fügen.
-Art. 49
-Jede Übertretung der behördlich erlassenen Verordnungen, Beschlüsse und
-Anordnungen, welche die Vollziehung des gegenwärtigen Gesetzes zum Gegenstand haben, wird mit einer Busse von Fr. 1.– bis 100.– bestraft.
-Art. 50
-Alle beeidigten Beamten der Kantons- und Gemeindepolizei und besonders
-die Aufseher und Kommissare sind verpflichtet, über die bezüglich Polizei der
-Wasserläufe zu ihrer Kenntnis gelangenden Übertretungen Strafverbal aufzunehmen.
-Art. 51
-Die Strafverfahren werden in zwei Doppeln auf Stempelpapier ausgefertigt
-und dem Regierungsstatthalter des Bezirkes durch das Baudepartement zugestellt. Bis zum Beweise des Gegenteils sind sie glaubwürdig.
-Art. 52
-Der Regierungsstatthalter setzt den Übertreter in Kenntnis und fordert ihn auf,
-seine Einreden innert der Frist von acht Tagen geltend zu machen.
-Er schreitet zur Untersuchung, zum Zeugenverhör, zu den Schatzungen und
-Gutachten.
-Die Zeugen und Sachverständigen werden beeidigt.
-Art. 53
-Der Regierungsstatthalter bezieht eine Entschädigung von Fr. 4.— für jede
-Sitzung und, falls er sich anderwärts begeben muss, die Reiseentschädigung.
-Die Zeugen und Sachverständigen werden gemäss dem Tarif betreffend die
-Gerichtskosten entschädigt.
-Art. 54
-Der Entscheid des Regierungsstatthalters wird dem Finanzdepartement und
-mittelst eingeschriebenem Brief, dem Übertreter zugestellt.
-Art. 55
-Der Einzug der Bussen und Kosten, sowie gegebenenfalls der Entschädigungen wird vom Finanzdepartemente durch Vermittlung des Bezirkseinnehmers
-bewerkstelligt.
-
-721.1
-- 10 Art. 56
-Wird die Busse nicht bezahlt, so wird sie in Gefängnis umgewandelt, wobei
-ein Tag Gefängnis für Fr. 10.— oder den Bruchteil von Fr. 10.— Busse berechnet wird.
-Art. 57
-Die Busse wird bis auf den dem Angeber zufallenden Drittel der Staatskasse
-entrichtet.
-Art. 58
-Alljährlich in der letzten Woche des Monats Dezember senden die Regierungsstatthalter dem Baudepartement ein Verzeichnis der von ihnen ausgesprochenen Bussen ein.
-Art. 59
-Alle früheren einschlägigen Gesetze, Beschlüsse und Dekrete sind widerrufen.
-Also angenommen in 2. Lesung im Grossen Rate zu Sitten, den 6. Juli 1932.
-Der Präsident des Grossen Rates: Prosper Thomas
-Die Schriftführer: Jul. Weissen, Ch. Hägler
-Titel und Änderungen
-
-Publikation
-
-In Kraft
-
-G über die Wasserläufe vom 6. Juli 1932
+Zweck
 1
-G über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle vom 24. Juni
-1980: n.W .: Art. 17
+Das vorliegende Gesetz bezweckt den nachhaltigen Schutz von Menschen,
+Tieren und erheblichen Sachwerten vor Hochwasser, die Behebung von durch
+besondere Ereignisse verursachten Schäden und die Erhaltung, die Wiederherstellung oder die Gestaltung der Gewässer in einem soweit wie möglich natürlichen Zustand.
 2
-Subventionsgesetz vom 13. November 1995: n. art.
-1bis
-a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
+Es dient auch der Anwendung der Bundesgesetzgebung über den Wasserbau.
+Art. 2
+Gegenstand
+1
+Das Gesetz regelt den Wasserbau und den Unterhalt der Gewässer, die Finanzierung der entsprechenden Massnahmen sowie die Aufsicht über die Gewässer.
+2
+Der Wasserbau umfasst den aktiven und passiven Hochwasserschutz sowie
+die Massnahmen gegen Bodenbewegungen im Gewässerbereich.
+3
+Dieses Gesetz wird durch eine Verordnung ergänzt.
+Art. 3
+Geltungsbereich
+1
+Das Gesetz gilt für alle Oberflächengewässer einschliesslich der unterirdischen Abschnitte.
+2
+In der Verordnung wird geregelt, welche Gewässer dem vorliegenden Gesetz
+unterliegen.
+Art. 4
+Oberflächengewässer
+1
+Die Oberflächengewässer wie Seen, Teiche, Ströme, Flüsse, Wildbäche und
+Wasserläufe in einem natürlichen oder künstlichen Gerinne umfassen das
+Bett, die Uferböschungen, die Dämme sowie die Ablaufgerinne.
 
-GS/VS 1934, 56
+721.1
+-22
 
-1.1.1935
+Das für die Gewässer zuständige Departement (nachstehend Departement)
+bestimmt die öffentlichen Oberflächengewässer, erfasst sie in einem Inventar
+sowie in einem kartographischen Plan.
+3
+Nach Massgabe des von ihnen dargestellten öffentlichen Interesses werden
+sie als selbstständige Grundstücke ausgeschieden. Handelt es sich um nicht
+abgegrenzte Oberflächengewässer, wird im Allgemeinen als Grenze jene Linie berücksichtigt, die ihrem regelmässigen Verlauf entspricht.
+Art. 5
+Grundsätze
+1
+Der Hochwasserschutz muss vorrangig durch den Unterhalt der Gewässer
+und durch passive Massnahmen wie Raumplanung oder Vorhersage- und
+Alarmsysteme gewährleistet werden. Wenn derartige Massnahmen unzureichend, unzweckmässig oder nicht möglich sind, müssen aktive Massnahmen
+ergriffen werden.
+2
+Bei Eingriffen in Gewässer oder in ihre Einflussperimeter hat ihr Urheber die
+folgenden Grundsätze zu respektieren:
+a) Berücksichtigung der neuesten Erkenntnisse in Sachen Wasserbau bei der
+Erarbeitung der Projekte und Umsetzung der Massnahmen;
+b) Berücksichtigung der charakteristischen Merkmale der verschiedenen Gewässer des Einzugsgebiets und des Gewässernetzes sowie der Retentionsmöglichkeiten;
+c) Berücksichtigung des Werts der zu schützenden Sachwerte bei der Wahl
+des Dimensionierungshochwassers gemäss den Schutzzielen;
+d) Bereitstellung einer Restrisikobewirtschaftung;
+e) Reservierung von genügendem Raum zur Gewährleistung des Hochwasserschutzes und der verschiedenen Funktionen der Gewässer;
+f) Erhaltung oder Wiederherstellung des Gleichgewichts und der Wechselwirkungen zwischen ober- und unterirdischen Gewässern je nach den sicherzustellenden Funktionen;
+g) Erhaltung oder Wiederherstellung des natürlichen Charakters des Gewässers im Rahmen des Möglichen durch Renaturierungs-Massnahmen;
+h) Bereitschaft zur Aufnahme einer vielfältigen Tier- und Pflanzenwelt der
+Gewässer;
+i) Unterhalt der Ufervegetation und bei Bedarf Ersatz durch Pflanzen, die
+dem natürlichen Lebensraum angepasst sind, oder Neuanpflanzung, damit
+sich eine standortgerechte Vegetation entwickeln kann;
+k) Berücksichtigung der Anforderungen der Raumplanung, des Umwelt-,
+Natur- und Landschaftsschutzes, der Fischerei sowie der Land- und Forstwirtschaft;
+l) Berücksichtigung der Interessen der Schifffahrt und der Nutzbarmachung
+der Wasserkräfte;
+m) Instandhaltung oder Erstellung der Zugangswege für den Unterhalt, soweit
+es für den Wasserbau erforderlich ist;
+n) Beachtung des wirtschaftlichen Einsatzes der Mittel.
+Art. 6
+Zuständigkeit
+Die zuständigen Behörden gemäss dem vorliegenden Gesetz sind:
+a) der Kanton für die Rhone und den Genfersee;
 
-GS/VS 1980, 11
+721.1
+-3b) die Gemeinden für die Flüsse, die Wildbäche, die Seen und die Kanäle von
+öffentlichem Interesse auf ihrem Gebiet.
+Art. 7
+Eigentum an Gewässern
+1
+Die öffentlichen Gewässer sind Eigentum des Kantons oder der Gemeinden.
+2
+Streitigkeiten über die Frage, ob Gewässer öffentlicher oder privater Natur
+sind, fallen in die Zuständigkeit des Zivilrichters.
+Art. 8
+Vorbehalt von Spezialbewilligungen
+1
+Die in den Bundesgesetzen oder anderen kantonalen Gesetzen vorgesehenen
+Spezialbewilligungen, namentlich für Wasserkraftwerke, Wasserbauwerke,
+Unterhaltsarbeiten sowie andere Bauten, Anlagen und Vorkehren in und an
+Gewässern, bleiben vorbehalten.
+2
+Der Artikel 34 über die Koordination ist anwendbar.
 
-1.5.1981
+2. Abschnitt: Organisation
+Art. 9
+Pflichten des Eigentümers
+1
+Der Wasserbau und der Unterhalt der Gewässer obliegen:
+a) dem Kanton für die Rhone und den Genfersee;
+b) den Gemeinden oder Gemeindeverbänden für die Flüsse, Wildbäche, Seen
+und Kanäle von öffentlichem Interesse auf ihrem Gebiet;
+c) dem Eigentümer oder dem Baurechtsinhaber des Anrainer-Grundstücks für
+die Privatseen;
+d) dem Inhaber einer Konzession für die Nutzbarmachung der Wasserkräfte,
+soweit anlässlich der Erteilung der Konzession dem Konzessionär die Verpflichtung für den Wasserbau oder den Unterhalt der Gewässer gemäss der
+Gesetzgebung über die Nutzbarmachung der Wasserkräfte übertragen wurde;
+e) den Genossenschaften oder Privatpersonen.
+2
+Der Kanton kann gewisse Aufgaben für den Unterhalt der kantonalen Gewässer an die Gemeinden übertragen oder Dritte damit beauftragen. Die Einzelheiten werden in der Verordnung geregelt.
+3
+Die Gemeinde kann gewisse Unterhaltsarbeiten an den kommunalen Gewässern durch Dritte ausführen lassen.
+4
+Wenn ein öffentlicher kantonaler Verkehrsweg in unmittelbarer Nähe eines
+Gewässers verläuft oder dieses überquert, obliegt die Pflicht zum Wasserbau
+dem Kanton, soweit dies im Interesse des Verkehrsweges ist.
+Art. 10
+Gemeindeverband
+1
+Die Gemeinden können sich für die Erfüllung ihrer Aufgaben in Bezug auf
+die Gewässer zusammenschliessen. Falls erforderlich, werden die Wasserbauprojekte auf der Grundlage eines interkommunalen Wasserbauplans erstellt.
+2
+Unter Vorbehalt gegenteiliger Bestimmungen des vorliegenden Gesetzes
+gelten für die Gründung, Änderung, Auflösung und Organisation des Verbands die Bestimmungen des Gemeindegesetzes.
 
-GS/VS 1996, 55
+721.1
+-43
 
-1.5.1996
+Falls zwischen den Betroffenen keine Einigung erzielt wird, kann der Staatsrat auf Antrag einer Gemeinde oder von Amtes wegen die Gründung eines
+Gemeindeverbands anordnen, wenn dies für die zweckmässige Ausführung
+der Aufgaben im Zusammenhang mit dem Wasserbau und dem Unterhalt der
+Gewässer unerlässlich ist. In diesem Fall bestimmt der Staatsrat die Aufgaben
+des Verbands und regelt dessen Organisation, Finanzierung und Auflösung.
+
+3. Abschnitt: Planung
+Art. 11
+Grundlagenbeschaffung und Sachplan der Gewässer
+1
+Im Einvernehmen mit den Gemeinden beschafft der Kanton die Grundlagen
+und erstellt den kantonalen Sachplan für die Gewässer.
+2
+Er berücksichtigt die Konzepte und Sachpläne des Bundes, die kantonalen
+Richtpläne, die regionalen Entwicklungskonzepte sowie die regionale und
+kommunale Raumplanung.
+Art. 12
+Gegenstand des Sachplans der Gewässer
+1
+Der Sachplan der Gewässer zeigt in den Grundzügen auf, wie die angestrebten Ziele zu erreichen sind und gibt an, wie sie untereinander und mit den
+Zielen der Raumplanung zu koordinieren sind.
+2
+Er bezeichnet namentlich:
+a) die Gewässer und die Ufer, die in einem natürlichen Zustand erhalten werden müssen, die in einem naturnahen Zustand gestaltet oder wiederhergestellt werden müssen sowie ihren Bereich und ihren Raumbedarf;
+b) die Gefahrenperimeter, in denen keine neuen Anlagen oder Bauten errichtet werden dürfen oder nur mit einem angemessenen Hochwasserschutz;
+c) die Gewässer- und Uferabschnitte, für die aktive Hochwasserschutzmassnahmen ergriffen werden müssen;
+d) die potenziellen Überschwemmungsbereiche oder die Bereiche für die
+Reduktion der Hochwasserspitze;
+e) den zu erreichenden Sicherheitsgrad;
+f) die Gebiete in der Nähe von Gewässern, in denen Massnahmen gegen Bodenbewegungen ergriffen werden müssen;
+g) die vorhandenen oder anzulegenden Zugangswege für den Unterhalt der
+Ufer;
+h) die Massnahmen, die für die Geschiebebilanz von Bedeutung sind;
+i) die Gewässerabschnitte, in denen für die Errichtung von Wasserbauten
+kein Wasserbauplan erforderlich ist.
+Art. 13
+Ausarbeitung des Sachplans der Gewässer; bindende Wirkung
+1
+Vor Genehmigung des Sachplans der Gewässer vergewissert sich der Staatsrat, dass die Vernehmlassung in den Gemeinden und betroffenen Dienststellen
+stattgefunden hat und überprüft, ob die Koordination mit den anderen raumwirksamen Aktivitäten, namentlich mit den kantonalen Richtplänen, erfolgt
+ist.
+2
+Der Staatsrat genehmigt endgültig den Sachplan der Gewässer wie auch dessen Änderungen.
+
+721.1
+-53
+
+Wenn der kantonale Richtplan angepasst werden muss, damit er mit dem
+Sachplan der Gewässer vereinbar ist, muss die entsprechende Anpassung spätestens gleichzeitig mit der Genehmigung des Sachplans der Gewässer genehmigt werden.
+4
+Der Sachplan der Gewässer hat für die Behörden bindende Wirkung.
+5
+Die für die Genehmigung des Sachplans der Gewässer geltenden Regeln sind
+auch für seine Änderungen anwendbar. Für geringe Änderungen ist in der
+Verordnung ein vereinfachtes Verfahren vorgesehen.
+Art. 14
+Wasserbaupläne
+1
+Vor Ausarbeitung eines Ausführungsprojekts müssen das Departement, die
+Gemeinden oder die Gemeindeverbände einen Wasserbauplan für die in ihrer
+Zuständigkeit liegenden betroffenen Gewässer ausarbeiten.
+2
+Die Wasserbaupläne legen für einen begrenzten Abschnitt die besonderen
+Wasserbaumassnahmen fest und regeln die Nutzungsweise des Bodens im
+Projektperimeter. Sie dienen als Grundlage für die Ausführungsprojekte und
+beinhalten im Wesentlichen:
+a) das Ausmass des Projekts;
+b) die zweckdienlichen Informationen über das Einzugsgebiet und die Gewässer;
+c) das Register der Ereignisse und der Schutzbauten;
+d) die kurze Darstellung natürlicher Gefahren vor und nach dem Ausbau;
+e) die genauen Angaben über die Abschnitte, in denen Schäden entstanden
+sind;
+f) den Bodenbedarf, die untersuchten Möglichkeiten und Varianten;
+g) die Begründung der gewählten Variante;
+h) die Notwendigkeit der geplanten Massnahmen;
+i) erforderlichenfalls die Änderungsvorschläge für den Zonennutzungsplan
+und die entsprechende Reglementierung.
+3
+Die Wasserbaupläne bilden Gegenstand einer öffentlichen Information und
+unterliegen der Annahme durch den Staatsrat. Innerhalb von 30 Tagen nach
+der Veröffentlichung müssen allfällige Bemerkungen und Vorbehalte schriftlich an die betroffene Standortgemeinde oder, falls es sich um die Rhone und
+den Genfersee handelt, an das Departement gerichtet werden.
+4
+Vor der Annahme der Wasserbaupläne muss sich der Staatsrat vergewissern,
+dass die gewählte Lösung mit den Bundes-, Kantons- und Gemeindevorschriften über die Bodennutzung vereinbar ist, insbesondere mit den kantonalen
+Richtplänen und den Zonennutzungsplänen.
+5
+Die Gültigkeit der Wasserbaupläne ist auf zehn Jahre begrenzt. Diese Frist
+kann in Ausnahmefällen verlängert werden.
+Art. 15
+Planungszonen
+1
+Wenn es keine Wasserbaupläne gibt oder wenn die bestehenden Wasserbaupläne geändert werden müssen oder wenn Gebietsteile Gefahren ausgesetzt
+sind, kann die zuständige Behörde genau bezeichnete Gebiete zu Planungszonen im Sinne der Raumplanungsgesetzgebung bestimmen. Innerhalb dieser
+Planungszonen darf nichts unternommen werden, was die Realisierung des
+
+721.1
+-6Projekts erschweren oder Personen, Tiere oder erhebliche Sachwerte gefährden könnte.
+2
+Die Einführung einer Planungszone und die Verlängerung ihrer Gültigkeitsdauer müssen Gegenstand einer öffentlichen Auflage bilden. In der Veröffentlichung werden der betroffene Bereich und der Zweck der Einführung oder
+der Beibehaltung der Planungszone angegeben. Innerhalb von 30 Tagen nach
+der Veröffentlichung können allfällige Einsprecher durch schriftliche Einsprache an die zuständige Behörde geltend machen, dass die vorgesehene Planungszone nicht notwendig, ihre Dauer zu lang oder das angestrebte Ziel unzweckmässig sei. Der Staatsrat entscheidet über die unerledigten Einsprachen,
+unter Vorbehalt der Beschwerde ans Kantonsgericht.
+3
+Die Planungszonen treten mit der Veröffentlichung des Entscheids zu ihrer
+Einführung in Kraft. Sie haben grundsätzlich eine Gültigkeitsdauer von fünf
+Jahren. Die Behörde kann diese Dauer aus wichtigen Gründen verlängern.
+
+4. Abschnitt: Gefahrenzonen
+Art. 16
+Projekterarbeitung
+1
+Die Projekte der Gefahrenzonen betreffend mögliche Überflutungen werden
+erarbeitet und auf Pläne übertragen:
+a) durch das Departement für die Rhone und den Genfersee;
+b) durch den Gemeinderat für die übrigen Wasserläufe.
+2
+Diesen sind Vorschriften beizulegen, welche die baulichen Massnahmen und
+Eigentumsbeschränkungen festsetzen. Diese Grundlagen sind entsprechend
+den gesetzlichen Bestimmungen und den einschlägigen technischen Richtlinien und Normen zu erarbeiten.
+3
+Die durch die Gemeinden erstellten Gefahrenzonenprojekte (Plan und Vorschriften) werden vor der öffentlichen Auflage dem Departement zur Vorprüfung unterbreitet.
+Art. 17
+Verfahren
+1
+Alle Gefahrenzonenprojekte werden von der Standortgemeinde öffentlich
+aufgelegt, bei welcher Bemerkungen und begründete Einsprachen innert 30
+Tagen ab der Veröffentlichung im Amtsblatt eingereicht werden können. Die
+Gemeinde leitet die Projekte mit den Bemerkungen und Einsprachen, soweit
+sie nicht geregelt werden konnten, zusammen mit ihrer Stellungnahme an das
+Departement weiter.
+2
+Der Staatsrat entscheidet über die Einsprachen, insofern sie nicht privatrechtlicher Natur sind und genehmigt den Gefahrenzonenplan sowie die beigelegten Vorschriften. Der Entscheid kann beim Kantonsgericht angefochten werden.
+Art. 18
+Bauliche Massnahmen und Eigentumsbeschränkungen
+1
+Die definitiv ausgeschiedenen Gefahrenzonen (Plan und Vorschriften) werden als Hinweis auf die Zonennutzungspläne und in die Bau- und Zonenreglemente der Gemeinden übertragen, die diese Grundlagen periodisch anpassen.
+
+721.1
+-72
+
+Die Pläne und Vorschriften betreffend die Gefahrenzonen sind für Behörden
+und Private verbindlich.
+3
+In Ermangelung rechtsgültiger Pläne und Vorschriften sind bauliche Massnahmen und Eigentumsbeschränkungen nach Bedarf Gegenstand von punkt uellen Verfügungen durch die zuständige Baubewilligungsbehörde. Das Verfahren wird durch das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege geregelt.
+Art. 19
+Koordination
+Das Departement koordiniert die Gefahrenzonenprojekte, die das Gebiet mehrerer öffentlicher Gemeinwesen betreffen.
+Art. 20
+Vorsorgliche Massnahmen
+1
+In Gebieten, in denen die Gefahrenzonenpläne und die entsprechenden Vorschriften in Erarbeitung stehen, beurteilt das Departement, beziehungsweise
+die Gemeinde nach Anhörung der kantonalen Fachstellen die Konformität des
+jeweiligen Bau- und Umbauprojektes von Bauten und Anlagen.
+2
+Die für das Bauwesen zuständige Behörde entscheidet über die Einstellung
+des Bewilligungsverfahrens für jedes Bauprojekt, das im Sinne der Baugesetzgebung einer Naturgefahr ausgesetzt sein kann.
+Art. 21
+Ersatzvornahme
+Führt die Gemeindebehörde ihre Aufgaben nicht aus und besteht ein öffentliches Interesse, so verordnet oder ergreift das Departement nach Aufforderung
+und auf Kosten der Säumigen die nötigen Massnahmen.
+
+5. Abschnitt: Wasserbau
+Art. 22
+Grundsätze
+1
+Wenn ein mangelnder Schutz festgestellt wurde und die Gefahr nicht durch
+Unterhaltsarbeiten oder durch raumplanerische Massnahmen beseitigt werden
+kann, müssen aktive Schutzmassnahmen ergriffen werden.
+2
+Für alle Massnahmen, die über den normalen Unterhalt hinausgehen, muss
+ein Wasserbauprojekt erstellt werden.
+Art. 23
+Renaturierung der Gewässer
+1
+Die Wasserläufe sind zu renaturieren, wenn:
+a) sie ein ökologisches Defizit aufweisen oder wenn der für das Gewässer
+erforderliche Raum nicht gewährleistet ist;
+b) die durch diese Renaturierung bewirkte landschaftliche Aufwertung einen
+sozio-ökonomischen Mehrwert darstellt;
+c) die Massnahmen wirtschaftlich tragbar sind.
+2
+Die Renaturierungs-Massnahmen müssen die Einhaltung der Ziele des
+Hochwasserschutzes gewährleisten.
+
+721.1
+-8Art. 24
+Wasserbaumassnahmen
+1
+Zu den passiven Schutzmassnahmen gehören namentlich:
+– die Anpassung der Baureglemente in den Gefahrenzonen im Rahmen der
+Anpassung der Zonennutzungspläne,
+– die Schaffung von Vorhersage- und Warnsystemen,
+– die in Anwendung des Gesetzes über die Organisation im Falle von Katastrophen und ausserordentlichen Lagen getroffenen Massnahmen.
+2
+Zu den aktiven Hochwasserschutzmassnahmen gehören namentlich:
+– die Korrektion des Abflussprofils,
+– Massnahmen für den Rückhalt von Wasser und Geschiebe,
+– die Geschiebebewirtschaftung,
+– die Ableitung der Hochwasser und/oder die Reduktion der Hochwasserspitze,
+– die Umleitung der Wassermengen,
+– die Instandsetzung oder der Ersatz von vorhandenen Schutzbauten, wenn
+möglich gleichzeitig mit der Renaturierung des Gewässers,
+– die gegen Bodenbewegungen ergriffenen Massnahmen (Stabilisierung der
+Hänge durch natürliche und technische Massnahmen, usw.).
+3
+Die passiven und aktiven Hochwasserschutzmassnahmen können kombiniert
+werden.
+Art. 25
+Ausführungsprojekte
+1
+Der kantonale und kommunale Wasserbau ist rechtsverbindlich in den Ausführungsprojekten festzulegen.
+2
+Die Ausführungsprojekte werden erstellt:
+a) durch das Departement für die kantonalen Gewässer und ersatzweise für
+die kommunalen Gewässer, wenn eine Gemeinde es versäumt, ein Wasserbauprojekt zu erstellen;
+b) durch die Gemeinden für die kommunalen Gewässer;
+c) durch die betroffenen Dritten für die anderen Gewässer.
+Art. 26
+Inhalt des Ausführungsprojektes
+1
+Das Ausführungsprojekt beinhaltet namentlich:
+a) einen technischen Bericht;
+b) die Beschreibung der vorgesehenen Massnahmen;
+c) die Festlegung potenzieller Überschwemmungszonen und der unerlässlichen Baubeschränkungen;
+d) ein Dossier, das namentlich die folgenden Pläne enthält: einen Übersichtplan, Situationspläne für die vorgesehenen Massnahmen, Längs- und
+Querprofile mit den charakteristischen Wasserständen und gegebenenfalls
+die Baulinien;
+e) einen Bericht oder Kurzbericht über die Auswirkungen auf die Umwelt;
+f) die zu enteignenden Rechte (Enteignungsplan);
+g) den Kostenvoranschlag.
+2
+Die Einzelheiten werden in der Verordnung geregelt.
+
+721.1
+-9Art. 27
+Öffentliche Auflage; persönliche Anzeige
+1
+Das Ausführungsprojekt und die dazugehörigen Unterlagen werden während
+30 Tagen vom Departement oder der Gemeinde im Gemeindebüro öffentlich
+aufgelegt, wo sie jeder Interessierte einsehen kann. Die Veröffentlichung hat
+im Amtsblatt und in der betroffenen Gemeinde nach örtlicher Gepflogenheit
+zu erfolgen und muss den Hinweis auf das Einspracherecht enthalten.
+2
+Die zuständige Behörde kann auf diese öffentliche Auflage verzichten, wenn
+es sich um ein Projekt von geringer Bedeutung oder um geringfügige Änderungen handelt und wenn die betroffenen Eigentümer schriftlich ihr Einverständnis gegeben haben oder wenn ihnen Gelegenheit zur Einsichtnahme und
+zur Einsprache gegeben wurde.
+Art. 28
+
+Auswirkung der öffentlichen Auflage oder der persönlichen
+Anzeige
+Vom Beginn der öffentlichen Auflage des Projekts oder der in Artikel 27 Absatz 2 vorgesehenen persönlichen Anzeige bis zum Eintritt der Rechtskraft des
+Projektgenehmigungsentscheids darf am Zustand der überbauten oder nicht
+überbauten Grundstücke, deren Inanspruchnahme zur Verwirklichung des
+Projekts notwendig erscheinen, ohne ausdrückliche Genehmigung der zuständigen Behörde nichts geändert werden.
+Art. 29
+Einsprache; Rechtsverwahrung
+1
+Die Gründe der Einsprache gegen das Ausführungsprojekt können sich nur
+auf die Verletzung von Bestimmungen des öffentlichen Rechts beziehen.
+2
+Die innert der Einsprachefrist eingereichte Rechtsverwahrung bezweckt die
+Orientierung des Gesuchstellers und der Behörde über Privatrechte, welche
+durch das Ausführungsprojekt berührt werden und über Entschädigungsansprüche, die daraus abgeleitet werden könnten.
+Art. 30
+Frist und Form
+1
+Die Einsprachefrist beträgt 30 Tage.
+2
+Die Einsprachen müssen schriftlich und begründet bei der Standortgemeinde
+eingereicht werden.
+3
+Für die kollektiven Einsprachen ist ein Vertreter zu bezeichnen; anderenfalls
+gilt der erste Unterzeichner als Vertreter.
+Art. 31
+Überweisung der Akten
+1
+Der Gemeinderat überweist dem Staatsrat grundsätzlich innerhalb von 30
+Tagen nach Ablauf der Frist der öffentlichen Auflage die Akten mit der Bestätigung der öffentlichen Auflage, den allfälligen Einsprachen und seiner Stellungnahme.
+2
+Wenn es sich um ein kommunales Projekt handelt, kann der Gemeinderat vor
+Überweisung der Akten versuchen, mit den Einsprechern eine Einigung zu
+erzielen.
+Art. 32
+Einigungsverhandlung
+1
+Im Falle einer Einsprache kann das Instruktionsorgan die Parteien zu einer
+
+721.1
+- 10 Einigungsverhandlung einladen. Es kann dies auch im Falle der Geltendmachung einer Rechtsverwahrung tun.
+2
+Das Ergebnis der Verhandlungen sowie die nicht erledigten Einsprachen
+werden in einem Protokoll festgehalten.
+Art. 33
+Vorzeitige Ausführung
+1
+Nach Ablauf der öffentlichen Auflage kann der Staatsrat die vorzeitige Ausführung der projektierten Massnahmen genehmigen, wenn
+a) keine Einsprachen vorliegen und
+b) das Ausführungsprojekt voraussichtlich genehmigt wird.
+2
+Die Genehmigung zur vorzeitigen Ausführung wird dem Gesuchsteller auf
+dessen Wag und Gefahr erteilt und ist nicht gleichbedeutend mit einer Subventionierungszusage.
+Art. 34
+Koordination
+1
+Bedarf ein Ausführungsprojekt von verschiedenen Behörden zu erlassende
+Entscheide, die in enger Beziehung zum Genehmigungsentscheid stehen, sind
+diese im Genehmigungsverfahren durch die zuständige Behörde materiell und
+formell zu koordinieren.
+2
+Zu diesem Zwecke und wenn die verschiedenen Bewilligungen der kantonalen Zuständigkeit unterliegen, leitet der Staatsrat das Instruktionsverfahren,
+holt die Stellungnahmen der betroffenen Behörden oder Organe ein und wiegt
+sämtliche vorhandenen Interessen gegenseitig ab, bevor er seinen Entscheid
+fällt, dessen Elemente sich nicht widersprechen dürfen.
+3
+Er integriert in seinem Gesamtentscheid alle in Bezug auf das Projekt zu
+erlassenden kantonalen Bewilligungen derart, dass gegen seinen Entscheid nur
+ein einziger Rechtsmittelweg offen steht. Sollte diese Konzentration nicht
+möglich sein, achtet er darauf, dass kein Widerspruch zu den getrennt erlassenen Entscheiden besteht und dass sie gleichzeitig mit seinem Entscheid eröffnet werden.
+Art. 35
+Entscheid über das Ausführungsprojekt
+1
+Nach Abwägung der gegenüberstehenden Interessen genehmigt oder verweigert der Staatsrat das Ausführungsprojekt unter Berücksichtigung insbesondere des Sachplans und der Wasserbaupläne. Er entscheidet über die unerledigten Einsprachen, sofern sie nicht privatrechtlicher Natur sind.
+2
+Die Genehmigung des Ausführungsprojekts umfasst die Erklärung des öffentlichen Nutzens und begründet überdies das Recht auf Enteignung aller zur
+Ausführung des Werkes benötigten dinglichen Rechte an Grundstücken sowie
+der aus dem Grundeigentum hervorgehenden Nachbarrechte, ferner der persönlichen Rechte von Mietern und Pächtern. Darüber hinaus ist das kantonale
+Enteignungs gesetz anwendbar.
+Art. 36
+Rechtskraft des Ausführungsprojektes
+1
+Das Departement bringt durch Veröffentlichung im Amtsblatt der Öffentlichkeit zur Kenntnis, dass der Genehmigungsentscheid des Ausführungsprojekts rechtskräftig geworden ist. In dieser Mitteilung ist der Zeitpunkt des
+
+721.1
+- 11 Eintritts der Rechtskraft des Ausführungsprojektes anzugeben.
+2
+Das rechtskräftige Ausführungsprojekt wird zudem in der oder den Standortgemeinde(n) aufgelegt, wo jeder Interessierte Einsicht nehmen kann.
+Art. 37
+Verzicht, Abänderung des rechtskräftigen Projekts
+Die vorgenannten Verfahrensbestimmungen gelten sinngemäss für die wichtige Abänderung des Ausführungsprojektes und für den Verzicht des
+rechtskräftigen Ausführungsprojektes.
+Art. 38
+Folgen der Rechtskraft des Ausführungsprojektes
+1
+Sobald das Ausführungsprojekt rechtskräftig ist, darf nichts unternommen
+werden, was seine Ausführung behindern könnte. Insbesondere sind Überbauungen der für die Wasserbauarbeiten ausgeschiedenen Flächen wie auch jener
+Gebiete untersagt, für welche gemäss den gesetzlichen Baulinien oder aufgrund spezieller Nutzungspläne Bauverbotszonen festgelegt wurden.
+2
+Steht die Verwirklichung des Ausführungsprojekts unmittelbar bevor, kann
+die zuständige Behörde auch alle Unterhaltsarbeiten verbieten, die einen
+Wertzuwachs des Grundstücks zur Folge haben oder eine Entschädigung
+rechtfertigen könnten.
+
+6. Abschnitt: Unterhalt der Gewässer
+Art. 39
+Grundsätze
+1
+Die Gewässer und die Hochwasserschutzbauten müssen unterhalten werden,
+um das erforderliche Schutzniveau sicherzustellen.
+2
+Dem Unterhalt der Gewässer dienen alle Massnahmen zur Erhaltung der
+Funktion der Hochwasserschutzbauten und zur Sicherstellung eines dynamischen und natürlichen Abflusses unter Berücksichtigung der Sicherheits- und
+Umweltanforderungen.
+3
+Der Unterhalt der Gewässer umfasst namentlich:
+a) die Ausräumungsarbeiten;
+b) den Unterhalt der Ufer, Böschungen und Zugangswege;
+c) die geringfügigen Instandsetzungsarbeiten an den Wasserbauwerken;
+d) die einfachen Massnahmen zur Stabilisierung von Flussbett und Böschungen;
+e) die Bewirtschaftung der natürlichen Ufervegetation.
+4
+Die Auflage, die notwendigen Arbeiten durchzuführen, um die Schiffbarkeit
+der für die Schifffahrt zugelassenen Gewässer sicherzustellen, wie das Entfernen von Treibgut, wird gemäss Spezialgesetzgebung oder in der Konzession
+festgelegt.
+Art. 40
+Unterhaltsarbeiten; Ausführung
+1
+Die Unterhaltsarbeiten können ohne Ausführungsprojekt ausgeführt werden,
+unter Vorbehalt der notwendigen Spezialbewilligungen und der geltenden
+Richtlinien.
+2
+Wenn vom Staat ein Beitrag erwartet wird, müssen die Unterhaltsarbeiten
+
+721.1
+- 12 vorgängig dem Departement schriftlich mitgeteilt werden.
+3
+Innerhalb von 30 Tagen ab Ankündigung der Unterhaltsarbeiten wird deren
+Ausführung vom Departement bewilligt, wenn sie:
+a) den ordentlichen Unterhaltsarbeiten für Gewässer und den geltenden Richtlinien entsprechen;
+b) mit dem Wasserbauplan übereinstimmen;
+c) sich an die vom Kanton im Einvernehmen mit den Gemeinden festgelegten
+Prioritäten halten.
+
+7. Abschnitt: Sonderfälle
+Art. 41
+Provisorische Massnahmen und Fälle von geringer Bedeutung
+1
+Wenn Sicherheitsdefizite festgestellt werden und die Voraussetzungen für
+Notmassnahmen nicht erfüllt sind, kann für provisorische Massnahmen ein
+vereinfachtes Verfahren angewendet werden.
+2
+Vorrang kommt jenen Massnahmen zu, die es gestatten, die potenziellen
+Schäden oder die vorhandenen Risiken schnellstmöglich zu reduzieren. Dem
+ordentlichen Verfahren unterliegen dagegen jene Massnahmen, deren Einfluss
+auf die Sicherheit zweitrangig ist.
+3
+Die im vereinfachten Verfahren beschlossenen Massnahmen dürfen die definitiven Lösungen nicht präjudizieren.
+4
+Die Einzelheiten werden in der Verordnung geregelt.
+5
+Die Frist der öffentlichen Auflage beträgt zehn Tage.
+6
+Nach Annahme der provisorischen Massnahmen durch den Staatsrat wird
+vom Gesuchsteller das ordentliche Verfahren gemäss Artikel 25 ff. eingeleitet.
+7
+Das vereinfachte Verfahren kann auch in Fällen von geringer Bedeutung
+angewendet werden.
+Art. 42
+Notmassnahmen
+1
+Für Notmassnahmen zur Beseitigung eines drohenden und erheblichen Schadensrisikos oder zur Wiederherstellung der Sicherheit nach einem bereits eingetretenen Ereignis ist kein Wasserbauprojekt erforderlich.
+2
+Die zuständige Behörde ordnet die Notmassnahmen an und konsultiert im
+Rahmen des Möglichen die betroffenen kantonalen Organe.
+3
+Die ergriffenen Notmassnahmen, deren Auswirkungen über die Wiederherstellung des früheren Zustands hinausgehen, bedürfen der Genehmigung des
+Staatsrats.
+Art. 43
+Bundesbeiträge und Umsetzung
+1
+Der Kanton unternimmt die nötigen Schritte zur Erlangung von Bundesbeiträgen für Wasserbauprojekte, die entweder in Form von Verfügungen oder
+im Rahmen von Programmvereinbarungen gewährt werden.
+2
+Die Umsetzung der mit dem Bund vereinbarten Massnahmen bildet Gegenstand eines Ausführungsprogramms.
+3
+Die Modalitäten werden in der Verordnung festgelegt.
+
+721.1
+- 13 -
+
+8. Abschnitt: Finanzierung
+Art. 44
+Wasserbau
+1
+Beim kommunalen Wasserbau, nach Abzug eventueller Beteiligungen Dritter:
+a) beteiligt sich der Kanton mit einer Subvention von 65 Prozent bis 85 Prozent der anerkannten Kosten. Die kantonale Subvention umfasst die vom
+Bund erhaltenen Beiträge;
+b) ist die kantonale Subvention von der Ausbaunatur und deren Interesse für
+die betroffenen öffentlichen Gemeinwesen abhängig. Die Bedingungen zur
+Erlangung der Subventionen, die Kriterien zur Festlegung der Prioritäten
+der Projekte und derer Subventionssätze werden in der Verordnung präzisiert;
+c) kann der Kanton den Gemeinden eine zusätzliche, ausserordentliche Subvention von maximal 10 Prozent für diejenigen Arbeiten gewähren, die sie
+nicht ausführen könnten, ohne dadurch ihre Finanzlage zu gefährden;
+d) kann die kantonale Subvention in Form einer Pauschale erteilt werden.
+2
+Beim kantonalen Wasserbau, nach Abzug der Beiträge des Bundes und eventueller Beteiligungen Dritter:
+a) beteiligen sich die Gemeinden mit einem Beitrag von 20 Prozent der anerkannten Restkosten, im Maximum aber mit 5 Prozent der total anerkannten
+Kosten;
+b) kann der Kanton die Gemeindebeiträge ganz oder teilweise übernehmen,
+falls diese die Finanzlage der Gemeinden gefährden würden.
+3
+Die Verteilung der kommunalen Beiträge und der Beteiligungen Dritter erfolgt insbesondere aufgrund des Nutzniesser- und Verursacherprinzips. Die
+Modalitäten werden in der Verordnung festgelegt.
+4
+Die Wasserbaukosten privater Gewässer gehen unter Vorbehalt anderer Bestimmungen zulasten der Eigentümer.
+Art. 45
+Beteiligung
+Wenn kommunale Wasserbauarbeiten in der Nähe einer Kantonsstrasse ausgeführt werden oder wenn Letztere das Gewässer überquert, beteiligt sich der
+Kanton je nach Interessenlage an den Kosten der Arbeiten.
+Art. 46
+Unterhalt
+1
+Nach Abzug eventueller Beteiligungen Dritter:
+a) beteiligt sich der Kanton mit einer Subvention von 30 Prozent bis 50 Prozent am Unterhalt der kommunalen Gewässer unter Berücksichtigung des
+Interesses der betroffenen öffentlichen Gemeinwesen. Die Modalitäten für
+die Berechnung der Subventionierung werden in der Verordnung festgelegt;
+b) beteiligen sich die Gemeinden mit einem Beitrag von 30 Prozent am Unterhalt der auf ihrem Gebiet befindlichen kantonalen Gewässer.
+2
+Die kantonale Subvention kann in Form einer Pauschale erteilt werden.
+3
+Die Kosten für den Unterhalt privater Gewässer gehen unter Vorbehalt anderer Bestimmungen zulasten der Eigentümer.
+
+721.1
+- 14 Art. 47
+Studien und Arbeiten von allgemeinem Interesse
+1
+Die Studien allgemeinen Charakters, namentlich der Sachplan, die hydrometeorologischen Messsysteme, die Vorhersage- und Alarmsysteme, die Grundlagen- und angewandte Forschung gehen zulasten des Kantons.
+2
+Nach Abzug eventueller Beteiligungen Dritter können die Gemeinden, die
+einen besonderen Nutzen daraus ziehen, aufgefordert werden, sich bis zu 20
+Prozent an den Kosten zu beteiligen.
+3
+Die passiven Massnahmen im Sinne von Artikel 24 werden gemäss der spezifischen Gesetzgebung finanziert.
+Art. 48
+Beiträge Dritter
+1
+Der Kanton, die Gemeinden und die öffentlich-rechtlichen Körperschaften
+können von den betroffenen Grundeigentümern und Nutzniessern für den
+Wasserbau, den Unterhalt sowie für die Studien und Arbeiten von allgemeinem Interesse Beiträge erheben.
+2
+Das Gesetz betreffend die Erhebung von Grundeigentümerbeiträgen an die
+Erschliessungskosten und an weitere öffentliche Werke ist sinngemäss anwendbar.
+Art. 49
+Entschädigung für wasserbauliche Massnahmen
+1
+Eine volle Entschädigung wird gewährt, wenn die wasserbaulichen Massnahmen die Eigentumsrechte in einer Weise einschränken, die einer Enteignung gleichkommt.
+2
+Für zusätzliche Schäden, die durch Wasserbaumassnahmen verursacht werden, wird eine Entschädigung gewährt.
+3
+Die Entschädigung geht zulasten der Gemeinwesen, denen der Wasserbau
+und der Unterhalt der Gewässer obliegen.
+
+9. Abschnitt: Aufsicht und Wasserbaupolizei
+Art. 50
+Zuständigkeit, Oberaufsicht und Aufsicht
+1
+Der Staatsrat übt die Oberaufsicht über alle Gewässer sowie über die Wasserbaupolizei aus.
+2
+Das Departement übt im Namen des Staatsrats die Aufsicht über den Wasserbau, den Unterhalt der Gewässer und über die Wasserbaupolizei aus. Ihm
+obliegt die Wasserbaupolizei auf der Rhone und dem Genfersee.
+3
+Die Wasserbaupolizei auf den übrigen Wasserläufen obliegt den Gemeinden.
+4
+Das Departement hat hinsichtlich des Wasserbaus und Unterhalts eine beratende Funktion, dient als Vermittler zwischen den Gemeinden und stellt die
+Koordination bei dringenden Arbeiten sicher.
+Art. 51
+Kontrolle der Gewässer
+1
+Die im Sinne von Artikel 6 zuständige Behörde kontrolliert den Zustand der
+Gewässer, die Wasserbau- und Unterhaltsarbeiten sowie die Einhaltung der
+gesetzlichen Bestimmungen über die Wasserbaupolizei.
+
+721.1
+- 15 2
+
+Im Einvernehmen mit den betroffenen Gemeinden inspiziert das Departement regelmässig die Gewässer.
+3
+Die Ufergemeinden zeigen dem Departement die Gefahrenquellen in Bezug
+auf die Gewässer an.
+Art. 52
+Ersatzvornahme
+1
+Wenn die zuständigen Behörden ihren Verpflichtungen in Sachen Gewässer
+nicht erfüllen, ordnet der Staatsrat alle notwendigen Massnahmen an und setzt
+ihnen nach Anhörung eine angemessene Frist für die Ausführung ihrer Aufgaben.
+2
+Im Falle der Nichtausführung innerhalb der gesetzten Frist hat der Staatsrat
+namentlich die folgenden Kompetenzen:
+a) er erlässt nötigenfalls ein Wasserbauprojekt gemäss den Vorschriften des
+vorliegenden Gesetzes;
+b) er setzt der säumigen Behörde eine neue Frist für die Ausführung der Arbeiten und droht ihr im Falle der Nichtausführung eine Ersatzvornahme an;
+c) wenn die Arbeiten innerhalb der gesetzten Frist nicht ausgeführt werden,
+lässt er diese auf Kosten der säumigen Behörde ausführen. Die Bestimmungen über die Aufteilung der Kosten gelten sinngemäss. Die säumige
+Behörde trägt die zusätzlichen Kosten, die durch die Vernachlässigung der
+Wasserbaupflicht und durch das Eingreifen aufgrund der Aufsichtspflicht
+entstanden sind.
+3
+In Notfällen sind die angeordneten Massnahmen unverzüglich vollstreckbar.
+Art. 53
+Sondermassnahmen der Wasserbaupolizei
+Die zuständigen Behörden haben namentlich:
+a) den gesetzeskonformen Zustand wiederherzustellen, wenn Bauarbeiten
+widerrechtlich ausgeführt wurden oder wenn Bestimmungen über den
+Wasserbau und den Unterhalt der Gewässer oder Bedingungen und Auflagen nicht eingehalten wurden;
+b) dafür zu sorgen, dass Störungen der öffentlichen Ordnung, die auf den
+schlechten Unterhalt von Gewässern zurückzuführen sind, beseitigt werden;
+c) über Verstösse gegen Bestimmungen des vorliegenden Gesetzes ein Protokoll zu erstellen.
+Art. 54
+Verfahren zur Wiederherstellung des rechtmässigen Zustandes
+1
+Wenn widerrechtliche Eingriffe vorgenommen werden, ordnet die Wasserbaupolizei die Einstellung der Arbeiten an und setzt eine angemessene Frist
+für die Wiederherstellung des rechtmässigen Zustandes unter Androhung der
+Ersatzvornahme. Die Einstellung der Arbeiten ist unverzüglich vollstreckbar.
+2
+Die Wiederherstellungsverfügung muss die folgenden Elemente enthalten:
+a) die genaue Bezeichnung der Massnahme, die der Pflichtige zur Herbeiführung des rechtmässigen Zustandes zu treffen hat;
+b) die Angabe der Frist, innert welcher die verfügte Massnahme auszuführen
+ist;
+c) die Androhung der Ersatzvornahme für den Fall der nicht rechtzeitigen
+Wiederherstellung;
+
+721.1
+- 16 d) gegebenenfalls den Hinweis auf die Möglichkeit, ein neues Projekt vorzulegen.
+3
+Das folgende Verfahren ist anwendbar:
+a) Die Wiederherstellungsverfügung wird ausgesetzt, wenn innerhalb von 30
+Tagen seit ihrer Zustellung ein Ausführungsprojekt eingereicht wird. Die
+Behörde kann diese Frist aus wichtigen Gründen verlängern. Ein derartiges
+Nachvollzugsverfahren ist ausgeschlossen, wenn bereits rechtskräftig über
+das Projekt entschieden worden ist;
+b) Bei vollständiger oder teilweiser Genehmigung des Ausführungsprojektes
+wird die Wiederherstellungsverfügung wenn nötig durch die Wasserbaupolizei angepasst, die gegebenenfalls dafür eine neue Frist ansetzt;
+c) Im Falle der Verweigerung der Genehmigung oder wenn das Gesuch im
+Nachvollzugsverfahren zurückgezogen wird, setzt die Wasserbaupolizei
+eine neue angemessene Frist für die Wiederherstellung des rechtmässigen
+Zustandes fest.
+4
+Die Wasserbaupolizei lässt selbst oder durch einen Dritten, auf Kosten des
+für die widerrechtlichen Eingriffe oder Arbeiten Verantwortlichen, die vollstreckbaren Massnahmen zur Wiederherstellung des rechtmässigen Zustandes
+ausführen, wenn diese Massnahmen nicht innerhalb der gesetzten Frist ausgeführt werden.
+
+10. Abschnitt: Verschiedene Bestimmungen
+Art. 55
+Bauten im Bereich der Gewässer
+Jedes Gesuch zur Baubewilligung einer Baute oder einer Anlage im Bereich
+eines Gewässers bedarf einer begründeten Vormeinung der für die Gewässer
+zuständigen Dienststelle.
+Art. 56
+Kiesentnahme aus Gewässern
+1
+Der Staatsrat oder der Gemeinderat kann aus Gründen der Sicherheit und des
+Unterhalts im Rahmen des Gemeindegesetzes eine Konzession oder eine Bewilligung für die Kiesentnahme erteilen, sofern die natürliche Geschiebebilanz dadurch nicht dauerhaft gestört wird und die Bestimmungen über den
+Gewässer- oder Naturschutz eingehalten werden. Es besteht kein Rechtsanspruch auf Kiesentnahme. Die kommunalen Konzessionen müssen vom
+Staatsrat genehmigt werden.
+2
+Die Gebühren für die Kiesentnahme im Genfersee und in der Rhone werden
+vom Staatsrat festgesetzt; die Gemeinden bestimmen die Höhe der Gebühren
+für die anderen Gewässer.
+3
+Falls die Gefahr besteht, dass die Geschiebebilanz durch die Kiesentnahme
+gestört wird oder falls gegen Bestimmungen des Gewässer- oder Naturschutzes verstossen wird, kann die Bewilligung oder die Konzession von der zuständigen Behörde widerrufen oder eingeschränkt werden.
+4
+Nach Ablauf der Konzession oder der Bewilligung muss die Wiederherstellung gemäss dem Plan für die Wiederherstellung des früheren Zustandes erfolgen. Der zur Kiesentnahme Berechtigte muss namentlich auf seine Kosten
+die Anlagen zur Kiesentnahme entfernen. Im Falle der Erteilung einer Kon-
+
+721.1
+- 17 zession oder einer Bewilligung kann eine Kaution zur Gewährleistung der
+Wiederherstellung mittels Ersatzvornahme verlangt werden.
+5
+Die Einzelheiten werden in der Verordnung geregelt.
+Art. 57
+Eigentumsbeschränkungen an Grundstücken von Anrainern
+1
+Die Anrainer von Gewässern haben zu dulden, dass die Behörden oder Dritte
+ihr Grundstück betreten, befahren oder in anderer Weise benutzen, um Arbeiten für den Wasserbau oder den Unterhalt von Gewässern auszuführen, Bauten und Anlagen zu inspizieren und Kontrollen durchzuführen.
+2
+Auf die Interessen der Anrainer ist Rücksicht zu nehmen. Diese sind, ausgenommen in Notfällen, im Voraus zu informieren.
+3
+Falls Schäden verursacht werden, haften die Verursacher solidarisch.
+Art. 58
+Gesetzliches Grundpfandrecht
+Der Staat und die Gemeinden verfügen zur Sicherung ihrer Forderungen aus
+dem Wasserbau und dem Gewässerunterhalt sowie für alle anderen Massnahmen über ein gesetzliches Pfandrecht, das zu seiner Gültigkeit keiner Eintragung in das Grundbuch bedarf.
+Art. 59
+Rechtsmittel
+Die in Anwendung dieses Gesetzes getroffenen Entscheide unterliegen den
+Bestimmungen des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege.
+Art. 60
+Straftatbestände und Strafandrohungen
+1
+Mit einer Busse von 1’000 bis 100'000 Franken wird von der zuständigen
+Behörde bestraft:
+a) wer als Verantwortlicher (namentlich als Konzessionär, Begünstigter einer
+Bewilligung, Projektverantwortlicher, Bauherr, Ingenieur, Bauleiter, Bauunternehmer) Bauarbeiten ausführt oder ausführen lässt, ohne im Besitz einer rechtskräftigen Genehmigung, Konzession oder Bewilligung zu sein,
+die Bedingungen und Auflagen der erteilten Genehmigung, Konzession
+oder Bewilligung nicht einhält, eine Genehmigung, Konzession oder Bewilligung aufgrund ungenauer Angaben beantragt oder wasserbaupolizeilichen Anordnungen nicht nachkommt, die ihm gegenüber ergangen sind;
+b) wer eine vom Gesetz auferlegte Verpflichtung nicht erfüllt;
+c) wer in irgendeiner anderen Weise gegen das Gesetz oder dessen Ausführungsbestimmungen verstösst.
+2
+In schweren Fällen, namentlich bei der Realisierung eines Ausführungsprojektes trotz verweigerter Genehmigung, bei Verletzung der Vorschriften aus
+Habgier oder im Wiederholungsfall kann die Busse bis auf 200’000 Franken
+erhöht werden. Ausserdem sind widerrechtliche Gewinne gemäss Artikel 59
+des Schweizerischen Strafgesetzbuches einzuziehen.
+3
+Darüber hinaus wird eine Busse von mindestens 10'000 Franken gegenüber
+demjenigen aus gesprochen, der Bauarbeiten fortsetzt, den Betrieb weiterführt
+oder die Anlage weiterhin benutzt, obwohl ihm eine Einstellungsverfügung
+oder ein Verbot zugestellt wurde.
+
+721.1
+- 18 4
+
+Im Falle der Nichtbefolgung der Wiederherstellungsverfügung werden von
+der zuständigen Behörde nach Ablauf der gewährten und unter Ansetzung
+einer neuen Frist jeweils höhere Bussen ausgesprochen und dies, solange der
+widerrechtliche Zustand fortbesteht.
+5
+In leichten Fällen kann die in Absatz 1 vorgesehene Busse reduziert werden.
+6
+Strengere Strafbestimmungen anderer Gesetze bleiben vorbehalten.
+Art. 61
+Verjährung
+1
+Die Widerhandlungen verjähren nach fünf Jahren seit Erkennbarkeit. Die
+Bussen verjähren in der gleichen Frist seit Rechtskraft der Busse.
+2
+Die Verfolgungsverjährung wird durch jede Untersuchungshandlung, die
+Vollstreckungsverjährung durch jede Vollstreckungshandlung unterbrochen.
+3
+Die absolute Verjährung tritt nach zehn Jahren ein.
+4
+Die Verjährung betreffend die Wiederherstellung des rechtmässigen Zustandes beträgt zehn Jahre. Die absolute Verjährung erfolgt nach 30 Jahren ab
+Beendigung der Arbeiten.
+
+11. Abschnitt: Schlussbestimmungen
+Art. 62
+Vollzug
+1
+Die zuständigen Behörden treffen alle Massnahmen betreffend den Vollzug
+des vorliegenden Gesetzes.
+2
+Der Staatsrat erlässt:
+a) eine Verordnung über den Wasserbau, die namentlich die folgenden Gegenstände umfasst: die unterstellten Gewässer, die Übertragung von Aufgaben, den Inhalt des Ausführungsprojekts, die finanzielle Aufteilung der
+Projekte, die Kriterien der Beteiligung der Gemeinden, die Subventionierung;
+b) alle anderen für die Umsetzung des vorliegenden Gesetzes erforderlichen
+Bestimmungen.
+Art. 63
+Aufhebung
+Mit dem vorliegenden Gesetz werden alle ihm widersprechenden Bestimmungen und namentlich das Gesetz über die Wasserläufe vom 6. Juli 1932 aufgehoben.
+Art. 64
+Übergangsbestimmungen
+1
+Die Ausführungsprojekte, die vor Inkrafttreten des vorliegenden Gesetzes
+öffentlich aufgelegt wurden, werden nach dem bisherigen Recht genehmigt
+und ausgeführt.
+2
+Das Kriterium der Finanzkraft der Gemeinden für die Berechnung des Subventionierungssatzes und für die finanzielle Beteiligung der Gemeinden wird
+bis zum Inkrafttreten des Gesetzes über den Finanzausgleich beibehalten.
+3
+Das Verfahren betreffend die unter Artikel 16 ff. definierten Gefahrenzonen
+gilt für Lawinen-, Steinschlag-, Rutschungs- und andere natürliche Gefahrenzonen bis zum Inkrafttreten der einschlägigen Spezialgesetzgebung.
+
+721.1
+- 19 4
+
+Die Ausarbeitung und die Genehmigung des Sachplans der Gewässer können
+etappenweise erfolgen. Das vorläufige Fehlen des Sachplans vermag die Genehmigung der Wasserbaupläne respektive der Ausführungsprojekte nicht zu
+verhindern.
+Art. 65 Schlussbestimmung
+1
+Das vorliegende Gesetz unterliegt dem fakultativen Referendum.
+2
+Der Staatsrat bestimmt das Datum seines Inkrafttretens.1
+So angenommen in zweiter Lesung im Grossen Rat in Sitten, den 15. März
+2007.
+Der Präsident des Grossen Rates: Albert Bétrisey
+Der Chef des Parlamentsdienstes: Claude Bumann
+1
+
+Inkrafttreten am 1. Januar 2008
