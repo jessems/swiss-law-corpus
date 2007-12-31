@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "200"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/56178/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/56181/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10577"
 format: "pdf"
 ---
@@ -15,23 +15,22 @@ vom 20. November 2000 *
 
 Der Grosse Rat des Kantons Luzern,
 gestützt auf Artikel 5 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 1 und Artikel 52 des
-Schlusstitels dieses Gesetzes, nach Einsicht in die Botschaft des Regierungsrates vom 5. Mai 2000 2 ,
+Schlusstitels dieses Gesetzes,
+nach Einsicht in die Botschaft des Regierungsrates vom 5. Mai 2000 2 ,
 
 beschliesst:
 
 I. Zweck und Geltungsbereich
 §1
-Das Gesetz bestimmt die zuständigen Behörden zur Anwendung des Schweizerischen Zivilgesetzbuches
+1 Das Gesetz bestimmt die zuständigen Behörden zur Anwendung des Schweizerischen Zivilgesetzbuches
+
 (ZGB) 3 und des Obligationenrechts (OR) 4 und bezeichnet oder regelt das jeweils anwendbare Verfahren.
-1
 
-2
+2 Es enthält die durch das ZGB und das OR dem kantonalen Recht vorbehaltenen Bestimmungen.
 
-Es enthält die durch das ZGB und das OR dem kantonalen Recht vorbehaltenen Bestimmungen.
+3 Besondere kantonale Erlasse, die dem Vollzug und der Ergänzung des ZGB und des OR dienen, bleiben
 
-Besondere kantonale Erlasse, die dem Vollzug und der Ergänzung des ZGB und des OR dienen, bleiben
 vorbehalten.
-3
 
 II. Zuständige Behörden und Verfahren
 
@@ -53,19 +52,17 @@ nach der ZPO, vor dem Verwaltungsgericht nach dem VRG.
 2. Verwaltungsbehörden
 
 a. Zuständigkeit
-
 §4
 
 Regierungsrat
 
-Der Regierungsrat ist zuständig für den Erlass von Normalarbeitsverträgen (Art. 359a Abs. 1 und 360a Abs.
-1 OR) und für die Einsetzung der tripartiten Kommission (Art. 360b Abs. 1 OR).
-1
+1 Der Regierungsrat ist zuständig für den Erlass von Normalarbeitsverträgen (Art. 359a Abs. 1 und 360a
 
-Das von ihm bezeichnete Departement oder die von ihm bezeichnete Dienststelle ist in folgenden Fällen
+Abs. 1 OR) und für die Einsetzung der tripartiten Kommission (Art. 360b Abs. 1 OR).
+
+2 Das von ihm bezeichnete Departement oder die von ihm bezeichnete Dienststelle ist in folgenden Fällen
+
 zuständig:
-2
-
 a.
 
 Bewilligung für Viehverpfändungsgeschäfte (Art. 885 Abs. 1 ZGB),
@@ -110,16 +107,15 @@ Die Zentralschweizer BVG- und Stiftungsaufsicht ist in folgenden Fällen zustän
 a. Aufsicht über Stiftungen, die nach ihrer Bestimmung dem Kanton oder mehreren Gemeinden angehören
 (Art. 84 Abs. 1 ZGB),
 b. Abänderung der Organisation oder des Zwecks einer Stiftung (Art. 85 und 86 Abs. 1 ZGB) sowie
+
 Feststellung der Unerreichbarkeit des Zwecks (Art. 88 Abs. 1 ZGB),
 c. Aufsicht über Stiftungen der beruflichen Vorsorge, insbesondere über Personalfürsorgestiftungen (Art.
 89bis ZGB).
-
 §7
-1
 
 Regierungsstatthalterinnen und Regierungsstatthalter
 
-Die Regierungsstatthalterin oder der Regierungsstatthalter ist in folgenden Fällen zuständig:
+1 Die Regierungsstatthalterin oder der Regierungsstatthalter ist in folgenden Fällen zuständig:
 
 a.
 
@@ -128,18 +124,15 @@ Entscheid über die Adoption (Art. 268 Abs. 1 ZGB),
 b. Überwachung der Auslosung von Anleihensgülten und der Tilgung abbezahlter Titel (Art. 882 Abs. 2
 ZGB).
 
-2
-
-Die Regierungsstatthalterin oder der Regierungsstatthalter ist vormundschaftliche Aufsichtsbehörde.
+2 Die Regierungsstatthalterin oder der Regierungsstatthalter ist vormundschaftliche Aufsichtsbehörde.
 
 §8
 
 Gemeinderat
 
-Der Gemeinderat oder die von ihm bezeichnete Dienststelle der Gemeindeverwaltung ist in folgenden
-Fällen zuständig:
-1
+1 Der Gemeinderat oder die von ihm bezeichnete Dienststelle der Gemeindeverwaltung ist in folgenden
 
+Fällen zuständig:
 a.
 
 Aufsicht über Stiftungen, die ihrer Bestimmung nach der Gemeinde angehören (Art. 84 Abs. 1 ZGB),
@@ -169,27 +162,22 @@ Hinterlegung von Zahlungen bei Schuldbrief und Gült (Art. 861 Abs. 2 ZGB),
 k. Begehren um Vollzug von Schenkungsauflagen, die im Interesse der Gemeinde liegen (Art. 246 Abs. 2
 OR).
 
-2
+2 Der Gemeinderat ist Vormundschaftsbehörde.
 
-Der Gemeinderat ist Vormundschaftsbehörde.
+3 Der Gemeinderat kann die Erfüllung einzelner Aufgaben der Vormundschaftsbehörde einer Dienststelle der
 
-Der Gemeinderat kann die Erfüllung einzelner Aufgaben der Vormundschaftsbehörde einer Dienststelle der
 Gemeindeverwaltung übertragen. Der Regierungsrat bezeichnet in der Verordnung die Aufgaben, die
 übertragen werden können.
-3
-
 §9
 
 Teilungsbehörde
 
-Die Teilungsbehörde besteht aus der Gemeindepräsidentin oder dem Gemeindepräsidenten (Vorsitz) und
+1 Die Teilungsbehörde besteht aus der Gemeindepräsidentin oder dem Gemeindepräsidenten (Vorsitz) und
+
 einem vom Gemeinderat bezeichneten weiteren Mitglied. Der Gemeinderat kann einem andern Mitglied des
 Gemeinderates den Vorsitz übertragen.
-1
 
-2
-
-Die Teilungsbehörde ist in folgenden Fällen zuständig:
+2 Die Teilungsbehörde ist in folgenden Fällen zuständig:
 
 a. Anordnung und Aufnahme des Inventars bei Nacherbeneinsetzungen sowie Anordnung der
 Erbschaftsverwaltung (Art. 490 Abs. 1 und 3 ZGB),
@@ -220,9 +208,9 @@ m. Mitwirkung bei der Losbildung (Art. 611 Abs. 2 ZGB),
 n. Anordnung der Versteigerung von Erbschaftssachen (Art. 612 Abs. 3 ZGB),
 o. Entscheid über die Veräusserung oder die Zuweisung besonderer Gegenstände (Art. 613 Abs. 3 ZGB).
 
-Der Gemeinderat kann die Erfüllung der Aufgaben gemäss Absatz 2 einer Dienststelle der
+3 Der Gemeinderat kann die Erfüllung der Aufgaben gemäss Absatz 2 einer Dienststelle der
+
 Gemeindeverwaltung übertragen.
-3
 
 b. Verfahren
 § 10
@@ -234,52 +222,42 @@ c. Rechtsschutz
 
 Sachbeschwerde
 
-Gegen Entscheide der Verwaltungsbehörden gestützt auf dieses Gesetz ist die
+1 Gegen Entscheide der Verwaltungsbehörden gestützt auf dieses Gesetz ist die
+
 Verwaltungsgerichtsbeschwerde (§§ 156 ff. VRG) an das Obergericht zulässig. Dem Obergericht steht auch
 die Ermessenskontrolle zu.
-1
 
-2
+2 Für das Verfahren vor Obergericht gelten sinngemäss die Bestimmungen des VRG.
 
-Für das Verfahren vor Obergericht gelten sinngemäss die Bestimmungen des VRG.
-
-3
-
-Vorbehalten bleiben besondere Bestimmungen dieses Gesetzes über den Rechtsschutz.
+3 Vorbehalten bleiben besondere Bestimmungen dieses Gesetzes über den Rechtsschutz.
 
 § 12
 
 Aufsichtsbeschwerde
 
-Die Aufsichtsbeschwerde ist zulässig gegen die nach diesem Gesetz zuständigen Verwaltungs- und
+1 Die Aufsichtsbeschwerde ist zulässig gegen die nach diesem Gesetz zuständigen Verwaltungs- und
+
 Gerichtsbehörden, ausgenommen das Obergericht als Gesamtbehörde.
-1
 
-Mit der Aufsichtsbeschwerde kann Rechtsverweigerung oder Rechtsverzögerung gemäss § 180 Absatz 2b
+2 Mit der Aufsichtsbeschwerde kann Rechtsverweigerung oder Rechtsverzögerung gemäss § 180 Absatz 2b
+
 VRG gerügt werden.
-2
 
-3
+3 Beschwerdeinstanz ist die ordentliche Rechtsmittelinstanz.
 
-Beschwerdeinstanz ist die ordentliche Rechtsmittelinstanz.
-
-4
-
-Für das Verfahren gelten im Übrigen die Bestimmungen der §§ 180 ff. VRG.
+4 Für das Verfahren gelten im Übrigen die Bestimmungen der §§ 180 ff. VRG.
 
 III. Veröffentlichungen
 § 13
-Die durch das ZGB, das OR oder dieses Gesetz vorgeschriebenen öffentlichen Bekanntmachungen,
+1 Die durch das ZGB, das OR oder dieses Gesetz vorgeschriebenen öffentlichen Bekanntmachungen,
+
 Aufforderungen und Ankündigungen werden im Luzerner Kantonsblatt veröffentlicht.
-1
 
-Die zuständige Behörde bestimmt, wie oft die Veröffentlichung zu erfolgen hat und ob auch andere
+2 Die zuständige Behörde bestimmt, wie oft die Veröffentlichung zu erfolgen hat und ob auch andere
+
 Publikationsorgane miteinzubeziehen sind.
-2
 
-3
-
-Besondere Bestimmungen im ZGB oder im OR bleiben vorbehalten.
+3 Besondere Bestimmungen im ZGB oder im OR bleiben vorbehalten.
 
 IV. Personenrecht
 
@@ -289,78 +267,63 @@ IV. Personenrecht
 
 Zivilstandskreise
 
-1
+1 Jede Einwohnergemeinde bildet einen Zivilstandskreis mit einem Zivilstandsamt.
 
-Jede Einwohnergemeinde bildet einen Zivilstandskreis mit einem Zivilstandsamt.
-
-2
-
-Zwei oder mehr Einwohnergemeinden können sich mit Genehmigung des Regierungsrates zu einem
+2 Zwei oder mehr Einwohnergemeinden können sich mit Genehmigung des Regierungsrates zu einem
 
 Zivilstandskreis zusammenschliessen.
 
-Der Regierungsrat kann zur Erfüllung der vom Bundesrecht vorgeschriebenen Anforderungen an den
+3 Der Regierungsrat kann zur Erfüllung der vom Bundesrecht vorgeschriebenen Anforderungen an den
+
 Beschäftigungsgrad der im Zivilstandswesen tätigen Personen die Zusammenlegung von Zivilstandskreisen
 verfügen.
-3
-
 § 15
-1
 
 Leitung des Zivilstandsamtes
 
-Die Gemeindeschreiberin oder der Gemeindeschreiber leitet das Zivilstandsamt.
+1 Die Gemeindeschreiberin oder der Gemeindeschreiber leitet das Zivilstandsamt.
 
-Der Gemeinderat kann die Führung des Zivilstandsamtes einem oder einer andern Angestellten der
+2 Der Gemeinderat kann die Führung des Zivilstandsamtes einem oder einer andern Angestellten der
+
 Gemeindeverwaltung übertragen.
-2
 
-3
+3 Der Gemeinderat regelt die Stellvertretung.
 
-Der Gemeinderat regelt die Stellvertretung.
-
-4
-
-Wer das Zivilstandsamt leitet, ist Zivilstandsbeamtin oder -beamter im Sinn des ZGB.
+4 Wer das Zivilstandsamt leitet, ist Zivilstandsbeamtin oder -beamter im Sinn des ZGB.
 
 § 16
 
 Aufsicht und Rechtsschutz
 
-Das Justiz- und Sicherheitsdepartement ist kantonale Aufsichtsbehörde im Zivilstandswesen. Vorbehalten
+1 Das Justiz- und Sicherheitsdepartement ist kantonale Aufsichtsbehörde im Zivilstandswesen. Vorbehalten
+
 bleiben besondere Bestimmungen über die Übertragung von einzelnen Aufgaben der Aufsicht auf die
 Regierungsstatthalterinnen und -statthalter.
-1
 
-2
+2 Das Justiz- und Sicherheitsdepartement entscheidet über Beschwerden gegen Zivilstandsämter.
 
-Das Justiz- und Sicherheitsdepartement entscheidet über Beschwerden gegen Zivilstandsämter.
+3 Gegen Entscheide des Justiz- und Sicherheitsdepartementes ist die Verwaltungsgerichtsbeschwerde (§§ 156
 
-Gegen Entscheide des Justiz- und Sicherheitsdepartementes ist die Verwaltungsgerichtsbeschwerde (§§ 156
 ff. VRG) an das Obergericht zulässig. Dem Obergericht steht auch die Ermessenskontrolle zu.
-3
 
 2. Juristische Personen des kantonalen Rechts
 
 a. Öffentlich-rechtliche Genossenschaften
+
 § 17
-1
 
 Aufgaben, Rechtspersönlichkeit
 
-Öffentlich-rechtliche Genossenschaften erfüllen öffentliche Aufgaben nach Massgabe der Rechtsordnung.
+1 Öffentlich-rechtliche Genossenschaften erfüllen öffentliche Aufgaben nach Massgabe der Rechtsordnung.
 
-Sie erlangen das Recht der Persönlichkeit mit der Genehmigung der Statuten durch das zuständige
+2 Sie erlangen das Recht der Persönlichkeit mit der Genehmigung der Statuten durch das zuständige
+
 Departement.
-2
-
 § 18
 
 Statuten
 
-1
-
-Die Statuten müssen mindestens Bestimmungen enthalten über:
+1 Die Statuten müssen mindestens Bestimmungen enthalten über:
 
 a.
 
@@ -384,9 +347,7 @@ g.
 
 Auflösung.
 
-2
-
-Die Änderung des Mindestinhalts der Statuten bedarf der Genehmigung des zuständigen Departements.
+2 Die Änderung des Mindestinhalts der Statuten bedarf der Genehmigung des zuständigen Departements.
 
 § 19
 
@@ -406,33 +367,31 @@ unmittelbaren Zwangs richten sich nach den §§ 212 ff. VRG.
 
 Auflösung
 
-Die Auflösung einer öffentlich-rechtlichen Genossenschaft bedarf der Genehmigung des zuständigen
+1 Die Auflösung einer öffentlich-rechtlichen Genossenschaft bedarf der Genehmigung des zuständigen
+
 Departements.
-1
 
-Die Genehmigung ist insbesondere zu erteilen, wenn die Aufgaben erfüllt oder weggefallen sind oder durch
+2 Die Genehmigung ist insbesondere zu erteilen, wenn die Aufgaben erfüllt oder weggefallen sind oder durch
+
 andere Trägerschaften übernommen werden.
-2
 
-Vorbehalten bleibt die Auflösung von Amtes wegen durch das zuständige Departement, wenn die Aufgaben
-nicht oder nicht sachgerecht erfüllt werden.
-3
+3 Vorbehalten bleibt die Auflösung von Amtes wegen durch das zuständige Departement, wenn die
+
+Aufgaben nicht oder nicht sachgerecht erfüllt werden.
 
 § 22
 
 Rechtsschutz
 
-Gegen Entscheide der öffentlich-rechtlichen Genossenschaften ist die Verwaltungsbeschwerde an das
+1 Gegen Entscheide der öffentlich-rechtlichen Genossenschaften ist die Verwaltungsbeschwerde an das
+
 zuständige Departement zulässig.
-1
 
-Der Rechtsschutz gegen Entscheide des Departements richtet sich nach den Rechtsmittelvorschriften des
+2 Der Rechtsschutz gegen Entscheide des Departements richtet sich nach den Rechtsmittelvorschriften des
+
 VRG.
-2
 
-3
-
-Vorbehalten bleiben besondere Vorschriften über den Rechtsschutz.
+3 Vorbehalten bleiben besondere Vorschriften über den Rechtsschutz.
 
 b. Privatrechtliche Genossenschaften
 § 23
@@ -445,18 +404,13 @@ der Persönlichkeit mit der Genehmigung der Statuten durch das zuständige Depar
 
 Statuten, subsidiäres Recht
 
-1
+1 Der Inhalt der Statuten richtet sich nach § 18 Absatz 1.
 
-Der Inhalt der Statuten richtet sich nach § 18 Absatz 1.
+2 Die Änderung des Mindestinhalts der Statuten bedarf der Genehmigung des zuständigen Departements.
 
-2
+3 Soweit die Statuten keine Regelungen enthalten, sind die Bestimmungen des Vereinsrechts (Art. 60 ff.
 
-Die Änderung des Mindestinhalts der Statuten bedarf der Genehmigung des zuständigen Departements.
-
-Soweit die Statuten keine Regelungen enthalten, sind die Bestimmungen des Vereinsrechts (Art. 60 ff.
 ZGB) sinngemäss anwendbar.
-3
-
 § 25
 
 Rechtsschutz
@@ -470,14 +424,14 @@ VRG.
 
 Rechtsschutz
 
-Gegen Entscheide des Gemeinderates oder der Zentralschweizer BVG- und Stiftungsaufsicht ist die
+1 Gegen Entscheide der Gemeinde oder der Zentralschweizer BVG- und Stiftungsaufsicht ist die
+
 Verwaltungsgerichtsbeschwerde (§§ 156 ff. VRG) an das Obergericht zulässig. Dem Obergericht steht auch
 die Ermessenskontrolle zu. 13
-1
 
-Vorbehalten bleiben die Bestimmungen über den Rechtsschutz in Angelegenheiten der beruflichen
+2 Vorbehalten bleiben die Bestimmungen über den Rechtsschutz in Angelegenheiten der beruflichen
+
 Vorsorge gemäss der Bundesgesetzgebung.
-2
 
 V. Familienrecht
 
@@ -490,19 +444,17 @@ Verweigerung der Zustimmung zur Eheschliessung oder zur Eintragung der Partnersc
 Verweigert die gesetzliche Vertreterin oder der gesetzliche Vertreter die Zustimmung zur Eheschliessung
 oder zur Eintragung der Partnerschaft, kann die betroffene Person innert 20 Tagen das für ihren Wohnsitz
 zuständige Amtsgericht anrufen.
-
 § 28
 
 Ehe- und Familienberatungsstellen
 
-Der Regierungsrat schafft kantonale Ehe- und Familienberatungsstellen oder überträgt diese Aufgabe einer
+1 Der Regierungsrat schafft kantonale Ehe- und Familienberatungsstellen oder überträgt diese Aufgabe einer
+
 oder mehreren dazu geeigneten privaten Institutionen. Er kann diesen Stellen Leistungsaufträge erteilen.
-1
 
-Der Kanton kann sich an privaten Ehe- und Familienberatungsstellen beteiligen oder sie finanziell
+2 Der Kanton kann sich an privaten Ehe- und Familienberatungsstellen beteiligen oder sie finanziell
+
 unterstützen.
-2
-
 § 29
 
 Güterrechtsregister
@@ -516,56 +468,50 @@ der Registereinsicht gemäss Artikel 10e Absatz 2 des Schlusstitels zum ZGB.
 
 Zuständigkeiten
 
-Die Vormundschaftsbehörde und die vormundschaftliche Aufsichtsbehörde sind für die ihnen durch das
+1 Die Vormundschaftsbehörde und die vormundschaftliche Aufsichtsbehörde sind für die ihnen durch das
+
 ZGB zugewiesenen Aufgaben zuständig.
-1
 
-2
-
-Für die fürsorgerische Freiheitsentziehung gelten die §§ 51 ff.
+2 Für die fürsorgerische Freiheitsentziehung gelten die §§ 51 ff.
 
 § 31
 
 Handeln von Amtes wegen
 
-Die vormundschaftlichen Behörden haben von Amtes wegen einzuschreiten, sobald sie davon Kenntnis
+1 Die vormundschaftlichen Behörden haben von Amtes wegen einzuschreiten, sobald sie davon Kenntnis
+
 erhalten, dass das Wohl eines Kindes gefährdet ist oder Massnahmen zum Schutz des Kindesvermögens
 notwendig sind.
-1
 
-Sie treffen insbesondere geeignete Massnahmen, wenn Erziehungsberechtigte es unterlassen, einem
+2 Sie treffen insbesondere geeignete Massnahmen, wenn Erziehungsberechtigte es unterlassen, einem
+
 körperlich oder geistig behinderten Kind eine angemessene Ausbildung zu verschaffen.
-2
-
 § 32
 
 Mitteilungen und Auskünfte
 
-Behördenmitglieder, Angestellte der Gemeinwesen, Lehrpersonen und Personen der Schuldienste, die in
+1 Behördenmitglieder, Angestellte der Gemeinwesen, Lehrpersonen und Personen der Schuldienste, die in
+
 Ausübung ihres Berufs Kenntnis von einem Fall erhalten, der das Einschreiten einer vormundschaftlichen
 Behörde rechtfertigt, sind zur Mitteilung und zur Auskunft verpflichtet.
-1
 
-2
-
-Ärztinnen und Ärzte sind zu entsprechenden Mitteilungen und Auskünften berechtigt.
+2 Ärztinnen und Ärzte sind zu entsprechenden Mitteilungen und Auskünften berechtigt.
 
 § 33
 
 Pflegekinder
 
-Wer Pflegekinder in Familienpflege aufnehmen will, bedarf der Bewilligung der Vormundschaftsbehörde
+1 Wer Pflegekinder in Familienpflege aufnehmen will, bedarf der Bewilligung der Vormundschaftsbehörde
+
 und steht unter deren Aufsicht.
-1
 
-Wer Pflegekinder in Tagespflege aufnehmen will, hat dies der Vormundschaftsbehörde zu melden und steht
-unter deren Aufsicht.
-2
+2 Wer Pflegekinder in Tagespflege aufnehmen will, hat dies der Vormundschaftsbehörde zu melden und
 
-Der Regierungsrat bestimmt die zuständige Behörde für die Bewilligung der Pflegekinderaufnahme zum
+steht unter deren Aufsicht.
+
+3 Der Regierungsrat bestimmt die zuständige Behörde für die Bewilligung der Pflegekinderaufnahme zum
+
 Zweck der späteren Adoption.
-3
-
 § 34
 
 Aufsicht
@@ -576,49 +522,47 @@ sinngemäss die Bestimmungen der §§ 39 Unterabsätze d und e sowie 40 Unterabs
 
 Rechtsschutz
 
-Gegen Entscheide der Vormundschaftsbehörde betreffend Kindesrecht, Kindesschutz und Schutz des
+1 Gegen Entscheide der Vormundschaftsbehörde betreffend Kindesrecht, Kindesschutz und Schutz des
+
 Kindesvermögens ist die Verwaltungsbeschwerde an die Regierungsstatthalterin oder den
 Regierungsstatthalter zulässig.
-1
 
-Die Wahl der Betreuungsperson kann bei der Vormundschaftsbehörde abgelehnt oder angefochten werden.
+2 Die Wahl der Betreuungsperson kann bei der Vormundschaftsbehörde abgelehnt oder angefochten werden.
+
 Hält die Vormundschaftsbehörde an der getroffenen Wahl fest, unterbreitet sie die Angelegenheit mit ihrer
 Stellungnahme der Regierungsstatthalterin oder dem Regierungsstatthalter zum Entscheid.
-2
 
-Gegen die Handlungen der Betreuungsperson ist die Beschwerde an die Vormundschaftsbehörde zulässig
+3 Gegen die Handlungen der Betreuungsperson ist die Beschwerde an die Vormundschaftsbehörde zulässig
+
 (Art. 420 Abs. 1 ZGB). Gegen deren Beschwerdeentscheid ist die Verwaltungsbeschwerde an die
 Regierungsstatthalterin oder den Regierungsstatthalter zulässig (Art. 420 Abs. 2 ZGB).
-3
 
-Gegen die Entscheide der Regierungsstatthalterin oder des Regierungsstatthalters ist die
+4 Gegen die Entscheide der Regierungsstatthalterin oder des Regierungsstatthalters ist die
+
 Verwaltungsgerichtsbeschwerde (§§ 156 ff. VRG) an das Obergericht zulässig. Dem Obergericht steht auch
 die Ermessenskontrolle zu.
-4
 
-5
-
-Die Anfechtungs- oder Beschwerdefristen betragen zehn Tage.
+5 Die Anfechtungs- oder Beschwerdefristen betragen zehn Tage.
 
 § 36
 
 Kommission für Jugendfragen
 
-Der Regierungsrat ernennt zur Wahrung der Anliegen der Jugend und zur Sicherung einer zweckmässigen
+1 Der Regierungsrat ernennt zur Wahrung der Anliegen der Jugend und zur Sicherung einer zweckmässigen
+
 Zusammenarbeit der Behörden und Institutionen auf dem Gebiet des zivilrechtlichen Kindesschutzes, des
+
 Jugendstrafrechts und der übrigen Jugendhilfe im Sinn von Artikel 317 ZGB eine kantonale Kommission für
 Jugendfragen.
-1
 
-Die Kommission besteht aus 13–17 Mitgliedern. Bei der Zusammensetzung sind die Regionen, die
+2 Die Kommission besteht aus 13–17 Mitgliedern. Bei der Zusammensetzung sind die Regionen, die
+
 staatlichen, kirchlichen und privaten Institutionen der Jugendhilfe sowie die Jugendorganisationen
 angemessen zu berücksichtigen.
-2
 
 3. Vormundschaft
 
 a. Vormundschaftliche Behörden
-
 § 37
 
 Vormundschaftsbehörde
@@ -666,66 +610,61 @@ c. Rechtsschutz
 
 a. Anordnung und Aufhebung vormundschaftlicher Massnahmen
 
-Gegen Entscheide der Vormundschaftsbehörde betreffend Anordnung oder Aufhebung vormundschaftlicher
-Massnahmen ist die Verwaltungsbeschwerde an das Justiz- und Sicherheitsdepartement zulässig.
-1
+1 Gegen Entscheide der Vormundschaftsbehörde betreffend Anordnung oder Aufhebung
 
-Gegen Entscheide des Justiz- und Sicherheitsdepartementes ist die Verwaltungsgerichtsbeschwerde (§§ 156
+vormundschaftlicher Massnahmen ist die Verwaltungsbeschwerde an das Justiz- und Sicherheitsdepartement
+zulässig.
+
+2 Gegen Entscheide des Justiz- und Sicherheitsdepartementes ist die Verwaltungsgerichtsbeschwerde (§§ 156
+
 ff. VRG) an das Obergericht zulässig. Dem Obergericht steht auch die Ermessenskontrolle zu.
-2
 
-3
-
-Die Beschwerdefristen betragen zehn Tage.
+3 Die Beschwerdefristen betragen zehn Tage.
 
 § 42
 
 b. Andere Entscheide und Beschlüsse, Handlungen
 
-Die Wahl der Betreuungsperson kann bei der Vormundschaftsbehörde abgelehnt oder angefochten werden.
+1 Die Wahl der Betreuungsperson kann bei der Vormundschaftsbehörde abgelehnt oder angefochten werden.
+
 Hält die Vormundschaftsbehörde an der getroffenen Wahl fest, unterbreitet sie die Angelegenheit mit ihrer
 Stellungnahme der vormundschaftlichen Aufsichtsbehörde zum Entscheid.
-1
 
-Gegen die Handlungen der Betreuungsperson ist die Beschwerde an die Vormundschaftsbehörde zulässig
+2 Gegen die Handlungen der Betreuungsperson ist die Beschwerde an die Vormundschaftsbehörde zulässig
+
 (Art. 420 Abs. 1 ZGB). Gegen deren Beschwerdeentscheid und deren übrige Beschlüsse ist die
 Verwaltungsbeschwerde an die vormundschaftliche Aufsichtsbehörde zulässig (Art. 420 Abs. 2 ZGB).
-2
 
-Gegen die Entscheide der Aufsichtsbehörde ist die Verwaltungsgerichtsbeschwerde (§§ 156 ff. VRG) an das
-Obergericht zulässig. Dem Obergericht steht auch die Ermessenskontrolle zu.
-3
+3 Gegen die Entscheide der Aufsichtsbehörde ist die Verwaltungsgerichtsbeschwerde (§§ 156 ff. VRG) an
 
-4
+das Obergericht zulässig. Dem Obergericht steht auch die Ermessenskontrolle zu.
 
-Die Anfechtungs- oder Beschwerdefristen betragen zehn Tage.
+4 Die Anfechtungs- oder Beschwerdefristen betragen zehn Tage.
 
 d. Anordnung und Aufhebung vormundschaftlicher Massnahmen
 § 43
 
 Begehren
 
-Begehren um Anordnung oder Aufhebung vormundschaftlicher Massnahmen sind bei der
-Vormundschaftsbehörde einzureichen.
-1
+1 Begehren um Anordnung oder Aufhebung vormundschaftlicher Massnahmen sind bei der
 
-Zur Antragstellung berechtigt sind auch die von der vormundschaftlichen Massnahme betroffene Person,
+Vormundschaftsbehörde einzureichen.
+
+2 Zur Antragstellung berechtigt sind auch die von der vormundschaftlichen Massnahme betroffene Person,
+
 deren Ehegattin oder -gatte, die eingetragene Partnerin oder der eingetragene Partner sowie die nach Artikel
 328 Absatz 1 ZGB unterstützungspflichtigen Verwandten. 16
-2
-
 § 44
 
 Mündliche Befragung
 
-Vor der Anordnung oder Aufhebung vormundschaftlicher Massnahmen ist die betroffene Person vorzuladen
-und über die Tatsachen zu befragen, die zur Einleitung des Verfahrens Anlass gegeben haben.
-1
+1 Vor der Anordnung oder Aufhebung vormundschaftlicher Massnahmen ist die betroffene Person
 
-Die Befragung kann durch eine Delegation der Vormundschaftsbehörde, welcher mindestens ein
+vorzuladen und über die Tatsachen zu befragen, die zur Einleitung des Verfahrens Anlass gegeben haben.
+
+2 Die Befragung kann durch eine Delegation der Vormundschaftsbehörde, welcher mindestens ein
+
 Behördenmitglied angehört, durchgeführt werden.
-2
-
 § 45
 
 Begutachtung
@@ -736,18 +675,17 @@ Geistesschwäche ist das Gutachten einer oder eines Sachverständigen einzuholen
 
 Verfahrenskosten
 
-Wird dem Antrag auf Anordnung vormundschaftlicher Massnahmen entsprochen, werden die
+1 Wird dem Antrag auf Anordnung vormundschaftlicher Massnahmen entsprochen, werden die
+
 Verfahrenskosten der von der Massnahme betroffenen Person auferlegt.
-1
 
-Wird dem Antrag nicht entsprochen, können die Kosten bei mutwilliger Verfahrenseinleitung der oder dem
+2 Wird dem Antrag nicht entsprochen, können die Kosten bei mutwilliger Verfahrenseinleitung der oder dem
+
 antragstellenden Familienangehörigen auferlegt werden.
-2
 
-Die Kosten bei Verfahren um Aufhebung vormundschaftlicher Massnahmen trägt die von der Massnahme
+3 Die Kosten bei Verfahren um Aufhebung vormundschaftlicher Massnahmen trägt die von der Massnahme
+
 betroffene Person. Vorbehalten bleibt die Regelung von Absatz 2.
-3
-
 § 47
 
 Kosten der Massnahme
@@ -783,15 +721,14 @@ a. Anordnung und Aufhebung
 Zuständigkeit
 a. bei Unmündigen
 
-Die Vormundschaftsbehörde ist zuständig für die Anordnung oder die Aufhebung der fürsorgerischen
-Freiheitsentziehung gegenüber Unmündigen.
-1
+1 Die Vormundschaftsbehörde ist zuständig für die Anordnung oder die Aufhebung der fürsorgerischen
 
-Diese Massnahme kann auch von der Regierungsstatthalterin oder dem Regierungsstatthalter angeordnet
+Freiheitsentziehung gegenüber Unmündigen.
+
+2 Diese Massnahme kann auch von der Regierungsstatthalterin oder dem Regierungsstatthalter angeordnet
+
 oder aufgehoben werden, wenn sie oder er sich als vormundschaftliche Aufsichtsbehörde mit einem
 Unmündigen zu befassen hat.
-2
-
 § 52
 
 b. bei Mündigen oder Entmündigten
@@ -802,35 +739,33 @@ Aufhebung der fürsorgerischen Freiheitsentziehung gegenüber Mündigen oder Ent
 
 Vorsorgliche Anordnung
 
-Ist Gefahr im Verzug, kann die fürsorgerische Freiheitsentziehung vorsorglich von jeder Ärztin oder jedem
+1 Ist Gefahr im Verzug, kann die fürsorgerische Freiheitsentziehung vorsorglich von jeder Ärztin oder jedem
+
 Arzt, die oder der in der Schweiz zur Berufsausübung zugelassen ist, angeordnet werden. Vorbehalten bleibt
 insbesondere die Zuständigkeit der Vormundin oder des Vormunds gemäss den Artikeln 405a und 406 ZGB
 und der Sozialvorsteherin oder des Sozialvorstehers bei Unmündigen.
-1
 
-Über die Aufhebung einer vorsorglich angeordneten fürsorgerischen Freiheitsentziehung entscheidet die
+2 Über die Aufhebung einer vorsorglich angeordneten fürsorgerischen Freiheitsentziehung entscheidet die
+
 Leitung der stationären Einrichtung.
-2
 
-Eine durch vorsorgliche Anordnung in einer stationären Einrichtung untergebrachte oder zurückbehaltene
+3 Eine durch vorsorgliche Anordnung in einer stationären Einrichtung untergebrachte oder zurückbehaltene
+
 Person ist, sobald es ihr Zustand erlaubt, spätestens aber nach 30 Tagen zu entlassen, sofern die zuständige
 Behörde nicht innerhalb dieser Frist im ordentlichen Verfahren die Weiterführung der Massnahme
 angeordnet hat.
-3
-
 § 54
 
 Überprüfung der Notwendigkeit der angeordneten Massnahme
 
-Die für die Aufhebung der fürsorgerischen Freiheitsentziehung zuständige Behörde prüft mindestens alle
+1 Die für die Aufhebung der fürsorgerischen Freiheitsentziehung zuständige Behörde prüft mindestens alle
+
 sechs Monate, ob die Unterbringung oder Zurückbehaltung in der stationären Einrichtung weiterhin
 notwendig ist.
-1
 
-Die für die Anordnung der fürsorgerischen Freiheitsentziehung geltenden Verfahrensvorschriften finden
+2 Die für die Anordnung der fürsorgerischen Freiheitsentziehung geltenden Verfahrensvorschriften finden
+
 Anwendung.
-2
-
 § 55
 
 Orientierung der Vormundschaftsbehörde
@@ -856,48 +791,41 @@ b. Untersuchung, Behandlung und Pflege
 
 Grundsatz
 
-Personen, die sich aufgrund einer fürsorgerischen Freiheitsentziehung in einer stationären Einrichtung
+1 Personen, die sich aufgrund einer fürsorgerischen Freiheitsentziehung in einer stationären Einrichtung
+
 befinden, dürfen gegen ihren Willen untersucht, behandelt und gepflegt werden, wenn dies im Interesse der
 Patientin oder des Patienten notwendig ist, in einem sachlichen Zusammenhang mit dem Einweisungsgrund
-1
-
 steht und verhältnismässig ist.
 
-2
-
-Die Leitung der stationären Einrichtung entscheidet über die erforderlichen Handlungen und Massnahmen.
+2 Die Leitung der stationären Einrichtung entscheidet über die erforderlichen Handlungen und Massnahmen.
 
 § 59
 
 Dokumentation
 
-Die Akten über die Untersuchung, Behandlung und Pflege umfassen die Sachverhaltsfeststellungen der
+1 Die Akten über die Untersuchung, Behandlung und Pflege umfassen die Sachverhaltsfeststellungen der
+
 behandelnden Personen samt Anamnese, Krankheitsverlauf und Diagnose, die angeordneten Handlungen und
 Massnahmen sowie Ablauf und Gegenstand der Aufklärung.
-1
 
-Die ohne die Zustimmung der betroffenen Person oder ihrer gesetzlichen Vertretung vorgenommenen
+2 Die ohne die Zustimmung der betroffenen Person oder ihrer gesetzlichen Vertretung vorgenommenen
+
 Handlungen und Massnahmen werden in einem besonderen Verzeichnis festgehalten.
-2
-
 § 60
 
 Einsicht
 
-Den betroffenen Personen und den von ihnen Bevollmächtigten ist auf Verlangen Einsicht in die sie
+1 Den betroffenen Personen und den von ihnen Bevollmächtigten ist auf Verlangen Einsicht in die sie
+
 betreffenden Unterlagen zu geben, und es sind ihnen die Eintragungen auf Wunsch zu erläutern. Den
 gesetzlichen Vertreterinnen und Vertretern von Urteilsunfähigen wird auf Verlangen Einsicht gewährt,
 soweit die Interessen der betroffenen Person nicht entgegenstehen.
-1
 
-2
+2 Das Einsichtsrecht ist eingeschränkt, soweit besonders schützenswerte Interessen Dritter dies erfordern.
 
-Das Einsichtsrecht ist eingeschränkt, soweit besonders schützenswerte Interessen Dritter dies erfordern.
+3 Droht einer betroffenen Person durch die Einsicht schwerer gesundheitlicher Schaden, kann das
 
-Droht einer betroffenen Person durch die Einsicht schwerer gesundheitlicher Schaden, kann das
 Einsichtsrecht beschränkt werden.
-3
-
 § 61
 
 Mitteilung
@@ -917,79 +845,72 @@ nach den Bestimmungen des VRG, soweit das ZGB oder dieses Gesetz nichts anderes 
 
 Anhörung
 
-Die Vormundschaftsbehörde und die Regierungsstatthalterin oder der Regierungsstatthalter hören ausser der
-betroffenen Person, soweit erforderlich, auch die ihr nahe stehenden Personen sowie Behörden und Stellen
-an, die sich mit ihr befassen.
-1
+1 Die Vormundschaftsbehörde und die Regierungsstatthalterin oder der Regierungsstatthalter hören ausser
 
-Die vorsorglich einweisenden Ärztinnen oder Ärzte müssen die betroffenen Personen persönlich
+der betroffenen Person, soweit erforderlich, auch die ihr nahe stehenden Personen sowie Behörden und
+Stellen an, die sich mit ihr befassen.
+
+2 Die vorsorglich einweisenden Ärztinnen oder Ärzte müssen die betroffenen Personen persönlich
+
 untersuchen und anhören.
-2
 
 d. Rechtsschutz
 § 64
 
 Amtsgerichtspräsidentin oder -präsident
 
-Die betroffene oder eine ihr nahe stehende Person kann gegen Entscheide über die fürsorgerische
+1 Die betroffene oder eine ihr nahe stehende Person kann gegen Entscheide über die fürsorgerische
+
 Freiheitsentziehung innert zehn Tagen seit der Eröffnung des Entscheids die Amtsgerichtspräsidentin oder
 den Amtsgerichtspräsidenten anrufen, welche am Ort der stationären Einrichtung zuständig sind. Liegt die
 stationäre Einrichtung ausserhalb des Kantons, ist die Amtsgerichtspräsidentin oder der
 Amtsgerichtspräsident jenes Gerichtsbezirks zuständig, in dem der Wohnsitz der betroffenen Person liegt.
-1
 
-Die Amtsgerichtspräsidentin oder der Amtsgerichtspräsident kann die Streitigkeit einem andern Mitglied
+2 Die Amtsgerichtspräsidentin oder der Amtsgerichtspräsident kann die Streitigkeit einem andern Mitglied
+
 des Amtsgerichts zur Entscheidung übertragen.
-2
 
-Für das Verfahren gelten sinngemäss die Bestimmungen des VRG, soweit das ZGB oder dieses Gesetz
+3 Für das Verfahren gelten sinngemäss die Bestimmungen des VRG, soweit das ZGB oder dieses Gesetz
+
 nichts anderes bestimmen.
-3
-
 § 65
-1
 
 Offizialtätigkeit
 
-Der Sachverhalt ist von Amtes wegen abzuklären.
+1 Der Sachverhalt ist von Amtes wegen abzuklären.
 
-Amts- und Fürsorgestellen, Ärztinnen und Ärzte sowie Apothekerinnen und Apotheker sind für Auskünfte
+2 Amts- und Fürsorgestellen, Ärztinnen und Ärzte sowie Apothekerinnen und Apotheker sind für Auskünfte
+
 vom Amts- und Berufsgeheimnis entbunden.
-2
 
-Die Amtsgerichtspräsidentin oder der Amtsgerichtspräsident holt das psychiatrische Gutachten gemäss
+3 Die Amtsgerichtspräsidentin oder der Amtsgerichtspräsident holt das psychiatrische Gutachten gemäss
+
 Artikel 397e Ziffer 5 ZGB vor, spätestens jedoch an der Verhandlung ein.
-3
-
 § 66
 
 Verhandlung, persönliche Befragung und Entscheid
 
-Die Amtsgerichtspräsidentin oder der Amtsgerichtspräsident führt spätestens fünf Arbeitstage nach Eingang
-des Gesuchs um Überprüfung die Verhandlung durch und befragt die betroffene Person persönlich.
-1
+1 Die Amtsgerichtspräsidentin oder der Amtsgerichtspräsident führt spätestens fünf Arbeitstage nach
 
-2
+Eingang des Gesuchs um Überprüfung die Verhandlung durch und befragt die betroffene Person persönlich.
 
-Die Befragung erfolgt in der Regel im Beisein der oder des Sachverständigen.
+2 Die Befragung erfolgt in der Regel im Beisein der oder des Sachverständigen.
 
-Die Amtsgerichtspräsidentin oder der Amtsgerichtspräsident fällt nach der Verhandlung unverzüglich den
+3 Die Amtsgerichtspräsidentin oder der Amtsgerichtspräsident fällt nach der Verhandlung unverzüglich den
+
 Entscheid, sofern keine weiteren Beweise zu erheben sind.
-3
-
 § 67
 
 Verwaltungsgerichtsbeschwerde an das Obergericht
 
-Gegen Entscheide der Amtsgerichtspräsidentin oder des Amtsgerichtspräsidenten kann innert zehn Tagen
+1 Gegen Entscheide der Amtsgerichtspräsidentin oder des Amtsgerichtspräsidenten kann innert zehn Tagen
+
 seit Eröffnung beim Obergericht Verwaltungsgerichtsbeschwerde (§§ 156 ff. VRG) eingereicht werden. Dem
 Obergericht steht auch die Ermessenskontrolle zu.
-1
 
-Für das Verfahren vor Obergericht gelten die Bestimmungen des VRG, soweit das ZGB nichts anderes
+2 Für das Verfahren vor Obergericht gelten die Bestimmungen des VRG, soweit das ZGB nichts anderes
+
 bestimmt, sowie § 65 Absätze 1 und 2 dieses Gesetzes.
-2
-
 § 68
 
 Nichtöffentlichkeit
@@ -999,12 +920,13 @@ Das Verfahren vor den Gerichtsbehörden ist nicht öffentlich.
 
 Anordnungen über Untersuchung, Behandlung und Pflege
 
-Gegen Anordnungen und Handlungen in Anwendung der §§ 58 ff. kann innert 20 Tagen beim Gesundheitsund Sozialdepartement Verwaltungsbeschwerde eingereicht werden.
-1
+1 Gegen Anordnungen und Handlungen in Anwendung der §§ 58 ff. kann innert 20 Tagen beim Gesundheits-
 
-Gegen den Entscheid des Gesundheits- und Sozialdepartementes ist die Verwaltungsgerichtsbeschwerde an
+und Sozialdepartement Verwaltungsbeschwerde eingereicht werden.
+
+2 Gegen den Entscheid des Gesundheits- und Sozialdepartementes ist die Verwaltungsgerichtsbeschwerde an
+
 das Verwaltungsgericht zulässig.
-2
 
 e. Kosten der Massnahme
 § 70
@@ -1026,14 +948,13 @@ Dritteln an den Kanton und zu einem Drittel an die Einwohnergemeinde des letzten
 
 Inventar
 
-Die Teilungsbehörde hat in jedem Fall ein Inventar aufzunehmen. Das Inventar muss eine Aufstellung über
+1 Die Teilungsbehörde hat in jedem Fall ein Inventar aufzunehmen. Das Inventar muss eine Aufstellung über
+
 die Vermögenswerte und die Schulden der Erblasserin oder des Erblassers enthalten.
-1
 
-Wer über die Vermögensverhältnisse der Erblasserin oder des Erblassers Angaben machen kann, ist zur
+2 Wer über die Vermögensverhältnisse der Erblasserin oder des Erblassers Angaben machen kann, ist zur
+
 wahrheitsgetreuen Auskunftserteilung verpflichtet. § 71 Absatz 3 VRG ist anwendbar.
-2
-
 § 73
 
 Siegelung der Erbschaft
@@ -1044,38 +965,36 @@ eine erbberechtigte Person sie verlangt.
 3. Öffentliches Inventar
 
 § 74
-1
 
 Zuständigkeit
 
-Die Teilungsbehörde erstellt das öffentliche Inventar.
+1 Die Teilungsbehörde erstellt das öffentliche Inventar.
 
-Sie kann eine Erbschaftsverwalterin oder einen Erbschaftsverwalter damit beauftragen. Die beauftragte
+2 Sie kann eine Erbschaftsverwalterin oder einen Erbschaftsverwalter damit beauftragen. Die beauftragte
+
 Person hat dieselben Befugnisse wie die Teilungsbehörde.
-2
-
 § 75
 
 Verwaltung der Erbschaft
 
-Die Teilungsbehörde verwaltet die Erbschaft, bis sich die Erbberechtigten gemäss Artikel 588 ZGB erklärt
+1 Die Teilungsbehörde verwaltet die Erbschaft, bis sich die Erbberechtigten gemäss Artikel 588 ZGB erklärt
+
 haben.
-1
 
-Geld, Wertpapiere und weitere Gegenstände, die leicht entwendet werden können, sind nach ihrer
+2 Geld, Wertpapiere und weitere Gegenstände, die leicht entwendet werden können, sind nach ihrer
+
 Inventarisierung sicher zu verwahren.
-2
 
-Inventarstücke, deren Aufbewahrung unverhältnismässige Kosten verursacht oder mit wesentlichen
+3 Inventarstücke, deren Aufbewahrung unverhältnismässige Kosten verursacht oder mit wesentlichen
+
 Nachteilen verbunden ist, können öffentlich versteigert werden. Rasch verderbliche Waren dürfen auch
 freihändig verkauft werden.
-3
-
 § 76
 
 Erbanfall an das Gemeinwesen
 
 Fällt die Erbschaft an das Gemeinwesen, finden die Bestimmungen über das öffentliche Inventar sinngemäss
+
 Anwendung.
 
 4. Amtliche Mitwirkung bei der Erbteilung
@@ -1100,7 +1019,6 @@ In jedem Amt besteht eine Kommission für bäuerliches Erbrecht mit folgenden Be
 a. Bestimmung der Übernehmerin oder des Übernehmers eines landwirtschaftlichen Gewerbes, eines
 Miteigentumsanteils oder einer Beteiligung an einem Gesamthandverhältnis an einem solchen Gewerbe
 sowie eines landwirtschaftlichen Grundstücks gemäss den Artikeln 11 ff. und 21 des Bundesgesetzes über
-
 das bäuerliche Bodenrecht vom 4. Oktober 1991 (BGBB) 17 ,
 b. Zuweisung von Betriebsinventar oder von nichtlandwirtschaftlichen Nebengewerben gemäss Artikel 15
 BGBB,
@@ -1109,30 +1027,27 @@ c.
 Teilung landwirtschaftlicher Gewerbe gemäss Artikel 16 BGBB.
 
 § 79
-1
 
 b. Organisation
 
-Die Kommissionen für bäuerliches Erbrecht verhandeln und entscheiden in Dreierbesetzung.
+1 Die Kommissionen für bäuerliches Erbrecht verhandeln und entscheiden in Dreierbesetzung.
 
-Das Obergericht wählt für die Amtsdauer der nicht vom Volk gewählten richterlichen Behörden die
+2 Das Obergericht wählt für die Amtsdauer der nicht vom Volk gewählten richterlichen Behörden die
+
 Präsidentin oder den Präsidenten, ein ständiges Mitglied und zwei Ersatzmitglieder.
-2
 
-Das dritte Mitglied wird von Fall zu Fall vom Gemeinderat jener Gemeinde ernannt, in der das
-landwirtschaftliche Gewerbe oder Grundstück liegt.
-3
+3 Das dritte Mitglied wird von Fall zu Fall von jener Gemeinde ernannt, in der das landwirtschaftliche
 
+Gewerbe oder Grundstück liegt. 17a
 § 80
-1
 
 c. Verfahren
 
-Das Obergericht regelt das Verfahren durch Verordnung.
+1 Das Obergericht regelt das Verfahren durch Verordnung.
 
-Entscheide der Kommission können innert 30 Tagen durch Klage beim zuständigen Gericht angefochten
+2 Entscheide der Kommission können innert 30 Tagen durch Klage beim zuständigen Gericht angefochten
+
 werden. Ein Sühneversuch findet nicht statt.
-2
 
 6. Schatzungen
 
@@ -1143,13 +1058,9 @@ den Vorschriften des kantonalen Schatzungsgesetzes vom 27. Juni 1961 18 durchgef
 7. Aufsicht
 
 § 82
-1
+1 Die Regierungsstatthalterin oder der Regierungsstatthalter ist Aufsichtsbehörde über die Teilungsbehörde.
 
-Die Regierungsstatthalterin oder der Regierungsstatthalter ist Aufsichtsbehörde über die Teilungsbehörde.
-
-2
-
-Die Teilungsbehörde ist Aufsichtsbehörde über
+2 Die Teilungsbehörde ist Aufsichtsbehörde über
 
 a.
 
@@ -1160,25 +1071,25 @@ c.
 
 die Erbenvertreterinnen und -vertreter.
 
-Zu den Aufgaben der Aufsichtsbehörde gehört insbesondere die Beurteilung von Beschwerden gegen das
-formelle Vorgehen und die Geschäftstätigkeit der in den Absätzen 1 und 2 genannten Behörden und Organe.
-3
+3 Zu den Aufgaben der Aufsichtsbehörde gehört insbesondere die Beurteilung von Beschwerden gegen das
 
-Beschwerdeentscheide der Teilungsbehörde sind bei der Regierungsstatthalterin oder beim
+formelle Vorgehen und die Geschäftstätigkeit der in den Absätzen 1 und 2 genannten Behörden und Organe.
+
+4 Beschwerdeentscheide der Teilungsbehörde sind bei der Regierungsstatthalterin oder beim
+
 Regierungsstatthalter anfechtbar. Diese entscheiden endgültig.
-4
 
 8. Rechtsschutz
 
 § 83
-Gegen Entscheide der Teilungsbehörde ist die Verwaltungsbeschwerde an die Regierungsstatthalterin oder
-den Regierungsstatthalter zulässig.
-1
+1 Gegen Entscheide der Teilungsbehörde ist die Verwaltungsbeschwerde an die Regierungsstatthalterin oder
 
-Gegen Entscheide der Regierungsstatthalterin oder des Regierungsstatthalters ist die
+den Regierungsstatthalter zulässig.
+
+2 Gegen Entscheide der Regierungsstatthalterin oder des Regierungsstatthalters ist die
+
 Verwaltungsgerichtsbeschwerde (§§ 156 ff. VRG) an das Obergericht zulässig. Dem Obergericht steht auch
 die Ermessenskontrolle zu.
-2
 
 VII. Sachenrecht
 
@@ -1188,18 +1099,14 @@ VII. Sachenrecht
 
 Rechtsverhältnisse an neu gebildetem Land
 
-Entsteht durch Anschwemmung, Anschüttung, Bodenverschiebung, Veränderungen im Lauf oder Stand
+1 Entsteht durch Anschwemmung, Anschüttung, Bodenverschiebung, Veränderungen im Lauf oder Stand
+
 eines öffentlichen Gewässers oder in anderer Weise aus herrenlosem Boden der Ausbeutung fähiges Land,
 gehört es dem Kanton.
-1
 
-2
+2 Der Regierungsrat kann solches Land an Dritte veräussern.
 
-Der Regierungsrat kann solches Land an Dritte veräussern.
-
-3
-
-Falls der Kanton das Land veräussert, hat die Anstösserin oder der Anstösser ein Vorkaufsrecht.
+3 Falls der Kanton das Land veräussert, hat die Anstösserin oder der Anstösser ein Vorkaufsrecht.
 
 § 85
 
@@ -1214,13 +1121,11 @@ Grundbuchvermessung bezeichnet.
 
 Grenzabstand bei Gewächsen
 
-Der Grenzabstand ist die Distanz zwischen der Grenze und der Mitte des Stamms, bei Sträuchern und
+1 Der Grenzabstand ist die Distanz zwischen der Grenze und der Mitte des Stamms, bei Sträuchern und
+
 Hecken des grenznächsten Stamms, am Boden waagrecht zur Grenze gemessen.
-1
 
-2
-
-Der Grenzabstand beträgt
+2 Der Grenzabstand beträgt
 
 a.
 
@@ -1231,39 +1136,36 @@ c.
 
 0,5 m für Zwergbäume, Sträucher, Grünhecken und Reben sowie jegliche Pflanzungen gegenüber Wald.
 
-Wachsen Zwergbäume, Sträucher, Grünhecken und Reben höher als 1 m, hat der Grenzabstand bis auf 4 m
-mindestens die Hälfte ihrer Höhe zu betragen, und sie sind entsprechend zurückzuschneiden.
-3
+3 Wachsen Zwergbäume, Sträucher, Grünhecken und Reben höher als 1 m, hat der Grenzabstand bis auf 4 m
 
-Werden Bäume, Sträucher, Grünhecken und Reben, die zu nahe an der Grenze stehen, von der Nachbarin
+mindestens die Hälfte ihrer Höhe zu betragen, und sie sind entsprechend zurückzuschneiden.
+
+4 Werden Bäume, Sträucher, Grünhecken und Reben, die zu nahe an der Grenze stehen, von der Nachbarin
+
 oder vom Nachbarn während zehn Jahren geduldet, gelten sie als zugelassen und bleiben als solche in ihrem
 Bestand, nicht aber in ihrem Ausmass geschützt. Wenn zugelassene Gewächse eingehen, ist für
 Neupflanzungen wieder der gesetzliche Grenzabstand zu wahren.
-4
 
-5
-
-Vorbehalten bleiben anders lautende Bestimmungen des öffentlichen Rechts.
+5 Vorbehalten bleiben anders lautende Bestimmungen des öffentlichen Rechts.
 
 § 87
 
 Nachbarliches Zutrittsrecht
 
-Die Grundeigentümerin oder der Grundeigentümer ist berechtigt, Nachbargrundstücke zu betreten oder
+1 Die Grundeigentümerin oder der Grundeigentümer ist berechtigt, Nachbargrundstücke zu betreten oder
+
 vorübergehend zu benützen, wenn dies erforderlich ist, um eine Baute oder Anlage zu erstellen oder zu
 unterhalten oder Bäume, Sträucher, Hecken oder Reben zu schneiden.
-1
 
-Die berechtigte Person hat den Nachbarinnen und Nachbarn das Vorhaben rechtzeitig anzuzeigen. Sie hat
+2 Die berechtigte Person hat den Nachbarinnen und Nachbarn das Vorhaben rechtzeitig anzuzeigen. Sie hat
+
 die Arbeiten mit grösstmöglicher Sorgfalt auszuführen und einen allfälligen Schaden am Nachbargrundstück
 zu ersetzen.
-2
 
-Das Gericht entscheidet bei Streitigkeiten über Bestand und Umfang des nachbarlichen Zutrittsrechts. Es
+3 Das Gericht entscheidet bei Streitigkeiten über Bestand und Umfang des nachbarlichen Zutrittsrechts. Es
+
 kann die Zutrittsberechtigten auf Begehren der Grundeigentümerin oder des Grundeigentümers zu einer
 angemessenen Sicherheitsleistung verpflichten.
-3
-
 § 88
 
 Holztransportrecht
@@ -1275,26 +1177,22 @@ Transport ist mit grösstmöglicher Sorgfalt auszuführen.
 
 Einfriedungen
 
-Wer durch die Art der Benützung seines Grundstücks eine Einfriedung (Zaun, Mauer, Grünhecke und
+1 Wer durch die Art der Benützung seines Grundstücks eine Einfriedung (Zaun, Mauer, Grünhecke und
+
 dergleichen) notwendig macht, hat diese zu erstellen und zu unterhalten.
-1
 
-2
-
-Trifft das für zwei aneinander grenzende Grundstücke zu, haben deren Eigentümerinnen und Eigentümer
+2 Trifft das für zwei aneinander grenzende Grundstücke zu, haben deren Eigentümerinnen und Eigentümer
 
 die Einfriedungen längs der gemeinsamen Grenze je hälftig zu erstellen und zu unterhalten.
 
 3. Veröffentlichung von Eigentumsübertragungen an Grundstücken
 
 § 90
-Der Erwerb von Eigentum an Grundstücken ist nach dem Eintrag im Grundbuch vom Grundbuchamt mit
+1 Der Erwerb von Eigentum an Grundstücken ist nach dem Eintrag im Grundbuch vom Grundbuchamt mit
+
 den in Artikel 970a Absatz 2 ZGB vorgeschriebenen Angaben im Luzerner Kantonsblatt zu veröffentlichen.
-1
 
-2
-
-Nicht veröffentlicht werden
+2 Nicht veröffentlicht werden
 
 a.
 
@@ -1303,9 +1201,9 @@ der Erwerb durch Erbgang,
 b. der Erwerb, wenn die betroffene Fläche weniger als 100 m 2 beträgt und die Gegenleistung der
 Käuferschaft einen Wert von weniger als 50000 Franken hat.
 
-Die Kosten der Veröffentlichung trägt, wer beim Grundbuchamt die Anmeldung der Eigentumsübertragung
+3 Die Kosten der Veröffentlichung trägt, wer beim Grundbuchamt die Anmeldung der Eigentumsübertragung
+
 veranlasst.
-3
 
 4. Fahrnispfandrecht
 
@@ -1314,13 +1212,11 @@ veranlasst.
 Viehverpfändung
 a. Zuständige Behörden
 
-Das vom Regierungsrat bezeichnete Departement oder die von ihm bezeichnete Dienststelle ist zuständig,
+1 Das vom Regierungsrat bezeichnete Departement oder die von ihm bezeichnete Dienststelle ist zuständig,
+
 Geldinstituten und Genossenschaften die Bewilligung für Viehverpfändungsgeschäfte zu erteilen.
-1
 
-2
-
-Das Betreibungsamt am Ort der Pfandsache führt das Verschreibungsprotokoll.
+2 Das Betreibungsamt am Ort der Pfandsache führt das Verschreibungsprotokoll.
 
 § 92
 
@@ -1332,14 +1228,12 @@ das Betreibungsamt.
 
 Pfandleihgewerbe
 
-Das vom Regierungsrat bezeichnete Departement oder die von ihm bezeichnete Dienststelle ist zuständig
+1 Das vom Regierungsrat bezeichnete Departement oder die von ihm bezeichnete Dienststelle ist zuständig
+
 für die Bewilligung von Pfandleihbetrieben. Die Bewilligung wird nur öffentlichen Anstalten des Kantons
 und der Gemeinden oder gemeinnützigen Unternehmungen erteilt.
-1
 
-2
-
-Der Regierungsrat kann weitere Vorschriften im Sinn von Artikel 915 ZGB erlassen.
+2 Der Regierungsrat kann weitere Vorschriften im Sinn von Artikel 915 ZGB erlassen.
 
 VIII. Obligationenrecht
 
@@ -1361,14 +1255,13 @@ Das Justiz- und Sicherheitsdepartement 19 ist kantonale Aufsichtsbehörde im Han
 
 Rechtsschutz
 
-Gegen Entscheide des Handelsregisteramtes ist die Verwaltungsbeschwerde an die Aufsichtsbehörde
+1 Gegen Entscheide des Handelsregisteramtes ist die Verwaltungsbeschwerde an die Aufsichtsbehörde
+
 zulässig.
-1
 
-Beschwerdeentscheide der Aufsichtsbehörde sind mit Verwaltungsgerichtsbeschwerde (§§ 156 ff. VRG)
+2 Beschwerdeentscheide der Aufsichtsbehörde sind mit Verwaltungsgerichtsbeschwerde (§§ 156 ff. VRG)
+
 beim Obergericht anfechtbar. Dem Obergericht steht auch die Ermessenskontrolle zu.
-2
-
 § 97
 
 Ordnungsbussen
@@ -1377,13 +1270,9 @@ Das Handelsregisteramt ist befugt, Ordnungsbussen gemäss Artikel 943 OR zu verf
 
 IX. Verordnungen des Regierungsrates
 § 98
-1
+1 Der Regierungsrat erlässt die Vollzugsbestimmungen.
 
-Der Regierungsrat erlässt die Vollzugsbestimmungen.
-
-2
-
-Er regelt durch Verordnung insbesondere das Nähere über
+2 Er regelt durch Verordnung insbesondere das Nähere über
 
 a.
 
@@ -1407,7 +1296,6 @@ g.
 die fürsorgerische Freiheitsentziehung,
 
 h. das Verfahren in Erbschaftsfällen,
-
 i.
 
 das Verfahren bei freiwilligen öffentlichen Versteigerungen.
@@ -1470,7 +1358,6 @@ n. Gesetz über den Feuerschutz vom 5. November 1957 37 ,
 o. Gebäudeversicherungsgesetz vom 29. Juni 1976 38 ,
 p. Strassengesetz vom 21. März 1995 39 ,
 q. Gesetz über den Wasserbau und die Wasserkraft (Wasserbaugesetz) vom 30. Januar 1979 40 ,
-
 r.
 
 Gesetz über die Nutzung des Grundwassers vom 14. September 1965 41 ,
@@ -1501,15 +1388,14 @@ Gültigkeit.
 
 Handänderungs- und Hypothekarwesen
 
-Das Gesetz über das Handänderungs- und Hypothekarwesen vom 6. Juni 1861 46 bleibt insoweit in Kraft,
-als das ZGB für altrechtliche Pfandrechte das bisherige kantonale Recht vorbehält.
-1
+1 Das Gesetz über das Handänderungs- und Hypothekarwesen vom 6. Juni 1861 46 bleibt insoweit in Kraft,
 
-Die Erlasse über die Einzinserei im Hypothekarwesen 47 bleiben für die bestehenden Einzinsereien,
+als das ZGB für altrechtliche Pfandrechte das bisherige kantonale Recht vorbehält.
+
+2 Die Erlasse über die Einzinserei im Hypothekarwesen 47 bleiben für die bestehenden Einzinsereien,
+
 insbesondere für die Ablösung von Grundpfandrechten durch die Einzinserkasse auf Verlangen der
 Schuldnerin oder des Schuldners, in Kraft.
-2
-
 § 104
 
 Zehntrecht
@@ -1525,33 +1411,31 @@ bestellten Pfandrechte bezüglich Folgen des Teilverkaufs oder der Zerstückelun
 
 Pfandstelle
 
-Bei der Löschung von Gülten und gültähnlichen Titeln des luzernischen Rechts entsteht eine Pfandstelle im
-Sinn von Artikel 814 ZGB.
-1
+1 Bei der Löschung von Gülten und gültähnlichen Titeln des luzernischen Rechts entsteht eine Pfandstelle im
 
-Bei Abzahlung von Zahlungsbriefen rücken die nachfolgenden Grundpfandgläubiger alten und neuen
+Sinn von Artikel 814 ZGB.
+
+2 Bei Abzahlung von Zahlungsbriefen rücken die nachfolgenden Grundpfandgläubiger alten und neuen
+
 Rechts in die Lücke nach. Das gilt auch nach dem 1. Januar 1917, insofern das Recht des Nachrückens im
 Hypothekarprotokoll vorgemerkt wird. Die nachfolgenden Grundpfandrechte des alten Rechts haben von
 Gesetzes wegen Anspruch auf diese Vormerkung.
-2
-
 § 107
 
 Grundbuch
 
-Bis zur Einführung des eidgenössischen Grundbuchs kommt die Grundbuchwirkung im Sinn von Artikel 48
-des Schlusstitels zum ZGB in Bezug auf Entstehung, Abänderung und Löschung der dinglichen Rechte an
+1 Bis zur Einführung des eidgenössischen Grundbuchs kommt die Grundbuchwirkung im Sinn von Artikel
+
+48 des Schlusstitels zum ZGB in Bezug auf Entstehung, Abänderung und Löschung der dinglichen Rechte an
 Grundstücken der Eintragung in das Handänderungs- und Hypothekarprotokoll der Hypothekarkanzlei zu.
 Die Vorschriften über das Tagebuch (Art. 948 und 972 ZGB) sind sinngemäss anwendbar.
-1
 
 Absatz 2 48
 
-Das Obergericht regelt durch Verordnung das Verfahren und die Form, in der die bisherigen
+3 Das Obergericht regelt durch Verordnung das Verfahren und die Form, in der die bisherigen
+
 Handänderungs- und Hypothekarprotokolle der Gemeindekanzleien bis zur Einführung des Grundbuchs
 weiterzuführen sind.
-3
-
 § 108
 
 Aufhebung altrechtlicher Institute
@@ -1597,11 +1481,12 @@ und 41 die Bezeichnung «Justiz-, Gemeinde und Kulturdepartement» durch «Justi
 10 SR 291
 11 SR 211.112.1
 12 Fassung gemäss Änderung vom 24. Januar 2005, in Kraft seit dem 1. Januar 2006 (G 2005 390).
-13 Fassung gemäss Änderung vom 24. Januar 2005, in Kraft seit dem 1. Januar 2006 (G 2005 390).
+13 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 14 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
 15 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
 16 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
 17 SR 211.412.11. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+17a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 18 SRL Nr. 626
 19 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde die Bezeichnung
 «Wirtschaftsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
@@ -1613,8 +1498,8 @@ und 41 die Bezeichnung «Justiz-, Gemeinde und Kulturdepartement» durch «Justi
 Zivilgesetzbuch beschlossen hat, bilden gemäss § 100 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der
 am 10. Februar 2001 in der Gesetzessammlung veröffentlicht wurde (G 2001 30). Bei der vorliegenden Ausgabe wird auf die Wiedergabe
 dieses Anhangs mit den Erlassänderungen verzichtet.
-25 SRL Nr. 20
 
+25 SRL Nr. 20
 26 SRL Nr. 40
 27 SRL Nr. 209
 28 SRL Nr. 240
@@ -1643,20 +1528,6 @@ Gesetze über die Einzinserei im Hypothekarwesen vom 8. März 1871 (G V 330 und 
 49 Vom Bund genehmigt am 22. Januar 2001.
 50 Die Referendumsfrist lief am 24. Januar 2001 unbenützt ab (K 2001 166).
 
-KANTON LUZERN
-
-HOME
-
-Störung im Webhosting Umfeld
-Wegen einer technischen Störung ist die Webseite zur Zeit nicht in Betrieb.
-Wir beheben den Fehler so schnell wie möglich.
-
-Besten Dank für Ihr Verständnis ​
-
-Helpdesk, OID, Kanton Luzern
-
-© 2007 OID Kanton Luzern
-
 Tabelle der Änderungen des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20.
 November 2000 (G 2001 1)
 Nr. der
@@ -1681,10 +1552,6 @@ Art der
 
 1.
 
-Geoinformationsgesetz
-Änderung
-Änderung
-
 8. 9. 03
 
 K 2003 2289
@@ -1695,6 +1562,13 @@ G 2003 321
 
 geändert
 
+2.
+3.
+
+Geoinformationsgesetz
+Änderung
+Änderung
+
 24. 1. 05
 11. 9. 06
 
@@ -1704,14 +1578,24 @@ K 2006 2196
 G 2005 390
 G 2006 316
 
+geändert
+geändert
+
+4.
+
+Änderung
+
+19. 3. 07
+
+K 2007 740
+
+G 2007 108
+
 §§ 6, 26
 § 5, Titel vor § 27,
 §§ 27, 43
-
-geändert
-geändert
-
-2.
-3.
+§§ 26, 79
 
 1
+
+geändert
