@@ -4,8 +4,8 @@ sr: "901.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/136"
 title: "Legge federale del 6 ottobre 2006 sulla politica regionale"
 lang: "it"
-version: "2007-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/136/20070315/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-136-20070315-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/136/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-136-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sulla politica regionale
 
 901.0
 
-del 6 ottobre 2006 (Stato 15 marzo 2007)
+del 6 ottobre 2006 (Stato 1° gennaio 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 103 della Costituzione federale1;
@@ -436,8 +436,8 @@ della situazione finanziaria della Confederazione.
 
 6
 
-RU 1997 2995, 2000 179 187 art. 9, 2002 290 2504, 2003 267, 2004 3439 art. 1,
-2006 2197 all. n. 122 2359 art. 1
+[RU 1997 2995, 2000 179 187 art. 9, 2002 290 2504, 2003 267, 2004 3439 art. 1,
+2006 2197 all. n. 122 2359 art. 1]
 
 901.0
 
@@ -478,21 +478,22 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell'entrata in vigore:9
-Art. 14 e 22: 15 marzo 2007
-Le altre disposizioni verranno messe in vigore ulteriormente
+Data dell’entrata in vigore: 1° gennaio 20089
+Art. 14 e 22: 15 marzo 200710
 
 5
 6
 7
 8
 9
+10
 
-RU 1997 2995, 2000 179 187 art. 9, 2002 290 2504, 2003 267, 2004 3439 art. 1,
-2006 2197 all. n. 122 2359 art. 1
-RU 2000 609, 2006 4275
-RU 1997 1610, 2000 187 art. 11, 2006 2197 all. n. 124 4297
-RU 1996 1918, 2001 1911, 2006 2197 all. n. 144 4301
+[RU 1997 2995, 2000 179 187 art. 9, 2002 290 2504, 2003 267, 2004 3439 art. 1,
+2006 2197 all. n. 122 2359 art. 1]
+[RU 2000 609, 2006 4275]
+[RU 1997 1610, 2000 187 art. 11, 2006 2197 all. n. 124 4297]
+[RU 1996 1918, 2001 1911, 2006 2197 all. n. 144 4301]
+O del 28 nov. 2007 (RU 2007 6861).
 DCF del 28 feb. 2007 (RU 2007 688).
 
 7
@@ -509,82 +510,59 @@ I
 I seguenti atti normativi sono abrogati:
 1.
 
-legge federale dell’8 ottobre 199910 concernente la promozione della
+legge federale dell’8 ottobre 199911 concernente la promozione della
 partecipazione svizzera all’iniziativa comunitaria di cooperazione transfrontaliera, transnazionale e interregionale (INTERREG III) per il periodo
 2000–2006;
 
 2.
 
-legge federale del 21 marzo 199711 sull’aiuto agli investimenti nelle regioni
+legge federale del 21 marzo 199712 sull’aiuto agli investimenti nelle regioni
 montane;
 
 3.
 
-decreto federale del 21 marzo 199712 a sostegno di cambiamenti strutturali
+decreto federale del 21 marzo 199713 a sostegno di cambiamenti strutturali
 nelle aree rurali;
 
 4.
 
-decreto federale del 6 ottobre 199513 in favore delle zone di rilancio economico.
+decreto federale del 6 ottobre 199514 in favore delle zone di rilancio economico.
 
 II
-La legge federale del 25 giugno 197614 sulla concessione di fideiussioni e di contributi sui costi di interesse nelle regioni montane è modificata come segue:
+La legge federale del 25 giugno 197615 sulla concessione di fideiussioni e di contributi sui costi di interesse nelle regioni montane è modificata come segue:
 Titolo
 
-Legge federale
-sulla concessione di fideiussioni e di contributi sui costi di interesse
-nelle regioni montane e nelle altre aree rurali
+...
 Art. 1 cpv. 1
-1 La presente legge è intesa ad agevolare l’ottenimento di mutui a lunga e media scadenza in favore delle piccole e medie aziende nelle regioni montane e nelle altre aree
-rurali.
-
-10
+...
+Art. 2
+...
+Art. 3
+...
 11
 12
 13
 14
+15
 
 8
 
-RU 2000 609, 2006 4275
-RU 1997 2995, 2000 179 187 art. 9, 2002 290 2504, 2003 267, 2004 3439 art. 1,
-2006 2197 all. n. 122 2359 art. 1
-RU 1997 1610, 2000 187 art. 11, 2006 2197 all. n. 124 4297
-RU 1996 1918, 2001 1911, 2006 2197 all. n. 144 4301
-RS 901.2
-
-901.0
+[RU 2000 609, 2006 4275]
+[RU 1997 2995, 2000 179 187 art. 9, 2002 290 2504, 2003 267, 2004 3439 art. 1,
+2006 2197 all. n. 122 2359 art. 1]
+[RU 1997 1610, 2000 187 art. 11, 2006 2197 all. n. 124 4297]
+[RU 1996 1918, 2001 1911, 2006 2197 all. n. 144 4301]
+RS 901.2. Le modifiche qui appresso sono state inserite nel testo menzionato.
 
 Politica regionale
 
-Art. 2
+901.0
 
-Luogo
-
-La legge si applica alla zona definita dal Consiglio federale in virtù dell’articolo 10
-della legge federale del 6 ottobre 200615 sulla politica regionale.
-Art. 3
-
-Materia
-
-1 La legge si applica alla concessione di fideiussioni e di contributi sui costi di
-
-interesse in favore di piccole e medie aziende esistenti o costituende, efficienti o in
-grado di svilupparsi.
-2 Prestazioni secondo la presente legge sono concesse soltanto per aziende non
-
-altrimenti sussidiate dalla Confederazione.
 Art. 9 cpv. 3
 Abrogato
 Art 10 cpv. 1 e 4
-1 La Cooperativa di fideiussione decide inappellabilmente circa le domande di fide-
-
-iussione. Essa stipula con i richiedenti i contratti fideiussori.
+1 ...
 4 Abrogato
-
-15
-
-RS 901.0
 
 9
 
