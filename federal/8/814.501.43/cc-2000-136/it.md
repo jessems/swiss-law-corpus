@@ -4,8 +4,8 @@ sr: "814.501.43"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/136"
 title: "Ordinanza del 7 ottobre 1999 sulla dosimetria individuale (Ordinanza sulla dosimetria)"
 lang: "it"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/136/20000101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-136-20000101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/136/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-136-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulla dosimetria individuale
 814.501.43
 
 (Ordinanza sulla dosimetria)
-del 7 ottobre 1999 (Stato 4 aprile 2000)
+del 7 ottobre 1999 (Stato 1° gennaio 2013)
 
 Il Dipartimento federale dell’interno
 e
@@ -29,7 +29,8 @@ Art. 1
 
 Oggetto
 
-La presente ordinanza disciplina le disposizioni tecniche relative alla dosimetria individuale e stabilisce i requisiti per i sistemi di dosimetria.
+La presente ordinanza disciplina le disposizioni tecniche relative alla dosimetria
+individuale e stabilisce i requisiti per i sistemi di dosimetria.
 Art. 2
 
 Definizioni
@@ -73,7 +74,6 @@ RS 814.501
 1
 
 814.501.43
-
 Art. 6
 
 Radioprotezione
@@ -144,7 +144,10 @@ Ordinanza sulla dosimetria
 
 814.501.43
 
-3 Se si sospetta un’incorporazione, si deve procedere a un controllo dell’incorporazione secondo l’articolo 32. La direzione dell’intervento può ordinare speciali misure di sondaggio.
+3 Se si sospetta un’incorporazione, si deve procedere a un controllo dell’incorpo-
+
+razione secondo l’articolo 32. La direzione dell’intervento può ordinare speciali
+misure di sondaggio.
 4 In campi di radiazione sufficientemente conosciuti e omogenei si può rinunciare a
 
 alla misura individuale della dose individuale a condizione che essa sia accertata
@@ -187,11 +190,8 @@ b.
 per l’ottimizzazione dei lavori relativi alla radioprotezione sia impiegato un
 dosimetro a lettura diretta;
 
-c.
-
-qualora la dose delle estremità possa raggiungere più di 25 mSv all’anno sia
-utilizzato un dosimetro per le estremità.
-
+c.2 qualora la dose delle estremità possa raggiungere più di 25 mSv all’anno
+siano utilizzati dosimetri per le estremità.
 Art. 14
 
 Modalità per l’utilizzo di un grembiule al piombo
@@ -202,9 +202,10 @@ esso.
 2 L’autorità di sorveglianza può esigere che nell’esecuzione di lavori con dosi ele-
 
 vate siano portati due dosimetri.
-3 Il secondo dosimetro deve essere portato soltanto per lavori eseguiti con il grem-
+2
 
-biule al piombo, sopra di esso; tale dosimetro va appositamente contrassegnato.
+Nuovo testo giusta il n. I dell’O del DFI e del DATEC del 7 nov. 2007, in vigore dal 1°
+gen. 2008 (RU 2007 5699).
 
 3
 
@@ -212,6 +213,9 @@ biule al piombo, sopra di esso; tale dosimetro va appositamente contrassegnato.
 
 Radioprotezione
 
+3 Il secondo dosimetro deve essere portato soltanto per lavori eseguiti con il grem-
+
+biule al piombo, sopra di esso; tale dosimetro va appositamente contrassegnato.
 4 La dose individuale totale è calcolata come segue:
 
 Htotale (10) = Hsotto (10)+a . Hsopra (10)
@@ -219,12 +223,19 @@ Htotale (0.07) = Hsotto (0.07)+Hsopra (0.07)
 dove Hsotto significa dose misurata sotto il grembiule al piombo e Hsopra significa
 dose misurata sopra il grembiule al piombo; a = 0.1, se il grembiule al piombo non
 protegge la tiroide, e a = 0.05, se la protegge.
-Art. 15
+5 Il titolare di un’autorizzazione segnala al servizio di dosimetria le persone che,
+nell’eseguire lavori con un grembiule al piombo, necessitano di un secondo dosimetro.3
+6 Il servizio di dosimetria calcola la dose individuale totale e segnala Hsotto, Hsopra e
 
-Modalità per l’utilizzo del dosimetro per le estremità
+Htotale all’azienda e al registro centrale delle dosi. 4
 
-Il dosimetro per le estremità deve essere portato, nei limiti del possibile, sulle parti
-in cui ci si deve attendere la dose più elevata.
+Art. 155
+
+Modalità per l’utilizzo di dosimetri per le estremità
+
+Un dosimetro per le estremità dev’essere portato, nei limiti del possibile, sulle parti
+in cui ci si deve attendere la dose più elevata. Nel caso siano portati più dosimetri,
+dev’essere registrata la dose più elevata.
 Art. 16
 
 Protrazione del periodo di misura
@@ -234,16 +245,35 @@ Protrazione del periodo di misura
 oltre un mese è possibile con l’accordo dell’autorità di sorveglianza se:
 a.
 
-le persone interessate sono controllate anche da un sistema di dosimetria individuale supplementare a lettura diretta; o
+le persone interessate sono controllate anche da un sistema di dosimetria
+individuale supplementare a lettura diretta; o
 
 b.
 
-esiste una dosimetria locale con indicazione dell’intensità di dose o con allarme.
+esiste una dosimetria locale con indicazione dell’intensità di dose o con
+allarme.
 
 2 Il titolare di un’autorizzazione deve dimostrare all’autorità di sorveglianza che i
 
 sistemi di misura di cui al capoverso 1 sono conformi allo stato della tecnica e sono
 riconducibili metrologicamente, e che è applicato un programma di garanzia di qualità.
+
+3
+4
+5
+
+4
+
+Introdotto dal n. I dell’O del DFI e del DATEC del 7 nov. 2007, in vigore dal 1° gen.
+2008 (RU 2007 5699).
+Introdotto dal n. I dell’O del DFI e del DATEC del 7 nov. 2007, in vigore dal 1° gen.
+2008 (RU 2007 5699).
+Nuovo testo giusta il n. I dell’O del DFI e del DATEC del 7 nov. 2007, in vigore dal 1°
+gen. 2008 (RU 2007 5699).
+
+Ordinanza sulla dosimetria
+
+814.501.43
 
 Sezione 2: Requisiti tecnici dei sistemi di dosimetria
 Art. 17
@@ -266,21 +296,24 @@ Requisiti per l’omologazione
 1 I sistemi di dosimetria devono adempire i requisiti di cui agli allegati da 3 a 7.
 2 La deviazione del valore di dose accertato dal valore di riferimento, nelle condi-
 
-zioni di riferimento di cui all’articolo 22, non deve essere superiore a + 10 per
-cento.
-4
+zioni di riferimento di cui all’articolo 22, non deve essere superiore a + 10 per cento.
+3 L’autorità di omologazione per l’accertamento della dose può permettere l’appli-
 
-Ordinanza sulla dosimetria
-
-814.501.43
-
-3 L’autorità di omologazione per l’accertamento della dose può permettere l’applicazione di un fattore di normalizzazione relativo alle condizioni di riferimento, se i
+cazione di un fattore di normalizzazione relativo alle condizioni di riferimento, se i
 dosimetri sono portati in un campo di radiazione conosciuto che si differenzia sensibilmente dal campo di radiazione di riferimento.
-4 L’autorità di omologazione, per quanto concerne la dipendenza in funzione del-
+4 L’autorità di omologazione può, per quanto concerne la dipendenza in funzione
 
-l’energia, può permettere deroghe ai requisiti, se l’operatore del servizio di dosimetria individuale dimostra che il suo sistema di dosimetria è utilizzato in speciali
-campi di radiazione che forniscono un contributo di dose significativo solo in un
-settore energetico specifico.
+dell’energia o il campo di misura, concedere deroghe ai requisiti di cui alle appendici 3–7. A questo scopo, è necessario che l’operatore del servizio di dosimetria dimostri che:
+a.
+
+il suo sistema di dosimetria è utilizzato in campi di radiazione che forniscono un contributo di dose significativo solo in un settore energetico parziale;
+oppure
+
+b.
+
+per ragioni fisiche o grazie a misure tecniche è impossibile che, durante
+l’irradiazione, sia superato un determinato valore massimo di dose.6
+
 Art. 20
 
 Requisiti supplementari per l’omologazione di sistemi elettronici
@@ -293,6 +326,18 @@ esame equivalente.
 2 Mediante misure e provvedimenti appropriati si deve garantire che i dati dosime-
 
 trici non possano essere cancellati prima del trasferimento nei dispositivi di memorizzazione del servizio di dosimetria individuale.
+
+6
+
+Nuovo testo giusta il n. I dell’O del DFI e del DATEC del 7 nov. 2007, in vigore dal 1°
+gen. 2008 (RU 2007 5699).
+
+5
+
+814.501.43
+
+Radioprotezione
+
 3 La dipendenza della misura della dose dall’intensità di dose, se del caso anche per
 
 radiazioni pulsanti, deve essere specificata.
@@ -310,7 +355,9 @@ l’articolo 22.
 
 cento dal valore di riferimento, il servizio di dosimetria deve stabilire la causa ed
 eventualmente eseguire una nuova calibrazione del sistema di dosimetria.
-3 Se nell’ambito di misure di interconfronto sono eseguiti test complementari, i requisiti di cui all’articolo 18 e agli allegati da 3 a 7 devono essere adempiti, tenuto
+3 Se nell’ambito di misure di interconfronto sono eseguiti test complementari, i
+
+requisiti di cui all’articolo 18 e agli allegati da 3 a 7 devono essere adempiti, tenuto
 conto di eventuali eccezioni conformemente agli articoli 19 capoversi 3 e 4.
 
 Sezione 3: Definizioni e condizioni tecniche
@@ -324,32 +371,30 @@ a.
 
 fotoni:
 
+sorgente di Cesio 137;
+
 b.
 
-elettroni: sorgente di Stronzio/Ittrio 90;
+elettroni:
 
-sorgente di Cesio 137;
+sorgente di Stronzio/Ittrio 90;
 
 c.
 
-neutroni: sorgente di Americio/Berillio 90.
-5
+neutroni:
 
-814.501.43
+sorgente di Americio/Berillio 90.
 
 Art. 23
-
-Radioprotezione
 
 Definizione del fantoccio
 
 1 Il fantoccio per i dosimetri individuali consiste in un recipiente a forma di paralle-
 
-lepipedo in polimetilmetacrilato (plexiglas) di dimensione 30×30×15 cm3, con pareti
+lepipedo in polimetilmetacrilato (plexiglas) di dimensione 303015 cm3, con pareti
 dello spessore di 10 mm (anteriormente di 2.5 mm). Il recipiente è riempito d’acqua.
-2 Il fantoccio per i dosimetri delle estremità consiste in una barra cilindrica in plexi-
+2 Il fantoccio per i dosimetri delle estremità consiste in una barra cilindrica in plexiglas con un diametro di 19 mm e una lunghezza di 300 mm.
 
-glas con un diametro di 19 mm e una lunghezza di 300 mm.
 Art. 24
 
 Grandezze di misura
@@ -363,16 +408,22 @@ profilo del kerma nell’aria (Ka) per fotoni;
 
 b.
 
-dose assorbita nell’aria (Da) o fluenza (Φ) per elettroni;
+dose assorbita nell’aria (Da) o fluenza () per elettroni;
 
 c.
 
-fluenza (Φ) per neutroni.
+fluenza () per neutroni.
 
 2 La riconducibilità dei sistemi di misura a standard nazionali avviene attraverso le
 
 misure di cui al capoverso 1 lettere a–c.
+6
+
+Ordinanza sulla dosimetria
+
 Art. 25
+
+814.501.43
 
 Geometria di irradiazione per fotoni e neutroni
 
@@ -387,27 +438,67 @@ Geometria d’irradiazione per raggi beta
 Il fascio di radiazione deve essere centrato sul fantoccio e incidere perpendicolarmente alla faccia d’entrata del fantoccio. Il punto di riferimento è il centro di misura
 del dosimetro. La distanza tra la sorgente e il fantoccio, per l’irradiazione di
 quest’ultimo, deve essere di almeno 20 cm e al massimo di 50 cm. Il fascio di radiazione deve coprire l’intero fantoccio.
-Art. 27
+Art. 277
 
 Fasci di radiazione di riferimento
 
-I fasci di radiazione di riferimento di cui all’appendice 8 devono corrispondere alle
-norme ISO 4037 (irradiazione di fotoni), ISO 8529-3 (irradiazione di neutroni) e
-ISO 6980 (irradiazione beta).
+I fasci di radiazione di riferimento, di cui all’appendice 8, devono corrispondere alle
+norme ISO8 40379 (irradiazione di fotoni), ISO 852910 (irradiazione di neutroni) e
+ISO 698011 (irradiazione beta).
+7
+
+Nuovo testo giusta il n. I dell’O del DFI e del DATEC del 7 nov. 2007, in vigore dal 1°
+gen. 2008 (RU 2007 5699).
+
+8
+
+International Organization for Standardization.
+Le norme tecniche ISO di questa ordinanza possono essere consultate gratuitamente
+presso l’Ufficio federale della sanità pubblica, 3003 Berna oppure ottenute dietro fattura
+presso il Centro svizzero d’informazioni sulle regole tecniche (switec), Burglistrasse 29,
+8400 Winterthur o sul sito www.snv.ch.
+ISO 4037-1, edizione: 1996-12
+Radiazioni X e radiazioni gamma di riferimento per tarare dosimetri e rivelatori di rateo
+di dose e per determinare la loro risposta in funzione dell’energia – Parte 1:
+Caratteristiche delle radiazioni e metodi di produzione.
+ISO 4037-2, edizione: 1997-12
+Radiazioni X e radiazioni gamma di riferimento per tarare dosimetri e rivelatori di rateo
+di dose e per determinare la loro risposta in funzione dell’energia – Parte 2: Dosimetria
+per la radioprotezione nei settori energetici compresi tra 8 keV e 1,3 MeV, e tra 4 MeV e
+9 MeV.
+ISO 4037-3, edizione: 1999-06
+Radiazioni X e radiazioni gamma di riferimento per tarare dosimetri e rivelatori di rateo
+di dose e per determinare la loro risposta in funzione dell’energia – Parte 3: Taratura di
+dosimetri di zona (o di ambiente) e di dosimetri individuali e misura della loro risposta in
+funzione dell’energia e dell’angolo di incidenza.
+ISO 4037-4, edizione: 2004-10
+Radiazioni X e radiazioni gamma di riferimento per tarare dosimetri e rivelatori di rateo
+di dose e per determinare la loro risposta in funzione dell’energia – Parte 4: Taratura di
+dosimetri di zona (o di ambiente) e di dosimetri individuali in fasci di radiazione di
+riferimento X di debole energia.
+ISO 8529-1, edizione: 2001-02
+Fasci di radiazione di neutroni di riferimento - Parte 1: Caratteristiche e metodi di
+produzione.
+ISO 8529-2, edizione: 2000-08
+Fasci di radiazione di neutroni di riferimento – Parte 2: Basi per tarare apparecchi di
+misura per la radioprotezione in relazione alle grandezze di misura fondamentali che
+
+9
+
+10
+
+7
+
+814.501.43
 Art. 28
+
+Radioprotezione
 
 Condizioni per la verifica della dipendenza energetica
 
 La dipendenza energetica deve essere verificata irradiando il fantoccio perpendicolarmente secondo l’articolo 23 ad un valore di riferimento della grandezza di misura
 operazionale tra 2 e 10 mSv.
-
-6
-
-Ordinanza sulla dosimetria
-
 Art. 29
-
-814.501.43
 
 Condizioni per la verifica della dipendenza angolare
 
@@ -438,10 +529,28 @@ Sorveglianza dell’incorporazione
 accumulata nel corpo o dell’attività da esso espulsa.
 2 Il metodo di misura deve adempire i requisiti di cui all’appendice 10.
 3 Se all’autorità di omologazione è apportata la prova che un altro metodo di misura
+
 o un altro intervallo di sorveglianza sono equivalenti o migliori rispetto a quelli
 menzionati nell’appendice 10, sono ammesse variazioni alle misure di incorporazione di cui all’articolo 33 capoverso 1 lettera b.
 
+11
+
+8
+
+caratterizzano il fascio di radiazione.
+ISO 8529-3, edizione: 1998-11
+Fasci di radiazione di neutroni di riferimento – Parte 3: Taratura di dosimetri di zona (o di
+ambiente) e di dosimetri individuali e misura della loro risposta in funzione dell’energia
+dei neutroni e dell’angolo di incidenza.
+ISO 6980, edizione: 1996-10
+Radiazioni beta di riferimento per tarare dosimetri e rivelatori di rateo di dose e per
+determinare la loro risposta in funzione dell’energia.
+
+Ordinanza sulla dosimetria
+
 Art. 33
+
+814.501.43
 
 Procedura di misura
 
@@ -461,27 +570,22 @@ dose.
 3 Se il risultato di una misura di sondaggio è superiore alla soglia di misura specifica
 
 del nuclide secondo l’appendice 10, deve essere eseguita una misura di incorporazione.
-
-7
-
-814.501.43
-
 Art. 34
-
-Radioprotezione
 
 Intervalli della sorveglianza
 
 1 Gli intervalli della sorveglianza per determinati nuclidi sono fissati nell’appendice
 
 10.
-2 Per i nuclidi che non sono contenuti nell’appendice 10 gli intervalli di sorveglianza devono essere scelti in modo che un’incorporazione avvenuta effettivamente
+2 Per i nuclidi che non sono contenuti nell’appendice 10 gli intervalli di sorveglianza
+
+devono essere scelti in modo che un’incorporazione avvenuta effettivamente
 all’inizio o al termine dell’intervallo, per quanto possibile, non sia sottovalutata o
 sopravvalutata di un fattore superiore a 3.
 3 Per quanto concerne sostanze radioattive con tempo di dimezzamento molto breve
+
 (< 1 giorno), la sorveglianza dell’incorporazione avviene mediante frequenti misure
 di sondaggio, per esempio ogni giorno lavorativo.
-
 Art. 35
 
 Miscele di nuclidi
@@ -490,8 +594,8 @@ Miscele di nuclidi
 
 può limitare la misura dell’incorporazione a un nuclide guida.
 2 La determinazione della dose sulla base della misura del nuclide guida sottoposto a
-sorveglianza deve essere documentata.
 
+sorveglianza deve essere documentata.
 Art. 36
 
 Misura della concentrazione di attività nell’aria respirabile
@@ -502,8 +606,15 @@ Art. 37
 
 Nuclidi speciali
 
-Se per determinati nuclidi non ci sono servizi di misura di incorporazione omologati, le autorità di sorveglianza decidono a quali servizi affidare l’esecuzione dei
-relativi esami e quali procedure devono essere seguite (frequenza e metodo di misura).
+Se per determinati nuclidi non ci sono servizi di misura di incorporazione omologati,
+le autorità di sorveglianza decidono a quali servizi affidare l’esecuzione dei relativi
+esami e quali procedure devono essere seguite (frequenza e metodo di misura).
+
+9
+
+814.501.43
+
+Radioprotezione
 
 Sezione 2:
 Requisiti minimi per i servizi di misura di sondaggio e condizioni
@@ -517,31 +628,23 @@ Misure di sondaggio
 glianza di caso in caso. Essi includono i requisiti minimi relativi a misura, calibrazione e riconducibilità nonché alla garanzia di qualità.
 2 I risultati delle misure di sondaggio devono essere registrati.
 
-8
-
-Ordinanza sulla dosimetria
-
 Art. 39
-
-814.501.43
 
 Omologazione dei servizi di misura di incorporazione
 
-1 L’omologazione di un servizio di misura di incorporazione di cui agli articoli da
+1 L’omologazione di un servizio di misura di incorporazione di cui agli articoli da 45
 
-45 a 47 ORaP avviene per nuclidi definiti.
+a 47 ORaP avviene per nuclidi definiti.
 2 Nell’analisi dell’escreto, le attività misurate, rispettivamente le concentrazioni di
 attività tra 10 e 100 volte il valore della soglia di misura di cui all’appendice 10,
 possono essere determinate con una deviazione massima dal valore di riferimento
 del 20 percento.
-3 Per le misure dirette, l’attività in un fantoccio approvato dalle autorità di omologa-
-
-zione deve poter essere determinata per attività il cui valore si situa tra la soglia di
+3 Per le misure dirette, l’attività in un fantoccio approvato dalle autorità di omologazione deve poter essere determinata per attività il cui valore si situa tra la soglia di
 misura, di cui all’appendice 10, e 100 volte il suo valore. Il valore di misura in questo ambito non può divergere di più del 20 per cento dal valore di riferimento.
 4 I sistemi di misura devono corrispondere allo stato della tecnica ed essere ricondu-
 
-cibili allo standard di attività riconosciuto dall’Ufficio federale di metrologia
-(UFMET).
+cibili allo standard di attività riconosciuto dall’Istituto federale di metrologia
+(METAS)12.
 
 Sezione 3: Modelli standard per i calcoli
 Art. 40
@@ -554,11 +657,28 @@ ce 9.
 2 I dati specifici relativi ai nuclidi da utilizzare per i calcoli sono menzionati nel-
 
 l’appendice 10.
-3 Per il calcolo della dose nell’esercizio di routine si assume che il momento dell’incorporazione si situi a metà dell’intervallo di sorveglianza. Se si conosce il momento di incorporazione se ne tiene conto al momento del calcolo.
-4 Se è dimostrato che il materiale radioattivo nella forma impiegata presenta un me-
+3 Per
 
-tabolismo nel corpo che deroga dal modello standard, con l’accordo dell’autorità di
-omologazione va utilizzato un modello che descriva meglio il caso in questione.
+il calcolo della dose nell’esercizio di routine si assume che il momento
+dell’incorporazione si situi a metà dell’intervallo di sorveglianza. Se si conosce il
+momento di incorporazione se ne tiene conto al momento del calcolo.
+
+12
+
+10
+
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
+dal 1° gen. 2013.
+
+Ordinanza sulla dosimetria
+
+814.501.43
+
+4 Se è dimostrato che il materiale radioattivo nella forma impiegata presenta un
+
+metabolismo nel corpo che deroga dal modello standard, con l’accordo dell’autorità
+di omologazione va utilizzato un modello che descriva meglio il caso in questione.
 
 Capitolo 4: Disposizioni finali
 Art. 41
@@ -575,7 +695,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2000.
 
-9
+11
 
 814.501.43
 
@@ -585,7 +705,6 @@ Appendice 1
 (art. 2)
 
 Definizioni
-
 Incorporazione cronica
 Assorbimento cronico nell’organismo umano per ingestione, inalazione o penetrazione percutanea di sostanze radioattive.
 Fading
@@ -609,38 +728,47 @@ Nuclide rappresentativo di una miscela di nuclidi per quanto riguarda la determi
 Tempo di dimezzamento effettivo
 Il tempo di dimezzamento effettivo è calcolato a partire dal tempo di dimezzamento
 biologico e da quello fisico di un radionuclide secondo la relazione:
-T½ eff =
+T½ eff 
 
-10
+12
 
-T½ biol ⋅ T½ fisico
-T½ biol + T½ fisico
+T½ biol  T½ fisico
+T½ biol  T½ fisico
 
 814.501.43
 
 Ordinanza sulla dosimetria
 
-Appendice 2
+Appendice 213
 (art. 18)
 
 Limiti di confidenza
-per H t ≤ H 0 :
+per
 
-0 ≤ H m ≤ 2H 0
+Ht  H0
 
-per H t > H 0 :
+:
 
-
-
-1 
+0  H m  2H 0
+
+per
+
+Ht  H0
+
+:
+
+
+
+2H 0 
 H0
-2H 0 
-1 −
- ≤ H m / H t ≤ 1.5 1 +
-
-H 0 + H t 
-1.5 
- 2H 0 + H t 
+1 
+
+  H m / H t  1.5 1 
+1 
+1.5 
+H 0  H t 
+2 H 0  H t 
+
 
 Ht
 
@@ -652,7 +780,7 @@ Hm
 
 H0
 
-è la dose minima che deve essere misurabile (cfr. appendici 3-7)
+è la dose minima che deve essere misurabile (cfr. appendici 3 e 6)
 2
 
 1
@@ -698,7 +826,12 @@ Ht / H0
 
 Ht / H0
 
-11
+13
+
+Aggiornata giusta il n. II cpv. 1 dell’O del DFI e del DATEC del 7 nov. 2007, in vigore
+dal 1° gen. 2008 (RU 2007 5699).
+
+13
 
 814.501.43
 
@@ -733,22 +866,22 @@ e.
 
 Dipendenza energetica
 Per radiazione fotonica compresa tra 20 keV e 5 MeV
-0,7 ≤
+0,7 
 
 Hm
-≤ 1,3
+ 1,3
 Ht
 
 per Hp(10)
 
 Per radiazione fotonica compresa tra 10 keV e 300 keV; fino a 5 MeV in
 condizioni di equilibrio degli elettroni secondari
-0,7 ≤
+0,7 
 
-12
+14
 
 Hm
-≤ 1,3
+ 1,3
 Ht
 
 per Hp(0,07)
@@ -756,23 +889,22 @@ per Hp(0,07)
 f.
 
 Dipendenza direzionale
-< 20%
+< 20 %
 fino a 60° per energie > 60 keV
 
 g.
 
 Riproducibilità
-Deviazione standard s ≤ 10%
+Deviazione standard s  10% per Hp(10) e Hp(0,07)
 
 h.
 
 Fading
-Effetto < 10%/mese
+Effetto < 10 %/mese
 
 Ordinanza sulla dosimetria
 
 814.501.43
-
 Appendice 4
 (art. 19 e 21 cpv. 3)
 
@@ -801,32 +933,32 @@ e.
 
 Dipendenza energetica
 Per la radiazione beta del Tallio-204 o del Kripton-85:
-0,1 ≤
+0,1 
 
 Hm
-≤ 2,0
+ 2,0
 Ht
 
 Nel caso in cui il sistema è calibrato mediante radiazione fotonica, si applica
 la condizione aggiuntiva seguente per la radiazione beta dello Stronzio-90/
 Ittrio-90:
-0,5 ≤
+0,5 
 
 Hm
-≤ 2,0
+ 2,0
 Ht
 
 f.
 
 Riproducibilità
-Deviazione standard s ≤ 10% per Hp(10) e Hp(0,07)
+Deviazione standard s  10%
 
 g.
 
 Fading
-Effetto < 10%/mese
+Effetto < 10 %/mese
 
-13
+15
 
 814.501.43
 
@@ -854,30 +986,30 @@ H0 fino a 5 Sv
 d.
 
 Linearità
-Deviazione < 30% tra 1 mSv e 5 Sv
+Deviazione < 30 % tra 1 mSv e 5 Sv
 
 e.
 
 Dipendenza energetica
-0,3 ≤
+0,3 
 
 Hm
-≤ 3,0
+ 3,0
 Ht
 
 per gli spettri di radiazione per i quali è utilizzato il dosimetro.
 
-14
+16
 
 f.
 
 Riproducibilità
-Deviazione standard s ≤ 50%
+Deviazione standard s  50%
 
 g.
 
 Fading
-Effetto < 30%/mese
+Effetto < 30 %/mese
 
 814.501.43
 
@@ -905,36 +1037,36 @@ H0 fino a 5 Sv
 d.
 
 Linearità
-Deviazione < 15% tra [1 mSv e 5 Sv]
+Deviazione < 15 % tra 1 mSv e 5 Sv
 
 e.
 
 Dipendenza energetica
 Per fotoni di energia compresa tra 10 keV e 300 keV; fino a 1,5 MeV in
 condizioni di equilibrio degli elettroni secondari
-0,5 ≤
+0,5 
 
 Hm
-≤ 2,0
+ 2,0
 Ht
 
 f.
 
 Dipendenza direzionale
-< 20%
+< 20 %
 fino a 60° per energie > 60 keV
 
 g.
 
 Riproducibilità
-Deviazione standard s ≤ 15%
+Deviazione standard s  15%
 
 h.
 
 Fading
-Effetto < 10%/mese
+Effetto < 10 %/mese
 
-15
+17
 
 814.501.43
 
@@ -968,25 +1100,26 @@ e.
 
 Dipendenza energetica
 Per la radiazione beta del Tallio-204 o del Kripton-85:
-0,1 ≤
+0,1 
 
 Hm
-≤ 2,0
+ 2,0
 Ht
 
-Nel caso in cui il sistema sia calibrato mediante radiazione fotonica, si applica la condizione aggiuntiva seguente per la radiazione beta dello Stronzio-90/ Ittrio-90:
-0,5 ≤
+Nel caso in cui il sistema sia calibrato mediante radiazione fotonica, si
+applica la condizione aggiuntiva seguente per la radiazione beta dello Stronzio-90/ Ittrio-90:
+0,5 
 
-16
+18
 
 Hm
-≤ 2,0
+ 2,0
 Ht
 
 f.
 
 Riproducibilità
-Deviazione standard s ≤ 15%
+Deviazione standard s  15%
 
 g.
 
@@ -997,11 +1130,12 @@ Effetto < 10%/mese
 
 Ordinanza sulla dosimetria
 
-Appendice 8
+Appendice 814
 (art. 24 e 27)
 
 Coefficienti di conversione
 a. Coefficienti di conversione per fotoni
+
 Coefficienti di conversione da kerma in aria a dose profonda individuale Hp(10) e a
 dose superficiale individuale Hp(0,07) applicabili ad un dosimetro individuale posizionato su un fantoccio a forma di parallelepipedo (art. 23)
 Qualità/
@@ -1012,25 +1146,25 @@ media
 (keV)
 
 Coefficienti di conversione (Sv/Gy)
-hp(10; α) per un angolo α di
+hp(10; ) per un angolo  di
 0°
 
-N - 15
-N - 20
-N - 25
-N - 30
-N - 40
-N - 60
-Am - 241
-N - 80
-N - 100
-N - 120
-N - 150
-N - 200
-N - 250
-N - 300
-Cs - 137
-Co - 60
+N-15
+N-20
+N-25
+N-30
+N-40
+N-60
+Am-241
+N-80
+N-100
+N-120
+N-150
+N-200
+N-250
+N-300
+Cs-137
+Co-60
 Ti (Target)
 
 12
@@ -1121,7 +1255,7 @@ Ti (Target)
 1,16
 1,11
 
-hp(0,07; α) per un angolo α di
+hp(0,07; ) per un angolo  di
 60°
 
 0°
@@ -1240,7 +1374,12 @@ hp(0,07; α) per un angolo α di
 1,14
 1,11
 
-Bibliografia: ICRP 74, ISO 4037-3.
+Bibliografia: ICRP 741, ISO 4037-32.
+1
+2
+
+International Commission on Radiological Protection, www.icrp.org
+International Organization for Standardization, www.iso.org
 
 Coefficienti di conversione da kerma in aria a dose individuale in superficie
 Hp(0,07) applicabili ad un dosimetro per estremità posizionato su un fantoccio a
@@ -1251,21 +1390,16 @@ Energia media (keV)
 
 Coefficienti di conversione hp(0,07) (Sv/Gy)
 
-N - 15
-N - 20
-N - 25
-N - 30
-N - 40
-N - 60
-Am - 241
-N - 80
-N - 100
-N - 120
-N - 150
-N - 200
-N - 250
-N - 300
-Cs - 137
+N-15
+N-20
+N-25
+N-30
+N-40
+N-60
+Am-241
+N-80
+N-100
+N-120
 
 12
 16
@@ -1277,11 +1411,6 @@ Cs - 137
 65
 83
 100
-118
-164
-208
-250
-662
 
 0,95
 0,98
@@ -1293,6 +1422,36 @@ Cs - 137
 1,15
 1,17
 1,17
+
+14
+
+Aggiornata giusta il n. II cpv. 1 dell’O del DFI e del DATEC del 7 nov. 2007, in vigore
+dal 1° gen. 2008 (RU 2007 5699).
+
+19
+
+814.501.43
+
+Radioprotezione
+
+Qualità
+
+Energia media (keV)
+
+Coefficienti di conversione hp(0,07) (Sv/Gy)
+
+N-150
+N-200
+N-250
+N-300
+Cs-137
+
+118
+164
+208
+250
+662
+
 1,17
 1,16
 1,15
@@ -1301,42 +1460,13 @@ Cs - 137
 
 Bibliografia: ISO 4037-3, Grosswendt, Radiat. Prot. Dosim. 59 (1995), 165-179.
 
-17
-
-814.501.43
-
-Radioprotezione
-
 b. Coefficienti di conversione per neutroni
-Coefficienti di conversione hpΦ(10; α) da fluenza neutronica Φ a dose profonda
+Coefficienti di conversione hp(10; ) da fluenza neutronica  a dose profonda
 individuale Hp(10) applicabile a un dosimetro individuale posizionato su un fantoccio a forma di parallelepipedo (art. 23)
 Sorgente di neutroni/
 Energia dei neutroni (MeV)
 
-252Cf (D O-moderato)
-2
-252Cf
-241Am-Be (α,n)
-
-Neutroni termici
-0,024
-0,144
-0,250
-0,57
-1,2
-2,5
-2,8
-3,2
-5,0
-14,8
-19,0
-30
-50
-75
-100
-Bibliografia: ISO 8529-3, ICRP 74.
-
-hpΦ(10; α) in pSv.cm2 per un angolo α di
+hp(10; ) in pSv.cm2 per un angolo  di
 0°
 
 15°
@@ -1347,26 +1477,13 @@ hpΦ(10; α) in pSv.cm2 per un angolo α di
 
 60°
 
+252Cf (D2O-moderato)
+252Cf
+241Am-Be (, n)
+
 110
 400
 411
-
-109
-397
-409
-
-109
-409
-424
-
-102
-389
-415
-
-87,4
-346
-383
-
 11,4
 20,2
 134
@@ -1384,6 +1501,9 @@ hpΦ(10; α) in pSv.cm2 per un angolo α di
 330
 285
 
+109
+397
+409
 10,6
 19,9
 131
@@ -1401,6 +1521,9 @@ hpΦ(10; α) in pSv.cm2 per un angolo α di
 330
 285
 
+109
+409
+424
 9,11
 17,2
 121
@@ -1418,6 +1541,9 @@ hpΦ(10; α) in pSv.cm2 per un angolo α di
 330
 285
 
+102
+389
+415
 6,61
 13,6
 102
@@ -1435,6 +1561,9 @@ hpΦ(10; α) in pSv.cm2 per un angolo α di
 330
 285
 
+87,4
+346
+383
 4,04
 7,85
 69,9
@@ -1452,11 +1581,30 @@ hpΦ(10; α) in pSv.cm2 per un angolo α di
 330
 285
 
-Spiegazione:
-I valori superiori a 30 MeV devono essere considerati come identici ai coefficienti
-di conversione per la determinazione di H*(10).
+Neutroni termici
+0,024
+0,144
+0,250
+0,57
+1,2
+2,5
+2,8
+3,2
+5,0
+14,8
+19,0
+30
+50
+75
+100
 
-18
+Bibliografia: ISO 8529-3, ICRP 74.
+
+Spiegazione:
+I valori superiori a 30 MeV devono essere considerati come identici ai coefficienti di
+conversione per la determinazione di H*(10).
+
+20
 
 814.501.43
 
@@ -1465,7 +1613,7 @@ Ordinanza sulla dosimetria
 c. Coefficienti di conversione per elettroni
 Energia (MeV)
 
-Coefficiente di conversione Hp(0,07)/Φ (nSv.cm2)
+Coefficiente di conversione Hp(0,07)/ (nSv.cm2)
 
 0,10
 0,15
@@ -1516,13 +1664,13 @@ Promezio-147
 
 Bibliografia: comunicazione NPL.
 
-19
+21
 
 814.501.43
 
 Radioprotezione
 
-Appendice 9
+Appendice 915
 (art. 40)
 
 Interpretazione di una misura di incorporazione
@@ -1530,19 +1678,20 @@ Per l’interpretazione in situazioni normali, si suppone che l’incorporazione
 ad inalazione. La dose efficace impegnata E50, grandezza dosimetrica operazionale
 in caso di incorporazione, si ottiene moltiplicando l’attività incorporata I per grandezza di apprezzamento einal (cfr. ORaP, appendice 3):
 (1)
-E 50 = einal ⋅ I
 La frazione di attività che si trova al tempo t dopo incorporazione per inalazione, in
 un organo o escreto, è data dalla funzione m(t):
-M (t ) = I ⋅ m (t )
+E 50  einal  I
+
+M (t )  I  m(t )
 (2)
 dove M(t) è l’attività nell’organo o escreto (valore misurato). La dose efficace impegnata E50 si ottiene così da M(t):
-E 50 = einal ⋅ I = einal
+E 50  einal  I  einal
 
 e
 M (t )
-= M (t ) ⋅ inal
-m (t )
-m( t )
+ M (t )  inal
+m(t )
+m(t )
 
 (3)
 
@@ -1551,54 +1700,58 @@ della misura, la dose efficace impegnata E50 si calcola partendo da M(t) con la 
 Al momento del controllo di routine, si presuppone che l’incorporazione abbia avuto
 luogo a metà dell’intervallo T tra 2 misure (cosicché t = T/2). La dose efficace impegnata E50 si ottiene dalla grandezza di misura M e dai valori tabulati di einal/m(t)
 nonché dalla seguente relazione:
-E 50 = einal ⋅
+E 50  einal 
 
 e
 M (t )
-= M (t ) ⋅ inal
+ M (t )  inal
 m(T / 2)
 m(T / 2)
 
 (4)
 
 Qualora si abbia un’incorporazione nettamente superiore al limite di rivelazione e il
-tempo di dimezzamento è paragonabile o superiore ad un intervallo di sorveglianza,
-tale incorporazione avrà un’incidenza sulle misure successive. In tal caso dovrà essere calcolato e sottratto il contributo delle incorporazioni precedenti la misura in
-corso. Tale correzione si calcola per estrapolazione dell’incorporazione precedente
-Ia al momento della nuova misura, mediante il fattore m(∆t). ∆t è l’intervallo di
-tempo tra il momento (presunto) dell’incorporazione precedente e quello della
-nuova misura. Il contributo Mn alla nuova misura M(t), proveniente dalla nuova incorporazione si calcola dal valore Ma della misura precedente come segue:
-M n (t ) = M (t ) − I a ⋅ m( ∆t ) = M (t ) −
+tempo di dimezzamento sia paragonabile o superiore ad un intervallo di sorveglianza, tale incorporazione avrà un’incidenza sulle misure successive. In tal caso dovrà
+essere calcolato e sottratto il contributo delle incorporazioni precedenti la misura in
+corso. Tale correzione è calcolata per estrapolazione dell’incorporazione precedente
+Ia al momento della nuova misura, mediante il fattore m(Δt). Δt è l’intervallo di
+tempo tra il momento (presunto) dell’incorporazione precedente e quello della nuova
+misura. Il contributo Mn alla nuova misura M(t), proveniente dalla nuova incorporazione è calcolato mediante il valore Ma della misura precedente come segue:
+M n (t )  M (t )  I a  m( t )  M (t ) 
+
+15
+
+22
 
 Ma
-⋅ m ( ∆t )
+ m( t )
 m(T / 2)
 
 (5)
 
+Aggiornata giusta il n. II cpv. 1 dell’O del DFI e del DATEC del 7 nov. 2007, in vigore
+dal 1° gen. 2008 (RU 2007 5699).
+
+814.501.43
+
+Ordinanza sulla dosimetria
 n
 
 La dose efficace impegnata E50 data dalla nuova incorporazione si calcola mediante la formula (4) come segue:
 n
+ M n (t ) 
 E 50
-= M n (t ) ⋅
-
-20
 
 einal
 e
 e
-m ( ∆t )
-= M (t ) ⋅ inal − M a ⋅ inal ⋅
+m( t )
+ M (t )  inal  M a  inal 
 m(T / 2)
 m(T / 2)
 m(T / 2) m(T / 2)
 
 (6)
-
-Ordinanza sulla dosimetria
-
-814.501.43
 
 a
 o mediante la dose efficace impegnata E50
@@ -1606,17 +1759,17 @@ dovuta all’incorporazione precedente:
 
 n
 E 50
-= M (t ) ⋅
+ M (t ) 
 
 einal
 e
-m ( ∆t )
+m( t )
 a
 a
-− E 50
-⋅
-= M (t ) ⋅ inal − E 50
-⋅ k ( ∆t )
+ E 50
+
+ M (t )  inal  E 50
+ k ( t )
 m(T / 2)
 m(T / 2)
 m(T / 2)
@@ -1624,27 +1777,25 @@ m(T / 2)
 (7)
 
 Nel caso di controlli di routine, i fattori di correzione
-k ( ∆t ) = m( ∆t ) / m(T / 2)
+k ( t )  m( t ) / m(T / 2)
 
 (8)
 
-possono essere calcolati dai valori di m(t). Il lasso di tempo ∆t è pari a (n+1/2)T,
+possono essere calcolati dai valori di m(t). Il lasso di tempo Δt è pari a (n+1/2)T,
 dove n è il numero degli intervalli che separano il momento dell’incorporazione da
-quello della misura. I valori m(t) si trovano nella pubblicazione 78 dell’ICRP, sotto
-forma di tabelle e grafici. Nel caso in cui si usino i valori k(∆t) questi vengono dati
+quello della misura. I valori m(t) si trovano nella pubblicazione 78 dell’ICRP, sottoforma di tabelle e grafici. Nel caso in cui Δt = 3.T/2 i valori k(Δt) figurano
 nell’appendice 10. In pratica si terrà conto di tali correzioni solo se esse risultano
 superiori del 10 per cento rispetto alla dose ottenuta.
-Nelle situazioni pratiche in cui si può assumere che l’incorporazione è cronica (ad
-esempio nel caso del Tritio o dello Iodio-125), si utilizzeranno i fattori previsti per
-questo caso dati nell’allegato 10.
+Nelle situazioni pratiche in cui si può supporre che l’incorporazione è cronica (p. es.
+H3, I-125), si utilizzeranno i fattori previsti per questo caso dati nell’appendice 10.
 
-21
+23
 
 814.501.43
 
 Radioprotezione
 
-Appendice 10
+Appendice 1016
 (art. 32, 33, 34, 39 e 40)
 
 Schede caratteristiche specifiche dei radionuclidi
@@ -1653,130 +1804,130 @@ Elenco dei radionuclidi:
 pagina
 
 1. H-3 sotto forma di acqua tritiata HTO
+2. C-11
+3. C-14
+4. O-15
+5. F-18
+6. P-32
+7. P-33
+8. S-35
+9. Ca-45
+10. Cr-51
+11. Fe-59
+12. Co-57
+13. Co-58
+14. Co-60
+15. Zn-65
+16. Ga-67
+17. Ga-68
+18. Sr-85
+19. Sr-89
+20. Sr-90
+21. Y-90
+22. Tc-99m
+23. In-111
+24. I-123
+25. I-124
+26. I-125
+27. I-131
+28. Cs-134
+29. Cs-137
+30. Sm-153
+31. Er-169
 
-23
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
 
-2. C-14
+16
 
 24
 
-3. P-32
-
-25
-
-4. P-33
-
-25
-
-5. S-35
-
-27
-
-6. Ca-45
-
-28
-
-7. Cr-51
-
-29
-
-8. Fe-59
-
-30
-
-9. Co-58
-
-31
-
-10. Co-60
-
-32
-
-11. Sr-85
-
-33
-
-12. Sr-89
-
-34
-
-13. Sr-90
-
-35
-
-14. Tc-99m
-
-36
-
-15. I-123
-
-37
-
-16. I-125
-
-38
-
-17. I-131
-
-39
-
-18. Cs-134
-
-40
-
-19. Cs-137
-
-41
-
-20. Th-232
-
-42
-
-21. U-235
-
-43
-
-22. U-238
-
-44
-
-23. Np-237
-
-45
-
-24. Pu-239
-
-46
-
-25. Am-241
-
-47
-
-22
+Nuovo testo giusta il n. II cpv. 2 dell’O del DFI e del DATEC del 7 nov. 2007, in vigore
+dal 1° gen. 2008 (RU 2007 5699).
 
 814.501.43
 
 Ordinanza sulla dosimetria
 
+Elenco dei radionuclidi:
+
+pagina
+
+32. Lu-177
+33. Re-186
+34. Re-188
+35. Tl-201
+36. Ra-226
+37. Th-232
+38. U-235
+39. U-238
+40. Np-237
+41. Pu-239
+42. Am-241
+
+56
+57
+58
+59
+60
+61
+62
+63
+64
+65
+66
+
+25
+
+814.501.43
+
+Radioprotezione
+
 1. H-3 sotto forma di acqua tritiata HTO
 1. Metabolismo
 Il tritio, sotto forma di idrossido (acqua tritiata), può essere incorporato per inalazione,
-ingestione o assorbimento percutaneo. Il 97% del tritio si ricombina velocemente con
+ingestione o assorbimento percutaneo. Il 97 % del tritio si ricombina velocemente con
 l’acqua corporea e viene eliminato, principalmente sotto forma di urina, con un tempo di
-dimezzamento di 10 giorni. Il rimanente 3% si fissa a livello organico e viene eliminato
-con un tempo di dimezzamento di 40 giorni. Per questo motivo l’irradiazione in pratica è
-proporzionale alla concentrazione di tritio nelle urine. I lavoratori che manipolano vernici
-luminescenti, delle lancette o dei quadranti luminosi degli orologi, sono esposti ad una
-incorporazione cronica di tritio. In questo caso si stabilisce nei liquidi corporei e quindi
-nelle urine un regime di equilibrio e la dose deve essere calcolata mediante un modello di
-incorporazione cronica.
+dimezzamento di 10 giorni. Il rimanente 3 % si fissa a livello organico e viene eliminato con
+un tempo di dimezzamento di 40 giorni. Per questo motivo l’irradiazione in pratica è proporzionale alla concentrazione di tritio nelle urine. I lavoratori che manipolano vernici luminescenti, delle lancette o dei quadranti luminosi degli orologi, sono esposti ad una incorporazione cronica di tritio. In questo caso si stabilisce nei liquidi corporei e quindi nelle urine un
+regime di equilibrio e la dose deve essere calcolata mediante un modello di incorporazione
+cronica.
 2. Metodi di misura
 Misura di sondaggio
 Misura diretta di un campione di urina mediante contatore a scintillazione liquida.
-Soglia di misura: 42' 000 Bq/l
+Soglia di misura: 42 000 Bq/l
 Misura d’incorporazione
-Misura della concentrazione di Tritio delle urine Cu, mediante contatore a scintillazione
-liquida, in Bq/l.
+Misura della concentrazione Cu di H-3 nelle urine, in Bq/l mediante contatore a scintillazione
+liquida.
 3. Intervalli di sorveglianza T e lasso di tempo t tra l’evento e la prima misura
 Tsondaggio:
 
@@ -1790,31 +1941,30 @@ tevento:
 
 1 giorno
 
-4. Interpretazione in caso di incorporazione unica
+4. Correzione in caso di incorporazione antecedente
 E50 =
-
-Cu . {einal/m(t)}
-
 E50:
 Cu:
-einal:
+einh:
 m(t):
 t:
 
+Cu.{einh/m(t)}
 Dose efficace impegnata in 50 anni in Sv
 Risultato della misura in Bq/l
 Fattore di dose in Sv/Bq
-Frazione escreta nelle urine giornalmente (=1.4 l) in l-1
-Lasso di tempo, in giorni, tra la misura e l’incorporazione
+Frazione escreta nelle urine giornalmente (=1,4 l) in l-1
+Lasso di tempo, in giorni, tra la misura e
+l’incorporazione.
 Se il momento di incorporazione è sconosciuto,
-si assume: t = T/2
+si assume t = T/2
 Intervallo di sorveglianza T = 30 giorni
 
 t
 [giorni]
 
-einal /m(t)
-[Sv⋅l/Bq]
+einh/m(t)
+[Sv·l/Bq]
 
 1
 2
@@ -1841,27 +1991,61 @@ einal /m(t)
 13×10-9
 
 5. Interpretazione in caso di incorporazione cronica
-Intervallo di sorveglianza T = 30 giorni:
+Intervallo di sorveglianza T = 30 giorni: E50 = Cu 1,4.10-9 (Sv per intervallo di sorveglianza)
 
-E50 = Cu.1,4.10-9 (Sv per intervallo di misura)
+26
 
-23
+814.501.43
+
+Ordinanza sulla dosimetria
+
+2. C-11
+1. Metabolismo
+A causa della sua breve durata di vita (tempo di dimezzamento 20,38 min), prima di essere
+eliminato questo nuclide decade in gran parte completamente nel corpo. Il Carbonio-11
+inalato o ingerito causa inoltre il contributo di dose più elevato nei polmoni (inalazione) o
+nel tratto gastro-intestinale (ingestione).
+2. Metodi di misura
+Misura di sondaggio (obbligatoria)
+Misura diretta della radiazione mediante un rivelatore di rateo di dose a livello dello stomaco/dell’addome almeno ogni 4 ore.
+Soglia di misura: 0,1 Sv/h a livello dello stomaco
+Misura d’incorporazione
+A causa del breve tempo di dimezzamento fisico, una misura di incorporazione non è possibile.
+3. Intervalli di sorveglianza T e lasso di tempo t tra l’evento e la prima misura
+Tsondaggio:
+
+4 ore
+
+Tmisura:
+
+–
+
+tevento: immediatamente
+
+4. Interpretazione
+Se la soglia di misura è superata, occorre che un perito, d’intesa con l’autorità di sorveglianza, verifichi e interpreti i dati per determinare la dose efficace impegnata E50.
+
+27
 
 814.501.43
 
 Radioprotezione
 
-2. C-14
+3. C-14
 1. Metabolismo
-Il modello standard è stato sviluppato per composti del carbonio che vengono metabolizzati o utilizzati come sorgente energetica (carbonio alimentare). Si assume che tali composti, in caso di inalazione, siano assorbiti al 100% dall’organismo e che si ripartiscano
-uniformemente nel corpo attraverso il sistema circolatorio. Essi vengono in seguito eliminati attraverso le urine in misura pari all’1,7% con un tempo di dimezzamento biologico di 40 giorni. Molti dei composti organici marcati con Carbonio-14 non sono assorbiti dall’organismo e sono eliminati, principalmente per via urinaria, con tempi di dimezzamento biologici che possono essere dell’ordine di ore o di giorni.
+Il modello standard è stato sviluppato per composti del carbonio che vengono metabolizzati
+o utilizzati come sorgente energetica (carbonio alimentare). Si assume che tali composti, in
+caso di inalazione, siano assorbiti al 100 % dall’organismo e che si ripartiscano uniformemente nel corpo attraverso il sistema circolatorio. Essi vengono in seguito eliminati attraverso le urine in misura pari all’1,7 % con un tempo di dimezzamento biologico di 40 giorni.
+Molti dei composti organici marcati con Carbonio-14 non sono assorbiti dall’organismo e
+sono eliminati, principalmente per via urinaria, con tempi di dimezzamento biologici dell’ordine di ore o di giorni.
 2. Metodi di misura
-Misura di sondaggio (obbligatoria, tranne che per il Carbonio alimentare)
+Misura di sondaggio (obbligatoria, tranne che per il carbonio alimentare)
 Misura diretta di un campione di urina mediante contatore a scintillazione liquida.
-Soglia di misura: 200 Bq/l. Quando la soglia di misura viene superata si eseguono misure giornaliere. È obbligatoria una misura di incorporazione qualora la soglia di misura
-sia superata durante una settimana.
+Soglia di misura: 200 Bq/l.
+Quando la soglia di misura viene superata si eseguono misure giornaliere. È obbligatoria una
+misura di incorporazione qualora la soglia di misura sia superata durante una settimana.
 Misura d’incorporazione
-Misura della concentrazione Cu di Carbonio-14 in Bq/l nelle urine, mediante un contatore a scintillazione liquida.
+Misura della concentrazione Cu di C-14 nelle urine in Bq/l, mediante contatore a scintillazione liquida.
 3. Intervalli di sorveglianza T e lasso di tempo t tra l’evento e la prima misura
 Tsondaggio:
 
@@ -1875,29 +2059,34 @@ tevento:
 
 1 giorno
 
-4. Interpretazione senza tener conto di un’incorporazione antecedente
+4. Interpretazione senza tenere conto di un’incorporazione antecedente
 Se il periodo biologico è significativamente inferiore a 40 giorni, si procede ad un calcolo della
 dose specifica conformemente all’articolo 40 capoverso 4.
-t
-einal /m(t)
 E50 =
-Cu . {einal/m(t)}
-[giorni]
-[Sv⋅l/Bq]
+
+Cu.{einh/m(t)}
+
 E50:
 Cu:
-einal:
+einh:
 m(t):
 t:
 
 Dose efficace impegnata in 50 anni in Sv
 Risultato della misura in Bq/l
 Fattore di dose in Sv/Bq
-Frazione escreta nelle urine giornalmente (=1.4 l) in l-1
-Lasso di tempo in giorni tra la misura e l’incorporazione
-Se il momento dell’incorporazione è sconosciuto,
-si assume: t = T/2
+Frazione escreta nelle urine giornalmente (=1,4 l) in l-1
+Lasso di tempo, in giorni, tra la misura e
+l’incorporazione.
+Se il momento di incorporazione è sconosciuto,
+si assume t = T/2
 Intervallo di sorveglianza T = 30 giorni
+
+t
+[giorni]
+
+einh/m(t)
+[Sv·l/Bq]
 
 1
 2
@@ -1926,29 +2115,102 @@ Intervallo di sorveglianza T = 30 giorni
 5. Correzione in caso di incorporazione antecedente
 Intervallo di sorveglianza T = 30 giorni:
 
-24
+28
 
-a ⋅ 0,60
-E50 = Cu ⋅ 3,5 ⋅ 10 −6 − E50
+a  0,60
+E50  Cu  3,5  10 6  E50
 
 814.501.43
 
 Ordinanza sulla dosimetria
 
-3. P-32
+4. O-15
 1. Metabolismo
-Circa il 70% del fosfato inalato (classe di assorbimento M) viene rapidamente eliminato
-attraverso le vie respiratorie, il sistema digerente (frazione di riassorbimento f1=0,8) e le
-vie urinarie. Il fosfato che raggiunge la circolazione sanguigna viene riassorbito per il
-70% circa dai tessuti molli e dal tessuto osseo. La permanenza di questa frazione è determinata dal tempo di dimezzamento fisico e dall’eliminazione relativamente rapida dai
-tessuti molli per via urinaria (tempo di dimezzamento: 19 giorni).
+A causa della sua breve durata di vita (tempo di dimezzamento 122,2 s), l’Ossigeno-15
+incorporato decade nel corpo, prima di essere eliminato. L’Ossigeno-15 inalato o ingerito
+causa inoltre il più elevato contributo di dose nei polmoni (inalazione) o nel tratto gastrointestinale (ingestione). L’80 % dell’ossigeno inalato nei polmoni è subito espirato, senza essere
+assimilato; il resto va a finire in tutto il corpo attraverso la circolazione sanguigna.
+2. Metodi di misura
+Sorveglianza (obbligatoria)
+Sorveglianza continua del sistema di areazione. Allarme in caso di superamento di una
+concentrazione nell’aria di 4000 Bq/m3.
+Misura di sondaggio
+Misura diretta della radiazione mediante un rivelatore di rateo di dose a livello dello stomaco/dell’addome dopo ogni allarme della sorveglianza.
+Soglia di misura: 0,1 Sv/h a livello dello stomaco
+Misura d’incorporazione
+A causa del breve tempo di dimezzamento fisico, una misura d’incorporazione non è possibile.
+3. Intervalli di sorveglianza T e lasso di tempo t tra l’evento e la prima misura
+Tsondaggio:
+
+in caso di
+allarme
+
+Tmisura:
+
+–
+
+tevento:
+
+immediatamente
+
+4. Interpretazione
+Se la soglia di misura è superata, occorre che un perito, d’intesa con l’autorità di sorveglianza, verifichi e interpreti i dati per determinare la dose efficace impegnata E50.
+
+29
+
+814.501.43
+
+Radioprotezione
+
+5. F-18
+1. Metabolismo
+A causa della sua breve durata di vita (tempo di dimezzamento 109,77 min.), prima di essere
+eliminato questo nuclide decade in gran parte completamente nel corpo. Il Fluoro-18 inalato
+o ingerito causa inoltre il contributo di dose più elevato nei polmoni (inalazione) o nel tratto
+gastro-intestinale (ingestione).
+2. Metodi di misura
+Misura di sondaggio (obbligatoria)
+Misura diretta della radiazione mediante un rivelatore di rateo di dose a livello dello stomaco/dell’addome almeno ogni 4 ore.
+Soglia di misura: 0,1 Sv/h a livello dello stomaco.
+Misura d’incorporazione
+A causa del breve tempo di dimezzamento fisico, una misura d’incorporazione non è possibile.
+3. Intervalli di sorveglianza T e lasso di tempo t tra l’evento e la prima misura
+Tsondaggio:
+
+4 ore
+
+Tmisura:
+
+–
+
+tevento:
+
+immediatamente
+
+4. Interpretazione
+Se la soglia di misura è superata, occorre che un perito, d’intesa con l’autorità di sorveglianza, verifichi e interpreti i dati per determinare la dose efficace impegnata E50.
+
+30
+
+814.501.43
+
+Ordinanza sulla dosimetria
+
+6. P-32
+1. Metabolismo
+Circa il 70 % del fosfato inalato (classe di assorbimento M) viene rapidamente eliminato
+attraverso le vie respiratorie, l’apparato digerente (frazione di riassorbimento f1=0,8) e le vie
+urinarie. Il fosfato che raggiunge la circolazione sanguigna viene riassorbito per il 70 % circa
+dai tessuti molli e dal tessuto osseo. La permanenza di questa frazione è determinata dal
+tempo di dimezzamento fisico e dall’eliminazione relativamente rapida dai tessuti molli per
+via urinaria (tempo di dimezzamento: 19 giorni).
 2. Metodi di misura
 Misura di sondaggio
 Misura diretta di un campione di urina mediante contatore a scintillazione liquida.
 Soglia di misura: 200 Bq/l
 Misura d’incorporazione
-Misura della concentrazione Cu di Fosforo-32 nelle urine in Bq/l, mediante contatore a scintillazione liquida.
-3. Intervalli di sorveglianza T e lasso di tempo t fra l’evento e la prima misura
+Misura della concentrazione Cu di P-32 nelle urine in Bq/l mediante contatore a scintillazione liquida.
+3. Intervalli di sorveglianza T e lasso di tempo t tra l’evento e la prima misura
 Tsondaggio:
 
 30 giorni
@@ -1961,29 +2223,30 @@ tevento:
 
 2 giorni
 
-4. Interpretazione senza tener conto di un’incorporazione antecedente
+4. Interpretazione senza tenere conto di un’incorporazione antecedente
 E50 =
 E50:
 Cu:
-einal:
+einh:
 m(t):
 t:
 
-Cu . {einal/m(t)}
+Cu.{einh/m(t)}
 Dose efficace impegnata in 50 anni in Sv
 Risultato della misura in Bq/l
 Fattore di dose in Sv/Bq
-Frazione escreta nelle urine giornalmente (=1.4 l) in l-1
-Lasso di tempo in giorni tra la misura e l’incorporazione
+Frazione escreta nelle urine giornalmente (=1,4 l) in l-1
+Lasso di tempo, in giorni, tra la misura e
+l’incorporazione.
 Se il momento di incorporazione è sconosciuto,
-si assume t=T/2
+si assume t = T/2
 Intervallo di sorveglianza T = 30 giorni
 
 t
 [giorni]
 
-einal /m(t)
-[Sv⋅l/Bq]
+einh/m(t)
+[Sv·l/Bq]
 
 1
 2
@@ -2009,31 +2272,32 @@ einal /m(t)
 0,92×10-5
 3,1×10-5
 
-5. Correzione nel caso di incorporazione antecedente
+5. Correzione in caso di incorporazione antecedente
 Intervallo di sorveglianza T = 30 giorni:
 
-a ⋅ 0,09
-E50 = Cu ⋅ 2,7 ⋅ 10 −6 − E50
+a  0,09
+E50  Cu  2,7  10 6  E50
 
-25
+31
 
 814.501.43
 
 Radioprotezione
 
-4. P-33
+7. P-33
 1. Metabolismo
-Circa il 70% del fosfato inalato (classe di assorbimento M) viene rapidamente eliminato
-attraverso le vie respiratorie, il sistema digerente (frazione di riassorbimento f1=0,8) e le
-vie urinarie. Il fosfato che raggiunge la circolazione sanguigna viene riassorbito per il
-70% circa dai tessuti molli e dal tessuto osseo. La permanenza di questa frazione è determinata dal tempo di dimezzamento fisico e dall’eliminazione relativamente rapida dai
-tessuti molli per via urinaria (tempo di dimezzamento: 19 giorni).
+Circa il 70 % del fosfato inalato (classe di assorbimento M) viene rapidamente eliminato
+attraverso le vie respiratorie, l’apparato digerente (frazione di riassorbimento f1=0,8) e le vie
+urinarie. Il fosfato che raggiunge la circolazione sanguigna viene riassorbito per il 70 % circa
+dai tessuti molli e dal tessuto osseo. La permanenza di questa frazione è determinata dal
+tempo di dimezzamento fisico e dall’eliminazione relativamente rapida dai tessuti molli per
+via urinaria (tempo di dimezzamento: 19 giorni).
 2. Metodi di misura
 Misura di sondaggio
 Misura diretta di un campione di urina mediante contatore a scintillazione liquida.
 Soglia di misura: 200 Bq/l
 Misura d’incorporazione
-Misura della concentrazione Cu di Fosfato-33 nelle urine in Bq/l, mediante contatore a scintillazione liquida.
+Misura della concentrazione Cu di P-33 nelle urine in Bq/l mediante contatore a scintillazione liquida.
 3. Intervalli di sorveglianza T e lasso di tempo t tra l’evento e la prima misura
 Tsondaggio:
 
@@ -2047,29 +2311,30 @@ tevento:
 
 2 giorni
 
-4. Interpretazione senza tener conto di un’incorporazione antecedente
+4. Interpretazione senza tenere conto di un’incorporazione antecedente
 E50 =
 E50:
 Cu:
-einal:
+einh:
 m(t):
 t:
 
-Cu . {einal/m(t)}
+Cu.{einh/m(t)}
 Dose efficace impegnata in 50 anni in Sv
 Risultato della misura in Bq/l
 Fattore di dose in Sv/Bq
 Frazione escreta nelle urine giornalmente (=1,4 l) in l-1
-Lasso di tempo in giorni tra la misura e l’incorporazione
+Lasso di tempo, in giorni, tra la misura e
+l’incorporazione.
 Se il momento di incorporazione è sconosciuto,
-si assume t=T/2
+si assume t = T/2
 Intervallo di sorveglianza T = 30 giorni
 
 t
 [giorni]
 
-einal /m(t)
-[Sv.l/Bq]
+einh/m(t)
+[Sv·l/Bq]
 
 1
 2
@@ -2095,32 +2360,29 @@ einal /m(t)
 2,2×10-6
 5,4×10-6
 
-5. Correzione nel caso di incorporazione antecedente
+5. Correzione in caso di incorporazione antecedente
 Intervallo di sorveglianza T = 30 giorni:
 
-26
+32
 
-E50 = Cu ⋅ 0,87 ⋅10 −6 − E50a ⋅ 0,16
+a  0,16
+E50  Cu  0,87  10 6  E50
 
 814.501.43
 
 Ordinanza sulla dosimetria
 
-5. S-35
+8. S-35
 1. Metabolismo
-In caso di inalazione, i composti inorganici a base di zolfo (classe di assorbimento M)
-sono rapidamente eliminati in ragione dell’85% attraverso le vie respiratorie, l’apparato
-digerente (frazione di riassorbimento f1=0,8) e le vie urinarie. La frazione che raggiunge
-la circolazione sanguigna è semplicemente accumulata in misura del 20% nei tessuti
-molli. Il tempo di dimezzamento biologico di questo compartimento è di 20 giorni. Una
-piccola frazione è accumulata a lungo termine e decade secondo il tempo di dimezzamento fisico di 87 giorni.
+In caso di inalazione, l’85 % dei composti inorganici a base di zolfo (classe di assorbimento M) sono rapidamente eliminati attraverso le vie respiratorie, l’apparato digerente (frazione
+di riassorbimento f1=0,8) e le vie urinarie. La frazione che raggiunge la circolazione sanguigna è semplicemente accumulata in misura del 20 % nei tessuti molli. Il tempo di dimezzamento biologico di questo compartimento è di 20 giorni. Una piccola frazione è accumulata a
+lungo termine e decade secondo il tempo di dimezzamento fisico di 87 giorni.
 2. Metodi di misura
 Misura di sondaggio
 Misura diretta di un campione di urina mediante contatore a scintillazione liquida.
 Soglia di misura: 150 Bq/l
 Misura d’incorporazione
-Misura dell’attività di Zolfo-35 delle urine in Bq/l mediante contatore a scintillazione
-liquida dopo estrazione chimica (precipitazione dei solfati).
+Misura della concentrazione Cu di S-35 nelle urine in Bq/l mediante contatore a scintillazione liquida dopo estrazione chimica (precipitazione dei solfati).
 3. Intervalli di sorveglianza T e lasso di tempo t tra l’evento e la prima misura
 Tsondaggio:
 
@@ -2134,50 +2396,44 @@ tevento:
 
 1 giorno
 
-4. Interpretazione senza tener conto di un’incorporazione antecedente
+4. Interpretazione senza tenere conto di un’incorporazione antecedente
 E50 =
-
-Cu . {einal/m(t)}
-
 E50:
 Cu:
-einal:
+einh:
 m(t):
+t:
 
+Cu.{einh/m(t)}
 Dose efficace impegnata in 50 anni in Sv
 Risultato della misura in Bq/l
 Fattore di dose in Sv/Bq
-Frazione escreta nelle urine giornalmente
-(=1,4 l) in l-1
-Lasso di tempo in giorni tra la misura e l’incorporazione
+Frazione escreta nelle urine giornalmente (=1,4 l) in l-1
+Lasso di tempo, in giorni, tra la misura e
+l’incorporazione.
 Se il momento di incorporazione è sconosciuto,
-si assume t=T/2
-
-t:
-
+si assume t = T/2
 Intervallo di sorveglianza T = 60 giorni
 
 t
 [giorni]
 
-einal /m(t)
-[Sv⋅l/Bq]
+einh/m(t)
+[Sv·l/Bq]
 
 1
 2
 3
 4
 5
+6
+7
 
 0,0070×10-6
 0,057×10-6
 0,42×10-6
 0,77×10-6
 0,81×10-6
-
-6
-7
-
 0,86×10-6
 0,91×10-6
 
@@ -2191,21 +2447,22 @@ einal /m(t)
 5,7×10-6
 14×10-6
 
-5. Correzione nel caso di incorporazione antecedente
+5. Correzione in caso di incorporazione antecedente
 Intervallo di sorveglianza T = 60 giorni:
 
-E50 = Cu ⋅ 2,1 ⋅10 −6 − E50a ⋅ 0,15
+a  0,15
+E50  Cu  2,1  10 6  E50
 
-27
+33
 
 814.501.43
 
 Radioprotezione
 
-6. Ca-45
+9. Ca-45
 1. Metabolismo
-Circa il 90% del calcio inalato (classe di assorbimento M) viene rapidamente eliminato
-attraverso le vie respiratorie ed il sistema digerente (frazione di riassorbimento f1=0,3). Il
+Circa il 90 % del calcio inalato (classe di assorbimento M) viene rapidamente eliminato
+attraverso le vie respiratorie e l’apparato digerente (frazione di riassorbimento f1=0,3). Il
 calcio che raggiunge la circolazione sanguigna è riassorbito dal tessuto osseo e dai tessuti
 molli. Nel caso del Calcio-45, il tempo di dimezzamento fisico di 163 giorni determina
 nell’adulto il tempo di permanenza nel tessuto osseo. Il tempo di dimezzamento biologico
@@ -2213,11 +2470,10 @@ determina invece la permanenza nei tessuti molli. Da qui il calcio viene elimina
 uguali attraverso le urine e le feci.
 2. Metodi di misura
 Misura di sondaggio
-Misura di un campione di urina mediante contatore a scintillazione liquida.
+Misura diretta di un campione di urina mediante contatore a scintillazione liquida.
 Soglia di misura: 150 Bq/l
 Misura d’incorporazione
-Misura della concentrazione Cu di Calcio-45 nelle urine in Bq/l, mediante contatore
-a scintillazione liquida.
+Misura della concentrazione Cu di Ca-45 nelle urine in Bq/l, mediante contatore a scintillazione liquida.
 3. Intervalli di sorveglianza T e lasso di tempo t tra l’evento e la prima misura
 Tsondaggio:
 
@@ -2231,14 +2487,14 @@ tevento:
 
 2 giorni
 
-4. Interpretazione senza tener conto di un’incorporazione antecedente
+4. Interpretazione senza tenere conto di un’incorporazione antecedente
 E50 =
 
-Cu . {einal/m(t)}
+Cu.{einh/m(t)}
 
 E50:
 Cu:
-einal:
+einh:
 m(t):
 t:
 
@@ -2246,16 +2502,17 @@ Dose efficace impegnata in 50 anni in Sv
 Risultato della misura in Bq/l
 Fattore di dose in Sv/Bq
 Frazione escreta nelle urine giornalmente (=1,4 l) in l-1
-Lasso di tempo in giorni tra la misura e l’incorporazione
+Lasso di tempo, in giorni, tra la misura e
+l’incorporazione.
 Se il momento di incorporazione è sconosciuto,
-si assume t=T/2
+si assume t = T/2
 Intervallo di sorveglianza T = 30 giorni
 
 t
 [giorni]
 
-einal /m(t)
-[Sv⋅l/Bq]
+einh/m(t)
+[Sv·l/Bq]
 
 1
 2
@@ -2281,34 +2538,34 @@ einal /m(t)
 8,1×10-6
 17×10-6
 
-5. Correzione nel caso di incorporazione antecedente
+5. Correzione in caso di incorporazione antecedente
 Intervallo di sorveglianza T = 30 giorni:
 
-28
+34
 
-a ⋅ 0,19
-E50 = Cu ⋅ 3, 2 ⋅ 10 −6 − E50
+a  0,19
+E50  Cu  3, 2  10 6  E50
 
 814.501.43
 
 Ordinanza sulla dosimetria
 
-7. Cr-51
+10. Cr-51
 1. Metabolismo
 Il cromo è assorbito e ritenuto dal corpo in modo diverso, a seconda della sua formula
-chimica (Cr-III o Cr-VI). Poiché nel modello dosimetrico si assume che le piccole quantità di Cromo-III inalato sono ossidate in Cromo-VI nei polmoni, e che d’altro canto il
-Cromo-VI in circolazione è ridotto a Cromo-III, le differenze spariscono quasi completamente. Il cromo inalato (classe di assorbimento M) viene rapidamente eliminato per via
-respiratoria e dall’apparato digerente (frazione di riassorbimento f1=0,1). Il cromo che
-raggiunge la circolazione sanguigna è accumulato a più lungo termine in ragione del
-25% dal corpo intero. Nel caso del Cromo-51 questo contributo è trascurabile a causa del
-tempo di dimezzamento fisico di 28 giorni.
+chimica (Cr-III o Cr-VI). Poiché nel modello dosimetrico si assume che le piccole quantità di
+Cromo-III inalato sono ossidate in Cromo-VI nei polmoni, e che d’altro canto il Cromo-VI in
+circolazione è ridotto a Cromo-III, le differenze spariscono quasi completamente. Il cromo
+inalato (classe di assorbimento M) viene rapidamente eliminato attraverso le vie respiratorie
+e l’apparato digerente (frazione di riassorbimento f1=0,1). Il cromo che raggiunge la circolazione sanguigna è accumulato più a lungo termine in ragione del 25% dal corpo intero. Nel
+caso del Cromo-51 questo effetto è evitato dal tempo di dimezzamento fisico di 28 giorni.
 2. Metodi di misura
 Misura di sondaggio
 Misura diretta della radiazione gamma per mezzo di uno strumento di rivelazione
 dell’attività toracica.
-Soglia di misura: 120' 000 Bq
+Soglia di misura: 120 000 Bq
 Misura d’incorporazione
-Misura dell’attività di Cr-51 M in Bq per mezzo di un contatore per l’intero corpo.
+Misura dell’attività di Cr-51 M in Bq per mezzo di un contatore a corpo intero.
 3. Intervalli di sorveglianza T e lasso di tempo t tra l’evento e la prima misura
 Tsondaggio:
 
@@ -2322,31 +2579,30 @@ tevento:
 
 immediatamente
 
-4. Interpretazione senza tener conto di un’incorporazione antecedente
+4. Interpretazione senza tenere conto di un’incorporazione antecedente
 E50 =
-
-M . {einal/m(t)}
-
 E50:
 M:
-einal:
+einh:
 m(t):
 t:
 
+M.{einh/m(t)}
 Dose efficace impegnata in 50 anni in Sv
 Risultato della misura in Bq
 Fattore di dose in Sv/Bq
 Frazione di ritenzione
-Lasso di tempo in giorni tra la misura e l’incorporazione
+Lasso di tempo, in giorni, tra la misura e
+l’incorporazione.
 Se il momento di incorporazione è sconosciuto,
-si assume t=T/2
+si assume t = T/2
 Intervallo di sorveglianza T = 30 giorni
 
 t
 [giorni]
 
-einal /m(t)
-[Svl/Bq]
+einh/m(t)
+[Sv/Bq]
 
 1
 2
@@ -2372,39 +2628,32 @@ einal /m(t)
 1,2×10-9
 2,0×10-9
 
-5. Correzione nel caso di incorporazione antecedente
+5. Correzione in caso di incorporazione antecedente
 Intervallo di sorveglianza T = 30 giorni:
 
-E50 = M ⋅ 0,67 ⋅ 10
+a  0,34
+E50  M  0,67  10 9  E50
 
-−9
-
-a
-
-− E50 ⋅ 0,34
-
-29
+35
 
 814.501.43
 
 Radioprotezione
 
-8. Fe-59
+11. Fe-59
 1. Metabolismo
-Il ferro inalato (classe di assorbimento M) viene riassorbito in ragione di circa il 10% dal
-corpo, la parte rimanente viene eliminata in un lasso di tempo compreso tra qualche ora e
-qualche giorno attraverso le vie respiratorie e l’apparato digerente (frazione di riassorbimento f1=0,1). L’attività riassorbita è incorporata al 70% dall’emoglobina mentre il resto
-viene accumulato dagli altri organi. Una volta assorbito, il ferro è trattenuto nel corpo.
-Per un contenuto corporeo di circa 3,5 g, la quantità escreta giornalmente è di circa 0,6
-mg. Di conseguenza per il Ferro-59 è il tempo di dimezzamento fisico di 44,5 giorni del
-Ferro-59 che determina la durata della contaminazione dell’organismo.
+Circa il 10 % del ferro inalato (classe di assorbimento M) viene riassorbito dal corpo, la parte
+rimanente viene eliminata sull’arco di ore o di giorni attraverso le vie respiratorie e
+l’apparato digerente (frazione di riassorbimento f1=0,1). L’attività riassorbita è incorporata al
+70 % dall’emoglobina mentre il resto viene accumulato dagli altri organi. Una volta assorbito, il ferro è trattenuto nel corpo. Per un contenuto corporeo di circa 3,5 g, la quantità
+escreta giornalmente è di circa 0,6 mg. D i conseguenza per il Ferro-59 è il tempo di dimezzamento fisico di 44,5 giorni che determina la durata della contaminazione dell’organismo.
 2. Metodi di misura
 Misura di sondaggio
 Misura diretta della radiazione gamma per mezzo di uno strumento di rivelazione
 dell’attività toracica.
-Soglia di misura: 2'500 Bq
+Soglia di misura: 2 500 Bq
 Misura d’incorporazione
-Misura dell’attività di Fe-59 M in Bq per mezzo di contatore per l’intero corpo.
+Misura dell’attività di Fe-59 M in Bq per mezzo di un contatore a corpo intero.
 3. Intervalli di sorveglianza T e lasso di tempo t tra l’evento e la prima misura
 Tsondaggio:
 
@@ -2418,29 +2667,32 @@ tevento:
 
 immediatamente
 
-4. Interpretazione senza tener conto di un’incorporazione antecedente
+4. Interpretazione senza tenere conto di un’incorporazione antecedente
 E50 =
+
+M.{einh/m(t)}
+
 E50:
 M:
-einal:
+einh:
 m(t):
 t:
 
-M . {einal/m(t)}
 Dose efficace impegnata in 50 anni in Sv
 Risultato della misura in Bq
 Fattore di dose in Sv/Bq
 Frazione di ritenzione
-Lasso di tempo in giorni tra la misura e l’incorporazione
+Lasso di tempo, in giorni, tra la misura e
+l’incorporazione.
 Se il momento di incorporazione è sconosciuto,
-si assume t=T/2
+si assume t = T/2
 Intervallo di sorveglianza T = 30 giorni
 
 t
 [giorni]
 
-einal /m(t)
-[Svl/Bq]
+einh/m(t)
+[Sv/Bq]
 
 1
 2
@@ -2468,30 +2720,129 @@ einal /m(t)
 5,8×10-8
 7,4×10-8
 
-5. Correzione nel caso di incorporazione antecedente
+5. Correzione in caso di incorporazione antecedente
 Intervallo di sorveglianza T = 30 giorni:
 
-30
+36
 
-a ⋅ 0,59
-E50 = M ⋅ 3,4 ⋅ 10 −8 − E50
+a  0,59
+E50  M  3,4  10 8  E50
 
 814.501.43
 
 Ordinanza sulla dosimetria
 
-9. Co-58
+12. Co-57
 1. Metabolismo
-Il cobalto inalato (classe di assorbimento S) è eliminato per via urinaria in misura del
-90% in un lasso di tempo che può variare da qualche ora a qualche giorno attraverso le
-vie respiratorie ed il sistema digerente (frazione di riassorbimento f1=0,05). Soltanto il
-10% permane più tempo nel corpo, principalmente nei polmoni. Nel caso del cobalto-58
-la durata della permanenza di tale frazione è data principalmente dal tempo di dimezzamento fisico di 70.8 giorni.
+Il 90 % del cobalto inalato (classe di assorbimento S) viene eliminato, sull’arco di ore o di
+giorni, attraverso le vie respiratorie, l’apparato digerente (frazione di riassorbimento
+f1=0,05) e le vie urinarie. Un 10 % scarso permane più tempo nel corpo, principalmente nei
+polmoni. Nel caso del Cobalto-57 la durata della permanenza di tale frazione è data principalmente dal tempo di dimezzamento fisico di 271 giorni.
+2. Metodi di misura
+Misura di sondaggio
+Misura diretta della radiazione gamma per mezzo di uno strumento di rivelazione dell’attività toracica.
+Soglia di misura: 25 000 Bq
+Misura d’incorporazione
+Misura dell’attività di Co-57 M in Bq per mezzo di un contatore a corpo intero.
+3. Intervalli di sorveglianza T e lasso di tempo t tra l’evento e la prima misura
+Tsondaggio:
+
+180 giorni
+
+Tmisura:
+
+180 giorni
+
+tevento:
+
+immediatamente
+
+4. Interpretazione senza tenere conto di un’incorporazione antecedente
+E50 =
+E50:
+M:
+einh:
+m(t):
+t:
+
+M.{einh/m(t)}
+Dose efficace impegnata in 50 anni in Sv
+Risultato della misura in Bq
+Fattore di dose in Sv/Bq
+Frazione di ritenzione
+Lasso di tempo, in giorni, tra la misura e
+l’incorporazione.
+Se il momento di incorporazione è sconosciuto,
+si assume t = T/2
+
+Intervallo di sorveglianza T = 180 giorni
+
+t
+[giorni]
+
+einh/m(t)
+[Sv/Bq]
+
+1
+2
+3
+4
+5
+6
+7
+
+1,22×10-9
+2,40×10-9
+4,29×10-9
+6,19×10-9
+7,58×10-9
+8,37×10-9
+8,78×10-9
+
+15
+30
+60
+90
+180
+270
+
+10,1×10-9
+12,0×10-9
+15,3×10-9
+18,4×10-9
+27,5×10-9
+38,2×10-9
+
+5. Correzione in caso di incorporazione antecedente
+Intervallo di sorveglianza T = 180 giorni:
+
+E 50  M  1,84  10
+
+8
+
+a
+ E 50  0, 48
+
+37
+
+814.501.43
+
+Radioprotezione
+
+13. Co-58
+1. Metabolismo
+Il 90 % del cobalto inalato (classe di assorbimento S) viene eliminato, sull’arco di ore o di
+giorni, attraverso le vie respiratorie, l’apparato digerente (frazione di riassorbimento f1=0,05)
+e le vie urinarie. Un 10 % scarso permane più tempo nel corpo, principalmente nei polmoni.
+Nel caso del Cobalto-58 la durata della permanenza di tale frazione è data principalmente dal
+tempo di dimezzamento fisico di 70,8 giorni.
+,
+
 2. Metodi di misura
 Misura di sondaggio
 Misura diretta della radiazione gamma per mezzo di uno strumento di rivelazione
 dell’attività toracica.
-Soglia di misura: 2'600 Bq
+Soglia di misura: 2600 Bq
 Misura d’incorporazione
 Misura dell’attività di Co-58 M in Bq per mezzo di un contatore a corpo intero.
 3. Intervalli di sorveglianza T e lasso di tempo t tra l’evento e la prima misura
@@ -2507,29 +2858,30 @@ tevento:
 
 immediatamente
 
-4. Interpretazione senza tener conto di un’incorporazione antecedente
+4. Interpretazione senza tenere conto di un’incorporazione antecedente
 E50 =
 E50:
 M:
-einal:
+einh:
 m(t):
 t:
 
-M . {einal/m(t)}
+M.{einh/m(t)}
 Dose efficace impegnata in 50 anni in Sv
 Risultato della misura in Bq
 Fattore di dose in Sv/Bq
 Frazione di ritenzione
-Lasso di tempo in giorni tra la misura e l’incorporazione
+Lasso di tempo, in giorni, tra la misura e
+l’incorporazione.
 Se il momento di incorporazione è sconosciuto,
-si assume t=T/2
+si assume t = T/2
 Intervallo di sorveglianza T = 30 giorni
 
 t
 [giorni]
 
-einal /m(t)
-[Sv.l/Bq]
+einh/m(t)
+[Sv/Bq]
 
 1
 2
@@ -2559,36 +2911,30 @@ einal /m(t)
 6,8×10-8
 10×10-8
 
-5. Correzione nel caso di incorporazione antecedente
+5. Correzione in caso di incorporazione antecedente
 Intervallo di sorveglianza T = 30 giorni:
 
-E 50 = M ⋅ 3 , 2 ⋅ 10
+38
 
-−8
-
-a
-
-− E 50 ⋅ 0 , 60
-
-31
+a  0,60
+E50  M  3,2  10 8  E50
 
 814.501.43
 
-Radioprotezione
+Ordinanza sulla dosimetria
 
-10. Co-60
+14. Co-60
 1. Metabolismo
-Il cobalto inalato (classe di assorbimento S) viene eliminato per via urinaria in misura del
-90% in un lasso di tempo che può variare da qualche ora a qualche giorno attraverso le
-vie respiratorie ed il sistema digerente (frazione di riassorbimento f1=0,05). Soltanto il
-10% permane più tempo nel corpo, principalmente nei polmoni. Nel caso del cobalto-60
-la durata della permanenza di tale frazione è data principalmente, a causa del lungo
-tempo di dimezzamento fisico, dai meccanismi di clearance polmonare.
+Il 90 % del cobalto inalato (classe di assorbimento S) viene eliminato, sull’arco di ore o di
+giorni, attraverso le vie respiratorie, l’apparato digerente (frazione di riassorbimento f1=0,05)
+e le vie urinarie. Un 10 % scarso permane più tempo nel corpo, principalmente nei polmoni.
+Nel caso del Cobalto-60 la durata della permanenza di tale frazione è data principalmente, a
+causa del lungo tempo di dimezzamento fisico, dai meccanismi di clearance polmonare.
 2. Metodi di misura
 Misura di sondaggio
-Misura diretta della radiazione gamma mediante uno strumento di rivelazione
+Misura diretta della radiazione gamma per mezzo di uno strumento di rivelazione
 dell’attività toracica.
-Soglia di misura: 1'200 Bq
+Soglia di misura: 1200 Bq
 Misura d’incorporazione
 Misura dell’attività di Co-60 M in Bq per mezzo di un contatore a corpo intero.
 3. Intervalli di sorveglianza T e lasso di tempo t tra l’evento e la prima misura
@@ -2604,32 +2950,31 @@ tevento:
 
 immediatamente
 
-4. Interpretazione senza tener conto di un’incorporazione antecedente
+4. Interpretazione senza tenere conto di un’incorporazione antecedente
 E50 =
-
-M . {einal/m(t)}
-
 E50:
 M:
-einal:
+einh:
 m(t):
 t:
 
+M.{einh/m(t)}
 Dose efficace impegnata in 50 anni in Sv
 Risultato della misura in Bq
 Fattore di dose in Sv/Bq
 Frazione di ritenzione
-Lasso di tempo in giorni tra la misura e l’incorporazione
+Lasso di tempo, in giorni, tra la misura e
+l’incorporazione.
 Se il momento di incorporazione è sconosciuto,
-si assume t=T/2
+si assume t = T/2
 
 Intervallo di sorveglianza T = 180 giorni
 
 t
 [giorni]
 
-einal /m(t)
-[Svl/Bq]
+einh/m(t)
+[Sv/Bq]
 
 1
 2
@@ -2661,32 +3006,259 @@ einal /m(t)
 5,3×10-7
 6,1×10-7
 
-5. Correzione nel caso di incorporazione antecedente
+5. Correzione in caso di incorporazione antecedente
 Intervallo di sorveglianza T = 180 giorni:
 
-32
+a  0,70
+E50  M  4,3  10 7  E50
 
-E50 = M ⋅ 4,3 ⋅10 −7 − E50a ⋅ 0,70
+39
+
+814.501.43
+
+Radioprotezione
+
+15. Zn-65
+1. Metabolismo
+Circa il 90 % dello zinco inalato (classe di assorbimento S) viene rapidamente eliminato
+attraverso le vie respiratorie e l’apparato digerente (frazione di riassorbimento f1=0,5). Il
+resto si suddivide, attraverso la circolazione sanguigna, per l’80 % in tutto il corpo e per il
+20 % nello scheletro. L’attività accumulata nello scheletro e il 70 % di quella distribuitasi in
+tutto il corpo sono eliminati con un tempo di dimezzamento biologico di 400 giorni. Il resto
+decade con un tempo di dimezzamento biologico di 20 giorni.
+2. Metodi di misura
+Misura di sondaggio
+Misura diretta della radiazione gamma per mezzo di uno strumento di rivelazione
+dell’attività toracica.
+Soglia di misura: 25 000 Bq
+Misura d’incorporazione
+Misura dell’attività di Zn-65 M in Bq per mezzo di un contatore a corpo intero.
+3. Intervalli di sorveglianza T e lasso di tempo t tra l’evento e la prima misura
+Tsondaggio:
+
+180 giorni
+
+Tmisura:
+
+180 giorni
+
+tevento:
+
+immediatamente
+
+4. Interpretazione senza tenere conto di un’incorporazione antecedente
+E50 =
+E50:
+M:
+einh:
+m(t):
+t:
+
+M.{einh/m(t)}
+Dose efficace impegnata in 50 anni in Sv
+Risultato della misura in Bq
+Fattore di dose in Sv/Bq
+Frazione di ritenzione
+Lasso di tempo, in giorni, tra la misura e
+l’incorporazione.
+Se il momento di incorporazione è sconosciuto,
+si assume t = T/2
+
+Intervallo di sorveglianza T = 180 giorni
+
+t
+[giorni]
+
+einh/m(t)
+[Sv/Bq]
+
+1
+2
+3
+4
+5
+6
+7
+
+5,19×10-9
+7,39×10-9
+9,06×10-9
+10,0×10-9
+10,4×10-9
+10,7×10-9
+10,9×10-9
+
+15
+30
+90
+180
+270
+360
+
+11,8×10-9
+13,5×10-9
+19,4×10-9
+29,4×10-9
+43,4×10-9
+63,6×10-9
+
+5. Correzione in caso di incorporazione antecedente
+Intervallo di sorveglianza T = 180 giorni:
+
+40
+
+E 50  M  1,94  10
+
+8
+
+a
+ E 50  0, 45
 
 814.501.43
 
 Ordinanza sulla dosimetria
 
-11. Sr-85
+16. Ga-67
 1. Metabolismo
-Lo Stronzio-85 inalato (classe di assorbimento S) viene eliminato in misura del 90% in
-un intervallo di tempo compreso tra qualche ora e qualche giorno attraverso le vie respiratorie ed il sistema digerente (frazione di riassorbimento f1=0,01). Circa il 5 % rimane
-fissato nei polmoni per lungo tempo. La permanenza di questa frazione è data dal tempo
-di dimezzamento fisico dello Stronzio-85. La piccola quantità di stronzio che raggiunge
-la circolazione sanguigna viene assorbito dal tessuto osseo od eliminato, principalmente
-per via urinaria.
+Il gallio inalato (ipotesi: ossido; classe di assorbimento M) viene eliminato, sull’arco di ore o
+di giorni, attraverso le vie respiratorie e l’apparato digerente (frazione di riassorbimento
+f1=0,001). Il gallio che raggiunge la circolazione sanguigna è principalmente ridistribuito in
+tutto il corpo. Il 30 % viene eliminato molto rapidamente. Il resto viene eliminato con un
+tempo di dimezzamento biologico di 50 giorni.
 2. Metodi di misura
 Misura di sondaggio
-Misura diretta della radiazione gamma mediante uno strumento di rivelazione
-dell’attività toracica.
-Soglia di misura: 6'400 Bq
+Misura diretta della radiazione gamma per mezzo di uno strumento di rivelazione dell’attività toracica.
+Soglia di misura: 5500 Bq
 Misura d’incorporazione
-Misura dell’attività di Sr-85 M in Bq per mezzo di contatore a corpo intero.
+Misura dell’attività di Ga-67 M in Bq per mezzo di un contatore a corpo intero.
+3. Intervalli di sorveglianza T e lasso di tempo t tra l’evento e la prima misura
+Tsondaggio:
+
+7 giorni
+
+Tmisura:
+
+7 giorni
+
+tevento:
+
+immediatamente
+
+4. Interpretazione senza tenere conto di un’incorporazione antecedente
+E50 =
+
+M.{einh/m(t)}
+
+Intervallo di sorveglianza T = 7 giorni
+E50:
+M:
+einh:
+m(t):
+t:
+
+Dose efficace impegnata in 50 anni in Sv
+Risultato della misura in Bq
+Fattore di dose in Sv/Bq
+Frazione di ritenzione
+Lasso di tempo, in giorni, tra la misura e
+l’incorporazione
+
+t
+[giorni]
+
+einh/m(t)
+[Sv/Bq]
+
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+
+0,70×10-9
+1,65×10-9
+3,55×10-9
+6,32×10-9
+9,49×10-9
+12,9×10-9
+16,7×10-9
+21,2×10-9
+26,7×10-9
+33,3×10-9
+
+14
+
+81,6×10-9
+
+5. Correzione in caso di incorporazione antecedente
+Intervallo di sorveglianza T = 7 giorni:
+
+E 50  M  3,55  10
+
+9
+
+a
+ E 50  0,11
+
+41
+
+814.501.43
+
+Radioprotezione
+
+17. Ga-68
+1. Metabolismo
+A causa della sua breve durata di vita (tempo di dimezzamento 68 min), prima di essere
+eliminato questo nuclide decade in gran parte completamente nel corpo. Il Gallio-68 inalato
+o ingerito causa inoltre il contributo di dose più elevato nei polmoni (inalazione) o nel tratto
+gastro-intestinale (ingestione).
+2. Metodi di misura
+Misura di sondaggio (obbligatoria)
+Misura diretta della radiazione mediante un rivelatore di rateo di dose a livello dello stomaco/dell’addome almeno ogni 4 ore.
+Soglia di misura: 0,1 µ Sv/h a livello dello stomaco
+Misura d’incorporazione
+A causa del breve tempo di dimezzamento fisico, una misura d’incorporazione non è possibile.
+3. Intervalli di sorveglianza T e lasso di tempo t tra l’evento e la prima misura
+Tsondaggio:
+
+4 ore
+
+Tmisura:
+
+–
+
+tevento:
+
+immediatamente
+
+4. Interpretazione
+Se la soglia di misura è superata, occorre che un perito, d’intesa con l’autorità di sorveglianza, verifichi e interpreti i dati per determinare la dose efficace impegnata E50.
+
+42
+
+814.501.43
+
+Ordinanza sulla dosimetria
+
+18. Sr-85
+1. Metabolismo
+Il 90 % dello Stronzio-85 inalato (classe di assorbimento S) viene eliminato, sull’arco di ore
+o di giorni, attraverso le vie respiratorie e l’apparato digerente (frazione di riassorbimento
+f1=0,01). Circa il 5 % rimane fissato nei polmoni per lungo tempo. La permanenza di questa
+frazione è data dal tempo di dimezzamento fisico dello Stronzio-85. La piccola quantità di
+stronzio che raggiunge la circolazione sanguigna viene assorbita dal tessuto osseo o eliminata, principalmente per via urinaria.
+2. Metodi di misura
+Misura di sondaggio
+Misura diretta della radiazione gamma per mezzo di uno strumento di rivelazione
+dell’attività toracica.
+Soglia di misura: 6400 Bq
+Misura d’incorporazione
+Misura dell’attività di Sr-85 M in Bq per mezzo di un contatore a corpo intero.
 3. Intervalli di sorveglianza T e lasso di tempo t tra l’evento e la prima misura
 Tsondaggio:
 
@@ -2700,31 +3272,30 @@ tevento:
 
 immediatamente
 
-4. Interpretazione senza tener conto di un’incorporazione antecedente
+4. Interpretazione senza tenere conto di un’incorporazione antecedente
 E50 =
-
-M . {einal/m(t)}
-
 E50:
 M:
-einal:
+einh:
 m(t):
 t:
 
+M.{einh/m(t)}
 Dose efficace impegnata in 50 anni in Sv
 Risultato della misura in Bq
-Fattore di dose in Sv/Bq
+Dosisfaktor in Sv/Bq
 Frazione di ritenzione
-Lasso di tempo in giorni tra la misura e l’incorporazione
+Lasso di tempo, in giorni, tra la misura e
+l’incorporazione.
 Se il momento di incorporazione è sconosciuto,
-si assume t=T/2
+si assume t = T/2
 Intervallo di sorveglianza T = 30 giorni
 
 t
 [giorni]
 
-einal /m(t)
-[Sv.l/Bq]
+einh/m(t)
+[Sv/Bq]
 
 1
 2
@@ -2754,32 +3325,32 @@ einal /m(t)
 2,8×10-8
 4,3×10-8
 
-5. Correzione nel caso di incorporazione antecedente
+5. Correzione in caso di incorporazione antecedente
 Intervallo di sorveglianza T = 30 giorni:
 
-E50 = M ⋅1,3 ⋅10 −8 − E50a ⋅ 0,59
+a  0,59
+E50  M  1,3  10 8  E50
 
-33
+43
 
 814.501.43
 
 Radioprotezione
 
-12. Sr-89
+19. Sr-89
 1. Metabolismo
-Lo Stronzio-89 inalato (classe di assorbimento S) viene eliminato in misura del 90% in
-un lasso di tempo compreso tra qualche ora e qualche giorno attraverso le vie respiratorie
-ed il sistema digerente (frazione di riassorbimento f1=0,01). Circa il 5 % rimane fissato
-nei polmoni per lungo tempo. La permanenza di questa frazione è data dal tempo di dimezzamento fisico dello Stronzio-89. La piccola quantità di stronzio che raggiunge la
-circolazione sanguigna viene assorbita dal tessuto osseo od eliminata, principalmente per
-via urinaria.
+Il 90 % dello Stronzio-89 inalato (classe di assorbimento S) viene eliminato, sull’arco di ore
+o di giorni, attraverso le vie respiratorie e l’apparato digerente (frazione di riassorbimento
+f1=0,01). Circa il 5 % rimane fissato nei polmoni per lungo tempo. La permanenza di questa
+frazione è data dal tempo di dimezzamento fisico dello Stronzio-89. La piccola quantità di
+stronzio che raggiunge la circolazione sanguigna viene assorbita dal tessuto osseo o eliminata, principalmente per via urinaria.
 2. Metodi di misura
 Misura di sondaggio
 Misura diretta di un campione di urina mediante contatore a scintillazione liquida.
 Soglia di misura: 0,5 Bq/l
 Misura d’incorporazione
-Misura, dopo separazione chimica, della concentrazione Cu di Sr-89 nelle urine in Bq/l
-mediante scintillazione liquida.
+Misura, dopo separazione chimica, della concentrazione Cu di Sr-89 nelle urine in Bq/l,
+mediante contatore a scintillazione liquida.
 3. Intervalli di sorveglianza T e lasso di tempo t tra l’evento e la prima misura
 Tsondaggio:
 
@@ -2793,31 +3364,30 @@ tevento:
 
 1 giorno
 
-4. Interpretazione senza tener conto di un’incorporazione antecedente
+4. Interpretazione senza tenere conto di un’incorporazione antecedente
 E50 =
-
-Cu . {einal/m(t)}
-
 E50:
 Cu:
-einal:
+einh:
 m(t):
 t:
 
+Cu.{einh/m(t)}
 Dose efficace impegnata in 50 anni in Sv
 Risultato della misura in Bq/l
 Fattore di dose in Sv/Bq
 Frazione escreta nelle urine giornalmente (=1,4 l) in l-1
-Lasso di tempo in giorni tra la misura e l’incorporazione
+Lasso di tempo, in giorni, tra la misura e
+l’incorporazione.
 Se il momento di incorporazione è sconosciuto,
-si assume t=T/2
+si assume t = T/2
 Intervallo di sorveglianza T = 30 giorni
 
 t
 [giorni]
 
-einal /m(t)
-[Sv.l/Bq]
+einh/m(t)
+[Sv·l/Bq]
 
 1
 2
@@ -2845,32 +3415,31 @@ einal /m(t)
 1,5×10-3
 2,6×10-3
 
-5. Correzione nel caso di incorporazione antecedente
+5. Correzione in caso di incorporazione antecedente
 Intervallo di sorveglianza T = 30 giorni:
 
-34
+44
 
-E50 = Cu ⋅ 0,26 ⋅10 −3 − E50a ⋅ 0,17
+a  0,17
+E50  Cu  0,26  10 3  E50
 
 814.501.43
 
 Ordinanza sulla dosimetria
 
-13. Sr-90
+20. Sr-90
 1. Metabolismo
-Lo Stronzio-90 inalato (classe di assorbimento S) viene eliminato in misura del 90% in
-un intervallo di tempo compreso tra qualche ora e qualche giorno attraverso le vie respiratorie ed il sistema digerente (frazione di riassorbimento f1=0,01). Circa il 5% rimane
-fissato nei polmoni per lungo tempo. La durata di tale permanenza è determinata, a causa
-dell’elevato tempo di dimezzamento fisico, dai meccanismi di clearance polmonare. Lo
-stronzio che raggiunge la circolazione sanguigna viene assorbito dalle ossa od eliminato,
-principalmente per via urinaria.
+Il 90 % dello Stronzio-90 inalato (classe di assorbimento S) viene eliminato, sull’arco di ore
+o di giorni, attraverso le vie respiratorie e l’apparato digerente (frazione di riassorbimento
+f1=0,01). Circa il 5 % rimane fissato nei polmoni per lungo tempo. La durata di tale permanenza è determinata, a causa del lungo tempo di dimezzamento fisico, dai meccanismi di
+clearance polmonare. Lo stronzio che raggiunge la circolazione sanguigna viene assorbito
+dal tessuto osseo o eliminato, principalmente per via urinaria.
 2. Metodi di misura
 Misura di sondaggio
 Misura diretta di un campione di urina mediante contatore a scintillazione liquida.
 Soglia di misura: 0,05 Bq/l
 Misura d’incorporazione
-Misura, dopo separazione chimica, della concentrazione Cu di Sr-90 nelle urine in Bq/l
-mediante scintillazione liquida.
+Misura della concentrazione Cu di Sr-90 nelle urine in Bq/l, mediante contatore a scintillazione liquida.
 3. Intervalli di sorveglianza T e lasso di tempo t tra l’evento e la prima misura
 Tsondaggio:
 
@@ -2884,31 +3453,30 @@ tevento:
 
 1 giorno
 
-4. Interpretazione senza tener conto di un’incorporazione antecedente
+4. Interpretazione senza tenere conto di un’incorporazione antecedente
 E50 =
-
-Cu . {einal/m(t)}
-
 E50:
 Cu:
-einal:
+einh:
 m(t):
 t:
 
+Cu.{einh/m(t)}
 Dose efficace impegnata in 50 anni in Sv
 Risultato della misura in Bq/l
 Fattore di dose in Sv/Bq
-Frazione escreta nelle urine giornalmente (=1,4 l) in l-1
-Lasso di tempo in giorni tra la misura e l’incorporazione.
+Frazione escreta nelle urine giornalmente (=1,4) in l-1
+Lasso di tempo, in giorni, tra la misura e
+l’incorporazione.
 Se il momento di incorporazione è sconosciuto,
-si assume t=T/2
+si assume t = T/2
 Intervallo di sorveglianza T = 30 giorni
 
 t
 [giorni]
 
-einal /m(t)
-[Sv.l/Bq]
+einh/m(t)
+[Sv·l/Bq]
 
 1
 2
@@ -2936,116 +3504,295 @@ einal /m(t)
 11×10-3
 16×10-3
 
-5. Correzione nel caso di incorporazione antecedente
+5. Correzione in caso di incorporazione antecedente
 Intervallo di sorveglianza T = 30 giorni:
 
-E 50 = C u ⋅ 2 , 7 ⋅ 10
+E 50  C u  2 , 7  10
 
-−3
+3
 
 a
-− E 50 ⋅ 0 , 25
+ E 50  0, 25
 
-35
+45
 
 814.501.43
 
 Radioprotezione
 
-14. Tc-99m
+21. Y-90
 1. Metabolismo
-Il tecnezio si fissa in modo attivo a livello della tiroide, delle ghiandole salivari, dello
-stomaco e dell’intestino. Si assume che il resto dell’attività si ripartisca uniformemente in
-tutto l’organismo. L’escrezione ha luogo per via urinaria ed attraverso le feci (frazione di
-riassorbimento f1=0,8).
+L’ittrio inalato (classe di assorbimento M) viene rapidamente eliminato attraverso le vie
+respiratorie e l’apparato digerente (frazione di riassorbimento f1=0,0001). Circa il 5 %
+rimane fissato nei polmoni per lungo tempo. La permanenza di questa frazione nel corpo è
+determinata dal tempo di dimezzamento fisico di 2,67 giorni. La piccola quantità di ittrio che
+raggiunge la circolazione sanguigna viene assorbita dal tessuto osseo e dal fegato (65 %)
+oppure direttamente eliminata.
 2. Metodi di misura
 Misura di sondaggio
-Misura diretta della radiazione mediante un rivelatore di rateo di dose o di un rivelatore
-di contaminazione posizionato a livello dello stomaco rispettivamente della tiroide.
-Soglia di misura: 1 µSv/h a livello dello stomaco
+Una volta tolti i guanti, misura della contaminazione delle mani mediante un apposito
+rivelatore.
+Soglia di misura: 3000 Bq su 100 cm2
 Misura d’incorporazione
-Misura dell’attività di Tc-99m per mezzo di un rivelatore a corpo intero.
+Misura della concentrazione Cu di Y-90 nelle urine in Bq/l , mediante contatore proporzionale dopo preparazione chimica.
 3. Intervalli di sorveglianza T e lasso di tempo t tra l’evento e la prima misura
 Tsondaggio:
 
-al termine
-della giornata
+dopo ogni
+impiego
 
 Tmisura:
 
 in caso di superamento della soglia
 di misura
+
+tevento:
+
+1 giorno
+
+4. Interpretazione senza tenere conto di un’incorporazione antecedente
+E50 =
+E50:
+Cu:
+einh:
+m(t):
+t:
+
+46
+
+Cu.{einh/m(t)}
+Dose efficace impegnata in 50 anni in Sv
+Risultato della misura in Bq/l
+Fattore di dose in Sv/Bq
+Frazione escreta nelle urine giornalmente (=1,4 l) in l-1
+Lasso di tempo, in giorni, tra la misura e
+l’incorporazione.
+Se il momento di incorporazione è sconosciuto,
+si assume t = T/2
+
+t
+[giorni]
+
+einh/m(t)
+[Sv·l/Bq]
+
+1
+2
+3
+4
+5
+6
+7
+
+9,48×10-7
+1,30×10-5
+1,01×10-4
+1,95×10-4
+2,64×10-4
+3,48×10-4
+4,59×10-4
+
+10
+15
+20
+30
+
+1,05×10-3
+4,13×10-3
+1,63×10-2
+2.49×10-1
+
+814.501.43
+
+Ordinanza sulla dosimetria
+
+22. Tc-99m
+1. Metabolismo
+Il tecnezio si fissa in modo attivo a livello della tiroide, delle ghiandole salivari, dello stomaco e dell’intestino. Si assume che il resto dell’attività si ripartisca uniformemente in tutto
+l’organismo. L’escrezione ha luogo per via urinaria e attraverso le feci (frazione di riassorbimento f1=0,8).
+2. Metodi di misura
+Misura di sondaggio (obbligatoria)
+Misura diretta della radiazione mediante un rivelatore di rateo di dose a livello dello stomaco
+o della tiroide.
+Soglia di misura: 1 Sv/h
+Misura d’incorporazione
+Misura dell’attività di Tc-99m in Bq per mezzo di un contatore corpo intero.
+3. Intervalli di sorveglianza T e lasso di tempo t tra l’evento e la prima misura
+Tsondaggio:
+
+al termine della
+giornata
+
+Tmisura:
+
+in caso di superamento della soglia di
+misura
 
 tevento:
 
 immediatamente
 
 4. Interpretazione
-A causa del breve tempo di dimezzamento fisico (6 ore), non è possibile un’interpretazione standard dei risultati delle misure. In situazioni normali le incorporazioni (kBq)
-comportano deboli dosi (10-5 mSv). Qualora si verifichino incidenti o superamenti della
-soglia di misura, si rendono necessarie una verifica ed un’interpretazione specifica.
+A causa del breve tempo di dimezzamento fisico (6 ore), non è possibile un’interpretazione
+standard. In situazioni normali le incorporazioni (kBq) comportano deboli dosi (10-5 mSv).
+Qualora si verifichino incidenti o superamenti della soglia di misura,si rendono necessarie
+una verifica e un’interpretazione specifica.
 
-36
+47
+
+814.501.43
+
+Radioprotezione
+
+23. In-111
+1. Metabolismo
+L’indio inalato (classe di assorbimento M) viene rapidamente eliminato attraverso le vie
+respiratorie e l’apparato digerente (frazione di riassorbimento f1=0,02). L’indio che raggiunge la circolazione sanguigna si ripartisce in modo relativamente omogeneo in tutto il corpo.
+Si presume che questa quota non venga più eliminata. Quindi la permanenza nel corpo
+dell’Indio-111 è determinata dal tempo di dimezzamento fisico di 2,8 giorni.
+2. Metodi di misura
+Misura di sondaggio
+Misura diretta della radiazione gamma per mezzo di uno strumento di rivelazione
+dell’attività toracica.
+Soglia di misura: 5000 Bq
+Misura d’incorporazione
+Misura dell’attività di In-111 M in Bq per mezzo di un contatore a corpo intero.
+3. Intervalli di sorveglianza T e lasso di tempo t tra l’evento e la prima misura
+Tsondaggio:
+
+7 giorni
+
+Tmisura:
+
+7 giorni
+
+tevento:
+
+immediatamente
+
+4. Interpretazione senza tenere conto di un’incorporazione antecedente
+E50 =
+E50:
+
+M.{einh/m(t)}
+Dose efficace impegnata in 50 anni in Sv
+Intervallo di sorveglianza T = 7 giorni
+
+M:
+einh:
+m(t):
+t:
+
+Risultato della misura in Bq
+Fattore di dose in Sv/Bq
+Frazione di ritenzione
+Lasso di tempo, in giorni, tra la misura e
+l’incorporazione.
+Se il momento di incorporazione è sconosciuto,
+si assume t = T/2
+
+t
+[giorni]
+
+einh/m(t)
+[Sv/Bq]
+
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+
+0,80×10-9
+1,88×10-9
+3,99×10-9
+6,97×10-9
+10,4×10-9
+14,2×10-9
+18,7×10-9
+24,2×10-9
+31,2×10-9
+40,1×10-9
+
+14
+
+109×10-9
+
+5. Correzione in caso di incorporazione antecedente
+Intervallo di sorveglianza T = 7 giorni:
+
+48
+
+E 50  M  3.99  10
+
+9
+
+a
+ E 50  0,10
 
 814.501.43
 
 Ordinanza sulla dosimetria
 
-15. I-123
+24. I-123
 1. Metabolismo
-Lo iodio inalato (classe di assorbimento F) viene esalato in misura del 50%. La rimanente
-metà raggiunge rapidamente la circolazione sanguigna (frazione di riassorbimento f1=1).
-Da qui il 30% circa è riassorbito in un giorno nella ghiandola tiroidea ed il 70% viene
-eliminato per via urinaria. Il tempo di dimezzamento biologico nella tiroide è di 80
-giorni. La permanenza nella tiroide dello Iodio-123 è quindi determinata dal tempo di
-dimezzamento fisico di 13,2 ore.
+Il 50 % dello iodio inalato (classe di assorbimento F) viene esalato. La rimanente metà
+raggiunge rapidamente la circolazione sanguigna (frazione di riassorbimento f1=1). Da qui il
+30% circa è riassorbito in un giorno nella ghiandola tiroidea ed il 70 % viene eliminato per
+via urinaria. Il tempo di dimezzamento biologico nella tiroide è di 80 giorni. La permanenza
+nella tiroide dello Iodio-123 è quindi determinata dal tempo di dimezzamento fisico di
+13,2 ore.
 2. Metodi di misura
 Misura di sondaggio
-Misura diretta dell’attività fissata nella ghiandola tiroidea mediante un rivelatore di contaminazione.
-Soglia di misura: 1'400 Bq
+Misura diretta dell’attività fissata dalla ghiandola tiroidea con un rivelatore di contaminazione.
+Soglia di misura: 1400 Bq
 Misura d’incorporazione
 Misura dell’attività di I-123 in Bq mediante un rivelatore tiroideo.
-3. Intervalli di sorveglianza T e momento per la prima misura dopo l’evento
+3. Intervalli di sorveglianza T e lasso di tempo t tra l’evento e la prima misura
 Tsondaggio:
 
-al termine
-della giornata
-(= 12 ore)
-
+al temine della
 Tmisura:
+giornata (= 12 ore)
 
-in caso di superamento della soglia
-di misura
+in caso di superamento della soglia di
+misura
 
 tevento:
 
 6-12 ore
 
-4. Interpretazione senza tener conto di un’incorporazione antecedente
+4. Interpretazione senza tenere conto di un’incorporazione antecedente
 E50 =
 E50:
 M:
-einal:
+einh:
 m(t):
 t:
 
-M . {einal/m(t)}
+M.{einh/m(t)}
 Dose efficace impegnata in 50 anni in Sv
 Risultato della misura in Bq
 Fattore di dose in Sv/Bq
-Fattore di ritenzione
-Lasso di tempo in giorni tra la misura e l’incorporazione
-Se il momento di incorporazione è sconosciuto,
-si assume: t = T/2
+Frazione di ritenzione
+Lasso di tempo, in giorni, tra la misura e
+l’incorporazione.
+Se il momento di incorporazione è sconosciuto, si
+assume t = T/2
 
 t
 [giorni]
 
-einal /m(t)
-[Svl/Bq]
+einh/m(t)
+[Sv/Bq]
 
-¼
-½
+1/4
+1/2
 1
 1,5
 2
@@ -3068,25 +3815,124 @@ einal /m(t)
 1,5×10-6
 5,5×10-6
 
-37
+49
 
 814.501.43
 
 Radioprotezione
 
-16. I-125
+25. I-124
 1. Metabolismo
-Lo iodio inalato (classe di assorbimento F) viene esalato in misura del 50%. La rimanente
-metà raggiunge rapidamente la circolazione sanguigna (frazione di riassorbimento f1=1).
-Da qui il 30% circa è riassorbito in un giorno nella ghiandola tiroidea ed il 70% viene
-eliminato per via urinaria. Il tempo di dimezzamento biologico nella tiroide è di 80 giorni
-e quello fisico è di 60 giorni.
+Il 50 % dello iodio inalato (classe di assorbimento F) viene esalato. La rimanente metà
+raggiunge rapidamente la circolazione sanguigna (frazione di riassorbimento f1=1). Da qui il
+30 % circa è riassorbito in un giorno nella ghiandola tiroidea ed il 70 % viene eliminato per
+via urinaria. Il tempo di dimezzamento biologico nella tiroide è di 80 giorni. La permanenza
+nella tiroide dello Iodio-124 è quindi determinata dal tempo di dimezzamento fisico di
+4,2 giorni.
+2. Metodi di misura
+Misura di sondaggio
+Misura diretta dell’attività fissata nella ghiandola tiroidea mediante un rivelatore di contaminazione.
+Soglia di misura: 3000 Bq
+Misura d’incorporazione
+Misura dell’attività di I-124 M in Bq mediante un rivelatore tiroideo.
+3. Intervalli di sorveglianza T e lasso di tempo t tra l’evento e la prima misura
+Tsondaggio:
+
+7 giorni
+
+Tmisura:
+
+14 giorni
+
+tevento:
+
+6-12 ore
+
+4. Interpretazione senza tenere conto di un’incorporazione antecedente
+E50 =
+
+M.{einh/m(t)}
+
+E50:
+M:
+einh:
+m(t):
+
+Dose efficace impegnata in 50 anni in Sv
+Risultato della misura in Bq
+Fattore di dose in Sv/Bq
+Frazione di ritenzione
+.
+Intervallo di sorveglianza T = 14 giorni
+
+t:
+
+Lasso di tempo, in giorni, tra la misura e
+l’incorporazione.
+Se il momento di incorporazione è sconosciuto,
+si assume t = T/2
+
+t
+[giorni]
+
+einh/m(t)
+[Sv/Bq]
+
+1
+2
+3
+4
+5
+6
+7
+10
+14
+15
+
+0,56×10-7
+0,62×10-7
+0,74×10-7
+0,88×10-7
+1,04×10-7
+1,24×10-7
+1,48×10-7
+2,49×10-7
+5,00×10-7
+5,94×10-7
+
+21
+
+14,1×10-7
+
+5. Correzione in caso di incorporazione antecedente
+Intervallo di sorveglianza T = 14 giorni:
+
+50
+
+E 50  M  1.48  10
+
+7
+
+a
+ E 50  0,10
+
+814.501.43
+
+Ordinanza sulla dosimetria
+
+26. I-125
+1. Metabolismo
+Il 50 % dello iodio inalato (classe di assorbimento F) viene esalato. La rimanente metà
+raggiunge rapidamente la circolazione sanguigna (frazione di riassorbimento f1=1). Da qui il
+30 % circa è riassorbito in un giorno nella ghiandola tiroidea ed il 70 % viene eliminato per
+via urinaria. Il tempo di dimezzamento biologico nella tiroide è di 80 giorni e quello fisico è
+di 60 giorni.
 2. Metodi di misura
 Misura di sondaggio
 Misura diretta dell’attività fissata dalla ghiandola tiroidea con un rivelatore di contaminazione.
-Soglia di misura: 1'300 Bq
+Soglia di misura: 1300 Bq
 Misura d’incorporazione
-Misura dell’attività di I-125 in Bq mediante un rivelatore tiroideo.
+Misura dell’attività di I-125 M in Bq mediante un rivelatore tiroideo.
 3. Intervalli di sorveglianza T e lasso di tempo t tra l’evento e la prima misura
 Tsondaggio:
 
@@ -3094,38 +3940,37 @@ Tsondaggio:
 
 Tmisura:
 
-30 giorni
+90 giorni
 
 tevento:
 
 6-12 ore
 
-4. Interpretazione senza tener conto di un’incorporazione antecedente
+4. Interpretazione senza tenere conto di un’incorporazione antecedente
 E50 =
-
-M . {einal/m(t)}
-
 E50:
 M:
-einal:
+einh:
 m(t):
 t:
 
+M.{einh/m(t)}
 Dose efficace impegnata in 50 anni in Sv
 Risultato della misura in Bq
 Fattore di dose in Sv/Bq
-Fattore di ritenzione
-Lasso di tempo in giorni tra la misura e l’incorporazione
+Frazione di ritenzione
+Lasso di tempo, in giorni, tra la misura e
+l’incorporazione.
 Se il momento di incorporazione è sconosciuto,
-si assume: t = T/2
+si assume t = T/2
 
 Intervallo di sorveglianza T = 90 giorni
 
 t
 [giorni]
 
-einal /m(t)
-[Svl/Bq]
+einh/m(t)
+[Sv/Bq]
 
 1
 2
@@ -3157,31 +4002,32 @@ einal /m(t)
 2,6×10-7
 6,1×10-7
 
-5. Interpretazione in caso di incorporazione antecedente
+5. Correzione in caso di incorporazione antecedente
 Intervallo di sorveglianza T = 90 giorni:
 
-38
+a  0,20
+E50  M  1,2  10 7  E50
 
-E50 = M ⋅1,2 ⋅10 −7 − E50a ⋅ 0,20
+51
 
 814.501.43
 
-Ordinanza sulla dosimetria
+Radioprotezione
 
-17. I-131
+27. I-131
 1. Metabolismo
-Lo iodio inalato (classe di assorbimento F) viene esalato in misura del 50%. La rimanente
-metà raggiunge rapidamente la circolazione sanguigna (frazione di riassorbimento f1=1).
-Da qui il 30% circa è riassorbito in un giorno nella ghiandola tiroidea ed il 70% viene
-eliminato per via urinaria. Il tempo di dimezzamento biologico nella tiroide è di 80
-giorni. La permanenza nella tiroide dello Iodio-131 è quindi determinata dal tempo di
-dimezzamento fisico di 8 giorni.
+Il 50 % dello iodio inalato (classe di assorbimento F) viene esalato. La rimanente metà
+raggiunge rapidamente la circolazione sanguigna (frazione di riassorbimento f1=1). Da qui il
+30 % circa è riassorbito in un giorno nella ghiandola tiroidea e il 70 % viene eliminato per
+via urinaria. Il tempo di dimezzamento biologico nella tiroide è di 80 giorni. La permanenza
+nella tiroide dello Iodio-131 è quindi determinata dal tempo di dimezzamento fisico di
+8 giorni.
 2. Metodi di misura
 Misura di sondaggio
 Misura diretta dell’attività fissata dalla ghiandola tiroidea mediante un rivelatore di contaminazione.
-Soglia di misura: 2'000 Bq
+Soglia di misura: 2000 Bq
 Misura d’incorporazione
-Misura dell’attività di I-131 in Bq mediante un rivelatore tiroideo.
+Misura dell’attività di I-131 M in Bq mediante un rivelatore tiroideo.
 3. Intervalli di sorveglianza T e lasso di tempo t tra l’evento e la prima misura
 Tsondaggio:
 
@@ -3195,30 +4041,29 @@ tevento:
 
 6-12 ore
 
-4. Interpretazione senza tener conto di un’incorporazione antecedente
+4. Interpretazione senza tenere conto di un’incorporazione antecedente
 E50 =
-
-M . {einal/m(t)}
-
 E50:
 M:
-einal:
+einh:
 m(t):
 t:
 
+M.{einh/m(t)}
 Dose efficace impegnata in 50 anni in Sv
 Risultato della misura in Bq
 Fattore di dose in Sv/Bq
-Fattore di ritenzione
-Lasso di tempo in giorni tra la misura e l’incorporazione
+Frazione di ritenzione
+Lasso di tempo, in giorni, tra la misura e
+l’incorporazione.
 Se il momento di incorporazione è sconosciuto,
-si assume: t = T/2
+si assume t = T/2
 Intervallo di sorveglianza T = 30 giorni
 
 t
 [giorni]
 
-einal /m(t)
+einh/m(t)
 [Sv/Bq]
 
 1
@@ -3248,31 +4093,32 @@ einal /m(t)
 5. Correzione in caso di incorporazione antecedente
 Intervallo di sorveglianza T = 30 giorni:
 
-a ⋅ 0 , 06
-E 50 = M ⋅ 0 , 31 ⋅ 10 − 6 − E 50
+52
 
-39
+a  0, 06
+E 50  M  0,31  10 6  E 50
 
 814.501.43
 
-Radioprotezione
+Ordinanza sulla dosimetria
 
-18. Cs-134
+28. Cs-134
 1. Metabolismo
-Il cesio inalato (classe di assorbimento F) viene esalato in ragione del 50%. La restante
-metà raggiunge rapidamente la circolazione sanguigna (frazione di riassorbimento f1=1).
-Tale frazione si ripartisce uniformemente nel corpo intero. Il 10% di questa attività viene
-eliminata con un tempo di dimezzamento biologico di 2 giorni principalmente attraverso
-le vie urinarie; il restante 90% viene eliminato con un tempo di dimezzamento biologico
-di 110 giorni negli uomini e 70 giorni nelle donne. Per il controllo dell’incorporazione si
-utilizza il tempo di dimezzamento corrispondente al metabolismo maschile.
+Il 50 % del cesio inalato (classe di assorbimento F) viene esalato. La restante metà raggiunge
+rapidamente la circolazione sanguigna (frazione di riassorbimento f1=1). Tale frazione si
+ripartisce uniformemente nel corpo intero. Il 10 % di questa attività viene eliminata con un
+tempo di dimezzamento biologico di 2 giorni principalmente attraverso le vie urinarie; il
+restante 90 % viene eliminato con un tempo di dimezzamento biologico di110 giorni negli
+uomini e 70 giorni nelle donne. Per il controllo dell’incorporazione si utilizza il tempo di
+dimezzamento corrispondente al metabolismo maschile.
 2. Metodi di misura
 Misura di sondaggio
-Misura diretta della radiazione gamma mediante un rivelatore dell’attività toracica. Poiché il Cesio passa rapidamente dai polmoni al corpo, non ci si può attendere che tale misura comprenda tutto il Cesio inalato. Si suppone così che venga misurato solo il 50%
-dell’attività incorporata.
-Soglia di misura: 6'000 Bq
+Misura diretta della radiazione gamma per mezzo di uno strumento di rivelazione
+dell’attività toracica. Poiché il cesio passa rapidamente dai polmoni al corpo, non ci si può
+attendere che tale misura comprenda tutto il cesio inalato. Si suppone così che venga misurato solo il 50 % dell’attività incorporata.
+Soglia di misura: 6000 Bq
 Misura d’incorporazione
-Misura dell’attività di Cs-134 M in Bq per mezzo di un rivelatore a corpo intero.
+Misura dell’attività di Cs-134 M in Bq per mezzo di un contatore a corpo intero.
 3. Intervalli di sorveglianza T e lasso di tempo t tra l’evento e la prima misura
 Tsondaggio:
 
@@ -3286,31 +4132,30 @@ tevento:
 
 immediatamente
 
-4. Interpretazione senza tener conto di un’incorporazione antecedente
+4. Interpretazione senza tenere conto di un’incorporazione antecedente
 E50 =
-
 E50:
 M:
-einal:
+einh:
 m(t):
 t:
 
-M . {einal/m(t)}
-
+M.{einh/m(t)}
 Dose efficace impegnata in 50 anni in Sv
 Risultato della misura in Bq
 Fattore di dose in Sv/Bq
 Frazione di ritenzione
-Lasso di tempo in giorni tra la misura e l’incorporazione
+Lasso di tempo, in giorni, tra la misura e
+l’incorporazione.
 Se il momento di incorporazione è sconosciuto,
-si assume: t = T/2
+si assume t = T/2
 
-Intervallo di sorveglianza = 180 giorni
+Intervallo di sorveglianza T = 180 giorni
 
 t
 [giorni]
 
-einal /m(t)
+einh/m(t)
 [Sv/Bq]
 
 1
@@ -3320,7 +4165,6 @@ einal /m(t)
 5
 6
 7
-15
 
 0,16×10-7
 0,19×10-7
@@ -3329,51 +4173,57 @@ einal /m(t)
 0,22×10-7
 0,23×10-7
 0,23×10-7
-0,25×10-7
 
+15
 30
 60
 90
 180
 270
 
+0,25×10-7
 0,27×10-7
 0,34×10-7
 0,42×10-7
 0,80×10-7
 1,5×10-7
 
+53
+
+814.501.43
+
+Radioprotezione
+
 5. Correzione in caso di incorporazione antecedente
 Intervallo di sorveglianza T = 180 giorni:
 
-40
-
-−
+54
 
 a
-⋅ 0 , 28
-E 50 = M ⋅ 0 , 42 ⋅ 10 7 − E 50
+E50  M  0,42 10 7  E50
+ 0,28
 
 814.501.43
 
 Ordinanza sulla dosimetria
 
-19. Cs-137
+29. Cs-137
 1. Metabolismo
-Il cesio inalato (classe di assorbimento F) viene esalato in ragione del 50%. La restante
-metà raggiunge rapidamente la circolazione sanguigna (frazione di riassorbimento f1=1).
-Tale frazione si ripartisce uniformemente nel corpo intero. Il 10% di questa attività viene
-eliminata con un tempo di dimezzamento biologico di 2 giorni principalmente attraverso
-le vie urinarie; il restante 90% viene eliminato con un tempo di dimezzamento biologico
-di 110 giorni negli uomini e 70 giorni nelle donne. Per il controllo dell’incorporazione si
-utilizza il tempo di dimezzamento corrispondente al metabolismo maschile.
+Il 50 % del cesio inalato (classe di assorbimento F) viene esalato. La restante metà raggiunge
+rapidamente la circolazione sanguigna (frazione di riassorbimento f1=1). Tale frazione si
+ripartisce uniformemente nel corpo intero. Il 10 % di questa attività viene eliminata con un
+tempo di dimezzamento biologico di 2 giorni principalmente attraverso le vie urinarie; il
+restante 90 % viene eliminato con un tempo di dimezzamento biologico di 110 giorni negli
+uomini e 70 giorni nelle donne. Per il controllo dell’incorporazione si utilizza il tempo di
+dimezzamento corrispondente al metabolismo maschile.
 2. Metodi di misura
 Misura di sondaggio
-Misura diretta della radiazione gamma mediante un rivelatore dell’attività toracica. Poiché il Cesio passa rapidamente dai polmoni al corpo, non ci si può attendere che tale misura comprenda tutto il Cesio inalato. Si suppone così che venga misurato solo il 50%
-dell’attività incorporata.
-Soglia di misura: 9'000 Bq
+Misura diretta della radiazione gamma per mezzo di uno strumento di rivelazione dell’attività toracica. Poiché il cesio passa rapidamente dai polmoni al corpo, non ci si può attendere
+che tale misura comprenda tutto il cesio inalato. Si suppone così che venga misurato solo il
+50 % dell’attività incorporata
+Soglia di misura: 9000 Bq
 Misura d’incorporazione
-Misura dell’attività di Cs-137 M in Bq mediante un rivelatore a corpo intero.
+Misura dell’attività di Cs-137 M in Bq per mezzo di un contatore a corpo intero.
 3. Intervalli di sorveglianza T e lasso di tempo t tra l’evento e la prima misura
 Tsondaggio:
 
@@ -3387,32 +4237,30 @@ tevento:
 
 immediatamente
 
-4. Interpretazione senza tener conto di un’incorporazione antecedente
+4. Interpretazione senza tenere conto di un’incorporazione antecedente
 E50 =
-
 E50:
 M:
-einal:
+einh:
 m(t):
 t:
-t:
 
-M . {einal/m(t)}
-
+M.{einh/m(t)}
 Dose efficace impegnata in 50 anni in Sv
 Risultato della misura in Bq
 Fattore di dose in Sv/Bq
 Frazione di ritenzione
-Lasso di tempo in giorni tra la misura e l’incorporazione
+Lasso di tempo, in giorni, tra la misura e
+l’incorporazione.
 Se il momento di incorporazione è sconosciuto,
-si assume: t = T/2
+si assume t = T/2
 
-Intervallo di sorveglianza = 180 giorni
+Intervallo di sorveglianza T = 180 giorni
 
 t
 [giorni]
 
-einal /m(t)
+einh/m(t)
 [Sv/Bq]
 
 1
@@ -3422,7 +4270,6 @@ einal /m(t)
 5
 6
 7
-15
 
 1,1×10-8
 1,3×10-8
@@ -3431,52 +4278,654 @@ einal /m(t)
 1,6×10-8
 1,6×10-8
 1,6×10-8
-1,7×10-8
 
+15
 30
 60
 90
 180
 270
 
+1,7×10-8
 1,9×10-8
 2,2×10-8
 2,8×10-8
 4,8×10-8
 8,6×10-8
 
-5. Correzione in caso di incorporazione antecedente
-Intervallo di sorveglianza T = 180 giorni:
-
-E 50 = M ⋅ 2,8 ⋅ 10 −8 − E 50a ⋅ 0,33
-
-41
+55
 
 814.501.43
 
 Radioprotezione
 
-20. Th-232
-1. Metabolismo
-Il Torio-232 inalato (ipotesi: ossido o idrossido, classe di assorbimento S) viene eliminato in ragione del 90% in un lasso di tempo che va da qualche ora a qualche giorno attraverso le vie respiratorie e l’apparato digerente (frazione di riassorbimento f1=2×10-4).
-Circa il 5% rimane più a lungo nei polmoni. La permanenza nei polmoni è determinata, a
-causa del lungo tempo di dimezzamento fisico, dai meccanismi di clearance polmonare.
-Il torio che raggiunge la circolazione sanguigna viene principalmente depositato a lungo
-termine nel tessuto osseo, dove rilascia una dose relativamente elevata al midollo osseo a
-causa della continua ristrutturazione ossea.
+5. Correzione in caso di incorporazione antecedente
+Intervallo di sorveglianza T = 180 giorni::
 
+56
+
+E50  M  2,8  10 8  E50a  0,33
+
+814.501.43
+
+Ordinanza sulla dosimetria
+
+30. Sm-153
+1. Metabolismo
+Il samario inalato (classe di assorbimento M) viene rapidamente eliminato attraverso le vie
+respiratorie e l’apparato digerente (frazione di riassorbimento f1=0,0005). La piccola quantità di samario che raggiunge la circolazione sanguigna viene assorbita, per il 90 %, dal
+tessuto osseo e dal fegato, con un tempo di dimezzamento biologico di 3500 anni. La permanenza del Samario-153 nel corpo è quindi determinata dal tempo di dimezzamento fisico di
+46,7 ore.
+2. Metodi di misura
+Misura di sondaggio (obbligatoria)
+Una volta tolti i guanti, misura della contaminazione delle mani mediante un apposito
+rivelatore.
+Soglia di misura: 3000 Bq su 100 cm2
+Misura d’incorporazione
+Misura dell’attività di Sm-153 M in Bq per mezzo di un contatore a corpo intero.
+3. Intervalli di sorveglianza T e lasso di tempo t tra l’evento e la prima misura
+Tsondaggio:
+
+dopo ogni
+impiego
+
+Tmisura:
+
+in caso di superamento della soglia di
+misura
+
+tevento:
+
+immediatamente
+
+4. Interpretazione senza tenere conto di un’incorporazione antecedente
+E50 =
+E50:
+M:
+einh:
+m(t):
+t:
+
+M.{einh/m(t)}
+Dose efficace impegnata in 50 anni in Sv
+Risultato della misura in Bq
+Fattore di dose in Sv/Bq
+Frazione di ritenzione
+Lasso di tempo, in giorni, tra la misura e
+l’incorporazione.
+Se il momento di incorporazione è sconosciuto,
+si assume t = T/2
+
+t
+[giorni]
+
+einh/m(t)
+[Sv/Bq]
+
+1
+2
+3
+4
+5
+6
+7
+
+1,96×10-9
+5,31×10-9
+1,30×10-8
+2,61×10-8
+4,42×10-8
+6,83×10-8
+1,01×10-7
+
+10
+15
+20
+30
+
+3,05×10-7
+1,87×10-6
+1,14×10-5
+4,22×10-4
+
+57
+
+814.501.43
+
+Radioprotezione
+
+31. Er-169
+1. Metabolismo
+L’erbio inalato (classe di assorbimento M) viene rapidamente eliminato attraverso le vie
+respiratorie e l’apparato digerente (frazione di riassorbimento f1=0,0005). Circa il 5 %
+rimane fissato nei polmoni per lungo tempo. La permanenza di questa frazione nel corpo è
+determinata dal tempo di dimezzamento fisico di 9,4 giorni. La piccola quantità di erbio che
+raggiunge la circolazione sanguigna viene assorbita per il 65 % dal tessuto osseo e dal
+fegato, oppure direttamente eliminata.
+2. Metodi di misura
+Misura di sondaggio (obbligatoria)
+Una volta tolti i guanti, misura della contaminazione delle mani mediante un apposito rivelatore.
+Soglia di misura: 10 000 Bq su 100 cm2
+Misura d’incorporazione
+Misura della concentrazione Cu di Er-169 nelle urine in Bq/l, mediante contatore proporzionale dopo preparazione chimica.
+3. Intervalli di sorveglianza T e lasso di tempo t tra l’evento e la prima misura
+Tsondaggio:
+
+dopo ogni
+impiego
+
+Tmisura:
+
+in caso di superamento della soglia
+di misura
+
+tevento:
+
+1 giorno
+
+4. Interpretazione senza tenere conto di un’incorporazione antecedente
+E50 =
+E50:
+Cu:
+einh:
+m(t):
+t:
+
+58
+
+Cu.{einh/m(t)}
+Dose efficace impegnata in 50 anni in Sv
+Risultato della misura in Bq/l
+Fattore di dose in Sv/Bq
+Frazione escreta nelle urine giornalmente (=1,4 l) in l-1
+Lasso di tempo, in giorni, tra la misura e
+l’incorporazione.
+Se il momento di incorporazione è sconosciuto,
+si assume t = T/2
+
+t
+[giorni]
+
+einh/m(t)
+[Sv·l/Bq]
+
+1
+2
+3
+4
+5
+6
+7
+
+4,25×10-7
+4,75×10-6
+2,95×10-5
+4,60×10-5
+5,17×10-5
+5,65×10-5
+6,16×10-5
+
+10
+15
+20
+30
+
+8,05×10-5
+1,24×10-4
+1,91×10-4
+4,47×10-4
+
+814.501.43
+
+Ordinanza sulla dosimetria
+
+32. Lu-177
+1. Metabolismo
+Il lutezio inalato (classe di assorbimento M) viene rapidamente eliminato attraverso le vie
+respiratorie e l’apparato digerente (frazione di riassorbimento f1=0,0005). La piccola quantità di lutezio che raggiunge la circolazione sanguigna viene assorbita per il 62 % circa dal
+corpo (soprattutto dal tessuto osseo), con un tempo di dimezzamento biologico di 3500 anni.
+Il resto viene eliminato in misura analoga attraverso le feci e le urine. La permanenza del
+Lutezio-177 nel corpo è determinata dal tempo di dimezzamento fisico di 6,7 giorni.
+2. Metodi di misura
+Misura di sondaggio (obbligatoria)
+Una volta tolti i guanti, misura della contaminazione delle mani mediante un apposito
+rivelatore.
+Soglia di misura: 3000 Bq su 100 cm2
+Misura d’incorporazione
+Misura dell’attività di Lu-177 M in Bq per mezzo di un contatore a corpo intero.
+3. Intervalli di sorveglianza T e lasso di tempo t tra l’evento e la prima misura
+Tsondaggio: dopo ogni
+impiego
+
+Tmisura:
+
+in caso di superamento della soglia di
+misura
+
+tevento:
+
+immediatamente
+
+4. Interpretazione senza tenere conto di un’incorporazione antecedente
+E50 =
+E50:
+M:
+einh:
+m(t):
+t:
+
+M.{einh/m(t)}
+Dose efficace impegnata in 50 anni in Sv
+Risultato della misura in Bq
+Fattore di dose in Sv/Bq
+Frazione di ritenzione
+Lasso di tempo, in giorni, tra la misura e
+l’incorporazione.
+Se il momento di incorporazione è sconosciuto,
+si assume t = T/2
+
+t
+[giorni]
+
+einh/m(t)
+[Sv/Bq]
+
+1
+2
+3
+4
+5
+6
+7
+
+3,48×10-9
+7,63×10-9
+1,56×10-8
+2,58×10-8
+3,57×10-8
+4,38×10-8
+5,08×10-8
+
+10
+15
+20
+30
+
+7,27×10-8
+1,27×10-7
+2,23×10-7
+6,75×10-7
+
+59
+
+814.501.43
+
+Radioprotezione
+
+33. Re-186
+1. Metabolismo
+Il renio inalato (classe di assorbimento M) raggiunge rapidamente la tiroide, lo stomaco, il
+fegato e l’intestino. Si ritiene che il resto dell’attività si ripartisca uniformemente in tutto
+l’organismo. Circa il 70 % del renio viene eliminato attraverso feci e urine in parti uguali
+(frazione di riassorbimento f1 = 0,8) con un tempo di dimezzamento biologico di 1,6 giorni.
+2. Metodi di misura
+Misura di sondaggio
+Una volta tolti i guanti, misura della contaminazione delle mani mediante un apposito
+rivelatore.
+Soglia di misura: 3000 Bq su 100 cm2
+Misura d’incorporazione
+Misura dell’attività di Re-186 M in Bq per mezzo di un contatore a corpo intero.
+3. Intervalli di sorveglianza T e lasso di tempo t tra l’evento e la prima misura
+Tsondaggio:
+
+dopo ogni
+impiego
+
+Tmisura:
+
+in caso di superamento della soglia di
+misura
+
+tevento:
+
+immediatamente
+
+4. Interpretazione senza tenere conto di un’incorporazione antecedente
+E50 =
+E50:
+M:
+einh:
+m(t):
+t:
+
+60
+
+M.{einh/m(t)}
+Dose efficace impegnata in 50 anni in Sv
+Risultato della misura in Bq
+Fattore di dose in Sv/Bq
+Frazione di ritenzione
+Lasso di tempo, in giorni, tra la misura e
+l’incorporazione.
+Se il momento di incorporazione è sconosciuto,
+si assume t = T/2
+
+t
+[giorni]
+
+einh/m(t)
+[Sv/Bq]
+
+1
+2
+3
+4
+5
+6
+7
+
+2,74×10-9
+4,90×10-9
+8,22×10-9
+1,30×10-8
+1,94×10-8
+2,80×10-8
+3,90×10-8
+
+10
+15
+20
+30
+
+9,09×10-8
+2,89×10-7
+8,28×10-7
+6,22×10-6
+
+814.501.43
+
+Ordinanza sulla dosimetria
+
+34. Re-188
+1. Metabolismo
+Il renio inalato (classe di assorbimento M) raggiunge rapidamente la tiroide, lo stomaco, il
+fegato e l’intestino. Si ritiene che il resto dell’attività si ripartisca uniformemente in tutto
+l’organismo. Circa il 70 % del renio viene eliminato attraverso feci e urine in parti uguali
+(frazione di riassorbimento f1 = 0,8) con un tempo di dimezzamento biologico di 1,6 giorni.
+2. Metodi di misura
+Misura di sondaggio
+Una volta tolti i guanti, misura della contaminazione delle mani mediante un apposito
+rivelatore.
+Soglia di misura: 3000 Bq su 100 cm2
+Misura d’incorporazione
+Misura dell’attività di Re-188 M in Bq per mezzo di un contatore a corpo intero.
+3. Intervalli di sorveglianza T e lasso di tempo t tra l’evento e la prima misura
+Tsondaggio:
+
+dopo ogni
+impiego
+
+Tmisura:
+
+in caso di superamento della soglia di
+misura
+
+tevento:
+
+immediatamente
+
+4. Interpretazione senza tenere conto di un’incorporazione antecedente
+E50 =
+E50:
+M:
+einh:
+m(t):
+t:
+
+M.{einh/m(t)}
+Dose efficace impegnata in 50 anni in Sv
+Risultato della misura in Bq
+Fattore di dose in Sv/Bq
+Frazione di ritenzione
+Lasso di tempo, in giorni, tra la misura e
+l’incorporazione.
+Se il momento di incorporazione è sconosciuto,
+si assume t = T/2
+
+t
+[giorni]
+
+einh/m(t)
+[Sv/Bq]
+
+1
+2
+3
+4
+5
+6
+7
+
+3,75×10-9
+1,49×10-8
+5,53×10-8
+1,93×10-7
+6,43×10-7
+2,06×10-6
+6,33×10-6
+
+10
+15
+
+1,61×10-4
+2,75×10-2
+
+61
+
+814.501.43
+
+Radioprotezione
+
+35. Tl-201
+1. Metabolismo
+Il 50 % del tallio inalato (classe di assorbimento F) viene esalato. La restante metà raggiunge
+rapidamente la circolazione sanguigna (frazione di riassorbimento f1=1). Nella misura del
+97 %, questa parte viene ripartita omogeneamente in tutto il corpo; il 3 % restante si deposita
+nei reni. Il tallio è eliminato con un tempo di dimezzamento biologico di 10 giorni.
+2. Metodi di misura
+Misura di sondaggio
+Misura diretta della radiazione gamma per mezzo di uno strumento di rivelazione
+dell’attività toracica.
+Soglia di misura: 55 000 Bq
+Misura d’incorporazione
+Misura dell’attività di T1-201 M in Bq per mezzo di un contatore a corpo intero.
+3. Intervalli di sorveglianza T e lasso di tempo t tra l’evento e la prima misura
+Tsondaggio:
+
+14 giorni
+
+Tmisura:
+
+14 giorni
+
+tevento:
+
+immediatamente
+
+4. Interpretazione senza tenere conto di un’incorporazione antecedente
+E50 =
+E50:
+M:
+einh:
+m(t):
+
+M.{einh/m(t)}
+Dose efficace impegnata in 50 anni in Sv
+Risultato della misura in Bq
+Fattore di dose in Sv/Bq
+Frazione di ritenzione
+Intervallo di sorveglianza T = 14 giorni
+
+t:
+
+62
+
+Lasso di tempo, in giorni, tra la misura e
+l’incorporazione.
+Se il momento di incorporazione è sconosciuto,
+si assume t = T/2
+
+t
+[giorni]
+
+einh/m(t)
+[Sv/Bq]
+
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+
+0,16×10-9
+0,25×10-9
+0,35×10-9
+0,48×10-9
+0,66×10-9
+0,89×10-9
+1,19×10-9
+1,61×10-9
+2,16×10-9
+2,91×10-9
+
+14
+21
+
+9,55×10-9
+56,7×10-9
+
+814.501.43
+
+Ordinanza sulla dosimetria
+
+36. Ra-226
+1. Metabolismo
+Il radio inalato (classe di assorbimento M) viene eliminato, sull’arco di ore o di giorni,
+attraverso le vie respiratorie e l’apparato digerente (frazione di riassorbimento f1=0,2). Circa
+il 5 % rimane fissato nei polmoni per lungo tempo. La permanenza nei polmoni è determinata dai meccanismi di clearance polmonare. Il radio che raggiunge la circolazione sanguigna
+si deposita soprattutto nel tessuto osseo.
+2. Metodi di misura
+Misura di sondaggio
+Misura della concentrazione di attività α nell’aria del luogo di lavoro.
+Soglia di misura: 380 Bq h/m3 (valore integrato su un anno)
+Misura d’incorporazione
+Misure della concentrazione Cu di Ra-226 e dei nuclidi figli nelle urine in Bq/l.
+3. Intervalli di sorveglianza T e lasso di tempo t tra l’evento e la prima misura
+Tsondaggio:
+
+–
+
+Tmisura:
+
+180 giorni
+
+tevento:
+
+immediatamente
+
+4. Interpretazione senza tenere conto di un’incorporazione antecedente
+E50 =
+E50:
+Cu:
+Einh:
+m(t):
+t:
+
+Cu.{einh/m(t)}
+Dose efficace impegnata in 50 anni in Sv
+Risultato della misura in Bq/l
+Fattore di dose in Sv/Bq
+Frazione escreta nelle urine giornalmente (=1,4 l) in l-1
+Lasso di tempo, in giorni, tra la misura e
+l’incorporazione.
+Se il momento di incorporazione è sconosciuto,
+si assume t = T/2
+
+Intervallo di sorveglianza T = 180 giorni
+
+t
+[giorni]
+
+einh/m(t)
+[Sv·l/Bq]
+
+1
+2
+3
+4
+5
+6
+7
+
+0,20×10-2
+0,99×10-2
+1,50×10-2
+2,11×10-2
+2,93×10-2
+4,03×10-2
+5,42×10-2
+
+15
+30
+60
+90
+180
+270
+
+17,6×10-2
+32,6×10-2
+48,8×10-2
+68,8×10-2
+151×10-2
+275×10-2
+
+5. Correzione in caso di incorporazione antecedente
+Intervallo di sorveglianza T = 180 giorni:
+
+E50  M  6,9  10 1  E50a  0,25
+
+63
+
+814.501.43
+
+Radioprotezione
+
+37. Th-232
+1. Metabolismo
+Il 90 % del Torio-232 inalato (ipotesi: ossido o idrossido, classe di assorbimento S) viene
+eliminato, sull’arco di ore o di giorni, attraverso le vie respiratorie e l’apparato digerente
+(frazione di riassorbimento f1=2×10-4). Circa il 5 % rimane fissato nei polmoni per lungo
+tempo. La permanenza nei polmoni è determinata, a causa del lungo tempo di dimezzamento
+fisico, dai meccanismi di clearance polmonare. Il torio che raggiunge la circolazione sanguigna viene principalmente depositato a lungo termine nel tessuto osseo, dove rilascia una dose
+relativamente elevata al midollo osseo a causa della continua ristrutturazione ossea.
 2. Metodi di misura
 Misura di sondaggio (obbligatoria)
 Misura della concentrazione di Torio-232 nell’aria del luogo di lavoro (sorveglianza
 dell’aria).
-Soglia di misura: 70 Bq.h/m3 (valore integrato su un anno)
-In caso di superamento della soglia di misura, vengono raccolte e misurate le feci e le
-urine dei primi 3 giorni. Se la misura risulta superiore a 10 volte la soglia di misura, si
-effettua anche una misura con un rivelatore a corpo intero.
-A complemento delle misure di sondaggio, si effettua ogni anno una misura della concentrazione Cu nelle urine di Th-232 in Bq/l.
-
+Soglia di misura: 70 Bq h/m3 (valore integrato su un anno)
+In caso di superamento della soglia di misura, vengono raccolte e misurate le feci e le urine
+dei primi 3 giorni. Se la misura risulta superiore a 10 volte la soglia, si effettua anche una
+misura con un rivelatore a corpo intero.
+A complemento delle misure di sondaggio, si effettua ogni anno una misura della concentrazione Cu di Th-232 nelle urine in Bq/l.
 3. Intervalli di sorveglianza T e lasso di tempo t tra l’evento e la prima misura
 Tsondaggio:
+
+64
 
 –
 
@@ -3488,117 +4937,112 @@ tevento:
 
 immediatamente
 
-4. Interpretazione senza tener conto di un’incorporazione antecedente
+814.501.43
+
+Ordinanza sulla dosimetria
+
+4. Interpretazione senza tenere conto di un’incorporazione antecedente
 Ciascun risultato positivo deve essere analizzato singolarmente.
-E50
-E50
-E50
+E50.= Cu.{einh/m(t)}
+E50.= Mst.{einh/m(t)}
+E50.= M.{einh/m(t)}
 
 E50:
 Cu:
-M s:
+Mst:
 M:
-einal:
+einh:
 m(t):
+
 t:
 
-Cu⋅{einal/m(t)} nel caso di misura delle
-urine
-Ms⋅{einal/m(t)} nel caso di misura delle
-feci
-M⋅{einal/m(t)} nel caso di misura
-dell’intero corpo
-Dose efficace impegnata in 50 anni in Sv
+nel caso di misura delle urine
+nel caso di misura delle feci
+nel caso di misura dell’intero
+corpo
+
+Dose efficace impegnata in 50 anni in
+Sv
 Risultato della misura in Bq/l (urine)
-Risultato della misura in Bq/giorno (feci)
-Risultato della misura in Bq(corpo
+Risultato della misura in Bq/g (feci)
+Risultato della misura in Bq (corpo
 intero)
 Fattore di dose in Sv/Bq
-Frazione di escrezione giornaliera
-nelle urine (=1,4 l) in l-1 o nelle feci
-in g-1 o ritenzione nell’intero corpo.
-Lasso di tempo in giorni
-tra la misura e l’incorporazione.
-Se il momento di incorporazione
-è sconosciuto, si assume: t = T/2.
-
-42
+Frazione di escrezione giornaliera nelle
+urine (=1,4 l) in l-1 o nelle feci in g-1 o
+ritenzione nell’intero corpo.
+Lasso di tempo, in giorni, tra la misura
+e l’incorporazione.
+Se il momento di incorporazione è
+sconosciuto, si assume t = T/2
 
 Urine
+einh/m(t)
+[Sv.l/Bq]
 
 Feci
-einal/m(t)
-
-[gio
-rni]
-
-einal/m
-(t)
-[Sv.l/
-Bq]
+einh./m(t)
+[Sv g/Bq]
 
 Corpo
 intero
-einal/m(t)
-
-[Sv.g/Bq]
-
+einh/m(t)
 [Sv/Bq]
 
 1
 2
+
+1,3
+5,1
+
+0,011×10-2
+0,0075×10-2
+
+0,24×10-4
+0,48×10-4
+
 3
 4
 5
 
-1,3
-5,1
 8,8
 11
 12
 
-0,011×10-2
-0,0075×10-2
 0,014×10-2
 0,034×10-2
 0,086×10-2
 
-0,24×10-4
-0,48×10-4
 0,86×10-4
 1,3×10-4
 1,6×10-4
 
 6
 7
-
-13
-15
-
-0,21×10-2
-0,48×10-2
-
-1,8×10-4
-1,9×10-4
-
 15
 30
 45
 90
 180
 
+13
+15
 22
 28
 34
 44
 53
 
+0,21×10-2
+0,48×10-2
 2,4×10-2
 3,4×10-2
 4,8×10-2
 11×10-2
 32×10-2
 
+1,8×10-4
+1,9×10-4
 2,1×10-4
 2,4×10-4
 2,6×10-4
@@ -3606,28 +5050,32 @@ einal/m(t)
 3,6×10-4
 
 t
+[giorni]
+
+65
 
 814.501.43
 
-Ordinanza sulla dosimetria
+Radioprotezione
 
-21. U-235
+38. U-235
 1. Metabolismo
-L’uranio inalato (ipotesi: ossido, classe di assorbimento S) viene eliminato in ragione del
-90% in un tempo che va da qualche ora a qualche giorno attraverso le vie respiratorie e
-l’apparato digerente (frazione di riassorbimento f1=2×10-3). Circa il 5% resta più a lungo
-nei polmoni. La permanenza nei polmoni è determinata dai meccanismi di clearance
-polmonare. L’uranio che raggiunge la circolazione sanguigna viene eliminato molto efficacemente attraverso i reni. La dose polmonare domina; la ritenzione ossea è di poca importanza. Nel caso di composti solubili come UF6, bisogna porre attenzione anche alla
-tossicità chimica.
+Il 90 % dell’uranio inalato (ipotesi: ossido, classe di assorbimento S) viene eliminato,
+sull’arco di ore o di giorni, attraverso le vie respiratorie e l’apparato digerente (frazione di
+riassorbimento f1=2×10-3). Circa il 5 % rimane fissato nei polmoni per lungo tempo. La
+permanenza nei polmoni è determinata dai meccanismi di clearance polmonare. L’uranio che
+raggiunge la circolazione sanguigna viene eliminato molto efficacemente attraverso i reni. La
+dose polmonare domina; la ritenzione ossea è di poca importanza. Nel caso di composti
+solubili come UF6, bisogna prestare attenzione anche alla tossicità chimica.
 2. Metodi di misura
-Misura di sondaggio (obbligatoria)
-Misura della concentrazione di Uranio-235 nell’aria del luogo di lavoro (sorveglianza
-dell’aria).
-Soglia di misura: 140 Bq.h/m3 (valore integrato su un anno)
-In caso di superamento della soglia di misura, si raccolgono e misurano le feci e le urine
+Misura di sondaggio
+Misura della concentrazione di U-235 nell’aria del luogo di lavoro (sorveglianza dell’aria
+respirabile).
+Soglia di misura: 140 Bq h/m3 (valore integrato su un anno)
+In caso di superamento della soglia di misura, vengono raccolte e misurate le feci e le urine
 dei primi 3 giorni.
 Misura d’incorporazione
-Misura della concentrazione di U-235 nelle urine Cu in Bq/l.
+Misura della concentrazione Cu di U-235 nelle urine in Bq/l.
 3. Intervalli di sorveglianza T e lasso di tempo t tra l’evento e la prima misura
 Tsondaggio:
 
@@ -3641,57 +5089,54 @@ tevento:
 
 immediatamente
 
-4. Interpretazione senza tener conto di un’incorporazione antecedente
-Ogni risultato positivo deve essere valutato singolarmente.
+4. Interpretazione senza tenere conto di un’incorporazione antecedente
+Ogni risultato positivo dev’essere analizzato singolarmente.
 E50 =
 E50 =
-
-Cu⋅{einal/m(t)}
-Ms⋅{einal/m(t)}
-
 E50:
 Cu:
-M s:
-einal:
+Mst:
+einh:
 m(t):
-
-Dose efficace impegnata in 50 anni in Sv
-Risultato della misura in Bq/l (urine)
-Risultato della misura in Bq/j (feci)
-Fattore di dose in Sv/Bq
-Frazione di escrezione giornaliera nelle urine
-(=1,4 l) in l-1 o nelle feci in g-1.
-
 t:
 
-Lasso di tempo in giorni tra la misura e
-l’incorporazione
-Se il momento di incorporazione
-è sconosciuto, si assume: t = T/2
+66
+
+Cu.{einh/m(t)}
+Mst.{einh/m(t)}
 
 t
 [giorni]
 
-Urine
-einal/m(t)
-[Sv.l/Bq]
-
-Feci
-einal/m(t)
-[Sv.g/Bq]
-
 1
+Dose efficace impegnata in 50 anni in Sv
 2
+Risultato della misura in Bq/l (urine)
 3
+Risultato della misura in Bq/g (feci)
 4
+Fattore di dose in Sv/Bq
 5
-6
+Frazione di escrezione giornaliera nelle urine 6
+(=1,4 l) ) in l-1 o nelle feci in g-1.
 7
+Lasso di tempo, in giorni, tra la misura e
 15
+l’incorporazione.
 30
+Se il momento di incorporazione è
 45
+sconosciuto, si assume t = T/2
 90
 180
+
+Urine
+einh/m(t)
+[Sv·l/Bq]
+
+Feci
+einh/m(t)
+[Sv·g/Bq]
 
 0,012
 0,19
@@ -3703,8 +5148,6 @@ einal/m(t)
 0,71
 1,1
 1,4
-2,0
-2,6
 
 0,055×10-3
 0,038×10-3
@@ -3716,32 +5159,34 @@ einal/m(t)
 12×10-3
 17×10-3
 24×10-3
+
+2,0
+2,6
+
 55×10-3
 165×10-3
 
-43
-
 814.501.43
 
-Radioprotezione
+Ordinanza sulla dosimetria
 
-22. U-238
+39. U-238
 1. Metabolismo
-L’uranio inalato (ipotesi: ossido, classe di assorbimento S) viene eliminato in ragione del
-90% in un tempo che va da qualche ora a qualche giorno attraverso le vie respiratorie e
-l’apparato digerente (frazione di riassorbimento f1=2×10-3). Circa il 5% resta più a lungo nei
-polmoni. La permanenza nei polmoni è determinata dai meccanismi di clearance polmonare.
-L’uranio che raggiunge la circolazione sanguigna viene eliminato molto efficacemente attraverso i reni. La dose polmonare domina; la ritenzione ossea è di poca importanza. Nel caso
-di composti di Uranio solubili come l’UF6 domina la tossicità chimica.
+Il 90 % dell’uranio inalato (ipotesi: ossido, classe di assorbimento S) viene eliminato,
+sull’arco di ore o di giorni, attraverso le vie respiratorie e l’apparato digerente (frazione di
+riassorbimento f1=2×10-3). Circa il 5% rimane fissato nei polmoni per lungo tempo. La
+permanenza nei polmoni è determinata dai meccanismi di clearance polmonare. L’uranio che
+raggiunge la circolazione sanguigna viene eliminato molto efficacemente attraverso i reni. La
+dose polmonare domina; la ritenzione ossea è di poca importanza. Nel caso di composti di
+uranio solubili come l’UF6 domina la tossicità chimica.
 2. Metodi di misura
 Misura di sondaggio
-Misura della concentrazione di Uranio-238 nell’aria del luogo di lavoro (sorveglianza
-dell’aria).
-Soglia di misura: 150 Bq⋅h/m3 (valore integrato su un anno).
-In caso di superamento della soglia di misura, si raccolgono e misurano le feci e le urine
+Misura della concentrazione di U-238 nell’aria del luogo di lavoro (sorveglianza dell’aria).
+Soglia di misura: 150 Bq h/m3 (valore integrato su un anno)
+In caso di superamento della soglia di misura, vengono raccolte e misurate le feci e le urine
 dei primi 3 giorni.
 Misura d’incorporazione
-Misura della concentrazione di U-238 nelle urine Cu in Bq/l.
+Misura della concentrazione Cu di U-238 nelle urine in Bq/l.
 3. Intervalli di sorveglianza T e lasso di tempo t tra l’evento e la prima misura
 Tsondaggio:
 
@@ -3755,59 +5200,52 @@ tevento:
 
 immediatamente
 
-4. Interpretazione senza tener conto di un’incorporazione antecedente
+4. Interpretazione senza tenere conto di un’incorporazione antecedente
 Ogni risultato positivo deve essere analizzato singolarmente.
 E50 =
 E50 =
-
-Cu-{einal/m(t)}
-Ms-{einal/m(t)}
-
 E50:
 Cu:
-M s:
-einal:
+Mst:
+einh:
 m(t):
-
-Dose efficace impegnata in 50 anni in Sv
-Risultato della misura in Bq/l (urine)
-Risultato della misura in Bq/g (feci)
-Fattore di dose in Sv/Bq
-Frazione di escrezione giornaliera nelle urine
-(=1,4 l) in l-1 o nelle feci in g-1.
-
 t:
 
-Lasso di tempo in giorni tra la misura
-e l’incorporazione.
-Se il momento di incorporazione
-è sconosciuto, si assume: t = T/2
-
-44
+Cu.{einh/m(t)}
+Mst.{einh/m(t)}
 
 t
 [giorni]
 
-Urine
-einal/m(t)
-[Sv.l/Bq]
-
-Feci
-einal/m(t)
-[Sv.g/Bq]
-
 1
+Dose efficace impegnata in 50 anni in Sv
 2
+Risultato della misura in Bq/l (urine)
 3
+Risultato della misura in Bq/g (feci)
 4
+Fattore di dose in Sv/Bq
 5
-6
+Frazione di escrezione giornaliera nelle urine 6
+(=1,4 l) ) in l-1 o nelle feci in g-1.
 7
+Lasso di tempo, in giorni, tra la misura e
 15
+l’incorporazione.
 30
+Se il momento di incorporazione è
 45
+sconosciuto, si assume t = T/2
 90
 180
+
+Urine
+einh/m(t)
+[Sv·l/Bq]
+
+Feci
+einh/m(t)
+[Sv·g/Bq]
 
 0,011
 0,18
@@ -3819,8 +5257,6 @@ einal/m(t)
 0,67
 1,0
 1,3
-1,9
-2,4
 
 0,052×10-3
 0,036×10-3
@@ -3832,31 +5268,36 @@ einal/m(t)
 12×10-3
 16×10-3
 23×10-3
+
+1,9
+2,4
+
 52×10-3
 154×10-3
 
+67
+
 814.501.43
 
-Ordinanza sulla dosimetria
+Radioprotezione
 
-23. Np-237
+40. Np-237
 1. Metabolismo
-Il nettunio inalato (ipotesi: classe di assorbimento M) viene eliminato in ragione del 90%
-in un tempo che va da qualche ora a qualche giorno attraverso le vie respiratorie e
-l’apparato digerente (frazione di riassorbimento f1=5×10-4). Circa il 5% resta più a lungo
-nei polmoni. La permanenza relativamente breve nei polmoni è determinata dai meccanismi di clearance polmonare. Il nettunio che raggiunge la circolazione sanguigna viene
-depositato per tempi lunghi nel tessuto osseo e nel fegato. Il midollo osseo e le cellule
-germinali ricevono così delle dosi relativamente elevate. Quando la clearance polmonare
-è avanzata, l’eliminazione ha luogo principalmente per via urinaria.
+Il 90 % del nettunio inalato (ipotesi: classe di assorbimento M) viene eliminato, sull’arco di
+ore o di giorni, attraverso le vie respiratorie e l’apparato digerente (frazione di riassorbimento f1=5×10-4). Circa il 5 % rimane fissato nei polmoni per lungo tempo. La permanenza
+relativamente breve nei polmoni è determinata dai meccanismi di clearance polmonare. Il
+nettunio che raggiunge la circolazione sanguigna viene depositato per tempi lunghi nel
+tessuto osseo e nel fegato. Il midollo osseo e le cellule germinali ricevono così delle dosi
+relativamente elevate. Quando la clearance polmonare è avanzata, l’eliminazione ha luogo
+principalmente per via urinaria.
 2. Metodi di misura
 Misura di sondaggio
-Misura della concentrazione di Nettunio-237 nell’aria del luogo di lavoro (sorveglianza
-dell’aria respirata).
-Soglia di misura: 60 Bq-h/m3 (valore integrato su un anno).
-In caso di superamento della soglia di misura, vengono raccolte e misurate le feci e le
-urine dei primi 3 giorni.
+Misura della concentrazione di Np-237 nell’aria del luogo di lavoro (sorveglianza dell’aria).
+Soglia di misura: 60 Bq h/m3 (valore integrato su un anno)
+In caso di superamento della soglia di misura, vengono raccolte e misurate le feci e le urine
+dei primi 3 giorni.
 Misura d’incorporazione
-Misura della concentrazione di Np 237 nelle urine Cu in Bq/l.
+Misura della concentrazione Cu di Np-237 nelle urine in Bq/l
 3. Intervalli di sorveglianza T e lasso di tempo t tra l’evento e la prima misura
 Tsondaggio:
 
@@ -3870,78 +5311,83 @@ tevento:
 
 immediatamente
 
-4. Interpretazione senza tener conto di un’incorporazione antecedente
+4. Interpretazione senza tenere conto di un’incorporazione antecedente
 Ogni risultato positivo deve essere analizzato singolarmente.
-E50 = Cu.{einal/m(t)} nel caso di misura
-Urine
-Feci
-delle urine
-.
-E50 = Ms {einal/m(t)} nel caso di misura
-t
-einal/m(t) einal/m(t)
-delle feci
-.
-E50 = M {einal/m(t)} nel caso di misura
-[giorni] [Sv.l/Bq] [Sv.g/Bq]
-dei polmoni
-1
-3,4×10-3 0,014×10-2
+E50.= Cu.{einh/m(t)} nel caso di misura delle urine,
+E50.= Mst.{einh/m(t)} nel caso di misura delle feci
+E50.= M.{einh/m(t)} nel caso di misura dei polmoni
 E50:
-Dose efficace impegnata
-2
-1,6×10-2 0,010×10-2
-in 50 anni in Sv
 Cu:
-Risultato della misura in Bq/l
-3
-3,0×10-2 0,019×10-2
-(urine)
-M s:
-Risultato della misura in Bq/g
-4
-4,4×10-2 0,045×10-2
-(feci)
+Mst:
 M:
-Risultato della misura in Bq
+einh:
+m(t):
+
+t:
+
+68
+
+Urine
+t
+einh/m(t)
+[giorni] [Sv·l/Bq]
+
+1
+Dose efficace impegnata in 50 anni in Sv 2
+Risultato della misura in Bq/l (urine)
+3
+Risultato della misura in Bq/g (feci)
+4
+Risultato della misura in Bq (polmoni)
 5
-6,2×10-2 0,12×10-2
-(polmoni)
-einal:
 Fattore di dose in Sv/Bq
 6
-8,1×10-2 0,28×10-2
-7
-0,11
-0,65×10-2
-m(t):
-Frazione di escrezione giornaliera
-nelle urine (=1,4 l) in l-1 o nelle feci
+Frazione di escrezione giornaliera nelle 7
+urine (=1,4 l) in l-1 o nelle feci in g-1 o
 15
-0,21
-3,6×10-2
-in g-1 o ritenzione nei polmoni.
+ritenzione nei polmoni.
 30
-0,27
-5,4×10-2
-t:
-Lasso di tempo in giorni
-45
-0,32
-7,9×10-2
-tra la misura e l’incorporazione
+Lasso di tempo, in giorni, tra la misura e 45
+l’incorporazione.
 90
-0,48
-0,23
-Se il momento di incorporazione
+Se il momento di incorporazione è
 180
-0,78
-1,0
-è sconosciuto, si assume: t = T/2
+sconosciuto, si assume t = T/2
 
-Polmoni
-einal/m(t)
+3,4×10-3
+1,6×10-2
+3,0×10-2
+4,4×10-2
+6,2×10-2
+8,1×10-2
+0,11
+0,21
+0,27
+0,32
+0,48
+0,78
+
+Feci
+einh/m(t)
+[Sv·g/Bq]
+
+Giorni
+einh/m(t)
 [Sv/Bq]
+
+0,014×10-2
+0,010×10-2
+0,019×10-2
+0,045×10-2
+0,12×10-2
+0,28×10-2
+0,65×10-2
+3,6×10-2
+5,4×10-2
+7,9×10-2
+0,23
+1,0
+
 2,6×10-4
 2,7×10-4
 2,7×10-4
@@ -3955,27 +5401,26 @@ einal/m(t)
 6,8×10-4
 13×10-4
 
-45
-
 814.501.43
 
-Radioprotezione
+Ordinanza sulla dosimetria
 
-24. Pu-239
+41. Pu-239
 1. Metabolismo
-Il plutonio inalato (ipotesi: ossido, classe di assorbimento S) viene eliminato in ragione
-del 90% in un tempo che va da qualche ora a qualche giorno attraverso le vie respiratorie
-e l’apparato digerente (frazione di riassorbimento f1 =1×10-5). Circa il 5% resta più a
-lungo nei polmoni. La permanenza nei polmoni è determinata dai meccanismi di clearance polmonare. Il plutonio che raggiunge la circolazione sanguigna viene depositato e
-vi resta a lungo termine nel fegato e nel tessuto osseo, dose rilascia una dose relativamente elevata al midollo osseo a causa della continua ristrutturazione ossea.
+Il 90 % del plutonio inalato (ipotesi: ossido, classe di assorbimento S) viene eliminato,
+sull’arco di ore o di giorni, attraverso le vie respiratorie e l’apparato digerente (frazione di
+riassorbimento f1=1×10-5). Circa il 5 % rimane fissato nei polmoni per lungo tempo. La
+permanenza nei polmoni è determinata dai meccanismi di clearance polmonare. Il plutonio
+che raggiunge la circolazione sanguigna viene depositato e vi resta a lungo termine nel
+fegato e nel tessuto osseo, dose rilascia una dose relativamente elevata al midollo osseo a
+causa della continua ristrutturazione ossea.
 2. Metodi di misura
 Misura di sondaggio (obbligatoria)
-Misura della concentrazione di Plutonio-239 nell’aria del luogo di lavoro (sorveglianza
-dell’aria respirata).
-Soglia di misura: 100 Bq.h/m3 (valore integrato su un anno).
-In caso di superamento della soglia di misura, vengono raccolte e misurate le feci e le
-urine dei primi 3 giorni.
-A complemento della misura di sondaggio si effettua ogni anno una misura della concentrazione di Pu-239 nelle urine Cu .
+Misura della concentrazione di Pu-239 nell’aria del luogo di lavoro (sorveglianza dell’aria).
+Soglia di misura: 100 Bq h/m3 (valore integrato su un anno)
+In caso di superamento della soglia di misura, vengono raccolte e misurate le feci e le urine
+dei primi 3 giorni.
+A complemento della misura di sondaggio si effettua ogni anno una misura della concentrazione Cu di Pu-239 nelle urine in Bq/l.
 3. Intervalli di sorveglianza T e lasso di tempo t tra l’evento e la prima misura
 Tsondaggio:
 
@@ -3989,44 +5434,44 @@ tevento:
 
 immediatamente
 
-4. Interpretazione senza tener conto di un’incorporazione antecedente
+4. Interpretazione senza tenere conto di un’incorporazione antecedente
 Ogni risultato positivo deve essere analizzato singolarmente.
 E50 =
 E50 =
 
-Cu-{einal/m(t)} nel caso di misura delle urine
-Ms-{einal/m(t)} nel caso di misura delle feci
+Cu.{einh/m(t)} nel caso di misura delle urine
+Mst.{einh/m(t)} nel caso di misura delle feci
 
 E50:
 Cu:
-M s:
-einal:
+Mst:
+einh:
 m(t):
 
 Dose efficace impegnata in 50 anni in Sv
 Risultato della misura in Bq/l (urine)
 Risultato della misura in Bq/g (feci)
 Fattore di dose in Sv/Bq
-Frazione di escrezione giornaliera
-nelle urine (=1,4 l) in l-1 o nelle feci in g-1
+Frazione di escrezione giornaliera nelle
+urine (=1,4 l) ) in l-1 o nelle feci in g-1.
 
 t:
 
-Lasso di tempo in giorni tra la misura
-e l’incorporazione.
-Se il momento di incorporazione
-è sconosciuto, si assume: t = T/2
+Lasso di tempo, in giorni, tra la misura e
+l’incorporazione.
+Se il momento di incorporazione è
+sconosciuto, si assume t = T/2
 
-46
+t
+[giorni]
 
 Urine
-t
-einal/m(t)
-[giorni] [Sv.l/Bq]
+einh/m(t)
+[Sv·l/Bq]
 
 Feci
-einal/m(t)
-[Sv.g/Bq]
+einh/m(t)
+[Sv·g/Bq]
 
 1
 2
@@ -4038,21 +5483,6 @@ einal/m(t)
 15
 30
 45
-90
-180
-
-0,0075×10-2
-0,0052×10-2
-0,0099×10-2
-0,024×10-2
-0,059×10-2
-0,15×10-2
-0,33×10-2
-1,7×10-2
-2,4×10-2
-3,3×10-2
-7,5×10-2
-22×10-2
 
 5,1
 8,3
@@ -4064,32 +5494,55 @@ einal/m(t)
 61
 68
 68
+
+0,0075×10-2
+0,0052×10-2
+0,0099×10-2
+0,024×10-2
+0,059×10-2
+0,15×10-2
+0,33×10-2
+1,7×10-2
+2,4×10-2
+3,3×10-2
+
+90
+180
+
 73
 73
+
+7,5×10-2
+22×10-2
+
+69
 
 814.501.43
 
-Ordinanza sulla dosimetria
+Radioprotezione
 
-25. Am-241
+42. Am-241
 1. Metabolismo
-L’americio inalato (tutti i composti; ipotesi: classe di assorbimento M) viene eliminato in
-ragione del 90% in un tempo che va da qualche ora a qualche giorno attraverso le vie respiratorie e l’apparato digerente (frazione di riassorbimento f1=5×10-4). Circa il 5% resta
-più a lungo nei polmoni. La permanenza relativamente breve nei polmoni è determinata
-dai meccanismi di clearance polmonare. L’americio che raggiunge la circolazione sanguigna viene depositato per tempi lunghi nel tessuto osseo e nel fegato. Il midollo osseo e
-le cellule germinali ricevono così delle dosi relativamente elevate. Quando la clearance
-polmonare è avanzata, l’eliminazione ha luogo principalmente per via urinaria.
+Il 90 % dell’americio inalato (tutti i composti; ipotesi: classe di assorbimento M) viene
+eliminato, sull’arco di ore o di giorni, attraverso le vie respiratorie e l’apparato digerente
+(frazione di riassorbimento f1=5×10-4). Circa il 5 % rimane fissato nei polmoni per lungo
+tempo. La permanenza relativamente breve nei polmoni è determinata dai meccanismi di
+clearance polmonare. L’americio che raggiunge la circolazione sanguigna viene depositato
+per tempi lunghi nel tessuto osseo e nel fegato. Il midollo osseo e le cellule germinali ricevono così delle dosi relativamente elevate. Quando la clearance polmonare è avanzata,
+l’eliminazione ha luogo principalmente per via urinaria.
 2. Metodi di misura
 Misura di sondaggio
-Misura della concentrazione di Americio-241 nell’aria del luogo di lavoro (sorveglianza
-dell’aria respirata).
-Soglia di misura: 30 Bq.h/m3 (valore integrato su un anno).
-In caso di superamento della soglia di misura, vengono raccolte e misurate le feci e le
-urine dei primi 3 giorni. Se la misura è superiore a 10 volte la soglia di misura, si determina anche l’attività nei polmoni mediante uno strumento di misura per l’attività toracica.
+Misura della concentrazione di Am-241 nell’aria del luogo di lavoro (sorveglianza dell’aria).
+Soglia di misura: 30 Bq h/m3 (valore integrato su un anno)
+In caso di superamento della soglia di misura, vengono raccolte e misurate le feci e le urine
+dei primi 3 giorni. Se la misura è superiore a 10 volte la soglia, si determina anche l’attività
+nei polmoni mediante uno strumento di misura per l’attività toracica.
 Misura d’incorporazione
-Misura della concentrazione di Am-241 nelle urine Cu in Bq/l.
+Misura della concentrazione Cu di Am-241 nelle urine in Bq/l
 3. Intervalli di sorveglianza T e lasso di tempo t tra l’evento e la prima misura
 Tsondaggio:
+
+70
 
 –
 
@@ -4101,81 +5554,43 @@ tevento:
 
 immediatamente
 
-4. Interpretazione senza tener conto di un’incorporazione antecedente
+814.501.43
+
+Ordinanza sulla dosimetria
+
+4. Interpretazione senza tenere conto di un’incorporazione antecedente
 Ogni risultato positivo deve essere analizzato singolarmente.
-E50 = Cu-{einal/m(t)} nel caso di misura
 Urine
-Feci
-delle urine
-E50 = Ms-{einal/m(t)} nel caso di misura
-t
-einal/m(t)
-einal/m(t)
-delle feci
+E50.= Cu.{einh/m(t)} nel caso di misura delle urine
+einh/m(t)
+E50.= Mst.{einh/m(t)} nel caso di misura delle feci t[gior [Sv·l/Bq]
 .
-E50 = M-{einal/m(t)} nel caso di misura
-[giorni [Sv l/Bq] [Sv.g/Bq]
-dei polmoni
-1
-0,021
-0,025×10-2
-E50:
-Dose efficace impegnata in 50 anni
-2
-0,16
-0,018×10-2
-in Sv
-Cu:
-Risultato della misura in Bq/l (urine)
-3
-0,29
-0,034×10-2
-M s:
-Risultato della misura in Bq/g (feci)
-4
-0,42
-0,082×10-2
-M:
-Risultato della misura in Bq
-5
-0,53
-0,21×10-2
-(polmoni)
-einal:
-Fattore di dose in Sv/Bq
-6
-0,60
-0,51×10-2
-7
-0,65
-1,2×10-2
-m(t): Frazione di escrezione giornaliera
-nelle urine (=1,4 l) in l-1 o nelle feci
-15
-0,97
-6,4×10-2
-in g-1 o ritenzione nei polmoni.
-30
-1,5
-9,6×10-2
-t:
-Lasso di tempo in giorni tra la
-45
-1,8
-14×10-2
-misura e l’incorporazione
-90
-2,4
-41×10-2
-Se il momento di incorporazione
-180
-3,4
-159×10-2
-è sconosciuto, si assume: t = T/2
+.
+nel caso di misura dei
+E50 = M {einh/m(t)}
+ni]
+
+Feci
+einh/m(t)
+[Sv·g/Bq]
 
 Polmoni
-einal/m(t)
+einh/m(t)
 [Sv/Bq]
+
+0,025×10-2
+0,018×10-2
+0,034×10-2
+0,082×10-2
+0,21×10-2
+0,51×10-2
+1,2×10-2
+6,4×10-2
+9,6×10-2
+14×10-2
+41×10-2
+159×10-2
+
 4,7×10-4
 4,8×10-4
 4,9×10-4
@@ -4189,32 +5604,98 @@ einal/m(t)
 12×10-4
 23×10-4
 
-47
+polmoni
+
+E50:
+Cu:
+Mst:
+M:
+einh:
+m(t):
+
+Dose efficace impegnata in 50 anni in Sv
+Risultato della misura in Bq/l (urine)
+Risultato della misura in Bq/g (feci)
+Risultato della misura in Bq (polmoni)
+Fattore di dose in Sv/Bq
+Frazione di escrezione giornaliera nelle
+urine (=1,4 l) ) in l-1 o nelle feci in g-1 o
+ritenzione nei polmoni.
+
+t:
+
+Lasso di tempo, in giorni, tra la misura e
+l’incorporazione.
+Se il momento di incorporazione è
+sconosciuto, si assume t = T/2
+
+1
+2
+3
+4
+5
+6
+7
+15
+30
+45
+90
+180
+
+0,021
+0,16
+0,29
+0,42
+0,53
+0,60
+0,65
+0,97
+1,5
+1,8
+2,4
+3,4
+
+71
 
 814.501.43
 
 Radioprotezione
 
 Spiegazioni riguardanti le schede caratteristiche specifiche
-Le schede caratteristiche specifiche dei radionuclidi sono stabilite secondo uno
-schema unificato. Ogni scheda comprende 5 parti. Nella prima viene dato un cenno
-del metabolismo e della sostanza. I metodi di misura di incorporazione e di selezione sono indicati nella seconda parte. Quando la soglia di misura non viene superata, in generale si può assumere che la dose effettiva impegnata annuale non supera
-1 mSv. Nella parte seguente sono indicati gli intervalli di sorveglianza. Gli ultimi
-due paragrafi permettono l’interpretazione dei risultati delle misure secondo
-l’appendice 9.
-
+Le schede caratteristiche specifiche dei radionuclidi sono stabilite secondo uno schema unificato. Ogni scheda comprende 5 parti. Nella prima viene dato un cenno del
+metabolismo dell’isotopo. I metodi di misura di incorporazione e di sondaggio sono
+indicati nella seconda parte. Quando la soglia di misura non viene superata, in generale si può assumere che la dose effettiva impegnata annuale non supera 1 mSv.
+Nella parte seguente sono indicati gli intervalli di sorveglianza. Gli ultimi due paragrafi permettono l’interpretazione dei risultati delle misure secondo l’appendice 9.
 Bibliografia:
 
-1. Metabolismo: ICRP 30, ICRP 78
-2. m(t)
+1
+2
+3
+4
 
-: ICRP 78
+72
 
-3. einal
+1. Metabolismo
 
-: ICRP 68 (identica al BSS ed alla direttiva 96
-dell’UE)
+ICRP 301, ICRP 78
 
-Il diametro medio degli aerosol viene assunto uguale a 5 µm.
+2. m(t):
 
-48
+ICRP 78, BfS2
+
+3. einh:
+
+ICRP 68
+(identica al BSS3 e alla direttiva
+96/29/Euratom4)
+
+International Commission on Radiological Protection, www.icrp.org
+Deutsches Bundesamt für Strahlenschutz [Ufficio federale tedesco per la radioprotezione], www.bfs.de
+
+International Atomic Energy Agency (IAEA): International Basic Safety Standards for Protection Against
+Ionizing Radiation and for the Safety of Radiation Sources (1996), Safety Series No. 115, www.iaea.org.
+
+Direttiva 96/29/Euratom del Consiglio del 13 maggio 1996 che stabilisce le norme
+fondamentali di sicurezza relative alla protezione sanitaria della popolazione e dei
+lavoratori contro i pericoli derivanti dalle radiazioni ionizzanti, GU L 159 del 29.6.1996,
+p. 1 ss.
