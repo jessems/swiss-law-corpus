@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/212"
 title: "Loi fédérale du 2 septembre 1999 régissant la taxe sur la valeur ajoutée (Loi sur la TVA, LTVA)"
 short: "LTVA"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/212/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-212-20070501-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/212/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-212-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ régissant la taxe sur la valeur ajoutée
 641.20
 
 (Loi sur la TVA, LTVA)
-du 2 septembre 1999 (Etat le 1er mai 2007)
+du 2 septembre 1999 (Etat le 1er janvier 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 130 de la Constitution (Cst.)1;
@@ -69,7 +69,7 @@ FF 1996 V 701
 3
 FF 1997 II 366
 4
-Nouvelle teneur selon le ch. 7 de l'annexe à la loi du 18 mars 2005 sur les douanes,
+Nouvelle teneur selon le ch. 7 de l’annexe à la loi du 18 mars 2005 sur les douanes,
 en vigueur depuis le 1er mai 2007 (RS 631.0).
 
 1
@@ -702,7 +702,7 @@ il est prouvé qu’ils sont restés sous la surveillance douanière;
 Introduit par le ch. I de la LF du 22 juin 2001, en vigueur depuis le 1er janv. 2002
 (RO 2001 3086 3087; FF 2001 1380 1387).
 RS 831.10
-Nouvelle teneur selon le ch. 7 de l'annexe à la loi du 18 mars 2005 sur les douanes,
+Nouvelle teneur selon le ch. 7 de l’annexe à la loi du 18 mars 2005 sur les douanes,
 en vigueur depuis le 1er mai 2007 (RS 631.0).
 
 11
@@ -768,7 +768,7 @@ assujetti.
 
 12
 
-Nouvelle teneur selon le ch. 7 de l'annexe à la loi du 18 mars 2005 sur les douanes,
+Nouvelle teneur selon le ch. 7 de l’annexe à la loi du 18 mars 2005 sur les douanes,
 en vigueur depuis le 1er mai 2007 (RS 631.0).
 
 641.20
@@ -1040,27 +1040,40 @@ chaque objet.
 5 Lors de la cessation de l’option, l’imposition des prestations à soi-même au sens de
 
 l’art. 9 est réservée.
-Art. 27
+Art. 2712
 
-Option pour l’assujettissement
+Options pour l’assujettissement
 
 1 Pour préserver la neutralité concurrentielle ou simplifier la perception de l’impôt,
 
-les entreprises qui ne remplissent pas les conditions d’assujettissement fixées à
-l’art. 21, al. 1, ou qui sont exemptées de l’assujettissement en vertu de l’art. 25, al. 1,
-peuvent s’y assujettir à titre volontaire, aux conditions fixées par l’Administration
-fédérale des contributions.
-2 Ont en particulier droit à l’assujettissement volontaire les entreprises qui se sont
+les entreprises et les unités organisationnelles qui ne remplissent pas les conditions
+d’assujettissement fixées à l’art. 21, al. 1, ou qui en sont exemptées en vertu de
+l’art. 25, al. 1, peuvent s’y assujettir à titre volontaire, aux conditions fixées par
+l’Administration fédérale des contributions.
 
-lancées dans une activité visant à réaliser, sur le territoire suisse et au plus tard dans
-les cinq ans à venir, un chiffre d’affaires annuel imposable dépassant régulièrement
-250 000 francs. L’assujettissement commence avec le début de l’activité.
+12
 
 16
+
+Nouvelle teneur selon le ch. 1 de l’annexe à la loi du 23 mars 2007 sur l’approvisionnement en électricité, en vigueur depuis le 1er janv. 2008 (RS 734.7).
 
 641.20
 
 Loi sur la TVA
+
+2 Ont en particulier droit à l’assujettissement volontaire:
+
+a.
+
+les entreprises qui se sont lancées dans une activité visant à réaliser dans les
+cinq ans, sur le territoire suisse, un chiffre d’affaires annuel imposable
+dépassant régulièrement 250 000 francs; l’assujettissement commence avec
+le début de l’activité;
+
+b.
+
+les unités organisationnelles qui compensent les prix entre les différents
+acteurs d’une branche.
 
 Art. 28
 
@@ -1109,25 +1122,19 @@ c.
 au moment fixé par l’Administration fédérale des contributions, en cas
 d’option pour l’assujettissement ou de radiation du registre des contribuables.
 
-Art. 29bis12
-
-Fin de l’assujettissement des propriétaires d’installations nucléaires
-
-Les propriétaires d’installations nucléaires restent assujettis à la taxe sur la valeur
-ajoutée après que celles-ci ont été mises hors service, jusqu’à l’achèvement des
-travaux de désaffectation et d’évacuation des déchets; ils ont droit à la déduction de
-
-12
-
-Introduit par le ch. II 5 de l’annexe à la loi du 21 mars 2003 sur l’énergie nucléaire,
-en vigueur depuis le 1er fév. 2005 (RS 732.1)
-
 17
 
 641.20
 
 Impôts
 
+Art. 29bis13
+
+Fin de l’assujettissement des propriétaires d’installations nucléaires
+
+Les propriétaires d’installations nucléaires restent assujettis à la taxe sur la valeur
+ajoutée après que celles-ci ont été mises hors service, jusqu’à l’achèvement des
+travaux de désaffectation et d’évacuation des déchets; ils ont droit à la déduction de
 l’impôt préalable pour la durée des travaux de désaffectation et d’évacuation des
 déchets. La déduction porte sur toutes les dépenses liées à la désaffectation, à la
 démolition et à l’évacuation des déchets.
@@ -1156,6 +1163,10 @@ Responsabilité solidaire
 
 1 Sont solidairement responsables avec l’assujetti:
 
+13
+
+18
+
 a.
 
 les associés d’une société simple, d’une société en nom collectif ou d’une
@@ -1183,24 +1194,20 @@ e.
 tous les partenaires d’une imposition de groupe, pour l’ensemble de la dette
 fiscale du groupe.
 
-2 La responsabilité prévue à l’art. 12 de la loi fédérale du 22 mars 1974 sur le droit
-
-pénal administratif (DPA)13 est réservée.
-3 Les personnes visées à l’al. 1, let. c et d, ne répondent que des dettes fiscales, inté-
-
-rêts et frais qui prennent naissance ou qui échoient pendant leur mandat; leur responsabilité n’est pas engagée si elles prouvent qu’elles ont fait tout ce qui pouvait
-être raisonnablement exigé d’elles pour déterminer et régler la dette fiscale.
-
-13
-
-18
-
-RS 313.0
+Introduit par le ch. II 5 de l’annexe à la loi du 21 mars 2003 sur l’énergie nucléaire,
+en vigueur depuis le 1er fév. 2005 (RS 732.1)
 
 641.20
 
 Loi sur la TVA
 
+2 La responsabilité prévue à l’art. 12 de la loi fédérale du 22 mars 1974 sur le droit
+
+pénal administratif (DPA)14 est réservée.
+3 Les personnes visées à l’al. 1, let. c et d, ne répondent que des dettes fiscales, inté-
+
+rêts et frais qui prennent naissance ou qui échoient pendant leur mandat; leur responsabilité n’est pas engagée si elles prouvent qu’elles ont fait tout ce qui pouvait
+être raisonnablement exigé d’elles pour déterminer et régler la dette fiscale.
 4 La personne solidairement responsable a, dans la procédure, les mêmes droits et
 
 obligations que l’assujetti.
@@ -1240,9 +1247,19 @@ l’impôt lui-même dû sur la livraison de biens ou sur la prestation de servi
 
 a.
 
+14
+
 les montants correspondant à des contributions de droit public que l’assujetti
 reçoit de l’acquéreur au titre du remboursement des frais supportés au nom
 et pour le compte de ce dernier, pour autant que l’assujetti les facture séparément;
+
+RS 313.0
+
+19
+
+641.20
+
+Impôts
 
 b.
 
@@ -1258,12 +1275,7 @@ besoins de celui qui verse la contribution; la mention nominative de celui qui
 verse la contribution, dans des communications relatives à la recherche ou
 au développement en cause, ne constitue pas une contre-prestation;
 
-19
-
-641.20
 d.
-
-Impôts
 
 les taxes cantonales comprises dans le prix des prestations et destinées à des
 fonds pour l’approvisionnement en eau, le traitement des eaux usées ou la
@@ -1271,7 +1283,7 @@ gestion des déchets, dans la mesure où ces fonds versent des contributions
 aux établissements qui assurent l’approvisionnement en eau, le traitement
 des eaux usées ou la gestion des déchets; le Conseil fédéral fixe les modalités de l’exécution.
 
-Art. 33a14
+Art. 33a15
 
 Contributions versées à ou par des organisations d’utilité publique
 
@@ -1291,11 +1303,13 @@ d’utilité publique dans une publication ou de reproduire simplement le logo o
 raison de commerce originale de cette entreprise ne constitue pas une contre-prestation.
 3 Les principes énoncés aux al. 1 et 2 s’appliquent également lorsque l’aide prend la
 
-forme d’une prestation appréciable en argent, notamment celle d’apports en nature.15
-4 Une organisation est réputée d’utilité publique lorsque les conditions énumérées cidessous sont remplies:
+forme d’une prestation appréciable en argent, notamment celle d’apports en nature.16
+4 Une organisation est réputée d’utilité publique lorsque les conditions énumérées ci-
 
-14
+dessous sont remplies:
+
 15
+16
 
 20
 
@@ -1307,15 +1321,6 @@ en faveur de ses membres, de ses sociétaires ou des organes qui la composent; s
 b.
 
 elle affecte irrévocablement ses moyens financiers à des buts d’utilité publique; l’acquisition et l’administration de participations en capital importantes
-ont un caractère d’utilité publique lorsque l’intérêt au maintien de l’entreprise est subordonné au but d’utilité publique et qu’aucune activité dirigeante n’est exercée;
-
-c.
-
-elle exerce une activité d’intérêt général;
-
-d.
-
-elle exerce cette activité de manière désintéressée.
 
 Introduit par le ch. 2 de l’annexe à la LF du 8 oct. 2004 (Droit des fondations), en vigueur
 depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
@@ -1324,6 +1329,15 @@ RO 2006 3243
 641.20
 
 Loi sur la TVA
+
+ont un caractère d’utilité publique lorsque l’intérêt au maintien de l’entreprise est subordonné au but d’utilité publique et qu’aucune activité dirigeante n’est exercée;
+c.
+
+elle exerce une activité d’intérêt général;
+
+d.
+
+elle exerce cette activité de manière désintéressée.
 
 Art. 34
 
@@ -1375,25 +1389,26 @@ d’achat ou de vente pour le compte d’un tiers.
 
 collection et les antiquités, mais non les métaux précieux ni les pierres précieuses.
 Le Conseil fédéral précise ces biens.
-3 Lorsque des biens mentionnés aux al. 1 et 2 sont acquis à un prix global, l’impôt
-
-peut être calculé, aux conditions fixées par le Conseil fédéral, sur la différence entre
-la recette totale réalisée par la vente de ceux-ci et leur prix d’achat global.
 
 21
 
 641.20
-Art. 36
 
 Impôts
 
+3 Lorsque des biens mentionnés aux al. 1 et 2 sont acquis à un prix global, l’impôt
+
+peut être calculé, aux conditions fixées par le Conseil fédéral, sur la différence entre
+la recette totale réalisée par la vente de ceux-ci et leur prix d’achat global.
+Art. 36
+
 Taux de l’impôt
 
-1 L’impôt est de 2,4 %:16
-
-16
+1 L’impôt est de 2,4 %:17
 
 17
+
+18
 
 22
 
@@ -1402,7 +1417,7 @@ a.
 sur les livraisons de biens et les prestations à soi-même portant sur:
 1. l’eau amenée par des conduites;
 2. les produits comestibles et les boissons, à l’exclusion des boissons
-alcooliques; le taux de 2,4 % ne s’applique pas aux produits comestibles et aux boissons remis dans le cadre de prestations de la restauration;17 la remise de produits comestibles et de boissons est considérée
+alcooliques; le taux de 2,4 % ne s’applique pas aux produits comestibles et aux boissons remis dans le cadre de prestations de la restauration;18 la remise de produits comestibles et de boissons est considérée
 comme une prestation de la restauration lorsque l’assujetti les prépare
 ou les sert chez des clients ou lorsqu’il tient à la disposition de tiers des
 installations particulières pour leur consommation sur place; lorsque les
@@ -1429,12 +1444,6 @@ c.
 
 sur les opérations mentionnées à l’art. 18, ch. 14 à 16;
 
-d.
-
-sur les prestations dans le domaine de l’agriculture qui consistent à travailler
-directement soit le sol, aux fins de la production naturelle, soit les produits
-tirés du sol.
-
 Nouvelle teneur selon le ch. I de l’O du 23 déc. 1999 sur le relèvement des taux de la taxe
 sur la valeur ajoutée en faveur du financement des grands projets ferroviaires, en vigueur
 depuis le 1er jan. 2001 (RO 2000 1134).
@@ -1446,11 +1455,17 @@ depuis le 1er jan. 2001 (RO 2000 1134).
 
 Loi sur la TVA
 
+d.
+
+sur les prestations dans le domaine de l’agriculture qui consistent à travailler
+directement soit le sol, aux fins de la production naturelle, soit les produits
+tirés du sol.
+
 2 L’impôt sur les prestations du secteur de l’hébergement est de 3,6 % jusqu’au
 
 31 décembre 2010. Est une prestation du secteur de l’hébergement le logement avec
-petit-déjeuner, même si celui-ci est facturé séparément.18
-3 L’impôt est de 7,6 % sur toutes les autres opérations imposables.19
+petit-déjeuner, même si celui-ci est facturé séparément.19
+3 L’impôt est de 7,6 % sur toutes les autres opérations imposables.20
 4 Les prestations qui sont étroitement liées du point de vue économique et qui se
 
 combinent de telle manière qu’elles doivent être considérées comme un tout indissociable sont réputées constituer une opération économique unique; dans la mesure où
@@ -1500,13 +1515,9 @@ let. a, est réservé.
 2 Lorsqu’une facture destinée à un acquéreur assujetti porte sur des livraisons de
 
 biens ou sur des prestations de services indépendantes, imposables à des taux différents, l’assujetti indiquera la répartition de la contre-prestation par genre d’opération.
-3 Les notes de crédit et autres documents qui, dans la marche habituelle des affaires,
 
-remplacent les factures, leur sont assimilés si les indications prescrites à l’al. 1 y
-figurent.
-
-18
 19
+20
 
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
 1er janv. 2007 (RO 2006 2673 2674; FF 2005 5411 5421).
@@ -1520,6 +1531,10 @@ depuis le 1er jan. 2001 (RO 2000 1134).
 
 Impôts
 
+3 Les notes de crédit et autres documents qui, dans la marche habituelle des affaires,
+
+remplacent les factures, leur sont assimilés si les indications prescrites à l’al. 1 y
+figurent.
 4 La personne qui n’est pas immatriculée au registre des contribuables ou qui calcule
 
 l’impôt sur la revente de biens visés à l’art. 35 n’a le droit de faire figurer l’impôt ni
@@ -1587,7 +1602,6 @@ prestations à soi-même au sens de l’art. 9, al. 2.
 l’al. 1 lorsqu’il utilise des biens ou des services pour des activités mentionnées à
 l’art. 19, al. 2, ou pour des activités qui seraient imposables s’il les effectuait sur le
 territoire suisse.
-
 24
 
 641.20
@@ -1605,7 +1619,7 @@ de l’impôt grevant les frais de nourriture et de boisson.
 
 chand de bétail ou dans un centre collecteur de lait non assujetti des produits agricoles, sylvicoles, horticoles, du bétail ou du lait qu’il utilise pour une affectation lui
 donnant droit à la déduction conformément à l’al. 2, il peut alors déduire, au titre de
-l’impôt préalable, 2,4 % du montant facturé.20 L’art. 37, al. 1, let. a à e, et al. 3, est
+l’impôt préalable, 2,4 % du montant facturé.21 L’art. 37, al. 1, let. a à e, et al. 3, est
 applicable.
 7 Le droit à la déduction prend naissance:
 
@@ -1622,7 +1636,7 @@ pour l’impôt sur l’acquisition de prestations de services d’entreprises a
 leur siège à l’étranger, au moment où l’assujetti déclare cet impôt dans son
 décompte à l’Administration fédérale des contributions;
 
-c.21 pour l’impôt sur l’importation visé à l’al. 1, let. c, au terme de la période de
+c.22 pour l’impôt sur l’importation visé à l’al. 1, let. c, au terme de la période de
 décompte au cours de laquelle l’impôt a été fixé et où l’assujetti dispose de
 l’original du document d’importation.
 8 Si l’assujetti reçoit des dons qui ne peuvent être considérés comme la contre-pres-
@@ -1645,14 +1659,14 @@ pas inscrite comme contribuable, n’est pas autorisé à déduire l’impôt pr
 
 mobiliers d’occasion n’est pas autorisé à déduire l’impôt qui lui a été facturé lors de
 l’achat de tels biens ou qu’il a payé à l’importation de ces biens.
-20
-
 21
+
+22
 
 Nouvelle teneur selon le ch. I de l’O du 23 déc. 1999 sur le relèvement des taux de la taxe
 sur la valeur ajoutée en faveur du financement des grands projets ferroviaires, en vigueur
 depuis le 1er jan. 2001 (RO 2000 1134).
-Nouvelle teneur selon le ch. 7 de l'annexe à la loi du 18 mars 2005 sur les douanes,
+Nouvelle teneur selon le ch. 7 de l’annexe à la loi du 18 mars 2005 sur les douanes,
 en vigueur depuis le 1er mai 2007 (RS 631.0).
 
 25
@@ -1725,9 +1739,9 @@ l’impôt préalable, le montant de l’impôt préalable à déduire est rédu
 mobiliers, linéairement d’un cinquième par année écoulée durant cette période et
 linéairement d’un vingtième pour les biens immobiliers. Pour les services qui ont été
 utilisés partiellement avant que les conditions permettant la déduction de l’impôt
-préalable soient remplies,22 l’impôt préalable déductible se calcule sur la valeur de la
+préalable soient remplies,23 l’impôt préalable déductible se calcule sur la valeur de la
 partie non encore utilisée.
-22
+23
 
 26
 
@@ -1994,7 +2008,7 @@ Loi sur la TVA
 
 des districts, des arrondissements et des communes sont jugées par le Tribunal
 fédéral si le gouvernement cantonal a rejeté la demande de renseignements (art. 120
-de la loi du 17 juin 2005 sur le Tribunal fédéral23).24
+de la loi du 17 juin 2005 sur le Tribunal fédéral24).25
 4 Les organisations auxquelles ont été confiées des tâches de droit public ont, dans
 les limites de ces tâches, la même obligation de renseigner que les autorités; l’al. 3
 est applicable par analogie.
@@ -2052,8 +2066,8 @@ immédiatement prévenue par écrit dans les cas mentionnés à l’art. 29, let
 en va de même lorsque les conditions de l’option pour l’assujettissement ne sont
 plus réunies.
 
-23
 24
+25
 
 RS 173.110
 Nouvelle teneur selon le ch. 52 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
@@ -2088,7 +2102,7 @@ l’assujettissement ou pour le calcul de l’impôt.
 fessionnel ont l’obligation de présenter leurs livres ou leurs notes, mais ils peuvent
 cacher les noms des clients ou les remplacer par des codes. En cas de doute, le
 président du Tribunal administratif fédéral, sur demande de l’Administration fédérale des contributions ou de l’assujetti, désigne des experts neutres comme organes
-de contrôle.25
+de contrôle.26
 Art. 58
 
 Comptabilité
@@ -2102,7 +2116,7 @@ droit commercial que si cela est indispensable pour prélever correctement la TV
 2 L’assujetti doit conserver dûment pendant dix ans ses livres comptables, pièces
 
 justificatives, papiers d’affaires et autres documents. L’art. 962, al. 2, du code des
-obligations (CO)26, est réservé. Les pièces justificatives qui se rapportent aux biens
+obligations (CO)27, est réservé. Les pièces justificatives qui se rapportent aux biens
 immobiliers seront conservées pendant 20 ans. Si, au terme du délai de conservation,
 la créance fiscale à laquelle se rapportent les livres comptables, pièces justificatives,
 papiers d’affaires et autres documents pertinents n’est pas encore prescrite, cette
@@ -2112,8 +2126,8 @@ obligation subsiste jusqu’à la prescription.
 entraîne une charge excessive pour l’assujetti, l’Administration fédérale des contributions doit lui accorder des facilités et admettre qu’il calcule l’impôt par approximation, pour autant qu’il n’en résulte aucune diminution ni augmentation notable du
 montant de l’impôt, aucune distorsion marquante de la concurrence, et que cela ne
 complique pas de manière excessive les décomptes d’autres assujettis ni les contrôles fiscaux.
-25
 26
+27
 
 32
 
@@ -2207,7 +2221,7 @@ peuvent ne pas être annoncés lorsqu’il y a risque de collusion.
 3 Les constatations concernant des tiers faites à l’occasion des contrôles visés aux
 
 al. 1 ou 2 et effectués auprès d’une banque ou d’une caisse d’épargne au sens de la
-loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne27, auprès de
+loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne28, auprès de
 la Banque nationale suisse ou auprès d’une centrale d’émission de lettres de gage ne
 doivent être utilisées que dans le cadre de l’application de la TVA. Le secret bancaire doit être respecté.
 Art. 63
@@ -2248,7 +2262,7 @@ l’assujettissement, de la dette fiscale, du droit à la déduction de l’imp�
 
 2 Sont au surplus applicables les dispositions de la loi fédérale du 20 décembre 1968
 
-sur la procédure administrative (PA)28.
+sur la procédure administrative (PA)29.
 Art. 64
 
 Réclamation
@@ -2257,8 +2271,8 @@ Réclamation
 
 d’une réclamation dans les 30 jours qui suivent leur notification.
 
-27
 28
+29
 
 34
 
@@ -2272,7 +2286,7 @@ Loi sur la TVA
 2 Si la réclamation est déposée contre une décision déjà motivée de l’Administration
 
 fédérale des contributions, cette dernière peut, à la demande ou avec l’assentiment
-du réclamant, la transmettre, au titre d’un recours, au Tribunal administratif fédéral.29
+du réclamant, la transmettre, au titre d’un recours, au Tribunal administratif fédéral.30
 3 La réclamation doit être adressée par écrit à l’Administration fédérale des contri-
 
 butions; elle doit indiquer les conclusions, les motifs et les moyens de preuve et
@@ -2294,17 +2308,17 @@ donnent à penser que la décision attaquée n’est pas conforme à la loi.
 7 La réclamation est à traiter avec diligence. La décision sur réclamation doit être
 
 motivée et indiquer les voies de droit.
-Art. 65 et 6630
+Art. 65 et 6631
 Art. 67
 
-Révision31
+Révision32
 
 1 La révision des décisions et des décisions sur réclamation rendues par
 
 l’Adminis-
 
-tration fédérale des contributions est régie par les art. 66 à 68 PA32.
-2 et 3 ...33
+tration fédérale des contributions est régie par les art. 66 à 68 PA33.
+2 et 3 ...34
 
 Art. 68
 
@@ -2317,11 +2331,11 @@ prélevé de frais ni alloué d’indemnités aux parties.
 
 charge de celui qui les a provoqués par sa faute.
 
-29
 30
 31
 32
 33
+34
 
 Nouvelle teneur selon le ch. 52 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
@@ -2353,7 +2367,7 @@ entrée en force.
 3 La mainlevée de l’opposition relève de l’Administration fédérale des contributions.
 
 Par contre, lorsqu’une décision valant titre de mainlevée au sens de l’art. 80 de la loi
-fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)34 est entrée en
+fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)35 est entrée en
 force, le juge de mainlevée du canton où a lieu la poursuite est compétent.
 4 Les décisions entrées en force de l’Administration fédérale des contributions por-
 
@@ -2393,17 +2407,17 @@ d’une entreprise tombée en faillite.
 2 La demande de sûretés doit indiquer le motif juridique de la garantie, le montant à
 
 garantir et l’endroit où la garantie doit être déposée; elle est considérée comme
-ordonnance de séquestre au sens de l’art. 274 LP35. L’opposition à l’ordonnance de
+ordonnance de séquestre au sens de l’art. 274 LP36. L’opposition à l’ordonnance de
 séquestre est exclue.
 3 Les demandes de sûretés de l’Administration fédérale des contributions peuvent
 
-faire l’objet d’un recours devant le Tribunal administratif fédéral.36
-4 Le recours contre les demandes de sûretés n’a pas d’effet suspensif.37
+faire l’objet d’un recours devant le Tribunal administratif fédéral.37
+4 Le recours contre les demandes de sûretés n’a pas d’effet suspensif.38
 
-34
 35
 36
 37
+38
 
 36
 
@@ -2418,7 +2432,7 @@ administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
 Loi sur la TVA
 
-5 ...38
+5 ...39
 6 La notification de la décision sur la créance vaut ouverture d’action au sens de
 
 l’art. 279 LP. Le délai pour introduire la poursuite court dès que la décision sur la
@@ -2470,7 +2484,7 @@ Droit applicable
 La législation douanière est applicable à l’impôt sur l’importation de biens, dans la
 mesure où les dispositions suivantes n’y dérogent pas.
 
-38
+39
 
 Abrogé par le ch. 52 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
 fédéral, avec effet au 1er janv. 2007 (RS 173.32).
@@ -2502,14 +2516,14 @@ le courant électrique, le gaz, la chaleur, le froid et les biens analogues.
 3 Si, lors de l’importation de supports de données, il est impossible d’en déterminer
 
 la valeur marchande, la valeur des supports de données, y compris celle des prestations de services afférentes, est imposée sur le territoire suisse (art. 24).
-Art. 7439
+Art. 7440
 
 Importations franches d’impôt
 
 1 Est franche d’impôt l’importation:
 
-39
 40
+41
 
 38
 
@@ -2533,7 +2547,7 @@ l’art. 76, al. 1, let. d;
 4.
 
 de biens qui, en vertu de l’art. 8, al. 2, let. b à d, g, et i à l de la loi du
-18 mars 2005 sur les douanes (LD)40, sont admis en franchise des droits de
+18 mars 2005 sur les douanes (LD)41, sont admis en franchise des droits de
 douane;
 
 5.
@@ -2556,7 +2570,7 @@ de biens importés sur le territoire douanier pour admission temporaire au
 sens des art. 9 et 58 LD ou pour perfectionnement actif selon la procédure de
 remboursement au sens des art. 12 et 59 LD, à l’exception de la contreprestation selon l’art. 76, al. 1, let. g;
 
-Nouvelle teneur selon le ch. 7 de l'annexe à la loi du 18 mars 2005 sur les douanes,
+Nouvelle teneur selon le ch. 7 de l’annexe à la loi du 18 mars 2005 sur les douanes,
 en vigueur depuis le 1er mai 2007 (RS 631.0).
 RS 631.0
 
@@ -2587,8 +2601,8 @@ Art. 75
 Assujettissement
 
 1 Est assujetti à l’impôt quiconque est assujetti aux droits de douane.
-2 La responsabilité solidaire au sens de l’art. 70, al. 3 LD41 est supprimée pour les
-déclarants en douane professionnels (art. 109 LD) lorsque l’importateur:42
+2 La responsabilité solidaire au sens de l’art. 70, al. 3 LD42 est supprimée pour les
+déclarants en douane professionnels (art. 109 LD) lorsque l’importateur:43
 
 a.
 
@@ -2608,16 +2622,16 @@ a conféré un mandat de représentation directe au déclarant en douane profess
 
 3 L’Administration fédérale des douanes peut exiger du déclarant en douane profes-
 
-sionnel la preuve de son pouvoir de représentation.43
+sionnel la preuve de son pouvoir de représentation.44
 Art. 76
 
 Base de calcul de l’impôt
 
 1 L’impôt est perçu:
 
-41
 42
 43
+44
 
 a.
 
@@ -2630,9 +2644,9 @@ sur la valeur marchande, dans les autres cas; est considéré comme valeur
 marchande tout ce qu’un importateur devrait payer, au stade de l’importation, à un fournisseur indépendant du pays d’origine du bien, au moment
 
 RS 631.0
-Nouvelle teneur selon le ch. 7 de l'annexe à la loi du 18 mars 2005 sur les douanes,
+Nouvelle teneur selon le ch. 7 de l’annexe à la loi du 18 mars 2005 sur les douanes,
 en vigueur depuis le 1er mai 2007 (RS 631.0).
-Nouvelle teneur selon le ch. 7 de l'annexe à la loi du 18 mars 2005 sur les douanes,
+Nouvelle teneur selon le ch. 7 de l’annexe à la loi du 18 mars 2005 sur les douanes,
 en vigueur depuis le 1er mai 2007 (RS 631.0).
 
 39
@@ -2654,9 +2668,9 @@ sur la contre-prestation pour des travaux (art. 6, al. 2, let. a) effectués à
 l’étranger sur des œuvres d’art créées par des artistes-peintres et des sculpteurs, sur mandat de ceux-ci, à condition que ces œuvres aient été importées
 sur le territoire suisse par eux-mêmes ou sur mandat de leur part;
 
-e.44 sur la contre-prestation pour des travaux (art. 6, al. 2, let. a) effectués à
+e.45 sur la contre-prestation pour des travaux (art. 6, al. 2, let. a) effectués à
 l’étranger sur des biens exportés en vue du perfectionnement passif au sens
-des art. 13 et 60 LD45;
+des art. 13 et 60 LD46;
 f.
 
 sur la contre-prestation pour des travaux (art. 6, al. 2, let. a) effectués à
@@ -2664,7 +2678,7 @@ l’étranger sur des biens dont il est prouvé qu’ils circulaient librement �
 l’intérieur du pays, à condition qu’ils aient été exportés provisoirement en
 vue d’être réparés ou travaillés à façon dans le cadre d’un contrat d’entreprise et renvoyés à l’expéditeur sur le territoire suisse;
 
-g.46 sur la contre-prestation pour l’utilisation de biens importés pour admission
+g.47 sur la contre-prestation pour l’utilisation de biens importés pour admission
 temporaire au sens des art. 9 et 58 LD, à condition que l’impôt sur cette
 contre-prestation soit important. Si l’utilisation temporaire n’est pas liée à
 une indemnité ou ne donne lieu qu’à une indemnité réduite, la contreprestation déterminante est celle qui aurait été facturée à un tiers indépendant.
@@ -2675,9 +2689,9 @@ versé ou dû par l’importateur en vertu de l’art. 33 est déterminant. En c
 
 inclus dans la contre-prestation ou la valeur marchande:
 
-44
 45
 46
+47
 
 40
 
@@ -2694,10 +2708,10 @@ lieu où le bien doit être acheminé au moment de la naissance de la créance
 fiscale; si ce lieu est inconnu, le premier lieu de destination est l’endroit sur
 le territoire suisse où le transbordement est effectué.
 
-Nouvelle teneur selon le ch. 7 de l'annexe à la loi du 18 mars 2005 sur les douanes,
+Nouvelle teneur selon le ch. 7 de l’annexe à la loi du 18 mars 2005 sur les douanes,
 en vigueur depuis le 1er mai 2007 (RS 631.0).
 RS 631.0
-Nouvelle teneur selon le ch. 7 de l'annexe à la loi du 18 mars 2005 sur les douanes,
+Nouvelle teneur selon le ch. 7 de l’annexe à la loi du 18 mars 2005 sur les douanes,
 en vigueur depuis le 1er mai 2007 (RS 631.0).
 
 641.20
@@ -2707,12 +2721,12 @@ Loi sur la TVA
 4 S’il y a doute quant à l’exactitude de la déclaration en douane ou si les indications
 de valeur font défaut, l’Administration fédérale des douanes peut procéder, dans les
 limites de son pouvoir d’appréciation, à une estimation de la base de calcul de
-l’impôt.47
+l’impôt.48
 5 Lors de l’établissement de la base de calcul de l’impôt, les prix ou valeurs libellés
 
 en devises étrangères doivent être convertis en francs suisses selon le taux de change
 (vente) coté en bourse la veille de la naissance de l’obligation de payer l’impôt.
-Art. 7748
+Art. 7749
 
 Taux de l’impôt
 
@@ -2729,10 +2743,10 @@ Art. 78
 
 Naissance et exigibilité de la créance fiscale
 
-1 La créance fiscale prend naissance en même temps que la dette douanière.49
+1 La créance fiscale prend naissance en même temps que la dette douanière.50
 2 L’assujetti qui a fourni des sûretés pour l’impôt peut payer dans un délai de
 60 jours à compter de la facturation par l’Administration fédérale des douanes; sont
-exclus les envois dans le trafic postal ainsi que les importations déclarées verbalement en vue de la taxation douanière.50
+exclus les envois dans le trafic postal ainsi que les importations déclarées verbalement en vue de la taxation douanière.51
 3 En ce qui concerne la constitution de sûretés, des allégements peuvent être accor-
 
 dés si la perception de l’impôt ne s’en trouve pas compromise.
@@ -2753,20 +2767,20 @@ paiement.
 4 La créance fiscale se prescrit dans tous les cas par quinze ans à compter de la fin de
 
 l’année civile au cours de laquelle elle a pris naissance.
-47
 48
-
 49
-50
 
-Nouvelle teneur selon le ch. 7 de l'annexe à la loi du 18 mars 2005 sur les douanes,
+50
+51
+
+Nouvelle teneur selon le ch. 7 de l’annexe à la loi du 18 mars 2005 sur les douanes,
 en vigueur depuis le 1er mai 2007 (RS 631.0).
 Nouvelle teneur selon le ch. I de l’O du 23 déc. 1999 sur le relèvement des taux de la taxe
 sur la valeur ajoutée en faveur du financement des grands projets ferroviaires, en vigueur
 depuis le 1er jan. 2001 (RO 2000 1134).
-Nouvelle teneur selon le ch. 7 de l'annexe à la loi du 18 mars 2005 sur les douanes,
+Nouvelle teneur selon le ch. 7 de l’annexe à la loi du 18 mars 2005 sur les douanes,
 en vigueur depuis le 1er mai 2007 (RS 631.0).
-Nouvelle teneur selon le ch. 7 de l'annexe à la loi du 18 mars 2005 sur les douanes,
+Nouvelle teneur selon le ch. 7 de l’annexe à la loi du 18 mars 2005 sur les douanes,
 en vigueur depuis le 1er mai 2007 (RS 631.0).
 
 41
@@ -2783,10 +2797,10 @@ Prescription du droit au remboursement
 cinq ans à compter de la fin de l’année civile pendant laquelle il a pris naissance.
 2 L’impôt perçu en trop, non dû ou qui n’est plus dû du fait d’une taxation subsé-
 
-quente en vertu des art. 34 et 51, al. 3, LD51 ou de la réexportation des biens en vertu
+quente en vertu des art. 34 et 51, al. 3, LD52 ou de la réexportation des biens en vertu
 des art. 49, al. 4, 51, al. 3, 58, al. 3, et 59, al. 4, LD n’est pas remboursé si l’assujetti
 visé aux art. 21, 26 et 27 peut déduire l’impôt payé lors de l’importation au titre de
-l’impôt préalable, conformément à l’art. 38.52
+l’impôt préalable, conformément à l’art. 38.53
 3 La
 
 prescription est interrompue par tout exercice de ce droit envers
@@ -2812,7 +2826,7 @@ le bien non modifié est réexporté sans avoir été préalablement remis à un
 tiers dans le cadre d’un contrat entraînant une livraison sur le territoire suisse
 et sans avoir été utilisé auparavant ou si
 
-b.53 le bien, même s’il a été utilisé sur le territoire suisse, est réexporté en raison
+b.54 le bien, même s’il a été utilisé sur le territoire suisse, est réexporté en raison
 de l’annulation de la livraison; dans ce cas, le remboursement ne comprend
 ni l’impôt calculé sur la contre-prestation due pour l’utilisation du bien ou
 sur la perte de valeur subie du fait de son utilisation ni l’impôt sur le montant
@@ -2833,16 +2847,16 @@ s’il est prouvé que le bien réexporté est identique au bien importé antér
 
 bonne et due forme à l’étranger.
 
-51
 52
 53
+54
 
 42
 
 RS 631.0
-Nouvelle teneur selon le ch. 7 de l'annexe à la loi du 18 mars 2005 sur les douanes,
+Nouvelle teneur selon le ch. 7 de l’annexe à la loi du 18 mars 2005 sur les douanes,
 en vigueur depuis le 1er mai 2007 (RS 631.0).
-Nouvelle teneur selon le ch. 7 de l'annexe à la loi du 18 mars 2005 sur les douanes,
+Nouvelle teneur selon le ch. 7 de l’annexe à la loi du 18 mars 2005 sur les douanes,
 en vigueur depuis le 1er mai 2007 (RS 631.0).
 
 641.20
@@ -2853,7 +2867,7 @@ Loi sur la TVA
 pour l’exportation. Les demandes de remboursement ultérieures peuvent être prises
 en considération si, dans les 60 jours qui suivent la déclaration pour l’exportation,
 elles sont présentées par écrit à la Direction de l’arrondissement des douanes où la
-réexportation a eu lieu.54
+réexportation a eu lieu.55
 
 Art. 82
 
@@ -2881,14 +2895,14 @@ biens et qu’il en résulte régulièrement d’importants excédents d’impô
 
 sans impôt à d’autres assujettis les biens importés selon la procédure de report qui
 sont façonnés ou transformés sur le territoire suisse.
-Art. 8455
+Art. 8456
 
 Remise
 
 1 L’impôt sur l’importation de biens peut être remis en tout ou en partie lorsque:
 
-54
 55
+56
 
 a.
 
@@ -2911,9 +2925,9 @@ le mandataire chargé de la déclaration en douane (p. ex. le transitaire) ne
 peut transférer l’impôt en raison de l’insolvabilité de l’importateur et si ce
 dernier, au moment de l’acceptation de la déclaration en douane, était inscrit
 
-Nouvelle teneur selon le ch. 7 de l'annexe à la loi du 18 mars 2005 sur les douanes,
+Nouvelle teneur selon le ch. 7 de l’annexe à la loi du 18 mars 2005 sur les douanes,
 en vigueur depuis le 1er mai 2007 (RS 631.0).
-Nouvelle teneur selon le ch. 7 de l'annexe à la loi du 18 mars 2005 sur les douanes,
+Nouvelle teneur selon le ch. 7 de l’annexe à la loi du 18 mars 2005 sur les douanes,
 en vigueur depuis le 1er mai 2007 (RS 631.0).
 
 43
@@ -3006,7 +3020,7 @@ Art. 87
 Infractions commises dans une entreprise
 
 Si l’amende prévisible ne dépasse pas 100 000 francs et que l’enquête portant sur
-des personnes punissables en vertu de l’art. 6 DPA56 implique des mesures
+des personnes punissables en vertu de l’art. 6 DPA57 implique des mesures
 d’instruction hors de proportion avec la peine encourue, l’autorité peut renoncer à
 poursuivre ces personnes et condamner l’entreprise (art. 7 DPA) au paiement de
 l’amende.
@@ -3014,19 +3028,19 @@ Art. 88
 
 Relation avec la loi sur le droit pénal administratif
 
-1 Le DPA57 est applicable.
+1 Le DPA58 est applicable.
 2 La poursuite des infractions incombe, en matière d’impôt sur les opérations faites
 
 sur le territoire suisse, à l’Administration fédérale des contributions, en matière
 d’impôt sur les importations, à l’Administration fédérale des douanes.
 3 Le partage des compétences mentionné à l’al. 2 s’applique également à la poursuite
 
-pour insoumission à une décision de l’autorité (art. 292 du code pénal, CP58).
+pour insoumission à une décision de l’autorité (art. 292 du code pénal, CP59).
 Art. 89
 
 Concours de dispositions pénales
 
-1 La condamnation pour infraction à l’art. 14 DPA59 exclut l’application, à raison du
+1 La condamnation pour infraction à l’art. 14 DPA60 exclut l’application, à raison du
 
 même fait, de l’art. 85 de la présente loi.
 2 Si l’acte punissable constitue à la fois une soustraction ou une mise en péril de
@@ -3045,10 +3059,10 @@ Art. 90
 
 d’exécution; il doit préalablement consulter les milieux intéressés.
 
-56
 57
 58
 59
+60
 
 RS 313.0
 RS 313.0
@@ -3063,12 +3077,8 @@ Impôts
 
 2 Il peut en particulier:
 
-a.
-
-réglementer le dégrèvement de la TVA pour les missions diplomatiques, les
-missions permanentes, les postes consulaires et les organisations internationales ainsi que pour les agents diplomatiques, les fonctionnaires consulaires
-et les hauts fonctionnaires des organisations internationales;
-
+a.61 réglementer le dégrèvement de la TVA pour les bénéficiaires d’exemptions
+fiscales visés à l’art. 2 de la loi du 22 juin 2007 sur l’Etat hôte62;
 b.
 
 arrêter les conditions auxquelles l’impôt frappant les livraisons de biens ou
@@ -3115,17 +3125,22 @@ régler les modalités du régime transitoire.
 
 3 Le Département fédéral des finances a la compétence:
 
-a.60 d’autoriser, à certaines conditions, l’exonération fiscale de livraisons de
+a.63 d’autoriser, à certaines conditions, l’exonération fiscale de livraisons de
 biens sur le territoire suisse en vue de l’exportation dans le trafic touristique;
 b.
 
-60
+61
+62
+63
 
 46
 
 de fixer le taux de l’intérêt moratoire et le taux de l’intérêt rémunératoire.
 
-Nouvelle teneur selon le ch. 7 de l'annexe à la loi du 18 mars 2005 sur les douanes,
+Nouvelle teneur selon le ch. II 5 de l’annexe à la loi du 22 juin 2007 sur l’Etat hôte,
+en vigueur depuis le 1er janv. 2008 (RS 192.12).
+RS 192.12
+Nouvelle teneur selon le ch. 7 de l’annexe à la loi du 18 mars 2005 sur les douanes,
 en vigueur depuis le 1er mai 2007 (RS 631.0).
 
 641.20
@@ -3134,15 +3149,15 @@ Loi sur la TVA
 
 Chapitre 2
 
-Abrogation du droit en vigueur61
+Abrogation du droit en vigueur64
 
 Art. 91
 
-...62
+...65
 
 L’arrêté fédéral du 22 mars 1996 instituant un taux spécial de la taxe sur la valeur
-ajoutée pour les prestations du secteur de l’hébergement63 est abrogé.
-Art. 9264
+ajoutée pour les prestations du secteur de l’hébergement66 est abrogé.
+Art. 9267
 
 Chapitre 3
 
@@ -3181,17 +3196,17 @@ l’entrée en vigueur de la présente loi sont imposées conformément à l’a
 pour cette part. Pour la part effectuée après l’entrée en vigueur de la présente loi, le
 nouveau droit est applicable.
 
-61
-62
-63
 64
+65
+66
+67
 
-Nouvelle teneur selon le ch. 7 de l'annexe à la loi du 18 mars 2005 sur les douanes,
+Nouvelle teneur selon le ch. 7 de l’annexe à la loi du 18 mars 2005 sur les douanes,
 en vigueur depuis le 1er mai 2007 (RS 631.0).
-Abrogé par le ch. 7 de l'annexe à la loi du 18 mars 2005 sur les douanes,
+Abrogé par le ch. 7 de l’annexe à la loi du 18 mars 2005 sur les douanes,
 avec effet au 1er mai 2007 (RS 631.0).
 [RO 1996 2379]
-Abrogé par le ch. 7 de l'annexe à la loi du 18 mars 2005 sur les douanes,
+Abrogé par le ch. 7 de l’annexe à la loi du 18 mars 2005 sur les douanes,
 avec effet au 1er mai 2007 (RS 631.0).
 
 47
@@ -3232,9 +3247,9 @@ Art. 97
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 200165
+Date de l’entrée en vigueur: 1er janvier 200168
 
-65
+68
 
 48
 
@@ -3244,7 +3259,7 @@ Loi sur la TVA
 
 641.20
 
-Dispositions finales de la modification du 23 décembre 199966
+Dispositions finales de la modification du 23 décembre 199969
 1 Les anciens taux s’appliquent aux opérations et parts d’opérations effectuées avant
 
 le 1er janvier 2001, pour autant qu’elles aient été facturées jusqu’au 31 mars 2001.
@@ -3263,7 +3278,7 @@ une opération pour laquelle la contre-prestation a été convenue avant le
 1er janvier 2001 est soumise à un taux majoré par la présente modification, le fournisseur de la prestation peut exiger de l’acquéreur, sauf convention contraire
 expresse, le paiement du supplément d’impôt qui en résulte.
 
-66
+69
 
 RO 2000 1134
 
