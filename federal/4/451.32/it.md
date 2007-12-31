@@ -4,8 +4,8 @@ sr: "451.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/270_270_270"
 title: "Ordinanza del 21 gennaio 1991 concernente la protezione delle torbiere alte e delle torbiere di transizione di importanza nazionale (Ordinanza sulle torbiere alte)"
 lang: "it"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/270_270_270/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-270_270_270-20070701-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/270_270_270/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-270_270_270-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 concernente la protezione delle torbiere alte
 e delle torbiere di transizione di importanza nazionale
 (Ordinanza sulle torbiere alte)
-del 21 gennaio 1991 (Stato 1° luglio 2007)
+del 21 gennaio 1991 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 18a capoversi 1 e 3 della legge federale del 1° luglio 19661
@@ -219,9 +219,9 @@ Prestazioni della Confederazione
 1 La Confederazione consiglia e appoggia i Cantoni nell’adempimento dei compiti
 
 previsti dalla presente ordinanza.
-2 Le indennità della Confederazione per i provvedimenti previsti negli articoli 3, 5 e
+2 Le indennità della Confederazione per i provvedimenti previsti agli articoli 3, 5 e 8
 
-8 della presente ordinanza sono retti dagli articoli 17 e 19 dell’ordinanza del 16 gennaio 199111 sulla protezione della natura e del paesaggio.
+della presente ordinanza sono rette dagli articoli 18 e 19 dell’ordinanza del 16 gennaio 199111 sulla protezione della natura e del paesaggio.12
 Art. 12
 
 Entrata in vigore
@@ -229,16 +229,20 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 1° febbraio 1991.
 
 11
+12
 
 4
 
 RS 451.1
+Nuovo testo giusta il n. I 6 dell’O del 7 nov. 2007 sulla Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5823).
 
 451.32
 
 Ordinanza sulle torbiere alte
 
-Allegato 112
+Allegato 113
 (art. 1)
 
 Elenco delle torbiere alte e delle torbiere di transizione
@@ -247,7 +251,7 @@ N.
 
 Località
 
-Comune(i)13
+Comune(i)14
 
 Iscrizione Revisione
 
@@ -278,9 +282,9 @@ Cantone di Zurigo
 121
 122
 123
-12
 13
 14
+15
 
 Räubrichseen
 Gurisee
@@ -350,7 +354,7 @@ Rifferswil
 Rifferswil
 Kappel am Albis,
 Rifferswil
-Kappel am Albis, Knonau14
+Kappel am Albis, Knonau15
 Knonau, Maschwanden
 Schönenberg
 
@@ -419,8 +423,8 @@ Saicourt
 
 1991
 
-Tramelan15
-Mont Tramelan, Tramelan16
+Tramelan16
+Mont Tramelan, Tramelan17
 
 1991
 1991
@@ -451,7 +455,7 @@ Reutigen
 1991
 1991
 
-Niederönz, Oberönz17
+Niederönz, Oberönz18
 Eggiwil
 Eggiwil
 Eggiwil
@@ -513,9 +517,9 @@ Cantone di Berna
 193
 194
 195
-15
 16
 17
+18
 
 6
 
@@ -981,15 +985,15 @@ St. Stephan
 
 Schlierbach
 Lieli
-Entlebuch18
-
-1991
-1991
-1991
-
-Entlebuch
-Entlebuch
 Entlebuch19
+
+1991
+1991
+1991
+
+Entlebuch
+Entlebuch
+Entlebuch20
 Hasle
 Entlebuch
 Hasle
@@ -1080,8 +1084,8 @@ Cantone di Lucerna
 403
 404
 405
-18
 19
+20
 
 Hochmoor bei Etzelwil
 Ballmoos Lieli
@@ -1361,7 +1365,7 @@ Platten
 Inner und Usser Schnabel
 Teufböni
 
-Einsiedeln, Rothenthurm20
+Einsiedeln, Rothenthurm21
 Einsiedeln
 Einsiedeln, Unteriberg
 Einsiedeln
@@ -1404,7 +1408,7 @@ Morschach
 Alpnach
 Sarnen
 Sarnen
-Sarnen21
+Sarnen22
 
 2003
 1991
@@ -1459,8 +1463,8 @@ Cantone di Obvaldo
 269
 270
 271
-20
 21
+22
 
 Aelggäu
 Rischi
@@ -1582,7 +1586,7 @@ Engelberg
 Engelberg
 Giswil
 Giswil
-Alpnach22
+Alpnach23
 Giswil
 Giswil
 Sarnen
@@ -1664,7 +1668,7 @@ Giswil
 936
 937
 
-22
+23
 
 12
 
@@ -1729,7 +1733,7 @@ Engi, Matt
 1991
 2003
 
-Steinhausen23
+Steinhausen24
 Walchwil, Zug
 
 1991
@@ -1762,7 +1766,7 @@ Menzingen, Oberägeri
 1991
 
 Oberägeri
-Oberägeri24
+Oberägeri25
 Oberägeri
 Menzingen
 
@@ -1810,8 +1814,8 @@ Cantone di Zugo
 369
 530
 
-23
 24
+25
 
 Häglimoos
 Eigenried/Birchried/Kellersforen/Früebüelmoos
@@ -1876,7 +1880,7 @@ Marsens, Sâles
 1991
 
 Sâles (Gruyère), Vaulruz
-Saint-Martin25
+Saint-Martin26
 Fiaugères, Porsel
 Les Ecasseys
 Le Crêt
@@ -1980,7 +1984,7 @@ Cantone di Friburgo
 548
 555
 556
-25
+26
 
 14
 
@@ -2054,11 +2058,11 @@ Cantone di Soletta
 
 Chlepfimoos/Burgmoos
 
-Aeschi26
+Aeschi27
 
 1991
 
-Hundwil27
+Hundwil28
 
 1991
 
@@ -2070,10 +2074,10 @@ Urnäsch
 
 Urnäsch
 Urnäsch
-Hundwil28
+Hundwil29
 Trogen
 Gais
-Gais29
+Gais30
 Gais
 Urnäsch
 Schwellbrunn
@@ -2129,10 +2133,10 @@ Cantone di Appenzello Esterno
 592
 596
 
-26
 27
 28
 29
+30
 
 Moore auf dem Chräzerenpass
 Cholwald Schwägalp
@@ -2205,10 +2209,10 @@ Hütten
 Vordere Wartegg
 Löchli
 
-Schwende30
+Schwende31
 Gonten
 Appenzell, Schwende
-Rüte31
+Rüte32
 Appenzell, Rüte
 Gonten
 Schwende
@@ -2224,10 +2228,10 @@ Gonten
 1991
 
 Oberbüren
-Muolen32
+Muolen33
 Ernetschwil
 Ebnat-Kappel, Wattwil
-Krummenau33
+Krummenau34
 
 1991
 1991
@@ -2300,10 +2304,10 @@ Cantone di San Gallo
 156
 157
 158
-30
 31
 32
 33
+34
 
 16
 
@@ -2754,7 +2758,7 @@ Fischbach-Göslikon
 
 Oberneunforn
 Amriswil, Sitterdorf,
-Zihlschlacht34
+Zihlschlacht35
 
 1991
 1991
@@ -2881,7 +2885,7 @@ Cantone di Vaud
 30
 31
 
-34
+35
 
 Mouille de la Vraconne
 Mouille au Sayet
@@ -2982,7 +2986,7 @@ Gingins, Saint-Cergue
 Saint-Cergue
 Arzier
 Arzier
-La Rogivue35
+La Rogivue36
 Blonay,
 Saint-Légier-La Chiésaz
 Château-d’Oex
@@ -3073,7 +3077,7 @@ Vers le Maix Rochat
 
 Les Sagnes-Rouges
 
-35
+36
 
 20
 
@@ -3210,13 +3214,13 @@ Prédame
 21
 43
 
-36
 37
+38
 
 Le Bémont, Montfaucon,
-Saignelégier36
-La Chaux-des-Breuleux,
 Saignelégier37
+La Chaux-des-Breuleux,
+Saignelégier38
 Les Genevez
 
 1991
@@ -3295,13 +3299,13 @@ Iscrizione Revisione
 
 Ordinanza sulle torbiere alte
 
-Allegato 238
+Allegato 239
 (art. 2)
 
 Descrizione delle torbiere alte e delle torbiere di transizione
 di importanza nazionale
 
-38
+39
 
 Il testo del presente allegato e le sue modifiche, non è pubblicato nè nella RU, nè nella RS
 (vedi RU 1991 270, 2003 709, 2007 2565). Conformemente all’art. 2 cpv. 2, può essere
