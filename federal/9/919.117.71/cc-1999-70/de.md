@@ -4,8 +4,8 @@ sr: "919.117.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/70"
 title: "Verordnung vom 7. Dezember 1998 über die Erhebung und Bearbeitung von landwirtschaftlichen Daten (Landwirtschaftliche Datenverordnung)"
 lang: "de"
-version: "2007-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/70/20070301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-70-20070301-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/70/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-70-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von landwirtschaftlichen Daten
 919.117.71
 
 (Landwirtschaftliche Datenverordnung)
-vom 7. Dezember 1998 (Stand am 23. Januar 2007)
+vom 7. Dezember 1998 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 177 Absatz 1 und 185 Absätze 2 und 3
@@ -93,7 +93,14 @@ im Rahmen ihrer Mitwirkungspflicht;
 d.5 Daten, für die Strukturverbesserungsmassnahmen und die Betriebshilfe als
 soziale Begleitmassnahme (Anhang 2, Nummer XX und XXI);
 e.6 Daten zu Tierhaltungen mit Klauentieren nach Art. 6 Bst. o der Tierseuchenverordnung vom 27. Juni 19957, die dem Vollzug des Tierseuchengesetzes vom 1. Juli 19668 dienen, soweit die Daten nicht schon im Rahmen
-von Abs. 1 Bst. a und b erfasst wurden (Anhang 2, Nummern I und II).
+von Abs. 1 Bst. a und b erfasst wurden (Anhang 2, Nummern I und II);
+f.9
+
+Daten zu Betrieben, die gemäss der Verordnung über die Primärproduktion
+vom 23. November 200510 meldepflichtig sind, sofern sie nicht schon im
+Rahmen von Absatz 1 Buchstaben a, b oder e erfasst wurden (Anhang 2,
+Nrn. I–V).
+
 2 Die
 
 Betriebsstrukturdaten werden bei der Bewirtschafterin oder dem Bewirtschafter des Betriebes erhoben.
@@ -113,9 +120,10 @@ Verordnung über die Durchführung von statistischen Erhebungen des Bundes (Anha
 4 Die Administrationsstellen Milchkontingentierung (ASMK) erheben und verwalten
 
 die Milchkontingentierungsdaten der Produzenten, die der Milchkontingentierung
-unterstellt sind. Die Daten sind in Anhang 2 (Nummer VII) aufgeführt.9
+unterstellt sind. Die Daten sind in Anhang 2 (Nummer VII) aufgeführt.11
 5 Die Administrationsstelle Milchbeihilfen (ASMB) erhebt:
 
+a.
 3
 4
 5
@@ -124,18 +132,11 @@ unterstellt sind. Die Daten sind in Anhang 2 (Nummer VII) aufgeführt.9
 8
 9
 10
+11
 
 2
 
-a.
-
 die Daten über die Milchverwertung. Die Daten sind in Anhang 3 (Nummern I–VI) aufgeführt;
-
-b.
-
-alle Milchproduktionsdaten (Anhang 2, Nummer VII) und Vertragsdaten bei
-den Meldepflichtigen.10
-
 Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
 SR 431.012.1
 Eingefügt durch Ziff. I der V vom 7. Nov. 2001, in Kraft seit 1. Jan. 2002
@@ -143,24 +144,31 @@ Eingefügt durch Ziff. I der V vom 7. Nov. 2001, in Kraft seit 1. Jan. 2002
 Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
 SR 916.401
 SR 916.40
-Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
+Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6443).
+SR 916.020
 Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
 
 Landwirtschaftliche Datenverordnung
 
+b.
+
 919.117.71
+
+alle Milchproduktionsdaten (Anhang 2, Nummer VII) und Vertragsdaten bei
+den Meldepflichtigen.12
 
 6 Die akkreditierten Zertifizierungsstellen (ZSBIO) nach Artikel 28 der Bio-Ver-
 
-ordnung vom 22. September 199711 erheben die Daten über die kontrollierten Produktions-, Aufbereitungs- und Einfuhrunternehmen. Die Daten sind in Anhang 3
-(Nummer VII) aufgeführt.12
+ordnung vom 22. September 199713 erheben die Daten über die kontrollierten Produktions-, Aufbereitungs- und Einfuhrunternehmen. Die Daten sind in Anhang 3
+(Nummer VII) aufgeführt.14
 7 Die akkreditierten Zertifizierungsstellen (ZSAOP) nach Artikel 18 der GUB/GGA-
 
-Verordnung vom 28. Mai 199713 erheben die Daten über die Produktions-, Aufbereitungs- und Veredelungsbetriebe. Für die ZSAOP gelten die Artikel 4 und 7 nicht.
+Verordnung vom 28. Mai 199715 erheben die Daten über die Produktions-, Aufbereitungs- und Veredelungsbetriebe. Für die ZSAOP gelten die Artikel 4 und 7 nicht.
 8 Das Bundesamt kann den zuständigen kantonalen Stellen zur Erfassung und Ver-
 
 waltung der Hofdüngerverträge sowie zur Sichtung der damit verbundenen relevanten Betriebsdaten und zur Kontrolle der Hofdüngerflüsse (Anhang 2, Nummern I–V)
-die Bearbeitung der entsprechenden Daten in seinem Informationssystem ermöglichen.14
+die Bearbeitung der entsprechenden Daten in seinem Informationssystem ermöglichen.16
 Art. 3
 
 Delegation der Erhebung
@@ -177,10 +185,15 @@ werden.
 2 Die Datenkataloge werden definiert und die Fragebogen für die Erhebung erstellt
 
 durch:
-a.
+a.17 das Bundesamt und die Bundesämter für Statistik und Veterinärwesen für
+die Daten nach Artikel 2 Absatz 1 Buchstaben a–f;
 
-das Bundesamt und das Bundesamt für Statistik für die Daten nach Artikel 2
-Absatz 1;
+12
+13
+14
+15
+16
+17
 
 b.
 
@@ -192,12 +205,29 @@ die ASMK in Zusammenarbeit mit dem Bundesamt für die Daten nach Artikel 2 Absat
 
 d.
 
-die ASMB in Zusammenarbeit mit dem Bundesamt für die Daten nach Artikel 2 Absatz 5; und
+die ASMB in Zusammenarbeit mit dem Bundesamt für die Daten nach Artikel 2 Absatz 5;
 
 e.
 
-die ZSBIO für die Daten nach Artikel 2 Absatz 6.
+die ZSBIO für die Daten nach Artikel 2 Absatz 6; und
 
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
+SR 910.18
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4963).
+SR 910.12
+Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6443).
+
+3
+
+919.117.71
+
+Landwirtschaft
+
+f.18 das Bundesamt und das Bundesamt für Veterinärwesen für die Daten nach
+Artikel 2 Absatz 1 Buchstabe g.
 3 Benützen die Kantone eigene Fragebogen oder werden die Daten von ihnen elek-
 
 tronisch erfasst, so müssen die Fragebogen oder der Datenkatalog vom Bundesamt
@@ -206,23 +236,6 @@ und vom Bundesamt für Statistik genehmigt werden.
 
 von ihnen elektronisch erfasst, so müssen die Fragebogen oder der Datenkatalog
 vom Bundesamt genehmigt werden.
-11
-12
-13
-14
-
-SR 910.18
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4963).
-SR 910.12
-Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
-
-3
-
-919.117.71
-
-Landwirtschaft
-
 5 Die ZSBIO können dem Bundesamt die geeignetste Form der Erhebung vorschla-
 
 gen, welches diese zu genehmigen hat.
@@ -237,10 +250,11 @@ Zeitpunkt und Häufigkeit der Erhebungen
 1 Die Erhebung der Daten nach Artikel 2 Absatz 1 Buchstaben a und b wird jährlich
 
 anfangs Mai durchgeführt. Das Bundesamt legt den Stichtag fest.
-1bis Die Daten nach Anhang 2 Nummern I und II werden fortlaufend aufgrund der
+1bis Die Daten nach Anhang 2, Nummern I und II werden fortlaufend aufgrund der
 
 eingehenden Meldungen (Art. 14 Abs. 1 der Tierseuchenverordnung vom 27. Juni
-199515) aktualisiert, insbesondere auch bei Wechsel des Tierhalters.16
+199519 oder Art. 3 Abs. 1 der V vom 23. Nov. 200520 über die Primärproduktion)
+kontrolliert und aktualisiert, insbesondere auch bei Wechsel des Tierhalters.21
 2 Die Daten nach Artikel 2 Absätze 1 Buchstabe c und 3 werden erhoben:
 
 a.
@@ -261,11 +275,31 @@ für die Verarbeitungsdaten wöchentlich oder nach Bedarf; und
 
 e.
 
-für die Erhebungen nach der Verordnung vom 30. Juni 199317 über die
+für die Erhebungen nach der Verordnung vom 30. Juni 199322 über die
 Durchführung von statistischen Erhebungen des Bundes jährlich.
 
 3 Die Daten nach Artikel 2 Absatz 4 werden jährlich erhoben.
 4 Die Daten nach Artikel 2 Absatz 5 werden erhoben:
+
+18
+19
+20
+21
+22
+
+4
+
+Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6443).
+SR 916.401
+SR 916.020
+Eingefügt durch Ziff. I der V vom 1. März 2006 (AS 2006 897). Fassung gemäss Ziff. I
+der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6443).
+SR 431.012.1
+
+Landwirtschaftliche Datenverordnung
+
+919.117.71
 
 a.
 
@@ -282,26 +316,8 @@ Exportes.
 5 Die Daten nach Artikel 2 Absatz 6 werden nach Bedarf erhoben.
 6 Die Daten nach Artikel 2 Absatz 1 Buchstabe d werden für die Behandlung der
 
-Gesuche um Investitions- und Betriebshilfen erhoben.18
-
-15
-16
-17
-18
-
-4
-
-SR 916.401
-Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
-SR 431.012.1
-Eingefügt durch Ziff. I der V vom 7. Nov. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 3554).
-
-Landwirtschaftliche Datenverordnung
-
+Gesuche um Investitions- und Betriebshilfen erhoben.23
 Art. 6
-
-919.117.71
 
 Betriebe mit mehreren Produktionsstätten
 
@@ -318,7 +334,7 @@ Umfang und Zuständigkeit
 Erfassung der erhobenen Daten umfasst die Vollständigkeitskontrolle, die
 Verifikation und die Korrektur der Daten, sowie deren Aufnahme auf elektronische
 Datenträger. Der Verzicht auf die Aufnahme auf elektronische Datenträger kann
-vom Bundesamt auf Antrag für die Daten nach Artikel 2 den Absätzen 1 Buchstaben c und d sowie 6 genehmigt werden.19
+vom Bundesamt auf Antrag für die Daten nach Artikel 2 den Absätzen 1 Buchstaben c und d sowie 6 genehmigt werden.24
 
 2 Die Erhebungsorgane erfassen die von ihnen erhobenen Daten.
 3 Die Modalitäten der Erfassung der Daten nach Artikel 2 Absatz 1 Buchstabe c
@@ -326,7 +342,7 @@ vom Bundesamt auf Antrag für die Daten nach Artikel 2 den Absätzen 1 Buchstabe
 werden vom Bundesamt für Statistik und der verantwortlichen Stelle in Zusammenarbeit mit den Kantonen festgelegt.
 4 Das Bundesamt für Statistik steht bei der Datenerfassung beratend zur Verfügung.
 
-Art. 820
+Art. 825
 
 Betriebsregister
 
@@ -335,30 +351,27 @@ Betriebsregister
 nen Bundesstellen für die Betriebsregister verbindliche Strukturen, einen minimalen
 Datenbestand sowie die notwendigen Regeln zur Erfassung aller Betriebs- und
 Gemeinschaftsformen nach der Landwirtschaftlichen Begriffsverordnung vom
-7. Dezember 199821 (Art. 6–12) und aller Tierhaltungen nach der Tierseuchenverordnung vom 27. Juni 199522 (Art. 6 Bst. o).23
-2 Die Kantone aktualisieren die Betriebsregister und leiten die Daten an das Bundes-
-
-amt in vereinbarter Form und Häufigkeit weiter.
-
-19
-20
-21
-22
 23
+24
+25
 
+Eingefügt durch Ziff. I der V vom 7. Nov. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 3554).
 Fassung gemäss Ziff. I der V vom 7. Nov. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 3554).
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4963).
-SR 910.91
-SR 916.401
-Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
 
 5
 
 919.117.71
 
 Landwirtschaft
+
+7. Dezember 199826 (Art. 6–12) und aller Tierhaltungen nach der Tierseuchenverordnung vom 27. Juni 199527 (Art. 6 Bst. o).28
+2 Die Kantone aktualisieren die Betriebsregister und leiten die Daten an das Bundes-
+
+amt in vereinbarter Form und Häufigkeit weiter.
 
 3. Abschnitt: Weiterleitung und Eingabe der Daten
 Art. 9
@@ -375,29 +388,56 @@ Daten nach Artikel 2 Absatz 1 Buchstabe a: jährlich bis spätestens am
 b.
 
 Daten nach Artikel 8 zu Tierhaltungen mit Klauentieren und Tierhaltern
-nach Artikel 6 Buchstabe o der Tierseuchenverordnung vom 27. Juni 199524:
+nach Artikel 6 Buchstabe o der Tierseuchenverordnung vom 27. Juni 199529:
 innert 7 Tagen nach Neuerfassungen und Mutationen der entsprechenden
 Daten;
 
 c.
 
 Daten nach Artikel 8 zu Betriebs- und Gemeinschaftsformen nach den Artikeln 6–12 der Landwirtschaftlichen Begriffsverordnung vom 7. Dezember
-199825, die Milch und Milchprodukte in Verkehr bringen: innert Monatsfrist
-nach Neuerfassungen und Mutationen der entsprechenden Daten.26
+199830, die Milch und Milchprodukte in Verkehr bringen: innert Monatsfrist
+nach Neuerfassungen und Mutationen der entsprechenden Daten.31
 
 1bis Das Bundesamt für Statistik hat zur Erfüllung seiner Aufgaben auf die Daten
-nach den Artikeln 2 Absatz 1 Buchstabe a und 8 freien Zugriff.27
+nach den Artikeln 2 Absatz 1 Buchstabe a und 8 freien Zugriff.32
 2 Die Daten nach Artikel 2 Absätze 1 Buchstabe b und 5 sind an das Bundesamt
 weiter zu leiten. Die Daten nach Artikel 2 Absatz 1 Buchstabe c sind an das Bundesamt und das Bundesamt für Statistik weiterzuleiten. Diese setzen die Abgabetermine
 fest.
-3 ...28
+3 ...33
 4 Die Daten nach Artikel 2 Absatz 6 sind bis spätestens am 31. Januar des Folgejah-
 
 res an das Bundesamt weiterzuleiten.
 5 Das Bundesamt und das Bundesamt für Statistik legen in Zusammenarbeit mit den
 
 Erhebungsorganen die technische und die organisatorische Ausgestaltung der Datenübernahme fest.
+
+26
+27
+28
+29
+30
+31
+32
+33
+
+6
+
+SR 910.91
+SR 916.401
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
+SR 916.401
+SR 910.91
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006, mit Ausnahme
+von Bst. b, welcher am 1. Jan. 2007 in Kraft tritt (AS 2006 897).
+Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
+Aufgehoben durch Ziff. I der V vom 1. März 2006, mit Wirkung seit 1. Sept. 2006
+(AS 2006 897).
+
+Landwirtschaftliche Datenverordnung
+
 Art. 10
+
+919.117.71
 
 Aufbewahrung des Erhebungsmaterials
 
@@ -412,33 +452,13 @@ Verantwortung für die Informationssysteme
 Bundesamt ist für die Entwicklung und den Betrieb seiner Informationssysteme verantwortlich. Es koordiniert seine Tätigkeiten mit den Erhebungsorganen
 und den Datenempfängern.
 
-24
-25
-26
-27
-28
-
-6
-
-SR 916.401
-SR 910.91
-Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006, mit Ausnahme
-von Bst. b, welcher am 1. Jan. 2007 in Kraft tritt (AS 2006 897).
-Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
-Aufgehoben durch Ziff. I der V vom 1. März 2006, mit Wirkung seit 1. Sept. 2006
-(AS 2006 897).
-
-Landwirtschaftliche Datenverordnung
-
-919.117.71
-
 2 Die ASMB ist für die Entwicklung und den Betrieb seiner Informationssysteme
 
-verantwortlich. Sie koordiniert ihre Tätigkeiten mit den Datenlieferanten und Datenempfängern.29
+verantwortlich. Sie koordiniert ihre Tätigkeiten mit den Datenlieferanten und Datenempfängern.34
 3 Der EDV-Dienstleistungserbringer des Eidgenössischen Volkswirtschaftsdeparte-
 
 mentes unterstützt das Bundesamt in technischer Hinsicht in der Entwicklung und
-dem Betrieb der Informationssysteme.30
+dem Betrieb der Informationssysteme.35
 Art. 12
 
 Eingabe und Mutation der Daten
@@ -463,7 +483,7 @@ Daten der Informationssysteme
 3 aufgeführt.
 2 Die Daten des Informationssystems über die Milchverwertung sind in Anhang 3
 
-(Nummern I bis VI) aufgeführt.31
+(Nummern I bis VI) aufgeführt.36
 
 3. Kapitel:
 Verwendung, Weitergabe und Veröffentlichung der Daten
@@ -474,14 +494,22 @@ Verwendung der Daten
 1 Das Bundesamt verwendet die Daten seiner Informationssysteme zur Erfüllung
 
 folgender Aufgaben:
-
-29
-30
-31
-
 a.
+34
+35
+36
 
 Vollzug und Kontrolle agrarpolitischer Massnahmen;
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4963).
+
+7
+
+919.117.71
+
+Landwirtschaft
 
 b.
 
@@ -503,24 +531,13 @@ f.
 
 Evaluation bestehender und Vorbereitung neuer Massnahmen.
 
-Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
-Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4963).
-
-7
-
-919.117.71
-
-Landwirtschaft
-
 2 Die ASMB verwendet die Daten des Informationssystems zur Erfüllung der im
 
-Leistungsauftrag (Art. 18 der V vom 7. Dez. 199832 über Zielpreis, Zulagen und
+Leistungsauftrag (Art. 18 der V vom 7. Dez. 199837 über Zielpreis, Zulagen und
 Beihilfen im Milchbereich) festgehaltenen Aufgaben.
 Art. 15
 
-Bekanntgabe der Daten33
+Bekanntgabe der Daten38
 
 1 Das Bundesamt kann weitergeben:
 
@@ -533,30 +550,26 @@ Ertrag und die Schätzung des Ertrages der Apfel- und Birnenkulturen der
 Schweiz sowie Daten über die Kernobstbuchführung (Anhang 2, Nummern
 XVIII und XIX) für die Durchführung des Mehrjahresprogramms der statistischen Tätigkeiten;
 
-b.34 an das Bundesamt für wirtschaftliche Landesversorgung: Daten zur
+b.39 an das Bundesamt für wirtschaftliche Landesversorgung: Daten zur
 Betriebsidentifikation, zum Tierbestand, zur Sömmerung, zu den Anbauflächen, zu den Arbeitskräften und zur Milchkontingentierung (Anhang 2,
 Nummern I und III–VII) sowie Daten über die Milchbeihilfen (Anhang 3,
 Nummern I–VI) und die Lagerhaltung von Obst und Obstprodukten
 (Anhang 2, Nummer XIX) für die Planung der Ernährungssicherung;
-c.35 an die Eidgenössische Alkoholverwaltung: Daten zur Betriebsidentifikation,
+c.40 an die Eidgenössische Alkoholverwaltung: Daten zur Betriebsidentifikation,
 zur Personenidentifikation, zum Tierbestand, zu den Anbauflächen inkl.
 Rebflächen in Steil- und Terrassenlagen, Hochstamm-Feldobstbäumen und
 zu den Arbeitskräften (Anhang 2, Nummern I bis III, V, VI und IX) für die
 Zuerkennung und die Überwachung des steuerfreien Eigenbedarfs an
 Branntwein;
-d.36 an die Oberzolldirektion: Daten zur Betriebsidentifikation, zur Personenidentifikation, zum Tierbestand, zur Sömmerung und zu den Anbauflächen
+d.41 an die Oberzolldirektion: Daten zur Betriebsidentifikation, zur Personenidentifikation, zum Tierbestand, zur Sömmerung und zu den Anbauflächen
 (Anhang 2, Nummern I bis V) für die Mineralölsteuerrückerstattung sowie
 Daten über exportierte Milch und Milchprodukte (Anhang 3, Nummern I bis
 V) für den Massnahmenvollzug Milchbeihilfen;
-e.37 an das Bundesamt für Umwelt: Daten zur Betriebs- und Personenidentifikation, zum Tierbestand, zur Sömmerung, zu den Anbauflächen und
-zu den Auszahlungsdaten (Anhang 2 Nummern I–V, IX, XI, XIII–XVII)
-sowie der Lagerhaltung von Obst und Obstprodukten für die Evaluation
-32
-33
-34
-35
-36
 37
+38
+39
+40
+41
 
 8
 
@@ -569,64 +582,55 @@ Fassung gemäss Ziff. I der V vom 7. Nov. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 3554).
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4963).
-Fassung gemäss Art. 12 der V vom 15. Dez. 2006 zum Register über die Freisetzung von
-Schadstoffen sowie den Transfer von Abfällen und von Schadstoffen in Abwasser,
-in Kraft seit 1. März 2007 (SR 814.017).
 
 Landwirtschaftliche Datenverordnung
 
 919.117.71
 
+e.42 an das Bundesamt für Umwelt: Daten zur Betriebs- und Personenidentifikation, zum Tierbestand, zur Sömmerung, zu den Anbauflächen und
+zu den Auszahlungsdaten (Anhang 2 Nummern I–V, IX, XI, XIII–XVII)
+sowie der Lagerhaltung von Obst und Obstprodukten für die Evaluation
 bestehender und die Vorbereitung neuer Massnahmen sowie das Register
 über die Freisetzung von Schadstoffen sowie den Transfer von Abfällen und
 von Schadstoffen in Abwasser;
-f.38 an das Bundesamt für Veterinärwesen, an das Institut für Viruskrankheiten
+f.43 an das Bundesamt für Veterinärwesen, an das Institut für Viruskrankheiten
 und Immunprophylaxe, die kantonalen Veterinärämter, den Betreiber der
 TVD und die Milchwirtschaftlichen Inspektions- und Beratungsdienste:
 Daten zur Betriebsidentifikation, zur Personenidentifikation, zum Tierbestand, zur Sömmerung und Angaben bezüglich der auf dem Betrieb verwerteten Milchmenge (Anhang 2, Nummern I–IV und XVI; Anhang 3,
 Nummern I–IV) für veterinärrechtliche Massnahmen, zur Vollzugsunterstützung (TVD) und Qualitätssicherung und -kontrolle (MIBD) sowie Daten für
-den Vollzug des Lebensmittelgesetzes vom 9. Oktober 199239 und des
-Anhangs 11 des Abkommens vom 21. Juni 199940 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den
+den Vollzug des Lebensmittelgesetzes vom 9. Oktober 199244 und des
+Anhangs 11 des Abkommens vom 21. Juni 199945 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den
 Handel mit landwirtschaftlichen Erzeugnissen (Anhang 2, Nummern I–V,
 VII und XVI; Anhang 3, Nummern I–VII);
 g.
 
 an das Bundesamt für Sozialversicherung: Daten zur Betriebsidentifikation
-und zur Personenidentifikation (Anhang 2, Nummern I und II) für den Vollzug des Bundesgesetzes vom 20. Juni 195241 über die Familienzulagen in
+und zur Personenidentifikation (Anhang 2, Nummern I und II) für den Vollzug des Bundesgesetzes vom 20. Juni 195246 über die Familienzulagen in
 der Landwirtschaft;
 
-h.42 an die ASMB: Daten zur Betriebsidentifikation, zur Personenidentifikation,
+h.47 an die ASMB: Daten zur Betriebsidentifikation, zur Personenidentifikation,
 zum Tierbestand, zur Sömmerung und zu den Anbauflächen (Anhang 2,
 Nummern I–V) für den Vollzug der Milchkontingentierung;
-i.43 an die eidgenössischen Forschungsanstalten und schweizerischen Hochschulen sowie den Schweizerischen Bauernverband: Daten der Informationssysteme gemäss den Anhängen 2 und 3 in anonymisierter Form, zu Forschungsund Studienzwecken;
-j. 44 an die kantonalen Landwirtschaftsämter: Daten zur Betriebsidentifikation,
-zur Personenidentifikation und zur Milchkontingentierung (Anhang 2,
-Teil 1, Nummern I, II und VII) für den Vollzug der Direktzahlungen sowie
-Daten zum Bestand Obstkulturen (Anhang 2, Teil 1, Nummer XVIII) für den
-Vollzug obstwirtschaftlicher Massnahmen;
-k.45 an die ZSBIO: Daten zur Betriebsidentifikation, zur Personenidentifikation,
-zum Tierbestand, zu den Anbauflächen, zur Milchkontingentierung, zu den
-Öko-Ausgleichsflächen, zur Auszahlung von Öko-Beiträgen und Sömmer-
+i.48 an die eidgenössischen Forschungsanstalten und schweizerischen Hochschulen sowie den Schweizerischen Bauernverband: Daten der Informationssysteme gemäss den Anhängen 2 und 3 in anonymisierter Form, zu Forschungsund Studienzwecken;
 
-38
-39
-40
-41
 42
+
 43
 44
 45
+46
+47
+48
 
+Fassung gemäss Art. 12 der V vom 15. Dez. 2006 zum Register über die Freisetzung von
+Schadstoffen sowie den Transfer von Abfällen und von Schadstoffen in Abwasser,
+in Kraft seit 1. März 2007 (SR 814.017).
 Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
 SR 817.0
 SR 0.916.026.81
 SR 836.1
 Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
 Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
-Eingefügt durch Ziff. I der V vom 12. Januar 2000, in Kraft seit 1. März 2000
-(AS 2000 646).
-Eingefügt durch Ziff. I der V vom 31. Mai 2000, in Kraft seit 1. Juli 2000
-(AS 2000 1492).
 
 9
 
@@ -634,32 +638,67 @@ Eingefügt durch Ziff. I der V vom 31. Mai 2000, in Kraft seit 1. Juli 2000
 
 Landwirtschaft
 
-ungbeiträgen (Anhang 2, Teil 1, Nummern I–V, VII, IX, XI und XVI) für
+j. 49 an die kantonalen Landwirtschaftsämter: Daten zur Betriebsidentifikation,
+zur Personenidentifikation und zur Milchkontingentierung (Anhang 2,
+Teil 1, Nummern I, II und VII) für den Vollzug der Direktzahlungen sowie
+Daten zum Bestand Obstkulturen (Anhang 2, Teil 1, Nummer XVIII) für den
+Vollzug obstwirtschaftlicher Massnahmen;
+k.50 an die ZSBIO: Daten zur Betriebsidentifikation, zur Personenidentifikation,
+zum Tierbestand, zu den Anbauflächen, zur Milchkontingentierung, zu den
+Öko-Ausgleichsflächen, zur Auszahlung von Öko-Beiträgen und Sömmerungbeiträgen (Anhang 2, Teil 1, Nummern I–V, VII, IX, XI und XVI) für
 den Vollzug der Kontrolle von Bio-Betrieben;
-l.46 an die durch den Bewirtschafter oder die Bewirtschafterin bezeichneten Produzenten- und Branchenorganisationen: Betriebs- und Bewirtschafter- sowie
+l.51 an die durch den Bewirtschafter oder die Bewirtschafterin bezeichneten Produzenten- und Branchenorganisationen: Betriebs- und Bewirtschafter- sowie
 Tier- und Flächendaten gemäss Anhang 2, Nummern I–VI und IX–XVI.
 Dabei legt das Bundesamt die Liste der berechtigten Produzenten- und
 Branchenorganisationen fest;
-m.47 an das Bundesamt für Gesundheit und die für den Vollzug des Lebensmittelgesetzes zuständigen kantonalen Stellen: Daten des Informationssystems
+m.52 an das Bundesamt für Gesundheit und die für den Vollzug des Lebensmittelgesetzes zuständigen kantonalen Stellen: Daten des Informationssystems
 (Anhang 3, Nummern I–VI) zum Vollzug der GUB/GGA-Verordnung vom
-28. Mai 199748 sowie Daten für den Vollzug des Lebensmittelgesetzes vom
+28. Mai 199753 sowie Daten für den Vollzug des Lebensmittelgesetzes vom
 9. Oktober 1992 und des Anhangs 11 des Abkommens vom 21. Juni 1999
 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
 Gemeinschaft über den Handel mit landwirtschaftlichen Erzeugnissen
 (Anhang 2, Nummern I–V, VII und XVI; Anhang 3, Nummern I–VII);
-n.49 an die zuständigen kantonalen Stellen und die von diesen beauftragten Kontrollorganisationen zur Überwachung der Hofdüngerflüsse die Daten nach
+n.54 an die zuständigen kantonalen Stellen und die von diesen beauftragten Kontrollorganisationen zur Überwachung der Hofdüngerflüsse die Daten nach
 Anhang 2, Nummern I–IV.
 1bis Das Bundesamt kann einen Online-Zugriff auf Daten von Anhang 2 Nummern I
 
 und II sowie IV–VI für das Bundesamt für Statistik und die zuständigen kantonalen
-Stellen erteilen.50
+Stellen erteilen.55
 2 Das Bundesamt für Umwelt sowie die eidgenössischen landwirtschaftlichen For-
 
-schungsanstalten dürfen die Daten nur für nicht personenbezogene Zwecke verwenden.51
+schungsanstalten dürfen die Daten nur für nicht personenbezogene Zwecke verwenden.56
 3 Die Datenempfänger nach Absatz 1 sind in ihrem Aufgabenbereich für den Daten-
 
 schutz verantwortlich.
+49
+50
+51
+52
+53
+54
+55
+56
+
+10
+
+Eingefügt durch Ziff. I der V vom 12. Januar 2000, in Kraft seit 1. März 2000
+(AS 2000 646).
+Eingefügt durch Ziff. I der V vom 31. Mai 2000, in Kraft seit 1. Juli 2000
+(AS 2000 1492).
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4963).
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 4963). Fassung gemäss Ziff. I
+der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
+SR 910.12
+Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
+Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
+
+Landwirtschaftliche Datenverordnung
+
 Art. 16
+
+919.117.71
 
 Veröffentlichung der Daten
 
@@ -673,28 +712,6 @@ Archivierung
 Die Daten der Informationssysteme werden von der für ihre technische Bearbeitung
 zuständigen Stelle während mindestens fünf Jahren aufbewahrt.
 
-46
-47
-48
-49
-50
-51
-
-10
-
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4963).
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 4963). Fassung gemäss Ziff. I
-der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
-SR 910.12
-Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
-Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
-Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
-
-Landwirtschaftliche Datenverordnung
-
-919.117.71
-
 4. Kapitel: Datenschutz und -sicherheit
 Art. 18
 
@@ -702,12 +719,12 @@ Berichtigung falscher Daten
 
 Unrichtige Daten sind von den zuständigen Erhebungs- oder Bundesorganen zu
 berichtigen.
-Art. 1952
+Art. 1957
 
 Datensicherheit
 
 Für die Datensicherheit gelten die Bestimmungen der Verordnung vom 14. Juni
-199353 zum Bundesgesetz über den Datenschutz und der Bundesinformatikverordnung vom 26. September 200354.
+199358 zum Bundesgesetz über den Datenschutz und der Bundesinformatikverordnung vom 26. September 200359.
 
 5. Kapitel: Schlussbestimmungen
 Art. 20
@@ -721,17 +738,16 @@ beauftragt sind.
 3 Kosten für Massnahmen, welche infolge falscher oder fehlender Angaben anfallen,
 
 gehen zu Lasten der Verursacher.
-Art. 20a55
+Art. 20a60
 Art. 21
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
-
-52
-53
-54
-55
+57
+58
+59
+60
 
 Fassung gemäss Anhang Ziff. II 5 der Bundesinformatikverordnung vom 26. Sept. 2003
 (SR 172.010.58).
@@ -746,7 +762,7 @@ Ziff. I der V vom 1. März 2006, mit Wirkung seit 1. Mai 2006 (AS 2006 897).
 
 Landwirtschaft
 
-Anhang 156
+Anhang 161
 
 1
 
@@ -783,7 +799,7 @@ Produzenten- und Branchenorganisationen
 Schweizerischer Bauernverband
 Tierverkehrsdatenbank
 akkreditierte Zertifizierungsstellen nach Artikel 28
-der Bio-Verordnung vom 22. September 199757
+der Bio-Verordnung vom 22. September 199762
 
 BVET
 EAV
@@ -801,8 +817,8 @@ SBV
 TVD
 ZSBIO
 
-56
-57
+61
+62
 
 12
 
@@ -855,27 +871,23 @@ L
 
 Diverse Abkürzungen
 
-ABZ
+TZ
 BZ
-EÜZ
 GVE
 HZ
 LN
-ÜZ
 
-Ackerbauzone
+Talzone
 Bergzone
-Erweiterte Übergangszone
 Grossvieheinheit
 Hügelzone
 Landwirtschaftliche Nutzfläche
-Übergangszone
 
 13
 
 14
 
-58
+63
 
 II
 
@@ -1114,7 +1126,7 @@ C
 KLA
 KSH
 
-Anhang 258
+Anhang 263
 
 919.117.71
 
@@ -3126,7 +3138,7 @@ III
 
 25
 
-59
+64
 
 IV
 
@@ -3351,7 +3363,7 @@ IVI
 KL
 KVA
 
-Anhang 359
+Anhang 364
 
 919.117.71
 

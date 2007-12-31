@@ -4,8 +4,8 @@ sr: "919.117.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/70"
 title: "Ordonnance du 7 décembre 1998 sur le relevé et le traitement de données agricoles (Ordonnance sur les données agricoles)"
 lang: "fr"
-version: "2007-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/70/20070301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-70-20070301-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/70/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-70-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur le relevé et le traitement de données agricoles
 919.117.71
 
 (Ordonnance sur les données agricoles)
-du 7 décembre 1998 (Etat le 23 janvier 2007)
+du 7 décembre 1998 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 177, al. 1, et 185, al. 2 et 3, de la loi du 29 avril 1998 sur l’agriculture1;
@@ -96,7 +96,13 @@ leur obligation de collaborer.
 d.5 relatives aux mesures d’améliorations structurelles et à l’aide aux exploitations paysannes considérée comme mesure d’accompagnement social
 (annexe 2, nos XX et XXI);
 e.6 relatives aux unités d’élevage au sens de l’art. 6, let. o, de l’ordonnance du
-27 juin 1995 sur les épizooties7, et comprenant des animaux à onglons, lorsque ces données servent à l’exécution de la loi du 1er juillet 1966 sur les épizooties8, pour autant qu’elles ne soient pas déjà saisies dans le cadre des dispositions énoncées à l’al. 1, let. a et b (annexe 2, nos I et II).
+27 juin 1995 sur les épizooties7, et comprenant des animaux à onglons, lorsque ces données servent à l’exécution de la loi du 1er juillet 1966 sur les épizooties8, pour autant qu’elles ne soient pas déjà saisies dans le cadre des dispositions énoncées à l’al. 1, let. a et b (annexe 2, nos I et II);
+f.9
+
+relatives aux exploitations visées dans l’ordonnance du 23 novembre 2005
+sur la production primaire10, pour autant qu’elles ne soient pas encore saisies
+en vertu de l’al. 1, let. a, b ou e (annexe 2, nos I à V).
+
 2 Les données portant sur les structures des exploitations sont relevées auprès des
 
 exploitants.
@@ -116,11 +122,7 @@ relevés statistiques fédéraux (annexe 2, no XVIII).
 4 Les services administratifs chargés du contingentement laitier (SACL) relèvent et
 
 gèrent les données ad hoc des producteurs assujettis au contingentement laitier. Ces
-données sont énumérées à l’annexe 2 (no VII).9
-5 Le Service administratif chargé des aides accordées dans le secteur laitier (SAAL)
-
-relève:
-a.
+données sont énumérées à l’annexe 2 (no VII).11
 
 3
 4
@@ -129,11 +131,10 @@ a.
 7
 8
 9
+10
+11
 
 2
-
-les données portant sur la mise en valeur du lait; celles-ci sont énumérées à
-l’annexe 3 (nos I à VI);
 
 Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006
 (RO 2006 897).
@@ -144,29 +145,40 @@ Introduite par le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er mai 
 (RO 2006 897).
 RS 916.401
 RS 916.40
+Introduite par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6443).
+RS 916.020
 Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006
 (RO 2006 897).
 
 Données agricoles
 
-b.
-
 919.117.71
 
-toutes les données ayant trait à la production laitière (annexe 2, no VII) et les
-données contractuelles des producteurs soumis à l’obligation d’annoncer.10
+5 Le Service administratif chargé des aides accordées dans le secteur laitier (SAAL)
 
-6 Les organismes de certification accrédités (OCBIO) visés à l’art. 28 de l’ordonnance du 22 septembre 1997 sur l’agriculture biologique11 relèvent les données portant sur les entreprises de production, de préparation et d’importation qu’ils contrôlent. Ces données sont énumérées à l’annexe 3 (no VII).12
+relève:
+a.
+
+les données portant sur la mise en valeur du lait; celles-ci sont énumérées à
+l’annexe 3 (nos I à VI);
+
+b.
+
+toutes les données ayant trait à la production laitière (annexe 2, no VII) et les
+données contractuelles des producteurs soumis à l’obligation d’annoncer.12
+
+6 Les organismes de certification accrédités (OCBIO) visés à l’art. 28 de l’ordonnance du 22 septembre 1997 sur l’agriculture biologique13 relèvent les données portant sur les entreprises de production, de préparation et d’importation qu’ils contrôlent. Ces données sont énumérées à l’annexe 3 (no VII).14
 7 Les organismes de certification accrédités (OCAOP) visés à l’art. 18 de l’ordon-
 
-nance du 28 mai 1997 sur les AOP et les IGP13 relèvent les données portant sur les
+nance du 28 mai 1997 sur les AOP et les IGP15 relèvent les données portant sur les
 entreprises de production, de préparation et de perfectionnement. Les art. 4 et 7 ne
 s’appliquent pas aux OCAOP.
 8 Pour la saisie et l’administration des contrats de prise en charge d’engrais de ferme
 ainsi que pour la vérification des données d’exploitation pertinentes en la matière et
 le contrôle des flux d’engrais de ferme (annexe 2, nos I à V), l’office peut permettre
 aux services cantonaux compétents de traiter les données correspondantes dans son
-système d’information.14
+système d’information.16
 
 Art. 3
 
@@ -185,16 +197,32 @@ concernées.
 2 Les services ci-après définissent les catalogues de données et élaborent les ques-
 
 tionnaires destinés au relevé des données:
+a.17 l’office ainsi que l’Office fédéral de la statistique et l’Office vétérinaire
+fédéral, s’agissant des données mentionnées à l’art. 2, al. 1, let. a à f;
 
-10
-11
 12
 13
 14
+15
+16
+17
 
-a.
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006
+(RO 2006 897).
+RS 910.18
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4963).
+RS 910.12
+Introduit par le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006
+(RO 2006 897).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6443).
 
-l’office et l’Office fédéral de la statistique, s’agissant des données mentionnées à l’art. 2, al. 1;
+3
+
+919.117.71
+
+Agriculture
 
 b.
 
@@ -211,21 +239,12 @@ le SAAL, en collaboration avec l’office s’agissant des données mentionnées
 
 e.
 
-les OCBIO, s’agissant des données mentionnées à l’art. 2, al. 6.
-Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006
-(RO 2006 897).
-RS 910.18
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4963).
-RS 910.12
-Introduit par le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006
-(RO 2006 897).
+les OCBIO, s’agissant des données mentionnées à l’art. 2, al. 6;
 
-3
+f.18
 
-919.117.71
-
-Agriculture
+l’office et l’Office vétérinaire fédéral, s’agissant des données mentionnées à
+l’art. 2, al. 1, let. g;
 
 3 Si les cantons utilisent leurs propres questionnaires ou s’ils relèvent les données
 sur un support électronique, ces questionnaires ou les catalogues de données doivent
@@ -247,11 +266,19 @@ Date et fréquence des relevés
 1 Les relevés de données visés à l’art. 2, al. 1, let. a et b, sont effectués chaque année
 
 au début du mois de mai. L’office fixe le jour des relevés.
-1bis Les données selon l’annexe 2, nos I et II, sont continuellement mises à jour sur la
+1bis Les données selon l’annexe 2, nos I et II, sont contrôlées et mises à jour en conti-
 
-base des annonces reçues (art. 14, al. 1, de l’O du 27 juin 1995 sur les épizooties15,)
-notamment en cas de changement du détenteur d’animaux.16
+nu sur la base des annonces reçues (art. 14, al. 1, de l’O du 27 juin 1995 sur les
+épizooties19 ou art. 3, al. 1, de l’O du 23 nov. 2005 sur la production primaire20),
+notamment en cas de changement du détenteur d’animaux.21
 2 Les relevés visés à l’art. 2, al. 1, let. c et al. 3, sont effectués:
+
+18
+19
+20
+21
+
+4
 
 a.
 
@@ -271,19 +298,24 @@ d.
 pour les données relatives à la transformation, une fois par semaine ou en
 fonction des besoins; et
 
+Introduite par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6443).
+RS 916.401
+RS 916.020
+Introduit par le ch. I de l’O du 1er mars 2006 (RO 2006 897). Nouvelle teneur selon le
+ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6443).
+
+Données agricoles
+
 e.
 
+919.117.71
+
 pour les relevés visés par l’ordonnance du 30 juin 1993 concernant
-l’exécution des relevés statistiques fédéraux17, une fois par an.
+l’exécution des relevés statistiques fédéraux22, une fois par an.
 
 3 Les données mentionnées à l’art. 2, al. 4, sont relevées une fois par an.
 4 Les relevés des données mentionnées à l’art. 2, al. 5, sont effectués comme suit:
-
-15
-16
-17
-
-4
 
 a.
 
@@ -296,19 +328,10 @@ b.
 dans les entreprises de commerce qui exportent du lait et des produits laitiers, une fois par semaine, mais au plus tard dans les 30 jours qui suivent
 l’exportation.
 
-RS 916.401
-Introduit par le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006
-(RO 2006 897).
-RS 431.012.1
-
-Données agricoles
-
-919.117.71
-
 5 Les données mentionnées à l’art. 2, al. 6, sont relevées en fonction des besoins.
 6 Les données visées à l’art. 2, al. 1, let. D, sont relevées aux fins du traitement des
 
-demandes de crédit d’investissement et d’aide aux exploitations paysannes.18
+demandes de crédit d’investissement et d’aide aux exploitations paysannes.23
 Art. 6
 
 Exploitations comprenant plusieurs unités de production
@@ -329,7 +352,7 @@ Tâches et compétences
 
 et à les corriger, ainsi qu’à les saisir sur des supports électroniques. Sur demande,
 l’office peut autoriser la renonciation au support électronique pour les relevés visés à
-l’art. 2, al. 1, let. c et d, et al. 6.19
+l’art. 2, al. 1, let. c et d, et al. 6.24
 2 Les organes chargés des relevés saisissent les données qu’ils ont relevées.
 3 L’Office fédéral de la statistique et le service compétent fixent, en collaboration
 
@@ -338,40 +361,33 @@ let. c.
 4 L’Office fédéral de la statistique conseille les organes chargés de la saisie des don-
 
 nées.
-Art. 820
+
+22
+23
+24
+
+RS 431.012.1
+Introduit par le ch. I de l’O du 7 nov. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 3554).
+Nouvelle teneur selon le ch. I de l’O du 7 nov. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 3554).
+
+5
+
+919.117.71
+Art. 825
+
+Agriculture
 
 Registre des exploitations
 
 1 D’entente avec les cantons et les services fédéraux concernés, l’office fixe les
 
-structures réglementaires applicables au registre des exploitations, les données minimales requises et les règles à observer pour la saisie de toutes les formes d’exploitation et de communauté au sens de l’ordonnance du 7 décembre 1998 sur la terminologie agricole21 (art. 6 à 12), ainsi que de toutes les unités d’élevage au sens de
-l’ordonnance du 27 juin 1995 sur les épizooties22 (art. 6, let. o).23
+structures réglementaires applicables au registre des exploitations, les données minimales requises et les règles à observer pour la saisie de toutes les formes d’exploitation et de communauté au sens de l’ordonnance du 7 décembre 1998 sur la terminologie agricole26 (art. 6 à 12), ainsi que de toutes les unités d’élevage au sens de
+l’ordonnance du 27 juin 1995 sur les épizooties27 (art. 6, let. o).28
 2 Les cantons actualisent les registres des exploitations et transmettent les données à
 
 l’office aux intervalles et dans la forme convenus.
-18
-19
-20
-21
-22
-23
-
-Introduit par le ch. I de l’O du 7 nov. 2001, en vigueur depuis le 1er janv. 2002
-(RO 2001 3554).
-Nouvelle teneur selon le ch. I de l’O du 7 nov. 2001, en vigueur depuis le 1er janv. 2002
-(RO 2001 3554).
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4963).
-RS 910.91
-RS 916.401
-Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006
-(RO 2006 897).
-
-5
-
-919.117.71
-
-Agriculture
 
 Section 3
 
@@ -393,21 +409,52 @@ b.
 dans un délai de 7 jours après toute nouvelle saisie ou mutation, pour les
 données visées à l’art. 8 et relatives aux unités d’élevage comprenant des
 animaux à onglons et aux détenteurs d’animaux au sens de l’art. 6, let. o, de
-l’ordonnance du 27 juin 1995 sur les épizooties24;
+l’ordonnance du 27 juin 1995 sur les épizooties29;
 
 c.
 
 dans un délai d’un mois après toute nouvelle saisie ou mutation, pour les
 données visées à l’art. 8 et concernant les formes d’exploitation et de communauté au sens des art. 6 à 12 de l’ordonnance du 7 décembre 1998 sur la
-terminologie agricole25 qui commercialisent du lait et des produits laitiers.26
+terminologie agricole30 qui commercialisent du lait et des produits laitiers.31
 
 1bis Pour remplir ses tâches, l’Office fédéral de la statistique a librement accès aux
-données selon les art. 2, al. 1, let. a, et 8.27
+données selon les art. 2, al. 1, let. a, et 8.32
 2 Les données mentionnées aux art. 2, al. 1, let. b, et 5, doivent être transmises à
 
 l’office. Les données mentionnées à l’art. 2, al. 1, let. c, doivent être transmises à
 l’office et à l’Office fédéral de la statistique. Ceux-ci fixent les délais à cet effet.
-3 ...28
+3 ...33
+
+25
+26
+27
+28
+29
+30
+31
+32
+33
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4963).
+RS 910.91
+RS 916.401
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006
+(RO 2006 897).
+RS 916.401
+RS 910.91
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006,
+à l’exception de la let. b qui entre en vigueur le 1er janv. 2007 (RO 2006 897).
+Introduit par le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006
+(RO 2006 897).
+Abrogé par le ch. I de l’O du 1er mars 2006, avec effet au 1er sept. 2006 (RO 2006 897).
+
+Données agricoles
+
+919.117.71
+
 4 Les données mentionnées à l’art. 2, al. 6, doivent être transmises à l’office au plus
 
 tard le 31 janvier de l’année suivante.
@@ -429,36 +476,15 @@ Office responsable des systèmes d’information
 
 mation. Il coordonne son activité avec les organes chargés des relevés et avec les
 destinataires des données.
-
-24
-25
-26
-27
-28
-
-6
-
-RS 916.401
-RS 910.91
-Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006,
-à l’exception de la let. b qui entre en vigueur le 1er janv. 2007 (RO 2006 897).
-Introduit par le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006
-(RO 2006 897).
-Abrogé par le ch. I de l’O du 1er mars 2006, avec effet au 1er sept. 2006 (RO 2006 897).
-
-Données agricoles
-
-919.117.71
-
 2 Le
 
 SAAL est responsable du développement et de l’exploitation du système
 d’information dans son domaine de compétences. Il coordonne ses activités avec les
-fournisseurs et les destinataires des données.29
+fournisseurs et les destinataires des données.34
 
 3 Le prestataire de services TED du Département fédéral de l’économie offre à
 
-l’office une assistance technique pour le développement et l’exploitation des systèmes d’information.30
+l’office une assistance technique pour le développement et l’exploitation des systèmes d’information.35
 Art. 12
 
 Introduction et modification des données
@@ -481,7 +507,24 @@ Données contenues dans les systèmes d’information
 aux annexes 2 et 3.
 2 Les données contenues dans le système d’information relatif à la mise en valeur du
 
-lait sont énumérées à l’annexe 3 (nos I à VI). 31
+lait sont énumérées à l’annexe 3 (nos I à VI).36
+
+34
+35
+36
+
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006
+(RO 2006 897).
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006
+(RO 2006 897).
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4963).
+
+7
+
+919.117.71
+
+Agriculture
 
 Chapitre 3
 
@@ -492,10 +535,6 @@ Art. 14
 Utilisation des données
 
 1 L’office utilise les données de ses systèmes d’information pour:
-
-29
-30
-31
 
 a.
 
@@ -521,23 +560,10 @@ f.
 
 évaluer les mesures existantes et préparer de nouvelles mesures.
 
-Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006
-(RO 2006 897).
-Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006
-(RO 2006 897).
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4963).
-
-7
-
-919.117.71
-
-Agriculture
-
 2 Le SAAL utilise les données du système d’information pour accomplir les tâches
 
 définies par le mandat de prestations (art. 18 de l’O du 7 déc. 1998 concernant le
-prix-cible, les suppléments et les aides dans le domaine du lait32).
+prix-cible, les suppléments et les aides dans le domaine du lait37).
 Art. 15
 
 Communication des données
@@ -553,28 +579,19 @@ de pommes et de poires en Suisse et la comptabilité relative aux fruits à
 pépins (annexe 2, nos XVIII et XIX), en vue de l’exécution du programme
 pluriannuel des activités statistiques;
 
-b.33 à l´Office fédéral pour l’approvisionnement économique du pays: les données relatives à l’identification des exploitations, à l’effectif de bétail, à
+b.38 à l´Office fédéral pour l’approvisionnement économique du pays: les données relatives à l’identification des exploitations, à l’effectif de bétail, à
 l’estivage, aux surfaces cultivées, à la main-d’œuvre et au contingentement
 laitier (annexe 2, nos I et III à VII) ainsi que celles portant sur les aides versées dans le domaine laitier (annexe 3, nos I à VI) et sur le stockage de fruits
 et de produits de fruits (annexe 2, no XIX), pour la planification des mesures
 destinées à assurer l’approvisionnement en produits alimentaires;
-c.34 à la Régie fédérale des alcools: les données relatives à l’identification des
+c.39 à la Régie fédérale des alcools: les données relatives à l’identification des
 exploitations et des personnes, à l’effectif de bétail, aux surfaces cultivées, y
 compris les surfaces viticoles en forte pente et en terrasse et les arbres fruitiers haute-tige, ainsi qu’à la main-d’œuvre (annexe 2, nos I à III, V, VI et
 IX), pour permettre l’approbation et le contrôle du droit à la franchise de
 l’impôt pour l’eau-de-vie destinée à l’autoconsommation;
-d.35 à la Direction générale des douanes: les données relatives à l’identification
-des exploitations et des personnes, à l’effectif de bétail, à l’estivage et aux
-surfaces cultivées (annexe 2, nos I à V), en vue du remboursement de l’impôt
-sur les huiles minérales, ainsi que les données portant sur le lait et les produits laitiers exportés (annexe 3, nos I à V), en vue des aides accordées dans
-le secteur laitier;
-e.36 à l’Office fédéral de l’environnement: les données relatives à l’identification
-des exploitations et des personnes, à l’effectif de bétail, à l’estivage, aux surfaces cultivées et aux versements (annexe 2, nos I à V, IX, XI, XIII à XVII)
-32
-33
-34
-35
-36
+37
+38
+39
 
 8
 
@@ -584,53 +601,55 @@ Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1e
 (RO 2003 4963).
 Nouvelle teneur selon le ch. I de l’O du 7 nov. 2001, en vigueur depuis le 1er janv. 2002
 (RO 2001 3554).
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4963).
-Nouvelle teneur selon l’art. 12 de l’O du 15 déc. 2006 sur le registre de polluants et des
-transferts de déchets et de polluants dans les eaux usées, en vigueur depuis le
-1er mars 2007 (RS 814.017).
 
 Données agricoles
 
 919.117.71
 
+d.40 à la Direction générale des douanes: les données relatives à l’identification
+des exploitations et des personnes, à l’effectif de bétail, à l’estivage et aux
+surfaces cultivées (annexe 2, nos I à V), en vue du remboursement de l’impôt
+sur les huiles minérales, ainsi que les données portant sur le lait et les produits laitiers exportés (annexe 3, nos I à V), en vue des aides accordées dans
+le secteur laitier;
+e.41 à l’Office fédéral de l’environnement: les données relatives à l’identification
+des exploitations et des personnes, à l’effectif de bétail, à l’estivage, aux surfaces cultivées et aux versements (annexe 2, nos I à V, IX, XI, XIII à XVII)
 ainsi que les données concernant le stockage de fruits et de produits de
 fruits, en vue de l’évaluation des mesures existantes, de la préparation de
 nouvelles mesures et de l’inscription de ces données au registre des rejets de
 polluants et des transferts de déchets et de polluants dans les eaux usées;
-f.37 à l’Office vétérinaire fédéral, à l’Institut de virologie et d’immunoprophylaxie, aux offices vétérinaires cantonaux, à l’exploitant de la BDTA et aux
+f.42 à l’Office vétérinaire fédéral, à l’Institut de virologie et d’immunoprophylaxie, aux offices vétérinaires cantonaux, à l’exploitant de la BDTA et aux
 services d’inspection et de consultation en matière d’économie laitière: les
 données relatives à l’identification des exploitations et des personnes, à
 l’effectif de bétail et à l’estivage, des indications sur la quantité de lait transformée dans l’exploitation (annexe 2, nos I à IV et XVI; annexe 3, nos I à IV)
 pour la mise en oeuvre de mesures relevant du droit vétérinaire, le soutien de
 l’exécution (SICL), ainsi que les données requises pour l’exécution de la loi
-du 9 octobre 1992 sur les denrées alimentaires38 et de l’annexe 11 de
-l’accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne relatif aux échanges de produits agricoles39 (accord agricole
+du 9 octobre 1992 sur les denrées alimentaires43 et de l’annexe 11 de
+l’accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne relatif aux échanges de produits agricoles44 (accord agricole
 Suisse-CE) (annexe 2, nos I à V, VII et XVI; annexe 3, nos I à VII);
 g.
 
 à l’Office fédéral des assurances sociales: les données relatives à l’identification des exploitations et des personnes (annexe 2, nos I et II), en vue de
 l’exécution de la loi fédérale du 20 juin 1952 sur les allocations familiales
-dans l’agriculture40;
+dans l’agriculture45;
 
-h.41 au SAAL: les données relatives à l’identification des exploitations et des
+h.46 au SAAL: les données relatives à l’identification des exploitations et des
 personnes, à l’effectif de bétail, à l’estivage et aux surfaces cultivées
 (annexe 2, nos I à V), en vue de l’exécution du contingentement laitier;
-i.42 aux stations fédérales de recherches agronomiques et aux hautes écoles suisses ainsi qu’à l’Union suisse des paysans: les données des systèmes d’information conformément aux annexes 2 et 3, sous forme anonymisée, dans un
-but de recherche et d’études;
-j.43 aux services cantonaux de l’agriculture: les données relatives à l’identification des exploitations et des personnes ainsi que celles concernant le contingentement laitier (annexe 2, partie 1, nos I, II et VII) en vue de l’exécution
-des paiements directs, de même que les données relatives aux peuplements
-des cultures fruitières (annexe 2, partie 1, no XVIII) en vue de l’exécution
-des mesures liées à la culture fruitière;
 
-37
-38
-39
 40
 41
+
 42
 43
+44
+45
+46
 
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4963).
+Nouvelle teneur selon l’art. 12 de l’O du 15 déc. 2006 sur le registre de polluants et des
+transferts de déchets et de polluants dans les eaux usées, en vigueur depuis le
+1er mars 2007 (RS 814.017).
 Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006
 (RO 2006 897).
 RS 817.0
@@ -638,10 +657,6 @@ RS 0.916.026.81
 RS 836.1
 Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006
 (RO 2006 897).
-Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006
-(RO 2006 897).
-Introduite par le ch. I de l’O du 12 janv. 2000, en vigueur depuis le 1er mars 2000
-(RO 2000 646).
 
 9
 
@@ -649,45 +664,46 @@ Introduite par le ch. I de l’O du 12 janv. 2000, en vigueur depuis le 1er mars
 
 Agriculture
 
-k.44 à l’OCBIO: les données relatives à l’identification des exploitations et des
+i.47 aux stations fédérales de recherches agronomiques et aux hautes écoles suisses ainsi qu’à l’Union suisse des paysans: les données des systèmes d’information conformément aux annexes 2 et 3, sous forme anonymisée, dans un
+but de recherche et d’études;
+j.48 aux services cantonaux de l’agriculture: les données relatives à l’identification des exploitations et des personnes ainsi que celles concernant le contingentement laitier (annexe 2, partie 1, nos I, II et VII) en vue de l’exécution
+des paiements directs, de même que les données relatives aux peuplements
+des cultures fruitières (annexe 2, partie 1, no XVIII) en vue de l’exécution
+des mesures liées à la culture fruitière;
+k.49 à l’OCBIO: les données relatives à l’identification des exploitations et des
 personnes, à l’effectif de bétail, aux surfaces cultivées, au contingentement
 laitier, aux surfaces de compensation écologique, ainsi qu’au versement des
 contributions écologiques et des contributions d’estivage (annexe 2, partie 1,
 nos I à V, VII, IX, XI et XVI), pour l’exécution des contrôles dans les exploitations biologiques;
-l.45 aux organisations de producteurs et aux interprofessions désignées par
+l.50 aux organisations de producteurs et aux interprofessions désignées par
 l’exploitant: les données relatives à l’exploitation et à l’exploitant, ainsi
 qu’aux animaux et aux surfaces selon l’annexe 2, nos I à VI et IX à XVI.
 L’office fixe la liste des organisations de producteurs et interprofessions
 auxquelles les données peuvent être transmises;
-m.46 à l’Office fédéral de la santé publique et aux services cantonaux compétents
+m.51 à l’Office fédéral de la santé publique et aux services cantonaux compétents
 pour l’exécution de la loi sur les denrées alimentaires: les données du système d’information (annexe 3, nos I à VI) pour l’exécution de l’ordonnance
-du 28 mai 1997 sur les AOP et les IGP47, ainsi que les données en vue de
+du 28 mai 1997 sur les AOP et les IGP52, ainsi que les données en vue de
 l’exécution de la loi du 9 octobre 1992 sur les denrées alimentaires et de
 l’annexe 11 de l’accord agricole Suisse-CE (annexe 2, nos I à V, VII et XVI;
 annexe 3, nos I à VII);
-n.48 aux services cantonaux compétents et aux organismes de contrôle mandatés
+n.53 aux services cantonaux compétents et aux organismes de contrôle mandatés
 par ces derniers pour surveiller les flux d’engrais de ferme: les données
 visées à l’annexe 2, nos I à IV.
-1bis L’office peut accorder à l’Office fédéral de la statistique et aux services cantonaux compétents un accès en ligne aux données figurant à l’annexe 2, nos I et II ainsi
-que IV à VI.49
-2 L’Office fédéral de l’environnement et les stations fédérales de recherches agro-
 
-nomiques ne peuvent utiliser les données qu’à des fins ne se rapportant pas à des
-personnes.50
-3 Les destinataires mentionnés à l’al. 1 sont chargés de la protection des données
-
-dans leur domaine d’attributions.
-
-44
-45
-46
 47
 48
 49
 50
+51
+52
+53
 
 10
 
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006
+(RO 2006 897).
+Introduite par le ch. I de l’O du 12 janv. 2000, en vigueur depuis le 1er mars 2000
+(RO 2000 646).
 Introduite par le ch. I de l’O du 31 mai 2000, en vigueur depuis le 1er juillet 2000
 (RO 2000 1492).
 Introduite par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
@@ -697,16 +713,21 @@ ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006 (RO 2006 897)
 RS 910.12
 Introduite par le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006
 (RO 2006 897).
-Introduit par le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006
-(RO 2006 897).
-Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006
-(RO 2006 897).
 
 Données agricoles
 
-Art. 16
-
 919.117.71
+
+1bis L’office peut accorder à l’Office fédéral de la statistique et aux services cantonaux compétents un accès en ligne aux données figurant à l’annexe 2, nos I et II ainsi
+que IV à VI.54
+2 L’Office fédéral de l’environnement et les stations fédérales de recherches agro-
+
+nomiques ne peuvent utiliser les données qu’à des fins ne se rapportant pas à des
+personnes.55
+3 Les destinataires mentionnés à l’al. 1 sont chargés de la protection des données
+
+dans leur domaine d’attributions.
+Art. 16
 
 Publication des données
 
@@ -731,13 +752,34 @@ Rectification de données inexactes
 
 Les organes chargés des relevés ou les organes fédéraux compétents sont tenus de
 rectifier les données inexactes.
-Art. 1951
+Art. 1956
 
 Sécurité des données
 
 La sécurité des données est régie par l’ordonnance du 14 juin 1993 relative à la loi
-fédérale sur la protection des données52 et l’ordonnance du 26 septembre 2003 sur
-l’informatique dans l’administration fédérale53.
+fédérale sur la protection des données57 et l’ordonnance du 26 septembre 2003 sur
+l’informatique dans l’administration fédérale58.
+
+54
+55
+56
+57
+58
+
+Introduit par le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006
+(RO 2006 897).
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006
+(RO 2006 897).
+Nouvelle teneur selon le ch. II 5 de l’annexe à l’O du 26 sept. 2003 sur l’informatique
+dans l’administration fédérale (RS 172.010.58).
+RS 235.11
+RS 172.010.58
+
+11
+
+919.117.71
+
+Agriculture
 
 Chapitre 5
 
@@ -754,30 +796,14 @@ n’en dispose pas autrement.
 3 Les frais liés aux mesures s’imposant suite à des indications fausses ou incomplè-
 
 tes incombent à l’auteur de ces indications.
-
-51
-52
-53
-
-Nouvelle teneur selon le ch. II 5 de l’annexe à l’O du 26 sept. 2003 sur l’informatique
-dans l’administration fédérale (RS 172.010.58).
-RS 235.11
-RS 172.010.58
-
-11
-
-919.117.71
-
-Agriculture
-
-Art. 20a54
+Art. 20a59
 Art. 21
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1999.
 
-54
+59
 
 12
 
@@ -787,7 +813,7 @@ du 1er mars 2006, avec effet au 1er mai 2006 (RO 2006 897).
 Données agricoles
 
 919.117.71
-Annexe 155
+Annexe 160
 
 1
 
@@ -808,7 +834,7 @@ Institut de virologie et d’immunoprophylaxie
 Laboratoires cantonaux
 Offices cantonaux de l’agriculture
 Organismes de certification accrédités selon l’art. 28 de
-l’ordonnance du 22 septembre 1997 sur l’agriculture biologique56
+l’ordonnance du 22 septembre 1997 sur l’agriculture biologique61
 Office fédéral pour l’approvisionnement économique du pays,
 Division Alimentation
 Office fédéral de l’agriculture
@@ -844,8 +870,8 @@ SICL
 SR
 USP
 
-55
-56
+60
+61
 
 Nouvelle teneur selon le ch. II de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006
 (RO 2006 897).
@@ -898,27 +924,23 @@ L
 
 Diverses abréviations
 
-ZGC
-ZM
-ZIE
+SAU
 UGB
 ZC
-SAU
-ZI
+ZM
+ZP
 
-Zone de grandes cultures
-Zone de montagne
-Zone intermédiaire élargie
+Surface agricole utile
 Unité de gros bétail
 Zone des collines
-Surface agricole utile
-Zone intermédiaire
+Zone de montagne
+Zone de plaine
 
 14
 
 15
 
-57
+62
 
 II
 
@@ -1169,7 +1191,7 @@ D, L C
 OCA
 SCEF
 
-Annexe 257
+Annexe 262
 
 919.117.71
 
@@ -3409,7 +3431,11 @@ BIO
 
 27
 
-58
+63
+
+IV
+
+quantité, produit
 
 SMSA
 
@@ -3420,6 +3446,12 @@ SMSA
 Transmission à
 d’autres
 systèmes
+
+C
+
+C
+
+C
 
 C
 
@@ -3476,6 +3508,8 @@ C
 C
 
 C
+
+C
 C
 C
 
@@ -3488,6 +3522,8 @@ C
 C
 
 OFAE RFA
+
+C
 
 C
 
@@ -3510,6 +3546,9 @@ IVI
 OVC
 
 Nouvelle teneur selon le ch. II de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006 (RO 2006 897).
+
+Sorties de matières premières
+– lait
 
 – produits laitiers
 
@@ -3569,6 +3608,8 @@ C
 C
 
 C
+
+C
 C
 C
 
@@ -3585,6 +3626,8 @@ D
 D
 
 D
+
+D
 D
 D
 D
@@ -3603,6 +3646,8 @@ C
 C
 
 C
+
+C
 C
 C
 
@@ -3610,6 +3655,8 @@ C
 
 C
 C
+C
+
 C
 
 C
@@ -3631,7 +3678,7 @@ OFSP OCA SACL SAAL DGD OC- SICL
 LC
 BIO
 
-Annexe 358
+Annexe 363
 
 919.117.71
 
@@ -3641,17 +3688,18 @@ VII
 
 VI
 
-Transformation du lait
-– intrants: laits et produits
-laitiers
-
 V
+
+N°
 
 Ordonnance sur l’agriculture
 biologique
 – nom et adresse de
 l’entreprise
 – type d’activité et de produits
+– ensemble des parcelles,
+date de la dernière utilisation
+de produits autorisés
 
 – montant des aides versées
 
@@ -3666,15 +3714,13 @@ fabriqués
 – montant des suppléments
 et aides versés
 
-Sorties de matières premières
-– lait
+Transformation du lait
+– intrants: laits et produits
+laitiers
+
 – produits laitiers
 
 Description du contenu
-
-IV
-
-N°
 
 Agriculture
 
@@ -3702,12 +3748,9 @@ crème de petit-lait,
 crème de lait centrifugé,
 succédanés du lait
 
-quantité, produit
-
 Remarques
 
 C
-
 C
 
 C
@@ -3715,6 +3758,7 @@ C
 C
 
 C
+
 C
 
 OFEV OVF
@@ -3722,7 +3766,6 @@ IVI
 OVC
 
 C
-
 C
 
 C
@@ -3730,6 +3773,7 @@ C
 C
 
 C
+
 C
 
 OFAE RFA
@@ -3744,7 +3788,6 @@ C
 
 C
 
-C
 C
 
 OFS
@@ -3766,13 +3809,11 @@ C
 C
 
 C
-C
 
 C
 
 C
 
-C
 C
 
 OFAG SR
@@ -3780,7 +3821,6 @@ HE
 USP
 
 C
-
 C
 
 C
@@ -3790,7 +3830,12 @@ C
 C
 
 C
+
 C
+
+D
+
+D
 
 D
 
@@ -3800,73 +3845,28 @@ D
 
 D
 
-D
-
-D
-D
-
 C
 
 C
 
 C
-C
 
+D
 D
 
 D
-
-C
 
 OFSP OCA SACL SAAL DGD OC- SICL
 LC
 BIO
+
+919.117.71
+
+Données agricoles
 
 919.117.71
 
 29
-
-N°
-
-– ensemble des parcelles,
-date de la dernière utilisation
-de produits autorisés
-
-Description du contenu
-
-Données agricoles
-
-Remarques
-
-Transmission à
-d’autres
-systèmes
-
-C
-
-OFAG SR
-HE
-USP
-
-OFS
-
-OFAE RFA
-
-C
-
-OFEV OVF
-IVI
-OVC
-
-C
-
-D
-
-OFSP OCA SACL SAAL DGD OC- SICL
-LC
-BIO
-
-919.117.71
 
 919.117.71
 
