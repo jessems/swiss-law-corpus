@@ -3,13 +3,14 @@ jurisdiction: "GE"
 number: "M 3 50.07"
 title: "Règlement de la fourrière cantonale"
 lang: "fr"
-version: "1991-01-31"
-source: "https://www.lexfind.ch/tolv/169740/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/169742/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30881"
 format: "pdf"
 ---
 
 Règlement de la fourrière cantonale
+(RFour)
 
 M 3 50.07
 
@@ -24,16 +25,16 @@ arrête :
 
 Chapitre I Organisation
 Art. 1 Organisation
-1 La fourrière cantonale (ci-après : fourrière) dépend de l'office vétérinaire cantonal (ci-après : office).
+1 La fourrière cantonale (ci-après : fourrière) dépend du service de la consommation et des affaires vétérinaires (ci-après : service). (2)
 2 Elle comprend :
 a) des locaux pour le séquestre ou la mise en quarantaine d'animaux;
 b) un service d'évacuation des cadavres de petits animaux.
-3 Les heures d'ouverture de la fourrière sont fixées par l'office.
+3 Les heures d'ouverture de la fourrière sont fixées par le service. (2)
 
 Chapitre II Champ d'application
 Art. 2 Généralités
 1 Tout chien errant, de même que tout animal en liberté pouvant présenter un danger pour le public, doit être séquestré.
-2 En cas d'épizootie, de maladie ou d'accident graves, l'euthanasie de l'animal peut être ordonné par l'office.
+2 En cas d'épizootie, de maladie ou d'accident graves notamment, l'euthanasie de l'animal peut être ordonnée par le vétérinaire cantonal. (2)
 Art. 3 Dispositions applicables aux chiens et autres animaux
 1 Doivent être conduits à la fourrière :
 a) les chiens errants sans médaille;
@@ -46,15 +47,15 @@ c) ceux qui sont séquestrés :
 5° pour avoir commis des dégâts à la propriété d'autrui,
 6° pour des raisons de protection des animaux;
 d) les animaux séquestrés ou confisqués selon décision du vétérinaire de frontière.
-2 Le transport s'effectue par les agents de police, par les gardes-faune, les gardes communaux ou le personnel de l'office.
+2 Le transport s'effectue par les agents de police, par les gardes de l'environnement, les agents de sécurité municipaux ou le personnel du service. (2)
 Art. 4 Obligations pour les particuliers
 1 Il est interdit de s'approprier un chien errant ou un autre animal.
-2 Toute personne recueillant un chien errant ou un autre animal est tenue d'en informer immédiatement la police ou l'office et de remettre l'animal aux agents de l'un ou l'autre de ces
-services.
+2 Toute personne recueillant un chien errant ou un autre animal est tenue d'en informer immédiatement la police, les agents de sécurité municipaux ou le service et de leur remettre
+l'animal.(2)
 Art. 5 Temps de garde
 1 Le temps de garde en fourrière est en principe de 6 jours.
-2 A l'expiration de ce délai, les animaux dont le propriétaire reste inconnu et ceux qui n'ont pas été recherchés par leur propriétaire peuvent, selon décision de l'office, être remis à un
-organisme de protection des animaux.
+2 A l'expiration de ce délai, les animaux dont le propriétaire reste inconnu et ceux qui n'ont pas été recherchés par leur propriétaire sont remis, selon décision du vétérinaire cantonal, à
+un organisme de protection des animaux.(2)
 Art. 6 Organisme de protection des animaux
 Définition et obligations
 
@@ -71,7 +72,9 @@ Art. 7 Retrait de la fourrière
 Chiens
 
 a) pour un chien de moins de 6 mois : attestation d'assurance-responsabilité civile valable à présenter;
-b) pour un chien de plus de 6 mois : quittance de la taxe sur les chiens pour l'année en cours à présenter.
+b) pour un chien de plus de 6 mois : quittance de la marque de contrôle pour l'année en cours à présenter; (2)
+c) présentation du carnet de vaccination antirabique; (2)
+d) présentation de l'enregistrement du chien à la banque de données ANIS. (2)
 Chiens et autres
 
 2 L'acquittement des taxes de fourrière et frais vétérinaires est perçu s'il y a lieu.
@@ -81,8 +84,8 @@ Art. 8 Taxes
 3 Les frais vétérinaires, s'il y a lieu, sont facturés à part.
 Art. 9 Interdiction
 Aucun animal mis en fourrière ne peut être cédé pour l'expérimentation animale.
-Art. 10 Dispositions applicables aux animaux errants
-En cas de nécessité, l'office peut prendre toute mesure utile pour l'élimination des animaux errants.
+Art. 10(2) Dispositions applicables aux animaux errants
+En cas de nécessité, le service peut prendre toute mesure utile pour l'élimination des animaux errants.
 
 Chapitre III Evacuation des cadavres de petits animaux gisant sur la voie publique
 Art. 11 Généralités
@@ -94,10 +97,10 @@ Chapitre IV Evacuation des cadavres de petits animaux morts chez le détenteur o
 cliniques vétérinaires
 Art. 12 Généralités
 Les détenteurs d'animaux, ainsi que les vétérinaires praticiens, peuvent amener les cadavres au centre d'évacuation des déchets carnés, pendant les heures d'ouverture.
+
 Art. 13(1)
 
 Chapitre V Dispositions finales
-
 Art. 14 Sanctions
 Les contrevenants aux dispositions du présent règlement sont passibles des peines de police.
 Art. 15 Clause abrogatoire
@@ -120,10 +123,12 @@ Entrée en vigueur
 10.05.1990
 
 21.01.1991
+10.12.2007
 
 31.01.1991
+01.01.2008
 
-Modification :
+Modifications :
 1. a. : 13
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+2. n. : 7/1c, 7/1d;
+n.t. : 1/1, 1/3, 2/2, 3/2, 4/2, 5/2, 7/1b, 10
