@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "713.1"
 title: "Einführungsgesetz zum eidgenössischen Eisenbahngesetz"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/75639/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/75640/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15069"
 format: "pdf"
 ---
@@ -65,7 +65,7 @@ beigezogen werden.
 Beteiligung der Gemeinden
 a) Grundsatz
 Art. 3.14
-1 Die politischen Gemeinden tragen 50 Prozent:
+1 Die politischen Gemeinden tragen 35 Prozent:
 a) der Abgeltung nach Art. 1 Bst. c und Art. 2 dieses Erlasses;
 b) der Kosten nach Art. 2ter dieses Erlasses.
 b) Gemeindeanteile
@@ -137,10 +137,12 @@ rechtsgültig geworden am 7. Februar 1971; in Vollzug ab 8. Februar 1971.
 Geändert durch NG vom 26. Februar 1978, nGS 13-16; Art. 31 GöV vom 25.
 September 1988, nGS 23-80 (sGS 710.5); Art. 114 StrG vom 12. Juni 1988,
 nGS 23-81 (sGS 732.1); II. NG vom 9. Januar 1997, nGS 32-20; III. Nachtrag
-vom 29. Juni 2004, nGS 39-120.
-2 ABl 1969, 1282.
+vom 29. Juni 2004, nGS 39-120; Art. 9 des G über die Umsetzung der
+Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund
 
-3 nGS 25-61 (sGS 111.1).
+und Kantonen vom 23. September 2007, nGS 43-40 (sGS 813.6).
+2 ABl 1969, 1282.
+3 aufgehoben, nGS 25-61 (sGS 111.1).
 4 SR 742.101.
 5 Fassung gemäss II. NG.
 6 SR 742.101.
@@ -153,7 +155,8 @@ vom 29. Juni 2004, nGS 39-120.
 11 Fassung gemäss II. NG.
 12 Eingefügt durch II. NG.
 13 Eingefügt durch II. NG.
-14 Fassung gemäss III. Nachtrag.
+14 Geändert durch G über die Umsetzung der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen.
 15 Fassung gemäss II. NG.
 16 Fassung gemäss II. NG.
 17 Fassung gemäss II. NG.
