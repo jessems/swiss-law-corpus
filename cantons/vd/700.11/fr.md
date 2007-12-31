@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "700.11"
 title: "LOI sur l'aménagement du territoire et les constructions"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/97657/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/97682/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19170"
 format: "pdf"
 ---
 
-Adopté le 04.12.1985, entrée en vigueur le 01.01.1987 - Etat au 01.01.2007 (en vigueur)
+Adopté le 04.12.1985, entrée en vigueur le 01.01.1987 - Etat au 01.01.2008 (en vigueur)
 
 LOI
 sur l'aménagement du territoire et les constructions
@@ -80,13 +80,14 @@ Les plans directeurs, les plans d'affectation et les plans de quartier de compé
 modifications de minime importance, sont établis par des personnes qualifiées. L'article 106 est réservé.
 2
 
-La qualité d'élaborer les plans d'aménagement est reconnue:
-– aux personnes inscrites au Registre des aménagistes A ou B du REG (Fondation des registres suisses des ingénieurs, des
-architectes et des techniciens);
-– aux architectes inscrits au REG A ou B;
-– aux personnes qui possèdent des connaissances approfondies en la matière et qui ont prouvé leur aptitude à résoudre les
-tâches d'aménagement du territoire.
 3
+
+La qualité d'élaborer les plans d'aménagement est reconnue:
+– aux personnes inscrites au Registre des aménagistes A ou B du REG (Fondation des registres suisses des
+ingénieurs, des architectes et des techniciens);
+– aux architectes inscrits au REG A ou B;
+– aux personnes qui possèdent des connaissances approfondies en la matière et qui ont prouvé leur aptitude à
+résoudre les tâches d'aménagement du territoire.
 
 Ces personnes ne doivent pas dépendre dans leur situation professionnelle d'intérêts économiques particuliers
 incompatibles avec l'intérêt public.
@@ -132,6 +133,7 @@ a. il soumet à l'adoption du Grand Conseil le plan directeur cantonal et ses mo
 b. il édicte les règlements cantonaux d'application de la loi;
 c. il approuve les autres plans directeurs;
 d. ...
+
 Art. 10
 Département en charge de l'aménagement du territoire et de la police des constructions 6, 11, 12
 1
@@ -141,8 +143,8 @@ a. il assure l'exécution des lois, des règlements et des plans relatifs à l'a
 constructions, sous réserve des tâches spéciales attribuées à d'autres départements ou autorités;
 b. il procède à l'examen préalable des plans directeurs régionaux, communaux et des plans directeurs localisés;
 c. il approuve les plans d'affectation communaux en limitant son pouvoir d'examen à la légalité;
-d. il approuve les plans d'affectation cantonaux et statue sur les oppositions formulées à leur encontre avec plein pouvoir
-d'examen.
+d. il approuve les plans d'affectation cantonaux et statue sur les oppositions formulées à leur encontre avec plein
+pouvoir d'examen.
 2
 
 Les compétences attribuées à d'autres départements par des dispositions légales ou réglementaires sont réservées.
@@ -405,10 +407,10 @@ Le plan directeur cantonal indique:
 a. les options de développement ayant des effets sur l'aménagement du territoire cantonal;
 b. les options régionales qui doivent être coordonnées entre elles et avec les options générales du canton;
 c. les paysages, les sites et les monuments à protéger;
-d. les territoires exposés à des dangers, des risques ou des nuisances importants, dont l'utilisation doit être soumise à des
-conditions particulières;
-e. les équipements d'importance cantonale, existants ou à créer, tels que routes, installations de transports, voies de
-communication, bâtiments publics, gisements de matériaux, de même que les installations destinées à
+d. les territoires exposés à des dangers, des risques ou des nuisances importants, dont l'utilisation doit être soumise
+à des conditions particulières;
+e. les équipements d'importance cantonale, existants ou à créer, tels que routes, installations de transports, voies
+de communication, bâtiments publics, gisements de matériaux, de même que les installations destinées à
 l'approvi-sionnement en eau ou en énergie, à l'épuration des eaux, à l'entreposage et à l'élimination des déchets.
 
 Chapitre III
@@ -564,10 +566,12 @@ sont concernés.
 Les plans d'affectation cantonaux peuvent être établis par l'Etat dans les cas suivants:
 a. pour les routes ou les sections de routes cantonales existantes ou à créer;
 b. pour des tâches, des entreprises ou des constructions intéressant l'ensemble ou une partie importante du canton;
-c. pour les paysages, les sites, les rives de lacs et de cours d'eau, les localités ou les ensembles méritant protection, les
-arrêtés de classement prévus par la loi sur la protection de la nature, des monuments et des sites Aétant réservés;
-d. lorsqu'une commune dûment mise en demeure n'établit pas ou ne modifie pas un plan d'affectation dont la loi lui impose
-l'adoption ou la modification; dans ce cas, la commune assume les frais.
+c. pour les paysages, les sites, les rives de lacs et de cours d'eau, les localités ou les ensembles méritant protection,
+les arrêtés de classement prévus par la loi sur la protection de la nature, des monuments et des sites Aétant
+réservés;
+d. lorsqu'une commune dûment mise en demeure n'établit pas ou ne modifie pas un plan d'affectation dont la loi
+lui impose l'adoption ou la modification; dans ce cas, la commune assume les frais.
+
 3
 
 La procédure est réglée au chapitre IV ci-dessous.
@@ -597,31 +601,33 @@ la déterminer.
 2
 
 Ils peuvent contenir des dispositions relatives notamment:
-1. aux conditions de construction, telles qu'implantation, distances entre bâtiments ou aux limites, cote d'altitude, ordre des
-constructions, limites des constructions, le long, en retrait ou en dehors des voies publiques existantes ou à créer,
-destination et accès des niveaux ou de locaux à usage commun, isolation phonique;
-2. aux paysages, aux sites, aux rives de lacs et de cours d'eau, aux localités et aux ensembles ou aux bâtiments méritant
-protection;
-3. à l'aménagement et à la destination des espaces et des voies publiques existants ou à créer ainsi qu'aux accès aux
-constructions;
-4. à la création et à la préservation d'espaces verts par référence notamment au coefficient vert ainsi qu'à la plantation et à
-la protection des arbres;
-5. à la création d'emplacements de délassement tels que terrains ou locaux de récréation, places et pistes de sports, places
-de jeux, campings et caravanings résidentiels et de lieux d'amarrage pour bateaux;
-6. à la création de garages et de places de stationnement et à la perception de contributions compensatoires, destinées à
-couvrir les frais d'aménagement de places de stationnement, à défaut de terrain privé disponible;
+1. aux conditions de construction, telles qu'implantation, distances entre bâtiments ou aux limites, cote d'altitude,
+ordre des constructions, limites des constructions, le long, en retrait ou en dehors des voies publiques existantes
+ou à créer, destination et accès des niveaux ou de locaux à usage commun, isolation phonique;
+2. aux paysages, aux sites, aux rives de lacs et de cours d'eau, aux localités et aux ensembles ou aux bâtiments
+méritant protection;
+3. à l'aménagement et à la destination des espaces et des voies publiques existants ou à créer ainsi qu'aux accès
+aux constructions;
+4. à la création et à la préservation d'espaces verts par référence notamment au coefficient vert ainsi qu'à la
+plantation et à la protection des arbres;
+5. à la création d'emplacements de délassement tels que terrains ou locaux de récréation, places et pistes de sports,
+places de jeux, campings et caravanings résidentiels et de lieux d'amarrage pour bateaux;
+6. à la création de garages et de places de stationnement et à la perception de contributions compensatoires,
+destinées à couvrir les frais d'aménagement de places de stationnement, à défaut de terrain privé disponible;
 7. aux exploitations et aux installations susceptibles de porter préjudice au voisinage ou à l'environnement;
-8. aux mesures destinées à encourager une utilisation rationnelle de l'énergie et le recours aux énergies renouvelables;
+8. aux mesures destinées à encourager une utilisation rationnelle de l'énergie et le recours aux énergies
+renouvelables;
 9. aux étapes de développement de la zone à bâtir;
-10. aux allégements concernant les conditions de construction, tels qu'un bonus d'occupation ou d'utilisation du sol en
-compensation de prestations d'intérêt public en rapport avec l'aménagement du territoire;
-11. aux centres commerciaux dont la surface de vente excède deux mille mètres carrés et dont les impacts doivent être
-définis par un indice de génération de trafic ou, à défaut, par un plan d'affectation spécifique, le propriétaire assumant la
-totalité des frais des équipements publics et privés nécessités par la construction ainsi que par l'entretien de ces
-équipements;
+10. aux allégements concernant les conditions de construction, tels qu'un bonus d'occupation ou d'utilisation du sol
+en compensation de prestations d'intérêt public en rapport avec l'aménagement du territoire;
+11. aux centres commerciaux dont la surface de vente excède deux mille mètres carrés et dont les impacts doivent
+être définis par un indice de génération de trafic ou, à défaut, par un plan d'affectation spécifique, le
+propriétaire assumant la totalité des frais des équipements publics et privés nécessités par la construction ainsi
+que par l'entretien de ces équipements;
 12. aux mesures de prévention contre l'incendie;
 13. aux zones de protection des sources et captages des eaux souterraines;
 14. à la délimitation et à la constatation de la nature forestière.
+
 3
 
 Ils peuvent prévoir qu'un projet de construction peut s'écarter de certaines dispositions adoptées en application de l'alinéa
@@ -736,10 +742,10 @@ Art. 50a
 Zones spéciales 8, 10
 1
 Les communes peuvent définir des zones spéciales :
-a. pour assurer le maintien de petites entités urbanisées sises hors de la zone à bâtir (zones de hameaux, zones de maintien
-de l'habitat rural, etc.) ou
-b. pour permettre l'exercice d'activités spécifiques (sports, loisirs, extraction de gravier, etc.) dont la localisation s'impose
-hors de la zone à bâtir.
+a. pour assurer le maintien de petites entités urbanisées sises hors de la zone à bâtir (zones de hameaux, zones de
+maintien de l'habitat rural, etc.) ou
+b. pour permettre l'exercice d'activités spécifiques (sports, loisirs, extraction de gravier, etc.) dont la localisation
+s'impose hors de la zone à bâtir.
 2
 
 L'établissement de zones spéciales mentionnées à la lettre a du premier alinéa doit respecter les critères définis par le plan
@@ -992,11 +998,11 @@ Aménagement du territoire et droit de la construction en général
 700.11
 
 Art. 60
-Notification des décisions communales sur les oppositions 4, 6, 11
+Notification des décisions communales sur les oppositions 4, 6, 11, 17
 1
 Le département notifie à chaque opposant, pour tous les actes de la procédure, par lettre signature, la décision communale
-sur son opposition contre laquelle un recours peut être déposé au Tribunal administratif qui jouit d'un libre pouvoir
-d'examen. Les articles 31 ss LJPA {A}sont au surplus applicables. La notification des décisions communales sur les
+sur son opposition contre laquelle un recours peut être déposé à la Cour de droit administratif et public qui jouit d'un libre
+pouvoir d'examen. Les articles 31 ss LJPA A sont au surplus applicables. La notification des décisions communales sur les
 oppositions est faite simultanément à la notification de la décision d'approbation préalable du département.
 2
 
@@ -1004,14 +1010,14 @@ oppositions est faite simultanément à la notification de la décision d'approb
 
 Art. 60a 4, 6, 8, 11…
 Art. 61
-Approbation et recours au Tribunal administratif{4}{6}{8}{11}
+Approbation et recours à la Cour de droit administratif et public 4, 6, 8, 11, 17
 1
 Le département décide préalablement s'il peut approuver le plan et le règlement, l'approuver partiellement ou l'écarter.
 Son pouvoir d'examen est limité à la légalité.
 2
 
 La décision du département est notifiée par écrit à la commune, aux opposants et aux propriétaires lésés. Elle est
-susceptible d'un recours au Tribunal administratif. Les articles 31 ss LJPA Asont au surplus applicables.
+susceptible d'un recours à la Cour de droit administratif et public. Les articles 31 ss LJPA A sont au surplus applicables.
 3
 
 Le département se prononce préalablement dans un délai de trois mois dès la communication du dossier complet.
@@ -1021,7 +1027,7 @@ Le département se prononce préalablement dans un délai de trois mois dès la 
 …
 
 Art. 61a
-Mise en vigueur 11
+Mise en vigueur 11, 17
 1
 Le département se prononce définitivement sur le plan et le règlement si aucun recours n'a été déposé. Il les met en
 vigueur et abroge simultanément les plans et les règlements antérieurs dans la mesure où ils leurs sont contraires. Cette
@@ -1032,8 +1038,8 @@ Le département peut mettre en vigueur la partie du plan et du règlement non co
 l'effet suspensif n'a pas été accordé sur tout le plan et le règlement.
 3
 
-Il met en vigueur la partie du plan concernée par les recours après avoir pris connaissance des arrêts du Tribunal
-administratif.
+Il met en vigueur la partie du plan concernée par les recours après avoir pris connaissance des arrêts de la Cour de droit
+administratif et public.
 Art. 62
 1
 …
@@ -1115,13 +1121,13 @@ Contenu du plan
 1
 En règle générale, le plan comprend les éléments suivants:
 a. le périmètre général, le cas échéant les sous-périmètres;
-b. le périmètre d'implantation des constructions, les dimensions minimales et maximales et la destination de celles-ci, ainsi
-que leurs prolongements extérieurs;
+b. le périmètre d'implantation des constructions, les dimensions minimales et maximales et la destination de
+celles-ci, ainsi que leurs prolongements extérieurs;
 c. l'indication des bâtiments existants, à conserver ou à démolir;
 d. le cas échéant, les surfaces brutes de plancher, les cotes d'altitude et le nombre de niveaux;
 e. les aires de circulation des piétons et des véhicules, les garages et places de stationnement ainsi que leur accès;
-f. les autres équipements, en particulier les collecteurs et les conduites d'énergie, existants ou à créer, y compris leurs
-raccordements.
+f. les autres équipements, en particulier les collecteurs et les conduites d'énergie, existants ou à créer, y compris
+leurs raccordements.
 2
 
 Le plan peut imposer notamment des emplacements collectifs de jeux et de loisirs, des espaces de verdure et des
@@ -1225,7 +1231,7 @@ SECTION III
 PLANS D'AFFECTATION CANTONAUX 8
 
 Art. 73
-Procédure d'enquête et d'adoption 4, 6, 8, 11
+Procédure d'enquête et d'adoption 4, 6, 8, 11, 17
 1
 Avant l'enquête publique, le Service de l'aménagement du territoire remet le projet de plan aux municipalités des
 communes intéressées et recueille leurs déterminations. En cas de désaccord, l'avis de la Commission cantonale
@@ -1245,8 +1251,8 @@ mois dès la clôture de l'enquête publique en même temps qu'il se prononce su
 décisions à chaque opposant par lettre recommandée.
 4
 
-Les décisions du département sont susceptibles d'un recours auprès du Tribunal administratif. Les articles 31 et ss LJPA
-{A}sont applicables pour le surplus.
+Les décisions du département sont susceptibles d'un recours auprès de la Cour de droit administratif et public. Les
+articles 31 et ss LJPA A sont applicables pour le surplus.
 4bis
 
 Le plan et le règlement entrent en vigueur d¿s l'approbation du département qui abroge simultanément les plans et les
@@ -1405,13 +1411,15 @@ protégées et mises sous protection.
 Sont jugées dignes d'être protégées :
 a. les constructions ou installations inscrites à l'inventaire conformément à la loi sur la protection de la nature, des
 monuments et des sites Aou
-b. celles qui présentent un intérêt local en raison de leur valeur architecturale, paysagère, historique ou culturelle qui est
-préservée.
+b. celles qui présentent un intérêt local en raison de leur valeur architecturale, paysagère, historique ou culturelle
+qui est préservée.
+
 3
 
 La mise sous protection peut être assurée par :
 a. le plan d'affectation des zones ou
 b. une décision du département en charge de la protection des monuments et des sites bâtis.
+
 4
 
 Le changement d'affectation doit être adapté aux caractéristiques du bâtiment protégé et ne doit pas porter atteinte à ses
@@ -1421,12 +1429,12 @@ Art. 82
 Bâtiments frappés d'une limite des constructions
 1
 L'article 80 est applicable par analogie aux bâtiments frappés d'une limite des constructions, sous les réserves suivantes:
-a. le permis pour les travaux de transformation partielle ou d'agrandissement ne peut être accordé que moyennant une
-convention préalable de précarité passée entre le propriétaire et l'autorité compétente, par laquelle le propriétaire
-s'engage à renoncer, en cas d'expropriation, à réclamer la plus-value résultant des travaux; des exceptions peuvent être
-prévues par voie réglementaire;
-b. la convention de précarité fait l'objet d'une mention au registre foncier qui en précise la portée; elle est opposable en
-tout temps au propriétaire, notamment en cas d'expropriation matérielle ou formelle;
+a. le permis pour les travaux de transformation partielle ou d'agrandissement ne peut être accordé que moyennant
+une convention préalable de précarité passée entre le propriétaire et l'autorité compétente, par laquelle le
+propriétaire s'engage à renoncer, en cas d'expropriation, à réclamer la plus-value résultant des travaux; des
+exceptions peuvent être prévues par voie réglementaire;
+b. la convention de précarité fait l'objet d'une mention au registre foncier qui en précise la portée; elle est
+opposable en tout temps au propriétaire, notamment en cas d'expropriation matérielle ou formelle;
 c. la reconstruction empiétant sur une limite des constructions n'est pas autorisée.
 Art. 83
 Fractionnement 2
@@ -1687,17 +1695,18 @@ L. aménagement du territoire
 2
 
 Ne sont pas soumis à autorisation :
-a. les constructions, les démolitions et les installations de minime importance ne servant pas à l'habitation ou à l'activité
-professionnelle et dont l'utilisation est liée à l'occupation du bâtiment principal;
+a. les constructions, les démolitions et les installations de minime importance ne servant pas à l'habitation ou à
+l'activité professionnelle et dont l'utilisation est liée à l'occupation du bâtiment principal;
 b. les aménagements extérieurs, les excavations et les travaux de terrassement de minime importance;
 c. les constructions et les installations mises en place pour une durée limitée.
 Le règlement cantonal Amentionne les objets non assujettis à autorisation.
 3
 
 Les travaux décrits sous les lettres a à c de l'alinéa 2 doivent respecter les conditions cumulatives suivantes :
-a. ils ne doivent pas porter atteinte à un intérêt public prépondérant telle la protection de la nature, du paysage, des sites et
-des monuments historiques ou à des intérêts privés dignes de protection tels ceux des voisins;
+a. ils ne doivent pas porter atteinte à un intérêt public prépondérant telle la protection de la nature, du paysage,
+des sites et des monuments historiques ou à des intérêts privés dignes de protection tels ceux des voisins;
 b. ils ne doivent pas avoir d'influence sur l'équipement et l'environnement.
+
 4
 
 Les travaux de construction ou de démolition doivent être annoncés à la municipalité. Ils ne peuvent commencer sans la
@@ -1713,6 +1722,7 @@ intérêt local en raison de leur valeur architecturale, paysagère, historique 
 Ne sont pas assujettis à autorisation :
 a. les objets ne relevant pas de la souveraineté cantonale;
 b. les objets dispensés d'autorisation par la législation cantonale spéciale.
+
 Art. 104
 Vérifications
 1
@@ -1753,11 +1763,11 @@ Art. 107
 Architectes reconnus 1, 8
 1
 La qualité d'architecte est reconnue:
-– aux porteurs du diplôme des Ecoles polytechniques fédérales de Lausanne et de Zurich ou de l'Ecole d'architecture de
-Genève, ainsi qu'aux diplômés bénéficiant d'une équivalence constatée par le département;
+– aux porteurs du diplôme des Ecoles polytechniques fédérales de Lausanne et de Zurich ou de l'Ecole
+d'architecture de Genève, ainsi qu'aux diplômés bénéficiant d'une équivalence constatée par le département;
 – aux porteurs du diplôme des Ecoles techniques supérieures ETS;
-– aux personnes inscrites au Registre des architectes A ou B du REG (Fondation suisse des registres des ingénieurs, des
-architectes et des techniciens).
+– aux personnes inscrites au Registre des architectes A ou B du REG (Fondation suisse des registres des
+ingénieurs, des architectes et des techniciens).
 2
 
 …
@@ -1773,8 +1783,8 @@ La qualité d'ingénieur est reconnue:
 – aux porteurs du diplôme des Ecoles polytechniques fédérales de Lausanne et de Zurich, ainsi qu'aux diplômés
 bénéficiant d'une équivalence constatée par le département;
 – aux porteurs du diplôme des Ecoles techniques supérieures ETS;
-– aux personnes inscrites au Registre des ingénieurs A ou B du REG (Fondation suisse des registres des ingénieurs, des
-architectes et des techniciens).
+– aux personnes inscrites au Registre des ingénieurs A ou B du REG (Fondation suisse des registres des
+ingénieurs, des architectes et des techniciens).
 2
 
 La qualité d'ingénieur géomètre est reconnue aux personnes ayant obtenu le brevet fédéral d'ingénieur géomètre.
@@ -1852,6 +1862,10 @@ Dans les quarante jours dès le dépôt de la demande de permis conforme aux exi
 pièces qui doivent l'accompagner, ou dès le profilement exécuté si celui-ci a été exigé après la demande de permis, délai
 réduit à vingt jours s'il n'y a pas eu d'enquête publique, la municipalité est tenue de se déterminer en accordant ou en
 refusant le permis.
+2
+
+…
+
 3
 
 Lorsque l'autorisation ou l'approbation cantonale doit être requise, les délais prévus au premier alinéa ne courent que dès
@@ -1870,16 +1884,16 @@ sous pli recommandé.
 
 La décision précise en outre la voie, le mode et le délai de recours.
 
+700.11
+
+L. aménagement du territoire
+
 Art. 116
 Avis aux opposants
 1
 Les auteurs d'oppositions motivées ou d'observations sont avisés de la décision accordant ou refusant le permis, avec
 l'indication des dispositions légales et réglementaires invoquées, lorsque l'opposition est écartée.
-
-700.11
 2
-
-L. aménagement du territoire
 
 Pour les oppositions, l'avis, sous pli recommandé, précise en outre la voie, le mode et le délai de recours.
 
@@ -1928,17 +1942,17 @@ Champ d'application 9, 16
 Indépendamment des dispositions qui précèdent, ne peuvent, sans autorisation spéciale, être construits, reconstruits,
 agrandis, transformés ou modifiés dans leur destination:
 a. les constructions hors des zones à bâtir;
-b. les constructions et les ouvrages nécessitant des mesures particulières de protection contre les dangers d'incendie et
-d'explosion ainsi que contre les dommages causés par les forces de la nature;
-c. sous réserve de l'alinéa 2, les constructions, les ouvrages, les entreprises et les installations publiques ou privées,
-présentant un intérêt général ou susceptibles de porter préjudice à l'environnement ou créant un danger ou un risque
-inhérent à leur présence ou à leur exploitation, faisant l'objet d'une liste annexée au règlement cantonal A; cette liste,
-partie intégrante de ce dernier, indique le département qui a la compétence d'accorder ou de refuser l'autorisation
-exigée. Le Conseil d'Etat peut déléguer ces autorisations aux communes avec ou sans conditions. La délégation générale
-aux communes fera l'objet d'un règlement. Les délégations à une ou des communes particulières feront l'objet de
-décisions qui seront publiées dans la Feuille des avis officiels;
-d. les constructions, les ouvrages, les installations et les équipements soumis à autorisation ou qui doivent être approuvés
-selon des dispositions légales ou réglementaires fédérales ou cantonales.
+b. les constructions et les ouvrages nécessitant des mesures particulières de protection contre les dangers
+d'incendie et d'explosion ainsi que contre les dommages causés par les forces de la nature;
+c. sous réserve de l'alinéa 2, les constructions, les ouvrages, les entreprises et les installations publiques ou
+privées, présentant un intérêt général ou susceptibles de porter préjudice à l'environnement ou créant un danger
+ou un risque inhérent à leur présence ou à leur exploitation, faisant l'objet d'une liste annexée au règlement
+cantonal A; cette liste, partie intégrante de ce dernier, indique le département qui a la compétence d'accorder ou
+de refuser l'autorisation exigée. Le Conseil d'Etat peut déléguer ces autorisations aux communes avec ou sans
+conditions. La délégation générale aux communes fera l'objet d'un règlement. Les délégations à une ou des
+communes particulières feront l'objet de décisions qui seront publiées dans la Feuille des avis officiels;
+d. les constructions, les ouvrages, les installations et les équipements soumis à autorisation ou qui doivent être
+approuvés selon des dispositions légales ou réglementaires fédérales ou cantonales.
 2
 
 Les études d'impact sur l'environnement des installations dont l'implantation est prévue en zone à bâtir ou en zone spéciale
@@ -1950,8 +1964,8 @@ Autorités compétentes 9, 12
 Sont compétents:
 a. le département pour les constructions prévues à l'article 120, lettre a;
 b. ...
-c. les départements désignés dans la liste des catégories d'établissements et de constructions prévues par l'article 120,
-lettres b et c sous réserve d'une délégation de compétence aux communes;
+c. les départements désignés dans la liste des catégories d'établissements et de constructions prévues par l'article
+120, lettres b et c sous réserve d'une délégation de compétence aux communes;
 d. l'autorité désignée dans les dispositions légales et réglementaires spéciales (article 120, lettre d).
 Art. 122
 Procédure, délais 8
@@ -1962,6 +1976,11 @@ La demande, accompagnée des plans et des descriptions nécessaires, est adress�
 
 La décision cantonale doit intervenir dans les trente jours dès la réception du dossier complet par l'Etat. Ce délai peut être
 prolongé dans des circonstances particulières, définies dans le règlement cantonal A.
+
+Aménagement du territoire et droit de la construction en général
+
+700.11
+
 Art. 123
 Décision
 1
@@ -1970,10 +1989,6 @@ les conditions de situation, de construction, d'installation et, éventuellement
 2
 
 Elle impose, s'il y a lieu, les mesures propres à assurer la salubrité et la sécurité ainsi qu'à préserver l'environnement.
-
-Aménagement du territoire et droit de la construction en général
-
-700.11
 
 3
 
@@ -2056,6 +2071,11 @@ Hypothèque légale 8
 Les créances de l'autorité fondées sur la présente loi, prévues notamment aux articles 47, alinéa 2, chiffre 6, 50, 72, 87,
 alinéas 4 et 5, 92, alinéas 3 et 4, 105, premier alinéa, 118, alinéa 2, et 130, alinéa 2, sont garanties par une hypothèque
 légale, conformément aux articles 188 à 190 de la loi d'introduction du Code civil A.
+
+700.11
+
+L. aménagement du territoire
+
 2
 
 L'hypothèque d'un montant supérieur à mille francs est inscrite au registre foncier sur la réquisition de l'autorité
@@ -2063,10 +2083,7 @@ compétente indiquant le nom du débiteur, les immeubles grevés et la durée de
 d'une copie de l'avis du montant à percevoir certifiée conforme à l'original, ainsi que, le cas échéant, des décisions prises
 par l'autorité de recours.
 
-700.11
 TITRE VIII
-
-L. aménagement du territoire
 
 DISPOSITIONS TRANSITOIRES ET FINALES
 
@@ -2085,11 +2102,12 @@ Plans d'affectation non conformes
 1
 Dans les communes ayant un plan d'affectation et un règlement non conformes aux dispositions de la loi, ce plan et ce
 règlement s'appliquent avec les restrictions suivantes:
-a. dans les zones à bâtir, le département peut s'opposer à la délivrance d'un permis de construire s'il s'agit d'une zone
-manifestement trop étendue, ne répondant pas aux critères des articles 48 et 51; dans ce cas, l'Etat doit, dans les trois
-mois qui suivent son opposition, soumettre à l'enquête publique une zone réservée;
-b. hors des zones à bâtir, notamment dans les zones sans affectation spéciale, la délivrance de tout permis de construire est
-subordonnée à l'autorisation préalable du département, qui statue conformément aux articles 81 et 120, lettre a.
+a. dans les zones à bâtir, le département peut s'opposer à la délivrance d'un permis de construire s'il s'agit d'une
+zone manifestement trop étendue, ne répondant pas aux critères des articles 48 et 51; dans ce cas, l'Etat doit,
+dans les trois mois qui suivent son opposition, soumettre à l'enquête publique une zone réservée;
+b. hors des zones à bâtir, notamment dans les zones sans affectation spéciale, la délivrance de tout permis de
+construire est subordonnée à l'autorisation préalable du département, qui statue conformément aux articles 81 et
+120, lettre a.
 Art. 135
 Territoire sans plan d'affectation
 1
@@ -2101,10 +2119,10 @@ Est périmètre de localité l'aire délimitée par une ligne entourant à une d
 extérieurs d'une localité (ville, village ou hameau). A l'intérieur de ce périmètre, les constructions sont autorisées selon les
 règles suivantes:
 a. partout où les bâtiments existants sont construits dans l'ordre contigu, celui-ci est maintenu;
-b. là où l'ordre contigu n'existe pas, l'ordre non contigu est obligatoire; la distance à la limite de la propriété privée voisine
-ne peut être inférieure à cinq mètres;
-c. quel que soit l'ordre des constructions, celles-ci ne peuvent comprendre plus de trois niveaux habitables, ni excéder la
-hauteur de onze mètres à la corniche.
+b. là où l'ordre contigu n'existe pas, l'ordre non contigu est obligatoire; la distance à la limite de la propriété privée
+voisine ne peut être inférieure à cinq mètres;
+c. quel que soit l'ordre des constructions, celles-ci ne peuvent comprendre plus de trois niveaux habitables, ni
+excéder la hauteur de onze mètres à la corniche.
 3
 
 Le territoire hors du périmètre d'une localité est dit territoire agricole. Seules les constructions suivantes y sont autorisées,
@@ -2169,102 +2187,89 @@ aux dispositions transitoires de l'article 3 de la loi du 4 mars 2003 modifiant 
 
 Le département en charge des affaires intérieures statue sur les recours dirigés contre les plans d'affectation cantonaux
 conformément aux dispositions transitoires de l'article 3 de la loi du 4 mars 2003 modifiant la LATC.
-Entrée en vigueur: 01.01.1987
+Entrée en vigueur : 01.01.1987
 
-Historique des modifications (LATC)
+Tableau des modifications ( LATC )
 
 700.11
 
 en vigueur
-Etat au 01.01.2007
-
-lien vers arborescence systématique
-actes liés
+Etat au 01.01.2008
 
 Loi sur l'aménagement du territoire et les constructions (LATC)
-lien vers acte en vigueur
-
 du 04.12.1985
 
 (RA/FAO 1985 538)
 
-Entrée en vigueur le 01.01.1987
-
-(RA/FAO 1985 538)
-
 EMPL :
+13.11.1985 pm 343
 
 1er débat :
-
 2ème débat :
-
-3ème débat :
-
-13.11.1985 pm
-343
-
-13.11.85 564,18.11 583 19.11 612,648,20.11
-691,714
-
-03.12.1985 am 1175, pm 1194,
-1225,
-
-04.12.1985 am 1236, 1241,
-1251
+13.11.85 564,18.11 583
+03.12.1985 am 1175, pm
+19.11 612,648,20.11 691,714 1194, 1225,
 
 700.11-01
 
-modif. en bloc le 12.11.1986
+modif. en
 
 (RA/FAO 1986 398)
 
-(RA/FAO 1986 398)
+ev le 01.01.1987
+
+(RA/FAO 1985 538)
+
+3ème débat :
+04.12.1985 am 1236, 1241, 1251
 
 ev le 13.01.1987
 
+(RA/FAO 1986 398)
+
+bloc le 12.11.1986
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 10.11.1986 pm 63
 
+1er débat :
 10.11.1986 pm 73
 
+2ème débat :
 12.11.1986 am 316
 
 Art.
 107
 
-Modification
+En vigueur le
 
-historique article
+Etat
+Modification
 
 Alinéa(s)
 2
 
 700.11-02
 
-modif. en bloc le 18.12.1989
+modif. en
 
 (RA/FAO 1989 653)
+
+historique article
 
 ev le 01.07.1991
 
 (RA/FAO 1991 162)
 
+bloc le 18.12.1989
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 21.11.1989 am 514, 623
 
+1er débat :
 22.11.1989 am 823
 
-12.12.1989 pm 1956, 18.12.1989 pm 2042
+2ème débat :
+12.12.1989 pm 1956,
+18.12.1989 pm 2042
 
 Art.
 9
@@ -2279,64 +2284,62 @@ Art.
 114
 130
 
-700.11-03
+En vigueur le
+
+Etat
+Abrogation
+Abrogation
+Modification
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Modification
+Modification
 
 Alinéa(s)
 2d
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-Abrogation
-Abrogation
-Modification
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Modification
-Modification
-
 1
 
 3
 4
 2,3
 
-modif. en bloc le 22.06.1993
+700.11-03
+
+modif. en
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
 
 (RA/FAO 1993 248)
 
 ev le 31.08.1993
+3ème débat :
+22.06.1993 pm 1209
 
 (RA/FAO 1993 248)
 
+bloc le 22.06.1993
 EMPL :
-
-1er débat :
-
-2ème débat :
-
-3ème débat :
-
 15.06.1993 am 820
 
+1er débat :
 15.06.1993 am 841, 844
 
+2ème débat :
 21.06.1993 pm 1108, 1109
-
-22.06.1993 pm 1209
 
 Art.
 88
@@ -2344,7 +2347,13 @@ Art.
 118
 119
 
-700.11-04
+En vigueur le
+
+Etat
+Modification
+Abrogation
+Modification
+Modification
 
 Alinéa(s)
 1
@@ -2352,12 +2361,9 @@ Alinéa(s)
 1,2
 2
 
-Modification
-Abrogation
-Modification
-Modification
+700.11-04
 
-modif. en bloc le 09.02.1994
+modif. en
 
 (RA/FAO 1994 38)
 
@@ -2370,115 +2376,123 @@ ev le 09.02.1994
 
 (RA/FAO 1994 38)
 
+bloc le 09.02.1994
 EMPL :
 par ACE du 09.02.1994
-Il s'agit d'une modiﬁcation a titre transitoire et provisoire eﬀectuée par arrêté qui a pour but de rendre la procédure de requête
-conforme aux exigences de l'art.6 paragraphe 1 CEDH
-
+Il s'agit d'une modiﬁcation a titre transitoire et provisoire eﬀectuée par arrêté qui a pour but de rendre la procédure de requête conforme aux exigences
+de l'art.6 paragraphe 1 CEDH
 Art.
+Alinéa(s)
+En vigueur le
+Etat
+Modification
+historique article
 56
+1
+Modification
+historique article
 57
+3-5
+Modification
+historique article
 58
+Modification
+historique article
 59
 60
 60a
 60
+
+1
+2
+
+Modification
+Introduction
+Abrogation
+
+historique article
+historique article
+historique article
+
 61
 61
 62
 71
 73
 
-Alinéa(s)
-1
-3-5
-1
-2
 1-3
 4,5
 1
+
+Modification
+Abrogation
+Abrogation
+Modification
+Modification
+
 3,4
 
 700.11-05
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-Modification
-Modification
-Modification
-Modification
-Modification
-Introduction
-Abrogation
-Modification
-Abrogation
-Abrogation
-Modification
-Modification
-
-modif. en bloc le 14.11.1995
+modif. en
 
 (RA/FAO 1995 479)
+
+historique article
+historique article
+historique article
+historique article
+historique article
 
 ev le 23.01.1996
 
 (RA/FAO 1995 479)
 
+bloc le 14.11.1995
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 07.11.1995 am 2706
 
+1er débat :
 07.11.1995 am 2724, 2728
 
+2ème débat :
 14.11.1995 am 2958
 
 Art.
 85
 85a
 
-Alinéa(s)
-historique article
-historique article
+En vigueur le
 
+Etat
 Modification
 Introduction
 
+Alinéa(s)
+
 700.11-06
 
-modif. en bloc le 20.02.1996
+modif. en
 
 (RA/FAO 1996 21)
+
+historique article
+historique article
 
 ev le 30.04.1996
 
 (RA/FAO 1996 21)
 
+bloc le 20.02.1996
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 06.11.1995 pm 2542
 
+1er débat :
 07.11.1995 am 2701, 2703
 
-14.11.1995 am 2953, 19.02.1996 pm 4551, 4556
+2ème débat :
+14.11.1995 am 2953,
+19.02.1996 pm 4551, 4556
 
 Art.
 9
@@ -2501,6 +2515,30 @@ Art.
 62
 71
 73
+
+En vigueur le
+
+Etat
+Modification
+Modification
+Introduction
+Modification
+Introduction
+Modification
+Modification
+Abrogation
+Modification
+Modification
+Modification
+Modification
+Modification
+Abrogation
+Modification
+Abrogation
+Abrogation
+Modification
+Modification
+Modification
 
 Alinéa(s)
 2c
@@ -2518,131 +2556,107 @@ Alinéa(s)
 2,3
 3,4
 
-Modification
-Modification
-Introduction
-Modification
-Introduction
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Abrogation
-Abrogation
-Modification
-Modification
-Modification
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
 700.11-07
 
-modif. en bloc le 05.11.1997
+modif. en
+
+EMPL :
+28.10.1997 pm 4033
+
+1er débat :
+28.10.1997 pm 4152
 
 (RA/FAO 1997 585)
 
-(RA/FAO 1997 585)
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
 
 ev le 07.04.1998
 
-EMPL :
+(RA/FAO 1997 585)
 
-1er débat :
-
+bloc le 05.11.1997
 2ème débat :
-
-28.10.1997 pm 4033
-
-28.10.1997 pm 4152
-
 05.11.1997 am 4869
 
 La modification de l'article 55 a donné lieu à un examen de la Commission de rédaction du Grand Conseil le 14.10.1998
-
 Art.
-51
-53
-55
-55
-70
-
 Alinéa(s)
+En vigueur le
+Etat
 4
+Introduction
+historique article
+51
 2
+Modification
+historique article
+53
 1 bis
+Introduction
+historique article
+55
 1
+Modification
+historique article
+55
+Abrogation
+historique article
+70
 
 700.11-08
 
-historique article
-historique article
-historique article
-historique article
-historique article
+modif. en
 
-Introduction
-Modification
-Introduction
-Modification
-Abrogation
+EMPL :
+26.01.1998 pm 7177
 
-modif. en bloc le 04.02.1998
+1er débat :
+26.01.1998 pm7318,
+27.01.1998 am7347,
+pm7381, 7397
 
 (RA/FAO 1998 85)
 
 ev le 07.04.1998
 
-(RA/FAO 1998 85)
-
-EMPL :
-
-1er débat :
-
 2ème débat :
+03.02.1998 pm 7917, 7935
 
 3ème débat :
-
-26.01.1998 pm
-7177
-
-26.01.1998 pm7318, 27.01.1998 am7347, pm7381,
-7397
-
-03.02.1998 pm 7917,
-7935
-
 04.02.1998 am 7945, 7950,
 7954
 
-La modification de l'art. 53 al.2 a donné lieu à un examen de la Commission de rédaction du Grand Conseil le 14.10.1998
+(RA/FAO 1998 85)
 
+bloc le 04.02.1998
+
+La modification de l'art. 53 al.2 a donné lieu à un examen de la Commission de rédaction du Grand Conseil le 14.10.1998
 Art.
+Alinéa(s)
+En vigueur le
+Etat
+Modification
 T4, C3
+
 T5
 T5, C4
 T5, C4, S3
@@ -2651,123 +2665,52 @@ T5, C2, S1BIS
 T5, C4, S2BIS
 T4, C3, S2
 5a
+2
 28
 28a
 29a
+2
 29
 30
 36
 38a
 38b
 43
+1c
 44
+1
 46
 47
+1,2
 48
 48a
+3
 49
 49a
 50a
-52
-52
-53
-54
-54
-55
-57
-57
-58
-58
-
-Alinéa(s)
-
-2
-
-2
-
-1c
-1
-1,2
-3
-
 1,2 a-b
+52
 2 c,3
+52
 2,3
+53
 1
+54
 1 bis
+54
 1
+55
 1
+57
 4
+57
 4
+58
 2 bis
-
-Modification
-Modification
-Modification
-Modification
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Modification
-Introduction
-Introduction
-Abrogation
-Modification
-Modification
-Introduction
-Introduction
-Modification
-Modification
-Modification
-Modification
-Modification
-Introduction
-Modification
-Introduction
-Introduction
-Modification
-Abrogation
-Modification
-Modification
-Introduction
-Modification
-Modification
-Introduction
-Modification
-Introduction
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
+58
+2
 60a
+3
 60a
 61
 61
@@ -2785,12 +2728,6 @@ historique article
 103
 103
 104a
-
-2
-3
-1,2
-1 bis,1 ter
-
 107
 107
 107a
@@ -2799,11 +2736,8 @@ historique article
 122
 132
 
-2,3
-1
-
-700.11-09
-
+1,2
+1 bis,1 ter
 2
 
 3-5
@@ -2811,31 +2745,59 @@ historique article
 3
 1
 2
-
+2,3
+1
 5
 1
 1
 
-modif. en bloc le 05.12.2001
+700.11-09
 
+modif. en
+
+EMPL :
+04.12.2001 pm 5840
+
+1er débat :
+04.12.2001 pm 6292
+
+Modification
+Modification
+Modification
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Modification
+Introduction
+Introduction
+Abrogation
+Modification
+Modification
+Introduction
+Introduction
+Modification
+Modification
+Modification
+Modification
+Modification
+Introduction
+Modification
+Introduction
+Introduction
 Modification
 Abrogation
 Modification
-Introduction
-Modification
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Modification
 Modification
 Introduction
 Modification
 Modification
 Introduction
+Modification
 Introduction
+Modification
+Abrogation
 
 historique article
 historique article
@@ -2855,7 +2817,35 @@ historique article
 historique article
 historique article
 historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
 
+Modification
+Introduction
+Modification
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Modification
+Modification
+Introduction
+Modification
+Modification
+Introduction
+Introduction
 Abrogation
 Modification
 Introduction
@@ -2864,6 +2854,22 @@ Modification
 Modification
 Modification
 
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
 historique article
 historique article
 historique article
@@ -2873,276 +2879,228 @@ historique article
 historique article
 
 (RA/FAO 2001 795)
+
+bloc le 05.12.2001
+2ème débat :
+05.12.2001 pm 6390, 6391,
+6394
 
 ev le 01.01.2002
 
 (RA/FAO 2001 795)
 
-EMPL :
-
-1er débat :
-
-2ème débat :
-
-04.12.2001 pm 5840
-
-04.12.2001 pm 6292
-
-05.12.2001 pm 6390, 6391, 6394
-
-L'article 2 prévoit que la dénomination "Département des travaux publics" est remplacée dans l'ensemble de la loi par
-"Département des infrastructures" et "Département de la prévoyance sociale et des assurances" par "Département de la santé et
-de l'action sociale"
-
+L'article 2 prévoit que la dénomination "Département des travaux publics" est remplacée dans l'ensemble de la loi par "Département des
+infrastructures" et "Département de la prévoyance sociale et des assurances" par "Département de la santé et de l'action sociale"
 Art.
+Alinéa(s)
+En vigueur le
+Etat
+1c
+Modification
+historique article
 120
+1 a-c
+Modification
+historique article
 121
 
 700.11-10
 
-Alinéa(s)
-1c
-1 a-c
+modif. en
 
-historique article
-historique article
+EMPL :
+07.05.2002 am 343
 
-Modification
-Modification
-
-modif. en bloc le 28.05.2002
+1er débat :
+07.05.2002 am 400, 412
 
 (RA/FAO 2002 244)
 
 ev le 16.08.2002
 
-(RA/FAO 2002 244)
-
-EMPL :
-
-1er débat :
-
 2ème débat :
-
-3ème débat :
-
-07.05.2002 am 343
-
-07.05.2002 am 400, 412
-
 28.05.2002 am 762, 767
 
+3ème débat :
 28.05.2002 am 767, 769
 
-L'art.2 de la loi du 28.05.2002 précise sous rubrique : Maintien de petites entités urbanisées hors de la zone à bâtir avant
-l'adoption du plan directeur cantonal. "Avant l'approbation des critères du plan directeur cantonal, la délimitation de zones
-spéciales au sens de l'article 50a, alinéa 1, lettre a, de la loi, doit répondre aux critères cumulatifs suivants : a) la zone comporte
-cinq bâtiments d'habitation au minimum, d'origine agricole et formant une entité cohérente bien séparée du village ou de
-l'agglomération principale; b) la majorité de ces bâtiments ne sont plus liés à une exploitation agricole, horticole ou viticole; c)
-aucune nouvelle construction ne peut être admise à l'exception de dépendances de peu d'importance; les bâtiments existants
+(RA/FAO 2002 244)
+
+bloc le 28.05.2002
+
+L'art.2 de la loi du 28.05.2002 précise sous rubrique : Maintien de petites entités urbanisées hors de la zone à bâtir avant l'adoption du plan directeur
+cantonal. "Avant l'approbation des critères du plan directeur cantonal, la délimitation de zones spéciales au sens de l'article 50a, alinéa 1, lettre a, de
+la loi, doit répondre aux critères cumulatifs suivants : a) la zone comporte cinq bâtiments d'habitation au minimum, d'origine agricole et formant une
+entité cohérente bien séparée du village ou de l'agglomération principale; b) la majorité de ces bâtiments ne sont plus liés à une exploitation agricole,
+horticole ou viticole; c) aucune nouvelle construction ne peut être admise à l'exception de dépendances de peu d'importance; les bâtiments existants
 peuvent faire l'objet de changements d'affectation et de transformations".
-
 Art.
-T5, C2, S3
-12
-12
-36
-
 Alinéa(s)
+En vigueur le
+Etat
+Modification
+T5, C2, S3
 1
+Modification
+historique article
+12
 2
-1
-
-Modification
-Modification
 Introduction
+historique article
+12
+1
 Modification
-
 historique article
-historique article
-historique article
-
-41
-41
-
+36
 1b
+Modification
+historique article
+41
 1 abis
-
-Modification
 Introduction
-
 historique article
-historique article
-
+41
 1,2
+Modification
+historique article
+50a
 1 bis
+Introduction
+historique article
+50a
 3
+Abrogation
+historique article
+50a
 1
-
-50a
-50a
-50a
+Modification
+historique article
 52
+Introduction
+historique article
 52a
-52
-81
-81a
-
-Modification
-Introduction
-Abrogation
-Modification
-Introduction
-Abrogation
-Modification
-Introduction
-
 2
+Abrogation
+historique article
+52
 1,4
+Modification
+historique article
+81
+Introduction
+historique article
+81a
 
 700.11-11
 
-modif. en bloc le 04.03.2003
+modif. en
+
+EMPL :
+04.02.2003 pm 6535
+
+1er débat :
+04.02.2003 pm 7013,
+11.02.2003 am 7047, 7059
 
 (RA/FAO 2003 156)
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
 
 ev le 01.01.2004
 
 (RA/FAO 2003 156)
 
-EMPL :
-
-1er débat :
-
+bloc le 04.03.2003
 2ème débat :
+04.03.2003 pm 7222, 7228,
+7229
 
-04.02.2003 pm 6535
-
-04.02.2003 pm 7013, 11.02.2003 am 7047, 7059
-
-04.03.2003 pm 7222, 7228, 7229
-
-La loi a été mise à jour en application de l'article 2 qui dispose :" la dénomination « Département des infrastructures » est
-remplacée par « le département » aux articles 16 alinéa 4, 28a alinéa 1, 53 alinéas 2 et 3, 75 alinéa 2, 77 alinéas 1, 2, 4 et 5, 87
-alinéa 5, 92 alinéa 4, 104a, 105, 107 alinéa 1, 107a alinéa 1, 108 alinéa 3, 110, 114 alinéa 4, 118 alinéa 3, 121, 123 alinéa 3, 134,
-135 alinéa 4.La dénomination « Département de l¿intérieur et de la santé publique » est remplacée par « Le Département de la
-sécurité et de l¿environnement » à l¿article 11.La dénomination « Département de l¿agriculture, de l¿industrie et du commerce »
-est remplacée par « Le Département de l¿économie » à l¿article 12.La dénomination « Département de l¿instruction publique et
-des cultes » est remplacée par « Le Département de la formation et de la jeunesse » à l¿article 14a".
-
+La loi a été mise à jour en application de l'article 2 qui dispose :" la dénomination « Département des infrastructures » est remplacée par « le
+département » aux articles 16 alinéa 4, 28a alinéa 1, 53 alinéas 2 et 3, 75 alinéa 2, 77 alinéas 1, 2, 4 et 5, 87 alinéa 5, 92 alinéa 4, 104a, 105, 107
+alinéa 1, 107a alinéa 1, 108 alinéa 3, 110, 114 alinéa 4, 118 alinéa 3, 121, 123 alinéa 3, 134, 135 alinéa 4.La dénomination « Département de
+l¿intérieur et de la santé publique » est remplacée par « Le Département de la sécurité et de l¿environnement » à l¿article 11.La dénomination «
+Département de l¿agriculture, de l¿industrie et du commerce » est remplacée par « Le Département de l¿économie » à l¿article 12.La dénomination «
+Département de l¿instruction publique et des cultes » est remplacée par « Le Département de la formation et de la jeunesse » à l¿article 14a".
 Art.
-10
-10a
-14
-17
-17a
-56
-57
-58
-59a
-60
-60a
-61
-61a
-61
-73
-73
-
 Alinéa(s)
+En vigueur le
+Etat
 1 b,c,d
+Modification
+historique article
+10
 1
+Modification
+historique article
+10a
+Abrogation
+historique article
+14
 2
+Modification
+historique article
+17
+Introduction
+historique article
+17a
 2
+Modification
+historique article
+56
 3
-
+Modification
+historique article
+57
+Modification
+historique article
+58
+Introduction
+historique article
+59a
 1
+Modification
+historique article
+60
+Abrogation
+historique article
+60a
 1-3
+Modification
+historique article
+61
+Introduction
+historique article
+61a
 4
+Abrogation
+historique article
+61
 2-5
+Modification
+historique article
+73
 2 bis,4 bis
+Introduction
+historique article
+73
 
 700.11-12
-lien vers version 12
 
-Modification
-Modification
-Abrogation
-Modification
-Introduction
-Modification
-Modification
-Modification
-Introduction
-Modification
-Abrogation
-Modification
-Introduction
-Abrogation
-Modification
-Introduction
-
-modif. en bloc le 28.09.2004
-
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
+modif. en
 
 (RA/FAO 2004 754)
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+bloc le 28.09.2004
+EMPL :
+22.09.2004 pm 3930
+
+1er débat :
+22.09.2004 pm 3952
+
+2ème débat :
+28.09.2004 am 3969
 
 ev le 01.12.2004
 
 (RA/FAO 2004 754)
-
-EMPL :
-
-1er débat :
-
-2ème débat :
-
-22.09.2004 pm 3930
-
-22.09.2004 pm 3952
-
-28.09.2004 am 3969
 
 Art.
 10
@@ -3157,103 +3115,84 @@ Art.
 81
 81a
 121
+121
 
 Alinéa(s)
 1
 2
+
+En vigueur le
 
 1
 2-3
 5
 3
 1c
-
-Modification
-Introduction
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Modification
-Modification
-Modification
-Introduction
-Modification
-Modification
-
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-121
-
 1b
 
 700.11-13
-lien vers version 13
 
+modif. en
+
+Etat
+Modification
+Introduction
 Abrogation
-
-lien vers article
-
-modif. en bloc le 21.03.2006
+Abrogation
+Abrogation
+Abrogation
+Modification
+Modification
+Modification
+Introduction
+Modification
+Modification
+Abrogation
 
 (RA/FAO 21.04.2006)
 
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
 historique article
 
 ev le 01.07.2006
 
 (RA/FAO 16.06.2006)
 
+bloc le 21.03.2006
 EMPL :
+07.03.2006 pm 8432
 
 1er débat :
+07.03.2006 pm 8432
 
 2ème débat :
-
-07.03.2006 pm 8432
-
-07.03.2006 pm 8432
-
 21.03.2006 pm 9271
 
 Art.
 16
 
+En vigueur le
+
+Etat
+Modification
+
 Alinéa(s)
 2
 
 700.11-14
-lien vers version 14
 
-Modification
-
-lien vers article
-
-modif. en bloc le 23.05.2006
+modif. en
 
 (RA/FAO 06.06.2006)
 
@@ -3261,14 +3200,11 @@ historique article
 
 ev le 01.09.2006
 
+(RA/FAO 15.08.2006)
+
+bloc le 23.05.2006
 EMPL :
-
-1er débat :
-
 04.04.2006 pm 9588
-
-04.04.2006 pm 9666, 25.04.2006 am 9758, pm 9790
-
 Art.
 47
 47a
@@ -3282,12 +3218,54 @@ Art.
 
 Alinéa(s)
 1 ch.8
+
+1er débat :
+2ème débat :
+04.04.2006 pm 9666, 25.04.2006 am 9758, 16.05.2006 am 214,
+pm 9790
+pm 218
+En vigueur le
+
 3-6
 2
 
 700.11-15
-lien vers version 15
 
+modif. en
+
+3ème débat :
+23.05.2006 am 408
+
+Etat
+Modification
+Introduction
+Introduction
+Modification
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+
+(RA/FAO 25.07.2006)
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+
+ev le 01.01.2007
+
+(RA/FAO 10.10.2006)
+
+bloc le 04.07.2006
+EMPL :
+20.06.2006 am 1349
 Art.
 130
 
@@ -3295,7 +3273,32 @@ Alinéa(s)
 1,3
 
 700.11-16
-lien vers version 16
+
+1er débat :
+2ème débat :
+20.06.2006 am 1349, 1629, 27.06.2006 pm 1922 04.07.2006 pm 2278
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+
+historique article
+
+(RA/FAO 29.09.2006)
+
+ev le 01.01.2007
+
+2ème débat :
+29.08.2006 pm 2453
+
+3ème débat :
+05.09.2006 am 2563
+
+(RA/FAO 24.11.2006)
+
+bloc le 05.09.2006
 
 Art.
 103
@@ -3316,281 +3319,185 @@ Alinéa(s)
 1c
 2
 
+En vigueur le
+
+Etat
+Modification
+Introduction
+Modification
+Modification
+Abrogation
+Modification
+Introduction
+Introduction
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+
 700.11-17
-lien vers version 17
 
-Art.
-
-Modification
-Introduction
-Introduction
-Modification
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-
-modif. en bloc le 04.07.2006
-
-(RA/FAO 25.07.2006)
-
-Modification
-
-lien vers article
-
-modif. en bloc le 05.09.2006
-
-(RA/FAO 29.09.2006)
-
-Modification
-Introduction
-Modification
-Modification
-Abrogation
-Modification
-Introduction
-Introduction
-
-modif. en bloc le 12.06.2007
-
-Alinéa(s)
-
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
+modif. en
 
 (RA/FAO 29.06.2007)
-lien vers texte FAO
-
-(RA/FAO 15.08.2006)
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-ev le 01.01.2007
-
-(RA/FAO 10.10.2006)
-
-historique article
-
-ev le 01.01.2007
-
-(RA/FAO 24.11.2006)
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
 
 ev le 01.01.2008
 
 (RA/FAO 21.08.2007)
-lien vers texte FAO
+
+bloc le 12.06.2007
+Art.
+60
+61
+61a
+73
+
+Alinéa(s)
+1
+t,2
+3
+4
+
+En vigueur le
+
+Etat
+Modification
+Modification
+Modification
+Modification
+
+historique article
+historique article
+historique article
+historique article
 
 700.11
 
 Tableau des commentaires (LATC)
+
+en vigueur
 
 lien vers acte en vigueur
 
 Loi sur l'aménagement du territoire et les constructions (LATC)
 du 04.12.1985
 T9
-Comm. A :
+Comm. A : R 2004 754
 
 T10
-Comm. A :
+Comm. A : R 2003 156
 
 Art. 5
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 22.06.1979 sur l'aménagement du territoire (RS 700) et Ordonnance du
+28.06.2000 sur l'aménagement du territoire (RS 700.1)
 
 Art. 8
 
 lien vers article
 
-Comm. A :
+Comm. A : Décret du 20.05.1987 portant adoption du plan directeur cantonal ( RSV 701.412)
 
-Art. 18
+Art. 18 lien vers article
+Comm. A : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
 
-lien vers article
+Art. 29 lien vers article
+Comm. A : Décret du 20.05.1987 portant adoption du plan directeur cantonal ( RSV 701.412)
 
-Comm. A :
+Art. 45 lien vers article
+Comm. A : Loi du 10.12.1969 sur la protection de la nature, des monuments et des sites ( RSV 450.11)
 
-Art. 29
+Art. 49 lien vers article
+Comm. A : Loi fédérale du 22.06.1979 sur l'aménagement du territoire (RS 700)
+Comm. B : Loi du 25.11.1974 sur l'expropriation ( RSV 710.01)
 
-lien vers article
+Art. 50 lien vers article
+Comm. A : Loi du 25.11.1974 sur l'expropriation ( RSV 710.01)
 
-Comm. A :
+Art. 51 lien vers article
+Comm. A : Loi du 29.11.1961 sur les améliorations foncières ( RSV 913.11)
 
-Art. 45
+Art. 54 lien vers article
+Comm. A : Loi fédérale du 04.10.1991 sur les forêts (RS 921.0), Ordonnance du 30.11.1992 sur les forêts
+(RS 921.01), Loi forestière du 19.06.1996 ( RSV 921.01) et Règlement du 08.03.2006
+d'application de la loi forestière du 19.06.1996 ( RSV 921.01.1)
 
-lien vers article
+Art. 55 lien vers article
+Comm. A : Loi du 29.11.1961 sur les améliorations foncières ( RSV 913.11)
 
-Comm. A :
+Art. 60 lien vers article
+Comm. A : Actuellement loi du 28.10.2008 sur la procédure administrative (RSV 173.36)
 
-Art. 49
+Art. 61 lien vers article
+Comm. A : Actuellement loi du 28.10.2008 sur la procédure administrative (RSV 173.36)
 
-lien vers article
+Art. 73 lien vers article
+Comm. A : Actuellement loi du 28.10.2008 sur la procédure administrative (RSV 173.36)
 
-Comm. A :
-Comm. B :
+Art. 76 lien vers article
+Comm. A : Constitution fédérale de la Confédération suisse du 18.04.1999 (RS 101)
+Comm. B : Loi du 25.11.1974 sur l'expropriation ( RSV 710.01)
 
-Art. 50
+Art. 76a lien vers article
+Comm. A : Loi du 25.11.1974 sur l'expropriation ( RSV 710.01)
 
-lien vers article
+Art. 81a lien vers article
+Comm. A : Loi du 10.12.1969 sur la protection de la nature, des monuments et des sites ( RSV 450.11)
 
-Comm. A :
+Art. 88 lien vers article
+Comm. A : Arrêté du 22.07.1947 relatif à la création d’un fonds destiné à faciliter par l’octroi de subsides à des
+communes ou à des particuliers des solutions satisfaisantes au regard de l’esthétique des
+constructions ( RSV 705.33.1)
 
-Art. 51
+Art. 90 lien vers article
+Comm. A : Règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire et
+les constructions ( RSV 700.11.1)
 
-lien vers article
+Art. 95 lien vers article
+Comm. A : Règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire et
+les constructions ( RSV 700.11.1)
 
-Comm. A :
+Art. 103 lien vers article
+Comm. A : Règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire et
+les constructions ( RSV 700.11.1)
 
-Art. 54
+Art. 105 lien vers article
+Comm. A : Voir la loi du 18.11.1969 sur les contraventions ( RSV 312.11) et le Code pénal suisse du
+21.12.1937 (RS 311.0)
 
-lien vers article
+Art. 108 lien vers article
+Comm. A : Règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire et
+les constructions ( RSV 700.11.1)
 
-Comm. A :
+Art. 111 lien vers article
+Comm. A : Règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire et
+les constructions ( RSV 700.11.1)
 
-Art. 55
+Art. 120 lien vers article
+Comm. A : Règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire et
+les constructions ( RSV 700.11.1)
 
-lien vers article
+Art. 122 lien vers article
+Comm. A : Règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire et
+les constructions ( RSV 700.11.1)
 
-Comm. A :
+Art. 128 lien vers article
+Comm. A : Loi fédérale du 13.03.1964 sur le travail dans l'industrie, l'artisanat et le commerce (RS 822.11)
 
-en vigueur
+Art. 129 lien vers article
+Comm. A : Règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire et
+les constructions ( RSV 700.11.1)
 
-Art. 61
+Art. 130 lien vers article
+Comm. A : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
+Comm. B : Code pénal suisse du 21.12.1937 (RS 311.0)
 
-lien vers article
-
-Comm. A :
-
-Art. 76
-
-lien vers article
-
-Comm. A :
-Comm. B :
-
-Art. 76a
-
-lien vers article
-
-Comm. A :
-
-Art. 81a
-
-lien vers article
-
-Comm. A :
-
-Art. 88
-
-lien vers article
-
-Comm. A :
-
-Art. 90
-
-lien vers article
-
-Comm. A :
-
-Art. 95
-
-lien vers article
-
-Comm. A :
-
-Art. 103
-
-lien vers article
-
-Comm. A :
-
-Art. 105
-
-lien vers article
-
-Comm. A :
-
-Art. 108
-
-lien vers article
-
-Comm. A :
-
-Art. 111
-
-lien vers article
-
-Comm. A :
-
-Art. 120
-
-lien vers article
-
-Comm. A :
-
-Art. 122
-
-lien vers article
-
-Comm. A :
-
-Art. 128
-
-lien vers article
-
-Comm. A :
-
-Art. 129
-
-lien vers article
-
-Comm. A :
-
-Art. 130
-
-lien vers article
-
-Comm. A :
-Comm. B :
-
-Art. 132
-
-lien vers article
-
-Comm. A :
+Art. 132 lien vers article
+Comm. A : Loi du 30.11.1910 d'introduction dans le Canton de Vaud du Code civil suisse ( RSV 211.01)
