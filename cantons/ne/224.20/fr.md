@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "224.20"
 title: "Arrêté désignant l'autorité compétente pour agréer les formules officielles de congé et de majoration du loyer"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/62260/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/62261/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11765"
 format: "pdf"
 ---
@@ -20,7 +20,8 @@ les formules officielles de congé
 et de majoration du loyer
 
 Etat au
-24 mai 2006
+er
+1 janvier 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 266 l et 269d du Code des obligations, du 30 mars 19111);
@@ -30,10 +31,10 @@ sur la proposition du conseiller d'Etat, chef du Département de la santé et de
 sécurité,
 arrête:
 
-Article premier3) Le Département de la justice, de la sécurité et des finances
-est l'autorité compétente pour agréer les formules prescrites par le code des
-obligations pour donner congé au locataire (art. 266oI CO) et pour lui signifier
-une majoration de loyer (art. 169d CO).
+Article premier3) Le Département de la gestion du territoire est l'autorité
+compétente pour agréer les formules prescrites par le code des obligations
+pour donner congé au locataire (art. 266oI CO) et pour lui signifier une
+majoration de loyer (art. 169d CO).
 Art. 2
 
 1
@@ -51,6 +52,7 @@ RS 220
 2)
 RSN 152.100
 3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 13 février 2008 (FO 2008 N° 13)
+avec effet rétroactif au 1er janvier 2008
 
 1
