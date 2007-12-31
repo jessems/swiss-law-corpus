@@ -4,8 +4,8 @@ sr: "916.404"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/758"
 title: "Ordinanza del 23 novembre 2005 concernente la banca dati sul traffico di animali (Ordinanza BDTA)"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/758/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-758-20060101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/758/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-758-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ concernente la banca dati sul traffico di animali
 916.404
 
 (Ordinanza BDTA)
-del 23 novembre 2005 (Stato 13 dicembre 2005)
+del 23 novembre 2005 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 15a capoverso 4 e 53 capoverso 1 della legge del 1° luglio 19661
@@ -121,33 +121,41 @@ g.
 
 risultati delle ispezioni delle carni e degli animali da macello giusta
 l’articolo 60 capoverso 2 dell’ordinanza del 23 novembre 20055 concernente
-la macellazione e il controllo delle carni.
+la macellazione e il controllo delle carni;
 
+h.6 stato sanitario riguardo alla BVD dell’animale della specie bovina e dell’azienda detentrice di animali della specie bovina.
 2 I dati giusta il capoverso 1 lettere a–f e le rispettive mutazioni vanno notificati dai
 
 Cantoni all’Ufficio federale dell’agricoltura (Ufficio federale). Essi sono trasmessi
 dall’Ufficio federale al gestore.
-3 I dati giusta il capoverso 1 lettera g vanno notificati dai Cantoni al gestore.
 
 3
 4
 5
+6
 
 2
 
 RS 916.401
 RS 510.625
 RS 817.190
+Introdotta dal n. II dell’O del 12 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4659).
 
 Ordinanza BDTA
 
-Art. 4
-
 916.404
+
+3 dati di cui al capoverso 1 lettere g e h vanno notificati dai Cantoni al gestore. I dati
+
+di cui al capoverso 1 lettera h vanno notificati entro una settimana dal momento in
+cui i risultati di laboratorio sono noti.7
+Art. 4
 
 Dati notificati dai detentori di animali
 
 1 Nella banca dati sono registrati i seguenti dati:
+
+7
 
 a.
 
@@ -193,17 +201,25 @@ all’uscita di un animale:
 e.
 
 alla macellazione di un animale:
-1. numero dell’azienda detentrice dell’animale,
-2. numero dell’azienda detentrice di provenienza dell’animale,
-3. numero d’identificazione dell’animale,
-4. data di macellazione,
-5. data della notifica;
+Nuovo testo giusta il n. II dell’O del 12 set. 2007, in vigore dal 1° gen. 2008
+(RU 2007 4659).
 
 3
 
 916.404
+1.
+2.
+3.
+4.
+5.
 
 Agricoltura
+
+numero dell’azienda detentrice dell’animale,
+numero dell’azienda detentrice di provenienza dell’animale,
+numero d’identificazione dell’animale,
+data di macellazione,
+data della notifica;
 
 f.
 
@@ -244,12 +260,26 @@ Art. 6
 
 Diritto generale
 
-1 La tracciabilità di un singolo animale può essere consultata da chiunque.
-2 30 consultazioni al massimo per persona e al giorno sono gratuite.
+1 La tracciabilità e lo stato sanitario di un singolo animale riguardo alla BVD, come
+
+pure lo stato sanitario dell’azienda detentrice di animali riguardo alla BVD possono
+essere consultati da chiunque.8
+2 Trenta consultazioni al massimo per persona e al giorno sono gratuite.
 3 Il numero dell’azienda detentrice di animali o il numero d’identificazione dell’animale funge da codice per la consultazione dei dati. L’utente si procura da solo tale
 codice.
 
+8
+
+4
+
+Nuovo testo giusta il n. II dell’O del 12 set. 2007, in vigore dal 1° gen. 2008
+(RU 2007 4659).
+
+Ordinanza BDTA
+
 Art. 7
+
+916.404
 
 Servizi pubblici
 
@@ -263,14 +293,7 @@ compiti.
 
 cui necessitano per l’esecuzione della legislazione sulle epizoozie, sulla protezione
 degli animali, sulle derrate alimentari, sugli agenti terapeutici e sull’agricoltura.
-
-4
-
-Ordinanza BDTA
-
 Art. 8
-
-916.404
 
 Organizzazioni di allevamento, di produttori e di produzione
 con label nonché servizi d’igiene veterinaria
@@ -317,24 +340,29 @@ Detentori di animali
 
 1 I detentori di animali possono consultare illimitatamente e gratuitamente i dati
 
-concernenti la loro persona, la loro azienda detentrice di animali, gli animali che vi
-si trovano o vi si sono trovati nonché la rispettiva tracciabilità.
+concernenti la loro persona, la loro azienda, gli animali che vi si trovano o vi si sono
+trovati nonché la rispettiva tracciabilità e lo stato sanitario riguardo alla BVD.9
 2 Essi possono consultare illimitatamente l’elenco del loro effettivo di animali allo
 
 stato attuale o anteriore.
+
+9
+
+Nuovo testo giusta il n. II dell’O del 12 set. 2007, in vigore dal 1° gen. 2008
+(RU 2007 4659).
+
+5
+
+916.404
 Art. 10
+
+Agricoltura
 
 Consultazione da parte di terzi
 
 Su richiesta l’Ufficio federale può autorizzare terzi a consultare, a fini sperimentali
 scientifici o zootecnici, dati sulla tracciabilità, purché l’acquirente si impegni per
 iscritto ad osservare le disposizioni sulla protezione dei dati.
-
-5
-
-916.404
-
-Agricoltura
 
 Sezione 4: Gestione della banca dati
 Art. 11
@@ -385,7 +413,13 @@ il competente servizio cantonale.
 animali.
 3 Appronta i passaporti per gli animali della specie bovina destinati all’esportazione.
 
+6
+
+Ordinanza BDTA
+
 Art. 14
+
+916.404
 
 Archiviazione dei dati
 
@@ -393,13 +427,6 @@ Archiviazione dei dati
 2 Non appena il gestore non svolge più alcun compito esecutivo per la Confedera-
 
 zione, i dati vanno offerti all’Archivio federale.
-
-6
-
-Ordinanza BDTA
-
-916.404
-
 3 I dati designati dall’Archivio federale come non degni di archiviazione vanno
 
 consegnati all’Ufficio federale.
@@ -447,11 +474,36 @@ Art. 16
 Controllo ufficiale
 
 1 L’Ufficio federale può eseguire senza preavviso controlli presso il gestore.
-2 L’Ufficio federale di veterinaria stabilisce il tipo e la frequenza dei controlli presso
+2 L’Ufficio federale di veterinaria stabilisce il tipo di controlli presso le aziende
+detentrici di animali da parte degli organi incaricati dell’esecuzione della legislazione sulle epizoozie.10
+3 La frequenza dei controlli è stabilita in base all’ordinanza del 14 novembre 200711
 
-le aziende detentrici di animali da parte degli organi incaricati dell’esecuzione della
-legislazione sulle epizoozie e provvede affinché questi controlli siano coordinati con
-gli altri controlli.
+sul coordinamento dei controlli.12
+4 Per i controlli i Cantoni possono avvalersi di organi di controllo accreditati secon-
+
+do la norma europea ISO/IEC 1702013 «Criteri generali per il funzionamento dei
+10
+11
+12
+13
+
+Nuovo testo giusta il n. 3 dell'all. all'O del 14 nov. 2007 sul coordinamento dei controlli,
+in vigore dal 1° gen. 2008 (RS 910.15).
+RS 910.15
+Introdotto dal n. 3 dell'all. all'O del 14 nov. 2007 sul coordinamento dei controlli, in
+vigore dal 1° gen. 2008 (RS 910.15).
+Il testo di questa norma può essere chiesto all’Associazione svizzera di normazione
+(SNV), Bürglistrasse 29, 8400 Winterthur (www.snv.ch), telefono: 052 224 54 82,
+fax: 052 224 54 74, indirizzo di posta elettronica: verkauf@snv.ch.
+
+7
+
+916.404
+
+Agricoltura
+
+vari tipi di organismi che effettuano attività di ispezione» e secondo l’ordinanza del
+17 giugno 199614 sull’accreditamento e sulla designazione.15
 
 Sezione 5: Disposizioni finali
 Art. 17
@@ -463,40 +515,25 @@ Art. 18
 
 Abrogazione del diritto previgente
 
-L’ordinanza del 18 agosto 19996 concernente la banca dati sul traffico di animali è
+L’ordinanza del 18 agosto 199916 concernente la banca dati sul traffico di animali è
 abrogata.
-
-6
-
-[RU 1999 2622, 2001 1349 art. 7, 2002 4321]
-
-7
-
-916.404
-Art. 19
-
-Agricoltura
-
-Modifica del diritto previgente
-
-L’ordinanza del 28 marzo 20017 sugli emolumenti per il traffico di animali è modificata come segue:
-Art. 2 cpv. 4
-...
-Allegato, n. 5 e 6
-...
-Art. 20
-
-Disposizione transitoria
-
-I dati giusta l’articolo 3 capoverso 1 lettere a–f vanno notificati al gestore in conformità del diritto previgente fino al 31 dicembre 2006.
+Art. 19 e 2017
 Art. 21
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2006.
 
-7
+14
+15
+16
+17
 
 8
 
-RS 916.404.2 Le modificazioni qui appresso sono state inserite nell’O menzionata.
+RS 946.512
+Introdotto dal n. 3 dell'all. all'O del 14 nov. 2007 sul coordinamento dei controlli, in
+vigore dal 1° gen. 2008 (RS 910.15).
+[RU 1999 2622, 2001 1349 art. 7, 2002 4321]
+Abrogati dal n. IV 75 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
