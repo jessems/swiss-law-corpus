@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "842.6"
 title: "Gesetz betreffend individuelle Prämienverbilligung in der Krankenpflegeversicherung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/105304/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/105306/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20130"
 format: "pdf"
 ---
@@ -42,24 +42,26 @@ Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 2)
 
 1
-2. A. – 1. 4. 2007 – 1
+2. A. – 1. 1. 2008 – 3
 
 842.6
 2
 Der Ausgleichskasse des Kantons Zug wird die Durchführung der individuellen Prämienverbilligung übertragen.
 3
 Der Gemeinderat bezeichnet eine Stelle, welche unter Aufsicht und nach
-Weisungen der Ausgleichskasse alle jene Aufgaben wahrnimmt, die den Einwohnergemeinden in diesem Gesetz übertragen sind.
+Weisung der Ausgleichskasse alle jene Aufgaben wahrnimmt, die den Einwohnergemeinden in diesem Gesetz übertragen sind.1)
 
-§3
+§ 31)
 Verwaltungskosten
 1
-Die Gemeinden tragen für die Durchführung der individuellen Prämienverbilligung ihre Verwaltungskosten und nach Massgabe der eingegangenen
-Gesuche diejenigen der Ausgleichskasse.
+Der Kanton vergütet der Ausgleichskasse Zug den sachlichen und
+personellen Aufwand für den Vollzug der Prämienverbilligung sowie damit
+verbundene weitere Aufgaben.
 2
-Sie sind verpflichtet, gemäss Rechnungsstellung der Gesundheitsdirektion1) auch während des Betriebsjahres Teilzahlungen an die Ausgleichskasse
-zu leisten.
-
+Die Aufgaben werden in einer Leistungsvereinbarung zwischen dem Regierungsrat und der Ausgleichskasse Zug festgehalten. Die Entschädigung
+kann in Form einer leistungsabhängigen Pauschale erfolgen.
+3
+Die Kosten gemäss § 2 Abs. 3 tragen die Einwohnergemeinden.
 2. Abschnitt
 Prämienverbilligung
 § 42)
@@ -79,7 +81,7 @@ Massgebend sind die persönlichen und familiären Verhältnisse am
 1. Januar des Jahres, für welches Prämienverbilligung beansprucht wird.
 4
 Die Gesundheitsdirektion kann für die Durchführung der Prämienverbilligung bei Personen im Sinne von Art. 65a KVG Aufgaben an Dritte übertragen und die dafür notwendigen Vereinbarungen treffen.
-Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
+Fassung gemäss Finanz- und Aufgabenreform vom 30. Aug. 2007 (GS 29, 380); in Kraft am 1. Jan. 2008.
 Fassung gemäss Änderung vom 25. April 2002 (GS 27, 409); in Kraft am 1. Juni 2002.
 3)
 SR 832.10
@@ -132,7 +134,7 @@ SR 832.112.5
 2)
 
 3
-2. A. – 1. 4. 2007 – 1
+2. A. – 1. 1. 2008 – 3
 
 842.6
 § 6ter 1)
@@ -218,7 +220,7 @@ Fassung gemäss Änderung vom 30. Nov. 2006 (GS 29, 55); in Kraft am 1. Jan. 200
 BGS 632.1
 
 5
-2. A. – 1. 4. 2007 – 1
+2. A. – 1. 1. 2008 – 3
 
 842.6
 2
@@ -306,7 +308,7 @@ Die Versicherer bringen die Prämienbeiträge von den Prämien des laufenden Jah
 Die Versicherer weisen die Prämienverbilligung gegenüber den anspruchsberechtigten versicherten Personen im Einzelfall aus. Sie haben der
 Ausgleichskasse über die Verwendung der Prämienbeiträge Rechenschaft abzulegen. Diese kann besondere Kontrollen anordnen.
 7
-2. A. – 1. 4. 2007 – 1
+2. A. – 1. 1. 2008 – 3
 
 842.6
 § 17
@@ -369,4 +371,4 @@ GS 20, 125
 GS 15, 469; die Änderung ist mit dem StG vom 25. Mai 2000 obsolet.
 
 9
-2. A. – 1. 4. 2007 – 1
+2. A. – 1. 1. 2008 – 3
