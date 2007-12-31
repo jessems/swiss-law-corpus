@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "214.110"
 title: "Verordnung über die amtliche Vermessung im Kanton Schwyz"
 lang: "de"
-version: "1996-06-01"
-source: "https://www.lexfind.ch/tolv/85280/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/85281/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17304"
 format: "pdf-layout"
 ---
@@ -45,9 +45,9 @@ Personen-, Funktions- und Berufsbezeichnungen in dieser Verordnung beziehen sich
 
 <sup>4</sup> Der Verursacher trägt die Kosten der Rekonstruktion von Grenzzeichen. Er hat für die Kosten der Wiederherstellung von Vermessungszeichen aufzukommen, sofern er deren Gefährdung nicht rechtzeitig gemeldet hat.
 
-###### § 4 Arbeitsvergebung
+###### § 4[^5] Arbeitsvergebung
 
-<sup>1</sup> Arbeiten der Vermarkung, der Ersterhebung, Erneuerung und provisorischen Numerisierung werden vom zuständigen Gemeinwesen nach der Verordnung über die Vergebung von Arbeiten und Lieferungen an einen zur Ausführung berechtigten Unternehmer (Art. 45 VAV) vergeben.
+<sup>1</sup> Arbeiten der Vermarkung, Ersterhebung, Neuerhebung, Erneuerung, provisorischen Numerisierung und periodischen Nachführung sowie Arbeiten in hohem nationalen Interesse werden vom zuständigen Gemeinwesen nach den kantonalen Submissionsvorschriften an einen zur Ausführung berechtigten Unternehmer (Art. 45 VAV) vergeben. Vorbehalten bleibt die Gesetzgebung des Bundes.
 
 <sup>2</sup> Der Unternehmer hat sich über eine genügende Haftpflichtversicherung auszuweisen.
 
@@ -65,9 +65,9 @@ Das Gemeinwesen haftet nicht für Schäden, welche die Unternehmen Dritten bei d
 
 # II. Kantonale Aufsicht und Leitung
 
-###### § 7 Regierungsrat
+###### § 7[^6] Regierungsrat
 
-<sup>1</sup> Der Regierungsrat vereinbart nach Anhörung der Gemeinden mit dem Bund das langfristige Vermessungsprogramm.
+<sup>1</sup> Der Regierungsrat schliesst nach Anhörung der Gemeinden mit dem Bund die mehrjährige Programmvereinbarung der Vermessungsvorhaben ab.
 
 <sup>2</sup> Er genehmigt den Plan für das Grundbuch und die weiteren zum Zwecke der Grundbuchführung erstellten Auszüge aus dem Grunddatensatz.
 
@@ -75,23 +75,23 @@ Das Gemeinwesen haftet nicht für Schäden, welche die Unternehmen Dritten bei d
 
 <sup>4</sup> Er regelt die Verteilung der Gebühren und erlässt die erforderlichen weiteren Ausführungsvorschriften und stellt insbesondere die Koordination zwischen Nachführungsgeometer und Grundbuchamt sicher.
 
-###### § 8 Departement
+###### § 8[^7] Departement
 
 <sup>1</sup> Das zuständige Departement führt die Aufsicht über die amtliche Vermessung.
 
-<sup>2</sup> Es vereinbart nach Anhörung der Gemeinden mit dem Bund das Jahresprogramm der Vermessungsvorhaben gemäss Art. 3 VAV.
+<sup>2</sup> Es schliesst nach Anhörung der Gemeinden mit dem Bund die einjährige Programmvereinbarung der Vermessungsvorhaben ab.
 
-###### § 9 Amt
+###### § 9[^8] Dienststelle
 
-<sup>1</sup> Das zuständige Amt übt die Vermessungsaufsicht aus.
+<sup>1</sup> Die zuständige Dienststelle übt die Vermessungsaufsicht aus.
 
-<sup>2</sup> Es ist für die Ersterhebung, Erneuerung, provisorische Numerisierung und periodische Nachführung der in die Zuständigkeit des Kantons fallenden Informationsebenen besorgt.
+<sup>2</sup> Sie ist für die Ersterhebung, Neuerhebung, Erneuerung, provisorische Numerisierung, periodische Nachführung und besondere Arbeiten in hohem nationalen Interesse der in die Zuständigkeit des Kantons fallenden Informationsebenen besorgt.
 
-<sup>3</sup> Es überwacht die Einhaltung der Vermessungsprogramme.
+<sup>3</sup> Sie überwacht die Einhaltung der mehrjährigen und einjährigen Programmvereinbarungen.
 
-<sup>4</sup> Es kann technische Richtlinien erlassen.
+<sup>4</sup> Sie kann technische Richtlinien erlassen.
 
-<sup>5</sup> Es vermittelt den Verkehr mit den zuständigen Bundesstellen.
+<sup>5</sup> Sie vermittelt den Verkehr mit den zuständigen Bundesstellen.
 
 # III. Vermarkung
 
@@ -123,14 +123,16 @@ Das Gemeinwesen haftet nicht für Schäden, welche die Unternehmen Dritten bei d
 
 # IV. Ersterhebung, Erneuerung, provisorische Numerisierung und periodische Nachführung
 
-###### § 14 Zuständigkeit
+###### § 14[^9] Zuständigkeit
 
-<sup>1</sup> Die Ersterhebung, die Erneuerung, die provisorische Numerisierung und die periodische Nachführung obliegt:
+<sup>1</sup> Die Ersterhebung, die Neuerhebung und die Erneuerung obliegen:
 
 - a) den Gemeinden für die Informationsebene Liegenschaften sowie die Informationsebene Einzelobjekte und Linienelemente;
-- b) dem Kanton für alle andern Informationsebenen des bundesrechtlichen Grunddatensatzes.
+- b) dem Kanton für alle andern Informationsebenen des Datenmodells der amtlichen Vermessung.
 
 <sup>2</sup> Für Arbeiten im Zusammenhang mit Mehranforderungen ist das Gemeinwesen zuständig, das sie verlangt.
+
+<sup>3</sup> Die periodische Nachführung und die besonderen Arbeiten im hohen nationalen Interesse obliegen dem Kanton für alle Informationsebenen des Datenmodells der Amtlichen Vermessung.
 
 ###### § 15 Informationsebene Nomenklatur
 
@@ -138,13 +140,13 @@ Das Gemeinwesen haftet nicht für Schäden, welche die Unternehmen Dritten bei d
 
 <sup>2</sup> Sie überprüft die Richtigkeit der Ortsnamen und legt nach Rücksprache mit den Gemeinden ihre Schreibweise verbindlich fest.
 
-###### § 16 Kostentragung
+###### § 16[^10] Kostentragung
 
-<sup>1</sup> Das nach § 14 zuständige Gemeinwesen trägt die nach Abzug der Abgeltung des Bundes verbleibenden Restkosten der Ersterhebung, der Erneuerung, der provisorischen Numerisierung und der periodischen Nachführung. Absatz 3 und § 13 bleiben vorbehalten.
+<sup>1</sup> Das nach § 14 zuständige Gemeinwesen trägt die nach Abzug der Abgeltung des Bundes verbleibenden Restkosten der Ersterhebung, der Neuerhebung, der Erneuerung, der periodischen Nachführung und der besonderen Arbeiten im hohen nationalen Interesse. Absatz 3 und § 13 bleiben vorbehalten.
 
 <sup>2</sup> Interessierte Dritte können sich an den Kosten beteiligen. Die Einzelheiten der Beteiligung und die Rechte des Dritten werden vertraglich geregelt. Verträge, welche die Gemeinde abschliesst, bedürfen zu ihrer Gültigkeit der Genehmigung des zuständigen Amtes.
 
-<sup>3</sup> Die Grundeigentümer haben die Hälfte der Kosten, die der Gemeinde bei der Ersterhebung verbleiben, zu übernehmen. Die Kostentragung richtet sich im Einzelfall nach der Fläche und der raumplanerischen Überbaubarkeit der Liegenschaft.
+<sup>3</sup> Die Grundeigentümer haben die Hälfte der Kosten, die der Gemeinde bei der Ersterhebung und der Neuerhebung nach Abzug der Abgeltung des Bundes verbleiben, zu übernehmen. Die Kostentragung richtet sich im Einzelfall nach der Fläche und der raumplanerischen Überbaubarkeit der Liegenschaft.
 
 ###### § 17 Auflage- und Einspracheverfahren
 
@@ -156,15 +158,15 @@ Das Gemeinwesen haftet nicht für Schäden, welche die Unternehmen Dritten bei d
 
 <sup>4</sup> Gegen den Einspracheentscheid ist unabhängig vom Streitwert der Rekurs an das Kantonsgericht zulässig.
 
-###### § 18 Durchführungszeitpunkt
+###### § 18[^11] Durchführungszeitpunkt
 
-<sup>1</sup> Der Regierungsrat bestimmt im Rahmen der Vermessungsprogramme den Zeitpunkt der Durchführung der einzelnen Vermessungen.
+<sup>1</sup> Der Regierungsrat bestimmt im Rahmen der Programmvereinbarungen den Zeitpunkt der Durchführung der einzelnen Vermessungen.
 
 <sup>2</sup> Der Regierungsrat kann zu Lasten einer säumigen Gemeinde die Ersatzvornahme beschliessen.
 
-###### § 19 Vorzeitige Ausführung
+###### § 19[^12] Vorzeitige Ausführung
 
-<sup>1</sup> Der Regierungsrat kann die Durchführung von Vermessungen vor dem in den Vermessungsprogrammen vorgesehenen Zeitpunkt anordnen, wenn die Kosten aufgrund eines schriftlichen Vertrages mit dem zuständigen Gemeinwesen von einem Dritten vorgeschossen werden.
+<sup>1</sup> Der Regierungsrat kann die Durchführung von Vermessungen vor dem in den kantonalen Realisierungsprogrammen oder Programmvereinbarungen mit dem Bund vorgesehenen Zeitpunkt anordnen, wenn die Kosten auf Grund eines schriftlichen Vertrages mit dem zuständigen Gemeinwesen von einem Dritten oder dem Kanton vorgeschossen werden.
 
 <sup>2</sup> Die vorzeitige Ausführung von Arbeiten im Zuständigkeitsbereich der Gemeinden bedarf deren vorgängige Zustimmung.
 
@@ -223,15 +225,19 @@ Das Gemeinwesen haftet nicht für Schäden, welche die Unternehmen Dritten bei d
 
 ###### § 26 Gewerbliche Nutzung
 
-Das zuständige Amt bewilligt die gewerbliche Nutzung von Auszügen und Auswertungen der amtlichen Vermessung und erhebt die dafür nach Bundesrecht geschuldeten Gebühren (Verordnung über die gewerbliche Nutzung der Daten der amtlichen Vermessung[^5]).
+Das zuständige Amt bewilligt die gewerbliche Nutzung von Auszügen und Auswertungen der amtlichen Vermessung und erhebt die dafür nach Bundesrecht geschuldeten Gebühren (Verordnung über die gewerbliche Nutzung der Daten der amtlichen Vermessung[^13]).
 
 # Vll. Übergangs- und Schlussbestimmungen
 
-###### § 27 Provisorische Numerisierung
+###### § 27[^14] Provisorische Numerisierung
 
 <sup>1</sup> Die Gemeinden können provisorische Numerisierungen erwerben, die ohne Auftrag erstellt worden sind.
 
 <sup>2</sup> Der Regierungsrat genehmigt auf Antrag der Gemeinden provisorische Numerisierungen, wenn sie den Qualitätsanforderungen des Bundesrechts genügen.
+
+<sup>3</sup> Die Zuständigkeit für eine provisorische Numerisierung nach der Einführung des Neuen Finanzausgleiches liegt beim Auftraggeber. Der Regierungsrat genehmigt einen entsprechenden Antrag des Auftraggebers.
+
+<sup>4</sup> Die Kosten für eine provisorische Numerisierung nach der Einführung des Neuen Finanzausgleiches liegen beim Auftraggeber. Es werden keine Bundesanteile ausgerichtet.
 
 ###### § 28 Vermessungen nach alter Ordnung
 
@@ -249,17 +255,17 @@ Das zuständige Amt bewilligt die gewerbliche Nutzung von Auszügen und Auswertu
 
 <sup>1</sup> Gegen Kostenverfügungen nach dieser Verordnung kann innert 20 Tagen seit der Zustellung Beschwerde an den Regierungsrat erhoben werden.
 
-<sup>2</sup> Im übrigen finden die Verordnung über die Verwaltungsrechtspflege sowie auf das Verfahren gemäss § 17 Abs. 4 der vorliegenden Verordnung die Zivilprozessordnung Anwendung.
+<sup>2</sup> Im Übrigen finden die Verordnung über die Verwaltungsrechtspflege sowie auf das Verfahren gemäss § 17 Abs. 4 der vorliegenden Verordnung die Zivilprozessordnung Anwendung.
 
 ###### § 31 Änderung bisherigen Rechts
 
-Das Planungs- und Baugesetz vom 14. Mai 1987[^6] wird wie folgt geändert:
+Das Planungs- und Baugesetz vom 14. Mai 1987[^15] wird wie folgt geändert:
 
 § 17 Abs. 3 (neu) Im Zonenplan können auch Gebiete mit dauernden Bodenverschiebungen (Art. 660a ZGB) bezeichnet werden.
 
 ###### § 32 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung wird die Verordnung vom 13. Januar 1972 über die Vermarkung und Grundbuchvermessung im Kanton Schwyz[^7] aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung wird die Verordnung vom 13. Januar 1972 über die Vermarkung und Grundbuchvermessung im Kanton Schwyz[^16] aufgehoben.
 
 <sup>2</sup> Sie bleibt gültig für laufende Arbeiten nach § 28 Abs. 2.
 
@@ -269,13 +275,22 @@ Das Planungs- und Baugesetz vom 14. Mai 1987[^6] wird wie folgt geändert:
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^8]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^17]
 
-[^1]: Abl 1996 381.
+[^1]: GS 19-109 mit Änderung vom 28. März 2007 (Umsetzung NFA, GS 21-115b).
 [^2]: SR 210.
 [^3]: SR 211.432.2.
 [^4]: SR 211.432.21.
-[^5]: SR 510.622.2 (Seit 1. Oktober 1998: Verordnung über die Reproduktion von Daten der amtlichen Vermessung).
-[^6]: SRSZ 400.100.
-[^7]: GS 16-113.
-[^8]: Am 1. Juni 1996 in Kraft getreten (Abl 1996 730).
+[^5]: Abs. 1 in der Fassung vom 28. März 2007.
+[^6]: Abs. 1. in der Fassung vom 28. März 2007.
+[^7]: Abs. 2 in der Fassung vom 28. März 2007.
+[^8]: Fassung vom 28. März 2007.
+[^9]: Fassung vom 28. März 2007; Abs. 3 neu.
+[^10]: Abs. 1 und 3 in der Fassung vom 28. März 2007.
+[^11]: Abs. 1 in der Fassung vom 28. März 2007.
+[^12]: Abs. 1 in der Fassung vom 28. März 2007.
+[^13]: SR 510.622.2 (Seit 1. Oktober 1998: Verordnung über die Reproduktion von Daten der amtlichen Vermessung).
+[^14]: Abs. 3 und 4 neu eingefügt am 28. März 2007.
+[^15]: SRSZ 400.100.
+[^16]: GS 16-113.
+[^17]: In Kraft getreten am 1. Juni 1996 (Abl 1996 730); Änderung vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398).
