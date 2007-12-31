@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.410"
 title: "Personalverordnung"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/49873/rm"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/49881/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9422"
 format: "pdf"
 ---
@@ -809,8 +809,8 @@ lavur è finida, maximalmain dentant durant 24 mais.
 reducì il dretg sin il pajament tenor l'alinea 1 a 12 mais.
 3 Il dretg da las collavuraturas e dals collavuraturs sin il pajament dal salari sa drizza tenor las absenzas durant ils 365
 
-dis precedents e sto vegnir giuditgà mintga mais. Tar collavuraturas e tar collavuraturs cun in grad d'occupaziun variabel
-è decisiv il salari ch'è vegnì retratg ils dudesch mais avant l'impediment da lavurar.
+dis precedents e sto vegnir giuditgà mintga mais. Tar collavuraturas e tar collavuraturs cun in grad d'occupaziun
+variabel è decisiv il salari ch'è vegnì retratg ils dudesch mais avant l'impediment da lavurar.
 
 4 Las prestaziuns da l'assicuranza da diaria per persunas malsaunas vegnan pajadas al chantun, uscheditg ch'el paja il
 
@@ -887,18 +887,14 @@ Cassa da pensiun, repartiziun da las contribuziuns
 Las contribuziuns a la cassa da pensiun vegnan repartidas sco suonda tranter las collavuraturas ed ils collavuraturs e
 tranter il chantun:
 vegliadetgna tenor la
-LPP
-(um/dunna)
+LPP (um/dunna)
 
 contribuziun totala
 pertschient
 
 collavuraturas e
-collavuraturs
-pertschient
-
-chantun
-pertschient
+chantun pertschient
+collavuraturs pertschient
 
 18–24
 
@@ -986,8 +982,7 @@ n'ha betg in'assicuranza da pensiun u ha in'assicuranza da pensiun insuffizienta
 
 2 L'indemnisaziun da partenza vegn fixada sco suonda:
 
-onns da
-lavur
+onns da lavur
 
 vegliadetgna
 50
@@ -1502,7 +1497,6 @@ Congedi per onns da lavur
 
 onns da lavur entirs precedents tar il chantun. Il temp da scolaziun – sco emprendissadi, scolas dal sectur da la sanadad
 e praticums – na vegn betg mess a quint.
-
 2 Il congedi po vegnir repartì sin maximalmain tschintg onns.
 3 A persunas d'instrucziun po il congedi pajà vegnir concedì er en furma d'ina reducziun dal dumber da lecziuns
 
@@ -1608,8 +1602,8 @@ d)
 
 maximalmain dus dis en chaussas publicas cun resalva da l'artitgel 57 LP 16 e da l'artitgel 61. Il dretg dal congedi
 pajà per visitas e per citaziuns davant autoritads exista mo, sche questas visitas e sche questas citaziuns èn en
-
 l'interess public;
+
 e)
 
 maximalmain tschintg dis per la scolaziun da manadra u da manader da G+S, per la scolaziun tar las tiraduras
@@ -1706,7 +1700,6 @@ departament ed en cas da dispita la regenza.
 3 Per cooperar en ina procedura giudiziala sco partida, sco perditga ubain sco experta u sco expert basegni l'autorisaziun
 
 dal departament, sch'ina liberaziun dal secret d'uffizi è necessaria. L'obligaziun d'autorisaziun vala er suenter la finiziun
-
 da la relaziun da lavur.
 V.
 Art.
@@ -1930,8 +1923,8 @@ Disposiziuns finalas
 Disposiziuns transitoricas
 
 Per fixar la salarisaziun individuala per l'onn 2007 valan las disposiziuns da las disposiziuns executivas tar l'ordinaziun
-
 dal persunal ch'èn vegnidas abolidas tras questa ordinaziun, cunzunt ils artitgels 12 e 17.
+
 Art.
 
 70
@@ -1967,7 +1960,7 @@ DG 170.400
 
 6
 
-l'artitgel 16 alinea 2 entra en vigur il 1. da schaner 2008 – vesair A tar l'art. 70
+l'art. 16 al. 2 entra en vigur il 1. da schaner 2008 – vesair l'art. 70 al. 2
 
 7
 
@@ -1983,7 +1976,7 @@ DG 170.400
 
 10
 
-la terza frasa da l'artitgel 42 alinea 1 entra en vigur il 1. da schaner 2008 – vesair A tar l'art. 70
+la terza frasa da l'art. 42 al. 1 entra en vigur il 1. da schaner 2008 – vesair l'art. 70 al. 2
 
 11
 

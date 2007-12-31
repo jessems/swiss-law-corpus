@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.410"
 title: "Personalverordnung"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/49873/it"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/49881/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9422"
 format: "pdf"
 ---
@@ -720,7 +720,6 @@ se coniugati o aventi obblighi di mantenimento in base a norme legali o decision
 b)
 
 gli altri collaboratori il 60 percento
-
 dello stipendio intero compresi tutti gli assegni e le indennità.
 
 2 Dopo aver sentito l'UPO il servizio può autorizzare servizi militari volontari se non vi si oppongono motivi aziendali.
@@ -861,9 +860,8 @@ Cassa pensione, ripartizione dei contributi
 
 I contributi alla Cassa pensioni vengono ripartiti tra i collaboratori e il Cantone come segue:
 Età LPP
-(uomo/donna)
-
-Contributo totale
+Contributo
+(uomo/donna) totale
 percento
 
 Collaboratore
@@ -986,8 +984,6 @@ Età
 
 61
 
-62
-
 20
 
 2,0
@@ -1014,8 +1010,6 @@ Età
 
 7,5
 
-8,0
-
 21
 
 2,5
@@ -1039,8 +1033,6 @@ Età
 7,0
 
 7,5
-
-8,0
 
 8,0
 
@@ -1070,8 +1062,6 @@ Età
 
 8,0
 
-8,0
-
 23
 
 3,5
@@ -1091,8 +1081,6 @@ Età
 7,0
 
 7,5
-
-8,0
 
 8,0
 
@@ -1126,8 +1114,6 @@ Età
 
 8,0
 
-8,0
-
 25
 
 4,5
@@ -1143,8 +1129,6 @@ Età
 7,0
 
 7,5
-
-8,0
 
 8,0
 
@@ -1182,8 +1166,6 @@ Età
 
 8,0
 
-8,0
-
 27
 
 5,5
@@ -1195,8 +1177,6 @@ Età
 7,0
 
 7,5
-
-8,0
 
 8,0
 
@@ -1238,8 +1218,6 @@ Età
 
 8,0
 
-8,0
-
 29
 
 6,5
@@ -1247,8 +1225,6 @@ Età
 7,0
 
 7,5
-
-8,0
 
 8,0
 
@@ -1294,13 +1270,9 @@ Età
 
 8,0
 
-8,0
-
 31
 
 7,5
-
-8,0
 
 8,0
 
@@ -1350,8 +1322,6 @@ Età
 
 8,0
 
-8,0
-
 Indennità di partenza in stipendi mensili
 A partire da 33 anni di servizio o a partire dal compimento del 63° anno di età l'indennità di partenza ammonta a otto
 stipendi mensili.
@@ -1359,9 +1329,9 @@ stipendi mensili.
 
 variabile l'ammontare dello stipendio mensile viene calcolato in base allo stipendio medio degli ultimi due anni prima
 della partenza.
-4 Se il collaboratore dispone di un'assicurazione pensioni, ma il totale dei premi versati dal Cantone alla Cassa pensioni
+4 Se il collaboratore dispone di un'assicurazione pensioni, ma il totale dei premi versati dal Cantone alla Cassa
 
-è inferiore all'indennità di partenza secondo il capoverso 2, è dovuta la differenza.
+pensioni è inferiore all'indennità di partenza secondo il capoverso 2, è dovuta la differenza.
 5 Se un rapporto di lavoro viene sciolto a causa di un comportamento colpevole di un collaboratore, il diritto ai sensi del
 
 capoverso 2 viene dimezzato.
@@ -1420,6 +1390,7 @@ Riduzione delle vacanze in seguito ad assenza dal lavoro
 servizio civile complessivamente per più di otto settimane in un anno civile, le vacanze vengono ridotte di mezza giornata
 per ogni settimana di assenza che supera questo limite. Non rientrano in questa disposizione i congedi pagati durante la
 gravidanza e dopo il parto, nonché i congedi per convalescenza ai sensi dell'articolo 40.
+
 2 In caso di congedo non pagato, le vacanze devono essere ridotte secondo le stesse modalità di cui al capoverso 1 a
 
 partire dalla terza settimana di assenza dal lavoro. Se il Cantone ha interesse a concedere un congedo non pagato, la
@@ -1519,6 +1490,7 @@ Congedi non pagati
 
 giorni concessi deve essere notificato una volta all'anno all'UPO per la riduzione dello stipendio. Congedi non pagati più
 lunghi devono essere comunicati tempestivamente all'UPO prima di essere presi.
+
 2 In caso di congedi non pagati fino a dieci giorni lavorativi i contributi alla Cassa pensione vengono assunti dai
 
 collaboratori e dal Cantone. In caso di congedo che supera i dieci giorni lavorativi il beneficiario del congedo si assume
@@ -1732,7 +1704,7 @@ Art.
 Promozione e sviluppo del personale
 1. In generale
 
-1 Il Cantone sostiene e promuove la formazione e il perfezionamento professionale dei collaboratori e degli insegnanti.
+1 Il Cantone sostiene e promuove la formazione e il perfezionamento professionale dei collaboratori e degli apprendisti.
 2 I collaboratori si impegnano personalmente a perfezionarsi a livello professionale. Essi possono essere obbligati al
 
 perfezionamento professionale.
@@ -1773,22 +1745,23 @@ a)
 
 Grado d'interesse 1:
 
-formazione e perfezionamento professionale prevalentemente
-nell'interesse del Cantone;
+formazione e perfezionamento professionale
+prevalentemente nell'interesse del Cantone;
 
 b)
 
 Grado d'interesse 2:
 
-formazione e perfezionamento professionale nell'interesse sia
-del Cantone che del collaboratore;
+formazione e perfezionamento professionale
+nell'interesse sia del Cantone che del collaboratore;
 
 c)
 
 Grado d'interesse 3:
 
-formazione e perfezionamento professionale prevalentemente
-o esclusivamente nell'interesse del collaboratore.
+formazione e perfezionamento professionale
+prevalentemente o esclusivamente nell'interesse del
+collaboratore.
 
 4 L'assunzione delle spese viene di regola calcolata secondo lo schema seguente:
 
@@ -1813,7 +1786,7 @@ generali
 
 50 percento
 
---
+–
 
 Spese salariali
 
@@ -1821,7 +1794,7 @@ Spese salariali
 
 100 percento
 
---
+–
 
 5 D'intesa con l'UPO il servizio decide sull'ammontare della partecipazione alle spese.
 
@@ -1843,12 +1816,12 @@ rimborso si riduce di 1/24.
 2 Il periodo di due anni ai sensi del capoverso 2 può essere prolungato in casi di formazione o perfezionamento
 
 professionale che hanno provocato costi elevati oppure ridotto in casi eccezionali.
-
 4 Il Cantone può richiedere il rimborso di spese già pagate e non ancora risultate, se il collaboratore senza motivi
 
 plausibili non inizia la formazione o il perfezionamento professionale o lo interrompe o non si presenta all'esame. Lo
 stesso vale nel caso in cui il collaboratore non riesce a concludere una formazione o un perfezionamento professionale
 con un diploma formale, perché non sono stati intrapresi gli sforzi pretendibili.
+
 5 Se sussistono motivi plausibili e dopo aver sentito l'UPO il Dipartimento può rinunciare al rimborso.
 
 Art.
@@ -1928,7 +1901,7 @@ CSC 170.400
 
 6
 
-L'articolo 16 capoverso 2 entra in vigore il 1° gen. 2008; vedi nota all'art. 70
+L'art. 16 cpv. 2 entra in vigore il 1° gennaio 2008; vedi art. 70 cpv. 2
 
 7
 
@@ -1944,7 +1917,7 @@ CSC 180.400
 
 10
 
-L'articolo 42 capoverso 1 terza frase entra in vigore il 1° gen. 2008; vedi nota all'art. 70
+L'art. 42 cpv. 1 terza frase entra in vigore il 1° gennaio 2008; vedi art. 70 cpv. 2
 
 11
 
