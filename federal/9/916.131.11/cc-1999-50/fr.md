@@ -4,8 +4,8 @@ sr: "916.131.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/50"
 title: "Ordonnance du 7 décembre 1998 sur les mesures en faveur du marché des fruits et des légumes (Ordonnance sur les fruits et les légumes)"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/50/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-50-20060101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/50/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-50-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ et des légumes
 916.131.11
 
 (Ordonnance sur les fruits et les légumes)1
-du 7 décembre 1998 (Etat le 6 décembre 2005)
+du 7 décembre 1998 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 10, 177, al. 1, et 185, al. 3, de la loi du 29 avril 1998 sur l’agriculture
@@ -119,7 +119,7 @@ de poires à cidre.
 
 2
 
-Introduit par le ch. I de l'O du 23 nov. 2005 (RO 2005 5267).
+Introduit par le ch. I de l’O du 23 nov. 2005 (RO 2005 5267).
 
 916.131.11
 
@@ -191,7 +191,7 @@ Phrase introduite par le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1e
 (RO 2005 2539).
 Nouvelle teneur selon le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er août 2005
 (RO 2005 2539).
-Introduit par le ch. I de l'O du 23 nov. 2005 (RO 2005 5267).
+Introduit par le ch. I de l’O du 23 nov. 2005 (RO 2005 5267).
 
 3
 
@@ -515,12 +515,6 @@ Dispositions finales
 
 Art. 1617
 Art. 16a18
-
-Dispositions transitoires de la modification du 26 novembre 2003
-
-Les cultures fruitières mentionnées à l’art. 9b, al. 1, qui auront été arrachées entre la
-récolte 2003 et le dépôt de la requête pourront être prises en compte si les requêtes
-parviennent à l’office jusqu’au 30 avril 2004.
 Art. 17
 
 Entrée en vigueur
@@ -534,5 +528,6 @@ La présente ordonnance entre en vigueur le 1er janvier 1999.
 
 Abrogé par le ch. I de l’O du 26 nov. 2003, avec effet au 1er janv. 2004
 (RO 2003 4909).
-Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4909).
+Introduit par le ch. I de l’O du 26 nov. 2003 (RO 2003 4909). Abrogé par le ch. IV 66 de
+l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au
+1er janv. 2008 (RO 2007 4477).
