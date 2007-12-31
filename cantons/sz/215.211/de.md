@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "215.211"
 title: "Schürf- und Ausbeutungskonzession des Regierungsrates des Kantons Schwyz"
 lang: "de"
-version: "2003-10-28"
-source: "https://www.lexfind.ch/tolv/83241/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/83243/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16854"
 format: "pdf-layout"
 ---
@@ -63,9 +63,7 @@ Eine Übertragung der Schürfkonzession, inbegriffen die Übertragung auf die Au
 
 ###### 9. Erlöschen der Schürfkonzession
 
-Erlischt die Schürfkonzession, so tritt der Kanton unentgeltlich in alle Rechte des Konzessionärs ein. Er kann insbesondere über die Bohrlöcher und -stellen sowie über die Gesteinsproben verfügen. Alle geologischen und geophysikalischen Feldberichte sowie allfällige weitere Aufnahmen über ausgeführte Schürfarbeiten sind der Konkordatskommission unentgeltlich zur Verfügung zu stellen.
-
-Der Konzessionär ist verpflichtet, dem Kanton auf verlangen die Futterrohre, die im Bohrloch vorhanden sind, gegen eine angemessene Entschädigung zu überlassen. Dasselbe gilt sinngemäss für Anlagen in Schürfschächten und Stollen.
+Erlischt die Schürfkonzession, so tritt der Kanton unentgeltlich in alle Rechte des Konzessionärs ein. Er kann insbesondere über die Bohrlöcher und -stellen sowie über die Gesteinsproben verfügen. Alle geologischen und geophysikalischen Feldberichte sowie allfällige weitere Aufnahmen über ausgeführte Schürfarbeiten sind der Konkordatskommission unentgeltlich zur Verfügung zu stellen. Der Konzessionär ist verpflichtet, dem Kanton auf verlangen die Futterrohre, die im Bohrloch vorhanden sind, gegen eine angemessene Entschädigung zu überlassen. Dasselbe gilt sinngemäss für Anlagen in Schürfschächten und Stollen.
 
 Führt der Kanton die Schürfarbeiten weiter, so hat er dem Konzessionär gegenüber angemessen an die Lasten beizutragen, die letzterem für die vom Kanton in Anspruch genommene Schürfstelle aus Entschädigung an die Grundeigentümer erwachsen sind.
 
@@ -222,7 +220,9 @@ Der Konzessionär ist verpflichtet, auf das Ende jedes Kalendervierteljahres üb
 
 Wenn in einem Schürfschacht oder einer Schürfbohrung Öl, Gas, Asphalt, Steinsalz, Sole oder abnormale Druckverhältnisse beobachtet werden, ist die Konkordatskommission unverzüglich davon in Kenntnis zu setzen. Auch beim Auftreten von nur geringen Mengen der genannten Stoffe ist eine sorgfältige qualitative und quantitative Prüfung vorzunehmen.
 
-Der Konzessionär hat der Konkordatskommission auf das Ende jedes Kalendervierteljahres Bericht zu erstatten über die Zahl und die Nationalität der beschäftigten Angestellten und Arbeiter, die Menge und die Beschaffenheit des ausgebeuteten Erdöls, die Menge und die Beschaffenheit von allfälligen während des Betriebes zum Vorschein gekommenen anderen Bodenprodukten sowie über den Stand der Sicherungsarbeiten und über allfällige ausserordentliche Ereignisse. Im Falle der normalen Entwicklung der Ausbeutung kann die Konkordatskommission Vorschläge der Ausbeutungsgesellschaft zur Vereinfachung der Berichterstattung gutheissen.
+Der Konzessionär hat der Konkordatskommission auf das Ende jedes Kalendervierteljahres Bericht zu erstatten über die Zahl und die Nationalität der beschäftigten Angestellten und Arbeiter, die Menge und die Beschaffenheit des ausgebeuteten Erdöls, die Menge und die Beschaffenheit von allfälligen während des Betriebes zum Vorschein gekommenen anderen Bodenprodukten sowie über den Stand der Sicherungsarbeiten und über allfällige ausserordentliche Ereignisse.
+
+Im Falle der normalen Entwicklung der Ausbeutung kann die Konkordatskommission Vorschläge der Ausbeutungsgesellschaft zur Vereinfachung der Berichterstattung gutheissen.
 
 Über die wichtigeren wissenschaftlichen Feststellungen bei den Explorationsarbeiten ist der Konkordatskommission zu Handen der wissenschaftlichen Forschung periodisch Bericht zu erstatten.
 
@@ -246,7 +246,9 @@ Die Konkordatskommission ist befugt, weitergehende, zumutbare Vorschriften über
 
 ###### 31. Fündige Bohrungen
 
-Wenn eine Bohrung auf ausbeutbare Mengen von Erdöl stösst, so hat die Weiterführung der Bohrarbeiten so zu erfolgen, daß die möglichst verlustlose Ausbeutung der betreffenden Stoffe und die staatliche Kontrolle gewährleistet sind. Solevorkommen und Salzschichten sind nach der Fertigstellung des Bohrloches, auf Begehren der Konkordatskommission auch schon während der Ausführung der Bohrung, so abzuschliessen, dass gemeinschädliche Einwirkungen, namentlich infolge Eindringens von Salzwasser in andere Schichten sowie die Auslaugung von Steinsalzschichten, ausgeschlossen sind.
+Wenn eine Bohrung auf ausbeutbare Mengen von Erdöl stösst, so hat die Weiterführung der Bohrarbeiten so zu erfolgen, daß die möglichst verlustlose Ausbeutung der betreffenden Stoffe und die staatliche Kontrolle gewährleistet sind.
+
+Solevorkommen und Salzschichten sind nach der Fertigstellung des Bohrloches, auf Begehren der Konkordatskommission auch schon während der Ausführung der Bohrung, so abzuschliessen, dass gemeinschädliche Einwirkungen, namentlich infolge Eindringens von Salzwasser in andere Schichten sowie die Auslaugung von Steinsalzschichten, ausgeschlossen sind.
 
 ###### 32. Fundgegenstände
 
@@ -367,15 +369,16 @@ Sofern sich Streitigkeiten aus den Anordnungen der Konkordatskommission ergeben,
 
 ###### 46. Inkrafttreten
 
-Die Konzession tritt rückwirkend auf den 1. September 1962 in Kraft.[^9][^10]
+Die Konzession tritt rückwirkend auf den 1. September 1962 in Kraft.[^9][^10][^11]
 
-[^1]: GS 14-666 und Änderungen vom 23. Juni 1998 (GS 19-311) und vom 26. August 2003 (GS 21-51).
+[^1]: GS 14-666 und Änderungen vom 23. Juni 1998 (GS 19-311), vom 26. August 2003 (GS 21-51) und vom 14. August 2007 (GS 21-139).
 [^2]: GS 14-621.
 [^3]: Vergleiche GS 14-683.
-[^4]: Am 26. August 2003 bis am 31. Dezember 2008 verlängert.
+[^4]: Am 14. August 2007 bis am 31. Dezember 2013 verlängert.
 [^5]: Abs. 2 bis 4 am 23. Juni 1998 aufgehoben.
 [^6]: Ziff. 8 in der Fassung vom 23. Juni 1998.
 [^7]: Abs. 1 und 2 am 23. Juni 1998 aufgehoben.
 [^8]: Ziffer 2 in der Fassung vom 26. August 2003.
 [^9]: Änderung vom 23. Juni 1998 ist am 23. Juni 1998 durch Zustimmung der anderen Kantone: Zürich am 27. Mai 1998, St. Gallen am 21. April 1998, Aargau am 6. Juli 1998, Thurgau am 16. Juni 1998, Appenzell Ausserrhoden am 5. Mai 1998, Appenzell Innerrhoden am 9. Juni 1998, Zug am 31. März 1998 und Schaffhausen am 23. Juni 1998, in Rechtskraft erwachsen (Abl 1998 1434).
 [^10]: Änderung vom 26. August 2003 ist am 28. Oktober 2003 durch Zustimmung der anderen Kantone: Zürich am 10. September 2003, St. Gallen am 12. August 2003, Aargau am 27. August 2003, Thurgau am 28. Oktober 2003, Appenzell Ausserrhoden am 19. August 2003, Appenzell Innerrhoden am 23. September 2003, Zug am 12. August 2003, Glarus am 9. September 2003 und Schaffhausen am 26. August 2003, in Rechtskraft erwachsen (Abl 2005 2074).
+[^11]: Gemäss Mitteilung der Konkordatskommission vom 18. Januar 2008 haben ausser Aargau alle Konkordatskantone der Konzessionsverlängerung bis Ende 2007 zugestimmt. Somit ist die Änderung per 1. Januar 2008 in Rechtskraft erwachsen. Aargau ist nicht mehr Konkordatskanton.
