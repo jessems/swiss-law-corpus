@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.21"
 title: "Beschluss über die Einreihung der Funktionen des Staatspersonals"
 lang: "fr"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/20961/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/20964/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
 format: "pdf"
 ---
@@ -142,6 +142,7 @@ Gendarmerie
 Sûreté
 Services généraux
 Prisons
+
 3
 
 Personnel de l'Etat, classification des fonctions – A
@@ -332,6 +333,7 @@ Service archéologique
 Service cantonal des contributions
 Service de l’informatique et des télécommunications
 Université
+
 ———————
 
 Classification des fonctions du personnel de l’Etat de
@@ -683,6 +685,7 @@ Personnel de l'Etat, classification des fonctions – A
 310
 330
 2 20
+050
 
 Fonctions :
 
@@ -703,15 +706,14 @@ Préposé/e à l’Office des poursuites
 Greffier/ière adjoint/e au Tribunal
 d’arrondissement
 Greffier/ière adjoint/e au Tribunal
-cantonal ou au Tribunal administratif
+cantonal
 Greffier/ière à la Chambre pénale des
 mineurs
 Greffier/ière-chef au Tribunal
 d’arrondissement
-Greffier/ière-chef au Tribunal cantonal ou
-au Tribunal administratif
+Greffier/ière-chef au Tribunal cantonal
 Greffier/ière-rapporteur au Tribunal
-administratif
+cantonal
 Juge de paix permanent/e
 Substitut du procureur général
 Juge d’instruction
@@ -720,6 +722,7 @@ mineurs
 Président/e du Tribunal d’arrondissement
 ...
 Gendarmerie
+Policier/ière
 
 10–12
 14
@@ -751,13 +754,16 @@ c
 33
 33
 
+14–16
+
+m
+
 10
 
 122.72.21
 
 Personnel de l'Etat, classification des fonctions – A
 
-050
 070
 090
 210
@@ -787,12 +793,12 @@ Personnel de l'Etat, classification des fonctions – A
 210
 230
 290
+410
 
 Fonctions :
 
 CL
 
-Policier/ière
 Agent/e spécialisé/e
 Chef/fe de poste
 Chef/fe de groupe
@@ -822,8 +828,8 @@ Agent/e spécialisé/e
 Chef/fe de groupe
 Sous-officier/ière spécialisé/e
 Chef/fe de section adjoint/e
+Chef/fe de section
 
-14–16
 16–18
 15–18
 16–18
@@ -854,14 +860,13 @@ m
 
 m
 
-m
-
 06–10
 08–12
 16–18
 16–18
 18–20
 19
+20–21
 
 11
 
@@ -869,7 +874,6 @@ m
 
 Personnel de l'Etat, classification des fonctions – A
 
-410
 430
 470
 490
@@ -902,7 +906,6 @@ Fonctions :
 
 CL
 
-Chef/fe de section
 Officier/ière spécialisé/e
 Chef/fe de secteur
 Chef/fe des services généraux adjoint/e
@@ -933,8 +936,8 @@ Maître/sse professionnel/elle
 Ecoles professionnelles (EPAI, EPAC,
 EM)
 Constructeur/trice en électronique et
+mécanique EM
 
-20–21
 22–24
 22–24
 25
@@ -983,42 +986,22 @@ Personnel de l'Etat, classification des fonctions – A
 
 Fonctions :
 
+CL
+
 070
 090
 3 40
-010
-030
-070
-3 45
-040
-060
 
-080
-090
-3 47
-080
-120
-160
-3 50
-090
-110
-3 60
-010
-020
-030
-050
-070
-
-mécanique EM
 Doyen/ne EP
 Doyen/ne EM
 Haute Ecole fribourgeoise de technique et
 de gestion (HEF-TG)
 
-CL
-
-26
-26
+010
+030
+070
+3 45
+040
 
 Collaborateur/trice technique EIA
 17–20
@@ -1057,20 +1040,38 @@ Collaborateur/trice pédagogique
 19–25 m
 Conseiller/ère pédagogique
 21
-Logopédiste
-20
-Psychologue scolaire
-21
+…
+…
 Conseiller/ère en orientation scolaire et
-21 m
+22 m
+professionnelle
+
+060
+
+080
+090
+3 47
+080
+120
+160
+3 50
+090
+110
+3 60
+010
+020
+030
+050
+070
+
+26
+26
 
 13
 
 122.72.21
 
 Personnel de l'Etat, classification des fonctions – A
-
-Fonctions :
 
 090
 110
@@ -1098,8 +1099,12 @@ Fonctions :
 010
 030
 050
+070
 
-professionnelle
+Fonctions :
+
+CL
+
 Administrateur/trice d’école
 Inspecteur/trice d’écoles
 Directeur/trice école du CO
@@ -1130,8 +1135,7 @@ Manuel
 Ouvrier/ière
 Ouvrier/ière spécialisé/e
 Ouvrier/ière qualifié/e
-
-CL
+Contremaître
 
 19–24
 21–28
@@ -1161,6 +1165,7 @@ m
 04–06
 06–08
 08–12
+13–15
 
 c
 
@@ -1170,7 +1175,6 @@ c
 
 Personnel de l'Etat, classification des fonctions – A
 
-070
 090
 4 15
 010
@@ -1200,12 +1204,12 @@ Personnel de l'Etat, classification des fonctions – A
 030
 4 40
 010
+020
 
 Fonctions :
 
 CL
 
-Contremaître
 Chef d’atelier
 Magasiniers
 Responsable de matériel
@@ -1235,8 +1239,8 @@ Fouilleur/euse
 Restaurateur/trice SAEF
 Surveillance
 Garde-faune
+Coordinateur/trice de région
 
-13–15
 13–15
 07–09
 07–09
@@ -1274,6 +1278,7 @@ m
 m
 
 12–14
+14–16
 
 m
 
@@ -1283,7 +1288,6 @@ m
 
 Personnel de l'Etat, classification des fonctions – A
 
-020
 030
 050
 4 45
@@ -1311,12 +1315,12 @@ Personnel de l'Etat, classification des fonctions – A
 5 10
 010
 030
+050
 
 Fonctions :
 
 CL
 
-Coordinateur/trice de région
 Surveillant/e de musée
 Surveillant/e-chef de musée
 Forêts
@@ -1347,8 +1351,8 @@ Technique et scientifique
 Domaine général technique et scientifique
 Employé/e technique
 Employé/e technique qualifié/e
+Dessinateur/trice
 
-14–16
 07–10
 12
 05–08
@@ -1377,6 +1381,7 @@ DI–06
 
 06–08
 08–12
+08–12
 
 16
 
@@ -1384,7 +1389,6 @@ DI–06
 
 Personnel de l'Etat, classification des fonctions – A
 
-050
 070
 090
 110
@@ -1411,12 +1415,12 @@ Personnel de l'Etat, classification des fonctions – A
 020
 030
 050
+5 30
 
 Fonctions :
 
 CL
 
-Dessinateur/trice
 Préparateur/trice
 Assistant/e technique
 Collaborateur/trice technique
@@ -1447,8 +1451,8 @@ Technicien/ne de fouille
 Technicien/ne de fouille spécialisé/e
 Assistant/e scientifique SAEF
 Chef de secteur SAEF
+Forêts
 
-08–12
 08–13
 10–14
 10–14
@@ -1489,9 +1493,6 @@ m
 
 Personnel de l'Etat, classification des fonctions – A
 
-Fonctions :
-
-5 30
 010
 030
 5 35
@@ -1521,8 +1522,12 @@ Fonctions :
 130
 150
 170
+190
 
-Forêts
+Fonctions :
+
+CL
+
 Forestier/ière
 Ingénieur/e forestier/ière d’arrondissement
 Laboratoire
@@ -1553,8 +1558,7 @@ Technicien/ienne infocentre
 Préparateur/trice-dispatcher
 Programmeur/euse
 Programmeur/euse système
-
-CL
+Analyste-programmeur/euse
 
 15–16
 28
@@ -1585,13 +1589,15 @@ m
 18
 15–18
 18–20
+18–23
+
+c
 18
 
 122.72.21
 
 Personnel de l'Etat, classification des fonctions – A
 
-190
 210
 230
 250
@@ -1621,12 +1627,12 @@ Personnel de l'Etat, classification des fonctions – A
 170
 190
 210
+230
 
 Fonctions :
 
 CL
 
-Analyste-programmeur/euse
 Chef programmeur/euse
 Instructeur/trice informatique
 Ingénieur système
@@ -1657,8 +1663,8 @@ Chef d’exploitation IAG
 Technicien/ienne IAG
 Collaborateur/trice technique supérieur/e
 IAG
+Ingénieur ETS, IAG
 
-18–23
 20
 21–23
 23–25
@@ -1666,8 +1672,6 @@ IAG
 23–25
 24
 24
-
-c
 
 25
 25–27
@@ -1688,14 +1692,13 @@ m
 17–21
 10–12
 15–18
-
+18–22
 19
 
 122.72.21
 
 Personnel de l'Etat, classification des fonctions – A
 
-230
 250
 270
 290
@@ -1723,12 +1726,12 @@ Personnel de l'Etat, classification des fonctions – A
 160
 170
 190
+210
 
 Fonctions :
 
 CL
 
-Ingénieur ETS, IAG
 Collaborateur/trice scientifique IAG
 EPF/universitaire
 Adjoint/e du chef de station IAG
@@ -1758,8 +1761,8 @@ Assistant/e social/e diplômé/e B
 Assistant/e social/e diplômé/e A
 ...
 Logopédiste
+Psychomotricien/ne
 
-18–22
 25–26
 28
 29
@@ -1784,17 +1787,16 @@ Logopédiste
 13
 16–18
 18–20
-
-m
-m
-
+20
 20
 
+m
+m
+m
+m
+m
 c
-
-m
-m
-m
+c
 
 20
 
@@ -1802,7 +1804,6 @@ m
 
 Personnel de l'Etat, classification des fonctions – A
 
-210
 230
 250
 270
@@ -1831,12 +1832,12 @@ Personnel de l'Etat, classification des fonctions – A
 060
 070
 090
+110
 
 Fonctions :
 
 CL
 
-Psychomotricien/ne
 Psychologue
 Psychologue spécialisé/e
 Médecin permanent
@@ -1871,14 +1872,13 @@ communautaire
 Infirmier/ière assistant/e CC CRS
 Infirmier/ière assistant/e CC CRS
 spécialisé/e
+Homme sage-femme/sage-femme
 
-20
 21–22
 24
 27–31
 30–33
 
-c
 m
 m
 
@@ -1902,10 +1902,15 @@ m
 8
 08
 10–12
+
+m
+
 10
 10
 
 m
+
+17
 
 m
 
@@ -1915,7 +1920,6 @@ m
 
 Personnel de l'Etat, classification des fonctions – A
 
-110
 130
 150
 170
@@ -1941,12 +1945,12 @@ Personnel de l'Etat, classification des fonctions – A
 170
 180
 190
+210
 
 Fonctions :
 
 CL
 
-Homme sage-femme/sage-femme
 Infirmier/ière diplômé/e I
 Infirmier/ière
 Infirmier/ière spécialisé/e
@@ -1978,14 +1982,13 @@ Assistant/e médical/e
 Laborantin/e médical/e
 Technicien/ne en analyses biomédicales
 Masseur/euse
+Diététicien/ne
 
-17
 12–14
 17
 18
 17
 
-m
 m
 m
 m
@@ -2022,6 +2025,9 @@ m
 13–14
 15–16
 12
+15
+
+m
 
 m
 
@@ -2033,7 +2039,6 @@ m
 
 Personnel de l'Etat, classification des fonctions – A
 
-210
 230
 250
 260
@@ -2054,7 +2059,6 @@ Fonctions :
 
 CL
 
-Diététicien/ne
 Ergothérapeute
 Physiothérapeute
 Technicien/ne en salle d’opération
@@ -2062,7 +2066,7 @@ Technicien/ne en radiologie
 Adjoint/e du/de la chef/fe d’un secteur
 médico-technique
 Chef/fe d’un secteur médico-technique
-Psychologue
+…
 Personnel d’exploitation et d’intendance
 Vendeur/euse
 Postier/ière
@@ -2072,19 +2076,19 @@ Intendante
 Chef d’exploitation
 Sous-directeur/trice technique
 
-15
 17
 17
 15
 17–18
 17–18
-18–20
-21–22
 
 m
 m
+
+18–20
+
 m
-m
+
 m
 m
 
