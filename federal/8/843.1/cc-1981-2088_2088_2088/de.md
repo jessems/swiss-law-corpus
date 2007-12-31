@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1981/2088_2088_2088"
 title: "Verordnung vom 30. November 1981 zum Wohnbau- und Eigentumsförderungsgesetz (VWEG)"
 short: "VWEG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/2088_2088_2088/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1981-2088_2088_2088-20070101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/2088_2088_2088/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1981-2088_2088_2088-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Wohnbau- und Eigentumsförderungsgesetz
 843.1
 
 (VWEG)1
-vom 30. November 1981 (Stand am 5. Dezember 2006)
+vom 30. November 1981 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 67 des Wohnbau- und Eigentumsförderungsgesetzes vom
@@ -82,8 +82,7 @@ Art. 1b6
 Landwirtschaftliche Grundstücke
 
 Die Kantone können die Fälligkeit von Beiträgen für nicht überbaute Grundstücke,
-die zu einem landwirtschaftlichen Heimwesen gehören und landwirtschaftlich
-bewirtschaftet werden, für eine bestimmte Zeit aufschieben.
+die zu einem landwirtschaftlichen Heimwesen gehören und landwirtschaftlich bewirtschaftet werden, für eine bestimmte Zeit aufschieben.
 
 2. Kapitel:7 Erschliessungshilfe
 Art. 28
@@ -101,8 +100,7 @@ Empfänger der Hilfe
 schaften sowie rechtlich selbständige Unternehmen, die aufgrund öffentlichrechtlicher Verpflichtungen Land für den Wohnungsbau erschliessen.
 2 Die Hilfe kann Trägern und Organisationen des Wohnungsbaus gewährt werden,
 
-wenn sie aufgrund öffentlich-rechtlicher Vorschriften oder mit Zustimmung der
-zuständigen Behörden vertraglich Erschliessungspflichten übernommen haben.
+wenn sie aufgrund öffentlich-rechtlicher Vorschriften oder mit Zustimmung der zuständigen Behörden vertraglich Erschliessungspflichten übernommen haben.
 Art. 410
 
 In Betracht fallende Anlagen
@@ -118,17 +116,17 @@ Strassen, Wege und Nebenanlagen;
 
 b.
 
-Versorgungsanlagen, insbesondere Leitungen und dazugehörige Nebenanlagen für Energie- (Elektrizität, Gas usw.) und Wasserversorgung sowie
-Abwasserbeseitigung.
+Versorgungsanlagen, insbesondere Leitungen und dazugehörige Nebenanlagen für Energie- (Elektrizität, Gas usw.) und Wasserversorgung sowie Abwasserbeseitigung.
 
 Art. 4a11
 
 Zinszuschüsse und Tilgung der verbürgten Darlehen
 
-1 Nach Genehmigung der Schlussabrechnung leistet der Bund einen einmaligen Zin-
+1 Nach
 
-szuschuss. Dieser beträgt bei einer Verzinsung des Darlehens mit 5 Prozent 12,5
-Prozent der Schlussabrechnungssumme über die beitragsberechtigten Erschliessungsanlagen. Bei Veränderung des Zinssatzes um je 0,5 Prozent wird der Zuschuss
+Genehmigung der Schlussabrechnung leistet der Bund einen einmaligen
+Zinszuschuss. Dieser beträgt bei einer Verzinsung des Darlehens mit 5 Prozent
+12,5 Prozent der Schlussabrechnungssumme über die beitragsberechtigten Erschliessungsanlagen. Bei Veränderung des Zinssatzes um je 0,5 Prozent wird der Zuschuss
 prozentual angepasst.
 
 6
@@ -216,10 +214,9 @@ Koordination
 der Universitäten, Hochschulen und höheren technischen Lehranstalten sowie der
 Bauwirtschaft sind, soweit sie die Wohnungsmarkt-, Baumarkt- und Bauforschung
 betreffen, durch das Bundesamt zu koordinieren.
-2 Das
+2 Das Bundesamt kann die Koordination und Zentralisierung einer öffentlich zu-
 
-Bundesamt kann die Koordination und Zentralisierung einer öffentlich
-zugänglichen Dokumentation auf den Gebieten der Wohnungsmarkt-, der Baumarktund der Bauforschung fördern.
+gänglichen Dokumentation auf den Gebieten der Wohnungsmarkt-, der Baumarktund der Bauforschung fördern.
 Art. 9
 
 Forschungsprogramm
@@ -378,13 +375,12 @@ Art. 1819
 
 Handänderung
 
-1 Die
+1 Die Handänderung einer mit Bundeshilfe finanzierten Wohnung ist nur mit Ge-
 
-Handänderung einer mit Bundeshilfe finanzierten Wohnung ist nur mit
-Genehmigung des Bundesamtes zulässig. Die Genehmigung ist zu erteilen, wenn
-sich der neue Eigentümer vertraglich verpflichtet, in den öffentlich-rechtlichen
-Vertrag nach dem Gesetz einzutreten, die Schuldverpflichtung für die aufgelaufenen
-Grundverbilligungsvorschüsse zu übernehmen sowie den Mietzins- und Finanzierungsplan einzuhalten. Die Genehmigungspflicht sowie die Übernahme der Schuldverpflichtung können im Grundbuch angemerkt werden.
+nehmigung des Bundesamtes zulässig. Die Genehmigung ist zu erteilen, wenn sich
+der neue Eigentümer vertraglich verpflichtet, in den öffentlich-rechtlichen Vertrag
+nach dem Gesetz einzutreten, die Schuldverpflichtung für die aufgelaufenen Grundverbilligungsvorschüsse zu übernehmen sowie den Mietzins- und Finanzierungsplan
+einzuhalten. Die Genehmigungspflicht sowie die Übernahme der Schuldverpflichtung können im Grundbuch angemerkt werden.
 
 18
 19
@@ -469,8 +465,7 @@ SR 221.213.11
 
 Wohnverhältnisse
 
-rien nach Artikel 269a Buchstaben b, d, e und f des Obligationenrechts24 als
-anwendbar erklären.
+rien nach Artikel 269a Buchstaben b, d, e und f des Obligationenrechts24 als anwendbar erklären.
 Art. 19c25
 
 Kostengrenzen bei Erneuerung
@@ -672,10 +667,7 @@ Umfang der Zusatzverbilligungen I und II
 
 bei der Zusatzverbilligung I und 1,2 Prozent der Anlagekosten pro Jahr bei der
 Zusatzverbilligung II.
-2 Die Zusatzverbilligung I wird in der Regel während 15 Jahren ab Beginn der
 
-Bundeshilfe ausgerichtet. Die Dauer der Ausrichtung der Zusatzverbilligung I kann
-um maximal sechs Jahre verlängert werden.34
 33
 
 10
@@ -687,14 +679,17 @@ Wohnbau- und Eigentumsförderungsgesetz – V
 
 843.1
 
+2 Die Zusatzverbilligung I wird in der Regel während 15 Jahren ab Beginn der
+
+Bundeshilfe ausgerichtet. Die Dauer der Ausrichtung der Zusatzverbilligung I kann
+um maximal sechs Jahre verlängert werden.34
 3 Die Zusatzverbilligung II wird in der Regel während der ganzen Laufzeit der Bun-
 
 deshilfe von 25 Jahren ausgerichtet.35
 4 Die Zusatzverbilligung I kann während elf Jahren und die Zusatzverbilligung II
 
 während 25 Jahren bis höchstens um 0,6 Prozent der Anlagekosten pro Jahr erhöht
-werden, sofern der Kanton oder die Gemeinde einen mindestens gleich hohen
-Zuschuss ausrichtet oder einen gleichwertigen Beitrag leistet.36
+werden, sofern der Kanton oder die Gemeinde einen mindestens gleich hohen Zuschuss ausrichtet oder einen gleichwertigen Beitrag leistet.36
 5 Anstelle des Kantons oder der Gemeinde können auch andere öffentlich-rechtliche
 
 Körperschaften, Stiftungen und gemeinnützige Organisationen Zuschüsse ausrichten
@@ -724,14 +719,6 @@ die Wohnung höchstens zwei Zimmer mehr als Bewohner aufweisen.
 3 Bei Wohnungen, die höchstens drei Zimmer aufweisen, bestehen keine Belegungs-
 
 vorschriften.
-Art. 2840
-
-Einkommensgrenzen
-
-1 Die Zusatzverbilligungen werden für Wohnungen gewährt, deren Bewohner insge-
-
-samt ein steuerbares Einkommen nach dem Bundesgesetz vom 14. Dezember 199041
-über die direkte Bundessteuer haben, das 50 000 Franken nicht übersteigt.42
 
 34
 35
@@ -739,9 +726,6 @@ samt ein steuerbares Einkommen nach dem Bundesgesetz vom 14. Dezember 199041
 37
 38
 39
-40
-41
-42
 
 Eingefügt durch Ziff. I der V vom 22. Dez. 1986 (AS 1987 88). Fassung gemäss Ziff. I
 der V vom 12. März 2004 (AS 2004 1597).
@@ -753,17 +737,20 @@ Eingefügt durch Ziff. I der V vom 22. Dez. 1986 (AS 1987 88). Fassung gemäss Z
 der V vom 25. März 1998, in Kraft seit 1. Juli 1998 (AS 1998 1420).
 Eingefügt durch Ziff. I der V vom 25. März 1998 (AS 1998 1420). Fassung gemäss Ziff. I
 der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2924).
-Fassung gemäss Ziff. I der V vom 21. Nov. 1990 (AS 1990 1851).
-SR 642.11
-Fassung gemäss Ziff. I der V vom 25. März 1998, in Kraft seit 1. Juli 1998
-(AS 1998 1420).
 
 11
 
 843.1
+Art. 2840
 
 Wohnverhältnisse
 
+Einkommensgrenzen
+
+1 Die Zusatzverbilligungen werden für Wohnungen gewährt, deren Bewohner insge-
+
+samt ein steuerbares Einkommen nach dem Bundesgesetz vom 14. Dezember 199041
+über die direkte Bundessteuer haben, das 50 000 Franken nicht übersteigt.42
 2 Der massgebende Betrag wird aufgrund einer Bescheinigung der Steuerbehörde
 
 festgestellt, die der Empfänger der Zusatzverbilligung beibringen muss. Hat sich das
@@ -797,13 +784,10 @@ Vermögensgrenzen
 
 samt ein Vermögen haben, das abzüglich ausgewiesener Schulden 144 000 Franken
 nicht übersteigt.49
-2 Für jedes minderjährige oder sich in Ausbildung befindende Kind, für dessen
 
-Unterhalt die Familie oder eine alleinstehende Person aufkommt, erhöht sich die
-Grenze um 16 900 Franken.50
-2bis Bei Mietern in bestehenden Mietverhältnissen erhöht sich die massgebende
-Vermögensgrenze um 10 Prozent.51
-
+40
+41
+42
 43
 44
 45
@@ -811,11 +795,13 @@ Vermögensgrenze um 10 Prozent.51
 47
 48
 49
-50
-51
 
 12
 
+Fassung gemäss Ziff. I der V vom 21. Nov. 1990 (AS 1990 1851).
+SR 642.11
+Fassung gemäss Ziff. I der V vom 25. März 1998, in Kraft seit 1. Juli 1998
+(AS 1998 1420).
 Fassung gemäss Ziff. I der V vom 25. März 1998, in Kraft seit 1. Juli 1998
 (AS 1998 1420).
 Eingefügt durch Ziff. I der V vom 22. Nov. 2000 (AS 2000 2924). Fassung gemäss Ziff. I
@@ -827,14 +813,17 @@ Fassung gemäss Ziff. I der V vom 12. März 2004 (AS 2004 1597).
 Fassung gemäss Ziff. I der V vom 21. Nov. 1990 (AS 1990 1851).
 Fassung gemäss Ziff. I der V vom 25. März 1998, in Kraft seit 1. Juli 1998
 (AS 1998 1420).
-Fassung gemäss Ziff. I der V vom 25. März 1998, in Kraft seit 1. Juli 1998
-(AS 1998 1420).
-Eingefügt durch Ziff. I der V vom 12. März 2004 (AS 2004 1597).
 
 Wohnbau- und Eigentumsförderungsgesetz – V
 
 843.1
 
+2 Für jedes minderjährige oder sich in Ausbildung befindende Kind, für dessen
+
+Unterhalt die Familie oder eine alleinstehende Person aufkommt, erhöht sich die
+Grenze um 16 900 Franken.50
+2bis Bei Mietern in bestehenden Mietverhältnissen erhöht sich die massgebende
+Vermögensgrenze um 10 Prozent.51
 3 Betagten, Invaliden und Pflegebedürftigen wird 1/10 des die Grenze übersteigenden
 Vermögens als Einkommen angerechnet.52
 4 Das Departement passt die Vermögensgrenze und den Zuschlag für Kinder in glei-
@@ -863,13 +852,9 @@ Dritter und auf baulich geeignete Wohnungen angewiesen sind.
 
 ten, Invaliden oder Pflegebedürftigen in einem gemeinsamen Haushalt oder in einer
 von diesen zur Verfügung gestellten Wohnung leben.
-5 Personen stehen in Ausbildung, wenn sie nachweisbar eine Berufslehre absolvie-
 
-ren, eine Fortbildungsschule, höhere Schule, Universität oder Hochschule besuchen
-und wenn sie oder ihre Eltern die Ausbildungskosten nicht allein aufbringen können.
-6 Den Kindern gleichgestellt ist, mit Ausnahme des Ehegatten, jede andere Person,
-für deren Unterhalt die Familie oder der Alleinstehende aufkommt.58
-
+50
+51
 52
 53
 54
@@ -878,8 +863,9 @@ für deren Unterhalt die Familie oder der Alleinstehende aufkommt.58
 
 57
 
-58
-
+Fassung gemäss Ziff. I der V vom 25. März 1998, in Kraft seit 1. Juli 1998
+(AS 1998 1420).
+Eingefügt durch Ziff. I der V vom 12. März 2004 (AS 2004 1597).
 Fassung gemäss Ziff. I der V vom 25. März 1998, in Kraft seit 1. Juli 1998
 (AS 1998 1420). Siehe auch die SchlB dieser Änd. am Ende des vorliegenden Textes.
 Fassung gemäss Ziff. I der V vom 12. März 2004 (AS 2004 1597).
@@ -895,13 +881,19 @@ die Krankenversicherung (SR 832.10) und für die Unfallversicherung das BG vom
 1982 1676 Anhang Ziff. 5 2184 Art. 116, 1990 1882 Anhang Ziff. 9,
 1991 362 Ziff. II 414. AS 1993 3043 Anhang Ziff. 1]. Siehe heute das BG vom
 19. Juni 1992 (SR 833.1).
-Eingefügt durch Ziff. I der V vom 22. Dez. 1986 (AS 1987 88).
 
 13
 
 843.1
 
 Wohnverhältnisse
+
+5 Personen stehen in Ausbildung, wenn sie nachweisbar eine Berufslehre absolvie-
+
+ren, eine Fortbildungsschule, höhere Schule, Universität oder Hochschule besuchen
+und wenn sie oder ihre Eltern die Ausbildungskosten nicht allein aufbringen können.
+6 Den Kindern gleichgestellt ist, mit Ausnahme des Ehegatten, jede andere Person,
+für deren Unterhalt die Familie oder der Alleinstehende aufkommt.58
 
 Art. 3159
 
@@ -910,11 +902,9 @@ Art. 3159
 1 Die Empfänger einer Zusatzverbilligung müssen nach jeder neuen Veranlagung für
 
 die direkte Bundessteuer dafür sorgen, dass die Steuerverwaltung die neuen Einkommens- und Vermögensverhältnisse der zuständigen kantonalen Amtsstelle mitteilt.
-2 Das
+2 Das Bundesamt überprüft unter Mithilfe der Kantone und Gemeinden die An-
 
-Bundesamt überprüft unter Mithilfe der Kantone und Gemeinden die
-Anspruchsberechtigung. ...60.61
-
+spruchsberechtigung. …60.61
 Art. 31a62
 
 Auszahlung der Zusatzverbilligungen
@@ -951,7 +941,7 @@ oder Auszubildenden mit mindestens drei Personen erhalten die Zusatzverbilligung
 wenn das durchschnittliche Einkommen und Vermögen der Bewohner die zulässigen
 Grenzen nach den Artikeln 28 Absätze 1, 3 und 3bis sowie 29 Absätze 1, 2 und 2bis
 nicht übersteigt.
-
+58
 59
 60
 61
@@ -961,6 +951,7 @@ nicht übersteigt.
 
 14
 
+Eingefügt durch Ziff. I der V vom 22. Dez. 1986 (AS 1987 88).
 Fassung gemäss Ziff. I der V vom 22. Dez. 1986 (AS 1987 88).
 Zweiter Satz aufgehoben durch Ziff. I der V vom 25. März 1998 (AS 1998 1420).
 Fassung gemäss Ziff. I der V vom 21. Nov. 1990 (AS 1990 1851).
@@ -1016,9 +1007,8 @@ Art. 38
 Bewilligung der freihändigen Veräusserung bzw.
 der Zweckentfremdung
 
-Die Veräusserung oder die Verwendung zu andern als zu Wohnzwecken ist zu
-bewilligen, wenn der Eigentümer die Bundesbürgschaft abgelöst oder das verbürgte
-Darlehen und allfällige Vorschüsse des Bundes samt Zinsen zurückbezahlt hat. Allfällige Zuschüsse des Bundes sind nur so weit zurückzuzahlen, als der Veräusse65
+Die Veräusserung oder die Verwendung zu andern als zu Wohnzwecken ist zu bewilligen, wenn der Eigentümer die Bundesbürgschaft abgelöst oder das verbürgte
+Darlehen und allfällige Vorschüsse des Bundes samt Zinsen zurückbezahlt hat. All65
 66
 
 Fassung gemäss Ziff. I der V vom 25. März 1998, in Kraft seit 1. Juli 1998
@@ -1035,7 +1025,7 @@ in Kraft getreten (SR 0.142.112.681).
 
 Wohnverhältnisse
 
-rungspreis nach Abzug von Gebühren, Handänderungskosten und geschuldeten
+fällige Zuschüsse des Bundes sind nur so weit zurückzuzahlen, als der Veräusserungspreis nach Abzug von Gebühren, Handänderungskosten und geschuldeten
 Bundesvorschüssen über dem ursprünglichen Kaufpreis liegt oder die um den Mehrwert des Eigenkapitals nach Artikel 67 erhöhten Anlagekosten übersteigt.
 Art. 39
 
@@ -1048,9 +1038,7 @@ Geschwister, der vorübergehende Nichtgebrauch und der vorsorgliche Erwerb einer
 Alterswohnung.
 2 Eine Vermietung kann auch bewilligt werden, wenn das Wohnobjekt aufgrund von
 
-finanziellen, beruflichen oder persönlichen Veränderungen nicht mehr selber
-bewohnt werden kann, eine Veräusserung jedoch nicht oder nur mit erheblichem
-Verlust für den Eigentümer möglich ist.67
+finanziellen, beruflichen oder persönlichen Veränderungen nicht mehr selber bewohnt werden kann, eine Veräusserung jedoch nicht oder nur mit erheblichem Verlust für den Eigentümer möglich ist.67
 Art. 40
 
 Umwandlung von Miet- in Eigentumswohnungen
@@ -1207,9 +1195,7 @@ aus den Kosten für Vorbereitungsarbeiten, Gebäude, Umgebungs- und Erschliessun
 2 Das Departement legt die zulässigen oberen Kostengrenzen fest. Dabei werden die
 
 besonderen Anforderungen an Alters- und Invalidenwohnungen sowie an Wohnungs- und Hauseigentum berücksichtigt.
-3 Die Kostengrenzen können im Einzelfall durch das Bundesamt, für ganze Landes-
 
-gegenden durch das Departement herab- oder heraufgesetzt werden, wenn besondere
 74
 75
 
@@ -1223,6 +1209,9 @@ Wohnbau- und Eigentumsförderungsgesetz – V
 
 843.1
 
+3 Die Kostengrenzen können im Einzelfall durch das Bundesamt, für ganze Landes-
+
+gegenden durch das Departement herab- oder heraufgesetzt werden, wenn besondere
 Verhältnisse dies rechtfertigen. Dies gilt namentlich in städtischen Agglomerationen,
 sofern die Kosten unter Berücksichtigung aller Umstände angemessen sind und bei
 normaler Lastenrechnung noch tragbare Mietzinse bzw. Kaufpreise ergeben.
@@ -1296,12 +1285,10 @@ Art. 55
 
 Gemeinnützigkeit
 
-1 Als
+1 Als gemeinnützig gilt eine Tätigkeit, die den Anforderungen von Artikel 6 Ab-
 
-gemeinnützig gilt eine Tätigkeit, die den Anforderungen von Artikel 6
-Absatz 1 Buchstabe a des Bundesgesetzes vom 27. Juni 197380 über die Stempelabgaben entspricht, und den Bedarf an Wohnungen decken soll, die preisgünstig
-sind und den Wohnbedürfnissen Rechnung tragen.
-
+satz 1 Buchstabe a des Bundesgesetzes vom 27. Juni 197380 über die Stempelabgaben entspricht, und den Bedarf an Wohnungen decken soll, die preisgünstig sind und
+den Wohnbedürfnissen Rechnung tragen.
 2 Der Grundsatz der Gemeinnützigkeit ist in den Statuten der Träger und Organisa-
 
 tionen zu verankern.
@@ -1372,6 +1359,23 @@ Wohnungen gewähren.
 3 Die Darlehen sind längstens innerhalb von 30 Jahren zurückzuzahlen und zum Satz
 
 der zweiten Hypotheken zu verzinsen.
+Art. 59a84
+
+Revisionspflicht
+
+1 Die Revisionspflicht richtet sich nach dem Obligationenrecht (OR)85.
+2 Die Dachorganisationen und die Emissionszentralen müssen in jedem Fall eine
+
+ordentliche Revision nach Artikel 727 OR vornehmen lassen.
+3 Das Bundesamt verlangt eine eingeschränkte Revision von Organisationen des
+
+gemeinnützigen Wohnungsbaus, die im Rahmen von Artikel 727a OR auf eine
+Revision verzichtet haben. Die Revision ist durch eine unabhängige Person mit einer
+Zulassung durch die Eidgenössische Revisionsaufsichtsbehörde durchzuführen.
+4 Verfügt eine Organisation nach Absatz 3 über höchstens 30 mit Bundeshilfe geför-
+
+derte Wohnungen, so kann das Bundesamt eine prüferische Durchsicht der Jahresrechnung nach den Vorgaben des Bundesamtes gestatten, wenn die prüfende Person
+die nötige Sachkunde hat.
 Art. 60
 
 Zwecksicherung
@@ -1381,17 +1385,33 @@ Zwecksicherung
 Jahresrechnung und Revisionsbericht der Dachorganisationen
 oder Träger und Organisationen des gemeinnützigen Wohnungsbaus mit überregionaler Bedeutung sind dem Bundesamt vorzulegen.
 
-2 Bei
+82
+83
+84
+85
 
-Bundeshilfe an Dachorganisationen oder Träger und Organisationen des
-gemeinnützigen Wohnungsbaus mit überregionaler Bedeutung haben diese dafür zu
+Fassung gemäss Ziff. I der V vom 22. Dez. 1986 (AS 1987 88).
+Eingefügt durch Ziff. I der V vom 25. März 1998, in Kraft seit 1. Juli 1998
+(AS 1998 1420).
+Eingefügt durch Ziff. I der V vom 28. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 7129).
+SR 220
+
+21
+
+843.1
+
+Wohnverhältnisse
+
+2 Bei Bundeshilfe an Dachorganisationen oder Träger und Organisationen des ge-
+
+meinnützigen Wohnungsbaus mit überregionaler Bedeutung haben diese dafür zu
 sorgen, dass die Statuten der ihnen angeschlossenen Träger und Organisationen den
 Vorschriften dieser Verordnung entsprechen.
-
 3 Der Bund kann an die Gewährung von Darlehen und Bürgschaft zur Zwecksiche-
 
 rung im Einzelfall besondere Bedingungen und Auflagen knüpfen.
-Art. 60a84
+Art. 60a86
 
 Mietzinsausgleich bei Erwerb oder Erneuerung
 
@@ -1399,22 +1419,6 @@ Wird der Erwerb oder die Erneuerung eines Mehrfamilienhauses unter Ausrichtung
 von Grundverbilligung mit Bundeshilfe unterstützt, kann das Bundesamt dem Vermieter auf Gesuch hin bewilligen, die Mietzinse der einzelnen Wohnungen nach
 Erwerb oder Erneuerung untereinander auszugleichen. Dadurch darf auf die ganze
 Liegenschaft bezogen kein Mehrertrag resultieren.
-
-82
-83
-84
-
-Fassung gemäss Ziff. I der V vom 22. Dez. 1986 (AS 1987 88).
-Eingefügt durch Ziff. I der V vom 25. März 1998, in Kraft seit 1. Juli 1998
-(AS 1998 1420).
-Eingefügt durch Ziff. I der V vom 25. März 1998, in Kraft seit 1. Juli 1998
-(AS 1998 1420).
-
-21
-
-843.1
-
-Wohnverhältnisse
 
 4. Titel: Gemeinsame Bestimmungen
 Art. 61
@@ -1428,8 +1432,8 @@ Mietzinskategorien ein Bedarf besteht und eine Baubewilligung erteilt wird. Vora
 kann vom Gesuchsteller entsprechende Nachweise verlangen.
 3 In Bergregionen sind die Entwicklungskonzepte im Sinne des Bundesgesetzes vom
 
-28. Juni 197485 über Investitionshilfe für Berggebiete zu berücksichtigen.
-Art. 6286
+28. Juni 197487 über Investitionshilfe für Berggebiete zu berücksichtigen.
+Art. 6288
 
 Prioritäten
 
@@ -1437,6 +1441,13 @@ Prioritäten
 
 die finanziellen Mittel nicht aus, so werden zunächst und unter sich
 gleichrangig gefördert:
+
+86
+87
+88
+
+22
+
 a.
 
 Träger und Organisationen des gemeinnützigen Wohnungsbaus;
@@ -1453,7 +1464,17 @@ d.
 
 die Erneuerung bestehender Wohnungen;
 
+Eingefügt durch Ziff. I der V vom 25. März 1998, in Kraft seit 1. Juli 1998
+(AS 1998 1420).
+[AS 1975 392, 1980 1798, 1985 387, 1991 857 Anhang Ziff. 24, 1992 288 Anhang
+Ziff. 43. AS 1997 2995 Art. 25]. Siehe heute das BG vom 21. März 1997 (SR 901.1).
+Fassung gemäss Ziff. I der V vom 22. Dez. 1986 (AS 1987 88).
+
+Wohnbau- und Eigentumsförderungsgesetz – V
+
 e.
+
+843.1
 
 Bauvorhaben, für die der Bund im Rahmen des Gesetzes Vorleistungen erbracht hat.
 
@@ -1466,34 +1487,16 @@ Art der Bundesbürgschaft
 
 1 Die Bürgschaft des Bundes erfolgt in der Form der einfachen Bürgschaft nach
 
-Artikel 495 des Obligationenrechts87.
+Artikel 495 des Obligationenrechts89.
 2 Die Bundesbürgschaft kann als Rückbürgschaft ausgestaltet werden.
 
 Art. 64
 
 Kreditgeber
 
-Kreditgeber sind die dem Bankengesetz vom 8. November 193488 unterstellten
+Kreditgeber sind die dem Bankengesetz vom 8. November 193490 unterstellten
 Institute sowie allfällige weitere geeignete Geldgeber wie Versicherungsgesellschaften und Pensionskassen.
-
-85
-86
-87
-88
-
-22
-
-[AS 1975 392, 1980 1798, 1985 387, 1991 857 Anhang Ziff. 24, 1992 288 Anhang
-Ziff. 43. AS 1997 2995 Art. 25]. Siehe heute das BG vom 21. März 1997 (SR 901.1).
-Fassung gemäss Ziff. I der V vom 22. Dez. 1986 (AS 1987 88).
-SR 220
-SR 952.0
-
-Wohnbau- und Eigentumsförderungsgesetz – V
-
 Art. 65
-
-843.1
 
 Berechnung der Kosten
 
@@ -1527,7 +1530,18 @@ Mehrwert des Eigenkapitals
 Der Mehrwert des Eigenkapitals nach den Artikeln 24 Absatz 3, 41 und 50 Absatz 2
 des Gesetzes setzt sich zusammen aus den indexierten Werten des investierten
 Eigenkapitals und den wertvermehrenden Aufwendungen. Massgebend ist der Landesindex der Konsumentenpreise.
+89
+90
+
+SR 220
+SR 952.0
+
+23
+
+843.1
 Art. 68
+
+Wohnverhältnisse
 
 Kontrolle
 
@@ -1540,21 +1554,15 @@ Art. 69
 Die zusätzlichen Mittel nach Artikel 64 Absatz 2 des Gesetzes sind auf ein Sperrkonto einzuzahlen, über das nur mit Zustimmung des Bundesamtes verfügt werden
 kann.
 
-23
-
-843.1
-
-Wohnverhältnisse
-
 6. Titel: Verfahren
-Art. 7089
+Art. 7091
 
 Vorabklärung bei Erschliessungs- und Wohnbauvorhaben
 
 Vor der Verwirklichung von Erschliessungs- und Wohnbauvorhaben kann das Bundesamt auf Gesuch hin abklären, ob grundsätzlich Bundeshilfe in Betracht kommt.
 Art. 71
 
-Zusicherung und Ablehnung90
+Zusicherung und Ablehnung92
 
 1 Das Bundesamt sichert die Bundeshilfe dem Gesuchsteller schriftlich zu.
 2 Binnen eines Monats seit der Eröffnung hat der Gesuchsteller mitzuteilen, ob er die
@@ -1565,7 +1573,7 @@ an die Zusicherung geknüpften Bedingungen annimmt. Im übrigen finden die Artik
 ren.
 4 Das Bundesamt weist Gesuche um Bundeshilfe, die es aufgrund der Prioritäten-
 
-ordnung nicht innert einer angemessenen Frist berücksichtigen kann, mit einer Verfügung ab.91
+ordnung nicht innert einer angemessenen Frist berücksichtigen kann, mit einer Verfügung ab.93
 Art. 72
 
 Beginn und Weiterführung der Arbeiten
@@ -1578,37 +1586,35 @@ erteilt wurde. Vorbehalten bleibt der Erwerb einer Wohnung, die sich im Bau befi
 
 Auftrages oder des Arbeitsprogramms notwendig sind, nicht als vorzeitiger Beginn
 der Arbeiten.
-3 Bundeshilfe wird in der Regel nur gewährt, wenn die Arbeiten innerhalb von sechs
 
-Monaten seit der Zusicherung begonnen und möglichst ohne Unterbrechung weitergeführt werden.
-4 Die Zusicherung von Bundeshilfe fällt dahin, wenn die Bedingungen über den
-
-Beginn und die ununterbrochene Weiterführung der Arbeiten nicht eingehalten werden. Fristverlängerungen sind nur ausnahmsweise zu bewilligen.
-Art. 72a92
-
-Grundbucheintrag
-
-Wird die Bundeshilfe für den Erwerb einer Wohnung beantragt, so darf der Eintrag
-ins Grundbuch erst erfolgen, wenn das Bundesamt die Bundeshilfe zugesichert oder
-schriftlich eine Bewilligung zum vorzeitigen Grundbucheintrag erteilt hat.
-89
-90
 91
 92
+93
 
 24
 
 Fassung gemäss Ziff. I der V vom 22. Dez. 1986 (AS 1987 88).
 Fassung gemäss Ziff. I der V vom 22. Dez. 1986 (AS 1987 88).
 Eingefügt durch Ziff. I der V vom 22. Dez. 1986 (AS 1987 88).
-Eingefügt durch Ziff. I der V vom 25. März 1998, in Kraft seit 1. Juli 1998
-(AS 1998 1420).
 
 Wohnbau- und Eigentumsförderungsgesetz – V
 
-Art. 73
-
 843.1
+
+3 Bundeshilfe wird in der Regel nur gewährt, wenn die Arbeiten innerhalb von sechs
+
+Monaten seit der Zusicherung begonnen und möglichst ohne Unterbrechung weitergeführt werden.
+4 Die Zusicherung von Bundeshilfe fällt dahin, wenn die Bedingungen über den
+
+Beginn und die ununterbrochene Weiterführung der Arbeiten nicht eingehalten werden. Fristverlängerungen sind nur ausnahmsweise zu bewilligen.
+Art. 72a94
+
+Grundbucheintrag
+
+Wird die Bundeshilfe für den Erwerb einer Wohnung beantragt, so darf der Eintrag
+ins Grundbuch erst erfolgen, wenn das Bundesamt die Bundeshilfe zugesichert oder
+schriftlich eine Bewilligung zum vorzeitigen Grundbucheintrag erteilt hat.
+Art. 73
 
 Änderung der Projekte und ausgeführten Bauten
 
@@ -1632,14 +1638,25 @@ Abrechnung bei mehreren selbständigen Bauten
 Bezieht sich die Bundeshilfe auf mehrere selbständige Bauten, so kann über jeden
 Wohnbau getrennt abgerechnet werden, auch wenn er im Grundbuch nicht als selbständige Liegenschaft eingetragen ist. Wird gesamthaft abgerechnet, ist der Abrechnung eine Liste beizufügen, in der die Abrechnungsergebnisse für jeden einzelnen
 Wohnbau getrennt angegeben sind.
-Art. 75a93
+
+94
+
+Eingefügt durch Ziff. I der V vom 25. März 1998, in Kraft seit 1. Juli 1998
+(AS 1998 1420).
+
+25
+
+843.1
+Art. 75a95
+
+Wohnverhältnisse
 
 Rechtsschutz
 
 Der Rechtsschutz bei Streitigkeiten über öffentlichrechtliche Verträge im Sinne der
 Artikel 56 Absatz 2 und 57 Absatz 3 des Gesetzes richtet sich nach den allgemeinen
 Bestimmungen über die Bundesrechtspflege.
-Art. 75b94
+Art. 75b96
 
 Datenschutz
 
@@ -1649,9 +1666,31 @@ Datenschutz
 für den Vollzug des Gesetzes notwendig ist oder statistischen Erhebungen dient.
 Persönliche Daten dürfen nicht weitergegeben werden.
 
-93
+7. Titel: Schlussbestimmungen
+Art. 76
 
-94
+Aufhebung bisherigen Rechts
+
+Die Verordnung vom 20. August 197597 zum Wohnbau- und Eigentumsförderungsgesetz wird aufgehoben.
+Art. 7798
+Art. 78
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 1982 in Kraft.
+
+Schlussbestimmung der Änderung vom 25. März 199899
+Die neuen Artikel 27b und 29 Absatz 3 gelten für Zusicherungen von Bundeshilfe,
+welche nach Inkrafttreten dieser Änderung verfügt werden.
+
+95
+
+96
+97
+98
+99
+
+26
 
 Eingefügt durch Anhang Ziff. 22 der V vom 3. Febr. 1993 über Vorinstanzen des
 Bundesgerichts und des Eidgenössischen Versicherungsgerichts [AS 1993 901]. Fassung
@@ -1660,36 +1699,6 @@ Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege,
 in Kraft seit 1. Jan. 2007 (AS 2006 4705).
 Eingefügt durch Ziff. I der V vom 25. März 1998, in Kraft seit 1. Juli 1998
 (AS 1998 1420).
-
-25
-
-843.1
-
-Wohnverhältnisse
-
-7. Titel: Schlussbestimmungen
-Art. 76
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 20. August 197595 zum Wohnbau- und Eigentumsförderungsgesetz wird aufgehoben.
-Art. 7796
-Art. 78
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Januar 1982 in Kraft.
-
-Schlussbestimmung der Änderung vom 25. März 199897
-Die neuen Artikel 27b und 29 Absatz 3 gelten für Zusicherungen von Bundeshilfe,
-welche nach Inkrafttreten dieser Änderung verfügt werden.
-
-95
-96
-97
-
-26
-
 [AS 1975 1507, 1978 181]
 Aufgehoben durch Ziff. I der V vom 21. Nov. 1990 (AS 1990 1851).
 AS 1998 1420
