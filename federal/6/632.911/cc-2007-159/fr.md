@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Ordonnance du 16 mars 2007 fixant les droits de douane préférentiels en faveur des pays en développement (Ordonnance sur les préférences tarifaires)"
 lang: "fr"
-version: "2007-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20070801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20070801-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ en faveur des pays en développement
 632.911
 
 (Ordonnance sur les préférences tarifaires)
-du 16 mars 2007 (Etat le 1er août 2007)
+du 16 mars 2007 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 1, al. 1, de la loi du 9 octobre 1981 sur les préférences tarifaires1,
@@ -45,33 +45,19 @@ duits originaires de pays en développement.
 2 Ils ne sont octroyés que sur présentation des preuves de l’origine conformément
 
 aux dispositions de l’ordonnance du 17 avril 1996 relative aux règles d’origine3.
-Art. 4
+Art. 44
 
 Contingents tarifaires
 
-1 L’importation des produits suivants originaires de pays en développement est, dans
+1 Les marchandises dont le volume d’importation annuel à des conditions préféren-
 
-le cadre du contingent tarifaire énuméré ci-dessous et de la condition y relative,
-exempte de droits de douane:
-Numéro du tarif4
+tielles est limité (contingents tarifaires) sont indiquées à l’annexe 2a.
+2 En cas de pénurie sur le marché intérieur, le Département fédéral de l’économie
 
-Désignation de la
-marchandise
+(DFE) peut relever temporairement le contingent tarifaire pour les produits du numéro du tarif 1701.1100, après avoir consulté les milieux concernés.
+3 Le DFE peut baisser et relever le contingent tarifaire pour les produits du numéro
 
-Quantités par an en
-tonnes (masse nette)
-
-Restriction
-
-1701.1100
-
-Sucre brut de canne
-
-7000
-
-uniquement pour l’alimentation
-humaine, non destiné au raffinage
-
+du tarif 1701.9999, après avoir consulté les milieux concernés, si les prix intérieurs
 RO 2007 875
 1
 RS 632.91
@@ -80,7 +66,7 @@ RS 632.10
 3
 RS 946.39
 4
-RS 632.10 annexe
+Nouvelle teneur selon le ch. I de l'O du 7 déc. 2007 (RO 2007 7053).
 
 1
 
@@ -88,23 +74,19 @@ RS 632.10 annexe
 
 Régime tarifaire en faveur des pays en voie de développement
 
-2 En cas de pénurie sur le marché intérieur, le Département fédéral de l’économie
-
-(DFE) peut relever temporairement le contingent de sucre brut de canne après avoir
-consulté les milieux concernés.
-3 La déclaration en douane des marchandises importées dans les limites des contin-
+du sucre ne correspondent pas aux prix de marché pratiqués dans l’Union européenne.
+4 La déclaration en douane des marchandises importées dans les limites des contin-
 
 gents tarifaires doit se faire de manière électronique.
-4 Les parts du contingent tarifaire visé à l’al. 1 sont attribuées selon l’ordre de récep-
+5 Les parts des contingents tarifaires visés à l’al. 1 sont attribuées selon l’ordre de
 
-tion des déclarations en douane.
-5 Le jour où le contingent tarifaire arrive à épuisement, le solde est réparti pro-
+réception des déclarations en douane.
+6 Le jour où le contingent tarifaire respectif arrive à épuisement, le solde est réparti
 
-portionnellement entre les requérants dont les demandes sont arrivées le jour en
+proportionnellement entre les requérants dont les demandes sont arrivées le jour en
 question.
-6 L’Administration fédérale des douanes publie périodiquement l’état d’épuisement
+7 L’Administration fédérale des douanes publie périodiquement, par voie électronique, l’état d’épuisement des contingents tarifaires.
 
-du contingent tarifaire de manière électronique.
 Art. 5
 
 Exception des produits compétitifs à l’échelle internationale
@@ -325,7 +307,7 @@ X
 
 X
 
-Mise à jour selon le ch. I de l'O du 4 juillet 2007 (RO 2007 3529).
+Mise à jour selon le ch. I de l’O du 4 juillet 2007 (RO 2007 3529).
 Les droits de douane préférentiels des numéros 0901.1200/2200 (café) du tarif des
 douanes suisses ne sont pas applicables aux marchandises originaires de ce pays.
 Les droits de douane préférentiels de la position 1701 du tarif des douanes suisses
@@ -782,12 +764,12 @@ X
 
 Régime tarifaire en faveur des pays en voie de développement
 
-Annexe 2
+Annexe 212
 (art. 4)
 
 Liste des préférences pour les marchandises en provenance
 de pays en développement
-N° du tarif12
+N° du tarif13
 
 0101. 1011
 9091
@@ -802,7 +784,7 @@ N° du tarif12
 Taux préférentiel
 applicable
 
-taux normal moins
+taux normal moins(Fr./100kg brut)
 
 Fr./pièce
 
@@ -813,10 +795,9 @@ exempt
 exempt
 
 12
+13
 
 10
-
-RS 632.10 annexe
 
 10.00
 33.00
@@ -854,7 +835,6 @@ Fr./100 kg brut
 0206. 1011, 1021
 1091
 2110, 2210
-2910
 
 10.00
 
@@ -889,14 +869,23 @@ exempt
 9.00
 9.00
 40.00
-40.00
+
+Mise à jour selon le ch. II al. 1 de l'O du 7 déc. 2007 (RO 2007 7053).
+RS 632.10 annexe
 
 632.911
 
 Ordonnance sur les préférences tarifaires
 
+N° du tarif13
+
+Taux préférentiel
+applicable
+
+2910
 N° du tarif
 
+40.00
 Taux préférentiel
 applicable
 
@@ -945,16 +934,13 @@ exempt
 3010, 4910
 5910, 6910
 0402. 2111
-9110
-0403. 1010/1020
-9031, 9041
-
-13
 14
 15
 16
 
-taux normal moins
+taux normal moins(Fr./100kg brut)
+
+taux normal moins(Fr./100kg brut)
 
 10.00
 30.00
@@ -979,33 +965,29 @@ exempt
 
 30.00
 15.00
-13
-
-75.00
-75.00
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
 14
+
+75.00
+75.00
+
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
 15
-15
+16
+16
 
 25.00
-5.00
-exempt + em16
-exempt + em
 
 0208.9090: cuisses de grenouilles = taux normal moins fr. 15.00; autres = exempt
 ex 0305.2000: de poissons de mer, d’anguilles et de saumons = exempt
 ex 0305.3010, 4910, 5910, 6910: d’anguilles et de saumons = exempt
-élément mobile
 
 11
 
@@ -1018,6 +1000,9 @@ Régime tarifaire en faveur des pays en voie de développement
 Taux préférentiel
 applicable
 
+9110
+0403. 1010/1020
+9031, 9041
 9049, 9061
 9072/9079
 0405. 2011, 2091
@@ -1058,18 +1043,17 @@ applicable
 1030/1031
 1040/1041
 1050/1051
-1060/1061
-1070/1071
-1080
-9010/9011
-
 17
 18
+19
 
 12
 
-taux normal moins
+taux normal moins(Fr./100kg brut)
 
+5.00
+exempt + em17
+exempt + em
 exempt + em
 exempt + em
 exempt + em
@@ -1081,9 +1065,9 @@ exempt + em
 3.00
 16.00
 8.00
-17
+18
 
-16
+17
 
 exempt
 exempt
@@ -1091,7 +1075,7 @@ exempt
 exempt
 exempt
 exempt
-18
+19
 
 17.00
 20.00
@@ -1117,11 +1101,8 @@ exempt
 exempt
 exempt
 exempt
-exempt
-exempt
-exempt
-5.00
 
+élément mobile
 0409.0000: miel d’acacias = taux normal moins fr. 30.00; autres, en pots de céramique
 jusqu’à 1 kg = fr. 19.00; autres = fr. 38.00
 0602.9091: plantes d’ornement = fr. 2.00; autres = fr. 15.00
@@ -1135,6 +1116,10 @@ N° du tarif
 Taux préférentiel
 applicable
 
+1060/1061
+1070/1071
+1080
+9010/9011
 9020/9021
 9090
 0704. 1010/1011
@@ -1184,69 +1169,64 @@ applicable
 9010
 9080
 9081
-9090
-0709. 2090
-3010
-3011
 
-5.00
-exempt
-exempt
-exempt
-5.00
-exempt
-exempt
-exempt
-exempt
-exempt
-5.00
-5.00
-5.00
-5.00
-5.00
-3.50
-3.50
-5.00
-5.00
-5.00
-5.00
-5.00
-5.00
-5.00
-3.50
-2.00
-2.00
-2.00
-2.00
-3.50
-5.00
-5.00
-5.00
-5.00
-5.00
-5.00
-5.00
-exempt
-5.00
-exempt
-5.00
-exempt
-exempt
-exempt
-exempt
-exempt
-5.00
-exempt
-exempt
-5.00
+taux normal moins(Fr./100kg brut)
 
-taux normal moins
+exempt
+exempt
+exempt
+5.00
+5.00
+exempt
+exempt
+exempt
+5.00
+exempt
+exempt
+exempt
+exempt
+exempt
+5.00
+5.00
+5.00
+5.00
+5.00
+3.50
+3.50
+5.00
+5.00
+5.00
+5.00
+5.00
+5.00
+5.00
+3.50
+2.00
+2.00
+2.00
+2.00
+3.50
+5.00
+5.00
+5.00
+5.00
+5.00
+5.00
+5.00
+exempt
+5.00
+exempt
+5.00
+exempt
+exempt
+exempt
+exempt
+exempt
+5.00
 
 5.00
 
 10.00
-
-3.50
 
 13
 
@@ -1259,6 +1239,10 @@ Régime tarifaire en faveur des pays en voie de développement
 Taux préférentiel
 applicable
 
+9090
+0709. 2090
+3010
+3011
 4010/4011
 4020/4021
 4090/4091
@@ -1300,16 +1284,17 @@ applicable
 2011
 2021/2022
 2031/2032
-0809. 1011/1018
-1091/1098
-2010/2011
-4012/4013
 
-19
 20
+21
 
 14
 
+taux normal moins(Fr./100kg brut)
+
+exempt
+exempt
+5.00
 5.00
 5.00
 5.00
@@ -1320,20 +1305,20 @@ exempt
 exempt
 5.00
 
-taux normal moins
+3.50
 
 5.00
 5.00
 5.00
 
 exempt + em
-19
-
-19
-
 20
 
 20
+
+21
+
+21
 
 10.00
 
@@ -1361,10 +1346,6 @@ exempt
 exempt
 exempt
 2.50
-exempt
-exempt
-exempt
-exempt
 
 5.00
 
@@ -1381,6 +1362,16 @@ N° du tarif
 
 Taux préférentiel
 applicable
+
+0809. 1011/1018
+1091/1098
+2010/2011
+4012/4013
+
+exempt
+exempt
+exempt
+exempt
 
 4015/4093
 4095
@@ -1418,44 +1409,40 @@ applicable
 4020
 4090
 1007. 0090
+1008. 9059
 1102. 9059
-1103. 1931/1932
-1104. 3099
-1106. 1090
-2010
-3010
 
-21
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+
 22
 23
 24
 25
-
-taux normal moins
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
+26
 
 exempt
 exempt
 exempt
+
+taux normal moins(Fr./100kg brut)
 
 22.50
 8.00
 22.50
 
-21
+22
 
 50 %
-22
 23
 24
+25
 
 46.75
 15.40
@@ -1469,7 +1456,6 @@ exempt
 exempt
 exempt
 exempt
-exempt
 
 0.60
 0.60
@@ -1477,19 +1463,16 @@ exempt
 3.00
 3.00
 
-0.50
-exempt
-exempt
+26
 
-1.00
-
-25
+exempt
 
 0812.9080: fraises = taux normal moins fr. 2.00; autres = taux normal moins fr. 5.00
 ex 0813.4081: fruits tropicaux = taux normal moins fr. 2.00
 ex 0813.4092/4099: fruits tropicaux = taux normal moins fr. 8.00
 ex 0813.5021/5029: fruits tropicaux = taux normal moins fr. 2.00
-ex 1106.3010: farine de bananes = taux normal moins fr. 4.50
+ex 1008.9059: Quinoa (Chenopodium quinoa), Amarant (Amarantus tricolor), Kañiwa
+(Chenopodium pallidi-caule) = exempt
 
 15
 
@@ -1502,6 +1485,11 @@ Régime tarifaire en faveur des pays en voie de développement
 Taux préférentiel
 applicable
 
+1103. 1931/1932
+1104. 3099
+1106. 1090
+2010
+3010
 1107. 1019, 2019
 1108. 1110/1120
 1190
@@ -1542,13 +1530,20 @@ applicable
 1212. 2010
 1404. 2090
 1501. 0018/0019
-0028/0029
 
-26
+27
 
 16
 
-taux normal moins
+taux normal moins(Fr./100kg brut)
+
+0.50
+exempt
+exempt
+
+1.00
+
+27
 
 exempt
 exempt
@@ -1592,16 +1587,9 @@ exempt
 0.50
 
 exempt
-26
-26
+28
 
-ex 1501.0018/0019, 0028/0029; ex 1502.0091/0099; ex 1504.1098/1099; 2091/2099,
-3091/3099; ex 1508.1090, 9018/9019, 9098/9099; ex 1509.1091/1099, 9091/9099;
-ex 1510.0091/0099; ex 1511.1090, 9018/9019, 9098/9099; ex 1512.1190, 1918/1919,
-1998/1999, 2190, 2991/2999; ex 1513.1190, 1918/1919, 1998/1999, 2190, 2918/2919,
-2998/2999; ex 1514.1190, 1991, 1999, 9190, 9991, 9999; ex 1515.2190, 2991/2999,
-3091/3099, 5019, 5091/5099, 9013/9019, 9028/9029, 9038/9039, 9098/9099;
-ex 1516.1091/1099, 2092/2098; ex 1518.0019: pour usages techniques = exempt
+ex 1106.3010: farine de bananes = taux normal moins fr. 4.50
 
 632.911
 
@@ -1611,6 +1599,10 @@ N° du tarif
 
 Taux préférentiel
 applicable
+
+0028/0029
+
+28
 
 1502. 0091/0099
 1504. 1098/1099
@@ -1650,71 +1642,63 @@ applicable
 5091/5099
 9013/9019
 9028/9029
-9038/9039
-9098/9099
-1516. 1091/1099
-2092/2098
-1517. 1062, 1067
-1072, 1077
-1082, 1087
-1092, 1097
-9062, 9067
-27
 
-taux normal moins
+28
 
-26
-26
-26
-26
+28
+
+29
+
+taux normal moins(Fr./100kg brut)
+
+28
+28
+28
 
 exempt
 
 1.00
 10.00
 
-27
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
+29
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
 
-exempt + em
-exempt + em
-exempt + em
-exempt + em
-exempt + em
-
+ex 1501.0018/0019, 0028/0029; ex 1502.0091/0099; ex 1504.1098/1099; 2091/2099,
+3091/3099; ex 1508.1090, 9018/9019, 9098/9099; ex 1509.1091/1099, 9091/9099;
+ex 1510.0091/0099; ex 1511.1090, 9018/9019, 9098/9099; ex 1512.1190, 1918/1919,
+1998/1999, 2190, 2991/2999; ex 1513.1190, 1918/1919, 1998/1999, 2190, 2918/2919,
+2998/2999; ex 1514.1190, 1991, 1999, 9190, 9991, 9999; ex 1515.2190, 2991/2999,
+3091/3099, 5019, 5091/5099, 9013/9019, 9028/9029, 9038/9039, 9098/9099;
+ex 1516.1091/1099, 2092/2098; ex 1518.0019: pour usages techniques = exempt
 ex 1506.0091/0099: huile de pied de boeuf, graisse d’os et huile d’os, pour usages
 techniques = exempt
 
@@ -1729,6 +1713,15 @@ Régime tarifaire en faveur des pays en voie de développement
 Taux préférentiel
 applicable
 
+9038/9039
+9098/9099
+1516. 1091/1099
+2092/2098
+1517. 1062, 1067
+1072, 1077
+1082, 1087
+1092, 1097
+9062, 9067
 1518. 0011
 0019
 0081
@@ -1748,8 +1741,10 @@ applicable
 1490, 1590
 1690, 1999
 2090
-1701. 1100/1200
-999928
+1701 1100
+1200
+9999
+9999
 1702. 5000
 9022/9028
 1704. 1010/9031
@@ -1764,21 +1759,25 @@ applicable
 1902. 1110/4090
 1903. 0000
 1904. 1010/9010
-9090
-1905. 1010/4029
-9025/9039
-9071/9089
-2001. 9011
-9020
-9098
-
-28
-29
 30
 
 18
 
-26
+ct: contingent tarifaire
+
+taux normal moins(Fr./100kg brut)
+
+28
+28
+28
+28
+
+exempt + em
+exempt + em
+exempt + em
+exempt + em
+exempt + em
+28
 
 exempt
 exempt
@@ -1787,7 +1786,11 @@ exempt
 
 exempt
 
-taux normal moins
+exempt
+exempt
+exempt
+exempt
+ct30: exempt
 
 2.00
 5.00
@@ -1800,13 +1803,10 @@ taux normal moins
 25.00
 52.00
 
-exempt
-exempt
-exempt
-exempt
 22.00
-
-29
+22.00
+ct 22.00
+7.00
 
 exempt
 exempt
@@ -1821,17 +1821,6 @@ exempt
 exempt + em
 exempt
 exempt + em
-exempt + em
-exempt + em
-exempt + em
-exempt + em
-exempt
-exempt + em
-30
-
-N’est pas applicable depuis le 1er sept. jusqu’au 31 déc. 2007 (RS 632.912, art. 1, al. 1).
-ex 1701.9999: sucre cristallisé, non travaillé = taux normal moins fr. 22.00
-ex 2001.9098: câpres, en récipients n’excédant pas 5 kg = exempt
 
 632.911
 
@@ -1842,6 +1831,13 @@ N° du tarif
 Taux préférentiel
 applicable
 
+9090
+1905. 1010/4029
+9025/9039
+9071/9089
+2001. 9011
+9020
+9098
 2002. 9010
 2004. 1012
 1014, 1092
@@ -1873,26 +1869,27 @@ applicable
 6910
 8081
 8089
-8098
-8099
-9061
-9069
-9098
-9099
-2101. 1100
-1211
 31
-
 32
+
 33
 34
 35
 36
 37
 
-taux normal moins
+taux normal moins(Fr./100kg brut)
+
+exempt + em
+exempt + em
+exempt + em
+exempt + em
+exempt
+exempt + em
 31
 
+32
+
 exempt + em
 exempt + em
 exempt + em
@@ -1903,14 +1900,14 @@ exempt + em
 30 %
 
 exempt
-
-32
 
 33
+
+34
 exempt
 exempt
 
-32
+33
 
 exempt
 exempt
@@ -1920,12 +1917,12 @@ exempt
 7.50
 12.50
 
-34
+35
 
 exempt
 exempt + em
-35
-35
+36
+36
 
 14.00
 14.00
@@ -1934,26 +1931,9 @@ exempt
 50.00
 exempt
 
-36
-
-exempt
-
-36
-
-exempt
-
 37
 
-exempt
-
-37
-
-37
-37
-
-127.50
-exempt + em
-
+ex 2001.9098: câpres, en récipients n’excédant pas 5 kg = exempt
 ex 2002.9010: pulpes, purées et concentrés de tomates, en récipients hermétiquement
 fermés, d’une teneur en extrait sec de 25 % en poids ou plus, composés de tomates et
 d’eau, même additionnés de sel ou d’autres matières de conservation ou
@@ -1964,8 +1944,6 @@ ex 2007.1000: ananas et fruits tropicaux = exempt
 ex 2008.9919: bananes = exempt
 ex 2009.3119, 3919: jus de citron clarifié, pour usages techniques = exempt
 ex 2009.8089, 8099: jus de dattes = exempt
-ex 2009.9069, 9099: à base d’ananas = taux normal moins 40 %, à base de dattes =
-exempt
 
 19
 
@@ -1978,6 +1956,14 @@ Régime tarifaire en faveur des pays en voie de développement
 Taux préférentiel
 applicable
 
+8098
+8099
+9061
+9069
+9098
+9099
+2101. 1100
+1211
 1219
 1291
 1299
@@ -2015,23 +2001,29 @@ applicable
 2205. 1020, 9020
 2207. 1000/2000
 2208. 2011
-2021
-5019
-6010/9010
-9021
-9022
-9099
-2309. 1021/1029
-2402. 2010/2020
-
 38
 39
 40
 
 20
 
-taux normal moins
+taux normal moins(Fr./100kg brut)
 
+exempt
+37
+
+exempt
+38
+
+exempt
+
+38
+
+38
+38
+
+127.50
+exempt + em
 127.50
 exempt + em
 exempt
@@ -2055,38 +2047,29 @@ exempt
 10.00
 5.00
 
-38
 39
-
-exempt
-exempt + em
-exempt + em
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
-17.50
-17.50
-
-29.00
-40.00
-50 %
-
 40
 
+exempt
+exempt + em
+exempt + em
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+
+17.50
+17.50
+
+ex 2009.9069, 9099: à base d’ananas = taux normal moins 40 %, à base de dattes =
+exempt
 ex 2106.9021/9023: autres que ceux à base de fruits à pépins = exempt + em
 ex 2106.9024: autres que ceux à base de fruits à pépins = exempt
-ex 2402.2010/2020: «Beedies» = exempt
 
 632.911
 
@@ -2097,6 +2080,14 @@ N° du tarif
 Taux préférentiel
 applicable
 
+2021
+5019
+6010/9010
+9021
+9022
+9099
+2309. 1021/1029
+2402. 2010/2020
 2403. 9100/9920
 2501. 0010/
 2706.0000
@@ -2133,17 +2124,21 @@ applicable
 3507. 1010/
 3603.0000
 3604. 1000/9000
-3605. 0000/
-3808.9900
-3809. 1010
-3809. 1090/
-3811.2900
-3811. 9090/
-3813.0000
+41
+42
+
+exempt
+exempt
+exempt
+exempt
+
+taux normal moins(Fr./100kg brut)
+
+29.00
+40.00
+50 %
 
 41
-
-taux normal moins
 
 exempt
 exempt
@@ -2174,15 +2169,11 @@ exempt
 6.00
 
 exempt
-41
+42
 
-41
+42
 
-exempt
-4.50
-exempt
-exempt
-
+ex 2402.2010/2020: «Beedies» = exempt
 3604.1000/9000: de Chine = taux normal moins 30 %; des autres pays en
 développement = exempt
 
@@ -2197,6 +2188,13 @@ Régime tarifaire en faveur des pays en voie de développement
 Taux préférentiel
 applicable
 
+3605. 0000/
+3808.9900
+3809. 1010
+3809. 1090/
+3811.2900
+3811. 9090/
+3813.0000
 3814. 0090/
 3816.0000
 3817. 0090/
@@ -2234,19 +2232,16 @@ applicable
 5607. 9080/
 5608.1900
 5608. 9000
-5609. 0000/
-5702.1000
-5702. 2000
-5702. 3100/
-5704.9000
-5705. 0000
-42
 43
 
 22
 
-taux normal moins
+taux normal moins(Fr./100kg brut)
 
+exempt
+4.50
+exempt
+exempt
 exempt
 exempt
 exempt
@@ -2276,16 +2271,9 @@ exempt
 
 50 %
 50 %
-42
-
-50 %
-exempt
-50 %
 43
 
 5608.9000: de jute = taux normal moins 75 %; autres = taux normal moins 50 %
-5705.0000: de fibres de coco = taux normal moins 75 %; autres = taux normal moins
-50 %
 
 632.911
 
@@ -2296,6 +2284,12 @@ N° du tarif
 Taux préférentiel
 applicable
 
+5609. 0000/
+5702.1000
+5702. 2000
+5702. 3100/
+5704.9000
+5705. 0000
 5801. 1000/
 6304.9990
 6305. 1000
@@ -2308,19 +2302,27 @@ applicable
 9706.0000
 
 44
+45
 
-taux normal moins
+taux normal moins(Fr./100kg brut)
+
+50 %
+exempt
+50 %
+44
 
 50 %
 exempt
 50 %
 exempt
-44
+45
 
-44
+45
 
 exempt
 
+5705.0000: de fibres de coco = taux normal moins 75 %; autres = taux normal moins
+50 %
 6601.1000/9900: de Macao = taux normal moins 30 %; des autres pays en
 développement = exempt
 
@@ -2330,6 +2332,45 @@ développement = exempt
 
 Régime tarifaire en faveur des pays en voie de développement
 
+Annexe 2a46
+(Art. 4, al. 1)
+
+Contingents tarifaires
+Quantités par an
+en tonnes
+
+Restriction
+
+1701.1100 Sucre brut de canne
+
+7 000 t
+masse nette
+
+1701.9999 Produits de ce numéro du
+tarif
+
+10 000 t
+masse nette
+
+uniquement pour l’alimentation
+humaine, non destiné au raffinage
+
+Numéro du
+tarif47
+
+46
+47
+
+24
+
+Désignation de la marchandise
+
+Introduite par le ch. II al. 2 de l'O du 7 déc. 2007 (RO 2007 7053).
+RS 632.10 Annexe
+
+Ordonnance sur les préférences tarifaires
+
+632.911
 Annexe 3
 (art. 10)
 
@@ -2348,4 +2389,10 @@ chimiquement pur, à l’état solide)
 1er juillet 2008 – abaissement du tarif normal à concurrence de 80 %
 1er juillet 2009 – abaissement complet
 
-24
+25
+
+632.911
+
+26
+
+Régime tarifaire en faveur des pays en voie de développement
