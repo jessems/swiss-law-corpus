@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI A/1/2"
 title: "Gesetz über den Finanzhaushalt des Kantons Glarus"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/36254/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/36255/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7242"
 format: "pdf"
 ---
@@ -152,6 +152,17 @@ Leistungen
 von 25 000 Franken das für den betreffenden Fachbereich zuständige Departement und bei grösseren Beträgen der Regierungsrat. Für Rückforderungen gelten die gleichen Kompetenzen.
 2 Vorbehalten bleiben abweichende Kompetenzregelungen in
 den anwendbaren Spezialerlassen.
+Art. 7 b
+
+1 Zuständige Behörde zum Abschluss von Programmvereinba-
+
+Zuständigkeit
+zum Abschluss
+von Programm- rungen mit dem Bund im Sinne von Artikel 20a des eidgenössivereinbarungen schen Subventionsgesetzes ist der Regierungsrat. Er kann
+mit dem Bund
+
+diese Kompetenz für bestimmte Aufgabenbereiche durch Verordnung an das zuständige Departement delegieren.
+2 Vorbehalten bleiben die verfassungsmässigen Ausgabenkompetenzen für frei bestimmbare Ausgaben.
 Art. 8
 
 Bestimmung
@@ -162,18 +173,7 @@ Ausgaben
 Die Ausgabenbefugnisse eines Organs bestimmen sich nach
 der gesamten Höhe der Ausgabe für die gleiche Sache. Ausgaben, die sich in sachlicher und zeitlicher Hinsicht gegenseitig
 bedingen, müssen zusammengerechnet werden.
-Art. 9
-
-Finanzielle
-Auswirkungen
-
-1 Bei der Vorbereitung von Erlassen, Beschlüssen und Vereinba-
-
-rungen sind die finanziellen Auswirkungen (Anlage- und Folgekosten) zu beurteilen und zuhanden des entscheidenden
-Organs detailliert auszuweisen.
-2 Kann ein Vorhaben nicht aus allgemeinen Mitteln finanziert
-werden, ist zusätzliche oder besondere Deckung zu beschaffen.
-7. 5. 2006 – 30/31
+1. 7. 2007– 32
 
 3
 
@@ -181,12 +181,22 @@ VI A/1/2
 
 Finanzhaushaltgesetz
 
+Art. 9
+Finanzielle
+Auswirkungen
+
+1
+
+Bei der Vorbereitung von Erlassen, Beschlüssen und Vereinbarungen sind die finanziellen Auswirkungen (Anlage- und Folgekosten) zu beurteilen und zuhanden des entscheidenden
+Organs detailliert auszuweisen.
+2 Kann ein Vorhaben nicht aus allgemeinen Mitteln finanziert
+werden, ist zusätzliche oder besondere Deckung zu beschaffen.
 Art. 10
+
 Verursacherfinanzierung
 und Vorteilsabgeltung
 
-1
-Wenn Dritte aus bestimmten öffentlichen Leistungen besonderen Nutzen ziehen, sind ihnen in der Regel durch Rechtssatz
+1 Wenn Dritte aus bestimmten öffentlichen Leistungen besonderen Nutzen ziehen, sind ihnen in der Regel durch Rechtssatz
 die zumutbaren Kosten aufzuerlegen.
 2 Soweit öffentliche Leistungen bestimmten Personen oder Personengruppen zukommen, ist zu prüfen, wieweit ihnen die
 zumutbaren Kosten auferlegt werden können.
@@ -195,7 +205,8 @@ Art. 11
 Rechnungsführung
 a. Allgemeines
 
-1 Die Rechnungsführung vermittelt eine klare, vollständige und
+1
+Die Rechnungsführung vermittelt eine klare, vollständige und
 wahrheitsgetreue Übersicht über den Haushalt, das Vermögen
 und die Schulden.
 2 Zu diesem Zweck werden der Finanzplan, der Voranschlag,
@@ -203,53 +214,49 @@ die Jahresrechnung und die Kontrolle der Verpflichtungskredite
 geführt.
 
 Art. 12
+1
+
 b. Brutto- und
 Sollprinzip
 
-1 Die Verrechnung von Aufwand und Ertrag bzw. Ausgaben und
-
+Die Verrechnung von Aufwand und Ertrag bzw. Ausgaben und
 Einnahmen ist unzulässig (Bruttoprinzip).
-2 Sämtliche Guthaben und Verpflichtungen sind laufend zu erfas-
+2 Sämtliche Guthaben und Verpflichtungen sind laufend zu erfassen und in der Bestandesrechnung auszuweisen (Sollprinzip).
 
-sen und in der Bestandesrechnung auszuweisen (Sollprinzip).
+c. Vollständigkeit und Einheit
+
+1 Der Voranschlag enthält die Bewilligung der Ausgaben und des
+
 Art. 13
-c. Vollständig- 1 Der Voranschlag enthält die Bewilligung der Ausgaben und des
-keit und Einheit
-
 Aufwandes sowie die Schätzung der Einnahmen und des
 Ertrags.
-2
-Die Jahresrechnung enthält alle Ausgaben und Einnahmen
+2 Die Jahresrechnung enthält alle Ausgaben und Einnahmen
 sowie den gesamten Aufwand und Ertrag.
-3
-Alle Ausgaben und Einnahmen sowie der gesamte Aufwand
+3 Alle Ausgaben und Einnahmen sowie der gesamte Aufwand
 und Ertrag sind grundsätzlich in einem einzigen Voranschlag
 bzw. einer einzigen Jahresrechnung zusammenzufassen.
 Art. 14
-
 d. Spezialfinan- 1 Spezialfinanzierungen
 zierungen
 
 sind durch Gesetz oder durch eine
-delegierte Norm (gemäss Art. 69 Abs. 2 KV) für einen bestimmten Zweck gebundene Mittel zur Erfüllung einer besonderen
-öffentlichen Aufgabe.
-2 Verpflichtungen für Spezialfinanzierungen sind zu verzinsen,
-sofern ein Gesetz oder eine Verordnung nichts anderes
-bestimmt.
-3
-Der Landrat kann hinfällig gewordene Spezialfinanzierungen
-aufheben.
-4
+delegierte Norm (gemäss Art. 69 Abs. 3 KV) für einen bestimm4
 
 Finanzhaushaltgesetz
 
 VI A/1/2
 
+ten Zweck gebundene Mittel zur Erfüllung einer besonderen
+öffentlichen Aufgabe.
+2 Verpflichtungen für Spezialfinanzierungen sind zu verzinsen,
+sofern ein Gesetz oder eine Verordnung nichts anderes
+bestimmt.
+3 Der Landrat kann hinfällig gewordene Spezialfinanzierungen
+aufheben.
 Art. 15
 e. Zahlungsvollzug
 
-1
-Eine Buchung darf nur mit schriftlicher Anweisung der zuständigen Amtsstelle vorgenommen werden.
+1 Eine Buchung darf nur mit schriftlicher Anweisung der zuständigen Amtsstelle vorgenommen werden.
 2 Der Regierungsrat regelt den Zahlungsvollzug und die Zeichnungsberechtigung durch ein Reglement.
 
 Art. 16
@@ -263,8 +270,8 @@ bewilligt oder Forderungen vorübergehend gestundet werden.
 Die Forderungen sind in der Regel zu verzinsen. Nach Möglichkeit ist Sicherheit zu verlangen.
 2 Forderungen dürfen nur erlassen werden, wenn feststeht,
 dass die Betreibung erfolglos sein wird oder deren Kosten in
-einem offensichtlichen Missverhältnis zur ausstehenden
-Summe stehen.
+einem offensichtlichen Missverhältnis zur ausstehenden Summe
+stehen.
 3 Vorbehalten bleiben abweichende Gesetzesvorschriften.
 
 2. Kapitel: Voranschlag (Budget)
@@ -272,37 +279,28 @@ Art. 17
 Voranschlag
 a. Begriff
 
-1
-Der Voranschlag enthält die Bewilligung der Ausgaben und des
+1 Der Voranschlag enthält die Bewilligung der Ausgaben und des
+
 Aufwandes sowie die Schätzung der Einnahmen und des
 Ertrages des Budgetjahres.
-2 Er wird unter Berücksichtigung des Finanzplanes erstellt, mit
+2
+Er wird unter Berücksichtigung des Finanzplanes erstellt, mit
 einem Kommentar versehen und nach Bedarf mit statistischen
 Übersichten ergänzt. Wesentliche Abweichungen zu Rechnung
 und Voranschlag des Vorjahres sowie zum Finanzplan sind zu
 begründen.
+Art. 18
 
 b. Verfahren
 
 1 Der
 
-Art. 18
 Regierungsrat legt dem Landrat alljährlich den Voranschlagsentwurf vor.
 2 Der Landrat setzt den Voranschlag aufgrund dieses Entwurfs
 fest oder weist ihn ganz oder teilweise zurück.
 3 Der Voranschlag ist der Landsgemeinde im Memorial zur
 Kenntnis zu bringen.
-Art. 19
-c. Verfahren bei 1 Weist
-Rückweisung
-
-der Landrat den Voranschlag ganz oder teilweise
-zurück, so hat der Regierungsrat einen überarbeiteten Entwurf
-vorzulegen.
-2
-Weist der Landrat den neuen Voranschlag wiederum zurück,
-so hat er dem Regierungsrat verbindliche Weisung über die
-7. 5. 2006 – 30/31
+1. 7. 2007– 32
 
 5
 
@@ -310,6 +308,14 @@ VI A/1/2
 
 Finanzhaushaltgesetz
 
+Art. 19
+c. Verfahren bei 1 Weist der Landrat den Voranschlag ganz oder teilweise
+Rückweisung
+zurück, so hat der Regierungsrat einen überarbeiteten Entwurf
+
+vorzulegen.
+2 Weist der Landrat den neuen Voranschlag wiederum zurück,
+so hat er dem Regierungsrat verbindliche Weisung über die
 Abänderung der einzelnen beanstandeten Budgetpositionen zu
 erteilen. Dieser hat den nach diesen Vorschriften überarbeiteten Entwurf dem Landrat vorzulegen.
 3 Der Regierungsrat ist bis zur Festsetzung des Voranschlags
@@ -319,42 +325,46 @@ Voranschlagskredit
 a. Begriff und
 Bemessung
 
-1
-
-Der Voranschlagskredit ermächtigt den Regierungsrat, die
+1 Der Voranschlagskredit ermächtigt den Regierungsrat, die
 Verwaltungsrechnung für den bezeichneten Zweck bis zum
 festgesetzten Betrag zu belasten.
-2 Die Voranschlagskredite sind aufgrund sorgfältiger Schätzung
+2
+Die Voranschlagskredite sind aufgrund sorgfältiger Schätzung
 des voraussichtlichen Zahlungsbedarfes festzusetzen.
 3
 Voraussehbare Ausgaben, für die bei der Beschlussfassung
 über den Voranschlag eine gesetzliche Grundlage noch fehlt,
 bleiben bis zum Inkrafttreten der gesetzlichen Grundlage
 gesperrt.
-Art. 21
 
+Art. 21
 b. Nachtragskredit
 
-1 Ausgaben, für die der Voranschlag keinen oder keinen ausreichenden Kredit enthält, bedürfen grundsätzlich eines Nachtragskredites.
-2 Der Regierungsrat unterbreitet die Nachtragskreditbegehren
+1 Ausgaben, für die der Voranschlag keinen oder keinen aus-
+
+reichenden Kredit enthält, bedürfen grundsätzlich eines Nachtragskredites.
+2
+Der Regierungsrat unterbreitet die Nachtragskreditbegehren
 dem Landrat.
-3 Für Ausgaben, für die der Voranschlag keinen oder keinen
+3
+Für Ausgaben, für die der Voranschlag keinen oder keinen
 ausreichenden Kredit enthält, kann der Regierungsrat die erforderlichen Kredite in eigener Kompetenz beschliessen, sofern:
 a. die Erfüllung einer Aufgabe, gestützt auf eine rechtliche
 Grundlage zwingend vorgeschrieben ist oder ohne erhebliche Nachteile für den Kanton keinen Aufschub erträgt, oder
 b. die Kreditüberschreitung oder die im Voranschlag nicht vorgesehene Ausgabe 10 000 Franken nicht übersteigt.
 4 Die Kreditüberschreitungen sind der landrätlichen Finanzkommission zur Kenntnis zu bringen.
-
 Art. 22
+
 c. Kreditübertragung
 
-Der Regierungsrat kann im Rahmen eines Verpflichtungskredites einen im Vorjahr bewilligten, aber nicht voll beanspruchten Voranschlagskredit auf das laufende Jahr übertragen, wenn bestimmte Werke, Arbeiten oder Aktionen fortgeführt
-oder abgeschlossen werden sollen.
-6
+Der Regierungsrat kann im Rahmen eines Verpflichtungskredites einen im Vorjahr bewilligten, aber nicht voll bean6
 
 Finanzhaushaltgesetz
 
 VI A/1/2
+
+spruchten Voranschlagskredit auf das laufende Jahr übertragen, wenn bestimmte Werke, Arbeiten oder Aktionen fortgeführt
+oder abgeschlossen werden sollen.
 
 3. Kapitel: Jahresrechnung
 Art. 23
@@ -369,13 +379,12 @@ Bestandesrechnung
 
 1 Die Bestandesrechnung enthält die Vermögenswerte und die
 Verpflichtungen sowie das Eigenkapital oder den Bilanzfehlbetrag.
-2
-Die Bilanz erfasst die Aktiven und die Passiven beim Jahresabschluss.
+2 Die Bilanz erfasst die Aktiven und die Passiven beim Jahresabschluss.
 3 Bürgschaften und sonstige Garantien zugunsten Dritter werden in einem Zusatz zur Bilanz aufgeführt.
-4
-Die Aktiven bestehen aus dem Finanz- und Verwaltungsvermögen (Art. 25), den Vorschüssen an Spezialfinanzierungen
+4 Die Aktiven bestehen aus dem Finanz- und Verwaltungsvermögen (Art. 25), den Vorschüssen an Spezialfinanzierungen
 und dem allfälligen Bilanzfehlbetrag.
-5 Der Bilanzfehlbetrag besteht aus jenem Vermögen, das die
+5
+Der Bilanzfehlbetrag besteht aus jenem Vermögen, das die
 Summe des Fremdkapitals und der Verpflichtungen für Spezialfinanzierungen übersteigt.
 6
 Die Passiven setzen sich zusammen aus dem Fremdkapital,
@@ -385,27 +394,28 @@ Art. 25
 Finanz- und
 Verwaltungsvermögen
 
-1
+1 Das Finanzvermögen besteht aus den Vermögenswerten, wel-
 
-Das Finanzvermögen besteht aus den Vermögenswerten, welche ohne Beeinträchtigung der öffentlichen Aufgabenerfüllung
+che ohne Beeinträchtigung der öffentlichen Aufgabenerfüllung
 veräussert werden können.
-2 Das Verwaltungsvermögen umfasst alle Vermögenswerte, welche unmittelbar der Erfüllung einer öffentlichrechtlichen Aufgabe dienen.
+2
+Das Verwaltungsvermögen umfasst alle Vermögenswerte, welche unmittelbar der Erfüllung einer öffentlichrechtlichen Aufgabe dienen.
 Art. 26
 
 Fremd- und
 Eigenkapital
 
 1 Das Fremdkapital umfasst die Schulden, die Rückstellungen
+
 und die transitorischen Passiven.
-2
 Rückstellungen werden zum Ausgleich drohender Verluste
 oder besonderer Risiken gebildet und aufrechterhalten, soweit
-es für eine wahrheitsgetreue Rechnungsführung unerlässlich
-ist.
+es für eine wahrheitsgetreue Rechnungsführung unerlässlich ist.
 3 Das Eigenkapital besteht aus jenem Vermögen, das die
 Summe der Verpflichtungen übersteigt.
+2
 
-7. 5. 2006 – 30/31
+1. 7. 2007– 32
 
 7
 
@@ -414,21 +424,19 @@ VI A/1/2
 Finanzhaushaltgesetz
 
 Art. 27
-1
-
 Bewertungsgrundsätze
 
+1
 Die Aktiven werden zu ihrem Beschaffungs- oder Herstellungswert unter Berücksichtigung einer angemessenen Wertberichtigung oder zum Erinnerungswert bilanziert.
 2 Darlehen und Beteiligungen sind in der Regel nach kaufmännischen Grundsätzen zu bewerten.
 3
 Finanzvermögen ist zum Verkehrswert ins Verwaltungsvermögen zu übertragen. Wird vom Beschaffungs- oder Herstellungswert ausgegangen, so ist eine angemessene Verzinsung aufzurechnen. Der Übertragungswert darf jedoch den
 Verkehrswert nicht übersteigen.
 
+Art. 28
 Verwaltungsrechnung
 
 1
-
-Art. 28
 Die Verwaltungsrechnung setzt sich aus der Laufenden Rechnung und der Investitionsrechnung zusammen; sie enthält den
 zur Erfüllung der öffentlichen Aufgaben erforderlichen Aufwand
 und Ertrag bzw. die Ausgaben und Einnahmen.
@@ -446,6 +454,7 @@ f. eine zusammenfassende Darstellung der Mittelverwendung
 und der Mittelherkunft (Finanzierungsausweis) des gesamten Finanzverkehrs;
 g. eine Aufstellung in funktionaler Gliederung als statistischer
 Ausweis.
+
 Art. 29
 Laufende
 Rechnung
@@ -453,15 +462,14 @@ Rechnung
 Die Laufende Rechnung enthält den Aufwand und den Ertrag
 einer Rechnungsperiode. Diese verändern das Eigenkapital
 oder den Bilanzfehlbetrag.
+Art. 30
 
 Investitionsrechnung
 
-1 Die
-
-Art. 30
-Investitionsrechnung enthält jene Finanzvorfälle, die
+1 Die Investitionsrechnung enthält jene Finanzvorfälle, die
 bedeutende eigene oder subventionierte Vermögenswerte mit
 mehrjähriger Nutzungsdauer schaffen oder erhalten.
+
 8
 
 Finanzhaushaltgesetz
@@ -919,7 +927,7 @@ VI A/1/2
 8. Kapitel: Besondere Rechnungslegung
 Art. 56 a
 1 Der Landrat kann im Rahmen von Leistungsaufträgen gemäss
-Artikel 26 des Regierungs- und Verwaltungsorganisationsgesetzes für die betreffenden Verwaltungseinheiten die Rechnungslegung besonders regeln und dabei von den Bestimmungen
+Artikel 26 des Regierungs- und Verwaltungsorganisationsgesetzes1) für die betreffenden Verwaltungseinheiten die Rechnungslegung besonders regeln und dabei von den Bestimmungen
 über die Rechnungsführung, den Voranschlag und die Jahresrechnung abweichen (Globalbudget).
 2
 Rechnungslegungen nach Vorgaben gemäss Absatz 1 sind im
@@ -950,12 +958,24 @@ LG 2. Mai 2004
 (SBE 9. Bd. Heft 2 S. 128)
 8. Kapitel (n), Art. 56 a (n), Kapitel 8 bisher zu Kapitel 9
 in Kraft ab LG 7. Mai 2006 (Regierungs- und Verwaltungsorganisationsgesetz, GS II A/3/2, Art. 33 Bst. d)
+
+1) GS II A/3//2
+
+1. 7. 2007– 32
+
+17
+
+VI A/1/2
 LG 7. Mai 2006
-(SBE 9. Bd. Heft 6 S. 000)
+
+LG 6. Mai 2007
+
+18
+
+Finanzhaushaltgesetz
+(SBE 10. Bd. Heft 1 S. 47)
 Art. 7a (n), 44, 45 Abs. 1, 3 (n), 4 (bisher 3) und 5 (n), 46
 Abs. 2, 50, 52 Abs. 1, 53 Abs. 2, 55 in Kraft ab sofort
 (RVO)
-
-7. 5. 2006 – 30/31
-
-17
+(SBE 10. Bd. Heft 5 S. 323)
+Art. 7b (n) in Kraft ab 1. Januar 2008 (NFA)
