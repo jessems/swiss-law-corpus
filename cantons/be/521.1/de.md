@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "521.1"
 title: "Kantonales Bevölkerungsschutz- und Zivilschutzgesetz"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/111994/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/111999/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20792"
 format: "pdf"
 ---
@@ -77,7 +77,7 @@ Partnerorganisationen des Bevölkerungsschutzes
 Der Bevölkerungsschutz umfasst folgende Partnerorganisationen:
 a
 
-die Polizei,
+die Polizeiorgane des Kantons und der Gemeinden, [Fassung vom 11. 3. 2007]
 
 b
 
@@ -386,7 +386,7 @@ die Gemeindeverwaltung,
 
 d
 
-die Gemeindepolizei,
+die Polizeiorgane der Gemeinde, [Fassung vom 11. 3. 2007]
 
 e
 
@@ -415,12 +415,14 @@ Katastrophen und Notlagen unter Vorbehalt von Artikel 7 durch das BFO oder durch
 
 vom Ereignis betroffenen Gemeinde.
 2.4 Partnerorganisationen
-2.4.1 Polizei
+2.4.1 Polizeiorgane [Titel Fassung vom 11. 3. 2007]
 Art. 27
-1 Die Polizei erfüllt ihre Aufgaben bei Katastrophen und in Notlagen gemäss Polizeigesetz vom 8. Juni
+1 Die Polizeiorgane des Kantons und der Gemeinden [Fassung vom 11. 3. 2007] erfüllen ihre Aufgaben bei
 
-1997 (PolG [BSG 551.1]).
-2 Der Polizei obliegen erste Koordinationsaufgaben im Schadengebiet.
+Katastrophen und in Notlagen gemäss Polizeigesetz vom 8. Juni 1997 (PolG [BSG 551.1]).
+2 Den Polizeiorganen des Kantons und der Gemeinden [Fassung vom 11. 3. 2007] obliegen erste
+
+Koordinationsaufgaben im Schadengebiet.
 3 Die Kantonspolizei
 
 a
@@ -1016,3 +1018,6 @@ Die Artikel 30, 63 und 65 ALG treten auf den 1. Januar 2006 ausser Kraft.
 Anhang
 24.6.2004 G
 BAG 04–100, in Kraft am 1. 1. 2005
+Änderungen
+11.3.2007 G
+Polizeigesetz, BAG 07–91 (II.), in Kraft am 1. 1. 2008
