@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "312.420"
 title: "Kantonale Vollzugsverordnung zum Bundesgesetz über die Bekämpfung von Tierseuchen"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/83928/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/83930/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16997"
 format: "pdf-layout"
 ---
@@ -182,9 +182,9 @@ Als zweckgebundene Einnahmen sind jährlich folgende Beiträge in die Spezialfin
 |  | b) vom Schlachtbetrieb: |  |
 | 1. | Fr. 15.-- | pro Rindvieh (älter als 4 Monate); |
 | 2. | Fr. 4.-- | pro Rindvieh (jünger als 4 Monate); |
-| 3. | Fr. 2.50 | pro Schaf und Ziege; |
-| 4. | Fr. 0.50 | pro Schwein; |
 
+  - 3. Fr. 2.50 pro Schaf und Ziege;
+  - 4. Fr. 0.50 pro Schwein;
 - c) vom Kanton: Fr. 8.-- pro Einwohner;
 - d) die Gebühren für die Fleischkontrolle;
 - e) der Zins aus der Verpflichtung für die Spezialfinanzierung.
@@ -224,7 +224,11 @@ Mit Inkrafttreten dieser Verordnung werden aufgehoben:
 
 Die bis zum 30. Juni 2004 gewählten Bezirkstierärzte erfüllen bis zu diesem Zeitpunkt die ihnen vom Kantonstierarzt übertragenen Aufgaben.
 
-[^1]: GS 18-169 mit Änderungen vom 29. Oktober 1997 (GS 19-228), vom 7. Februar 2001 (Finanzausgleichsgesetz, Abl 2001 281) und vom 20. November 2002 (Abl 2002 1983).
+###### § 29[^16] Vorübergehende Änderung vom 19. November 2008
+
+Der Kantonsbeitrag nach § 22 Bst. c wird für die Jahre 2008 und 2009 auf je Fr. 19.-- pro Einwohner festgesetzt.
+
+[^1]: GS 18-169 mit Änderungen vom 29. Oktober 1997 (GS 19-228), vom 7. Februar 2001 (Finanzausgleichsgesetz, GS 20-41), vom 20. November 2002 (GS 20-381), vom 21. November 2007 (GS 21-151) und vom 19. November 2008 (GS 22-40).
 [^2]: SR 916.40.
 [^3]: SR 916.401.
 [^4]: SRSZ 312.100.
@@ -237,5 +241,6 @@ Die bis zum 30. Juni 2004 gewählten Bezirkstierärzte erfüllen bis zu diesem Z
 [^11]: Einleitung und Bst. a bis c in der Fassung vom 20. November 2002.
 [^12]: GS 15-226.
 [^13]: GS 15-634.
-[^14]: Am 1. Januar 1992 in Kraft getreten (GS 18-173); Änderungen vom 29. Oktober 1997 am 1. Januar 1998 (Abl 1998 2), vom 7. Februar 2001 am 1. Januar 2002 (Abl 2001 970) und vom 20. November 2002 am 1. Januar 2003 (Abl 2003 39).
+[^14]: Am 1. Januar 1992 in Kraft getreten (GS 18-173); Änderungen vom 29. Oktober 1997 am 1. Januar 1998 (Abl 1998 2), vom 7. Februar 2001 am 1. Januar 2002 (Abl 2001 970), vom 20. November 2002 am 1. Januar 2003 (Abl 2003 39), vom 21. November 2007 am 1. Januar 2008 (Abl 2008 131) und vom 19. November 2008 am 1. Januar 2008 (Abl 2009 66).
 [^15]: Neu eingefügt am 20. November 2002.
+[^16]: Fassung vom 19. November 2008.
