@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "758a"
 title: "Weggesetz"
 lang: "de"
-version: "2004-04-01"
-source: "https://www.lexfind.ch/tolv/59646/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/59650/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11291"
 format: "pdf"
 ---
@@ -20,10 +20,10 @@ nach Einsicht in die Botschaft des Regierungsrates vom 23. Juni 1989 4 ,
 beschliesst:
 
 I. Fuss- und Wanderwege
+
 1. Planung
 
 a. Richtplanung
-
 §15
 
 Kommunaler Erschliessungsrichtplan
@@ -34,20 +34,18 @@ Fusswegnetz mit den bestehenden und den geplanten Fusswegen.
 
 Richtplan für das Wanderwegnetz
 
-Die Regionalplanungsverbände erlassen einen regionalen Richtplan für das Wanderwegnetz im Sinn von
-Artikel 3 des Bundesgesetzes über Fuss- und Wanderwege vom 4. Oktober 1985 8 (FWG). Die
-Gemeinderäte der betroffenen Gemeinden sind an der Planung zu beteiligen.
-1
+1 Die Regionalplanungsverbände erlassen einen regionalen Richtplan für das Wanderwegnetz im Sinn von
 
-Gemeinden, die keinem Regionalplanungsverband angehören, haben für ihr Gebiet einen Richtplan für das
+Artikel 3 des Bundesgesetzes über Fuss- und Wanderwege vom 4. Oktober 1985 (FWG) 8 . Die betroffenen
+Gemeinden sind an der Planung zu beteiligen. 8a
+
+2 Gemeinden, die keinem Regionalplanungsverband angehören, haben für ihr Gebiet einen Richtplan für das
+
 Wanderwegnetz zu erlassen. Sie können auch einen gemeinsamen Richtplan für ihre Gebiete erlassen oder
 sich einem Regionalplanungsverband zum Erlass eines gemeinsamen Richtplans anschliessen. Dabei sind die
 Bestimmungen des Gemeindegesetzes über die Zusammenarbeit der Gemeinden anzuwenden.
-2
 
-3
-
-Das Verfahren richtet sich nach den §§ 12 ff. des Planungs- und Baugesetzes vom 7. März 1989.
+3 Das Verfahren richtet sich nach den §§ 12 ff. des Planungs- und Baugesetzes vom 7. März 1989.
 
 §§ 3 und 4 9
 Zwischentitel 10
@@ -59,17 +57,15 @@ Zwischentitel 10
 
 Grundsatz
 
-Die Gemeinden bauen, unterhalten und kennzeichnen die öffentlichen Fuss- und Wanderwegnetze auf ihrem
-Gebiet. Sie können diese Aufgaben interessierten Organisationen übertragen.
-1
+1 Die Gemeinden bauen, unterhalten und kennzeichnen die öffentlichen Fuss- und Wanderwegnetze auf
 
-Übernehmen Strassen zugleich die Aufgabe von Fuss- und Wanderwegen, erstrecken sich die Aufgaben der
+ihrem Gebiet. Sie können diese Aufgaben interessierten Organisationen übertragen.
+
+2 Übernehmen Strassen zugleich die Aufgabe von Fuss- und Wanderwegen, erstrecken sich die Aufgaben der
+
 Gemeinden so weit, als die Strassen dafür in Anspruch genommen werden.
-2
 
-3
-
-Vorbehalten bleiben
+3 Vorbehalten bleiben
 
 a.
 
@@ -77,117 +73,91 @@ besondere Rechtsverhältnisse,
 
 b. die Bestimmungen des Strassengesetzes 11 über Wege, die Bestandteile einer Strasse sind.
 §7
-1
 
 Bau
 
-Der Bau der öffentlichen Fuss- und Wanderwege ist Sache der Gemeinden.
+1 Der Bau der öffentlichen Fuss- und Wanderwege ist Sache der Gemeinden.
 
-Die Aufwendungen für den Bau umfassen die Kosten für die Projektierung, den Erwerb von Rechten, die
+2 Die Aufwendungen für den Bau umfassen die Kosten für die Projektierung, den Erwerb von Rechten, die
+
 Bauausführung, die Anpassungsarbeiten und die erstmalige Kennzeichnung.
-2
-
 §8
 
 Unterhalt
 
-Die Gemeinden tragen die Kosten für den baulichen und betrieblichen Unterhalt der öffentlichen Fusswege
-und für den baulichen Unterhalt der öffentlichen Wanderwege.
-1
+1 Die Gemeinden tragen die Kosten für den baulichen und betrieblichen Unterhalt der öffentlichen Fusswege
 
-Sie sorgen dafür, dass die Fuss- und Wanderwege in gutem Zustand erhalten bleiben und dass sie frei und
+und für den baulichen Unterhalt der öffentlichen Wanderwege.
+
+2 Sie sorgen dafür, dass die Fuss- und Wanderwege in gutem Zustand erhalten bleiben und dass sie frei und
+
 möglichst gefahrlos begangen werden können. Die land- und forstwirtschaftliche Nutzung bleibt
 gewährleistet.
-2
 
-Die Gemeinden können einzelne Lasten des betrieblichen Unterhalts der Fusswege, wie Reinigung,
+3 Die Gemeinden können einzelne Lasten des betrieblichen Unterhalts der Fusswege, wie Reinigung,
+
 Beleuchtung und Schneeräumung, oder Anteile der damit verbundenen Kosten in Reglementen den
 interessierten Grundeigentümern überbinden.
-3
 
-Die Gemeinden tragen auch den Mehraufwand für den Unterhalt land- und forstwirtschaftlicher
+4 Die Gemeinden tragen auch den Mehraufwand für den Unterhalt land- und forstwirtschaftlicher
+
 Güterstrassen, die als Bestandteile des Wanderwegnetzes nicht mit einem Hartbelag versehen werden,
 obschon dieser bei den gegebenen Verhältnissen angezeigt wäre.
-4
-
 §9
 
 Kennzeichnung
 
-Die Gemeinden kennzeichnen die Fuss- und Wanderwege nach den Richtlinien des Bundes und des
+1 Die Gemeinden kennzeichnen die Fuss- und Wanderwege nach den Richtlinien des Bundes und des
+
 Kantons. Dabei arbeiten sie mit den interessierten Organisationen zusammen. Die
 Verwaltungsgerichtsbeschwerde ist ausgeschlossen. 12
-1
 
-2
-
-Für die Zeichen und Einrichtungen auf privatem Grund gilt § 114 des Planungs- und Baugesetzes.
+2 Für die Zeichen und Einrichtungen auf privatem Grund gilt § 114 des Planungs- und Baugesetzes.
 
 § 10
 
 Bau- und Kreditbeschluss
 
-Die Gemeinden beschliessen über den Bau neuer und die Änderung bestehender öffentlicher Fuss- und
+1 Die Gemeinden beschliessen über den Bau neuer und die Änderung bestehender öffentlicher Fuss- und
+
 Wanderwege und über den erforderlichen Kredit. Die Verwaltungsgerichtsbeschwerde ist ausgeschlossen. 13
-1
 
-2
-
-Die Zuständigkeit richtet sich nach der Kreditbefugnis.
+2 Die Zuständigkeit richtet sich nach der Kreditbefugnis.
 
 § 11 14
 
 Bewilligungspflicht
 
-Fuss- und Wanderwege dürfen nur gebaut oder wesentlich geändert werden, wenn ein Wegprojekt bewilligt
-worden ist.
-1
+1 Fuss- und Wanderwege dürfen nur gebaut oder wesentlich geändert werden, wenn ein Wegprojekt bewilligt
 
-Eine Projektbewilligung erübrigt sich, wenn ein Baubewilligungsverfahren nach dem Planungs- und
+worden ist.
+
+2 Eine Projektbewilligung erübrigt sich, wenn ein Baubewilligungsverfahren nach dem Planungs- und
+
 Baugesetz oder ein Projektbewilligungsverfahren nach dem Strassengesetz oder dem Wasserbaugesetz 15
 durchgeführt wird.
-2
+§ 12 16
 
-§ 12
+Bewilligungsverfahren
 
-Bewilligungsverfahren 16
+1 Die Vorschriften in den §§ 188, 191, 192 und 193–195 des Planungs- und Baugesetzes zum
 
-Die Vorschriften in den §§ 188, 191, 192 und 193–195 des Planungs- und Baugesetzes zum
-Baubewilligungsverfahren finden sinngemäss Anwendung. Als Leitbehörde gilt dabei die
-Projektbewilligungsbehörde, sofern keine Baubewilligung erforderlich ist und auch kein
-Projektbewilligungsverfahren nach dem Strassengesetz oder dem Wasserbaugesetz durchzuführen ist. 16
-1
+Baubewilligungsverfahren finden sinngemäss Anwendung. Als Leitbehörde gilt dabei die für die
+Projektbewilligung zuständige Stelle der Gemeinde, sofern keine Baubewilligung erforderlich ist und auch
+kein Projektbewilligungsverfahren nach dem Strassengesetz oder dem Wasserbaugesetz durchzuführen ist.
 
-2
-
-Der Gemeinderat oder die von ihm bezeichnete Stelle leitet allfällige Einspracheverhandlungen. 16
-
-3
-
-Das Wegprojekt ist vom Ersteller auf erkennbare Weise auszustecken.
-
-Ist das Gesuch vorschriftsgemäss eingereicht, ist es vom Gemeinderat öffentlich bekanntzumachen und
-während 20 Tagen zur öffentlichen Einsicht aufzulegen. Den betroffenen Grundeigentümern und
-interessierten Amtsstellen ist vom Gemeinderat mit eingeschriebenem Brief Mitteilung zu machen. In der
-Bekanntmachung und im Brief ist auf die Einsprachemöglichkeit hinzuweisen.
-4
-
-Handelt es sich um kleinere Projekte und haben alle Grundeigentümer schriftlich ihr Einverständnis erklärt,
-kann auf eine öffentliche Planauflage und das Ausstecken verzichtet werden.
-5
+2 Die Gemeinde leitet allfällige Einspracheverhandlungen.
 
 § 13 17
 
 Projektbewilligung
 
-Der Gemeinderat entscheidet nach Ablauf der Einsprachefrist ohne Verzug über das Wegprojekt und die
-dagegen gerichteten öffentlich-rechtlichen Einsprachen, sobald die Stellungnahmen der interessierten
-kantonalen Stellen vorliegen oder die dafür gesetzte Frist unbenützt verstrichen ist.
-1
+1 Die Gemeinde entscheidet nach Ablauf der Einsprachefrist ohne Verzug über das Wegprojekt und die
 
-2
+dagegen gerichteten öffentlich-rechtlichen Einsprachen, sobald die Stellungnahme der interessierten
+kantonalen Stellen vorliegen oder die dafür gesetzte Frist unbenützt verstrichen ist. 17a
 
-Ist die Projektbewilligung mit weiteren Bewilligungen oder Verfügungen zu koordinieren, gelten die
+2 Ist die Projektbewilligung mit weiteren Bewilligungen oder Verfügungen zu koordinieren, gelten die
 
 Bestimmungen der §§ 192a und 196 des Planungs- und Baugesetzes. Wenn keine Baubewilligung
 erforderlich ist, entscheidet als kantonale Behörde
@@ -195,11 +165,10 @@ a. der Regierungsrat, wenn in der gleichen Sache auch ein Entscheid des Regierun
 sonst
 b. die vom Regierungsrat in der Verordnung bezeichnete Behörde.
 
-Der Regierungsrat oder die Behörde nach Absatz 2b erlässt in einem Entscheid alle erforderlichen, mit der
+3 Der Regierungsrat oder die Behörde nach Absatz 2b erlässt in einem Entscheid alle erforderlichen, mit der
+
 Projektbewilligung zu koordinierenden Bewilligungen und Verfügungen kantonaler Behörden und sorgt für
 die inhaltliche Abstimmung der notwendigen Auflagen und Bedingungen.
-3
-
 § 14 18
 
 Vereinfachtes Projektbewilligungsverfahren
@@ -215,20 +184,17 @@ b. das Projekt weder öffentlich bekannt zu machen noch öffentlich aufzulegen i
 c. das Projekt den Anstössern und weiteren betroffenen Grundeigentümern, die dem Vorhaben nicht durch
 Unterschrift zugestimmt haben, mit dem Hinweis bekannt zu geben ist, dass sie innert 10 Tagen Einsprache
 erheben können,
-d. der Gemeinderat oder die von ihm in einem veröffentlichten Beschluss bezeichnete Stelle über das
-Projekt und die Einsprachen entscheidet.
+Unterabsatz d 18a
 § 15 19
 
 Staatsbeiträge an private Fachorganisationen
 
-Der Staat leistet gestützt auf einen Leistungsauftrag Beiträge an die privaten Fachorganisationen, welche bei
-der Planung, Anlage und Erhaltung von Fuss- und Wanderwegen mitwirken. Die
+1 Der Staat leistet gestützt auf einen Leistungsauftrag Beiträge an die privaten Fachorganisationen, welche
+
+bei der Planung, Anlage und Erhaltung von Fuss- und Wanderwegen mitwirken. Die
 Verwaltungsgerichtsbeschwerde ist ausgeschlossen. 20
-1
 
-2
-
-Für die Finanzierung gilt § 83 des Strassengesetzes.
+2 Für die Finanzierung gilt § 83 des Strassengesetzes.
 
 § 16 21
 
@@ -243,19 +209,15 @@ Unterhaltskosten den interessierten Grundeigentümern nach dem Perimeterverfahre
 
 Rücksichtnahme und Koordination
 
-Die Behörden berücksichtigen bei der Erfüllung ihrer Aufgaben die Fuss- und Wanderwege. Werden diese
+1 Die Behörden berücksichtigen bei der Erfüllung ihrer Aufgaben die Fuss- und Wanderwege. Werden diese
+
 betroffen, ist eine Stellungnahme der zuständigen Dienststelle einzuholen.
-1
 
-2
-
-Die Behörden beachten bei der Planung, beim Bau und beim Unterhalt der Wege die Anliegen der Land-
+2 Die Behörden beachten bei der Planung, beim Bau und beim Unterhalt der Wege die Anliegen der Land-
 
 und Waldwirtschaft und des Natur- und Landschaftsschutzes.
 
-3
-
-Fuss-, Wander-, Rad- und Reitwege sind aufeinander abzustimmen.
+3 Fuss-, Wander-, Rad- und Reitwege sind aufeinander abzustimmen.
 
 § 18 23
 
@@ -263,6 +225,7 @@ Fuss-, Wander-, Rad- und Reitwege sind aufeinander abzustimmen.
 
 Die Behörden können Fuss- und Wanderwege in den für den Bau vorgeschriebenen Verfahren ändern oder
 aufheben, wobei Artikel 7 Absätze 1 und 2 FWG anzuwenden ist.
+
 § 19 24
 
 Ersatzkosten
@@ -274,108 +237,99 @@ Massnahme zu tragen.
 II. Radwege
 § 21 26
 § 22
-1
 
 Bau und Unterhalt
 
-Sind Radwege Bestandteile einer Strasse, gelten die Vorschriften des Strassengesetzes.
+1 Sind Radwege Bestandteile einer Strasse, gelten die Vorschriften des Strassengesetzes.
 
-In den übrigen Fällen können die Gemeinden Radwege bauen. Für den Bau und die Finanzierung dieser
+2 In den übrigen Fällen können die Gemeinden Radwege bauen. Für den Bau und die Finanzierung dieser
+
 Radwege gelten sinngemäss die Vorschriften über die Wanderwege, für den Unterhalt der Radwege
 sinngemäss die Vorschriften über die Fusswege. Die Kennzeichnung richtet sich nach den Vorschriften des
 Strassenverkehrsrechts 27 .
-2
 
-Die Gemeinden können bis zu 65 Prozent des Gemeindeanteils der Bau-, Änderungs- und Unterhaltskosten
+3 Die Gemeinden können bis zu 65 Prozent des Gemeindeanteils der Bau-, Änderungs- und Unterhaltskosten
+
 den interessierten Liegenschaftseigentümern nach dem Perimeterverfahren überbinden.
-3
 
 III. Übrige öffentliche Wege
 § 23 28
-Die Gemeinden können öffentliche Wege, wie Ufer- und Reitwege, bauen, ändern, unterhalten und
+1 Die Gemeinden können öffentliche Wege, wie Ufer- und Reitwege, bauen, ändern, unterhalten und
+
 kennzeichnen.
-1
 
-Die Vorschriften in den §§ 7–14 über den Bau und Unterhalt von Fuss- und Wanderwegen finden
+2 Die Vorschriften in den §§ 7–14 über den Bau und Unterhalt von Fuss- und Wanderwegen finden
+
 sinngemäss Anwendung. Bei Reitwegen können die Gemeinden mit privaten Reitorganisationen öffentlichrechtliche Verträge über die Kosten für den Bau und den Unterhalt abschliessen.
-2
 
-3
+3 Vorbehalten bleiben die Bestimmungen des Strassengesetzes über Wege, die Bestandteile einer Strasse
 
-Vorbehalten bleiben die Bestimmungen des Strassengesetzes über Wege, die Bestandteile einer Strasse sind,
-
-und jene über Uferwege in § 9 des Wasserbaugesetzes.
+sind, und jene über Uferwege in § 9 des Wasserbaugesetzes.
 §§ 24 und 25 29
 
 IV. Private Wege
-§ 26
+§ 26 29a
 
 Grundsatz
 
-Private Wege, die Anlagen im Sinn des Rechts darstellen, sind nach den vom Gemeinderat bewilligten
+Private Wege, die Anlagen im Sinn des Rechts darstellen, sind nach den von der Gemeinde bewilligten
 Wegprojekten zu erstellen und zu ändern.
 § 27
 
 Handeln der Gemeinden
 
-Die Gemeinden können private Wege bauen oder ändern, sofern sich die Grundeigentümer nicht
+1 Die Gemeinden können private Wege bauen oder ändern, sofern sich die Grundeigentümer nicht
+
 verständigen können und ein Gesuch interessierter Grundeigentümer vorliegt.
-1
 
-2
+2 Die Gemeinde entscheidet nach dem Auflage- und Einspracheverfahren über das Gesuch und das Projekt.
 
-Der Gemeinderat entscheidet über das Gesuch. Dem Gesuch darf nur entsprochen werden, wenn
+Sie kann vorweg auch nur über das Gesuch befinden. 30
+
+3 Dem Gesuch darf nur entsprochen werden, wenn
 
 a.
 
 der Bau oder die Änderung im Interesse der Erschliessung eines grösseren Gebietes liegt oder
 
-b. die Mehrheit der interessierten Grundeigentümer zustimmt.
+b. die Mehrheit der interessierten Grundeigentümer zustimmt. 30
 
-Der Gemeinderat entscheidet nach dem Auflage- und Einspracheverfahren (§ 13) über das Gesuch und das
-Projekt. Er kann vorweg auch nur über das Gesuch befinden. 30
-3
-
-4
-
-Die Kosten sind vom Gemeinderat nach dem Perimeterverfahren zu verteilen.
+4 Die Kosten sind von der Gemeinde nach dem Perimeterverfahren zu verteilen. 30
 
 § 28
-1
 
 Unterhalt
 
-Die Grundeigentümer tragen die Kosten für den Unterhalt der privaten Wege.
+1 Die Grundeigentümer tragen die Kosten für den Unterhalt der privaten Wege.
 
-Können sich die Grundeigentümer über die Kosten nicht einigen, verteilt sie der Gemeinderat auf Gesuch
-hin nach dem Perimeterverfahren.
-2
+2 Können sich die Grundeigentümer über die Kosten nicht einigen, verteilt sie die Gemeinde auf Gesuch hin
 
-Auf Verlangen der Grundeigentümer kann der Gemeinderat auch Abschnitte bezeichnen, die jeder
-Beteiligte zu unterhalten hat.
-3
+nach dem Perimeterverfahren. 30a
+
+3 Auf Verlangen der Grundeigentümer kann die Gemeinde auch Abschnitte bezeichnen, die jeder Beteiligte
+
+zu unterhalten hat. 30a
 
 V. Rechtliche Sicherung des Zugangs
 § 29
 
 Öffentlicherklärung
 
-Der Gemeinderat kann bestehende Wege öffentlich erklären. Mit der Öffentlicherklärung wird ein Wegrecht
-als Dienstbarkeit enteignet.
-1
+1 Die Gemeinde kann bestehende Wege öffentlich erklären. Mit der Öffentlicherklärung wird ein Wegrecht
 
-Die Vorschriften in § 14 des Strassengesetzes über das Verfahren der Öffentlicherklärung finden
-sinngemäss Anwendung. 31
-2
+als Dienstbarkeit enteignet. 30
 
-Der Gemeinderat lässt die Dienstbarkeit im Grundbuch eintragen. Wird die Öffentlicherklärung aufgehoben,
-kann die Eintragung gelöscht werden.
-3
+2 Die Vorschriften in § 14 des Strassengesetzes über das Verfahren der Öffentlicherklärung finden
 
-Der Gemeinderat kann die Öffentlicherklärung ändern oder aufheben. Bei Wegen, die in den Plänen
-enthalten sind, ist Artikel 7 Absätze 1 und 2 FWG anzuwenden.
-4
+sinngemäss Anwendung. 31a
 
+3 Die Gemeinde lässt die Dienstbarkeit im Grundbuch eintragen. Wird die Öffentlicherklärung aufgehoben,
+
+kann die Eintragung gelöscht werden. 30
+
+4 Die Gemeinde kann die Öffentlicherklärung ändern oder aufheben. Bei Wegen, die in den Plänen enthalten
+
+sind, ist Artikel 7 Absätze 1 und 2 FWG anzuwenden. 30
 § 30
 
 Gemeingebrauch
@@ -392,11 +346,10 @@ Alle in Anwendung dieses Gesetzes erlassenen Entscheide und Beschlüsse können 
 Verwaltungsgerichtsbeschwerde beim Verwaltungsgericht angefochten werden, soweit dieses Gesetz nichts
 anderes bestimmt.
 § 32 33
-1
 
 Einsprache- und Beschwerdebefugnis
 
-Zur Erhebung von Einsprachen und Beschwerden nach diesem Gesetz sind befugt:
+1 Zur Erhebung von Einsprachen und Beschwerden nach diesem Gesetz sind befugt:
 
 a. Personen, die an der Abweisung eines Gesuchs oder an der Änderung oder Aufhebung eines
 angefochtenen Entscheids, Beschlusses oder Entwurfs ein schutzwürdiges Interesse haben,
@@ -415,10 +368,9 @@ e.
 
 andere Personen, Behörden und Organisationen, welche die Rechtsordnung dazu ermächtigt.
 
-Wird vor dem Erlass eines Entscheids oder Beschlusses, der in Anwendung dieses Gesetzes ergeht, ein
-Einspracheverfahren durchgeführt, kann nur Beschwerde erheben,
-2
+2 Wird vor dem Erlass eines Entscheids oder Beschlusses, der in Anwendung dieses Gesetzes ergeht, ein
 
+Einspracheverfahren durchgeführt, kann nur Beschwerde erheben,
 a.
 
 wer sich am Einspracheverfahren als Partei beteiligt hat oder
@@ -428,19 +380,19 @@ b. wer durch den Entscheid oder Beschluss nachträglich in seinen schutzwürdige
 
 Aufsicht und Vollzug
 
-Soweit dieses Gesetz nichts anderes regelt, überwachen die vom Regierungsrat in der Verordnung als
+1 Soweit dieses Gesetz nichts anderes regelt, überwachen die vom Regierungsrat in der Verordnung als
+
 zuständig bezeichneten Dienststellen die Erfüllung der Aufgaben, die sich aus den eidgenössischen
 Vorschriften über Fuss- und Wanderwege und aus diesem Gesetz ergeben. Sie unterstützen die Planung, den
 Bau und den Unterhalt der Fuss- und Wanderwegnetze.
-1
 
-2
+2 Das zuständige Departement übt die Aufsicht über die Belange der Wege aus.
 
-Das zuständige Departement übt die Aufsicht über die Belange der Wege aus.
+3 Der Regierungsrat erlässt Vollzugsvorschriften.
 
-3
+4 Sofern die Gemeinde in ihren rechtsetzenden Erlassen nichts anderes regelt, ist die zuständige Stelle der
 
-Der Regierungsrat erlässt Vollzugsvorschriften.
+Gemeinde der Gemeinderat. 34a
 
 VII. Schlussbestimmungen
 § 34
@@ -453,9 +405,9 @@ Strassengesetz werden gemäss Anhang 36 geändert.
 
 Frist für die Erstellung der Pläne
 
-Die Richtpläne für das Fuss- und Wanderwegnetz sind innert zwei Jahren nach Inkrafttreten dieses Gesetzes
-zu erstellen.
-1
+1 Die Richtpläne für das Fuss- und Wanderwegnetz sind innert zwei Jahren nach Inkrafttreten dieses
+
+Gesetzes zu erstellen.
 
 Absatz 2 37
 § 36
@@ -479,6 +431,7 @@ Der Staatsschreiber: Viktor Baumeler
 6 SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 7 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 120).
 8 SR 704. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+8a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 9 Aufgehoben durch Änderung des Planungs- und Baugesetzes vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
 10 Der Zwischentitel «b. Nutzungsplanung» und § 5 wurden durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004
 120), aufgehoben.
@@ -487,27 +440,32 @@ Der Staatsschreiber: Viktor Baumeler
 13 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 120).
 14 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 120).
 15 SRL Nr. 760. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-16 Gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 120), wurden die Sachüberschrift und die Absätze 1
-und 2 neu gefasst.
+16 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 17 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 120).
+17a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 18 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 120).
+18a Aufgehoben durch Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 19 Fassung gemäss Änderung vom 16. September 1996, in Kraft seit dem 1. Januar 1997 (G 1996 265).
 20 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 120).
 21 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 120).
 22 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 120).
 23 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 120).
 24 Fassung gemäss Änderung vom 16. September 1996, in Kraft seit dem 1. Januar 1997 (G 1996 265).
+
 25 Aufgehoben durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 120).
 26 Aufgehoben durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 120).
-
 27 Vgl. Signalisationsverordnung (SR 714.21) sowie Strassenverkehrsverordnung (SRL Nr. 777).
 28 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 120).
 29 Aufgehoben durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 120).
-30 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 120).
-31 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 120).
+29a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+30 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+30a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+31 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+31a Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 120).
 32 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 120).
 33 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 120).
 34 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 120).
+34a Eingefügt durch Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 35 SRL Nr. 730
 36 Die Gesetzesänderungen, die der Grosse Rat am 23. Oktober 1990 zusammen mit dem Weggesetz beschlossen hat, bilden gemäss § 34
 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 12. Januar 1991 in der Gesetzessammlung
@@ -581,11 +539,23 @@ Titel vor § 5, §§ 5, 20, 21,
 24, 25
 Ingress, §§ 2, 9–18, 23,
 27, 29, 31–33, 35
+§§ 2, 12–14, 26–29, 33
 
 aufgehoben
 
 4.
 
+5.
+
+Änderung
+
+19. 3. 07
+
+K 2007 740
+
+G 2007 108
+
 1
 
+geändert
 geändert
