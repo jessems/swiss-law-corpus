@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/517_517_517"
 title: "Ordinanza del 29 febbraio 1988 sulla caccia e la protezione dei mammiferi e degli uccelli selvatici (Ordinanza sulla caccia, OCP)"
 short: "OCP"
 lang: "it"
-version: "2003-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20030201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20030201-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 su la caccia e la protezione dei mammiferi
 e degli uccelli selvatici
 (Ordinanza sulla caccia OCP)
-del 29 febbraio 1988 (Stato 4 febbraio 2003)
+del 29 febbraio 1988 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 24 della legge del 20 giugno 19861 sulla caccia (legge),
@@ -43,15 +43,15 @@ le armi da fuoco, eccettuate quelle da pugno:
 4. la cui canna è svitabile.
 
 2 Alle armi da fuoco non chiaramente riconoscibili come armi da caccia da parte
-dello specialista si applica la legge federale del 30 giugno 19722 sul materiale bellico.
 
+dello specialista si applica la legge federale del 30 giugno 19722 sul materiale bellico.
 Art. 2
 
 Mezzi ausiliari vietati per l’esercizio della caccia
 
-1 Non possono essere impiegati per l’esercizio della caccia i mezzi ausiliari e i si-
+1 Non possono essere impiegati per l’esercizio della caccia i mezzi ausiliari e i siste-
 
-stemi seguenti:
+mi seguenti:
 a.
 
 lacci, calappi metallici, reti, panioni nonché ami, pinze o pali per la caccia da
@@ -59,7 +59,8 @@ tana;
 
 b.
 
-apparecchi per la riproduzione del suono, ricetrasmittenti, apparecchi elettrici che possono uccidere o stordire; fonti luminose artificiali, specchi o altri
+apparecchi per la riproduzione del suono, ricetrasmittenti, apparecchi elettrici
+che possono uccidere o stordire; fonti luminose artificiali, specchi o altri
 oggetti abbaglianti, apparecchi d’illuminazione di bersagli, dispositivi di
 
 RU 1988 517
@@ -128,9 +129,8 @@ d.
 ritrovare animali feriti.
 
 2 Allestiscono un elenco delle persone autorizzate.
-3 L’Ufficio federale dell’ambiente, delle foreste e del paesaggio5 (Ufficio federale)
-può autorizzare per ricerche scientifiche e azioni di marcatura l’uso di mezzi ausiliari
-vietati.
+3 L’Ufficio federale dell’ambiente5 (Ufficio federale) può autorizzare per ricerche
+scientifiche e azioni di marcatura l’uso di mezzi ausiliari vietati.
 
 Art. 3bis 6
 
@@ -146,16 +146,14 @@ l’anno precedente. I Cantoni emanano le necessarie direttive.
 3
 4
 5
-
 6
 
 2
 
 RU 1988 634
 Introdotta dal n. I dell’O del 15 dic. 1997, in vigore dal 1° apr. 1998 (RU 1998 708).
-Nuova denominazione giusta l’art. 1 del DCF del 23 apr. 1980 concernente l’adattamento
-delle disposizioni di diritto federale alle nuove denominazioni dei dipartimenti e uffici
-(non pubblicato).
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
 Introdotto dal n. I dell’O del 15 dic. 1997, in vigore dal 1° apr. 1998 (RU 1998 708).
 
 Protezione dei mammiferi e degli uccelli selvatici - O
@@ -212,9 +210,10 @@ il genere di intervento previsto.
 3 Comunicano annualmente all’Ufficio federale il luogo, il momento e il risultato
 
 degli interventi.
-4 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (Dipartimento)9 stabilisce in un’ordinanza la regolazione dell’effettivo degli
-stambecchi. Consulta previamente i Cantoni.
+4 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunica-
 
+zioni (Dipartimento)9 stabilisce in un’ordinanza la regolazione dell’effettivo degli
+stambecchi. Consulta previamente i Cantoni.
 Art. 5
 
 Imbalsamatura di animali protetti
@@ -247,8 +246,8 @@ l’airone purpureo, l’airone nano, la cicogna bianca;
 
 Nuovo testo giusta il n. I dell’O del 28 mar. 2001 (RU 2001 1005).
 Nuovo testo giusta il n. I dell’O del 28 mar. 2001 (RU 2001 1005).
-La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
-15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1).
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
 
 3
 
@@ -286,11 +285,9 @@ k.
 il beccafrusone, la passera solitaria, il picchio muraiolo, l’averla grigia,
 l’averla capirossa.
 
-4 La dichiarazione
+4 La dichiarazione deve essere fatta entro quattordici giorni dal momento in cui
 
-deve essere fatta entro quattordici giorni dal momento in cui
 l’animale è portato nel laboratorio dell’imbalsamatore.
-
 5 Il commercio a scopo lucrativo di animali protetti imbalsamati e la pubblicità rela-
 
 tiva sono vietati. I Cantoni possono prevedere eccezioni per il commercio di vecchi
@@ -299,11 +296,9 @@ Art. 6
 
 Tenuta in cattività e cura di animali protetti
 
-1 L’autorizzazione
+1 L’autorizzazione di tenere in cattività e curare animali protetti è accordata sola-
 
-di tenere in cattività e curare animali protetti è accordata
-
-solamente se:
+mente se:
 a.
 
 non è messa in pericolo la sopravvivenza della specie allo stato selvatico; e
@@ -314,6 +309,7 @@ b.
 conservazione delle specie.
 
 2 L’autorizzazione di prodigare cure è inoltre accordata solamente se è provato che
+
 un animale ne ha bisogno. La durata è limitata.
 3 L’Ufficio federale emana direttive sulle cure di rapaci diurni e di strigiformi.
 
@@ -333,7 +329,9 @@ delle specie relative all’importazione, al transito e all’esportazione.
 
 4
 
-RS 453
+[RU 1981 1248 2072, 1987 1480, 1988 517 art. 20 n. 1, 1990 867, 1991 1635, 1998 708 n.
+II 1822 art. 27, 2000 312, 2001 1191 art. 51 n. 1, 2006 4705 n. II 33, 2007 1469 all. 4 n.8.
+RU 2007 2661 art. 42]. Vedi ora l’O del 18 apr. 2007 (RS 453).
 
 Protezione dei mammiferi e degli uccelli selvatici - O
 
@@ -343,9 +341,8 @@ Art. 8
 
 Messa in libertà di animali
 
-1 Gli
+1 Gli animali che non appartengono alla varietà delle specie indigene o causano
 
-animali che non appartengono alla varietà delle specie indigene o causano
 danni ingenti non possono essere messi in libertà. Ciò vale in particolare per le
 seguenti specie:
 Latino
@@ -381,9 +378,11 @@ pernice chukan
 pernice rossa
 
 2 I Cantoni prendono provvedimenti affinché gli animali di cui al capoverso 1 ritornati allo stato selvatico non si propaghino e non si moltiplichino.
-3 Il Dipartimento può, con l’approvazione dei Cantoni interessati, autorizzare la messa in libertà di animali di specie indigene ormai scomparse dalla Svizzera. Va
-provato che:
+3 Il
 
+Dipartimento può, con l’approvazione dei Cantoni interessati, autorizzare la
+messa in libertà di animali di specie indigene ormai scomparse dalla Svizzera. Va
+provato che:
 a.
 
 esiste un biotopo sufficientemente grande adatto alla specie;
@@ -398,6 +397,7 @@ non ne deriva pregiudizio per la salvaguardia della diversità delle specie e
 per le peculiarità genetiche e nemmeno per l’agricoltura e la silvicoltura.
 
 4 L’Ufficio federale può, con l’approvazione dei Cantoni, autorizzare la messa in
+
 libertà di animali di specie protette già esistenti in Svizzera ma minacciate d’estinzione. L’autorizzazione è rilasciata solo se sono adempiute le condizioni del capoverso 3.
 5 Chi vuole mettere in libertà animali deve marcarli e annunciarli (art. 13 cpv. 4).
 
@@ -422,9 +422,7 @@ Art. 1011
 
 Risarcimento e prevenzione dei danni
 
-1 La Confederazione paga ai Cantoni le seguenti indennità per
-
-il risarcimento di
+1 La Confederazione paga ai Cantoni le seguenti indennità per il risarcimento di
 
 danni causati dalla selvaggina:
 a.
@@ -444,7 +442,9 @@ nati alla prevenzione dei danni da selvaggina causati da linci, orsi o lupi..
 5 L’Ufficio federale può ordinare misure contro castori, lontre e aquile che causano
 
 danni rilevanti.12
-6 L’Ufficio federale elabora strategie di tutela delle specie animali ai sensi del capoverso 1. Si tratta segnatamente di definire principi che reggono la protezione, l’abbattimento o la cattura di dette specie, nonché la prevenzione e l’accertamento dei
+6 L’Ufficio federale elabora strategie di tutela delle specie animali ai sensi del capo-
+
+verso 1. Si tratta segnatamente di definire principi che reggono la protezione, l’abbattimento o la cattura di dette specie, nonché la prevenzione e l’accertamento dei
 danni e il risarcimento delle spese causate dalle misure di prevenzione.
 
 Sezione 4: Ricerca
@@ -454,13 +454,16 @@ Ricerca su mammiferi e uccelli selvatici
 
 1 La Confederazione può garantire aiuti finanziari a centri di ricerca e a istituti d’im-
 
-portanza nazionale per attività d’interesse pubblico. Gli aiuti possono essere vincolati a condizioni.
-2 Nell’ambito dei crediti accordatigli, l’Ufficio federale promuove la ricerca, orientata verso la pratica, di biologia della fauna selvatica e d’ornitologia, in particolare le
+portanza nazionale per attività d’interesse pubblico. Gli aiuti possono essere vincolati
+a condizioni.
+2 Nell’ambito dei crediti accordatigli, l’Ufficio federale promuove la ricerca, orien-
+
+tata verso la pratica, di biologia della fauna selvatica e d’ornitologia, in particolare le
 ricerche sulla protezione delle specie, sui pregiudizi arrecati ai biotopi, sui danni
 della selvaggina e sulle malattie degli animali selvatici.
 3 Per promuovere la ricerca scientifica, l’Ufficio federale può, d’intesa con gli organi
-cantonali della caccia, rivolgersi a guardacaccia o a persone autorizzate alla caccia.
 
+cantonali della caccia, rivolgersi a guardacaccia o a persone autorizzate alla caccia.
 Art. 12
 
 Centro svizzero di documentazione per la ricerca sulla selvaggina
@@ -486,15 +489,16 @@ Marcatura di mammiferi e uccelli selvatici
 
 1 I Cantoni possono autorizzare campagne di marcatura di mammiferi e uccelli che
 
-possono essere cacciati purché queste campagne servano a scopi scientifici, alla
-pianificazione della caccia o alla conservazione della diversità della specie.
+possono essere cacciati purché queste campagne servano a scopi scientifici, alla pianificazione della caccia o alla conservazione della diversità della specie.
 2 L’Ufficio federale, sentiti i Cantoni, può autorizzare campagne di marcatura di
+
 mammiferi e uccelli protetti purché queste campagne servano a scopi scientifici o
 alla conservazione della diversità delle specie.
 3 L’Ufficio federale designa gli organi che coordinano le campagne di marcatura.
 Questi stabiliscono il tipo di marcatura, disciplinano l’informazione reciproca sugli
 animali marcati e informano i servizi e le persone partecipanti. Allestiscono annualmente un rapporto per l’Ufficio federale.
 4 Tutti gli animali marcati e messi in libertà devono essere annunciati agli organi di
+
 coordinazione.
 
 Sezione 5: Responsabilità civile
@@ -541,9 +545,10 @@ Caccia
 uccisi e morti nonché gli animali protetti imbalsamati annunciati. Inoltre danno indicazioni sul numero dei cacciatori, sui mezzi ausiliari di caccia vietati che sono stati
 usati e sui mezzi impiegati per la prevenzione e il risarcimento dei danni causati
 dalla selvaggina.
-2 In casi particolari, soprattutto quando l’effettivo di una specie aumenta o diminuisce fortemente, l’Ufficio federale può esigere dai Cantoni altre informazioni statistiche ed emanare direttive sul censimento degli effettivi. Consulta previamente i
-Cantoni.
+2 In casi particolari, soprattutto quando l’effettivo di una specie aumenta o diminui-
 
+sce fortemente, l’Ufficio federale può esigere dai Cantoni altre informazioni statistiche ed emanare direttive sul censimento degli effettivi. Consulta previamente i
+Cantoni.
 Art. 17
 
 Ritiro dell’autorizzazione di caccia
@@ -556,6 +561,7 @@ Ufficio federale15
 
 1 L’Ufficio federale vigila sull’esecuzione della legge.
 2 Esso emana le disposizioni secondo l’articolo 10 capoversi 1 e 3 e l’articolo 11
+
 capoverso 1.16
 
 Sezione 7: Disposizioni finali
@@ -575,7 +581,7 @@ Ingresso, terzo comma
 ...
 Art. 1 cpv. 1 periodo introduttivo, lett. c e cpv. 2
 ...
-
+Art. 5 lett. d a f
 15
 
 16
@@ -584,18 +590,20 @@ Art. 1 cpv. 1 periodo introduttivo, lett. c e cpv. 2
 
 8
 
-Nuovo testo giusta il n. I 28 dell’O del 26 giu. 1996 sulla nuova attribuzione delle competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996 (RU 1996
-2243).
+Nuovo testo giusta il n. I 28 dell’O del 26 giu. 1996 sulla nuova attribuzione delle
+competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996
+(RU 1996 2243).
 Introdotto dal n. I 28 dell’O del 26 giu. 1996 sulla nuova attribuzione delle competenze
 decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996 (RU 1996 2243).
 [RU 1971 851]
-RS 453. Le modificazioni qui appresso sono inserite nell’O menzionata.
+[RU 1981 1248 2072, 1987 1480, 1990 867, 1991 1635, 1998 708 n. II 1822 art. 27, 2000
+312, 2001 1191 art. 51 n. 1, 2006 4705 n. II 33, 2007 1469 all. 4 n. 8. RU 2007 2661 art.
+42].
 
 Protezione dei mammiferi e degli uccelli selvatici - O
 
 922.01
 
-Art. 5 lett. d a f
 ...
 Art. 7
 ...
@@ -609,29 +617,11 @@ Art. 21
 
 Diritto transitorio
 
-1 Finché un Cantone non ha messo in vigore le disposizioni d’esecuzione della legge,
-
-sono tenuti ad esercitare la polizia della caccia:
-a.
-
-i sorveglianti della selvaggina, i guardacaccia e i guardapesca;
-
-b.
-
-il personale forestale;
-
-c.
-
-i funzionari di polizia dei Cantoni e dei Comuni;
-
-d.
-
-le guardie di confine, compatibilmente con le esigenze di servizio.
-
+1 ...21
 2 La pernice, comunemente detta starna, non può essere cacciata sino al 1° aprile
 
-2008.21
-3 ...22
+2008.22
+3 ...23
 
 Art. 22
 
@@ -643,9 +633,12 @@ La presente ordinanza entra in vigore il 1° aprile 1988.
 20
 21
 22
+23
 
 Abrogato dall’art. 6 cpv. 2 dell’O del 1° nov. 1989 sulla comunicazione [RU 1989 2328].
 [RU 1981 1452, 1986 1440. RU 1991 2304 art. 18].
+Abrogato dal n. IV 77 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 Introdotto dal n. I dell’O del 15 dic. 1997, in vigore dal 1° apr. 1998 (RU 1998 708).
 Introdotto dal n. I dell’O del 28 mar. 2001 (RU 2001 1005). Abrogato dal n. I dell’O del
 15 gen. 2003 (RU 2003 269).
