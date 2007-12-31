@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "251.1"
 title: "Code de procédure civile"
 lang: "fr"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/60149/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/60152/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11383"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Code de procédure civile (CPCN)
 
 Etat au
 er
-1 septembre 2007
+1 janvier 2008
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 11 mai 1988, et de la commission
@@ -406,8 +406,6 @@ d'intervention
 
 Art. 32
 
-Procédure
-
 1
 
 La demande d'intervention suspend l'instruction du procès.
@@ -416,6 +414,8 @@ La demande d'intervention suspend l'instruction du procès.
 
 Elle peut être présentée en tout état de cause, mais au plus tard jusqu'à la
 clôture de l'instruction.
+Procédure
+
 Art. 33
 cause.
 
@@ -613,6 +613,7 @@ faire assister
 
 Art. 52 1Lorsque le juge estime qu'une partie est hors d'état d'instruire ellemême son procès avec la clarté nécessaire et dans les formes prescrites, il
 peut lui enjoindre de se faire assister d'un avocat.
+
 5)
 6)
 7)
@@ -1082,10 +1083,6 @@ greffier
 
 Art. 97
 
-c) office du juge
-
-Art. 98
-
 1
 
 Le juge siège en compagnie d'un greffier.
@@ -1093,6 +1090,11 @@ Le juge siège en compagnie d'un greffier.
 2
 
 Exceptionnellement il peut dispenser le greffier d'assister à l'audience.
+
+c) office du juge
+
+Art. 98
+
 1
 
 Le juge exerce la police de l'audience.
@@ -1317,10 +1319,11 @@ Dates
 Art. 1189) Les vacances judiciaires sont fixées:
 a) du 7e jour avant Pâques au 7e jour après Pâques inclusivement;
 b) du 15 juillet au 15 août inclusivement;
-c) du 18 décembre au 1er janvier inclusivement.
+c) du 18 décembre au 2 janvier inclusivement.
 9)
 
-Teneur selon L du 2 octobre 2000 (FO 2000 N° 77) avec effet au 1er février 2001
+Teneur selon L du 2 octobre 2000 (FO 2000 N° 77) avec effet au 1er février 2001 et L du
+7 novembre 2007 (FO 2007 N° 86)
 
 15
 
@@ -2366,19 +2369,12 @@ la cause.
 La partie interrogée répond en principe sans se servir d'aucun rapport écrit. Si
 cela paraît nécessaire, et notamment lorsqu'il s'agit de dates ou de chiffres, le
 juge peut l'autoriser à consulter des écritures.
-1
-
 But de
 l'interrogatoire
 
 Art. 226
 
-Personnes
-interrogées
-
-Art. 227 1La partie qui procède par l'organe d'un représentant légal est
-interrogée personnellement si elle est capable de discernement et si elle a ellemême fait des constatations utiles à la cause; sinon, le juge entend le
-représentant.
+1
 
 L'interrogatoire est destiné à provoquer l'aveu.
 
@@ -2386,6 +2382,12 @@ L'interrogatoire est destiné à provoquer l'aveu.
 
 L'affirmation d'une partie ne fait pas foi en sa faveur.
 
+Personnes
+interrogées
+
+Art. 227 1La partie qui procède par l'organe d'un représentant légal est
+interrogée personnellement si elle est capable de discernement et si elle a ellemême fait des constatations utiles à la cause; sinon, le juge entend le
+représentant.
 2
 
 Dans le cas des personnes morales, la partie qui requiert l'interrogatoire
@@ -3623,8 +3625,6 @@ Section 3: De l'instruction
 Objet de
 l'audience
 
-Office du juge
-
 Art. 346
 
 1
@@ -3635,11 +3635,14 @@ A l'audience, les parties s'expliquent oralement sur la contestation.
 
 Quand le défendeur oppose une demande reconventionnelle, le juge décide
 s'il y a lieu de renvoyer l'instruction à une autre audience.
+Office du juge
+
 Art. 347
 
 1
 
 Le juge s'efforce de concilier les parties.
+
 43
 
 251.1
@@ -4608,6 +4611,7 @@ c) pour violation des règles essentielles de la procédure.
 
 Lorsqu'il est dirigé contre un jugement au fond, le recours est également
 recevable pour rejet, sans motifs suffisants, des moyens de preuve proposés.
+
 46)
 
 54
@@ -4701,6 +4705,7 @@ Art. 425 La Cour peut assigner les parties devant elle pour entendre leurs
 explications, requérir un rapport du juge qui a rendu la décision attaquée, et
 ordonner tout complément d'instruction nécessaire pour la vérification des
 faits.
+
 55
 
 251.1
@@ -7182,6 +7187,7 @@ Office du juge .................................................................
 Décision incombant au président du tribunal de district .......................
 Autres contestations .............................................................................
 Effets ....................................................................................................
+
 80
 
 448
@@ -7545,6 +7551,7 @@ Divorce
 – accord partiel ....................................................................
 365, 367
 – dispositions générales .................................................... 295, al. 2, 357–362
+
 83
 
 251.1
@@ -7598,6 +7605,7 @@ Expulsion d'un locataire ou d'un fermier ................................
 440
 128
 138, 140, 141
+
 359-359c, 364a
 360-360b
 65
@@ -7631,6 +7639,7 @@ For ............................................................................
 – lieu de commission du délit ..........................................
 – prorogation ........................................................................
 Force de chose jugée ............................................................
+
 84
 
 258
@@ -7741,6 +7750,7 @@ Jugement .......................................................................
 187–193
 333–334
 340
+
 85
 
 251.1
@@ -7853,6 +7863,7 @@ Office du juge
 179, 324, 347
 – en matière de partage .......................................................
 474
+
 86
 
 251.1
@@ -7950,6 +7961,7 @@ Procédure
 390–397
 – de partage ....................................................................
 471–477
+
 87
 
 251.1
@@ -8053,6 +8065,7 @@ alimentaire ....................................................................
 396
 Requête commune ...............................................
 295, 363–367, 370–370a
+
 88
 
 251.1
