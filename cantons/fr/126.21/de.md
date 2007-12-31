@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "126.21"
 title: "Tarif der Verwaltungsgebühren"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/23173/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/23175/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5274"
 format: "pdf"
 ---
@@ -24,9 +24,9 @@ beschliesst:
 Art. 1
 Die Gebühren für Verrichtungen des Grossen Rates, des Wahlkollegiums,
 des Staatsrates, des Kantonsgerichtes, der Direktionen und der
-Staatskanzlei werden gemäss nachfolgendem Tarif festgesetzt, unbeschadet
-der in den Gesetzen vorgesehenen Abgaben, Gebühren, Stempelabgaben
-und Einregistrierungsgebühren, der Kosten und Auslagen:
+Staatskanzlei werden gemäss nachfolgendem Tarif festgesetzt,
+unbeschadet der in den Gesetzen vorgesehenen Abgaben, Gebühren,
+Stempelabgaben und Einregistrierungsgebühren, der Kosten und Auslagen:
 Konzessionen, Bewilligungen, Genehmigungen
 Fr.
 
@@ -75,12 +75,9 @@ Prüfung
 und
 Genehmigung
 von
-Bebauungs-,
-Alignements-,
-Erweiterungs-,
-Parzellierungsund
-andern ähnlichen Plänen und deren
-Änderung
+Bebauungs-, Alignements-, Baugrenzen-,
+Parzellierungs- und andern ähnlichen
+Plänen und deren Änderung
 b)
 Prüfung und Genehmigung von Plänen
 betreffend
@@ -124,10 +121,11 @@ Erteilung einer Bewilligung oder einer
 Stellungnahme für die Erstellung oder
 den Betrieb von Rohrleitungsanlagen zur
 Beförderung flüssiger oder gasförmiger
+Brenn- oder Treibstoffe
 
 150–3500
 
-100–5000
+400–10 000
 
 100–2000
 
@@ -138,6 +136,8 @@ Beförderung flüssiger oder gasförmiger
 150–3000
 50–3000
 
+500–5000
+
 2
 
 Verwaltungsgebühren – T
@@ -145,12 +145,12 @@ Verwaltungsgebühren – T
 126.21
 Fr.
 
+l)
+
 7.
 
 8.
 
-Brenn- oder Treibstoffe
-l)
 Entscheid zur Abfallbewirtschaftung
 (Bewilligung
 zum
@@ -203,10 +203,9 @@ Für das Bau- und Raumplanungsamt:
 – Grundgebühr pro Dossier
 – Gebühr nach Betrag der projektierten
 Arbeiten:
+• bis 2 000 000 Franken
 
-500–5000
-
-100–3000
+100–5 000
 
 30
 60
@@ -221,6 +220,7 @@ Arbeiten:
 
 80
 
+2‰
 3
 
 Verwaltungsgebühren – T
@@ -229,11 +229,9 @@ Verwaltungsgebühren – T
 Fr.
 
 •
-•
 
 9.
 
-bis 2 000 000 Franken
 von 2 000 000 bis 5 000 000
 Franken
 • feste Gebühr für projektierte
@@ -246,7 +244,7 @@ Projekte wird nur die Grundgebühr
 berechnet. Bei besonders komplizierten
 Projekten kann die Gebühr um bis zu
 50 % erhöht werden.
-Für die anderen Verwaltungsstellen:
+Für die anderen Verwaltungsstellen
 f)
 ...
 g)
@@ -285,13 +283,14 @@ h)
 ...
 i)
 ...
+j)
+Bewilligung zum Betrieb eines Friedhofs
 
-2‰
 1‰
 
 7000
 
-80–5000
+100–10 000
 
 50–500
 100–500
@@ -304,18 +303,13 @@ i)
 
 150–250
 
+100–500
 4
 
 Verwaltungsgebühren – T
 
 126.21
 Fr.
-
-j)
-
-Bewilligung zum Betrieb eines Friedhofs
-
-100–500
 
 Einbürgerung und Bürgerrechtsentlassung
 10.
@@ -331,7 +325,8 @@ Bewilligung zur unselbständigen Ausübung des
 12bis.
 Arzt-, Zahnarzt-, Tierarzt-, Apotheker- oder
 Chiropraktorenberufs
-Bewilligung zur Ausübung des Arzt-, Zahnarzt12ter.
+ter
+Bewilligung zur Ausübung des Arzt-, Zahnarzt12 .
 , Tierarzt-, Apotheker- oder Chiropraktorenberufs als Assistentin oder Assistent
 13.
 Bewilligung zur selbständigen Berufsausübung
@@ -348,11 +343,12 @@ Physiotherapeutin/Physiotherapeut,
 Podologin/Podologe, PsychologinPsychotherapeutin/PsychologePsychotherapeut,
 Rettungssanitäterin/Rettungssanitäter,
 Zahntechnikerin/ Zahntechniker
+bis
 Bewilligung
 zur
 selbständigen
 oder
-13bis.
+13 .
 unselbständigen
 Berufsausübung
 für
@@ -360,6 +356,7 @@ Gesundheitsfachleute,
 die
 schon
 eine
+Bewilligung in einem anderen Kanton haben
 
 600
 
@@ -369,6 +366,7 @@ eine
 
 100–200
 
+0–600
 5
 
 Verwaltungsgebühren – T
@@ -383,7 +381,6 @@ Fr.
 18.
 19.
 
-Bewilligung in einem anderen Kanton haben
 Stellvertretungsbewilligung
 ...
 ...
@@ -432,8 +429,8 @@ Fotokopie, pro A-4-Seite
 26.
 Verrichtungen der kantonalen Verwaltung im
 Interesse von Gemeinden oder Privaten und
+Konsultationen ähnlicher Natur
 
-0–600
 50–200
 
 600
@@ -452,6 +449,8 @@ Interesse von Gemeinden oder Privaten und
 1
 0.50
 
+50–1500
+
 6
 
 Verwaltungsgebühren – T
@@ -466,10 +465,10 @@ Fr.
 29.
 30.
 
-Konsultationen ähnlicher Natur
 a)
-Übergabe einer Gemeindekasse
 b)
+
+Übergabe einer Gemeindekasse
 Finanzplanung einer Gemeinde oder
 eines Gemeindeverbandes
 c)
@@ -502,7 +501,6 @@ usw.)
 ...
 Amtliche Übersetzung, je Seite
 
-50–1500
 200–3000
 200–6000
 200–50 000
@@ -538,7 +536,8 @@ Vorsorgeeinrichtung
 35.
 Definitive Registrierung
 150–2000
-
+36.
+Änderung oder Löschung eines Vermerks im
 7
 
 Verwaltungsgebühren – T
@@ -546,14 +545,12 @@ Verwaltungsgebühren – T
 126.21
 Fr.
 
-36.
 37.
 38.
 39.
 
 40.
 
-Änderung oder Löschung eines Vermerks im
 Register
 100
 Auszug aus dem Register

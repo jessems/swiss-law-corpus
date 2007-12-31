@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "126.21"
 title: "Tarif der Verwaltungsgebühren"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/23173/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/23175/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5274"
 format: "pdf"
 ---
@@ -25,8 +25,8 @@ Art. 1
 Les émoluments à percevoir pour les actes émanant du Grand Conseil, du
 Collège électoral, du Conseil d’Etat, du Tribunal cantonal, des Directions
 et de la Chancellerie cantonale sont fixés, selon le tarif suivant, sans
-préjudice des taxes et émoluments prévus dans les lois, des droits de timbre
-et d’enregistrement, des frais et débours :
+préjudice des taxes et émoluments prévus dans les lois, des droits de
+timbre et d’enregistrement, des frais et débours :
 Concessions, autorisations, approbations
 Fr.
 
@@ -71,11 +71,13 @@ l’Etat
 caractère financier)
 a)
 Examen et approbation de plans
-d’aménagement,
-d’alignement,
-d’extension, de parcellement et
-autres semblables, et modification
-de ces plans
+d’aménagement, d’alignement, des
+limites
+de
+construction,
+de
+parcellement et autres semblables,
+et modification de ces plans
 b)
 Examen et approbation de plans de
 constructions, de reconstruction,
@@ -124,7 +126,7 @@ combustibles ou carburants liquides
 
 150–3500
 
-100–5000
+400–10 000
 
 100–2000
 
@@ -143,17 +145,17 @@ Emoluments administratifs – T
 126.21
 Fr.
 
-7.
-
-8.
-
 ou gazeux
-l)
 Décision en matière de gestion de
 déchets (autorisation d’aménager et
-d’exploiter des décharges, exploitation d’installations d’élimination,
-transport de déchets spéciaux,
-vidange, assainissement, etc.)
+d’exploiter
+des
+décharges,
+exploitation
+d’installations
+d’élimination, transport de déchets
+spéciaux, vidange, assainissement,
+etc.)
 Autorisations accordées aux particuliers :
 a)
 ...
@@ -198,7 +200,13 @@ de l’aménagement :
 
 500–5000
 
-100–3000
+l)
+
+7.
+
+8.
+
+100–5 000
 
 30
 60
@@ -287,7 +295,7 @@ engagement du bétail
 
 7000
 
-80–5000
+100–10 000
 
 50–500
 100–500
@@ -359,8 +367,8 @@ Autorisation de pratique à titre dépendant
 de chiropraticien/ne, de médecin, de
 médecin dentiste, de médecin vétérinaire
 ou de pharmacien/ne
-12ter.
 Autorisation de pratique en qualité
+12ter.
 d’assistant/e
 des
 professions
