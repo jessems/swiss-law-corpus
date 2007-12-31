@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "341.1.12"
 title: "Reglement über die Gefangenen und Verwahrten der Anstalten von Bellechasse"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/19394/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/19396/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4500"
 format: "pdf"
 ---
@@ -67,9 +67,8 @@ Vollzugs unterstellt.
 der Verurteilten unterstellt. Für sie ist das System des stufenweisen
 Vollzugs nicht anwendbar.
 Art. 3
-
 b) Des Heims Tannenhof
-Heim Tannenhof dient der Aufnahme von Verwahrten, d.h. von
+1 Das Heim Tannenhof dient der Aufnahme von Verwahrten, d.h. von
 Personen, gegen die eine fürsorgerische Freiheitsentziehung angeordnet
 wurde, sowie von Personen, die in Anwendung der Artikel 43 und 44 des
 Schweizerischen Strafgesetzbuches eingewiesen werden.
@@ -78,14 +77,9 @@ Personen, die keiner besonderen medizinischen Versorgung bedürfen, eine
 geeignete Betreuung bietet.
 3 Im Heim können ebenfalls Gefangene aufgenommen werden, die zu einer
 kurzen Freiheitsstrafe verurteilt worden sind.
-1 Das
-
 Art. 4
-
 c) Abweichungen
-
 1 Die Direktion der Anstalten kann aus Gründen der Sicherheit, der Arbeit,
-
 der Gesundheit oder der Ausbildung von den Bestimmungen über die
 Einweisung der Insassen abweichen.
 2 Sie kann den Gefangenen im stufenweisen Strafvollzug Erleichterungen
@@ -122,16 +116,21 @@ Schadenersatz verpflichtet.
 vornehmen.
 Art. 7
 Wiedergutmachung zugunsten der geschädigten Person
-1 Der Vollzug der Zuchthaus- und der Gefängnisstrafen muss die
+Der Vollzug der Zuchthaus- und der Gefängnisstrafen muss die
 Wiedergutmachung zugunsten der geschädigten Person fördern.
 2 Zu diesem Zweck unterstützt die Direktion die Versöhnung zwischen
 dem Insassen und der geschädigten Person. Sie kann im Rahmen der
 Bestimmungen über den Verdienstanteil die notwendigen Abzüge zur
 Wiedergutmachung des der geschädigten Person zugefügten Schadens
 vornehmen.
+1
+
 Art. 8
+
 Bearbeiten der persönlichen Daten der Insassen
+
 1 Die Direktion führt für jeden Insassen eine Verwaltungsakte, die die zum
+
 Vollzug der Strafe notwendigen persönlichen Daten enthält. Diese Daten
 werden vor oder im Laufe der Inhaftierung insbesondere bei den
 Gerichtsbehörden und den Einweisungsbehörden gesammelt.
@@ -178,7 +177,7 @@ Anstandsregeln verletzt oder missbräuchlich vorgeht, macht sich
 disziplinarisch strafbar.
 Art. 11
 2. Aufsichtsbeschwerde gegen den Direktor
-Aufsichtsbeschwerden gegen den Direktor werden direkt an die
+1 Aufsichtsbeschwerden gegen den Direktor werden direkt an die
 Sicherheits- und Justizdirektion gerichtet, die die Verwaltungskommission
 darüber informiert.
 2 Die Sicherheits- und Justizdirektion unterbreitet dem Direktor die
@@ -187,7 +186,6 @@ Verwaltungskommission mit der Durchführung einer Untersuchung
 beauftragen.
 3 Der Entscheid über die Aufsichtsbeschwerde wird dem Beschwerdeführer
 schriftlich eröffnet.
-1
 
 4
 
@@ -217,7 +215,7 @@ Art. 13
 Aufsichtsbeschwerde betroffen ist, kann bei der Sicherheits- und
 Justizdirektion eine Beschwerde erheben. Die durch die Sicherheits- und
 Justizdirektion in erster Instanz oder auf Beschwerde hin getroffenen
-Entscheide können mit Beschwerde beim Verwaltungsgericht angefochten
+Entscheide können mit Beschwerde beim Kantonsgericht angefochten
 werden.
 2 Die Beschwerde muss schriftlich abgefasst sein und Beschwerdegründe,
 Anträge und Beweismittel enthalten. Sie muss innert dreissig Tagen ab
@@ -250,9 +248,12 @@ vorgenommen.
 Vermerk des Einweisungsbefehls der zuständigen Behörde und der Angabe
 der zu vollziehenden Strafe oder Massnahme.
 Art. 16
+
 Hygiene
+
 1 Jeder Neueintretende muss ein Bad nehmen oder duschen.
 2 Er kann aus Gründen der Hygiene oder der Arbeit verpflichtet werden,
+
 sich die Haare schneiden zu lassen.
 Art. 17
 
@@ -317,11 +318,8 @@ Anstalten eingeteilt.
 2 Er wird in eine Zelle geführt. Das Inventar der Zelle wird gemäss Artikel
 23 Abs. 3 erstellt.
 Art. 21
-
 Eintrittsgespräche
-
 1 Der Neueintretende muss innert kurzer Frist vom Direktor oder seinem
-
 Stellvertreter und von anderen Mitarbeitern über seine Rechte und
 Pflichten sowie über den Betriebsablauf informiert werden. Ausserdem
 wird er darüber informiert, dass über den Vollzug der Strafe oder der
@@ -559,8 +557,11 @@ Die Direktion organisiert Unterhaltungsanlässe wie Konzerte,
 Besprechungen, Vorträge, Film- und Videovorführungen oder
 Theateraufführungen.
 Art. 43
+
 Lektüre
+
 1 Die Direktion stellt den Insassen eine Bibliothek zur Verfügung; sie setzt
+
 die Zutrittsbedingungen fest. Die Insassen dürfen Bücher ausleihen. Sie
 
 12
@@ -575,15 +576,10 @@ erhalten.
 Zeitschriften oder andere Informationsträger erwerben. Diese Käufe dürfen
 nur mit dem verfügbaren Betrag des Verdienstanteils bezahlt werden.
 Art. 44
-
 Fortbildungskurse
-
 1 Die Insassen dürfen zu den von der Direktion festgesetzten Bedingungen
-
 theoretische Ausbildungskurse besuchen. Auch Fernkurse sind zugelassen.
-
 2 Die Ausbildung kann umfassen:
-
 a) eine allgemeine Fortbildung für Insassen, deren Schulkenntnisse
 ungenügend sind oder die ihre Allgemeinbildung erweitern möchten;
 b) eine theoretische berufliche Ausbildung für jene, die eine Lehre
@@ -649,6 +645,7 @@ b) Spitaleinweisung
 Über die Einweisung eines Insassen in ein Spital entscheidet der
 Anstaltsarzt. In dringenden Fällen kann jedoch die Direktion die
 Spitaleinweisung anordnen.
+
 Art. 51
 Zahnärztliche Versorgung
 Der Insasse hat Anspruch auf eine angemessene zahnärztliche
@@ -780,7 +777,7 @@ nicht kontrolliert wird.
 
 Art. 60
 c) Von der Direktion getroffene Massnahme
-1 Offensichtlich ehrverletzende Briefe, solche, die schwere Drohungen
+Offensichtlich ehrverletzende Briefe, solche, die schwere Drohungen
 enthalten oder deren Inhalt die Ordnung und die Sicherheit gefährden
 können, werden weder abgeschickt noch verteilt. Der Absender wird davon
 in Kenntnis gesetzt; im Wiederholungsfall wird er nicht mehr
@@ -793,6 +790,7 @@ geschrieben sind, auf Kosten des Insassen übersetzen lassen, wenn sie
 genügend Gründe hat anzunehmen, dass der Inhalt gegen die
 Bestimmungen von Absatz 1 verstösst. Sie kann dafür einen
 Kostenvorschuss verlangen.
+1
 
 17
 
@@ -830,11 +828,8 @@ Anwendung dieses Reglementes beschlagnahmt wird.
 4 Die Insassen können von der Direktion die Erlaubnis erhalten, auf eigene
 Kosten und Gefahr Pakete mit der Post zu verschicken.
 Art. 64
-
 Geldempfang und Geldsendungen
-
 1 Alle geringen Geldbeträge, die der Insasse während seines Aufenthaltes
-
 erhält oder bringt, werden gegen Quittung auf das Verdienstanteil-Konto
 überwiesen. Die übrigen Beträge werden auf das Depotkonto einbezahlt.
 2 Die Insassen können von der Direktion zu Geldüberweisungen an
@@ -955,7 +950,7 @@ werden durch die Bestimmungen des Gesetzes über die Kantonspolizei
 geregelt, die sinngemäss gelten.
 Art. 71
 Identitätskontrolle und erkennungsdienstliche Massnahmen
-Das Personal der Anstalten ist befugt, bei Insassen und Besuchern
+1 Das Personal der Anstalten ist befugt, bei Insassen und Besuchern
 Identitätskontrollen vorzunehmen.
 2 Der Besucher, der sich weigert, sich auszuweisen, kann bis zum
 Eintreffen der Polizei zwecks Identifizierung zurückgehalten werden,
@@ -964,8 +959,6 @@ begangen hat oder vorbereitet oder dass er von der Polizei gesucht wird.
 3 Zu Beginn ihrer Inhaftierung oder Verwahrung müssen sich die Insassen
 erkennungsdienstlichen Massnahmen wie fotografischen Aufnahmen und
 dem Anfertigen von Fingerabdrücken unterziehen.
-1
-
 Art. 72
 
 Durchsuchung
@@ -994,8 +987,11 @@ Abwesenheit durch seinen Stellvertreter angeordnet werden.
 4 Die Bestimmungen des Artikels 71 Abs. 2 sind anwendbar beim
 Besucher, der eine Durchsuchung verweigert.
 Art. 73
+
 b) Modalitäten
+
 1 Die Durchsuchung muss so schonend wie möglich durchgeführt werden.
+
 Ausser wenn es die unmittelbare Sicherheit erfordert, kann die Person nur
 durch eine Person gleichen Geschlechts durchsucht werden.
 2 Die Leibesvisitation der Insassen ist von einem Arzt oder, in
@@ -1020,10 +1016,11 @@ zu verwirklichen.
 Dringlichkeitsfällen, die Hilfe der Polizei an.
 Art. 76
 Beschlagnahme
-1 Die Gegenstände und die Stoffe, deren Besitz verboten ist, können
+Die Gegenstände und die Stoffe, deren Besitz verboten ist, können
 beschlagnahmt werden. Es wird ein Protokoll darüber erstellt.
 2 Anstelle der Rückgabe an die berechtigte Person kann die Direktion
 anordnen, dass die beschlagnahmten Gegenstände und Stoffe
+1
 
 22
 
@@ -1122,7 +1119,6 @@ ausserhalb der Anstalten;
 j) missbräuchlicher Beschwerden oder solcher, deren Inhalt die
 Anstandsregeln verletzt;
 k) jeder Handlung, die unter das Strafgesetz fällt.
-
 24
 
 Anstalten von Bellechasse, Gefangene – R
@@ -1159,11 +1155,8 @@ die Dauer von elf bis dreissig Tagen verhängen.
 2 Sie entscheidet, ob und wieweit der Vollzug des scharfen Zellenarrests
 etappenweise erfolgen kann.
 Art. 84
-
 Kontrollen
-
 1 Der Arzt prüft mindestens einmal pro Woche spätestens aber nach drei
-
 Tagen, den Gesundheitszustand des Insassen, der einen scharfen
 Zellenarrest verbüsst.
 2 Der Anstaltsseelsorger und der Mitarbeiter des sozialtherapeutischen
@@ -1199,18 +1192,15 @@ Justizdirektion eine Rechtfertigungsschrift zustellen kann. Der Direktor
 4 Das Verfahren erfolgt in Französisch oder Deutsch, je nachdem, welche
 Sprache die betroffene Person gewählt hat.
 Art. 86
-
 b) Entscheid und Beschwerde
-
 1 Nach Abschluss der Untersuchung teilt der Direktor der Anstalten oder
-
 gegebenenfalls die Sicherheits- und Justizdirektion den Entscheid gemäss
 den im Gesetz festgehaltenen Modalitäten mit.
 2 Wer durch einen Disziplinarentscheid des Direktors der Anstalten
 betroffen ist, kann bei der Sicherheits- und Justizdirektion Beschwerde
 einreichen. Die von der Sicherheits- und Justizdirektion in erster Instanz
 oder auf Beschwerde hin getroffenen Entscheide können mit Beschwerde
-beim Verwaltungsgericht angefochten werden.
+beim Kantonsgericht angefochten werden.
 3 Die Beschwerde muss schriftlich abgefasst sein und Beschwerdegründe,
 Anträge und Beweismittel enthalten. Sie muss innert dreissig Tagen ab
 Zustellung des Entscheides bei der zuständigen Behörde eingereicht

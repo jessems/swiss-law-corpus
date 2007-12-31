@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "341.1.12"
 title: "Reglement über die Gefangenen und Verwahrten der Anstalten von Bellechasse"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/19394/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/19396/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4500"
 format: "pdf"
 ---
@@ -74,23 +74,22 @@ particuliers.
 3 Le foyer peut également accueillir des détenus condamnés à de courtes
 peines.
 Art. 4
-
 c) Dérogations
-
 1 La direction des Etablissements peut déroger aux dispositions concernant
-
 l’affectation des détenus pour des motifs de sécurité, de travail, de santé ou
 de formation.
 2 Elle peut décider d’allégements au régime progressif des détenus qui
 manifestent leur volonté de s’amender.
 Art. 5
 Respect des prescriptions et information
-1 Les détenus doivent se conformer aux dispositions légales et
+Les détenus doivent se conformer aux dispositions légales et
 réglementaires ainsi qu’à toutes les instructions générales ou particulières
 de la direction.
 2 Ils sont soumis à la discipline de l’établissement et doivent se conformer
 aux ordres généraux ou particuliers émanant du directeur ou du personnel
 au service des Etablissements.
+1
+
 2
 
 Etablissements de Bellechasse, détenus – R
@@ -184,8 +183,8 @@ Art. 13
 1 Les personnes atteintes par une décision du directeur rendue sur plainte
 peuvent recourir auprès de la Direction de la sécurité et de la justice. Les
 décisions de la Direction de la sécurité et de la justice rendues en première
-instance ou sur recours sont sujettes à recours auprès du Tribunal
-administratif.
+instance ou sur recours sont sujettes à recours auprès du Tribunal cantonal.
+
 4
 
 Etablissements de Bellechasse, détenus – R
@@ -209,11 +208,8 @@ Les détenus ne sont admis dans les Etablissements qu’en vertu d’un ordre
 écrit d’exécution de peine ou d’internement émanant de l’autorité
 compétente.
 Art. 15
-
 Formalités administratives
-
 1 Tout nouvel arrivant est reçu par le surveillant-chef du bâtiment cellulaire
-
 ou son remplaçant.
 2 Le détenu est identifié et fouillé conformément aux dispositions
 concernant les mesures de contrainte.
@@ -265,11 +261,8 @@ objets et les valeurs ne sont pas restitués avant la prescription de la peine
 ou de la mesure ; ils peuvent dans ces cas être remis à l’autorité de
 placement compétente.
 Art. 19
-
 Dépôt et remise de vêtements
-
 1 A son arrivée ou au retour d’une sortie, le détenu remet ses vêtements
-
 civil et son linge personnel. Ces objets sont inventoriés ; ils sont au besoin
 réparés, aux frais du détenu, par les soins des Etablissements puis
 conservés jusqu’au terme de la détention ou de l’internement.
@@ -306,10 +299,15 @@ notamment au sujet du courrier, des visites et de l’usage du téléphone.
 CHAPITRE 3
 Service intérieur
 Art. 23
+
 Cellule
+
 1 Le détenu dispose d’une cellule individuelle ou collective. En cas de
+
 nécessité, il peut être logé en dortoir.
+
 2 Le détenu est responsable de l’ordre et de la propreté dans la cellule, Il
+
 répond des objets mis à sa disposition, comme aussi du bon entretien du
 mobilier et des installations.
 3 Un inventaire de la cellule est établi en deux exemplaires. Cet inventaire
@@ -319,7 +317,9 @@ personnels dont le détenu peut disposer dans sa cellule.
 4 Sauf autorisation de la direction, il est interdit de poser un dispositif
 permettant de bloquer de l’intérieur la porte de la cellule.
 Art. 24
+
 Fermeture des portes
+
 1 Au bâtiment cellulaire du pénitencier, les portes sont fermées à clef.
 2 Au pavillon et au foyer La Sapinière, la fermeture des portes fait l’objet
 d’instructions spéciales de la direction.
@@ -398,11 +398,8 @@ lui est pas permis de s’éloigner d’un groupe de travail sans l’autorisati
 de son chef.
 
 Art. 33
-
 Apprentissages et études
-
 1 Dans la mesure des possibilités des Etablissements, les détenus qui n’ont
-
 pas de formation ou qui veulent poursuivre des études peuvent faire un
 apprentissage avec examen final ou des études en vue de se présenter à des
 examens, si les conditions ci-après sont réunies :
@@ -483,15 +480,21 @@ tenant compte des impératifs liés à l’exécution des peines.
 mesure où elles importunent les voisins ou les codétenus. Toute activité
 bruyante est interdite à partir de 20 heures et le dimanche.
 Art. 40
+
 Instruments et appareils
+
 1 Les détenus peuvent jouer d’un instrument de musique dans leur cellule.
 2 L’usage d’appareils tels que télévisions, radios, ordinateurs personnels et
+
 lecteurs de cassettes ou de disques compacts est réglé par la direction.
 3 Pour l’usage d’un enregistreur de sons ou d’autres données, une
 autorisation spéciale de la direction est nécessaire.
 Art. 41
+
 Travaux d’agrément
+
 1 Les détenus peuvent exécuter des travaux artistiques ou de bricolage dans
+
 leur cellule ou dans les locaux aménagés à cet effet.
 2 Les détenus dont le comportement donne satisfaction peuvent faire,
 durant leurs loisirs, des travaux rémunérés, fournis par la direction, dont le
@@ -561,11 +564,8 @@ l’intéressé ne formule pas de demande.
 sans délai à la direction les détenus qui exigent un examen médical
 immédiat.
 Art. 47
-
 Examen médical d’entrée
-
 1 Tout arrivant doit subir un examen médical approfondi, dans le délai
-
 d’une semaine, par le médecin des Etablissements.
 2 Dans les cas graves ou douteux, le médecin peut prescrire qu’un examen
 soit effectué dans un établissement hospitalier ou par un spécialiste.
@@ -607,12 +607,14 @@ suite, des soins nécessaires mais non urgents peuvent être prodigués.
 3 Les dispositions prises par les autorités concordataires sont réservées.
 Art. 52
 Soins psychiatriques et psychothérapeutiques
-1 Le détenu peut consulter le psychiatre ou le psychothérapeute des
+Le détenu peut consulter le psychiatre ou le psychothérapeute des
 Etablissements selon les conditions déterminées par la direction.
 2 Dans certains cas, le détenu peut être astreint à consulter ces spécialistes
 pour améliorer les chances de rééducation et de réinsertion sociale ou pour
 diminuer les risques de mise en danger de l’ordre et de la sécurité publics.
 3 Les articles 47 à 50 sont applicables par analogie.
+1
+
 Art. 53
 Frais
 1 La prise en charge des frais médicaux et pharmaceutiques est régie par les
@@ -696,11 +698,8 @@ d’être envoyées aux autorités compétentes.
 4 Des restrictions peuvent être décidées par la direction si et dans la mesure
 où l’ordre et le bon fonctionnement des Etablissements l’exigent.
 Art. 59
-
 b) Contrôles
-
 1 En principe, les lettres écrites par le détenu et celles qui lui sont adressées
-
 sont soumises au contrôle de la direction, à l’exception du courrier échangé
 avec l’autorité judiciaire, la Direction de la sécurité et de la justice, le
 Ministère public ou son défenseur pénal. En cas d’abus, la Direction de la
@@ -711,7 +710,7 @@ contrôle avec un ecclésiastique, un médecin, un notaire, un tuteur ainsi
 qu’avec toute autre personne de confiance ayant des tâches semblables.
 Art. 60
 c) Mesures prises par la direction
-1 Les lettres manifestement attentatoires à l’honneur, contenant des
+Les lettres manifestement attentatoires à l’honneur, contenant des
 menaces graves ou dont le contenu peut compromettre l’ordre et la sécurité
 ne sont ni envoyées ni distribuées. L’expéditeur est informé que sa lettre a
 été retenue ; en cas de récidive, aucun avis ne lui est donné.
@@ -720,6 +719,8 @@ manifeste formellement l’intention, à la direction, de ne plus avoir de
 contact épistolaire avec le détenu.
 3 La direction peut faire traduire, aux frais du détenu, une correspondance
 qui n’est écrite ni en français ni en allemand si elle a des raisons
+1
+
 16
 
 Etablissements de Bellechasse, détenus – R
@@ -849,7 +850,7 @@ Etablissements est refoulée. Il en est de même si le visiteur ne respecte pas
 les modalités liées au déroulement de la visite.
 Art. 69
 Congés
-1 Les congés des détenus sont accordés conformément aux dispositions
+congés des détenus sont accordés conformément aux dispositions
 concordataires et à celles qui sont prises par les autorités concordataires.
 2 L’autorité compétente peut fixer des conditions supplémentaires ou plus
 restrictives si les circonstances le justifient.
@@ -858,6 +859,7 @@ vêtements civils qu’il a en sa possession, conformément aux articles 17 à
 19.
 4 Les congés des internés privés de liberté à des fins d’assistance sont
 accordés conformément à la législation spéciale.
+1 Les
 
 19
 
@@ -923,12 +925,10 @@ contrôles de l’haleine ainsi que pour ordonner la fouille personnelle des
 visiteurs.
 4 Les dispositions de l’article 71 al. 2 s’appliquent au visiteur qui refuse de
 se soumettre à la fouille.
+
 Art. 73
-
 b) Modalités
-
 1 La fouille doit être aussi prévenante que possible. Sauf si la sécurité
-
 immédiate l’exige, la personne ne peut être fouillée que par quelqu’un du
 même sexe.
 2 La fouille intime des détenus est effectuée par un médecin ou, en cas
@@ -976,8 +976,11 @@ sécurité et de la discipline.
 2 Lorsqu’une personne est blessée, le personnel des Etablissements prend
 toutes les mesures utiles pour lui porter secours.
 Art. 78
+
 b) Moyens
+
 1 Les moyens de contrainte suivants peuvent notamment être utilisés :
+
 a) la force physique ;
 b) des moyens d’entrave tels que menottes, cordes ou autres moyens
 adéquats ;
@@ -1078,11 +1081,8 @@ infliger les arrêts en cellule forte d’une durée de onze à trente jours.
 2 Elle décide si et dans quelle mesure l’exécution de la peine d’arrêts en
 cellule forte peut être fractionnée.
 Art. 84
-
 Contrôles
-
 1 Le médecin contrôle au moins une fois par semaine l’état de santé de
-
 celui qui subit une peine d’arrêts en cellule forte, mais au plus tard après
 trois jours.
 2 L’aumônier et le collaborateur du service sociothérapeutique sont
@@ -1116,18 +1116,15 @@ Le directeur transmet ensuite le dossier, avec son préavis.
 4 La procédure est menée en français ou en allemand suivant la langue
 choisie par la personne mise en cause.
 Art. 86
-
 b) Décision et recours
-
 1 Au terme de l’enquête, le directeur des Etablissements ou, le cas échéant,
-
 la Direction de la sécurité et de la justice communique sa décision selon les
 modalités fixées par la loi.
 2 Celui qui est l’objet d’une décision disciplinaire rendue par le directeur
 des Etablissements peut recourir auprès de la Direction de la sécurité et de
 la justice. Les décisions de la Direction de la sécurité et de la justice
 rendues en première instance ou sur recours sont sujettes à recours auprès
-du Tribunal administratif.
+du Tribunal cantonal.
 3 Le recours doit être formulé par écrit et contenir des motifs, des
 conclusions et des moyens de preuve. Il doit être adressé à l’autorité
 compétente dans les trente jours à compter de la notification de la décision.
@@ -1135,11 +1132,8 @@ compétente dans les trente jours à compter de la notification de la décision.
 s’appliquent pour le surplus. Toutefois, le recours n’a pas d’effet
 suspensif, et le motif d’inopportunité ne peut être soulevé.
 Art. 87
-
 Prescription
-
 1 Les sanctions disciplinaires ne peuvent être prononcées qu’après enquête,
-
 ouverte au plus tard dans les six mois dès la découverte de l’infraction ou,
 en cas d’évasion, dans les trente jours dès le retour du détenu.
 
@@ -1154,9 +1148,9 @@ Etablissements de Bellechasse, détenus – R
 mois dès l’ouverture de l’enquête. Ce délai est suspendu pendant la durée
 d’une procédure pénale ; le droit de punir se prescrit par cinq ans dès la
 commission de l’infraction disciplinaire.
-
 CHAPITRE II
 Dispositions finales
+
 Art. 88
 Disposition transitoire
 Les volontaires séjournant au foyer La Sapinière au moment de l’entrée en
@@ -1168,7 +1162,9 @@ Abrogation
 Le règlement du 15 septembre 1975 des détenus et des internés des
 Etablissements de Bellechasse (RSF 341.1.12) est abrogé.
 Art. 90
+
 Entrée en vigueur et publication
+
 1 Le présent règlement entre en vigueur le 1er mars 1999.
 2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
 imprimé en livrets.
