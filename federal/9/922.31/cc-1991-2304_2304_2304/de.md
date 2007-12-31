@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304"
 title: "Verordnung vom 30. September 1991 über die eidgenössischen Jagdbanngebiete (VEJ)"
 short: "VEJ"
 lang: "de"
-version: "2004-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20040301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20040301-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 922.31
 
 (VEJ)
-vom 30. September 1991 (Stand am 9. März 2004)
+vom 30. September 1991 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 11 des Bundesgesetzes vom 20. Juni 19861
@@ -57,18 +57,18 @@ d.
 
 allenfalls einen Perimeter ausserhalb des Banngebietes, in welchem Wildschäden vergütet werden.
 
-3 Das Inventar ist Bestandteil dieser Verordnung, wird aber als Sonderdruck (Anhang
+3 Das Inventar ist Bestandteil dieser Verordnung, wird aber als Sonderdruck (An-
 
-2) ausserhalb der AS veröffentlicht (Art. 4 des BG vom 21. März 19863 über die
-Gesetzessammlungen und das Bundesblatt).
-
+hang 2) ausserhalb der AS veröffentlicht (Art. 4 des BG vom 21. März 19863 über
+die Gesetzessammlungen und das Bundesblatt).
 AS 1991 2304
 1
 SR 922.0
 2
 SR 451
 3
-SR 170.512
+[AS 1987 600. AS 2004 4929 Art. 20]. Siehe heute das Publikationsgesetz vom
+18. Juni 2004 (SR 170.512).
 
 1
 
@@ -83,8 +83,7 @@ Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation 
 der Objekte geringfügig zu ändern, sofern die Artenvielfalt erhalten bleibt. Geringfügig sind:
 a.
 
-die Änderung des Perimeters um höchstens fünf Prozent der Fläche des
-Objekts;
+die Änderung des Perimeters um höchstens fünf Prozent der Fläche des Objekts;
 
 b.
 
@@ -173,7 +172,7 @@ sowie das Mitführen von Waffen bei Kontrollaufgaben des Festungswachtkorps und 
 2 Die Durchführung von sportlichen Anlässen und sonstigen gesellschaftlichen Ver-
 
 anstaltungen ist nur zulässig, wenn dadurch das Schutzziel nicht beeinträchtigt werden kann. Die Veranstalter bedürfen einer kantonalen Bewilligung.
-3 Weitergehende oder anderslautende Artenschutzmassnahmen nach Artikel 2 Ab-
+3 Weitergehende oder anders lautende Artenschutzmassnahmen nach Artikel 2 Ab-
 
 satz 2 dieser Verordnung bleiben vorbehalten.
 Art. 6
@@ -185,9 +184,8 @@ Schutz der Lebensräume
 ziele der Banngebiete nicht durch andere Nutzungen beeinträchtigt werden. Liegen
 im Einzelfall andere Interessen vor, ist anhand einer Interessenabwägung zu entscheiden.
 1bis Sind beim Vollzug durch den Bund andere Bundesbehörden als das Bundesamt
-für Umwelt, Wald und Landschaft (Bundesamt) zuständig, so wirkt dieses nach den
-Artikeln 62a und 62b des Regierungs- und Verwaltungsorganisationsgesetzes vom
-21. März 19975 mit.6
+für Umwelt5 (Bundesamt) zuständig, so wirkt dieses nach den Artikeln 62a und 62b
+des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 19976 mit.7
 2 Die Banngebiete sind bei der Richt- und Nutzungsplanung zu berücksichtigen.
 3 In den Banngebieten ist der Erhaltung von Biotopen im Sinne von Artikel 18 Ab-
 
@@ -197,6 +195,7 @@ sorgen insbesondere dafür, dass solche Lebensräume
 
 5
 6
+7
 
 a.
 
@@ -210,6 +209,8 @@ c.
 
 ein ausreichendes Äsungsangebot aufweisen.
 
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 SR 172.010
 Eingefügt durch Ziff. II 20 der V vom 2. Febr. 2000 zum Bundesgesetz über die
 Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
@@ -220,7 +221,7 @@ Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
 
 Jagd
 
-4 Weitergehende oder anderslautende Biotopschutzmassnahmen nach Artikel 2 Ab-
+4 Weitergehende oder anders lautende Biotopschutzmassnahmen nach Artikel 2 Ab-
 
 satz 2 dieser Verordnung und nach den Artikeln 18 ff. NHG bleiben vorbehalten.
 5 Die Förderung von Biotopschutzmassnahmen richtet sich nach den Artikeln 18 ff.
@@ -251,7 +252,7 @@ Schaden anrichten.
 3 In Banngebieten dürfen keine permanenten Wildfütterungen und Salzlecken einge-
 
 richtet oder betrieben werden. Ausgenommen sind Ablenkfütterungen für Wildschweine.
-4 Im übrigen gelten die kantonalen Bestimmungen über die Verhütung von Wild-
+4 Im Übrigen gelten die kantonalen Bestimmungen über die Verhütung von Wild-
 
 schäden.
 
@@ -394,96 +395,96 @@ Ausbildung
 
 kurse durch.
 
-6. Abschnitt: Abgeltungen
+6. Abschnitt:8 Abgeltungen
 Art. 14
 
-Aufsicht und Ausbildung
+Aufsicht
 
-1 Der Bund vergütet den Kantonen je nach ihrer Finanzkraft pauschal 30–50 Prozent
+1 Die Höhe der globalen Abgeltungen an die Kosten für die Aufsicht in den Bannge-
 
-der Kosten für die Aufsicht in den Banngebieten.
-2 Die Vergütung richtet sich nach der Grösse der Banngebiete und einer Aufsichts-
+bieten wird zwischen dem Bundesamt und dem betroffenen Kanton ausgehandelt.
+Sie richtet sich nach:
 
-dauer von neun Monaten pro Jahr. Anrechenbar sind in der Regel:
+8
 
 6
 
 a.
 
-für alle Banngebiete bis 20 km2 Fläche: Jahreslohnkosten von 45 000 Franken;
+der Fläche der Banngebiete;
+
+b.
+
+den Kosten der Grundausbildung und der Ausrüstung sowie der zeitweiligen
+Verstärkung oder Aushilfe für die Wildhut;
+
+Fassung gemäss Ziff. I 22 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
+
+Eidgenössische Jagdbanngebiete
+
+922.31
+
+c.
+
+der notwendigen Infrastruktur für die Aufsicht und Markierung der Banngebiete im Gelände;
+
+d.
+
+den unter Beteiligung des Bundesamtes erarbeiteten Nutzungskonzepten zur
+Vermeidung von erheblicher Störung.
+
+2 Der Grundbeitrag beträgt pro Jahr:
+
+a.
+
+für alle Banngebiete bis 20 km2 Fläche: 21 000 Franken;
 
 b.
 
 für Banngebiete ab 20–100 km2: proportional zu der 20 km2 übersteigenden
-Fläche zusätzliche Jahreslohnkosten von bis zu 45 000 Franken;
-
-Eidgenössische Jagdbanngebiete
-
-c.
-
-922.31
-
-Verwaltungskosten von 10 Prozent der anrechenbaren Kosten nach den
-Buchstaben a und b.
-
-3 Der Bund kann darüber hinaus im Rahmen der bewilligten Kredite folgende Mass-
-
-nahmen je nach Finanzkraft der Kantone mit Beiträgen von 30–50 Prozent unterstützen:
-a.
-
-Grundausbildung und Ausrüstung sowie zeitweilige Verstärkung oder Aushilfe für die Wildhut;
-
-b.
-
-Infrastruktur für die Aufsicht;
-
-c.
-
-Markierung der Banngebiete im Gelände.
+Fläche zusätzlich bis zu 21 000 Franken.
 
 Art. 15
 
 Wildschäden
 
-1 Der Bund vergütet den Kantonen je nach ihrer Finanzkraft 30–50 Prozent der
+1 Globale Abgeltungen werden gewährt an die Kosten für:
 
-Kosten für die Entschädigung von Wildschäden, die in einem Banngebiet oder innerhalb eines nach Artikel 2 Absatz 2 Buchstabe d bezeichneten Wildschadenperimeters
-entstanden sind.
-2 Der Bund kann sich an Aufwendungen zur Verhütung von Schäden mit 30–50 Pro-
+a.
 
-zent der Kosten beteiligen.
-3 Bei der Vergütung sind die Aufwendungen für Verhütungsmassnahmen zu berück-
+die Entschädigung von Wildschäden, die in einem Banngebiet oder innerhalb
+eines nach Artikel 2 Absatz 2 Buchstabe d bezeichneten Wildschadenperimeters entstanden sind;
 
-sichtigen.
-4 Wenn keine Massnahmen nach Artikel 8 oder 9 getroffen worden sind, werden
+b.
 
-keine Vergütungen geleistet.
+die Verhütung solcher Schäden.
+
+2 Die Höhe der Abgeltungen richtet sich nach der Fläche der Banngebiete.
+3 Sie wird zwischen dem Bundesamt und dem betroffenen Kanton ausgehandelt.
+4 Wurden keine Massnahmen nach Artikel 8 oder 9 getroffen, so werden keine
+
+Abgeltungen gewährt.
 Art. 16
-
-Gemeinsame Bestimmung
-
-Der Bund leistet keine Abgeltungen mehr, wenn das Schutzziel durch andere Nutzungen zu stark beeinträchtigt wird.
+Aufgehoben
 Art. 17
 
-Zuständigkeit
+Zuständigkeit und Verfahren
 
-Verfügungen über Abgeltungen trifft das Bundesamt.
+1 Das Bundesamt schliesst die Programmvereinbarung mit der zuständigen kantona-
 
-7. Abschnitt: Schlussbestimmungen
-Art. 18
+len Behörde ab.
+2 Es erlässt Richtlinien über das Vorgehen bei Programmvereinbarungen sowie über
 
-Aufhebung bisherigen Rechts
+die Angaben und Unterlagen zu den Gegenständen der Programmvereinbarung.
+3 Für die Auszahlung, die Berichterstattung und Kontrolle sowie die mangelhafte
 
-Die Verordnung vom 19. August 19817 über die eidgenössischen Banngebiete wird
-aufgehoben.
-Art. 19
+Erfüllung der Pflicht zur Berichterstattung und zur Leistungserbringung gelten die
+Artikel 10–11 der Verordnung vom 16. Januar 19919 über den Natur- und Heimatschutz sinngemäss.
 
-Inkrafttreten
+9
 
-Diese Verordnung tritt am 1. Januar 1992 in Kraft.
-7
-
-[AS 1981 1452, 1986 1440, 1988 517 Art. 20 Ziff. 3]
+SR 451.1
 
 7
 
@@ -491,7 +492,29 @@ Diese Verordnung tritt am 1. Januar 1992 in Kraft.
 
 Jagd
 
-Anhang 18
+7. Abschnitt: Schlussbestimmungen
+Art. 18
+
+Aufhebung bisherigen Rechts
+
+Die Verordnung vom 19. August 198110 über die eidgenössischen Banngebiete wird
+aufgehoben.
+Art. 19
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 1992 in Kraft.
+
+10
+
+8
+
+[AS 1981 1452, 1986 1440, 1988 517 Art. 20 Ziff. 3]
+
+Eidgenössische Jagdbanngebiete
+
+922.31
+Anhang 111
 (Art. 2 Abs. 1)
 
 Eidgenössische Jagdbanngebiete
@@ -524,16 +547,13 @@ Eidgenössische Jagdbanngebiete
 27. Creux-du-Van Kanton NE
 28. Grand Muveran Kanton VD
 29. Les Bimis-Ciernes Picat Kanton VD
-8
-
-8
+11
 
 Bereinigt gemäss Ziff. I der V vom 18. Febr. 2004 (AS 2004 1265).
 
-Eidgenössische Jagdbanngebiete
+9
 
 922.31
-
 30. Le Noirmont Kanton VD
 31. Pierreuse-Gummfluh Kanton VD
 32. Aletschwald Kanton VS
@@ -547,23 +567,30 @@ Eidgenössische Jagdbanngebiete
 40. Turtmanntal Kanton VS
 41. Dixence Kanton VS
 
-9
-
-922.31
+10
 
 Jagd
 
+Eidgenössische Jagdbanngebiete
+
+922.31
 Anhang 2
 (Art. 2 Abs. 2 und 3)
 
 Eidgenössische Jagdbanngebiete
-Bundesinventar der eidgenössischen Jagdbanngebiete9
+Bundesinventar der eidgenössischen Jagdbanngebiete12
 
-9
-
-10
+12
 
 Dieses Inventar wird als Sonderdruck herausgegeben und daher – mit Ausnahme der am
 9. März 2004 veröffentlichten Änd. (AS 2004 1265) – nicht in der AS veröffentlicht.
-Es kann beim BBL, Vertrieb Publikationen, 3003 Bern, bezogen werden (siehe AS 1994
-1902, 2000 2119, 2002 4340 4341, 2003 863).
+Es kann beim BBL, Verkauf Bundespublikationen, 3003 Bern, bezogen werden (siehe AS
+1994 1902, 2000 2119, 2002 4340 4341, 2003 863).
+
+11
+
+922.31
+
+12
+
+Jagd
