@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "921.1"
 title: "Loi cantonale sur les forêts"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/55504/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/55506/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10459"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ février
 1996
 
 Loi
-cantonale sur les forêts
+cantonale sur les forêts (LCFo)
 
 Etat au
 er
-1 janvier 2007
+1 janvier 2008
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les forêts (LFo), du 4 octobre 19911), et l'ordonnance sur
@@ -48,19 +48,12 @@ quantité et de la diversité, par une sylviculture respectueuse de la nature en
 tenant compte des caractéristiques de la station;
 d) soutenir les propriétaires de forêts et l'économie sylvicole;
 e) promouvoir l'utilisation du bois indigène.
-1
-
 Champ
 d'application
 
 Art. 2
 
-Définition de la
-forêt
-
-Art. 3 1Par forêt, on entend toutes les surfaces couvertes d'arbres ou
-d'arbustes forestiers à même d'exercer des fonctions forestières, sans égard à
-leur origine, à leur mode d'exploitation ou à leur désignation cadastrale.
+1
 
 La présente loi s'applique à l'ensemble des forêts du canton.
 
@@ -68,7 +61,12 @@ La présente loi s'applique à l'ensemble des forêts du canton.
 
 Elle concerne également les produits ligneux de la forêt, ainsi que toutes les
 prestations fournies par elle.
+Définition de la
+forêt
 
+Art. 3 1Par forêt, on entend toutes les surfaces couvertes d'arbres ou
+d'arbustes forestiers à même d'exercer des fonctions forestières, sans égard à
+leur origine, à leur mode d'exploitation ou à leur désignation cadastrale.
 2
 
 Sont assimilés aux forêts:
@@ -169,7 +167,8 @@ octobre 1991, l'autorisation de défricher une surface ne dépassant pas 5000
 mètres carrés.
 Procédure
 
-Art. 11 1La demande de défrichement est adressée au service des forêts (ciaprès: le service), qui:
+Art. 113) 1La demande de défrichement est adressée au service chargé des
+forêts (ci-après: le service), qui:
 a) la publie dans la Feuille officielle et la met à l'enquête publique pendant
 trente jours;
 b) requiert l'avis des communes et des services cantonaux intéressés.
@@ -214,7 +213,7 @@ Contribution de
 plus-value
 
 Art. 14 1Pour autant qu'ils ne soient pas traités selon les articles 33 à 37 de la
-loi cantonale sur l'aménagement du territoire (LCAT), du 2 octobre 19913), les
+loi cantonale sur l'aménagement du territoire (LCAT), du 2 octobre 19914), les
 avantages considérables résultant de l'octroi d'autorisations de défrichement
 font l'objet d'une compensation équitable sous la forme d'une contribution de
 plus-value prélevée par le département.
@@ -232,20 +231,22 @@ registre foncier
 Art. 15 Le service est l'autorité cantonale compétente pour faire inscrire au
 registre foncier la mention de l'obligation de fournir une compensation en
 nature ou de prendre des mesures de protection de la nature et du paysage.
-Section 3: Constructions, installations et exploitations en forêt
 
-Distance des
-constructions
-
-Art. 16 1Sauf dérogation accordée par le département, notamment en
-fonction de la situation, de la composition et de la hauteur prévisible du
 3)
+4)
 
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
 RSN 701.0
 
 3
 
 921.1
+Section 3: Constructions, installations et exploitations en forêt
+Distance des
+constructions
+
+Art. 16 1Sauf dérogation accordée par le département, notamment en
+fonction de la situation, de la composition et de la hauteur prévisible du
 peuplement, aucune construction ou installation ne peut être autorisée à moins
 de 30 mètres de la lisière de la forêt.
 2
@@ -270,7 +271,7 @@ nécessaire par voie d'expropriation.
 3
 
 La loi sur l'expropriation pour cause d'utilité publique (LEXUP), du 26 janvier
-19874), est applicable.
+19875), est applicable.
 Autorisations
 
 Art. 18 1Si des circonstances importantes le justifient, le département peut
@@ -312,18 +313,18 @@ moteur
 Art. 21 1La circulation de tout véhicule à moteur étranger à la gestion
 forestière ou des milieux naturels est interdite en forêt et sur les chemins
 forestiers.
-2
 
-Sont réservés les cas d'urgence, ainsi que l'usage de véhicules à moteur à
-des fins d'intérêt public.
-
-4)
+5)
 
 4
 
 RSN 710
 
 921.1
+2
+
+Sont réservés les cas d'urgence, ainsi que l'usage de véhicules à moteur à
+des fins d'intérêt public.
 3
 
 La circulation est autorisée, pour les ayants droit, sur les chemins
@@ -376,7 +377,7 @@ naturelle sans qu'il soit nécessaire de protéger les jeunes arbres.
 Le Conseil d'Etat tient compte de cette exigence lorsqu'il définit les mesures
 générales de gestion de la faune et arrête les principes d'exécution du plan de
 tir, conformément aux dispositions de la loi sur la faune sauvage, du 7 février
-19955).
+19956).
 3
 
 Dans la mesure nécessaire au maintien de l'équilibre sylvo-cynégétique,
@@ -401,6 +402,8 @@ l'environnement
 Art. 26 1L'utilisation en forêt
 l'environnement est interdite.
 
+6)
+
 de
 
 substances
@@ -409,6 +412,11 @@ dangereuses
 
 pour
 
+RSN 922.10
+
+5
+
+921.1
 2
 
 Les exceptions sont réglées dans la législation fédérale en matière de
@@ -417,13 +425,6 @@ protection de l'environnement.
 
 Le Conseil d'Etat arrête les dispositions d'exécution nécessaires.
 
-5)
-
-RSN 922.10
-
-5
-
-921.1
 Dépôts en forêt
 
 Art. 27 1Le dépôt de matériaux d'extraction et de démolition, d'épaves,
@@ -481,12 +482,8 @@ publiques et peut apporter aux propriétaires des forêts privées l'appui
 technique qui leur est nécessaire.
 Service
 
-Art. 31
-
-1
-
-Le service des forêts est l'organe d'exécution du département.
-
+Art. 317) 1Le service chargé des forêts est l'organe d'exécution du
+département.
 2
 
 Il est dirigé par l'ingénieur forestier cantonal.
@@ -503,6 +500,13 @@ Art. 32 1Le Conseil d'Etat nomme, au début de chaque période
 administrative, une commission forestière cantonale de dix-sept membres.
 Chaque arrondissement forestier doit être représenté dans la commission,
 ainsi que les milieux et les organisations intéressés.
+7)
+
+6
+
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
+
+921.1
 2
 
 Celle-ci est présidée par le conseiller d'Etat, chef du département. Son
@@ -512,10 +516,6 @@ secrétariat est assuré par le service.
 La commission est un organe consultatif. Elle est consultée sur les questions
 importantes intéressant la politique forestière cantonale et l'application de la
 législation. Elle propose les mesures qui lui paraissent nécessaires.
-
-6
-
-921.1
 Section 2: Organisation forestière
 Division territoriale
 
@@ -582,6 +582,10 @@ forêts privées.
 
 La répartition des frais incombant à chaque partenaire fait l'objet d'une
 convention soumise à l'approbation du département.
+
+7
+
+921.1
 Forestiers de
 cantonnement
 
@@ -592,10 +596,6 @@ fédéral de forestier ESF ou d'un titre équivalent.
 Ils relèvent administrativement de l'autorité exécutive du cantonnement. Sur le
 plan technique, ils sont chargés d'appliquer le plan de gestion en collaboration
 avec l'ingénieur d'arrondissement.
-
-7
-
-921.1
 3
 
 Leur nomination est soumise à la sanction du Conseil d'Etat.
@@ -658,23 +658,21 @@ département.
 Délimitation
 
 Art. 43
+2
 
 1
 
 Chaque propriété en nature de forêt doit être nettement délimitée.
 
-2
-
 Le propriétaire a le droit d'y laisser subsister, d'y replanter et d'y laisser croître
 le bois jusqu'à la ligne séparative du fonds voisin.
+8
+
+921.1
 3
 
 Les plantations forestières faites en pleine terre agricole doivent être distantes
 des limites au moins de la moitié de la hauteur présumée de l'espèce plantée.
-
-8
-
-921.1
 Plan
 d'aménagement
 forestier
@@ -750,6 +748,10 @@ Forêts privées
 
 Art. 49 1La gestion des forêts privées incombe aux propriétaires. Ceux-ci
 peuvent solliciter les conseils et l'appui du service.
+
+9
+
+921.1
 2
 
 Le plan de gestion des forêts privées peut revêtir une forme simplifiée
@@ -759,9 +761,6 @@ plan des interventions sylviculturales.
 
 Il est soumis à l'approbation du service.
 
-9
-
-921.1
 Section 3: Exploitation
 Plan annuel des
 travaux
@@ -834,16 +833,16 @@ Sortie des bois
 
 Art. 57 1La sortie des bois doit être organisée et exécutée de la manière la
 moins dommageable possible.
+
+10
+
+921.1
 2
 
 Lorsque les forêts n'ont pas d'accès sur la voie publique, ou n'ont qu'un accès
 insuffisant pour assurer leur exploitation, le passage sur le fonds voisin peut
 être exigé, par le trajet le plus court et le moins dommageable, moyennant
 paiement d'une indemnité équitable.
-
-10
-
-921.1
 3
 
 Lorsque l'exercice du droit de passage nécessite l'établissement d'un chemin,
@@ -902,13 +901,19 @@ formation forestière.
 
 Il peut confier la formation des contremaîtres et des maîtres bûcherons à des
 institutions reconnues.
-1
-
 b) forestiers de
 cantonnement
 
 Art. 62
 
+1
+
+L'Etat assure la formation des forestiers de cantonnement.
+
+2
+
+Il peut conclure à cet effet des conventions avec d'autres cantons ou d'autres
+institutions publiques ou privées.
 c) apprentissage
 de forestierbûcheron
 
@@ -919,26 +924,19 @@ Vulgarisation
 
 Art. 64 1Le département veille à assurer la vulgarisation auprès des
 propriétaires de forêts.
-
-L'Etat assure la formation des forestiers de cantonnement.
-
-2
-
-Il peut conclure à cet effet des conventions avec d'autres cantons ou d'autres
-institutions publiques ou privées.
-
 2
 
 Lors du martelage, les agents du service forestier sont notamment tenus de
 leur apporter informations et conseils.
+11
+
+921.1
 Information
 
 Art. 65 Le département et les conseils communaux veillent à l'information des
 autorités et de la population sur le rôle et l'état des forêts du canton, ainsi que
 sur l'économie forestière et l'industrie du bois.
-11
 
-921.1
 CHAPITRE 6
 Dispositions financières
 Financement de
@@ -1019,6 +1017,9 @@ a) du département, pour le fonds cantonal;
 b) du Conseil communal, ou de l'autorité exécutive concernée, pour les autres
 fonds.
 
+12
+
+921.1
 Fonds cantonal
 pour la
 conservation de la
@@ -1032,9 +1033,6 @@ boisé, l'Etat crée le fonds cantonal pour la conservation de la forêt.
 
 Ce fonds est alimenté:
 
-12
-
-921.1
 a) par une annuité budgétaire de l'Etat;
 b) par les taxes de compensation (art. 13) et les contributions de plus-value
 (art. 14);
@@ -1045,76 +1043,104 @@ d) par des versements exceptionnels, y compris les dons et les legs.
 Le résumé de ses comptes est publié chaque année en annexe du compte
 général de l'Etat.
 Subventions aux
+Art. 748) 1L’Etat subventionne sous forme d’indemnités les prestations
 propriétaires
-a) but
+fournies en vue:
+a) prestations
+subventionnées a) de promouvoir le rôle protecteur de la forêt et de maîtriser les dangers
+et catégories de
+naturels;
+subventions
 
-Art. 74 Avec le concours de la Confédération, l'Etat encourage, par le
-versement de subventions aux propriétaires de forêts, les mesures prises en
-vue:
-a) de promouvoir le rôle protecteur de la forêt (art. 36 LFo);
-b) de prévenir et de réparer les dégâts aux forêts (art. 37 LFo);
-c) d'assurer la gestion des massifs boisés (art. 38 LFo).
+b) d’établir et d’entretenir les infrastructures forestières;
+c) de remettre en état les forêts endommagées et de garantir leur état
+sanitaire;
+d) d’établir les plans de gestion.
+2
 
+Il subventionne par des aides financières les prestations fournies en vue:
+
+a) d’assurer les soins aux jeunes peuplements;
+b) de promouvoir la diversité biologique de la forêt;
+c) de rationaliser la gestion des massifs forestiers.
 b) conditions
 d'octroi
 
-Art. 75 Les subventions sont accordées aux propriétaires qui assurent un
-entretien régulier à leurs forêts et qui participent aux mesures d'entraide de
-l'économie forestière et de l'industrie du bois.
-
-c) montant
-
-Art. 76 1Le montant de la subvention s'élève à 50% au maximum et à 5% au
-minimum des dépenses reconnues.
+Art. 759) 1Les subventions sont octroyées aux propriétaires qui assurent un
+entretien régulier de leurs forêts, pour des prestations entrant dans le cadre
+des plans de gestion définis par la présente loi.
 2
 
-Il est fixé dans chaque cas en considération:
-
-a) de l'intérêt public inhérent à l'exécution de la mesure;
-b) des particularités forestières locales;
-c) des difficultés d'exécution;
-d) de la capacité financière du propriétaire;
-e) des prestations qu'il est possible d'exiger des tiers.
-d) surveillance et Art. 77
-remboursement
-
-1
-
-e) procédure
-
-1
-
-L'Etat veille à la bonne exécution des mesures qu'il subventionne
-
-2
-
-En cas d'inexécution, ou d'exécution imparfaite, il peut révoquer la subvention
-et exiger le remboursement des montants versés.
-Art. 78
-
-Le Conseil d'Etat arrête la procédure d'octroi des subventions.
-
-2
-
-Il désigne l'autorité compétente pour les accorder.
-
-Autres aides
-financières
-
-Art. 79 1L'Etat peut soutenir financièrement les communes, les associations
-d'économie forestière et de l'industrie du bois, ainsi que les tiers dans des
-démarches reconnues d'intérêt général favorisant l'utilisation du bois.
-2
-
-Il peut accorder des crédits d'investissements en faveur du commerce et de
-l'industrie du bois.
+Les prestations subventionnées en application de la LFo doivent correspondre
+aux objectifs et priorités des conventions-programmes conclues avec la
+Confédération pour la durée de réalisation concernée.
 3
 
-Le Conseil d'Etat fixe les conditions requises pour l'octroi de telles aides.
+L'octroi des subventions est subordonné à une participation des propriétaires
+à des mesures d'entraide de l'économie forestière et de l'industrie du bois.
+c) forme des
+subventions et
+limites
+
+Art. 7610) 1Les subventions sont versées à fonds perdu, dans les limites des
+crédits budgétaires.
+2
+
+Elles peuvent être allouées:
+
+a) pour des programmes, sous forme de subventions globales assorties d’un
+accord de prestations;
+b) pour des projets particuliers, sous forme de subventions forfaitaires.
+
+8)
+
+Teneur selon L du 6 novembre 2007 (FO 2007 N° 86)
+Teneur selon L du 6 novembre 2007 (FO 2007 N° 86)
+10)
+Teneur selon L du 6 novembre 2007 (FO 2007 N° 86)
+9)
 
 13
 
 921.1
+3
+
+Le Conseil d’Etat désigne l’autorité compétente pour fixer les montants des
+subventions forfaitaires.
+d) formes
+juridiques
+
+Art. 7711) 1Le Conseil d’Etat fixe le contenu et les modalités des accords de
+prestations.
+2
+
+Les subventions forfaitaires sont allouées par voie de décision.
+
+Autres aides
+financières
+
+Art. 7812) 1L’Etat peut soutenir sous forme d'aides financières les communes,
+les associations d'économie forestière et de l'industrie du bois, les propriétaires
+et les entreprises forestières dans des démarches reconnues d'intérêt général
+favorisant l'utilisation du bois indigène.
+2
+
+Il peut accorder des crédits d’investissements en faveur du commerce et de
+l’industrie du bois indigène.
+3
+
+Le Conseil d’Etat fixe les conditions requises pour l’octroi de telles aides.
+
+Prestations
+subventionnées
+avec le concours
+de la
+Confédération
+
+Art. 7913) Le Conseil d’Etat est compétent pour conclure avec la
+Confédération les conventions-programmes exigées pour les prestations qui
+font l'objet d'une participation financière fédérale selon la LFo.
+
 CHAPITRE 7
 Voies de droit
 Principes
@@ -1122,7 +1148,7 @@ Principes
 Art. 80 1Les décisions du service et des communes sont susceptibles d'un
 recours auprès du département, celles du département auprès du Tribunal
 administratif, conformément à la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19796).
+administratives (LPJA), du 27 juin 197914).
 2
 
 Lorsque la décision a été rendue après une mise à l'enquête publique, les
@@ -1134,7 +1160,7 @@ Dispositions pénales
 Contraventions
 cantonales
 
-Art. 817) 1A moins qu'elles ne soient visées par les dispositions pénales de la
+Art. 8115) 1A moins qu'elles ne soient visées par les dispositions pénales de la
 loi fédérale sur les forêts (LFo), du 4 octobre 1991, les infractions à la présente
 loi et à ses dispositions d'exécution sont passibles de l'amende jusqu'à 40.000
 francs.
@@ -1151,6 +1177,22 @@ Art. 82 1Lorsqu'une infraction est commise dans la gestion d'une personne
 morale, d'une société commerciale ou d'une entreprise individuelle, les
 dispositions pénales s'appliquent à la personne physique qui a ou aurait dû
 agir pour elle.
+
+11)
+
+Teneur selon L du 6 novembre 2007 (FO 2007 N° 86)
+Teneur selon L du 6 novembre 2007 (FO 2007 N° 86)
+13)
+Teneur selon L du 6 novembre 2007 (FO 2007 N° 86)
+14)
+RSN 152.130
+15)
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+12)
+
+14
+
+921.1
 2
 
 La personne morale, la société ou le propriétaire de l'entreprise sont
@@ -1186,16 +1228,6 @@ exigences de la loi.
 A défaut, elles seront maintenues aux conditions et selon les modalités
 arrêtées par le Conseil d'Etat. Leurs titulaires pourront au besoin bénéficier
 d'un délai pour s'adapter.
-
-6)
-7)
-
-14
-
-RSN 152.130
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
-
-921.1
 b) procédures en
 cours
 
@@ -1219,9 +1251,9 @@ antérieur
 
 Sont abrogés dès l'entrée en vigueur de la présente loi:
 
-a) les articles 1 à 84 et 95 à 120 de la loi forestière, du 31 mai 19178);
+a) les articles 1 à 84 et 95 à 120 de la loi forestière, du 31 mai 191716);
 b) l'article 6 du décret concernant la protection des sites naturels du canton, du
-14 février 19669).
+14 février 196617).
 
 Référendum
 
@@ -1237,9 +1269,8 @@ Il fixe la date de son entrée en vigueur.
 
 Loi promulguée par le Conseil d'Etat le 3 avril 1996.
 L'entrée en vigueur est fixée avec effet au 1er janvier 1997.
-
-8)
-9)
+16)
+17)
 
 RLN I 333
 RSN 461.303
@@ -1258,9 +1289,6 @@ Définition de la forêt .......................................................
 Forêts publiques .................................................................................
 Principe ..............................................................................................
 
-16
-
-Article
 1
 2
 3
@@ -1308,13 +1336,16 @@ Constructions de minime importance .............................................
 
 Section 4: Accès et circulation en forêt
 Principe du libre accès .......................................................................
-Circulation ..........................................................................................
+Circulation
 a) véhicules à moteur .........................................................................
 b) cyclisme et équitation ....................................................................
 Autres activités ....................................................................................
 
+16
+
+Article
+
 20
-21
 21
 22
 23
@@ -1373,7 +1404,7 @@ Conception directrice ..........................................................
 Aliénation et partage des forêts publiques .........................................
 Partage de forêts privées ...................................................................
 Délimitation .........................................................................................
-Plan d'aménagement forestier ............................................................
+Plan d'aménagement forestier
 a) but et contenu ................................................................................
 b) élaboration et révision ....................................................................
 Sylviculture .........................................................................................
@@ -1382,7 +1413,6 @@ Sylviculture ...................................................................
 41
 42
 43
-44
 44
 45
 46
@@ -1423,14 +1453,13 @@ Vente des lots de bois .........................................................
 
 CHAPITRE 5
 Formation, vulgarisation, information
-Formation ...........................................................................................
+Formation
 a) en général ......................................................................................
 b) forestiers de cantonnement ...........................................................
 c) apprentissage de forestier-bûcheron .............................................
 Vulgarisation .......................................................................................
 Information ..........................................................................................
 
-61
 61
 62
 63
@@ -1440,12 +1469,11 @@ Information ....................................................................
 CHAPITRE 6
 Dispositions financières
 Financement de l'organisation forestière ............................................
-Emoluments ........................................................................................
+Emoluments
 a) en cas d'instruction et de décision .................................................
 b) pour des prestations fournies aux propriétaires privés ..................
 
 66
-67
 67
 68
 17
@@ -1456,26 +1484,21 @@ b) pour des prestations fournies aux propriétaires privés ..................
 
 Participation de l'Etat à la rémunération des forestiers de
 cantonnement
-Fonds forestier de réserve ..................................................................
+Fonds forestier de réserve
 a) but ..................................................................................................
 b) financement ...................................................................................
 c) utilisation ........................................................................................
 Fonds cantonal pour la conservation de la forêt ................................
-Subventions aux propriétaires ............................................................
-a) but ..................................................................................................
+Subventions aux propriétaires
+a) prestations subventionnées et catégories de subventions ............
 b) conditions d'octroi ..........................................................................
-c) montant ..........................................................................................
-d) surveillance et remboursement ......................................................
-e) procédure .......................................................................................
+c) formes des subventions et limites ..................................................
+d) formes juridiques ...........................................................................
 Autres aides financières .....................................................................
+Prestations subventionnées avec le concours de la Confédération ...
 
 69
-70
-70
-71
-72
-73
-74
+
 74
 75
 76
@@ -1501,7 +1524,7 @@ Communication des décisions ...................................................
 
 CHAPITRE 9
 Dispositions transitoires et finales
-Dispositions transitoires .....................................................................
+Dispositions transitoires
 a) anciennes autorisations .................................................................
 b) procédures en cours ......................................................................
 c) dispositions d'application ...............................................................
@@ -1510,9 +1533,13 @@ Référendum ...................................................................
 Promulgation ......................................................................................
 
 84
-84
 85
 86
 87
 88
 89
+
+70
+71
+72
+73
