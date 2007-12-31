@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/619"
 title: "Legge federale del 23 giugno 2006 sull'armonizzazione dei registri degli abitanti e di altri registri ufficiali di persone (Legge sull'armonizzazione dei registri, LArRa)"
 short: "LArRa"
 lang: "it"
-version: "2006-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/619/20061101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-619-20061101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/619/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-619-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e di altri registri ufficiali di persone
 431.02
 
 (Legge sull’armonizzazione dei registri, LArRa)
-del 23 giugno 2006 (Stato 24 ottobre 2006)
+del 23 giugno 2006 (Stato 1° gennaio 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 38 capoverso 1, 39 capoverso 1, 40 capoverso 2, 65 capoverso 2,
@@ -253,7 +253,7 @@ i.
 
 per gli Svizzeri, luogo di origine;
 RS 210
-RS 831.10; FF 2006 5307
+RS 831.10
 
 3
 
@@ -412,7 +412,7 @@ Art. 13
 6
 
 RS 943.03
-RS 831.10; FF 2006 5307
+RS 831.10
 
 5
 
@@ -562,98 +562,64 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:8
-art. 1 a 5, 6, lett. b a u, 7 a 12, 13 cpv. 2 e 3, art. 14 a 23 e all. n. 4: 1° novembre 2006
-art. 6 lett. a, 13 cpv. 1 e all. n. 1 a 3: ulteriormente
+Data dell’entrata in vigore:
+art. 1 a 5, 6, lett. b a u, 7 a 12, 13 cpv. 2 e 3, art. 14 a 23 e all. n. 4: 1° novembre 20068
+art. 6 lett. a, 13 cpv. 1 e all. n. 1 a 3: 1° gennaio 20089
 
 8
+9
 
 8
 
 DCF del 18 ott. 2006 (RU 2006 4172).
+O del 21 nov. 2007 (RU 2007 6717).
+
+431.02
 
 Armonizzazione dei registri degli abitanti e di altri registri ufficiali di persone
 
-431.02
 Allegato
 (art. 22)
 
 Modifica del diritto vigente
 Le leggi federali qui appresso sono modificate come segue:
 
-1. Legge federale del 20 giugno 20039 sul sistema d’informazione
+1. Legge federale del 20 giugno 200310 sul sistema d’informazione
 per il settore degli stranieri e dell’asilo
 Art. 3 cpv. 5
-5 Il numero di assicurato di cui all’articolo 50c della legge federale del 20 dicembre
-
-194610 sull’assicurazione per la vecchiaia e per i superstiti serve allo scambio elettronico di dati tra i registri ufficiali di persone.
+...
 
 2. Codice civile11
 Art. 48 cpv. 2
-2 Esso disciplina in particolare
+...
 
-9
+3. Legge federale del 24 marzo 200012 sul trattamento di dati personali
+in seno al Dipartimento federale degli affari esteri
+Art. 4 cpv. 2bis
+...
+Art. 5 cpv. 6
+...
+
+4. Legge del 9 ottobre 199213 sulla statistica federale
+Art. 14a
+...
+
 10
 11
 12
+13
 
-1.
-
-i registri da tenere e i dati da regsitrare;
-
-2.
-
-l’utilizzazione del numero di assicurato conformemente all’articolo 50c della legge federale del 20 dicembre 194612
-sull’assicurazione per la vecchiaia e per i superstiti (LAVS) ai
-fini dello scambio elettronico di dati tra i registri ufficiali di
-persone;
-
-3.
-
-la tenuta dei registri;
-
-4.
-
-la vigilanza.
-
-RS 142.51
-RS 831.10; FF 2006 5307
-RS 210
-RS 831.10; FF 2006 5307
+RS 142.51. La modifica qui appresso é inserita nella LF menzionata.
+RS 210. La modifica qui appresso é inserita nel Codice menzionato.
+RS 235.2. Le modifiche qui appresso sono inserite nella LF menzionata.
+RS 431.01. Le modifiche qui appresso sono inserite nella L menzionata.
 
 9
 
 431.02
-
-Statistica
-
-3. Legge federale del 24 marzo 200013 sul trattamento di dati personali
-in seno al Dipartimento federale degli affari esteri
-Art. 4 cpv. 2bis
-2bis I dati sulle persone di cui al capoverso 2 lettera a contengono il numero di assicurato conformemente all’articolo 50c della legge federale del 20 dicembre 194614
-sull’assicurazione per la vecchiaia e per i superstiti ai fini dello scambio elettronico
-di dati tra i registri ufficiali di persone.
-
-Art. 5 cpv. 6
-6 Il numero di assicurato conformemente all’articolo 50c della legge federale del
-
-20 dicembre 194615 sull’assicurazione per la vecchiaia e per i superstiti serve ai fini
-dello scambio elettronico di dati tra i registri ufficiali di persone.
-
-4. Legge del 9 ottobre 199216 sulla statistica federale
-Art. 14a
-...
 Art. 15 cpv. 4
 ...
 
-13
-14
-15
-16
-
 10
 
-RS 235.2
-RS 831.10; FF 2006 5307
-RS 831.10; FF 2006 5307
-RS 431.01. Le modifiche qui appresso sono inserite nella L menzionata.
+Statistica
