@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.111"
 title: "Loi sur le fonds pour la formation et le perfectionnement professionnels"
 lang: "fr"
-version: "2005-08-15"
-source: "https://www.lexfind.ch/tolv/57943/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/57945/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10964"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ sur le fonds pour la formation
 et le perfectionnement professionnels
 
 Etat au
-15 août 2005
+er
+1 janvier 2008
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 19 avril 19781);
@@ -154,6 +155,7 @@ direction du fonds. Il se monte initialement à 20 francs par an et par salarié
 ne pourra dépasser 40 francs par an et par salarié.
 
 5)
+
 6)
 
 2
@@ -199,9 +201,8 @@ nécessaires à son calcul.
 Voies de droit et
 force exécutoire
 
-Art. 9 1Les décisions des caisses peuvent faire l'objet d'un recours, dans les
-vingt jours auprès du département désigné par le Conseil d'Etat, puis du
-Tribunal administratif.
+Art. 97) 1Les décisions des caisses peuvent faire l'objet d'un recours auprès
+du département désigné par le Conseil d'Etat, puis du Tribunal administratif.
 2
 
 La loi sur la procédure et la juridiction administratives est applicable.
@@ -210,7 +211,7 @@ La loi sur la procédure et la juridiction administratives est applicable.
 
 Les décisions des caisses passées en force sont assimilées à un jugement
 exécutoire au sens de l'article 80, alinéa 2 de la loi fédérale sur la poursuite
-pour dettes et faillite, du 11 avril 18897).
+pour dettes et faillite, du 11 avril 18898).
 
 III. SUBVENTIONNEMENT
 Bénéficiaires
@@ -240,7 +241,9 @@ Art. 11 Les conditions de subventionnement sont fixées par le règlement du
 Conseil d'Etat.
 
 7)
+8)
 
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
 RS 281.1
 
 3
