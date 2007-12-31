@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "231.1"
 title: "Kantonale Zivilstandsverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://zh.odat.ch/cc/231.1-055.html"
+version: "2008-01-01"
+source: "https://zh.odat.ch/cc/231.1-059.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22773"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -54,6 +54,10 @@ Die Gemeinde stellt dem Zivilstandsamt mindestens ein würdiges Lokal zur Vornah
 ###### § 5 Datensicherung
 
 Die Gemeinde sorgt für eine sichere Aufbewahrung der Register, Belege und elektronischen Datenträger.
+
+###### § 5a[^5] Sprachlich vermittelnde Personen
+
+Für den Beizug von sprachlich vermittelnden Personen gemäss Art. 3 Abs. 2 ZStV[^4] gilt die Dolmetscherverordnung vom 26./ 27. November 2003[^6].
 
 # C. Personal
 
@@ -191,7 +195,7 @@ Die Zivilstandsverordnung vom 29. November 2000 wird aufgehoben.
 
 ###### § 24 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt nach Genehmigung[^5] durch den Bund auf den 1. Januar 2005 in Kraft.
+<sup>1</sup> Diese Verordnung tritt nach Genehmigung[^7] durch den Bund auf den 1. Januar 2005 in Kraft.
 
 <sup>2</sup> § 15 tritt mit Art. 22 und 43 Abs. 1–3 ZStV[^4] in Kraft.
 
@@ -234,4 +238,6 @@ Die Zivilstandsverordnung vom 29. November 2000 wird aufgehoben.
 [^2]: LS 230.
 [^3]: Fassung gemäss RRB vom 29. November 2006 (OS 61, 485; ABl 2006, 1696). In Kraft seit 1. Januar 2007.
 [^4]: SR 211.112.2.
-[^5]: Vom Bund genehmigt am 22. Dezember 2004.
+[^5]: Eingefügt durch RRB vom 29. November 2006 (OS 61, 485; ABl 2006, 1696). In Kraft seit 1. Januar 2008.
+[^6]: LS 211.17.
+[^7]: Vom Bund genehmigt am 22. Dezember 2004.
