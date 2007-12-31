@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
 title: "Legge federale del 22 giugno 1979 sulla pianificazione del territorio (Legge sulla pianificazione del territorio, LPT)"
 short: "LPT"
 lang: "it"
-version: "2007-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20070901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1573_1573_1573-20070901-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1573_1573_1573-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla pianificazione del territorio
 700
 
 (Legge sulla pianificazione del territorio, LPT)1
-del 22 giugno 1979 (Stato 1° settembre 2007)
+del 22 giugno 1979 (Stato 1° gennaio 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 22quater e 34sexies della Costituzione federale2;3
@@ -483,6 +483,13 @@ Altre zone e comprensori
 è differito.
 3 L’area boschiva è definita e protetta dalla legislazione forestale.
 
+Art 18a15
+
+Impianti solari
+
+Nelle zone edificabili e nelle zone agricole è accordata l’autorizzazione per l’installazione di impianti solari accuratamente integrati nei tetti e nelle facciate, sempre che
+non ne risultino pregiudicati monumenti culturali o naturali d’importanza cantonale o
+nazionale.
 Art. 19
 
 Urbanizzazione
@@ -492,12 +499,12 @@ Urbanizzazione
 ciente e le necessarie condotte d’acqua, d’energia e d’evacuazione dei liquami arrivano così vicine da rendere possibile un raccordo senza dispendio rilevante.
 2 Le zone edificabili sono equipaggiate dall’ente pubblico nei termini previsti dal
 
-programma di urbanizzazione.15 Il diritto cantonale disciplina i contributi dei
+programma di urbanizzazione.16 Il diritto cantonale disciplina i contributi dei
 proprietari fondiari.
 3 Se l’ente pubblico non urbanizza le zone edificabili nei termini previsti, deve per-
 
 mettere ai proprietari fondiari di provvedere da sé all’urbanizzazione dei fondi
-secondo i piani approvati dall’ente pubblico oppure di anticipare le spese d’urbanizzazione giusta il diritto cantonale.16
+secondo i piani approvati dall’ente pubblico oppure di anticipare le spese d’urbanizzazione giusta il diritto cantonale.17
 Art. 20
 
 Ricomposizione particellare
@@ -505,19 +512,12 @@ Ricomposizione particellare
 La ricomposizione particellare può essere ordinata d’ufficio ed anche eseguita, se i
 piani d’utilizzazione lo esigono.
 
-Sezione 2: Effetti
-Art. 21
-
-Obbligatorietà e adattamento
-
-1 I piani d’utilizzazione vincolano ognuno.
-2 In caso di notevole cambiamento delle circostanze, i piani d’utilizzazione sono rie-
-
-saminati e, se necessario, adattati.
-
 15
 16
+17
 
+Introdotto dal n. II della LF del 22 giu. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6095 6107; FF 2006 5815).
 Nuovo testo giusta il n. I della LF del 6 ott. 1995, in vigore dal 1° apr. 1996
 (RU 1996 965 966; FF 1994 III 971).
 Nuovo testo giusta il n. I della LF del 6 ott. 1995, in vigore dal 1° apr. 1996
@@ -529,6 +529,15 @@ Nuovo testo giusta il n. I della LF del 6 ott. 1995, in vigore dal 1° apr. 1996
 
 Sistemazione del territorio
 
+Sezione 2: Effetti
+Art. 21
+
+Obbligatorietà e adattamento
+
+1 I piani d’utilizzazione vincolano ognuno.
+2 In caso di notevole cambiamento delle circostanze, i piani d’utilizzazione sono rie-
+
+saminati e, se necessario, adattati.
 Art. 22
 
 Autorizzazione edilizia
@@ -554,7 +563,7 @@ Art. 23
 Eccezioni nelle zone edificabili
 
 Il diritto cantonale disciplina le eccezioni nelle zone edificabili.
-Art. 2417
+Art. 2418
 
 Eccezioni per edifici e impianti fuori delle zone edificabili
 
@@ -567,7 +576,7 @@ b.
 
 non vi si oppongono interessi preponderanti.
 
-Art. 24a18
+Art. 24a19
 
 Cambiamenti di destinazione senza lavori di trasformazione
 fuori delle zone edificabili
@@ -587,17 +596,8 @@ esso non contravviene ad alcun altro atto normativo federale.
 2 L’autorizzazione eccezionale è rilasciata con la riserva di una nuova decisione,
 
 presa d’ufficio, in caso di mutate condizioni.
-Art. 24b19
-
-Aziende accessorie non agricole fuori delle zone edificabili
-
-1 Se un’azienda agricola ai sensi della legge federale del 4 ottobre 199120 sul diritto
-
-fondiario rurale non può sussistere senza un reddito supplementare, è possibile autorizzare lavori di trasformazione degli edifici e degli impianti esistenti per installare
-17
 18
 19
-20
 
 8
 
@@ -605,48 +605,46 @@ Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° set. 200
 (RU 2000 2042 2046; FF 1996 III 457).
 Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000
 (RU 2000 2042 2046; FF 1996 III 457).
-Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000
-(RU 2000 2042 2046; FF 1996 III 457).
-RS 211.412.11
 
 Pianificazione del territorio – LF
 
+Art. 24b20
+
 700
 
-un’azienda accessoria affine non agricola.21 Il requisito giusta l’articolo 24 lettera a
+Aziende accessorie non agricole fuori delle zone edificabili
+
+1 Se un’azienda agricola ai sensi della legge federale del 4 ottobre 199121 sul diritto
+
+fondiario rurale non può sussistere senza un reddito supplementare, è possibile autorizzare lavori di trasformazione degli edifici e degli impianti esistenti per installare
+un’azienda accessoria affine non agricola.22 Il requisito giusta l’articolo 24 lettera a
 non dev’essere soddisfatto.
 1bis Indipendentemente dalla necessità di un reddito supplementare possono essere
 autorizzate aziende accessorie con uno stretto legame materiale con l’azienda agricola; in tal caso possono essere ammessi ampliamenti di modeste dimensioni, purché
-negli edifici e impianti esistenti non vi sia sufficiente spazio a disposizione.22
+negli edifici e impianti esistenti non vi sia sufficiente spazio a disposizione.23
 1ter Nei centri dell’azienda a uso temporaneo, i provvedimenti edilizi possono essere
-autorizzati soltanto negli edifici e impianti esistenti e soltanto per aziende agroturistiche accessorie.23
+autorizzati soltanto negli edifici e impianti esistenti e soltanto per aziende agroturistiche accessorie.24
 1quater Per evitare distorsioni della concorrenza, le aziende accessorie non agricole
 devono soddisfare i requisiti legali e le condizioni quadro previsti per le aziende
-commerciali che si trovano in situazioni paragonabili nelle zone edificabili.24
+commerciali che si trovano in situazioni paragonabili nelle zone edificabili.25
 2 L’azienda accessoria può essere diretta soltanto dal gestore dell’azienda agricola
 
 oppure dal suo coniuge o partner convivente. L’assunzione di personale impiegato
 principalmente o esclusivamente nell’azienda accessoria è permessa soltanto per le
 aziende accessorie di cui al capoverso 1bis. In ogni caso, il lavoro prestato in questo
-settore dell’azienda deve essere svolto principalmente dalla famiglia del gestore.25
+settore dell’azienda deve essere svolto principalmente dalla famiglia del gestore.26
 3 L’esistenza dell’azienda accessoria è menzionata nel registro fondiario.
 4 Le aziende accessorie non agricole costituiscono parte integrante dell’azienda agri-
 
 cola e soggiacciono al divieto di divisione materiale e di frazionamento a tenore
-degli articoli 58–60 della legge federale del 4 ottobre 199126 sul diritto fondiario
+degli articoli 58–60 della legge federale del 4 ottobre 199127 sul diritto fondiario
 rurale.
 5 Le disposizioni della legge federale sul diritto fondiario rurale concernenti le azien-
 
 de accessorie non agricole non sono applicabili alle aziende accessorie di cui al
 presente articolo.
-Art. 24c27
 
-Edifici e impianti esistenti fuori delle zone edificabili,
-non conformi alla destinazione della zona
-
-1 Fuori delle zone edificabili, gli edifici e impianti utilizzabili in base alla loro destinazione ma non più conformi alla destinazione della zona, sono per principio protetti
-nella propria situazione di fatto.
-
+20
 21
 22
 23
@@ -655,6 +653,9 @@ nella propria situazione di fatto.
 26
 27
 
+Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000
+(RU 2000 2042 2046; FF 1996 III 457).
+RS 211.412.11
 Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007
 (RU 2007 3637 3639; FF 2005 6303).
 Introdotto dal n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007
@@ -666,8 +667,6 @@ Introdotto dal n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007
 Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007
 (RU 2007 3637 3639; FF 2005 6303).
 RS 211.412.11
-Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000
-(RU 2000 2042 2046; FF 1996 III 457).
 
 9
 
@@ -675,25 +674,32 @@ Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000
 
 Sistemazione del territorio
 
+Art. 24c28
+
+Edifici e impianti esistenti fuori delle zone edificabili,
+non conformi alla destinazione della zona
+
+1 Fuori delle zone edificabili, gli edifici e impianti utilizzabili in base alla loro destinazione ma non più conformi alla destinazione della zona, sono per principio protetti
+nella propria situazione di fatto.
 2 Con l’autorizzazione dell’autorità competente, tali edifici e impianti possono essere
 rinnovati, trasformati parzialmente, ampliati con moderazione o ricostruiti, purché
 siano stati eretti o modificati legalmente. In ogni caso è fatta salva la compatibilità
 con le importanti esigenze della pianificazione territoriale.
 
-Art. 24d28
+Art. 24d29
 
 Utilizzazione a scopi abitativi extra-agricoli, tenuta di animali
-a scopo di hobby, edifici e impianti degni di protezione29
+a scopo di hobby, edifici e impianti degni di protezione30
 
 1 In edifici abitativi agricoli, conservati nella loro sostanza, può essere autorizzata
-un’utilizzazione a scopi abitativi extra-agricoli.30
+un’utilizzazione a scopi abitativi extra-agricoli.31
 1bis Negli edifici non abitati o nelle parti non abitate di edifici possono essere autorizzati provvedimenti edilizi se servono per la tenuta di animali a scopo di hobby agli
 abitanti di un edificio situato nelle vicinanze e garantiscono una tenuta particolarmente rispettosa degli animali. Nuovi impianti esterni possono essere ammessi se
 sono necessari per una corretta custodia degli animali. Il Consiglio federale definisce
 il rapporto tra le possibilità di modifica secondo il presente capoverso e quelle
-secondo il capoverso 1 e secondo l’articolo 24c.31
+secondo il capoverso 1 e secondo l’articolo 24c.32
 2 Il cambiamento totale di destinazione di edifici e impianti degni di protezione può
-essere autorizzato se:32
+essere autorizzato se:33
 
 a.
 
@@ -706,7 +712,7 @@ modo.
 
 3 Le autorizzazioni secondo il presente articolo possono essere rilasciate soltanto
 
-se:33
+se:34
 
 28
 29
@@ -714,8 +720,28 @@ se:33
 31
 32
 33
+34
 
 10
+
+Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000
+(RU 2000 2042 2046; FF 1996 III 457).
+Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000
+(RU 2000 2042 2046; FF 1996 III 457).
+Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007
+(RU 2007 3637 3639; FF 2005 6303).
+Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007
+(RU 2007 3637 3639; FF 2005 6303).
+Introdotto dal n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007
+(RU 2007 3637 3639; FF 2005 6303).
+Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007
+(RU 2007 3637 3639; FF 2005 6303).
+Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007
+(RU 2007 3637 3639; FF 2005 6303).
+
+Pianificazione del territorio – LF
+
+700
 
 a.
 
@@ -733,21 +759,6 @@ c.
 il finanziamento di tutti i costi d’infrastruttura, causati dal cambiamento
 completo di destinazione dell’edificio o dell’impianto, sono ribaltati sul proprietario;
 
-Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000
-(RU 2000 2042 2046; FF 1996 III 457).
-Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007
-(RU 2007 3637 3639; FF 2005 6303).
-Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007
-(RU 2007 3637 3639; FF 2005 6303).
-Introdotto dal n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007
-(RU 2007 3637 3639; FF 2005 6303).
-Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007
-(RU 2007 3637 3639; FF 2005 6303).
-Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007
-(RU 2007 3637 3639; FF 2005 6303).
-
-Pianificazione del territorio – LF
-
 d.
 
 la coltivazione agricola dei terreni circostanti non è minacciata;
@@ -756,8 +767,6 @@ e.
 
 non vi si oppongono interessi preponderanti.
 
-700
-
 Sezione 3: Competenza e procedura
 Art. 25
 
@@ -765,10 +774,10 @@ Competenze cantonali
 
 1 I Cantoni disciplinano competenza e procedura.
 1bis Essi stabiliscono i termini per le procedure necessarie a erigere, trasformare,
-mutare di destinazione edifici e impianti e ne disciplinano gli effetti.34
-2 Per tutti i progetti edilizi fuori delle zone edificabili, l’autorità cantonale competente decide se siano conformi alla zona o se un’eccezione possa essere autorizzata.35
+mutare di destinazione edifici e impianti e ne disciplinano gli effetti.35
+2 Per tutti i progetti edilizi fuori delle zone edificabili, l’autorità cantonale competente decide se siano conformi alla zona o se un’eccezione possa essere autorizzata.36
 
-Art. 25a36
+Art. 25a37
 
 Principi della coordinazione
 
@@ -777,6 +786,11 @@ Principi della coordinazione
 decisioni di più autorità, occorre designare un’autorità responsabile di garantire una
 coordinazione sufficiente.
 2 L’autorità responsabile della coordinazione:
+
+35
+
+36
+37
 
 a.
 
@@ -797,24 +811,6 @@ d.
 provvede alla concordanza materiale e se possibile alla notificazione comune
 o simultanea delle decisioni.
 
-3 Le decisioni non devono contenere contraddizioni.
-4 Questi principi sono applicabili per analogia alla procedura dei piani d’utilizza-
-
-zione.
-Art. 26
-
-Approvazione dei piani d’utilizzazione da parte dell’autorità
-cantonale
-
-1 Un’autorità cantonale approva i piani d’utilizzazione e le loro modificazioni.
-2 Essa esamina se sono conformi con i piani direttori cantonali approvati dal Con-
-
-siglio federale.
-34
-
-35
-36
-
 Introdotto dal n. I della LF del 6 ott. 1995 (RU 1996 965; FF 1994 III 971). Nuovo testo
 giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042 2046;
 FF 1996 III 457).
@@ -829,6 +825,19 @@ Introdotto dal n. I della LF del 6 ott. 1995, in vigore dal 1° gen. 1997
 
 Sistemazione del territorio
 
+3 Le decisioni non devono contenere contraddizioni.
+4 Questi principi sono applicabili per analogia alla procedura dei piani d’utilizza-
+
+zione.
+Art. 26
+
+Approvazione dei piani d’utilizzazione da parte dell’autorità
+cantonale
+
+1 Un’autorità cantonale approva i piani d’utilizzazione e le loro modificazioni.
+2 Essa esamina se sono conformi con i piani direttori cantonali approvati dal Con-
+
+siglio federale.
 3 I piani d’utilizzazione diventano vincolanti approvati che siano dall’autorità canto-
 
 nale.
@@ -844,14 +853,14 @@ più ardua la pianificazione dell’utilizzazione.
 2 Le zone di pianificazione possono essere stabilite per cinque anni al massimo; il
 
 diritto cantonale può prevedere una proroga.
-Art. 27a37
+Art. 27a38
 
 Restrizioni dei Cantoni per costruzioni fuori delle zone edificabili
 
 La legislazione cantonale può prevedere restrizioni alle disposizioni degli articoli 16a capoverso 2, 24b, 24c capoverso 2 e 24d.
 
 Titolo terzo: Sussidi federali
-Art. 2838
+Art. 2839
 Art. 29
 
 Sussidi per le indennità conseguenti a misure di protezione
@@ -865,16 +874,8 @@ Presupposto per altri sussidi
 I sussidi della Confederazione, previsti da altre leggi federali, per provvedimenti
 d’incidenza territoriale sono subordinati alla congruenza di questi con i piani direttori
 approvati.
-
-Titolo quarto: Organizzazione
-Art. 31
-
-Uffici cantonali
-
-I Cantoni istituiscono un ufficio per la pianificazione del territorio.
-
-37
 38
+39
 
 12
 
@@ -884,11 +885,17 @@ Abrogato dal n. I della LF del 13 dic. 2002 (RU 2003 1021; FF 2002 6208).
 
 Pianificazione del territorio – LF
 
-Art. 32
-
 700
 
-Ufficio federale dello sviluppo territoriale39
+Titolo quarto: Organizzazione
+Art. 31
+
+Uffici cantonali
+
+I Cantoni istituiscono un ufficio per la pianificazione del territorio.
+Art. 32
+
+Ufficio federale dello sviluppo territoriale40
 
 L’Ufficio federale dello sviluppo territoriale è il servizio competente della Confederazione.
 
@@ -904,15 +911,15 @@ di utilizzazione fondati sulla presente legge e sulle sue disposizioni di applic
 cantonali e federali.
 3 Il diritto cantonale garantisce:
 
-a.40 la legittimazione a ricorrere, per lo meno nella stessa misura di quella prevista per il ricorso al Tribunale federale in materia di diritto pubblico;
+a.41 la legittimazione a ricorrere, per lo meno nella stessa misura di quella prevista per il ricorso al Tribunale federale in materia di diritto pubblico;
 b.
 
 il riesame completo da parte di almeno una istanza.
 
 4 Per l’impugnazione di decisioni pronunciate da autorità cantonali e alle quali è
 
-applicabile l’articolo 25a capoverso 1, occorre prevedere autorità di ricorso uniche.41
-Art. 3442
+applicabile l’articolo 25a capoverso 1, occorre prevedere autorità di ricorso uniche.42
+Art. 3443
 
 Diritto federale
 
@@ -923,7 +930,6 @@ zioni generali sull’amministrazione della giustizia federale.
 
 ultima istanza concernenti:
 
-39
 40
 41
 42
@@ -938,10 +944,6 @@ b.
 la conformità alla destinazione della zona di edifici o impianti fuori della
 zona edificabile;
 
-c.
-
-le autorizzazioni ai sensi degli articoli 24–24d e 37a.43
-
 Nuova denominazione giusta il DCF non pubblicato del 17 mag. 2000. Di detta modifica è
 stato tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. 64 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
@@ -950,14 +952,16 @@ Introdotto dal n. I della LF del 6 ott. 1995, in vigore dal 1° gen. 1997
 (RU 1996 965 966; FF 1994 III 971).
 Nuovo testo giusta il n. 64 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RS 173.32).
-Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007
-(RU 2007 3637 3639; FF 2005 6303).
 
 13
 
 700
 
 Sistemazione del territorio
+
+c.
+
+le autorizzazioni ai sensi degli articoli 24–24d e 37a.44
 
 Titolo sesto: Disposizioni finali
 Art. 35
@@ -990,7 +994,7 @@ Misure introduttive dei Cantoni
 
 nali sono autorizzati ad emanare ordinamenti provvisori, in particolare a stabilire
 zone di pianificazione (art. 27) e ad emanare disposizioni restrittive per costruzioni
-fuori delle zone edificabili (art. 27a).44
+fuori delle zone edificabili (art. 27a).45
 3 In assenza di zone edificabili e salvo diversa disposizione del diritto cantonale, il
 
 comprensorio già largamente edificato vale quale zona edificabile provvisoria.
@@ -1007,14 +1011,6 @@ influire negativamente sulla pianificazione dell’utilizzazione.
 2 Appena i piani d’utilizzazione sono presenti, il Consiglio federale abroga le zone di
 utilizzazione transitorie.
 
-Art. 37a45
-
-Edifici e impianti utilizzati a scopi commerciali, esterni alla zona
-edificabile e non conformi alla destinazione della zona
-
-Il Consiglio federale stabilisce a quali condizioni sono autorizzati i cambiamenti di
-destinazione degli edifici e impianti utilizzati a scopi commerciali eretti prima del
-1° gennaio 1980 o non più conformi alla destinazione della zona in seguito a modifica dei piani d’utilizzazione.
 44
 45
 
@@ -1022,19 +1018,27 @@ destinazione degli edifici e impianti utilizzati a scopi commerciali eretti prim
 
 Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007
 (RU 2007 3637 3639; FF 2005 6303).
-Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000
-(RU 2000 2042 2046; FF 1996 III 457).
+Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007
+(RU 2007 3637 3639; FF 2005 6303).
 
 Pianificazione del territorio – LF
 
-Art. 38
+Art. 37a46
 
 700
+
+Edifici e impianti utilizzati a scopi commerciali, esterni alla zona
+edificabile e non conformi alla destinazione della zona
+
+Il Consiglio federale stabilisce a quali condizioni sono autorizzati i cambiamenti di
+destinazione degli edifici e impianti utilizzati a scopi commerciali eretti prima del
+1° gennaio 1980 o non più conformi alla destinazione della zona in seguito a modifica dei piani d’utilizzazione.
+Art. 38
 
 Modificazione della legge federale contro l’inquinamento delle
 acque
 
-La legge federale dell’8 ottobre 197146 contro l’inquinamento delle acque
+La legge federale dell’8 ottobre 197147 contro l’inquinamento delle acque
 è modificata come segue:
 Art. 19
 ...
@@ -1047,11 +1051,14 @@ Referendum e entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 198047
+Data dell’entrata in vigore: 1° gennaio 198048
 
 46
 47
+48
 
+Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000
+(RU 2000 2042 2046; FF 1996 III 457).
 [RU 1972 1120, 1980 1796, 1982 1961, 1984 1122 art. 66 n. 3, 1985 660 n. I 51,
 1991 362 n. II 402 857 all. n. 19, 1992 288 all. n. 32. RU 1992 1860 art. 74]
 DCF del 14 nov. 1979 (RU 1979 1582).
