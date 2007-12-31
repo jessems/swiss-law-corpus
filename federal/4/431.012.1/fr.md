@@ -4,8 +4,8 @@ sr: "431.012.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100"
 title: "Ordonnance du 30 juin 1993 concernant l'exécution des relevés statistiques fédéraux (Ordonnance sur les relevés statistiques)"
 lang: "fr"
-version: "2007-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20070801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20070801-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,12 @@ des relevés statistiques fédéraux
 
 431.012.1
 
-du 30 juin 1993 (Etat le 1er août 2007)
+du 30 juin 1993 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 5, al. 1, et 6, al. 1, de la loi fédérale du 9 octobre 1992
 sur la statistique fédérale1 (loi),
+vu l’art. 15 de la loi du 23 juin 2006 sur l’harmonisation de registres2,3
 arrête:
 Art. 1
 
@@ -51,22 +52,26 @@ borent les documents d’enquête après avoir consulté les milieux concernés,
 relevé des données et leur livraison.
 3 Les dérogations à l’al. 1 sont mentionnées en annexe.
 
-Art. 4
-
-Relevés supplémentaires pour les cantons et les communes
-
-Les services cantonaux ou communaux intéressés peuvent élargir la portée des relevés ou leur adjoindre des relevés supplémentaires avec l’accord des organes responsables et selon leurs instructions.
-
 RO 1993 2110
 1
 RS 431.01
+2
+RS 431.02
+3
+Paragraphe introduit par le ch. 5 de l’annexe à l’O du 21 nov. 2007 sur l’harmonisation de
+registres, en vigueur depuis le 1er janv. 2008 (RS 431.021).
 
 1
 
 431.012.1
-Art. 5
+Art. 4
 
 Statistique
+
+Relevés supplémentaires pour les cantons et les communes
+
+Les services cantonaux ou communaux intéressés peuvent élargir la portée des relevés ou leur adjoindre des relevés supplémentaires avec l’accord des organes responsables et selon leurs instructions.
+Art. 5
 
 Recours à des organismes et à des instituts de sondage privés
 
@@ -94,7 +99,7 @@ c.
 3 Les organes responsables vérifient que les organismes et les instituts de sondage
 
 privés ont pris toutes les mesures d’organisation nécessaires, pour traiter les données
-conformément à l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données2.
+conformément à l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données4.
 Art. 6
 
 Participation des personnes interrogées
@@ -115,16 +120,8 @@ accord avec la direction.
 4 Le nom et le prénom des personnes interrogées dans les conditions précisées à
 
 l’al. 3 ne sont pas relevés.
-Art. 7
 
-Obligation de garder le secret et devoir de vigilance
-
-1 Toutes les personnes et tous les services chargés d’exécuter les relevés sont tenus
-
-de traiter les données collectées de manière confidentielle.
-2 Ils veillent à ce que les données soient conservées en lieu sûr.
-
-2
+4
 
 2
 
@@ -132,8 +129,16 @@ RS 235.11
 
 Exécution des relevés statistiques fédéraux
 
+Art. 7
+
 431.012.1
 
+Obligation de garder le secret et devoir de vigilance
+
+1 Toutes les personnes et tous les services chargés d’exécuter les relevés sont tenus
+
+de traiter les données collectées de manière confidentielle.
+2 Ils veillent à ce que les données soient conservées en lieu sûr.
 3 L’obligation de garder le secret et le devoir de vigilance des organismes et des ins-
 
 tituts de sondage privés sont réglés par contrat.
@@ -147,7 +152,7 @@ ques. Les exceptions sont mentionnées en annexe.
 2 Les données nécessaires à la mise à jour du Registre des entreprises et des établis-
 
 sements de l’OFS selon l’ordonnance du 30 juin 1993 sur le Registre des entreprises
-et des établissements3 peuvent être tirées des relevés effectués auprès d’entreprises
+et des établissements5 peuvent être tirées des relevés effectués auprès d’entreprises
 et d’établissements à condition que ceux-ci en aient été informés au préalable.
 Art. 9
 
@@ -172,30 +177,24 @@ que les mesures de sécurité nécessaires soient prises.
 1bis Pour la communication de données individuelles dans le cadre de l’Accord du
 
 26 octobre 2004 entre la Confédération suisse et l’Union européenne relatif à la
-coopération dans le domaine statistique4, sont applicables:
+coopération dans le domaine statistique6, sont applicables:
+
+5
+6
+7
+
+8
+
 a.
 
 les dispositions du Règlement (CE) no 322/97 du Conseil du 17 février 1997
-relatif à la statistique communautaire5, dans sa version du 31 octobre 2003;
+relatif à la statistique communautaire7, dans sa version du 31 octobre 2003;
 
 b.
 
 les dispositions du Règlement (CE) no 831/2002 de la Commission du
 17 mai 2002 portant modalité d’application du règlement CE no 322/97 relatif à la statistique communautaire en ce qui concerne l’accès aux données
-confidentielles à des fins scientifiques6, dans sa version du 19 juillet 2006.7
-
-2 Les organes responsables sont autorisés à communiquer des caractères du relevé
-
-sous forme de données individuelles aux services statistiques fédéraux, cantonaux ou
-communaux qui en ont besoin pour effectuer des travaux statistiques, à condition
-
-3
-4
-5
-
-6
-
-7
+confidentielles à des fins scientifiques8, dans sa version du 19 juillet 2006.9
 
 RS 431.903
 RS 0.431.026.81
@@ -207,8 +206,6 @@ JO L 133 du 18.5.2002, p. 7, modifié par le Règlement (CE) no 1104/2006 (JO L 
 19.7.2006, p. 3).
 Le texte des ordonnances peut être obtenu auprès de l’Office fédéral de la statistique,
 2010 Neuchâtel, ou consulté à l’adresse Internet www.eur-lex.europa.eu.
-Introduit par le le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
-(RO 2007 3371).
 
 3
 
@@ -216,6 +213,10 @@ Introduit par le le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er ao�
 
 Statistique
 
+2 Les organes responsables sont autorisés à communiquer des caractères du relevé
+
+sous forme de données individuelles aux services statistiques fédéraux, cantonaux ou
+communaux qui en ont besoin pour effectuer des travaux statistiques, à condition
 que la protection des données soit garantie et que les conditions en aient été fixées
 par contrat.
 Art. 10
@@ -249,7 +250,7 @@ l’exploitation et de la publication des résultats. Les cantons et les commune
 
 par les relevés supplémentaires prévus à l’art. 4. Les dérogations à cette disposition
 sont mentionnées en annexe.
-Art. 138
+Art. 1310
 
 Taxes postales pour les recensements fédéraux
 
@@ -270,11 +271,13 @@ agents recenseurs nommés par eux d’autre part.
 2 Les cantons et les communes peuvent facturer à l’OFS les frais postaux que les
 
 recensements fédéraux leur occasionnent.
-
-8
+9
+10
 
 4
 
+Introduit par le le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
+(RO 2007 3371).
 Nouvelle teneur selon le ch. I de l’O du 14 juin 2002, en vigueur depuis le 1er août 2002
 (RO 2002 2067).
 
@@ -289,56 +292,54 @@ Abrogation du droit en vigueur
 Sont abrogés:
 1.
 
-l’ordonnance du 25 juin 19869 sur la statistique du mouvement naturel de la
+l’ordonnance du 25 juin 198611 sur la statistique du mouvement naturel de la
 population;
 
 2.
 
-l’ordonnance du 5 novembre 198010 concernant la statistique fédérale sur
+l’ordonnance du 5 novembre 198012 concernant la statistique fédérale sur
 l’état annuel de la population;
 
 3.
 
-l’ordonnance du 27 novembre 198511 sur des enquêtes par sondage auprès
+l’ordonnance du 27 novembre 198513 sur des enquêtes par sondage auprès
 de la population;
 
 4.
 
-l’ordonnance du 12 mars 199012 concernant l’enquête suisse sur la population active;
+l’ordonnance du 12 mars 199014 concernant l’enquête suisse sur la population active;
 
 5.
 
-l’ordonnance du 18 avril 198413 sur le recensement fédéral des entreprises de
+l’ordonnance du 18 avril 198415 sur le recensement fédéral des entreprises de
 1985;
 
 6.
 
-l’ordonnance no 3 du 21 novembre 189314 pour l’exécution de la loi fédérale
+l’ordonnance no 3 du 21 novembre 189316 pour l’exécution de la loi fédérale
 sur la poursuite pour dettes et la faillite (ACF concernant la statistique des
 poursuites et des faillites);
 
 7.
 
-les art. 5 à 12 et l’annexe de l’ordonnance du 25 août 198215 réglant l’observation de la conjoncture et l’exécution d’enquêtes sur la conjoncture;
+les art. 5 à 12 et l’annexe de l’ordonnance du 25 août 198217 réglant l’observation de la conjoncture et l’exécution d’enquêtes sur la conjoncture;
 
 8.
 
-l’ordonnance du 28 juin 198916 concernant l’enquête de 1990 sur la consommation;
+l’ordonnance du 28 juin 198918 concernant l’enquête de 1990 sur la consommation;
 
 9.
 
-l’ordonnance du 5 octobre 199217 sur le recensement fédéral du bétail en
+l’ordonnance du 5 octobre 199219 sur le recensement fédéral du bétail en
 1993;
 
-10. l’ordonnance du 7 septembre 198818 sur le recensement fédéral des porcs;
-11. l’ordonnance du 11 mars 199119 sur le recensement fédéral des arbres fruitiers;
-12. l’ordonnance du 17 octobre 193320 sur l’organisation d’une statistique suisse
+10. l’ordonnance du 7 septembre 198820 sur le recensement fédéral des porcs;
+11. l’ordonnance du 11 mars 199121 sur le recensement fédéral des arbres fruitiers;
+12. l’ordonnance du 17 octobre 193322 sur l’organisation d’une statistique suisse
 du tourisme;
-13. l’ordonnance du 16 novembre 197821 sur la statistique suisse du tourisme
+13. l’ordonnance du 16 novembre 197823 sur la statistique suisse du tourisme
 dans la parahôtellerie;
-14. l’ordonnance du 17 février 198822 sur la statistique des institutions de prévoyance professionnelle;
-9
-10
+
 11
 12
 13
@@ -350,6 +351,8 @@ dans la parahôtellerie;
 19
 20
 21
+22
+23
 
 [RO 1986 1362]
 [RO 1980 1699]
@@ -371,18 +374,19 @@ RS 951.951
 
 Statistique
 
-15. l’ordonnance du 16 octobre 199123 concernant l’enquête suisse sur la santé;
-16. l’ordonnance du 9 juin 197524 sur l’exécution de relevés statistiques sur les
+14. l’ordonnance du 17 février 198824 sur la statistique des institutions de prévoyance professionnelle;
+15. l’ordonnance du 16 octobre 199125 concernant l’enquête suisse sur la santé;
+16. l’ordonnance du 9 juin 197526 sur l’exécution de relevés statistiques sur les
 écoles;
-17. l’ordonnance du 5 octobre 199225 concernant les relevés statistiques dans le
+17. l’ordonnance du 5 octobre 199227 concernant les relevés statistiques dans le
 domaine des hautes écoles et de la recherche scientifique;
-18. l’ordonnance du 25 mai 198826 sur la statistique pénitentiaire;
-19. l’ordonnance du 16 octobre 199027 sur le catalogue des établissements destinés à l’exécution des peines et des mesures et à la détention préventive;
-20. la décision du Département fédéral de l’intérieur sur la réalisation d’une analyse sur la récidive28 (disponible en allemand seulement);
-21. l’ordonnance du 26 juin 199129 concernant l’enquête sur la transformation
+18. l’ordonnance du 25 mai 198828 sur la statistique pénitentiaire;
+19. l’ordonnance du 16 octobre 199029 sur le catalogue des établissements destinés à l’exécution des peines et des mesures et à la détention préventive;
+20. la décision du Département fédéral de l’intérieur sur la réalisation d’une analyse sur la récidive30 (disponible en allemand seulement);
+21. l’ordonnance du 26 juin 199131 concernant l’enquête sur la transformation
 du bois en 1991;
-22. l’ordonnance du DFI du 1er mars 198430 sur les statistiques de l’assuranceaccidents;
-23. l’ordonnance du 19 décembre 197931 sur l’étude des effets exercés par le
+22. l’ordonnance du DFI du 1er mars 198432 sur les statistiques de l’assuranceaccidents;
+23. l’ordonnance du 19 décembre 197933 sur l’étude des effets exercés par le
 tunnel routier du Saint-Gothard sur les transports de marchandises.
 Art. 15
 
@@ -390,8 +394,6 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 1993.
 
-22
-23
 24
 25
 26
@@ -400,6 +402,8 @@ La présente ordonnance entre en vigueur le 1er août 1993.
 29
 30
 31
+32
+33
 
 6
 
@@ -418,7 +422,7 @@ Non publiée au RO.
 
 Exécution des relevés statistiques fédéraux
 
-Annexe32
+Annexe34
 Organe responsable de l’enquête:
 Définition de l’enquête:
 
@@ -444,7 +448,7 @@ enquête exhaustive
 
 Milieux interrogés:
 
-Office fédéral des migrations33, Département
+Office fédéral des migrations35, Département
 fédéral des affaires étrangères
 
 Renseignement:
@@ -467,9 +471,9 @@ Dispositions particulières:
 
 aucune
 
-32
+34
 
-33
+35
 
 Mise à jour selon le ch. I des O du 29 juin 1994 (RO 1994 1580), du 27 juin 1995
 (RO 1995 3490) et du 26 juin 1996 (RO 1996 2258), le ch. 2 de l’annexe à l’O
@@ -4276,7 +4280,7 @@ Milieux interrogés:
 lycées et gymnases, écoles préparant à la
 maturité professionnelle,
 Secrétariat d’Etat à l’éducation et
-à la recherche34 pour la Commission suisse de
+à la recherche36 pour la Commission suisse de
 maturité (CSM),
 Commission fédérale de maturité
 professionnelle (CFMP)
@@ -4301,7 +4305,7 @@ Dispositions particulières:
 
 aucune
 
-34
+36
 
 82
 
@@ -4991,11 +4995,9 @@ aucune
 Exécution des relevés statistiques fédéraux
 
 Organe responsable de l’enquête:
-
-Office fédéral de la statistique
-
 Définition de l’enquête:
 
+Office fédéral de la statistique
 Statistique des votations populaires
 fédérales
 
