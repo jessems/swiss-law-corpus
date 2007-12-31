@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "710.5"
 title: "Gesetz zur Förderung des öffentlichen Verkehrs"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/77853/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/77855/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15644"
 format: "pdf"
 ---
@@ -151,11 +151,10 @@ Art. 16. 27
 
 2. Beiträge der politischen Gemeinden
 Grundsatz
-Art. 17.
-1 Politische Gemeinden, denen aus der Förderungsmassnahme unmittelbarer
-Nutzen erwächst, tragen die nichtgedeckten anrechenbaren Kosten. Bei einem
-Gesamtsteuerfuss unter sieben Zehnteln des Maximalsteuerfusses
-übernehmen sie anteilmässig auch den Staatsbeitrag.
+Art. 17.28
+1
+Politische Gemeinden, denen aus der Förderungsmassnahme unmittelbarer
+Nutzen erwächst, tragen die nichtgedeckten anrechenbaren Kosten.
 2
 Diese Bestimmung wird auf technische Massnahmen nach Art. 8 dieses
 Gesetzes nicht angewendet.
@@ -171,19 +170,18 @@ Art. 19.
 1 Beiträge sind ganz oder teilweise zurückzuerstatten, wenn der
 Beitragsempfänger:
 a) seine Pflichten nicht erfüllt;
-b) Verkehrseinrichtungen ohne Zustimmung der Regierung 28 veräussert,
+b) Verkehrseinrichtungen ohne Zustimmung der Regierung 29 veräussert,
 Dritten darüber ein Verfügungsrecht einräumt oder ihrem Zweck
 entfremdet;
 c) den Betrieb einstellt oder dieser zwangsliquidiert wird;
 d) die Konzession verliert.
-2 29
-...
+2 ...30
 
 4. Zusatzleistungen und Tariferleichterungen
 Eidgenössische Transportgesetzgebung
 Art. 20.
 1 Der Staat kann Zusatzleistungen und Tariferleichterungen nach der
-eidgenössischen Transportgesetzgebung30 verlangen. Die Übernahme der
+eidgenössischen Transportgesetzgebung31 verlangen. Die Übernahme der
 Entschädigung durch den Staat und die politischen Gemeinden richtet sich
 nach Art. 14 und 17 dieses Gesetzes.
 
@@ -195,40 +193,39 @@ Art. 21.
 Der Grosse Rat beschliesst:
 a) ein mehrjähriges Programm über die geplanten Förderungsmassnahmen
 und deren Finanzierung;
-31
+32
 b) die Förderungsmassnahmen im einzelnen und mit dem Voranschlag den
 erforderlichen Kredit;
-c)32 Beiträge an technische Massnahmen, die den Staat mit mehr als Fr.
+c)33 Beiträge an technische Massnahmen, die den Staat mit mehr als Fr.
 6 000 000.- belasten.
-Regierung33
+Regierung34
 a) Aufgaben
 Art. 22.
 1
-Die Regierung 34:
-a)35
-b)36 schliesst Vereinbarungen über technische Massnahmen ab;
-c)37 setzt Beiträge an technische Massnahmen bis Fr. 6 000 000.- fest;
+Die Regierung 35:
+a)36
+b)37 schliesst Vereinbarungen über technische Massnahmen ab;
+c)38 setzt Beiträge an technische Massnahmen bis Fr. 6 000 000.- fest;
 d) stellt Pflicht und Umfang der Rückerstattung von Beiträgen fest.
 b) Anordnungen
 Art. 23.
-
 1
-
 Können sich die politischen Gemeinden über Förderungsmassnahmen oder
-Beitragsleistungen nicht einigen, so verfügt die Regierung38.
+Beitragsleistungen nicht einigen, so verfügt die Regierung39.
+
 2
+
 Die Beiträge bemessen sich insbesondere nach der Bedeutung der
 Förderungsmassnahme für die einzelnen Gemeinden.
-3
-Die politischen Gemeinden und die zuständigen Regionalplanungsgruppen
+3 Die politischen Gemeinden und die zuständigen Regionalplanungsgruppen
 werden angehört.
 
 Departement
 Art. 24.
 1
-Das zuständige Departement39:
+Das zuständige Departement40:
 a) vollzieht dieses Gesetz, soweit nichts anderes bestimmt ist;
-b) setzt Beiträge für betriebliche Massnahmen bei Versuchsbetrieben 40 sowie
+b) setzt Beiträge für betriebliche Massnahmen bei Versuchsbetrieben 41 sowie
 an Tarifverbunde fest und schliesst die Vereinbarungen ab;
 c) kann die politischen Gemeinden, denen aus der Förderungsmassnahme
 unmittelbarer Nutzen erwächst, verpflichten, den Zugang zu Bahnhöfen
@@ -245,21 +242,21 @@ Zusammensetzung
 Art. 26.
 1
 Der Verkehrskommission gehören an:
-a) der Vorsteher des zuständigen Departementes 41 als Vorsitzender;
+a) der Vorsteher des zuständigen Departementes 42 als Vorsitzender;
 b) je ein Vertreter der Regionalplanungsgruppen;
 c) ein Vertreter des Bundes;
-d) höchstens fünf von der Regierung 42 gewählte Verkehrsfachleute.
+d) höchstens fünf von der Regierung 43 gewählte Verkehrsfachleute.
 
 3. Verfahren
 Beitragsgesuch
 Art. 27.
-1 Das Beitragsgesuch ist schriftlich einzureichen.
-2
-Ihm sind beizulegen:
-a) für technische Massnahmen43: Projektbeschrieb, Baupläne,
+1
+Das Beitragsgesuch ist schriftlich einzureichen.
+2 Ihm sind beizulegen:
+a) für technische Massnahmen44: Projektbeschrieb, Baupläne,
 Kostenvoranschlag, Angaben über die Finanzierung und Geschäftsbericht
 des Beitragsempfängers;
-b) für betriebliche Massnahmen bei Versuchsbetrieben 44: Streckennetz,
+b) für betriebliche Massnahmen bei Versuchsbetrieben 45: Streckennetz,
 Fahrplanentwurf und Voranschlag der Erfolgsrechnung.
 Vereinbarung
 Art. 28.
@@ -270,15 +267,15 @@ kann sich ein Mitwirkungsrecht ausbedingen.
 Wird mit der Durchführung einer Massnahme ohne ausdrückliche
 Zustimmung vor Abschluss der Vereinbarung begonnen, so können Beiträge
 gekürzt werden.
-3 Bis zu 80 Prozent des Beitrags können nach dem Stand der Arbeiten in
+3
+Bis zu 80 Prozent des Beitrags können nach dem Stand der Arbeiten in
 Teilzahlungen geleistet werden.
 Abrechnungen
 Art. 29.
 1
 Mit der Schlussabrechnung über die technischen Massnahmen ist der
 Vollzug zu bestätigen.
-2
-Bei betrieblichen Massnahmen bei Versuchsbetrieben 45 sind jährlich
+2 Bei betrieblichen Massnahmen bei Versuchsbetrieben 46 sind jährlich
 Geschäftsbericht und Erfolgsrechnung mit statistischen Angaben über
 Verkehrs- und Betriebsleistungen einzureichen.
 3
@@ -289,8 +286,7 @@ V. Schlussbestimmungen
 Änderung bisherigen Rechts
 a) G über Referendum und Initiative
 Art. 30.
-
-Das Gesetz über Referendum und Initiative vom 27. November 1967 46 wird
+Das Gesetz über Referendum und Initiative vom 27. November 1967 47 wird
 wie folgt geändert:
 
 Art. 7bis Abs. 1 lit. c (neu) und Abs. 2.
@@ -312,10 +308,10 @@ In Art. 7bis wird der bisherige Abs. 2 zu Abs. 3.
 b) EG zum Eisenbahngesetz
 Art. 31.
 Das Einführungsgesetz zum eidgenössischen Eisenbahngesetz vom 7. Februar
-197147 wird wie folgt geändert:
+197148 wird wie folgt geändert:
 
-Art. 3.48
-Art. 4.49
+Art. 3.49
+Art. 4.50
 Finanzierung
 
 Art. 9 (neu).
@@ -327,7 +323,7 @@ a) Staatsbeiträge
 Art. 32.
 1
 Staatsbeiträge werden zugesichert:
-a) für technische Massnahmen50, wenn diese im Hinblick auf den
+a) für technische Massnahmen51, wenn diese im Hinblick auf den
 Fahrplanwechsel vom 31. Mai 1987 oder später in Betrieb genommen
 wurden und die Finanzierung nicht mit Eigenmitteln des
 Verkehrsunternehmens vorgesehen war. Die anrechenbaren Kosten
@@ -340,27 +336,29 @@ Für betriebliche Massnahmen und Tarifverbunde werden Staatsbeiträge an
 die anrechenbaren Kosten nach Art. 13 lit. b und d dieses Gesetzes geleistet,
 wenn diese ab Vollzugsbeginn dieses Gesetzes entstehen.
 b) bisherige Rückstellungen
-Art. 33. 51
+Art. 33. 52
 1
 
 Vollzugsbeginn
 Art. 34.
 1
-Die Regierung 52 bestimmt den Vollzugsbeginn dieses Gesetzes.
+Die Regierung 53 bestimmt den Vollzugsbeginn dieses Gesetzes.
 Finanzreferendum
 Art. 35.
-1 Dieses Gesetz untersteht nach Art. 6 des Gesetzes über Referendum und
-Initiative53 dem obligatorischen Finanzreferendum.
+1
+Dieses Gesetz untersteht nach Art. 6 des Gesetzes über Referendum und
+Initiative54 dem obligatorischen Finanzreferendum.
 
 1 nGS 23-80. Vom Grossen Rat erlassen am 13. April 1988; in der
 Volksabstimmung angenommen worden und rechtsgültig geworden am 25.
 September 1988; in Vollzug ab 1. Januar 1989. Geändert durch NG vom 9.
 Januar 1997, nGS 32-19; II. NG vom 6. November 1997, nGS 32-102; III. NG
-vom 18. Juni 1998, nGS 33-110.
+vom 18. Juni 1998, nGS 33-110; Art. 58 FAG vom 23. September 2007, nGS
+43-38 (sGS 813.1).
 2 ABl 1987, 1999.
-
-3 sGS 111.1 (aufgehoben).
+3 aufgehoben, nGS 25-61 (sGS 111.1).
 4 Fassung gemäss III. NG.
+
 5 Fassung gemäss III. NG.
 6 Fassung gemäss Nachtrag.
 7 Art. 56 des eidgenössischen Eisenbahngesetzes vom 20. Dezember 1957,
@@ -385,33 +383,34 @@ SR 742.101.
 25 Fassung gemäss NG.
 26 Aufgehoben durch NG.
 27 Aufgehoben durch II. NG.
-28 Fassung gemäss NG.
-29 Abs. 2 aufgehoben durch III. NG.
-30 BG über den Transport im öffentlichen Verkehr (Transportgesetz) vom 4.
+28 Geändert durch FAG.
+29 Fassung gemäss NG.
+30 Abs. 2 aufgehoben durch III. NG.
+31 BG über den Transport im öffentlichen Verkehr (Transportgesetz) vom 4.
 Oktober 1985, SR 742.40; eidgV über den Transport im öffentlichen Verkehr
 (Transportverordnung) vom 5. November 1986, SR 742.401.
-31 Fassung gemäss II. NG.
-32 Fassung gemäss III. NG.
-33 Fassung gemäss NG.
+32 Fassung gemäss II. NG.
+33 Fassung gemäss III. NG.
 34 Fassung gemäss NG.
-35 Aufgehoben durch NG.
-36 Fassung gemäss III. NG.
+35 Fassung gemäss NG.
+36 Aufgehoben durch NG.
 37 Fassung gemäss III. NG.
-38 Fassung gemäss NG.
-39 Volkswirtschaftsdepartement; Art. 21 lit. d GeschR, sGS 141.3.
-40 Fassung gemäss NG.
-41 Volkswirtschaftsdepartement; Art. 21 lit. d GeschR, sGS 141.3.
-42 Fassung gemäss NG.
-43 Fassung gemäss III. NG.
-44 Fassung gemäss NG.
+38 Fassung gemäss III. NG.
+39 Fassung gemäss NG.
+40 Volkswirtschaftsdepartement; Art. 21 lit. d GeschR, sGS 141.3.
+41 Fassung gemäss NG.
+42 Volkswirtschaftsdepartement; Art. 21 lit. d GeschR, sGS 141.3.
+43 Fassung gemäss NG.
+44 Fassung gemäss III. NG.
 45 Fassung gemäss NG.
-46 sGS 125.1.
-47 sGS 713.1.
-48 Überholt durch III. NG zum EG zum eidg Eisenbahngesetz vom 29. Juni
+46 Fassung gemäss NG.
+47 sGS 125.1.
+48 sGS 713.1.
+49 Überholt durch III. NG zum EG zum eidg Eisenbahngesetz vom 29. Juni
 2004, nGS 39-120 (sGS 713.1).
-49 Überholt durch II. NG zum EG zum eidg Eisenbahngesetz vom 9. Januar
+50 Überholt durch II. NG zum EG zum eidg Eisenbahngesetz vom 9. Januar
 1997, nGS 32-20 (sGS 713.1).
-50 Fassung gemäss III. NG.
-51 Aufgehoben durch II. NG.
-52 Fassung gemäss NG.
-53 sGS 125.1.
+51 Fassung gemäss III. NG.
+52 Aufgehoben durch II. NG.
+53 Fassung gemäss NG.
+54 sGS 125.1.
