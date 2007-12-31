@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/249_249_249"
 title: "Verordnung vom 16. Januar 1991 über den Natur- und Heimatschutz (NHV)"
 short: "NHV"
 lang: "de"
-version: "2001-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/249_249_249/20010501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-249_249_249-20010501-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/249_249_249/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-249_249_249-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 451.1
 
 (NHV)
-vom 16. Januar 1991 (Stand am 15. Mai 2001)
+vom 16. Januar 1991 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 26 des Bundesgesetzes vom 1. Juli 19661 über den Natur- und
@@ -38,14 +38,7 @@ Bei der Erfüllung von Bundesaufgaben nach Artikel 2 NHG und bei der Schaffung
 und Änderung von Rechtserlassen sowie Konzepten und Sachplänen (Art. 13 des
 Raumplanungsgesetzes vom 22. Juni 19797) für diese Aufgaben berücksichtigen die
 zuständigen Behörden des Bundes und der Kantone die Anforderungen von Naturschutz, Heimatschutz und Denkmalpflege.
-Art. 2
 
-Mitwirkung der Fachorgane für Naturschutz, Heimatschutz und
-Denkmalpflege8
-
-1 Das Bundesamt für Umwelt, Wald und Landschaft (BUWAL) und das Bundesamt
-
-für Kultur (BAK) stehen den für die Erfüllung von Bundesaufgaben zuständigen Behörden beratend zur Verfügung.
 AS 1991 249
 1
 SR 451
@@ -64,174 +57,161 @@ Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
 (AS 1996 225).
 7
 SR 700
-8
-Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
-(AS 1996 225).
 
 1
 
 451.1
+Art. 2
 
 Natur- und Heimatschutz
+
+Mitwirkung der Fachorgane für Naturschutz, Heimatschutz und
+Denkmalpflege8
+
+1 Das Bundesamt für Umwelt (BAFU)9, das Bundesamt für Kultur (BAK) und das
+Bundesamt für Strassen (ASTRA)10 stehen den für die Erfüllung von Bundesaufgaben zuständigen Behörden beratend zur Verfügung.
 
 2 Die zuständigen Behörden des Bundes holen bei der Erfüllung einer Bundesauf-
 
 gabe nach Artikel 2 NHG eine fachliche Stellungnahme der Kantone ein. Für die
-Mitwirkung des BUWAL und des BAK gilt Artikel 3 Absatz 4 NHG.9
+Mitwirkung des BAFU, des BAK und des ASTRA gilt Artikel 3 Absatz 4 NHG.11
 3 Die Kantone sorgen für die Mitwirkung ihrer Fachstellen für Naturschutz, Heimat-
 
 schutz und Denkmalpflege bei der Erfüllung der ihnen nach Artikel 1 obliegenden
-Aufgaben.10
-4 Das BUWAL und das BAK (Abs. 2) sowie die kantonalen Fachstellen für Natur-
+Aufgaben.12
+4 Das BAFU, das BAK und das ASTRA (Abs. 2) sowie die kantonalen Fachstellen
 
-schutz, Heimatschutz und Denkmalpflege (Abs. 3) beurteilen im Rahmen ihrer Mitwirkung, ob nach Artikel 7 NHG ein Gutachten der zuständigen Fachkommission
-des Bundes (Art. 23 Abs. 2) notwendig ist.11
-Art. 312
+für Naturschutz, Heimatschutz und Denkmalpflege (Abs. 3) beurteilen im Rahmen
+ihrer Mitwirkung, ob nach Artikel 7 NHG ein Gutachten der zuständigen Fachkommission des Bundes (Art. 23 Abs. 2) notwendig ist.13
+Art. 314
 
 2. Abschnitt:
 Unterstützung von Naturschutz, Heimatschutz und Denkmalpflege
-durch den Bund13
-Art. 4
+durch den Bund15
+Art. 416
 
-Gesuch und Antrag
+Globale Finanzhilfen
 
-1 Gesuche
+1 Finanzhilfen für Massnahmen zur Erhaltung von schützenswerten Objekten nach
 
-um Finanzhilfen für Massnahmen zur Erhaltung von schützenswerten
-Objekten nach Artikel 13 NHG sind bei den kantonalen Fachstellen (Art. 26 Abs. 1)
-einzureichen.14 Diese leiten sie mit ihrem Antrag und den erforderlichen Angaben
-und Unterlagen an das BUWAL oder das BAK weiter.
-
-2 Das BUWAL und das BAK erlassen Richtlinien darüber, welche Angaben
-
-und
-
-Unterlagen ihnen mit dem Antrag zuzustellen sind.
-3 Die Gesuche sind vor der Durchführung der beabsichtigten Massnahmen einzurei-
-
-chen. Im Einvernehmen mit dem BUWAL oder dem BAK können die kantonalen
-Fachstellen die vorzeitige Inangriffnahme bewilligen für:15
-
+Artikel 13 NHG werden in der Regel auf der Grundlage einer Programmvereinbarung global gewährt.
+8
 9
+
 10
+
 11
 12
 13
 14
 15
+16
 
 2
 
-a.
-
-dringliche Massnahmen;
-
-b.
-
-periodisch wiederkehrende Leistungen;
-
-c.
-
-Massnahmen aufgrund rechtskräftiger Beschwerdeentscheide.
-
-Fassung gemäss Ziff. I I 1 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-Fassung gemäss Ziff. I I 1 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-Fassung gemäss Ziff. I I 1 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
+(AS 1996 225).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
+wurde im ganzen Text vorgenommen.
+Der Kreis der betroffenen Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3
+der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
+wurde im ganzen Text vorgenommen.
+Fassung gemäss Ziff. I I 1 der V vom 2. Febr. 2000 zum Bundesgesetz über die
+Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+Fassung gemäss Ziff. I I 1 der V vom 2. Febr. 2000 zum Bundesgesetz über die
+Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+Fassung gemäss Ziff. I I 1 der V vom 2. Febr. 2000 zum Bundesgesetz über die
+Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
 Aufgehoben durch Ziff. I der V vom 18. Dez. 1995 (AS 1996 225).
 Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
 (AS 1996 225).
-Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
-(AS 1996 225).
-Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
-(AS 1996 225).
+Fassung gemäss Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des
+Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
 
 451.1
 
 Verordnung
 
-4 Für
+2 Gegenstand der Programmvereinbarung sind insbesondere:
 
-wesentliche oder zu Mehrkosten führende Änderungen der beabsichtigten
-Massnahmen ist unverzüglich ein Zusatzbegehren zu stellen. Andernfalls kann das
-BUWAL oder das BAK eine Erhöhung des zugesicherten Bundesbeitrages ablehnen.16
-
-Art. 5
-
-Beitragsbemessung
-
-1 Die Finanzhilfen werden, unter Festsetzung einer Höchstsumme, in Prozenten der
-
-beitragsberechtigten Aufwendungen bemessen und betragen, je nach Finanzkraft der
-Kantone:
 a.
 
-20–35 Prozent für Objekte von nationaler Bedeutung;
+die in den Bereichen Naturschutz, Heimatschutz oder Denkmalpflege gemeinsam zu erreichenden strategischen Programmziele;
 
 b.
 
-15–25 Prozent für Objekte von regionaler Bedeutung;
+die Leistung des Kantons;
 
 c.
 
-10–15 Prozent für Objekte von lokaler Bedeutung.
+die Beitragsleistung des Bundes;
 
-1bis Wird nachgewiesen, dass die unerlässlichen Massnahmen mit dem Beitragssatz
+d.
 
-nach Absatz 1 nicht finanziert werden können, so kann der Beitragssatz für alle Objekte bis auf maximal 45 Prozent erhöht werden.17
-2 Die Zusicherung einer Finanzhilfe setzt voraus, dass der Kanton eine seiner Fi-
+das Controlling.
 
-nanzkraft entsprechende Leistung erbringt. Leistungen seiner öffentlich-rechtlichen
-Gebietskörperschaften werden dabei mitgerechnet. Die Leistung des Kantons beträgt
-in der Regel mindestens:18 19
+3 Die Dauer der Programmvereinbarung beträgt höchstens vier Jahre.
+4 Das BAFU, das BAK und das ASTRA erlassen Richtlinien über das Vorgehen bei
+
+Programmvereinbarungen sowie über die Angaben und Unterlagen zu den Gegenständen der Programmvereinbarung.
+Art. 4a17
+
+Finanzhilfen im Einzelfall
+
+1 Ausnahmsweise können Finanzhilfen einzeln gewährt werden, wenn die Massnah-
+
+men:
 a.
 
-30–45 Prozent für Objekte von nationaler Bedeutung;
+dringlich sind;
 
 b.
 
-25–35 Prozent für Objekte von regionaler Bedeutung;
+in besonderem Mass eine komplexe oder spezielle fachliche Beurteilung erfordern; oder
 
 c.
 
-20–25 Prozent für Objekte von lokaler Bedeutung.
+mit grossem Aufwand verbunden sind.
 
-3 In begründeten Fällen und mit deren Einverständnis sind auch Leistungen von Or-
+2 Das BAFU, das BAK oder das ASTRA schliesst dazu mit dem Kanton einen Ver-
 
-ganisationen des Naturschutzes, des Heimatschutzes oder der Denkmalpflege sowie
-von Kirchgemeinden an den Kantonsbeitrag anrechenbar.20 21
-4 Der Beitragssatz kann angemessen herabgesetzt werden, wenn
+trag ab oder erlässt eine Verfügung.
+3 Das BAFU, das BAK und das ASTRA erlassen Richtlinien über das Vorgehen bei
 
-16
+der Gewährung von Finanzhilfen im Einzelfall sowie über die Angaben und Unterlagen zum Gesuch.
+Art. 4b18
+
+Gesuch
+
+1 Der Kanton reicht das Gesuch um Finanzhilfen beim BAFU, BAK oder ASTRA ein.
+
+2 Das Gesuch um eine globale Finanzhilfe muss Angaben enthalten über:
+
 17
+
 18
-19
-20
-21
 
 a.
 
-der Empfänger an den beabsichtigten Massnahmen ein erhebliches eigenes
-Interesse hat;
+die zu erreichenden Programmziele;
 
 b.
 
-der Empfänger die zumutbaren Selbsthilfemassnahmen und übrigen Finanzierungsmöglichkeiten nicht ausschöpft, oder
+die zur Zielerreichung voraussichtlich notwendigen Massnahmen und deren
+Durchführung;
 
 c.
 
-der Kanton sich finanziell nicht genügend beteiligt.
-Fassung des Satzes gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
-(AS 1996 225).
-Eingefügt durch Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
-(AS 1996 225).
-Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
-(AS 1996 225).
-Die vorliegende Fassung dieser Bestimmung tritt für den Bereich der Denkmalpflege erst
-am 1. Jan. 2000 in Kraft. Für die alte Fassung siehe AS 1991 249.
-Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
-(AS 1996 225).
-Die vorliegende Fassung dieser Bestimmung tritt für den Bereich der Denkmalpflege erst
-am 1. Jan. 2000 in Kraft. Für die alte Fassung siehe AS 1991 249.
+die Wirksamkeit der Massnahmen.
+
+Eingefügt durch Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des
+Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
+Eingefügt durch Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des
+Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
 
 3
 
@@ -239,30 +219,57 @@ am 1. Jan. 2000 in Kraft. Für die alte Fassung siehe AS 1991 249.
 
 Natur- und Heimatschutz
 
-5 Finanzhilfen können, nach Rücksprache mit den kantonalen Fachstellen, pauschal
+Art. 519
 
-oder global festgelegt werden, wenn ihr Zweck auf diese Weise erreichbar ist.22
-Art. 6
+Beitragsbemessung
 
-Beitragsberechtigte Aufwendungen
-
-1 Beitragsberechtigt sind nur Aufwendungen, die tatsächlich entstanden und für die
-
-zweckmässige Erfüllung der Aufgabe erforderlich sind.
-2 Bei Unterhalts- und Restaurierungsarbeiten sind insbesondere auch Aufwendungen
-
-für Massnahmen, die im Hinblick auf die Wert- und Charaktererhaltung ausgeführt
-werden (einschliesslich der entsprechenden Honoraranteile von Fachleuten), beitragsberechtigt.
-3 Nicht beitragsberechtigt sind Aufwendungen für
+1 Die Höhe der Finanzhilfen richtet sich nach:
 
 a.
 
-Kapitalzinsen für Bauwerke;
+der nationalen, regionalen oder lokalen Bedeutung der zu schützenden Objekte;
 
 b.
 
-Arbeiten und Massnahmen, die zum Zweck einer einträglicheren Verwendbarkeit eines Objektes ausgeführt werden.
+dem Umfang, der Qualität und der Komplexität der Massnahmen;
 
+c.
+
+dem Grad der Gefährdung der zu schützenden Objekte;
+
+d.
+
+der Qualität der Leistungserbringung.
+
+2 Die Höhe der globalen Finanzhilfen wird zwischen dem BAFU, dem BAK oder
+
+dem ASTRA und dem betroffenen Kanton ausgehandelt.
+3 In
+
+den Bereichen Denkmalpflege, Archäologie, Ortsbildschutz und Schutz der
+historischen Verkehrswege können die Finanzhilfen auch mittels folgender Höchstbeiträge in Prozenten an die beitragsberechtigten Aufwendungen festgelegt werden:
+a.
+
+25 Prozent für Objekte von nationaler Bedeutung;
+
+b.
+
+20 Prozent für Objekte von regionaler Bedeutung;
+
+c.
+
+15 Prozent für Objekte von lokaler Bedeutung.
+
+4 Ausnahmsweise kann der Prozentsatz nach Absatz 3 bis auf höchstens 45 Prozent
+
+erhöht werden, wenn nachgewiesen wird, dass die unerlässlichen Massnahmen
+andernfalls nicht finanziert werden können.
+Art. 620
+
+Beitragsberechtigte Aufwendungen
+
+Beitragsberechtigt sind nur Aufwendungen, die tatsächlich entstanden und für die
+zweckmässige Erfüllung der Massnahmen erforderlich sind.
 Art. 7
 
 Nebenbestimmungen
@@ -270,6 +277,13 @@ Nebenbestimmungen
 1 Die Zusicherung einer Finanzhilfe für ein Objekt kann insbesondere mit den Auf-
 
 lagen und Bedingungen verknüpft werden, dass:
+
+19
+
+20
+
+4
+
 a.
 
 es dauernd oder für eine bestimmte Zeit unter Schutz gestellt wird;
@@ -277,51 +291,44 @@ es dauernd oder für eine bestimmte Zeit unter Schutz gestellt wird;
 b.
 
 es in einem dem Beitragszweck entsprechenden Zustand erhalten wird und
-Änderungen des Zustandes der Zustimmung des BUWAL oder des BAK bedürfen;
+Änderungen des Zustandes der Zustimmung des BAFU, des BAK oder des
+ASTRA bedürfen;
 
 c.
 
 der Beitragsempfänger periodisch über dessen Zustand Bericht erstattet;
 
-d.23 einer vom BUWAL oder dem BAK bezeichneten Person während der Ausführung von Arbeiten am Objekt jede gewünschte Einsicht gewährt wird;
-...24
-
-e.
-
-f.25 alle verlangten Berichte, zeichnerischen und fotografischen Aufnahmen dem
-BUWAL oder dem BAK kostenlos überlassen werden;
-g.26 am Objekt eine dauerhafte Inschrift über die Mithilfe und den Schutz des
-Bundes angebracht wird;
-h.
-
-22
-23
-24
-25
-26
-
-4
-
-die nötigen Unterhaltsarbeiten ausgeführt werden;
-
-Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
-(AS 1996 225).
-Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
-(AS 1996 225).
-Aufgehoben durch Ziff. I der V vom 18. Dez. 1995 (AS 1996 225).
-Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
-(AS 1996 225).
-Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
-(AS 1996 225).
+Fassung gemäss Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des
+Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
+Fassung gemäss Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des
+Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
 
 451.1
 
 Verordnung
 
+d.21 einer vom BAFU, dem BAK oder dem ASTRA bezeichneten Person während der Ausführung von Arbeiten am Objekt jede gewünschte Einsicht gewährt wird;
+e.
+
+...22
+
+f.23
+
+alle verlangten Berichte, zeichnerischen und fotografischen Aufnahmen dem
+BAFU, dem BAK oder dem ASTRA kostenlos überlassen werden;
+
+g.24 am Objekt eine dauerhafte Inschrift über die Mithilfe und den Schutz des
+Bundes angebracht wird;
+h.
+
+die nötigen Unterhaltsarbeiten ausgeführt werden;
+
 i.
 
-Handänderungen oder andere rechtliche Veränderungen dem BUWAL oder
-dem BAK sofort zu melden sind;
+Handänderungen oder andere rechtliche Veränderungen dem BAFU, dem
+BAK oder dem ASTRA sofort zu melden sind;
 
 k.
 
@@ -331,54 +338,32 @@ l.
 
 es in einem mit seiner Zweckbestimmung vereinbaren Masse für die Allgemeinheit zugänglich gemacht wird.
 
-2 Das BUWAL und das BAK können auf die Ablieferung einer Dokumentation nach
+2 Das BAFU, das BAK und das ASTRA können auf die Ablieferung einer Doku-
 
-Absatz 1 Buchstabe f verzichten, wenn eine sachgerechte Archivierung und die Zugänglichkeit beim Kanton gewährleistet sind.27
-Art. 828
+mentation nach Absatz 1 Buchstabe f verzichten, wenn eine sachgerechte Archivierung und die Zugänglichkeit beim Kanton gewährleistet sind.25
+Art. 826
 
 Ausnahmen von der Anmerkungspflicht
 
-In der Zusicherung entbinden das BUWAL oder das BAK die Grundeigentümerin
-oder den Grundeigentümer von der Anmerkungspflicht, falls die Schutz- und Unterhaltsmassnahmen auf andere Weise gleichwertig abgesichert werden. Sie berücksichtigen dabei die Bedeutung des Objekts, seine potentielle Gefährdung sowie die
-vorhandenen kantonalen rechtlichen Schutzmöglichkeiten.
-Art. 929
+In der Zusicherung entbinden das BAFU, das BAK oder das ASTRA die Grundeigentümerin oder den Grundeigentümer von der Anmerkungspflicht, falls die Schutzund Unterhaltsmassnahmen auf andere Weise gleichwertig abgesichert werden. Sie
+berücksichtigen dabei die Bedeutung des Objekts, seine potentielle Gefährdung
+sowie die vorhandenen kantonalen rechtlichen Schutzmöglichkeiten.
 
-Kompetenz zur Beitragsbewilligung
+21
+22
+23
+24
+25
+26
 
-1 Die Finanzhilfen werden im Einzelfall durch das BUWAL oder das BAK zuge-
-
-sprochen und ausbezahlt.
-2 Diese Bestimmung gilt auch für die Artikel 14, 14a und, soweit es sich nicht um
-
-die Einleitung eines Enteignungsverfahrens handelt, 15 NHG.
-Art. 10
-
-Beitragszahlung
-
-1 Eine zugesicherte Finanzhilfe wird aufgrund der von der kantonalen Fachstelle ge-
-
-prüften und genehmigten Abrechnung ausbezahlt.30 Die Abrechnung erfolgt nach
-den Richtlinien des BUWAL und des BAK. Die Originalbelege sind dem BUWAL
-oder dem BAK nur auf besonderes Verlangen zu unterbreiten. Sie dürfen dem Gesuchsteller erst nach erfolgter Auszahlung zurückgegeben werden.
-2 In begründeten Fällen sind Teil- oder Vorauszahlungen möglich.
-
-Art. 11
-
-Nichterfüllung oder mangelhafte Erfüllung von Aufgaben
-
-Erfüllt der Beitragsempfänger seine Aufgabe trotz Mahnung nicht oder mangelhaft,
-so wird die Finanzhilfe nicht ausbezahlt oder gekürzt. Bereits ausbezahlte Beiträge
-können ganz oder teilweise samt einem Zins von jährlich 5 Prozent seit der Auszahlung zurückgefordert werden.
-27
-28
-29
-30
-
+Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
+(AS 1996 225).
+Aufgehoben durch Ziff. I der V vom 18. Dez. 1995 (AS 1996 225).
+Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
+(AS 1996 225).
+Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
+(AS 1996 225).
 Eingefügt durch Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
-(AS 1996 225).
-Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
-(AS 1996 225).
-Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
 (AS 1996 225).
 Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
 (AS 1996 225).
@@ -389,19 +374,113 @@ Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
 
 Natur- und Heimatschutz
 
-Beiträge an Organisationen31
+Art. 927
 
+Kompetenz zur Beitragsgewährung28
+
+1 Für die Gewährung der Finanzhilfen ist das BAFU, das BAK oder das ASTRA
+
+zuständig.29
+2 Diese Bestimmung gilt auch für die Artikel 14, 14a und, soweit es sich nicht um
+
+die Einleitung eines Enteignungsverfahrens handelt, 15 NHG.
+Art. 1030
+
+Auszahlung
+
+1 Globale Finanzhilfen werden in Tranchen ausbezahlt.
+
+2 Finanzhilfen im Einzelfall werden aufgrund der von der kantonalen Fachstelle
+
+geprüften und genehmigten Abrechnungen ausbezahlt.
+Art. 10a31
+
+Berichterstattung und Kontrolle
+
+1 Der Kanton erstattet dem BAFU, dem BAK oder dem ASTRA jährlich Bericht
+
+über die Verwendung der globalen Finanzhilfen.
+2 Das BAFU, das BAK oder das ASTRA kontrolliert stichprobenweise:
+
+a.
+
+die Ausführung einzelner Massnahmen gemäss Programmvereinbarung, Verfügung oder Vertrag;
+
+b.
+
+die Verwendung der ausbezahlten Beiträge.
+
+Art. 1132
+
+Mangelhafte Erfüllung
+
+1 Bei globalen Finanzhilfen hält das BAFU, das BAK oder das ASTRA die Tran-
+
+chenzahlungen während der Programmdauer ganz oder teilweise zurück, wenn der
+Kanton:
+
+27
+28
+
+29
+
+30
+
+31
+
+32
+
+6
+
+a.
+
+seiner Berichterstattungspflicht (Art. 10a Abs. 1) nicht nachkommt;
+
+b.
+
+eine erhebliche Störung seiner Leistung schuldhaft verursacht.
+
+Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
+(AS 1996 225).
+Fassung gemäss Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des
+Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
+Fassung gemäss Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des
+Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
+Fassung gemäss Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des
+Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
+Eingefügt durch Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des
+Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
+Fassung gemäss Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des
+Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
+
+451.1
+
+Verordnung
+
+2 Stellt sich bei globalen Finanzhilfen nach der Programmdauer heraus, dass die
+
+Leistung mangelhaft ist, so verlangt das BAFU, das BAK oder das ASTRA vom
+Kanton Nachbesserung; es setzt ihm dafür eine angemessene Frist.
+3 Die Rechtsfolgen von Leistungsstörungen bei zugesicherten Finanzhilfen im Ein-
+
+zelfall und die Rückforderung bereits ausbezahlter Finanzhilfen richten sich nach
+Artikel 28 des Subventionsgesetzes vom 5. Oktober 199033.
 Art. 12
+
+Beiträge an Organisationen34
 
 1 Organisationen des Naturschutzes, des Heimatschutzes und der Denkmalpflege von
 
-gesamtschweizerischer Bedeutung, die Anspruch auf eine Finanzhilfe nach Artikel 14 NHG erheben, haben dem BUWAL oder dem BAK ein begründetes Gesuch
-einzureichen.32 Dem Gesuch sind detaillierte Unterlagen (Rechnungen und Berichte)
-über die Tätigkeit der Vereinigung beizulegen, aus denen ersichtlich ist, in welchem
-Masse beitragsberechtigte Leistungen im öffentlichen Interesse erbracht werden.
-2 Finanzhilfen für Tätigkeiten, die im gesamtschweizerischen Interesse liegen, kön-
+gesamtschweizerischer Bedeutung, die Anspruch auf eine Finanzhilfe nach Artikel 14 NHG erheben, haben dem BAFU, dem BAK oder dem ASTRA ein begründetes Gesuch einzureichen.35 Dem Gesuch sind detaillierte Unterlagen (Rechnungen
+und Berichte) über die Tätigkeit der Vereinigung beizulegen, aus denen ersichtlich
+ist, in welchem Masse beitragsberechtigte Leistungen im öffentlichen Interesse erbracht werden.
+2 Finanzhilfen für Tätigkeiten, die im gesamtschweizerischen Interesse liegen, können auch ausgerichtet werden an:
 
-nen auch ausgerichtet werden an:
 a.
 
 internationale Organisationen für Naturschutz, Heimatschutz und Denkmalpflege;
@@ -409,39 +488,25 @@ internationale Organisationen für Naturschutz, Heimatschutz und Denkmalpflege;
 b.
 
 Sekretariate internationaler Übereinkommen für Naturschutz, Heimatschutz
-und Denkmalpflege.33
+und Denkmalpflege.36
 
-Art. 12a34 Forschung, Ausbildung, Öffentlichkeitsarbeit
-1 Gesuche um Finanzhilfen nach Artikel 14a Absatz 1 NHG sind dem BUWAL oder
+Art. 12a37 Forschung, Ausbildung, Öffentlichkeitsarbeit
+1 Gesuche um Finanzhilfen nach Artikel 14a Absatz 1 NHG sind dem BAFU, dem
 
-dem BAK einzureichen.
-2 Im übrigen gelten sinngemäss die Artikel 4, 6 und 9–11.
+BAK oder dem ASTRA einzureichen.
+1bis Die Finanzhilfen werden einzeln gewährt.38
+2 Im Übrigen gelten die Artikel 6, 9, 10a und 11 Absatz 3.39
 
-3. Abschnitt: Schutz der einheimischen Pflanzen- und Tierwelt
-Art. 13
-
-Grundsatz
-
-Der Schutz der einheimischen Pflanzen und Tiere soll wenn möglich durch angepasste land- und forstwirtschaftliche Nutzung ihrer Lebensräume (Biotope) erreicht
-werden. Diese Aufgabe erfordert die Zusammenarbeit zwischen den Fachorganen der
-Land- und Forstwirtschaft und jenen des Natur- und Heimatschutzes.
-Art. 1435
-
-Biotopschutz
-
-1 Der Biotopschutz soll insbesondere zusammen mit dem ökologischen Ausgleich
-
-(Art. 15) und den Artenschutzbestimmungen (Art. 20) den Fortbestand der wildlebenden einheimischen Pflanzen- und Tierwelt sicherstellen.
-2 Biotope werden insbesondere geschützt durch:
-
-31
-32
 33
 34
 35
+36
+37
+38
 
-6
+39
 
+SR 616.1
 Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
 (AS 1996 225).
 Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
@@ -450,12 +515,35 @@ Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
 (AS 1996 225).
 Eingefügt durch Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
 (AS 1996 225).
-Fassung gemäss Ziff. I der V vom 19. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1869).
+Eingefügt durch Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des
+Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
+Fassung gemäss Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des
+Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
+
+7
 
 451.1
 
-Verordnung
+Natur- und Heimatschutz
+
+3. Abschnitt: Schutz der einheimischen Pflanzen- und Tierwelt
+Art. 13
+
+Grundsatz
+
+Der Schutz der einheimischen Pflanzen und Tiere soll wenn möglich durch angepasste land- und forstwirtschaftliche Nutzung ihrer Lebensräume (Biotope) erreicht
+werden. Diese Aufgabe erfordert die Zusammenarbeit zwischen den Fachorganen
+der Land- und Forstwirtschaft und jenen des Natur- und Heimatschutzes.
+Art. 1440
+
+Biotopschutz
+
+1 Der Biotopschutz soll insbesondere zusammen mit dem ökologischen Ausgleich
+
+(Art. 15) und den Artenschutzbestimmungen (Art. 20) den Fortbestand der wildlebenden einheimischen Pflanzen- und Tierwelt sicherstellen.
+2 Biotope werden insbesondere geschützt durch:
 
 a.
 
@@ -495,21 +583,36 @@ der nach der Fischereigesetzgebung gefährdeten Fische und Krebse;
 
 d.
 
-der gefährdeten und seltenen Pflanzen- und Tierarten, die in den vom
-BUWAL erlassenen oder anerkannten Roten Listen aufgeführt sind;
+der gefährdeten und seltenen Pflanzen- und Tierarten, die in den vom BAFU
+erlassenen oder anerkannten Roten Listen aufgeführt sind;
 
 e.
 
 weiterer Kriterien, wie Mobilitätsansprüche der Arten oder Vernetzung ihrer
 Vorkommen.
 
-4 Die Kantone können die Listen nach Absatz 3 Buchstaben a–d den regionalen Gegebenheiten anpassen.
+4 Die Kantone können die Listen nach Absatz 3 Buchstaben a–d den regionalen Ge-
+
+gebenheiten anpassen.
 5 Die Kantone sehen ein zweckmässiges Feststellungsverfahren vor, mit dem mögli-
 
 chen Beeinträchtigungen schützenswerter Biotope sowie Verletzungen der Artenschutzbestimmungen des Artikels 20 vorgebeugt werden kann.
 6 Ein technischer Eingriff, der schützenswerte Biotope beeinträchtigen kann, darf nur
 
-bewilligt werden, sofern er standortgebunden ist und einem überwiegenden Bedürfnis entspricht. Für die Bewertung des Biotops in der Interessenabwägung sind neben
+bewilligt werden, sofern er standortgebunden ist und einem überwiegenden Bedürf-
+
+40
+
+8
+
+Fassung gemäss Ziff. I der V vom 19. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1869).
+
+451.1
+
+Verordnung
+
+nis entspricht. Für die Bewertung des Biotops in der Interessenabwägung sind neben
 seiner Schutzwürdigkeit nach Absatz 3 insbesondere massgebend:
 a.
 
@@ -540,17 +643,10 @@ Art. 15
 lierte Biotope miteinander zu verbinden, nötigenfalls auch durch die Neuschaffung
 von Biotopen, die Artenvielfalt zu fördern, eine möglichst naturnahe und schonende
 Bodennutzung zu erreichen, Natur in den Siedlungsraum einzubinden und das Landschaftsbild zu beleben.
-
-7
-
-451.1
-
-Natur- und Heimatschutz
-
 2 Für Beiträge für besondere ökologische Leistungen in der Landwirtschaft gilt der
 
 Begriff des ökologischen Ausgleichs, wie er in der Öko-Beitragsverordnung vom
-26. April 199336 verwendet wird.37
+26. April 199341 verwendet wird.42
 Art. 16
 
 Bezeichnung der Biotope von nationaler Bedeutung
@@ -568,62 +664,64 @@ Schutz und Unterhalt der Biotope von nationaler Bedeutung
 
 1 Für die Biotope von nationaler Bedeutung regeln die Kantone nach Anhören des
 
-BUWAL die Schutz- und Unterhaltsmassnahmen sowie deren Finanzierung.
-2 Der Bund beteiligt sich, je nach Finanzkraft der Kantone, mit einer Abgeltung von
+BAFU die Schutz- und Unterhaltsmassnahmen sowie deren Finanzierung.
+2 und 3 …43
 
-60–75 Prozent an den Kosten der Schutz- und Unterhaltsmassnahmen. Bei Kantonen, die durch den Moorlandschafts- und den Biotopschutz stark belastet sind, kann
-er diesen Ansatz um höchstens 15 Prozent erhöhen. In Ausnahmefällen kann er die
-gesamten Kosten übernehmen.38
-3 Im übrigen gelten sinngemäss die Bestimmungen der Artikel 4, 5 Absatz 5 und 6-
-
-10.
-Art. 18
-
-Abgeltungen für Biotope von regionaler und lokaler Bedeutung und
-den ökologischen Ausgleich
-
-1 Der Bund unterstützt die Kantone, je nach Finanzkraft, bei den Abgeltungen für die
-
-Biotope von regionaler und lokaler Bedeutung und den ökologischen Ausgleich mit
-a.
-
-30–40 Prozent bei regionaler Bedeutung;
-
-b.
-
-20–25 Prozent bei lokaler Bedeutung.
-
-2 Er kann diese Ansätze für Kantone, die durch diese Aufgaben stark belastet sind,
-
-um höchstens 10 Prozent erhöhen.
-3 Im übrigen gelten sinngemäss die Bestimmungen der Artikel 4, 5 Absatz 5 und 6-
-
-10.
-
-36
-37
-38
-
-8
+41
+42
+43
 
 [AS 1993 1581, 1994 766 1688 Anhang 2 Ziff. 2, 1995 917. AS 1996 1007 Art. 41].
+Heute: in der Direktzahlungsverordnung vom 7. Dez. 1998 (SR 910.13).
 Eingefügt durch Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
 (AS 1996 225).
-Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
-(AS 1996 225).
+Aufgehoben durch Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des
+Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung
+seit 1. Jan. 2008 (AS 2007 5823).
+
+9
 
 451.1
 
-Verordnung
+Natur- und Heimatschutz
 
-Art. 1939
+Art. 1844
+
+Abgeltungen für Biotope und den ökologischen Ausgleich
+
+1 Die Höhe der globalen Abgeltungen für Schutz und Unterhalt der Biotope und für
+
+den ökologischen Ausgleich richtet sich nach:
+a.
+
+der nationalen, regionalen oder lokalen Bedeutung der zu schützenden Objekte;
+
+b.
+
+dem Umfang, der Qualität und der Komplexität der Massnahmen;
+
+c.
+
+dem Grad der Gefährdung der zu schützenden Objekte;
+
+d.
+
+der Qualität der Leistungserbringung;
+
+e.
+
+der Belastung des Kantons durch den Moorlandschafts- und den Biotopschutz.
+
+2 Sie wird zwischen dem BAFU und dem betroffenen Kanton ausgehandelt.
+3 Im Übrigen gelten die Artikel 4–4b und 6–11.
+
+Art. 1945
 
 Verhältnis zu den ökologischen Leistungen in der Landwirtschaft
 
-Die Abgeltungen nach den Artikeln 17 und 18 werden um die Beiträge gekürzt, die
-für die gleiche ökologische Leistung auf einer landwirtschaftlichen Nutzfläche nach
-den Artikeln 40–54 der Direktzahlungsverordnung vom 7. Dezember 199840 und
-nach der Öko-Qualitätsverordnung vom 4. April 200141 gewährt werden.
+Die Abgeltungen nach Artikel 18 werden um die Beiträge gekürzt, die für die gleiche
+ökologische Leistung auf einer landwirtschaftlichen Nutzfläche nach den Artikeln
+40–54 der Direktzahlungsverordnung vom 7. Dezember 199846 oder nach der ÖkoQualitätsverordnung vom 4. April 200147 gewährt werden.
 Art. 20
 
 Artenschutz
@@ -632,10 +730,21 @@ Artenschutz
 
 kaufen, Kaufen oder Vernichten, insbesondere durch technische Eingriffe, von
 wildlebenden Pflanzen der im Anhang 2 aufgeführten Arten ist untersagt.
-2 Zusätzlich zu den im Bundesgesetz vom 20. Juni 198642 über die Jagd und den
+2 Zusätzlich zu den im Bundesgesetz vom 20. Juni 198648 über die Jagd und den
 
 Schutz wildlebender Säugetiere und Vögel genannten gelten die wildlebenden Tiere
 der im Anhang 3 aufgeführten Arten als geschützt. Es ist untersagt, Tiere dieser Arten
+
+44
+
+45
+
+46
+47
+48
+
+10
+
 a.
 
 zu töten, zu verletzen oder zu fangen, sowie ihre Eier, Larven, Puppen, Nester oder Brutstätten zu beschädigen, zu zerstören oder wegzunehmen;
@@ -644,6 +753,20 @@ b.
 
 lebend oder tot, einschliesslich der Eier, Larven, Puppen oder Nester, mitzuführen, zu versenden, anzubieten, auszuführen, andern zu überlassen, zu
 erwerben, in Gewahrsam zu nehmen oder bei solchen Handlungen mitzuwirken.
+
+Fassung gemäss Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des
+Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
+Fassung gemäss Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des
+Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
+SR 910.13
+SR 910.14
+SR 922.0
+
+451.1
+
+Verordnung
 
 3 Die zuständige Behörde kann zusätzlich zu den Ausnahmebewilligungen nach Ar-
 
@@ -656,41 +779,23 @@ b.
 
 für technische Eingriffe, die standortgebunden sind und einem überwiegenden Bedürfnis entsprechen. Ihr Verursacher ist zu bestmöglichen Schutzoder ansonst angemessenen Ersatzmassnahmen zu verpflichten.
 
-4 Die Kantone regeln nach Anhören des BUWAL den angemessenen Schutz der im
+4 Die Kantone regeln nach Anhören des BAFU den angemessenen Schutz der im
 
-Anhang 4 aufgeführten Pflanzen- und Tierarten.43
+Anhang 4 aufgeführten Pflanzen- und Tierarten.49
 5 Wer gegen die Bestimmungen der Absätze 1 und 2 verstösst, ist strafbar nach Arti-
 
-kel 24a NHG.44
+kel 24a NHG.50
 Art. 21
 
 Wiederansiedlung von Pflanzen und Tieren
 
-Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) kann im Einvernehmen mit den betroffenen Kantonen die Wiederan39
-40
-41
-42
-43
-44
+Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) kann im Einvernehmen mit den betroffenen Kantonen die Wiederansiedlung von Arten, Unterarten und Rassen, die in der Schweiz wild lebend nicht
+mehr vorkommen, bewilligen, sofern:51
 
-Fassung gemäss Art. 22 Ziff. 2 der Öko-Qualitätsverordnung vom 4. April 2001
-(SR 910.14).
-SR 910.13
-SR 910.14
-SR 922.0
-Fassung gemäss Ziff. I der V vom 19. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1869).
-Eingefügt durch Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
-(AS 1996 225).
+49
+50
+51
 
-9
-
-451.1
-
-Natur- und Heimatschutz
-
-siedlung von Arten, Unterarten und Rassen, die in der Schweiz wild lebend nicht
-mehr vorkommen, bewilligen, sofern:45
 a.
 
 ein genügend grosser artspezifischer Lebensraum vorhanden ist;
@@ -701,17 +806,31 @@ entsprechende rechtliche Vorkehren zum Schutz der Art getroffen sind;
 
 c.
 
-keine Nachteile für die Erhaltung der Artenvielfalt und ihrer genetischen Eigenart entstehen.
+keine Nachteile für die Erhaltung der Artenvielfalt und ihrer genetischen
+Eigenart entstehen.
+
+Fassung gemäss Ziff. I der V vom 19. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1869).
+Eingefügt durch Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
+(AS 1996 225).
+Fassung gemäss Ziff. I I 1 der V vom 2. Febr. 2000 zum Bundesgesetz über die
+Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+
+11
+
+451.1
+
+Natur- und Heimatschutz
 
 3a. Abschnitt:
 Moore und Moorlandschaften von besonderer Schönheit und
-von nationaler Bedeutung46
-Art. 21a47
+von nationaler Bedeutung52
+Art. 21a53
 
 Schutz der Moore
 
-Die Bezeichnung der Moore von besonderer Schönheit und von nationaler Bedeutung sowie ihr Schutz und Unterhalt richtet sich nach den Artikeln 16, 17 und 19.
-Art. 2248
+Die Bezeichnung der Moore von besonderer Schönheit und von nationaler Bedeutung sowie ihr Schutz und Unterhalt richtet sich nach den Artikeln 16–19.
+Art. 2254
 
 Schutz der Moorlandschaften
 
@@ -719,54 +838,98 @@ Schutz der Moorlandschaften
 
 naler Bedeutung sowie die Festlegung der Schutzziele werden in einer besonderen
 Verordnung (Inventar) geregelt.
-2 Die Kantone regeln nach Anhören des BUWAL die Schutz- und Unterhaltsmass-
+2 Die
 
-nahmen sowie deren Finanzierung.
-3 Der Bund beteiligt sich, je nach Finanzkraft der Kantone, mit einer Abgeltung von
+Kantone regeln nach Anhören des BAFU die Schutz- und Unterhaltsmassnahmen sowie deren Finanzierung.
 
-60–75 Prozent an den Kosten der Schutz- und Unterhaltsmassnahmen. Bei den
-Kantonen, die durch den Moorlandschafts- und den Biotopschutz stark belastet sind,
-kann er diesen Ansatz um höchstens 15 Prozent erhöhen. Im übrigen gelten sinngemäss die Bestimmungen der Artikel 4, 5 Absatz 5 und 6–10.
-4 Die
+3 Die Höhe der globalen Abgeltungen für Schutz und Unterhalt der Moorlandschaf-
 
-Abgeltung für Biotope von nationaler Bedeutung, die sich innerhalb von
-Moorlandschaften von besonderer Schönheit und von nationaler Bedeutung befinden, richtet sich nach den Artikeln 17 und 19.
+ten richtet sich nach:
+a.
 
-45
-46
-47
-48
+dem Umfang, der Qualität und der Komplexität der Massnahmen;
 
-10
+b.
 
-Fassung gemäss Ziff. I I 1 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+dem Grad der Gefährdung der zu schützenden Objekte;
+
+c.
+
+der Qualität der Leistungserbringung;
+
+d.
+
+der Belastung des Kantons durch den Moorlandschafts- und den Biotopschutz.55
+
+3bis Sie wird zwischen dem BAFU und dem betroffenen Kanton ausgehandelt.
+Im Übrigen gelten für die Gewährung der Abgeltungen die Artikel 4–4b, 6–11
+und 18 und 19. 56
+4 Die globalen Abgeltungen für Biotope von nationaler Bedeutung, die sich innerhalb
+
+von Moorlandschaften von besonderer Schönheit und von nationaler Bedeutung
+befinden, richten sich nach den Artikeln 18 und 19.57
+
+52
+53
+
+54
+55
+
+56
+
+57
+
+12
+
 Eingefügt durch Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
 (AS 1996 225).
-Eingefügt durch Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
-(AS 1996 225).
+Eingefügt durch Ziff. I der V vom 18. Dez. 1995 (AS 1996 225). Fassung gemäss Ziff. I 4
+der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die
+Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
 Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
 (AS 1996 225).
+Fassung gemäss Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des
+Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
+Eingefügt durch Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des
+Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
+Fassung gemäss Ziff. I 4 der V vom 7. Nov. 2007 über die Neugestaltung des
+Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
 
 451.1
 
 Verordnung
 
 4. Abschnitt: Vollzug
-Art. 23
+Art. 2358
 
 Bundesorgane
 
-1 Das BUWAL und das BAK sind die Fachstellen des Bundes für Naturschutz, Hei-
+1 Die Fachstellen des Bundes für Natur-, Heimatschutz und Denkmalpflege sind:
 
-matschutz und Denkmalpflege. Sie vollziehen das NHG, soweit nicht andere Bundesbehörden zuständig sind.49
-1bis Sind andere Bundesbehörden für den Vollzug zuständig, so wirken das BUWAL
+a.
 
-und das BAK nach Artikel 3 Absatz 4 NHG mit.50
-2 Die Eidgenössische Natur- und Heimatschutzkommission (ENHK) und die Eidge-
+das BAFU für die Bereiche Natur- und Landschaftsschutz;
+
+b.
+
+das BAK für die Bereiche Denkmalpflege, Archäologie und Ortsbildschutz;
+
+c.
+
+das ASTRA für den Bereich Schutz der historischen Verkehrswege.
+
+2 Sie vollziehen das NHG, soweit nicht andere Bundesbehörden zuständig sind.
+3 Sind andere Bundesbehörden für den Vollzug zuständig, so wirken das BAFU, das
+
+BAK und das ASTRA nach Artikel 3 Absatz 4 NHG mit.
+4 Die Eidgenössische Natur- und Heimatschutzkommission (ENHK) und die Eidge-
 
 nössische Kommission für Denkmalpflege (EKD) sind die beratenden Fachkommissionen des Bundes für Angelegenheiten des Naturschutzes, des Heimatschutzes und
-der Denkmalpflege.51
-Art. 2452
+der Denkmalpflege.
+Art. 2459
 
 Organisation der ENHK und der EKD
 
@@ -774,52 +937,49 @@ Organisation der ENHK und der EKD
 
 sammensetzung werden das Fachwissen sowie die einzelnen Aufgabenbereiche und
 Sprachgebiete berücksichtigt. Der Bundesrat wählt die Mitglieder und bezeichnet die
-Präsidentin oder den Präsidenten. Im übrigen organisieren sich die Kommissionen
+Präsidentin oder den Präsidenten. Im Übrigen organisieren sich die Kommissionen
 selber.
-2 Auf Antrag der ENHK und der EKD können das BUWAL und das BAK Personen
+2 Auf Antrag der ENHK und der EKD können das BAFU, das BAK und das ASTRA
 
-mit Spezialkenntnissen zu ständigen Konsulentinnen oder Konsulenten ernennen.
-Sie beraten in ihren Spezialgebieten die Kommissionen sowie das BUWAL und das
-BAK.
+Personen mit Spezialkenntnissen zu ständigen Konsulentinnen oder Konsulenten
+ernennen. Sie beraten in ihren Spezialgebieten die Kommissionen sowie das BAFU,
+das BAK und das ASTRA.
 3 Das UVEK genehmigt das Geschäftsreglement der ENHK und das Eidgenössische
 
-Departement des Innern (EDI) dasjenige der EKD.53
-4 Das BUWAL und das BAK führen die Sekretariate und entschädigen sie zulasten
-
-der Sachkredite.
+Departement des Innern (EDI) dasjenige der EKD.60
+4 Das BAFU und das BAK führen die Sekretariate. BAFU, BAK und ASTRA entschädigen sie anteilsmässig zulasten der Sachkredite.
 5 Die ENHK und die EKD erstatten dem UVEK beziehungsweise dem EDI jährlich
 
-Bericht über ihre Tätigkeit.54
+Bericht über ihre Tätigkeit.61
 
-49
-50
-51
-52
-53
-54
+58
 
-Fassung gemäss Ziff. I I 1 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-Eingefügt durch Ziff. I I 1 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+59
+60
+61
+
+Bereinigt gemäss Ziff. I der V vom 18. Dez. 1995 (AS 1996 225), Ziff. I I 1 der V vom 2.
+Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703) und Art. 16 Abs. 3 der Publikationsverordnung vom
+17. Nov. 2004 (SR 170.512.1).
 Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
 (AS 1996 225).
-Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
-(AS 1996 225).
-Fassung gemäss Ziff. I I 1 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-Fassung gemäss Ziff. I I 1 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+Fassung gemäss Ziff. I I 1 der V vom 2. Febr. 2000 zum Bundesgesetz über die
+Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+Fassung gemäss Ziff. I I 1 der V vom 2. Febr. 2000 zum Bundesgesetz über die
+Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
 
-11
+13
 
 451.1
-
 Art. 25
 
 Natur- und Heimatschutz
 
-Aufgaben der ENHK und der EKD55
+Aufgaben der ENHK und der EKD62
 
 1 Die ENHK und die EKD haben insbesondere folgende Aufgaben:
 
-a.56 sie beraten die Departemente in grundsätzlichen Fragen des Naturschutzes,
+a.63 sie beraten die Departemente in grundsätzlichen Fragen des Naturschutzes,
 des Heimatschutzes und der Denkmalpflege;
 b.
 
@@ -829,10 +989,10 @@ c.
 
 sie wirken mit bei der Vorbereitung und Nachführung der Inventare von Objekten von nationaler Bedeutung;
 
-d.57 sie begutachten Fragen des Naturschutzes, des Heimatschutzes und der
+d.64 sie begutachten Fragen des Naturschutzes, des Heimatschutzes und der
 Denkmalpflege zuhanden der Behörden des Bundes und der Kantone, die
 Bundesaufgaben nach Artikel 2 NHG zu erfüllen haben (Art. 7 und 8 NHG);
-e.58 sie erstatten besondere Gutachten (Art. 17a NHG), sofern ein Vorhaben, das
+e.65 sie erstatten besondere Gutachten (Art. 17a NHG), sofern ein Vorhaben, das
 keine Bundesaufgabe nach Artikel 2 NHG darstellt, ein Objekt beeinträchtigen könnte, das in einem Inventar des Bundes nach Artikel 5 NHG aufgeführt oder anderweitig von besonderer Bedeutung ist.
 2 Die EKD hat zudem folgende Aufgaben:
 
@@ -843,14 +1003,12 @@ der Denkmalpflege Stellung;
 
 b.
 
-sie pflegt die Zusammenarbeit und den wissenschaftlichen Austausch mit
-allen interessierten Kreisen und fördert die praktische und theoretische
-Grundlagenarbeit.59
+sie pflegt die Zusammenarbeit und den wissenschaftlichen Austausch mit allen interessierten Kreisen und fördert die praktische und theoretische Grundlagenarbeit.66
 
 3 Mitglieder der EKD, Konsulentinnen oder Konsulenten sowie weitere ausgewie-
 
 sene Personen können vom BAK als Expertinnen und Experten mit der fachlichen
-Beratung und Begleitung der Kantone bei der Ausführung von Massnahmen beauftragt werden.60
+Beratung und Begleitung der Kantone bei der Ausführung von Massnahmen beauftragt werden.67
 Art. 26
 
 Aufgaben der Kantone
@@ -858,22 +1016,24 @@ Aufgaben der Kantone
 1 Die Kantone sorgen für einen sachgerechten und wirksamen Vollzug von Verfas-
 
 sungs- und Gesetzesauftrag. Sie bezeichnen dazu Amtsstellen als Fachstellen für
-Naturschutz, Heimatschutz und Denkmalpflege und geben diese dem BUWAL oder
-dem BAK bekannt.61
-55
-56
-57
-58
-59
-60
-61
+Naturschutz, Heimatschutz und Denkmalpflege und geben diese dem BAFU, dem
+BAK oder dem ASTRA bekannt.68
+62
+63
+64
+65
+66
+67
+68
 
-12
+14
 
 Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
 (AS 1996 225).
-Fassung gemäss Ziff. I I 1 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-Fassung gemäss Ziff. I I 1 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+Fassung gemäss Ziff. I I 1 der V vom 2. Febr. 2000 zum Bundesgesetz über die
+Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+Fassung gemäss Ziff. I I 1 der V vom 2. Febr. 2000 zum Bundesgesetz über die
+Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
 Eingefügt durch Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
 (AS 1996 225).
 Eingefügt durch Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
@@ -889,15 +1049,18 @@ Verordnung
 
 2 Die Kantone berücksichtigen bei ihren raumwirksamen Tätigkeiten (Art. 1 der V
 
-vom 2. Okt. 198962 über die Raumplanung) die Massnahmen, für die der Bund Finanzhilfen oder Abgeltungen nach der vorliegenden Verordnung ausrichtet. Sie sorgen insbesondere dafür, dass die Pläne und Vorschriften, welche die zulässige Nutzung des Bodens im Sinne der Raumplanungsgesetzgebung regeln, den Schutzmassnahmen Rechnung tragen.
+vom 2. Okt. 198969 über die Raumplanung) die Massnahmen, für die der Bund
+Finanzhilfen oder Abgeltungen nach der vorliegenden Verordnung ausrichtet. Sie
+sorgen insbesondere dafür, dass die Pläne und Vorschriften, welche die zulässige
+Nutzung des Bodens im Sinne der Raumplanungsgesetzgebung regeln, den Schutzmassnahmen Rechnung tragen.
 Art. 27
 
 Mitteilung von Erlassen und Verfügungen
 
-1 Die Kantone teilen dem BUWAL oder dem BAK ihre Erlasse über den Natur-
+1 Die Kantone teilen dem BAFU, dem BAK oder dem ASTRA ihre Erlasse über den
 
-schutz, den Heimatschutz und die Denkmalpflege mit.63
-2 Die zuständigen Behörden teilen dem BUWAL folgende Verfügungen mit:
+Naturschutz, den Heimatschutz und die Denkmalpflege mit.70
+2 Die zuständigen Behörden teilen dem BAFU folgende Verfügungen mit:
 
 a.
 
@@ -916,38 +1079,39 @@ d.
 
 Wiederherstellungsverfügungen (Art. 24e NHG);
 
-e.64 Verfügungen, die Bauten, Anlagen und Bodenveränderungen in Biotopen
+e.71 Verfügungen, die Bauten, Anlagen und Bodenveränderungen in Biotopen
 von nationaler Bedeutung (Art. 18a NHG) oder in Moorlandschaften
 (Art. 23b NHG) betreffen.
-3 Haben die ENHK, die EKD, das BUWAL oder das BAK bei einem Vorhaben im
+3 Haben die ENHK, die EKD, das BAFU, das BAK oder das ASTRA bei einem
 
-Sinne von Artikel 2 mitgewirkt, so teilt die zuständige Behörde ihnen auf Begehren
-die entsprechende Verfügung mit.
-Art. 27a65
+Vorhaben im Sinne von Artikel 2 mitgewirkt, so teilt die zuständige Behörde ihnen
+auf Begehren die entsprechende Verfügung mit.
+Art. 27a72
 
 Überwachung und Erfolgskontrolle
 
-1 Das BUWAL sorgt für die Überwachung der biologischen Vielfalt und stimmt sie
+1 Das BAFU sorgt für die Überwachung der biologischen Vielfalt und stimmt sie mit
 
-mit anderen Massnahmen zur Umweltbeobachtung ab. Die Kantone können diese
-Überwachung ergänzen. Sie stimmen sie mit dem BUWAL ab und stellen diesem ihre Unterlagen zur Verfügung.
-2 Das BUWAL und das BAK führen Erfolgskontrollen durch, um den Vollzug der
-gesetzlichen Massnahmen und deren Eignung zu überprüfen. Sie arbeiten eng mit
-den betroffenen Bundesämtern und Kantonen zusammen.
+anderen Massnahmen zur Umweltbeobachtung ab. Die Kantone können diese Überwachung ergänzen. Sie stimmen sie mit dem BAFU ab und stellen diesem ihre
+Unterlagen zur Verfügung.
+2 Das BAFU, das BAK und das ASTRA führen Erfolgskontrollen durch, um den
 
-62
-63
-64
-65
+Vollzug der gesetzlichen Massnahmen und deren Eignung zu überprüfen. Sie arbeiten eng mit den betroffenen Bundesämtern und Kantonen zusammen.
 
-SR 700.1
+69
+70
+71
+72
+
+[AS 1989 1985, 1996 1534. AS 2000 2047 Art. 50]. Siehe heute die Raumplanungsverordnung vom 28. Juni 2000 (SR 700.1).
 Fassung gemäss Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
 (AS 1996 225).
-Eingefügt durch Ziff. I I 1 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+Eingefügt durch Ziff. I I 1 der V vom 2. Febr. 2000 zum Bundesgesetz über die
+Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
 Eingefügt durch Ziff. I der V vom 19. Juni 2000, in Kraft seit 1. Aug. 2000
 (AS 2000 1869).
 
-13
+15
 
 451.1
 
@@ -961,12 +1125,12 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 
-die Vollziehungsverordnung vom 27. Dezember 196666 zum Bundesgesetz
+die Vollziehungsverordnung vom 27. Dezember 196673 zum Bundesgesetz
 über den Natur- und Heimatschutz;
 
 b.
 
-der Bundesratsbeschluss vom 6. Juni 198867 über die Anwendung von Artikel 18d NHG.
+der Bundesratsbeschluss vom 6. Juni 198874 über die Anwendung von Artikel 18d NHG.
 
 Art. 29
 
@@ -981,30 +1145,31 @@ sorgen die Kantone mit geeigneten Sofortmassnahmen dafür, dass sich der
 Zustand von Biotopen, denen aufgrund der vorhandenen Erkenntnisse und
 Unterlagen nationale Bedeutung zukommt, nicht verschlechtert;
 
-b.68 bestimmt das BUWAL im Einzelfall aufgrund der vorhandenen Erkenntnisse
-und Unterlagen bei Beitragsgesuchen die Bedeutung eines Biotops oder einer Moorlandschaft;
-c.69 sorgen die Kantone mit geeigneten Sofortmassnahmen dafür, dass sich der
+b.75 bestimmt das BAFU im Einzelfall aufgrund der vorhandenen Erkenntnisse
+und Unterlagen bei Beitragsgesuchen die Bedeutung eines Biotops oder einer
+Moorlandschaft;
+c.76 sorgen die Kantone mit geeigneten Sofortmassnahmen dafür, dass sich der
 Zustand von Moorlandschaften, denen aufgrund der vorhandenen Erkenntnisse und Unterlagen besondere Schönheit und nationale Bedeutung zukommt, nicht verschlechtert.
 2 Die Finanzierung gemäss Absatz 1 Buchstaben a und b richtet sich nach Artikel 17,
 
-jene gemäss Absatz 1 Buchstabe c nach Artikel 22.70
+jene gemäss Absatz 1 Buchstabe c nach Artikel 22.77
 3 Die Behörden und Amtsstellen des Bundes sowie seiner Anstalten und Betriebe
+treffen dort, wo sie nach der anwendbaren Spezialgesetzgebung des Bundes zuständig sind, die Sofortmassnahmen nach Absatz 1 Buchstaben a und c.78
 
-treffen dort, wo sie nach der anwendbaren Spezialgesetzgebung des Bundes zuständig sind, die Sofortmassnahmen nach Absatz 1 Buchstaben a und c.71
 Art. 30
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Februar 1991 in Kraft.
 
-66
-67
-68
-69
-70
-71
+73
+74
+75
+76
+77
+78
 
-14
+16
 
 [AS 1966 1646, 1977 2273 Ziff. I 41, 1985 670 Ziff. I 5, 1986 988]
 In der AS nicht veröffentlicht.
@@ -1021,7 +1186,7 @@ Eingefügt durch Ziff. I der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
 
 Verordnung
 
-Anhang 172
+Anhang 179
 (Art. 14 Abs. 3)
 
 Liste der schützenswerten Lebensraumtypen
@@ -1093,8 +1258,7 @@ Spierstaudenflur
 Trockenrasen, magere Wiesen und Weiden
 Alysso-Sedion
 Caricion ferrugineae
-
-72
+79
 
 Thermophile Kalkfelsgrusflur
 Rostseggenhalde
@@ -1102,7 +1266,7 @@ Rostseggenhalde
 Fassung gemäss Ziff. II der V vom 19. Juni 2000, in Kraft seit 1. Aug. 2000
 (AS 2000 1869).
 
-15
+17
 
 451.1
 
@@ -1191,7 +1355,7 @@ Aegopodion, Alliarion
 Geranion sanguinei
 Berberidion
 
-16
+18
 
 Nährstoffreicher mesophiler Krautsaum
 Trockenwarmer Krautsaum
@@ -1247,13 +1411,13 @@ basenarmen Böden
 Feuchte Trittflur
 Wärmeliebende Ruderalgesellschaften
 
-17
+19
 
 451.1
 
 Natur- und Heimatschutz
 
-Anhang 273
+Anhang 280
 (Art. 20 Abs. 1)
 
 Liste der geschützten Pflanzen
@@ -1310,9 +1474,9 @@ Alpen-Akelei
 Grasnelke, alle Arten
 alle kleinen alpinen Edelraute-Arten
 
-73
+80
 
-18
+20
 
 Affodill
 Drachenwurz
@@ -1344,7 +1508,7 @@ Türkenbund
 Büchsenkraut
 
 Fassung gemäss Ziff. II der V vom 19. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1869).
+(AS 2000 1869, 2001 1662).
 
 451.1
 
@@ -1385,6 +1549,19 @@ Weisse Seerose
 Orchideengewächse, alle Arten
 Pfingstrose
 Alpen-Mohn, alle Arten
+Trichterlilie, Paradieslilie
+Gewöhnliche Küchenschelle
+Goldblumiger Steinbrech
+Gaudins Hauswurz
+Wulfens Hauswurz
+Kranzrade
+Niederliegende Rauke
+Speierling, Sperberbaum
+Wassernuss
+Stein-Klee
+Tulpe, alle Arten
+Kleiner Rohrkolben
+Shuttleworths Rohrkolben
 
 Pteridophyta
 
@@ -1419,35 +1596,18 @@ Drepanocladus vernicosus (Mitt.)
 Warnst.
 Frullania parvistipula Steph.
 Leucobryum glaucum aggr.
-Phaeoceros laevis (L.) Prosk.
+Phaeoceros laevis ssp. carolinianus
+(Michx.) Prosk.
 Riccia breidleri Steph.
-Ricciocarpos natans (L.) Corda
-Sphagnum sp.
-
-Trichterlilie, Paradieslilie
-Gewöhnliche Küchenschelle
-Goldblumiger Steinbrech
-Gaudins Hauswurz
-Wulfens Hauswurz
-Kranzrade
-Niederliegende Rauke
-Speierling, Sperberbaum
-Wassernuss
-Stein-Klee
-Tulpe, alle Arten
-Kleiner Rohrkolben
-Shuttleworths Rohrkolben
 
 Goldschopfmoos
 ein Birnmoos
 ein Sichelmoos
 ein Sack-Lebermoos
-Weissmoos, „Klumpenmoos„
+Weissmoos, “Klumpenmoos“
 Gelbhornmoos
 Breidlers Stern-Lebermoos
-Schwimm-Lebermoos
-Torfmoose od. Bleichmoose, alle Arten
-19
+21
 
 451.1
 
@@ -1457,15 +1617,17 @@ wissenschaftlich
 
 deutsch
 
+Ricciocarpos natans (L.) Corda
+Sphagnum sp.
 Tayloria rudolphiana (Garov.) B.,
 S. & G.
 
+Schwimm-Lebermoos
+Torfmoose od. Bleichmoose, alle Arten
 Rudolphs Trompetenmoos
 
 Lichenes
-
 Grossflechten
-
 Gyalecta ulmi (Sw.) Zahlbr.
 Heterodermia sp.
 alle Arten
@@ -1495,9 +1657,7 @@ Usnea longissima Ach.
 Engelshaarflechte
 Usnea wasmuthii (Räsänen)
 Basidiomycetes
-
 Grosspilze
-
 Boletus regius Krombholz
 Echter Königsröhrling
 Clavaria zollingeri Léveille
@@ -1524,14 +1684,13 @@ Riesen-Ritterling
 Verpa conica Swartz ex Pers.
 Fingerhut-Verpel
 (=V. digitaliformis)
-
-20
+22
 
 451.1
 
 Verordnung
 
-Anhang 374
+Anhang 381
 (Art. 20 Abs. 2)
 
 Liste der geschützten Tiere
@@ -1615,18 +1774,18 @@ Sibirische Winterlibelle
 Sumpf-Heidelibelle
 Gefleckte Heidelibelle
 
-74
+81
 
 Fassung gemäss Ziff. II der V vom 19. Juni 2000, in Kraft seit 1. Aug. 2000
 (AS 2000 1869).
 
-21
+23
 
 451.1
 
-wissenschaftlich
-
 Natur- und Heimatschutz
+
+wissenschaftlich
 
 deutsch
 
@@ -1716,7 +1875,7 @@ Waldwiesenvögelchen
 Moorwiesenvögelchen
 Raetzers Mohrenfalter
 
-22
+24
 
 Sudeten-Mohrenfalter
 Skabiosenscheckenfalter, collin-montan
@@ -1817,11 +1976,10 @@ Anthaxia manca (L.)
 Chalcophora mariana (L.)
 Coroebus florentinus (Herbst)
 Coroebus undatus (Fabr.)
-Dicerca aenea (L.)
 
 Marienprachtkäfer
 
-23
+25
 
 451.1
 
@@ -1831,6 +1989,7 @@ Natur- und Heimatschutz
 
 deutsch
 
+Dicerca aenea (L.)
 Dicerca alni (Fischer)
 Dicerca berolinensis (Herbst)
 Dicerca furcata (Thunberg)
@@ -1889,9 +2048,7 @@ Rosalia alpina (L.)
 Saperda octopunctata (Scop.)
 Saperda perforata (Pallas)
 Saperda punctata (L.)
-Saperda similis Laich.
-
-24
+26
 
 Eichenheldbock, Eichenspiessbock
 
@@ -1910,6 +2067,7 @@ wissenschaftlich
 
 deutsch
 
+Saperda similis Laich.
 Tragosoma depsarium (L.)
 
 Zottenbock
@@ -1924,7 +2082,6 @@ truncorum)
 Polyergus rufescens (Latr.)
 
 hügelbildende Rote Waldameisen (Formica rufa-Gruppe)
-Amazon-Ameise
 
 Vertebrata
 
@@ -1974,13 +2131,15 @@ Chiroptera
 
 alle Fledermäuse
 
-25
+Amazon-Ameise
+
+27
 
 451.1
 
 Natur- und Heimatschutz
 
-Anhang 475
+Anhang 482
 (Art. 20 Abs. 4)
 
 Liste der kantonal zu schützenden Arten
@@ -2012,9 +2171,11 @@ Andreaea blyttii Schimp. ssp. angustata Blytts Klaffmoos
 Andreaea rothii Web. & Mohr
 Roths Klaffmoos
 Atractylocarpus alpinus (Milde) Lindb.
-Barbula rigidula (Hedw.) Mitt.
-Bryum argenteum Hedw.
+Barbula rigidula ssp. verbana
+(Nich.&Dix.) Podp.
+Bryum argenteum ssp. veronense (De
 (Silber-)Birnmoos
+Not.) Amann
 Buxbaumia viridis (Lam. & DC.)
 Grünes Koboldmoos
 Moug. & Nestl.
@@ -2028,7 +2189,7 @@ Jamesoniella undulifolia (Nees) K. Müll.
 Mannia triandra (Scop.) Grolle
 ein Zwerglungenmoos
 Meesia longiseta Hedw.
-ein Zeilenmoos („Schwanenhalsmoos„)
+ein Zeilenmoos (“Schwanenhalsmoos“)
 Orthotrichum rogeri Brid.
 Rogers Kapuzenmoos
 Orthotrichum scanicum Grönv.
@@ -2043,20 +2204,22 @@ Scapania scapanioides (Mass.) Grolle
 ein Spaten-Lebermoos
 Seligeria austriaca Schauer
 ein Zwergmoos
-Seligeria carniolica (Breidl. & Beck)
-ein Zwergmoos
-Nyh.
+Seligeria carniolica (Breidl. & Beck) Nyh.ein Zwergmoos
 Tetrodontium ovatum (Funck) Schwaegr.
-75
+82
 
-26
+28
 
 Fassung gemäss Ziff. II der V vom 19. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1869).
+(AS 2000 1869, 2001 1662).
 
 451.1
 
 Verordnung
+
+wissenschaftlich
+
+deutsch
 
 Ulota rehmannii Jur. ssp. macrospora
 (Bauer & Warnst.) Podp.
@@ -2065,10 +2228,6 @@ Ulota rehmannii Jur. ssp. macrospora
 ein Krausblattmoos
 
 Tierarten
-wissenschaftlich
-
-deutsch
-
 Annelida
 
 Ringelwürmer
@@ -2107,10 +2266,10 @@ Gliridae, sp.
 
 Schläfer, alle Arten
 
-27
+29
 
 451.1
 
-28
+30
 
 Natur- und Heimatschutz
