@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.22.13"
 title: "Reglement über den Vollzug der Haft im Bereich des Ausländerrechts"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/22887/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/22888/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5210"
 format: "pdf"
 ---
@@ -41,9 +41,7 @@ Zusammenleben erfordern.
 3 Beschränkungen müssen in einem angemessenen Verhältnis zum
 verfolgten Zweck stehen.
 Art. 3
-
 b) Pflichten
-
 1 Die Inhaftierten müssen die Bestimmungen dieses Reglements befolgen.
 
 1
@@ -86,12 +84,12 @@ im Bereich des Ausländerrechts vorgesehene Anstalt überführt.
 
 Art. 6
 Trennung von anderen Kategorien von Inhaftierten
-1 Die
-Inhaftierten dürfen nicht in den Abteilungen für die
+Die Inhaftierten dürfen nicht in den Abteilungen für die
 Untersuchungshaft und den Strafvollzug untergebracht werden.
 2 Der Grundsatz der Trennung von anderen Kategorien von Inhaftierten gilt
 im allgemeinen ebenfalls für die Spaziergänge, die Freizeitbeschäftigung,
 die Mahlzeiten und die Arbeit.
+1
 
 2
 
@@ -103,10 +101,9 @@ III. Haftbedingungen
 1. Aufnahme der Inhaftierten
 Art. 7
 Mitteilungen
-Das Amt für Bevölkerung und Migration und das Verwaltungsgericht
-teilen dem Amtsvorsteher ihre Entscheide über die Inhaftierung und
-allfällige für den Inhaftierten geltende Besonderheiten in den
-Haftbedingungen mit.
+Das Amt für Bevölkerung und Migration und das Kantonsgericht teilen
+dem Amtsvorsteher ihre Entscheide über die Inhaftierung und allfällige für
+den Inhaftierten geltende Besonderheiten in den Haftbedingungen mit.
 Art. 8
 Eintrittsformalitäten
 1 Jeder Neueintritt in die Anstalt wird ins Insassenregister eingetragen mit
@@ -132,19 +129,19 @@ Verteidiger;
 b) das Recht des Inhaftierten auf Benachrichtigung der Person seiner
 Wahl sowie seines Bevollmächtigten;
 c) das Recht des Inhaftierten auf Beizug eines Anstaltsseelsorgers.
-
+Art. 10
+Eintrittskontrolle und persönliche Effekten
+1 Beim Eintritt wird jeder Inhaftierte einer Kontrolle seiner Effekten
+unterzogen, die in der Regel eine Durchsuchung des Inhaftierten umfasst;
+der Artikel 23 Abs. 2 und 3 ist anwendbar.
 3
 
 Vollzug der Haft im Bereich des Ausländerrechts – R
 
 114.22.13
 
-Art. 10
-Eintrittskontrolle und persönliche Effekten
-1 Beim Eintritt wird jeder Inhaftierte einer Kontrolle seiner Effekten
-unterzogen, die in der Regel eine Durchsuchung des Inhaftierten umfasst;
-der Artikel 23 Abs. 2 und 3 ist anwendbar.
 2 Der Inhaftierte darf grundsätzlich über seine persönlichen Effekten frei
+
 verfügen. Der Oberaufseher oder einer seiner Stellvertreter beschlagnahmt
 die gefährlichen Gegenstände und die verbotenen Stoffe, die Gegenstände,
 die zu einem Ausbruch aus der Anstalt dienen könnten, und solche, die
@@ -153,6 +150,7 @@ geeignet sind, die Ordnung im Innern zu beeinträchtigen.
 ärztliche Anordnung verabreicht.
 4 Geld ist gegen Quittung zu hinterlegen. Der Inhaftierte kann darüber frei
 verfügen. Auf Verlangen wird ihm sein Kontostand mitgeteilt.
+
 Art. 11
 Inventar und Rückgabe
 1 Über die abgenommenen Effekten wird ein Inventar erstellt. Dieses muss
@@ -165,17 +163,24 @@ Gegenstände sowie deren Vernichtung anordnen. In diesem Fall werden
 die zuständigen Behörden benachrichtigt.
 2. Innendienst und Arbeit
 Art. 12
+
 Zelle
+
 1 Die Inhaftierten können in Gemeinschaftszellen untergebracht werden.
 2 Jeder Inhaftierte ist für Ordnung und Sauberkeit in der Zelle
 verantwortlich. Für Schäden, die er am Mobiliar oder an der Einrichtung
 verursacht, haftet er gemäss Artikel 3 Abs. 3 dieses Reglements.
+
 Art. 13
 Kleidung
 1 Die gefangenen Personen tragen ihre eigenen Kleider; die Hygieneregeln
 müssen eingehalten werden.
 2 Diejenigen, die nicht genügend Leibwäsche haben, werden auf Verlangen
 damit ausgestattet.
+Art. 14
+Ruhe
+Den Inhaftierten ist es untersagt, die Erholung und die Ruhe in der Anstalt
+zu stören.
 
 4
 
@@ -183,10 +188,6 @@ Vollzug der Haft im Bereich des Ausländerrechts – R
 
 114.22.13
 
-Art. 14
-Ruhe
-Den Inhaftierten ist es untersagt, die Erholung und die Ruhe in der Anstalt
-zu stören.
 Art. 15
 
 Beschäftigungen
@@ -198,17 +199,13 @@ mit der Anstaltsordnung vereinbar sein.
 3 Ausser zum Innendienst können die Inhaftierten nicht zu Arbeit
 verpflichtet werden.
 Art. 16
-
 b) Verdienstanteil und Lohn
-
 1 Inhaftierte erhalten für die Arbeit, die ihnen von der Anstalt beschafft
-
 wird, einen Verdienstanteil. Die Regeln der westschweizerischen
 Konferenz der für den Straf- und Massnahmenvollzug zuständigen
 kantonalen Behörden gelten sinngemäss.
 2 Für die anderen Arbeiten haben die Inhaftierten Anspruch auf den
 gesamten Lohn.
-
 Art. 17
 Taschengeld
 Während seines Aufenthaltes in der Anstalt erhält der Inhaftierte, der keine
@@ -228,6 +225,10 @@ a) die Inhaftierten, die auf ärztliche Anordnung eine Spezialkost
 benötigen;
 b) die Inhaftierten, die aus religiöser Überzeugung gewisse
 Verpflegungsvorschriften befolgen.
+Art. 20
+Privateinkäufe
+Für Einkäufe im Kiosk und für auswärtige Einkäufe gelten die
+Anordnungen des Amtsvorstehers.
 
 5
 
@@ -235,10 +236,6 @@ Vollzug der Haft im Bereich des Ausländerrechts – R
 
 114.22.13
 
-Art. 20
-Privateinkäufe
-Für Einkäufe im Kiosk und für auswärtige Einkäufe gelten die
-Anordnungen des Amtsvorstehers.
 Art. 21
 Medikamente, Alkohol, Betäubungsmittel
 1 Der Genuss und der Besitz von nicht verordneten Medikamenten,
@@ -248,20 +245,14 @@ alkoholhaltigen Getränken, Betäubungsmitteln und anderen Stoffen mit
 3 Die Bestimmungen dieses Reglements über die Beschlagnahmung und
 die Einziehung bleiben vorbehalten.
 Art. 22
-
 Hygiene
-
 1 Jeder Inhaftierte muss die Hygienevorschriften beachten und sich täglich,
-
 namentlich beim Aufstehen, waschen.
 2 Er muss mindestens einmal pro Woche die ihm zur Verfügung stehenden
 Duschen benützen.
 Art. 23
-
 Kontrollen, Durchsuchungen
-
 1 Die Durchsuchung der Inhaftierten sowie ihrer persönlichen Effekten und
-
 ihrer Zellen ist erlaubt.
 2 Die Leibesvisitationen müssen von einer Person gleichen Geschlechts in
 einem separaten Raum vorgenommen werden.
@@ -280,7 +271,10 @@ Verdacht, dass er beabsichtigt, jemandem eine Körperverletzung
 zuzufügen, sich absichtlich zu verletzen oder Gegenstände zu beschädigen,
 so kann der Amtsvorsteher, der Oberaufseher oder einer seiner
 Stellvertreter besondere Massnahmen treffen.
-
+2 Als besondere Massnahmen gelten namentlich:
+a) der Entzug von Gebrauchs- oder Einrichtungsgegenständen;
+b) die Verlegung in eine andere Zelle oder in eine andere Anstalt.
+3 Diese Massnahmen werden so lange als nötig angewendet.
 1
 
 6
@@ -289,11 +283,6 @@ Vollzug der Haft im Bereich des Ausländerrechts – R
 
 114.22.13
 
-2 Als besondere Massnahmen gelten namentlich:
-
-a) der Entzug von Gebrauchs- oder Einrichtungsgegenständen;
-b) die Verlegung in eine andere Zelle oder in eine andere Anstalt.
-3 Diese Massnahmen werden so lange als nötig angewendet.
 3. Gesundheitsfürsorge
 Art. 25
 Freie Bewegung
@@ -320,13 +309,9 @@ die
 Gefängniskrankenschwester. In dringenden Fällen werden der Arzt und die
 Anstaltsdirektion unverzüglich benachrichtigt.
 Art. 27
-
 b) Besondere Fälle
-
 1 Der Arzt kann Spezialisten hinzuziehen.
-2
-
-Inhaftierte, die wegen eines physischen oder psychischen Leidens
+2 Inhaftierte, die wegen eines physischen oder psychischen Leidens
 hospitalisiert werden müssen, werden auf Anordnung des Arztes und mit
 Zustimmung des Amtes für Bevölkerung und Migration in ein Spital
 eingewiesen. In dringenden Fällen kann der Amtsvorsteher selber die
@@ -337,14 +322,15 @@ Art. 28
 c) Kosten
 Die Arztkosten und die Kosten für Medikamente werden vom Staat
 übernommen, wenn die persönlichen Mittel des Inhaftierten hierfür nicht
+ausreichen oder wenn die Kosten weder durch eine Versicherung gedeckt
+noch von einer Institution getragen werden.
+
 7
 
 Vollzug der Haft im Bereich des Ausländerrechts – R
 
 114.22.13
 
-ausreichen oder wenn die Kosten weder durch eine Versicherung gedeckt
-noch von einer Institution getragen werden.
 4. Sozialfürsorge und Seelsorgedienst
 Art. 29
 Sozialfürsorge
@@ -387,17 +373,23 @@ Gemeinsame Freizeitgestaltung
 Die Inhaftierten dürfen tagsüber die meiste Zeit gemeinsam verbringen.
 Sie können jedoch aus Sicherheitsgründen in ihre Zellen eingeschlossen
 werden.
+Art. 34
+
+Lektüre
+
+1 Die Inhaftierten können in der Anstaltsbibliothek Bücher ausleihen.
+
 8
 
 Vollzug der Haft im Bereich des Ausländerrechts – R
 
 114.22.13
 
-Art. 34
-Lektüre
-1 Die Inhaftierten können in der Anstaltsbibliothek Bücher ausleihen.
-2 Sie dürfen auf ihre Kosten Bücher bestellen und Zeitungen oder
+2
+
+Sie dürfen auf ihre Kosten Bücher bestellen und Zeitungen oder
 Zeitschriften abonnieren.
+
 Art. 35
 Apparate
 Die Inhaftierten dürfen vom ersten Tag an die Fernseh- und
@@ -409,8 +401,11 @@ geregelt.
 1
 
 Art. 36
+
 Freizeitarbeiten
+
 1 Die Inhaftierten dürfen in ihrer Zelle oder in eigens dafür vorgesehenen
+
 Räumen auf ihre Kosten Arbeiten künstlerischer Art, Bastel- oder andere
 Freizeitarbeiten verrichten.
 2 Die zulässigen Werkzeuge und Materialien werden von Fall zu Fall
@@ -445,15 +440,17 @@ Einschränkungen
 1 Die Besuche und andere Kontakte zur Aussenwelt können aus Ordnungs-
 
 oder Sicherheitsgründen eingeschränkt oder aufgehoben werden. Wird ein
+Paket nicht an den Inhaftierten weitergeleitet, so wird der Absender
+informiert, dass er darüber verfügen kann.
 9
 
 Vollzug der Haft im Bereich des Ausländerrechts – R
 
 114.22.13
 
-Paket nicht an den Inhaftierten weitergeleitet, so wird der Absender
-informiert, dass er darüber verfügen kann.
-2 Der Amtsvorsteher kann die Überwachung der Telefongespräche
+2
+
+Der Amtsvorsteher kann die Überwachung der Telefongespräche
 anordnen, wenn ein ernsthafter Verdacht des Missbrauchs, einer
 Fluchtgefahr oder einer Gefährdung der Sicherheit der Anstalt besteht.
 3 Aus Sicherheitsgründen kann der Inhalt von Umschlägen und von
@@ -603,7 +600,8 @@ Sicherheits- und Justizdirektion angefochten werden.
 Art. 53
 Kontrolle bei Überführungen
 Die Überführungen in eine andere Anstalt unterstehen der Kontrolle durch
-den Präsidenten des I. Verwaltungsgerichtshofes des Verwaltungsgerichts.
+den Präsidenten des für das Ausländerrecht zuständigen Hofes des
+Kantonsgerichts.
 IV. Schlussbestimmungen
 Art. 54
 Änderung bisherigen Rechts
