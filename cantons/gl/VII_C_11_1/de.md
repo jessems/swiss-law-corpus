@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII C/11/1"
 title: "Strassengesetz"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/36087/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/36088/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7218"
 format: "pdf"
 ---
@@ -1410,39 +1410,30 @@ a. die Beiträge des Bundes;
 b. die dem Kanton zufallenden Anteile am Benzinzoll;
 c. die Nettoeinnahmen aus dem Motorfahrzeug- und Fahrradverkehr;
 d. die Beiträge der Gemeinden.
-1 Reichen die zweckgebundenen Einnahmen gemäss Absatz 1
+2
+Reichen die zweckgebundenen Einnahmen gemäss Absatz 1
 nicht aus, können durch den Landrat weitere Einnahmen aus
 der ordentlichen Verwaltungsrechnung für die Finanzierung beschlossen werden.
 
-Achter Abschnitt: Vollzugs-, Übergangs-,
+Achter Abschnitt: Vereinbarungen
+Art. 88 a
+Der Regierungsrat kann Vereinbarungen mit dem Bund, anderen Kantonen oder Dritten betreffend den Unterhalt an Nationalstrassen nach Massgabe des eidgenössischen Nationalstrassengesetzes abschliessen. Er kann die Kompetenz zum
+Abschluss solcher Vereinbarungen mit anderen Kantonen oder
+Dritten an das zuständige Departement delegieren.
+
+Neunter Abschnitt: Vollzugs-, Übergangs-,
 Straf- und Schlussbestimmungen
 Art. 89 *
 I. Ausführungsvorschriften
 
 Der Regierungsrat erlässt die zur Ausführung dieses Gesetzes
 erforderlichen Vorschriften.
-Art. 90
-
-II. Anlegung
-der Strassenverzeichnisse
-
-Die Strassenverzeichnisse sind von den Strassenbaubehörden
-innerhalb von zwei Jahren seit Inkrafttreten dieses Gesetzes anzulegen.
-
-III. Neueinteilung
-
-Bei Strassen, die infolge Neueinteilung in eine höhere Kategorie
-versetzt werden, sind die allfällig notwendigen Erweiterungen
-oder Verbesserungen als Erstellung oder Korrektion im Sinne
-der Artikel 36, 40 und 41 dieses Gesetzes zu behandeln.
-
-Art. 91
 
 1)
 
 GS III G/1
 
-7. 5. 2006 –30/31
+1. 7. 2007– 32
 
 25
 
@@ -1450,7 +1441,22 @@ VII C/11/1
 
 Strassengesetz
 
+Art. 90
+II. Anlegung
+der Strassenverzeichnisse
+
+Die Strassenverzeichnisse sind von den Strassenbaubehörden
+innerhalb von zwei Jahren seit Inkrafttreten dieses Gesetzes anzulegen.
+Art. 91
+
+III. Neueinteilung
+
+Bei Strassen, die infolge Neueinteilung in eine höhere Kategorie
+versetzt werden, sind die allfällig notwendigen Erweiterungen
+oder Verbesserungen als Erstellung oder Korrektion im Sinne
+der Artikel 36, 40 und 41 dieses Gesetzes zu behandeln.
 Art. 92
+
 IV. Ablösung
 der privatrechtlichen Unterhaltspflicht bei
 Neubau und
@@ -1487,8 +1493,14 @@ nicht der Tatbestand einer mit höherer Strafe bedrohten Handlung vorliegt.
 2 Ausser dem Eigentümer, Besitzer oder Bauherr sind auch die
 Bauleitung, der Bauunternehmer und dessen leitende Organe
 sowie Bauhandwerker strafbar, wenn sie bei solchen Übertretungen mitgewirkt haben.
-3
-Die Bestimmungen des Schweizerischen Strafgesetzbuches
+26
+
+Strassengesetz
+
+VII C/11/1
+
+3 Die Bestimmungen des Schweizerischen Strafgesetzbuches
+
 und des Bundesgesetzes über den Strassenverkehr sowie des
 Einführungsgesetzes zum Schweizerischen Strafgesetzbuch1)
 bleiben vorbehalten.
@@ -1497,17 +1509,6 @@ VII. Beseitigung Die Beseitigung widerrechtlich erstellter Bauten richtet sich
 widerrechtlich nach den entsprechenden Bestimmungen des Baugesetzes2).
 erstellter Bauten
 
-1) GS III E/1
-2)
-
-GS VII B/1/1
-
-26
-
-Strassengesetz
-
-VII C/11/1
-
 Art. 96
 VIII. Vollstreckbarkeit
 
@@ -1515,31 +1516,59 @@ Die aufgrund dieses Gesetzes über Bussen, Kosten, Gebühren
 und andere Geldleistungen getroffenen rechtskräftigen Verfügungen und Entscheide stehen vollstreckbaren gerichtlichen
 Urteilen im Sinne von Artikel 80 des Bundesgesetzes über
 Schuldbetreibung und Konkurs gleich.
+
+IX. Ausserkrafttretende Vorschriften
+
+1 Mit dem Inkrafttreten dieses Gesetzes werden alle widerspre-
+
 Art. 97
-
-IX. Ausserkraft- 1 Mit dem Inkrafttreten dieses Gesetzes werden alle widerspretretende Vorchenden Bestimmungen aufgehoben.
-schriften
+chenden Bestimmungen aufgehoben.
 2 Insbesondere treten folgende Vorschriften ausser Kraft:
-
-1. das Strassengesetz für den Kanton Glarus vom 3. Mai 19251);
+1. das Strassengesetz für den Kanton Glarus vom 3. Mai
+19253);
 2. die Vollziehungsverordnung zum Strassengesetz für den
-Kanton Glarus vom 20. Januar 19262);
+Kanton Glarus vom 20. Januar 19264);
 3. die Artikel 12 (mit Ausnahme von Abs. 2, Abs. 3 erster Satz
 und Abs. 5) bis 15 des Baugesetzes für den Kanton Glarus
-vom 4. Mai 19523);
+vom 4. Mai 19525);
 4. der Beschluss des Landrates vom 10. März 1954 betreffend
 Ausrichtung von Landesbeiträgen an den Unterhalt und die
-Korrektion der Schwändi- und Soolstrasse4).
+Korrektion der Schwändi- und Soolstrasse6).
 Art. 98
 X. Inkrafttreten
 und Vollzug
 
-1 Dieses
+1 Dieses Gesetz tritt nach der Annahme durch die Landsge-
 
-Gesetz tritt nach der Annahme durch die Landsgemeinde am 1. Januar 1972 in Kraft.
-2 Der Regierungsrat ist mit dem Vollzug dieses Gesetzes beauftragt.
-3 Artikel 48 tritt gleichzeitig mit dem neuen Gesetz über die
-Motorfahrzeugsteuern in Kraft5).
+meinde am 1. Januar 1972 in Kraft.
+2
+Der Regierungsrat ist mit dem Vollzug dieses Gesetzes beauftragt.
+
+1) GS III E/1
+2) GS VII B/1/1
+3)
+
+LB 2 241
+
+4) LB 2 251
+5)
+
+GS VII B/1/1
+
+6) Nicht veröffentlicht
+
+1. 7. 2007– 32
+
+27
+
+VII C/11/1
+
+Strassengesetz
+
+3
+Artikel 48 tritt gleichzeitig mit dem neuen Gesetz über die
+Motorfahrzeugsteuern in Kraft1).
+
 Änderungen des Gesetzes:
 LG 1. Mai 1983
 (SBE 2. Bd. Heft 5 S. 253)
@@ -1554,39 +1583,23 @@ LG 7. Mai 1995
 (SBE 6. Bd. Heft 1 S. 97)
 Art. 12 Abs. 3 (n), 24 Abs. 2, 59 Abs. 4 (n) in Kraft ab
 1. Juli 1995
-1)
-
-LB 2 241
-
-2) LB 2 251
-3)
-
-GS VII B/1/1
-
-4) Nicht veröffentlicht
-5)
-
-1. Januar 1974
-
-7. 5. 2006 –30/31
-
-27
-
-VII C/11/1
 LG 6. Mai 2001
-
-LG 7. Mai 2006
-
-28
-
-Strassengesetz
 (SBE 7. Bd. Heft 9 S. 481)
 Art. 20 neue Marginalie a., 21 (n), 21 bisher zu 22,
 (87) in Kraft ab sofort
-(SBE 7. Bd. Heft 9 S. 481)
+LG 7. Mai 2006
+(SBE 10. Bd. Heft 1 S. 55)
 Art. 17 Abs. 3, 19 Abs. 1, 21 Abs. 3, 31 Abs. 3, 36
 Abs. 2, 40 Abs. 3, 41 Abs. 2 und 3 (n), 42, 43, 46
 Abs. 2 und 3 (n), 51 Abs. 3 und 4 (n), 52 Abs. 1, 53, 63
 Abs. 2, 71 Abs. 3 und 4, 83 Abs. 2 Bst. a und Abs. 3
 (n), 85 Abs. 2, 87 Abs. 2 (n), Abs. 2 bisher zu 3, 89 in
 Kraft ab sofort (RVO)
+LG 6. Mai 2007
+(SBE 10. Bd. Heft 5 S. 324)
+Titel 8. Abschnitt (n), Art. 88 a (n), 8. Abschnitt bisher
+zu 9. in Kraft ab 1. Januar 2008 (NFA)
+
+1) 1. Januar 1974
+
+28
