@@ -3,46 +3,42 @@ jurisdiction: "SZ"
 number: "160.310"
 title: "Kantonsratsbeschluss über die Genehmigung der Verfassung der Evangelisch-reformierten Kantonalkirche Schwyz"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/85388/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/85389/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17359"
 format: "pdf"
 ---
 
 160.310
-Kantonsratsbeschluss über die Genehmigung der Verfassung der Evangelisch1
-reformierten Kantonalkirche Schwyz
-(Vom 10. Dezember 1997/29. Mai 2002)
+Kantonsratsbeschluss über die Genehmigung der Verfassung der Evangelischreformierten Kantonalkirche Schwyz 1
+(Vom 10. Dezember 1997)
 
 Der Kantonsrat des Kantons Schwyz,
-auf Antrag des Regierungsrates, in Anwendung der §§ 91 ff. der Kantonsverfas2
-sung,
+auf Antrag des Regierungsrates, in Anwendung der §§ 91 ff. der Kantonsverfassung,2
 
 beschliesst:
 I.
-3
-
-Die Verfassung der Evangelisch-reformierten Kantonalkirche Schwyz vom 13.
-Juni 1996 wird mitsamt der Änderung vom 10. November 2001 genehmigt.
+Die Verfassung der Evangelisch-reformierten Kantonalkirche Schwyz3 vom 13.
+Juni 1996 wird genehmigt.
 II.
 1
 2
 
-Dieser Beschluss tritt auf den 1. Januar 1998 in Kraft.
+Dieser Beschluss tritt auf den 1. Januar 1998 in Kraft.4
 Der Regierungsrat wird mit dem Vollzug beauftragt.
 
-4
-
 1
-
-Abl 1997 1862 mit Ergänzung vom 29. Mai 2002 (Abl 2002 930).
+Abl 1997 1862. Mit folgenden Kantonsratsbeschlüssen wurden genehmigt:
+- am 29. Mai 2002 die Änderung vom 10. November 2001 (GS 20-330),
+- am 12. Dezember 2007 die Änderung vom 21. April 2007 (GS21-164).
+2
 SRSZ 100.000.
 3
 SRSZ 160.310.1.
 4
-Änderung vom 10. November 2001 am 1. Januar 2003.
-2
+Änderungen vom 10. November 2001 sind am 1. Januar 2003 und vom 21. April 2007 am 1.
+Januar 2008 (Abl 2007 2424) in Kraft getreten.
 
-SRSZ 31.1.2003
+SRSZ 1.2.2008
 
 1
