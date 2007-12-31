@@ -5,69 +5,66 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/169_169_169"
 title: "Verordnung vom 18. Dezember 1995 über die Anteile der Kantone an den Abgeltungen und Finanzhilfen im Regionalverkehr (KAV)"
 short: "KAV"
 lang: "de"
-version: "2003-12-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/169_169_169/20031214/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-169_169_169-20031214-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/169_169_169/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-169_169_169-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Verordnung
-über die Anteile der Kantone an die Abgeltungen
+über die Anteile der Kantone an den Abgeltungen
 und Finanzhilfen im Regionalverkehr
 
 742.101.2
 
 (KAV)
-vom 18. Dezember 1995 (Stand am 4. November 2003)
+vom 18. Dezember 1995 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 53, 61 und 97 des Eisenbahngesetzes vom 20. Dezember 19571,
 verordnet:
-Art. 1
+Art. 12
 
-Geltungsbereich
+Gegenstand
 
-Diese Verordnung legt fest, welchen Anteil die Kantone an die Abgeltung der ungedeckten Kosten und an die Investitionsbeiträge im Regionalverkehr leisten müssen.
-Art. 2
+Diese Verordnung legt fest, welche Anteile die Kantone an die Abgeltung der durch
+Bund und Kantone gemeinsam bestellten Angebote im regionalen Personen- und
+Güterverkehr und an die Finanzierung der Infrastruktur des Regionalverkehrs leisten
+müssen.
+Art. 23
 
-Kantonsanteil
+Berechnung des Kantonsanteils
 
-Der Kantonsanteil ist der Anteil des Kantons an den Abgeltungen und Investitionsbeiträgen des Regionalverkehrs. Er ist das Produkt aus Kantonsbeteiligung und
+Der Kantonsanteil ist das Produkt aus der Kantonsbeteiligung und dem kantonalen
 Anteil an einer Linie nach interkantonalem Verteiler, ausgedrückt in Prozenten und
 gerundet auf eine Stelle nach dem Komma.
-Art. 3
+Art. 34
 
 Berechnung der Kantonsbeteiligung
 
-1 Die
+1 Die Kantonsbeteiligung an der Abgeltung der gemeinsam bestellten Angebote im
 
-Kantonsbeteiligung wird, unter Berücksichtigung der Finanzkraft und der
-strukturellen Voraussetzungen, nach folgender Formel berechnet, wobei das Resultat
-auf ganze Prozent gerundet wird:
-a.2 Kantonsbeteiligung (A) = f × {MSI(A)4 × 0.33 + 0.375 – e(-0.0036 × IFK) ×
-0.3839}
+regionalen Personen- und Güterverkehr (A) und an der Finanzierung der Infrastruktur des Regionalverkehrs (I) wird, unter Berücksichtigung der strukturellen Voraussetzungen, nach folgender Formel berechnet, wobei das Resultat auf ganze Prozent
+gerundet wird:
+a.
+
+Kantonsbeteiligung (A) = MSI(A)3 × 0.5375 + 0.2;
+
 b.
 
-Kantonsbeteiligung (I) = MSI(I)4 × 0.45 + 0.675 – e (– 0.0049 × IFK) × 0.37
-
-2 Ergibt
-
-die Berechnung nach Absatz 1 eine Kantonsbeteiligung, die über dem
-Maximalwert nach den Artikeln 53 und 61 des Eisenbahngesetzes vom
-20. Dezember 19573 liegt, so gilt für den betreffenden Kanton der Maximalwert.
-
-3 Ergibt
-
-die Berechnung nach Absatz 1 eine Kantonsbeteiligung, die unter dem
-Minimalwert liegt, so gilt für den betreffenden Kanton der Minimalwert. Vorbehalten bleibt Artikel 61 Absatz 2 des Eisenbahngesetzes vom 20. Dezember 1957.
+Kantonsbeteiligung (I) = MSI(I)4 × 0.733 + 0.15.
 
 AS 1996 169
 1
 SR 742.101
 2
-Fassung gemäss Ziff. I 4 der V über das Stabilisierungsprogramm 1998 vom
-11. Aug. 1999, in Kraft seit 1. Jan. 2000 (AS 1999 2387).
+Fassung gemäss Ziff. I 11 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
 3
-SR 742.101
+Fassung gemäss Ziff. I 11 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
+4
+Fassung gemäss Ziff. I 11 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
 
 1
 
@@ -75,21 +72,25 @@ SR 742.101
 
 Eisenbahnen
 
-4 Die Kantonsbeteiligungen werden in der Regel alle vier Jahre neu berechnet. Sie
-sind im Anhang zu dieser Verordnung aufgeführt.4
+2 Vorbehalten bleibt Artikel 61 Absatz 2 des Eisenbahngesetzes vom 20. Dezember
+19575 (EBG).
+3 Die Kantonsbeteiligungen werden mindestens alle vier Jahre neu berechnet. Sie
 
-Art. 4
+sind im Anhang zu dieser Verordnung aufgeführt.
+Art. 46
 
-Finanzkraft der Kantone
+Maximale jährliche Abweichung vom Bundesanteil
 
-Der Index der Finanzkraft ist der jeweils geltenden Verordnung über die Festsetzung
-der Finanzkraft der Kantone5 zu entnehmen (IFK).
+Der jährliche Bundesanteil an der Abgeltung der gemeinsam bestellten Angebote im
+regionalen Personen- und Güterverkehr und an der Finanzierung der Infrastruktur
+des Regionalverkehrs kann höchstens fünf Prozent vom Bundesanteil nach Artikel 53 Absatz 1 EBG7 abweichen.
 Art. 5
 
 Strukturelle Voraussetzungen
 
 Die strukturellen Voraussetzungen bestimmen sich nach der Bevölkerungsdichte und
-der Privatbahnlänge. Sie werden ausgedrückt in einem Strukturindex für die Abgeltung SI(A) und einem Strukturindex für die Investitionsbeiträge SI(I).
+der Privatbahnlänge. Sie werden ausgedrückt in einem Strukturindex für die Abgeltung der gemeinsam bestellten Angebote im regionalen Personen- und Güterverkehr
+SI(A) und einem Strukturindex für die Finanzierung der Infrastruktur des Regionalverkehrs SI(I).8
 Art. 6
 
 Berechnung der Strukturindices
@@ -117,38 +118,42 @@ gelten.
 
 Masszahlen umgerechnet:
 a.
+5
+6
 
-MSI(A) = 600 % – SI(A) / 600 Prozent
+7
+8
+
+2
+
+MSI(A) = {600 % – SI(A)} / 600 %;
+SR 742.101
+Fassung gemäss Ziff. I 11 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
+SR 742.101
+Fassung zweiter Satz gemäss Ziff. I 11 der V vom 7. Nov. 2007 über die Neugestaltung
+des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft
+seit 1. Jan. 2008 (AS 2007 5823).
+
+Anteile der Kantone an die Abgeltungen und Finanzhilfen im Regionalverkehr
 
 b.
-
-MSI(I) = 695 % – SI(I) / 695 Prozent
-
 Art. 7
 
+742.101.2
+
+MSI(I) = {665 % – SI(I)} / 665 %.9
 Berechnung des Interkantonalen Verteilers
 
-1 Berührt eine Linie das Gebiet mehrerer Kantone, so legen die Kantone für die
+1 Berührt eine Linie das Gebiet mehrerer Kantone, so legen die Kantone für die Auf-
 
-Aufteilung der Kosten einen Verteilschlüssel fest.
+teilung der Kosten einen Verteilschlüssel fest.
 2 Können sich die Kantone nicht auf einen interkantonalen Verteilschlüssel einigen,
 
 so legt ihn das Bundesamt für Verkehr fest, wobei es die Linienlänge auf Kantonsgebiet und die Verkehrsbedienung der Stationen berücksichtigt.
 3 Die Verkehrsbedienung der Stationen entspricht der Anzahl der fahrplanmässigen
 
-Abfahrten im Rahmen des von Bund und Kantonen gemeinsam finanzierten Ange4
-5
-
-2
-
-Fassung gemäss Ziff. I der V vom 26. Juni 1996 (AS 1996 2416).
-SR 613.11
-
-Anteile der Kantone an die Abgeltungen und Finanzhilfen im Regionalverkehr
-
-742.101.2
-
-botes. Als Stationen gelten auch Bahnhöfe und Haltestellen. Sie werden ganz oder
+Abfahrten im Rahmen des von Bund und Kantonen gemeinsam finanzierten Angebotes. Als Stationen gelten auch Bahnhöfe und Haltestellen. Sie werden ganz oder
 teilweise einem anderen Kanton zugerechnet, wenn sie weniger als 1 Kilometer von
 der Kantonsgrenze entfernt sind und den Einwohnerinnen und Einwohnern dieses
 Kantons dienen. Die Verteilung erfolgt in Vierteln.
@@ -163,7 +168,7 @@ Art. 8
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 3. März 19756 über den Vollzug von Artikel 60 des Eisenbahngesetzes wird aufgehoben.
+Die Verordnung vom 3. März 197510 über den Vollzug von Artikel 60 des Eisenbahngesetzes wird aufgehoben.
 Art. 9
 
 Übergangsbestimmungen
@@ -176,7 +181,7 @@ Angebotsvereinbarungen für das Fahrplanjahr 1998/99;
 
 b.
 
-Investitionsvereinbarungen, deren Antrag nach Artikel 19 Absatz 2 des Subventionsgesetzes vom 5. Oktober 19907 nach dem 1. Januar 1996 unterbreitet wird.
+Investitionsvereinbarungen, deren Antrag nach Artikel 19 Absatz 2 des Subventionsgesetzes vom 5. Oktober 199011 nach dem 1. Januar 1996 unterbreitet wird.
 
 2 Für Angebotsvereinbarungen beziehungsweise Abgeltungen für die Zeit zwischen
 
@@ -187,10 +192,13 @@ Art. 10
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1996 in Kraft.
+9
 
-6
-7
+10
+11
 
+Fassung gemäss Ziff. I 11 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
 [AS 1975 615, 1985 670 Ziff. I 8; 616.611 Ziff. I 4]
 SR 616.1
 
@@ -200,26 +208,12 @@ SR 616.1
 
 Eisenbahnen
 
-Anhang8
+Anhang12
 (Art. 3 Abs. 4)
 
-Kantonsbeteiligungen
+Kantonsbeteiligungen13
 (in Prozent)
 Kanton
-
-Kantonsbeteiligung (A)
-
-Kantonsbeteiligung (I)
-
-Fahrplanjahr
-2004–2007
-
-Kalenderjahr
-2004–2007
-
-f=
-
-1.292
 
 ZH
 BE
@@ -248,63 +242,77 @@ NE
 GE
 JU
 
-56
-24
-35
-13
-32
-11
-32
-21
-60
-21
-38
-63
-46
-41
-20
-11
-35
-11
-43
-34
-30
-33
 12
-27
-58
-8
 
-8
+13
 
 4
 
-91
-57
-75
-51
-69
-54
-66
-69
-95
-56
-74
-95
-79
-84
-28
-22
-73
-18
-80
-68
-72
-66
-46
-61
-92
-42
+Kantonsbeteiligung (A)
 
-Fassung gemäss Ziff. I der V vom 3. Sept. 2003, in Kraft für die Abgeltungen am
-14. Dez. 2003 und für die Investitionshilfen am 1. Jan. 2004 (AS 2003 3833).
+Kantonsbeteiligung (I)
+
+Fahrplanjahre
+2008–2011
+
+Kalenderjahre
+2008–2011
+
+67
+46
+56
+29
+47
+33
+45
+37
+65
+43
+57
+73
+61
+58
+40
+26
+55
+20
+61
+53
+48
+50
+35
+50
+71
+27
+
+80
+43
+70
+34
+51
+42
+43
+56
+82
+43
+66
+87
+67
+77
+27
+17
+65
+15
+73
+56
+62
+50
+31
+50
+86
+22
+
+Fassung gemäss Ziff. I 11 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
+In Kraft für die Abgeltungen der durch Bund und Kantone gemeinsam bestellten Angebote im regionalen Personen- und Güterverkehr am 9. Dez. 2007 und für die Finanzierung
+der Infrastruktur des Regionalverkehrs am 1. Jan. 2008.
