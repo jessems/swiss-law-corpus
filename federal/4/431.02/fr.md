@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/619"
 title: "Loi fédérale du 23 juin 2006 sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes (Loi sur l'harmonisation de registres, LHR)"
 short: "LHR"
 lang: "fr"
-version: "2006-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/619/20061101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-619-20061101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/619/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-619-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et d’autres registres officiels de personnes∗
 431.02
 
 (Loi sur l’harmonisation de registres, LHR)
-du 23 juin 2006 (Etat le 24 octobre 2006)
+du 23 juin 2006 (Etat le 1er janvier 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 38, al. 1, 39, al. 1, 40, al. 2, 65, al. 2, 121, al. 1 et 122, al. 1,
@@ -255,7 +255,7 @@ i.
 lieux d’origine, si la personne est de nationalité suisse;
 
 RS 210
-RS 831.10; FF 2006 5505
+RS 831.10
 
 3
 
@@ -468,7 +468,7 @@ disposition de l’office.
 
 6
 
-RS 831.10; FF 2006 5505
+RS 831.10
 RS 943.03
 
 Harmonisation de registres
@@ -575,15 +575,17 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur:9
-art. 1 à 5, 6, let. b à u, 7 à 12, 13, al. 2 et 3, art. 14 à 23 et annexe ch. 4: 1er novembre 2006
-art. 6, let. a, 13, al. 1 et annexe ch. 1 à 3: ultérieurement
+Date de l’entrée en vigueur:
+art. 1 à 5, 6, let. b à u, 7 à 12, 13, al. 2 et 3, art. 14 à 23 et annexe ch. 4: 1er novembre 20069
+art. 6, let. a, 13, al. 1 et annexe ch. 1 à 3: 1er janvier 200810
 
 9
+10
 
 8
 
 ACF du 18 oct. 2006 (RO 2006 4172)
+O du 21 nov. 2007 (RO 2007 6717)
 
 Harmonisation de registres
 
@@ -595,45 +597,28 @@ Modification du droit en vigueur
 Les lois fédérales mentionnées ci-après sont modifiées comme suit:
 
 1. Loi fédérale du 20 juin 2003 sur le système d’information commun
-aux domaines des étrangers et de l’asile10
+aux domaines des étrangers et de l’asile11
 Art. 3, al. 5
-5 Le numéro d’assuré au sens de l’art. 50c de la loi fédérale du 20 décembre 1946
-
-sur l’assurance-vieillesse et survivants11 sert à l’échange électronique de données
-entre les registres officiels de personnes.
+5 ...
 
 2. Code civil12
 Art. 48, al. 2
-2 Il fixe notamment les règles applicables:
+2 ...
 
-10
+3. Loi fédérale du 24 mars 2000 sur le traitement des données
+personnelles au Département fédéral des affaires étrangères13
+Art. 4, al. 2bis
+...
+Art. 5, al. 6
+...
+
 11
 12
 13
 
-1.
-
-aux registres à tenir et aux données à enregistrer;
-
-2.
-
-à l’utilisation du numéro d’assuré au sens de l’art. 50c de la loi
-fédérale du 20 décembre 1946 sur l’assurance-vieillesse et
-survivants13 pour permettre l’échange électronique de données
-entre les registres officiels de personnes;
-
-3.
-
-à la tenue des registres;
-
-4.
-
-à la surveillance.
-
-RS 142.51
-RS 831.10; FF 2006 5505
-RS 210
-RS 831.10; FF 2006 5505
+RS 142.51. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+RS 210. La modification mentionnée ci-dessous est insérée dans ledit code.
+RS 235.2. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
 9
 
@@ -641,33 +626,14 @@ RS 831.10; FF 2006 5505
 
 Statistique
 
-3. Loi fédérale du 24 mars 2000 sur le traitement des données
-personnelles au Département fédéral des affaires étrangères14
-Art. 4, al. 2bis
-2bis Les données sur les personnes visées à l’al. 2, let. a, comprennent le numéro
-d’assuré au sens de l’art. 50c de la loi fédérale du 20 décembre 1946 sur l’assurancevieillesse et survivants15 pour permettre l’échange électronique de données entre les
-registres officiels de personnes.
-
-Art. 5, al. 6
-6 Le numéro d’assuré au sens de l’art. 50c de la loi fédérale du 20 décembre 1946
-
-sur l’assurance-vieillesse et survivants16 sert à l’échange électronique de données
-entre les registres officiels de personnes.
-
-4. Loi du 9 octobre 1992 sur la statistique fédérale17
+4. Loi du 9 octobre 1992 sur la statistique fédérale14
 Art. 14a
 ...
 Art. 15, al. 4
 ...
 
 14
-15
-16
-17
 
 10
 
-RS 235.2
-RS 831.10; FF 2006 5505
-RS 831.10; FF 2006 5505
 RS 431.01. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
