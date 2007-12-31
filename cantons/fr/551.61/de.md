@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "551.61"
 title: "Beschluss über die Gebühren der Kantonspolizei"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/21079/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/21080/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4813"
 format: "pdf"
 ---
@@ -31,10 +31,15 @@ im Interesse von Privatpersonen erbracht werden (Art. 8–13).
 Bestimmungen oder des Bundesrechts erhoben werden.
 A. Gerichtspolizeiliche Verrichtungen
 Art. 2
+
 Fahrten
+
 1 Für die Benützung von Fahrzeugen wird eine Pauschalgebühr von 50
+
 Franken pro Fahrt erhoben.
+
 2 Für Fahrten ausserhalb des Kantons wird jedoch eine Gebühr von 1.20
+
 Franken pro Kilometer und Fahrzeug, mindestens aber 50 Franken pro
 Fahrt erhoben. Bei Benützung öffentlicher Verkehrsmittel entspricht die
 Gebühr den tatsächlichen Fahrkosten.
@@ -166,33 +171,69 @@ Motorrädern
 
 Kantonspolizei, Gebühren – B
 
-d)
+d) für das Einstellen von Fahrzeugen, Schiffen und
+Materialien in den Räumen des Staates, pro Tag:
+aa) Fahrrad
+– vom 1. bis zum 30. Einstellungstag
+– ab dem 31. Tag
+bb) Motorfahrrad
+– vom 1. bis zum 30. Einstellungstag
+– ab dem 31. Tag
+cc) Motorräder oder Motorroller
+– vom 1. bis zum 30. Einstellungstag
+– ab dem 31. Tag
+dd) Motorfahrzeug bis 3,5 Tonnen
+– vom 1. bis zum 30. Einstellungstag
+– ab dem 31. Tag
+ee) Motorfahrzeug über 3,5 Tonnen
+– vom 1. bis zum 30. Einstellungstag
+– ab dem 31. Tag
+ff) Anhänger, je nach Grösse
+– vom 1. bis zum 30. Einstellungstag
+– ab dem 31. Tag
+gg) andere Fahrzeuge sowie Schiffe, je nach Grösse
+– vom 1. bis zum 30. Einstellungstag
+– ab dem 31. Tag
+hh) für das Einstellen aller weiteren Gegenstände oder
+Materialien ist der monatliche Preis je nach Grösse
+und belegtem Platz festzusetzen.
+e) für den Transport und die Begleitung von Personen,
+zusätzlich zu der in Artikel 2 vorgesehenen Gebühr, je
+Stunde und Beamten
+f) für eine vom gerichtspolizeilichen Erkennungsdienst
+durchgeführte Expertise, je Stunde und Beamten
+g) für die Einrichtung eines temporären Alarmes oder
+Durchführung einer technischen Kontrolle
 
-e)
+551.61
 
-f)
-g)
+2.–
+0.50
+5.–
+1.–
+7.–
+1.50
+10.–
+3.–
+35.–
+15.–
+10.– bis 40.–
+3.– bis 12.–
+10.- bis 40.3.- bis 12.-
+
+50.–
+60.–
+100.–
+
+4
+
+Kantonspolizei, Gebühren – B
+
 h)
 
 i)
 j)
 
-für das Einstellen von Fahrzeugen und Schiffen in
-Räumen des Staates, pro Tag
-aa) Fahrrad
-bb) Motorfahrrad
-cc) Motorräder
-dd) Motorfahrzeug bis 3,5 t
-ee) Motorfahrzeug über 3,5 t
-ff) Anhänger, je nach Grösse
-gg) andere Fahrzeuge und Schiffe, je nach Grösse
-für den Transport und die Begleitung von Personen,
-zusätzlich zu der in Artikel 2 vorgesehenen Gebühr, je
-Stunde und Beamten
-für eine vom gerichtspolizeilichen Erkennungsdienst
-durchgeführte Expertise, je Stunde und Beamten
-für die Einrichtung eines temporären Alarmes oder
-Durchführung einer technischen Kontrolle
 für die Suche nach gestohlenen Fahrzeugen oder
 Schiffen und deren Bergung, pro Stunde und pro
 Beamten, Fahrkosten inbegriffen
@@ -203,18 +244,6 @@ effektiven Kosten
 
 551.61
 
-2.–
-5.–
-7.–
-10.–
-35.–
-10.– bis 40.–
-10.– bis 40.–
-
-50.–
-60.–
-100.–
-
 60.–
 60.–
 
@@ -223,20 +252,16 @@ Für Administrativkosten für das Erstellen und Zustellen eines Rapports
 wird nebst den Gebühren nach den Artikeln 2–6 eine zusätzliche Gebühr
 von 30 Franken erhoben.
 Art. 7
+
 Verfahren
+
 1 Die in den Artikeln 2 bis 6 aufgeführten Gebühren werden gemäss den
+
 Bestimmungen über die Gerichtskosten in Strafsachen und in Zivilsachen
 festgesetzt und erhoben.
 2 Die Gebühren für die Auslieferung von Kopien von Rapporten und für
 die Mitteilung von Auskünften an Versicherungen werden jedoch direkt
 durch die Kantonspolizei erhoben. Artikel 12 ist anwendbar.
-
-4
-
-Kantonspolizei, Gebühren – B
-
-551.61
-
 B. Andere Leistungen
 Art. 8
 Verwaltungshandlungen
@@ -259,6 +284,13 @@ d) Erteilen von Ausweisen in dringlichen Fällen
 ausserhalb der Öffnungszeiten des Amtes für
 Strassenverkehr und Schifffahrt
 30.–
+
+5
+
+Kantonspolizei, Gebühren – B
+
+551.61
+
 e) Erteilen einer Sonderbewilligung in dringlichen Fällen
 für eine Fahrt am Sonntag, Feiertag oder für eine
 Nachtfahrt, ausserhalb der Öffnungszeiten des Amtes
@@ -292,48 +324,49 @@ Militärdepartement
 anerkannte
 ausserdienstliche
 Anlässe sind gebührenfrei.
-
-60.–
-
-5
-
-Kantonspolizei, Gebühren – B
-
-551.61
-
-b)
-
-Begleitung von Spezialtransporten im Sinne der
+b) Begleitung von Spezialtransporten im Sinne der
 Strassenverkehrsgesetzgebung,
 je
 Stunde
 und
 Beamten
-70.–
 c) Begleitung von Geldtransporten, je Stunde und
 Beamten
-100.–
 d) Tauchereinsatz, je Stunde und Beamten
-50.–
 e) Einsatz eines Polizeihundes mit Führer, je Stunde
-50.–
 f) Für die Bergung und das Unterbringen eines
 Wasserfahrzeuges bei einer Verwahrungsstelle, je
 Stunde und Beamten
-50.–
 g) Such- und Rettungsaktionen zugunsten von Personen,
 ab dem 4. Tag, bei grobem Verschulden aber schon ab
 dem 1. Tag, je Stunde und Beamten
-50.–
 h) Beherbergung eines Hundes, pauschal
-20.–
 i)
 Abschleppen eines Fahrzeuges
 – am Tag
+
+60.–
+
+70.–
+100.–
+50.–
+50.–
+
+50.–
+
+50.–
+20.–
 190.–
+6
+
+551.61
+
+Kantonspolizei, Gebühren – B
+
 – in der Nacht
 250.–
-j) Massnahmen bei Behinderung der Schifffahrt, je
+j)
+Massnahmen bei Behinderung der Schifffahrt, je
 Stunde und Beamten
 70.–
 k) andere besondere Leistungen, die hauptsächlich im
@@ -352,24 +385,15 @@ Fr.
 a)
 
 für Personenwagen und Motorräder, je Kilometer
+1.20
 aber mindestens
+50.–
 b) für Wasserfahrzeuge, je Stunde:
 aa) für ein leichtes Boot
-bb) für das Motorschiff
-
-1.20
-50.–
 60.–
+bb) für das Motorschiff
 175.–
-
-6
-
-551.61
-
-Kantonspolizei, Gebühren – B
-
 5 Die Gebühr für die Kontrolle von Passagieren, die bei Leerflügen über
-
 die Grenze einen Flugplatz auf freiburgischem Kantonsgebiet benützen,
 beträgt pauschal:
 Fr.
@@ -382,6 +406,7 @@ Zollkontrolle
 und
 
 die
+
 100.–
 
 Art. 10
@@ -393,11 +418,19 @@ erhoben:
 Fr.
 
 a) einmalige Anschlussgebühr
-620.–
 b) Monatsabonnement:
 aa) für das TT-Netz Freiburg und Umgebung (System
 TUS)
+
+620.–
+
 75.–
+7
+
+551.61
+
+Kantonspolizei, Gebühren – B
+
 bb) für übrige TT-Netze (Telealarm)
 50.–
 c) für die Erstellung der Einsatzunterlagen, je nach
@@ -417,6 +450,7 @@ Kalenderjahres
 
 100.–
 eines
+
 300.–
 
 Art. 11
@@ -426,12 +460,6 @@ Gebühren erhoben:
 a) für einen Kollektiv-Feueralarm in Zehnergruppen: eine jährliche
 Gebühr von 35 Rappen pro Einwohner, für eine Feuerwehrgruppe aber
 mindestens 130 und höchstens 400 Franken;
-7
-
-Kantonspolizei, Gebühren – B
-
-551.61
-
 b) für den «Gfeller» Kollektivalarm:
 aa) Beteiligung an den Unterhaltskosten gemäss Beschluss vom 30.
 Juni 1981 betreffend die Verteilung der Betriebskosten der
@@ -448,7 +476,16 @@ Verfahren
 1 Die Fakturierung und Erhebung der Gebühren erfolgt durch die
 zuständigen Dienste der Kantonspolizei gemäss den Richtlinien des
 Kommandanten.
-2 Wer eine so erhobene Gebühr dem Grundsatz oder dem Betrag nach
+
+8
+
+Kantonspolizei, Gebühren – B
+
+551.61
+
+2
+
+Wer eine so erhobene Gebühr dem Grundsatz oder dem Betrag nach
 bestreitet, kann innert zehn Tagen beim Kommandanten Einsprache
 erheben.
 3 Gegen den Einspracheentscheid kann bei der Sicherheits- und
@@ -469,12 +506,6 @@ b) Artikel 14 Abs. 1 des Tarifs der Gerichtskosten in Strafsachen vom 12.
 Dezember 1969;
 c) die Artikel 8,9 und 10 des Beschlusses vom 22. September 1945
 betreffend die gerichtliche Identifizierung.
-8
-
-Kantonspolizei, Gebühren – B
-
-551.61
-
 Art. 15
 Inkrafttreten
 1 Die Sicherheits- und Justizdirektion wird mit dem Vollzug dieses
