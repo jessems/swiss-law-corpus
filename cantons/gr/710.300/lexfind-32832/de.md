@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.300"
 title: "Verordnung über die Finanzkontrolle des Kantons Graubünden"
 lang: "de"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/190059/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/190060/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32832"
 format: "pdf"
 ---
@@ -106,13 +106,14 @@ Die Führungsverantwortung und Zuständigkeit der Departemente, der kantonalen G
 
 durch die Aufsicht der Finanzkontrolle nicht berührt.
 II.
-Art.
 
 Aufgabenbereich und Durchführung der Finanzaufsicht
+
+Art.
+
 7 8
 
-Aufsichtsbereich
-a) im allgemeinen
+Aufsichtsbereich a) im allgemeinen
 
 Die Aufsicht der Finanzkontrolle erstreckt sich unter Vorbehalt der Sonderregelungen gemäss Artikel 9 auf alle
 Departemente und die Standeskanzlei mit den ihnen unterstellten Bereichen sowie die kantonalen Gerichte.
@@ -130,12 +131,14 @@ sonst ein Interesse dafür besteht.
 2 Überdies kann die Finanzkontrolle bei solchen Institutionen in Absprache mit dem zuständigen Departement die
 
 subventionsrelevanten Grundlagen und Verfahren prüfen.
-3 Das Kantonsgericht kann im Rahmen der Aufsicht über die Gerichtsbehörden gemäss Gerichtsverfassungsgesetz 10
+3
 
-die Finanzkontrolle um eine Prüfung gemäss dieser Verordnung ersuchen.
+10 Das Kantonsgericht kann im Rahmen der Aufsicht über die Gerichtsbehörden gemäss
+
+Gerichtsorganisationsgesetz 11 die Finanzkontrolle um eine Prüfung gemäss dieser Verordnung ersuchen.
 Art.
 
-9 11
+9 12
 
 c) Sonderregelungen
 
@@ -148,7 +151,7 @@ auf die Ergebnisse der besonderen Kontrollorgane des Bankinstitutes.
 
 Art.
 
-10 12
+10 13
 
 Zusammenarbeit mit anderen Organen
 
@@ -164,7 +167,7 @@ alle Mängelfeststellungen von grundsätzlicher oder erheblicher finanzieller Be
 Prüfung der Risikosituation erforderlich ist.
 Art.
 
-11 13
+11 14
 
 Kriterien der Finanzaufsicht
 
@@ -187,7 +190,7 @@ finanzielle Aufwendungen die erwartete wirtschaftliche Wirkung entfalten.
 
 Art.
 
-12 14
+12 15
 
 Aufgaben
 
@@ -246,7 +249,7 @@ parlamentarische Finanz- und Verwaltungskontrolle in allen Belangen.
 ausdrücklich vor.
 Art.
 
-13 15
+13 16
 
 Beratung und Begutachtung
 
@@ -259,8 +262,8 @@ Staatsrechnung, die längerfristige Finanzplanung sowie zu einzelnen Kreditgesch
 III.
 Art.
 
-Berichterstattung und Verfahren bei Beanstandungen 16
-14 17
+Berichterstattung und Verfahren bei Beanstandungen 17
+14 18
 
 Berichterstattung und Anträge
 
@@ -277,7 +280,7 @@ Revisionsstellenmandaten richtet sich der Bericht an das zuständige Organ.
 Umfang und die Schwerpunkte ihrer Prüfungstätigkeit.
 Art.
 
-15 18
+15 19
 
 Beanstandungen
 
@@ -296,7 +299,7 @@ vorgesetzten Departement, der Standeskanzlei oder dem kantonalen Gericht sowie d
 davon schriftlich Kenntnis. Sie kann Verbesserungsmassnahmen empfehlen.
 Art.
 
-16 19
+16 20
 
 Erledigung und Entscheid
 
@@ -308,6 +311,7 @@ Erledigung der Anstände oder Anträge.
 
 Beanstandungen und Anträge bestritten, so unterbreitet die Finanzkontrolle die Angelegenheit in Fällen, die nicht die
 Gerichte betreffen, der Regierung, welche endgültig entscheidet. Betrifft die Beanstandung oder ein Antrag ein
+
 kantonales Gericht, so unterbreitet die Finanzkontrolle die Angelegenheit der Geschäftsprüfungskommission zuhanden
 des Grossen Rates, der endgültig entscheidet. Im Falle eines der Justizaufsicht des Kantonsgerichtes unterstellten
 Gerichts entscheidet das Kantonsgericht.
@@ -319,7 +323,7 @@ können.
 IV.
 
 Verhältnis zur Geschäftsprüfungskommission des Grossen Rates
-17 20
+17 21
 
 Art.
 
@@ -329,7 +333,7 @@ Dienstlicher Verkehr
 2 Die Finanzkontrolle unterstützt die Aufsichtstätigkeit der Geschäftsprüfungskommission im Rahmen ihrer Möglichkeiten
 
 und nach Massgabe des dieser Kommission übertragenen Auftrages.
-18 21
+18 22
 
 Art.
 
@@ -351,11 +355,11 @@ Schlussbestimmungen
 
 Art.
 
-19 22
+19 23
 
 Änderung bisherigen Rechts
 
-Die Vollziehungsverordnung zum Gesetz über die Förderung der Krankenpflege vom 30. Mai 1979 23 wird wie folgt
+Die Vollziehungsverordnung zum Gesetz über die Förderung der Krankenpflege vom 30. Mai 1979 24 wird wie folgt
 geändert:
 Artikel 19
 Marginale: Festsetzung der Betriebsbeiträge
@@ -363,12 +367,12 @@ Das Justiz-, Polizei- und Sanitätsdepartement legt aufgrund der Berichte über 
 Institutionen die entsprechenden Betriebsbeiträge fest.
 Art.
 
-20 24
+20 25
 
 Inkrafttreten dieser Verordnung und Aufhebung bisherigen Rechtes
 
 Diese Verordnung tritt am 1. Januar 1972 in Kraft. Gleichzeitig wird die Verordnung des Grossen Rates für die
-Finanzkontrolle des Kantons Graubünden vom 24. November 1936 25 aufgehoben.
+Finanzkontrolle des Kantons Graubünden vom 24. November 1936 26 aufgehoben.
 Endnoten
 1
 
@@ -409,15 +413,16 @@ Fassung gemäss GRB vom 28. Januar 1997; siehe FN zu Art. 1
 
 10
 
-BR 310.000
+Fassung gemäss VO über die Aufhebung und Anpassung grossrätlicher Verordnungen im Zusammenhang mit dem
+Erlass des GOG Ziffer 6, AGS 2007, KA-1045; am 1. Januar 2008 in Kraft getreten.
 
 11
 
-Fassung gemäss GRB vom 28. Januar 1997; siehe FN zu Art. 1
+BR 173.000
 
 12
 
-Fassung gemäss GRB vom 28. Januar 1997
+Fassung gemäss GRB vom 28. Januar 1997; siehe FN zu Art. 1
 
 13
 
@@ -429,19 +434,19 @@ Fassung gemäss GRB vom 28. Januar 1997
 
 15
 
-Fassung gemäss GRB vom 28. Januar 1997; siehe FN zu Art. 1
+Fassung gemäss GRB vom 28. Januar 1997
 
 16
 
-Zwischentitel gemäss GRB vom 28. Januar 1997; siehe FN zu Art. 1
+Fassung gemäss GRB vom 28. Januar 1997; siehe FN zu Art. 1
 
 17
 
-Fassung gemäss GRB vom 28. Januar 1997; siehe FN zu Art. 1
+Zwischentitel gemäss GRB vom 28. Januar 1997; siehe FN zu Art. 1
 
 18
 
-Fassung gemäss GRB vom 28. Januar 1997;siehe FN zu Art. 1
+Fassung gemäss GRB vom 28. Januar 1997; siehe FN zu Art. 1
 
 19
 
@@ -449,7 +454,7 @@ Fassung gemäss GRB vom 28. Januar 1997;siehe FN zu Art. 1
 
 20
 
-Fassung gemäss GRB vom 28. Januar 1997; siehe FN zu Art. 1
+Fassung gemäss GRB vom 28. Januar 1997;siehe FN zu Art. 1
 
 21
 
@@ -457,16 +462,20 @@ Fassung gemäss GRB vom 28. Januar 1997; siehe FN zu Art. 1
 
 22
 
-Einfügung gemäss GRB vom 28. Januar 1997; siehe FN zu Art. 1
+Fassung gemäss GRB vom 28. Januar 1997; siehe FN zu Art. 1
 
 23
 
-BR 506.050
+Einfügung gemäss GRB vom 28. Januar 1997; siehe FN zu Art. 1
 
 24
 
-Vor der Revision vom 28. Januar 1997 Art. 18; siehe FN zu Art. 1
+BR 506.050
 
 25
+
+Vor der Revision vom 28. Januar 1997 Art. 18; siehe FN zu Art. 1
+
+26
 
 aRB 1152
