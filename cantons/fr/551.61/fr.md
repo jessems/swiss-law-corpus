@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "551.61"
 title: "Beschluss über die Gebühren der Kantonspolizei"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/21079/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/21080/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4813"
 format: "pdf"
 ---
@@ -31,8 +31,11 @@ principalement dans l’intérêt des particuliers (art. 8 à 13).
 cantonales ou du droit fédéral.
 A. Police judiciaire
 Art. 2
+
 Déplacements
+
 1 Pour l’usage des véhicules, il est perçu un émolument forfaitaire de 50
+
 francs par déplacement.
 2 Pour les déplacements hors du canton, l’émolument est de 1 fr. 20 par
 kilomètre et par véhicule, mais au minimum de 50 francs par déplacement.
@@ -110,6 +113,7 @@ Police cantonale, émoluments – A
 
 constat technique, il est perçu un émolument de 50 francs.
 3 Pour le matériel utilisé lors d’un accident de la circulation, il est perçu :
+
 Fr.
 
 a) en cas d’intervention sur une route cantonale ou
@@ -152,8 +156,8 @@ séquestre
 bb) pour le contrôle de cyclomoteurs après remise en
 état
 cc) pour le démontage et le contrôle de motocycles
-d) pour l’entreposage de véhicules et de bateaux dans les
-locaux de l’Etat, par jour
+d) pour l’entreposage de véhicules, de bateaux et de
+matériaux dans les locaux de l’Etat, par jour :
 aa) cycle
 
 50.–
@@ -164,7 +168,6 @@ aa) cycle
 30.–
 60.–
 
-2.–
 3
 
 Police cantonale, émoluments – A
@@ -175,14 +178,30 @@ g)
 h)
 
 i)
-j)
 
+– du 1er au 30e jour d’entreposage
+– dès le 31e jour
 bb) cyclomoteur
-cc) motocycle
-dd) véhicule automobile jusqu’à 3,5 t
-ee) véhicule automobile de plus de 3,5 t
-ff) remorque, selon volume
+– du 1er au 30e jour d’entreposage
+– dès le 31e jour
+cc) motocycle ou scooter
+– du 1er au 30e jour d’entreposage
+– dès le 31e jour
+dd) véhicule automobile jusqu’à 3,5 tonnes
+– du 1er au 30e jour d’entreposage
+– dès le 31e jour
+ee) véhicule automobile de plus de 3,5 tonnes
+– du 1er au 30e jour d’entreposage
+– dès le 31e jour
+ff) remorque, selon le volume
+– du 1er au 30e jour d’entreposage
+– dès le 31e jour
 gg) autre véhicule et bateau, selon le volume
+– du 1er au 30e jour d’entreposage
+– dès le 31e jour
+hh) pour l’entreposage de tout autre objet ou matériel, le
+prix mensuel sera déterminé selon le volume et la
+place occupée
 pour le transport ou l’escorte de personnes, en sus de
 l’émolument prévu à l’article 2, par heure et par agent
 pour une expertise effectuée par le service
@@ -194,22 +213,36 @@ bateaux volés, par heure et par agent, frais de
 déplacement compris
 pour l’engagement d’un chien de police avec
 conducteur, forfaitairement
-pour les frais d’analyse ADN, selon les coûts effectifs
 
 551.61
+2.–
+0.50
 5.–
+1.–
 7.–
+1.50
 10.–
+3.–
 35.–
+15.–
 10.– à 40.–
+3.– à 12.–
 10.– à 40.–
+3.– à 12.–
+
 50.–
 60.–
 100.–
 
 60.–
 60.–
+4
 
+Police cantonale, émoluments – A
+
+551.61
+
+j) pour les frais d’analyse ADN, selon les coûts effectifs
 Art. 6a
 Pour les frais administratifs liés à l’établissement et à la communication
 d’un rapport, il est perçu, en plus des émoluments prévus dans les articles
@@ -226,12 +259,6 @@ B. Autres prestations
 Art. 8
 Actes administratifs
 Pour les actes suivants, il est perçu :
-
-4
-
-Police cantonale, émoluments – A
-
-551.61
 Fr.
 
 a) pour la délivrance d’un livret de travail OTR
@@ -256,6 +283,13 @@ f) pour les autres décisions rendues par la Police
 cantonale dans l’intérêt de particuliers, selon
 l’importance du travail
 30.– à 500.–
+
+5
+
+Police cantonale, émoluments – A
+
+551.61
+
 Art. 9
 Services spéciaux
 1 Pour les services spéciaux suivants, il est perçu :
@@ -263,45 +297,29 @@ Fr.
 
 a)
 
-b)
-
-c)
-d)
-e)
-
 pour le service de circulation et le service d’ordre lors
 de manifestations (cortèges, courses, manifestations
 commerciales, sportives ou culturelles, fêtes,
 assemblées, etc.), par heure et par agent
+60.–
 Les manifestations patriotiques, religieuses ou
 militaires organisées par une commune ou par une
 autre collectivité publique ainsi que les activités
 militaires hors service reconnues par le Département
 militaire fédéral sont franches d’émoluments.
-pour l’accompagnement de transports spéciaux au
+b) pour l’accompagnement de transports spéciaux au
 sens de la législation sur la circulation routière, par
 heure et par agent
-pour l’accompagnement de transports de fonds, par
-heure et par agent
-pour la plongée subaquatique, par heure et par agent
-pour l’engagement d’un chien de police avec
-conducteur, par heure
-
-60.–
-
 70.–
+c) pour l’accompagnement de transports de fonds, par
+heure et par agent
 100.–
+d) pour la plongée subaquatique, par heure et par agent
 50.–
+e) pour l’engagement d’un chien de police avec
+conducteur, par heure
 50.–
-5
-
-Police cantonale, émoluments – A
-
-551.61
-
-f)
-
-pour le renflouage et la mise en fourrière de bateaux,
+f) pour le renflouage et la mise en fourrière de bateaux,
 par heure et par agent
 50.–
 g) pour la recherche et le sauvetage de personnes, dès le
@@ -316,7 +334,8 @@ pour le dépannage d’un véhicule
 190.–
 – de nuit
 250.–
-j) pour les mesures prises en cas d’entraves à la
+j)
+pour les mesures prises en cas d’entraves à la
 navigation, par heure et par agent
 70.–
 k) pour d’autres prestations spéciales, fournies
@@ -325,13 +344,24 @@ et par agent
 60.– à 80.–
 En cas de risque spécial ou de travail particulièrement difficile, ce montant
 peut être augmenté jusqu’à son double.
+
+6
+
+Police cantonale, émoluments – A
+
+551.61
+
 2 De nuit, soit entre 20 et 6 heures, les émoluments prévus à l’alinéa 1 let.
+
 b à g sont majorés de 15 francs par heure.
-3 La durée de l’engagement, qui comprend également le temps de
+La durée de l’engagement, qui comprend également le temps de
 déplacement, est mesurée par demi-heure, chaque demi-heure entamée
 étant facturée en plein.
 4 En sus de l’émolument ainsi calculé, il est perçu pour l’usage des
 véhicules :
+
+3
+
 Fr.
 
 a)
@@ -352,18 +382,10 @@ perçu, forfaitairement:
 Fr.
 
 a) pour le contrôle des documents de légitimation
-
-70.–
-
-6
-
-Police cantonale, émoluments – A
-
 b) pour le contrôle des documents de légitimation avec
 contrôle douanier
 
-551.61
-
+70.–
 100.–
 
 Art. 10
@@ -387,12 +409,21 @@ l’importance du travail
 2 Pour l’établissement du dossier d’intervention dans le cas de dispositifs
 d’alarme non reliés à la Police cantonale, il est perçu, selon l’importance
 du travail, un émolument de 300 à 750 francs.
+7
+
+Police cantonale, émoluments – A
+
+551.61
+
 3 Pour les interventions de la police dues à une fausse alarme donnée par
+
 un dispositif technique, même non relié à la police, il est perçu :
+
 Fr.
 
 a) pour la première fausse alarme durant une année
-b) pour chaque fausse alarme suivante dans la même année
+b) pour chaque fausse alarme suivante dans la même
+année
 
 100.–
 300.–
@@ -409,13 +440,6 @@ juin 1981 concernant la répartition des frais d’exploitation du
 centre d’alarme et des centres d’intervention en cas de catastrophe
 et de pollution des eaux par hydrocarbures ;
 bb) pour les frais de mutation, un émolument de 5 fr. 80 par abonné.
-
-7
-
-Police cantonale, émoluments – A
-
-551.61
-
 Art. 11bis Travaux de spécialistes
 1 Pour les travaux effectués par des collaborateurs civils, spécialistes
 techniques, par heure et par personne
@@ -434,6 +458,13 @@ Réduction et remise
 Les émoluments peuvent, d’office ou sur requête, être réduits ou remis par
 la Direction de la sécurité et de la justice dans les mêmes cas que ceux qui
 sont prévus par le code de procédure et de juridiction administrative.
+
+8
+
+Police cantonale, émoluments – A
+
+551.61
+
 C. Dispositions finales
 Art. 14
 Abrogation
@@ -450,11 +481,5 @@ Entrée en vigueur
 cet arrêté, qui entre en vigueur le 1er avril 1988.
 2 Cet arrêté est publié dans la Feuille officielle, inséré dans le Bulletin des
 lois et imprimé en livrets.
-
-8
-
-Police cantonale, émoluments – A
-
-551.61
 
 9
