@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.01"
 title: "Règlement d'organisation du Département de la justice, de la sécurité et des finances"
 lang: "fr"
-version: "2006-02-20"
-source: "https://www.lexfind.ch/tolv/56303/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/56304/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10597"
 format: "pdf"
 ---
@@ -18,6 +18,9 @@ Règlement
 d'organisation du Département de la justice,
 de la sécurité et des finances
 
+Etat au
+1er janvier 2008
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
 22 mars 19831);
@@ -29,14 +32,14 @@ arrête:
 
 Tâches
 
-Article premier Le Département de la justice, de la sécurité et des finances
+Article premier3) Le Département de la justice, de la sécurité et des finances
 (ci après: le département):
 a) assume les tâches dévolues à l'Etat dans les domaines de la justice, de la
 police, des communes et de la sécurité civile et militaire;
 b) élabore les bases de la politique cantonale en matière financière et fiscale,
 ainsi qu'en matière juridique, de la gestion des ressources humaines,
-d'organisation, de traitement de l'information et de gestion des locaux. Il
-dirige et coordonne les finances du canton;
+d'organisation, d'informatique et de gestion des locaux. Il dirige et
+coordonne les finances du canton;
 c) dirige la Caisse de pensions de l'Etat en collaboration avec le Conseil
 d'administration et son comité;
 d) assure les relations entre l'Etat et les Eglises.
@@ -44,7 +47,7 @@ d) assure les relations entre l'Etat et les Eglises.
 Organisation
 générale
 
-Art. 2 Le département comprend les services suivants, auxquels certaines
+Art. 24) Le département comprend les services suivants, auxquels certaines
 unités administratives sont rattachées:
 a) le secrétariat général
 – l'office d'organisation;
@@ -55,16 +58,20 @@ des autorités régionales de conciliation;
 c) le service pénitentiaire
 – l'office d'application des peines;
 – la prison de la Chaux-de-Fonds;
-– l’établissement d'exécution des peines de Bellevue;
 FO 2006 No 15
 1)
 RSN 152.100
 2)
 RSN 152.100.0
+3)
+Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
+4)
+Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
 
 1
 
 152.100.01
+– l’établissement d'exécution des peines de Bellevue;
 – l’établissement d'exécution des peines de La Ronde;
 d) le service de la probation
 e) la police cantonale
@@ -79,7 +86,7 @@ g) les établissements et installations militaires du canton de Neuchâtel
 h) le service juridique
 i) le service des ressources humaines
 – l'office de la formation continue;
-j) le service du traitement de l'information
+j) le service informatique de l'Entité neuchâteloise
 k) le service financier
 –
 –
@@ -116,7 +123,7 @@ o) le service de la gérance des immeubles.
 Conduite des
 opérations
 
-Art. 3 1Les cheffes ou les chefs de service se réunissent une fois par mois
+Art. 35) 1Les cheffes ou les chefs de service se réunissent une fois par mois
 dans un colloque présidé en principe par la cheffe ou le chef de département.
 Ces colloques sont organisés par domaine et composés comme suit:
 a) Justice:
@@ -131,11 +138,14 @@ la cheffe ou le chef du service de probation;
 la ou le commandant-e de la police cantonale.
 
 b) Sécurité:
-– la cheffe ou le chef du service de la sécurité civile et militaire;
+5)
 
 2
 
+Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
+
 152.100.01
+– la cheffe ou le chef du service de la sécurité civile et militaire;
 – la cheffe ou le chef des établissements et installations militaires de
 Colombier.
 c) Services généraux:
@@ -147,7 +157,7 @@ c) Services généraux:
 
 la cheffe ou le chef du service juridique;
 la cheffe ou le chef du service des ressources humaines;
-la cheffe ou le chef du service du traitement de l'information;
+la cheffe ou le chef du service informatique de l'Entité neuchâteloise;
 la cheffe ou le chef de l'office de la politique familiale et de l'égalité;
 la cheffe ou le chef de l'office d'organisation.
 
@@ -163,10 +173,16 @@ la cheffe ou le chef du service des contributions;
 la cheffe ou le chef du service des communes.
 
 e) Caisse de pensions de l'Etat:
-– la cheffe ou le chef de l'administration de la Caisse de pensions de l'Etat;
-– la cheffe ou le chef du service financier;
-– la cheffe ou le chef du service de la gérance des immeubles;
-– la cheffe ou le chef du bureau technique de la gérance des immeubles.
+–
+–
+–
+–
+
+la cheffe ou le chef de l'administration de la Caisse de pensions de l'Etat;
+la cheffe ou le chef du service financier;
+la cheffe ou le chef du service de la gérance des immeubles;
+la cheffe ou le chef du bureau technique de la gérance des immeubles.
+
 2
 
 Le secrétariat des colloques est assuré par le secrétariat général.
@@ -318,7 +334,7 @@ Police cantonale
 
 Art. 10 La police cantonale est placée sous l'autorité de la cheffe ou du chef
 du département. Elle est régie par la loi sur la police cantonale, du 23 mars
-19883), et ses dispositions d'application.
+19886), et ses dispositions d'application.
 
 Sécurité civile et
 militaire
@@ -327,14 +343,14 @@ Art. 11 1Le service de la sécurité civile et militaire est l'organe d'exécuti
 cantonal chargé de l'accomplissement des tâches découlant:
 a) en matière civile:
 1. de la loi fédérale sur la protection de la population et sur la protection
-civile, du 4 octobre 20024), et de ses dispositions d'application fédérales
+civile, du 4 octobre 20027), et de ses dispositions d'application fédérales
 et cantonales;
-2. de la loi sur la police du feu (LPF), du 7 février 19965);
+2. de la loi sur la police du feu (LPF), du 7 février 19968);
 b) en matière militaire:
 1. de la loi fédérale sur l'armée et l'administration militaire (LAAM), du
-3 février 19956);
+3 février 19959);
 2. de la loi fédérale sur la taxe d'exemption de l'obligation de servir (LTEO),
-du 12 juin 19597), et de ses dispositions d'application fédérales et
+du 12 juin 195910), et de ses dispositions d'application fédérales et
 cantonales.
 2
 
@@ -345,7 +361,7 @@ Il administre le fonds des sapeurs-pompiers.
 Il assume la mise en œuvre de l'organisation des secours lors de catastrophe
 en temps de paix, en application du règlement d'exécution de la loi
 d'application de la législation fédérale sur la protection de la population et sur
-la protection civile, du 25 mai 20058).
+la protection civile, du 25 mai 200511).
 Etablissements et
 installations
 militaires du
@@ -354,7 +370,7 @@ Neuchâtel
 
 Art. 12 Les établissements et installations militaires du canton de Neuchâtel
 sont régis par le règlement d'administration des établissements et installations
-militaires, du 4 août 19829).
+militaires, du 4 août 198212).
 
 Service financier
 
@@ -364,7 +380,7 @@ la planification financière, du budget et des comptes.
 2
 
 Il veille à l'application des principes de la gestion financière contenus dans la
-loi sur les finances, du 21 octobre 198010).
+loi sur les finances, du 21 octobre 198013).
 3
 
 Ses attributions et son organisation font l'objet d'un règlement spécial.
@@ -383,23 +399,23 @@ des personnes physiques et sur le bénéfice et le capital des personnes
 morales;
 b) l'impôt sur les gains immobiliers, les droits de mutation sur les transferts
 immobiliers et l'impôt foncier cantonal;
-3)
+6)
 
 RSN 561.1
 RS 520.1
-5)
-RSN 861.10
-6)
-RS 510.10
-7)
-RS 661
 8)
-RSN 521.10
+RSN 861.10
 9)
-RSN 503.1
+RS 510.10
 10)
+RS 661
+11)
+RSN 521.10
+12)
+RSN 503.1
+13)
 RSN 601
-4)
+7)
 
 5
 
@@ -426,7 +442,7 @@ Il collabore, en matière fiscale, avec les parlementaires fédéraux, cantonaux
 et communaux.
 Service juridique
 
-Art. 15 1Le service juridique a pour tâches de traiter l'ensemble des
+Art. 1514) 1Le service juridique a pour tâches de traiter l'ensemble des
 problèmes de droit qui se posent à l'Etat et à ses établissements. Il offre un
 soutien juridique au Grand Conseil.
 2
@@ -443,6 +459,11 @@ civiles ou pénales.
 
 Son organisation fait l'objet d'un règlement spécial.
 
+4
+
+Le service juridique assure l'organisation du Recueil systématique de la
+législation neuchâteloise et sa publication; il promeut la diffusion de la
+législation cantonale.
 Service des
 ressources
 humaines
@@ -458,35 +479,42 @@ Il comprend l'office de la formation continue.
 
 Ses attributions et son organisation font l'objet d'un règlement spécial.
 
-Service du
-traitement de
-l'information
+Service
+informatique de
+l'Entité
+neuchâteloise
 
-Art. 17 1Le service du traitement de l'information a la responsabilité de
-l'informatique administrative de l'Etat.
+Art. 1715) 1Le service informatique de l'Entité neuchâteloise a la responsabilité
+de l'informatique de l'Etat.
 2
 
 Il a principalement pour tâches:
 
-a) de définir, au travers du schéma directeur, la politique informatique de l'Etat;
+a) de définir la politique informatique de l'Etat;
 b) d'étudier les besoins de l'administration et de proposer les concepts
 informatiques globaux;
 c) de soutenir les utilisateur-trice-s dans le cadre de l'utilisation des outils
 bureautiques;
-d) d'installer et de gérer le parc informatique de l'administration cantonale et
-des écoles enfantines, primaires et secondaires I et II;
-e) de développer, de maintenir et d'exploiter les applications informatiques;
-f) de gérer le réseau informatique cantonal et le réseau pédagogique
-neuchâtelois;
+
+14)
+15)
 
 6
 
+Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
+Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
+
 152.100.01
-g) de gérer et d'exploiter le centre d'impression cantonal;
+d) d’installer et de gérer le parc informatique de l’administration cantonale et
+des écoles enfantines, primaires et secondaires I;
+e) de développer, de maintenir et d'exploiter les applications informatiques;
+f) de gérer le réseau informatique cantonal et le réseau pédagogique
+neuchâtelois;
+g) Abrogée
 h) de gérer les bases de données relatives aux personnes et entreprises utiles
 à l'ensemble de l'administration;
 i) de contrôler l'application formelle de la loi cantonale sur la protection de la
-personnalité (LCPP), du 14 décembre 198211);
+personnalité (LCPP), du 14 décembre 198216);
 j) de gérer le réseau téléphonique de l'Etat et, en collaboration avec le service
 des bâtiments, le câblage des bâtiments.
 3
@@ -499,7 +527,7 @@ pensions de l'Etat
 
 Art. 18 L'administration de la Caisse de pensions de l'Etat de Neuchâtel
 exerce les tâches que lui confient la loi concernant la Caisse de pensions de
-l'Etat de Neuchâtel, du 19 mars 199012), et ses dispositions d'application.
+l'Etat de Neuchâtel, du 19 mars 199017), et ses dispositions d'application.
 
 Service de la
 gérance des
@@ -542,31 +570,33 @@ dispositions nécessaires à la marche des services.
 Abrogation
 
 Art. 22 Le règlement d'organisation du Département de la justice, de la santé
-et de la sécurité, du 29 mai 200213), et celui du Département des finances et
-des affaires sociales, du 13 décembre 200014), sont abrogés.
+et de la sécurité, du 29 mai 200218), et celui du Département des finances et
+des affaires sociales, du 13 décembre 200019), sont abrogés.
 
+16)
+
+RSN 150.30
+RSN 152.551
+18)
+FO 2002 N° 40
+19)
+FO 2000 N° 97
+17)
+
+7
+
+152.100.01
 Dispositions
 finales
 
 Art. 23
+2
 
 1
 
 Le présent règlement entre immédiatement en vigueur.
 
-2
-
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-11)
-
-RSN 150.30
-RSN 152.551
-13)
-FO 2002 N° 40
-14)
-FO 2000 N° 97
-12)
-
-7
+8
