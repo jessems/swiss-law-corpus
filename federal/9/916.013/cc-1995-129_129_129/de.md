@@ -4,8 +4,8 @@ sr: "916.013"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/129_129_129"
 title: "Verordnung vom 6. Dezember 1994 über Finanzhilfen an Vergütungen nach dem Landwirtschaftsgesetz (Landwirtschaftliche Vergütungsverordnung)"
 lang: "de"
-version: "2001-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/129_129_129/20010701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-129_129_129-20010701-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/129_129_129/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-129_129_129-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ nach dem Landwirtschaftsgesetz
 916.013
 
 (Landwirtschaftliche Vergütungsverordnung)
-vom 6. Dezember 1994 (Stand am 8. Mai 2001)
+vom 6. Dezember 1994 (Stand am 1. Januar 2008)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
-gestützt auf die massgeblichen Vollziehungsverordnungen des Bundesrates zum
-Landwirtschaftsgesetz1,
+gestützt auf die massgeblichen Vollziehungsverordnungen des Bundesrates
+zum Landwirtschaftsgesetz vom 29. April 19981,
 verordnet:
 
 1. Abschnitt: Geltungsbereich
@@ -37,19 +37,13 @@ c.5 Weinlesekontrolle nach Artikel 8 der Weinverordnung vom 7. Dezember
 19986;
 d.7 Durchführung von Bekämpfungsmassnahmen durch die kantonalen Pflanzenschutzdienste nach Artikel 37 der Pflanzenschutzverordnung vom
 28. Februar 20018;
-e.
-
-...9
-
-f.
-
-...10
 
 AS 1995 129
 1
 SR 910.1
 2
-SR 915.1
+[AS 1994 38, 1995 5519, 1999 303 Ziff. I 11. AS 2003 4893 Art. 15 Ziff. 1]. Siehe heute
+die Landwirtschaftsberatungsverordnung vom 14. Nov. 2007 (SR 915.1).
 3
 Fassung gemäss Ziff. I 1 der V des EVD vom 7. Dez. 1998 (AS 1999 407).
 4
@@ -57,20 +51,27 @@ SR 916.151.1
 5
 Fassung gemäss Ziff. I 1 der V des EVD vom 7. Dez. 1998 (AS 1999 407).
 6
-SR 916.140
+[AS 1999 86, 2002 1097, 2003 1757 4915, 2005 2159, 2007 1469 Anhang 4 Ziff. 53. AS
+2007 6267 Art. 49]. Siehe heute: die V vom 14. Nov. 2007 (SR 916.140).
 7
 Fassung gemäss Art. 51 Ziff. 4 der Pflanzenschutzverordung vom 28. Febr. 2001,
-in Kraft seit 1. Juli 2001 (SR 916.20).
+in Kraft seit 1. Juli 2001 (AS 2001 1191).
 8
-SR 916.20
-9
-Aufgehoben durch Art. 3 Abs. 2 der V des EVD vom 26. Juni 1996 über die Qualitätssicherung und Qualitätskontrolle in der Milchwirtschaft [AS 1996 2350].
-10
-Aufgehoben durch Ziff. I 1 der V des EVD vom 7. Dez. 1998 (AS 1999 407).
+[AS 2001 1191, 2002 945, 2003 548 1858 4925, 2004 1435 2201, 2005 1103 1443 2603
+Art. 8 Ziff. 2, 2006 2531, 2007 1469 Anhang 4 Ziff. 55 2369 4477 Ziff. IV 69 4723 5823
+Ziff. I 20, 2008 4377 Anhang 5 Ziff. 13 5865, 2009 2593 5435, 2010 1057. AS 2010 6167
+Art. 60 Ziff. 1]. Siehe heute: die V vom 27. Okt. 2010 (SR 916.20).
 
 1
 
 916.013
+e.
+
+...9
+
+f.
+
+...10
 
 Landwirtschaft
 
@@ -94,8 +95,8 @@ Bedienstete des Bundes
 nach dieser Verordnung erfüllen, erhalten dafür durch ihre Dienststelle die Vergütungen für Dienstreisen nach Artikel 47 der Beamtenordnung (1) vom 10. November
 195911 oder Artikel 54 der Angestelltenordnung vom 10. November 195912.
 2 Erledigen sie eine Tätigkeit erwiesenermassen ausserdienstlich, so werden für sie
-ausgerichtet:
 
+ausgerichtet:
 a.
 
 die Finanzhilfe an den Ersatz von Auslagen (Art. 6), ausgenommen diejenige
@@ -105,14 +106,46 @@ b.
 
 eine Finanzhilfe an das Honorar zum Ansatz A.
 
-3 Für Bedienstete des Bundes nach Absatz 2, die in der landwirtschaftlichen Be-
+3 Für
 
-rufsbildung tätig sind, richtet der Bund die Finanzhilfe an den Ersatz von Auslagen
-nicht aus.
+Bedienstete des Bundes nach Absatz 2, die in der landwirtschaftlichen
+Berufsbildung tätig sind, richtet der Bund die Finanzhilfe an den Ersatz von Auslagen nicht aus.
+
 4 Für Bedienstete des Bundes mit Lehrauftrag nach der Lehrtätigkeitsverordnung
 
 vom 2. Dezember 197413 wird für den erteilten Unterricht eine Finanzhilfe an das
 Honorar zum Ansatz A ausgerichtet.
+
+9
+10
+11
+
+12
+
+13
+
+2
+
+Aufgehoben durch Art. 3 Abs. 2 der V des EVD vom 26. Juni 1996 über die Qualitätssicherung und Qualitätskontrolle in der Milchwirtschaft (AS 1996 2350).
+Aufgehoben durch Ziff. I 1 der V des EVD vom 7. Dez. 1998 (AS 1999 407).
+[AS 1959 1103, 1962 279 1229, 1964 595, 1968 111 1655, 1971 70, 1972 181, 1973 133,
+1974 1, 1976 2699, 1977 1413 2155, 1979 1287, 1982 938, 1984 394, 1986 193 2091,
+1987 941, 1988 7, 1989 8 1217, 1990 102 1736, 1991 1075 1078 1145 1380, 1992 3,
+1993 820 Anhang Ziff. 1 1565 Art. 13. Abs. 1 2812, 1994 2 269 364, 1995 3 3867 5067,
+1997 230 299, 1998 726, 2000 419 Anhang Ziff. I 2953. AS 2001 2197 Anhang
+Ziff. I 2].
+[AS 1959 1181, 1962 289 1237, 1968 130 1674, 1971 101, 1972 192, 1973 157,
+1976 2713, 1977 1421, 1979 1290, 1982 49 945 1111, 1984 406 743, 1986 197 2097,
+1987 974, 1988 31, 1989 30 1223 1498, 1990 105, 1991 1087 1090 1148 1397 1642,
+1992 6, 1993 820 Anhang Ziff. 2 1565 Art. 13 Abs. 3 2819 2936, 1994 6 279 366,
+1995 9 3867 Anhang Ziff. 10 5099, 1997 237 305 804, 1998 732, 2000 457 Anhang 2958.
+AS 2001 2197 Anhang Ziff. I 4]
+[AS 1974 2111, 1986 202, 1993 2735. AS 2001 2197 Anhang Ziff. I 18]
+
+916.013
+
+Landwirtschaftliche Vergütungsverordnung
+
 Art. 4
 
 Tag und Halbtag
@@ -125,20 +158,6 @@ Versicherungen
 
 An Versicherungen gegen Unfall, Haftpflicht usw. zahlt der Bund keine Finanzhilfe.
 
-11
-12
-13
-
-2
-
-SR 172.221.101
-SR 172.221.104
-SR 172.221.126
-
-Landwirtschaftliche Vergütungsverordnung
-
-916.013
-
 3. Abschnitt: Finanzhilfen an den Ersatz von Auslagen
 Art. 6
 1 Für die Ausrichtung der Finanzhilfe an den Ersatz von Auslagen gelten folgende
@@ -149,6 +168,9 @@ Fr.
 a.
 
 pro Tag
+
+40.–
+
 pro Halbtag
 
 20.–
@@ -158,11 +180,12 @@ b.
 Übernachten
 
 60.–
-1. Klasse
 
 c.
 
 Billettkosten öffentlicher Verkehrsmittel
+
+1. Klasse
 
 d.
 
@@ -175,8 +198,6 @@ Auto: 50 Rappen je Kilometer;
 f.
 
 Motorrad über 50 ccm: 20 Rappen je Kilometer;
-
-40.–
 
 g.
 
@@ -194,7 +215,8 @@ Taxi: die tatsächlichen Kosten.
 
 kannt, wenn durch deren Benützung die Gesamtkosten vermindert werden können,
 keine öffentlichen Transportmittel zur Verfügung stehen oder die Bahnverbindungen
-nicht genügen. Die Zahl der gefahrenen Kilometer ist auf der Abrechnung anzugeben.
+nicht genügen. Die Zahl der gefahrenen Kilometer ist auf der Abrechnung
+anzugeben.
 3 Bei der landwirtschaftlichen Berufsbildung werden Finanzhilfen an den Ersatz von
 
 Auslagen nur für die Teilnahme an Aus- und Weiterbildungsveranstaltungen von
@@ -204,6 +226,12 @@ für Landwirtschaft (BLW) anerkannt sein.
 4 Für Personen, die ein Honorar beziehen, richtet der Bund die Finanzhilfe an die
 
 Tages- oder Halbtagesvergütung nicht aus.
+
+3
+
+916.013
+
+Landwirtschaft
 
 4. Abschnitt: Finanzhilfen an Besoldungen
 Art. 7
@@ -220,12 +248,6 @@ werden von der berücksichtigten Besoldung abgezogen.
 
 tioniert. Bei Lohnzahlungen für eine notwendige Stellvertretung wird jedoch eine
 Finanzhilfe ausgerichtet.
-3
-
-916.013
-
-Landwirtschaft
-
 4 Erbringen Lehr- und Beratungskräfte, an deren Besoldung eine Finanzhilfe ausge-
 
 richtet wird, im Auftrag Dritter eine Dienstleistung, welche honoriert wird, so wird
@@ -258,12 +280,19 @@ Art. 9
 
 Grundsatz
 
-1 Für die Ausrichtung von Finanzhilfen an Honorare wird entweder der Höchstan-
+1 Für die Ausrichtung von Finanzhilfen an Honorare wird entweder der Höchstansatz
 
-satz A oder der Höchstansatz B angewendet.
+A oder der Höchstansatz B angewendet.
 2 Der Höchstansatz A gilt für Personen, an deren Besoldung der Bund eine Finanz-
 
 hilfe ausrichtet.
+
+4
+
+916.013
+
+Landwirtschaftliche Vergütungsverordnung
+
 3 Der Höchstansatz B gilt für:
 
 a.
@@ -283,31 +312,6 @@ Landwirtschaftliche Berufsbildung
 
 a.
 
-4
-
-Unterricht im Nebenamt pro Lektion Berufs-, Landwirtschafts-, Berufsmittel-, Fach- und Betriebsleiterschulen
-Techniker-/Ingenieurschulen inkl. Unterricht
-an Vorbereitungskursen
-
-Ansatz A
-Fr.
-
-Ansatz B
-Fr.
-
-40.—
-
-80.—
-
-55.— 110.—
-
-916.013
-
-Landwirtschaftliche Vergütungsverordnung
-
-Ansatz A
-Fr.
-
 b.
 
 c.
@@ -316,10 +320,9 @@ d.
 
 e.
 
-f.
-
-g.
-
+Unterricht im Nebenamt pro Lektion Berufs-, Landwirtschafts-, Berufsmittel-, Fach- und Betriebsleiterschulen
+Techniker-/Ingenieurschulen inkl. Unterricht
+an Vorbereitungskursen
 Expertentätigkeit
 (Vorbereitung, Durchführung, Korrektur) Lehrabschluss-, Berufs- und Meisterprüfungen
 pro Tag
@@ -343,6 +346,67 @@ pro Tag
 pro Halbtag
 Referenten
 pro Referat
+
+Ansatz A
+Fr.
+
+Ansatz B
+Fr.
+
+40.—
+
+80.—
+
+55.—
+
+110.—
+
+–.—
+–.—
+–.—
+
+170.—
+85.—
+25.—
+
+120.—
+60.—
+
+200.—
+100.—
+
+–.—
+–.—
+–.—
+
+170.—
+85.—
+25.—
+
+–.—
+
+100.—
+
+85.—
+42.50
+
+170.—
+85.—
+
+150.—
+
+300.—
+
+5
+
+916.013
+
+f.
+
+g.
+
+Landwirtschaft
+
 Aus- und Weiterbildung der in der Berufsbildung
 tätigen Personen
 Kursleitung
@@ -358,81 +422,77 @@ andere Tätigkeiten
 pro Tag
 pro Halbtag
 
+Art. 11
+
+Ansatz A
+Fr.
+
 Ansatz B
 Fr.
 
-–.— 170.—
-–.— 85.—
-–.— 25.—
-
-120.— 200.—
-60.— 100.—
-
-–.— 170.—
-–.— 85.—
-–.— 25.—
-–.— 100.—
-
-85.— 170.—
-42.50
 85.—
-150.— 300.—
 
-85.— 170.—
+170.—
+
 150.— 300.—
 bis Fr.1500.—
-–.— 170.—
-–.— 85.—
+–.—
+–.—
 
-40.— 170.—
-20.— 85.—
+170.—
+85.—
 
-5
+40.—
+20.—
 
-916.013
+170.—
+85.—
 
-Art. 11
+Ansatz A
+Fr.
 
-Landwirtschaft
+Ansatz B
+Fr.
+
+85.—
+42.50
+–.—
+
+170.—
+85.—
+25.—
+
+Ansatz A
+Fr.
+
+Ansatz B
+Fr.
+
+35.—
+–.—
+
+170.—
+25.—
+–.20
 
 Feldbesichtigung zur Anerkennung von Saatgut
 
 Es gelten folgende Höchstansätze:
-Ansatz A
-Fr.
-
 pro Tag
 pro Halbtag
 pro Stunde
 Art. 12
 
-Ansatz B
-Fr.
-
-85.— 170.—
-42.50
-85.—
-–.— 25.—
 Weinlesekontrolle
 
 1 Es gelten folgende Höchstansätze:
-Ansatz A
-Fr.
 
 Tagesvergütung
 einzelne Arbeitsstunden
 pro Wägung
 
-Ansatz B
-Fr.
-
-35.— 170.—
-–.— 25.—
-–.20
-
-2 Ansatz A gilt auch für Bedienstete der Kantone, an deren Besoldung der Bund kei-
-
-ne Finanzhilfe ausrichtet.
+2 Ansatz A gilt auch für Bedienstete der Kantone, an deren Besoldung der Bund
+keine Finanzhilfe ausrichtet.
 3 Für die Weinlesekontrolle werden die Vergütungen ausschliesslich nach Stunden,
 
 einschliesslich Nacht- und Sonntagsarbeit, berechnet.
@@ -441,47 +501,57 @@ Art. 13
 Pflanzenschutzdienst
 
 1 Es gelten die folgenden Höchstansätze:
-Ansatz A
-Fr.
 
 pro Tag
 pro Halbtag
 pro Stunde
-Kartoffelnematoden – Erdprobeentnahmen an Kartoffeln
-pro Probe
+6
+
+Ansatz A
+Fr.
 
 Ansatz B
 Fr.
 
-–.— 170.—
-–.— 85.—
-–.— 25.—
+–.—
+–.—
+–.—
+
+170.—
+85.—
+25.—
+
+916.013
+
+Landwirtschaftliche Vergütungsverordnung
+
+Ansatz A
+Fr.
+
+Ansatz B
+Fr.
+
 –.—
 
 5.—
 
+Kartoffelnematoden – Erdprobeentnahmen an Kartoffeln
+pro Probe
+
 1bis Wenn es sich für den Bund und die Kantone als einfacher erweist, kann das
 
-BLW an Stelle der Ansätze pro Zeiteinheit Pauschalansätze für die Leistungen festlegen.14
+BLW an Stelle der Ansätze pro Zeiteinheit Pauschalansätze für die Leistungen
+festlegen.14
 2 Für die Tätigkeit der Pflanzenschutzkontrolleure des BLW an der Landesgrenze
 
 sowie für die Leiter und deren Mitarbeiter von kantonalen Pflanzenschutzdiensten
-oder anderen kantonalen Dienststellen richtet der Bund keine Finanzhilfe an die Honorare aus.
+oder anderen kantonalen Dienststellen richtet der Bund keine Finanzhilfe an die
+Honorare aus.
 3 Bei Pflanzenschutzaktionen, die im Einvernehmen mit dem BLW im Innern des
-Landes durchgeführt werden, kann der Bund für Equipenchefs sowie für Spezialisten mit besonderer Verantwortung (z. B. für die Durchführung gefährlicher Bekämpfungsarbeiten wie Begasungen) höhere Vergütungen berücksichtigen. Er trägt
-dabei insbesondere den Versicherungskosten Rechnung.
 
-14
-
-6
-
-Eingefügt durch Art. 51 Ziff. 4 der Pflanzenschutzverordung vom 28. Febr. 2001,
-in Kraft seit 1. Juli 2001(SR 916.20).
-
-Landwirtschaftliche Vergütungsverordnung
-
-916.013
-
+Landes durchgeführt werden, kann der Bund für Equipenchefs sowie für Spezialisten mit besonderer Verantwortung (z. B. für die Durchführung gefährlicher
+Bekämpfungsarbeiten wie Begasungen) höhere Vergütungen berücksichtigen. Er
+trägt dabei insbesondere den Versicherungskosten Rechnung.
 Art. 1415
 Art. 1516
 
@@ -500,24 +570,16 @@ Art. 17
 Aufhebung bisherigen Rechts
 
 Die Verordnung vom 26. November 199018 über Vergütungen nach Landwirtschaftsgesetz wird aufgehoben.
-Art. 18
 
-Übergangsbestimmung
-
-Das bisherige Recht bleibt auf die während seiner Geltungsdauer eingetretenen Tatsachen anwendbar.
-Art. 19
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Januar 1995 in Kraft.
-
+14
 15
 16
 17
 18
 
-Aufgehoben durch Art. 3 Abs. 2 der V des EVD vom 26. Juni 1996 über die
-Qualitätssicherung und Qualitätskontrolle in der Milchwirtschaft [AS 1996 2350].
+Eingefügt durch Art. 51 Ziff. 4 der Pflanzenschutzverordung vom 28. Febr. 2001,
+in Kraft seit 1. Juli 2001 (AS 2001 1191).
+Aufgehoben durch Art. 3 Abs. 2 der V des EVD vom 26. Juni 1996 über die Qualitätssicherung und Qualitätskontrolle in der Milchwirtschaft (AS 1996 2350).
 Aufgehoben durch Ziff. I 1 der V des EVD vom 7. Dez. 1998 (AS 1999 407).
 Fassung gemäss Ziff. I 1 der V des EVD vom 7. Dez. 1998 (AS 1999 407).
 [AS 1990 2051, 1994 1042]
@@ -526,6 +588,18 @@ Fassung gemäss Ziff. I 1 der V des EVD vom 7. Dez. 1998 (AS 1999 407).
 
 916.013
 
+Landwirtschaft
+
+Art. 1819
+Art. 19
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 1995 in Kraft.
+
+19
+
 8
 
-Landwirtschaft
+Aufgehoben durch Ziff. V 17 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
