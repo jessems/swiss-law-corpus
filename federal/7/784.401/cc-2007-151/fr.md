@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/151"
 title: "Ordonnance du 9 mars 2007 sur la radio et la télévision (ORTV)"
 short: "ORTV"
 lang: "fr"
-version: "2007-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/151/20070801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-151-20070801-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/151/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-151-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -2288,9 +2288,9 @@ Télécommunications
 Annexe 116
 (art. 38, let. a)
 
-Diffuseurs de programmes radiophoniques chargés d’un mandat
-de prestations; zones de desserte pour la diffusion
-dans la bande OUC
+Diffuseurs de programmes radiophoniques bénéficiant
+d’une quote-part de la redevance; zones de desserte pour
+la diffusion dans la bande OUC
 1
 
 Définitions
@@ -2348,7 +2348,7 @@ mesures. Il détermine cinq niveaux de qualité de réception: très bonne, bonn
 
 34
 
-Introduite par le ch. II al. 1 de l’O du 4 juillet 2007 (RO 2007 3555, 2008 2419).
+Introduite par le ch. II al. 1 de l’O du 4 juillet 2007 (RO 2007 3555).
 
 Radio et télévision – O
 
