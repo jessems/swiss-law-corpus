@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.22.13"
 title: "Reglement über den Vollzug der Haft im Bereich des Ausländerrechts"
 lang: "fr"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/22887/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/22888/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5210"
 format: "pdf"
 ---
@@ -67,12 +67,8 @@ avoir consulté le Service de la population et des migrants, y déroger en
 faveur des détenus mineurs.
 II. Lieu d’exécution de la détention
 Art. 5
-
 Etablissement
-
-1 La détention est exécutée dans un secteur fermé de la Prison centrale (ci-
-
-après : l’établissement).
+1 La détention est exécutée dans un secteur fermé de la Prison centrale (ciaprès : l’établissement).
 2 Si l’état de la procédure le permet ou si la durée de la détention a dépassé
 deux mois, la personne détenue est, dans la mesure du possible, transférée
 dans un établissement hors canton, prévu spécialement pour l’exécution de
@@ -88,7 +84,7 @@ III. Régime de détention
 1. Accueil des détenus
 Art. 7
 Communications
-Le Service de la population et des migrants et le Tribunal administratif
+Le Service de la population et des migrants et le Tribunal cantonal
 communiquent au chef du Service leurs décisions concernant la détention
 2
 
@@ -146,7 +142,6 @@ Détention en matière de droit des étrangers – R
 4 L’argent est déposé contre quittance. Le détenu peut en disposer. Sur
 
 demande, il est informé de la situation de son compte.
-
 Art. 11
 
 Inventaire et restitution
@@ -292,9 +287,13 @@ d’office.
 personnel de service ; celui-ci contacte l’infirmière de prison. Dans les cas
 urgents, le médecin et le chef du Service sont avisés immédiatement.
 Art. 27
+
 b) Cas particuliers
+
 1 Le médecin peut faire appel à des spécialistes.
-2 Les détenus qui doivent être hospitalisés en raison de souffrances
+2
+
+Les détenus qui doivent être hospitalisés en raison de souffrances
 physiques ou psychiques sont transférés, sur ordre du médecin et avec
 l’accord du Service de la population et des migrants, dans un établissement
 hospitalier. En cas d’urgence, le chef du Service peut ordonner lui-même
@@ -348,10 +347,12 @@ temps ensemble. Toutefois, ils peuvent être consignés en cellule si des
 raisons de sécurité le commandent.
 Art. 34
 Lecture
-1 Les détenus peuvent emprunter des ouvrages à la bibliothèque de
+Les détenus peuvent emprunter des ouvrages à la bibliothèque de
 l’établissement.
 2 Ils peuvent, à leurs frais, commander des livres et s’abonner à des
 journaux ou à des revues.
+1
+
 Art. 35
 
 Appareils
@@ -547,18 +548,16 @@ Détention en matière de droit des étrangers – R
 Art. 53
 Contrôle lors de transferts
 Les transferts dans un autre établissement sont soumis au contrôle du
-président de la Ire Cour administrative du Tribunal administratif.
+président de la Cour du Tribunal cantonal en charge du droit des étrangers.
 IV. Dispositions finales
 Art. 54
 Modifications
-règlement du 4 juillet 1995 des prisons de district (RPD) (RSF
+1 Le règlement du 4 juillet 1995 des prisons de district (RPD) (RSF
 341.2.11) est modifié comme il suit :
 ...
 2 Le règlement du 6 juillet 1993 de la Prison centrale (RSF 341.2.21) est
 modifié comme il suit :
 ...
-1 Le
-
 Art. 55
 Entrée en vigueur et publication
 1 Le présent règlement entre en vigueur le 1er mai 1997.
