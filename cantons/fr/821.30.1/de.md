@@ -1,196 +1,249 @@
 ---
 jurisdiction: "FR"
 number: "821.30.1"
-title: "Ausführungsgesetz zum Bundesgesetz über Lebensmittel und Gebrauchsgegenstände"
+title: "Gesetz über die Lebensmittelsicherheit"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/28714/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/28717/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6082"
 format: "pdf"
 ---
 
 821.30.1
-Ausführungsgesetz
-vom 9. Mai 1995
+Gesetz
+vom 13. Juni 2007
 
-zum Bundesgesetz über Lebensmittel und
-Gebrauchsgegenstände
+über die Lebensmittelsicherheit 1)
+1) Für
 
-Der Grosse Rat des Kanton Freiburg
+das Inkrafttreten einiger Bestimmungen dieses Gesetzes: siehe
+Anmerkung zu Art. 14.
+
+Der Grosse Rat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 9. Oktober 1992 über Lebensmittel und
-Gebrauchsgegenstände (Lebensmittelgesetz, LMG);
-nach Einsicht in die Botschaft des Staatsrats vom 14. März 1995;
+Gebrauchsgegenstände (LMG) und seine Ausführungsverordnungen;
+gestützt auf das Bundesgesetz vom 29. April 1998 über die Landwirtschaft
+und seine Ausführungsverordnungen;
+nach Einsicht in die Botschaft des Staatsrats vom 22. August 2006;
 auf Antrag dieser Behörde,
 
 beschliesst:
+1. KAPITEL
+Allgemeine Bestimmungen
 Art. 1
 Gegenstand
-1 Dieses Gesetz regelt die Organisation der Kontrolle der Lebensmittel und
-Gebrauchsgegenstände (die Lebensmittel).
-2 Die Vorschriften für das Trinkwasser sind Gegenstand einer eigenen
-Gesetzgebung.
+1 Dieses Gesetz legt die Verfahren und Regeln für die Organisation der
+Lebensmittelkontrolle fest; damit soll die Sicherheit der Lebensmittel von
+der Primärproduktion bis zur Vermarktung sichergestellt werden.
+2 Es umfasst Bestimmungen zum Vollzug der Bundesgesetzgebung über
+Lebensmittel und Gebrauchsgegenstände und jener Artikel der
+Bundesgesetzgebung über die Landwirtschaft, die sich auf die staatlichen
+Lebensmittelkontrollen beziehen.
 Art. 2
-Staatsrat
-1 Der Staatsrat übt die Oberaufsicht über die Kontrolle der Lebensmittel
-aus.
-2 Er ernennt einen Kantonschemiker, der der für die Lebensmittelkontrolle
-zuständigen Direktion unterstellt ist, und einen Kantonstierarzt, der der für
-das Veterinärwesen zuständigen Direktion 1) unterstellt ist; er stellt ihnen
-geeignete Laboratorien für die vom Bundesrat empfohlenen
-Untersuchungen sowie die für den Vollzug des Bundesgesetzes vom
-9. Oktober 1992 über Lebensmittel und Gebrauchsgegenstände (LMG)
-nötige Anzahl Lebensmittelinspektoren und -kontrolleure sowie
-Fleischinspektoren zur Verfügung.
-3 Er kann mit den Behörden anderer Kantone Vereinbarungen über den
-gemeinsamen Betrieb von Untersuchungslaboratorien abschliessen.
+Zweck
+1 Um seinen Zweck zu erreichen, stützt sich dieses Gesetz auf die beiden
+Grundsätze des LMG; diese bestehen in der Selbstkontrolle aller, die
 
 1
 
-Lebensmittel und Gebrauchsgegenstände – G
+Lebensmittelsicherheit – G
 
 821.30.1
 
-4 Er setzt den Tarif der Gebühren für die Kontrolle der Lebensmittel im
-
-Rahmen des vom Bundesrat bestimmten Tarifrahmens fest.
-5 Er gewährleistet die Zusammenarbeit zwischen dem Kantonschemiker
-und dem Milchwirtschaftlichen Kontroll- und Beratungsdienst.
-1) Heute: Direktion für Gesundheit und Soziales und Direktion der Institutionen
-
-und der Land- und Forstwirtschaft.
-
+Lebensmittel herstellen, behandeln, abgeben, einführen oder ausführen,
+und den staatlichen Kontrollen nach den Vorschriften des Bundesrechts.
+2 Das Gesetz gilt für die landwirtschaftliche Produktion, soweit diese zur
+Herstellung von Lebensmitteln bestimmt ist.
 Art. 3
-Kantonschemiker
-1 Der Kantonschemiker leitet die Kontrolle der Lebensmittel, unter
-Vorbehalt der Kompetenzen des Kantonstierarztes nach Artikel 4.
-2 Er versieht insbesondere folgenden Aufgaben:
-a) Er leitet das Kantonale Laboratorium und koordiniert die Tätigkeit der
-Lebensmittelinspektoren und Lebensmittelkontrolleure.
-b) Er tritt die in den Artikels 28–31 LMG vorgeschriebenen Massnahmen.
-c) Er sorgt für die Ausbildung der Lebensmittelinspektoren und
--kontrolleure und organisiert die Prüfungen zum Erwerb von
-Bescheinigungen und Fähigkeitsausweisen.
-d) Er informiert die Öffentlichkeit und empfiehlt der Bevölkerung, wie sie
-sich verhalten soll, wenn die Gesundheit einer unbestimmten Zahl von
-Konsumenten gefährdet ist.
+Staatsrat
+1 Der Staatrat übt die Oberaufsicht im Bereich der Lebensmittelsicherheit
+aus.
+2 Er hat namentlich folgende Aufgaben:
+a) Er stellt die Koordination der Tätigkeit der verschiedenen zuständigen
+Stellen sicher.
+b) Er setzt innerhalb des bundesrechtlich vorgeschriebenen Tarifrahmens
+die Tarife für die Kosten fest, die den betroffenen Personen,
+Gemeinden oder Betrieben belastet werden.
+c) Er bezeichnet die Präsidentin oder den Präsidenten der Kommission für
+Lebensmittelsicherheit (Art. 5).
+d) Er schliesst für die Kontrolle besonderer Eigenschaften von
+Lebensmitteln Vereinbarungen mit Dritten ab.
+e) Er
+erlässt
+die
+Anwendungsbestimmungen
+in
+einem
+Ausführungsreglement.
 Art. 4
-Kantonstierarzt
-1 Der Kantonstierarzt leitet die Kontrolle der Haltung, des Transports und
-der Schlachtung der Tiere sowie der Zerlegung, Bearbeitung und
-Weiterverarbeitung des Fleisches ausserhalb der Verkaufsstellen.
-2 Er versieht, auf seinem Gebiet, insbesondere die Aufgaben nach Artikel 3
-Abs. 2.
-3 Er genehmigt die Bau- oder Umbaupläne für kleine Schlachtanlagen und
-erteilt die Bewilligung zum Betrieb von Schlachtanlagen.
-4
-Die Genehmigung nach Absatz 3 erfolgt im Rahmen des
-Baubewilligungsverfahrens gemäss dem Raumplanungs- und Baugesetz
-vom 9. Mai 1983.
-Art. 5
-Inspektoren
-1 Die Lebensmittelinspektoren und die Fleischinspektoren führen die
-Kontrollaufgaben aus, die ihnen vom Kantonschemiker bzw. vom
-Kantonstierarzt anvertraut werden.
 
+Direktion
+
+1 Die mit der Beratung und der Lebensmittelkontrolle betraute Direktion 1)
+
+übt die Aufgaben aus, für die keine andere Behörde oder
+Verwaltungseinheit zuständig ist.
+2 Sie sorgt insbesondere für die Einhaltung der beschlossenen jährlichen
+Kontrollprogramme und kann zu diesem Zweck die nötigen Weisungen
+erteilen. Die Kontrollprogramme werden von der in Artikel 6
+vorgesehenen Dienststelle erarbeitet.
+3 Sie regelt die Arbeitsweise dieser Dienststelle.
+1) Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
+
+Art. 5
+Kommission für Lebensmittelsicherheit
+1 Es wird eine Kommission für Lebensmittelsicherheit eingesetzt. Dieser
+gehören an:
+a) Mitglieder des Staatsrats, die den für die Lebensmittel, die
+Landwirtschaft, das Veterinärwesen und die Gesundheit zuständigen
+Direktionen vorstehen;
 2
 
-Lebensmittel und Gebrauchsgegenstände – G
+Lebensmittelsicherheit – G
 
 821.30.1
 
-2
-
-Sie treffen die von den Artikeln 28–30 LMG vorgeschriebenen
-Massnahmen und teilen ihre Entscheide unverzüglich dem
-Kantonschemiker bzw. dem Kantonstierarzt mit.
+b) Personen, die die folgenden Funktionen ausüben: Kantonsärztin oder
+Kantonsarzt,
+Kantonsapothekerin
+oder
+Kantonsapotheker,
+Kantonschemikerin oder Kantonschemiker, Kantonstierärztin oder
+Kantonstierarzt, Vorsteherin oder Vorsteher des Amts für
+Landwirtschaft und Direktorin oder Direktor des Landwirtschaftlichen
+Instituts des Kantons Freiburg.
+2 Die Kommission hat hauptsächlich zur Aufgabe, die verschiedenen
+staatlichen Instanzen, die mit der Kontrolle der Lebensmittelsicherheit und
+-produktion beauftragt sind, zu koordinieren und dafür zu sorgen, dass
+besondere, die jeweiligen Gebiete berührende Aspekte berücksichtigt
+werden.
 Art. 6
-Gemeinden
-1 Die Gemeinden ernennen auf Antrag des Kantonstierarztes so viele
-Fleischkontrolleure, als sie zum Vollzug des LMG auf ihrem Gebiet
-brauchen. Wenn nötig, arbeiten sie gemäss der Gesetzgebung über die
-Gemeinden zusammen.
-2 Die Zahl der Kontrolleure nach Absatz 1 wird so festgesetzt, dass eine
-regelmässige und gründliche Kontrolle der kontrollpflichtigen
-Unternehmen gewährleistet ist.
-3 Die Gemeinden können einen amtlichen Pilzkontrolleur ernennen.
-4 Sie erstellen und aktualisieren das Verzeichnis der kontrollpflichtigen
-Unternehmen und Betriebe auf Gemeindegebiet und übermitteln es dem
-Kantonschemiker und dem Kantonstierarzt.
-Art. 7
-Fleischkontrolleure
-1 Die Fleischkontrolleure sind in wissenschaftlichen und technischen
-Belangen dem Kantonstierarzt unterstellt.
-2 Sie treffen die von den Artikeln 28–30 LMG vorgeschriebenen
-Massnahmen und teilen ihre Entscheide unverzüglich dem Kantonstierarzt
-mit.
-Art. 8
-Strafverfolgung
-In der Ausübung ihrer Aufgaben haben die Vollzugsorgane für ihre
-Lebensmittelkontrolle die Eigenschaft von Beamten der Gerichtspolizei.
-Art. 9
-Einspracheverfahren
-1 Gegen Verfügungen über Massnahmen aufgrund der Artikel 28–30 LMG
-kann bei der verfügenden Behörde innert fünf Tagen nach der Mitteilung
-Einsprache erhoben werden.
-2 Die Einsprache hat schriftlich zu erfolgen und muss eine kurze
-Begründung und das Begehren des Einsprechers enthalten.
-Art. 10
-Beschwerdeverfahren
+Dienststelle
+Es wird eine Verwaltungseinheit geschaffen, die mit sämtlichen
+Tätigkeiten der staatlichen Lebensmittelkontrolle beauftragt ist (die
+Dienststelle).
+2 Die Dienststelle koordiniert ihre Tätigkeiten mit der Beratung.
+3 Die Dienststelle wird der für die Lebensmittelkontrolle zuständigen
+Direktion unterstellt.
+4 Sie ist insbesondere befugt, die Massnahmen nach den Artikeln 28–31
+LMG und weitere Massnahmen nach der Bundesgesetzgebung zu ergreifen
+sowie Notpläne für das Krisenmanagement zu erstellen.
+5 Der Staatsrat kann sie mit weiteren Aufgaben betrauen.
 1
-Gegen Einspracheentscheide und andere Verfügungen des
-Kantonschemikers, der Lebensmittelinspektoren und -kontrolleure kann
-bei der für die Lebensmittelkontrolle zuständigen Direktion 1), gegen
+
+Art. 7
+
+Kantonschemikerin oder Kantonschemiker und
+Kantonstierärztin oder Kantonstierarzt
+1 Die Personen, die die Funktionen des Kantonschemikers und des
+Kantonstierarztes ausüben, werden in die Dienststelle integriert. Sie führen
+die Aufgaben aus, die sie auf Grund der Bundesgesetzgebung auf ihrem
+jeweiligen
+Gebiet
+haben.
+Die
+Zuständigkeiten
+werden
+im
+Ausführungsreglement abgegrenzt.
+2 Sie nehmen vor allem die folgenden Aufgaben wahr:
+a) Überwachung und Kontrolle der Lebensmittel;
+b) Ausbildung der Lebensmittelinspektorinnen und -inspektoren und der
+Lebensmittelkontrolleurinnen und -kontrolleure;
+c) Erarbeitung der Kontrollprogramme.
+
 3
 
-Lebensmittel und Gebrauchsgegenstände – G
+Lebensmittelsicherheit – G
 
 821.30.1
 
-diejenigen des Kantonstierarztes, der Fleischinspektoren und -kontrolleure
-bei der für das Veterinärwesen zuständigen Direktion 2) Beschwerde
-erhoben werden.
-2 Unter Vorbehalt des Bestimmungen des LMG, insbesondere über die
-Beschwerdefristen, wird das Gesetz über die Verwaltungsrechtspflege
-angewendet.
-1)
+3 Die Kantonstierärztin oder der Kantonstierarzt ist die kantonale Behörde
 
-Heute: Direktion für Gesundheit und Soziales.
+für die Genehmigung der Pläne von Schlachtanlagen und die Bewilligung
+ihres Betriebs.
+4 Die Kantonschemikerin oder der Kantonschemiker begutachtet die Pläne
+für den Bau oder Umbau von Trinkwasserversorgungsnetzen.
+5 Die Genehmigung und das Gutachten nach den Absätzen 3 und 4 werden
+im Rahmen der Verfahren gemäss dem Raumplanungs- und Baugesetz
+erteilt.
+Art. 8
 
-2) Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
+Laboratorien
+
+1 Der Staatsrat setzt eine Struktur von Laboratorien ein, die geeignet sind,
+
+die für die Kontrolle der Lebensmittelsicherheit oder für andere Aufgaben
+von öffentlichem Interesse nötigen Analysen durchzuführen.
+2 Er kann in Form einer Vereinbarung Dritte mit Analyseaufgaben
+betrauen.
+3 Er entscheidet über die administrative Zuweisung dieser Struktur.
+Art. 9
+Pilzkontrolle
+Die Gemeinden können eine amtliche Pilzkontrolleurin oder einen
+amtlichen Pilzkontrolleur unter Aufsicht der Dienststelle anstellen.
+2 Der Kanton koordiniert die Kurse für die Kontrolleurinnen und
+Kontrolleure und beteiligt sich an den Kosten der Ausbildung und der
+Weiterbildung.
+1
+
+2. KAPITEL
+Strafbestimmungen, Rechtsmittel und Schlussbestimmungen
+Art. 10
+
+Strafrechtliche Verfolgung
+
+1 Beim Vollzug ihrer Aufgaben gelten die Organe für die Ausübung der
+
+Lebensmittelkontrolle als Beamte der Gerichtspolizei.
+Die Verfolgung und Verurteilung der Widerhandlungen
+Bundesrecht erfolgen gemäss der Strafprozessordnung.
+
+2
 
 Art. 11
-Aufhebung
-Aufgehoben werden:
-a) der Beschluss vom 10. April 1964 betreffend die Organisation der
-Kontrolle der Apotheken, Drogerien, Verkaufsläden, Räume und
-Materiellen, die der Aufsicht des Staatsrates unterstellt sind (SGF
-821.0.12);
-b) Der Ausführungsbeschluss vom 15. Januar 1965 zu den
-Bundesgesetzen und eidgenössischen Verordnungen über den Verkehr
-mit Lebensmitteln (SGF 821.30.11);
-c) der Beschluss vom 12. Mai 1969 über die Anwendung in der
-Landwirtschaft
-und
-in
-der
-Nahrungsmittelindustrie
-von
-Schädlingsbekämpfungsmitteln
-mit
-chlorierten
-persistenten
-Kohlenwasserstoffen (SGF 821.30.41);
-d) der Beschluss vom 11. März 1960 betreffend Ausführung der
-Eidgenössischen Fleischschauverordnung vom 11. Oktober 1957
-(SGF 821.31.11);
-e) der Beschluss vom 29. Dezember 1967 betreffend die
-Regionalschlachthäuser (SGF 821.31.21);
-f) der Beschluss vom 6. Juli 1971 betreffend den Pilzhandel
-(SGF 821.33.11).
-Art. 12
-Inkrafttreten
-1 Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt.
-2 Er bestimmt den Zeitpunkt des Inkrafttretens. 1)
-1) Datum des Inkrafttretens: 1. Januar 1996 (StRB 4.5.1995).
+
+nach
+
+Einsprache
+
+1 Verfügungen über Massnahmen, die auf Grund der Artikel 28–30 LMG
+
+ergriffen werden, können innert fünf Tagen seit ihrer Mitteilung mit
+Einsprache bei der Verfügungsbehörde angefochten werden.
 
 4
+
+Lebensmittelsicherheit – G
+
+821.30.1
+
+2 Die Einsprache ist schriftlich; sie wird kurz begründet und enthält die
+
+Begehren des Einsprechers.
+
+Art. 12
+Beschwerde
+Die Einspracheentscheide und übrigen Entscheide unterliegen der
+Beschwerde nach dem Gesetz über die Verwaltungsrechtspflege. Die
+Bestimmungen des LMG sind vorbehalten, namentlich diejenigen über die
+Beschwerdefristen.
+Art. 13
+Aufhebung bisherigen Rechts
+Das Ausführungsgesetz vom 9. Mai 1995 zum Bundesgesetz über
+Lebensmittel und Gebrauchsgegenstände (SGF 821.30.1) wird aufgehoben.
+Art. 14
+
+Inkrafttreten und Referendum
+
+1 Der Staatsrat setzt das Inkrafttreten dieses Gesetzes fest. 1)
+2 Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht nicht
+
+dem Finanzreferendum.
+
+1) Datum des Inkrafttretens: 1. Januar 2008. Die Artikel 4 Abs. 2, 2. Satz, 6, 7
+
+Abs. 1,1. Satz, und Abs. 3 sowie 9 Abs. 1 treten jedoch am 1.7.2008 in Kraft
+(StRB 6.11.2007).
+
+5
