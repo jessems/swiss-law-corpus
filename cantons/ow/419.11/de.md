@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "419.11"
 title: "Verordnung über Ausbildungsbeiträge"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/69258/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/69260/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13546"
 format: "pdf"
 ---
@@ -75,7 +75,7 @@ Dauer der Beitragsleistung
 Ausbildungsbeiträge werden in der Regel bis zum Zeitpunkt ausgerichtet,
 da die Ausbildung ordentlicherweise abgeschlossen werden kann.
 
-Stipendienverordnung
+Verordnung über Ausbildungsbeiträge (Stipendienverordnung)
 
 419.11
 
@@ -139,8 +139,14 @@ Beitragsberechtigung
 1
 
 Beitragsberechtigt sind:
-a. Schweizer Bürger und Ausländer mit kantonaler Niederlassungsbewilligung;
-b. von der Schweiz anerkannte Flüchtlinge und Staatenlose.
+a. Schweizer Bürger und Ausländer mit kantonaler Niederlassungsbewilligung,
+b. von der Schweiz anerkannte Flüchtlinge und Staatenlose,
+c. Bürger von Mitgliedstaaten der Europäischen Gemeinschaft, soweit sie
+gemäss dem Abkommen vom 21. Juni 1999 zwischen der
+Schweizerischen Eidgenossenschaft einerseits und der Europäischen
+Gemeinschaft anderseits über die Freizügigkeit in der Frage der
+Stipendien und Studiendarlehen den Schweizer Bürgern gleichgestellt
+sind.5
 2
 
 Voraussetzung für die Beitragsgewährung ist ein stipendienrechtlicher
@@ -149,27 +155,42 @@ Wohnsitz im Kanton.
 
 Über Ausnahmen entscheidet das zuständige Departement.
 
+Art. 6a6
+
+Eignung der gesuchstellenden Person
+
+1
+
+Bei der Ausrichtung von Stipendien ist zu prüfen, ob die gesuchstellende
+Person für die Ausbildung geeignet ist.
+2
+
+Geeignet für die Ausbildung ist, wer die AufnahmePromotionsbestimmungen der Ausbildungsstätte erfüllt.
+
+und
+
+die
+
+Verordnung über Ausbildungsbeiträge (Stipendienverordnung)
+
 Art. 7
+
+419.11
 
 Stipendienrechtlicher Wohnsitz
 
 1
 
 Der stipendienrechtliche Wohnsitz eines Bewerbers befindet sich am
-zivilrechtlichen Wohnsitz5 seiner Eltern, des Inhabers der elterlichen Sorge
+zivilrechtlichen Wohnsitz7 seiner Eltern, des Inhabers der elterlichen Sorge
 oder am Sitz der zuständigen Vormundschaftsbehörde. Mündige Obwaldner
-Bewerber, die keine Eltern mehr haben, begründen den stipendienrechtlichen Wohnsitz am zivilrechtlichen Wohnsitz.6
+Bewerber, die keine Eltern mehr haben, begründen den stipendienrechtlichen Wohnsitz am zivilrechtlichen Wohnsitz.8
 2
 
 Obwaldner Bürger, deren Eltern nicht in der Schweiz wohnen oder die
 elternlos im Ausland wohnen (Auslandschweizer), haben bei einer
 Ausbildung in der Schweiz stipendienrechtlichen Wohnsitz im Kanton
 Obwalden. Sind sie Bürger mehrerer Kantone, so sind sie im Kanton
-
-Stipendienverordnung
-
-419.11
-
 Obwalden stipendienberechtigt, sofern sie das obwaldnerische Bürgerrecht
 zuletzt erworben haben.
 3
@@ -182,11 +203,11 @@ einer Erstausbildung wird eine mindestens vierjährige vollzeitliche
 Berufstätigkeit gleichgestellt. Als Berufstätigkeit gilt auch die Führung eines
 Familienhaushaltes.
 4
-
 Für mündige, von der Schweiz anerkannte Flüchtlinge und Staatenlose,
 deren Eltern im Ausland Wohnsitz haben, ist der zivilrechtliche auch der
 stipendienrechtliche Wohnsitz.
 5
+
 Der einmal erworbene stipendienrechtliche Wohnsitz bleibt bestehen, bis
 ein neuer begründet wird.
 6
@@ -195,7 +216,7 @@ Der stipendienrechtliche Wohnsitz gilt auch für die Ausrichtung von
 Darlehen.
 7
 
-...7
+...9
 
 Art. 8
 
@@ -213,9 +234,9 @@ b. die Ausbildungs- und notwendigen Lebenshaltungskosten.
 Bei der Beurteilung der finanziellen Verhältnisse wird auf das steuerbare
 satzbestimmende Einkommen und Vermögen abgestellt.
 3
-
 Die Ausbildungsbeiträge sind für alle Ausbildungsrichtungen nach den
 gleichen Berechnungsgrundsätzen zu ermitteln.
+
 Art. 9
 
 Zumutbare Eigenleistung sowie Sonderfälle
@@ -227,14 +248,19 @@ die gesetzlich verpflichtet sind, die Ausbildungskosten zu tragen oder sich
 daran zu beteiligen, wird eine den Verhältnissen entsprechende
 Eigenleistung zugemutet.
 2
+
 Die finanzielle Leistungsfähigkeit der Eltern ist mitzuberücksichtigen,
 solange die Eltern gesetzlich unterhaltspflichtig sind. Bei Weiterbildungen
 und Zweitausbildungen ist die finanzielle Leistungsfähigkeit der Eltern bis
-zum erfüllten 25. Altersjahr des Bewerbers mitzuberücksichtigen.8
+zum erfüllten 25. Altersjahr des Bewerbers mitzuberücksichtigen.10
 3
-
 Befinden sich beide Ehegatten in Ausbildung, so wird die Beitragsberechtigung für jeden Gatten getrennt festgesetzt.
+
+Verordnung über Ausbildungsbeiträge (Stipendienverordnung)
+
 Art. 10
+
+419.11
 
 Auskunfts- und Mitteilungspflicht
 
@@ -244,7 +270,6 @@ Die Gesuchsteller haben alle erforderlichen Auskünfte zu erteilen oder die
 zuständigen Behörden und Amtsstellen zur Auskunftserteilung zu
 ermächtigen.
 2
-
 Die Empfänger von Ausbildungsbeiträgen sind verpflichtet, der zuständigen
 Amtsstelle den Unterbruch, den Abbruch sowie den Wechsel der Ausbildung
 mitzuteilen.
@@ -256,11 +281,6 @@ Ausbildung geben.
 
 Darlehensnehmer müssen zudem den ordentlichen Abschluss der
 Ausbildung mitteilen.
-
-Stipendienverordnung
-
-419.11
-
 5
 
 Darlehensnehmer haben ferner allfällige Adressänderungen der
@@ -272,33 +292,34 @@ Art. 11
 Kürzung, Verweigerung und Rückerstattung
 
 1
-
 Die zugesicherten Ausbildungsbeiträge können jederzeit gekürzt oder
 verweigert werden, wenn sich die Verhältnisse des Bewerbers ändern oder
 wenn dieser zu ernsthaften Klagen Anlass gibt.
 2
+
 Bei missbräuchlicher Verwendung der Ausbildungsbeiträge oder bei
 Verletzung der Mitteilungspflicht ist der Bewerber verpflichtet, diese ganz
 oder teilweise zurückzuerstatten.
-
 Art. 12
 
 Freiwillige Rückzahlung
 
-Freiwillige Rückzahlungen von Stipendien werden dem Kanton gutgeschrieben.9
+Freiwillige Rückzahlungen von Stipendien werden dem Kanton gutgeschrieben.11
 Art. 13
 
 Finanzierung
 
 1
+
 Die Stipendien und die Studiendarlehen werden alljährlich im Rahmen des
 vom Kantonsrat im Voranschlag festgesetzten Kredites ausgerichtet.
 2
+
 Der nach Abzug des Bundesbeitrages verbleibende Betrag eines
-Stipendiums wird vom Kanton getragen.10
+Stipendiums wird vom Kanton getragen.12
 3
 
-...11
+...13
 
 II. Organe
 Art. 14
@@ -306,18 +327,21 @@ Art. 14
 Zuständiges Departement
 
 1
-
 Dem zuständigen Departement obliegt die unmittelbare Aufsicht über den
 Vollzug der Vorschriften über die Ausbildungsbeiträge. Es entscheidet über
 die Anerkennung von beitragsberechtigten Ausbildungsstätten.
 2
+
 Die zuständige Amtsstelle verfügt im Rahmen dieser Verordnung und der
 Ausführungsbestimmungen über die Ausrichtung der Ausbildungsbeiträge im
 Einzelfall.
+Art. 1514
 
-Art. 1512
+Verordnung über Ausbildungsbeiträge (Stipendienverordnung)
 
 Art. 16
+
+419.11
 
 Rechts- und Amtshilfe
 
@@ -327,7 +351,6 @@ Die Amtsstellen des Kantons und der Gemeinden sind gegenüber den mit
 dem Vollzug dieser Verordnung betrauten Behörden und Amtsstellen zur
 Rechts- und Amtshilfe verpflichtet.
 2
-
 Alle in Anwendung dieser Vorschrift gemeldeten oder festgestellten
 Tatsachen sind geheimzuhalten.
 
@@ -339,12 +362,8 @@ Zuweisung
 Das zuständige Departement weist die dem Kanton zustehenden Freiplätze
 zu, insbesondere jene im Borromäischen Kollegium in Mailand.
 
-Stipendienverordnung
-
-419.11
-
 IV. Schlussbestimmungen
-Art. 1813
+Art. 1815
 
 Art. 19
 
@@ -359,30 +378,47 @@ Art. 20
 Übergangsbestimmung
 
 1
+
 Für Ausbildungsbeiträge, die vor dem Inkrafttreten dieser Verordnung
 zugesprochen worden sind, gilt weiterhin das bisherige Recht.
 2
+
 Gesuche, die vor dem 28. Februar 2005 eingereicht werden, werden nach
 der damals geltenden Regelung entschieden. Der Gesuchsteller muss sich
-zum Zeitpunkt der Gesuchseinreichung in Ausbildung befinden.14
-
+zum Zeitpunkt der Gesuchseinreichung in Ausbildung befinden.16
 Art. 21
 
 Aufhebung bisherigen Rechts
 
 Die dieser Verordnung widersprechenden Bestimmungen werden
 aufgehoben, insbesondere die Verordnung über Ausbildungsbeiträge vom
-3. Februar 197215.
+3. Februar 197217.
 Art. 22
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.16
+Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.18
 
 1
 
 2
 3
+
+LB XXII, 53; geändert durch Nachtrag vom 18. Dezember 1997, in Kraft seit 1. Januar
+1998 (LB XXIV, 449), das Gesetz über die Aufgabenteilung zwischen Kanton und
+Gemeinden (Finanzpaket) vom 20. September 2001, in Kraft seit 1. Januar 2002
+(ABl 2001, Anhang: Abstimmungsvorlage vom 2. Dezember 2001, S. 48), das Gesetz
+über das Entlastungsprogramm (GAP) für den Staatshaushalt vom 2. Dezember 2004,
+in Kraft seit 1. Januar 2005 (ABl 2004, 1486), das Gesetz über die Bereinigung der
+amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit
+1. August 2007 (ABl 2007, 420), und das Gesetz über die Umsetzung der
+Neuverteilung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und
+Kantonen (NFA) vom 29. Juni 2007, in Kraft seit 1. Januar 2008 (ABl 2007, 1114)
+GDB 101
+LB XVI, 121 (heute Art. 47 Bildungsgesetz, GDB 410.1)
+
+Verordnung über Ausbildungsbeiträge (Stipendienverordnung)
+
 4
 5
 6
@@ -396,19 +432,15 @@ Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.16
 14
 15
 16
+17
+18
 
-LB XXII, 53; geändert durch Nachtrag vom 18. Dezember 1997, in Kraft seit 1. Januar
-1998 (LB XXIV, 449), das Gesetz über die Aufgabenteilung zwischen Kanton und
-Gemeinden (Finanzpaket) vom 20. September 2001, in Kraft seit 1. Januar 2002
-(ABl 2001, Anhang: Abstimmungsvorlage vom 2. Dezember 2001, S. 48), das Gesetz
-über das Entlastungsprogramm (GAP) für den Staatshaushalt vom 2. Dezember 2004,
-in Kraft seit 1. Januar 2005 (ABl 2004, 1486), und das Gesetz über die Bereinigung der
-amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit
-1. August 2007 (ABl 2007, 420)
-GDB 101
-LB XVI, 121 (heute Art. 47 Bildungsgesetz, GDB 410.1)
+419.11
+
 Fassung gemäss Gesetz über das Entlastungsprogramm (GAP) für den Staatshaushalt
 (Ziff. II. 6.a)
+Eingefügt durch das Gesetz über die Umsetzung der NFA (Ziff. IV. 2.a.)
+Eingefügt durch das Gesetz über die Umsetzung der NFA (Ziff. IV. 2.b.)
 Art. 23 ff. ZGB (SR 210)
 Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 20.)
 Aufgehoben durch Art. 22 Bst. a des Gesetzes über die Aufgabenteilung zwischen
