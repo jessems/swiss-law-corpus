@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "230.31"
 title: "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "2007-05-11"
-source: "https://www.lexfind.ch/tolv/82624/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/82625/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16754"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Interkantonale Vereinbarung über die Anerkennung von
 Ausbildungsabschlüssen
 (Diplomanerkennungsvereinbarung)
-vom 18. Februar 1993 / 16. Juni 2005 1
+vom 18. Februar 1993 1
 
 Zweck
 Art. 1.
@@ -28,7 +28,7 @@ Anerkennung ausländischer Ausbildungsabschlüsse.3
 Berufsausübung. Sie hilft mit, die Qualität der Ausbildungen für die gesamte
 Schweiz sicherzustellen.
 4 Sie bildet die Grundlage für Vereinbarungen zwischen Bund und Kantonen
-nach Art. 16 Abs. 2 des Fachhochschulgesetzes des Bundes.4
+gemäss Art. 16 Abs. 2 des Fachhochschulgesetzes des Bundes.4
 Geltungsbereich
 Art. 2.
 1 Die Vereinbarung gilt für alle Ausbildungen und Berufe, deren Regelung in
@@ -46,15 +46,13 @@ d) Festlegung der Grundsätze für das Angebot an Diplomstudiengängen im
 Fachhochschulbereich und
 e) Mitsprache und Mitwirkung der Kantone in internationalen
 Angelegenheiten.
-3 Die Zuständigkeit für den Abschluss von Vereinbarungen nach Art. 1 Abs. 4
-liegt bei der Plenarversammlung der Erziehungsdirektorenkonferenz (EDK).
-Im Bereich der Gesundheitsberufe ist die Gesundheitsdirektorenkonferenz
-(GDK) in die Verhandlungen zum Abschluss einer Vereinbarung
-einzubeziehen.
+3 Die Zuständigkeit für den Abschluss von Vereinbarungen gemäss Art. 1
+Abs. 4 liegt bei der Plenarversammlung der EDK. Im Bereich der
+Gesundheitsberufe ist die GDK in die Verhandlungen zum Abschluss einer
+Vereinbarung einzubeziehen.
 Anerkennungsbehörde
 Art. 4.
-1
-Anerkennungsbehörde ist die EDK. Die GDK anerkennt
+1 Anerkennungsbehörde ist die EDK. Die GDK anerkennt
 Ausbildungsabschlüsse in ihrem Zuständigkeitsbereich, sofern nicht der Bund
 zuständig ist.6
 2
@@ -62,20 +60,18 @@ Jeder Kanton, der der Vereinbarung beitritt, hat eine Stimme. Die übrigen
 Kantone haben beratende Stimme.
 Vollzug der Vereinbarung
 Art. 5.
-1 Die Erziehungsdirektorenkonferenz vollzieht die Vereinbarung.
-2
-Sie arbeitet dabei zusammen mit dem Bund und mit der Schweizerischen
+1 Die EDK vollzieht die Vereinbarung.
+2 Sie arbeitet dabei zusammen mit dem Bund und mit der Schweizerischen
 Universitätskonferenz in allen Fragen der universitären
 Ausbildungsabschlüsse.7
-3
-Die Gesundheitsdirektorenkonferenz vollzieht die Vereinbarung in ihrem
-Zuständigkeitsbereich. Sie kann den Vollzug an Dritte übertragen; in jedem
-Fall obliegt ihr die Oberaufsicht.8
+3 Die GDK vollzieht die Vereinbarung in ihrem Zuständigkeitsbereich. Sie
+kann den Vollzug an Dritte übertragen; in jedem Fall obliegt ihr die
+Oberaufsicht.8
 Anerkennungsreglemente
 Art. 6.
 1 Anerkennungsreglemente legen für einzelne Ausbildungsabschlüsse oder
-
 für Gruppen verwandter Ausbildungsabschlüsse insbesondere fest:
+
 a) die Voraussetzungen der Anerkennung (Art. 7),
 b) das Anerkennungsverfahren und
 c) die Voraussetzungen für die Anerkennung ausländischer
@@ -90,15 +86,15 @@ zuständigen Anerkennungsbehörde.
 
 Anerkennungsvoraussetzungen
 Art. 7.
-1 Die Anerkennungsvoraussetzungen nennen die minimalen Anforderungen,
+1
+Die Anerkennungsvoraussetzungen nennen die minimalen Anforderungen,
 denen ein Ausbildungsabschluss genügen muss. Schweizerische Ausbildungsund Berufsstandards sowie allenfalls internationale Anforderungen sind dabei
 in angemessener Weise zu berücksichtigen.
 2
 Die folgenden Anforderungen sind zwingend festzuhalten:
 a) die mit dem Abschluss ausgewiesene Qualifikation und
 b) das Prüfungsverfahren für diese Qualifikation.
-3
-Weitere Anforderungen können festgehalten werden, wie:
+3 Weitere Anforderungen können festgehalten werden, wie:
 a) die Dauer der Ausbildung,
 b) die Zulassungsvoraussetzungen zur Ausbildung,
 c) die Lehrgegenstände und
@@ -125,8 +121,8 @@ Anerkennungsreglement dies ausdrücklich vorsieht.
 Dokumentation, Publikation
 Art. 9.
 1
-Die Erziehungsdirektorenkonferenz führt eine Dokumentation über die
-anerkannten Ausbildungsabschlüsse.
+Die EDK führt eine Dokumentation über die anerkannten
+Ausbildungsabschlüsse.
 2
 Die Vereinbarungskantone verpflichten sich, die Anerkennungsreglemente
 in den amtlichen Publikationsorganen zu veröffentlichen.
@@ -148,8 +144,8 @@ beim Bundesgericht mit Beschwerde angefochten werden.
 die Organisation der Rekurskommission in einem Reglement.
 Strafbestimmung
 Art. 11.
-
-1 Wer einen im Sinne von Art. 8 Abs. 4 geschützten Titel führt, ohne über
+1
+Wer einen im Sinne von Art. 8 Abs. 4 geschützten Titel führt, ohne über
 
 einen anerkannten Ausbildungsabschluss zu verfügen, oder wer einen Titel
 verwendet, der den Eindruck erweckt, er habe einen anerkannten
@@ -169,8 +165,7 @@ Anerkennung ausländischer Berufsdiplome können Entscheidgebühren in der
 Höhe von mindestens Fr. 100.- bis höchstens Fr. 2000.- erhoben werden. Die
 Entscheidgebühr bemisst sich nach dem Zeit- und Arbeitsaufwand für die
 Bearbeitung des Anerkennungsgesuchs.
-3
-Der Vorstand der jeweiligen Konferenz legt die einzelnen
+3 Der Vorstand der jeweiligen Konferenz legt die einzelnen
 Entscheidgebühren in einem Gebührenreglement fest.
 Liste über Lehrpersonen ohne Unterrichtsberechtigung 11
 Art. 12bis.
@@ -178,25 +173,24 @@ Art. 12bis.
 Die EDK führt eine Liste über Lehrpersonen, denen im Rahmen eines
 kantonalen Entscheides die Unterrichtsberechtigung oder die
 Berufsausübungsbewilligung entzogen wurde. Die Kantone sind verpflichtet,
-die Personendaten nach Abs. 2 dem Generalsekretariat der EDK nach
+die Personendaten gemäss Abs. 2 dem Generalsekretariat der EDK nach
 Rechtskraft des entsprechenden Entscheides mitzuteilen.
-2
-Die Liste enthält den Namen der Lehrperson, das Datum des Diploms oder
+2 Die Liste enthält den Namen der Lehrperson, das Datum des Diploms oder
 der Berufsausübungsbewilligung, das Datum der Entzugsverfügung, die
 Entzugsbehörde und die Dauer des Entzugs gegebenenfalls das Datum des
 Entzugs des Lehrdiploms. Kantonale und kommunale Behörden im
 Bildungsbereich erhalten auf schriftliche Anfrage hin Auskunft über eine
 allfällige Eintragung, wenn sie ein berechtigtes Interesse nachweisen und sich
 die Anfrage auf eine bestimmte Person bezieht.
-3 Den betroffenen Lehrpersonen wird vom Eintrag und von der Löschung des
+3
+Den betroffenen Lehrpersonen wird vom Eintrag und von der Löschung des
 Eintrags Kenntnis gegeben. Das Einsichtsrecht der betroffenen Lehrperson ist
 jederzeit gewährleistet.
-4
-Nach Ablauf der Entzugsdauer, bei Wiedererteilung der
+4 Nach Ablauf der Entzugsdauer, bei Wiedererteilung der
 Unterrichtsberechtigung oder nach Vollendung des 70. Altersjahrs wird der
 Eintrag gelöscht.
 5
-Betroffene Lehrpersonen können sich gegen den Listeneintrag innert 30
+Betroffene Lehrpersonen können sich gemäss den Listeneintrag innert 30
 Tagen seit Zustellung des Eintragungsbescheides bei der Rekurskommission
 nach Art. 10 Abs. 2 schriftlich und begründet beschweren.
 6
@@ -204,7 +198,8 @@ Im Übrigen finden die Grundsätze des Datenschutzrechtes des Kantons Bern
 sinngemäss Anwendung.
 Register über Gesundheitsfachpersonen 12
 Art. 12ter.
-1 Die GDK führt ein Register über die Inhaberinnen und Inhaber von in- und
+1
+Die GDK führt ein Register über die Inhaberinnen und Inhaber von in- und
 ausländischen Ausbildungsabschlüssen in den im Anhang zu dieser
 Vereinbarung aufgeführten Gesundheitsberufen. Sie kann diese Aufgabe an
 Dritte delegieren.
@@ -229,13 +224,14 @@ Die für die Diplomerteilung zuständigen und die in den Kantonen mit der
 Aufsicht über die Berufe des Gesundheitswesens betrauten Stellen sorgen für
 die unverzügliche Übermittlung der Daten.
 6 Bei Nachweis eines berechtigten Interesses werden auf schriftliche Anfrage
+Auskünfte über konkrete Einträge gemäss Abs. 4 Satz 1 und 2, insbesondere
 
-Auskünfte über konkrete Einträge nach Abs. 4 Satz 1 und 2, insbesondere an
-kantonale und ausländische Behörden, Krankenversicherer und Arbeitgeber
-erteilt. Auskünfte über Einträge betreffend aufsichtsrechtliche Massnahmen
-werden nur den für die Erteilung von Berufsausübungsbewillligungen
-zuständigen Behörden erteilt.
-7 Für die Erteilung von Auskünften an Private und ausserkantonale Stellen
+an kantonale und ausländische Behörden, Krankenversicherer und
+Arbeitgeber erteilt. Auskünfte über Einträge betreffend aufsichtsrechtliche
+Massnahmen werden nur den für die Erteilung von
+Berufsausübungsbewillligungen zuständigen Behörden erteilt.
+7
+Für die Erteilung von Auskünften an Private und ausserkantonale Stellen
 wird eine Kanzleigebühr erhoben.
 8
 Alle Eintragungen zu einer Person werden mit Vollendung des 70.
@@ -245,10 +241,10 @@ nach deren Anordnung, der Eintrag von Einschränkungen der Berufsausübung
 fünf Jahre nach deren Aufhebung im Register mit dem Vermerk «gelöscht»
 versehen. Beim Eintrag eines befristeten Berufsausübungsverbotes wird zehn
 Jahre nach dessen Aufhebung der Vermerk «gelöscht» angebracht.
-9 Das Einsichtsrecht der betroffenen Gesundheitsfachpersonen ist jederzeit
+9
+Das Einsichtsrecht der betroffenen Gesundheitsfachpersonen ist jederzeit
 gewährleistet.
-10
-Im Übrigen finden die Grundsätze des Datenschutzrechtes des Kantons
+10 Im Übrigen finden die Grundsätze des Datenschutzrechtes des Kantons
 Bern sinngemäss Anwendung.
 
 Beitritt / Kündigung
@@ -262,15 +258,10 @@ Die Vereinbarung kann je auf Ende eines Kalenderjahres, unter Beachtung
 einer Frist von drei Jahren, gekündigt werden.
 Inkrafttreten
 Art. 14.
-1 Der Vorstand der Erziehungsdirektorenkonferenz setzt die Vereinbarung in
+1
+Der Vorstand der Erziehungsdirektorenkonferenz setzt die Vereinbarung in
 Kraft, wenn ihr mindestens 17 Kantone beigetreten sind und wenn sie vom
 Bund genehmigt worden ist.
-Im Namen der Schweizerischen Konferenz der kantonalen
-Erziehungsdirektoren
-Der Präsident:
-Hans Ulrich Stöckling
-Der Generalsekretär:
-Hans Ambühl
 
 Anhang
 Anhang nach Art. 12ter Abs. 1
@@ -289,13 +280,13 @@ Technische Operationsfachfrauen und -fachmänner
 Rettungssanitäterinnen und Rettungssanitäter
 Hebammen
 Medizinische Laborantinnen und Laboranten
-
 Podologinnen und Podologen
 Medizinische Masseurinnen und Masseure
 Fachleute in medizinisch-technischer Radiologie
 Orthoptistinnen und Orthoptisten
 Ernährungsberaterinnen und -berater
 Ergotherapeutinnen und Ergotherapeuten
+
 Physiotherapeutinnen und Physiotherapeuten
 Dentalhygienikerinnen und Dentalhygieniker
 Fachangestellte Gesundheit
@@ -303,8 +294,10 @@ Fachangestellte Gesundheit
 1 Von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren
 und der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen
 und -direktoren im Einvernehmen mit der Konferenz der kantonalen
-Sozialdirektoren beschlossen am 16. Juni 2005; Beitritt des Kantons St.Gallen
-am 1. August 2006, sGS 230.3; in Vollzug ab 11. Mai 2007.
+Sozialdirektoren beschlossen am 18. Februar 1993, in Vollzug ab 1. Januar
+1995. Beitritt des Kantons St.Gallen am 1. August 2006, sGS 230.3; in
+Vollzug ab 11. Mai 2007. Änderung vom 16. Juni 2005, in Vollzug ab
+1. Januar 2008.
 2 Änderung vom 16. Juni 2005.
 3 Änderung vom 16. Juni 2005.
 4 Änderung vom 16. Juni 2005.
