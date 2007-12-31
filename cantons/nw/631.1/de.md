@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "631.1"
 title: "Gesetz über die Rechte am Wasser"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/65084/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/65085/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12588"
 format: "pdf"
 ---
@@ -909,15 +909,39 @@ Die Wasserbaukosten der Engelbergeraa und der Einmündung von Steinibach und Buo
 Bundeshilfe vom Kanton zu tragen.
 Art. 75
 
-b) übrige öffentliche Gewässer 15
+b) übrige öffentliche Gewässer 17
 
 1 An Bachverbauungskosten von Gemeinden oder Bodenverbesserungsgenossenschaften gewährt der Kanton unter
-Berücksichtigung des Finanzplanes einen Beitrag von 33 Prozent der ausgewiesenen beitragsberechtigten Kosten; die
+Berücksichtigung des Finanzplanes einen Beitrag von 33 bis 70 Prozent der beitragsberechtigten Kosten; die
 Auszahlung erfolgt im Rahmen der verfügbaren Zahlungskredite.
 2 Werden die Wasserbauarbeiten durch Bodenverbesserungsgenossenschaften durchgeführt, hat der Regierungsrat
 den Kantonsbeitrag von der Leistung eines mindestens gleich hohen Gemeindebeitrages abhängig zu machen.
-3 Der Regierungsrat beschliesst über die Gewährung von Kantonsbeiträgen; er ist dabei nicht an seine
-verfassungsmässigen Finanzkompetenzen gebunden.
+3 Beiträge des Kantons werden gewährt, wenn die Massnahmen zweckmässig sowie technisch hinreichend sind.
+4 Die Höhe der Beiträge richtet sich nach folgenden Kriterien:
+
+1.
+
+der Wirtschaftlichkeit der Verbauungen;
+
+2.
+
+den Kriterien eines integralen Risikomanagements;
+
+3.
+
+der Optimierung der technischen Aspekte;
+
+4.
+
+der Erfüllung von ökologischen und sozialen Aspekten;
+
+5.
+
+Anteil der Zielerfüllung der Programmvereinbarung mit dem Bund bzw. der Erfüllung der Bundeskriterien.
+5 Der Regierungsrat legt die Beiträge fest.
+
+6 Der Kanton trägt die nach Abzug der Abgeltungen und Finanzhilfen des Bundes verbleibenden Kosten für die
+Erstellung der Grundlagen für die Gefahrenbeurteilung.
 
 Art. 76
 
@@ -940,6 +964,7 @@ Beitragsberechtigte Wasserbaukosten 15
 
 Für die Korrektion bestehender und die Erstellung neuer öffentlicher Gewässer sind die Projektierung, der Landerwerb,
 die Bauleitung, die Bauausführung und die Anpassungsarbeiten beitragsberechtigt.
+
 Art. 79
 
 ... 15
@@ -1024,6 +1049,7 @@ Art. 89
 Unabhängig von der Einleitung oder vom Ausgang eines Strafverfahrens kann der Regierungsrat den Fehlbaren zur
 Beseitigung der Anlage, zur Herstellung des früheren oder des vorgeschriebenen Zustandes und zur Nachzahlung der
 hinterzogenen Gebühren und Wasserzinse anhalten; nach erfolgter Mahnung und Fristansetzung kann der
+
 Regierungsrat auf Kosten des Widerhandelnden die nötigen Massnahmen zur Wiederherstellung des rechtsmässigen
 Zustandes treffen.
 Art. 90
@@ -1038,11 +1064,10 @@ Art. 91
 Gesetzliches Pfandrecht
 
 1 Für sämtliche Forderungen aus den Verleihungen besitzt der Kanton ein gesetzliches Grundpfandrecht im Sinne von
-
 Art. 152 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch 9 .
 2 Die Forderungen werden, sofern in der Verleihungsurkunde kein besonderer Zeitpunkt bestimmt ist, mit der
-
 Rechnungsstellung fällig.
+
 Art. 92
 
 Übergangsrecht
@@ -1108,6 +1133,7 @@ Art. 97a
 
 1 Die Spezialrechnung für die Engelbergeraa bezüglich der Wasserbau- und Gewässerunterhaltsarbeiten sowie die
 Perimeterbeiträge ist nicht mehr weiterzuführen; sie ist auf den 31. Dezember 1987 abzuschliessen.
+
 2 Das am 31. Dezember 1987 vorhandene Vermögen dieser Spezialrechnung ist für zusätzliche Abschreibungen auf
 den Investitionsbeiträgen für Wildbachverbauungen zu verwenden.
 
@@ -1126,8 +1152,8 @@ Anmerkung im Grundbuch
 
 1 Der Regierungsrat kann folgende öffentlichrechtliche Beschränkungen des Grundeigentums, sowie die einem
 Grundeigentümer mit Bedingungen und Auflagen bewilligten Abweichungen von solchen, im Grundbuch anmerken
-
 lassen:
+
 1.
 
 Duldung des Durchflusses eines überdeckten oberirdischen Gewässers (Art. 6);
@@ -1249,3 +1275,7 @@ Fassung gemäss Landratsbeschluss vom 17. April 2002, A 2002, 569, 1178; in Kraf
 16
 
 Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
+
+17
+
+Fassung gemäss Landratsbeschluss vom 24. Oktober 2007, A 2007, 1734, A 2008, 92; in Kraft seit 1. Januar 2008
