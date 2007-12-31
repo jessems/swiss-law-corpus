@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "941.12"
 title: "Gerichtskostentarif"
 lang: "de"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/77708/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/77709/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15607"
 format: "pdf"
 ---
@@ -61,15 +61,17 @@ beanspruchte Entschädigung verweigert, so ist ihm vor Erlass des Kostenspruchs
 Gelegenheit zur Stellungnahme zu geben.9
 
 Ziff.
-0410 Stundung und Erlass in der Strafrechtspflege
 
-Verfahrenskosten können gestundet oder ganz oder teilweise erlassen werden,
-wenn der Schuldner darum ersucht und seine Notlage nachweist.
-Stundungs- und Erlassgesuche sind schriftlich und begründet der
-Staatsanwaltschaft einzureichen. Diese übermittelt Erlassgesuche mit ihrer
-Stellungnahme dem Justiz- und Polizeidepartement.
-Über Stundung entscheidet die Staatsanwaltschaft, über Erlass das Justiz- und
-Polizeidepartement. Der Entscheid ist abschliessend.
+04
+
+Stundung und Erlass in der Strafrechtspflege
+Verfahrenskosten können gestundet oder ganz oder teilweise erlassen werden, wenn
+der Schuldner darum ersucht und seine Notlage nachweist.
+Stundungs- und Erlassgesuche sind schriftlich und begründet der Staatsanwaltschaft
+einzureichen. Diese übermittelt Erlassgesuche mit ihrer Stellungnahme dem
+Sicherheits- und Justizdepartement.
+Über Stundung entscheidet die Staatsanwaltschaft, über Erlass das Sicherheits- und
+Justizdepartement. Der Entscheid ist abschliessend.
 
 Ziff.
 
@@ -91,17 +93,17 @@ Ziff.
 
 Fr.
 
-101 Die Einschreibgebühr wird erhoben, wenn das Gesetz sie vorschreibt.11
+101 Die Einschreibgebühr wird erhoben, wenn das Gesetz sie vorschreibt.10
 
 Ziff.
-1112
+1111
 
 Fr.
 
 Kreisgericht
 
 Ziff.
-111 13 Kreisgerichtspräsident
+111 12 Kreisgerichtspräsident
 
 Fr.
 
@@ -110,13 +112,13 @@ Fr.
 Übersteigt der Streitwert Fr. 1000.- nicht oder wird ausschliesslich die
 Erstreckung eines Mietverhältnisses anbegehrt, beträgt die
 Einschreibgebühr Fr. 300.-.
-112 14 ...
-113 15 Kreisgericht
+112 13 ...
+113 14 Kreisgericht
 
 700.-
 
-114 16 ...
-115 17 Familienrichter
+114 15 ...
+115 16 Familienrichter
 
 500.-
 
@@ -143,12 +145,12 @@ Präsident
 800.In besonderen Fällen kann von der Einschreibgebühr abgesehen werden.
 Bei Berufung, Nichtigkeitsbeschwerde, Rechtsverweigerungsbeschwerde 800.und Wiederaufnahmegesuch in Strafsachen
 Bei Beschwerde gegen Verfügung der Anwaltskammer
-800.Bei Kostenbeschwerde19
+800.Bei Kostenbeschwerde18
 800.-
 
 Bei Anrufung des Kantonsgerichtes als erster oder einziger Instanz in
 Zivilstreitigkeiten
-121 bis18 Bei Rechtsverweigerungsbeschwerden in Zivilsachen
+121 bis17 Bei Rechtsverweigerungsbeschwerden in Zivilsachen
 
 123
 124
@@ -187,7 +189,7 @@ Kassationsgericht
 
 Fr.
 
-1520
+1519
 
 Anklagekammer
 
@@ -219,14 +221,14 @@ Ziff.
 
 Fr.
 
-211.1 Vermittlungsvorstand21
+211.1 Vermittlungsvorstand20
 
 20.- bis
 150.-
 
 211.2 Ist das Verfahren besonders aufwendig, so kann die Gebühr bis zum
 doppelten Betrag erhöht werden.
-212 Kostenverlegung in Zivilstreitigkeiten, wenn kein Prozess folgt22
+212 Kostenverlegung in Zivilstreitigkeiten, wenn kein Prozess folgt21
 
 50.- bis
 200.-
@@ -245,7 +247,7 @@ Ziff.
 
 Fr.
 
-Mutwillige Prozessführung23
+Mutwillige Prozessführung22
 
 100.- bis 400.-
 
@@ -263,7 +265,7 @@ Ziff.
 
 Fr.
 
-Mutwillige Prozessführung24
+Mutwillige Prozessführung23
 
 200.- bis 1200.-
 
@@ -281,24 +283,24 @@ Allgemein
 
 Ziff.
 
-301 Die Entscheidgebühr wird für schriftlich eröffnete Entscheide25
+301 Die Entscheidgebühr wird für schriftlich eröffnete Entscheide24
 erhoben.
 Die Gebühr für Zwischenentscheide wird für Zwischenentscheide
 und diesen gleichgestellte Verfügungen, Beschlüsse und Entscheide
-nach dem Anhang zu diesem Tarif erhoben.26
+nach dem Anhang zu diesem Tarif erhoben.25
 Im übrigen wird der Aufwand für Verfügungen, Beschlüsse und
-Entscheide während des Verfahrens 27 in der Gebühr für das Urteil
-oder einen anderen Endentscheid28 berücksichtigt.
+Entscheide während des Verfahrens 26 in der Gebühr für das Urteil
+oder einen anderen Endentscheid27 berücksichtigt.
 302 Der Gebührenansatz wird ermässigt:
 
 a) wenn auf eine offensichtlich unzulässige oder unbegründete
 Eingabe nicht eingetreten oder ein Verfahren abgeschrieben
-wird29
+wird28
 
 um die Hälfte
 
 b) wenn der Entscheid den Parteien ohne Begründung zugestellt
-wird30
+wird29
 
 um einen
 Drittel
@@ -308,7 +310,7 @@ kann der Mindestansatz unterschritten werden.
 Die Abschreibung wegen Nichtbezahlung der Einschreibgebühr
 erfolgt kostenlos.
 303 Der Gebührenansatz wird erhöht:
-a) wenn im Strafurteil eine Zivilklage beurteilt wird31
+a) wenn im Strafurteil eine Zivilklage beurteilt wird30
 b) wenn das finanzielle Interesse, die Umtriebe oder die
 Schwierigkeiten aussergewöhnlich sind
 304 In Zivilstreitigkeiten wird der Gebührenansatz erhöht bei einem
@@ -332,83 +334,83 @@ Ansatzes
 Vorbehalten bleibt die Vermeidung eines offensichtlichen
 Missverhältnisses zum Aufwand des Gerichtes.
 
+31
 32
-33
 Zwischenentscheid usw. Fr. Urteil oder anderer Endentscheid Fr.
 
-3134 Kreisgericht
+3133 Kreisgericht
 
-35
+34
 Zwischenentscheid usw.
 Fr.
 
 Urteil oder anderer Endentscheid
 Fr.
 
-36
+35
 
 311 Zivilstreitigkeiten
 
 Zwischenentscheid
-usw.37 Fr.
+usw.36 Fr.
 
-311.139 Kreisgerichtspräsident40 100.- bis 2000.-
+311.138 Kreisgerichtspräsident39 100.- bis 2000.-
 
 Urteil oder anderer
-Endentscheid 38 Fr.
+Endentscheid 37 Fr.
 
 300.- bis 3000.-
 
-311.241 ...
-311.342 Kreisgericht
+311.240 ...
+311.341 Kreisgericht
 
 300.- bis 3000.-
 
 500.- bis 6000.-
 
-311.443 Familienrichter
+311.442 Familienrichter
 
 100.- bis 2000.-
 
 500.- bis 4000.-
 
-44
+43
 Zwischenentscheid usw. Fr.
 
 Urteil oder anderer Endentscheid
 
-45
+44
 
 312 Strafsachen
 
 Zwischenentscheid
-46
+45
 usw. Fr.
 
 Urteil oder anderer
-47
+46
 Endentscheid Fr.
 
-312.148 Präsident oder
+312.147 Präsident oder
 Einzelrichter
-312.249 Haftrichter
+312.248 Haftrichter
 
 100.- bis 1500.-
 
 300.- bis 3000.-
 
-312.350 Gericht
+312.349 Gericht
 
 300.- bis 2500.-
 
 200.- bis 2000.-
 
 Ziff.
-313 51
+313 50
 
 nach Polizeigesetz
 
-313.152
+313.151
 
 Haftrichter
 
@@ -420,28 +422,28 @@ Fr.
 
 Fr.
 
+52
 53
-54
 Zwischenentscheid usw. Fr. Urteil oder anderer Endentscheid Fr.
 
 32 Kantonsgericht
 
-Zwischenentscheid usw.55
+Zwischenentscheid usw.54
 Fr.
 
-Urteil oder anderer Endentscheid56
+Urteil oder anderer Endentscheid55
 Fr.
 
 321 Zivilstreitigkeiten
 
-321.1 Präsident59 oder
+321.1 Präsident58 oder
 
 Zwischenentscheid
-57
+56
 usw. Fr.
 
 Urteil oder anderer
-58
+57
 Endentscheid Fr.
 
 200.- bis 2000.-
@@ -452,25 +454,25 @@ Endentscheid Fr.
 
 800.- bis 8000.-
 
-Einzelrichter60
+Einzelrichter59
 321.2 Gericht
 
-61
+60
 Zwischenentscheid usw. Fr.
 
 Urteil oder anderer Endentscheid
 
-62
+61
 
 Fr.
 
 322 Strafsachen
 
+62
 63
-64
 Zwischenentscheid usw. Fr. Urteil oder anderer Endentscheid Fr.
 
-Präsident65
+Präsident64
 
 322.1
 
@@ -478,18 +480,18 @@ Präsident65
 
 300.- bis 2500.-
 
-322.266 Strafkammer 500.- bis 2500.-
+322.265 Strafkammer 500.- bis 2500.-
 
 800.- bis 6000.-
 
-Zwischenentscheid usw.67 Fr. Urteil oder anderer Endentscheid68 Fr.
+Zwischenentscheid usw.66 Fr. Urteil oder anderer Endentscheid67 Fr.
 
 Ziff.
 33
 
 Handelsgericht
 
-331 Präsident69
+331 Präsident68
 
 300.- bis 3000.-
 
@@ -501,18 +503,18 @@ Handelsgericht
 
 1000.- bis 10 000.-
 
-70
+69
 Zwischenentscheid usw.
 Fr.
 
 Urteil oder anderer Endentscheid
 Fr.
 
-71
+70
 
 34 Kassationsgericht
 
-Zwischenentscheid usw.72 Urteil oder anderer Endentscheid73
+Zwischenentscheid usw.71 Urteil oder anderer Endentscheid72
 Fr.
 Fr.
 
@@ -520,7 +522,7 @@ Zivilstreitigkeiten
 
 341
 
-341.1 Präsident74
+341.1 Präsident73
 
 200.- bis 2000.-
 
@@ -532,11 +534,11 @@ Zivilstreitigkeiten
 
 700.- bis 8000.-
 
-342 75
-342.176
-342.277
+342 74
+342.175
+342.276
 
-78
+77
 Zwischenentscheid usw.
 Fr.
 
@@ -544,28 +546,28 @@ Fr.
 
 Anklagekammer
 
-351 Präsident80
+351 Präsident79
 
 200.- bis 2000.-
 
 Urteil oder anderer Endentscheid
 Fr.
 
-79
+78
 
 352 Anklagekammer
 
 500.- bis 5000.v
 
 Zwischenentscheid
-81
+80
 usw. Fr.
 
 Urteil oder anderer
-82
+81
 Endentscheid Fr.
 
-361 Präsident83
+361 Präsident82
 
 50.- bis 500.-
 
@@ -581,8 +583,8 @@ Endentscheid Fr.
 
 Verwaltungsrekurskommission
 
+83
 84
-85
 Zwischenentscheid usw.
 Urteil oder anderer Endentscheid
 Fr.
@@ -592,7 +594,7 @@ Fr.
 
 Versicherungsgericht
 
-371 Präsident86
+371 Präsident85
 
 50.- bis 500.-
 
@@ -604,13 +606,13 @@ Versicherungsgericht
 
 400.- bis 5000.-
 
-Zwischenentscheid usw.87
+Zwischenentscheid usw.86
 Fr.
 
-Urteil oder anderer Endentscheid88
+Urteil oder anderer Endentscheid87
 Fr.
 
-381 Präsident89
+381 Präsident88
 
 300.- bis 1500.-
 
@@ -626,18 +628,18 @@ Fr.
 
 Verwaltungsgericht
 
-90
+89
 Zwischenentscheid usw.
 Fr.
 
 39
 
-Urteil oder anderer Endentscheid91
+Urteil oder anderer Endentscheid90
 Fr.
 
 Anwaltskammer
 
-391 Präsident92
+391 Präsident91
 
 200.- bis 2000.-
 
@@ -647,7 +649,7 @@ Anwaltskammer
 
 Ziff.
 
-4 93
+4 92
 
 Fr.
 
@@ -680,7 +682,7 @@ werden sachgemäss angewendet.
 
 Ziff.
 
-4194
+4193
 
 Fr.
 
@@ -690,10 +692,10 @@ Ziff.
 
 Fr.
 
-411 95 Verfügung, Entscheid oder Antrag, wenn keine andere Gebühr
+411 94 Verfügung, Entscheid oder Antrag, wenn keine andere Gebühr
 festgesetzt ist
 412
-Einstellungsverfügung 96
+Einstellungsverfügung 95
 
 50.- bis
 1000.20.- bis
@@ -704,15 +706,15 @@ Einstellungsverfügung 96
 5500.50.- bis
 200.-
 
-413 97 Provisorische Bussenverfügung98
-414 99 Aufhebungsverfügung100
-415 101 Strafbescheid102
-416 103 Anklageschrift
-417 104 Anordnung eines Ermittlungsverfahrens gegen Unbekannt wegen
-Ehrverletzung 105
-418 106 Führung der Anklage vor Gericht107
-419 108 Schriftlicher Antrag im Gerichtsverfahren
-420 109 Antrag im Rechtsmittelverfahren
+413 96 Provisorische Bussenverfügung97
+414 98 Aufhebungsverfügung99
+415 100 Strafbescheid101
+416 102 Anklageschrift
+417 103 Anordnung eines Ermittlungsverfahrens gegen Unbekannt wegen
+Ehrverletzung 104
+418 105 Führung der Anklage vor Gericht106
+419 107 Schriftlicher Antrag im Gerichtsverfahren
+420 108 Antrag im Rechtsmittelverfahren
 
 200.- bis
 5500.100.- bis
@@ -721,7 +723,7 @@ Ehrverletzung 105
 
 Ziff.
 
-42110
+42109
 
 Fr.
 
@@ -731,10 +733,10 @@ Ziff.
 
 Fr.
 
-421 111 Verfügung, Entscheid oder Antrag, wenn keine andere Gebühr
+421 110 Verfügung, Entscheid oder Antrag, wenn keine andere Gebühr
 festgesetzt ist
 422
-Einstellungsverfügung 112
+Einstellungsverfügung 111
 
 10.- bis
 500.10.- bis
@@ -748,18 +750,18 @@ Einstellungsverfügung 112
 150.50.- bis
 250.-
 
-423 113 Strafentscheid114
-424 115 Urteil im mündlichen Verfahren116
-425 117 Urteil im ordentlichen Verfahren118
-426 119 Anklageschrift
-427 120 Aufhebungsverfügung121
-428 122 Führung der Anklage123
-429 124 Schriftlicher Antrag im Gerichtsverfahren
-430 125 Antrag im Rechtsmittelverfahren
+423 112 Strafentscheid113
+424 114 Urteil im mündlichen Verfahren115
+425 116 Urteil im ordentlichen Verfahren117
+426 118 Anklageschrift
+427 119 Aufhebungsverfügung120
+428 121 Führung der Anklage122
+429 123 Schriftlicher Antrag im Gerichtsverfahren
+430 124 Antrag im Rechtsmittelverfahren
 
-43126
+43125
 
-44127
+44126
 
 Ziff.
 
@@ -797,7 +799,7 @@ Fr.
 
 Dritte
 
-512.0 Die Kosten für mitwirkende Dritte128 werden entsprechend den nach
+512.0 Die Kosten für mitwirkende Dritte127 werden entsprechend den nach
 folgenden Bestimmungen tatsächlich ausgerichteten Entschädigungen belastet.
 
 Ziff.
@@ -853,7 +855,7 @@ Fr.
 
 Sachverständige und Übersetzer
 
-512.201 Entschädigung nach dem amtlichen Tarif129 zuzüglich Spesen.
+512.201 Entschädigung nach dem amtlichen Tarif128 zuzüglich Spesen.
 512.202 Besteht kein amtlicher Tarif, so setzt der Auftraggeber die Entschädigung
 nach der geleisteten Arbeit und der Bedeutung der Streitsache fest.
 
@@ -879,7 +881,7 @@ Polizeiliche Ermittlung
 
 Ziff.
 
-521 131 Die Kosten für die polizeilichen Ermittlungen werden
+521 130 Die Kosten für die polizeilichen Ermittlungen werden
 grundsätzlich als Pauschale berechnet. In besonders aufwendigen
 Fällen werden neben einer Grundgebühr zusätzliche Gebühren
 erhoben.
@@ -927,11 +929,11 @@ Umfang aussergewöhnlich sind (z. B. Einsatz von Tauchern, eines
 Helikopters, spezieller Bergungsgeräte oder anderer technischer
 Einrichtungen).
 
-522 132
+522 131
 
-523 133
+523 132
 
-524 134
+524 133
 
 Ziff.
 
@@ -950,7 +952,7 @@ Fr.
 Verpflegung
 
 Entschädigungsansätze nach
-Polizeiverordnung 136
+Polizeiverordnung 135
 
 Unterbringung in einer Heil- oder
 Pflegeanstalt
@@ -973,7 +975,7 @@ Ziff.
 54
 
 nach Übereinkunft betreffend die
-Polizeitransporte137
+Polizeitransporte136
 
 nach tatsächlichen Kosten
 
@@ -1008,7 +1010,7 @@ Ziff.
 
 Fr.
 
-Kanzleigebühren139 werden erhoben, wenn die entsprechenden
+Kanzleigebühren138 werden erhoben, wenn die entsprechenden
 
 610
 
@@ -1030,8 +1032,8 @@ Geldverkehr und Depots für Drittpersonen:
 10.-
 
 614.2 für jede Auszahlung
-615 140 Entgegennahme und Protokollierung einer mündlichen letztwilligen
-Verfügung141 durch den Kreisgerichtspräsidenten und deren
+615 139 Entgegennahme und Protokollierung einer mündlichen letztwilligen
+Verfügung140 durch den Kreisgerichtspräsidenten und deren
 616
 
 Übermittlung an das Amtsnotariat
@@ -1064,10 +1066,10 @@ Ziff.
 
 Fr.
 
-63142
+63141
 
 Ziff.
-631 143
+631 142
 
 Strafregister
 
@@ -1105,7 +1107,7 @@ Bewilligung einschliesslich Prüfung
 Ergänzungsprüfung
 652.1 für Rechtsanwälte
 652.2 für Rechtsagenten
-653 145 Eintrag in das kantonale Register oder in die öffentliche Anwaltsliste
+653 144 Eintrag in das kantonale Register oder in die öffentliche Anwaltsliste
 654
 655
 
@@ -1115,7 +1117,7 @@ Disziplinarbescheinigung
 1600.1300.700.600.200.100.50.-
 
 Schlussbestimmungen
-1. Der Gerichtskostentarif vom 12. November 1996 146 wird aufgehoben.
+1. Der Gerichtskostentarif vom 12. November 1996 145 wird aufgehoben.
 2. Dieser Tarif wird ab 1. Januar 1998 angewendet.
 
 Anhang
@@ -1171,11 +1173,11 @@ Art. 279
 
 Art. 305
 
-73149
+73148
 
 nach Strafprozessgesetz
 
-731 151 Art. 16 Abs. 2 lit. b
+731 150 Art. 16 Abs. 2 lit. b
 
 Entscheid über den Ausstand
 Entscheid über die
@@ -1206,7 +1208,7 @@ Sicherheitsleistung
 Umwandlung einer Leistung in
 Geld
 
-733 153 Art. 215 Abs. 1
+733 152 Art. 215 Abs. 1
 
 Entscheid über die Eröffnung
 eines Strafverfahrens
@@ -1214,15 +1216,15 @@ Entscheid über die Einsprache
 gegen die Durchsuchung
 Einstellungsbeschluss
 
-734 154 Art. 230 ff.
+734 153 Art. 230 ff.
 
 Entscheid über eine Beschwerde
 
-735 155 Art. 252 und 253
+735 154 Art. 252 und 253
 
 Zulassung der Wiederaufnahme
 
-736 156 Art. 254 ff.
+736 155 Art. 254 ff.
 
 Entscheid über eine
 Rechtsverweigerungsbeschwerde
@@ -1232,11 +1234,11 @@ Freiheitsentzug
 nachträgliche richterliche
 Anordnung
 
-732 152 Art. 150 Abs. 2
+732 151 Art. 150 Abs. 2
 
-737 157 Art. 272 f.
+737 156 Art. 272 f.
 
-738 158 Art. 274 ff.
+738 157 Art. 274 ff.
 74
 
 nach Disziplinargesetz
@@ -1253,7 +1255,8 @@ Disziplinarentscheid
 Oktober 1999, nGS 34-122 (sGS 961.22); Art. 31 der StPV vom 13. Juni
 2000, nGS 35-44 (sGS 962.11); Abschnitt II des Nachtrags zur StPV vom
 14. Mai 2002, nGS 37-53 (sGS 962.11); Nachtrag vom 13. Mai 2003, nGS
-38-59.
+38-59; Abschnitt II Ziff. 72 des VI. Nachtrags zum GeschR vom 30. Oktober
+2007, nGS 42-101 (sGS 141.3).
 2 sGS 941.1.
 3 sGS 962.1.
 4 sGS 451.1.
@@ -1263,29 +1266,28 @@ Oktober 1999, nGS 34-122 (sGS 961.22); Art. 31 der StPV vom 13. Juni
 VRP, sGS 951.1.
 8 Art. 265 Abs. 2 ZPG, sGS 961.2; Art. 211 StP, sGS 962.1.
 9 Vgl. Art. 215 Abs. 2 StP, sGS 962.1.
-10 Geändert durch Strafprozessverordnung.
-11 Art. 274 Abs. 1 lit. a und b ZPG, sGS 961.2; Art. 172, 257 und 286 StP,
+10 Art. 274 Abs. 1 lit. a und b ZPG, sGS 961.2; Art. 172, 257 und 286 StP,
 sGS 962.1.
+11 Fassung gemäss Nachtrag.
 12 Fassung gemäss Nachtrag.
-13 Fassung gemäss Nachtrag.
-14 Aufgehoben durch VSch.
-15 Fassung gemäss Nachtrag.
-16 Aufgehoben durch Strafprozessverordnung.
-17 Eingefügt durch VSch.
-18 Eingefügt durch Nachtrag.
-19 Art. 12 HonO, sGS 963.75.
-20 Eingefügt durch Nachtrag zur StPV.
-21 Art. 141 ff. ZPG, sGS 961.2; Art. 271 StP, sGS 962.1.
-22 Art. 268 Abs. 2 zweiter Satz ZPG, sGS 961.2.
-23 Art. 274 d Abs. 2 des BG betreffend die Ergänzung des Schweizerischen
+13 Aufgehoben durch VSch.
+14 Fassung gemäss Nachtrag.
+15 Aufgehoben durch Strafprozessverordnung.
+16 Eingefügt durch VSch.
+17 Eingefügt durch Nachtrag.
+18 Art. 12 HonO, sGS 963.75.
+19 Eingefügt durch Nachtrag zur StPV.
+20 Art. 141 ff. ZPG, sGS 961.2; Art. 271 StP, sGS 962.1.
+21 Art. 268 Abs. 2 zweiter Satz ZPG, sGS 961.2.
+22 Art. 274 d Abs. 2 des BG betreffend die Ergänzung des Schweizerischen
 Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR
 220.
-24 Art. 343 Abs. 3 des BG betreffend die Ergänzung des Schweizerischen
+23 Art. 343 Abs. 3 des BG betreffend die Ergänzung des Schweizerischen
 Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR
 220.
-25 Art. 73 ff. GerG, sGS 941.1.
-26 Siehe Anhang Ziff. 7.
-27 Siehe u. a. Art. 68 (gerichtspolizeiliche Vorkehren), Art. 69
+24 Art. 73 ff. GerG, sGS 941.1.
+25 Siehe Anhang Ziff. 7.
+26 Siehe u. a. Art. 68 (gerichtspolizeiliche Vorkehren), Art. 69
 (Ordnungsbusse), Art. 71 (Zurückweisung von Eingaben) GerG, sGS 941.1;
 Art. 53 (Parteiwechsel), Art. 72 (Klageänderung), Art. 77
 (Prozessüberweisung), Art. 99 (Beweisbeschluss), Art. 113 (Ernennung von
@@ -1295,137 +1297,138 @@ Abs. 3 (Zulassung nachträglicher Eingaben) ZPG, sGS 961.2; Art. 45
 962.1. Namentlich sind auch die Ansetzung von Fristen und Nachfristen, die
 Fristerstreckung sowie Vorladungen und Verfügungen über die Pflicht zum
 Erscheinen gebührenfrei.
-28 Art. 81 bis 83 ZPG, sGS 961.2; Art. 166 ff. StP, sGS 962.1.
-29 Art. 53 Abs. 1 lit. a und Art. 66 GerG, sGS 941.1; Art. 84 lit. b und c
+27 Art. 81 bis 83 ZPG, sGS 961.2; Art. 166 ff. StP, sGS 962.1.
+28 Art. 53 Abs. 1 lit. a und Art. 66 GerG, sGS 941.1; Art. 84 lit. b und c
 ZPG, sGS 961.2.
-30 Art. 87 Abs. 1 und Art. 262 Abs. 2 ZPG, sGS 961.2.
-31 Art. 36 und 37 StP, sGS 962.1.
-32 Siehe Anhang Ziff. 7.
-33 Art. 81 bis 83 ZPG, sGS 961.2; Art. 166 und Art. 167 ff. StP, sGS 962.1.
-34 Fassung gemäss Nachtrag.
-35 Siehe Anhang Ziff. 7.
-36 Art. 81 bis 83 ZPG, sGS 961.2; Art. 166 und Art. 167 ff. StP, sGS 962.1.
-37 Siehe Anhang Ziff. 7.
-38 Art. 81 bis 83 ZPG, sGS 961.2; Art. 166 und Art. 167 ff. StP, sGS 962.1.
-39 Fassung gemäss Nachtrag.
-40 Art. 64 und 66 GerG, sGS 941.1; Art. 7 bis 9 und Art. 12 Abs. 2 ZPG,
+29 Art. 87 Abs. 1 und Art. 262 Abs. 2 ZPG, sGS 961.2.
+30 Art. 36 und 37 StP, sGS 962.1.
+31 Siehe Anhang Ziff. 7.
+32 Art. 81 bis 83 ZPG, sGS 961.2; Art. 166 und Art. 167 ff. StP, sGS 962.1.
+33 Fassung gemäss Nachtrag.
+34 Siehe Anhang Ziff. 7.
+35 Art. 81 bis 83 ZPG, sGS 961.2; Art. 166 und Art. 167 ff. StP, sGS 962.1.
+36 Siehe Anhang Ziff. 7.
+37 Art. 81 bis 83 ZPG, sGS 961.2; Art. 166 und Art. 167 ff. StP, sGS 962.1.
+38 Fassung gemäss Nachtrag.
+39 Art. 64 und 66 GerG, sGS 941.1; Art. 7 bis 9 und Art. 12 Abs. 2 ZPG,
 sGS 961.2.
-41 Aufgehoben durch Nachtrag.
-42 Fassung gemäss Nachtrag.
-43 Eingefügt durch VSch.
-44 Siehe Anhang Ziff. 7.
-45 Art. 81 bis 83 ZPG, sGS 961.2; Art. 166 und Art. 167 ff. StP, sGS 962.1.
-46 Siehe Anhang Ziff. 7.
-47 Art. 81 bis 83 ZPG, sGS 961.2; Art. 166 und Art. 167 ff. StP, sGS 962.1.
+40 Aufgehoben durch Nachtrag.
+41 Fassung gemäss Nachtrag.
+42 Eingefügt durch VSch.
+43 Siehe Anhang Ziff. 7.
+44 Art. 81 bis 83 ZPG, sGS 961.2; Art. 166 und Art. 167 ff. StP, sGS 962.1.
+45 Siehe Anhang Ziff. 7.
+46 Art. 81 bis 83 ZPG, sGS 961.2; Art. 166 und Art. 167 ff. StP, sGS 962.1.
+47 Geändert durch Strafprozessverordnung.
 48 Geändert durch Strafprozessverordnung.
-49 Geändert durch Strafprozessverordnung.
-50 Eingefügt durch Strafprozessverordnung.
+49 Eingefügt durch Strafprozessverordnung.
+50 Eingefügt durch Nachtrag.
 51 Eingefügt durch Nachtrag.
-52 Eingefügt durch Nachtrag.
 
-53 Siehe Anhang Ziff. 7.
-54 Art. 81 bis 83 ZPG, sGS 961.2; Art. 166 und Art. 167 ff. StP, sGS 962.1.
-55 Siehe Anhang Ziff. 7.
-56 Art. 81 bis 83 ZPG, sGS 961.2; Art. 166 und Art. 167 ff. StP, sGS 962.1.
-57 Siehe Anhang Ziff. 7.
-58 Art. 81 bis 83 ZPG, sGS 961.2; Art. 166 und Art. 167 ff. StP, sGS 962.1.
-59 Art. 64 und 66 GerG, sGS 941.1; Art. 9 und 20 Abs. 2 ZPG, sGS 961.2.
-60 Art. 16 bis 18 ZPG, sGS 961.2.
-61 Siehe Anhang Ziff. 7.
-62 Art. 81 bis 83 ZPG, sGS 961.2; Art. 166 und Art. 167 ff. StP, sGS 962.1.
-63 Siehe Anhang Ziff. 7.
-64 Art. 81 bis 83 ZPG, sGS 961.2; Art. 166 und Art. 167 ff. StP, sGS 962.1.
-65 Art. 64 und 66 GerG, sGS 941.1.
-66 Geändert durch Strafprozessverordnung.
-67 Siehe Anhang Ziff. 7.
-68 Art. 81 bis 83 ZPG, sGS 961.2; Art. 166 und Art. 167 ff. StP, sGS 962.1.
-69 Art. 64 und 66 GerG, sGS 941.1; Art. 9 ZPG, sGS 961.2.
-70 Siehe Anhang Ziff. 7.
-71 Art. 81 bis 83 ZPG, sGS 961.2; Art. 166 und Art. 167 ff. StP, sGS 962.1.
-72 Siehe Anhang Ziff. 7.
-73 Art. 81 bis 83 ZPG, sGS 961.2; Art. 166 und Art. 167 ff. StP, sGS 962.1.
-74 Art. 64 und 66 GerG, sGS 941.1; Art. 21 Abs. 3 ZPG, sGS 961.2.
+52 Siehe Anhang Ziff. 7.
+53 Art. 81 bis 83 ZPG, sGS 961.2; Art. 166 und Art. 167 ff. StP, sGS 962.1.
+54 Siehe Anhang Ziff. 7.
+55 Art. 81 bis 83 ZPG, sGS 961.2; Art. 166 und Art. 167 ff. StP, sGS 962.1.
+56 Siehe Anhang Ziff. 7.
+57 Art. 81 bis 83 ZPG, sGS 961.2; Art. 166 und Art. 167 ff. StP, sGS 962.1.
+58 Art. 64 und 66 GerG, sGS 941.1; Art. 9 und 20 Abs. 2 ZPG, sGS 961.2.
+59 Art. 16 bis 18 ZPG, sGS 961.2.
+60 Siehe Anhang Ziff. 7.
+61 Art. 81 bis 83 ZPG, sGS 961.2; Art. 166 und Art. 167 ff. StP, sGS 962.1.
+62 Siehe Anhang Ziff. 7.
+63 Art. 81 bis 83 ZPG, sGS 961.2; Art. 166 und Art. 167 ff. StP, sGS 962.1.
+64 Art. 64 und 66 GerG, sGS 941.1.
+65 Geändert durch Strafprozessverordnung.
+66 Siehe Anhang Ziff. 7.
+67 Art. 81 bis 83 ZPG, sGS 961.2; Art. 166 und Art. 167 ff. StP, sGS 962.1.
+68 Art. 64 und 66 GerG, sGS 941.1; Art. 9 ZPG, sGS 961.2.
+69 Siehe Anhang Ziff. 7.
+70 Art. 81 bis 83 ZPG, sGS 961.2; Art. 166 und Art. 167 ff. StP, sGS 962.1.
+71 Siehe Anhang Ziff. 7.
+72 Art. 81 bis 83 ZPG, sGS 961.2; Art. 166 und Art. 167 ff. StP, sGS 962.1.
+73 Art. 64 und 66 GerG, sGS 941.1; Art. 21 Abs. 3 ZPG, sGS 961.2.
+74 Aufgehoben durch Strafprozessverordnung.
 75 Aufgehoben durch Strafprozessverordnung.
 76 Aufgehoben durch Strafprozessverordnung.
-77 Aufgehoben durch Strafprozessverordnung.
-78 Siehe Anhang Ziff. 7.
-79 Art. 81 bis 83 ZPG, sGS 961.2; Art. 166 und Art. 167 ff. StP, sGS 962.1.
-80 Art. 64 und 66 GerG, sGS 941.1; Art. 177bis Abs. 3 Ziff. 1 StP, sGS
+77 Siehe Anhang Ziff. 7.
+78 Art. 81 bis 83 ZPG, sGS 961.2; Art. 166 und Art. 167 ff. StP, sGS 962.1.
+79 Art. 64 und 66 GerG, sGS 941.1; Art. 177bis Abs. 3 Ziff. 1 StP, sGS
 962.1.
-81 Siehe Anhang Ziff. 7.
-82 Art. 81 bis 83 ZPG, sGS 961.2; Art. 166 und Art. 167 ff. StP, sGS 962.1.
-83 Art. 64 und 66 GerG, sGS 941.1.
-84 Siehe Anhang Ziff. 7.
-85 Art. 81 bis 83 ZPG, sGS 961.2; Art. 166 und Art. 167 ff. StP, sGS 962.1.
-86 Art. 64 und 66 GerG, sGS 941.1.
-87 Siehe Anhang Ziff. 7.
-88 Art. 81 bis 83 ZPG, sGS 961.2; Art. 166 und Art. 167 ff. StP, sGS 962.1.
-89 Art. 64 und 66 GerG, sGS 941.1.
-90 Siehe Anhang Ziff. 7.
-91 Art. 81 bis 83 ZPG, sGS 961.2; Art. 166 und Art. 167 ff. StP, sGS 962.1.
-92 Art. 5 Abs. 2 AnwG, sGS 963.70.
+80 Siehe Anhang Ziff. 7.
+81 Art. 81 bis 83 ZPG, sGS 961.2; Art. 166 und Art. 167 ff. StP, sGS 962.1.
+82 Art. 64 und 66 GerG, sGS 941.1.
+83 Siehe Anhang Ziff. 7.
+84 Art. 81 bis 83 ZPG, sGS 961.2; Art. 166 und Art. 167 ff. StP, sGS 962.1.
+85 Art. 64 und 66 GerG, sGS 941.1.
+86 Siehe Anhang Ziff. 7.
+87 Art. 81 bis 83 ZPG, sGS 961.2; Art. 166 und Art. 167 ff. StP, sGS 962.1.
+88 Art. 64 und 66 GerG, sGS 941.1.
+89 Siehe Anhang Ziff. 7.
+90 Art. 81 bis 83 ZPG, sGS 961.2; Art. 166 und Art. 167 ff. StP, sGS 962.1.
+91 Art. 5 Abs. 2 AnwG, sGS 963.70.
+92 Geändert durch Strafprozessverordnung.
 93 Geändert durch Strafprozessverordnung.
-94 Geändert durch Strafprozessverordnung.
-95 Geändert durch Strafprozessverordnung
-96 Art. 46 StP, sGS 962.1.
-97 Geändert durch Strafprozessverordnung
-98 Art. 52 Abs. 1 StP, sGS 962.1.
-99 Geändert durch Strafprozessverordnung
-100 Art. 124 StP, sGS 962.1.
-101 Geändert durch Strafprozessverordnung
-102 Art. 128 StP, sGS 962.1.
+94 Geändert durch Strafprozessverordnung
+95 Art. 46 StP, sGS 962.1.
+96 Geändert durch Strafprozessverordnung
+97 Art. 52 Abs. 1 StP, sGS 962.1.
+98 Geändert durch Strafprozessverordnung
+99 Art. 124 StP, sGS 962.1.
+100 Geändert durch Strafprozessverordnung
+101 Art. 128 StP, sGS 962.1.
+102 Geändert durch Strafprozessverordnung
 103 Geändert durch Strafprozessverordnung
-104 Geändert durch Strafprozessverordnung
-105 Art. 269 Abs. 1 StP, sGS 962.1.
-106 Geändert durch Strafprozessverordnung
-107 Art. 145 Abs. 4 StP, sGS 962.1.
+104 Art. 269 Abs. 1 StP, sGS 962.1.
+105 Geändert durch Strafprozessverordnung
+106 Art. 145 Abs. 4 StP, sGS 962.1.
+107 Eingefügt durch Strafprozessverordnung
 108 Eingefügt durch Strafprozessverordnung
-109 Eingefügt durch Strafprozessverordnung
+109 Geändert durch Strafprozessverordnung
 110 Geändert durch Strafprozessverordnung
-111 Geändert durch Strafprozessverordnung
-112 Art. 46 und 288 Abs. 2 StP, sGS 962.1.
-113 Geändert durch Strafprozessverordnung
-114 Art. 303 StP, sGS 962.1.
-115 Geändert durch Strafprozessverordnung
-116 Art. 304bis StP, sGS 962.1.
-117 Geändert durch Strafprozessverordnung
-118 Art. 289 und 314 StP, sGS 962.1.
+111 Art. 46 und 288 Abs. 2 StP, sGS 962.1.
+112 Geändert durch Strafprozessverordnung
+113 Art. 303 StP, sGS 962.1.
+114 Geändert durch Strafprozessverordnung
+115 Art. 304bis StP, sGS 962.1.
+116 Geändert durch Strafprozessverordnung
+117 Art. 289 und 314 StP, sGS 962.1.
+118 Geändert durch Strafprozessverordnung
 119 Geändert durch Strafprozessverordnung
-120 Geändert durch Strafprozessverordnung
-121 Art. 310 StP, sGS 962.1.
-122 Geändert durch Strafprozessverordnung
-123 Art. 313 Abs. 1 und Art. 316 Ziff. 1 StP, sGS 962.1.
+120 Art. 310 StP, sGS 962.1.
+121 Geändert durch Strafprozessverordnung
+122 Art. 313 Abs. 1 und Art. 316 Ziff. 1 StP, sGS 962.1.
 
+123 Eingefügt durch Strafprozessverordnung
 124 Eingefügt durch Strafprozessverordnung
-125 Eingefügt durch Strafprozessverordnung
-126 Aufgehoben durch Strafprozessverordnung
-127 Aufgehoben durch Strafprozessverordnung.
-128 Art. 59 GerG, sGS 941.1; Art. 12 ff. VRP, sGS 951.1; Art. 125 und 131
+125 Aufgehoben durch Strafprozessverordnung
+126 Aufgehoben durch Strafprozessverordnung.
+127 Art. 59 GerG, sGS 941.1; Art. 12 ff. VRP, sGS 951.1; Art. 125 und 131
 ZPG, sGS 961.2; Art. 67 ff. und 80 ff. StP, sGS 962.1.
-129 Art. 3 ff. VEnAE, sGS 311.5.
-130 Art. 4 und 269 Abs. 3 StP, sGS 962.1.
-131 Geändert durch Nachtrag zur StPV.
+128 Art. 3 ff. VEnAE, sGS 311.5.
+129 Art. 4 und 269 Abs. 3 StP, sGS 962.1.
+130 Geändert durch Nachtrag zur StPV.
+131 Aufgehoben durch Nachtrag zur StPV.
 132 Aufgehoben durch Nachtrag zur StPV.
 133 Aufgehoben durch Nachtrag zur StPV.
-134 Aufgehoben durch Nachtrag zur StPV.
-135 Art. 92 ff. StP, sGS 962.1.
-136 Art. 41 PV, sGS 451.11.
-137 Übereinkunft betreffend die Polizeitransporte vom 23. Juni 1909, SR
+134 Art. 92 ff. StP, sGS 962.1.
+135 Art. 41 PV, sGS 451.11.
+136 Übereinkunft betreffend die Polizeitransporte vom 23. Juni 1909, SR
 354.1.
-138 Art. 73 Abs. 2 GerG, sGS 941.1.
-139 Vgl. Art. 261 lit. c ZPG, sGS 961.2.
-140 Fassung gemäss Nachtrag.
-141 Art. 507 des Schweizerischen Zivilgesetzbuches vom 10. Dezember
+137 Art. 73 Abs. 2 GerG, sGS 941.1.
+138 Vgl. Art. 261 lit. c ZPG, sGS 961.2.
+139 Fassung gemäss Nachtrag.
+140 Art. 507 des Schweizerischen Zivilgesetzbuches vom 10. Dezember
 1907, SR 210.
-142 Eingefügt durch Strafprozessverordnung
-143 Eingefügt durch Strafprozessverordnung.
-144 Art. 13 ff. AnwG, sGS 963.70; PBR, sGS 963.73.
-145 Fassung gemäss Nachtrag.
-146 nGS 31-138 (sGS 941.12).
-147 sGS 941.1.
-148 sGS 961.2.
-149 Geändert durch Strafprozessverordnung
-150 sGS 962.1.
+141 Eingefügt durch Strafprozessverordnung
+142 Eingefügt durch Strafprozessverordnung.
+143 Art. 13 ff. AnwG, sGS 963.70; PBR, sGS 963.73.
+144 Fassung gemäss Nachtrag.
+145 nGS 31-138 (sGS 941.12).
+146 sGS 941.1.
+147 sGS 961.2.
+148 Geändert durch Strafprozessverordnung
+149 sGS 962.1.
+150 Geändert durch Strafprozessverordnung
 151 Geändert durch Strafprozessverordnung
 152 Geändert durch Strafprozessverordnung
 153 Geändert durch Strafprozessverordnung
@@ -1433,5 +1436,4 @@ ZPG, sGS 961.2; Art. 67 ff. und 80 ff. StP, sGS 962.1.
 155 Geändert durch Strafprozessverordnung
 156 Geändert durch Strafprozessverordnung
 157 Geändert durch Strafprozessverordnung
-158 Geändert durch Strafprozessverordnung
-159 sGS 161.3.
+158 sGS 161.3.
