@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "731.21"
 title: "Verordnung über Verfahrenskoordination und Fristen in Bausachen"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/74247/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/74249/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14701"
 format: "pdf"
 ---
@@ -141,11 +141,15 @@ Stelle
 
 Amt für
 Raumentwicklung
+und
+Geoinformation
 1.2. Baute oder Anlage im Rahmen einer Sondernutzungsplanung
 Amt für
 Raumentwicklung
-1.3. Baute oder Anlage innerhalb der Bauzonen bzw. bei rechtskräftigen Amt für
-Sondernutzungsplänen, wenn ein Vorhaben nach der Gesetzgebung Umweltschutz
+und
+Geoinformation
+1.3. Baute oder Anlage innerhalb der Bauzonen bzw. bei rechtskräftigen Amt für Umwelt
+Sondernutzungsplänen, wenn ein Vorhaben nach der Gesetzgebung und Energie
 über Umweltschutz (einschliesslich Gewässerschutz), Feuerschutz
 oder Arbeitnehmerschutz zu beurteilen ist
 
@@ -154,13 +158,13 @@ Vorhaben
 
 Federführende Stelle
 
-2.1. Vorhaben, das der Gesetzgebung über die Gewässernutzung oder Amt für
+2.1. Vorhaben, das der Gesetzgebung über die Gewässernutzung oder Amt für Umwelt
 über den Bergbau untersteht
-Umweltschutz
+und Energie
 2.2. ...
 2.3. Rohrleitung
-Amt für
-Umweltschutz
+Amt für Umwelt
+und Energie
 2.4. Nutzung auf oder über Strand- oder Seeboden oder
 Tiefbauamt
 Materialentnahme aus Gewässern
@@ -173,12 +177,14 @@ Korrektionen, Einleitungen usw.)
 2.7. Skilift oder Kleinluftseilbahn
 Amt für
 Raumentwicklung
+und Geoinformation
 2.8. Reklame im Bereich von Kantonsstrassen
 Polizeikommando
 2.9. ...
 2.10. Vorhaben innerhalb der Bauzone, für das eine
 Amt für
 Ausnahmebewilligung nach Art. 77 Abs. 2 des Baugesetzes vom Raumentwicklung
+und Geoinformation
 6. Juni 1972 (sGS 731.1) erforderlich ist
 2.11. Melioration: Generelles Projekt
 
@@ -187,7 +193,6 @@ Landwirtschaftsamt
 Anhang 221
 Verfahren nach Art. 2 der Verordnung über Verfahrenskoordination und Fristen
 in Bausachen22
-
 Rechtsgrundlage
 Sachbereich
 1. Bundesgesetz über die Raumplanung vom Art. 24 ff.: Ausnahmebewilligungen
@@ -236,9 +241,11 @@ Wassernutzungsrechten
 Art. 13 Abs. 2: Bewilligungen für
 geringfügige und vorübergehende
 Gewässernutzungen
+
 9. Gesetz über den Bergbau vom 7. April
-Art. 3 ff.: Schürfscheine
 1919 (sGS 852.1)
+
+Art. 3 ff.: Schürfscheine
 Art. 12 ff.: Konzessionen zur Ausbeutung
 von Rohstoffen
 
@@ -249,7 +256,6 @@ Art. 24: Konzessionen für die Sondernutzung
 von Strassen
 Art. 39 ff.: Genehmigungen von
 Kantonsstrassenprojekten
-
 11. Wasserbaugesetz vom 23. März 1969 (sGS Art. 35 ff.: Genehmigungen von
 Wasserbauprojekten
 734.11)
@@ -280,6 +286,7 @@ keine Mitwirkung von
 Stellen des Kantons
 erfordert
 1.1. Wenn keine Einsprachen
+eingehen:
 
 8 Wochen
 
@@ -300,8 +307,6 @@ Gemeinde
 
 vollständige
 Gesuchsunterlagen
-
-eingehen:
 
 - Eingangskontrolle und
 Prüfung der
@@ -340,11 +345,12 @@ Einsprachen und der
 Stellungnahme des
 Gesuchstellers dazu an
 die federführende Stelle
+
 2.2. Aufgaben nach Art. 5 lit. b und c
 des Gesetzes über die
 Verfahrenskoordination in
-Bausachen vom 18. Juni 199825
-
+25
+Bausachen vom 18. Juni 1998
 a) wenn eine Stelle des Kantons
 mitwirkt
 
@@ -353,16 +359,6 @@ mitwirkt
 federführende
 Stelle des
 Kantons
-
-1. vollständige
-Gesuchsunterlagen
-2. unbenutzt
-abgelaufene
-Einsprachefrist
-oder
-Stellungnahme
-Gesuchsteller zu
-Einsprachen
 
 b) wenn mehrere Stellen des
 Kantons mitwirken
@@ -376,6 +372,37 @@ federführende
 Stelle des
 Kantons
 
+c) wenn eine
+5 Monate
+Umweltverträglichkeitsprüfung
+durchzuführen ist
+
+federführende
+Stelle des
+Kantons
+
+2.3. Entscheid Schiedsstelle
+
+3 Wochen
+
+Schiedsstelle
+
+2.4. Gesamtentscheid
+
+3 Wochen
+
+politische
+Gemeinde
+
+1. vollständige
+Gesuchsunterlagen
+2. unbenutzt
+abgelaufene
+Einsprachefrist
+oder
+Stellungnahme
+Gesuchsteller zu
+Einsprachen
 1. vollständige
 Gesuchsunterlagen
 2. unbenutzt
@@ -401,29 +428,6 @@ Stelle
 2. Stellungnahme der
 mitwirkenden
 Stellen
-
-c) wenn eine
-5 Monate
-Umweltverträglichkeitsprüfung
-durchzuführen ist
-
-federführende
-Stelle des
-Kantons
-
-2.3. Entscheid Schiedsstelle
-
-3 Wochen
-
-Schiedsstelle
-
-2.4. Gesamtentscheid
-
-3 Wochen
-
-politische
-Gemeinde
-
 Verfügungen,
 Stellungnahmen und
 Gebührenforderungen der
@@ -439,10 +443,6 @@ Baugesetzes vom 6. Juni
 Sondervorschriften) sowie von
 Überbauungs- oder
 Gestaltungsplänen:
-
-vollständige
-Gesuchsunterlagen
-
 a) ohne Vorprüfung oder mit
 12 Wochen
 Differenzen zum Ergebnis der
@@ -451,14 +451,27 @@ b) mit Vorprüfung und ohne
 4 Wochen
 Differenzen zum Ergebnis der
 Vorprüfung
+
+vollständige
+Gesuchsunterlagen
+
+Amt für
+Raumentwicklung
+und
+Geoinformation
+Amt für
+Raumentwicklung
+und
+Geoinformation
+
 3.2. Gesamtrevisionen der
 Ortsplanung (Baureglemente,
 Zonenpläne, Sondervorschriften)
 oder von Deponie- und
 Abbauplänen:
 
-Amt für
-Raumentwicklung
+vollständige
+Gesuchsunterlagen
 
 a) ohne Vorprüfung oder mit
 16 Wochen
@@ -467,6 +480,8 @@ Vorprüfung
 
 Amt für
 Raumentwicklung
+und
+Geoinformation
 
 b) mit Vorprüfung und ohne
 10 Wochen
@@ -475,19 +490,16 @@ Vorprüfung
 
 Amt für
 Raumentwicklung
+und
+Geoinformation
 
-Amt für
-Raumentwicklung
-vollständige
-Gesuchsunterlagen
-
-1 In Vollzug ab 1. April 1999. Geändert durch Nachtrag vom 21. Dezember
-2004, nGS 40-28.
+1 nGS 34-13. In Vollzug ab 1. April 1999. Geändert durch Nachtrag vom
+21. Dezember 2004, nGS 40-28; Abschnitt II Ziff. 46 des VI. Nachtrags zum
+GeschR vom 30. Oktober 2007, nGS 42-101 (sGS 141.3).
 2 sGS 731.2.
 3 sGS 731.1.
 4 Fassung gemäss Nachtrag.
 5 Fassung gemäss Nachtrag
-
 6 Eingefügt durch Nachtrag.
 7 Fassung gemäss Nachtrag.
 8 Vgl. Art. 13 GNG, sGS 751.1.
@@ -501,11 +513,11 @@ Gesuchsunterlagen
 16 sGS 672.531.
 17 sGS 716.1.
 18 sGS 752.21.
-19 Fassung gemäss Nachtrag.
+19 Geändert durch VI. Nachtrag zum GeschR.
 20 sGS 731.21.
 21 Fassung gemäss Nachtrag.
 22 sGS 731.21.
-23 Fassung gemäss Nachtrag.
+23 Geändert durch VI. Nachtrag zum GeschR.
 24 sGS 731.21.
 25 sGS 731.2.
 26 sGS 731.1.
