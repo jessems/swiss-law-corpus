@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "426.32"
 title: "Reglement über die Ausbildung an der Bautechnischen Schule (BTS)"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/23238/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/23239/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5292"
 format: "pdf"
 ---
@@ -81,7 +81,7 @@ Programm und Dauer des Praktikums werden von der Direktion der HTA
 festgelegt.
 Art. 5
 Entscheid über die Aufnahme
-1 Über die Aufnahme in die BTS entscheidet die Direktion der HTA
+Über die Aufnahme in die BTS entscheidet die Direktion der HTA
 aufgrund einer Prüfung.
 2 Die Aufnahmeprüfung wird jedes Jahr durchgeführt; sie ist grundsätzlich
 nur für das folgende Schuljahr gültig.
@@ -90,6 +90,7 @@ Direktion der HTA festgelegten und veröffentlichten Fristen erfolgen. Die
 verlangten Unterlagen sind der Anmeldung beizulegen.
 4 Die Direktion der HTA kann Ausnahmen gestatten, vor allem für die
 Aufnahme in ein anderes Semester als das erste.
+1
 
 2
 
@@ -133,10 +134,13 @@ der HTA aufgrund der Semesterresultate des Studierenden oder seiner
 Ergebnisse bei den Vordiplomprüfungen.
 Art. 12
 b) ins zweite Semester
-1 Wer das erste Semester regelmässig besucht hat, wird ins zweite
+Wer das erste Semester regelmässig besucht hat, wird ins zweite
 Semester befördert, wenn sein Gesamtnotendurchschnitt nicht unter 4 liegt.
 Unter besonderen Umständen wie Krankheit oder Unfall kann die
 Direktion der HTA eine Ausnahme von dieser Regel bewilligen.
+
+1
+
 3
 
 Ausbildung an der Bautechnischen Schule – R
@@ -146,6 +150,7 @@ Ausbildung an der Bautechnischen Schule – R
 2 Wer nicht ins zweite Semester befördert wird, muss die BTS verlassen.
 
 Er kann die Aufnahmeprüfung noch einmal ablegen.
+
 Art. 13
 c) ins fünfte Semester
 Damit der Studierende ins fünfte Semester befördert werden kann, muss er:
@@ -162,24 +167,32 @@ eingesetzt.
 2 Im Praktikum ist der Studierende Bauführer-Praktikant in einem Hochoder Tiefbauunternehmen. Das Praktikum dauert mindestens 40 effektive
 Arbeitswochen und kann mit der vorherigen Zustimmung der Direktion der
 HTA eine Zeit des Militärdienstes umfassen.
-
 Art. 15
+
 b) Modalitäten
+
 1 Der Studierende muss seine Praktikumsstelle selbst suchen. Vor Ende des
+
 zweiten Semesters muss er der Direktion der HTA einen vom
 Praktikumsleiter ausgestellten und unterzeichneten Vertrag zur
 Genehmigung vorlegen.
 2 Am Ende des Praktikums muss der Studierende der Direktion der HTA
 einen schriftlichen Bericht über seine Tätigkeit vorlegen; dieses Dokument
-muss vom Praktikumsleiter gegengezeichnet sein und zusammen mit einem
-vom Praktikumsleiter verfassten Arbeitszeugnis eingereicht werden.
+muss vom Praktikumsleiter gegengezeichnet sein und zusammen mit
+einem vom Praktikumsleiter verfassten Arbeitszeugnis eingereicht werden.
 4. Prüfungen
 Art. 16
+
 Grundsatz
+
 1 Die Prüfungen zur Erlangung des Diploms als Bauführer-Techniker TS
+
 umfassen eine Vordiplom- und eine Schlussprüfung.
+
 2 Die Vordiplomprüfung findet am Ende des zweiten, die Schlussprüfung
+
 am Ende des sechsten Ausbildungssemesters statt.
+
 3 Die Direktion der HTA legt die Prüfungsdaten fest.
 
 4
@@ -207,16 +220,24 @@ b) Lehrkräfte der BTS; sie sind soweit möglich Examinatoren in den
 Fächern, die sie unterrichtet haben;
 c) die aufgrund ihrer Fachkenntnisse im geprüften Gebiet für die
 verschiedenen Prüfungen bezeichneten Experten.
-5 Der Präsident der Prüfungskommission wählt die Experten ausserhalb des
-Lehrkörpers der BTS aus; er holt die Zustimmung der Direktion der HTA
-ein. Unter ihnen müssen mindestens sein: vier Inhaber des eidgenössischen
-Baumeisterdiploms oder des eidgenössischen Maurermeisterdiploms, zwei
-Architekten, die im Schweizerischen Register A oder B der Architekten
-eingetragen sind, und zwei Hoch- oder Tiefbauingenieure, die im
-Schweizer Register A oder B der Ingenieure eingetragen sind.
+5 Der Präsident der Prüfungskommission wählt die Experten ausserhalb
+des Lehrkörpers der BTS aus; er holt die Zustimmung der Direktion der
+HTA ein. Unter ihnen müssen mindestens sein: vier Inhaber des
+eidgenössischen
+Baumeisterdiploms
+oder
+des
+eidgenössischen
+Maurermeisterdiploms, zwei Architekten, die im Schweizerischen Register
+A oder B der Architekten eingetragen sind, und zwei Hoch- oder
+Tiefbauingenieure, die im Schweizer Register A oder B der Ingenieure
+eingetragen sind.
 Art. 19
+
 Ausstand eines Kommissionsmitglieds
+
 1 Ist ein Examinator oder ein Experte mit einem Kandidaten in direkter
+
 Linie unabhängig vom Grad und in der Seitenlinie bis und mit dem
 sechsten Grad verwandt oder verschwägert, so muss er in den Ausstand
 treten; lassen ernsthafte Gründe Zweifel aufkommen an der
@@ -273,7 +294,7 @@ der Kandidat schriftlich.
 dem oder den für das Fach bezeichneten Experten die Note fest.
 Art. 23
 Mündliche Prüfungen
-1 Die Fragen für die mündlichen Prüfungen werden vom Examinator
+Die Fragen für die mündlichen Prüfungen werden vom Examinator
 zusammengestellt; der Kandidat erhält seine Frage, indem er das Los zieht.
 2 Der Kandidat wird in Anwesenheit des oder der Experten des Faches
 vom Examinator geprüft.
@@ -282,6 +303,7 @@ ergänzen, die sich auf den ganzen Prüfungsstoff erstrecken.
 4 Die Note für die mündliche Prüfung wird vom Examinator und den
 Experten gemeinsam festgesetzt.
 5 Über die mündliche Prüfung wird ein Protokoll geführt.
+1
 
 6
 
@@ -314,20 +336,27 @@ ausserhalb der Prüfungssession beendet werden.
 während der Prüfungssession ohne gültigen Grund kommen einem
 Misserfolg gleich.
 Art. 26
+
 Öffentlichkeit der Prüfungen
+
 1 Die Prüfungen sind nicht öffentlich.
-2 Nur die Mitglieder der Prüfungskommission und die Vertreter der
+2
+
+Nur die Mitglieder der Prüfungskommission und die Vertreter der
 Aufsichtsbehörden von Kanton und Bund können bei den Prüfungen
 anwesend sein.
+
 Art. 27
 Sanktionen
-1 Die Nichtbeachtung der Bestimmungen dieses Reglements durch den
+Die Nichtbeachtung der Bestimmungen dieses Reglements durch den
 Kandidaten, vor allem Betrug oder versuchter Betrug, zieht eine Sanktion
 durch die Prüfungskommission nach sich.
 2 Mögliche Sanktionen sind:
 a) die Annullierung des Ergebnisses einiger Prüfungen und Verschiebung
 auf die folgende Prüfungssession,
 b) der Misserfolg des Kandidaten.
+1
+
 7
 
 Ausbildung an der Bautechnischen Schule – R
@@ -353,7 +382,7 @@ Für die Berechnung des Prüfungsdurchschnitts wird jede Fachnote mit dem
 Koeffizienten im Lehrplan multipliziert.
 Art. 30
 Bestandene Prüfung
-1 Die Prüfung ist bestanden, wenn die beiden folgenden Bedingungen
+Die Prüfung ist bestanden, wenn die beiden folgenden Bedingungen
 erfüllt sind:
 a) Der Prüfungsdurchschnitt liegt nicht unter 4.
 b) Die mit den für die Berechnung des Durchschnitts geltenden
@@ -363,15 +392,18 @@ ungenügenden Fachnoten zu 4) beträgt nicht mehr als drei Punkte.
 die Prüfung ausnahmsweise als bestanden erklären, wenn die Summe der
 Minuspunkte weniger als vier Punkte beträgt oder wenn weniger als drei
 Fächer ungenügend sind.
+1
+
 Art. 31
 Wiederholung einer Prüfung
-1 Wer die Vordiplomprüfung nicht besteht, kann sie nur einmal
+Wer die Vordiplomprüfung nicht besteht, kann sie nur einmal
 wiederholen; er muss das erste Ausbildungsjahr wiederholen und die ganze
 Prüfung noch einmal ablegen.
 2 Wer die Schlussprüfung nicht besteht, kann sie nur einmal wiederholen.
 Er muss die Prüfung in allen Fächern, in denen er nicht mindestens die
 Note 5 hatte, noch einmal ablegen. Die Prüfungskommission kann ihm
 empfehlen, das dritte Ausbildungsjahr ganz oder teilweise zu wiederholen.
+1
 
 8
 
@@ -383,17 +415,23 @@ Ausbildung an der Bautechnischen Schule – R
 
 Die Prüfung wird bei der nächsten ordentlichen Prüfungssession
 wiederholt, es sei denn, die Direktion der HTA bewillige eine Ausnahme.
+
 Art. 32
 Mitteilung der Ergebnisse
-1 Die Direktion der HTA teilt dem Kandidaten die Ergebnisse der
+Die Direktion der HTA teilt dem Kandidaten die Ergebnisse der
 Schlussprüfung bei der offiziellen Schlussveranstaltung mit.
 2 Die Ergebnisse der Vordiplomprüfung werden dem Kandidaten nach
 Ende der Prüfungssession schriftlich mitgeteilt.
+1
+
 Art. 33
+
 Zeugnis
+
 1 Der Kandidat erhält ein vom Direktor der HTA unterzeichnetes Zeugnis
-mit den Fachnoten, dem Prüfungsdurchschnitt und dem Resultat: bestanden
-oder nicht bestanden.
+
+mit den Fachnoten, dem Prüfungsdurchschnitt und dem Resultat:
+bestanden oder nicht bestanden.
 2
 Das
 Zeugnis
@@ -414,7 +452,7 @@ Direktor der HTA unterzeichnet.
 5. Rechtsmittel
 Art. 35
 Einsprache
-1 Gegen jede Entscheidung, die die Stellung eines Studierenden
+Gegen jede Entscheidung, die die Stellung eines Studierenden
 beeinträchtigt oder beeinträchtigen kann, kann der Studierende innerhalb
 von zehn Tagen eine schriftliche Einsprache an die Direktion der HTA
 richten.
@@ -424,6 +462,7 @@ begründete Einsprache ist innerhalb von fünf Tagen nach Mitteilung des
 Zeugnisses an den Präsidenten der Prüfungskommission zu richten.
 3 Die Beurteilung der Arbeit, des Betragens oder der Fähigkeiten eines
 Studierenden kann nur auf Willkür überprüft werden.
+1
 
 9
 
@@ -437,11 +476,17 @@ Abgesehen von besonderen Umständen, über die der Einsprecher zu
 informieren ist, entscheidet die Einsprachebehörde innerhalb von zwanzig
 Tagen.
 Art. 36
+
 Beschwerde
+
 1 Gegen den Einspracheentscheid kann der Studierende innerhalb von zehn
+
 Tagen eine Beschwerde an die Volkswirtschaftsdirektion richten.
-2 Gegen den Entscheid der Direktion kann beim Verwaltungsgericht
+Gegen den Entscheid der Direktion kann beim Kantonsgericht
 Beschwerde erhoben werden.
+
+2
+
 Art. 37
 Rechtsmittelbelehrung
 In jedem schriftlichen Entscheid, der die Stellung eines Studierenden
@@ -453,9 +498,12 @@ Aufhebung
 Das Prüfungsreglement vom 9. Dezember 1974 für das Bauführerdiplom
 wird aufgehoben.
 Art. 39
+
 Inkrafttreten
+
 1 Dieses Reglement tritt am 1. Januar 1992 in Kraft.
 2
+
 Es ist im Amtsblatt zu veröffentlichen, in die Amtliche
 Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
 
