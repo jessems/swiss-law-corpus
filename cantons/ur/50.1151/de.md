@@ -1,145 +1,346 @@
 ---
 jurisdiction: "UR"
 number: "50.1151"
-title: "KLASSENEINTEILUNG DER STRASSEN"
+title: "LANDRATSBESCHLUSS über die Klasseneinteilung der Strassen"
 lang: "de"
-version: "1983-11-25"
-source: "https://www.lexfind.ch/tolv/88709/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/88711/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17947"
 format: "pdf"
 ---
 
 50.1151
-KLASSENEINTEILUNG DER STRASSEN
-(Landratsbeschluss vom 12. April 1972 1 ; Stand am 1. Januar 2007)
+LANDRATSBESCHLUSS
+über die Klasseneinteilung der Strassen
+(vom 24. September 2007 1 ; Stand am 1. Januar 2008)
 
 Der Landrat des Kantons Uri,
-in Ausführung des Beschlusses der Bundesversammlung über die Festlegung des Nationalstrassennetzes vom 21. Juni 1960 2 sowie von Artikel 7
-Absatz 1 des kantonalen Strassenbaugesetzes vom 2. Mai 1971 3 , nachstehend «Gesetz» genannt,
+gestützt auf Artikel 7 des Strassenbaugesetzes des Kantons Uri 2 ,
 beschliesst:
 Artikel 1
-Nationalstrassen gemäss Beschluss der Bundesversammlung über die
-Festlegung des Nationalstrassennetzes vom 21. Juni 1960 4 sind:
-a) Nationalstrassen 2. Klasse:
-- Die Autobahn von der Kantonsgrenze mit dem Kanton Nidwalden bis
-Göschenen mit der Untertunnelung des Gotthards bis zur Kantonsgrenze Uri/Tessin, bezeichnet als N2.
-b) Nationalstrassen 3. Klasse:
-- Die Axenstrasse von der Kantonsgrenze mit Schwyz bis zum Anschluss mit der N2 in Flüelen, bezeichnet als N4.
-- Die Gotthardstrasse über den Pass ab Anschluss Göschenen bis zur
-Grenze mit dem Kanton Tessin samt dem alten Passweg durch die
-Schöllenen und ab Hospental-Nord bis zur Grenze Tessin, soweit dieser als Fussgängerweg Bestandteil des Strassenzuges ist, bezeichnet
-als N2.
+1 Als Kantonsstrassen im Sinne von Artikel 6 des Strassenbaugesetzes des
+
+Kantons Uri werden die Strassen gemäss der im Anhang enthaltenen Karte
+zum Kantonsstrassennetz erklärt. Der Anhang ist Bestandteil dieses
+Beschlusses.
+2 Soweit die Strassen nach Absatz 1 nicht im Eigentum des Kantons stehen,
+sind sie diesem abzutreten.
 Artikel 2
-1 Als Kantonsstrasse 1. Klasse im Sinne von Artikel 6 Absatz 1 Buchstabe b
+1 Alle
 
-des Gesetzes 5 werden erklärt:
-a) die Gotthardstrasse vom Anschluss an die Nationalstrasse in Flüelen
-über Wassen, durch das Dorf Göschenen bis zum Zusammenschluss mit
-___________
-1
-
-In Kraft getreten mit Publikation im AB vom 27. April 1972
-SR 725.113.11
-3
-RB 50.1111
-4
-SR 725.113.11
-5
-RB 50.1111
-2
-
-1
-
-50.1151
-der Nationalstrasse über den Gotthardpass beim sogenannten Schöllenenmätteli in Göschenen;
-b) die Klausenstrasse, von der Grenze zum Kanton Glarus auf dem Urnerboden bis zur Einmündung in die Gotthardstrasse bei Altdorf;
-c) die Sustenstrasse, von der Grenze zum Kanton Bern auf dem Sustenpass bis zur Einmündung in die Gotthardstrasse bei Wassen;
-d) die Oberalpstrasse, von der Grenze mit dem Kanton Graubünden auf
-dem Oberalppass bis zum Anschluss an die N2 in Hospental West und
-bis zum Anschluss an die N2 in Andermatt Nord;
-e) die Furkastrasse, von der Grenze mit dem Kanton Wallis auf dem Furkapass bis zum Anschluss an die N2 in Hospental West.
-2 Ebenfalls als Kantonsstrasse 1. Klasse gelten die Anschlüsse der in Absatz 1 genannten Strassen an die Nationalstrasse N2, 3. Klasse, soweit dieselben nicht selbst zu letzterer gehören.
-Artikel 3
-1 Als Kantonsstrassen 2. Klasse im Sinne von Artikel 6 Absatz 1 Buchstabe
-
-c des Gesetzes werden erklärt:
-a) die Seelisbergerstrasse, beginnend an der Grenze zum Kanton Nidwalden über Sonnenberg–Volligen zum Haus an der Treib;
-b) die Bauerstrasse vom Bauerbach bei Bauen bis Seedorf;
-c) die Seedorferstrasse von Seedorf bis zur Einmündung in die Bahnhofstrasse in Altdorf;
-d) die Isenthalerstrasse von der Kirche in Isenthal bis zur Einmündung in
-die Bauerstrasse bei Isleten;
-e) die Kornmattstrasse in Altdorf, vom Bahnhofplatz Altdorf bis zur Einmündung in die Seedorferstrasse;
-f) die Bahnhofstrasse in Altdorf, vom Bahnhofplatz bis zur Einmündung in
-die Gotthardstrasse in Altdorf;
-g) die Attinghauserstrasse, von der unteren Kummetbrücke über die Reussbrücke bis zur Einmündung in die Rynächtstrasse;
-h) die Rynächtstrasse, von der Einmündung in die Gotthardstrasse bis zur
-Einmündung in die Bahnhofstrasse in Altdorf; 6
-i) die Bristenstrasse, vom Postplatz in Bristen bis zur Einmündung in die
-Gotthardstrasse in Amsteg;
-k) die Gurtnellerbergstrasse, von der Kirche Gurtnellen-Dorf bis zur Einmündung in die Gotthardstrasse in Gurtnellen-Wyler.
-
-___________
-6
-
-Fassung gemäss LRB vom 16. November 1983, in Kraft seit 25. November 1983 (AB
-vom 25. November 1983)
-
-2
-
-50.1151
-2 Der
-
-Regierungsrat wird beauftragt, den Übergang der unter Absatz 1
-Buchstabe h, i und k 7 bezeichneten Strassen auf den Kanton mit den betreffenden Gemeinden beziehungsweise Bund zu vereinbaren.
-Artikel 4
-Die folgenden, zur Zeit im Eigentum des Kantons stehenden Strassen- beziehungsweise Wegstrecken sowie allfällig weitere kleine Strassenteilstücke
-sind den Gemeinden, auf deren Gebiet sie liegen, gegebenenfalls einem
-von diesen Gemeinden gestellten Träger abzutreten:
-a) der Weg von Seelisberg über Beroldingen und Wissig nach Bauen;
+zurzeit im Eigentum des Kantons stehenden Strassenbeziehungsweise Wegstrecken, die nicht zum Kantonsstrassennetz nach
+Artikel 1 gehören, sowie allfällige weitere kleine Strassenteilstücke, sind den
+Gemeinden, auf deren Gebiet sie liegen, gegebenenfalls einem von diesen
+Gemeinden gestellten Träger, abzutreten.
+2 Dazu gehören namentlich:
+a) der Weg von Seelisberg über Beroldingen und Wissig (inklusive
+Wissigstrasse) nach Bauen;
 b) der Weg von der Bauerstrasse in Bauen über Bärchi bis zur Einmündung
 in die Isenthalerstrasse;
-c) die Stationsstrasse in Flüelen, von der Gotthardstrasse (Flüelerstrasse)
-über das SBB-Geleise bis auf die Höhe des nördlichen Landesteges der
-SGV;
-d) die alte Gotthardstrasse (Dorfstrasse) in Flüelen, von der Gotthardstrasse durch das Dorf bis zur Wiedereinmündung in die Gotthardstrasse;
-e) der Surenenweg, von der Grenze zum Kanton Obwalden, durch Surenen
-über die Eggen – Surenenpass – Waldnacht – St. Onofrio zur unteren
+c) der Surenenweg, von der Grenze zum Kanton Obwalden, durch Surenen
+über die Eggen - Surenenpass - Waldnacht - St. Onofrio zur unteren
 Kummetbrücke;
-f) die Attinghauserstrasse von der Abzweigung Bahnhofstrasse Altdorf bis
-zur Rynächtstrasse;
-g) die Teilstrecke der alten Klausenstrasse in Altdorf (Schützengasse), in
-Bürglen und Spiringen, jeweils von und bis zu den Einmündungen in die
-Klausenstrasse nach Artikel 2 Absatz 1 Buchstabe b hievor;
-h die alte Klausenstrasse von Ribi/Unterschächen bis Aesch – Klausen,
-der linksufrigen Bergseite entlang durch die Alp Ennetmärch bis GlarnerGrenze;
-i) die Teilstrecken der alten Gotthardstrasse in Silenen beim Dägerlohn
-und der Ellbogenkapelle, jeweils von und bis zur Einmündung in die
-Gotthardstrasse;
-k) der alte Gotthardweg (Riedweg) von Amsteg über Vorder- und Hinterried
-nach Meitschligen;
-l) die alte Sustenstrasse, von der Grenze zum Kanton Bern bis Wassen
-(Abzweigung ab Gotthardstrasse);
-m) die Strasse von der Sustenstrasse in Fernigen bis zur Einmündung in die
-alte Sustenstrasse nach Buchstabe 1 hievor.
+d) die Teilstrecke der alten Klausenstrasse in Bürglen und Spiringen,
+jeweils von und bis zu den Einmündungen in die Klausenstrasse;
 
 ___________
-7
+1
+2
 
-Korrigiert
+AB vom 5. Oktober 2007
+RB 50.1111
+
+1
+
+50.1151
+e) die alte Klausenstrasse von Ribi/Unterschächen bis Aesch - Klausen, der
+linksufrigen Bergseite entlang durch die Alp Ennetmärch bis Glarner
+Grenze;
+f) die Teilstrecken der alten Gotthardstrasse in Silenen beim Dägerlohn
+und der Ellbogenkapelle, jeweils von und bis zur Einmündung in die
+Gotthardstrasse;
+g) der alte Gotthardweg (Riedweg) von Amsteg über Vorder- und Hinterried
+nach Meitschligen;
+h) die alte Sustenstrasse, von der Grenze zum Kanton Bern bis Wassen
+(Abzweigung ab Gotthardstrasse);
+i) die Strasse von der Sustenstrasse in Fernigen bis zur Einmündung in die
+alte Sustenstrasse;
+j) die Reussstrasse bei der Einmündung in die Seedorferstrasse – Brücke
+Palanggenbach;
+k) die Seedorferstrasse ab Einmündung Spitalstrasse bis zur Bahnhofstrasse;
+l) Strasse Seelisberg (ab Bergstation Seilbahn) - Treib;
+m) Göschenen - Andermatt, alter Saumweg/alte Fahrstrasse.
+Artikel 3
+1 Strassen, die einem anderen Gemeinwesen abgetreten oder von einem
+
+solchen übernommen werden, müssen grundsätzlich in einem der zukünftigen Funktion der Strasse angepassten Zustand abgetreten oder übernommen werden. Ausnahmsweise kann die Differenz zwischen dem tatsächlichen und dem gesetzlich geforderten Zustand entschädigt werden.
+2 Kantonswege und nicht klassifizierte Strassenparzellen, die einem anderen Gemeinwesen abgetreten oder von einem solchen übernommen werden, werden im tatsächlichen Zustand und ohne Entschädigung abgetreten
+oder übernommen.
+Artikel 4
+Der Regierungsrat wird mit dem Vollzug beauftragt. Er hat, im Rahmen der
+Artikel 1 und 2, die Grenzen der einzelnen Strassenstücke festzulegen.
+Artikel 5
+Der Landratsbeschluss vom 12. April 1972 über die Klasseneinteilung der
+Strassen 3 wird aufgehoben.
+
+___________
+3
+
+RB 50.1151
+
+2
+
+50.1151
+Artikel 6
+Dieser Beschluss tritt am 1. Januar 2008 in Kraft.
+
+Im Namen des Landrats
+Der Präsident: Leo Arnold
+Der Kanzleidirektor: Dr. Peter Huber
+
+Anhang
+Karte zum Kantonsstrassennetz
 
 3
 
 50.1151
-Artikel 5
-1 Der Regierungsrat wird mit dem Vollzug beauftragt.
-2 Er
 
-ist im Rahmen des vorstehenden Streckenbeschriebes zur genauen
-Festlegung der Grenzen der kantonalen Strasseneinrichtungen befugt.
+KANTONSSTRASSENNETZ
+= Kantonsstrasse
 
-Altdorf, den 12. April 1972
-Im Namen des Landrates des Kantons Uri
-Der Präsident: Hans Zurfluh
-Der Kanzleidirektor: Dr. Hans Muheim
+H2
+
+H17
+
+H2/K2
+
+H2
+H17
+H2
+
+H11
+H19.2
+
+K30
+Hospental
+innerorts
+
+H19.2
+K29
+
+H19.1
+H19.1
 
 4
+
+Anderm att
+innerort s
+
+50.1151
+Legende zum Kantonsstrassennetz
+Axen
+
+Bezeichnung
+
+Strassennamen
+
+von - bis
+
+H11
+
+Sustenstrasse
+
+Sustenpass-Strasse
+
+von der Gotthardstrasse in
+Wassen bis zur Grenze UR/BE
+
+H17
+
+Klausenstrasse
+
+Klausenpass-Strasse
+
+vom Kreisel Altdorf bis zur
+Grenze UR/GL
+
+H19.1
+
+Furkastrasse
+
+Furkapass-Strasse
+
+vom Kreisel Hospental bis zur
+Grenze UR/VS
+
+H19.2
+
+Oberalpstrasse
+
+Oberalppass-Strasse
+
+von der Mehrzweckhalle Andermatt bis zur Grenze UR/GR
+
+K2
+
+Gotthardstrasse
+
+Flüelerstrasse
+Herrengasse
+Tellsgasse
+Schmiedgasse
+Gotthardstrasse
+
+vom Kreisel Flüelen bis zum
+Kreisel Göschenen
+
+K21
+
+Seelisbergstrasse
+
+Seelisbergstrasse
+
+von der Grenze NW/UR bis
+zur Bergstation der Treib –
+Seelisbergbahn
+
+K22
+
+Bauerstrasse
+
+Seedorferstrasse
+Bauerstrasse
+
+von der Spitalstrasse bis zum
+Bauerbach in Bauen
+
+K23
+
+Isenthalerstrasse
+
+Isenthalerstrasse
+
+von der Bauerstrasse bei
+Isleten bis zur Kirche in
+Isenthal
+
+K24
+
+Rynächtstrasse
+
+Kornmattstrasse
+Bahnhofplatz
+Rynächtstrasse
+
+von der Seedorferstrasse bis
+zur Gotthardstrasse in
+Schattdorf (Rynächt)
+
+K25
+
+Bahnhofstrasse Altdorf Bahnhofstrasse
+
+von der Gotthardstrasse in Altdorf (Polizeiposten) bis zum
+Bahnhofplatz Altdorf
+
+K26
+
+Attinghauserstrasse
+
+Attinghauserstrasse
+
+von der Rynächtstrasse
+(Walter Fürst) bis und mit
+untere Kummetbachbrücke in
+Attinghausen
+
+A‘hausen
+
+K27
+
+Bristenstrasse
+
+Bristenstrasse
+
+von der Gotthardstrasse in
+Amsteg bis zum Postplatz in
+Bristen
+
+K28
+
+Gurtnellerbergstrasse
+
+Gurtnellerstrasse
+
+von der Gotthardstrasse im
+Wyler bis zur Kirche in Gurtnellen Dorf
+
+K29
+
+Andermatt innerorts
+
+Gotthardstrasse
+
+von der Oberalpstrasse beim
+Monopol bis zum Anschluss
+
+5
+
+50.1151
+Axen
+
+Bezeichnung
+
+Strassennamen
+
+von - bis
+Gotthardpassstrasse bei
+Tristel
+
+K30
+
+Hospental innerorts
+
+Gotthardstrasse
+
+vom Hotel Meyerhof bis zur
+Einmündung in die Gotthardpassstrasse Hospental SüdWest
+
+K31
+
+Göschenen innerorts
+
+Gotthardstrasse
+
+vom N2-Kreisel bis zur
+Einmündung in die Gotthardpassstrasse beim Färschenkehr
+
+K32
+
+Flüelen innerorts
+
+Axenstrasse
+
+von der Gruonbachbrücke in
+Flüelen Nord bis zum A4-Kreisel in Flüelen Süd
+
+K33
+
+Spitalstrasse Altdorf
+
+Spitalstrasse
+
+von der Gotthardstrasse in Altdorf (Spital) bis zur Einmündung in die Seedorferstrasse
+
+K34
+
+Werkstrasse Altdorf
+
+Giessenstrasse
+Allmendstrasse
+Reussstrasse
+
+vom Anschluss N2/N4 Flüelen
+bis zur Seedorferbrücke
+
+6
