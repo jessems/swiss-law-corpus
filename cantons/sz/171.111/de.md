@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "171.111"
 title: "Kantonale Vollzugsverordnung zum Bundesgesetz über die direkte Bundessteuer"
 lang: "de"
-version: "2001-01-16"
-source: "https://www.lexfind.ch/tolv/82060/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/82062/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16652"
 format: "pdf-layout"
 ---
@@ -60,13 +60,14 @@ Der kantonalen Steuerverwaltung obliegen insbesondere:
 - 9. die Vertretung des Staates im Beschwerdeverfahren sowie die Erhebung von Beschwerden (Art. 140 ff. und 146 DBG);
 - 10. die Anzeige an die Strafuntersuchungsbehörden in Fällen von Steuerbetrug und Veruntreuung von Quellensteuern (Art. 188 Abs. 1 DBG) und die Vertretung des Staates vor Strafuntersuchungsbehörden und Gerichten;
 - 11. die Mitwirkung bei besonderen Untersuchungsmassnahmen der Eidgenössischen Steuerverwaltung (Art. 190 DBG);
-- 12. der Erlass von Haftungsverfügungen (Art. 13 und 55 DBG).
+- 12. der Erlass von Haftungsverfügungen (Art. 13 und 55 DBG);
+- 13. die Entgegennahme der von den AHV-Ausgleichskassen einkassierten Steuerzahlungen aus dem vereinfachten Abrechnungsverfahren gemäss Bundesgesetz gegen die Schwarzarbeit[^7], das Inkasso der geschuldeten, aber von den Arbeitgebern nicht abgelieferten Steuern und die Abrechnung über die an der Quelle erhobene direkte Bundessteuer (Art. 37a DBG).
 
-###### § 6 b) Vorsteher der kantonalen Steuerverwaltung
+###### § 6[^8] b) Vorsteher der kantonalen Steuerverwaltung
 
-Der Vorsteher der kantonalen Steuerverwaltung entscheidet über Einsprachen (Art. 135 DBG).
+Der Vorsteher der kantonalen Steuerverwaltung entscheidet über Einsprachen (Art. 135 DBG). Für den Fall seiner Verhinderung gilt die gleiche Regelung wie für die Stellvertretung des Präsidenten der kantonalen Steuerkommission (§ 126 Abs. 2 StG).
 
-###### § 7[^7] c) kantonale Finanzverwaltung
+###### § 7[^9] c) kantonale Finanzverwaltung
 
 Der kantonalen Finanzverwaltung obliegen insbesondere:
 
@@ -76,7 +77,7 @@ Der kantonalen Finanzverwaltung obliegen insbesondere:
 - 4. die Abrechnung über die direkte Bundessteuer mit Ausnahme der Quellensteuern;
 - 5. der Erlass von Weisungen über die Mitwirkung der Gemeinden beim Bezug der direkten Bundessteuer.
 
-###### § 8[^8] d) kantonales Finanzdepartement
+###### § 8[^10] d) kantonales Finanzdepartement
 
 <sup>1</sup> Der Vorsteher des kantonalen Finanzdepartements entscheidet über Steuererlassgesuche, soweit sie in der Kompetenz des Kantons liegen (Art. 167 Abs. 3 DBG).
 
@@ -106,7 +107,7 @@ Steuerrekurskommission ist das kantonale Verwaltungsgericht (Art. 104 Abs. 3 DBG
 
 <sup>2</sup> Die kantonale Steuerverwaltung bescheinigt dem Veräusserer zuhanden des Grundbuchamtes ihre Zustimmung oder Ablehnung zum Eintrag (Art. 172 Abs. 2 DBG).
 
-###### § 12 a[^9] 3. Zeitliche Bemessung bei natürlichen Personen
+###### § 12 a[^11] 3. Zeitliche Bemessung bei natürlichen Personen
 
 Die direkte Bundessteuer wird ab der Steuerperiode 2001 in Anwendung von Art. 41 und 208 ff. DBG veranlagt und erhoben.
 
@@ -114,32 +115,34 @@ Die direkte Bundessteuer wird ab der Steuerperiode 2001 in Anwendung von Art. 41
 
 ###### § 13 1. Aufhebung bisherigen Rechts
 
-Mit Inkrafttreten dieser Verordnung wird die kantonale Vollziehungsverordnung vom 18. November 1986 zum Bundesbeschluss über die Erhebung einer direkten Bundessteuer[^10] aufgehoben.
+Mit Inkrafttreten dieser Verordnung wird die kantonale Vollziehungsverordnung vom 18. November 1986 zum Bundesbeschluss über die Erhebung einer direkten Bundessteuer[^12] aufgehoben.
 
-###### § 14[^11] 2. Übergangsbestimmungen – a) zur Totalrevision 1994
+###### § 14[^13] 2. Übergangsbestimmungen – a) zur Totalrevision 1994
 
-Die kantonale Vollziehungsverordnung vom 18. November 1986 zum Bundesbeschluss über die Erhebung einer direkten Bundessteuer[^12] bleibt anwendbar, soweit die Bestimmungen des Bundesratsbeschlusses über die Erhebung einer direkten Bundessteuer vom 9. Dezember 1940 anwendbar bleiben.
+Die kantonale Vollziehungsverordnung vom 18. November 1986 zum Bundesbeschluss über die Erhebung einer direkten Bundessteuer[^14] bleibt anwendbar, soweit die Bestimmungen des Bundesratsbeschlusses über die Erhebung einer direkten Bundessteuer vom 9. Dezember 1940 anwendbar bleiben.
 
-###### § 14 a[^13] b) Wechsel der zeitlichen Bemessung bei natürlichen Personen
+###### § 14 a[^15] b) Wechsel der zeitlichen Bemessung bei natürlichen Personen
 
-Die im Durchschnitt der Jahre 1999 und 2000 angefallenen ausserordentlichen Aufwendungen im Sinne von Art. 218 Abs. 5 DBG werden von den für die Steuerperiode 1999/2000 zu Grunde gelegten steuerbaren Einkommen abgezogen (Art. 218 Abs. 4 Bst. a DBG). Im Kalenderjahr 2001 ist eine nach dem bisherigen Bemessungssystem ausgefüllte Steuererklärung einzureichen. Sie wird zur Ermittlung des voraussichtlichen Steuerbetrages für die provisorische Steuerrechnung nach Art. 162 Abs. 1 DBG berücksichtigt. Im Übrigen richtet sich das Verfahren sinngemäss nach der Verordnung über den Wechsel der zeitlichen Bemessung bei natürlichen Personen (Übergangsverordnung) vom 19. Dezember 2000.[^14]
+Die im Durchschnitt der Jahre 1999 und 2000 angefallenen ausserordentlichen Aufwendungen im Sinne von Art. 218 Abs. 5 DBG werden von den für die Steuerperiode 1999/2000 zu Grunde gelegten steuerbaren Einkommen abgezogen (Art. 218 Abs. 4 Bst. a DBG). Im Kalenderjahr 2001 ist eine nach dem bisherigen Bemessungssystem ausgefüllte Steuererklärung einzureichen. Sie wird zur Ermittlung des voraussichtlichen Steuerbetrages für die provisorische Steuerrechnung nach Art. 162 Abs. 1 DBG berücksichtigt. Im Übrigen richtet sich das Verfahren sinngemäss nach der Verordnung über den Wechsel der zeitlichen Bemessung bei natürlichen Personen (Übergangsverordnung) vom 19. Dezember 2000.[^16]
 
 ###### § 15 3. Inkrafttreten und Publikation
 
-Diese Verordnung tritt am 1. Januar 1995 in Kraft.[^15] Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+Diese Verordnung tritt am 1. Januar 1995 in Kraft.[^17] Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 18-531 mit Änderung vom 16. Januar 2001 (Abl 2001 292).
+[^1]: GS 18-531 mit Änderungen vom 16. Januar 2001 (GS 20-51) und vom 18. Dezember 2007 (GS 21-170).
 [^2]: Ingress in der Fassung vom 16. Januar 2001.
 [^3]: SR 642.11.
 [^4]: SRSZ 172.200.
 [^5]: Ziffer 3 in der Fassung vom 16. Januar 2001.
-[^6]: Ziffer 1 und 7 in der Fassung vom 16. Januar 2001.
-[^7]: Ziffer 4 in der Fassung vom und Ziffer 5 neu eingefügt am 16. Januar 2001.
-[^8]: Fassung vom 16. Januar 2001.
-[^9]: Neu eingefügt am 16. Januar 2001.
-[^10]: GS 17-630.
-[^11]: Überschrift in der Fassung vom 16. Januar 2001.
+[^6]: Ziffer 1 und 7 in der Fassung vom 16. Januar 2001 und Ziffer 13 neu eingefügt am 18. Dezember 2007.
+[^7]: SR 822.41.
+[^8]: Fassung vom 18. Dezember 2007.
+[^9]: Ziffer 4 in der Fassung vom und Ziffer 5 neu eingefügt am 16. Januar 2001.
+[^10]: Fassung vom 16. Januar 2001.
+[^11]: Neu eingefügt am 16. Januar 2001.
 [^12]: GS 17-630.
-[^13]: Neu eingefügt am 16. Januar 2001.
-[^14]: SRSZ 172.219.
-[^15]: In Kraft getreten am 1. Januar 1995; Änderung vom 16. Januar 2001 am 16. Januar 2001 (Abl 2001 293).
+[^13]: Überschrift in der Fassung vom 16. Januar 2001.
+[^14]: GS 17-630.
+[^15]: Neu eingefügt am 16. Januar 2001.
+[^16]: SRSZ 172.219.
+[^17]: In Kraft getreten am 1. Januar 1995. Änderungen vom 16. Januar 2001 sind am 16. Januar 2001 (Abl 2001 293) und vom 18. Dezember 2007 am 1. Januar 2008 (Abl 2008 8) in Kraft getreten.
