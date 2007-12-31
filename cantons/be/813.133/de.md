@@ -1,81 +1,92 @@
 ---
 jurisdiction: "BE"
 number: "813.133"
-title: "Verordnung über die Kantonale Kommission zur Bekämpfung des Suchtmittelmissbrauchs"
+title: "Verordnung über die Kantonale Kommission für Gesundheitsförderungs- und Suchtfragen"
 lang: "de"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/105157/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/105161/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20112"
 format: "pdf"
 ---
 
 813.133
-30. Mai 1990
+19. September 2007
 
 Verordnung
-über die Kantonale Kommission zur Bekämpfung des
-Suchtmittelmissbrauchs
+über die Kantonale Kommission für Gesundheitsförderungs- und
+Suchtfragen (GSKV)
 Der Regierungsrat des Kantons Bern,
-in Ausführung der Artikel 136 Absatz 3 des Gesetzes vom 3. Dezember 1961 über das Fürsorgewesen
-[Aufgehoben durch Sozialhilfegesetz vom 11. 6. 2001; BSG 860.1] , Artikel 8 Absatz 2 des Dekrets vom 20.
-Februar 1962 über die Bekämpfung des Alkoholismus [Aufgehoben, jetzt Sozialhilfegesetz vom 11. 6. 2001;
-BSG 860.1] sowie Artikel 23 des Dekrets vom 10. November 1977 über die Organisation der Gesundheitsund der Fürsorgedirektion [Aufgehoben, jetzt G vom 20. 6. 1995 über die Organisation des Regierungsrates und
-der Verwaltung; BSG 152.01] ,
-auf Antrag der Fürsorgedirektion,
+gestützt auf Artikel 37 des Gesetzes vom 20. Juni 1995 über die Organisation des Regierungsrates und
+der Verwaltung (Organisationsgesetz, OrG [BSG 152.01]),
+auf Antrag der Gesundheits- und Fürsorgedirektion,
 beschliesst:
-I. Wahl und Organisation der Kommission
+1. Zweck und Organisation der Kommission
 Art. 1
+Zweck
+1 Die Kantonale Kommission für Gesundheitsförderungs- und Suchtfragen ist ein beratendes Organ der
+
+Gesundheits- und Fürsorgedirektion.
+2 Sie befasst sich mit Themen aus den Bereichen Gesundheitsförderung, Suchtprävention und Suchthilfe.
+
+Art. 2
 Zusammensetzung
-1 Die Kommission besteht aus siebzehn Mitgliedern.
+1 Die Kommission besteht aus höchstens siebzehn Mitgliedern.
 2 Sie setzt sich wie folgt zusammen:
 
-–
-–
-–
+a
 
-zwei Ärztinnen oder Ärzte;
-eine Apothekerin oder ein Apotheker;
+zwei Ärztinnen oder Ärzte,
+
+b
+
+eine Apothekerin oder ein Apotheker,
+
+c
+
 je eine Vertreterin oder ein Vertreter der Suchtprävention, der ambulanten und der stationären
-Betreuung und Behandlung Suchtkranker;
-– je eine Vertreterin oder ein Vertreter der Justiz-, Gemeinde- und Kirchendirektion [Fassung vom
-10. 11. 1993] und der Polizei- und Militärdirektion [Fassung vom 10. 3. 1993] ;
-– drei Angehörige des Grossen Rates.
-Die übrigen Mitglieder sollen Kreisen angehören, die sich intensiv mit dem Problem des
-Suchtmittelmissbrauchs befassen.
-3 Mit Zustimmung der Gesundheits- und Fürsorgedirektion [Fassung vom 10. 3. 1993] können weitere
+Betreuung und Behandlung Suchtkranker,
 
-Personen mit beratender Stimme an den Kommissionssitzungen teilnehmen.
-Art. 2
-Wahl
-1 Die Präsidentin oder der Präsident und die Kommissionsmitglieder werden durch den Regierungsrat auf
+d
 
-Antrag der Gesundheits- und Fürsorgedirektion [Fassung vom 10. 3. 1993] gewählt. Die ordentliche
-Amtsdauer beträgt vier Jahre, wobei die Wiederwahlen jeweils auf den gleichen Zeitpunkt wie diejenigen
-für das Staatspersonal erfolgen.
-2 Die Vizepräsidentin oder der Vizepräsident wird durch die Kommission bestimmt.
+je eine Vertreterin oder ein Vertreter der Justiz-, Gemeinde- und Kirchendirektion und der Polizeiund Militärdirektion,
 
+e
+
+vier Angehörige des Grossen Rates aus verschiedenen Parteien.
+
+3 Die übrigen Mitglieder der Kommission sollen Kreisen angehören, die sich intensiv mit
+
+Gesundheitsförderungs- und Suchtfragen befassen.
 Art. 3
-Sitzungen
-1 Sooft es die Geschäfte erfordern, beruft die Präsidentin oder der Präsident die Kommission zu Sitzungen
+Ernennung
+1 Der Regierungsrat ernennt die Präsidentin oder den Präsidenten und die Kommissionsmitglieder auf
 
-ein. Die Kommission hält mindestens zwei Sitzungen pro Jahr ab.
+Antrag der Gesundheits- und Fürsorgedirektion für eine Amtsdauer von vier Jahren.
+2 Das Präsidium kann auch als Kopräsidium ausgestaltet werden.
+3 Die Vizepräsidentin oder der Vizepräsident wird durch die Kommission bestimmt.
+
+Art. 4
+Sitzungen
+1 Die Präsidentin oder der Präsident beruft die Kommission zu Sitzungen ein, so oft es die Geschäfte
+
+erfordern, jedoch mindestens vier Mal pro Jahr.
 2 Dringende Geschäfte und Geschäfte von geringer Bedeutung können auf dem Zirkulationsweg erledigt
 
 werden.
-3 Die Gesundheits- und Fürsorgedirektion [Fassung vom 10. 3. 1993] kann jederzeit die Durchführung einer
+3 Die Gesundheits- und Fürsorgedirektion kann jederzeit die Durchführung einer Kommissionssitzung
 
-Kommissionssitzung verlangen.
-Art. 4
+verlangen.
+
+Art. 5
 Arbeitsgruppen
-
 Die Kommission kann Arbeitsgruppen bilden und ihnen bestimmte Aufgaben zuteilen. Die Arbeitsgruppen
 konstituieren sich selbst.
-Art. 5
-Beizug von Experten
-Die Gesundheits- und Fürsorgedirektion [Fassung vom 10. 3. 1993] bewilligt nötigenfalls den Beizug von
-Experten zu den Kommissionssitzungen sowie zur Mitarbeit in den Arbeitsgruppen.
 Art. 6
-Stimmrecht
+Beizug von Fachpersonen
+Die Kommission kann Expertinnen und Experten zu den Kommissionssitzungen sowie zur Mitarbeit in den
+Arbeitsgruppen beiziehen.
+Art. 7
+Beschlüsse
 1 In den Kommissionssitzungen hat jedes Kommissionsmitglied eine Stimme; bei Stimmengleichheit fällt
 
 die Präsidentin oder der Präsident den Stichentscheid. Beigezogene Experten nehmen an den Sitzungen
@@ -84,72 +95,77 @@ mit beratender Stimme teil.
 3 Bei Zirkulationsbeschlüssen ist für die Verabschiedung eines Geschäfts das absolute Mehr aller
 
 stimmberechtigten Mitglieder erforderlich.
-Art. 7
+Art. 8
 Sekretariat, Protokoll
 1 Das Sekretariat der Kommission und der Arbeitsgruppen wird durch die Gesundheits- und
 
-Fürsorgedirektion [Fassung vom 10. 3. 1993] geführt.
-2 Von jeder Sitzung der Kommission und der Arbeitsgruppen ist ein Protokoll zu erstellen. Die Protokolle
+Fürsorgedirektion geführt.
+2 Von jeder Sitzung der Kommission und der Arbeitsgruppen ist ein Protokoll zu erstellen.
 
-sind von der Protokollführerin oder dem Protokollführer zu unterzeichnen.
-Art. 8
+Art. 9
 Zeichnungsberechtigung
 Für die Kommission zeichnet die Präsidentin oder der Präsident, im Vertretungsfalle die Vizepräsidentin
 oder der Vizepräsident. In Ausnahmefällen kann auch ein beauftragtes Mitglied zeichnungsberechtigt
 erklärt werden.
-Art. 9
-Entschädigung
-1 Die Entschädigung der Kommissionsmitglieder sowie der Beisitzerinnen oder Beisitzer gemäss Artikel 1
-
-Absatz 3 richtet sich nach der Verordnung über die Taggelder und Reiseentschädigungen der Mitglieder
-staatlicher Kommissionen.
-2 Für beigezogene Experten werden die Entschädigungen von Fall zu Fall festgesetzt.
-
-II. Aufgaben und Tätigkeit der Kommission
 Art. 10
-Aufgaben
-1 Die Kommission steht der Gesundheits-und Fürsorgedirektion [Fassung vom 10. 3. 1993] als beratendes
+Entschädigung
+1 Die Entschädigung der Kommissionsmitglieder richtet sich nach der Verordnung vom 2. Juli 1980 über
 
-Organ zur Seite. Sie befasst sich mit der Suchtproblematik im allgemeinen und mit konkreten Fragen im
-Zusammenhang mit der Verhütung und der Bekämpfung des Suchtmittelmissbrauchs.
-2 Sie begutachtet die ihr von der Gesundheits- und Fürsorgedirektion [Fassung vom 10. 3. 1993] gemäss
+die Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen [BSG 152.256].
+2 Die Gesundheits- und Fürsorgedirektion setzt die Entschädigungen für beigezogene Expertinnen und
 
-Artikel 23 der Verordnung vom 13. März 1974 [Aufgehoben durch Sozialhilfegesetz vom 11. 6. 2001; BSG
-860.1] über die Bekämpfung des Alkoholismus vorgelegten Geschäfte.
-3 Sie kann zur Mitarbeit bei der Beaufsichtigung von Einrichtungen zur Beratung, Betreuung und
-
-Behandlung Suchtgefährdeter und Suchtkranker beigezogen werden.
-4 Der Kommission steht das Recht zu, bei der Gesundheits- und Fürsorgedirektion [Fassung vom 10. 3.
-
-1993] Anträge zur Förderung und Koordination von Bestrebungen zur Bekämpfung von Suchtkrankheiten
-
-in ihren Ursachen und Wirkungen zu stellen.
+Experten von Fall zu Fall fest.
+2. Aufgaben und Tätigkeit der Kommission
 Art. 11
-Verkehr mit Behörden
+Aufgaben
+Die Kommission
+a
 
-Der Verkehr mit Behörden bleibt der Gesundheits- und Fürsorgedirektion [Fassung vom 10. 3. 1993]
-vorbehalten. Sie kann im Einzelfall die Kommission dazu ermächtigen.
-III. Schlussbestimmungen
+berät den Regierungsrat und die Kantonsverwaltung in Gesundheitsförderungs- und Suchtfragen,
+
+b
+
+nimmt Stellung zu Erlassen, Konzepten und parlamentarischen Vorstössen im Bereich
+Gesundheitsförderung und Sucht,
+
+c
+
+äussert sich zu anderen Geschäften, die ihr von der Gesundheits- und Fürsorgedirektion
+unterbreitet werden,
+
+d
+
+kann der Gesundheits- und Fürsorgedirektion Anträge stellen auf Prüfung, Durchführung und
+Koordination von Massnahmen mit gesundheitsförderndem, präventivem, beraterischtherapeutischem, repressivem und schadensminderndem Charakter,
+
+e
+
+nimmt Stellung zu Massnahmen im Bereich Marktsteuerung und -regulierung,
+
+f
+
+kann der Gesundheits- und Fürsorgedirektion und dem Regierungsrat Empfehlungen abgeben.
+
 Art. 12
-Inkrafttreten
-Diese Verordnung tritt auf den 1. Juli 1990 in Kraft. Auf diesen Zeitpunkt werden die Kantonale
-Drogenkommission und die Kantonale Kommission zur Bekämpfung des Alkoholismus aufgelöst.
+Verkehr mit Behörden
+Der Verkehr mit anderen Behörden bleibt der Gesundheits- und Fürsorgedirektion vorbehalten. Sie kann
+im Einzelfall die Kommission dazu ermächtigen.
+3. Schlussbestimmungen
 Art. 13
-Änderung von Erlassen
-Die Verordnung vom 13. März 1974 über die Bekämpfung des Alkoholismus [Aufgehoben durch
-Sozialhilfegesetz vom 11. 6. 2001; BSG 860.1] wird wie folgt geändert:
+Änderung eines Erlasses
+Die Verordnung vom 1. Mai 1985 zum Bundesgesetz über die Betäubungsmittel [BSG 813.131] wird wie
+folgt geändert:
 Art. 14
-Aufhebung von Erlassen
-Folgende Erlasse werden aufgehoben:
-1. Verordnung vom 5. Mai 1981 über die Kantonale Drogenkommission.
-2. Verordnung vom 17. September 1986 über die Kantonale Kommission zur Bekämpfung des
-Alkoholismus (Kantonale Alkoholkommission).
-Bern, 30. Mai 1990
+Aufhebung eines Erlasses
+Die Verordnung vom 30. Mai 1990 über die Kantonale Kommission zur Bekämpfung des
+Suchtmittelmissbrauchs (BSG 813.133) wird aufgehoben.
+Art. 15
+Inkrafttreten
+Diese Verordnung tritt am 1. Januar 2008 in Kraft.
+Bern, 19. September 2007
 Im Namen des Regierungsrates
-Die Vizepräsidentin: Robert
+Der Präsident: Gasche
 Der Staatsschreiber: Nuspliger
 Anhang
-30. 5. 1990 V GS 1990/326, in Kraft am 1.7.1990
-Änderungen
-10. 3. 1993 V GS 1993/218, in Kraft am 1. 1. 1993
-10. 11. 1993 V GS 1993/682, in Kraft am 1. 1. 1994
+19.9.2007 V
+BAG 07–98, in Kraft am 1. 1. 2008
