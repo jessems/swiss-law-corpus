@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.210"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/115704/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/115724/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21173"
 format: "pdf"
 ---
@@ -323,14 +323,28 @@ nicht übertragbar. Auf die schulorganisatorischen Verhältnisse ist angemessen 
 III. ... [Titel aufgehoben am 5. 9. 2001]
 Art. 17
 Integration und besondere Massnahmen
-1 Schülerinnen und Schülern, deren schulische Ausbildung durch Störungen und Behinderungen
+1 Schülerinnen und Schülern, deren schulische Ausbildung durch Störungen und Behinderungen oder
 
-erschwert wird, soll in der Regel der Besuch der ordentlichen Bildungsgänge ermöglicht werden.
+durch Probleme bei der sprachlichen und kulturellen Integration erschwert wird, sowie Schülerinnen und
+Schülern mit ausserordentlichen Begabungen soll in der Regel der Besuch der ordentlichen
+Bildungsgänge ermöglicht werden. [Fassung vom 5. 9. 2001]
 2 Die Bildungsziele werden soweit nötig durch besondere Massnahmen wie Spezialunterricht, besondere
 
 Förderung oder Schulung in besonderen Klassen, die grundsätzlich in Schulen mit Regelklassen zu
 integrieren sind, angestrebt.
-3 Das Nähere regelt der Grosse Rat durch Dekret.
+3 Der Regierungsrat regelt das Nähere durch Verordnung, insbesondere [Absatz 3 Fassung vom 5. 9. 2001]
+
+a
+
+die Organisation des Spezialunterrichts und der besonderen Klassen,
+
+b
+
+die Massnahmen zur besonderen Förderung,
+
+c
+
+die Zuweisungsverfahren.
 
 Art. 17a [Eingefügt am 5. 9. 2001]
 Rückkehrklassen
@@ -355,13 +369,13 @@ schulärztlichen Dienstes. [Fassung vom 5. 9. 2001]
 
 anordnen. Sind diese säumig, benachrichtigt sie die Vormundschaftsbehörde.
 Art. 19
+
 Besondere Vorschriften, Fürsorgegesetzgebung
 Über den Unterricht an Sonderschulen und in Heimen, die Wählbarkeit der Lehrkräfte und die Aufsicht
 über die Sonderschulen und Heime erlässt der Regierungsrat die nötigen Verordnungen. Im übrigen
 unterstehen die Sonderschulen und Heime der Gesetzgebung über das Fürsorgewesen.
 Art. 20
 Unterricht für hospitalisierte Kinder
-
 1 Erholungsheime, Heilstätten und Spitäler, die Kinder für längere Zeit aufnehmen, haben für einen den
 
 besonderen Verhältnissen angepassten Unterricht zu sorgen.
@@ -448,7 +462,7 @@ Absenzen, Dispensation
 besuchen.
 2 In jeder Schulklasse ist eine Kontrolle der Absenzen zu führen. Das Nähere, insbesondere die
 
-Entschuldigungsgründe, regelt der Regierungsrat [Fassung vom 16.6.1997] .
+Entschuldigungsgründe, regelt der Regierungsrat [Fassung vom 16. 6. 1997] .
 3 Die Eltern sind berechtigt, ihre Kinder nach vorgängiger Benachrichtigung der Schule an höchstens fünf
 
 Halbtagen pro Schuljahr nicht zur Schule zu schicken.
@@ -456,7 +470,7 @@ Halbtagen pro Schuljahr nicht zur Schule zu schicken.
 
 vom Schulbesuch befreit werden. Für Dispensationen bis zu insgesamt einer Schulwoche pro Schuljahr ist
 die Schulkommission, für längerdauernde das Schulinspektorat zuständig. Der Regierungsrat [Fassung
-vom 16.6.1997] erlässt Vorschriften.
+vom 16 .6. 1997] erlässt Vorschriften.
 Art. 28
 Disziplin, Massnahmen
 1 Die Schule sorgt für einen geordneten Schulbetrieb und ein förderliches Lernklima. Die Schülerinnen
@@ -495,7 +509,6 @@ Mängel in Erziehung und Pflege
 1 Sind Anzeichen für Mängel in der Erziehung oder Pflege oder für eine anderweitige Gefährdung der
 
 Schülerinnen und Schüler vorhanden, informiert die Lehrerschaft die Eltern direkt oder über die
-
 Schulkommission.
 2 Nötigenfalls benachrichtigt die Schulkommission die Vormundschaftsbehörde. Zum Schutz des Kindes
 
@@ -553,7 +566,6 @@ und Antragsrecht an den Verhandlungen der Schulkommission teil. Die Kommission k
 der gesamten Lehrerschaft oder einzelner Lehrerinnen und Lehrer verlangen. Jede Lehrkraft ist berechtigt,
 ihre persönlichen Anliegen vor der Kommission zu vertreten. Werden Befugnisse einer zentralen Behörde
 zugewiesen, gilt die Regelung sinngemäss.
-
 2 Die Lehrerinnen und Lehrer treten in den Ausstand bei Verhandlungen, die sie, eine Kollegin oder einen
 
 Kollegen persönlich betreffen, sowie bei Anstellungen, wenn die Schulkommission ihre Anwesenheit nicht
@@ -610,6 +622,7 @@ unterrichtet.
 2 Wo die örtlichen Verhältnisse dies erfordern, können Schülerinnen und Schüler der Primar- und der
 
 Realklassen gemeinsam unterrichtet werden.
+
 3 Die Gemeinden können durch Reglement bestimmen, dass Schülerinnen und Schüler der
 
 Sekundarstufe I teilweise oder durchwegs gemeinsam unterrichtet werden. Dabei sind besondere
@@ -638,9 +651,9 @@ die Einführung und Aufhebung von Bildungsangeboten gemäss Artikel 17 Absatz 2.
 Erziehungsdirektion. Der Regierungsrat [Fassung vom 16. 6. 1997] kann anstelle von Einzelgenehmigungen
 Rahmenbestimmungen über Klassen- und Lektionenzahlen erlassen, innerhalb deren die Gemeinde ihre
 Beschlüsse gemäss Absatz 1 selbständig fasst.
-3 Für die Bereiche gemäss Absatz 1 kann der Regierungsrat [Fassung vom 16.6.1997] Richtlinien erlassen,
+3 Für die Bereiche gemäss Absatz 1 kann der Regierungsrat [Fassung vom 16. 6 .1997] Richtlinien
 
-insbesondere auch für die Schülerzahlen.
+erlassen, insbesondere auch für die Schülerzahlen.
 4 Die Erziehungsdirektion kann anstelle der Gemeinde verfügen, sofern deren Beschlüsse gemäss Absatz
 
 1 nicht den Richtlinien entsprechen.
@@ -680,6 +693,7 @@ Schulkommission
 
 Schulkommission besteht aus mindestens fünf Mitgliedern, welche auf eine Amtsdauer von vier Jahren
 gewählt werden. Die Wählbarkeit richtet sich nach den Bestimmungen des Gemeindegesetzes.
+
 2 Werden in einer Gemeinde auch Schülerinnen und Schüler aus andern Gemeinden unterrichtet, wird
 
 deren Vertretung in der Schulkommission oder die Teilnahme an deren Sitzungen mit beratender Stimme
@@ -761,10 +775,10 @@ Art. 54
 Amtliches Publikationsorgan
 Die Erziehungsdirektion gibt ein amtliches Publikationsorgan für das Bildungswesen heraus und bestimmt
 über die unentgeltliche Abgabe.
+
 Art. 55
 ... [Aufgehoben am 8. 9. 2004]
 Art. 56
-
 Schulversuche
 1 Die Erziehungsdirektion kann Schulversuche gestatten oder veranlassen, so insbesondere mit neuen
 
@@ -894,8 +908,8 @@ Klassenlektüre, Klassenaustausch unterstützen.
 Sprachgebiets im französischsprachigen und umgekehrt. [Fassung vom 5. 9. 2001]
 5. Schweizerschulen im Ausland
 Art. 63
-
 Der Kanton kann Schweizerschulen im Ausland, für die er das Patronat übernommen hat, unterstützen,
+
 insbesondere mit Beiträgen und Beratung.
 XII. Private Schulung
 1. Grundsatz
@@ -1175,7 +1189,9 @@ Artikel 2, 8a, 12, 17a, 18, 22, 23, 28, 35, 43, 47, 52, 57, 62 und 72 sowie die 
 Titels III,
 3. auf einen späteren Zeitpunkt und mit separatem RRB:
 Artikel 17 und Abschnitt III Ziffer 4 (Aufhebung des Dekretes vom 21. September 1971 über die
-besonderen Klassen und den Spezialunterricht der Volksschule).
+besonderen Klassen und den Spezialunterricht der Volksschule). [RRB 1620 vom 19. September
+2007, BAG 07–104, in Kraft am 1. 1. 2008]
+
 6.6.2002 G
 über die Aktiengesellschaft Berner Lehrmittel- und Medienverlag, BAG 02–70 (Art. 14), in Kraft am 1. 1.
 2003 bzw. 1. 7. 2002 (Art. 14b)
