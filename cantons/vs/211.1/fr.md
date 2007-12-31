@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "fr"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/96197/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/96198/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18982"
 format: "pdf"
 ---
@@ -16,6 +16,7 @@ Loi d'application
 du code civil suisse
 du 24 mars 1998
 _______________________________________________________________
+
 Le Grand Conseil du canton du Valais
 vu l'article 52 du Titre final du code civil suisse;
 vu les articles 31 et 42, alinéas 1 et 2 de la Constitution cantonale;
@@ -39,11 +40,8 @@ hommes.
 Titre 1: Application du droit privé fédéral
 Chapitre 1: Généralités
 Art. 2
-
 Affaires judiciaires et administratives
-
 1
-
 L'application du droit privé fédéral est confiée soit aux autorités administratives (chapitre 2 du titre premier) soit aux autorités judiciaires (chapitre 3
 du titre premier).
 2
@@ -52,10 +50,8 @@ attribuant la compétence de statuer aux autorités administratives, les autorit
 judiciaires sont seules compétentes, sous réserve des prescriptions contraires
 du droit fédéral.
 Art. 3
-1
-
 Affaires contentieuses et non contentieuses
-
+1
 La compétence des autorités judiciaires couvre les affaires contentieuses et
 les affaires non contentieuses.
 2
@@ -64,9 +60,7 @@ que définies par la loi fédérale d'orga nisation judiciaire.
 
 211.1
 -2Art. 4
-
 Révision du droit fédéral
-
 Dans la mesure nécessaire à l'adaptation aux nouvelles dispositions du droit
 fédéral, le Grand Conseil abroge et modifie la présente loi par une loi d'application au sens de la Constitution cantonale.
 
@@ -74,11 +68,8 @@ Chapitre 2: Affaires administratives civiles
 1. Compétence et procédure en général
 a) Dispositions générales
 Art. 55
-
 Droit applicable
-
 1
-
 Sous réserve des dispositions du droit fédéral, la loi sur la procédure et la
 juridiction administratives est applicable aux décisions relevant du droit civil
 prises par les autorités administratives.
@@ -93,32 +84,26 @@ les règles de l’appel. Le for est déterminé par l'article 88 de la présent
 
 b) Compétences particulières
 Art. 6
-
 Autorités de police
-
 Les autorités de la police municipale sont compétentes pour :
 1. prendre et/ou provoquer les mesures de sûreté nécessaires à l'égard de personnes atteintes de maladie mentale ou de faiblesse d'esprit, à la réquisition
 du chef de famille (art. 333 al. 3 CCS);
 2. recevoir les avis concernant les objets trouvés (art. 720 CCS).
 Art. 7
-
 Président de commune
-
 Le président de commune peut légaliser la signature d'une personne domiciliée dans sa commune (art. 195).
 Art. 81
-
 Conseil municipal
-
 Le conseil municipal est l'autorité compétente pour :
 1. surveiller les fondations relevant par leur but de la commune (art. 84 CCS),
 les décisions incombant exclusivement au Département compétent étant réservées;
 2. abrogé;
-
-211.1
--33. intenter l'action en contestation de la reconnaissance des articles 259, alinéa 2 et 260a, alinéa 1 CCS ou celle en annulation de l'adoption (art. 269a
+3. intenter l'action en contestation de la reconnaissance des articles 259, alinéa 2 et 260a, alinéa 1 CCS ou celle en annulation de l'adoption (art. 269a
 CCS), ainsi que défendre à l'action en paternité dans le cas de l'article 261,
 alinéa 2 CCS;
-4. interdire, dans l'intérêt des cultures, l'accès du public à des forêts ou pâturages (art. 699 al. 1 CCS), sans préjudice des décisions prises par les services forestiers dans l'exécution de la législation forestière fédérale et cantonale;
+
+211.1
+-34. interdire, dans l'intérêt des cultures, l'accès du public à des forêts ou pâturages (art. 699 al. 1 CCS), sans préjudice des décisions prises par les services forestiers dans l'exécution de la législation forestière fédérale et cantonale;
 5. poursuivre l'exécution de charges contenues dans des libéralités entre vifs
 ou à cause de mort, lorsque l'exécution de ces charges est dans l'intérêt de
 la commune (art. 482 CCS, 246 al. 2 CO).
@@ -158,12 +143,12 @@ la mise sous tutelle d'un condamné (art. 371 al. 2 CCS);
 ou à cause de mort, lorsque l'exé cution de ces charges intéresse le canton
 ou plusieurs districts (art. 482 CCS, 246 al. 2 CO);
 9. autoriser les établissements de crédit et les sociétés coopératives à pratiquer l'hypothèque sur le bétail (art. 885 CCS);
-
-211.1
--410. établir des contrats-types de travail (art. 359 à 360 CO), et étendre une
+10. établir des contrats-types de travail (art. 359 à 360 CO), et étendre une
 convention collective de travail (art. 7 al. 2 de la loi fédérale du 28 septembre 1956 permettant d'étendre le champ d'application de la convention
 collective de travail);
-10bis autoriser et surveiller l'activité à titre professionnel du mandataire dans le
+
+211.1
+-410bis autoriser et surveiller l'activité à titre professionnel du mandataire dans le
 mandat en mariage ou en partenariat, lorsque l'activité concerne des personnes venant de l'étranger (art. 406c al. 1 CO);
 11. autoriser les entrepositaires à émettre des papiers-valeurs pour les marchandises entreposées (art. 482 CO);
 12. reconnaître les asiles d'entretien viager et approuver leurs conditions d'admission et leurs règlements d'ordre intérieur (art. 522 et 524 CO);
@@ -212,18 +197,14 @@ Chaque commune constitue en principe un arrondissement tutélaire.
 Les communes peuvent convenir de constituer ensemble un arrondissement
 tutélaire unique en l'une des formes prévues pour le groupement de communes
 par la loi sur les communes.
-
-211.1
--53
-
+3
 Le Conseil d'Etat peut imposer la constitution d'un tel groupement lorsqu'une
 gestion rationnelle des affaires tutélaires l'exige.
-Art. 15
 
+211.1
+-5Art. 15
 Composition de l'autorité tutélaire
-
 1
-
 La chambre pupillaire est librement constituée par le conseil municipal ou le
 groupement de communes.
 2
@@ -247,13 +228,9 @@ de ces mesures;
 d) en cas de privation de liberté à des fins d'assistance, de libération ou de
 refus de libération.
 Art. 16
-
 Délibérations
-
 1
-
-La chambre pupillaire ne peut délibérer valablement que si trois de ses
-membres sont présents.
+La chambre pupillaire ne peut délibérer valablement que si trois de ses membres sont présents.
 2
 Dans les cas d'urgence, le président peut prendre seul une décision qui sera
 confirmée ou révoquée à la prochaine séance plénière.
@@ -278,20 +255,22 @@ une période de quatre ans.
 4
 La chambre de tutelle, dont aucun des membres présents n'est juriste, est
 assistée d'un greffier-juriste non membre désigné par la chambre elle-même.
-
-211.1
--65
-
+5
 Chaque membre de la chambre de tutelle minorisé lors d'une décision peut
 exiger que son opposition soit portée comme telle au procès-verbal.
-Art. 17a4
+
+211.1
+-6Art. 17a4
 
 b) Tribunal de district
 
 Le tribunal de district est autorité tutélaire de surveillance en matière de décisions de la chambre pupillaire ordonnant ou refusant des mesures d'interdiction, d'institution d'un conseil légal, d'une curatelle (art. 45ss), ou de protection de l'enfant (art. 55ss), ou lorsqu'elle a statué sur une requête en modification d'un jugement de divorce (art. 134 et 315b CCS).
 Art. 18
+
 Haute surveillance
+
 1
+
 Le Conseil d'Etat exerce la haute surveillance sur les chambres pupillaires et
 les chambres de tutelle.
 2
@@ -362,9 +341,9 @@ Conseil d'Etat.
 Les fondations non encore inscrites au registre du commerce et qui doivent
 l'être peuvent y être contraintes par l'autorité de surveillance.
 3
-Le juge de commune avise sans délai l'autorité de surveillance compétente
-de la création d'une fondation contenue dans une disposition pour cause de
-mort ouverte par lui.
+Le juge de commune avise sans délai l'autorité de surveillance compétente de
+la création d'une fondation contenue dans une disposition pour cause de mort
+ouverte par lui.
 Art. 24
 Devoir de renseigner
 1
@@ -384,12 +363,11 @@ Sauf décision contraire de l'office, le placement d'un enfant dans sa parenté
 n'est pas soumis à autorisation.
 3
 Les chambres pupillaires décident du placement d'un enfant après avoir obtenu l'autorisation de l'office.
+4
+Le Département compétent délivre les autorisations nécessaires aux institutions de placement.
 
 211.1
--84
-
-Le Département compétent délivre les autorisations nécessaires aux institutions de placement.
-Art. 26
+-8Art. 26
 Activité intermédiaire en vue de l'adoption
 L'office cantonal des mineurs est l'autorité compétente en matière d'activité
 intermédiaire en vue de l'adoption.
@@ -413,8 +391,7 @@ famille et sa composition.
 Art. 29
 Conseil de famille de droit cantonal
 1
-Dans tous les actes importants de la tutelle, la chambre pupillaire doit
-convoquer un conseil de famille de droit cantonal pour prendre son avis.
+Dans tous les actes importants de la tutelle, la chambre pupillaire doit convoquer un conseil de famille de droit cantonal pour prendre son avis.
 2
 Le conseil de famille se compose du conjoint et des parents et alliés majeurs
 et non interdits de la personne sous tutelle, jusqu'au deuxième degré inclusivement.
@@ -442,11 +419,8 @@ son incurie.
 
 211.1
 -9Art. 32
-
 Inventaire
-
 1
-
 L'inventaire d'entrée en fonction est dressé par le tuteur et par le secrétaire de
 la chambre pupillaire ou par un représentant désigné par cette autorité, dans
 les formes des articles 97 et suivants de la présente loi.
@@ -457,21 +431,15 @@ des articles 106 et 108 de la présente loi.
 Les modifications intervenues dans la fortune du pupille après l'inventaire
 sont ajoutées à celui-ci.
 Art. 33
-
 Valeurs et placements
-
 1
-
 Le Conseil d'Etat règle par ordonnance tout ce qui concerne la garde et la
 conservation des valeurs, objets précieux et documents importants du pupille.
 2
 Il fixe également par voie d'ordonnance la qualité des établissements susceptibles de recevoir des placements pupillaires.
 Art. 34
-
 Vente aux enchères des objets mobiliers
-
 1
-
 La vente d'objets mobiliers ou de droits du pupille estimés à 5000 francs et
 plus a lieu dans la forme d'une vente aux enchères publiques, à moins que
 l'autorité n'autorise une vente de gré à gré. Le Conseil d'Etat peut, par voie
@@ -485,11 +453,8 @@ chambre pupillaire, si l'estimation de l'inventaire d'entrée n'apparaît plus a
 La vente doit avoir été précédée d'une publication indiquant le lieu, le jour et
 l'heure des enchères.
 Art. 35
-
 Vente aux enchères des objets immobiliers
-
 1
-
 La vente aux enchères publiques des immeubles a lieu conformément à l'article 189 de la présente loi.
 2
 L'immeuble à vendre de gré à gré ou aux enchères, dont la valeur apparaît
@@ -505,29 +470,25 @@ Dépôt des comptes et du rapport
 Le tuteur est tenu de rendre compte de sa gestion une fois chaque deux ans
 au moins à la chambre pupillaire dont il dépend.
 2
-Il lui soumet, aux époques fixées par elle, des comptes ainsi qu'un rapport
-sur son activité pour la période échue.
-
-211.1
-- 10 Art. 37
-
+Il lui soumet, aux époques fixées par elle, des comptes ainsi qu'un rapport sur
+son activité pour la période échue.
+Art. 37
 Contenu des comptes
-
 1
-
 Le tuteur tient des comptes selon les exigences fixées par voie réglementaire
 par le Conseil d'Etat.
-2
-Les comptes doivent faire apparaître toutes les recettes et dépenses de l'année comptable, de même que l'état actuel de la fortune du pupille.
+
+211.1
+- 10 2
+
+Les comptes doivent faire apparaître toutes les recettes et dépenses de l'année
+comptable, de même que l'état actuel de la fortune du pupille.
 3
 Le tuteur doit tenir à disposition de la chambre pupillaire toutes les pièces
 justificatives des écritures comptables.
 Art. 38
-
 Examen et approbation
-
 1
-
 La chambre pupillaire approuve les comptes présentés, avec les modifications nécessaires.
 2
 Lorsqu'elle n'est pas en mesure de procéder elle-même aux rectifications
@@ -537,24 +498,16 @@ prend dans l'intervalle les mesures recommandées par l'intérêt du pupille.
 Le Conseil d'Etat fixe par ordonnance la procédure à suivre et les frais y
 relatifs.
 Art. 39
-
 Intervention de l'autorité de surveillance
-
 1
-
-La révision et l'approbation des comptes a lieu par la chambre de tutelle
-lorsqu'elle est saisie de la cause par la voie du recours de l'article 420 CCS, ou
-à la requête du pupille, de l'inspecteur des chambres pupillaires ou de tout
-intéressé.
+La révision et l'approbation des comptes a lieu par la chambre de tutelle lorsqu'elle est saisie de la cause par la voie du recours de l'article 420 CCS, ou à la
+requête du pupille, de l'inspecteur des chambres pupillaires ou de tout intéressé.
 2
 La chambre de tutelle requiert chaque année les comptes de tutelle privée
 relevant de son autorité.
 Art. 40
-
 Reddition des comptes
-
 1
-
 La reddition des comptes à la fin des fonctions de tuteur fait l'objet d'une
 séance à laquelle sont convoqués le pupille qui a le discernement et 16 ans
 révolus, ainsi que les membres du conseil de famille (art. 29).
@@ -564,17 +517,13 @@ finaux suffisamment tôt, lors de la convocation au plus tard.
 3
 Consignation est faite au procès-verbal de la présence ou des raisons de l'absence du pupille, ainsi que de ses déterminations.
 Art. 41
-1
-
 Autres prescriptions
-
+1
 Les comptes de tutelle approuvés sont collationnés et conservés avec les rapports, inventaires et pièces justificatives déposés, conformément aux prescriptions édictées par ordonnance du Conseil d'Etat.
 2
 Le Conseil d'Etat édicte également des prescriptions sur la forme des rapports, la reddition des comptes, l'intervention des autorités de tutelle et les
 tarifs relatifs à ces opérations.
-
-211.1
-- 11 Art. 42
+Art. 42
 Coopération des autorités tutélaires
 1
 Dans le cas où le consentement de l'autorité tutélaire est exigé par la loi pour
@@ -584,11 +533,15 @@ les actes de la tutelle (art. 421 CCS), le tuteur doit demander ce consentement
 Dans le cas où le consentement de l'autorité de surveillance est exigé par la
 loi pour les actes de la tutelle (art. 404 al. 3 et 422 CCS), le tuteur le requiert
 par écrit de la chambre pupillaire, qui transmet la requête avec sa décision préalable à la chambre de tutelle.
-3
+
+211.1
+- 11 3
+
 Si la requête est présentée par le pupille, le tuteur doit être consulté préalablement à la décision de la chambre pupillaire.
 4
-La chambre pupillaire procède aux actes d'instruction nécessaires et entend
-le conseil de famille (art. 29). Elle instruit également pour la chambre de tutelle, à sa requête (art. 422 CCS).
+La chambre pupillaire procède aux actes d'instruction nécessaires et entend le
+conseil de famille (art. 29). Elle instruit également pour la chambre de tutelle,
+à sa requête (art. 422 CCS).
 Art. 43
 Rémunération des tuteurs et curateurs
 1
@@ -623,10 +576,7 @@ La chambre pupillaire prononce l'interdiction et la mainlevée d'interdiction.
 2
 Elle instruit les causes d'interdiction d'office ou sur requête d'un juge, d'une
 autorité ou d'un médecin.
-
-211.1
-- 12 3
-
+3
 Ont qualité pour requérir l'interdiction en application des articles 369 et 370
 CCS le conjoint et les parents ou alliés de la personne à interdire, en ligne
 directe ou jusqu'au troisième degré en ligne collatérale, ainsi que l'autorité
@@ -639,7 +589,10 @@ Droit d'être entendu
 1
 L'intéressé doit être entendu par la chambre pupillaire siégeant au complet.
 Le détenu peut l'être par délégation dans le cadre de l'article 371 CCS.
-2
+
+211.1
+- 12 2
+
 L'audition n'est pas nécessaire si, au vu des données médicales réunies et
 confirmées par une rencontre avec l'intéressé, ce dernier n'est manifestement
 pas capable de discernement.
@@ -647,11 +600,8 @@ pas capable de discernement.
 La chambre pupillaire peut obliger l'intéressé à comparaître, le cas échéant,
 avec le concours de la force publique.
 Art. 48
-
 Instruction
-
 1
-
 Le président de la chambre pupillaire procède aux actes d'instruction nécessaires ou utiles.
 2
 Si l'instruction porte sur une maladie mentale ou une faiblesse d'esprit au
@@ -667,11 +617,8 @@ régis par les dispositions de la procédure civile, appliquées par analogie.
 La décision d'expertise est susceptible d'exécution forcée; les moyens de
 contrainte de la procédure civile sont applicables par analogie.
 Art. 49
-
 Mesures provisoires
-
 1
-
 En cas d'urgence, la chambre pupillaire prend les mesures provisoires. Elle
 peut notamment, à titre provisoire, nommer un tuteur, un conseil légal ou un
 curateur.
@@ -690,10 +637,7 @@ Audience d'interdiction
 Lorsque l'enquête est complète, le président convoque les parties à une
 séance de la chambre pupillaire en les informant que les pièces du dossier
 peuvent être consultées.
-
-211.1
-- 13 2
-
+2
 Tous témoins utiles à l'instruction sont d'office ou sur requête entendus à
 cette audience, les dispositions de la procédure civile sur la preuve par témoin
 s'appliquant par analogie.
@@ -705,7 +649,10 @@ Prononcé d'interdiction
 1
 Le prononcé ou le refus de l'interdiction est rendu après délibération à huis
 clos succédant à l'audience publique.
-2
+
+211.1
+- 13 2
+
 Le prononcé est notifié avec ses considérants dans les 20 jours suivant la
 délibération. Les parties peuvent requérir en outre la communication orale du
 dispositif 3 jours après la délibération.
@@ -724,11 +671,8 @@ Mainlevée d'interdiction
 Les dispositions qui précèdent sont applicables à l'instruction et au prononcé
 statuant sur une requête de mainlevée d'interdiction.
 Art. 53
-
 Frais et dépens
-
 1
-
 Le Conseil d'Etat édicte une ordonnance relative aux frais en matière de procédure d'interdiction et de mainlevée d'interdiction.
 2
 Les frais et dépens de la procédure d'interdiction sont à la charge :
@@ -753,16 +697,10 @@ La caisse communale supporte les frais et honoraires du conseil d'office qui
 ne peut en obtenir le paiement auprès de l'intéressé; elle peut exiger de ce
 dernier le remboursement de ses prestations dans un délai de 10 ans.
 
-211.1
-- 14 -
-
 f) Mesures de protection de l'enfant et des biens de l'enfant
 Art. 551
-
 Protection de l'enfant en général
-
 1
-
 La chambre pupillaire prend les mesures nécessaires, d'office ou sur requête,
 en application des articles 307 à 310, 312, 324 et 325 CCS.
 2
@@ -770,16 +708,16 @@ Elle peut demander, dans le cadre de la loi sur la protection des mineurs, la
 collaboration de l'office cantonal des mineurs.
 3
 Elle peut, au besoin, requérir l'aide de la force publique.
-4
+
+211.1
+- 14 4
+
 Elle se dessaisit du dossier en faveur du juge, d'office ou sur requête, lorsque
 l'action en divorce ou en séparation de corps est pendante, à moins qu'elle ne
 doive encore statuer en application du droit fédéral (art. 315a al. 3 CCS).
 Art. 56
-
 Mesures d'urgence
-
 1
-
 Le président de la chambre pupillaire prend, jusqu'aux délibérés de la chambre pupillaire, d'office ou sur requête, et sauf en cas de péril en la demeure,
 après avoir entendu les intéressés, les mesures d'urgence recommandées par
 les circonstances.
@@ -790,11 +728,8 @@ le juge saisi étant alors avisé des mesures d'urgence ainsi prises. A la requ�
 d'un intéressé, la mesure d'urgence peut être confirmée ou révoquée par la
 chambre pupillaire.
 Art. 574
-
 Retrait du droit de garde et de l'autorité parentale
-
 1
-
 Le président de la chambre pupillaire instruit d'office ou sur requête les mesures de retrait de la garde ou de l'autorité parentale.
 2
 Au terme de son instruction, il invite les intéressés à se déterminer sur l'éventualité d'un retrait de la garde ou de l'autorité parentale.
@@ -810,43 +745,47 @@ applicable.
 5
 Le recours au tribunal de district est réservé (art. 118).
 Art. 58
-
 Suppression des mesures et réintégration
-
 1
-
 Les autorités compétentes pour prononcer les mesures de protection de l'enfant le sont également pour leur modification et leur révocation.
 2
 Les articles 55 à 57 sont applicables par analogie.
 
 g) Privation de liberté à des fins d'assistance
-Art. 59
-1
-
+Art. 597
 Compétence
-
+1
 Le placement ou le maintien à des fins d'assistance d'une personne dans un
-
-211.1
-- 15 établissement est de la compétence de la chambre pupillaire du lieu de domicile ou, en cas de péril en la demeure, du lieu de séjour de l'intéressé (art. 397b
+établissement est de la compétence de la chambre pupillaire du lieu de domicile ou, en cas de péril en la demeure, du lieu de séjour de l'intéressé (art. 397b
 al. 1 CCS).
 2
-En outre, en cas de maladie psychique ou de péril en la demeure, tout médecin autorisé à pratiquer en Suisse peut ordonner la même mesure. La récusation du médecin est régie par la loi sur la procédure et la juridiction administratives; de plus, le médecin de l'établissement d'accueil ne peut fonctionner et
-doit s'abstenir de toute intervention dans la procédure (art. 397b al. 2 CCS).
-Art. 60
+En outre, en cas de maladie psychique ou de péril en la demeure, tout médecin autorisé en Suisse peut ordonner la même mesure. La récusation du médecin est régie par la loi sur la procédure et la juridiction administratives (art.
+397b al. 2 CCS).
 
+211.1
+- 15 3
+
+Préalablement à une décision de placement, la chambre pupillaire contacte
+les responsables de l'établissement qu'elle estime approprié dans le cas d'espèce pour s'assurer des possibilités d'admission.
+4
+Préalablement à une décision de placement en cas de maladie psychique ou de
+péril en la demeure, le médecin contacte les responsables de l'établissement qu'il
+estime approprié dans le cas d'espèce. Au besoin, le médecin-directeur des Institutions psychiatriques du Valais romand ou, pour les cas de patients hautsvalaisans, le médecin-chef du centre psychiatrique du Haut-Valais, prend les
+mesures nécessaires pour garantir une admission dans l'établissement le plus
+approprié.
+Art. 607
 Décision d'un médecin
-
 1
-
 Le médecin qui ordonne le placement ou le maintien d'un patient dans un
-établissement doit le faire par écrit sur la formule officielle après avoir :
+établissement doit le faire par écrit sur la formule officielle après avoir:
 a) personnellement examiné la personne concernée;
 b) entendu l'intéressé, ou ses proches s'il est incapable de discernement, à
 propos de la mesure envisagée;
-c) requis le concours d'un expert en cas de maladie psychique.
+c) requis le concours d'un expert en cas de maladie psychique s'il ne dispose
+pas lui-même de connaissances spécifiques en matière psychiatrique.
 2
-La décision doit être communiquée dans les 3 jours par le médecin à la personne en cause et à ses proches.
+La décision doit être communiquée dans les trois jours par le médecin à la
+personne en cause et à ses proches.
 3
 Le médecin informe la chambre pupillaire du domicile de l'intéressé et la
 direction de l'établissement de son admis sion.
@@ -860,16 +799,13 @@ Art. 61
 
 Traitement ambulatoire et contrôle posthospitalier d'une personne
 dépendante de la drogue
-
 Le médecin cantonal peut ordonner, après avoir entendu l'intéressé, le traitement ambulatoire ou le contrôle posthospitalier, au sens de la législation fédérale sur les stupéfiants notamment, indépendamment des mesures et règles de
 conduite imposées par le juge pénal.
 Art. 62
-1
-
 Décision de l'autorité tutélaire
-
-La procédure de placement à des fins d'assistance est régie par les articles
-46, 48, 50 et 54 de la présente loi, applicables par analogie.
+1
+La procédure de placement à des fins d'assistance est régie par les articles 46,
+48, 50 et 54 de la présente loi, applicables par analogie.
 2
 La chambre pupillaire entend la personne dont le placement est litigieux, si
 son état ne l'exclut pas, ainsi que son tuteur ou détenteur de l'autorité parentale, si elle est interdite ou mineure; les personnes assumant la charge de l'intéressé ou les requérants au placement sont aussi entendus.
@@ -922,7 +858,7 @@ Art. 66
 Arrondissements
 1
 Le canton du Valais est composé des six arrondissements du registre foncier
-suivants :
+suivants:
 – le premier, constitué des districts de Conches, de Rarogne oriental, de Brigue et de Viège, avec siège à Brigue;
 – le deuxième, constitué des districts de Rarogne occidental et de Loèche,
 avec siège à Loèche;
@@ -967,7 +903,7 @@ Le Conseil d'Etat fixe dans un règlement les dispositions relatives à la surve
 Art. 69
 Recours
 1
-Les recours contre les décisions du conservateur du regis tre foncier sont à
+Les recours contre les décisions du conservateur du registre foncier sont à
 adresser dans les 30 jours au Conseil d'Etat.
 2
 Le recours contre une décision du Conseil d'Etat est à adres ser dans les 30
@@ -996,11 +932,8 @@ de référence peut en demander le déplacement à ses frais.
 
 211.1
 - 18 Art. 73
-
 Emoluments
-
 1
-
 Toutes les opérations relatives à la tenue du registre foncier font l'objet
 d'émoluments fixés par une ordonnance du Conseil d'Etat.
 2
@@ -1012,11 +945,8 @@ Réquisitions
 Les notaires sont tenus de requérir d'office l'inscription au registre foncier des
 actes reçus par eux.
 Art. 75
-
 Glissements de terrain
-
 1
-
 Le périmètre des terrains en mouvement permanent au sens de l'article 660a
 CCS est établi conformément aux dispositions de la loi sur la mensuration
 officielle.
@@ -1024,11 +954,8 @@ officielle.
 Il peut également être établi dans le cadre de la procédure prévue par la législation sur l'agriculture et autres mesures en faveur de l'économie agricole (art.
 703 al. 3 CCS).
 Art. 76
-
 Autres dispositions sur la tenue du registre
-
 1
-
 Le Conseil d'Etat réglemente par ordonnance la tenue du registre foncier, y
 compris des plans cadastraux, dans la mesure où ils ne font pas l'objet de dispositions fédérales ou cantonales spéciales.
 2
@@ -1043,20 +970,17 @@ Principe
 La compétence et la procédure judiciaires dans les contestations civiles sont
 réglées, sous réserve du droit fédéral, dans la loi d'organisation judiciaire et
 dans le code de procédure civile.
-Art. 781,5
+Art. 781,5,7 Exceptions. 1. Juge de district
 1
-
-Exceptions. 1. Juge de district
-
 Indépendamment de la valeur litigieuse, le juge de district connaît des
 contestations civiles suivantes:
 1. la contestation d'un changement de nom (art. 30 al. 3 CCS);
 2. la constatation de l'état civil, de la vie ou du décès d'une personne (art. 42
 CCS);
+3. la contestation des décisions sociales dans l'association (art. 75 CCS);
 
 211.1
-- 19 3. la contestation des décisions sociales dans l'association (art. 75 CCS);
-4. l'exercice du droit d'accès aux données personnelles (art. 8 à 10 de la loi
+- 19 4. l'exercice du droit d'accès aux données personnelles (art. 8 à 10 de la loi
 fédérale du 19 juin 1992 sur la protection des données);
 5. toutes les décisions relatives aux effets généraux du mariage (art. 163 à
 165, 169 al. 2, 170 al. 2, 173 à 176, 178, 179 CCS, y compris le cas de
@@ -1099,34 +1023,37 @@ papiers-valeurs (art. 775 CCS);
 des articles 976 et 977 CCS, y compris le rétablissement en copropriété
 ordinaire d'un immeuble objet d'une mention de copropriété par étages
 (art. 33c de l'ordonnance fédérale sur le registre foncier);
+28. le retrait provisoire de la gestion dans la société en nom collectif, la société en commandite, la société en commandite par actions, la société à
 
 211.1
-- 20 28. le retrait provisoire de la gestion dans la société en nom collectif, la société en commandite, la société en commandite par actions, la société à
-responsabilité limitée et la société coopérative (art. 565 al. 2, 603, 767,
-814, 890 CO), lorsqu'il a un caractère contentieux;
+- 20 responsabilité limitée et la société coopérative (art. 565 al. 2, 603, 767,
+815 al. 2, 890 CO), lorsqu'il a un caractère contentieux;
 29. la nomination et la révocation des liquidateurs dans les sociétés commerciales et la société coopérative lorsqu'elles ont un caractère contentieux
-(art. 583 al. 2, 619 al. 1, 741 al. 2, 770 al. 2, 823, 913 al. 1 CO);
+(art. 583 al. 2, 619 al. 1, 741 al. 2, 770 al. 2, 826 al. 2, 908, 913 al. 1 CO);
 30. l'exercice du droit de contrôle des actionnaires, coopérateurs ou associés
 d'une société anonyme, d'une société en commandite par actions, d'une
 société à res ponsabilité limitée ou d'une société coopérative (art. 697 al.
-4, 764 al. 2, 819 al. 2, 857 al. 3 CO);
+4, 764 al. 2, 802 al. 4, 857 al. 3 CO);
 31. l'exercice du droit de consultation des créanciers sociaux (art. 697h al. 2
-CO);
+et 801 CO);
 32. les décisions judiciaires en matière de contrôle de la société anonyme
 (art. 697a al. 2, 697b, 697c, 697d al. 2, 697e, 697g al. 1 CO);
-33. la révocation d'un réviseur par un actionnaire ou un créancier (art. 727e
-al. 3 CO);
+33. les carences dans l'organisation de l'association, de la société anonyme,
+de la société en commandite par actions, de la société à responsabilité limitée et de la société coopérative lorsqu'elles ont un caractère contentieux (art. 69c CCS, art. 731b, 764 al. 2, 819, 831 al. 2, 908 CO);
+bis
+33. le maintien de l'inscription de la société au registre du commerce (art.
+938a al. 2 CO);
 34. les décisions judiciaires prévues par les dispositions finales de la loi fédérale du 4 octobre 1991 sur la révision du droit des sociétés anonymes.
 2
-Les contestations prévues à l'alinéa 1er sont tranchées:
+Les contestations prévues à l'alinéa 1 sont tranchées:
 a) en procédure sommaire, s'agissant des contestations prévues aux chiffres 3
-à 8, 12, 13, 15, 18, 20 à 26 et 28 à 33;
+à 8, 12, 13, 15, 18, 20 à 26 et 28 à 33bis;
 b) en procédure accélérée, s'agissant des contestations prévues aux chiffres 9
 à 11;
 c) selon les règles ordinaires fixant la procédure applicable, s'agissant des
 contestations prévues aux chiffres 1, 2, 14, 16, 17, 19, 27 et 34.
 3
-Les juge ments peuvent être attaqués par un appel ou un pourvoi en nullité
+Les jugements peuvent être attaqués par un appel ou un pourvoi en nullité
 conformément aux articles 22 et 23 du code de procédure civile.
 Art. 79
 2. Tribunal cantonal
@@ -1138,10 +1065,8 @@ Droit du travail
 La compétence et la procédure applicable en matière de litige relevant du droit
 du travail sont réglées dans une loi spéciale.
 Art. 81
-1
-
 Annotation au registre foncier
-
+1
 L'annotation d'une inscription provisoire au registre foncier au sens de l'article 961, alinéa 3 CCS a lieu dans les formes des mesures provisionnelles.
 2
 Il en va de même de l'annotation d'une restriction au droit d'aliéner au sens
@@ -1184,7 +1109,7 @@ Art. 84
 Tâches en droit cantonal
 1
 En sus des charges prévues par l'article 274a CO, la commission cantonale
-de conciliation assure par son secrétariat :
+de conciliation assure par son secrétariat:
 a) l'établissement des formules de congé ainsi que d'avis motivés de majoration et de modification unilatérale du contrat;
 b) le dépôt de ces formules auprès des greffes communaux ainsi que le
 contrôle d'un nombre suffisant de celles-ci à disposition dans ces offices;
@@ -1197,15 +1122,15 @@ commerciaux est tenue principalement par le secrétariat de la commission et
 accessoirement par les membres de la commission.
 Art. 85
 Procédure
-Sont, en outre, applicables les règles suivantes :
+Sont, en outre, applicables les règles suivantes:
 a) Les parties sont tenues de se présenter personnellement devant la commission. Elles peuvent se faire assister. La représentation est exclue, sauf circonstances particulières sur lesquelles le président de la commission statue.
 b) La cause est instruite même en l'absence des parties. En cas d'action téméraire ou si une partie ne comparaît pas sans motif valable, les frais et les
 dépens peuvent lui être mis à charge.
 c) La commission statue sur la base de pièces produites ainsi que des déclarations résumées au procès-verbal de séance; des preuves complémentaires
+peuvent être requises d'office ou sur proposition, notamment sous forme
 
 211.1
-- 22 peuvent être requises d'office ou sur proposition, notamment sous forme
-d'interrogatoire de parties, d'audition de témoins, de production de nouvelles pièces, ainsi que d'inspection des locaux loués.
+- 22 d'interrogatoire de parties, d'audition de témoins, de production de nouvelles pièces, ainsi que d'inspection des locaux loués.
 d) Le prononcé mentionne brièvement les opérations de l'instruction, les faits
 de la cause et les motifs. Il est communiqué sans retard aux parties par pli
 recommandé, avec indication des voies de droit ouvertes.
@@ -1221,11 +1146,8 @@ devant le juge civil.
 2. Juridiction civile non contentieuse
 2.1 Dispositions générales
 Art. 87
-
 Principes
-
 1
-
 La compétence et la procédure judiciaire dans les affaires civiles non contentieuses sont réglées par la présente loi à défaut de disposition spéciale du droit
 fédéral.
 2
@@ -1255,13 +1177,12 @@ c) en matière mobilière, au lieu de situation de l'objet, ou des objets d'un p
 d) à défaut, au domicile du demandeur.
 
 211.1
-- 23 Art. 891
-Compétence matérielle générale
+- 23 Art. 891,7 Compétence matérielle générale
 1
 Le juge de district est compétent pour statuer sur toute affaire civile non
 contentieuse qui n'a pas été attribuée à une autre autorité.
 2
-Il est notamment compétent en matière de :
+Il est notamment compétent en matière de:
 1. déclaration d'absence (art. 35ss CCS);
 2. rectification de l'état civil (art. 42 CCS);
 3. convocation de l'assemblée générale d'une personne morale (art. 64 CCS,
@@ -1332,26 +1253,33 @@ de l'obligation garantie par cautionnement solidaire (art. 496 al. 2 CO);
 39. la suspension de la poursuite dirigée contre la caution (art. 501 al. 2 CO);
 40. la fixation du mode de liquidation dans la société en nom collectif et la
 société en commandite simple (art. 585 al. 3, 619 al. 1 CO);
-41. la nomination et la révocation des liquidateurs dans les sociétés commerciales et la société coopérative, lorsqu'elles ont un caractère non contentieux (art. 583 al. 2, 619 al. 1, 741 al. 2, 770 al. 2, 823, 913 al. 1 CO);
-42. le retrait de la gestion dans la société en nom collectif, la société en commandite simple, la société en commandite par actions, la société à responsabilité limitée et la société coopérative lorsqu'elle a un caractère non
-contentieux (art. 565 al. 2, 603, 767 al. 1, 814, 890 CO);
+41. la nomination et la révocation des liquidateurs dans les sociétés commerciales et la société coopérative, lorsqu'elles ont un caractère non contentieux (art. 583 al. 2, 619 al. 1, 741 al. 2, 770 al. 2, 826 al. 2, 913 al. 1
+CO);
+42. le retrait de la gestion dans la société en nom collectif, la société en
+commandite simple, la société en commandite par actions, la société à
+responsabilité limitée et la société coopérative lorsqu'elle a un caractère
+non contentieux (art. 565 al. 2, 603, 767, 815 al. 2, 890 CO);
 43. la désignation de l'expert devant assurer l'exercice des droits de contrôle
 du commanditaire (art. 600 al. 3 CO);
 44. les mesures en cas d'avis de surendettement dans la société anonyme, la
-société en commandite par actions, la société à responsabilité limitée ou
-la société coopérative (art. 725, 725a, 729b, 743 al. 2, 764 al. 2, 817, 903
-CO);
-45. la désignation de l'organe de révision et sa révocation (art. 727f CO);
+société en commandite par actions, la société à responsabilité limitée ou la
+société coopérative (art. 725, 725a, 728c al. 3, 729c, 743 al. 2, 764 al. 2,
+820, 903 CO);
+45. les carences dans l'organisation de l'association, de la société anonyme,
+de la société en commandite par actions, de la société à responsabilité limitée et de la société coopérative lorsqu'elles ont un caractère non
+contentieux (art. 69c CCS, art. 731b, 764 al. 2, 819, 831 al. 2, 908, 941a
+al. 1 et 3 CO);
 46. la consignation du montant de la lettre de change ou du billet à ordre (art.
 1032, 1098 CO);
-47. les mesures à prendre en cas d'extinction des pouvoirs d'un représentant
+
+211.1
+- 25 47. les mesures à prendre en cas d'extinction des pouvoirs d'un représentant
 de la communauté des créanciers dans les emprunts par obligations, ou
 leur révocation (art. 1162 CO);
 48. la convocation de l'assemblée générale de la communauté des créanciers
-dans les emprunts par obligations (art. 1165 CO).
-
-211.1
-- 25 Art. 90
+dans les emprunts par obligations (art. 1165 CO);
+49. l'autorisation de réinscrire au registre du commerce une société de personnes ou une personne morale radiée et la désignation d'un liquidateur.
+Art. 90
 Juge de commune
 1
 Le juge de commune est compétent pour:
@@ -1376,11 +1304,8 @@ Le juge de commune participe en outre à la procédure de purge hypothécaire
 (art. 828ss CCS) et aux ventes aux enchères publiques (art. 236, 435 CO),
 conformément aux dispositions de la présente loi (art. 176, 188).
 Art. 91
-
 Requête et procédure
-
 1
-
 La requête peut être présentée par écrit ou, exceptionnellement, par oral; si
 elle est présentée oralement, elle doit être confirmée par la signature du procès-verbal à la première audition du requérant.
 2
@@ -1396,25 +1321,25 @@ Opposition ou adhésion d'un tiers
 Celui qui a un intérêt légitime à l'aboutissement ou au non-aboutissement de
 la requête du demandeur peut prendre des conclusions dans ce sens et acquiert
 par là les droits et les obligations d'une partie.
-Art. 93
-1
 
+211.1
+- 26 Art. 93
 Jugement et voies de recours
-
+1
 Le jugement est communiqué sans délai aux parties dans la forme des actes
 de la procédure civile.
 2
 Les voies de l'appel et du pourvoi en nullité sont ouvertes conformément aux
 dispositions de la procédure civile.
 
-211.1
-- 26 -
-
 2.2 Procédures spéciales
 a) Déclaration d'absence
 Art. 94
+
 Procédure d'enquête
+
 1
+
 La requête en déclaration d'absence est motivée et présentée par écrit. Lorsque la procédure doit être engagée d'office (art. 550 CCS), le curateur des
 biens de l'absent ou l'administrateur officiel de la succession dévolue à l'absent ont qualité pour la requérir.
 2
@@ -1427,12 +1352,15 @@ sommation est également publiée par trois fois, à trois mois de distance, au
 Bulletin officiel du canton du Valais. La première de ces publications fait
 partir le délai de l'article 36, alinéa 3 CCS.
 4
-Le juge de district prend les mesures de sûreté nécessaires relatives aux
-biens de l'absent pendant la procédure et recherche d'éventuelles dispositions à
+Le juge de district prend les mesures de sûreté nécessaires relatives aux biens
+de l'absent pendant la procédure et recherche d'éventuelles dispositions à
 cause de mort.
 Art. 95
+
 Jugement de la requête
+
 1
+
 L'ordonnance d'enquête est révoquée et la requête de déclaration d'absence
 rejetée si l'absent réapparaît, si son décès est établi ou si l'on donne de ses
 nouvelles en cours d'instance.
@@ -1451,6 +1379,9 @@ après publication du jugement d'absence et moyennant dépôt préalable des sû
 2
 L'inventaire estimatif des biens de l'absent précède l'envoi en possession.
 
+211.1
+- 27 -
+
 abis ) Divorce sur requête commune
 Art 96a1 Procédure de première instance
 1
@@ -1462,10 +1393,7 @@ pas fait l'objet d'un accord (art. 112 al. 3 CCS) et sur le sort des enfants (ar
 2
 Il est compétent pour ordonner les mesures provisoires nécessaires (art. 137
 CCS).
-
-211.1
-- 27 3
-
+3
 Outre les exigences posées par le droit fédéral, la requête commune doit être
 présentée par écrit et contenir :
 a) l'identité et le domicile des conjoints;
@@ -1496,20 +1424,18 @@ déposer un mémoire-demande;
 b) à défaut de remplacement, il rend un jugement refusant le divorce sur requête commune.
 Art. 96b1 Procédure de recours
 1
-
 Le jugement prononçant ou refusant le divorce sur requête commune est
 susceptible d'appel au Tribunal cantonal.
 2
 Lorsque, à titre préjudiciel, le Tribunal cantonal conclut que la partie du jugement attaqué doit être modifiée, le président de la Cour fixe à la partie adverse un délai de 30 jours pour exercer son droit de révocation au sens de l'article 149 alinéa 2 CCS.
 3
 La partie adverse qui entend exercer son droit de révocation doit le faire en la
-forme écrite dans le délai utile.
+
+211.1
+- 28 forme écrite dans le délai utile.
 4
 Si le droit de révocation est correctement exercé, le Tribunal cantonal impartit à chaque époux un délai pour remplacer la requête commune en divorce par
 une demande unilatérale (art. 113 CCS). En cas de remplacement, la procédure devient contentieuse; la cause est transmise au juge de dis trict initialement saisi de la requête commune.
-
-211.1
-- 28 -
 
 ater) Représentation de l'enfant
 Art. 96c1 Principes
@@ -1533,39 +1459,36 @@ b) De l'inventaire en général
 Art. 97
 Principes
 1
-L'inventaire est dressé sous la surveillance du juge de district par un notaire
+L'inventaire est dressé sous la surveillance du juge de dis trict par un notaire
 qu'il a désigné à cet effet, dans le cas des articles 195a, 581 et 763 CCS.
 2
 L'inventaire est un procès-verbal authentique où chaque objet, ou groupe
 d'objets, est désigné spécialement par un numéro d'ordre et son estimation
 chiffrée.
 Art. 98
-
 Etablissement
-
 1
-
 Les passifs et les actifs sont inventoriés séparément.
+2
 Les biens meubles sont inventoriés en premier, les biens immobiliers ensuite.
 3
 Les titres et créances, le contenu des livres de comptes et de commerce sont
 inventoriés à part.
 4
-Les immeubles et droits immobiliers sont portés à l'inventaire avec leur désignation cadastrale, les parcelles étant éga lement désignées par leur contenance et leur nature.
+Les immeubles et droits immobiliers sont portés à l'inventaire avec leur désignation cadastrale, les parcelles étant éga lement désignées par leur contenance
+et leur nature.
 5
 Les biens sis hors du canton, ceux en possession de tiers, ou les objets revendiqués par des tiers, sont indiqués comme tels.
 6
 Les dispositions relatives au bénéfice d'inventaire sont au surplus réservées
 (art. 105ss).
-2
 
-Art. 99
+211.1
+- 29 Art. 99
 Estimation
 Lorsque cela est nécessaire, l'estimation des biens est établie avec le concours
 d'un ou de plusieurs experts.
-
-211.1
-- 29 Art. 100 Inventaire conservatoire de la succession
+Art. 100 Inventaire conservatoire de la succession
 1
 Le juge de commune est compétent pour dresser l'inventaire conservatoire
 des articles 490 et 553 CCS.
@@ -1608,47 +1531,36 @@ provisoirement à l'usage des personnes ayant vécu en ménage commun avec le
 défunt les vivres et objets nécessaires.
 2
 Procès-verbal est dressé des opérations.
-3
+
+211.1
+- 30 3
+
 Les scellés sont apposés nonobstant toute opposition, les revendications de
 tiers étant consignées au procès-verbal.
 4
 Les clés des verrous sur lesquels ont été apposés les scellés restent jusqu'à
 leur levée en mains du juge.
-
-211.1
-- 30 Art. 104
-
-Levée des scellés
-
+Art. 104 Levée des scellés
 1
-
 Les scellés sont levés lors de l'inventaire de la succession.
+2
 Lorsqu'il n'y a pas lieu à inventaire, ils sont levés d'office ou sur requête,
 aussitôt que le permettent les circonstances.
 3
 Si, lors de la levée des scellés, le juge constate des indices de fraude ou de
 rupture, il en dresse constat et en informe l'autorité judiciaire pénale.
-2
 
 d) Du bénéfice d'inventaire et de la liquidation officielle
-Art. 105
-
-Principes et mesures conservatoires
-
+Art. 105 Principes et mesures conservatoires
 1
-
 Les dispositions qui suivent sont applicables à la procédure de bénéfice d'inventaire des articles 580 et suivants CCS, ainsi qu'à l'inventaire en cas de dévolution à la corporation publique (art. 592 CCS).
 2
 Le juge de district saisi d'une requête de bénéfice d'inventaire déposée dans
 le délai légal ou dans un délai prolongé pour de justes motifs, prend d'office
 les mesures de sûreté nécessaires à la conservation et à l'administration de la
 succession.
-Art. 106
-
-Inventaire
-
+Art. 106 Inventaire
 1
-
 L'inventaire est dressé conformément aux articles 583 et 591 CCS, ainsi
 qu'aux articles 97 à 99 de la présente loi.
 2
@@ -1662,11 +1574,8 @@ Les droits grevant les immeubles du défunt sont indiqués séparément.
 L'inventaire est complété par l'extrait du registre foncier, l'extrait de cadastre
 avec déclaration des charges, les extraits de comptes et tous autres documents
 utiles.
-Art. 107
+Art. 107 Administration
 1
-
-Administration
-
 Jusqu'à la déclaration des héritiers, et sous réserve de l'administration officielle, le notaire qui a dressé l'inventaire administre la succession conformément aux prescriptions légales (art. 585, 586, 588 CCS).
 2
 Les objets mobiliers qui pourraient être facilement détériorés, le numéraire et
@@ -1676,13 +1585,14 @@ confiés à la garde d'une personne désignée par le juge de district.
 Les objets dont la conservation serait dispendieuse, préjudiciable aux ayants
 droit ou susceptibles de dépérissement ou de prompte dépréciation sont vendus aux enchères publiques, de gré à gré ou liquidés par l'administrateur ou le
 notaire chargé de l'inventaire, avec l'autorisation expresse du juge de district.
-4
+
+211.1
+- 31 4
+
 Le juge de district prend les mesures nécessaires pour la conservation de
 l'entreprise du défunt au vu des circonstances. Il tient compte du nombre et de
 la qualification des différents héritiers, ainsi que de l'intérêt des créanciers.
-
-211.1
-- 31 Art. 108 Sommation publique
+Art. 108 Sommation publique
 1
 La sommation publique des articles 582 et 595 CCS porte avis que les créanciers doivent annoncer dans le délai fixé la nature et le montant de leurs
 créances, et produire les pièces justificatives éventuelles. Elle invite également les débiteurs du défunt à déclarer dans le même délai leurs dettes.
@@ -1700,12 +1610,8 @@ d'un mois, en lui rappelant qu'un silence équivaut à l'acceptation de la succe
 3
 Les demandes de prolongation du délai sont motivées et déposées par écrit.
 Si la prolongation dépend du règlement d'une contestation intéressant l'héritier, il lui impartit un délai pour ouvrir action.
-Art. 110
-
-Liquidation officielle
-
+Art. 110 Liquidation officielle
 1
-
 La requête de liquidation officielle est faite par écrit; le créancier indique en
 outre les motifs.
 2
@@ -1719,9 +1625,8 @@ désigner pour la liquidation un autre adminis trateur que le notaire qui a dres
 l'inventaire, ou prendre, à la requête écrite d'un légataire, les mesures de sûreté
 de l'article 594, alinéa 2 CCS.
 4
-Si la liquidation officielle est ordonnée après bénéfice d'inventaire, les
-créanciers et débiteurs qui se sont déjà annoncés sont dispensés de s'annoncer
-à nouveau; les inventaires exis tants sont simplement complétés.
+Si la liquidation officielle est ordonnée après bénéfice d'inventaire, les créanciers et débiteurs qui se sont déjà annoncés sont dispensés de s'annoncer à
+nouveau; les inventaires existants sont simplement complétés.
 5
 Les articles 98, 105, 106 et 108 de la présente loi sont applicables en matière
 de liquidation officielle.
@@ -1732,53 +1637,46 @@ Art. 111 Compétence du juge
 1
 La compétence et la procédure en matière de privation de liberté à des fins
 d'assistance sont régies par les articles 59 à 64 de la présente loi.
-2
-Le juge de district peut être saisi :
-a) d'une décision de placement ou d'un refus de libération, par la personne
-placée ou l'un de ses proches, conformément au droit fédéral;
 
 211.1
-- 32 b) d'un refus de placement ou d'une décision de libération, par les proches de
+- 32 2
+
+Le juge de district peut être saisi:
+a) d'une décision de placement ou d'un refus de libération, par la personne
+placée ou l'un de ses proches, conformément au droit fédéral;
+b) d'un refus de placement ou d'une décision de libération, par les proches de
 la personne placée au sens de l'article 397a, alinéa 2 CCS, le tuteur ou le
 détenteur de l'autorité parentale, dans les 10 jours dès qu'ils ont eu connaissance de la décision contestée;
 c) d'une contestation par l'intéressé ou par ses proches d'un traitement administré contre la volonté de la personne placée ou libérée, et qui n'est pas
 impérativement justifié par l'amélioration sensible et durable de son état,
 ou lorsque le traitement est administré à une personne incapable de discernement, s'il n'est pas adapté à sa situation personnelle.
-Art. 112
-
-Procédure
-
+Art. 1127 Procédure
 1
-
-Le juge de district examine d'office s'il y a lieu d'ordonner l'effet suspensif
-de la mesure contestée.
+Le juge de district examine d'office s'il y a lieu d'ordonner l'effet suspensif de
+la mesure contestée.
 2
 Il établit d'office, sans forme ni délai, les faits pertinents de la cause.
 3
 Il entend personnellement la personne dont le placement ou le traitement est
 litigieux, et dresse procès-verbal de cette audition.
 4
-Les personnes placées citées par le juge seront accompagnées au tribunal par
-le personnel de l'établissement. Si ces personnes sont intransportables, le juge
-se déplacera au lieu de leur séjour.
+Le juge convient avec les responsables de l'établissement d'accueil des
+modalités d'audition de la personne placée.
 5
 S'il s'agit d'un malade psychique, le juge requerra l'avis d'un expert.
 6
 Dès la première citation, le juge informe la personne en cause que les dispositions sur l'assistance judiciaire s'appliquent, de même que celles sur le
 conseil d'office (art. 397f al. 2 CCS).
 7
-La décision du juge est rendue par écrit et brièvement motivée. Dans la règle, il ne devra pas s'écouler plus d'un mois entre le dépôt écrit de la demande
-et la notification de la décision.
+La décision du juge est rendue par écrit et brièvement motivée. Dans la règle,
+il ne devra pas s'écouler plus d'un mois entre le dépôt écrit de la demande et la
+notification de la décision.
 8
 Les règles du code de procédure civile sont au surplus applicables à la notification de la décision judiciaire.
 9
 La décision indiquera la voie et le délai de recours.
-Art. 113
-
-Appel
-
+Art. 113 Appel
 1
-
 Il peut être fait appel dans les 30 jours au Tribunal cantonal contre la décision du juge de district.
 2
 Le président de la Cour décide d'office, dès l'entrée du dossier, s'il y a lieu
@@ -1812,13 +1710,10 @@ L'alinéa 1 s'applique aux requêtes tendant à la mainlevée de la mesure tuté
 Art. 1164 Forme et délai
 Le prononcé est attaqué par le dépôt d'un mémoire écrit déposé auprès du
 tribunal de district dans les dix jours dès notification de la décision.
-Art. 1174
-
-Caractère appellatoire
-
+Art. 1174 Caractère appellatoire
 1
-
 Le dépôt du mémoire a l'effet d'un appel.
+2
 L'appelant et les autres parties à la procédure sont entendus, et peuvent requérir de nouvelles mesures d'instruction. Il n'y a pas d'appel joint.
 3
 La chambre pupillaire se détermine sur les conclusions de l'appelant.
@@ -1831,14 +1726,10 @@ Une fois l'instruction terminée, le tribunal de district statue en dernière in
 Tribunal fédéral (art. 44 lettres d et e de la loi fédérale d'organisation judiciaire).
 7
 Les articles 52 à 54 de la présente loi sont au surplus applicables.
-2
 
 g) Appel au tribunal de district en matière de protection de l'enfant, de modification du jugement de divorce et d'autres mesures tutélaires
-Art. 1184
+Art. 1184 Appel au tribunal de district
 1
-
-Appel au tribunal de district
-
 Les décisions de la chambre pupillaire prises en matière de protection de
 l'enfant (art. 55) ou sur requête en modification du jugement de divorce (art.
 134 et 315b CCS) peuvent être déférées au tribunal de district qui statue en
@@ -1855,12 +1746,8 @@ se déterminer sur l'appel.
 - 34 -
 
 h) De la reconnaissance de paternité
-Art. 119
-
-Reconnaissance de paternité
-
+Art. 119 Reconnaissance de paternité
 1
-
 La reconnaissance de paternité devant le juge a lieu par déclaration faite en
 personne devant le juge saisi de l'action du droit de la filiation. Elle est transmise, outre aux autorités prévues par le droit fédéral de l'état civil, à la mère, à
 l'enfant ou aux descendants de ce dernier s'il est décédé, ainsi qu'aux communes d'origine et de domicile de l'enfant.
@@ -1911,24 +1798,16 @@ Les frais d'évacuation, de garde et de décision sont mis à la charge de l'usu
 Titre 2: Droit cantonal complémentaire et organique
 Chapitre 1 : Dispositions de droit cantonal complémentaire
 a) Dispositions générales
-Art. 124
-
-Partie générale
-
+Art. 124 Partie générale
 1
-
 Les principes généraux du code civil suisse sont applicables à titre de droit
 civil valaisan supplétif, à moins que la présente loi n'en dispose différemment.
 2
 La compétence et la procédure judiciaires en matière de causes de droit civil
 cantonal sont fixées par le code de procédure civile et la loi d'organisation
 judiciaire, à moins que la présente loi n'en dispose différemment.
-Art. 125
-
-Coutumes et usages locaux
-
+Art. 125 Coutumes et usages locaux
 1
-
 Lorsque la présente loi ne réglemente pas exhaustivement une question laissée au droit cantonal par le droit fédéral, les coutumes et usages locaux en
 vigueur dans les différentes parties du canton conservent leur force obligatoire.
 2
@@ -1952,11 +1831,8 @@ réserve des dispositions légales impératives;
 b) par la présente loi, à défaut par l'usage local;
 c) subsidiairement, par les dispositions de la société coopérative appliquées à
 titre de droit cantonal supplétif.
-Art. 127
+Art. 127 Acquisition de la personnalité juridique
 1
-
-Acquisition de la personnalité juridique
-
 Les sociétés d'allmends et autres consortages acquièrent la personnalité morale par l'approbation de leurs statuts ou règlements par le Conseil d'Etat.
 L'approbation n'est accordée que si le but social n'implique pas la mise en
 place d'une structure commerciale ou industrielle propre aux corporations de
@@ -2003,8 +1879,8 @@ Chaque société tient un registre des consorts.
 Sauf disposition contraire des statuts, lorsque les droits des consorts emportent jouissance de droits d'alpages ou de bisses, ou autres semblables, le
 droit de vote à l'assemblée générale est proportion de l'importance des parts.
 4
-Les statuts peuvent ne conférer le droit de participer à l'assemblée générale
-et d'autres droits sociaux qu'à certains consorts (allodiateurs). Les non-allodiateurs conservent alors le droit à être renseignés sur la gestion.
+Les statuts peuvent ne conférer le droit de participer à l'assemblée générale et
+d'autres droits sociaux qu'à certains consorts (allodiateurs). Les non-allodiateurs conservent alors le droit à être renseignés sur la gestion.
 5
 Il ne peut être porté atteinte par décision sociale à la substance des droits
 d'un consort, qu'il soit ou non allodiateur.
@@ -2018,9 +1894,9 @@ statuts.
 211.1
 - 37 2
 
-Le transfert est subordonné au respect de la forme écrite; demeure réservée
-la forme authentique lorsque les droits sont immatriculés au registre foncier.
-Le transfert est en outre porté dans le registre des consorts.
+Le transfert est subordonné au respect de la forme écrite; demeure réservée la
+forme authentique lorsque les droits sont immatriculés au registre foncier. Le
+transfert est en outre porté dans le registre des consorts.
 3
 Les dispositions du droit civil fédéral sont réservées si la part aliénée fait
 partie d'une entreprise agricole (art. 5 lettre b de la loi fédérale sur le droit
@@ -2063,7 +1939,10 @@ A défaut d'héritier, la succession ouverte dans le canton du Valais est dévol
 par moitié à l'Etat et par moitié à la commune du dernier domicile du défunt.
 
 211.1
-- 38 Art. 138 Partage successoral
+- 38 Art. 138
+
+Partage successoral
+
 En matière de partage successoral, les articles 862 et 863 du code civil valaisan restent en vigueur à titre d'usage local dont la teneur est la suivante :
 Art. 862
 Dans la formation et composition des lots, on doit éviter autant que possible
@@ -2075,9 +1954,12 @@ L'inégalité des lots en nature se compense par un retour, soit en créances, s
 en argent.
 
 f) De la propriété en général
-Art. 139 Parties intégrantes
+Art. 139
+
+Parties intégrantes
+
 Sont réputées parties intégrantes selon l'usage local valaisan, dans les limites
-du code civil suisse :
+du code civil suisse:
 1. les objets scellés d'une façon quelconque au bâtiment, lorsqu'ils ne peuvent
 être détachés sans être fracturés ou détériorés, ou sans briser ou détériorer
 la partie du fonds à laquelle ils sont attachés;
@@ -2088,7 +1970,10 @@ nature, sont exclusivement destinées à l'usage d'un immeuble, telles que
 portes, fenêtres, doubles-fenêtres, volets, installations d'irrigation, couvercles de fontaines et de fosses, et autres choses semblables;
 3. dans les fonds industriels, les objets fixés à l'immeuble, tels que roues à
 eau, turbines, machines, dynamos, ascenseurs, chaudières, ventilateurs, etc.
-Art. 140 Accessoires
+Art. 140
+
+Accessoires
+
 Sont réputés accessoires selon l'usage local valaisan, dans les limites du code
 civil suisse :
 1. les effets mobiliers attachés à un fonds à perpétuelle demeure, tels que clés,
@@ -2099,14 +1984,15 @@ glaces, tableaux et autres ornements d'une habitation;
 les échalas et tuteurs, dès qu'ils ont été employés une fois, mais non pas le
 bétail appartenant à l'exploitation agricole.
 
+211.1
+- 39 -
+
 g) Des rapports de voisinage en général
 Art. 141 1. Installations nuisibles
 1
 A moins qu'il ne fasse du côté de son fonds un mur ou un contre-mur pour
 éviter de nuire au voisin, nul ne peut établir:
-
-211.1
-- 39 a) des puits, citernes, fosses d'aisance ou toute excavation nuisible au voisin à
+a) des puits, citernes, fosses d'aisance ou toute excavation nuisible au voisin à
 une distance moindre de deux mètres du mur limitrophe, qu'il soit mitoyen
 ou appartienne entièrement au voisin;
 b) une installation de combustion à une distance moindre d'un mètre du mur
@@ -2150,11 +2036,11 @@ Il y a marque de non-mitoyenneté lorsque la levée ou le rejet de la terre se
 trouve d'un côté seulement du fossé, pourvu que ce rejet y soit accumulé depuis trois ans.
 Le fossé est censé appartenir exclusivement à celui du côté duquel le rejet se
 trouve.
-Cette présomption cesse, lorsque la disposition en pente du terrain ou tout
-autre obstacle évident oblige de jeter la terre d'un côté seulement.
 
 211.1
-- 40 Art. 143 b) régime de mitoyenneté
+- 40 Cette présomption cesse, lorsque la disposition en pente du terrain ou tout
+autre obstacle évident oblige de jeter la terre d'un côté seulement.
+Art. 143 b) régime de mitoyenneté
 Le régime de la mitoyenneté des murs demeure réglé par les dispositions du
 code civil valaisan, dans la teneur qui suit :
 Art. 495
@@ -2188,18 +2074,15 @@ Art. 501
 Tout propriétaire, dont le fonds joint immédiatement le mur du voisin, a de
 même la faculté de le rendre mitoyen, en tout ou partie, en remboursant au
 maître du mur la moitié de sa valeur, ou la moitié de la valeur de la portion
-qu'il veut rendre mitoyenne, et moitié de la valeur utile du sol sur lequel le
-mur est bâti, a la charge, en outre, de faire exécuter les travaux qui seraient
-jugés nécessaires pour ne pas nuire au voisin.
 
 211.1
-- 41 La mitoyenneté peut être inscrite comme servitude (art. 33 al. 2 de l'ordonnance fédérale sur le registre foncier) sur réquisition écrite des propriétaires du mur.
-Art. 144
-
-3. Remblais et terrassements
-
+- 41 qu'il veut rendre mitoyenne, et moitié de la valeur utile du sol sur lequel le
+mur est bâti, a la charge, en outre, de faire exécuter les travaux qui seraient
+jugés nécessaires pour ne pas nuire au voisin.
+La mitoyenneté peut être inscrite comme servitude (art. 33 al. 2 de l'ordonnance fédérale sur le registre foncier) sur réquisition écrite des propriétaires
+du mur.
+Art. 144 3. Remblais et terrassements
 1
-
 Le propriétaire d'un fonds ne peut en surélever le niveau du sol qu'à la condition de respecter une distance à la limite égale à la hauteur de la surélévation.
 2
 Les règles du droit public des constructions sont au surplus réservées.
@@ -2235,28 +2118,21 @@ Dans tous les cas, la hauteur ne doit pas dépasser deux fois la distance à la 
 Il n'est pas nécessaire d'observer ces distances lorsque le fonds est séparé de
 celui du voisin par un mur de séparation, une palissade, une haie, pourvu que
 les plantes soient maintenues à une hauteur qui ne dépasse pas celle du mur.
-Art. 147
+Art. 147 c) règles spéciales
 1
-
-c) règles spéciales
-
 Entre fonds viticoles, les distances sont prescrites par la législation sur la
 viticulture.
-2
-Les plantations d'une forêt au sens du droit fédéral ne sont pas astreintes au
-respect des distances et limites de la présente loi.
 
 211.1
-- 42 3
+- 42 2
 
+Les plantations d'une forêt au sens du droit fédéral ne sont pas astreintes au
+respect des distances et limites de la présente loi.
+3
 L'Etat et les communes peuvent autoriser la plantation ou le maintien de
 plantations dérogeant aux distances et hauteurs de la présente loi dans la mesure où la protection contre le vent ou d'autres événements naturels dommageables l'exigent.
-Art. 148
-
-d) action en justice
-
+Art. 148 d) action en justice
 1
-
 L'action en enlèvement ou en écimage des plantations ne répondant pas aux
 dispositions de la présente loi est intentée devant le juge de district.
 2
@@ -2266,22 +2142,14 @@ plantation a dépassé la hauteur légale.
 S'il existe une clôture entre les fonds contigus, l'action ne peut aboutir que
 pour les plantations dépassant la hauteur de cette clôture, et dans cette mesure
 seulement.
-Art. 149
-
-e) branches, racines et fruits
-
+Art. 149 e) branches, racines et fruits
 1
-
 Le propriétaire d'un fonds n'est pas tenu de tolérer que les branches ou racines d'arbres fruitiers du fonds voisin avancent sur le sien.
 2
 Le propriétaire qui laisse des branches d'arbres avancer sur son terrain a droit
 aux fruits.
-Art. 150
-
-5. Clôtures. a) liberté de clore et interdiction de clore
-
+Art. 150 5. Clôtures. a) liberté de clore et interdiction de clore
 1
-
 Chacun est libre de clore son fonds sous réserve des exceptions prévues par
 la loi.
 2
@@ -2299,53 +2167,37 @@ les limites qu'elle fixe.
 Si cette mesure équivaut, dans ses effets, à une expropriation, elle ne peut
 être prise que moyennant versement préalable d'une juste indemnité aux
 ayants droit.
-Art. 151
+Art. 151 b) liberté de ne pas clore et obligation de clore
 1
-
-b) liberté de ne pas clore et obligation de clore
-
 Chacun est libre de ne pas clore son fonds.
+2
 Tout propriétaire qui ne peut exploiter son fonds autrement sans causer des
 dommages à des tiers est tenu de le clore.
 3
-L'obligation et le mode de clôture des alpages, pâturages et autres fonds
-semblables, ainsi que les droits qui y sont attachés, sont régis par les usages et
+L'obligation et le mode de clôture des alpages, pâturages et autres fonds semblables, ainsi que les droits qui y sont attachés, sont régis par les usages et
 coutumes locaux existants dans les différentes régions du canton.
 4
 La clôture des pâturages et alpages doit garantir selon l'usage local le libre
 passage sur les sentiers et autres lieux de passages usuels (art. 699 al. 1 CCS).
-2
 
 211.1
-- 43 Art. 152
-
-c) distances et hauteurs
-
+- 43 Art. 152 c) distances et hauteurs
 1
-
 Les clôtures constituées en haies vives sont soumises aux articles 145 à 149
 de la présente loi.
 2
-Les murs, palissades et autres clôtures non ajourées qui ne sont pas intégrés
-à un bâtiment ne peuvent excéder 1.50 mètres de hauteur à la limite. Si la clôture dépasse cette hauteur, elle doit être reculée à une distance égale à la moitié du surplus.
-Art. 153
-
-d) action en justice
-
+Les murs, palissades et autres clôtures non ajourées qui ne sont pas intégrés à
+un bâtiment ne peuvent excéder 1.50 mètres de hauteur à la limite. Si la clôture dépasse cette hauteur, elle doit être reculée à une distance égale à la moitié du surplus.
+Art. 153 d) action en justice
 1
-
-Les litiges touchant à l'obligation et à l'interdiction de clore, ainsi qu'au
-mode de clôture, relèvent du juge de dis trict.
+Les litiges touchant à l'obligation et à l'interdiction de clore, ainsi qu'au mode
+de clôture, relèvent du juge de district.
 2
 L'action en enlèvement se périme par 5 ans dès l'aménagement de l'installation illicite.
 3
 Les dispositions de droit public sont réservées.
-Art. 154
-
-e) mitoyenneté des autres clôtures et plantations
-
+Art. 154 e) mitoyenneté des autres clôtures et plantations
 1
-
 Les murs, barrières, haies et autres clôtures situés aux confins séparant deux
 fonds sont réputés mitoyens, à moins qu'il n'y ait qu'un seul fonds en état de
 clôture; ces clôtures doivent être entretenues par les deux propriétaires des
@@ -2359,11 +2211,8 @@ Tout litige relatif à la présente disposition relève du juge de district. L'a
 en enlèvement se périme par 5 ans dès la survenance de la situation illicite.
 
 h) Des accès et passages
-Art. 155
+Art. 155 Echelage
 1
-
-Echelage
-
 Si la reconstruction, la restauration ou l'agrandissement d'un bâtiment ou
 d'un mur de clôture, ou la taille de haies vives, ou autres travaux d'exploitation, tels que travaux d'irrigation ou de drainage, ou encore de nettoyage de
 fossés, fontaines et conduites, obligent absolument celui qui les fait à pénétrer
@@ -2376,11 +2225,12 @@ de tout dommage causé.
 Les dispositions qui précèdent ne peuvent être appliquées aux travaux afférents à de nouveaux bâtiments, ou à la pose d'ancrages temporaires, que
 moyennant paiement d'une indemnité préalable à l'exercice du droit et, sur requête du voisin, dépôt d'une garantie suffisante pour la réparation d'éventuels
 dommages.
+Art. 156 Passages agricoles et forestiers
+1
+Les coutumes et usages des diverses régions ou localités du canton sont applicables aux droits de passage et d'usage, tels que droits de charrue, d'abreu-
 
 211.1
-- 44 Art. 156 Passages agricoles et forestiers
-1
-Les coutumes et usages des diverses régions ou localités du canton sont applicables aux droits de passage et d'usage, tels que droits de charrue, d'abreuvoir, d'entretien des vignes, de sortie des vendanges, de sortie des champs ou
+- 44 voir, d'entretien des vignes, de sortie des vendanges, de sortie des champs ou
 des bois, de passage en saison morte, de dévalage ou autres droits analogues.
 2
 Toutefois, les dispositions suivantes doivent être observées sur tout le territoire cantonal :
@@ -2417,26 +2267,22 @@ de celle-ci.
 Art. 158 Chasse et pêche
 1
 Pendant la période de la chasse, le chasseur est autorisé à pénétrer sur le
-fonds d'autrui, à l'exclusion :
+fonds d'autrui, à l'exclusion:
 a) du pourtour des bâtiments habités sur un rayon de 100 mètres;
 b) des cultures maraîchères, des jardins, pépinières, vergers, de même que
 dans les vignes avant la récolte;
-
-211.1
-- 45 c) des cimetières et parcs d'agrément.
+c) des cimetières et parcs d'agrément.
 2
 L'exercice licite de la pêche autorise le pêcheur à passer à pied et à stationner
 le long des rives des eaux sur les quelles s'étend la régale de l'Etat, ainsi qu'à
-traverser les fonds, à l'exclusion des espaces bâtis, pour rejoindre la rive par le
+
+211.1
+- 45 traverser les fonds, à l'exclusion des espaces bâtis, pour rejoindre la rive par le
 chemin le moins dommageable.
 3
 Le chasseur et le pêcheur empruntant le fonds d'autrui le font sous leur propre responsabilité et répondent de tout dommage à la propriété.
-Art. 159
-
-Autres passages
-
+Art. 159 Autres passages
 1
-
 En cas de nécessité, le propriétaire de la rive d'un cours d'eau ou d'un lac a
 l'obligation de tenir ouvert le marchepied, notamment pour les besoins de la
 navigation ou des travaux d'endiguement.
@@ -2449,12 +2295,8 @@ L'Etat et les communes protègent et facilitent, en usant au besoin de l'expropr
 naturels, des sites et points de vue.
 
 i) Des sources et eaux privées
-Art. 160
-
-Dérivation et comblement
-
+Art. 160 Dérivation et comblement
 1
-
 Nul ne peut combler ou dériver, sous peine de l'amende infligée conformément aux dispositions sur les prononcés pénaux administratifs, sa source ou
 une eau privée sans l'autorisation préalable de la commune où elle jaillit,
 qu'elle traverse ou qu'elle alimente.
@@ -2463,11 +2305,8 @@ L'autorisation est accordée, le cas échéant par expropriation, sauf :
 a) si elle est contraire à des prescriptions fédérales ou cantonales, ou
 b) si la commune décide sans délai d'acquérir tout ou partie de l'eau à dériver
 ou la source à combler.
-Art. 161
+Art. 161 Usages mineurs
 1
-
-Usages mineurs
-
 Chacun a le droit d'utiliser, pour puiser de l'eau et abreuver le bétail, les ruisseaux qui sont propriété privée, pourvu que cet usage puisse s'exercer sans
 empiétement illicite sur la propriété et qu'il ne soit pas préjudiciable à l'usage
 de l'eau par ses ayants droit.
@@ -2480,20 +2319,17 @@ de ce droit ne soit préjudiciable aux besoins du propriétaire.
 Demeurent réservés aux coutumes et usages locaux des différentes parties du
 canton les autres droits des voisins ou habitants des hameaux et villages d'utilisation de l'eau privée d'autrui à des fins domestiques, agricoles ou forestières.
 
-211.1
-- 46 -
-
 j) Du domaine public et des immeubles sans maître
-Art. 162
-
-Immeubles sans maître
-
+Art. 162 Immeubles sans maître
 1
-
 Les immeubles sans maître sont la propriété de la commune sur le territoire
 de laquelle ils se trouvent.
-2
+
+211.1
+- 46 2
+
 Ils ne peuvent être occupés par un tiers qu'avec son autorisation.
+
 Art. 163 Domaine public cantonal et communal
 1
 Les routes nationales et cantonales, le Rhône et la partie valaisanne du lac
@@ -2506,52 +2342,44 @@ Les routes communales, les régions impropres à la culture telles que rochers,
 éboulis, névés et glaciers, lacs, cours d'eau dès la sortie du fonds où ils ont
 leur source, rentrent dans le domaine public des communes.
 4
-Font de même partie du domaine public communal les eaux souterraines
-d'un débit moyen supérieur à 300 litres/minute, sous réserve des exploitations
-privées exis tantes avant l'entrée en vigueur de la présente loi et des prélèvements faits par le propriétaire de la surface jusqu'à concurrence de
-50 litres/minute au plus.
+Font de même partie du domaine public communal les eaux souterraines d'un
+débit moyen sup érieur à 300 litres/minute, sous réserve des exploitations privées exis tantes avant l'entrée en vigueur de la présente loi et des prélèvements
+faits par le propriétaire de la surface jusqu'à concurrence de 50 litres/minute
+au plus.
 5
 Demeurent en outre réservés tous les droits privés valablement constitués sur
 tout ou partie d'une dépendance du domaine public, ainsi que les droits constitués en faveur de tiers avant le 9 avril 1935 par l'Etat sur les dépendances domaniales communales.
-Art. 164
-
-Régime juridique
-
+Art. 164 Régime juridique
 1
-
 Les biens du domaine public sont imprescriptibles et insaisissables.
+2
 Le commun usage des biens du domaine public est réglé par le droit public
 cantonal, ainsi que par les usages établis et les règlements en vigueur du canton et des communes.
-2
-
 Art. 165 Riverains
 1
-Les riverains du domaine public ont les droits et les obligations fixés par les
+Les riverains du domaine public ont les droits et les obliga tions fixés par les
 légis lations sur les routes et les cours d'eau.
 2
-L'accès des riverains reconnu ou aménagé par la collectivité publique ne
-peut être supprimé sans paiement d'une juste indemnité ou remplacement par
-un accès se prêtant aux mêmes usages.
+L'accès des riverains reconnu ou aménagé par la collectivité publique ne peut
+être supprimé sans paiement d'une juste indemnité ou remplacement par un
+accès se prêtant aux mêmes usages.
 3
 Celui dont la propriété borde une eau communale ou est traversée par elle,
 peut, si cette eau a un cours naturel, s'en servir pour l'irrigation de son fonds,
 si aucun intérêt public ne s'y oppose. Tout autre usage est soumis à autorisation ou concession.
-Art. 166
+Art. 166 Nouvelles terres
 1
-
-Nouvelles terres
-
 L'alluvion formée le long des cours d'eau profite au propriétaire riverain,
 sous réserve de l'alinéa 2, à charge pour lui de laisser le marchepied du public
-
-211.1
-- 47 sur la nouvelle terre ainsi formée, de même que le terrain nécessaire pour la
+sur la nouvelle terre ainsi formée, de même que le terrain nécessaire pour la
 construction des digues.
 2
-Les dispositions suivantes du code civil valaisan demeurent au surplus en vigueur :
+Les dispositions suivantes du code civil valaisan demeurent au surplus en vigueur:
 Art. 399
 Il en est de même des relais que forme l'eau courante qui se retire insensiblement de l'une de ses rives, en se portant sur l'autre. Le propriétaire de la
-rive découverte profite de l'alluvion, sans que le riverain du côté opposé y
+
+211.1
+- 47 rive découverte profite de l'alluvion, sans que le riverain du côté opposé y
 puisse venir réclamer le ter rain qu'il a perdu.
 Art. 400
 Les alluvions du lac Léman appartiennent à l'Etat.
@@ -2583,11 +2411,12 @@ Si le Rhône, une rivière ou un torrent se forme un nouveau cours en abandonnan
 le droit d'obtenir, sur l'ancien lit abandonné, une portion du sol correspondante à la valeur des fonds occupés.
 Si ces propriétaires étant indemnisés, il reste encore une partie du sol, elle
 appartiendra aux propriétaires riverains du lit abandonné.
-
-211.1
-- 48 Art. 408
+Art. 408
 Les dispositions de la présente section ne dérogent point au droit de maintenir
 ou remettre dans leurs limites le fleuve et les rivières.
+
+211.1
+- 48 -
 
 k) De l'appropriation de certains meubles ou parties d'immeubles
 Art. 167 à 1692
@@ -2600,12 +2429,8 @@ Le droit de passage à pied comprend le droit d'aller à pied, avec ou sans
 charge, sur le fonds servant ou le sentier affecté à cet usage.
 2
 Faute de stipulation contraire, la largeur du passage est fixée à un mètre.
-Art. 171
-
-Passage à char ou à véhicule
-
+Art. 171 Passage à char ou à véhicule
 1
-
 Celui qui a un droit de passage à char a aussi le droit de passer à cheval sur le
 chemin et d'y conduire du bétail ou d'y passer avec tout autre véhicule.
 2
@@ -2617,12 +2442,8 @@ faire paître l'herbe par son propre bétail, et non de la faire couper.
 2
 Le pacage en forêt est soumis aux restrictions imposées par la législation
 forestière.
-Art. 173
-
-Charges foncières de droit public
-
+Art. 173 Charges foncières de droit public
 1
-
 Les charges foncières de droit public cantonal sont, sauf disposition spéciale
 de la loi qui les institue, dispensées d'une inscription au registre foncier.
 2
@@ -2635,20 +2456,18 @@ La liberté des conventions déterminant le taux de l'intérêt hypothécaire pe
 être limitée par un taux maximum fixé par une ordonnance du Conseil d'Etat.
 2
 Le taux est alors applicable également au nantissement de titres hypothécaires ou aux opérations de transfert qui lui sont analogues.
-Art. 175 Restrictions à l'engage ment
+Art. 175 Restrictions à l'engagement
 1
 Le domaine public cantonal et communal ne peut être mis en gage.
 2
 L'engagement des biens de l'Etat relevant du patrimoine administratif et financier n'est valable qu'avec l'approbation du Grand Conseil.
+3
+L'engagement des biens des sociétés d'allmends, de consortages et autres corporations du droit privé cantonal est régi par l'article 129 de la présente loi. La
+part du consort peut être librement engagée, sauf disposition contraire des
+statuts.
 
 211.1
-- 49 3
-
-L'engagement des biens des sociétés d'allmends, de consortages et autres
-corporations du droit privé cantonal est régi par l'article 129 de la présente loi.
-La part du consort peut être librement engagée, sauf disposition contraire des
-statuts.
-Art. 176 Purge hypothécaire
+- 49 Art. 176 Purge hypothécaire
 1
 Les dispositions relatives à la purge hypothécaire sont applicables dans le
 canton.
@@ -2668,7 +2487,7 @@ registre foncier, en déposant l'avance des frais d'estimation officielle.
 Le prix offert par l'acquéreur, ou le prix fixé par l'estimation officielle lorsque celle-ci est intervenue, doit être consigné sans délai en mains du juge de
 commune.
 6
-S'il y a plusieurs créanciers, le juge de commune fait dresser un tableau de
+S'il y a plusieurs créanciers, le juge de commune fait dres ser un tableau de
 répartition par le conservateur du registre foncier, qu'il communique aux intéressés, avec avis que la répartition aura lieu dans les 10 jours si aucune opposition n'y est faite. L'opposition reçue dans le délai est transmise au juge de
 district du même for pour être jugée en la forme accélérée.
 7
@@ -2683,22 +2502,22 @@ alinéas 6 et 7 ci-devant.
 n) Hypothèques légales de droit public
 Art. 177 Généralités
 1
-Les créances de droit public cantonal de l'Etat, des communes et des corporations et établissements de droit public, relatives à un immeuble, sont garanties par une hypothèque légale de droit public lorsqu'une loi spéciale le
-prévoit.
+Les créances de droit public cantonal de l'Etat, des communes et des corporations et établissements de droit public, relatives à un immeuble, sont ga-ranties par une hypothèque légale de droit public lorsqu'une loi spéciale le prévoit.
 2
 L'hypothèque légale prend naissance avec la créance qu'elle garantit. Elle
 grève l'immeuble à raison duquel la créance existe; s'il y a plusieurs immeubles, le gage est collectif.
 3
 Lorsque la loi exige l'inscription, le gage naît au moment de celle-ci.
-
-211.1
-- 50 Art. 178 Privilège de l'hypothèque légale
+Art. 178 Privilège de l'hypothèque légale
 1
 L'hypothèque légale n'est privilégiée que si la loi qui l'institue le prévoit; elle
 prime alors toutes les autres charges de l'immeuble, y compris les droits de
 gages dispensés de l'inscription des articles 808 et 810 CCS.
-2
-Sauf disposition contraire de la loi, les hypothèques léga les privilégiées concourent entre elles à égalité de rang.
+
+211.1
+- 50 2
+
+Sauf disposition contraire de la loi, les hypothèques légales privilégiées concourent entre elles à égalité de rang.
 3
 L'hypothèque non privilégiée prend rang au moment de la naissance de la
 créance garantie.
@@ -2730,8 +2549,8 @@ est exécutée en conformité de la légis lation sur le droit foncier rural.
 Les droits distincts et permanents et les concessions immatriculés comme
 immeubles sont estimés sur leur valeur capitalisée.
 5
-Le Conseil d'Etat fixe dans un règlement le détail de la procédure ainsi que
-le tarif des émoluments.
+Le Conseil d'Etat fixe dans un règlement le détail de la procédure ainsi que le
+tarif des émoluments.
 Art. 1813 Création d'une cédule hypothécaire
 La constitution d'une cédule hypothécaire est libre.
 Art. 182 Cédule hypothécaire et lettre de rente du propriétaire
@@ -2741,13 +2560,14 @@ requiert.
 Art. 183 Dénonciation
 1
 Les cédules hypothécaires qui ne sont pas stipulées amortissables pour l'entier de leur capital ne peuvent être dénoncées que moyennant préavis écrit de
-
-211.1
-- 51 6 mois pour l'un des termes prévus pour le paiement des intérêts, à défaut,
+6 mois pour l'un des termes prévus pour le paiement des intérêts, à défaut,
 pour le 1er mars ou le 1er septembre de chaque année.
 2
 Dans tous les cas, la dénonciation par le débiteur ne peut être exclue passés 6
 ans après l'émission du titre.
+
+211.1
+- 51 -
 
 p) Registre foncier
 Art. 184 Immatriculation du domaine public
@@ -2772,14 +2592,10 @@ Les droits immatriculés ne peuvent être subdivisés en parts inférieures à u
 quart de droit d'alpage, soit un quart de vache de fonds, ou un quart d'heure
 d'eau. Est réservée l'application de la loi sur le droit foncier rural dans le seul
 cas où le droit d'alpage fait partie d'une entreprise agricole, pour cette entreprise.
-Art. 186
+Art. 186 Propriété par étages
 1
-
-Propriété par étages
-
 Chaque part de propriété par étages doit être clairement délimitée sur un
-document signé par tous les copropriétaires et produit avec la réquisition
-d'inscription au registre foncier.
+document signé par tous les copropriétaires et produit avec la réquisition d'inscription au registre foncier.
 2
 Le conservateur pourra, si ce document lui paraît insuffisant, exiger la production d'un plan, le cas échéant établi par un géomètre officiel ou un architecte.
 3
@@ -2794,12 +2610,12 @@ l'habitation, au commerce ou à l'industrie.
 6
 Le nom de l'administrateur en charge sera communiqué au conservateur du
 registre foncier qui le portera dans la rubrique "observations" du feuillet ouvert au bien-fonds ou au droit distinct et permanent.
-
-211.1
-- 52 7
-
+7
 Le Conseil d'Etat édicte par voie d'ordonnance les prescriptions techniques
 relatives aux opérations du conservateur du registre foncier touchant la propriété par étages.
+
+211.1
+- 52 -
 
 q) De la vente
 Art. 187 Dette d'auberge
@@ -2813,12 +2629,8 @@ Les enchères publiques volontaires d'immeubles sont dirigées par un notaire.
 3
 Les dispositions spéciales relatives aux enchères publiques de l'Etat, des
 communes et des bourgeoisies demeurent réservées.
-Art. 189
-
-Procédure d'adjudication
-
+Art. 189 Procédure d'adjudication
 1
-
 Le juge ou le notaire dresse procès-verbal des opérations d'enchères, indiquant pour chaque objet en particulier les conditions d'enchères, l'offre et
 l'adjudication.
 2
@@ -2826,7 +2638,7 @@ Le procès-verbal est signé par le vendeur et l'acquéreur. Les dispositions de
 la loi sur le notariat ne sont pas applicables.
 3
 En matière immobilière, le procès-verbal contient toutes les indications nécessaires au dépôt de la réquisition au registre foncier. Avant le début des
-enchères, les conditions de celles-ci, l'extrait du registre foncier ou l'extrait de
+enchères, les conditions de celles-ci, l'ext rait du registre foncier ou l'extrait de
 cadastre, avec sa déclaration de charges, sont lus publiquement; mention en
 est faite au procès-verbal.
 4
@@ -2834,11 +2646,8 @@ Les ventes aux enchères pupillaires (art. 34, 35) sont présidées par un notai
 désigné par la chambre pupillaire.
 5
 L'adjudication est prononcée conformément aux usages locaux.
-Art. 190
+Art. 190 Enchères publiques forcées
 1
-
-Enchères publiques forcées
-
 Dans tous les cas d'enchères publiques prévus par le droit privé fédéral ou la
 présente loi, les enchères doivent être annoncées publiquement au moins 8
 jours à l'avance, à moins que la loi ne prévoie un délai plus long.
@@ -2851,15 +2660,15 @@ L'article 189 est au surplus applicable.
 Demeurent réservées les dispositions de la loi fédérale sur la poursuite pour
 dettes et la faillite.
 
-211.1
-- 53 -
-
 r) Du bail
 Art. 191 Garanties des loyers
 1
 En matière de baux à loyer d'habitations, la garantie ne peut pas être fournie
 sous forme de cautionnement solidaire à peine de nullité.
-2
+
+211.1
+- 53 2
+
 En cas de changement de bailleur, la libération prévue par l'alinéa 3 de l'article 257e CO doit intervenir du seul consentement du propriétaire bailleur actuel, ou de l'un d'eux si l'objet du bail n'a été que partiellement aliéné.
 Art. 192 Formule officielle pour la conclusion du bail
 En cas de pénurie de logements, le Conseil d'Etat est compétent pour rendre
@@ -2881,13 +2690,13 @@ paiement du solde de l'assureur à concurrence de son droit et selon son rang.
 
 Chapitre 2 : Dispositions organiques de droit cantonal
 a) Publications
-Art. 194 Publications officielles
+Art. 1947 Publications officielles
 1
 Les publications officielles prescrites par le code civil, le code des obligations et les dispositions de la présente loi s'opèrent par insertion publiée au
 moins une fois dans le Bulletin officiel du canton du Valais.
 2
 La publication est insérée dans trois numéros du Bulletin officiel dans les cas
-suivants :
+suivants:
 a) sommation de donner des nouvelles d'une personne disparue (art. 36 CCS,
 94 de la présente loi);
 b) sommation aux ayants droit inconnus de faire leur déclaration d'héritier
@@ -2898,22 +2707,25 @@ d) sommation de produire les créances et de déclarer les dettes (art. 582 CCS,
 e) fixation d'un délai pour faire valoir les oppositions en cas de prétention à
 l'acquisition d'un droit immobilier par prescription extraordinaire (art. 662
 CCS);
+f) sommation d'annoncer et de faire inscrire des droits réels immobiliers lors
+de l'introduction du registre foncier (art. 43 Titre final CCS, 211 de la présente loi).
 
 211.1
-- 54 f) sommation d'annoncer et de faire inscrire des droits réels immobiliers lors
-de l'introduction du registre foncier (art. 43 Titre final CCS, 211 de la présente loi).
-3
+- 54 3
+
 L'autorité ou le juge compétent pour la publication peut ordonner d'autres
 mesures de publicité si elles lui apparaissent adéquates, notamment la publication dans la Feuille officielle d'autres cantons ou dans la feuille officielle
 suisse du commerce.
 4
-La publication au sens de l'article 970a CCS est opérée sur requête du
-conservateur du registre foncier; le Conseil d'Etat établit la procédure à suivre
-et fixe par ordonnance les exceptions au principe de la publication.
+Abrogé
 
 b) Légalisation
-Art. 195 Légalisation des signatures
+Art. 195
+
+Légalisation des signatures
+
 1
+
 L'authenticité de la signature ne peut être attestée que lorsqu'elle est apposée
 en présence de la personne qui légalise ou confirmée à celle-ci par le signataire.
 2
@@ -2929,13 +2741,20 @@ Les dispositions qui précèdent sont applicables à la légalisation de marques
 de personnes ne pouvant signer; cet empêchement est authentifié avec la marque.
 
 c) Actes authentiques
-Art. 196 Forme authentique en général
+Art. 196
+
+Forme authentique en général
+
 1
+
 La forme authentique est dans le canton du Valais celle de l'acte notarié prévue par la loi sur le notariat.
 2
 Demeurent réservées les dispositions de la présente loi relatives à l'inventaire
 et à la vente aux enchères publiques.
-Art. 197 Mutations de petites surfaces immobilières
+Art. 197
+
+Mutations de petites surfaces immobilières
+
 Le Conseil d'Etat prévoit, par voie d'ordonnance, une procédure simplifiée
 d'instrumentation en la forme authentique des transferts immobiliers
 a) rectification de limites volontaire sur la base de l'article 57 de la loi fédérale sur le droit foncier rural;
@@ -2960,8 +2779,7 @@ particulier aux articles 264, 265, 272 à 275 et 297. Demeurent réservées les
 dispositions contraires de la présente loi.
 Art. 200 Personnes morales de droit cantonal
 1
-Les sociétés d'allmends et autres consortages existant déjà en 1912 restent
-reconnus comme personnes morales, s'ils l'étaient déjà sous l'ancien droit.
+Les sociétés d'allmends et autres consortages existant déjà en 1912 restent reconnus comme personnes morales, s'ils l'étaient déjà sous l'ancien droit.
 2
 Ces sociétés doivent néanmoins, sous peine d'amende jusqu'à 3'000 francs
 infligée conformément aux dispositions sur les prononcés pénaux administratifs, soumettre leurs statuts au Conseil d'Etat dans les 5 ans qui suivent l'entrée
@@ -2984,21 +2802,19 @@ Les fouilles, constructions, plantations et clôtures existantes lors de l'entr�
 vigueur de la loi demeurent soumises aux distances et hauteurs de l'ancien
 droit, à moins que les dispositions de la présente loi ne soient plus favorables
 à leurs propriétaires.
-Art. 202
+Art. 202 Plantations sur le fonds d'autrui
 1
-
-Plantations sur le fonds d'autrui
-
 Les droits de propriété existants sur des arbres plantés sur le fonds d'autrui
 peuvent être rachetés si le propriétaire du sol indemnise pleinement leur titulaire. A défaut, le propriétaire des arbres a le même droit sur la surface du sol
 occupée par l'arbre.
+2
+Demeurent réservés les cas où le droit d'établir la plantation est lié à la titularité d'une part de consortage ou d'allmend.
 
 211.1
-- 56 2
+- 56 3
 
-Demeurent réservés les cas où le droit d'établir la plantation est lié à la titularité d'une part de consortage ou d'allmend.
-3
 La législation forestière est réservée.
+
 Art. 203
 
 Propriétés par étages originaires et transformées
@@ -3020,7 +2836,10 @@ Elle ne donne pas lieu à la perception des droits de timbre proportionnel et
 des émoluments du registre foncier.
 Art. 205 bb. Lors de l'introduction du registre foncier. 1. Principes
 1
-Pour adapter le registre foncier et le cadastre aux dispositions du droit fédéral de la propriété par étages, le conservateur du registre foncier invite, d'office ou à la requête d'un copropriétaire, les titulaires à fixer leurs droits res pectifs et leur impartit à cet effet un délai convenable.
+Pour adapter le registre foncier et le cadastre aux dispositions du droit fédéral
+de la propriété par étages, le conservateur du registre foncier invite, d'office ou
+à la requête d'un copropriétaire, les titulaires à fixer leurs droits respectifs et
+leur impartit à cet effet un délai convenable.
 2
 Les titulaires sont invités à définir leurs droits de telle manière que l'usage
 exclusif qui leur est lié ne porte, dans la mesure du possible, que sur des locaux distincts formant un tout disposant d'un accès propre.
@@ -3042,12 +2861,13 @@ Art. 207 3. Adaptation d'office
 1
 Faute par les ayants droit de fixer leurs parts respectives, le conservateur ou
 la personne qu'il désigne procède à une visite des lieux et si possible à l'audition des parties. Il établit ensuite un plan de répartition comprenant un procèsverbal descriptif des lieux et un croquis des étages avec indication des parts.
-
-211.1
-- 57 Pour fixer ces parts, le conservateur tiendra compte des parties du bâtiment
+Pour fixer ces parts, le conservateur tiendra compte des parties du bâtiment
 soumises à un droit exclusif. A cet effet, il pourra requérir le concours d'un
 expert.
-2
+
+211.1
+- 57 2
+
 Si nécessaire, les droits qui ne peuvent être intégrés dans un droit exclusif
 seront constitués en servitude, charge foncière ou règle d'utilisation.
 3
@@ -3059,12 +2879,8 @@ accélérée.
 Le procès-verbal d'adaptation, passé en force, vaut titre authentique.
 5
 Le Conseil d'Etat édicte par ordonnance les prescriptions nécessaires.
-Art. 208
-
-Gages immobiliers
-
+Art. 208 Gages immobiliers
 1
-
 Les articles 272 à 274 de la loi d'application du code civil du 15 mai 1912
 demeurent applicables aux droits de gage constitués avant le 1er janvier 1912.
 2
@@ -3072,29 +2888,22 @@ L'article 179 est applicable dès l'entrée en vigueur de la loi aux créances
 existantes et déjà garanties par hypothèque légale.
 
 Chapitre 2 : Introduction du registre foncier
-Art. 209
-
-Formalités de droit cantonal
-
+Art. 209 Formalités de droit cantonal
 1
-
 Jusqu'à l'introduction du registre foncier, les formalités ci-après de l'ancien
 droit cantonal produisent les effets attachés au registre dans le sens de l'article
-48, alinéa 1 du Titre final du code civil :
+48, alinéa 1 du Titre final du code civil:
 a) pour l'acquisition et le transfert de la propriété foncière ainsi que pour la
 constitution, la modification ou la radiation de servitudes et de charges foncières : la formalité de la transcription dans les registres publics des transcriptions tenus par les conservateurs du registre foncier;
-b) pour la constitution, la modification ou la radiation de droits de gage immobilier, d'annotations ou de mentions : la formalité de l'inscription ou de
+b) pour la constitution, la modification ou la radiation de droits de gage immobilier, d'annotations ou de mentions: la formalité de l'inscription ou de
 la radiation dans les registres hypothécaires.
 2
 Le Conseil d'Etat arrête, par voie d'ordonnance, les dispositions nécessaires à
 la tenue des cadastres dans les communes.
 3
 Le système cantonal déploie les effets du registre foncier fédéral, à l'exception des dispositions protégeant l'acquisition par des tiers de bonne foi.
-Art. 210
+Art. 210 Introduction formelle du registre foncier
 1
-
-Introduction formelle du registre foncier
-
 Le registre foncier fédéral est introduit dans les communes ou parties de
 communes désignées par le Département compétent lorsque celles-ci sont
 dotées de plans et de mensurations parcellaires conformes aux exigences du
@@ -3105,17 +2914,14 @@ l'introduction du registre foncier dans le canton, notamment celles réglant
 l'introduction provisoire dans les communes ou parties de communes non
 encore dotées de plans répondant aux exigences de l'alinéa 1 mais disposant
 de plans suffisamment précis.
-
-211.1
-- 58 Art. 211
-
-Dépôt public et sommation de production
-
+Art. 211 Dépôt public et sommation de production
 1
-
 L'introduction définitive du registre foncier est précédée d'une procédure de
 dépôt des documents.
-2
+
+211.1
+- 58 2
+
 Ce dépôt public est accompagné d'une sommation invitant toutes les personnes prétendant à des droits réels ou personnels annotés sur les immeubles concernés à les déclarer dans un délai de 30 jours dès la dernière publication au
 bulletin officiel. La sommation indique en outre les conséquences du défaut de
 production.
@@ -3126,12 +2932,8 @@ La procédure est au surplus fixée par une ordonnance du Conseil d'Etat.
 5
 Les actes afférents à l’introduction du registre foncier sont affranchis du
 timbre.
-Art. 212
-
-Oppositions et mise en vigueur
-
+Art. 212 Oppositions et mise en vigueur
 1
-
 Les oppositions soulevées lors du dépôt public des documents sont tranchées
 par une commission spéciale désignée par le Conseil d'Etat.
 2
@@ -3150,25 +2952,26 @@ du Titre final du code civil.
 
 Chapitre 3 : Dispositions finales
 Art. 214 Modification du droit en vigueur
-1. La loi sur le notariat, du 15 mai 1942, est modifiée comme il suit :
-Art. 38, al. 2 (nouvelle teneur) :
+1. La loi sur le notariat, du 15 mai 1942, est modifiée comme il suit:
+Art. 38, al. 2 (nouvelle teneur):
 Les réquisitions prescrites dans le présent article sont faites dans les délais
 prévus par les lois ou, à défaut de règle spéciale, dans un délai de 60 jours.
-Art. 42 (nouvelle teneur) :
+Art. 42 (nouvelle teneur):
 La légalisation est régie par la loi d'application du code civil suisse.
 2. La loi du 14 novembre 1953 sur le timbre est complétée par un article 16bis
-nouveau qui a la teneur suivante :
+nouveau qui a la teneur suivante:
 Art. 16bis nouveau
 Est frappée d'un timbre fixe de 100 francs la création de la propriété par
 étages par acte constitutif au sens de l'article 712d CCS.
-
-211.1
-- 59 Art. 2152 Abrogations
+Art. 2152 Abrogations
 1
-Sont abrogées dès l'entrée en vigueur de la présente loi toutes les dispositions qui lui sont contraires, notamment :
+Sont abrogées dès l'entrée en vigueur de la présente loi toutes les dispositions
+qui lui sont contraires, notamment :
 a) la loi d'application du code civil suisse du 15 mai 1912, sous réserve de
 l'application qui lui est réservée selon la présente loi;
-b) les dispositions du code civil valaisan, du 1er décembre 1853, qui n'ont pas
+
+211.1
+- 59 b) les dispositions du code civil valaisan, du 1er décembre 1853, qui n'ont pas
 été abrogées antérieurement et qui ne sont pas reprises par la présente loi;
 c) la loi d'application de la loi fédérale du 19 décembre 1963 modifiant le
 Livre quatrième du code civil (copropriété et propriété par étages), du 10
@@ -3209,14 +3012,13 @@ des obligations.
 Art. 216 Entrée en vigueur
 1
 La présente loi est soumise au référendum facultatif.
+2
+Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi simultanément au code de procédure civile.
 
 211.1
-- 60 2
-
-Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi simultanément au code de procédure civile.
-Ainsi adopté en seconds débats en séance du Grand Conseil à Sion, le 24 mars
+- 60 Ainsi adopté en seconds débats en séance du Grand Conseil à Sion, le 24 mars
 1998.
-Le président du Grand Conseil : Daniel Perruchoud
+Le président du Grand Conseil: Daniel Perruchoud
 Les secrétaires : Grégoire Dayer, Hans-Peter Constantin
 Approuvé par le Département fédéral de justice et police le 2 juin 1998.
 Intitulé et modifications
@@ -3249,6 +3051,10 @@ BO No 43/2006
 6
 modification du 9 novembre 2006: n.: art. 123bis
 BO No 48/2006
+7
+modification du 14 septembre 2006: art. 59, 60, 78,
+89, 112, 194
+BO No 38/2006
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
 Entrée en
@@ -3261,3 +3067,4 @@ vigueur
 1.9.2003
 1.1.2007
 1.7.2007
+1.1.2008
