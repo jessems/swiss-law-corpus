@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/679"
 title: "Verordnung des VBS vom 28. November 2003 über die vordienstliche Ausbildung (VAusb-VBS)"
 short: "VAusb-VBS"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/679/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-679-20040101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/679/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-679-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des VBS
 512.151
 
 (VAusb-VBS)
-vom 28. November 2003 (Stand am 22. Dezember 2003)
+vom 28. November 2003 (Stand am 1. Januar 2008)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport,
 gestützt auf die Artikel 2 und 7 der Verordnung vom 26. November 20031
@@ -159,7 +159,7 @@ und Dachverbänden gemäss Generalrechnung zurückerstattet.
 
 2
 
-Vordienstliche Ausbildung - V des VBS
+Vordienstliche Ausbildung – V des VBS
 
 Art. 8
 
@@ -199,32 +199,8 @@ Revisionsstelle
 Die Ausbildung Heer ist Revisionsstelle für die vordienstliche Ausbildung.
 
 4. Abschnitt: Schlussbestimmungen
-Art. 12
-
-Rechtsschutz
-
-1 Gegen Verfügungen nicht vermögensrechtlicher Art des Heeres, die sich auf diese
-
-Verordnung stützen, kann innert 30 Tagen beim Chef der Armee Beschwerde
-geführt werden. Der Entscheid unterliegt der Beschwerde an das VBS. Im übrigen
-gelten die Bestimmungen des Bundesgesetzes vom 20. Dezember 19682 über das
-Verwaltungsverfahren.
-2 Gegen
-
-Verfügungen vermögensrechtlicher Art des Heeres, die sich auf diese
-Verordnung stützen, kann innert 30 Tagen bei der Rekurskommission des VBS
-Beschwerde geführt werden. Der Beschwerdeentscheid unterliegt der Verwaltungsgerichtsbeschwerde an das Bundesgericht.
-
-2
-
-SR 172.021
-
-3
-
-512.151
+Art. 122
 Art. 13
-
-Ausbildung
 
 Fachtechnische Weisungen
 
@@ -234,7 +210,18 @@ fachtechnische Weisungen.
 2 Sie legen darin insbesondere die Leiter, die teilnahmeberechtigten Jahrgänge und
 
 die weiteren Teilnahmevoraussetzungen fest.
+
+2
+
+Aufgehoben durch Ziff. V 4 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+
+3
+
+512.151
 Art. 14
+
+Ausbildung
 
 Vollzug
 
@@ -258,7 +245,7 @@ In der AS nicht veröffentlicht.
 
 512.151
 
-Vordienstliche Ausbildung - V des VBS
+Vordienstliche Ausbildung – V des VBS
 
 Anhang
 (Art. 6 Abs. 1)
