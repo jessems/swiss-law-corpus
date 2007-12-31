@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "712.41"
 title: "Verordnung über die Gemeindeabgaben für die Entsorgung von Kleinmengen an Sonderabfällen"
 lang: "de"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/128887/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/128890/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22964"
 format: "pdf"
 ---
@@ -22,30 +22,31 @@ Der Regierungsrat beschliesst:
 § 1. Der Staat führt einen Fonds, aus dem die Kosten des Staates Fondszweck
 für die Entsorgung von Kleinmengen an Sonderabfällen finanziert
 werden. Der Fonds wird von der Baudirektion verwaltet.
-§ 2. Die Höhe der Abgaben wird so bemessen, dass die dem Staat Grundsätze für
+§ 2. 1 Die Höhe der Abgaben wird so bemessen, dass die dem Staat Grundsätze für
 bei der Entsorgung von Kleinmengen an Sonderabfällen entstehenden die AbgabenKosten, insbesondere die Betriebskosten, die Kapitalfolgekosten der festlegung
 per 1. Januar jeweils noch nicht abgeschriebenen Investitionsausgaben
 von kantonalen Sonderabfall-Sammelstellen, eine angemessene Entschädigung für die Landbeanspruchung sowie die kantonalen Aufwendungen für Sonderabfall-Sammelaktionen in den Gemeinden gedeckt
 werden.
-Die Baudirektion legt das Leistungsangebot für SonderabfallSammelaktionen in den Gemeinden fest.
-Für die Finanzierung der langfristigen Aufgaben soll der Fonds
+2 Die Baudirektion legt das Leistungsangebot für SonderabfallSammelaktionen in den Gemeinden fest.
+3 Für die Finanzierung der langfristigen Aufgaben soll der Fonds
 über einen Reservebestand verfügen. Als Fondsziel darf der Fondsbestand die Hälfte des Wiederbeschaffungswertes der SonderabfallSammelstellen nicht übertreffen. Lebensdauer und mutmasslicher
 Ersatzzeitpunkt werden berücksichtigt.
 § 3. Die Speisung des Fonds erfolgt über eine jährliche Abgabe Speisung
 der Gemeinden je Einwohnerin und Einwohner. Als massgebende des Fonds
 Einwohnerzahl gilt die Wohnbevölkerung nach zivilrechtlichem
 Wohnsitzbegriff vom 31. Dezember des Vorjahres.
-§ 4. Die jährliche Abgabe der Gemeinden beträgt Fr. 43 je Ein- Höhe
+§ 4. 1 Die jährliche Abgabe der Gemeinden beträgt Fr. 1.204 je Höhe
 der Abgabe,
-wohnerin und Einwohner.
-RechnungsSoweit die Abgaben der Mehrwertsteuer unterliegen, wird diese stellung
+Einwohnerin und Einwohner.
+Rechnungs2 Soweit die Abgaben der Mehrwertsteuer unterliegen, wird diese
+stellung
 zusätzlich in Rechnung gestellt.
-Die Abgabe ist auf den 30. Juni zur Zahlung fällig.4
-Der Regierungsrat kann die Höhe der Abgabe an die dem Staat
+3 Die Abgabe ist auf den 30. Juni zur Zahlung fällig.3
+4 Der Regierungsrat kann die Höhe der Abgabe an die dem Staat
 gemäss § 2 entstehenden Kosten anpassen. Über Anpassungen der
 Abgabe für das Folgejahr wird bis 31. Mai Beschluss gefasst.
 
-1. 7. 03 - 41
+1. 1. 08 - 59
 
 1
 
@@ -67,9 +68,10 @@ von Kleinmengen an Sonderabfällen bei den kantonalen Sammelstellen. Sie sieht d
 
 Ausnahmen
 
-§ 7. Gemeinden, die ihre Siedlungsabfälle über einen ausserkantonalen Zweckverband entsorgen, können auch die Sonderabfallentsorgung über diesen Rechtsträger besorgen. In solchen Fällen
-befreit die Baudirektion die Gemeinden von der Bezahlung der Gemeindeabgaben.
-Im Falle einer Befreiung werden auch Kleinstmengen an Sonderabfällen aus den betreffenden Gemeinden auf den kantonalen Sammelstellen nicht angenommen. Ferner ist eine Teilnahme an den vom
+§ 7. 1 Gemeinden, die ihre Siedlungsabfälle über einen ausserkantonalen Zweckverband entsorgen, können auch die Sonderabfallentsorgung über diesen Rechtsträger besorgen. In solchen Fällen
+befreit die Baudirektion die Gemeinden von der Bezahlung der
+Gemeindeabgaben.
+2 Im Falle einer Befreiung werden auch Kleinstmengen an Sonderabfällen aus den betreffenden Gemeinden auf den kantonalen Sammelstellen nicht angenommen. Ferner ist eine Teilnahme an den vom
 Kanton Zürich organisierten Sonderabfall-Sammelaktionen nicht
 möglich.
 
@@ -95,10 +97,10 @@ Kantonsrat auf den 1. Januar 1996 in Kraft. Auf den gleichen Zeitpunkt wird die 
 
 OS 53, 334.
 Vom Kantonsrat am 11. März 1996 genehmigt.
-3 Fassung gemäss RRB vom 9. Mai 2001 (OS 56, 584). In Kraft seit 1. Januar
-2002.
-4 Fassung gemäss RRB vom 29. August 2001 (OS 57, 167). In Kraft seit 1. Juli
+3 Fassung gemäss RRB vom 29. August 2001 (OS 57, 167). In Kraft seit 1. Juli
 2003 (OS 58, 80).
+4 Fassung gemäss RRB vom 30. Mai 2007 (OS 62, 182). In Kraft seit 1. Januar
+2008.
 2
 
 2
