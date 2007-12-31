@@ -1,124 +1,118 @@
 ---
 jurisdiction: "UR"
 number: "20.3447"
-title: "VERORDNUNG über Betriebsbeiträge an die Stiftung «Urnerische Eingliederungs- und Arbeitswerkstätte für Behinderte»"
+title: "VERORDNUNG über Betriebs- und Investitionsbeiträge an Institutionen der Behindertenhilfe"
 lang: "de"
-version: "1983-01-01"
-source: "https://www.lexfind.ch/tolv/90044/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/90045/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18150"
 format: "pdf"
 ---
 
 20.3447
 VERORDNUNG
-über Betriebsbeiträge an die Stiftung «Urnerische
-Eingliederungs- und Arbeitswerkstätte für Behinderte»
-(Landratsbeschluss vom 22. September 1982; Stand am 1. Januar 2007)
+über Betriebs- und Investitionsbeiträge an Institutionen
+der Behindertenhilfe
+(vom 24. September 20071; Stand am 1. Januar 2008)
 
 Der Landrat des Kantons Uri,
-gestützt auf Artikel 59 Buchstabe e der Kantonsverfassung 1 und Artikel 42
-des Gesetzes betreffend die Sozialhilfe im Kanton Uri 2 ,
+gestützt auf Artikel 90 Absatz 2 der Kantonsverfassung2,
 beschliesst:
 Artikel 1
 
-Deckung der Betriebskosten
+Gegenstand und Zweck
 
-Die Betriebskosten der «Urnerischen Eingliederungs- und Arbeitswerkstätte
-für Behinderte» (im folgenden Stiftung genannt) werden gedeckt durch:
-1. Ertrag aus Arbeitsleistung;
-2. weitere Betriebseinnahmen;
-3. Kostenrückvergütungen von beschäftigten Behinderten aus anderen
-Kantonen;
-4. Beiträge der eidgenössischen Invalidenversicherung;
-5. Beiträge des Kantons und der Einwohnergemeinden;
-6. Spenden.
+1 Diese Verordnung regelt die Betriebs- und Investitionsbeiträge des Kan-
+
+tons an Institutionen der Behindertenhilfe (im Folgenden Institutionen
+genannt).
+2 Sie bezweckt, die Institutionen mindestens in dem Mass zu unterstützen,
+wie es das Bundesrecht vorschreibt.
 Artikel 2
 
-Kantons- und Gemeindebeiträge
+Deckung der Betriebs- und Investitionskosten
 
-1 Der Kanton beteiligt sich zu 45 Prozent am anrechenbaren jährlichen Be-
+1 Die
 
-triebsdefizit der Stiftung.
-2 Die Einwohnergemeinden beteiligen sich ebenfalls zu 45 Prozent am anre-
+Betriebs- und Investitionskosten der Institutionen werden gedeckt
+durch:
+a) den Ertrag aus Arbeitsleistungen;
+b) Beiträge der Behinderten;
+c) Leistungsabgeltungen anderer Kantone gemäss der Interkantonalen
+Vereinbarung für soziale Einrichtungen3;
+d) übrige Erträge;
+e) Beiträge des Kantons im Rahmen einer Programmvereinbarung;
+f) Spenden.
+2 Der Regierungsrat legt die minimalen Pensionspreise für den Aufenthalt in
+einem Behindertenwohnheim fest. Er berücksichtigt dabei den Betreuungsaufwand.
+Artikel 3
 
-chenbaren jährlichen Betriebsdefizit der Stiftung, und zwar
-1. zur Hälfte nach dem Verhältnis der Wohnbevölkerung gemäss der jüngsten Volkszählung;
-2. zur Hälfte nach dem Verhältnis der von den einzelnen Behinderten je
-Wohngemeinde ausgewiesenen Aufenthaltstage.
-3 Sofern sich ein beschäftigter Behinderter in guten finanziellen Verhältnissen befindet und wenn nicht höherrangiges Recht entgegensteht, kann die
-Wohnsitzgemeinde nach ihren Vorschriften von ihm die Leistungen für die
-Aufenthaltstage zurückfordern.
+Programmvereinbarung
+
+Der Kanton schliesst mit den Institutionen eine Programmvereinbarung ab.
 ___________
 1
 2
+3
 
+AB vom 5. Oktober 2007
 RB 1.1101
-RB 20.3421
+RB 20.3481
 
 1
 
 20.3447
-4 Die Betriebsbeiträge sind nur zu leisten, wenn die Bestimmungen dieser
-
-Verordnung eingehalten und die darin enthaltenen Voraussetzungen erfüllt
-sind.
-Artikel 3
-
-Berechnung des Betriebsdefizites
-
-1 Das in Betracht fallende Betriebsdefizit ergibt sich aus den anrechenbaren
-
-Betriebsaufwendungen, den Erträgen und Beiträgen gemäss Artikel 1 ohne
-Berücksichtigung der Spenden.
-2 Zu den Betriebsaufwendungen gehören die laufenden Ausgaben, einschliesslich jene für die erforderlichen Anschaffungen, Unterhaltsarbeiten
-und die ordentlichen Abschreibungen.
-3 Anrechenbar sind nur jene Betriebsaufwendungen, die bei zweckmässiger
-und wirtschaftlicher Betriebsführung anfallen und die unmittelbar dem Stiftungszweck dienen.
 Artikel 4
 
 Allgemeine Beitragsvoraussetzungen
 
-Das Betriebsdefizit wird nur unter der Voraussetzung übernommen, dass
-1. die Stiftung ihre Stiftungsurkunde nicht ohne regierungsrätliche Genehmigung ändert;
-2. eine ausreichende und zweckmässige Betreuung der Behinderten gewährleistet ist und der Betrieb der Eingliederungswerkstätte, insbesondere in wirtschaftlicher, finanzieller und personeller Hinsicht wirksam beaufsichtigt wird;
-3. die Vertreter des Kantons und der Einwohnergemeinden alle verlangten
-Auskünfte und jederzeit Einsicht in die Rechnungsführung und den Betrieb erhalten.
+Die Programmvereinbarung setzt voraus, dass die Institution:
+a) vom Kanton anerkannt ist;
+b) ihre Rechtsgrundlagen nicht ohne regierungsrätliche Genehmigung
+ändert;
+c) den Vertretungen des Kantons alle verlangten Auskünfte erteilt und
+jederzeit Einsicht in die Rechnungsführung und den Betrieb gewährt.
 Artikel 5
 
-Rückforderung von Beiträgen
+Anerkennung
 
-Ausbezahlte Betriebsbeiträge können jederzeit zurückgefordert werden,
-wenn ihre Voraussetzungen nicht vorhanden waren oder nachträglich dahingefallen sind.
+Der Kanton anerkennt auf Gesuch hin Institutionen, die die Voraussetzungen gemäss dem Bundesgesetz über die Institutionen zur Förderung der
+Eingliederung von invaliden Personen4 erfüllen und der kantonalen oder
+interkantonalen Bedarfsplanung entsprechen.
 Artikel 6
 
-Zuständigkeiten und Verfahren
+Übergangsbestimmung
 
-1 Mit dem Gesuch, es sei das Betriebsdefizit zu übernehmen, hat die Stif-
+1 Gemäss Artikel 197 Ziffer 4 der Bundesverfassung übernimmt der Kanton
 
-tung dem Regierungsrat die Jahresrechnung und allenfalls weitere Unterlagen einzureichen und nachzuweisen, dass die Beitragsvoraussetzungen erfüllt sind.
-2 Gestützt darauf entscheidet der Regierungsrat, ob die Voraussetzungen
-zur Defizitübernahme erfüllt sind. Er bestimmt die Höhe des anrechenbaren
-Betriebsdefizites.
-3 Der Landrat und die zuständigen Gemeindebehörden gewähren die Zahlungskredite für die Defizitdeckung.
-2
-
-20.3447
-4 Im Rahmen dieser Zahlungskredite ist der Regierungsrat befugt, die Zah-
-
-lungen an die Stiftung zu leisten.
-5 Der Regierungsrat veranlasst die Auszahlung des Defizitbeitrages und die
-
-Verrechnung der Gemeindeanteile gemäss Artikel 2 Absatz 2.
+die bisherigen Leistungen der IV an Institutionen, bis der Kanton Uri über
+ein genehmigtes Behindertenkonzept verfügt, das auch die Gewährung
+kantonaler Beiträge an den Bau und den Betrieb von Institutionen mit
+ausserkantonalen Platzierungen regelt.
+2 Diese Übergangsbestimmung gilt mindestens während drei Jahren.
 Artikel 7
+
+Aufhebung bisherigen Rechts
+
+Die Verordnung vom 22. September 1982 über Betriebsbeiträge an die
+Stiftung Urnerische Eingliederungs- und Arbeitswerkstätte für Behinderte5
+wird aufgehoben.
+Artikel 8
 
 Inkrafttreten
 
 1 Diese Verordnung untersteht dem fakultativen Referendum.
-2 Sie tritt nach unbenütztem Ablauf der Referendumfrist in Kraft. 3
+2 Sie tritt am 1. Januar 2008 in Kraft.
+
+Im Namen des Landrats
+Der Präsident: Leo Arnold
+Der Kanzleidirektor: Dr. Peter Huber
 
 ___________
-3
+4
+5
 
-In Kraft seit 1.1.1983
+SR …
+RB 20.3447
 
-3
+2
