@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "551.1"
 title: "Polizeigesetz"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/111608/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/111637/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20753"
 format: "pdf"
 ---
@@ -17,10 +17,10 @@ sur la police (LPol)
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
 arrête:
-1. Tâches
-Article premier
-Mission générale de la police
-1 La police a pour mission
+1. Généralités [Teneur du 11. 3. 2007]
+Art. 1
+Mission générale des organes de police [Teneur du 11. 3. 2007]
+1 Les organes de police du canton et des communes ont pour mission [Teneur du 11. 3. 2007]
 
 a
 
@@ -42,129 +42,292 @@ d'exercer la police judiciaire;
 
 e
 
-de fournir l'entraide administrative et l'assistance à l'exécution aux autorités judiciaires ou
-administratives lorsque l'assistance de la police est prévue dans la législation ou qu'elle est
-nécessaire à l'exécution de l'ordre juridique;
+de fournir l’entraide administrative et l’assistance à l’exécution aux autorités judiciaires ou
+administratives lorsque leur assistance est prévue dans la législation ou qu’elle est nécessaire à
+la mise en œuvre de l’ordre juridique; [Teneur du 11. 3. 2007]
 
 f
 
 d'accomplir les autres tâches qui lui sont attribuées par la législation.
 
-2 La protection de droits privés n'incombe à la police que si l'existence de tels droits est établie de
+2 La protection de droits privés n’incombe aux organes de police du canton et des communes que si
 
-manière plausible, qu'aucune protection judiciaire ne puisse être obtenue à temps et que sans l'assistance
-de la police, l'exercice du droit soit entièrement compromis ou rendu très difficile.
+l’existence de tels droits est établie de manière plausible, qu’aucune protection judiciaire ne puisse être
+obtenue à temps et que sans leur assistance, l’exercice du droit soit entièrement compromis ou rendu très
+difficile. [Teneur du 11. 3. 2007]
 Art. 2
 Police judiciaire
 La police judiciaire prend les mesures nécessaires à la poursuite d'actes punissables et les mesures
 provisoires nécessaires à une poursuite pénale efficace conformément aux dispositions du Code de
 procédure pénale.
 Art. 3
-Police de sûreté
-La police de sûreté accomplit les tâches définies à l'article premier, 1er alinéa, lettres a, b et c ainsi qu'à
-l'article premier, 2e alinéa. Il lui incombe en particulier d'empêcher la commission imminente d'actes
-punissables ou d'interrompre la commission de tels actes.
+Police de sécurité [Teneur du 11. 3. 2007]
+La police de sécurité [Teneur du 11. 3. 2007] accomplit les tâches définies à l'article premier, 1er alinéa,
+lettres a, b et c ainsi qu'à l'article premier, 2e alinéa. Il lui incombe en particulier d'empêcher la commission
+imminente d'actes punissables ou d'interrompre la commission de tels actes.
 Art. 4
 Police routière
 La police routière accomplit les tâches relevant de la surveillance, de la régulation et de la signalisation
 temporaire de la circulation routière.
-Art. 5
+Art. 5 [Teneur du 11. 3. 2007]
 Subsidiarité des compétences
-La police entre en action uniquement si aucune autre autorité n'est compétente ou si l'autorité compétente
-n'est pas en mesure d'agir à temps.
-2. Police cantonale
+Les organes de police du canton et des communes entrent en action uniquement si aucune autre autorité
+n’est compétente ou si l’autorité compétente n’est pas en mesure d’agir à temps.
 
-Art. 6
-1 La Police cantonale accomplit toutes les tâches de police définies dans la présente loi, pour autant que
-
-la législation n'en dispose pas autrement.
-2 La Police cantonale accomplit sa mission sur l'ensemble du territoire cantonal.
-3 Elle assure sur l'ensemble du territoire cantonal la réception et la transmission des messages d'alarme
+Art. 6 [Teneur du 11. 3. 2007]
+Police cantonale [Teneur du 11. 3. 2007]
+1 La Police cantonale accomplit sa mission sur l’ensemble du territoire cantonal.
+2 Elle assure sur l’ensemble du territoire cantonal la réception et la transmission des messages d’alarme
 
 et des avis de sinistre.
-Art. 7
-Délégation de compétences à la police municipale de Berne
-Le Conseil-exécutif est habilité à déléguer par contrat à la police municipale de Berne des tâches de
-police particulières sur le territoire de la ville de Berne, et à en définir les modalités financières, sous
-réserve des compétences ordinaires en matière d'autorisation de dépenses.
-Art. 8
-Délégation de tâches de police judiciaire à d'autres communes
-1 La Direction de la police et des affaires militaires est habilitée à conclure avec les autres communes, à
+3 Les membres de la Police cantonale sont identifiables à leur uniforme ou se font connaître en
 
-condition qu'elles disposent de l'organisation et de l'infrastructure nécessaires, des contrats réglant la
-délégation à la police communale de la poursuite autonome de délits punissables en vertu du droit pénal
-cantonal et de domaines du droit pénal complémentaire fédéral qui s'y prêtent.
-2 Dans ces contrats, l'accomplissement de tâches qui s'y prêtent liées aux autres domaines de la police
+présentant leur carte de légitimation.
+2. Accomplissement des tâches de police judiciaire [Teneur du 11. 3. 2007]
+Art. 7 [Teneur du 11. 3. 2007]
+Principe [Teneur du 11. 3. 2007]
+La Police cantonale assume toutes les tâches de police judiciaire.
+Art. 8 [Teneur du 11. 3. 2007]
+Exceptions [Teneur du 11. 3. 2007]
+1 Le canton, agissant par la Direction de la police et des affaires militaires, peut déléguer à la commune
 
-judiciaire, notamment l'enregistrement de plaintes pénales, peut être confié à la police communale.
-3 Une contre-prestation financière peut être accordée, à condition que des économies soient
+par contrat certaines tâches de police judiciaire.
+2 Il délègue à la commune, si elle en fait la demande et si les conditions fixées par voie d’ordonnance du
 
-effectivement réalisées à la Police cantonale.
-3. Police communale
-Art. 9
-Tâches
-1 La police communale accomplit sur le territoire communal les tâches de la police de sûreté et de la
+Conseil-exécutif sont remplies, la surveillance du stationnement des véhicules, perception d’amendes et
+dénonciations pénales comprises. Dans ce cas, le recettes dégagées par la procédure d’amende d’ordre
+sont attribuées à la commune. Les communes sont habilitées à mandater des tiers pour l’accomplissement
+de ces tâches.
+3 Une commune qui conclut un contrat sur les ressources au sens de l’article 12c, alinéa 2 peut exploiter
 
-police routière; elle fournit aux autorités communales, au préfet ou à la préfète, aux offices des poursuites
-et des faillites et aux autorités judiciaires responsables du district l'entraide administrative et l'assistance à
-l'exécution.
-2 Elle accomplit au surplus les tâches qui lui sont attribuées par la législation ou par voie contractuelle.
+elle-même, si elle en fait la demande et si les conditions fixées par voie d’ordonnance du Conseil-exécutif
+sont remplies, des installations fixes de contrôle de la vitesse et des feux de signalisation, perception
+d’amendes et dénonciations pénales comprises. Dans ce cas, les recettes dégagées par la procédure
+d’amende d’ordre sont attribuées à la commune. Le rendement moyen des amendes perçues lors des
+contrôles de vitesse mobiles, calculé sur les cinq dernières années, est également attribué à la commune.
+En contre-partie, elle doit au minimum acheter au canton l’équivalent de ce qu’elle dépensait auparavant
+en prestations de police judiciaire.
+4 Les organes communaux compétents ou les tiers éventuellement mandatés par eux dans les cas prévus
 
-Art. 10
-Organisation
-1 La police communale est exercée par le conseil communal.
-2 Les tâches de la Police cantonale ou certaines d'entre elles peuvent être déléguées à d'autres organes
+à l’alinéa 2 assument les tâches qui leur sont déléguées en se conformant aux législations fédérale et
+cantonale ainsi qu’aux directives techniques de la Police cantonale.
+5 Le Conseil-exécutif règle par voie d’ordonnance les conditions mentionnées aux alinéas 2 et 3. Il peut
 
-communaux dans un règlement communal.
-3 Lorsque le conseil communal fait intervenir des agents ou des agentes de police pour l'accomplissement
+habiliter la Direction de la police et des affaires militaires à préciser certains détails.
+3. Accomplissement des tâches de police de sécurité, de police routière et d’autres tâches de
+police communale [Teneur du 11. 3. 2007]
+3.1 Généralités [Introduit le 11. 3. 2007]
+Art. 9 [Teneur du 11. 3. 2007]
+Police de sécurité et police routière [Teneur du 11. 3. 2007]
+La commune veille à l’accomplissement des tâches relevant de la police de sécurité et de la police
+routière.
+Art. 10 [Teneur du 11. 3. 2007]
+Entraide administrative et assistance à l’exécution [Teneur du 11. 3. 2007]
+1 La commune est compétente pour l’entraide administrative et l’assistance à l’exécution au profit d’autres
 
-des tâches de la police communale, ces personnes doivent disposer d'une formation adéquate.
-4 Les communes peuvent s'associer pour l'accomplissement en commun de leurs tâches de police.
+communes, des préfectures, des offices des poursuites et des faillites, ainsi que des autorités judiciaires
+locales
+2 Sont exceptées de la compétence de la commune selon l’alinéa 1 les tâches relevant de la police de
 
-Art. 11
-Attributions
-1 Pour l'accomplissement de leurs tâches, les organes de la police communale sont dotés des attributions
+sécurité auprès des tribunaux, qui incombent à la Police cantonale.
+Art. 10a [Introduit le 11. 3. 2007]
 
-et des moyens de contrainte prévus dans la présente loi.
-2 Les principes généraux régissant les actes de la police sont applicables.
+Compétence exclusive de la commune
+1 La commune est seule compétente pour
 
-Art. 12
-Délégation de tâches communales à la Police cantonale
-1 La Police cantonale peut être requise si les organes de la police communale ne sont pas en mesure
+a
 
-d'accomplir leurs tâches ou s'ils sont empêchés de les accomplir à temps.
+l’administration et l’exploitation de son domaine public;
 
-2 La Direction de la police et des affaires militaires peut fixer dans un contrat conclu avec la commune la
+b
 
-délégation permanente de tâches de police communale à la Police cantonale. Les prestations de la Police
-cantonale qui vont au-delà de son obligation telle que définie au 1er alinéa donnent lieu à une contreprestation financière selon un tarif promulgué par le Conseil-exécutif.
-3 Le Conseil-exécutif oblige les grandes communes qui ne sont pas dotées de l'organisation policière
+l’octroi d’autorisations communales de toute nature, en particulier pour les manifestations et les
+affaires relevant à la fois de la police administrative et de la compétence de la commune;
 
-nécessaire et qui n'ont pas conclu de contrat au sens du 2e alinéa à payer une contribution. Le montant en
-est calculé en référence à ce que coûte une organisation policière suffisante dans une commune où les
-conditions sont comparables.
-Art. 13
-Conflits de compétences
-En cas de conflit de compétences entre la Police cantonale et la police communale dans les domaines de
-la sûreté, de la circulation routière, de l'entraide administrative ou de l'assistance à l'exécution fournies aux
-autorités communales, le préfet ou la préfète du district concerné tranche.
-4. Coopération
-Art. 14
+c
+
+la réglementation des inhumations et des cimetières, sous réserve de la législation sur la police
+sanitaire.
+
+2 Elle veille au respect de ses règlements d’utilisation.
+3 Elle assume d’autres tâches que la législation lui confie.
+
+Art. 11 [Teneur du 11. 3. 2007]
+Exécution par la Police cantonale [Teneur du 11. 3. 2007]
+1 Si l’accomplissement des tâches prévues aux articles 9, 10 et 10a requiert des mesures de police
+
+exigeant une formation spécifique, la Police cantonale est seule compétente pour les accomplir.
+2 Le canton, agissant par la Direction de la police et des affaires militaires, peut déléguer à la commune
+
+par contrat l’exécution de tâches de police des étrangers et de police industrielle selon les dispositions de
+la présente section.
+Art. 12 [Teneur du 11. 3. 2007]
+Prestations gratuites de la Police cantonale [Teneur du 11. 3. 2007]
+1 Dans le cadre des compétences que lui confère l’article 11, la Police cantonale fournit à la commune
+
+des prestations gratuites.
+2 Ces prestations concernent des interventions isolées, en particulier celles qui ne souffrent aucun délai
+
+ou concernent des événements extraordinaires.
+3 Si l’engagement de la Police cantonale dépasse quelques interventions isolées, elle peut facturer ses
+
+prestations.
+4 Le Conseil-exécutif règle par voie d’ordonnance l’ampleur de ces prestations. Il peut habiliter la Direction
+
+de la police et des affaires militaires à préciser certains détails.
+3.2 Possibilités de pilotage de la commune [Introduit le 11. 3. 2007]
+3.2.1 Contrats passés avec le canton [Introduit le 11. 3. 2007]
+Art. 12a [Introduit le 11. 3. 2007]
 Généralités
-1 Les autorités de police du canton coopèrent avec celles de la Confédération, des cantons et des
+1 La commune peut commander auprès de la Police cantonale des prestations de police de sécurité et de
 
-communes.
-2 Les autorités de police des communes coopèrent principalement avec les autorités de police du canton
+police routière. A cet effet, elle passe avec le canton, agissant par la Direction de la police et des affaires
+militaires, un contrat sur l’achat de prestations ou un contrat sur les ressources. Elle indemnise la Police
+cantonale pour les pres-tations qu’elle a commandées.
+2 Des communes voisines peuvent passer ensemble un contrat avec la Direction de la police et des
 
-et des autres communes, à titre exceptionnel avec celles de la Confédération.
-3 Les organes de la police du canton et des communes se tiennent mutuellement informés de tous les
+affaires militaires pour l’accomplissement de leurs tâches de police de sécurité et de police routière. Les
+communes désignent l’organe qui assume envers le canton les compétences découlant du contrat.
+3 Si aucun contrat n'est passé, la Police cantonale peut facturer ses prestations, dans la mesure où elles
 
-faits susceptibles de toucher à l'accomplissement de leurs tâches, et coordonnent les mesures à prendre.
+se sont avérées nécessaires, ont été fournies dans une mesure appropriée et dépassent le cadre prévu à
+l'article 12, alinéa 2.
+4 La Direction de la police et des affaires militaires est tenue de passer des contrats dont le contenu et
+
+l’ampleur correspondent au vœu de la commune, dans la mesure où ne s’y opposent pas des motifs
+objectifs de nature à dissuader le canton de s’engager.
+5 Les contrats portent sur une durée indéterminée. Le délai de résiliation est de deux ans, pour le 31
+
+décembre. L’article 12d, alinéa 4 est réservé.
+6 S’il subsiste un désaccord entre une commune et la Police cantonale quant à un contrat conclu, les
+
+parties tentent de trouver une solution à l’amiable. Si cette tentative échoue, et sur demande des parties,
+la Direction de la police et des affaires militaires rend une décision administrative. Au surplus, les
+dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA) [RSB 155.21]
+
+s’appliquent. L’article 14, alinéa 5 s’applique aux communes qui n’ont pas conclu de contrat.
+Art. 12b [Introduit le 11. 3. 2007]
+Indemnité pour les prestations commandées
+1 L’indemnité versée par la commune pour les prestations commandées se compose d’une part couvrant
+
+les frais de personnel et d’une part couvrant les autres frais.
+2 Pour le calcul de la part couvrant les frais de personnel, le critère déterminant est le temps de travail qui
+
+a fait l’objet de la commande et a été effectivement fourni par la Police cantonale. Le calcul se fonde sur
+un montant de 100 000 francs par an pour chacune des cinq premières unités de personnel, et de 110 000
+francs par an par unité supplémentaire. Ces montants sont adaptés au renchérissement dans la même
+mesure que les salaires de l’administration cantonale (base année 2005).
+3 Les autres frais se montent à 27 500 francs par unité de personnel commandée. Ce montant est adapté
+
+au renchérissement en fonction de l’indice suisse des prix à la consommation (base décembre 2005).
+Art. 12c [Introduit le 11. 3. 2007]
+Contrat sur l’achat de prestations et contrat sur les ressources
+1 Le contrat sur l’achat de prestations a pour objet une ou plusieurs prestations décrites concrètement.
+
+Elles ne dépassent pas un engagement moyen de deux unités de personnel par an.
+2 Le contrat sur les ressources a pour objet la mise à disposition de ressources par la Police cantonale si
+
+les prestations de celle-ci dépassent un engagement moyen de deux unités de personnel par an.
+3.2.2 Planification annuelle, priorités, événements particuliers [Introduit le 11. 3. 2007]
+Art. 12d [Introduit le 11. 3. 2007]
+Planification annuelle
+1 Lors de la planification annuelle, la commune qui a passé un contrat sur les ressources avec la Direction
+
+de la police et des affaires militaires communique à la Police cantonale les priori- tés de l’engagement, les
+objectifs ainsi que les conditions-cadres. Elle fixe d’entente avec celle-ci le calcul et le controlling des
+prestations.
+2 La Police cantonale fixe le cadre opérationnel et tactique, en particulier l’ampleur de l’intervention et les
+
+moyens à engager.
+3 Si les mesures à prendre au vu des directives de la commune dépassent le cadre fixé, la Police
+
+cantonale l’en informe. Elle fixe d’entente avec la commune un ordre de priorité et prend les mesures
+possibles à l’aide des moyens à disposition.
+4 S’il s’avère que l’ampleur des prestations faisant l’objet du contrat est durablement supérieure ou
+
+inférieure à la moyenne prévue sur une année, en particulier suite aux priorités fixées, le contrat doit être
+adapté.
+5 L’article 12a, alinéa 6 s’applique par analogie en cas de désaccord.
+
+Art. 12e [Introduit le 11. 3. 2007]
+Priorités
+1 En cas d’événements particuliers touchant la sécurité, la commune qui a conclu avec la Direction de la
+
+police et des affaires militaires un contrat sur les ressources peut en tout temps la charger de prendre les
+mesures qui s’imposent pour améliorer la situation.
+2 Les dispositions des articles 12d, alinéas 2 et 3, et 12a, alinéa 6 s’appliquent par analogie.
+
+Art. 12f [Introduit le 11. 3. 2007]
+Evénements particuliers
+1 L’organe communal compétent prend dans le cadre de ses compétences les décisions sur la manière de
+
+conduire les interventions dans les situations délicates, telles que des manifestations et événements
+d’envergure, et les interventions touchant des installations publiques communales ou pouvant entraîner
+des restrictions pour une large part de la population. La commune consulte préalablement la Police
+cantonale.
+2 La Police cantonale peut agir de son propre chef en cas de danger immédiat ou d’extrême urgence.
+3 La Police cantonale fixe le cadre opérationnel et tactique, en particulier l’ampleur de l’intervention et les
+
+moyens à engager.
+4 La commune s’assure qu’une personne ou un service compétent puisse être joint en tout temps par la
+
+Police cantonale.
+5 En cas de situation extraordinaire de portée régionale, cantonale ou intercantonale, la Police cantonale
+
+décide des mesures à prendre. Les compétences décisionnelles communales énoncées à l’alinéa 1
+doivent être prises en compte dans la mesure du possible.
+6 Si une commune désire examiner le déroulement d’une intervention de police concrète, les
+
+responsables de la Police cantonale donneront les informations requises, par oral et par écrit, au conseil
+communal et aux commissions communales. Le service de médiation communal dispose du même droit
+d’information.
+Art. 12g [Introduit le 11. 3. 2007]
+Participation des communes à l’engagement de personnel
+1 La Police cantonale consulte les communes de Biel/Bienne, Thoune, Langenthal et Berthoud avant
+
+d’engager ses personnes de contact pour lesdites communes. Elle s’efforce de trouver une solution
+consensuelle avec les communes concernées.
+2 Le Conseil communal de la ville de Berne dispose d’un droit de proposition en ce qui concerne
+
+l’engagement de la personne de contact pour la région.
+3a. Groupe sécurité canton–communes [Introduit le 11. 3. 2007]
+Art. 13 [Teneur du 11. 3. 2007]
+Conflits de compétences
+1 Un groupe sécurité canton–communes est constitué pour agir en tant qu’organe spécialisé consultatif du
+
+canton et des communes.
+2 Il traite des questions essentielles de collaboration entre canton et communes, liées à la mise en œuvre
+
+de la présente loi. Tous les cinq ans, il procède à des évaluations, à des audits ou au controlling des
+prestations.
+3 Il émet des recommandations à l’intention de la Direction de la police et des affaires militaires.
+4 Il se compose paritairement d’au plus dix représentants ou représentantes du canton et des communes
+
+nommés par le Conseil- exécutif. Il est dirigé par le directeur ou la directrice de la police et des affaires
+militaires. Son secrétariat est rattaché administrativement à la Direction de la police et des affaires
+militaires.
+5 Le Conseil-exécutif édicte par voie d’ordonnance les prescriptions de détail.
+
+4. Coopération
+Art. 14 [Teneur du 11. 3. 2007]
+Coopération en général [Teneur du 11. 3. 2007]
+1 Les organes de police du canton et des communes se tiennent mutuellement informés de tous les faits
+
+qui touchent à l’accomplissement de leurs tâches.
+2 Ils coordonnent les mesures à prendre.
+3 Ils coopèrent avec les autorités de police de la Confédération et avec celles des autres cantons.
+4 Les communes peuvent se regrouper pour accomplir ensemble leurs tâches relevant de la police.
+5 Si une commune n’a pas passé avec le canton de contrat au sens des articles 12a et suivants, le préfet
+
+ou la préfète connaît des litiges de compétence entre organes de police du canton et organes de police
+d’une commune en ce qui concerne la police de sécurité, la police routière, l’entraide administrative ou
+l’assistance à l’exécution fournies aux autorités communales.
 Art. 15
 Conventions
 Le Conseil-exécutif peut conclure avec la Confédération et avec d'autres cantons des conventions sur la
 coopération en matière de police et sur les interventions de police extracantonales.
 Art. 16
+
 Interventions extracantonales
 1. Principe
 Le Conseil-exécutif peut requérir auprès d'autres cantons l'intervention de forces de police dans le canton
@@ -192,47 +355,37 @@ membres de la Police cantonale.
 2 Le canton de Berne couvre les frais des cantons qui, à sa requête, mettent à sa disposition leurs forces
 
 de police, sauf disposition différente d'une convention au sens de l'article 15.
-
 Art. 19
-Statut particulier de la police municipale de Berne
-1 La Direction de la police et des affaires militaires peut au besoin requérir auprès de la direction de la
-
-police de la ville de Berne la participation de membres de la police municipale de Berne à des
-interventions dans le canton de Berne ou dans d'autres cantons.
-2 Les membres de la police municipale de Berne ont dans de tels cas les mêmes droits et les mêmes
-
-obligations que les membres de la Police cantonale. Les dispositions de la ville de Berne régissant le
-statut de la fonction publique et les assurances sociales s'appliquent dans tous les cas.
-3 Le canton couvre les frais de l'intervention de la police municipale de Berne dans le canton de Berne et
-
-dans d'autres cantons dans la mesure où ces frais ne sont pas pris en charge par le canton requérant.
+... [Abrogé le 11. 3. 2007]
 Art. 20
-Coopération dans le district
-1 Les préfets et les préfètes peuvent requérir l'intervention des organes des polices communale et
+Coopération au sein de l’arrondissement administratif [Teneur du 11. 3. 2007]
+1 Les préfets et préfètes peuvent requérir l’intervention des organes de police du canton et des communes
 
-cantonale et leur assigner des missions particulières, dans la mesure où l'exige l'accomplissement de
-leurs tâches de police de sûreté. La police communale et la Police cantonale ont le devoir d'agir dans le
-cadre de cette mission et dans la mesure de leurs possibilités.
+et leur confier des missions particulières, dans la mesure où cela s’avère nécessaire pour
+l’accomplissement de leurs tâches relevant de la police de sécurité. Les communes et la Police cantonale
+sont tenues d’agir, dans le cadre des missions confiées et dans la mesure de leurs possibilités. [Teneur du
+11. 3. 2007]
 2 Le Conseil-exécutif règle les détails par voie d'ordonnance.
 
 5. Principes régissant l'action de la police
-Art. 21
+Art. 21 [Teneur du 11. 3. 2007]
 Principe de légalité
-La police est soumise à la Constitution et aux lois dans l'accomplissement de sa mission, et elle respecte
-les droits constitutionnels.
+Les organes de police du canton et des communes sont soumis à la Constitution et à la loi dans
+l’accomplissement de leur mission.
 Art. 22
 Clause générale de police
-La police prend, même sans base légale particulière, les mesures d'urgence indispensables pour rétablir
-l'ordre en cas de troubles graves ou pour écarter des dangers graves menaçant directement la sécurité et
-l'ordre public.
+Les organes de police du canton et des communes prennent [Teneur du 11. 3. 2007] , même sans base
+légale particulière, les mesures d'urgence indispensables pour rétablir l'ordre en cas de troubles graves ou
+pour écarter des dangers graves menaçant directement la sécurité et l'ordre public.
 Art. 23
 Principe de proportionnalité
-1 La police choisit entre plusieurs mesures appropriées celle qui paraît devoir porter le moins atteinte aux
+1 Les organes de police du canton et des communes choisissent [Teneur du 11. 3. 2007] entre plusieurs
 
-personnes et à la collectivité.
+mesures appropriées celle qui paraît devoir porter le moins atteinte aux personnes et à la collectivité.
 2 Une mesure ne doit pas causer un préjudice visiblement disproportionné par rapport au résultat
 
 recherché.
+
 3 Une mesure doit être levée lorsque le but est atteint ou qu'il se révèle impossible à atteindre.
 
 Art. 24
@@ -275,9 +428,9 @@ Art. 27
 Appréhension, contrôle d'identité
 1 Pour écarter un danger menaçant la sécurité et l'ordre public, ou aux conditions définies à l'article
 
-premier, 2e alinéa concernant la protection de droits privés, la police peut appréhender une personne, en
-contrôler l'identité et établir si elle est recherchée, ou si tel est le cas du véhicule ou d'autres objets se
-trouvant en sa possession.
+premier, 2e alinéa concernant la protection de droits privés, la Police cantonale [Teneur du 11. 3. 2007] peut
+appréhender une personne, en contrôler l'identité et établir si elle est recherchée, ou si tel est le cas du
+véhicule ou d'autres objets se trouvant en sa possession.
 2 La personne appréhendée doit sur demande décliner son identité, présenter les papiers d'identité en sa
 
 possession, montrer les objets qu'elle a en sa possession et ouvrir à cet effet véhicules et contenants.
@@ -288,9 +441,9 @@ difficultés considérables ou que la correction des indications fournies, l'aut
 ou la légitimité de la détention d'un véhicule ou d'autres objets soient douteuses.
 Art. 28
 Mesures d'identification
-1 La police est habilitée à procéder à des mesures d'identification dans des cas autres que ceux qui sont
+1 La Police cantonale [Teneur du 11. 3. 2007] est habilitée à procéder à des mesures d'identification dans
 
-prévus dans la loi,
+des cas autres que ceux qui sont prévus dans la loi,
 a
 
 à l'encontre des personnes dont l'identité ne peut être contrôlée autrement ou qu'au prix de
@@ -322,8 +475,9 @@ seront détruites dès que l'identité de la personne a été établie, ou que l
 a disparu.
 Art. 29
 Renvoi, interdiction d'accès
-1 La police peut renvoyer temporairement des personnes d'un lieu ou leur en interdire l'accès
+1 La Police cantonale [Teneur du 11. 3. 2007] peut renvoyer temporairement des personnes d'un lieu ou
 
+leur en interdire l'accès
 a
 
 si elles sont menacées d'un danger grave et imminent;
@@ -336,17 +490,17 @@ partie du même attroupement menacent ou troublent la sécurité et l'ordre publ
 c
 
 si elles gênent les interventions visant au maintien ou au rétablissement de la sécurité et de
-l'ordre public, en particulier les interventions de la police, des sapeurs-pompiers [Teneur du 25. 3.
-2002] ou des services de sauvetage;
+l'ordre public, en particulier les interventions de la Police cantonale [Teneur du 11. 3. 2007] , des
+sapeurs-pompiers [Teneur du 25. 3. 2002] ou des services de sauvetage;
 
 d
 
-si elles empêchent ou gênent la police dans l'application d'ordonnances exécutoires ou qu'elles
-s'ingèrent dans son action ou
+si elles empêchent ou gênent la Police cantonale [Teneur du 11. 3. 2007] dans l'application
+d'ordonnances exécutoires ou qu'elles s'ingèrent dans son action ou
 
 e
 
-si elles font ou essaient de faire échec à l'action de la police;
+si elles font ou essaient de faire échec à l'action de la Police cantonale [Teneur du 11. 3. 2007] ;
 
 f
 
@@ -378,15 +532,17 @@ du dépôt d'une demande, puis de sa décision, l'autorité de police ainsi que 
 mesures.
 Art. 30
 Avis de recherche
-1 La police lance un avis de recherche au sujet d'une personne dont le lieu de séjour est inconnu
+1 La Police cantonale [Teneur du 11. 3. 2007] lance un avis de recherche au sujet d'une personne dont le
 
+lieu de séjour est inconnu
 a
 
 lorsque la législation le prévoit;
 
 b
 
-lorsque les conditions du placement sous la garde de la police (art. 32) sont remplies;
+lorsque les conditions du placement sous la garde de la Police cantonale [Teneur du 11. 3. 2007]
+(art. 32) sont remplies;
 
 c
 
@@ -401,12 +557,13 @@ sur le point de commettre un crime ou qu'elle en prépare un.
 
 Art. 31
 Garde de personnes mineures
-La police peut prendre sous sa garde des personnes mineures pour les remettre aux personnes ayant la
-garde ou à l'autorité tutélaire compétente.
+Les organes de police du canton et des communes peuvent prendre sous leur garde [Teneur du 11. 3.
+2007] des personnes mineures pour les remettre aux personnes ayant la garde ou à l'autorité tutélaire
+compétente.
 Art. 32
 Garde et garde prolongée
 1. Conditions [Teneur du 14. 9. 2004]
-1 La police peut placer une personne sous sa garde et la retenir
+1 La Police cantonale [Teneur du 11. 3. 2007] peut placer une personne sous sa garde et la retenir
 
 a
 
@@ -432,10 +589,11 @@ lorsque cette mesure sert à garantir l'exécution d'un renvoi, d'une expulsion 
 
 (art. 56) sont réservées.
 Art. 33
-2. Traitement des personnes retenues sous la garde de la police
-La personne placée sous la garde de la police en vertu de la présente loi est informée sans délai du motif
-de la privation de liberté. De plus, elle doit avoir au plus vite la possibilité d'aviser un ou une de ses
-proches ou une personne de confiance, à condition que le but de la mesure ne s'en trouve pas compromis.
+2. Traitement des personnes retenues sous la garde de la Police cantonale [Teneur du 11. 3. 2007]
+La personne placée sous la garde de la Police cantonale [Teneur du 11. 3. 2007] en vertu de la présente
+loi est informée sans délai du motif de la privation de liberté. De plus, elle doit avoir au plus vite la
+possibilité d'aviser un ou une de ses proches ou une personne de confiance, à condition que le but de la
+mesure ne s'en trouve pas compromis.
 Art. 34
 3. Durée de la privation de liberté
 1 La personne placée sous la garde de la police est relâchée
@@ -461,9 +619,11 @@ réduite à un minimum. Le juge de l'arrestation ou, pour les mineurs, le Tribun
 ordonner des mesures substitutives. [Introduit le 14. 9. 2004]
 Art. 35
 4. Décision judiciaire
-1 Lorsqu'une personne est privée de liberté en vertu de la présente loi, la police requiert le plus vite
+1 Lorsqu'une personne est privée de liberté en vertu de la présente loi, la Police cantonale [Teneur du 11.
 
-possible une décision judiciaire concernant l'admissibilité et la prolongation de la privation de liberté.
+3. 2007] requiert le plus vite possible une décision judiciaire concernant l'admissibilité et la prolongation de
+
+la privation de liberté.
 2 Les compétences concernant la garde et la garde prolongée sont régies par les prescriptions du Code
 
 de procédure pénale sur la garde à vue et la détention provisoire, sous réserve des dispositions de la
@@ -471,16 +631,17 @@ législation spéciale. Pour les mineurs, la loi du 21 janvier 1993 sur le régi
 délinquants (LRM) [RSB 322.1] est applicable. [Teneur du 14. 9. 2004]
 Art. 36
 Fouille de personnes
-1 La police peut fouiller une personne
+1 La Police cantonale [Teneur du 11. 3. 2007] peut fouiller une personne
 
 a
 
 si au vu des circonstances, une telle mesure paraît nécessaire pour assurer la protection d'un
-membre de la police ou d'un tiers;
+membre de la Police cantonale [Teneur du 11. 3. 2007] ou d'un tiers;
 
 b
 
-si la retenue sous garde de la police est justifiée en vertu de la présente ou d'une autre loi;
+si la retenue sous garde de la Police cantonale [Teneur du 11. 3. 2007] est justifiée en vertu de la
+présente ou d'une autre loi;
 
 c
 
@@ -507,7 +668,7 @@ menaçant la vie ou l'intégrité corporelle.
 réservées.
 Art. 37
 Fouille d'objets mobiliers
-1 La police peut fouiller des véhicules ou d'autres objets mobiliers
+1 La Police cantonale [Teneur du 11. 3. 2007] peut fouiller des véhicules ou d'autres objets mobiliers
 
 a
 
@@ -517,7 +678,7 @@ s'ils se trouvent en la possession d'une personne susceptible d'être fouillée 
 b
 
 s'il y a des raisons de soupçonner qu'une personne est retenue illicitement à l'intérieur de l'objet
-ou qu'elle doit être placée sous la garde de la police ou
+ou qu'elle doit être placée sous la garde de la Police cantonale [Teneur du 11. 3. 2007] ou
 
 c
 
@@ -527,15 +688,15 @@ s'il y a des raisons de soupçonner que ces objets contiennent eux-mêmes des ob
 2 La fouille est dans la mesure du possible effectuée en présence de la personne qui a la maîtrise de
 
 l'objet. En son absence, il est dressé un procès-verbal de la fouille.
-Art. 38
+Art. 38 [Teneur du 11. 3. 2007]
 Accès aux immeubles privés
-La police est habilitée à pénétrer dans un immeuble privé si l'accomplissement des tâches qui lui
-incombent l'exige.
+Les organes de police du canton et des communes sont habilités à pénétrer dans un immeuble privé si
+l’accomplissement des tâches qui leur incombe l’exige.
 Art. 39
 Perquisition
-1 La police peut pénétrer dans une maison, un appartement ou un local sans l'accord de l'ayant droit et
+1 La Police cantonale [Teneur du 11. 3. 2007] peut pénétrer dans une maison, un appartement ou un local
 
-perquisitionner uniquement
+sans l'accord de l'ayant droit et perquisitionner uniquement
 a
 
 pour écarter un danger menaçant gravement la sécurité et l'ordre public;
@@ -546,19 +707,19 @@ s'il y a des raisons de soupçonner qu'une personne y est détenue illicitement;
 
 c
 
-s'il y a des raisons de soupçonner qu'une personne devant être placée sous la garde de la police
-s'y trouve ou
+s'il y a des raisons de soupçonner qu'une personne devant être placée sous la garde de la Police
+cantonale [Teneur du 11. 3. 2007] s'y trouve ou
 
 d
 
 s'il y a de sérieuses raisons de présumer qu'une personne a besoin d'aide pour la protection de
 sa vie ou de son intégrité corporelle.
 
-2 Si l'ayant droit n'a pas donné son accord dans les cas décrits au 1er alinéa, lettres a à c, la police
+2 Si l'ayant droit n'a pas donné son accord dans les cas décrits au 1er alinéa, lettres a à c, la Police
 
-requiert une ordonnance écrite du préfet ou de la préfète compétent(e) à raison du lieu, sauf s'il y a péril
-en la demeure. Si la perquisition a lieu sans ordonnance écrite, son déroulement et ses motifs seront
-consignés dans un procès-verbal séparé.
+cantonale [Teneur du 11. 3. 2007] requiert une ordonnance écrite du préfet ou de la préfète compétent(e) à
+raison du lieu, sauf s'il y a péril en la demeure. Si la perquisition a lieu sans ordonnance écrite, son
+déroulement et ses motifs seront consignés dans un procès-verbal séparé.
 3 Dans les cas décrits au 1er alinéa, lettre d, il y a lieu de requérir l'accord de l'autorité de police
 
 compétente de rang supérieur, sauf s'il y a péril en la demeure.
@@ -569,7 +730,7 @@ remis aux intéressés.
 Art. 40
 Mise en sûreté
 1. Conditions
-La police peut mettre en sûreté un objet
+La Police cantonale [Teneur du 11. 3. 2007] peut mettre en sûreté un objet
 a
 
 pour écarter un danger menaçant la sécurité et l'ordre public, ou
@@ -625,6 +786,7 @@ laquelle l'objet avait été enlevé.
 3 La restitution porte sur le produit de la réalisation de l'objet si celui-ci a été réalisé.
 
 Art. 44
+
 5. Frais
 1 Les dépenses engendrées par la mise en sûreté et la conservation ainsi que les frais liés à la réalisation
 
@@ -635,9 +797,10 @@ paiement n'intervient pas dans le délai raisonnable qui aura été imparti, l'o
 6.2 Contrainte
 Art. 45
 Contrainte directe
-1 La police peut, dans une mesure proportionnée aux circonstances, recourir à la contrainte directe contre
+1 La Police cantonale [Teneur du 11. 3. 2007] peut, dans une mesure proportionnée aux circonstances,
 
-les personnes ou les choses pour accomplir ses tâches, et se servir des instruments appropriés.
+recourir à la contrainte directe contre les personnes ou les choses pour accomplir ses tâches, et se servir
+des instruments appropriés.
 2 Le recours à la contrainte directe doit être précédé d'une commination, dans la mesure où les
 
 circonstances le permettent.
@@ -647,7 +810,6 @@ Il est immédiatement porté assistance et secours médical aux personnes qui on
 recours à la contrainte directe, pour autant que cela soit nécessaire et que les circonstances le permettent.
 Art. 47
 Emploi de liens
-
 L'emploi de liens est admissible uniquement
 a
 
@@ -662,9 +824,10 @@ si plusieurs personnes sont transportées ensemble.
 
 Art. 48
 Recours aux armes à feu
-1 Lorsque les autres moyens de contrainte disponibles ne suffisent pas, la police recourt aux armes d'une
+1 Lorsque les autres moyens de contrainte disponibles ne suffisent pas, la Police cantonale [Teneur du 11.
 
-manière proportionnée aux circonstances
+3. 2007] recourt aux armes d'une manière proportionnée aux circonstances
+
 1. si elle est dangereusement attaquée ou menacée d'une attaque dangereuse imminente,
 2. si d'autres personnes sont dangereusement attaquées ou menacées d'une attaque dangereuse
 imminente,
@@ -702,10 +865,11 @@ rendent inefficace une sommation.
 7.1 Données de police
 Art. 49
 Principe
-1 Le traitement de données personnelles par la police est régi par les dispositions de la loi sur la
+1 Le traitement de données personnelles par les organes de police du canton et des communes [Teneur
 
-protection des données, sauf disposition contraire du droit fédéral ou d'une loi spéciale, en particulier du
-Code de procédure pénale.
+du 11. 3. 2007] est régi par les dispositions de la loi sur la protection des données, sauf disposition contraire
+
+du droit fédéral ou d'une loi spéciale, en particulier du Code de procédure pénale.
 2 Le Code de procédure pénale s'applique par analogie à la procédure et aux voies de recours.
 3 Sauf disposition contraire de la législation et à moins qu'une conservation plus longue ne soit dans
 
@@ -716,9 +880,10 @@ Transfert de données
 1 Les autorités de police peuvent se transférer des données personnelles entre elles si c'est utile à
 
 l'accomplissement des tâches de la police.
-2 Au surplus, la police peut communiquer des données personnelles à des tiers si la loi le prévoit ou que
+2 Au surplus, les organes de police du canton et des communes peuvent [Teneur du 11. 3. 2007]
 
-cette communication soit indispensable
+communiquer des données personnelles à des tiers si la loi le prévoit ou que cette communication soit
+indispensable
 a
 
 à l'accomplissement des tâches de la police ou
@@ -727,20 +892,22 @@ b
 
 pour permettre au ou à la destinataire d'écarter un danger menaçant la sécurité et l'ordre public.
 
-3 La police est autorisée à annoncer les cas de violence domestique aux services spécialisés. [Teneur du
+3 Les organes de police du canton et des communes sont autorisés [Teneur du 11. 3. 2007] à annoncer les
 
-11. 6. 2001]
+cas de violence domestique aux services spécialisés. [Teneur du 11. 6. 2001]
 4 Dans l'optique de l'accomplissement des tâches qui sont celles de la police au sens de la présente loi,
 
-les autorités sont habilitées à communiquer à la police des données personnelles. Les obligations
-particulières de garder le secret sont réservées. [Ancien alinéa 3]
+les autorités sont habilitées à communiquer des données personnelles aux organes de police du canton et
+des communes [Teneur du 11. 3. 2007] . Les obligations particulières de garder le secret sont réservées.
+[Ancien alinéa 3]
+
 Art. 51
 Enregistrements d'images et de sons lors de manifestations de masse
-1 Lors de manifestations publiques ou dans le contexte de telles manifestations, la police peut filmer ou
+1 Lors de manifestations publiques ou dans le contexte de telles manifestations, la Police cantonale
 
-photographier des personnes ou des groupes de personnes et enregistrer leurs propos s'il y a de
-sérieuses raisons de présumer que des actes punissables pourraient être commis à l'encontre de
-personnes ou d'objets.
+[Teneur du 11. 3. 2007] peut filmer ou photographier des personnes ou des groupes de personnes et
+enregistrer leurs propos s'il y a de sérieuses raisons de présumer que des actes punissables pourraient
+être commis à l'encontre de personnes ou d'objets.
 2 Le Conseil-exécutif règle les détails par voie d'ordonnance.
 
 Art. 52
@@ -754,10 +921,10 @@ protection et des profils de la personnalité.
 3 Les données servant à l'accomplissement des tâches de la police judiciaire sont traitées séparément
 
 des autres données.
-4 La Police cantonale peut dans la mesure du nécessaire habiliter les autorités suivantes à accéder selon
+4 La Police cantonale peut habiliter les autorités suivantes à accéder selon une procédure d’appel aux
 
-une procédure d'appel aux données qu'elle gère pour l'accomplissement des tâches définies à l'article
-premier, 1er alinéa, lettres a à e :
+données qu’elle gère pour l’accomplissement des tâches définies à l’article 1, alinéa 1, lettres a à e
+[Teneur du 11. 3. 2007] :
 a
 
 les services de la Police cantonale,
@@ -768,7 +935,7 @@ l'Office de la circulation routière et de la navigation,
 
 c
 
-les polices communales,
+les autorités chargées des tâches de police communale, [Teneur du 11. 3. 2007]
 
 d
 
@@ -828,7 +995,7 @@ autorisés à se servir du système.
 7.2 Rapports de police relatifs à des personnes
 Art. 54
 Attestation de capacité civile
-1 Sur requête, les autorités de police communale établissent des attestations de capacité civile
+1 Sur requête, la commune établit une attestation de capacité civile [Teneur du 11. 3. 2007]
 
 a
 
@@ -853,7 +1020,7 @@ c
 
 exercice des droits civils.
 
-3 Dans les cas prévus par la loi, un certificat de bonnes mÐurs est établi avec les informations
+3 Dans les cas prévus par la loi, un certificat de bonnes mœurs est établi avec les informations
 
 complémentaires définies dans la loi.
 Art. 55
@@ -869,13 +1036,24 @@ d'informations.
 4 Si le droit d'être entendu n'est pas accordé par l'autorité requérante, la police fournit à la personne
 
 concernée l'occasion de donner son avis.
+7a. Uniforme et dénomination «Police/Polizei» [Introduit le 11. 3. 2007]
+Art. 55a [Introduit le 11. 3. 2007]
+Uniforme
+1 Les interventions de la Police cantonale sont généralement effectuées par du personnel en uniforme.
+2 Il est interdit au personnel des communes et aux tiers de porter un uniforme qui puisse être confondu
+
+avec celui de la Police cantonale.
+Art. 55b [Introduit le 11. 3. 2007]
+Dénomination «Police/Polizei»
+Il est interdit aux communes et aux tiers d’utiliser les dénominations «Police» ou «Polizei» pour se référer
+à leur personnel.
 8. Assistance à l'exécution
 Art. 56
-1 De cas en cas et sur requête, les organes de police des communes et du canton prêtent assistance à
+1 De cas en cas et sur requête, la Police cantonale prête [Teneur du 11. 3. 2007] assistance à l'exécution
 
-l'exécution aux autorités administratives et aux tribunaux, si la mise en œuvre de mesures de police ou
-l'emploi de la contrainte directe sont prévus par la loi ou indispensables à l'accomplissement des tâches
-incombant à l'autorité requérante.
+aux autorités administratives et aux tribunaux, si la mise en œuvre de mesures de police ou l'emploi de la
+contrainte directe sont prévus par la loi ou indispensables à l'accomplissement des tâches incombant à
+l'autorité requérante.
 2 La licéité de la mesure devant être mise en œuvre dans l'assistance à l'exécution est déterminée par le
 
 droit régissant l'activité de l'autorité requérante, tandis que la mise en œuvre concrète est soumise au droit
@@ -891,24 +1069,24 @@ cependant être immédiatement confirmée par écrit.
 la décision de l'autorité compétente concernant l'admissibilité de la privation de liberté ou la mentionner.
 6 Les dispositions spéciales concernant l'assistance judiciaire et l'entraide administrative sont réservées.
 
-9. Réparation des dommages et remboursement des frais
+9. Responsabilité et remboursement des frais [Teneur du 11. 3. 2007]
 Art. 57
 Responsabilité
 1. Principe
-1 Le canton répond du dommage que les organes de la Police cantonale ont causé dans l'exercice de
+1 La responsabilité du canton est régie par la loi du 16 septembre 2004 sur le personnel (LPers) [RSB
 
-leurs fonctions, conformément aux dispositions de la loi sur le personnel.
-2 Les communes répondent du dommage que leurs organes de police ont causé de manière illicite. Elles
+153.01], sous réserve de l’alinéa 3. [Teneur du 11. 3. 2007]
+2 La responsabilité des communes liée aux tâches de police communale accomplies selon les articles 8,
 
-répondent des dommages causés de manière licite si des particuliers ont subi un préjudice excessivement
-grave et qu'il ne puisse être exigé d'eux qu'ils le supportent seuls.
-3 La personne qui a subi une atteinte à son intégrité corporelle ou une violation grave de sa personnalité a
+11 et 12 est régie par la loi du 16 mars 1998 sur les communes (LCo) [RSB 170.11], sous réserve de
+l’alinéa 3. Cette réglementation s’applique aussi aux dispositions que prend une commune lors
+d’interventions dans le cadre des articles 12d à 12f. [Teneur du 11. 3. 2007]
+3 La responsabilité et la réparation morale sont exclues dans le cas de mesures licites exécutées contre
 
-droit de la part du canton ou de la commune concernée à une réparation morale équitable.
-4 La responsabilité et la réparation morale sont exclues dans le cas de mesures licites exécutées contre
+des personnes par les organes de police du canton et des communes en vertu de l’article 24. Dans ces
+cas, une indemnité peut cependant être versée pour des raisons d’équité. [Teneur du 11. 3. 2007]
+4 ... [Abrogé le 11. 3. 2007]
 
-des personnes par les organes de police du canton ou des communes au sens de l'article 24. Dans ces
-cas, une indemnité peut cependant être versée pour des raisons d'équité.
 Art. 58
 2. Assistance de tiers
 1 Les tiers qui prêtent assistance à la police dans l'accomplissement de ses tâches ont un droit à la
@@ -917,6 +1095,7 @@ réparation des dommages qu'ils ont subi de ce fait.
 2 Les prétentions opposables le cas échéant aux auteurs de dommages sont transférées de par la loi au
 
 canton ou à la commune pour le montant des dommages-intérêts.
+
 Art. 59
 3. Responsabilité personnelle
 1 Les organes de police du canton ou des communes ne peuvent pas être poursuivis directement par des
@@ -949,8 +1128,8 @@ la garde de biens-fonds, de bâtiments, de marchandises dangereuses ou de transp
 l'obligation
 a
 
-de renseigner la police sur les mesures prises ou prévues et de l'informer de tous les faits
-particuliers;
+de renseigner la Police cantonale [Teneur du 11. 3. 2007] sur les mesures prises ou prévues et de
+l'informer de tous les faits particuliers;
 
 b
 
@@ -968,7 +1147,6 @@ entraîner une confusion avec les organes de la police.
 12. 2004].
 
 11. Dispositions finales
-
 Art. 63
 Dispositions d'exécution
 Le Conseil-exécutif édicte les dispositions d'exécution nécessaires de la présente loi.
@@ -979,14 +1157,15 @@ Art. 65
 Modification d'actes législatifs
 Les actes législatifs suivants sont modifiés:
 1. Loi du 12 septembre 1985 sur l'établissement et le séjour des Suisses (LES) [RSB 122.11]
+
 2. Loi du 20 mai 1973 sur les communes [Abrogée par L du 16. 3. 1998 sur les communes; RSB
 170.11]
 
-3. Loi du 6 décembre 1964 sur les jours fériés officiels et le repos dominical [Abrogée par L du
-1. 12. 1996 sur le repos pendant les jours fériés officiels; RSB 555.1]
+3. Loi du 6 décembre 1964 sur les jours fériés officiels et le repos dominical [Abrogée par L du 1. 12.
+1996 sur le repos pendant les jours fériés officiels; RSB 555.1]
 
-4. Loi du 4 mars 1973 sur la circulation routière et l'imposition des véhicules routiers [RSB
-761.11]
+4. Loi du 4 mars 1973 sur la circulation routière et l'imposition des véhicules routiers [Abrogée,
+actuellement L cantonale du 27. 3. 2006 sur la circulation routière (LCCR); RSB 761.11]
 
 5. Loi du 16 mars 1995 sur les préfets et les préfétes (LPr) [RSB 152.321]
 6. Code de procédure pénale du 15 mars 1995 (CPP) [RSB 321.1]
@@ -1002,7 +1181,6 @@ entrée en vigueur le 1er janvier 1998
 Appendice
 8.6.1997 L
 ROB 97–135; en vigueur dès le 1. 1. 1998
-
 Modifications
 11.6.2001 L
 ROB 01–84 (art. 88); L sur l'aide sociale (LASoc); en vigueur dès le 1. 1. 2002
@@ -1013,3 +1191,62 @@ ROB 02–67 (II.); L sur la protection contre le feu et sur les sapeurs-pompiers
 ROB 05–47; en vigueur dès le 3. 6. 2005 [ACE no 1849 du 1 er juin 2005]
 14.12.2004 L
 ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
+11.03.2007 L
+ROB 07–91; en vigueur dès le 1. 1. 2008
+Dispositions transitoires
+1. La Police cantonale transfère dans son corps les membres des polices communales aux
+conditions cumulatives suivantes:
+a
+
+Les membres des polices communales disposent d’une formation conforme aux
+exigences de l’Institut suisse de police ou sont titulaires d’un brevet fédéral
+professionnel de policier.
+
+b
+
+Ils sont en principe aptes à servir dans la police.
+
+c
+
+La commune concernée commande des prestations pour une part au moins équivalente
+aux ressources humaines transférées.
+
+2. Le personnel transféré à la Police cantonale est rémunéré selon le système cantonal. Lors de
+l’intégration dans une classe de traitement, il est tenu compte autant que faire se peut de la
+rétribution antérieure.
+Des solutions particulières sont réservées pour les cadres des polices communales.
+3. Les premières personnes de contact de la Police cantonale pour les communes de Berne,
+Biel/Bienne, Langenthal et Berthoud sont designées d’entente entre le canton et ces communes.
+
+4. Les contrats déjà conclus entre le canton et certaines communes sont résiliés selon les
+conditions fixées dans ces contrats. Au cas où le nouveau calcul rend la même prestation plus
+chère ou moins chère qu’auparavant, le contrat doit être adapté dans les deux ans qui suivent
+l’entrée en vigueur de la présente modification.
+5. Le transfert entre communes et canton de la responsabilité des interventions se fait comme suit:
+a
+
+Berne: le 1er janvier 2008,
+
+b
+
+Biel/Bienne: le 1er janvier 2009,
+
+c
+
+Berthoud, Langenthal, Moutier, St-Imier, Interlaken, Gessenay, Grindelwald, Köniz et
+Ostermundigen: à une date à convenir entre le canton et chacune de ces communes, au
+plus tard le 1er janvier 2010,
+
+d
+
+autres communes disposant de leur propre police communale: à une date à convenir
+entre le canton et chacune de ces communes, au plus tard le 1er janvier 2011.
+
+6. Pour certaines communes, le Conseil-exécutif peut, pour de justes motifs, prolonger d’une année
+au maximum les délais prévus au chiffre 5 ci-dessus.
+7. Le Conseil-exécutif est habilité à prolonger d’un an le contrat de police judiciaire liant le canton et
+la commune de Berne, si se produit le cas prévu au chiffre 6.
+8. Les dispositions de la section 3.2 de la loi sur la police s’appliquent aux communes concernées
+par le chiffre 5 ci-dessus uniquement à partir du transfert de la responsabilité des interventions.
+Jusqu’à ce moment-là, les communes accomplissent les tâches prévues par la présente loi selon
+la réglementation actuelle des compétences.
