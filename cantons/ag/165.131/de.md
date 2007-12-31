@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "165.131"
 title: "Verordnung zum Einreihungsplan"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/1588/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/1589/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/617"
 format: "pdf"
 ---
@@ -29,13 +29,13 @@ Einreihungsbezeichnung
 
 Lohnstufen
 
-2)Aushilfsmitarbeiter (in) Administration
+Aushilfsmitarbeiter(in) Administration 2)
 
 Administration
 
 1
 
-2
+4
 
 Sachbearbeiter(in) I
 
@@ -112,9 +112,9 @@ Administration
 Min. Max.
 
 1) SAR 165.130
-2) Eingefügt durch Verordnung vom 21. Februar 2001, in Kraft seit 1. April 2001
+2) Fassung gemäss Verordnung vom 29. August 2007, in Kraft seit 1. Januar 2008
 
-(AGS 2001 S. 39).
+(AGS 2007 S. 369).
 
 1
 
@@ -146,8 +146,6 @@ Administration
 
 15
 
-Konkursbeamter/Konkursbeamtin
-
 Administration
 
 9
@@ -162,13 +160,13 @@ Administration
 
 18
 
-Leiter(in) RAV
+Leiter(in) RAV 3)
 
 Administration
 
 13
 
-14
+15
 
 Leiter(in) Stabsstelle
 
@@ -177,6 +175,10 @@ Administration
 15
 
 18
+
+... 1)
+... 2)
+Konkursbeamter/Konkursbeamtin
 
 Personalberater(in) RAV
 
@@ -241,9 +243,6 @@ Administration
 7
 
 12
-
-... 1)
-... 2)
 
 Stabsmitarbeiter(in)
 
@@ -311,16 +310,11 @@ Administration
 
 Ziff. 2
 Funktion
-1)Aushilfsmitarbeiter (in) Bildung
 
 Einreihungsbezeichnung
-Bildung
 
 Lohnstufen
 Min. Max.
-1
-
-2
 
 1) Aufgehoben durch Verordnung vom 24. Oktober 2001, in Kraft seit 1. April
 
@@ -328,6 +322,9 @@ Min. Max.
 2) Aufgehoben durch Verordnung vom 24. Oktober 2001, in Kraft seit 1. April
 
 2001 (AGS 2001 S. 242). Neue Einreihung in Ziff. 7 dieser Verordnung.
+3) Fassung gemäss Verordnung vom 29. August 2007, in Kraft seit 1. Januar 2008
+
+(AGS 2007 S. 369).
 
 2
 
@@ -342,11 +339,21 @@ Einreihungsbezeichnung
 Lohnstufen
 Min. Max.
 
+Aushilfsmitarbeiter(in) Bildung 1)
+
+Bildung
+
+1
+
+4
+
 Bildungsberater(in)
 
 Bildung
 
 11
+
+15
 
 Fachspezialist(in) I Bildung
 
@@ -354,7 +361,6 @@ Bildung
 
 12
 
-15
 15
 
 Fachspezialist(in) II Bildung
@@ -397,21 +403,11 @@ Führung
 
 18
 
-Direktor(in) Spital
-
 Führung
 
-18
+17 3)
 
-20
-
-Führung
-
-17 2)
-
-19 3)
-
-Sektionsleiter(in) I
+19 4)
 
 Führung
 
@@ -419,6 +415,10 @@ Führung
 
 16
 
+… 2)
+Polizei-Abteilungschef(in)
+... 5)
+Sektionsleiter(in) I
 Sektionsleiter(in) II
 
 Führung
@@ -427,13 +427,13 @@ Führung
 
 17
 
-Staatsschreiber(in)
+Staatsschreiber(in) 6)
 
 Führung
 
-21
+22
 
-21
+22
 
 Generalsekretär(in)
 
@@ -445,7 +445,7 @@ Führung
 
 Schulleiter(in) Sekundarstufe II und Höhere
 Fachschule;
-Führungsebene 2 5)
+Führungsebene 2 7)
 
 Führung
 
@@ -454,8 +454,6 @@ Führung
 17
 
 Schulleiter(in) Sekundarstufe II und Höhere
-Fachschule;
-Führungsebene 1 6)
 
 Führung
 
@@ -463,34 +461,26 @@ Führung
 
 19
 
-Schulleiter(in) Fachhochschule; Führungsebene 2 1)
+1) Fassung gemäss Verordnung vom 29. August 2007, in Kraft seit 1. Januar 2008
 
-Führung
+(AGS 2007 S. 369).
+2) Aufgehoben durch Verordnung vom 29. August 2007, in Kraft seit 1. Januar
 
-17
-
-19
-
-Polizei-Abteilungschef(in)
-... 4)
-
-1) Eingefügt durch Verordnung vom 21. Februar 2001, in Kraft seit 1. April 2001
-
-(AGS 2001 S. 39).
-2) Fassung gemäss Verordnung vom 19. Juni 2002, in Kraft seit 1. April 2001
+2008 (AGS 2007 S. 370).
+3) Fassung gemäss Verordnung vom 19. Juni 2002, in Kraft seit 1. April 2001
 
 (AGS 2002 S. 185).
-3) Fassung gemäss Verordnung vom 19. Juni 2002, in Kraft seit 1. April 2001
+4) Fassung gemäss Verordnung vom 19. Juni 2002, in Kraft seit 1. April 2001
 
 (AGS 2002 S. 185).
 durch Verordnung über die Anstellung und Löhne der
 Lehrpersonen (VALL) vom 13. Oktober 2004, in Kraft seit 1. Januar 2005
 (AGS 2004 S. 258).
-5) Eingefügt durch Verordnung über die Anstellung und Löhne der Lehrpersonen
+6) Fassung gemäss Verordnung vom 29. August 2007, in Kraft seit 1. Januar 2008
+(AGS 2007 S. 370).
+7) Eingefügt durch Verordnung über die Anstellung und Löhne der Lehrpersonen
 (VALL) vom 13. Oktober 2004, in Kraft seit 1. Januar 2005 (AGS 2004 S. 259).
-6) Eingefügt durch Verordnung über die Anstellung und Löhne der Lehrpersonen
-(VALL) vom 13. Oktober 2004, in Kraft seit 1. Januar 2005 (AGS 2004 S. 259).
-4) Aufgehoben
+5) Aufgehoben
 
 3
 
@@ -499,30 +489,33 @@ Lehrpersonen (VALL) vom 13. Oktober 2004, in Kraft seit 1. Januar 2005
 V Einreihungsplan
 
 Funktion
-Schulleiter(in) Fachhochschule; Führungsebene 1 2)
 
 Einreihungsbezeichnung
-Führung
+
+Min. Max.
 
 Lohnstufen
-Min. Max.
-17
 
-20
+Einreihungsbezeichnung
+
+Min. Max.
+
+Fachschule;
+Führungsebene 1 1)
+… 2)
+… 3)
 
 Ziff. 4
 Funktion
-
-Einreihungsbezeichnung
+Aushilfsmitarbeiter(in) Hauswirtschaft 4)
 
 Lohnstufen
-Min. Max.
-
-3)Aushilfsmitarbeiter (in) Hauswirtschaft
 
 Hauswirtschaft
 
 1
+
+4
 
 Gastronomieangestellte(r)
 
@@ -580,8 +573,6 @@ Hauswirtschaft
 
 15
 
-2
-
 Ziff. 5
 Funktion
 
@@ -590,13 +581,13 @@ Einreihungsbezeichnung
 Lohnstufen
 Min. Max.
 
-4)Aushilfsmitarbeiter (in) Kultur
+Aushilfsmitarbeiter(in) Kultur 5)
 
 Kultur
 
 1
 
-2
+4
 
 Ausgrabungsangestellte(r)
 
@@ -630,26 +621,21 @@ Kultur
 
 12
 
-Ziff. 6
-Funktion
-
-Einreihungsbezeichnung
-
-Lohnstufen
-Min. Max.
-
-Ambulanz-/Rettungsdienst
-Medizin
-10
-12
 1) Eingefügt durch Verordnung über die Anstellung und Löhne der Lehrpersonen
+
 (VALL) vom 13. Oktober 2004, in Kraft seit 1. Januar 2005 (AGS 2004 S. 259).
-2) Eingefügt durch Verordnung über die Anstellung und Löhne der Lehrpersonen
-(VALL) vom 13. Oktober 2004, in Kraft seit 1. Januar 2005 (AGS 2004 S. 259).
-3) Eingefügt durch Verordnung vom 21. Februar 2001, in Kraft seit 1. April 2001
-(AGS 2001 S. 39).
-4) Eingefügt durch Verordnung vom 21. Februar 2001, in Kraft seit 1. April 2001
-(AGS 2001 S. 39).
+2) Aufgehoben durch Verordnung vom 29. August 2007, in Kraft seit 1. Januar
+
+2008 (AGS 2007 S. 370).
+3) Aufgehoben durch Verordnung vom 29. August 2007, in Kraft seit 1. Januar
+
+2008 (AGS 2007 S. 370).
+4) Fassung gemäss Verordnung vom 29. August 2007, in Kraft seit 1. Januar 2008
+
+(AGS 2007 S. 370).
+5) Fassung gemäss Verordnung vom 29. August 2007, in Kraft seit 1. Januar 2008
+
+(AGS 2007 S. 370).
 
 4
 
@@ -657,59 +643,12 @@ Medizin
 
 V Einreihungsplan
 
+Ziff. 6 1)
 Funktion
 
 Einreihungsbezeichnung
 
 Lohnstufen
-Min. Max.
-
-Anästhesie-Schwester/-Pfleger
-
-Medizin
-
-9
-
-Angestellte(r) Medizin
-
-Medizin
-
-3
-
-12
-8
-
-Apotheker(in) I
-
-Medizin
-
-11
-
-13
-
-Apotheker(in) II
-
-Medizin
-
-14
-
-18
-
-Assistenzarzt/-ärztin
-
-Medizin
-
-11
-
-14
-
-1)Aushilfsmitarbeiter (in) Medizin
-
-Medizin
-
-1
-
-2
 
 Betreuer(in) I
 
@@ -727,30 +666,6 @@ Medizin
 
 12
 
-EEG-Assistent(in)
-
-Medizin
-
-8
-
-10
-
-Ergotherapeut(in)
-
-Medizin
-
-9
-
-12
-
-Ernährungsberater(in)
-
-Medizin
-
-8
-
-11
-
 Fachspezialist(in) I Medizin
 
 Medizin
@@ -767,30 +682,6 @@ Medizin
 
 18
 
-Hebamme
-
-Medizin
-
-8
-
-9
-
-IPS-Schwester/-pfleger
-
-Medizin
-
-8
-
-13
-
-Krankenschwester/-pfleger DN I
-
-Medizin
-
-7
-
-9
-
 Krankenschwester/-pfleger DN II
 
 Medizin
@@ -798,22 +689,6 @@ Medizin
 8
 
 14
-
-Laborant(in) Medizin
-
-Medizin
-
-6
-
-12
-
-Lehrer(in) Gesundheits- und Krankenpflege
-
-Medizin
-
-8
-
-13
 
 Leiter(in) Pflege
 
@@ -823,21 +698,7 @@ Medizin
 
 14
 
-Masseur(in)
-
-Medizin
-
-6
-
-7
-
-Notfallschwester/-pfleger
-
-Medizin
-
-10
-
-12
+Min. Max.
 
 Oberarzt/-ärztin
 
@@ -846,45 +707,6 @@ Medizin
 14
 
 19
-10
-
-OPS-Schwester/-pfleger
-
-Medizin
-
-7
-
-Pflegeassistent(in)
-
-Medizin
-
-4
-
-7
-
-Pharma-Assistent(in)
-
-Medizin
-
-5
-
-9
-
-Physiotherapeut(in)
-
-Medizin
-
-7
-
-12
-
-Praxisassistent(in)
-
-Medizin
-
-5
-
-11
 
 Psychologe/Psychologin
 
@@ -893,39 +715,6 @@ Medizin
 11
 
 15
-
-Radiologieassisstent(in) MTRA
-
-Medizin
-
-8
-
-13
-
-Rettungssanitäter(in)
-
-Medizin
-
-7
-
-7
-
-1) Eingefügt durch Verordnung vom 21. Februar 2001, in Kraft seit 1. April 2001
-
-(AGS 2001 S. 39).
-
-5
-
-165.131
-
-V Einreihungsplan
-
-Funktion
-
-Einreihungsbezeichnung
-
-Lohnstufen
-Min. Max.
 
 Sozialarbeiter(in)
 
@@ -943,22 +732,6 @@ Medizin
 
 11
 
-Stationsleiter(in)
-
-Medizin
-
-9
-
-14
-
-Teamleiter(in) Medizin
-
-Medizin
-
-8
-
-14
-
 Teamleiter(in) Sozialpädagogik
 
 Medizin
@@ -966,30 +739,6 @@ Medizin
 12
 
 13
-
-Technische Operationsassistent(in)
-
-Medizin
-
-8
-
-9
-
-Therapeut(in) I
-
-Medizin
-
-8
-
-9
-
-Therapeut(in) II
-
-Medizin
-
-12
-
-14
 
 Ziff. 7
 Funktion
@@ -1011,26 +760,26 @@ Recht
 
 16
 
+11
 17
 
 Bezirksamtmann-Stellvertreter(in)
 
 Recht
 
-1)
-
-15 2)
 14
 
-14
+2)
 
-11
+15 3)
 
 Fachspezialist(in) I Rechts-/Justizwesen
 
 Recht
 
 12
+
+14
 
 Fachspezialist(in) II Rechts-/Justizwesen
 
@@ -1072,13 +821,33 @@ Recht
 
 16
 
-Polizei-Bezirkschef(in)
+… 4)
 
-Recht
+1) Fassung gemäss Verordnung vom 29. August 2007, in Kraft seit 1. Januar 2008
 
-13
+(AGS 2007 S. 370).
+2) Fassung gemäss Verordnung vom 10. März 2004, in Kraft seit 1. April 2001
 
-16
+(AGS 2004 S. 42).
+3) Fassung gemäss Verordnung vom 10. März 2004, in Kraft seit 1. April 2001
+
+(AGS 2004 S. 42).
+4) Aufgehoben durch Verordnung vom 29. August 2007, in Kraft seit 1. Januar
+
+2008 (AGS 2007 S. 370).
+
+5
+
+165.131
+
+V Einreihungsplan
+
+Funktion
+
+Einreihungsbezeichnung
+
+Lohnstufen
+Min. Max.
 
 Polizei-Dienstchef(in)
 
@@ -1110,7 +879,7 @@ Recht
 
 10
 
-14 3)
+14 1)
 
 Polizei-Gruppenchef(in) Stellvertreter(in)
 
@@ -1124,32 +893,9 @@ Polizei-Postenchef(in)
 
 Recht
 
-10 1)
+10 2)
 
-15 2)
-
-1) Fassung gemäss Verordnung vom 10. März 2004, in Kraft seit 1. April 2001
-
-(AGS 2004 S. 42).
-2) Fassung gemäss Verordnung vom 10. März 2004, in Kraft seit 1. April 2001
-
-(AGS 2004 S. 42).
-3) Fassung gemäss Verordnung vom 16. April 2003, in Kraft seit 1. September
-
-2003 (AGS 2003 S. 127).
-
-6
-
-165.131
-
-V Einreihungsplan
-
-Funktion
-
-Einreihungsbezeichnung
-
-Lohnstufen
-Min. Max.
+15 3)
 
 Polizei-Postenchef(in) Stellvertreter(in)
 
@@ -1157,30 +903,33 @@ Recht
 
 10
 
+12
+
 Polizei-Sachbearbeiter(in)
 
 Recht
 
 8
 
-12
 13
 
 Präsident(in) Bezirksgericht
 
 Recht
 
-19 3)
-
 19 4)
+
+19 5)
 
 Präsident(in) Spezialverwaltungsgericht
 
 Recht
 
-19 5)
+19
 
-19 6)
+6)
+
+19 7)
 
 Sachbearbeiter(in) II Massnahmen/Vollzug
 
@@ -1206,15 +955,15 @@ Recht
 
 16
 
-Strafvollzugsangestellte(r)
+Strafvollzugsangestellte(r) 8)
 
 Recht
 
-7
+8
 
-11
+12
 
-7)Untersuchungsrichter(in) Bezirksamt
+9)Untersuchungsrichter(in) Bezirksamt
 
 Recht
 
@@ -1228,48 +977,19 @@ Recht
 
 16
 
-8)
+10)
 
-16 9)
+16 11)
 
-10)Grundbuchinspektor(in)
+1) Fassung gemäss Verordnung vom 16. April 2003, in Kraft seit 1. September
 
-Recht
-
-16
-
-16
-
-11)Grundbuchverwalter(in)
-
-Recht
-
-16
-
-16
-
-Ziff. 8
-Funktion
-Angestellte(r) Labor
-
-Einreihungsbezeichnung
-Technik
-
-Lohnstufen
-Min. Max.
-4
-
-7
-
-1) Fassung gemäss Verordnung vom 19. Juni 2002, in Kraft seit 1. April 2001
-
-(AGS 2002 S. 185).
+2003 (AGS 2003 S. 127).
 2) Fassung gemäss Verordnung vom 19. Juni 2002, in Kraft seit 1. April 2001
 
 (AGS 2002 S. 185).
-3) Fassung gemäss Verordnung vom 29. Oktober 2003, in Kraft seit 1. April 2001
+3) Fassung gemäss Verordnung vom 19. Juni 2002, in Kraft seit 1. April 2001
 
-(AGS 2003 S. 311).
+(AGS 2002 S. 185).
 4) Fassung gemäss Verordnung vom 29. Oktober 2003, in Kraft seit 1. April 2001
 
 (AGS 2003 S. 311).
@@ -1279,23 +999,23 @@ Min. Max.
 6) Fassung gemäss Verordnung vom 29. Oktober 2003, in Kraft seit 1. April 2001
 
 (AGS 2003 S. 311).
-7) Fassung gemäss Verordnung vom 19. Juni 2002, in Kraft seit 1. April 2001
+7) Fassung gemäss Verordnung vom 29. Oktober 2003, in Kraft seit 1. April 2001
+
+(AGS 2003 S. 311).
+8) Fassung gemäss Verordnung vom 29. August 2007, in Kraft seit 1. Januar 2008
+
+(AGS 2007 S. 371).
+9) Fassung gemäss Verordnung vom 19. Juni 2002, in Kraft seit 1. April 2001
 
 (AGS 2002 S. 185).
-8) Fassung gemäss Verordnung vom 18. Februar 2003, in Kraft seit 1. April 2001
+10) Fassung gemäss Verordnung vom 18. Februar 2003, in Kraft seit 1. April 2001
 
 (AGS 2003 S. 33).
-9) Fassung gemäss Verordnung vom 18. Februar 2003, in Kraft seit 1. April 2001
+11) Fassung gemäss Verordnung vom 18. Februar 2003, in Kraft seit 1. April 2001
 
 (AGS 2003 S. 33).
-10) Eingefügt durch Verordnung vom 24. Oktober 2001, in Kraft seit 1. April 2001
 
-(AGS 2001 S. 242).
-11) Eingefügt durch Verordnung vom 24. Oktober 2001, in Kraft seit 1. April 2001
-
-(AGS 2001 S. 242).
-
-7
+6
 
 165.131
 
@@ -1308,6 +1028,38 @@ Einreihungsbezeichnung
 Lohnstufen
 Min. Max.
 
+1)Grundbuchinspektor(in)
+
+Recht
+
+16
+
+16
+
+Grundbuchverwalter(in) 2)
+
+Recht
+
+15
+
+16
+
+Ziff. 8
+Funktion
+
+Einreihungsbezeichnung
+
+Lohnstufen
+Min. Max.
+
+Angestellte(r) Labor
+
+Technik
+
+4
+
+7
+
 Angestellte(r) Technik/Handwerk
 
 Technik
@@ -1316,21 +1068,13 @@ Technik
 
 6
 
-Assistent(in) FHA
-
-Technik
-
-9
-
-10
-
-1)Aushilfsmitarbeiter (in) Technik
+Aushilfsmitarbeiter(in) Technik 4)
 
 Technik
 
 1
 
-2
+4
 
 Automechaniker(in)
 
@@ -1348,21 +1092,13 @@ Technik
 
 6
 
-Chauffeur/Chauffeuse
+Chauffeur/Chauffeuse 5)
 
 Technik
 
 7
 
-8
-
-Chauffeur/Chauffeuse Rettungsdienst
-
-Technik
-
-7
-
-7
+9
 
 Elektromonteur(in)
 
@@ -1379,6 +1115,10 @@ Technik
 9
 
 14
+
+… 3)
+
+… 6)
 
 Fachspezialist(in) II Technik
 
@@ -1404,23 +1144,15 @@ Technik
 
 16
 
-Forstlicher Betriebsleiter(in)
+Forstlicher Betriebsleiter(in) 7)
 
 Technik
 
 11
 
-11
+13
 
-Forstwart(in)
-
-Technik
-
-6
-
-7
-
-Gärtner(in)
+Forstwart(in) 1)
 
 Technik
 
@@ -1428,15 +1160,47 @@ Technik
 
 9
 
-Handwerker Facharbeiter(in) Strassenunterhalt
+1) Eingefügt durch Verordnung vom 24. Oktober 2001, in Kraft seit 1. April 2001
+
+(AGS 2001 S. 242).
+2) Fassung gemäss Verordnung vom 29. August 2007, in Kraft seit 1. Januar 2008
+
+(AGS 2007 S. 371).
+3) Aufgehoben durch Verordnung vom 29. August 2007, in Kraft seit 1. Januar
+
+2008 (AGS 2007 S. 371).
+4) Fassung gemäss Verordnung vom 29. August 2007, in Kraft seit 1. Januar 2008
+
+(AGS 2007 S. 371).
+5) Fassung gemäss Verordnung vom 29. August 2007, in Kraft seit 1. Januar 2008
+
+(AGS 2007 S. 371).
+6) Aufgehoben durch Verordnung vom 29. August 2007, in Kraft seit 1. Januar
+
+2008 (AGS 2007 S. 371).
+7) Fassung gemäss Verordnung vom 29. August 2007, in Kraft seit 1. Januar 2008
+
+(AGS 2007 S. 371).
+
+7
+
+165.131
+
+V Einreihungsplan
+
+Funktion
+Gärtner(in)
+
+Einreihungsbezeichnung
+
+Lohnstufen
+Min. Max.
 
 Technik
 
-6
+7
 
-6
-
-Handwerker(in) Strassenunterhalt
+9
 
 Technik
 
@@ -1444,17 +1208,23 @@ Technik
 
 7
 
+… 2)
+Handwerker(in) Strassenunterhalt
 Heizungsmonteur(in)
 
 Technik
 
 8
 
+9
+
 Kreisingenieur(in)
 
 Technik
 
-16
+16 3)
+
+16 4)
 
 Laborant(in)
 
@@ -1484,9 +1254,7 @@ Lehrer (in) / Berater (in) Land- und Hauswirtschaft
 
 Technik
 
-9
-
-4)
+9 5)
 
 15
 
@@ -1514,7 +1282,7 @@ Technik
 
 11
 
-Projektleiter(in) des Departements Bau, Verkehr
+Projektleiter(in) Technik und Umwelt 6)
 
 Technik
 
@@ -1522,38 +1290,6 @@ Technik
 
 16
 
-9
-2)
-
-16 3)
-
-1) Eingefügt durch Verordnung vom 21. Februar 2001, in Kraft seit 1. April 2001
-
-(AGS 2001 S. 39).
-2) Fassung gemäss Verordnung vom 21. Februar 2001, in Kraft seit 1. April 2001
-
-(AGS 2001 S. 39).
-3) Fassung gemäss Verordnung vom 21. Februar 2001, in Kraft seit 1. April 2001
-
-(AGS 2001 S. 39).
-4) Fassung gemäss Verordnung vom 21. Februar 2001, in Kraft seit 1. April 2001
-
-(AGS 2001 S. 39).
-
-8
-
-165.131
-
-V Einreihungsplan
-
-Funktion
-
-Einreihungsbezeichnung
-
-Lohnstufen
-Min. Max.
-
-und Umwelt 1)
 Sachbearbeiter(in) Technik
 
 Technik
@@ -1586,13 +1322,13 @@ Technik
 
 12
 
-Strassenmeister(in)
+Strassenmeister(in) 7)
 
 Technik
 
 12
 
-12
+13
 
 Teamleiter(in) Technik/Handwerk
 
@@ -1626,13 +1362,34 @@ Technik
 
 10
 
-Zeichner(in)
+… 1)
+1) Fassung gemäss Verordnung vom 29. August 2007, in Kraft seit 1. Januar 2008
 
-Technik
+(AGS 2007 S. 371).
+2) Aufgehoben durch Verordnung vom 29. August 2007, in Kraft seit 1. Januar
 
-6
+2008 (AGS 2007 S. 371).
+3) Fassung gemäss Verordnung vom 21. Februar 2001, in Kraft seit 1. April 2001
 
-7
+(AGS 2001 S. 39).
+4) Fassung gemäss Verordnung vom 21. Februar 2001, in Kraft seit 1. April 2001
+
+(AGS 2001 S. 39).
+5) Fassung gemäss Verordnung vom 21. Februar 2001, in Kraft seit 1. April 2001
+
+(AGS 2001 S. 39).
+6) Fassung gemäss Verordnung vom 29. August 2007, in Kraft seit 1. Januar 2008
+
+(AGS 2007 S. 371).
+7) Fassung gemäss Verordnung vom 29. August 2007, in Kraft seit 1. Januar 2008
+
+(AGS 2007 S. 371).
+
+8
+
+V Einreihungsplan
+
+165.131
 
 § 2
 Über die Schaffung neuer Funktionen, die Einreihung in den Lohnstufen- Änderungen
@@ -1643,10 +1400,8 @@ Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt Publikati
 Inkrafttreten
 am 1. Dezember 2000 in Kraft.
 
-1) Fassung
+1) Aufgehoben durch Verordnung vom 29. August 2007, in Kraft seit 1. Januar
 
-gemäss Ziffer 3 der Verordnung 2 über die Umsetzung der
-Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
-2005 S. 746).
+2008 (AGS 2007 S. 371).
 
 9
