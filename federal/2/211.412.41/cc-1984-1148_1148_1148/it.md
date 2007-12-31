@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1148_1148_1148"
 title: "Legge federale del 16 dicembre 1983 sull'acquisto di fondi da parte di persone all'estero (LAFE)"
 short: "LAFE"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1148_1148_1148/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1148_1148_1148-20070101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1148_1148_1148/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1148_1148_1148-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ all’estero
 211.412.41
 
 (LAFE)
-del 16 dicembre 1983 (Stato 13 giugno 2006)
+del 16 dicembre 1983 (Stato 1° gennaio 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti la competenza della Confederazione in materia di affari esteri1 nonché gli
@@ -288,28 +288,29 @@ RU 2005 1337 1339; FF 2003 3753).
 
 Acquisto di fondi da parte di persone all'estero – LF
 
-211.412.41
-
 g.
+
+211.412.41
 
 l’acquirente di superficie esigue in seguito a una rettificazione di confine
 oppure, qualora trattisi di proprietà per piani, in seguito a un aumento della
 quota di valore;
 
-h.
-
-gli Stati esteri e le organizzazioni internazionali di diritto internazionale, se
-acquistano fondi per un fine pubblico riconosciuto in Svizzera, oppure altri
-acquirenti, se lo esige l’interesse superiore della Confederazione; la superficie non può però essere superiore a quanto è necessario per lo scopo
-dell’utilizzazione;
-
-i.20 le persone fisiche che acquistano un’abitazione in seguito alla liquidazione di
+h.20 l’acquirente, se lo esige l’interesse superiore della Confederazione; la superficie non può però essere superiore a quanto è necessario per lo scopo dell’utilizzazione del fondo;
+i.21 le persone fisiche che acquistano un’abitazione in seguito alla liquidazione di
 una persona giuridica costituita prima del 1° febbraio 1974 e il cui scopo
 effettivo è l’acquisto di fondi, qualora esse abbiano acquistato conformemente alle disposizioni allora in vigore, in misura corrispondente, quote di
 tale persona giuridica;
-j.21 i cittadini degli Stati membri della Comunità europea o dell’Associazione
+j.22 i cittadini degli Stati membri della Comunità europea o dell’Associazione
 europea di libero scambio che, come frontalieri, acquistano un’abitazione
 secondaria nella regione del loro luogo di lavoro.
+Art. 7a23
+
+Beneficiari istituzionali di privilegi, immunità e facilitazioni
+
+L’acquisto di un fondo effettuato per scopi ufficiali da beneficiari istituzionali di privilegi, immunità e facilitazioni di cui all’articolo 2 capoverso 1 della legge del
+22 giugno 200724 sullo Stato ospite è disciplinato esclusivamente dal capitolo 3 della
+legge sullo Stato ospite.
 
 Capitolo 3: Motivi per la concessione e il diniego dell’autorizzazione
 Art. 8
@@ -318,9 +319,17 @@ Motivi generali d’autorizzazione
 
 1 L’acquisto è autorizzato, se il fondo deve servire:
 
+20
+21
+22
+
+23
+24
+25
+
 a.
 
-...22
+...25
 
 b.
 
@@ -328,19 +337,9 @@ come investimento di capitali risultante dall’attività di istituti d’assicu
 stranieri o preponderantemente in mano straniera, autorizzati a esercitare in
 Svizzera, sempreché siano osservati i principi d’investimento generalmente
 riconosciuti e il valore di tutti i fondi dell’acquirente non superi quello delle
-riserve che l’autorità di sorveglianza sulle assicurazioni considera tecnicamente necessarie per l’attività svolta in Svizzera;
 
-c.
-
-per la previdenza in favore del personale di stabilimenti d’impresa indigeni
-oppure per scopi esclusivamente d’utilità pubblica, se, per il fondo, l’acquirente è esente dall’imposta federale diretta;
-
-d.23 per la copertura di crediti, garantiti da pegno, di banche o istituti di assicurazione stranieri o preponderantemente in mano straniera, autorizzati a esercitare in Svizzera, nel quadro di realizzazioni forzate o concordati.
-20
-21
-
-22
-
+Nuovo testo giusta il n. II 3 dell’all. alla LF del 22 giu. 2007 sullo Stato ospite, in vigore
+dal 1° gen. 2008 (RS 192.12).
 Introdotta dal n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997
 (RU 1997 2086 2089; FF 1997 II 1022).
 Introdotta dal n. I 2 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione
@@ -349,6 +348,9 @@ delle persone, in vigore dal 1° giu. 2002 (RU 2002 701 722; FF 1999 5092). Nuov
 giusta il n. I 2 della LF del 14 dic. 2001 relativa alle disposizioni concernenti la libera
 circolazione delle persone dell’Acc. di emendamento della Conv. istitutiva dell’AELS,
 in vigore dal 1° giu. 2002 (RU 2002 685 700; FF 2001 4435).
+Introdotto n. II 3 dell’all. alla LF del 22 giu. 2007 sullo Stato ospite, in vigore dal
+1° gen. 2008 (RS 192.12).
+RS 192.12
 Abrogata dal n. I della LF del 30 apr. 1997 (RU 1997 2086; FF 1997 II 1022).
 
 5
@@ -357,10 +359,17 @@ Abrogata dal n. I della LF del 30 apr. 1997 (RU 1997 2086; FF 1997 II 1022).
 
 Disposizioni di complemento e d'applicazione del CC
 
+riserve che l’autorità di sorveglianza sulle assicurazioni considera tecnicamente necessarie per l’attività svolta in Svizzera;
+c.
+
+per la previdenza in favore del personale di stabilimenti d’impresa indigeni
+oppure per scopi esclusivamente d’utilità pubblica, se, per il fondo, l’acquirente è esente dall’imposta federale diretta;
+
+d.26 per la copertura di crediti, garantiti da pegno, di banche o istituti di assicurazione stranieri o preponderantemente in mano straniera, autorizzati a esercitare in Svizzera, nel quadro di realizzazioni forzate o concordati.
 2 A un erede, che sottostà all’obbligo dell’autorizzazione e non può far valere motivi
-per la medesima, l’acquisto è autorizzato con l’onere24 che il fondo venga nuovamente alienato entro due anni dall’acquisto. Se l’erede dimostra di avere con il fondo
+per la medesima, l’acquisto è autorizzato con l’onere27 che il fondo venga nuovamente alienato entro due anni dall’acquisto. Se l’erede dimostra di avere con il fondo
 legami stretti degni di essere protetti, l’autorizzazione può essere rilasciata senza
-questo onere.25
+questo onere.28
 3 A una persona fisica, che intende acquistare da un’altra un’abitazione principale,
 
 secondaria o di vacanza oppure un’unità d’abitazione in un apparthotel e non può far
@@ -368,10 +377,10 @@ valere motivi per l’autorizzazione in mancanza di disposizioni cantonali o in 
 a un blocco locale delle autorizzazioni, l’acquisto è autorizzato nei casi di rigore. È
 considerato caso di rigore una imprevedibile situazione d’emergenza dell’alienante,
 sorta successivamente e alla quale egli può unicamente ovviare alienando il fondo a
-una persona all’estero. ...26.
+una persona all’estero. ...29.
 Art. 9
 
-Motivi cantonali d’autorizzazione27
+Motivi cantonali d’autorizzazione30
 
 1 I Cantoni possono stabilire per legge che l’acquisto è autorizzato se il fondo:
 
@@ -382,7 +391,7 @@ diritto cantonale in luoghi dove vi è penuria d’abitazioni o è appena stato 
 
 b.
 
-...28
+...31
 
 c.
 
@@ -394,28 +403,15 @@ sussistono.
 
 data, nei limiti dei propri contingenti, a una persona fisica che acquista un fondo
 come abitazione di vacanza o come unità d’abitazione in un apparthotel.
-3 I Cantoni designano i luoghi in cui l’acquisto di abitazioni di vacanza o di unità
-d’abitazione in apparthotel da parte di persone all’estero è necessario per promuovere il turismo.29
-4 Un’autorizzazione non è computata nel contingente:
 
-23
-24
-25
 26
 27
 28
 29
+30
+31
 
 6
-
-a.
-
-se l’alienante ha già ottenuto l’autorizzazione per l’acquisto dell’abitazione
-di vacanza o dell’unità d’abitazione in un apparthotel;
-
-b.
-
-se essa è rilasciata giusta l’articolo 8 capoverso 3;
 
 Nuovo testo giusta il n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997
 (RU 1997 2086 2089; FF 1997 II 1022).
@@ -426,19 +422,30 @@ Per. abrogato dal n. I della LF del 22 mar. 2002 (RU 2002 2467 2468; FF 2002 241
 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° sett. 2002
 (RU 2002 2467 2468; FF 2002 2413).
 Abrogata dal n. I della LF del 30 apr. 1997 (RU 1997 2086; FF 1997 II 1022).
-Nuovo testo giusta il n. I della LF dell’8 ott. 2004, in vigore dal 1° apr. 2005
-(RU 2005 1337 1339; FF 2003 3753).
 
 Acquisto di fondi da parte di persone all'estero – LF
 
-c.
-
 211.412.41
+
+3 I Cantoni designano i luoghi in cui l’acquisto di abitazioni di vacanza o di unità
+d’abitazione in apparthotel da parte di persone all’estero è necessario per promuovere il turismo.32
+4 Un’autorizzazione non è computata nel contingente:
+
+a.
+
+se l’alienante ha già ottenuto l’autorizzazione per l’acquisto dell’abitazione
+di vacanza o dell’unità d’abitazione in un apparthotel;
+
+b.
+
+se essa è rilasciata giusta l’articolo 8 capoverso 3;
+
+c.
 
 per l’acquisto di una parte di comproprietà di un’abitazione di vacanza o di
 un’unità di abitazione in un apparthotel, a condizione che l’acquisto di
 un’altra parte di comproprietà della medesima abitazione di vacanza o unità
-d’abitazione in un apparthotel sia già stato computato nel contingente.30
+d’abitazione in un apparthotel sia già stato computato nel contingente.33
 
 Art. 10
 
@@ -463,7 +470,7 @@ c.
 l’offerta di prestazioni dev’essere adeguata e l’albergo costruito ed esercitato
 in modo idoneo, nonché presumibilmente redditivo, secondo una perizia della Società svizzera del credito alberghiero.
 
-Art. 1131
+Art. 1134
 
 Contingenti d’autorizzazioni
 
@@ -479,21 +486,12 @@ contingente.
 
 smo per i Cantoni, dei piani di sviluppo turistico e della quota di proprietà fondiaria
 straniera sul loro territorio.
-4 I Cantoni regolano la distribuzione delle autorizzazioni nell’ambito dei loro contin-
+32
+33
+34
 
-genti.
-Art. 12
-
-Motivi imperativi di diniego
-
-L’autorizzazione è negata in ogni caso se:
-a.
-
-30
-31
-
-il fondo serve a un collocamento di capitali non ammesso dalla presente legge;
-
+Nuovo testo giusta il n. I della LF dell’8 ott. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1337 1339; FF 2003 3753).
 Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° sett. 2002
 (RU 2002 2467 2468; FF 2002 2413).
 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° sett. 2002
@@ -505,6 +503,18 @@ Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° sett. 20
 
 Disposizioni di complemento e d'applicazione del CC
 
+4 I Cantoni regolano la distribuzione delle autorizzazioni nell’ambito dei loro contin-
+
+genti.
+Art. 12
+
+Motivi imperativi di diniego
+
+L’autorizzazione è negata in ogni caso se:
+a.
+
+il fondo serve a un collocamento di capitali non ammesso dalla presente legge;
+
 b.
 
 la superficie del fondo è superiore a quanto è necessario per lo scopo dell’utilizzazione;
@@ -513,12 +523,15 @@ c.
 
 l’acquirente ha tentato di eludere la presente legge;
 
-d.32 l’acquirente di un’abitazione secondaria ai sensi dell’articolo 9 capoverso 1
+d.35
+
+l’acquirente di un’abitazione secondaria ai sensi dell’articolo 9 capoverso 1
 lettera c, di un’abitazione di vacanza o di un’unità d’abitazione in un apparthotel, il suo coniuge, il suo partner registrato o i suoi figli minori di 18 anni
 sono già proprietari di una tale abitazione in Svizzera;
+
 e.
 
-...33
+...36
 
 f.
 
@@ -565,6 +578,18 @@ Condizioni e oneri
 1 L’autorizzazione è subordinata a condizioni e oneri per garantire un’utilizzazione
 
 del fondo conforme allo scopo fatto valere dall’acquirente.
+35
+36
+
+8
+
+Nuovo testo giusta il n. 10 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RS 211.231).
+Abrogata dal n. I della LF del 30 apr. 1997 (RU 1997 2086; FF 1997 II 1022).
+
+Acquisto di fondi da parte di persone all'estero – LF
+
+211.412.41
+
 2 Il Consiglio federale determina le condizioni e gli oneri minimi, nella misura in cui
 
 non vi provvede la presente legge, e la scadenza delle autorizzazioni.
@@ -575,17 +600,6 @@ non vi provvede la presente legge, e la scadenza delle autorizzazioni.
 zione preponderante di persone all’estero, tale accertamento dev’essere vincolato
 all’onere secondo cui l’acquirente, prima di ogni modificazione delle condizioni che
 potrebbe giustificare tale obbligo, deve chiedere un nuovo accertamento.
-32
-33
-
-8
-
-Nuovo testo giusta il n. 10 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RS 211.231).
-Abrogata dal n. I della LF del 30 apr. 1997 (RU 1997 2086; FF 1997 II 1022).
-
-Acquisto di fondi da parte di persone all'estero – LF
-
-211.412.41
 
 Capitolo 4: Autorità e procedura
 Art. 15
@@ -631,12 +645,22 @@ b.
 l’acquisto contrasti con interessi superiori dello Stato; nel caso affermativo,
 nega l’autorizzazione.
 
-2 Il Dipartimento federale degli affari esteri, sentito il governo cantonale interessato,
+2 ...37
+3 ...38
 
-accerta se l’acquirente sia uno Stato estero o un’organizzazione internazionale di
-diritto internazionale e se acquisti il fondo per un fine pubblico riconosciuto in
-Svizzera.
-3 ...34
+37
+38
+
+Abrogato dal n. II 3 dell’all. alla LF del 22 giu. 2007 sullo Stato ospite, con effetto dal
+1° gen. 2008 (RS 192.12).
+Abrogato dal n. I della LF del 30 apr. 1997 (RU 1997 2086; FF 1997 II 1022).
+
+9
+
+211.412.41
+
+Disposizioni di complemento e d'applicazione del CC
+
 4 Negli altri casi la competenza spetta al Dipartimento federale di giustizia e polizia
 
 e, nella misura in cui la presente legge lo preveda, all’Ufficio federale di giustizia.
@@ -649,17 +673,6 @@ Procedura d’autorizzazione
 negozio giuridico, dopo l’acquisto, l’acquirente il cui obbligo d’autorizzazione non
 può essere escluso a priori deve chiedere l’autorizzazione o far accertare ch’egli non
 sottostà a tale obbligo.
-
-34
-
-Abrogato dal n. I della LF del 30 apr. 1997 (RU 1997 2086; FF 1997 II 1022).
-
-9
-
-211.412.41
-
-Disposizioni di complemento e d'applicazione del CC
-
 2 L’autorità di prima istanza notifica la decisione, con la motivazione e l’indicazione
 
 dei rimedi giuridici, alle parti, al Comune nel quale il fondo è situato e, con l’inserto
@@ -685,7 +698,7 @@ oppure la società senza personalità giuridica ma con capacità patrimoniale ch
 
 registro di commercio è ammissibile il ricorso all’autorità cantonale di ricorso competente secondo la presente legge; questo ricorso sostituisce quello all’autorità di
 vigilanza per il registro fondiario o il registro di commercio.
-4 ...35
+4 ...39
 
 Art. 19
 
@@ -702,6 +715,16 @@ ancora definitivamente concessa, oppure se l’obbligo dell’autorizzazione non
 essere escluso senza un esame più approfondito, l’autorità dell’incanto assegna
 all’acquirente, con comunicazione all’ufficiale del registro fondiario, un termine di
 dieci giorni per:
+39
+
+10
+
+Abrogato dal n. I della LF del 30 apr. 1997 (RU 1997 2086; FF 1997 II 1022).
+
+Acquisto di fondi da parte di persone all'estero – LF
+
+211.412.41
+
 a.
 
 chiedere l’autorizzazione o far accertare ch’egli non sottostà a tale obbligo;
@@ -718,16 +741,6 @@ fornire garanzie per le spese di un nuovo incanto.
 3 Se l’acquirente non agisce nel termine prescritto oppure se l’autorizzazione è nega-
 
 ta definitivamente, l’autorità dell’incanto annulla l’aggiudicazione, con comunicazione all’ufficiale del registro fondiario, e ordina un nuovo incanto.
-35
-
-10
-
-Abrogato dal n. I della LF del 30 apr. 1997 (RU 1997 2086; FF 1997 II 1022).
-
-Acquisto di fondi da parte di persone all'estero – LF
-
-211.412.41
-
 4 Contro la decisione annullativa dell’autorità dell’incanto è ammissibile il ricorso
 
 all’autorità cantonale di ricorso competente secondo la presente legge; questo ricorso
@@ -766,7 +779,7 @@ all’autorità legittimata a ricorrere.
 
 zione dei rimedi giuridici, alle persone legittimate a ricorrere, all’autorità di prima
 istanza e, gratuitamente, alle autorità legittimate a ricorrere.
-Art. 2136
+Art. 2140
 
 Ricorso alle autorità federali
 
@@ -776,7 +789,18 @@ della giustizia federale.
 2 Le parti e le autorità legittimate a ricorrere all’autorità cantonale di ricorso possono
 
 parimente interporre ricorso alle autorità federali.
+
+40
+
+Nuovo testo giusta il n. 17 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2006 (RS 173.32).
+
+11
+
+211.412.41
 Art. 22
+
+Disposizioni di complemento e d'applicazione del CC
 
 Assunzione delle prove
 
@@ -786,21 +810,8 @@ cio. Esse si fondano soltanto su allegazioni da esse esaminate e di cui hanno, s
 caso, assunto le prove.
 2 L’autorità di prima istanza, l’autorità cantonale di ricorso, i Tribunali della Confe-
 
-derazione e, in mancanza di un procedimento dinanzi a tali autorità, l’autorità cantonale legittimata a ricorrere e l’Ufficio federale di giustizia possono chiedere informa-
-
-36
-
-Nuovo testo giusta il n. 17 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2006 (RS 173.32).
-
-11
-
-211.412.41
-
-Disposizioni di complemento e d'applicazione del CC
-
-zioni su tutti i fatti rilevanti per l’obbligo dell’autorizzazione o per l’autorizzazione
-stessa.37
+derazione e, in mancanza di un procedimento dinanzi a tali autorità, l’autorità cantonale legittimata a ricorrere e l’Ufficio federale di giustizia possono chiedere informazioni su tutti i fatti rilevanti per l’obbligo dell’autorizzazione o per l’autorizzazione
+stessa.41
 3 È tenuto a fornire informazioni chiunque, d’ufficio, professionalmente, contrat-
 
 tualmente o come organo di una persona giuridica, di una società senza personalità
@@ -838,7 +849,7 @@ di persone all’estero; l’Ufficio federale di giustizia fornisce alle autorit
 informazioni su fatti rilevanti per l’obbligo dell’autorizzazione o per l’autorizzazione
 stessa.
 
-37
+41
 
 12
 
@@ -854,7 +865,7 @@ Sezione 1: Diritto amministrativo
 Art. 25
 
 Revoca dell’autorizzazione e accertamento successivo dell’obbligo
-dell’autorizzazione38
+dell’autorizzazione42
 
 1 L’autorizzazione è revocata d’ufficio se l’acquirente l’ha ottenuta fraudolentemente
 
@@ -863,7 +874,7 @@ fornendo indicazioni inesatte oppure se, nonostante diffida, non adempie un oner
 
 rente ha fornito all’autorità competente, all’ufficiale del registro fondiario o del
 registro di commercio indicazioni inesatte o incomplete su fatti che sono rilevanti per
-l’obbligo dell’autorizzazione.39
+l’obbligo dell’autorizzazione.43
 2 Sono fatte salve le sanzioni secondo il diritto in materia di stranieri.
 
 Sezione 2: Diritto civile
@@ -896,8 +907,8 @@ istanza abbia previamente negato l’autorizzazione.
 
 3 Inefficacia e nullità sono rilevate d’ufficio.
 
-38
-39
+42
+43
 
 Nuovo testo giusta il n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997
 (RU 1997 2086 2089; FF 1997 II 1022).
@@ -933,7 +944,7 @@ Rimozione dello stato illecito
 
 1 L’autorità cantonale legittimata a ricorrere oppure, se essa non agisce, l’Ufficio
 
-federale di giustizia promuove contro le parti:40
+federale di giustizia promuove contro le parti:44
 a.
 
 l’azione di ripristino dello stato anteriore se il fondo è stato acquistato in base
@@ -943,7 +954,7 @@ b.
 
 l’azione di scioglimento della persona giuridica con devoluzione del suo
 patrimonio all’ente pubblico, nel caso previsto dall’articolo 57 capoverso 3
-del Codice civile svizzero41.
+del Codice civile svizzero45.
 
 2 Se il ripristino dello stato anteriore è impossibile o inopportuno, il giudice ordina il
 
@@ -970,8 +981,8 @@ il più tardi fino alla prescrizione dell’azione penale, se questo termine di 
 
 dei diritti reali acquisiti in buona fede e all’obbligo di risarcimento.
 
-40
-41
+44
+45
 
 14
 
@@ -992,12 +1003,12 @@ Elusione dell’obbligo d’autorizzazione
 
 intenzionalmente, esegue un negozio giuridico nullo per mancanza
 d’autorizzazione oppure, come erede sottostante all’obbligo dell’autorizzazione, non
-la chiede entro il termine prescritto è punito con la detenzione o con la multa sino a
-100 000 franchi.
+la chiede entro il termine prescritto è punito con una pena detentiva sino a tre anni o
+con una pena pecuniaria.46
 
-2 Se l’autore ha agito per mestiere, la pena è della detenzione non inferiore a sei
+2 Se l’autore ha agito per mestiere, la pena è una pena detentiva sino a tre anni o una
 
-mesi.
+pena pecuniaria non inferiore a 180 aliquote giornaliere.47
 3 Se l’autore ha agito per negligenza, la pena è della multa sino a 50 000 franchi.
 4 Il giudice può attenuare la pena se l’autore ha ripristinato lo stato anteriore.
 
@@ -1008,8 +1019,8 @@ Indicazioni inesatte
 1 Chiunque, intenzionalmente, dà all’autorità competente, all’ufficiale del registro
 
 fondiario o del registro di commercio indicazioni inesatte o incomplete su fatti rilevanti per l’obbligo dell’autorizzazione o per l’autorizzazione stessa, oppure profitta
-subdolamente dell’errore in cui l’autorità si trova, è punito con la detenzione o con la
-multa sino a 100 000 franchi.42
+subdolamente dell’errore in cui l’autorità si trova, è punito con una pena detentiva
+sino a tre anni o con una pena pecuniaria.48
 2 Chiunque, per negligenza, dà indicazioni inesatte o incomplete è punito con li
 
 multa sino a 50 000 franchi.
@@ -1017,9 +1028,9 @@ Art. 30
 
 Inadempimento di oneri
 
-1 Chiunque, intenzionalmente, disattende un onere è punito con la detenzione o con
+1 Chiunque, intenzionalmente, disattende un onere, è punito con una pena detentiva
 
-la multa sino a 100 000 franchi.
+sino a tre anni o con una pena pecuniaria.49
 2 Se l’autore ha agito per negligenza, la pena è della multa sino a 50 000 franchi.
 3 Se l’onere è successivamente revocato o se l’autore lo adempie successivamente, la
 
@@ -1032,22 +1043,31 @@ Art. 31
 Rifiuto d’informare o di produrre documenti
 
 Chiunque si rifiuta di adempiere l’obbligo d’informazione o d’edizione impostogli
-dall’autorità competente con la comminatoria delle pene previste nel presente articolo, è punito con l’arresto o con la multa sino 50 000 franchi. È esente da pena se può
-invocare un segreto professionale di cui all’articolo 321 del Codice penale svizzero43.
+dall’autorità competente con la comminatoria delle pene previste nel presente artico-
 
-42
-43
+46
+47
+48
+49
 
-Nuovo testo giusta il n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997
-(RU 1997 2086 2089; FF 1997 II 1022).
-RS 311.0. Vedi anche l’art. 321bis.
+Nuovo testo giusta l'art. 333 del Codice penale (RS 311.0), nella versione della LF
+del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
+Nuovo testo giusta l'art. 333 del Codice penale (RS 311.0), nella versione della LF
+del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
+Nuovo testo giusta l'art. 333 del Codice penale (RS 311.0), nella versione della LF
+del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
+Nuovo testo giusta l'art. 333 del Codice penale (RS 311.0), nella versione della LF
+del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
 
 15
 
 211.412.41
-Art. 32
 
 Disposizioni di complemento e d'applicazione del CC
+
+lo, è punito con una multa sino a 50 000 franchi.50 È esente da pena se può invocare
+un segreto professionale di cui all’articolo 321 del Codice penale svizzero51.
+Art. 32
 
 Prescrizione
 
@@ -1076,15 +1096,15 @@ Confisca di profitti patrimoniali illeciti
 re rimosso mediante azione dev’essere obbligato a pagare al Cantone, prima che
 l’azione penale si prescriva, una somma corrispondente, indipendentemente dalla
 punibilità di una determinata persona.
-2 I doni e altri profitti sono devoluti allo Stato giusta l’articolo 59 del Codice penale
+2 I doni e altri profitti sono devoluti allo Stato giusta gli articoli 70 a 72 del Codice
+penale52.53
 
-svizzero44.
 Art. 34
 
 Infrazioni commesse nella gestione dell’azienda
 
 Alle infrazioni commesse nella gestione dell’azienda sono applicabili per analogia
-gli articoli 6 e 7 della legge federale del 22 marzo 197445 sul diritto penale amministrativo.
+gli articoli 6 e 7 della legge federale del 22 marzo 197454 sul diritto penale amministrativo.
 Art. 35
 
 Procedimento penale
@@ -1095,8 +1115,30 @@ Procedimento penale
 procedere, i decreti penali e le sentenze penali vanno comunicati, senza indugio e
 gratuitamente, al Ministero pubblico della Confederazione; quest’ultimo può ognora
 chiedere informazioni sullo stato di un procedimento penale pendente.
-3 Sono applicabili gli articoli 258 e 259 della legge federale del 15 giugno 193446
+3 Sono applicabili gli articoli 258 e 259 della legge federale del 15 giugno 193455
 sulla procedura penale.
+
+50
+51
+52
+53
+54
+55
+
+16
+
+Nuovo testo giusta l'art. 333 del Codice penale (RS 311.0), nella versione della LF
+del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
+RS 311.0. Vedi anche l’art. 321bis.
+RS 311.0
+Nuovo testo giusta l'art. 334 del Codice penale (RS 311.0), nella versione della LF
+del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
+RS 313.0
+RS 312.0
+
+Acquisto di fondi da parte di persone all'estero – LF
+
+211.412.41
 
 Capitolo 6: Disposizioni finali
 Art. 36
@@ -1108,70 +1150,47 @@ Disposizioni esecutive
 
 riamente, mediante ordinanza non sottostante a referendum, anche disposizioni
 legislative complementari, in quanto vi siano autorizzati dalla presente legge; queste
-44
-45
-46
-
-16
-
-RS 311.0
-RS 313.0
-RS 312.0
-
-Acquisto di fondi da parte di persone all'estero – LF
-
-211.412.41
-
 ordinanze rimangono in vigore sino all’emanazione di disposizioni legislative, ma in
 ogni caso non oltre tre anni dall’entrata in vigore della presente legge.
 3 Le disposizioni cantonali e comunali devono essere comunicate all’Ufficio federale
 
-di giustizia.47
+di giustizia.56
 Art. 37
 
 Diritto previgente: abrogazione e modificazione
 
-1 Il decreto federale del 23 marzo 196148 sull’acquisto di fondi da parte di persone
+1 Il decreto federale del 23 marzo 196157 sull’acquisto di fondi da parte di persone
 
 all’estero è abrogato.
-2 La legge federale del 23 giugno 195049 concernente la protezione delle opere mili-
+2 La legge federale del 23 giugno 195058 concernente la protezione delle opere mili-
 
 tari è modificata come segue:
 Art. 3 cpv. 1bis
-...50
+...59
 Art. 38
 
 Disposizione transitoria
 
 La presente legge e le disposizioni esecutive emanate in virtù di essa sono applicabili
 alle autorizzazioni concesse in prima istanza dopo la sua entrata in vigore, in quanto
-non siano fondate su autorizzazioni di massima definitive secondo il diritto previgente51.
+non siano fondate su autorizzazioni di massima definitive secondo il diritto previgente60.
 Art. 39
 
 Contingenti delle autorizzazioni
 
 Per il primo biennio, il Consiglio federale stabilisce il numero massimo, previsto per
-l’insieme del Paese, delle autorizzazioni per l’acquisto di abitazioni di vacanza52 e di
+l’insieme del Paese, delle autorizzazioni per l’acquisto di abitazioni di vacanza61 e di
 unità d’abitazione in apparthotel a due terzi al massimo del numero medio delle
 autorizzazioni concesse nei cinque anni precedenti l’entrata in vigore della presente
 legge per l’acquisto di residenze secondarie a tenore del diritto previgente.
-Art. 40
 
-Referendum ed entrata in vigore
+56
+57
+58
+59
+60
 
-1 La presente legge sottostà al referendum facoltativo.
-2 Essa entra in vigore il 1° gennaio 1985 se, prima di questa data, l’iniziativa popola-
-
-re «contro la svendita del territorio» è ritirata o respinta53. Nel caso contrario, l’entrata in vigore è fissata dal Consiglio federale.
-
-47
-48
-49
-50
-51
-
-52
-53
+61
 
 Nuovo testo giusta il n. I della LF dell’8 ott. 2004, in vigore dal 1° apr. 2005
 (RU 2005 1337 1339; FF 2003 3753).
@@ -1182,15 +1201,22 @@ Testo inserito nella L menzionata.
 RU 1976 2389 art. 5 cpv. 3], [RU 1976 2389, 1979 806, 1980 1875, 1981 2070,
 1982 2235, 1983 1614]
 Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC - RU 1974 1051].
-L’iniziativa è stata respinta il 20 mag. 1984 (FF 1984 II 922).
 
 17
 
 211.412.41
+Art. 40
 
 Disposizioni di complemento e d'applicazione del CC
 
-Disposizioni finali della modifica del 30 aprile 199754
+Referendum ed entrata in vigore
+
+1 La presente legge sottostà al referendum facoltativo.
+2 Essa entra in vigore il 1° gennaio 1985 se, prima di questa data, l’iniziativa popola-
+
+re «contro la svendita del territorio» è ritirata o respinta62. Nel caso contrario, l’entrata in vigore è fissata dal Consiglio federale.
+
+Disposizioni finali della modifica del 30 aprile 199763
 1 La modifica della presente legge è applicabile ai negozi giuridici conclusi prima
 
 della sua entrata in vigore, ma che non sono stati ancora eseguiti o non sono ancora
@@ -1204,22 +1230,24 @@ cancellazione dal registro fondiario avviene su richiesta dell’acquirente.
 del registro fondiario indirizza i notificanti all’autorità di prima istanza; l’articolo 18
 capoverso 1 è applicabile per analogia.
 
-Disposizioni finali della modifica dell’8 ottobre 199955
-Le disposizioni finali della modifica del 30 aprile 199756 sono applicabili per analogia alla presente modifica.
+Disposizioni finali della modifica dell’8 ottobre 199964
+Le disposizioni finali della modifica del 30 aprile 199765 sono applicabili per analogia alla presente modifica.
 
-Disposizioni finali della modifica del 14 dicembre 2001 57
+Disposizioni finali della modifica del 14 dicembre 2001 66
 La presente modifica è applicabile ai negozi giuridici conclusi prima della sua entrata in vigore, ma che non sono ancora stati eseguiti o non sono ancora stati oggetto di
 una decisione passata in giudicato.
-Data dell’entrata in vigore: 1° gennaio 198558
+Data dell’entrata in vigore: 1° gennaio 198567
 
-54
-55
-56
-57
-58
+62
+63
+64
+65
+66
+67
 
 18
 
+L’iniziativa è stata respinta il 20 mag. 1984 (FF 1984 II 922).
 RU 1997 2086; FF 1997 II 1022
 RU 2002 702; FF 1999 5092
 RU 1997 2086
