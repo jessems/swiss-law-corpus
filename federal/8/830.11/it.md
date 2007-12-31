@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/569"
 title: "Ordinanza dell' 11 settembre 2002 sulla parte generale del diritto delle assicurazioni sociali (OPGA)"
 short: "OPGA"
 lang: "it"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/569/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-569-20070501-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/569/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-569-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ del diritto delle assicurazioni sociali
 830.11
 
 (OPGA)
-dell’11 settembre 2002 (Stato 1° maggio 2007)
+dell’11 settembre 2002 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20001 sulla parte generale del
@@ -121,7 +121,7 @@ decisione è passata in giudicato.
 
 O Parte generale del diritto delle assicurazioni
 
-Art. 5
+Art. 52
 
 830.11
 
@@ -129,7 +129,7 @@ Gravi difficoltà
 
 1 La grave difficoltà ai sensi dell’articolo 25 capoverso 1 LPGA è data quando le
 
-spese riconosciute a norma della legge federale del 19 marzo 19652 sulle prestazioni
+spese riconosciute a norma della legge federale del 6 ottobre 20063 sulle prestazioni
 complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità (LPC) e le
 spese supplementari di cui al capoverso 4 superano i redditi determinanti secondo la
 LPC.
@@ -137,33 +137,32 @@ LPC.
 
 a.
 
-per le persone che vivono a casa:
-1. quale importo destinato alla copertura del fabbisogno vitale: l’importo
-massimo secondo le categorie di cui all’articolo 3b capoverso 1 lettera a
-LPC,
-2. quale pigione di un appartamento: l’importo massimo secondo le categorie di cui all’articolo 5 capoverso 1 lettera b LPC;
+per le persone che vivono a casa: quale pigione di un appartamento,
+l’importo massimo secondo le categorie di cui all’articolo 10 capoverso 1
+lettera b LPC;
 
 b.
 
-per le persone che vivono in un istituto: quale importo per le spese personali,
-4800 franchi l’anno;
+per le persone che vivono in un istituto o in un ospedale: quale importo per
+le spese personali, 4800 franchi l’anno;
 
 c.
 
-per tutti, quale importo forfetario per l’assicurazione obbligatoria delle cure
-medico-sanitarie: il premio massimo per la rispettiva categoria secondo la
-versione vigente dell’ordinanza del DFI3 sui premi medi cantonali dell’assicurazione delle cure medico-sanitarie per il calcolo delle prestazioni complementari.4
+per tutti: quale importo forfettario per l’assicurazione obbligatoria delle cure
+medico-sanitarie, il premio massimo per la rispettiva categoria secondo la
+versione vigente dell’ordinanza del DFI sui premi medi cantonali e regionali
+dell’assicurazione delle cure medico-sanitarie per il calcolo delle prestazioni
+complementari4.
 
-3 La franchigia per gli immobili conformemente all’articolo 3c capoverso 1 lettera c
+3 Per le persone che vivono in un istituto o in un ospedale il computo della sostanza
 
-LPC ammonta a 75 000 franchi. Il computo della sostanza nel caso di beneficiari di
-una rendita di vecchiaia che vivono in un istituto o un ospedale (art. 3c cpv. 1 lett. c
-LPC) ammonta a un decimo. Nel caso di persone parzialmente invalide è computato
+ammonta ad un quindicesimo della sostanza netta, ad un decimo se si tratta di beneficiari di rendite di vecchiaia. Nel caso di persone parzialmente invalide è computato
 solo il reddito effettivo ottenuto dall’attività lucrativa. Non è tenuto conto di
 un’eventuale limitazione cantonale delle spese per il soggiorno in un istituto.
 4 Sono computati come spese supplementari:
 
 2
+
 3
 4
 
@@ -177,13 +176,14 @@ per i coniugi, 12 000 franchi;
 
 c.
 
-per gli orfani e per i figli che danno diritto a una rendita per figli dell’AVS o
-dell’AI, 4000 franchi per figlio.
+per gli orfani che hanno diritto a una rendita e i figli che danno diritto a una
+rendita per figli dell’AVS o dell’AI, 4000 franchi per figlio.
 
+Nuovo testo giusta il n. I 15 dell’O del 7 nov. 2007 (Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
+in vigore dal 1° gen. 2008 (RU 2007 5823).
 RS 831.30
 RS 831.309.1
-Nuovo testo giusta il n. I dell’O del 22 set. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4139).
 
 3
 
@@ -194,21 +194,7 @@ Assicurazione sociale
 Sezione 3: Interesse di mora sulle prestazioni
 (art. 26 cpv. 2 LPGA)
 
-Art. 6
-
-Diritto
-
-Non hanno diritto ad interessi di mora conformemente all’articolo 26 capoverso 2
-LPGA:
-a.
-
-l’avente diritto, o i suoi eredi, se gli arretrati vengono versati a terzi;
-
-b.
-
-terzi che hanno versato anticipi o fornito prestazioni anticipate o che hanno
-diritto al versamento di arretrati conformemente all’articolo 2 capoverso 3.
-
+Art. 65
 Art. 7
 
 Tasso d’interesse e calcolo
@@ -238,11 +224,12 @@ tazione degli atti.
 
 organi esecutivi. Su domanda del richiedente, l’assicuratore può trasmettergli una
 copia degli atti. Sono salvi l’articolo 47 capoverso 2 LPGA e l’articolo 8 capoverso
-5 della legge federale del 19 giugno 19925 sulla protezione dei dati.
+5 della legge federale del 19 giugno 19926 sulla protezione dei dati.
 3 L’assicuratore deve trasmettere per consultazione gli atti o copia di essi:
 
 5
 6
+7
 
 4
 
@@ -253,8 +240,9 @@ alle autorità;
 b.
 
 agli altri assicuratori e alle persone abilitate a esercitare la rappresentanza in
-giudizio a norma dell’articolo 2 della legge del 23 giugno 20006 sugli avvocati.
+giudizio a norma dell’articolo 2 della legge del 23 giugno 20007 sugli avvocati.
 
+Abrogato dal n. II 1 dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
 RS 235.1
 RS 935.61
 
@@ -267,11 +255,11 @@ Art. 9
 Costi
 
 1 Di massima la consultazione degli atti è gratuita.
-2 Un emolumento calcolato a norma dell’ordinanza del 10 settembre 19697 sulle
+2 Un emolumento calcolato a norma dell’ordinanza del 10 settembre 19698 sulle
 
 tasse e spese nella procedura amministrativa può essere percepito se la consultazione
 causa un lavoro particolarmente oneroso. È salvo l’articolo 2 dell’ordinanza del
-14 giugno 19938 sulla protezione dei dati.
+14 giugno 19939 sulla protezione dei dati.
 
 Sezione 2: Procedura di opposizione
 (art. 52 LPGA)
@@ -285,13 +273,14 @@ Principio
 
 a.
 
-impugnabili per opposizione ai sensi dell’articolo 52 LPGA in merito a prestazioni ai sensi della legge federale del 25 giugno 19829 sull’assicurazione
-obbligatoria contro la disoccupazione e l’indennità per insolvenza o alla restituzione delle stesse;
+impugnabili per opposizione ai sensi dell’articolo 52 LPGA in merito a prestazioni ai sensi della legge federale del 25 giugno 198210 sull’assicurazione
+obbligatoria contro la disoccupazione e l’indennità per insolvenza o alla
+restituzione delle stesse;
 
 b.
 
 emanate da un organo d’esecuzione della sicurezza sul lavoro ai sensi degli
-articoli 47–51 dell’ordinanza del 19 dicembre 198310 sulla prevenzione degli
+articoli 47–51 dell’ordinanza del 19 dicembre 198311 sulla prevenzione degli
 infortuni e delle malattie professionali.
 
 3 In tutti gli altri casi l’opposizione può essere fatta per scritto o oralmente durante
@@ -310,10 +299,10 @@ Effetto sospensivo
 
 1 L’opposizione ha effetto sospensivo, salvo i casi in cui:
 
-7
 8
 9
 10
+11
 
 a.
 
@@ -354,9 +343,9 @@ decisione a favore o a sfavore dell’opponente.
 
 mo la possibilità di ritirare l’opposizione.
 
-Sezione 3:11 Spese concernenti il gratuito patrocinio
+Sezione 3:12 Spese concernenti il gratuito patrocinio
 Art. 12a
-Gli articoli 8–13 del regolamento dell’11 dicembre 200612 sulle tasse e sulle spese
+Gli articoli 8–13 del regolamento dell’11 dicembre 200613 sulle tasse e sulle spese
 ripetibili nelle cause dinanzi al Tribunale amministrativo federale sono applicabili
 per analogia alle spese d’avvocato di una parte che beneficia del gratuito patrocinio.
 
@@ -383,8 +372,8 @@ AI. L’Ufficio federale può conferire questo compito alle casse cantonali di c
 zione militare esercitano il regresso, essi fanno valere anche il diritto di regresso
 dell’assicurazione per la vecchiaia e per i superstiti e dell’assicurazione contro l’in-
 
-11
 12
+13
 
 6
 
@@ -403,8 +392,8 @@ Esercizio del regresso per l’assicurazione contro la disoccupazione
 
 Per l’assicurazione contro la disoccupazione il regresso è esercitato dall’organo
 esecutivo dell’assicurazione contro la disoccupazione competente in virtù della
-legge federale del 25 giugno 198213 sull’assicurazione contro la disoccupazione. Può
-esercitarlo anche il Segretariato di Stato dell’economia.
+legge federale del 25 giugno 198214 sull’assicurazione contro la disoccupazione. Può
+esercitarlo anche la Segreteria di Stato dell’economia15.
 Art. 16
 
 Rapporto tra le assicurazioni sociali
@@ -443,6 +432,10 @@ amministrativa
 (art. 32 LPGA)
 
 L’assistenza giudiziaria e amministrativa è rimborsata:
+
+14
+15
+
 a.
 
 quando i dati, su richiesta dell’assicuratore, devono essere comunicati in una
@@ -452,19 +445,20 @@ b.
 
 la legislazione di un ramo delle assicurazioni sociali lo prevede esplicitamente.
 
-Art. 19
-
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° gennaio 2003.
-13
-
 RS 837.0
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
+Di detta modifica è stato tenuto conto in tutto il presente testo.
 
 7
 
 830.11
-
-8
+Art. 19
 
 Assicurazione sociale
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° gennaio 2003.
+
+8
