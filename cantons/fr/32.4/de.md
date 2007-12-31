@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "32.4"
 title: "Ausführungsgesetz zur Bundesgesetzgebung über die Hilfe an Opfer von Straftaten"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/23928/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/23929/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5395"
 format: "pdf"
 ---
@@ -57,8 +57,11 @@ f) Er bestimmt den Tarif der vom Staat nach Massgabe von Artikel 3
 Abs. 4 OHG an die Anwälte ausgerichteten angemessenen
 Entschädigungen.
 Art. 2
+
 Direktion
+
 1 Die zuständige Direktion 1) ist die kantonale Vollzugsbehörde auf dem
+
 Gebiet der Hilfe an Opfer von Straftaten.
 2 Sie hat folgende Befugnisse:
 a) Sie sorgt für Beratungsstellen, welche die in Artikel 3 Abs. 2 Bst. a
@@ -156,6 +159,7 @@ erteilen die Auskünfte kostenlos.
 Finanzierung
 Art. 9
 1 Die Kosten für die Errichtung und den Betrieb der Beratungsstellen sowie
+
 die Kosten für Entschädigung und Genugtuung werden vom Staat
 übernommen.
 2 Die Kosten für Soforthilfe und für längerfristige Hilfe werden zu 45 %
@@ -165,13 +169,16 @@ ihres vom Staatsrat bestimmten Finanzkraftindexes.
 4. KAPITEL
 Rechtsmittel und Strafverfolgung
 Art. 10
+
 Rechtsmittel
-1 Unter Vorhehalt nachfolgender Bestimmungen können die in Anwendung
+
+1 Unter Vorbehalt nachfolgender Bestimmungen können die in Anwendung
+
 dieses Gesetzes gefällten Entscheide mit Beschwerde gemäss dem Gesetz
 über die Verwaltungsrechtspflege angefochten werden.
 2 Entscheide betreffend Entschädigungs- oder Genugtuungsansprüche
-unterliegen der direkten Beschwerde an das Verwaltungsgericht. Die Rüge
-der Unangemessenheit ist zulässig.
+unterliegen der direkten Beschwerde an das Kantonsgericht. Die Rüge der
+Unangemessenheit ist zulässig.
 3 Gegen Entscheide betreffend die Übernahme der Anwaltskosten nach
 Artikel 3 Abs. 4 OHG sowie gegen die entsprechenden Entscheide über die
 4
