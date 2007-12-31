@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "421.770"
 title: "Verordnung betreffend den Ausbildungsgang Gestalter oder Gestalterin an der Schule für Gestaltung"
 lang: "de"
-version: "2003-08-11"
-source: "https://www.lexfind.ch/tolv/17671/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/17672/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4079"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ der AGS.
 SG 410.100.
 
 1
-1. 5. 2004 67
+1. 5. 2008 79
 
 421.770
 
@@ -112,42 +112,44 @@ Die Schülerinnen und Schüler sind verpflichtet, an allen von der Direktion obl
 Die Direktion entscheidet in begründeten Fällen über Ausnahmen.
 Klassenkonferenz
 § 14. An den Klassenkonferenzen besprechen die Klassenlehrpersonen mit den in derselben Klasse unterrichtenden Lehrpersonen die
-Zeugnisse der Schülerinnen und Schüler, insbesondere derjenigen,
-deren Fortkommen in der Klasse als gefährdet erscheint. Sie fassen Beschluss über die an der Zeugniskonferenz zu stellenden Anträge.
+Noten und die Zeugnisse der Schülerinnen und Schüler, insbesondere
+derjenigen, deren Fortkommen in der Klasse als gefährdet erscheint.
+Sie beschliessen die in den §§ 19–24 geregelten Verfügungen2).
 Zeugniskonferenz
-§ 15. Der Zeugniskonferenz gehören alle Lehrpersonen der Ausbildung Gestalter oder Gestalterin der SfG an.
-2
-In der Zeugniskonferenz stellen die Klassenlehrpersonen die Anträge gemäss § 14 dieser Verordnung.
-3
-Die Zeugniskonferenz validiert die Noten, behandelt die Anträge
-der Klassenlehrpersonen und fasst die entsprechenden Beschlüsse.
+§ 15.3)
+
+2)
+
+§ 14 geändert durch RRB vom 1. 7. 2008 (wirksam seit 1. 1. 2008; publiziert am
+5. 7. 2008).
+3)
+§ 15 aufgehoben durch RRB vom 1. 7. 2008 (wirksam seit 1. 1. 2008; publiziert
+am 5. 7. 2008).
 
 3
-1. 5. 2004 67
+1. 5. 2008 79
 
 421.770
 
 Allgemeine Gewerbeschule und angegliederte Schulen
 
 Beschlussfassung
-§ 16. Spätestens 4 Tage vor der Zeugniskonferenz, deren Datum die
+§ 16.4) Spätestens 4 Tage vor der Klassenkonferenz, deren Datum die
 Direktion festlegt, müssen die Noten der Direktion bekannt gegeben
-werden. An einem der drei nachfolgenden Tage findet die Klassenkonferenz statt.
+werden.
 2
-Am Tage vor der Zeugniskonferenz müssen der Direktion die von
-der Klassenkonferenz beschlossenen Notenanträge zur Verfügung stehen. Noten dürfen ab diesem Zeitpunkt nur mit Zustimmung der Direktion geändert werden.
 3
-Nach der Zeugniskonferenz dürfen Noten und die übrigen Beschlüsse nur geändert werden, wenn der Fachlehrperson oder bei der
-Beschlussfassung der Zeugniskonferenz nachweisbar ein Irrtum unterlaufen ist oder die Voraussetzungen einer Wiedererwägung gegeben
+
+Nach der Klassenkonferenz dürfen Noten und die übrigen Beschlüsse nur geändert werden, wenn der Fachlehrperson oder bei der
+Beschlussfassung der Klassenkonferenz nachweisbar ein Irrtum unterlaufen ist oder die Voraussetzungen einer Wiedererwägung gegeben
 sind. In diesem Falle bedarf die Änderung der Genehmigung durch die
-Zeugniskonferenz.
+Klassenkonferenz.
 Zeugnisversand
-§ 17. Zeugnisse, welche keine Beförderung beinhalten, sind sogleich
-nach der Zeugniskonferenz von den Klassenlehrpersonen den mündigen Schülerinnen und Schülern oder den Inhaberinnen und Inhabern
-der elterlichen Sorge schriftlich zu eröffnen.
+§ 17.5) Zeugnisse, welche keine Beförderung beinhalten, sind sogleich nach der Klassenkonferenz von den Klassenlehrpersonen den
+mündigen Schülerinnen und Schülern oder den Inhaberinnen und Inhabern der elterlichen Sorge schriftlich zu eröffnen.
 Zeugnis bei Austritt
-§ 18. Treten Schülerinnen und Schüler innerhalb von acht Tagen vor
-der Zeugniskonferenz aus der Schule aus, so erhalten sie ein vollständiges Zeugnis.
+§ 18.6) Treten Schülerinnen und Schüler innerhalb von acht Tagen vor
+der Klassenkonferenz aus der Schule aus, so erhalten sie ein vollständiges Zeugnis.
 Definitive Beförderung
 § 19. Definitiv befördert werden diejenigen Schülerinnen und Schüler, auf die §§ 20, 21 und 22 dieser Verordnung keine Anwendung
 finden.
@@ -165,6 +167,16 @@ von 4,0 nach unten grösser als 2,0.
 2
 Der Eintrag im Zeugnis lautet: probeweise befördert.
 
+4)
+
+§ 16 Abs. 1 und 3 geändert durch RRB vom 1. 7. 2008 (wirksam seit 1. 1. 2008;
+publiziert am 5. 7. 2008); Abs. 2 aufgehoben durch denselben RRB.
+§§ 17, 18, 23 Abs. 1 und 24 Abs. 1 geändert durch RRB vom 1. 7. 2008 (wirksam
+seit 1. 1. 2008; publiziert am 5. 7. 2008).
+6)
+§ 18: Siehe Fussnote 5.
+5)
+
 4
 
 Schule für Gestaltung, Ausbildungsgang Gestalter/in: V
@@ -181,11 +193,11 @@ werden, werden von der Schule gewiesen.
 2
 Die Direktion entscheidet in begründeten Fällen über Ausnahmen.
 Probe auf Antrag
-§ 23. Die Zeugniskonferenz kann auf Antrag der Klassenkonferenz
+§ 23. Die Klassenkonferenz kann auf Antrag der Klassenkonferenz
 eine Schülerin oder einen Schüler auch dann probeweise befördern,
 wenn die in § 20 dieser Verordnung genannten Voraussetzungen nicht
 erfüllt sind, aber eine unzureichende Unterrichtspräsenz oder eine ungenügende Leistungsbereitschaft das erfolgreiche Weiterkommen in
-diesem Ausbildungsgang ungewiss erscheinen lassen.
+diesem Ausbildungsgang ungewiss erscheinen lassen.7)
 2
 Die auf Antrag erfolgte Beförderung auf Probe begründet die Klassenlehrperson gegenüber der mündigen Schülerin oder dem mündigen
 Schüler oder den Inhaberinnen und Inhabern der elterlichen Sorge in
@@ -195,14 +207,20 @@ Der Eintrag im Zeugnis lautet: probeweise befördert nach § 23 Verordnung betre
 an der SfG.
 Ausnahmen
 § 24. Auch wenn die Voraussetzungen gemäss den §§ 20 und 21 dieser
-Verordnung für eine probeweise Beförderung bzw. eine Nichtbeförderung erfüllt sind, kann die Zeugniskonferenz auf Antrag der Klassenkonferenz von einer solchen absehen, wenn die Leistungen von Schülerinnen und Schülern durch unregelmässige Vorbildung, längere Krankheit oder ungünstige häusliche Verhältnisse entscheidend beeinträchtigt worden sind.
+Verordnung für eine probeweise Beförderung bzw. eine Nichtbeförderung erfüllt sind, kann die Klassenkonferenz auf Antrag der Klassenkonferenz von einer solchen absehen, wenn die Leistungen von Schülerinnen und Schülern durch unregelmässige Vorbildung, längere Krankheit oder ungünstige häusliche Verhältnisse entscheidend beeinträchtigt worden sind.8)
 2
 Der Eintrag ins Zeugnis lautet: befördert bzw. probeweise befördert
 nach § 24 Verordnung betreffend den Ausbildungsgang Gestalter oder
 Gestalterin an der SfG.
 
+7)
+8)
+
+§ 23 Abs. 1: Siehe Fussnote 5.
+§ 24 Abs. 1: Siehe Fussnote 5.
+
 5
-1. 5. 2004 67
+1. 5. 2008 79
 
 421.770
 
@@ -215,9 +233,9 @@ dieser entscheidet endgültig.
 
 iv. schlussbestimmungen
 § 26. Diese Verordnung ist zu publizieren; sie wird rückwirkend auf
-Beginn des Schuljahres 2003/2004 am 11. August 2003 wirksam.2)
+Beginn des Schuljahres 2003/2004 am 11. August 2003 wirksam.9)
 
-2)
+9)
 
 6
 
