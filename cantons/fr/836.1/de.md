@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "836.1"
 title: "Gesetz über die Familienzulagen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/22658/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/22660/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5166"
 format: "pdf"
 ---
@@ -131,11 +131,8 @@ Vorschriften anderer Kantone je eine Zulage derselben Art beanspruchen,
 so werden die Bestimmungen der bilateralen Verträge zwischen der
 Schweiz und der Europäischen Union sinngemäss angewandt.
 Art. 9
-
 f) Geltendmachung des Anspruchs
-
 1 Um den Anspruch auf Familienzulagen geltend zu machen, muss der
-
 Bezugsberechtigte der zuständigen Ausgleichskasse ein vollständig
 ausgefülltes Gesuchsformular zustellen.
 2 Der Anspruch kann durch den Bezugsberechtigten oder seinen
@@ -167,8 +164,11 @@ Auf begründetes Gesuch hin können die Familienzulagen einer Drittperson
 oder einer Behörde ausbezahlt werden, wenn der Anspruchsberechtigte sie
 nicht oder voraussichtlich nicht für den Unterhalt des Kindes verwendet.
 Art. 13
+
 j) Nachzahlung nicht bezogener Zulagen
+
 1 Der Anspruch auf Nachzahlung nicht bezogener Zulagen erlischt mit dem
+
 Ablauf von 5 Jahren seit Ende des Monats, für welchen sie geschuldet
 waren.
 2 Reicht der Bezugsberechtigte sein Gesuch später als 24 Monate nach
@@ -178,8 +178,11 @@ weitergehende Periode werden sie gewährt, sofern der Berechtigte vom
 anspruchsbegründenden Sachverhalt keine Kenntnis haben konnte und sein
 Gesuch innert 12 Monaten nach Kenntnis dieses Sachverhaltes nachreicht.
 Art. 14
+
 k) Rückerstattung unrechtmässig bezogener Zulagen
+
 1 Unrechtmässig bezogene Zulagen sind zurückzuerstatten. Hätte dies eine
+
 grosse Härte zur Folge, so kann bei gutem Glauben auf die Rückforderung
 verzichtet werden.
 2 Der Rückforderungsanspruch verjährt mit Ablauf des Jahres, nachdem
@@ -280,10 +283,12 @@ Arbeitgeber dem Gesetz unterstellt ist.
 Anspruchsberechtigten dauert der Anspruch auf die Familienzulagen
 höchstens noch 12 Monate an, sofern keine Kinderrenten der AHV/IV oder
 gleichartige Leistungen nach anderen Gesetzen ausgerichtet werden.
-
 Art. 22
+
 b) Nichterwerbstätige Personen in bescheidenen Verhältnissen
+
 1 Anspruch auf Familienzulagen haben alle nichterwerbstätigen Personen,
+
 die seit mindestens 6 Monaten im Kanton wohnen und deren
 massgebendes Einkommen und Vermögen die vom Staatsrat festgesetzten
 Grenzen nicht erreichen und sofern sie keine Kinderrenten der AHV/IV
@@ -338,13 +343,9 @@ der
 kantonalen
 Ausgleichskasse für Familienzulagen.
 Art. 27
-
 b) Zuständigkeiten
-
 1 Die Hauptaufgabe der Durchführungsorgane besteht in der Erhebung der
-
 Arbeitgeberbeiträge und Auszahlung der Familienzulagen.
-
 7
 
 Familienzulagen – G
@@ -357,13 +358,15 @@ die Bestimmungen des vorliegenden Gesetzes beachten.
 
 Art. 28
 c) Ausgleich zwischen den Kassen
-1 Um die Lasten, die sich aus der Ausrichtung von Familienzulagen
+Um die Lasten, die sich aus der Ausrichtung von Familienzulagen
 ergeben, gleichmässig zu verteilen, wird zwischen den anerkannten Kassen
 ein angemessener Ausgleich geschaffen.
 2 Der Staatsrat überträgt die Durchführung dieser Aufgabe einer
 privatrechtlichen Organisation, die alle freiburgischen Kassen umfasst.
 3 Fehlt diese, so erlässt er die notwendigen Vorschriften zur Organisation
 und Verwaltung eines kantonalen Fonds, der den gleichen Zweck verfolgt.
+1
+
 Art. 29
 
 d) Die beruflichen und zwischenberuflichen Kassen –
@@ -457,20 +460,17 @@ Familienzulagen – G
 ein Mitgliederverzeichnis zu und melden regelmässig die eingetretenen
 Änderungen.
 Art. 36
-
 g) Freizügigkeit
-
 1 Die Freizügigkeit zwischen den Kassen ist unter Vorbehalt von Artikel
-
 34 gewährleistet.
-Das Ausführungsreglement bestimmt die Frist und die Einzelheiten,
+2 Das Ausführungsreglement bestimmt die Frist und die Einzelheiten,
 welche beim Übertritt von einer Kasse in eine andere zu beachten sind.
-
-2
-
 Art. 37
+
 h) Steuerfreiheit
+
 1 Die anerkannten beruflichen und zwischenberuflichen Ausgleichskassen
+
 sowie die kantonale Ausgleichskasse für Familienzulagen sind für die
 direkten Kantons- und Gemeindesteuern von der Steuerpflicht befreit.
 2 Die den Kassen entrichteten Beiträge gelten als abziehbare Unkosten
@@ -492,10 +492,10 @@ enthalten. Die Einsprache kann auch im Protokoll eines persönlichen
 Gesprächs, das vom Einsprecher unterzeichnet werden muss, festgehalten
 werden.
 1bis Gegen die Einspracheentscheide ist die Beschwerde an das
-Verwaltungsgericht zulässig.
+Kantonsgericht zulässig.
 2 Jeder Streitfall, der die Anwendung dieses Gesetzes betrifft und nicht
 Gegenstand einer Verfügung bilden kann, kann auf dem Klageweg direkt
-vor das Verwaltungsgericht gebracht werden.
+vor das Kantonsgericht gebracht werden.
 
 10
 
@@ -533,8 +533,11 @@ sich nach den Bestimmungen des Gesetzes über die Gerichtsorganisation
 und der Strafprozessordnung.
 VII. Übergangs- und Schlussbestimmungen
 Art. 44
+
 1. Ersatzrecht
+
 1 Für alles, was im vorliegenden Gesetz nicht ausdrücklich geregelt ist,
+
 wird auf die Bestimmungen des Bundesgesetzes über die AHV verwiesen,
 die sinngemäss anwendbar sind.
 2 Vorbehalten bleiben Sonderregelungen oder Vereinbarungen über
