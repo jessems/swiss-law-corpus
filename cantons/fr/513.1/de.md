@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "513.1"
 title: "Ausführungsgesetz zur Bundesgesetzgebung über den Militärpflichtersatz"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/24961/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/24962/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5557"
 format: "pdf"
 ---
@@ -67,15 +67,17 @@ h) Verlängerungen der Zahlungsfrist zu bewilligen (Art. 37 Abs. 1 MPG);
 i) über Rückerstattungsgesuche zu entscheiden (Art. 39 MPG).
 Art. 4
 Rechtsmittel
-1 Gegen Veranlagungsverfügungen sowie gegen Verfügungen über die
+Gegen Veranlagungsverfügungen sowie gegen Verfügungen über die
 Befreiung von der Abgabe oder über deren Ermässigung kann beim Amt
 Einsprache erhoben werden. Das Amt entscheidet unter Vorbehalt der
-Beschwerde an das Verwaltungsgericht.
+Beschwerde an das Kantonsgericht.
 2 Das Verfahren richtet sich nach der Gesetzgebung des Bundes und,
 soweit Bestimmungen fehlen, nach dem Gesetz über die
 Verwaltungsrechtspflege.
 3 Die übrigen Entscheide der Vollzugsbehörden sind mit Beschwerde
 gemäss dem Gesetz über die Verwaltungsrechtspflege anfechtbar.
+1
+
 Art. 5
 Amtshilfe
 Die Oberämter, die Beamten der Kantonspolizei, die Zivilstandsbeamten
@@ -84,10 +86,15 @@ den Militärpflichtersatz unentgeltliche Amtshilfe zu leisten, insbesondere
 bei der Ermittlung von Adressen von Männern, deren Aufenthaltsort
 unbekannt ist.
 Art. 6
+
 Sicherstellung
+
 1 Das Amt ist zuständig für die Entgegennahme von Sicherheiten (Art. 36
+
 Abs. 2 MPG).
+
 2 Artikel 412 der Zivilprozessordnung ist sinngemäss anwendbar.
+
 2
 
 Militärpflichtersatz – G
@@ -104,8 +111,11 @@ Rückerstattung des Militärpflichtersatzes Anspruch geben könnten.
 von Offizieren, die vor ihrer Brevetierung wegen Dienstversäumnis eine
 Ersatzabgabe bezahlt haben.
 Art. 8
+
 Strafverfolgung
+
 1 Die Zuständigkeit für die Bestrafung der in Artikel 40 und folgende des
+
 MPG erwähnten Widerhandlungen richtet sich nach den Bestimmungen
 des Gesetzes über die Gerichtsorganisation.
 2 Das Amt ist jedoch für die Beurteilung der Widerhandlungen im Sinne
@@ -114,11 +124,13 @@ Zuständigkeit überweist es die Akten dem Untersuchungsrichter, welcher
 über die Kompetenz entscheidet.
 Art. 9
 Aufhebung und Übergangsbestimmung
-1 Die kantonale Ausführungsverordnung vom 21. Februar 1961 zum
+Die kantonale Ausführungsverordnung vom 21. Februar 1961 zum
 Bundesgesetz über den Militärpflichtersatz wird aufgehoben.
 2 Die durch die Ausführungsverordnung vom 21. Februar 1961 bestellte
 Rekurskommission entscheidet jedoch über die zum Zeitpunkt des
 Inkrafttretens dieses Gesetzes noch hängigen Beschwerden.
+1
+
 Art. 10
 Vollzug
 1 Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt.

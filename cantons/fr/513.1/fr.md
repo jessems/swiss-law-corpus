@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "513.1"
 title: "Ausführungsgesetz zur Bundesgesetzgebung über den Militärpflichtersatz"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/24961/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/24962/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5557"
 format: "pdf"
 ---
@@ -42,8 +42,8 @@ Service
 1 Le Service est l’autorité chargée de la perception de la taxe militaire. Il
 exerce à cet égard les attributions conférées par la législation fédérale à
 «l’administration cantonale de la taxe militaire», à «l’autorité de taxation»
-ou à «l’autorité chargée de la perception», dans la mesure où la présente loi
-ne les réserve pas à une autre autorité.
+ou à «l’autorité chargée de la perception», dans la mesure où la présente
+loi ne les réserve pas à une autre autorité.
 1
 
 Taxe d'exemption du service militaire – L
@@ -65,10 +65,13 @@ g) exiger des sûretés (art. 36 LTM) ;
 h) accorder des sursis au paiement (art. 37 al. 1 LTM) ;
 i) statuer sur les demandes de remboursement (art. 39 LTM).
 Art. 4
+
 Voies de droit
+
 1 Les décisions de taxation ainsi que les décisions sur l’exonération et la
+
 réduction de la taxe sont sujettes à réclamation auprès du Service, qui
-statue sous réserve de recours au Tribunal administratif.
+statue sous réserve de recours au Tribunal cantonal.
 2 La procédure est régie par la législation fédérale et, à défaut, par le code
 de procédure et de juridiction administrative.
 3 Les autres décisions des autorités d’application sont sujettes à recours
@@ -80,12 +83,18 @@ et les secrétaires communaux collaborent gratuitement aux tâches relevant
 de la taxe militaire, notamment aux recherches d’adresses des hommes
 dont le domicile est inconnu.
 Art. 6
+
 Sûretés
+
 1 Le Service est l’office de réception des sûretés (art. 36 al. 2 LTM).
 2 L’article 412 du code de procédure civile est applicable par analogie.
+
 Art. 7
+
 Remboursement de la taxe en cas de remplacement de service
+
 1 Les organes militaires cantonaux (commandant d’arrondissement, bureau
+
 des contrôles, chefs de section) donnent connaissance au Service de tout
 
 2
@@ -101,15 +110,20 @@ remboursement des taxes qu’ils ont payées pour des années antérieures à
 celle de l’obtention de leur brevet.
 Art. 8
 Répression pénale
-1 Les autorités pénales compétentes pour connaître des infractions
+Les autorités pénales compétentes pour connaître des infractions
 réprimées par les articles 40 et suivants de la LTM sont celles qui sont
 prévues par la loi d’organisation judiciaire.
 2 Toutefois, le Service rend les prononcés pénaux relevant de
 l’administration (art. 44 al. 2 LTM). En cas de doute sur sa compétence, il
 transmet le dossier au juge d’instruction qui statue sur la compétence.
+1
+
 Art. 9
+
 Abrogation et disposition transitoire
+
 1 Le règlement du 21 février 1961 d’exécution de la législation fédérale sur
+
 la taxe militaire est abrogé.
 2 La Commission de recours instituée par le règlement du 21 février 1961
 statue toutefois sur les recours pendants lors de l’entrée en vigueur de la
