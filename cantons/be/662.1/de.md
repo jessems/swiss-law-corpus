@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "662.1"
 title: "Gesetz über die Erbschafts- und Schenkungssteuer"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/109136/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/109152/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20524"
 format: "pdf"
 ---
@@ -74,7 +74,9 @@ c
 
 Schenkung einschliesslich Erbvorbezug.
 
-2 Stirbt die steuerpflichtige Person, so treten ihre Erben in deren Rechte und Pflichten ein.
+2 Stirbt die steuerpflichtige Person, so treten ihre Erben im Sinne von Artikel 14 des Steuergesetzes vom
+
+21. Mai 2000 (StG) [BSG 661.11] in deren Rechte und Pflichten ein. [Fassung vom 24. 2. 2008]
 
 Art. 5
 Ehegatten, eingetragene Partnerinnen oder Partner und Kinder unter elterlicher Sorge [Fassung vom 8. 9.
@@ -89,8 +91,8 @@ Art. 6
 Ausnahmen
 1 Von der Steuerpflicht befreit sind juristische Personen, die zum Zeitpunkt der Zuwendung die
 
-Voraussetzung einer Steuerbefreiung gemäss Artikel 83 des Steuergesetzes vom 21. Mai 2000 [BSG
-661.11] erfüllen.
+Voraussetzung einer Steuerbefreiung gemäss Artikel 83 StG [BSG 661.11] erfüllen. [Fassung vom 24. 2.
+2008]
 2 Ausserkantonale Institutionen sind steuerbefreit, wenn sie nach dem Steuergesetz steuerbefreit werden
 
 könnten oder im Sitzkanton steuerbefreit sind.
@@ -136,8 +138,8 @@ Art. 10
 massgebend.
 V. Sachliche Bemessung
 Art. 11
-Grundsatz
 
+Grundsatz
 Für die Bewertung ist unter Vorbehalt der nachstehenden Bestimmungen der Verkehrswert zum Zeitpunkt
 des Vermögenserwerbs massgebend.
 Art. 12
@@ -209,18 +211,19 @@ den Kapitalwert eines die Zuwendung belastenden Rechts,
 
 k
 
-bei der Unternehmensnachfolge 50 Prozent des reinen Geschäftsvermögens.
+bei der Unternehmensnachfolge 100 Prozent [Fassung vom 24. 2. 2008] des reinen
+Geschäftsvermögens.
 
 2 Handelt es sich bei der Zuwendung um ein Vermächtnis, ist der Abzug im Sinne von Absatz 1
 
 Buchstabe c nur auf Untervermächtnisse anwendbar.
 Art. 17
 Persönliche Abzüge
-1 Von Zuwendungen können 10 000 Franken abgezogen werden. [Fassung vom 23. 11. 2004]
+1 Von Zuwendungen können 12 000 Franken abgezogen werden. [Fassung vom 13. 8. 2008]
+
 2 Erhält jemand mehrfach Zuwendungen von der gleichen Person, wird der Abzug innert fünf Jahren
 
 insgesamt nur einmal gewährt. Dies gilt auch, wenn die ersten Zuwendungen nicht nach den Vorschriften
-
 dieses Gesetzes besteuert worden sind.
 3 ... [Aufgehoben am 23. 11. 2004]
 
@@ -300,16 +303,15 @@ Steuerfreibeträge und die Abzüge.
 Art. 21
 Steuerermässigung [Durch die Redaktionskommission am 12. Mai 2000 in Anwendung von Artikel 25 des
 Publikationsgesetzes berichtigt.]
-1 Die Steuer ermässigt sich um 50 Prozent, wenn und soweit eine Beteiligung an einer Kapitalgesellschaft
+1 Die Steuer ermässigt sich um 100 Prozent [Fassung vom 24. 2. 2008] , wenn und soweit eine Beteiligung
 
-oder Genossenschaft übertragen wird, die einen Geschäftsbetrieb führt, die übernehmende Person im
-Geschäftsbetrieb als Arbeitnehmer in leitender Funktion tätig ist und den steuerrechtlichen Wohnsitz im
-Kanton Bern hat.
+an einer Kapitalgesellschaft oder Genossenschaft übertragen wird, die einen Geschäftsbetrieb führt, die
+übernehmende Person im Geschäftsbetrieb als Arbeitnehmer in leitender Funktion tätig ist und den
+steuerrechtlichen Wohnsitz im Kanton Bern hat.
 2 Die gleiche Ermässigung wird gewährt für eine Beteiligung an einer Holdinggesellschaft, sofern diese
 
 mindestens eine Mehrheitsbeteiligung an einer Betriebsgesellschaft besitzt und die übernehmende Person
 in dieser Betriebsgesellschaft in leitender Funktion tätig ist.
-
 3 Eine Beteiligung liegt vor, wenn die Beteiligungsrechte mindestens 40 Prozent des einbezahlten Grund-
 
 oder Stammkapitals ausmachen oder die übernehmende Person über mindestens 40 Prozent der
@@ -319,15 +321,17 @@ Aufhebung der Ermässigung [Durch die Redaktionskommisssion am 12. Mai 2000 in A
 des Publikationsgesetzes berichtigt.]
 1 Die Ermässigung nach Artikel 16 Absatz 1 Buchstabe k entfällt insoweit, als innert zehn Jahren seit dem
 
-besteuerten Übergang der Anteil an der Personenunternehmung ganz oder teilweise entgeltlich veräussert
-wird. Im diesem Fall wird eine Nachsteuer erhoben.
-2 Die Ermässigung nach Artikel 21 entfällt, wenn innert zehn Jahren seit dem besteuerten Übergang die
+Übergang [Fassung vom 24. 2. 2008] der Anteil an der Personenunternehmung ganz oder teilweise
+entgeltlich veräussert wird. Im diesem Fall wird eine Nachsteuer erhoben.
+2 Die Ermässigung nach Artikel 21 entfällt, wenn innert zehn Jahren seit dem Übergang [Fassung vom 24.
 
-Beteiligung entgeltlich veräussert wird, an eine Person zugewendet wird, die die Voraussetzungen für die
-Ermässigung nicht erfüllt, die Höhe der Beteiligung unter 40 Prozent fällt, die leitende Funktion in der
-Gesellschaft oder Genossenschaft aufgegeben wird oder die übernehmende Person den Wohnsitz im
-Kanton aufgibt. In diesem Fall wird eine Nachsteuer im Umfang der ermässigten Steuer erhoben. [Durch
-die Redaktionskommission am 12. Mai 2000 in Anwendung von Artikel 25 des Publikationsgesetzes berichtigt.]
+2. 2008] die Beteiligung entgeltlich veräussert wird, an eine Person zugewendet wird, die die
+
+Voraussetzungen für die Ermässigung nicht erfüllt, die Höhe der Beteiligung unter 40 Prozent fällt, die
+leitende Funktion in der Gesellschaft oder Genossenschaft aufgegeben wird oder die übernehmende
+Person den Wohnsitz im Kanton aufgibt. In diesem Fall wird eine Nachsteuer im Umfang der ermässigten
+Steuer erhoben. [Durch die Redaktionskommission am 12. Mai 2000 in Anwendung von Artikel 25 des
+Publikationsgesetzes berichtigt.]
 
 Art. 23
 Ausgleich der kalten Progression
@@ -339,6 +343,8 @@ auf 100 Franken aufzurunden.
 
 Inkrafttreten dieses Gesetzes oder seit der letzten Anpassung um zehn Prozent erhöht hat. Massgeblich
 ist der Indexstand ein Jahr vor Inkrafttreten dieses Gesetzes oder der Anpassung.
+3 Der Regierungsrat orientiert den Grossen Rat über die beschlossene Anpassung.
+
 VII. Verfahren
 Art. 24
 Grundsatz
@@ -364,13 +370,13 @@ Steuererklärung
 1 Erhält die kantonale Steuerverwaltung von einem Erbschafts- oder Schenkungssteuertatbestand
 
 Kenntnis, kann sie der steuerpflichtigen Person eine Steuererklärung zustellen und Belege einverlangen.
+
 2 Die Steuererklärung ist innert 30 Tagen nach der Zustellung bei der kantonalen Steuerverwaltung samt
 
 Belegen einzureichen.
 3 Geht eine Erbschaft auf mehrere Personen über, haben diese die Möglichkeit, eine gemeinsame
 
 Steuererklärung einzureichen. Sämtliche steuerpflichtigen Personen sind für das richtige und rechtzeitige
-
 Einreichen verantwortlich.
 4 Die vollständig ausgefüllte Steuererklärung muss die Unterschriften der steuerpflichtigen Personen oder
 
@@ -423,11 +429,11 @@ Schenkers ausserhalb des Kantons, so fällt der Anteil an die Einwohnergemeinden
 steuerpflichtiger Weise erworbenen Grundstücke oder Rechte daran liegen.
 IX. Übergangs- und Schlussbestimmungen
 Art. 34
+
 Altrechtliche Fälle
 1 Für Steuerfälle, bei denen der Steueranspruch vor Inkrafttreten dieses Gesetzes entstanden ist, gelten
 
 die Bestimmungen des bisherigen Rechts.
-
 2 Die bis zum Inkrafttreten dieses Gesetzes auf dem Verkehrswert erhobene Erbschafts- oder
 
 Schenkungssteuer ist zinslos zurückzuerstatten, wenn Aufwertungen von Geschäftsvermögen oder Erlöse
@@ -461,3 +467,7 @@ BAG 00–125, in Kraft am 1. 1. 2001
 Steuergesetz, BAG 05–27 (II.), in Kraft am 1. 1. 2006
 8.9.2005 G
 BAG 06–39, in Kraft am 1. 1. 2007
+24.2.2008 G
+Steuergesetz, BAG 08–28 (II.), in Kraft am 1. 1. 2008
+13.8.2008 G
+BAG 08–87, in Kraft am 1. 6. 2008
