@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.512"
 title: "Règlement des fonctionnaires"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/58172/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/58174/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11005"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ mars
 
 Règlement
 des fonctionnaires (RDF)
+
+Etat au
+er
+1 janvier 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -47,7 +51,7 @@ CHAPITRE 2
 Horaire de travail
 Durée
 
-Art. 2 1L'horaire de travail de référence usuel correspond à une durée
+Art. 22) 1L'horaire de travail de référence usuel correspond à une durée
 hebdomadaire de 40 heures, soit à une durée journalière de 8 heures.
 2
 
@@ -56,34 +60,47 @@ d'entente avec le ou la chef/fe de service et porté à la connaissance du servi
 du personnel (ci-après: service des ressources humaines).
 3
 
-La durée normale du travail des membres du personnel dont l'activité subit
-l'influence des saisons, du temps ou d'autres facteurs particuliers peut être
-modifiée en fonction de circonstances spéciales ou aux conditions fixées par le
-service des ressources humaines.
-Modalités
+La répartition périodique des heures de travail des titulaires de fonction
+publique dont l’activité subit l’influence des saisons, du temps ou d’autres
+facteurs particuliers peut être modifiée en fonction de circonstances spéciales
+ou aux conditions fixées par le service des ressources humaines.
+4
 
-Art. 3 1La présence est obligatoire en principe de 8 h 15 à 11 h 00 et de 14 h
-15 à 16 h 30 (horaire bloqué).
-2
-
-Une pause d'une durée minimale de 45 minutes doit être observée entre 11 h
-00 et 14 h 15.
-3
-
-Chaque fonctionnaire fixe au surplus librement le solde de la durée du travail
-entre 6 h 30 et 19 h 00.
+Le ou la titulaire de fonction publique peut demander l’aménagement de la
+répartition périodique des heures de travail afin de permettre une meilleure
+conciliation entre la vie professionnelle et la vie familiale. Pour autant que les
+besoins des usager-ère-s, les besoins du service et les intérêts des
+collaborateur-trice-s de l’entité le permettent, le ou la chef-fe de service peut
+l’autoriser, avec l’accord du service des ressources humaines.
 
 FO 2005 No 20
 1)
 RSN 152.510
+2)
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
 
 1
 
 152.512
+Modalités
+
+Art. 33) 1La présence est obligatoire en principe de 9h00 à 11h00 et de 14h30
+à 16h00 (horaire bloqué).
+2
+
+Une pause d'une durée minimale de 45 minutes doit être observée entre
+11h00 et 14h30.
+3
+
+Chaque fonctionnaire fixe au surplus librement le solde de la durée du travail
+entre 6 h 30 et 19 h 00.
 4
 
-Si les besoins du service le justifient, le ou la chef/fe de service peut autoriser
-une dérogation à l'horaire normal de travail.
+Le ou la chef-fe de service peut autoriser une dérogation à l’horaire normal de
+travail:
+a) si le ou la titulaire de fonction publique le demande pour des motifs de
+conciliation entre vie professionnelle et vie familiale;
+b) si les besoins du service le justifient.
 Restrictions
 
 Art. 4 1Si la marche du service l'exige, le ou la chef/fe de service peut
@@ -129,7 +146,7 @@ publiques travaillant à temps partiel.
 Congés
 compensatoires
 
-Art. 7 1La différence entre le temps de travail dû et le temps de travail
+Art. 74) 1La différence entre le temps de travail dû et le temps de travail
 effectué donne droit à des congés compensatoires.
 2
 
@@ -137,17 +154,22 @@ Les congés compensatoires sont pris par journées ou demi-journées.
 
 3
 
-En principe, des congés compensatoires ne peuvent excéder deux jours
-consécutifs.
-4
-
 Le nombre de congés compensatoires ne doit pas excéder 10 journées ou 20
 demi-journées par année civile, non reportables d'une année à l'autre.
-5
+3)
+4)
+
+2
+
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
+
+152.512
+4
 
 Leur nombre est réduit proportionnellement au taux d'activité des titulaires
 engagés à temps partiel.
-6
+5
 
 Le moment de leur reprise doit être fixé d'entente avec le ou la chef/fe de
 service.
@@ -161,10 +183,6 @@ travail effectué doit correspondre au temps de travail dû.
 
 Un solde d'heures positif doit être payé si les besoins du service n'ont pas
 permis la compensation.
-
-2
-
-152.512
 Heures
 supplémentaires
 
@@ -186,8 +204,7 @@ ne peuvent donner lieu à une rétribution en espèces qu'à la demande motivée
 du ou de la chef/fe de service au ou à la chef/fe du département concerné.
 Règles
 Art. 10 1Les secrétaires généraux, les chef/fes de service ainsi que les
-particulières pour
-titulaires des autres fonctions énumérées dans la liste annexée faisant partie
+particulières pour titulaires des autres fonctions énumérées dans la liste annexée faisant partie
 certaines fonctions
 
 intégrante du présent règlement gèrent librement leur temps de travail.
@@ -235,7 +252,9 @@ le lundi de Pentecôte
 le 1er août
 le lundi du Jeûne fédéral
 le 24 décembre, le jour de Noël et le 26 décembre.
+3
 
+152.512
 2
 
 Lorsque certains jours de congé tombent sur un samedi ou sur un dimanche,
@@ -249,9 +268,6 @@ travailler les jours fériés ont droit au minimum à deux jours de congé par
 semaine et, chaque mois, à deux dimanches ou jours fériés de libres et à deux
 jours de congé consécutifs.
 
-3
-
-152.512
 CHAPITRE 4
 Vacances
 Droit
@@ -313,6 +329,9 @@ les jours résultant de l'octroi de congés de courte durée, de maternité et
 d'adoption, les jours destinés à l'accomplissement d'un service militaire ou de
 protection civile obligatoire, ainsi que les jours consacrés à l'exercice d'une
 charge publique dans les limites fixées à l'article 31 LSt.
+4
+
+152.512
 3
 
 Lorsque, pour d'autres raisons que celles mentionnées à l'alinéa précédent,
@@ -322,12 +341,8 @@ droit aux vacances.
 Planification des
 vacances
 
-4
-
 Art. 17 1Compte tenu des propositions des intéressés et des besoins du
 service, le ou la chef/fe de service fixe la période des vacances.
-
-152.512
 2
 
 En cas de fractionnement des vacances, l'une des périodes doit être égale au
@@ -403,6 +418,9 @@ profiter.
 Il ou elle peut leur imposer de participer à d'autres cours ou à des séminaires.
 Le service des ressources humaines en est informé.
 
+5
+
+152.512
 CHAPITRE 6
 Autres dispositions
 Traitement des
@@ -415,10 +433,6 @@ humaines.
 Le service des ressources humaines transmet les dossiers de postulation au
 service dont dépend le poste en question en vue d'opérer une sélection des
 candidats.
-
-5
-
-152.512
 3
 
 Lorsque le poste implique un engagement provisoire ou un engagement par
@@ -490,9 +504,12 @@ cours sur l'année suivante.
 
 Le solde non reporté ne donne droit à aucune compensation.
 
+6
+
+152.512
 Abrogation
 
-Art. 27 Le règlement des fonctionnaires, du 15 janvier 19962), est abrogé.
+Art. 27 Le règlement des fonctionnaires, du 15 janvier 19965), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -503,13 +520,6 @@ Art. 28 1Le présent règlement entre en vigueur avec effet rétroactif au
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
-2)
-
-6
-
-FO 1996 N° 5
-
-152.512
 
 ANNEXE
 Liste des autres fonctions dont les titulaires sont soumis à des règles
@@ -550,11 +560,20 @@ Intendant/e.
 DFAS
 Secrétariat général:
 – Chef/fe de l'office d'organisation.
-Service du traitement de l'information:
+Service informatique de l'Entité neuchâteloise6)
 – Ingénieur/e en chef;
 – Chef/fe du développement.
 Service de la gérance des immeubles:
 – Chef/fe du bureau technique.
+5)
+6)
+
+FO 1996 N° 5
+Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
+
+7
+
+152.512
 Administration de la Caisse de pensions de l'Etat:
 – Administrateur/trice.
 DGT
@@ -562,10 +581,6 @@ Service des ponts et chaussées:
 – Chef/fe de l'office de construction A5;
 – Chef/fe de l'office des routes cantonales;
 – Chef/fe de l'office de l'entretien.
-
-7
-
-152.512
 DEP
 Observatoire cantonal:
 – Directeur/trice.
