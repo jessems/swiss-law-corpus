@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "921.1"
 title: "Einführungsgesetz zu den Bundesgesetzen über die Landwirtschaft, die landwirtschaftliche Pacht und das bäuerliche Bodenrecht"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/110554/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/110556/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20649"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ BGS 111.1
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 921.1
 §2
@@ -54,6 +54,8 @@ c) legt Mindestbeiträge im Bereich der Strukturhilfen fest;
 d) genehmigt die Statuten von Bodenverbesserungsgenossenschaften und regelt das Verfahren von Bodenverbesserungsunternehmen;
 e) erlässt den landwirtschaftlichen Normalarbeitsvertrag;
 f) bezeichnet die Schlichtungsstelle in Pachtstreitigkeiten.
+g) ist zuständig für den Abschluss von Programmvereinbarungen im Sinne
+des Landwirtschaftsgesetzes vom 29. April 19981).2)
 2
 Die Volkswirtschaftsdirektion
 a) beaufsichtigt den Vollzug der Gesetzgebung;
@@ -78,22 +80,22 @@ agrarpolitischen Massnahmen, namentlich bei der Erhebung von Daten und bei
 Kontrollen. Der Gemeinderat bezeichnet eine sachverständige Person für landwirtschaftliche Belange. Ihre Entschädigung geht zu Lasten der Gemeinde.
 1
 
+1)
+2)
+
+2
+
+SR 910.1
+Fassung gemäss Änderung vom 5. Juli 2007 (GS 29, 336); in Kraft am 1. Jan. 2008.
+
+921.1
 2. Abschnitt
 Produktion, Qualität, Absatz und Versicherung
 §3
 Bewirtschaftungsmethoden
 Der Kanton kann besonders umwelt- und standortgerechte sowie energieoder produktionsmittelsparende Bewirtschaftungsmethoden im Sinn eines
 Anreizsystems unterstützen.
-2
-
-921.1
-§4
-Tiere
-1
-Hängt die Unterstützung des Bundes zur Förderung der Tierzucht von
-kantonalen Beitragsleistungen ab, erbringt der Kanton diese Leistungen.
-2
-Er kann weitergehende Massnahmen unterstützen.
+§ 4 …1)
 §5
 Pflanzen
 1
@@ -123,12 +125,16 @@ Absatz
 1
 Der Kanton unterstützt Marktentlastungsmassnahmen, soweit der Bund
 eine finanzielle Leistung erbringt und diese eine kantonale Leistung voraussetzt.
-2
-Er kann weitere Massnahmen und Projekte im Bereich der Absatzförderung unterstützen.
+1)
+
+Fassung gemäss Änderung vom 5. Juli 2007 (GS 29, 336); in Kraft am 1. Jan. 2008.
+
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 921.1
+2
+Er kann weitere Massnahmen und Projekte im Bereich der Absatzförderung unterstützen.
 §9
 Versicherbare und nicht versicherbare Kultur- und Elementarschäden
 1
@@ -138,12 +144,12 @@ zum Geschäftsbetrieb in der Schweiz zugelassenen Versicherungsunternehmen anges
 Der Kanton kann in Härtefällen für nicht versicherbare Kultur- und
 Elementarschäden Beiträge in der Höhe von maximal 50 000 Franken pro Ereignis innerhalb eines jährlichen Gesamtkostendachs von 500 000 Franken
 leisten.
+
 3. Abschnitt
 Soziale Begleitmassnahmen
 § 10
 Betriebshilfe
 Der Kanton gewährt Betriebshilfe gemäss Bundesrecht.
-
 4. Abschnitt
 Strukturverbesserungen
 § 11
@@ -203,7 +209,7 @@ BGS 721.11
 2)
 
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 921.1
 § 16
@@ -276,7 +282,7 @@ Kanton liegt, haben die Nachkommen der Eigentümerin bzw. des Eigentümers das V
 SR 221.213.2
 
 7
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 921.1
 § 23
@@ -362,7 +368,7 @@ BGS 222.1
 2)
 
 9
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 921.1
 § 30
@@ -446,7 +452,7 @@ GS 17, 343
 2)
 
 11
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 921.1
 § 35
