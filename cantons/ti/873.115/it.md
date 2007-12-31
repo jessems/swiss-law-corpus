@@ -3,11 +3,14 @@ jurisdiction: "TI"
 number: "873.115"
 title: "Direttive concernenti l’applicazione ed il computo delle rette differenziate nelle case per anziani sussidiate"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/104812/it"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/104829/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20079"
 format: "pdf"
 ---
+
+6.4.5.1.2: Direttive concernenti l'applicazione ed il computo delle rette diﬀerenziate nelle case per anziani
+sussidiate - 26 febbraio 2007
 
 6.4.5.1.2
 Direttive
@@ -41,11 +44,12 @@ spese di trasferta, per visite specialistiche o per altri motivi, sono da fattur
 lavori di sartoria: fr. 20.00 orari.
 amministrazione ospiti (pagamenti, tenuta della contabilità, ecc.): fr. 50.-- mensili.
 
+[1]
 2. CALCOLO DELLA RETTA
 2.1. Modalità del calcolo del reddito lordo determinante
 Il reddito lordo determinante per il calcolo della retta, si compone di tutte le entrate di cui l’anziano
 dispone, con l’aggiunta di una quota parte della sostanza, ﬁguranti sulla notiﬁca di tassazione di
-riferimento1)considerata per il calcolo. In particolare si considerano i seguenti elementi:
+riferimento considerata per il calcolo. In particolare si considerano i seguenti elementi:
 rendita AVS/AI;
 previdenza professionale;
 vitalizi;
@@ -60,19 +64,19 @@ del tasso d’interesse applicato nell’anno della tassazione considerata per i
 Banca dello Stato per i libretti di risparmio;
 - per sostanza immobiliare: reddito calcolato sulla base delle vigenti disposizioni fiscali;
 1/10 della sostanza al netto d’eventuali debiti (ﬁguranti sulla notiﬁca di tassazione) e considerata
-una quota esente pari a quella prevista dall’art. 3c cpv. 1 lettera c della Legge federale sulle
-prestazioni complementari all’Assicurazione per vecchiaia, superstiti e l’invalidità (LPC) del 19
-marzo 1965. Le deduzioni ﬁscali, ad eccezione dei debiti, non sono ammesse. Nel caso in cui
+una quota esente pari a quella prevista dall’art. 11 della LPC del 6 ottobre 2006, ossia fr. 25'000.-per le persone sole e fr. 40'000.-- per i coniugi; inoltre se l’immobile appartiene all’ospite e/o al
+coniuge e serve quale abitazione al coniuge, è presa in considerazione un’ulteriore quota esente di
+fr. 112'500.--. Le deduzioni ﬁscali, ad eccezione dei debiti, non sono ammesse. Nel caso in cui
 l’ospite ricevesse sostanza in eredità, la stessa deve essere considerata al netto delle imposte di
 successione pagate;
 - due terzi del reddito proveniente da un’attività lucrativa del coniuge, considerata una quota esente
 pari a quella prevista per i coniugi dall’art. 3c cpv. 1 lettera a della già citata LPC.
 Quando nella notiﬁca di tassazione risulta che la sostanza, totalmente o parzialmente, non è di
 proprietà dell’ospite, per il calcolo del reddito lordo occorre tenerne conto.
+
 2.2. Donazioni di sostanza
 Vengono tenuti in considerazione anche gli importi delle sostanze (e relativo reddito) oggetto di
 donazioni, o rinunce ereditarie, successive all’entrata in vigore della regolamentazione sulle rette
-
 diﬀerenziate (1. settembre 1981), tranne donazioni ad Enti di utilità pubblica operanti nel campo sociale
 cantonale. Parimenti, eventuali debiti contratti dal 1. settembre 1981 allo scopo di cedere sostanza non
 sono deducibili, in quanto equiparabili a donazioni; Il valore che la sostanza aveva al momento della
@@ -135,10 +139,10 @@ dallo Stato.
 CONTRIBUTI AGGIUNTIVI ALLE RETTE
 Ospiti beneficiari di prestazioni speciali
 In generale le prestazioni speciali (in particolare l’Assegno Grande Invalido) versate agli ospiti sono
+
 incassate interamente dalla casa per anziani, in aggiunta alla retta risultante dal calcolo sopra indicato,
 come previsto all’art. 6d della già citata Legge anziani. Gli importi relativi a queste prestazioni non
 devono essere fatturati all’ospite in caso di assenza dall’istituto, indipendentemente dal motivo
-
 dell’assenza. Per eventuali prestazioni particolari (ricorrenti o in capitale) versate agli ospiti da Casse
 malati o assicurazioni, la Sezione del sostegno ad enti e attività sociali decide se e in che misura dette
 prestazioni vengono incassate dalla casa per anziani.
@@ -207,10 +211,10 @@ g) Nel caso di donazioni o partecipazione a comunioni ereditarie e indivisioni, 
 documentazione atta a determinare esattamente la situazione ﬁnanziaria, quale ad es. notiﬁca di
 tassazione della comunione ereditaria o indivisione, progetto di tassazione emesso dall’Uﬃcio
 imposte di successione e donazione, estratti del registro fondiario, certiﬁcati ereditari, sommarione,
+
 ecc.
 Gli ospiti coniugati devono presentare l’intera documentazione anche del coniuge. Gli anziani che, già
 al momento dell’ammissione, percepiscono la Prestazione Complementare, devono presentare
-
 unicamente la relativa decisione e i documenti citati ai punti e) e f); sono invece dispensati dal
 presentare la restante documentazione. Qualora l’ospite (o il suo rappresentante legale), senza
 giustiﬁcati motivi, non presenta tutta la documentazione richiesta entro un termine di due mesi
@@ -271,7 +275,6 @@ dell’azione sociale e delle famiglie:
 M. Rossi
 
 Allegati: tabella di calcolo del canone di locazione degli appartamenti protetti.
-
 Tabella per il calcolo del canone di locazione a carico
 degli ospiti di appartamenti per anziani
 La presente tabella è allegata alle direttive concernenti l’applicazione e il computo delle rette diﬀerenziate
@@ -329,10 +332,6 @@ Fr. 1’070.–
 
 Pubblicato nel BU 2007, 74 e 96.
 
-Note:
-1)
-La notiﬁca di tassazione di riferimento per il calcolo della retta è quella corrispondente alla
-decisione di tassazione cresciuta in giudicato che presumibilmente è stata inoltrata a tutti i contribuenti (ad
-esempio nel 2007 la tassazione di riferimento è la notiﬁca di tassazione 2005 compilata nel 2006). Nel caso
-di decesso di un coniuge nell’anno della tassazione di riferimento, fa stato la notiﬁca di tassazione del
-coniuge superstite.
+[1]
+
+Numero modificato dalle Direttive 10.6.2008; in vigore dal 1.1.2008 - BU 2008, 299.
