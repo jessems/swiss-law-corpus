@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.16"
 title: "Verordnung über die Kantonsbeiträge für den Wald und den Schutz vor Naturereignissen"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/28900/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/28902/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6110"
 format: "pdf"
 ---
@@ -37,8 +37,8 @@ Schutz vor Naturereignissen fest.
 Subventionsgesetzgebung.
 Art. 2
 Berechnungsart der Beiträge
-1 Die Beiträge werden als Prozentsatz des Betrags der anrechenbaren
-Ausgaben festgelegt.
+1 Die Beiträge werden in Form von Pauschalen oder als Prozentsatz des
+Betrags der anrechenbaren Ausgaben festgesetzt.
 2 Die anrechenbaren Ausgaben werden grundsätzlich aufgrund von
 Pauschalbeträgen festgelegt. In Ermangelung von Pauschalbeträgen
 werden sie aufgrund tatsächlicher Ausgaben berechnet.
@@ -51,33 +51,29 @@ Wald und Schutz vor Naturereignissen, Kantonsbeiträge – V
 
 Art. 3
 Höchstbetrag der anrechenbaren Ausgaben
-1 Der Höchstbetrag der anrechenbaren Ausgaben wird für jedes Projekt
+1 Der Höchstbetrag der anrechenbaren Ausgaben wird für jedes Vorhaben
 von der für die Erteilung von Beiträgen zuständigen Behörde im Voraus
 bestimmt.
 2 Bei der Festlegung werden die rationellsten Arbeitsmethoden
 berücksichtigt.
 Art. 4
 Mindestbetrag der anrechenbaren Ausgaben
-1 Für Einzelprojekte beträgt der Mindestbetrag der anrechenbaren
-Ausgaben 20 000 Franken.
-2 Für Einzelabrechnungen im Rahmen von Globalprojekten beträgt der
+Für Einzelvorhaben beträgt der Mindestbetrag der anrechenbaren
+Ausgaben 10 000 Franken.
+2 Für Einzelabrechnungen im Rahmen von Vorhaben beträgt der
 Mindestbetrag der anrechenbaren Ausgaben 500 Franken.
+1
+
 Art. 5
 Rückerstattung im Fall einer Zweckänderung
 Erfährt das subventionierte Objekt innert zwanzig Jahren seit der
 Auszahlung der letzten Beitragsrate eine Zweckänderung, so kann die für
 die Erteilung von Beiträgen zuständige Behörde verlangen, dass der
 Beitrag ganz oder teilweise zurückerstattet wird.
-Förderung von Bewirtschaftungseinheiten
-(Art. 10 und 11 WSG)
-Beiträge für Werkhöfe (Anhang, Ziff. 1.2.5), Beiträge für
-Bewirtschaftungskosten für öffentliche Wälder aufgrund von Leistungen
-im Zusammenhang mit der Wohlfahrtsfunktion des Waldes (Anhang, Ziff.
-2.1.1) und Beiträge für die Erstellung und die Wiederinstandstellung
-forstlicher Infrastrukturanlagen (Anhang, Ziff. 2.1.3) werden nur den
-rationellen Bewirtschaftungseinheiten ausgerichtet.
 Art. 6
-
+Förderung von Betriebseinheiten (Art. 10 und 11 WSG)
+Beiträge für Werkhöfe (Anhang, Ziff. 2.4) werden nur rationellen
+Betriebseinheiten ausgerichtet.
 Subventionierte Massnahmen, kantonale Höchstsätze
 und Kriterien für die Berechnung der Beiträge
 1 Die Massnahmen, die subventioniert werden können, die kantonalen
@@ -89,17 +85,21 @@ Beiträgen zuständige Behörde auch nach den in den Artikeln 8 und 9
 festgelegten Berechnungskriterien.
 Art. 7
 
+Berechnungskriterium Finanzkraft der Gemeinden und anderer
+juristischer Personen (Art. 66 Abs. 2 Bst. c WSG)
+1 Die Abstufung des Beitragssatzes (Satz) wird aufgrund des im Anhang
+vorgesehenen kantonalen Höchstsatzes (Höchstsatz) festgelegt.
+Art. 8
+
 2
 
 Wald und Schutz vor Naturereignissen, Kantonsbeiträge – V
 
 921.16
 
-Berechnungskriterium Finanzkraft der Gemeinden und anderer
-juristischer Personen (Art. 66 Abs. 2 Bst. c WSG)
-1 Die Abstufung des Beitragssatzes (Satz) wird aufgrund des im Anhang
-vorgesehenen kantonalen Höchstsatzes (Höchstsatz) festgelegt.
-2 Die Finanzkraft der Gemeinden wird durch ihren Finanzkraftindex
+2
+
+Die Finanzkraft der Gemeinden wird durch ihren Finanzkraftindex
 bestimmt. Ist die Finanzkraft der Gemeinden das einzige Kriterium für die
 Festlegung des Beitrags, so muss der Satz wie folgt abgestuft werden:
 a) Finanzkraftindex ≤ 70:
@@ -126,8 +126,6 @@ Höchstsatzes entsprechen.
 5 Für andere juristische Personen muss der Satz der Hälfte des im Anhang
 vorgesehenen kantonalen Höchstsatzes entsprechen, wenn die Finanzkraft
 das einzige Kriterium für die Festlegung des Beitrags ist.
-Art. 8
-
 Berechnungskriterium Finanzkraft natürlicher Personen
 (Art. 66 Abs. 2 Bst. c WSG)
 1 Die Abstufung des Beitragssatzes (Satz) wird aufgrund des im Anhang
@@ -144,32 +142,38 @@ letzten Steuererklärung aufgeführten Vermögenswerte (Art. 53–59 des
 Gesetzes vom 6. Juni 2000 über die direkten Kantonssteuern).
 3 Natürliche Personen, deren Nettoeinkommen 130 000 Franken oder deren
 Vermögenswerte 1 Million Franken übersteigen, haben kein Anrecht auf
-Art. 9
-
-3
-
-Wald und Schutz vor Naturereignissen, Kantonsbeiträge – V
-
-921.16
-
 einen Beitrag, wenn die Finanzkraft das einzige Kriterium für die
 Festlegung des Beitrags ist.
 4 Ist die Finanzkraft das einzige Kriterium für die Festlegung des Beitrags,
 so muss der Satz wie folgt abgestuft werden:
 a) Nettoeinkommen ≤ 50 000 Fr.:
 100 % des Höchstsatzes
-b) 50 000 Fr. < Nettoeinkommen ≤ 70 000 Fr.:
+Art. 9
+
+3
+
+Wald und Schutz vor Naturereignissen, Kantonsbeiträge – V
+
+b)
+c)
+d)
+e)
+
+921.16
+
+50 000 Fr. < Nettoeinkommen ≤ 70 000 Fr.:
 80 % des Höchstsatzes
-c) 70 000 Fr. < Nettoeinkommen ≤ 90 000 Fr.:
+70 000 Fr. < Nettoeinkommen ≤ 90 000 Fr.:
 60 % des Höchstsatzes
-d) 90 000 Fr. < Nettoeinkommen ≤ 110 000 Fr.:
-40 % des Höchstsatzes
-e) 110 000 Fr. < Nettoeinkommen ≤ 130 000 Fr.: 20 % des Höchstsatzes
+90 000 Fr. < Nettoeinkommen ≤ 110 000 Fr.: 40 % des Höchstsatzes
+110 000 Fr. < Nettoeinkommen ≤ 130 000 Fr.: 20 % des Höchstsatzes
+
 Art. 10
 Technische Ausführungsweisungen
-Die Direktion der Institutionen und der Land- und Forstwirtschaft erlässt
-die nötigen technischen Weisungen für die Ausführung der
-Förderungsmassnahmen.
+Das Amt für Wald, Wild und Fischerei erlässt die nötigen technischen
+Weisungen zur Ausführung der Förderungsmassnahmen. Die Weisungen
+werden von der Direktion der Institutionen und der Land- und
+Forstwirtschaft genehmigt.
 Art. 11
 Änderungen
 Die Verordnung vom 3. Dezember 2002 über die Bekämpfung des
@@ -190,42 +194,65 @@ Diese Verordnung tritt am 1. April 2004 in Kraft.
 Wald und Schutz vor Naturereignissen, Kantonsbeiträge – V
 
 Anhang
-Subventionierte Massnahmen und Beitragssätze
+Subventionierte Massnahmen, Beitragsarten und -kriterien
 
-1 Von Bund und Kanton unterstützte Massnahmen
-(Art. 64 Abs. 1 WSG)
-1.1 Abgeltungen
-1.1.1 Waldbauliche Massnahmen in Schutzwäldern
-(Waldbau B/C)
+1
+
+Von Bund und Kanton unterstützte Massnahmen
+(Art. 64b–64e WSG)
+
+1.1 Schutz vor Naturereignissen (Art. 64b WSG)
+(Bundesprodukt «Schutzbauten»)
 Massnahmen
 
-Kriterien
+Arten/Kriterien
 
-Pflege von Wäldern
-mit Schutzfunktion
-oder mit besonderer
-Schutzfunktion
+Grundangebot
+Gefahrengrundlagen
+Einzelprojekte
 
-Hauptkriterium:
-– Restkosten zulasten
-des Empfängers
+Öffentliches Interesse
+Qualität von Projekt und
+Massnahmen (integrales
+Risikomanagement,
+technische, ökologische,
+regionale und soziale
+Aspekte)
 
-Kantonaler
-Satz
+Kantonaler Satz
+oder Pauschalbetrag
 
-4,5–9 %
+50–95 % der
+anrechenbaren
+Ausgaben
 
-Nebenkriterien:
-– Schutzfunktion des
-Waldes oder, in
-Sonderfällen,
-Gefahren bedingt
-durch das
-Vorhandensein des
-Waldes
-– Bedeutung des
-Interesses an den
+1.2 Schutzwald (Art. 64c WSG)
+1.2.1 Schutzwaldpflege
+Kantonaler Satz
+oder Pauschalbetrag
+
 Massnahmen
+
+Arten/Kriterien
+
+Jungwaldpflege
+
+Pauschalbetrag
+
+2000 Franken pro
+behandelte Hektare
+und
+Vierjahresperiode
+
+Verjüngungshiebe
+
+Pauschalbetrag gemäss
+anerkannten
+Nutzungskosten und
+Holzerlösen
+
+20–120 Franken pro
+m3 Holz
 
 5
 
@@ -233,61 +260,85 @@ Massnahmen
 
 Wald und Schutz vor Naturereignissen, Kantonsbeiträge – V
 
-1.1.2 Massnahmen zur Verhütung und Behebung von Waldschäden
+Andere Kosten
+(Begleitmassnahmen)
+
+Pauschalbetrag
+
+350 Franken pro
+Hektare beeinflusste
+Waldfläche und
+Vierjahresperiode
+
+Planung und Leitung
+der Arbeiten
+
+Pauschalbetrag
+
+700 Franken pro
+Hektare beeinflusste
+Waldfläche und
+Vierjahresperiode
+
+In Ausnahmefällen (punktuelle Eingriffe) besteht die Möglichkeit einer
+Abrechnung gemäss den tatsächlichen Kosten mit einer Entschädigung bis
+zu 80 % der Mehrkosten.
+1.2.2 Massnahmen zur Verhütung und Behebung von Schäden im
+Schutzwald und in der angrenzenden Pufferzone
+Kantonaler Satz
+oder Pauschalbetrag
+
 Massnahmen
 
-Kriterien
-
-Kantonaler
-Satz
+Arten/Kriterien
 
 Intensive phytosanitäre
 Überwachung
 
-Fixer Satz
+Pauschalbetrag
 
-13 %
+30 Franken pro
+Stunde
 
 Erwerb, Betrieb,
+Pauschalbetrag
 Überwachung und
 Unterhalt von Geräten
 und Einrichtungen zur
 Bekämpfung von
-schädlichen
-Organismen
-Räumen geschädigter
-Jungwaldbestände oder
-zerstörter
-Baumholzbestände
+schädlichen Organismen
 
-Fixer Satz
+200 Franken pro
+Gerät und
+Nutzungsjahr
 
-18 %
+Nutzung geschädigter
+Bäume (Pflanzenschutzmassnahmen)
 
-Entfernen von
-Wurzelstöcken von
-Bäumen aus
-Sicherheitsgründen
-Freilegung von
-Waldwegen
-Nutzung der
-geschädigten Bäume,
-wenn das Holz dauernd
-am Schlagort liegen
-bleibt
+Pauschalbetrag gemäss
+Bringungsmittel
 
-Fixer Satz
+30–80 Franken pro
+m3 Holz
 
-27 %
+Räumung von
+sturmgeschädigtem
+Baumholz
 
-Nutzung der
-geschädigten Bäume,
-wenn das Holz gerückt
-wird
+Pauschalbetrag gemäss
+5000–21 400 Franken
+Holzvolumen pro Hektare, pro behandelte
+Hangneigung und
+Hektare
+Bringungsmittel
 
-Defizit
+1.2.3 Infrastrukturanlagen für Schutzwälder
+Massnahmen
 
-4–18 %
+Arten/Kriterien
+
+Kantonaler Satz
+oder Pauschalbetrag
 
 6
 
@@ -295,164 +346,261 @@ Defizit
 
 Wald und Schutz vor Naturereignissen, Kantonsbeiträge – V
 
-1.1.3 Schutzmassnahmen gegen Naturereignisse
-Massnahmen
+Instandstellung,
+Verbesserung oder
+ausnahmsweise
+Neuerstellung von
+Waldwegen
 
-Kriterien
+Fixer Satz
 
-Schutzbauten und
-Schutzmassnahmen
-Aufforstung
-
-Öffentliches Interesse,
-Schadens- und
-Risikopotential
-
-Kantonaler
-Satz
-
-4,5–27 %
+Errichtung,
+Verbesserung oder
+Instandstellung von
+Werkhöfen
 
 Bedeutung des Projekts
-für die verschiedenen
-Funktionen der
-betroffenen Wälder des
-Perimeters
-Finanzkraft des
-Empfängers
-1.1.4 Gefahrenkarten, Messstationen, Warndienst
+20–60 % der
+für die vom Perimeter
+anrechenbaren
+betroffenen Schutzwälder Ausgaben
+
+60 % der
+anrechenbaren
+Ausgaben
+
+1.3 Biologische Vielfalt des Waldes (Art. 64d WSG)
+1.3.1 Waldreservate
+Kantonaler Satz
+oder Pauschalbetrag
+
 Massnahmen
 
-Kriterien
+Arten/Kriterien
 
-Gefahrenkarten
-Mess- und
-Überwachungsstationen
-Warndienst
+Schaffung von
+Naturwaldreservaten
 
-Öffentliches Interesse,
-Schadens- und
-Risikopotential
-Finanzkraft des
-Empfängers
+Pauschalbetrag gemäss
+30–100 Franken pro
+geografischer Region,
+Hektare und
+Fruchtbarkeit,
+Vertragsjahr
+Nutzungsbedingungen
+und Grösse des Reservats
 
-Kantonaler
-Satz
+Schaffung von
+Sonderwaldreservaten
 
-4,5–27 %
+Pauschalbetrag
+
+20 Franken pro
+Hektare und
+Vertragsjahr
+
+1.3.2 Altholzinseln
+Massnahmen
+
+Arten/Kriterien
+
+Ausscheidung von
+Altholzinseln
+
+Pauschalbetrag gemäss
+geografischer Region,
+Fruchtbarkeit,
+Nutzungsbedingungen
+und Vertragsdauer
+
+Kantonaler Satz
+oder Pauschalbetrag
+
+20–100 Franken pro
+Hektare und
+Vertragsjahr
+
+1.3.3 Waldbehandlung zur Erhaltung der biologischen Vielfalt
+Massnahmen
+
+Arten/Kriterien
+
+Kantonaler Satz
+oder Pauschalbetrag
 
 7
 
-921.16
-
 Wald und Schutz vor Naturereignissen, Kantonsbeiträge – V
 
-1.2 Finanzhilfen
-1.2.1 Jungwaldpflege (Waldbau A)
+921.16
+
+Schaffung von stufigen
+Waldrändern
+(Ersteingriff)
+
+Pauschalbetrag
+
+7000 Franken pro
+behandelte Hektare
+
+Pflege von stufigen
+Waldrändern
+
+Pauschalbetrag
+
+4000 Franken pro
+behandelte Hektare
+
+Pflanzung seltener
+Baumarten, ohne
+Eichen
+
+Pauschalbetrag
+
+10 000 Franken pro
+bepflanzte Hektare
+
+Begründung von
+Eichenwald
+
+Pauschalbetrag
+
+16 000 Franken pro
+bepflanzte Hektare
+
+Pflege von Pflanzungen Pauschalbetrag
+seltener Arten und von
+Eichen
+
+2000 Franken pro
+behandelte Hektare
+
+Generelle Artenschutzmassnahmen im Wald
+
+8000 Franken pro
+behandelte Hektare
+
+Pauschalbetrag
+
+1.4 Waldwirtschaft (Art. 64e WSG)
+(Bundesprodukt «Waldwirtschaft»)
+Kantonaler Satz
+oder Pauschalbetrag
+
 Massnahmen
 
-Kriterien
+Arten/Kriterien
 
-Kantonaler
-Satz
+Schaffung optimaler
+Betriebseinheiten
+
+Fixer Pauschalbetrag und 40 000 Franken pro
+Pauschalbetrag gemäss
+Einheit und 1.20
+genutzter Holzmenge
+Franken pro m3
+genutztes Holz
+während 4 Jahren
+
+Gründung von
+Holzlogistikunternehmen
+
+Fixer Pauschalbetrag und 40 000 Franken pro
+Pauschalbetrag gemäss
+Unternehmen und
+genutzter Holzmenge
+1.20 Franken pro m3
+genutztes Holz
+während 4 Jahren
 
 Jungwaldpflege
-Massnahmen zugunsten
-der Waldverjüngung
-Massnahmen zur
-Wiederherstellung der
-Wälder
 
-Fixer Satz
+Pauschalbetrag
 
-18 %
+2
 
-1.2.2 Waldpflege zur Bewahrung der biologischen Vielfalt (Waldbau A)
-Massnahmen
+1280 Franken pro
+behandelte Hektare
+und
+Vierjahresperiode
 
-Kriterien
-
-Kantonaler
-Satz
-
-Pflege und Schaffung
-von stufigem Waldrand
-Schaffung und
-Unterhalt von Alt- und
-Totholzinseln
-Förderung seltener
-Baumarten
-Freihalten von Wiesen
-
-Fixer Satz
-
-18 %
-
-Pflege von Mittel- und
-Niederwäldern
-Kulturen mit
-besonderen
-Aufwendungen
-
-Fixer Satz
-
-4,5 %
-
-Defizitäre Holznutzung
-und Holzbringung aus
-Gründen des Schutzes
-der biologischen
-Vielfalt
-
-Defizit
-
-4–18 %
-
+Nur vom Kanton unterstützte Massnahmen (Art. 64 WSG)
 8
 
 921.16
 
 Wald und Schutz vor Naturereignissen, Kantonsbeiträge – V
 
-1.2.3 Waldreservate
+2.1 Verjüngung und Jungwaldpflege (Art. 64 Bst. a WSG)
+Kantonaler Satz
+oder Pauschalbetrag
+
 Massnahmen
 
-Kriterien
+Arten/Kriterien
 
-Kantonaler
-Satz
+Defizitäre Holzernte
+zur Bestandesverjüngung
 
-Entschädigung der
-Eigentümer
-Waldbauliche Eingriffe
+Pauschalbetrag gemäss
+Bestandes- und
+Geländebesonderheiten
+sowie Bringungsmittel
 
-Fixer Satz
+5–60 Franken pro m3
+Holz
 
-27 %
+Jungwaldpflege
 
-1.2.4 Erschliessungsanlagen
+Pauschalbetrag gemäss
+Waldfunktion und
+Baumartenmischung
+
+1280–2000 Franken
+pro behandelte
+Hektare und
+Vierjahresperiode
+
+2.2 Massnahmen im Zusammenhang mit der Erholungsfunktion des
+Waldes (Art. 64 Bst. b WSG)
 Massnahmen
 
-Kriterien
+Arten/Kriterien
 
-Neubau
-Instandsetzung
-bestehender Wege
+Kantonaler Satz
+oder Pauschalbetrag
 
-Bedeutung des Projekts
-für die verschiedenen
-Funktionen der
-betroffenen Wälder des
-Perimeters
-Nutzen des Projekts für
-nicht forstwirtschaftliche Zwecke
-Finanzkraft des
-Empfängers
+Zusätzliche Kosten für Pauschalbetrag gemäss
+die Begründung, Pflege Bedeutung der
+oder Verjüngung von
+Erholungsfunktion
+Beständen, für die
+defizitäre Holzernte aus
+Sicherheitsgründen, für
+den Unterhalt von
+Waldwegen
 
-Kantonaler
-Satz
+100–500 Franken pro
+Hektare und Jahr
 
-9–22,5 %
+Erstellung und
+Unterhalt von
+Waldlehrpfaden
+
+9–45 % der
+anrechenbaren
+Ausgaben
+
+Art des Projekts
+
+2.3 Massnahmen zur Gewährleistung der Qualität von Grundwasser
+und Trinkwasserquellen im Wald (Art. 64 Bst. c WSG)
+Massnahmen
+
+Arten/Kriterien
+
+Kantonaler Satz
+oder Pauschalbetrag
 
 9
 
@@ -460,114 +608,157 @@ Satz
 
 Wald und Schutz vor Naturereignissen, Kantonsbeiträge – V
 
-1.2.5 Verbesserung der Bewirtschaftungsbedingungen
-Kantonaler
-Satz
+Zusätzliche Kosten für Pauschalbetrag gemäss
+die Begründung, Pflege Bedeutung der
+oder Verjüngung von
+Schutzfunktion
+Beständen
+(Verschieben von
+Rundholzlagern,
+Verzicht auf gewisse
+Behandlungen oder
+eine mechanisierte
+Holzernte, Auflagen
+wie Baumartenmischung und
+Erhöhung der
+Bestandesvielfalt)
+
+20–150 Franken pro
+Hektare und Jahr
+
+2.4 Erstellung und regelmässige Instandstellung forstlicher
+Infrastrukturanlagen ausserhalb von Schutzwäldern (Art. 64 Bst.
+d WSG)
+Kantonaler Satz
+oder Pauschalbetrag
 
 Massnahmen
 
-Kriterien
+Arten/Kriterien
 
-Werkhöfe
+Instandstellung,
+Verbesserung oder
+Neuerstellung von
+Waldwegen
 
-Bedeutung des Projekts
-für die verschiedenen
-Funktionen der
-betroffenen Wälder des
-Perimeters
-Finanzkraft des
-Empfängers
+Art des Projekts,
+Finanzkraft
 
-9–22,5 %
+13,5–45 % der
+anrechenbaren
+Ausgaben
 
-Schaffung von
-Bewirtschaftungseinheiten (zum Beispiel
-Verband oder Bewirtschaftungsgenossenschaft)
+Erstellung von
+Lagerplätzen
 
-Grad der
-Zusammenarbeit
+Art des Projekts,
+Finanzkraft
 
-9–27 %
+13,5–45 % der
+anrechenbaren
+Ausgaben
 
-Andere Verbesserungen (zum Beispiel
-Kooperationen)
+Errichtung,
+Verbesserung oder
+Instandstellung von
+Werkhöfen
 
-Auswirkung der
-Rationalisierung auf die
-Waldbewirtschaftung
+Art des Projekts,
+Finanzkraft
 
-9–27 %
+13,5–45 % der
+anrechenbaren
+Ausgaben
+
+2.5 Massnahmen zur Verbesserung der
+Bewirtschaftungsbedingungen (Art. 64 Bst. e WSG)
+Massnahmen
+
+Arten/Kriterien
+
+Kantonaler Satz
+oder Pauschalbetrag
 
 10
 
-921.16
-
 Wald und Schutz vor Naturereignissen, Kantonsbeiträge – V
 
-2
-
-Nur vom Kanton unterstützte Massnahmen (Art. 64 Abs. 2 WSG)
-
-2.1 Finanzhilfen
-2.1.1 Bewirtschaftungskosten für öffentliche Wälder aufgrund von
-Leistungen im Zusammenhang mit der Wohlfahrtsfunktion des
-Waldes
-Kantonaler
-Satz
-
-Massnahmen
-
-Kriterien
-
-Zusätzliche Kosten für
-die Schaffung oder
-Verjüngung von
-Beständen mit
-Erholungs- oder
-Schutzfunktion für
-Grund- und
-Trinkwasser
-
-Finanzkraft des
-Empfängers
-
-9–45 %
-
-Defizitäre Holzernte
-aus Sicherheitsgründen
-in der Umgebung von
-öffentlichen
-Erholungseinrichtungen
-
-Defizit und Finanzkraft
-des Empfängers
-
-9–45 %
-
+Güterzusammenlegung
+Freiwillige Umlegung
+von Waldparzellen
 Schaffung von
-Waldlehrpfaden
+Betriebseinheiten (z.B.
+Verband oder Bewirtschaftungsgenossenschaft) oder andere
+Eigentumsverbesserungen
 
-Finanzkraft des
-Empfängers und Art des
-Projekts
+Art des Projekts
 
-9–45 %
+921.16
+13,5–45 % der
+anrechenbaren
+Ausgaben
 
-2.1.2 Förderung der Nutzung einheimischen Holzes als Rohstoff und
-Energiequelle
+2.6 Verhütung und Behebung von Schäden im Nichtschutzwald sowie
+Planung und Verwirklichung der Massnahmen gemäss Artikel 38
+WSG (Art. 64 Bst. f WSG)
+Kantonaler Satz
+oder Pauschalbetrag
+
 Massnahmen
 
-Kriterien
+Arten/Kriterien
 
-Kantonaler
-Satz
+Intensive phytosanitäre
+Überwachung
 
-Studien und
-Förderungsaktionen
+Pauschalbetrag
 
-Fixer Satz
+15 Franken pro
+Stunde
 
-45 %
+Erwerb, Betrieb,
+Pauschalbetrag
+Überwachung und
+Unterhalt von Geräten
+und Einrichtungen zur
+Bekämpfung von
+schädlichen Organismen
+
+100 Franken pro
+Gerät und
+Nutzungsjahr
+
+Nutzung geschädigter
+Bäume, wenn das Holz
+dauernd am Schlagort
+liegen bleibt
+
+Pauschalbetrag
+
+20 Franken pro m3
+Holz
+
+Nutzung geschädigter
+Bäume, wenn das Holz
+gerückt wird
+
+Pauschalbetrag
+
+10 Franken pro m3
+Holz
+
+Räumung von
+sturmgeschädigtem
+Baumholz
+
+Pauschalbetrag gemäss
+Holzvolumen pro
+Hektare, Hangneigung
+und Bringungsschwierigkeiten
+
+2500–5600 Franken
+pro behandelte
+Hektare
 
 11
 
@@ -575,61 +766,90 @@ Fixer Satz
 
 Wald und Schutz vor Naturereignissen, Kantonsbeiträge – V
 
-2.1.3 Erstellung und regelmässige Wiederinstandstellung forstlicher
-Infrastrukturanlagen – Signalisation von Waldstrassen
+Planung und Umsetzung Art des Projekts
+von Schutzmassnahmen
+gegen Naturgefahren
+(gemäss Art. 38 WSG)
+
+13,5–45 % der
+anrechenbaren
+Ausgaben
+
+2.7 Förderung der vermehrten Verwendung von einheimischem Holz
+als Rohstoff und als Energiequelle (Art. 64 Bst. g WSG)
 Massnahmen
 
-Kriterien
+Arten/Kriterien
 
-Erstellung forstlicher
-Infrastrukturanlagen
-Regelmässige
-Wiederinstandstellung
+Studien und
+Förderungsaktionen
+
+Art des Projekts
+
+Kantonaler Satz
+oder Pauschalbetrag
+
+9–45 % der
+anrechenbaren
+Ausgaben
+
+2.8 Beratung der Waldeigentümerinnen und Waldeigentümer (Art.
+64 Bst. h WSG)
+Massnahmen
+
+Arten/Kriterien
+
+Beratungskampagnen
+
+Art des Projekts
+
+Kantonaler Satz
+oder Pauschalbetrag
+
+9–45 % der
+anrechenbaren
+Ausgaben
+
+2.9 Signalisation von Waldstrassen (Art. 64 Bst. i WSG)
+Kantonaler Satz
+oder Pauschalbetrag
+
+Massnahmen
+
+Arten/Kriterien
+
+Ausarbeitung eines
+Projekts für einen
+Perimeter
+
+Pauschalbetrag
+
+500 Franken pro
+Projekt
+
 Signalisation von
-Fahrverboten, die
-nicht in
-Zusammenhang mit
-einem Projekt stehen,
-und Errichtung von
+Fahrverboten
+
+Pauschalbetrag
+
+250 Franken pro
+Schild und 50
+Franken pro
+Zusatztafel
+
+Errichtung von
 Abschrankungen
-Parkplatz am
-Waldrand
+(sofern unerlässlich)
 
-Bedeutung des Projekts
-für die verschiedenen
-Funktionen der
-betroffenen Wälder des
-Perimeters
-Nutzen des Projekts für
-nicht forstwirtschaftliche
-Zwecke
-Einhaltung von zu einem
-früheren Zeitpunkt
-eingegangenen
-Bedingungen oder
-Verpflichtungen
-Finanzkraft des
-Empfängers
+Pauschalbetrag
 
-Kantonaler
-Satz
-
-13,5–45 %
-
-2.1.4 Umlegung von Waldparzellen
-Massnahmen
-
-Kriterien
-
-Kantonaler
-Satz
-
-Güterzusammenlegung
-Freiwillige Umlegung
-von Waldparzellen
-
-Fixer Satz
-
-45 %
+1000 Franken pro
+Abschrankung
 
 12
+
+Wald und Schutz vor Naturereignissen, Kantonsbeiträge – V
+
+921.16
+
+13
