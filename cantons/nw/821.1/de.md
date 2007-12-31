@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "821.1"
 title: "Einführungsgesetz zum Bundesgesetz über die Landwirtschaft"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/63908/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/63911/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12212"
 format: "pdf"
 ---
@@ -59,9 +59,9 @@ Betrieben mit ökologischem Leistungsnachweis hergestellt werden;
 
 zur Erhaltung und Festigung eigenständiger Familienbetriebe;
 
-3.
+3. 22
 
-für eine zukunftsgerichtete Berufsbildung und Beratung;
+für eine zukunftsgerichtete Weiterbildung und Beratung;
 
 4.
 
@@ -77,17 +77,24 @@ Art. 3
 Bewirtschaftungsmethoden
 
 1 Der Kanton fördert besonders umwelt- und standortgerechte Bewirtschaftungsmethoden sowie tierfreundliche
-Produktionsformen, wie beispielsweise die Umstellung auf biologischen Landbau.
+Produktionsformen. 22
 2 Der Kanton unterstützt Massnahmen zur Förderung der Vernetzung und der Qualität von ökologischen
 Ausgleichsflächen in der Landwirtschaft.
 3 Der Regierungsrat regelt die Voraussetzungen und die Höhe der Beiträge.
+
+Art. 3a
+
+Hochstammbäume 22
+
+1 Der Kanton richtet zur Förderung der Ökologie und der Wertschöpfung sowie zur Erhaltung des typischen
+Landschaftsbildes für Neu- oder Ersatzpflanzungen von Hochstammbäumen Beiträge aus.
+2 Der Regierungsrat regelt die Voraussetzungen und die Höhe der Beiträge.
 
 Art. 4
 
 Tierzucht
 
-1 Der Kanton unterstützt die in der Bundesgesetzgebung vorgesehenen Massnahmen zur Förderung der Tierzucht,
-soweit der Bund eine kantonale Leistung voraussetzt.
+1 ... 25
 2 Der Kanton kann Ausstellungen von Nutztieren und weitere Massnahmen unterstützen. Er schliesst mit den
 Leistungserbringern Verträge ab.
 
@@ -98,7 +105,6 @@ Pflanzenschutz
 1 Der Kanton trifft Massnahmen zur Überwachung und Bekämpfung regional bedeutsamer Pflanzenkrankheiten und schädlinge.
 2 Der Pflanzenschutzdienst wird vom zuständigen Amt wahrgenommen; es vollzieht und überwacht die vom Bund oder
 dem Kanton angeordneten Massnahmen.
-
 3 Der Regierungsrat regelt die Voraussetzungen sowie die Höhe der Abfindungen.
 
 Art. 6
@@ -185,26 +191,16 @@ Betriebshilfe
 Der Kanton gewährt Betriebshilfe in Form von zinslosen Darlehen gemäss den bundesrechtlichen Bestimmungen.
 Art. 13
 
-Umschulung
-1. Grundsatz
+Betriebsumstellungen, Betriebsaufgaben 22
 
-1 Der Kanton leistet an Umschulungen von Betriebsleiterinnen und Betriebsleitern sowie von Bäuerinnen und Bauern
+1 Der Kanton leistet zur Verhinderung sozialer Härtefälle an die Erarbeitung von Entscheidungsgrundlagen für
+Betriebsumstellungen oder Betriebsaufgaben Beiträge von höchstens 50 Prozent der anrechenbaren Kosten.
+2 Der Regierungsrat regelt die anrechenbaren Kosten und den Höchstbeitrag pro Betrieb.
 
-Beiträge zur Ausgleichung von Einkommenseinbussen sowie an die Nebenkosten der Umschulung, sofern die
-Umschulung nicht krankheits- oder unfallbedingt ist.
-2 Die geleisteten Beiträge sind zurückzuerstatten, wenn der Betrieb nicht innerhalb einer im Einzelfall festgelegten Frist
-aufgegeben wird.
-3 Diese Beiträge werden ausbezahlt, wenn die Leistungen gemäss dem Stipendiengesetz 3 sowie dem
-
-Arbeitslosenversicherungsgesetz 4 zur Finanzierung nicht ausreichen.
 Art. 14
-
-2. Taggelder
-
-1 Zum Ausgleich von Einkommenseinbussen werden Taggelder ausbezahlt.
-2 Der Regierungsrat regelt die Berechnung der Taggelder und legt deren Höchstbetrag fest.
-
 IV.
+
+... 22
 
 STRUKTURVERBESSERUNGEN
 
@@ -212,8 +208,12 @@ Art. 15
 
 Grundsatz
 
-Der Kanton fördert Massnahmen zur Strukturverbesserung im Sinne des Bundesrechts, soweit der Bund eine finanzielle
-Leistung erbringt und hierfür eine kantonale Leistung voraussetzt.
+1 Der Kanton fördert Massnahmen zur Strukturverbesserung im Sinne des Bundesrechts, soweit der Bund eine
+finanzielle Leistung erbringt und hierfür eine kantonale Leistung voraussetzt.
+2 Einzelbetriebliche Massnahmen werden vom Kanton unterstützt, wenn der Betrieb zur Bewirtschaftung ein
+angemessenes Arbeitsaufkommen nach den Vorgaben des Bundesrechts erfordert; bei Betrieben der Milchwirtschaft
+sowie für die Starthilfe muss das Arbeitsaufkommen jedoch mindestens 1,5 Standardarbeitskräfte betragen. 22
+
 Art. 16
 
 Kantonale Leistung
@@ -251,39 +251,122 @@ Gemeinschaftliche Massnahmen
 
 1 Der Kanton unterstützt Güterzusammenlegungen beziehungsweise Güterbereinigungen zur Bildung wirtschaftlich
 tragfähiger Betriebe.
-2 Für Bodenverbesserungen gemäss Art. 703 ZGB bleiben die Bestimmungen des Gesetzes vom 30. April 1911
-
+2 Der Kanton kann Beiträge an Vorabklärungen für Landumlegungen oder Pachtlandarrondierungen ausrichten. 22
+3 Für Bodenverbesserungen gemäss Art. 703 ZGB bleiben die Bestimmungen des Gesetzes vom 30. April 1911
 betreffend die Einführung des Schweizerischen Zivilgesetzbuches (Einführungsgesetz zum Zivilgesetzbuch) 5
-vorbehalten.
-3 Der Regierungsrat regelt das Verfahren für angeordnete und vertragliche Landumlegungen.
-
-V.
-
-BERUFSBILDUNG
+vorbehalten. 22
+4 Der Regierungsrat regelt das Verfahren für angeordnete und vertragliche Landumlegungen. 22
 
 Art. 19
+V.
 
-Grundsatz
+... 22
 
-1 Der Kanton sorgt für die landwirtschaftliche Berufsbildung, welche die Grundausbildung und die Weiterbildung
-beinhaltet.
-2 Der Kanton übernimmt grundsätzlich die Vorgaben des Bundes betreffend die formelle und inhaltliche Gestaltung der
-landwirtschaftlichen Berufsbildung und des Prüfungswesens.
-3 Im Rahmen der strukturierten Weiterbildung wird ein möglichst vielfältiges Spektrum von Weiterbildungslehrgängen
-und -kursen angeboten, die auf einer landwirtschaftlichen oder nichtlandwirtschaftlichen Grundausbildung aufbauen.
+WOHNBAUSANIERUNG 22
 
 Art. 20
 
-Organisation
+Grundsatz 22
 
-1 Der Kanton kann eigene Schulen führen und Ausbildungen anbieten sowie mit andern Trägern der Berufsbildung
-zusammenarbeiten.
-2 Der Regierungsrat regelt in der Verordnung die Organisation und die Zuständigkeiten im Rahmen der
+1 Der Kanton unterstützt die Sanierung oder Erstellung von Betriebsleiterwohnungen auf Landwirtschaftsbetrieben in
+der Berg- und Hügelzone mit Beiträgen im Rahmen der bewilligten Kredite.
+2 Beiträge werden ausgerichtet, wenn auf dem Betrieb ein Arbeitsbedarf für mindestens eine Standardarbeitskraft
+besteht.
 
-Bundesgesetzgebung. Im Übrigen sind die kantonalen Bestimmungen über die Berufsbildung 6 massgebend.
+3 Massgebend für die Zuweisung zur Berg- und Hügelzone ist der Standort des Wohnhauses.
+4 Pächterinnen und Pächter können Beiträge erhalten, wenn ein selbstständiges und dauerndes Baurecht auf die
+Dauer von mindestens 30 Jahren errichtet wird und ein landwirtschaftlicher Pachtvertrag für den übrigen Betrieb mit
+gleicher Dauer abgeschlossen wird.
+
+Art. 20a
+
+Beitragsberechtigte Objekte 22
+
+1 Beitragsberechtigt ist jene Wohneinheit, welche von der Betriebsleitung bewohnt wird.
+2 Bei Häusern mit mehreren Wohneinheiten werden die Kosten für die gemeinsamen Einrichtungen anteilsmässig
+berücksichtigt.
+3 Es können Beiträge ausgerichtet werden für Sanierungen, Umbauten und Neubauten.
+4 Keine Beiträge werden entrichtet, wenn:
+
+1.
+
+die Baukosten für die Betriebsleiterwohnung weniger als 50'000 Franken betragen;
+
+2.
+
+die Baukosten über denjenigen von vergleichbaren Objekten liegen.
+
+Art. 20b
+
+Beitragsbemessung 22
+
+1 Der pauschale Beitrag bei Neubauten beträgt:
+
+1.
+
+Fr. 100'000.– in der Hügelzone und in den Bergzonen I und II;
+
+2.
+
+Fr. 120'000.– in den Bergzonen III und IV.
+2 Bei Umbauten und Sanierungen ist ein Abzug im Verhältnis zu den Kosten eines Neubaus vorzunehmen.
+3 Die Pauschale beträgt höchstens 50 Prozent der beitragsberechtigten Kosten.
+4 Die Beiträge, die in den letzten 20 Jahren an die Wohneinheit geleistet wurden, sind anteilsmässig anzurechnen.
+5 Eine Kombination der Beiträge mit Investitionskrediten gemäss dem Landwirtschaftsgesetz 2 ist möglich.
+
+Art. 20c
+
+Ergänzende Bestimmungen 22
+
+Ergänzend sind folgende Bestimmungen sinngemäss anwendbar:
+1.
+
+persönliche Voraussetzungen: Art. 89 LwG 2 , Art. 7 und 8 der Verordnung über die Strukturverbesserungen in der
+Landwirtschaft (Strukturverbesserungsverordnung, SVV) 21 ;
+
+2.
+
+Baubeginn: Art. 31 Abs. 1 und 2 SVV;
+
+3.
+
+Unterhalt: Art. 103 Abs. 2 LwG;
+
+4.
+
+Zweckentfremdung: Art. 102 LwG;
+
+5.
+
+Handänderung mit Gewinn: Art. 91 LwG;
+
+6.
+
+Grundbuchanmerkung: Art. 104 LwG;
+
+7.
+
+Nachträgliche Projektänderung: Art. 32 Abs. 2 SVV.
+
+Art. 20d
+
+Meldepflicht bei Handänderungen 22
+
+Handänderungen an der Wohneinheit, die innerhalb von 20 Jahren nach der Auszahlung der Beiträge erfolgen, sind vom
+Grundbuchamt der Direktion zu melden.
+Art. 20e
+
+Gesetzliches Grundpfandrecht 22
+
+Der Kanton hat für seine Rückerstattungsansprüche ein gesetzliches, allen eingetragenen Belastungen vorgehendes
+Grundpfandrecht ohne Eintragung im Grundbuch.
+VI.
+
+WEITERBILDUNG UND BERATUNG 22
+
 Art. 21
 
-Beratung
+Weiterbildung, Beratung 22
 
 1 Der Kanton führt einen Beratungsdienst.
 2 Dieser sorgt für die Beratung, die allgemeine Weiterbildung in landwirtschaftlichen Fragen und die Information:
@@ -297,9 +380,9 @@ der Land- und Alpwirtschaft und der bäuerlichen Hauswirtschaft;
 
 zur Umsetzung der Massnahmen des Bundes und des Kantons.
 
-VI.
+VII.
 
-FINANZIELLE BESTIMMUNGEN
+FINANZIELLE BESTIMMUNGEN 22
 
 Art. 22
 
@@ -308,24 +391,31 @@ Bereitstellung der finanziellen Mittel
 1 Der Landrat beschliesst über die Kredite, die für die einzelnen Massnahmen nach diesem Gesetz zur Verfügung
 gestellt werden; er ist dabei nicht an die verfassungsmässigen Finanzkompetenzen gebunden.
 2 Der Landrat kann für die wichtigsten Aufgabenbereiche gestützt auf einen Bericht des Regierungsrates
-Rahmenkredite beschliessen. Diese sind in der Regel für eine Periode von drei Jahren festzulegen.
+
+Rahmenkredite beschliessen. Diese sind in der Regel für eine Periode von vier Jahren festzulegen. 22
+Art. 22a
+
+Gebühren 23
+
+1 Für Verfügungen betreffend die Gewährung von Investitionskrediten und Betriebshilfedarlehen sowie für die
+Durchführung der Direktzahlungen werden Gebühren erhoben.
+2 Die Gebühren werden nach der Gebührengesetzgebung 24 festgesetzt.
 
 Art. 23
 
 Rückerstattung
 
-Wer durch unwahre oder unvollständige Angaben oder auf andere Weise die unrechtmässige Ausrichtung
-von öffentlichen Mitteln erwirkt hat oder wer verfügte Auflagen missachtet, muss den entsprechenden Betrag
-zurückerstatten.
+Wer durch unwahre oder unvollständige Angaben oder auf andere Weise die unrechtmässige Ausrichtung von
+öffentlichen Mitteln erwirkt hat oder wer verfügte Auflagen missachtet, muss den entsprechenden Betrag zurückerstatten.
 Art. 24
 
 Einsichts- und Zutrittsrecht
 
 Wer Leistungen nach diesem Gesetz beansprucht oder erhalten hat, hat den zuständigen Instanzen alle erforderlichen
-Unterlagen offenzulegen und Kontrollen auf dem Betrieb und im Feld zuzulassen.
-VII.
+Unterlagen offen zu legen und Kontrollen auf dem Betrieb und im Feld zuzulassen.
+VIII.
 
-ORGANISATION
+ORGANISATION 22
 
 Art. 25
 
@@ -334,10 +424,10 @@ Regierungsrat
 Der Regierungsrat übt die Oberaufsicht über den Vollzug aus und erfüllt die ihm übertragenen Aufgaben.
 Art. 26
 
-Direktion
+Direktion 22
 
-1 Die zuständige Direktion übt die unmittelbare Aufsicht über den Vollzug der Landwirtschaftsgesetzgebung aus und
-vertritt den Kanton in den interkantonalen landwirtschaftlichen Institutionen.
+1 Die Direktion übt die unmittelbare Aufsicht über den Vollzug der Landwirtschaftsgesetzgebung aus und vertritt den
+Kanton in den interkantonalen landwirtschaftlichen Institutionen.
 2 Sie ist zuständig für:
 
 1.
@@ -351,6 +441,10 @@ Zweckentfremdungs- und Zerstückelungsverbot sowie für den Widerruf oder die R�
 Investitionshilfen;
 
 3.
+
+die Gewährung der Beiträge für die Wohnbausanierung;
+
+4.
 
 die weiteren ihr übertragenen Aufgaben.
 
@@ -375,9 +469,9 @@ Mitwirkung Dritter
 ihnen Vollzugsaufgaben übertragen.
 2 Zu diesem Zweck kann er Vereinbarungen treffen und die damit verbundenen Ausgaben beschliessen.
 
-VIII.
+IX.
 
-VOLLZUG, RECHTSSCHUTZ UND STRAFBESTIMMUNG
+VOLLZUG, RECHTSSCHUTZ UND STRAFBESTIMMUNG 22
 
 Art. 30
 
@@ -403,9 +497,9 @@ Strafbestimmung
 
 Widerhandlungen gegen Vorschriften dieses Gesetzes sowie darauf gestützte Erlasse und Verfügungen werden mit
 Busse 20 bestraft; vorbehalten bleiben die Strafbestimmungen der Bundesgesetzgebung.
-IX.
+X.
 
-ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
+ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN 22
 
 Art. 33
 
@@ -435,8 +529,9 @@ Art. 37
 
 Befristung kantonaler Massnahmen
 
-1 Die kantonalen Massnahmen gemäss Art. 3 Abs. 1, Art. 4 Abs. 2, Art. 6, 7, 10 Abs. 2 und 3, Art. 11 Abs. 2 und 3, Art.
-13 und 14 sind auf sechs Jahre ab Inkrafttreten des Gesetzes befristet.
+1 Die kantonalen Massnahmen gemäss Art. 3 Abs. 1, Art. 3a, Art. 4 Abs. 2, Art. 6, 7, 10 Abs. 2 und 3, Art. 11 Abs. 2
+
+und 3, Art. 13, 18 Abs. 2 und Art. 20–20e sind bis 31. Dezember 2015 befristet. 22
 2 Die Massnahmen können durch Gesetz verlängert werden.
 
 Art. 38
@@ -570,3 +665,23 @@ Datum des Inkrafttretens: 1. Januar 2002; vom Bund genehmigt am 28. Januar 2002
 20
 
 Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
+
+21
+
+SR 913.1
+
+22
+
+Fassung gemäss Landratsbeschluss vom 30. Mai 2007, A 2007, 1335, 1971; in Kraft seit 1. Januar 2008
+
+23
+
+Fassung gemäss Landratsbeschluss vom 19. September 2007, A 2007, 1541, 1971; in Kraft seit 1. Januar 2008
+
+24
+
+NG 265.5
+
+25
+
+Fassung gemäss Landratsbeschluss vom 24. Oktober 2007, A 2007, 1734, A 2008, 92; in Kraft seit 1. Januar 2008
