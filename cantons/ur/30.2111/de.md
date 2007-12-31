@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "30.2111"
 title: "GESETZ über das Gesundheitswesen"
 lang: "de"
-version: "2000-06-01"
-source: "https://www.lexfind.ch/tolv/88688/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/88690/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17944"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 30.2111
 GESETZ
 über das Gesundheitswesen
-(Volksabstimmung vom 27. September 1970; Stand am 1. Januar 2007)
+(vom 27. September 19701; Stand am 1. Januar 2008)
 
 Das Volk des Kantons Uri,
 gestützt auf Artikel 44 und 48 lit. a der Kantonsverfassung,
@@ -28,11 +28,13 @@ Geltungsbereich
 1 Dieses Gesetz regelt das öffentliche Gesundheitswesen und bezweckt die
 
 Erhaltung und Förderung der Volksgesundheit.
+
 2 Weitergehende Vorschriften der übrigen Gesetzgebung (Massnahmen ge-
 
 gen Epidemien, Lebensmittelpolizei, Vorschriften betreffend Gifte und
 Betäubungsmittel, Gesetz über das Kantonsspital Uri, Tierseuchengesetzgebung usw.) bleiben vorbehalten.
 II. Organisatorische Bestimmungen
+
 Artikel 2
 
 Aufsicht
@@ -49,16 +51,20 @@ Artikel 4
 
 Kantonale Gesundheitskommission
 
-1 Der Regierungsrat wählt zur fachlichen Beratung der Gesundheitsdirekti-
+1 Der
 
-on, jeweils auf vier Jahre, eine aus 9 bis 11 Mitgliedern bestehende
-Gesundheitskommission. Die Vollziehungsverordnung hat nähere Bestimmungen betreffend die Zusammensetzung der Kommission zu enthalten.
+Regierungsrat wählt zur fachlichen Beratung der Gesundheitsdirektion, jeweils auf vier Jahre, eine aus 9 bis 11 Mitgliedern bestehende
+___________
+
+1
+
+AB vom 27. August 1970
+
 1
 
 30.2111
-2 Die
-
-Gesundheitskommission begutachtet insbesondere grundsätzliche
+Gesundheitskommission. Die Vollziehungsverordnung hat nähere Bestimmungen betreffend die Zusammensetzung der Kommission zu enthalten.
+2 Die Gesundheitskommission begutachtet insbesondere grundsätzliche
 Fragen der Rechtsetzung und der Zulassung zu den medizinischen und
 pharmazeutischen Berufen und Hilfsberufen. Sie nimmt in der Regel auch
 zu einzelnen Berufsbewilligungsgesuchen Stellung.
@@ -86,24 +92,24 @@ welche sie, falls sie diese nicht von sich aus erledigen kann, an die Gesundheit
 3 Die Gesundheitsdirektion ist befugt, an Stelle der Gemeindebehörde zu
 handeln, wenn diese ihre Obliegenheiten nicht erfüllt.
 4 Die Tätigkeit des Orts- oder Kreisexperten im Auftrage des Kantonschemikers oder des Lebensmittelinspektors bleibt vorbehalten.
-Artikel 7 1
+Artikel 72
 
 Beschwerde
 
-Die Entscheidungen der Gemeinderäte und der zuständigen Direktion können nach den Bestimmungen der Verordnung über die Verwaltungsrechtspflege 2 mit Verwaltungsbeschwerde beim Regierungsrat angefochten werden.
+Die Entscheidungen der Gemeinderäte und der zuständigen Direktion können nach den Bestimmungen der Verordnung über die Verwaltungsrechtspflege3 mit Verwaltungsbeschwerde beim Regierungsrat angefochten werden.
 
 ___________
-1
+2
 
 Fassung gemäss LRB vom 23. März 1994, in Kraft gesetzt auf den 1. Juni 1995
 (AB vom 8. April 1994).
-2
+3
 RB 2.2345
 
 2
 
 30.2111
-Artikel 7a 3
+Artikel 7a4
 
 Verwaltungsvereinbarungen
 
@@ -142,9 +148,9 @@ ausländischen Diplomen zur selbständigen Berufsausübung zuzulassen.
 eines Nachfolgers durch einen Vertreter bewilligt werden, sofern dieser Vertreter die Bedingungen nach Artikel 9 und 10 dieses Gesetzes erfüllt. Solche
 Bewilligungen sind zeitlich zu beschränken.
 ___________
-3
+4
 
-Eingefügt durch VA vom 12. März 2000, in Kraft gesetzt auf den 1. Juni 2000
+Eingefügt gemäss VA vom 12. März 2000, in Kraft gesetzt auf den 1. Juni 2000
 (AB vom 4. Februar 2000).
 
 3
@@ -158,12 +164,12 @@ Entzug der Bewilligung
 
 zungen gemäss Artikel 9 Absatz 3 nicht mehr vorhanden sind oder wenn
 nachträglich Tatsachen zur Kenntnis gelangen, auf Grund derer die Bewilligung hätte verweigert werden müssen. Als Entzugsgründe gelten insbesondere:
-— schwere, die Patienten gefährdende Verletzung der Berufspflichten;
-— missbräuchliche Ausnützung der beruflichen Stellung;
-— sittliche Verfehlungen an Patienten;
-— Einstellung in der bürgerlichen Ehrenfähigkeit infolge einer aus ehrloser
-Gesinnung begangenen strafbaren Handlung;
-— wiederholter grober Verstoss gegen das Gesetz über das Gesundheitswesen.
+- schwere, die Patienten gefährdende Verletzung der Berufspflichten
+- missbräuchliche Ausnützung der beruflichen Stellung
+- sittliche Verfehlungen an Patienten
+- Einstellung in der bürgerlichen Ehrenfähigkeit infolge einer aus ehrloser
+Gesinnung begangenen strafbaren Handlung
+- wiederholter grober Verstoss gegen das Gesetz über das Gesundheitswesen
 2 Der Entzug kann für die ganze oder einen Teil der Berufstätigkeit auf bestimmte oder unbegrenzte Zeit erfolgen.
 Artikel 12
 
@@ -300,6 +306,7 @@ Einrichtung und Geschäftsumfang
 
 gen aufweisen und sind nach Massgabe der Pharmacopoea Helvetica zu
 führen. Der Verkauf hat sich in der Hauptsache auf Apotheken- und Drogeriewaren zu beschränken.
+
 6
 
 30.2111
@@ -314,6 +321,7 @@ Befugnisse
 1 Nur der Tierarzt ist befugt, die Tierheilkunde auszuüben und zur Behand-
 
 lung der Tiere Rezepte zu verordnen.
+
 2 Den im Kanton Uri zur selbständigen Praxisführung zugelassenen Tierärz-
 
 ten ist im Rahmen der Bestimmungen von Artikel 49 die Führung einer
@@ -356,6 +364,7 @@ Drogisten.
 2 Der Regierungsrat kann diese Liste der Hilfsberufe den gegebenen Ver-
 
 hältnissen anpassen.
+
 3 Die veterinärmedizinischen Hilfsberufe werden in der Verordnung über die
 
 Bekämpfung der Tierseuchen geregelt.
@@ -455,16 +464,33 @@ Kranke die notwendige Behandlung und Pflege erhalten.
 9
 
 30.2111
-Artikel 47a 4
+Artikel 47a5
 
-Hilfe und Pflege zuhause (Spitex)
+Hilfe und Pflege zu Hause
 
-1 Der Kanton und die Gemeinden unterstützen die koordinierten Leistungen
+1 Der Kanton sorgt für die Hilfe und Pflege zu Hause.
+2 Dazu
 
-der Hilfe und Pflege zuhause.
-2 Die Verordnung des Landrates bestimmt die Anspruchsvoraussetzungen,
+gehören namentlich folgende Bereiche: die Krankenpflege, Haushilfe, Familienhilfe, Tagesheime sowie der Mahlzeitendienst.
+3 In gleicher Weise sorgt der Kanton für eine angemessene Mütter- und
+Väterberatung.
+Artikel 47b6
 
-die Höhe der Beiträge und die weiteren Einzelheiten.
+Programmvereinbarung
+
+1 Um den Auftrag nach Artikel 47a zu erfüllen, schliesst der Regierungsrat
+
+mit einer einzigen Organisation eine Programmvereinbarung ab.
+
+2 Kann eine Programmvereinbarung nicht oder nicht mehr abgeschlossen
+
+werden, regelt der Landrat die Einzelheiten in einer Verordnung.
+
+Übergangsbestimmung
+Bis die Programmvereinbarung abgeschlossen oder die Verordnung des Landrats
+rechtskräftig ist, hat der Kanton die Subventionen nach den bisher gültigen Regeln der
+AHV weiter auszurichten.
+
 VI. Kranken- und Pflegeinstitutionen
 Artikel 48
 
@@ -488,6 +514,18 @@ Aufbewahrung und Abgabe der Heilmittel kann der Landrat nähere Vorschriften unt
 Vereinbarung über die Kontrolle der Heilmittel erlassen. Der Regierungsrat
 ist befugt, die Richtlinien der Interkantonalen Kontrollstelle für Heilmittel
 (IKS) verbindlich zu erklären. Er kann weitergehende Einschränkungen beschliessen.
+___________
+5
+
+Fassung gemäss VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
+(AB vom 19. Oktober 2007).
+6
+Eingefügt durch VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
+(AB vom 19. Oktober 2007).
+
+10
+
+30.2111
 Artikel 50
 
 Rezeptur
@@ -495,6 +533,7 @@ Rezeptur
 1 Die Ausführung von ärztlichen, zahnärztlichen und tierärztlichen Rezepten
 
 ist nur den öffentlichen Apotheken erlaubt.
+
 2 Den Inhabern der privaten Apotheken ist die Abgabe von Heilmitteln ledig-
 
 lich für den eigenen Berufsbedarf gestattet.
@@ -504,15 +543,6 @@ Listen und Gutachten der IKS
 
 Für die Abgrenzung der Abgabeberechtigung und der Rezeptpflicht erklärt
 der Regierungsrat die Listen und Gutachten der Interkantonalen Kontrollstelle für Heilmittel (IKS) für verbindlich.
-___________
-4
-
-Fassung gemäss VA vom 25. September 1994, in Kraft gesetzt auf den 1. Januar 1996
-(AB vom 26. August 1994).
-
-10
-
-30.2111
 Artikel 52
 
 Heilmittelkästen
@@ -527,6 +557,7 @@ Anpreisungen
 1 Die Verbindlicherklärung nach Artikel 51 erstreckt sich auch auf die Heil-
 
 anpreisungen.
+
 2 Für Arzneimittel, die nur gegen Rezept abgegeben werden dürfen oder zu
 
 Drogenabhängigkeit führen können, sind Anpreisungen, die sich an die Verbraucher richten, verboten.
@@ -550,6 +581,10 @@ Freiverkäufliche Produkte
 
 Lebensmittelgeschäfte und irgendwelche andere Geschäfte dürfen nur die
 freiverkäuflichen Produkte abgeben.
+
+11
+
+30.2111
 Artikel 57
 
 Einziehung
@@ -561,10 +596,6 @@ die dazu gehörenden Packungen und Behälter;
 b) die zur Herstellung solcher Mittel dienenden Stoffe und Einrichtungen;
 c) unzulässige oder zur unrechtmässigen Abgabe bestimmte Anpreisungsmittel.
 2 Die Einziehungsbefugnisse der Strafbehörden bleiben vorbehalten.
-
-11
-
-30.2111
 VIII.
 
 Massnahmen gegen übertragbare und andere Krankheiten
@@ -585,20 +616,36 @@ Der Kanton kann die Kosten staatlich empfohlener Schutzimpfungen und
 anderer vorbeugender Massnahmen ganz oder teilweise übernehmen.
 VIIIbis.
 
-Rechte der Patientinnen und Patienten 5
+Rechte der Patientinnen und Patienten7
 
-Artikel 59a 6
+Artikel 59a8
 
 Achtung der Privatsphäre
 
 Die ärztlichen Personen und das Pflegepersonal sind verpflichtet, die Privatsphäre der Patientinnen und Patienten zu achten und ihnen so viel Freiheit zu belassen, als sie mit ihrer eigenen und der öffentlichen Sicherheit sowie mit dem Wohlbefinden der Mitpatientinnen und -patienten vereinbar ist.
-Artikel 59b 7
+Artikel 59b9
 
 Behandlung, Aufklärung, Akteneinsicht und Datenschutz
 
 1 Die Patientin und der Patient haben Anspruch auf Untersuchung, Behand-
 
 lung und Pflege nach den anerkannten Grundsätzen der Wirksamkeit, die
+___________
+
+7
+
+Eingefügt durch VA vom 12. März 2000, in Kraft gesetzt auf den 1. Juni 2000
+(AB vom 4. Februar 2000).
+8
+Eingefügt durch VA vom 12. März 2000, in Kraft gesetzt auf den 1. Juni 2000
+(AB vom 4. Februar 2000).
+9
+Eingefügt durch VA vom 12. März 2000, in Kraft gesetzt auf den 1. Juni 2000
+(AB vom 4. Februar 2000).
+
+12
+
+30.2111
 nach wissenschaftlichen Methoden nachgewiesen sein muss, sowie nach
 den anerkannten Grundsätzen der Spitalpflege, der Humanität und der Wirtschaftlichkeit.
 2 Die zuständige Ärztin oder der zuständige Arzt klärt die Patientin oder den
@@ -608,24 +655,8 @@ Interessen entgegenstehen.
 medizinische Zwecke vorübergehend zur Verfügung zu stellen. Die Patientin
 oder der Patient kann die medizinischen Akten, die sie oder ihn betreffen,
 einsehen, soweit nicht überwiegende Interessen entgegenstehen.
-___________
-5
-
-Eingefügt durch VA vom 12. März 2000, in Kraft gesetzt auf den 1. Juni 2000
-(AB vom 4. Februar 2000).
-6
-Eingefügt durch VA vom 12. März 2000, in Kraft gesetzt auf den 1. Juni 2000
-(AB vom 4. Februar 2000).
-7
-Eingefügt durch VA vom 12. März 2000, in Kraft gesetzt auf den 1. Juni 2000
-(AB vom 4. Februar 2000).
-
-12
-
-30.2111
 4 Für den Schutz von Personendaten gilt das Gesetz über den Schutz von
-
-Personendaten 8 .
+Personendaten10.
 5 Der Regierungsrat ordnet das Nähere in einem Reglement.
 IX. Strafbestimmungen
 Artikel 60
@@ -649,6 +680,15 @@ Artikel 62
 Vollzug
 
 Soweit der Vollzug nach der einschlägigen Bundesgesetzgebung dem Kanton obliegt und nichts Abweichendes angeordnet ist, obliegt er dem Regierungsrat.
+
+___________
+10
+
+RB 2.2511
+
+13
+
+30.2111
 Artikel 63
 
 Übergang
@@ -662,31 +702,18 @@ Bisheriges Recht
 1 Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden
 
 Erlasse aufgehoben, insbesondere das
-— Gesetz über das Sanitätswesen vom 1. Mai 1919 mit Abänderung vom
-19. November 1952;
-— LRB vom 28. Oktober 1941, Ldb. Bd. XI, Seite 134;
-— LRB vom 2. März 1949, Ldb. Bd. XII, Seite 157.
-___________
-8
-
-RB 2.2511
-
-13
-
-30.2111
-2 Bis
-
-zum Inkrafttreten neuer Verordnungen des Landrates oder
-Regierungsrates bleiben die bisherigen einschlägigen Erlasse, soweit sie
-nicht mit diesem Gesetz und der Bundesgesetzgebung in Widerspruch
-stehen, in Kraft.
+- Gesetz über das Sanitätswesen vom 1. Mai 1919 mit Abänderung vom
+19. November 1952
+- LRB vom 28. Oktober 1941, Ldb. Bd. XI, Seite 134
+- LRB vom 2. März 1949, Ldb. Bd. XII, Seite 157
+2 Bis zum Inkrafttreten neuer Verordnungen des Landrates oder Regierungsrates bleiben die bisherigen einschlägigen Erlasse, soweit sie nicht mit
+diesem Gesetz und der Bundesgesetzgebung in Widerspruch stehen, in
+Kraft.
 Artikel 65
 
 Inkrafttreten
 
 Dieses Gesetz tritt mit der Annahme durch das Volk sofort in Kraft.
-
-Altdorf, 27. September 1970
 Im Namen des Volkes des Kantons Uri
 Der Landammann: Werner Huber
 Der Kanzleidirektor: Dr. Hans Muheim
