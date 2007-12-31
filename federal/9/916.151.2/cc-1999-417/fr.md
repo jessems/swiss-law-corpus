@@ -4,8 +4,8 @@ sr: "916.151.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/417"
 title: "Ordonnance du DEFR du 11 juin 1999 sur la production et la mise en circulation du matériel de multiplication et des plants d'espèces fruitières (Ordonnance du DEFR sur les plantes fruitières)"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/417/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-417-20070101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/417/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-417-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’espèces fruitières
 916.151.2
 
 (Ordonnance du DFE sur les plantes fruitières)1
-du 11 juin 1999 (Etat le 12 décembre 2006)
+du 11 juin 1999 (Etat le 1er janvier 2008)
 
 Le Département fédéral de l’économie,
 vu l’art. 21, al. 1, de l’ordonnance du 7 décembre 1998 sur les semences2,
@@ -634,9 +634,8 @@ Etiquette
 1 Les emballages sont pourvus, à l’extérieur, d’une étiquette officielle conforme aux
 
 dispositions de l’annexe 5.
-2 La dénomination utilisée pour une variété doit répondre aux exigences fixées à
+2 ...13
 
-l’art. 6 de la loi fédérale du 20 mars 1975 sur la protection des obtentions végétales13. Les variétés non protégées doivent être désignée par la dénomination communément utilisée.
 Art. 24
 
 Matériel de multiplication et plants d’origine étrangère
@@ -669,7 +668,8 @@ Art. 25 et 2616
 RS 916.20
 Nouvelle teneur selon le ch. I de l’O du DFE du 2 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5189).
-RS 232.16
+Abrogé par le ch. V 18 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 RS 916.20
 Nouvelle teneur selon le ch. I de l’O du DFE du 2 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5189).
@@ -697,33 +697,7 @@ Art. 28
 Exécution
 
 L’office est chargé de l’application de la présente ordonnance.
-Art. 29
-
-Dispositions transitoires
-
-1 Une variété de plantes fruitières mise en circulation en Suisse avant l’entrée en
-
-vigueur de la présente ordonnance peut être admise provisoirement jusqu’au 30 juin
-2005 dans la liste des variétés aux conditions suivantes:
-a.
-
-elle remplit la condition requise à l’art. 9, al. 1, let. b; et
-
-b.
-
-une description détaillée est déposée auprès de l’office avant le 30 juin 2000.
-
-2 L’office confirme l’admission de la variété dans la liste si la description est recon-
-
-nue comme étant officielle.
-3 L’office peut enregistrer des parcelles de production de matériel de multiplication
-
-de base installées après le 1er janvier 1993 et avant l’entrée en vigueur de la présente
-ordonnance si ces parcelles remplissent les exigences relatives à l’enregistrement.
-4 La mise en circulation de matériel de multiplication et de plants munis d’une éti-
-
-quette non conforme aux dispositions de l’art. 23 est autorisée jusqu’au 30 juin
-2000.
+Art. 2918
 Art. 30
 
 Entrée en vigueur
@@ -731,17 +705,20 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er juillet 1999.
 
 17
+18
 
 10
 
 Abrogé par le ch. I de l’O du DFE du 2 nov. 2006, avec effet au 1er janv. 2007
 (RO 2006 5189).
+Abrogé par le ch. V 18 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
 916.151.2
 
 Plantes fruitières
 
-Annexe 118
+Annexe 119
 (art. 6, 7, 17)
 
 Exigences relatives aux parcelles de multiplication
@@ -793,7 +770,7 @@ ne peuvent pas être utilisées pour la mise en place de la parcelle de multipli
 matériel de base, les plantes des catégories de base, certifiées et les plantes
 non certifiées).
 
-18
+19
 
 b.
 
@@ -1035,7 +1012,7 @@ Les plantes utilisées pour le contrôle de l’authenticité variétale sont in
 
 Plantes fruitières
 
-Annexe 219
+Annexe 220
 (art. 6, 7, 9, 13, 15, 19)
 
 Exigences relatives à l’admission des parcelles pour
@@ -1044,9 +1021,9 @@ la production de matériel certifiés (s.l.)
 
 Exigences générales
 
-Les parcelles de multiplication doivent être indemnes des organismes nuisibles définis dans l’annexe 1 de l’ordonnance du 5 mars 1962 sur la protection des végétaux20
+Les parcelles de multiplication doivent être indemnes des organismes nuisibles définis dans l’annexe 1 de l’ordonnance du 5 mars 1962 sur la protection des végétaux21
 et dans l’ordonnance du DFE du 25 janvier 1982 sur la déclaration obligatoire des
-ravageurs et des maladies présentant un danger général21.
+ravageurs et des maladies présentant un danger général22.
 
 2
 
@@ -1074,10 +1051,10 @@ Synanthedon myopaeformis
 Operophthera brumata
 Capnodis tenebrionis
 Aculus schlechtendali
-19
 20
-
 21
+
+22
 
 Petite mineuse du pêcher
 Puceron lanigère
@@ -1256,6 +1233,9 @@ Fusarium spp.
 
 Plantes fruitières
 
+Nombre de plantes
+atteintes en %
+
 2.2
 
 Poirier et cognassier
@@ -1365,15 +1345,9 @@ Vein yellows/Red mottle
 Champignons:
 Armillariella mellea
 Stereum purpureum
-Nectria galligena
-Phytophtora spp.
 
 Maladie du plomb
-Chancre des arbres fruitiers
-Mildiou
 
-0
-0
 0
 0
 17
@@ -1382,6 +1356,11 @@ Mildiou
 
 Agriculture
 
+Nombre de plantes
+atteintes en %
+
+Nectria galligena
+Phytophtora spp.
 Rosellinia necatrix
 Verticillium spp.
 Podosphera leuchotricha
@@ -1394,6 +1373,8 @@ Fusarium spp.
 
 2.3
 
+Chancre des arbres fruitiers
+Mildiou
 Pourridié ou blanc des racines
 Verticillioses
 Oidium du pommier
@@ -1404,6 +1385,8 @@ Phoma
 Phomopsis
 Fusarioses
 
+0
+0
 0
 0
 5
@@ -1424,6 +1407,12 @@ Pseudolacapsis pentagona
 Eulecanium spp.
 Lepidosaphes ulmi
 Quadraspidiotus spp.
+Synanthedon myopaeformis
+Operophthera brumata
+Capnodis tenebrionis
+Panonychus ulmi
+Tetranychus urticae
+Meloidogyne spp.
 
 Petite mineuse du pêcher
 Puceron lanigère
@@ -1457,11 +1446,6 @@ Chancre bactérien
 
 3
 
-Apple chlorotic leaf spot trichovirus
-Apple mosaic ilarvirus
-Arabis mosaic nepovirus
-Cherry green ring mottle virus
-
 Taches chlorotiques
 
 0
@@ -1474,22 +1458,6 @@ griottier
 0
 0
 0
-
-Cherry leaf roll nepovirus
-Petunia asteroid mosaic
-tombusvirus
-
-Enroulement du cerisier
-
-0
-0
-
-Synanthedon myopaeformis
-Operophthera brumata
-Capnodis tenebrionis
-Panonychus ulmi
-Tetranychus urticae
-Meloidogyne spp.
 
 1
 5
@@ -1505,6 +1473,10 @@ pv. syringae
 Pseudomonas syringae
 pv. Mors prunorum
 Virus et organismes analogues:
+Apple chlorotic leaf spot trichovirus
+Apple mosaic ilarvirus
+Arabis mosaic nepovirus
+Cherry green ring mottle virus
 
 18
 
@@ -1512,6 +1484,12 @@ Virus et organismes analogues:
 
 Plantes fruitières
 
+Nombre de plantes
+atteintes en %
+
+Cherry leaf roll nepovirus
+Petunia asteroid mosaic
+tombusvirus
 Prune dwarf ilarvirus
 Prunus necrotic ringspot
 ilarvirus
@@ -1523,6 +1501,11 @@ European rusty mottle
 Little cherry
 Necrotic rusty mottle
 Shirofugen stunt
+
+Enroulement du cerisier
+
+0
+0
 
 Rabougrissement du prunier
 Taches annulaires nécrotiques
@@ -1618,13 +1601,6 @@ Nématodes cécidogènes
 3
 3
 0
-
-Tumeur bactérienne
-Chancre bactérien
-
-0,2
-3
-
 1
 5
 1
@@ -1633,20 +1609,27 @@ Chancre bactérien
 5
 5
 3
-
-Bactéries:
-Agrobacterium tumefaciens
-Pseudomonas syringae
-pv. syringae
-
 19
 
 916.151.2
 
 Agriculture
 
+Nombre de plantes
+atteintes en %
+
+Bactéries:
+Agrobacterium tumefaciens
+Pseudomonas syringae
+pv. syringae
 Pseudomonas syringae
 pv. Mors prunorum
+
+Tumeur bactérienne
+Chancre bactérien
+
+0,2
+3
 
 Chancre bactérien
 
@@ -1724,9 +1707,7 @@ Quadraspidiotus spp.
 Synanthedon myopaeformis
 Operophthera brumata
 Capnodis tenebrionis
-Panonychus ulmi
-Tetranychus urticae
-Meloidogyne spp.
+20
 
 Petite mineuse du pêcher
 Puceron lanigère
@@ -1740,9 +1721,6 @@ Quadraspidiotus
 Sésie du pommier
 Cheimatobie brumeuse
 Bupreste noir du pêcher
-Acarien rouge
-Acarien jaune commun
-Nématodes cécidogènes
 
 1
 5
@@ -1752,34 +1730,33 @@ Nématodes cécidogènes
 3
 3
 0
-
-Tumeur bactérienne
-
-0,2
-
 1
 5
 1
-5
-5
-3
-
-Bactéries:
-Agrobacterium tumefaciens
-
-20
 
 916.151.2
 
 Plantes fruitières
 
-Pseudomonas syringae
-pv. syringae
-Pseudomonas syringae
-pv. Mors prunorum
+Nombre de plantes
+atteintes en %
 
+Panonychus ulmi
+Tetranychus urticae
+Meloidogyne spp.
+
+Acarien rouge
+Acarien jaune commun
+Nématodes cécidogènes
+
+5
+5
+3
+
+Tumeur bactérienne
 Chancre bactérien
 
+0,2
 3
 
 Chancre bactérien
@@ -1829,9 +1806,6 @@ Pourridié ou blanc des racines
 Cloque du pêcher
 Verticillioses
 Eutypiose
-Monilioses
-Fusarioses
-Valsa du ceriser
 
 0
 0
@@ -1840,10 +1814,13 @@ Valsa du ceriser
 3
 0
 0
-3
-0
-0
 
+Bactéries:
+Agrobacterium tumefaciens
+Pseudomonas syringae
+pv. syringae
+Pseudomonas syringae
+pv. Mors prunorum
 Virus et organismes analogues:
 Abricotier:
 Apple chlorotic leaf spot
@@ -1880,17 +1857,29 @@ Rosellinia necatrix
 Taphrina deformans
 Verticillium spp.
 Eutypa spp.
-Monilia spp.
-Fusarium spp.
-Valsa spp.
 
 21
 
 916.151.2
 
+Agriculture
+
+Nombre de plantes
+atteintes en %
+
+Monilia spp.
+Fusarium spp.
+Valsa spp.
+
 2.6
 
-Agriculture
+Monilioses
+Fusarioses
+Valsa du ceriser
+
+3
+0
+0
 
 Fraisier
 
@@ -1956,7 +1945,7 @@ du feuillage
 
 Plantes fruitières
 
-Annexe 322
+Annexe 323
 (art. 5 à 7, 17, 22)
 
 Exigences requises pour la mise en circulation du matériel
@@ -1967,9 +1956,9 @@ Exigences phytosanitaires
 a.
 
 Le matériel de multiplication et les plants doivent être indemnes des organismes nuisibles définis dans l’annexe 1 de l’ordonnance du 5 mars 1962 sur
-la protection des végétaux23 et dans l’ordonnance du DFE du 25 janvier
+la protection des végétaux24 et dans l’ordonnance du DFE du 25 janvier
 1982 sur la déclaration obligatoire des ravageurs et des maladies présentant
-un danger général24.
+un danger général25.
 
 b.
 
@@ -2008,10 +1997,10 @@ Plant greffé sur table de 2 ans
 Plant écussonné de 1 an
 Plant écussonné de 2 ans
 
-22
 23
-
 24
+
+25
 
 hauteur
 
@@ -2161,7 +2150,7 @@ des racines nues, les racines doivent être exemptes de restes de terre.
 
 Agriculture
 
-Annexe 425
+Annexe 426
 (art. 21)
 
 Exigences relatives à l’emballage du matériel
@@ -2185,7 +2174,7 @@ Plants
 
 1
 
-25
+26
 
 26
 
@@ -2196,7 +2185,7 @@ Mise à jour selon le ch. II de l’O du DFE du 2 nov. 2006, en vigueur depuis l
 
 Plantes fruitières
 
-Annexe 526
+Annexe 527
 (art. 23)
 
 Exigences relatives à l’étiquetage
@@ -2253,7 +2242,7 @@ quantité
 m. catégorie
 n.
 
-26
+27
 
 mention «v.f.»
 
