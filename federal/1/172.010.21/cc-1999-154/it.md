@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/154"
 title: "Ordinanza del 14 dicembre 1998 sulla gestione immobiliare e la logistica della Confederazione (OILC)"
 short: "OILC"
 lang: "it"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/154/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-154-20070701-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/154/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-154-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ della Confederazione
 172.010.21
 
 (OILC)
-del 14 dicembre 1998 (Stato 1° luglio 2007)
+del 14 dicembre 1998 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoversi 2 e 3, nonché 47 capoverso 2 della legge
@@ -197,35 +197,36 @@ Organizzazione all’interno dell’Amministrazione federale
 1 I seguenti organi della costruzione e degli immobili (OCI) sono responsabili della
 
 gestione immobiliare:
-a.
-
-l’UFCL per gli immobili civili;
-
-b.15 il Consiglio dei politecnici federali (Consiglio dei PF) per gli immobili del settore dei PF; il Consiglio dei PF stabilisce le responsabilità nel settore dei PF in
+a.15 l’UFCL, per gli immobili civili, ad eccezione delle strade nazionali;
+b.16 il Consiglio dei politecnici federali (Consiglio dei PF) per gli immobili del settore dei PF; il Consiglio dei PF stabilisce le responsabilità nel settore dei PF in
 un manuale di gestione immobiliare; il manuale di gestione immobiliare si
 basa sul diagramma delle funzioni riportato nell’allegato 1 che, in caso di
 divergenza, ha la precedenza sugli articoli 7 e 8.
-c.
 
 12
 13
 14
 15
+16
 
-il sottogruppo Pianificazione dello Stato maggiore generale, assieme all’Ufficio federale del materiale dell’esercito e delle costruzioni dell’Aggruppamento armamento, per gli immobili militari, nonché per gli impianti di
 Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
 Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
 Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
+Nuovo testo giusta il n. II 1 dell’all. 4 all’O del 7 nov. 2007 sulle strade nazionali,
+in vigore dal 1° gen. 2008 (RS 725.111).
 Nuovo testo giusta il n. II 2 dell’all. all’O del 19 nov. 2003 sul settore dei PF, in vigore
 dal 1° gen. 2004 (RS 414.110.3).
 
 3
 
 172.010.21
+c.
 
 Organizzazione dell'Amministrazione federale
 
-condotta del governo; il DDPS determina dettagliatamente mediante istruzioni le responsabilità degli OCI, nonché delle organizzazioni di utenti.16
+il sottogruppo Pianificazione dello Stato maggiore generale, assieme all’Ufficio federale del materiale dell’esercito e delle costruzioni dell’Aggruppamento armamento, per gli immobili militari, nonché per gli impianti di
+condotta del governo; il DDPS determina dettagliatamente mediante istruzioni le responsabilità degli OCI, nonché delle organizzazioni di utenti.17
+
 2 Per immobili a destinazione mista, la responsabilità è determinata in base alla
 destinazione principale.
 3 Se, in un caso particolare, le responsabilità non sono chiaramente definite e non si
@@ -233,9 +234,10 @@ destinazione principale.
 giunge ad alcuna intesa, il problema va risolto tra i dipartimenti coinvolti. Se essi
 non trovano alcuna soluzione, decide il capo del Dipartimento federale delle finanze
 (DFF).
-4 ...17
+4 L’Ufficio federale delle strade è competente per le strade nazionali ai sensi della
 
-Art. 718
+legge federale dell’8 marzo 196018 sulle strade nazionali.19
+Art. 720
 
 Compiti
 
@@ -274,13 +276,27 @@ sintonia con questi ultimi, definiscono annualmente gli obiettivi operativi.
 3 Nell’ambito della direzione tattica dei progetti, essi adempiono segnatamente i
 
 seguenti compiti:
-a.
 
-16
 17
 18
+19
+
+20
 
 4
+
+Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
+RS 725.11; RU 2007 5788
+Abrogato dal n. I dell’O del 14 giu. 2002 (RU 2002 2047). Nuovo testo giusta il n. II 1
+dell’all. 4 all’O del 7 nov. 2007 sulle strade nazionali, in vigore dal 1° gen. 2008
+(RS 725.111).
+Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
+
+Gestione immobiliare e logistica della Confederazione
+
+172.010.21
+
+a.
 
 rapporto sullo stato: allestiscono un rapporto sullo stato a scadenze definite
 contenente i seguenti elementi:
@@ -289,17 +305,7 @@ contenente i seguenti elementi:
 3. valutazione delle cause delle divergenze tra la situazione attuale e la
 situazione auspicata, come pure delle opportunità e dei rischi;
 4. proposte di provvedimenti di direzione atti a conseguire gli obiettivi;
-Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
-Abrogato dal n. I dell’O del 14 giu. 2002 (RU 2002 2047).
-Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
-
-Gestione immobiliare e logistica della Confederazione
-
-5.
-
-172.010.21
-
-eventuali proposte di modifica del progetto (allontanamento dall’obiettivo/correzione dell’obiettivo);
+5. eventuali proposte di modifica del progetto (allontanamento dall’obiettivo/correzione dell’obiettivo);
 
 b.
 
@@ -356,12 +362,16 @@ Competenze
 
 1 Nel quadro dei crediti d’impegno e di pagamento autorizzati dalle Camere federali,
 
-nonché delle indicazioni del dipartimento competente, gli OCI possono sbrigare
-nella loro sfera di competenze tutti gli affari in modo autonomo. Essi svolgono in
-particolare le seguenti mansioni:19
+nonché delle indicazioni del dipartimento competente, gli OCI e l’Ufficio federale
 
-19
+5
 
+172.010.21
+
+Organizzazione dell'Amministrazione federale
+
+delle strade possono sbrigare nella loro sfera di competenze tutti gli affari in modo
+autonomo.21 Essi svolgono in particolare le seguenti mansioni:22
 a.
 
 acquisto e vendita di immobili, nonché costituzione, modifica, esercizio e
@@ -371,14 +381,6 @@ b.
 
 costituzione, modifica e soppressione di diritti di superficie e altri diritti reali
 limitati;
-
-Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
-
-5
-
-172.010.21
-
-Organizzazione dell'Amministrazione federale
 
 c.
 
@@ -393,22 +395,22 @@ e.
 
 operazioni di leasing;
 
-f.20
+f.23
 
 definizione vincolante di norme uniformi in materia di costruzione, attribuzione delle superfici, sistemazione interna, gestione ed esercizio d’immobili;
 
-g.21 utilizzazione economica e razionale dello spazio disponibile;
-h.22 attribuzione vincolante di immobili e vani alle organizzazioni di utenti dopo
+g.24 utilizzazione economica e razionale dello spazio disponibile;
+h.25 attribuzione vincolante di immobili e vani alle organizzazioni di utenti dopo
 aver consultato i dipartimenti interessati;
-i.23 assegnazione di mandati di costruzione, fornitura e prestazioni di servizio;
-j.24 mandati affidati a terzi.
+i.26 assegnazione di mandati di costruzione, fornitura e prestazioni di servizio;
+j.27 mandati affidati a terzi.
 2 Possono anche, su base contrattuale e a prezzi che coprono i costi, fornire presta-
 
 zioni anche per:
 a.
 
 unità dell’Amministrazione federale decentralizzata, secondo l’allegato
-OLOGA25, dotate di personalità giuridica e contabilità propria;
+OLOGA28, dotate di personalità giuridica e contabilità propria;
 
 b.
 
@@ -418,31 +420,28 @@ perseguono uno scopo pubblico.
 3 Gli OCI possono delegare compiti alle organizzazioni di utenti nel quadro di con-
 
 venzioni.
-Art. 8a26
+Art. 8a29
 
 Obblighi dell’UFCL
 
 Il Palazzo federale e il centro della città di Berna sono riservati all’Assemblea federale, al Consiglio federale e ai servizi ad esso strettamente correlati, come pure alle
 unità organizzative che assumono compiti internazionali.
 
-Sezione 3: Organizzazioni di utenti
-Art. 9
-1 Le organizzazioni di utenti formulano i loro bisogni concernenti la gestione immo-
-
-biliare e annunciano all’OCI quelli approvati dal servizio designato dall’OCI competente, allegando una motivazione plausibile.
-2 Esse cooperano nel quadro delle indicazioni degli OCI nell’adempimento dei com-
-
-piti conformemente alla presente ordinanza.
-20
 21
 22
 23
 24
 25
 26
+27
+28
+29
 
 6
 
+Nuovo testo giusta il n. II 1 dell’all. 4 all’O del 7 nov. 2007 sulle strade nazionali, in
+vigore dal 1° gen. 2008 (RS 725.111).
+Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
 Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
 Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
 Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
@@ -455,16 +454,24 @@ Gestione immobiliare e logistica della Confederazione
 
 172.010.21
 
+Sezione 3: Organizzazioni di utenti
+Art. 9
+1 Le organizzazioni di utenti formulano i loro bisogni concernenti la gestione immo-
+
+biliare e annunciano all’OCI quelli approvati dal servizio designato dall’OCI competente, allegando una motivazione plausibile.
+2 Esse cooperano nel quadro delle indicazioni degli OCI nell’adempimento dei com-
+
+piti conformemente alla presente ordinanza.
 3 Gli OCI devono tener conto in modo appropriato dei bisogni delle organizzazioni
 
-di utenti nell’ambito delle indicazioni strategiche.27
+di utenti nell’ambito delle indicazioni strategiche.30
 4 Le organizzazioni di utenti che utilizzano immobili civili o militari non sono auto-
 
-rizzate a mettere a disposizione di terzi locali loro attribuiti dagli OCI.28
+rizzate a mettere a disposizione di terzi locali loro attribuiti dagli OCI.31
 
 Sezione 4: Coordinamento e collaborazione
-Art. 10 e 1129
-Art. 1230
+Art. 10 e 1132
+Art. 1233
 
 Coordinamento degli organi della costruzione e degli immobili
 della Confederazione (COCIC)
@@ -503,7 +510,22 @@ all’occorrenza, i gruppi incaricati di svolgere mandati di durata limitata.
 
 4 L’UFCL dirige il COCIC e gestisce la sua segreteria.
 
-Art. 1331
+30
+31
+32
+33
+
+Introdotto dal n. I dell’O del 14 giu. 2002 (RU 2002 2047).
+Introdotto dal n. I dell’O del 14 giu. 2002 (RU 2002 2047).
+Abrogati dal n. I dell’O del 14 giu. 2002 (RU 2002 2047).
+Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
+
+7
+
+172.010.21
+Art. 1334
+
+Organizzazione dell'Amministrazione federale
 
 Obiettivi, compiti e competenze del COCIC
 
@@ -511,12 +533,6 @@ Obiettivi, compiti e competenze del COCIC
 
 di immobili, nonché come committenti della costruzione, gestori ed esercenti d’immobili.
 2 Esso persegue in particolare i seguenti obiettivi:
-
-27
-28
-29
-30
-31
 
 a.
 
@@ -526,18 +542,6 @@ b.
 
 promozione dello scambio di esperienze tra i membri e i rappresentanti di
 altre istituzioni nel settore della costruzione e degli immobili;
-
-Introdotto dal n. I dell’O del 14 giu. 2002 (RU 2002 2047).
-Introdotto dal n. I dell’O del 14 giu. 2002 (RU 2002 2047).
-Abrogati dal n. I dell’O del 14 giu. 2002 (RU 2002 2047).
-Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
-Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
-
-7
-
-172.010.21
-
-Organizzazione dell'Amministrazione federale
 
 c.
 
@@ -589,7 +593,7 @@ b.
 
 rappresentare i suoi membri in Svizzera.
 
-Art. 13a32
+Art. 13a35
 
 Compiti degli organi del COCIC
 
@@ -599,7 +603,20 @@ le attività prioritarie del COCIC.
 2 I gruppi specializzati e i gruppi mandatari del COCIC hanno il compito, in partico-
 
 lare, di trattare tutte le questioni nel loro settore di attività, nell’ambito delle competenze loro assegnate.
-Art. 1433
+
+34
+35
+
+8
+
+Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
+Introdotto dal n. I dell’O del 14 giu. 2002 (RU 2002 2047).
+
+Gestione immobiliare e logistica della Confederazione
+
+Art. 1436
+
+172.010.21
 
 Competenza del DFF
 
@@ -615,25 +632,13 @@ Stanziamento di crediti nella gestione immobiliare
 
 liare, il dipartimento di cui fa parte l’OCI chiede ogni anno in un messaggio relativo
 alle costruzioni, e per il settore dei PF nell’allegato del messaggio sul preventivo, un
-32
-33
-
-8
-
-Introdotto dal n. I dell’O del 14 giu. 2002 (RU 2002 2047).
-Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
-
-Gestione immobiliare e logistica della Confederazione
-
-172.010.21
-
-credito d’impegno sotto forma di credito collettivo con i seguenti ambiti di attribuzione:34
+credito d’impegno sotto forma di credito collettivo con i seguenti ambiti di attribuzione:37
 a.
 
 un credito complessivo per tutti i progetti che richiedono spese per oltre
 10 milioni di franchi ciascuno, con spiegazioni per ogni singolo progetto;
 
-b.35 un credito complessivo con un elenco commentato delle opere per tutti i
+b.38 un credito complessivo con un elenco commentato delle opere per tutti i
 progetti che richiedono ciascuno oltre 3 milioni di franchi, ma non più di
 10 milioni di franchi;
 c.
@@ -671,6 +676,22 @@ gestione immobiliare.
 2 Al fine di stabilire un ordine di priorità politico-finanziario, devono essere sotto-
 
 poste tempestivamente per parere all’Amministrazione federale delle finanze (AFF):
+
+36
+37
+38
+
+Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
+Nuovo testo giusta il n. II 2 dell’all. all’O del 19 nov. 2003 sul settore dei PF, in vigore
+dal 1° gen. 2004 (RS 414.110.3).
+Nuovo testo giusta il n. I dell’O del 19 gen. 2005 (RU 2005 481).
+
+9
+
+172.010.21
+
+Organizzazione dell'Amministrazione federale
+
 a.
 
 le pianificazioni con grande impatto finanziario, in particolare la pianificazione degli investimenti quadriennale e quella a più lungo termine;
@@ -681,38 +702,30 @@ le concezioni globali;
 
 c.
 
-le spese di oltre 10 milioni di franchi per progetto.36
+le spese di oltre 10 milioni di franchi per progetto.39
 
-Art. 1737
-
-34
-35
-36
-37
-
-Nuovo testo giusta il n. II 2 dell’all. all’O del 19 nov. 2003 sul settore dei PF, in vigore
-dal 1° gen. 2004 (RS 414.110.3).
-Nuovo testo giusta il n. I dell’O del 19 gen. 2005 (RU 2005 481).
-Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
-Abrogato dal n. I dell’O del 14 giu. 2002 (RU 2002 2047).
-
-9
-
-172.010.21
-
-Organizzazione dell'Amministrazione federale
+Art. 1740
 
 Capitolo 3: Logistica
-Art. 1838
-Art. 1939
+Art. 1841
+Art. 1942
 
 Compiti dell’UFCL
 
-1 a 5 ...40
+1 a 5 ...43
 6 L’UFCL pubblica, distribuisce e gestisce pubblicazioni in modo centralizzato. Ne
 determina la veste tipografica e la tiratura tenendo conto dei principi economici ed
 ecologici. Assicura la trasparenza dei costi documentando i costi effettivi.
 7 L’UFCL:
+
+39
+40
+41
+
+42
+43
+
+10
 
 a.
 
@@ -735,26 +748,8 @@ d.
 assicura gli invii in blocco, i trasporti, come pure il servizio di corriere a
 Berna.
 
-Art. 2041
-
-Capitolo 4: Compiti speciali dell’UFCL42
-Art. 21
-1 L’UFCL allestisce una perizia su edifici sussidiati o cofinanziati dalla Confedera-
-
-zione e calcola le spese delle installazioni che ne fanno parte.43
-
-38
-
-39
-40
-
-41
-
-42
-43
-
-10
-
+Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
+Abrogato dal n. I dell’O del 14 giu. 2002 (RU 2002 2047).
 Abrogato dal n. 2 del cpv. 2 dell’art. 30 della O del 22 nov. 2006 concernente
 l’organizzazione degli acquisti pubblici della Confederazione, con effetto dal
 1° gen. 2006 (RS 172.056.15).
@@ -762,17 +757,18 @@ Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
 Abrogati dal n. 2 del cpv. 2 dell’art. 30 della O del 22 nov. 2006 concernente
 l’organizzazione degli acquisti pubblici della Confederazione, con effetto dal
 1° gen. 2006 (RS 172.056.15).
-Abrogato dal n. 2 del cpv. 2 dell’art. 30 della O del 22 nov. 2006 concernente
-l’organizzazione degli acquisti pubblici della Confederazione, con effetto dal
-1° gen. 2006 (RS 172.056.15).
-Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
-Nuovo testo giusta il n. II 1 dell’all. all’O del 19 nov. 2003 sulla formazione
-professionale, in vigore dal 1° gen. 2004 (RS 412.101).
 
 Gestione immobiliare e logistica della Confederazione
 
 172.010.21
 
+Art. 2044
+
+Capitolo 4: Compiti speciali dell’UFCL45
+Art. 21
+1 L’UFCL allestisce una perizia su edifici sussidiati o cofinanziati dalla Confedera-
+
+zione e calcola le spese delle installazioni che ne fanno parte.46
 2 Nel quadro dei compiti di cui al capoverso 1, fornisce la sua consulenza alle
 
 rispettive autorità che concedono sussidi.
@@ -781,40 +777,41 @@ rispettive autorità che concedono sussidi.
 zione, il coordinamento con gli ulteriori progetti di costruzione, la gestione dei
 crediti necessari, l’organizzazione dei concorsi e dei mandati diretti. Segue la realizzazione dei progetti risolvendo questioni di tecnica della costruzione e svolge i
 compiti amministrativi connessi alla loro realizzazione. Disciplina mediante convenzioni la sua collaborazione con l’Ufficio federale della cultura e con la Commissione
-federale delle belle arti.44
+federale delle belle arti.47
 4 Delega membri negli organi statutari della FIPOI (Fondation des immeubles pour
 
-les organisations internationales) a Ginevra.45
+les organisations internationales) a Ginevra.48
 
 Capitolo 5: Disposizioni finali
 Art. 22
 
-Disposizioni d’esecuzione46
+Disposizioni d’esecuzione49
 
 1 Gli OCI emanano, per la loro sfera di competenze, le istruzioni necessarie all’ese-
 
 cuzione della presente ordinanza nell’ambito della gestione immobiliare. Sono fatti
 salvi gli articoli 6 e 14.
-2 L’UFCL emana istruzioni per il settore della logistica.47 È fatta salva l’O del
+2 L’UFCL emana istruzioni per il settore della logistica.50 È fatta salva l’O del
 
-23 febbraio 200048 sull’informatica nell’Amministrazione federale (OIAF).49
-3 Il COCIC definisce l’organizzazione dettagliata per la propria sfera di competen-
-
-ze.50
-Art. 23
-
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° gennaio 1999.
+23 febbraio 200051 sull’informatica nell’Amministrazione federale (OIAF).52
 
 44
+
 45
 46
 47
 48
 49
 50
+51
+52
 
+Abrogato dal n. 2 del cpv. 2 dell’art. 30 della O del 22 nov. 2006 concernente
+l’organizzazione degli acquisti pubblici della Confederazione, con effetto dal
+1° gen. 2006 (RS 172.056.15).
+Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
+Nuovo testo giusta il n. II 1 dell’all. all’O del 19 nov. 2003 sulla formazione
+professionale, in vigore dal 1° gen. 2004 (RS 412.101).
 Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
 Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
 Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
@@ -823,9 +820,26 @@ Nuovo testo del per. giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
 (RS 172.010.58).
 Nuovo testo del per. giusta il n. II 3 dell’all. dell’O del 23 feb. 2000 sull’informatica
 nell’Amministrazione federale, in vigore dal 1° apr. 2000 [RU 2000 1227].
-Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
 
 11
+
+172.010.21
+
+Organizzazione dell'Amministrazione federale
+
+3 Il COCIC definisce l’organizzazione dettagliata per la propria sfera di competenze.53
+
+Art. 23
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° gennaio 1999.
+
+53
+
+12
+
+Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
 
 Approvazione finale
 Decisione o livello decisionale
@@ -835,9 +849,9 @@ Pa
 i
 C
 
-12
+13
 
-51
+54
 
 D3
 
@@ -886,6 +900,11 @@ AFF
 
 Proposta
 
+Allegato 154
+(art. 6 cpv. 1 lett. b)
+
+172.010.21
+
 Pr
 
 Introdotto dal n. II 2 dell’all. all’O del 19 nov. 2003 sul settore dei PF, in vigore dal 1° gen. 2004 (RS 414.110.3).
@@ -921,14 +940,9 @@ E
 
 Legenda:
 
-Allegato 151
-(art. 6 cpv. 1 lett. b)
-
-Organizzazione dell'Amministrazione federale
-
 Responsabilità in materia di gestione immobiliare nel settore dei PF (diagramma delle funzioni)
 
-172.010.21
+Gestione immobiliare e logistica della Confederazione
 
 D2
 i
@@ -938,13 +952,7 @@ D3
 
 D
 
-D
-
-Operazioni immobiliari
-Acquisto/vendita
-Decisione acquisto < 1 milione di fr.
-
-13
+14
 
 D
 
@@ -960,10 +968,12 @@ D
 E
 Pa
 
-Nuove costruzioni, ristrutturazione, manutenzione e smantellamento
-Richiesta credito d’esecuzione (allegato «Costruzioni», messaggio sul
-preventivo)
-Conteggio finale
+OCI
+settore dei PF
+
+Operazioni immobiliari
+Acquisto/vendita
+Decisione acquisto < 1 milione di fr.
 
 DFI
 
@@ -974,12 +984,27 @@ D3
 i
 i
 
-i
-i
-
 E
 
 UFCL
+
+i
+i
+
+AFF
+
+Nuove costruzioni, ristrutturazione, manutenzione e smantellamento
+Richiesta credito d’esecuzione (allegato «Costruzioni», messaggio sul
+preventivo)
+Conteggio finale
+
+CF
+
+D
+
+Parlamento
+
+Organizzazione dell'Amministrazione federale
 
 Valutazione/capitolati d’oneri
 Valutazione del piano d’azione, approvazione dei capitolati d’oneri
@@ -1001,30 +1026,9 @@ Gestione operativa
 Statistiche sulle costruzioni per l’Ufficio federale di statistica
 Inventario degli immobili della Confederazione
 
-AFF
-
-OCI
-settore dei PF
-
-CF
-
 Compito / attività
 
-Parlamento
-
 172.010.21
-
-Gestione immobiliare e logistica della Confederazione
-
-A
-
-Decisione acquisto > 1 milione di franchi (Allegato Costruzioni, messaggio sul preventivo)
-Decisione di vendita (documentazione completa, prezzo compreso)
-Locazione e affitto
-Servitù immobiliari/diritti di compera
-Acquisizione/concessione servitù immobiliari, acquisizione diritti di
-compera
-Concessione diritti di compera
 
 i
 i
@@ -1035,9 +1039,12 @@ Costi/rilevazione delle prestazioni, indicatori
 Gestione infrastrutturale degli edifici
 Costi/rilevazione delle prestazioni, indicatori
 
-14
+15
 
 i
+
+Occupazione e utilizzo degli immobili
+Indicatori sull’occupazione
 
 D
 
@@ -1045,26 +1052,20 @@ A
 
 C
 
-UFCL
-
-Occupazione e utilizzo degli immobili
-Indicatori sull’occupazione
+i
 
 D
 
 C
 
-AFF
+Gestione degli immobili
+Indicatori sulla gestione
 
-i
+Gestione operativa degli immobili
 
 D3
 
-CF
-
 D2
-
-DFI
 
 E
 
@@ -1083,62 +1084,77 @@ E
 
 D1
 
+A
+
+DFI
+
+Decisione acquisto > 1 milione di franchi (Allegato Costruzioni, messaggio sul preventivo)
+Decisione di vendita (documentazione completa, prezzo compreso)
+Locazione e affitto
+Servitù immobiliari/diritti di compera
+Acquisizione/concessione servitù immobiliari, acquisizione diritti di
+compera
+Concessione diritti di compera
+
+UFCL
+
 OCI
 settore dei PF
 
-Organizzazione dell'Amministrazione federale
-
-Gestione degli immobili
-Indicatori sulla gestione
-
-Gestione operativa degli immobili
+AFF
 
 Parlamento
 
 Compito / attività
 
-172.010.21
+CF
 
 172.010.21
 
 Gestione immobiliare e logistica della Confederazione
 
-Allegato 252
+172.010.21
+
+Organizzazione dell'Amministrazione federale
+
+Allegato 255
 
 Abrogazioni e modifiche del diritto previgente
 1. Sono abrogate:
 a.
 
-l’ordinanza del 18 dicembre 199153 sulle costruzioni federali;
+l’ordinanza del 18 dicembre 199156 sulle costruzioni federali;
 
 b.
 
-l’ordinanza del 21 dicembre 199454 sull’Ufficio centrale federale degli stampati e del materiale.
+l’ordinanza del 21 dicembre 199457 sull’Ufficio centrale federale degli stampati e del materiale.
 
-2. L’ordinanza dell’11 dicembre 199555 sugli acquisti pubblici
+2. L’ordinanza dell’11 dicembre 199558 sugli acquisti pubblici
 è modificata come segue:
 Art. 61 cpv. 3
 ...
 Art. 65
 ...
 
-3. L’ordinanza del 13 gennaio 199356 sul settore dei Politecnici federali
+3. L’ordinanza del 13 gennaio 199359 sul settore dei Politecnici federali
 è modificata come segue:
 Art. 1 cpv. 1 lett. d, e, f e 2
 ...
 Art. 10 cpv. 2
 Abrogato
 
-4. L’ordinanza del 18 ottobre 199557 sull’organizzazione militare
+4. L’ordinanza del 18 ottobre 199560 sull’organizzazione militare
 è modificata come segue:
 Art. 13 lett. b
 ... RS 172.010
-52
-53
-54
 55
 56
 57
+58
+59
+60
+
+16
 
 Originario All..
 [RU 1992 366, 1997 2779 n. II 6]
@@ -1147,23 +1163,27 @@ RS 172.056.11. Le modifiche qui appresso sono inserite nel testo menzionato.
 [RU 1993 820, 1997 2495, 1999 704 n. II 10 1167 allegato n. 3. RU 2000 198 art. 31]
 [RU 1995 5275, 1999 1167 allegato n. 4. RU 2000 330 art. 18 cpv. 1 lett. a]
 
-15
+Gestione immobiliare e logistica della Confederazione
 
 172.010.21
-
-Organizzazione dell'Amministrazione federale
 
 Art. 43 lett. b
 ...
 
-5. L’ordinanza dell’11 giugno 199058 sulle finanze della Confederazione
+5. L’ordinanza dell’11 giugno 199061 sulle finanze della Confederazione
 è modificata come segue:
 Art. 30 cpv. 1 secondo periodo
 ...
 
-58
-
-16
+61
 
 [RU 1990 996, 1993 820 all. n. 4, 1995 3204, 1996 2243 I 42 3043,, 2000 198 art. 32 n. 1,
 2001 267 art. 33 n. 2, 2003 537, 2004 4471 art. 15. RU 2006 1295 art. 76].
+
+17
+
+172.010.21
+
+18
+
+Organizzazione dell'Amministrazione federale
