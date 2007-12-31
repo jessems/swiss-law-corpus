@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "481.4.11"
 title: "Verordnung über das Konservatorium"
 lang: "de"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/27339/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/27340/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5894"
 format: "pdf"
 ---
@@ -56,7 +56,6 @@ werden.
 
 Kultur und Sport (die Direktion) angestellt und untersteht dem Amt für
 Kultur (das Amt).
-
 Art. 4
 
 Kommission
@@ -122,7 +121,7 @@ geheime Abstimmung durchgeführt, wenn ein Mitglied es verlangt.
 4 Über die Beratungen der Kommission wird Protokoll geführt.
 Art. 7
 d) Büro
-1 Das Büro der Kommission setzt sich aus der Präsidentin oder dem
+Das Büro der Kommission setzt sich aus der Präsidentin oder dem
 Präsidenten, der Vizepräsidentin oder dem Vizepräsidenten und drei
 weiteren Kommissionsmitgliedern zusammen, die die Kommission selbst
 bezeichnet. Die Direktorin oder der Direktor und die Vertreterin oder der
@@ -130,6 +129,8 @@ Vertreter der Direktion können mit beratender Stimme an den Sitzungen
 teilnehmen.
 2 Das Büro prüft die von der Kommission zu behandelnden Geschäfte im
 Voraus und stellt ihr Anträge.
+1
+
 2. KAPITEL
 Musikschule (MS)
 1. Organisation
@@ -164,8 +165,11 @@ Abteilungsleiterin oder der Abteilungsleiter tätig ist.
 4 Die Aufgaben der Abteilungsleiterinnen und -leiter werden in einem von
 der Direktion beschlossenen Pflichtenheft festgelegt.
 Art. 10
+
 Abteilungsleiterkonferenz
+
 1 An der Abteilungsleiterkonferenz nehmen die Abteilungsleiterinnen und
+
 -leiter aller an der MS unterrichteten Fächer teil. Sie wird von der
 Direktorin oder vom Direktor präsidiert.
 2 Die Konferenz trägt die hauptsächliche Verantwortung für die Qualität
@@ -182,7 +186,7 @@ werden, wenn die Direktion oder drei Mitglieder es verlangen.
 6 Über die Beratungen der Konferenz wird Protokoll geführt.
 Art. 11
 Fachkonferenz
-1 Die Abteilungsleiterinnen und -leiter berufen mindestens zweimal im
+Die Abteilungsleiterinnen und -leiter berufen mindestens zweimal im
 Jahr eine Fachkonferenz mit den Dozentinnen und Dozenten ein, die die
 Fächer der Abteilung unterrichten, für die sie verantwortlich sind.
 2 Die Fachkonferenz sorgt für die Koordination der pädagogischen Ziele,
@@ -190,6 +194,8 @@ der Inhalte und der Unterrichtsmethoden jedes Fachs. Sie kann zur
 Verteilung der Schülerinnen und Schüler und zur Wahl der
 Abteilungsleiterin oder des Abteilungsleiters angehört werden.
 3 Über die Beratungen der Fachkonferenz wird Protokoll geführt.
+1
+
 4
 
 Konservatorium – V
@@ -216,7 +222,7 @@ Präsidentin oder der Präsident es für nötig erachtet.
 6 Über die Beratungen des Direktionsrats wird Protokoll geführt.
 Art. 13
 Verwaltungsbüro
-1 Das Verwaltungsbüro setzt sich aus den für die Verwaltung der MS
+Das Verwaltungsbüro setzt sich aus den für die Verwaltung der MS
 verantwortlichen Mitarbeiterinnen und Mitarbeitern zusammen. Es wird
 von der Direktorin oder vom Direktor, im Verhinderungsfall von der
 Verwaltungsadjunktin oder vom Verwaltungsadjunkten präsidiert.
@@ -226,13 +232,14 @@ Geschäfte.
 nötig erachtet.
 4 Seine besonderen Aufgaben werden in einem Pflichtenheft festgelegt, das
 von der Direktion auf Antrag des Amts genehmigt wird.
+1
+
 2. Ausbildung und Unterricht
 Art. 14
 Ausbildungsstufen
 Die MS erteilt Musikunterricht auf den folgenden Stufen:
 a) Unterstufe;
 b) Mittelstufe;
-
 5
 
 Konservatorium – V
@@ -271,13 +278,17 @@ Die Zulassung der Schülerinnen und Schüler zu den Prüfungen und die
 Erteilung von Zertifikaten und Diplomen werden in einem separaten
 Reglement geregelt.
 Art. 19
+
 Schuljahr
+
 1 Das administrative Schuljahr umfasst zwei Semester. Es beginnt am 1.
+
 September und endet am 31. August.
-2 Das Schuljahr umfasst mindestens 37 Unterrichtswochen. Es beginnt
+Das Schuljahr umfasst mindestens 37 Unterrichtswochen. Es beginnt
 zwischen dem 15. August und dem 15. September.
 3 Der Schulkalender und die Bestimmungen über die Anzahl und Dauer der
 Lektionen werden von der Direktion festgelegt.
+2
 
 6
 
@@ -296,20 +307,28 @@ Schülerinnen und Schüler berücksichtigt.
 offiziell anerkannten Dozentinnen und Dozenten zu.
 Art. 21
 b) Ausbildungsstufen
-1 Die Direktorin oder der Direktor bestimmt, auf welcher Stufe eine
+Die Direktorin oder der Direktor bestimmt, auf welcher Stufe eine
 Dozentin oder ein Dozent Unterricht erteilen darf.
 2 Für diese Entscheidung stützt sich die Direktorin oder der Direktor auf
 Kriterien und auf ein Verfahren, die sie oder er zuvor der Direktion zur
 Genehmigung vorgelegt hat.
 3 Die Direktorin oder der Direktor legt für jede Ausbildungsstufe die
 Anzahl und die Dauer der Lektionen fest.
+1
+
 Art. 22
+
 c) Unterrichtsorte
+
 1 Die Direktorin oder der Direktor legt zu Beginn jedes Schuljahrs die
+
 Unterrichtsorte der Dozentinnen und Dozenten fest.
+
 2 Die Dozentinnen und Dozenten sind auf Verlangen der Direktorin oder
+
 des Direktors verpflichtet, Lektionen an einem dezentralen Unterrichtsort
 zu erteilen.
+
 Art. 23
 Sitz der Musikschule
 Die MS erteilt ihre Kurse am Sitz des Konservatoriums in Granges-Paccot,
@@ -344,12 +363,18 @@ Kaufen Dritte für einen Unterrichtsort Instrumente für den
 gemeinschaftlichen Gebrauch, so kann das Konservatorium daran einen
 Beitrag von bis zu 20 % leisten.
 Art. 25
+
 b) Örtliche Verantwortliche
+
 1 Die oder der örtliche Verantwortliche ist in Zusammenarbeit mit der MS
+
 für die administrative Organisation eines Unterrichtsorts veantwortlich.
+
 2 Sie oder er nimmt an den Informations- und Koordinationssitzungen teil,
+
 die von der Direktorin oder vom Direktor einberufen werden.
 3. Schülerinnen und Schüler
+
 Art. 26
 Einschreibung
 Neue Schülerinnen und Schüler schreiben sich innerhalb der von der MS
@@ -358,11 +383,13 @@ werden für das folgende Schuljahr automatisch wieder eingeschrieben,
 wenn sie sich nicht schriftlich abmelden.
 Art. 27
 Zulassung
-1 Die Direktorin oder der Direktor entscheidet, zu welcher Stufe eine
+Die Direktorin oder der Direktor entscheidet, zu welcher Stufe eine
 Schülerin oder ein Schüler zugelassen wird.
 2 Sie oder er kann besondere Bedingungen für die Zulassung der
 Schülerinnen und Schüler zu einer Ausbildungsstufe festlegen. Diese
 Bestimmungen werden der Direktion zur Genehmigung vorgelegt.
+1
+
 Art. 28
 
 Ausschluss
@@ -396,9 +423,13 @@ c) Suspendierung;
 d) Ausschluss.
 4. Dozentinnen und Dozenten
 Art. 30
+
 Dienstverhältnis
+
 1 Die Dozentinnen und Dozenten werden von der Direktion angestellt.
-2 Sie unterstehen der Gesetzgebung über das Dienstverhältnis des
+2
+
+Sie unterstehen der Gesetzgebung über das Dienstverhältnis des
 Staatspersonals sowie den besonderen reglementarischen Bestimmungen
 für das Lehrpersonal der Direktion für Erziehung, Kultur und Sport.
 Vorbehalten bleiben die besonderen Bestimmungen dieser Verordnung.
@@ -412,14 +443,17 @@ des Reglements vom 17. Dezember 2002 über das Staatspersonal (StPR)
 werden von der Direktorin oder vom Direktor ausgeübt.
 2 Die übrigen den Dienstchefinnen und Dienstchefs vom StPR
 übertragenen Befugnisse werden vom Amt ausgeübt.
-
 Art. 32
 Wöchentliche Unterrichtseinheiten der Lehrpersonen
 Ein Vollpensum umfasst 26 Lektionen pro Woche.
 Art. 33
+
 Fahrt zum Arbeitsort
+
 1 Die Dozentinnen und Dozenten werden für die Fahrten an die dezentralen
+
 Unterrichtsorte entschädigt.
+
 9
 
 Konservatorium – V
@@ -433,13 +467,15 @@ Reglements vom 6. Juli 2004 für das Lehrpersonal, das der Direktion für
 Erziehung, Kultur und Sport untersteht (LPR), und aufgrund der
 zusätzlichen Kilometer zur Strecke zwischen dem Wohnort der
 Dozentinnen und Dozenten und ihrem Arbeitsort.
-
 3. KAPITEL
 Musikhochschule (MHS)
 1. Organisation
 Art. 34
+
 Ordentliche Dozentinnen und Dozenten
+
 1 Die Direktion bezeichnet für jeden Unterrichtsbereich in der Berufsklasse
+
 eine ordentliche Dozentin oder einen ordentlichen Dozenten. In Bereichen,
 in denen der Unterricht wenig entwickelt ist, kann die Direktion darauf
 verzichten.
@@ -449,8 +485,11 @@ künstlerischen, pädagogischen und Forschungsbereich.
 3 Ihre Aufgaben werden in einem von der Direktion auf Antrag des Amts
 beschlossenen Pflichtenheft festgelegt.
 Art. 35
+
 Konferenz der ordentlichen Dozentinnen und Dozenten
+
 1 Der Konferenz der ordentlichen Dozentinnen und Dozenten gehören die
+
 ordentlichen Dozentinnen und Dozenten der an der MHS unterrichteten
 Fächer an. Sie wird von der Direktorin oder vom Direktor präsidiert.
 2 Sie trägt die Hauptverantwortung für die Qualität des MHS-Unterrichts.
@@ -495,12 +534,14 @@ wenn die Kandidatin oder der Kandidat ausserordentliches Talent zeigt.
 werden, legt die Direktion die Höchstdauer des Studiums an der MHS fest.
 Art. 39
 Gleichwertigkeit
-1 Unter Vorbehalt interkantonaler oder internationaler Vereinbarungen
+Unter Vorbehalt interkantonaler oder internationaler Vereinbarungen
 entscheidet die Direktorin oder der Direktor über die Anerkennung von
 Ausweisen anderer Musikschulen.
 2 Sie oder er kann die Anerkennung eines Ausweises vom Bestehen einer
 Prüfung abhängig machen, deren Inhalt und Modalitäten sie oder er
 festlegt.
+1
+
 Art. 40
 Struktur
 Die MHS setzt sich aus den Berufsklassen zusammen; diese gliedern sich
@@ -550,8 +591,11 @@ d) Studiengang IV
 Zertifikat für Chor- und Blasmusikleitung
 e) Bachelor-Stud.-gang Bachelor of Arts in Music.
 Art. 43
+
 Weitere Leistungen
+
 1 Die MHS ermöglicht ihren Dozentinnen und Dozenten den Besuch von
+
 Weiterbildungskursen; sie bietet zudem ein Jahresprogramm an
 (Nachdiplomkurse), das sie selber oder in Zusammenarbeit mit anderen
 Partnern organisiert.
@@ -626,8 +670,11 @@ Schülerinnen und Schüler zugelassen werden.
 oder einen Schüler in einer Unterrichtsstufe festlegen. Diese
 Bestimmungen müssen der Direktion zur Genehmigung vorgelegt werden.
 Art. 50
+
 Externe Verpflichtungen
+
 1 Ausserhalb der MHS dürfen sich Schülerinnen und Schüler nur mit dem
+
 Einverständnis der Direktorin oder des Direktors als Solistinnen oder
 Solisten verpflichten lassen.
 2 Solche Verpflichtungen sowie die Beteiligung an einem Ensemble (Chor,
@@ -638,14 +685,18 @@ Urlaub
 Die Direktorin oder der Direktor kann aus triftigen Gründen Urlaub
 gewähren.
 Art. 52
+
 Ausschluss
+
 1 Die Direktorin oder der Direktor kann Schülerinnen und Schüler, die die
+
 für eine ordnungsgemässe Befolgung des Programms nötige Begabung
 oder den erforderlichen Fleiss vermissen lassen, vom Unterricht
 ausschliessen.
 2 Vor dem Entscheid hört sie oder er die zuständigen Dozentinnen und
 Dozenten sowie die betreffenden Schülerinnen und Schüler oder, wenn
 diese minderjährig sind, ihre Eltern an.
+
 Art. 53
 Disziplinarstrafen
 Bei Verstössen gegen die Ordnung der MHS kann die Direktorin oder der
@@ -681,9 +732,12 @@ d) Korrepetitorinnen und Korrepetitore.
 jeder Kategorie werden in einem von der Direktion beschlossenen
 Pflichtenheft festgehalten.
 Art. 55
+
 Dienstverhältnis
+
 1 Die Dozentinnen und Dozenten werden von der Direktion angestellt.
 2 Die Dozentinnen und Dozenten der MHS unterstehen der Gesetzgebung
+
 für das Staatspersonal; vorbehalten bleiben besondere reglementarische
 Vorschriften.
 Art. 56
@@ -731,8 +785,11 @@ Als junge Schülerinnen und Schüler einer Gemeinde gelten Personen, die
 das 18. Altersjahr noch nicht vollendet haben, auf dem Gemeindegebiet
 wohnhaft und an der MS eingeschrieben sind.
 Art. 61
+
 d) Rechnungseinheit
+
 1 Die Rechnungseinheit, die zur Ermittlung des jährlichen Anteils einer
+
 Gemeinde dient, ist die halbe Unterrichtsstunde, die den jungen
 Schülerinnen und Schülern aus dem Gemeindegebiet erteilt wird.
 2 Ändern junge Schülerinnen und Schüler den Wohnsitz während des
@@ -757,11 +814,13 @@ Konservatorium – V
 
 Einsprachen gegen diese Liste können innerhalb von 30 Tagen nach
 Empfang an das Konservatorium gerichtet werden.
-
 Art. 63
+
 Kurs- und Prüfungsgebühren
+
 1 Die Kurs- und Prüfungsgebühren werden in einer Verordnung festgelegt.
 2 Den Schülerinnen und Schülern wird jedes Semester, in der Regel im
+
 November und im April, Rechnung gestellt. Die Gebühren sind innert 30
 Tagen nach Empfang der vom Konservatorium ausgestellten Rechnung zu
 bezahlen.
@@ -808,8 +867,11 @@ Sie ist zusätzlich zu der in Artikel 65 vorgesehenen Gebühr zu entrichten.
 2 Ausgenommen von dieser Zusatzgebühr sind Schülerinnen und Schüler,
 die in einer Schule des Kantons regulär eingeschrieben sind.
 Art. 67
+
 Herabsetzung der Gebühren
+
 1 Sind aus einer Familie zwei oder mehr minderjährige Kinder, die in der
+
 MS eingeschrieben sind, noch in Ausbildung, so werden die Gebühren für
 alle Kinder herabgesetzt, und zwar ab dem zweiten Kind um 10 %, ab dem
 dritten Kind um 20 %.
@@ -872,7 +934,7 @@ Beschwerde einreichen.
 Art. 70
 c) Entscheide der Direktion
 Gegen Entscheide der Direktion kann innert
-Verwaltungsgericht Beschwerde eingereicht werden.
+Kantonsgericht Beschwerde eingereicht werden.
 
 30
 
@@ -906,7 +968,7 @@ erklärt oder Verfahrenskosten auferlegt werden.
 
 Art. 72
 b) Klageverfahren
-1 Die Klage muss schriftlich bei der zuständigen Behörde eingereicht
+Die Klage muss schriftlich bei der zuständigen Behörde eingereicht
 werden; bei Klagen gegen Handlungen oder Unterlassungen von
 Dozentinnen und Dozenten und Abteilungsleiterinnen und -leitern ist dies
 die Direktorin oder der Direktor; bei Klagen gegen Handlungen oder
@@ -922,6 +984,8 @@ die Untersuchung der Klage entstanden sind, insbesondere die Kosten für
 die Beweisführung, die Fahrkosten und die Honorare Dritter, können der
 klagenden Partei auferlegt werden, wenn die Klage mutwillig oder
 missbräulich ist.
+1
+
 Art. 73
 Angabe der Rechtsmittel
 Schriftliche Entscheide, die die Stellung einer Schülerin oder eines
