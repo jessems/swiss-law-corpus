@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "800.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2007-02-01"
-source: "https://www.lexfind.ch/tolv/98233/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/98235/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19255"
 format: "pdf"
 ---
@@ -1034,18 +1034,19 @@ Aufgehoben
 - 22 Art. 113 Pflegeheime für Betagte
 Der Kanton beteiligt sich mit 30 Prozent der berücksichtigten Ausgaben an
 den Investitionsausgaben der Pflegeheime für Betagte.
-Art. 114 Sozialmedizinische Zentren
+Art. 1143 Sozialmedizinische Zentren
 Der Kanton beteiligt sich mit 50 Prozent der berücksichtigten Ausgaben an
 den Investitionsausgaben der Sozialmedizinischen Zentren. Der Saldo wird
-durch die Gemeinden gedeckt.
+durch die Gemeinden gedeckt, mit Ausnahme der über die Betriebsrechnung
+finanzierten Investitionen.
 Art. 115 bis 1242
 Aufgehoben
 Art. 1251 Pflegeheime für Betagte
 Die Beteiligung des Kantons an den Betriebsausgaben der Pflegeheime für
 Betagte beträgt 30 Prozent der berücksichtigten Ausgaben, gestützt auf periodischen Erhebungen und entsprechend der Planung.
-Art. 126 Sozialmedizinische Zentren
-1
-Die Beteiligung des Kantons an den Betriebsausgaben der sozialmedizinischen Zentren beträgt 50 Prozent des Überschusses der berücksichtigten Ausgaben. Der Saldo wird durch die Gemeinden übernommen.
+Art. 1263 Sozialmedizinische Zentren
+1 Die Beteiligung des Kantons an den Betriebsausgaben der sozialmedizinischen Zentren beträgt 62,5 Prozent des Überschusses der berücksichtigten
+Ausgaben. Der Saldo wird durch die Gemeinden übernommen.
 2
 Der Kanton kann sich, bis zu 30 Prozent der berücksichtigten Ausgaben, an
 den Ausgaben anderer sozialmedizinischer Organisationen oder Institutionen
@@ -1069,12 +1070,13 @@ Die Definitionen der interkantonalen Vereinbarung über die Kontrolle der
 Heilmittel (die Konvention) und des entsprechenden Ausführungsreglementes
 sowie der Bundesgesetzgebung, namentlich betreffend die Arzneimittel und
 die Medizinprodukte, sind anwendbar.
-2
-Inverkehrsetzung im Sinne dieses Gesetzes umfasst die Herstellung, die Zubereitung, den Besitz, das Anbieten zwecks Verkaufs, die Vermittlung, den
-Kauf, den Verkauf und die Lieferung.
 
 800.1
-- 23 Art. 133 Blut und Blutprodukte
+- 23 2
+
+Inverkehrsetzung im Sinne dieses Gesetzes umfasst die Herstellung, die Zubereitung, den Besitz, das Anbieten zwecks Verkaufs, die Vermittlung, den
+Kauf, den Verkauf und die Lieferung.
+Art. 133 Blut und Blutprodukte
 Blut sowie Blutprodukte unterliegen diesem Gesetz im Rahmen der entsprechenden Bundesgesetzgebung.
 
 2. Kapitel: Bewilligung
@@ -1109,13 +1111,14 @@ Art. 137 c) Bedingungen
 1
 Eine Bewilligung zur Herstellung sowie zum Gross- oder Detailhandel von
 Arzneimitteln und Medizinprodukten wird nur erteilt, wenn der Gesuchsteller
-über die erforderlichen Titel, Qualifikationen und Kenntnisse sowie über angemessene Räumlichkeiten, Ausrüstungen und Einrichtungen verfügt.
+über die erforderlichen Titel, Qualifikationen und Kenntnisse sowie über an-
+
+800.1
+- 24 gemessene Räumlichkeiten, Ausrüstungen und Einrichtungen verfügt .
 2
 Der Staatsrat regelt auf dem Verordnungswege die Anforderungen, die an
 die einzelnen Tätigkeiten gestellt werden.
-
-800.1
-- 24 Art. 138 Verschreibung
+Art. 138 Verschreibung
 1
 Die Verschreibung von Arzneimitteln und Medizinprodukten ist, im Rahmen
 ihrer jeweiligen Kompetenzen, den Ärzten und Zahnärzten vorbehalten, die
@@ -1155,13 +1158,13 @@ a) Bekämpfung übertragbarer Krankheiten;
 b) Bekämpfung des Suchtmittelmissbrauchs;
 c) Kontrolle der Giftstoffe;
 d) Kontrolle der Lebensmittel und Gebrauchsgegenstände.
-2
+
+800.1
+- 25 2
+
 Die Gemeinden sind auf ihrem Gebiet zuständig für die öffentliche Hygiene.
 Beim Vollzug von gesundheitspolizeilichen Aufgaben arbeiten sie mit dem
 Kanton zusammen.
-
-800.1
-- 25 -
 
 1. Kapitel: Bekämpfung von übertragbaren Krankheiten
 Art. 144 Behörden
@@ -1200,13 +1203,12 @@ Mikrobiologische Untersuchungen, die zu epidemiologischen Zwecken
 durchgeführt werden, sind für Bewohner des Kantons unentgeltlich.
 2
 Wird ein Infektionsherd innerhalb eines Lebensmittel herstellenden, verarbeitenden, lagernden, befördernden oder verteilenden Geschäftes oder Unternehmens festgestellt, so werden die Kosten für die epidemiologische Untersuchung des Personals sowie die Desinfektionskosten diesem Unternehmen auferlegt.
-Art. 147 Meldepflicht
+
+800.1
+- 26 Art. 147 Meldepflicht
 Gesundheitsfachpersonen, die der Meldepflicht für übertragbare Krankheiten
 unterliegen, haben dem Kantonsarzt fristgerecht Meldung über Fälle solcher
 Krankheiten im Sinne der Bundesgesetzgebung zu erstatten.
-
-800.1
-- 26 -
 
 2. Kapitel: Bekämpfung des Suchtmittelmissbrauchs
 Art. 148 Behörden
@@ -1245,14 +1247,13 @@ Sie erarbeiten ein Hygienereglement, welches dem Staatsrat zur Genehmigung zu un
 Art. 152 Friedhöfe, Erdbestattungen, Feuerbestattung und Exhumierung
 1
 Die Friedhöfe fallen in die Zuständigkeit der Gemeinden. Sie sind, wie alle
-Begräbnisstätten, für die Belange der Erdbestattung, der Feuerbestattung, des
+
+800.1
+- 27 Begräbnisstätten, für die Belange der Erdbestattung, der Feuerbestattung, des
 Transports von Leichen sowie der Eingriffe an Leichen der Aufsicht des Departementes unterstellt.
 2
 Der Staatsrat regelt auf dem Verordnungsweg die Bedingungen der Erdbestattung, der Feuerbestattung, des Transports von Leichen sowie der Eingriffe
 an Leichen.
-
-800.1
-- 27 -
 
 10. Abschnitt: Strafbestimmungen und Rechtsmittel
 Art. 153 Verwaltungsstrafen
@@ -1289,16 +1290,16 @@ die Verwaltungsrechtspflege (VVRG) Anwendung.
 2
 Scheint jedoch der Sachverhalt genügend klar erstellt, so kann die Verwaltungsstrafe in erster Instanz ohne vorgängige Anhörung des Betroffenen ausgesprochen werden. Diesem steht das Rechtsmittel der Einsprache im Sinne
 von Artikel 34a ff. VVRG zur Verfügung.
-Art. 156 Strafen
+
+800.1
+- 28 Art. 156 Strafen
 1
 Mit Busse bis zu 100 000 Franken oder Haft bis zu drei Monaten, wobei
 diese Strafen kumulierbar sind, wird bestraft:
 a) wer sich, ohne über die entsprechenden Titel zu verfügen, als Vertreter
 eines Berufes ausgibt, um gutgläubige Dritte in vorsätzlicher Weise irrezuführen;
 b) wer ohne die entsprechende Bewilligung einen Beruf des Gesundheitswesens ausübt;
-
-800.1
-- 28 c) wer gegen Bestimmungen dieses Gesetzes oder seiner Ausführungsverordnungen verstösst.
+c) wer gegen Bestimmungen dieses Gesetzes oder seiner Ausführungsverordnungen verstösst.
 2
 Bei wiederholter Begehung kann die Busse verdoppelt werden.
 3
@@ -1333,15 +1334,15 @@ a) aufgehoben
 b) aufgehoben
 b) Das Gesetz vom 6. Oktober 1976 über das Verwaltungsverfahren und die
 Verwaltungsrechtspflege: Art. 75 Buchstabe f: gegen die Entscheide in Sachen Gesundheitsplanung.
-Art. 161 Übergangsbestimmungen
-1
-Die subventionierten Spitäler verfügen über eine Frist von fünf Jahren ab
-Inkrafttreten dieses Gesetzes, um einen öffentlich-rechtlichen oder privatrechtlichen Gemeindeverband im Sinne von Art. 98 lit. f dieses Gesetzes zu
-bilden.
 
 800.1
--12
-
+- 29 Art. 161 Übergangsbestimmungen
+1
+Die subventionierten Spitäler verfügen über eine Frist von fünf Jahren ab
+Inkrafttreten dieses Gesetzes, um einen öffentlich-rechtlichen oder
+privatrechtlichen Gemeindeverband im Sinne von Art. 98 lit. f dieses Gesetzes
+zu bilden.
+2
 Die den Pflegeheimen für Betagte durch das Departement für Sozialdienste
 vor dem 31. Dezember 1995 genehmigten Subventionen der Investitionsausgaben verbleiben zu Lasten dieses Departementes.
 3
@@ -1378,7 +1379,7 @@ Art. 162
 1
 Dieses Gesetz untersteht dem fakultativen Referendum.
 2
-Der Staatsrat setzt den Zeitpunkt des Inkrafttretens dieses Gesetzes fest 1.
+Der Staatsrat setzt den Zeitpunkt des Inkrafttretens dieses Gesetzes fest.
 So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 9. Februar
 1996.
 Der Präsident des Grossen Rates: Jean-René Fournier
@@ -1392,6 +1393,9 @@ Gesundheitsgesetz vom 9. Februar 1996
 2
 Änderung vom 12. Oktober 2006: a. Art. 95 bis
 112, 115 bis 124, 127 bis 130
+3
+Änderung vom 13. September 2007: n.W.: Art.
+114, 126 (gültig bis 31.12.2010)
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
 Publikation
@@ -1406,3 +1410,7 @@ GS/VS 2003, 39
 Abl. Nr. 43/2006
 
 1.2.2007
+
+Abl. Nr. 52/2007
+
+1.1.2008
