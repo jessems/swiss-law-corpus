@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "634.2.11"
 title: "Ausführungsbeschluss zum Bundesgesetz über die Verrechnungssteuer"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/18984/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/18987/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4417"
 format: "pdf"
 ---
@@ -112,20 +112,26 @@ Steuern bezahlt sind, bei Konkurs, für das nach der Konkurseröffnung
 fällige Einkommen, und im Allgemeinen in allen Fällen, in denen das
 Verrechnungsverfahren nicht möglich ist (Art. 31 Abs. 1 VStG).
 Art. 7
-Rechtsmittel a) Grundsatz
+
+Rechtsmittel
+a) Grundsatz
 1 Gegen den Rückerstattungsentscheid kann bei der Steuerverwaltung
 schriftlich Einsprache erhoben werden (Art. 53 und 55 VStG).
-2 Der Einspracheentscheid ist mit Beschwerde an das Verwaltungsgericht
+2 Der Einspracheentscheid ist mit Beschwerde an das Kantonsgericht
 anfechtbar (Art. 54 und 55 VStG).
 Art. 8
+
 b) Verfahren
+
 1 Das Verfahren richtet sich nach der Gesetzgebung des Bundes oder, wenn
+
 der Rückerstattungsentscheid mit einer Veranlagungsverfügung verbunden
 wurde (Art. 55 VStG), durch die sinngemässe Anwendung der
 Rechtsmittelbestimmungen des Gesetzes über die direkten Kantonssteuern
 (DStG), mit Ausnahme der Bestimmungen über die Einsprache und die
 Beschwerde der Gemeinde.
 2 Im Übrigen gilt das Gesetz über die Verwaltungsrechtspflege.
+
 Art. 9
 Abrechnung
 1 Die Steuerverwaltung führt Buch über sämtliche verrechnete oder
