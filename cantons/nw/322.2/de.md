@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "322.2"
 title: "Gesetz über den Schutz der Kulturdenkmäler"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/65924/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/65926/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12776"
 format: "pdf"
 ---
@@ -366,13 +366,32 @@ soweit über die ordentlichen Unterhaltskosten hinaus Mehraufwendungen entstehen
 
 Art. 27
 
-2. Bemessung
+2. Bemessung 9
 
-1 Der Regierungsrat setzt mit seinem Beschluss den Beitrag fest.
-2 Sichert der Bund einen Beitrag zu und macht er diesen von einer bestimmten Leistung des Kantons abhängig, geht
-diese Leistung zu Lasten des Kantons.
+1 Die Beitragsbemessung richtet sich nach der Bedeutung der zu schützenden Objekte und der Wirksamkeit der
+Massnahmen.
+2 Der Kanton leistet Beiträge an die beitragsberechtigten Kosten der vom Bund im Rahmen der
+Programmvereinbarung unterstützten Massnahmen. Die Leistung des Kantons beträgt höchstens:
+
+1.
+
+65 Prozent für Objekte von nationaler Bedeutung;
+
+2.
+
+50 Prozent für Objekte von regionaler Bedeutung;
+
+3.
+
+35 Prozent für Objekte von lokaler Bedeutung.
+
 3 Steht das geschützte Kulturobjekt im Eigentum des Kantons oder einer Gemeinde, wird der Beitragssatz um 5
-Prozent herabgesetzt.
+Prozent-Punkte herabgesetzt.
+4 Steht für die Restaurierung kein Anteil aus der Programmvereinbarung zur Verfügung, übernimmt der Kanton
+höchstens 25 Prozent der beitragsberechtigten Kosten; Abs. 3 bleibt vorbehalten.
+5 Verfügt der Bund im Einzelfall Finanzhilfen und macht er diese von einer bestimmten Leistung des Kantons abhängig,
+geht diese Leistung zu Lasten des Kantons.
+6 Der Regierungsrat legt den Beitrag fest.
 
 Art. 28
 
@@ -422,6 +441,7 @@ Verhalten bei Bau- und Grabarbeiten
 
 1 Werden bei Bau- und Grabarbeiten Bodenaltertümer entdeckt, ist dies unverzüglich der Fachstelle zu melden.
 2 Die Arbeiten an der Fundstelle sind sofort einzustellen. Der Fund ist bis zum Eintreffen einer von der Fachstelle
+
 autorisierten Fachkraft unverändert in seiner ursprünglichen Lage zu belassen. Diese Verpflichtung erlischt nach Ablauf
 von drei Arbeitstagen seit der Anzeige, sofern die Fachstelle die Fundstelle nicht schon vorher freigegeben hat.
 3 Die Fachstelle trifft die zur Bergung, Verwahrung und Dokumentation des Fundes notwendigen Vorkehrungen.
@@ -509,11 +529,15 @@ der Gebühren aus Lotteriebewilligungen;
 
 die weiteren Lotteriemittel, die im betreffenden Jahr nicht anderweitig verwendet wurden;
 
-3.
+3. 9
 
-die vom Landrat mit dem Voranschlag oder durch besonderen Beschluss bereitgestellten Mittel;
+die Finanzhilfen des Bundes;
 
-4.
+4. 9
+
+die vom Landrat bewilligten Mittel;
+
+5. 9
 
 die Zinsen des Fondsvermögens.
 
@@ -592,6 +616,7 @@ Art. 49
 Strafbestimmung
 
 Widerhandlungen gegen Bestimmungen dieses Gesetzes und der sich darauf stützenden Erlasse, Massnahmen und
+
 Verfügungen werden mit Busse 8 bestraft.
 IX.
 
@@ -657,3 +682,7 @@ NG 321.1
 8
 
 Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
+
+9
+
+Fassung gemäss Landratsbeschluss vom 24. Oktober 2007, A 2007, 1734, A 2008, 92; in Kraft seit 1. Januar 2008
