@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "411.3"
 title: "Gesetz über die Hilfs- und Sonderschulen"
 lang: "fr"
-version: "2001-06-01"
-source: "https://www.lexfind.ch/tolv/94800/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/94802/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18784"
 format: "pdf"
 ---
@@ -15,6 +15,7 @@ format: "pdf"
 Loi
 sur l'enseignement spécialisé
 du 25 juin 1986
+______________________________________________________________
 
 Le Grand Conseil du canton du Valais
 vu la loi cantonale du 4 juillet 1962 sur l'instruction publique;
@@ -69,7 +70,7 @@ Les personnes auxquelles sont confiées les responsabilités de l'enseignement
 ou l'application des mesures scolaires particulières, doivent être au bénéfice de
 la formation de base et de la formation continue prévues par le règlement.
 Art. 7
-Conseillers pédagogiques
+Conseillers pédago giques
 L'Office de l'enseignement spécialisé est assisté de conseillers nommés par le
 Conseil d'Etat.
 
@@ -212,19 +213,17 @@ Les jeunes qui ne peuvent suivre l'école ordinaire et qui doivent bénéficier
 411.3
 -6d'un soutien scolaire et éducatif à court, moyen ou long terme sont placés,
 avec l'accord des parents, dans des institutions scolaires spécialisées.
-Art. 27
+Art. 272
 Mesures
 Les institutions scolaires spécialisées offrent:
-a) les mesures de formation scolaire spéciale prévues par la législation fédérale sur l'assurance-invalidité, y compris celles mentionnées à l'article 31
-de la présente loi;
+a) les mesures de formation scolaire spéciale en internat ou en externat;
 b) l'éducation et l'enseignement spécialisé à l'intention des jeunes ayant des
 troubles du comportement ou souffrant d'autres troubles.
-Art. 28
+Art. 282
 Organisation
-L'organisation et l'exploitation des institutions scolaires spécialisés relevant de
-l'assurance-invalidité sont réglées par les directives de l'OFAS. Au besoin, le
-Conseil d'Etat les adapte et les complète.
-Pour les autres institutions scolaires spécialisées, le Conseil d'Etat s'en inspire.
+L’organisation et l’exploitation des institutions scolaires spécialisées sont
+réglées par les règlements en la matière et les directives du département.
+Alinéa 2: abrogé
 
 Chapitre 5: Mesures particulières
 Art. 291
@@ -254,12 +253,13 @@ Soutien pédagogique durant la scolarité obligatoire
 Durant la scolarité obligatoire, un soutien pédagogique peut être apporté aux
 élèves, en dehors des heures de classe, dans le but de favoriser leur développement, leur intégration scolaire ou de permettre de surmonter leurs difficultés
 passagères.
-
-411.3
--7Art. 33
+Art. 33
 Soutien pédagogique durant la formation post-scolaire
 Pour certains jeunes, et notamment pour ceux qui ont bénéficié de mesures
-particulières ou scolaires pendant la scolarité obligatoire, un soutien pédagogique peut être accordé, en cas de nécessité, durant leur formation professionnelle de base.
+particulières ou scolaires pendant la scolarité obligatoire, un soutien pédago-
+
+411.3
+-7gique peut être accordé, en cas de nécessité, durant leur formation professionnelle de base.
 Art. 34
 Enseignement à domicile ou en établissement hospitalier
 Le Département peut autoriser un jeune à recevoir l'enseignement à domicile
@@ -296,16 +296,29 @@ intégrés;
 f) les effectifs des classes à effectif réduit, ainsi que la composition de cellesci;
 g) l'organisation des classes de préapprentissage;
 h) la mise en place des mesures particulières;
+i) les institutions scolaires spécialisées;
+j) l'orientation scolaire et professionnelle.
 
 411.3
--8i) les institutions scolaires spécialisées;
-j) l'orientation scolaire et professionnelle.
-Art. 39
+-8Art. 39
 Droit de recours
 Les décisions administratives des autorités sont susceptibles de recours. La
 procédure de recours est réglée par la loi du 6 octobre 1976 sur la procédure et
 la juridiction administratives et par la loi du 4 juillet 1962 sur 1'instruction
 publique.
+Art. 39bis2 Dispositions transitoires
+Sur la base de l'article 197 chiffre 2 de la Constitution fédérale (dispositions
+transitoires pour la RPT), le canton assume, dès l'entrée en vigueur de l'arrêté
+fédéral du 3 octobre 2003 concernant la RPT, les prestations actuelles de l'assurance-invalidité en matière de formation scolaire spéciale (y compris l'éducation pédago-thérapeutique précoce selon l'article 19 LAI) jusqu'à ce que la
+stratégie cantonale en faveur de la formation scolaire spéciale soit approuvée,
+après consultation des milieux professionnels concernés, mais au minimum
+pendant trois ans.
+Cette disposition transitoire s'applique aux dispositions concrètes de la loi
+fédérale sur l'assurance-invalidité du 19 juin 1959, dans sa teneur en vigueur
+au 31 décembre 2007 (art. 19, 73 al. 1 et al. 2 lit. a LAI). Le droit à l'offre de
+base dans le domaine de la pédagogie spécialisée est garanti, pour ce qui relève des modalités, de la quantité et de la qualité des prestations, de manière
+analogue au droit fédéral qui a prévalu jusqu'à l'introduction de la présente
+disposition transitoire.
 Art. 40
 Entrée en vigueur
 La présente loi étant établie par voie de délégation, elle n'est pas soumise au
@@ -318,13 +331,25 @@ Intitulé et modifications
 
 Publication
 
-L sur l’enseignement spécialisé du 25 juin 1986 RO/VS 1986, 84
+L sur l’enseignement spécialisé du 25 juin 1986
 1
 O sur différentes structures en faveur de la jeunesse: a.: art. 31; n.t.: art. 29
-RO/VS 2001, 123
+2
+Modification du 13 septembre 2007: n.: art.
+39bis; n.t.: art. 27, 28 (valable jusqu’au
+31.12.2008)
 a.: abrogé; n .: nouveau; n.t.: nouvelle teneur
+
+RO/VS 1986, 84
 
 Entrée en
 vigueur
 1.9.1986
+
+RO/VS 2001, 123
+
 1.6.2001
+
+BO No 52/2007
+
+1.1.2008
