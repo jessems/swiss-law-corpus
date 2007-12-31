@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/443"
 title: "Ordinanza del 25 agosto 1999 sull'utilizzazione di organismi in sistemi chiusi (Ordinanza sull'impiego confinato, OIConf)"
 short: "OIConf"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/443/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-443-20070101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/443/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-443-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’utilizzazione di organismi in sistemi chiusi
 814.912
 
 (Ordinanza sull’impiego confinato, OIConf)
-del 25 agosto 1999 (Stato 5 dicembre 2006)
+del 25 agosto 1999 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 29b capoversi 2 e 3, 29f, 38 capoverso 3, 39 capoverso 1, 41
@@ -68,7 +68,7 @@ RS 814.911
 
 814.912
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 3 Per la protezione della popolazione e dell’ambiente da gravi danni in seguito a
 
@@ -222,7 +222,7 @@ RS 814.911
 
 814.912
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Sezione 2:
 Esigenze relative all’utilizzazione di organismi geneticamente
@@ -378,7 +378,7 @@ l’Ufficio federale competente ha approvato le deroghe.
 814.912
 Art. 11
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Garanzia della responsabilità civile
 
@@ -512,10 +512,6 @@ g.
 tiene un elenco delle attività notificate e autorizzate e raccoglie i risultati delle indagini secondo l’articolo 23; i verbali non devono contenere informazioni di carattere confidenziale, sono accessibili al pubblico e possono
 essere pubblicati per intero o per estratti;
 
-h.
-
-è il servizio d’informazione per le questioni concernenti:
-
 La designazione dell’unità amministrativa è stata adattata in applicazione
 dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
 modifica è stato tenuto conto in tutto il presente testo.
@@ -524,17 +520,17 @@ RS 832.321
 7
 
 814.912
-1.
-2.
-3.
+h.
+
 Art. 16
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
-lo svolgimento e lo stato delle procedure di notificazione e d’autorizzazione;
-i moduli, le direttive e le norme estere nonché gli indirizzi di contatto
+è il servizio d’informazione per le questioni concernenti:
+1. lo svolgimento e lo stato delle procedure di notificazione e d’autorizzazione;
+2. i moduli, le direttive e le norme estere nonché gli indirizzi di contatto
 all’interno dell’Amministrazione federale;
-l’elenco degli organismi classificati e dei sistemi di sicurezza biologica.
+3. l’elenco degli organismi classificati e dei sistemi di sicurezza biologica.
 Ufficio federale competente
 
 Per le decisioni necessarie nel quadro delle attività soggette all’obbligo di notificazione e d’autorizzazione è competente:
@@ -584,17 +580,17 @@ dall’inizio dell’esame per un’attività da eseguire per la prima volta, ed
 3 Se per l’esame della valutazione dei rischi devono essere forniti dati supplementari,
 
 il termine è prorogato di conseguenza.
-4 L’Ufficio federale competente trasmette la sua decisione al centro di contatto «Bio-
-
-tecnologia» della Confederazione.
 
 8
 
 Impiego confinato
 
-Art. 19
-
 814.912
+
+4 L’Ufficio federale competente trasmette la sua decisione al centro di contatto «Bio-
+
+tecnologia» della Confederazione.
+Art. 19
 
 Autorizzazione di modifica, di sostituzione o di omissione
 di determinate misure di sicurezza supplementari
@@ -654,7 +650,7 @@ della presente ordinanza e di altri atti legislativi.
 
 814.912
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Sezione 3: Sorveglianza del trasporto
 Art. 21
@@ -806,7 +802,7 @@ segnatamente:
 
 814.912
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 a.
 
@@ -870,7 +866,7 @@ ultima istanza o da terzi che adempiono compiti esecutivi dell’UFAM.
 RS 172.311
 Introdotto dal n. I 3 dell’O del 19 nov. 2003 concernente la modifica di ordinanze in
 relazione con la legge sull’ingegneria genetica (RU 2003 4793). Abrogato dal n. II 82
-dell'O dell'8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale
+dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale
 alla revisione totale dell’organizzazione giudiziaria federale, con effetto dal 1° gen. 2007
 (RU 2006 4705).
 
@@ -879,39 +875,7 @@ Impiego confinato
 814.912
 
 Capitolo 4: Disposizioni finali
-Art. 30
-
-Disposizioni transitorie
-
-1 Le attività con organismi geneticamente modificati o patogeni soggette all’obbligo
-
-di notificazione o d’autorizzazione possono essere eseguite senza notificazione o
-senza autorizzazione ancora sino al 31 ottobre 2000.
-2 Nelle aziende soggette all’ordinanza del 27 febbraio 199115 sulla protezione contro
-gli incidenti rilevanti (stato al 31 ott. 1999) prima dell’entrata in vigore della presente ordinanza, le attività con microrganismi geneticamente modificati o patogeni
-possono essere eseguite ancora sino al 31 ottobre 2002, senza che:
-
-a.
-
-vengano adottate le misure di sicurezza necessarie secondo l’articolo 10, se
-sono già stati presi i provvedimenti di sicurezza ai sensi dell’ordinanza sulla
-protezione contro gli incidenti rilevanti (stato al 31 ott. 1999);
-
-b.
-
-sia garantita la responsabilità civile.
-
-3 Le attività con tutti gli altri organismi geneticamente modificati, assegnate alla
-
-classe 1 o 2, possono essere eseguite ancora sino al 31 ottobre 2001, senza che vengano adottate le misure di sicurezza necessarie secondo l’articolo 10, se sono già
-stati presi i provvedimenti di sicurezza ai sensi della direttiva del 18 settembre
-199516 della Commissione svizzera interdisciplinare per la sicurezza biologica nella
-ricerca e nelle sue applicazioni tecniche.
-4 Le attività con tutti gli altri organismi patogeni geneticamente non modificati, che
-
-sono iniziate prima dell’entrata in vigore della presente ordinanza e che sono state
-assegnate alla classe 2, possono essere eseguite ancora sino al 31 ottobre 2001, senza
-che vengano adottate le misure di sicurezza necessarie secondo l’articolo 10.
+Art. 3015
 Art. 31
 
 Entrata in vigore
@@ -919,16 +883,15 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 1° novembre 1999.
 
 15
-16
 
-RS 814.012
-Distribuzione: UFAM, 3003 Berna.
+Abrogato dal n. IV 35 dell'O del 22 ago. 2007 concernente l'aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
 13
 
 814.912
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Allegato 1
 (art. 3 lett. c)
@@ -1067,7 +1030,7 @@ colo 5 capoverso 2, appartengono al gruppo 1.
 
 814.912
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Allegato 2.2
 (art. 22 cpv. 1 lett. b)
@@ -1171,7 +1134,7 @@ sono dimostrati altrettanto sicuri degli organismi del gruppo 1;
 c.
 
 le attività con organismi geneticamente non modificati, patogeni per le piante, i funghi o i licheni, se adempiono i criteri dell’allegato 2 dell’ordinanza
-del 25 agosto 199917 sull’emissione deliberata nell’ambiente.
+del 25 agosto 199916 sull’emissione deliberata nell’ambiente.
 
 4 Le analisi di materiale clinico (diagnostica medico-microbiologica) vanno di regola
 
@@ -1179,7 +1142,7 @@ assegnate alla classe 2. Se organismi patogeni del gruppo 3 vengono arricchiti p
 scopi diagnostici e se in tal modo vi è connesso un rischio accresciuto per l’uomo e
 per l’ambiente, l’attività va assegnata alla classe di rischio 3. Se si lavora con organismi del gruppo 4, l’attività va assegnata alla classe 4.
 
-17
+16
 
 RS 814.911
 
@@ -1187,7 +1150,7 @@ RS 814.911
 
 814.912
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 2 Attività con organismi geneticamente modificati
 1 Se un’attività comporta la modificazione genetica di organismi o l’impiego di
@@ -1372,7 +1335,7 @@ piante.
 
 814.912
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Allegato 3
 (art. 9)
@@ -1425,13 +1388,13 @@ tipo di rifiuti e loro smaltimento.
 Attività
 a.
 
-18
+17
 
 Nominativi e qualifiche delle persone responsabili dell’attività;
 nominativi e qualifiche delle persone responsabili della sorveglianza
 della sicurezza biologica.
 
-Verbalizzazione comprensibile della valutazione dei rischi18 richiesta
+Verbalizzazione comprensibile della valutazione dei rischi17 richiesta
 secondo l’articolo 8;
 classe dell’attività.
 
@@ -1489,7 +1452,7 @@ b.
 3
 31
 
-Verbalizzazione comprensibile della valutazione dei rischi19 richiesta
+Verbalizzazione comprensibile della valutazione dei rischi18 richiesta
 secondo l’articolo 8;
 classe dell’attività.
 
@@ -1498,7 +1461,7 @@ Responsabilità
 a.
 b.
 
-19
+18
 
 814.912
 
@@ -1578,7 +1541,7 @@ e.
 
 22
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Indirizzo dell’azienda e dell’impianto (sede dell’attività);
 genere d’impianto;
@@ -1608,7 +1571,7 @@ motivazione su cui si basa la classificazione dell’attività.
 
 814.912
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Allegato 4
 (art. 10)
@@ -1634,7 +1597,7 @@ impiegare in numero sufficiente personale adeguatamente formato nelle questioni 
 d.
 
 rispettare i principi della buona prassi microbiologica secondo l’allegato 3
-cifra 1 capoverso 1 dell’ordinanza del 25 agosto 199920 sulla protezione dei
+cifra 1 capoverso 1 dell’ordinanza del 25 agosto 199919 sulla protezione dei
 lavoratori dal pericolo derivante da microrganismi, così come predisporre
 per il personale strutture per l’igiene individuale e la decontaminazione;
 
@@ -1663,7 +1626,7 @@ predisporre efficaci procedure e mezzi di disinfezione nel caso di una fuoriusci
 rispondenti ai livelli di sicurezza 1–4, a seconda del genere d’impianto e della classe
 dell’attività:
 
-20
+19
 
 24
 
@@ -1714,7 +1677,7 @@ Livello di sicurezza
 Edificio
 1
 
-Settore di lavoro separato21
+Settore di lavoro separato20
 
 –
 
@@ -1762,7 +1725,7 @@ alle persone autorizzate
 
 5
 
-Camera di separazione23 per accedere
+Camera di separazione22 per accedere
 al settore di lavoro
 
 –
@@ -1802,7 +1765,7 @@ quella dei locali adiacenti
 
 8
 
-Filtraggio con HEPA24 dell’aria
+Filtraggio con HEPA23 dell’aria
 immessa ed emessa dal settore di
 lavoro
 
@@ -1814,14 +1777,14 @@ lavoro
 
 +
 
+20
 21
 22
+
 23
-
 24
-25
 
-22
+21
 
 17
 
@@ -1837,7 +1800,7 @@ emessa)
 (per
 l’aria
 immessa ed
-emessa)25
+emessa)24
 
 Il settore di lavoro si trova in un altro edificio oppure nello stesso edificio, ma separato
 dagli altri settori.
@@ -1859,7 +1822,7 @@ N.
 
 Misure di sicurezza
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Livello di sicurezza
 1
@@ -1964,12 +1927,12 @@ al minimo
 gli aerosol)
 (nell’edificio)
 
-26
+25
 
 (impedire
 gli aerosol)
 
-(nel laboratorio)27
+(nel laboratorio)26
 
 21
 
@@ -2015,18 +1978,18 @@ lavoro
 
 –
 
-26
+25
 
 Tali misure possono essere modificate, sostituite o tralasciate se l’Ufficio federale
 competente lo autorizza (art. 19).
-oppure fuori del laboratorio nel settore controllato mediante procedure convalidate che
+Oppure fuori del laboratorio nel settore controllato mediante procedure convalidate che
 permettono un trasferimento sicuro di materiale contaminato in un’autoclave esterna al
 laboratorio e che garantiscono un corrispondente livello di sicurezza.
 Necessari se non si può impedire che la pelle entri in contatto con gli organismi.
 
-27
+26
 
-28
+27
 
 26
 
@@ -2059,7 +2022,7 @@ di uscire)
 
 +
 
-28
+27
 
 814.912
 
@@ -2151,7 +2114,7 @@ bloccate
 
 2
 
-Settore di lavoro separato29
+Settore di lavoro separato28
 
 –
 
@@ -2163,7 +2126,7 @@ Settore di lavoro separato29
 
 –
 
-+30
++29
 
 +
 
@@ -2211,14 +2174,14 @@ che possono essere bloccate
 
 +
 
-29
+28
 
 Il settore di lavoro si trova in un altro edificio oppure nello stesso edificio, ma separato
 dagli altri settori.
 Tali misure possono essere modificate, sostituite o tralasciate se l’Ufficio federale
 competente lo autorizza (art. 19).
 
-30
+29
 
 27
 
@@ -2228,7 +2191,7 @@ N.
 
 Misure di sicurezza
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Livello di sicurezza
 1
@@ -2285,7 +2248,7 @@ quella dei locali adiacenti
 
 9
 
-Filtraggio con HEPA31 dell’aria
+Filtraggio con HEPA30 dell’aria
 immessa ed emessa dal settore di
 lavoro
 
@@ -2303,7 +2266,7 @@ microrganismi)
 (per
 l’aria
 immessa
-ed emessa)32
+ed emessa)31
 
 Equipaggiamento
 10
@@ -2319,7 +2282,7 @@ Settore di lavoro con equipaggiamento proprio completo
 
 –
 
-+33
++32
 
 +
 
@@ -2374,20 +2337,20 @@ Docce
 
 +
 
+30
 31
-32
 
 HEPA = High Efficiency Particulate Air.
 Se vengono utilizzati virus che non possono essere trattenuti mediante filtri HEPA sono
 necessarie ulteriori misure di sicurezza per l’aria in uscita.
 Tali misure possono essere modificate, sostituite o tralasciate se l’Ufficio federale
 competente lo autorizza (art. 19).
-oppure fuori del laboratorio nel settore controllato mediante procedure convalidate che
+Oppure fuori del laboratorio nel settore controllato mediante procedure convalidate che
 permettono un trasferimento sicuro di materiale contaminato in un’autoclave esterna al
 laboratorio e che garantiscono un corrispondente livello di sicurezza.
 
+32
 33
-34
 
 28
 
@@ -2410,7 +2373,7 @@ pavimento)
 
 (impedire gli
 aerosol)
-(nel laboratorio)34
+(nel laboratorio)33
 
 (banco
 di lavoro,
@@ -2461,7 +2424,7 @@ Guanti
 
 –
 
-+35
++34
 
 +
 
@@ -2503,7 +2466,7 @@ docce
 
 –
 
-+36
++35
 
 +
 
@@ -2547,8 +2510,8 @@ e parassiti
 
 +
 
+34
 35
-36
 
 Necessari se non si può impedire che la pelle entri in contatto con gli organismi.
 Tali misure possono essere modificate, sostituite o tralasciate se l’Ufficio federale
@@ -2596,7 +2559,7 @@ uscire)
 
 814.912
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Tabella 3
 Misure di sicurezza supplementari per attività in impianti
@@ -2638,7 +2601,7 @@ Impianto con animali separato
 
 I locali dove vengono tenuti animali
 devono essere separati da porte
-che possono essere bloccate37
+che possono essere bloccate36
 
 +
 
@@ -2664,7 +2627,7 @@ da rendere possibile le fumigazioni
 
 –
 
-+38
++37
 
 +
 
@@ -2700,7 +2663,7 @@ alle persone autorizzate
 
 7
 
-Camera di separazione39 per accedere
+Camera di separazione38 per accedere
 al settore di lavoro
 
 –
@@ -2724,8 +2687,8 @@ l’osservazione del settore di lavoro
 
 +
 
+36
 37
-38
 
 Locali in cui di norma vengono tenuti animali da riproduzione o da esperimento.
 Tali misure possono essere modificate, sostituite o tralasciate se l’Ufficio federale
@@ -2735,7 +2698,7 @@ attraverso una camera di separazione. Il lato «pulito» di detta camera deve es
 dall’altro lato da un vestiario o da un locale docce e di preferenza separato da porte che
 possono essere chiuse a chiave.
 
-39
+38
 
 30
 
@@ -2764,7 +2727,7 @@ Livello di sicurezza
 
 –
 
-+41
++40
 
 +
 
@@ -2786,7 +2749,7 @@ quella dei locali adiacenti
 
 10
 
-Filtraggio con HEPA40 dell’aria
+Filtraggio con HEPA39 dell’aria
 immessa ed emessa dal settore di
 lavoro
 
@@ -2805,7 +2768,7 @@ emessa)
 
 (per l’aria
 immessa ed
-emessa)42
+emessa)41
 
 Equipaggiamento
 11
@@ -2857,7 +2820,7 @@ in materiale impermeabile all’acqua)
 
 15
 
-Isolatori muniti di filtro43 o locale
+Isolatori muniti di filtro42 o locale
 isolato
 
 –
@@ -2881,8 +2844,8 @@ aerosol
 
 +
 
+39
 40
-41
 
 HEPA = High Efficiency Particulate Air.
 Tali misure possono essere modificate, sostituite o tralasciate se l’Ufficio federale
@@ -2893,8 +2856,8 @@ Isolatore = Contenitore trasparente nel quale gli animali sono tenuti all’inte
 all’esterno di una gabbia; per animali di grossa taglia può essere necessario un locale
 isolato.
 
+41
 42
-43
 
 (banco
 di lavoro)
@@ -2946,7 +2909,7 @@ Autoclave
 
 Docce
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Livello di sicurezza
 1
@@ -2969,7 +2932,7 @@ Livello di sicurezza
 
 –
 
-+45
++44
 
 +
 
@@ -2985,7 +2948,7 @@ Livello di sicurezza
 
 (nell’edificio)
 
-(nel laboratorio)44
+(nel laboratorio)43
 
 (nel laboratorio,
 autoclave
@@ -3003,7 +2966,7 @@ Guanti
 
 –
 
-+46
++45
 
 +
 
@@ -3051,17 +3014,17 @@ e sugli apparecchi contaminati
 
 +
 
-44
+43
 
-oppure fuori del laboratorio nel settore controllato mediante procedure convalidate che
+Oppure fuori del laboratorio nel settore controllato mediante procedure convalidate che
 permettono un trasferimento sicuro di materiale contaminato in un’autoclave esterna al
 laboratorio e che garantiscono un corrispondente livello di sicurezza.
 Tali misure possono essere modificate, sostituite o tralasciate se l’Ufficio federale
 competente lo autorizza (art. 19).
 Necessari se non si può impedire che la pelle entri in contatto con gli organismi.
 
+44
 45
-46
 
 32
 
@@ -3124,14 +3087,14 @@ Livello di sicurezza
 Edificio
 1
 
-Settore di lavoro separato47
+Settore di lavoro separato46
 
 2
 
 Settore di lavoro sigillato in modo tale –
 da rendere possibile le fumigazioni
 
-+48
++47
 
 3
 
@@ -3160,7 +3123,7 @@ alle persone autorizzate
 
 5
 
-Camera di separazione49 per accedere
+Camera di separazione48 per accedere
 al settore di lavoro
 
 –
@@ -3200,7 +3163,7 @@ quella dei locali adiacenti
 
 8
 
-Filtraggio con HEPA50 dell’aria
+Filtraggio con HEPA49 dell’aria
 immessa ed emessa dal settore di
 lavoro
 
@@ -3212,7 +3175,7 @@ lavoro
 
 +
 
-47
+46
 
 Il settore di lavoro si trova in un altro edificio oppure nello stesso edificio, ma separato
 dagli altri settori.
@@ -3226,11 +3189,11 @@ HEPA = High Efficiency Particulate Air.
 Se vengono utilizzati virus che non possono essere trattenuti mediante filtri HEPA sono
 necessarie ulteriori misure di sicurezza per l’aria in uscita.
 
+47
 48
-49
 
+49
 50
-51
 
 (per l’aria
 emessa)
@@ -3240,7 +3203,7 @@ immessa)
 
 (per l’aria
 immessa ed
-emessa)51
+emessa)50
 
 33
 
@@ -3250,7 +3213,7 @@ N.
 
 Misure di sicurezza
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Livello di sicurezza
 1
@@ -3326,7 +3289,7 @@ una contaminazione dell’aria
 
 –
 
-+52
++51
 
 +47
 
@@ -3411,7 +3374,7 @@ Autoclave
 
 +
 
-52
+51
 
 Tali misure possono essere modificate, sostituite o tralasciate se l’Ufficio federale
 competente lo autorizza (art. 19).
@@ -3435,7 +3398,7 @@ pavimento)
 (impedire
 gli aerosol)
 
-(nel laboratorio)53
+(nel laboratorio)52
 
 (banco
 di lavoro,
@@ -3514,7 +3477,7 @@ uscire dal settore di lavoro
 
 –
 
-+54
++53
 
 +
 
@@ -3524,7 +3487,7 @@ Guanti
 
 –
 
-+55
++54
 
 +
 
@@ -3605,7 +3568,7 @@ definitiva
 
 +
 
-53
+52
 
 oppure fuori del laboratorio nel settore controllato mediante procedure convalidate che
 permettono un trasferimento sicuro di materiale contaminato in un’autoclave esterna al
@@ -3614,8 +3577,8 @@ Tali misure possono essere modificate, sostituite o tralasciate se l’Ufficio f
 competente lo autorizza (art. 19).
 Necessari se non si può impedire che la pelle entri in contatto con gli organismi.
 
+53
 54
-55
 
 (tuta da
 laboratorio)
@@ -3653,18 +3616,18 @@ di organismi)
 
 814.912
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Allegato 5
 
 Modifica del diritto vigente
-1. Ordinanza del 19 ottobre 198856 concernente l’esame dell’impatto
+1. Ordinanza del 19 ottobre 198855 concernente l’esame dell’impatto
 sull’ambiente
 Allegato
 N. 80.8
 ...
 
-2. Ordinanza del 27 febbraio 199157 sulla protezione contro gli incidenti
+2. Ordinanza del 27 febbraio 199156 sulla protezione contro gli incidenti
 rilevanti
 Art. 1 cpv. 2 lett. b nonché cpv. 3 e 5
 ...
@@ -3681,8 +3644,8 @@ Allegato 3.2 periodo introduttivo e lett. e ed f
 Allegato 4.2 cifra 1 cpv. 3 secondo periodo
 ...
 
+55
 56
-57
 
 36
 
@@ -3708,4 +3671,4 @@ Allegato 4.2 cifra 25
 
 38
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
