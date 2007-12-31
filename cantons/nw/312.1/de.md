@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "312.1"
 title: "Gesetz über die Volksschule"
 lang: "de"
-version: "2002-08-01"
-source: "https://www.lexfind.ch/tolv/66456/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/66459/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12908"
 format: "pdf"
 ---
@@ -42,8 +42,8 @@ Schulgemeinde;
 
 Eltern:
 
-Personen, denen die elterliche Sorge beziehungsweise
-die Erziehungsberechtigung zusteht.
+Personen, denen die elterliche Sorge beziehungsweise die
+Erziehungsberechtigung zusteht.
 
 2 Schulbehörde ist im Sinne dieses Gesetzes für die Gemeindeschulen der Schulrat und für die kantonalen Schulen
 die für das Bildungswesen zuständige Direktion.
@@ -160,7 +160,7 @@ Schulträger
 
 1 Die Gemeinden führen den Kindergarten, die Primarschule und die Orientierungsschule.
 2 Die Gemeinden erbringen das Volksschulangebot selber oder in Zusammenarbeit mit anderen Gemeinden. Die
-Zusammenarbeit wird vertraglich geregelt oder erfolgt im Rahmen von Gemeindeverbänden gemäss Art. 140-174 des
+Zusammenarbeit wird vertraglich geregelt oder erfolgt im Rahmen von Gemeindeverbänden gemäss Art. 140–174 des
 Gemeindegesetzes 2 .
 3 Auf Antrag einer betroffenen Gemeinde kann der Regierungsrat Gemeinden zur Zusammenarbeit bei der Führung
 des Volksschulangebotes verpflichten. Er hört vorgängig die Schulräte der betroffenen Gemeinden an und berücksichtigt
@@ -203,7 +203,7 @@ Instanzen der Schulgemeinden
 
 1 Die Zuständigkeiten der Stimmberechtigten richten sich nach den Bestimmungen des Gemeindegesetzes 2 ,
 
-insbesondere nach Art. 33-35.
+insbesondere nach Art. 33–35.
 2 In die Zuständigkeit der Stimmberechtigten fallen ausserdem:
 
 1.
@@ -472,41 +472,42 @@ Kindergarten
 
 Primarschule:
 
-17-24
+17–24
 
 3.
 
-4.
+– einklassige Abteilung
 
-- einklassige Abteilung
+17–24
 
-17-24
+– Abteilung mit zwei oder drei Klassen
 
-- Abteilung mit zwei oder drei Klassen
+12–20
 
-12-20
+– Abteilung mit mehr als drei Klassen
 
-- Abteilung mit mehr als drei Klassen
-
-8-16
+8–16
 
 Orientierungsschule:
-- einklassige Abteilung
 
-16-24
+4.
 
-- mehrklassige Abteilung
+– einklassige Abteilung
 
-12-16
+16–24
+
+– mehrklassige Abteilung
+
+12–16
 
 Einführungsklasse, Kleinklasse und Werkschule:
-- einklassige Abteilung
+– einklassige Abteilung
 
-8-12
+8–12
 
-- mehrklassige Abteilung
+– mehrklassige Abteilung
 
-8-10
+8–10
 
 2 Der Regierungsrat regelt in der Vollzugsverordnung:
 
@@ -575,7 +576,7 @@ Regierungsrat regelt hierfür in der Vollzugsverordnung Kriterien, Verfahren und
 4 Der Übertritt in die Primarschule erfolgt in der Regel nach dem zweiten Jahr. Er kann nach dem ersten oder dritten
 Jahr erfolgen, wenn die intellektuelle und persönliche Entwicklung des Kindes dies erlaubt oder erfordert.
 
-3
+3.
 
 Primarschule
 
@@ -796,7 +797,7 @@ Art. 51
 Kosten
 
 1 Für Betreuungsangebote der Gemeinden werden von den Eltern Beiträge erhoben.
-2 Der Stimmberechtigten legen deren Höhe in einem Reglement fest.
+2 Die Stimmberechtigten legen deren Höhe in einem Reglement fest.
 
 D.
 
@@ -932,51 +933,26 @@ religiösen Gründen.
 
 F.
 
-Finanzielle Bestimmungen
+Schulanlagen 10
 
 Art. 61
 
-Beiträge an Schulbauten der Gemeinden
+Anforderungen, Genehmigungsverfahren, Benützung und Unterhalt 10
 
-1 Der Kanton leistet Beiträge an Schulhäuser, Schulsporthallen, Schwimm- oder andere dem Unterricht dienende
-Anlagen der Gemeinden, an Bibliotheken der Gemeinden sowie an wertvermehrende Um- und Erweiterungsbauten
-solcher Anlagen.
-2 Der Regierungsrat regelt die Berechnungsweise der Beiträge im Rahmen eines pauschalierten Einheitensystems.
-3 Er regelt das Verfahren für die Beitragsausrichtung. Sie kann ganz oder teilweise verweigert werden, wenn der
-Bedarf nicht ausgewiesen ist, das Bewilligungsverfahren nicht eingehalten wurde oder die Standortplanung nicht
-angemessen erscheint.
-4 Bei Zweckentfremdung innerhalb von 25 Jahren sind die Kantonsbeiträge verhältnismässig zurückzuerstatten.
+1 Der Regierungsrat legt die Anforderungen an Schulanlagen fest und regelt das Genehmigungsverfahren.
+2 Die Baubewilligung darf erst erteilt werden, wenn die Genehmigung des Regierungsrates vorliegt.
 
 Art. 62
 
-Beiträge an private Schulbauten
-
-1 An private Schulbauten, an denen ein Interesse des Kantons oder der Gemeinden besteht, können Beiträge geleistet
-werden.
-2 In Fällen, in denen private Schulen Aufgaben der Gemeinden erfüllen, setzen Kantonsbeiträge Gemeindebeiträgen
-voraus.
-3 Bei Zweckentfremdung innerhalb von 25 Jahren sind die Kantons- und Gemeindebeiträge verhältnismässig
-zurückzuerstatten.
+... 10
 
 Art. 63
 
-Höhe der Baubeiträge
-
-1 Grundlage des Einheitensystems bilden die Gesamtkosten eines Norm-Klassenzimmers einschliesslich
-Verkehrsflächen und –einrichtungen im Innern und Äussern, WC-Anlagen, Putz-, Keller- und Estrichräume,
-Umgebungsgestaltung und Erschliessung.
-2 Die übrigen beitragsberechtigten Räume und Anlagen werden im Verhältnis zu einer Einheit definiert.
-3 Der Kantonsbeitrag für eine Einheit beträgt Fr. 86'000.4 Dieser Ansatz basiert auf dem Stand des Zürcher Baukostenindexes von 105,1 Punkten (Basis 1. Oktober 1998 =
-100 Punkte). Der Regierungsrat regelt die Anpassung des Beitrags an die Baukostenentwicklung.
+... 10
 
 Art. 64
 
-Schulbauten für die Orientierungsschule
-
-1 Beiträge an Schulbauten für die Orientierungsschule werden nur ausgerichtet, sofern diese der Standortplanung des
-Landrats gemäss Art. 9 entsprechen.
-2 Für bauliche Massnahmen, die sich aus der gemeinsamen Führung der Orientierungsschule für mehrere Gemeinden
-ergeben, werden die Beiträge um die Hälfte erhöht.
+... 10
 
 III.
 
@@ -989,8 +965,7 @@ Grundsatz
 1 Kinder und Jugendliche mit besonderen heilpädagogischen oder erzieherischen Bedürfnissen, welche im Rahmen
 der Gemeindeschulen nicht durch sonderpädagogische Massnahmen gemäss Art. 39–44 abgedeckt werden können,
 haben für die Dauer der Schulpflicht Anspruch auf eine ihrer Bildungsfähigkeit entsprechenden Sonderschulung.
-2 Die Sonderschulung kann in begründeten Fällen in Übereinstimmung mit der Bundesgesetzgebung über die
-Invalidenversicherung 5 bis zum 20. Altersjahr verlängert werden.
+2 Die Sonderschulung kann in begründeten Fällen bis zum 20. Altersjahr verlängert werden. 11
 3 Die Sonderschulung erfolgt in öffentlichen oder privaten Sonderschulen, in Sonderschulheimen, in Erziehungsheimen
 oder als integrierte Sonderschulung im Rahmen der Gemeindeschulen.
 4 Stehen für die Sonderschulung gleichwertige Institutionen zur Verfügung, ist der kostengünstigeren Lösung der
@@ -1045,16 +1020,16 @@ Art. 71
 
 1 Der Regierungsrat wählt eine Schulkommission für die Heilpädagogische Schule. Dieser obliegt die Aufsicht über die
 Heilpädagogische Schule.
+
 2 Die Schulleitung entscheidet über die Aufnahme in die Heilpädagogische Schule. Vorbehalten bleibt Art. 68 Abs. 2.
 3 Im Übrigen regelt der Regierungsrat den Betrieb der Heilpädagogischen Schule, die Aufgaben der Schulkommission
 und der Schulleitung in einer Vollzugsverordnung.
 
 Art. 72
 
-Verpflegungskosten
+Verpflegungskosten 11
 
-Die Eltern leisten Beiträge an die Verpflegungskosten. Diese werden vom Regierungsrat unter Berücksichtigung der
-Gesetzgebung über die Invalidenversicherung 5 festgelegt.
+Die Eltern leisten an die Verpflegungskosten Beiträge, die vom Regierungsrat festgelegt werden.
 IV.
 
 PRIVATSCHULEN
@@ -1085,7 +1060,6 @@ Weitere Leistungen
 
 1 Schülerinnen und Schüler, die eine Privatschule besuchen, können bei der Schulgemeinde ihres Wohnsitzes die in
 der Volksschule den Schülerinnen und Schülern abgegebenen obligatorischen Lehrmittel unentgeltlich beziehen.
-
 2 Sie haben an ihrem Wohnort Anspruch auf Therapien gemäss Art. 39 Abs. 4 einschliesslich der dafür nötigen
 Abklärungen. Der Schulrat entscheidet über Art und Umfang der Leistungen.
 3 Im Übrigen besteht kein Anspruch auf die von der öffentlichen Volksschule zur Verfügung gestellten Leistungen.
@@ -1137,15 +1111,15 @@ die Niveaufächer der kooperativen und integrierten Orientierungsschule;
 
 9.
 
-das sonderpädagogische Angebot gemäss Art. 39-44;
+das sonderpädagogische Angebot gemäss Art. 39–44;
 
 10.
 
 die Aufgaben der Schulärztlichen Dienste gemäss Art. 48;
 
-11.
+11. 10
 
-die Berechnungsweise der Kantonsbeiträge an Schulbauten der Gemeinden gemäss Art. 61;
+die Anforderungen an Schulanlagen, das Genehmigungsverfahren, den Betrieb und Unterhalt gemäss Art. 61;
 
 12.
 
@@ -1161,9 +1135,10 @@ die Elternbeiträge an die Verpflegungskosten der Sonderschulung gemäss Art. 72
 
 den Erlass der Leitideen und Lehrpläne sowie der Stundentafeln der öffentlichen Schulen;
 
-2.
+2. 10
 
-die Beschlussfassung über Beiträge an Schulbauten gemäss Art. 61.
+die Beschlussfassung über die Projektgenehmigung der Schulanlagen der Gemeinden gemäss Art. 61.
+
 5 Unter dem Vorbehalt abweichender Bestimmungen übt der Regierungsrat die Aufsicht gemäss den Bestimmungen
 
 des Gemeindegesetzes 2 aus.
@@ -1248,8 +1223,8 @@ Rechtsmittel
 1 Zeugnisse und Entscheide über Beförderungen sowie Übertritte in Gemeindeschulen können binnen 20 Tagen nach
 erfolgter Zustellung mit Beschwerde bei der Direktion angefochten werden.
 2 Alle übrigen Verfügungen und Entscheide von Instanzen der Schulgemeinden, von kantonalen Amtsstellen oder der
-Direktion können binnen 20 Tagen nach erfolgter Zustellung mit Beschwerde beim Regierungsrat angefochten werden.
 
+Direktion können binnen 20 Tagen nach erfolgter Zustellung mit Beschwerde beim Regierungsrat angefochten werden.
 Art. 81
 
 2. Verwaltungsgerichtsbeschwerde
@@ -1264,7 +1239,7 @@ Art. 82
 Strafbestimmung
 
 1 Wer vorsätzlich gegen Art. 60 dieses Gesetz oder dessen Ausführungsbestimmungen verstösst, wird mit Busse bis
-zu Fr. 5'000.- bestraft.
+zu Fr. 5'000.– bestraft.
 2 Zuständigkeit und Verfahren richten sich nach dem Gerichtsgesetz 6 und der Strafprozessordnung 7 .
 
 VII.
@@ -1292,15 +1267,22 @@ Art. 84
 2. Einführung des zweijährigen Kindergartens
 
 1 Die Gemeinden führen den zweijährigen Kindergarten bis spätestens auf den 1. August 2008 ein.
-
 2 Bis zur jeweiligen Einführung des zweijährigen Kindergartens ist Art. 33 Abs. 1 nicht anwendbar.
+
+Art. 84a
+
+3. Beiträge an Schulbauten der Gemeinden 10
+
+1 Bis Ende 2007 vom Kanton zugesicherte Beiträge für Schulbauten der Gemeinden werden nach den bisherigen
+Vorschriften ausbezahlt.
+2 Werden Anlagen, für die Kantonsbeiträge ausgerichtet wurden, nicht mindestens 25 Jahre für Schulzwecke benützt,
+ist der Kantonsbeitrag mit 1/25 je Jahr der Zweckentfremdung zurückzubezahlen.
 
 Art. 85
 
 Aufhebung bisherigen Rechts
 
 1 Alle mit diesem Gesetz in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Gesetz vom
-
 30. April 1972 über das Bildungswesen (Bildungsgesetz) 4 und die Vollziehungsverordnung vom 7. Februar 1986 zum
 Gesetz über das Bildungswesen (Bildungsverordnung) 8 .
 2 Alle gestützt auf das Bildungsgesetz vom 30. April 1972 und die Bildungsverordnung vom 7. Februar 1986 von der
@@ -1313,8 +1295,8 @@ Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Es tritt unter dem Vorbehalt des Inkrafttretens des Gesetzes vom 17. April 2002 über das Bildungswesen
-
 (Bildungsgesetz) 9 auf den 1. August 2002 in Kraft.
+
 Endnoten
 1
 
@@ -1338,7 +1320,7 @@ SR 831.20
 
 6
 
-NG 261
+NG 261.
 
 7
 
@@ -1351,3 +1333,11 @@ NG 311.1
 9
 
 A 2002, 583, 1178
+
+10
+
+Fassung gemäss Landratsbeschluss vom 19. September 2007, A 2007, 1541, 1971; in Kraft seit 1. Januar 2008
+
+11
+
+Fassung gemäss Landratsbeschluss vom 24. Oktober 2007, A 2007, 1734, A 2008, 92; in Kraft seit 1. Januar 2008
