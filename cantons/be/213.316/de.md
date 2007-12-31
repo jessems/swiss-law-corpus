@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.316"
 title: "Gesetz über die fürsorgerische Freiheitsentziehung und andere Massnahmen der persönlichen Fürsorge"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/121599/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/121614/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21975"
 format: "pdf"
 ---
@@ -14,7 +14,8 @@ format: "pdf"
 
 Gesetz
 über die fürsorgerische Freiheitsentziehung und andere Massnahmen
-der persönlichen Fürsorge (FFEG) [Titel Fassung vom 7. 2. 2000]
+der persönlichen Fürsorge
+(FFEG) [Titel Fassung vom 7. 2. 2000]
 Der Grosse Rat des Kantons Bern,
 in Ausführung der Änderung vom 6. Oktober 1978 des Schweizerischen Zivilgesetzbuches (ZGB [SR 210])
 und gestützt auf Artikel 52 Absatz 2 Schlusstitel des ZGB,
@@ -261,7 +262,7 @@ Art. 25
 Vorführung
 1 Leistet die betroffene Person ohne genügende Entschuldigung einer Vorladung keine Folge, so kann sie
 
-polizeilich vorgeführt werden.
+durch die Polizeiorgane des Kantons und der Gemeinden [Fassung vom 11. 3. 2007] vorgeführt werden.
 2 Die Vorführung wird durch den Regierungsstatthalter oder die Regierungsstatthalterin angeordnet. Die
 
 Bestimmungen des Gesetzes über das Strafverfahren sind sinngemäss anwendbar.
@@ -315,10 +316,13 @@ Benachrichtigung der Sozialhilfebehörde [Fassung vom 11. 6. 2001]
 Die zuständige Sozialhilfebehörde [Fassung vom 11. 6. 2001] ist zu benachrichtigen, falls zu befürchten ist,
 dass durch die Freiheitsentziehung Personen, für die die betroffene Person zu sorgen hat, in Not geraten.
 Art. 32
-Beizug der Polizei
-1 Die betroffene Person wird nötigenfalls mit Hilfe der Polizei in die Anstalt verbracht.
-2 Der Beizug der Polizei wird vom Regierungsstatthalter oder von der Regierungsstatthalterin angeordnet.
+Beizug der Polizeiorgane des Kantons und der Gemeinden [Fassung vom 11. 3. 2007]
+1 Die betroffene Person wird nötigenfalls mit Hilfe der Polizeiorgane des Kantons und der Gemeinden
 
+[Fassung vom 11. 3. 2007] in die Anstalt verbracht.
+2 Der Beizug der Polizeiorgane des Kantons und der Gemeinden [Fassung vom 11. 3. 2007] wird vom
+
+Regierungsstatthalter oder von der Regierungsstatthalterin angeordnet.
 3. Rechtsschutz bei Massnahmen ohne Freiheitsentziehung
 Art. 33
 1 Gegen Verfügungen der Vormundschaftsbehörde kann die betroffene oder eine ihr nahestehende
@@ -353,8 +357,8 @@ Vizepräsidenten und 12 bis 15 Fachrichterinnen oder Fachrichtern. [Fassung vom 
 2 Die Mitglieder der Rekurskommission sind nebenamtlich tätig.
 
 Art. 37
-Präsidium
 
+Präsidium
 Das Obergericht bezeichnet aus seinen Mitgliedern und Ersatzmitgliedern den Präsidenten oder die
 Präsidentin und die Vizepräsidenten oder Vizepräsidentinnen der Rekurskommission.
 Art. 38
@@ -414,7 +418,6 @@ Dringliche Behandlung, Erledigung durch den Vorsitzenden oder die Vorsitzende
 2 Der oder die Vorsitzende erledigt als Einzelrichter oder als Einzelrichterin Rekurse, die zurückgezogen
 
 oder gegenstandslos werden oder auf die offensichtlich nicht eingetreten werden kann.
-
 Art. 44
 Mündliche Einvernahme
 1 Die Rekurskommission muss die betroffene Person mündlich einvernehmen.
@@ -469,10 +472,10 @@ Art. 50
 2 Vermag sie für die Kosten nicht aufzukommen, so werden diese vom sozialhilfepflichtigen
 
 Gemeinwesen übernommen. [Fassung vom 11. 6. 2001]
+
 3 Die vom Gemeinwesen in Anwendung von Absatz 2 übernommenen Kosten gelten als wirtschaftliche
 
 Hilfe, welche dem Lastenausgleich nach Sozialhilfegesetzgebung unterliegt. [Fassung vom 11. 6. 2001]
-
 VI. Vollzug des Gesetzes
 Art. 51
 Ausführungsbestimmungen
@@ -534,9 +537,9 @@ Im Namen des Grossen Rates
 Der Präsident: Krebs
 Der Staatsschreiber: Nuspliger
 Vom Bundesrat genehmigt am 25. Juni 1990
+
 RRB Nr. 3269 vom 12. September 1990:
 Inkraftsetzung auf den 1. Januar 1991
-
 Anhang
 22.11.1989 G
 GS 1990/79, in Kraft am 1. 1. 1991
@@ -556,3 +559,5 @@ BAG 00–64, in Kraft am 1. 10. 2000
 BAG 04–8, in Kraft am 1. 3. 2004
 28.3.2006 G
 Kantonales Anwaltsgesetz, BAG 06–94 (Art. 47), in Kraft am 1. 1. 2007
+11.3.2007 G
+Polizeigesetz, BAG 07–91 (II.), in Kraft am 1. 1. 2008
