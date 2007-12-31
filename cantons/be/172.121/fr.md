@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "172.121"
 title: "Beschluss des Regierungsrates betreffend die amtliche Schreibweise der Gemeindenamen"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/122386/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/122401/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22081"
 format: "pdf"
 ---
@@ -681,7 +681,7 @@ District de Gessenay
 308. Lauenen
 [Lauenen bei Gstaad]
 309. Saanen
-District de Schwarzenburg
+District de Schwarzenbourg
 310. Albligen
 311. Guggisberg
 312. Rüschegg
@@ -834,3 +834,5 @@ ROB 04–7; en vigueur dès le 1. 1. 2004
 ROB 05–26; en vigueur dès le 1. 1. 2005
 1.11.2006 ACE
 ROB 06–126; en vigueur dès le 1. 1. 2007
+24.10.2007 ACE
+ROB 07–132; en vigueur dès le 1. 1. 2008

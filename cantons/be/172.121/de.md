@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "172.121"
 title: "Beschluss des Regierungsrates betreffend die amtliche Schreibweise der Gemeindenamen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/122386/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/122401/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22081"
 format: "pdf"
 ---
@@ -34,12 +34,7 @@ noch als Ortsbezeichnungen gebraucht werden, haben einen für den Postverkehr be
 Zusatz erhalten, der keinen Namensbestandteil bildet. Er ist in kleiner Schrift in eckiger Klammer
 unter dem Gemeindenamen vermerkt, z. B.: Bangerten
 [Bangerten bei Dieterswil]
-5.
-
-[Fassung vom 6. 12. 1978]
-Die offizielle Schreibweise der Namen der politischen
-Gemeinden des Kantons Bern ist wie folgt:
-
+5. Die offizielle Schreibweise der Namen der politischen Gemeinden des Kantons Bern ist wie folgt:
 Amtsbezirk Aarberg
 1.
 
@@ -698,8 +693,8 @@ Amtsbezirk Seftigen
 324. Kienersrüti
 325. Kirchdorf (BE)
 326. Kirchenthurnen
-327. Lohnstorf
 
+327. Lohnstorf
 328. Mühledorf (BE)
 [Mühledorf bei Kirchdorf]
 329. Mühlethurnen
@@ -743,8 +738,8 @@ Amtsbezirk Thun
 [Homberg bei Thun]
 361. Horrenbach-Buchen
 362. ... [Aufgehoben am 1. 11. 2006]
-363. Oberhofen am Thunersee
 
+363. Oberhofen am Thunersee
 364. Oberlangenegg
 365. Pohlern
 366. Schwendibach
@@ -784,10 +779,10 @@ Amtsbezirk Wangen
 397. Niederbipp
 398. Niederönz
 399. Oberbipp
-400. Oberönz
+400. ... [Aufgehoben am 24. 10. 2007]
 401. Ochlenberg
-402. Röthenbach bei Herzogenbuchsee
 
+402. Röthenbach bei Herzogenbuchsee
 403. Rumisberg
 404. Seeberg
 405. Thörigen
@@ -830,3 +825,5 @@ BAG 04–7, in Kraft am 1. 1. 2004
 BAG 05–26, in Kraft am 1. 1. 2005
 1.11.2006 RRB
 BAG 06–126, in Kraft am 1. 1. 2007
+24.10.2007 RRB
+BAG 07–132, in Kraft am 1. 1. 2008
