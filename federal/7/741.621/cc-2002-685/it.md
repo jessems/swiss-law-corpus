@@ -5,15 +5,15 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/685"
 title: "Ordinanza del 29 novembre 2002 concernente il trasporto di merci pericolose su strada (SDR)"
 short: "SDR"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/685/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-685-20070101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/685/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-685-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 741.621
 Ordinanza
 concernente il trasporto di merci pericolose su strada (SDR)
-del 29 novembre 2002 (Stato 12 dicembre 2006)
+del 29 novembre 2002 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 30 capoverso 4, 103 e 106 della legge federale del 19 dicembre 19581
@@ -254,10 +254,9 @@ presente ordinanza.
 2 I veicoli che trasportano merci pericolose non possono circolare sui tratti di strada
 
 indicati con gli appositi segnali (2.10.1, 2.11; art. 19 cpv. 1 OSStr11) o possono farlo
-soltanto se trasportano quantità limitate di tali merci o hanno l’autorizzazione
-cantonale. L’elenco di tali merci e tratti di strada come pure l’indicazione della
-quantità figurano nell’appendice 2 della presente ordinanza. L’autorità cantonale può
-ammettere ulteriori eccezioni d’intesa con l’Ufficio federale.
+soltanto se trasportano quantità limitate di tali merci o dispongono della corrispondente autorizzazione. L’elenco di tali merci e tratti di strada, l’indicazione della
+quantità nonché le autorità competenti a rilasciare l’autorizzazione figurano nell’appendice 2 della presente ordinanza. L’autorità competente può ammettere ulteriori
+eccezioni d’intesa con l’Ufficio federale.12
 3 Nelle gallerie munite del segnale «Galleria» (4.07; art. 45 cpv. 3 OSStr) i veicoli
 soggetti all’obbligo del contrassegno, che trasportano merci pericolose, devono
 circolare esclusivamente sulla corsia di destra.
@@ -268,7 +267,7 @@ Assicurazione
 
 Tutti i veicoli a motore e gli autotreni necessitano, per il trasporto di merci pericolose
 non esenti da autorizzazione, della speciale copertura assicurativa prescritta
-nell’articolo 12 capoverso 1 OAV12.
+nell’articolo 12 capoverso 1 OAV13.
 Art. 15
 
 Iscrizione nella licenza di circolazione
@@ -283,100 +282,41 @@ fornire alle autorità d’esecuzione tutte le informazioni necessarie all’app
 della presente ordinanza e ai controlli; inoltre devono consentire a dette autorità
 l’accesso all’azienda per i necessari sopralluoghi.
 
-Sezione 2:
-Comunicazioni obbligatorie delle autorità e collaborazione con l’UE
-Art. 17
-
-Comunicazioni di infrazioni e collaborazione con l’UE
-
-1 Se, in occasione di un controllo stradale, la polizia riscontra infrazioni gravi o
-
-ripetute alle prescrizioni sul trasporto di merci pericolose, lo comunica:
-
 11
 12
+13
 
 4
 
 RS 741.21
+Nuovo testo giusta il n. II 7 dell’all. 4 all’O del 7 nov. 2007 sulle strade nazionali, in vigore
+dal 1° gen. 2008 (RS 725.111).
 RS 741.31
 
 Trasporto di merci pericolose su strada
 
 741.621
 
-a.
+Sezione 2:
+Comunicazioni obbligatorie delle autorità e collaborazione con l’UE
+Art. 1714
 
-all’autorità cantonale competente e all’Ufficio federale dei trasporti, se si
-tratta di un veicolo immatricolato in Svizzera o di un’impresa domiciliata in
-Svizzera;
+Comunicazioni di infrazioni e collaborazione con l’UE
 
-b.
-
-all’autorità competente dello Stato di immatricolazione, se si tratta di un
-veicolo immatricolato in uno Stato membro dell’UE o di un’azienda ivi
-domiciliata.
-
-2 L’Ufficio federale riceve le comunicazioni di Stati membri dell’UE in merito a
-
-infrazioni gravi o ripetute alle prescrizioni sul trasporto di merci pericolose commesse
-da veicoli immatricolati in Svizzera o da imprese domiciliate in Svizzera, nonché in
-merito alle misure adottate e trasmette tali comunicazioni all’autorità cantonale
-competente.
-3 Gli organi di polizia del Cantone sul cui territorio è stata riscontrata, in occasione di
-
-un controllo stradale, una violazione grave e ripetuta delle prescrizioni sul trasporto di
-merci pericolose da parte di un veicolo immatricolato in uno Stato membro dell’UE o
-di un’impresa ivi domiciliata, possono chiedere allo Stato di immatricolazione
-informazioni pertinenti e l’adozione di misure appropriate.
-4 Se lo Stato di immatricolazione esegue, sulla base di una domanda di cui al capo-
-
-verso 3, un controllo presso un’impresa, l’autorità cantonale di immatricolazione può
-chiedere che le sia reso noto il risultato.
-Art. 18
+Le comunicazioni e la collaborazione con l’UE sono rette dall’ordinanza del 28 marzo
+200715 sul controllo della circolazione stradale.
+Art. 1816
 
 Comunicazioni a scopi statistici
 
-1 Al più tardi entro sei mesi dalla fine di ogni anno civile, le autorità cantonali
+I rapporti sono retti dall’ordinanza del 28 marzo 200717 sul controllo della circolazione stradale.
 
-comunicano all’Ufficio federale:
-a.
-
-se possibile, il volume registrato o stimato dei trasporti stradali di merci
-pericolose (in tonnellate trasportate o in tonnellate-chilometro);
-
-b.
-
-il numero di controlli eseguiti;
-
-c.
-
-il numero di veicoli controllati (indicando se sono immatricolati in Svizzera,
-in uno Stato membro dell’UE o in uno Stato terzo);
-
-d.
-
-il numero e il tipo di infrazioni constatate;
-
-e.
-
-il numero e il tipo di sanzioni inflitte.
-
-2 Le comunicazioni sono trasmesse nella forma prescritta dall’Ufficio federale.
-3 L’Ufficio federale trasmette ogni anno le comunicazioni alla Commissione dell’UE.
-
-5
-
-741.621
-
-Circolazione stradale
-
-Sezione 3: Disposizioni penali13
+Sezione 3: Disposizioni penali
 Art. 19
 
 Infrazioni alle disposizioni sulla spedizione della merce
 
-È punito con l’arresto o con la multa chiunque:
+È punito con la multa18 chiunque:
 a.
 
 affida al trasporto o trasporta una merce pericolosa che l’ordinanza non
@@ -401,7 +341,14 @@ Art. 20
 
 Infrazioni alle disposizioni sulla manipolazione della merce
 
-È punito con l’arresto o con la multa chiunque:
+È punito con la multa chiunque:
+
+14
+15
+16
+17
+18
+
 a.
 
 carica, scarica, imballa o manipola merci pericolose, senza aver osservato gli
@@ -414,16 +361,25 @@ preposto al carico e allo scarico di un veicolo, omette di adottare le misure di
 sicurezza adeguate quando lo spargimento di una sostanza può causare danni
 all’ambiente.
 
+Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008
+(RU 2007 2189).
+RS 741.013
+Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008
+(RU 2007 2189).
+RS 741.013
+Nuova espr. giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008
+(RU 2007 2189). Di detta modifica è stato tenuto conto in tutto il presente testo.
+
+5
+
+741.621
 Art. 21
+
+Circolazione stradale
 
 Infrazioni alle disposizioni sul trasporto della merce
 
-È punito con l’arresto o con la multa chiunque:
-
-13
-
-6
-
+È punito con la multa chiunque:
 a.
 
 trasporta o fa trasportare merci pericolose con un veicolo o con una cisterna
@@ -447,19 +403,11 @@ d.
 disattende le prescrizioni relative al contrassegno e all’identificazione dei
 veicoli che trasportano o hanno trasportato merce pericolosa.
 
-A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la
-chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo della
-LF del 13. dic. 2002 (RU 2006 3459).
-
-Trasporto di merci pericolose su strada
-
 Art. 22
-
-741.621
 
 Infrazioni commesse dal vettore e dal detentore del veicolo
 
-È punito con l’arresto o con la multa chiunque:
+È punito con la multa chiunque:
 a.
 
 in qualità di vettore o detentore di un veicolo, lascia o fa trasportare merci
@@ -469,13 +417,7 @@ b.
 
 non ottempera ai controlli obbligatori.
 
-Art. 23
-
-Ostacoli al controllo dell’autorità
-
-È punito con l’arresto o con la multa chiunque impedisce all’autorità d’esecuzione di
-effettuare i controlli, le rifiuta l’accesso all’azienda, non fornisce le informazioni
-necessarie o fornisce informazioni false.
+Art. 2319
 Art. 24
 
 Preminenza della disposizione penale più severa
@@ -491,9 +433,22 @@ Esecuzione
 1 Le autorità cantonali assicurano l’applicazione delle disposizioni della presente
 
 ordinanza.
-2 Esse provvedono affinché una parte rappresentativa dei trasporti di merci pericolose
+2 Il controllo delle merci pericolose sulla strada e nelle aziende è retto dall’ordinanza
 
-su strada sia sottoposta a controlli.
+del 28 marzo 200720 sul controllo della circolazione stradale.21
+19
+20
+
+6
+
+Abrogato dal n. I dell’O del 28 mar. 2007, con effetto dal 1° gen. 2008
+(RU 2007 2189).
+RS 741.013
+
+Trasporto di merci pericolose su strada
+
+741.621
+
 3 Gli imballaggi, i recipienti a pressione, le cisterne e i loro impianti come pure le
 
 spedizioni di materiali radioattivi devono essere ammessi dalle seguenti autorità,
@@ -518,50 +473,15 @@ designato da quest’ultimo d’intesa con l’Ufficio federale.
 
 4 In occasione dei controlli annuali prescritti per i veicoli adibiti al trasporto di merci
 
-pericolose (cfr. art. 33 OETV)14, le cisterne fisse, come pure i loro equipaggiamenti
+pericolose (cfr. art. 33 OETV)22, le cisterne fisse, come pure i loro equipaggiamenti
 menzionati nella licenza di circolazione, devono essere controllati visualmente.
-14
-
-RS 741.41
-
-7
-
-741.621
 Art. 26
-
-Circolazione stradale
 
 Comunicazioni su eventi riguardanti merci pericolose
 
 I Cantoni trasmettono all’Ufficio federale le comunicazioni su eventi riguardanti
 merci pericolose.
-Art. 27
-
-Svolgimento dei controlli
-
-1 L’autorità cantonale incaricata della sorveglianza della circolazione stradale esegue
-
-i controlli di cui all’articolo 25 capoverso 2 per campionatura e in un lasso di tempo
-ragionevole sulla base di una lista di controllo dell’Ufficio federale.
-2 I controlli stradali sono eseguiti in luoghi dove i veicoli, per i quali sono riscontrate
-
-infrazioni alle prescrizioni sul trasporto di merci pericolose, possono essere resi
-conformi alle prescrizioni oppure immobilizzati sul posto senza pericolo per la
-sicurezza.
-3 Le autorità di polizia consegnano al conducente del veicolo una copia della lista di
-
-controllo compilata o un certificato di controllo.
-4 Le autorità cantonali eseguono controlli presso le imprese di speditori, vettori e
-
-destinatari.
-5 Se, in occasione di un controllo presso un’impresa, sono riscontrate una o più
-
-infrazioni alle prescrizioni sul trasporto di merci pericolose, il trasporto previsto deve
-essere reso conforme alle prescrizioni prima che il veicolo lasci l’impresa.
-6 In occasione di controlli stradali o presso le imprese di speditori, vettori e destina-
-
-tari, possono essere richiesti campioni di merce o d’imballaggi e vietati trasporti o
-confiscati imballaggi.
+Art. 2723
 Art. 28
 
 Adattamento e istruzioni
@@ -577,53 +497,70 @@ Art. 29
 
 Abrogazione e modifica del diritto previgente
 
-1 L’ordinanza del 17 aprile 198515 concernente il trasporto di merci pericolose su
+1 L’ordinanza del 17 aprile 198524 concernente il trasporto di merci pericolose su
 
 strada è abrogata.
 2 Le ordinanze qui appresso sono modificate come segue:
 
-15
+21
+22
+23
+24
 
-8
-
+Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008
+(RU 2007 2189).
+RS 741.41
+Abrogato dal n. I dell’O del 28 mar. 2007, con effetto dal 1° gen. 2008
+(RU 2007 2189).
 [RU 1985 620, 1989 2482, 1994 3006 art. 36 n. 3, 1995 4425 all. 1 n. II 11 4866,
 1997 422 n. II, 1998 1796 art. 1 n. 18 e art. 6 , 1999 751 n. II, 2002 1183 419].
 
-Trasporto di merci pericolose su strada
+7
 
 741.621
 
-1. Ordinanza del 4 marzo 199616 concernente le multe disciplinari
+Circolazione stradale
+
+1. Ordinanza del 4 marzo 199625 concernente le multe disciplinari
 Allegato 1 n. 104 e 105
 ...
-2. Ordinanza del 19 giugno 199517 concernente le esigenze tecniche
+2. Ordinanza del 19 giugno 199526 concernente le esigenze tecniche
 per i veicoli stradali
 Art. 1 cpv. 4
 ...
 Art. 3 cpv. 3 lett. r
 ...
-3. Ordinanza del 19 giugno 199518 concernente gli emolumenti dell’Ufficio
+3. Ordinanza del 19 giugno 199527 concernente gli emolumenti dell’Ufficio
 federale delle strade in materia di legislazione sulla circolazione stradale
 Allegato 1 n. 3
 ...
-4. Ordinanza del 20 novembre 195919 sull’assicurazione dei veicoli
+4. Ordinanza del 20 novembre 195928 sull’assicurazione dei veicoli
 Art. 12 cpv. 1
 ...
-5. Ordinanza del 19 giugno 199520 concernente l’approvazione del tipo
+5. Ordinanza del 19 giugno 199529 concernente l’approvazione del tipo
 di veicolo stradale
 Appendice 1 n. 2.3 lemma 7
 Abrogato
-6. Ordinanza del 15 giugno 200121 sugli addetti alla sicurezza per il trasporto di
+6. Ordinanza del 15 giugno 200130 sugli addetti alla sicurezza per il trasporto di
 merci pericolose su strada, per ferrovia e per via navigabile
 Art. 3 lett. b
 ...
+Art. 30
 
-16
-17
-18
-19
-20
-21
+Disposizione transitoria
+
+Iscrizioni nelle licenze di circolazione di veicoli cisterna secondo l’articolo 15 31
+dell’ordinanza del 17 aprile 198532 concernente il trasporto di merci pericolose su
+25
+26
+27
+28
+29
+30
+31
+32
+
+8
 
 RS 741.031. La modifica qui appresso é inserita nell’O menzionata.
 RS 741.41. Le modifiche qui appresso sono inserite nell’O menzionata.
@@ -631,18 +568,13 @@ RS 741.091. La modifica qui appresso è inserita nell’O menzionata.
 RS 741.31. La modifica qui appresso è inserita nell’O menzionata.
 RS 741.511
 RS 741.622. La modifica qui appresso è inserita nell’O menzionata.
+RU 1994 3006
+[RU 1985 620]
 
-9
+Trasporto di merci pericolose su strada
 
 741.621
-Art. 30
 
-Circolazione stradale
-
-Disposizione transitoria
-
-Iscrizioni nelle licenze di circolazione di veicoli cisterna secondo l’articolo 15 22
-dell’ordinanza del 17 aprile 198523 concernente il trasporto di merci pericolose su
 strada sostituiscono il certificato d’ammissione richiesto in virtù dell’ADR fino al
 successivo cambio di detentore o al successivo esame del veicolo.
 Art. 31
@@ -651,37 +583,35 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2003.
 
-22
-23
+9
+
+741.621
+
+Circolazione stradale
+
+Appendice 133
+
+Appendice 234
+
+Appendice 335
+
+33
+
+34
+
+35
 
 10
 
-RU 1994 3006
-[RU 1985 620]
-
-Trasporto di merci pericolose su strada
-
-741.621
-Appendici 1–224
-Appendice 325
-
-24
-
-25
-
-Il testo delle appendici e delle loro modifiche non è pubblicato né nella RU né nella RS. Gli
-estratti sono ottenibili presso l’Ufficio federale delle costruzioni e della logistica (UFCL),
-Vendita pubblicazioni federali, 3003 Berna, www.bundespublikationen.ch (RU 2002 4224,
-2005 2351, 2006 4905).
+Il testo dell’appendice, e le relative modifiche, non é pubblicato né nella RU né nella RS.
+Gli estratti sono ottenibili presso l’Ufficio federale delle costruzioni e della logistica
+(UFCL), Vendita pubblicazioni federali, 3003 Berna, www.bundespublikationen.ch
+(RU 2002 4224, 2005 2351, 2006 4905).
+Il testo dell’appendice, e le relative modifiche, non é pubblicato né nella RU né nella RS.
+Gli estratti sono ottenibili presso l’Ufficio federale delle costruzioni e della logistica
+(UFCL), Vendita pubblicazioni federali, 3003 Berna, www.bundespublikationen.ch
+(RU 2002 4224, 2005 2351, 2006 4905, 2007 6829).
 Il testo dell’appendice, e le relative modifiche, non é pubblicato né nella RU né nella RS.
 Gli estratti sono ottenibili presso l’Ufficio federale delle costruzioni e della logistica
 (UFCL), Vendita di pubblicazioni federali, 3003 Berna, www.bundespublikationen.ch
 (RU 2002 4224).
-
-11
-
-741.621
-
-12
-
-Circolazione stradale

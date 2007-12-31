@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/685"
 title: "Ordonnance du 29 novembre 2002 relative au transport des marchandises dangereuses par route (SDR)"
 short: "SDR"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/685/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-685-20070101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/685/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-685-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ par route (SDR)
 
 741.621
 
-du 29 novembre 2002 (Etat le 12 décembre 2006)
+du 29 novembre 2002 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 30, al. 4, 103 et 106 de la loi fédérale du 19 décembre 1958
@@ -260,14 +260,12 @@ Restrictions de circulation
 1 Le transport de certaines marchandises dangereuses n’est autorisé que moyennant
 
 le respect de conditions particulières. La liste de ces marchandises ainsi que les conditions particulières figurent à l’appendice 3 de la présente ordonnance.
-2 Sur certains tronçons de routes signalés en conséquence (2.10.1, 2.11; art. 19, al. 1,
-
-OSR11), les véhicules transportant des marchandises dangereuses n’ont pas le droit
-de circuler, ou alors que s’ils transportent des quantités limitées ou s’ils bénéficient
-d’une autorisation cantonale. La liste de ces marchandises et de ces tronçons ainsi
-que les quantités autorisées figurent à l’appendice 2 de la présente ordonnance.
-L’autorité cantonale peut accorder d’autres dérogations après entente avec l’office
-fédéral.
+2 Sur certains tronçons signalés en conséquence (2.10.1, 2.11; art. 19, al. 1, OSR11),
+les véhicules transportant des marchandises dangereuses n’ont pas le droit de circuler, ou alors que s’ils transportent des quantités limitées ou s’ils bénéficient d’une
+autorisation. La liste de ces marchandises, les tronçons, les quantités autorisées ainsi
+que les autorités compétentes pour délivrer l’autorisation figurent à l’appendice 2 de
+la présente ordonnance. L’autorité compétente peut accorder d’autres dérogations
+après entente avec l’office fédéral.12
 3 Dans les tunnels munis du signal «Tunnel» (4.07; art. 45, al. 3, OSR), les véhicules
 
 obligatoirement munis d’un panneau de signalisation qui transportent des marchandises dangereuses ne doivent circuler que sur la voie de droite.
@@ -275,7 +273,7 @@ Art. 14
 
 Assurance
 
-La garantie d’assurance augmentée prescrite par l’art. 12, al. 1, OAV12 est exigée
+La garantie d’assurance augmentée prescrite par l’art. 12, al. 1, OAV13 est exigée
 pour tous les véhicules automobiles et trains routiers transportant des marchandises
 dangereuses non exemptées.
 Art. 15
@@ -286,10 +284,13 @@ La garantie d’assurance augmentée doit être inscrite dans le permis de circu
 
 11
 12
+13
 
 4
 
 RS 741.21
+Nouvelle teneur selon le ch. II 7 de l’annexe 4 à l’O du 7 nov. 2007 sur les routes
+nationales, en vigueur depuis le 1er janv. 2008 (RS 725.111).
 RS 741.31
 
 Transport des marchandises dangereuses par route
@@ -308,88 +309,34 @@ aux enquêtes nécessaires.
 Section 2
 Obligations d’annoncer incombant aux autorités et collaboration
 avec l’UE
-Art. 17
+Art. 1714
 
 Avis d’infractions et collaboration avec l’UE
 
-1 Si, lors d’un contrôle routier, la police constate des violations graves ou répétées de
-
-prescriptions relatives au transport des marchandises dangereuses, elle le communique:
-a.
-
-à l’autorité cantonale compétente et à l’Office fédéral des transports s’il
-s’agit d’un véhicule immatriculé en Suisse ou d’une entreprise qui y est domiciliée;
-
-b.
-
-à l’autorité compétente de l’Etat d’immatriculation s’il s’agit d’un véhicule
-immatriculé dans un Etat membre de l’UE ou d’une entreprise qui y est domiciliée.
-
-2 L’office fédéral recueille les informations en provenance des Etats membres de
-
-l’UE concernant des violations graves ou répétées de prescriptions sur les transports
-des marchandises dangereuses commises avec des véhicules immatriculés en Suisse
-ou par des entreprises domiciliées en Suisse, ainsi que les mesures prises à ce sujet;
-il les transmet à l’autorité cantonale compétente.
-3 Les organes de police du canton sur le territoire duquel il a été constaté, lors d’un
-
-contrôle, que des violations graves ou répétées de prescriptions sur les transports des
-marchandises dangereuses ont été commises avec un véhicule immatriculé dans un
-Etat membre de l’UE ou par une entreprise qui y est domiciliée, peuvent demander à
-l’Etat d’immatriculation des renseignements pertinents ainsi que la prise de mesures
-appropriées.
-4 Si, sur la base d’une demande faite en vertu de l’al. 3, l’Etat d’immatriculation
-
-effectue un contrôle dans une entreprise, l’autorité d’immatriculation du canton
-compétent peut exiger la communication du résultat.
-Art. 18
+Les communications et la collaboration avec l’UE sont régies par l’ordonnance du
+28 mars 2007 sur le contrôle de la circulation routière15.
+Art. 1816
 
 Avis à des fins statistiques
 
-1 Les autorités cantonales communiquent à l’office fédéral, au plus tard six mois
-
-après la fin d’une année civile:
-a.
-
-dans la mesure du possible le volume recensé ou estimé des transports de
-marchandises dangereuses effectués (en tonnes transportées ou en tonnes par
-kilomètre);
-
-5
-
-741.621
-
-Circulation routière
-
-b.
-
-le nombre de contrôles effectués;
-
-c.
-
-le nombre de véhicules contrôlés (en indiquant s’ils sont immatriculés en
-Suisse, dans un Etat membre de l’UE ou dans un pays tiers);
-
-d.
-
-le nombre et le genre d’infractions constatées;
-
-e.
-
-le nombre et le genre de sanctions infligées.
-
-2 Les avis revêtent la forme prescrite par l’office fédéral.
-3 L’office fédéral transmet annuellement les avis à la Commission de l’UE.
+Les rapports sont régis par l’ordonnance du 28 mars 2007 sur le contrôle de la circulation routière17.
 
 Section 3
 
-Dispositions pénales13
+Dispositions pénales
 
 Art. 19
 
 Infractions aux dispositions sur l’expédition de la marchandise
 
-Sera puni des arrêts ou de l’amende:
+Sera puni de l’amende18:
+
+14
+15
+16
+17
+18
+
 a.
 
 celui qui aura transporté ou fait transporter une marchandise dangereuse que
@@ -406,21 +353,30 @@ celui qui n’aura pas assumé ou qui aura assumé de manière insuffisante les
 obligations requises en matière de sécurité et de documentation ainsi que les
 autres obligations;
 
-d.
+Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 2189).
+RS 741.013
+Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 2189).
+RS 741.013
+Nouvelle expression selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 2189). Il a été tenu compte de cette modification dans tout le
+présent texte.
 
-celui qui aura fait transporter une marchandise dangereuse sans renseigner le
-transporteur ou le conducteur sur l’état et le conditionnement de la marchandise.
+5
+
+741.621
+d.
 
 Art. 20
 
+Circulation routière
+
+celui qui aura fait transporter une marchandise dangereuse sans renseigner le
+transporteur ou le conducteur sur l’état et le conditionnement de la marchandise.
 Infractions aux dispositions sur la manutention de la marchandise
 
-Sera puni des arrêts ou de l’amende:
-
-13
-
-6
-
+Sera puni de l’amende:
 a.
 
 celui qui aura chargé, déchargé, emballé ou manutentionné une marchandise
@@ -434,19 +390,11 @@ celui qui aura chargé ou déchargé une marchandise dangereuse en négligeant
 de prendre les mesures de protection appropriées lorsqu’une matière libérée
 crée un danger pour l’environnement.
 
-A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
-selon la clé de conversion de l'art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
-de la LF du 13 déc. 2002 (RO 2006 3459).
-
-Transport des marchandises dangereuses par route
-
 Art. 21
-
-741.621
 
 Infractions aux dispositions sur le transport des marchandises
 
-Sera puni des arrêts ou de l’amende:
+Sera puni de l’amende:
 a.
 
 celui qui aura transporté ou fait transporter des marchandises dangereuses au
@@ -476,7 +424,10 @@ Art. 22
 Infractions commises par le transporteur et par le détenteur
 du véhicule
 
-Sera puni des arrêts ou de l’amende:
+Sera puni de l’amende:
+
+6
+
 a.
 
 celui qui, en sa qualité de transporteur ou de détenteur d’un véhicule, aura
@@ -488,13 +439,11 @@ b.
 
 celui qui n’aura pas exécuté les contrôles obligatoires.
 
-Art. 23
+Transport des marchandises dangereuses par route
 
-Entraves aux contrôles de l’autorité
+741.621
 
-Celui qui entrave les contrôles effectués par l’autorité d’exécution, qui refuse de la
-laisser pénétrer dans l’entreprise ou de lui donner les renseignements nécessaires, ou
-encore qui lui fournit de faux renseignements, sera puni des arrêts ou de l’amende.
+Art. 2319
 Art. 24
 
 Primauté de la disposition pénale la plus sévère
@@ -502,12 +451,6 @@ Primauté de la disposition pénale la plus sévère
 Lorsqu’un comportement répréhensible au sens de la présente ordonnance constitue
 simultanément un acte punissable sanctionné plus sévèrement selon une loi fédérale,
 l’auteur de l’infraction sera jugé en vertu de la disposition la plus sévère.
-
-7
-
-741.621
-
-Circulation routière
 
 Section 4
 
@@ -520,9 +463,9 @@ Exécution
 1 Les autorités cantonales veillent à l’application des dispositions de la présente
 
 ordonnance.
-2 Elles veillent à ce qu’une proportion représentative des transports routiers de mar-
+2 Le contrôle des marchandises dangereuses, sur la route et dans les entreprises, est
 
-chandises dangereuses soit soumise à des contrôles.
+régi par l’ordonnance du 28 mars 2007 sur le contrôle de la circulation routière20.21
 3 Les emballages, les récipients sous pression, les citernes et leurs installations ainsi
 
 que les expéditions de matières radioactives seront agréés par les autorités, les stations d’essais ou les experts agréés et mentionnés ci-après:
@@ -544,7 +487,7 @@ l’EGI, un expert qu’elle aura désigné en accord avec l’Office fédéral.
 
 4 Lors des contrôles annuels prescrits pour les véhicules transportant des marchan-
 
-dises dangereuses (voir art. 33 OETV14), les citernes fixes ou démontables mentionnées dans le permis de circulation seront contrôlées visuellement, ainsi que leurs
+dises dangereuses (voir art. 33 OETV22), les citernes fixes ou démontables mentionnées dans le permis de circulation seront contrôlées visuellement, ainsi que leurs
 équipements.
 Art. 26
 
@@ -553,43 +496,25 @@ dangereuses.
 
 Les cantons transmettent à l’office fédéral les notifications relatives aux incidents
 impliquant des marchandises dangereuses.
-Art. 27
 
-Exécution des contrôles
+19
+20
+21
+22
 
-1 L’autorité cantonale chargée de la surveillance de la circulation routière procède
-
-par sondage aux contrôles prévus à l’art. 25, al. 2, dans un laps de temps raisonnable, à l’aide d’une liste de contrôle établie par l’office fédéral.
-2 Les contrôles routiers sont effectués aux endroits où les véhicules sur lesquels des
-
-infractions aux prescriptions relatives au transport de marchandises dangereuses ont
-été constatées peuvent être mis en conformité ou immobilisés sur place, sans danger
-pour la sécurité.
-3 Les autorités policières sont tenues de remettre au conducteur une copie de la liste
-
-de contrôle ou une attestation de contrôle.
-
-14
-
-8
-
+Abrogé par le ch. I de l’O du 28 mars 2007, avec effet au 1er janv. 2008 (RO 2007 2189).
+RS 741.013
+Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 2189).
 RS 741.41
 
-Transport des marchandises dangereuses par route
+7
 
 741.621
 
-4 Les autorités cantonales effectuent des contrôles chez les expéditeurs, les trans-
+Circulation routière
 
-porteurs et les destinataires.
-5 Si une ou plusieurs infractions aux prescriptions relatives au transport de marchan-
-
-dises dangereuses sont constatées lors d’un contrôle dans une entreprise, le transport
-envisagé doit être mis en conformité avant que le véhicule ne quitte l’entreprise.
-6 Lors de contrôles effectués sur la route et dans les entreprises des expéditeurs, des
-
-transporteurs et des destinataires, des échantillons de marchandises ou d’emballages
-peuvent être prélevés, et les transports être interdits ou les emballages saisis.
+Art. 2723
 Art. 28
 
 Adaptations et instructions
@@ -612,47 +537,52 @@ Abrogation et modification du droit en vigueur
 
 1 L’ordonnance du 17 avril 1985 relative au transport des marchandises dangereuses
 
-par route15 est abrogée.
+par route24 est abrogée.
 2 Les ordonnances suivantes sont modifiées comme suit:
 
-1. Ordonnance du 4 mars 1996 sur les amendes d’ordre16
+1. Ordonnance du 4 mars 1996 sur les amendes d’ordre25
 Annexe 1, ch. 104 et 105
 ...
-2. Ordonnance du 19 juin 1995 concernant les exigences techniques requises
-pour les véhicules routiers17
+2. Ordonnance du 19 juin 1995 concernant les exigences techniques requises pour
+les véhicules routiers26
 Art. 1, al. 4
 ...
 Art. 3, al. 3, let. r
 ...
-15
-16
-17
+3. Ordonnance du 19 juin 1995 régissant les émoluments de l’Office fédéral
+des routes dans le domaine de la législation sur la circulation routière27
+Annexe 1, ch. 3
+...
 
+23
+24
+25
+26
+27
+
+8
+
+Abrogé par le ch. I de l’O du 28 mars 2007, avec effet au 1er janv. 2008 (RO 2007 2189).
 [RO 1985 620 , 1989 2482, 1994 3006 art. 36 ch. 3, 1995 4425 annexe 1 ch. II 11 4866,
 1997 422 ch. II, 1998 1796 art. 1 ch. 18 et art. 6, 1999 751 ch. II, 2002 419 1183]
 RS 741.031. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 RS 741.41. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
+RS 741.091. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 
-9
+Transport des marchandises dangereuses par route
 
 741.621
 
-Circulation routière
-
-3. Ordonnance du 19 juin 1995 régissant les émoluments de l’Office fédéral
-des routes dans le domaine de la législation sur la circulation routière18
-Annexe 1, ch. 3
-...
-4. Ordonnance du 20 novembre 1959 sur l’assurance des véhicules19
+4. Ordonnance du 20 novembre 1959 sur l’assurance des véhicules28
 Art. 12, al. 1
 ...
 5. Ordonnance du 19 juin 1995 sur la réception par type des véhicules
-routiers20
+routiers29
 Annexe 1, ch. 2.3, 7e tiret
 Abrogé
-6. Ordonnance du 15 juin 2001 sur les conseillers à la sécurité pour le transport
-de marchandises dangereuses par route, par rail ou par voie navigable21
+6. Ordonnance du 15 juin 2001 sur les conseillers à la sécurité pour le transport de
+marchandises dangereuses par route, par rail ou par voie navigable30
 Art. 3, let. b
 ...
 Art. 30
@@ -660,8 +590,8 @@ Art. 30
 Disposition transitoire
 
 Les inscriptions figurant dans les permis de circulation des véhicules citernes
-(art. 1522 de l’ordonnance du 17 avril 1985 relative au transport des marchandises
-dangereuses par route23) remplacent, jusqu’au prochain changement de détenteur ou
+(art. 1531 de l’ordonnance du 17 avril 1985 relative au transport des marchandises
+dangereuses par route32) remplacent, jusqu’au prochain changement de détenteur ou
 contrôle du véhicule, le certificat d’agrément exigé selon l’ADR.
 Art. 31
 
@@ -669,43 +599,43 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2003.
 
-18
-19
-20
-21
-22
-23
+28
+29
+30
+31
+32
 
-10
-
-RS 741.091. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 RS 741.31. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 RS 741.511
 RS 741.622. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 RO 1994 3006
 [RO 1985 620]
 
-Transport des marchandises dangereuses par route
+9
 
 741.621
-Appendices 1 et 224
-Appendice 325
 
-24
+Circulation routière
 
-25
+Appendice 133
+Appendice 234
+Appendice 335
 
-Ces appendices et leurs modifications ne sont publiés ni dans le RO, ni dans le RS.
+33
+
+34
+
+35
+
+10
+
+Cet appendice et ses modifications ne sont publiés ni dans le RO, ni dans le RS.
 Des tirés à part peuvent être obtenus auprès de l’OFCL, Vente des publications fédérales,
 3003 Berne, www.bundespublikationen.ch (voir RO 2002 4224, 2005 2351, 2006 4905).
 Cet appendice et ses modifications ne sont publiés ni dans le RO, ni dans le RS.
+Des tirés à part peuvent être obtenus auprès de l’OFCL, Vente des publications fédérales,
+3003 Berne, www.bundespublikationen.ch (voir RO 2002 4224, 2005 2351, 2006 4905,
+RO 2007 6829).
+Cet appendice et ses modifications ne sont publiés ni dans le RO, ni dans le RS.
 Des tirés à part peuvent être obtenus auprès de l’OFCL, vente des publications fédérales,
 3003 Berne (voir RO 2002 4224).
-
-11
-
-741.621
-
-12
-
-Circulation routière
