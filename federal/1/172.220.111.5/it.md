@@ -4,8 +4,8 @@ sr: "172.220.111.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/408"
 title: "Ordinanza del 10 giugno 2004 sulla gestione dei posti di lavoro e del personale nell'ambito di programmi di sgravio e di riorganizzazioni"
 lang: "it"
-version: "2005-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/408/20051001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-408-20051001-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/408/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-408-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 sulla gestione dei posti di lavoro e del personale nell’ambito
 di programmi di sgravio e di riorganizzazioni
-del 10 giugno 2004 (Stato 27 settembre 2005)
+del 10 giugno 2004 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 19 capoversi 5–8, 31 capoversi 3–5 e 37 della legge del 24 marzo
@@ -41,19 +41,14 @@ sport (DDPS) è considerato un’unità amministrativa secondo l’articolo 1 ca
 4 L’OPers e il piano sociale per l’Amministrazione federale del febbraio 2002 sono
 
 applicabili per quanto la presente ordinanza non disponga diversamente.
-Art. 2
+Art. 25
 
-Pianificazione dei posti di lavoro e del personale
+Principio
 
-1 Le unità amministrative elaborano per gli anni 2005–2008 una pianificazione dei
+In caso di riduzione dei posti di lavoro, il successivo impiego del personale deve
+essere predisposto in modo da continuare a occupare il maggior numero possibile
+degli impiegati interessati nell’unità amministrativa.
 
-posti di lavoro e del personale che mostra gli effetti dei programmi di sgravio e delle
-riorganizzazioni e che prevede un impiego del personale tale poter continuare a
-occupare il maggior numero possibile di impiegati nelle unità amministrative. Il
-DFF disciplina il calendario di siffatte misure.
-2 La pianificazione dei posti di lavoro e del personale contiene le seguenti indica-
-
-zioni:
 RU 2004 3193 3419
 1
 RS 172.220.1
@@ -62,34 +57,21 @@ RS 172.220.111.3
 3
 RS 172.220.111.6
 4
-Nuovo testo giusta il n. 2 dell'all. all'O del 7 set. 2005 (RU 2005 4595).
+Nuovo testo giusta il n. 2 dell’all. all’O del 7 set. 2005 (RU 2005 4595).
+5
+Nuovo testo giusta il n. I dell'O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6635).
 
 1
 
 172.220.111.5
+Art. 3
 
 Personale federale
 
-a.
-
-quando verosimilmente e quali persone non potranno più essere impiegate
-nell’unità amministrativa;
-
-b.
-
-quando verosimilmente e quali posti di lavoro dovranno essere occupati da
-persone che non fanno parte dell’unità amministrativa.
-
-3 I dati secondo il capoverso 2 servono alla gestione del reclutamento del personale
-
-(art. 3) e alla stesura di rapporti (art. 8). In caso di importanti cambiamenti dei dati,
-le unità amministrative sono tenute ad adeguare corrispondentemente la loro pianificazione e a trasmetterla all’Ufficio federale del personale (UFPER) per il tramite dei
-dipartimenti.
-Art. 3
-
 Gestione del reclutamento del personale
 
-Previa consultazione dell’UFPER, i dipartimenti decidono in quali gruppi di funzioni o categorie professionali i posti di lavoro vacanti:
+I dipartimenti e la Cancelleria federale decidono in quali gruppi di funzioni o categorie professionali i posti di lavoro vacanti:6
 a.
 
 possono essere messi a concorso sul mercato esterno del lavoro e occupati
@@ -131,13 +113,6 @@ attivamente un posto all’interno o all’esterno dell’Amministrazione federa
 dell’Amministrazione federale, continuano per un periodo di tre mesi ad essere
 impiegati dall’unità amministrativa attuale, nonché a figurare sulla lista dei salari
 della medesima.
-
-2
-
-Gestione dei posti di lavoro e del personale
-
-172.220.111.5
-
 6 Gli impiegati interessati che non sono disposti ad accettare un altro lavoro ritenuto
 
 ragionevolmente esigibile sono licenziati in virtù dell’articolo 12 capoverso 6 lettera
@@ -146,7 +121,19 @@ d LPers.
 
 sei mesi successivi alla firma dell’accordo, il contratto di lavoro è sciolto in virtù
 dell’articolo 12 capoverso 6 lettera e LPers.
+
+6
+
+2
+
+Nuovo testo giusta il n. I dell'O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6635).
+
+Gestione dei posti di lavoro e del personale
+
 Art. 5
+
+172.220.111.5
 
 Altro lavoro ritenuto ragionevolmente esigibile
 
@@ -176,9 +163,9 @@ Art. 6
 
 Centro di collocamento
 
-1 L’UFPER, i servizi del personale dei dipartimenti, dei gruppi e degli uffici istitui-
+1 Ogni dipartimento e la Cancelleria federale possono, in caso di necessità, istituire
 
-scono un Centro di collocamento.
+un centro di collocamento.7
 2 Il Centro di collocamento:
 
 a.
@@ -191,18 +178,15 @@ b.
 consiglia, svolge un ruolo di intermediario e coordina le attività nell’ambito
 della ricerca dell’impiego;
 
-c.
-
-provvede affinché gli impiegati interessati possano beneficiare di misure
-mirate di sviluppo e di riqualificazione;
-
+c.8 provvede, d’intesa con i servizi del personale competenti, affinché gli
+impiegati interessati possano beneficiare di misure mirate di sviluppo e di
+riqualificazione;
 d.
 
 coordina e dirige le misure adottate dal datore di lavoro.
 
-3 È istituito in funzione dei bisogni. L’UFPER stabilisce l’organizzazione del centro
+3 ...9
 
-di collocamento d’intesa con la Conferenza delle risorse umane (CRU).
 Art. 7
 
 Pensionamenti anticipati secondo il piano sociale
@@ -210,17 +194,27 @@ Pensionamenti anticipati secondo il piano sociale
 1 I pensionamenti anticipati secondo il piano sociale sono concessi d’intesa con
 
 l’UFPER.
+2 L’UFPER domanda i mezzi finanziari necessari per siffatti pensionamenti median-
+
+te il secondo supplemento al budget.
+3 I capoversi 1 e 2 non si applicano al DDPS.
+
+7
+8
+9
+
+Nuovo testo giusta il n. I dell'O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6635).
+Nuovo testo giusta il n. I dell'O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6635).
+Abrogato dal n. I dell'O del 14 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6635).
 
 3
 
 172.220.111.5
+Art. 8
 
 Personale federale
-
-2 L’UFPER domanda i mezzi finanziari necessari per siffatti pensionamenti mediante il secondo supplemento al budget.
-3 I capoversi 1 e 2 non si applicano al DDPS.
-
-Art. 8
 
 Monitoraggio e rapporti
 
@@ -237,10 +231,9 @@ Art. 9
 
 Finanziamento
 
-1 Per quanto non vi siano altri mezzi a disposizione, le misure secondo la presente
+1 I dipartimenti e la Cancelleria federale finanziano le rispettive misure secondo la
 
-ordinanza sono finanziate con un massimo di 1,8 milioni all’anno per il tramite della
-riserva del Consiglio federale (Credito della nuova politica del personale NPP).
+presente ordinanza.10
 2 Le unità amministrative riservano i mezzi necessari per le riqualificazioni e per i
 
 perfezionamenti mirati mediante il credito di formazione. L’UFPER e la CRU
@@ -251,69 +244,27 @@ Disposizioni di esecuzione
 
 Dopo aver consultato gli altri dipartimenti e la Cancelleria federale, il DFF può
 emanare le disposizioni di esecuzione necessarie.
-Art. 10a5
+Art. 10a11
+Art. 1112
 
-Disposizione transitoria ad articolo 4
+Entrata in vigore e durata di validità
 
-Agli impiegati che in seguito all’istituzione del Tribunale amministrativo federale
-non potranno più essere occupati nella vecchia unità amministrativa si applicano i
-principi seguenti:
+1 La
 
-5
+presente ordinanza entra in vigore il 1° luglio 2004 con effetto sino al
+31 dicembre 2008.
+
+2 La durata di validità è prorogata sino al 31 dicembre 2010.
+
+10
+11
+12
 
 4
 
-a.
-
-chi non trova impiego presso il Tribunale amministrativo federale è licenziato nel rispetto dei termini legali, ossia:
-1. se il termine di disdetta è di tre mesi, il rapporto di lavoro è sciolto al
-momento della soppressione del posto,
-2. se il termine di disdetta è di quattro mesi, il rapporto di lavoro è sciolto
-alla fine del mese successivo alla soppressione del posto,
-3. se il termine di disdetta è di sei mesi, il rapporto di lavoro è sciolto alla
-fine del terzo mese successivo alla soppressione del posto.
-
-b.
-
-chi non si candida per un posto ragionevolmente esigibile presso il Tribunale
-amministrativo federale o rifiuta un tale impiego qualora gli venga proposto,
-è licenziato in base all’articolo 12 capoverso 6 lettera d LPers;
-
-Introdotto dal n. 2 dell'all. all'O del 7 set. 2005 (RU 2005 4595).
-
-Gestione dei posti di lavoro e del personale
-
-172.220.111.5
-
-c.
-
-se la decisione negativa della direzione provvisoria del Tribunale amministrativo federale in merito all’ultima candidatura pendente dell’impiegato è
-emanata almeno un mese prima della disdetta, l’unità amministrativa conclude con l’impiegato un accordo secondo l’articolo 4 capoverso 2 per il
-periodo che va fino alla disdetta; in tal caso, l’articolo 4 capoversi 6 e 7 si
-applica per analogia;
-
-d.
-
-se, a motivo di un ritardo nella decisione della direzione provvisoria del Tribunale amministrativo federale in merito all’ultima candidatura pendente
-dell’impiegato, non è stato possibile concludere un accordo ai sensi della
-lettera c, il rapporto di lavoro è sciolto in base all’articolo 12 capoverso 6
-lettera e LPers;
-
-e.
-
-gli obblighi del datore di lavoro di cui all’articolo 4 capoversi 2 e 4 sussistono per una durata di sei mesi, indipendentemente dal fatto che sia stato concluso un accordo; tale termine decorre al più tardi sei mesi prima che cessi il
-rapporto di lavoro.
-
-Art. 11
-
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° luglio 2004 con effetto fino al 31 dicembre 2008.
-
-5
-
-172.220.111.5
-
-6
-
-Personale federale
+Nuovo testo giusta il n. I dell'O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6635).
+Introdotto dal n. 2 dell’all. all’O del 7 set. 2005 (RU 2005 4595). Abrogato dal n. I dell'O
+del 14 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6635).
+Nuovo testo giusta il n. I dell'O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6635).
