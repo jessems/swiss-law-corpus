@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.1.31"
 title: "Reglement über die Maturitätsprüfungen"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/27201/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/27202/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5882"
 format: "pdf"
 ---
@@ -98,17 +98,14 @@ terminales et le ou la secrétaire ;
 b) les examinateurs ou examinatrices et les experts ou expertes de chaque
 branche.
 Art. 4
-
 c) Choix des examinateurs/trices et des expert-e-s
-
-1 L’examinateur ou l’examinatrice est, en principe, le ou la professeur-e qui
-
-a donné l’enseignement au cours des deux dernières années d’études.
+1 L’examinateur ou l’examinatrice est, en principe, le ou la professeur-e
+qui a donné l’enseignement au cours des deux dernières années d’études.
 2 L’expert ou l’experte est, dans la mesure du possible, soit un ou une
 professeur-e enseignant la même branche au même niveau dans une autre
 école officielle du canton, soit une personne compétente dans la branche
-d’examen et possédant un titre universitaire au moins équivalant à celui qui
-est exigé de l’examinateur ou de l’examinatrice.
+d’examen et possédant un titre universitaire au moins équivalant à celui
+qui est exigé de l’examinateur ou de l’examinatrice.
 Art. 5
 d) Bureau des examens
 Le président ou la présidente du jury, le recteur ou la rectrice, les
@@ -159,8 +156,8 @@ b) Compétences
 La Commission cantonale des examens de maturité et de diplôme d’études
 commerciales :
 a) contrôle l’application du règlement dans les collèges ;
-b) détermine les ouvrages auxiliaires et les instruments de travail autorisés
-pour les épreuves écrites ;
+b) détermine les ouvrages auxiliaires et les instruments de travail
+autorisés pour les épreuves écrites ;
 c) s’assure, au sujet des examens, de l’équivalence des exigences dans les
 collèges ;
 d) propose à la Direction les conditions d’obtention de la mention
@@ -203,11 +200,8 @@ au président ou à la présidente du jury au plus tard avant le début des
 huit jours avant le début des épreuves et, dans les autres cas, si la personne
 candidate avait un motif valable de se désister passé ce délai.
 Art. 14
-
 Epreuves orales anticipées
-
 1 Lorsque la personne candidate est empêchée de prendre part à tout ou
-
 partie des épreuves orales de la session ordinaire, elle peut demander, par
 écrit, au président ou à la présidente du jury, l’anticipation des épreuves
 orales.
@@ -455,8 +449,9 @@ Art. 33
 e) Procès-verbal
 Chacun des membres du jury qui ont fait passer l’examen conserve
 pendant une année un bref procès-verbal de l’examen oral qui doit
-notamment indiquer l’heure du début et de la fin de l’examen, les questions
-posées et une appréciation générale des réponses de la personne candidate.
+notamment indiquer l’heure du début et de la fin de l’examen, les
+questions posées et une appréciation générale des réponses de la personne
+candidate.
 
 10
 
@@ -490,8 +485,11 @@ de 0,75, on arrondit au point supérieur.
 4 Le jury des examens reçoit, contrôle et prend acte des résultats. Il
 entérine la réussite ou l’échec de toutes les personnes candidates.
 Art. 37
+
 Obtention du diplôme
+
 1 L’obtention du certificat de maturité gymnasiale dépend de l’acceptation
+
 du travail de maturité, des résultats du travail scolaire de la dernière année
 enseignée et de ceux des examens de baccalauréat dans les disciplines qui
 font l’objet d’un examen et, dans les autres disciplines, des résultats de la
@@ -541,8 +539,8 @@ d’une réclamation écrite et motivée adressée au président ou à la prési
 du jury, dans un délai de cinq jours dès la communication des résultats.
 2 A moins de circonstances spéciales, dont le réclamant ou la réclamante
 doit être avisé-e, le bureau des examens rend sa nouvelle décision dans un
-délai de vingt jours, après avoir consulté les examinateurs ou examinatrices
-et les experts ou expertes concernés.
+délai de vingt jours, après avoir consulté les examinateurs ou
+examinatrices et les experts ou expertes concernés.
 3 Seuls l’arbitraire et la violation de règles d’organisation ou de procédure
 peuvent être invoqués à l’encontre de la décision de refus du certificat et
 d’exclusion de la session.
@@ -556,7 +554,7 @@ Art. 42
 b) Recours
 La décision sur réclamation du bureau des examens peut, dans les dix jours
 dès sa communication, faire l’objet d’un recours à la Direction, laquelle
-statue sous réserve de recours au Tribunal administratif.
+statue sous réserve de recours au Tribunal cantonal.
 Art. 43
 Documents officiels
 A la fin de chaque session, le président ou la présidente du jury établit et
@@ -573,8 +571,9 @@ Le règlement du 28 mai 1990 concernant les examens de baccalauréat
 2002, date à laquelle il sera abrogé.
 Art. 49
 Entrée en vigueur et publication
-1 Le présent règlement entre en vigueur avec effet rétroactif au 1er
+Le présent règlement entre en vigueur avec effet rétroactif au 1er
 septembre 2001.
 2 Il est publié dans la Feuille officielle et inséré dans le Bulletin des lois.
+1
 
 13

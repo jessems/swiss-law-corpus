@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.1.31"
 title: "Reglement über die Maturitätsprüfungen"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/27201/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/27202/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5882"
 format: "pdf"
 ---
@@ -216,8 +216,11 @@ acht Tage vor Prüfungsbeginn erfolgte und in den anderen Fällen, wenn
 die Kandidatin oder der Kandidat einen stichhaltigen Grund für den
 Rückzug nach dieser Frist geltend machen kann.
 Art. 14
+
 Vorgezogene mündliche Prüfungen
+
 1 Ist die Kandidatin oder der Kandidat verhindert, an einzelnen oder allen
+
 ordentlichen mündlichen Prüfungen teilzunehmen, so kann sie oder er bei
 der Präsidentin oder beim Präsidenten der Prüfungskommission schriftlich
 eine Vorverlegung der mündlichen Prüfungen beantragen.
@@ -236,13 +239,11 @@ Nichtvorhersehbarkeit (höhere Gewalt) des von der Kandidatin oder vom
 Kandidaten angeführten Grundes zur Stützung des Gesuchs.
 Art. 15
 Ausserordentliche Prüfungen
-Wer aus triftigem und ernsthaftem Grund verhindert ist, an den
+1 Wer aus triftigem und ernsthaftem Grund verhindert ist, an den
 ordentlichen Prüfungen teilzunehmen, oder aus einem solchen Grund die
 Anmeldung zurückgezogen hat, kann bis zum 31. Juli bei der Präsidentin
 oder bei dem Präsidenten der Prüfungskommission die Durchführung
 ausserordentlicher Prüfungen beantragen.
-
-1
 
 5
 
@@ -260,10 +261,9 @@ Prüfungsort
 Die Kandidatinnen und Kandidaten legen ihre Prüfungen in dem
 Kollegium ab, in dem sie zum Zeitpunkt der Prüfungen reguläre
 Schülerinnen und Schüler sind.
-
 Art. 17
 Zulassungsbedingungen
-Um zur Maturitätsprüfung zugelassen zu werden, müssen die
+1 Um zur Maturitätsprüfung zugelassen zu werden, müssen die
 Kandidatinnen und Kandidaten:
 a) wenigstens während der letzten zwei Schuljahre den Unterricht dieses
 Kollegiums besucht haben. Schülerinnen und Schüler, die den
@@ -276,8 +276,6 @@ b) den Unterricht des letzten Schuljahres regelmässig besucht haben;
 c) die Maturaarbeit (Art. 10 MAR) beendet haben; sie muss vor Ablauf
 der Anmeldefrist angenommen worden sein.
 2 Der Prüfungsausschuss entscheidet über die Zulassungen.
-1
-
 Art. 18
 
 Prüfungsprogramm
@@ -366,11 +364,8 @@ Präsidentin oder der Präsident der Prüfungskommission, ob die Kandidatin
 oder der Kandidat einen Unterricht besuchen und eine Prüfung ablegen
 muss.
 Art. 22
-
 Maturaarbeit
-
 1 Im Laufe der zwei Jahre vor der Prüfung muss jede Kandidatin und jeder
-
 Kandidat, entweder allein oder in einer Gruppe, eine selbständige Arbeit
 von einem bestimmten Umfang ausführen. Diese Arbeit besteht in einem
 Exposé oder einem schriftlichen Kommentar und ist Gegenstand einer
@@ -562,8 +557,11 @@ wiederholt wird.
 3 Aufgeben während der Prüfungen ohne rechtmässigen Grund wird als
 Misserfolg betrachtet.
 Art. 40
+
 Betrug
+
 1 Wer betrügerische Mittel anwendet, wird von der Präsidentin oder vom
+
 Präsidenten der Prüfungskommission von den Prüfungen ausgeschlossen.
 2 Der Ausschluss gilt als Misserfolg.
 
@@ -594,7 +592,7 @@ b) Beschwerde
 Gegen den Einspracheentscheid des Prüfungsausschusses kann innert 10
 Tagen ab Mitteilung bei der Direktion Beschwerde eingereicht werden. Die
 Direktion entscheidet unter Vorbehalt der Beschwerde an das
-Verwaltungsgericht.
+Kantonsgericht.
 Art. 43
 Amtliche Urkunden
 Nach Abschluss der Prüfungen erstellt und unterzeichnet die Präsidentin
