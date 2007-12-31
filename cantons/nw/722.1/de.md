@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "722.1"
 title: "Einführungsgesetz zur Bundesgesetzgebung über den Schutz der Gewässer"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/64389/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/64390/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12339"
 format: "pdf"
 ---
@@ -96,10 +96,18 @@ Der Kanton richtet einer politischen Gemeinde oder einem Gemeindeverband folgend
 2.
 
 40% der Baukosten für Abwasseranlagen.
+3. Befristung 7
 
 Art. 10
 
-... 5
+Kantonsbeiträge werden nur noch für jene Projekte ausgerichtet, die:
+1.
+
+bis 30. Juni 2008 zur Zusicherung des Beitrages eingereicht sowie;
+
+2.
+
+bis 31. Dezember 2010 ausgeführt und deren Abrechungen eingereicht worden sind.
 
 Art. 11
 
@@ -131,7 +139,6 @@ Art. 13
 Rechtskraft
 
 1 Dieses Gesetz tritt unter Vorbehalt der Genehmigung durch den Bundesrat mit der zugehörigen
-
 Vollziehungsverordnung in Kraft 3 .
 2 Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Einführungsgesetz vom
 26. April 1959 zum Bundesgesetz über den Schutz der Gewässer gegen Verunreinigung.
@@ -160,3 +167,7 @@ Fassung gemäss Landratsbeschluss vom 19. November 1997, A 1997, 1956, A 1998, 1
 6
 
 Fassung gemäss Landratsbeschluss vom 26. Januar 2005, A 2005, 153, 1258; in Kraft seit 1. September 2005
+
+7
+
+Fassung gemäss Landratsbeschluss vom 19. September 2007, A 2007, 1541, 1971; in Kraft seit 1. Januar 2008
