@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.12.4"
 title: "Gesetz über die Krankenpflegeschule"
 lang: "de"
-version: "2003-06-01"
-source: "https://www.lexfind.ch/tolv/20914/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/20918/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4783"
 format: "pdf"
 ---
@@ -30,9 +30,13 @@ b) die Organisation und die Finanzierung der Schule;
 c) die Stellung des Schulpersonals, der Studierenden und der Lernenden;
 d) die Rechtsmittel.
 Art. 2
+
 Stellung der Schule
+
 1 Die Schule ist eine staatliche Anstalt ohne Rechtspersönlichkeit.
-2 Sie untersteht der Oberaufsicht des Staatsrates und ist der für die
+2
+
+Sie untersteht der Oberaufsicht des Staatsrates und ist der für die
 Berufsbildung im Gesundheits- und Sozialbereich zuständigen Direktion 1)
 administrativ zugewiesen.
 1) Heute: Direktion für Erziehung, Kultur und Sport.
@@ -42,17 +46,21 @@ Ziel der Schule
 Auf der tertiären Fachhochschulstufe sowie auf der Stufe der beruflichen
 Grundausbildung und auf der höheren Berufsbildungsstufe will die Schule
 Ausbildungen vermitteln, die auf wissenschaftlichen Kenntnissen,
+technischen Fertigkeiten und auf der Achtung vor der Menschenwürde
+beruhen.
+
 1
 
 Krankenpflegeschule – G
 
+Art. 4
+
 821.12.4
 
-technischen Fertigkeiten und auf der Achtung vor der Menschenwürde
-beruhen.
-Art. 4
 Ausbildung
+
 1 Der Staatsrat setzt die Aufträge der Schule sowie die von ihr angebotenen
+
 Leistungen und Dienstleistungen fest. Er fördert die Zusammenarbeit unter
 den verschiedenen Schulen des Kantons und sorgt entsprechend dem
 Bedarf dafür, dass die verschiedenen Ausbildungen in den beiden
@@ -90,19 +98,20 @@ Stimme haben.
 Technischen Operationsassistentinnen und -assistenten, das Lehrpersonal,
 das Pflegepersonal, die Studierenden und die Lernenden sowie die
 Arbeitgeber sind im Direktionsrat vertreten.
+3 Die Schule führt das Sekretariat des Direktionsrates.
 1) Heute: Direktion für Gesundheit und Soziales.
 
+Art. 7
+
+b) Befugnisse
+
+Der Direktionsrat hat folgende Befugnisse:
 2
 
 Krankenpflegeschule – G
 
 821.12.4
 
-3 Die Schule führt das Sekretariat des Direktionsrates.
-
-Art. 7
-b) Befugnisse
-Der Direktionsrat hat folgende Befugnisse:
 a) Er setzt die allgemeine Tätigkeit der Schule fest.
 b) Er erstellt zu Handen des Staatsrates den Voranschlagsentwurf, die
 Jahresrechnung und den Tätigkeitsbericht der Schule.
@@ -115,14 +124,16 @@ des Direktors, die hauptamtlichen Lehrpersonen sowie die
 wissenschaftlichen, administrativen und technischen Mitarbeiter an.
 g) Er überwacht den allgemeinen Schulbetrieb.
 Art. 8
+
 c) Verfahren
+
 1 Der Direktionsrat tritt zusammen, sooft es der Präsident als notwendig
+
 erachtet, mindestens aber zweimal pro Jahr. Er muss ausserdem auf
 Begehren von drei Mitgliedern einberufen werden.
-2 Er ist nur bei Anwesenheit der Mehrheit seiner Mitglieder
-beschlussfähig.
-3 Er fasst seine Beschlüsse mit der Mehrheit der abgegebenen Stimmen.
-Bei Stimmengleichheit trifft der Präsident den Stichentscheid.
+2 Er ist nur bei Anwesenheit der Mehrheit seiner Mitglieder beschlussfähig.
+3 Er fasst seine Beschlüsse mit der Mehrheit der abgegebenen Stimmen. Bei
+Stimmengleichheit trifft der Präsident den Stichentscheid.
 4 Auf Antrag eines Mitgliedes wird geheim abgestimmt.
 5 Über die Verhandlungen wird ein Protokoll geführt.
 Art. 9
@@ -132,24 +143,26 @@ a) Ausbildung
 Der Direktor muss sich über eine geeignete wissenschaftliche,
 pädagogische und führungsbezogene Ausbildung ausweisen können.
 Art. 10
+
 b) Befugnisse
-1 Der Direktor führt die Schule in pädagogischer und administrativer
+
+1
+
+Der Direktor führt die Schule in pädagogischer und administrativer
 Hinsicht. Er wird von einem Adjunkten unterstützt.
 2 Er kann einen Teil seiner Arbeitszeit dem Unterricht widmen.
-
+3 Er hat insbesondere folgende Befugnisse:
+a) Er organisiert und beaufsichtigt den Unterricht und wacht über den
+Ausbildungswert der Praktika.
+b) Er leitet das Schulpersonal.
+c) Er macht Vorschläge für die Anstellung der Abteilungsvorsteher, der
+Verantwortlichen, des Adjunkten des Direktors, der hauptamtlichen
 3
 
 Krankenpflegeschule – G
 
 821.12.4
 
-3 Er hat insbesondere folgende Befugnisse:
-
-a) Er organisiert und beaufsichtigt den Unterricht und wacht über den
-Ausbildungswert der Praktika.
-b) Er leitet das Schulpersonal.
-c) Er macht Vorschläge für die Anstellung der Abteilungsvorsteher, der
-Verantwortlichen, des Adjunkten des Direktors, der hauptamtlichen
 Lehrpersonen sowie der wissenschaftlichen, administrativen und
 technischen Mitarbeiter.
 d) Er stellt das nebenamtliche Lehrpersonal an.
@@ -177,32 +190,40 @@ in denen ein Abteilungsvorsteher oder ein Verantwortlicher den Vorsitz
 Im Übrigen regelt der Direktionsrat die Organisation der
 Aufnahmekommission und ihrer Subkommissionen.
 Art. 12
+
 b) Befugnisse
+
 Die Aufnahmekommission hat folgende Befugnisse:
 a) Sie schlägt dem Direktionsrat den Erlass des Reglementes über die
 Aufnahmebedingungen und das Aufnahmeverfahren vor.
 b) Sie entscheidet über die Aufnahme der Kandidaten.
 Art. 13
+
 Aufbau der Schule
-1 Die Schule ist in Ausbildungsabteilungen und Ausbildungsgänge
+
+1
+
+Die Schule ist in Ausbildungsabteilungen und Ausbildungsgänge
 unterteilt.
 2 Sie verfügt über spezifische Dienste und eine Logistikabteilung.
+3 Der Staatsrat entscheidet über die Schaffung oder die Aufhebung von
+Ausbildungsabteilungen und Ausbildungsgängen.
+4 Jede Ausbildungsabteilung wird von einem Abteilungsvorsteher, jeder
+Ausbildungsgang und Dienst von einem Verantwortlichen und die
+Logistikabteilung vom Adjunkten des Direktors geleitet.
 
 4
 
 Krankenpflegeschule – G
 
+Art. 14
+
 821.12.4
 
-3 Der Staatsrat entscheidet über die Schaffung oder die Aufhebung von
-
-Ausbildungsabteilungen und Ausbildungsgängen.
-4 Jede Ausbildungsabteilung wird von einem Abteilungsvorsteher, jeder
-Ausbildungsgang und Dienst von einem Verantwortlichen und die
-Logistikabteilung vom Adjunkten des Direktors geleitet.
-Art. 14
 Abteilungsvorsteher und Verantwortliche
+
 1 Die Abteilungsvorsteher und die Verantwortlichen müssen sich über eine
+
 geeignete wissenschaftliche, pädagogische und führungsbezogene
 Ausbildung ausweisen können.
 2 Sie stellen den ordnungsgemässen Betrieb ihrer Abteilung, ihres
@@ -212,11 +233,17 @@ Erfordernissen des Berufes entspricht.
 4 Die Abteilungsvorsteher und Verantwortlichen der Ausbildungsgänge
 widmen einen Teil ihrer Arbeitszeit dem Unterricht.
 Art. 15
+
 Wissenschaftliches, administratives und technisches Personal
-Die Schule verfügt über wissenschaftliches, administratives und
+
+Die Schule verfügt über wissenschaftliches, administratives
 technisches Personal, das dem Direktor unterstellt ist.
 Art. 16
+
+und
+
 Finanzierung
+
 Der Staat trägt die Investitions- und die Betriebskosten der Schule. Die
 Beiträge des Bundes, der FH-GS und anderer Kantone sowie Schulgelder
 und andere Beteiligungen der Lernenden bleiben vorbehalten.
@@ -230,9 +257,17 @@ Aufgaben betraut.
 1
 
 Art. 18
+
 Ausbildung
+
 1 Die Lehrpersonen müssen über eine angemessene wissenschaftliche und
+
 pädagogische Ausbildung verfügen.
+Die Ausbildung kann mit einer finanziellen Beteiligung der Schule
+erworben werden. Das Reglement legt die Einzelheiten dieser Beteiligung
+fest.
+
+2
 
 5
 
@@ -240,19 +275,11 @@ Krankenpflegeschule – G
 
 821.12.4
 
-2
-
-Die Ausbildung kann mit einer finanziellen Beteiligung der Schule
-erworben werden. Das Reglement legt die Einzelheiten dieser Beteiligung
-fest.
 4. KAPITEL
 Studierende und Lernende
 Art. 19
-
 Aufnahme
-
 1 In die Schule aufgenommen werden Kandidaten, die die im Reglement
-
 vorgeschriebenen Kriterien erfüllen.
 2 Die Aufnahme von Kandidaten kann in dem Masse begrenzt werden, als
 die Aufnahmekapazität der Schule und der Praktikumsplätze dies erfordert.
@@ -262,27 +289,47 @@ Die Studierenden und die Lernenden sind gehalten, den Unterricht zu
 besuchen und die von der Schule organisierten Praktika zu absolvieren, wo
 immer diese auch stattfinden.
 Art. 21
+
 Schulgeld und Gebühren
+
 1 Für den Besuch der Schule wird ein Schulgeld erhoben.
 2 Für besondere Leistungen der Schule können Gebühren erhoben werden.
 3 Das Schulgeld und die Gebühren werden vom Staatsrat festgesetzt.
 4 Für die ausserhalb des Kantons wohnhaften Studierenden und Lernenden
+
 setzt der Staatsrat ein besonderes Schulgeld fest. Die interkantonalen
 Vereinbarungen bleiben vorbehalten.
 Art. 22
+
 Praktikumsentschädigung
+
+1
+
 Die Schule kann den Studierenden und den Lernenden eine
 Praktikumsentschädigung ausrichten.
 2 Der Staatsrat setzt den Betrag dafür fest. Die interkantonalen
 Vereinbarungen bleiben vorbehalten.
-1
-
 Art. 23
+
 Prüfungen
+
 1 Die Studierenden und die Lernenden haben Zwischenprüfungen und eine
+
 Abschlussprüfung abzulegen.
-2 Die Promotionskriterien und die Organisation der Prüfungen werden
+Die Promotionskriterien und die Organisation der Prüfungen werden
 durch ein Reglement festgelegt.
+
+2
+
+Art. 24
+
+Disziplinarmassnahmen
+
+1 Gegen Studierende und Lernende, die gesetzliche oder reglementarische
+
+Bestimmungen in schuldhafter Weise verletzen, sich insbesondere den
+Anweisungen der Lehrpersonen widersetzen oder den Unterricht stören,
+werden Disziplinarmassnahmen getroffen.
 
 6
 
@@ -290,13 +337,9 @@ Krankenpflegeschule – G
 
 821.12.4
 
-Art. 24
-Disziplinarmassnahmen
-1 Gegen Studierende und Lernende, die gesetzliche oder reglementarische
-Bestimmungen in schuldhafter Weise verletzen, sich insbesondere den
-Anweisungen der Lehrpersonen widersetzen oder den Unterricht stören,
-werden Disziplinarmassnahmen getroffen.
-2 Die schwerwiegendste Massnahme ist der Ausschluss. Er wird vom
+2
+
+Die schwerwiegendste Massnahme ist der Ausschluss. Er wird vom
 Schuldirektor ausgesprochen.
 3 Das Reglement legt die Disziplinarmassnahmen und das Verfahren fest.
 5. KAPITEL
@@ -320,45 +363,58 @@ entscheidet.
 4 Die Einsprachebehörde entscheidet innerhalb einer kurzen Frist.
 5 Der Staatsrat regelt das Einspracheverfahren.
 Art. 26
+
 b) Beschwerde
-1 Gegen jeden Einspracheentscheid kann der Studierende, der Lernende
+
+1
+
+Gegen jeden Einspracheentscheid kann der Studierende, der Lernende
 oder ihr gesetzlicher Vertreter innert zehn Tagen eine Beschwerde an die
 für die Berufsbildung im Gesundheits- und Sozialbereich zuständige
 Direktion 1) richten.
-2 Gegen den Entscheid der Direktion kann beim Verwaltungsgericht
+2 Gegen den Entscheid der Direktion kann beim Kantonsgericht
 Beschwerde erhoben werden.
 3 Vorbehalten bleiben die interkantonalen Vereinbarungen.
-
-7
-
-Krankenpflegeschule – G
-
-821.12.4
-
 1) Heute: Direktion für Erziehung, Kultur und Sport.
 
 Art. 27
+
 c) Rechtsmittelbelehrung
+
 In jedem schriftlichen Entscheid, der die Stellung eines Studierenden oder
 eines Lernenden beeinträchtigt oder beeinträchtigen kann, sind das
 Einsprache- oder Beschwerdeverfahren sowie die entsprechende Frist
 anzugeben.
+7
+
+Krankenpflegeschule – G
+
 Art. 28
+
+821.12.4
+
 Andere Entscheide
-1 Die übrigen Entscheide, die in Anwendung dieses Gesetzes getroffen
+
+1
+
+Die übrigen Entscheide, die in Anwendung dieses Gesetzes getroffen
 werden, unterstehen dem Beschwerdeverfahren nach dem Gesetz über die
 Verwaltungsrechtspflege.
 2 ...
 Art. 29
+
 Aufsichtsbeschwerde
-1 Besteht keine Einsprache- oder Beschwerdemöglichkeit, so können
+
+1
+
+Besteht keine Einsprache- oder Beschwerdemöglichkeit, so können
 Studierende und Lernende gegen die Handlungen oder Unterlassungen
 einer Lehrperson, eines Abteilungsvorstehers, eines Verantwortlichen oder
 des Schuldirektors, die sie persönlich und schwer wiegend treffen und die
 Bestimmungen dieses Gesetzes oder der Reglemente verletzen,
 Aufsichtsbeschwerde einreichen.
-2 Die Beschwerdeinstanz entscheidet, ob die Beschwerde begründet ist,
-und informiert den Beschwerdeführer darüber.
+2 Die Beschwerdeinstanz entscheidet, ob die Beschwerde begründet ist, und
+informiert den Beschwerdeführer darüber.
 3 Der Beschwerdeführer kann den Entscheid über die Unzulässigkeit oder
 Abweisung seiner Aufsichtsbeschwerde oder über die Auferlegung der
 Verfahrenskosten innerhalb von zehn Tagen anfechten.
@@ -367,25 +423,24 @@ Verfahren.
 6. KAPITEL
 Übergangs- und Schlussbestimmungen
 Art. 30
+
 Übergangsbestimmung
+
 Personen, die ihre Ausbildung vor dem Inkrafttreten dieses Gesetzes
 begonnen haben, beenden diese gemäss dem bisherigen Recht und erhalten
 den entsprechenden Berufstitel.
-
-8
-
-Krankenpflegeschule – G
-
-821.12.4
-
 Art. 31
+
 Aufhebung bisherigen Rechts
+
 Das Gesetz vom 24. November 1978 über die Krankenpflegeschulen (SGF
 821.12.4) wird aufgehoben.
 Art. 32
+
 Vollzug und Inkrafttreten
+
 Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er
 bestimmt den Zeitpunkt des Inkrafttretens. 1)
 1) Datum des Inkrafttretens: 1. Oktober 1994 (StRB 11.10.1994).
 
-9
+8
