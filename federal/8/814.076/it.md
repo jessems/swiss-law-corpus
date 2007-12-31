@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086"
 title: "Ordinanza del 27 giugno 1990 che designa le organizzazioni di protezione dell'ambiente nonché di protezione della natura e del paesaggio legittimate a ricorrere (ODO)"
 short: "ODO"
 lang: "it"
-version: "2003-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086/20030601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1086_1086_1086-20030601-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1086_1086_1086-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ e del paesaggio legittimate a ricorrere
 814.076
 
 (ODO)1
-del 27 giugno 1990 (Stato 20 maggio 2003)
+del 27 giugno 1990 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 55 capoverso 2 della legge del 7 ottobre 19832 sulla protezione
@@ -26,7 +26,6 @@ dell’ambiente (LPAmb);
 visto l’articolo 12 capoverso 2 della legge federale del 1° luglio 19663
 sulla protezione della natura e del paesaggio (LPN),4
 ordina:
-
 Art. 15
 
 Organizzazioni legittimate a ricorrere
@@ -41,9 +40,9 @@ Controllo
 gnazione, le organizzazioni legittimate a ricorrere devono avvertirne senza indugio il
 Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (Dipartimento).6
 2 Il Dipartimento verifica se le organizzazioni legittimate a ricorrere adempiono le
+
 condizioni per il diritto al ricorso.7 Se accerta che tale non è più il caso, propone al
 Consiglio federale le pertinenti modifiche dell’allegato.
-
 Art. 3
 
 Richiesta di altre organizzazioni
@@ -76,17 +75,12 @@ Nuovo testo giusta il n. I dell’O del 15 giu. 1998 (RU 1998 1570).
 
 814.076
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 2 La richiesta deve essere presentata al Consiglio federale almeno 18 mesi prima
+
 della data in cui esse intendono fruire di tale diritto.
-
 Art. 49
-
-Disposizione transitoria
-
-Per i ricorsi interposti prima dell’entrata in vigore della modifica del 15 giugno 1998
-della presente ordinanza, vale il diritto previgente.
 Art. 5
 
 Entrata in vigore
@@ -97,11 +91,12 @@ La presente ordinanza entra in vigore il 1° agosto 1990.
 
 2
 
-Nuovo testo giusta il n. I dell’O del 15 giu. 1998 (RU 1998 1570).
+Abrogato dal n. IV 29 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
 814.076
 
-Organizzazioni di protezione dell’ambiente legittimate a ricorrere
+Organizzazioni di protezione dell'ambiente legittimate a ricorrere
 
 Allegato10
 (art. 1)
@@ -188,6 +183,8 @@ x
 
 10
 
+11
+
 Rheinaubund (Comunità svizzera di lavoro
 per la natura e il paesaggio)
 Associazione svizzera per il piano di sistemazione
@@ -224,7 +221,7 @@ Pro Campagna, Organizzazione svizzera per la cura
 dell’architettura e della cultura rurali
 Fondazione svizzera della Greina (FSG)
 Federazione delle Associazioni svizzere di caccia
-(FACS)
+(FACS)11
 Società Svizzera di Speleologia
 
 x
@@ -257,6 +254,7 @@ x
 Nuovo testo giusta il n. II dell’O del 15 giu. 1998 (RU 1998 1570). Aggiornato dal n. I
 dell’O del 18 ott. 2000 (RU 2000 2671) e del 16 apr. 2003, in vigore dal 1° giu. 2003
 (RU 2003 1142).
+Ora: CacciaSvizzera.
 
 3
 
@@ -264,15 +262,7 @@ dell’O del 18 ott. 2000 (RU 2000 2671) e del 16 apr. 2003, in vigore dal 1° g
 
 Organizzazioni
 
-28.
-29.
-30.
-
-Società di storia dell’arte in Svizzera (SSAS)
-Medici per l’ambiente
-Iniziativa delle Alpi
-
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 legittimate a
 ricorrere ai sensi
@@ -282,13 +272,23 @@ legittimate a
 ricorrere ai sensi
 della LPNb
 
-x
-x
-x
+28.
+29.
+30.
 
-x
+Società di storia dell’arte in Svizzera (SSAS)
+Medici per l’ambiente
+Iniziativa delle Alpi
 
-a–b Le organizzazioni contrassegnate con una «x» sono legittimate a ricorrere ai sensi
+a–b
+
+Le organizzazioni contrassegnate con una «x» sono legittimate a ricorrere ai sensi
 dell’articolo 55 LPAmb o dell’articolo 12 LPN.
 
 4
+
+x
+x
+
+x
+x

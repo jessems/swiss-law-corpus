@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086"
 title: "Ordonnance du 27 juin 1990 relative à la désignation des organisations habilitées à recourir dans les domaines de la protection de l'environnement ainsi que de la protection de la nature et du paysage (ODO)"
 short: "ODO"
 lang: "fr"
-version: "2003-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086/20030601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1086_1086_1086-20030601-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1086_1086_1086-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ relative à la désignation des organisations habilitées à recourir
 dans les domaines de la protection de l’environnement
 ainsi que de la protection de la nature et du paysage
 (ODO)1
-du 27 juin 1990 (Etat le 20 mai 2003)
+du 27 juin 1990 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 55, al. 2, de la loi du 7 octobre 19832 sur la protection de l’environnement
@@ -26,7 +26,6 @@ vu l’art. 55, al. 2, de la loi du 7 octobre 19832 sur la protection de l’env
 vu l’art. 12, al. 2, de la loi fédérale du 1er juillet 19663 sur la protection de la nature
 et du paysage (LPN),4
 arrête:
-
 Art. 15
 
 Organisations habilitées à recourir
@@ -41,9 +40,9 @@ Vérification
 juridique ou sa dénomination doit en aviser immédiatement le Département fédéral
 de l’environnement, des transports, de l’énergie et de la communication (Département).6
 2 Le Département vérifie si les organisations habilitées à recourir remplissent les
+
 conditions régissant le droit de recours.7 S’il constate que tel n’est plus le cas pour
 l’une d’entre elles, il demande au Conseil fédéral de modifier l’annexe en conséquence.
-
 Art 3
 
 Demandes d’autres organisations à bénéficier du droit de recours
@@ -80,11 +79,6 @@ Protection de l'équilibre écologique
 
 18 mois avant la date à laquelle elles désirent se voir conférer ce droit.
 Art. 49
-
-Disposition transitoire
-
-Les recours déposés avant l’entrée en vigueur de la modification du 15 juin 1998 de
-la présente ordonnance tombent sous le coup de l’ancien droit.
 Art. 5
 
 Entrée en vigueur
@@ -95,7 +89,8 @@ La présente ordonnance entre en vigueur le 1er août 1990.
 
 2
 
-Nouvelle teneur selon le ch. I de l’O du 15 juin 1998 (RO 1998 1570).
+Abrogé par le ch. IV 29 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
 814.076
 
@@ -152,7 +147,7 @@ pour la protection des cours d’eau et des lacs)
 de l’habitat rural suisse
 25. Fondation suisse de la Greina (FSG)
 26. Fédération des associations suisses de chasseurs
-(FACH)
+(FACH)11
 27. Société suisse de spéléologie (SSS)
 
 x
@@ -208,23 +203,24 @@ x
 
 10
 
+11
+
+x
+x
 x
 
 x
 x
 x
 x
-
-x
-x
-
 x
 x
 x
 
 Nouvelle teneur selon le ch. II de l’O du 15 juin 1998 (RO 1998 1570). Mise à jour selon
-le ch. I de l’O du 18 oct. 2000 (RO 2000 2671) et le ch. I de l'O du 16 avril 2003,
+le ch. I de l’O du 18 oct. 2000 (RO 2000 2671) et le ch. I de l’O du 16 avril 2003,
 en vigueur depuis le 1er juin 2003 (RO 2003 1142).
+Actuellement «ChasseSuisse».
 
 3
 
@@ -247,15 +243,15 @@ habilitées à
 recourir au sens
 de la LPEa
 
+x
+x
+
 Organisations
 habilitées à
 recourir au sens
 de la LPNb
 
 x
-x
-x
-
 x
 
 Les organisations signalées par le signe x sont habilitées à recourir conformément
