@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "161.112"
 title: "Geschäftsordnung des Obergerichts"
 lang: "de"
-version: "2001-04-07"
-source: "https://www.lexfind.ch/tolv/111053/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/111056/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20695"
 format: "pdf"
 ---
@@ -38,16 +38,17 @@ BGS 111.1
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 161.112
-– der Mitglieder der Abteilungen und Kommissionen sowie deren Vorsitzenden mit Ausnahme der Verwaltungskommission (§ 4 Abs. 2),1)
+– der Mitglieder der Abteilungen, Kommissionen und Kammern sowie
+der Vorsitzenden der Abteilungen und Kommissionen mit Ausnahme
+der Verwaltungskommission (§ 4 Abs. 2),1)
 – der Mitglieder, der Ersatzmitglieder und des bzw. der Vorsitzenden des
 Jugendgerichts,
 – der Mitglieder und Ersatzmitglieder der Anwaltsprüfungskommission
 und der Aufsichtskommission über die Rechtsanwälte sowie deren Präsidium und Vizepräsidium;
-d) Anstellung bzw. Ernennung der Geschäftsleiterinnen bzw. Geschäftsleiter
-des Einzelrichteramtes, der Staatsanwaltschaft und des Untersuchungsrichteramtes;1)
+d) Anstellung bzw. Ernennung des Oberstaatsanwalts bzw. der Oberstaatsanwältin und der stellvertretenden Oberstaatsanwälte bzw. der stellvertretenden Oberstaatsanwältinnen;1)
 e) … 2)
 f) Festsetzung der Besoldung sowie Vornahme von Gehaltskürzungen nach
 § 50 des Personalgesetzes3), soweit das Gesamtgericht die Anstellung bzw.
@@ -56,38 +57,38 @@ g) Festlegung des Programms für die jährlichen Inspektionen;
 h) Verabschiedung des Rechenschaftsberichts, des Voranschlags und der
 Rechnung der Zivil- und Strafrechtspflege;
 i) Beschlussfassung über Vorlagen zuhanden des Kantonsrats.
-
 § 2bis 4)
 Beschlussfähigkeit des Gesamtgerichts
 Zur Fassung eines gültigen Beschlusses des Gesamtgerichts ist die Anwesenheit von fünf Mitgliedern oder Ersatzmitgliedern erforderlich.
-
 §3
 Organisation
 1
 Das Obergericht umfasst folgende Abteilungen und Kommissionen:
 1. die Verwaltungskommission,
-2. die Justizkommission,
+2. die Justizkommission (bestehend aus einer zivil- und einer strafrechtlichen Kammer),1)
 3. die zivilrechtliche Abteilung (1. Zivilabteilung),
 4. die strafrechtliche Abteilung (zugleich 2. Zivilabteilung).
 2
-Die Kommissionen und Abteilungen bestehen aus je drei Mitgliedern.1)
-Fassung gemäss Änderung vom 1. März 2001 (GS 27, 75), vom Kantonsrat genehmigt am 29. März 2001;
-in Kraft am 7. April 2001.
-Aufgehoben am 1. März 2001
+Die Abteilungen, Kommissionen und Kammern bestehen aus je drei
+Mitgliedern.1)
+Fassung gemäss Änderung vom 18. Sept. 2007 (GS 29, 481), vom Kantonsrat genehmigt am 29. Nov. 2007;
+in Kraft am 1. Jan. 2008.
+2)
+Aufgehoben am 1. März 2001 (GS 27, 75)
 3)
 BGS 154.21
 4)
 Eingefügt durch Änderung vom 1. März 2001 (GS 27, 75); in Kraft am 7. April 2001.
 1)
 
-2)
-
 2
 
 161.112
 3
 Die Aufgaben der Abteilungen und Kommissionen ergeben sich aus den
-Prozessgesetzen. Die 2. Zivilabteilung ist im Entzugs- und Disziplinarverfahren gegen Rechtsanwälte und Rechtsanwältinnen zuständige Behörde im Sinne von § 27 bis 32 des Anwaltsgesetzes1).
+Prozessgesetzen. Die 2. Zivilabteilung ist zuständige Beschwerdeinstanz und
+obere Aufsichtsbehörde gemäss Einführungsgesetz zum Bundesgesetz über
+die Freizügigkeit der Anwältinnen und Anwälte1).2)
 
 §4
 Verwaltungskommission
@@ -119,11 +120,14 @@ c) Zuweisung von Zivilfällen an die strafrechtliche Abteilung gemäss § 14
 Abs. 3 GOG;
 d) Erledigung von Verwaltungsgeschäften im Sinne von § 4 Abs. 1;
 1)
+2)
 
 BGS 163.1
+Fassung gemäss Änderung vom 18. Sept. 2007 (GS 29, 481), vom Kantonsrat genehmigt am 29. Nov. 2007;
+in Kraft am 1. Jan. 2008.
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 161.112
 e) Erledigung der Geschäfte, welche gemäss Personalgesetz und Personalverordnung dem Präsidium zugewiesen sind;
@@ -139,37 +143,42 @@ b) Festsetzung der Gerichtskostenvorschüsse;
 c) Festsetzung der Verhandlungstermine;
 d) Entscheid über die unentgeltliche Prozessführung.
 2
-Den Vorsitzenden kommen im Übrigen alle Präsidialkompetenzen gemäss den §§ 57 und 58 GOG zu.
+Den Vorsitzenden kommen im Übrigen alle Präsidialkompetenzen gemäss den §§ 57, 58 und 79 Abs. 1 Ziff. 7 GOG zu.1)
 3
 Ist der bzw. die Vorsitzende an der Amtsausübung verhindert, bestimmt
 das Obergerichtspräsidium die Stellvertretung.
-
 §8
 Kanzlei
 Die Kanzlei des Obergerichts besteht aus:
-a) dem Vorsteher bzw. der Vorsteherin;
+a) dem Generalsekretär bzw. der Generalsekretärin;1)
 b) den weiteren Obergerichtsschreibern und -schreiberinnen;
 c) dem bzw. der Informatikverantwortlichen;
-d) dem Rechnungsführer bzw. der Rechnungsführerin der Gerichtskanzleien;
+d) den Rechnungsführern bzw. den Rechnungsführerinnen;1)
 e) dem Sekretariatspersonal;
 f) den Praktikanten und Praktikantinnen (Auditoren und Auditorinnen).
-
-§9
-Vorsteher/Vorsteherin der Obergerichtskanzlei
+§ 91)
+Generalsekretariat
 1
-Der Vorsteher bzw. die Vorsteherin hat insbesondere folgende Aufgaben:
-a) Leitung der gesamten Tätigkeit der Kanzlei;
+Das Generalsekretariat ist die Stabsstelle des Gesamtgerichts, der Verwaltungskommission und des Obergerichtspräsidiums für die personellen,
+organisatorischen, finanziellen und administrativen Belange. Es ist insbesondere zuständig für folgende Aufgaben:
+1)
+
 4
 
+Fassung gemäss Änderung vom 18. Sept. 2007 (GS 29, 481), vom Kantonsrat genehmigt am 29. Nov. 2007;
+in Kraft am 1. Jan. 2008.
+
 161.112
+a) Leitung der gesamten Tätigkeit der Kanzlei;
 b) Ausarbeitung des Voranschlags und der Rechnung der Zivil- und Strafrechtspflege;
 c) Protokollführung beim Gesamtgericht, bei der Verwaltungskommission
 und bei der Justizprüfungskommission;
 d) Führung der Präjudiziensammlung;
-e) Anschaffung juristischer Literatur.
+e) Führung der Bibliothek;
+f) Erledigung der vom Obergerichtspräsidium dauernd oder im Einzelfall
+delegierten Aufgaben.
 2
-Aufgaben gemäss lit. c bis e können mit Zustimmung des Obergerichtspräsidiums anderen Obergerichtsschreibern und -schreiberinnen übertragen
-werden.
+Aufgaben gemäss Bst. c bis f können mit Zustimmung des Obergerichtspräsidiums den Obergerichtsschreibern und -schreiberinnen übertragen werden.
 § 10
 Gerichtsschreiber/Gerichtsschreiberinnen
 Die Gerichtsschreiber und Gerichtsschreiberinnen haben insbesondere
@@ -187,24 +196,32 @@ Informatikverantwortliche/r
 Der bzw. die Informatikveranwortliche bereitet alle Informatikgeschäfte
 in der Zivil- und Strafrechtspflege vor. Die Aufgaben richten sich nach einem
 Pflichtenheft.
-§ 12
-Rechnungsführer/Rechnungsführerin der Gerichtskanzleien
+§ 121)
+Gerichtskasse
 1
-Der Rechnungsführer bzw. die Rechnungsführerin der Gerichtskanzleien hat insbesondere folgende Aufgaben:
-a) Führung der Rechnungen des Kantonsgerichts, des Obergerichts, der
-Staatsanwaltschaft und des Verhöramts;
-b) Inkasso der gerichtlichen Kosten und Kostenvorschüsse für diese Behörden;
+Die Rechnungsführer bzw. die Rechnungsführerinnen der Gerichtskasse
+haben insbesondere folgende Aufgaben:
+1)
+
+Fassung gemäss Änderung vom 18. Sept. 2007 (GS 29, 481), vom Kantonsrat genehmigt am 29. Nov. 2007;
+in Kraft am 1. Jan. 2008.
+
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 161.112
+a) Führung der Rechnungen des Obergerichts, des Kantonsgerichts, des
+Strafgerichts und der Staatsanwaltschaft;
+b) Inkasso der gerichtlichen Kosten und Kostenvorschüsse für diese Behörden;
 c) Abwicklung des gesamten Zahlungsverkehrs, soweit dieser nicht von der
 Finanzverwaltung besorgt wird.
 2
-Der Rechnungsführer bzw. die Rechnungsführerin untersteht personell
-direkt dem Vorsteher bzw. der Vorsteherin der Obergerichtskanzlei. Mit Bezug auf die Tätigkeit für das Kantonsgericht sind der Kantonsgerichtspräsident bzw. die Kantonsgerichtspräsidentin und der Vorsteher bzw. die Vorsteherin der Kantonsgerichtskanzlei unmittelbar weisungsberechtigt.
+Die Rechnungsführer bzw. die Rechnungsführerinnen unterstehen personell direkt dem Generalsekretär bzw. der Generalsekretärin. Mit Bezug auf
+die Tätigkeit des Kantonsgerichts, des Strafgerichts und der Staatsanwaltschaft sind das Kantonsgerichtspräsidium, das Strafgerichtspräsidium sowie
+der jeweilige Kanzleivorsteher bzw. die jeweilige Kanzleivorsteherin und der
+Oberstaatsanwalt bzw. die Oberstaatsanwältin unmittelbar weisungsberechtigt.
 3
-Die übrigen Aufgaben des Rechnungsführers bzw. der Rechnungsführerin richten sich nach einem Pflichtenheft.
+Die übrigen Aufgaben der Rechnungsführer bzw. der Rechnungsführerinnen richten sich nach einem Pflichtenheft.
 
 § 13
 Praktikanten/Praktikantinnen (Auditoren/Auditorinnen)
@@ -226,14 +243,14 @@ Praktikanten und Praktikantinnen können bei Bedarf vom Obergericht
 zu Substituten bzw. Substitutinnen ernannt werden.
 2
 Den Substituten und Substitutinnen können Gerichtsschreiberfunktionen übertragen werden.
+6
+
+161.112
 § 15
 Inkrafttreten und Aufhebung bisherigen Rechts
 1
 Diese Geschäftsordnung tritt unter Vorbehalt der Genehmigung durch
 den Kantonsrat am 1. Januar 1998 in Kraft. Sie gilt auch für die bereits hängigen Verfahren.
-6
-
-161.112
 2
 Mit dem Inkrafttreten dieser Geschäftsordnung werden die Geschäftsordnung des Obergerichts vom 24. November 19921) und die Verordnung
 des Obergerichts über den Status der Auditoren auf der Gerichtskanzlei vom
@@ -248,4 +265,4 @@ GS 24, 185
 GS 22, 601
 
 7
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
