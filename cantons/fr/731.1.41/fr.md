@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "731.1.41"
 title: "Verordnung zur Festlegung von Anzahl und Ausdehnung der Kaminfegerkreise"
 lang: "fr"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/23631/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/23634/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5355"
 format: "pdf"
 ---
@@ -26,13 +26,15 @@ Arrête :
 Art. 1
 Principes
 1 Le canton de Fribourg est divisé en 19 cantonnements de ramonage.
-2 Chaque cantonnement est attribué à un maître ramoneur au bénéfice
-d’une concession.
+2 Chaque cantonnement est attribué à un maître ramoneur au bénéfice d’une
+concession.
 3 L’Etablissement cantonal d’assurance des bâtiments tient la carte des
 cantonnements. Il informe la Direction de la sécurité et de la justice en cas
 d’adaptation provisoire du contour de ceux-ci.
 Art. 2
+
 Cantonnement 1
+
 Le cantonnement 1 est composé des communes et secteurs de communes
 suivants :
 – Fribourg (secteur 2 : Bourg, Schönberg, Bourguillon ; secteur 3 : route
@@ -40,25 +42,26 @@ de Morat, Grandfey, Grimoux, Saint-Michel, rue de Lausanne),
 Heitenried, Le Mouret (secteurs Bonnefontaine, Montévraz, Oberried,
 Zénauva), St. Antoni, Ueberstorf et Villarsel-sur-Marly.
 Art. 3
+
 Cantonnement 2
+
 Le cantonnement 2 est composé des communes et secteurs de communes
 suivants :
+– Arconciel, Corpataux-Magnedens, Ependes, Farvagny, Ferpicloz, Le
+Glèbe (Estavayer-le-Gibloux, Rueyres-Saint-Laurent, Villarlod,
 
 1
 
 Cantonnements de ramonage – O
 
-–
-
 731.1.41
 
-Arconciel, Corpataux-Magnedens, Ependes, Farvagny, Ferpicloz, Le
-Glèbe (Estavayer-le-Gibloux, Rueyres-Saint-Laurent, Villarlod,
 Villarsel-le-Gibloux), Hauterive (FR) (Ecuvillens, Posieux), Le Mouret
-(secteur Essert), Rossens, Senèdes, Treyvaux et Vuisternens-en-Ogoz.
-
+(secteur Essert), Marly, Rossens, Senèdes, Treyvaux et Vuisternens-enOgoz.
 Art. 4
+
 Cantonnement 3
+
 Le cantonnement 3 est composé des communes et secteurs de communes
 suivants :
 – Fribourg (secteur 5 : Beauregard, Bertigny, Vignettaz, avenue du Midi,
@@ -72,45 +75,52 @@ Lovens, Onnens), Chénens, Corserey, Cottens, Fribourg (secteur 1 :
 Pérolles, route des Arsenaux, Fonderie, Cliniques), Matran, Neyruz et
 Prez-vers-Noréaz.
 Art. 6
+…
+
 Cantonnement 5
-Le cantonnement 5 est composé des communes et secteurs de communes
-suivants :
-– Autafond, Belfaux, Chésopelloz, Corminbœuf, Fribourg (secteur 4 :
-Gare et environs, route des Alpes, Neuveville, Planche-Supérieure),
-Givisiez, Granges-Paccot, Grolley, Noréaz, Ponthaux et La Sonnaz (La
-Corbaz, Cormagens, Lossy-Formangueires).
+
 Art. 7
+
 Cantonnement 6
+
 Le cantonnement 6 est composé des communes et secteurs de communes
 suivants :
 – Marly, Le Mouret (secteurs Le Mouret, Praroman) et Pierrafortscha.
 Art. 8
+
 Cantonnement 7
+
 Le cantonnement 7 est composé des communes et secteurs de communes
 suivants :
 – Fribourg (secteur 6 : Saint-Léonard, Torry, Général-Guisan, route
-Sainte-Agnès, route du Jura, route de la Broye), Rechthalten, St.
-Ursen, Schmitten et Tafers.
+Sainte-Agnès, route du Jura, route de la Broye), Le Mouret (secteur
+Praroman), Pierrafortscha, Rechthalten, St. Ursen, Schmitten et Tafers.
+Art. 9
+
+Cantonnement 8
+
+Le cantonnement 8 est composé des communes et secteurs de communes
+suivants :
+– Bösingen, Düdingen et Wünnewil-Flamatt.
 
 2
 
 Cantonnements de ramonage – O
 
+Art. 10
+
 731.1.41
 
-Art. 9
-Cantonnement 8
-Le cantonnement 8 est composé des communes et secteurs de communes
-suivants :
-– Bösingen, Düdingen et Wünnewil-Flamatt.
-Art. 10
 Cantonnement 9
+
 Le cantonnement 9 est composé des communes et secteurs de communes
 suivants :
 – Alterswil, Brünisried, Giffers, Oberschrot, Plaffeien, Plasselb, St.
 Silvester, Tentlingen et Zumholz.
 Art. 11
+
 Cantonnement 10
+
 Le cantonnement 10 est composé des communes et secteurs de communes
 suivants :
 – Broc, Bulle (secteurs Bulle Centre-Sud/Centre-Est), Cerniat, Charmey,
@@ -137,32 +147,34 @@ Le cantonnement 13 est composé des communes et secteurs de communes
 suivants :
 – Attalens, Bossonnens, Châtel-Saint-Denis, Granges, Remaufens,
 Semsales et La Verrerie (secteurs Grattavache, Progens).
+Art. 15
+
+Cantonnement 14
+
+Le cantonnement 14 est composé des communes et secteurs de communes
+suivants :
+– Billens-Hennens, Le Châtelard, Châtonnaye, Cheiry (Chapelle/Broye,
+Cheiry), La Folliaz (Lussy, Villarimboud), Grangettes, Massonnens,
+Mézières (Berlens, Mézières), Prévondavaux, Romont (secteur Romont
 3
 
 Cantonnements de ramonage – O
 
 731.1.41
 
-Art. 15
-Cantonnement 14
-Le cantonnement 14 est composé des communes et secteurs de communes
-suivants :
-– Billens-Hennens, Le Châtelard, Châtonnaye, Cheiry (Chapelle/Broye,
-Cheiry), La Folliaz (Lussy, Villarimboud), Grangettes, Massonnens,
-Mézières (Berlens, Mézières), Prévondavaux, Romont (secteur Romont
 Nord = ⅔), Siviriez (secteurs Chavannes-les-Forts, Villaraboud),
 Surpierre (Praratoud, Surpierre), Torny (Middes, Torny-le-Grand,
 Torny-le-Petit),
 Villaz-Saint-Pierre,
 Villeneuve,
 Villorsonnens
-(Chavannes-sous-Orsonnens,
-Orsonnens,
-Villargiroud,
-Villarsiviriaux), Vuissens et Vuisternens-devant-Romont (secteurs
-Estévenens, La Joux, La Magne, La Neirigue, Villariaz, Vuisternensdevant-Romont).
+(Chavannes-sous-Orsonnens, Orsonnens, Villargiroud, Villarsiviriaux),
+Vuissens et Vuisternens-devant-Romont (secteurs Estévenens, La Joux,
+La Magne, La Neirigue, Villariaz, Vuisternens-devant-Romont).
 Art. 16
+
 Cantonnement 15
+
 Le cantonnement 15 est composé des communes et secteurs de communes
 suivants :
 – Auboranges, Chapelle/Glâne, Ecublens, Esmonts, Le Flon (Bouloz,
@@ -173,7 +185,9 @@ Saint-Martin), Siviriez (secteurs Prez-vers-Siviriez, Siviriez), Ursy
 Vuarmarens et Vuisternens-devant-Romont (secteurs Les Ecasseys,
 Lieffrens, Sommentier).
 Art. 17
+
 Cantonnement 16
+
 Le cantonnement 16 est composé des communes et secteurs de communes
 suivants :
 – Bollion, Châbles, Châtillon, Cheyres, Cugy (Cugy, Vesin), Domdidier,
@@ -188,20 +202,25 @@ suivants :
 – Autavaux, Bas-Vully, Bussy, Delley-Portalban, Forel, Fräschels,
 Galmiz, Gletterens, Haut-Vully, Kerzers, Montbrelloz, Morens, Ried
 bei Kerzers, Rueyres-les-Prés, Sévaz, Saint-Aubin et Vallon.
-4
-
-Cantonnements de ramonage – O
-
-731.1.41
-
 Art. 19
+
 Cantonnement 18
+
 Le cantonnement 18 est composé des communes et secteurs de communes
 suivants :
 – Agriswil, Büchslen, Gempenach, Greng, Gurmels (secteur
 Wallenbuch), Lurtigen, Meyriez, Morat, Muntelier et Ulmiz.
+
+4
+
+Cantonnements de ramonage – O
+
 Art. 20
+
+731.1.41
+
 Cantonnement 19
+
 Le cantonnement 19 est composé des communes et secteurs de communes
 suivants :
 – Barberêche, Courgevaux, Courlevon, Courtepin (Courtaman,
@@ -209,7 +228,9 @@ Courtepin), Cressier, Gurmels (secteurs Cordast, Gurmels,
 Guschelmuth, Liebistorf), Jeuss, Kleinbösingen, Misery-Courtion,
 Salvenach, Villarepos et Wallenried.
 Art. 21
+
 Entrée en vigueur
+
 La présente ordonnance entre en vigueur le 1er juillet 2005.
 
 5
