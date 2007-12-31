@@ -1,59 +1,43 @@
 ---
 jurisdiction: "TG"
 number: "413.12"
-title: "Beschluss des Grossen Rates betreffend Standorte der Mittelschulen"
+title: "Beschluss des Grossen Rates betreffend Standorte der Berufsfach- und Mittelschulen"
 lang: "de"
-version: "2002-07-31"
-source: "https://www.lexfind.ch/tolv/85452/de"
+version: "2008-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/413.12/versions/772/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17374"
-format: "pdf"
+format: "lexwork"
 ---
 
 413.12
 
-Beschluss des Grossen Rates betreffend Standorte
-der Mittelschulen
-vom 21. Oktober 1992 1)
+Beschluss des Grossen Rates betreffend Standorte der Berufsfach- und Mittelschulen \*
 
-1.
+vom 21.10.1992 (Stand 01.01.2008)
 
-An den Kantonsschulen Frauenfeld und Romanshorn wird eine
-Diplommittelschule geführt.
+###### § 1
 
-2.
+<sup>1</sup> Die Standorte der Berufsfachschulen sind: Arbon, Frauenfeld, Kreuzlingen, Salenstein, Weinfelden. \*
 
-An der Kantonsschule Frauenfeld wird eine Handelsmittelschule
-geführt.
+###### § 2
 
-3. 2) ...
-4. 3) ...
-5. 4) In Amriswil wird ein Seminar zur Ausbildung von Lehrkräften für
-Kindergärten geführt.
-6.
+<sup>1</sup> Die Standorte der Mittelschulen sind: Frauenfeld, Kreuzlingen, Romanshorn. In Kreuzlingen wird zusätzlich die Pädagogische Maturitätsschule geführt. \*
 
-Die Verordnung des Grossen Rates zum Mittelschulgesetz vom
-3. September 1984 wird aufgehoben.
+###### § 3–7 \* …
 
-7. 5) Für bereits vor dem Schuljahr 1997/98 in das Untergymnasium der
-Kantonsschule Frauenfeld eingetretene Schüler und Schülerinnen
-wird der Anschluss an den Beginn des maturitären Lehrganges auf
-den Beginn des Schuljahres 1998/99 gewährleistet.
+ABl. 43/1992
 
-1) In Kraft gesetzt auf den 31. Oktober 1992.
-2) Aufgehoben durch GRB vom 30. September 1996, in Kraft gesetzt auf den
+# Änderungstabelle - Nach Paragraph
 
-1. August 1997.
-3) Fassung gemäss GRV vom 20. Oktober 1999, in Kraft gesetzt auf den 31. Juli
-
-2002.
-4) Eingefügt durch GRB vom 20. März 1996, in Kraft gesetzt auf den 1. Januar
-
-1997.
-5) Eingefügt
-
-durch GRB vom 30. September 1996, in Kraft gesetzt auf den
-1. August 1997.
-
-3/2002
-
-1
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 21.10.1992 | 31.10.1992 | Erstfassung | ABl. 43/1992 |
+| Erlasstitel | 29.08.2007 | 01.01.2008 | geändert | 36/2007 |
+| § 1 Abs. 1 | 29.08.2007 | 01.01.2008 | geändert | 36/2007 |
+| § 2 Abs. 1 | 29.08.2007 | 01.01.2008 | geändert | 36/2007 |
+| § 3 | 30.09.1996 | 01.08.1997 | aufgehoben | 40/1996 |
+| § 4 | 20.10.1999 | 31.07.2002 | aufgehoben | 43/1999 |
+| § 5 | 20.03.1996 | 01.01.1997 | eingefügt | 13/1996 |
+| § 5 | 29.08.2007 | 01.01.2008 | aufgehoben | 36/2007 |
+| § 6 | 29.08.2007 | 01.01.2008 | aufgehoben | 36/2007 |
+| § 7 | 29.08.2007 | 01.01.2008 | aufgehoben | 36/2007 |
