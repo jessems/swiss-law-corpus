@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "933.100"
 title: "Gesetz über Wildschutz, Vogelschutz und Jagd"
 lang: "de"
-version: "1970-04-01"
-source: "https://www.lexfind.ch/tolv/3591/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/3595/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1073"
 format: "pdf"
 ---
@@ -587,6 +587,12 @@ Jagdgesetz
 
 933.100
 
+§ 44a 1)
+Der Regierungsrat ist im Rahmen der bewilligten Globalkredite und Programmvereinmit dem
+beschlossenen Ziele endgültig zuständig für den Abschluss von Pro- barungen
+Bund
+grammvereinbarungen gemäss Art. 11 beziehungsweise Art. 13 des Bundesgesetzes über die Jagd und den Schutz wildlebender Säugetiere und
+Vögel (Jagdgesetz, JSG) vom 20. Juni 1986 2).
 § 45
 1
 Haben die Grundbesitzer geeignete, zumutbare Massnahmen nicht Wildschadensgetroffen, reduzieren sich die Schadenersatzleistungen von Jagdpächtern vergütung;
@@ -614,13 +620,27 @@ endgültig; ausgenommen sind Fälle von Verletzung des materiellen oder
 formellen Rechts.
 3
 Die rechtskräftigen Entscheide der genannten Kommissionen sind
-vollstreckbaren gerichtlichen Urteilen im Sinne von Art. 80 des Bundesgesetzes über Schuldbetreibung und Konkurs 1) gleichgestellt.
+vollstreckbaren gerichtlichen Urteilen im Sinne von Art. 80 des Bundesgesetzes über Schuldbetreibung und Konkurs 3) gleichgestellt.
 § 47
 1
 Die Grundbesitzer haben das Recht, in ihren Wohnhäusern und deren Grundbesitzer;
 und
 nächster Umgebung, nicht aber im Wald, Raubwild und jagdbare Vögel, Rechte
 Haftung
+1) Eingefügt durch Ziff. I./11. des Gesetzes zur Umsetzung der Neugestaltung des
+
+Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen im
+Kanton Aargau (NFA-Gesetz Aargau, NFAG) vom 26. Juni 2007, in Kraft seit
+1. Januar 2008 (AGS 2007 S. 337).
+2) SR 922.0
+3) SR 281.1
+
+11
+
+933.100
+
+Jagdgesetz
+
 die ihnen dort erheblichen Schaden zufügen, zu erlegen, wenn der Schaden sich nicht anders abwenden lässt.
 2
 Rabenkrähen, Elstern, Eichelhäher, Haus- und Feldsperlinge, Wildtauben, verwilderte Haustauben, Stare, Amseln und Drosseln dürfen sie
@@ -630,14 +650,6 @@ ungenügendem Masse nachkommen.
 3
 Die Grundbesitzer haften für den von ihnen bei der Ausübung dieser
 Befugnisse verursachten Schaden.
-
-1) SR 281.1
-
-11
-
-933.100
-
-Jagdgesetz
 
 VI. Abschnitt
 
@@ -667,30 +679,15 @@ Jagdexpertenkommission
 
 1
 
-Bezirksjagdkommissionen;
-kantonale Jagdkommission
-
 § 50
 Der Regierungsrat bestellt auf je vier Jahre eine kantonale Jägerprüfungskommission und als beratendes Organ der zuständigen Regierungsdirektion 4) in Fachfragen eine kantonale Jagdexpertenkommission.
 2
 In der Jagdexpertenkommission sind auch die Natur-, Tier- und Vogelschutzorganisationen vertreten.
-§ 51
-Auf Vorschlag der Interessiertenkreise bestellen für je vier Jahre die
-zuständige Regierungsdirektion 5) eine Jagdkommission pro Bezirk und
-der Regierungsrat eine kantonale Jagdkommission als Beschwerdeinstanz,
-die endgültig entscheidet.
-2
-In jeder Kommission sind die Einwohnergemeinden mit Land- und
-Forstwirtschaft, die Jagdpächter und der Staat vertreten.
-3
-Der Regierungsrat erlässt die erforderlichen Verfahrensvorschriften.
-1
 
 1) Heute: Departement
 2) Heute: Departement
 3) Heute: Departement
 4) Heute: Departement
-5) Heute: Departement
 
 12
 
@@ -698,18 +695,28 @@ Jagdgesetz
 
 933.100
 
+§ 51
+1
+Auf Vorschlag der Interessiertenkreise bestellen für je vier Jahre die Bezirksjagdzuständige Regierungsdirektion 1) eine Jagdkommission pro Bezirk und kommissionen;
+kantonale Jagdder Regierungsrat eine kantonale Jagdkommission als Beschwerdeinstanz, kommission
+die endgültig entscheidet.
+2
+In jeder Kommission sind die Einwohnergemeinden mit Land- und
+Forstwirtschaft, die Jagdpächter und der Staat vertreten.
+3
+Der Regierungsrat erlässt die erforderlichen Verfahrensvorschriften.
 § 52
 1
 Gegen alle das Jagdwesen betreffenden Verfügungen von Bezirksämtern Rechtsmittel
 oder Gemeinderäten kann, soweit nicht der Zivilrichter zuständig ist,
 innert 20 Tagen seit Zustellung des Entscheides oder Kenntnisnahme
-hievon bei der zuständigen Regierungsdirektion 1), gegebenenfalls zuhanden des Regierungsrates, Beschwerde geführt werden.
+hievon bei der zuständigen Regierungsdirektion 2), gegebenenfalls zuhanden des Regierungsrates, Beschwerde geführt werden.
 2
 Ebenso kann wegen der Art der Ausübung des Jagdrechts durch die
 Jagdberechtigten Beschwerde geführt werden.
 3
 Der Weiterzug von Verfügungen der für das Jagdwesen zuständigen
-Regierungsdirektion 2) oder des Regierungsrates nach den geltenden
+Regierungsdirektion 3) oder des Regierungsrates nach den geltenden
 Bestimmungen bleibt vorbehalten.
 § 53
 1
@@ -732,6 +739,16 @@ Wer vorsätzlich und unbegründet den Wildbestand gefährdet oder Straftatbestä
 nach kantonalem
 beunruhigt oder den Jagdbetrieb stört,
 Recht
+1) Heute: Departement
+2) Heute: Departement
+3) Heute: Departement
+
+13
+
+933.100
+
+Jagdgesetz
+
 wer vorsätzlich oder fahrlässig gegen die Bestimmungen von § 6
 (Aussetzen von Wild), § 12 (Wildbestand), § 19 (Unterpacht), § 37 (Jagd
 an Sonn- und Feiertagen), § 38 (Jagd an verbotenen Orten), gegen die sich
@@ -743,20 +760,9 @@ wird, soweit nicht das Bundesgesetz über Jagd und Vogelschutz oder das
 Schweizerische Strafgesetzbuch Anwendung findet, mit Busse bestraft.
 2
 Bei Rückfall kann die Jagdberechtigung gerichtlich entzogen werden.
-
-1) Heute: Departement
-2) Heute: Departement
-
-13
-
-933.100
-
-Jagdgesetz
-
+3
 Die Art. 53–65 des Bundesgesetzes über Jagd und Vogelschutz 1) finden
 sinngemäss Anwendung.
-
-3
 
 Ausschluss
 von der Jagdberechtigung
@@ -790,26 +796,6 @@ Regierungsdirektion 3) zuzustellen.
 Dem Anzeiger ist ebenfalls vom Eintritt der Rechtskraft des Strafbefehls
 oder des Urteils Mitteilung zu machen.
 
-VIII. Abschnitt
-
-Übergangs- und Schlussbestimmungen
-
-Verlängerung der
-Pachtperiode
-1962/69,
-Pächterzahl;
-Wohnsitz im
-Kanton
-
-§ 58
-1
-Die nach bisherigem Recht am 31. Dezember 1969 ablaufende Jagdpachtperiode wird bis zum 31. März 1970 verlängert, ohne dass dafür ein
-zusätzlicher Pachtzins geschuldet würde.
-2
-Die nach § 22 dieses Gesetzes festgelegte maximale Pächterzahl darf
-soweit und solange überschritten werden, als sie bisherige Pächter des
-Revieres von der Pacht ausschliessen würde.
-
 1) Heute: Bundesgesetz über die Jagd und den Schutz wildlebender Säugetiere und
 
 Vögel (Jagdgesetz, JSG) vom 20. Juni 1986 (SR 922.0).
@@ -824,12 +810,26 @@ Jagdgesetz
 
 933.100
 
+VIII. Abschnitt
+
+Übergangs- und Schlussbestimmungen
+§ 58
+1
+Die nach bisherigem Recht am 31. Dezember 1969 ablaufende Jagd- Verlängerung der
+pachtperiode wird bis zum 31. März 1970 verlängert, ohne dass dafür ein Pachtperiode
+1962/69,
+zusätzlicher Pachtzins geschuldet würde.
+Pächterzahl;
+Wohnsitz im
+2
+Die nach § 22 dieses Gesetzes festgelegte maximale Pächterzahl darf Kanton
+soweit und solange überschritten werden, als sie bisherige Pächter des
+Revieres von der Pacht ausschliessen würde.
+3
 Wer ausserhalb des Kantons Aargau wohnt, aber seit dem 1. Januar 1962
 ununterbrochen Pächter eines aargauischen Jagdrevieres ist, wird bei der
 Anwendung von § 25 dieses Gesetzes den Jagdpachtbewerbern mit
 Wohnsitz im Aargau gleichgestellt.
-3
-
 § 59
 1
 Dieses Gesetz tritt nach der Genehmigung durch den Bundesrat auf den Inkrafttreten;
