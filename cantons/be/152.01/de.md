@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.01"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/128334/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/128347/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22883"
 format: "pdf"
 ---
@@ -274,16 +274,22 @@ Direktionen und der Staatskanzlei sowie der Ämter und der ihnen gleichgestellte
 2 Er kann die Zuweisung der einzelnen Aufgaben innerhalb der Ämter und der ihnen gleichgestellten
 
 Organisationseinheiten an das zuständige Mitglied des Regierungsrates (Direktorin, Direktor) übertragen.
+Art. 21a [Eingefügt am 28. 11. 2006]
+Abschluss von Programmvereinbarungen mit dem Bund
+1 Für den Abschluss von Programmvereinbarungen mit dem Bund ist der Regierungsrat zuständig.
+2 Der Regierungsrat hört vor dem Abschluss einer Programmvereinbarung die Gemeinden oder deren
+
+Interessenverbände an, wenn kommunale Interessen berührt werden.
 Art. 22 [Fassung vom 26. 3. 2002]
+
 Leistungsvereinbarungen
 1 Die Direktionen und die Staatskanzlei führen die ihnen unterstellten Ämter und gleichgestellte
 
-Organisationseinheiten grundsätzlich mit Leistungsvereinbarungen, welche insbesonder die Definition der
+Organisationseinheiten grundsätzlich mit Leistungsvereinbarungen, welche insbesondere die Definition der
 Produkte und den Saldo der Produkte festlegen.
 2 Der Regierungsrat regelt Inhalt und Periodizität der Leistungsvereinbarung durch Verordnung.
 
 Art. 23
-
 Führung
 1 Der Regierungsrat ist verantwortlich für die Führung der Verwaltung. Er sorgt für eine rechtmässige,
 
@@ -357,6 +363,7 @@ Generalsekretärin oder Generalsekretär
 1 Die Generalsekretärin oder der Generalsekretär wirkt als Stabschefin oder Stabschef bei der Führung
 
 der Direktion mit.
+
 2 Die Direktorin oder der Direktor kann sich in Kommissionen des Grossen Rats mit deren Einverständnis
 
 durch die Generalsekretärin, den Generalsekretär oder durch eine andere direktunterstellte Person
@@ -364,7 +371,6 @@ vertreten lassen.
 2.2 Direktionen und Staatskanzlei
 Art. 27 [Fassung vom 14. 6. 2005]
 Volkswirtschaftsdirektion
-
 Die Volkswirtschaftsdirektion erfüllt die ihr zugewiesenen Aufgaben auf dem Gebiet der wirtschaftlichen
 Entwicklung, des Arbeitsmarktes, der wirtschaftlichen Landesversorgung, der Landwirtschaft, des
 Veterinärwesens sowie der Forstwirtschaft, des Naturschutzes, der Fischerei, der Jagd und in weiteren
@@ -408,6 +414,7 @@ Staatskanzlei
 
 politischen Planung, der politischen Rechte, der amtlichen Veröffentlichung von Erlassen, der Information
 der Öffentlichkeit, der Sprachen, der Betreuung des Berner Jura, der Gleichstellung von Frau und Mann
+
 und der Archivierung.
 2 Innerhalb der kantonalen Verwaltung hat die Staatskanzlei die gleiche Stellung wie eine Direktion.
 
@@ -468,6 +475,7 @@ Die Aufgaben der Bezirksverwaltung bezeichnet die besondere Gesetzgebung.
 Art. 40
 Amtssprache im Amtsbezirk Biel
 1 Im zweisprachigen Amtsbezirk Biel richtet sich die Sprache nach der am Verfahren beteiligten Person.
+
 2 Sind mehrere Personen an einem Verfahren beteiligt, so richtet sich die Sprache nach der Mehrheit der
 
 Parteien.
@@ -636,6 +644,7 @@ zuständigen Direktion oder der Staatskanzlei im Rahmen ihrer Ausgabenbefugnisse
 Beträgen entscheidet der Regierungsrat endgültig.
 Art. 48
 Kantonsvertreterinnen und Kantonsvertreter
+
 1 Die Interessen des Kantons in Organen von juristischen Personen und Aufsichtskommissionen werden
 
 von besonderen Vertreterinnen oder Vertretern wahrgenommen, soweit es die Gesetzgebung vorsieht
@@ -644,7 +653,6 @@ der Regel keine besondere Vertretung.
 2 Die Vertreterinnen oder Vertreter setzen sich für eine wirksame Aufgabenerfüllung, die Einhaltung der
 
 gesetzlichen Vorschriften sowie für eine sparsame und wirtschaftliche Betriebsführung ein.
-
 3 Sie werden durch den Regierungsrat gewählt. Er kann diese Befugnis an die Direktionen oder die
 
 Staatskanzlei übertragen.
@@ -713,13 +721,13 @@ h
 die Sicherung der Qualität der Verwaltungstätigkeit. [Eingefügt am 26. 3. 2002]
 
 Art. 51
+
 Verhältnis zum bisherigen Recht
 1 Aufgabenzuteilungen an die Direktionen, die Staatskanzlei, die Ämter und ihnen gleichgestellte
 
 Organisationseinheiten sowie Bezeichnungen dieser Organisationseinheiten nach diesem Gesetz und
 seinen Ausführungsbestimmungen gehen abweichenden Aufgabenzuteilungen und Bezeichnungen nach
 anderen im Zeitpunkt des Inkrafttretens dieses Gesetzes geltenden Erlassen vor.
-
 2 Der Regierungsrat bringt innert zweier Jahre seit dem Inkrafttreten des Gesetzes durch Verordnung die
 
 Aufgabenzuteilungen und Bezeichnungen von Organisationseinheiten in Gesetzen, Dekreten,
@@ -763,12 +771,12 @@ Inkrafttreten
 2 Die Inkraftsetzung kann zeitlich gestaffelt erfolgen.
 
 Bern, 20. Juni 1995
+
 Im Namen des Grossen Rates
 Der Präsident: Emmenegger
 Der Staatsschreiber: Nuspliger
 RRB Nr. 3233 vom 29. November 1995:
 Inkraftsetzung auf den 1. Januar 1996. Artikel 53 Ziffer 15 OrG tritt erst auf den 1. Januar 1997 in Kraft.
-
 Anhang I
 zu Artikel 38 Organisationsgesetz
 Die in Artikel 38 Organisationsgesetz umschriebenen Amtsbezirke umfassen folgende Gemeinden:
@@ -1261,7 +1269,7 @@ Gemeinden.
 11. Einwohnergemeinde Niederbipp,
 12. Einwohnergemeinde Niederönz,
 13. Einwohnergemeinde Oberbipp,
-14. Einwohnergemeinde Oberönz,
+14. ... [Aufgehoben am 16.10.2007]
 15. Einwohnergemeinde Ochlenberg,
 16. Gemischte Gemeinde Röthenbach bei Herzogenbuchsee,
 17. Einwohnergemeinde Rumisberg,
@@ -1322,3 +1330,7 @@ BAG 06–39, in Kraft am 1. 1. 2007
 BAG 06–98, in Kraft am 1. 1. 2007
 8.8.2006 GRB
 BAG 06–99, in Kraft am 1. 1. 2007
+28.11.2006 G
+BAG 07–88, in Kraft am 1. 1. 2008
+16.10.2007 GRB
+BAG 07–139, in Kraft am 1. 1. 2008
