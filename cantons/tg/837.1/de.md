@@ -3,361 +3,217 @@ jurisdiction: "TG"
 number: "837.1"
 title: "Gesetz über Massnahmen gegen die Arbeitslosigkeit und zur Standortförderung"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/92148/de"
+version: "2008-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/837.1/versions/2289/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18446"
-format: "pdf"
+format: "lexwork"
 ---
 
 837.1
 
-Gesetz über Massnahmen gegen die Arbeitslosigkeit
-und zur Standortförderung 1)
-vom 28. November 1988 2)
-
-I. Allgemeines
-§ 1
-Dieses Gesetz enthält Bestimmungen über:
-1. den Vollzug des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsgesetz) 3);
-4)
-2. den Vollzug des Bundesgesetzes über die Arbeitsvermittlung und den
-Personalverleih (Arbeitsvermittlungsgesetz) 5);
-3. die Arbeitsplatzförderung;
-3a. 1)die Standortförderung;
-4. Massnahmen zur Verhütung und Bekämpfung der Arbeitslosigkeit;
-5. 6) ...
-6. den Arbeitsmarktfonds.
-§ 2
-4)1 Der Regierungsrat sorgt für eine zweckmässige Zusammenarbeit der
-für die Arbeitslosenversicherung, die Arbeitsvermittlung, die Berufsberatung und die Sozialhilfe zuständigen Stellen des Kantons und der
-Gemeinden.
-2
-Er regelt die Zusammenarbeit der staatlichen Arbeitsmarktbehörden mit
-den privaten Arbeitsvermittlungsstellen.
-
-Inhalt
-
-Koordination
-
-1) Fassung gemäss G vom 14. September 2005, in Kraft gesetzt auf den 1. Januar
-
-2006.
-
-2) Vom
-
-Bundesrat bezüglich Ausführungsbestimmungen zum ArbeitslosenVersicherungsgesetz (AVIG) genehmigt am 17. November 1989, in Kraft gesetzt
-auf den 1. Juli 1990.
-3) SR 837.0
-4) Fassung gemäss G vom 30. September 1996, in Kraft gesetzt auf den
-1. Januar 1997.
-5) SR 823.11
-6) Aufgehoben durch G vom 30. September 1996, in Kraft gesetzt auf den
-1. Januar 1997.
-
-1/2006
-
-1
-
-837.1
-
-Massnahmen gegen die Arbeitslosigkeit und zur Standortförderung - G
-
-II. Arbeitslosenversicherung und Arbeitsvermittlung
-Arbeitslosenkasse, Arbeitsvermittlungszentren
-
-Aufgaben der
-Gemeinden
-
-Mitwirkung der
-Arbeitgeber
-
-Bildungsmassnahmen
-
-§ 3 1)
-Der Kanton führt eine öffentliche Arbeitslosenkasse und regionale
-Arbeitsvermittlungszentren im Sinn des Arbeitslosenversicherungsgesetzes 2).
-§ 4
-3)1 Jede Politische Gemeinde führt ein Arbeitsamt.
-2
-Das Gemeindearbeitsamt wirkt bei der Durchführung der Arbeitslosenversicherung mit.
-4)3 ...
-4)4 ...
-§ 5 1)
-Die Arbeitgeber melden dem zuständigen regionalen Arbeitsvermittlungszentrum offene Stellen.
-§ 6
-3)1 Der Kanton kann unter den Voraussetzungen von Artikel 61 des
-Arbeitslosenversicherungsgesetzes 2) Beiträge an Bildungsmassnahmen
-leisten.
-2
-Er kann als Kursträger auftreten oder Berufsschulen und Einrichtungen
-von Berufsverbänden oder Sozialpartnern mit der Durchführung von
-Kursen nach Artikel 60 des Arbeitslosenversicherungsgesetzes beauftragen.
-3
-Er kann sich an Institutionen beteiligen, die sich mit der Umschulung,
-Weiterbildung oder Eingliederung Arbeitsloser befassen.
-
-1) Fassung
-
-gemäss G vom 30. September 1996, in Kraft gesetzt auf den
-1. Januar 1997.
-2) SR 837.0
-3) Fassung gemäss G vom 19. November 2003, vom Bund genehmigt am
-13. Januar 2004, in Kraft gesetzt auf den 1. Juli 2004.
-4) Aufgehoben durch G vom 30. September 1996, in Kraft gesetzt auf den
-1. Januar 1997.
-
-2
-
-1/2006
-
-Massnahmen gegen die Arbeitslosigkeit und zur Standortförderung - G
-
-§ 7 1)
-Der Regierungsrat kann die Weiterbildung von Arbeitnehmern, die von
-Kurzarbeit betroffen sind, durch Beiträge unterstützen.
+Gesetz über Massnahmen gegen die Arbeitslosigkeit und zur Standortförderung \*
 
-837.1
+vom 28.11.1988 (Stand 01.01.2008)
 
-Massnahmen
-bei Kurzarbeit
+# 1. Allgemeines
 
-§ 8 2)
+###### § 1 Inhalt
 
-III. Arbeitsplatzförderung, Standortförderung 3)
-§ 9
-Der Kanton beteiligt sich an beschäftigungspolitischen sowie an regionalpolitischen Massnahmen des Bundes, soweit dessen Leistungen oder
-Zusicherungen von kantonalen Beiträgen abhängen.
+<sup>1</sup> Dieses Gesetz enthält Bestimmungen über:
 
-Beteiligung an
-Massnahmen
-des Bundes
+- 1. den Vollzug des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsgesetz)[^1];
+- 2. \* den Vollzug des Bundesgesetzes über die Arbeitsvermittlung und den Personalverleih (Arbeitsvermittlungsgesetz)[^2];
+- 3. die Arbeitsplatzförderung;
+- 3a. \* die Standortförderung;
+- 4. Massnahmen zur Verhütung und Bekämpfung der Arbeitslosigkeit;
+- 5. \* …
+- 6. den Arbeitsmarktfonds.
 
-§ 9a 3)
-Der Kanton kann sich an Projekten von regionaler Bedeutung beteiligen,
-sofern sie von einer Regionalplanungsgruppe oder deren Thurgauer
-Gemeinden geführt oder unterstützt werden und den Bestrebungen des
-kantonalen Richtplans entsprechen.
+###### § 2 Koordination
 
-Projekte von
-regionaler
-Bedeutung
+<sup>1</sup> Der Regierungsrat sorgt für eine zweckmässige Zusammenarbeit der für die Arbeitslosenversicherung, die Arbeitsvermittlung, die Berufsberatung und die Sozialhilfe zuständigen Stellen des Kantons und der Gemeinden. \*
 
-§ 9b 3)
-Der Kanton kann Massnahmen zur Tourismusförderung unterstützen,
-insbesondere durch Beiträge an touristische Organisationen von kantonaler oder regionaler Bedeutung.
+<sup>2</sup> Er regelt die Zusammenarbeit der staatlichen Arbeitsmarktbehörden mit den privaten Arbeitsvermittlungsstellen.
 
-Tourismusförderung
+# 2. Arbeitslosenversicherung und Arbeitsvermittlung
 
-§ 9c 3)
-Der Kanton kann die wirtschaftliche Entwicklung durch geeignete Marketingmassnahmen unterstützen.
+###### § 3 \* Arbeitslosenkasse, Arbeitsvermittlungszentren
 
-Marketing
+<sup>1</sup> Der Kanton führt eine öffentliche Arbeitslosenkasse und regionale Arbeitsvermittlungszentren im Sinn des Arbeitslosenversicherungsgesetzes.
 
-1) Fassung
+###### § 4 Aufgaben der Gemeinden
 
-gemäss G vom 30. September 1996, in Kraft gesetzt auf den
-1. Januar 1997.
-2) Aufgehoben durch G vom 30. September 1996, in Kraft gesetzt auf den
-1. Januar 1997.
-3) Fassung gemäss G vom 14. September 2005, in Kraft gesetzt auf den 1. Januar
-2006.
+<sup>1</sup> Jede Politische Gemeinde führt ein Arbeitsamt. \*
 
-1/2006
+<sup>2</sup> Das Gemeindearbeitsamt wirkt bei der Durchführung der Arbeitslosenversicherung mit.
 
-3
+<sup>3–4</sup> … \*
 
-837.1
+###### § 5 \* Mitwirkung der Arbeitgeber
 
-Unterstützung
-von Betrieben
+<sup>1</sup> Die Arbeitgeber melden dem zuständigen regionalen Arbeitsvermittlungszentrum offene Stellen.
 
-Technologietransfer, Innovationsberatung
+###### § 6 Bildungsmassnahmen
 
-Massnahmen gegen die Arbeitslosigkeit und zur Standortförderung - G
+<sup>1</sup> Der Kanton kann unter den Voraussetzungen von Art. 61 des Arbeitslosenversicherungsgesetzes[^3] Beiträge an Bildungsmassnahmen leisten. \*
 
-§ 10 1)
-1
-Der Kanton kann die Errichtung neuer oder die Erweiterung bestehender
-Betriebe sowie deren tiefgreifende Anpassung an veränderte technologische Bedingungen unterstützen, sofern dadurch attraktive Arbeitsplätze
-mit hoher Wertschöpfung geschaffen werden.
-2
-Solche Unterstützungsmassnahmen bestehen in:
-1. Information, Vermittlung oder Beratung;
-2. Bürgschaften;
-3. Zinskostenbeiträgen.
-§ 11
-Der Kanton kann den Technologietransfer und die Innovationsberatung
-fördern.
+<sup>2</sup> Er kann als Kursträger auftreten oder Berufsschulen und Einrichtungen von Berufsverbänden oder Sozialpartnern mit der Durchführung von Kursen nach Art. 60 des Arbeitslosenversicherungsgesetzes beauftragen.
 
-IV. Arbeitsmarktliche Massnahmen 2)
-Logistikstelle für
-arbeitsmarktliche
-Massnahmen
+<sup>3</sup> Er kann sich an Institutionen beteiligen, die sich mit der Umschulung, Weiterbildung oder Eingliederung Arbeitsloser befassen.
 
-§ 12 3)
-1
-Der Kanton führt eine Logistikstelle für arbeitsmarktliche Massnahmen.
-2
-Die Logistikstelle sorgt für das notwendige Angebot an arbeitsmarktlichen Massnahmen.
-§ 13 4)
+###### § 7 \* Massnahmen bei Kurzarbeit
 
-Beschäftigungsmassnahmen
+<sup>1</sup> Der Regierungsrat kann die Weiterbildung von Arbeitnehmern, die von Kurzarbeit betroffen sind, durch Beiträge unterstützen.
 
-§ 14 3)
-1
-Der Regierungsrat kann die vorübergehende Beschäftigung von Arbeitslosen im Rahmen von Massnahmen öffentlicher oder privater, nicht auf
-Gewinn gerichteter Institutionen durch Beiträge unterstützen, sofern dafür
-auch Mittel der Arbeitslosenversicherung beansprucht werden können.
-2
-Der Kanton kann Beschäftigungsmassnahmen für Arbeitslose selber
-durchführen oder geeignete Organisationen damit beauftragen.
+###### § 8 \* …
 
-1) Fassung gemäss G vom 14. September 2005, in Kraft gesetzt auf den 1. Januar
+# 3. Arbeitsplatzförderung, Standortförderung \*
 
-2006.
+###### § 9 Beteiligung an Massnahmen des Bundes
 
-2) Fassung gemäss G vom 30. September 1996, in Kraft gesetzt auf den 1. Januar
+<sup>1</sup> Der Kanton beteiligt sich an beschäftigungspolitischen sowie an regionalpolitischen Massnahmen des Bundes, soweit dessen Leistungen oder Zusicherungen von kantonalen Beiträgen abhängen.
 
-1997.
+###### § 9a \* Projekte von regionaler Bedeutung
 
-3) Fassung
+<sup>1</sup> Der Kanton kann sich an Projekten von regionaler Bedeutung beteiligen, sofern sie von einer Regionalplanungsgruppe oder deren Thurgauer Gemeinden geführt oder unterstützt werden und den Bestrebungen des kantonalen Richtplans entsprechen.
 
-gemäss G vom 19. November 2003, vom Bund genehmigt am
-13. Januar 2004, in Kraft gesetzt auf den 1. Juli 2004.
-4) Aufgehoben durch G vom 30. September 1996, in Kraft gesetzt auf den
-1. Januar 1997.
+###### § 9b \* Tourismusförderung
 
-4
+<sup>1</sup> Der Kanton kann Massnahmen zur Tourismusförderung unterstützen, insbesondere durch Beiträge an touristische Organisationen von kantonaler oder regionaler Bedeutung.
 
-1/2006
+###### § 9c \* Marketing
 
-Massnahmen gegen die Arbeitslosigkeit und zur Standortförderung - G
+<sup>1</sup> Der Kanton kann die wirtschaftliche Entwicklung durch geeignete Marketingmassnahmen unterstützen.
 
-§ 15
-Der Regierungsrat kann zur Erhaltung von Arbeitsplätzen die Gewährung
-von Bürgschaften, Zinskostenbeiträgen oder Darlehen an Unternehmungen von arbeitsmarktlicher Bedeutung beschliessen, sofern diese danach
-längerfristig selbständig lebensfähig sind und ohne staatliche Finanzierungshilfen ihren Betrieb einstellen oder stark einschränken müssten.
+###### § 10 \* Unterstützung von Betrieben
 
-837.1
+<sup>1</sup> Der Kanton kann die Errichtung neuer oder die Erweiterung bestehender Betriebe sowie deren tiefgreifende Anpassung an veränderte technologische Bedingungen unterstützen, sofern dadurch attraktive Arbeitsplätze mit hoher Wertschöpfung geschaffen werden.
 
-Finanzierungshilfen
+<sup>2</sup> Solche Unterstützungsmassnahmen bestehen in:
 
-§§ 16 und 17 1)
-§ 18 2)
+- 1. Information, Vermittlung oder Beratung;
+- 2. Bürgschaften;
+- 3. Zinskostenbeiträgen.
 
-V. Arbeitsmarktfonds
-§ 19 3)
-1
-Der Kanton errichtet einen Arbeitsmarktfonds.
-2
-Dieser dient zur Finanzierung der Leistungen des Kantons aus den
-Verpflichtungen gemäss dem Arbeitslosenversicherungsgesetz und den
-Massnahmen nach §§ 6, 7, 9, 9a, 10 bis 12 sowie 14 und 15.
-§ 20
-Der Arbeitsmarktfonds wird geäufnet durch:
-1. das Vermögen des bisherigen Krisenfonds;
-2. Fonds- und Darlehenszinsen;
-3. allgemeine Staatsmittel.
-§ 21
-1
-Der Gesamtbetrag der Darlehen gemäss § 15 wird auf acht Millionen
-Franken begrenzt.
-2
-Der Grosse Rat kann diesen Betrag erhöhen.
+###### § 11 Technologietransfer, Innovationsberatung
 
-Errichtung,
-Zweck
+<sup>1</sup> Der Kanton kann den Technologietransfer und die Innovationsberatung fördern.
 
-Finanzierung
+# 4. Arbeitsmarktliche Massnahmen \*
 
-Darlehen
+###### § 12 \* Logistikstelle für arbeitsmarktliche Massnahmen
 
-1) Aufgehoben
+<sup>1</sup> Der Kanton führt eine Logistikstelle für arbeitsmarktliche Massnahmen.
 
-durch G vom 30. September 1996, in Kraft gesetzt auf den
-1. Januar 1997.
-2) Fassung gemäss G vom 19. November 2003, vom Bund genehmigt am
-13. Januar 2004, in Kraft gesetzt auf den 1. Juli 2004.
-3) Fassung gemäss G vom 14. September 2005, in Kraft gesetzt auf den 1. Januar
-2006.
+<sup>2</sup> Die Logistikstelle sorgt für das notwendige Angebot an arbeitsmarktlichen Massnahmen.
 
-1/2006
+###### § 13 \* …
 
-5
+###### § 14 \* Beschäftigungsmassnahmen
 
-837.1
+<sup>1</sup> Der Regierungsrat kann die vorübergehende Beschäftigung von Arbeitslosen im Rahmen von Massnahmen öffentlicher oder privater, nicht auf Gewinn gerichteter Institutionen durch Beiträge unterstützen, sofern dafür auch Mittel der Arbeitslosenversicherung beansprucht werden können.
 
-Massnahmen gegen die Arbeitslosigkeit und zur Standortförderung - G
+<sup>2</sup> Der Kanton kann Beschäftigungsmassnahmen für Arbeitslose selber durchführen oder geeignete Organisationen damit beauftragen.
 
-Fondszinsen
+###### § 15 Finanzierungshilfen
 
-§ 22
-Der Kanton verzinst das Fondsvermögen zu den Ansätzen für erste
-Hypotheken der Thurgauer Kantonalbank.
+<sup>1</sup> Der Regierungsrat kann zur Erhaltung von Arbeitsplätzen die Gewährung von Bürgschaften, Zinskostenbeiträgen oder Darlehen an Unternehmungen von arbeitsmarktlicher Bedeutung beschliessen, sofern diese danach längerfristig selbständig lebensfähig sind und ohne staatliche Finanzierungshilfen ihren Betrieb einstellen oder stark einschränken müssten.
 
-Kantonsbeiträge
+###### § 16–18 \* …
 
-§ 23 1)
-1
-Der Arbeitsmarktfonds wird bis zu einem Bestand von 20 Millionen
-Franken durch jährliche Beiträge aus den allgemeinen Staatsmitteln von
-einem halben Prozent des jeweiligen Staatssteuerertrages gespiesen.
-Darlehen gemäss § 15 gehören zum Fondsbestand.
-2
-Der Grosse Rat kann diesen Ansatz erhöhen, wenn der Fondsbestand
-10 Millionen Franken unterschreitet oder zu erwartende Belastungen eine
-Erhöhung erfordern.
+# 5. Arbeitsmarktfonds
 
-VI. Schlussbestimmungen
-Rekurskommission für die
-Arbeitslosenversicherung
+###### § 19 \* Errichtung, Zweck
 
-Tripartite
-Kommission
+<sup>1</sup> Der Kanton errichtet einen Arbeitsmarktfonds.
 
-§ 24
-2)1 Der Regierungsrat wählt eine Rekurskommission für die Arbeitslosenversicherung im Sinne von Artikel 101 Litera b des Arbeitslosenversicherungsgesetzes 3). Diese besteht aus einem Präsidenten, zwei bis
-vier weiteren Mitgliedern und einem bis drei Ersatzmitgliedern.
-2
-Mit Ausnahme des Präsidenten und des Vizepräsidenten sind die
-Mitglieder und Ersatzmitglieder paritätisch aus Arbeitgeber- und Arbeitnehmerkreisen zu bezeichnen.
-§ 25 4)
-5)1 Der Regierungsrat wählt eine tripartite Kommission im Sinn von
-Artikel 85d des Arbeitslosenversicherungsgesetzes 3).
-2
-Er kann zusätzlich Mitglieder mit beratender Stimme bezeichnen.
+<sup>2</sup> Dieser dient zur Finanzierung der Leistungen des Kantons aus den Verpflichtungen gemäss dem Arbeitslosenversicherungsgesetz und den Massnahmen nach § 6, § 7, § 9, § 9a, § 10 bis § 12 sowie § 14 und § 15. \*
 
-1) Fassung gemäss G vom 24. April 1996, in Kraft gesetzt auf den 1. Januar 1997.
-2) Fassung gemäss G vom 20. November 1996, in Kraft gesetzt auf den 1. April
+###### § 20 Finanzierung
 
-1997.
+<sup>1</sup> Der Arbeitsmarktfonds wird geäufnet durch:
 
-3) SR 837.0
-4) Änderung bisherigen Rechtes, ABl. 1989, Seite 92 f; § wieder eingefügt durch
+- 1. das Vermögen des bisherigen Krisenfonds;
+- 2. Fonds- und Darlehenszinsen;
+- 3. allgemeine Staatsmittel.
 
-G vom 30. September 1996, in Kraft gesetzt auf den 1. Januar 1997.
-gemäss G vom 19. November 2003, vom Bund genehmigt am
-13. Januar 2004, in Kraft gesetzt auf den 1. Juli 2004.
+###### § 21 Darlehen
 
-5) Fassung
+<sup>1</sup> Der Gesamtbetrag der Darlehen gemäss § 15 wird auf acht Millionen Franken begrenzt.
 
-6
+<sup>2</sup> Der Grosse Rat kann diesen Betrag erhöhen.
 
-1/2006
+###### § 22 Fondszinsen
 
-Massnahmen gegen die Arbeitslosigkeit und zur Standortförderung - G
+<sup>1</sup> Der Kanton verzinst das Fondsvermögen zu den Ansätzen für erste Hypotheken der Thurgauer Kantonalbank.
 
-837.1
+###### § 23 \* Kantonsbeiträge
 
-§ 26 1)
-§ 27
-Dieses Gesetz tritt nach Annahme durch das Volk auf einen vom
-Regierungsrat festzusetzenden Zeitpunkt in Kraft.
+<sup>1</sup> Der Arbeitsmarktfonds wird bis zu einem Bestand von 20 Millionen Franken durch jährliche Beiträge aus den allgemeinen Staatsmitteln von einem halben Prozent des jeweiligen Staatssteuerertrages gespiesen. Darlehen gemäss § 15 gehören zum Fondsbestand.
 
-Inkrafttreten
+<sup>2</sup> Der Grosse Rat kann diesen Ansatz erhöhen, wenn der Fondsbestand 10 Millionen Franken unterschreitet oder zu erwartende Belastungen eine Erhöhung erfordern.
 
-1) Aufhebung bisherigen Rechtes, ABl. 1989, Seite 93.
+# 6. Schlussbestimmungen
 
-1/2006
+###### § 24 \* …
 
-7
+###### § 25 \* Tripartite Kommission
+
+<sup>1</sup> Der Regierungsrat wählt eine tripartite Kommission im Sinn von Art. 85d des Arbeitslosenversicherungsgesetzes[^4]. \*
+
+<sup>2</sup> Er kann zusätzlich Mitglieder mit beratender Stimme bezeichnen.
+
+###### § 26 ...[^5]
+
+###### § 27 Inkrafttreten
+
+<sup>1</sup> Dieses Gesetz tritt nach Annahme durch das Volk auf einen vom Regierungsrat festzusetzenden Zeitpunkt in Kraft[^6].
+
+3/1989
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 28.11.1988 | 01.07.1990 | Erstfassung | 3/1989 |
+| Erlasstitel | 14.09.2005 | 01.01.2006 | geändert | 38/2005 |
+| § 1 Abs. 1, 2. | 30.09.1996 | 01.01.1997 | geändert | 40/1996 |
+| § 1 Abs. 1, 3a. | 14.09.2005 | 01.01.2006 | eingefügt | 38/2005 |
+| § 1 Abs. 1, 5. | 30.09.1996 | 01.01.1997 | aufgehoben | 40/1996 |
+| § 2 Abs. 1 | 30.09.1996 | 01.01.1997 | geändert | 40/1996 |
+| § 3 | 30.09.1996 | 01.01.1997 | geändert | 40/1996 |
+| § 4 Abs. 1 | 19.11.2003 | 01.07.2004 | geändert | 47/2003 |
+| § 4 Abs. 3 | 30.09.1996 | 01.01.1997 | aufgehoben | 40/1996 |
+| § 4 Abs. 4 | 30.09.1996 | 01.01.1997 | aufgehoben | 40/1996 |
+| § 5 | 30.09.1996 | 01.01.1997 | geändert | 40/1996 |
+| § 6 Abs. 1 | 19.11.2003 | 01.07.2004 | geändert | 47/2003 |
+| § 7 | 30.09.1996 | 01.01.1997 | geändert | 40/1996 |
+| § 8 | 30.09.1996 | 01.01.1997 | aufgehoben | 40/1996 |
+| Titel 3. | 14.09.2005 | 01.01.2006 | geändert | 38/2005 |
+| § 9a | 14.09.2005 | 01.01.2006 | eingefügt | 38/2005 |
+| § 9b | 14.09.2005 | 01.01.2006 | eingefügt | 38/2005 |
+| § 9c | 14.09.2005 | 01.01.2006 | eingefügt | 38/2005 |
+| § 10 | 14.09.2005 | 01.01.2006 | geändert | 38/2005 |
+| Titel 4. | 30.09.1996 | 01.01.1997 | geändert | 40/1996 |
+| § 12 | 30.09.1996 | 01.01.1997 | geändert | 40/1996 |
+| § 12 | 19.11.2003 | 01.07.2004 | geändert | 47/2003 |
+| § 13 | 30.09.1996 | 01.01.1997 | aufgehoben | 40/1996 |
+| § 14 | 19.11.2003 | 01.07.2004 | geändert | 47/2003 |
+| § 16 | 30.09.1996 | 01.01.1997 | aufgehoben | 40/1996 |
+| § 17 | 30.09.1996 | 01.01.1997 | aufgehoben | 40/1996 |
+| § 18 | 30.09.1996 | 01.01.1997 | geändert | 40/1996 |
+| § 18 | 19.11.2003 | 01.07.2004 | aufgehoben | 47/2003 |
+| § 19 | 14.09.2005 | 01.01.2006 | geändert | 38/2005 |
+| § 19 Abs. 2 | 30.09.1996 | 01.01.1997 | geändert | 40/1996 |
+| § 23 | 24.04.1996 | 01.01.1997 | geändert | 18/1996 |
+| § 24 | 21.03.2007 | 01.01.2008 | geändert | 13/2007 |
+| § 24 Abs. 1 | 20.11.1996 | 01.04.1997 | geändert | 48/1996 |
+| § 25 | 30.09.1996 | 01.01.1997 | geändert | 40/1996 |
+| § 25 Abs. 1 | 19.11.2003 | 01.07.2004 | geändert | 47/2003 |
+
+[^1]: SR 837.0
+[^2]: SR 823.11
+[^3]: SR 837.0
+[^4]: SR 837.0
+[^5]: Aufhebung bisherigen Rechtes, ABl. 1989, Seite 93.
+[^6]: In Kraft gesetzt auf den 1. Juli 1990.
