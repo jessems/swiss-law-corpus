@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "839"
 title: "Verordnung über die Hygiene, den Bau und die technischen Einrichtungen der öffentlichen Bäder"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/58682/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/58684/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11094"
 format: "pdf"
 ---
@@ -28,83 +28,79 @@ der Öffentlichkeit zugänglich sind.
 
 Grundsätze
 
-Das Badewasser darf die Gesundheit der Badenden weder durch mangelhaften hygienischen Zustand noch
-durch Desinfektionsmittel gefährden.
-1
+1 Das Badewasser darf die Gesundheit der Badenden weder durch mangelhaften hygienischen Zustand noch
 
-Die Räume und Einrichtungen der Bäder müssen so beschaffen sein, dass eine hygienische Betriebsführung
+durch Desinfektionsmittel gefährden.
+
+2 Die Räume und Einrichtungen der Bäder müssen so beschaffen sein, dass eine hygienische Betriebsführung
+
 möglich ist. Die Bäder müssen zu den Betriebszeiten sauber sein und den hygienischen Anforderungen
 entsprechen.
-2
 
-Die baulichen und technischen Einrichtungen müssen so ausgeführt und gesichert sein, dass sie Leben und
+3 Die baulichen und technischen Einrichtungen müssen so ausgeführt und gesichert sein, dass sie Leben und
+
 Gesundheit nicht gefährden.
-3
-
 §3
 
 Bau und Betrieb
 
-Massgebend für Bau und Betrieb öffentlicher Bäder sind die einschlägigen Richtlinien, Normen und
+1 Massgebend für Bau und Betrieb öffentlicher Bäder sind die einschlägigen Richtlinien, Normen und
+
 Empfehlungen des Bundesamtes für Gesundheitswesen (BAG), des Schweizerischen Ingenieur- und
 Architektenvereins (SIA), der Schweizerischen Unfallversicherungsanstalt (SUVA), der Eidgenössischen
 Koordinationskommission für Arbeitssicherheit (EKAS), des Schweizerischen Vereins von Wärme- und
 Klimaingenieuren (SWKI) und des Interverbandes für Rettungswesen (IVR).
-1
 
-Vorbehalten bleiben sonstige Regelungen, insbesondere in den Bereichen Gifte, Umweltschutz,
+2 Vorbehalten bleiben sonstige Regelungen, insbesondere in den Bereichen Gifte, Umweltschutz,
+
 Arbeitnehmerschutz und Bau.
-2
 
-Es dürfen nur vom BAG zugelassene Desinfektionsmittel und -verfahren für die Aufbereitung von
-Schwimmbadwasser eingesetzt werden. Wechsel der Desinfektionsmittel sind dem Kantonalen Amt für
+3 Es dürfen nur vom BAG zugelassene Desinfektionsmittel und -verfahren für die Aufbereitung von
+
+Schwimmbadwasser eingesetzt werden. Wechsel der Desinfektionsmittel sind der Dienststelle
 Lebensmittelkontrolle und Verbraucherschutz 1a zu melden.
-3
 
 §4
 
 Projektgenehmigung und Betriebsbewilligung
 
-Für Neu- und Umbauten öffentlicher Bäder sind vor Beginn der Bauarbeiten die Planungsunterlagen sowie
-eine Beschreibung der Badewasseraufbereitung und der übrigen technischen Einrichtungen der Dienststelle
-Wirtschaft und Arbeit 2 zur Genehmigung vorzulegen. Diese holt die Stellungnahmen des Kantonalen Amtes
-für Lebensmittelkontrolle und Verbraucherschutz und der Dienststelle Umwelt und Energie 3 ein.
-1
+1 Für Neu- und Umbauten öffentlicher Bäder sind vor Beginn der Bauarbeiten die Planungsunterlagen sowie
 
-Neue und umgestaltete öffentliche Bäder sind, bevor sie in Betrieb genommen werden, der Dienststelle
+eine Beschreibung der Badewasseraufbereitung und der übrigen technischen Einrichtungen der Dienststelle
+Wirtschaft und Arbeit 2 zur Genehmigung vorzulegen. Diese holt die Stellungnahmen der Dienststelle
+Lebensmittelkontrolle und Verbraucherschutz und der Dienststelle Umwelt und Energie 3 ein.
+
+2 Neue und umgestaltete öffentliche Bäder sind, bevor sie in Betrieb genommen werden, der Dienststelle
+
 Wirtschaft und Arbeit zu melden. Der Betrieb darf erst aufgenommen werden, wenn die Dienststelle die
 Betriebsbewilligung erteilt hat. 4
-2
-
 §5
 
 Selbstkontrolle
 
-Die für die öffentlichen Bäder verantwortlichen Personen müssen täglich Kontrollen gemäss den
+1 Die für die öffentlichen Bäder verantwortlichen Personen müssen täglich Kontrollen gemäss den
+
 einschlägigen Richtlinien, Normen und Empfehlungen vornehmen oder vornehmen lassen.
-1
 
-Die Messergebnisse sowie besondere Vorkommnisse sind unter genauer Zeitangabe in ein Kontrollbuch
+2 Die Messergebnisse sowie besondere Vorkommnisse sind unter genauer Zeitangabe in ein Kontrollbuch
+
 einzutragen. Es ist den Kontrollorganen auf Verlangen vorzuweisen.
-2
-
 §6
 
 Hygienekontrollen
 
-Die Hygienekontrollen in öffentlichen Bädern werden durch das Kantonale Amt für Lebensmittelkontrolle
-und Verbraucherschutz vorgenommen.
-1
+1 Die Hygienekontrollen in öffentlichen Bädern werden durch die Dienststelle Lebensmittelkontrolle und
 
-Sie umfassen Probenahmen zur chemischen, physikalischen und mikrobiologischen Untersuchung des
+Verbraucherschutz vorgenommen.
+
+2 Sie umfassen Probenahmen zur chemischen, physikalischen und mikrobiologischen Untersuchung des
+
 Wassers und der Wasseraufbereitung, Inspektionen der Einrichtungen und, falls erforderlich,
 Raumluftmessungen.
-2
 
-Die Kontrollen sind in der Regel während der Öffnungszeiten der Anlagen durchzuführen. Sie können
+3 Die Kontrollen sind in der Regel während der Öffnungszeiten der Anlagen durchzuführen. Sie können
+
 unangemeldet vorgenommen werden.
-3
-
 §7
 
 Kosten
@@ -115,49 +111,45 @@ Person oder Gesellschaft.
 
 Information über die Wasserqualität
 
-Benützer und Benützerinnen von öffentlichen Bädern haben das Recht, von der betreibenden Person oder
+1 Benützer und Benützerinnen von öffentlichen Bädern haben das Recht, von der betreibenden Person oder
+
 Gesellschaft Auskunft über die Wasserqualität zu erhalten.
-1
 
-Das Kantonale Amt für Lebensmittelkontrolle und Verbraucherschutz kann die Öffentlichkeit über die
-Qualität des Wassers der öffentlichen Bäder informieren.
-2
+2 Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz kann die Öffentlichkeit über die Qualität des
 
+Wassers der öffentlichen Bäder informieren.
 §9
 
 Vollzug
 
-Für den Vollzug dieser Verordnung sind das Kantonale Amt für Lebensmittelkontrolle und
-Verbraucherschutz unter Aufsicht des Gesundheits- und Sozialdepartementes 5 sowie die Dienststelle
-
-Wirtschaft und Arbeit zuständig. Das Kantonale Amt für Lebensmittelkontrolle und Verbraucherschutz
-arbeitet mit der Dienststelle Umwelt und Energie und der Dienststelle Wirtschaft und Arbeit zusammen.
+Für den Vollzug dieser Verordnung sind die Dienststelle Lebensmittelkontrolle und Verbraucherschutz unter
+Aufsicht des Gesundheits- und Sozialdepartementes 5 sowie die Dienststelle Wirtschaft und Arbeit
+zuständig. Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz arbeitet mit der Dienststelle
+Umwelt und Energie und der Dienststelle Wirtschaft und Arbeit zusammen.
 § 10
 
 Schliessung öffentlicher Bäder
 
-Das Kantonale Amt für Lebensmittelkontrolle und Verbraucherschutz ist befugt, öffentliche Bäder zu
-schliessen, wenn sie den hygienischen Anforderungen nicht genügen und die Verantwortlichen trotz
-Androhung der Schliessung innert angesetzter Frist keine Abhilfe geschaffen haben.
-1
+1 Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz ist befugt, öffentliche Bäder zu schliessen,
 
-Sofern ein öffentliches Bad den übrigen Anforderungen nicht genügt, kann die Dienststelle Wirtschaft und
+wenn sie den hygienischen Anforderungen nicht genügen und die Verantwortlichen trotz Androhung der
+Schliessung innert angesetzter Frist keine Abhilfe geschaffen haben.
+
+2 Sofern ein öffentliches Bad den übrigen Anforderungen nicht genügt, kann die Dienststelle Wirtschaft und
+
 Arbeit die Schliessung verfügen, wenn die Verantwortlichen trotz Androhung der Schliessung innert
 angesetzter Frist keine Abhilfe geschaffen haben.
-2
 
-3
-
-Bei groben Missständen oder Gesundheitsgefährdung kann die sofortige Schliessung verfügt werden.
+3 Bei groben Missständen oder Gesundheitsgefährdung kann die sofortige Schliessung verfügt werden.
 
 § 11
 
 Rechtsmittel
 
-Gegen Verfügungen des Kantonalen Amtes für Lebensmittelkontrolle und Verbraucherschutz und der
-Dienststelle Wirtschaft und Arbeit kann innert 20 Tagen beim Regierungsrat Verwaltungsbeschwerde
-erhoben werden. Entscheide des Regierungsrates können mit Verwaltungsgerichtsbeschwerde an das
-Verwaltungsgericht weitergezogen werden.
+Gegen Verfügungen der Dienststelle Lebensmittelkontrolle und Verbraucherschutz und der Dienststelle
+Wirtschaft und Arbeit kann innert 20 Tagen beim Regierungsrat Verwaltungsbeschwerde erhoben werden.
+Entscheide des Regierungsrates können mit Verwaltungsgerichtsbeschwerde an das Verwaltungsgericht
+weitergezogen werden.
 § 12
 
 Anpassung bestehender Anlagen
@@ -215,9 +207,10 @@ bis 1500.–
 
 * G 1995 160
 1 SRL Nr. 800
-1a Gemäss Änderung vom 17. Februar 2006 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die
-Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Januar 2006 (G 2006 37), wurde in den §§ 3, 4, 6 und 8–11 die
-Bezeichnung «Kantonales Laboratorium» durch «Kantonales Amt für Lebensmittelkontrolle und Verbraucherschutz» ersetzt.
+1a Gemäss Änderung vom 5. Juni 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung
+der Departemente in Dienststellen, in Kraft seit dem 1. Januar 2008 (G 2007 177), wurde in den §§ 3, 4, 6 und 8–11 die Bezeichnung
+«Kantonales Amt für Lebensmittelkontrolle und Verbraucherschutz» durch «Dienststelle Lebensmittelkontrolle und Verbraucherschutz»
+ersetzt.
 2 Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die
 Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde in den §§ 4 und 9–11 die Bezeichnung
 «Amt für Industrie, Gewerbe und Handel» durch «Dienststelle Wirtschaft und Arbeit» ersetzt.
