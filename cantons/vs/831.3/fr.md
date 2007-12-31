@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "831.3"
 title: "Ausführungsgesetz zum Bundesgesetz über Ergänzungsleistungen zur AHV/IV"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/96275/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/96277/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18992"
 format: "pdf"
 ---
@@ -13,10 +13,9 @@ format: "pdf"
 -1-
 
 Loi d’application
-de la loi fédérale sur les prestations
-complémentaires à l’AVS/AI (LALPC)
+de la loi fédérale sur les prestations complémentaires à l’AVS/AI (LALPC)
 du 29 septembre 1998
-
+______________________________________________________________
 Le Grand Conseil du canton du Valais
 vu les articles 31, alinéa 3 et 42, alinéa 2 de la Constitution cantonale;
 vu la loi fédérale sur les prestations complémentaires à l'assurance-vieillesse,
@@ -25,34 +24,32 @@ sur la proposition du Conseil d'Etat,
 ordonne:
 
 Section 1: Dispositions générales
-Article premier Champ d'application
+Article premier2 Champ d'application
 1
 La présente loi régit dans le canton l'application de la législation fédérale en
 matière de prestations complémentaires à l'AVS/AI.
 2
-Elle prévoit et fixe par la même occasion les conditions d'octroi de l'allocation
-complémentaire cantonale.
-Art. 2
+Abrogé.
+Art. 22
 But
-Le but des prestations complémentaires et des allocations complémentaires
-cantonales est d'assurer aux personnes âgées, aux survivants et aux invalides la
-couverture des besoins vitaux.
-Art. 3
+Le but des prestations complémentaires est d'assurer aux personnes âgées, aux
+survivants et aux invalides la couverture des besoins vitaux.
+Art. 32
 Organe cantonal d'exécution
 1
 L'application des dispositions fédérales sur les prestations complémentaires à
-l'AVS/AI et des dispositions sur les allocations complémentaires cantonales
-est confiée à la Caisse cantonale de compensation (ci-après Caisse).
+l'AVS/AI est confiée à la Caisse cantonale de compensation (ci-après Caisse).
 2
-La Caisse est rémunérée par le canton pour l’exécution de ces tâches.
+La Caisse est rémunérée par le canton pour l’exécution de ces tâches sous
+déduction des montants dus par la Confédération en vertu de l’article 24 LPC.
 3
 La Caisse informe de manière adéquate les ayants droits potentiels, en collaboration avec les organismes cantonaux et communaux ainsi qu’avec les organisations compétentes en la matière.
 
 Section 2: Prestations complémentaires (PC)
-Art. 4
+Art. 42
 Droit aux prestations
 1
-Les personnes qui ont leur domicile en Valais et qui remplissent les conditions de l'article 2 LPC ont droit aux prestations complémentaires dans les
+Les personnes qui ont leur domicile en Valais et qui remplissent les conditions des articles 4 à 8 LPC ont droit aux prestations complémentaires dans les
 limites de la présente loi.
 
 831.3
@@ -64,66 +61,69 @@ législation fédérale.
 3
 Les prestations complémentaires se composent d’une part de la prestation
 complémentaire annuelle, versée mensuellement, et d’autre part du remboursement des frais de maladie et d’invalidité.
-Art. 5
+Art. 52
 Dépenses reconnues
 1
 Pour les personnes vivant à domicile, les montants destinés à la couverture
-des besoins vitaux correspondent aux montants les plus élevés fixés par l'article 3b, alinéa 1, lettre a LPC.
+des besoins vitaux correspondent aux montants fixés par l'article 10 alinéa 1
+lettre a LPC.
 2
 Le montant des frais de loyer est pris en compte jusqu'à concurrence des
-montants maximums fixés par l'article 5, alinéa 1, lettre b LPC. Si
-l’appartement loué doit permettre la circulation d’une chaise roulante, le montant des frais de loyer est majoré conformément à l’article 5, alinéa 2 LPC.
+montants maximums fixés par l'article 10 alinéa 1 lettre b LPC.
 3
 Pour les personnes qui vivent en permanence ou pour une longue période
-dans un home ou dans un hôpital, le règlement PC fixe la taxe journalière à
-prendre en considération. Il en va de même du montant qui est laissé à disposition des pensionnaires pour leurs dépenses personnelles.
-Art. 6
+dans un home ou dans un hôpital, le canton fixe la taxe journalière à prendre en
+considération. Il en va de même du montant qui est laissé à disposition des
+pensionnaires pour leurs dépenses personnelles.
+Art. 62
 Revenus déterminants
 1
-Les revenus déterminants pris en compte sont énumérés à l'article 3c LPC.
+Les revenus déterminants pris en compte sont énumérés à l'article 11 LPC.
 2
-Le règlement PC détermine le montant de la franchise à prendre en compte
-pour l’immeuble servant d’habitation.
+Le montant de la franchise à prendre en compte pour l’immeuble servant
+d’habitation et la quote-part de la fortune prise en considération comme revenu
+des bénéficiaires sont fixés par la LPC.
 3
-Le règlement PC fixe également, dans les limites de l’article 5, alinéa 3 LPC, la
-quote-part de la fortune prise en considération comme revenu des bénéficiaires
-de rentes de vieillesse dans les homes et les hôpitaux.
+Le règlement PC fixe les règles d’évaluation de la fortune immobilière à prendre en considération comme revenu des bénéficiaires.
 
-Section 3: Allocation compl émentaire cantonale (ACC)
-Art. 7
-Droit à l'allocation
+Section 3: Remboursement des frais de maladie et d’invalidité par le
+canton
+Art. 72
+Principes
 1
-Pour autant qu'elles remplissent les conditions définies à l'article 4, les personnes domiciliées en Valais ont droit à une allocation complémentaire cantonale dans les limites de la présente loi.
+Les frais de maladie et d’invalidité encourus pendant l’année sont remboursés
+aux bénéficiaires d’une prestation complémentaire annuelle sur la base de la
+LPC.
 2
-L'allocation complémentaire cantonale est destinée à financer les frais d'aide et
-de soins et les moyens auxiliaires qui ne sont pas couverts par les ressources
-personnelles, l'allocation pour impotent et les prestations complémentaires à
-l'AVS et à l'AI.
+Le remboursement des frais de maladie et d’invalidité comprend les dépenses
+nécessaires basées sur la fourniture économique et adéquate des prestations
+après participation des autres assurances sociales et des tiers.
 3
-L'allocation complémentaire cantonale est également versée lorsque le maximum de la prestation complémentaire à l'AVS/AI est atteint.
+Les prestations allouées dans le cadre des assurances sociales obligatoires
+sont considérées comme économiques et adéquates.
 4
-Le montant annuel de l’allocation complémentaire cantonale par personne ne
-peut excéder le 35 pour cent du montant destiné à la couverture des besoins
-vitaux pour personne seule selon l’article 5, alinéa 1, de la présente loi.
+Les montants dûment établis des frais de maladie et d’invalidité remboursés
+par année ne peuvent dépasser les montants prévus à l’article 14 LPC.
+Art. 82
+Frais de dentistes ou autres frais
+Pour les dépenses non couvertes par les assurances sociales, le remboursement
+est prévu en cas de nécessité médicale et lorsque le traitement est simple, économique et adéquat. La Caisse peut demander l’avis d’un dentiste-conseil ou
+d’un organisme spécialisé.
 
 831.3
--3Art. 8
-Fixation des dépenses et des revenus
-Le règlement concernant l’allocation complémentaire cantonale fixe les dépenses reconnues ainsi que les revenus déterminants à prendre en compte.
-Art. 9
-Modalités d'application
-Les dispositions des articles 10 à 21 sont applicables par analogie à l'allocation
-complémentaire cantonale.
+-3Art. 92
+Encouragement de l’aide à domicile
+Les moyens auxiliaires favorisant le maintien à domicile peuvent être remboursés selon les normes fixées dans le règlement.
 
 Section 4: Exercice du droit aux prestations
-Art. 10
+Art. 102
 Demande
 1
 Le requérant doit déposer un formulaire ad hoc à l'agence AVS de son domicile. L’agence contrôle les demandes et les transmet à la Caisse.
 2
 La Caisse examine les demandes, les instruit, fixe et verse les prestations.
 3
-Le dépôt d'une demande de prestations complémentaires vaut comme demande en vue de bénéficier de l'allocation complémentaire cantonale.
+Abrogé
 Art. 11
 Obligation de renseigner
 1
@@ -145,7 +145,7 @@ Les décisions de la Caisse tendant à la restitution d'une prestation compléme
 de chose jugée si elles n'ont pas fait l'objet d'un recours dans le délai légal. Elles
 sont alors assimilées aux jugements exécutoires au sens de l'article 80, alinéa 2,
 de la loi fédérale sur la poursuite pour dettes et la faillite.
-Art. 13
+Art. 132
 Paiement
 1
 La prestation complémentaire est payée en règle générale à l'ayant droit, mensuellement et d'avance. Elle peut être versée conjointement avec la rente AVS
@@ -153,11 +153,9 @@ ou AI.
 2
 Elle est payée entièrement pour le mois au cours duquel le droit à la prestation s'éteint.
 3
-Les dispositions de l’article 76 RAVS relatives à la garantie de l’emploi des
+Les dispositions de l’article 20 LPGA relatives à la garantie de l’emploi des
 rentes conforme à leur but sont applicables par analogie.
-
-831.3
--4Art. 14
+Art. 14
 Insaisissabilité
 1
 Le droit aux prestations est incessible et ne peut être donné en gage. Il est
@@ -166,7 +164,10 @@ soustrait à toute exécution forcée.
 Les prestations complémentaires sont exonérées de tout impôt cantonal ou
 communal.
 
-Section 5 : Contrôles, dispositions pénales, recours
+831.3
+-4-
+
+Section 5: Contrôles, dispositions pénales, recours
 Art. 15
 Contrôles
 La Caisse procède périodiquement à des contrôles des conditions personnelles
@@ -176,17 +177,18 @@ Art. 16
 Obligation de garder le secret
 Les organes chargés de l'application de la présente loi sont tenus de garder le
 secret à l'égard des tiers sur leurs constatations et observations.
-Art. 17
+Art. 172
 Dispositions pénales
 1
-Les infractions à la présente loi sont réprimées conformément aux dispositions prévues par l'article 16 LPC.
+Les infractions à la présente loi sont réprimées conformément aux dispositions prévues par l'article 31 LPC.
 2
 La répression des infractions incombe aux juges d’instruction pénale conformément au Code de procédure pénale cantonale.
-Art. 18
-Recours au TCA
-Les décisions de la Caisse peuvent faire l'objet d'un recours dans le délai de 30
-jours dès leur notification, auprès du Tribunal cantonal des assurances. Lorsqu'il s'agit de l'allocation complémentaire cantonale, la décision du Tribunal est
-définitive.
+Art. 182
+Opposition et recours
+Conformément à l’article 52 LPGA, les décisions de la Caisse peuvent faire
+l'objet d'une opposition auprès de la Caisse dans le délai de 30 jours dès leur
+notification. Les décisions sur opposition peuvent faire l’objet d’un recours
+auprès du Tribunal cantonal des assurances dans le même délai.
 
 Section 6: Répartition des dépenses
 Art. 191
@@ -198,25 +200,26 @@ et les communes selon les dispositions de la loi sur l’harmonisation du financ
 Abrogé
 
 Section 7: Dispositions transitoires et finales
-Art. 20
+Art. 202
 Compétence du Conseil d'Etat
 1
-Le Conseil d’Etat édicte toutes dispositions réglementaires nécessaires à l'application des prestations complémentaires à l’AVS/AI (RPC) et des allocations
-complémentaires cantonales (RACC).
+Le Conseil d’Etat édicte toutes les dispositions réglementaires nécessaires à
+l'application des prestations complémentaires à l’AVS/AI (RPC) et un règlement sur le remboursement des frais de maladie et d’invalidité (RMPC).
 2
-Il peut modifier la limite fixée à l'article 7, alinéa 4, de la présente loi.
-
-831.3
--5Art. 21
+Abrogé
+Art. 212
 Dispositions finales
 1
 Le décret du 11 novembre 1965 relatif aux prestations complémentaires à
 l'assurance-vieillesse, survivants et invalidité ainsi que toutes les dispositions
 contraires sont abrogés.
 2
-Les présentes prescriptions ainsi que le règlement PC seront soumis au
-Conseil fédéral pour approbation.
-3
+Les présentes prescriptions ainsi que les règlements RPC et RMPC sont
+soumis au Conseil fédéral pour approbation.
+
+831.3
+-53
+
 La présente loi n'est pas soumise au vote du peuple et entre en vigueur le
 1er janvier 1999.
 Ainsi adopté en deuxièmes débats au Grand Conseil, à Sion, le 29 septembre
@@ -224,21 +227,24 @@ Ainsi adopté en deuxièmes débats au Grand Conseil, à Sion, le 29 septembre
 Le président du Grand Conseil: François Gay
 Les secrétaires: Grégoire Dayer, Hans-Peter Constantin
 Intitulé et modifications
-LA de la loi fédérale sur les prestations
-compl é mentaires à l'AVS/AI du 29 septe mbre 1998
-1
-modification du 8 avril 2004: art. 19
-a.: abrogé; n .: nouveau; n.t.: nouvelle teneur
 
 Publication
 
+LA de la loi fédérale sur les prestations
+compl é mentaires à l'AVS/AI du 29 septe m- RO/VS 1998, 179
+bre 1998
+1
+modification du 8 avril 2004: art. 19
+BO No 19/2004
+2
+modification du 13 septembre 2007: n.t.: art. 1 à
+10, 13, 17, 18, 20, 21 (valable jusqu’au
+BO No 52/2007
+31.12.2010)
+a.: abrogé; n .: nouveau; n.t.: nouvelle teneur
+
 Entrée en
 vigueur
-
-RO/VS 1998, 179
-
 1.1.1999
-
-BO No 19/2004
-
 1.1.2005
+1.1.2008
