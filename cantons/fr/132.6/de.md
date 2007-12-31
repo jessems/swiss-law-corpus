@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "132.6"
 title: "Gesetz über die Jugendstrafrechtspflege"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/23391/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/23392/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5322"
 format: "pdf"
 ---
@@ -55,13 +55,13 @@ Art. 3
 2 Der Präsident bestimmt für jeden Fall die Zusammensetzung der
 Kammer.
 II. KAPITEL
-Wählbarkeit, Ernennung, Amtsdauer, Eid
+Wählbarkeit und Amtsdauer
 Art. 4
 
 I. Wählbarkeit
 1. Allgemeine Bedingungen
-1 Der Artikel 11 des Gerichtsorganisationsgesetzes ist auf die Mitglieder
-und den Gerichtsschreiber der Kammer anwendbar.
+1 Die Wahl der Mitglieder der Kammer wird in einem Spezialgesetz
+geregelt.
 2 Es können nicht gleichzeitig Mitglieder der Kammer sein:
 a) Verwandte in direkter Linie und Adoptiveltern und -kinder;
 b) Ehegatten und die eingetragenen Partner;
@@ -96,27 +96,23 @@ Jugendstrafrechtspflege – G
 sein.
 
 Art. 6
+
 3. Gerichtsschreiber
-Der Gerichtsschreiber muss in der Regel Lizentiat der Rechte sein.
+
+1 Der Gerichtsschreiber muss in der Regel Lizentiat der Rechte sein.
+2 Er leistet den Eid vor dem Präsidenten.
+
 Art. 7
+…
 
 II. Ernennung, Amtsdauer
-
-1 Der Präsident, die Vizepräsidenten, die Beisitzer und die Ersatzbeisitzer
-
-werden vom Wahlkollegium einzeln auf fünf Jahre ernannt.
-
-2 ...
 
 Art. 7bis IIbis. Altersgrenze
 Artikel 20bis des Gerichtsorganisationsgesetzes findet Anwendung.
 Art. 8
+…
+
 III. Eid
-Der Präsident, die Vizepräsidenten, die Beisitzer und die Ersatzbeisitzer
-leisten ihren Eid vor dem Vorsteher der für die Beziehungen mit den
-Gerichtsbehörden zuständigen Direktion 1), und der Gerichtsschreiber vor
-dem Präsidenten.
-1) Heute: Vorsteher der Sicherheits- und Justizdirektion.
 
 III. KAPITEL
 Unvereinbarkeit und Ausstand
@@ -125,7 +121,8 @@ I. Unvereinbarkeit
 1 Das Amt eines Präsidenten, Vizepräsidenten, Beisitzers, Ersatzbeisitzers
 und Gerichtsschreibers ist unvereinbar mit demjenigen eines
 Kantonsrichters oder eines Mitarbeiters der Kantonsgerichtsschreiberei.
-2 Weitere Unvereinbarkeitsbestimmungen gibt es nicht.
+2 Weitere Unvereinbarkeitsbestimmungen gibt es nicht. Der Artikel 51a
+des Gerichtsorganisationsgesetzes bleibt vorbehalten.
 Art. 10
 
 II. Ausstand
@@ -136,16 +133,16 @@ daran unmittelbar interessiert sind:
 a) ein Verwandter bis zum vierten oder ein Verschwägerter bis zum
 dritten Grad. Darin inbegriffen sind die Verlobte oder der Verlobte, der
 Gatte oder die eingetragene Partnerin einer Schwägerin oder die Gattin
+oder der eingetragene Partner eines Schwagers, selbst nach Auflösung
+der Ehe oder der Partnerschaft;
+b) ein Adoptivelternteil, ein Adoptivkind oder eines dessen
+Nachkommen;
 3
 
 Jugendstrafrechtspflege – G
 
 132.6
 
-oder der eingetragene Partner eines Schwagers, selbst nach Auflösung
-der Ehe oder der Partnerschaft;
-b) ein Adoptivelternteil, ein Adoptivkind oder eines dessen
-Nachkommen;
 c) eine Person, deren Vormund, Beistand oder Beirat er ist, oder auch der
 Ehegatte oder der eingetragene Partner dieser Person;
 d) eine Erbengemeinschaft, Gemeinderschaft, einfache Gesellschaft oder
@@ -183,6 +180,7 @@ Art. 12
 I. Sitz
 
 1 Die Kammer hat ihren Sitz in Freiburg.
+2 Sie hält ihre Sitzungen an dem vom Präsidenten bezeichneten Orte ab.
 
 4
 
@@ -190,15 +188,13 @@ Jugendstrafrechtspflege – G
 
 132.6
 
-2 Sie hält ihre Sitzungen an dem vom Präsidenten bezeichneten Orte ab.
-
 Art. 13
 II. Vizepräsidenten
 Die Vizepräsidenten vertreten den Präsidenten. Sind die Beisitzer und
 Ersatzbeisitzer verhindert, können sie als Beisitzer walten.
 Art. 14
 III. Verhinderungsfälle
-Ist der Präsident verhindert, bezeichnet er den Vizepräsidenten oder
+1 Ist der Präsident verhindert, bezeichnet er den Vizepräsidenten oder
 nötigenfalls den Beisitzer, der ihn vertritt.
 2 Ist nachträglich auch der bezeichnete Vizepräsident verhindert,
 bezeichnet dieser einen Stellvertreter, nötigenfalls einen der Beisitzer.
@@ -206,8 +202,6 @@ bezeichnet dieser einen Stellvertreter, nötigenfalls einen der Beisitzer.
 Stellvertreter.
 4 Ist der Gerichtsschreiber verhindert, bezeichnet der Präsident oder sein
 Stellvertreter einen Gerichtsschreiber ad hoc und vereidigt ihn nötigenfalls.
-1
-
 Art. 15
 IV. Weibel
 Der Präsident kann für den Sitzungsdienst die Weibel der Bezirksgerichte
@@ -217,31 +211,19 @@ V. Verschiedene Bestimmungen
 Die Artikel 82, 84, 85, 90 und 91 Abs. 3 des Gerichtsorganisationsgesetzes
 sind anwendbar.
 V. KAPITEL
-Aufsicht, Disziplin, Verantwortlichkeit
+Aufsicht und Verantwortlichkeit
 Art. 17
-
-I. Bericht an das Kantonsgericht und Kontrolle der
-Gerichtsschreiberei
-1
-Der Präsident erstattet dem Kantonsgericht alljährlich einen
-Tätigkeitsbericht.
-2 Das Kantonsgericht inspiziert regelmässig die Gerichtsschreiberei.
-3 Die Finanzkontrolle der Gerichtsschreiberei führt die Finanzverwaltung.
+Die Bestimmungen des Gerichtsorganisationsgesetzes über die Tätigkeit
+der Gerichte und die Aufsicht über sie sind anwendbar. Die Aufsicht über
+die Richter wird in einem Spezialgesetz geregelt.
 Art. 18
-
-II. Verschiedene Bestimmungen
-
-1 Die Artikel 93, 95 Abs. 1 bis 4, 96, 97 Abs. 1 und 4, 98 bis 115 des
-
-Gerichtsorganisationsgesetzes sind anwendbar.
+…
 
 5
 
 Jugendstrafrechtspflege – G
 
 132.6
-
-2…
 
 VI. KAPITEL
 Beziehungen zu andern Behörden
@@ -278,20 +260,21 @@ festgesetzt.
 anwendbar.
 1
 
+VII. KAPITEL
+Zuständigkeit
+Art. 23
+I. Ermittlungsrichter
+1 Der Präsident amtiert als Ermittlungsrichter.
+
 6
 
 Jugendstrafrechtspflege – G
 
 132.6
 
-VII. KAPITEL
-Zuständigkeit
-Art. 23
-I. Ermittlungsrichter
-1 Der Präsident amtiert als Ermittlungsrichter.
 2 Ausnahmsweise kann er hiezu einen Vizepräsidenten oder einen Beisitzer
+
 bezeichnen.
-3
 Der Ermittlungsrichter übt die Befugnisse aus, die die
 Strafprozessordnung dem Untersuchungsrichter überträgt, sowie die
 übrigen Aufgaben, die ihm dieses Gesetz überträgt.
@@ -306,6 +289,8 @@ Artikel 25 aussprechen.
 5 Die Strafkammer des Kantonsgerichts kann in allen Fällen, in denen sie
 es für nötig hält, einen ausserordentlichen Ermittlungsrichter mit der
 Ermittlung in einer oder mehreren Strafsachen beauftragen.
+3
+
 Art. 24
 
 I. Kammer und Präsident
@@ -323,6 +308,10 @@ a) Aufsicht (Art. 12 JStG);
 b) Persönliche Betreuung (Art. 13 JStG);
 c) Ambulante Behandlung (Art. 14 JStG);
 d) Verweis (Art. 22 JStG);
+e) Verpflichtung zu einer persönlichen Arbeitsleistung bis zu 20 Tagen
+oder zur Teilnahme an einem Kurs (Art. 23 JStG);
+f) Busse bis zu 500 Franken (Art. 24 JStG);
+g) Freiheitsentzug bis zu dreissig Tagen (Art. 25 JStG).
 
 1
 
@@ -332,11 +321,9 @@ Jugendstrafrechtspflege – G
 
 132.6
 
-e) Verpflichtung zu einer persönlichen Arbeitsleistung bis zu 20 Tagen
-oder zur Teilnahme an einem Kurs (Art. 23 JStG);
-f) Busse bis zu 500 Franken (Art. 24 JStG);
-g) Freiheitsentzug bis zu dreissig Tagen (Art. 25 JStG).
-2 Er ist ausserdem befugt, gemäss dem Jugendstrafgesetz von einer
+2
+
+Er ist ausserdem befugt, gemäss dem Jugendstrafgesetz von einer
 Bestrafung abzusehen.
 2bis Ferner kann er den Eltern, dem Vormund oder der Person, der die
 Hausgewalt zusteht, eine Mahnung erteilen, die im Protokoll vermerkt
@@ -366,13 +353,6 @@ welche das Gesetz in ihre Zuständigkeit legt.
 5 Das Kantonsgericht besorgt ausserdem die Geschäfte, trifft die
 Massnahmen und fasst die Beschlüsse, die das Gesetz in seine
 Zuständigkeit legt.
-
-8
-
-Jugendstrafrechtspflege – G
-
-132.6
-
 ZWEITER TITEL
 Verfahren
 I. KAPITEL
@@ -381,6 +361,13 @@ Art. 28
 Grundsatz
 Unter Vorbehalt der abweichenden oder ergänzenden Bestimmungen
 dieses Gesetzes ist die Strafprozessordnung anwendbar.
+
+8
+
+Jugendstrafrechtspflege – G
+
+132.6
+
 Art. 29
 Ausschluss der Zivilklage
 Zivilbegehren sind bei Sachen, die Minderjährige betreffen, unzulässig.
@@ -414,12 +401,6 @@ Personen verwickelt ist, werden getrennt geführt.
 
 bleiben vorbehalten.
 
-9
-
-Jugendstrafrechtspflege – G
-
-132.6
-
 Art. 34
 Zustellungen
 Jede Zustellung an einen Minderjährigen muss auch an seine gesetzlichen
@@ -438,7 +419,14 @@ deren
 Kenntnis
 dem
 Ermittlungsrichter nötig scheint.
+
+9
+
+Jugendstrafrechtspflege – G
+
 Art. 36
+
+132.6
 
 Zwangsmassnahmen
 a) Zuständigkeit im Allgemeinen
@@ -468,15 +456,8 @@ zuständigen Sozialdienste oder der Arbeitgeber benachrichtigt.
 2 Die Untersuchungshaft muss in Räumen vollzogen werden, die von
 denen für die Erwachsenen getrennt sind; sie erfordert eine geeignete
 Betreuung.
-1
-
-10
-
-Jugendstrafrechtspflege – G
-
-132.6
-
 3…
+1
 
 Art. 38a d) Beobachtung in einer Institution
 Der Ermittlungsrichter kann im Sinne des Artikels 9 des
@@ -486,6 +467,13 @@ sechs Monate dauern.
 Art. 38b e) Vorsorgliche Unterbringung
 Erfordert der Untersuchungszweck die Untersuchungshaft nicht oder nicht
 mehr, so kann der Ermittlungsrichter den Minderjährigen in dessen
+
+10
+
+Jugendstrafrechtspflege – G
+
+132.6
+
 Interesse in die Obhut einer Familie oder einer von ihm bezeichneten
 Institution geben.
 II. KAPITEL
@@ -512,13 +500,6 @@ a) Im Allgemeinen
 den Artikeln 5 ff. des Jugendstrafgesetzes durch.
 2 Er kann die Polizei mit gewissen Aufgaben betrauen. Der Beschuldigte
 kann jedoch verlangen, dass der Ermittlungsrichter, ausser bei erwiesener
-
-11
-
-Jugendstrafrechtspflege – G
-
-132.6
-
 Verhinderung, die Einvernahme oder die Konfrontation mit
 Belastungszeugen selbst durchführt.
 3 Während der Untersuchung muss jede Gegenüberstellung von
@@ -533,12 +514,19 @@ Art. 42
 c) Mitwirkung von Behörden und Institutionen
 Der Ermittlungsrichter kann Gerichts- und Verwaltungsbehörden,
 insbesondere das Jugendamt (das Amt) und Schulbehörden, zur
+
+1
+
+11
+
+Jugendstrafrechtspflege – G
+
+132.6
+
 Mitwirkung beiziehen und von ihnen die den Minderjährigen oder seine
 Familie betreffenden Akten, Auskünfte oder Berichte verlangen.
 2 Er kann auch die Mitwirkung öffentlicher oder privater Institutionen
 beanspruchen.
-1
-
 Art. 43
 d) Rechtliches Gehör
 1 In der Regel werden die Eltern, der Vormund des Minderjährigen oder
@@ -563,15 +551,7 @@ erachtet, dem Minderjährigen, der Person, der die Hausgewalt über ihn
 zusteht, oder dem Amt mitgeteilt.
 2 Der Entscheid, den Beschuldigten an die Jugendstrafkammer zu
 überweisen, wird ebenfalls der Staatsanwaltschaft mitgeteilt.
-12
-
-Jugendstrafrechtspflege – G
-
-132.6
-
-3
-
-Die Vorladung vor den Einzelrichter gilt als Überweisung an eine
+3 Die Vorladung vor den Einzelrichter gilt als Überweisung an eine
 urteilende Behörde. Sie muss alle in Artikel 165 der Strafprozessordnung
 vorgesehenen Angaben enthalten.
 Art. 45
@@ -584,6 +564,12 @@ vorbehalten.
 2 Wer an der Verhandlung teilnimmt, ist zur Geheimhaltung verpflichtet;
 Zuwiderhandlungen werden mit einer Busse von bis zu 1000 Franken
 bestraft.
+12
+
+Jugendstrafrechtspflege – G
+
+132.6
+
 Art. 46
 b) Teilnahme der Staatsanwaltschaft
 Die Staatsanwaltschaft muss ihre Teilnahme an den Hauptverhandlungen
@@ -611,13 +597,6 @@ Strafbefehl
 Die Staatsanwaltschaft kann gegen Strafbefehle des Ermittlungsrichters
 nicht Einsprache erheben. Sie wird auch nicht über eine allfällige
 Einsprache des Verurteilten informiert.
-
-13
-
-Jugendstrafrechtspflege – G
-
-132.6
-
 Art. 50
 
 Verfahrenskosten
@@ -626,14 +605,27 @@ Die Verfahrenskosten umfassen neben den Kosten nach Artikel 228 der
 Strafprozessordnung die Kosten der amtlichen Verteidigung gemäss
 Artikel 40 des Jugendstrafgesetzes.
 Art. 51
+
 b) Kostenpflichtige
+
 1 Die Belastung durch die Kosten darf den Unterhalt und die Erziehung des
+
 Minderjährigen nicht in Frage stellen.
+
 2 Sind weder der Verurteilte noch seine Eltern in der Lage, die Kosten zu
+
 zahlen, so gehen sie zu Lasten des Staates. Die Bestimmungen des
 Gesetzes über die unentgeltliche Rechtspflege sind anwendbar .
+
 Art. 52–73
 …
+
+13
+
+Jugendstrafrechtspflege – G
+
+132.6
+
 III. KAPITEL
 Urteilsvollstreckung
 Art. 74
@@ -663,12 +655,6 @@ Veränderungen unterrichtet es sofort die Vollzugsbehörde.
 4…
 3
 
-14
-
-Jugendstrafrechtspflege – G
-
-132.6
-
 Art. 77
 IV. Änderung der Massnahmen
 1 Der Richter ordnet, von Amtes wegen oder auf Antrag, in Form eines
@@ -687,14 +673,19 @@ Jugendstrafgesetzes. Der Präsident erteilt ihm die nötigen Weisungen.
 2 Der Minderjährige sowie alle mit seiner Pflege betrauten Personen haben
 sich nach den vom Präsidenten und vom Amt erlassenen Weisungen zu
 richten.
+
+14
+
+Jugendstrafrechtspflege – G
+
+132.6
+
 Art. 79
 VI. Mitwirkung von Dritten
-Der Präsident und das Amt können in der Erfüllung ihrer Aufgaben
+1 Der Präsident und das Amt können in der Erfüllung ihrer Aufgaben
 Einzelpersonen und öffentliche oder private Institutionen um ihre
 Mitwirkung angehen.
 2 Sie geben ihnen die nötigen Weisungen.
-1
-
 Art. 80
 VII. Vollzugskosten
 Die Vollzugskosten (Unterbringung, Beobachtung, Freiheitsentzug,
@@ -710,21 +701,16 @@ Art. 80a VIII. Rechtsmittel
 Präsidenten der Kammer Einsprache erhoben werden.
 2
 Gegen Entscheide des Präsidenten der Kammer über die
-Urteilsvollstreckung ist die Beschwerde an das Verwaltungsgericht
-zulässig.
-
-15
-
-Jugendstrafrechtspflege – G
-
-132.6
-
+Urteilsvollstreckung ist die Beschwerde an das Kantonsgericht zulässig.
 DRITTER TITEL
 Schluss- und Übergangsbestimmungen
 Art. 81
+
 I. Abänderung
+
 1…
 2 Der Artikel 14 Abs. 2 des Ausführungsgesetzes vom 25. Februar 1960
+
 zum Bundesgesetz vom 19. Dezember 1958 über den Strassenverkehr ist
 abgeändert und erhält folgenden Wortlaut:
 …
@@ -736,6 +722,12 @@ Art. 82
 II. Aufhebungsbestimmungen
 Die diesem Gesetz widersprechenden oder gleichgearteten Bestimmungen
 sind aufgehoben, insbesondere das Gesetz vom 28. April 1950 über die
+15
+
+Jugendstrafrechtspflege – G
+
+132.6
+
 Jugendstrafrechtspflege, abgeändert durch das Gesetz vom 14. Mai 1969
 und durch das Gesetz vom 17. Juli 1951 über die Armenfürsorge.
 Art. 83
