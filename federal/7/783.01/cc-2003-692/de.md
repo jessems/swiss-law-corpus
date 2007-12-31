@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/692"
 title: "Postverordnung vom 26. November 2003 (VPG)"
 short: "VPG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/692/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-692-20070101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/692/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-692-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Postverordnung
 783.01
 
 (VPG)
-vom 26. November 2003 (Stand am 5. Dezember 2006)
+vom 26. November 2003 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 Absatz 3, 4 Absatz 2, 5 Absatz 1, 6 Absätze 1 und 5,
@@ -619,10 +619,9 @@ eine angemessene Sicherheit verlangen.
 9
 
 783.01
+Art. 35
 
 Post
-
-Art. 35
 
 Externes Kontrollsystem
 
@@ -645,47 +644,28 @@ Aufdruck «Helvetia» verwenden.
 
 kaufszuschlag.
 
-9. Abschnitt:
-Vorzugspreise für die Beförderung von Zeitungen und Zeitschriften
+9. Abschnitt:7 ...
 Art. 38
-Der Vorzugspreis nach Artikel 15 PG wird für die Beförderung von Zeitungen und
-Zeitschriften gewährt, die:
-
-6
-
-10
-
-a.
-
-vierteljährlich mindestens einmal erscheinen;
-
-b.
-
-mit den Beilagen nicht mehr als 1 kg wiegen;
-
-c.
-
-zur Beförderung an mindestens 1000 Abonnentinnen und Abonnenten aufgegeben werden;
-
-d.
-
-nicht überwiegend Geschäfts- und Reklamezwecken dienen;
-
-e.
-
-in jeder Ausgabe einen redaktionellen Anteil von wenigstens 15 Prozent aufweisen.
-
-Fassung gemäss Ziff. II 78 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
-(AS 2006 4705).
-
-783.01
-
-Verordnung
 
 10. Abschnitt:
 Bearbeitung und Weitergabe von Daten über Postadressen
 Art. 39
 Die Post kann die Postadressen von Kundinnen und Kunden Dritten für das Nachführen von deren Adressatensammlungen zur Verfügung stellen, sofern die betroffene Person eine Bearbeitung nicht ausdrücklich untersagt hat.
+
+6
+
+7
+
+10
+
+Fassung gemäss Ziff. II 78 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
+Aufgehoben durch Ziff. I der V vom 31. Okt. 2007, mit Wirkung seit 1. Jan. 2008
+(AS 2007 5648).
+
+783.01
+
+Verordnung
 
 11. Abschnitt: Regulierung
 Art. 40
@@ -751,11 +731,6 @@ Zugang der betroffenen Bevölkerungsgruppen zum Universaldienst;
 b.
 
 die Dichte des Poststellennetzes;
-11
-
-783.01
-
-Post
 
 c.
 
@@ -777,6 +752,11 @@ g.
 
 die Liste der Dienstleistungen und Produkte der reservierten Dienste, der
 nicht reservierten Dienste und der Wettbewerbsdienste;
+11
+
+783.01
+
+Post
 
 h.
 
@@ -831,12 +811,12 @@ Art. 45
 
 Aufhebung bisherigen Rechts
 
-Die Postverordnung vom 29. Oktober 19977 wird aufgehoben.
+Die Postverordnung vom 29. Oktober 19978 wird aufgehoben.
 Art. 46
 
 Änderung bisherigen Rechts
 
-Die Organisationsverordnung vom 6. Dezember 19998 für das Eidgenössische
+Die Organisationsverordnung vom 6. Dezember 19999 für das Eidgenössische
 Departement für Umwelt, Verkehr, Energie und Kommunikation wird wie folgt
 geändert:
 Art. 13a
@@ -854,8 +834,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-7
 8
+9
 
 [AS 1997 2461, 2000 1662]
 SR 172.217.1. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
