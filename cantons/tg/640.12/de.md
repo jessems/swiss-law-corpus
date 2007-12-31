@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "640.12"
 title: "Verordnung des Regierungsrates über die Steuerschätzung der Grundstücke"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/89783/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/89784/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18110"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ Zwischenschätzung auf Antrag
 
 2004.
 
-1/2005
+1/2008
 
 1
 
@@ -84,29 +84,33 @@ bisherigen Bewirtschaftungsart dauernd entfremdet worden sind;
 5. wenn bei land- und forstwirtschaftlichen Grundstücken in wesentlichem Ausmass eine Umstellung auf Intensivkulturen erfolgt oder
 diese erheblich vermehrt oder vermindert worden sind;
 6. wenn Bauten durch Brand oder Abbruch untergegangen sind;
-7. wenn die Gründe, die nach § 4 Ziffern 3 und 4 zu einer Zwischenschätzung Anlass gegeben haben, weggefallen sind.
-§ 6 1)
+7. 1) wenn die Gründe, die nach § 4 Ziffern 2 und 3 zu einer Zwischenschätzung Anlass gegeben haben, weggefallen sind.
+§ 6 2)
 Die Anstellung der Liegenschaftenschätzer erfolgt gemäss den personalrechtlichen Bestimmungen für das Staatspersonal.
-§ 7 1)
+§ 7 2)
 Die Steuerverwaltung erlässt die zur einheitlichen Durchführung der
 Schätzungen notwendigen Weisungen. Diese sind vom zuständigen
 Departement zu genehmigen.
 § 8
-2)Die Steuerschätzung wird in der Regel durch einen einzelnen Schätzer
+3)Die Steuerschätzung wird in der Regel durch einen einzelnen Schätzer
 vorgenommen.
 
-1) Fassung gemäss RRV vom 21. Oktober 2003, in Kraft gesetzt auf den 1. Januar
+1) Fassung gemäss RRV vom 11. Dezember 2007, in Kraft gesetzt auf den 1. Ja-
+
+nuar 2008.
+
+2) Fassung gemäss RRV vom 21. Oktober 2003, in Kraft gesetzt auf den 1. Januar
 
 2004.
 
-2) Fassung
+3) Fassung
 
 gemäss RRV vom 14. Dezember 2004, in Kraft gesetzt auf den
 1. Januar 2005.
 
 2
 
-1/2005
+1/2008
 
 Steuerschätzung der Grundstücke - RRV
 
@@ -159,7 +163,7 @@ Ertragswert
 
 2) 640.1
 
-1/2005
+1/2008
 
 3
 
@@ -223,7 +227,7 @@ vorzunehmen.
 
 4
 
-1/2005
+1/2008
 
 640.12
 
@@ -287,7 +291,7 @@ Land
 
 2004.
 
-1/2005
+1/2008
 
 5
 
@@ -340,7 +344,7 @@ wird mit der Rechtskraft der Mitteilung wirksam. Für die Vermögenssteuer gilt 
 
 6
 
-1/2005
+1/2008
 
 Steuerschätzung der Grundstücke - RRV
 
@@ -375,6 +379,6 @@ Inkrafttreten
 
 1) 640.11
 
-1/2005
+1/2008
 
 7
