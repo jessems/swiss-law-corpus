@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "411.3"
 title: "Gesetz über die Hilfs- und Sonderschulen"
 lang: "de"
-version: "2001-06-01"
-source: "https://www.lexfind.ch/tolv/94800/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/94802/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18784"
 format: "pdf"
 ---
@@ -15,6 +15,7 @@ format: "pdf"
 Gesetz
 über die Hilfs- und Sonderschulen
 vom 25. Juni 1986
+______________________________________________________________
 
 Der Grosse Rat des Kantons Wallis
 eingesehen das kantonale Gesetz vom 4. Juli 1962 über das öffentliche Unterrichtswesen;
@@ -39,7 +40,7 @@ die Erziehung und Ausbildung für Kinder und jugendliche, die Schwierigkeiten, E
 Art. 2
 Grundsatz
 Das vorliegende Gesetz bestimmt jenen Rahmen, der eine schulische und
-nachschulische Integration erlaubt.
+nachschulische Integr ation erlaubt.
 Die Massnahmen werden in enger Zusammenarbeit mit den Eltern, den Lehrern und den spezialisierten Instanzen beschlossen.
 Die vollständige oder teilweise Integration der Schüler in die Regelschule ist
 unter Berücksichtigung aller Schüler einer Klasse anzustreben.
@@ -103,7 +104,7 @@ Die spezialisierten Instanzen, die vom Departement beansprucht werden können, s
 Die spezialisierten Instanzen arbeiten nach ihrem eigenen Reglement.
 Art. 10
 Abklärungen und Massnahmen
-M it dem Einverständnis der Eltern und der Mitarbeit aller, die das Kind gut
+Mit dem Einverständnis der Eltern und der Mitarbeit aller, die das Kind gut
 kennen, erstellt die spezialisierte Instanz, soweit erforderlich, eine Gesamtbeurteilung, indem sie namentlich die pädagogischen, psychologischen, medizinischen und sozialen Aspekte berücksichtigt.
 Die vorgeschlagenen Massnahmen gründen auf den eingeholten Auskünften
 der erstellten Beurteilung und der Ansicht jener Personen, die das Kind betreuen oder behandeln.
@@ -209,32 +210,29 @@ sind.
 Die Berufswahlklassen richten sich an Schüler, die ihre obligatorische Schulzeit erfüllt haben und wünschen, ihre Ausbildung ausserhalb der Orientierungsschule weiterzuführen.
 Bei besonderen Umständen kann das Departement von diesen Bestimmungen
 abweichen.
-Art. 25
-Sonderlösung
-Der Staat kann die Organisation der Berufswahlklasse privaten Instituten anvertrauen.
 
 411.3
--6-
+-6Art. 25
+Sonderlösung
+Der Staat kann die Organisation der Berufswahlklasse privaten Instituten anvertrauen.
 
 4. Kapitel: Sonderschulen
 Art. 26
 Grundsatz
 Kinder und Jugendliche, die dem ordentlichen Unterricht nicht zu folgen vermögen, und jene, die kurz-, mittel- oder langfristig einer schulischen und erzieherischen Unterstützung bedürfen, werden auf Gesuch und/oder Einwilligung der Eltern in Sonderschulen plaziert.
-Art. 27
+Art. 272
 Massnahmen
 Die schulischen Sonderinstitute bemühen sich um:
-a) die in der Bundesgesetzgebung über die Invalidenversicherung einschliesslich der in Artikel 31 dieses Dekretes erwähnten schulischen Ausbildungsmassnahmen;
+a) die Massnahmen für besondere Schulung im Internat oder Externat;
 b) die Erziehung und den Sonderschulunterricht, den die jungen Verhaltensgestörten oder die unter anderen Störungen Leidenden benötigen.
-Art. 28
+Art. 282
 Organisation
-Die Organisation und der Betrieb der durch die Invalidenversicherung vorgesehenen Sonderschulen werden durch die Bestimmungen des ESV geregelt.
-Im Bedarfsfall werden diese durch den Staatsrat ergänzt und den Bedürfnissen
-angepasst.
-Für die anderen Sonderschulen lässt sich der Staatsrat durch die Bestimmungen des ESV leiten.
+Die Organisation und der Betrieb der Sonderschulen werden durch die einschlägigen Reglemente und die Richtlinien des Departements geregelt.
+Absatz 2: Aufgehoben
 
 5. Kapitel: Besondere Massnahmen
 Art. 291
-Begriff
+Begr iff
 Die besonderen Massnahmen, die dazu bestimmt sind, die Entwicklung, die
 schulische und nachschulische Integration des Kindes zu begünstigen und ihm
 zu helfen, seine Behinderung zu überwinden, enthalten namentlich:
@@ -257,58 +255,44 @@ Aufgehoben
 
 411.3
 -7Art. 32
-
 Pädagogischer Stützkurs während der obligatorischen Schulzeit
-
 In der Absicht ihre Entwicklung und ihre schulische Integration zu fördern
 oder ihre vorübergehenden Schwierigkeiten zu überwinden, kann den schulpflichtigen Schülern ausserhalb der ordentlichen Unterrichtszeit ein Stützkurs
 gewährt werden.
 Art. 33
-
 Stützkurse während der nachschulischen Ausbildung
-
 Für bestimmte Jugendliche und namentlich solche, die während der obligatorischen Schulzeit besonderer oder schulischer Massnahmen bedurften, kann
 soweit erforderlich während ihrer beruflichen Grundausbildung ein pädagogischer Stützkurs gewährt werden.
 Art. 34
-
 Unterricht zu Hause oder im Spital
-
 Das Departement kann den Unterricht zu Hause oder im Spital gestatten.
 Art. 35
-
 Durchführung und Kontrolle besonderer Massnahmen
-
 Die besonderen Massnahmen werden unter Berücksichtigung der Schwierigkeiten des Kindes und der regionalen Situation im Einverständnis mit den
 Eltern in kleinen Gruppen oder individuell durchgeführt.
 Die Kontrolle und Überwachung der Durchführung der Massnahmen obliegt
 im Sinne der in den Artikeln 1 bis 3 dieses Gesetzes vorgesehenen Bestimmungen mit der Unterstützung des pädagogischen Beraters für Hilfs- und
 Sonderschulen sowie des Schulinspektors der zuständigen Gemeindebehörden.
 Art. 36
-
 Psychotherapie und päd-therapeutische Massnahmen
-
 Die Schüler, die einer psychotherapeutischen oder pädagogischtherapeutischen Massnahme bedürfen, wie namentlich Logopädie, die Therapie für Legasthenie inbegriffen und Psychomotorik, können diese beanspruchen.
 Die Organisation und die Anwendung dieser Massnahmen obliegt in Zusammenarbeit mit den betroffenen Behörden den speziellen Instanzen, die dafür
 die Verantwortung tragen.
 Art. 37
-
 Neubeurteilung
-
 Die spezialiserte Instanz ist gehalten, das Kind oder den Jugendlichen in regelmässigen Abständen zu überprüfen, insbesondere aber vor dem Abbruch
 einer angeordneten Massnahme.
 
 6. Kapitel: Schlussbestimmungen
 Art. 38
-
 Reglement
-
 Ein Reglement des Staatsrates legt die Ausführungsbestimmungen fest betreffend:
-
-411.3
--8a) die Aufgaben und Kompetenzen des Departementes;
+a) die Aufgaben und Kompetenzen des Departementes;
 b) die Qualifikation des Lehrpersonals;
 c) das Pflichtenheft der pädagogischen Berater des Hilfs- und Sonderschulwesens;
-d) das Verfahren bezüglich der Wahl der schulischen und erzieherischen sowie der besonderen Massnahmen, die den Eltern vorgeschlagen werden;
+
+411.3
+-8d) das Verfahren bezüglich der Wahl der schulischen und erzieherischen sowie der besonderen Massnahmen, die den Eltern vorgeschlagen werden;
 e) die Schülerbestände und die Organisation des integrierten pädagogischen
 Stützunterrichtes;
 f) die Schülerbestände der gemischten Kleinklassen und deren Zusammensetzung;
@@ -322,6 +306,18 @@ Gegen die Verwaltungsverfügungen der Behörden kann Beschwerde erhoben
 werden. Das Beschwerdeverfahren wird durch das Gesetz vom 6. Oktober
 1976 über das Verwaltungsverfahren und die Verwaltungsrechtspflege und
 das Gesetz vom 4. Juli 1962 über das öffentliche Unterrichtswesen geregelt.
+Art. 39bis2 Übergangsbestimmungen
+Auf der Grundlage von Artikel 197 Ziffer 2 der Bundesverfassung (Übergangsbestimmungen zur NFA) übernimmt der Kanton ab Inkrafttreten des
+Bundesbeschlusses vom 3. Oktober 2003 über die NFA die bisherigen Leistungen der Invalidenversicherung an die Sonderschulung (einschliesslich der
+heilpädagogischen Früherziehung gemäss Art. 19 IVG), bis das kantonale
+Sonderschulkonzept nach Anhörung der betroffenen Berufskreise genehmigt
+sein wird, mindestens jedoch während drei Jahren.
+Diese Übergangsbestimmung ist anwendbar auf die konkreten Bestimmungen
+des Bundesgesetzes über die Invalidenversicherung vom 19. Juni 1959 in seiner am 31. Dezember 2007 in Kraft stehenden Fassung (Art. 19, 73 Abs. 1
+und 2 Bst. a IVG). Was die Modalitäten betrifft, ist der Anspruch auf das
+Grundangebot im Bereich der Spezialpädagogie in Bezug auf Quantität und
+Qualität der Leistungen analog zum Bundesrecht, das bis zur Einführung der
+vorliegenden Übergangsbestimmung galt, garantiert.
 Art. 40
 Inkrafttreten
 Das vorliegende Gesetz unterliegt, da auf dem Delegationsweg erlassen, nicht
@@ -330,18 +326,32 @@ So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 25. Juni
 1986.
 Die Präsidentin des Grossen Rates: Monique Paccolat
 Die Schriftführer: A. Burrin, P. Amherd
-Titel und Änderungen
-Publikation
+
+411.3
+-9Titel und Änderungen
 G über die Hilfs- und Sonderschulen vom
 25. Juni 1986
-GS/VS 1986, 81
 1
 V betreffend verschiedene Einrichtungen für die
 Jugend vom 9. Mai 2001: a.: Art. 31; n.W.: Art.
-GS/VS 1986, 128
 29
-a.: aufgehoben; n.: neu; n.W .: neuer Wortlaut
+2
+Änderung vom 13. September 2007: n.: Art.
+39bis, n.W.: Art. 27, 28 (gültig bis 31.12.2010)
+a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
+
+Publikation
 
 In Kraft
+
+GS/VS 1986, 81
+
 1.9.1986
+
+GS/VS 1986, 128
+
 1.6.2001
+
+Abl. Nr. 52/2007
+
+1.1.2008
