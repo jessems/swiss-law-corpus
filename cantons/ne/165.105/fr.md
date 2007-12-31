@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "165.105"
 title: "Arrêté concernant les émoluments relatifs à l'exercice de la profession d'avocate et d'avocat"
 lang: "fr"
-version: "2006-08-23"
-source: "https://www.lexfind.ch/tolv/53892/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/53893/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10133"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant les émoluments relatifs
 à l'exercice de la profession d'avocate et d'avocat
 
 Etat au
-23 août 2006
+1er janvier 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la profession d'avocat ou d'avocate (LAv), du 19 juin 20021);
@@ -51,23 +51,27 @@ b) admission à l'examen .......................................................
 
 500.–
 
-c) délivrance du brevet ...................................................................
-
-300.–
-
-d) admission à l'épreuve d'aptitude .................................................
-
-400.–
-
-e) admission à l'entretien de vérification des connaissances .........
-
-400.–
-
-f) inscription au rôle officiel du barreau ..........................................
+c) admission à l'examen oral ..........................................................
 
 200.–
 
-g) inscription au tableau public des avocats et des avocates
+d) délivrance du brevet ...................................................................
+
+300.–
+
+e) admission à l'épreuve d'aptitude .................................................
+
+400.–
+
+f) admission à l'entretien de vérification des connaissances .........
+
+400.–
+
+g) inscription au rôle officiel du barreau ..........................................
+
+200.–
+
+h) inscription au tableau public des avocats et des avocates
 des Etats membres de l'UE et de l'AELE ....................................
 
 200.–
@@ -89,14 +93,15 @@ Autres décisions
 Art. 4 Pour les autres décisions qu'elles prennent en application de la LAv et
 du RLAv, les autorités compétentes perçoivent un émolument de 100 à 300
 francs.
-
 FO 2003 No 40
 1)
 RSN 165.10
 2)
 RSN 165.101
 3)
-Teneur selon A du 23 août 2006 (FO 2006 N° 64)
+Teneur selon A du 23 août 2006 (FO 2006 N° 64) et A du 26 mai 2008 (FO 2008 N° 28) avec
+er
+effet rétroactif au 1 janvier 2008
 
 1
 
@@ -117,6 +122,8 @@ et publication
 
 Art. 7
 
+1
+
 Le présent arrêté entre en vigueur le 1er juin 2003.
 
 2
@@ -127,7 +134,5 @@ neuchâteloise.
 4)
 
 2
-
-1
 
 FO 1999 No 1
