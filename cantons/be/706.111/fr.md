@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "706.111"
 title: "Verordnung über die Leistungen des Kantons an Massnahmen und Entschädigungen im Interesse der Raumplanung"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/108594/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/108600/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20453"
 format: "pdf"
 ---
@@ -69,10 +69,53 @@ subvention en vertu des articles 7 et 8.
 2 La subvention est fonction du nombre de communes qui sont membres de la région et varie entre 5000
 
 et 20 000 francs.
-Art. 7 [Teneur du 22. 10. 2003]
+Art. 6a [Introduit le 24. 10. 2007]
+Conférences régionales
+1 Une subvention de base de 8000 à 12 000 francs et une subvention par habitant de 55 centimes à un
+
+franc sont accordées à chaque conférence régionale pour ses frais administratifs. Le Conseil-exécutif fixe
+chaque année le montant de la subvention par habitant.
+2 L’importance démographique dont dépend la subvention par habitant est déterminée en application de
+
+l’article 7 de la loi du 27 novembre 2000 sur la péréquation financière et la compensation des charges
+(LPFC) [RSB 631.1].
+3 Les frais de traduction effectifs de la conférence régionale bilingue de Biel/Bienne-Seeland-Jura bernois
+
+sont pris en charge en sus par le canton.
+4 En vue de l’accomplissement des tâches régionales conformément aux prescriptions de la législation sur
+
+la politique régionale, le canton accorde aux conférences régionales une subvention de base ainsi qu’une
+subvention variant en fonction des prestations; ces subventions sont versées en sus de celles qui sont
+prévues à l’alinéa 1, en particulier sur la base des critères suivants:
+a
+
+nombre de communes que compte la région,
+
+b
+
+nombre et importance des projets figurant dans le programme cantonal de mise en œuvre,
+
+c
+
+travaux effectués au cours de l’exercice, et
+
+d
+
+prestations propres de la région.
+
+5 Les subventions au sens de l’alinéa 4 se montent à 75 pour cent au plus des frais afférents à
+
+l’accomplissement des tâches régionales et sont versées par le service compétent de la Direction de
+l’économie publique.
+Art. 7 [Teneur du 24. 10. 2007]
 Plans
-Les plans des régions peuvent bénéficier d'une subvention de 50 pour cent des frais au plus. Le montant
-de la subvention est déterminé en fonction de l'intérêt qu'ils présentent pour le canton.
+1 Les plans des régions peuvent bénéficier d’une subvention de 75 pour cent des frais au plus. Le
+
+montant de la subvention est déterminé en fonction de l’intérêt qu’ils présentent pour le canton.
+2 Les conceptions régionales des transports et de l’urbanisation (CRTU) au sens de l’article 98a LC [RSB
+
+721.0] bénéficient d’une subvention de 75 pour cent des frais.
+
 III. Subventions accordées à des projets (études de base, plans et mesures) au sens de l'article
 139, 1er alinéa, lettre b LC [RSB 721.0]
 Art. 8
@@ -170,6 +213,7 @@ Surveillance
 2 Toute modification importante des bases ou du programme de travail, ou des autres éléments sur
 
 lesquels repose la décision de subvention, de même que l'octroi de mandats à d'autres spécialistes que
+
 prévu requièrent l'accord de l'Office des affaires communales et de l'organisation du territoire.
 3 La surveillance des chemins de randonnée et des itinéraires cyclables incombe au service compétent de
 
@@ -233,8 +277,6 @@ le chancelier: Nuspliger
 Appendice
 10.6.1998 O
 ROB 98–42; en vigueur dès le 1. 9. 1998 et 1. 1. 1999
-10.6.1998 O
-ROB 98–42; en vigueur dès le 1. 9. 1998 et 1. 1. 1999
 Modifications
 29.8.2001 O
 ROB 01–63; en vigueur dès le 1. 10. 2001
@@ -250,3 +292,6 @@ b
 
 au 1er janvier 2006:
 article 15
+
+24.10.2007 O
+ROB 07–119 (art. 12); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2008
