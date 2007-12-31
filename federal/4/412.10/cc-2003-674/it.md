@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Legge federale del 13 dicembre 2002 sulla formazione professionale (Legge sulla formazione professionale, LFPr)"
 short: "LFPr"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20070101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla formazione professionale
 412.10
 
 (Legge sulla formazione professionale, LFPr)
-del 13 dicembre 2002 (Stato 13 giugno 2006)
+del 13 dicembre 2002 (Stato 1° gennaio 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 63 della Costituzione federale1;
@@ -1099,13 +1099,11 @@ Art. 53
 
 Contributi forfettari ai Cantoni
 
-1 I contributi forfettari versati ai Cantoni sono calcolati principalmente in base al
+1 I contributi forfettari versati ai Cantoni sono calcolati principalmente in base al nu-
 
-numero di persone che seguono una formazione professionale di base. Tengono
-inoltre adeguatamente conto dell’ampiezza e del genere della formazione di base
-nonché dell’offerta di formazione professionale superiore. Sono graduati in funzione
-della capacità finanziaria dei Cantoni. Il Consiglio federale può considerare altri
-criteri.
+mero di persone che seguono una formazione professionale di base. Tengono inoltre
+adeguatamente conto dell’ampiezza e del genere della formazione di base, nonché
+dell’offerta di formazione professionale superiore. Il Consiglio federale può considerare altri criteri.15
 2 I contributi forfettari sono versati per i compiti seguenti:
 
 a.
@@ -1146,18 +1144,22 @@ Contributi per prestazioni particolari di interesse pubblico
 
 a.
 
+15
+
 i provvedimenti volti all’attuazione di una parità effettiva tra uomo e donna
 e i provvedimenti di promozione della formazione e della formazione professionale continua dei disabili (art. 3 lett. c);
-
-b.
-
-l’informazione e la documentazione (art. 5 lett. a);
+Nuovo testo giusta il n. II 4 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore
+dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
 
 17
 
 412.10
 
 Istruzione speciale
+
+b.
+
+l’informazione e la documentazione (art. 5 lett. a);
 
 c.
 
@@ -1287,11 +1289,12 @@ ramo nella formazione continua specifica al settore professionale.
 3 Su richiesta dell’organizzazione competente, il Consiglio federale può dichiarare
 
 obbligatoria la partecipazione a un fondo a favore della formazione professionale per
-le tutte le aziende del ramo e obbligare queste ultime a versare contributi di formazione. Le disposizioni della legge federale del 28 settembre 195615 concernente il
+le tutte le aziende del ramo e obbligare queste ultime a versare contributi di formazione. Le disposizioni della legge federale del 28 settembre 195616 concernente il
 conferimento del carattere obbligatorio generale al contratto collettivo di lavoro si
 applicano per analogia.
+4 Il Consiglio federale può procedere in questo senso a condizione che:
 
-15
+16
 
 RS 221.215.311
 
@@ -1300,8 +1303,6 @@ RS 221.215.311
 412.10
 
 Istruzione speciale
-
-4 Il Consiglio federale può procedere in questo senso a condizione che:
 
 a.
 
@@ -1346,19 +1347,19 @@ a.
 
 l’autorità cantonale designata dal Cantone, per le decisioni di autorità cantonali e di operatori con mandato cantonale;
 
-b.16 l’Ufficio federale, per altre decisioni di organizzazioni estranee all’amministrazione federale;
-c. e d. ...17
+b.17 l’Ufficio federale, per altre decisioni di organizzazioni estranee all’amministrazione federale;
+c. e d. ...18
 2 Per il rimanente, la procedura è retta dalle disposizioni generali sulla procedura
 
 amministrativa federale.
 
-16
 17
+18
 
 20
 
-Nuovo testo giusta il n. 35 dell’all. alla L del 17 giu. 2005 sul Tribunale
-amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta il n. 35 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
 Abrogate dal n. 35 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
 con effetto dal 1° gen. 2007 (RS 173.32).
 
@@ -1399,7 +1400,7 @@ b.
 utilizza un titolo atto a suscitare l’impressione che egli abbia superato
 l’esame corrispondente o seguito con successo una procedura di qualificazione equivalente.
 
-2 Sono fatte salve le disposizioni penali della legge federale del 19 dicembre 198618
+2 Sono fatte salve le disposizioni penali della legge federale del 19 dicembre 198619
 
 contro la concorrenza sleale.
 Art. 64
@@ -1432,27 +1433,28 @@ le ordinanze in materia di formazione.
 4 La Confederazione esercita l’alta vigilanza sull’esecuzione della presente legge da
 
 parte dei Cantoni.
-Art. 66
 
-Cantoni
-
-Per quanto non sia assegnata alla Confederazione, l’esecuzione spetta ai Cantoni.
-18
+19
 
 RS 241
 
 21
 
 412.10
-Art. 67
+Art. 66
 
 Istruzione speciale
+
+Cantoni
+
+Per quanto non sia assegnata alla Confederazione, l’esecuzione spetta ai Cantoni.
+Art. 67
 
 Delega di compiti a terzi
 
 La Confederazione e i Cantoni possono affidare a organizzazioni del mondo del
 lavoro compiti d’esecuzione. Queste organizzazioni possono riscuotere emolumenti
-per le loro decisioni e per i servizi da loro prestati.19
+per le loro decisioni e per i servizi da loro prestati.20
 Art. 68
 
 Riconoscimento di diplomi e certificati esteri; cooperazione
@@ -1484,6 +1486,10 @@ Compiti della Commissione federale della formazione professionale
 
 1 La Commissione federale della formazione professionale svolge i seguenti compiti:
 
+20
+
+22
+
 a.
 
 fornisce consulenza alle autorità federali su questioni generali in materia di
@@ -1499,22 +1505,17 @@ formazione professionale secondo l’articolo 56 nonché la ricerca, gli studi, 
 progetti pilota e la prestazione di servizi nel settore della formazione professionale e della formazione professionale continua secondo l’articolo 48
 capoverso 2 lettera b.
 
-2 La Commissione può, di propria iniziativa, presentare proposte e sottopone alle
-
-autorità che concedono i sussidi raccomandazioni relative ai progetti da valutare.
-
-19
-
-22
-
 Per. introdotto dal n. II della LF del 17 dic. 2004, in vigore dal 5 ott. 2005
 (RU 2005 4635 4643; FF 2004 113).
 
 Formazione professionale
 
-Art. 71
-
 412.10
+
+2 La Commissione può, di propria iniziativa, presentare proposte e sottopone alle
+
+autorità che concedono i sussidi raccomandazioni relative ai progetti da valutare.
+Art. 71
 
 Commissione federale di maturità professionale
 
@@ -1550,9 +1551,9 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 200420
+Data dell’entrata in vigore: 1° gennaio 200421
 
-20
+21
 
 DCF del 19 nov. 2003 (RU 2003 4579).
 
@@ -1570,29 +1571,22 @@ I
 Le seguenti leggi sono abrogate:
 1.
 
-legge federale del 19 aprile 197821 sulla formazione professionale;
+legge federale del 19 aprile 197822 sulla formazione professionale;
 
 2.
 
-legge federale del 19 giugno 199222 sugli aiuti finanziari alle scuole superiori di lavoro sociale.
+legge federale del 19 giugno 199223 sugli aiuti finanziari alle scuole superiori di lavoro sociale.
 
 II
 Gli atti legislativi seguenti sono modificati come segue:
 
-1. Legge federale del 16 dicembre 194323 sull’organizzazione giudiziaria
+1. Legge federale del 16 dicembre 194324 sull’organizzazione giudiziaria
 Art. 99 cpv. 1 lett. f
 ...
 
-2. Legge federale del 26 marzo 193124 concernente la dimora e il
-domicilio degli stranieri
-Art. 17 cpv. 2bis
-...
-
-21
-
 22
-23
 
+23
 24
 
 24
@@ -1612,13 +1606,17 @@ all. n. 1 3071 n. I 2, 2000 273 all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2
 n. I 4 894 art. 40 n. 3 1029 art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767
 n. II 3988 all. n. 1, 2003 2133 all. n. 7 3543 all. n. II 4 lett. a, 2004 1985 all. n. II 1 4719
 all. n. II 1, 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1].
-RS 142.20. La modifica qui appresso è stata inserita nella LF menzionata.
 
 Formazione professionale
 
 412.10
 
-3. Codice delle obbligazioni25
+2. Legge federale del 26 marzo 193125 concernente la dimora e il
+domicilio degli stranieri
+Art. 17 cpv. 2bis
+...
+
+3. Codice delle obbligazioni26
 Art. 344
 ...
 Art. 344a
@@ -1632,31 +1630,33 @@ Art. 346
 Art. 346a
 ...
 
-4. Decreto federale del 13 giugno 1951 26 concernente la Croce Rossa
+4. Decreto federale del 13 giugno 1951 27 concernente la Croce Rossa
 svizzera
 Art. 2 cpv. 1
 ...
-Art. 3 cpv. 2 e 3
-...
-
-5. Legge federale del 29 aprile 1998 27 sull’agricoltura
-Ingresso
-...
 
 25
+
 26
 27
 
-RS 220. Le modifiche qui appresso sono state inserite nel Codice menzionato.
-RS 513.51. Le modifiche qui appresso sono state inserite nel DF menzionato.
-RS 910.1. Le modifiche appresso sono state inserite nella LF menzionata.
+[CS 1 117; RU 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 cpv. 2, 1991 362 n. II 11
+1034 n. III, 1995 146, 1999 1111 2253 2262 all. n. 1, 2000 1891 n. IV 2, 2002 685 n. I 1
+701 n. I 1 3988 all. n. 3, 2004 1633 n. I 1 4655 n. I 1, 2005 5685 all. n. 2, 2006 979 art. 2
+n. 1 1931 art. 18 n. 1 2197 all. n. 3 3459 all. n. 1 4745 all. n. 1, 2007 359 all. n. 1. RU
+2007 5437 all. n. I]
+RS 220. Le modifiche qui appresso sono inserite nel Codice menzionato.
+RS 513.51. Le modifiche qui appresso sono inserite nel DF menzionato.
 
 25
 
 412.10
+Art. 3 cpv. 2 e 3
+...
 
-Istruzione speciale
-
+5. Legge federale del 29 aprile 1998 28 sull’agricoltura
+Ingresso
+...
 Titolo prima dell’art. 113
 
 ...
@@ -1678,24 +1678,29 @@ Art. 138
 Art. 139
 ...
 
-6. Legge federale del 4 ottobre 199128 sulle foreste
-Ingresso
-...
-Art. 29 cpv. 4
-...
-
 28
 
 26
 
-RS 921.0. Le modifiche qui appresso sono state inserite nella LF menzionata.
+RS 910.1. Le modifiche appresso sono inserite nella LF menzionata.
+
+Istruzione speciale
 
 Formazione professionale
 
 412.10
 
+6. Legge federale del 4 ottobre 199129 sulle foreste
+Ingresso
+...
+Art. 29 cpv. 4
+...
 Art. 39 cpv. 1 e 2
 ...
+
+29
+
+RS 921.0. Le modifiche qui appresso sono inserite nella LF menzionata.
 
 27
 
