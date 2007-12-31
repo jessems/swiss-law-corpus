@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "750.1"
 title: "Gesetz über die öffentlichen Sachen"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/23437/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/23439/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5327"
 format: "pdf"
 ---
@@ -129,13 +129,18 @@ Les immeubles du domaine public sont immatriculés au registre foncier
 conformément à la législation sur le registre foncier.
 Art. 11
 II. Cadastre routier
-1 Les routes cantonales et communales sont portées dans un cadastre
+Les routes cantonales et communales sont portées dans un cadastre
 routier.
 2 Le Conseil d’Etat édicte les prescriptions relatives à la tenue de ce
 cadastre.
+1
+
 Art. 12
+
 III. Rives des lacs et des rivières
+
 1 Les rives ou grèves des lacs et des rivières font partie du domaine public
+
 cantonal.
 
 3
@@ -168,8 +173,11 @@ A l’exception des choses destinées par nature ou par le fait à l’usage
 commun et des choses sans maître, une chose n’appartient au domaine
 public qu’ensuite d’une décision administrative.
 Art. 15
+
 2. Droit de disposition
+
 1 La corporation publique doit pouvoir disposer, comme propriétaire ou
+
 titulaire d’une servitude, de la chose qu’elle entend affecter à l’usage
 commun.
 2 Sont réservées les dispositions de la loi sur les routes relatives à
@@ -206,9 +214,11 @@ un minimum d’usage commun.
 2 En règle générale, il est l’objet d’une autorisation.
 Art. 20
 3. Usage privatif
-1 L’usage privatif d’une chose du domaine public consiste en son
+L’usage privatif d’une chose du domaine public consiste en son
 utilisation exclusive et durable.
 2 Il est soumis à concession.
+1
+
 Art. 21
 
 II. Compétence et procédure
@@ -272,10 +282,14 @@ Art. 25
 bb) Utilisation en commun
 L’autorité peut prescrire l’utilisation en commun du domaine public.
 Art. 26
+
 cc) En cas d’opposition
+
 1 L’autorité statue, en même temps, sur les oppositions et sur la demande.
 2 Elle peut suspendre la procédure jusqu’à droit connu sur les contestations
+
 de droit privé.
+
 6
 
 Domaine public – L
@@ -301,21 +315,30 @@ fixées par la décision.
 2 Le bénéficiaire est tenu de les maintenir en bon état.
 Art. 29
 b) Mesures de protection d’intérêt général
-1 Le bénéficiaire doit exercer son droit en tenant compte de l’intérêt
+Le bénéficiaire doit exercer son droit en tenant compte de l’intérêt
 général.
 2 Il peut être notamment astreint à établir et à entretenir les ouvrages et
 installations nécessaires à la protection de l’hygiène publique, de la faune
 et de la flore.
+1
+
 Art. 30
+
 c) A l’extinction du droit
-1 L’acte d’octroi fixe le sort, à l’expiration de la concession, des biensfonds, ouvrages et installations appartenant au concessionnaire et ayant
+
+1 L’acte d’octroi fixe le sort, à l’expiration de la concession, des biens-
+
+fonds, ouvrages et installations appartenant au concessionnaire et ayant
 servi à l’exploitation.
 2 A ce défaut, ils sont acquis par la communauté publique moyennant
 pleine indemnité.
 Art. 31
+
 d) Redevances et taxes
+
 1 L’acte de concession arrête la redevance due par le concessionnaire.
 2 Le bénéficiaire d’une autorisation paie une taxe d’utilisation fixée par le
+
 tarif. Cette taxe peut être périodique.
 
 7
@@ -335,8 +358,11 @@ III. Responsabilité
 l’autre et à l’égard de tiers est réglée par le droit fédéral.
 2 Le bénéficiaire peut être astreint, en tout temps, à fournir des garanties.
 Art. 34
+
 IV. Transfert
+
 1 L’accord de l’autorité compétente est nécessaire pour le transfert de la
+
 concession ; il ne peut être refusé si le concessionnaire satisfait à toutes les
 exigences de la concession et si le transfert n’est pas contraire à l’intérêt
 public.
@@ -349,12 +375,13 @@ V. Durée et renouvellement
 1 La concession ne peut être octroyée pour une durée excédant quatrevingts ans.
 2 La durée de l’autorisation est indéterminée ; elle peut être fixée au
 moment de sa délivrance.
-
 Art. 36
 2. Renouvellement
-1 Le renouvellement d’une concession est assimilé à l’octroi d’une
+Le renouvellement d’une concession est assimilé à l’octroi d’une
 nouvelle concession.
 2 L’autorisation peut être renouvelée à son expiration.
+1
+
 Art. 37
 
 VI. Retrait et expropriation
@@ -398,7 +425,6 @@ s’en servir au passage pour l’irrigation mais à charge d’en restituer la 
 non utilisée à son cours naturel, à la sortie du fonds.
 2 Il ne le peut, si elle est utilisable comme force hydraulique, que
 moyennant concession.
-
 Art. 43
 
 b) Etendue du droit
@@ -483,27 +509,36 @@ a) En général
 peuvent être entrepris sans l’autorisation préalable de la Direction.
 2 Tous les résultats de ces travaux doivent être communiqués à la
 Direction.
-
 Art. 53
+
 b) Accès sur fonds d’autrui
+
 1 L’accord des intéressés (propriétaire, usufruitier, fermier, locataire) doit
+
 être obtenu avant le début des travaux.
+
 2 A ce défaut, la Direction statue après avoir entendu les parties ; elle peut
+
 astreindre le requérant à fournir des sûretés.
-3 Les travaux terminés, les lieux doivent être rétablis dans leur état
+Les travaux terminés, les lieux doivent être rétablis dans leur état
 premier. Le requérant est tenu de réparer le dommage ; à défaut d’entente,
 l’indemnité est fixée par le juge de l’expropriation.
+
+3
+
 Art. 54
 3. Contrôle
 La Direction peut procéder en tout temps à des inspections et à des
 contrôles.
 Art. 55
 IV. Utilisation de la force hydraulique
-1 Le droit d’utiliser l’eau pour la production d’énergie est soumis à
+Le droit d’utiliser l’eau pour la production d’énergie est soumis à
 concession.
 2 Les Entreprises électriques fribourgeoises disposent, contre paiement
 d’une redevance, d’une concession réglée par convention pour l’utilisation
 des forces hydrauliques du canton pour la production d’énergie.
+1
+
 Art. 56
 ...
 11
@@ -527,12 +562,15 @@ recours conformément au code de procédure et de juridiction
 administrative.
 2…
 Art. 59
+
 2. Contestations
+
 1 Les contestations portant sur l’appartenance d’un bien au domaine public
+
 ou sur l’existence de droits privés sur le domaine public sont de la
 compétence des tribunaux civils ordinaires.
 2 Les contestations entre autorité concédante et concessionnaire sont
-portées devant le Tribunal administratif.
+portées devant le Tribunal cantonal.
 Art. 60
 
 II. Dispositions pénales
@@ -543,10 +581,12 @@ dispositions d’exécution sera puni d’une amende de 50 à 10 000 francs.
 3…
 4 Toutes autres dispositions tant fédérales que cantonales demeurent
 réservées.
-
 Art. 61
+
 2. Procédure
+
 1 La poursuite et le jugement des infractions ont lieu conformément au
+
 code de procédure pénale.
 2 L’obligation de réparer le dommage causé par l’infraction subsiste,
 nonobstant la condamnation.
