@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.1.1"
 title: "Gesetz über die Handänderungs- und Grundpfandrechtssteuern"
 lang: "de"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/25891/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/25896/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5697"
 format: "pdf"
 ---
@@ -403,8 +403,11 @@ Art. 22
 3 Die Gemeinden teilen dem Grundbuchamt ihres Bezirks den Satz ihrer
 Zusatzabgabe und jede Änderung dieses Satzes mit.
 Art. 23
+
 II. Grundpfandrechte
+
 1 Die Grundpfandrechtssteuern werden zum Satz von 0,75 % erhoben.
+
 8
 
 Handänderungs- und Grundpfandrechtssteuern – G
@@ -427,11 +430,19 @@ I. Behörden
 1 Die Vollzugsbehörden sind:
 
 a) der Staatsrat;
-b) die für die Handänderungssteuer zuständige Direktion 1) (die
+b) die für die Handänderungssteuer zuständige
 Direktion);
 c) die Grundbuchämter;
-d) die Finanzdienste.
-2 Die Kantonale Steuerverwaltung teilt auf Ersuchen die für die
+d) der mit dem Inkasso beauftragte Dienst 1).
+
+Direktion 1)
+
+(die
+
+1) Heute: kantonaler Finanzdienst.
+2
+
+Die Kantonale Steuerverwaltung teilt auf Ersuchen die für die
 Anwendung dieses Gesetzes erforderlichen Elemente mit. Diese Daten
 können durch ein elektronisches Abrufverfahren zugänglich gemacht
 werden.
@@ -450,25 +461,23 @@ erteilt die nötigen Weisungen an die mit dem Vollzug dieses Gesetzes
 beauftragten Verwaltungsorgane und kann Kontrollen durchführen.
 2 Sie entscheidet:
 a) über die Einsprachen in den von diesem Gesetz vorgesehenen Fällen;
-b) über die Befreiung von der Steuerpflicht in den Fällen nach Artikel 9
-Bst. a–e; in diesen Fällen kann vorgängig zur Grundstücksübertragung
-ein Steuerbefreiungsgesuch eingereicht werden;
+
 9
 
 Handänderungs- und Grundpfandrechtssteuern – G
 
 635.1.1
 
+b) über die Befreiung von der Steuerpflicht in den Fällen nach Artikel 9
+Bst. a–e; in diesen Fällen kann vorgängig zur Grundstücksübertragung
+ein Steuerbefreiungsgesuch eingereicht werden;
 c) über den Erlass der Steuern.
 3 Sie verfügt die in diesem Gesetz für Übertretungen vorgesehenen Bussen
 und zeigt dem ordentlichen Strafrichter die Vergehen nach Artikel 58 Abs.
 1 an.
 Art. 27
-
 3. Grundbuchämter
-
 1 Die Grundbuchämter sind Veranlagungs- und Nachsteuerbehörde für die
-
 Steuern und die Zusatzabgaben, welche die in ihrem Grundbuchkreis
 gelegenen Grundstücke betreffen.
 2 Betrifft ein Geschäft Grundstücke, die in zwei oder mehreren Bezirken
@@ -479,14 +488,16 @@ Fläche zugeordnet ist, die Gesamtveranlagung durch.
 von der Steuerpflicht, soweit diese nicht in die Kompetenz der Direktion
 fällt. Sie entscheiden auch über die Rückerstattungsgesuche.
 Art. 28
-4. Finanzdienste
-1 Die Finanzdienste ziehen die Steuern, die Zusatzabgaben, die
-Verzugszinsen und die Bussen ein und führen darüber Buch.
-2 Sie erheben für den Staat eine Inkassoprovision, die auf dem Betrag der
+4. Mit dem Inkasso beauftragter Dienst
+1 Der mit dem Inkasso beauftragte Dienst zieht die Steuern, die
+Zusatzabgaben, die Verzugszinsen und die Bussen ein und führt darüber
+Buch.
+2 Er erhebt für den Staat eine Inkassoprovision, die auf dem Betrag der
 geschuldeten Zusatzabgabe zu einem vom Staatsrat festgesetzten Satz
 berechnet wird.
-3 Sie sind für die Gewährung einer Stundung oder die Bewilligung von
-Ratenzahlungen zuständig.
+3 Er ist für die Gewährung einer Stundung oder die Bewilligung von
+Ratenzahlungen sowie die Grundbuchanmeldung des gesetzlichen
+Grundpfands zuständig.
 5. KAPITEL
 Veranlagung
 Art. 29
@@ -495,17 +506,18 @@ I. Grundlagen
 1. Bei Grundbucheintrag
 1 Die Veranlagung erfolgt gestützt auf die der Grundbuchanmeldung
 beigelegten Belege.
-2 Bei Grundstücksübertragungen müssen diese Belege schriftliche und mit
-der Unterschrift der Vertragsparteien oder ihrer Vertreter versehene
-Angaben über den Betrag sämtlicher vereinbarter Leistungen enthalten.
-3 Die Parteien und ihre Vertreter, die Urkundsperson und die betreffende
-Gemeinde müssen die von ihnen angeforderten zusätzlichen Angaben
 10
 
 Handänderungs- und Grundpfandrechtssteuern – G
 
 635.1.1
 
+2 Bei Grundstücksübertragungen müssen diese Belege schriftliche und mit
+
+der Unterschrift der Vertragsparteien oder ihrer Vertreter versehene
+Angaben über den Betrag sämtlicher vereinbarter Leistungen enthalten.
+3 Die Parteien und ihre Vertreter, die Urkundsperson und die betreffende
+Gemeinde müssen die von ihnen angeforderten zusätzlichen Angaben
 nachreichen. Im Übrigen gelten die Artikel 142, 149, 159, 160 und 162 des
 Gesetzes vom 6. Juni 2000 über die direkten Kantonssteuern.
 4 Wird der Betrag der vereinbarten Leistungen nicht angegeben oder
@@ -542,9 +554,6 @@ und der Zusatzabgabe aufgeführt sind. Weicht die Veranlagungsbehörde
 von der Berechnungsgrundlage, die sich aus den von den Vertragsparteien
 gelieferten Elementen ergibt, ab, so gibt sie die wesentlichen Gründe dafür
 an.
-2 Die Rechnung wird dem Schuldner unter Angabe der Zahlungsfrist von
-dreissig Tagen und der in den Artikeln 42 und 43 vorgesehenen Folgen
-sowie mit einer Rechtsmittelbelehrung zugestellt.
 
 11
 
@@ -552,6 +561,10 @@ Handänderungs- und Grundpfandrechtssteuern – G
 
 635.1.1
 
+2 Die Rechnung wird dem Schuldner unter Angabe der Zahlungsfrist von
+
+dreissig Tagen und der in den Artikeln 42 und 43 vorgesehenen Folgen
+sowie mit einer Rechtsmittelbelehrung zugestellt.
 6. KAPITEL
 Rechtsmittel
 Art. 32
@@ -561,46 +574,45 @@ I. Einsprache
 1 Der Schuldner kann innert dreissig Tagen seit der Zustellung der
 Rechnung Einsprache erheben.
 2 Eine Einsprache kann innert dreissig Tagen auch gegen Entscheide über
-Nachsteuern, Übertretungen, Rückerstattungen oder die Befreiung von der
-objektiven Steuerpflicht in Anwendung von Artikel 9 Bst. a–e erhoben
-werden.
+Nachsteuern, Übertretungen, Rückerstattungen, die Befreiung von der
+objektiven Steuerpflicht in Anwendung von Artikel 9 Bst. a–e oder über
+Verzugs- oder Vergütungszinsen erhoben werden.
 Art. 33
 2. Behörden
-Die Direktion entscheidet über die Einsprachen gegen Rechnungen und
-gegen Entscheide über Nachsteuern und Rückerstattungen sowie über die
-Einsprachen im Zusammenhang mit einer Befreiung von der objektiven
-Steuerpflicht nach Artikel 9 Bst. a–e und im Zusammenhang mit
-Übertretungen.
+Die Direktion entscheidet über Einsprachen gegen Rechnungen und gegen
+Entscheide über Nachsteuern und Rückerstattungen sowie über die
+Einsprachen in Zusammenhang mit der Befreiung von der objektiven
+Steuerpflicht nach Artikel 9 Bst. a-e, die Einsprachen in Zusammenhang
+mit Übertretungen und die Einsprachen in Zusammenhang mit dem
+Verzugs- oder Vergütungszins.
+
 Art. 34
 3. Form und Inhalt
-Einsprache muss schriftlich erhoben und kurz begründet werden
+1 Die Einsprache muss schriftlich erhoben und kurz begründet werden
 sowie die Anträge des Einsprechers enthalten.
 2 Die Einsprachebehörde kann eine zusätzliche Frist zur Ergänzung der
 Begründung gewähren.
 3 Auf Einsprachen, die weder Anträge noch eine Begründung enthalten,
 wird nicht eingetreten.
-1 Die
-
 Art. 35
 4. Aufschiebende Wirkung
 Die Einsprache schiebt die Fälligkeit der Forderung auf, hemmt aber den
 Lauf des Verzugszinses nicht.
 Art. 36
 5. Instruktion und Entscheid
-Die Einsprachebehörde verfügt über dieselben Befugnisse wie beim
+1 Die Einsprachebehörde verfügt über dieselben Befugnisse wie beim
 Erlass des angefochtenen Entscheids.
-2 Sie überprüft den Entscheid als Ganzes, ohne dabei durch die Anträge des
-Einsprechers gebunden zu sein, auch zu dessen Nachteil und ohne
-Rücksicht auf einen allfälligen Rückzug der Einsprache. Beabsichtigt die
-Behörde, den Entscheid zum Nachteil des Einsprechers zu ändern, so teilt
-1
-
 12
 
 Handänderungs- und Grundpfandrechtssteuern – G
 
 635.1.1
 
+2 Sie überprüft den Entscheid als Ganzes, ohne dabei durch die Anträge des
+
+Einsprechers gebunden zu sein, auch zu dessen Nachteil und ohne
+Rücksicht auf einen allfälligen Rückzug der Einsprache. Beabsichtigt die
+Behörde, den Entscheid zum Nachteil des Einsprechers zu ändern, so teilt
 sie dies dem Einsprecher mit und setzt ihm eine Frist, in der er seine
 Bemerkungen einreichen und allenfalls neue Beweismittel vorlegen kann.
 3
@@ -610,7 +622,7 @@ Art. 37
 
 II. Beschwerde
 1. Anfechtbare Entscheide
-1 Gegen Einspracheentscheide kann beim Verwaltungsgericht Beschwerde
+1 Gegen Einspracheentscheide kann beim Kantonsgericht Beschwerde
 geführt werden.
 2 Entscheide über eine Stundung, eine Ratenzahlung oder einen Erlass sind
 nicht mit Beschwerde anfechtbar.
@@ -618,16 +630,14 @@ Art. 38
 2. Verfahren
 Das Beschwerdeverfahren richtet sich unter Vorbehalt der nachfolgenden
 Bestimmungen nach dem Gesetz über die Verwaltungsrechtspflege.
+
 Art. 39
 3. Aufschiebende Wirkung
 Die Beschwerde schiebt die Fälligkeit der Forderung auf, hemmt aber den
 Lauf des Verzugszinses nicht.
 Art. 40
-
 4. Instruktion und Rückzug der Beschwerde
-
 1 Der Präsident der Beschwerdeinstanz instruiert die Beschwerdesache. Er
-
 kann seine Befugnisse durch General- oder Spezialvollmacht an ein
 anderes Mitglied der Beschwerdeinstanz oder an einen GerichtsschreiberBerichterstatter delegierten.
 2 Die Instruktionsbehörde verfügt über dieselben Befugnisse wie die
@@ -640,32 +650,33 @@ Frist, in der sie ihre Bemerkungen einreichen und allenfalls neue
 Beweismittel vorlegen können.
 4 Die Behörde ist durch einen allfälligen Rückzug der Beschwerde nicht
 gebunden.
-Art. 41
-III. Revision
-Rechtskräftige Entscheide können aus den Gründen und nach dem
-Verfahren, die im Gesetz über die Verwaltungsrechtspflege vorgesehen
-sind, durch Revision abgeändert werden.
+
 13
 
 Handänderungs- und Grundpfandrechtssteuern – G
 
 635.1.1
 
+Art. 41
+III. Revision
+Rechtskräftige Entscheide können aus den Gründen und nach dem
+Verfahren nach den Artikeln 188, 189 und 190 des Gesetzes vom 6. Juni
+2000 über die direkten Kantonssteuern, die sinngemäss gelten, revidiert
+werden.
 7. KAPITEL
 Steuerbezug
 Art. 42
 I. Zahlungsfrist, Verzugszins
-1 Die Steuern und Zusatzabgaben sind innert einer Frist von dreissig Tagen
-an die Finanzdienste zu entrichten.
+1 Die Steuern und die Zusatzabgaben sind innert einer Frist von 30 Tagen
+an den mit dem Inkasso beauftragten Dienst zu entrichten.
 2 Auf den nicht fristgemäss bezahlten Steuern und Zusatzabgaben wird
-vom Zeitpunkt der Fälligkeit an ein Verzugszins geschuldet, dessen Satz
-dem in Anwendung von Artikel 207 Abs. 3 des Gesetzes vom 6. Juni 2000
-über die direkten Kantonssteuern festgesetzten Satz entspricht.
+vom Zeitpunkt der Fälligkeit an ein Verzugszins zu den von der Direktion
+festgelegten Bedingungen geschuldet.
 Art. 43
 II. Mahnung, Betreibung
-1 Werden die Steuern und Zusatzabgaben nicht innert dreissig Tagen nach
-der Fälligkeit entrichtet, so wird dem Schuldner von den Finanzdiensten
-eine Mahnung zugestellt.
+1 Werden die Steuern und die Zusatzabgaben nicht innert 30 Tagen nach
+der Fälligkeit entrichtet, so stellt der mit dem Inkasso beauftragte Dienst
+dem Schuldner eine Mahnung zu.
 2 Erfolgt die Bezahlung nicht in der mit der Mahnung angesetzten Frist, so
 kann die Betreibung eingeleitet werden.
 3 Hat der Schuldner seinen Wohnsitz nicht in der Schweiz oder wurden alle
@@ -678,17 +689,10 @@ III. Sicherung
 durch ein gesetzliches Grundpfandrecht ohne Eintragung im Grundbuch
 sichergestellt, das allen eingetragenen Grundpfandrechten im Rang
 vorgeht.
-2 Gegenüber einem Dritten kann das gesetzliche Grundpfandrecht nur
-während 5 Jahren seit dem Tag, an dem die erste, die Forderung
-begründende Rechnung fällig geworden ist, geltend gemacht werden.
-Diese besondere Frist ist jedoch nicht anwendbar, wenn feststeht, dass der
-Dritte bei der Übertragung, die die Forderung begründet, oder bei einer
-Übertragung im Zusammenhang mit demselben Objekt eine
-Steuerhinterziehung begangen hat oder an einer solchen beteiligt war; sie
-ist auch nicht anwendbar gegenüber dem Dritten, der bei der die Forderung
-begründenden Übertragung wirtschaftlich identisch ist mit dem Schuldner,
-sowie gegenüber dem Dritten, der vom Schuldner eine unentgeltliche
-Zuwendung erhalten hat.
+2 Ein gesetzliches Grundpfand im Betrag von über 1000 Franken kann
+gutgläubigen Dritten gegenüber nur dann entgegengehalten werden, wenn
+es innert sechs Monaten, nachdem die Veranlagung rechtskräftig wurde,
+ins Grundbuch eingetragen wurde.
 
 14
 
@@ -711,8 +715,9 @@ grosse Härte bedeuten würde, Steuern, Zusatzabgaben und Verzugszinsen
 auf Gesuch hin ganz oder teilweise erlassen werden.
 2 Das Erlassgesuch muss schriftlich begründet und unter Beilage der
 notwendigen Beweismittel eingereicht werden.
-3 Die Direktion fällt ihren Entscheid, nachdem sie die Stellungnahme der
-Gemeinde eingeholt hat, der die Zusatzabgaben geschuldet werden.
+3 Die Direktion entscheidet endgültig, nachdem sie gegebenenfalls die
+Stellungnahme der Gemeinde eingeholt hat, der die Zusatzabgaben
+geschuldet werden.
 4 Ein Erlassgesuch schiebt die Einsprachefrist nicht auf.
 Art. 47
 VI. Nachsteuer
@@ -734,14 +739,15 @@ für einen gesetzlichen Nichtigkeits- oder Aufhebungsgrund erfüllt sind;
 c) der Entscheid, auf Grund dessen die Zahlung erfolgt ist, infolge einer
 Einsprache, einer Beschwerde oder einer Revision aufgehoben oder
 abgeändert wird;
-d) er irrtümlicherweise einen nicht geschuldeten Betrag oder mehr als den
-geschuldeten Betrag bezahlt hat;
+
 15
 
 Handänderungs- und Grundpfandrechtssteuern – G
 
 635.1.1
 
+d) er irrtümlicherweise einen nicht geschuldeten Betrag oder mehr als den
+geschuldeten Betrag bezahlt hat;
 e) die Voraussetzungen nach Artikel 86 des Bundesgesetzes vom 11.
 April 1889 über Schuldbetreibung und Konkurs erfüllt sind.
 2 Eine Rückerstattung wird nicht gewährt, wenn sich herausstellt, dass im
@@ -778,8 +784,6 @@ Art. 52
 Hinterziehung schuldig zu machen, den Schuldner oder dessen Vertreter
 nicht über seine Pflicht informiert, das steuerpflichtige Geschäft
 fristgemäss zu melden, wird mit Busse bis zu 1000 Franken bestraft.
-2 In schweren Fällen oder bei Rückfall beträgt die Busse bis zu 5000
-Franken.
 
 16
 
@@ -787,8 +791,11 @@ Handänderungs- und Grundpfandrechtssteuern – G
 
 635.1.1
 
-3 Die Absätze 1 und 2 sind auch auf die Urkundsperson anwendbar, die die
+2 In
 
+schweren Fällen oder bei Rückfall beträgt die Busse bis zu 5000
+Franken.
+3 Die Absätze 1 und 2 sind auch auf die Urkundsperson anwendbar, die die
 besonderen gesetzlichen Bestimmungen über Fristen oder die
 Sorgfaltspflicht bei einer Grundbuchanmeldung eines steuerpflichtigen
 Geschäftes nicht einhält.
@@ -807,12 +814,12 @@ Steuern bestraft.
 2 Bei Selbstanzeige wird die Busse in der Regel bis zur Hälfte des
 hinterzogenen Steuerbetrags ermässigt.
 3 Die Steuern und Zusatzabgaben werden zusätzlich zur Busse geschuldet.
+
 Art. 54
 b) Versuch
 Der Schuldner, der vorsätzlich eine Hinterziehung zu begehen versucht,
 wird mit einer Busse bis zu zwei Dritteln des Betrags bestraft, der bei
 vollendeter Hinterziehung festzusetzen wäre.
-
 Art. 55
 c) Anstiftung und Gehilfenschaft
 1 Wer einen anderen vorsätzlich zu einer Hinterziehung anstiftet oder dazu
@@ -826,24 +833,22 @@ der hinterzogenen Steuern und Zusatzabgaben verlangt werden.
 Ausübung ihrer Tätigkeit zu einer von einem Dritten begangenen
 Hinterziehung angestiftet, dazu Hilfe geleistet oder daran mitgewirkt
 haben.
-Art. 56
-4. Übertretung zugunsten einer juristischen Person
-1 Wurde eine Übertretung zugunsten einer juristischen Person begangen, so
-wird diese mit Busse bestraft.
+
 17
 
 Handänderungs- und Grundpfandrechtssteuern – G
 
 635.1.1
 
-2
-
-Der Artikel 55 bleibt im übrigen den Organen oder Vertretern der
+Art. 56
+4. Übertretung zugunsten einer juristischen Person
+1 Wurde eine Übertretung zugunsten einer juristischen Person begangen, so
+wird diese mit Busse bestraft.
+2 Der Artikel 55 bleibt im übrigen den Organen oder Vertretern der
 juristischen Person gegenüber vorbehalten.
-
 Art. 57
 5. Verfahren
-1 Die Direktion setzt den Zuwiderhandelnden über die Eröffnung des
+Die Direktion setzt den Zuwiderhandelnden über die Eröffnung des
 Verfahrens in Kenntnis und fordert ihn auf, seine Bemerkungen
 einzureichen.
 2 Sie setzt die Höhe der Busse unter Berücksichtigung der Schwere des
@@ -851,6 +856,8 @@ Verschuldens und der Tatumstände sowie der persönlichen Verhältnisse
 des Zuwiderhandelnden fest.
 3 Sie teilt dem Zuwiderhandelnden ihren Entscheid mit eingeschriebenem
 Brief mit, der eine Rechtsmittelbelehrung enthält.
+1
+
 Art. 58
 
 II. Vergehen
@@ -872,6 +879,13 @@ Strafrichter zuständig.
 sowie das Gesetz über die Gerichtsorganisation und die
 Strafprozessordnung gelten unter Vorbehalt der besonderen Bestimmungen
 in den Artikeln 65 und 66.
+
+18
+
+Handänderungs- und Grundpfandrechtssteuern – G
+
+635.1.1
+
 9. KAPITEL
 Verjährung und Verwirkung
 Art. 60
@@ -881,17 +895,8 @@ I. Steuern und Zusatzabgaben
 1 Das Recht auf Veranlagung verjährt fünf Jahre, nachdem das
 steuerpflichtige Rechtsgeschäft abgeschlossen wurde oder eine die
 Steuerpflicht begründende Bedingung eingetreten ist.
-
-18
-
-Handänderungs- und Grundpfandrechtssteuern – G
-
-635.1.1
-
 2 Dieses Recht ist zehn Jahre nach diesem Zeitpunkt verwirkt. Vorbehalten
-
 bleibt eine längere Frist für die Strafverfolgung.
-
 Art. 61
 2. Nachsteuer
 Das Recht auf Einforderung der Nachsteuer für Steuern und
@@ -899,18 +904,13 @@ Zusatzabgaben ist zehn Jahre, nachdem die Veranlagung rechtskräftig
 geworden ist, verwirkt. Vorbehalten bleibt eine längere Frist für die
 Strafverfolgung.
 Art. 62
-
 3. Forderungen
-
 1 Steuer- und Zusatzabgabenforderungen verjähren fünf Jahre nach Eintritt
-
 der Fälligkeit.
 2 Sie sind zehn Jahre nach Eintritt der Fälligkeit verwirkt.
-
 Art. 63
 4. Rückforderung
-Der Rückforderungsanspruch ist zehn Jahre nach der Bezahlung verwirkt,
-unter Vorbehalt einer längeren Frist für die Beantragung einer Revision.
+Der Rückforderungsanspruch ist 10 Jahre nach der Bezahlung verwirkt.
 Art. 64
 5. Stillstand und Unterbrechung der Verjährung
 Der Artikel 151 Abs. 2 und 3 des Gesetzes vom 6. Juni 2000 über die
@@ -925,13 +925,6 @@ Artikel 51 und 52 einzuleiten, ist fünf Jahre, nachdem die Widerhandlung
 begangen wurde, verwirkt.
 2 Dieses Recht ist für die in den Artikeln 53–59 erwähnten
 Widerhandlungen nach fünfzehn Jahren verwirkt.
-Art. 66
-2. Bussen
-1 Die in Anwendung der Artikel 51–59 verfügten Bussen verjähren fünf
-Jahre, nachdem sie rechtskräftig geworden sind. Der Artikel 64 ist
-anwendbar.
-2 Sie sind nach zehn Jahren, nachdem die Verfügung rechtskräftig
-geworden ist, verwirkt.
 
 19
 
@@ -939,6 +932,13 @@ Handänderungs- und Grundpfandrechtssteuern – G
 
 635.1.1
 
+Art. 66
+2. Bussen
+1 Die in Anwendung der Artikel 51–59 verfügten Bussen verjähren fünf
+Jahre, nachdem sie rechtskräftig geworden sind. Der Artikel 64 ist
+anwendbar.
+2 Sie sind nach zehn Jahren, nachdem die Verfügung rechtskräftig
+geworden ist, verwirkt.
 10. KAPITEL
 Übergangs- und Schlussbestimmungen
 Art. 67
@@ -972,6 +972,12 @@ Art. 71
 Das Gesetz vom 10. Mai 1963 über die Gemeinde- und Pfarreisteuern
 (SGF 632.1) wird wie folgt geändert:
 ...
+20
+
+Handänderungs- und Grundpfandrechtssteuern – G
+
+635.1.1
+
 Art. 72
 
 5. Gesetz betreffend besondere Besteuerung der Immobilien
@@ -980,12 +986,6 @@ Das Gesetz vom 23. Mai 1957 betreffend besondere Besteuerung der
 Immobilien von Gesellschaften, Vereinen und Stiftungen (SGF 635.3.1)
 wird wie folgt geändert:
 ...
-20
-
-Handänderungs- und Grundpfandrechtssteuern – G
-
-635.1.1
-
 Art. 73
 6. Dekret betreffend die Baulandreserven
 Das Dekret vom 11. Mai 1977 betreffend die Baulandreserven (SGF
@@ -1020,3 +1020,9 @@ bestimmt das Datum des Inkrafttretens. 1)
 1) Datum des Inkrafttretens: 1. Januar 1997 (StRB 10.9.1996).
 
 21
+
+Handänderungs- und Grundpfandrechtssteuern – G
+
+635.1.1
+
+22
