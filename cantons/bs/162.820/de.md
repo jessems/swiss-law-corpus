@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.820"
 title: "Verordnung betreffend die Anstellungsbedingungen der Assistenzärztinnen und Assistenzärzte und der Oberärztinnen und Oberärzte an staatlichen Spitälern und in Dienststellen der kantonalen Verwaltung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/14435/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/14436/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3454"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ SG 162.100.
 SG 164.100.
 
 1
-1. 1. 2007 75
+1. 1. 2008 78
 
 162.820
 
@@ -123,7 +123,7 @@ Ausgenommen bleiben Entschädigungen für die Teilnahme am Unterricht der Berufs
 § 12 Abs. 1: Verweis redaktionell berichtigt.
 
 3
-1. 1. 2007 75
+1. 1. 2008 78
 
 162.820
 
@@ -200,7 +200,7 @@ ist Voraussetzung für die Erhaltung des Facharzttitels oder der Facharzttitel.
 Ferien und Urlaub
 § 16. Hinsichtlich der Gewährung von Ferien und Urlaub gelten die
 Bestimmungen der Verordnung betreffend Ferien und Urlaub der Beamten und Angestellten des Kantons Basel-Stadt vom 15. September
-19704a) sinngemäss.
+19705) sinngemäss.
 2
 Bei Schwangerschaft und Mutterschaft finden die Bestimmungen der
 Verordnung über den Schwangerschafts- und Mutterschaftsurlaub
@@ -209,12 +209,12 @@ Militär- und Zivildienstleistungen
 § 17. Die Assistenzärztinnen und Assistenzärzte und Oberärztinnen
 und Oberärzte haben Aufgebote für militärische Dienstleistungen unverzüglich ihren direkten Vorgesetzten zu melden. Diese entscheiden
 nach den Erfordernissen des Betriebes über die Einreichung von Dispensationsgesuchen.
-4a)
+5)
 
 § 16: Diese V ist aufgehoben. Massgebend ist jetzt die Ferien- und Urlaubsverordnung vom 6. 7. 2004 (SG 162.410).
 
 5
-1. 1. 2007 75
+1. 1. 2008 78
 
 162.820
 
@@ -223,11 +223,9 @@ Dienstverhältnis
 Krankheit und Unfall
 § 18. Im Falle von Krankheit oder Unfall findet das Gesetz betreffend die Versicherung der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt bei Unfall und Krankheit vom 29. April 1992.
 Vorsorge
-§ 19. Die Assistenzärztinnen und Assistenzärzte und Oberärztinnen
-und Oberärzte haben sich unmittelbar bei Stellenantritt definitiv für
-die Versicherung bei der Vorsorgestiftung VSAO (Verband Schweizerischer Assistenz- und Oberärztinnen und -ärzte) oder für den Eintritt
-in die Abteilung II der Pensionskasse des Basler Staatspersonals zu
-entscheiden.
+§ 19.6) Assistenzärztinnen und Assistenzärzte sowie Oberärztinnen
+und Oberärzte an staatlichen Spitälern und in Dienststellen der kantonalen Verwaltung können für die berufliche Vorsorge zwischen der
+PKBS und der Vorsorgestiftung VSAO (Verband Schweizerischer Assistenz- und Oberärztinnen und -ärzte) wählen. Die Wahl ist unmittelbar bei Stellenantritt zu treffen und ist unwiderruflich. Die Aufsicht obliegt dem Gesundheitsdepartement.
 2
 Der Regierungsrat erlässt im einzelnen die notwendigen Ausführungsbestimmungen.
 Haftpflicht
@@ -243,19 +241,31 @@ den Assistenzärztinnen und Assistenzärzten, welche vor dem Inkrafttreten diese
 Übersteigt der bis Ende 1998 bestandene Lohnanspruch den Lohn
 gemäss dieser Verordnung, so bleibt den Oberärztinnen und Oberärzten, welche vor dem Inkrafttreten dieser Verordnung angestellt wurden, der vollumfängliche Lohnanspruch gemäss bisheriger Regelung
 (VO vom 26. Juni 1984) erhalten.
+
+6)
+
+6
+
+§ 19 Abs. 1 in der Fassung der RRB vom 18. 12. 2007 (wirksam seit 1.1. 2008).
+
+Assistenz- und Oberärzte: V
+
+162.820
+
 Aufhebung bisherigen Rechts und Inkrafttreten
 § 23. Diese Verordnung ersetzt die Verordnung betreffend die Anstellungsbedingungen der Assistenzärzte und Oberärzte an staatlichen
 Spitälern vom 26. Juni 1984.
 2
 Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2004 wirksam.
 
-6
+7
+1. 1. 2008 78
 
 162.820
 
-Assistenz- und Oberärzte: V
+Dienstverhältnis
 
-Anhang I5)
+Anhang I7)
 Lohnskala für Assistenzärztinnen und -ärzte
 Ansatz
 
@@ -276,23 +286,23 @@ CHF
 7
 8
 
-75'345
-81'108
-87'411
-91'383
-95'358
-99'333
-103'305
-107'274
+75'948
+81'756
+88'110
+92'115
+96'120
+100'128
+104'130
+108'132
 
-81'623.75
-87'867.00
-94'695.25
-98'998.25
-103'304.50
-107'610.75
-111'913.75
-116'213.50
+82'277.00
+88'569.00
+95'452.50
+99'791.25
+104'130.00
+108'472.00
+112'807.50
+117'143.00
 
 Lohnskala für stellvertretende Oberärztinnen und -ärzte
 Ansatz
@@ -315,25 +325,25 @@ CHF
 8
 9
 
-110'934
-115'554
-120'180
-124'803
-128'268
-131'736
-134'043
-136'356
-138'666
+111'822
+116'478
+121'140
+125'802
+129'294
+132'789
+135'114
+137'448
+139'776
 
-120'178.50
-125'183.50
-130'195.00
-135'203.25
-138'957.00
-142'714.00
-145'213.25
-147'719.00
-150'221.50
+121'140.50
+126'184.50
+131'235.00
+136'285.50
+140'068.50
+143'854.75
+146'373.50
+148'902.00
+151'424.00
 
 Lohnskala für Oberärztinnen und -ärzte
 Ansatz
@@ -356,29 +366,28 @@ CHF
 8
 9
 
-115'554
-120'180
-124'803
-128'268
-131'736
-134'043
-136'356
-138'666
-140'976
+116'478
+121'140
+125'802
+129'294
+132'789
+135'114
+137'448
+139'776
+142'104
 
-125'183.50
-130'195.00
-135'203.25
-138'957.00
-142'714.00
-145'213.25
-147'719.00
-150'221.50
-152'724.00
+126'184.50
+131'235.00
+136'285.50
+140'068.50
+143'854.75
+146'373.50
+148'902.00
+151'424.00
+153'946.00
 
-5)
+7)
 
-Anhang I in der Fassung des RRB vom 19. 12. 2006 (wirksam seit 1. 1. 2007).
+8
 
-7
-1. 1. 2007 75
+Anhang I in der Fassung des RRB vom 8. 1. 2008 (wirksam seit 1. 1. 2008).
