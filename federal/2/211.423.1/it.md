@@ -5,578 +5,349 @@ eli: "https://fedlex.data.admin.ch/eli/cc/33/913_943_962"
 title: "Regolamento del 30 ottobre 1917 concernente il pegno sul bestiame"
 short: "RPB"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/33/913_943_962/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-33-913_943_962-20070101-it-pdf-a.pdf"
-format: "pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/33/913_943_962/20080101/it/xml/fedlex-data-admin-ch-eli-cc-33-913_943_962-20080101-it-xml-7.xml"
+format: "akn"
 ---
 
-Regolamento
-concernente il pegno sul bestiame
-
 211.423.1
 
-del 30 ottobre 1917 (Stato 12 dicembre 2006)
+Regolamento <br>concernente il pegno sul bestiame
+
+del 30 ottobre 1917 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
-in esecuzione dell’articolo 885 del Codice civile svizzero1 e dell’articolo 16 della
-legge federale dell’11 aprile 18892 sulla esecuzione e sul fallimento,
+
+in esecuzione dell’articolo 885 del Codice civile svizzero[^1] e dell’articolo 16 della legge federale dell’11 aprile 1889[^2] sulla esecuzione e sul fallimento,
+
 decreta:
 
-I. Disposizioni generali
-Art. 1
-I. Costituzione
-di diritti di pegno
-sul bestiame
+# I. Disposizioni generali
 
-A garanzia dei crediti menzionati nell’articolo 885 del Codice civile
-svizzero3 può essere costituito un diritto di pegno sul bestiame, senza
-trasferimento del possesso, mediante iscrizione nel registro per il pegno sul bestiame.
+## I. Costituzione <br>di diritti di pegno <br>sul bestiame
 
-II. Creditori
-pignoratizi
-1. Autorizzazione
+###### Art. 1
 
-1 Sono creditori pignoratizi soltanto gli istituti di prestito e le società
+A garanzia dei crediti menzionati nell’articolo 885 del Codice civile svizzero[^3] può essere costituito un diritto di pegno sul bestiame, senza trasferimento del possesso, mediante iscrizione nel registro per il pegno sul bestiame.
 
-Art. 2
-cooperative che hanno ottenuto dall’autorità competente del Cantone
-di domicilio l’autorizzazione a fare operazioni di pegno sul bestiame.
-2 Quest’autorizzazione non può essere accordata se non ad istituti di
+## II. Creditori <br>pignoratizi
 
-prestito e a società cooperative meritevoli di fiducia che si siano obbligati a non accettare, accanto al diritto di pegno, delle cauzioni, degli
-impegni solidali o altre simili garanzie.
-3 L’autorizzazione dev’essere ritirata agli istituti di prestito e alle so-
+### 1. Autorizzazione
 
-cietà cooperative che non ottemperano a quest’obbligo, o accampano
-pretese evidentemente ingiuste verso il debitore, o danno altrimenti
-luogo a reclami col loro modo d’agire.
-4 Le decisioni prese in ultima istanza cantonale possono essere impu-
+###### Art. 2
 
-gnate dinanzi al Tribunale federale con ricorso di diritto amministrativo.4
+<sup>1</sup> Sono creditori pignoratizi soltanto gli istituti di prestito e le società cooperative che hanno ottenuto dall’autorità competente del Cantone di domicilio l’autorizzazione a fare operazioni di pegno sul bestiame.
 
-RU 33 962 e CS 2 658
-1
-RS 210
-2
-RS 281.1
-3
-RS 210
-4
-Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° feb. 1996
-(RU 1995 5149).
+<sup>2</sup> Quest’autorizzazione non può essere accordata se non ad istituti di prestito e a società cooperative meritevoli di fiducia che si siano obbligati a non accettare, accanto al diritto di pegno, delle cauzioni, degli impegni solidali o altre simili garanzie.
 
-1
+<sup>3</sup> L’autorizzazione dev’essere ritirata agli istituti di prestito e alle società cooperative che non ottemperano a quest’obbligo, o accampano pretese evidentemente ingiuste verso il debitore, o danno altrimenti luogo a reclami col loro modo d’agire.
 
-211.423.1
+<sup>4</sup> <sup></sup>I ricorsi contro le decisioni prese in ultima istanza cantonale sono retti dalle disposizioni generali sull’amministrazione della giustizia federale.[^4]
 
-Disposizioni di complemento e d'applicazione del CC
+### 2. Elenco delle <br>autorizzazioni
 
-Art. 35
-2. Elenco delle
-autorizzazioni
+###### Art. 3[^5]
 
-1 I Cantoni tengono un elenco degli istituti di prestito e delle società
+<sup>1</sup> I Cantoni tengono un elenco degli istituti di prestito e delle società cooperative ai quali hanno accordato l’autorizzazione.
 
-cooperative ai quali hanno accordato l’autorizzazione.
-2 Il rilascio e l’estinzione dell’autorizzazione sono pubblicati nei fogli
+<sup>2</sup> Il rilascio e l’estinzione dell’autorizzazione sono pubblicati nei fogli ufficiali designati dai Cantoni.
 
-ufficiali designati dai Cantoni.
-Art. 46
-III. Autorità in
-materia di pegno
-sul bestiame
-1. Organizzazione e vigilanza
+## III. Autorità in <br>materia di pegno <br>sul bestiame
 
-1 I Cantoni organizzano gli uffici incaricati della tenuta del registro per
+### 1. Organizzazione e vigilanza
 
-il pegno sul bestiame e designano l’autorità preposta alla vigilanza in
-materia.
-2 L’alta
+###### Art. 4[^6]
 
-vigilanza in materia è esercitata dalla Confederazione.
-Quest’ultima delega tale compito all’Ufficio incaricato del diritto del
-registro fondiario e del diritto fondiario.
-Art. 57
+<sup>1</sup> I Cantoni organizzano gli uffici incaricati della tenuta del registro per il pegno sul bestiame e designano l’autorità preposta alla vigilanza in materia.
 
-2. Ricorsi
+<sup>2</sup> L’alta vigilanza in materia è esercitata dalla Confederazione. Quest’ultima delega tale compito all’Ufficio incaricato del diritto del registro fondiario e del diritto fondiario.
 
-1 I ricorsi contro la gestione dei funzionari incaricati della tenuta del
+### 2. Ricorsi
 
-registro sono decisi dall’autorità cantonale di vigilanza. Il termine di
-ricorso è di 30 giorni.8
-2 Contro le decisioni dell’autorità cantonale di vigilanza si può presen-
+###### Art. 5[^7]
 
-tare ricorso di diritto amministrativo al Tribunale federale entro
-30 giorni dalla recezione della comunicazione scritta.
-3 L’autorità cantonale di vigilanza comunica la sua decisione all’Uffi-
+<sup>1</sup> I ricorsi contro la gestione dei funzionari incaricati della tenuta del registro sono decisi dall’autorità cantonale di vigilanza. Il termine di ricorso è di 30 giorni.[^8]
 
-cio federale di giustizia. Quest’ultimo può impugnare la decisione con
-ricorso di diritto amministrativo dinanzi al Tribunale federale.9
-Art. 6
-IV. Registro
-per il pegno del
-bestiame
-1. Tenuta
+<sup>2</sup> I ricorsi contro le decisioni prese in ultima istanza cantonale sono retti dalle disposizioni generali sull’amministrazione della giustizia federale.[^9]
 
-1 Il registro per il pegno sul bestiame è tenuto secondo un formulario
+<sup>3</sup> Le decisioni prese in ultima istanza cantonale sono notificate all’Ufficio federale di giustizia. Contro tali decisioni quest’ultimo può interporre ricorso dinanzi al Tribunale federale.[^10]
 
-uniforme.
-2 I pegni sul bestiame vi son iscritti in ordine cronologico.
-3 Al registro va annesso un indice alfabetico dei pignoranti e dei credi-
+## IV. Registro <br>per il pegno del bestiame
 
-tori pignoratizi.
-Art. 7
-2. Pubblicità
-5
-6
-7
-8
-9
+### 1. Tenuta
 
-2
+###### Art. 6
+
+<sup>1</sup> Il registro per il pegno sul bestiame è tenuto secondo un formulario uniforme.
+
+<sup>2</sup> I pegni sul bestiame vi son iscritti in ordine cronologico.
+
+<sup>3</sup> Al registro va annesso un indice alfabetico dei pignoranti e dei creditori pignoratizi.
+
+### 2. Pubblicità
+
+###### Art. 7
 
 Chiunque provi di avervi interesse può farsi dare dall’ufficiale:
 
-Nuovo testo giusta il n. I dell’O del 27 mar. 1985, in vigore dal 1° gen. 1986
-(RU 1985 386).
-Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° feb. 1996
-(RU 1995 5149).
-Nuovo testo giusta l’art. 1 n. 6 del DCF del 30 dic. 1947 (RU 63 1477).
-Nuovo testo del per. giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° feb. 1996
-(RU 1995 5149).
-Introdotto dal n. I dell’O del 25 ott. 1995, in vigore dal 1° feb. 1996 (RU 1995 5149).
+- 1. delle informazioni verbali o scritte sopra una determinata iscrizione del registro, oppure
+- 2. una dichiarazione verbale o scritta che una determinata iscrizione non figura nel registro.
 
-211.423.1
+## V. Comunicazioni
 
-Pegno sul bestiame
+###### Art. 8
 
-1.
+Le comunicazioni ufficiali previste nel presente regolamento sono fatte mediante lettera raccomandata.
 
-delle informazioni verbali o scritte sopra una determinata iscrizione del registro, oppure
+# II. Iscrizione nel registro per il pegno sul bestiame
 
-2.
+## 1. Iscrizione del pegno sul bestiame
 
-una dichiarazione verbale o scritta che una determinata iscrizione non figura nel registro.
+### I. Iscrizione della costituzione del pegno
 
-Art. 8
-V. Comunicazioni
+#### 1. Luogo della iscrizione
 
-Le comunicazioni ufficiali previste nel presente regolamento sono fatte
-mediante lettera raccomandata.
+###### Art. 9
 
-II. Iscrizione nel registro per il pegno sul bestiame
-1. Iscrizione del pegno sul bestiame
-Art. 9
-I. Iscrizione della 1 La costituzione in pegno viene iscritta nel registro del circondario in
-costituzione del
-cui il bestiame impegnato ha la sua stazione ordinaria.
-pegno
-1. Luogo della
-2 Il bestiame impegnato ha la sua stazione ordinaria là dove si trova in
-iscrizione
+<sup>1</sup> La costituzione in pegno viene iscritta nel registro del circondario in cui il bestiame impegnato ha la sua stazione ordinaria.
 
-modo durevole per volontà del proprietario.
+<sup>2</sup> Il bestiame impegnato ha la sua stazione ordinaria là dove si trova in modo durevole per volontà del proprietario.
 
-3 Nel dubbio si considera come luogo di stazione ordinaria il domicilio
+<sup>3</sup> Nel dubbio si considera come luogo di stazione ordinaria il domicilio del proprietario.
 
-del proprietario.
-Art. 10
-2. Condizioni
-dell’iscrizione
+#### 2. Condizioni dell’iscrizione
 
-1 Il pegno viene iscritto quando sia stato comunicato all’ufficio compe-
+###### Art. 10
 
-tente mediante trasmissione d’una richiesta d’iscrizione firmata dal
-creditore pignoratizio, dal pignorante e dall’ispettore del bestiame.
-2 Prima di apporre la sua firma a tale richiesta, l’ispettore del bestiame
+<sup>1</sup> Il pegno viene iscritto quando sia stato comunicato all’ufficio competente mediante trasmissione d’una richiesta d’iscrizione firmata dal creditore pignoratizio, dal pignorante e dall’ispettore del bestiame.
 
-si assicura sul luogo dell’esistenza e dei segni distintivi del bestiame
-impegnato, iscrive nella medesima il valore di stima e vi corregge o
-completa le indicazioni inesatte o insufficienti.
-3 La richiesta d’iscrizione è conservata dall’ufficio.
+<sup>2</sup> Prima di apporre la sua firma a tale richiesta, l’ispettore del bestiame si assicura sul luogo dell’esistenza e dei segni distintivi del bestiame impegnato, iscrive nella medesima il valore di stima e vi corregge o completa le indicazioni inesatte o insufficienti.
 
-Art. 11
-3. Natura della
-iscrizione
+<sup>3</sup> La richiesta d’iscrizione è conservata dall’ufficio.
 
-1 Ogni animale impegnato dev’essere iscritto nel registro coll’indica-
+#### 3. Natura della iscrizione
 
-zione della sua specie, del suo sesso e de’ suoi segni distintivi (razza,
-età, mantello, valore e altre qualifiche individuali).
-2 Se gli animali impegnati sono assicurati si annoterà nel registro l’as-
+###### Art. 11
 
-sicuratore e possibilmente anche la somma assicurata.
+<sup>1</sup> Ogni animale impegnato dev’essere iscritto nel registro coll’indicazione della sua specie, del suo sesso e de’ suoi segni distintivi (razza, età, mantello, valore e altre qualifiche individuali).
 
-3
+<sup>2</sup> Se gli animali impegnati sono assicurati si annoterà nel registro l’assicuratore e possibilmente anche la somma assicurata.
 
-211.423.1
+### II. Nuova iscrizione nel caso di cambiamento della stazione ordinaria
 
-Disposizioni di complemento e d'applicazione del CC
+###### Art. 12
 
-Art. 12
-II. Nuova
-iscrizione nel
-caso di cambiamento della
-stazione
-ordinaria
+<sup>1</sup> Se la stazione ordinaria del bestiame impegnato viene trasferita fuori del circondario del registro in cui il bestiame era fino allora iscritto, il pignorante ne informa senza indugio l’ufficio della stazione ordinaria anteriore.
 
-1 Se la stazione ordinaria del bestiame impegnato viene trasferita fuori
+<sup>2</sup> Quest’ufficio comunica il pegno e il cambiamento della stazione ordinaria all’ufficio del circondario in cui si trova la nuova stazione ordinaria del bestiame impegnato.
 
-del circondario del registro in cui il bestiame era fino allora iscritto, il
-pignorante ne informa senza indugio l’ufficio della stazione ordinaria
-anteriore.
-2 Quest’ufficio comunica il pegno e il cambiamento della stazione or-
+<sup>3</sup> L’ufficio della nuova stazione ordinaria iscrive il pegno nel suo registro e comunica a quello della stazione ordinaria anteriore che la nuova iscrizione è avvenuta.
 
-dinaria all’ufficio del circondario in cui si trova la nuova stazione ordinaria del bestiame impegnato.
-3 L’ufficio della nuova stazione ordinaria iscrive il pegno nel suo regi-
+<sup>4</sup> Ricevuta questa comunicazione, l’ufficio della stazione ordinaria anteriore cancella la vecchia iscrizione.
 
-stro e comunica a quello della stazione ordinaria anteriore che la nuova
-iscrizione è avvenuta.
-4 Ricevuta
+### III. Rinnovo <br>d’iscrizione nel registro Procedura di spurgo
 
-questa comunicazione, l’ufficio della stazione ordinaria
-anteriore cancella la vecchia iscrizione.
-Art. 13
+###### Art. 13
 
-1 L’ufficio della stazione ordinaria del bestiame impegnato notifica nel
-III. Rinnovo
-d’iscrizione nel
-registro Procedu- mese di novembre d’ogni anno ai creditori pignoratizi il cui diritto di
-ra di spurgo
-pegno fu iscritto durante il penultimo anno civile che l’iscrizione del
+<sup>1</sup> L’ufficio della stazione ordinaria del bestiame impegnato notifica nel mese di novembre d’ogni anno ai creditori pignoratizi il cui diritto di pegno fu iscritto durante il penultimo anno civile che l’iscrizione del medesimo verrà cancellata il 31 dicembre prossimo se non se ne domanda il rinnovo prima di questa data.
 
-medesimo verrà cancellata il 31 dicembre prossimo se non se ne domanda il rinnovo prima di questa data.
-2 Se il creditore pignoratizio domanda entro detto termine il rinnovo
-d’iscrizione, il pegno viene iscritto di nuovo nel registro e si cancella
-l’iscrizione anteriore.
-3 Se non domanda il rinnovo entro l’indicato termine, l’iscrizione del
+<sup>2</sup> Se il creditore pignoratizio domanda entro detto termine il rinnovo d’iscrizione, il pegno viene iscritto di nuovo nel registro e si cancella l’iscrizione anteriore.
 
-pegno viene cancellata.
+<sup>3</sup> Se non domanda il rinnovo entro l’indicato termine, l’iscrizione del pegno viene cancellata.
 
-2. Iscrizione di modificazione
-Art. 14
-I. Modificazioni
+## 2. Iscrizione di modificazione
 
-1 L’ufficio
+### I. Modificazioni
 
-della stazione ordinaria del bestiame impegnato rettifica
-mediante l’iscrizione di modificazioni le menzioni inesatte contenute
-nel registro.
+###### Art. 14
 
-2 L’iscrizione di modificazioni è specialmente necessaria quando un
+<sup>1</sup> L’ufficio della stazione ordinaria del bestiame impegnato rettifica mediante l’iscrizione di modificazioni le menzioni inesatte contenute nel registro.
 
-animale impegnato sia sostituito in tale qualità con un altro animale.
-Art. 15
-II. Condizioni
-dell’iscrizione
-di una modificazione
+<sup>2</sup> L’iscrizione di modificazioni è specialmente necessaria quando un animale impegnato sia sostituito in tale qualità con un altro animale.
 
-4
+### II. Condizioni dell’iscrizione <br>di una modificazione
 
-1 La modificazione viene iscritta nel registro quando sia stata comuni-
+###### Art. 15
 
-cata all’ufficio competente dal tribunale o dall’ufficio d’esecuzione o
-ancora mediante trasmissione d’una richiesta d’iscrizione firmata dal
-creditore pignoratizio, dal pignorante e – ove si tratti dell’esistenza e
+<sup>1</sup> La modificazione viene iscritta nel registro quando sia stata comunicata all’ufficio competente dal tribunale o dall’ufficio d’esecuzione o ancora mediante trasmissione d’una richiesta d’iscrizione firmata dal creditore pignoratizio, dal pignorante e – ove si tratti dell’esistenza e dei segni distintivi del bestiame impegnato – dall’ispettore del bestiame.
 
-Pegno sul bestiame
+<sup>2</sup> Prima di apporre la sua firma a tale richiesta, l’ispettore del bestiame si assicura, occorrendo, sul luogo dell’esistenza e dei segni distintivi del bestiame impegnato, iscrive nella medesima il valore di stima e vi corregge o completa le indicazioni inesatte o insufficienti.
 
-211.423.1
+<sup>3</sup> La comunicazione officiale e la richiesta d’iscrizione sono conservate dall’ufficio.
 
-dei segni distintivi del bestiame impegnato – dall’ispettore del bestiame.
-2 Prima di apporre la sua firma a tale richiesta, l’ispettore del bestiame
+## 3. Iscrizione di cancellazioni
 
-si assicura, occorrendo, sul luogo dell’esistenza e dei segni distintivi
-del bestiame impegnato, iscrive nella medesima il valore di stima e vi
-corregge o completa le indicazioni inesatte o insufficienti.
-3 La comunicazione officiale e la richiesta d’iscrizione sono conservate
+### I. Cancellazione <br>del pegno
 
-dall’ufficio.
+###### Art. 16
 
-3. Iscrizione di cancellazioni
-Art. 16
-I. Cancellazione
-del pegno
+L’ufficio della stazione ordinaria procede alla cancellazione del pegno se un tribunale ha riconosciuto, con giudizio esecutivo che il pegno è inesistente o annullato, se il pegno è stato estinto mediante realizzazione, se si tratta del caso previsto all’articolo 13 capoverso 3, o infine se il creditore pignoratizio ha dato per iscritto l’autorizzazione alla cancellazione.
 
-L’ufficio della stazione ordinaria procede alla cancellazione del pegno
-se un tribunale ha riconosciuto, con giudizio esecutivo che il pegno è
-inesistente o annullato, se il pegno è stato estinto mediante realizzazione, se si tratta del caso previsto all’articolo 13 capoverso 3, o infine
-se il creditore pignoratizio ha dato per iscritto l’autorizzazione alla
-cancellazione.
-Art. 17
+### II. Cancellazione dell’iscrizione
 
-II. Cancellazione
-dell’iscrizione
+###### Art. 17
 
-L’ufficio della stazione ordinaria del bestiame impegnato cancella
-l’iscrizione nei casi degli articoli 12 capoverso 4, e 13 capoverso 2.
+L’ufficio della stazione ordinaria del bestiame impegnato cancella l’iscrizione nei casi degli articoli 12 capoverso 4, e 13 capoverso 2.
 
-4. Iscrizione speciale al domicilio del pignorante
-Art. 18
-I. Iscrizione
-speciale
-1. Condizioni
+## 4. Iscrizione speciale al domicilio del pignorante
 
-Se il domicilio del pignorante si trova o viene trasferito in un circondario d’ufficio diverso da quello della stazione ordinaria del bestiame
-impegnato, l’ufficio di quest’ultima comunica l’iscrizione del pegno
-all’ufficio del domicilio del pignorante.
-Art. 19
+### I. Iscrizione <br>speciale
 
-2. Natura della
-iscrizione
+#### 1. Condizioni
 
-1 L’iscrizione viene fatta in una parte speciale del registro ed è desi-
+###### Art. 18
 
-gnata come copia.
-2 A questa parte speciale del registro sono applicabili le disposizioni
+Se il domicilio del pignorante si trova o viene trasferito in un circondario d’ufficio diverso da quello della stazione ordinaria del bestiame impegnato, l’ufficio di quest’ultima comunica l’iscrizione del pegno all’ufficio del domicilio del pignorante.
 
-dell’articolo 6.
+#### 2. Natura della iscrizione
 
-5
+###### Art. 19
 
-211.423.1
+<sup>1</sup> L’iscrizione viene fatta in una parte speciale del registro ed è designata come copia.
 
-Disposizioni di complemento e d'applicazione del CC
+<sup>2</sup> A questa parte speciale del registro sono applicabili le disposizioni dell’articolo 6.
 
-Art. 20
-II. Nuova
-iscrizione,
-modificazione e
-cancellazione
+### II. Nuova iscrizione, modificazione e cancellazione
 
-1 L’ufficio della stazione ordinaria del bestiame impegnato comunica
+###### Art. 20
 
-la nuova iscrizione, la modificazione e la cancellazione del pegno
-all’ufficio del domicilio del pignorante perchè le iscriva nel suo registro.
-2 La
+<sup>1</sup> L’ufficio della stazione ordinaria del bestiame impegnato comunica la nuova iscrizione, la modificazione e la cancellazione del pegno all’ufficio del domicilio del pignorante perchè le iscriva nel suo registro.
 
-comunicazione di una nuova iscrizione fatta in conformità
-dell’articolo 12 viene annotata come modificazione.
-Art. 21
+<sup>2</sup> La comunicazione di una nuova iscrizione fatta in conformità dell’articolo 12 viene annotata come modificazione.
 
-III. Cambiamento di
-domicilio del
-pignorante
+### III. Cambiamento di domicilio del pignorante
 
-L’ufficio della stazione ordinaria del bestiame impegnato autorizza
-l’ufficio del domicilio anteriore del pignorante a cancellare l’iscrizione
-quando il domicilio di quest’ultimo sia stato trasferito in un altro circondario.
+###### Art. 21
 
-III. Comunicazione dei tribunali e degli uffici di esecuzione
-e fallimento
-Art. 22
-I. Tribunale
+L’ufficio della stazione ordinaria del bestiame impegnato autorizza l’ufficio del domicilio anteriore del pignorante a cancellare l’iscrizione quando il domicilio di quest’ultimo sia stato trasferito in un altro circondario.
 
-Ove un tribunale abbia riconosciuto con sentenza cresciuta in giudicato che un’indicazione del registro è inesatta oppure che il pegno non
-esiste o fu annullato, ne dà comunicazione senza spese all’ufficio della
-stazione ordinaria del bestiame impegnato.
-Art. 23
+# III. Comunicazione dei tribunali e degli uffici di esecuzione e fallimento
 
-II. Uffici di
-esecuzione e
-fallimento
+## I. Tribunale
 
-Ove gli uffici non siano riuniti, l’ufficio di esecuzione e di fallimento
-informa l’ufficio della stazione ordinaria del bestiame impegnato dei
-casi nei quali il diritto di pegno o il pegno sopra un animale sono stati
-estinti in via di esecuzione forzata.
+###### Art. 22
 
-IV. Comunicazione degli uffici del registro
-1. Agli uffici di esecuzione
-Art. 24
-I. Costituzione,
-nuova iscrizione,
-rinnovo di
-iscrizione,
-modificazione e
-cancellazione
+Ove un tribunale abbia riconosciuto con sentenza cresciuta in giudicato che un’indicazione del registro è inesatta oppure che il pegno non esiste o fu annullato, ne dà comunicazione senza spese all’ufficio della stazione ordinaria del bestiame impegnato.
 
-1 Ove gli uffici non siano riuniti, l’ufficio della stazione ordinaria del
+## II. Uffici di <br>esecuzione e fallimento
 
-bestiame impegnato comunica senza indugio, per l’iscrizione, la costituzione del pegno, la nuova iscrizione, il rinnovo d’iscrizione, la modificazione e la cancellazione del pegno:
-a.
+###### Art. 23
 
-6
+Ove gli uffici non siano riuniti, l’ufficio di esecuzione e di fallimento informa l’ufficio della stazione ordinaria del bestiame impegnato dei casi nei quali il diritto di pegno o il pegno sopra un animale sono stati estinti in via di esecuzione forzata.
 
-all’ufficio d’esecuzione del luogo in cui il bestiame ha in quel
-momento la sua stazione ordinaria e
+# IV. Comunicazione degli uffici del registro
 
-211.423.1
+## 1. Agli uffici di esecuzione
 
-Pegno sul bestiame
+### I. Costituzione, nuova iscrizione, rinnovo di iscrizione, modificazione e cancellazione
 
-b.
+###### Art. 24
 
-all’ufficio d’esecuzione del luogo in cui il pignorante ha in
-quel momento il suo domicilio, se tale domicilio si trova in un
-circondario d’esecuzione diverso da quello in cui il bestiame
-impegnato ha la sua stazione ordinaria.
+<sup>1</sup>
 
-2 La comunicazione di una nuova iscrizione fatta in conformità del-
+Ove gli uffici non siano riuniti, l’ufficio della stazione ordinaria del bestiame impegnato comunica senza indugio, per l’iscrizione, la costituzione del pegno, la nuova iscrizione, il rinnovo d’iscrizione, la modificazione e la cancellazione del pegno:
 
-l’articolo 12 viene annotata come modificazione.
-3 La comunicazione fatta all’ufficio del domicilio del pignorante in
+- a. all’ufficio d’esecuzione del luogo in cui il bestiame ha in quel momento la sua stazione ordinaria e
+- b. all’ufficio d’esecuzione del luogo in cui il pignorante ha in quel momento il suo domicilio, se tale domicilio si trova in un circondario d’esecuzione diverso da quello in cui il bestiame impegnato ha la sua stazione ordinaria.
 
-conformità dell’articolo 18 si considera come rivolta eziandio all’ufficio d’esecuzione, se i due uffici sono riuniti.
-Art. 25
-II. Cambiamento
-della stazione ordinaria del
-bestiame
-impegnato o del
-domicilio del
-pignorante
+<sup>2</sup> La comunicazione di una nuova iscrizione fatta in conformità dell’articolo 12 viene annotata come modificazione.
 
-Quando la stazione ordinaria del bestiame impegnato o il domicilio del
-pignorante siano stati trasferiti in un altro circondario d’esecuzione,
-l’ufficio della stazione ordinaria del bestiame impegnato autorizza
-l’ufficio d’esecuzione della stazione ordinaria anteriore o dell’anteriore
-domicilio del pignorante a cancellare l’iscrizione.
+<sup>3</sup> La comunicazione fatta all’ufficio del domicilio del pignorante in conformità dell’articolo 18 si considera come rivolta eziandio all’ufficio d’esecuzione, se i due uffici sono riuniti.
 
-III. Indice
+### II. Cambiamento della stazione ordinaria del bestiame impegnato o del domicilio del <br>pignorante
 
-1 Nei circondari in cui gli uffici non sono riuniti, l’ufficio d’esecuzione
+###### Art. 25
 
-Art. 26
-tiene un indice delle comunicazioni che gli pervengono dall’ufficio del
-registro.
-2 Per
+Quando la stazione ordinaria del bestiame impegnato o il domicilio del pignorante siano stati trasferiti in un altro circondario d’esecuzione, l’ufficio della stazione ordinaria del bestiame impegnato autorizza l’ufficio d’esecuzione della stazione ordinaria anteriore o dell’anteriore domicilio del pignorante a cancellare l’iscrizione.
 
-questo indice si impiega il formulario (di cui all’articolo 6
-cpv. 1).
+### III. Indice
 
-3 Come annesso all’indice, l’ufficio di esecuzione tiene un elenco alfa-
+###### Art. 26
 
-betico dei pignoranti.
-4 Spetta alle autorità di vigilanza in materia di pegno sul bestiame il
+<sup>1</sup> Nei circondari in cui gli uffici non sono riuniti, l’ufficio d’esecuzione tiene un indice delle comunicazioni che gli pervengono dall’ufficio del registro.
 
-sorvegliare la tenuta dell’indice degli uffici d’esecuzione.
-Art. 27
-IV. Presa in
-considerazione
-del pegno nei
-casi di pignoramento
+<sup>2</sup> Per questo indice si impiega il formulario (di cui all’articolo 6 cpv. 1).
 
-1 Nei casi di pignoramento l’ufficio d’esecuzione deve accertare d’of-
+<sup>3</sup> Come annesso all’indice, l’ufficio di esecuzione tiene un elenco alfabetico dei pignoranti.
 
-ficio, sulla scorta dell’indice, se esista un pegno di bestiame.
-2 Ove l’ufficio d’esecuzione abbia dei dubbi fondati circa l’identità
+<sup>4</sup> Spetta alle autorità di vigilanza in materia di pegno sul bestiame il sorvegliare la tenuta dell’indice degli uffici d’esecuzione.
 
-dell’animale pignorato con quello costituito in pegno, informa per
-iscritto il creditore pignoratizio del pignoramento, fissandogli un termine per notificare le sue pretese all’ufficio d’esecuzione.
-3 Se esiste una costituzione di pegno, l’ufficio d’esecuzione l’annoterà
+### IV. Presa in <br>considerazione <br>del pegno nei <br>casi di pignoramento
 
-sul verbale di pignoramento, indicando in pari tempo il creditore pignoratizio, l’importo del credito garantito dal pegno, la data della costituzione del pegno e quella dell’iscrizione nel registro. Nel rimanente
-l’ufficio d’esecuzione deve procedere a norma degli articoli 106 e 107
+###### Art. 27
 
-7
+<sup>1</sup> Nei casi di pignoramento l’ufficio d’esecuzione deve accertare d’officio, sulla scorta dell’indice, se esista un pegno di bestiame.
 
-211.423.1
+<sup>2</sup> Ove l’ufficio d’esecuzione abbia dei dubbi fondati circa l’identità dell’animale pignorato con quello costituito in pegno, informa per iscritto il creditore pignoratizio del pignoramento, fissandogli un termine per notificare le sue pretese all’ufficio d’esecuzione.
 
-Disposizioni di complemento e d'applicazione del CC
+<sup>3</sup> Se esiste una costituzione di pegno, l’ufficio d’esecuzione l’annoterà sul verbale di pignoramento, indicando in pari tempo il creditore pignoratizio, l’importo del credito garantito dal pegno, la data della costituzione del pegno e quella dell’iscrizione nel registro. Nel rimanente l’ufficio d’esecuzione deve procedere a norma degli articoli 106 e 107 della legge federale dell’11 aprile 1889 sulla esecuzione e sul fallimento.
 
-della legge federale dell’11 aprile 188910 sulla esecuzione e sul fallimento.
+## 2. …
 
-2.11 ...
-Art. 28 a 32
+###### Art. 28 a 32[^11]
 
-3. All’assicurazione del bestiame
-Art. 33
-I. Costituzione,
-nuova iscrizione,
-rinnovo di
-iscrizione,
-modificazione e
-cancellazione
+## 3. All’assicurazione del bestiame
 
-Se l’animale costituito in pegno è assicurato, l’ufficio della stazione
-ordinaria comunica senza indugio all’assicuratore la costituzione del
-pegno, la nuova iscrizione, il rinnovo d’iscrizione, la modificazione e
-la cancellazione del pegno.
-Art. 34
+### I. Costituzione, nuova iscrizione, rinnovo di iscrizione, modificazione e cancellazione
 
-II. Indennizzo
-per danno
+###### Art. 33
 
-1 Ogni indennizzo per danno viene versato all’ufficio della stazione
+Se l’animale costituito in pegno è assicurato, l’ufficio della stazione ordinaria comunica senza indugio all’assicuratore la costituzione del pegno, la nuova iscrizione, il rinnovo d’iscrizione, la modificazione e la cancellazione del pegno.
 
-ordinaria del bestiame impegnato, onde sia trasmesso all’avente diritto.
-2 L’indennizzo è trasmesso al pignorante o al creditore pignoratizio
+### II. Indennizzo <br>per danno
 
-secondo che l’uno o l’altro provi di avervi diritto.
+###### Art. 34
 
-4. Agli interessati
-Art. 35
-I. Costituzione
-del pegno
+<sup>1</sup> Ogni indennizzo per danno viene versato all’ufficio della stazione ordinaria del bestiame impegnato, onde sia trasmesso all’avente diritto.
 
-L’ufficio della stazione ordinaria del bestiame impegnato comunica
-l’iscrizione della costituzione del pegno (art. 9 a 11) al pignorante.
-Art. 36
+<sup>2</sup> L’indennizzo è trasmesso al pignorante o al creditore pignoratizio secondo che l’uno o l’altro provi di avervi diritto.
 
-II. Nuova
-iscrizione,
-rinnovo di
-iscrizione e
-cancellazione
+## 4. Agli interessati
 
-1 Nel caso dell’articolo 12, l’ufficio della nuova stazione ordinaria del
+### I. Costituzione <br>del pegno
 
-bestiame impegnato comunica la nuova iscrizione al creditore pignoratizio.
-2 Nel caso dell’articolo 13 l’ufficio della stazione ordinaria del bestia-
+###### Art. 35
 
-me impegnato comunica il rinnovo d’iscrizione o la cancellazione al
-pignorante ed al debitore che non sia pignorante.
+L’ufficio della stazione ordinaria del bestiame impegnato comunica l’iscrizione della costituzione del pegno (art. 9 a 11) al pignorante.
 
-10
-11
+### II. Nuova iscrizione, rinnovo di iscrizione e cancellazione
 
-8
+###### Art. 36
 
-RS 281.1
-Abrogato dal n. 1 dell'all. all'O del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5217).
+<sup>1</sup> Nel caso dell’articolo 12, l’ufficio della nuova stazione ordinaria del bestiame impegnato comunica la nuova iscrizione al creditore pignoratizio.
 
-Pegno sul bestiame
+<sup>2</sup> Nel caso dell’articolo 13 l’ufficio della stazione ordinaria del bestiame impegnato comunica il rinnovo d’iscrizione o la cancellazione al pignorante ed al debitore che non sia pignorante.
 
-211.423.1
+# V. …
 
-V. Spese e tasse12
-Art. 37 a 4413
+###### Art. 37 a 44[^12]
 
-VI. Disposizioni transitorie e finali
-Art. 45 a 4714
+# VI. Disposizioni transitorie e finali
 
-I. ...
+## I. …
 
-Art. 48
-II. Disposizioni
-finali
+###### Art. 45 a 47[^13]
 
-1 Le disposizioni degli articoli 45 a 47 del presente regolamento entrano in vigore il 10 novembre 1917, tutte le altre il 1° maggio 1918.
-2 A far tempo dal 1° maggio 1918 cesseranno di aver vigore segnata-
+## II. Disposizioni <br>finali
 
-mente il regolamento del 25 aprile 191115 concernente il pegno sul
-bestiame ed il decreto del Consiglio federale del 24 aprile 191416 sul
-rilascio delle fedi di sanità pel bestiame impegnato.
+###### Art. 48
 
-12
-13
-14
-15
-16
+<sup>1</sup> Le disposizioni degli articoli 45 a 47 del presente regolamento entrano in vigore il 10 novembre 1917, tutte le altre il 1° maggio 1918.
 
-Nuovo testo giusta il n. I del DCF del 6 set. 1957, in vigore dal 1° gen. 1958
-(RU 1957 709).
-Abrogati dall’art. 6 lett. d dell’O del 4 ott. 1993 sul diritto fondiario rurale
-(RS 211.412.110).
-Disp. trans. prive d’oggetto.
-[RU 27 269]
-[RU 30 159]
+<sup>2</sup> A far tempo dal 1° maggio 1918 cesseranno di aver vigore segnatamente il regolamento del 25 aprile 1911[^14] concernente il pegno sul bestiame ed il decreto del Consiglio federale del 24 aprile 1914[^15] sul rilascio delle fedi di sanità pel bestiame impegnato.
 
-9
-
-211.423.1
-
-10
-
-Disposizioni di complemento e d'applicazione del CC
+[^1]: RS 210
+[^2]: RS 281.1
+[^3]: RS 210
+[^4]: Nuovo testo giusta il n. IV 9 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477).
+[^5]: Nuovo testo giusta il n. I dell’O del 27 mar. 1985, in vigore dal 1° gen. 1986 (RU 1985 386).
+[^6]: Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° feb. 1996 (RU 1995 5149).
+[^7]: Nuovo testo giusta l’art. 1 n. 6 del DCF del 30 dic. 1947 (RU 63 1477).
+[^8]: Nuovo testo del per. giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° feb. 1996 (RU 1995 5149).
+[^9]: Nuovo testo giusta il n. IV 9 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477).
+[^10]: Introdotto dal n. I dell’O del 25 ott. 1995, in vigore dal 1° feb. 1996 (RU 1995 5149). Nuovo testo giusta il n. IV 9 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477).
+[^11]: Abrogato dal n. 1 dell’all. all’O del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5217).
+[^12]: Abrogati dall’art. 6 lett. d dell’O del 4 ott. 1993 sul diritto fondiario rurale (RS 211.412.110).
+[^13]: Disp. trans. prive d’oggetto.
+[^14]: [RU 27 269]
+[^15]: [RU 30 159]
