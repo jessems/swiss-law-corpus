@@ -4,8 +4,8 @@ sr: "916.307"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/287"
 title: "Ordonnance du 26 mai 1999 sur la production et la mise en circulation des aliments pour animaux (Ordonnance sur les aliments pour animaux)"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/287/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-287-20060101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/287/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-287-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ des aliments pour animaux
 916.307
 
 (Ordonnance sur les aliments pour animaux)
-du 26 mai 1999 (Etat le 13 décembre 2005)
+du 26 mai 1999 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 27a, al. 2, 148a, al. 3, 158, al. 2, 160, al. 1 à 5, 161, 164 et 177 de la loi
@@ -987,7 +987,8 @@ l’aliment pour animaux.
 
 14
 
-RS 817.021.35
+[RO 1996 2983. RO 2005 6353 art. 11]. Voir actuellement l'O du DFI du 23 nov. 2005
+sur les denrées alimentaires génétiquement modifiées (RS 817.022.51)
 Introduit par le ch. I de l’O du 26 janv. 2005, en vigueur depuis le 1er mars 2005
 (RO 2005 973).
 Introduit par le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
@@ -1872,17 +1873,11 @@ Ordonnance sur les aliments pour animaux
 916.307
 
 Disposition finale de la modification du 26 janvier 2005101
-Les additifs, les aliments diététiques et les agents conservateurs d’ensilage qui ont
-été homologués conformément à l’art. 7, al. 1, ou autorisés conformément à l’art. 8,
-al. 1, avant l’entrée en vigueur de la présente modification et qui consistent en organismes génétiquement modifiés, qui contiennent de tels organismes ou qui sont produits à partir de ceux-ci, peuvent être fabriqués et mis en circulation jusqu’au 30 juin
-2006. Si la documentation complémentaire, requise pour ces aliments en vertu de
-l’art. 18, al. 2 ou 2bis, est envoyée à l’office jusqu’au 1er juillet 2006, ils peuvent être
-mis en circulation au-delà du 30 juin 2006 jusqu’à ce que une décision ait été prise
-quant à l’homologation ou l’autorisation.
 
 101
 
-RO 2005 973
+RO 2005 973. Abrogée par le ch. IV 70 de l’O du 22 août 2007 relative à la mise à jour
+formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
 27
 
