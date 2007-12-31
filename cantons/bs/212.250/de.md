@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "212.250"
 title: "Verordnung über die Aufnahme von Kindern in Heimen und Pflegefamilien"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/16568/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/16570/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3838"
 format: "pdf"
 ---
@@ -61,7 +61,7 @@ vom 23. 12. 2003 (wirksam seit 1. 1. 2004, SG 815.110).
 2)
 
 1
-1. 1. 2004 66
+1. 1. 2008 78
 
 212.250
 
@@ -106,13 +106,18 @@ Aufnahme von Pflegekindern: V
 
 2.1. Allgemeine Bestimmungen
 Voraussetzungen der Bewilligung
-§ 9.8) Die Bewilligung darf nur erteilt werden, wenn neben den allgemeinen Voraussetzungen gemäss Art. 5 bzw. Art. 6 und Art. 6a der
-Bundesverordnung folgende besonderen Voraussetzungen erfüllt sind:
+§ 9.8) Die Bewilligung darf nur erteilt werden, wenn neben den allgemeinen Voraussetzungen gemäss Art. 5 bzw. Art. 6 der Bundesverordnung folgende besonderen Voraussetzungen erfüllt sind:
 a) die Umgebung, in welcher das Pflegekind untergebracht ist, muss
 seiner körperlichen, geistigen und seelischen Entwicklung förderlich sein;
 b) die Pflegeeltern und ihre Hausgenossen dürfen nicht an einer
 Krankheit leiden, welche die Gesundheit des Kindes gefährdet;
 c) die Pflegeeltern müssen in der Lage sein, für das leibliche und seelische Wohl des Kindes zu sorgen.
+2
+Für die Aufnahme eines Kindes zum Zwecke der Adoption gemäss
+Art. 11b PAVO wird die Bewilligung nur erteilt, wenn die künftigen
+Adoptiveltern einen geeigneten Vorbereitungskurs besucht haben
+oder nachweisen können, dass sie sich anderweitig auf die Aufnahme
+eines Adoptivkindes vorbereitet haben.
 
 2.2. Tagesbetreuung
 §§ 10–12.9)
@@ -137,14 +142,14 @@ Aufnahme mehrerer Kinder
 
 8)
 
-§ 9 geändert durch Abschn. XII. der Tagesbetreuungsverordnung vom 23. 12.
-2003 (wirksam seit 1. 1. 2004, SG 815.110).
+§ 9 in der Fassung des RRB vom 15. 1. 2008 (wirksam seit 1. 1. 2008; publiziert
+am 19. 1. 2008).
 9)
 §§ 10–12 aufgehoben durch Abschn. XII. der Tagesbetreuungsverordnung vom
 23. 12. 2003 (wirksam seit 1. 1. 2004, 815.110).
 
 3
-1. 1. 2004 66
+1. 1. 2008 78
 
 212.250
 
@@ -230,7 +235,7 @@ werden. Das Erziehungsdepartement legt die Ansätze fest.
 werden.
 
 5
-1. 1. 2004 66
+1. 1. 2008 78
 
 212.250
 
