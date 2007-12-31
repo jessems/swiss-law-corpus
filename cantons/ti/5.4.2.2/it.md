@@ -3,11 +3,13 @@ jurisdiction: "TI"
 number: "5.4.2.2"
 title: "Regolamento per la ripartizione dei proventi dello Sport-toto"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/111057/it"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/111074/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20694"
 format: "pdf"
 ---
+
+5.4.2.2: R per la ripartizione dei proventi dello Sport-toto - 7 ottobre 1998
 
 5.4.2.2
 Regolamento
@@ -40,7 +42,8 @@ discipline sportive riconosciute dall’Associazione Olimpica Svizzera (AOS) ele
 Art. 2
 Il Fondo è gestito dal Dipartimento dell’educazione, della cultura e dello sport (in seguito
 Dipartimento) per il tramite dell’Amministrazione fondi Lotteria intercantonale e Sport-Toto. La quota parte
-dei proventi da destinare ai singoli settori viene determinata annualmente in sede di preventivo.1)
+[1]
+dei proventi da destinare ai singoli settori viene determinata annualmente in sede di preventivo.
 2Le competenze decisionali sugli importi dei sussidi sono attribuite come segue:
 a) all’Amministratore fino a fr. 10'000.--;
 b) al Caposezione e all’Amministratore per importi superiori a fr. 10'000.-- e fino a fr. 30'000.--;
@@ -58,7 +61,6 @@ d) acquisto di attrezzi e materiale sportivo;
 e) organizzazione di manifestazioni sportive a carattere nazionale e internazionale.
 2
 Le discipline sportive sussidiabili in base al presente Regolamento sono suddivise in tre gruppi.
-
 I gruppo
 atletica leggera
 calcio
@@ -91,7 +93,10 @@ tennis da tavolo
 vela
 attività scacchistiche
 curling
-inline hockey2)
+inline hockey
+canoa
+
+[2]
 
 3Il Consiglio di Stato può, su richiesta delle rispettive federazioni cantonali, inserire nei gruppi sopra citati
 
@@ -132,11 +137,14 @@ rispettivamente di fr. 7500.-- ciascuna.
 2La federazione che intende chiedere un sussidio annuo maggiore, ﬁno ad un massimo di fr. 10'000.-- per
 quelle del II gruppo, rispettivamente fr. 5000.-- per quelle del III, deve giustiﬁcare la sua domanda
 presentando una relazione sull’attività sportiva svolta e sui relativi costi.
-1
 
 Art. 10
+
+1
+
 Le federazioni presentano ogni anno il resoconto dell’impiego dei sussidi ricevuti, il rapporto di
-attività, la relazione finanziaria e la notifica del numero di membri delle società affiliate.3)
+[3]
+attività, la relazione finanziaria e la notifica del numero di membri delle società affiliate.
 2Il Consiglio di Stato può negare il sussidio di cui agli art. 7 e 9, quando il medesimo non è piu in rapporto
 con l’effettiva attività sportiva svolta dalla federazione e dalle società ad essa affiliate.
 Capitolo III
@@ -248,13 +256,12 @@ degli atti esecutivi del Cantone Ticino ed entra in vigore il 1° gennaio 1999.
 
 Pubblicato nel BU 1998, 314.
 
-Note:
-1)
-Cpv. modiﬁcato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 381; precedente
-modifica: BU 2002, 195.
-2)
-Cpv. modiﬁcato dal R 6.11.2007; in vigore dal 1.1.2007 - BU 2007, 669; precedenti modiﬁche:
-BU 2001, 127; BU 2005, 75..
-3)
+[1]
 
+Cpv. modiﬁcato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 381; precedente modiﬁca: BU 2002,
+195.
+[2]
+Cpv. modiﬁcato dal R 30.9.2008; in vigore dal 1.1.2008 - BU 2008, 579; precedenti modiﬁche: BU 2001, 127;
+BU 2005, 75; BU 2007, 669.
+[3]
 Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 381.
