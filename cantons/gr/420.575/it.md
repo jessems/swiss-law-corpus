@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "420.575"
 title: "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/47839/it"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/47849/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9006"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ seguenti campi:
 4) Modifica del 16 giu. 2005
 5) Modifica del 16 giu. 2005
 
-1.1.2011
+1.4.2013
 
 1
 
@@ -121,7 +121,7 @@ b) la procedura per il riconoscimento, e
 
 2
 
-1.1.2011
+1.4.2013
 
 Accordo sul riconoscimento dei diplomi scolastici e professionali
 
@@ -173,7 +173,7 @@ un'adeguata partecipazione finanziaria.
 I titolari e le titolari di un diploma riconosciuto hanno il diritto di portare
 il titolo corrispondente e garantito, nella misura in cui il regolamento di riconoscimento lo preveda in modo esplicito.
 
-1.1.2011
+1.4.2013
 
 3
 
@@ -181,9 +181,6 @@ il titolo corrispondente e garantito, nella misura in cui il regolamento di rico
 
 Documentazione,
 pubblicazione
-
-Protezione
-giuridica 2 )
 
 Accordo sul riconoscimento dei diplomi scolastici e professionali
 
@@ -194,10 +191,6 @@ documentazione sui diplomi scolastici e professionali.
 2
 I cantoni che hanno accettato l'accordo s'impegnano a pubblicare i
 regolamenti di riconoscimento sul foglio ufficiale. 1)
-Art. 10
-Ogni contestazione da parte di un cantone nei confronti dei regolamenti e
-delle decisioni prese dall'autorità di riconoscimento così come ogni
-1
 
 1) Regolamenti: per il riconoscimento dei diplomi nelle arti figurative vedi AGS
 1996, 3694; concernente il riconoscimento dei diplomi di formazione superiore in
@@ -234,17 +227,23 @@ settore prescolastico e del settore elementare FUC 2011, 11; concernente il
 riconoscimento dei diplomi delle scuole universitarie per i docenti e le docenti del
 settore secondario I FUC 2011,20; Accordo intercantonale sui contributi alle spese
 di formazione nelle scuole professionali di base (Accordo sulle scuole professionali
-di base, ASPr) FUC 2011, 28
-2) Modifica del 16 giu. 2005
+di base, ASPr) FUC 2011, 28; della CDS concernente il riconoscimento e la
+verifica delle qualifiche professionali estere in osteopatia, FUC 2012, 4089; in
+merito alla modifica dell'Ordinanza concernente le tasse della CDS, FUC 2013, 914
 
 4
 
-1.1.2011
+1.4.2013
 
 Accordo sul riconoscimento dei diplomi scolastici e professionali
 
 420.575
 
+Art. 10
+1
+Ogni contestazione da parte di un cantone nei confronti dei regolamenti e Protezione
+1)
+delle decisioni prese dall'autorità di riconoscimento così come ogni giuridica
 disputa tra cantoni può essere oggetto di un'azione di diritto pubblico al
 Tribunale federale giusta l'articolo 83, lettera b della Legge federale
 sull'organizzazione giudiziaria del 16 dicembre 1943.
@@ -265,11 +264,11 @@ Art. 11
 Chiunque si attribuisce un titolo riconosciuto ai sensi dell'articolo 8 capo- Disposizioni
 verso 4 del presente accordo, senza essere titolare di un diploma sco- penali
 lastico o professionale, o che usa un titolo che dia l'impressione che egli
-detenga un tale diploma, è punibile con l'arresto o con la multa 1). La
+detenga un tale diploma, è punibile con l'arresto o con la multa 2). La
 negligenza è pure punibile. L'azione giudiziaria spetta ai cantoni.
 Art. 12
 1
-I costi derivanti dal presente accordo sono a carico dei cantoni firmatari Costi 2 )
+I costi derivanti dal presente accordo sono a carico dei cantoni firmatari Costi 3 )
 in proporzione al numero degli abitanti. Restano riservate le disposizioni
 del capoverso 2 e del capoverso 3.
 2
@@ -282,10 +281,11 @@ disbrigo della domanda di riconoscimento.
 Il Comitato della conferenza competente fissa in un regolamento il
 montante delle singole tasse di decisione.
 
-1) La pena ammessa si conforma all'art. 4 cpv. 1 LGP (soltanto multa)
-2) Modifica del 16 giu. 2005
+1) Modifica del 16 giu. 2005
+2) La pena ammessa si conforma all'art. 4 cpv. 1 LGP (soltanto multa)
+3) Modifica del 16 giu. 2005
 
-1.1.2011
+1.4.2013
 
 5
 
@@ -349,7 +349,7 @@ diploma ottenuto, la data e il luogo dove è stato rilasciato, nonché eventuali
 
 6
 
-1.1.2011
+1.4.2013
 
 Accordo sul riconoscimento dei diplomi scolastici e professionali
 
@@ -403,7 +403,7 @@ dalla Confederazione 2).
 1) Posto in vigore dalla CDPE il 27 ott. 1994 con effetto al 1° gen. 1995
 2) Approvato dal DFI il 24 nov. 1994
 
-1.1.2011
+1.4.2013
 
 7
 
@@ -443,7 +443,7 @@ Hans Ulrich Stöckling Hans Ambühl
 
 8
 
-1.1.2011
+1.4.2013
 
 Accordo sul riconoscimento dei diplomi scolastici e professionali
 
@@ -474,6 +474,6 @@ fisioterapista
 igienista dentale
 operatore sociosanitario
 
-1.1.2011
+1.4.2013
 
 9
