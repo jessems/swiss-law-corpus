@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "145.110"
 title: "Personal- und Besoldungsverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/84510/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/84511/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17115"
 format: "pdf-layout"
 ---
@@ -45,80 +45,86 @@ Begriffe wie Mitarbeiter, Beamte und Angestellte beziehen sich in gleicher Weise
 
 <sup>2</sup> Im Stellenplan sind die auf Dauer benötigten Stellen enthalten.
 
-###### § 5 Ausschreibung
+###### § 5[^6] Besetzung offener Stellen
 
-<sup>1</sup> Freie Stellen, die im Stellenplan enthalten sind, werden zur Bewerbung öffentlich ausgeschrieben.
+<sup>1</sup> Freie Stellen werden zur Bewerbung grundsätzlich öffentlich ausgeschrieben.
 
-<sup>2</sup> Der Regierungsrat kann begründete Ausnahmen gestatten.
+<sup>2</sup> Die Anstellungsbehörde kann in begründeten Fällen auf die öffentliche Ausschreibung verzichten und die Stelle in einem internen Bewerbungsverfahren besetzen.
 
-# II. Arbeitsverhältnis der Beamten und Angestellten[^6]
+<sup>3</sup> Bleibt eine Ausschreibung ohne Erfolg oder ist deren Ergebnis ungenügend, kann die Anstellungsbehörde die Stelle auf dem Berufungsweg besetzen.
 
-## 1. Rechtsnatur[^7]
+# II. Arbeitsverhältnis der Beamten und Angestellten[^7]
 
-###### § 6[^8] Grundsätze
+## 1. Rechtsnatur[^8]
+
+###### § 6[^9] Grundsätze
 
 <sup>1</sup> Das Arbeitsverhältnis ist öffentlich-rechtlich.
 
 <sup>2</sup> Kann dieser Verordnung oder ihren Vollzugserlassen keine Vorschrift entnommen werden, gilt ergänzend das Obligationenrecht.
 
-## 2. Beamte[^9]
+## 2. Beamte[^10]
 
-###### § 7[^10] Begründung
+###### § 7[^11] Begründung
 
 <sup>1</sup> Das Arbeitsverhältnis der Beamten wird mit der Wahl durch den Kantonsrat begründet.
 
 <sup>2</sup> Der Regierungsrat nimmt die Einreihung der Beamten in die Lohnklassen vor und entscheidet über die erstmalige Einweisung in die Lohnstufen sowie über die Beförderung in den Lohnklassen und Lohnstufen.
 
-###### § 8[^11] Amtsdauer
+###### § 8[^12] Amtsdauer
 
 Das Arbeitsverhältnis der Beamten dauert unabhängig vom Stellenantritt bis zum Ablauf der jeweiligen Amtsperiode des Regierungsrates.
 
-###### § 9[^12] Beendigung – a) Ablauf der Amtsdauer
+###### § 9[^13] Beendigung – a) Ablauf der Amtsdauer
 
 Das Arbeitsverhältnis der Beamten endet mit Ablauf der Amtsperiode. Wiederwahl ist möglich.
 
-###### § 10[^13] b) vorzeitige Beendigung
+###### § 10[^14] b) vorzeitige Beendigung
 
 Beamte können vom Kantonsrat auf Gesuch hin entlassen werden.
 
-###### § 11[^14] c) aus wichtigen Gründen
+###### § 11[^15] c) aus wichtigen Gründen
 
 Der Kantonsrat kann das Arbeitsverhältnis von Beamten vor Ablauf der Amtsdauer auflösen, wenn wichtige Gründe vorliegen.
 
-## 3. Angestellte[^15]
+## 3. Angestellte[^16]
 
-###### § 12[^16] Begründung
+###### § 12[^17] Begründung
 
 | Vertrag | a) |
 |---|---|
 
 Das Arbeitsverhältnis der Angestellten wird durch schriftlichen Vertrag begründet.
 
-###### § 13[^17] b) Anstellungsbehörde
+###### § 13[^18] b) Anstellungsbehörde
 
-<sup>1</sup> Der Regierungsrat und die Gerichte stellen die Angestellten an, die in einem unbefristeten Arbeitsverhältnis und während mindestens der Hälfte der Normalarbeitszeit tätig sind.
+<sup>1</sup> Anstellungsbehörde sind der Regierungsrat und die Gerichte.
 
-<sup>2</sup> Die Vorsteher der Departemente und Anstalten sowie die Präsidenten der Gerichte stellen die Angestellten an, die in einem befristeten Arbeitsverhältnis oder während weniger als der Hälfte der Normalarbeitszeit tätig sind. Sie schliessen mit Auszubildenden die Verträge ab.
+<sup>2</sup> Sie können ihre Kompetenzen als Anstellungsbehörde an die Vorsteher der Departemente und Anstalten, die Amtsvorsteher, die Präsidenten der Gerichte sowie an das Personalamt delegieren. Davon ausgenommen ist die Anstellung von Führungskräften I und II gemäss Einreihungsplan.
 
-###### § 14[^18] c) Anforderungen
+###### § 14[^19] c) Anforderungen
 
 <sup>1</sup> Die Begründung eines Arbeitsverhältnisses setzt die fachliche und persönliche Eignung für die Stelle voraus.
 
 <sup>2</sup> Die Gesetzgebung und die Anstellungsbehörde können weitere Voraussetzungen für die Anstellung verlangen, die in die Ausschreibung aufzunehmen sind.
 
-###### § 15[^19] Dauer unbefristet a)
+###### § 15[^20] Dauer unbefristet a)
 
 Das Arbeitsverhältnis der Angestellten ist in der Regel unbefristet.
 
-###### § 16[^20] b) befristet
+###### § 16[^21] b) befristet
 
 Wird ein befristetes Arbeitsverhältnis begründet und beträgt die Dauer über zwei Jahre, kann es wie ein unbefristetes Arbeitsverhältnis gekündigt werden.
 
-###### § 17[^21] c) Probeverhältnis
+###### § 17[^22] c) Probeverhältnis
 
-Die ersten drei Monate des Arbeitsverhältnisses gelten als Probezeit. Während der Probezeit beträgt die Kündigungsfrist beidseitig sieben Tage auf das Ende einer Woche.
+<sup>1</sup> Die ersten drei Monate des Arbeitsverhältnisses gelten als Probezeit.
 
-###### § 18[^22] Beendigung
+<sup>2</sup> Die Probezeit kann durch schriftliche Vereinbarung oder durch Entscheid der Anstellungsbehörde auf höchstens sechs Monate verlängert werden.
+
+<sup>3</sup> Während der ersten drei Monate der Probezeit beträgt die Kündigungsfrist beidseitig sieben Tage auf das Ende einer Woche, danach 14 Tage auf das Ende einer Woche.
+
+###### § 18[^23] Beendigung
 
 <sup>1</sup> Die Anstellungsbehörde und der Mitarbeiter können das Arbeitsverhältnis im gegenseitigen Einvernehmen auf jeden Zeitpunkt ändern oder beendigen.
 
@@ -135,22 +141,22 @@ Die ersten drei Monate des Arbeitsverhältnisses gelten als Probezeit. Während 
 - c) Erreichen der Altersgrenze am Letzten des Monats, in welchem der Mitarbeiter das 65. Altersjahr vollendet;
 - d) Tod.
 
-###### § 19[^23] Kündigung – a) Form
+###### § 19[^24] Kündigung – a) Form
 
 Das Arbeitsverhältnis kann seitens des Mitarbeiters oder seitens der Anstellungsbehörde schriftlich gekündigt werden.
 
-###### § 20[^24] b) Fristen
+###### § 20[^25] b) Fristen
 
 <sup>1</sup> Die Fristen für die Kündigung betragen beidseitig nach Ablauf der Probezeit:
 
 - a) im ersten Anstellungsjahr ein Monat;
 - b) ab zweitem Anstellungsjahr drei Monate.
 
-<sup>2</sup> Im Anstellungsvertrag kann ausnahmsweise eine längere Kündigungsfrist vereinbart werden.
+<sup>2</sup> Im Anstellungsvertrag kann in begründeten Fällen eine längere Kündigungsfrist von maximal sechs Monaten vereinbart werden.
 
 <sup>3</sup> Das Arbeitsverhältnis kann jeweils auf Ende eines Monats beendigt werden.
 
-###### § 21[^25] Kündigungsschutz Verfahren a)
+###### § 21[^26] Kündigungsschutz Verfahren a)
 
 <sup>1</sup> Will die Anstellungsbehörde einem Mitarbeiter kündigen, hat sie ihm zuerst das rechtliche Gehör zu gewähren.
 
@@ -158,7 +164,7 @@ Das Arbeitsverhältnis kann seitens des Mitarbeiters oder seitens der Anstellung
 
 <sup>3</sup> Bevor einem Mitarbeiter nach Ablauf der Probezeit gekündigt werden kann, der nicht geeignet ist, seine Aufgabe zu erfüllen oder dessen Leistung und Verhalten nicht befriedigen, sind ihm die Beanstandungen durch eine Mitarbeiterbeurteilung vorzuhalten und ist ihm eine Bewährungsfrist von mindestens drei Monaten anzusetzen.
 
-###### § 21a[^26] b) sachlicher Kündigungsschutz
+###### § 21a[^27] b) sachlicher Kündigungsschutz
 
 <sup>1</sup> Die Kündigung durch die Anstellungsbehörde darf nicht missbräuchlich sein nach den Bestimmungen des Obligationenrechts und setzt einen sachlich zureichenden Grund voraus.
 
@@ -170,7 +176,7 @@ Das Arbeitsverhältnis kann seitens des Mitarbeiters oder seitens der Anstellung
 - d) ein Mitarbeiter eine strafbare Handlung begangen hat, die nach Treu und Glauben mit der ordnungsgemässen Aufgabenerfüllung nicht vereinbar ist;
 - e) eine Stelle aufgehoben oder in Bezug auf den Aufgaben-, Kompetenz- oder Verantwortungsbereich umgestaltet wird und der Mitarbeiter nicht bereit ist, die umgestaltete Stelle oder eine andere zumutbare Stelle anzunehmen oder wenn es nicht möglich ist, dem Mitarbeiter eine andere zumutbare Stelle anzubieten.
 
-###### § 21b[^27] c) zeitlicher Kündigungsschutz
+###### § 21b[^28] c) zeitlicher Kündigungsschutz
 
 <sup>1</sup> Die Anstellungsbehörde darf nach Ablauf der Probezeit das Arbeitsverhältnis nicht kündigen:
 
@@ -181,31 +187,31 @@ Das Arbeitsverhältnis kann seitens des Mitarbeiters oder seitens der Anstellung
 
 <sup>2</sup> Ist die Kündigung vor Beginn einer Sperrfrist erfolgt, aber die Kündigungsfrist bis zum Beginn der Sperrfrist noch nicht abgelaufen, so wird die Kündigungsfrist bis zum Ablauf der Sperrfrist unterbrochen.
 
-###### § 21c[^28] Auflösung aus wichtigen Gründen
+###### § 21c[^29] Auflösung aus wichtigen Gründen
 
 <sup>1</sup> Das Arbeitsverhältnis kann aus wichtigen Gründen jederzeit aufgelöst werden. Die Auflösung hat schriftlich und mit Begründung zu erfolgen.
 
 <sup>2</sup> Als wichtiger Grund gilt jeder Umstand, bei dessen Vorhandensein nach Treu und Glauben die Fortsetzung des Arbeitsverhältnisses nicht zumutbar ist.
 
-###### § 21d[^29] Vorzeitige Pensionierung – a) Zeitpunkt
+###### § 21d[^30] Vorzeitige Pensionierung – a) Zeitpunkt
 
 <sup>1</sup> Die Mitarbeiter können sich nach Vollendung des 59. Altersjahres unter Einhaltung der Kündigungsfrist vorzeitig pensionieren lassen.
 
 <sup>2</sup> Die Anstellungsbehörde kann einen Mitarbeiter nach Vollendung des 63. Altersjahres und im gegenseitigen Einvernehmen in den vorzeitigen Ruhestand versetzen.
 
-###### § 21e[^30] b) Überbrückungsrente
+###### § 21e[^31] b) Überbrückungsrente
 
-<sup>1</sup> Mitarbeiter, die sich vorzeitig pensionieren lassen oder die vorzeitig in den Ruhestand versetzt werden, haben frühestens ab Vollendung des 63. Altersjahres Anspruch auf eine monatliche Überbrückungsrente, wenn sie nach Massgabe der Verordnung über die Pensionskasse des Kantons Schwyz[^31] eine ganze Altersrente erhalten. Der Anspruch erlischt mit Erreichen des ordentlichen AHV-Rentenalters.
+<sup>1</sup> Mitarbeiter, die sich vorzeitig pensionieren lassen oder die vorzeitig in den Ruhestand versetzt werden, haben frühestens ab Vollendung des 63. Altersjahres Anspruch auf eine monatliche Überbrückungsrente, wenn sie nach Massgabe der Verordnung über die Pensionskasse des Kantons Schwyz[^32] eine ganze Altersrente erhalten. Der Anspruch erlischt mit Erreichen des ordentlichen AHV-Rentenalters.
 
 <sup>2</sup> Die Höhe der Überbrückungsrente entspricht grundsätzlich der maximalen AHV-Altersrente, multipliziert mit dem durchschnittlichen Beschäftigungsgrad beim Kanton während der letzten zehn Jahre vor der Pensionierung. Besteht ein Anspruch auf eine Viertelrente, eine halbe Rente oder eine Dreiviertelrente der Eidg. Invalidenversicherung, entspricht die Höhe der Überbrückungsrente drei Vierteln, der Hälfte bzw. einem Viertel davon. Besteht ein Anspruch auf eine ganze Rente der Eidg. Invalidenversicherung, entfällt der Anspruch auf eine Überbrückungsrente.
 
-###### § 21f[^32] Folgen einer unzulässigen Kündigung oder Auflösung
+###### § 21f[^33] Folgen einer unzulässigen Kündigung oder Auflösung
 
 <sup>1</sup> Eine Kündigung, die während einer Sperrfrist nach § 21b ausgesprochen wird, ist nichtig und entfaltet keine Rechtswirkung.
 
 <sup>2</sup> Ist eine Kündigung missbräuchlich nach den Bestimmungen des Obligationenrechts, ist eine Kündigung ohne sachlich zureichenden Grund nach § 21a Abs. 2 oder in Missachtung der Verfahrensvorschriften nach § 21 ausgesprochen worden oder ist eine fristlose Entlassung nach § 21c ohne wichtigen Grund erfolgt, entstehen finanzielle Ansprüche nach § 21g, sofern der betroffene Mitarbeiter nicht wiedereingestellt wird. Hingegen kann in diesen Fällen kein Anspruch auf die Fortführung des Arbeitsverhältnisses abgeleitet werden.
 
-###### § 21g[^33] Abfindung und Entschädigung
+###### § 21g[^34] Abfindung und Entschädigung
 
 <sup>1</sup> Wird ein Arbeitsverhältnis auf Veranlassung der Anstellungsbehörde im gegenseitigen Einvernehmen beendigt, wird ein Mitarbeiter vorzeitig in den Ruhestand versetzt oder kann einem Mitarbeiter, dessen Stelle aufgehoben wird, keine andere zumutbare Stelle angeboten werden, erhält der betroffene Mitarbeiter eine Abfindung.
 
@@ -213,23 +219,23 @@ Das Arbeitsverhältnis kann seitens des Mitarbeiters oder seitens der Anstellung
 
 <sup>3</sup> Ist eine Kündigung missbräuchlich nach den Bestimmungen des Obligationenrechts, ist eine Kündigung ohne sachlich zureichenden Grund nach § 21a Abs. 2 oder in Missachtung der Verfahrensvorschriften nach § 21 ausgesprochen worden oder ist eine fristlose Entlassung nach § 21c ohne wichtigen Grund erfolgt, hat der betroffene Mitarbeiter Anspruch auf eine Abfindung nach Abs. 2 und auf eine zusätzliche Entschädigung, die höchstens dem letzten halben Jahreslohn entspricht.
 
-###### § 21h[^34] Ausnahmen Lehrpersonen a)
+###### § 21h[^35] Ausnahmen Lehrpersonen a)
 
 In den Vollzugserlassen wird die Anpassung des Arbeitsverhältnisses der Lehrpersonen von kantonalen Schulen an die Anforderungen des Schulbetriebes geregelt.
 
-###### § 21i[^35] b) Auszubildende
+###### § 21i[^36] b) Auszubildende
 
 <sup>1</sup> Die Departemente, Anstalten und Gerichte können Praktikanten und Lehrlinge ausbilden und das Ausbildungsverhältnis vertraglich regeln.
 
 <sup>2</sup> Für Lehrlinge wird ein Lehrvertrag nach Obligationenrecht abgeschlossen.
 
-# III. Rechte und Pflichten der Beamten und Angestellten[^36]
+# III. Rechte und Pflichten der Beamten und Angestellten[^37]
 
 ###### § 22 Besoldung und Versicherung
 
 Der Mitarbeiter hat Anspruch auf Besoldung und wird gegen die wirtschaftlichen Folgen von Unfall, Invalidität, Alter und Tod versichert.
 
-###### § 23[^37] Ferien
+###### § 23[^38] Ferien
 
 <sup>1</sup> Der Ferienanspruch der Mitarbeiter beträgt jährlich:
 
@@ -271,7 +277,7 @@ Die Verbandsfreiheit ist gewährleistet. Die Mitarbeiter können insbesondere Pe
 
 <sup>2</sup> Er kann verlangen, dass falsche persönliche Daten berichtigt und unvollständige ergänzt werden.
 
-###### § 29[^38] Arbeitszeugnis
+###### § 29[^39] Arbeitszeugnis
 
 <sup>1</sup> Der Mitarbeiter kann jederzeit vom Vorgesetzten ein Zeugnis verlangen, das sich über Art und Dauer des Arbeitsverhältnisses sowie über Leistung und Verhalten ausspricht.
 
@@ -285,7 +291,7 @@ Die Verbandsfreiheit ist gewährleistet. Die Mitarbeiter können insbesondere Pe
 
 <sup>3</sup> Der Mitarbeiter untersteht im Rahmen der Gesetzgebung dem dienstlichen und fachlichen Weisungsrecht seiner Vorgesetzten.
 
-###### § 30a[^39] Verweis
+###### § 30a[^40] Verweis
 
 <sup>1</sup> Bei Arbeitspflichtverletzungen kann die Anstellungsbehörde einen Verweis aussprechen.
 
@@ -314,11 +320,11 @@ Die Verbandsfreiheit ist gewährleistet. Die Mitarbeiter können insbesondere Pe
 
 <sup>2</sup> In den Vollzugserlassen wird die Kompensation als Regelfall und die Vergütung von Überstunden als Ausnahme geregelt.
 
-###### § 34[^40] c) Teilzeitarbeit
+###### § 34[^41] c) Teilzeitarbeit
 
 Die Anstellungsbehörde kann die Normalarbeitszeit im Einzelfall verkürzen oder eine Stelle mit mehreren Mitarbeitern besetzen, wenn es der Dienstbetrieb gestattet.
 
-###### § 35[^41] Amtsgeheimnis
+###### § 35[^42] Amtsgeheimnis
 
 <sup>1</sup> Die Mitarbeiter sind verpflichtet, über Angelegenheiten zu schweigen, die ihnen in ihrer amtlichen Stellung zur Kenntnis gelangen und an denen ein öffentliches Geheimhaltungsinteresse oder ein Persönlichkeitsschutzinteresse besteht oder die gemäss besonderer Vorschrift geheim zu halten sind. Die Geheimhaltungspflicht gilt auch nach Beendigung des Arbeitsverhältnisses.
 
@@ -333,84 +339,105 @@ Die Anstellungsbehörde kann die Normalarbeitszeit im Einzelfall verkürzen oder
 
 Dem Mitarbeiter ist es untersagt, für sich oder Dritte im Zusammenhang mit seiner Aufgabenerfüllung Geschenke oder andere Vorteile zu fordern, anzunehmen oder versprechen zu lassen.
 
-###### § 37[^42]
+###### § 37[^43]
 
-###### § 38[^43] Wohnsitz
+###### § 38[^44] Wohnsitz
 
 <sup>1</sup> Der Mitarbeiter kann von der Anstellungsbehörde verpflichtet werden, aus dienstlichen Gründen im Kanton zu wohnen.
 
 <sup>2</sup> Dabei kann angeordnet werden, dass der Mitarbeiter einen bestimmten Wohnsitz zu nehmen oder eine Dienstwohnung zu beziehen hat.
 
-###### § 39[^44] Nebenbeschäftigung
+###### § 39[^45] Nebenbeschäftigung
 
 <sup>1</sup> Der Mitarbeiter darf keine Nebenbeschäftigungen ausüben, die seine Aufgabenerfüllung beeinträchtigen können. Die Anstellungsbehörde kann aus wichtigen Gründen Ausnahmen bewilligen.
 
 <sup>2</sup> In den Vollzugserlassen wird die Bewilligungspflicht, die Beanspruchung von Arbeitszeit und die Ablieferung von Entschädigungen und Besoldungsbeiträgen Dritter geregelt.
 
-###### § 40 Fort- und Weiterbildung
+###### § 40[^46] Aus- und Weiterbildung
 
-<sup>1</sup> Der Kanton fördert die Fort- und Weiterbildung seiner Mitarbeiter.
+<sup>1</sup> Der Kanton fördert die Aus- und Weiterbildung seiner Mitarbeiter.
 
 <sup>2</sup> In den Vollzugserlassen wird die Beanspruchung von Arbeitszeit und die Übernahme der Kosten geregelt.
 
 # IV. Besoldung
 
-###### § 41[^45] Lohn – a) Lohntabelle
+###### § 41[^47] Bestandteile
 
-<sup>1</sup> Der Jahreslohn der Mitarbeiter beträgt für die gesamte Normalarbeitszeit nach Lohnklassen und Lohnstufen:
+Die Besoldung setzt sich aus dem Lohn gemäss §§ 42f. sowie allfälligen Zulagen gemäss §§ 50 bis 53 zusammen.
 
-| Lohnklasse Grundlohn 1. Maximum | 2. Maximum | 3. Maximum |
-|---|---|---|
-| 100 % 124.0 % | 144.0 % | 159.0 % |
-| Lohnstufe E0 Lohnstufe E8 | Lohnstufe A8 | Lohnstufe Q6 |
+###### § 42[^48] Lohnsysteme – a) Allgemeines Lohnsystem
 
-Jahreslohn in Franken
+<sup>1</sup> Der Jahreslohn der Mitarbeiter beträgt für die gesamte Normalarbeitszeit nach der Allgemeinen Lohntabelle (Anhang). Die Lohnsätze entsprechen dem Landesindex der Konsumentenpreise von 158.3 Punkten (Basisindex Dezember 1982 = 100).
 
-1 41356 51282 59553 65757 2 43049 53381 61990 68448 3 44851 55616 64586 71314 4 46763 57986 67339 74353 5 48784 60492 70248 77567 6 50914 63133 73315 80952 7 53153 65910 76540 84513 8 55502 68821 79923 88248 9 57960 71869 83461 92154 10 60526 75052 87157 96236 11 63202 78370 91012 100492 12 65988 81825 95022 104920 13 68882 85413 99191 109523 14 71886 89138 103516 114299 15 74998 92999 107998 119248 16 78221 96995 112638 124372 17 81553 101126 117436 129669 18 84994 105393 122391 135140 19 88544 109794 127503 140784 20 92203 114331 132772 146603 21 95972 119004 138199 152594 22 99849 123813 143782 158760 23 103836 128756 149524 165099 24 107932 133836 155423 171612 25 112138 139050 161477 178298 26 116453 144400 167690 185159 27 120876 149887 174061 192193 28 125409 155507 180590 199400 29 130051 161264 187274 206782
+<sup>2</sup> Dem Grundlohn (Lohnstufe E0; 100%) sind drei Lohnstufen vorangestellt, die als Anlaufstufen in drei Schritten von je 3 % durchlaufen werden.
 
-<sup>2</sup> Die Lohnansätze entsprechen dem Landesindex der Konsumentenpreise von 155.5 Punkten (Basisindex Dezember 1982 = 100).
+<sup>3</sup> Das 1. Maximum (Lohnstufe E8; 124%) wird über Erfahrungsstufen in acht Schritten von je 3 % erreicht.
 
-###### § 42 b) Anlaufstufen
+<sup>4</sup> Das 2. Maximum (Lohnstufe A8; 144%) wird über Aufstiegsstufen in acht Schritten von je 2.5 % erreicht.
 
-Dem Grundlohn (Lohnstufe EO) sind drei Lohnstufen vorangestellt, die als Anlaufstufen in drei gleich grossen Einjahresschritten von je 3 Prozent durchlaufen werden. In die Anlaufstufen werden Mitarbeiter eingewiesen, die von der Vorbildung oder Erfahrung her die Anforderungen ihrer Funktion noch nicht ganz erfüllen können.
+<sup>5</sup> Das 3. Maximum (Lohnstufe Q6; 159%) wird über Qualifikationsstufen in sechs Schritten von je 2.5 % erreicht.
 
-###### § 43 c) Stufenanstieg
+###### § 43[^49] b) Kaderlohnsystem
 
-<sup>1</sup> Das 1. Maximum (Lohnstufe E8) wird über Erfahrungsstufen in acht gleich grossen Einjahresschritten von je 3 Prozent erreicht. Wenn Leistung und Verhalten als gut beurteilt werden, steigt der Mitarbeiter jedes Jahr in die nächste Lohnstufe auf.
+<sup>1</sup> Der Jahreslohn der Kadermitarbeiter richtet sich für die gesamte Normalarbeitszeit nach der Kaderlohntabelle (Anhang). Die Lohnansätze entsprechen dem Landesindex der Konsumentenpreise von 155.5 Punkten (Basisindex Dezember 1982 = 100).
 
-<sup>2</sup> Das 2. Maximum (Lohnstufe A8) wird über Aufstiegsstufen in acht gleich grossen Schritten von je 2,5 Prozent erreicht. Wenn Leistung und Verhalten als sehr gut beurteilt werden, steigt der Mitarbeiter in die nächste Lohnstufe auf.
+<sup>2</sup> Als Kadermitarbeiter gelten die Führungskräfte I bis III gemäss Einreihungsplan. Der Regierungsrat kann weitere Mitarbeiter mit Führungsfunktion als Kadermitarbeiter anerkennen.
 
-<sup>3</sup> Das 3. Maximum (Lohnstufe Q6) wird über Qualifikationsstufen in sechs gleich grossen Schritten von je 2,5 Prozent erreicht. Wenn Leistung und Verhalten als ausgezeichnet beurteilt werden, steigt der Mitarbeiter in die nächste Lohnstufe auf.
+<sup>3</sup> Jede Kaderlohnklasse ist in zwei Bandbreitenbereiche unterteilt. Die Bandbreitenwerte reichen
 
-###### § 44[^46] Einreihung – a) Einreihungsplan
+- a) im Erfahrungsbereich (E-Bereich) von 100% bis 126.5%;
+- b) im Qualifikationsbereich (Q-Bereich) von 127% bis 169%.
 
-<sup>1</sup> Der Regierungsrat setzt den Einreihungsplan nach Funktionen und Lohnklassen fest.
+###### § 44[^50] Einreihung und Einweisung – a) Einreihungsplan
 
-<sup>2</sup> Die Anstellungsbehörde nimmt im Rahmen des Einreihungsplanes und der Vollzugserlasse die Einreihung der einzelnen Stellen in die Lohnklassen vor.
+<sup>1</sup> Der Regierungsrat setzt den Einreihungsplan nach Funktionen und Lohnklassen fest. Der Einreihungsplan ist in die Vollzugserlasse aufzunehmen.
 
-<sup>3</sup> Der Einreihungsplan ist in die Vollzugserlasse aufzunehmen.
+<sup>2</sup> Die Anstellungsbehörde nimmt im Rahmen des Einreihungsplanes und der Vollzugserlasse auf der Grundlage der Arbeitsplatzbewertung die Einreihung der einzelnen Stellen in die Lohnklassen vor.
 
-###### § 45[^47] b) Einzeleinweisung
+###### § 45[^51] b) Einzeleinweisung
 
-Die Anstellungsbehörde entscheidet auf Grund der Vorbildung und der beruflichen Erfahrung über die erstmalige Einweisung eines Mitarbeiters in die Lohnstufe.
+<sup>1</sup> Die Anstellungsbehörde entscheidet auf Grund der Vorbildung sowie der beruflichen und ausserberuflichen Kenntnisse und Erfahrungen über die erstmalige Einweisung eines Mitarbeiters in die Lohnstufen oder Bandbreitenbereiche.
 
-###### § 46[^48] Beförderung – a) Lohnklasse
+<sup>2</sup> In die Anlaufstufen werden Mitarbeiter eingewiesen, die von der Vorbildung oder Erfahrung her die Anforderungen ihrer Funktion noch nicht ganz erfüllen können.
 
-Die Anstellungsbehörde entscheidet im Rahmen des Einreihungsplanes über die Beförderung eines Mitarbeiters in eine höhere Lohnklasse, wenn sein Aufgaben-, Kompetenz- und Verantwortungsbereich erweitert wird.
+###### § 46[^52] Neueinreihung – a) Voraussetzungen
 
-###### § 47[^49] b) Lohnstufe
+Der Mitarbeiter kann in eine andere Lohnklasse eingereiht werden, wenn sein Aufgaben-, Kompetenz- oder Verantwortungsbereich verändert wird.
 
-<sup>1</sup> Die Anstellungsbehörde entscheidet über die Beförderung eines Mitarbeiters in den Lohnstufen.
+###### § 46a[^53] b) Zuständigkeit
 
-<sup>2</sup> Die Beförderung in den Anlauf- und Erfahrungsstufen erfolgt jährlich, sofern nicht gegenteilig entschieden wird.
+Zuständig für die Neueinreihung ist die Anstellungsbehörde. Sie trifft ihre Entscheidung im Rahmen des Einreihungsplanes und auf der Grundlage der Arbeitsplatzbewertung.
 
-<sup>3</sup> Die Beförderung in den Aufstiegsstufen setzt eine sehr gute, die Beförderung in den Qualifikationsstufen eine ausgezeichnete Beurteilung des Mitarbeiters durch die Vorgesetzten voraus. Die Beförderung wird in der Regel um eine, in Ausnahmefällen um mehr als eine Lohnstufe vorgenommen. Sie erfolgt ohne Bindung an Einjahresschritte jeweils auf den 1. Januar.
+###### § 47[^54] Beförderung – a) Voraussetzungen
 
-<sup>4</sup> Wenn es eine ungünstige Entwicklung des Finanzhaushaltes erfordert, kann der Regierungsrat vorübergehend die Beförderung in den Lohnstufen nach Abs. 2 einschränken.
+<sup>1</sup> Der Mitarbeiter kann befördert werden, wenn die Beurteilung von Leistung und Verhalten eine Lohnerhöhung rechtfertigt. Eine Beförderung ist einmal pro Jahr möglich.
 
-###### § 48[^50] Teuerungsausgleich
+<sup>2</sup> In den Lohnstufen besteht die Beförderung in einem Anstieg um eine halbe bis zwei Lohnstufen.
 
-<sup>1</sup> Der Regierungsrat passt die Lohnansätze nach § 41 der Teuerung an. Er berücksichtigt dabei angemessen das wirtschaftliche Umfeld, den Finanzhaushalt und den allenfalls in den Vorjahren nicht gewährten Teuerungsausgleich.
+<sup>3</sup> In den Anlauf- und Erfahrungsstufen steigt der Mitarbeiter jedes Jahr um mindestens eine Lohnstufe auf. Die Beförderung bleibt aus, wenn Leistung und Verhalten nicht den Anforderungen entsprechen. Bei herausragenden Leistungen kann der Mitarbeiter um zwei Lohnstufen befördert werden.
+
+<sup>4</sup> In den Bandbreitenbereichen erfolgt die Beförderung in ganzen oder halben Prozentpunkten des Grundlohns. Sie besteht in einem Anstieg um
+
+- a) maximal 6 Prozentpunkte im Erfahrungsbereich;
+- b) maximal 5 Prozentpunkte im Qualifikationsbereich.
+
+###### § 47a[^55] b) Zuständigkeit
+
+<sup>1</sup> Der Regierungsrat regelt die Zuständigkeit für die Beförderung.
+
+<sup>2</sup> Er legt fest, welche Gesamtsumme für Beförderungen zur Verfügung steht und teilt den Departementen, Anstalten und Gerichten ihre Anteile zu. Er berücksichtigt dabei das wirtschaftliche Umfeld sowie den Finanzhaushalt.
+
+###### § 47b[^56] c) Mitarbeiterbeurteilung
+
+<sup>1</sup> Die Vorgesetzten beurteilen Leistung und Verhalten der ihnen unterstellten Mitarbeiter. Sie führen mit ihnen periodisch Gespräche, bei denen die Beurteilung besprochen wird und Ziele für die nächste Beurteilungsperiode schriftlich vereinbart werden.
+
+<sup>2</sup> Ist ein Mitarbeiter mit der Beurteilung durch den Vorgesetzten nicht einverstanden, kann er deren Überprüfung verlangen.
+
+<sup>3</sup> Der Regierungsrat regelt Zuständigkeiten und Verfahren der Mitarbeiterbeurteilung und der Überprüfung.
+
+###### § 48[^57] Teuerungsausgleich
+
+<sup>1</sup> Der Regierungsrat passt die Lohnansätze nach §§ 42 f. der Teuerung an. Er berücksichtigt dabei angemessen das wirtschaftliche Umfeld, den Finanzhaushalt und den allenfalls in den Vorjahren nicht gewährten Teuerungsausgleich.
 
 <sup>2</sup> Ein Teuerungsausgleich wird Ende Jahr für das folgende Kalenderjahr festgesetzt. Es wird Bezug genommen auf den Stand des Landesindexes der Konsumentenpreise von Ende November.
 
@@ -418,27 +445,41 @@ Die Anstellungsbehörde entscheidet im Rahmen des Einreihungsplanes über die Be
 
 Der Jahreslohn wird in 13 gleichen Teilbeträgen ausbezahlt. Vor jedem Monatsende wird ein Teilbetrag und im Monat November zusätzlich ein Teilbetrag als 13. Monatslohn ausbezahlt.
 
-###### § 50[^51] Leistungszulage
+###### § 50[^58] Leistungszulage
 
-<sup>1</sup> Die Anstellungsbehörde kann gestützt auf die Beurteilung durch die Vorgesetzten einzelnen Mitarbeitern für besondere Leistungen eine Leistungszulage ausrichten. Die Leistungszulage wird jeweils für ein Jahr zugesprochen und wird nicht in den anrechenbaren Jahresverdienst nach der Verordnung über die Versicherungskasse des Kantons Schwyz[^52] einbezogen.
+<sup>1</sup> Der Regierungsrat und die Gerichte können gestützt auf die Beurteilung durch die Vorgesetzten einzelnen Mitarbeitern für herausragende Leistungen eine Leistungszulage ausrichten.
 
-<sup>2</sup> Der Kantonsrat bestimmt den Voranschlagskredit, der gesamthaft für alle an Mitarbeiter auszurichtende Leistungszulagen jährlich zur Verfügung steht und über dessen Zuteilung der Regierungsrat entscheidet.
+<sup>2</sup> Die Leistungszulage wird jeweils für ein Jahr zugesprochen. Sie wird nicht in den anrechenbaren Jahresverdienst nach der Verordnung über die Pensionskasse des Kantons Schwyz[^59] einbezogen.
 
-###### § 51 Dienstaltersgeschenk
+<sup>3</sup> Der Kantonsrat bestimmt den Voranschlagskredit, der gesamthaft für alle an Mitarbeiter auszurichtende Leistungszulagen jährlich zur Verfügung steht und über dessen Zuteilung der Regierungsrat entscheidet.
 
-<sup>1</sup> Wenn ein Mitarbeiter sein zehntes Dienstjahr erfüllt, wird ihm im Monat November ein Dienstaltersgeschenk von 3 Prozent des Jahreslohns nach § 41 ausgerichtet. Nach je fünf weiteren Dienstjahren wird ihm ein jeweils um 1 Prozent höheres Dienstaltersgeschenk ausgerichtet.
+###### § 51[^60] Dienstaltersgeschenk
+
+<sup>1</sup> Wenn ein Mitarbeiter sein zehntes Dienstjahr erfüllt, wird ihm im Monat November ein Dienstaltersgeschenk von 3 % der Jahresbesoldung ausgerichtet. Nach je fünf weiteren Dienstjahren wird ihm ein jeweils um 1 Prozent höheres Dienstaltersgeschenk ausgerichtet.
 
 <sup>2</sup> Wenn es der Dienstbetrieb zulässt, kann der Mitarbeiter das Dienstaltersgeschenk ganz oder teilweise in Form eines bezahlten Urlaubes beziehen.
 
-<sup>3</sup> Endet das Arbeitsverhältnis eines anspruchsberechtigten Mitarbeiters während einer Fünfjahresperiode nach Abs. 1 zufolge Erreichen der Altersgrenze, Arbeitsunfähigkeit oder Aufhebung der Stelle, so wird ihm das nächstfällige Dienstaltersgeschenk anteilmässig ausgerichtet.
+<sup>3</sup> Endet das Arbeitsverhältnis eines anspruchsberechtigten Mitarbeiters während einer Fünfjahresperiode nach Abs. 1 zufolge Erreichens der Altersgrenze, Arbeitsunfähigkeit oder Aufhebung der Stelle, so wird ihm das nächstfällige Dienstaltersgeschenk anteilmässig ausgerichtet.
 
-###### § 52 Ausserordentliche Zulage
+###### § 52[^61] Arbeitsmarktzulage
 
-Zur Gewinnung oder Erhaltung eines besonders qualifizierten Mitarbeiters kann der Regierungsrat eine ausserordentliche Zulage bis zu 20 Prozent eines Jahreslohnes nach § 41 zusprechen.
+<sup>1</sup> Zur Gewinnung oder Erhaltung eines besonders qualifizierten Mitarbeiters können der Regierungsrat und die Gerichte ausnahmsweise eine befristete Arbeitsmarktzulage bis zu 20 % eines Jahreslohnes nach § 42 zusprechen. Davon ausgeschlossen sind Kadermitarbeiter.
 
-###### § 53[^53] Sozialzulagen
+<sup>2</sup> Sie überprüfen periodisch, ob die Arbeitsmarktzulage weiterhin ausgerichtet, gekürzt oder gestrichen wird.
 
-<sup>1</sup> Der Mitarbeiter hat Anspruch auf Kinder- und Geburtszulagen nach dem Gesetz über die Familienzulagen.[^54]
+###### § 52a[^62] Funktionszulage
+
+<sup>1</sup> Übernimmt ein Mitarbeiter vorübergehend, aber für länger als zwei Monate eine zusätzliche Funktion oder erheblich erweiterte Aufgaben, können ihm der Regierungsrat und die Gerichte für die Dauer der Mehrbelastung eine Funktionszulage gewähren.
+
+<sup>2</sup> Die Funktionszulage beträgt höchstens 20 Prozent des Jahreslohnes nach §§ 42f. Sie bemisst sich nach der Art, dem Umfang und den Anforderungen der übernommenen Funktion oder Aufgaben.
+
+<sup>3</sup> Dauert die Übernahme der zusätzlichen Funktion oder erheblich erweiterten Aufgaben länger als zwei Jahre, prüft die Anstellungsbehörde eine Neueinreihung.
+
+<sup>4</sup> Ist zum Zeitpunkt der Zusprechung der Funktionszulage davon auszugehen, dass sie länger als ein Jahr ausgerichtet wird, ist sie in den versicherten Jahresverdienst nach der Verordnung über die Pensionskasse des Kantons Schwyz[^63] einzubeziehen.
+
+###### § 53[^64] Sozialzulagen
+
+<sup>1</sup> Der Mitarbeiter hat Anspruch auf Kinder- und Geburtszulagen nach dem Gesetz über die Familienzulagen.[^65]
 
 <sup>2</sup> Der Mitarbeiter hat Anspruch auf eine Familienzulage nach Massgabe der Vollzugserlasse. Die Familienzulage beträgt höchstens 2040 Franken im Jahr.
 
@@ -446,15 +487,15 @@ Zur Gewinnung oder Erhaltung eines besonders qualifizierten Mitarbeiters kann de
 
 Der Regierungsrat regelt die Besoldung der Praktikanten und Lehrlinge.
 
-###### § 55[^55] b) Anteilmässige Besoldung
+###### § 55[^66] b) Anteilmässige Besoldung
 
-Ein anteilsmässiger Besoldungsanspruch auf die Leistungen nach §§ 41, 49 und 51-53 besteht, wenn:
+Ein anteilsmässiger Besoldungsanspruch auf die Leistungen nach §§ 42 f., 49 und 51-53 besteht, wenn:
 
 - a) eine Teilzeitarbeit geleistet wird;
 - b) das Arbeitsverhältnis nicht während eines ganzen Kalenderjahres besteht;
 - c) während eines Kalenderjahres ein unbesoldeter Urlaub bezogen wird.
 
-###### § 55a[^56]
+###### § 55a[^67]
 
 ###### § 56 Lohnzahlung bei Arbeitsverhinderung
 
@@ -470,7 +511,7 @@ In den Vollzugserlassen werden die Leistungen im Todesfall geregelt.
 
 Der Regierungsrat regelt die Vergütungen von nebenamtlichen Mitarbeitern.
 
-###### § 59[^57] Sonderfälle
+###### § 59[^68] Sonderfälle
 
 In den Vollzugserlassen wird die Vergütung geregelt für:
 
@@ -498,11 +539,11 @@ In den Vollzugserlassen wird der Ersatz der Auslagen und Spesen geregelt, so nam
 
 Der Regierungsrat regelt die Anrechnung von Naturalleistungen an den Lohn.
 
-###### § 61a[^58]
+###### § 61a[^69]
 
 # VI. Rechtsschutz
 
-###### § 62[^59] Verwaltungsgerichtliche Klage
+###### § 62[^70] Verwaltungsgerichtliche Klage
 
 <sup>1</sup> Das Verwaltungsgericht entscheidet im Klageverfahren über die Verletzung von gesetzlichen oder vertraglichen Pflichten aus dem Arbeitsverhältnis zwischen dem Kanton und den Mitarbeitern. Der Kanton wird im Verfahren durch die Anstellungsbehörde vertreten.
 
@@ -510,13 +551,13 @@ Der Regierungsrat regelt die Anrechnung von Naturalleistungen an den Lohn.
 
 <sup>3</sup> Für Streitigkeiten bis zu einem Streitwert von Fr. 30 000.-- werden den Parteien keine Kosten auferlegt.
 
-###### § 63[^60] Verjährung
+###### § 63[^71] Verjährung
 
 Forderungen aus dem Arbeitsverhältnis zwischen dem Kanton und den Mitarbeitern verjähren mit Ablauf von fünf Jahren.
 
 # VII. Übergangs- und Schlussbestimmungen
 
-###### § 64[^61] Anpassung der Arbeitsverhältnisse
+###### § 64[^72] Anpassung der Arbeitsverhältnisse
 
 <sup>1</sup> Die öffentlich-rechtlichen Arbeitsverhältnisse der Mitarbeiter werden auf den 1. Januar 1992 dem neuen Recht angepasst.
 
@@ -530,9 +571,23 @@ Forderungen aus dem Arbeitsverhältnis zwischen dem Kanton und den Mitarbeitern 
 
 <sup>2</sup> Ist die Jahresbesoldung des Mitarbeiters nach Abs. 1 geringer als nach altem Recht, so wird ihm der Besitzstand des Jahres 1991 (Grundgehalt und Anstieg der Dienstalterszulage, der Teuerungszulage und der Treueprämie) garantiert. Der nach altem Recht berechnete Betrag wird so lange ausgerichtet, bis die Besoldung nach neuem Recht höher ist.
 
+###### § 65a[^73] Übergangsbestimmung zur Änderung vom 25. April 2007
+
+<sup>1</sup> Der Regierungsrat und die Gerichte entscheiden, welche Mitarbeiter nach Inkrafttreten dieser Änderung ins Kaderlohnsystem überführt werden.
+
+<sup>2</sup> Eine ausserordentliche Zulage gemäss § 52 in der Fassung vom 26. Juni 1991 wird bei Kadermitarbeitern insoweit abgebaut, als sich dies als angemessen erweist. Der Regierungsrat regelt die Einzelheiten.
+
 ###### § 66 Aufhebung bisherigen Rechts
 
-Mit Inkrafttreten dieser Verordnung wird die Verordnung über die Besoldung der Behörden und das Dienstverhältnis des Staatspersonals vom 20. November 1968[^62] mit Ausnahme der §§ 15-20 aufgehoben.
+Mit Inkrafttreten dieser Verordnung wird die Verordnung über die Besoldung der Behörden und das Dienstverhältnis des Staatspersonals vom 20. November 1968[^74] mit Ausnahme der §§ 15-20 aufgehoben.
+
+###### § 66a[^75] Änderung bisherigen Rechts
+
+Die Verordnung über die wirkungsorientierte Verwaltungsführung (WOV) vom 17. März 1999[^76] wird wie folgt geändert:
+
+§ 3 Abs. 2[^2] Zu diesem Zweck enthält die Verordnung besondere Instrumente, Zuständigkeiten und Verfahren, die von den allgemeinen Vorschriften über die Organisation und den Finanzhaushalt abweichen.
+
+§§ 19-22 werden aufgehoben.
 
 ###### § 67 Referendum, Vollzug
 
@@ -544,70 +599,136 @@ Mit Inkrafttreten dieser Verordnung wird die Verordnung über die Besoldung der 
 
 ###### § 68 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt mit Ausnahme von § 50 am 1. Januar 1992 in Kraft.[^63]
+<sup>1</sup> Diese Verordnung tritt mit Ausnahme von § 50 am 1. Januar 1992 in Kraft.[^77]
 
 <sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten von § 50.
 
-[^1]: GS 18-129 mit Änderungen vom 12. Mai 1993 (GS 18-343), vom 15. Dezember 1994 (GS 18-533), vom 9. Dezember 1997 (GS 19-267), vom 13. Mai 1998 (GS 19-306), vom 14. Dezember 1999 (GS 19-476), vom 22. März 2000 (GS 19-559), vom 12. Dezember 2000 (GS 19-649), vom 11. Dezember 2001 (GS 20-165), vom 10. Dezember 2002 (GS 20-352), vom 10. Dezember 2003 (GS 20-470), vom 19. Mai 2004 (Pensionskassenverordnung, GS 20-567), vom 14. Dezember 2004 (GS 20-623), vom 6. Dezember 2005 (GS 21-47) und vom 12. Dezember 2006 (GS 21-102).
+# Anhang: Lohntabellen[^78]
+
+Allgemeine Lohntabelle (Index 158.3)
+
+| Lohn- | Grundlohn | 1. Maximum | 2. Maximum | 3. Maximum |
+|---|---|---|---|---|
+| klasse | 100 % Lohnstufe E0 | 124.0 % Lohnstufe E8 | 144.0 % Lohnstufe A8 | 159.0 % Lohnstufe Q6 |
+| 1 | 42 101 | 52 205 | 60 626 | 66 941 |
+| 2 | 43 824 | 54 343 | 63 107 | 69 680 |
+| 3 | 45 659 | 56 618 | 65 749 | 72 598 |
+| 4 | 47 605 | 59 030 | 68 552 | 75 692 |
+| 5 | 49 662 | 61 581 | 71 513 | 78 963 |
+| 6 | 51 831 | 64 270 | 74 635 | 82 410 |
+| 7 | 54 110 | 67 096 | 77 918 | 86 035 |
+| 8 | 56 501 | 70 060 | 81 362 | 89 837 |
+| 9 | 59 003 | 73 163 | 84 964 | 93 814 |
+| 10 | 61 616 | 76 404 | 88 727 | 97 969 |
+| 11 | 64 340 | 79 782 | 92 650 | 102 301 |
+| 12 | 67 176 | 83 298 | 96 733 | 106 809 |
+| 13 | 70 122 | 86 951 | 100 977 | 111 495 |
+| 14 | 73 180 | 90 743 | 105 380 | 116 358 |
+| 15 | 76 349 | 94 674 | 109 943 | 121 396 |
+| 16 | 79 630 | 98 741 | 114 666 | 126 612 |
+| 17 | 83 022 | 102 947 | 119 550 | 132 004 |
+| 18 | 86 525 | 107 290 | 124 595 | 137 574 |
+| 19 | 90 138 | 111 771 | 129 799 | 143 319 |
+| 20 | 93 863 | 116 390 | 135 163 | 149 243 |
+| 21 | 97 700 | 121 147 | 140 688 | 155 342 |
+| 22 | 101 647 | 126 042 | 146 371 | 161 619 |
+| 23 | 105 706 | 131 075 | 152 216 | 168 072 |
+| 24 | 109 875 | 136 246 | 158 221 | 174 703 |
+| 25 | 114 157 | 141 554 | 164 385 | 181 509 |
+| 26 | 118 550 | 147 000 | 170 710 | 188 493 |
+| 27 | 123 053 | 152 585 | 177 195 | 195 653 |
+| 28 | 127 667 | 158 307 | 183 841 | 202 990 |
+| 29 | 132 392 | 164 167 | 190 646 | 210 505 |
+|  | Kaderlohntabelle (Index 158.3) |  |  |  |
+| Kaderlohn- |  | Grundlohn Qualifikations- | Maximum |  |
+| klasse |  |  | bereich 100% 127% 169% |  |
+| K01 |  |  | 90 679 115 162 153 248 |  |
+| K02 |  |  | 94 833 120 438 160 268 |  |
+| K03 |  |  | 98 987 125 713 167 288 |  |
+| K04 | 103 140 | 130 988 | 174 307 |  |
+| K05 | 107 294 | 136 263 | 181 327 |  |
+| K06 | 111 448 | 141 539 | 188 347 |  |
+| K07 | 115 602 | 146 815 | 195 367 |  |
+| K08 | 119 756 | 152 090 | 202 388 |  |
+| K09 | 123 910 | 157 366 | 209 408 |  |
+| K10 | 128 063 | 162 640 | 216 426 |  |
+| K11 | 132 217 | 167 916 | 223 447 |  |
+
+[^1]: GS 18-129 mit Änderungen vom 12. Mai 1993 (GS 18-343), vom 15. Dezember 1994 (GS 18-533), vom 9. Dezember 1997 (GS 19-267), vom 13. Mai 1998 (GS 19-306), vom 14. Dezember 1999 (GS 19-476), vom 22. März 2000 (GS 19-559), vom 12. Dezember 2000 (GS 19-649), vom 11. Dezember 2001 (GS 20-165), vom 10. Dezember 2002 (GS 20-352), vom 10. Dezember 2003 (GS 20-470), vom 19. Mai 2004 (Pensionskassenverordnung, GS 20-567), vom 14. Dezember 2004 (GS 20-623), vom 6. Dezember 2005 (GS 21-47), vom 12. Dezember 2006 (GS 21-102), vom 25. April 2007 (GS 21-125) und vom 11. Dezember 2007 (GS 21-157).
 [^2]: SRSZ 100.000.
 [^3]: Abs. 1 in der Fassung vom 22. März 2000.
 [^4]: Fassung vom 22. März 2000.
 [^5]: Abs. 2 in der Fassung vom 22. März 2000.
-[^6]: Fassung vom 22. März 2000.
-[^7]: Neu eingefügt am 22. März 2000.
-[^8]: Überschrift und Abs. 1 in der Fassung vom 22. März 2000.
-[^9]: Neu eingefügt am 22. März 2000.
-[^10]: Fassung vom 22. März 2000.
-[^11]: Fassung vom 22. März 2000 (Abs. 2 aufgehoben).
-[^12]: Fassung vom 22. März 2000 (Abs. 2 aufgehoben)
-[^13]: Fassung vom 22. März 2000 (Abs. 2 aufgehoben).
-[^14]: Fassung vom 22. März 2000 (Abs. 2 und 3 aufgehoben).
-[^15]: Neu eingefügt am 22. März 2000.
-[^16]: Fassung vom 22. März 2000 (Abs. 2 aufgehoben).
-[^17]: Fassung vom 22. März 2000.
-[^18]: Fassung vom 22. März 2000 (Abs. 2 neu).
-[^19]: Fassung vom 22. März 2000 (Abs. 2 und 3 aufgehoben).
-[^20]: Fassung vom 22. März 2000 (Abs. 2 aufgehoben).
-[^21]: Fassung vom 22. März 2000.
-[^22]: Fassung vom 22. März 2000 (Abs. 3 neu).
-[^23]: Fassung vom 22. März 2000.
-[^24]: Fassung vom 22. März 2000 (Abs. 2 und 3 neu).
-[^25]: Fassung vom 22. März 2000 (Abs. 3 neu).
-[^26]: Neu eingefügt am 22. März 2000.
+[^6]: Fassung vom 25. April 2007 (Abs. 3 neu).
+[^7]: Fassung vom 22. März 2000.
+[^8]: Neu eingefügt am 22. März 2000.
+[^9]: Überschrift und Abs. 1 in der Fassung vom 22. März 2000.
+[^10]: Neu eingefügt am 22. März 2000.
+[^11]: Fassung vom 22. März 2000.
+[^12]: Fassung vom 22. März 2000 (Abs. 2 aufgehoben).
+[^13]: Fassung vom 22. März 2000 (Abs. 2 aufgehoben)
+[^14]: Fassung vom 22. März 2000 (Abs. 2 aufgehoben).
+[^15]: Fassung vom 22. März 2000 (Abs. 2 und 3 aufgehoben).
+[^16]: Neu eingefügt am 22. März 2000.
+[^17]: Fassung vom 22. März 2000 (Abs. 2 aufgehoben).
+[^18]: Fassung vom 25. April 2007.
+[^19]: Fassung vom 22. März 2000 (Abs. 2 neu).
+[^20]: Fassung vom 22. März 2000 (Abs. 2 und 3 aufgehoben).
+[^21]: Fassung vom 22. März 2000 (Abs. 2 aufgehoben).
+[^22]: Fassung vom 25. April 2007 (Abs. 2 und 3 neu).
+[^23]: Fassung vom 22. März 2000 (Abs. 3 neu).
+[^24]: Fassung vom 22. März 2000.
+[^25]: Abs. 2 in der Fassung vom 25. April 2007 und Abs. 3 neu eingefügt am 22. März 2000.
+[^26]: Fassung vom 22. März 2000 (Abs. 3 neu).
 [^27]: Neu eingefügt am 22. März 2000.
 [^28]: Neu eingefügt am 22. März 2000.
-[^29]: Abs. 1 in der Fassung vom 19. Mai 2004.
-[^30]: Fassung vom 19. Mai 2004.
-[^31]: SRSZ 145.210.
-[^32]: Neu eingefügt am 22. März 2000.
+[^29]: Neu eingefügt am 22. März 2000.
+[^30]: Abs. 1 in der Fassung vom 19. Mai 2004.
+[^31]: Fassung vom 19. Mai 2004.
+[^32]: SRSZ 145.210.
 [^33]: Neu eingefügt am 22. März 2000.
 [^34]: Neu eingefügt am 22. März 2000.
 [^35]: Neu eingefügt am 22. März 2000.
-[^36]: Fassung vom 22. März 2000.
-[^37]: Abs. 1 und 3 in der Fassung vom 22. März 2000.
-[^38]: Fassung vom 22. März 2000 (Begriff „Dienstverhältnis“ durch „Arbeitsverhältnis“ ersetzt).
-[^39]: Neu eingefügt am 22. März 2000.
-[^40]: Fassung vom 22. März 2000 (Begriff „Wahlbehörde“ durch „Anstellungsbehörde“ ersetzt).
-[^41]: Fassung vom 22. März 2000.
-[^42]: Aufgehoben am 22. März 2000.
-[^43]: Abs. 1 in der Fassung vom 22. März 2000 (Begriff „Wahlbehörde“ durch „Anstellungsbehörde“ ersetzt).
+[^36]: Neu eingefügt am 22. März 2000.
+[^37]: Fassung vom 22. März 2000.
+[^38]: Abs. 1 und 3 in der Fassung vom 22. März 2000.
+[^39]: Fassung vom 22. März 2000 (Begriff „Dienstverhältnis“ durch „Arbeitsverhältnis“ ersetzt).
+[^40]: Neu eingefügt am 22. März 2000.
+[^41]: Fassung vom 22. März 2000 (Begriff „Wahlbehörde“ durch „Anstellungsbehörde“ ersetzt).
+[^42]: Fassung vom 22. März 2000.
+[^43]: Aufgehoben am 22. März 2000.
 [^44]: Abs. 1 in der Fassung vom 22. März 2000 (Begriff „Wahlbehörde“ durch „Anstellungsbehörde“ ersetzt).
-[^45]: Fassung vom 12. Dezember 2006.
-[^46]: Abs. 1 und 2 in der Fassung vom 22. März 2000.
-[^47]: Fassung vom 22. März 2000 (Abs. 2 aufgehoben).
-[^48]: Fassung vom 22. März 2000 (Abs. 2 aufgehoben).
-[^49]: Abs. 1 in der Fassung vom und Abs. 4 neu eingefügt am 22. März 2000.
-[^50]: Fassung vom 22. März 2000.
-[^51]: Fassung vom 22. März 2000.
-[^52]: SRSZ 145.210.
-[^53]: Abs. 1 in der Fassung vom 22. März 2000.
-[^54]: SRSZ 370.100.
-[^55]: Bst. b in der Fassung vom 22. März 2000.
-[^56]: Aufgehoben am 22. März 2000.
-[^57]: Fassung vom 22. März 2000.
-[^58]: Aufgehoben am 22. März 2000.
-[^59]: Fassung vom 22. März 2000 (Abs. 3 neu).
-[^60]: Fassung vom 22. März 2000.
-[^61]: Überschrift und Abs. 3 in der Fassung vom 22. März 2000.
-[^62]: GS 15-549; SRSZ 140.510.
-[^63]: In Kraft getreten am 1. Januar 1992 (Abl 1991 747); Änderung vom 22. März 2000 am 1. Juli 2000 (Abl 2000 819), vom 10. Dezember 2002 am 1. Januar 2003 (Abl 2002 2135), vom 10. Dezember 2003 am 1. Januar 2004 (Abl 2003 2044), vom 19. Mai 2004, vom 14. Dezember 2004 am 1. Januar 2005 (Abl 2004 1418 bzw. Abl 2004 2102), vom 6. Dezember 2005 am 1. Januar 2006 (Abl 2005 2022) und vom 12. Dezember 2006 am 1. Januar 2007 (Abl 2006 2174).
+[^45]: Abs. 1 in der Fassung vom 22. März 2000 (Begriff „Wahlbehörde“ durch „Anstellungsbehörde“ ersetzt).
+[^46]: Überschrift und Abs. 1 in der Fassung vom 25. April 2007.
+[^47]: Fassung vom 25. April 2007 (Abs. 2 aufgehoben).
+[^48]: Abs. 1 in der Fassung vom 11. Dezember 2007 und Abs. 2 bis 5 neu eingefügt am 25. April 2007.
+[^49]: Fassung vom 25. April 2007.
+[^50]: Fassung vom 25. April 2007 (Abs. 3 aufgehoben).
+[^51]: Fassung vom 25. April 2007 (Abs. 2 neu).
+[^52]: Fassung vom 25. April 2007.
+[^53]: Neu eingefügt am 25. April 2007.
+[^54]: Fassung vom 25. April 2007.
+[^55]: Neu eingefügt am 25. April 2007.
+[^56]: Neu eingefügt am 25. April 2007.
+[^57]: Abs. 1 in der Fassung vom 25. April 2007 und Abs. 2 in der Fassung vom 22. März 2000.
+[^58]: Abs. 1 und 2 (neu) in der Fassung vom 25. April 2007; bisheriger Abs. 2 wird zu Abs. 3.
+[^59]: SRSZ 145.210.
+[^60]: Abs. 1 in der Fassung vom 25. April 2007.
+[^61]: Fassung vom 25. April 2007 (Abs. 2 neu).
+[^62]: Neu eingefügt am 25. April 2007.
+[^63]: SRSZ 145.210.
+[^64]: Abs. 1 in der Fassung vom 22. März 2000.
+[^65]: SRSZ 370.100.
+[^66]: Fassung vom 25. April 2007.
+[^67]: Aufgehoben am 22. März 2000.
+[^68]: Fassung vom 22. März 2000.
+[^69]: Aufgehoben am 22. März 2000.
+[^70]: Fassung vom 22. März 2000 (Abs. 3 neu).
+[^71]: Fassung vom 22. März 2000.
+[^72]: Überschrift und Abs. 3 in der Fassung vom 22. März 2000.
+[^73]: Neu eingefügt am 25. April 2007.
+[^74]: GS 15-549; SRSZ 140.510.
+[^75]: Neu eingefügt am 25. April 2007.
+[^76]: SRSZ 143.210; GS 19-384.
+[^77]: In Kraft getreten am 1. Januar 1992 (Abl 1991 747); Änderung vom 22. März 2000 am 1. Juli 2000 (Abl 2000 819), vom 10. Dezember 2002 am 1. Januar 2003 (Abl 2002 2135), vom 10. Dezember 2003 am 1. Januar 2004 (Abl 2003 2044), vom 19. Mai 2004, vom 14. Dezember 2004 am 1. Januar 2005 (Abl 2004 1418 bzw. Abl 2004 2102), vom 6. Dezember 2005 am 1. Januar 2006 (Abl 2005 2022), vom 12. Dezember 2006 am 1. Januar 2007 (Abl 2006 2174) und vom 25. April 2007 und 11. Dezember 2007 am 1. Januar 2008 (Abl 2007 2298 und 2300).
+[^78]: Fassung vom 11. Dezember 2007.
