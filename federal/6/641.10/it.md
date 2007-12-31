@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/11_11_11"
 title: "Legge federale del 27 giugno 1973 sulle tasse di bollo (LTB)"
 short: "LTB"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/11_11_11/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-11_11_11-20070101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/11_11_11/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-11_11_11-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle tasse di bollo
 641.10
 
 (LTB)
-del 27 giugno 1973 (Stato 19 dicembre 2006)
+del 27 giugno 1973 (Stato 1° gennaio 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 41bis capoversi 1 lettera a, 2 e 3 della Costituzione federale1;2
@@ -103,8 +103,8 @@ derivanti dalla presente disposizione (art. 116 LF del 16 dic. 194311 sull’org
 Introdotto dalla Commissione di redazione dell’AF in seguito alla
 modifica del 4 ott. 1991 del diritto della società anonima (CO – RS 220) e
 [art. 33 LRC – RU 1974 1051].
-Nuovo testo giusta il n. II 4 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi, in
-vigore dal 1° gen. 2007 (RS 951.31).
+Nuovo testo giusta il n. II 4 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi,
+in vigore dal 1° gen. 2007 (RS 951.31).
 RS 951.31
 Abrogato dal n. I della LF del 5 ott. 1984 (RU 1985 1963; FF 1981 III 677).
 [CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784,
@@ -173,7 +173,8 @@ Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 1° gen. 2000
 (RU 2000 322 323; FF 1999 6784).
 RS 951.31
 Abrogato dal n. I della LF del 18 mar. 2005, con effetto dal 1° gen. 2006 (RU 2005 3577;
-FF 2004 4329). Nuovo testo giusta il n. II 4 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi, in vigore dal 1° gen. 2007
+FF 2004 4329). Nuovo testo giusta il n. II 4 dell’all. alla L del 23 giu. 2006 sugli
+investimenti collettivi, in vigore dal 1° gen. 2007
 (RS 951.31).
 RS 210
 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993
@@ -224,7 +225,8 @@ società cooperativa;
 
 b.22 il trasferimento della maggioranza delle azioni e, ove trattasi di società a
 garanzia limitata e di società cooperative, delle quote sociali di una società
-svizzera economicamente liquidata o i cui attivi sono stati convertiti in mezzi liquidi;
+svizzera economicamente liquidata o i cui attivi sono stati convertiti in
+mezzi liquidi;
 c.
 
 ...23
@@ -459,9 +461,6 @@ b.
 
 ...46
 
-c.
-
-...47
 Abrogata dal n. I 3 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle
 imprese (RU 1998 669; FF 1997 II 963).
 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993
@@ -479,15 +478,16 @@ imprese (RU 1998 669; FF 1997 II 963).
 7
 
 641.10
+c.
 
 Imposte
+
+...47
 
 d.48 quanto ai buoni di godimento emessi gratuitamente: di 3 franchi per buono
 di godimento;
 e.49 quanto ai diritti di partecipazione costituiti o aumentati conformemente a
-decisioni di fusione, scissione o trasformazione di ditte individuali, società
-commerciali senza personalità giuridica, associazioni, fondazioni o imprese
-di diritto pubblico, se il soggetto giuridico interessato esisteva da almeno
+decisioni di fusione, scissione o trasformazione di imprese individuali, società commerciali senza personalità giuridica, associazioni, fondazioni o imprese di diritto pubblico, se il soggetto giuridico interessato esisteva da almeno
 cinque anni: dell’1 per cento del valore nominale, fatta salva l’eccezione di
 cui all’articolo 6 capoverso 1 lettera h. Il plusvalore è conteggiato a posteriori in quanto i diritti di partecipazione siano alienati nei cinque anni seguenti
 la ristrutturazione.
@@ -520,32 +520,31 @@ Art. 10
 
 trasferimento della maggioranza dei diritti di partecipazione (art. 5 cpv. 2 lett. b)
 l’alienante è responsabile solidalmente.
-2 ...52
 
 47
 48
 49
+
 50
-51
-52
 
 8
 
 Abrogata dal n. I della LF del 4 ott. 1991 (RU 1993 222; FF 1991 IV 425 434).
 Nuovo testo giusta l’art. 7 n. 1 disp. fin. tit. XXVI CO, in vigore dal 1° lug. 1992
 (RS 220 in fine).
-Introdotta dal n. 6 dell’all. alla L del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004
-(RS 221.301).
+Introdotta dal n. 6 dell’all. alla L del 3 ott. 2003 sulla fusione (RS 221.301). Nuovo testo
+giusta il n. 6 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia limitata;
+adeguamento del diritto della società anonima, della società cooperativa, del registro di
+commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791 4837;
+FF 2002 2841, 2004 3545).
 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993
 (RU 1993 222 227; FF 1991 IV 425 434).
-Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993
-(RU 1993 222 227; FF 1991 IV 425 434).
-Abrogato dal n. I della LF del 4 ott. 1991 (RU 1993 222; FF 1991 IV 425 434).
 
 641.10
 
 LTB
 
+2 ...52
 3 Per le obbligazioni e i titoli del mercato monetario l’obbligo fiscale incombe al
 
 debitore svizzero che li emette. Le banche che collaborano all’emissione sono solidalmente responsabili del pagamento della tassa.53
@@ -558,8 +557,11 @@ a.
 
 sulle quote in società cooperative: 30 giorni dopo la tassazione ufficiale;
 
-b.55 sui diritti di partecipazione, le obbligazioni di cassa e i titoli del mercato
+b.55
+
+sui diritti di partecipazione, le obbligazioni di cassa e i titoli del mercato
 monetario emessi correntemente: 30 giorni dopo la fine del trimestre nel corso del quale è sorto il credito fiscale (art. 7)56;
+
 c.
 
 in tutti gli altri casi: 30 giorni dopo che è sorto il credito fiscale (art. 7).
@@ -570,11 +572,16 @@ Se, in occasione del risanamento aperto o tacito di società anonima, società i
 della tassa di bollo d’emissione dovesse avere conseguenze particolarmente gravose,
 la riscossione va prorogata o la tassa condonata.
 
+51
+52
 53
 54
 55
 56
 
+Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993
+(RU 1993 222 227; FF 1991 IV 425 434).
+Abrogato dal n. I della LF del 4 ott. 1991 (RU 1993 222; FF 1991 IV 425 434).
 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993
 (RU 1993 222 227; FF 1991 IV 425 434).
 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993
@@ -648,8 +655,8 @@ Nuovo testo giusta il n. I della LF del 18 mar. 2005, in vigore dal 1° gen. 200
 (RU 2005 3577; FF 2004 4329).
 Adattato dalla Commissione di redazione dell’AF alla modifica del 4 ott. 1991 del diritto
 della società anonima [art. 33 LRC – RU 1974 1051].
-Nuovo testo giusta il n. II 4 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi, in
-vigore dal 1° gen. 2007 (RS 951.31).
+Nuovo testo giusta il n. II 4 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi,
+in vigore dal 1° gen. 2007 (RS 951.31).
 RS 951.31
 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993
 (RU 1993 222 227; FF 1991 IV 425 434).
@@ -703,6 +710,7 @@ c.
 
 gli istituti che concludono assicurazioni e convenzioni di previdenza vincolata ai sensi dell’articolo 1 capoverso 1 lettera b dell’ordinanza del
 13 novembre 198571 sulla legittimazione alle deduzioni fiscali per i contributi a forme di previdenza riconosciute;
+
 Abrogata dal n. I della LF del 15 dic. 2000 concernente nuove misure urgenti nell’ambito
 della tassa di negoziazione, con effetto al più tardi sino al 31 dic. 2002 (RU 2000 2991;
 FF 2000 5098), prorogata dal n. I della LF del 21 giu. 2002 con effetto al più tardi fino al
@@ -752,8 +760,9 @@ a.74 l’emissione di azioni, quote di società a garanzia limitata e di societ�
 collettivi di capitale ai sensi della LICol75, obbligazioni e titoli del mercato
 monetario svizzeri, comprese l’assunzione definitiva di titoli da parte di una
 banca o di una società di partecipazione e l’assegnazione di titoli in occasione di un’emissione successiva;
-b.76 il conferimento di documenti che servono a liberare azioni svizzere o estere,
-quote in società a garanzia limitata e in società cooperative, buoni di partecipazione e quote di investimenti collettivi di capitale ai sensi della LICol;
+b.76 il conferimento di documenti che servono a liberare azioni, quote sociali in
+società a garanzia limitata e in società cooperative, buoni di partecipazione e
+quote in fondi di investimento svizzeri;
 c.
 
 ...77
@@ -768,7 +777,7 @@ la restituzione di documenti per la loro estinzione;
 
 f.78 l’emissione di obbligazioni di debitori stranieri in valuta estera (euro-obbligazioni), nonché di diritti di partecipazione a società straniere. Si considerano euro-obbligazioni esclusivamente i titoli i cui versamenti di interessi e
 il cui rimborso di capitale vengono effettuati in valuta estera;
-g.79 il commercio di titoli del mercato monetario svizzeri ed esteri;
+
 72
 
 73
@@ -776,9 +785,9 @@ g.79 il commercio di titoli del mercato monetario svizzeri ed esteri;
 74
 75
 76
+
 77
 78
-79
 
 12
 
@@ -792,14 +801,14 @@ della tassa di negoziazione, con effetto al più tardi sino al 31 dic. 2002 (RU 
 FF 2000 5098), prorogato dal n. I della LF del 21 giu. 2002 con effetto al più tardi fino al
 31 dic. 2005 (RU 2002 3646; FF 2002 3235). Nuovo testo giusta il n. I della LF del
 18 mar. 2005, in vigore dal 1° gen. 2006 (RU 2005 3577; FF 2004 4329).
-Nuovo testo giusta il n. II 4 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi, in
-vigore dal 1° gen. 2007 (RS 951.31).
+Nuovo testo giusta il n. II 4 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi,
+in vigore dal 1° gen. 2007 (RS 951.31).
 RS 951.31
-Nuovo testo giusta il n. II 4 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi, in
-vigore dal 1° gen. 2007 (RS 951.31).
+Nuovo testo giusta il n. 6 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia
+limitata; adeguamento del diritto della società anonima, della società cooperativa, del
+registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008
+(RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 Abrogata dal n. I della LF del 4 ott. 1991 (RU 1933 222; FF 1991 IV 425 434).
-Introdotta dal n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993
-(RU 1993 222 227; FF 1991 IV 425 434).
 Introdotta dal n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993
 (RU 1993 222 227; FF 1991 IV 425 434).
 
@@ -807,6 +816,7 @@ Introdotta dal n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993
 
 LTB
 
+g.79 il commercio di titoli del mercato monetario svizzeri ed esteri;
 h.80 la mediazione o la compera e la vendita di obbligazioni straniere, se il compratore o il venditore è parte contraente straniera;
 i.81 il trasferimento di documenti imponibili, connesso a una ristrutturazione,
 segnatamente a una fusione, scissione o trasformazione, effettuato dall’impresa assunta od oggetto della scissione o della trasformazione all’impresa
@@ -831,6 +841,7 @@ Art. 15
 
 fiscale sorge al momento dell’adempimento del negozio.
 
+79
 80
 
 81
@@ -839,6 +850,8 @@ fiscale sorge al momento dell’adempimento del negozio.
 84
 85
 
+Introdotta dal n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993
+(RU 1993 222 227; FF 1991 IV 425 434).
 Introdotta dal n. I della LF del 4 ott. 1991 (RU 1993 222; FF 1991 IV 425 434). Nuovo
 testo giusta il n. I del DAF del 19 mar. 1999 concernente misure urgenti nell’ambito della
 tassa di negoziazione, con effetto al più tardi sino al 31 dic. 2002 (RU 1999 1287;
@@ -1016,11 +1029,11 @@ della tassa di negoziazione, con effetto al più tardi sino al 31 dic. 2002 (RU 
 FF 2000 5098), prorogato dal n. I della LF del 21 giu. 2002 con effetto al più tardi fino al
 31 dic. 2005 (RU 2002 3646; FF 2002 3235). Nuovo testo giusta il n. I della LF del
 18 mar. 2005, in vigore dal 1° gen. 2006 (RU 2005 3577; FF 2004 4329).
-Nuovo testo giusta il n. II 4 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi, in
-vigore dal 1° gen. 2007 (RS 951.31).
+Nuovo testo giusta il n. II 4 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi,
+in vigore dal 1° gen. 2007 (RS 951.31).
 RS 951.31
-Nuovo testo giusta il n. II 4 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi, in
-vigore dal 1° gen. 2007 (RS 951.31).
+Nuovo testo giusta il n. II 4 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi,
+in vigore dal 1° gen. 2007 (RS 951.31).
 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993
 (RU 1993 222 227; FF 1991 IV 425 434).
 
