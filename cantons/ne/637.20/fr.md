@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "637.20"
 title: "Loi concernant la répartition de la part du canton au produit de l'impôt fédéral direct"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/57470/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/57471/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10880"
 format: "pdf"
 ---
@@ -20,17 +20,17 @@ au produit de l'impôt fédéral direct (LRIFD)
 
 Etat au
 er
-1 janvier 2007
+1 janvier 2008
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 10 mai 1995,
 décrète:
 
-Article premier1) Le produit net, frais déduits, de la part du canton à l'impôt
-fédéral direct est réparti chaque année comme suit:
-a) 96% à l'Etat;
-b) 3% au fonds d'aide aux communes;
-c) 1% au même fonds, pour financer la péréquation verticale des ressources
+Article premier1) Le produit brut de la part du canton à l'impôt fédéral direct
+est réparti chaque année comme suit:
+a) 92% à l'Etat;
+b) 6,0% au fonds d'aide aux communes;
+c) 2,0% au même fonds, pour financer la péréquation verticale des ressources
 en faveur des communes.
 Art. 22)
 Art. 33)
@@ -57,8 +57,8 @@ Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécuti
 
 FO 1995 No 51
 1)
-Teneur selon L du 20 juin 2000 (FO 2000 N° 49) et L du 24 janvier 2006 (FO 2006 N° 9) avec
-effet rétroactif au 1er janvier 2006
+Teneur selon L du 20 juin 2000 (FO 2000 N° 49), L du 24 janvier 2006 (FO 2006 N° 9) avec
+effet rétroactif au 1er janvier 2006 et L du 6 novembre 2007 (FO 2007 N° 86)
 2)
 Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
 3)
@@ -81,24 +81,26 @@ Pour l'année 2006, l'attribution prévue à l'article premier, lettre c, n'est 
 effectuée. Elle est prélevée sur le fonds d'aide aux communes.
 
 Modification temporaire selon la loi du 6 décembre 20068)
-Article premier 1L'attribution au fonds d'aide aux communes de 3% du
-produit net, frais déduits, de la part du canton à l'impôt fédéral direct prévu à
-l'article premier, lettre b, de la présente loi, est suspendue durant l'année 2007.
+L'attribution au fonds d'aide aux communes de 3% du produit net, frais déduits,
+de la part du canton à l'impôt fédéral direct prévu à l'article premier, lettre b, de
+la présente loi, est suspendue durant l'année 2007.
+
+Modification temporaire selon la loi du 6 novembre 20079)
+1
+
+L'attribution au fonds d'aide aux communes de 6% du produit brut de la part
+du canton à l'impôt fédéral direct prévu à l'article premier, lettre b, de la
+présente loi, est suspendue durant l'année 2008.
 2
 
 Le montant correspondant est attribué à l'Etat.
 
-Art. 2 1L'attribution au fonds d'aide aux communes de 3% du produit net, frais
-déduits, de la part du canton à l'impôt fédéral direct prévu à l'article premier,
-lettre b, de la présente loi, est réduite à 2% durant l'année 2008.
-2
-
-Le montant correspondant au pour-cent restant est attribué à l'Etat.
-
 7)
 8)
+9)
 
 2
 
-Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1er janvier 2006
-FO 2006 N° 95
+Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1er janvier 2006
+FO 2006 N° 95, teneur modifiée par L du 6 novembre 2007 (FO 2007 N° 86)
+FO 2007 N° 86
