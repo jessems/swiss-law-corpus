@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511"
 title: "Règlement général d'application de la loi sur le statut de la fonction publique"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/55292/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/55294/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10413"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'application de la loi sur le statut
 de la fonction publique (RSt)
 
 Etat au
-24 mai 2006
+1er janvier 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -100,7 +100,7 @@ initial.
 Dispositions
 particulières
 
-Art. 6 1Dans la règle, les parents ou alliés jusqu'au deuxième degré
+Art. 65) 1Dans la règle, les parents ou alliés jusqu'au deuxième degré
 inclusivement, ainsi que les personnes unies par le mariage, les partenaires
 enregistrés ou les personnes vivant en ménage commun, ne sont pas engagés
 à des fonctions établissant entre eux des rapports de subordination immédiate.
@@ -112,13 +112,29 @@ femmes n'est pas atteinte, à qualifications et circonstances personnelles
 particulièrement prises en considération.
 3
 
+Pour les postes à responsabilités, à qualification et compétences
+professionnelles équivalentes, la priorité sera donnée au sexe sousreprésenté.
+4
+
 Pour autant que la marche du service ne s'y oppose pas, les demandes
 d'occupation à temps partiel sont examinées favorablement.
+5
+
+Tout poste à plein temps mis au concours peut être repourvu à un taux
+d’activité compris entre 80% et 100%, sauf dérogation du Conseil d’Etat. Le
+cas échéant, l’entier de la réduction du taux d’activité peut être réaffecté au
+sein du service.
+Partage de poste
+
+Art. 6a6) Pour autant que la bonne marche du service ne s’y oppose pas, un
+poste peut être reparti entre deux ou plusieurs personnes à temps partiel
+assumant complémentairement la même fonction.
+
 Offre publique
 d'emploi
 1. Supports
 
-Art. 75) 1L'offre publique d'emploi doit être publiée au moins une fois dans la
+Art. 77) 1L'offre publique d'emploi doit être publiée au moins une fois dans la
 Feuille officielle et dans les principaux quotidiens du canton.
 2
 
@@ -135,7 +151,7 @@ publication ou la diffusion de l'offre publique d'emploi sous réserve de
 dispositions légales contraires.
 2. Contenu
 
-Art. 8
+Art. 88)
 
 1
 
@@ -144,7 +160,25 @@ La publication ou la diffusion doivent:
 a) indiquer le poste vacant ou à repourvoir, sa nature, les activités qu'il
 implique, la date d'entrée en fonction, la formation professionnelle exigée et
 les autres conditions particulières éventuellement requises;
-b) accorder aux candidat-e-s un délai de 14 jours au moins dès la date de la
+b) décliner systématiquement au masculin et au féminin et en toutes lettres la
+fonction;
+
+5)
+6)
+7)
+8)
+
+2
+
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
+Introduit par A du 19 décembre 2007 (FO 2007 N° 97)
+Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
+
+152.511
+c) indiquer, pour les postes à responsabilités, que les candidatures féminines
+sont vivement encouragées;
+d) accorder aux candidat-e-s un délai de 14 jours au moins dès la date de la
 première publication pour s'annoncer.
 2
 
@@ -162,13 +196,6 @@ Un bureau de la mobilité professionnelle interne est mis à la disposition des
 chef-fes de service et des titulaires de fonctions publiques afin de les aider
 dans leurs démarches de recrutement interne ou de mobilité interne.
 
-5)
-
-2
-
-Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
-
-152.511
 CHAPITRE 3
 Dispositions d'organisation
 Contrats de droit
@@ -189,7 +216,7 @@ b) à des tiers
 
 Art. 12 La communication de renseignements ou de documents à des tiers
 est régie par le règlement concernant la communication du Conseil d'Etat et de
-l'administration cantonale, du 26 mars 20016).
+l'administration cantonale, du 26 mars 20019).
 
 Absences
 
@@ -210,7 +237,7 @@ nouveau certificat médical. L'avis du médecin cantonal ou d'un médecinconseil
 
 Le médecin cantonal et le médecin-conseil peuvent être récusés
 conformément aux articles 11 et 12 de la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19797).
+administratives (LPJA), du 27 juin 197910).
 5
 
 Les frais résultant de l'examen médical sont à la charge de l'Etat à moins
@@ -220,6 +247,15 @@ charge publique
 
 Art. 14 1Le ou la titulaire de fonction publique qui désire exercer une charge
 publique doit en informer son ou sa chef-fe de service, le cas échéant son ou
+9)
+10)
+
+RSN 152.100.10
+RSN 152.130
+
+3
+
+152.511
 sa chef-fe de département, en lui indiquant notamment l'organisme concerné,
 la charge visée et le temps approximatif nécessaire à l'exercice de cette
 dernière.
@@ -242,16 +278,6 @@ femmes
 Art. 16 1Les femmes désireuses de poursuivre leur activité au-delà de l'âge
 fixé aux articles 38 et 39 LSt doivent en informer l'autorité de nomination six
 mois avant la date de leur mise à la retraite ordinaire.
-
-6)
-7)
-
-RSN 152.100.10
-RSN 152.130
-
-3
-
-152.511
 2
 
 La demande précise la durée prévisible du prolongement d'activité.
@@ -266,11 +292,11 @@ les dispositions relatives aux allocations familiales.
 2
 
 L'accomplissement d'une obligation d'assistance au sens de l'article 278,
-alinéa 2, du code civil suisse8) ne donne cependant pas droit au versement de
+alinéa 2, du code civil suisse11) ne donne cependant pas droit au versement de
 l'allocation complémentaire.
 Formalités
 
-Art. 189) 1Pour bénéficier de l'allocation complémentaire, les titulaires de
+Art. 1812) 1Pour bénéficier de l'allocation complémentaire, les titulaires de
 fonctions publiques doivent en faire la demande auprès du service des
 ressources humaines ou du service compétent dont ils ou elles dépendent. Ils
 ou elles sont informé-e-s de leur droit lors de l'engagement.
@@ -299,6 +325,16 @@ Art. 19 1Lorsque deux titulaires de fonctions publiques peuvent prétendre
 pour le même enfant au versement de tout ou partie de l'allocation
 complémentaire, celle-ci est versée à celui ou celle qui reçoit l'allocation
 familiale.
+
+11)
+12)
+
+4
+
+RS 210
+Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
+
+152.511
 2
 
 Lorsqu'un ou une titulaire de fonction publique exerce une activité partielle
@@ -318,15 +354,6 @@ les allocations complémentaires et les allocations familiales.
 Elle s'élève à 6000 francs au minimum (IPC: novembre 2004) pour un poste
 complet. Les décisions prises par le Conseil d'Etat en vertu de l'article 56 LSt
 s'appliquent au montant minimal de la prime de fidélité.
-8)
-9)
-
-4
-
-RS 210
-Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
-
-152.511
 3
 
 Lorsque l'ayant droit n'a pas consacré tout son temps à sa fonction, la prime
@@ -335,7 +362,7 @@ dernières années.
 Modalités
 d'application
 
-Art. 2110) 1Pour le calcul des années donnant droit à la prime de fidélité, il est
+Art. 2113) 1Pour le calcul des années donnant droit à la prime de fidélité, il est
 tenu compte des années complètes d'activité ininterrompues passées au
 service de l'Etat, d'un établissement de l'Etat ou d'un établissement
 d'enseignement public, à partir de la date de l'engagement en une autre qualité
@@ -356,7 +383,7 @@ autres conditions du versement de la prime.
 Supplément de
 vacances
 
-Art. 2211) 1Pour autant que la marche du service ne s'y oppose pas, un
+Art. 2214) 1Pour autant que la marche du service ne s'y oppose pas, un
 supplément de vacances payées de 20 jours peut être accordé en lieu et place
 de la prime de fidélité aux titulaires qui en font la demande avant l'échéance de
 la prime.
@@ -368,6 +395,15 @@ au quart, à la moitié ou aux trois quarts de la prime. Si la prime dépasse le
 treizième du traitement annuel, la réduction ne s'opère que sur ce dernier
 montant.
 
+13)
+14)
+
+Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
+Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
+
+5
+
+152.511
 CHAPITRE 6
 Déplacements
 Principe
@@ -404,15 +440,6 @@ véhicule privé
 Art. 25 L'utilisation d'un véhicule privé lors de déplacements professionnels
 doit faire l'objet d'une autorisation délivrée par le ou la chef-fe de service.
 
-10)
-11)
-
-Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
-Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
-
-5
-
-152.511
 Assurance
 
 Art. 26 1Le Conseil d'Etat contracte une assurance couvrant les dommages
@@ -448,7 +475,7 @@ a) accordés par le
 ou la chef-fe du
 service
 
-Art. 29 1Le ou la chef-fe de service est compétent-e pour accorder des
+Art. 2915) 1Le ou la chef-fe de service est compétent-e pour accorder des
 congés payés ou non payés d'un à cinq jours dans des cas justifiés.
 2
 
@@ -458,13 +485,22 @@ a) en cas de mariage d'un titulaire de fonction publique: 3 jours;
 b) en cas de décès du conjoint, d'un partenaire enregistré, d'un parent ou allié
 du premier degré: 3 jours;
 c) en cas de décès d'un parent ou allié du deuxième degré: 1 à 3 jours;
-d) en cas de naissance d'un enfant, pour le père: 3 jours;
-e) en cas de déménagement: 1 jour.
+d) en cas de naissance d’un enfant, pour le père: 5 jours;
+e) en cas de déménagement: 1 jour;
+
+15)
+
+6
+
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
+
+152.511
+f) en cas de garde d’un enfant malade: 1 à 3 jours.
 b) accordés par le
 ou la chef-fe du
 département
 
-Art. 3012) Des congés payés ou non payés de six jours à un mois peuvent
+Art. 3016) Des congés payés ou non payés de six jours à un mois peuvent
 exceptionnellement être accordés par le ou la chef-fe de département.
 
 Congés de longue
@@ -476,7 +512,7 @@ payés ou non payés de plus longue durée. Elle en fixe les modalités.
 Congé de
 maternité
 
-Art. 3213) 1Le congé de maternité d'une durée de quatre mois, soit 122 jours,
+Art. 3217) 1Le congé de maternité d'une durée de quatre mois, soit 122 jours,
 qui inclut les jours fériés qui y sont liés, est fixé par le ou la chef-fe de service.
 Celle-ci ou celui-ci prend en considération les propositions de l'intéressée.
 2
@@ -491,15 +527,6 @@ l'accouchement, le cas échéant partagé avec le père ou échelonné pour auta
 que les exigences du service ne s'y opposent pas. L'ensemble du congé doit
 en tous les cas se répartir sur une période ininterrompue de 146 jours
 maximum.
-12)
-13)
-
-6
-
-Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
-Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
-
-152.511
 4
 
 Sous réserve de celles qui sont dues à de graves complications médicales
@@ -524,7 +551,7 @@ Autres dispositions
 Logement de
 fonction
 
-Art. 3514) 1Lorsque l'occupation d'un logement déterminé est imposée à un ou
+Art. 3518) 1Lorsque l'occupation d'un logement déterminé est imposée à un ou
 une titulaire de fonction publique, le montant à payer est fixé dans chaque cas,
 lors de la nomination ou de l'engagement, par le Département de la justice, de
 la sécurité et des finances.
@@ -540,6 +567,18 @@ loyers dans la région ou de travaux de réfection ou de rénovation.
 
 Le logement doit être évacué au plus tard au moment où les rapports de
 service cessent définitivement.
+
+16)
+
+Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
+Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
+18)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+17)
+
+7
+
+152.511
 Réglementation
 
 Art. 36 Les titulaires de fonctions publiques peuvent obtenir du service des
@@ -551,7 +590,7 @@ Dispositions finales
 Abrogation
 
 Art. 37 Le règlement général d'application de la loi sur le statut de la fonction
-publique, du 15 janvier 199615), est abrogé.
+publique, du 15 janvier 199619), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -563,10 +602,8 @@ Art. 38 1Le présent règlement entre en vigueur avec effet rétroactif au
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-14)
-15)
+19)
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+8
+
 FO 1996 N° 5
-
-7
