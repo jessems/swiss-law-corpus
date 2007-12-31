@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/808_808_808"
 title: "Verordnung vom 25. Februar 1998 über das Kriegsmaterial (Kriegsmaterialverordnung, KMV)"
 short: "KMV"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20070501-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 514.511
 
 (Kriegsmaterialverordnung, KMV)
-vom 25. Februar 1998 (Stand am 1. Mai 2007)
+vom 25. Februar 1998 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Kriegsmaterialgesetz vom 13. Dezember 19961 (KMG),
@@ -387,7 +387,7 @@ Einfuhrzertifikat
 1 Das Staatssekretariat für Wirtschaft (SECO)24 stellt für die Einfuhr von Kriegs-
 
 material auf schriftliches Gesuch des Importeurs hin zusätzlich zur Einfuhrbewilligung ein amtliches Einfuhrzertifikat aus, wenn:25
-a.
+
 19
 20
 21
@@ -398,7 +398,6 @@ a.
 
 6
 
-dies vom Lieferstaat des Kriegsmaterials ausdrücklich verlangt wird; und
 SR 514.54
 Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 312).
@@ -413,7 +412,11 @@ Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 
 Kriegsmaterialverordnung
 
+a.
+
 514.511
+
+dies vom Lieferstaat des Kriegsmaterials ausdrücklich verlangt wird; und
 
 b.26 der Gesuchsteller in der Schweiz oder in Liechtenstein Wohnsitz hat oder
 niedergelassen ist.
@@ -459,7 +462,6 @@ Bewilligungsbehörde
 27
 28
 29
-30
 
 Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 312).
@@ -469,9 +471,6 @@ Fassung gemäss Ziff. I der V über das Kriegsmaterial vom 21. Nov. 2001, in Kra
 1. März 2002 (AS 2002 312).
 Aufgehoben durch Ziff. I der V über das Kriegsmaterial vom 21. Nov. 2001
 (AS 2002 312).
-Eingefügt durch Art. 50 Ziff. 3 der Waffenverordnung vom 21. Sept. 1998, in der Fassung
-vom 16. März 2001 (SR 514.541). Aufgehoben durch Ziff. I der V vom 21. Nov. 2001
-(AS 2001 312).
 
 7
 
@@ -526,6 +525,7 @@ höchstens sechs Monate verlängert werden.
 3 Generaleinfuhrbewilligungen und Generaldurchfuhrbewilligungen sind zwei Jahre
 
 gültig. Wenn sie gestützt auf eine Grundbewilligung ausgestellt worden sind, verlieren sie mit dem Wegfall dieser Bewilligung ihre Gültigkeit.
+30
 
 31
 32
@@ -534,6 +534,9 @@ gültig. Wenn sie gestützt auf eine Grundbewilligung ausgestellt worden sind, v
 
 8
 
+Eingefügt durch Art. 50 Ziff. 3 der Waffenverordnung vom 21. Sept. 1998, in der Fassung
+vom 16. März 2001 (SR 514.541). Aufgehoben durch Ziff. I der V vom 21. Nov. 2001
+(AS 2001 312).
 [AS 1984 1195, 1997 814, 2001 509, 2003 253. AS 2005 1757 Art. 17 Bst. a]. Siehe
 heute: die V vom 23. März 2005 (SR 748.111.1).
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
@@ -793,15 +796,11 @@ Aufhebung bisherigen Rechts
 Die Verordnung vom 10. Januar 197346 über das Kriegsmaterial wird aufgehoben.
 Art. 25
 
-Übergangsbestimmung
+...
 
 1 und 2 ...47
-3 Eine Grundbewilligung für die Vermittlung ins Ausland von Kriegsmaterial, das
+3 ...48
 
-auch unter die Waffengesetzgebung fällt, bleibt bis zum Vorliegen der neu an ihrer
-Stelle erforderlichen Waffenhandelsbewilligung gültig, sofern ihr Inhaber nachweist,
-dass er sich um eine solche Waffenhandelsbewilligung bemüht; sie bleibt jedoch
-höchstens für die Dauer eines Jahres ab Inkrafttreten dieser Bestimmung gültig.48
 Art. 26
 
 Inkrafttreten
@@ -817,8 +816,9 @@ Diese Verordnung tritt am 1. April 1998 in Kraft.
 [AS 1973 116, 1978 199, 1980 536 Art. 91, 1987 791, 1992 2497, 1996 1035 Ziff. II,
 1997 17 Art. 38 Ziff. 2]
 Aufgehoben durch Ziff. I der V vom 21. Nov. 2001 (AS 2002 312).
-Eingefügt durch Ziff. I der V über das Kriegsmaterial vom 21. Nov. 2001, in Kraft seit
-1. März 2002 (AS 2002 312).
+Eingefügt durch Ziff. I der V über das Kriegsmaterial vom 21. Nov. 2001 (AS 2002 312).
+Aufgehoben durch Ziff. IV 14 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
 Kriegsmaterialverordnung
 
@@ -942,8 +942,9 @@ Einrichtungen zum Abfeuern von Geschossen und Raketen,
 militärische Flammenwerfer und rückstossfreie Waffen;
 
 Anmerkung:
-KM 2.a. schliesst Injektoren, Messgeräte, Speichertanks und besonders konstruierte Bestandteile für den Einsatz von flüssigen Treibladungen für einen der
-von KM 2.a. erfassten Ausrüstungsgegenstände ein.
+KM 2.a. schliesst Injektoren, Messgeräte, Speichertanks und besonders
+konstruierte Bestandteile für den Einsatz von flüssigen Treibladungen für einen
+der von KM 2.a. erfassten Ausrüstungsgegenstände ein.
 
 b.
 
