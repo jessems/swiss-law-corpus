@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "213.713"
 title: "Verordnung 07 über Anpassungen an die Lohn- und Preisentwicklung bei der Bevorschussung von Unterhaltsbeiträgen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/109138/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/109141/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20526"
 format: "pdf"
 ---
@@ -40,19 +40,19 @@ Die Einkommens- und Vermögensgrenzen nach § 6 des Inkassohilfeund Bevorschussu
 a) beim unverheirateten oder in getrennter Ehe
 lebenden obhutsberechtigten Elternteil auf
 Fr. 47’490.–
-b) beim in ungetrennter Ehe lebenden
-obhutsberechtigten Elternteil auf
-Fr. 56’970.–
+b) beim in ungetrennter Ehe oder in eingetragener
+Partnerschaft lebenden obhutsberechtigten Elternteil auf3) Fr. 56’970.–
 1
-
-1)
-2)
 
 GS 28, 943
 BGS 213.711
+3)
+Fassung gemäss Änderung vom 2. Okt. 2007 (GS 29, 349); in Kraft am 1. Jan. 2008.
+1)
+2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 213.713
 §2
