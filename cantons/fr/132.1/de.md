@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "132.1"
 title: "Gesetz über die Gewerbegerichtsbarkeit"
 lang: "de"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/18331/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/18333/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4288"
 format: "pdf"
 ---
@@ -64,59 +64,49 @@ Art. 4
 II. Rekursinstanz
 Ein Appellationshof des Kantonsgerichtes ist Rekursinstanz.
 II. KAPITEL
-Wählbarkeit, Ernennung, Eid
+Wählbarkeit
 Art. 5
-
-I. Wählbarkeit
-1. Allgemeine Bedingungen
-Die Artikel 11 und 12 des Gerichtsorganisationsgesetzes sind anwendbar
-auf die Stellvertreter der Präsidenten, auf die Beisitzer und die
-Ersatzbeisitzer.
+I. Im Allgemeinen
+Die Wahl der Stellvertreter der Präsidenten, der Beisitzer und der
+Ersatzbeisitzer wird in einem Spezialgesetz geregelt.
 Art. 6
 
-2. Stellvertreter des Präsidenten
+II. Stellvertreter des Präsidenten
 
-1 Der Stellvertreter des Präsidenten muss Lizentiat oder Doktor der Rechte
+1 Der Stellvertreter des Präsidenten muss Lizentiat oder Master der Rechte
 
 sein.
 
 2 Er kann aus der Reihe der Mitglieder des Bezirksgerichtes oder deren
 
 Gerichtsschreiber gewählt werden.
-
 Art. 7
-3. Beisitzer
+
+III. Beisitzer
+
 1 Einer der Beisitzer und zwei Ersatzbeisitzer werden aus den Arbeitgebern
+
 oder den Personen gewählt, die in einem Unternehmen in leitender
 Stellung sind; der andere Beisitzer und die zwei anderen Ersatzbeisitzer
 werden aus den Arbeitnehmern gewählt.
-
+2 Die Richter und Ersatzmänner des Bezirksgerichtes können, sofern sie
+die vorstehenden Bedingungen erfüllen, zu Beisitzern oder Ersatzbeisitzern
+ernannt werden.
 2
 
 Gewerbegerichtsbarkeit – G
 
 132.1
 
-2 Die Richter und Ersatzmänner des Bezirksgerichtes können, sofern sie
-
-die vorstehenden Bedingungen erfüllen, zu Beisitzern oder Ersatzbeisitzern
-ernannt werden.
-
-Art. 8
-II. Ernennung
-Unter Vorbehalt der Regeln über die Altersgrenze werden die Stellvertreter
-der Präsidenten, die Beisitzer und die Ersatzbeisitzer vom Wahlkollegium
-auf fünf Jahre gewählt.
-Art. 9
-III. Eid
-Falls die Stellvertreter der Präsidenten, die Beisitzer und die
-Ersatzbeisitzer nicht bereits vereidigte Gerichtsbeamte sind, werden sie
-vom Oberamtmann vereidigt.
+Art. 8 und 9
+…
 III. KAPITEL
 Unvereinbarkeit und Ausstand
 Art. 10
 I. Unvereinbarkeit
-1 Die Unvereinbarkeitsbestimmungen des Gerichtsorganisationsgesetzes
+1
+Die Unvereinbarkeitsbestimmungen des Gesetzes über die
+Gerichtsorganisation bezüglich Ausübung eines Amtes oder eines Berufes
 sind auf die Mitglieder der Gewerbegerichtsbehörden nicht anwendbar.
 2 Die Artikel 47 bis 52 des Gerichtsorganisationsgesetzes bleiben
 vorbehalten für die Richter und die Gerichtsbeamten, die der
@@ -137,21 +127,26 @@ zurückgezogen hat und durch einen Ersatzmann ersetzt worden ist;
 b) wenn es sich um den Gerichtsschreiber handelt, die Kammer;
 c) wenn es sich um die Mehrheit der Mitglieder einer Kammer
 einschliesslich der Ersatzmänner handelt, das Kantonsgericht;
+d) wenn es sich um den Präsidenten einer Kammer handelt, sein
+Stellvertreter oder, wenn auch dieser abgelehnt wird, das
+Kantonsgericht.
+Art. 13
+3. Überweisung an eine andere Behörde
+Im Falle des Ausstandes der Mehrheit der Mitglieder einer Kammer,
+einschliesslich der Ersatzmänner, überweist das Kantonsgericht den Fall in
+seinem derzeitigen Stadium einer anderen Kammer.
+
+1
+
 3
 
 Gewerbegerichtsbarkeit – G
 
 132.1
 
-d) wenn es sich um den Präsidenten einer Kammer handelt, sein
-Stellvertreter oder, wenn auch dieser abgelehnt wird, das
-Kantonsgericht.
-Art. 13
-3. Überweisung an eine andere Behörde
-1 Im Falle des Ausstandes der Mehrheit der Mitglieder einer Kammer,
-einschliesslich der Ersatzmänner, überweist das Kantonsgericht den Fall in
-seinem derzeitigen Stadium einer anderen Kammer.
-2 Im Falle des Ausstandes des Präsidenten einer Kammer und dessen
+2
+
+Im Falle des Ausstandes des Präsidenten einer Kammer und dessen
 Stellvertreters, bezeichnet das Kantonsgericht einen Stellvertreter unter
 den Präsidenten der anderen Kammern.
 IV. KAPITEL
@@ -164,7 +159,6 @@ I. Gewerbegerichtskammer
 verwaltungsmässig zugeordnet ist.
 2 Der Stellvertreter des Präsidenten, die Beisitzer und die Ersatzbeisitzer
 müssen im Bezirk Wohnsitz haben.
-
 Art. 15
 2. Gerichtsschreiberei
 Die Gerichtsschreiberei steht der Kammer zur Verfügung.
@@ -174,33 +168,31 @@ Die Artikel 82 und 84 des Gerichtsorganisationsgesetzes bezüglich der
 Befugnisse des Präsidenten sind auf den Präsidenten der Kammer
 anwendbar.
 Art. 17
+
 III. Organisationsvorschriften / Gerichtsferien
+
 1 Die allgemeinen Bestimmungen des Gerichtsorganisationsgesetzes über
+
 die interne Organisation der Gerichtsbehörden sind anwendbar (Art. 8592).
 2 Die Gewerbegerichtsbarkeit kennt keine Gerichtsferien.
+Art. 18
+
+IV. Aufsicht und Verantwortlichkeit
+1. Im Allgemeinen
+1 Die Bestimmungen des Gerichtsorganisationsgesetzes über die Funktion
+und die Aufsicht der Gerichte sind anwendbar. Die Aufsicht über die
+Richter wird in einem Spezialgesetz geregelt.
+2 Die Gerichtsschreiberei führt eine eigene Buchhaltung für die Kammer.
+Art. 19
+…
+
+2. Bericht an das Kantonsgericht
 
 4
 
-132.1
-
 Gewerbegerichtsbarkeit – G
 
-Art. 18
-
-IV. Aufsicht, Disziplin, Verantwortlichkeit
-1. Im Allgemeinen
-1 Die Bestimmungen des Gerichtsorganisationsgesetzes über die
-Unabhängigkeit der Gerichte (Art. 93), die Aufsicht (Art. 95 Abs. 1 und 4,
-96 und 97) und die Verantwortlichkeit (Art. 98-115) sind anwendbar.
-2 Die Gerichtsschreiberei führt eine eigene Buchhaltung für die Kammer.
-Art. 19
-2. Bericht an das Kantonsgericht
-Der Präsident erstattet dem Kantonsgericht
-Tätigkeitsbericht.
-
-alljährlich
-
-einen
+132.1
 
 Art. 20
 V. Beziehungen zu anderen Behörden
@@ -212,11 +204,8 @@ VI. Tagungsort
 Der Präsident und die Kammer tagen in der Regel in den Räumlichkeiten
 des Bezirksgerichtes.
 Art. 22
-
 VII. Festsetzung der Sitzungen
-
 1 Der Präsident bestimmt den Zeitpunkt der Sitzungen derart, dass den
-
 Beisitzern und den Parteien die Teilnahme an den Sitzungen erleichtert
 wird.
 2 Er kann die Sitzungen auf den Abend ansetzen.
@@ -228,13 +217,6 @@ Art. 24
 IX. Gerichtskosten
 Der Staatsrat setzt in einem Tarif die Gerichtskosten fest, insoweit solche
 erhoben werden können.
-
-5
-
-Gewerbegerichtsbarkeit – G
-
-132.1
-
 V. KAPITEL
 Befugnisse
 Art. 25
@@ -248,11 +230,22 @@ betreffend das Bundesgesetz über die berufliche Alters-, Hinterlassenenund Inva
 Sondergesetzgebung vorgesehene Gericht zuständig.
 Art. 26
 2. Streitwert
-1 In den Grenzen des vorangehenden Artikels fallen unter die
+In den Grenzen des vorangehenden Artikels fallen unter die
 Gewerbegerichtsbarkeit alle nicht vermögensrechtlichen Streitigkeiten.
-2 Sie behandelt ohne Rücksicht auf den Streitwert die Streitigkeiten
-finanzieller Natur, die durch Artikel 26 des Bundesgesetzes vom 19. April
-1978 über die Berufsbildung entstehen können.
+
+1
+
+5
+
+Gewerbegerichtsbarkeit – G
+
+132.1
+
+2
+
+Sie behandelt ohne Rücksicht auf den Streitwert die zivilrechtlichen
+Streitigkeiten zwischen Anbietern der Bildung in beruflicher Praxis und
+den Lernenden aufgrund eines Lehrvertrags.
 3
 Unter
 die
@@ -279,6 +272,12 @@ Art. 29
 b) Vermögensrechtliche Streitigkeiten
 Der Präsident erkennt über vermögensrechtliche Streitigkeiten, deren
 Streitwert weniger als 8000 Franken beträgt.
+Art. 30
+2. Kammer
+Die Kammer erkennt:
+a) über nicht vermögensrechtliche Streitigkeiten;
+b) über vermögensrechtliche Streitigkeiten, deren Streitwert 8000
+Franken oder mehr beträgt, jedoch 30 000 Franken nicht übersteigt.
 
 6
 
@@ -286,22 +285,13 @@ Gewerbegerichtsbarkeit – G
 
 132.1
 
-Art. 30
-2. Kammer
-Die Kammer erkennt:
-a) über nicht vermögensrechtliche Streitigkeiten;
-b) über vermögensrechtliche Streitigkeiten, deren Streitwert 8000
-Franken oder mehr beträgt, jedoch 30 000 Franken nicht übersteigt.
 ZWEITER ABSCHNITT
 Verfahren
 I. KAPITEL
 Allgemeine Bestimmungen
 Art. 31
-
 I. Anwendung der Zivilprozessordnung
-
 1 Soweit dieses Gesetz keine abweichenden Vorschriften enthält, gelten für
-
 die der Gewerbegerichtsbarkeit unterstellten Streitsachen die
 Bestimmungen der Zivilprozessordnung.
 2 Das beschleunigte Verfahren ist anwendbar (Art. 382 ff. der
@@ -319,17 +309,12 @@ Zuständigkeit des Einzelrichters fallende Klage der Kammer überwiesen.
 2 Artikel 40 bleibt vorbehalten.
 Art. 33
 III. Urteil
-1 Der Gerichtspräsident und der Gerichtsschreiber behandeln vor den
+Der Gerichtspräsident und der Gerichtsschreiber behandeln vor den
 anderen Geschäften jene der Gewerbegerichtsbarkeit.
 2 Das Urteil wird sofort oder gegebenenfalls innert einer Frist, die 10 Tage
 nicht übersteigt, gefällt.
-7
-
-Gewerbegerichtsbarkeit – G
-
-132.1
-
 3 ...
+1
 
 Art. 34
 
@@ -337,6 +322,13 @@ IV. Zuständigkeit
 1. Gerichtsstand
 
 ...
+
+7
+
+Gewerbegerichtsbarkeit – G
+
+132.1
+
 Art. 35
 2. Unzuständigkeitseinrede
 1 Über die Unzuständigkeitseinrede entscheidet der Richter unverzüglich.
@@ -385,6 +377,16 @@ kann der Richter die Parteien entsprechend dem ordentlichen Verfahren
 verurteilen. Die Honorare und Auslagen der Anwälte werden in Form einer
 Globalentschädigung gemäss einem vom Staatsrat aufgestellten Tarif
 festgesetzt.
+Art. 38
+2. Sicherheiten
+Die Gewerbegerichtsbarkeit kennt keine Pflicht zur Leistung von
+Sicherheiten.
+Art. 39
+3. Armenrecht
+Bestimmungen des Gesetzes über die unentgeltliche Rechtspflege
+sind anwendbar.
+
+1 Die
 
 8
 
@@ -392,26 +394,27 @@ Gewerbegerichtsbarkeit – G
 
 132.1
 
-Art. 38
-2. Sicherheiten
-Die Gewerbegerichtsbarkeit kennt keine Pflicht zur Leistung von
-Sicherheiten.
-Art. 39
-3. Armenrecht
-1 Die Bestimmungen des Gesetzes über die unentgeltliche Rechtspflege
-sind anwendbar.
 2 Artikel 36 Abs. 1 des vorliegenden Gesetzes bleibt vorbehalten.
+
 Art. 40
+
 VII. Widerklage
+
 1 Der Beklagte kann eine Widerklage nur erheben oder die Verrechnung
-geltend machen, wenn der Gegenstand und der Streitwert der
+
+geltend machen, wenn der Gegenstand und der Streitwert
 Gegenforderung der Gewerbegerichtsbarkeit unterstellt ist.
 2 Artikel 135 der Zivilprozessordnung bleibt vorbehalten.
 Art. 41
+
+der
+
 VIII. Versöhnungsversuch
+
 1 Es findet kein freiwilliger Versöhnungsversuch vor dem Friedensrichter
+
 statt.
-2 Vorgängig der Verhandlung vor dem Einzelrichter oder der Kammer
+Vorgängig der Verhandlung vor dem Einzelrichter oder der Kammer
 versucht der Präsident eine Versöhnung zwischen den Parteien
 herbeizuführen, gegebenenfalls in ausschliesslicher Gegenwart der
 Parteien. Er ist befugt, sich nacheinander mit jeder Partei einzeln zu
@@ -419,6 +422,8 @@ unterhalten.
 3 Der Präsident des durch einen Rekurs angerufenen Appellationshofes
 kann seinerseits mit den Parteien eine gütliche Erledigung des Handels
 anstreben, wenn er dies für zweckdienlich hält.
+2
+
 II. KAPITEL
 Beweise und vorsorgliche Massnahmen
 Art. 42
@@ -431,17 +436,18 @@ dem sich der zu besichtigende Gegenstand oder die einzuvernehmende
 Person befindet.
 2 Bei Rechtshängigkeit ist der Präsident jener Kammer zuständig, die sich
 mit dem Streitfall befasst.
+Art. 43
+2. Beweisaufnahme
+Artikel 265 der Zivilprozessordnung ist auf die Beweisaufnahme
+anwendbar; die Gegenpartei kann indessen keine Sicherheiten für die
+Kosten verlangen, die das Verfahren verursacht.
+
 9
 
 Gewerbegerichtsbarkeit – G
 
 132.1
 
-Art. 43
-2. Beweisaufnahme
-Artikel 265 der Zivilprozessordnung ist auf die Beweisaufnahme
-anwendbar; die Gegenpartei kann indessen keine Sicherheiten für die
-Kosten verlangen, die das Verfahren verursacht.
 Art. 44
 II. Expertise
 1 Die Expertise kann in der Regel nur einem einzigen Experten anvertraut
@@ -474,12 +480,6 @@ Art. 48
 
 Anwendung der Zivilprozessordnung
 
-10
-
-Gewerbegerichtsbarkeit – G
-
-132.1
-
 DRITTER ABSCHNITT
 Schluss- und Übergangsbestimmungen
 Art. 49
@@ -487,6 +487,12 @@ I. Aufhebungsklausel
 Alle diesem Gesetz widersprechenden Bestimmungen sind aufgehoben,
 insbesondere:
 1. das Gesetz vom 20. November 1958 über die Gewerbegerichtsbarkeit;
+10
+
+Gewerbegerichtsbarkeit – G
+
+132.1
+
 2. Artikel 34 des Gesetzes vom 4. Februar 1969 zur Ausführung des
 Bundesgesetzes vom 20. September 1963 über die Berufsbildung.
 Art. 50
