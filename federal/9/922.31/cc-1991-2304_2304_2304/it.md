@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304"
 title: "Ordinanza del 30 settembre 1991 sulle bandite federali (OBAF)"
 short: "OBAF"
 lang: "it"
-version: "2004-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20040301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20040301-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle bandite federali
 922.31
 
 (OBAF)1
-del 30 settembre 1991 (Stato 9 marzo 2004)
+del 30 settembre 1991 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visti l’articolo 11 della legge federale del 20 giugno 19862 sulla caccia e la protezione dei mammiferi e degli uccelli selvatici (Legge sulla caccia);
@@ -133,19 +133,19 @@ gli animali non vanno disturbati, braccati o adescati fuori della bandita;
 
 c.
 
-in foresta i cani vanno condotti al guinzaglio; sono salve le disposizioni
-speciali di cui agli articoli 2 capoverso 2 e 9;
+in foresta i cani vanno condotti al guinzaglio; sono salve le disposizioni speciali di cui agli articoli 2 capoverso 2 e 9;
 
 d.
 
-è vietato portar seco, conservare o adoperare armi e trappole. I Cantoni
-possono consentire eccezioni per persone che abitano all’interno della bandita e per zone parzialmente protette. Le persone legittimate alla caccia o i
-militari hanno il diritto, rispettivamente nei periodi venatorio o di servizio
-(servizio, tiro e ispezione obbligatori), di traversare la bandita con armi
-scariche. I guardiacaccia sono legittimati ad adoperare armi e trappole;
+è vietato portar seco, conservare o adoperare armi e trappole. I Cantoni possono consentire eccezioni per persone che abitano all’interno della bandita e
+per zone parzialmente protette. Le persone legittimate alla caccia o i militari
+hanno il diritto, rispettivamente nei periodi venatorio o di servizio (servizio,
+tiro e ispezione obbligatori), di traversare la bandita con armi scariche. I
+guardiacaccia sono legittimati ad adoperare armi e trappole;
 
-RS 170.512
-Nuovo testo giusta il n. I dell'O del 18 feb. 2004 (RU 2004 1265).
+[RU 1987 600. RU 2004 4929 art. 20]. Vedi ora la LF del 18 giu. 2004 sulle raccolte del
+diritto federale e sul Foglio federale (RS 170.512).
+Nuovo testo giusta il n. I dell’O del 18 feb. 2004 (RU 2004 1265).
 
 922.31
 
@@ -175,10 +175,8 @@ Cantoni possono accordare altre eccezioni;
 i.
 
 sono vietati gli esercizi militari con munizioni di guerra o d’esercizio. È fatto
-salvo l’uso, contrattualmente regolato, di balipedi e d’impianti militari
-speciali. Sono eccettuati dal divieto il servizio di guardia delle truppe, con
-armi cariche, nonché il porto d’armi per compiti di controllo del corpo delle
-guardie delle fortificazioni e del corpo delle guardie di frontiera.
+salvo l’uso, contrattualmente regolato, di balipedi e d’impianti militari speciali. Sono eccettuati dal divieto il servizio di guardia delle truppe, con armi
+cariche, nonché il porto d’armi per compiti di controllo del corpo delle guardie delle fortificazioni e del corpo delle guardie di frontiera.
 
 2 Le competizioni sportive o altre manifestazioni collettive sono ammesse soltanto se
 
@@ -192,12 +190,11 @@ Protezione dei biotopi
 
 1 Nell’adempimento dei loro compiti Confederazione e Cantoni provvedono affinché
 
-gli scopi protettivi delle bandite non siano compromessi da sfruttamenti ad essi
-contrari. Se, nel singolo caso, vi sono altri interessi, si deciderà soppesando gli
-interessi in presenza.
-1bis Se sono competenti per l’esecuzione autorità federali diverse dall’Ufficio federale dell’ambiente, delle foreste e del paesaggio (Ufficio federale), la collaborazione
-di quest’ultimo è retta dagli articoli 62a e 62b della legge federale del 21 marzo
-19976 sull’organizzazione del Governo e dell’Amministrazione.7
+gli scopi protettivi delle bandite non siano compromessi da sfruttamenti ad essi contrari. Se, nel singolo caso, vi sono altri interessi, si deciderà soppesando gli interessi
+in presenza.
+1bis Se sono competenti per l’esecuzione autorità federali diverse dall’ Ufficio federale dell’ambiente6 (Ufficio federale), la collaborazione di quest’ultimo è retta dagli
+articoli 62a e 62b della legge federale del 21 marzo 19977 sull’organizzazione del
+Governo e dell’Amministrazione.8
 2 Nell’allestimento dei piani direttori e d’utilizzazione si terrà conto delle esigenze
 
 delle bandite.
@@ -207,12 +204,13 @@ tenore dell’articolo 18 capoverso 1bis LPNP, segnatamente come spazi vitali de
 mammiferi e degli uccelli selvatici indigeni e migratori. I Cantoni provvedono in
 particolare affinché tali biotopi:
 a.
-
 6
 7
+8
 
 siano usati adeguatamente a fini agricoli e forestali;
-
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
 RS 172.010
 Introdotto dal n. II 20 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento
 e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
@@ -298,7 +296,7 @@ possono essere regolati o ridotti periodicamente (zone parzialmente protette).
 
 3 Prima di prendere provvedimenti di regolazione nelle zone integralmente protette
 
-dev’essere chiesto il parere dell’Ufficio federale8.
+dev’essere chiesto il parere dell’Ufficio federale9.
 4 Per
 
 le zone parzialmente protette i Cantoni allestiscono piani d’abbattimento
@@ -337,7 +335,7 @@ sottoposta per parere all’Ufficio federale.
 
 caccia vanno affidati anche alle guardie di confine.
 
-8
+9
 
 Nuova espressione giusta il n. II 20 dell’O del 2 feb. 2000 relativa alla legge federale sul
 coordinamento e la semplificazione delle procedure d’approvazione dei piani
@@ -361,8 +359,7 @@ esecuzione dei compiti di polizia della caccia secondo la legge sulla caccia;
 
 b.
 
-censimento e sorveglianza delle popolazioni d’animali selvatici nelle
-bandite;
+censimento e sorveglianza delle popolazioni d’animali selvatici nelle bandite;
 
 c.
 
@@ -432,74 +429,83 @@ bandite.
 
 Bandite federali
 
-Sezione 6: Indennità
+Sezione 6:10 Indennità
 Art. 14
 
-Sorveglianza e formazione
+Sorveglianza
 
-1 La Confederazione versa ai Cantoni, secondo la loro capacità finanziaria, indennità
+1 L’ammontare delle indennità globali per la sorveglianza nelle bandite è negoziato
 
-globali pari al 30–50 per cento delle spese di sorveglianza nelle bandite.
-2 L’indennità è proporzionata alla grandezza delle bandite e a una durata di sorve-
-
-glianza di 9 mesi all’anno. Sono computabili, di regola:
+tra l’Ufficio federale e il Cantone interessato. È stabilito in base:
 a.
 
-costi salariali annui di 45 000 franchi per tutte le bandite con una superficie
-fino a 20 km2;
+alla superficie delle bandite;
 
 b.
 
-costi salariali annui supplementari, fino a 45 000 franchi, per le bandite con
-una superficie compresa tra 20 e 100 km2, proporzionalmente all’area che
-eccede i 20 km2;
+ai costi della formazione di base e dell’equipaggiamento, nonché del rinforzo
+temporaneo oppure del personale ausiliario per i compiti di sorveglianza;
 
 c.
 
-spese amministrative pari al 10 per cento dei costi computabili secondo le
-lettere a e b.
+all’infrastruttura necessaria per la sorveglianza e per la segnaletica in loco
+delle bandite;
 
-3 Nei limiti dei crediti stanziati la Confederazione può inoltre sostenere i provvedi-
+d.
 
-menti seguenti mediante sussidi del 30–50 per cento secondo la capacità finanziaria
-dei Cantoni:
+ai piani di utilizzazione allestiti con la partecipazione dell’Ufficio federale e
+volti a prevenire disturbi rilevanti.
+
+2 Il sussidio di base annuo è fissato come segue:
+
 a.
 
-formazione di base ed equipaggiamento nonché rinforzo temporaneo oppure
-personale ausiliario per i compiti di sorveglianza;
+per tutte le bandite con una superficie fino a 20 km2: 21 000 franchi;
 
 b.
 
-infrastruttura per la sorveglianza;
-
-c.
-
-segnaletica in loco delle bandite.
+per le bandite con una superficie compresa tra 20 e 100 km2: fino a 21 000
+franchi in più, proporzionalmente all’area che eccede i 20 km2.
 
 Art. 15
 
 Danni arrecati dalla selvaggina
 
-1 La Confederazione risarcisce ai Cantoni, secondo la loro capacità finanziaria, il
+1 Indennità globali sono accordate per coprire i costi:
 
-30–50 per cento dei costi per danni arrecati dalla selvaggina in una bandita o all’interno di un perimetro designato secondo l’articolo 2 capoverso 2 lettera d.
-2 La Confederazione può assumersi il 30–50 per cento dei costi per provvedimenti
+a.
 
-preventivi dei danni arrecati dalla selvaggina.
-3 Nel risarcimento si debbono considerare i costi per provvedimenti preventivi.
-4 A difetto di provvedimenti secondo gli articoli 8 o 9 non si accordano risarcimenti.
+del risarcimento di danni arrecati dalla selvaggina in una bandita o all’interno
+di un perimetro designato secondo l’articolo 2 capoverso 2 lettera d nel quale
+sono indennizzati i danni della selvaggina;
+
+b.
+
+della prevenzione di tali danni.
+
+2 L’ammontare delle indennità è stabilito in base alla grandezza della superficie delle
+
+bandite.
+3 L’ammontare delle indennità è negoziato tra l’Ufficio federale e il Cantone interes-
+
+sato.
+4 A difetto di provvedimenti secondo l’articolo 8 o 9 non si accordano indennità.
 
 Art. 16
-
-Disposizione comune
-
-La Confederazione non accorda indennità alcuna se lo scopo protettivo è fortemente
-compromesso da altre forme d’utilizzazione.
+Abrogato
 Art. 17
 
-Competenza
+Competenza e procedura
 
-Le decisioni in materia di indennità competono all’Ufficio federale.
+1 L’Ufficio federale stipula l’accordo programmatico con l’autorità cantonale compe-
+
+tente.
+
+10
+
+Nuovo testo giusta il n. I 22 dell’O del 7 nov. 2007 sulla Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in
+vigore dal 1° gen. 2008 (RU 2007 5823).
 
 7
 
@@ -507,28 +513,40 @@ Le decisioni in materia di indennità competono all’Ufficio federale.
 
 Caccia
 
+2 L’Ufficio federale emana direttive relative alla procedura in materia di accordi
+
+programmatici, nonché alle informazioni e ai documenti riguardanti l’oggetto
+dell’accordo programmatico.
+3 Per
+
+il pagamento del sussidio, la rendicontazione e il controllo, nonché per
+l’adempimento parziale dell’obbligo di rendicontazione e di fornitura delle prestazioni si applicano per analogia gli articoli 10–11 dell’ordinanza del 16 gennaio
+199111 sulla protezione della natura e del paesaggio.
+
 Sezione 7: Disposizioni finali
 Art. 18
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 19 agosto 19819 sulle bandite federali è abrogata.
+L’ordinanza del 19 agosto 198112 sulle bandite federali è abrogata.
 Art. 19
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1992.
 
-9
+11
+12
 
 8
 
+RS 451.1
 [RU 1981 1452, 1986 1440; RS 922.01 art. 20 n. 3].
 
 Bandite federali
 
 922.31
-Appendice 110
+Appendice 113
 (art. 2 cpv. 1)
 
 Bandite federali
@@ -561,9 +579,9 @@ Bandite federali
 27. Creux-du-Van NE
 28. Grand Muveran VD
 29. Les Bimis-Ciernes Picat VD
-10
+13
 
-Aggiornato dal n. I dell'O del 18 feb. 2004 (RU 2004 1265).
+Aggiornato dal n. I dell’O del 18 feb. 2004 (RU 2004 1265).
 
 9
 
@@ -592,14 +610,14 @@ Appendice 2
 (art. 2 cpv. 2 e 3)
 
 Bandite federali
-Inventario federale delle bandite federali11
+Inventario federale delle bandite federali14
 
-11
+14
 
 L’inventario, e relative sue modifiche, non é pubblicato nella RU. Fanno accezione a ciò
 le modifiche del 18 feb. 2004, apparse nella RU del 9 mar. 2004 (RU 2004 1265). Il testo
-può essere richiesto separatamente presso l’UFCL, Distribuzione delle pubblicazioni,
-3003 Berna (vedi RU 1994 1902, 2000 2119, 2002 4340 4341, 2003 863).
+può essere richiesto separatamente presso l’Ufficio federale delle costruzioni e della logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna (vedi RU 1994 1902, 2000
+2119, 2002 4340 4341, 2003 863).
 
 11
 
