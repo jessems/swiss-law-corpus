@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "413.111"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/80317/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/80325/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16242"
 format: "pdf"
 ---
 
 413.111
 Volksschulgesetz
-Vom 14. September 1969 (Stand 1. August 2007)
+Vom 14. September 1969 (Stand 1. Januar 2008)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 47 der Kantonsverfassung vom 23. Oktober 1887
@@ -38,39 +38,56 @@ und weckt die Achtung vor der heimatlichen Eigenart.
 § 2.
 Recht auf Bildung und Erziehung
 Jedes Kind hat im Rahmen dieses Gesetzes Anrecht auf einen seinen Fähigkeiten entsprechenden Unterricht.
-§ 3.
+1
+
+§ 3. )
 Schularten
 Die solothurnische Volksschule umfasst folgende Schularten:
-a) die Primarschule;
-b) die Oberschule;
-c) die Sekundarschule;
-d) die Bezirksschule;
-1
-e) die Kleinklassen; )
-f) die Sonderschule.
+a) die Regelschule;
+b) die Sonderpädagogik.
+
 ________________
 1
 
 )
 
-Fassung vom 19. September 1983; GS 89, 317.
+§ 3 Fassung vom 16. Mai 2007.
 
 1
 
 413.111
+bis 1
+
+§ 3 . ) Regelschule
+Die Regelschule umfasst:
+a) die Primarschule;
+b) die Sekundarschule.
+ter 2
+
+§ 3 . ) Sonderpädagogik
+Die Sonderpädagogik umfasst:
+a) die Sonderschulen und Schulheime;
+b) die pädagogisch-therapeutischen Angebote.
 § 4.
 Einführung neuer Schularten
 Der Kantonsrat ist befugt, bei veränderten Verhältnissen neue Schularten
 einzuführen oder zur Angleichung an das Schulwesen der andern Kantone
 bestehende Schularten neu zu benennen.
-§ 5.
-Schulträger
+bis 3
+
+§ 4 . ) Schulgeldvereinbarungen
+Der Regierungsrat kann mit anderen Kantonen Vereinbarungen über den
+ausserkantonalen Schulbesuch abschliessen.
+4
+
+§ 5. ) Schulträger
 Jede Einwohnergemeinde ist verpflichtet, für sich oder in Verbindung mit
-andern Gemeinden die in diesem Gesetz vorgesehenen Schularten zu führen. Die Spezialgesetzgebung für die Sonderschulen bleibt vorbehalten.
-bis 1
+anderen Gemeinden oder öffentlichen Schulträgern die in diesem Gesetz
+5
+vorgesehenen Schularten zu führen. ... )
+bis 6
 
 § 5 . ) Fachliche Leistungsvereinbarungen
-1
 Die fachlichen Leistungsvereinbarungen umschreiben für alle kantonalen
 und kommunalen Volksschul- und Kindergartenangebote die zu erbringenden Leistungen und die damit verbundenen finanziellen Mittel sowie
 die Verantwortlichkeiten, die Mitwirkungs- und Kontrollrechte der Trägerschaften.
@@ -79,14 +96,52 @@ Die kantonale Aufsichtsbehörde handelt die fachliche Leistungsvereinbarung mit 
 3
 Die kantonale Aufsichtsbehörde stellt das Controlling der fachlichen
 Leistungsvereinbarung sicher.
-ter 2
+1
+
+ter 7
 
 § 5 . ) Leistungsauftrag
 1
 Der Leistungsauftrag umschreibt das kommunale Volksschul- und Kindergartenangebot, die zu erbringenden Leistungen der Schule und die
 damit verbundenen finanziellen Mittel sowie die Verantwortlichkeiten, die
 Mitwirkungs- und Kontrollrechte der Trägerschaften.
+
+________________
+1
+
+)
+)
+3
+)
+4
+)
+5
+)
+6
+)
+7
+)
 2
+
+2
+
+bis
+
+§ 3 eingefügt am 16. Mai 2007.
+ter
+§ 3 eingefügt am 16. Mai 2007.
+bis
+§ 4 eingefügt am 26. November 2006.
+§ 5 Fassung vom 26. November 2006.
+§ 5 Satz 2 aufgehoben am 16. Mai 2007.
+bis
+§ 5 eingefügt am 24. April 2005.
+ter
+§ 5 eingefügt am 24. April 2005.
+
+413.111
+2
+
 Die kommunale Aufsichtsbehörde erteilt den Leistungsauftrag dem zuständigen Schulleiter.
 3
 Die kommunale Aufsichtsbehörde stellt das Controlling des Leistungsauftrags sicher.
@@ -94,7 +149,7 @@ Die kommunale Aufsichtsbehörde stellt das Controlling des Leistungsauftrags sic
 Begriffsbezeichnungen
 1
 Sofern das Gesetz nicht ausdrücklich etwas anderes bestimmt, gelten die
-3
+1
 Begriffsbezeichnungen sowohl für Männer als auch für Frauen. )
 2
 Unter dem Begriff Schulgemeinden sind in diesem Gesetz auch die Schulkreise zu verstehen.
@@ -106,43 +161,23 @@ stellen die Lehrmittel und Schulmaterialien kostenlos zur Verfügung.
 2
 Im Fachbereich Werken können die Eltern zu Beiträgen an besondere
 Kosten für frei gewählte Werkstoffe oder im Stoffplan nicht vorgesehene
-4
+2
 Arbeiten verpflichtet werden. )
 3
-Für die Sonderschulen bleibt die Spezialgesetzgebung vorbehalten.
-
-________________
-1
-
-)
-)
+quinquies
 3
-)
-4
-)
-2
-
-2
-
-bis
-
-§ 5 eingefügt am 24. April 2005.
-ter
-§ 5 eingefügt am 24. April 2005.
-§ 6 Absatz 1 Fassung vom 24. April 2005.
-§ 7 Absatz 2 Fassung vom 7. Dezember 1986; GS 90, 643.
-
-413.111
+Für die Sonderschulen und Schulheime gilt § 37
+Absatz 2. )
 § 8.
 Schuljahr
-Das Schuljahr umfasst 38 Unterrichtswochen. Die Weihnachtsferien dau1
+Das Schuljahr umfasst 38 Unterrichtswochen. Die Weihnachtsferien dau4
 ern zwei Wochen und sind Teil der unterrichtsfreien Zeit. )
 2
 Der Beginn des Schuljahres wird vom Kantonsrat in Anpassung an den
 Schulbeginn anderer Kantone festgesetzt.
 3
 Die Verteilung der Ferien auf das Schuljahr wird in der Vollzugsverordnung geregelt. Im Rahmen der kantonalen Vorschriften setzen die zuständigen kommunalen Aufsichtsbehörden den Ferienplan in regionaler Zusammenarbeit fest. Können sie sich nicht verständigen, entscheidet die
-2
+5
 kantonale Aufsichtsbehörde. )
 1
 
@@ -153,37 +188,16 @@ die Bildungspläne der Nachbarkantone Abweichungen beschliessen.
 2
 Die Bildungspläne sind so zu gestalten, dass das Unterrichtsangebot für
 Knaben und Mädchen gleich ist. Für beide Geschlechter ist eine genügende Grundausbildung in den Fachbereichen Werken und Hauswirtschaft
-3
+6
 obligatorisch. )
 1
 
-4
+7
 
 § 10. ) Stundenpläne
 Die Verteilung der wöchentlichen Unterrichtsstunden (Stundenplan) erfolgt auf Grund der Bildungspläne durch den zuständigen Schulleiter in
 Verbindung mit der Lehrerschaft. Sie unterliegt der Genehmigung der
 kantonalen Aufsichtsbehörde.
-bis 5
-
-§ 10 . ) Blockzeiten
-Alle Kinder im ersten Kindergartenjahr stehen an mindestens drei Vormittagen unter der Obhut des Kindergartens. Im zweiten Kindergartenjahr
-sowie in der Primarschule stehen alle Kinder an fünf Vormittagen während dreieinhalb Stunden unter der Obhut des Kindergartens bzw. der
-Schule.
-2
-Die kommunale Aufsichtsbehörde entscheidet aufgrund lokaler Verhältnisse über die Gestaltung der Obhutszeit.
-3
-Die kantonale Aufsichtsbehörde entscheidet namens des Departementes
-für Bildung und Kultur über Ausnahmen.
-1
-
-6
-
-§ 11. ) Lehrmittel
-1
-Das Departement für Bildung und Kultur bestimmt auf Vorschlag der
-kantonalen Lehrmittelkommission, welche Lehrmittel in den Schulen zu
-verwenden sind.
-
 ________________
 1
 
@@ -196,35 +210,56 @@ ________________
 )
 6
 )
+7
+)
 2
 3
 
+§ 6 Absatz 1 Fassung vom 24. April 2005.
+§ 7 Absatz 2 Fassung vom 7. Dezember 1986; GS 90, 643.
+§ 7 Absatz 3 Fassung vom 16. Mai 2007.
 § 8 Absatz 1 Fassung vom 23. Juni 2004 GAV.
 § 8 Absatz 3 Fassung vom 24. April 2005.
 § 9 Absatz 2 beigefügt am 7. Dezember 1986.
 § 10 Fassung vom 24. April 2005.
-bis
-§ 10 eingefügt am 22. März 2006.
-§ 11 Fassung vom 4. Juli 2000.
 
 3
 
 413.111
+bis 1
+
+§ 10 . ) Blockzeiten
 1
+Alle Kinder im ersten Kindergartenjahr stehen an mindestens drei Vormittagen unter der Obhut des Kindergartens. Im zweiten Kindergartenjahr
+sowie in der Primarschule stehen alle Kinder an fünf Vormittagen während dreieinhalb Stunden unter der Obhut des Kindergartens bzw. der
+Schule.
+2
+Die kommunale Aufsichtsbehörde entscheidet aufgrund lokaler Verhältnisse über die Gestaltung der Obhutszeit.
+3
+Die kantonale Aufsichtsbehörde entscheidet namens des Departementes
+für Bildung und Kultur über Ausnahmen.
+2
+
+§ 11. ) Lehrmittel
+1
+Das Departement für Bildung und Kultur bestimmt auf Vorschlag der
+kantonalen Lehrmittelkommission, welche Lehrmittel in den Schulen zu
+verwenden sind.
+3
 
 § 12. ) Schülerzahlen
 Das Departement für Bildung und Kultur setzt Richtzahlen für die Klassenbestände der einzelnen Schularten und Unterrichtszweige fest.
 § 13. Änderungen
 Die Bildung neuer und die Aufhebung bestehender Schulen bedürfen der
-2
+4
 Bewilligung des Departements für Bildung und Kultur. )
 2
 Über die Bildung und die Aufhebung von Abteilungen für Werken und
-für Hauswirtschaft entscheidet das Departement für Bildung und Kul3 4
+für Hauswirtschaft entscheidet das Departement für Bildung und Kul5 6
 tur ). )
 1
 
-bis 5
+bis 7
 
 § 13 . ) Schule als pädagogisches Dienstleistungsunternehmen
 1
@@ -241,15 +276,63 @@ Gesetzes wahr.
 1
 Jede Schulgemeinde hat für geeignete Schulräume und -anlagen und
 deren Unterhalt zu sorgen. Die Baupläne sind dem zuständigen Amt zur
-Genehmigung zu unterbreiten. Leistet der Kanton Beiträge oder handelt
-es sich um Bauten für Sonderschulen, so obliegt die Genehmigung dem
+8 9
+Genehmigung zu unterbreiten. ... ). )
+________________
+1
+
+)
+)
+3
+)
+4
+)
+5
+)
 6
-Regierungsrat. )
+)
+7
+)
+8
+)
+9
+)
 2
+
+4
+
+bis
+
+§ 10 eingefügt am 22. März 2006.
+§ 11 Fassung vom 4. Juli 2000.
+§ 12 Fassung vom 24. April 2005.
+§ 13 Absatz 1 Fassung vom 24. April 2005.
+neue Departementsbezeichnung ab 1. August 2000.
+§ 13 Absatz 2 beigefügt am 7. Dezember 1986; GS 90, 643.
+bis
+§ 13 eingefügt am 24. April 2005.
+§ 14 Absatz 1 dritter Satz aufgehoben am 16. Mai 2007.
+§ 14 Absatz 1 Fassung vom 7. Februar 1999.
+
+413.111
+2
+
 Werden nicht genehmigte Räume und Anlagen zu Schulzwecken benützt
 und schafft die Schulgemeinde innert angemessener Frist nicht Abhilfe,
 sorgt der Regierungsrat auf ihre Kosten für geeignete Räumlichkeiten
 oder trifft andere angemessene Vorkehren.
+bis 1
+
+§ 14 . ) Anlagen im sonderpädagogischen Bereich
+1
+Die Trägerschaften von Anlagen im sonderpädagogischen Bereich haben
+die Baupläne und Kostenvoranschläge für diese Anlagen dem Amt für
+Volksschule und Kindergarten zur Genehmigung zu unterbreiten.
+2
+Werden nicht genehmigte Anlagen zu sonderpädagogischen Zwecken
+benützt und schafft die zuständige Trägerschaft innert angemessener Frist
+nicht Abhilfe, sorgt der Regierungsrat auf ihre Kosten für geeignete
+Räumlichkeiten oder trifft andere angemessene Vorkehren.
 § 15. Schulbibliotheken
 1
 Die Schulgemeinden haben für die verschiedenen Schulen Schulbibliotheken einzurichten und zu unterhalten.
@@ -264,45 +347,18 @@ Der Kanton unterhält einen Schulpsychologischen Dienst und sorgt für
 die kinderpsychiatrische Betreuung.
 2
 Die Gemeinden sorgen für den schulärztlichen Dienst und die regelmässige Schulzahnpflege.
-________________
-1
-
-)
-)
-)
-4
-)
-5
-)
-6
-)
-2
 3
-
-4
-
-§ 12 Fassung vom 24. April 2005.
-§ 13 Absatz 1 Fassung vom 24. April 2005.
-neue Departementsbezeichnung ab 1. August 2000.
-§ 13 Absatz 2 beigefügt am 7. Dezember 1986; GS 90, 643.
-bis
-§ 13 eingefügt am 24. April 2005.
-§ 14 Absatz 1 Fassung vom 7. Februar 1999.
-
-413.111
-3
-
 Die Organisation wird in der Spezialgesetzgebung geregelt. Die Verteilung der Kosten wird durch den Regierungsrat festgelegt.
 § 17. Musikunterricht
 Der Kanton gewährt den Schulgemeinden Beiträge an die Besoldungen für
 den Musikunterricht.
-1
+2
 
 § 18. ) Kindergärten
 1. Grundsatz
 Die Gemeinden sind verpflichtet, den Besuch des Kindergartens während
 der letzten zwei Jahre vor Beginn der Schulpflicht zu ermöglichen.
-bis 2
+bis 3
 
 § 18 . ) 2. Staatsbeiträge
 Der Kanton fördert kommunale und private Kindergärten durch Beiträge
@@ -317,9 +373,13 @@ ________________
 
 )
 )
-
+3
+)
 2
 
+bis
+
+§ 14 eingefügt am 16. Mai 2007.
 § 18 Fassung vom 7. Juni 1998.
 bis
 § 18 eingefügt am 7. Juni 1998.
@@ -334,13 +394,12 @@ Schüler
 
 Schulpflicht
 a) allgemein
-Bei Beginn des Schuljahres im Frühling werden die Kinder schulpflichtig,
+Schulpflichtig werden die Kinder, die bis zum vorangehenden 30. April
 1
-die bis 31. Oktober das siebente Altersjahr vollenden. )
+das sechste Altersjahr vollendet haben. )
 2
-Bei Beginn des Schuljahres im Herbst werden die Kinder schulpflichtig,
 2
-die bis 31. Dezember das siebente Altersjahr vollenden. )
+... )
 3
 Bei überdurchschnittlich begabten und entwickelten Kindern entscheidet
 die kommunale Aufsichtsbehörde auf Antrag des Einschulungsteams,
@@ -357,68 +416,62 @@ die Einführungsklasse erfolgt. )
 Der Kantonsrat kann zur Koordination mit andern Kantonen die Bestimmungen über den Beginn der Schulpflicht abändern.
 1
 
-§ 20. b) für gebrechliche Kinder
-1
-Über die Zuweisung körperlich oder geistig behinderter oder verhaltensauffälliger Kinder in die entsprechenden Schularten entscheidet die kommunale Aufsichtsbehörde nach Begutachtung durch den Schulpsychologi5
-schen Dienst und gegebenenfalls nach Anhören des Lehrers. )
-2
+5
+
+§ 20. ) b) Befreiung von der Schulpflicht
 Für die Befreiung von der Schulpflicht ist das Departement für Bildung
-6
-und Kultur ) zuständig.
+und Kultur zuständig.
 § 21. c) Dauer
 Die Schulpflicht dauert 9 Jahre.
 2
 Die Gemeinden können ein fakultatives zehntes Schuljahr einführen.
 1
 
-7
+6
 
 § 22. ) Begründete Schulversäumnisse
 Kein schulpflichtiges Kind darf ohne wichtigen Grund dem Unterricht
 fernbleiben. Ist ein solcher Grund vorauszusehen, muss vorher für das
 Versäumnis eine Bewilligung eingeholt werden. Diese wird bis zu 4 aufeinanderfolgenden Halbtagen von den Lehrern, bis zu 2 Wochen vom
 zuständigen Schulleiter und für eine längere Dauer durch die kantonale
+Aufsichtsbehörde erteilt. Ist das Schulversäumnis nicht vorauszusehen, soll
+es dem Lehrer möglichst bald gemeldet werden.
+7
+
+§ 23. ) Unbegründete Schulversäumnisse
+Bleiben Schüler erstmals unbegründet dem Unterricht fern, sind die Eltern durch den Lehrer zu ermahnen.
+1
+
 ________________
 1
 
 )
-
-2
-
-)
-
-3
-
 )
 )
+4
+)
+5
 )
 6
 )
 7
 )
-4
-5
+2
+3
 
 6
 
-§ 19 Absatz 1 hinfällig. Das Schuljahr beginnt gemäss KRB vom 17. September
-1986 (BGS 411.215.1 ) ab 1989 nach den Sommerferien.
-Schulpflichtig werden die Kinder, die bis zum vorangehenden 30. April das
-sechste Altersjahr vollendet haben.
+§ 19 Absatz 1 Fassung vom 26. November 2006.
+§ 19 Absatz 2 aufgehoben am 26. November 2006.
 § 19 Absatz 3 Fassung vom 24. April 2005.
 § 19 Absatz 4 Fassung vom 24. April 2005.
-§ 20 Absatz 1 Fassung vom 24. April 2005.
-neue Departementsbezeichnung ab 1. August 2000.
+§ 20 Fassung vom 26. November 2006.
 § 22 Fassung vom 24. April 2005.
+§ 23 Fassung vom 24. April 2005.
 
 413.111
-Aufsichtsbehörde erteilt. Ist das Schulversäumnis nicht vorauszusehen, soll
-es dem Lehrer möglichst bald gemeldet werden.
-1
-
-§ 23. ) Unbegründete Schulversäumnisse
-Bleiben Schüler erstmals unbegründet dem Unterricht fern, sind die Eltern durch den Lehrer zu ermahnen.
 2
+
 Im Wiederholungsfall meldet der Lehrer den Namen des Schülers dem
 Schulleiter. Der Schulleiter ermahnt die Eltern und verfügt den Schulbesuch schriftlich mit Vollstreckungs- und Bussenandrohung.
 3
@@ -427,17 +480,16 @@ a) den Schulbesuch vom Oberamt vollstrecken lassen
 b) die Eltern mit einer Busse bis zu 1‘000 Franken bestrafen
 1
 
-2
-
 § 24. ... )
-bis 3
+bis 2
 
 § 24 . ) Disziplin
 a) Verantwortlichkeiten
 1
 Die Schule und ihre Lehrpersonen sorgen für einen geordneten Schulbetrieb und ein förderliches Lernklima. Die Schüler haben die Regeln der
 Schule für das Zusammenleben einzuhalten sowie die Anordnungen der
-Lehrpersonen und der Schulkommission zu befolgen.
+3
+Lehrpersonen und des Schulleiters zu befolgen. )
 2
 Die Inhaber der elterlichen Sorge
 a) sind für die Erziehung ihrer Kinder verantwortlich;
@@ -446,19 +498,26 @@ c) arbeiten mit den Lehrpersonen sowie der Schule ihrer Kinder zusammen;
 d) halten ihre Kinder an, die Regeln und Weisungen der Schule einzuhalten und den Unterricht lückenlos zu besuchen.
 3
 Inhaber der elterlichen Sorge, die ihren Pflichten der Schule gegenüber
-nicht nachkommen, werden von der Schulkommission schriftlich mit Bussenandrohung ermahnt. Sie können von der Schulkommission nach erfolgloser Ermahnung mit einer Busse bis zu 1'000 Franken bestraft werden.
-ter 4
+nicht nachkommen, werden durch den Schulleiter schriftlich mit Bussenandrohung ermahnt. Sie können von der Schulleitung nach erfolgloser
+4
+Ermahnung mit einer Busse bis zu 1'000 Franken bestraft werden. )
+ter 5
 
 § 24 . ) b) Massnahmen
 1
 Die Lehrperson ergreift gegenüber Schülern, deren Verhalten zu Beanstandungen Anlass gibt, diejenigen Massnahmen nach Absatz 2, die zur
 Aufrechterhaltung des Schulbetriebes nötig sind. Die Lehrperson orientiert
-bei Disziplinarproblemen frühzeitig die Schulkommission und zieht Fachstellen bei.
+bei Disziplinarproblemen frühzeitig den Schulleiter und zieht Fachstellen
+6
+bei. )
 2
 Die Lehrperson kann folgende Massnahmen ergreifen:
 a) zusätzliche Arbeiten innerhalb oder ausserhalb der ordentlichen Unterrichtszeit;
 b) Wegweisung aus der Lektion oder aus einer Veranstaltung;
 c) Aussprache mit den Inhabern der elterlichen Sorge bzw. den Erziehungsberechtigten;
+d) schriftliche Ermahnung an die Inhaber der elterlichen Sorge bzw. die
+Erziehungsberechtigten;
+e) Ausschluss von einer Veranstaltung;
 ________________
 1
 
@@ -467,26 +526,32 @@ ________________
 )
 4
 )
+5
+)
+6
+)
 2
 3
 
-§ 23 Fassung vom 24. April 2005.
 § 24 aufgehoben am 24. April 2005.
 bis
 § 24 eingefügt am 31. August 2004.
+bis
+§ 24 Absatz 1 Fassung vom 16. Mai 2007.
+bis
+§ 24 Absatz 3 Fassung vom 16. Mai 2007.
 ter
 § 24 eingefügt am 31. August 2004.
+ter
+§ 24 Absatz 1 Fassung vom 16. Mai 2007.
 
 7
 
 413.111
-d) schriftliche Ermahnung an die Inhaber der elterlichen Sorge bzw. die
-Erziehungsberechtigten;
-e) Ausschluss von einer Veranstaltung;
 f) Ausschluss vom Unterricht bis höchstens 7 Tage, nach vorgängiger
 Benachrichtigung der Inhaber der elterlichen Sorge.
 3
-Die Schulkommission kann folgende Massnahmen ergreifen:
+Der Schulleiter kann folgende Massnahmen ergreifen:
 a) Aussprache mit den Inhabern der elterlichen Sorge;
 b) Ermahnung mit Bussenandrohung der Inhaber der elterlichen Sorge
 auf Antrag der Lehrperson und Bussenverfügung bei erfolgloser Erbis
@@ -495,30 +560,30 @@ c) Versetzung in eine andere Klasse oder in ein anderes Schulhaus. Nötigenfalls
 bei der zuständigen Behörde veranlasst;
 d) Verweis oder Androhung des Ausschlusses von der Schule gemäss litera
 e) bei wiederholten oder schweren Verstössen;
-e) Teilweiser oder vollständiger Ausschluss vom Unterricht während höchstens 12 Wochen pro Schuljahr, mit zwingender Benachrichtigung der
-Vormundschaftsbehörde, für Schüler, welche durch ihr Verhalten den
-ordentlichen Schulbetrieb erheblich beeinträchtigen oder das eigene
-Wohl oder dasjenige von anderen Personen schwerwiegend gefährden.
-Ein Schulausschluss beinhaltet gleichzeitig das Verbot, sich ohne Genehmigung der Schulkommission auf dem Schulareal aufzuhalten.
-quater 1
+e) Teilweiser oder vollständiger Ausschluss vom Unterricht während höchstens zwölf Wochen pro Schuljahr, mit zwingender Benachrichtigung
+der Vormundschaftsbehörde für Schüler, welche durch ihr Verhalten
+den ordentlichen Schulbetrieb erheblich beeinträchtigen oder das eigene Wohl oder dasjenige von anderen Personen schwerwiegend gefährden. Ein Schulausschluss beinhaltet gleichzeitig das Verbot, sich
+1
+ohne Genehmigung des Schulleiters auf dem Schulareal aufzuhalten. )
+quater 2
 
 § 24
 . ) c) Verfahren
-Über Anstände aus der Ergreifung von Massnahmen durch die Lehrperter
-son nach § 24 Absatz 2 litera e) und f) sowie bei Massnahmen gemäss
+Bei Anständen aus der Ergreifung von Massnahmen durch die Lehrperson
 ter
-§ 24 Absatz 3 litera b) - e) erlässt die Schulkommission eine Verfügung.
+nach § 24 Absatz 2 Buchstaben e und f sowie bei Massnahmen gemäss
+ter
+§ 24 Absatz 3 Buchstaben b-e erlässt der Schulleiter eine Verfügung.
 2
 Die betroffenen Schüler sowie die Inhaber der elterlichen Sorge sind vor
-einer Verfügung der Schulkommission gemäss Absatz 1 anzuhören. In
-dringenden Fällen ist ein sofortiger Ausschluss ohne vorgängige Anhörung
-möglich. Die Anhörung ist in diesen Fällen so bald als möglich nachzuholen.
+einer Verfügung des Schulleiters gemäss Absatz 1 anzuhören. In dringenden Fällen ist ein sofortiger Ausschluss ohne vorgängige Anhörung möglich. Die Anhörung ist in diesen Fällen so bald als möglich nachzuholen.
 3
-Die Schulkommission kann allfälligen Beschwerden die aufschiebende
-Wirkung entziehen. Der Entzug der aufschiebenden Wirkung einer Beschwerde ist jeweils explizit zu begründen.
+Der Schulleiter kann allfälligen Beschwerden die aufschiebende Wirkung
+entziehen. Der Entzug der aufschiebenden Wirkung einer Beschwerde ist
+jeweils explizit zu begründen.
 1
 
-quinquies 2
+quinquies 3
 
 § 24
 . ) d) Betreuung und Beschäftigung
@@ -533,20 +598,24 @@ Bei einem Ausschluss von der Schule (§ 24 Abs. 3 lit. e) trifft die Vormundscha
 Die Kostentragung für die Betreuung und Beschäftigung der von der
 Schule ausgeschlossenen Schüler richtet sich nach den Bestimmungen des
 zivilrechtlichen Kindesschutzes.
+
 ________________
 1
 
 )
 )
-
+3
+)
 2
 
 8
 
-quater
+ter
 
+§ 24 Absatz 3 Ingress und Buchstabe e Fassung vom 16. Mai 2007.
+quater
 § 24
-eingefügt am 31. August 2004.
+Fassung vom 16. Mai 2007.
 quinquies
 § 24
 eingefügt am 31. August 2004.
@@ -571,15 +640,16 @@ die Beförderung und den Übertritt in die einzelnen Schularten.
 4
 Für den Weiterzug von Verfügungen, die Leistungen von Schülern zum
 Gegenstand haben, wie Entscheide über Aufnahmen und Beförderungen,
-Zuweisungen zu Kleinklassen und Sonderschulen bei Beginn der Schulpflicht, sowie von Verfügungen, die Disziplinarmassnahmen oder -strafen
-gegen Schüler betreffen, ist der Rechtsmittelweg auf eine Beschwerdein4
-stanz beschränkt. )
+Zuweisungen zu regionalen Kleinklassen und Sonderschulen, sowie von
+Verfügungen, die Disziplinarmassnahmen oder -strafen gegen Schüler
+betreffen, ist der Rechtsmittelweg auf eine Beschwerdeinstanz be4
+schränkt. )
 5
 
 § 26. ... )
-§ 27. Mitgliedschaft in Vereinen
-Schüler dürfen Vereinen Erwachsener nicht als Mitglieder angehören. Der
-Regierungsrat erlässt Bestimmungen über die Mitgliedschaft von Schulpflichtigen in Jugendvereinigungen.
+6
+
+§ 27. ... )
 
 ________________
 1
@@ -592,6 +662,8 @@ ________________
 )
 5
 )
+6
+)
 2
 
 sexies
@@ -600,22 +672,25 @@ sexies
 eingefügt am 31. August 2004.
 § 25 Absatz 1 Fassung vom 24. April 2005.
 neue Departementsbezeichnung ab 1. August 2000.
-§ 25 Absatz 4 Fassung vom 7. Februar 1999.
+§ 25 Absatz 4 Fassung vom 16. Mai 2007.
 § 26 aufgehoben am 29. November 1998.
+§ 27 aufgehoben am 26. November 2006.
 
 9
 
 413.111
 III. Teil
 
-Schulen
+A. Regelschule1)
 1. Primarschule
 § 28. Zweck
 Die Primarschule vermittelt die Grundausbildung und muss von allen normalbegabten Schülern besucht werden.
-§ 29. Dauer
-Die Primarschule umfasst die ersten 6 Schuljahre. Vorbehalten bleiben die
-Bestimmungen des Kantonsschulgesetzes. Der Kantonsrat kann zur Koordination mit andern Kantonen die Dauer der Primarschule regional oder
-allgemein abändern.
+2
+
+§ 29. ) Dauer
+Die Primarschule umfasst die ersten sechs Jahresstufen. Der Kantonsrat
+kann zur Koordination mit andern Kantonen die Dauer der Primarschule
+regional oder allgemein abändern.
 
 2. Oberschule, Sekundarschule und Bezirksschule
 § 30. Gliederung
@@ -630,23 +705,27 @@ günstige Bedingungen für den Eintritt ins Berufsleben und für eine sinnvolle 
 Das neunte Schuljahr nimmt besondere Rücksicht auf die individuellen
 Begabungen und fördert die Berufswahlreife. Der Unterricht in Pflichtfächern, Wahlfächern und Begabungsgruppen wird im Bildungsplan geregelt.
 2
-Vom Bildungsplan abweichende Formen des neunten Schuljahres bedür1
+Vom Bildungsplan abweichende Formen des neunten Schuljahres bedür3
 fen der Genehmigung der kantonalen Aufsichtsbehörde. )
 § 33. Gemeinsam geführte Ober- und Sekundarschule
-Die Schulgemeinden können mit Bewilligung des Departementes für Bil2
+Die Schulgemeinden können mit Bewilligung des Departementes für Bil4
 dung und Kultur ) Ober- und Sekundarschule gemeinsam führen. In diesem Fall sollen die Schüler in bestimmten Fächern in Begabungsgruppen
 unterrichtet werden.
-
 ________________
 1
 
 )
 )
-
+)
+4
+)
 2
+3
 
 10
 
+Titel Fassung vom 16. Mai 2007.
+§ 29 Fassung vom 26. November 2006.
 § 32 Absatz 2 Fassung vom 24. April 2005.
 neue Departementsbezeichnung ab 1. August 2000.
 
@@ -683,18 +762,173 @@ Schüler, die dem Unterricht der Primar- und Oberschule nicht zu folgen
 4
 vermögen, sind in Kleinklassen ) auszubilden.
 
-4. Sonderschule
-§ 37. Grundsatz
+B. Sonderpädagogik5)
+6
+
+1. Sonderschulen und Schulheime )
+7
+
+§ 37. ) Ziel
 1
-Kinder, die wegen körperlicher, geistiger oder charakterlicher Behinde5
-rung nicht imstande sind, dem Unterricht in der Kleinklasse ) zu folgen,
-sind in Sonderschulen auszubilden.
+Die Sonderschulen und Schulheime fördern Kinder und Jugendliche mit
+einer Behinderung, welche dem Unterricht im Rahmen des Regelkindergartens oder der Regelschule nicht zu folgen vermögen.
 2
-Der Staat sorgt zusammen mit den Gemeinden, mit öffentlichen und
-privaten Institutionen oder mit andern Kantonen für die Schulungsmöglichkeit solcher Kinder. Er unterstützt auch die Sonderschulung im vor- und
-nachschulpflichtigen Alter.
+Sie unterstützen deren Persönlichkeitsentwicklung und selbstständige
+Lebensführung, ermöglichen die gesellschaftliche Integration und vermitteln eine der Behinderung angepasste Schulbildung.
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+6
+)
+7
+)
+2
 3
-Auf die Sonderschulen finden die Bestimmungen dieses Gesetzes sinngemäss Anwendung.
+
+§ 34 Absatz 4 angefügt am 29. Juni 2005 Mittelschulgesetz.
+§ 35 Absatz 2 Fassung vom 24. April 2005.
+Fassung vom 19. September 1983; GS 89, 317.
+Fassung vom 19. September 1983; GS 89, 317.
+Titel eingefügt am 16. Mai 2007.
+Titel Fassung vom 16. Mai 2007.
+§ 37 Fassung vom 16. Mai 2007.
+
+11
+
+413.111
+bis 1
+
+§ 37 . ) Angebot
+1
+Das Sonderschulangebot für Kinder mit einer Behinderung umfasst insbesondere:
+a) Unterricht in Sonderschulen;
+b) integrative Schulungsformen;
+c) heilpädagogische und therapeutische Stützmassnahmen;
+d) behinderungsbedingte ausserschulische Betreuung;
+e) behinderungsbedingte Schulheimaufenthalte (Internate);
+f) behinderungsbedingte Schülertransporte.
+2
+Das Angebot beginnt vom Kindergartenalter an und dauert bis zum
+Abschluss der Volksschule.
+3
+Das Angebot kann in begründeten Fällen längstens bis zum 20. Altersjahr
+ausgedehnt werden.
+ter 2
+
+§ 37 . ) Anspruch
+1
+Die von der kantonalen Aufsichtsbehörde bestimmte Fachstelle klärt den
+Anspruch auf die Sonderschulung ab.
+2
+Die kantonale Aufsichtsbehörde verfügt namens des Departements die
+Sonderschulung auf Antrag der kantonalen Fachstelle.
+3
+Sie hört zuvor die kommunale Aufsichtsbehörde, die Schulleitung und die
+Inhaber der elterlichen Sorge an.
+4
+Die Verfügung erfolgt in der Regel zeitlich befristet und mit dem Auftrag, die verfügte Massnahme vor Ablauf dieser Frist zu überprüfen.
+quater 3
+
+§ 37
+. ) Integration
+1
+Schüler, deren schulische Ausbildung wegen Behinderungen erschwert
+ist, haben Anrecht darauf, dass eine integrative Schulungsmöglichkeit in
+einer Regelkindergarten- oder in einer Regelschulklasse geprüft wird.
+2
+Die schulische Integration wird mit besonderen Massnahmen ermöglicht,
+namentlich mit:
+a) fachlicher Beratung;
+b) Unterstützung der Lehrperson;
+c) Begleitung der Regelklasse;
+d) sonderpädagogischem oder therapeutischem Einzel- und Kleingruppenunterricht;
+e) individueller Förderplanung.
+quinquies 4
+
+. ) Kosten
+§ 37
+1
+Der Kanton übernimmt die Kosten der Sonderschulen und Schulheime,
+die Gemeinden beteiligen sich mit einem Schulgeld daran. Die Gemeinden
+organisieren unter sich einen Lastenausgleich im Verhältnis der Einwohnerzahl, um die Schulgelder ganz oder teilweise zu verteilen.
+2
+Die Inhaber der elterlichen Sorge leisten einen Beitrag an die Verpflegungskosten und an die ausserschulische Betreuung.
+________________
+1
+
+)
+)
+3
+)
+4
+)
+2
+
+12
+
+bis
+
+§ 37 eingefügt am 16. Mai 2007.
+ter
+§ 37 eingefügt am 16. Mai 2007.
+quater
+§ 37
+eingefügt am 16. Mai 2007.
+quinquies
+§ 37
+eingefügt am 16. Mai 2007.
+
+413.111
+3
+
+Der Regierungsrat legt die Höhe des Schulgeldes und der Verpflegungskostenbeiträge fest.
+1
+
+2. Pädagogisch-therapeutische Angebote )
+sexies 2
+
+§ 37 . ) Ziel
+Die pädagogisch-therapeutischen Angebote fördern und unterstützen entwicklungsbeeinträchtigte und entwicklungsauffällige Kinder durch individualisierte Fördermassnahmen und Therapien.
+septies 3
+
+§ 37
+. ) Angebot
+1
+Das pädagogisch-therapeutische Angebot umfasst insbesondere:
+a) heilpädagogische Früherziehung;
+b) Logopädie bei Sprachentwicklungsverzögerungen und Sprachgebrechen;
+c) Psychomotorik bei Bewegungsstörungen.
+2
+Die pädagogisch-therapeutischen Massnahmen werden frühzeitig eingesetzt und werden von Geburt an angeboten.
+octies 4
+
+§ 37 . ) Anspruch
+1
+Die von der kantonalen Aufsichtsbehörde bestimmte Fachstelle klärt den
+Anspruch auf pädagogisch-therapeutische Massnahmen ab.
+2
+Die kantonale Aufsichtsbehörde verfügt namens des Departements die
+pädagogisch-therapeutischen Massnahmen auf Antrag der kantonalen
+Fachstelle und nach Anhörung der Inhaber der elterlichen Sorge.
+novies 5
+
+§ 37
+. ) Kosten
+Der Kanton trägt die Kosten der pädagogisch-therapeutischen Angebote.
+6
+
+5. ... )
+7
+§ 38. ... )
+8
+§ 39. ... )
 
 ________________
 1
@@ -706,26 +940,35 @@ ________________
 )
 5
 )
+6
+)
+7
+)
+8
+)
 2
 3
 
-§ 34 Absatz 4 angefügt am 29. Juni 2005 Mittelschulgesetz.
-§ 35 Absatz 2 Fassung vom 24. April 2005.
-Fassung vom 19. September 1983; GS 89, 317.
-Fassung vom 19. September 1983; GS 89, 317.
-Fassung vom 19. September 1983; GS 89, 317.
+Titel eingefügt am 16. Mai 2007.
+sexies
+§ 37
+eingefügt am 16. Mai 2007.
+septies
+§ 37
+eingefügt am 16. Mai 2007.
+octies
+§ 37
+eingefügt am 16. Mai 2007.
+novies
+§ 37
+eingefügt am 16. Mai 2007.
+5. Titel aufgehoben am 24. April 2005.
+§ 38 aufgehoben am 24. April 2005.»
+§ 39 aufgehoben am 7. Dezember 1986.
 
-11
+13
 
 413.111
-1
-
-5. ... )
-2
-§ 38. ... )
-3
-§ 39. ... )
-
 IV. Teil
 
 Schulgemeinden und Schulkreise
@@ -737,7 +980,7 @@ Kleine Gemeinden können sich mit Genehmigung des Regierungsrates zu
 einer Schulgemeinde zusammenschliessen oder durch Beschluss des Regierungsrates zu einer solchen vereinigt werden. Sie bilden eine Körperschaft
 des öffentlichen Rechts.
 3
-4
+1
 Der Beschluss des Regierungsrates kann innert 30 ) Tagen an den Kantonsrat weitergezogen werden.
 § 41.
 
@@ -752,41 +995,35 @@ entspricht.
 2
 Die beteiligten Gemeinden haben an die Bau-, Unterhalts- und Betriebskosten der Schulen Beiträge zu leisten.
 3
-5
+2
 Der Beschluss des Regierungsrates kann innert 30 ) Tagen an den Kantonsrat weitergezogen werden.
 § 42. b) vertragliche Übereinkunft
 1
 Wird ein Schulkreis auf Grund einer vertraglichen Übereinkunft gebildet,
 sind der Schulort, die Pflichten der Schulgemeinde und der übrigen Gemeinden sowie die weitere Organisation der Schule in einer Vereinbarung
-festzulegen. Diese bedarf der Genehmigung der kantonalen Aufsichtsbe6
+festzulegen. Diese bedarf der Genehmigung der kantonalen Aufsichtsbe3
 hörde. )
 2
 Wird eine Einigung über die Vereinbarung nicht erzielt, entscheidet der
 Regierungsrat.
+§ 43. c) Zweckverband
+Für die Bildung eines Schulkreises in der Form eines Zweckverbandes gelten ergänzend die Bestimmungen des Gemeindegesetzes.
+
 ________________
 1
 
 )
-)
-)
-4
-)
+
 2
+
+)
+
 3
 
-5
-
 )
 
-6
+14
 
-)
-
-12
-
-5. Titel aufgehoben am 24. April 2005.
-§ 38 aufgehoben am 24. April 2005.
-§ 39 aufgehoben am 7. Dezember 1986.
 Wo gegen Beschlüsse des RR Beschwerde an den KR geführt werden kann,
 beträgt die Frist, im Gegensatz zu § 32 VRG, 30 Tage.
 Wo gegen Beschlüsse des RR Beschwerde an den KR geführt werden kann,
@@ -794,8 +1031,6 @@ beträgt die Frist, im Gegensatz zu § 32 VRG, 30 Tage.
 § 42 Absatz 1 Fassung vom 24. April 2005.
 
 413.111
-§ 43. c) Zweckverband
-Für die Bildung eines Schulkreises in der Form eines Zweckverbandes gelten ergänzend die Bestimmungen des Gemeindegesetzes.
 § 44. Führung von Schulen durch andere Gemeinden
 Eine Schulgemeinde kann durch vertragliche Übereinkunft die Führung
 einzelner Schularten, Schulstufen oder Unterrichtszweige für andere Gemeinden übernehmen, ohne dass ein Schulkreis gebildet wird.
@@ -812,14 +1047,19 @@ Aufsichtsbehörde namens des Departements für Bildung und Kultur den
 Schulort. )
 3
 Vorbehalten bleiben die Bestimmungen nach § 44.
-§ 46. b) Sonderregelung für einzelne Schüler
 2
-In besonderen Fällen kann das Departement für Bildung und Kultur ) für
-einzelne Schüler den Schulbesuch in einer andern Gemeinde gestatten.
-§ 47. Schulgeld der Gemeinden
-Für den Schulbesuch in einer andern Gemeinde (§ 46 ) kann diese von der
-entlasteten Schulgemeinde ein Schulgeld als Vergütung der Lehrmittelund Schulmaterialkosten erheben. Der Regierungsrat bestimmt seine Höhe.
+
+§ 46. ) b) Sonderregelung für einzelne Schüler
+Die kantonale Aufsichtsbehörde kann namens des Departements aus
+schulorganisatorischen Gründen oder in besonderen Fällen für einzelne
+Schüler den Besuch der Schule in einer anderen Gemeinde oder eines anderen öffentlichen Schulträgers gestatten.
 3
+
+§ 47. ) Schulgeld der Gemeinden
+Für den Besuch einer Schule einer anderen Gemeinde oder eines anderen
+öffentlichen Schulträgers kann diese von der entlasteten Schulgemeinde
+ein Schulgeld erheben. Der Regierungsrat bestimmt seine Höhe.
+4
 
 § 48. ) Transport-, Unterkunfts- und Verpflegungskosten für Schule und
 Kindergarten
@@ -835,15 +1075,17 @@ ________________
 )
 )
 )
-
+4
+)
 2
 3
 
 § 45 Absatz 2 Fassung vom 24. April 2005.
-neue Departementsbezeichnung ab 1. August 2000.
+§ 46 Fassung vom 26. November 2006.
+§ 47 Fassung vom 26. November 2006.
 § 48 Fassung vom 7. Juni 1998.
 
-13
+15
 
 413.111
 V. Teil
@@ -858,8 +1100,8 @@ Lehrer
 1
 Die vom Departement erteilte Unterrichtsberechtigung (Berufsausübungsbewilligung) ist Voraussetzung für die Ausübung des Lehrberufs.
 Diese wird erteilt, wenn kumulativ folgende Voraussetzungen erfüllt sind:
-a) die für die Ausübung des Lehrberufs notwendige persönliche Eignung;
-b) die für die entsprechende Lehrtätigkeit erforderliche fachliche Qualifikation (Lehrberechtigung);
+c) die für die Ausübung des Lehrberufs notwendige persönliche Eignung;
+d) die für die entsprechende Lehrtätigkeit erforderliche fachliche Qualifikation (Lehrberechtigung);
 2
 Vorbehalten bleibt § 50 Absatz 3.
 3
@@ -873,8 +1115,8 @@ Als Lehrperson für die entsprechende Schulart und Schulstufe kann angestellt we
 3
 Lehrpersonen, deren Lehrdiplome nicht anerkannt sind, können bis zum
 Erwerb des Lehrdiploms wie folgt angestellt werden:
-c) befristet bis längstens vier Jahre;
-d) als Stellvertreter oder als Stellvertreterin.
+a) befristet bis längstens vier Jahre;
+b) als Stellvertreter oder als Stellvertreterin.
 bis 4
 
 § 50 . ) Unterrichtsberechtigung
@@ -905,7 +1147,7 @@ ________________
 2
 3
 
-14
+16
 
 Titel Fassung vom 27. Juni 2006.
 § 49 Fassung vom 27. Juni 2006.
@@ -941,6 +1183,29 @@ vornehmen konnte, besetzt die kantonale Aufsichtsbehörde durch Verfü6
 gung. )
 1
 
+7
+
+§ 54. ) Probezeit und Kündigung während der Probezeit
+Probezeit und Kündigung während der Probezeit richten sich nach der
+Gesetzgebung über das Staatspersonal.
+8
+
+§ 55. ) Besetzung freier Lehrerstellen
+Der Schulleiter hat freie Lehrerstellen der kantonalen Aufsichtsbehörde
+anzuzeigen. Diese trifft die für die Stellenbesetzung nötigen Anordnun9
+gen. )
+2
+Freie Lehrerstellen können zur Neubesetzung nur auf Beginn eines neuen
+Schuljahres ausgeschrieben werden.
+1
+
+10
+
+§ 56. ) Zeitpunkt der Anstellungen
+Die nach § 53 zuständige Anstellungsbehörde hat die Anstellungen der
+Lehrkräfte spätestens zwei Monate vor Beginn des neuen Schuljahres, das
+heisst bis 31. Mai, vorzunehmen.
+
 ________________
 1
 
@@ -953,6 +1218,14 @@ ________________
 )
 6
 )
+7
+)
+8
+)
+9
+)
+10
+)
 2
 3
 
@@ -962,40 +1235,21 @@ Titel Fassung vom 8. November 2000.
 § 53 Fassung vom 8. November 2000.
 § 53 Absatz 1 Fassung vom 24. April 2005.
 § 53 Absatz 2 Fassung vom 24. April 2005.
+§ 54 Fassung vom 8. November 2000.
+§ 55 Fassung vom 8. November 2000.
+§ 55 Absatz 1 Fassung vom 24. April 2005.
+§ 56 Fassung vom 8. November 2000.
 
-15
+17
 
 413.111
-1
-
-§ 54. ) Probezeit und Kündigung während der Probezeit
-Probezeit und Kündigung während der Probezeit richten sich nach der
-Gesetzgebung über das Staatspersonal.
-2
-
-§ 55. ) Besetzung freier Lehrerstellen
-Der Schulleiter hat freie Lehrerstellen der kantonalen Aufsichtsbehörde
-anzuzeigen. Diese trifft die für die Stellenbesetzung nötigen Anordnun3
-gen. )
-2
-Freie Lehrerstellen können zur Neubesetzung nur auf Beginn eines neuen
-Schuljahres ausgeschrieben werden.
-1
-
-4
-
-§ 56. ) Zeitpunkt der Anstellungen
-Die nach § 53 zuständige Anstellungsbehörde hat die Anstellungen der
-Lehrkräfte spätestens zwei Monate vor Beginn des neuen Schuljahres, das
-heisst bis 31. Mai, vorzunehmen.
-
 3. Beendigung
 des Anstellungsverhältnisses von
-5
+1
 Lehrkräften )
-6
+2
 
-7
+3
 
 § 57. ) Kündigungsfristen und Termine )
 1
@@ -1009,58 +1263,21 @@ gestatten.
 Die Kündigungsfrist des Anstellungsverhältnisses nach Ablauf der Probezeit beträgt beidseitig:
 a) zwei Monate vor Ende eines Schuljahres, wenn die Kündigung aufgrund
 eines Stellenwechsels innerhalb des Kantons erfolgt;
-8
+4
 b) ... )
 c) vier Monate vor Ende des Schuljahres, wenn das Anstellungsverhältnis
 für mehr als ein Jahr eingegangen ist.
-9
+5
 
 § 58. ... )
-10
+6
 
 § 59. ) Verweis auf die Staatspersonalgesetzgebung
 Soweit dieses Gesetz nichts anderes bestimmt, finden auf die Begründung
 und die Beendigung des Anstellungsverhältnisses der Lehrkräfte an der
-________________
-1
-
-)
-)
-)
-4
-)
-5
-)
-6
-)
-7
-)
-8
-)
-9
-)
-10
-)
-2
-3
-
-16
-
-§ 54 Fassung vom 8. November 2000.
-§ 55 Fassung vom 8. November 2000.
-§ 55 Absatz 1 Fassung vom 24. April 2005.
-§ 56 Fassung vom 8. November 2000.
-Titel Fassung vom 8. November 2000.
-§ 57 Fassung vom 8. November 2000.
-§ 57 Marginalie Fassung vom 23. Juni 2004 GAV.
-§ 57 Absatz 3 litera b aufgehoben am 23. Juni 2004 GAV.
-§ 58 aufgehoben am 8. November 2000.
-§ 59 Fassung vom 8. November 2000.
-
-413.111
 Volksschule die Vorschriften der Gesetzgebung über das Staatspersonal
 sinngemäss Anwendung.
-bis 1
+bis 7
 
 § 59 . ) Altersgrenze
 Der Regierungsrat kann eine Altersgrenze festsetzen, bei deren Erreichen
@@ -1078,7 +1295,37 @@ Er vermittelt den Schülern nach bestem Wissen und Gewissen die der
 Stufe gemässen Kenntnisse und Fertigkeiten, wobei er den unterschiedlichen Begabungen Rechnung trägt.
 3
 Er pflegt die Verbindung zwischen Schule und Elternhaus.
+________________
+1
+
+)
+)
+)
 4
+)
+5
+)
+6
+)
+7
+)
+2
+3
+
+18
+
+Titel Fassung vom 8. November 2000.
+§ 57 Fassung vom 8. November 2000.
+§ 57 Marginalie Fassung vom 23. Juni 2004 GAV.
+§ 57 Absatz 3 litera b aufgehoben am 23. Juni 2004 GAV.
+§ 58 aufgehoben am 8. November 2000.
+§ 59 Fassung vom 8. November 2000.
+bis
+§ 59 Fassung vom 21. Februar 2001.
+
+413.111
+4
+
 Der Pflichtenkreis der Lehrer wird im einzelnen durch die Schulgesetzgebung, die darauf beruhenden Regelungen und die im Bildungsplan festgesetzten Unterrichtsziele bestimmt.
 § 61. b) weitere Pflichten
 1
@@ -1088,15 +1335,16 @@ zu halten und ohne wichtige Gründe keine Stunden ausfallen zu lassen.
 Sie haben das ihnen anvertraute Schulmaterial und die Schulbibliothek zu
 verwalten.
 3
-Die Lehrer können zur Erteilung des Unterrichtes an der allgemeinen
-Fortbildungsschule verpflichtet werden.
-§ 62. Gehaltsanspruch, Pflichtstunden und Nebenbeschäftigungen
 1
+... )
+§ 62. Gehaltsanspruch, Pflichtstunden und Nebenbeschäftigungen
 Die Regelung des Gehaltsanspruchs, der Pflichtstundenzahl und der Nebenbeschäftigungen der Lehrkräfte bleibt der Gesetzgebung über die
 Lehrerbesoldung vorbehalten.
 2
 Die kantonale Aufsichtsbehörde kann im Einzelfall aus besonderen Gründen das Unterrichtspensum ohne Gehaltskürzung angemessen reduzie2
 ren. )
+1
+
 3
 
 § 63. ) Aussetzung des Unterrichts
@@ -1106,31 +1354,10 @@ eine längere Dauer vom Departement für Bildung und Kultur gewährt.
 4
 
 § 64. ... )
-________________
-1
-
-)
-)
-3
-)
-4
-)
-2
-
-bis
-
-§ 59 Fassung vom 21. Februar 2001.
-§ 62 Absatz 2 Fassung vom 24. April 2005.
-§ 63 Fassung vom 24. April 2005.
-§ 64 aufgehoben am 27. Juni 2006.
-
-17
-
-413.111
-1
+5
 
 § 65. ... )
-2
+6
 
 § 66. ) Weiterbildung
 a) Begriff und Leitung
@@ -1144,7 +1371,33 @@ c) der Erneuerung und Vertiefung der Unterrichtskompetenz;
 d) der Qualitätssicherung.
 2
 Die Weiterbildung der Lehrer der Volksschule und der Kindergärtnerinnen wird der Pädagogischen Fachhochschule übertragen.
+
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+6
+)
+2
 3
+
+§ 61 Absatz 3 aufgehoben am 26. November 2006.
+§ 62 Absatz 2 Fassung vom 24. April 2005.
+§ 63 Fassung vom 24. April 2005.
+§ 64 aufgehoben am 27. Juni 2006.
+§ 65 aufgehoben am 8. November 2000.
+§ 66 Fassung vom 24. April 2005.
+
+19
+
+413.111
+1
 
 § 67. ) b) Durchführung
 1
@@ -1164,12 +1417,13 @@ Der Regierungsrat kann Formen der Intensivweiterbildung einführen.
 § 68. Lehrervereine
 1
 Die Lehrervereine und die Stufen- und Fachkonferenzen dienen dem
-4
+2
 Departement für Bildung und Kultur ) als Organe der Vernehmlassung und
 der Lehrerfortbildung.
 2
-Der Kanton unterstützt ihre Tätigkeit durch Beiträge.
-5
+3
+... )
+4
 
 § 69. ... )
 
@@ -1181,26 +1435,23 @@ ________________
 )
 4
 )
-5
-)
 2
 3
 
-18
+20
 
-§ 65 aufgehoben am 8. November 2000.
-§ 66 Fassung vom 24. April 2005.
 § 67 Fassung vom 24. April 2005.
 neue Departementsbezeichnung ab 1. August 2000.
+§ 68 Absatz 2 aufgehoben am 26. November 2006.
 § 69 aufgehoben am 27. September 1998.
 
 413.111
 VI. Teil
 
-Behörden und Organisation )
-1
+Behörden und Organisation1)
+2
 
-A. Behörden der Gemeinden2)
+A. Behörden der Gemeinden )
 3
 
 1. Gemeinderat )
@@ -1256,7 +1507,7 @@ Titel Fassung vom 24. April 2005.
 § 71 Fassung vom 24. April 2005.
 § 72 Fassung vom 24. April 2005.
 
-19
+21
 
 413.111
 j)
@@ -1333,7 +1584,7 @@ ________________
 2
 3
 
-20
+22
 
 § 73 Fassung vom 24. April 2005.
 BGS 413.111.
@@ -1422,7 +1673,7 @@ Titel eingefügt am 24. April 2005.
 Titel eingefügt am 24. April 2005.
 § 79 Fassung vom 24. April 2005.
 
-21
+23
 
 413.111
 3
@@ -1485,7 +1736,7 @@ ________________
 )
 2
 
-22
+24
 
 bis
 
@@ -1546,7 +1797,7 @@ ________________
 10. Titel aufgehoben am 24. April 2005.
 §§ 86 - 87 aufgehoben am 24. April 2005.
 
-23
+25
 
 413.111
 VII. Teil
@@ -1596,7 +1847,7 @@ ________________
 
 )
 
-24
+26
 
 § 89 aufgehoben durch § 113 Absatz 2 litera e BerufsbildungsG vom 1. Dezember 1985; GS 90, 284.
 GS 64, 484; heute Gesetz über die Kantonsschule Solothurn.
@@ -1679,7 +1930,7 @@ GS 82, 461.
 Lehrerbesoldungsgesetzes vom 2. Dezember 1973 ersetzt.
 § 94 eingefügt am 8. November 2000.
 
-25
+27
 
 413.111
 bis
@@ -1740,7 +1991,7 @@ ________________
 2
 3
 
-26
+28
 
 § 95 eingefügt am 8. November 2000.
 bis
@@ -1770,16 +2021,87 @@ die Entschädigung für Schulleiter
 Als § 36 wird eingefügt:
 § 36. Übergangsbestimmung der Teilrevision vom 24. April 2005;
 Absenkung Beitragssatz
-a) Der Anteil des Staates an den gesamten Besoldungskosten aller Einwohnergemeinden wird bis zum Jahr 2010 stufenweise im Verhältnis
+c) Der Anteil des Staates an den gesamten Besoldungskosten aller Einwohnergemeinden wird bis zum Jahr 2010 stufenweise im Verhältnis
 der tatsächlich anfallenden Kantonsbeiträge an die Besoldungskosten
 der kommunalen Schulleitungen gemäss § 3 auf den in § 4 Absatz 1
 festgelegten Prozentwert abgesenkt.
-b) Inkrafttreten.
+d) Inkrafttreten.
 Die flächendeckende Einführung "Geleiteter Schulen" wird bis ins Jahr
 2010 umgesetzt. Die Gesetzesänderungen treten am 1. August 2006 in
 Kraft. Der Regierungsrat wird mit dem Vollzug beauftragt.
 
-27
+29
+
+413.111
+Übergangs- und Schlussbestimmungen
+der Teilrevision
+1
+vom 26. November 2006 )
+2
+
+§ 97. ) Reform der Sekundarstufe I
+1
+Die Überführung der alten in die neue Struktur erfolgt gestaffelt. Der
+Regierungsrat bestimmt Abfolge und Inhalt der einzelnen Überführungsschritte und darauf abgestimmt das Inkrafttreten der Änderungen der
+einzelnen Gesetzesbestimmungen aus dieser Teilrevision.
+2
+Mit dem jeweiligen Inkrafttreten der einzelnen Änderungen aus dieser
+Teilrevision werden die denselben widersprechenden früheren Erlasse und
+Bestimmungen aufgehoben. Der Regierungsrat kann befristete Ausnahmen definieren.
+
+Übergangs- und Schlussbestimmungen
+der Teilrevision
+3
+vom 16. Mai 2007 )
+4
+
+§ 98. ) Aufhebung bisherigen Rechts
+Das Gesetz über heilpädagogische Institutionen (HIG) vom 27. September
+5
+1970 ) wird aufgehoben.
+6
+
+§ 99. ) Vollzug
+1
+Der Regierungsrat regelt für den Vollzug der Sonderpädagogik:
+a) das Angebot im Kanton;
+b) die Organisation und den Vollzug der interkantonalen Zusammenarbeit;
+c) die Anerkennung von Einrichtungen und deren Voraussetzungen;
+d) die Voraussetzung für die Inanspruchnahme von sonderpädagogischen
+Angeboten;
+e) die Verteilung der Sonderschul- und Sonderschulinternatskosten zwischen Kanton, Einwohnergemeinden und Inhabern der elterlichen Sorge.
+2
+Das Departement regelt für den Vollzug der Sonderpädagogik:
+a) das Verfahren zur Abklärung des Anspruchs auf Sonderschulung und
+pädagogisch-therapeutische Angebote;
+b) die ausserschulische Betreuung, die behinderungsbedingten Transporte
+und die Verpflegung;
+c) die Steuerung und Finanzierung der anerkannten Einrichtungen;
+d) die Organisation der Aufsicht.
+
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+6
+)
+2
+3
+
+30
+
+Titel eingefügt am 26. November 2006.
+§ 97 eingefügt am 26. November 2006.
+Titel eingefügt am 16. Mai 2007.
+§ 98 eingefügt am 16. Mai 2007.
+GS 85, 197 (BGS 837.11).
+§ 99 eingefügt am 16. Mai 2007.
 
 413.111
 1
@@ -1792,12 +2114,10 @@ ________________
 
 )
 
-28
-
-Inkrafttreten der Änderungen:
+Inkrafttreten der Änderungen vom:
 - durch DelG am 1. Januar 1982;
-- vom 7. Dezember 1986 am 16 April 1988;
-- vom 7. Juni 1998:
+- 7. Dezember 1986 am 16 April 1988;
+- 7. Juni 1998:
 1. § 18 des Volksschulgesetzes auf den 1. August 1998.
 bis
 2. §§ 18 und 48 des Volksschulgesetzes sowie §§ 3 Satz 1 und 4 Absätze 1
@@ -1805,19 +2125,22 @@ und 3 des Lehrerbesoldungsgesetzes, soweit sie nicht die Subventionierung der Ko
 3. Soweit die in Ziffer 2. genannten Bestimmungen die Subventionierung der
 Aufwendungen für allfällige Studienurlaube der Kindergärtnerinnen betreffen, legt der Regierungsrat deren Inkraftsetzung zu einem späteren
 Zeitpunkt fest.
-- vom 27. September 1998 am 1. Januar 1999;
-- vom 29. November 1998:
+- 27. September 1998 am 1. Januar 1999;
+- 29. November 1998:
 1. §§ 52 Absatz 2, 53 Absatz 2 und 55 am 1. Januar 1999;
 2. die Aufhebung von § 26 am 1. August 1999;
 3. §§ 50 und 51 am 1. August 2000.
-- vom 7. Februar 1999 am 1. August 1999;
-- vom 8. November 2000 am 1. August 2001;
-- vom 4. Juli 2000 am 1. August 2001;
-- vom 21. Februar 2001 am 1. Januar 2005;
-- vom 4. September 2001 am 1. August 2002;
+- 7. Februar 1999 am 1. August 1999;
+- 8. November 2000 am 1. August 2001;
+- 4. Juli 2000 am 1. August 2001;
+- 21. Februar 2001 am 1. Januar 2005;
+- 4. September 2001 am 1. August 2002;
 - 23. Juni 2004 am 1. Januar 2005;
 - 31. August 2004 am 1. Januar 2005;
 - 24. April 2005 am 1. August 2006;
 - 29. Juni 2005 am 1. Januar 2007;
 - 22. März 2006 am 1. August 2007;
-- 27. Juni 2006 am 1. August 2007.
+- 26. November 2006 am 1. Januar 2008;
+- 16. Mai 2007 am 1. Januar 2008.
+
+31
