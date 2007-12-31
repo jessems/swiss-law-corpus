@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.100"
 title: "Organisationsgesetz"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/3063/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/3065/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/966"
 format: "pdf"
 ---
@@ -125,14 +125,12 @@ Bei einer Eingliederung der Personalvorsorgekasse für Lehrpersonen in
 die APK oder in die dafür vorgesehene selbstständige öffentliche Anstalt
 ist die Bestimmung von Absatz 1 sinngemäss auf die Aargauische
 Lehrerwitwen- und -waisenkasse (ALWWK) anwendbar.
-§ 6
-1
-Sitz der
-Sitz der kantonalen Verwaltung ist Aarau.
-Verwaltung
-2
-Der Regierungsrat kann einzelne betrieblich geeignete Verwaltungseinheiten und unselbstständige Staatsanstalten örtlich ausgliedern.
-
+§ 5d 4)
+Der Grosse Rat kann für die Unfallversicherung des kantonalen Personals, Organisation
+kantonalen
+der vom Kanton ganz oder teilweise besoldeten Lehrerschaft und des der
+UnfallPersonals gemeinnütziger Institutionen sowie der Schülerinnen und versicherung
+Schüler bzw. Studentinnen und Studenten an aargauischen Lehranstalten
 1) Aufgehoben
 
 durch § 40 Abs. 1 des Gesetzes über die wirkungsorientierte
@@ -142,6 +140,9 @@ seit 1. August 2005 (AGS 2005 S. 226).
 vom 16. September 1997, in Kraft seit 1. Januar 1998 (AGS 1997 S. 346).
 3) Eingefügt durch Gesetz vom 26. Februar 2002, in Kraft seit 1. Januar 2003
 (AGS 2002 S. 351).
+4) Eingefügt durch Ziff. II. 4. des Gesetzes über die Gebäudeversicherung
+(Gebäudeversicherungsgesetz, GebVG) vom 19. September 2006, in Kraft seit
+1. Januar 2008 (AGS 2007 S. 174).
 
 3
 
@@ -149,13 +150,15 @@ vom 16. September 1997, in Kraft seit 1. Januar 1998 (AGS 1997 S. 346).
 
 Organisationsgesetz
 
+durch Dekret eine eigene Organisation als selbständige öffentliche Anstalt
+mit eigener Rechtspersönlichkeit schaffen.
+
+Sitz der
+Verwaltung
+
 Verhältnis zum
 Grossen Rat und
 zu den Gerichten
-
-§ 7 1)
-Der Regierungsrat spricht die administrative Zusammenarbeit mit dem
-Büro des Grossen Rates und dem Leitungsorgan der Gerichte ab.
 
 Selbstständige
 Staatsanstalten
@@ -169,6 +172,14 @@ und
 interkantonale
 Verträge
 
+§ 6
+1
+Sitz der kantonalen Verwaltung ist Aarau.
+2
+Der Regierungsrat kann einzelne betrieblich geeignete Verwaltungseinheiten und unselbstständige Staatsanstalten örtlich ausgliedern.
+§ 7 1)
+Der Regierungsrat spricht die administrative Zusammenarbeit mit dem
+Büro des Grossen Rates und dem Leitungsorgan der Gerichte ab.
 § 8
 Der Regierungsrat übt die Staatsaufsicht über die selbstständigen Staatsanstalten aus. Er sorgt für die notwendige Zusammenarbeit zwischen
 Verwaltung und selbstständigen Staatsanstalten.
