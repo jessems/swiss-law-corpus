@@ -1,129 +1,164 @@
 ---
 jurisdiction: "FR"
 number: "821.31.16"
-title: "Beschluss über die Gebühren der Fleischuntersuchung"
+title: "Verordnung über Gebühren und Auslagen für die Schlachttier- und Fleischuntersuchungen"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/27151/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/27156/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5877"
 format: "pdf"
 ---
 
 821.31.16
-Beschluss
-vom 23. März 1999
+Verordnung
+vom 1. Juli 2008
 
-über die Gebühren der Fleischuntersuchung
+über Gebühren und Auslagen für die Schlachttier- und
+Fleischuntersuchungen
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 9. Oktober 1992 über Lebensmittel und
 Gebrauchsgegenstände (LMG);
-gestützt auf die Fleischhygieneverordnung vom 1. März 1995 (FHyV),
-insbesondere Artikel 58;
-in Erwägung
-Der Artikel 31 der Fleischhygieneverordnung vom 1. März 1995 (FHyV)
-wurde in dem Sinne geändert, dass alle mehr als sechs Monate alten Rinder
-und alle mehr als zwölf Monate alten Schafe und Ziegen vor dem
-Schlachten untersucht werden müssen.
-Aufgrund des Mehraufwands und der Kosten, die durch diese
-Untersuchungen entstehen, müssen die Gebühren angepasst werden.
-Auf Antrag der Direktion des Innern und der Landwirtschaft,
+gestützt auf die Bundesverordnung vom 23. November 2005 über das
+Schlachten und die Fleischkontrolle (VSFK);
+gestützt auf das Gesetz vom 13. Juni 2007 über die Lebensmittelsicherheit;
+in Erwägung:
+Die Artikel 63 und 64 der Bundesverordnung vom 23. November 2005 über
+das Schlachten und die Fleischkontrolle (VSFK) geben den Kantonen die
+Möglichkeit, in einem vorgegebenen gesetzlichen Rahmen Gebühren und
+Auslagen für die in der VSFK vorgeschriebenen Vollzugstätigkeiten auf
+kantonaler Ebene in Rechnung zu stellen.
+Diese Verordnung legt die Finanzierungsmodalitäten für diese Leistungen
+fest.
+Auf Antrag der Direktion der Institutionen und der Land- und
+Forstwirtschaft,
 
 beschliesst:
 Art. 1
-Die Untersuchungsgebühr, einschliesslich der Registereintragung, wird
-wie folgt festgesetzt:
-Fr.
-
-1. Grundgebühr für die Schlachttier- und Fleischuntersuchung
-a) Grundgebühr
-b) Notfallbesichtigung oder Besuch auf Ersuchen des
-nicht
-tierärztlichen
-Fleischkontrolleurs
-(gilt
-ebenfalls für nicht gemeldete Schlachtungen und
-Schlachtungen vor 6 Uhr morgens)
-
-16.–
-
-27.–
+Gebührenpflichtige Dienstleistungen
+Für folgende Dienstleistungen werden Gebühren erhoben:
+a) die Schlachttier- und Fleischuntersuchung (Art. 45 Abs. 2 Bst. a LMG
+und Art. 63 VSFK);
+b) die Kontrollen von Zerlegebetrieben (Art. 45 Abs. 2 Bst. abis LMG und
+Art. 63 VSFK);
+c) Kontrollen, die zu Beanstandungen geführt haben (Art. 45 Abs. 2 Bst. c
+LMG);
 
 1
 
-Fleischuntersuchung, Gebühren – B
+Schlachttier- und Fleischuntersuchungen, Gebühren – V
 
 821.31.16
 
-2. Reisekostenentschädigung
-(ausserhalb des Wohnorts des Kontrolleurs)
-
-1.60/km
-einschliesslich Zeitaufwand
-Wenn
-der
-Kontrolleur
-sich
-für
-eine
-Schlachttieruntersuchung
-im
-Rahmen
-der
-Tierseuchenbekämpfung in einen Schlachtbetrieb
-begeben muss, wird die Reisekostenentschädigung von
-1.60 Franken pro km vom Staat übernommen.
-3. a) Schlachttier- und Fleischuntersuchung pro Tier:
-– Rind über 6 Monate
-12.–
-– Schaf über 12 Monate
-8.–
-– Ziege über 12 Monate
-8.–
-b) Schlachttieruntersuchung (Stichproben) und
-Fleischuntersuchung, pro Tier:
-– Kalb bis 6 Monate
-6.–
-– Schaf bis 12 Monate
-6.–
-– Ziege bis 12 Monate
-6.–
-– Schwein
-6.–
-– Pferd
-10.–
-– Wildschwein (ohne Untersuchung auf
-Trichinen)
-12.–
-– Zucht-Schalenwild
-8.–
-c) Diese Gebühren sind Höchstpreise. Bei den grossen
-Schlachtbetrieben werden die Gebühren nach der
-Zahl und der Häufigkeit der Schlachtungen oder
-gemäss
-den
-tatsächlichen
-Kosten
-der
-Fleischuntersuchung berechnet.
+d) besondere Dienstleistungen und Kontrollen (Art. 45 Abs. 2 Bst. d LMG
+und Art. 64 Abs. 1 VSFK);
+e) Bewilligungen (Art. 45 Abs. 2 Bst. e LMG und Art. 64 Abs. 1 VSFK);
+f) die Trichinellenuntersuchung (Art. 63 Abs. 5 VSFK).
 Art. 2
-Die Gebühr für eine besondere Bescheinigung beträgt 7 Franken.
+
+Gebühr nach Zeitaufwand
+
+1 Für die folgenden Dienstleistungen werden Gebühren nach Zeitaufwand
+
+in Rechnung gestellt:
+– Kontrollen, die zu Beanstandungen geführt haben;
+– besondere Dienstleistungen und Kontrollen;
+– Bewilligungen.
+2 Der Stundenansatz beträgt 150 Franken. Er wird regelmässig angepasst.
+3 Die Auslagen werden zusätzlich verrechnet.
 Art. 3
-Der Beschluss vom 19. Dezember 1989 zur Änderung des Artikels 30
-(Gebührentarife) des Beschlusses vom 11. März 1960 betreffend
-Ausführung der eidgenössischen Fleischschauverordnung vom 11. Oktober
-1957 wird aufgehoben.
+
+Gebühren für Schlachttier- und Fleischuntersuchungen
+a) Grundsatz
+Für Dienstleistungen im Zusammenhang mit Schlachttier- und
+Fleischuntersuchungen und mit der Kontrolle von Zerlegebetrieben wird
+eine Gebühr nach Arbeitsaufwand und nach den in Artikel 63 VSFK
+festgelegten Modalitäten und Tarifen erhoben.
+Art. 4
+
+b) Veranschlagung
+
+1 Die Betriebe melden dem Veterinäramt (das Amt) spätestens Ende Juni
+
+die Anzahl der voraussichtlichen Schlachtungen im folgenden Jahr, damit
+die entsprechenden Beträge in den jährlichen Staatsvoranschlag
+aufgenommen werden können.
+2 Aufgrund dieser Angaben bestimmt das Amt den jährlichen Betrag für
+Aufwand und Ertrag gemäss Artikel 3.
+3 Bestehen zwischen den Betrieben und dem Amt unterschiedliche
+Ansichten, so organisiert die Direktion der Institutionen und der Land- und
+Forstwirtschaft (ILFD) einen Meinungsaustausch und entscheidet, welche
+Beträge in den Voranschlagsentwurf zuhanden des Staatsrats aufgenommen
+werden.
+Art. 5
+
+c) Verbuchung
+
+1 Die Schlachtbetriebe überweisen dem Staat am Ende von jedem Monat
+
+unter der entsprechenden Rubrik des Amtes eine Teilzahlung, die einem
+Zwölftel des im Voranschlag des laufenden Jahres eingeschriebenen
+Betrags entspricht.
+2
+
+Schlachttier- und Fleischuntersuchungen, Gebühren – V
+
+821.31.16
 
 2
 
-Fleischuntersuchung, Gebühren – B
+Für Betriebe mit geringer Kapazität kann die ILFD andere
+Fälligkeitstermine festlegen.
+3 Für jeden Betrieb wird am Ende des Jahres eine definitive Abrechnung
+erstellt.
+Art. 6
 
-821.31.16
+Ausserordentliche Umstände
 
-Art. 4
-1 Dieser Beschluss wird rückwirkend auf den 1. Januar 1999 in Kraft
+1
+
+Während des Rechnungsjahrs melden die Betriebe dem Veterinäramt
+unverzüglich die besonderen Ereignisse, die eine Änderung der Angaben
+im verabschiedeten Voranschlag bewirken könnten.
+2 Auf Antrag des Amts ergreift die ILFD die im Falle eines besonderen
+Ereignisses nötigen Massnahmen.
+3 Zeigt es sich namentlich, dass die geschätzte Anzahl Schlachtungen nicht
+erreicht wird und der Aufwand nicht nach unten korrigiert werden kann, so
+werden die Gebühren aufgrund der angekündigten Anzahl Tiere berechnet.
+Art. 7
+Grundgebühr
+Nebst den Gebühren erhebt das Amt eine Grundgebühr von 20 Franken pro
+Besuch der Schlachtanlage. Die Schlachtanlagen, die über ständige
+Fleischkontrolleure verfügen, sind von dieser Grundgebühr befreit.
+Art. 8
+
+Tatsächliche Kosten
+
+Für die Trichinellenuntersuchung werden die tatsächlichen Kosten in
+Rechnung gestellt.
+Art. 9
+
+Vom Betrieb zur Verfügung gestelltes Material
+
+1 Das vom Betrieb
+
+zur Verfügung gestellte Material, das nicht von der
+Gesetzgebung vorgeschrieben ist, wie Arbeitskleider oder -instrumente,
+wird vom Betrag, der dem Staat geschuldet wird, abgezogen.
+2 Diese Leistungen des Betriebs werden in einer Vereinbarung zwischen
+dem Staat und dem Betrieb geregelt.
+Art. 10
+Aufhebung bisherigen Rechts
+Der Beschluss vom 23. März 1999 über die
+Fleischuntersuchung (SGF 821.31.16) wird aufgehoben.
+
+Gebühren
+
+der
+
+Art. 11
+Inkrafttreten
+Diese Verordnung wird rückwirkend auf den 1. Januar 2008 in Kraft
 gesetzt.
-2 Er wird im Amtsblatt veröffentlicht, in die Amtliche Gesetzessammlung
-aufgenommen und im Sonderdruck herausgegeben.
 
 3
