@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.112"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/76337/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/76340/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15276"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die Organisation des
 Regierungsrates und der Verwaltung
 (RVOV)
-RRB vom 11. April 2000 (Stand 1. Januar 2007)
+RRB vom 11. April 2000 (Stand 1. Januar 2008)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf das Gesetz über die Organisation des Regierungsrates und der
@@ -158,35 +158,35 @@ Amtes.
 Der Kanton führt die Amtschreibereien Region Solothurn, Thal-Gäu,
 Olten-Gösgen und Dorneck-Thierstein.
 2
-Die Amtschreiberei Region Solothurn, Filiale Grenchen-Bettlach, wird als
-selbständige Amtschreiberei geführt.
+Die Amtschreiberei Region Solothurn, Filiale Grenchen-Bettlach, und die
+Amtschreiberei Dorneck-Thierstein, Filiale Breitenbach, werden als selb3
+ständige Amtschreibereien geführt. )
 3
-Die Amtschreiberei Dorneck-Thierstein, Filiale Breitenbach, wird vom
-Amtschreiber oder von der Amtschreiberin der Amtei Dorneck-Thierstein
-3
-geführt. )
 4
+... )
+5
 
 § 15. ) Oberämter
 Der Kanton führt die Oberämter Region Solothurn, Thal-Gäu, OltenGösgen und Dorneck-Thierstein.
 § 16. Kantonales Handelsregisteramt
 Das kantonale Handelsregisteramt wird vom Amtschreiber oder der Amtschreiberin der Amtei Thal-Gäu geführt.
-5
+6
 
 § 17. ) Konkursämter
 Der Kanton führt in Oensingen das kantonale Konkursamt.
-6
+7
 
 § 18. ) Betreibungsämter
 Die Amtschreibereien sind auch Betreibungsämter.
-bis 7
+bis 8
 
 §18 . )Führung der Amtschreibereien und des kantonalen Konkursamtes
-Die Fachaufsicht über die Amtschreibereien (einschliesslich die Betreibungsämter und das kantonale Handelsregisteramt) sowie über das kantonale Konkursamt richtet sich nach § 22 des Gesetzes über die Organisa8
+Die Fachaufsicht über die Amtschreibereien (einschliesslich die Betreibungsämter und das kantonale Handelsregisteramt) sowie über das kantonale Konkursamt richtet sich nach § 22 des Gesetzes über die Organisa9
 tion des Regierungsrates und der Verwaltung ).
 2
 Das Finanzdepartement führt die Amtschreibereien (einschliesslich die
-Betreibungsämter und das kantonale Handelsregisteramt) sowie das kan1
+Betreibungsämter und das kantonale Handelsregisteramt) sowie das kantonale Konkursamt in finanzieller, personeller und organisatorischer Hinsicht.
+1
 
 ________________
 1
@@ -194,28 +194,25 @@ ________________
 )
 )
 )
-
-2
-3
-
 4
-
 )
+5
 )
+6
 )
 7
 )
 8
 )
-5
-6
+9
+)
+2
+3
 
 § 13 Fassung vom 6. Juli 2004 (WoV-VO).
 § 14 eingefügt am 14. November 2006.
-§ 14 Absatz 3 tritt mit dem altersbedingten Rücktritt des Amtschreibers des
-Bezirks Thierstein, spätestens aber am 1. September 2008 in Kraft. Bis zum altersbedingten Rücktritt des Amtschreibers des Bezirks Thierstein, spätestens
-aber bis am 31. August 2008 werden die Amtschreiberei Dorneck in Dornach
-und die Amtschreiberei Thierstein in Breitenbach als selbständige Amtschreibereien geführt.
+§ 14 Absatz 2 Fassung vom 22. Oktober 2007.
+§ 14 Absatz 3 aufgehoben am 22. Oktober 2007.
 § 15 eingefügt am 14. November 2006.
 § 17 Fassung vom 20. März 2006.
 § 18 Fassung vom 20. März 2006.
@@ -226,7 +223,6 @@ BGS 122.111.
 3
 
 122.112
-tonale Konkursamt in finanzieller, personeller und organisatorischer Hinsicht.
 ter 1
 
 § 18 . ) Amtschreiberkonferenzen
@@ -403,7 +399,8 @@ Inkrafttreten der Änderungen vom:
 im Bereich der Gesundheitsberufe' sowie 'Schulkommission des Bildungszentrums für Gesundheitsberufe' am 1. Januar 2006, jene betreffend 'Finanzausgleich' am 1. August 2006;
 - 20. März 2006: § 22 und § 23 am 1. Juli 2006; die übrigen Änderungen am
 1. Januar 2007;
-- 14. November 2006 am 1. Januar 2007 (§ 14 Abs. 3 spätestens am 1. September 2008).
+- 14. November 2006 am 1. Januar 2007 (§ 14 Abs. 3 spätestens am 1. September 2008);
+- 22. Oktober 2007 am 1. Januar 2008.
 5. Titel eingefügt am 20. März 2006.
 § 22 angefügt am 20. März 2006.
 § 23 angefügt am 20. März 2006.
