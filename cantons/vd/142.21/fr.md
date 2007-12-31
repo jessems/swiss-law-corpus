@@ -3,1147 +3,636 @@ jurisdiction: "VD"
 number: "142.21"
 title: "LOI sur l'aide aux requérants d'asile et à certaines catégories d'étrangers"
 lang: "fr"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/133548/fr"
+version: "2008-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/d33faba0-593b-4e6f-b860-72b756dfbbd9/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23805"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 07.03.2006, entrée en vigueur le 01.09.2006 - Etat au 01.09.2006 (en vigueur)
-
 LOI
-sur l'aide aux requérants d'asile et à certaines catégories d'étrangers
-(LARA)
 
-142.21
+sur l'aide aux requérants d'asile et à certaines catégories d'étrangers
+
+(LARA)
 
 du 7 mars 2006
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
-vu la loi fédérale sur l'asile et ses ordonnances d'application A
-vu la législation fédérale en matière d'étrangers B
+vu la loi fédérale sur l'asile[^1] et ses ordonnances d'application
+
+vu la législation fédérale en matière d'étrangers
+
 vu le projet de loi présenté par le Conseil d'Etat
+
 décrète
 
-TITRE I
-
-DISPOSITIONS GÉNÉRALES
-
-Art. 1
-Objet
-1
-La présente loi règle
-– les compétences cantonales en matière d'exécution de la loi fédérale sur l'asile (LAsi) A;
-– l'octroi de l'aide aux personnes visées à l'article 2, de manière à satisfaire leurs besoins indispensables pour mener une
-existence conforme à la dignité humaine;
-– la création et le financement de l'organisme chargé d'octroyer cette aide;
-– la transmission de données entre les autorités et organismes d'application de la LAsi.
-Art. 2
-Chanp d'application personnel
-1
-La présente loi s'applique
-1. aux requérants d'asile disposant d'un droit de séjour sur territoire vaudois en vertu de la législation fédérale;
-2. aux personnes au bénéfice d'une admission provisoire;
-3. aux personnes à protéger au bénéfice d'une protection provisoire;
-4. aux personnes séjournant illégalement sur territoire vaudois;
-5. aux mineurs non accompagnés au sens de l'article 3 de la présente loi.
-2
-
-Elle ne s'applique pas aux personnes dont le statut de réfugié a été reconnu.
-
-Art. 3
-Définitions
-1
-Au sens de la présente loi, on entend par :
-– Demandeurs d'asile : les personnes désignées à l'article 2, chiffres 1 à 3 de la présente loi;
-– Mineur non accompagné : demandeur d'asile n'ayant pas atteint l'âge de la majorité et dont le représentant légal ne se
-trouve pas sur territoire suisse;
-– Assistance : aide ordinaire prodiguée conformément à l'article 80 LAsi Aet aux dispositions de la présente loi;
-– Normes d'assistance : Principes de base sur lesquels se fonde l'octroi de l'assistance aux personnes qui y ont droit en
-vertu de la LAsi et de la présente loi;
-– Aide d'urgence : aide minimale au sens des articles 12 de la Constitution fédérale B, 33 et 34 de la Constitution du 14
-avril 2003 C, dont le contenu est défini par la loi sur l'action sociale vaudoise D.
-
-TITRE II
-
-AUTORITÉS COMPÉTENTES
-
-Chapitre I
-
-Autorités cantonales
-
-Art. 4
-Grand Conseil
-1
-Le Grand Conseil vote la subvention cantonale octroyée à l'Etablissement cantonal pour l'accueil des requérants d'asile
-(ci-après : l'établissement) dans le cadre du budget de l'Etat.
-Art. 5
-Conseil d'Etat
-1
-Le Conseil d'Etat :
-– fixe les normes d'assistance;
-– nomme le directeur et l'organe de révision de l'établissement;
-– conclut une convention de subventionnement avec l'établissement, conformément au titre VII de la présente loi;
-– approuve le budget et les comptes de l'établissement.
-
-142.21
-
-L.aide aux requérants d'asile
-
-Art. 6
-Département en charge de l'asile
-1
-Le département en charge de l'asile (ci-après : le département) est l'autorité cantonale compétente pour la procédure. A ce
-titre, il exerce notamment les tâches suivantes :
-– instruction de la procédure, en particulier audition des requérants et préavis sur des situations de détresse personnelle;
-– exécution des renvois des requérants déboutés;
-– aide et conseil en vue du retour;
-– établissement et renouvellement des autorisations de prise d'emploi et des pièces de légitimation pour les demandeurs
-d'asile.
-2
-
-Le département assume les tâches du bureau de coordination au sens de l'article 4 de l'ordonnance 2 sur l'asile relative au
-financement A. Dans ce cadre, il établit la facturation des frais remboursés par la Confédération, perçoit et répartit les
-forfaits versés par cette dernière et négocie la convention de subventionnement conclue avec l'établissement.
-3
-
-Le département décide de l'octroi de l'aide d'urgence aux personnes qui séjournent illégalement sur territoire vaudois.
-
-4
-
-Le département est chargé des relations avec l'établissement et contrôle l'activité de ce dernier.
-
-Art. 7
-Département en charge de la santé
-1
-En collaboration avec le département, le département en charge de la santé organise la prise en charge médico-sanitaire
-des personnes visées par la présente loi.
-2
-
-Il assure le financement des soins infirmiers et médicaux pour autant qu'ils ne relèvent pas de l'assurance obligatoire des
-soins.
-3
-
-Il conclut des conventions avec les assureurs pour la couverture des risques maladie et accident des demandeurs d'asile,
-totalement ou partiellement assistés.
-Art. 8
-Commission consultative en matière d'asile
-1
-La commission consultative en matière d'asile a pour tâche de conseiller les autorités compétentes sur les décisions
-qu'elles sont amenées à prendre en application de la législation sur l'asile et de la présente loi.
-2
+# Titre I Dispositions générales
 
-La composition de la commission, son fonctionnement et la nomination de ses membres sont fixés par un règlement.
+###### Art. 1 Objet
 
-3
+<sup>1</sup> La présente loi règle
 
-Après deux ans, un bilan d'efficacité est établi par le Conseil d'Etat. Le cas échéant, ce dernier propose les réformes qui
-s'imposent.
+- les compétences cantonales en matière d'exécution de la loi fédérale sur l'asile (LAsi)[^1] ;
+- l'octroi de l'aide aux personnes visées à l'article 2, de manière à satisfaire leurs besoins indispensables pour mener une existence conforme à la dignité humaine ;
+- la création et le financement de l'organisme chargé d'octroyer cette aide ;
+- la transmission de données entre les autorités et organismes d'application de la LAsi.
 
-Chapitre II
+###### Art. 2 Chanp d'application personnel[^2]
 
-Etablissement cantonal pour l'accueil des requérants d'asile
+<sup>1</sup> La présente loi s'applique
 
-SECTION I
+- 1. aux requérants d'asile disposant d'un droit de séjour sur territoire vaudois en vertu de la législation fédérale;
+- 2. aux personnes au bénéfice d'une admission provisoire;
+- 3. aux personnes à protéger au bénéfice d'une protection provisoire;
+- 4. aux personnes séjournant illégalement sur territoire vaudois;
+- 5. aux mineurs non accompagnés au sens de l'article 3 de la présente loi.
 
-FORME JURIDIQUE ET MISSIONS
+<sup>2</sup> Elle ne s'applique pas aux personnes dont le statut de réfugié a été reconnu.
 
-Art. 9
-Forme juridique
-1
-L'établissement est un établissement autonome de droit public doté de la personnalité juridique.
-Art. 10
-Missions
-1
-L'établissement octroie l'assistance aux demandeurs d'asile et aux mineurs non accompagnés.
-2
+###### Art. 3 Définitions
 
-Il exécute les décisions du département relatives à l'aide d'urgence aux personnes séjournant illégalement sur territoire
-vaudois.
+<sup>1</sup> Au sens de la présente loi, on entend par :
 
-SECTION II
+- Demandeurs d'asile : les personnes désignées à l'article 2, chiffres 1 à 3 de la présente loi ;
+- Mineur non accompagné : demandeur d'asile n'ayant pas atteint l'âge de la majorité et dont le représentant légal ne se trouve pas sur territoire suisse ;
+- Assistance : aide ordinaire prodiguée conformément à l'article 80 LAsi[^1] et aux dispositions de la présente loi ;
+- Normes d'assistance : Principes de base sur lesquels se fonde l'octroi de l'assistance aux personnes qui y ont droit en vertu de la LAsi et de la présente loi ;
+- Aide d'urgence : aide minimale au sens des articles 12 de la Constitution fédérale , 33 et 34 de la Constitution du 14 avril 2003 , dont le contenu est défini par la loi sur l'action sociale vaudoise[^3] .
 
-ORGANES
+# Titre II Autorités compétentes
 
-Art. 11
-En général
-1
-Les organes de l'établissement sont :
-– le directeur;
-– l'organe de révision.
-Art. 12
-Directeur
-1
-Le directeur est l'organe suprême de l'établissement.
-2
+## Chapitre I Autorités cantonales
 
-Il est nommé par le Conseil d'Etat, qui fixe ses conditions d'engagement et son cahier des charges.
+###### Art. 4 Grand Conseil
 
-3
+<sup>1</sup> Le Grand Conseil vote la subvention cantonale octroyée à l'Etablissement cantonal pour l'accueil des requérants d'asile (ci-après : l'établissement) dans le cadre du budget de l'Etat.
 
-Il représente l'établissement vis-à-vis des tiers.
+###### Art. 5 Conseil d'Etat[^4]
 
-4
+<sup>1</sup> Le Conseil d'Etat :
 
-Le directeur exerce les compétences décisionnelles attribuées à l'établissement par la présente loi. Il peut les déléguer aux
-cadres supérieurs de l'établissement. Il en informe le département.
-Art. 13
-Organe de révision
-1
-L'organe de révision de l'établissement est nommé par le Conseil d'Etat.
-2
+- fixe les normes d'assistance;
+- nomme le directeur et l'organe de révision de l'établissement;
+- conclut une convention de subventionnement avec l'établissement, conformément au titre VII de la présente loi;
+- approuve le budget et les comptes de l'établissement.
 
-Il doit être particulièrement qualifié, conformément à la législation fédérale.
+###### Art. 6 Département en charge de l'asile
 
-142.21
+<sup>1</sup> Le département en charge de l'asile (ci-après : le département) est l'autorité cantonale compétente pour la procédure. A ce titre, il exerce notamment les tâches suivantes :
 
-Réfugiés, asile
-3
+- instruction de la procédure, en particulier audition des requérants et préavis sur des situations de détresse personnelle;
+- exécution des renvois des requérants déboutés;
+- aide et conseil en vue du retour;
+- établissement et renouvellement des autorisations de prise d'emploi et des pièces de légitimation pour les demandeurs d'asile.
 
-Il est rémunéré par l'établissement.
+<sup>2</sup> Le département assume les tâches du bureau de coordination au sens de l'article 4 de l'ordonnance 2 sur l'asile relative au financement[^5] . Dans ce cadre, il établit la facturation des frais remboursés par la Confédération, perçoit et répartit les forfaits versés par cette dernière et négocie la convention de subventionnement conclue avec l'établissement.
 
-4
+<sup>3</sup> Le département décide de l'octroi de l'aide d'urgence aux personnes qui séjournent illégalement sur territoire vaudois.
 
-Il est chargé de réviser les comptes annuels de l'établissement.
+<sup>4</sup> Le département est chargé des relations avec l'établissement et contrôle l'activité de ce dernier.
 
-5
+###### Art. 7 Département en charge de la santé
 
-Il remet son rapport au Conseil d'Etat, en même temps que celui-ci est nanti des comptes de l'établissement.
+<sup>1</sup> En collaboration avec le département, le département en charge de la santé organise la prise en charge médico-sanitaire des personnes visées par la présente loi.
 
-SECTION III
+<sup>2</sup> Il assure le financement des soins infirmiers et médicaux pour autant qu'ils ne relèvent pas de l'assurance obligatoire des soins.
 
-PERSONNEL
+<sup>3</sup> Il conclut des conventions avec les assureurs pour la couverture des risques maladie et accident des demandeurs d'asile, totalement ou partiellement assistés.
 
-Art. 14
-Engagement
-1
-Le directeur engage le personnel de l'établissement par contrat.
-Art. 15
-Affiliation à la Caisse de pensions
-1
-Le personnel de l'établissement est affilié à la caisse de pensions choisie par l'établissement, avec l'accord du Conseil
-d'Etat.
-Art. 16
-Régime applicable au personnel
-1
-Une Convention collective de travail régit les rapports de travail au sein de l'établissement.
-2
+###### Art. 8 Commission consultative en matière d'asile
 
-Pour les points non réglés par ladite convention, le Code des obligations Aest applicable au titre de droit cantonal
-supplétif.
-Art. 17
-Secret de fonction
-1
-Le directeur et le personnel de l'établissement sont soumis au secret de fonction.
-2
+<sup>1</sup> La commission consultative en matière d'asile a pour tâche de conseiller les autorités compétentes sur les décisions qu'elles sont amenées à prendre en application de la législation sur l'asile et de la présente loi.
 
-Le directeur de l'établissement est compétent pour lever le secret de fonction du personnel.
-
-3
+<sup>2</sup> La composition de la commission, son fonctionnement et la nomination de ses membres sont fixés par un règlement.
 
-Le département est compétent pour lever le secret de fonction du directeur de l'établissement.
+<sup>3</sup> Après deux ans, un bilan d'efficacité est établi par le Conseil d'Etat. Le cas échéant, ce dernier propose les réformes qui s'imposent.
 
-SECTION IV
+## Chapitre II Etablissement cantonal pour l'accueil des requérants d'asile
 
-ORGANISATION INTERNE
-
-Art. 18
-Règlement de l'établissement
-1
-L'établissement pourvoit à sa propre organisation.
-2
+### Section I Forme juridique et missions
 
-Il adopte pour ce faire un ou plusieurs règlements internes, approuvés par le Conseil d'Etat.
+###### Art. 9 Forme juridique
 
-TITRE III
+<sup>1</sup> L'établissement est un établissement autonome de droit public doté de la personnalité juridique.
 
-ASSISTANCE AUX DEMANDEURS D'ASILE
+###### Art. 10 Missions[^6]
 
-Chapitre I
+<sup>1</sup> L'établissement octroie l'assistance aux demandeurs d'asile et aux mineurs non accompagnés.
 
-Dispositions générales
+<sup>2</sup> Il exécute les décisions du département relatives à l'aide d'urgence aux personnes séjournant illégalement sur territoire vaudois.
 
-Art. 19
-Conditions
-1
-L'établissement octroie l'assistance aux demandeurs d'asile attribués au canton de Vaud et qui remplissent les conditions
-posées par l'article 81 LAsi A.
-Art. 20
-Forme
-1
-L'assistance est, dans la mesure du possible, octroyée sous la forme de prestations en nature. Elle peut prendre la forme
-– d'hébergement;
-– d'un encadrement médico-sanitaire;
-– d'un accompagnement social;
-– si nécessaire, d'autres prestations en nature.
-2
+### Section II Organes
 
-Elle peut en outre prendre la forme de prestations financières.
-
-Art. 21
-Critères de fixation
-1
-Les normes d'assistance fixent les principes relatifs au contenu de l'assistance.
-2
+###### Art. 11 En général
 
-Sur cette base, le département édicte des directives permettant d'établir l'assistance octroyée dans chaque cas, en tenant
-compte de la situation du bénéficiaire.
-Art. 22
-Obligation de renseigner
-1
-Les bénéficiaires de l'assistance sont tenus de fournir des renseignements complets sur leur situation personnelle et
-financière et d'autoriser l'autorité compétente à prendre des informations à leur sujet. Ils doivent signaler sans retard tout
-changement de leur situation pouvant entraîner la réduction ou la suppression de l'assistance.
-2
-
-Les autorités administratives communales et cantonales, les employeurs et les organismes s'occupant des bénéficiaires
-fournissent gratuitement à l'établissement les renseignements et pièces nécessaires à la détermination de l'assistance.
-Art. 23
-Subsidiarité
-1
-L'assistance aux demandeurs d'asile est accordée à titre subsidiaire.
-
-142.21
-
-L.aide aux requérants d'asile
-
-2
-
-Dès que le bénéficiaire des prestations acquiert un revenu ou perçoit des prestations d'assurances sociales ou de tiers, il lui
-incombe de contribuer financièrement à la couverture des prestations que l'Etat ou l'établissement lui fournissent.
-Art. 24
-Restitution
-1
-L'assistance fournie indûment aux demandeurs d'asile doit être restituée.
-2
-
-La restitution ne peut être exigée si le demandeur d'asile était de bonne foi et si elle le mettrait dans une situation
-financière difficile.
-3
-
-Lorsqu'il constate que des prestations ont été fournies indûment, l'établissement fixe le montant à restituer et le réclame,
-par voie de décision, auprès de la personne concernée.
-4
-
-La décision entrée en force de l'établissement est assimilée à un jugement exécutoire au sens de l'article 80 de la loi
-fédérale sur la poursuite pour dettes et la faillite A.
-Art. 25
-Prescription
-1
-L'obligation de restitution se prescrit par dix ans à compter du jour où la dernière prestation a été fournie.
-2
-
-Lorsqu'un demandeur d'asile a induit en erreur l'autorité compétente sur sa situation financière, le délai de prescription
-court dès que l'erreur a été découverte. Toutefois la prescription est acquise dans tous les cas après vingt ans à compter du
-jour où la dernière prestation a été fournie.
-Art. 26
-1
-
-... A
-
-Art. 27
-Subrogation
-1
-Le demandeur d'asile qui a déposé ou qui dépose une demande de prestations d'assurances sociales ou privées ou
-d'avances sur pensions alimentaires en informe sans délai l'établissement. Si les prestations d'assurance sont octroyées
-rétroactivement, le bénéficiaire est tenu de rembourser les prestations perçues au titre de l'assistance durant la période
-concernée.
-2
-
-L'établissement est subrogé dans les droits du demandeur d'asile à concurrence du coût des prestations qu'il a fournies.
-
-Chapitre II
-
-Prestations en nature
-
-SECTION I
-
-HÉBERGEMENT
-
-Art. 28
-Principe
-1
-Les demandeurs d'asile sont en principe hébergés dans des centres d'accueil ou dans des appartements.
-2
-
-En cas d'afflux massif et inattendu de demandeurs d'asile, le département peut ordonner l'ouverture d'abris de protection
-civile afin d'héberger temporairement les personnes visées à l'article 2.
-Art. 29
-Recherche de logements
-1
-Les communes de plus de 2'000 habitants doivent collaborer avec l'établissement à la recherche de possibilités
-d'hébergement sur leur territoire.
-2
-
-Dans des cas exceptionnels, l'établissement peut, avec l'accord du département solliciter la collaboration de communes de
-moins de 2'000 habitants.
-Art. 30
-Relation d'hébergement
-1
-L'hébergement des demandeurs d'asile fait l'objet d'une décision de l'établissement.
-2
-
-La décision fixe le lieu, le début et la fin de l'hébergement, ainsi que ses modalités.
-
-Art. 31
-Prolongation de l'hébergement et expulsion
-1
-Lorsque l'assistance prend fin, l'établissement peut, par décision et moyennant indemnité, prolonger la durée de
-l'hébergement jusqu'à trois mois.
-2
-
-L'établissement peut expulser les personnes qui demeurent dans ses locaux malgré la fin de la relation d'hébergement. Il
-peut faire appel à la force publique si nécessaire.
-Art. 32
-Contrôle
-1
-Pendant toute la durée de l'hébergement, l'établissement veille à ce que l'utilisation des locaux qu'il met à disposition soit
-conforme à la législation en matière d'aménagement du territoire et des constructions A, ainsi qu'à la décision
-d'hébergement. A cet effet, il est habilité à effectuer des contrôles.
-2
-
-Des visites non annoncées des locaux sont possibles.
-
-142.21
-
-Réfugiés, asile
-
-Art. 33
-Surveillance
-1
-L'établissement assure la surveillance des centres d'accueil qu'il gère. Il peut confier cette tâche à un tiers.
-2
-
-En cas de trouble ou de suspicion d'infraction pénale à l'intérieur d'un centre d'accueil ou de locaux qu'il met à disposition,
-l'établissement peut faire appel à la force publique pour constater les faits et rétablir l'ordre.
-
-SECTION II
-Sous-section I
-
-ENCADREMENT MÉDICO-SANITAIRE
-Assurance-maladie
-
-Art. 34
-Affiliation
-1
-Le département en charge de la santé conclut des conventions avec un ou plusieurs assureurs concernant l'affiliation à
-l'assurance-maladie et accidents des demandeurs d'asile partiellement ou totalement assistés.
-2
-
-A défaut de convention, il veille à affilier les demandeurs d'asile auprès d'un ou plusieurs assureurs autorisés à pratiquer
-dans le canton au sens de l'article 13 de la loi fédérale sur l'assurance-maladie A.
-3
-
-Il peut confier l'affiliation et la gestion des dossiers qui en découlent à un tiers.
-
-Art. 35
-Mutations et annonces de sinistres
-1
-L'établissement représente les demandeurs d'asile dans le système d'affiliation de l'assurance-maladie obligatoire. A ce
-titre, il doit veiller à ce que ces derniers soient assurés et annoncer à l'assureur ou au tiers désigné conformément à l'article
-précédent toutes les mutations des situations ayant un impact sur les conditions d'assurance, ainsi que les cas d'accident
-survenus au sein de la population qu'elle assiste.
-
-Sous-section II
-
-Soins infirmiers et médicaux
-
-Art. 36
-Principe
-1
-Le département en charge de la santé organise la prise en charge médicale des demandeurs d'asile.
-2
-
-Il peut déléguer cette tâche à des tiers.
-
-Art. 37
-Accès aux fournisseurs de soins
-1
-Le département en charge de la santé organise l'accès des demandeurs d'asile aux fournisseurs de prestations.
-2
-
-Il peut en particulier instituer des réseaux de soins infirmiers et de médecins de premier recours auxquels les demandeurs
-d'asile devront s'adresser en cas de maladie ou d'accident.
-
-SECTION III
-
-ACCOMPAGNEMENT SOCIAL
-
-Art. 38
-Principe
-1
-L'établissement assure l'accompagnement social des demandeurs d'asile.
-2
-
-–
-–
-–
-–
-
-A ce titre, il offre notamment les prestations suivantes :
-information sur les droits et devoirs des demandeurs d'asile dès leur arrivée dans le canton;
-assistance à l'intégration;
-aide et conseils dans la résolution de problèmes particuliers;
-assistance dans la recherche d'emplois.
-
-Art. 39
-Programmes d'occupation et de formation
-1
-L'établissement peut organiser des programmes d'occupation et de formation pour les demandeurs d'asile.
-2
-
-Ces derniers y participent en fonction de leurs besoins et aptitudes, ainsi que des disponibilités offertes par les
-programmes d'occupation et de formation.
-
-SECTION IV
-
-AUTRES PRESTATIONS EN NATURE
-
-Art. 40
-Principe
-1
-L'établissement peut octroyer d'autres prestations en nature aux demandeurs d'asile, en conformité avec les normes
-d'assistance fixées par le Conseil d'Etat.
-2
-
-Ces prestations comprennent notamment la fourniture de vêtements ou de meubles aux personnes concernées.
-
-Art. 41
-Restitution
-1
-Lorsque l'assistance prend fin, l'établissement peut exiger la restitution de certaines prestations en nature qu'elle a
-fournies.
-
-142.21
-Chapitre III
-
-L.aide aux requérants d'asile
-
-Prestations financières
-
-Art. 42
-Forme des prestations
-1
-Les prestations financières sont en principe servies sous forme de forfaits.
-2
-
-Des prestations supplémentaires peuvent être prévues pour couvrir des charges particulières liées notamment à l'état de
-santé ou à la situation familiale du requérant.
-Art. 43
-Dessaisissement
-1
-Celui qui se dessaisit de sa fortune et se trouve de ce fait dans l'indigence pourra se voir refuser toute prestation financière
-ou n'obtenir que des prestations réduites.
-
-TITRE IV
-
-ASSISTANCE AUX MINEURS NON ACCOMPAGNÉS
-
-Art. 44
-Forme
-1
-Sous réserve des dispositions du présent titre, les mineurs non accompagnés ont droit aux mêmes prestations d'assistance
-que les demandeurs d'asile.
-Art. 45
-Hébergement
-1
-L'établissement gère, en conformité avec les exigences de la convention internationale relative aux droits de l'enfant, des
-structures adaptées à la prise en charge des mineurs non accompagnés placés par l'Office du tuteur général, quel que soit
-leur statut.
-Art. 46
-Collaboration avec le département en charge de la protection de la jeunesse
-1
-Dans l'exécution de sa mission d'assistance à l'égard des mineurs non accompagnés, l'établissement collabore avec l'Office
-du tuteur général et le département en charge de la protection de la jeunesse.
-Art. 47
-Mesures tutélaires
-1
-Le département annonce sans délai à l'autorité tutélaire compétente l'arrivée d'un mineur non accompagné dans le canton.
-Il en informe l'Office du tuteur général.
-Art. 48
-Loi sur la protection des mineurs
-1
-Pour le surplus, la loi sur la protection des mineurs Aest applicable aux mineurs non accompagnés.
-
-TITRE V
-
-AIDE AUX PERSONNES SÉJOURNANT ILLÉGALEMENT SUR TERRITOIRE VAUDOIS
-
-Art. 49
-Principe
-1
-Les personnes séjournant illégalement sur territoire vaudois ont droit à l'aide d'urgence, si elles se trouvent dans une
-situation de détresse et ne sont pas en mesure de subvenir à leur entretien.
-Art. 50
-Compétences
-1
-Le département décide de l'octroi de l'aide d'urgence.
-2
-
-L'établissement exécute les décisions rendues par le département dans ce domaine.
-
-Art. 51
-Identification
-1
-Les personnes visées à l'article 49 doivent s'annoncer auprès du département.
-2
-
-Celui-ci peut prendre toute mesure utile à l'identification de ces personnes, notamment relever ses empreintes digitales.
-
-TITRE VI
-
-AIDE AU RETOUR
-
-Art. 52
-Compétence
-1
-Le département exécute les mesures d'aide au retour décidées par la Confédération.
-2
-
-Il peut en outre mettre sur pied des programmes cantonaux ou participer au nom du canton à des programmes
-intercantonaux dans ce domaine.
-3
-
-Dans l'exécution de ces tâches, il peut collaborer avec des organisations internationales, gouvernementales ou non
-gouvernementales.
-
-142.21
-
-Réfugiés, asile
-
-Art. 53
-Bénéficiaires
-1
-Les programmes d'aide au retour au sens de l'article précédent peuvent concerner toutes les personnes visées par la
-présente loi.
-
-TITRE VII
-
-FINANCEMENT
-
-Chapitre I
-
-Subventions fédérales
-
-Art. 54
-Compétence
-1
-Le département vérifie et transmet les demandes de subventionnement et les décomptes aux autorités fédérales.
-2
-
-Il perçoit l'intégralité des subventions versées au canton conformément à la LAsi Aet les répartit entre les différentes
-entités qui accomplissent les tâches pour lesquelles les subventions sont octroyées.
-
-Chapitre II
-
-Subventionnement de l'établissement
-
-SECTION I
-
-EN GÉNÉRAL
-
-Art. 55
-Principe
-1
-L'établissement perçoit une subvention annuelle composée de :
-– la part des subventions fédérales afférente aux tâches qui lui sont confiées;
-– une subvention cantonale destinée à financer les tâches non financées par la Confédération.
-Art. 56
-Objet de la subvention
-1
-La subvention couvre :
-– les prestations financières fournies par l'établissement aux personnes qui lui sont confiées;
-– les frais liés à l'hébergement et à l'encadrement en lien direct avec l'octroi des prestations fournies par l'établissement;
-– les frais de fonctionnement de l'établissement.
-Art. 57
-Forme
-1
-La subvention est octroyée sur la base d'une convention conclue chaque année entre le Conseil d'Etat et l'établissement.
-2
-
-Si les parties ne parviennent pas à s'entendre, la subvention est fixée par décision du Conseil d'Etat.
-
-SECTION II
-
-PROCÉDURE
-
-Art. 58
-Evaluation du nombre de requérants
-1
-Sur la base des indications fournies par la Confédération, le département communique chaque année à l'établissement une
-estimation du nombre de personnes qu'il devra assister ou aider pour l'année à venir.
-Art. 59
-Elaboration de la convention
-1
-Sur la base des prévisions fournies par le département, l'établissement présente au Conseil d'Etat une estimation de
-l'ensemble de ses frais au sens de l'article 56.
-2
-
-Les frais visés à l'article 56, 1er tiret de la présente loi sont calculés par le département en fonction du nombre prévisible
-de demandeurs d'asile et des normes d'assistance.
-3
-
-La part de la subvention couvrant les frais visés à l'article 56, 2e et 3e tiret de la présente loi est fixée d'entente avec
-l'établissement, notamment au regard des derniers comptes de celui-ci.
-4
-
-L'établissement est tenu de fournir tout renseignement et document utile à l'examen de sa proposition par le département.
-
-SECTION III
-
-MODALITÉS DE VERSEMENT ET SUIVI
-
-Art. 60
-Modalités de versement
-1
-Au début de chaque trimestre, l'établissement remet au département un état de son personnel, de son parc immobilier et
-des personnes auxquelles l'établissement a prodigué l'assistance ou l'aide d'urgence.
-2
-
-Sur cette base, le département verse périodiquement à l'établissement le montant lui permettant de couvrir les frais
-mentionnés à l'article 56.
-Art. 61
-Adaptation de la subvention en cours d'année
-1
-Si le nombre de personnes effectivement confiées à l'établissement diffère de celui fixé par le département pour le calcul
-de la subvention, cette dernière peut être adaptée en cours d'année.
-2
-
-L'adaptation a lieu immédiatement pour les frais visés à l'article 56, 1er tiret.
-
-142.21
-
-L.aide aux requérants d'asile
-
-3
-
-Pour les frais mentionnés à l'article 56, 2e tiret, la convention fixe les modalités d'adaptation, en particulier le taux de
-variation au-delà duquel une adaptation est exigée et le délai dans lequel elle doit avoir lieu.
-4
-
-La subvention relative aux frais visés à l'article 56, 3e tiret n'est pas adaptée en cours d'année.
-
-Art. 62
-Bénéfice/déficit
-1
-Le bénéfice ou le déficit éventuel enregistré par les comptes de l'établissement est porté à un fonds d'égalisation.
-2
-
-Le Grand Conseil fixe par décret la dotation initiale dudit fonds.
-
-3
-
-Si le montant figurant dans le fonds est supérieur à 5 % de la subvention pour l'année en cours, l'excédent est versé à
-l'Etat.
-4
-
-Le déficit du fonds est supporté par l'Etat, en sus de la subvention annuelle.
-
-Art. 63
-Participation des communes
-1
-La répartition entre l'Etat et les communes des dépenses et revenus engagés en vertu du présent titre ainsi que des articles
-7 et 34 à 37 de la présente loi s'effectue selon les principes établis dans la loi sur l'organisation et le financement de la
-politique sociale A.
-
-TITRE VIII
-
-CONTRÔLE
-
-Art. 64
-Budget et comptes de l'établissement
-1
-Le Conseil d'Etat adopte le budget et les comptes de l'établissement.
-2
-
-Dans le cadre de l'adoption des comptes, le Conseil d'Etat est nanti du rapport rédigé par l'organe de révision de
-l'établissement.
-Art. 65
-Rapport périodique
-1
-L'établissement rapporte périodiquement, mais au moins deux fois par an, au département sur son activité et sur
-l'utilisation de la subvention.
-2
-
-Dans ce cadre, il présente notamment :
-– un état de l'adaptation de ses structures aux variations du nombre de personnes qui lui sont confiées;
-– un état de l'utilisation du budget de l'établissement et de la subvention octroyée à une date donnée.
-3
+<sup>1</sup> Les organes de l'établissement sont :
 
-La convention de subventionnement règle les modalités et la périodicité de remise du rapport. Elle fait l'objet d'une
-évaluation régulière par le département.
-Art. 66
-Suppression, réduction et restitution de la subvention cantonale
-1
-L'article 30 de la loi sur les subventions An'est pas applicable à la subvention octroyée à l'établissement.
-
-TITRE IX
-
-TRANSMISSION DE DONNÉES PERSONELLES
-
-Art. 67
-Accès
-1
-Dans le cadre de l'exécution des tâches qui lui sont confiées par la présente loi, l'établissement a accès aux données gérées
-par les autorités fédérales et cantonales concernant les personnes auxquelles il apporte aide d'urgence ou assistance.
-2
+- le directeur;
+- l'organe de révision.
 
-Ces données demeurent la propriété exclusive des autorités dont elles émanent.
+###### Art. 12 Directeur
 
-Art. 68
-Traitement des données
-1
-Les données transmises à l'établissement en vertu de l'article 67 sont traitées confidentiellement.
-2
-
-Pour le surplus, la loi sur les fichiers informatiques et la protection des données personnelles Aest applicable au traitement
-des données transmises à l'établissement.
-
-TITRE X
-
-SANCTIONS ET VOIES DE DROIT
-
-Chapitre I
-
-Sanctions
-
-Art. 69
-Réduction de l'assistance
-1
-L'assistance aux demandeurs d'asile et aux mineurs non accompagnés peut être modifiée, limitée ou réduite à l'aide
-d'urgence dans les cas prévus par la LAsi A.
-2
+<sup>1</sup> Le directeur est l'organe suprême de l'établissement.
 
-L'aide d'urgence ne peut être réduite.
+<sup>2</sup> Il est nommé par le Conseil d'Etat, qui fixe ses conditions d'engagement et son cahier des charges.
 
-Art. 70
-Compétence
-1
-L'établissement est compétent pour prononcer les sanctions prévues à l'article précédent.
+<sup>3</sup> Il représente l'établissement vis-à-vis des tiers.
 
-142.21
+<sup>4</sup> Le directeur exerce les compétences décisionnelles attribuées à l'établissement par la présente loi. Il peut les déléguer aux cadres supérieurs de l'établissement. Il en informe le département.
 
-Réfugiés, asile
+###### Art. 13 Organe de révision
 
-Art. 71
-Contravention
-1
-Celui qui contrevient aux dispositions de la présente loi ou de ses dispositions d'ex¿cution est passible d'une amende de
-dix mille francs au plus.
-2
+<sup>1</sup> L'organe de révision de l'établissement est nommé par le Conseil d'Etat.
 
-Ces infractions sont réprimées conformément à la loi sur les contraventions A.
+<sup>2</sup> Il doit être particulièrement qualifié, conformément à la législation fédérale.
 
-Chapitre II
+<sup>3</sup> Il est rémunéré par l'établissement.
 
-Voies de droit
+<sup>4</sup> Il est chargé de réviser les comptes annuels de l'établissement.
 
-Art. 72
-Opposition
-1
-Les décisions rendues par le directeur ou par un cadre supérieur de l'établissement en application de la présente loi
-peuvent faire l'objet d'une opposition auprès du directeur de l'établissement.
-2
+<sup>5</sup> Il remet son rapport au Conseil d'Etat, en même temps que celui-ci est nanti des comptes de l'établissement.
 
-L'opposition doit être formée par écrit dans les dix jours dès notification de la décision.
+### Section III Personnel
 
-3
+###### Art. 14 Engagement
 
-Le directeur statue à bref délai sur l'opposition.
+<sup>1</sup> Le directeur engage le personnel de l'établissement par contrat.
 
-Art. 73
-Recours au département
-1
-Les décisions sur opposition rendues par le directeur de l'établissement peuvent faire l'objet d'un recours au département.
-2
+###### Art. 15 Affiliation à la Caisse de pensions
 
-Le recours doit être formé par écrit dans les vingt jours dès notification de la décision sur opposition. Il doit être motivé.
+<sup>1</sup> Le personnel de l'établissement est affilié à la caisse de pensions choisie par l'établissement, avec l'accord du Conseil d'Etat.
 
-Art. 74
-Recours de droit administratif
-1
-Les décisions rendues par le département en application de la présente loi, en première instance ou sur recours, peuvent
-faire l'objet d'un recours au Tribunal administratif.
+###### Art. 16 Régime applicable au personnel
 
-TITRE XI
+<sup>1</sup> Une Convention collective de travail régit les rapports de travail au sein de l'établissement.
 
-DISPOSITIONS TRANSITOIRES ET FINALES
+<sup>2</sup> Pour les points non réglés par ladite convention, le Code des obligations[^7] est applicable au titre de droit cantonal supplétif.
 
-Art. 75
-Création de l'établissement
-1
-L'établissement reprend les actifs et passifs de la Fondation vaudoise pour l'accueil des requérants d'asile (FAREAS) au
-1er janvier 2008.
-2
+###### Art. 17 Secret de fonction
 
-Pour les années 2006 et 2007, les compétences attribuées à l'établissement par la présente loi sont exercées par la
-FAREAS.
-3
+<sup>1</sup> Le directeur et le personnel de l'établissement sont soumis au secret de fonction.
 
-Durant cette période, l'article 17, les titres VII à X de la présente loi sont applicables à la FAREAS.
+<sup>2</sup> Le directeur de l'établissement est compétent pour lever le secret de fonction du personnel.
 
-4
+<sup>3</sup> Le département est compétent pour lever le secret de fonction du directeur de l'établissement.
 
-Le Conseil d'Etat nomme le directeur de la FAREAS, organe suprême de cette dernière.
+### Section IV Organisation interne
 
-Art. 76
-Evaluation
-1
-La présente loi fait l'objet d'une évaluation dans les 5 ans dès son entrée en vigueur.
-Art. 77
-Entrée en vigueur
-1
-Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte, conformément à l'article 84, alinéa 1,
-lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
-Entrée en vigueur : 01.09.2006, à l'exception des articles 6 al.3, 25, 32, 49, 50 al.1, 67 al.1, qui entrent en vigueur
-le 01.11.2006
+###### Art. 18 Règlement de l'établissement
 
-Historique des modifications (LARA)
+<sup>1</sup> L'établissement pourvoit à sa propre organisation.
 
-142.21
+<sup>2</sup> Il adopte pour ce faire un ou plusieurs règlements internes[^8] , approuvés par le Conseil d'Etat.
 
-en vigueur
-Etat au 01.09.2006
+# Titre III Assistance aux demandeurs d'asile
 
-lien vers arborescence systématique
-actes liés
+## Chapitre I Dispositions générales
 
-Loi sur l'aide aux requérants d'asile et à certaines catégories
-d'étrangers (LARA)
-lien vers acte en vigueur
+###### Art. 19 Conditions
 
-du 07.03.2006
+<sup>1</sup> L'établissement octroie l'assistance aux demandeurs d'asile attribués au canton de Vaud et qui remplissent les conditions posées par l'article 81 LAsi[^1] .
 
-(RA/FAO 24.03.2006)
+###### Art. 20 Forme
 
-(RA/FAO 15.08.2006)
+<sup>1</sup> L'assistance est, dans la mesure du possible, octroyée sous la forme de prestations en nature. Elle peut prendre la forme
 
-Entrée en vigueur le 01.09.2006
+- d'hébergement;
+- d'un encadrement médico-sanitaire;
+- d'un accompagnement social;
+- si nécessaire, d'autres prestations en nature.
 
-lien vers version 0
+<sup>2</sup> Elle peut en outre prendre la forme de prestations financières.
 
-EMPL :
+###### Art. 21 Critères de fixation
 
-1er débat :
+<sup>1</sup> Les normes d'assistance fixent les principes relatifs au contenu de l'assistance.
 
-2ème débat : 3ème débat :
+<sup>2</sup> Sur cette base, le département édicte des directives permettant d'établir l'assistance octroyée dans chaque cas, en tenant compte de la situation du bénéficiaire.
 
-31.01.2006 pm 31.01.2006 pm 7935, 07.02.2006 am 8042, 07.02.2006 pm 8074, 14.02.2006 am 21.02.2006 pm 07.03.2006 pm
-7745
-8142, 14 .02.2006 pm 8181
-8311
-8379
-Le Conseil d'Etat, dans son arrêté du 15 août 2006 a ﬁxé l'entrée en vigueur de la loi au 1er septembre 2006, à l'exception des art.
-6, al. 3, 25, 26, 32, 49, 50, al. 1 et 67, al. 1, dont l'entrée en vigueur a été ﬁxée au 1er novembre 2006 (FAO 31.10.2006), l'art 26
-ayant été annulé par arrêté du 14 septembre 2006 (FAO 19.09.2006).Cette loi a fait l'objet en date du 12 avril 2006 d'une requête
-auprès de la Cour constitutionnelle (FAO 21.04.2006) , qui l'a partiellement admise dans un arrêt du 14 septembre 2006
-(annulation de l'art. 26)) (FAO 19.09.2006).
+###### Art. 22 Obligation de renseigner[^9]
 
-142.21-00
-lien vers version 0
+<sup>1</sup> Les bénéficiaires de l'assistance sont tenus de fournir des renseignements complets sur leur situation personnelle et financière et d'autoriser l'autorité compétente à prendre des informations à leur sujet. Ils doivent signaler sans retard tout changement de leur situation pouvant entraîner la réduction ou la suppression de l'assistance.
 
-intr. diff. le 07.03.2006
+<sup>2</sup> Les autorités administratives communales et cantonales, les employeurs et les organismes s'occupant des bénéficiaires fournissent gratuitement à l'établissement les renseignements et pièces nécessaires à la détermination de l'assistance.
 
-(RA/FAO 24.03.2006)
+###### Art. 23 Subsidiarité
 
-ev le 01.09.2006
+<sup>1</sup> L'assistance aux demandeurs d'asile est accordée à titre subsidiaire.
 
-Art. Alinéa(s)
-Introduction
-6 3
-25
+<sup>2</sup> Dès que le bénéficiaire des prestations acquiert un revenu ou perçoit des prestations d'assurances sociales ou de tiers, il lui incombe de contribuer financièrement à la couverture des prestations que l'Etat ou l'établissement lui fournissent.
 
-Introduction
+###### Art. 24 Restitution
 
-26
-32
+<sup>1</sup> L'assistance fournie indûment aux demandeurs d'asile doit être restituée.
 
-Introduction Cet article a été annulé par arrêt du 14.09.2006 de la Cour
-constitutionnelle (FAO 19.09.2006)
-Introduction
+<sup>2</sup> La restitution ne peut être exigée si le demandeur d'asile était de bonne foi et si elle le mettrait dans une situation financière difficile.
 
-49
+<sup>3</sup> Lorsqu'il constate que des prestations ont été fournies indûment, l'établissement fixe le montant à restituer et le réclame, par voie de décision, auprès de la personne concernée.
 
-Introduction
+<sup>4</sup> La décision entrée en force de l'établissement est assimilée à un jugement exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite[^10] .
 
-50
+###### Art. 25 Prescription[^11]
 
-Introduction
+<sup>1</sup> L'obligation de restitution se prescrit par dix ans à compter du jour où la dernière prestation a été fournie.
 
-67 1
+<sup>2</sup> Lorsqu'un demandeur d'asile a induit en erreur l'autorité compétente sur sa situation financière, le délai de prescription court dès que l'erreur a été découverte. Toutefois la prescription est acquise dans tous les cas après vingt ans à compter du jour où la dernière prestation a été fournie.
 
-Introduction
+###### Art. 26
 
-142.21-01
-lien vers version 1
+<sup>1</sup> ...[^12]
 
-Art.
-74
+###### Art. 27 Subrogation
 
-Alinéa(s)
-1
+<sup>1</sup> Le demandeur d'asile qui a déposé ou qui dépose une demande de prestations d'assurances sociales ou privées ou d'avances sur pensions alimentaires en informe sans délai l'établissement. Si les prestations d'assurance sont octroyées rétroactivement, le bénéficiaire est tenu de rembourser les prestations perçues au titre de l'assistance durant la période concernée.
 
-modif. en bloc le 12.06.2007
+<sup>2</sup> L'établissement est subrogé dans les droits du demandeur d'asile à concurrence du coût des prestations qu'il a fournies.
 
-Modification
+## Chapitre II Prestations en nature
 
-(RA/FAO 29.06.2007)
-lien vers texte FAO
+### Section I Hébergement
 
-lien vers article
+###### Art. 28 Principe[^13]
 
-ev le 01.01.2008
+<sup>1</sup> Les demandeurs d'asile sont en principe hébergés dans des centres d'accueil ou dans des appartements.
 
-(RA/FAO 15.08.2006)
+<sup>2</sup> En cas d'afflux massif et inattendu de demandeurs d'asile, le département peut ordonner l'ouverture d'abris de protection civile afin d'héberger temporairement les personnes visées à l'article 2.
 
-lien vers
-article
-lien vers
-article
-lien vers
-article
+###### Art. 29 Recherche de logements
 
-historique
-article
-historique
-article
-historique
-article
+<sup>1</sup> Les communes de plus de 2'000 habitants doivent collaborer avec l'établissement à la recherche de possibilités d'hébergement sur leur territoire.
 
-lien vers
-article
-lien vers
-article
-lien vers
-article
-lien vers
-article
+<sup>2</sup> Dans des cas exceptionnels, l'établissement peut, avec l'accord du département solliciter la collaboration de communes de moins de 2'000 habitants.
 
-historique
-article
-historique
-article
-historique
-article
-historique
-article
+###### Art. 30 Relation d'hébergement
 
-(RA/FAO 21.08.2007)
-lien vers texte FAO
+<sup>1</sup> L'hébergement des demandeurs d'asile fait l'objet d'une décision de l'établissement.
 
-historique article
+<sup>2</sup> La décision fixe le lieu, le début et la fin de l'hébergement, ainsi que ses modalités.
 
-142.21
+###### Art. 31 Prolongation de l'hébergement et expulsion[^14]
 
-Tableau des commentaires (LARA)
+<sup>1</sup> Lorsque l'assistance prend fin, l'établissement peut, par décision et moyennant indemnité, prolonger la durée de l'hébergement jusqu'à trois mois.
 
-lien vers acte en vigueur
+<sup>2</sup> L'établissement peut expulser les personnes qui demeurent dans ses locaux malgré la fin de la relation d'hébergement. Il peut faire appel à la force publique si nécessaire.
 
-Loi sur l'aide aux requérants d'asile et à certaines catégories
-d'étrangers (LARA)
-du 07.03.2006
-Préambule
-Comm. A :
-Comm. B :
+###### Art. 32 Contrôle
 
-Art. 1
+<sup>1</sup> Pendant toute la durée de l'hébergement, l'établissement veille à ce que l'utilisation des locaux qu'il met à disposition soit conforme à la législation en matière d'aménagement du territoire et des constructions[^15] , ainsi qu'à la décision d'hébergement. A cet effet, il est habilité à effectuer des contrôles.
 
-lien vers article
+<sup>2</sup> Des visites non annoncées des locaux sont possibles.
 
-Comm. A :
+###### Art. 33 Surveillance
 
-Art. 3
+<sup>1</sup> L'établissement assure la surveillance des centres d'accueil qu'il gère. Il peut confier cette tâche à un tiers.
 
-lien vers article
+<sup>2</sup> En cas de trouble ou de suspicion d'infraction pénale à l'intérieur d'un centre d'accueil ou de locaux qu'il met à disposition, l'établissement peut faire appel à la force publique pour constater les faits et rétablir l'ordre.
 
-Comm. A :
-Comm. B :
-Comm. C :
-Comm. D :
+### Section II Encadrement médico-sanitaire
 
-Art. 6
+#### Sous-section I Assurance-maladie
 
-lien vers article
+###### Art. 34 Affiliation
 
-Comm. A :
+<sup>1</sup> Le département en charge de la santé conclut des conventions avec un ou plusieurs assureurs concernant l'affiliation à l'assurance-maladie et accidents des demandeurs d'asile partiellement ou totalement assistés.
 
-Art. 16
+<sup>2</sup> A défaut de convention, il veille à affilier les demandeurs d'asile auprès d'un ou plusieurs assureurs autorisés à pratiquer dans le canton au sens de l'article 13 de la loi fédérale sur l'assurance-maladie[^16] .
 
-lien vers article
+<sup>3</sup> Il peut confier l'affiliation et la gestion des dossiers qui en découlent à un tiers.
 
-Comm. A :
+###### Art. 35 Mutations et annonces de sinistres[^17]
 
-Art. 19
+<sup>1</sup> L'établissement représente les demandeurs d'asile dans le système d'affiliation de l'assurance-maladie obligatoire. A ce titre, il doit veiller à ce que ces derniers soient assurés et annoncer à l'assureur ou au tiers désigné conformément à l'article précédent toutes les mutations des situations ayant un impact sur les conditions d'assurance, ainsi que les cas d'accident survenus au sein de la population qu'elle assiste.
 
-lien vers article
+#### Sous-section II Soins infirmiers et médicaux
 
-Comm. A :
+###### Art. 36 Principe
 
-Art. 24
+<sup>1</sup> Le département en charge de la santé organise la prise en charge médicale des demandeurs d'asile.
 
-lien vers article
+<sup>2</sup> Il peut déléguer cette tâche à des tiers.
 
-Comm. A :
+###### Art. 37 Accès aux fournisseurs de soins
 
-Art. 26
+<sup>1</sup> Le département en charge de la santé organise l'accès des demandeurs d'asile aux fournisseurs de prestations.
 
-lien vers article
+<sup>2</sup> Il peut en particulier instituer des réseaux de soins infirmiers et de médecins de premier recours auxquels les demandeurs d'asile devront s'adresser en cas de maladie ou d'accident.
 
-Comm. A :
+### Section III Accompagnement social
 
-Art. 32
+###### Art. 38 Principe
 
-lien vers article
+<sup>1</sup> L'établissement assure l'accompagnement social des demandeurs d'asile.
 
-Comm. A :
+<sup>2</sup> A ce titre, il offre notamment les prestations suivantes :
 
-Art. 34
+- information sur les droits et devoirs des demandeurs d'asile dès leur arrivée dans le canton;
+- assistance à l'intégration;
+- aide et conseils dans la résolution de problèmes particuliers;
+- assistance dans la recherche d'emplois.
 
-lien vers article
+###### Art. 39 Programmes d'occupation et de formation
 
-Comm. A :
+<sup>1</sup> L'établissement peut organiser des programmes d'occupation et de formation pour les demandeurs d'asile.
 
-Art. 48
+<sup>2</sup> Ces derniers y participent en fonction de leurs besoins et aptitudes, ainsi que des disponibilités offertes par les programmes d'occupation et de formation.
 
-lien vers article
+### Section IV Autres prestations en nature
 
-Comm. A :
+###### Art. 40 Principe
 
-en vigueur
+<sup>1</sup> L'établissement peut octroyer d'autres prestations en nature aux demandeurs d'asile, en conformité avec les normes d'assistance fixées par le Conseil d'Etat.
 
-Art. 54
+<sup>2</sup> Ces prestations comprennent notamment la fourniture de vêtements ou de meubles aux personnes concernées.
 
-lien vers article
+###### Art. 41 Restitution
 
-Comm. A :
+<sup>1</sup> Lorsque l'assistance prend fin, l'établissement peut exiger la restitution de certaines prestations en nature qu'elle a fournies.
 
-Art. 63
+## Chapitre III Prestations financières
 
-lien vers article
+###### Art. 42 Forme des prestations
 
-Comm. A :
+<sup>1</sup> Les prestations financières sont en principe servies sous forme de forfaits.
 
-Art. 66
+<sup>2</sup> Des prestations supplémentaires peuvent être prévues pour couvrir des charges particulières liées notamment à l'état de santé ou à la situation familiale du requérant.
 
-lien vers article
+###### Art. 43 Dessaisissement
 
-Comm. A :
+<sup>1</sup> Celui qui se dessaisit de sa fortune et se trouve de ce fait dans l'indigence pourra se voir refuser toute prestation financière ou n'obtenir que des prestations réduites.
 
-Art. 68
+# Titre IV Assistance aux mineurs non accompagnés
 
-lien vers article
+###### Art. 44 Forme
 
-Comm. A :
+<sup>1</sup> Sous réserve des dispositions du présent titre, les mineurs non accompagnés ont droit aux mêmes prestations d'assistance que les demandeurs d'asile.
 
-Art. 69
+###### Art. 45 Hébergement[^18]
 
-lien vers article
+<sup>1</sup> L'établissement gère, en conformité avec les exigences de la convention internationale relative aux droits de l'enfant, des structures adaptées à la prise en charge des mineurs non accompagnés placés par l'Office du tuteur général, quel que soit leur statut.
 
-Comm. A :
+###### Art. 46 Collaboration avec le département en charge de la protection de la jeunesse[^19]
 
-Art. 71
+<sup>1</sup> Dans l'exécution de sa mission d'assistance à l'égard des mineurs non accompagnés, l'établissement collabore avec l'Office du tuteur général et le département en charge de la protection de la jeunesse.
 
-lien vers article
+###### Art. 47 Mesures tutélaires[^20]
 
-Comm. A :
+<sup>1</sup> Le département annonce sans délai à l'autorité tutélaire compétente l'arrivée d'un mineur non accompagné dans le canton. Il en informe l'Office du tuteur général.
+
+###### Art. 48 Loi sur la protection des mineurs
+
+<sup>1</sup> Pour le surplus, la loi sur la protection des mineurs[^21] est applicable aux mineurs non accompagnés.
+
+# Titre V Aide aux personnes séjournant illégalement sur territoire vaudois[^22]
+
+###### Art. 49 Principe[^23]
+
+<sup>1</sup> Les personnes séjournant illégalement sur territoire vaudois ont droit à l'aide d'urgence, si elles se trouvent dans une situation de détresse et ne sont pas en mesure de subvenir à leur entretien.
+
+###### Art. 50 Compétences
+
+<sup>1</sup> Le département décide de l'octroi de l'aide d'urgence.
+
+<sup>2</sup> L'établissement exécute les décisions rendues par le département dans ce domaine.
+
+###### Art. 51 Identification
+
+<sup>1</sup> Les personnes visées à l'article 49 doivent s'annoncer auprès du département.
+
+<sup>2</sup> Celui-ci peut prendre toute mesure utile à l'identification de ces personnes, notamment relever ses empreintes digitales.
+
+# Titre VI Aide au retour
+
+###### Art. 52 Compétence
+
+<sup>1</sup> Le département exécute les mesures d'aide au retour décidées par la Confédération.
+
+<sup>2</sup> Il peut en outre mettre sur pied des programmes cantonaux ou participer au nom du canton à des programmes intercantonaux dans ce domaine.
+
+<sup>3</sup> Dans l'exécution de ces tâches, il peut collaborer avec des organisations internationales, gouvernementales ou non gouvernementales.
+
+###### Art. 53 Bénéficiaires
+
+<sup>1</sup> Les programmes d'aide au retour au sens de l'article précédent peuvent concerner toutes les personnes visées par la présente loi.
+
+# Titre VII Financement
+
+## Chapitre I Subventions fédérales
+
+###### Art. 54 Compétence
+
+<sup>1</sup> Le département vérifie et transmet les demandes de subventionnement et les décomptes aux autorités fédérales.
+
+<sup>2</sup> Il perçoit l'intégralité des subventions versées au canton conformément à la LAsi[^1] et les répartit entre les différentes entités qui accomplissent les tâches pour lesquelles les subventions sont octroyées.
+
+## Chapitre II Subventionnement de l'établissement
+
+### Section I En général
+
+###### Art. 55 Principe
+
+<sup>1</sup> L'établissement perçoit une subvention annuelle composée de :
+
+- la part des subventions fédérales afférente aux tâches qui lui sont confiées;
+- une subvention cantonale destinée à financer les tâches non financées par la Confédération.
+
+###### Art. 56 Objet de la subvention
+
+<sup>1</sup> La subvention couvre :
+
+- les prestations financières fournies par l'établissement aux personnes qui lui sont confiées;
+- les frais liés à l'hébergement et à l'encadrement en lien direct avec l'octroi des prestations fournies par l'établissement;
+- les frais de fonctionnement de l'établissement.
+
+###### Art. 57 Forme
+
+<sup>1</sup> La subvention est octroyée sur la base d'une convention conclue chaque année entre le Conseil d'Etat et l'établissement.
+
+<sup>2</sup> Si les parties ne parviennent pas à s'entendre, la subvention est fixée par décision du Conseil d'Etat.
+
+### Section II Procédure
+
+###### Art. 58 Evaluation du nombre de requérants
+
+<sup>1</sup> Sur la base des indications fournies par la Confédération, le département communique chaque année à l'établissement une estimation du nombre de personnes qu'il devra assister ou aider pour l'année à venir.
+
+###### Art. 59 Elaboration de la convention
+
+<sup>1</sup> Sur la base des prévisions fournies par le département, l'établissement présente au Conseil d'Etat une estimation de l'ensemble de ses frais au sens de l'article 56.
+
+<sup>2</sup> Les frais visés à l'article 56, 1er tiret de la présente loi sont calculés par le département en fonction du nombre prévisible de demandeurs d'asile et des normes d'assistance.
+
+<sup>3</sup> La part de la subvention couvrant les frais visés à l'article 56, 2e et 3e tiret de la présente loi est fixée d'entente avec l'établissement, notamment au regard des derniers comptes de celui-ci.
+
+<sup>4</sup> L'établissement est tenu de fournir tout renseignement et document utile à l'examen de sa proposition par le département.
+
+### Section III Modalités de versement et suivi
+
+###### Art. 60 Modalités de versement
+
+<sup>1</sup> Au début de chaque trimestre, l'établissement remet au département un état de son personnel, de son parc immobilier et des personnes auxquelles l'établissement a prodigué l'assistance ou l'aide d'urgence.
+
+<sup>2</sup> Sur cette base, le département verse périodiquement à l'établissement le montant lui permettant de couvrir les frais mentionnés à l'article 56.
+
+###### Art. 61 Adaptation de la subvention en cours d'année
+
+<sup>1</sup> Si le nombre de personnes effectivement confiées à l'établissement diffère de celui fixé par le département pour le calcul de la subvention, cette dernière peut être adaptée en cours d'année.
+
+<sup>2</sup> L'adaptation a lieu immédiatement pour les frais visés à l'article 56, 1er tiret.
+
+<sup>3</sup> Pour les frais mentionnés à l'article 56, 2e tiret, la convention fixe les modalités d'adaptation, en particulier le taux de variation au-delà duquel une adaptation est exigée et le délai dans lequel elle doit avoir lieu.
+
+<sup>4</sup> La subvention relative aux frais visés à l'article 56, 3e tiret n'est pas adaptée en cours d'année.
+
+###### Art. 62 Bénéfice/déficit
+
+<sup>1</sup> Le bénéfice ou le déficit éventuel enregistré par les comptes de l'établissement est porté à un fonds d'égalisation.
+
+<sup>2</sup> Le Grand Conseil fixe par décret la dotation initiale dudit fonds.
+
+<sup>3</sup> Si le montant figurant dans le fonds est supérieur à 5 % de la subvention pour l'année en cours, l'excédent est versé à l'Etat.
+
+<sup>4</sup> Le déficit du fonds est supporté par l'Etat, en sus de la subvention annuelle.
+
+###### Art. 63 Participation des communes[^24]
+
+<sup>1</sup> La répartition entre l'Etat et les communes des dépenses et revenus engagés en vertu du présent titre ainsi que des articles 7 et 34 à 37 de la présente loi s'effectue selon les principes établis dans la loi sur l'organisation et le financement de la politique sociale[^25] .
+
+# Titre VIII Contrôle
+
+###### Art. 64 Budget et comptes de l'établissement
+
+<sup>1</sup> Le Conseil d'Etat adopte le budget et les comptes de l'établissement.
+
+<sup>2</sup> Dans le cadre de l'adoption des comptes, le Conseil d'Etat est nanti du rapport rédigé par l'organe de révision de l'établissement.
+
+###### Art. 65 Rapport périodique
+
+<sup>1</sup> L'établissement rapporte périodiquement, mais au moins deux fois par an, au département sur son activité et sur l'utilisation de la subvention.
+
+<sup>2</sup> Dans ce cadre, il présente notamment :
+
+- un état de l'adaptation de ses structures aux variations du nombre de personnes qui lui sont confiées;
+- un état de l'utilisation du budget de l'établissement et de la subvention octroyée à une date donnée.
+
+<sup>3</sup> La convention de subventionnement règle les modalités et la périodicité de remise du rapport. Elle fait l'objet d'une évaluation régulière par le département.
+
+###### Art. 66 Suppression, réduction et restitution de la subvention cantonale
+
+<sup>1</sup> L'article 30 de la loi sur les subventions[^26] n'est pas applicable à la subvention octroyée à l'établissement.
+
+# Titre IX Transmission de données personelles
+
+###### Art. 67 Accès[^27]
+
+<sup>1</sup> Dans le cadre de l'exécution des tâches qui lui sont confiées par la présente loi, l'établissement a accès aux données gérées par les autorités fédérales et cantonales concernant les personnes auxquelles il apporte aide d'urgence ou assistance.
+
+<sup>2</sup> Ces données demeurent la propriété exclusive des autorités dont elles émanent.
+
+###### Art. 68 Traitement des données[^28]
+
+<sup>1</sup> Les données transmises à l'établissement en vertu de l'article 67 sont traitées confidentiellement.
+
+<sup>2</sup> Pour le surplus, la loi sur les fichiers informatiques et la protection des données personnelles[^29] est applicable au traitement des données transmises à l'établissement.
+
+# Titre X Sanctions et voies de droit
+
+## Chapitre I Sanctions
+
+###### Art. 69 Réduction de l'assistance
+
+<sup>1</sup> L'assistance aux demandeurs d'asile et aux mineurs non accompagnés peut être modifiée, limitée ou réduite à l'aide d'urgence dans les cas prévus par la LAsi[^1] .
+
+<sup>2</sup> L'aide d'urgence ne peut être réduite.
+
+###### Art. 70 Compétence
+
+<sup>1</sup> L'établissement est compétent pour prononcer les sanctions prévues à l'article précédent.
+
+###### Art. 71 Contravention[^30]
+
+<sup>1</sup> Celui qui contrevient aux dispositions de la présente loi ou de ses dispositions d'exécution est passible d'une amende de dix mille francs au plus.
+
+<sup>2</sup> Ces infractions sont réprimées conformément à la loi sur les contraventions[^31] .
+
+## Chapitre II Voies de droit
+
+###### Art. 72 Opposition
+
+<sup>1</sup> Les décisions rendues par le directeur ou par un cadre supérieur de l'établissement en application de la présente loi peuvent faire l'objet d'une opposition auprès du directeur de l'établissement.
+
+<sup>2</sup> L'opposition doit être formée par écrit dans les dix jours dès notification de la décision.
+
+<sup>3</sup> Le directeur statue à bref délai sur l'opposition.
+
+###### Art. 73 Recours au département[^32]
+
+<sup>1</sup> Les décisions sur opposition rendues par le directeur de l'établissement peuvent faire l'objet d'un recours au département.
+
+<sup>2</sup> Le recours doit être formé par écrit dans les vingt jours dès notification de la décision sur opposition. Il doit être motivé.
+
+###### Art. 74 Recours de droit administratif[^33]
+
+<sup>1</sup> Les décisions rendues par le département en application de la présente loi, en première instance ou sur recours, peuvent faire l'objet d'un recours à la Cour de droit administratif et public.
+
+# Titre XI Dispositions transitoires et finales
+
+###### Art. 75 Création de l'établissement
+
+<sup>1</sup> L'établissement reprend les actifs et passifs de la Fondation vaudoise pour l'accueil des requérants d'asile (FAREAS) au 1er janvier 2008.
+
+<sup>2</sup> Pour les années 2006 et 2007, les compétences attribuées à l'établissement par la présente loi sont exercées par la FAREAS.
+
+<sup>3</sup> Durant cette période, l'article 17, les titres VII à X de la présente loi sont applicables à la FAREAS.
+
+<sup>4</sup> Le Conseil d'Etat nomme le directeur de la FAREAS, organe suprême de cette dernière.
+
+###### Art. 76 Evaluation
+
+<sup>1</sup> La présente loi fait l'objet d'une évaluation dans les 5 ans dès son entrée en vigueur.
+
+###### Art. 77 Entrée en vigueur
+
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte, conformément à l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
+
+[^1]: Loi sur l’asile du 26.06.1998 (RS 142.31)
+[^2]: Historique: Modif. 5 du 26.11.2019 (Introduction Al. 1, 6; entrée en vigueur au 01.01.2022; Introduction Art. 5, Al. 1, Tiret 5; entrée en vigueur au 01.01.2022; Introduction Art. 10, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 18a; entrée en vigueur au 01.01.2022; Introduction Art. 22, Al. 1bis,1quater,1ter,3,4; entrée en vigueur au 01.01.2022; Introduction Art. 22a; entrée en vigueur au 01.01.2022; Introduction Art. 22b; entrée en vigueur au 01.01.2022; Introduction Art. 25, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 28, Al. 3-8; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 51a; entrée en vigueur au 01.01.2022; Introduction Art. 68a; entrée en vigueur au 01.01.2022; Introduction Art. 68b; entrée en vigueur au 01.01.2022; Introduction Art. 68c; entrée en vigueur au 01.01.2022; Introduction Art. 68d; entrée en vigueur au 01.01.2022)
+[^3]: Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
+[^4]: Historique: Modif. 5 du 26.11.2019 (Introduction Art. 2, Al. 1, 6; entrée en vigueur au 01.01.2022; Introduction Al. 1, Tiret 5; entrée en vigueur au 01.01.2022; Introduction Art. 10, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 18a; entrée en vigueur au 01.01.2022; Introduction Art. 22, Al. 1bis,1quater,1ter,3,4; entrée en vigueur au 01.01.2022; Introduction Art. 22a; entrée en vigueur au 01.01.2022; Introduction Art. 22b; entrée en vigueur au 01.01.2022; Introduction Art. 25, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 28, Al. 3-8; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 51a; entrée en vigueur au 01.01.2022; Introduction Art. 68a; entrée en vigueur au 01.01.2022; Introduction Art. 68b; entrée en vigueur au 01.01.2022; Introduction Art. 68c; entrée en vigueur au 01.01.2022; Introduction Art. 68d; entrée en vigueur au 01.01.2022)
+[^5]: Ordonnance 2 du 11.08.1999 sur l'asile relative au financement (RS 142.312)
+[^6]: Historique: Modif. 5 du 26.11.2019 (Introduction Art. 2, Al. 1, 6; entrée en vigueur au 01.01.2022; Introduction Art. 5, Al. 1, Tiret 5; entrée en vigueur au 01.01.2022; Introduction Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 18a; entrée en vigueur au 01.01.2022; Introduction Art. 22, Al. 1bis,1quater,1ter,3,4; entrée en vigueur au 01.01.2022; Introduction Art. 22a; entrée en vigueur au 01.01.2022; Introduction Art. 22b; entrée en vigueur au 01.01.2022; Introduction Art. 25, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 28, Al. 3-8; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 51a; entrée en vigueur au 01.01.2022; Introduction Art. 68a; entrée en vigueur au 01.01.2022; Introduction Art. 68b; entrée en vigueur au 01.01.2022; Introduction Art. 68c; entrée en vigueur au 01.01.2022; Introduction Art. 68d; entrée en vigueur au 01.01.2022)
+[^7]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[^8]: Il s'agit d'un règlement du 7 janvier 2010 d'organisation de l'Etablissement vaudois d'accueil des migrants, approuvé par le Conseil d'Etat dans sa séance du 17 mars 2010 et disponiible auprès du Service de la population.
+[^9]: Historique: Modif. 5 du 26.11.2019 (Introduction Art. 2, Al. 1, 6; entrée en vigueur au 01.01.2022; Introduction Art. 5, Al. 1, Tiret 5; entrée en vigueur au 01.01.2022; Introduction Art. 10, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 18a; entrée en vigueur au 01.01.2022; Modification Al. 1; entrée en vigueur au 01.01.2022; Introduction Al. 1bis,1quater,1ter,3,4; entrée en vigueur au 01.01.2022; Introduction Art. 22a; entrée en vigueur au 01.01.2022; Introduction Art. 22b; entrée en vigueur au 01.01.2022; Introduction Art. 25, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 28, Al. 3-8; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 51a; entrée en vigueur au 01.01.2022; Introduction Art. 68a; entrée en vigueur au 01.01.2022; Introduction Art. 68b; entrée en vigueur au 01.01.2022; Introduction Art. 68c; entrée en vigueur au 01.01.2022; Introduction Art. 68d; entrée en vigueur au 01.01.2022)
+[^10]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+[^11]: Historique: Modif. 5 du 26.11.2019 (Introduction Art. 2, Al. 1, 6; entrée en vigueur au 01.01.2022; Introduction Art. 5, Al. 1, Tiret 5; entrée en vigueur au 01.01.2022; Introduction Art. 10, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 18a; entrée en vigueur au 01.01.2022; Introduction Art. 22, Al. 1bis,1quater,1ter,3,4; entrée en vigueur au 01.01.2022; Introduction Art. 22a; entrée en vigueur au 01.01.2022; Introduction Art. 22b; entrée en vigueur au 01.01.2022; Modification Al. 2; entrée en vigueur au 01.01.2022; Introduction Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 28, Al. 3-8; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 51a; entrée en vigueur au 01.01.2022; Introduction Art. 68a; entrée en vigueur au 01.01.2022; Introduction Art. 68b; entrée en vigueur au 01.01.2022; Introduction Art. 68c; entrée en vigueur au 01.01.2022; Introduction Art. 68d; entrée en vigueur au 01.01.2022)
+[^12]: L'art. 26 a été annulé par arrêt de la Cour constitutionnellle du 14.09.2006 (FAO 22.09.2006 ; CCST.2006.004).
+[^13]: Historique: Modif. 5 du 26.11.2019 (Introduction Art. 2, Al. 1, 6; entrée en vigueur au 01.01.2022; Introduction Art. 5, Al. 1, Tiret 5; entrée en vigueur au 01.01.2022; Introduction Art. 10, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 18a; entrée en vigueur au 01.01.2022; Introduction Art. 22, Al. 1bis,1quater,1ter,3,4; entrée en vigueur au 01.01.2022; Introduction Art. 22a; entrée en vigueur au 01.01.2022; Introduction Art. 22b; entrée en vigueur au 01.01.2022; Introduction Art. 25, Al. 3; entrée en vigueur au 01.01.2022; Modification Al. 2; entrée en vigueur au 01.01.2022; Introduction Al. 3-8; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 51a; entrée en vigueur au 01.01.2022; Introduction Art. 68a; entrée en vigueur au 01.01.2022; Introduction Art. 68b; entrée en vigueur au 01.01.2022; Introduction Art. 68c; entrée en vigueur au 01.01.2022; Introduction Art. 68d; entrée en vigueur au 01.01.2022) / Modif. 6 du 25.03.2025 (Modification Al. 2; entrée en vigueur au 01.07.2025; Introduction Al. 2, a-b; entrée en vigueur au 01.07.2025; Modification Al. 3-4; entrée en vigueur au 01.07.2025; Modification Al. 4, a-b; entrée en vigueur au 01.07.2025; Introduction Al. 4, c; entrée en vigueur au 01.07.2025; Introduction Al. 4bis; entrée en vigueur au 01.07.2025; Modification Al. 7; entrée en vigueur au 01.07.2025; Introduction Al. 7bis,9; entrée en vigueur au 01.07.2025)
+[^14]: Historique: Modif. 5 du 26.11.2019 (Introduction Art. 2, Al. 1, 6; entrée en vigueur au 01.01.2022; Introduction Art. 5, Al. 1, Tiret 5; entrée en vigueur au 01.01.2022; Introduction Art. 10, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 18a; entrée en vigueur au 01.01.2022; Introduction Art. 22, Al. 1bis,1quater,1ter,3,4; entrée en vigueur au 01.01.2022; Introduction Art. 22a; entrée en vigueur au 01.01.2022; Introduction Art. 22b; entrée en vigueur au 01.01.2022; Introduction Art. 25, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 28, Al. 3-8; entrée en vigueur au 01.01.2022; Introduction Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 51a; entrée en vigueur au 01.01.2022; Introduction Art. 68a; entrée en vigueur au 01.01.2022; Introduction Art. 68b; entrée en vigueur au 01.01.2022; Introduction Art. 68c; entrée en vigueur au 01.01.2022; Introduction Art. 68d; entrée en vigueur au 01.01.2022)
+[^15]: Voir l'ensemble de la section 700
+[^16]: Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+[^17]: Historique: Modif. 5 du 26.11.2019 (Introduction Art. 2, Al. 1, 6; entrée en vigueur au 01.01.2022; Introduction Art. 5, Al. 1, Tiret 5; entrée en vigueur au 01.01.2022; Introduction Art. 10, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 18a; entrée en vigueur au 01.01.2022; Introduction Art. 22, Al. 1bis,1quater,1ter,3,4; entrée en vigueur au 01.01.2022; Introduction Art. 22a; entrée en vigueur au 01.01.2022; Introduction Art. 22b; entrée en vigueur au 01.01.2022; Introduction Art. 25, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 28, Al. 3-8; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 3; entrée en vigueur au 01.01.2022; Modification Al. 1; entrée en vigueur au 01.01.2022; Introduction Art. 51a; entrée en vigueur au 01.01.2022; Introduction Art. 68a; entrée en vigueur au 01.01.2022; Introduction Art. 68b; entrée en vigueur au 01.01.2022; Introduction Art. 68c; entrée en vigueur au 01.01.2022; Introduction Art. 68d; entrée en vigueur au 01.01.2022)
+[^18]: Historique: Modif. 4 du 29.05.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013)
+[^19]: Historique: Modif. 4 du 29.05.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013)
+[^20]: Historique: Modif. 4 du 29.05.2012 (Modification Art. 47; entrée en vigueur au 01.01.2013)
+[^21]: Loi du 04.05.2004 sur la protection des mineurs (BLV 850.41)
+[^22]: Historique: Modif. 5 du 26.11.2019 (Modification ; entrée en vigueur au 01.01.2022)
+[^23]: Historique: Modif. 5 du 26.11.2019 (Introduction Art. 2, Al. 1, 6; entrée en vigueur au 01.01.2022; Introduction Art. 5, Al. 1, Tiret 5; entrée en vigueur au 01.01.2022; Introduction Art. 10, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 18a; entrée en vigueur au 01.01.2022; Introduction Art. 22, Al. 1bis,1quater,1ter,3,4; entrée en vigueur au 01.01.2022; Introduction Art. 22a; entrée en vigueur au 01.01.2022; Introduction Art. 22b; entrée en vigueur au 01.01.2022; Introduction Art. 25, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 28, Al. 3-8; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 3; entrée en vigueur au 01.01.2022; Modification Al. 1; entrée en vigueur au 01.01.2022; Introduction Art. 51a; entrée en vigueur au 01.01.2022; Introduction Art. 68a; entrée en vigueur au 01.01.2022; Introduction Art. 68b; entrée en vigueur au 01.01.2022; Introduction Art. 68c; entrée en vigueur au 01.01.2022; Introduction Art. 68d; entrée en vigueur au 01.01.2022)
+[^24]: Historique: Modif. 3 du 15.06.2010 (Modification Art. 63; entrée en vigueur au 01.01.2011)
+[^25]: Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
+[^26]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
+[^27]: Historique: Modif. 5 du 26.11.2019 (Introduction Art. 2, Al. 1, 6; entrée en vigueur au 01.01.2022; Introduction Art. 5, Al. 1, Tiret 5; entrée en vigueur au 01.01.2022; Introduction Art. 10, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 18a; entrée en vigueur au 01.01.2022; Introduction Art. 22, Al. 1bis,1quater,1ter,3,4; entrée en vigueur au 01.01.2022; Introduction Art. 22a; entrée en vigueur au 01.01.2022; Introduction Art. 22b; entrée en vigueur au 01.01.2022; Introduction Art. 25, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 28, Al. 3-8; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 51a; entrée en vigueur au 01.01.2022; Abrogation tArt; entrée en vigueur au 01.01.2022; Abrogation Al. 1-2; entrée en vigueur au 01.01.2022; Introduction Art. 68a; entrée en vigueur au 01.01.2022; Introduction Art. 68b; entrée en vigueur au 01.01.2022; Introduction Art. 68c; entrée en vigueur au 01.01.2022; Introduction Art. 68d; entrée en vigueur au 01.01.2022)
+[^28]: Historique: Modif. 5 du 26.11.2019 (Introduction Art. 2, Al. 1, 6; entrée en vigueur au 01.01.2022; Introduction Art. 5, Al. 1, Tiret 5; entrée en vigueur au 01.01.2022; Introduction Art. 10, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 18a; entrée en vigueur au 01.01.2022; Introduction Art. 22, Al. 1bis,1quater,1ter,3,4; entrée en vigueur au 01.01.2022; Introduction Art. 22a; entrée en vigueur au 01.01.2022; Introduction Art. 22b; entrée en vigueur au 01.01.2022; Introduction Art. 25, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 28, Al. 3-8; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 51a; entrée en vigueur au 01.01.2022; Abrogation tArt; entrée en vigueur au 01.01.2022; Abrogation Al. 1-2; entrée en vigueur au 01.01.2022; Introduction Art. 68a; entrée en vigueur au 01.01.2022; Introduction Art. 68b; entrée en vigueur au 01.01.2022; Introduction Art. 68c; entrée en vigueur au 01.01.2022; Introduction Art. 68d; entrée en vigueur au 01.01.2022)
+[^29]: Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
+[^30]: Historique: Modif. 5 du 26.11.2019 (Introduction Art. 2, Al. 1, 6; entrée en vigueur au 01.01.2022; Introduction Art. 5, Al. 1, Tiret 5; entrée en vigueur au 01.01.2022; Introduction Art. 10, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 18a; entrée en vigueur au 01.01.2022; Introduction Art. 22, Al. 1bis,1quater,1ter,3,4; entrée en vigueur au 01.01.2022; Introduction Art. 22a; entrée en vigueur au 01.01.2022; Introduction Art. 22b; entrée en vigueur au 01.01.2022; Introduction Art. 25, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 28, Al. 3-8; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 51a; entrée en vigueur au 01.01.2022; Introduction Art. 68a; entrée en vigueur au 01.01.2022; Introduction Art. 68b; entrée en vigueur au 01.01.2022; Introduction Art. 68c; entrée en vigueur au 01.01.2022; Introduction Art. 68d; entrée en vigueur au 01.01.2022; Modification tArt; entrée en vigueur au 01.01.2022; Modification Al. 1-2; entrée en vigueur au 01.01.2022)
+[^31]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^32]: Historique: Modif. 2 du 28.10.2008 (Abrogation Al. 2; entrée en vigueur au 01.01.2009)
+[^33]: Historique: Modif. 1 du 12.06.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 2 du 28.10.2008 (Modification Art. 74; entrée en vigueur au 01.01.2009)
+[^34]: Code des obligations du 30 mars 1911, RS 220
+[^35]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^36]: Convention des Nations Unies du 20.11.1989 relative aux droits de l'enfant (RS 0.107)
+[^37]: Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
+[^38]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^39]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[^40]: Loi fédérale du 16.12.2005 sur les étrangers et l'intégration (RS 142.20)
+[^41]: Voir l'organigramme de l'Etat de Vaud
