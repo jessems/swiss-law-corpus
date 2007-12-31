@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "866.1.1"
 title: "Gesetz über die Beschäftigung und die Arbeitslosenhilfe"
 lang: "de"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/23591/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/23593/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5350"
 format: "pdf"
 ---
@@ -162,8 +162,9 @@ nach
 Anhören
 der
 kantonalen
-Arbeitsmarktkommission und der betroffenen tripartiten Kommissionen ein
-oder mehrere regionale Zentren redimensionieren oder zusammenlegen.
+Arbeitsmarktkommission und der betroffenen tripartiten Kommissionen
+ein oder mehrere regionale Zentren redimensionieren oder
+zusammenlegen.
 Art. 10
 b) Befugnisse
 1 Das regionale Zentrum steht den Stellensuchenden und den Arbeitslosen
@@ -189,15 +190,17 @@ seiner tripartiten Kommission und den betroffenen Kreisen der Region.
 Vermittlung von Stellensuchenden zu erleichtern. Der Inhalt und die
 Modalitäten dieser Zusammenarbeit werden in einer Vereinbarung
 geregelt.
-6 Es
-kann die paritätische Bezirkskommission im Sinne des
-Sozialhilfegesetzes anrufen, um allfällige Meinungsverschiedenheiten
+
 4
 
 Beschäftigung und Arbeitslosenhilfe – G
 
 866.1.1
 
+6
+
+Es kann die paritätische Bezirkskommission im Sinne des
+Sozialhilfegesetzes anrufen, um allfällige Meinungsverschiedenheiten
 zwischen den Sozialpartnern und Personalberatern bei der Übergabe eines
 Falls zu schlichten.
 7 Es koordiniert seine Tätigkeit mit den Berufsberatungsstellen, um die
@@ -221,30 +224,28 @@ Institutionen zusammen, um genügend Arbeitsplätze und
 arbeitsmarktliche Massnahmen zur Verfügung stellen zu können.
 Art. 13
 Tripartite Kommissionen
-Der Staatsrat bezeichnet die Mitglieder der in Artikel 85c AVIG
+1 Der Staatsrat bezeichnet die Mitglieder der in Artikel 85c AVIG
 vorgesehenen tripartiten Kommissionen.
 2 Er legt die Zahl der tripartiten Kommissionen nach Anhören der
 Sozialpartner fest.
 3 Ein Reglement legt ihre Organisation und ihre Befugnisse fest.
-1
-
 Art. 14
 Kantonale Arbeitsmarktkommission
-1 Es wird eine beratende kantonale Arbeitsmarktkommission (Kommission)
-geschaffen; sie nimmt Stellung zu Fragen der Beschäftigung und der
-Arbeitslosigkeit.
+1
+Es wird eine beratende kantonale Arbeitsmarktkommission
+(Kommission) geschaffen; sie nimmt Stellung zu Fragen der Beschäftigung
+und der Arbeitslosigkeit.
 2 Ihr Präsident ist der Direktionsvorsteher.
 3 Sie setzt sich zusammen aus:
 a) einem Vertreter der Freiburgischen Industrie-, Dienstleistungs- und
 Handelskammer;
-b) einem Vertreter des Verbandes der christlichen Gewerkschaften;
-
 5
 
 Beschäftigung und Arbeitslosenhilfe – G
 
 866.1.1
 
+b)
 c)
 d)
 e)
@@ -253,6 +254,7 @@ g)
 h)
 i)
 
+einem Vertreter des Verbandes der christlichen Gewerkschaften;
 einem Vertreter des kantonalen Gewerbeverbandes;
 einem Vertreter des Freiburgischen Gewerkschaftsbundes;
 zwei Vertretern des Amtes;
@@ -286,7 +288,6 @@ Stellensuchende wegen des Vermittlungsvertrags oder der Verleiher und
 der Arbeitnehmer wegen des Arbeitsvertrags gegenüberstehen, sind die
 ordentlichen Gerichte zuständig. Diese Streitsachen kommen jedoch vor
 das Gewerbegericht, wenn der Streitwert 30 000 Franken nicht übersteigt.
-
 6
 
 Beschäftigung und Arbeitslosenhilfe – G
@@ -323,11 +324,8 @@ Ausland fordert, müssen in jedem Fall gemeldet werden.
 2. ABSCHNITT
 Anwendung des AVIG
 Art. 19
-
 Öffentliche Arbeitslosenkasse
-
 1 Der Staat führt eine öffentliche Arbeitslosenkasse im Sinne von Artikel
-
 77 AVIG. Sie trägt die Bezeichnung Öffentliche Arbeitslosenkasse des
 Kantons Freiburg (die Öffentliche Kasse).
 2
@@ -356,16 +354,21 @@ Unbefleckte Empfängnis.
 Ergänzende kantonale Massnahmen zur beruflichen
 Wiedereingliederung
 Art. 22
+
 Art der Massnahmen
+
 1 Der Staat bietet Massnahmen (kantonale Massnahmen) zur beruflichen
+
 Wiedereingliederung von Stellensuchenden und Arbeitslosen an.
-2 Die kantonalen Massnahmen stellen keine Leistungen im Sinne des
+Die kantonalen Massnahmen stellen keine Leistungen im Sinne des
 Sozialhilfegesetzes dar und sind subsidiär zu den Leistungen nach
 Bundesgesetzgebung.
 3 Die Massnahmen im Sinne dieses Kapitels werden gemäss denselben
 qualitativen Grundsätzen bewilligt wie die Massnahmen für Arbeitslose,
 die von der Arbeitslosenversicherung entschädigt werden, sind aber für
 jedes regionale Zentrum kontingentiert.
+2
+
 Art. 23
 
 Anspruchsberechtigung
@@ -407,7 +410,9 @@ Art. 24
 Einstellung der Anspruchsberechtigung
 
 1…
-2 Wer eine von der zuständigen Amtsstelle angeordnete Massnahme
+2
+
+Wer eine von der zuständigen Amtsstelle angeordnete Massnahme
 ablehnt oder sich nicht beim regionalen Zentrum für das monatliche
 Beratungsoder
 Kontrollgespräch
@@ -424,7 +429,6 @@ Massnahme
 schriftlich
 annimmt,
 wiederhergestellt.
-
 Art. 25
 
 Art der Leistungen
@@ -472,10 +476,9 @@ werden müssen, in Qualifizierungsprogramme vermitteln.
 2 Ein Qualifizierungsprogramm besteht aus einer befristeten Beschäftigung
 zur Qualifizierung bei einem Unternehmen, einer öffentlich-rechtlichen
 Körperschaft oder einer nicht auf Gewinn ausgerichteten Institution.
-
 Art. 31
 b) Pflichten der Programmanbieter
-Die Anbieter von Qualifizierungsprogrammen verpflichten sich,
+1 Die Anbieter von Qualifizierungsprogrammen verpflichten sich,
 Stellensuchende am Arbeitsplatz auszubilden und ihren Bedürfnissen
 entsprechend zu betreuen.
 2 Die
@@ -488,8 +491,6 @@ stellensuchenden Person geleistet wird, die ihrerseits an einem
 Beschäftigungsprogramm oder einem Qualifizierungsprogramm teilnimmt.
 4 Das Reglement legt die Lohnskala für die Stellensuchenden sowie die
 Kriterien zur Festlegung des Beitrags der Anbieter fest.
-1
-
 Art. 32
 
 c) Anforderungen an Unternehmen
@@ -594,7 +595,7 @@ vorangehenden
 Absätzen
 erlassene
 Einspracheentscheid ist innert 30 Tagen durch Beschwerde an das
-Verwaltungsgericht anfechtbar.
+Kantonsgericht anfechtbar.
 3 Die Artikel 100–103 AVIG bleiben vorbehalten.
 Art. 43
 ...
@@ -618,7 +619,6 @@ in Ausübung ihrer Funktion erhalten.
 Strafbestimmungen
 Art. 46
 1 Wer durch unwahre oder unvollständige Angaben oder in anderer Weise
-
 zu Unrecht Leistungen erwirkt;
 wer die Auskunftspflicht verletzt, indem er wissentlich ungenaue Angaben
 macht oder die Auskunft verweigert;
@@ -654,8 +654,8 @@ und der Stellensuche.
 
 Art. 48
 Kantonaler Beitrag
-Der Beitrag der Gemeinden wird erstmals in dem Jahr erhoben, in welchem
-der Staat einen Beitrag in gleicher Höhe zahlt.
+Der Beitrag der Gemeinden wird erstmals in dem Jahr erhoben, in
+welchem der Staat einen Beitrag in gleicher Höhe zahlt.
 Art. 49
 Aufhebung bisherigen Rechts
 Das Gesetz vom 7. Oktober 1992 über die Beschäftigung und die
