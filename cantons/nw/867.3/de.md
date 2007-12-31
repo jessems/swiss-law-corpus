@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "867.3"
 title: "Gesetz über die Vergütung nicht versicherbarer Elementarschäden"
 lang: "de"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/63160/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/63162/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12024"
 format: "pdf"
 ---
@@ -18,10 +18,9 @@ beschliesst:
 I.
 
 ALLGEMEINE BESTIMMUNGEN
+Geltungsbereich 5
 
 Art. 1
-
-Geltungsbereich 5
 
 1 Diesem Gesetz sind alle im Kanton gelegenen Grundstücke unterstellt, deren Steuerwert mindestens den Betrag von
 Fr. 1000.– erreicht.
@@ -32,13 +31,30 @@ vom gleichen Grundeigentümer nicht mehr rückgängig gemacht werden.
 landwirtschaftliche Betriebseinheit bilden, werden auf Antrag der Eigentümerin oder des Eigentümers bei der
 Anwendung dieses Gesetzes als ein Grundstück behandelt.
 
+Zweck 10
+
 Art. 2
 
-Zweck
+1 Dieses Gesetz bezweckt die finanzielle Unterstützung der Grundeigentümerinnen und Grundeigentümer bei Schäden
+an Boden und Kulturen, die als Folge von Naturereignissen eingetreten sind, gegen die keine Versicherung möglich ist
+und deren Eintritt die Geschädigten nicht durch zumutbare Sicherungs- und Abwehrmassnahmen verhindern konnten.
+2 Es bezweckt im Weiteren die finanzielle Unterstützung für diese Schäden innerhalb von
+Hochwasserentlastungsgebieten.
 
-Im Rahmen dieses Gesetzes besteht ein besonderer Hilfsfonds für Schäden an Boden und Kulturen, die als Folge von
-Naturereignissen eingetreten sind, gegen die keine Versicherung möglich ist und deren Eintritt der Geschädigte nicht
-durch zumutbare Sicherungs- und Abwehrmassnahmen verhindern konnte.
+Hochwasserentlastungsgebiet 10
+
+Art. 2a
+
+1 Als Hochwasserentlastungsgebiet wird ein Perimeter bezeichnet, in welchem bei einem unter 300-jährlichen
+Hochwasserereignis zum Schutz von gefährdeten Gebieten, für die ein überwiegendes Schutzinteresse besteht,
+aufgrund eines Entlastungsbauwerkes insbesondere Wasser und Geschiebe gezielt abgeleitet beziehungsweise
+eingestaut werden.
+2 Eine Liegenschaft oder ein Teil einer Liegenschaft befindet sich nur dann innerhalb eines
+Hochwasserentlastungsgebietes, wenn dieses Gebiet im Rahmen eines Bauprojektes des Kantons oder einer Gemeinde
+mit Zustimmung der zuständigen Direktion als solches bezeichnet wurde.
+3 Hochwasserentlastungsgebiete, die vor dem Inkrafttreten der Gesetzesänderung vom 19. September 2007 im
+Rahmen des entsprechenden Baubewilligungsverfahrens ausgeschieden wurden, werden als solche anerkannt.
+
 Art. 3
 
 Rechtsform, Sitz, Haftung
@@ -60,13 +76,15 @@ Landrat
 
 1.
 
-Erlass der Vollziehungsverordnung;
+... 10
 
 2. 4
-3.
 
 Wahl der Verwaltungskommission und der Präsidentin beziehungsweise des Präsidenten;
-Genehmigung der Betriebsrechnung, der Bilanz und des Geschäftsberichtes.
+
+3. 10
+
+Genehmigung des Geschäftsberichtes und der Jahresrechnung.
 
 Art. 5
 
@@ -81,38 +99,49 @@ Verwaltungskommission
 
 Überwachung der Geschäftsführung;
 
-1a. 4
-
-Wahl der Verwalterin oder des Verwalters
-
 2.
 
-Erlass allgemeiner Dienstvorschriften unter Vorbehalt des kantonalen Beamtenrechts;
+Wahl der Verwalterin oder des Verwalters;
 
 3.
 
-Anlage der Fondskapitalien;
+Festlegung der Organisation in einem Reglement;
 
 4.
 
-Anordnung von angemessenen Teilzahlungen während des Rechnungsjahres;
+Erlass von Reglementen im Rahmen des Personalgesetzes 7 ;
 
 5.
 
-Endgültige Festsetzung sämtlicher Schadenvergütungen nach Ablauf des Rechnungsjahres;
+Erlass von Reglementen zum Vollzug dieses Gesetzes, insbesondere betreffend die Gewährung von Beiträgen zur
+Verhütung von Elementarschäden, die Schadenregulierung und das Verfahren;
 
 6.
 
-Zuerkennung von ausserordentlichen Beiträgen;
+Zuweisung der verfügbaren Einnahmen gemäss Art. 17 Abs. 1 Ziff. 1, 3 und 4 an den Betriebsfonds für
+Elementarschäden sowie den Betriebsfonds für Schäden in Hochwasserentlastungsgebieten;
 
 7.
 
-Verabschiedung des jährlichen Geschäftsberichtes sowie der Betriebsrechnung und Bilanz zuhanden des
-Landrates;
+Festlegung der Grundsätze für die Vermögensanlagen;
 
 8.
 
-Besorgung aller weiteren Geschäfte, die ihr durch die Gesetzgebung zugewiesen werden.
+Anordnung von angemessenen Teilzahlungen an Geschädigte während des Rechnungsjahres;
+
+9.
+
+endgültige Festsetzung sämtlicher Schadenvergütungen nach Ablauf des Rechnungsjahres, sofern die verfügbaren
+Mittel des entsprechenden Betriebsfonds nicht ausreichen;
+
+10.
+
+Ausübung der Aufsicht über die mit der Geschäftsführung betrauten Personen;
+
+11.
+
+Verabschiedung des jährlichen Geschäftsberichtes sowie der Jahresrechnung zuhanden des Landrates. 10
+
 3 Die Sekretariatsarbeiten der Verwaltungskommission obliegen der Verwalterin oder dem Verwalter. 4
 
 Art. 6
@@ -126,9 +155,8 @@ für Hilfe bei nicht versicherbaren Elementarschäden und bemüht sich um zusät
 
 Art. 7
 
-Landschätzer
+... 10
 
-Der Regierungsrat wählt auf die verfassungsmässige Amtsdauer drei Landschätzer.
 Art. 8
 
 Revisionsstelle 6
@@ -147,8 +175,9 @@ Art. 10
 
 Rechtsmittel
 
-1 Verfügungen des Verwalters können binnen 20 Tagen nach erfolgter Zustellung bei der Verwaltungskommission
-angefochten werden.
+1 Verfügungen der Verwaltung können binnen 20 Tagen nach erfolgter Zustellung bei der Verwaltungskommission
+
+angefochten werden. 10
 2 Verfügungen und Entscheide der Verwaltungskommission können binnen 20 Tagen nach erfolgter Zustellung beim
 Verwaltungsgericht angefochten werden.
 
@@ -165,8 +194,8 @@ Persönlich
 1.
 
 natürlichen Personen, Personenverbindungen und juristischen Personen des öffentlichen und privaten Rechts, die
-im Kanton Grundeigentum besitzen oder als Pächter bewirtschaften;
 
+im Kanton Grundeigentum besitzen oder als Pächter bewirtschaften;
 2.
 
 Körperschaften, welche die Anlage, die Nutzung und den Unterhalt von Alpweiden, Feld-, Wald- und Alpwegen
@@ -210,6 +239,10 @@ Sturmwind;
 
 Ufersenkungen.
 
+7. 10
+
+Blitzschläge an Frucht- und Zierbäumen.
+
 Art. 13
 
 2. in Betracht fallende Schäden
@@ -228,19 +261,33 @@ an Graswuchs, Getreide und Ackerfrüchten sowie Gemüsekulturen, solange sie mit
 
 3.
 
-an Wegen, Brücken und Stegen, die der Erschliessung von Liegenschaften dienen, soweit sie bei der
-Steuerschatzung mitberücksichtigt worden sind;
+an unbefestigten Wegen, unbefestigten Strassen sowie Stegen, die der Erschliessung von Liegenschaften dienen,
+soweit sie bei der Steuerschatzung mitberücksichtigt worden sind;
 
 4.
 
-an Waldboden.
+an unbefestigten Waldstrassen, soweit sie bei der Steuerschatzung mitberücksichtigt worden sind;
+
+5.
+
+an Waldboden. 10
 
 2 Frucht- und Waldbäume sowie Zierbäume, Sträucher und mehrjährige Blütenstauden gelten als Bestandteile des
 Bodens und sind im Schadenfall bei der Schadenabschätzung mitzuberücksichtigen.
 
+Art. 13a
+
+b) Schäden in Hochwasserentlastungsgebieten 10
+
+1 Innerhalb von Hochwasserentlastungsgebieten werden zusätzlich zu Art. 13 Schadenvergütungen entrichtet für
+Schäden, die durch ein Naturereignis verursacht wurden an Liegewiesen, Naturrasen, Vorplätzen, Parkplätzen und
+Erschliessungsstrassen, soweit diese Objekte bei der Steuerschatzung mitberücksichtigt worden sind.
+2 Diese Schadenvergütungen werden nur für solche Anlagen entrichtet, die vor dem Inkrafttreten der
+Gesetzesänderung vom 19. September 2007 bestanden.
+
 Art. 14
 
-b) Einschränkungen
+c) Einschränkungen
 
 1 Bei Schneedruckschäden an Ackerkulturen, Fruchtbäumen und Laubbäumen im Walde werden
 Schadenvergütungen aus dem Hilfsfonds nur gewährt, wenn die Schäden während der Vegetationszeit entstanden sind.
@@ -252,6 +299,7 @@ Art. 15
 3. ausgeschlossene Schäden
 
 Von einer Schadenvergütung durch den Hilfsfonds ausgeschlossen sind Schäden:
+
 1.
 
 die versicherbar oder von Gesetzes wegen zu versichern sind;
@@ -319,17 +367,18 @@ die in Wäldern als unmittelbare oder mittelbare Folgen von Kahlschlägen aufget
 
 Art. 16
 
-Ausschluss der Entschädigungsberechtigung
+Ausschluss der Entschädigungsberechtigung 10
 
-Boden und Kulturen, die infolge ihres Standortes einer besonderen Gefährdung durch Naturereignisse ausgesetzt sind,
-können von der Hilfsfondsverwaltung von der Entschädigungsberechtigung ausgeschlossen werden.
+Schadenrisiken im Sinne dieses Gesetzes, die insbesondere infolge ihres Standortes einer besonderen Gefährdung
+durch Naturereignisse ausgesetzt sind, können von der Verwaltung von der Entschädigungsberechtigung
+ausgeschlossen werden.
 IV.
 
 MITTEL DES HILFSFONDS
 
 Art. 17
 
-Einnahmen 5
+Einnahmen 10
 
 1 Dem Hilfsfonds fliessen folgende Einnahmen zu:
 
@@ -341,18 +390,18 @@ Art. 16 von der Schadenvergütung durch den Hilfsfonds ausgeschlossen sind;
 
 2.
 
-die Zinsen des Reservekapitals;
+die Erträge des Kapitals;
 
 3.
 
-allfällige Beiträge des Bundes oder anderer Institutionen;
+allfällige Beiträge des Bundes, des Kantons oder anderer Institutionen;
 
 4.
 
 freiwillige Beiträge, Schenkungen und Vermächtnisse.
 
 2 Die Verwaltungskommission bestimmt die Einzelheiten der jährlichen Abgabe, insbesondere die Mindestabgabe je
-Grundstück sowie unter Berücksichtigung des Reservekapitals die Höhe der jährlichen Abgabe.
+Grundstück sowie unter Berücksichtigung des Kapitals die Höhe der jährlichen Abgabe.
 
 Art. 18
 
@@ -362,19 +411,44 @@ Abgabe der Grundeigentümer
 gesetzliche Grundpfandrecht.
 2 Die Abgabe wird mit der Rechnungsstellung fällig; die Zahlungsfrist beträgt einen Monat.
 3 Die Abgabe hat zu leisten, wer zur Zeit der Rechnungsstellung Eigentümer des Grundstückes ist.
+
 4 Gehört das Grundstück mehreren Personen, haften sie solidarisch.
 5 Bei Stockwerkeigentum ist die Gemeinschaft der Stockwerkeigentümer Abgabeschuldnerin.
 6 Die rechtskräftigen Abgaberechnungen sind im Betreibungsverfahren vollstreckbaren Gerichtsurteilen gleichgestellt.
 
 Art. 19
 
-Reserve
+Kapital 10
 
-1 Das Reservekapital des Hilfsfonds setzt sich zusammen aus dem Stammkapital und dem Betriebsfonds.
-2 Das Stammkapital beträgt Fr. 1 000 000.- und ist unantastbar.
-3 Der Betriebsfonds umfasst jenen Teil des Reservekapitals, der über das Stammkapital hinaus vorhanden ist; er wird
-durch die Zuweisung allfälliger Jahresüberschüsse geäufnet und ist unter Vorbehalt von Art. 30 Abs. 1 zur Deckung
-allfälliger Betriebsdefizite zu verwenden.
+1 Das Kapital des Hilfsfonds setzt sich wie folgt zusammen:
+
+1.
+
+unantastbares Stammkapital für Elementarschäden im Betrage von 1 Mio. Franken;
+
+2.
+
+Betriebsfonds für Schäden in Hochwasserentlastungsgebieten;
+
+3.
+
+Betriebsfonds für Elementarschäden.
+
+2 Der Betriebsfonds für Schäden in Hochwasserentlastungsgebieten hat am Bilanzstichtag mindestens 2 Mio. Franken
+zu betragen. Weist er einen Unterbestand aus, sind die erforderlichen Mittel jährlich wie folgt zu bilden:
+
+1.
+
+mindestens Fr. 100'000.– zu Lasten der Erfolgsrechnung des Hilfsfonds;
+
+2.
+
+Beitrag des Kantons von Fr. 100'000.–.
+
+3 Der Betriebsfonds für Elementarschäden umfasst jenen Teil des Kapitals, der über das unantastbare Stammkapital
+und den Betriebsfonds für Schäden in Hochwasserentlastungsgebieten hinaus vorhanden ist; der Betriebsfonds für
+Elementarschäden wird durch die Zuweisung eines allfälligen Jahresgewinnes geäufnet und ist unter Vorbehalt von Art.
+30 Abs. 1 zur Deckung eines allfälligen Jahresverlustes zu verwenden.
 
 V.
 
@@ -418,15 +492,13 @@ Nachweis zu erbringen, dass der eingetretene Schaden eine direkte Folge eines od
 Naturereignisse ist.
 Art. 24
 
-Schadenabschätzung
+Schadenabschätzung 10
 1. Grundsätze
 
-1 Bei Total- und Teilschäden ist der Schaden nach dem Verhältnis des tatsächlichen Steuerwertes des beschädigten
-Grundstückteils zum Steuerwert des ganzen betroffenen Grundstückes zu ermitteln. 5
-2 Eine Abschätzung auf Totalschaden ist vorzunehmen, wenn der Wert der Reste weniger als einen Zehntel des
+1 Bei vollständigem, dauerndem Verlust des Ertragswertes oder der Substanz von Kulturland wird die Entschädigung
 
-Steuerwertes des Grundstückes beträgt. 5
-3 Die Schadenermittlung erfolgt:
+sinngemäss nach den Richtlinien des Schweizerischen Hilfsfonds 8 entrichtet.
+2 Die Schadenermittlung erfolgt:
 
 1.
 
@@ -436,106 +508,92 @@ bei Bodenerträgnissen nach dem Ertragsausfall, unter Berücksichtigung allfäll
 
 bei Grundstücken und Sachen nach Massgabe der Wiederherstellungskosten (Wiederherstellung in den früheren
 Zustand), wobei zusätzlicher Aufwand für die Verbesserung des alten Zustandes zu Lasten der Grundeigentümerin
-oder des Grundeigentümers geht. 5
+oder des Grundeigentümers geht. Die anrechenbaren Wiederherstellungskosten müssen in einem vertretbaren
+Verhältnis zum Ertragswert des Grundstückes stehen; sind die Wiederherstellungskosten unverhältnismässig, wird
+die Entschädigung gekürzt.
 
-4 Bei geschädigten Zierbäumen, Sträuchern und mehrjährigen Blütenstauden werden die Kosten für die
+3 Bei geschädigten Zierbäumen, Sträuchern und mehrjährigen Blütenstauden werden die Kosten für die
 Wiederbeschaffung der Jungpflanzen gleicher Art sowie die Räumungs- und Wiederinstandstellungskosten
 berücksichtigt.
-5 Für die Schadenabschätzung im Wald gelten die Richtlinien des Bundes für die Schätzung von Wald und
-Waldschäden.
 
 Art. 25
 
-2. Schätzungsorgane
+2. Schätzungsbericht 10
 
-1 Für die Schadenabschätzung kann die Hilfsfondsverwaltung die kantonalen Landschätzer heranziehen oder beim
-Vorliegen besonderer Verhältnisse Fachleute mit der Schadenabschätzung beauftragen.
-2 Bei Schadenabschätzungen durch die Landschätzer haben jeweils zwei Landschätzer anwesend zu sein.
-
+Die von der Verwaltung beauftragten Fachpersonen erstellen über die Schadenabschätzung einen schriftlichen Bericht.
 Art. 26
 
-3. Schätzungsbericht
+3. Eröffnung 10
 
-Die Schätzungsorgane haben über die Schadenabschätzung einen schriftlichen Bericht zu erstellen, der unverzüglich
-der Hilfsfondsverwaltung zuzustellen ist.
+Die Verwaltung überprüft die Schadenabschätzung, nimmt aufgrund der einschlägigen Gesetzgebung erforderliche
+Korrekturen vor und teilt der geschädigten Person in einer schriftlichen Verfügung mit, welchen Schadenbetrag sie unter
+Vorbehalt von Art. 30 anerkennt.
 Art. 27
 
-4. Eröffnung an den Geschädigten
+... 10
 
-Die Hilfsfondsleistung überprüft die Schadenabschätzung, nimmt aufgrund der einschlägigen Gesetzgebung
-erforderliche Korrekturen vor und teilt dem Geschädigten in einer schriftlichen Verfügung mit, welchen Schadenbetrag
-sie unter Vorbehalt von Art. 30 anerkennt.
-Art. 28
-
-5. Verfahren
-
-1 Im Rahmen der vorstehenden Bestimmungen ordnet der Landrat das Schadenschätzungsverfahren durch
-Verordnung.
-2 Er kann die Vorschriften des Schweizerischen Fonds für Hilfe bei nicht versicherbaren Elementarschäden für die
-Schadenabschätzung ganz oder teilweise allgemeinverbindlich erklären.
+1
 
 VI.
 
 VERGÜTUNG DES SCHADENS
 
+Art. 28
+
+Subsidiarität 10
+
+Gesetzliche Leistungen oder Beiträge, insbesondere Beiträge gemäss der Landwirtschaftsgesetzgebung 9 , gehen der
+finanziellen Unterstützung gemäss diesem Gesetz vor.
 Art. 29
 
-Ordentliche Vergütungsansätze
+Ordentliche Vergütungsansätze 10
 1. allgemein
 
-Bei Schäden, die nach Massgabe dieses Gesetzes ermittelt und gemäss Art. 12 bis Art. 16 vergütungsberechtigt sind, ist
-
+1 Bei Schäden, die nach Massgabe dieses Gesetzes ermittelt und gemäss Art. 12–16 vergütungsberechtigt sind, ist
 unter Vorbehalt von Art. 30 die Vergütung des Schadens nach folgenden Ansätzen festzusetzen:
+
 1.
 
-60 Prozent bei Schäden gemäss Art. 13 Ziffer 1 bis 3;
+60 Prozent bei Schäden gemäss Art. 13 Abs. 1 Ziffer 1 bis 3;
 
 2.
 
-30 Prozent bei Schäden gemäss Art. 13 Ziffer 4.
+30 Prozent bei Schäden an Waldboden;
+
+3.
+
+90 Prozent bei Schäden in Hochwasserentlastungsgebieten.
+2 An Schäden unter Fr. 500.– werden keine Vergütungen entrichtet.
 
 Art. 30
 
-2. Herabsetzung
+2. Herabsetzung 10
 
-1 Die Schadenvergütungen des Hilfsfonds während eines Rechnungsjahres dürfen gesamthaft jene Summe nicht
-übersteigen, die sich aus der Hälfte des Betriebsfonds, den Abgaben der Grundeigentümer des Vorjahres und den
-Zinsen des Reservekapitals des Vorjahres ergibt.
-2 Reicht diese Summe nicht aus, die Schäden gemäss den Ansätzen von Art. 29 zu entschädigen, sind sämtliche
-Schadenvergütungen des betreffenden Rechnungsjahres entsprechend prozentual herabzusetzen.
+1 Die Schadenvergütungen des Hilfsfonds während eines Rechnungsjahres dürfen beim Betriebsfonds für
+Elementarschäden jene Summe nicht übersteigen, die sich aus der Hälfte des Betriebsfonds, den Abgaben der
+Grundeigentümerinnen und Grundeigentümer des Vorjahres sowie den Erträgen des entsprechenden Kapitals des
+Vorjahres ergibt.
+2 Reicht diese Summe nicht aus, die Schäden gemäss den Ansätzen von Art. 29 Abs. 1 Ziff. 1 und 2 zu entschädigen,
+sind sämtliche Schadenvergütungen des betreffenden Rechnungsjahres entsprechend prozentual herabzusetzen.
+3 Vergütungen für Schäden in Hochwasserentlastungsgebieten werden höchstens im Umfang der vorhandenen Mittel
+entrichtet; reichen diese Mittel nicht aus, sind sämtliche Schadenvergütungen des betreffenden Rechnungsjahres
+entsprechend prozentual herabzusetzen.
 
 Art. 31
 
-Ausserordentliche Beiträge
-
-1 Ausserordentliche Beiträge können durch die Verwaltungskommission auf begründetes Gesuch hin ausnahmsweise
-zuerkannt werden:
-
-1.
-
-bei besonders schweren Elementarschäden, wenn der Geschädigte durch den Verlust des Grundeigentums in
-seiner finanziellen Existenz gefährdet ist;
-
-2.
-
-an die Kosten notwendiger und vorsorglicher Sicherungsmassnahmen, wenn dafür weder vom Bund noch vom
-Kanton Subventionen erhältlich gemacht werden können.
-
-2 Im Falle von Abs. 1 Ziffer 1 dürfen die ordentlichen Schadenvergütungen und der ausserordentliche Beitrag
-zusammen mit dem Beitrag des Schweizerischen Fonds für Hilfe bei nicht versicherbaren Elementarschäden und den
-anderweitigen Zuwendungen den Betrag der abgeschätzten Schadensumme nicht übersteigen.
+... 10
 
 Art. 32
 
-Selbstbehalt
+... 10
 
-Der Geschädigte hat in jedem Fall bis zum Betrage von Fr. 200.- den Schaden selber zu tragen.
 Art. 33
 
 Auszahlung
 1. allgemein
 
 1 Sämtliche Schadenvergütungen sind erst nach Ablauf des Rechnungsjahres auszuzahlen.
+
 2 Ausnahmsweise kann die Verwaltungskommission auf begründetes Gesuch des Geschädigten hin schon während
 des Jahres Teilbeträge der Schadenvergütung auszahlen lassen, sofern die Festsetzung der Schadensumme
 rechtskräftig ist und den Bedingungen gemäss Art. 34 nachgekommen worden ist.
@@ -573,9 +631,9 @@ grobfahrlässig unterlassen hat;
 2.
 
 eine Person, die mit dem Geschädigten in Hausgemeinschaft lebt oder für deren Handlungen er haftbar ist, den
-
 Schaden vorsätzlich oder grobfahrlässig verursacht hat, sofern sich der Geschädigte bei der Beaufsichtigung,
 Auswahl oder Anleitung dieser Person einer groben Fahrlässigkeit schuldig gemacht hat.
+
 Art. 37
 
 Sicherung der Grundpfandgläubiger
@@ -618,6 +676,14 @@ Art. 41
 Änderung des Ergänzungsgesetzes betreffend die kantonale Brandversicherungsanstalt Nidwalden
 
 ... 3
+Art. 41a
+
+Einlagen in den Betriebsfonds für Schäden in Hochwasserentlastungsgebieten 10
+
+1 Der Kanton und der Hilfsfonds leisten nach erfolgtem Inkrafttreten der Gesetzesänderung vom 19. September 2007
+eine erstmalige Einlage in den Betriebsfonds für Hochwasserentlastungsgebiete im Betrage von je 1 Mio. Franken.
+2 Solange der Hilfsfonds diese Einlage nicht vollumfänglich entrichten kann, ist Art. 19 Abs. 2 nicht anwendbar.
+
 Art. 42
 
 Rechtskraft
@@ -650,3 +716,20 @@ Fassung gemäss Landratsbeschluss vom 24. Oktober 2001, A 2001, 1455, A 2002, 6;
 6
 
 Fassung gemäss Landratsbeschluss vom 22. Oktober 2003, A 2003, 1461, A 2004, 56; in Kraft seit 1. Juli 2004
+
+7
+
+NG 165.1
+
+8
+
+www.elementarschadenfonds.ch / Stiftung "Schweizerischer Fonds für Hilfe bei nicht versicherbaren
+Elementarschäden"
+
+9
+
+NG 821.1; NG 821.11
+
+10
+
+Fassung gemäss Landratsbeschluss vom 19. September 2007, A 2007, 1557, 1971; in Kraft seit 1. Januar 2008
