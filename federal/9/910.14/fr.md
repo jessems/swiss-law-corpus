@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/179"
 title: "Ordonnance du 4 avril 2001 sur la promotion régionale de la qualité et de la mise en réseau des surfaces de compensation écologique dans l'agriculture (Ordonnance sur la qualité écologique, OQE)"
 short: "OQE"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/179/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-179-20040101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/179/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-179-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ de la mise en réseau des surfaces de compensation
 910.14
 
 (Ordonnance sur la qualité écologique, OQE)
-du 4 avril 2001 (Etat le 22 décembre 2003)
+du 4 avril 2001 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 76, al. 3, et 177 de la loi du 29 avril 1998 sur l’agriculture (LAgr)1,
@@ -57,7 +57,7 @@ RS 910.1
 2
 RS 451
 3
-Nouvelle teneur selon le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4871).
 4
 RS 910.13
@@ -65,16 +65,16 @@ RS 910.13
 1
 
 910.14
+Art. 3
 
 Agriculture
-
-Art. 3
 
 Qualité biologique
 
 1 Donnent droit aux contributions à la qualité biologique les SCE suivantes, visées à
 
-l’art. 40 OPD5, qui répondent aux exigences du canton en matière de qualité biologique:
+l’art. 40 OPD5 et à l’annexe, ch. 3.1, OPD, qui répondent aux exigences du canton
+en matière de qualité biologique:6
 a.
 
 prairies extensives;
@@ -93,25 +93,64 @@ haies, bosquets champêtres et berges boisées;
 
 e.
 
-arbres fruitiers haute-tige.
+arbres fruitiers haute-tige;
 
+f.7
+
+pâturages extensifs;
+
+g.8 pâturages boisés;
+h.9 surfaces viticoles présentant une biodiversité naturelle.
 2 Les exigences du canton en matière de qualité biologique des SCE doivent être
 
-équivalentes aux exigences minimales définies dans l’annexe 1.
+équivalentes aux exigences minimales fixées dans l’annexe 1, aux instructions
+prévues à l’art. 20 et être approuvées par l’Office fédéral de l’agriculture (OFAG).10
 Art. 4
 
 Mise en réseau
 
 1 Donnent droit aux contributions pour la mise en réseau les SCE visées à l’annexe,
 
-ch. 3.1, OPD6, qui sont considérées comme surface agricole utile et répondent aux
+ch. 3.1, OPD11, qui sont considérées comme surface agricole utile et répondent aux
 exigences du canton en matière de mise en réseau.
 2 Ces contributions ne sont accordées que si les surfaces sont aménagées et exploi-
 
 tées selon les directives d’un projet régional de mise en réseau approuvé par le canton.
 3 Les exigences du canton en matière de mise en réseau des SCE doivent être équi-
 
-valentes aux exigences minimales définies dans l’annexe 2.
+valentes aux exigences minimales définies dans l’annexe 2 et approuvées par
+l’OFAG.12
+
+5
+6
+7
+8
+9
+10
+11
+12
+
+2
+
+RS 910.13
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6157).
+Introduite par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6157).
+Introduite par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6157).
+Introduite par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6157).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6157).
+RS 910.13
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6157).
+
+910.14
+
+O sur la qualité écologique
+
 Art. 5
 Cumul des contributions
 Une même surface de compensation écologique peut donner droit aux contributions
@@ -122,62 +161,127 @@ Durée d’utilisation obligatoire
 
 1 L’exploitant qui demande des contributions à la qualité écologique doit s’engager,
 
-dès lors que le canton a accepté de les accorder, à exploiter les surfaces conformément aux exigences des art. 3 et 4 pendant six ans au moins.
+dès lors que le canton a accepté de les accorder, à exploiter les surfaces conformément aux exigences mentionnées à l’art. 3 ou 4 pendant six ans au moins. Les périodes d’engagement suivantes durent également six ans.13
+1bis Si le projet régional de mise en réseau prend fin avant la sixième année de la
+durée obligatoire d’utilisation des surfaces, les obligations concernant l’exploitation
+et le versement de contributions selon l’art. 4 s’éteignent à partir de l’année suivante.14
 2 Au terme de la durée d’utilisation obligatoire, les surfaces pour lesquelles des
 
 contributions sont versées en vertu de la présente ordonnance peuvent, dans les limites des autres prescriptions légales, retrouver leur affectation antérieure.
 
-5
-6
-
-2
-
-RS 910.13
-RS 910.13
-
-O sur la qualité écologique
-
 Section 3
-
-910.14
 
 Montant des aides financières de la Confédération
 
-Art. 7
-1 Dans les limites des crédits approuvés, les aides financières allouées par la Confé-
+Art. 715
+1 Les aides financières allouées par la Confédération pour le versement de contribu-
 
-dération pour le versement de contributions à la qualité écologique par les cantons se
-montent à:
-a.
+tions à la qualité écologique par les cantons se montent à 80 % des contributions
+imputables.
+2 Sont imputables les contributions versées aux exploitants, à concurrence de:
+Pour la qualité biologique
+(fr. par ha et an ou par arbre par an)
 
-70 % au plus des contributions imputables pour les cantons à forte capacité
-financière;
+Pour la mise en réseau
+(fr. par ha et an ou par arbre par an)
 
-b.
+Plaine–zone de
+montagne II
 
-80 % au plus des contributions imputables pour les cantons à capacité financière moyenne;
+Zones de
+Plaine–zone de
+montagne III et IV montagne II
 
-c.
+Zones de
+montagne III et IV
 
-90 % au plus des contributions imputables pour les cantons à faible capacité
-financière.
+Prairies extensives,
+prairies peu intensives et
+surfaces à litière
 
-2 Est en l’occurrence déterminante la répartition des cantons en groupes selon l’art. 4
+1000.–
 
-de l’ordonnance du 21 décembre 1973 réglant l’échelonnement des subventions fédérales d’après la capacité financière des cantons7.
-3 Sont imputables les contributions versées aux exploitants, à concurrence de:
+700.–
 
-a.
+1000.–
 
-500 francs par ha de SCE et par an pour la qualité biologique;
+500.–
 
-b.
+Pâturages extensifs
+et pâturages boisés
 
-500 francs par ha de SCE et par an pour la mise en réseau;
+500.–
+300.–
+500.–
+Le montant est versé à raison
+de 50 % au plus pour la flore et
+50 % au plus pour la qualité
+des structures.
 
-c.
+300.–
 
-20 francs par arbre fruitier haute-tige et par an pour la qualité biologique.
+13
+14
+15
+
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6157).
+Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6157).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6157).
+
+3
+
+910.14
+
+Agriculture
+
+Haies, bosquets champêtres
+et berges boisées
+
+2000.–
+
+2000.–
+
+1000.–
+
+500.–
+
+Surfaces viticoles présentant
+une biodiversité naturelle
+
+1000.–
+
+1000.–
+
+1000.–
+
+500.–
+
+Arbres fruitiers haute-tige
+
+30.–
+
+30.–
+
+5.–
+
+5.–
+
+Arbres isolés indigènes adaptés
+au site et allées d’arbres
+
+5.–
+
+5.–
+
+Autres surfaces de compensation écologique situées sur la
+surface agricole utile
+
+1000.–
+
+500.–
 
 Section 4
 Procédure d’octroi des contributions à la qualité écologique, contrôles
@@ -201,19 +305,7 @@ logique ou la mise en réseau des différentes surfaces; il fixe le montant des 
 2 Le
 
 jour de référence est la date de relevé selon l’art. 5 de l’ordonnance du
-7 décembre 1998 sur les données agricoles8.
-
-7
-8
-
-RS 613.12
-RS 919.117.71
-
-3
-
-910.14
-
-Agriculture
+7 décembre 1998 sur les données agricoles16.
 
 Art. 10
 
@@ -228,6 +320,17 @@ Versement des contributions
 
 Le canton verse les contributions aux bénéficiaires d’ici au 31 décembre de l’année
 de contributions.
+
+16
+
+4
+
+RS 919.117.71
+
+O sur la qualité écologique
+
+910.14
+
 Art. 12
 Contrôles
 Le canton effectue au moins un contrôle pendant la durée d’utilisation obligatoire de
@@ -268,8 +371,8 @@ d’autres qui leur ont été imposées en vertu de celle-ci;
 e.
 
 ne respectent pas les dispositions applicables à l’agriculture de la loi du
-24 janvier 1991 sur la protection des eaux9, de la loi du 7 octobre 1983 sur la
-protection de l’environnement10, ou de la LPN.
+24 janvier 1991 sur la protection des eaux17, de la loi du 7 octobre 1983 sur
+la protection de l’environnement18, ou de la LPN.
 
 2 La violation des prescriptions visées à l’al. 1, let. e, doit être constatée par la voie
 
@@ -278,32 +381,31 @@ d’une décision de force exécutoire.
 
 refuser le versement des contributions pendant cinq ans au maximum.
 
-9
-10
-
-4
-
-RS 814.20
-RS 814.01
-
-O sur la qualité écologique
-
-910.14
-
 Section 6
 Procédure d’octroi global des aides financières par la Confédération
 Art. 15
 
 Dépôt de la demande par le canton
 
-1 Le canton transmet sa demande d’aides financières à l’Office fédéral de l’agricul-
-
-ture (OFAG).
+1 Le canton transmet sa demande d’aides financières à l’OFAG.19
 2 Cette demande doit contenir les renseignements minimaux suivants:
 
 a.
+17
+18
+19
 
 montant des contributions qu’il est prévu de verser aux exploitants;
+RS 814.20
+RS 814.01
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6157).
+
+5
+
+910.14
+
+Agriculture
 
 b.
 
@@ -318,9 +420,7 @@ Art. 16
 Examen de la demande
 
 1 L’OFAG examine la demande du canton.
-2 Il associe l’Office fédéral de l’environnement, des forêts et du paysage (OFEFP) à
-
-cet examen.
+2 Il associe l’Office fédéral de l’environnement (OFEV)20 à cet examen.
 3 Pour ce faire, il peut aussi avoir recours à des experts externes.
 
 Art. 17
@@ -350,33 +450,51 @@ Notification de décisions, rapports
 1 Le canton notifie ses décisions sur recours à l’OFAG; les décisions relatives à
 
 l’octroi de contributions sont communiquées sur demande uniquement.
-2 Il établit, selon les instructions de l’OFAG et de l’OFEFP, un rapport périodique
+2 Il établit, selon les instructions de l’OFAG et de l’OFEV, un rapport périodique sur
 
-sur l’exécution des mesures.
-
-5
-
-910.14
-
-Agriculture
+l’exécution des mesures. Il fournit à l’OFAG, avant le 1er décembre de l’année de
+contributions, une liste des projets de mise en réseau approuvés.21
 
 Section 7
 
 Dispositions finales
 
-Art. 20
+Art. 2022
 
-Dispositions d’exécution de l’annexe 1
+Instructions
 
-Pour la détermination de la qualité biologique, les dispositions techniques d’exécution publiées par l’OFAG en collaboration avec l’OFEFP sont applicables en tant
-qu’exigences minimales. Elles comprennent en particulier:
+Pour la détermination de la qualité biologique des prairies extensives et peu intensives et des surfaces à litière, des pâturages utilisés de manière extensive, des pâturages boisés, des surfaces viticoles présentant une biodiversité naturelle et des arbres
+20
+
+21
+22
+
+6
+
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
+de cette modification dans tout le présent texte.
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6157).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6157).
+
+O sur la qualité écologique
+
+910.14
+
+fruitiers haute-tige, l’OFAG peut éditer, en collaboration avec l’OFEV, des instructions relatives à l’annexe 1. Elles comprennent en particulier:
 a.
 
-les clés servant à l’appréciation de la qualité biologique;
+une méthode d’évaluation des surfaces;
 
 b.
 
-les listes des espèces végétales indicatrices attestant de la qualité biologique.
+les listes des espèces végétales indicatrices attestant de la qualité biologique;
+
+c.
+
+les listes des éléments de structure attestant de la qualité biologique.
 
 Art. 21
 
@@ -385,43 +503,58 @@ Exécution
 1 L’OFAG est chargé d’exécuter la présente ordonnance dans la mesure où cette tâ-
 
 che n’incombe pas aux cantons.
-2 A cet effet, il recourt à l’OFEFP et, si nécessaire, à d’autres offices fédéraux con-
+2 A cet effet, il recourt à l’OFEV et, si nécessaire, à d’autres offices fédéraux con-
 
 cernés.
-3 En collaboration avec l’OFEFP, il supervise l’exécution dans les cantons.
+3 En collaboration avec l’OFEV, il supervise l’exécution dans les cantons.
 
+Art. 21a23
+
+Dispositions transitoires de la modification du 14 novembre 2007
+
+Les exigences en vigueur des annexes 1 et 2 sont applicables pendant la période
+d’utilisation obligatoire en cours pour les surfaces visées à l’art. 3 qui ont été annoncées avant le jour de référence en 2007 et pour les projets régionaux de mise en
+réseau visés à l’art. 4 qui ont été autorisés par le canton avant la fin 2007. Le canton
+peut fixer un délai transitoire plus court.
 Art. 22
 
 Modification du droit en vigueur
 
 Le droit en vigueur est modifié comme suit:
-1. Ordonnance du 7 décembre 1998 sur les paiements directs11
+1. Ordonnance du 7 décembre 1998 sur les paiements directs24
 Art. 41, al. 1
 ...
 Art. 45, al. 2, introduction et 3bis
 ...
-2. Ordonnance du 16 janvier 1991 sur la protection de la nature et du paysage12
+2. Ordonnance du 16 janvier 1991 sur la protection de la nature et du paysage25
 Art. 19
 ...
+23
+24
+25
+
+Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6157).
+RS 910.13. Les modifications mentionnées ci-dessus sont insérées dans ladite ordonnance.
+RS 451.1. La modification mentionnée ci-dessus est insérée dans ladite ordonnance.
+
+7
+
+910.14
 Art. 23
+
+Agriculture
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2001.
 
-11
-12
-
-6
-
-RS 910.13. Les modifications mentionnées ci-dessus sont insérées dans ladite
-ordonnance.
-RS 451.1. La modification mentionnée ci-dessus est insérée dans ladite ordonnance.
+8
 
 O sur la qualité écologique
 
 910.14
-Annexe 113
+Annexe 126
 (art. 3)
 
 Qualité biologique: exigences minimales en matière de qualité,
@@ -433,18 +566,8 @@ Prairies extensives, prairies peu intensives et surfaces
 Exigences minimales en matière de qualité
 
 1.1
-a.
 
-Pour atteindre la qualité minimale requise, la parcelle doit abriter les espèces
-végétales indicatrices nécessaires.
-
-b.
-
-La surface doit former un ensemble cohérent.
-
-c.
-
-Les arbres et les buissons ne doivent pas recouvrir plus de 50% de la surface.
+Pour atteindre la qualité minimale requise, la parcelle doit abriter les espèces végétales indicatrices nécessaires.
 
 1.2
 
@@ -452,30 +575,18 @@ Appréciation de la qualité
 
 a.
 
-Le responsable du contrôle procède si possible aux vérifications en présence
-de l’exploitant.
+Le responsable du contrôle procède aux vérifications en présence de
+l’exploitant, si possible.
 
 b.
 
-Sauf dans le cas de parcelles très étroites, l’appréciation des surfaces doit exclure une bordure de 5 m de large.
+La qualité biologique est déterminée conformément aux exigences approuvées par l’OFAG.
 
 c.
 
-La qualité d’une parcelle est testée sur des surfaces de sondage d’un rayon
-de 3 m.
-
-d.
-
-Lorsque la végétation est uniforme, un seul de ces sondages suffit. Sinon, on
-procède au besoin jusqu’à cinq sondages afin d’évaluer la part des surfaces
-donnant droit aux contributions à la qualité.
-
-e.
-
-On distingue sur un plan d’ensemble de 1:5000 ou 1:10 000 les parties de
-surfaces qui présentent la qualité minimale requise et celles qui n’y sont pas
-conformes; les espèces indicatrices d’une bonne qualité doivent être enregistrées pour chaque surface sondée; on procède enfin à une estimation de la
-part de la parcelle couverte d’une végétation de bonne qualité.
+On distingue sur un plan d’ensemble les parties de surfaces qui présentent la
+qualité minimale requise et celles qui n’y sont pas conformes. Les espèces
+indicatrices d’une bonne qualité doivent être enregistrées pour chaque surface sondée. On procède enfin à une estimation de la part de la parcelle couverte d’une végétation de bonne qualité.
 
 1.3
 
@@ -483,17 +594,49 @@ Prescriptions d’exploitation
 
 Sur les prairies peu intensives, les épandages de purin et de lisier exigent une autorisation du service cantonal de protection de la nature.
 
-13
+2
+2.1
 
-Mise à jour selon le ch. II de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4871).
+Pâturages utilisés de manière extensive, pâturages boisés
+et surfaces viticoles présentant une biodiversité naturelle
+Exigences minimales en matière de qualité
 
-7
+Pour atteindre la qualité minimale requise, la parcelle doit abriter les espèces végétales indicatrices ou les éléments de structure nécessaires.
+
+26
+
+Nouvelle teneur selon le ch. II de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6157).
+
+9
 
 910.14
 
-2
-2.1
+Agriculture
+
+2.2
+
+Appréciation de la qualité
+
+a.
+
+Le responsable du contrôle procède aux vérifications en présence de
+l’exploitant, si possible.
+
+b.
+
+La qualité biologique est déterminée conformément aux exigences approuvées par l’OFAG.
+
+c.
+
+On distingue sur un plan d’ensemble les parties de surfaces qui présentent la
+qualité minimale requise et celles qui n’y sont pas conformes. Les espèces
+indicatrices d’une bonne qualité et les structures doivent être enregistrés
+pour chaque surface sondée. On procède enfin à une estimation de la part de
+la parcelle qui est de bonne qualité.
+
+3
+3.1
 
 Haies, bosquets champêtres et berges boisées
 Exigences minimales en matière de qualité
@@ -510,58 +653,35 @@ Les haies, les bosquets champêtres et les berges boisées comprennent exclusive
 c.
 
 Les haies, les bosquets champêtres et les berges boisées comprennent en
-moyenne au moins 5 différentes espèces indigènes d’arbres et de buissons
+moyenne au moins 5 espèces indigènes différentes d’arbres et de buissons
 par 10 m courants.
 
 d.
 
-20 % au moins de la strate arbustive sont constitués de buissons épineux, ou
+20 % au moins de la strate arbustive sont constitués de buissons épineux ou
 les haies, les bosquets champêtres et les berges boisées comprennent au
-moins 1 arbre caractéristique du paysage rural par 30 m courants. La circonférence du tronc doit être de 170 cm au moins à 1,5 m du sol.
+moins 1 arbre caractéristique du paysage rural par 30 m courants. La circonférence du tronc doit être de 1,5 m au moins à 170 cm du sol.
 
-2.2
+3.2
+
+27
+
+10
 
 Prescriptions d’exploitation
 
 a.
 
 20 à 40 % des buissons doivent, tous les 5 à 8 ans et par tronçon, faire l’objet
-de tailles et de soins sélectifs ou être rabattus jusqu’à la souche pour les espèces à croissance rapide.
+de tailles et de soins sélectifs ou être rabattus jusqu’à la souche pour les
+espèces à croissance rapide.
 
 b.
 
 La bande herbeuse peut être exploitée une fois par année au maximum. La
-première moitié de cette bande herbeuse peut être exploitée au plus tôt aux
-dates indiquées à l’art. 45, al. 2 ou 3bis, OPD14. La seconde moitié peut être
+première moitié de cette bande herbeuse peut être exploitée au plus tôt à la
+date indiquée à l’art. 45, al. 2 ou 3, OPD27. La seconde moitié peut être
 exploitée au plus tôt 6 semaines après l’exploitation de la première moitié.
-
-3
-3.1
-
-14
-
-8
-
-Agriculture
-
-Arbres fruitiers haute-tige
-Exigences minimales en matière de qualité
-
-a.
-
-Sauf dispositions contraires convenues avec le service cantonal de protection
-de la nature, la surface minimale du verger doit être de 20 ares et comprendre au moins 10 arbres fruitiers haute-tige.
-
-b.
-
-La densité minimale est de 30 arbres fruitiers haute-tige par hectare, la densité maximale de 100.
-
-c.
-
-Le verger haute-tige doit être combiné avec une SCE située soit au pied des
-arbres, soit à une distance appropriée, en termes d’écologie, d’une autre SCE
-(surface corrélée). Sauf dispositions contraires convenues avec le service
-cantonal de protection de la nature, sont considérées comme surfaces corrélées au verger les:
 
 RS 910.13
 
@@ -569,84 +689,269 @@ RS 910.13
 
 O sur la qualité écologique
 
-–
-–
-–
-–
-–
-–
+4
+4.1
+
+Arbres fruitiers haute-tige
+Exigences minimales en matière de qualité
+
+a.
+
+La surface minimale du verger doit être de 20 ares et celui-ci doit comprendre au moins 10 arbres fruitiers haute-tige.
+
+b.
+
+La densité minimale est de 30 arbres fruitiers haute-tige par hectare, la densité maximale de 120. Pour ce qui concerne les cerisiers, les noyers et les
+châtaigniers, la densité maximale est de 100 arbres fruitiers haute-tige par
+hectare. La distance entre les arbres est de 30 m au plus.
+
+c.
+
+Le verger haute-tige doit être combiné avec une surface de compensation
+écologique située soit au pied des arbres, soit à une distance de 50 m au plus
+(surface corrélée). Sauf dispositions contraires convenues avec le service
+cantonal de protection de la nature, sont considérées comme surfaces corrélées au verger les:
+– prairies extensives,
+– prairies peu intensives qui sont mises au bénéfice de contributions à la
+qualité biologique selon l’art. 3,
+– surfaces à litière,
+– pâturages utilisés de manière extensive et pâturages boisés qui sont mis
+au bénéfice de contributions à la qualité biologique selon l’art. 3:
+– jachères florales,
+– jachères tournantes,
+– ourlets sur terres assolées,
+– haies, bosquets champêtres et berges boisées.
+
 d.
 
-prairies extensives;
-prairies peu intensives qui sont mises au bénéfice de contributions à la
-qualité biologique selon l’art. 3;
-surfaces à litière;
-jachères florales;
-jachères tournantes;
-haies, bosquets champêtres et berges boisées.
-
-La surface corrélée à celle du verger se calcule de la manière suivante:
+La surface corrélée à celle du verger est calculée de la manière suivante:
 Nombre d’arbres
-0 à 200:
-plus de 200:
+0 à 200
+plus de 200
 
-3.2
+4.2
 
 Dimension de la surface corrélée selon la let. c
 0,5 are par arbre
 au moins 1 hectare
 
+Appréciation de la qualité
+
+a.
+
+Le responsable du contrôle procède aux vérifications en présence de
+l’exploitant, si possible.
+
+b.
+
+La qualité biologique est déterminée conformément aux exigences approuvées par l’OFAG.
+
+c.
+
+On distingue sur un plan d’ensemble les arbres qui présentent la qualité
+minimale requise et ceux qui n’y sont pas conformes.
+
+11
+
+910.14
+
+4.3
+
+12
+
+Agriculture
+
 Prescriptions d’exploitation
 
-Il convient de procéder aux tailles appropriées.
+a.
 
-9
+Il convient de tailler les arbres conformément aux règles de l’art.
+
+b.
+
+Le nombre d’arbres reste pour le moins constant durant la durée d’utilisation
+obligatoire.
+
+O sur la qualité écologique
+
+910.14
+Annexe 228
+(art. 4)
+
+Exigences minimales en matière de mise en réseau
+1
+1.1
+
+Exigences minimales
+Etat initial
+
+Un périmètre est délimité et reporté sur un plan. Celui-ci indique l’état initial des
+différents éléments du paysage. Les éléments suivants, au moins, doivent figurer sur
+le plan:
+–
+
+la surface agricole utile (SAU),
+
+–
+
+les surfaces de compensation écologique (y compris celles satisfaisant aux
+exigences de la qualité biologique) (SCE),
+
+–
+
+les objets listés dans les inventaires de la Confédération et des cantons,
+
+–
+
+les milieux naturels à importante valeur écologique situés à l’intérieur ou à
+l’extérieur de la SAU,
+
+–
+
+la région d’estivage, les forêts, les zones de protection des eaux et les zones
+à bâtir.
+
+L’état initial est décrit.
+
+1.2
+
+Objectifs
+
+Les objectifs en matière de promotion de la diversité floristique et faunistique doivent être déterminés. Ils sont fondés sur les inventaires nationaux, régionaux ou
+locaux ou sur les documents scientifiques, les objectifs ou les plans directeurs
+publiés. Ils tiennent compte du potentiel de développement spécifique de la flore et
+de la faune dans la région concernée.
+Les objectifs doivent être établis sur la base des critères suivants:
+a.
+
+28
+
+Les espèces-cibles et les espèces caractéristiques doivent être spécifiées. Les
+espèces-cibles sont des espèces menacées envers lesquelles la zone du projet
+de mise en réseau assume une responsabilité particulière. Les espèces caractéristiques sont ou étaient des espèces propres à la zone du projet de mise en
+réseau. Lorsque des espèces-cibles sont présentes dans le périmètre, elles
+doivent être prises en considération. Le choix et la présence effective ou
+potentielle des espèces-cibles et des espèces caractéristiques doivent être
+examinés au cours de visites sur le terrain.
+
+Nouvelle teneur selon le ch. II de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6157).
+
+13
 
 910.14
 
 Agriculture
 
-Annexe 2
-(art. 4)
-
-Exigences minimales en matière de mise en réseau
-1
-
-Objectifs
-a.
-
-Les objectifs en matière de promotion de la diversité floristique et faunistique doivent être définis. Ils se fondent sur les inventaires nationaux, régionaux ou locaux ou sur les documents, objectifs ou modèles scientifiques publiés, et tiennent compte du potentiel de développement spécifique de la
-flore et de la faune dans la région concernée.
-
 b.
 
-Des surfaces doivent notamment être aménagées:
-1. le long des cours d’eau; on veillera alors à leur ménager l’espace nécessaire pour qu’ils puissent remplir leur fonction naturelle;
-2. le long des forêts;
-3. comme extension à des surfaces existantes de compensation écologique
-et de protection de la nature.
+Des objectifs quant aux effets doivent être fixés. Ils informent sur l’effet
+souhaité sur les espèces cibles et les espèces caractéristiques retenues. Le
+projet doit permettre de sauvegarder et de promouvoir les espèces cibles et
+les espèces caractéristiques.
 
 c.
 
-Il convient d’utiliser les synergies avec des projets de protection des ressources naturelles et d’aménagement du paysage.
+Des objectifs quantitatifs de mise en œuvre doivent être établis. Pour ce qui
+concerne les surfaces de compensation écologique, le type, la quantité
+minimale ainsi que la situation géographique doivent être déterminés. Dans
+la région de plaine et dans les zones de montagne I et II, il convient de viser
+l’objectif suivant: 5 % au moins (valeur cible) de la SAU, par zone, doivent
+être des SCE de qualité particulièrement bonne au plan écologique, au terme
+de la première période de mise en réseau de 6 ans. Pour les périodes suivantes de mise en réseau, une valeur cible de 12 à 15 % SCE de la SAU, par
+zone, doivent être exigés, dont 50 % au moins doivent être de qualité particulièrement bonne au plan écologique. Sont considérées comme SCE de
+qualité particulièrement bonne au plan écologique, les surfaces:
+– qui satisfont aux critères de la qualité biologique,
+– qui sont exploitées en qualité de jachère florale, de jachère tournante,
+de bande culturale extensive, d’ourlet sur terres assolées, ou
+– qui sont exploitées conformément aux exigences liées à l’espace vital
+des espèces-cibles et espèces caractéristiques sélectionnées.
+
+d.
+
+Des objectifs qualitatifs de mise en œuvre (mesures) doivent être fixés.
+Lorsque les espèces-cibles et les espèces caractéristiques présentent des exigences relatives à l’espace vital dont les prescriptions en matière d’exploitation des SCE prévues dans l’OPD29 ne peuvent pas tenir compte, des prescriptions particulières en matière d’exploitation et de revalorisation doivent
+être établies. Les espèces-cibles et les espèces caractéristiques sont en
+grande partie tributaires d’exigences en matière d’exploitation, allant au-delà
+de celles requises dans l’OPD.
+
+e.
+
+Les objectifs doivent être mesurables et des délais doivent être fixés.
+
+Des surfaces doivent notamment être aménagées:
+–
+
+le long des cours d’eau et des plans d’eau; on veillera à aménager l’espace
+nécessaire pour qu’ils puissent remplir leur fonction naturelle,
+
+–
+
+le long des forêts,
+
+–
+
+comme extension à des surfaces existantes de compensation écologique et de
+protection de la nature et comme zones tampons.
+
+Il convient d’utiliser les synergies avec des projets de protection des ressources
+naturelles, de promotion des espèces et d’aménagement du paysage.
+
+1.3
+
+Etat souhaité
+
+L’aménagement en état final des SCE doit être reporté sur un plan.
+29
+
+14
+
+RS 910.13; RO 2007 6117
+
+O sur la qualité écologique
+
+1.4
+
+910.14
+
+Mise en œuvre
+
+Le plan de mise en œuvre doit indiquer:
+–
+
+le promoteur du projet,
+
+–
+
+les responsables du projet,
+
+–
+
+les besoins financiers et le concept de financement,
+
+–
+
+le plan de mise en œuvre.
+
+Pour qu’une exploitation puisse bénéficier de contributions à la mise en réseau, elle
+doit avoir recours à des conseils professionnels individualisés. Le promoteur du
+projet conclut des accords avec les exploitants.
+Après un délai de 3 ans, un rapport intermédiaire doit être établi, qui documente la
+réalisation des objectifs.
 
 2
 
-10
+Poursuite des projets de mise en réseau
 
-Marche à suivre
-a.
+Le degré de réalisation des objectifs doit être examiné avant l’échéance de la durée
+du projet, qui est de 6 ans. Pour que le projet puisse être poursuivi, 80 % des objectifs définis doivent être atteints. Il peut être dérogé à cette règle dans des cas dûment
+fondés.
+Les objectifs (objectifs liés aux effets, objectifs de mise en œuvre et mesures) doivent être réexaminés et adaptés. Le rapport de projet doit correspondre aux exigences minimales en matière de mise en réseau (ch. 1.1 à 1.4).
 
-Un périmètre est délimité et reporté sur un plan. Celui-ci indique l’état initial
-des différents éléments du paysage.
+15
 
-b.
+910.14
 
-L’aménagement en état final des SCE doit être reporté sur un plan.
+16
 
-c.
-
-Le plan de mise en œuvre doit indiquer:
-1. les objectifs en matière d’exécution;
-2. les étapes intermédiaires, et
-3. les mesures requises pour atteindre ces objectifs.
+Agriculture
