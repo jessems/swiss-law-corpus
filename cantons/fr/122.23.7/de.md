@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.23.7"
 title: "Gesetz über das Amt für Strassenverkehr und Schifffahrt"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/23282/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/23285/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5306"
 format: "pdf"
 ---
@@ -24,8 +24,7 @@ beschliesst:
 Allgemeine Bestimmungen
 Art. 1
 Rechtliche Stellung
-1 Das Amt für Strassenverkehr und Schifffahrt (das Amt) ist eine
-öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit.
+1 Das Amt für Strassenverkehr und Schifffahrt (das Amt) ist eine öffentlichrechtliche Anstalt mit eigener Rechtspersönlichkeit.
 2 Es untersteht der Aufsicht des Staatsrates, der diese über die zuständige
 Direktion 1) (die Direktion) ausübt.
 3 Es ist in seiner Organisation und Geschäftsführung autonom und führt
@@ -34,25 +33,29 @@ eine eigene Rechnung.
 1) Heute: Sicherheits- und Justizdirektion.
 
 Art. 2
+
 Aufgaben
+
 1 Das Amt erfüllt die Aufgaben, die ihm durch die Gesetzgebung über den
+
 Strassenverkehr und die Schifffahrt übertragen werden, und zwar
 insbesondere folgende:
 a) Es vollzieht die Gesetzgebung im Bereich der Zulassung von Personen
 und Fahrzeugen zum Strassenverkehr und zur Schifffahrt.
 b) Es erhebt die Fahrzeugsteuer und die Schiffssteuer.
+2 Das Amt kann auf vertraglicher Grundlage Dienstleistungen erbringen, die
+mit seinen Haupttätigkeiten in Zusammenhang stehen.
 
 1
 
-Amt für Strassenverkehr und Schifffahrt – G
-
 122.23.7
 
-2 Das Amt kann auf vertraglicher Grundlage Dienstleistungen erbringen,
+Amt für Strassenverkehr und Schifffahrt – G
 
-die mit seinen Haupttätigkeiten in Zusammenhang stehen.
 Art. 3
+
 Sitz
+
 Das Amt hat seinen Sitz in Freiburg.
 2. KAPITEL
 Organe
@@ -83,24 +86,32 @@ Verwaltungsratsmitglieds oder des Direktors ein.
 3 Für die Gültigkeit eines Beschlusses ist die Anwesenheit von mindestens
 fünf Mitgliedern erforderlich.
 Art. 7
+
 c) Befugnisse
+
 1 Der Verwaltungsrat ist das oberste Organ des Amtes. Er ist für seine
+
 Geschäftsführung dem Staatsrat gegenüber verantwortlich.
 2 Er hat namentlich folgende Befugnisse:
+
+a) Er
+bestimmt
+im
+Rahmen
+Geschäftsführungsziele des Amtes.
+
+des
+
+Leistungsauftrages
+
+die
+
 2
 
 Amt für Strassenverkehr und Schifffahrt – G
 
 122.23.7
 
-a) Er
-bestimmt
-im
-Rahmen
-des
-Leistungsauftrages
-die
-Geschäftsführungsziele des Amtes.
 b) Er legt die allgemeine Organisation des Amtes fest und bezeichnet die
 Personen, die mit ihrer Unterschrift das Amt gegenüber Dritten
 verpflichten.
@@ -115,7 +126,9 @@ und überweist sie dem Staatsrat zuhanden des Grossen Rates.
 g) Er nimmt zu den Geschäften Stellung, für die der Staatsrat zuständig
 ist.
 Art. 8
+
 d) Entlöhnung
+
 Die Entlöhnung der Mitglieder des Verwaltungsrates wird vom Staatsrat
 festgesetzt.
 Art. 9
@@ -136,23 +149,21 @@ b) Befugnisse
 1 Der Direktor sorgt für einen guten Geschäftsgang und die Entwicklung
 
 des Amtes.
-Er gewährleistet den Vollzug der Gesetzgebung, die für den
+2 Er gewährleistet den Vollzug der Gesetzgebung, die für den
 Tätigkeitsbereich des Amtes gilt.
 3 Er hat die operative Führung des Amtes inne und nimmt alle Handlungen
 der laufenden Geschäftsführung vor.
-2
+4 Seine Befugnisse und Zuständigkeiten werden in einem Reglement näher
+festgelegt, das vom Verwaltungsrat beschlossen und vom Staatsrat
+genehmigt wird.
 
 3
 
 Amt für Strassenverkehr und Schifffahrt – G
 
-122.23.7
-
-4 Seine Befugnisse und Zuständigkeiten werden in einem Reglement näher
-
-festgelegt, das vom Verwaltungsrat beschlossen und vom Staatsrat
-genehmigt wird.
 Art. 11
+
+122.23.7
 
 Revisionsstelle
 
@@ -169,9 +180,12 @@ Dienstverhältnis
 Dienstverhältnis.
 2 Sie werden in der Regel auf unbestimmte Zeit angestellt.
 Art. 13
+
 Arbeitsdauer und Arbeitszeitordnung
+
 1 Die Arbeitsdauer ist gleich wie beim Staatspersonal.
 2 Die Arbeitszeitordnung wird vom Amt festgesetzt.
+
 Art. 14
 
 Besoldung
@@ -185,53 +199,65 @@ Leistungen der Mitarbeiter vor. Sie können ausserdem bei der Festsetzung
 der Anfangsgehälter bis zu 10 % von den in der Gehaltsskala des
 Staatspersonals vorgesehenen Beträgen abweichen.
 4 Die Bestimmungen des Amtes werden vom Verwaltungsrat beschlossen.
+
 Art. 15
 b) Zulagen
 Die Mitarbeiter des Amtes erhalten die gleichen Zulagen wie das
 Staatspersonal.
-
-4
-
-Amt für Strassenverkehr und Schifffahrt – G
-
-122.23.7
-
 Art. 16
 Beteiligung an den Geschäftsergebnissen
 In dem von ihm gesteckten Rahmen kann der Staatsrat das Amt
 ermächtigen, eine Beteiligung der Mitarbeiter an den vom Amt erreichten
 Verbesserungen der Geschäftsergebnisse einzuführen.
+
+4
+
+Amt für Strassenverkehr und Schifffahrt – G
+
 Art. 17
+
+122.23.7
+
 Berufliche Vorsorge
-1 Das Amt wird als auswärtige Institution der Pensionskasse des
+
+1
+
+Das Amt wird als auswärtige Institution der Pensionskasse des
 Staatspersonals angeschlossen.
 2 Die Mitarbeiter sind bei dieser Pensionskasse zu den Bedingungen des
 einschlägigen Gesetzes versichert.
 Art. 18 und 19
 ...
 Art. 20
+
 Streitfälle
-1 Die vom Amt gegenüber einem Mitarbeiter getroffenen Entscheide
+
+1
+
+Die vom Amt gegenüber einem Mitarbeiter getroffenen Entscheide
 können gemäss Gesetz über die Verwaltungsrechtspflege mit einer
-Beschwerde an das Verwaltungsgericht angefochten werden.
+Beschwerde an das Kantonsgericht angefochten werden.
 2 Entscheide über das Gehalt können jedoch zuvor mit einer Einsprache an
 die Behörde angefochten werden, die den Entscheid getroffen hat.
 Art. 20a Personalkommission
-1 Die Personalkommission hat die Aufgabe, das Personal des Amtes
-gegenüber der Direktion zu vertreten. Sie wirkt bei der Information und
-der Anhörung des Personals mit.
+Die Personalkommission hat die Aufgabe, das Personal des Amtes
+gegenüber der Direktion zu vertreten. Sie wirkt bei der Information und der
+Anhörung des Personals mit.
 2 Die Mitglieder der Personalkommission werden vom gesamten Personal
 des Amtes gewählt.
 3 Die Personalkommission erstellt ihr Reglement selbst; das Reglement
 muss vom Verwaltungsrat genehmigt werden.
+1
+
 Art. 21
 Ergänzendes Recht
-1 Im übrigen richten sich die Rechte und Pflichten der Mitarbeiter des
+übrigen richten sich die Rechte und Pflichten der Mitarbeiter des
 Amtes nach der Gesetzgebung über das Staatspersonal.
 2 Das Amt kann jedoch aus betrieblichen Gründen spezifische
 Bestimmungen erlassen, die vom Reglement für das Staatspersonal
 abweichen. Das Personal des Amtes wird vorgängig angehört.
 3 ...
+1 Im
 
 5
 
@@ -269,12 +295,11 @@ Finanzielle Beziehungen zum Staat
 
 1 Die Verpflichtungen des Amtes werden vom Staat garantiert.
 2 Das Amt entrichtet dem Staat einen jährlichen Beitrag, dessen Höhe im
+
 Leistungsauftrag festgesetzt wird.
 3 Die Dienstleistungen, die das Amt dem Staat erbringt, insbesondere die
-Erhebung der Fahrzeug- und Schiffssteuern, sowie die Dienstleistungen,
-die der Staat für das Amt erbringt, werden zum Selbstkostenpreis
-verrechnet.
-
+Erhebung der Fahrzeug- und Schiffssteuern, sowie die Dienstleistungen, die
+der Staat für das Amt erbringt, werden zum Selbstkostenpreis verrechnet.
 Art. 25
 Festsetzung der Gebühren und Preise
 1 Die vom Amt erhobenen Gebühren müssen alle Kosten der
@@ -282,28 +307,27 @@ obligatorischen Leistungen des Amtes decken, einschliesslich der Kosten
 für Tätigkeiten im Bereich der Unfallverhütung.
 2 Der diesbezügliche Tarif wird vom Staatsrat nach Stellungnahme des
 Amtes festgesetzt.
+3 Die Preise der vom Amt auf vertraglicher Grundlage erbrachten
+Dienstleistungen richten sich nach den Marktbedingungen. Sie werden vom
+Amt festgesetzt.
 
 6
 
 Amt für Strassenverkehr und Schifffahrt – G
 
+Art. 26
+
 122.23.7
 
-3
-
-Die Preise der vom Amt auf vertraglicher Grundlage erbrachten
-Dienstleistungen richten sich nach den Marktbedingungen. Sie werden
-vom Amt festgesetzt.
-
-Art. 26
 Ertrags- oder Aufwandüberschüsse
+
+1
+
 Die Ertrags- oder Aufwandüberschüsse aus den obligatorischen
 Leistungen des Amtes werden auf neue Rechnung vorgetragen.
 2 Der Ertragsüberschuss, der auf den vom Amt auf vertraglicher Grundlage
 erbrachten Dienstleistungen erzielt wird, wird zur Hälfte an den Staat
 abgeliefert und zur anderen Hälfte vom Amt einbehalten.
-1
-
 5. KAPITEL
 Schlussbestimmungen
 Art. 27
@@ -321,19 +345,27 @@ Dienstverhältnis des Staatspersonals, soweit sie die Auflösung des
 Dienstverhältnisses der Mitarbeiter, die zu Beamten ernannt worden sind,
 betreffen.
 Art. 28
+
 b) Eigentum
-Das Amt erwirbt vom Staat bei Inkrafttreten dieses Gesetzes das
-Gebäude, die Einrichtungen und das Mobiliar, die der Erfüllung seiner
-Aufgaben dienen.
+
+1 Das Amt erwirbt vom Staat bei Inkrafttreten dieses Gesetzes das Gebäude,
+
+die Einrichtungen und das Mobiliar, die der Erfüllung seiner Aufgaben
+dienen.
 2 Der Staat errichtet zugunsten des Amtes ein Baurecht auf dem
 Grundstück.
-1
-
 Art. 29
 Änderung bisherigen Rechts
 Das Gesetz vom 12. November 1981 zur Ausführung der
 Bundesgesetzgebung über den Strassenverkehr (SGF 781.1) wird wie folgt
 geändert:
+...
+Art. 30
+
+Inkrafttreten
+
+Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er
+bestimmt das Datum des Inkrafttretens. 1)
 
 7
 
@@ -341,11 +373,6 @@ Amt für Strassenverkehr und Schifffahrt – G
 
 122.23.7
 
-...
-Art. 30
-Inkrafttreten
-Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er
-bestimmt das Datum des Inkrafttretens. 1)
 1) Datum des Inkrafttretens: 1. Januar 1997 (StRB 10.9.1996).
 
 8
