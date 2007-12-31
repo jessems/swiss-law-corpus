@@ -4,62 +4,45 @@ sr: "747.224.221.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/331"
 title: "Ordinanza del 19 aprile 2002 sulla messa in vigore del regolamento concernente il rilascio delle patenti per il Reno superiore"
 lang: "it"
-version: "2002-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/331/20020701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-331-20020701-it-pdf-a.pdf"
-format: "pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/331/20080101/it/xml/fedlex-data-admin-ch-eli-cc-2002-331-20080101-it-xml-2.xml"
+format: "akn"
 ---
 
 747.224.221.1
-Ordinanza
-sulla messa in vigore del regolamento concernente
-il rilascio delle patenti per il Reno superiore
-del 19 aprile 2002 (Stato 6 agosto 2002)
 
-Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia
-e delle comunicazioni,
-visto l’articolo 28 capoverso 1 della legge federale del 3 ottobre 19751 sulla
-navigazione interna;
-in esecuzione degli articoli 2 e 7 della convenzione del 10 maggio 18792 tra la
-Svizzera e il Granducato di Baden relativamente alla navigazione sul Reno da
-Neuhausen fin sotto a Basilea,
+Ordinanza<br>sulla messa in vigore del regolamento concernente<br>il rilascio delle patenti per il Reno superiore
+
+del 19 aprile 2002 (Stato 1° gennaio 2008)
+
+Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia<br>e delle comunicazioni,
+
+visto l’articolo 28 capoverso 1 della legge federale del 3 ottobre 1975[^1] sulla <br>navigazione interna;<br>in esecuzione degli articoli 2 e 7 della convenzione del 10 maggio 1879[^2] tra la <br>Svizzera e il Granducato di Baden relativamente alla navigazione sul Reno da <br>Neuhausen fin sotto a Basilea,
+
 ordina:
 
-Art. 1
-Il regolamento del 19 aprile 20023 concernente il rilascio delle patenti per il Reno
-superiore e riprodotto in allegato, è messo in vigore dal 1° luglio 2002.
-Art. 2
-1 Il Cantone di Basilea Città, rappresentato dalla Direzione della navigazione renana
+###### Art. 1
 
-di Basilea (Rheinschifffahrtsdirektion Basel), è incaricato dell’esecuzione del regolamento del 19 aprile 20024 concernente il rilascio delle patenti per il Reno superiore.
-2 Per facilitare e rendere uniforme l’applicazione del presente regolamento, la Dire-
+Il regolamento del 19 aprile 2002[^3] concernente il rilascio delle patenti per il Reno superiore e riprodotto in allegato, è messo in vigore dal 1° luglio 2002.
 
-zione della navigazione renana di Basilea (Rheinschifffahrtsdirektion Basel) può
-emanare delle direttive.
-Art. 3
-Sono abrogati il regolamento del 2 aprile 19985 concernente il rilascio delle patenti
-per il Reno superiore e l’ordinanza del 2 aprile 19986 sulla messa in vigore del regolamento concernente il rilascio delle patenti per il Reno superiore.
+###### Art. 2[^4]
 
-RU 2002 2500
-1
-RS 747.201
-2
-RS 0.747.224.32
-3
-RS 747.224.221
-4
-RS 747.224.221
-5
-[RU 1998 2224]
-6
-[RU 1998 1568]
+<sup>1</sup> I Porti Renani Svizzeri sono incaricati dell’esecuzione del regolamento del 19 aprile 2002[^5] concernente il rilascio delle patenti per il Reno superiore.
 
-1
+<sup>2</sup> Per facilitare e rendere uniforme l’applicazione del presente regolamento, i Porti Renani Svizzeri possono emanare direttive.
 
-747.224.221.1
+###### Art. 3
 
-Art. 4
+Sono abrogati il regolamento del 2 aprile 1998[^6] concernente il rilascio delle patenti per il Reno superiore e l’ordinanza del 2 aprile 1998[^7] sulla messa in vigore del regolamento concernente il rilascio delle patenti per il Reno superiore.
+
+###### Art. 4
+
 La presente ordinanza entra in vigore il 1° luglio 2002.
 
-2
-
-Navigazione sul Reno
+[^1]: RS 747.201
+[^2]: RS 0.747.224.32
+[^3]: RS 747.224.221
+[^4]: Nuovo testo giusta il n. I 11 dell'O del DATEC del 22 nov. 2007 concernente gli adeguamenti connessi all’istituzione dei Porti Renani Svizzeri, in vigore dal 1° gen. 2008 (RU 2007 7069).
+[^5]: RS 747.224.221
+[^6]: [RU 1998 2224]
+[^7]: [RU 1998 1568]
