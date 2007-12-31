@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.000"
 title: "Gesetz über das Gesundheitswesen des Kantons Graubünden"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/45888/it"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/45893/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8571"
 format: "pdf"
 ---
@@ -991,20 +991,22 @@ Art.
 Rimedi giuridici
 
 1 Contro decisioni dell'Ufficio l'interessato può presentare ricorso al Dipartimento preposto.
-2 Contro decisioni del Dipartimento in questioni amministrative l'interessato può presentare ricorso al Tribunale
 
-amministrativo e in questioni penali appello alla Commissione del Tribunale cantonale.
+71 Contro decisioni del Dipartimento in questioni amministrative l'interessato può presentare ricorso al Tribunale
+amministrativo e in questioni penali appello al Tribunale cantonale.
+2
+
 3
 
-71 In caso di sequestri e chiusure di esercizi secondo l'articolo 50 il termine d'impugnazione è di dieci giorni.
+72 In caso di sequestri e chiusure di esercizi secondo l'articolo 50 il termine d'impugnazione è di dieci giorni.
 
 Art.
 
-52 72
+52 73
 
 VIII.
 
-Disposizioni finali 73
+Disposizioni finali 74
 
 Art.
 
@@ -1012,8 +1014,8 @@ Art.
 
 Entrata in vigore
 
-1 Il Governo stabilisce la data dell'entrata in vigore. 74
-2 ... 75
+1 Il Governo stabilisce la data dell'entrata in vigore. 75
+2 ... 76
 
 Art.
 
@@ -1024,13 +1026,13 @@ Disposizioni transitorie
 1 Le disposizioni emanate in base alla legge sull'organizzazione del servizio dell'igiene pubblica del 6 settembre 1953
 
 prima dell'entrata in vigore della presente legge rimangono valide.
-2 ... 76
-3 ... 77
-4 ... 78
+2 ... 77
+3 ... 78
+4 ... 79
 
 Art.
 
-55 79
+55 80
 
 Note finali
 1
@@ -1040,12 +1042,12 @@ M 12 set. 1983, 143; PGC 1983/84, 368, 1a lettura e PGC 1984/85, 6, 2a lettura
 2
 
 Introduzione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è
-scaduto inutilizzato il 25 gen. 2006; posta in vigore il 1° apr. 2006 con DG del 14 mar. 2006.
+scaduto inutilizzato il 25 gen. 2006; posta in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
 3
 
 Abrogazione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è
-scaduto inutilizzato il 25 gen. 2006; posta in vigore il 1° apr. 2006 con DG del 14 mar. 2006.
+scaduto inutilizzato il 25 gen. 2006; posta in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
 4
 
@@ -1066,7 +1068,7 @@ Testo, nonché abrogazione dei capoversi 2 e 3 giusta DGC del 19 ott. 2005, PGC 
 7
 
 Introduzione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è
-scaduto inutilizzato il 25 gen. 2006; posta in vigore il 1° apr. 2006 con DG del 14 mar. 2006.
+scaduto inutilizzato il 25 gen. 2006; posta in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
 8
 
@@ -1376,28 +1378,28 @@ inutilizzato il 25 gen. 2006; posto in vigore il 1° apr. 2006 con DG del 14 mar
 
 71
 
+Testo giusta l'appendice alla legge sull'organizzazione giudiziaria n. 9, AGS 2006, FUC 4647; entrato in vigore il 1° gen.
+2008.
+
+72
+
 Introduzione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3410; entrata in vigore
 il 1° gen. 2007
 
-72
+73
 
 Abrogazione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è
 scaduto inutilizzato il 25 gen. 2006; posta in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
-73
+74
 
 Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è scaduto
 inutilizzato il 25 gen. 2006; posto in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
-74
+75
 
 Il Governo l'ha dichiarata in vigore, ad eccezione del capitolo VI: «Altre professioni dell'igiene pubblica», per il 1o gen.
 1985; questo capitolo è stato dichiarato in vigore per il 1o lug. 1986
-
-75
-
-Abrogazione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è
-scaduto inutilizzato il 25 gen. 2006; posta in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
 76
 
@@ -1415,6 +1417,11 @@ Abrogazione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005,
 scaduto inutilizzato il 25 gen. 2006; posta in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
 79
+
+Abrogazione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è
+scaduto inutilizzato il 25 gen. 2006; posta in vigore il 1° apr. 2006 con DG del 14 mar. 2006
+
+80
 
 Abrogazione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è
 scaduto inutilizzato il 25 gen. 2006; posta in vigore il 1° apr. 2006 con DG del 14 mar. 2006

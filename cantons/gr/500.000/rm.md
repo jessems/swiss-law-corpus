@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.000"
 title: "Gesetz über das Gesundheitswesen des Kantons Graubünden"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/45888/rm"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/45893/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8571"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ Art.
 
 1
 
-Champ d'applicaziun
-ed intent
+Champ d'applicaziun ed intent
 
 Questa lescha regla ils fatgs da sanadad publics ed ha l'intent da proteger, mantegnair e promover la sanadad da la
 populaziun.
@@ -232,7 +231,7 @@ la promoziun da la sanadad e la prevenziun da lur populaziun;
 
 b)
 
-l'infurmaziunda la populaziun davart modas da viver e davart cundiziuns da viver che promovan lur sanadad.
+l'infurmaziun da la populaziun davart modas da viver e davart cundiziuns da viver che promovan lur sanadad.
 
 Art.
 1
@@ -385,7 +384,7 @@ Art.
 Ospitals privats
 1. obligaziun da dumandar ina permissiun
 
-29 Il manaschi d'ospitals privats e da clinicas privatas basegna ina permissiun.
+29 La gestiun d'ospitals privats e da clinicas privatas basegna ina permissiun.
 
 2 La permissiun vegn concedida, sche la direcziun ed ils collavuraturs pon prestar ils mussaments necessaris da lur
 
@@ -409,7 +408,7 @@ Laboratoris publics
 
 31 En cas da basegn po il chantun installar e manar laboratoris.
 
-2 El po sa participar a tals instituts u sustegnair l'institut ed il manaschi cun contribuziuns.
+2 El po sa participar a tals instituts u sustegnair l'institut e la gestiun cun contribuziuns.
 
 Art.
 1
@@ -418,11 +417,11 @@ Art.
 
 Instituts privats
 
-32 L'indriz ed il manaschi da laboratoris privats sco er d'instituts medicinals basegnan ina permissiun.
+32 L'indriz e la gestiun da laboratoris privats sco er d'instituts medicinals basegnan ina permissiun.
 
 2 La permissiun vegn concedida, sche la direcziun ed ils collavuraturs pon prestar ils mussaments necessaris da lur
 
-qualificaziun, sch'ils indrizs necessaris èn avant maun e sch'in manaschi irreproschabel vegn garantì.
+qualificaziun, sch'ils indrizs necessaris èn avant maun e sch'ina gestiun irreproschabla vegn garantì.
 3 Sche questas premissas n'èn betg pli ademplidas, vegn la permissiun retratga suenter ch'in avertiment è vegnì fatg.
 
 V. Purschidas per la tgira staziunara e l'assistenza da pazients stabels e da persunas attempadas sco er per la
@@ -916,7 +915,7 @@ Art.
 
 Apotecas
 
-1 Il manaschi d'ina apoteca publica basegna ina permissiun.
+1 La gestiun d'ina apoteca publica basegna ina permissiun.
 2 A las apotecas betg publicas èsi scumandà d'exequir recepts da medis u da dentists.
 
 Art.
@@ -978,7 +977,7 @@ Confiscaziun, serrada d'in manaschi
 substanzas che donnegeschan la sanadad. La restituziun vegn disponida, uschespert ch'i n'exista nagin privel pli. Sch'i
 sto vegnir fatg quint cun in privel permanent, vegn disponida l'utilisaziun u la destrucziun dals products, dals objects, dals
 elements, da las plantas, dals apparats u da las substanzas ch'èn vegnids confiscads.
-2 Sche la sanadad publica vegn periclitada tras il manaschi da praticas e da manaschis, po vegnir disponida lur serrada.
+2 Sche la sanadad publica vegn periclitada tras la gestiun da praticas e da manaschis, po vegnir disponida lur serrada.
 
 La reavertura da praticas respectivamain da manaschis vegn disponida, cur ch'il privel è eliminà. Sch'i sto vegnir fatg
 quint cun in privel permanent, vegn disponida la liquidaziun da la pratica respectivamain dal manaschi.
@@ -996,7 +995,7 @@ Meds legals
 
 70 Cunter decisiuns dal departament po la persuna pertutgada far recurs tar la dretgira administrativa, sch'i sa tracta da
 
-fatgs administrativs, ed appellar a la giunta da la dretgira chantunala, sch'i sa tracta da fatgs penals.
+fatgs administrativs, ed appellar a la dretgira chantunala, sch'i sa tracta da fatgs penals.
 3
 
 71 Tar confiscaziuns ed en cas che manaschis vegnan serrads tenor l'artitgel 50 importa il termin per meds legals 10
@@ -1430,8 +1429,8 @@ per il 1. d'avrigl 2006
 
 70
 
-versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3317; entrà en vigur il
-1. da schaner 2007
+versiun tenor la cifra 9 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4615; entrà en vigur il
+1. da schaner 2008
 
 71
 
