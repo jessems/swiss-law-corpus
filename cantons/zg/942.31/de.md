@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "942.31"
 title: "Ruhetags- und Ladenöffnungsgesetz"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/109110/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/109111/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20523"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ SR 822.11
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 942.31
 §3
@@ -71,22 +71,27 @@ o) Warenverkauf an Märkten;
 p) temporäre Ausstellungen mit Verkauf der ausgestellten Waren;
 q) Verkauf von Esswaren, Getränken, Spielwaren, Festartikeln, Souvenirs
 und dergleichen im Zusammenhang mit Fest-, Kultur- und Sportanlässen
-sowie ähnlichen Veranstaltungen auf den Plätzen und in den Räumlichkeiten, wo die Veranstaltungen stattfinden.
+sowie ähnlichen Veranstaltungen auf den Plätzen und in den Räumlichkeiten, wo die Veranstaltungen stattfinden;
+r) Take-away-Betriebe.1)
 3
 Der Regierungsrat kann weitere Verkaufslokale Abs. 2 unterstellen, sofern für breite Bevölkerungskreise ein Bedürfnis besteht.
-
 §4
 Öffnungszeiten an Werktagen
 1
 An Werktagen können die Verkaufslokale ab 6 Uhr bis längstens 19 Uhr,
 an Vorabenden von öffentlichen Ruhetagen bis längstens 17 Uhr, geöffnet
 sein.
+1)
+
+2
+
+Fassung gemäss Änderung vom 21. Aug. 2007 (GS 29, 315); in Kraft am 25. Aug. 2007.
+
+942.31
 2
 Der Gemeinderat kann pro Woche an einem Tag, ausgenommen an Vorabenden von öffentlichen Ruhetagen, einen Abendverkauf bis längstens 21.30
 Uhr bewilligen, und zwar generell oder nur für beschränkte Dauer.
-2
 
-942.31
 §5
 Öffnungszeiten an öffentlichen Ruhetagen
 1
@@ -97,29 +102,41 @@ die generelle Öffnung der Verkaufslokale bewilligen. Die Geschäfte dürfen
 dabei ab 10 Uhr bis längstens 17 Uhr geöffnet sein.
 §6
 Vollzug
+1
 Die Gemeinderäte vollziehen dieses Gesetz.
+2
+Sie sind zudem für den Vollzug der Verordnung über die Bekanntgabe
+von Preisen1) zuständig.2)
 §7
 Aufhebung bisherigen Rechts
 Mit dem Inkrafttreten dieses Gesetzes werden die folgenden Bestimmungen aufgehoben:
 a) Gesetz über die öffentlichen Ruhetage und die Öffnungszeiten der
-Verkaufsgeschäfte vom 4. November 19741);
-b) § 15 des Filmgesetzes vom 6. Juli 19722);
+Verkaufsgeschäfte vom 4. November 19743);
+b) § 15 des Filmgesetzes vom 6. Juli 19724);
 c) § 18 Abs. 2 des Gesetzes über Spielautomaten und Spiellokale vom
-25. Februar 19823).
-d) Einführungsgesetz zum Bundesgesetz über die Arbeit in Industrie, Gewerbe und Handel vom 31. Oktober 19664).
-§8
-Inkrafttreten
-Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der
-Kantonsverfassung. Es tritt am 1. Januar 2004 in Kraft.
+25. Februar 19825).
+d) Einführungsgesetz zum Bundesgesetz über die Arbeit in Industrie, Gewerbe und Handel vom 31. Oktober 19666).
 
-GS 20, 531
-GS 20, 183
+SR 942.211
+Fassung gemäss Finanz- und Aufgabenreform vom 30. Aug. 2007 (GS 29, 383); in Kraft am 1. Jan. 2008.
 3)
-GS 22, 265
+GS 20, 531
 4)
+GS 20, 183
+5)
+GS 22, 265
+6)
 GS 19, 213
 1)
 2)
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
+
+942.31
+§8
+Inkrafttreten
+Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der
+Kantonsverfassung. Es tritt am 1. Januar 2004 in Kraft.
+
+4
