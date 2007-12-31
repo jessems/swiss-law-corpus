@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.26"
 title: "Verordnung über die Gebühren in Fremdenpolizeisachen"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/129363/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/129380/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23031"
 format: "pdf"
 ---
@@ -15,18 +15,15 @@ format: "pdf"
 Verordnung
 über die Gebühren in Fremdenpolizeisachen
 Der Regierungsrat des Kantons Bern,
-gestützt auf das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten
-einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit vom 21. Juni
-1999 [SR 0.142.112.681] (Freizügigkeitsabkommen; FZA), Artikel 30 der Verordnung des Bundesrates vom
-23. Mai 2001 über die schrittweise Einführung des freien Personenverkehrs zwischen der Schweizerischen
-Eidgenossenschaft und der Europäischen Gemeinschaft sowie ihren Mitgliedstaaten [SR 142.203]
-(Verordnung über die Einführung des freien Personenverkehrs, VEP), Artikel 1 ff. der Verordnung des
-Bundesrates vom 20. Mai 1987 über die Gebühren zum Bundesgesetz über Aufenthalt und Niederlassung
-der Ausländer [SR 142.241] (Gebührenverordnung ANAG), Artikel 9 ff. der Verordnung des Bundesrates
-vom 11. August 1999 über die Abgabe von Reisepapieren an ausländische Personen [SR 143.5] (RPAV)
-sowie Artikel 36 ff. des Gesetzes vom 10. November 1987 über den Finanzhaushalt [Aufgehoben durch G
-vom 26. 3. 2002 über die Steuerung von Finanzen und Leistungen, BSG 620.0] (Finanzhaushaltgesetz, FHG),
-auf Antrag der Polizei- und Militärdirektion, [Ingress Fassung vom 29. 5. 2002]
+gestützt auf das Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft
+einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die
+Freizügigkeit [SR 0.142.112.681], Artikel 124 Absatz 2 des Bundesgesetzes vom 16. Dezember 2005 über
+die Ausländerinnen und Ausländer (AuG [SR 142.20]), die Verordnung des Bundesrates vom 24. Oktober
+2007 über die Gebühren zum Bundesgesetz über die Ausländerinnen und Ausländer
+(Gebührenverordnung AuG, GebV-AuG [SR 142.209]) sowie Artikel 17 der Verordnung des Bundesrates
+vom 27. Oktober 2004 über die Ausstellung von Reisedokumenten für ausländische Personen (RDV [SR
+143.5]),
+auf Antrag der Polizei- und Militärdirektion, [Ingress Fassung vom 24. 10. 2007]
 beschliesst:
 Art. 1
 Grundsatz und Geltungsbereich
@@ -110,41 +107,17 @@ Verjährung
 2 Die Verjährung wird durch jede Verwaltungshandlung unterbrochen, mit der die Gebührenforderung
 
 beim Pflichtigen geltend gemacht wird.
-Art. 10 [Fassung vom 18. 2. 2002]
+Art. 10 [Fassung vom 24. 10. 2007]
 Tarif
 Das Amt für Migration und Personenstand und die Gemeinden erheben folgende Gebühren:
-1. Gebühr von 65 Franken
-Erwachsene entrichten eine Gebühr von 65 Franken für folgende Verfügungen und
-Dienstleistungen:
-2. Gebühr von 25 Franken
-Erwachsene entrichten eine Gebühr von 25 Franken für folgende Verfügungen und
-Dienstleistungen:
-3. Kindergebühr
-Für Verfügungen und Dienstleistungen nach Ziffer 1 beträgt die Gebühr für Kinder bis 18 Jahre 30
-Franken. Wo die Gemeinde an den Gebühreneinnahmen beteiligt ist (Ziff.1, Bst. c-g und i-m) beträgt der
-Anteil des Kantons an den Kindergebühren 20 Franken, jener der Gemeinde 10 Franken.
-Für Verfügungen und Dienstleistungen nach Ziffer 2 beträgt die Gebühr für Kinder bis 18 Jahre 12.50
-Franken. Wo die Gemeinde an den Gebührenein-nahmen beteiligt ist (Ziff.2, Bst. b und e) beträgt der
-Anteil des Kantons an den Kindergebühren 8 Franken, jener der Gemeinde 4.50 Franken. Bei der
-Anmeldung nach Ziffer 2 Buchstabe f geht der gesamte Betrag von 12.50 Franken an die Gemeinde.
-4. Gebühr Zentrales Ausländerregister (ZAR)
-In den Gebühren nach den Ziffern 1 bis 3 sind die Gebühren für die Datenbearbeitung im Zentralen
-Ausländerregister (ZAR) enthalten.
-5. Besondere Gebühren
-Die Fremdenpolizeibehörden können für Auskünfte Gebühren bis zu 60 Franken und für
-fremdenpolizeiliche Verfahren Gebühren bis zu 500 Franken verlangen. Die Gebührenhöhe wird nach
-
-Aufwand bemessen.
+1. Gebühr von 95 Franken
 Gesamtgebühr
+CHF
 
 Kanton
+CHF
 
 Gemeinde
-
-CHF
-
-CHF
-
 CHF
 
 a
@@ -153,30 +126,107 @@ Zusicherung einer
 Bewilligung oder
 Einreisebewilligung
 
-65.-
+95.-
 
-65.-
+95.-
 
 –.–
 
 b
 
 Ermächtigung zur
-Visumerteilung, Ausstellung
+95.Visumerteilung, Ausstellung
 eines Rückreisevisums oder
 Änderung eines Visums
 
-65.-
-
-65.-
+95.-
 
 –.–
 
 c
 
 Ausstellung oder
-65.Verlängerung einer
-Kurzaufenthalts-, Aufenthaltsoder Grenzgängerbewilligung
+Verlängerung einer
+Kurzaufenthalts-,
+Aufenthalts- oder
+Grenzgängerbewilligung
+
+95.-
+
+75.-
+
+20.-
+
+d
+
+Bewilligung zum
+Stellenantritt und zum
+Kantons-, Stellen- und
+Berufswechsel
+
+95.-
+
+75.-
+
+20.-
+
+e
+
+Erteilung einer
+Niederlassungsbewilligung
+
+95.-
+
+75.-
+
+20.-
+
+2. Gebühr von 65 Franken
+Gesamtgebühr
+CHF
+
+Kanton
+CHF
+
+Gemeinde
+CHF
+
+a
+
+Verlängerung der
+Kontrollfrist des
+Ausländerausweises über
+die
+Niederlassungsbewilligung
+
+65.-
+
+45.-
+
+20.-
+
+b
+
+Verlängerung der Frist,
+während der die
+Niederlassungsbewilligung
+bei Auslandsaufenthalt
+bestehen bleibt
+
+65.-
+
+45.-
+
+20.-
+
+c
+
+Verlängerung des
+Ausländerausweises für
+vorläufig aufgenommene
+Personen
+
+65.-
 
 45.-
 
@@ -184,97 +234,16 @@ Kurzaufenthalts-, Aufenthaltsoder Grenzgängerbewilligung
 
 d
 
-Bewilligung zum Stellenantritt 65.und zum Kantons-, Stellenund Berufswechsel
+Ersatz und Änderung eines
+Ausländerausweises
+
+65.-
 
 45.-
 
 20.-
 
 e
-
-Änderung oder Ersatz eines
-Ausländerausweises mit
-Ausnahme der
-Adressänderung innerhalb
-der Wohnsitzgemeinde und
-der Adressänderungen bei
-Grenzgängern
-
-65.-
-
-45.-
-
-20.-
-
-f
-
-Erteilung einer
-Niederlassungsbewilligung
-und Verlängerung der
-Kontrollfrist einer
-Niederlassungsbewilligung
-
-65.-
-
-45.-
-
-20.-
-
-g
-
-Verlängerung der Frist,
-während der eine
-Niederlassungsbewilligung
-bei Auslandabwesenheit
-aufrecht erhalten werden
-kann
-
-65.-
-
-45.-
-
-20.-
-
-h
-
-Einverständnis nach Artikel 8 65.Absatz 2 des
-Bundesgesetzes vom 26.
-März 1931 über Aufenthalt
-und Niederlassung der
-Ausländer (ANAG) [SR
-
-65.-
-
-–.–
-
-142.20]
-
-i
-
-Erteilung oder Verlängerung
-der vorläufigen Aufnahme
-
-65.-
-
-45.-
-
-20.-
-
-k
-
-Änderung oder Ersatz des
-Ausweises von vorläufig
-aufgenommenen
-Ausländerinnen und
-Ausländern
-
-65.-
-
-45.-
-
-20.-
-
-l
 
 Verwarnung
 
@@ -284,67 +253,37 @@ Verwarnung
 
 20.-
 
-m
+f
 
-Androhung einer Ausweisung 65.-
-
-45.-
-
-20.-
-
-n
-
-Aufhebung oder
-Suspendierung einer
-Ausweisungsverfügung
-
-65.-
-
-–.–
-
-65.-
-
-o
-
-Bewilligung zum Stellenantritt 65.oder zum Stellenwechsel für
+Bewilligung zum
+Stellenantritt oder zum
+Stellenwechsel für
 Asylsuchende
 
 65.-
 
+65.-
+
 –.–
 
+3. Gebühr von 25 Franken
 Gesamtgebühr
+CHF
 
 Kanton
+CHF
 
 Gemeinde
-
-CHF
-
-CHF
-
 CHF
 
 a
 
-Behandlung von
-25.Gesuchen um
-Einreisebewilligung, wenn
-die Zusicherung oder
-Einreisebewilligung vom
-Bundesamt für
-Ausländerfragen zu
-erteilen ist
-
-25.-
-
-–.–
-
-b
-
-Änderung der Adresse
+Adressänderung
 innerhalb der
-Wohnsitzgemeinde
+Wohnsitzgemeinde, des
+Arbeitgebers und bei
+Grenzgängerinnen und
+Grenzgängern
 
 25.-
 
@@ -352,12 +291,10 @@ Wohnsitzgemeinde
 
 7.-
 
-c
+b
 
-Änderung der Adresse
-von Arbeitgeber,
-Arbeitsort oder Wohnsitz
-bei Grenzgängern
+Einholen eines
+Strafregisterauszuges
 
 25.-
 
@@ -365,7 +302,33 @@ bei Grenzgängern
 
 –.–
 
+c
+
+Meldebestätigung für
+25.Arbeitnehmerinnen und
+Arbeitnehmer und
+selbständig erwerbstätige
+Personen
+
+25.-
+
+–.–
+
 d
+
+Behandlung von
+25.Gesuchen um
+Einreisebewilligung,
+wenn die Zusicherung
+oder Einreisebewilligung
+vom Bundesamt für
+Migration zu erteilen ist
+
+25.-
+
+–.–
+
+e
 
 Ausstellen einer
 Bestätigung
@@ -376,20 +339,21 @@ Bestätigung
 
 –.–
 
-e
+f
 
 Behandlung von
-25.Gesuchen um Ausstellung
-von Reisepapieren für
+25.Gesuchen um
+Ausstellung von
+Reisepapieren für
 schriftenlose Ausländer
 durch das Bundesamt für
-Flüchtlinge
+Migration
 
 18.-
 
 7.-
 
-f
+g
 
 Eintrag der Anmeldung
 
@@ -399,7 +363,7 @@ Eintrag der Anmeldung
 
 25.-
 
-g
+h
 
 Kontrolle der
 Garantieerklärung
@@ -410,29 +374,55 @@ Garantieerklärung
 
 –.–
 
+4. Kindergebühr
+Für Verfügungen und Dienstleistungen nach Ziffer 1 beträgt die Gebühr für Kinder bis 18 Jahre
+47.50 Franken. Wo die Gemeinde an den Gebühreneinnahmen beteiligt ist (Ziff. 1, Bst. c bis e),
+beträgt der Anteil des Kantons an den Kindergebühren 35 Franken, jener der Gemeinde 12.50
+Franken.
+Für Verfügungen und Dienstleistungen nach Ziffer 2 beträgt die Gebühr für Kinder bis 18 Jahre
+30 Franken. Wo die Gemeinde an den Gebühreneinnahmen beteiligt ist (Ziff. 2, Bst. a bis e),
+beträgt der Anteil des Kantons an den Kindergebühren 20 Franken, jener der Gemeinde 10
+Franken.
+Für Verfügungen und Dienstleistungen nach Ziffer 3 beträgt die Gebühr für Kinder bis 18 Jahre
+12.50 Franken. Wo die Gemeinde an den Gebühreneinnahmen beteiligt ist (Ziff. 3, Bst. a und f),
+beträgt der Anteil des Kantons an den Kindergebühren 8 Franken, jener der Gemeinde 4.50
+Franken. Bei der Anmeldung nach Ziffer 3 Buchstabe f geht der gesamte Betrag von 12.50
+Franken an die Gemeinde.
+
+5. Gebühr für das Zentrale Migrationsinformationssystem
+In den Gebühren nach den Ziffern 1 bis 3 sind die Gebühren für die Datenbearbeitung im
+Zentralen Migrationsinformationssystem (ZEMIS) enthalten.
+6. Besondere Gebühren
+Die Fremdenpolizeibehörden können für Auskünfte Gebühren bis zu 60 Franken und für
+fremdenpolizeiliche Verfahren Gebühren bis zu 500 Franken verlangen. Die Gebührenhöhe wird
+nach Aufwand bemessen.
 Art. 10a [Eingefügt am 18. 12. 2002]
 Kostenlose Dienstleistungen
-1 Legen Ausländer, die sich auf das Abkommen vom 21. Juni 1999 zwischen der Schweizerischen
+1 Legen Ausländerinnen und Ausländer, die sich auf das Abkommen zwischen der Schweizerischen
 
 Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits
-über die Freizügigkeit [SR 0.142.112.681] sowie das Abkommen vom 21. Juni 2001 zur Änderung des
-Übereinkommens vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation [SR
-0.632.31] berufen können, eine Zusicherung der Bewilligung nach Artikel 10 Ziffer 1 Buchstabe c vor, ist die
-Kurzaufenthalts-, Aufenthalts- oder Niederlassungsbewilligung kostenlos.
+über die Freizügigkeit sowie das Abkommen vom 21. Juni 2001 zur Änderung des Übereinkommens vom
+4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation [SR 0.632.31] berufen können,
+eine Zusicherung der Bewilligung nach Artikel 10 Ziffer 1 Buchstabe a vor, ist die Kurzaufenthalts-,
+Aufenthalts- oder Niederlassungsbewilligung kostenlos. [Fassung vom 24. 10. 2007]
 2 Die Abmeldung in der Gemeinde ist kostenlos.
+
+Art. 10b [Eingefügt am 24. 10. 2007]
+Inkasso
+1 Das zuständige Amt erhebt die Gebühren für ausländerrechtliche Verfahren in der Regel per Rechnung.
+2 Die Gebühren für Entfernungsmassnahmen erhebt das Amt per Nachnahme.
 
 Art. 11
 Grössere Stadtgemeinden
 Eine besondere Gebührenaufteilung mit den grösseren Stadtgemeinden gemäss Artikel 2 der kantonalen
-Verordnung vom 19. Juli 1972 über Aufenthalt und Niederlassung der Ausländer [BSG 122.21] bleibt
-vorbehalten.
+Verordnung vom 19. Juli 1972 über Aufenthalt und Niederlassung der Ausländer [Aufgehoben durch
+EinführungsV vom 14. 10. 2009 zum Ausländer - und zum Asylgesetz, BSG 122.201] bleibt vorbehalten.
 Art. 12
 Aufhebung bisherigen Rechtes
 Die Verordnung vom 29. Juni 1983 über die Gebühren in Fremdenpolizeisachen wird aufgehoben.
 Ebenfalls sind alle im Widerspruch zur neuen Verordnung stehenden, vom Regierungsrat und von den
 Gemeindebehörden erlassenen Tarife in Fremdenpolizeisachen aufgehoben.
 Art. 13
-
 Inkrafttreten
 Diese Verordnung tritt auf den 1. Januar 1988 in Kraft.
 Bern, 16. Dezember 1987
@@ -447,6 +437,7 @@ GS 1987/365, in Kraft am 1. 1. 1988
 GS 1992/440, in Kraft am 31. 12. 1992
 31.3.1993 V
 GS 1993/268, in Kraft am 1. 4. 1993
+
 21.2.1996 V
 BAG 96–24, in Kraft am 1. 5. 1996
 26.5.1999 V
@@ -457,3 +448,5 @@ BAG 01–9, in Kraft am 1. 1. 2001
 BAG 02–36, in Kraft am 1. 6. 2002
 18.12.2002 V
 BAG 03–12, in Kraft am 1. 1. 2003
+24.10.2007 V
+BAG 07–123, in Kraft am 1. 1. 2008
