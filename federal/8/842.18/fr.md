@@ -4,8 +4,8 @@ sr: "842.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/325"
 title: "Ordonnance du DEFR du 19 mai 2004 sur les coopératives d'habitation du personnel de la Confédération"
 lang: "fr"
-version: "2004-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/325/20040601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-325-20040601-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/325/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-325-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,23 +15,23 @@ de la Confédération
 
 842.18
 
-du 19 mai 2004 (Etat le 1er juin 2004)
+du 19 mai 2004 (Etat le 1er janvier 2008)
 
 Le Département fédéral de l’économie,
-vu l’art. 60, al. 1, de l’ordonnance du 26 novembre 2003 encourageant le logement à
-loyer ou à prix modérés (OLOG)1,
+vu l’art. 60, al. 1, de l’ordonnance du 26 novembre 2003 encourageant le logement
+à loyer ou à prix modérés (OLOG)1,
 arrête:
 Art. 1
 
 But
 
-1 La présente ordonnance règle la gestion des prêts hypothécaires accordés aux coo-
+1 La présente ordonnance règle la gestion des prêts hypothécaires accordés aux
 
-pératives d’habitation du personnel de la Confédération (coopératives) et provenant
-des moyens mis à disposition par la Confédération ou par la Caisse fédérale de pensions PUBLICA (PUBLICA). Elle vise à assurer que ces prêts sont utilisés conformément aux dispositions et que les différentes coopératives sont administrées selon
-les mêmes principes. Elle permet notamment de garantir que des logements seront
-mis à disposition à des prix raisonnables et seront loués en priorité aux personnes
-énumérées à l’art. 4.
+coopératives d’habitation du personnel de la Confédération (coopératives) et provenant des moyens mis à disposition par la Confédération ou par la Caisse fédérale de
+pensions PUBLICA (PUBLICA). Elle vise à assurer que ces prêts sont utilisés
+conformément aux dispositions et que les différentes coopératives sont administrées
+selon les mêmes principes. Elle permet notamment de garantir que des logements
+seront mis à disposition à des prix raisonnables et seront loués en priorité aux personnes énumérées à l’art. 4.
 2 Les coopératives bénéficient d’une gestion coopérative autonome dans le cadre des
 
 dispositions légales.
@@ -190,12 +190,12 @@ parties vers un accord. Si aucun accord n’est trouvé, il prend une décision.
 
 responsable peut être contrainte de prendre à sa charge tout ou partie des frais de
 procédure.
-3 Il peut être fait recours contre les décisions de l’office auprès de la Commission de
+3 Il peut être fait recours contre les décisions de l’office auprès du Tribunal adminis-
 
-recours du DFE.
-4 Les autorités de conciliation sont compétentes en matière de contrôle des frais ac-
+tratif fédéral.4
+4 Les autorités de conciliation sont compétentes en matière de contrôle des frais
 
-cessoires, conformément au code des obligations4 (CO).
+accessoires, conformément au code des obligations5 (CO).
 5 Les coopératives doivent fournir aux locataires des informations sur ces compéten-
 
 ces sous une forme appropriée.
@@ -208,12 +208,14 @@ Obligation de fournir des informations en cas de rénovation
 cas de rénovation impliquant une adaptation des loyers, les coopératives
 doivent fournir à l’office des informations sur le projet et sur les dépenses auxquelles il faut s’attendre.
 
-2 À la fin des travaux de rénovation, les coopératives doivent fournir à l’office des
+2 A la fin des travaux de rénovation, les coopératives doivent fournir à l’office des
 
 informations sur les dépenses effectuées et sur les nouveaux loyers.
 
 4
+5
 
+Nouvelle teneur selon le ch. I de l’O du DFE du 6 déc. 2007 (RO 2007 7127).
 RS 220
 
 3
@@ -229,9 +231,9 @@ Intérêts et amortissements des prêts
 
 PUBLICA ne doit pas dépasser le taux inférieur de la fourchette des taux hypothécaires pratiqués par la Banque cantonale bernoise pour les hypothèques de 1er rang à
 taux variable, augmenté de 0,25 point.
-2 Pour les prêts accordés par la Confédération, le taux d’intérêt fixé à l’al. 1 est ré-
+2 Pour les prêts accordés par la Confédération, le taux d’intérêt fixé à l’al. 1 est
 
-duit de 1 % au maximum. L’office peut adapter le pourcentage de la réduction du
+réduit de 1 % au maximum. L’office peut adapter le pourcentage de la réduction du
 taux en cas de changement notable de la situation économique.
 3 Si la réduction d’intérêts consentie sur les prêts accordés par la Confédération aux
 
@@ -261,7 +263,7 @@ Présentation des comptes
 
 1 Les coopératives doivent présenter un rapport de gestion conforme aux principes
 
-énoncés aux art. 662 à 670 du CO5, comportant les comptes annuels (compte de profits et pertes, bilan et annexe) et un rapport annuel.
+énoncés aux art. 662 à 670 du CO6, comportant les comptes annuels (compte de profits et pertes, bilan et annexe) et un rapport annuel.
 2 La structure des comptes annuels doit en principe respecter les recommandations
 
 du plan comptable type créé par l’office à l’attention des maîtres d’ouvrage d’utilité
@@ -272,9 +274,9 @@ Obligation de fournir des informations
 
 1 Les coopératives sont tenues de participer aux enquêtes menées chaque année par
 
-l’office et de remplir à cet effet les questionnaires ; ces derniers doivent être retournés à l’office, accompagnés des rapports de gestion et de révision.
+l’office et de remplir à cet effet les questionnaires; ces derniers doivent être retournés à l’office, accompagnés des rapports de gestion et de révision.
 
-5
+6
 
 4
 
@@ -299,36 +301,19 @@ ainsi que de la charge de travail et ne doit pas dépasser les tarifs usuels.
 3 La somme totale des indemnisations doit rester dans les limites du raisonnable et
 
 doit apparaître dans la comptabilité.
-Art. 17
+Art. 177
 
-Organe de révision
+Obligation de révision
 
-1 Les coopératives sont tenues de recourir à un organe de révision indépendant dont
+1 L’obligation de révision est régie par le CO8.
+2 L’office exige un contrôle restreint de la part des coopératives qui ont décidé de ne
 
-les qualifications professionnelles sont reconnues au sens de l’art. 727a CO6.
-2 Il peut s’agir:
+pas se soumettre à une révision en application de l’art. 727a CO. Le contrôle doit
+être fait par une personne indépendante agréée par l’Autorité fédérale de surveillance en matière de révision.
+3 Pour les coopératives visées à l’al. 2 qui disposent d’un parc maximal de 30 appar-
 
-a.
-
-de deux ou trois personnes physiques compétentes disposant de connaissances et d’une expérience professionnelle suffisantes dans les domaines de la
-finance et de la comptabilité afin de remplir les exigences requises pour procéder à une révision sérieuse des comptes. Ces réviseurs doivent pouvoir
-prouver qu’ils ont au moins une formation commerciale et une expérience de
-plusieurs années dans les domaines de la finance et de la comptabilité ou
-dans les domaines de la fiducie ou de la révision des comptes. Ils ne doivent
-pas être membres de la coopérative, ou
-
-b.
-
-d’une société fiduciaire ou société de révision qui pratique la révision des
-comptes et peut garantir un travail indépendant. En principe, elle doit être
-membre d’une association professionnelle suisse reconnue.
-
-3 Les membres de la direction, les employés de la coopérative ou de l’un des mem-
-
-bres de la direction ainsi que les personnes effectuant pour la coopérative révisée des
-travaux incompatibles avec le mandat de révision ne peuvent pas être nommés réviseurs.
-4 Les résultats de la révision doivent être présentés dans un rapport écrit.
-
+tements bénéficiant de l’aide fédérale, l’office peut autoriser un contrôle des comptes annuels selon ses directives, pour autant que la personne chargée du contrôle
+possède les capacités requises.
 Art. 18
 
 Maintien de l’affectation
@@ -336,17 +321,7 @@ Maintien de l’affectation
 Afin de garantir le maintien de l’affectation, une interdiction du changement d’affectation et une restriction du droit d’aliénation doivent être mentionnées au registre
 foncier au titre de restrictions de droit public à la propriété pour les immeubles et les
 logements subventionnés, conformément à l’art. 60, al. 2, OLOG.
-
-6
-
-RS 220
-
-5
-
-842.18
 Art. 19
-
-Habitat
 
 Mutation
 
@@ -360,7 +335,19 @@ tutaires et contractuelles soient appliquées.
 6 Les modifications décisives de l’état de l’immeuble comme la parcellisation et la
 
 répartition en logements en propriété par étages sont assimilées à une mutation.
+
+7
+8
+
+Nouvelle teneur selon le ch. I de l’O du DFE du 6 déc. 2007 (RO 2007 7127).
+RS 220
+
+5
+
+842.18
 Art. 20
+
+Habitat
 
 Produit de la liquidation et bénéfice restant
 
@@ -401,19 +388,12 @@ Statuts des coopératives
 Les coopératives doivent soumettre les adaptations de leurs statuts à l’approbation
 de l’office. Après modification, un exemplaire des nouveaux statuts doit être remis à
 l’office.
-
-6
-
-Coopératives d'habitation du personnel de la Confédération
-
 Art. 24
-
-842.18
 
 Abrogation du droit en vigueur
 
 Les directives du Département fédéral des finances du 7 septembre 1977 sur les
-coopératives de construction de logements pour le personnel de la Confédération7
+coopératives de construction de logements pour le personnel de la Confédération9
 ainsi que les dispositions d’exécution du 1er novembre 1985 qui s’y rapportent sont
 remplacées par la présente ordonnance.
 Art. 25
@@ -424,6 +404,16 @@ Dispositions transitoires
 
 présenté pour l’exercice 2005.
 2 Les coopératives doivent adapter leurs statuts actuels d’ici au 31 décembre 2005.
+9
+
+6
+
+Non publiées au RO.
+
+Coopératives d'habitation du personnel de la Confédération
+
+842.18
+
 3 Les réductions d’intérêts sur les prêts actuels accordés aux coopératives et prove-
 
 nant des fonds de PUBLICA s’appliquent jusqu’au 31 décembre 2004. Ensuite, le
@@ -434,10 +424,6 @@ Art. 26
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juin 2004.
-
-7
-
-Non publiées au RO.
 
 7
 
