@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.2201"
 title: "VERORDNUNG über die Ausrichtung von Ausbildungsbeiträgen"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/86525/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/86527/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17595"
 format: "pdf"
 ---
@@ -13,11 +13,11 @@ format: "pdf"
 VERORDNUNG
 über die Ausrichtung von Ausbildungsbeiträgen
 (Stipendienverordnung)
-(vom 11. Dezember 2002 1 ; Stand am 1. Januar 2007)
+(vom 11. Dezember 20021; Stand am 1. Januar 2008)
 
 Der Landrat des Kantons Uri,
-gestützt auf Artikel 42 des Schulgesetzes 2 und auf Artikel 40 und 90 Absatz
-2 der Kantonsverfassung 3 ,
+gestützt auf Artikel 42 des Schulgesetzes2 und auf Artikel 40 und 90 Absatz
+2 der Kantonsverfassung3,
 beschliesst:
 1. Kapitel:
 
@@ -29,6 +29,12 @@ Zweck
 
 Die Ausrichtung von Ausbildungsbeiträgen bezweckt, den beruflichen Nachwuchs sowie den chancengleichen Zugang zu den Bildungsinstitutionen zu
 fördern.
+Artikel 1a4
+
+Vorbehalt
+
+Die Voraussetzungen des Bundesgesetzes über Beiträge an die Aufwendungen der Kantone für Stipendien und Studiendarlehen im tertiären Bildungsbereich5 gehen den Bestimmungen der vorliegenden Verordnung vor,
+soweit diese vom Bundesrecht abweichende Vorschriften enthält.
 Artikel 2
 
 Grundsatz
@@ -42,6 +48,23 @@ Ausbildungs- und Lebenshaltungskosten.
 
 2 Reicht
 
+___________
+1
+
+AB vom 20. Dezember 2002
+RB 10.1111
+RB 1.1101
+4
+Eingefügt gemäss LRB vom 24. September 2007, in Kraft gesetzt auf den 1. Januar 2008
+(AB vom 5. Oktober 2007).
+5
+SR 416.0
+2
+3
+
+1
+
+10.2201
 Artikel 3
 
 Beitragsarten
@@ -53,19 +76,6 @@ ausgerichtet.
 2 Stipendien sind Beiträge, für die keine Rückzahlungspflicht besteht.
 3 Darlehen sind Beiträge, die nach Abschluss oder Abbruch der Ausbildung
 zu verzinsen und zurückzuzahlen sind. Der Regierungsrat regelt die Verzinsung und Rückzahlung.
-
-___________
-1
-2
-3
-
-AB vom 20. Dezember 2002
-RB 10.1111
-RB 1.1101
-
-1
-
-10.2201
 2. Kapitel:
 
 BEITRAGSVORAUSSETZUNGEN
@@ -78,6 +88,7 @@ a) beitragsberechtigte Ausbildungen
 1 Als beitragsberechtigt gelten Ausbildungen auf der Sekundarstufe II, der
 
 Tertiärstufe und im Bereich der Erwachsenenbildung.
+
 2 Auf der Tertiärstufe sind höchstens zwei Ausbildungen beitragsberechtigt.
 3 Der Regierungsrat umschreibt die Ausbildungsstufen und die beitragsbe-
 
@@ -89,6 +100,7 @@ b) anerkannte Bildungsinstitutionen
 1 Die beitragsberechtigte Ausbildung muss an einer anerkannten Bildungs-
 
 institution erfolgen.
+
 2 Als Bildungsinstitution können anerkannt werden:
 
 a) öffentliche Bildungsinstitutionen;
@@ -108,15 +120,14 @@ ist.
 2 Eine nach Absatz 1 beitragsberechtigte Person hat Anspruch auf Ausbildungsbeiträge, falls sie:
 a) die obligatorische Volksschulzeit abgeschlossen hat;
 b) die fachlichen Voraussetzungen für die Ausbildung erfüllt;
+2
+
+10.2201
 c) noch nicht 50 Jahre alt ist;
 d) stipendienrechtlichen Wohnsitz im Kanton Uri hat;
 e) einen finanziellen Bedarf ausweist;
 f) keine Ausbildungsbeiträge anderer Kantone oder Staaten bezieht.
 3 Der Regierungsrat regelt die Ausnahmen.
-
-2
-
-10.2201
 Artikel 7
 
 b) stipendienrechtlicher Wohnsitz
@@ -158,6 +169,9 @@ c) finanzieller Bedarf
 
 Die Ausbildungsbeiträge stellen einen Beitrag an den finanziellen Bedarf der
 gesuchstellenden Person dar.
+3
+
+10.2201
 Artikel 12
 
 2. Berechnung des finanziellen Bedarfs
@@ -166,11 +180,7 @@ Artikel 12
 
 durchschnittlichen Ausbildungs- und Lebenshaltungskosten sowie der zumutbaren Eigen- und Fremdleistung ausgegangen.
 2 Den persönlichen, familiären und finanziellen Verhältnissen der gesuchstellenden Person wird Rechnung getragen.
-3
-
-10.2201
 3 Der Regierungsrat regelt die Berechnung des finanziellen Bedarfs.
-
 Artikel 13
 
 3. zumutbare Eigen- und Fremdleistung
@@ -205,6 +215,10 @@ Ausbildung auf der Tertiärstufe ausschliesslich in Form von Darlehen.
 sind Ausbildungsbeiträge ausschliesslich in Form von Darlehen zulässig.
 3 In begründeten Fällen kann die Stipendienkommission gewährte Darlehen
 nach Absatz 1 und 2 ganz oder teilweise in Stipendien umwandeln.
+
+4
+
+10.2201
 Artikel 15
 
 Höhe der Beiträge
@@ -212,13 +226,10 @@ Höhe der Beiträge
 1 Der Regierungsrat legt Höchst- und Mindestansätze für die Ausbildungs-
 
 beiträge fest.
+
 2 Er regelt das Verhältnis von Stipendien zu Darlehen für die erste Ausbil-
 
 dung auf der Tertiärstufe.
-
-4
-
-10.2201
 Artikel 16
 
 Dauer der Beitragsgewährung
@@ -255,8 +266,18 @@ Gesuch
 1 Das
 
 Gesuch um Ausbildungsbeiträge ist mit den nötigen Angaben und
-Unterlagen beim zuständigen Amt 4 einzureichen.
+Unterlagen beim zuständigen Amt6 einzureichen.
 2 Der Regierungsrat regelt das Verfahren.
+
+___________
+6
+
+Direktionssekretariat Bildungs- und Kulturdirektion; siehe Organisationsreglement
+(RB 2.3322).
+
+5
+
+10.2201
 5. Kapitel:
 
 ORGANISATION
@@ -265,25 +286,15 @@ Artikel 20
 
 Zuständiges Amt
 
-Das zuständige Amt 5 vollzieht diese Verordnung und trifft die erforderlichen
+Das zuständige Amt7 vollzieht diese Verordnung und trifft die erforderlichen
 Verfügungen, soweit nicht eine andere Behörde ausdrücklich als zuständig
 erklärt ist.
-___________
-4
-
-Direktionssekretariat Bildungs- und Kulturdirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
-5
-Direktionssekretariat Bildungs- und Kulturdirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
-
-5
-
-10.2201
 Artikel 21
 
 Stipendienkommission
 
 1 Die Stipendienkommission besteht aus fünf Mitgliedern.
-2 Die Vorsteherin oder der Vorsteher der zuständigen Direktion 6 übernimmt
+2 Die Vorsteherin oder der Vorsteher der zuständigen Direktion8übernimmt
 
 von Amtes wegen das Präsidium. Die übrigen Mitglieder werden vom
 Regierungsrat gewählt.
@@ -298,13 +309,12 @@ für Steuern und die Gemeindeverwaltungen, sind gegenüber den Stipendienorganen
 RECHTSSCHUTZ
 
 Artikel 23
-1 Gegen Verfügungen des zuständigen Amtes 7
+1 Gegen Verfügungen des zuständigen Amtes9 kann innert 20 Tagen seit
 
-kann innert 20 Tagen seit
 der Eröffnung Einsprache bei der Stipendienkommission erhoben werden.
 2 Einspracheentscheide unterliegen der Verwaltungsgerichtsbeschwerde an
 das Obergericht.
-3 Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege 8 .
+3 Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege10.
 7. Kapitel:
 
 SCHLUSS- UND ÜBERGANGSBESTIMMUNGEN
@@ -314,6 +324,22 @@ Artikel 24
 Vollzug
 
 Der Regierungsrat erlässt die Ausführungsbestimmungen.
+___________
+7
+
+Direktionssekretariat Bildungs- und Kulturdirektion; siehe Organisationsreglement
+(RB 2.3322).
+8
+Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+9
+Direktionssekretariat Bildungs- und Kulturdirektion; siehe Organisationsreglement
+(RB 2.3322).
+10
+RB 2.2345
+
+6
+
+10.2201
 Artikel 25
 
 Übergangsbestimmung
@@ -324,26 +350,13 @@ die bei Inkrafttreten dieser Verordnung hängig sind, werden
 nach neuem Recht beurteilt.
 2 Hängige Beschwerdeverfahren werden nach bisherigem Recht zu Ende
 geführt.
-
-___________
-6
-
-Bildungs- und Kulturdirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
-Direktionssekretariat Bildungs- und Kulturdirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
-8
-RB 2.2345
-7
-
-6
-
-10.2201
 Artikel 26
 
 Aufhebung bisherigen Rechts
 
 1 Die Verordnung vom 3. Juni 1987 über die Ausrichtung von Ausbildungs-
 
-beiträgen Stipendienverordnung 9 wird aufgehoben.
+beiträgen Stipendienverordnung11 wird aufgehoben.
 2 Der Spezialfonds gemäss Artikel 12 der Verordnung nach Absatz 1 wird
 aufgehoben. Die Mittel des Fonds werden dem allgemeinen Kantonshaushalt zugewiesen.
 Artikel 27
@@ -358,7 +371,7 @@ Der Präsident: Felix Muheim
 Der Kanzleidirektor: Dr. Peter Huber
 
 ___________
-9
+11
 
 RB 10.2201
 
