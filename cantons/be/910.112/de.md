@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "910.112"
 title: "Verordnung über die Erhaltung der Lebensgrundlagen und der Kulturlandschaft"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/101102/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/101108/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19718"
 format: "pdf"
 ---
@@ -176,9 +176,10 @@ Art. 17 [Fassung vom 3. 9. 2003]
 oder eine vom LANAT beigezogene und gemäss Artikel 17a anerkannte Fachorganisation [Fassung vom
 18. 10. 2006] gestützt auf einen Bericht der Trägerschaft den Stand der Umsetzung und nimmt zusammen
 mit der Trägerschaft und dem AGR eine Standortbestimmung vor.
-2 Zeigt sich, dass die Umsetzungsziele nicht erreichbar sind, so ändert die Trägerschaft unter Vorbehalt
+2 Zeigt sich, dass die Umsetzungsziele nicht im Rahmen der Vorgaben nach dem Anhang 2 Ziffer 2 zur
 
-der Genehmigung durch das AGR das Vernetzungsprojekt auf Ende des sechsten Kalenderjahres ab oder
+ÖQV [SR 910.14] erreichbar sind [Fassung vom 12. 3. 2008] , so ändert die Trägerschaft unter Vorbehalt der
+Genehmigung durch das AGR das Vernetzungsprojekt auf Ende des sechsten Kalenderjahres ab oder
 hebt es auf. Das AGR kann ebenfalls die Aufhebung beschliessen, insbesondere dann, wenn keine
 Trägerschaft mehr vorhanden ist.
 3 Wird das Vernetzungsprojekt nicht aufgehoben, besteht es während weiteren sechs Kalenderjahren in
@@ -201,13 +202,13 @@ Anerkennung von Fachorganisationen
 2 Es beaufsichtigt die von ihm gemäss Artikel 17 Absätze 1 und 5 beigezogenen Fachorganisationen und
 
 empfiehlt allfällige Weiterbildungsmassnahmen.
-Art. 18 [Fassung vom 3. 9. 2003]
+Art. 18 [Fassung vom 12. 3. 2008]
 Beitragshöhe
-1 Der Vernetzungsbeitrag beträgt 5 Franken je Are geförderter Fläche und je geförderten Baum; darin ist
 
-der Betrag der vom Bund ausgerichteten Finanzhilfen zur Förderung der Vernetzung gemäss ÖQV
-enthalten.
-2 Der Beitrag wird aufgrund der Verhältnisse am Stichtag im Sinne von Artikel 9 ÖQV festgesetzt.
+1 Für die Vernetzung kann der Kanton höchstens die Beiträge nach Artikel 7 Absatz 2 ÖQV ausrichten;
+
+darin enthalten ist die Finanzhilfe des Bundes nach Artikel 7 Absatz 1 ÖQV.
+2 Die Beiträge werden aufgrund der Verhältnisse am Stichtag im Sinne von Artikel 9 ÖQV festgesetzt.
 
 Art. 19 [Fassung vom 3. 9. 2003]
 Verpflichtungsdauer und Bewirtschaftung
@@ -277,43 +278,46 @@ Direktzahlungen nach der DZV haben.
 Art. 20c [Fassung vom 3. 9. 2003]
 
 Beitragsberechtigte Flächen und Objekte
-Beitragsberechtigt sind extensiv genutzte Wiesen, wenig intensiv genutzte Wiesen, Streueflächen,
-Hecken, Feld- und Ufergehölze sowie Hochstamm-Feldobstbäume im Sinne von Artikel 40 DZV [SR
-910.13], die
+Beitragsberechtigt sind ökologische Ausgleichsflächen und -Objekte nach Artikel 40 DZV [SR 910.13] und
+Ziffer 3.1 des Anhangs zur DZV, sofern sie, [Einleitungssatz Fassung vom 12. 3. 2008]
 a
 
 von besonderer biologischer Qualität sind (Art. 20d), [Fassung vom 12. 9. 2001]
 
 b
 
-nicht in einem nationalen oder kantonalen Biotopinventar aufgenommen sind und [Fassung vom
-12. 9. 2001]
+nicht in einem nationalen oder kantonalen Biotopinventar aufgenommen sind, [Fassung vom 12. 9.
+2001]
 
 c
 
 nicht anderweitig als Naturschutzflächen oder -objekte mit einem kantonalen
-Bewirtschaftungsvertrag gesichert sind.
+Bewirtschaftungsvertrag gesichert sind,
+
+d
+
+bei der Agrardatenerhebung des laufenden Jahres als ökologische Ausgleichsflächen und Objekte angemeldet worden sind und [Eingefügt am 12. 3. 2008]
+
+e
+
+der landwirtschaftlichen Nutzfläche angehören. [Eingefügt am 12. 3. 2008]
 
 Art. 20d [Eingefügt am 12. 9. 2001]
 Anforderungen an die biologische Qualität
 1 Die Flächen und Objekte sind von besonderer biologischer Qualität, wenn sie die Mindestanforderungen
 
 gemäss Anhang 1 der ÖQV [SR 910.14] erfüllen.
-2 Die auf 1'100 Metern über Meer oder höher gelegenen, extensiv oder wenig intensiv genutzten Wiesen
+2 Für die Ermittlung der biologischen Qualität der beitragsberechtigten Flächen und Objekte gilt Artikel 20
 
-sowie Streueflächen haben die Indikator-Pflanzenarten der Liste B (Schlüssel für die Alpennordseite), die
-tiefer gelegenen die Indikator-Pflanzenarten der Liste C (Schlüssel für die Alpennordseite) der
-Technischen Ausführungsbestimmungen des Bundesamtes für Landwirtschaft (BLW) vom 1. Mai 2001
-zum Anhang 1 der ÖQV aufzuweisen. [Fassung vom 3. 9. 2003]
+ÖQV. [Fassung vom 12. 3. 2008]
 3 ... [Aufgehoben am 3. 9. 2003]
 
-Art. 20e [Fassung vom 3. 9. 2003]
+Art. 20e [Fassung vom 12. 3. 2008]
 Beitragshöhe
-1 Der Qualitätsbeitrag beträgt 5 Franken je Are geförderter Fläche und 20 Franken je Baum; darin ist der
+1 Für die biologische Qualität kann der Kanton höchstens die Beiträge nach Artikel 7 Absatz 2 ÖQV [SR
 
-Betrag der vom Bund ausgerichteten Finanzhilfen zur Förderung der Qualität gemäss ÖQV [SR 910.14]
-enthalten.
-2 Er wird aufgrund der Verhältnisse am Stichtag im Sinne von Artikel 9 ÖQV festgesetzt.
+910.14] ausrichten; darin enthalten ist die Finanzhilfe des Bundes nach Artikel 7 Absatz 1 ÖQV.
+2 Die Beiträge werden aufgrund der Verhältnisse am Stichtag im Sinne von Artikel 9 ÖQV festgesetzt.
 
 Art. 20f [Eingefügt am 12. 9. 2001]
 Verpflichtungsdauer und Bewirtschaftung
@@ -352,8 +356,8 @@ eine Qualitätsbescheinigung.
 3 Die Qualitätsbescheinigung wird von einer akkreditierten Kontrollorganisation [Fassung vom 18. 10. 2006]
 
 erteilt. Mit dieser Bescheinigung wird bestätigt, dass die Anforderungen an die biologische Qualität nach
-
 Artikel 20d erfüllt sind.
+
 4.3 Fachstelle, Kontrolle und Beitragszahlung [Titel eingefügt am 3. 9. 2003]
 Art. 20i [Fassung vom 3. 9. 2003]
 Fachstelle für ökologischen Ausgleich in der Landwirtschaft (FöA)
@@ -415,8 +419,8 @@ Vernetzungsbeiträge, werden Beiträge für bereits erbrachte Leistungen nicht z
 
 bestätigt hat (Art. 20 Abs. 4), kann das LANAT [Fassung vom 18. 10. 2006] die zuviel ausgezahlten Beiträge
 von ihr zurückfordern.
-
 5. Landwirtschaftlicher Pflanzenschutz
+
 Art. 21
 Grundsatz, Fachstelle für Pflanzenschutz [Fassung vom 18. 10. 2006]
 1 Zum Schutz der landwirtschaftlichen Kulturpflanzen und der landwirtschaftlich genutzten Flächen vor
@@ -479,8 +483,8 @@ Art. 24
 Kantonsbeiträge
 1. Als Voraussetzung von Bundesbeiträgen
 Werden Bundesbeiträge nur unter der Bedingung von Kantonsbeiträgen erbracht, so kann der Kanton die
-
 von der Bundesgesetzgebung verlangten Mindestleistungen gewähren.
+
 Art. 25
 3. Beiträge an die Prävention und Bekämpfung von Schadorganismen [Fassung vom 12. 9. 2001]
 1 An die Kosten der Prävention und Bekämpfung von Schadorganismen [Fassung vom 12. 9. 2001] kann
@@ -673,10 +677,10 @@ Ackerschonstreifen und Buntbrachen abgeschlossen haben, gilt Artikel 16 Absatz 1
 erste Vertragsdauer nicht.
 Art. 39
 ... [Aufgehoben am 3. 9. 2003]
-
 Art. 40
 Änderung eines Erlasses
 Die Bodenschutzverordnung vom 4. Juli 1990 wird wie folgt geändert: [BSG 825.111]
+
 Art. 41
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
@@ -753,3 +757,5 @@ BAG 06–109, in Kraft am 1. 1. 2007
 Wurde mit einer Vernetzungsplanung vor dem 31. Dezember 2005 begonnen, so wird sie auch dann
 genehmigt, wenn das Vernetzungsprojekt entgegen den Vorschriften von Artikel 16 Absatz 1 nicht in
 elektronischer Form eingereicht worden ist.
+12.3.2008 V
+BAG 08–39, in Kraft am 1. 1. 2008
