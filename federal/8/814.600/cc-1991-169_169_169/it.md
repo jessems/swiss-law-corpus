@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/169_169_169"
 title: "Ordinanza tecnica del 10 dicembre 1990 sui rifiuti (OTR)"
 short: "OTR"
 lang: "it"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/169_169_169/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-169_169_169-20070701-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/169_169_169/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-169_169_169-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui rifiuti
 814.600
 
 (OTR)
-del 10 dicembre 1990 (Stato 1° luglio 2007)
+del 10 dicembre 1990 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 29, 30b, 30c, 30d, 30h capoverso 1, 39 capoverso 1, 45 e 46
@@ -344,12 +344,9 @@ Piano di gestione dei rifiuti
 1 Entro il 1° febbraio 1996 i Cantoni allestiscono il piano di gestione dei rifiuti e, in
 
 seguito, l’aggiornano periodicamente.
-2 Il piano di gestione verte segnatamente sui punti seguenti:
 
-a.
 14
 
-le quantità attuali e future dei diversi rifiuti;
 La designazione dell’unità amministrativa è stata adattata in applicazione
 dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
 
@@ -358,6 +355,12 @@ dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.
 814.600
 
 Protezione dell'equilibrio ecologico
+
+2 Il piano di gestione verte segnatamente sui punti seguenti:
+
+a.
+
+le quantità attuali e future dei diversi rifiuti;
 
 b.
 
@@ -430,13 +433,6 @@ trasporto.
 
 4 I Cantoni presentano il piano di gestione dei rifiuti al Dipartimento.
 
-Art. 17
-
-Ubicazione degli impianti di trattamento
-
-Conformemente al piano di gestione dei rifiuti i Cantoni decidono l’ubicazione degli
-impianti di trattamento, in particolare delle discariche e degli altri impianti di trat-
-
 15
 16
 
@@ -449,9 +445,14 @@ Nuovo testo giusta il n. I dell’O del 14 feb. 1996, in vigore dal 1° apr. 199
 
 O tecnica sui rifiuti
 
+Art. 17
+
 814.600
 
-tamento importanti. Trascrivono le ubicazioni previste nei loro piani direttori e
+Ubicazione degli impianti di trattamento
+
+Conformemente al piano di gestione dei rifiuti i Cantoni decidono l’ubicazione degli
+impianti di trattamento, in particolare delle discariche e degli altri impianti di trattamento importanti. Trascrivono le ubicazioni previste nei loro piani direttori e
 provvedono alla delimitazione delle necessarie zone d’utilizzazione.
 Art. 18
 
@@ -512,22 +513,17 @@ non prevede alcuna esigenza è determinante il livello della tecnica.
 
 zione fornisce le indicazioni secondo il capoverso 1 nella procedura determinante
 per detto esame.
-Art. 2017
-
-Coordinamento delle procedure di autorizzazione
-
-Nell’ambito delle loro competenze i Cantoni coordinano tutte le procedure necessarie per la costruzione o la gestione di un impianto di trattamento, segnatamente le
-17
-
-Nuovo testo giusta il n. II 6 dell’all. 3 all’O del 22 giu. 2005 sul traffico dei rifiuti,
-in vigore dal 1° gen. 2006 (RS 814.610).
 
 7
 
 814.600
+Art. 2017
 
 Protezione dell'equilibrio ecologico
 
+Coordinamento delle procedure di autorizzazione
+
+Nell’ambito delle loro competenze i Cantoni coordinano tutte le procedure necessarie per la costruzione o la gestione di un impianto di trattamento, segnatamente le
 autorizzazioni connesse con la sistemazione del territorio, con il dissodamento e con
 la protezione delle acque, le autorizzazioni secondo la legge sul lavoro del 13 marzo
 196418 e l’OTRif19 e, per le discariche, l’autorizzazione di sistemazione e di
@@ -576,14 +572,25 @@ Elenco delle discariche
 Cantoni tengono l’elenco delle discariche in funzione sul loro territorio.
 Riportano sull’elenco anche le discariche non più in funzione che devono essere sorvegliate secondo la presente ordinanza.20
 
-2 L’elenco contiene almeno le seguenti indicazioni:21
-
+17
 18
 19
 20
-21
 
 8
+
+Nuovo testo giusta il n. II 6 dell’all. 3 all’O del 22 giu. 2005 sul traffico dei rifiuti,
+in vigore dal 1° gen. 2006 (RS 814.610).
+RS 822.11
+RS 814.610
+Nuovo testo del per. giusta l’art. 26 dell’O del 26 ago. 1998 sul risanamento dei siti
+inquinati, in vigore dal 1° ott. 1998 (RS 814.680).
+
+O tecnica sui rifiuti
+
+814.600
+
+2 L’elenco contiene almeno le seguenti indicazioni:21
 
 a.
 
@@ -601,20 +608,10 @@ d.
 
 l’ubicazione dei posti di prelievo di campioni di acqua sotterranea.
 
-RS 822.11
-RS 814.610
-Nuovo testo del per. giusta l’art. 26 dell’O del 26 ago. 1998 sul risanamento dei siti
-inquinati, in vigore dal 1° ott. 1998 (RS 814.680).
-Nuovo testo giusta l’art. 26 dell’O del 26 ago. 1998 sul risanamento dei siti inquinati,
-in vigore dal 1° ott. 1998 (RS 814.680).
+3 ...22
+4 Chiunque può prendere visione dell’elenco. Il Cantone trasmette all’Ufficio fede-
 
-O tecnica sui rifiuti
-
-814.600
-
-3 ... 22
-4 Chiunque può prendere visione dell’elenco. Il Cantone trasmette all’Ufficio federale una copia dell’elenco nonché, di volta in volta, le copie degli aggiornamenti.
-
+rale una copia dell’elenco nonché, di volta in volta, le copie degli aggiornamenti.
 Art. 24
 
 Domanda per l’autorizzazione di sistemazione
@@ -663,6 +660,9 @@ l’allegato 2.
 
 2 L’autorità stabilisce nell’autorizzazione:
 
+21
+22
+
 a.
 
 il tipo della discarica;
@@ -670,6 +670,17 @@ il tipo della discarica;
 b.
 
 un’eventuale limitazione dei rifiuti ammessi secondo l’allegato 1, in particolare la limitazione concernente un determinato tipo di rifiuto;
+
+Nuovo testo giusta l’art. 26 dell’O del 26 ago. 1998 sul risanamento dei siti inquinati,
+in vigore dal 1° ott. 1998 (RS 814.680).
+Abrogato dall’art. 26 dell’O del 26 ago. 1998 sul risanamento dei siti inquinati
+(RS 814.680).
+
+9
+
+814.600
+
+Protezione dell'equilibrio ecologico
 
 c.
 
@@ -686,8 +697,6 @@ Domanda per l’autorizzazione di gestione
 
 1 Nella domanda per l’autorizzazione di gestione devono figurare:
 
-22
-
 a.
 
 l’autorizzazione di sistemazione;
@@ -695,15 +704,6 @@ l’autorizzazione di sistemazione;
 b.
 
 la descrizione dei rifiuti che si prevede di depositare;
-
-Abrogato dall’art. 26 dell’O del 26 ago. 1998 sul risanamento dei siti inquinati
-(RS 814.680).
-
-9
-
-814.600
-
-Protezione dell'equilibrio ecologico
 
 c.
 
@@ -762,6 +762,13 @@ c.
 
 un’eventuale limitazione dei rifiuti ammessi secondo l’allegato 1, in particolare la limitazione concernente un determinato tipo di rifiuto;
 
+Introdotta dal n. I dell’O del 14 feb. 1996, in vigore dal 1° apr. 1996 (RU 1996 905).
+Introdotta dal n. I dell’O del 14 feb. 1996, in vigore dal 1° apr. 1996 (RU 1996 905).
+
+O tecnica sui rifiuti
+
+814.600
+
 d.
 
 le esigenze concernenti la prova dell’ammissibilità nel caso di consegne
@@ -776,14 +783,7 @@ f.
 
 se del caso, altre restrizioni o condizioni in favore della protezione dell’ambiente.
 
-Introdotta dal n. I dell’O del 14 feb. 1996, in vigore dal 1° apr. 1996 (RU 1996 905).
-Introdotta dal n. I dell’O del 14 feb. 1996, in vigore dal 1° apr. 1996 (RU 1996 905).
-
-O tecnica sui rifiuti
-
 Art. 28
-
-814.600
 
 Sorveglianza
 
@@ -829,6 +829,12 @@ porre rimedio a spese dell’esercente medesimo. Nei casi urgenti ordina immedia
 3 Se il trattamento dei rifiuti in modo conforme alle esigenze dell’ambiente non è più
 garantito, l’autorità revoca l’autorizzazione di gestione.
 
+11
+
+814.600
+
+Protezione dell'equilibrio ecologico
+
 Sezione 2: Sistemazione e gestione
 Art. 3025
 L’ubicazione, la sistemazione e la chiusura definitiva di una discarica sono disciplinate dalle disposizioni dell’allegato 2. Sono fatte salve le prescrizioni sul sotterramento secondo l’ordinanza del 23 giugno 200426 concernente l’eliminazione dei
@@ -841,25 +847,14 @@ Grandezza minima
 
 a.
 
-25
-26
-
 100 000 m3 per le discariche per materiali inerti o per sostanze residue;
 
-Nuovo testo giusta l’art. 43 cpv. 2 n. 2 dell’O del 23 giu. 2004 concernente l’eliminazione
-dei sottoprodotti di origine animale (RS 916.441.22).
-RS 916.441.22
-
-11
-
-814.600
 b.
-
-Protezione dell'equilibrio ecologico
 
 500 000 m3 per le discariche reattore.
 
 2 I Cantoni possono autorizzare la sistemazione di discariche per materiali inerti o
+
 per sostanze residue con una capacità inferiore, se opportuno viste le condizioni
 geografiche.
 3 Possono autorizzare la sistemazione di discariche per sostanze residue con una
@@ -887,14 +882,38 @@ c.
 
 i rifiuti infettivi;
 
-d.27 i sottoprodotti di origine animale che devono essere eliminati secondo
+d.27
+
+i sottoprodotti di origine animale che devono essere eliminati secondo
 l’ordinanza del 23 giugno 200428 concernente l’eliminazione dei sottoprodotti di origine animale;
+
 e.
 
 i rifiuti che devono essere trattati secondo la legislazione sulla radioprotezione;
 
 f.29 i rifiuti urbani, i fanghi di depurazione, i rifiuti edili combustibili e altri rifiuti combustibili.
+
+25
+26
+27
+28
+29
+
+12
+
+Nuovo testo giusta l’art. 43 cpv. 2 n. 2 dell’O del 23 giu. 2004 concernente l’eliminazione
+dei sottoprodotti di origine animale (RS 916.441.22).
+RS 916.441.22
+Nuovo testo giusta l’art. 43 cpv. 2 n. 2 dell’O del 23 giu. 2004 concernente l’eliminazione
+dei sottoprodotti di origine animale (RS 916.441.22).
+RS 916.441.22
+Introdotta dal n. I dell’O del 14 feb. 1996, in vigore dal 1° apr. 1996 (RU 1996 905).
+
+O tecnica sui rifiuti
+
 Art. 33
+
+814.600
 
 Prova dell’autorizzazione
 
@@ -909,23 +928,7 @@ ciarli in anticipo, fornendo nel contempo la prova ai sensi del capoverso 1 e me
 
 l’esercente della discarica con quale frequenza debba presentare la prova, le analisi,
 l’annuncio e i campioni secondo i capoversi 1 e 2. Restano salve le disposizioni particolari dell’autorizzazione di gestione.
-
-27
-28
-29
-
-12
-
-Nuovo testo giusta l’art. 43 cpv. 2 n. 2 dell’O del 23 giu. 2004 concernente l’eliminazione
-dei sottoprodotti di origine animale (RS 916.441.22).
-RS 916.441.22
-Introdotta dal n. I dell’O del 14 feb. 1996, in vigore dal 1° apr. 1996 (RU 1996 905).
-
-O tecnica sui rifiuti
-
 Art. 34
-
-814.600
 
 Gestione
 
@@ -979,6 +982,12 @@ l.
 provvedere alle necessarie misure dopo la chiusura delle singole fasi nonché
 dopo la chiusura definitiva dell’intera discarica.
 
+13
+
+814.600
+
+Protezione dell'equilibrio ecologico
+
 Art. 35
 
 Esigenze supplementari per la gestione delle discariche per sostanze
@@ -1005,12 +1014,6 @@ modo conforme alle regole.
 
 captazione e lo smaltimento dei biogas, la prima volta al momento della messa in
 funzione, e farsi rilasciare un’attestazione scritta.
-13
-
-814.600
-
-Protezione dell'equilibrio ecologico
-
 3 Deve analizzare i gas della discarica almeno due volte all’anno.
 4 Deve depositare le scorie ai sensi dell’allegato 1 numero 3 capoverso 1 lettera b in
 
@@ -1049,6 +1052,11 @@ si proceda ai necessari controlli, lavori di manutenzione e misure di sicurezza 
 2 Deve tenere l’elenco delle quantità dei diversi rifiuti depositati e fornire una copia
 
 dell’elenco all’autorità almeno una volta all’anno.
+14
+
+O tecnica sui rifiuti
+
+814.600
 
 Capitolo 5: Impianti d’incenerimento dei rifiuti
 Art. 38
@@ -1059,9 +1067,6 @@ urbani
 1 L’esercente di un impianto d’incenerimento di rifiuti urbani deve sistemare e gesti-
 
 re l’impianto in modo che:
-
-14
-
 a.
 
 il calore prodotto dalla combustione venga sfruttato;
@@ -1078,10 +1083,6 @@ filtri, né ai residui provenienti dal lavaggio dei gas combusti; l’autorità 
 permettere eccezioni se il titolare prova che le sostanze nocive contenute
 nella polvere della caldaia e dei filtri e nei residui provenienti dal lavaggio
 dei gas combusti possono essere eliminate in larga misura.
-
-O tecnica sui rifiuti
-
-814.600
 
 2 Deve inoltre:
 
@@ -1133,7 +1134,12 @@ c.
 sono state liberate dai residui metallici nella maggior misura possibile dal
 punto di vista tecnico e dell’esercizio e sopportabile sotto il profilo economico.
 
+15
+
+814.600
 Art. 40
+
+Protezione dell'equilibrio ecologico
 
 Combustione di rifiuti speciali negli impianti d’incenerimento
 per rifiuti urbani
@@ -1144,11 +1150,6 @@ urbani soltanto se:
 a.30 contengono meno di 50 ppm dei composti organici alogenati menzionati
 nell’allegato 1.1 dell’ordinanza del 18 maggio 200531 sulla riduzione dei
 rischi inerenti i prodotti chimici (ORRPChim);
-
-30
-
-31
-
 b.
 
 contengono meno dell’1 per cento in peso di alogeni legati organicamente,
@@ -1159,16 +1160,6 @@ c.
 non rendono sensibilmente più difficile né il lavaggio dei gas combusti né la
 preparazione della polvere della caldaia, della polvere dei filtri e dei residui
 provenienti dal lavaggio dei gas combusti.
-Nuovo testo giusta il n. II 11 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
-ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
-dal 1° ago. 2005 (RU 2005 2695).
-RS 814.81
-
-15
-
-814.600
-
-Protezione dell'equilibrio ecologico
 
 2 I rifiuti speciali liquidi che non vengono introdotti separatamente nella camera di
 
@@ -1192,6 +1183,12 @@ speciali
 
 1 L’esercente di un impianto d’incenerimento di rifiuti speciali deve sistemare e
 gestire l’impianto in modo che:
+
+30
+
+31
+
+16
 
 a.
 
@@ -1217,9 +1214,16 @@ e.
 i sistemi d’emergenza garantiscano che tutti i rifiuti che si trovano nella
 camera di combustione al momento in cui si produce un difetto di funzionamento siano bruciati e i gas di scarico lavati.
 
-2 Deve inoltre:
+Nuovo testo giusta il n. II 11 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
+ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
+dal 1° ago. 2005 (RU 2005 2695).
+RS 814.81
 
-16
+O tecnica sui rifiuti
+
+814.600
+
+2 Deve inoltre:
 
 a.
 
@@ -1247,10 +1251,6 @@ e.
 provvedere affinché i residui della combustione e i residui provenienti dal
 lavaggio di gas combusti, che non possono essere riciclati, siano preparati
 come materiale inerte (allegato 1 cifra 11) o come sostanza residua (allegato 1 cifra 2) .
-
-O tecnica sui rifiuti
-
-814.600
 
 3 Può accettare rifiuti speciali soltanto se:
 
@@ -1289,6 +1289,13 @@ Art. 43
 Ubicazione e sistemazione
 
 Per gli impianti di compostaggio nei quali sono riciclati all’anno più di 100 t di rifiuti compostabili valgono le seguenti esigenze:
+
+17
+
+814.600
+
+Protezione dell'equilibrio ecologico
+
 a.
 
 non possono essere sistemati né in una zona (S 1, S 2, S 3) né in un’area di
@@ -1323,12 +1330,6 @@ c.
 far determinare almeno una volta all’anno il tenore del composto in metalli
 pesanti e in sostanze nutritive.
 
-17
-
-814.600
-
-Protezione dell'equilibrio ecologico
-
 2 Se, sulla base dell’allegato 2.6 dell’ORRPChim32, il composto non può essere
 fornito, il titolare ne deve informare l’autorità.33
 3 Se esistono circostanze particolari, l’autorità chiede analisi più frequenti rispetto a
@@ -1352,6 +1353,25 @@ Art. 4634
 1 I Cantoni eseguono la presente ordinanza ad eccezione dei compiti da essa attribui-
 
 ti alla Confederazione.
+
+32
+33
+
+34
+
+18
+
+RS 814.81
+Nuovo testo giusta il n. II 11 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
+ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
+dal 1° ago. 2005 (RU 2005 2695).
+Nuovo testo giusta il n. II 15 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e
+la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
+
+O tecnica sui rifiuti
+
+814.600
+
 2
 
 Nell’applicare altre leggi federali, accordi internazionali o decisioni internazionali
@@ -1365,27 +1385,6 @@ Art. 47
 modificata come segue:
 Modificazione di un’espressione
 ....
-32
-33
-
-34
-35
-
-18
-
-RS 814.81
-Nuovo testo giusta il n. II 11 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
-ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
-dal 1° ago. 2005 (RU 2005 2695).
-Nuovo testo giusta il n. II 15 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e
-la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
-[RU 1987 55, 1991 169 art. 47 n. 1 1981 n. II 1, 1992 1749 n. II 5, 1995 5505 n. II 1,
-1996 903, 2005 2695 n. II 12. RU 2005 4199 all. 3 n. I].
-
-O tecnica sui rifiuti
-
-814.600
-
 Art. 1 cpv. 4
 ...
 Art. 2 cpv. 1 lett. a e g
@@ -1404,6 +1403,18 @@ Allegato 3 cifra 21 Categoria 3, Codice 1472 e 1473
 ...
 Allegato 3 cifra 21 Categoria 6, titolo
 ...
+
+35
+
+[RU 1987 55, 1991 169 art. 47 n. 1 1981 n. II 1, 1992 1749 n. II 5, 1995 5505 n. II 1,
+1996 903, 2005 2695 n. II 12. RU 2005 4199 all. 3 n. I].
+
+19
+
+814.600
+
+Protezione dell'equilibrio ecologico
+
 Allegato 3 cifra 21 Categoria 8, Codice 2240
 ...
 Allegato 3 cifra 21 Categoria 11, Codice 2850
@@ -1417,51 +1428,13 @@ L’allegato 3 diventa allegato 2
 2. L’ordinanza del 9 giugno 198636 sulle sostanze è modificata come segue:
 Allegato 4.10 cifra 32 cpv. 2 e 3
 ...
-36
-
-[RU 1986 1254, 1988 911, 1989 270 2420, 1991 1981 2653, 1992 364 1749, 1994 678,
-1995 1491 art. 440 n. 2 4425 all. 1 n. II 14 5505, 1997 697, 1998 2009 2863 all. 5 n. 3,
-1999 39 1362 2045 all. 2 n. 3, 2000 703 n. II 9 1949 art. 22 cpv. 2, 2001 522 all. n. 2
-1758 3294 n. II 6, 2003 940 1345 5421 n. II 2, 2004 3209 4037 n I 7. RU 2005 2695
-n. I 1]
-
-19
-
-814.600
-
-Protezione dell'equilibrio ecologico
-
 3. L’ordinanza del 19 ottobre 198837 concernente l’esame dell’impatto
 sull’ambiente (OEIA) è modificata come segue:
 Allegato n. 40.4, 40.5 e 40.6
 ...
 
 Sezione 3: Disposizioni transitorie
-Art. 48
-
-Scorie provenienti dagli impianti d’incenerimento dei rifiuti urbani
-
-1 Anche se non soddisfano le esigenze di cui all’articolo 38 capoverso 1 lettera c, le
-
-scorie provenienti dagli impianti d’incenerimento dei rifiuti urbani possono ancora
-essere consegnate fino al 1° agosto 1991 per essere riutilizzate ai sensi dell’articolo
-13 o per essere riutilizzate in altro modo.
-2 Anche se non soddisfano le esigenze di cui agli articoli 38 capoverso 1 lettera b e
-
-39 lettere b e c, le scorie possono ancora essere consegnate fino al 1° febbraio 1994
-per essere riutilizzate ai sensi dell’articolo 13 o per essere riutilizzate in altro modo.
-Art. 49
-
-Rifiuti urbani separati dopo essere stati raccolti
-
-Anche se non soddisfano le esigenze di cui all’articolo 14, i prodotti e gli oggetti
-provenienti dai rifiuti urbani possono ancora essere consegnati fino al 1° febbraio
-1992.
-Art. 50
-
-Annunci
-
-I proprietari di impianti per rifiuti devono effettuare gli annunci alle autorità prescritti dalla presente ordinanza per la prima volta nel 1991.
+Art. 48 a 5038
 Art. 51
 
 Nuove discariche
@@ -1469,57 +1442,28 @@ Nuove discariche
 A partire dal momento in cui esiste il piano di gestione dei rifiuti, ma al più tardi
 entro il 1° febbraio 1996, i Cantoni possono autorizzare la sistemazione di una
 nuova discarica soltanto se quest’ultima figura nel piano di gestione dei rifiuti.
-Art. 52
 
-Ulteriore gestione di una discarica esistente
-
-1 L’esercente di una discarica esistente al momento dell’entrata in vigore della pre-
-
-sente ordinanza deve presentare, all’autorità, entro il 1° febbraio 1994, una domanda
-ai sensi dell’articolo 26 per ottenere l’autorizzazione di gestione. Nella domanda
-devono figurare inoltre:
+36
 
 37
+38
 
 20
 
-a.
-
-la prova della necessità della discarica;
-
-b.
-
-le ricerche sulle condizioni idrologiche e geologiche del luogo della discarica;
-
+[RU 1986 1254, 1988 911, 1989 270 2420, 1991 1981 2653, 1992 364 1749, 1994 678,
+1995 1491 art. 440 n. 2 4425 all. 1 n. II 14 5505, 1997 697, 1998 2009 2863 all. 5 n. 3,
+1999 39 1362 2045 all. 2 n. 3, 2000 703 n. II 9 1949 art. 22 cpv. 2, 2001 522 all. n. 2
+1758 3294 n. II 6, 2003 940 1345 5421 n. II 2, 2004 3209 4037 n I 7. RU 2005 2695
+n. I 1]
 RS 814.011. Le modifiche qui appresso sono inserite nell’O menzionata.
+Abrogati dal n. IV 32 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
 O tecnica sui rifiuti
 
 814.600
 
-c.
-
-i dati sulla costruzione della discarica, in particolare sull’esistenza di dispositivi per l’impermeabilizzazione, per il drenaggio e per la captazione e
-smaltimento dei biogas;
-
-d.
-
-il progetto per la chiusura della parte esistente della discarica nonché, se
-necessario, il piano di risanamento;
-
-e.
-
-i dati per le nuove tappe del progetto di costruzione secondo l’articolo 24
-capoverso 1 lettera d.
-
-2 Se al momento dell’entrata in vigore della presente ordinanza è titolare di un’auto-
-
-rizzazione di gestione, egli può depositare i rifiuti autorizzati in base a detta autorizzazione fino al momento della decisione della domanda ai sensi del capoverso 1, ma
-al massimo fino al 1° febbraio 1996. Restano salve eventuali limitazioni dei rifiuti
-autorizzati decretate dall’autorità prima della decisione della domanda ai sensi del
-capoverso 1.
-3 L’autorità decide sulla domanda ai sensi del capoverso 1 entro il 1° febbraio 1996.
-
+Art. 5239
 Art. 53
 
 Autorizzazione di gestire discariche esistenti
@@ -1558,117 +1502,33 @@ l’allegato 2 cifra 23 capoversi 6–9 e cifre 24 e 3.
 2 Se sono soddisfatte soltanto le esigenze di cui al capoverso 1 lettere a–e, l’autorità
 
 può accordare l’autorizzazione di gestione, imponendo tuttavia all’esercente un termine massimo di tre anni per soddisfare le esigenze di cui al capoverso 1 lettera f.
-Art. 53a38
-
-Deposito di rifiuti urbani, fanghi di depurazione e altri rifiuti combustibili
-
-1 L’autorità può autorizzare l’esercente di una discarica reattore a depositarvi ancora
-
-rifiuti urbani, fanghi di depurazione, rifiuti edili combustibili e altri rifiuti combustibili, fino al 31 dicembre 1999, se:
-a.
-
-38
-
-l’autorizzazione di gestione in vigore al 1° aprile 1996 permette il deposito
-di detti rifiuti; e
-Introdotto dal n. I dell’O del 14 feb. 1996, in vigore dal 1° apr. 1996 (RU 1996 905).
-
-21
-
-814.600
-b.
-
-Protezione dell'equilibrio ecologico
-
-il piano cantonale di gestione dei rifiuti prevede il deposito di detti rifiuti in
-una discarica reattore.
-
-2 L’autorità può autorizzare il deposito di residui provenienti dal trattamento biologico di rifiuti urbani, ancora fino al 31 marzo 2006, se:
-
-a.
-
-le condizioni secondo il capoverso 1 sono adempite;
-
-b.
-
-i rifiuti urbani sono separati in un impianto per i rifiuti esistente al 1° aprile
-1996;
-
-c.
-
-i rifiuti urbani vengono bruciati in ragione di almeno il 50 per cento del loro
-peso; e
-
-d.
-
-le parti organiche e il volume dei residui sono in gran parte ridotti grazie al
-trattamento.
-
-Art. 54
-
-Depositi provvisori esistenti
-
-L’esercente di un deposito provvisorio esistente al momento dell’entrata in vigore
-della presente ordinanza deve provvedere, entro il 1° febbraio 1993, ad adattarlo alle
-esigenze di cui all’articolo 37.
-Art. 55
-
-Impianti d’incenerimento esistenti di rifiuti urbani
-
-L’esercente di un impianto d’incenerimento di rifiuti urbani esistente al momento
-dell’entrata in vigore della presente ordinanza deve provvedere ad adattare l’impianto:
-a.
-
-alle esigenze di cui all’articolo 38 capoverso 1 lettera c non appena egli
-effettui modificazioni rilevanti al forno o alla caldaia, ma al più tardi entro il
-1° febbraio 1996;
-
-b.
-
-alle esigenze di cui all’articolo 38 capoverso 1 lettere a e b non appena egli
-effettui modificazioni rilevanti al forno o alla caldaia, ma al più tardi entro il
-1° febbraio 2001.
-
-Art. 56
-
-Impianti d’incenerimento esistenti di rifiuti speciali
-
-L’esercente di un impianto d’incenerimento di rifiuti speciali esistente al momento
-dell’entrata in vigore della presente ordinanza deve provvedere ad adattarlo alle esigenze di cui all’articolo 41 entro il 1° febbraio 1994, se ciò richiede modificazioni
-tecniche importanti.
-Art. 57
-
-Impianti di compostaggio esistenti
-
-1 L’esercente di un impianto di compostaggio esistente al momento dell’entrata in
-
-vigore della presente ordinanza deve provvedere, entro il 1° febbraio 1993, ad adattarlo alle esigenze di cui all’articolo 43 lettere b e c.
-
-22
-
-O tecnica sui rifiuti
-
-814.600
-
-2 Può continuare a gestire un impianto di compostaggio che si trovi nella zona di
-
-protezione delle acque sotterranee S 339 fino al 1° febbraio 1996.
+Art. 53a40
+Art. 54 a 5741
 
 Sezione 4: Entrata in vigore
 Art. 58
 La presente ordinanza entra in vigore il 1° febbraio 1991.
 
 39
+40
 
-RU 1991 628
+41
 
-23
+Abrogato dal n. IV 32 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+Introdotto dal n. I dell’O del 14 feb. 1996 (RU 1996 905). Abrogato dal n. IV 32 dell’O
+del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto
+dal 1° gen. 2008 (RU 2007 4477).
+Abrogati dal n. IV 32 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+
+21
 
 814.600
 
 Protezione dell'equilibrio ecologico
 
-Allegato 140
+Allegato 142
 (art. 32)
 
 Rifiuti autorizzati nei vari tipi di discarica
@@ -1695,9 +1555,9 @@ Materiali inerti
 
 I rifiuti sono considerati materiali inerti se, mediante analisi chimica, è provato che:
 
-40
+42
 
-24
+22
 
 a.
 
@@ -1741,8 +1601,8 @@ impiegata acqua continuamente satura in anidride carbonica per il test 1,
 acqua distillata per il test 2. Non è necessario verificare che singoli valori
 limite siano osservati quando in base alla composizione e alla provenienza
 
-Aggiornato dal n. II dell’O del 14 feb. 1996 (RU 1996 905) e dal n. I dell'O
-dell' 8 giu. 2007 (RU 2007 2929).
+Aggiornato dal n. II dell’O del 14 feb. 1996 (RU 1996 905) e dal n. I dell’O
+dell’ 8 giu. 2007 (RU 2007 2929).
 
 814.600
 
@@ -1768,69 +1628,72 @@ Rame
 Stagno
 Zinco
 
-1,0 mg/l
+1,0
+mg/l
 0,01 mg/l
-0,5 mg/l
+0,5
+mg/l
 0,01 mg/l
 0,05 mg/l
 0,05 mg/l
 0,005 mg/l
-0,2 mg/l
-0,1 mg/l
-0,2 mg/l
-0,2 mg/l
-1,0 mg/l
-
+0,2
+mg/l
+0,1
+mg/l
+0,2
+mg/l
+0,2
+mg/l
+1,0
+mg/l
 Test 2
+
 Sostanza
 
 Valore limite
 
 Ammoniaca/Ammonio
-Cianuri
-Cromo-VI
-Fluoruri
-Nitriti
-Solfiti
-Solfuri
-Fosfati
-Carbonio organico disciolto (DOC)
-Idrocarburi
-Composti del cloro organici, lipofili,poco
-volatili
-Solventi clorurati
-Valore pH
-
 0,5 mg N/l
+Cianuri
 0,01 mg CN/l
+Cromo-VI
 0,01 mg/l
+Fluoruri
 1,0 mg/l
+Nitriti
 0,1 mg/l
+Solfiti
 0,01 mg/l
+Solfuri
 0,01 mg/l
+Fosfati
 1,0 mg P/l
-20,0 mg C/l
+Carbonio organico disciolto (DOC) 20,0 mg C/l
+Idrocarburi
 0,5 mg/l
+Composti del cloro organici, lipofli, 0,01 mg Cl/l
+poco volatili
+Solventi clorurati
 0,01 mg Cl/l
+Valore pH
+6–12
 
 12
-
-0,01 mg Cl/l
-6–12
 
 Rifiuti edili
 
 1 I rifiuti edili possono essere depositati in una discarica per materiali inerti se soddisfano le seguenti esigenze:
 
-a.
-
-detti rifiuti non devono essere mescolati a rifiuti speciali;
-
-25
+23
 
 814.600
 
 Protezione dell'equilibrio ecologico
+
+a.
+
+detti rifiuti non devono essere mescolati a rifiuti speciali;
 
 b.
 
@@ -1853,7 +1716,7 @@ Residui vetrificati
 I residui vetrificati possono essere depositati nelle discariche per materiali inerti se
 sono soddisfatte le seguenti esigenze:
 
-26
+24
 
 a.
 
@@ -1895,15 +1758,13 @@ Piombo
 Cadmio
 Cromo
 Rame
+Nichel
+Zinco
 
 1000 mg/kg
 10 mg/kg
 4000 mg/kg
 3000 mg/kg
-
-Nichel
-Zinco
-
 500 mg/kg
 6000 mg/kg
 
@@ -1964,7 +1825,7 @@ base alla composizione e alla provenienza dei rifiuti è provato che detti valor
 non possono essere superati. L’Ufficio federale emana direttive sull’esecuzione dei
 test di eluizione.
 
-27
+25
 
 814.600
 
@@ -2000,45 +1861,42 @@ Zinco
 0,5 mg/l
 2,0 mg/l
 10,0 mg/l
-
 Test 2
+
 Sostanza
 
 Valore limite
 
 Ammoniaca/Ammonio
-Cianuri
-Cromo-VI
-Fluoruri
-Nitriti
-Solfiti
-Solfuri
-Fosfati
-Carbonio organico disciolto (DOC)
-Fabbisogno biochimico d’ossigeno (BSB5)
-Idrocarburi
-Composti del cloro organici, lipofili, poco volatili
-Solventi clorurati
-Valore pH
-
 5,0 mg N/l
+Cianuri
 0,1 mg CN/l
+Cromo-VI
 0,1 mg/l
+Fluoruri
 10,0 mg/l
+Nitriti
 1,0 mg/l
+Solfiti
 1,0 mg/l
+Solfuri
 0,1 mg/l
+Fosfati
 10,0 mg P/l
-50,0 mg C/l
-10,0 mg 02/l
+Carbonio organico disciolto (DOC) 50,0 mg C/l
+Fabbisogno biochimico d’ossigeno 10,0 mg 02/l
+(BSB5)
+Idrocarburi
 5,0 mg/l
-0,05 mg Cl/l
+Composti del cloro organici, lipofili, 0,05 mg Cl/l
+poco volatili
+Solventi clorurati
 0,1 mg Cl/l
+Valore pH
 6–12
-
 5 Occorre provare:
 
-28
+26
 
 a.
 
@@ -2124,13 +1982,13 @@ c.
 è provato che detto rifiuto per quanto concerne la composizione, la solubilità
 nell’acqua e la reattività è assimilabile ai rifiuti ai sensi delle lettere a–c.
 
-29
+27
 
 814.600
 
 Protezione dell'equilibrio ecologico
 
-Allegato 241
+Allegato 243
 (art. 30)
 
 Esigenze concernenti l’ubicazione, la sistemazione
@@ -2155,7 +2013,7 @@ derivanti dall’invecchiamento e dalle intemperie.
 rischi di inondazione, di caduta di pietre, di smottamenti, di caduta di valanghe o
 d’erosione particolarmente gravi.
 4 Occorre provare che la prevista ubicazione si trova al di fuori del settore di protezione delle acque Au secondo l’articolo 29 capoverso 1 lettera a dell’ordinanza del
-28 ottobre 199842 sulla protezione delle acque; sono fatte salve le disposizioni di cui
+28 ottobre 199844 sulla protezione delle acque; sono fatte salve le disposizioni di cui
 al capoverso 5.
 5 Le discariche per materiali inerti possono essere sistemate nella zona limitrofa del
 
@@ -2178,16 +2036,16 @@ inoltre provare che:
 
 a.
 
-41
-42
+43
+44
 
-30
+28
 
 è presente una barriera geologica naturale spessa almeno 7 m e in larga
 parte omogenea (con un coefficiente di permeabilità medio k di al massimo
 1,0 × 10-7 m/s in ogni direzione); o
 
-Aggiornato dal n. I dell'O dell' 8 giu. 2007 (RU 2007 2929).
+Aggiornato dal n. I dell’O dell’ 8 giu. 2007 (RU 2007 2929).
 RS 814.201
 
 O tecnica sui rifiuti
@@ -2247,18 +2105,17 @@ un coefficiente di permeabilità k inferiore o pari a 1 × 10-9 m/s e deve esser
 formata da almeno tre strati ognuno dei quali è impermeabilizzato e protetto
 individualmente contro l’essiccamento;
 
-b.
-
-impermeabilizzazione con un rivestimento di asfalto: deve avere uno spessore di almeno 7 cm e deve essere posato su uno strato atto a fungere da fon-
-
-31
+29
 
 814.600
 
 Protezione dell'equilibrio ecologico
 
-damenta e da legante nonché essere impermeabilizzato in modo che l’indice
+b.
+
+impermeabilizzazione con un rivestimento di asfalto: deve avere uno spessore di almeno 7 cm e deve essere posato su uno strato atto a fungere da fondamenta e da legante nonché essere impermeabilizzato in modo che l’indice
 di vuoto, determinato su un campione, non superi il 3 per cento;
+
 c.
 
 impermeabilizzazione mediante fogli di plastica: deve avere uno spessore di
@@ -2312,18 +2169,19 @@ sestamento del terreno presentino una pendenza di almeno il 2 per cento.
 5 Nelle condotte principali e negli altri elementi importanti del dispositivo di dre-
 
 naggio si devono poter effettuare, in qualsiasi momento, controlli e lavori di manutenzione.
-6 L’acqua raccolta e convogliata grazie al dispositivo di drenaggio deve, se necessa-
 
-rio dopo un trattamento adeguato, essere immessa in un canale di raccolta o in un
-impianto di depurazione delle acque di rifiuto. L’acqua raccolta all’interno del corpo
-della discarica deve essere immessa separatamente dalle altre acque raccolte. I di32
+30
 
 O tecnica sui rifiuti
 
 814.600
 
-spositivi devono garantire la possibilità di prelevare campioni e di effettuare misure
-del deflusso in occasione di ogni immissione.
+6 L’acqua raccolta e convogliata grazie al dispositivo di drenaggio deve, se necessa-
+
+rio dopo un trattamento adeguato, essere immessa in un canale di raccolta o in un
+impianto di depurazione delle acque di rifiuto. L’acqua raccolta all’interno del corpo
+della discarica deve essere immessa separatamente dalle altre acque raccolte. I
+dispositivi devono garantire la possibilità di prelevare campioni e di effettuare misure del deflusso in occasione di ogni immissione.
 7 Se l’acqua raccolta è destinata ad essere immessa in un canale di raccolta, occorre
 
 garantire, mediante dispositivi idonei, che, se necessario, essa possa essere in qualsiasi momento trattata o immessa in un impianto di depurazione delle acque di rifiuto.
@@ -2369,15 +2227,16 @@ superficie va a sua volta coperta con un adeguato strato drenante.
 va a sua volta ricoperto di uno strato di copertura adatto alla coltura. Quest’ultimo
 strato va concepito in modo tale da escludere, anche a lungo termine, che l’impiego
 previsto danneggi l’impermeabilizzazione.
+
+31
+
+814.600
+
+Protezione dell'equilibrio ecologico
+
 4 La superficie di una discarica chiusa definitivamente va sistemata in modo che
 
 sembri il più naturale possibile e, se non viene sfruttata a scopi agricoli, coperta con
 una vegetazione consona al luogo.
 
-33
-
-814.600
-
-34
-
-Protezione dell'equilibrio ecologico
+32
