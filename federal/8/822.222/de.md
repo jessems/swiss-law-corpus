@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1981/480_480_480"
 title: "Verordnung vom 6. Mai 1981 über die Arbeits- und Ruhezeit der berufsmässigen Führer von leichten Personentransportfahrzeugen und schweren Personenwagen (ARV 2)"
 short: "ARV 2"
 lang: "de"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/480_480_480/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1981-480_480_480-20070701-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/480_480_480/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1981-480_480_480-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ und schweren Personenwagen
 822.222
 
 (ARV 2)1
-vom 6. Mai 1981 (Stand am 1. Juli 2007)
+vom 6. Mai 1981 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 56 und 103 des Strassenverkehrsgesetzes vom
@@ -941,27 +941,23 @@ Personentransportfahrzeugen und schweren Personenwagen
 insbesondere wer:42
 a.
 
-die Kontrollmittel nicht oder nicht vorschriftsgemäss führt,
+die Kontrollmittel nicht oder nicht vorschriftsgemäss führt;
 
 b.
 
-den Fahrtschreiber nicht in Betrieb hält, nicht richtig bedient oder die Aufzeichnungen verfälscht,
+den Fahrtschreiber nicht in Betrieb hält, nicht richtig bedient oder die Aufzeichnungen verfälscht;
 
-c.
-
-in Kontrolldokumenten, z. B. auf den Einlageblättern des Fahrtschreibers, in
-der Aufstellung über die Arbeit, Lenk- und Ruhezeit, im Arbeitsbuch oder
+c.43 in Kontrolldokumenten, z. B. auf den Einlageblättern des Fahrtschreibers, in
+der Aufstellung über die Arbeits-, Lenk- und Ruhezeit, im Arbeitsbuch oder
 im Verzeichnis der Führer, wahrheitswidrige oder unvollständige Angaben
-macht oder ihre Lesbarkeit erschwert,
-
+macht oder ihre Lesbarkeit erschwert;
 d.
 
-die Vollzugsbehörde in ihrer Kontrolltätigkeit behindert, den Zutritt zum
-Betrieb, die Herausgabe der Kontrolldokumente oder die notwendigen Auskünfte verweigert oder ihr wahrheitswidrige Angaben erteilt.
+...44
 
 3 Wer die nach den Sonderbestimmungen (Art. 25 und 27) bestehenden Pflichten
 
-oder anzuwendenden Vorschriften verletzt, wird mit Busse bestraft.43
+oder anzuwendenden Vorschriften verletzt, wird mit Busse bestraft.45
 4 Der Arbeitgeber, der eine nach dieser Verordnung strafbare Handlung eines Füh-
 
 rers veranlasst oder nicht nach seinen Möglichkeiten verhindert hat, untersteht der
@@ -982,20 +978,16 @@ Administrativmassnahmen
 
 Die zuständige Behörde kann Administrativmassnahmen anordnen, wenn eine Verletzung dieser Verordnung einen Tatbestand von Artikel 14 oder 16 SVG erfüllt.
 
-7. Abschnitt: Schlussbestimmungen
-Art. 31
-
-Aufgaben der Kantone
-
-1 Die Kantone vollziehen diese Verordnung. Sie bezeichnen die für den Vollzug
-
-zuständigen Behörden und erstatten dem Bundesamt alle zwei Jahre Bericht.
-2 Die Vollzugsbehörde führt auf der Strasse und in den Betrieben Kontrollen durch.
-
 42
 43
+44
+45
 
 Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2193).
+Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 2193).
+Aufgehoben durch Ziff. I der V vom 28. März 2007, mit Wirkung seit 1. Jan. 2008
 (AS 2007 2193).
 Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007
 (AS 2007 2193).
@@ -1006,13 +998,18 @@ Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007
 
 Arbeitnehmerschutz
 
-3 Die
+7. Abschnitt: Schlussbestimmungen
+Art. 31
 
-Betriebskontrollen werden am Geschäftssitz des Betriebs oder in dessen
-Zweigniederlassungen (Art. 23 Abs. 4) durchgeführt. Liegt der Geschäftssitz des
-Betriebs nicht in dem Kanton, wo das Fahrzeug immatrikuliert ist, orientiert der
-Immatrikulationskanton die zur Betriebskontrolle zuständige Behörde.
+Aufgaben der Kantone
 
+1 Die Kantone vollziehen diese Verordnung. Sie bezeichnen die für den Vollzug
+
+zuständigen Behörden.46
+2 Die Kontrolle der Arbeits- und Ruhezeiten auf der Strasse und in den Betrieben
+
+richtet sich nach der Strassenverkehrskontrollverordnung vom 28. März 200747.48
+3 ... 49
 4 Die Vollzugsbehörde erstellt ein Verzeichnis der Betriebe, die im Kanton ihren
 
 Geschäftssitz oder eine Zweigniederlassung haben und Fahrzeuge nach Artikel 3
@@ -1020,7 +1017,7 @@ einsetzen. Sie führt eine Liste der jedem Betrieb abgegebenen Arbeitsbücher.
 5 Die Vollzugsbehörde ist verpflichtet, Anzeigen wegen Nichtbefolgung der Verord-
 
 nung zu prüfen und, falls sie begründet sind, die notwendigen Massnahmen zu treffen. Trifft sie auf Anzeige hin keine oder ungenügende Vorkehren, so kann die übergeordnete Behörde und nötigenfalls das Bundesamt angerufen werden.
-Art. 3244
+Art. 3250
 
 Aufgaben des Bundes
 
@@ -1035,19 +1032,30 @@ Art. 33
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 18. Januar 196645 über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer wird aufgehoben.
+Die Verordnung vom 18. Januar 196651 über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer wird aufgehoben.
 Art. 34
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. September 1981 in Kraft.
 
-44
+46
+47
+48
+49
+50
 
-45
+51
 
 16
 
+Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 2193).
+SR 741.013
+Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 2193).
+Aufgehoben durch Ziff. I der V vom 28. März 2007, mit Wirkung seit 1. Jan. 2008
+(AS 2007 2193).
 Fassung gemäss Anhang Ziff. 13 der Organisationsverordnung vom 6. Dez. 1999 für das
 Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation
 (SR 172.217.1).
