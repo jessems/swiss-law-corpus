@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "K 1 70.05"
 title: "Règlement d'application de l'ordonnance fédérale relative à l'étude de l'impact sur l'environnement"
 lang: "fr"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/177599/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/177601/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31618"
 format: "pdf"
 ---
 
 Règlement d'application de l'ordonnance fédérale
 relative à l'étude de l'impact sur l'environnement
+(ROEIE)
 
 K 1 70.05
 
@@ -19,10 +20,10 @@ du 11 avril 2001 (a)
 (Entrée en vigueur : 21 avril 2001)
 
 Le CONSEIL D'ETAT de la République et canton de Genève,
-vu la loi fédérale sur la protection de l'environnement, du 7 octobre 1983 (ci-après : LPE),
-vu l'ordonnance fédérale relative à l'étude de l'impact sur l'environnement, du 19 octobre 1988 (ci-après : OEIE),
-vu la loi d'application de la loi fédérale sur la protection de l'environnement, du 2 octobre 1997 (ci-après : LALPE),
-vu la loi d'application de la loi fédérale sur l'aménagement du territoire, du 4 juin 1987 (ci-après : LALAT),
+vu la loi fédérale sur la protection de l'environnement, du 7 octobre 1983 (ci‑après : LPE);
+vu l'ordonnance fédérale relative à l'étude de l'impact sur l'environnement, du 19 octobre 1988 (ci-après : OEIE);
+vu la loi d'application de la loi fédérale sur la protection de l'environnement, du 2 octobre 1997 (ci-après : LALPE);
+vu la loi d'application de la loi fédérale sur l'aménagement du territoire, du 4 juin 1987 (ci-après : LALAT);
 vu la loi sur les constructions et les installations diverses, du 14 avril 1988 (ci-après : LCI),
 arrête :
 
@@ -97,6 +98,7 @@ Directives
 3 Le service spécialisé indique au requérant les directives à suivre pour l'élaboration de l'enquête préliminaire, la rédaction du cahier des charges et l'établissement du rapport d'impact.
 Les directives fixent tout particulièrement les exigences de forme, notamment quant à la manière de décrire variantes, suivi du chantier et mesures d'accompagnement, ainsi que de
 présenter les méthodes d'analyse.
+
 Art. 12 Déroulement de l'étude de l'impact sur l'environnement
 Assujettissement
 
@@ -162,7 +164,7 @@ Le présent règlement entre en vigueur le lendemain de la publication dans la F
 janvier 2002.
 Annexe au règlement d'application de l'ordonnance fédérale relative à l'étude de l'impact sur l'environnement (a)Installations soumises à l'étude de l'impact sur
 l'environnement et procédures décisives* Lorsque le projet concerne un type d'installation marqué d'un astérisque, l'Office fédéral de l'environnement, des forêts et du paysage
-devra être consulté dans le cadre de la procédure décisive (art. 13a, OEIE).1 TRANSPORTS
+devra être consulté dans le cadre de la procédure décisive (art. 13a OEIE).1 TRANSPORTS
 11
 
 Circulation routière
@@ -184,8 +186,8 @@ fédérale : DCTI, direction du
 génie civil(2)
 
 11.2 * Routes principales qui ont été construites avec l'aide Procédure en deux étapes : plan d'aménagement routier (art. 8, loi sur les routes), puis
-de la Confédération (art. 12, LF du 22 mars 1985
-approbation (art. 7, loi sur les routes
+de la Confédération (art. 12 LF, du 22 mars 1985,
+approbation (art. 7, loi sur les routes)
 concernant l'utilisation du produit des droits d'entrée
 sur les carburants)
 
@@ -193,7 +195,7 @@ DCTI, direction du génie civil
 (1re étape), direction de la
 
 11.3 Autres route à grand débit et autres routes principales Procédure en deux étapes : plan d'aménagement routier (art. 8, loi sur les routes), puis
-approbation (art. 7, loi sur les routes
+approbation (art. 7, loi sur les routes)
 
 DCTI, direction du génie civil
 (1re étape), direction de la
@@ -222,12 +224,11 @@ N°
 
 Type d'installation
 
-12.1 Nouvelles lignes de chemin de fer (art. 4, LF du 20 mars 1998 sur les Chemins de fer fédéraux et art. 5 et 6, LF du 20 décembre 1957
-sur les chemins de fer)
-
 Procédure Autorité compétente
 décisive
-Fédérale
+
+12.1 Nouvelles lignes de chemin de fer (art. 4 LF sur les Chemins de fer fédéraux, du 20 mars 1998, et art. 5 et 6, LF sur les chemins de fer, Fédérale
+du 20 décembre 1957)
 
 Contact avec l'autorité
 fédérale : DT, office
@@ -240,11 +241,13 @@ mentionnés dans la présente annexe
 Contact avec l'autorité
 fédérale : DT, office
 
-12.3 Voies de raccordement (art. 2 LF du 5 octobre 1990 sur les voies de raccordement ferroviaire) lorsque le devis excède 40 millions (sauf Fédérale
-installations de sécurité)
+12.3 Voies de raccordement (art. 2 LF sur les voies de raccordement ferroviaire, du 5 octobre 1990) lorsque le devis excède 40 millions
+(sauf installations de sécurité)
 
 Contact avec l'autorité
 fédérale : DT, office
+
+Fédérale
 
 cantonal de la mobilité(2)
 
@@ -386,7 +389,8 @@ naturel ou du charbon
 
 Concession (art. 3, loi sur les mines)
 
-Conseil d'Etat, DT, service cantonal de géologie (2)
+Conseil d'Etat, DT, service de géologie, sols et
+déchets(3)
 
 22
 
@@ -399,7 +403,7 @@ Type d'installation
 Procédure
 décisive
 
-22.1 Conduites au sens de l'article 1 er LF du 4 octobre 1963 sur les installations de transport par conduite de combustibles Fédérale
+22.1 Conduites au sens de l'article 1 er LF, du 4 octobre 1963, sur les installations de transport par conduite de combustibles Fédérale
 ou carburant liquides ou gazeux, lorsque leur construction et leur exploitation sont soumises à concession
 
 Autorité compétente
@@ -440,7 +444,7 @@ compétente
 
 30.1 Ouvrages de régularisation du niveau ou de l'écoulement des eaux Concession (art. 13, Acte intercantonal concernant la correction et la régularisation de
 de lacs naturels d'une superficie moyenne supérieure à 0,5 km2 , et l'écoulement des eaux du lac Léman entre les cantons de Genève, de Vaud et du Valais,
-art. 4, règlement sur la manoeuvre de l'ouvrage de régularisation du niveau du lac Léman
+art. 4, règlement sur la manœuvre de l'ouvrage de régularisation du niveau du lac Léman
 prescriptions relatives au fonctionnement
 à Genève)
 
@@ -503,16 +507,16 @@ fédérale : Conseil d'Etat
 Autorisation d'exploiter (art. 19, loi sur la gestion des
 déchets)
 
-DT, service cantonal de
-gestion des déchets(2)
+DT, service de géologie,
+sols et déchets (3)
 
 40.4 Décharges contrôlées pour matériaux inertes d'un volume de plus de 500 000 m 3
 
 Plan d'extraction (art. 6, loi sur les gravières) ou
 subsidiairement autorisation d'exploiter une gravière
 
-DT, service cantonal de
-géologie (2)
+DT, service de géologie,
+sols et déchets (3)
 
 40.1 Entrepôts destinés au stockage définitif de déchets radioactifs
 
@@ -521,16 +525,16 @@ géologie (2)
 Autorisation d'exploiter (art. 19, loi sur la gestion des
 déchets)
 
-DT, service cantonal de
-gestion des déchets(2)
+DT, service de géologie,
+sols et déchets (3)
 
 40.6 Décharges contrôlées pour résidus stabilisés
 
 Autorisation d'exploiter (art. 19, loi sur la gestion des
 déchets)
 
-DT, service cantonal de
-gestion des déchets(2)
+DT, service de géologie,
+sols et déchets (3)
 
 40.7 Installations destinées au tri, au traitement, au recyclage ou à l'incinération de déchets,
 d'une capacité supérieure à 1000 t par an
@@ -538,8 +542,8 @@ d'une capacité supérieure à 1000 t par an
 Autorisation d'exploiter (art. 19, loi sur la gestion des
 déchets)
 
-DT, service cantonal de
-gestion des déchets(2)
+DT, service de géologie,
+sols et déchets (3)
 
 40.8 Entrepôts provisoires pour plus de 1000 t de déchets spéciaux sous forme liquide ou
 plus de 5000 t de déchets spéciaux sous forme solide ou boueuse
@@ -547,8 +551,8 @@ plus de 5000 t de déchets spéciaux sous forme solide ou boueuse
 Autorisation d'exploiter (art. 19, loi sur la gestion des
 déchets)
 
-DT, service cantonal de
-gestion des déchets(2)
+DT, service de géologie,
+sols et déchets (3)
 
 40.9 Installations d'épuration des eaux usées d'une capacité supérieure à 20 000
 équivalents-habitants
@@ -715,7 +719,7 @@ de la police des
 construire constructions(2)
 
 70.5 Installations pour la synthèse des produits chimiques, d'une surface d'exploitation supérieure à 5000 m 2 ou d'une capacité de production
-supérieure à 1000 t an
+supérieure à 1000 t par an
 
 Autorisation DCTI, direction
 de
@@ -723,7 +727,7 @@ de la police des
 construire constructions(2)
 
 70.6 Installations pour la transformation des produits chimiques, d'une surface d'exploitation supérieure à 5000 m 2 ou d'une capacité de production
-supérieure à 1000 t an
+supérieure à 1000 t pas an
 
 Autorisation DCTI, direction
 de
@@ -833,9 +837,9 @@ des productions d'énergie, d'un volume global d'exploitation supérieur à 300 
 Plan d'extraction (art. 6, loi sur les gravières et exploitations
 assimilées)
 
-DT, service
-cantonal de
-géologie (2)
+DT, service de
+géologie, sols
+et déchets(3)
 
 80.4 Installations destinées à l'élevage d'animaux de rente, comprenant plus de : I. 125 places pour Autorisation de construire
 le gros bétail (étables d'alpage exceptées) ouII. 100 places pour les veaux à l'engrais
@@ -893,7 +897,7 @@ constructions(2)
 ou pathogènes des classes 3 ou 4 au sens de l'ordonnance fédérale du 25 août 1999 sur
 l'utilisation confinées doit être réalisée
 
-Approbation des plans (art. 3 Loi d'application de la loi fédérale
+Approbation des plans (art. 3, loi d'application de la loi fédérale
 sur le travail)
 
 DSE, office
@@ -922,12 +926,12 @@ Entrée en vigueur
 11.04.2001
 13.12.2004
 30.05.2006
+16.01.2008
 
 —
 01.01.2002
 21.12.2004
 30.05.2006
+01.01.2008
 
 Modifications et commentaires
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
