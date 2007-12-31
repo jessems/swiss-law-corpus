@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "322.0"
 title: "Code de procédure pénale neuchâtelois"
 lang: "fr"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/58370/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/58371/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11037"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de procédure pénale neuchâtelois (CPPN)
 
 Etat au
 er
-1 septembre 2007
+1 janvier 2008
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat et de la commission législative,
@@ -198,6 +198,10 @@ un rapport adressé au ministère public.
 
 Si l'enquête préalable a été confiée au juge d'instruction, celui-ci transmet le
 dossier au ministère public avec ses propositions.
+3
+
+Dans ce dernier cas, le ministère public l'informe sur la suite donnée à
+l'affaire.
 2. Classement
 
 Art. 89)
@@ -238,10 +242,9 @@ ce juge.
 pénale
 
 Art. 1111) 1Lorsqu'il estime que les faits sont suffisamment établis et que leur
-auteur ne peut encourir qu'une amende, une peine pécuniaire ne dépassant
-pas 90 jours-amende, un travail d’intérêt général de 360 heures au plus ou une
-peine privative de liberté ne dépassant pas trois mois, avec ou sans sursis, le
-ministère public peut rendre une ordonnance pénale.
+auteur ne peut encourir qu'une amende, une peine pécuniaire de 180 joursamende au plus, un travail d'intérêt général de 720 heures au plus ou une
+peine privative de liberté de six mois au plus, avec ou sans sursis, le ministère
+public peut rendre une ordonnance pénale.
 2
 
 L'ordonnance pénale est cependant exclue:
@@ -250,26 +253,27 @@ a) lorsque le lésé a manifesté par écrit son intention de faire valoir des
 réclamations civiles devant le juge pénal et dont celui-ci peut connaître;
 b) s'il y a lieu d'examiner la révocation d'un sursis;
 c) lorsque l'auteur de l'infraction n'a pas de domicile connu.
+8)
+
+Introduit par L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998 et modifié
+par L du 30 janvier 2007 (FO 2007 N° 11) avec effet au 1er janvier 2008
+9)
+Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
+10)
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+11)
+Teneur selon L du 15 novembre 1993 (FO 1993 N° 92) avec effet au 1er septembre 1994, L
+du 31 octobre 2006 (FO 2006 N° 85) et L du 7 novembre 2007 (FO 2007 N° 86)
+
+3
+
+322.0
 3
 
 Le ministère public peut en outre ordonner:
 
 a) une interdiction de conduire, conformément à l’article 67b du code pénal
 suisse;
-8)
-
-Introduit par L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-10)
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
-11)
-Teneur selon L du 15 novembre 1993 (FO 1993 N° 92) avec effet au 1er septembre 1994 et L
-du 31 octobre 2006 (FO 2006 N° 85)
-9)
-
-3
-
-322.0
 b) la confiscation, cas échéant la destruction des objets confisqués ou leur
 remplacement par une créance compensatrice, ainsi que la dévolution à
 l'Etat ou au lésé, conformément aux articles 69 à 73 du code pénal suisse.
@@ -685,17 +689,6 @@ des jurés
 
 Art. 3430) Les jurés sont élus conformément à la loi d'organisation judiciaire.
 
-29)
-
-Teneur selon L du 5 mars 1975 (RLN VI 53), L du 27 juin 1979 avec effet au 1er juillet 1980
-er
-(RLN VII 342) et L du 3 février 1999 (FO 1999 N° 12) avec effet au 1 septembre 1999
-30)
-Teneur selon L du 17 octobre 1984 (RLN XI 90)
-
-8
-
-322.0
 C. Récusation
 
 Art. 3531) 1Les juges, les jurés et les greffiers ne peuvent exercer leurs
@@ -705,6 +698,19 @@ partenaire enregistré au sens de la loi fédérale ou cantonale sur le
 partenariat, leurs parents ou alliés en ligne directe ou jusqu’au quatrième
 degré inclusivement en ligne collatérale, le conjoint ou partenaire enregistré
 du frère ou de la sœur de leur conjoint ou partenaire enregistré, les
+29)
+
+Teneur selon L du 5 mars 1975 (RLN VI 53), L du 27 juin 1979 avec effet au 1er juillet 1980
+er
+(RLN VII 342) et L du 3 février 1999 (FO 1999 N° 12) avec effet au 1 septembre 1999
+30)
+Teneur selon L du 17 octobre 1984 (RLN XI 90)
+31)
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+
+8
+
+322.0
 personnes dont ils sont tuteurs, curateurs, conseils légaux ou auxquelles ils
 sont liés par les fiançailles, ils ont été liés par le mariage ou par un
 partenariat enregistré ou avec lesquelles ils mènent de fait une vie de
@@ -752,15 +758,6 @@ des tribunaux
 cassation pénale siègent à Neuchâtel; leur ressort comprend l'ensemble du
 canton.
 
-31)
-32)
-
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
-Teneur selon L du 3 février 1999 (FO 1999 N° 12) avec effet au 1er septembre 1999
-
-9
-
-322.0
 CHAPITRE 2
 De la compétence
 A. Compétence à
@@ -773,6 +770,16 @@ droit pénal cantonal.
 
 Dans les cas non prévus par la législation fédérale, la Chambre d'accusation
 désigne le juge compétent.
+
+32)
+33)
+
+Teneur selon L du 3 février 1999 (FO 1999 N° 12) avec effet au 1er septembre 1999
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+
+9
+
+322.0
 Règlement des
 juges
 
@@ -822,23 +829,6 @@ pécuniaire supérieure à 180 jours-amende ou une peine privative de liberté
 supérieure à six mois peut être envisagée, et que le ministère public, sur la
 proposition du juge d'instruction, ou la Chambre d'accusation décide de
 renvoyer devant lui.
-
-33)
-
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
-35)
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
-36)
-Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-37)
-Introduit par L du 3 février 1999 (FO 1999 N° 12) avec effet au 1er septembre 1999 et modifié
-par L du 31 octobre 2006 (FO 2006 N° 85)
-34)
-
-10
-
-322.0
 2. Tribunal
 correctionnel
 
@@ -849,22 +839,38 @@ mesures.
 
 Il connaît:
 
-1. des infractions pour lesquelles une peine pécuniaire supérieure à 180 joursamende ou une peine privative de liberté supérieure à six mois mais ne
-dépassant pas cinq ans peut être envisagée;
-2. des infractions susceptibles d'entraîner des mesures (art. 56 ss CP)
-échappant à la compétence du Tribunal de police.
+1. des infractions pour lesquelles une peine privative de liberté supérieure à
+un an mais ne dépassant pas cinq ans peut être envisagée;
+2. des infractions susceptibles d'entraîner un internement au sens de l'article
+64 du code pénal suisse ou un traitement au sens de l'article 59, alinéa 3,
+dudit code.
+
+34)
+
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+36)
+Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
+37)
+Introduit par L du 3 février 1999 (FO 1999 N° 12) avec effet au 1er septembre 1999 et modifié
+par L du 31 octobre 2006 (FO 2006 N° 85)
+38)
+Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998, L du 31
+octobre 2006 (FO 2006 N° 85) et L du 7 novembre 2007 (FO 2007 N° 86)
+35)
+
+10
+
+322.0
 3. Tribunal de
 police
 
-Art. 4439) 1Le Tribunal de police est compétent pour prononcer les peines
-pécuniaires n'excédant pas 180 jours-amende, le travail d’intérêt général ne
-dépassant pas 720 heures, les peines privatives de liberté ne dépassant pas
-six mois, ainsi que les autres peines et mesures, à l'exclusion des mesures (56
-ss CP) privatives de liberté.
-2
+Art. 4439) Le Tribunal de police est compétent pour prononcer toutes peines
+pécuniaires, le travail d'intérêt général, les peines privatives de liberté ne
+dépassant pas un an, ainsi que les autres peines et mesures à l'exclusion de
+l'internement au sens de l'article 64 du code pénal suisse ou d'un traitement au
+sens de l'article 59, alinéa 3, dudit code.
 
-Il peut toutefois ordonner le traitement institutionnel d'une addiction dans un
-établissement approprié, lorsque l'intéressé le demande.
 Jonction et
 disjonction des
 causes
@@ -895,32 +901,15 @@ disposent des mêmes droits que le prévenu.
 B. Ministère public
 
 Art. 4741) 1Les fonctions du ministère public sont exercées par le procureur
-général et son substitut.
+général et des procureurs.
 2
 
-Le procureur général dirige le ministère public. Il est secondé par le substitut.
-
+Le poste de procureur général et les postes de procureurs représentent
+l'équivalent de trois postes à temps complet.
 3
 
-En cas d'empêchement, d'absence ou de récusation de l'un ou de l'autre, ils
-sont remplacés par un suppléant.
+Le procureur général dirige le ministère public.
 
-38)
-
-Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998 et L du
-31 octobre 2006 (FO 2006 N° 85)
-39)
-Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998 et L du
-31 octobre 2006 (FO 2006 N° 85)
-40)
-Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-41)
-Teneur selon L du 5 mars 1975 (RLN VI 53) et L du 27 juin 1979, avec effet au 1er juillet 1980
-(RLN VII 342)
-
-11
-
-322.0
 4
 
 Les articles 35 et 36 sont applicables à la récusation des officiers du ministère
@@ -948,6 +937,22 @@ veiller à l'application de la législation spéciale fédérale ou cantonale.
 
 Les autres attributions du ministère public sont précisées par le présent code.
 
+39)
+
+Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998, L du 31
+octobre 2006 (FO 2006 N° 85) et L du 7 novembre 2007 (FO 2007 N° 86)
+40)
+Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998 et L du
+30 janvier 2007 (FO 2007 N° 11) avec effet au 1er janvier 2008
+41)
+Teneur selon L du 27 juin 1979 (RLN VII 342) avec effet au 1er juillet 1980, L du 30 janvier
+2007 (FO 2007 N° 11) et L du 7 novembre 2007 (FO 2007 N° 86)
+42)
+Teneur selon L du 3 février 1999 (FO 1999 N° 12) avec effet au 1er septembre 1999
+
+11
+
+322.0
 C. Plaignant
 
 Art. 4943) 1A qualité de plaignant toute personne qui se déclare directement
@@ -995,23 +1000,6 @@ Défenseur
 
 Art. 5347) 1En tout état de cause, le prévenu a le droit de se pourvoir d'un
 défenseur.
-42)
-
-Teneur selon L du 3 février 1999 (FO 1999 N° 12) avec effet au 1er septembre 1999
-Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-44)
-Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-45)
-Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-46)
-Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-47)
-Teneur selon L du 27 juin 2006 (FO 2006 N° 50) avec effet au 1er janvier 2007
-43)
-
-12
-
-322.0
 2
 
 Le juge informe le prévenu de son droit à l'assistance pénale et des
@@ -1029,6 +1017,26 @@ d'un-e avocat-e autorisé-e à plaider dans le canton dès qu'il apparaît qu'el
 il n'est manifestement pas en mesure de se défendre elle-même ou lui-même,
 pour des raisons qui tiennent à sa personne, à la nature ou à la gravité de
 l'affaire.
+
+43)
+
+Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
+Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
+45)
+Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
+46)
+Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
+47)
+Teneur selon L du 27 juin 2006 (FO 2006 N° 50) avec effet au 1er janvier 2007
+48)
+Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998, L du 19
+juin 2002 (FO 2002 N° 47) et L du 27 juin 2006 (FO 2006 N° 50) avec effet au 1er janvier
+2007
+44)
+
+12
+
+322.0
 2
 
 Devant la Cour d'assises, ou lorsque la détention préventive dure plus de trois
@@ -1075,24 +1083,6 @@ pénale
 Art. 5852) La législation cantonale en matière d'assistance pénale est
 applicable.
 
-48)
-
-Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998, L du 19
-juin 2002 (FO 2002 N° 47) et L du 27 juin 2006 (FO 2006 N° 50) avec effet au 1er janvier
-2007
-49)
-Introduit par L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-50)
-Introduit par L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-51)
-Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-52)
-Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998 et L du
-27 juin 2006 (FO 2006 N° 50) avec effet au 1er janvier 2007
-
-13
-
-322.0
 TITRE IV
 Des actes de procédure
 CHAPITRE PREMIER
@@ -1121,6 +1111,20 @@ interprète.
 
 Quiconque est désigné comme interprète est tenu de remplir cette charge.
 
+49)
+
+Introduit par L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
+Introduit par L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
+51)
+Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
+52)
+Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998 et L du
+27 juin 2006 (FO 2006 N° 50) avec effet au 1er janvier 2007
+50)
+
+13
+
+322.0
 Traducteur
 
 Art. 61 1Lorsqu'une pièce de procédure doit être traduite en langue française,
@@ -1167,12 +1171,8 @@ Consultation du
 dossier en cours
 d'instance
 
-14
-
 Art. 65 1Aussitôt que le dossier peut être consulté par les parties, le juge le
 tient à leur disposition pendant le temps nécessaire.
-
-322.0
 2
 
 Lorsqu'un prévenu est détenu, le dossier est mis à sa disposition au lieu où il
@@ -1202,6 +1202,13 @@ des pièces du dossier.
 Ces copies et extraits sont établis par les soins du greffier qui en atteste la
 conformité avec l'original. Les frais sont à la charge du requérant. Toutefois, le
 ministère public les obtient gratuitement.
+53)
+
+14
+
+Teneur selon L du 9 octobre 1989 (RLN XV 24)
+
+322.0
 Conservation des
 dossiers
 
@@ -1245,15 +1252,6 @@ d'exemplaires prévu par la loi, le juge impartit à l'intéressé un délai pou
 produire ou pour avancer les frais de copie, faute de quoi la pièce ne sera pas
 prise en considération.
 
-53)
-54)
-
-Teneur selon L du 9 octobre 1989 (RLN XV 24)
-Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-
-15
-
-322.0
 CHAPITRE 2
 Des droits et des devoirs du juge
 A. Pouvoir
@@ -1289,6 +1287,18 @@ audiences
 Art. 7456) 1Seuls les débats des juridictions de jugement ont lieu
 publiquement. Le juge peut toutefois ordonner, d'office ou sur demande, le
 huis clos partiel ou total, lorsqu'un intérêt prépondérant public ou privé l'exige.
+54)
+
+Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
+Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998 et L du
+31 octobre 2006 (FO 2006 N° 85)
+56)
+Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
+55)
+
+15
+
+322.0
 Lorsqu'il s'agit d'infractions contre l'intégrité sexuelle, le huis clos doit être
 prononcé si la victime le demande.
 2
@@ -1301,10 +1311,20 @@ Quiconque contrevient à cette interdiction est passible des peines prévues par
 le code pénal suisse.
 Relations avec la
 presse
+1. En général
 
 Art. 74a57) Lorsque l'intérêt public le requiert, notamment pour éviter la
 propagation de nouvelles inexactes, le magistrat saisi de la cause peut donner
 des informations à la presse.
+
+2. Durant
+l'instruction
+
+Art. 74b58) 1Durant l'instruction, le président du Collège des juges d'instruction
+peut donner aux médias des informations concernant une procédure.
+2
+
+Il peut en charger le juge saisi.
 
 B. Décisions du
 juge
@@ -1329,18 +1349,6 @@ Art. 76 1Sous réserve de l'article 75, in fine, la signification consiste dans 
 remise d'un exemplaire de l'ordonnance ou de l'avis à l'intéressé, par un agent
 de la police judiciaire ou par voie postale, au besoin sous pli fermé et
 recommandé.
-55)
-
-Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998 et L du
-31 octobre 2006 (FO 2006 N° 85)
-56)
-Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-57)
-Introduit par L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-
-16
-
-322.0
 2
 
 Le juge décide du mode de signification, selon les circonstances; mention de
@@ -1371,6 +1379,17 @@ Art. 78
 Tout mandat doit indiquer:
 
 1. le juge sous l'autorité duquel il est décerné;
+
+57)
+
+Introduit par L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998 et modifié
+par L du 30 janvier 2007 (FO 2007 N° 11) avec effet au 1er janvier 2008
+58)
+Introduit par L du 30 janvier 2007 (FO 2007 N° 11) avec effet au 1er janvier 2008
+
+16
+
+322.0
 2. les nom, prénoms et adresse de la personne qu'il concerne, ou toute autre
 désignation propre à la faire reconnaître;
 3. son objet et les conséquences du défaut d'y donner suite;
@@ -1418,10 +1437,6 @@ de présenter au juge des mémoires ou des requêtes.
 Le juge est tenu de statuer à bref délai sur les requêtes qui lui sont
 présentées par écrit, à moins qu'elles ne soient abusives ou téméraires. S'il
 l'estime utile, il peut communiquer la requête aux autres parties, ou à l'une
-
-17
-
-322.0
 d'entre elles, avant de prendre sa décision. Toutefois, il ne peut statuer sur une
 requête présentée aux débats que toutes parties présentes entendues.
 
@@ -1441,6 +1456,10 @@ Art. 84 1Le délai commence à courir le lendemain du jour où la personne
 intéressée a reçu communication de la décision ou du jugement. Si cette
 communication est faite par écrit, le délai court dès la date du récépissé ou de
 la notification.
+
+17
+
+322.0
 2
 
 Les dimanches et les jours fériés sont compris dans les délais, mais si le
@@ -1471,7 +1490,7 @@ CHAPITRE 4
 Des frais et dépens
 Avance des frais
 
-Art. 8758)
+Art. 8759)
 
 1
 
@@ -1488,25 +1507,16 @@ besoin par acomptes, les frais des actes d'enquête effectués principalement
 dans leur intérêt, à moins qu'il ne s'agisse d'indigents. Le juge avertit le
 plaignant qu'il peut être amené à devoir supporter définitivement ces frais en
 cas d'acquittement du prévenu.
-
-58)
-
-18
-
-Teneur selon L du 23 mars 1998 (FO 1998 N° 26) et L du 2 février 1999
-(RSN 161.3) avec effet au 1er janvier 2000
-
-322.0
 Autorité
 compétente
 
-Art. 8859) Les frais sont fixés, conformément au tarif, par l'autorité qui, par sa
+Art. 8860) Les frais sont fixés, conformément au tarif, par l'autorité qui, par sa
 décision, met fin à la procédure.
 
 Condamnation du
 prévenu
 
-Art. 8960) 1En règle générale, la condamnation à une peine entraîne la
+Art. 8961) 1En règle générale, la condamnation à une peine entraîne la
 condamnation aux frais. Ceux-ci peuvent être réduits, si le prévenu n'a pas été
 condamné pour tous les faits mis à sa charge par la décision de renvoi, ou si
 les frais sont disproportionnés eu égard à l'importance de la cause.
@@ -1525,12 +1535,23 @@ Art. 90 En cas de non-lieu ou d'acquittement, le juge peut,
 exceptionnellement, si l'équité l'exige, mettre tout ou partie des frais à la
 charge de celui qui a donné lieu à une poursuite pénale ou en a rendu
 l'instruction difficile.
+59)
 
+Teneur selon L du 23 mars 1998 (FO 1998 N° 26) et L du 2 février 1999
+(RSN 161.3) avec effet au 1er janvier 2000
+60)
+Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
+61)
+Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
+
+18
+
+322.0
 Frais mis à la
 charge du
 plaignant
 
-Art. 9161) 1Le plaignant qui a agi par dol, témérité ou légèreté, peut être
+Art. 9162) 1Le plaignant qui a agi par dol, témérité ou légèreté, peut être
 condamné à tout ou partie des frais même si le prévenu est l'objet d'une
 condamnation.
 2
@@ -1548,7 +1569,7 @@ Des recherches de la police judiciaire
 Fonction de la
 police judiciaire
 
-Art. 9262) 1La police judiciaire recherche spontanément et dénonce aussitôt à
+Art. 9263) 1La police judiciaire recherche spontanément et dénonce aussitôt à
 l'autorité compétente les infractions qui se poursuivent d'office.
 2
 
@@ -1563,24 +1584,9 @@ mesures conservatoires exigées par les circonstances. Si une telle infraction
 est intervenue dans un contexte d'agression physique ou de menace d'une
 telle agression, la police judiciaire peut agir quand bien même il n'y a ni
 urgence ni plainte.
-
-59)
-
-Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-61)
-Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-62)
-Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998 et L du
-30 mars 2004 (FO 2004 N° 28)
-60)
-
-19
-
-322.0
 Organisation
 
-Art. 9363) La police judiciaire est exercée dans les limites et dans les formes
+Art. 9364) La police judiciaire est exercée dans les limites et dans les formes
 prévues par la loi:
 1. par les officiers de la police neuchâteloise, qui ont qualité d'officiers de
 police judiciaire;
@@ -1593,7 +1599,7 @@ judiciaire, qui ont qualité d’agents de la police judiciaire.
 
 Subordination
 
-Art. 9464)
+Art. 9465)
 
 1
 
@@ -1603,9 +1609,26 @@ La police judiciaire est dirigée par le procureur général.
 
 Elle est subordonnée au juge en cours d'instance, ou dès que celui-ci est
 chargé d'une enquête préalable.
+
+62)
+
+Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
+Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998 et L du
+30 mars 2004 (FO 2004 N° 28)
+64)
+Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998, L du 27
+janvier 2004 (FO 2004 N° 10) et L du 20 février 2007 (RSN 561.1) avec effet au 1er
+septembre 2007
+65)
+Introduit par L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
+63)
+
+19
+
+322.0
 Secret de fonction
 
-Art. 9565) 1La police judiciaire est tenue de garder le secret sur toutes les
+Art. 9566) 1La police judiciaire est tenue de garder le secret sur toutes les
 opérations auxquelles elle procède et sur les faits qui sont parvenus à sa
 connaissance dans l'exercice de ses fonctions.
 2
@@ -1620,8 +1643,8 @@ cantonale, subsidiairement du Conseil d'Etat, pour les éléments d'information
 nécessaires à l'exercice de ses tâches.
 4
 
-Lorsque l'intérêt public le requiert, le magistrat saisi de la cause peut décider
-la communication de certains faits à la presse.
+Lorsque l'intérêt public le requiert, et sous réserve de l'article 74b, le magistrat
+saisi de la cause peut décider la communication de certains faits à la presse.
 5
 
 Le procureur général règle par voie de directives la diffusion d'informations à
@@ -1631,7 +1654,7 @@ judiciaire avant
 l'instruction
 a) en général
 
-Art. 9666) 1En cas d'urgence et dans la mesure nécessaire à
+Art. 9667) 1En cas d'urgence et dans la mesure nécessaire à
 l'accomplissement de sa tâche, la police judiciaire prend avant l'instruction les
 dispositions nécessaires pour établir les faits et identifier leurs auteurs.
 2
@@ -1648,27 +1671,10 @@ opérations qu'elle effectue.
 
 A la demande de tout intéressé, elle doit justifier sa qualité et ses pouvoirs.
 
-63)
-
-Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998, L du 27
-janvier 2004 (FO 2004 N° 10) et L du 20 février 2007 (RSN 561.1) avec effet au 1er
-septembre 2007
-64)
-Introduit par L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-65)
-Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998 et L du
-31 octobre 2006 (FO 2006 N° 85)
-66)
-Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998 et L du
-30 mars 2004 (FO 2004 N° 28)
-
-20
-
-322.0
 b) agents de la
 police judiciaire
 
-Art. 9767) Les agents de la police judiciaire ont qualité pour:
+Art. 9768) Les agents de la police judiciaire ont qualité pour:
 a) opérer des contrôles d'identité;
 b) appréhender l'auteur présumé d'une infraction et, si cela est nécessaire, le
 fouiller, ainsi que son véhicule et ses bagages;
@@ -1681,10 +1687,25 @@ f) emmener une personne au poste de police lorsque les circonstances
 permettent de retenir qu'elle représente un danger pour l'intégrité physique
 ou psychique d'autrui.
 
+66)
+
+Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998, L du 31
+octobre 2006 (FO 2006 N° 85) et L du 30 janvier 2007 (FO 2007 N° 11) avec effet au 1er
+janvier 2008
+67)
+Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998 et L du
+30 mars 2004 (FO 2004 N° 28)
+68)
+Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998 et L du
+30 mars 2004 (FO 2004 N° 28)
+
+20
+
+322.0
 c) officiers de
 police judiciaire
 
-Art. 97a68) Les officiers de police judiciaire peuvent en outre:
+Art. 97a69) Les officiers de police judiciaire peuvent en outre:
 a) décerner un mandat d'arrêt ou d'amener;
 b) ordonner des mesures d'identification, telles que la prise de photographies
 ou d'empreintes, ou le relevé de traces;
@@ -1699,7 +1720,7 @@ interdire l'accès à certains locaux et lieux.
 d) constatations
 médico-légales
 
-Art. 9869) 1Lorsque la nature du crime ou du délit le justifie et qu'il y a péril en
+Art. 9870) 1Lorsque la nature du crime ou du délit le justifie et qu'il y a péril en
 la demeure, l'officier de police judiciaire peut charger un médecin de procéder,
 sur la personne d'un suspect ou d'un tiers impliqué, à toute constatation
 médico-légale ou à tout prélèvement utile.
@@ -1713,32 +1734,15 @@ L'autopsie ne peut être ordonnée que par le juge.
 
 Levée de corps
 
-Art. 98a70) 1En cas de mort suspecte, l'officier de police judiciaire procède,
+Art. 98a71) 1En cas de mort suspecte, l'officier de police judiciaire procède,
 avec l'assistance d'un médecin, aux constatations nécessaires.
 2
 
 Si le comportement d'un tiers doit être envisagée comme cause du décès, il
 avise le juge d'instruction.
-
-67)
-
-Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998 et L du
-30 mars 2004 (FO 2004 N° 28)
-68)
-Introduit par L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998, teneur
-selon L du 30 mars 2004 (FO 2004 N° 28) et L du 27 septembre 2005 (FO 2005 N° 79) avec
-effet au 1er janvier 2006
-69)
-Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-70)
-Introduit par L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-
-21
-
-322.0
 Profils d'ADN
 
-Art. 98b71) 1Aux conditions fixées par la législation fédérale, les officiers de
+Art. 98b72) 1Aux conditions fixées par la législation fédérale, les officiers de
 police judiciaire peuvent ordonner, en vue de l'établissement d'un profil d'ADN:
 a) le prélèvement non invasif d'échantillons sur des personnes et l'analyse de
 ces échantillons;
@@ -1754,9 +1758,25 @@ du juge saisi de la cause ou, à défaut, auprès du ministère public.
 
 La décision du ministère public peut faire l'objet d'un recours à la Chambre
 d'accusation.
+
+69)
+
+Introduit par L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998, teneur
+selon L du 30 mars 2004 (FO 2004 N° 28) et L du 27 septembre 2005 (FO 2005 N° 79) avec
+effet au 1er janvier 2006
+70)
+Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
+71)
+Introduit par L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
+72)
+Introduit par L du 27 septembre 2005 (FO 2005 N° 79) avec effet au 1er janvier 2006
+
+21
+
+322.0
 Délégation
 
-Art. 9972) 1Le juge saisi de la cause peut, par délégation spéciale, charger la
+Art. 9973) 1Le juge saisi de la cause peut, par délégation spéciale, charger la
 police judiciaire de procéder à tout acte d'enquête utile.
 2
 
@@ -1770,13 +1790,13 @@ La délégation est exécutée, par deux agents au moins, dans les formes
 prévues pour les opérations qu'elle met en oeuvre.
 Réquisition
 
-Art. 99a73) Le juge peut en outre requérir la police judiciaire d'accomplir toute
+Art. 99a74) Le juge peut en outre requérir la police judiciaire d'accomplir toute
 autre tâche utile à l'enquête.
 
 Rapports de la
 police judiciaire
 
-Art. 10074) 1La police judiciaire relate les opérations auxquelles elle procède
+Art. 10075) 1La police judiciaire relate les opérations auxquelles elle procède
 dans un rapport écrit, qui est remis au magistrat qui les a ordonnées.
 2
 
@@ -1787,14 +1807,14 @@ Expulsion en cas
 de violence
 a) motif et durée
 
-Art. 100a75) L'officier de police judiciaire peut expulser une personne de son
+Art. 100a76) L'officier de police judiciaire peut expulser une personne de son
 logement et de ses environs immédiats, et lui interdire l'accès à certains locaux
 et lieux pour une durée de dix jours au plus, si elle représente un danger
 sérieux pour l'intégrité physique ou psychique d'autrui.
 
 b) exécution
 
-Art. 100b76) 1L'officier de police judiciaire communique par écrit à la personne
+Art. 100b77) 1L'officier de police judiciaire communique par écrit à la personne
 expulsée la durée de l'expulsion, ainsi que les locaux et lieux concernés par
 l'interdiction, et la menace de la peine prévue par l'article 292 du code pénal
 suisse en cas d'insoumission à une décision de l'autorité.
@@ -1802,26 +1822,9 @@ suisse en cas d'insoumission à une décision de l'autorité.
 
 L'officier de police judiciaire retire à la personne expulsée toutes les clés
 donnant accès aux locaux visés par la décision et se fait communiquer une
-71)
-
-Introduit par L du 27 septembre 2005 (FO 2005 N° 79) avec effet au 1er janvier 2006
-Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-73)
-Introduit par L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-74)
-Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-75)
-Introduit par L du 30 mars 2004 (FO 2004 N° 28)
-76)
-Introduit par L du 30 mars 2004 (FO 2004 N° 28)
-72)
-
-22
-
-322.0
 adresse où elle peut être jointe. Il veille à ce qu'elle puisse retirer du logement
 les effets personnels qui lui sont nécessaires pour la durée de l'interdiction.
-c) information à la Art. 100c77) 1L'officier de police judiciaire communique une copie de la
+c) information à la Art. 100c78) 1L'officier de police judiciaire communique une copie de la
 personne
 décision d'expulsion à la personne menacée et l'informe de l'offre existante en
 menacée et à la
@@ -1833,7 +1836,7 @@ expulsée
 Il informe la personne expulsée de l'offre existante en matière de structure
 spécialisée pour personnes ayant recours à la violence.
 
-d) transmission au Art. 100d78) Sur requête de la personne expulsée, ou d'office en cas
+d) transmission au Art. 100d79) Sur requête de la personne expulsée, ou d'office en cas
 juge
 d'expulsion prononcée pour une durée supérieure à quatre jours, l'officier de
 d'instruction
@@ -1841,9 +1844,28 @@ d'instruction
 police judiciaire transmet au plus tard dans les 24 heures un exemplaire de la
 décision d'expulsion au juge d'instruction pour approbation.
 
+73)
+
+Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
+Introduit par L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
+75)
+Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
+76)
+Introduit par L du 30 mars 2004 (FO 2004 N° 28)
+77)
+Introduit par L du 30 mars 2004 (FO 2004 N° 28)
+78)
+Introduit par L du 30 mars 2004 (FO 2004 N° 28)
+79)
+Introduit par L du 30 mars 2004 (FO 2004 N° 28)
+74)
+
+22
+
+322.0
 e) prolongation
 
-Art. 100e79) S'il s'avère que la nécessité de l'expulsion se prolongera
+Art. 100e80) S'il s'avère que la nécessité de l'expulsion se prolongera
 vraisemblablement au-delà de la durée pour laquelle la mesure a été prise ou
 au-delà de la durée qui est de sa compétence, l'officier de police judiciaire en
 demande la prolongation au juge d'instruction au plus tard 24 heures avant
@@ -1852,44 +1874,145 @@ l'échéance du délai pertinent.
 Mesures officielles
 de surveillance
 
-Art. 10180)
+Art. 10181)
 
 TITRE II
 Des juridictions chargées de l'instruction
-A. Juge
-d'instruction
+A. Juges
+d'instruction:
+1. Conduite de
+l'instruction
 
-Art. 10281)
+Art. 10282) 1L'instruction est menée par cinq juges d'instruction, dont un au
+moins spécialisé dans la lutte contre la criminalité économique.
 
-1
+2. Nombre de
+juges
 
-L'instruction est conduite par le juge d'instruction.
+Art. 102a83) Le Grand Conseil élit cinq juges d'instruction, dont un au moins
+spécialisé dans la lutte contre la criminalité économique.
+
+3. Récusation
+
+Art. 102b84) Les articles 35 et 36 sont applicables à la récusation des juges
+d'instruction.
+
+4. Organisation
+
+Art. 102c85) 1Les juges d'instruction forment le Collège des juges d'instruction
+(ci-après: le Collège).
 
 2
 
-Le Grand Conseil nomme cinq juges d'instruction, dont un au moins spécialisé
-dans la lutte contre la criminalité économique.
+Chaque poste de juge d'instruction représente l'équivalent d'un poste à temps
+complet.
+
+2
+
+Il est dirigé par le président du Collège.
+
 3
 
-Les articles 35 et 36 sont applicables à la récusation des juges d'instruction.
+Il désigne son vice-président.
+
+4
+
+Il établit son règlement d'organisation.
+
+5. Compétences
+du président du
+Collège
+a) en matière
+d'instruction
+
+Art. 102d86)
+
+1
+
+Le président du Collège dirige les juges d'instruction.
+
+2
+
+Il assure les juges d'instruction de son aide et de ses conseils.
+
+3
+
+Il veille à l'avancement et au bon déroulement des procédures conduites par
+les juges d'instruction et prend toute décision utile à cet égard.
+4
+
+Lorsque les circonstances le justifient, il peut dessaisir un juge d'instruction
+d'une cause pour s'en saisir ou en saisir un autre juge d'instruction.
+5
+
+Il peut prononcer la jonction ou la disjonction de toute cause en cours
+d'instruction.
+6
+
+Il reçoit et veille à l'exécution des demandes d'entraide en matière
+intercantonale et internationale, notamment des demandes d'extradition.
+
+80)
+
+Introduit par L du 30 mars 2004 (FO 2004 N° 28)
+Abrogé par L du 22 février 2005 (FO 2005 N° 19)
+82)
+Teneur selon L du 3 février 1999 (FO 1999 N° 12) avec effet au 1er septembre 1999 et L du
+30 janvier 2007 (FO 2007 N° 11) avec effet au 1er janvier 2008
+83)
+Introduit par L du 30 janvier 2007 (FO 2007 N° 11) avec effet au 1er janvier 2008
+84)
+Introduit par L du 30 janvier 2007 (FO 2007 N° 11) avec effet au 1er janvier 2008
+85)
+Introduit par L du 30 janvier 2007 (FO 2007 N° 11) avec effet au 1er janvier 2008
+86)
+Introduit par L du 30 janvier 2007 (FO 2007 N° 11) avec effet au 1er janvier 2008
+81)
+
+23
+
+322.0
+b) en matière
+administrative
+
+Art. 102e87) Le président du Collège a notamment les compétences
+suivantes:
+a) il veille, de manière générale, à la bonne marche de l'instruction et prend
+toute mesure nécessaire à cet effet;
+b) il veille à une répartition équitable des causes entre les juges d'instruction;
+c) il peut édicter les directives et règlements nécessaires à l'organisation, au
+fonctionnement de la juridiction et au bon déroulement de toutes les
+procédures;
+d) il veille à l'harmonisation des méthodes de travail et à la coordination des
+activités des juges d'instruction avec l'ensemble des acteurs de la poursuite
+pénale;
+e) il organise la suppléance et les permanences;
+f) il assure la communication et la représentation de l'instruction envers les
+tiers;
+g) il rédige chaque année, à l'attention du Conseil de la magistrature, un
+rapport sur l'activité du Collège.
 
 Ressort
 
-Art. 10382) 1Les juges d'instruction peuvent procéder sur l'ensemble du
+Art. 10388) 1Les juges d'instruction peuvent procéder sur l'ensemble du
 territoire neuchâtelois à toutes les opérations pour lesquelles ils sont habilités
 par la loi. Ils se suppléent mutuellement.
 2
 
-Le juge spécialisé dans la lutte contre la criminalité économique instruit
-principalement les causes qui relèvent de ce domaine.
+Le président du Collège instruit les causes dont il est saisi, au même titre que
+les autres juges d'instruction.
 3
 
-Pour le surplus, la Chambre d'accusation fixe les attributions des juges
-d'instruction par voie de règlement, après consultation des intéressés.
+Le juge spécialisé dans la lutte contre la criminalité économique instruit
+principalement les causes qui relèvent de ce domaine.
+4
+
+Pour le surplus, le président du Collège arrête les attributions des juges
+d'instruction.
 B. Chambre
 d'accusation
 
-Art. 10483)
+Art. 10489)
 cantonal.
 
 1
@@ -1900,33 +2023,29 @@ La Chambre d'accusation se compose de trois juges du Tribunal
 
 Les articles 35 et 36 sont applicables à la récusation de ses membres.
 
-77)
-
-Introduit par L du 30 mars 2004 (FO 2004 N° 28)
-Introduit par L du 30 mars 2004 (FO 2004 N° 28)
-79)
-Introduit par L du 30 mars 2004 (FO 2004 N° 28)
-80)
-Abrogé par L du 22 février 2005 (FO 2005 N° 19)
-81)
-Teneur selon L du 3 février 1999 (FO 1999 N° 12) avec effet au 1er septembre 1999
-82)
-Teneur selon L du 3 février 1999 (FO 1999 N° 12) avec effet au 1er septembre 1999
-83)
-Teneur selon L du 5 mars 1975 (RLN VI 53) et L du 24 mars 1992 (RLN XVI 387)
-78)
-
-23
-
-322.0
 Attribution
 
-Art. 10584) 1Dans les cas prévus par la loi, la Chambre d'accusation surveille
-l'instruction et connaît des recours contre les décisions du juge d'instruction.
+Art. 10590) 1La Chambre d'accusation connaît des recours contre les
+décisions du juge d'instruction.
 2
 
 Ses autres attributions sont précisées dans le présent code.
 
+87)
+
+Introduit par L du 30 janvier 2007 (FO 2007 N° 11) avec effet au 1er janvier 2008
+Teneur selon L du 3 février 1999 (FO 1999 N° 12) avec effet au 1er septembre 1999 et L du
+30 janvier 2007 (FO 2007 N° 11) avec effet au 1er janvier 2008
+89)
+Teneur selon L du 5 mars 1975 (RLN VI 53) et L du 24 mars 1992 (RLN XVI 387)
+90)
+Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998 et et L
+du 30 janvier 2007 (FO 2007 N° 11) avec effet au 1er janvier 2008
+88)
+
+24
+
+322.0
 TITRE III
 Des opérations de l'instruction
 CHAPITRE PREMIER
@@ -1934,7 +2053,7 @@ De la saisine du juge d'instruction
 Ouverture de
 l'instruction
 
-Art. 10685) 1Le juge d'instruction ne peut ouvrir une instruction sans en être
+Art. 10691) 1Le juge d'instruction ne peut ouvrir une instruction sans en être
 requis par le ministère public.
 2
 
@@ -1948,13 +2067,17 @@ pénale.
 Réquisitoire aux
 fins d'informer
 
-Art. 107 1Le ministère public désigne, dans son réquisitoire, la personne du
+Art. 10792) 1Le ministère public désigne, dans son réquisitoire, la personne du
 prévenu et le fait qui lui est imputé. Il peut également requérir l'ouverture d'une
 instruction contre inconnu.
 2
 
-Il remet au juge d'instruction le dossier de la police judiciaire et les pièces à
-conviction.
+Il remet le dossier au président du Collège.
+
+3
+
+En cas d'urgence, il peut remettre le dossier au juge d'instruction de
+permanence.
 Examen par le
 juge de sa
 compétence
@@ -1968,7 +2091,7 @@ d'informer.
 Règlement des
 juges
 
-Art. 10986) Toutefois, si le juge d'instruction estime qu'il appartient à un autre
+Art. 10993) Toutefois, si le juge d'instruction estime qu'il appartient à un autre
 canton d'informer et que celui-ci s'y refuse, il provoque une décision du
 Tribunal pénal fédéral.
 
@@ -1990,15 +2113,15 @@ l'instruction.
 
 Si les avis sont divergents, la Chambre d'accusation statue.
 
-84)
+91)
 
 Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-86)
+Teneur selon L du 30 janvier 2007 (FO 2007 N° 11) avec effet au 1er janvier 2008
+93)
 Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
-85)
+92)
 
-24
+25
 
 322.0
 CHAPITRE 2
@@ -2052,7 +2175,7 @@ B. Arrestation:
 1. Par le juge
 d'instruction
 
-Art. 11787) 1Le juge d'instruction peut arrêter tout prévenu contre lequel il
+Art. 11794) 1Le juge d'instruction peut arrêter tout prévenu contre lequel il
 existe des présomptions sérieuses de culpabilité, si les circonstances font
 craindre qu'il n'abuse de sa liberté pour prendre la fuite, ou pour compromettre
 le résultat de l'information, ou pour poursuivre son activité délictueuse.
@@ -2073,19 +2196,19 @@ Le juge doit rendre la personne arrêtée attentive à son droit de recours.
 2. Par la police
 judiciaire
 
-Art. 11888) 1Tout individu appréhendé en flagrant délit ou arrêté par la police
+Art. 11895) 1Tout individu appréhendé en flagrant délit ou arrêté par la police
 judiciaire sans mandat d'arrêt préalable doit être conduit dans les vingt-quatre
 heures devant le juge d'instruction, si les conditions requises pour l'arrestation
 paraissent réunies; à défaut, il doit être remis en liberté dans le même délai.
 
-87)
+94)
 
 Teneur selon L du 21 juin 1977 (RLN VI 697) et L du 30 mars 2004
 (FO 2004 N° 28)
-88)
+95)
 Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
 
-25
+26
 
 322.0
 2
@@ -2096,7 +2219,7 @@ arrestation provisoire ne peut être maintenue au-delà de trois jours.
 Maintien de
 l'arrestation
 
-Art. 11989) 1Le juge d'instruction maintient l'arrestation, si les conditions
+Art. 11996) 1Le juge d'instruction maintient l'arrestation, si les conditions
 prévues à l'article 117, alinéa 1, sont remplies et s'il a été requis par le
 ministère public d'ouvrir une information contre le prévenu, dans les trois jours
 qui ont suivi l'arrestation provisoire.
@@ -2107,7 +2230,7 @@ les circonstances permettent de retenir que la personne continue de
 représenter un danger sérieux et imminent pour l'intégrité physique ou
 psychique d'autrui et que ce danger ne peut pas être écarté d'une autre
 manière.
-Placement aux fins Art. 119a90)
+Placement aux fins Art. 119a97)
 d'observation
 
 1
@@ -2130,7 +2253,7 @@ prévenu.
 détention
 préventive
 
-Art. 12091) 1Le prévenu ou la personne mis en détention préventive est
+Art. 12098) 1Le prévenu ou la personne mis en détention préventive est
 relâché, si les motifs qui avaient nécessité son arrestation ont cessé d'exister
 et si sa libération est justifiée par les circonstances.
 2
@@ -2151,7 +2274,7 @@ de la date de la libération.
 tendant à la
 mise en liberté
 
-Art. 12192)
+Art. 12199)
 
 1
 
@@ -2166,19 +2289,20 @@ l'autorité compétente ou viendra subir sa peine.
 
 La présente disposition est également applicable au prévenu qui est sur le
 point d'être incarcéré en raison du danger de fuite.
-89)
-90)
+96)
 
 Teneur selon L du 30 mars 2004 (FO 2004 N° 28)
+
+97)
 
 Introduit par L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
 Teneur selon L du 21 juin 1977 (RLN VI 697) et L du 30 mars 2004
 (FO 2004 N° 28).
-92)
+99)
 Teneur selon L du 21 juin 1977 (RLN VI 697)
-91)
+98)
 
-26
+27
 
 322.0
 4
@@ -2222,7 +2346,7 @@ révoquée, conformément à l'article 127.
 Échéance des
 sûretés
 
-Art. 12593) 1Les sûretés sont échues lorsque le prévenu se soustrait à la
+Art. 125100) 1Les sûretés sont échues lorsque le prévenu se soustrait à la
 poursuite ou à l'exécution d'une peine pécuniaire, d'une peine privative de
 liberté ou d'une mesure, en prenant la fuite ou en se tenant caché.
 2
@@ -2261,17 +2385,17 @@ cas de violence
 a) par le juge
 d'instruction
 
-Art. 128a94) 1Le juge d'instruction peut expulser une personne de son
+Art. 128a101) 1Le juge d'instruction peut expulser une personne de son
 logement et de ses environs immédiats, et lui interdire l'accès à certains locaux
 et lieux pour une durée de vingt jours au plus, si elle représente un danger
 sérieux pour l'intégrité physique ou psychique d'autrui.
-93)
-94)
+100)
+101)
+
+28
 
 Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
 Introduit par L du 30 mars 2004 (FO 2004 N° 28)
-
-27
 
 322.0
 2
@@ -2280,11 +2404,11 @@ Les articles 100b et 100c sont applicables par analogie.
 
 b) approbation
 
-Art. 128b95) 1En cas d'expulsion prononcée par l'officier de police judiciaire, le
-juge d'instruction, agissant sur requête de la personne expulsée ou d'office en
-cas d'expulsion prononcée pour une durée supérieure à quatre jours, examine
-la décision sur la base du dossier qui lui est transmis. Il peut entendre la
-personne expulsée et la personne menacée.
+Art. 128b102) 1En cas d'expulsion prononcée par l'officier de police judiciaire,
+le juge d'instruction, agissant sur requête de la personne expulsée ou d'office
+en cas d'expulsion prononcée pour une durée supérieure à quatre jours,
+examine la décision sur la base du dossier qui lui est transmis. Il peut entendre
+la personne expulsée et la personne menacée.
 2
 
 Le juge d'instruction confirme la décision, ou l'annule si les conditions de
@@ -2296,7 +2420,7 @@ de l'expulsion. Il communique sa décision à la personne expulsée et à la
 personne menacée.
 c) prolongation
 
-Art. 128c96) 1Saisi d'une requête de l'officier de police judiciaire, le juge
+Art. 128c103) 1Saisi d'une requête de l'officier de police judiciaire, le juge
 d'instruction peut prolonger l'expulsion si la personne expulsée représente
 encore un danger sérieux pour l’intégrité physique ou psychique d’autrui.
 2
@@ -2313,7 +2437,7 @@ Le juge d'instruction communique sa décision à la personne expulsée et à la
 personne menacée.
 d) recours
 
-Art. 128d97) Les décisions du juge d'instruction peuvent faire l'objet d'un
+Art. 128d104) Les décisions du juge d'instruction peuvent faire l'objet d'un
 recours à la Chambre d'accusation.
 
 CHAPITRE 3
@@ -2322,20 +2446,20 @@ Droit de requérir
 des actes
 d'information
 
-Art. 12998) Les parties ont le droit de requérir le juge d'instruction de procéder
-à des actes d'information.
+Art. 129105) Les parties ont le droit de requérir le juge d'instruction de
+procéder à des actes d'information.
 
 Droit du prévenu
 de communiquer
 avec son
 défenseur
 
-Art. 13099) 1Le prévenu détenu a le droit de communiquer librement avec son
+Art. 130106) 1Le prévenu détenu a le droit de communiquer librement avec son
 défenseur, oralement et par écrit.
 
 Droit de la victime
 
-Art. 130a100) 1En cas d'infraction ayant entraîné une atteinte directe à
+Art. 130a107) 1En cas d'infraction ayant entraîné une atteinte directe à
 l'intégrité corporelle, sexuelle ou psychique de la victime, le juge d'instruction
 évite de mettre celle-ci en présence du prévenu, lorsqu'elle le demande.
 
@@ -2350,21 +2474,21 @@ Une confrontation peut cependant être ordonnée si le droit du prévenu d'être
 entendu ou un intérêt prépondérant de la poursuite pénale l'exige de manière
 impérieuse.
 
-95)
+102)
 
 Introduit par L du 30 mars 2004 (FO 2004 N° 28)
 Introduit par L du 30 mars 2004 (FO 2004 N° 28)
-97)
+104)
 Introduit par L du 30 mars 2004 (FO 2004 N° 28)
-98)
+105)
 Teneur selon L du 21 juin 1977 (RLN VI 697)
-99)
+106)
 Teneur selon L du 21 juin 1977 (RLN VI 697)
-100)
+107)
 Introduit par L du 15 novembre 1993 (FO 1993 N° 92) avec effet au 1er mai 1994
-96)
+103)
 
-28
+29
 
 322.0
 3
@@ -2381,7 +2505,7 @@ parties aux
 opérations de
 l'enquête
 
-Art. 131101) 1Les parties et leurs mandataires seront autorisés, sur requête, à
+Art. 131108) 1Les parties et leurs mandataires seront autorisés, sur requête, à
 assister aux opérations de l'instruction, sauf s'il apparaît que cela est de nature
 à compromettre la bonne marche de l'enquête.
 2
@@ -2398,7 +2522,7 @@ l'instruction.
 Consultation du
 dossier
 
-Art. 132102) 1En tout état de cause, le ministère public a le droit de prendre
+Art. 132109) 1En tout état de cause, le ministère public a le droit de prendre
 connaissance du dossier.
 2
 
@@ -2408,7 +2532,7 @@ refus peut faire l'objet d'un recours à la Chambre d'accusation.
 Complément
 d'information
 
-Art. 133103) 1Lorsque le juge d'instruction estime avoir atteint le but de
+Art. 133110) 1Lorsque le juge d'instruction estime avoir atteint le but de
 l'instruction, il fixe aux parties un délai pour requérir au besoin un complément
 d'information.
 2
@@ -2438,15 +2562,15 @@ Moyens
 Art. 135 Le juge peut, d'office ou sur enquête, ordonner tous moyens de
 preuve autres que ceux qui sont expressément prévus par le présent code.
 
-101)
+108)
 
 Teneur selon L du 21 juin 1977 (RLN VI 697)
 Teneur selon L du 21 juin 1977 (RLN VI 697)
-103)
+110)
 Teneur selon L du 21 juin 1977 (RLN VI 697)
-102)
+109)
 
-29
+30
 
 322.0
 Fardeau de la
@@ -2466,7 +2590,7 @@ dirigés contre lui.
 Premier
 interrogatoire
 
-Art. 138104) 1Lorsque le juge d'instruction entend un prévenu pour la première
+Art. 138111) 1Lorsque le juge d'instruction entend un prévenu pour la première
 fois, il s'assure tout d'abord de l'identité de celui-ci.
 2
 
@@ -2515,24 +2639,24 @@ L'instruction peut être continuée nonobstant le refus de répondre.
 Isolement en
 cellule
 
-Art. 141105) Exceptionnellement, si cette mesure paraît indispensable pour
+Art. 141112) Exceptionnellement, si cette mesure paraît indispensable pour
 éviter des risques de collusion, le prévenu peut être isolé en cellule pour les
 besoins de l'instruction. Cette décision du juge est susceptible de recours à la
 Chambre d'accusation. S'il entend recourir, le prévenu isolé en cellule sera
 autorisé à conférer avec son défenseur. L'article 130, alinéa 2, est applicable.
 
-104)
-105)
-
-30
+111)
+112)
 
 Teneur selon L du 21 juin 1977 (RLN VI 697)
 Teneur selon L du 21 juin 1977 (RLN VI 697)
+
+31
 
 322.0
 Durée
 
-Art. 142106) En règle générale, l'isolement cellulaire ne doit pas dépasser huit
+Art. 142113) En règle générale, l'isolement cellulaire ne doit pas dépasser huit
 jours. Il peut être prolongé jusqu'à trente jours à la requête du juge d'instruction
 par décision de la Chambre d'accusation.
 
@@ -2553,7 +2677,7 @@ Section 3: De l'audition des témoins
 Obligation de
 comparaître
 
-Art. 144107) 1Toute personne régulièrement citée en témoignage est tenue de
+Art. 144114) 1Toute personne régulièrement citée en témoignage est tenue de
 comparaître devant le juge, n'eût-elle pas l'obligation de déposer.
 2
 
@@ -2599,7 +2723,7 @@ autorisées à
 refuser de
 témoigner
 
-Art. 147108) Peuvent refuser de témoigner:
+Art. 147115) Peuvent refuser de témoigner:
 1. sur les faits de la cause, les parents et alliés du prévenu en ligne directe;
 ses frères et sœurs; ses beaux-frères et belles-sœurs; son conjoint, même
 après divorce ou annulation du mariage; son fiancé; ses parents et ses
@@ -2608,16 +2732,16 @@ cantonale sur le partenariat, même après dissolution, annulation ou
 radiation du partenariat; la personne avec qui il mène de fait une vie de
 couple;
 
-106)
+113)
 
 Teneur selon L du 21 juin 1977 (RLN VI 697)
 Teneur selon L du 15 novembre 1993 (FO 1993 N° 92) avec effet au 1er mai 1994
-108)
+115)
 Teneur selon L du 19 juin 2002 (FO 2002 N° 47), L du 27 janvier 2004 (FO 2004 N° 10) avec
 effet au 1er juillet 2004 et L du 31 octobre 2006 (FO 2006 N° 85)
-107)
+114)
 
-31
+32
 
 322.0
 2. sur les faits qui sont l'objet du secret professionnel ou du secret de fonction,
@@ -2694,7 +2818,7 @@ En sont dispensées:
 
 1. les personnes mentionnées à l'article 147, chiffre 1;
 
-32
+33
 
 322.0
 2. les personnes qui n'ont pas encore 18 ans révolus;
@@ -2732,7 +2856,7 @@ Audition aux fins
 de
 renseignements
 
-Art. 153a109) 1La personne qui ne peut être entendue comme témoin l'est aux
+Art. 153a116) 1La personne qui ne peut être entendue comme témoin l'est aux
 fins de renseignements.
 2
 
@@ -2751,7 +2875,7 @@ applicables par analogie.
 Section 4: De l'expertise
 Objet
 
-Art. 154110) Le juge ordonne une expertise:
+Art. 154117) Le juge ordonne une expertise:
 1. lorsque la loi lui en fait l'obligation;
 2. lorsque des connaissances spéciales sont nécessaires pour constater ou
 apprécier un fait essentiel pour le jugement de la cause.
@@ -2768,13 +2892,13 @@ En règle générale, le juge ne désigne qu'un seul expert. Toutefois, il peut 
 désigner deux ou même plusieurs si l'expertise ne peut être opérée qu'une
 seule fois ou si les questions à résoudre sont importantes et difficiles.
 
-109)
-110)
+116)
+117)
+
+34
 
 Introduit par L du 15 novembre 1993 (FO 1993 N° 92) avec effet au 1er mai 1994
 Teneur selon L du 15 novembre 1993 (FO 1993 N° 92) avec effet au 1er mai 1994
-
-33
 
 322.0
 Avis aux parties
@@ -2859,10 +2983,9 @@ Section 5: Des autres moyens de preuve
 A. Inspection
 locale
 
-34
-
 Art. 165 1Le juge procède à une inspection locale lorsque celle-ci peut
 contribuer à éclaircir les circonstances de la cause.
+35
 
 322.0
 2
@@ -2945,7 +3068,7 @@ l'article 320 du code pénal suisse.
 D. Séquestre et
 saisie
 
-Art. 171111) 1Tout objet pouvant servir de pièces à conviction, tant à charge
+Art. 171118) 1Tout objet pouvant servir de pièces à conviction, tant à charge
 qu'à décharge, peut être séquestré ou saisi.
 2
 
@@ -2955,11 +3078,11 @@ représenter et de le délivrer dès qu'il en est requis.
 
 Tout objet saisi est mis en lieu sûr ou marqué d'un sceau officiel ou d'une
 autre façon.
-111)
+118)
+
+36
 
 Teneur selon L du 28 juin 1982 (RLN IX 27)
-
-35
 
 322.0
 4
@@ -2970,7 +3093,7 @@ E. Mesures
 officielles de
 surveillance
 
-Art. 171a112) Aux conditions fixées par la législation fédérale, le juge peut:
+Art. 171a119) Aux conditions fixées par la législation fédérale, le juge peut:
 a) requérir des mesures officielles de surveillance de la correspondance
 postale et des télécommunications;
 b) prescrire l'utilisation d'appareils techniques de surveillance;
@@ -2981,7 +3104,7 @@ relations postales d'une personne.
 
 Procédure
 
-Art. 171b113)
+Art. 171b120)
 
 1
 
@@ -2997,7 +3120,7 @@ La procédure est secrète.
 
 Durée
 
-Art. 171c114)
+Art. 171c121)
 mois.
 
 1
@@ -3015,7 +3138,7 @@ d'instruction, qui lui soumet le dossier avec ses propositions.
 Fin de la
 surveillance
 
-Art. 171d115) Le juge met fin à la surveillance aussitôt qu'elle n'est plus
+Art. 171d122) Le juge met fin à la surveillance aussitôt qu'elle n'est plus
 nécessaire, lorsqu'elle n'est pas approuvée par le président de la Chambre
 d'accusation, ou lorsque la durée fixée a pris fin.
 
@@ -3024,7 +3147,7 @@ restitution et
 destruction des
 pièces
 
-Art. 171e116) 1Le juge verse au dossier les pièces résultant de la surveillance
+Art. 171e123) 1Le juge verse au dossier les pièces résultant de la surveillance
 dans la mesure où elles sont utiles à l'enquête.
 2
 
@@ -3045,25 +3168,25 @@ Lorsque la surveillance n'est pas approuvée, le juge remet immédiatement les
 envois postaux à leurs destinataires et détruit les autres pièces qui en
 résultent.
 
-112)
+119)
 
 Introduit par L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998 et teneur
 selon L du 22 février 2005 (FO 2005 N° 19)
-113)
+120)
 Introduit par L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-114)
+121)
 Introduit par L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-115)
+122)
 Introduit par L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-116)
+123)
 Introduit par L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
 
-36
+37
 
 322.0
 Information
 
-Art. 171f117) 1Dès que l'enquête le permet, le juge informe les personnes qui
+Art. 171f124) 1Dès que l'enquête le permet, le juge informe les personnes qui
 ont fait l'objet de la surveillance des raisons et de la durée de celle-ci.
 2
 
@@ -3072,7 +3195,7 @@ renoncer à cette information si un intérêt public prépondérant l'exige.
 F. Investigation
 secrète
 
-Art. 171g118) 1Aux conditions fixées par la législation fédérale, le juge peut
+Art. 171g125) 1Aux conditions fixées par la législation fédérale, le juge peut
 ordonner l'intervention d'un agent infiltré.
 2
 
@@ -3089,16 +3212,9 @@ où l'intervention n'est pas ordonnée par le juge.
 G. Fouille
 personnelle
 
-Art. 172119)
+Art. 172126)
 
 1
-
-H. Examen
-corporel
-
-Art. 173120) 1Le corps humain ne peut être examiné que par des médecins, à
-l'exception du médecin traitant qui peut d'ailleurs être appelé à fournir des
-renseignements.
 
 Le juge peut ordonner que le prévenu soit fouillé.
 
@@ -3106,7 +3222,12 @@ Le juge peut ordonner que le prévenu soit fouillé.
 
 S'il s'agit d'une personne du sexe féminin, la fouille ne peut avoir lieu que par
 une femme.
+H. Examen
+corporel
 
+Art. 173127) 1Le corps humain ne peut être examiné que par des médecins, à
+l'exception du médecin traitant qui peut d'ailleurs être appelé à fournir des
+renseignements.
 2
 
 L'examen corporel d'une personne non prévenue ne peut se faire contre son
@@ -3117,7 +3238,7 @@ prépondérant de la poursuite pénale l'exige de manière impérieuse.
 I. Exhumation de
 cadavre
 
-Art. 174121) 1Si l'information nécessite l'exhumation d'un cadavre, le juge y fait
+Art. 174128) 1Si l'information nécessite l'exhumation d'un cadavre, le juge y fait
 procéder en présence des parties ou de leurs représentants et des experts.
 2
 
@@ -3130,28 +3251,28 @@ conservés à disposition de la justice ou des experts, aussi longtemps que les
 circonstances de la cause l'exigent.
 J. Profils d'ADN
 
-Art. 174a122) Aux conditions fixées par la législation fédérale, le juge peut
+Art. 174a129) Aux conditions fixées par la législation fédérale, le juge peut
 ordonner, en vue de l'établissement de profils d'ADN:
 a) le prélèvement, invasif ou non, d'échantillons sur des personnes et l'analyse
 de ces échantillons;
 b) l'analyse de traces;
-117)
+124)
 
 Introduit par L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
 Introduit par L du 22 février 2005 (FO 2005 N° 19) et modifié par L du 20 février 2007 (RSN
 561.1) avec effet au 1er septembre 2007
-119)
+126)
 Teneur selon L du 22 février 2005 (FO 2005 N° 19)
-120)
+127)
 Teneur selon L du 15 novembre 1993 (FO 1993 N° 92°) et L du 22 février 2005 (FO 2005 N°
 19)
-121)
+128)
 Teneur selon L du 22 février 2005 (FO 2005 N° 19)
-122)
+129)
 Introduit par L du 27 septembre 2005 (FO 2005 N° 79) avec effet au 1er janvier 2006
-118)
+125)
 
-37
+38
 
 322.0
 c) le prélèvement d'échantillons sur des personnes décédées et l'analyse de
@@ -3171,12 +3292,15 @@ Proposition du
 juge sur la suite à
 donner à l'affaire
 
-Art. 176 Le juge d'instruction transmet le dossier au ministère public, avec
+Art. 176130) 1Le juge d'instruction transmet le dossier au ministère public, avec
 ses propositions sur la suite à donner à l'affaire.
+2
+
+Le ministère public l'informe sur la suite donnée à l'affaire.
 
 Non-lieu
 
-Art. 177123) 1Si des motifs de droit, l'insuffisance des charges recueillies au
+Art. 177131) 1Si des motifs de droit, l'insuffisance des charges recueillies au
 cours de l'information ou l'opportunité justifient l'abandon de la poursuite, le
 juge propose de ne pas donner suite au procès.
 2
@@ -3191,7 +3315,7 @@ recours à la Chambre d'accusation.
 
 Tant que l'action pénale n'est pas prescrite, la poursuite peut être reprise,
 malgré l'ordonnance de non-lieu, si des charges nouvelles sont découvertes.
-Renvoi devant une Art. 178124) 1Le ministère public renvoie la cause devant la Cour d'assises, le
+Renvoi devant une Art. 178132) 1Le ministère public renvoie la cause devant la Cour d'assises, le
 juridiction de
 Tribunal pénal économique, le Tribunal correctionnel ou le Tribunal de police,
 jugement
@@ -3214,33 +3338,35 @@ dossier à la
 Chambre
 d'accusation
 
-Art. 179125) 1Le ministère public transmet le dossier à la Chambre
+Art. 179133) 1Le ministère public transmet le dossier à la Chambre
 d'accusation avec ses propositions:
 a) lorsqu'il n'adhère pas aux propositions du juge d'instruction;
 b) lorsque des mesures thérapeutiques ou l’internement doivent être
 ordonnés, nonobstant une décision de non-lieu.
+130)
+
+Teneur selon L du 30 janvier 2007 (FO 2007 N° 11) avec effet au 1er janvier 2008
+Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
+132)
+Teneur selon L du 23 mars 1998 (FO 1998 N° 26) et L du 3 février 1999 (FO 1999 N° 12)
+avec effet au 1er septembre 1999
+133)
+Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998 et L du
+31 octobre 2006 (FO 2006 N° 85)
+131)
+
+39
+
+322.0
 2
 
 Le ministère public peut toutefois renvoyer la cause devant le Tribunal de
 police, alors même que le juge d'instruction lui a proposé un non-lieu.
-123)
-
-Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-Teneur selon L du 23 mars 1998 (FO 1998 N° 26) et L du 3 février 1999 (FO 1999 N° 12)
-avec effet au 1er septembre 1999
-125)
-Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998 et L du
-31 octobre 2006 (FO 2006 N° 85)
-124)
-
-38
-
-322.0
 Décisions de la
 Chambre
 d'accusation
 
-Art. 180126) Lorsque la Chambre d'accusation est saisie d'une cause après
+Art. 180134) Lorsque la Chambre d'accusation est saisie d'une cause après
 l'ordonnance de clôture, elle peut ordonner:
 a) le renvoi de la procédure au juge d'instruction pour des informations
 nouvelles, si le dossier est incomplet;
@@ -3261,12 +3387,12 @@ d'accusation
 Elle peut prendre ses décisions par voie de circulation; dans ce cas, elle
 prend les mesures utiles pour établir que chacun des juges a effectivement
 concouru à l'élaboration de la décision.
-Art. 182127)
+Art. 182135)
 Mise en liberté du
 prévenu ensuite
 de non-lieu
 
-Art. 183128) Le prévenu arrêté, qui bénéficie d'une décision de non-lieu, est
+Art. 183136) Le prévenu arrêté, qui bénéficie d'une décision de non-lieu, est
 aussitôt remis en liberté sur l'ordre de l'autorité qui a prononcé le non-lieu, à
 moins qu'il ne soit retenu pour une autre cause.
 
@@ -3297,23 +3423,24 @@ Le juge peut autoriser le ministère public et les avocats des parties en cause
 
 Si le prévenu est détenu, il peut consulter le dossier à la prison, sous la
 surveillance d'une personne désignée par le juge.
+
+134)
+
+Teneur selon L du 23 mars 1998 (FO 1998 N° 26) et L du 3 février 1999 (FO 1999 N° 12)
+avec effet au 1er septembre 1999
+135)
+Abrogé par L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
+136)
+Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
+
+40
+
+322.0
 Désignation d'un
 défenseur
 
 Art. 186 1Si le prévenu doit être assisté d'un défenseur, le président l'invite à
 indiquer la personne à laquelle il a confié sa défense.
-126)
-
-Teneur selon L du 23 mars 1998 (FO 1998 N° 26) et L du 3 février 1999 (FO 1999 N° 12)
-avec effet au 1er septembre 1999
-127)
-Abrogé par L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-128)
-Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-
-39
-
-322.0
 2
 
 Si le conseil choisi n'a pas qualité de défenseur au sens de la présente loi, le
@@ -3384,15 +3511,15 @@ Art. 192 1Le président communique au prévenu un résumé sommaire des
 faits qui lui sont reprochés, avec leur qualification et les réquisitions du
 ministère public. En même temps, il cite le prévenu à une audience
 préliminaire, où les débats sont ouverts.
+
+41
+
+322.0
 2
 
 Si le prévenu fait défaut ou s'il reconnaît les faits qui lui sont imputés, le
 jugement est rendu aussitôt. Si le prévenu conteste les faits, le président
 renvoie la cause à une nouvelle audience, après avoir fait préciser au prévenu
-
-40
-
-322.0
 les faits contestés et les moyens de preuve invoqués à cet effet. L'article 193,
 alinéa 4, est applicable.
 3
@@ -3440,7 +3567,7 @@ atténuantes ou personnelles.
 Désignation des
 jurés
 
-Art. 194129) 1Après avoir procédé à l'interrogatoire du prévenu, le président
+Art. 194137) 1Après avoir procédé à l'interrogatoire du prévenu, le président
 tire au sort les jurés de la session et leurs suppléants. Les jurés ayant déjà
 siégé ne peuvent être appelés à nouveau, pendant la même période de
 fonction judiciaire, avant épuisement total de la liste des jurés. A la Cour
@@ -3455,11 +3582,11 @@ Les jurés sont aussitôt avisés de leur désignation, ainsi que de la date des
 débats. S'il ne peuvent y participer, ils doivent en prévenir immédiatement le
 président, qui pourvoit à leur remplacement.
 
-129)
+137)
+
+42
 
 Teneur selon L du 15 novembre 1993 (FO 1993 N° 92) avec effet au 1er mai 1994
-
-41
 
 322.0
 Défaut du prévenu
@@ -3480,7 +3607,7 @@ d'entre eux s'y refuse, la cause est renvoyée à une autre session.
 Tribunal pénal
 économique
 
-Art. 196a130) Les articles 193, 195 et 196 sont applicables au Tribunal pénal
+Art. 196a138) Les articles 193, 195 et 196 sont applicables au Tribunal pénal
 économique.
 
 TITRE II
@@ -3539,11 +3666,11 @@ leur interdit de s'entretenir de la cause avant leur audition par le tribunal.
 
 Les experts et interprètes assistent aux débats, dans la mesure où leur
 présence est nécessaire.
-130)
-
-42
+138)
 
 Introduit par L du 3 février 1999 (FO 1999 N° 12) avec effet au 1er septembre 1999
+
+43
 
 322.0
 4
@@ -3627,7 +3754,7 @@ de son chef tout ce qu'il croira utile à la manifestation de la vérité.
 Il s'inspire des règles prévues au livre deuxième, titre troisième, chapitre
 quatrième.
 
-43
+44
 
 322.0
 3
@@ -3714,7 +3841,7 @@ débats, il plaide avant le prévenu.
 Chacune des parties a le droit de répliquer. Si plusieurs défenseurs se
 présentent pour différents prévenus, le président peut leur donner la parole
 
-44
+45
 
 322.0
 une seconde fois même si le représentant du ministère public ou le plaignant a
@@ -3734,7 +3861,7 @@ CHAPITRE 2
 Dispense et défaut de comparution
 1. Dispense
 
-Art. 214131) 1Dans les causes de police, le président peut, à la requête du
+Art. 214139) 1Dans les causes de police, le président peut, à la requête du
 prévenu, dispenser ce dernier de comparaître.
 2
 
@@ -3751,7 +3878,7 @@ procède par défaut.
 Défaut
 a) débats
 
-Art. 215132) 1Si le prévenu, quoique régulièrement cité, ne se présente pas
+Art. 215140) 1Si le prévenu, quoique régulièrement cité, ne se présente pas
 aux débats, le tribunal procède par défaut. Le défenseur est admis aux débats.
 2
 
@@ -3773,7 +3900,7 @@ Les débats ne sont jamais ajournés si le prévenu a été cité par voie édic
 
 b) jugement
 
-Art. 216133) 1Le jugement rendu par défaut
+Art. 216141) 1Le jugement rendu par défaut
 conformément aux dispositions du présent code.
 
 est
@@ -3790,7 +3917,7 @@ Si le condamné ne peut être atteint, le dispositif du jugement lui est notifi�
 voie édictale.
 Relief
 
-Art. 217134) 1Le condamné qui a été sans sa faute empêché de se présenter
+Art. 217142) 1Le condamné qui a été sans sa faute empêché de se présenter
 aux débats peut demander le relief du jugement prononcé par défaut contre lui.
 2
 
@@ -3801,18 +3928,18 @@ jugement. Le président statue.
 
 La demande de relief ne suspend l'exécution du jugement que si le président
 le décide.
-131)
+139)
 
 Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998 et L du
 31 octobre 2006 (FO 2006 N° 85)
-132)
+140)
 Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-133)
+141)
 Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-134)
+142)
 Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
 
-45
+46
 
 322.0
 4
@@ -3822,7 +3949,7 @@ relief et s'il se présente à l'audience fixée pour le nouveau jugement.
 
 CHAPITRE 3
 Dispositions propres aux tribunaux siégeant avec le concours de
-jurés et au Tribunal pénal économique135)
+jurés et au Tribunal pénal économique143)
 Appel des juges et
 des jurés en
 Chambre du
@@ -3867,7 +3994,7 @@ le président y pourvoit dans les formes prévues par le présent article.
 
 Mention est faite au procès-verbal de l'assermentation des jurés.
 
-Art. 220 et 221136)
+Art. 220 et 221144)
 Incidents
 
 Art. 222 Tous les incidents soulevés au cours des débats, et pour lesquels
@@ -3877,18 +4004,18 @@ tenante par le tribunal.
 Tribunal pénal
 économique
 
-Art. 223137) Les articles 218 et 222 sont applicables au Tribunal pénal
+Art. 223145) Les articles 218 et 222 sont applicables au Tribunal pénal
 économique.
 
-135)
+143)
 
 Teneur selon L du 3 février 1999 (FO 1999 N° 12) avec effet au 1er septembre 1999
 Abrogés par L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-137)
+145)
 Introduit par L du 3 février 1999 (FO 1999 N° 12) avec effet au 1er septembre 1999
-136)
+144)
 
-46
+47
 
 322.0
 TITRE III
@@ -3916,7 +4043,7 @@ rend superflu l'examen de tout ou partie de ces conclusions.
 Contenu du
 jugement pénal
 
-Art. 226138) 1Le président rédige le jugement, qui doit nécessairement
+Art. 226146) 1Le président rédige le jugement, qui doit nécessairement
 indiquer le lieu et la date des débats; le nom des membres du tribunal, du
 greffier, du représentant du ministère public, du prévenu, de son défenseur,
 ainsi que des autres personnes qui se sont présentées comme parties ou
@@ -3950,11 +4077,11 @@ punissable;
 b) le dispositif, qui comprendra, le cas échéant, les mesures que le tribunal
 peut ordonner, nonobstant la libération du prévenu;
 
-138)
+146)
+
+48
 
 Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
-
-47
 
 322.0
 c) le montant des frais, avec l'indication des personnes à qui il incombe de les
@@ -3966,7 +4093,7 @@ Le jugement est signé par le président et le greffier.
 Jugement sur
 conclusions civiles
 
-Art. 227139) 1Le jugement sur conclusions civiles est rendu par le président du
+Art. 227147) 1Le jugement sur conclusions civiles est rendu par le président du
 tribunal dès que le jugement pénal ne peut plus être attaqué par pourvoi en
 cassation ou en nullité.
 2
@@ -3995,7 +4122,7 @@ en liberté, s'il n'est détenu pour une autre cause.
 
 Profils d'ADN
 
-Art. 229a140) Dans les cas prévus par la législation fédérale, le tribunal
+Art. 229a148) Dans les cas prévus par la législation fédérale, le tribunal
 ordonne, s'il y a lieu, le prélèvement d'un échantillon ou son analyse en vue de
 l'établissement d'un profil d'ADN de la personne condamnée ou contre laquelle
 une mesure est prononcée.
@@ -4004,7 +4131,7 @@ CHAPITRE 2
 Dispositions propres au Tribunal de police
 Jugement
 
-Art. 230141) 1Le président rend immédiatement son jugement. Il peut toutefois
+Art. 230149) 1Le président rend immédiatement son jugement. Il peut toutefois
 le renvoyer à sa plus prochaine audience si l'ampleur ou la difficulté de la
 cause le justifie.
 2
@@ -4015,7 +4142,7 @@ Le président rend son jugement verbalement, en le motivant sommairement.
 
 Le dispositif est immédiatement noté au procès-verbal.
 
-Relation sommaire Art. 230a142)
+Relation sommaire Art. 230a150)
 
 1
 
@@ -4030,17 +4157,17 @@ charge, leur qualification légale, le genre et la quotité de la peine, cas
 échéant de la mesure, avec les modalités d'exécution, le montant et la
 répartition des frais;
 
-139)
+147)
 
 Teneur selon L du 15 novembre 1993 (FO 1993 N° 92) avec effet au 1er mai 1994
 Introduit par L du 27 septembre 2005 (FO 2005 N° 79) avec effet au 1er janvier 2006
-141)
+149)
 Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-142)
+150)
 Introduit par L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-140)
+148)
 
-48
+49
 
 322.0
 b) en cas d'acquittement: l'identité du prévenu, la constatation que les faits qui
@@ -4054,7 +4181,7 @@ pour demander la motivation écrite complète du jugement.
 Motivation écrite
 complète
 
-Art. 230b143) Le juge rédige la motivation complète du jugement et en notifie
+Art. 230b151) Le juge rédige la motivation complète du jugement et en notifie
 une copie aux parties:
 a) s'il le juge opportun;
 b) si l'exécution du jugement l'exige;
@@ -4081,7 +4208,7 @@ Le jugement est rendu à la majorité.
 
 Jugement
 
-Art. 232144) 1Le jugement est aussitôt communiqué aux parties en séance
+Art. 232152) 1Le jugement est aussitôt communiqué aux parties en séance
 publique par le président. Il leur est donné connaissance du dispositif, ainsi
 que des principaux motifs retenus par le tribunal.
 2
@@ -4097,21 +4224,21 @@ peuvent être
 attaquées par voie
 de recours
 
-Art. 233145) 1Peuvent être attaquées par voie de recours à la Chambre
+Art. 233153) 1Peuvent être attaquées par voie de recours à la Chambre
 d'accusation:
 1. les décisions du ministère public, dans les cas expressément prévus par le
 présent code;
 2. les décisions du juge d'instruction.
 
-143)
+151)
 
 Introduit par L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
 Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-145)
+153)
 Teneur selon L du 21 juin 1977 (RLN VI 697)
-144)
+152)
 
-49
+50
 
 322.0
 2
@@ -4125,14 +4252,14 @@ qui subit un préjudice.
 
 Motifs de recours
 
-Art. 235146) Le recours est recevable, lorsqu'une décision mentionnée à
+Art. 235154) Le recours est recevable, lorsqu'une décision mentionnée à
 l'article 233 est contraire à la loi, en cas de déni de justice ou d'excès de
 pouvoirs, ou lorsqu'elle porte une atteinte injustifiée à la liberté du prévenu.
 L'article 8 est réservé.
 
 Délai
 
-Art. 236147) Sous réserve de l'article 233, alinéa 2, le dépôt du recours doit
+Art. 236155) Sous réserve de l'article 233, alinéa 2, le dépôt du recours doit
 être effectué dans les dix jours à compter de celui où le recourant a eu
 connaissance du fait ou de la décision qui fait l'objet du recours.
 
@@ -4160,7 +4287,7 @@ A l'expiration de ce délai, la chambre statue sur le recours. S'il est bien fon
 elle ordonne les mesures nécessaires.
 Frais et dépens
 
-Art. 240148) 1Lorsque le recours a pour objet une décision rendue en matière
+Art. 240156) 1Lorsque le recours a pour objet une décision rendue en matière
 de détention préventive, la procédure est en principe gratuite.
 2
 
@@ -4183,21 +4310,21 @@ susceptibles
 d'un pourvoi en
 cassation
 
-Art. 241149) 1Sont susceptibles d'un pourvoi à la Cour de cassation pénale
+Art. 241157) 1Sont susceptibles d'un pourvoi à la Cour de cassation pénale
 tous les jugements, décisions ou ordonnances des juridictions pénales de
 jugement ou de leur président pour lesquels la législation cantonale ne prévoit
 pas une autre voie de recours.
-146)
+154)
 
 Teneur selon L du 21 juin 1977 (RLN VI 697)
 Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-148)
+156)
 Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-149)
+157)
 Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-147)
+155)
 
-50
+51
 
 322.0
 2
@@ -4210,7 +4337,7 @@ a déclaré recourir, immédiatement après avoir eu connaissance de la décisio
 et si le juge a consenti à surseoir aux débats.
 Motifs du pourvoi
 
-Art. 242150)
+Art. 242158)
 
 1
 
@@ -4229,7 +4356,7 @@ ou signalé l'irrégularité prétendue, si faire se pouvait.
 Qualité pour
 recourir
 
-Art. 243151)
+Art. 243159)
 condamné.
 
 1
@@ -4242,7 +4369,7 @@ A condition d'être intervenu aux débats, le plaignant a le même droit.
 
 Forme du pourvoi
 
-Art. 244152) 1Le pourvoi doit être déposé, par écrit, au greffe du tribunal de
+Art. 244160) 1Le pourvoi doit être déposé, par écrit, au greffe du tribunal de
 jugement, dans les vingt jours à compter de la notification écrite du jugement.
 2
 
@@ -4272,7 +4399,7 @@ président de la cour l'ordonne.
 D. Instruction du
 pourvoi
 
-Art. 247153) 1Le président de la cour peut déclarer d'entrée de cause
+Art. 247161) 1Le président de la cour peut déclarer d'entrée de cause
 irrecevable le pourvoi tardif, non motivé ou évidemment téméraire.
 2
 
@@ -4280,17 +4407,17 @@ Si le pourvoi est recevable, le président le communique aux autres parties, qui
 ont un délai de dix jours pour présenter leurs observations ou se joindre au
 pourvoi.
 
-150)
+158)
 
 Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
 Teneur selon L du 15 novembre 1993 (FO 1993 N° 92) avec effet au 1er mai 1994
-152)
+160)
 Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-153)
+161)
 Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-151)
+159)
 
-51
+52
 
 322.0
 3
@@ -4306,7 +4433,7 @@ requérir les observations du juge dont la décision est attaquée; il peut
 l'avance des frais.
 E. Pourvoi joint
 
-Art. 247a154) 1Les dispositions concernant la forme et le contenu du pourvoi
+Art. 247a162) 1Les dispositions concernant la forme et le contenu du pourvoi
 sont applicables au pourvoi joint.
 2
 
@@ -4320,13 +4447,13 @@ F. Mise en
 circulation du
 dossier
 
-Art. 248155) A l'expiration du délai fixé aux parties pour présenter leurs
+Art. 248163) A l'expiration du délai fixé aux parties pour présenter leurs
 observations ou se joindre au pourvoi, le président met le dossier en
 circulation.
 
 G. Plaidoiries
 
-Art. 249156)
+Art. 249164)
 
 1
 
@@ -4342,7 +4469,7 @@ de la peine.
 
 La partie qui n'a pas comparu à l'audience ne peut se prévaloir du fait que la
 cour a statué sans l'entendre.
-H. Délibérations de Art. 250157)
+H. Délibérations de Art. 250165)
 la cour
 
 1
@@ -4357,7 +4484,7 @@ I. Cassation du
 jugement:
 1. Conditions
 
-Art. 251158) 1Lorsqu'une seule partie a recouru, le jugement ne peut être
+Art. 251166) 1Lorsqu'une seule partie a recouru, le jugement ne peut être
 cassé ou modifié à son détriment. Toutefois, le ministère public peut se
 pourvoir en cassation également en faveur du condamné.
 2
@@ -4370,19 +4497,19 @@ moyens que les parties invoquent.
 La cour peut casser le jugement entaché de vices tels que l'examen de
 l'application de la loi en est rendu impossible.
 
-154)
+162)
 
 Introduit par L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
 Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-156)
+164)
 Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-157)
+165)
 Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-158)
+166)
 Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-155)
+163)
 
-52
+53
 
 322.0
 2. Pouvoirs de la
@@ -4407,7 +4534,7 @@ aux motifs de l'arrêt de cassation.
 
 J. Frais et dépens
 
-Art. 254159) 1Si le pourvoi est rejeté, les frais sont à la charge du recourant,
+Art. 254167) 1Si le pourvoi est rejeté, les frais sont à la charge du recourant,
 excepté s'il s'agit du ministère public.
 2
 
@@ -4416,7 +4543,7 @@ Pour le surplus, les articles 89 à 91 sont applicables par analogie.
 K. Communication
 de l'arrêt
 
-Art. 255160) 1Quel que soit l'arrêt de la cour, le dispositif en est transmis, dans
+Art. 255168) 1Quel que soit l'arrêt de la cour, le dispositif en est transmis, dans
 les vingt-quatre heures, aux parties, au Département de la justice, de la
 sécurité et des finances (ci-après: le département) ainsi qu'au tribunal dont le
 jugement a été l'objet du pourvoi.
@@ -4453,19 +4580,19 @@ Art. 258 La cour recueille les informations qu'elle juge nécessaires pour
 statuer en connaissance de cause. Elle peut charger le juge d'instruction
 d'enquêter sur la conduite du requérant.
 
-159)
-160)
+167)
+168)
+
+54
 
 Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
 Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-
-53
 
 322.0
 Décision de la
 cour
 
-Art. 259161) 1Dès qu'elle est suffisamment renseignée, et après avoir requis
+Art. 259169) 1Dès qu'elle est suffisamment renseignée, et après avoir requis
 l'avis du ministère public, la cour statue sur la demande.
 2
 
@@ -4478,7 +4605,7 @@ audience publique.
 Publication de
 l'arrêt
 
-Art. 260162) 1A la requête du demandeur, la réhabilitation est publiée
+Art. 260170) 1A la requête du demandeur, la réhabilitation est publiée
 gratuitement dans la Feuille officielle et, dans la mesure où la cour l'admet,
 dans d'autres périodiques.
 2
@@ -4499,7 +4626,7 @@ TITRE V
 De la révision
 Conditions
 
-Art. 262163) 1La révision d'une procédure terminée par un jugement exécutoire
+Art. 262171) 1La révision d'une procédure terminée par un jugement exécutoire
 peut être demandée en tout temps par le condamné, lorsqu'il existe des faits
 ou des moyens de preuve nouveaux et importants.
 2
@@ -4541,16 +4668,16 @@ Si la requête est conforme aux prescriptions de la loi, le président de la cou
 la communique, selon le cas, soit au ministère public, soit à celui qui est au
 bénéfice du jugement libératoire. Il leur fixe un délai convenable pour formuler
 leurs observations.
-161)
+169)
 
 Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
 Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-163)
+171)
 Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998 et L du
 31 octobre 2006 (FO 2006 N° 85)
-162)
+170)
 
-54
+55
 
 322.0
 Instruction du
@@ -4566,15 +4693,9 @@ parties peuvent présenter des observations écrites.
 Décision de la
 cour
 
-Art. 267164)
+Art. 267172)
 
 1
-
-Décision que peut
-prendre la cour
-
-Art. 268 1Si le pourvoi est reconnu fondé, la cour annule le jugement et
-désigne le tribunal qui prononcera le nouveau jugement.
 
 En règle générale, la cour statue par voie de circulation.
 
@@ -4582,7 +4703,11 @@ En règle générale, la cour statue par voie de circulation.
 
 Lorsqu'un juge ou une partie le demande, la décision est communiquée en
 audience publique.
+Décision que peut
+prendre la cour
 
+Art. 268 1Si le pourvoi est reconnu fondé, la cour annule le jugement et
+désigne le tribunal qui prononcera le nouveau jugement.
 2
 
 Si le pourvoi en révision d'un condamné est rejeté, les frais sont mis à sa
@@ -4609,7 +4734,7 @@ Conditions pour
 obtenir une
 indemnité
 
-Art. 271165) 1Quiconque a été mis en état de détention et a bénéficié par la
+Art. 271173) 1Quiconque a été mis en état de détention et a bénéficié par la
 suite d'une décision de non-lieu ou d'acquittement peut obtenir une indemnité
 à raison du préjudice que lui a causé son incarcération.
 2
@@ -4631,21 +4756,21 @@ Le contenu des alinéas 1 à 3 du présent article et des articles 272 et 273 do
 figurer in extenso au pied de la décision de non-lieu ou d'acquittement, ou de
 la décision constatant la nature injustifiée de la détention.
 
-164)
-165)
+172)
+173)
+
+56
 
 Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
 Teneur selon L du 30 mars 2004 (FO 2004 N° 28), L du 28 juin 2005 (FO 2005 N° 50) et L du
 31 octobre 2006 (FO 2006 N° 85)
 
-55
-
 322.0
 Procédure
 
-Art. 272166) 1La demande d'indemnité est soumise aux dispositions des
+Art. 272174) 1La demande d'indemnité est soumise aux dispositions des
 articles 11 et 21, alinéa 1, de la loi sur la responsabilité des collectivités
-publiques et de leurs agents (loi sur la responsabilité), du 26 juin 1989167),
+publiques et de leurs agents (loi sur la responsabilité), du 26 juin 1989175),
 concernant la procédure et la compétence.
 2
 
@@ -4660,11 +4785,11 @@ Elle est soumise au ministère public pour observations.
 4
 
 Les dispositions de la loi sur la procédure et la juridiction administratives
-(LPJA), du 27 juin 1979168), concernant l'action de droit administratif sont
+(LPJA), du 27 juin 1979176), concernant l'action de droit administratif sont
 applicables pour le surplus.
 Indemnité
 
-Art. 273169)
+Art. 273177)
 
 1
 
@@ -4678,7 +4803,7 @@ sont applicables à titre de droit supplétif.
 LIVRE CINQUIEME: DE L'EXECUTION DES JUGEMENTS
 Procédure
 
-Art. 274170) 1L'autorité appelée à prendre une décision concernant l'exécution
+Art. 274178) 1L'autorité appelée à prendre une décision concernant l'exécution
 d'une peine ou d'une mesure, notamment en matière de réintégration ou de
 révocation de sursis, ne peut statuer sans avoir préalablement invité les
 intéressés à présenter leurs observations, s'ils peuvent être atteints. Elle doit
@@ -4703,37 +4828,36 @@ Sa décision est communiquée par écrit aux intéressés, ainsi qu'à l'autorit
 chargée de l'exécuter.
 Recours
 
-Art. 275171) 1En matière d'exécution des jugements, les décisions des
-autorités judiciaires et de la commission d'application des mesures peuvent
-faire l'objet d'un pourvoi à la Cour de cassation pénale, qui statue en Chambre
-du conseil, avec plein pouvoir d'examen. Les articles 244 à 248, 251, alinéa
-premier, et 254 du présent code sont applicables par analogie.
+Art. 275179) 1En matière d’exécution des jugements, les décisions des
+autorités judiciaires peuvent faire l’objet d’un pourvoi à la Cour de cassation
+pénale. Les articles 244 à 248, 251, alinéa 1, et 254 du présent code sont
+applicables par analogie.
 
-166)
+174)
 
 Teneur selon L du 2 octobre 2000 (FO 2001 N° 77) avec effet au 1er février 2001 et L du 30
 mars 2004 (FO 2004 N° 28)
-167)
+175)
 150.10
-168)
+176)
 RSN 152.130
-169)
+177)
 Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-170)
+178)
 Teneur selon L du 15 novembre 1993 (FO 1993 N° 92) avec effet au 1er mai 1994 et L du 31
 octobre 2006 (FO 2006 N° 85)
-171)
-Teneur selon L du 15 novembre 1993 (FO 1993 N° 92) avec effet au 1er mai 1994 et L du 31
-octobre 2006 (FO 2006 N° 85)
+179)
+Teneur selon L du 15 novembre 1993 (FO 1993 N° 92) avec effet au 1er mai 1994, L du 31
+octobre 2006 (FO 2006 N° 85) et L du 3 octobre 2007 (RSN 351.0)
 
-56
+57
 
 322.0
 2
 
 Les décisions du département désigné par le Conseil d'Etat peuvent faire
 l'objet d'un recours au Tribunal administratif, conformément à la loi sur la
-procédure et la juridiction administratives (LPJA), du 27 juin 1979172).
+procédure et la juridiction administratives (LPJA), du 27 juin 1979180).
 3
 
 Le ministère public a qualité pour recourir.
@@ -4741,7 +4865,7 @@ Le ministère public a qualité pour recourir.
 Compétences du
 Conseil d'Etat
 
-Art. 276173) Le Conseil d'Etat est compétent pour:
+Art. 276181) Le Conseil d'Etat est compétent pour:
 1. planifier l'offre en matière d'exécution des peines et des mesures dans le
 cadre cantonal et concordataire;
 2. désigner les établissements publics et privés servant à l'exécution des
@@ -4749,13 +4873,15 @@ peines et mesures privatives de liberté;
 3. conclure des conventions de collaboration et d'exécution avec d'autres
 cantons;
 4. approuver les règlements des établissements et des entités chargées de
-l'exécution des sanctions.
+l'exécution des sanctions;
+5. exercer la surveillance des autorités administratives en charge de
+l’application et de l’exécution des sanctions pénales.
 
 Désignation et
 compétences des
 départements
 
-Art. 277174) Le Conseil d'Etat arrête les compétences et désigne les
+Art. 277182) Le Conseil d'Etat arrête les compétences et désigne les
 départements qui sont chargés:
 a) d'appliquer et d'exécuter les sanctions pénales, sous réserve des
 compétences attribuées au juge et à la commission d'application des
@@ -4774,7 +4900,7 @@ mesures
 a) nomination et
 composition
 
-Art. 278175) 1La commission d'application des mesures se compose de trois
+Art. 278183) 1La commission d'application des mesures se compose de trois
 ou cinq membres, avec un suppléant chacun, nommés par le Conseil d'Etat au
 début de chaque législature.
 2
@@ -4787,29 +4913,28 @@ Son secrétariat est assuré par le département désigné par le Conseil d'Etat
 
 b) compétences
 
-Art. 279176) 1La commission d'application des mesures est compétente pour
+Art. 279184) 1La commission d'application des mesures est compétente pour
 toutes décisions d'application et d'exécution relatives aux traitements
-thérapeutiques institutionnels et ambulatoires des personnes souffrant d'un
-
-172)
+180)
 
 RSN 152.130
+Teneur selon L du 15 novembre 1993 (FO 1993 N° 92) avec effet au 1er mai 1994, L du 31
+octobre 2006 (FO 2006 N° 85) et L du 3 octobre 2007 (RSN 351.0)
+182)
 Teneur selon L du 15 novembre 1993 (FO 1993 N° 92) avec effet au 1er mai 1994 et L du 31
 octobre 2006 (FO 2006 N° 85)
-174)
+183)
 Teneur selon L du 15 novembre 1993 (FO 1993 N° 92) avec effet au 1er mai 1994 et L du 31
 octobre 2006 (FO 2006 N° 85)
-175)
-Teneur selon L du 15 novembre 1993 (FO 1993 N° 92) avec effet au 1er mai 1994 et L du 31
-octobre 2006 (FO 2006 N° 85)
-176)
+184)
 Teneur selon L du 15 novembre 1993 (FO 1993 N° 92) avec effet au 1er mai 1994, L du 19
 juin 2002 (FO 2002 N° 47) et L du 31 octobre 2006 (FO 2006 N° 85)
-173)
+181)
 
-57
+58
 
 322.0
+thérapeutiques institutionnels et ambulatoires des personnes souffrant d'un
 grave trouble mental (59 CP) ou de graves troubles de développement de la
 personnalité (61 CP), qui ne sont pas réservées au juge.
 2
@@ -4819,7 +4944,7 @@ d'exécution relatives à toutes les mesures prononcées par la Chambre
 d'accusation.
 c) fonctionnement
 
-Art. 279a177) 1La commission d'application des mesures délibère valablement
+Art. 279a185) 1La commission d'application des mesures délibère valablement
 en présence de son président et de deux autres membres.
 2
 
@@ -4838,7 +4963,7 @@ Commission de
 dangerosité
 a) composition
 
-Art. 279b178) 1La commission de dangerosité se compose de trois ou cinq
+Art. 279b186) 1La commission de dangerosité se compose de trois ou cinq
 membres, avec un suppléant chacun, nommés par le Conseil d'Etat au début
 de chaque législature.
 2
@@ -4849,7 +4974,7 @@ psychiatrie.
 b) organisation et
 fonctionnement
 
-Art. 279c179)
+Art. 279c187)
 même.
 
 1
@@ -4862,7 +4987,7 @@ Son secrétariat est assuré par le département désigné par le Conseil d'Etat
 
 c) compétences
 
-Art. 279d180) 1Pour les cas prévus par le droit fédéral, la commission de
+Art. 279d188) 1Pour les cas prévus par le droit fédéral, la commission de
 dangerosité est compétente pour apprécier le caractère dangereux pour la
 collectivité des auteurs ou des détenus.
 2
@@ -4877,7 +5002,7 @@ Compétences des
 autorités
 judiciaires
 
-Art. 280181) 1Le président de l'autorité judiciaire qui a statué dans la cause est
+Art. 280189) 1Le président de l'autorité judiciaire qui a statué dans la cause est
 compétent pour prendre toutes les décisions postérieures au jugement qui
 incombent au juge.
 2
@@ -4886,27 +5011,27 @@ Il est notamment compétent pour prendre toutes les décisions relatives aux
 traitements institutionnels et ambulatoires (60 et 63 CP) qui n'ont pas été
 attribuées à la commission d'application des mesures.
 
-177)
+185)
 
 Introduit par L du 15 novembre 1993 (FO 1993 N° 92) avec effet au 1er mai 1994 et modifié
 par L du 31 octobre 2006 (FO 2006 N° 85)
-178)
+186)
 Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
-179)
+187)
 Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
-180)
+188)
 Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
-181)
+189)
 Teneur selon L du 15 novembre 1993 (FO 1993 N° 92) avec effet au 1er mai 1994 et L du 31
 octobre 2006 (FO 2006 N° 85)
 
-58
+59
 
 322.0
 Effacement de
 profils d'ADN
 
-Art. 280a182) L'autorité judiciaire qui a statué dans la cause est compétente
+Art. 280a190) L'autorité judiciaire qui a statué dans la cause est compétente
 pour donner l'approbation à l'effacement de profils d'ADN de personnes, dans
 les cas prévus par la législation fédérale.
 
@@ -4915,7 +5040,7 @@ jugements, des
 décisions et des
 dossiers pénaux
 
-Art. 281183) 1Les jugements et les décisions relatives à l'application des
+Art. 281191) 1Les jugements et les décisions relatives à l'application des
 sanctions sont transmis aux services chargés de l'application et de l'exécution
 dans les dix jours suivant leur entrée en force.
 2
@@ -4925,7 +5050,7 @@ jugements.
 Révocation du
 sursis
 
-Art. 282184) 1Dans les cas prévus par la loi et sur requête du ministère public
+Art. 282192) 1Dans les cas prévus par la loi et sur requête du ministère public
 ou de l'autorité administrative, le juge ordonne la révocation du sursis.
 2
 
@@ -4935,166 +5060,90 @@ Exécution
 immédiate du
 jugement
 
-Art. 283185) Le juge ordonne l'arrestation immédiate d'un condamné à une
+Art. 283193) Le juge ordonne l'arrestation immédiate d'un condamné à une
 peine privative de liberté supérieure à six mois ou d'un condamné qui paraît
 vouloir se soustraire à l'exécution de la peine prononcée contre lui.
 
 Exécution
 anticipée
 
-Art. 284186) 1Sur demande du prévenu et avec le préavis positif du magistrat
-en charge de la cause, l’autorité d’application l’autorise à commencer
-l’exécution de la peine ou de la mesure de manière anticipée.
-2
+Art. 284194)
 
-L’autorité d’application désigne, sur préavis du magistrat en charge de la
-cause, l’établissement et le régime d’exécution.
-3
-
-Tout allégement doit être autorisé par le magistrat en charge de la cause.
-
-4
-
-La part de la peine que le prévenu aura exécutée de manière anticipée sera
-déduite de la peine à laquelle il sera condamné.
 Exécution du
 jugement et
 ajournement
-
-Art. 285187) 1L'exécution de la peine privative de liberté commence
-immédiatement après la détermination du régime d’exécution. Les mesures
-s’appliquent immédiatement.
-2
-
-L'autorité compétente peut ajourner, à la demande du condamné, l'exécution
-d'une peine privative de liberté, si l'exécution immédiate est de nature à
-entraîner pour le condamné ou pour sa famille un préjudice considérable et en
-dehors du but de la condamnation. Toutefois, l'exécution de la peine ne peut
-être différée plus de six mois.
-3
-
-La décision tiendra compte de la durée probable de l’exécution ainsi que d’un
-éventuel risque d’évasion ou de récidive.
-4
-
-L’ajournement de l’exécution peut être assorti de directives dont le nonrespect entraîne la révocation de l'ajournement et l'arrestation immédiate.
-182)
-
-Introduit par L du 27 septembre 2005 (FO 2005 N° 79) avec effet au 1er janvier 2006
-Teneur selon L du 31 octobre 2006 (FO 2006 N1 85)
-184)
-Introduit par L du 15 novembre 1993 (FO 1993 N° 92) avec effet au 1er mai 1994 et modifié
-par L du 31 octobre 2006 (FO 2006 N1 85)
-185)
-Teneur selon L du 15 novembre 1993 (FO 1993 N° 92) avec effet au 1er mai 1994
-186)
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005 et L du 31
-octobre 2006 (FO 2006 N° 85)
-187)
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005 et L du 31
-octobre 2006 (FO 2006 N° 85)
-183)
-
-59
-
-322.0
 Décision sur les
 régimes
 d’exécution
 particuliers
 
-Art. 286188) Si un régime d’exécution particulier entre en ligne de compte,
-l’autorité compétente rend sa décision après avoir entendu la personne
-concernée.
+Art. 285195)
 
 Placement
 
-Art. 287189)
+Art. 287197)
 
-1
-
-L’autorité d’application rend une décision en vue du placement.
-
-2
-
-Le recours contre cette décision n'a pas d'effet suspensif.
-
-3
-
-L'autorité d'application peut décerner un mandat d'arrêt ou un mandat
-d'amener notamment en vue d'exécuter la décision de placement ou d'autres
-décisions d'exécution de sanctions pénales. Il peut requérir la force publique.
 Transfert
 
-Art. 287a190) 1L’autorité d’application peut transférer une personne détenue,
-pour la suite de l’exécution, dans un autre établissement d’exécution de peines
-ou de mesures, dans une clinique psychiatrique ou dans une institution privée
-reconnue si son état, son comportement ou la sécurité l’exigent, si son
-traitement le requiert ou si sa réinsertion en est facilitée.
-2
+Art. 287a198)
 
-Pour des motifs de sécurité, de discipline ou de place, la personne peut être
-provisoirement transférée dans un établissement de détention ou dans une
-section de sécurité renforcée.
 Interruption de
 l’exécution
 
-Art. 287b191) 1L’exécution d’une peine ou d'une mesure peut être interrompue
-pour des motifs graves.
-2
+Art. 287b199)
 
-L’autorité d’application statue sur l'interruption et sur sa révocation, sur
-requête de la personne détenue ou de la direction de l’établissement.
-3
-
-L’interruption de l’exécution peut être assortie de directives dont le nonrespect entraîne la révocation de l'interruption et l'arrestation immédiate.
 Interruption d’une
 mesure de
 placement
-
-Art. 287c192) Lorsqu’une mesure de placement est levée avant l’échéance de
-la peine suspendue pendant l’exécution, la personne détenue est transférée
-dans un établissement approprié en attendant que le juge décide du sort de la
-peine.
-
 Frais
 
-Art. 288193) Sous réserve de dispositions contraires d’un concordat, le
+Art. 287c200)
+
+Art. 286196)
+
+Art. 288201) Sous réserve de dispositions contraires d’un concordat, le
 paiement des frais d’internement, de traitement ou d’hospitalisation des
 irresponsables ou des délinquants à responsabilité restreinte, d’exécution de
+190)
+
+Introduit par L du 27 septembre 2005 (FO 2005 N° 79) avec effet au 1er janvier 2006
+Teneur selon L du 31 octobre 2006 (FO 2006 N1 85)
+192)
+Introduit par L du 15 novembre 1993 (FO 1993 N° 92) avec effet au 1er mai 1994 et modifié
+par L du 31 octobre 2006 (FO 2006 N1 85)
+193)
+Teneur selon L du 15 novembre 1993 (FO 1993 N° 92) avec effet au 1er mai 1994
+194)
+Abrogé par L du 3 octobre 2007 (RSN 351.0)
+195)
+Abrogé par L du 3 octobre 2007 (RSN 351.0)
+196)
+Abrogé par L du 3 octobre 2007 (RSN 351.0)
+197)
+Abrogé par L du 3 octobre 2007 (RSN 351.0)
+198)
+Abrogé par L du 3 octobre 2007 (RSN 351.0)
+199)
+Abrogé par L du 3 octobre 2007 (RSN 351.0)
+200)
+Abrogé par L du 3 octobre 2007 (RSN 351.0)
+201)
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+191)
+
+60
+
+322.0
 mesures de sûreté, des mesures curatives ou éducatives prononcées contre
 les enfants et des adolescents, incombe à la commune chargée de
 l’assistance, lorsque ni eux-mêmes, ni le conjoint ou le partenaire enregistré au
 sens de la loi fédérale sur le partenariat, ni les autres personnes débitrices de
 la dette alimentaire, ne sont en mesure de les supporter, en tout ou en partie.
-
-188)
-
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005 et L du 31
-octobre 2006 (FO 2006 N° 85)
-189)
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005 et L du 31
-octobre 2006 (FO 2006 N° 85)
-190)
-Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
-191)
-Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
-192)
-Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
-193)
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
-
-60
-
-322.0
 Participation du
+Art. 288a202)
 condamné aux
 frais
-
-Art. 288a194) Le Conseil d'Etat arrête les modalités de la participation du
-condamné aux frais, au sens de l'article 380 CPS.
-
-Recouvrement des Art. 289195) 1Le département désigné par le Conseil
+Recouvrement des Art. 289203) 1Le département désigné par le Conseil
 peines pécuniaires
 recouvrement des peines pécuniaires et des amendes.
 et des amendes
@@ -5108,12 +5157,12 @@ privative de liberté de substitution selon les articles 35, 36 et 107 CPS.
 Contrainte par
 corps
 
-Art. 290196)
+Art. 290204)
 
 Frais et
 confiscation
 
-Art. 291197) 1En cas de condamnation aux frais, le greffier en donne avis au
+Art. 291205) 1En cas de condamnation aux frais, le greffier en donne avis au
 service désigné par le département, qui somme le condamné de s'acquitter. Si
 le paiement n'est pas opéré dans les délais ou dans les conditions fixés par le
 service, celui-ci procède au recouvrement par voie de poursuite pour dettes.
@@ -5130,7 +5179,7 @@ sur la poursuite pour dettes et la faillite.
 Exécution des
 autres mesures
 
-Art. 293198) 1Le Conseil d'Etat désigne les départements compétents pour la
+Art. 293206) 1Le Conseil d'Etat désigne les départements compétents pour la
 mise en application des interdictions d’exercer une profession ou de conduire.
 2
 
@@ -5139,14 +5188,14 @@ Le juge communique ses décisions y relatives aux départements compétents.
 Cautionnement
 préventif
 
-Art. 294199) Le juge qui a ordonné le cautionnement préventif est également
+Art. 294207) Le juge qui a ordonné le cautionnement préventif est également
 compétent pour prendre les mesures d'exécution prévues à l'article 66 CPS.
 
 Confiscation et
 biens dévolus à
 l'Etat
 
-Art. 295200) Sous réserve de l'article 73 CPS, le département désigné par le
+Art. 295208) Sous réserve de l'article 73 CPS, le département désigné par le
 Conseil d'Etat est compétent pour statuer sur l'affectation du produit des biens
 confisqués ou dévolus à l'Etat en vertu de la loi.
 
@@ -5155,6 +5204,29 @@ jugement
 
 Art. 296 1Si la publication du jugement est ordonnée, le greffier y pourvoit
 conformément aux instructions du président.
+
+202)
+
+Abrogé par L du 3 octobre 2007 (RSN 351.0)
+Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005 et L du 31
+octobre 2006 (FO 2006 N° 85)
+204)
+Abrogé par L du 31 octobre 2006 (FO 2006 N° 85)
+205)
+Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+206)
+Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005 et L du 31
+octobre 2006 (FO 2006 N° 85)
+207)
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+208)
+Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005 et L du 31
+octobre 2006 (FO 2006 N° 85)
+203)
+
+61
+
+322.0
 2
 
 Quiconque refuse de publier un jugement sera mis en demeure de s'exécuter,
@@ -5163,29 +5235,8 @@ Casier judiciaire
 
 Art. 297 Le Conseil d'Etat est compétent pour édicter les dispositions
 d'exécution relatives au casier judiciaire.
-194)
 
-Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005 et L du 31
-octobre 2006 (FO 2006 N° 85)
-196)
-Abrogé par L du 31 octobre 2006 (FO 2006 N° 85)
-197)
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-198)
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005 et L du 31
-octobre 2006 (FO 2006 N° 85)
-199)
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
-200)
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005 et L du 31
-octobre 2006 (FO 2006 N° 85)
-195)
-
-61
-
-322.0
-Effacement d'office Art. 297a201)
+Effacement d'office Art. 297a209)
 de profils d'ADN
 
 1
@@ -5207,23 +5258,23 @@ DE LA JUSTICE PENALE
 A. En matière
 intracantonale
 
-Art. 298202) Les autorités judiciaires du canton se doivent mutuellement
+Art. 298210) Les autorités judiciaires du canton se doivent mutuellement
 assistance. Elles correspondent directement entre elles. Les conflits relatifs à
 cette assistance sont tranchés souverainement par le Tribunal cantonal.
 
 B. En matière
 intercantonale
 
-Art. 299203) Les autorités judiciaires du canton sont tenues de prêter
+Art. 299211) Les autorités judiciaires du canton sont tenues de prêter
 assistance aux autres cantons et à la Confédération, conformément à la
 législation fédérale et aux concordats intercantonaux.
 
 Compétences
 
-Art. 300204) 1Le juge d'instruction connaît des demandes d'entraide. Il est
+Art. 300212) 1Le juge d'instruction connaît des demandes d'entraide. Il est
 l'autorité compétente au sens de l'article 24 du concordat sur l'entraide
 judiciaire et la coopération intercantonale en matière pénale, du 5 novembre
-1992205). Il peut déléguer la police judiciaire.
+1992213). Il peut déléguer la police judiciaire.
 2
 
 Les officiers de la police ont qualité pour procéder à l'audition qui doit
@@ -5231,47 +5282,48 @@ précéder la remise de tout inculpé ou condamné du canton requérant.
 C. En matière
 internationale
 
-Art. 301206) Les autorités judiciaires du canton sont tenues de prêter
+Art. 301214) Les autorités judiciaires du canton sont tenues de prêter
 assistance aux états étrangers conformément aux dispositions de la loi
 fédérale sur l'entraide internationale en matière pénale.
 
 Extradition
 
-Art. 302207) 1Le juge d'instruction traite les demandes d'extradition qui lui sont
+Art. 302215) 1Le juge d'instruction traite les demandes d'extradition qui lui sont
 transmises par l'Office fédéral de la police.
 2
 
 Il est également compétent pour présenter des requêtes d'extradition à
 l'adresse d'Etats étrangers. Il a qualité pour recourir au Tribunal fédéral contre
 une décision de refus de l'Office fédéral de la police.
-Actes d'entraide
+209)
 
-Art. 303208) 1Le juge d'instruction connaît des demandes d'entraide qui lui
-sont transmises par l'Office fédéral de la police. Il peut déléguer la police
-judiciaire.
-201)
+er
 
-Introduit par L du 27 septembre 2005 (FO 2005 N° 79) avec effet au 1er janvier 2006
+Introduit par L du 27 septembre 2005 (FO 2005 N° 79) avec effet au 1 janvier 2006
 Teneur selon L du 13 décembre 1982 (RLN IX 171)
-203)
+211)
 Teneur selon L du 1er février 1994 (RLN 354.4)
-204)
-Teneur selon L du 1er février 1994 (RLN 354.4), L du 25 janvier 2005 (FO 2005 N° 10) avec
+212)
+er
+Teneur selon L du 1 février 1994 (RLN 354.4), L du 25 janvier 2005 (FO 2005 N° 10) avec
 effet au 31 mai 2005 et L du 31 octobre 2006 (FO 2006 N° 85)
-205)
+213)
 RSN 354.5
-206)
+214)
 Teneur selon L du 13 décembre 1982 (RLN IX 171)
-207)
+215)
 Teneur selon L du 13 décembre 1982 (RLN IX 171), L du 25 janvier 2005 (FO 2005 N° 10)
 avec effet au 31 mai 2005 et L du 31 octobre 2006 (FO 2006 N° 85)
-208)
-Teneur selon L du 13 décembre 1982 (RLN IX 171)
-202)
+210)
 
 62
 
 322.0
+Actes d'entraide
+
+Art. 303216) 1Le juge d'instruction connaît des demandes d'entraide qui lui
+sont transmises par l'Office fédéral de la police. Il peut déléguer la police
+judiciaire.
 2
 
 Il est également compétent pour présenter des requêtes d'entraide à l'adresse
@@ -5281,7 +5333,7 @@ Poursuite pénale
 et suspension de
 l'action pénale
 
-Art. 304209) 1Le ministère public connaît des demandes relatives à la
+Art. 304217) 1Le ministère public connaît des demandes relatives à la
 poursuite pénale qui lui sont transmises par l'Office fédéral de la police.
 2
 
@@ -5298,13 +5350,13 @@ Le juge d'instruction exerce les mêmes compétences si la demande étrangère
 ou la requête interviennent alors qu'il est saisi.
 Exequatur
 
-Art. 305210) 1Le président du Tribunal de district connaît des demandes
+Art. 305218) 1Le président du Tribunal de district connaît des demandes
 d'exequatur à l'adresse d'Etats étrangers. Il a qualité pour recourir au Tribunal
 fédéral contre une décision de refus de l'Office fédéral de la police.
 
 Droit de recours
 
-Art. 306211) Les décisions rendues en matière d'entraide internationale sont
+Art. 306219) Les décisions rendues en matière d'entraide internationale sont
 susceptibles de recours:
 1. à la Chambre d'accusation si elles émanent du juge d'instruction ou du
 ministère public;
@@ -5319,7 +5371,7 @@ prononcée par les
 tribunaux
 étrangers
 
-Art. 307212) La Cour de cassation pénale est compétente pour statuer sur la
+Art. 307220) La Cour de cassation pénale est compétente pour statuer sur la
 radiation des condamnations prononcées par les tribunaux étrangers à la
 suisse contre les ressortissants du canton. Le droit étranger est applicable s'il
 est plus favorable.
@@ -5336,26 +5388,28 @@ A défaut d'une disposition légale applicable, l'autorité prononce selon les
 règles qu'elle établirait si elle avait à faire œuvre de législateur, en s'inspirant
 des solutions consacrées par la doctrine, la jurisprudence et les usages
 judiciaires.
+216)
+
+Teneur selon L du 13 décembre 1982 (RLN IX 171)
+Teneur selon L du 13 décembre 1982 (RLN IX 171)
+218)
+Teneur selon L du 13 décembre 1982 (RLN IX 171)
+219)
+Teneur selon L du 13 décembre 1982 (RLN IX 171) et L du 25 janvier 2005 (FO 2005 N° 10)
+avec effet au 31 mai 2005
+220)
+Teneur selon L du 13 décembre 1982 (RLN IX 171)
+217)
+
+63
+
+322.0
 Entrée en vigueur
 de la loi
 
 Art. 309 1Le présent code entrera en vigueur à la date fixée par l'arrêté de
 promulgation du Conseil d'Etat. Il est immédiatement applicable à toutes les
 causes pendantes.
-209)
-
-Teneur selon L du 13 décembre 1982 (RLN IX 171)
-Teneur selon L du 13 décembre 1982 (RLN IX 171)
-211)
-Teneur selon L du 13 décembre 1982 (RLN IX 171) et L du 25 janvier 2005 (FO 2005 N° 10)
-avec effet au 31 mai 2005
-212)
-Teneur selon L du 13 décembre 1982 (RLN IX 171)
-210)
-
-63
-
-322.0
 2
 
 Toutefois, les dispositions du code de procédure pénale, du 25 septembre
@@ -5372,7 +5426,7 @@ Les mandats de répression décernés avant l'entrée en vigueur de ce code,
 dont le délai d'opposition n'est pas expiré à cette date ou dont le jugement
 n'est pas encore intervenu, demeurent soumis aux prescriptions de la loi
 concernant l'introduction du code pénal suisse, du 20 novembre 1940.
-Art. 310213)
+Art. 310221)
 Abrogation des
 lois
 
@@ -5400,14 +5454,36 @@ pénale neuchâtelois,
 François CLERC
 Professeur à l'Université de Neuchâtel.
 
-Code promulgué par le Conseil d'Etat le 5 octobre 1945 et entré en vigueur le
-1er janvier 1946.
-
-213)
+221)
 
 64
 
 Abrogé par L du 17 décembre 1974 (RLN V 864)
+
+322.0
+Code promulgué par le Conseil d'Etat le 5 octobre 1945 et entré en vigueur le
+1er janvier 1946.
+
+Disposition transitoire de la modification du 30 janvier 2007222)
+Lors de la première élection, le président du Collège est élu pour la fin de la
+période de fonction des autorités judiciaires.
+
+Dispositions transitoires de la modification du 30 janvier 2007223)
+1
+
+Le suppléant du procureur général et de son substitut reste en fonction au
+plus tard jusqu'aux prochaines élections précédant la période judiciaire.
+2
+
+Jusque-là, il est remplacé selon la procédure de l'ancien droit.
+
+222)
+223)
+
+FO 2007 N° 11
+FO 2007 N° 11
+
+65
 
 322.0
 
@@ -5465,6 +5541,8 @@ Autorité de la chose jugée sur les questions
 préjudicielles
 F. Extinction de l'action pénale
 
+66
+
 Article
 1
 2
@@ -5504,8 +5582,6 @@ Article
 22
 23
 
-65
-
 322.0
 CHAPITRE 2
 
@@ -5539,6 +5615,7 @@ D. Ressort et siège des tribunaux
 
 CHAPITRE 2
 
+27
 28
 29
 30
@@ -5550,6 +5627,24 @@ CHAPITRE 2
 35
 36
 37
+
+De la compétence
+A. Compétence à raison du lieu
+Règlement des juges
+Compétence provisoire du juge saisi
+B. Compétence à raison de la matière
+1. Cour d'assises
+1a)Tribunal pénal économique
+2. Tribunal correctionnel
+3. Tribunal de police
+Jonction et disjonction des causes
+
+TITRE III
+
+24
+25
+26
+
 38
 39
 40
@@ -5586,27 +5681,6 @@ De la forme des actes de procédure
 A. Usage de la langue française
 Interprète
 
-66
-
-27
-
-De la compétence
-A. Compétence à raison du lieu
-Règlement des juges
-Compétence provisoire du juge saisi
-B. Compétence à raison de la matière
-1. Cour d'assises
-1a)Tribunal pénal économique
-2. Tribunal correctionnel
-3. Tribunal de police
-Jonction et disjonction des causes
-
-TITRE III
-
-24
-25
-26
-
 46
 47
 48
@@ -5623,6 +5697,8 @@ TITRE III
 
 59
 60
+
+67
 
 322.0
 Traducteur
@@ -5644,6 +5720,7 @@ CHAPITRE 2
 73
 74
 74a
+74b
 75
 76
 77
@@ -5670,6 +5747,8 @@ A. Pouvoir disciplinaire
 Police des audiences
 Publicité des audiences
 Relations avec la presse
+1. En général
+2. Durant l'instruction
 B. Décisions du juge
 Signification
 Mandats
@@ -5722,8 +5801,7 @@ c) officiers de police judiciaire
 d) constatations médico-légales
 Levée de corps
 Profils d'ADN
-Délégation
-Réquisition
+68
 
 92
 93
@@ -5735,11 +5813,10 @@ Réquisition
 98
 98a
 98b
-99
-99a
-67
 
 322.0
+Délégation
+Réquisition
 Rapports de la police judiciaire
 Expulsion en cas de violence
 a) motif et durée
@@ -5760,7 +5837,14 @@ TITRE II
 101
 
 Des juridictions chargées de l'instruction
-A. Juge d'instruction
+A. Juges d'instruction
+1. Conduite de l'instruction
+2. Nombre de juges
+3. Récusation
+4. Organisation
+5. Compétences du président du Collège
+a) en matière d'instruction
+b) en matière administrative
 Ressort
 B. Chambre d'accusation
 Attribution
@@ -5782,9 +5866,16 @@ Absence du prévenu
 
 CHAPITRE 2
 
+99
+99a
 100
 
 102
+102a
+102b
+102c
+102d
+102e
 103
 104
 105
@@ -5816,16 +5907,6 @@ Placement aux fins d'observation
 Libération de la caution et des sûretés
 Echéance des sûretés
 Décisions de libération ou d'échéance des
-sûretés
-7. Révocation de la liberté provisoire
-C. Sauf-conduit
-D. Expulsion en cas de violence
-a) par le juge d'instruction
-b) approbation
-c) prolongation
-d) recours
-
-68
 
 112
 113
@@ -5842,25 +5923,20 @@ d) recours
 123
 124
 125
-126
-127
-128
-128a
-128b
-128c
-128d
+
+69
 
 322.0
-CHAPITRE 3
+sûretés
+7. Révocation de la liberté provisoire
+C. Sauf-conduit
+D. Expulsion en cas de violence
+a) par le juge d'instruction
+b) approbation
+c) prolongation
+d) recours
 
-Des droits des parties pendant l'instruction
-Droit de requérir des actes d'information
-Droit du prévenu de communiquer avec son
-défenseur
-Droit de la victime
-Présence des parties aux opérations de l'enquête
-Consultation du dossier
-Complément d'information
+CHAPITRE 3
 
 CHAPITRE 4
 
@@ -5872,8 +5948,6 @@ Dispositions générales
 Objet
 Moyens
 Fardeau de la preuve
-
-Section 2
 
 134
 135
@@ -5906,12 +5980,11 @@ Mission de l'expert
 Expertise médicale
 Présence des parties à l'expertise
 Rapport
-Communication du rapport aux parties
-Rapport complémentaire
-Indemnité
 
-Section 5
+70
 
+130
+130a
 131
 132
 133
@@ -5931,8 +6004,7 @@ Audition aux fins de renseignements
 
 Section 4
 
-130
-130a
+129
 
 De l'interrogatoire du prévenu
 But
@@ -5945,7 +6017,25 @@ Relation au procès-verbal
 
 Section 3
 
-129
+128a
+128b
+128c
+128d
+
+Des droits des parties pendant l'instruction
+Droit de requérir des actes d'information
+Droit du prévenu de communiquer avec son
+défenseur
+Droit de la victime
+Présence des parties aux opérations de l'enquête
+Consultation du dossier
+Complément d'information
+
+Section 2
+
+126
+127
+128
 
 154
 155
@@ -5955,19 +6045,16 @@ Section 3
 159
 160
 161
-162
-163
-164
+
+322.0
+Communication du rapport aux parties
+Rapport complémentaire
+Indemnité
+Section 5
 
 Des autres moyens de preuve
 A. Inspection locale
 Personnes qui peuvent participer à l'inspection
-
-165
-
-69
-
-322.0
 locale
 B. Visite domiciliaire
 Sommation
@@ -5989,6 +6076,10 @@ J. Profils d'ADN
 
 TITRE IV
 
+162
+163
+164
+165
 166
 167
 168
@@ -6047,23 +6138,6 @@ Pouvoirs du président
 
 CHAPITRE 2
 
-Règles spéciales au Tribunal de police
-Procédure préliminaire
-
-CHAPITRE 3
-
-192
-
-Règles spéciales aux tribunaux siégeant avec
-le concours de jurés et au Tribunal pénal
-économique
-Interrogatoire préliminaire du prévenu
-Désignation des jurés
-Défaut du prévenu
-Complément au rôle de la session
-
-70
-
 184
 185
 186
@@ -6073,12 +6147,23 @@ Complément au rôle de la session
 190
 191
 
-193
-194
-195
-196
+Règles spéciales au Tribunal de police
+Procédure préliminaire
+
+192
+
+71
 
 322.0
+CHAPITRE 3
+
+Règles spéciales aux tribunaux siégeant avec
+le concours de jurés et au Tribunal pénal
+économique
+Interrogatoire préliminaire du prévenu
+Désignation des jurés
+Défaut du prévenu
+Complément au rôle de la session
 Tribunal pénal économique
 
 TITRE II
@@ -6112,35 +6197,12 @@ Clôture des débats
 
 CHAPITRE 2
 
-197
-198
-199
-200
-201
-202
-203
-204
-205
-206
-207
 208
 209
 210
 211
 212
 213
-
-Dispense et défaut de comparution
-1. Dispense
-Défaut
-a) débats
-b) jugement
-Relief
-
-CHAPITRE 3
-
-196a
-
 214
 215
 216
@@ -6157,6 +6219,43 @@ Abrogé
 Incidents
 Abrogé
 
+72
+
+197
+198
+199
+200
+201
+202
+203
+204
+205
+206
+207
+
+Dispense et défaut de comparution
+1. Dispense
+Défaut
+a) débats
+b) jugement
+Relief
+
+CHAPITRE 3
+
+193
+194
+195
+196
+196a
+
+218
+219
+220
+221
+222
+223
+
+322.0
 TITRE III
 
 Du jugement
@@ -6173,24 +6272,6 @@ Rappel des voies de recours
 Libération du prévenu
 Profils d'ADN
 
-218
-219
-220
-221
-222
-223
-
-224
-225
-226
-227
-228
-229
-229a
-
-71
-
-322.0
 CHAPITRE 2
 
 Dispositions propres au Tribunal de police
@@ -6200,6 +6281,13 @@ Motivation écrite complète
 
 CHAPITRE 3
 
+224
+225
+226
+227
+228
+229
+229a
 230
 230a
 230b
@@ -6228,6 +6316,15 @@ Frais et dépens
 
 TITRE II
 
+233
+234
+235
+236
+237
+238
+239
+240
+
 Du pourvoi en cassation
 A. Conditions:
 Décisions susceptibles d'un pourvoi en
@@ -6247,10 +6344,11 @@ I. Cassation du jugement:
 2. Pouvoirs de la cour
 3. Effets
 J. Frais et dépens
-K. Communication de l'arrêt
 
-TITRE III
-
+241
+242
+243
+244
 245
 246
 247
@@ -6262,45 +6360,24 @@ TITRE III
 252
 253
 254
-255
-256
 
-De la réhabilitation
-Autorité compétente
-Instruction de la cause
-Décision de la cour
-Publication de l'arrêt
-Frais
+73
 
-72
+322.0
+K. Communication de l'arrêt
 
-241
-242
-243
-244
+TITRE III
 
 Du recours en grâce
 Autorité compétente
 
 TITRE IV
 
-233
-234
-235
-236
-237
-238
-239
-240
-
 257
 258
 259
 260
 261
-
-322.0
-TITRE V
 
 De la révision
 Conditions
@@ -6314,6 +6391,19 @@ Acquittement ensuite de révision
 Assistance judiciaire
 
 TITRE VI
+
+256
+
+De la réhabilitation
+Autorité compétente
+Instruction de la cause
+Décision de la cour
+Publication de l'arrêt
+Frais
+
+TITRE V
+
+255
 
 262
 263
@@ -6336,82 +6426,68 @@ Indemnité
 
 LIVRE CINQUIEME: DE L'EXECUTION DES JUGEMENTS
 Procédure
+274
 Recours
+275
 Compétences du Conseil d'Etat
+276
 Désignation et compétences des départements
+277
 Commission d’application des peines
 a) nomination et composition
+278
 b) compétences
+279
 c) fonctionnement
+279a
 Commission de dangerosité
 a) composition
+279b
 b) organisation et fonctionnement
+279c
 c) compétences
+279d
 Compétences des autorités judiciaires
+280
 Effacement de profils d'ADN
+280a
 Transmission des jugements, des décisions et des
 dossiers pénaux
+281
 Révocation du sursis
+282
 Exécution immédiate du jugement
-Exécution anticipée
-Exécution du jugement et ajournement
-Décision sur les régimes d’exécution particuliers
-Placement
-Transfert
-Interruption de l’exécution
-Interruption d’une mesure de placement
+283
+Abrogés
+284 à 287c
 Frais
-Participation du condamné aux frais
+288
+Abrogé
+288a
 Recouvrement des peines pécuniaires et des
 amendes
+289
 Abrogé
+290
 Frais et confiscation
+291
 Réparations civiles
+292
 Exécution des autres mesures
+293
+74
+
+322.0
 Cautionnement préventif
 Confiscation et biens dévolus à l'Etat
 Publication du jugement
 Casier judiciaire
+Effacement d'office de profils d'ADN
 
-274
-275
-276
-277
-278
-279
-279a
-279b
-279c
-279d
-280
-280a
-281
-282
-283
-284
-285
-286
-287
-287a
-287b
-287c
-288
-288a
-289
-290
-291
-292
-293
 294
 295
 296
 297
-
-73
-
-322.0
-Effacement d'office de profils d'ADN
-
 297a
 
 LIVRE SIXIEME: DE L'ENTRAIDE EN MATIERE
@@ -6448,10 +6524,13 @@ Abrogé
 Abrogation des lois
 Promulgation
 
-74
-
 308
 309
 310
 311
 312
+
+Disposition transitoire de la modification du 30
+janvier 2007
+
+75
