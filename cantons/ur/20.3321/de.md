@@ -1,138 +1,228 @@
 ---
 jurisdiction: "UR"
 number: "20.3321"
-title: "VERORDNUNG betreffend Massnahmen zur Sanierung der Wohnverhältnisse in Berggebieten"
+title: "Verordnung über die Verbesserung der Wohnverhältnisse in Berggebieten"
 lang: "de"
-version: "1982-01-01"
-source: "https://www.lexfind.ch/tolv/89058/de"
+version: "2008-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/20.3321/versions/519/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18003"
-format: "pdf"
+format: "lexwork"
 ---
 
 20.3321
-VERORDNUNG
-betreffend Massnahmen zur Sanierung der Wohnverhältnisse
-in Berggebieten
-(Landratsbeschluss vom 30. Juni 1971; Stand am 1. Januar 2007)
+
+Verordnung<br>über die Verbesserung der Wohnverhältnisse in Berggebieten
+
+Vom 24.09.2007 (Stand 01.01.2008)
 
 Der Landrat des Kantons Uri,
-gestützt auf Artikel 44 und 59 lit. e der Kantonsverfassung,
+
+gestützt auf Artikel 90 Absatz 2 der Kantonsverfassung (RB 1.1101),
+
 beschliesst:
-A. Allgemeines
-Artikel 1
 
-Grundsatz
+# 1 Allgemeine Bestimmungen
 
-1 Der Kanton fördert die Sanierung der Wohnverhältnisse in Berggebieten
+###### Artikel 1 Grundsatz
 
-durch Gewährung von Beiträgen.
-2 Die Beitragsleistungen erfolgen im Rahmen der durch den jährlichen Vor-
+<sup>1</sup> Der Kanton unterstützt im Rahmen dieser Verordnung Massnahmen zur Verbesserung der Wohnverhältnisse in Berggebieten mit Finanzhilfen an Personen in bescheidenen finanziellen Verhältnissen.
 
-anschlag bereitgestellten Mittel nach Massgabe dieser Verordnung und insbesondere der im Ingress genannten eidgenössischen Erlasse.
-Artikel 2
+###### Artikel 2 Abgrenzung der Berggebiete
 
-Bindung an den Bundesbeitrag
+<sup>1</sup> Das Berggebiet bestimmt sich nach Artikel 1 Absatz 3 der Verordnung über den landwirtschaftlichen Produktionskataster und die Ausscheidung von Zonen (SR 912.1).
 
-Die Gewährung der entsprechenden Bundeshilfe ist grundsätzlich in allen
-Fällen Voraussetzung der kantonalen Beitragsleistung.
-B. Kantonsbeiträge
-Artikel 3 1
+###### Artikel 3 Unterstützungsberechtigte Personen
 
-Bemessung des Kantonsbeitrages
+<sup>1</sup> Unterstützungsberechtigt sind Eigentümerinnen und Eigentümer von Wohnhäusern in Berggebieten, soweit sie die Wohnung selbst bewohnen.
 
-Der Kantonsbeitrag beträgt 5 bis 30 Prozent der anrechenbaren Kosten. Die
-Abstufung erfolgt aufgrund der finanziellen Verhältnisse des Gesuchstellers.
-Artikel 4
+<sup>2</sup> Finanzhilfen werden in der Regel an Personen bis zum 60. Altersjahr gewährt. In begründeten Fällen kann von dieser Regel abgewichen werden.
 
-Gemeinden
+###### Artikel 4 Art der Massnahme
 
-Die Einwohnergemeinde hat an die Kosten der kantonalen fachtechnischen
-Expertise für jede Sanierung eine Gebühr von Fr. 100.— bis Fr. 300.— zu
-entrichten.
-___________
-1
+<sup>1</sup> Die Unterstützung wird in Form von Finanzhilfen für die Sanierung von bestehenden Wohnhäusern gewährt.
 
-Fassung gemäss LRB vom 11. November 1981, in Kraft seit 1. Januar 1982
+<sup>2</sup> Ein Neubau ist der Sanierung gleichgestellt, sofern er als Ersatz für Wohnverhältnisse dient, deren Sanierung sich im Hinblick auf den Zustand und die Kosten nicht vertreten lässt.
 
-1
+<sup>3</sup> Eine zusätzliche Wohnung wird unterstützt, sofern der Wohnbedarf längerfristig ausgewiesen ist.
 
-20.3321
-Artikel 5
+<sup>4</sup> Der Erwerb von Gebäuden oder Teilen davon kann unterstützt werden, wenn der Erwerb sinnvoller ist und als Ersatz für die ausgewiesenen baulichen Massnahmen dient.
 
-Verrechenbarkeit
+<sup>5</sup> An Unterhalts- und Reparaturarbeiten werden keine Finanzhilfen gewährt.
 
-Die Verrechnung von Ansprüchen aus Zusicherungen des Kantons mit Forderungen gegenüber dem Ansprecher ist im Rahmen von Artikel 11 BG
-zulässig.
-C. Besondere Bestimmungen
-Artikel 6
+# 2 Organisation und Zuständigkeiten
 
-Rückerstattungspflicht
+###### Artikel 5 Vollzugsorgane
 
-Die Voraussetzungen der Rückerstattungspflicht von Beiträgen des Kantons
-und der Gemeinden sowie die Bedingungen für die Anmerkung dieser
-Pflicht im Grundbuch richten sich nach den diesbezüglichen Bestimmungen
-des Bundes.
-Artikel 7
+<sup>1</sup> Vollzugsorgane sind:
 
-Auskunftspflicht
+- a) der Regierungsrat
+- b) die zuständige Direktion[^1]
+- c) die Landwirtschaftskommission[^2]
+- d) das zuständige Amt[^3]
 
-Die Auskunftspflicht nach Artikel 17 BG gilt sinngemäss auch bezüglich der
-kantonalen Leistungen.
-D. Finanzielle Mittel
-Artikel 8
+###### Artikel 6 Regierungsrat
 
-Bereitstellung
+<sup>1</sup> Der Regierungsrat übt die Oberaufsicht über den Vollzug dieser Verordnung aus.
 
-Die jährliche Summe der Kantonsbeiträge wird den vom Bunde gewährten
-Subventionen angepasst und im Voranschlag ausgewiesen.
-E. Schlussbestimmungen
-Artikel 9 2
+###### Artikel 7 Zuständige Direktion
 
-Geltungsdauer
+<sup>1</sup> Die zuständige Direktion[^4] übt die unmittelbare Aufsicht aus.
 
-1 Zusicherungen von Kantonsbeiträgen auf Grund dieser Verordnung dürfen
+###### Artikel 8 Landwirtschaftskommission
 
-längstens bis zum 31. Dezember 1990 erfolgen.
-2 Sollte diese Frist für die eidgenössische Regelung durch den Bund verlän-
+<sup>1</sup> Die Landwirtschaftskommission genehmigt die Sanierungsprojekte und sichert die Finanzhilfen im Rahmen der bewilligten Kredite zu.
 
-gert werden, so gilt die Verlängerung ohne weiteres auch für den kantonalen Beitrag.
-Artikel 10
+<sup>2</sup> Sie verfügt allfällige Rückerstattungen.
 
-Vollzug
+###### Artikel 9 Zuständiges Amt
 
-1 Der Regierungsrat erlässt Vollzugsbestimmungen.
-2 Der Vollzug der kantonalen und eidgenössischen Vorschriften obliegt der
+<sup>1</sup> Das zuständige Amt[^5] erfüllt alle Aufgaben nach dieser Verordnung, soweit diese nicht ausdrücklich ein anderes Organ als zuständig erklärt.
 
-durch den Regierungsrat bezeichneten Direktion, soweit für bestimmte
-___________
-2
+# 3 Investitionshilfen und Voraussetzungen
 
-Fassung gemäss LRB vom 11. November 1981, in Kraft seit 1. Januar 1982
+###### Artikel 10 Finanzhilfen
 
-2
+<sup>1</sup> Der Kanton gewährt Finanzhilfen an die anrechenbaren Kosten eines Projekts. Diese können in Form von Beiträgen und zinslosen Darlehen erfolgen.
 
-20.3321
-Handlungen in den Vollzugsbestimmungen nicht ausdrücklich eine andere
-Instanz zuständig erklärt wird. 3
-3 Die ordentlichen Strafbehörden gemäss StPO sind zuständig für die
-Verfolgung von Zuwiderhandlungen nach BG Artikel 18 Absatz 3.
-Artikel 11
+<sup>2</sup> Wird ein Projekt bereits aufgrund einer anderen Gesetzgebung durch Beiträge unterstützt, kann gestützt auf diese Verordnung nur noch ein Darlehen gewährt werden. Erhält ein Projekt ein Darlehen gestützt auf eine andere Gesetzgebung, ist nach dieser Verordnung nur noch ein Beitrag möglich.
 
-Inkrafttreten; altes Recht
+<sup>3</sup> Darlehen sind längstens innert 20 Jahren zurückzuzahlen.
 
-1 Diese Verordnung tritt rückwirkend auf den 1. Januar 1971 in Kraft.
-2 Der Landratsbeschluss vom 14. Mai 1952 über Massnahmen zur Sanie-
+<sup>4</sup> Es besteht kein Rechtsanspruch auf finanzielle Unterstützung nach dieser Verordnung.
 
-rung der Wohnverhältnisse in Berggebieten wird damit aufgehoben.
+<sup>5</sup> Der Regierungsrat bestimmt in einem Reglement die Höhe der Finanzhilfen.
 
-Altdorf, den 30. Juni 1971
-Im Namen des Landrates des Kantons Uri
-Der Präsident: Hans Zurfluh
-Der Kanzleidirektor: Dr. Hans Muheim
+###### Artikel 11 Anrechenbare Kosten
 
-___________
-3
+<sup>1</sup> Kosten sind anrechenbar, soweit sie bezwecken, gesunde und der Familiengrösse angepasste Wohnverhältnisse zu schaffen.
 
-Fassung gemäss Art. 86 Anhang II Ziff. 43 Organisationsverordnung (RB 2.3321)
+<sup>2</sup> Der Regierungsrat bestimmt in einem Reglement die anrechenbaren Kosten.
 
-3
+###### Artikel 12 Bauliche Anforderungen
+
+<sup>1</sup> Unterstützt werden nur kostengünstige und energiesparende Baulösungen, die dem Bedarf der Bewohnerinnen und Bewohner entsprechen.
+
+<sup>2</sup> Der Kanton gewährt Finanzhilfe nur, wenn das Sanierungsprojekt die Anforderungen der Raumplanung, des Natur- und Heimatschutzes und des Umweltschutzes erfüllt.
+
+<sup>3</sup> Arbeiten, die bereits in Ausführung begriffen oder bereits abgeschlossen sind, werden nicht unterstützt.
+
+###### Artikel 13 Finanzielle Verhältnisse
+
+<sup>1</sup> Finanzhilfe kann nur gewährt werden, wenn die Finanzierung des Sanierungsprojekts gesichert und die vorgesehenen Massnahmen für die Gesuchstellerin oder den Gesuchsteller im Verhältnis zu ihrem oder seinem Einkommen längerfristig tragbar sind.
+
+<sup>2</sup> Die Finanzhilfe wird nur für Wohnungen gewährt, deren Bewohnerinnen und Bewohner gestützt auf das steuerbare Einkommen und Vermögen sich über bescheidene finanzielle Verhältnisse ausweisen.
+
+<sup>3</sup> Der Regierungsrat legt im Reglement die Einkommens- und Vermögensgrenzen fest, ab denen die Finanzhilfe gekürzt oder verweigert wird. Er kann Mindest- und Höchstwerte der Erstellungskosten festlegen, die erreicht sein müssen, damit Finanzhilfe zugesichert werden kann.
+
+# 4 Finanzielle Bestimmungen
+
+###### Artikel 14 Bereitstellung der finanziellen Mittel
+
+<sup>1</sup> Finanzhilfen nach dieser Verordnung richten sich nach den ordentlichen Finanzkompetenzen der Kantonsverfassung.
+
+<sup>2</sup> Wenn die bewilligten finanziellen Mittel nicht ausreichen, werden die Gesuche aufgrund der folgenden Kriterien berücksichtigt:
+
+- a) personelle Voraussetzungen, insbesondere Familien mit Kindern
+- b) bauliche Dringlichkeit
+- c) Gesuchseingang
+
+###### Artikel 15 Zweckerhaltung und Rückerstattung
+
+<sup>1</sup> Werden die für die Zusicherung der Finanzhilfe massgebenden Voraussetzungen oder die daran geknüpften Bedingungen und Auflagen nicht oder unvollständig erfüllt, kann die zugesicherte Finanzhilfe gekürzt oder die Zusicherung rückgängig gemacht werden. Bereits bezogene Beiträge sind ganz oder teilweise zurückzuerstatten und bereits bezogene Darlehen vorzeitig zurückzuzahlen.
+
+<sup>2</sup> Wird ein Objekt, für das Finanzhilfe gewährt wurde, innerhalb von 20 Jahren seit der Auszahlung der Finanzhilfe (bei Akontozahlungen nach der Schlusszahlung) seinem Zweck entfremdet oder ändert die Liegenschaft in dieser Frist mit Gewinn die Hand, so sind die vom Kanton ausbezahlten Beiträge ganz oder teilweise zurückzuerstatten beziehungsweise sind bezogene Darlehen vorzeitig zurückzuzahlen. Bei Zweckentfremdung oder gewinnbringender Veräusserung kann zusätzlich ein Zins eingefordert werden.
+
+<sup>3</sup> Eine volle oder teilweise Rückerstattung von Beiträgen beziehungsweise vorzeitige Rückzahlung von Darlehen kann auch verlangt werden, wenn sich die finanziellen Verhältnisse der durch die Finanzhilfe Begünstigten grundlegend und voraussichtlich dauernd verbessert haben.
+
+<sup>4</sup> Die Rückerstattungspflicht ist als öffentlich-rechtliche Eigentumsbeschränkung gebührenfrei im Grundbuch anzumerken.
+
+<sup>5</sup> Wer durch unwahre oder unvollständige Angaben oder auf andere Weise die unrechtmässige Ausrichtung von Finanzhilfen erwirkt, muss den entsprechenden Betrag ganz oder teilweise zurückerstatten beziehungsweise vorzeitig zurückzahlen.
+
+###### Artikel 16 Verjährung
+
+<sup>1</sup> Die Rückerstattungsansprüche nach Artikel 15 verjähren mit Ablauf eines Jahres, nachdem die zuständige Behörde vom Anspruch Kenntnis erhalten hat, in jedem Falle aber innert Ablauf von zehn Jahren seit der Entstehung des Anspruchs. Wird der Anspruch aus einer strafbaren Handlung hergeleitet, für die das Strafrecht eine längere Verjährungsfrist vorsieht, so gilt diese.
+
+<sup>2</sup> Die Verjährung wird durch jede Einforderungshandlung unterbrochen. Sie ruht, solange der Pflichtige in der Schweiz nicht betrieben werden kann.
+
+# 5 Verfahren
+
+###### Artikel 17 Gesuch
+
+<sup>1</sup> Wer Finanzhilfen beansprucht, hat dem zuständigen Amt[^6] ein Gesuch einzureichen.
+
+###### Artikel 18 Prüfung des Gesuches
+
+<sup>1</sup> Das zuständige Amt[^7] prüft, ob die für die Gewährung der Finanzhilfe erforderlichen Bedingungen erfüllt sind. Es stellt der Landwirtschaftskommission einen entsprechenden Antrag.
+
+###### Artikel 19 Zusicherung
+
+<sup>1</sup> Die Landwirtschaftskommission sichert die Finanzhilfen zu (Artikel 8).
+
+###### Artikel 20 Baubeginn
+
+<sup>1</sup> Mit den Bauarbeiten darf erst begonnen werden, wenn die Finanzhilfe rechtskräftig zugesichert ist und die Baubewilligung vorliegt.
+
+<sup>2</sup> Bei vorzeitigem Baubeginn ohne vorgängige schriftliche Bewilligung der Landwirtschaftskommission wird keine Finanzhilfe gewährt und auf das Gesuch wird nicht eingetreten.
+
+###### Artikel 21 Auszahlung
+
+<sup>1</sup> Die Finanzhilfe wird im Rahmen der bewilligten Kredite ausbezahlt, wenn allfällige Projektauflagen erfüllt sind und die Schlussabrechnung für die Sanierungsarbeiten vorliegt.
+
+<sup>2</sup> Es können Teilzahlungen ausgerichtet werden.
+
+# 6 Schlussbestimmungen
+
+###### Artikel 22 Einsichtsrecht
+
+<sup>1</sup> Wer Finanzhilfen nach dieser Verordnung beansprucht oder erhalten hat, hat den zuständigen Behörden auf Verlangen alle erforderlichen Unterlagen offen zu legen.
+
+<sup>2</sup> Wird das Einsichtsrecht verweigert, können die Zusicherung oder Ausrichtung von Finanzhilfen abgelehnt und erbrachte Leistungen zurückgefordert werden.
+
+###### Artikel 23 Gebühren
+
+<sup>1</sup> Die Gebühren, die beim Vollzug dieser Verordnung erhoben werden, richten sich nach der Gebührenverordnung (RB 3.2512) und dem Gebührenreglement (RB 3.2521).
+
+###### Artikel 24 Verfahren
+
+<sup>1</sup> Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege (RB 2.2345).
+
+###### Artikel 25 Ausführungsrecht
+
+<sup>1</sup> Der Regierungsrat erlässt ein Reglement, das diese Verordnung näher ausführt.
+
+###### Artikel 26 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Verordnung vom 30. Juni 1971 betreffend Massnahmen zur Sanierung der Wohnverhältnisse in Berggebieten wird aufgehoben.
+
+###### Artikel 27 Übergangsbestimmungen
+
+<sup>1</sup> Für Projekte, die beim Inkrafttreten dieser Verordnung bereits genehmigt sind, gilt das bisherige Recht.
+
+###### Artikel 28 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung untersteht dem fakultativen Referendum. Artikel 15 Absatz 4 bedarf zu seiner Gültigkeit der Genehmigung durch den Bund[^8].
+
+<sup>2</sup> Sie tritt am 1. Januar 2008 in Kraft.
+
+AB 05.10.2007
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 24.09.2007 | 01.01.2008 | Erlass | Erstfassung | AB 05.10.2007 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 24.09.2007 | 01.01.2008 | Erstfassung | AB 05.10.2007 |
+
+[^1]: Volkswirtschaftsdirektion; siehe Organisationsreglement (RB 2.3322).
+[^2]: Vgl. Artikel 5 Buchstabe d und Artikel 9 KLWV (RB 60.1111).
+[^3]: Amt für Landwirtschaft; siehe Organisationsreglement (RB 2.3322).
+[^4]: Volkswirtschaftsdirektion; siehe Organisationsreglement (RB 2.3322).
+[^5]: Amt für Landwirtschaft; siehe Organisationsreglement (RB 2.3322).
+[^6]: Amt für Landwirtschaft; siehe Organisationsreglement (RB 2.3322).
+[^7]: Amt für Landwirtschaft; siehe Organisationsreglement (RB 2.3322).
+[^8]: Vom Bund genehmigt am 3. Januar 2008.
