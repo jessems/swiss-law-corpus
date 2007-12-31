@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.11"
 title: "Gemeindegesetz"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/122810/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/122830/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22123"
 format: "pdf"
 ---
@@ -56,16 +56,22 @@ aux syndicats de communes,
 
 h
 
-aux sections de communes et
+aux sections de communes, [Teneur du 17. 6. 2007]
 
 i
 
-aux corporations de digues.
+aux corporations de digues et [Teneur du 17. 6. 2007]
+
+k
+
+aux conférences régionales. [Introduite le 17. 6. 2007]
 
 2 Ces collectivités relèvent du droit public et sont dotées de la personnalité juridique.
-3 Les dispositions générales de la présente loi s'appliquent par analogie à toutes les collectivités de droit
+3 Sous réserve de prescriptions spéciales, les dispositions générales de la présente loi s'appliquent par
 
-communal, sous réserve de prescriptions spéciales.
+analogie à toutes les collectivités de droit communal énumérées à l'alinéa 1, lettres a à i. [Teneur du 17. 6.
+2007]
+
 Art. 3
 Autonomie
 1 L'autonomie communale est garantie. Son étendue est déterminée par le droit cantonal et le droit
@@ -81,10 +87,10 @@ Existence, territoire et biens
 ou en modifier le territoire. Le droit d'évocation du Grand Conseil est réservé. Les communes concernées
 doivent être entendues. [Teneur du 23. 6. 2004]
 3 La suppression ou la modification du territoire d'une commune nécessitent son accord.
+
 4 Le canton encourage la fusion de communes. Il peut en particulier y consacrer des ressources
 
 financières.
-
 2. Coopération intercommunale
 Art. 5
 Principe du libre choix
@@ -115,25 +121,6 @@ Obtention de subventions subordonnée à la coopération
 Le canton peut faire dépendre ses subventions à l'accomplissement de certaines tâches communales ou
 régionales d'une coopération entre les communes si cette dernière permet une efficacité accrue ou des
 économies et qu'elle est dans l'intérêt public.
-Art. 7
-Formes
-La coopération intercommunale peut revêtir les formes suivantes:
-a
-
-syndicat de communes,
-
-b
-
-rapport contractuel,
-
-c
-
-entreprise de droit public (établissement) ou
-
-d
-
-personne morale de droit privé.
-
 Art. 8
 Obligation de coopérer
 1 Si l'accomplissement efficace et économique des tâches l'exige, le Conseil-exécutif peut fixer aux
@@ -164,7 +151,6 @@ les grandes lignes de l'organisation ainsi que la nature et l'étendue des resso
 Art. 9
 Souveraineté organisationnelle
 Les communes fixent souverainement leur organisation dans les limites du droit supérieur.
-
 Art. 10
 Organes
 1 Les communes agissent par leurs organes.
@@ -245,6 +231,7 @@ Art. 16
 2 Elle ne peut se rapporter à plus d'un objet.
 
 Art. 17
+
 3. Initiatives non admissibles
 Le conseil communal invalide toute initiative contraire à la loi ou irréalisable.
 Art. 18
@@ -316,6 +303,7 @@ comptes, sauf prescription contraire du règlement d'organisation.
 facultative les affaires énoncées au 1er alinéa, lettres d à f.
 3.3 Parlement communal
 Art. 24
+
 1 Les communes peuvent instituer un parlement.
 2 Le règlement d'organisation fixe les compétences, le nombre des membres et la durée du mandat du
 
@@ -360,7 +348,6 @@ pas de prescriptions supérieures en la matière.
 et la composition.
 Art. 30
 Délégation de compétences décisionnelles
-
 Le règlement d'organisation fixe les conditions auxquelles la commune peut accorder à des membres
 individuels ou à des sections de commissions le pouvoir de décider de manière autonome sur des affaires
 ou dans des domaines déterminés.
@@ -447,6 +434,7 @@ peuvent pas simultanément siéger au parlement.
 4 Les communes peuvent prévoir d'autres incompatibilités dans leur règlement d'organisation.
 
 Art. 37
+
 Incompatibilités en raison de la parenté
 1 Ne peuvent faire partie ensemble du conseil communal
 
@@ -531,6 +519,7 @@ remplacement.
 l'exclusivité du droit de proposition. Si elle n'en fait pas usage, tous les groupes d'électeurs et d'électrices
 ont libre droit de proposition.
 Art. 42
+
 Droit des minorités 1. Principe
 La force de la minorité est calculée en fonction des suffrages de parti pour les élections au scrutin secret
 et en fonction des suffrages nominatifs pour les élections au scrutin ouvert.
@@ -602,7 +591,6 @@ Si un organe est élu par un autre organe, le droit de la minorité à la repré
 élire se détermine en fonction du nombre de suffrages de parti qu'elle a recueillis lors de la dernière
 constitution de l'organe électoral, et à défaut de suffrages de parti, selon la proportion du nombre de
 sièges de la minorité au sein de l'organe électoral par rapport au nombre total de sièges de ce dernier.
-
 Art. 45
 4. Extension du droit à la représentation
 Le règlement d'organisation de la commune peut étendre le droit des minorités à la représentation.
@@ -678,7 +666,6 @@ leurs tâches dans les limites du droit supérieur.
 appelés ordonnances.
 Art. 51
 Règlement d'organisation
-
 Le règlement d'organisation (règlement communal) fixe dans les grandes lignes l'organisation
 communale, les compétences et la participation du corps électoral.
 Art. 52
@@ -690,6 +677,7 @@ appartient au corps électoral ou, le cas échéant, au parlement communal.
 3 Si la commune doit adapter sa législation au droit supérieur et qu'elle ne dispose d'aucune latitude pour
 
 le faire, le conseil communal peut arrêter lui-même la modification.
+
 Art. 53
 Délégation
 1 Le corps électoral peut déléguer de ses compétences législatives au parlement ou au conseil
@@ -737,7 +725,6 @@ Dispositions pénales
 1 Les communes peuvent, dans leurs actes législatifs, prévoir des amendes pour en assurer l'application,
 
 pour autant qu'aucune disposition pénale fédérale ou cantonale ne s'y oppose.
-
 2 Le montant maximum de l'amende est de 5000 francs pour les infractions aux règlements et de 2000
 
 francs pour les infractions aux ordonnances.
@@ -748,6 +735,7 @@ Art. 59
 
 décision, le service communal compétent transmet le dossier au ou à la juge d'instruction.
 Art. 60
+
 3. Procédure pénale
 1 L'autorité de jugement informe la commune de l'issue de la procédure pénale.
 2 Le montant de l'amende est versé à la caisse communale.
@@ -819,6 +807,7 @@ les principes relatifs au financement.
 gestion financière des communes.
 Art. 67
 Participation à des institutions de droit privé
+
 Les communes peuvent faire partie d'institutions de droit privé.
 Art. 68
 Mandats à des tiers
@@ -876,7 +865,6 @@ bénéfice d'une habilitation.
 
 résultant de la violation intentionnelle ou par négligence de leur devoir.
 Art. 73
-
 Equilibre des finances
 1 Le budget est établi de manière à ce que les finances de la commune soient équilibrées.
 2 Un excédent de charges peut être budgété s'il est couvert par la fortune nette, ou si le découvert qui en
@@ -887,6 +875,7 @@ résulte peut vraisemblablement être compensé conformément à l'article 74.
 Art. 74
 Découvert du bilan
 1 Le découvert doit être amorti dans un délai de huit ans à compter de sa première inscription au bilan.
+
 2 Le découvert ne doit pas excéder un tiers du revenu annuel ordinaire des impôts.
 3 Si la commune budgète un excédent de charges qui ne peut pas être couvert par ses fonds propres, le
 
@@ -961,6 +950,7 @@ Art. 79
 Apurement du compte annuel
 L'approbation (apurement) du compte annuel des communes ressortit au préfet ou à la préfète en tant
 qu'autorité de surveillance.
+
 7. Responsabilités
 Art. 80
 Obligations des membres d'organes communaux et du personnel
@@ -1021,7 +1011,6 @@ Art. 83
 
 consulter le dossier, de requérir des moyens de preuve et de s'exprimer sur l'affaire. Pour le surplus, la loi
 sur la procédure et la juridiction administratives est applicable.
-
 2 Pendant la procédure de révocation, la personne concernée est suspendue dans l'exercice de ses
 
 fonctions.
@@ -1033,6 +1022,7 @@ Art. 84
 Responsabilité civile
 Les prescriptions relatives à la responsabilité du canton s'appliquent par analogie aux communes.
 8. Surveillance
+
 Art. 85
 Principe
 Les communes sont placées sous la surveillance du canton.
@@ -1093,7 +1083,6 @@ ordonner les mesures indispensables à la place des organes communaux défaillan
 d'autres mesures ou d'instituer une administration extraordinaire.
 Art. 90
 4. Mesures du Conseil-exécutif
-
 Le Conseil-exécutif peut, sur demande du service cantonal compétent ou d'office,
 a
 
@@ -1113,6 +1102,7 @@ Art. 91
 1 Lorsqu'une enquête de l'autorité de surveillance révèle une situation illicite, les frais de l'enquête et, le
 
 cas échéant, des autres mesures sont en règle générale mis à la charge de la commune.
+
 2 Si la situation illicite est imputable à des membres d'organes ou du personnel de la commune qui ont agi
 
 intentionnellement ou fait preuve de négligence grave, la commune peut mettre tout ou partie des frais à
@@ -1180,6 +1170,7 @@ Art. 97
 courir le jour qui suit l'assemblée communale ou le vote aux urnes, et pour tous les autres arrêtés,
 décisions et élections, le jour de leur notification ou de leur publication.
 Art. 98
+
 6. Obligation de contester
 1 Toute violation de prescriptions fixant une compétence ou une procédure lors d'une assemblée
 
@@ -1230,7 +1221,6 @@ Représentation de la commune
 Lorsque le recours vise un arrêté ou une élection émanant du corps électoral ou du parlement communal,
 le conseil communal représente la commune dans la procédure, à moins que le parlement ne fixe
 différemment sa représentation dans le cas de recours contre les arrêtés ou élections lui incombant.
-
 Art. 104
 Voies de droit internes à la commune
 Sauf disposition contraire du règlement d'organisation, l'organe communal compétent statue
@@ -1241,6 +1231,7 @@ En procédure de recours en matière communale, la commune n'a en règle génér
 remboursement de ses dépens.
 Art. 106
 Dispositions complémentaires
+
 Pour le surplus, les prescriptions de la loi sur la procédure et la juridiction administratives [RSB 155.21]
 sont applicables.
 Art. 107
@@ -1302,6 +1293,7 @@ commune qui ont le droit de vote en matière cantonale.
 
 bourgeois et bourgeoises qui résident hors de la commune.
 Art. 114
+
 3. Fortune
 1 Dans la gestion et l'administration de sa fortune ainsi que des revenus de cette dernière, la commune
 
@@ -1361,6 +1353,7 @@ l'assemblée bourgeoise.
 restent propriété de la bourgeoisie aussi longtemps que cette dernière ne décide pas leur transfert à la
 commune mixte.
 Art. 121
+
 Assemblée bourgeoise 1. Composition
 1 L'assemblée bourgeoise de la commune mixte se compose des bourgeois et bourgeoises domiciliés
 
@@ -1426,6 +1419,7 @@ n'en dispose autrement.
 
 Art. 127
 Droit de vote
+
 1 Le droit de vote est régi par les prescriptions dont se dotent les Eglises nationales.
 2 Si les Eglises nationales ne règlent pas le droit de vote dans leurs affaires intérieures, les dispositions
 
@@ -1479,7 +1473,6 @@ Statut juridique
 1 Dans le cadre des tâches qui lui sont attribuées, le syndicat de communes exerce les droits et assume
 
 les obligations des communes qui lui sont affiliées.
-
 2 Il peut percevoir des émoluments ou des contributions pour les tâches qu'il accomplit.
 3 Il ne peut percevoir aucun impôt.
 
@@ -1549,17 +1542,439 @@ l'aménagement des eaux.
 2 Le service cantonal compétent surveille notamment l'organisation et la gestion financière des
 
 corporations de digues.
-8. Dispositions transitoires et finales
-Art. 137
+8. Conférences régionales [Teneur du 17. 6. 2007]
+Art. 137 [Teneur du 17. 6. 2007]
+But, tâches, arrêtés [Teneur du 17. 6. 2007]
+1 Les conférences régionales sont destinées à favoriser l'accomplissement efficace des tâches incombant
+
+aux communes concernées.
+2 Elles accomplissent les tâches que leur délèguent le canton et les communes.
+3 Les arrêtés des conférences régionales sont contraignants.
+
+Art. 138 [Teneur du 17. 6. 2007]
+Création et dissolution [Teneur du 17. 6. 2007]
+1 Une conférence régionale est créée par un arrêté des communes et du corps électoral.
+2 Le Conseil-exécutif ordonne une votation populaire régionale sur la création d'une conférence régionale
+
+lorsque plusieurs communes le demandent. Il statue définitivement sur l'organisation de la votation.
+3 La conférence régionale décide sa dissolution lors d'une votation populaire régionale qu'elle a
+
+préalablement ordonnée.
+4 La création et la dissolution d'une conférence régionale requièrent la majorité des votants et celle des
+
+communes concernées.
+
+5 La procédure de votation est régie par les dispositions de la législation sur les droits politiques
+
+applicables par analogie. Le droit de vote appartient aux personnes domiciliées dans le périmètre
+concerné qui ont le droit de vote en matière cantonale.
+Art. 139 [Teneur du 17. 6. 2007]
+Périmètre [Teneur du 17. 6. 2007]
+1 Le Conseil-exécutif fixe le périmètre de chacune des conférences régionales par voie d'ordonnance. Il
+
+entend les communes au préalable.
+2 Une conférence régionale comprend toutes les communes du périmètre concerné. Les dispositions
+
+contraires de la législation spéciale sont réservées.
+3 Le Conseil-exécutif désigne les communes qui peuvent être simultanément membres de deux
+
+conférences régionales voisines (double affiliation).
+Art. 140 [Teneur du 17. 6. 2007]
+Coopération transfrontalière et recours à des tiers [Teneur du 17. 6. 2007]
+1 Le Conseil-exécutif règle au moyen de traités avec les cantons concernés l'affiliation de communes
+
+extracantonales à une conférence régionale bernoise ainsi que l'affiliation de communes bernoises à des
+organisations extracantonales.
+2 Pour le traitement d'affaires suprarégionales, les conférences régionales peuvent faire appel à des
+
+conférences régionales ou à des communes voisines ou les consulter. Elles ne leur accordent toutefois
+pas le droit de vote.
+Art. 141 [Teneur du 17. 6. 2007]
+Tâches
+1. Tâches obligatoires [Teneur du 17. 6. 2007]
+1 Les conférences régionales accomplissent en particulier les tâches obligatoires suivantes,
+
+conformément à la législation spéciale:
+a
+
+l'élaboration des plans directeurs régionaux, la planification coordonnée des transports et
+l'urbanisation, ainsi que leur harmonisation mutuelle,
+
+b
+
+l'encouragement des activités culturelles à l'échelle régionale, et
+
+c
+
+les tâches régionales découlant de la législation sur la politique régionale.
+
+2 La loi peut attribuer d'autres tâches obligatoires aux conférences régionales.
+
+Art. 142 [Teneur du 17. 6. 2007]
+2. Autres tâches [Teneur du 17. 6. 2007]
+1 Les communes peuvent déléguer d'autres tâches relevant de leur domaine de compétence aux
+
+conférences régionales.
+2 Les conférences régionales fixent par voie réglementaire les conditions du transfert des tâches, les
+
+modalités d'accomplissement de ces dernières ainsi que les conditions régissant l'affiliation et la sortie
+ultérieures de communes.
+3 Les communes délèguent des tâches en approuvant les règlements ad hoc. La délégation n'engage que
+
+les communes qui les ont approuvés.
+4 Le règlement désigne les objets qui sont soumis à la votation populaire facultative.
+
+Art. 143 [Introduit le 17. 6. 2007]
+Sous-conférences
+1 Des sous-conférences peuvent être créées au sein d'une conférence régionale.
+2 La législation spéciale peut prévoir l'appartenance à une sous-conférence de communes sises dans un
+
+périmètre voisin (sous-conférence élargie).
+3 Si la législation spéciale le prévoit, le règlement d'organisation peut confier l'accomplissement de tâches
+
+obligatoires à une sous-conférence.
+4 Une sous-conférence regroupe les communes qui ont approuvé la délégation des tâches concernées ou
+
+qui sont tenues d'accomplir les tâches obligatoires pour lesquelles elle a été constituée.
+5 Les dispositions relatives aux conférences régionales s'appliquent par analogie aux sous-conférences.
+
+Art. 144 [Introduit le 17. 6. 2007]
+Organisation
+1 Les organes d'une conférence régionale sont
+
+a
+
+le corps électoral,
+
+b
+
+les communes,
+
+c
+
+l'assemblée régionale,
+
+d
+
+le directoire,
+
+e
+
+le secrétariat,
+
+f
+
+l'organe de contrôle et
+
+g
+
+les commissions, dans la mesure où elles ont un pouvoir décisionnel.
+
+2 L'assemblée régionale désigne un président ou une présidente. Les autres membres du directoire sont
+
+des personnes siégeant à l'assemblée régionale.
+3 Au sein de la conférence régionale de Biel/Bienne-Seeland-Jura bernois, les débats ont lieu en
+
+allemand (ou en dialecte) et en français; ils sont traduits simultanément dans l'autre langue. Les
+documents faisant l'objet des délibérations doivent être disponibles dans les deux langues.
+4 Le Conseil-exécutif édicte un règlement d'organisation par voie d'ordonnance. Les conférences
+
+régionales peuvent adopter une réglementation contraire dans la mesure où l'ordonnance le permet. Cette
+réglementation est soumise à l'approbation du service cantonal compétent.
+Art. 145 [Introduit le 17. 6. 2007]
+Assemblée régionale
+1. Composition, droit de donner des instructions
+1 Les présidents et les présidentes des conseils communaux siègent à l'assemblée régionale. En cas
+
+d'empêchement, ils sont représentés par un autre membre du conseil communal désigné à cette fin de
+manière permanente.
+2 Le conseil communal peut donner des instructions contraignantes au représentant ou à la représentante
+
+de la commune au sein de l'assemblée.
+Art. 146 [Introduit le 17. 6. 2007]
+2. Compétences
+1 L'assemblée régionale est seule compétente pour
+
+a
+
+les objets mentionnés dans la législation spéciale,
+
+b
+
+l'approbation du budget, du compte annuel et des crédits d'engagement,
+
+c
+
+l'élection du directoire, des commissions et de l'organe de contrôle,
+
+d
+
+la constitution du secrétariat, sauf disposition contraire du règlement d'organisation.
+
+2 Elle est compétente, sous réserve de la votation populaire facultative (art. 150), pour
+
+a
+
+les objets mentionnés dans la législation spéciale;
+
+b
+
+la modification ou l'abrogation des règlements qui confient l'accomplissement d'autres tâches à la
+conférence régionale, pour autant qu'ils ne soumettent pas de telles décisions à la votation
+obligatoire, ainsi que
+
+c
+
+l'édiction ou la modification du règlement d'organisation (art. 144, al. 4).
+
+3 L'assemblée régionale arrête les décisions pour autant que cette compétence ne soit pas attribuée à un
+
+autre organe par des prescriptions de la Confédération, du canton ou de la conférence régionale.
+Art. 147 [Introduit le 17. 6. 2007]
+Commissions
+
+1 L'assemblée régionale peut instituer des commissions.
+2 Elle en fixe les tâches, les compétences, l'organisation et la composition. Les dispositions de la
+
+législation spéciale sont réservées.
+3 Le transfert de compétences décisionnelles aux commissions requiert une base dans le règlement
+
+d'organisation.
+4 En cas de besoin, les commissions peuvent instituer des sections (sous-commissions) et faire appel à
+
+des tiers (représentations du canton et des régions voisines, spécialistes, etc.). Les tiers ne disposent pas
+du droit de vote.
+Art. 148 [Introduit le 17. 6. 2007]
+Quorum et pondération des voix
+1 L'assemblée régionale décide valablement lorsque la majorité des voix est représentée.
+2 Les votations ont lieu à la majorité des voix représentées. L'alinéa 4 est réservé. Le règlement
+
+d'organisation fixe la procédure applicable aux élections.
+3 Le droit de vote des communes est fixé comme suit pour les élections et les votations:
+
+Taille démographique de la commune
+
+Voix
+
+Jusqu'à 1000 habitants et habitantes:
+
+1 voix
+
+Par tranche supplémentaire de 3000 habitants et
+habitantes ou fraction de tranche, en sus:
+
+1 voix
+
+4 Les règles ci-dessous s'appliquent à la prise de décisions au sein de l'assemblée régionale de la
+
+conférence régionale de Biel/Bienne-Seeland-Jura bernois:
+a
+
+Si un arrêté de l'assemblée régionale sur une affaire concernant principalement le Jura bernois
+ne réunit pas la majorité des voix exprimées par les communes du Jura bernois, il est possible de
+demander qu'une autre réglementation soit soumise au vote.
+
+b
+
+Pour pouvoir faire usage de ce droit de participation, dix communes du Jura bernois au moins
+doivent demander avant le vote que les voix soient comptées séparément.
+
+c
+
+La nouvelle décision est arrêtée à la majorité des voix représentées.
+
+Art. 149 [Introduit le 17. 6. 2007]
+Votation populaire régionale
+1 Font l'objet d’une votation populaire régionale
+
+a
+
+la création et la dissolution d'une conférence régionale,
+
+b
+
+les référendums ayant abouti, et
+
+c
+
+les initiatives.
+
+2 Les votations sur les objets mentionnés à l'alinéa 1 ont lieu à la majorité des votants et à la majorité des
+
+communes concernées.
+Art. 150 [Introduit le 17. 6. 2007]
+Référendum populaire et référendum des autorités
+1 Dans les 90 jours à compter de la publication, deux pour cent du corps électoral ou dix pour cent des
+
+communes du périmètre concerné peuvent exiger une votation régionale sur les arrêtés de l'assemblée
+régionale concernant
+a
+
+les objets mentionnés dans la législation spéciale;
+
+b
+
+la modification ou l'abrogation de règlements qui confient l'accomplissement d'autres tâches à la
+conférence régionale, ainsi que
+
+c
+
+l'édiction ou la modification du règlement d'organisation.
+
+2 Sauf réglementation contraire des communes, le conseil communal est compétent en matière de
+
+référendum des autorités.
+
+Art. 151 [Introduit le 17. 6. 2007]
+Initiative populaire et initiative des autorités
+1 Cinq pour cent du corps électoral ou vingt pour cent des communes peuvent exiger par le biais d'une
+
+initiative
+a
+
+un arrêté portant sur un objet mentionné dans la législation spéciale;
+
+b
+
+l'édiction, la modification ou l'abrogation de règlements qui confient l'accomplissement d'autres
+tâches à la conférence régionale;
+
+c
+
+l'édiction ou la modification du règlement d'organisation, et
+
+d
+
+la dissolution de la conférence régionale.
+
+2 Sauf réglementation contraire des communes, le conseil communal est compétent en matière d'initiative
+
+des autorités.
+3 L'initiative peut être conçue en termes généraux ou revêtir la forme d'un projet rédigé de toutes pièces;
+
+elle ne peut se rapporter à plus d'un objet et doit contenir une clause de retrait exempte de réserve ainsi
+que le nom des personnes habilitées à la retirer.
+4 Les initiatives doivent être déposées au secrétariat six mois au plus tard après le début de la collecte de
+
+signatures.
+5 Le directoire invalide toute initiative contraire à la loi ou irréalisable après avoir entendu le comité
+
+d'initiative.
+6 Le corps électoral est appelé à se prononcer sur les initiatives valables lorsqu'elles portent sur la
+
+dissolution d’une conférence régionale ou que l'assemblée régionale les a rejetées.
+Art. 152 [Introduit le 17. 6. 2007]
+Disposition commune
+1 L'assemblée régionale traite les référendums et les initiatives ayant abouti. Elle peut formuler des
+
+recommandations de vote à l'intention du corps électoral.
+2 Le directoire ordonne une votation populaire régionale dans les six mois à compter de la date du dépôt
+
+d'un référendum ou d'une initiative valables. Le droit de vote appartient aux personnes domiciliées dans le
+périmètre de la conférence régionale qui ont le droit de vote en matière cantonale.
+3 L'objet d'un référendum ou d'une initiative est approuvé à la majorité des votants et à la majorité des
+
+communes.
+4 La procédure de votation est régie par application analogique des dispositions de la législation sur les
+
+droits politiques.
+Art. 153 [Introduit le 17. 6. 2007]
+Rapport de gestion, droit à l'information et à la consultation
+1 Les conférences régionales rendent compte chaque année de leurs activités dans un rapport de gestion.
+
+Ce rapport est soumis directement aux parlements communaux, le cas échéant.
+2 Elles informent régulièrement le public de leurs activités et lui font part, à un stade précoce et de
+
+manière détaillée, des projets d'importance régionale.
+3 Avant d'adopter des projets importants, elles consultent les services cantonaux compétents, les
+
+communes et au besoin les autres collectivités de droit communal, les partis politiques organisés à
+l'échelle régionale ainsi que d'autres milieux intéressés. Elles consultent également les parlements
+communaux, le cas échéant.
+Art. 154 [Introduit le 17. 6. 2007]
+Finances
+1 Les conférences régionales gèrent leurs finances conformément aux dispositions applicables aux
+
+communes.
+2 Le directoire est responsable de la gestion financière.
+3 Les comptes sont vérifiés par un organe de contrôle indépendant.
+
+Art. 155 [Introduit le 17. 6. 2007]
+
+Financement et répartition des coûts
+1 Les frais administratifs liés à la gestion d'une conférence régionale sont répartis entre les communes
+
+membres en fonction de leur importance démographique.
+2 L'importance démographique est déterminée en application de l'article 7 de la loi du 27 novembre 2000
+
+sur la péréquation financière et la compensation des charges (LPFC) [RSB 631.1].
+3 Le canton accorde des subventions appropriées sous forme de subventions de base complétées par
+
+des subventions par habitant aux conférences régionales pour leurs frais administratifs. Les frais de
+traduction de la conférence régionale de Biel/Bienne-Seeland-Jura bernois donnent droit à des
+subventions majorées.
+4 Dans le domaine des tâches obligatoires, la répartition des coûts et le versement de subventions
+
+cantonales en faveur de projets sont régis par la législation spéciale.
+5 Dans le domaine des autres tâches déléguées par les communes, le financement et la répartition des
+
+coûts sont régis par voie réglementaire.
+Art. 156 [Introduit le 17. 6. 2007]
+1 Les décisions des organes d'une conférence régionale sont susceptibles de recours administratif
+
+conformément aux dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction administratives
+(LPJA) [RSB 155.21].
+2 Le recours en matière communale peut être formé contre
+
+a
+
+les actes législatifs d'une conférence régionale;
+
+b
+
+les élections et votations auxquelles procède un organe d'une conférence régionale ainsi que les
+arrêtés et décisions qu'il rend en matière d'élections et de votations;
+
+c
+
+les autres arrêtés des organes d'une conférence régionale, lorsqu'aucun autre moyen de droit
+n'est recevable contre ceux-ci.
+
+3 Le préfet ou la préfète de l'arrondissement administratif dans lequel la conférence régionale compte le
+
+plus d'habitants connaît des recours en matière communale.
+4 Pour le surplus, les articles 92 ss s'appliquent par analogie.
+
+Art. 157 [Introduit le 17. 6. 2007]
+Responsabilité
+1 La conférence régionale répond de ses engagements sur sa fortune. La responsabilité civile est régie
+
+par l'article 84.
+2 En cas de liquidation d'une conférence régionale, les communes membres répondent solidairement des
+
+engagements existant au moment de la dissolution.
+3 La liquidation incombe au directoire.
+4 Tout excédent de fortune ou de dettes est réparti entre les communes au pro rata des contributions
+
+qu'elles ont versées (art. 155, al. 1) au cours des deux dernières années.
+Art. 158 [Introduit le 17. 6. 2007]
+Surveillance
+1 Les conférences régionales sont placées sous la surveillance du canton.
+2 La surveillance cantonale incombe au préfet ou à la préfète compétente en vertu de l'article 156, alinéa
+
+3, à moins que des dispositions spéciales ne l'attribuent à d'autres services.
+3 Les articles 85 ss sont applicables par analogie.
+
+9. Dispositions transitoires et dispositions finales [Introduit le 17. 6. 2007]
+Art. 159 [Anciens articles 137 à 142]
 Equilibre des finances
 1 Le délai d'amortissement du découvert au sens de l'article 74 commence à courir dès l'entrée en vigueur
 
 de la présente loi.
-
 2 Le Conseil-exécutif établit dans un délai d'un an un plan d'assainissement contraignant avec toute
 
 commune ayant un découvert au moment de l'entrée en vigueur de la présente loi.
-Art. 138
+Art. 160 [Anciens articles 137 à 142]
 Adaptation des prescriptions communales
 1 Les communes adaptent leurs prescriptions à la présente loi dans un délai de cinq ans.
 2 L'interdiction de restreindre l'éligibilité par le biais des limites d'âge (art. 35, al. 4) est applicable dès
@@ -1567,7 +1982,7 @@ Adaptation des prescriptions communales
 l'entrée en vigueur de la réglementation. S'agissant des mandats au sein du conseil communal exercés à
 titre principal ou, s'ils occasionnent une charge de travail comparable, à titre accessoire, les communes
 adaptent leurs prescriptions dans un délai de trois ans. [Introduit le 23. 6. 2004]
-Art. 139
+Art. 161 [Anciens articles 137 à 142]
 Prescriptions du Conseil-exécutif
 1 Le Conseil-exécutif édicte les prescriptions nécessaires à l'exécution de la présente loi.
 2 Il édicte en particulier des prescriptions
@@ -1609,23 +2024,21 @@ concernant la conservation des documents importants.
 3 Il peut déléguer sa compétence législative selon l'alinéa 2, lettre c en totalité ou en partie à la Direction
 
 de la justice, des affaires communales et des affaires ecclésiastiques. [Introduit le 23. 6. 2004]
-Art. 140
+Art. 162 [Anciens articles 137 à 142]
 Modification d'actes législatifs
 Les actes législatifs suivants sont modifiés:
 1. Loi du 5 mai 1980 sur les droits politiques (LDP) [RSB 141.1]
 2. Loi du 19 mars 1992 sur l'école obligatoire (LEO) [RSB 432.210]
 3. Loi du 16 novembre 1989 sur la protection de l'air [RSB 823.1]
 4. Loi du 9 septembre 1975 sur le maintien de locaux d'habitation [RSB 853.1]
-5. Loi du 23 juin 1993 portant introduction de la loi fédérale sur l'assurance-vieillesse et
-survivants (LiLAVS) [RSB 841.11]
+5. Loi du 23 juin 1993 portant introduction de la loi fédérale sur l'assurance-vieillesse et survivants
+(LiLAVS) [RSB 841.11]
 6. Loi du 16 novembre 1989 sur les prestations complémentaires à l'assurance-vieillesse,
 survivants et invalidité (LPCC) [RSB 841.31]
 7. Loi du 1er décembre 1996 sur le repos pendant les jours fériés officiels [RSB 555.1]
-8. Loi du 17 avril 1966 sur la projection des films [Abrogée le 14. 4. 2003 (ROB 03–121); RSB
-935.41]
-
+8. Loi du 17 avril 1966 sur la projection des films [Abrogée le 14. 4. 2003 (ROB 03–121); RSB 935.41]
 9. Loi du 2 novembre 1993 sur l'information du public (Loi sur l'information; LIn) [RSB 107.1]
-Art. 141
+Art. 163 [Anciens articles 137 à 142]
 Abrogation d'actes législatifs
 Les actes législatifs suivants sont abrogés:
 a
@@ -1652,14 +2065,14 @@ f
 
 décret du 9 janvier 1919 concernant le pouvoir répressif des communes.
 
-Art. 142
+Art. 164 [Anciens articles 137 à 142]
 Entrée en vigueur
 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
 Berne, 16 mars 1998
 Au nom du Grand Conseil,
 le président: Seiler
 le chancelier: Nuspliger
-ACE No 1972 du 2 septembre 1998:
+ACE no 1972 du 2 septembre 1998:
 entrée en vigueur le 1er janvier 1999
 Appendice
 16.3.1998 L
@@ -1672,3 +2085,14 @@ ROB 05–45 (art. 117); L sur le personnel (LPers); en vigueur dès le 1. 7. 200
 8.9.2005 L
 ROB 06–39; L concernant l'adaptation de lois à la législation fédérale sur le partenariat enregistré entre
 personnes du même sexe; en vigueur dès le 1. 1. 2007
+17.6.2007 L
+ROB 07–103; en vigueur dès le 1. 1. 2008
+ACE no 1764 du 24 octobre 2007:
+1. Les modifications de la Constitution cantonale du 6 juin 1993 (ConstC, RSB 101.1) et de la loi du
+16 mars 1998 sur les communes (LCo, RSB 170.11) décidées par le corps électoral du canton
+de Berne le 17 juin 2007 entrent en vigueur le 1er janvier 2008, sous réserve du chiffre 2.
+2. L’article 141, alinéa 1, lettre c LCo et l’article 5a de la loi cantonale du 16 juin 1997 sur l’aide aux
+investissements dans les régions de montagne (LCIM, RSB 902.1) entreront en vigueur à une
+date ultérieure, sur la base d’un arrêté du Conseil-exécutif distinct.
+3. Le Conseil-exécutif peut, par voie d’arrêté, déclarer l’article 141, alinéa 1, lettre c LCo et l’article
+5a LCIM applicables de manière anticipée à une conférence régionale précise.
