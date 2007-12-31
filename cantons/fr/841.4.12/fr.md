@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "841.4.12"
 title: "Beschluss betreffend Inkraftsetzung und Einführung des Bundesgesetzes vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/20922/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/20923/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4785"
 format: "pdf"
 ---
@@ -53,6 +53,7 @@ législation fédérale et cantonale en matière de prévoyance professionnelle.
 2 Elle tient le registre de la prévoyance professionnelle.
 Art. 3
 1 Les organes des institutions de prévoyance font parvenir chaque année à
+
 l’autorité de surveillance, et dans les délais fixés par elle, un rapport
 annuel d’activité accompagné des pièces nécessaires au contrôle de la
 gestion et de la situation financière et actuarielle de l’institution.
@@ -61,19 +62,28 @@ actuarielles des institutions de prévoyance.
 3 Les décisions de l’autorité de surveillance sont sujettes à recours
 conformément aux dispositions du droit fédéral.
 Art. 3a
-1 Le Tribunal administratif connaît des contestations au sens de l’article 73
+1 Le Tribunal cantonal connaît des contestations au sens de l’article 73
+
 LPP.
+
 2 Sous réserve des dispositions du droit fédéral, la procédure est régie par
+
 le code de procédure et de juridiction administrative.
 Art. 4
+
 1 La poursuite des infractions pénales prévue aux articles 75 à 78 LPP a
+
 lieu conformément au code de procédure pénale.
-2 L’autorité de surveillance est compétente pour prononcer l’amende
+L’autorité de surveillance est compétente pour prononcer l’amende
 d’ordre prévue à l’article 79 LPP. L’amende est fixée entre 50 et 2000
 francs.
+
+2
+
 Art. 5
 1 Cet arrêté entre en vigueur le 1er janvier 1984.
 2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
+
 imprimé en livrets.
 
 Approbation
