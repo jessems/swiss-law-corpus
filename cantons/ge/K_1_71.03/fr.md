@@ -1,17 +1,19 @@
 ---
 jurisdiction: "GE"
 number: "K 1 71.03"
-title: "Règlement fixant les émoluments pour les prestations du service cantonal de géologie liées à la gestion du cadastre des sites pollués"
+title: "Règlement fixant les émoluments pour les prestations du service de géologie, sols et déchets liées à la gestion du cadastre des sites pollués"
 lang: "fr"
-version: "2006-02-28"
-source: "https://www.lexfind.ch/tolv/177896/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/177900/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31652"
 format: "pdf"
 ---
 
 Règlement fixant les émoluments pour les
-prestations du service cantonal de géologie liées
-à la gestion du cadastre des sites pollués
+prestations du service de géologie, sols et
+déchets liées à la gestion du cadastre des sites
+pollués(2)
+(REmGéol)
 
 K 1 71.03
 
@@ -25,8 +27,8 @@ vu l’article 18 de la loi d’application de la législation fédérale sur le
 arrête :
 
 Chapitre I Dispositions générales
-Art. 1 Compétence
-Le service cantonal de géologie (ci-après : le service) perçoit les émoluments fixés par le présent règlement.
+Art. 1 (2) Compétence
+Le service de géologie, sols et déchets (ci-après : service) perçoit les émoluments fixés par le présent règlement.
 Art. 2 Champ d’application
 1 Le présent règlement régit les émoluments requis pour les prestations du service concernant la gestion du cadastre des sites pollués.
 2 Est notamment réputée prestation au sens de ce règlement :
@@ -68,38 +70,28 @@ b) 1 F par page dès la onzième page.
 Art. 10 Extraits du cadastre des sites pollués
 L’émolument perçu pour un extrait du cadastre des sites pollués est fixé à 20 F. Celui-ci peut être soit retiré au guichet public du service, soit envoyé par courrier.
 Art. 11 Etudes, déplacements sur site, rapports et données statistiques
-1 Les émoluments pour les cas se reportant à l’article 2, alinéa 2, lettres c, d, e et f sont perçus lorsqu’une opération exige plus d’une heure de travail, d’étude, de recherche ou
+1 Les émoluments pour les cas se reportant à l’article 2, alinéa 2, lettres c, d, e et f, sont perçus lorsqu’une opération exige plus d’une heure de travail, d’étude, de recherche ou
 d’établissement de rapport.
 2 Les tarifs sont alors fixés conformément à la fonction de la personne chargée de ce travail, soit :
-a)
-
-intervention du directeur du service
+a) intervention du directeur du service
 par heure
 
-b)
+135 F
 
-115
-
-intervention d’un ingénieur-technicien
+b) intervention d’un géologue
 par heure
 
-d)
+115 F
 
-135
-
-intervention d’un géologue
+c) intervention d’un ingénieur-technicien
 par heure
 
-c)
+95 F
 
-F
-
-95
-
-intervention d’un assistant administratif, secrétaire
+d) intervention d’un assistant administratif, secrétaire
 par heure
 
-80
+80 F
 
 3 Les émoluments fixés à l’alinéa 2 s’appliquent à la première heure.
 4 Le service peut exiger des personnes ou des propriétaires de sites pollués ou potentiellement pollués, responsables de l’état de fait ayant rendu nécessaire l’intervention du service, le
@@ -111,7 +103,6 @@ Art. 12 Cas spéciaux, mandats
 Le service peut réduire ou remettre les émoluments si un particulier, une haute école ou une université a besoin de prestations pour exécuter une tâche qui lui a été confiée :
 a) par le Conseil d’Etat ou avec l’accord du Conseil d’Etat,
 b) par l’administration cantonale,
-
 c) par les administrations communales.
 
 Chapitre IV Voies de recours
@@ -131,16 +122,19 @@ Date d'adoption Entrée en vigueur
 
 K 1 71.03
 
-R fixant les émoluments pour les prestations du service cantonal de géologie liées à la gestion du
-cadastre des sites pollués
+R fixant les émoluments pour les prestations du service de géologie, sols et déchets liées à la gestion
+du cadastre des sites pollués
 
 14.09.2005
 
 22.09.2005
 
 28.02.2006
+16.01.2008
 
 28.02.2006
+01.01.2008
 
-Modification :
+Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (13)
+2. n.t. : intitulé du règlement, 1
