@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.250"
 title: "Verordnung über die schriftliche Mitteilung von Strafentscheiden"
 lang: "it"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/48152/it"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/48159/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9063"
 format: "pdf"
 ---
@@ -18,13 +18,11 @@ Art.
 Procedura penale per gli adulti
 1
 
-Procedura ordinaria e
-procedura dei mandati penali
+Procedura ordinaria e procedura dei mandati penali
 
-2 I presidenti di circolo, i presidenti dei tribunali distrettuali, le commissioni dei tribunali distrettuali, i tribunali distrettuali, il
+2 I presidenti di circolo, i presidenti dei tribunali distrettuali, le commissioni dei tribunali distrettuali, i tribunali distrettuali e
 
-presidente del Tribunale cantonale, la Camera di gravame, la Commissione del tribunale cantonale e il Tribunale
-cantonale comunicano i loro mandati, sentenze e decreti penali nel seguente modo:
+il Tribunale cantonale comunicano i loro mandati, sentenze e decreti penali nel seguente modo:
 1. in testo completo:
 a)
 
@@ -116,10 +114,9 @@ o)
 
 alla legislazione sulla protezione degli animali, sulle epizoozie, sui medicamenti per uso veterinario e sulle derrate
 alimentari;
+p)
 
 19 all'Ufficio per l'agricoltura e la geoinformazione tutte le decisioni relative a infrazioni alla legislazione
-
-p)
 
 sull'agricoltura.
 2.
@@ -134,7 +131,7 @@ b)
 
 21 all'Ufficio quale autorità esecutiva: immediatamente dopo la condanna tutte le decisioni nelle quali secondo gli
 
-articoli 56-65 CP 22 sono state disposte una misura o l'esecuzione immediata della pena;
+articoli 56–65 CP 22 sono state disposte una misura o l'esecuzione immediata della pena;
 c)
 
 23 alla vittima e al danneggiato rispettivamente al suo rappresentante legale;
@@ -182,28 +179,29 @@ Art.
 
 Appello
 
-1 La Commissione del tribunale cantonale comunica le decisioni d'appello all'autorità inferiore e del resto a norma degli
+1
 
-articoli 1 e 2.
+31 Il Tribunale cantonale comunica le decisioni d'appello all'autorità inferiore e del resto a norma degli articoli 1 e 2.
+
 2
 
-31 L'autorità d'appello comunica in estratto mediante modulo alla Procura pubblica per la trasmissione al servizio di
+32 L'autorità d'appello comunica in estratto mediante modulo alla Procura pubblica per la trasmissione al servizio di
 
 coordinamento cantonale per il casellario giudiziale tutte le sue decisioni che sono state oggetto d'appello nella
 designazione della colpa o della pena.
 Art.
 II.
 
-4 32
+4 33
 Procedura penale per i fanciulli e gli adolescenti
 
 Art.
 
-5 33
+5 34
 
 Art.
 
-6 34
+6 35
 
 Procedura ordinaria e procedura dei mandati penali
 
@@ -217,29 +215,29 @@ rappresentanti legali, al difensore e in tre esemplari al Magistrato dei minoren
 
 per l'esecuzione giudiziaria tutte le decisioni concernenti pene o misure da eseguire. In caso di revoca della sospensione
 condizionale di una multa o di una pena privativa della libertà decisa da un tribunale di fuori Cantone giusta l'articolo 31
-DPMin 35 la decisione si deve comunicare a questa autorità giudiziaria per la trasmissione alla competente autorità
+DPMin 36 la decisione si deve comunicare a questa autorità giudiziaria per la trasmissione alla competente autorità
 esecutiva.
-4 Sulla base del diritto federale (art. 366 cpv. 3 CP 36 ) il Magistrato dei minorenni e le commissioni dei tribunali
+4 Sulla base del diritto federale (art. 366 cpv. 3 CP 37 ) il Magistrato dei minorenni e le commissioni dei tribunali
 
 distrettuali quali tribunali dei minorenni comunicano alla Procura pubblica le loro sentenze in estratto, tramite modulo
 all'indirizzo del servizio di coordinamento cantonale per il casellario giudiziale.
-
-5 37 Del resto si applicano per analogia le norme dell'articolo 1 numero 1 lettere d)-l) e numero 2 (senza le lett. a) e b)) o
+5 38 Del resto si applicano per analogia le norme dell'articolo 1 numero 1 lettere d)-l) e numero 2 (senza le lett. a) e b)) o
 
 numero 3 lettera b).
-Art.
 
-7
+7 39
+
+Art.
 
 Appello
 
-1 La Camera dei minorenni del Tribunale cantonale comunica le sue decisioni all'autorità giudiziaria che ha preso la
+1 Il Tribunale cantonale comunica le sue decisioni all'autorità giudiziaria che ha preso la decisione impugnata, e del resto
 
-decisione impugnata, e del resto a norma degli articoli 5 e 6.
-2 La Camera dei minorenni comunica in estratto alle Procura pubblica, per la trasmissione al funzionario del casellario
+a norma dell'articolo 6.
+2 Esso comunica in estratto alla Procura pubblica, per la trasmissione al servizio di coordinamento cantonale per il
 
-giudiziale, tutte le sue decisioni concernenti sentenze che sono state oggetto d'appello nella designazione della colpa o
-della pena, se si verificano i presupposti dell'articolo 6 capoverso 4.
+casellario giudiziale, tutte le sue decisioni concernenti sentenze che sono state oggetto d'appello nella designazione
+della colpa o della pena, se si verificano i presupposti dell'articolo 6 capoverso 4.
 III.
 
 Disposizioni comuni
@@ -251,7 +249,7 @@ Art.
 
 Modo di spedizione
 
-38 Le decisioni penali sono da comunicare al giudicato, ai suoi rappresentanti legali e all'attore adesivo con
+40 Le decisioni penali sono da comunicare al giudicato, ai suoi rappresentanti legali e all'attore adesivo con
 
 raccomandata o nella forma d'invio di un atto giudiziario. Le altre comunicazioni si possono fare con la posta ordinaria..
 2 La spedizione di una decisione si effettua impostandola contemporaneamente per tutti i destinatari.
@@ -271,14 +269,17 @@ Art.
 
 Competenza
 
-1 I presidenti dei tribunali e i competenti giudici unici devono provvedere alla giusta comunicazione delle decisioni.
+41 I presidenti delle camere rispettivamente i competenti giudici unici devono provvedere alla giusta comunicazione
+delle decisioni.
+1
+
 2
 
-39 La compilazione secondo l'articolo 1 numero 3 può anche essere delegata all'attuario del tribunale.
+42 La compilazione secondo l'articolo 1 numero 3 può anche essere delegata all'attuario del tribunale.
 
 3
 
-40 Quando la Procura pubblica constata che non sono state fatte singole comunicazioni prescritte, essa è competente
+43 Quando la Procura pubblica constata che non sono state fatte singole comunicazioni prescritte, essa è competente
 
 a intimare all'ufficio negligente di provvedervi.
 Art.
@@ -295,7 +296,8 @@ CSC 350.000
 
 2
 
-Testo giusta DG del 27 mar. 2000
+Testo giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
+sull'organizzazione giudiziaria art. 1, n. 6, AGS 2007, FUC 1049; entrato in vigore il 1° gen. 2008
 
 3
 
@@ -359,7 +361,7 @@ Abrogazione giusta DG del 10 dic. 2002
 
 17
 
-Testo giusta DG del 12 dic. 2006; entrato in vigore il 1° gen. 2007
+Testo giusta DG del 12 dic. 2006; entrato in vigore il 1° gen. 2008
 
 18
 
@@ -420,12 +422,12 @@ sull'organizzazione giudiziaria art. 1, n. 6; AGS 2007, FUC 1050; entrato in vig
 31
 
 Testo giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
-sull'organizzazione giudiziaria art. 1, n. 6; AGS 2007, FUC 1050; entrato in vigore il 1° apr. 2007
+sull'organizzazione giudiziaria art. 1, n. 6, AGS 2007, FUC 1050; entrato in vigore il 1° gen. 2008
 
 32
 
-Abrogazione giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
-sull'organizzazione giudiziaria art. 1, n. 6; AGS 2007, FUC 1050; entrata in vigore il 1° apr. 2007
+Testo giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
+sull'organizzazione giudiziaria art. 1, n. 6; AGS 2007, FUC 1050; entrato in vigore il 1° apr. 2008
 
 33
 
@@ -434,32 +436,47 @@ sull'organizzazione giudiziaria art. 1, n. 6; AGS 2007, FUC 1050; entrata in vig
 
 34
 
+Abrogazione giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
+sull'organizzazione giudiziaria art. 1, n. 6; AGS 2007, FUC 1050; entrata in vigore il 1° apr. 2007
+
+35
+
 Testo della nota marginale e dei capoversi 1 - 4 giusta ordinanza governativa sull'adeguamento e sull'abrogazione di
 ordinanze governative alla legge sull'organizzazione giudiziaria art. 1, n. 6; AGS 2007, FUC 1050; entrato in vigore il 1°
 apr. 2007
 
-35
+36
 
 RS 311.1
 
-36
+37
 
 RS 311.0
 
-37
+38
 
 Testo giusta DG del 27 ott. 1998
 
-38
+39
+
+Testo giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
+sull'organizzazione giudiziaria art. 1, n. 6, AGS 2007, FUC 1051; entrato in vigore il 1° gen. 2008
+
+40
 
 Testo giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
 sull'organizzazione giudiziaria art. 1, n. 6; AGS 2007, FUC 1051; entrato in vigore il 1° apr. 2007
 
-39
+41
+
+Testo giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
+sull'organizzazione giudiziaria art. 1, n. 6, AGS 2007, FUC 1051; entrato in vigore il 1° gen. 2008
+
+42
 
 Introduzione giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
 sull'organizzazione giudiziaria art. 1, n. 6; AGS 2007, FUC 1051; entrata in vigore il 1° apr. 2007
 
-40
+43
 
 Nuova numerazione dei capoversi in seguito all'introduzione del capoverso 2 - finora capoverso 2

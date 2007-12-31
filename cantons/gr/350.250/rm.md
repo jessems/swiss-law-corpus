@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.250"
 title: "Verordnung über die schriftliche Mitteilung von Strafentscheiden"
 lang: "rm"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/48152/rm"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/48159/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9063"
 format: "pdf"
 ---
@@ -13,20 +13,17 @@ format: "pdf"
 sa basond sin l'art. 227 PP 1
 relaschada da la regenza ils 24 da favrer 1975
 I.
-
-Procedura penala per persunas creschidas
-
 Art.
 
+Procedura penala per persunas creschidas
 1
 
 Procedura ordinaria e procedura da mandat penal
 
-2 Las presidentas cirquitalas ed ils presidents cirquitals, las presidentas ed ils presidents da las dretgiras districtualas,
+2 Las presidentas cirquitalas ed ils presidents cirquitals, las presidentas ed ils presidents da la dretgira districtuala, las
 
-las giuntas da las dretgiras districtualas, las dretgiras districtualas, la presidenta u il president da la dretgira chantunala,
-la chombra da recurs, la giunta da la dretgira chantunala e la dretgira chantunala communitgeschan lur mandats penals,
-lur sentenzias e lur conclus en chaussas penalas sco suonda:
+giuntas da la dretgira districtuala, las dretgiras districtualas e la dretgira chantunala communitgeschan lur mandats
+penals, lur sentenzias e lur conclus en chaussas penalas sco suonda:
 1. en emissiun cumpletta:
 a)
 
@@ -177,33 +174,34 @@ l'accusada penala u a l'accusà penal, sco er a la procura publica.
 
 dispositiv. Dal rest vegnan applitgadas correspundentamain las disposiziuns da l'artitgel 1 cifras 1 e 3.
 Art.
+1
 
 3
 
 Procedura d'appellaziun
 
-1 Las decisiuns ch'èn vegnidas prendidas en la procedura d'appellaziun vegnan communitgadas da la giunta da la
+30 Las decisiuns ch'èn vegnidas prendidas en la procedura d'appellaziun vegnan communitgadas da la dretgira
 
-dretgira chantunala a l'instanza precedenta, e plinavant a norma dals artitgels 1 e 2.
+chantunala a l'instanza precedenta, e plinavant a norma dals artitgels 1 e 2.
 2
 
-30 L'instanza d'appellaziun communitgescha a la procura publica tut sias decisiuns ch'èn vegnidas contestadas cun
+31 L'instanza d'appellaziun communitgescha a la procura publica tut sias decisiuns ch'èn vegnidas contestadas cun
 
 l'appellaziun en la sentenzia da culpaivladad u en la sentenzia penala, e quai cun agid d'in formular per mauns dal post
 da coordinaziun dal register penal chantunal.
 Art.
 II.
 
-4 31
+4 32
 Procedura penala per giuvenils
 
 Art.
 
-5 32
+5 33
 
 Art.
 
-6 33
+6 34
 
 Procedura ordinaria e procedura da mandat penal
 
@@ -219,46 +217,45 @@ exemplars a la procuratura u al procuratur per giuvenils.
 
 communitgeschan a l'uffizi per l'execuziun giudiziala tut las decisiuns, en las qualas igl èn vegnids pronunziads chastis u
 mesiras che ston vegnir exequids. En cas che l'execuziun cundiziunada d'ina multa u d'ina privaziun da la libertad d'ina
-dretgira extrachantunala tenor l'artitgel 31 DPG 34 vegn revocada, sto la decisiun vegnir communitgada a questa
+dretgira extrachantunala tenor l'artitgel 31 DPG 35 vegn revocada, sto la decisiun vegnir communitgada a questa
 instanza giudiziala per mauns da l'autoritad executiva cumpetenta.
 
 4 La procuratura u il procuratur per giuvenils e las giuntas da las dretgiras districtualas sco dretgiras per giuvenils
 
-communitgeschan – en l'extract cun in formular – a norma dal dretg federal (art. 366 al. 3 CP 35 ) lur sentenzias a la
+communitgeschan – en l'extract cun in formular – a norma dal dretg federal (art. 366 al. 3 CP 36 ) lur sentenzias a la
 procura publica per mauns dal post da coordinaziun dal register penal chantunal.
-36 Las disposiziuns da l'artitgel 1 cifra 1 literas d, e ed l e cifra 2 literas c ed e vegnan dal rest applitgadas confurm al
+37 Las disposiziuns da l'artitgel 1 cifra 1 literas d, e ed l e cifra 2 literas c ed e vegnan dal rest applitgadas confurm al
 senn.
 5
 
 Art.
 
-7
+7 38
 
 Procedura d'appellaziun
 
-1 La chombra penala per giuvenils da la dretgira chantunala communitgescha sias decisiuns a l'instanza giudiziala che
+1 La dretgira chantunala communitgescha sias decisiuns a l'instanza giudiziala che ha prendì la decisiun contestada, e
 
-ha prendì la decisiun contestada, e plinavant a norma dals artitgels 5 e 6.
-2 La chombra penala per giuvenils communitgescha en l'extract a la procura publica per mauns da la manadra u dal
+plinavant a norma da l'artitgel 6.
+2 En l'extract communitgescha ella a la procura publica – per mauns dal post da coordinaziun dal register penal
 
-manader dal register penal tut sias decisiuns che concernan sentenzias ch'èn vegnidas contestadas cun l'appellaziun en
-la sentenzia da culpaivladad u en la sentenzia penala, uschenavant che las premissas correspundan a l'artitgel 6 alinea
-4.
+chantunal – tut sias decisiuns che concernan sentenzias ch'èn vegnidas contestadas cun l'appellaziun en la sentenzia
+da culpaivladad u en la sentenzia penala, uschenavant che las premissas da l'artitgel 6 alinea 4 èn ademplidas.
 III.
 
 Disposiziuns communablas
 
 Art.
-1
 
 8
 
 Furma da consegna
 
-37 Las decisiuns penalas ston vegnir tramessas a la persuna giuditgada, a sias represchentantas legalas u a ses
-
+39 Las decisiuns penalas ston vegnir tramessas a la persuna giuditgada, a sias represchentantas legalas u a ses
 represchentants legals ed a l'accusadra u a l'accusader d'adesiun per posta recumandada u en furma da la consegna
 d'ina acta giudiziala. Las ulteriuras communicaziuns pon vegnir tramessas per posta normala.
+1
+
 2 Las spediziuns ston vegnir messas sin posta per tut las adressatas e per tut ils adressats d'ina decisiun il medem
 
 mument.
@@ -275,19 +272,20 @@ Tar persunas che han engaschà ina defensura u in defensur respectivamain in rep
 represchentant legal en la procedura, succeda la communicaziun a quella u a quel en dus exemplars, er per mauns da la
 persuna represchentada.
 Art.
+1
 
 10
 
 Cumpetenza
 
-1 Las presidentas ed ils presidents da las dretgiras respectivamain las derschadras singulas cumpetentas ed ils
+40 Las parsuras ed ils parsuras da las dretgiras respectivamain las derschadras singulas cumpetentas ed ils
 
-derschaders singuls cumpetents ston procurar che las decisiuns vegnian communitgadas correctamain.
+derschaders singuls cumpetents ston procurar per la communicaziun correcta da las decisiuns.
 2
 
-38 L'emissiun tenor l'artitgel 1 cifra 3 po er vegnir surdada a l'actuara u a l'actuar da la dretgira.
+41 L'emissiun tenor l'artitgel 1 cifra 3 po er vegnir surdada a l'actuara u a l'actuar da la dretgira.
 
-39 Sche la procura publica constatescha che singulas communicaziuns prescrittas n'èn betg succedidas, è ella
+42 Sche la procura publica constatescha che singulas communicaziuns prescrittas n'èn betg succedidas, è ella
 autorisada d'ordinar a l'uffizi pertutgà da prender suenter quai ch'è vegnì tralaschà.
 3
 
@@ -305,7 +303,8 @@ DG 350.000
 
 2
 
-versiun tenor CR dals 27 da mars 2000
+versiun tenor l'art. 1 cifra 6 da l'ordinaziun da la regenza davart l'adattaziun e l'aboliziun d'ordinaziuns da la regenza a la
+lescha davart la giurisdicziun administrativa; CUL 2007, FUC 1049; entrà en vigur il 1. da schaner 2008
 
 3
 
@@ -369,7 +368,7 @@ abolì tenor CR dals 10 da december 2002
 
 17
 
-versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
+versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2008
 
 18
 
@@ -428,12 +427,12 @@ la lescha davart la giurisdicziun administrativa; CUL 2007, FUC 1050; entrà en 
 30
 
 versiun tenor l'art. 1 cifra 6 da l'ordinaziun da la regenza davart l'adattaziun e l'aboliziun d'ordinaziuns da la regenza a
-la lescha davart la giurisdicziun administrativa; CUL 2007, FUC 1050; entrà en vigur il 1. d'avrigl 2007
+la lescha davart la giurisdicziun administrativa; CUL 2007, FUC 1050; entrà en vigur il 1. da schaner 2008
 
 31
 
-abolì tenor l'art. 1 cifra 6 da l'ordinaziun da la regenza davart l'adattaziun e l'aboliziun d'ordinaziuns da la regenza a la
-lescha davart la giurisdicziun administrativa; CUL 2007, FUC 1050; entrà en vigur il 1. d'avrigl 2007
+versiun tenor l'art. 1 cifra 6 da l'ordinaziun da la regenza davart l'adattaziun e l'aboliziun d'ordinaziuns da la regenza a
+la lescha davart la giurisdicziun administrativa; CUL 2007, FUC 1050; entrà en vigur il 1. d'avrigl 2007
 
 32
 
@@ -442,32 +441,47 @@ lescha davart la giurisdicziun administrativa; CUL 2007, FUC 1050; entrà en vig
 
 33
 
+abolì tenor l'art. 1 cifra 6 da l'ordinaziun da la regenza davart l'adattaziun e l'aboliziun d'ordinaziuns da la regenza a la
+lescha davart la giurisdicziun administrativa; CUL 2007, FUC 1050; entrà en vigur il 1. d'avrigl 2007
+
+34
+
 versiun da la marginala e dals al. 1 – 4 tenor l'art. 1 cifra 6 da l'ordinaziun da la regenza davart l'adattaziun e l'aboliziun
 d'ordinaziuns da la regenza a la lescha davart la giurisdicziun administrativa; CUL 2007, FUC 1050; entrà en vigur il
 1. d'avrigl 2007
 
-34
+35
 
 CS 311.1
 
-35
+36
 
 CS 311.0
 
-36
+37
 
 versiun tenor CR dals 27 d'october 1998
 
-37
+38
+
+versiun tenor l'art. 1 cifra 6 da l'ordinaziun da la regenza davart l'adattaziun e l'aboliziun d'ordinaziuns da la regenza a
+la lescha davart la giurisdicziun administrativa; CUL 2007, FUC 1051; entrà en vigur il 1. da schaner 2008
+
+39
 
 versiun tenor l'art. 1 cifra 6 da l'ordinaziun da la regenza davart l'adattaziun e l'aboliziun d'ordinaziuns da la regenza a
 la lescha davart la giurisdicziun administrativa; CUL 2007, FUC 1051; entrà en vigur il 1. d'avrigl 2007
 
-38
+40
+
+versiun tenor l'art. 1 cifra 6 da l'ordinaziun da la regenza davart l'adattaziun e l'aboliziun d'ordinaziuns da la regenza a
+la lescha davart la giurisdicziun administrativa; CUL 2007, FUC 1051; entrà en vigur il 1. da schaner 2008
+
+41
 
 integraziun tenor l'art. 1 cifra 6 da l'ordinaziun da la regenza davart l'adattaziun e l'aboliziun d'ordinaziuns da la
 regenza a la lescha davart la giurisdicziun administrativa; CUL 2007, FUC 1051; entrà en vigur il 1. d'avrigl 2007
 
-39
+42
 
 nova numeraziun da l'alinea tras l'integraziun da l'alinea 2 – fin ussa alinea 2
