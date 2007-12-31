@@ -4,8 +4,8 @@ sr: "910.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198"
 title: "Ordonnance du 28 mai 1997 concernant la protection des appellations d'origine et des indications géographiques des produits agricoles, des produits agricoles transformés, des produits sylvicoles et des produits sylvicoles transformés (Ordonnance sur les AOP et les IGP)"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20040101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ concernant la protection des appellations d’origine
 et des indications géographiques des produits agricoles
 et des produits agricoles transformés
 (Ordonnance sur les AOP et les IGP)
-du 28 mai 1997 (Etat le 22 décembre 2003)
+du 28 mai 1997 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 14, al. 1, let. d, 16 et 177 de la loi du 29 avril 1998 sur l’agriculture
@@ -35,59 +35,75 @@ Principe
 des produits agricoles transformés qui sont inscrites dans le registre fédéral sont
 protégées.
 2 Elles ne peuvent être utilisées qu’aux conditions fixées par la présente ordonnance.
-3 Les appellations des vins sont régies par l’ordonnance du 7 décembre 1998 sur le
+Elles peuvent être utilisées par tout opérateur commercialisant des produits agricoles
+ou des produits agricoles transformés qui sont conformes au cahier des charges
+correspondant.3
+2bis Les denrées alimentaires issues de produits agricoles sont assimilées, à toutes les
+étapes de la transformation, aux produits agricoles transformés.4
+3 Les appellations de vins sont régies par l’ordonnance du 14 novembre 2007 sur le
 
-vin3.4
-Art. 2
+vin5.6
+
+RO 1997 1198
+1
+RS 910.1
+2
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4867).
+3
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6109).
+4
+Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6109).
+5
+RS 916.140
+6
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6109).
+
+1
+
+910.12
+Art. 27
+
+Agriculture
 
 Appellation d’origine
 
-1 Peut être enregistré comme appellation d’origine le nom d’une région ou d’un lieu
+1 Peut être enregistré comme appellation d’origine le nom d’une région, d’un lieu ou,
 
-qui sert à désigner un produit agricole ou un produit agricole transformé:
+dans des cas exceptionnels, d’un pays, qui sert à désigner un produit agricole ou un
+produit agricole transformé:
 a.
 
-originaire de cette région ou de ce lieu;
+originaire de cette région, de ce lieu ou de ce pays;
 
 b.
 
 dont la qualité ou les caractères sont dus essentiellement ou exclusivement
-au milieu géographique comprenant les facteurs naturels et les facteurs humains; et
+au milieu géographique comprenant les facteurs naturels et les facteurs
+humains; et
 
 c.
 
 qui est produit, transformé et élaboré dans une aire géographique délimitée.
 
-2 Les dénominations traditionnelles des produits agricoles qui remplissent les condi-
+2 Les dénominations traditionnelles des produits agricoles ou des produits agricoles
 
-tions fixées à l'al. 1 peuvent être enregistrées comme appellations d’origine.
-RO 1997 1198
-1
-RS 910.1
-2
-Nouvelle teneur selon le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4867).
-3
-RS 916.140
-4
-Nouvelle teneur selon le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4867).
-
-1
-
-910.12
-
-Agriculture
-
-Art. 3
+transformés qui remplissent les conditions fixées à l’al. 1 peuvent être enregistrées
+comme appellations d’origine.
+Art. 38
 
 Indication géographique
 
-Peut être enregistré comme indication géographique le nom d’une région ou d’un
-lieu qui sert à désigner un produit agricole ou un produit agricole transformé:
+1 Peut être enregistré comme indication géographique le nom d’une région, d’un lieu
+
+ou, dans des cas exceptionnels, d’un pays, qui sert à désigner un produit agricole ou
+un produit agricole transformé:
 a.
 
-originaire de cette région ou de ce lieu;
+originaire de cette région, de ce lieu ou de ce pays;
 
 b.
 
@@ -98,6 +114,10 @@ c.
 
 qui est produit, transformé ou élaboré dans une aire géographique délimitée.
 
+2 Les dénominations traditionnelles des produits agricoles ou des produits agricoles
+
+transformés qui remplissent les conditions fixées à l’al. 1 peuvent être enregistrées
+comme indications géographiques.
 Art. 4
 
 Nom générique
@@ -108,17 +128,26 @@ tion géographique.
 2 Par nom générique, on entend la dénomination d’un produit qui, bien que se rap-
 
 portant au lieu où ce produit a été initialement élaboré ou commercialisé, est devenue un nom commun qui le désigne.
-3 Pour déterminer si un nom est devenu générique, on tient compte:
 
-a.
+7
+8
 
-de l’opinion des producteurs et des consommateurs, notamment dans la région où le nom a son origine;
+2
 
-b.
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6109).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6109).
 
-des législations cantonales.
+Protection des appellations d'origine et des indications géographiques
 
-Art. 4a5
+910.12
+
+3 Pour déterminer si un nom est devenu générique, on tient compte de tous les fac-
+
+teurs entrant en ligne de compte, notamment de l’opinion des producteurs et des
+consommateurs, particulièrement dans la région où le nom a son origine.9
+Art. 4a10
 
 Dénominations homonymes
 
@@ -134,15 +163,20 @@ produits agricoles transformés sont originaires.
 bien différenciée de l’utilisation de la dénomination déjà enregistrée, afin d’assurer
 un traitement équitable aux producteurs concernés et de ne pas induire en erreur les
 consommateurs.
+Art. 4b11
 
-5
+Nom d’une variété végétale ou d’une race animale
 
-2
+1 Un nom ne peut être enregistré comme appellation d’origine ou comme indication
 
-Introduit par le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4867).
+géographique lorsqu’il correspond au nom d’une variété végétale ou d’une race
+animale et est susceptible d’induire le consommateur en erreur quant à la véritable
+origine du produit.
+2 Tout risque de tromperie est notamment exclu si la dénomination est homonyme
 
-Protection des appellations d'origine et des indications géographiques
+d’une variété végétale ou d’une race animale locale qui n’a pas quitté son bassin
+d’origine ou qu’il est possible de faire modifier le nom de la variété végétale ou de la
+race animale.
 
 Section 2
 
@@ -152,11 +186,42 @@ Art. 5
 
 Qualité pour déposer la demande
 
-910.12
-
 1 Tout groupement de producteurs représentatif d’un produit peut déposer à l’Office
 
 fédéral de l’agriculture (office) une demande d’enregistrement.
+1bis Un groupement est réputé représentatif:
+
+9
+10
+11
+
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6109).
+Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4867).
+Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6109).
+
+3
+
+910.12
+
+Agriculture
+
+a.
+
+si ses membres produisent, transforment et élaborent au moins la moitié des
+quantités du produit;
+
+b.
+
+si au moins 60 % des producteurs, 60 % des transformateurs et 60 % des
+élaborateurs du produit sont membres, et
+
+c.
+
+si la démonstration est faite que le groupement fonctionne selon des principes démocratiques.12
+
 2 Pour une appellation d’origine, le groupement doit réunir des producteurs de tous
 
 les stades, à savoir selon la nature du produit:
@@ -180,6 +245,11 @@ Contenu de la demande
 
 l’obtention de l’appellation d’origine ou de l’indication géographique sont remplies.
 2 Elle contient en particulier:
+
+12
+13
+
+4
 
 a.
 
@@ -205,7 +275,37 @@ géographique au sens de l’art. 2 ou 3 (typicité du produit liée au terroir)
 
 f.
 
-la description des méthodes locales, loyales et constantes si elles existent.
+la description des méthodes locales, loyales et constantes si elles existent;
+
+g.13
+
+un résumé contenant:
+– le nom, l’adresse et la composition du groupement demandeur,
+– le nom du produit,
+– la protection demandée,
+– le type de produit dont il s’agit,
+– la preuve de la représentativité du groupement demandeur,
+– la preuve que la dénomination n’est pas générique,
+– le dossier historique,
+
+Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6109).
+Introduite par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6109).
+
+Protection des appellations d'origine et des indications géographiques
+
+–
+–
+–
+
+910.12
+
+la typicité du produit liée au terroir,
+la description des méthodes locales, loyales et constantes,
+les éléments principaux du cahier des charges (l’aire géographique, la
+description du produit et de ses principales caractéristiques, la description de la méthode d’obtention du produit, l’organisme de certification,
+l’étiquetage et la traçabilité).
 
 3 Elle est assortie d’un cahier des charges.
 
@@ -214,8 +314,6 @@ Art. 7
 Cahier des charges
 
 1 Le cahier des charges comprend:
-
-f.
 
 a.
 
@@ -237,19 +335,28 @@ e.
 
 la désignation d’un ou de plusieurs organismes de certification ainsi que les
 exigences minimales relatives au contrôle;
-les éléments spécifiques de l’étiquetage.
 
-3
+f.
 
-910.12
+...14
 
-Agriculture
+2 Il peut également comprendre:
 
-2 Il peut également comprendre les éléments relatifs au conditionnement, lorsque le
+a.
 
-groupement demandeur peut justifier que le conditionnement doit avoir lieu dans
-l’aire géographique délimitée afin de sauvegarder la qualité du produit et d’assurer la
-traçabilité ou le contrôle. 6
+les éléments spécifiques de l’étiquetage;
+
+b.
+
+la description de la forme distinctive du produit si elle existe;
+
+c.
+
+les éléments relatifs au conditionnement, lorsque le groupement demandeur
+peut justifier que le conditionnement doit avoir lieu dans l’aire géographique
+délimitée afin de sauvegarder la qualité du produit et d’assurer la traçabilité
+ou le contrôle.15
+
 Art. 8
 
 Consultation
@@ -260,6 +367,42 @@ tions géographiques (commission, art. 22).
 2 Il invite également les autorités cantonales et fédérales concernées à donner leur
 
 avis.
+
+14
+15
+
+Abrogée par le ch. I de l’O du 14 nov. 2007, avec effet au 1er janv. 2008 (RO 2007 6109).
+Introduit par le ch. I de l’O du 26 nov. 2003 (RO 2003 4867). Nouvelle teneur selon le
+ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6109).
+
+5
+
+910.12
+
+Agriculture
+
+Art. 8a16
+
+Procédure d’enregistrement des dénominations étrangères
+
+1 Lorsque la demande d’enregistrement émane d’un groupement d’un pays tiers, elle
+
+doit répondre aux conditions requises aux art. 5 à 7 et comprendre les éléments
+prouvant que la dénomination en question est protégée dans son pays d’origine.
+2 Dans le cas d’une dénomination désignant une aire géographique transfrontalière
+
+ou d’une dénomination traditionnelle liée à une aire géographique transfrontalière,
+plusieurs groupements peuvent présenter une demande conjointe.
+3 La demande est adressée à l’office directement par le groupement demandeur ou
+
+par le biais des autorités du pays tiers concerné dans une des trois langues officielles
+ou accompagnée d’une traduction certifiée conforme à l’une de ces langues. Si la
+demande est adressée dans une autre langue, l’office peut ordonner une traduction.
+4 Lorsque l’orthographe originale de la dénomination n’utilise pas de caractères
+
+latins, cette dernière doit être accompagnée d’une transcription en caractères latins.
+5 L’office prend l’avis de la commission et des autorités fédérales concernées.
+
 Art. 9
 
 Décision et publication
@@ -284,10 +427,14 @@ b.
 
 les cantons.
 
-2 L’opposition est adressée par écrit à l’office dans les trois mois suivant la date de la
+2 L’opposition est adressée par écrit à l’office dans les trois mois suivant la date de
 
-publication de la demande d’enregistrement.
+la publication de la demande d’enregistrement.
 3 Peuvent être invoqués notamment les motifs d’opposition suivants:
+
+16
+
+6
 
 a.
 
@@ -301,7 +448,14 @@ c.
 
 le groupement n’est pas représentatif;
 
-d.7 l’enregistrement envisagé risque de porter préjudice à une marque ou à une
+Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6109).
+
+Protection des appellations d'origine et des indications géographiques
+
+910.12
+
+d.17 l’enregistrement envisagé risque de porter préjudice à une marque ou à une
 dénomination totalement ou partiellement homonyme utilisée depuis longtemps.
 Art. 11
 
@@ -311,21 +465,7 @@ Décision sur opposition
 2 Il consulte aussi l’Institut fédéral de la propriété intellectuelle lorsque l’opposition
 
 est fondée sur le motif mentionné à l’art. 10, al. 3, let. d.
-6
-7
-
-4
-
-Introduit par le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4867).
-Nouvelle teneur selon le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4867).
-
-Protection des appellations d'origine et des indications géographiques
-
 Art. 12
-
-910.12
 
 Enregistrement et publication
 
@@ -336,10 +476,7 @@ a.
 
 si aucune opposition n’a été déposée dans les délais;
 
-b.
-
-si les éventuelles oppositions ont été rejetées.
-
+b.18 si les éventuelles oppositions ou recours ont été rejetés.
 2 L’enregistrement est publié dans la Feuille officielle suisse du commerce.
 
 Art. 13
@@ -381,19 +518,31 @@ Modification du cahier des charges
 1 Les modifications du cahier des charges font l’objet de la même procédure que
 
 celle prévue pour les enregistrements.
+
+17
+18
+
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4867).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6109).
+
+7
+
+910.12
+
+Agriculture
+
 2 Lorsque le groupement demande de désigner un nouvel organisme de certification
 
 ou d’en supprimer un, l’office décide sans appliquer la procédure d’enregistrement.
 
 Section 2a
 
-Procédure de radiation8
+Procédure de radiation19
 
-Art. 159
+Art. 1520
 1 L’office radie l’enregistrement d’une dénomination protégée:
-
-8
-9
 
 a.
 
@@ -403,41 +552,69 @@ l’enregistrement de la dénomination;
 
 b.
 
-s’il est constaté que le respect du cahier des charges de la dénomination
-protégée n’est plus assuré pour des raisons justifiées.
-
-Introduit par le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4867).
-Abrogé par le ch. I 10 de l’O du 10 déc. 1998 (RO 1999 303). Nouvelle teneur selon le
-ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4867).
-
-5
-
-910.12
-
-Agriculture
+s’il est constaté que le respect du cahier des charges de la dénomination protégée n’est plus assuré pour des raisons justifiées.
 
 2 Au préalable, l’office consulte les autorités cantonales et fédérales concernées ainsi
 
 que la commission et entend les parties en vertu de l’art. 30a de la loi fédérale du
-20 décembre 1968 sur la procédure administrative10.
+20 décembre 1968 sur la procédure administrative21.
 3 La radiation est publiée dans la Feuille officielle suisse du commerce.
 
 Section 3
 
 Protection
 
-Art. 16
+Art. 1622
 
-Utilisation de la mention AOP ou IGP
+Interdiction d’utiliser les mentions AOC, AOP ou IGP
+ou des mentions similaires
 
-1 Seule une appellation d’origine enregistrée peut être assortie de la mention appel-
+1 Les mentions «appellation d’origine contrôlée», «appellation d’origine protégée»,
 
-lation d’origine (AO), appellation d’origine protégée (AOP) ou appellation d’origine
-contrôlée (AOC).
-2 Seule une indication géographique enregistrée peut être assortie de la mention in-
+«indication géographique protégée» et leurs abréviations ne peuvent être utilisées
+pour les produits agricoles ou pour les produits agricoles transformés dont la dénomination n’a pas été enregistrée conformément à la présente ordonnance.
+2 Est également interdite l’utilisation de mentions similaires à celles citées à l’al. 1
 
-dication géographique (IG) ou indication géographique protégée (IGP).
+ou portant à confusion.
+
+19
+20
+21
+22
+
+8
+
+Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4867).
+Abrogé par le ch. I 10 de l’O du 10 déc. 1998 (RO 1999 303). Nouvelle teneur selon le ch.
+I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4867).
+RS 172.021
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6109).
+
+Protection des appellations d'origine et des indications géographiques
+
+910.12
+
+3 Les al. 1 et 2 s’appliquent également aux produits agricoles ou produits agricoles
+
+transformés, dont la dénomination a été enregistrée, mais pas certifiée en vertu de
+l’art. 18 de la présente ordonnance.
+4 Sont réservées les dénominations étrangères enregistrées dans leur pays d’origine.
+
+Art. 16a23
+
+Mention AOC, AOP ou IGP
+
+1 Les mentions «appellation d’origine contrôlée», «appellation d’origine protégée»,
+
+«indication géographique protégée» ou leur abréviation respective (AOC, AOP,
+IGP) doivent figurer dans une langue officielle sur l’étiquetage des produits agricoles ou des produits agricoles transformés, dont la dénomination a été enregistrée
+conformément à la présente ordonnance.
+2 Les mentions et abréviations stipulées à l’al. 1 sont facultatives pour les produits
+
+agricoles et les produits agricoles transformés, dont la dénomination a été enregistrée
+selon l’art. 8a de la présente ordonnance.
 Art. 17
 
 Etendue de la protection
@@ -454,7 +631,7 @@ b.
 pour tout produit non comparable si cette utilisation exploite la réputation de
 la dénomination protégée.
 
-2 L'al. vaut notamment:
+2 L’al. vaut notamment:
 
 a.
 
@@ -475,38 +652,42 @@ si la provenance du produit est indiquée.
 
 3 Sont également interdits:
 
-10
-
-6
-
 a.
+
+23
 
 toute indication fausse ou fallacieuse quant à la véritable origine du produit,
 sa provenance, sa méthode de production, sa nature ou ses qualités substantielles figurant sur le conditionnement, l’emballage, la publicité ou les documents se rapportant au produit;
 
+Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6109).
+
+9
+
+910.12
 b.
+
+Agriculture
 
 toute utilisation d’un récipient ou d’un emballage de nature à créer une impression erronée sur l’origine du produit;
 
-c.
-
-tout recours à la forme distinctive du produit.
-
-RS 172.021
-
-Protection des appellations d'origine et des indications géographiques
-
-Art. 17a11
-
-910.12
+c.24 tout recours à la forme distinctive du produit selon l’art. 7, al. 2, let. b.
+Art. 17a25
 
 Produits non conformes au cahier des charges
 
-Les produits agricoles et les produits agricoles transformés qui ne remplissent pas les
-conditions liées à l’utilisation d’une appellation d’origine ou d’une indication
-géographique enregistrée, mais qui étaient légalement commercialisés sous cette dénomination au moins cinq ans avant la publication de la demande d’enregistrement,
-peuvent encore être fabriqués, conditionnés et commercialisés pendant cinq ans
-après la publication de l’enregistrement.
+1 Les produits agricoles et les produits agricoles transformés qui ne remplissent pas
+
+les conditions liées à l’utilisation d’une appellation d’origine ou d’une indication
+géographique enregistrée, mais qui étaient commercialisés légalement sous cette
+dénomination au moins cinq ans avant la publication de la demande d’enregistrement peuvent encore être fabriqués, conditionnés et étiquetés selon l’ancien droit
+pendant deux ans à compter de la date de la publication de l’enregistrement. Ils
+peuvent encore être commercialisés pendant trois ans à partir de cette date.
+2 Lorsque le cahier des charges est modifié selon l’art. 14 al. 1, les produits agricoles
+
+et les produits agricoles transformés peuvent encore être fabriqués, conditionnés,
+étiquetés et commercialisés selon l’ancien droit pendant deux ans à compter de la
+date de la publication des modifications.
 
 Section 4
 
@@ -522,45 +703,52 @@ fier à un organisme de certification défini dans le cahier des charges le cont
 production, de la transformation ou de l’élaboration du produit.
 2 Le Département fédéral de l’économie fixe les exigences minimales relatives au
 
-contrôle.12
+contrôle.26
 Art. 19
 
 Organismes de certification
 
 1 Les organismes de certification doivent être accrédités conformément à l’ordon-
 
-nance du 17 juin 199613 sur l’accréditation et la désignation.
+nance du 17 juin 1996 sur l’accréditation et la désignation27 pour le produit correspondant. Pour chaque dénomination pour laquelle ils exercent le contrôle, les
+organismes de certification doivent être au bénéfice de l’extension du champ
+d’accréditation pour le produit en question.28
+
+24
+25
+26
+27
+28
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6109).
+Introduit par le ch. I de l’O du 12 janv. 2000 (RO 2000 379). Nouvelle teneur selon le
+ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6109).
+Introduit par le ch. I 10 de l’O du 10 déc. 1998 (RO 1999 303).
+RS 946.512
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6109).
+
+Protection des appellations d'origine et des indications géographiques
+
+910.12
+
 2 L’office reconnaît, après entente avec le Service d’accréditation suisse, les organis-
 
 mes de certification étrangers qui souhaitent exercer leur activité sur le territoire
 suisse lorsqu’ils peuvent démontrer qu’ils répondent à des qualifications équivalentes à celles exigées en Suisse. Ils doivent en particulier démontrer qu’ils connaissent
 la législation suisse utile à leurs tâches.
-3 L’art. 18, al. 3, de la loi fédérale du 6 octobre 199514 sur les entraves techniques au
+3 L’art. 18, al. 3, de la loi fédérale du 6 octobre 199529 sur les entraves techniques au
 commerce est réservé.
 
-Art. 20
+Art. 2030
 
 Dénonciation des irrégularités
 
-Les organismes de certification signalent à l’office et aux chimistes cantonaux compétents les irrégularités constatées lors des contrôles.
-
-11
-12
-13
-14
-
-Introduit par le ch. I de l’O du 12 janv. 2000 (RO 2000 379). Nouvelle teneur selon le ch.
-I de l’O du 10 janv. 2001 (RO 2001 143).
-Introduit par le ch. I 10 de l’O du 10 déc. 1998 (RO 1999 303).
-RS 946.512
-RS 946.51
-
-7
-
-910.12
-Art. 2115
-
-Agriculture
+Les organismes de certification signalent à l’office, aux chimistes cantonaux compétents et aux groupements les irrégularités constatées lors des contrôles.
+Art. 2131
 
 Exécution
 
@@ -570,12 +758,12 @@ pas de denrées alimentaires, il applique la législation sur l’agriculture.
 2 Les organes cantonaux de contrôle des denrées alimentaires exécutent la section 3
 
 de la présente ordonnance selon la législation sur les denrées alimentaires.
-3 Les organes cantonaux de contrôle des denrées alimentaires signalent à l’office et
+3 Les organes cantonaux de contrôle des denrées alimentaires signalent à l’office,
 
-aux organismes de certification les irrégularités constatées.
+aux organismes de certification et aux groupements les irrégularités constatées.32
 4 L’office surveille les organismes de certification sous réserve de la surveillance
 
-prévue par l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation16. Il
+prévue par l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation33. Il
 peut édicter des instructions.
 
 Section 5
@@ -587,45 +775,60 @@ Art. 22
 Commission des appellations d’origine et
 des indications géographiques
 
-1 Le Département fédéral de l’économie17 institue une Commission des appellations
-
+1 Le Département fédéral de l’économie34 institue une Commission des appellations
 d’origine et des indications géographiques.
 2 La commission conseille l’office dans l’exécution de la présente ordonnance.
-3 Elle conseille les autorités compétentes sur les mesures de protection des dénomi-
 
-nations enregistrées.
-Art. 2318
+29
+30
+31
+32
+33
+34
+
+RS 946.51
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6109).
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4867).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6109).
+RS 946.512
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
+
+11
+
+910.12
+
+Agriculture
+
+3 ...35
+
+Art. 2336
+
+Dispositions transitoires de la modification du 14 novembre 2007
+
+1 Les demandes d’enregistrement pendantes au moment de l’entrée en vigueur de la
+
+modification du 14 novembre 2007 sont examinées selon le nouveau droit.
+2 Les produits agricoles et les produits agricoles transformés des dénominations
+
+enregistrées peuvent être étiquetés en dérogation à l’art. 16a selon l’ancien droit
+jusqu’au 1er juin 2008 et mis en circulation jusqu’à la date limite de consommation.
+3 L’ancien
+
+art. 17a est applicable à toutes les dénominations enregistrées, pour
+lesquelles le délai transitoire n’est pas échu.
 Art. 24
 
 Modification du droit en vigueur
 
-L’ordonnance du 1er mars 199519 sur les denrées alimentaires est modifiée comme
+L’ordonnance du 1er mars 1995 sur les denrées alimentaires37 est modifiée comme
 suit:
 Art. 75, 1er
 Abrogé
 Art. 75, 2e al.
 ...
-
-15
-16
-17
-18
-19
-
-8
-
-Nouvelle teneur selon le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4867).
-RS 946.512
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
-Abrogé par le ch. III al. 2 ch. 2 de l'O du 27 mars 2002 (RO 2002 573).
-RS 817.02. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-Protection des appellations d'origine et des indications géographiques
-
-910.12
-
 Art. 84, 2e et 3e al.
 Abrogés
 Art. 123, 4e al., troisième phrase
@@ -634,30 +837,48 @@ Art. 204, 4e al., let. b
 ...
 Art. 428, 2e al., deuxième phrase
 ...
-Art. 2520
-Art. 2621
+
+35
+36
+37
+
+12
+
+Abrogé par le ch. I de l’O du 14 nov. 2007, avec effet au 1er janv. 2008 (RO 2007 6109).
+Abrogé par le ch. III al. 2 ch. 2 de l’O du 27 mars 2002 (RO 2002 573). Nouvelle teneur
+selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6109).
+[RO 1995 1491, 1996 1211, 1997 292 1145, 1998 108, 1999 303 ch. I 8 1848, 2002 573,
+2003 4793 ch. I 4 4915 ch. II, 2004 457 3035 3065 ch. II 1, 2005 1057 1063 2695
+ch. II 15. RO 2005 5451 annexe 2 ch. I 1].
+
+Protection des appellations d'origine et des indications géographiques
+
+910.12
+
+Art. 2538
+Art. 2639
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 1997
 
-20
-21
+38
+39
 
 Abrogé par le ch. I de l’O du 12 janv. 2000 (RO 2000 379).
-Nouvelle teneur selon le ch. III al. 2 ch. 2 de l'O du 27 mars 2002, en vigueur depuis le
+Nouvelle teneur selon le ch. III al. 2 ch. 2 de l’O du 27 mars 2002, en vigueur depuis le
 1er mai 2002 (RO 2002 573).
 
-9
+13
 
 910.12
 
 Agriculture
 
-Annexe22
+Annexe40
 
-22
+40
 
-10
+14
 
 Abrogée par le ch. I 10 de l’O du 7 déc. 1998 (RO 1999 303).
