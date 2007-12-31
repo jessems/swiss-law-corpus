@@ -1,10 +1,10 @@
 ---
 jurisdiction: "TG"
 number: "331.11"
-title: "Verordnung des Regierungsrates über das automatisierte Strafregister"
+title: "Verordnung des Regierungsrates über das Strafregister"
 lang: "de"
-version: "2000-10-10"
-source: "https://www.lexfind.ch/tolv/87993/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/87995/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17834"
 format: "pdf"
 ---
@@ -12,163 +12,46 @@ format: "pdf"
 331.11
 
 Verordnung des Regierungsrates über das
-automatisierte Strafregister
-vom 10. Oktober 2000
+Strafregister
+vom 20. November 2007
 
-I. Kantonale Koordinationsstelle
 § 1
-Das Polizeikommando betreibt die kantonale Koordinationsstelle für das
-automatisierte Strafregister gemäss Artikel 360bis des Schweizerischen
-Strafgesetzbuches (StGB) 1).
-
-Registerführung
-
+Kantonale Koordinationsstelle gemäss Artikel 367 des Schweizerischen
+Strafgesetzbuches (StGB) 1) ist die Abteilung Straf- und Massnahmenvollzug beim Generalsekretariat des Departementes für Justiz und Sicherheit.
 § 2
-Die kantonale Koordinationsstelle untersteht der Aufsicht des Departementes für Justiz und Sicherheit.
+1
+Die Koordinationsstelle vollzieht die Aufgaben gemäss Artikel 14
+Absatz 1 der Verordnung über das Strafregister (VOSTRA-Verordnung) 2).
+2
+Sie erfasst die Urteile und nachträglichen Entscheide der kantonalen Behörden und erstellt für diese Auszüge nach Artikel 14 Absatz 2 VOSTRAVerordnung.
+3
+Die Staatsanwaltschaft, die Jugendanwaltschaft und die Bezirksämter
+melden der Koordinationsstelle innert sieben Tagen nach Eintritt der
+Rechtskraft die Urteile und Entscheide, welche nach Artikel 3 ff.
+VOSTRA-Verordnung in das Register einzutragen sind.
+4
+Die Koordinationsstelle unterstützt die beteiligten Behörden beim Vollzug der Gesetzgebung über das Strafregister.
 
-Aufsicht
-
-§ 3
-1 Die kantonale Koordinationsstelle vollzieht die ihr aufgrund von Artikel
-6 Absatz 1 der Verordnung über das automatisierte Strafregister (Bundesverordnung) 2) übertragenen Aufgaben.
-2 Sie ist als einzige Behörde zur Eintragung aller Urteile und nachträglichen Entscheide sämtlicher kantonaler Behörden berechtigt.
-3 Bei Zweifeln über die Richtigkeit der gemachten Angaben hat die
-Koordinationsstelle nach Artikel 21 der Bundesverordnung vorzugehen.
+Koordinationsstelle
 
 Aufgaben
 
-II. Meldepflicht
-§ 4
-1 Das Departement, die Staatsanwaltschaft, die Jugendanwaltschaft und
-die Bezirksämter übermitteln der kantonalen Koordinationsstelle alle
-gemäss Artikel 9 der Bundesverordnung 2) einzutragenden Entscheide mit
-den gemäss Artikel 16 der Bundesverordnung erforderlichen Angaben.
-
-Meldepflicht
-
-1) SR 311.0
-2) SR 331
-
-1/2001
-
-1
-
-331.11
-
-Automatisiertes Strafregister – RRV
-
-Die kantonale Koordinationsstelle kann dafür die Verwendung von
-bestimmten Formularen beziehungsweise Übermittlungsprotokollen vorschreiben.
-3
-Das Departement kann die Übermittlung von Daten in elektronischer
-Form generell oder für bestimmte Stellen zulassen. Auf solche Übermittlungen sind die Informatiksicherheitsbestimmungen der Bundesverordnung 1) und des Kantones anwendbar.
-2
-
-Frist
-
-§ 5
-Die für die Eintragung im automatisierten Strafregister erforderlichen
-Mitteilungen sind der kantonalen Koordinationsstelle innert sieben Tagen
-nach Eintritt der Rechtskraft des Urteiles oder des nachträglichen Entscheides zuzustellen.
-
-III. Abfragen
-
-Direkte Abfragen
-
-Übrige Abfragen
-
-§ 6
-1 Die Staatsanwaltschaft, die Jugendanwaltschaft, das kantonale Untersuchungsrichteramt, die Bezirksämter sowie die Strafvollzugsbehörden
-sind berechtigt, zur Erfüllung ihrer gesetzlichen Aufgaben Daten direkt im
-automatisierten Strafregister abzufragen.
-2 Die Fremdenpolizei und das Strassenverkehrsamt sind berechtigt, zur
-Erfüllung von Aufgaben gemäss Artikel 359 Absatz 2 Buchstaben d, e f,
-g, und h StGB 2)-Daten direkt im automatisierten Strafregister abzufragen.
-§ 7
-1 Gerichte sowie die kantonalen und kommunalen Behörden, welche für
-Vormundschaftsfälle, den fürsorgerischen Freiheitsentzug, Begnadigungen und für Einbürgerungsverfahren zuständig sind, können zur Erfüllung
-ihrer gesetzlichen Aufgaben bei der kantonalen Koordinationsstelle einen
-Auszug aus dem automatisierten Strafregister anfordern. Sie haben die
-dafür erforderlichen Angaben schriftlich zu übermitteln.
-
-1) SR 331
-2) SR 311.0
-
-2
-
-1/2001
-
-Automatisiertes Strafregister – RRV
-
-331.11
-
-Abfragen betreffend zivile Personensicherheitsüberprüfungen gemäss
-Artikel 359 Absatz 2 Buchstabe b StGB 1) sind schriftlich bei der
-kantonalen Koordinationsstelle einzuholen. Die Auskunfterteilung erfolgt
-gemäss Artikel 27 Absatz 3 der Bundesverordnung 2) mündlich.
-3 Abfragen betreffend militärische Personensicherheitsüberprüfungen sind
-an das Schweizerische Strafregister zu richten.
-2
-
-§ 8
-1 Die kantonale Koordinationsstelle kann für Abfragen die Verwendung
-von bestimmten Formularen beziehungsweise Übermittlungsprotokollen
-vorschreiben.
-2 Das Departement kann die Übermittlung von Daten in elektronischer
-Form generell oder für bestimmte Stellen zulassen. Auf solche Übermittlungen sind die Informatiksicherheitsbestimmungen der Bundesverordnung 2) und des Kantones anwendbar.
-
-Vorgehen bei
-übrigen Abfragen
-
-IV. Löschung militärischer und ausländischer Urteile,
-Auskunftspflicht
-§ 9
-Das Departement entscheidet über die Löschung ausländischer Urteile, die
-Bürgerinnen und Bürger des Kantons Thurgau betreffen.
-
-Ausländische
-Urteile
-
-§ 10
-Das Departement entscheidet über die Löschung militärischer Urteile
-gemäss Artikel 32 Absatz 4 des Militärstrafgesetzes 3).
-
-Militärische
-Urteile
-
-§ 11
-Die Zivilstandsämter und Einwohnerkontrollen sind verpflichtet, den zur
-Bearbeitung von Daten im automatisierten Strafregister berechtigten
-Behörden zur Feststellung der zu bearbeitenden Personalien kostenlos
-Auskunft zu geben.
-
-Auskunftspflicht
-
-1) SR 311.0
-2) SR 331
-3) SR 321.0
-
-1/2001
-
-3
-
-331.11
-
-Automatisiertes Strafregister – RRV
-
-V. Schlussbestimmungen
+§ 3
+Die Verordnung des Regierungsrates über das automatisierte Strafregister
+vom 10. Oktober 2000 wird aufgehoben.
 
 Aufhebung
 bisherigen
 Rechtes
 
+§ 4
+Diese Verordnung tritt am 1. Januar 2008 in Kraft.
+
 Inkrafttreten
 
-4
+1) SR 311.0
+2) SR 331
 
-§ 12
-Die Verordnung des Regierungsrates über das Strafregister vom 6. Februar 1979 wird aufgehoben.
-§ 13
-Diese Verordnung tritt mit der Publikation im Amtsblatt in Kraft.
+1/2008
 
-1/2001
+1
