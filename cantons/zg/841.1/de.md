@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "841.1"
 title: "Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung"
 lang: "de"
-version: "2002-12-21"
-source: "https://www.lexfind.ch/tolv/109531/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/109535/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20560"
 format: "pdf"
 ---
@@ -16,10 +16,10 @@ zu den Bundesgesetzen
 über die Alters- und Hinterlassenenversicherung
 und die Invalidenversicherung
 vom 28. Januar 19931)
-Der Kantonsrat des Kantons Zug,
-in Ausführung von Art. 61 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946 (AHVG2)), Art. 54 und 84 des
-Bundesgesetzes über die Invalidenversicherung vom 19. Juni 1959 (IVG3))
-und gestützt auf § 41 Bst. b der Kantonsverfassung4),
+Der Kantonsrat des Kantons Zug,2)
+in Ausführung von Art. 197 Ziffern 2 und 4 der Bundesverfassung vom
+18. April 19993), des Bundesgesetzes über die Institutionen zur Förderung der
+Eingliederung von invaliden Personen vom 6.Oktober 20064), Art. 61 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 20. Dezember 19465), Art. 54 und 84 des Bundesgesetzes über die Invalidenversicherung vom 19. Juni 19596) und gestützt auf § 41 Bst. b der Kantonsverfassung7),
 beschliesst:
 1. Abschnitt
 Organisation
@@ -29,22 +29,28 @@ Anstalten
 Der Kanton errichtet unter den Bezeichnungen «Ausgleichskasse des
 Kantons Zug» und «Invalidenversicherungs-Stelle (IV-Stelle) des Kantons
 Zug» selbstständige öffentlich-rechtliche Anstalten mit eigener Rechtspersönlichkeit und Sitz in Zug.
-2
-Die Ausgleichskasse und die IV-Stelle nehmen ihre Aufgaben unabhängig voneinander wahr, sind aber zur Zusammenarbeit verpflichtet.
-
 GS 24, 237
-SR 831.11
+Fassung gemäss Änderung vom 5. Juli 2007 (GS 29, 335); in Kraft am 1. Jan. 2008.
 3)
-831.20
+SR 101
 4)
+SR 831.26
+5)
+SR 831.11
+6)
+SR 831.20
+7)
 BGS 111.1
 1)
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 841.1
+2
+Die Ausgleichskasse und die IV-Stelle nehmen ihre Aufgaben unabhängig voneinander wahr, sind aber zur Zusammenarbeit verpflichtet.
+
 §2
 Organe
 1
@@ -78,7 +84,6 @@ Volkswirtschaftsdirektion
 Die Volkswirtschaftsdirektion
 a) stellt das Personal der Ausgleichskasse und der IV-Stelle nach Massgabe
 der kantonalen Personalgesetzgebung1) an;
-b) nimmt Kenntnis von den Jahres-, Geschäfts- und Revisionsberichten;
 1)
 
 2
@@ -86,6 +91,7 @@ b) nimmt Kenntnis von den Jahres-, Geschäfts- und Revisionsberichten;
 BGS 154.21
 
 841.1
+b) nimmt Kenntnis von den Jahres-, Geschäfts- und Revisionsberichten;
 c) regelt die Zeichnungsberechtigung des Personals;
 d) entscheidet über die Beschaffung von Büroräumlichkeiten und über grössere Anschaffungen der Ausgleichskasse;
 e) setzt die Entschädigung an die Zweigstellen und die Verwaltungskostenbeiträge fest;
@@ -120,7 +126,7 @@ Die Ausgleichskasse vergütet den Gemeinden für die Führung ihrer
 Zweigstellen eine angemessene Entschädigung, die bei rationeller Organisation und Führung zur Deckung der Zweigstellenkosten ausreicht. Mehraufwendungen, insbesondere solche für die Durchführung anderer Aufgaben der
 Sozialversicherung, gehen zulasten der Gemeinden.
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 841.1
 §7
@@ -169,36 +175,47 @@ Beitragserlassgesuch
 1
 Der Gemeinderat der Wohnsitzgemeinde des Gesuchstellers ist bei Beitragserlassgesuchen im Sinn von Art. 11 Abs. 2 AHVG anzuhören.
 2
-Die der Ausgleichskasse durch den Kanton zu entrichtenden AHV-Beiträge sind zur Hälfte von der Wohnsitzgemeinde zu übernehmen.
-§ 11
-Beitragsleistung an den Bund
+Die der Ausgleichskasse zu entrichtenden AHV-Beiträge sind durch die
+Wohnsitzgemeinde zu übernehmen.1)
+§ 112)
+Leistungen von Kanton und Gemeinden
 1
-Die Leistungen an den Bund gemäss Art. 103 Abs. 2 AHVG und 78 IVG
-werden zu zwei Dritteln vom Kanton und zu einem Drittel von der Einwohnergemeinde getragen.
+Der Kanton übernimmt ab Inkrafttreten des Bundesbeschlusses vom
+3. Oktober 2003 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen die bisherigen Leistungen der Invalidenversicherung an Wohnheime, Werkstätten und Tagesstätten, bis er über ein
+genehmigtes Behindertenkonzept verfügt, welches auch die Gewährung kantonaler Beiträge an Bau und Betrieb von Institutionen mit ausserkantonalen
+Platzierungen regelt, mindestens jedoch während drei Jahren.
 2
-Der Anteil der Einwohnergemeinden errechnet sich nach Massgabe der
-Wohnbevölkerung per Ende des Vorjahrs.
+Der Kanton und die Gemeinden übernehmen die bisherigen Leistungen
+der Invalidenversicherung an die Sonderschulung (einschliesslich der heilpädagogischen Früherziehung gemäss Art. 19 des BG vom 19. Juni 1959 über
+die Invalidenversicherung), bis ein kantonales Sonderschulkonzept vorliegt,
+mindestens jedoch während drei Jahren. Die Finanzierung der Kosten richtet
+sich nach dem Schulgesetz vom 27. September 19903).
 § 12
 Rechtspflege
 1
-Das Verwaltungsgericht entscheidet1)
-a) über Beschwerden im Sinne von Art. 56 ATSG2);
+Das Verwaltungsgericht entscheidet4)
+a) über Beschwerden im Sinne von Art. 56 ATSG5);
 b) Streitigkeiten aus der Anwendung von Art. 70 AHVG;
 2
 Der Regierungsrat ernennt auf Vorschlag der Parteien das Schiedsgericht
 gemäss Art. 26 Abs. 4 IVG und bezeichnet den Vorsitzenden.
 3
-Das Verfahren richtet sich nach dem ATSG und dem Verwaltungsrechtspflegegesetz3).
-
-Fassung gemäss Änderung vom 29. Aug. 2002 (GS 27, 607); in Kraft am 21. Dez. 2002.
-SR 830.1
+Das Verfahren richtet sich nach dem ATSG und dem Verwaltungsrechtspflegegesetz6).
+Fassung gemäss Finanz- und Aufgabenreform vom 30. Aug. 2007 (GS 29, 380); in Kraft am 1. Jan. 2008.
+Fassung gemäss Änderung vom 5. Juli 2007 (GS 29, 335); in Kraft am 1. Jan. 2008.
 3)
+BGS 412.11
+4)
+Fassung gemäss Änderung vom 29. Aug. 2002 (GS 27, 607); in Kraft am 21. Dez. 2002.
+5)
+SR 830.1
+6)
 BGS 162.1
 1)
 2)
 
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 841.1
 4. Abschnitt
