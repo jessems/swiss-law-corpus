@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "921.1"
 title: "Forstgesetz"
 lang: "fr"
-version: "1996-05-01"
-source: "https://www.lexfind.ch/tolv/97775/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/97777/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19191"
 format: "pdf"
 ---
@@ -14,6 +14,7 @@ format: "pdf"
 
 Loi forestière
 du 1er février 1985
+______________________________________________________________
 
 Le Grand Conseil du canton du Valais
 vu les articles 15, 30, 44, 69-71 et 80 de la Constitution cantonale;
@@ -252,8 +253,11 @@ que pour une surface forestière d'un hectare au minimum.
 3
 Les autorisations nécessaires en vertu d'autres lois demeurent réservées.
 Art. 17
+
 Distances
+
 1
+
 Les constructions et les autres installations en limite de forêt doivent
 respecter une distance de 5 mètres de la lisière. Les communes municipales
 sont compétentes pour prescrire des distances supérieures pour tout ou partie
@@ -281,10 +285,13 @@ Les autorités compétentes en matière de chasse sont tenues de prendre, en
 collaboration avec le Service forestier, les mesures propres à assurer la
 limitation des dégâts dus au gibier.
 Art. 19
+
 Décharges et extractions de matériaux
+
 1
+
 Les décharges de matériaux solides ou liquides sont interdites en forêt sans
-l'autorisation de l'arrondissement forestier et du propriétaire. L'utilisation de
+l'autorisation de l'arrondissement forestier et du prop riétaire. L'utilisation de
 produits toxiques dans la gestion forestière est soumise à l'autorisation du
 propriétaire et de l'inspecteur forestier d'arrondissement.
 2
@@ -293,8 +300,10 @@ sont nécessaires pour procéder à l'extraction de pierre, gravier, limon ou to
 autres matériaux. Les extractions importantes demeurent soumises à la
 procédure de défrichement.
 Art. 20
-Feu en forêt
 1
+
+Feu en forêt
+
 Toute action pouvant causer un dégât de feu ou un incendie de forêt est
 interdite.
 2
@@ -459,66 +468,98 @@ la construction des routes forestières, leur entretien, leur accès et le droit
 passage sur d'autres fonds forestiers.
 
 Chapitre 5: Encouragement à l'économie forestière
-Art. 31
-
-Formation professionnelle, organisations d’économie forestière et
-recherche
+Section 1: Formation professionnelle
+Art. 313
+Formation et recherche
 1
-Le canton participe aux coûts de la formation professionnelle et du recyclage
-du personnel forestier, de même qu'à l'établissement et au fonctionnement des
-écoles intercantonales de gardes forestiers.
+Le canton participe aux coûts de la formation professionnelle de base et
+continue du personnel forestier, de même qu'à l'établissement et au
+fonctionnement des écoles intercantonales de gardes forestiers.
 2
-Il soutient la recherche forestière et peut encourager les organisations
-d'économie forestière et de l'économie du bois.
+Il soutient la recherche dans le domaine des forêts et des dangers naturels.
 3
-Dans le cadre de leurs possibilités, les organes cantonaux encouragent
-l'utilisation des bois indigènes.
-Art. 32
-Améliorations forestières
+Abrogé
+
+Section 2: Financement de la protection contre les dangers
+naturels, de la gestion des forêts, de la biodiversité et
+de l'économie forestière
+Art. 323
+Principes
 1
-Le canton encourage les améliorations forestières suivantes en octroyant,
-pour les dessertes forestières et installations de transport, une subvention de
-10 à 30%; une subvention de 10 à 25% pour:
-a) les ouvrages de défense, notamment dans la zone de déclenchement des
-avalanches, des torrents et des glissements de terrain;
-b) la création de nouvelles forêts et de brise-vent, y compris les mesures
-techniques appropriées;
-c) les bois renversés et reconstitution de forêts et d'ouvrages forestiers détruits
-par les éléments naturels;
-d) la prévention des incendies de forêt, lutte contre les maladies et ravageurs
-forestiers.
+Les subventions d'encouragement au sens de la présente loi sont allouées
+dans la limite des crédits accordés aux conditions suivantes:
+a) les mesures doivent être exécutées de manière économique et par des
+personnes compétentes;
+b) les mesures doivent être appréciées dans un contexte global, notamment
+par rapport aux autres dispositions fédérales pertinentes;
+c) le bénéficiaire doit fournir une prestation propre adaptée à ses moyens, aux
 
 921.1
--92
-
-Le canton peut encourager les améliorations forestières suivantes, en
-octroyant une subvention de 10 à 30%:
-a) cantonnement forêt-pâturage;
-b) remaniements et regroupements forestiers;
-c) plans d'aménagement des forêts;
-d) conversion et transformation de taillis en futaies;
-e) autres améliorations forestières pour autant que la Confédération y
-participe également.
-3
-Pour les cas de rigueur, une contribution supplémentaire de 5 à 20% peut être
-octroyée.
-4
-La contribution cantonale peut être subordonnée à la participation de tiers.
-Art. 33
-Subventions aux forêts protectrices
-1
-Pour autant que la production et l'exploitation soient effectuées de façon
-rationnelle et économique, le canton et les communes municipales contribuent
-à l'entretien des forêts protectrices en octroyant des subventions pour:
-a) les soins culturaux;
-b) les coupes sanitaires déficitaires.
+-9efforts personnels qu’on est en droit d’attendre de lui ainsi qu’aux autres
+sources de financement dont il pourrait disposer;
+d) les tiers, s'ils sont usufruitiers ou responsables de dégâts, doivent participer
+au financement;
+e) les litiges éventuels doivent être réglés durablement et de manière à assurer
+la conservation des forêts.
 2
-La subvention cantonale est de 20 à 60% des frais calculés après déduction
-des recettes et des subventions fédérales. La part des communes municipales
-sur le territoire desquelles se trouvent les forêts est de 20 à 40%.
+La subvention cantonale comprend les contributions reçues de la
+Confédération et est octroyée sur la base d'un mandat de prestations ou d'une
+décision. Elle peut être accordée sous forme forfaitaire.
 3
-Dans des cas de rigueur, le canton prend à sa charge totalement ou
-partiellement la participation des communes en situation financière précaire.
+Le Conseil d'Etat peut prévoir que des prestations financières ne soient
+accordées qu’à des bénéficiaires participant à des mesures d’entraide de
+l’économie forestière et de l’industrie du bois.
+Art. 32bis3 Subventionnement de la protection contre les dangers naturels
+Le canton encourage la réalisation des mesures destinées à protéger la
+population et les biens d'une valeur notable contre les dangers naturels, en
+octroyant une subvention jusqu'à 95 pour cent pour:
+a) la construction, la remise en état et le remplacement d'ouvrages et
+d'installations contre les dangers d’avalanches, de laves torrentielles et
+d’instabilités de terrain (glissements, chutes de pierres, éboulements);
+b) l’élaboration et l'actualisation des documents de bases de danger,
+notamment les cadastres et les cartes de dangers pour la gestion des
+risques;
+c) la mise en place et le fonctionnement des services d'observation et de
+système de mesures ainsi que la formation des chargés de sécurité;
+d) la création et le traitement de jeunes peuplements ayant une fonction
+protectrice.
+Art. 333
+Subventionnement des forêts protectrices
+1
+Le canton contribue à l'entretien des forêts protectrices en octroyant des
+subventions jusqu'à 90 pour cent pour:
+a) l'entretien des forêts protectrices, y compris la prévention et la réparation
+des dégâts;
+b) la création et le maintien des infrastructures servant à l'entretien.
+2
+Les communes municipales sur le territoire desquelles se trouvent les forêts
+peuvent être sollicitées jusqu'à hauteur de 10 pour cent.
+Art. 33bis3 Subventionnement de la biodiversité de la forêt
+Le canton encourage des mesures pour améliorer ou maintenir la biodiversité
+en octroyant une subvention jusqu'à 80 pour cent pour:
+a) la création et l’entretien des réserves forestières ainsi que la préservation
+d’îlots de vieux bois;
+b) la création, l'entretien et la mise en réseau des biotopes forestiers ainsi que
+la protection des espèces;
+c) le maintien des modes de gestion forestière traditionnelle, y compris les
+lisières de forêt.
+Art. 33ter3 Subventionnement de l'économie forestière
+1
+Le canton encourage les mesures d'amélioration de la gestion forestière en
+octroyant une subvention jusqu'à 80 pour cent pour:
+
+921.1
+- 10 a) les mesures d'amélioration des structures des triages et entreprises
+forestières;
+b) les bases de planification forestière;
+c) les soins aux jeunes peuplements;
+d) les mesures d'amélioration de la filière du bois.
+2
+Le canton encourage les organisations de l'économie forestière et de
+l'économie du bois.
+3
+Dans la mesure des possibilités techniques, les organes cantonaux
+encouragent l'utilisation des bois indigènes.
 Art. 34
 Contribution de tiers
 1
@@ -548,9 +589,7 @@ Art. 36
 Constructions en zone dangereuse
 Le canton peut refuser de participer aux mesures de protection des
 constructions contre les dégâts naturels lorsqu'il n'a pas été suffisamment tenu
-
-921.1
-- 10 compte, dans l'utilisation du sol, de l'existence de dangers potentiels, ou
+compte, dans l'utilisation du sol, de l'existence de dangers potentiels, ou
 lorsque les intéressés n'ont pas tenu compte des cartes de danger ou des mises
 en garde des autorités.
 Art. 37
@@ -568,7 +607,9 @@ poursuivre l'auteur des dégâts demeure réservée.
 2
 Les propriétaires ont droit à un remboursement approprié de la part des
 communes municipales intéressées lorsque leurs forêts, en raison de fonctions
-particulières, exigent un aménagement ou un entretien récréatif spécial, ou
+
+921.1
+- 11 particulières, exigent un aménagement ou un entretien récréatif spécial, ou
 lorsqu'une amélioration de la gestion est rendue impossible.
 3
 Les propriétaires forestiers ont droit à un remboursement approprié de la part
@@ -603,9 +644,7 @@ Art. 41
 Cadastre des avalanches et chutes de pierres
 Les communes municipales dressent, en collaboration avec le Service forestier
 et les milieux intéressés, un cadastre des avalanches et chutes de pierres contenant le registre et la description des avalanches et chutes de pierres connues.
-
-921.1
-- 11 Art. 42
+Art. 42
 Cartes de danger
 1
 La carte de danger détermine les régions menacées en utilisant les données
@@ -626,6 +665,9 @@ possible un rideau boisé ou une plantation d'arbres sur les rives.
 Le Conseil d’Etat veille à ce que les mesures appropriées soient prises dans
 le cadre de projets publics et d'améliorations foncières pour le maintien et la
 création des boisements riverains et brise-vent.
+
+921.1
+- 12 -
 
 Chapitre 7: Exécution des obligations et protection juridique
 Art. 442
@@ -668,10 +710,7 @@ loi sur la procédure et la juridiction administratives.
 2
 Le chef du Département peut déléguer cette tâche totalement ou en partie à
 l'Inspection cantonale des forêts.
-
-921.1
-- 12 3
-
+3
 L'action pénale et la peine se prescrivent selon les dispositions du Code
 pénal suisse.
 Art. 47
@@ -688,6 +727,9 @@ Les autorités cantonales de décision peuvent déléguer leurs compétences
 découlant de la présente loi aux autorités inférieures ou aux communes de
 manière générale ou de cas en cas. Le droit de recours au Conseil d’Etat
 demeure réservé.
+
+921.1
+- 13 -
 
 Chapitre 8: Dispositions finales
 Art. 49
@@ -726,9 +768,7 @@ contraires à la présente loi.
 L'article 177 de la loi d'application du Code civil suisse du 15 mai 1912 est
 complété de l'alinéa suivant:
 Sans objet.
-
-921.1
-- 13 Art. 52
+Art. 52
 Votation populaire, entrée en vigueur
 1
 La présente loi sera soumise à la votation populaire.
@@ -740,26 +780,38 @@ Ainsi adopté en seconds débats, en séance du Grand Conseil à Sion, le
 Le président du Grand Conseil: R. Gertschen
 Les secrétaires: A. Burrin, P. Amherd
 Approuvé avec réserve par le Conseil fédéral le 3 février 1986.
-Intitulé et modifications
+
+921.1
+- 14 Intitulé et modifications
+Loi forestière du 1er février 1985
+1
+L sur les subventions du 13 novembre 1995: n.: art.
+40bis
+2
+L modifiant la L sur la police cantonale du 23
+novembre 1995: n.t.: art. 44
+3
+modification du 13 septembre 2007: n.: art. 32bis,
+33bis, 33ter; n.t.: art. 31 à 33 (valable jusqu’au
+31.12.2010)
 
 Publication
 
 Entrée en
 vigueur
-RO/VS 1985, 33 1.5.1986
-
-Loi forestière du 1er février 1985
-1
-L sur les subventions du 13 novembre 1995: n.: art.
-40bis
+RO/VS 1985, 33
+1.5.1986
 RO/VS 1995, 54
-2
-L modifiant la L sur la police cantonale du 23
-novembre 1995: n.t.: art. 44
+
+1.5.1996
+
 RO/VS 1996, 74
 
 1.5.1996
-1.5.1996
+
+BO No 52/2007
+
+1.1.2008
 
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 * L’article 2, al. 1 n’est pas applicable étant contraire au droit fédéral (décision du
