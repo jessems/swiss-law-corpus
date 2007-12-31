@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.0"
 title: "Verordnung über die Anstellung der Lehrkräfte"
 lang: "fr"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/116531/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/116569/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21258"
 format: "pdf"
 ---
@@ -541,6 +541,17 @@ hebdomadaire.
 2 La législation spéciale est applicable au corps enseignant des établissements du cycle secondaire II et des écoles
 
 supérieures.
+Art. 45a [Introduit le 19. 9. 2007]
+Indemnisation du corps enseignant
+1 Tout membre du corps enseignant de l’école obligatoire ou de l’école enfantine qui, en raison de mesures pédagogiques
+
+particulières selon l’ordonnance du 19 septembre 2007 régissant les mesures pédagogiques particulières à l’école enfantine et
+à l’école obligatoire (OMPP) [RSB 432.271.1] , voit sa charge de travail augmenter considérablement parce qu’il doit s’entretenir
+avec des spécialistes ou se déplacer d’un lieu de travail à l’autre, est indemnisé à raison de deux leçons par semaine au
+maximum.
+2 Les inspecteurs et inspectrices scolaires décident de la charge de travail exceptionnelle et du montant de l’indemnisation.
+3 La Direction de l’instruction publique règle les détails par voie d’ordonnance.
+
 Art. 46
 Corps enseignant chargé de l’enseignement professionnel pratique
 L’Office de l’enseignement secondaire du 2e degré et de la formation professionnelle définit, sur proposition de l’école, le
@@ -572,6 +583,7 @@ quatre ans au plus.
 
 5.4 Congé
 5.4.1 Congé payé
+
 Art. 49
 Congés payés de courte durée et autres congés payés
 1 La direction de l’école peut accorder des congés payés de courte durée au corps enseignant dans les cas suivants:
@@ -649,6 +661,7 @@ personnalité et leur apprennent à agir de manière responsable et autonome.
 2 Dans l’exercice de leur activité, les membres du corps enseignant jouissent d’une liberté conforme aux prescriptions légales
 
 ainsi qu’au projet de l’école et à ses prescriptions en matière de qualité.
+
 Art. 53
 Enseignement
 1 L’enseignement comprend notamment la planification, la préparation, l’organisation, la dispensation des cours et leur
@@ -657,7 +670,6 @@ Enseignement
 2 Les membres du corps enseignant conçoivent l’enseignement de telle sorte qu’il permette la réalisation des objectifs de
 
 formation et facilite les processus d’apprentissage.
-
 3 Ils évaluent le travail des élèves ainsi que des apprenants et apprenantes. Cette évaluation sert à l’analyse, aux bilans de
 
 situation, à la promotion de l’apprentissage et à la sélection.
@@ -707,6 +719,7 @@ Les membres du corps enseignant se perfectionnent pour cultiver et développer l
 compétences pédagogiques et psychologiques, leur savoir-faire en matière de méthodologie et de didactique ainsi que leurs
 compétences humaines, améliorer le travail en équipe et contribuer au développement de l’école en tant qu’organisation.
 6.4 Répartition du temps de travail
+
 Art. 60
 Répartition en pour-cent du temps de travail annuel
 1 Les membres du corps enseignant doivent consacrer quelque 85 pour cent de leur temps de travail annuel aux activités
@@ -777,6 +790,7 @@ conditions et climat de travail à l’école.
 Art. 65
 Documentation et archivage des résultats
 Les résultats de l’examen des objectifs ainsi que les nouveaux objectifs et mesures convenus sont consignés par écrit. Chacun
+
 des interlocuteurs ou interlocutrices en prend connaissance en apposant sa signature, et les documents sont versés au dossier
 personnel du collaborateur ou de la collaboratrice.
 Art. 66
@@ -913,7 +927,6 @@ ou le rejet des demandes de congé de formation des enseignants et des enseignan
 Art. 76
 Rapport
 A la fin de leur congé de formation, les bénéficiaires présentent à la commission compétente de la Direction de l’instruction
-
 publique ou à la section compétente de l’Office de l’enseignement secondaire du 2e degré et de la formation professionnelle un
 rapport sur les activités qu’ils ont exercées pendant leur congé ou remplissent les conditions convenues dans le programme de
 cours.
@@ -999,7 +1012,6 @@ cantons de Berne, du Jura et de Neuchâtel.
 Art. 81
 2. Période de fonction et rééligibilité
 Les membres des commissions sont nommés pour une période de quatre ans. Les membres des commissions germanophone
-
 et francophone peuvent être élus pour deux périodes de fonction complètes.
 Art. 82
 3. Séances et décisions
@@ -1051,6 +1063,7 @@ corps enseignant ne dépasse pas au total le temps de travail annuel et s’il n
 
 annexe autorisée.
 Art. 87
+
 Activités annexes généralement autorisées
 Les activités annexes suivantes sont généralement autorisées et ne requièrent pas d’annonce ni d'autorisation::
 a
@@ -1134,6 +1147,7 @@ Pool général
 1 Pour l’accomplissement des tâches spéciales dans l’intérêt général de l’école, un pool général exprimé en pourcentages de
 
 degré d’occupation est prévu.
+
 2 Le volume du pool général ainsi que les principes applicables à l’utilisation et à la répartition des ressources attribuées à ce
 
 pool sont fixés
@@ -1213,12 +1227,12 @@ Art. 96
 En ce qui concerne les écoles et types d’école qui ne sont mentionnés ni dans les annexes ni dans la législation spéciale, le
 service désigné de la Direction de l’instruction publique détermine au cas par cas les ressources dans le cadre des moyens
 disponibles et les classes de traitement selon les dispositions de la présente ordonnance ou de la législation spéciale.
+
 10. Exécution
 Art. 97
 Les prétentions patrimoniales relèvent de l’Office des services centralisés de la Direction de l’instruction publique.
 11. Dispositions transitoires et finales
 Art. 98
-
 Compétences en matière d’engagement dans les écoles supérieures de commerce rattachées aux écoles de maturité
 Les dispositions actuelles relatives aux compétences en matière d’engagement dans les écoles supérieures de commerce
 rattachées à une école de maturité restent applicables jusqu’à l’entrée en vigueur de la loi du 27 mars 2007 sur les écoles
@@ -1231,8 +1245,9 @@ Art. 100
 Décharge horaire selon l’ancienne législation
 1 Les membres du corps enseignant qui ont atteint l’âge de cinquante ans au moment de l’entrée en vigueur du décret du 8
 
-septembre 1994 sur le statut du corps enseignant (DSE) [RSB 430.250.1] bénéficient jusqu’à la retraite d’une décharge horaire
-selon l’ancienne réglementation.
+septembre 1994 sur le statut du corps enseignant (DSE) [Abrogé par la modification du 25. 9. 2005 de la L sur le statut du corps
+enseignant (LSE); RSB 430.250; ROB 07–53] bénéficient jusqu’à la retraite d’une décharge horaire selon l’ancienne
+réglementation.
 2 Au surplus, l’article 48, alinéas 2, 3, 4 et 5, est applicable.
 
 Art. 101
@@ -1270,6 +1285,7 @@ début de l'année scolaire 2009/2010.
 Art. 104
 Modification d’actes législatifs
 Les actes législatifs suivants sont modifiés:
+
 1. Ordonnance du 27 novembre 2002 sur l’organisation et les tâches de la Direction de l’instruction publique (OO INS)
 [RSB 152.221.181]:
 2. Ordonnance du 30 janvier 1985 sur les jardins d’enfants (OJE) [RSB 432.111]:
@@ -1277,7 +1293,6 @@ Les actes législatifs suivants sont modifiés:
 4. Ordonnance du 27 novembre 1996 sur les écoles de maturité (OEMa) [RSB 433.111]:
 5. Ordonnance du 9 novembre 2005 sur la formation professionnelle, la formation continue et l’orientation
 professionnelle (OFOP) [RSB 435.111]:
-
 6. Ordonnance du 5 avril 2005 sur les écoles cantonales de maturité spécialisée (OEMSp) [RSB 433.515]:
 Art. 105
 Abrogation d’un acte législatif
@@ -1314,9 +1329,9 @@ Formations transitoires
 
 15
 
-Ecole du cycle secondaire [Dans les écoles combinant le
+Ecole du cycle secondaire I [Dans les écoles combinant le
 
-12
+15
 
 jardin d’enfants et l’école primaire ou le jardin d’enfants, l’école
 primaire et le cycle secondaire I, les membres de la direction
@@ -1414,7 +1429,6 @@ Remarques:
 petite dimension» par voie d’ordonnance.
 2. Les classes de traitement pour les fonctions indiquées sous a) peuvent au plus être sollicitées pour un poste à plein
 temps.
-
 3. Les classes de traitement pour une suppléance de direction d’école peuvent au plus être sollicitées pour un poste à
 plein temps.
 Annexe 3A
@@ -1578,6 +1592,19 @@ obligatoire
 
 2,1978
 
+Ecole de préparation
+professionnelle (cours
+théoriques)
+
+Ecole de préparation
+professionnelle (cours
+pratiques)
+
+Remarques
+
+Durée de la leçon =
+60 minutes
+
 Ecole supérieure de
 39
 commerce, école de
@@ -1640,19 +1667,6 @@ continue professionnelle
 
 3,0303
 
-Ecole de préparation
-professionnelle (cours
-théoriques)
-
-Ecole de préparation
-professionnelle (cours
-pratiques)
-
-Remarques
-
-Durée de la leçon =
-60 minutes
-
 Ecole de maturité
 39
 professionnelle, école
@@ -1664,8 +1678,6 @@ professionnelle dans les 36
 35
 commerce
 34
-
-Ecole de maturité
 
 24
 
@@ -1726,6 +1738,8 @@ Ecole de maturité
 23,5
 
 4,2553
+
+Ecole de maturité
 
 Remarques:
 – enseignement professionnel pratique, cf. article 46
@@ -1820,14 +1834,13 @@ aux articles 90 à 93
 1. Pool de direction
 1.1 La commune définit quelles sont les classes et unités d’enseignement qui doivent être dirigées à l’aide d’un pool de
 direction.
-
 1.2 La direction de l’école est tenue d’accomplir, à l’aide des ressources du pool de direction, ses tâches individuelles
 dans les domaines relevant de ses responsabilités ; ces tâches sont définies en détail par la commission scolaire
 dans un descriptif de poste.
 1.3 Le pool de direction est exprimé en pourcentages de degré d’occupation. Sa dimension est calculée à l’aide de la
 formule suivante :
 pool de direction en pourcentages de degré d’occupation
-a * 0.062 + b * 0.106 + c * 0.194
+= a x 0,062 + b x 0,106 + c x 0,194
 (exception: si le calcul donne un pool de direction inférieur à cinq pour cent de degré d’occupation, c’est ce
 pourcentage qui lui est en principe attribué.)
 a
@@ -1864,7 +1877,7 @@ transférés sont multipliés par le facteur 1,3. Un tel transfert peut être au
 d’accomplir les tâches relevant de cet enseignement dans les domaines dont ils ont la responsabilité.
 2.2 Ces tâches sont définies par la commission scolaire compétente dans un descriptif de poste ou dans un cahier des
 charges.
-2.3 La base est en l’occurrence le dossier de la direction d’école.
+2.3 ... [Abrogé le 19. 9. 2007]
 2.4 Le pool de direction de l’enseignement spécialisé se voit attribuer 0,1 pour cent de degré d’occupation par leçon
 d’enseignement spécialisé. Toute personne engagée dans l’enseignement spécialisé doit avoir un degré d’occupation
 de 0,5 pour cent au moins.
@@ -1872,9 +1885,9 @@ de 0,5 pour cent au moins.
 l’attribution et la demande de pourcentages de degré d’occupation pour le pool de direction de l’enseignement
 spécialisé.
 3. Pool général
+
 3.1 La commune définit quelles sont les classes et les unités d’enseignement qui doivent être gérées à l’aide d’un pool
 général.
-
 3.2 Les ressources du pool général peuvent notamment apporter une aide à la direction d’école dans les domaines
 suivants:
 –
@@ -1917,3 +1930,7 @@ responsables TIC à l’école obligatoire et au jardin d’enfants.
 Appendice
 28.3.2007 O
 ROB 07–57; en vigueur dès le 1. 8. 2007
+Modification
+19.9.2007 O
+ROB 07–99 (art. 25); O régissant les mesures pédagogiques particulières à l'école enfantine et à l'école obligatoire (OMPP); en
+vigueur dès le 1. 1. 2008
