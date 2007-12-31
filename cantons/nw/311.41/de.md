@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "311.41"
 title: "Vollziehungsverordnung zum Gesetz über die Ausbildungsbeiträge"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/181231/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/181233/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32132"
 format: "pdf"
 ---
@@ -24,13 +24,8 @@ ORGANISATION
 
 Regierungsrat
 
-1
-
-Dem Regierungsrat obliegt die Oberaufsicht über den Vollzug der Gesetzgebung über die Ausbildungsbeiträge.
-
-2
-
-Er erlässt ein Reglement mit folgendem Inhalt:
+1 Dem Regierungsrat obliegt die Oberaufsicht über den Vollzug der Gesetzgebung über die Ausbildungsbeiträge.
+2 Er erlässt ein Reglement mit folgendem Inhalt:
 
 1.
 
@@ -39,9 +34,7 @@ die Berechnungsgrundsätze und das anzuwendende Punktesystem;
 2.
 
 die Höchst- und Mindestansätze für Stipendien und Darlehen.
-3
-
-Er hat es periodisch den veränderten Verhältnissen anzupassen.
+3 Er hat es periodisch den veränderten Verhältnissen anzupassen.
 
 4 Der Regierungsrat entscheidet bei Gesuchen betreffend den teilweisen oder gänzlichen Verzicht auf die
 Rückerstattung eines Darlehens.
@@ -50,35 +43,25 @@ Rückerstattung eines Darlehens.
 
 Zuständige Direktion
 
-1 Der zuständigen Direktion obliegt die Aufsicht über den Vollzug der Gesetzgebung über die Ausbildungsbeiträge;
-sie ist für alle Massnahmen und Entscheide zuständig, die nicht ausdrücklich einer anderen Instanz übertragen sind.
-2
+1 Der zuständigen Direktion obliegt die Aufsicht über den Vollzug der Gesetzgebung über die Ausbildungsbeiträge; sie
+ist für alle Massnahmen und Entscheide zuständig, die nicht ausdrücklich einer anderen Instanz übertragen sind.
+2 Ihr obliegt insbesondere:
 
-Ihr obliegt insbesondere:
+stipendienrechtliche Anerkennung von Ausbildungsstätten gemäss Art. 5 des Stipendiengesetzes 2 ;
 
 1.
+2. 7
 
-stipendienrechtliche Anerkennung von Ausbildungsstätten gemäss Art. 5 des Stipendiengesetzes;
-
-2.
-
-Verfügung über die vom Amt für Ausbildungsbeiträge bearbeiteten Gesuche.
+der Entscheid über die Gesuche für Ausbildungsbeiträge.
 
 § 3
 
-Amt für Ausbildungsbeiträge
+Fachstelle für Ausbildungsbeiträge 7
 
-1
-
-Das Amt für Ausbildungsbeiträge ist der zuständigen Direktion als Ausführungsorgan unterstellt.
-
-2
-
-Es hat insbesondere folgende Aufgaben:
-
+Die Fachstelle für Ausbildungsbeiträge hat insbesondere folgende Aufgaben:
 1.
 
-Information der Öffentlichkeit über das Stipendienwesen;
+Bearbeitung der Gesuche für Ausbildungsbeiträge;
 
 2.
 
@@ -86,54 +69,47 @@ Beratung der Gesuchstellenden und ihrer gesetzlichen Vertretung;
 
 3.
 
-Bearbeitung der Gesuche und Antragstellung an die zuständige Direktion;
+Information der Öffentlichkeit über das Stipendienwesen;
 
 4.
-
-Ausfertigung und Mitteilung der Verfügungen;
-
-5.
 
 Geltendmachung allfälliger Bundesbeiträge.
 
 § 4
 
-Finanzverwaltung
+Finanzverwaltung 7
 
-1
-
-Die Rechnungsführung über die Ausbildungsbeiträge obliegt der Finanzverwaltung.
-
-2
-
-Sie hat insbesondere folgende Aufgaben:
-
+Die Finanzverwaltung ist zuständig für:
 1.
 
-Auszahlung der Ausbildungsbeiträge gemäss den Weisungen des Amtes für Ausbildungsbeiträge;
+die Rechnungsführung über die Ausbildungsbeiträge;
 
 2.
 
-Abschluss von Darlehensverträgen mit den beitragsberechtigten Personen gemäss den Weisungen des Amtes für
-Ausbildungsbeiträge;
+die Auszahlung der Ausbildungsbeiträge;
 
 3.
 
-Kontrolle betreffend die Verzinsung und Rückzahlung der Ausbildungsdarlehen;
+den Abschluss von Darlehensverträgen im Rahmen der Entscheide der zuständigen Direktion;
 
 4.
 
-Inkasso der Rückzahlungen von Ausbildungsdarlehen;
+die Kontrolle betreffend die Verzinsung und Rückzahlung der Ausbildungsdarlehen;
 
 5.
 
-Inkasso der Rückzahlungen von Stipendien gemäss Art. 18 des Stipendiengesetzes.
+das Inkasso der Rückzahlungen von Ausbildungsdarlehen;
+
+6.
+
+das Inkasso der Rückzahlung von Stipendien gemäss Art. 18 des Stipendiengesetzes 2 .
 
 § 5
 
 Mitarbeit weiterer Stellen
 
 1 Die kommunalen und kantonalen Amtsstellen sind verpflichtet, der zuständigen Direktion auf Ersuchen alle für die
+
 Beurteilung eines Gesuches betreffend Ausbildungsbeiträge notwendigen Auskünfte zu erteilen und die erforderlichen
 Unterlagen zur Verfügung zu stellen.
 2 Insbesondere haben das kantonale Steueramt und die Gemeindesteuerämter die Aufgabe, die steuerrechtlichen
@@ -141,11 +117,9 @@ Verhältnisse des Gesuchstellers, seiner Eltern, seines Ehegatten oder anderer g
 oder entsprechende Angaben zu machen.
 
 II.
-
-ANERKANNTE AUSBILDUNGEN
-
 § 6
 
+ANERKANNTE AUSBILDUNGEN
 Vorbildung
 
 Als Vorbildung gilt der erforderliche Besuch von Schulen und Kursen, der auf eine nachfolgende Ausbildung vorbereitet.
@@ -174,14 +148,14 @@ Umschulung
 Als Umschulung gilt die Ausbildung von Personen, die aus gesundheitlichen oder arbeitsmarktlichen Gründen ihren
 angestammten Beruf nicht mehr ausüben können, soweit die Umschulung nicht durch Leistungen einer
 Sozialversicherung finanziert wird.
-III. GRUNDSÄTZE DER GEWÄHRUNG VON
-AUSBILDUNGSBEITRÄGEN
+III.
 § 11
 
+GRUNDSÄTZE DER GEWÄHRUNG VON AUSBILDUNGSBEITRÄGEN
 Minimale Ausbildungsdauer
 
-1 Anerkannte Ausbildungen mit einer Vollzeit-Kursdauer von weniger als vier Monaten sowie berufsbegleitende
-Kurse, die umgerechnet nicht wenigstens vier Monate dauern, sind nicht beitragsberechtigt.
+1 Anerkannte Ausbildungen mit einer Vollzeit-Kursdauer von weniger als vier Monaten sowie berufsbegleitende Kurse,
+die umgerechnet nicht wenigstens vier Monate dauern, sind nicht beitragsberechtigt.
 2 In begründeten Fällen, insbesondere zum beruflichen Wiedereinstieg oder zur wirtschaftlichen Existenzsicherung,
 kann die zuständige Direktion eine kürzere Ausbildung anerkennen.
 
@@ -195,8 +169,8 @@ Fähigkeitsausweises; für die Beitragsgewährung ist die bereits absolvierte Au
 unabhängig davon, ob dafür Ausbildungsbeiträge ausgerichtet wurden oder nicht.
 2 Verlängerungen der ordentlichen Ausbildungsdauer wegen Krankheit, Schwangerschaft, Militärdienst oder anderer
 ausserordentlicher Umstände sind zu berücksichtigen.
-3 Für die Zeit der militärischen Ausbildung sowie des dazugehörigen Abverdienens können keine
-Ausbildungsbeiträge bezogen werden.
+3 Für die Zeit der militärischen Ausbildung sowie des dazugehörigen Abverdienens können keine Ausbildungsbeiträge
+bezogen werden.
 
 § 13
 
@@ -207,14 +181,12 @@ Einkommens- und Vermögensverhältnisse desjenigen Elternteils massgebend, dem d
 zuletzt zustand.
 2 Ist der Gesuchsteller über 25 Jahre alt oder leistet kein Elternteil Unterhaltsbeiträge, wird der Durchschnitt der
 Einkommens- und Vermögensverhältnisse der beiden Elternteile zugrundegelegt.
-3
-
-Wenn ein Elternteil, dem die elterliche Gewalt zusteht oder zuletzt zustand, wieder verheiratet ist, wird das
-
+3 Wenn ein Elternteil, dem die elterliche Gewalt zusteht oder zuletzt zustand, wieder verheiratet ist, wird das
 Einkommen und Vermögen des Ehepartners zu 50 Prozent angerechnet.
+
 § 14
 
-... 3
+... 6
 
 § 15
 
@@ -228,14 +200,15 @@ während der letzten drei Semester aussetzt.
 
 § 16
 
-Zweitausbildung
+Zweitausbildung 7
 
-Für eine Zweitausbildung wird der errechnete Ausbildungsbeitrag je zur Hälfte als Stipendium und als Darlehen gewährt.
+Für eine Zweitausbildung wird der Ausbildungsbeitrag als Darlehen gewährt.
 § 17
 
-Doktorat und zweites Hochschulstudium
+Doktorat, zweites Hochschulstudium und Nachdiplomstudium 7
 
-Für ein Doktorat und für ein zweites Hochschulstudium wird der errechnete Ausbildungsbeitrag als Darlehen gewährt.
+Für ein Doktorat, ein zweites Hochschulstudium oder ein Nachdiplomstudium wird der Ausbildungsbeitrag als Darlehen
+gewährt.
 IV.
 § 18
 
@@ -255,11 +228,10 @@ Verzinsung von Darlehen
 
 1 Darlehen sind zinsfrei bis zum Beginn des ersten Kalenderjahres nach dem Abschluss der Ausbildung, für die sie
 gewährt worden sind.
-2
+2 Der Zinsfuss beträgt 4½ Prozent.
 
 § 21
 
-Der Zinsfuss beträgt 4½ Prozent.
 Rückzahlung von Darlehen
 
 1 Mit Beginn des fünften Kalenderjahres nach dem Abschluss der Ausbildung beginnt die Rückzahlungspflicht mit
@@ -278,13 +250,8 @@ Gesuche
 
 1 Gesuche um Ausbildungsbeiträge sind bis spätestens acht Wochen nach Ausbildungsbeginn einzureichen.
 Andernfalls erfolgt die anteilsmässige Auszahlung nur noch für den Rest des laufenden Ausbildungsjahres.
-2
-
-Das Gesuch um Ausbildungsbeiträge ist auf einem amtlichen Formular einzureichen.
-
-3
-
-Dem Gesuch sind beizulegen:
+2 Das Gesuch um Ausbildungsbeiträge ist auf einem amtlichen Formular einzureichen.
+3 Dem Gesuch sind beizulegen:
 
 1.
 
@@ -298,16 +265,16 @@ Zeugnisse über die bisherige und die laufende Ausbildung;
 
 Nachweis über den regelmässigen Besuch der betreffenden Ausbildung oder der Lehrvertrag.
 
-4 Das Amt für Ausbildungsbeiträge kann weitere Unterlagen und Auskünfte verlangen, die zur Beurteilung eines
-Gesuches notwendig sind.
-5
+4 Die Fachstelle für Ausbildungsbeiträge kann weitere Unterlagen und Auskünfte verlangen, die zur Beurteilung eines
+Gesuches notwendig sind. 7
+5 Gesuche um Ausbildungsbeiträge sind für jedes weitere Jahr zu erneuern.
 
 § 23
 
-Gesuche um Ausbildungsbeiträge sind für jedes weitere Jahr zu erneuern.
 Gesuchstellende Person
 
 Gesuchstellende Person ist bei unmündigen Gesuchstellern der Inhaber der elterlichen Gewalt.
+
 § 24
 
 Verfügung
@@ -322,9 +289,7 @@ Auszahlung
 zu Beginn der Ausbildung nach Ablauf der Einsprachefrist.
 2 Die zweite Rate wird in der Regel entrichtet, sobald der Gesuchsteller den Nachweis des Abschlusses des ersten
 Semesters oder den Nachweis der Belegung des zweiten Semesters erbracht hat.
-3
-
-Darlehen werden gemäss den Bestimmungen des Darlehensvertrages ausbezahlt.
+3 Darlehen werden gemäss den Bestimmungen des Darlehensvertrages ausbezahlt.
 
 VI.
 
@@ -336,40 +301,66 @@ Einsprache
 
 1 Gegen Verfügungen der zuständigen Direktion kann binnen zwanzig Tagen nach erfolgter Zustellung bei der
 zuständigen Direktion schriftlich Einsprache erhoben werden.
-2 Sie entscheidet gestützt auf die Prüfung der geltend gemachten Gründe über die Einsprache. Der Entscheid ist
-kurz zu begründen und dem Einsprecher schriftlich mitzuteilen.
-3
+2 Sie entscheidet gestützt auf die Prüfung der geltend gemachten Gründe über die Einsprache. Der Entscheid ist kurz
+zu begründen und dem Einsprecher schriftlich mitzuteilen.
+3 Das Einspracheverfahren ist kostenlos.
 
 § 27
 
-Das Einspracheverfahren ist kostenlos.
 Rechtsmittel
 
-1 Einspracheentscheide können binnen zwanzig Tagen nach erfolgter Zustellung mit Beschwerde beim
-Regierungsrat angefochten werden.
+1 Einspracheentscheide können binnen zwanzig Tagen nach erfolgter Zustellung mit Beschwerde beim Regierungsrat
+angefochten werden.
 2 Gegen Entscheide des Regierungsrates kann binnen zwanzig Tagen nach erfolgter Zustellung beim
 Verwaltungsgericht Beschwerde eingereicht werden.
-3
+3 Das Verfahren richtet sich nach der Gesetzgebung über die Verwaltungsrechtspflege 3 .
 
 VII.
+
+ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
+
 § 28
 
-Das Verfahren richtet sich nach der Gesetzgebung über die Verwaltungsrechtspflege 4 .
-ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
 Bisherige Verfügungen
 
 Verfügungen betreffend Gesuche um Ausbildungsbeiträge werden auf Antrag des Gesuchstellers für den Rest der
 Ausbildungsdauer angepasst.
 § 29
-1
 
 Rechtskraft
-Diese Verordnung untersteht dem fakultativen Referendum; sie ist im Amtsblatt zu veröffentlichen.
 
-Sie tritt gemäss Art. 46 des Organisationsgesetzes 5 auf den 1. August 1996 in Kraft und ist in die
+1 Diese Verordnung untersteht dem fakultativen Referendum; sie ist im Amtsblatt zu veröffentlichen.
+2 Sie tritt gemäss Art. 46 des Organisationsgesetzes 4 auf den 1. August 1996 in Kraft und ist in die
+
 Gesetzessammlung aufzunehmen.
+3 Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere die Vollziehungsverordnung
+vom 18. Mai 1984 zum Gesetz über die Ausbildungsbeiträge (Stipendienverordnung) 5 .
+
+Endnoten
+1
+
+A 1996, 661, 1309
+
 2
 
-Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere die Vollziehungsverordnung
-vom 18. Mai 1984 zum Gesetz über die Ausbildungsbeiträge (Stipendienverordnung) 6 .
+NG 311.4
+
 3
+
+NG 265
+
+4
+
+NG 151.1 (heute aufgehoben)
+
+5
+
+A 1984, 629, A 1989, 807, A 1992, 1093, A 1993, 1194
+
+6
+
+Fassung gemäss Landratsbeschluss vom 22. März 2000, A 2000, 415, 890, 1621; in Kraft seit 1. Januar 2001
+
+7
+
+Fassung gemäss Landratsbeschluss vom 19. September 2007, A 2007, 1541, 1971; in Kraft seit 1. Januar 2008
