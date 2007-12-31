@@ -4,8 +4,8 @@ sr: "974.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/25_25_25"
 title: "Ordonnance du 12 décembre 1977 concernant la coopération au développement et l'aide humanitaire internationales"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/25_25_25/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-25_25_25-20070101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/25_25_25/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-25_25_25-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ et l’aide humanitaire internationales
 
 974.01
 
-du 12 décembre 1977 (Etat le 5 décembre 2006)
+du 12 décembre 1977 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 15 de la loi fédérale du 19 mars 19761 sur la coopération au développement
@@ -387,7 +387,7 @@ moyens financiers.
 
 Section 5
 
-Mise en oeuvre
+Mise en œuvre
 
 Art. 21
 
@@ -451,8 +451,7 @@ internationaux (CIDCI)21
 
 1 Le Comité interdépartemental pour le développement et la coopération internatio-
 
-naux (CIDCI) se compose de représentants de la DDC, du SECO et de
-l’Administration fédérale des finances. Des représentants d’autres services fédéraux,
+naux (CIDCI) se compose de représentants de la DDC, du SECO et de l’Administration fédérale des finances. Des représentants d’autres services fédéraux,
 notamment de la Direction politique du Département fédéral des affaires étrangères,
 de l’Office fédéral de la culture, de l’Office fédéral de la santé publique, du Secrétariat d’Etat à l’éducation et à la recherche22 du Département fédéral de l’intérieur, de
 l’Office fédéral de l’agriculture du Département fédéral de l’économie, de l’Office
@@ -468,8 +467,8 @@ réunions du CIDCI quand des sujets touchant leur compétence sont abordés.23
 
 Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juillet 1988
 (RO 1988 959).
-[RO 1975 2373, 1976 504, 1988 1206, 1993 2525. RO 1996 518 art.71 let. b]. Voir
-actuellement l’O du 11 déc. 1995 sur les marchés publics (RS 172.056.11).
+[RO 1975 2373, 1976 504, 1988 1206, 1993 2525. RO 1996 518 art.71 let. b].
+Voir actuellement l’O du 11 déc. 1995 sur les marchés publics (RS 172.056.11).
 Nouvelle dénomination selon le ch. I de l’O du 28 janv. 1998, en vigueur depuis
 le 1er mars 1998 (RO 1998 873). Il a été tenu compte de cette modification dans tout le
 présent texte.
@@ -560,34 +559,9 @@ Nouvelle teneur selon le ch. I de l’O du 28 janv. 1998, en vigueur depuis le 1
 
 Coopération au développement et aide humanitaire internationale – O
 
-Art. 2627
-
 974.01
 
-Comité consultatif pour l’aide en cas de catastrophe
-
-1 Le Comité consultatif pour l’aide en cas de catastrophe (comité) se compose de
-
-représentants du Département fédéral des affaires étrangères, du Département fédéral, de la défense, de la protection de la population et des sports28, du Département
-fédéral de justice et police, du Département fédéral des finances et de la CroixRouge suisse. Des représentants d’autres services fédéraux ou d’oeuvres d’entraide
-privées peuvent être associés à ses travaux.
-2 Il incombe en particulier au comité:
-
-a.
-
-De coordonner l’activité des services fédéraux et des institutions ne relevant
-pas de l’administration fédérale, qui sont directement intéressés à l’aide en
-cas de catastrophe à l’étranger ou y participent;
-
-b.
-
-De conseiller la DDC quant à des questions de principe et à la réalisation
-pratique de l’aide en cas de catastrophe.
-
-3 Le délégué pour les missions de secours à l’étranger préside le comité et en assure
-
-le secrétariat. Chacun des services et institutions représentés au sein du comité peut
-demander la convocation d’une séance.
+Art. 2627
 
 Section 7
 
@@ -600,7 +574,7 @@ Information et relations en Suisse
 1 Les offices fédéraux compétents informent l’opinion publique sur la coopération au
 
 développement et l’aide humanitaire internationales en général et sur la contribution
-suisse.29
+suisse.28
 2 Ils entretiennent des relations avec les cantons, les communes, les universités ainsi
 
 qu’avec les organisations suisses et les milieux privés, dans la mesure où ces rapports servent à promouvoir la coopération au développement et l’aide humanitaire.
@@ -618,22 +592,6 @@ s’intéressent à la coopération internationale au développement.
 2 La conférence permet l’échange de vues et d’expériences relatives à des problèmes
 
 actuels ayant trait à la coopération au développement; elle doit promouvoir la compréhension du public pour la politique de développement.
-27
-28
-29
-
-Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juillet 1988
-(RO 1988 959).
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
-Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juillet 1988
-(RO 1988 959).
-
-9
-
-974.01
-
-Coopération économique et technique
-
 3 Des institutions et des personnes extérieures à l’administration fédérale peuvent
 
 être associées à la préparation et à la réalisation de la conférence.
@@ -647,7 +605,23 @@ et, plus généralement, l’enseignement dans les domaines de la coopération a
 s’agit de coopération au développement.
 2 Le SECO peut confier des mandats de recherche dans le cadre de sa compétence.
 
-Section 830
+27
+
+28
+
+Abrogé par le ch. II 14 de l’O du 12 sept. 2007 concernant l'abrogation et l'adaptation
+d'ordonnances dans le cadre de la réorganisation des commissions extraparlementaires,
+avec effet au 1er janv. 2008 (RO 2007 4525).
+Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juillet 1988
+(RO 1988 959).
+
+9
+
+974.01
+
+Section 829
+
+Coopération économique et technique
 
 ...
 
@@ -661,7 +635,7 @@ Art. 31
 
 Abrogation du droit en vigueur
 
-La présente ordonnance abroge en particulier l’ordonnance du 13 septembre 197231
+La présente ordonnance abroge en particulier l’ordonnance du 13 septembre 197230
 concernant la coopération technique avec les pays en voie de développement.
 Art. 32
 
@@ -669,20 +643,20 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1978.
 
-30
+29
 
-31
+30
 
 10
 
-Abrogée par le ch. II 111 de l'O du 8 nov. 2006 portant adaptation d'ordonnances du
+Abrogée par le ch. II 111 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
 Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
 (RO 2006 4705).
 [RO 1972 2480]
 
 11
 
-32
+31
 
 DDC
 
@@ -759,11 +733,12 @@ assure la coordination
 (Art. 8, al. 4)
 Conseil fédéral
 
-Annexe 132
-
 974.01
 
-Nouvelle teneur selon le ch. II de l’O du 6 mai 1992 (RO 1992 1122). Mise à jour selon le ch. I 13 de l’O du 26 juin 1996 sur l’attribution de nouvelles compétences de décision dans l’administration fédérale, en vigueur depuis le 1er août 1996 (RO 1996 2243).
+Annexe 131
+
+Nouvelle teneur selon le ch. II de l’O du 6 mai 1992 (RO 1992 1122). Mise à jour selon le ch. I 13 de l’O du 26 juin 1996 sur l’attribution de nouvelles
+compétences de décision dans l’administration fédérale, en vigueur depuis le 1er août 1996 (RO 1996 2243).
 
 DDC
 
@@ -816,14 +791,15 @@ Coopération au développement et aide humanitaire internationale – O
 
 Coopération économique et technique
 
-Annexe 233
+Annexe 232
 
 Compétence financière dans le domaine de l’aide humanitaire
 (selon l’art. 16)
 Montant des
 engagements
 
-Compétence financière pour des mesures d’aide humanitaire
+Compétence financière pour des mesures d’aide
+humanitaire
 (y compris les mesures d’aide en cas de catastrophe
 à l’étranger)
 
@@ -841,7 +817,7 @@ jusqu’à 5 millions de francs
 
 DDC
 
-33
+32
 
 12
 

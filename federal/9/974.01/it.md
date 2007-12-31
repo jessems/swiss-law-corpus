@@ -4,8 +4,8 @@ sr: "974.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/25_25_25"
 title: "Ordinanza del 12 dicembre 1977 su la cooperazione allo sviluppo e l'aiuto umanitario internazionali"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/25_25_25/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-25_25_25-20070101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/25_25_25/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-25_25_25-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ e l’aiuto umanitario internazionali
 
 974.01
 
-del 12 dicembre 1977 (Stato 5 dicembre 2006)
+del 12 dicembre 1977 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 15 della legge federale del 19 marzo 19761 su la cooperazione allo
@@ -72,9 +72,9 @@ RS 974.0
 Nuovo testo giusta il n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998
 (RU 1998 873).
 3
-La designazione dell’unità amministrativa è stata adattata in applicazione dell'art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modifica è
-stato tenuto conto in tutto il presente testo.
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+Di detta modifica è stato tenuto conto in tutto il presente testo.
 4
 Nuova denominazione giusta l’art. 1 del DCF non pubblicato del 19 dic. 1997
 (RU 2000 187). Di detta modificazione è stato tenuto conto in tutto il presente testo.
@@ -332,9 +332,11 @@ l’aiuto alimentare dell’Accordo internazionale sul grano del 1986 (RS 916.11
 Nuova denominazione giusta l’art. 1 del DCF del 23 apr. 1980 concernente l’adattamento
 delle disposizioni di diritto federale alle nuove denominazioni dei dipartimenti e uffici
 (non pubblicato). Di tale modificazione è tenuto conto in tutto il presente testo.
-Nuovo testo giusta il n. I 13 dell’O del 26 giu. 1996 sulla nuova attribuzione delle competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996
+Nuovo testo giusta il n. I 13 dell’O del 26 giu. 1996 sulla nuova attribuzione delle
+competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996
 (RU 1996 2243).
-Nuovo testo giusta il n. I 13 dell’O del 26 giu. 1996 sulla nuova attribuzione delle competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996
+Nuovo testo giusta il n. I 13 dell’O del 26 giu. 1996 sulla nuova attribuzione delle
+competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996
 (RU 1996 2243).
 Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° lug. 1988
 (RU 1988 959).
@@ -428,17 +430,14 @@ internazionali20
 
 1 Il Comitato interdipartimentale per lo sviluppo e la cooperazione internazionali
 
-(CISCI) è composto di rappresentanti della DSC, della SECO e
-dell’Amministrazione federale delle finanze. Possono partecipare alle sedute del
-CISCI rappresentanti di altri servizi federali, in particolare della Direzione politica
-del Dipartimento federale degli affari esteri, dell’Ufficio federale della cultura,
+(CISCI) è composto di rappresentanti della DSC, della SECO e dell’Amministrazione federale delle finanze. Possono partecipare alle sedute del CISCI
+rappresentanti di altri servizi federali, in particolare della Direzione politica del
+Dipartimento federale degli affari esteri, dell’Ufficio federale della cultura,
 dell’Ufficio federale della sanità pubblica, della Segreteria di Stato per l’educazione
-e la ricerca21 del Dipartimento federale dell’interno, dell’Ufficio federale
-dell’agricoltura del Dipartimento federale dell’economia, dell’Ufficio federale
-dell’ambiente, delle foreste e del paesaggio, del Dipartimento federale
-dell’ambiente, dei trasporti, dell’energia e delle comunicazioni e della Segreteria
-generale del Dipartimento federale di giustizia e polizia, se sono trattati temi di loro
-competenza.22
+e la ricerca21 del Dipartimento federale dell’interno, dell’Ufficio federale dell’agricoltura del Dipartimento federale dell’economia, dell’Ufficio federale dell’ambiente,
+delle foreste e del paesaggio, del Dipartimento federale dell’ambiente, dei trasporti,
+dell’energia e delle comunicazioni e della Segreteria generale del Dipartimento
+federale di giustizia e polizia, se sono trattati temi di loro competenza.22
 2 Al CISCI incombe segnatamente di:
 
 a.
@@ -475,8 +474,8 @@ dei servizi rappresentati nel CISCI può chiedere la convocazione d’una seduta
 l’O dell’11 dic. 1995 sugli acquisti pubblici (RS 172.056.11).
 Nuova denominazione giusta il n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998
 (RU 1998 873). Di detta mod. è stato tenuto conto in tutto il presente testo.
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 Nuovo testo giusta il n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998
 (RU 1998 873).
 
@@ -522,51 +521,6 @@ bisogno, su iniziativa dei due presidenti oppure a domanda di una delle due comm
 
 Art. 2626
 
-Comitato consultivo per l’aiuto in caso di catastrofe
-
-1 Il Comitato consultivo per l’aiuto in caso di catastrofe (Comitato consultivo) è
-
-composto di rappresentanti del Dipartimento federale degli affari esteri, del Dipartimento federale della difesa, della protezione della popolazione e dello sport27, del
-Dipartimento federale di giustizia e polizia, del Dipartimento federale delle finanze e
-della Croce Rossa svizzera. Può far capo alla collaborazione di rappresentanti d’altri
-servizi federali o di opere assistenziali private.
-2 Al Comitato consultivo incombe in particolare:
-
-23
-24
-25
-26
-27
-
-8
-
-a.
-
-la coordinazione dei servizi federali e delle istituzioni estranee all’amministrazione federale, che sono direttamente interessate all’aiuto in caso di catastrofe o che vi partecipano;
-
-b.
-
-la consulenza alla DSC riguardo a temi fondamentali e all’attuazione pratica
-dell’aiuto in caso di catastrofe.
-
-Nuovo testo giusta il n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998
-(RU 1998 873).
-Nuovo testo giusta il n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998
-(RU 1998 873).
-Nuovo testo giusta il n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998
-(RU 1998 873).
-Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° lug. 1988
-(RU 1988 959).
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-
-Sviluppo e aiuto umanitario internazionali
-
-974.01
-
-3 Il Delegato per l’aiuto in caso di catastrofe all’estero presiede il Comitato consul-
-
-tivo e cura la segreteria. Ogni servizio o istituzione, rappresentato nel Comitato consultivo, può domandare la convocazione di una seduta.
-
 Sezione 7: Compiti particolari
 Art. 27
 
@@ -574,10 +528,36 @@ Informazione e relazioni in Svizzera
 
 1 Gli uffici federali competenti informano l’opinione pubblica circa la cooperazione
 
-internazionale allo sviluppo e l’aiuto umanitario internazionali in generale e la contribuzione svizzera.28
+internazionale allo sviluppo e l’aiuto umanitario internazionali in generale e la contribuzione svizzera.27
 2 Essi curano le relazioni con i Cantoni, i Comuni e le università, come pure con le
 
 organizzazioni svizzere e le cerchie private, nella misura in cui dette relazioni servono a promuovere la cooperazione allo sviluppo e l’aiuto umanitario.
+
+23
+24
+25
+26
+
+27
+
+8
+
+Nuovo testo giusta il n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998
+(RU 1998 873).
+Nuovo testo giusta il n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998
+(RU 1998 873).
+Nuovo testo giusta il n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998
+(RU 1998 873).
+Abrogato dal n. II 14 dell'O del 12 set. 2007 concernente l’abrogazione e l’adeguamento
+di ordinanze nell’ambito del riordinamento delle commissioni extraparlamentari, con
+effetto dal 1° gen. 2008 (RU 2007 4525).
+Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° lug. 1988
+(RU 1988 959).
+
+Sviluppo e aiuto umanitario internazionali
+
+974.01
+
 3 La DSC coordina la compilazione e la pubblicazione della statistica su l’«aiuto
 
 pubblico allo sviluppo», della Svizzera.
@@ -607,18 +587,7 @@ umanitario. La SECO ha il diritto di esprimere il proprio parere nell’ambito d
 cooperazione allo sviluppo.
 2 La SECO può affidare mandati di ricerca nel quadro della sua competenza.
 
-28
-
-Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° lug. 1988
-(RU 1988 959).
-
-9
-
-974.01
-
-Cooperazione economica e tecnica
-
-Sezione 8: 29 ...
+Sezione 8:28 ...
 Art. 30
 
 Sezione 9: Disposizioni finali
@@ -626,26 +595,25 @@ Art. 31
 
 Abrogazione
 
-È segnatamente abrogata l’ordinanza del 13 settembre 197230 concernente la cooperazione tecnica con i Paesi in via di sviluppo.
+È segnatamente abrogata l’ordinanza del 13 settembre 197229 concernente la cooperazione tecnica con i Paesi in via di sviluppo.
 Art. 32
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1978.
 
+28
+
 29
 
-30
-
-10
-
 Abrogata dal n. II 111 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze
-del
-Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
-effetto dal 1° gen. 2007 (RU 2006 4705).
+del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale,
+con effetto dal 1° gen. 2007 (RU 2006 4705).
 [RU 1972 2257]
 
-31
+9
+
+30
 
 Dipartimento federale Dipartimento federale
 dell’economia pubblica, degli affari esteri, con
@@ -712,7 +680,7 @@ privata (art. 9 e 10)
 Consiglio
 federale
 
-Allegato 131
+Allegato 130
 
 Nuovo testo giusta il n. II dell’O del 6 mag. 1992 (RU 1992 1122). Aggiornato giusta il n. I 13 dell’O del 26 giu. 1996 sulla nuova attribuzione delle
 competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996 (RU 1996 2243).
@@ -779,11 +747,7 @@ Competenze finanziarie nel settore della cooperazione allo sviluppo
 
 Sviluppo e aiuto umanitario internazionali
 
-974.01
-
-Cooperazione economica e tecnica
-
-Allegato 232
+Allegato 231
 
 Competenze finanziarie nel quadro dell’aiuto umanitario
 (art. 16)
@@ -793,9 +757,7 @@ oltre 5 milioni fino a 20 milioni di
 franchi
 fino a 5 milioni di franchi
 
-32
-
-12
+31
 
 Competenza finanziaria per provvedimenti d’aiuto
 umanitario (compresi i provvedimenti d’aiuto in caso
@@ -805,6 +767,8 @@ Dipartimento federale degli affari esteri, con l’accordo
 del Dipartimento federale delle finanze
 DSC
 
-Nuovo testo giusta il n. II dell’O del 6 mag. 1992 (RU 1992 1122). Aggiornato giusta
-il n. I 13 dell’O del 26 giu. 1996 sulla nuova attribuzione delle competenze decisionali
+Nuovo testo giusta il n. II dell’O del 6 mag. 1992 (RU 1992 1122). Aggiornato giusta il n.
+I 13 dell’O del 26 giu. 1996 sulla nuova attribuzione delle competenze decisionali
 nell’Amministrazione federale, in vigore dal 1° ago. 1996 (RU 1996 2243).
+
+12
