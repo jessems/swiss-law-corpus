@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/164"
 title: "Ordinanza del 3 luglio 2001 sulla riduzione dei premi nell’assicurazione malattie per beneficiari di rendite residenti in uno Stato membro dell’Unione europea, in Islanda, in Norvegia o nel Regno Unito (ORPMUE)"
 short: "ORPMUE"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/164/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-164-20060101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/164/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-164-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla riduzione dei premi nell’assicurazione malattie
 per beneficiari di rendite residenti in uno Stato membro
 della Comunità europea, in Islanda o in Norvegia1
 (ORPMCE)
-del 3 luglio 2001 (Stato 27 dicembre 2005)
+del 3 luglio 2001 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 66a capoverso 3 della legge federale del 18 marzo 19942
@@ -145,9 +145,9 @@ Corsi di conversione
 
 La sostanza netta ai sensi dell’articolo 3 capoverso 3 e il reddito computabile ai
 sensi dell’articolo 4 vengono convertiti in franchi svizzeri secondo il corso valido al
-momento della richiesta. Per la conversione è applicabile per analogia l’articolo
-18 dell’ordinanza del 26 maggio 196111 concernente l’assicurazione facoltativa per
-la vecchiaia, i superstiti e l’invalidità.
+momento della richiesta. Per la conversione è applicabile per analogia l’articolo 18
+dell’ordinanza del 26 maggio 196111 concernente l’assicurazione facoltativa per la
+vecchiaia, i superstiti e l’invalidità.
 Art. 6
 
 Reddito determinante
@@ -217,8 +217,7 @@ Obblighi di collaborazione e d’informazione
 
 1 I beneficiari di rendite che fanno valere il diritto a una riduzione dei premi devono
 
-fornire all’Istituzione comune le necessarie informazioni conformi a verità e
-produrre i documenti giustificativi richiesti.
+fornire all’Istituzione comune le necessarie informazioni conformi a verità e produrre i documenti giustificativi richiesti.
 2 Essi informano immediatamente l’Istituzione comune su ogni mutamento della
 
 situazione familiare, su ogni cambiamento di Paese di residenza e su ogni modifica
@@ -284,35 +283,26 @@ Versamento dei sussidi federali
 1 Su richiesta dell’Istituzione comune i sussidi federali necessari per la riduzione dei
 
 premi vengono versati dall’UFSP15 entro i limiti dei crediti stanziati.
-2 I sussidi federali non utilizzati durante l’anno in corso vanno detratti da quelli
+2 I sussidi federali non utilizzati durante l’anno in corso vanno detratti da quelli previsti per l’anno successivo.
 
-previsti per l’anno successivo.
 Art. 17
 
 Conteggio e controllo dell’impiego dei sussidi federali
 
-1 Gli articoli 7 capoversi 1 e 2 e 8 dell’ordinanza del 12 aprile 199516 concernente i
+1 Gli articoli 5 capoversi 1 e 2 e 6 dell’ordinanza del 7 novembre 200716 concernente
 
-sussidi della Confederazione per la riduzione dei premi nell’assicurazione malattie
-sono applicabili per analogia relativamente al conteggio e al controllo dell’impiego
-dei sussidi federali.
+il sussidio della Confederazione per la riduzione dei premi nell’assicurazione malattie (ORPM) si applicano per analogia al conteggio e al controllo dell’impiego dei
+sussidi federali.17
 2 L’apposito modulo va compilato distinguendo i dati dei singoli Stati membri della
 
-Comunità europea, dell’Islanda e della Norvegia e dei singoli assicuratori.17
+Comunità europea, dell’Islanda e della Norvegia e dei singoli assicuratori.18
 Art. 18
 
 Esecuzione
 
 Il Dipartimento ha la facoltà di emanare disposizioni più dettagliate in merito
 all’esecuzione della presente ordinanza.
-Art. 1918
-
-Disposizione transitoria
-
-Per i primi tre anni civili successivi all’entrata in vigore della presente ordinanza,
-invece dei premi medi giusta l’articolo 7 saranno determinanti i premi superiori del
-15 per cento ai premi minimi dell’assicurazione obbligatoria delle cure medicosanitarie validi in ciascuno degli Stati membri della Comunità europea nonché in
-Islanda e in Norvegia per i beneficiari di rendite e per i loro familiari assicurati.
+Art. 1919
 Art. 20
 
 Entrata in vigore
@@ -322,13 +312,19 @@ La presente ordinanza entra in vigore il 1° giugno 2002.
 15
 16
 17
+
 18
+19
 
 La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell'O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
 RS 832.112.4
+Nuovo testo giusta l’art. 9 cpv. 2 dell’O del 7 nov. 2007 concernente il sussidio della
+Confederazione per la riduzione dei premi nell’assicurazione malattie, in vigore dal
+1° gen. 2008 (RS 832.112.4).
 Nuovo testo giusta il n. I dell’O del 22 mag. 2002 (RU 2002 1641).
-Nuovo testo giusta il n. I dell’O del 22 mag. 2002 (RU 2002 1641).
+Abrogato dal n. IV 53 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
 5
 
@@ -336,8 +332,8 @@ Nuovo testo giusta il n. I dell’O del 22 mag. 2002 (RU 2002 1641).
 
 Assicurazione contro le malattie
 
-Disposizione finale della modifica del 9 novembre 200519
-Durante i primi tre mesi dell’anno civile a contare dall’entrata un vigore del Protocollo del 26 ottobre 200420 all’Accordo tra la Comunità europea e i suoi Stati membri, da una parte, e la Confederazione svizzera, dall’altra, sulla libera circolazione
+Disposizione finale della modifica del 9 novembre 200520
+Durante i primi tre mesi dell’anno civile a contare dall’entrata un vigore del Protocollo del 26 ottobre 200421 all’Accordo tra la Comunità europea e i suoi Stati membri, da una parte, e la Confederazione svizzera, dall’altra, sulla libera circolazione
 delle persone, relativo alla partecipazione, in qualità di Parti contraenti, della
 Repubblica ceca, Repubblica di Estonia, Repubblica di Cipro, Repubblica di Lettonia, Repubblica di Lituania, Repubblica di Ungheria, Repubblica di Malta, Repubblica di Polonia, Repubblica di Slovenia e Repubblica Slovacca, successivamente
 alla loro adesione all’Unione europea, al posto dei premi medi di cui all’articolo 7
@@ -347,15 +343,10 @@ premi che superano del 15 per cento i premi più bassi dell’assicurazione obbl
 delle cure mediche applicabili nel singolo nuovo Stato membro della Comunità
 europea.
 
-19
-
 20
+21
 
 6
 
-RU 2005 6645. Entra in vigore contemporaneamente all’art. 2 n. 11 (art. 95a LAMal)
-del DF del 17 dic. 2004 che approva e traspone nel diritto svizzero, mediante revisione
-delle misure collaterali, il Prot. concluso con la Comunità europea e i suoi Stati membri
-relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai nuovi Stati
-membri della Comunità europea (FF 2004 6321).
+RU 2005 6645. In vigore dal 1° apr. 2006.
 FF 2004 5353
