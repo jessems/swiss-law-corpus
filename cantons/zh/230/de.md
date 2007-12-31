@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "230"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/123058/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/123060/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22160"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ jeden Bezirk fest.
 Schätzungen vorgenommen werden, Gelegenheit, sich durch einen
 Abgeordneten vertreten zu lassen. Dieser hat beratende Stimme.
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 1
 
@@ -85,7 +85,7 @@ EG zum ZGB
 § 30.
 § 31. 1 Aufsichtsbehörden über die Zivilstandsämter sind der
 Gemeinderat, der Bezirksrat und die vom Regierungsrat bezeichnete
-Direktion24.
+Direktion25.
 2 Die regelmässige Prüfung der Amtstätigkeit der Zivilstandsbeamten wird von den Gemeinderäten und den Bezirksräten ausgeübt.65
 3 Die Disziplinargewalt über die auf den Zivilstandsämtern tätigen
 Personen steht dem Gemeinderat, dem Bezirksrat und der vom Regierungsrat bezeichneten Direktion zu (Art. 47 ZGB18). Die Verordnung
@@ -110,13 +110,13 @@ Gemeinde angehören (Art. 84 ZGB18),
 Art. 260 a Abs. 1 und Art. 269 a Abs. 1 ZGB18),
 6. für Begehren von Amtes wegen um Verschollenerklärung (Art. 550
 ZGB18),
-7. für das Begehren um Vollziehung einer vom Schenkgeber im Interesse der Gemeinde gemachten Auflage (Art. 246 Abs. 2 OR19),
+7. für das Begehren um Vollziehung einer vom Schenkgeber im Interesse der Gemeinde gemachten Auflage (Art. 246 Abs. 2 OR20),
 8. für die Obliegenheiten der Vormundschaftsbehörde (§ 73).
 2 Der Gemeinderat ist die zuständige Behörde, gegen welche sich
 im Falle von Art. 261 Abs. 2 a. E. ZGB18 die Vaterschaftsklage zu richten hat.
 66
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 3
 
@@ -133,7 +133,7 @@ III. Bezirksrat
 mehreren Gemeinden desselben angehören, stehen unter Aufsicht des
 Bezirksrates (Art. 84 ZGB18).
 § 38. Der Bezirksrat ist zuständig für das Begehren um Vollziehung einer vom Schenkgeber im Interesse des Bezirkes oder mehrerer
-Gemeinden desselben gemachten Auflage (Art. 246 Abs. 2 OR19).
+Gemeinden desselben gemachten Auflage (Art. 246 Abs. 2 OR20).
 § 39. 1 Der Bezirksrat entscheidet über Gesuche betreffend
 Adoption. Das Gesuch ist dem Bezirksrat am Wohnsitz der Adoptiveltern einzureichen.
 2 Der Bezirksrat holt die Stellungnahme der Vormundschaftsbehörde ein. Er trifft darauf die zur Untersuchung der Verhältnisse erforderlichen Vorkehren, soweit die Abklärung nicht schon durch die
@@ -163,18 +163,24 @@ IV. Handelsregisteramt
 das Verzeichnis der Beibehaltungs- und Unterstellungserklärungen
 (Art. 9e und 10b Schlusstitel ZGB18).
 2 Es verwahrt das geschlossene Güterrechtsregister.
-3 Aufsichtsbehörde ist die zuständige Direktion des Regierungsrates24.
+3 Aufsichtsbehörde ist die zuständige Direktion des Regierungsrates25.
+V. Polizei74
+§ 42 a.74 1 Die Polizei ist die zuständige Stelle im Sinne von
+Art. 28 b Abs. 4 ZGB18.
+2 Liegt ein Fall häuslicher Gewalt im Sinne von § 2 des Gewaltschutzgesetzes vom 19. Juni 2006 (GSG)8 vor, richtet sich das Verfahren nach diesem Gesetz.
+3 In den übrigen Fällen sind die §§ 3 Abs. 3, 4, 5 und 7 Abs. 1 GSG8
+sinngemäss anwendbar.
 
-V. Staatsanwaltschaft
-§ 43. Die Staatsanwaltschaft ist die zuständige Behörde:
-für die Mitteilung von Freiheitsstrafen von einem Jahr und darüber an die Vormundschaftsbehörden (Art. 371 ZGB18),
+VI. Staatsanwaltschaft75
+§ 43.73 Die Oberstaatsanwaltschaft ist die zuständige Behörde:
+1. für die Mitteilung von Freiheitsstrafen von einem Jahr und darüber an die Vormundschaftsbehörden (Art. 371 ZGB18),
 2.65 für Klagen auf Auflösung eines Vereins wegen widerrechtlicher
 oder unsittlicher Zwecke (Art. 78 ZGB18),
-65
-3. für Klagen auf Ungültigerklärung der Ehe (Art. 106 Abs. 1 ZGB18).
-1.
+3. für Klagen auf Ungültigerklärung der Ehe (Art. 106 Abs. 1 ZGB18)
+und auf Ungültigerklärung der eingetragenen Partnerschaft (Art. 9
+des Partnerschaftsgesetzes vom 18. Juni 2004 [PartG]19).
 
-VI. Regierungsrat
+VII. Regierungsrat75
 § 44. 1 Der Regierungsrat ist zuständig:
 1.–3.
 4. für die Ermächtigung zum Geschäftsbetrieb im Sinne von
@@ -182,20 +188,7 @@ Art. 885 ZGB18 (Viehverpfändung),
 5. für die Bewilligung zum Betrieb des Pfandleihgewerbes (Art. 907
 ZGB18),
 6.
-7. für das Begehren um Vollziehung einer vom Schenkgeber im
-Interesse des Kantons oder mehrerer Bezirke gemachten Auflage
-(Art. 246 Abs. 2 OR19),
-8.
-2
-
-Die vom Regierungsrat bezeichnete Direktion ist zuständig:
-9. für Geschäfte der vormundschaftlichen Aufsichtsbehörde zweiter
-Instanz (§ 75), soweit nicht der Rekurs an das Obergericht gegeben ist (§ 44 a GVG, §§ 280 a–j ZPO),
-10.66
-11.42
-65
-
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 5
 
@@ -203,16 +196,26 @@ Instanz (§ 75), soweit nicht der Rekurs an das Obergericht gegeben ist (§ 44 a
 
 EG zum ZGB
 
+7. für das Begehren um Vollziehung einer vom Schenkgeber im
+Interesse des Kantons oder mehrerer Bezirke gemachten Auflage
+(Art. 246 Abs. 2 OR20),
+8.
+2 Die vom Regierungsrat bezeichnete Direktion ist zuständig:
+9.65 für Geschäfte der vormundschaftlichen Aufsichtsbehörde zweiter
+Instanz (§ 75), soweit nicht der Rekurs an das Obergericht gegeben ist (§ 44 a GVG, §§ 280 a–j ZPO),
+10.66
+11.42
 12.65 für die Aufsicht über Stiftungen, die nach ihrer Bestimmung dem
 Kanton oder mehreren Bezirken angehören (Art. 84 ZGB18),
 13.65 für die Änderung der Organisation oder des Zweckes einer Stiftung
 sowie für die Aufhebung oder Änderung von Auflagen oder Bedingungen, an die die Stiftung geknüpft ist (Art. 85 und 86 ZGB18),
 14.65 für die Aufsicht über Einrichtungen der beruflichen Vorsorge
-(Art. 61 BVG22),
+(Art. 61 BVG23),
 44
 15. für zivilstandsrechtliche Angelegenheiten, einschliesslich Namensänderungen und durch das Zivilrecht bedingte Bürgerrechtssachen, soweit nichts anderes bestimmt ist,
 16. für die Überwachung der Auslosung und Tilgung von Anleihenstiteln (Art. 882 ZGB18),
-17. für die Bewilligung zur Ausgabe von Warenpapieren durch Lagerhalter (Art. 482 und 1153–1155 OR19).
+17. für die Bewilligung zur Ausgabe von Warenpapieren durch Lagerhalter (Art. 482 und 1153–1155 OR20).
+
 § 45.65 Gegen Verfügungen der zuständigen Direktion betreffend
 Namensänderung (§ 44 Ziff. 15) kann Rekurs beim Obergericht erhoben werden (§ 44 a GVG, § 274 a ZPO).
 § 45 a.66
@@ -223,6 +226,12 @@ F. Öffentliche Bekanntmachungen65
 die Anzeige erlässt, entscheidet, wie oft die Publikation zu erfolgen hat
 und ob die Anzeige noch in anderer Weise und auch in nichtamtlichen
 Blättern zu veröffentlichen sei.
+6
+
+EG zum ZGB
+
+230
+
 2 Vorbehalten bleiben gesetzliche Bestimmungen für einzelne Fälle
 sowie die vom Zivilgesetzbuch vorgeschriebenen Veröffentlichungen
 im Schweizerischen Handelsamtsblatt.
@@ -230,12 +239,6 @@ im Schweizerischen Handelsamtsblatt.
 Zweiter Titel: Kantonales Zivilrecht
 Erster Abschnitt: Personenrecht
 § 48.
-6
-
-EG zum ZGB
-
-230
-
 § 49. 1 Wald-, Flur-, Viehbesitzer-, Brunnen-, Meliorationsgenossenschaften und Genossenschaften zu ähnlichen Zwecken erhalten das
 Recht der Persönlichkeit nach Massgabe der besonderen Gesetze und,
 soweit diese nichts bestimmen, sobald der Wille, als Körperschaft zu
@@ -254,24 +257,26 @@ Stimmrecht.
 § 53. Niemand darf bei einer Abstimmung in der Versammlung
 der Mitglieder mehr als einen Drittel sämtlicher Teilrechte vertreten.
 § 54. 1 Mitgliedschaften mit Teilrechten sind vererblich und veräusserlich.
-2 Die Teilrechte der Korporationsmitglieder sind in ein besonderes,
-beim Grundbuchamt des Sitzes der Korporation zu führendes Verzeichnis aufzunehmen. Sie sind in allen Beziehungen wie Grundstücke
-zu behandeln; die Übertragung und Verpfändung der Teilrechte erfolgt durch Eintragung in das genannte Verzeichnis.
-3 Die näheren Vorschriften7 erlässt das Obergericht.
-4 Die Gebühren für den Verkehr mit Teilrechten richten sich nach
-dem Notariatsgesetz4.45
-§ 55. Sofern nichts anderes bestimmt ist, richtet sich die Beitragspflicht nach Zahl und Grösse der Teilrechte, welche dem einzelnen
-Mitglied zustehen.
-§ 56. Bei der Auflösung wird das Vermögen der Korporation an
-die Mitglieder verteilt nach Massgabe ihrer Teilrechte.
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 7
 
 230
 
 EG zum ZGB
+
+2 Die Teilrechte der Korporationsmitglieder sind in ein besonderes,
+beim Grundbuchamt des Sitzes der Korporation zu führendes Verzeichnis aufzunehmen. Sie sind in allen Beziehungen wie Grundstücke
+zu behandeln; die Übertragung und Verpfändung der Teilrechte erfolgt durch Eintragung in das genannte Verzeichnis.
+3 Die näheren Vorschriften7 erlässt das Obergericht.
+4 Die Gebühren für den Verkehr mit Teilrechten richten sich nach
+dem Notariatsgesetz4.45
+
+§ 55. Sofern nichts anderes bestimmt ist, richtet sich die Beitragspflicht nach Zahl und Grösse der Teilrechte, welche dem einzelnen
+Mitglied zustehen.
+§ 56. Bei der Auflösung wird das Vermögen der Korporation an
+die Mitglieder verteilt nach Massgabe ihrer Teilrechte.
 
 Zweiter Abschnitt: Familienrecht
 A. Allgemeine Bestimmungen64
@@ -286,9 +291,18 @@ Abis. Eherecht64
 Art. 131 Abs. 1 ZGB18. Vorbehalten bleibt die Zuständigkeit der von
 der Gemeinde in Anwendung von § 19 Abs. 2 des Jugendhilfegesetzes
 bezeichneten Stelle.
+
+8
+
+EG zum ZGB
+
+230
+
 2 Die Inkassohilfe wird auch gewährleistet für Unterhaltsansprüche
 aus vorsorglichen Massnahmen, die im Rahmen von Scheidungs- oder
 Trennungsverfahren angeordnet wurden, sowie aus Eheschutzmassnahmen (Art. 173 und 176 ZGB18).
+3 Abs. 1 und 2 gelten sinngemäss für die Inkassohilfe im Zusammenhang mit der eingetragenen Partnerschaft (Art. 13 und 34 Abs. 4
+PartG19).72
 
 Ater. Eltern- und Kindesrecht65
 § 58. 1 Steht die elterliche Sorge65 nur einem Elternteil zu, so hat
@@ -300,18 +314,10 @@ anders ansetzen.
 nicht nachkommt oder wenn Anhaltspunkte dafür vorliegen, dass das
 eingereichte Inventar unvollständig oder unrichtig ist, oder wenn der
 Inhaber der elterlichen Sorge65 es beantragt, so nimmt die Vormundschaftsbehörde ein amtliches Inventar auf.
-
-8
-
-EG zum ZGB
-
-230
-
 3 Auf das private und das amtliche Inventar finden die Vorschriften
 der §§ 93–97 entsprechende Anwendung.
 4 Wird ein amtliches Inventar aufgenommen (§ 125), so fällt die
 Pflicht zur Einreichung eines privaten Inventars dahin.
-
 § 59.70 1 Die Vormundschaftsbehörde und im Rahmen der Volksschulgesetzgebung die Schulpflege schreiten von Amtes wegen ein,
 sobald ihnen die Gefährdung des leiblichen oder geistigen Wohles
 eines Kindes (Art. 307, 308, 310, 311 und 313 ZGB18) oder des Kindesvermögens (Art. 324 und 325 ZGB18) zur Kenntnis kommt.
@@ -319,6 +325,15 @@ eines Kindes (Art. 307, 308, 310, 311 und 313 ZGB18) oder des Kindesvermögens (
 unterlassen, dem körperlich oder geistig gebrechlichen Kind eine
 angemessene, seinen Fähigkeiten und Neigungen so weit möglich entsprechende allgemeine und berufliche Ausbildung zu verschaffen
 (Art. 302 Abs. 2 ZGB18). Sie treffen auch die erforderlichen Massnahmen zum Schutz unbeaufsichtigter Kinder (Förderung der Kinderkrippen, Kindergärten, Jugendhorte usw.).
+
+1. 1. 08 - 59
+
+9
+
+230
+
+EG zum ZGB
+
 § 60. 1 Anzeigepflichtig sind öffentlichrechtlich angestellte Personen sowie Behördenmitglieder, die in Ausübung ihrer Tätigkeit
 Kenntnis von einem Fall erhalten, welcher das vormundschaftliche
 Einschreiten als geboten erscheinen lässt, insbesondere Gerichts- und
@@ -337,17 +352,7 @@ der Anhörung Stellung zu nehmen.64
 und im Rahmen ihrer Zuständigkeit die Schulpflege vor der endgültigen Erledigung provisorische Massnahmen.70
 2 Von der Art der Erledigung ist demjenigen, der die Anzeige
 erstattet hat, auf sein Verlangen Kenntnis zu geben.
-
-1. 1. 07 - 55
-
-9
-
-230
-
-EG zum ZGB
-
 3 Ebenso ist dem Bezirksrat und der Heimatbehörde von der angeordneten Massnahme Mitteilung zu machen.
-
 § 63. Über die Verfügungen der Vormundschaftsbehörde sowie
 über Verschleppung der Angelegenheit steht jedermann, der ein Interesse hat, die Beschwerde zu (Art. 420 Abs. 2 ZGB18).
 § 64.
@@ -357,6 +362,13 @@ Eltern, und wenn diese nicht dazu imstande sind, das Kind, in letzter
 Linie die unterstützungspflichtigen Verwandten. Das Kindesvermögen
 ist wenn nötig zur Sicherstellung der Versorgungskosten in die Schirmlade zu legen.
 §§ 66–69.
+
+10
+
+EG zum ZGB
+
+230
+
 § 70.65 1 Die Entziehung und die Wiederherstellung der elterlichen Sorge erfolgt durch die Vormundschaftsbehörde (Art. 312 und
 313 ZGB18) oder durch den Bezirksrat auf Antrag der Vormundschaftsbehörde (Art. 311 und 313 ZGB18).
 2 Die Neuregelung der elterlichen Sorge gemäss Art. 298 a Abs. 2
@@ -370,13 +382,6 @@ I. Vormundschaftliche Organe
 2 Die Vormundschaftsbehörde des Heimatortes kann die Bevormundung oder Verbeiständung bei der Wohnsitzgemeinde beantragen
 und zur Wahrung der Interessen eines Angehörigen, der in einer andern Gemeinde bevormundet werden soll oder bevormundet ist, bei
 der Aufsichtsbehörde Beschwerde führen.
-
-10
-
-EG zum ZGB
-
-230
-
 § 74. 1 Der Gemeinderat kann die Besorgung des Vormundschaftswesens an seiner Statt auch einer Kommission von drei oder
 fünf Mitgliedern aus seiner Mitte übertragen.
 2 Durch Gemeindebeschluss kann die Besorgung des Vormundschaftswesens einer besonderen Kommission von mindestens drei Mitgliedern übertragen werden. Die Wahl erfolgt durch die Gemeinde.
@@ -388,6 +393,14 @@ Aufgaben der vormundschaftlichen Fürsorge besonderen Amtsstellen
 einzelne Gemeinden.
 § 75.65 Aufsichtsbehörde erster Instanz ist der Bezirksrat. Aufsichtsbehörde zweiter Instanz ist die vom Regierungsrat bezeichnete
 Direktion (§ 44 Ziff. 9), unter Vorbehalt der Zuständigkeit des Obergerichts zur Behandlung von Rekursen (§ 44 a GVG, §§ 280 a–j ZPO).
+
+1. 1. 08 - 59
+
+11
+
+230
+
+EG zum ZGB
 
 II. Familienvormundschaft
 § 76. 1 Begehren um Anordnung der Familienvormundschaft
@@ -405,14 +418,6 @@ Familie zurückzustellen und eine Abschrift in dem Archiv des Bezirksrates aufzu
 Rücksicht auf den Inhalt des Inventars zur Pflicht gemacht. Die Vorschriften über die Mitteilungspflicht der Vormundschaftsbehörden
 gegenüber den Steuerbehörden39 gelten indessen auch für die Fälle der
 Familienvormundschaft.
-1. 1. 07 - 55
-
-11
-
-230
-
-EG zum ZGB
-
 § 78. Der Vormund hat dem Familienrat jährlich Bericht und
 Rechnung vorzulegen.
 § 79. 1 Je das zweite Jahr hat der Vormund auch dem Bezirksrat
@@ -424,6 +429,13 @@ hat.
 3 Erfolgen diese Berichterstattungen nicht rechtzeitig, so hat sie der
 Bezirksrat unter Androhung einer Ordnungsbusse auf einen neu zu
 bestimmenden Termin einzufordern, und wenn auch diese Frist erfolglos bleibt, auf Aufhebung der Familienvormundschaft anzutragen.
+
+12
+
+EG zum ZGB
+
+230
+
 § 80.65 Der Bezirksrat ist zuständig für die Aufhebung der Familienvormundschaft (Art. 366 ZGB18).
 § 81. 1 Hört die Familienvormundschaft auf, so ist auf den Zeitpunkt des Erlöschens Schlussrechnung vorzulegen.
 2 Wird die Familienvormundschaft in eine ordentliche verwandelt,
@@ -440,12 +452,6 @@ unverheirateter Frauen (Art. 309 ZGB18) übertragen werden.
 3 Er ist angemessen zu entschädigen.
 4 Ein Amtsvormund kann auch für mehrere Gemeinden gemeinsam bestellt werden.
 
-12
-
-EG zum ZGB
-
-230
-
 IV. Entmündigungsverfahren
 § 83. 1 Entmündigungen (Art. 369–372 ZGB18) und Verbeiratungen (Art. 395 ZGB18) erfolgen auf Antrag der Vormundschaftsbehörde
 durch den Bezirksrat.65
@@ -458,6 +464,15 @@ Krankenanstalten einzuholen.
 2 Die für das Gutachten nötigen Erhebungen und Berichte soll der
 Arzt selbst einziehen; er kann auch Erhebungen, insbesondere die
 Einvernahme von Zeugen, durch das Statthalteramt verlangen.
+
+1. 1. 08 - 59
+
+13
+
+230
+
+EG zum ZGB
+
 §§ 85–87.66
 § 88. Die Veröffentlichung der Bevormundung und der Wahl des
 Vormundes erfolgt durch die Vormundschaftsbehörde (Art. 375
@@ -473,22 +488,20 @@ Vormundschaftsbehörde und den Schreiber der Behörde.
 Aktiven und Passiven genau verzeichnet, geschätzt und in klare Übersicht gebracht werden.
 § 94. Das Inventar ist, sofern Liegenschaften vorhanden sind,
 dem Grundbuchamt zur Revision mitzuteilen.
-
-1. 1. 07 - 55
-
-13
-
-230
-
-EG zum ZGB
-
 § 95. 1 Wenn von der zu bevormundenden Person nach der Einleitung des vormundschaftlichen Verfahrens oder von dem Vögtling
 Vermögensstücke beseitigt oder bei der Inventarisation des Vermögens verheimlicht oder unredlicherweise Schulden vorgespiegelt
 werden, so ist der Fehlbare mit Ordnungsbusse, in schweren Fällen
 wegen Übertretung der Vorschriften betreffend das vormundschaftliche Inventar mit Busse bis zu Fr. 1000 zu bestrafen.71
-2 Den nämlichen Strafen unterliegen auch Dritte, welche sich solcher Handlungen schuldig machen oder sich daran beteiligen. Vorbehalten bleiben die Bestimmungen des Strafgesetzbuches21.
+2 Den nämlichen Strafen unterliegen auch Dritte, welche sich solcher Handlungen schuldig machen oder sich daran beteiligen. Vorbehalten bleiben die Bestimmungen des Strafgesetzbuches22.
 § 96. Die zur Aufnahme des Inventars zugezogenen Personen
 sind auf die Bestimmungen des § 95 aufmerksam zu machen.
+
+14
+
+EG zum ZGB
+
+230
+
 § 97. 1 Das Inventar wird von der Vormundschaftsbehörde geprüft, hierauf im Beisein des Vormundes, wenn tunlich des Bevormundeten, und seiner nächsten Angehörigen, abgenommen und dem Bezirksrat zur Genehmigung überwiesen. Nach der Genehmigung wird
 dem Vormund eine Abschrift des Inventars zugestellt.
 2 Die Vormundschaftsbehörde ist befugt, an Stelle des Vormundes
@@ -510,13 +523,6 @@ erscheint, einen Antrag über die Ausschlagung der Erbschaft im
 Namen der Unmündigen zu stellen.
 2 Findet der Bezirksrat, dass die Ausschlagung der Erbschaft im
 Interesse der Unmündigen liegt, so ermächtigt er die Vormundschaftsbehörde, diese beim Richter zu erklären.
-
-14
-
-EG zum ZGB
-
-230
-
 § 100. Die Aufnahme eines öffentlichen Inventars im Sinne des
 Art. 398 Abs. 3 ZGB18 erfolgt auf Anordnung des Bezirksrates durch
 den Notar.
@@ -529,6 +535,14 @@ offener Aufbewahrung übergeben werde.
 3 Der Regierungsrat erlässt die näheren Vorschriften3. Er kann
 auch andern Banken gegen Leistung von Sicherheit die Annahme von
 Mündelgeldern zur Aufbewahrung gestatten.
+
+1. 1. 08 - 59
+
+15
+
+230
+
+EG zum ZGB
 
 b. Schirmlade
 § 102. 1 Jede Vormundschaftsbehörde sorgt, unter der Oberaufsicht des Bezirksrates, für eine taugliche Schirmlade.
@@ -543,23 +557,21 @@ dasselbe einen Empfangsschein auszustellen; ebenso ist ihm die Aushingabe durch 
 § 105. Alljährlich wenigstens einmal hat die Vormundschaftsbehörde eine Durchsicht der Schirmlade vorzunehmen, den Inhalt
 derselben mit dem Schirmbuch zu vergleichen und über das Resultat
 dieser Untersuchung an den Bezirksrat Bericht zu erstatten.
-1. 1. 07 - 55
-
-15
-
-230
-
-EG zum ZGB
-
 § 106. 1 Wenigstens alle zwei Jahre soll der Bezirksrat jede
 Schirmlade des Bezirks durch Abgeordnete an Ort und Stelle genau
 untersuchen lassen, das Nötige verfügen und über das Resultat dieser
 Untersuchung an die für Vormundschaftssachen zuständige Direktion
-des Regierungsrates24 Bericht erstatten.
+des Regierungsrates25 Bericht erstatten.
 2 In dem Jahre, da der Bezirksrat die Revision vorgenommen hat,
 kann die vormundschaftsbehördliche Durchsicht unterbleiben.
 § 107. Die Ehefrau ist berechtigt, die ihr vom Ehemann zur
 Sicherung ihres Vermögens übergebenen Wertpapiere in der Schirmlade der Vormundschaftsbehörde zu hinterlegen.
+
+16
+
+EG zum ZGB
+
+230
 
 c. Berichterstattung über die persönliche Fürsorge und die
 Vermögensverwaltung
@@ -582,19 +594,21 @@ dabei anzumerken.
 § 111. Wenn der Vormund länger als sechs Wochen mit der
 Berichterstattung oder der Einreichung der Rechnung zögert, so setzt
 ihm die Vormundschaftsbehörde eine angemessene Frist hiezu an.
-
-16
-
-EG zum ZGB
-
-230
-
 § 112. Nach fruchtlosem Ablauf dieser Frist ist der säumige Vormund mit einer Ordnungsbusse30 zu belegen. Die Vormundschaftsbehörde sorgt von sich aus dafür, dass auf Kosten des Säumigen die
 Rechnung durch einen Sachkundigen hergestellt werde.
 § 113. Wenn ein Vormund sich in einem solchen Falle weigert,
 dem Rechnungssteller die nötigen Schriften einzuhändigen und Aufschlüsse zu geben, so wird er nach vorausgegangener Androhung
-wegen Ungehorsams (Art. 292 StGB21) dem zuständigen Gericht zur
+wegen Ungehorsams (Art. 292 StGB22) dem zuständigen Gericht zur
 Bestrafung überwiesen.
+
+1. 1. 08 - 59
+
+17
+
+230
+
+EG zum ZGB
+
 § 114. Die Vormundschaftsbehörde prüft Bericht und Rechnung
 und lässt die nötigen Ergänzungen anbringen. Sie kann den Vormund,
 den Bevormundeten und dessen nächste Anverwandte sowie die Ehefrau zur Abnahme des Berichtes und der Rechnung einladen.
@@ -604,9 +618,11 @@ Rechnung dem Bezirksrat zur Prüfung und Genehmigung.
 die Mitglieder der vormundschaftlichen Behörden gedeckt, so haftet
 für den Ausfall in erster Linie die Gemeinde und nach ihr der Staat
 (Art. 427 ZGB18).
+
 d. Beistandschaft
 § 117. Für den Beistand gelten, soweit keine besonderen Vorschriften aufgestellt sind, die Bestimmungen dieses Gesetzes über den
 Vormund.
+
 VI. Fürsorgerische Freiheitsentziehung
 § 117 a.56 1 Die Vormundschaftsbehörde entscheidet über die
 Einweisung einer Person in eine Anstalt (Art. 397a Abs. 1 ZGB18).
@@ -614,23 +630,23 @@ Einweisung einer Person in eine Anstalt (Art. 397a Abs. 1 ZGB18).
 die Anstaltseinweisung zu Unrecht, entscheiden an ihrer Stelle die vormundschaftlichen Aufsichtsbehörden entweder kraft ihrer Aufsichtsbefugnis oder auf Rekurs einer nahestehenden Person.
 3 Ist die Person psychisch krank oder droht Gefahr, ist für die Einweisung auch der Arzt zuständig (Art. 397 b Abs. 2, Art. 405 a Abs. 2
 und Art. 314 a Abs. 3 ZGB18).
-1. 1. 07 - 55
-
-17
-
-230
-
-EG zum ZGB
-
 § 117 b.55 1 Das Verfahren der Vormundschaftsbehörde richtet
 sich nach dem Verwaltungsrechtspflegegesetz, soweit das ZGB oder
 dieses Gesetz keine Regelung enthält.
 2 Die Vormundschaftsbehörde hört ausser der betroffenen Person,
 soweit erforderlich, auch die ihr nahestehenden Personen sowie Behörden und Stellen an, die sich mit dieser befasst haben.
+
+18
+
+EG zum ZGB
+
+230
+
 3 Die Anordnung der fürsorgerischen Freiheitsentziehung ist der
 betroffenen Person und den Verfahrensbeteiligten schriftlich mitzuteilen, zu begründen und mit einer Rechtsmittelbelehrung zu versehen.
 4 Die Verfügungen der Vormundschaftsbehörde können notfalls
 mit Hilfe der Polizei vollzogen werden.
+
 § 117 c.56 Über die Einweisung eines psychisch Kranken entscheidet die Vormundschaftsbehörde nur unter Beizug eines in der Schweiz
 praxisberechtigten Arztes mit eidgenössischem oder gleichwertigem
 Diplom.
@@ -648,20 +664,20 @@ es erlaubt.
 § 117 f.56 1 Ist die Person durch den Arzt eingewiesen worden, so
 verfügt die Anstaltsleitung die Entlassung, sobald der Zustand der
 betroffenen Person es erlaubt (Art. 397 b Abs. 3 ZGB18).
-
-18
-
-EG zum ZGB
-
-230
-
 2 Bei einem Krankenhaus ist unter der Anstaltsleitung immer der
 ärztliche Leiter zu verstehen.
-
 § 117 g.56 Eine freiwillig eingetretene, psychisch kranke Person
 kann durch den ärztlichen Leiter der Anstalt gegen ihren Willen
 zurückbehalten werden, wenn ihr die nötige persönliche Fürsorge
 nicht anders erwiesen werden kann.
+1. 1. 08 - 59
+
+19
+
+230
+
+EG zum ZGB
+
 § 117 h.56 1 Zur Verlegung einer betroffenen Person von einer Anstalt in eine andere ist kein neues Einweisungsverfahren erforderlich.
 2 Dies gilt auch für die Wiederaufnahme einer betroffenen Person,
 die entwichen oder beurlaubt worden ist, sofern sie innert drei Monaten erfolgt und die Voraussetzungen von Art. 397 a ZGB18 erfüllt sind.
@@ -688,13 +704,11 @@ ihr nahestehende Person innert zehn Tagen beim Einzelrichter gerichtliche Beurte
 § 117 m.55 Die unentgeltliche Rechtsvertretung richtet sich nach
 den Bestimmungen der Zivilprozessordnung.
 
-1. 1. 07 - 55
-
-19
-
-230
+20
 
 EG zum ZGB
+
+230
 
 C. Findelkinder
 § 118. 1 Findelkinder erhalten das Gemeindebürgerrecht derjenigen Gemeinde, in welcher sie gefunden worden sind.
@@ -722,11 +736,13 @@ Fr. 5 bis Fr. 500 bestraft.
 E. Konkubinat
 § 123.
 
-20
+1. 1. 08 - 59
 
-EG zum ZGB
+21
 
 230
+
+EG zum ZGB
 
 Dritter Abschnitt: Erbrecht
 A. Erbrecht des Gemeinwesens
@@ -755,13 +771,11 @@ die Siegelung beim Einzelrichter beantragen.36
 § 127. 1 Das Erbschaftsinventar enthält ein Verzeichnis der Erbschaftsgegenstände mit Schätzung sowie der Verpflichtungen des Erblassers.
 2 Die Bestimmungen der §§ 94–97 finden entsprechende Anwendung.
 
-1. 1. 07 - 55
-
-21
-
-230
+22
 
 EG zum ZGB
+
+230
 
 § 128. In allen Fällen der Inventaraufnahme ist der Nachlass
 unter Siegel zu legen, wenn es zu seiner Sicherstellung erforderlich ist.
@@ -792,11 +806,13 @@ Es ist bei der Teilung einem der Miterben gegen Entschädigung an die
 übrigen zuzuteilen.
 2 Gelangt ein landwirtschaftliches Grundstück von 60 oder mehr
 Aren zur Teilung, so muss der einzelne Teil mindestens 30 Aren ausmachen.
-22
+1. 1. 08 - 59
 
-EG zum ZGB
+23
 
 230
+
+EG zum ZGB
 
 3 Bei der Teilung von Weinbergen darf der einzelne Teil nicht weniger als fünf Aren betragen.
 4 Auf Gärten, Pünten und Bauplätzen findet diese Bestimmung
@@ -830,14 +846,11 @@ die auf dem Rebland vorhandenen Rebstickel; die Stützpfähle für
 Pflanzen und dergleichen,
 Fasslager, Gestelle und dergleichen,
 Löschgerätschaften,
-
-1. 1. 07 - 55
-
-23
-
-230
+24
 
 EG zum ZGB
+
+230
 
 der auf einem landwirtschaftlichen Gute erzeugte und daselbst vorhandene Dünger,
 bei einer zum Betrieb eines Gewerbes oder einer Fabrik dienenden
@@ -861,11 +874,13 @@ Erze, auf alle Salzarten und die Salzquellen und auf alle fossilen
 Brenn- und Leuchtstoffe, wie Schwefel, Stein-, Braun- und Schieferkohle.
 2 Unter das Regal fallen nicht: Steinbrüche, Erden, Salpeter, Heilquellen, Torf.
 
-24
+1. 1. 08 - 59
 
-EG zum ZGB
+25
 
 230
+
+EG zum ZGB
 
 § 149. 1 Werden auf einem Grundstück Stoffe gefunden, auf
 welche sich das Bergwerkregal erstreckt, so kann der Staat dem Finder
@@ -899,13 +914,11 @@ kleinere Zierbäume, Zwergobstbäume und Sträucher nicht näher als
 derselben so unter der Schere gehalten werden, dass ihre Höhe nie
 mehr als das Doppelte ihrer Entfernung beträgt.
 
-1. 1. 07 - 55
-
-25
-
-230
+26
 
 EG zum ZGB
+
+230
 
 § 170. 1 Einzelne Waldbäume und grosse Zierbäume, wie Pappeln, Kastanienbäume und Platanen, ferner Nussbäume dürfen nicht
 näher als 8 m, Feldobstbäume und kleinere, nicht unter der Schere zu
@@ -938,11 +951,13 @@ alt sind.
 Zulassung des Nachbars näher an der Grenze stehen, werden zwar in
 ihrem Bestand geschützt; wenn sie aber abgehen, so tritt für die Neupflanzung und für die Nachzucht wieder die Regel ein.
 
-26
+1. 1. 08 - 59
 
-EG zum ZGB
+27
 
 230
+
+EG zum ZGB
 
 § 174bis. Gegen das Pflanzen von Bäumen und Sträuchern auf
 öffentlichen Strassen, Plätzen und Fusswegen kann keine privatrechtliche Einsprache erhoben werden, wenn eine Entfernung von mindestens 5 m von der Verkehrsbaulinie oder der sonstigen Baubegrenzungslinie beobachtet wird. Auf bestehenden derartigen Anlagen
@@ -972,13 +987,11 @@ Spaliere ziehen. Wenn die Einfriedigungen aber jene Höhe überschreiten, so kan
 von Grenzmauern darf der Eigentümer, insoweit das Bedürfnis ihn
 dazu nötigt, den Boden des Nachbars betreten, nachdem er ihn hievon
 in Kenntnis gesetzt hat. Entsteht dem Nachbar ein Schaden, so ist dafür Ersatz zu leisten.
-1. 1. 07 - 55
-
-27
-
-230
+28
 
 EG zum ZGB
+
+230
 
 VI. Weitere Beschränkungen
 § 180. Es bleiben vorbehalten die Bestimmungen über die Flurund Feldwege, das Planungs- und Baugesetz10, das Strassengesetz11,
@@ -1006,11 +1019,13 @@ Privatrechten13 vorgesehene Verfahren einzuleiten.
 3 Das Gemeinwesen ist jederzeit berechtigt, das Nichtbestehen
 einer Entschädigungspflicht oder die Höhe der Entschädigung von
 sich aus feststellen zu lassen.
-28
+1. 1. 08 - 59
 
-EG zum ZGB
+29
 
 230
+
+EG zum ZGB
 
 § 183quater. 1 Entschädigungen können vom Gemeinwesen innert
 fünf Jahren nach ihrer Ausrichtung ganz oder teilweise zurückverlangt
@@ -1043,13 +1058,11 @@ von Martini bis Mitte März und nur, wenn der Boden mit Schnee bedeckt oder gefr
 milden Wintern bis Mitte Februar dazu keine Gelegenheit bietet, von
 da an auch über offenen (apern) Boden mit Wagen gefahren werden,
 insofern kein anderer Weg ohne namhafte Erschwerung benutzt werden kann.
-1. 1. 07 - 55
-
-29
-
-230
+30
 
 EG zum ZGB
+
+230
 
 § 188. Die Breite der Wege und das Mass des freien Luftraumes
 über denselben werden durch die Landessitte und das Bedürfnis bestimmt.
@@ -1066,7 +1079,7 @@ Grundeigentümer die Ablösung, so hat sich die Minderheit derselben
 ebenfalls zu unterziehen.
 § 191. 1 Ebenso sind Holzungsrechte von seiten des belasteten
 Waldeigentümers ablösbar.
-2 Die forstgesetzlichen Bestimmungen23 bleiben vorbehalten.
+2 Die forstgesetzlichen Bestimmungen24 bleiben vorbehalten.
 § 192. Insofern die Weid- oder Holzungsrechte aus der ursprünglichen Gemeindeverbindung hervorgegangen sind und einer Genossenschaft von Gerechtigkeitsbesitzern zustehen, während der Boden
 der ursprünglich gemeinen Weide oder Waldung einer Gemeinde zugehört, so ist sowohl die Gemeinde als die Genossenschaft der Gerechtigkeitsbesitzer berechtigt, eine Auseinandersetzung ihrer verschiedenen Ansprüche durch Teilung des Bodens zu fordern. Ist die
 Realteilung wegen forstgesetzlicher Bestimmungen nicht zulässig, so
@@ -1075,11 +1088,13 @@ hat eine Ablösung durch Geldentschädigung stattzufinden.
 liegenden Rechte und der Beschränkung des Gerechtigkeitsbesitzes zu
 einem Sechstel bis zu einem Achtel des gesamten Grundstückes anzuschlagen.
 
-30
+1. 1. 08 - 59
 
-EG zum ZGB
+31
 
 230
+
+EG zum ZGB
 
 E. Grundpfandrechtliche Bestimmungen
 § 194. Von Gesetzes wegen bestehen folgende Pfandrechte:
@@ -1114,13 +1129,11 @@ Grundbuch voraussetzt, seit der Wahrnehmung durch die für die Einschätzung zus
 lit. g erlöschen, wenn sie nicht innerhalb von zwei Jahren nach der
 Fälligkeit des Anspruchs eingetragen werden.
 
-1. 1. 07 - 55
-
-31
-
-230
+32
 
 EG zum ZGB
+
+230
 
 § 196. Die Wirksamkeit der gesetzlichen Pfandrechte richtet sich
 nach dem Zeitpunkt der Entstehung der Forderung. Sie gehen allen
@@ -1152,11 +1165,13 @@ und die Kreditgeber und -vermittler54
 § 202. 1 Zur Betreibung des Pfandleihgewerbes bedarf es einer
 Bewilligung des Regierungsrates. Sie darf nur vertrauenswürdigen
 Personen erteilt werden.
-32
+1. 1. 08 - 59
 
-EG zum ZGB
+33
 
 230
+
+EG zum ZGB
 
 2 Der Regierungsrat ist ermächtigt, solche Bewilligungen inskünftig nur noch an öffentliche Anstalten des Kantons oder der Gemeinden sowie an gemeinnützige Unternehmungen zu erteilen (Art. 907
 ZGB18).
@@ -1188,18 +1203,16 @@ Pfand bestellt, so ist der Verpfänder berechtigt, die Reihenfolge zu
 bestimmen, in welcher sie auf die Gant zu bringen sind.
 2 Der Verkauf ist auf Verlangen des Verpfänders einzustellen, sobald ein Betrag erlöst ist, welcher hinreicht, die Forderung des Pfandleihers an Kapital, Zins und Kosten zu decken.
 
-1. 1. 07 - 55
-
-33
-
-230
+34
 
 EG zum ZGB
+
+230
 
 § 210. Ist der Anspruch des Verpfänders auf den Überschuss des
 Pfanderlöses durch Verjährung erloschen, so fällt der hinterlegte Betrag in das Armengut der Gemeinde.
 § 211. Zur Betreibung des Gewerbes eines Feilträgers bedarf es
-einer Bewilligung der zuständigen Direktion des Regierungsrates25.
+einer Bewilligung der zuständigen Direktion des Regierungsrates26.
 Sie darf nur vertrauenswürdigen Personen erteilt werden.
 § 212.69 1 Pfandleiher und Feilträger sind zu ordnungsgemässer
 Führung von Geschäftsbüchern nach den Grundsätzen einer kaufmännischen Buchführung und zur Aufbewahrung der Geschäftspapiere
@@ -1210,7 +1223,7 @@ oder Feilträger notwendigen Voraussetzungen nicht mehr vorhanden
 oder wird den §§ 204 bis 211 dieses Gesetzes oder den gestützt darauf
 erlassenen Verordnungen wiederholt oder in grober Weise zuwidergehandelt, kann die Bewilligung entzogen werden.
 § 214.69 Konsumkreditgeber und Konsumkreditvermittler benötigen eine Bewilligung der zuständigen Direktion des Regierungsrates,
-soweit das Bundesgesetz über den Konsumkredit20 sie der Bewilligungspflicht unterstellt.
+soweit das Bundesgesetz über den Konsumkredit21 sie der Bewilligungspflicht unterstellt.
 § 215.68 1 Bei Kreditgeschäften, die nicht dem Bundesgesetz über
 den Konsumkredit unterstehen, dürfen die jährlichen Kreditkosten
 höchstens 18 Prozent betragen. Als Kreditkosten gelten die Beträge,
@@ -1220,11 +1233,13 @@ von Anhang 1 des Bundesgesetzes über den Konsumkredit in Jahresprozenten zu ber
 2 Diese Kreditgeschäfte dürfen nicht vom Eingehen weiterer Verpflichtungen wie der Übernahme von Geschäftsanteilen, Obligationen
 oder Waren oder der Entrichtung von Jahresbeiträgen abhängig gemacht werden.
 
-34
+1. 1. 08 - 59
 
-EG zum ZGB
+35
 
 230
+
+EG zum ZGB
 
 § 216. 1 Wer als Bewilligungspflichtiger das Gewerbe des Pfandleihers, Feilträgers, Kreditgebers oder Kreditvermittlers ohne Bewilligung ausübt, oder wer als Pfandleiher oder Feilträger die Vorschriften
 über die Geschäftsführung verletzt, wird mit Busse von 200 bis 100 000
@@ -1247,16 +1262,14 @@ die Kontrolle weitere Bestimmungen aufstellen.
 § 221.45 Die Einteilung des Kantons in Grundbuchkreise, die Organisation der Grundbuchämter und die Gebühren richten sich nach
 dem Notariatsgesetz4.
 § 222. Über die Nachführung der Vermessungswerke erlässt der
-Regierungsrat eine Verordnung8, durch welche die Wahl, die Obliegenheiten und die Besoldungen der Nachführungsgeometer sowie
+Regierungsrat eine Verordnung, durch welche die Wahl, die Obliegenheiten und die Besoldungen der Nachführungsgeometer sowie
 die Beaufsichtigung der Nachführungsarbeiten und die Nachführungskosten geregelt werden.
 
-1. 1. 07 - 55
-
-35
-
-230
+36
 
 EG zum ZGB
+
+230
 
 Fünfter Abschnitt: Obligationenrecht
 A. Versteigerung
@@ -1278,13 +1291,15 @@ Bter. Miete und Pacht54
 § 229 b.67
 § 229 c.64 Die vom Regierungsrat bezeichnete Direktion erteilt
 die Bewilligung zur Ehe- und Partnerschaftsvermittlung und übt die
-Aufsicht aus (Art. 406 c Abs. 1 OR19).
+Aufsicht aus (Art. 406 c Abs. 1 OR20).
 
-36
+1. 1. 08 - 59
 
-EG zum ZGB
+37
 
 230
+
+EG zum ZGB
 
 C. Vorlegung von beweglichen Sachen oder Urkunden
 § 230. Wer ein rechtliches Interesse an der Vorzeigung einer beweglichen Sache hat und das Vorhandensein dieses Interesses bescheinigt, darf vom Inhaber fordern, dass er sie zur Einsichtnahme vorlege.
@@ -1300,7 +1315,10 @@ die Bücher der Börsenagenten und Sensale für die Personen, deren
 Geschäfte sie vermitteln,
 die Geschäftsbücher der Gewerbetreibenden und Handwerker für
 ihre Kunden und Angestellten, Arbeiter und Gesellen.
-§ 233. Gefahr und Kosten der Vorlegung trägt der Gesuchsteller.
+§ 233.
+
+Gefahr und Kosten der Vorlegung trägt der Gesuchsteller.
+
 § 234. Der Editionspflichtige haftet für allen Schaden, wenn er
 die Vorlegung ohne zureichenden Grund verweigert oder auf arglistige
 Weise verunmöglicht.
@@ -1311,13 +1329,11 @@ Kaufleuten.
 
 D.57
 § 235 a.57
-1. 1. 07 - 55
-
-37
-
-230
+38
 
 EG zum ZGB
+
+230
 
 Sechster Abschnitt: Beurkundung und Beglaubigung
 A. Öffentliche Beurkundung
@@ -1351,11 +1367,13 @@ Urkunde erklärt, diese enthalte den ihm mitgeteilten Parteiwillen, sei
 von den Parteien zur Kenntnis genommen, von ihnen genehmigt und
 unterzeichnet worden. Er siegelt und unterzeichnet die Urkunde unter
 Angabe von Ort und Zeit der Beurkundung.
-38
+1. 1. 08 - 59
 
-EG zum ZGB
+39
 
 230
+
+EG zum ZGB
 
 § 241. Beurkundungshandlungen gemäss § 240 haben im Beisein
 aller beteiligten Personen in der Regel im Amtslokal des Notars zu
@@ -1387,13 +1405,11 @@ und bezeugt deren Befugnis, Beglaubigungen vorzunehmen.62
 Gegenwart des Beamten vollzogen oder vom Aussteller persönlich
 anerkannt worden ist.
 
-1. 1. 07 - 55
-
-39
-
-230
+40
 
 EG zum ZGB
+
+230
 
 2 Die Unterschrift kann durch einen Bevollmächtigten anerkannt
 werden, sofern die entsprechende Vollmacht den Voraussetzungen
@@ -1420,11 +1436,13 @@ worden sei.
 durch eine vom Beamten auf die Urkunde zu setzende Bescheinigung,
 wann und durch wen die Urkunde vorgelegt wurde.
 
-40
+1. 1. 08 - 59
 
-EG zum ZGB
+41
 
 230
+
+EG zum ZGB
 
 Dritter Titel: Übergangs- und Schlussbestimmungen
 I. Eheliches Güterrecht
@@ -1449,13 +1467,11 @@ gleichgestellt: die Schuldbriefe sowie diejenigen Kaufschuldbriefe, welche die B
 § 260. 1 Gülten, die unter dem früheren Rechte errichtet worden
 sind, können, auch wo ursprünglich an eine ewige Gült gedacht war,
 nach den für Schuldbriefe geltenden Aufkündigungsfristen und Terminen abgelöst werden.
-1. 1. 07 - 55
-
-41
-
-230
+42
 
 EG zum ZGB
+
+230
 
 2 Bei den vor dem Jahre 1601 errichteten Gülten ist in Berücksichtigung der damaligen Veränderung des Münzfusses und des Herkommens ein Zuschlag von 20% des Ablösungskapitals hinzuzurechnen.
 
@@ -1484,11 +1500,13 @@ Anordnungen.
 3 Der Zeitpunkt der Durchführung der Vermessung für die einzelnen Gemeinden wird durch den Regierungsrat nach Anhörung des
 Obergerichtes bestimmt.
 
-42
+1. 1. 08 - 59
 
-EG zum ZGB
+43
 
 230
+
+EG zum ZGB
 
 § 267. Zur Bereinigung der Pfandbelastungen kann vor der Anlegung des Grundbuches die Ablösung aller ältern Pfandrechte, unter
 Beobachtung der gesetzlichen Aufkündigungsfristen und Termine,
@@ -1515,16 +1533,14 @@ erfolglos bleibt, ungeachtet des Streitwerts an den Einzelrichter im
 ordentlichen Verfahren gewiesen.
 2 Der Richter hat vom rechtskräftigen Entscheid dem Grundbuchverwalter Mitteilung zu machen.27
 § 272. Der Regierungsrat erlässt Vorschriften über die Kostentragung für die Vermarkung und Vermessung der Grundstücke sowie
-für die Einführung des Grundbuches8. Diese Vorschriften unterliegen
+für die Einführung des Grundbuches. Diese Vorschriften unterliegen
 der Genehmigung des Kantonsrates.
 
-1. 1. 07 - 55
-
-43
-
-230
+44
 
 EG zum ZGB
+
+230
 
 § 273. Die nähern Vorschriften über die Einführung des Grundbuches, insbesondere auch über die Eintragung der Flurwege, werden,
 soweit deren Erlass Sache des Kantons ist, durch eine Verordnung des
@@ -1556,11 +1572,13 @@ Schuldbetreibung und Konkurs vom 5. Juli 1891 §§ 19–36, 38, 40–
 c. das Gesetz betreffend die Gewerbe der Pfandleiher, Feilträger und
 Gelddarleiher vom 21. Mai 1882,
 
-44
+1. 1. 08 - 59
 
-EG zum ZGB
+45
 
 230
+
+EG zum ZGB
 
 d. § 5 des Gesetzes betreffend die Streitigkeiten im Verwaltungsfach
 vom 23. Juni 1831,
@@ -1580,7 +1598,7 @@ LS 231.1.
 5 LS 242.2.
 6 LS 252.
 7 LS 252.1.
-8 LS 254.
+8 LS 351.
 9 LS 631.1.
 10 LS 700.1.
 11 LS 722.1.
@@ -1591,25 +1609,24 @@ LS 231.1.
 16 LS 921.1.
 17 LS 954.2.
 18 SR 210.
-19 SR 220.
-20 SR 221.214.1.
+19 SR 211.231.
+20 SR 220.
+21 SR 221.214.1.
+22 SR 311.0.
 2
 
-1. 1. 07 - 55
-
-45
-
-230
-21
+46
 
 EG zum ZGB
 
-SR 311.0.
+230
+
+23
+
 SR 831.40.
-23 SR 921.0; 921.01.
-24 Direktion der Justiz und des Innern.
-25 Sicherheitsdirektion (LS 954.3).
-26 Volkswirtschaftsdirektion (LS 954.2).
+SR 921.0; 921.01.
+25 Direktion der Justiz und des Innern.
+26 Sicherheitsdirektion (LS 954.3).
 27 Ursprünglich Absatz 3.
 28 Vgl. Art. 7–10 des BG über die Schuldbetreibung gegen Gemeinden und andere Körperschaften des kantonalen öffentlichen Rechts vom 4. Dezember
 1947 (SR 282.11).
@@ -1647,18 +1664,19 @@ Kraft seit 1. Januar 1993 (OS 52, 255).
 410).
 50 Fassung gemäss V Personen- und Familienrecht vom 17. März 1993 (OS 52,
 410).
-22
+51 Fassung gemäss G vom 8. Dezember 1991 (OS 52, 53). In Kraft seit 1. November 1993 (OS 52, 477).
+24
 
-46
+1. 1. 08 - 59
+
+47
+
+230
+52
 
 EG zum ZGB
 
-230
-
-51
-
-Fassung gemäss G vom 8. Dezember 1991 (OS 52, 53). In Kraft seit 1. November 1993 (OS 52, 477).
-52 Eingefügt durch G über das Sozialversicherungsgericht vom 7. März 1993 (OS
+Eingefügt durch G über das Sozialversicherungsgericht vom 7. März 1993 (OS
 52, 420). In Kraft seit 1. November 1993 (OS 52, 554).
 53 Fassung gemäss G über das Sozialversicherungsgericht vom 7. März 1993 (OS
 52, 420). In Kraft seit 1. November 1993 (OS 52, 554).
@@ -1699,7 +1717,24 @@ seit 1. Juni 2005 (OS 60, 159).
 71 Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil
 des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006
 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
+72 Eingefügt durch G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In
+Kraft seit 1. Januar 2008.
 
-1. 1. 07 - 55
+48
 
-47
+EG zum ZGB
+
+230
+
+73
+
+Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In
+Kraft seit 1. Januar 2008.
+74 Eingefügt durch G vom 24. September 2007 (OS 62, 595; ABl 2007, 409). In
+Kraft seit 1. Januar 2008.
+75 Fassung gemäss G vom 24. September 2007 (OS 62, 595; ABl 2007, 409). In
+Kraft seit 1. Januar 2008.
+
+1. 1. 08 - 59
+
+49
