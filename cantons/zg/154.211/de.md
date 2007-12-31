@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.211"
 title: "Vollziehungsverordnung zum Gesetz über das Arbeitsverhältnis des Staatspersonals"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/101931/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/101936/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19814"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ GS 24, 591
 BGS 154.21
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 154.211
 2
@@ -129,7 +129,7 @@ und Mitarbeiter im Teilzeitpensum nichts entgegen, so ist bei der Stellenausschr
 Mitarbeiterinnen und Mitarbeitern, die sich eine Stelle teilen, ist wenn
 möglich ein gemeinsamer Arbeitsplatz zuzuweisen.
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 154.211
 §7
@@ -171,6 +171,7 @@ Das Aussprechen von Ermahnungen, Verwarnungen, Rügen und Verweisen sowie die Zu
 154.211
 Leiterinnen/Leiter der Ämter und Abteilungen; für die Androhung der Entlassung sind die Direktionen zuständig. Gegen diese Massnahmen kann kein
 förmliches Rechtsmittel ergriffen werden.
+
 4. TITEL
 
 Pflichten und Rechte
@@ -202,7 +203,7 @@ Ausserhalb der Präsenzpflicht (Blockzeit) können die Mitarbeiterinnen
 und Mitarbeiter, soweit es der Arbeitsanfall gestattet, ihre Arbeitszeit in
 einem bestimmten Rahmen flexibel gestalten (Gleitzeit).
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 154.211
 2
@@ -278,7 +279,7 @@ Leitern der Ämter und Abteilungen beim Vorliegen ausserordentlicher Umstände, 
 Fassung gemäss Änderung vom 26. Nov. 1996 (GS 25, 429); in Kraft am 1. Jan. 1997.
 
 7
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 154.211
 2
@@ -373,7 +374,7 @@ oder des Mitarbeiters verursacht wurden.
 Fassung gemäss Änderung vom 10. Mai 2005 (GS 28, 341); in Kraft am 1. Juli 2005.
 
 9
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 154.211
 3
@@ -450,15 +451,14 @@ bewilligen.
 2
 Der Ferienbezug ist mit den Leiterinnen/Leitern der Ämter und Abteilungen rechtzeitig abzusprechen. Dabei ist auf die dienstlichen sowie auf die
 11
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 154.211
 persönlichen Interessen angemessen Rücksicht zu nehmen. Bei Uneinigkeit
 entscheidet die Direktion.
 3
 In der Regel sollen vom gesetzlichen Ferienanspruch mindestens zwei
-Ferienwochen zusammenhängend bezogen werden. Beim Vorliegen besonderer Gründe können die Leiterinnen/Leiter der Ämter und Abteilungen den
-Bezug einzelner Ferientage bewilligen.
+Ferienwochen zusammenhängend bezogen werden. Beim Vorliegen besonderer Gründe können die Leiterinnen/Leiter der Ämter und Abteilungen den Bezug einzelner Ferientage bewilligen.
 4
 Grundsätzlich dürfen höchstens 10 Ferientage bis Ende April des folgenden Jahres übertragen werden. Beim Vorliegen besonderer Gründe können
 die Leiterinnen/Leiter der Ämter und Abteilungen Ausnahmen bewilligen.
@@ -472,8 +472,7 @@ Reisechecks
 Reisechecks werden mit einer Verbilligung von 20 % abgegeben.
 2
 Pro Kalenderjahr dürfen bezogen werden:
-a) Von verheirateten Mitarbeiterinnen und Mitarbeitern Reisechecks im
-Nennwert von Fr. 1000.–;
+a) Von verheirateten oder in eingetragener Partnerschaft lebenden Mitarbeiterinnen und Mitarbeitern Reisechecks im Nennwert von Fr. 1000.–;1)
 b) von ledigen Mitarbeiterinnen und Mitarbeitern sowie von Lehrlingen und
 Pensionierten Reisechecks im Nennwert von Fr. 800.–;
 c) von Mitarbeiterinnen und Mitarbeitern, die nach den Vorschriften des Gesetzes über die Kinderzulage Anspruch auf Kinderzulagen haben, zusätzliche Reisechecks im Nennwert von Fr. 200.– für jedes Kind.
@@ -484,19 +483,28 @@ Massgabe des Teilpensums bzw. der Beschäftigungsdauer.
 Anspruch auf bezahlten Urlaub
 1
 Die Mitarbeiterinnen und Mitarbeiter haben folgenden Anspruch auf bezahlten Urlaub:
-a) drei Tage für die eigene Hochzeit; diese Bestimmung findet keine Anwendung auf Mitarbeiterinnen und Mitarbeiter, die sich in der Probezeit
-oder in gekündigter Stellung befinden, sowie auf Lehrerinnen und Lehrer;
+a) drei Tage für die eigene Hochzeit oder die Eintragung der eigenen Partnerschaft; diese Bestimmung findet keine Anwendung auf Mitarbeiterinnen und Mitarbeiter, die sich in der Probezeit oder in gekündigter Stellung
+befinden, sowie auf Lehrerinnen und Lehrer;1)
 b) drei Tage beim Tode der Lebenspartnerin/des Lebenspartners sowie von
 Kindern und Eltern;
-c) ein Tag zur Hochzeit eines Kindes oder Pflegekindes und von Geschwistern, beim Tod von Geschwistern, Grosseltern, Schwiegereltern, Schwager oder Schwägerin, Onkel oder Tante, bei Waffen- und Kleiderinspektion sowie bei Wohnungsumzug;
+1)
+
+Fassung gemäss Änderung vom 2. Okt. 2007 (GS 29, 349); in Kraft am 1. Jan. 2008.
+
 12
 
 154.211
+c) ein Tag zur Hochzeit oder zur Eintragung der Partnerschaft eines Kindes
+oder Pflegekindes und von Geschwistern, beim Tod von Geschwistern,
+Grosseltern, Schwiegereltern, Schwager oder Schwägerin, Onkel oder
+Tante, bei Waffen- und Kleiderinspektion sowie bei Wohnungsumzug;1)
 d) die erforderliche Zeit, höchstens aber 10 Arbeitstage pro Jahr, für die Mitwirkung an Veranstaltungen von «Jugend und Sport» als Leiterin/Leiter
 oder als Teilnehmerin/Teilnehmer gemäss Absprache mit den Leiterinnen/Leitern der Ämter und Abteilungen, die Erwerbsausfallentschädigung
 verbleibt dem Kanton.
 2
-Mitarbeiter haben Anspruch auf zwei Tage bezahlten Urlaub bei der Geburt eines Kindes.
+Mitarbeiter haben Anspruch auf fünf Tage bezahlten Urlaub bei der
+Geburt eines Kindes.2)
+
 § 34
 Bewilligung von Urlaub
 1
@@ -506,7 +514,7 @@ freiwilligen Fort- und Weiterbildung oder freiwilliger gemeinnütziger Dienstlei
 a) bis zu 2 Tagen im Einzelfall, höchstens jedoch bis zu 5 Tagen pro Kalenderjahr, durch die Leiterinnen/Leiter der Ämter und Abteilungen;
 b) bis zu 5 Tagen im Einzelfall, höchstens jedoch bis zu 10 Tagen pro Kalenderjahr, durch die zuständige Direktion;
 c) über die Gewährung eines Urlaubes von längerer Dauer entscheiden die
-Direktionen bzw. die Gerichte. Der Entscheid ist der Finanzdirektion mitzuteilen.1)
+Direktionen bzw. die Gerichte. Der Entscheid ist der Finanzdirektion mitzuteilen.3)
 2
 Mit der Bewilligung des Urlaubs wird entschieden, ob und in welchem
 Umfange die Ferien an den Urlaub angerechnet werden oder ob das Gehalt zu
@@ -514,6 +522,18 @@ kürzen ist. Bei Erholungsurlaub ist eine Anrechnung von Ferien oder eine Gehalt
 den Mitarbeiter mit keinen nennenswerten Einschränkungen verbunden ist.
 3
 Vorbehalten bleiben die gesetzlichen Bestimmungen über den Mutterschaftsurlaub.
+
+Fassung gemäss Änderung vom 2. Okt. 2007 (GS 29, 349); in Kraft am 1. Jan. 2008.
+Fassung gemäss Änderung vom 6. Nov. 2007 (GS 29, 397); in Kraft am 1. Jan. 2008.
+3)
+Fassung gemäss § 2 Abs. 1 Bst. u DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. Jan. 2000.
+1)
+2)
+
+13
+2. A. – 1. 1. 2008 – 3
+
+154.211
 6. Abschnitt
 Verhinderung an der Arbeitsleistung
 § 35
@@ -525,19 +545,10 @@ länger als drei Tage, ist ein Arztzeugnis einzureichen, das sich über den Grad
 und die voraussichtliche Dauer der Arbeitsunfähigkeit ausspricht. Wird der
 Aufforderung zur Einreichung eines Arztzeugnisses keine Folge geleistet,
 kann die Gehaltszahlung gesperrt werden.
-1)
-
-Fassung gemäss § 2 Abs. 1 Bst. u DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. Jan. 2000.
-
-13
-2. A. – 1. 1. 2007 – 0
-
-154.211
 2
 Bei längerdauernder Arbeitsunfähigkeit wegen Krankheit oder Unfall
 können periodisch weitere Arztzeugnisse verlangt oder Untersuchungen
 durch den Kantonsarzt oder durch Spezialärzte angeordnet werden.
-
 § 36
 Mutterschaftsurlaub
 Der Bezug eines Mutterschaftsurlaubs ist der vorgesetzten Dienststelle
@@ -547,7 +558,6 @@ Obligatorische Dienstleistung
 Eine bevorstehende obligatorische Dienstleistung muss der vorgesetzten
 Dienststelle gemeldet werden, sobald die Mitarbeiterin bzw. der Mitarbeiter
 vom Zeitpunkt des Einrückens Kenntnis hat.
-
 7. Abschnitt
 Schluss- und Übergangsbestimmungen
 § 38
@@ -557,18 +567,18 @@ Diese Verordnung tritt am 1. Januar 1995 in Kraft.
 Aufhebung bisherigen Rechts
 Mit dem Inkrafttreten dieser Verordnung werden alle widersprechenden
 Vorschriften aufgehoben, insbesondere die Vollziehungsverordnung zum Gesetz über das Dienstverhältnis und die Besoldung der hauptamtlichen Beamten und Angestellten (Personalverordnung) vom 4. April 19671).
-§ 40
-Übergang zum neuen Personalrecht
-1
-Die Unterstellung der am 31. Dezember 1994 im Dienste des Kantons
-tätigen Mitarbeiterinnen und Mitarbeiter, mit Ausnahme der nach den Vorschriften der Kantonsverfassung vom Volk oder vom Kantonsrat auf Amts1)
+1)
 
 GS 19, 293
 
 14
 
 154.211
-dauer gewählten, unter das am 1. Januar 1995 in Kraft tretende Gesetz über
+§ 40
+Übergang zum neuen Personalrecht
+1
+Die Unterstellung der am 31. Dezember 1994 im Dienste des Kantons
+tätigen Mitarbeiterinnen und Mitarbeiter, mit Ausnahme der nach den Vorschriften der Kantonsverfassung vom Volk oder vom Kantonsrat auf Amtsdauer gewählten, unter das am 1. Januar 1995 in Kraft tretende Gesetz über
 das Arbeitsverhältnis des Staatspersonals vom 1. September 1994 (Personalgesetz) erfolgt nach Massgabe der folgenden Bestimmungen:
 a) Die Arbeitsverträge des bereits unter dem bisherigen Recht vertraglich angestellten Personals der allgemeinen Staatsverwaltung, der Lehrkräfte der
 kantonalen Schulen sowie des Justizpersonals bleiben über den 31. Dezember 1994 hinaus gültig. Soweit die bisherigen Arbeitsverträge mit dem
@@ -580,27 +590,26 @@ dieser Verordnung angestellt.
 c) Die vom Regierungsrat für die am 31. Juli 1995 ablaufende Amtsdauer gewählten Lehrerinnen und Lehrer der kantonalen Schulen sind ab 1. August
 1995 durch öffentlich-rechtlichen Arbeitsvertrag gemäss den Bestimmungen des neuen Personalgesetzes und dieser Verordnung angestellt. Vorbehalten bleibt die Beendigung des Arbeitsverhältnisses nach bisherigem
 Recht durch entsprechende Beschlüsse im Einzelfall.
-d) Die im Bereiche der Justizverwaltung vom Obergericht bzw. vom Verwaltungsgericht für die am 31. Dezember 1996 ablaufende Amtsdauer
-gewählten Mitarbeiterinnen und Mitarbeiter sind ab 1. Januar 1997 durch
-öffentlich-rechtlichen Arbeitsvertrag gemäss den Bestimmungen des neuen Personalgesetzes und dieser Verordnung angestellt. Vorbehalten bleibt
-die Beendigung des Arbeitsverhältnisses nach bisherigem Recht durch
-entsprechende Beschlüsse im Einzelfall.
-2
+d) Die im Bereiche der Justizverwaltung vom Obergericht bzw. vom Verwaltungsgericht für die am 31. Dezember 1996 ablaufende Amtsdauer gewählten Mitarbeiterinnen und Mitarbeiter sind ab 1. Januar 1997 durch öffentlich-rechtlichen Arbeitsvertrag gemäss den Bestimmungen des neuen
+Personalgesetzes und dieser Verordnung angestellt. Vorbehalten bleibt die
+Beendigung des Arbeitsverhältnisses nach bisherigem Recht durch entsprechende Beschlüsse im Einzelfall.
 Der Übergang vom bisherigen zum neuen Personalrecht durch Weiterführung bestehender Arbeitsverträge bzw. durch Wechsel von der Wahl auf
-Amtsdauer zur vertraglichen Anstellung erfolgt formlos; einer förmlichen
-Erneuerung bestehender bzw. des förmlichen Abschlusses neuer Arbeitsverträge bedarf es zur gültigen Fortsetzung der bisherigen Arbeitsverhältnisse
+Amtsdauer zur vertraglichen Anstellung erfolgt formlos; einer förmlichen Erneuerung bestehender bzw. des förmlichen Abschlusses neuer Arbeitsverträge bedarf es zur gültigen Fortsetzung der bisherigen Arbeitsverhältnisse
 nicht.
-3
+2
+
 Bisherige Arbeitsverhältnisse, die ausdrücklich bis zum jeweiligen Zeitpunkt des Übergangs zum neuen Personalrecht, d.h. bis zum 31. Dezember
 1994 bzw. 31. Juli 1995 bzw. 31. Dezember 1996 befristet sind, enden ohne
 weiteres durch Fristablauf. Für die vor dem jeweiligen Übergang zum neuen
+3
+
+15
+2. A. – 1. 1. 2008 – 3
+
+154.211
 Personalrecht, d.h. vor dem 1. Januar 1995 bzw. 1. August 1995 bzw. 1. Januar 1997 gekündigten, aber noch nicht aufgelösten Arbeitsverhältnisse gelten die Kündigungsfristen und -termine gemäss bisherigem Recht.
 4
 Anstelle persönlicher Mitteilungen im Einzelfall erfolgt die Orientierung der bisherigen Mitarbeiterinnen und Mitarbeiter des Kantons durch Publikation dieser Übergangsbestimmung im Amtsblatt.
-15
-2. A. – 1. 1. 2007 – 0
-
-154.211
 § 41
 Besitzstandswahrung bei der Treue- und Erfahrungszulage
 Sofern die Berechnung der Treue- und Erfahrungszulage nach § 53 Abs.2
