@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "311.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Strafgesetzbuches"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/119947/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/119953/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21722"
 format: "pdf"
 ---
@@ -51,12 +51,14 @@ Beschlüsse, die er im Rahmen der Verfassung, der Gesetze und der Dekrete erläs
 Zweiter Abschnitt: Einzelne Übertretungen
 Art. 6 [Fassung vom 15. 3. 1995]
 Unterlassung der Hilfe an Polizei
-Wer ohne genügenden Grund der Aufforderung von Polizeiorganen, ihnen beim Anhalten einer auf
-frischer Tat ertappten oder zu verhaftenden Person (Art. 171 Abs. 4 und 180 Abs. 2 Satz 2 StrV [BSG
-321.1]) Beistand zu leisten nicht nachkommt, wird mit Busse [Fassung vom 14. 12. 2004] bestraft.
-Art. 7
-Nachlässige Aufsicht über Geisteskranke
+Wer ohne genügenden Grund der Aufforderung von Polizeiorganen des Kantons und der Gemeinden
+[Fassung vom 11. 3. 2007] , ihnen beim Anhalten einer auf frischer Tat ertappten oder zu verhaftenden
+Person (Art. 171 Abs. 4 und 180 Abs. 2 Satz 2 StrV [BSG 321.1]) Beistand zu leisten nicht nachkommt,
+wird mit Busse [Fassung vom 14. 12. 2004] bestraft.
 
+Art. 7
+
+Nachlässige Aufsicht über Geisteskranke
 Wer die Aufsicht über einen gefährlichen Geisteskranken pflichtwidrig vernachlässigt, wird mit Busse
 [Fassung vom 14. 12. 2004] bestraft.
 
@@ -491,3 +493,6 @@ Strafgesetzbuches).
 BAG 06–130, in Kraft am 1. 1. 2007
 12.6.2006 G
 über Handel und Gewerbe, BAG 06–131 (II.), in Kraft am 1. 1. 2007
+11.3.2007 G
+
+Polizeigesetz, BAG 07–91 (II.), in Kraft am 1. 1. 2008

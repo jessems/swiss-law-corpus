@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "311.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Strafgesetzbuches"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/119947/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/119953/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21722"
 format: "pdf"
 ---
@@ -51,12 +51,13 @@ règlements et arrêtés qu’il a édictés dans les limites de la Constitution
 Chapitre 2: Contraventions diverses
 Art. 6 [Teneur du 15. 3. 1995]
 Omission de prêter main-forte à la police [Teneur du 15. 3. 1995]
-Celui qui, sans raison suffisante, n'aura pas obtempéré à la sommation d'organes de police de leur prêter
-main-forte pour appréhender une personne prise en flagrant délit ou devant être arrêtée (art. 171, 4e al. et
-180, 2e al., 2e phrase CPP [RSB 321.1]) sera puni de l'amende [Teneur du 14. 12. 2004] .
+Celui qui, sans raison suffisante, n'aura pas obtempéré à la sommation d'organes de police du canton et
+des communes [Teneur du 11. 3. 2007] de leur prêter main-forte pour appréhender une personne prise en
+flagrant délit ou devant être arrêtée (art. 171, 4e al. et 180, 2e al., 2e phrase CPP [RSB 321.1]) sera puni
+de l'amende [Teneur du 14. 12. 2004] .
 Art. 7
-Négligence dans la surveillance d'aliénés
 
+Négligence dans la surveillance d'aliénés
 Celui qui aura omis d'exercer la surveillance qui lui incombait à l'égard d'un aliéné dangereux, sera puni
 de l'amende [Teneur du 14. 12. 2004] .
 Art. 8
@@ -496,3 +497,5 @@ décembre 2002).
 ROB 06–130; en vigueur dès le 1. 1. 2007
 12.6.2006 L
 ROB 06–131 (II.); L sur le commerce et l'industrie (LCI); en vigueur dès le 1. 1. 2007
+11.3.2007 L
+ROB 07–91 (II.); L sur la police (LPol); en vigueur dès le 1. 1. 2008
