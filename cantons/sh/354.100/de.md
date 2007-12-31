@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "354.100"
 title: "Gesetz über die Organisation des Polizeiwesens"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/71805/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/71807/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14212"
 format: "pdf"
 ---
@@ -39,8 +39,6 @@ Grundsatz
 
 der Rechtsordnung, soweit die Anwendung von Zwang gegen Personen und Sachen eine polizeiliche Mitwirkung erfordert. Weiter nimmt sie
 andere ihr durch die Gesetzgebung übertragene Aufgaben wahr.
-1/2005
-
 2 Die polizeilichen Aufgaben sind bürgernah, rationell und effizient zu erfüllen.
 
 Art. 3
@@ -112,8 +110,6 @@ Abs. 1 festlegen.
 4 Der Regierungsrat definiert auf Antrag der Polizeikommission den Leistungsauftrag. Er nimmt dabei Rücksicht auf die Anliegen der
 
 Gemeinden.
-1/2004
-
 Art. 9
 Mitwirkung der Gemeinden
 1 Im Bereich der Sicherheitspolizei (Aufrechterhaltung von Ruhe und Ordnung) und der Verkehrspolizei steht der Gemeinde ein
@@ -173,8 +169,8 @@ zu treffenden Massnahmen.
 polizeilichen Ausbildung. Ebenfalls übernimmt sie die Beratung bei den in die Zuständigkeit der Gemeinden fallenden Signalisations- und
 Verkehrsanordnungen. Strafbare Handlungen im Bereich des ruhenden Verkehrs können auch von der Schaffhauser Polizei geahndet werden.
 Art. 12
-
 Zusammenarbeit mit anderen Kantonen und dem Bund
+
 1 Der Regierungsrat kann andere Kantone um Einsatz von Polizeikräften im Kanton Schaffhausen ersuchen oder auf Gesuch hin den Einsatz von
 
 Organen der Schaffhauser Polizei ausserhalb des Kantons anordnen. In Fällen von zeitlicher Dringlichkeit kann das für das Polizeiwesen
@@ -211,7 +207,6 @@ Polizeigesetzgebung keine abweichenden Bestimmungen vorsieht.
 
 für Zivilangestellte Ausnahmen von den Erfordernissen des Schweizer Bürgerrechts und einer bestandenen polizeilichen Grundschulung
 vorsehen.
-1/2005
 
 VI.
 
@@ -247,7 +242,6 @@ betreffen.
 VII. Grundsätze polizeilichen Handelns und Zwangsanwendung
 Art. 18
 Gesetzmässigkeit, Generalklausel, Verhältnismässigkeit
-
 1 Die Polizei erfüllt ihre Aufgaben aufgrund und nach Massgabe der Gesetze und achtet die verfassungsmässigen Rechte.
 2 Soweit besondere Bestimmungen über das Tätigwerden der Polizei und die zu ergreifenden Massnahmen fehlen, ist die Polizei befugt,
 
@@ -288,8 +282,6 @@ Ausweispflicht
 2 Wer polizeilich angehalten wird, kann von Angehörigen der Polizei in Uniform die Nennung des Namens und der Dienststelle verlangen.
 
 Diese sind zur Auskunft verpflichtet, sofern die Umstände es zulassen.
-1/2006
-
 Art. 22
 Information der Bevölkerung
 
@@ -320,11 +312,11 @@ Polizeiliches Wegweisungsrecht und Rückkehrverbot bei häuslicher Gewalt
 1 Die Polizei kann eine Person, die ihre Mitbewohner ernsthaft an Leib und Leben gefährdet, aus der gemeinsamen Wohnung und deren
 
 unmittelbarer Umgebung wegweisen und die Rückkehr vorübergehend, längstens für 14 Tage, verbieten. Mit der Wegweisung können
-
 Anordnungen wie Verbot des Betretens des Arbeitsplatzes oder ein Verbot der Kontaktaufnahme durch Fernmeldemittel verbunden werden.
 2 Die Polizei hebt das Rückkehrverbot und die damit zusammenhängenden Anordnungen auf, sobald anzunehmen ist, dass von der
 
 weggewiesenen Person keine Gefährdung der Mitbewohner mehr ausgeht und wenn die gefährdete Person diese freiwillig wieder in die
+
 Wohnung aufnimmt oder sie die Aufhebung ausdrücklich und aus freiem Willen verlangt.
 3 Die Wegweisung und das Rückkehrverbot und dessen Aufhebung werden durch die Offiziere und die vom Regierungsrat ermächtigten
 
@@ -357,7 +349,6 @@ Vollzug der Wegweisung
 Zustelladresse in der Schweiz. Unterlässt sie dies, so erfolgt die Hinterlegung der Verfügung bei der Schaffhauser Polizei, bis eine Bekanntgabe
 der Zustelladresse erfolgt. Die betroffene Person ist darauf hinzuweisen.
 3 Die Beteiligten sind von der Polizei auf geeignete Beratungsstellen, Hilfsangebote und auf mögliche polizeiliche Begleitung hinzuweisen.
-1/2006
 
 Art. 24d 6)
 Polizeilicher Gewahrsam
@@ -396,11 +387,11 @@ Ordnungs- und Sicherheitsdienst bei privaten Grossveranstaltungen
 1 Werden durch private Grossveranstaltungen ausserordentliche Einsätze der Polizei notwendig, können den Veranstaltern die dafür anfallenden
 
 Kosten auferlegt werden. Auf die Interessen der Standortgemeinde ist Rücksicht zu nehmen.
-
 2 Die Veranstalter können zudem zu einem angemessenen Ordnungs- und Sicherheitsdienst verpflichtet werden.
 3 Das Nähere regelt der Regierungsrat auf dem Verordnungsweg.
 
 Art. 27
+
 Private Sicherheitsdienste
 1 Privatdetektive und Private, die gewerbsmässig Personen schützen oder Grundstücke, Gebäude, gefährliche Güter und Werttransporte
 
@@ -417,7 +408,6 @@ Waffenverwendung durch Private
 
 Munition.
 2 Der Regierungsrat erlässt auf dem Verordnungsweg die notwendigen Ausführungsbestimmungen.
-1/2007
 
 IX. Beiträge der Gemeinden für polizeiliche Leistungen
 Art. 29
@@ -460,7 +450,6 @@ Rheinfall. Anlagen und Material der Stadtpolizei Schaffhausen und der Ortspolize
 
 abgeschlossen werden.
 Art. 33
-
 Dienstverhältnis und Besitzstand
 1 Für die in den Dienst des Kantons übertretenden kommunalen Mitarbeiterinnen und Mitarbeiter gilt neu das kantonale Recht, insbesondere
 
@@ -469,8 +458,6 @@ voll angerechnet.
 2 Die zuletzt bezogene Grundbesoldung bleibt beim Übertritt gewährleistet. Vorbehalten bleiben allgemeine Änderungen des kantonalen
 
 Besoldungsdekretes.
-1/2006
-
 Art. 34
 Änderung bisherigen Rechts
 
@@ -521,18 +508,16 @@ Die Gastwirtschaftsbetriebe unterstehen der Aufsicht des Lebensmittelinspektorat
 und Gemeinden.
 Art. 39 Abs. 2
 Die Schaffhauser Polizei ist berechtigt, jederzeit Einsicht in die Gästekontrolle zu nehmen und täglich Berichte über Ankunft und Aufenthalt
-
 der Beherbergten zu verlangen.
 Art. 53 Abs. 4
 Jeder Bewilligungsinhaber ist berechtigt, seinen Betrieb vor dem gesetzlichen Wirtschaftsschluss zu schliessen. Die behördliche Kontrolle
 wird dadurch nicht aufgehoben.
+
 Art. 35
 Bestehende Vereinbarungen
 
 Die vom Kanton mit den Gemeinden getroffenen Vereinbarungen betreffend die Zusammenarbeit zwischen der Kantonspolizei und den
 Ortspolizeien werden auf den nächstmöglichen Zeitpunkt aufgelöst oder durch neue Vereinbarungen ersetzt.
-1/2007
-
 Art. 36
 Inkrafttreten
 1 Dieses Gesetz tritt nach der Annahme durch das Volk auf einen vom Regierungsrat festzulegenden Zeitpunkt in Kraft 1) .
@@ -551,12 +536,12 @@ Amtsblatt 2000, S. 1355.
 (Amtsblatt 2004, S. 707, S. 1263).
 6) Eingefügt durch G vom 8. November 2004, in Kraft getreten am 1. April 2005
 (Amtsblatt 2004, S. 1643, 2005 S. 432).
-7) Fassung gemäss RRB vom 1. November 2005, in Kraft getreten am 1. Januar
-2006 (Amtsblatt 2005, S. 1500).
 8) Fassung gemäss G vom 3. Juli 2006, in Kraft getreten am 1. Januar 2007
 (Amtsblatt 2006, S. 913, S. 1545).
+9) Fassung gemäss RRB vom 23. Oktober 2007, in Kraft getreten am 1. Januar
+2008 (Amtsblatt 2007, S. 1555).
 
-Gesetzesanhang 7)
+Gesetzesanhang 9)
 Beiträge der Schaffhauser Gemeinden für Leistungen der Schaffhauser Polizei gemäss Art. 29 des Polizeiorganisationsgesetzes
 
 Gemeinde
@@ -565,128 +550,128 @@ Beitrag in Franken
 
 Stadt Schaffhausen
 
-5'089'030
+3'642'865
 
 Neuhausen am Rheinfall
 
-267'000
+271'005
 
 Altdorf
 
-1'068
+1'084
 
 Bargen
 
-1'068
+1'084
 
 Beggingen
 
-2'392
+2'428
 
 Beringen
 
-30'203
+30'656
 
 Bibern
 
-1'068
+1'084
 
 Buch
 
-1'068
+1'084
 
 Buchberg
 
-3'534
+3'587
 
 Büttenhardt
 
-1'463
+1'485
 
 Dörflingen
 
-3'534
+3'587
 
 Gächlingen
 
-4'187
+4'250
 
 Guntmadingen
 
-1'068
+1'084
 
 Hallau
 
-16'171
+16'414
 
 Hemishofen
 
-1'463
+1'485
 
 Hemmental
 
-2'392
+2'428
 
 Hofen
 
-1'068
+1'084
 
 Lohn
 
-2'937
+2'981
 
 Löhningen
 
-6'462
+6'559
 
 Merishausen
 
-2'937
+2'981
 
 Neunkirch
 
-12'453
+12'640
 
 Oberhallau
 
-1'901
+1'930
 
 Opfertshofen
 
-1'068
+1'084
 
 Ramsen
 
-7'327
+7'437
 
 Rüdlingen
 
-2'392
+2'428
 
 Schleitheim
 
-12'453
+12'640
 
 Siblingen
 
-3'534
+3'587
 
 Stein am Rhein
 
-30'203
+30'656
 
 Stetten
 
-3'534
+3'587
 
 Thayngen
 
-49'630
+50'374
 
 Trasadingen
 
-2'392
+2'428
 
 Wilchingen
 
-9'708
+9'854
