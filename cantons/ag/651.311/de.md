@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "651.311"
 title: "Verordnung über Skonto, Vergütungs- und Verzugszinsen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/2951/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/2953/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/937"
 format: "pdf"
 ---
@@ -32,8 +32,13 @@ Vorauszahlung von 360 Tagen.
 § 3
 Der Verzugszinssatz zu Beginn eines Betreibungsverfahrens gilt bis zu
 dessen Abschluss.
+§ 4
+Die Verordnung über Skonto, Vergütungs- und Verzugszinsen (Zinsverordnung) vom 18. März 1985 2) ist aufgehoben.
 
 1) SAR 651.100
+2) AGS Bd. 11 S. 473; Bd. 13 S. 351; Bd. 14 S. 494; 1995 S. 13, 210; 1996 S. 364;
+
+1998 S. 15; 1999 S. 31, 379 (SAR 651.311)
 
 1
 
@@ -41,8 +46,6 @@ dessen Abschluss.
 
 Zinsverordnung
 
-§ 4
-Die Verordnung über Skonto, Vergütungs- und Verzugszinsen (Zinsverordnung) vom 18. März 1985 1) ist aufgehoben.
 § 5
 1
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt
@@ -55,18 +58,14 @@ Bei den Grundstückgewinnsteuern, den Erbschafts- und Schenkungssteuern sowie de
 Vergütungszins bis zum Ende des Kalenderjahres 2000 5 %. Ab dem
 Kalenderjahr 2001 gelten für diese Steuern die Zinssätze dieser Verordnung.
 
-1) AGS Bd. 11 S. 473; Bd. 13 S. 351; Bd. 14 S. 494; 1995 S. 13, 210; 1996 S. 364;
-
-1998 S. 15; 1999 S. 31, 379 (SAR 651.311)
-
 2
 
 651.311
 
 Zinsverordnung
 
-Anhang 1)
-zur Verordnung über Skonto, Vergütungsund Verzugszinsen
+Anhang
+zur Verordnung über Skonto, Vergütungsund Verzugszinsen 1)
 Kalenderjahr
 
 Skonto
@@ -161,8 +160,18 @@ von 360 Tagen
 
 1,5 %
 
-1) Fassung gemäss Verordnung vom 22. November 2006, in Kraft seit 1. Januar
+2008
 
-2007 (AGS 2006 S. 302).
+1 %
+
+2 %
+
+6 %
+
+2 %
+
+1) Fassung gemäss Verordnung vom 14. November 2007, in Kraft seit 1. Januar
+
+2008 (AGS 2007 S. 534).
 
 3
