@@ -4,8 +4,8 @@ sr: "951.931.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/241"
 title: "Ordonnance du 12 juin 2002 concernant la détermination des zones économiques en redéploiement"
 lang: "fr"
-version: "2002-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/241/20020701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-241-20020701-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/241/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-241-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,19 +13,18 @@ format: "pdf"
 Ordonnance
 concernant la détermination des zones économiques
 en redéploiement
-du 12 juin 2002 (Etat le 2 juillet 2002)
+du 12 juin 2002 (Etat le 1er janvier 2008)
 
 Le Département fédéral de l’économie,
-vu l’art. 2 de l’ordonnance du 11 décembre 2001 sur l’aide en faveur des zones
-économiques en redéploiement1,
+vu l’art. 13, al. 2, de l’ordonnance du 28 novembre 2007 concernant l’octroi
+d’allégements fiscaux en application de la politique régionale1,2
 arrête:
-
 Art. 1
 
 Zones économiques en redéploiement
 
 Sont réputées zones économiques en redéploiement au sens de l’arrêté fédéral du
-6 octobre 1995 en faveur des zones économiques en redéploiement2:
+6 octobre 1995 en faveur des zones économiques en redéploiement3:
 a.
 
 Dans le canton de Berne:
@@ -42,42 +41,51 @@ Oberwil bei Büren, Pieterlen, Rüti bei Büren,
 6. Dans le district de Courtelary: les communes de Corgémont, Cormoret,
 Cortébert, Courtelary, La Ferrière, La Heutte, Mont-Tramelan, Orvin,
 Péry, Plagne, Renan (BE), Romont (BE), Saint-Imier, Sonceboz-Sombeval, Sonvilier, Tramelan, Vauffelin, Villeret,
-7. Dans le district d’Erlach: les communes de Gals, Gampelen, Ins,
-Müntschemier, Treiten,
+7. Dans le district d’Erlach: les communes de Gals, Gampelen, Ins, Müntschemier, Treiten,
 8. Dans le district de Konolfingen: les communes de Biglen, Bowil, Brenzikofen, Freimettigen, Grosshöchstetten, Herbligen, Kiesen, Konolfingen, Mirchel, Oberdiessbach, Oppligen, Walkringen, Zäziwil,
 9. Dans le district de Moutier: les communes de Belprahon, Bévilard,
-Champoz, Châtelat, Corcelles (BE), Court, Crémines, Eschert,
-Grandval, Loveresse, Malleray, Monible, Moutier, Perrefitte, Pontenet,
-Reconvilier, Roches (BE), Saicourt, Saules (BE), Schelten, Seehof,
-Sornetan, Sorvilier, Souboz, Tavannes, Rebévelier,
+Champoz, Châtelat, Corcelles (BE), Court, Crémines, Eschert, Grandval, Loveresse, Malleray, Monible, Moutier, Perrefitte, Pontenet, Re-
 
 RO 2002 1521
 1
-RS 951.931
+RS 901.022
 2
+Nouvelle teneur selon le ch. I de l’O du DFE du 28 nov. 2007, en vigueur depuis le 1er
+janv. 2008 (RO 2007 6907).
+3
 RS 951.93
 
 1
 
 951.931.1
 
-Crédit
+10.
+11.
 
-10. Dans le district de La Neuveville: les communes de Diesse, Lamboing,
-La Neuveville, Nods, Prêles,
-11. Dans le district de Nidau: les communes d’Aegerten, Bellmund, Brügg,
-Epsach, Hagneck, Hermrigen, Jens, Ipsach, Ligerz, Merzligen, Mörigen, Nidau, Orpund, Port, Safnern, Scheuren, Schwadernau, Studen,
-Sutz-Lattrigen, Täuffelen, Tüscherz-Alfermée, Twann, Worben,
-12. Dans le district de Niedersimmental: la commune de Spiez,
-13. Dans le district de Signau: les communes de Langnau im Emmental,
-Lauperswil, Rüderswil, Signau, Trubschachen,
-14. Dans le district de Thun: les communes de Heimberg, Steffisburg,
-Thun, Uetendorf,
-15. Dans le district de Trachselwald: les communes d’Affoltern im Emmental, Dürrenroth, Huttwil, Lützelflüh, Sumiswald, Walterswil (BE),
-16. Dans le district de Wangen: les communes d’Attiswil, Niederbipp,
-Oberbipp, Wangen an der Aare, Wiedlisbach.
+12.
+13.
+14.
+15.
+16.
 
 2
+
+Crédit
+
+convilier, Roches (BE), Saicourt, Saules (BE), Schelten, Seehof, Sornetan, Sorvilier, Souboz, Tavannes, Rebévelier,
+Dans le district de La Neuveville: les communes de Diesse, Lamboing,
+La Neuveville, Nods, Prêles,
+Dans le district de Nidau: les communes d’Aegerten, Bellmund, Brügg,
+Epsach, Hagneck, Hermrigen, Jens, Ipsach, Ligerz, Merzligen, Mörigen, Nidau, Orpund, Port, Safnern, Scheuren, Schwadernau, Studen,
+Sutz-Lattrigen, Täuffelen, Tüscherz-Alfermée, Twann, Worben,
+Dans le district de Niedersimmental: la commune de Spiez,
+Dans le district de Signau: les communes de Langnau im Emmental,
+Lauperswil, Rüderswil, Signau, Trubschachen,
+Dans le district de Thun: les communes de Heimberg, Steffisburg,
+Thun, Uetendorf,
+Dans le district de Trachselwald: les communes d’Affoltern im Emmental, Dürrenroth, Huttwil, Lützelflüh, Sumiswald, Walterswil (BE),
+Dans le district de Wangen: les communes d’Attiswil, Niederbipp,
+Oberbipp, Wangen an der Aare, Wiedlisbach.
 
 b.
 
@@ -114,15 +122,18 @@ Heitenried, St. Antoni, Schmitten (FR), Tafers, Ueberstorf, WünnewilFlamatt,
 4. dans le district de la Gruyère: les communes de Haut-Intyamon, Avrydevant-Pont, Broc, Bulle, Echarlens, Enney, Estavannens, Grandvillard,
 Gruyères, Gumefens, Marsens, Morlon, Le Pâquier (FR), Le Bry, Riaz,
 Sâles, Sorens, La Tour-de-Trême, Vaulruz, Villars-sous-Mont, Vuadens,
-5. dans le district de la Sarine: Belfaux, Chénens, Corminboeuf, Farvagny,
-Fribourg, Givisiez, Granges-Paccot, Grolley, Marly, Matran, Rossens
 
 Détermination des zones économiques en redéploiement
 
+5.
+
 951.931.1
 
+dans le district de la Sarine: Belfaux, Chénens, Corminboeuf, Farvagny,
+Fribourg, Givisiez, Granges-Paccot, Grolley, Marly, Matran, Rossens
 (FR), Treyvaux, Villars-sur-Glâne, Vuisternens-en-Ogoz, Hauterive
 (FR).
+
 g.
 
 Dans le canton de Soleure:
@@ -156,12 +167,10 @@ Wartau,
 (SG),
 3. dans le district d’Unterrheintal: les communes de Balgach, Diepoldsau,
 Widnau,
-4. dans le district d’Alttoggenburg: les communes de Bütschwil,
-Kirchberg (SG), Lütisburg,
+4. dans le district d’Alttoggenburg: les communes de Bütschwil, Kirchberg (SG), Lütisburg,
 5. dans le district de Gaster: les communes de Benken (SG), Kaltbrunn,
 Schänis,
-6. dans le district de Neutoggenburg: les communes de Brunnadern,
-Lichtensteig, Wattwil,
+6. dans le district de Neutoggenburg: les communes de Brunnadern, Lichtensteig, Wattwil,
 7. dans le district d’Obertoggenburg: la commune d’Ebnat-Kappel,
 8. dans le district de Sargans: les communes de Quarten, Sargans,
 9. dans le district d’Untertoggenburg: les communes de Jonschwil, Uzwil,
@@ -171,8 +180,6 @@ k.
 
 Dans le canton des Grisons:
 1. dans le district d’Albula: les communes de Tiefencastel, Surava, Bergün/Bravuogn, Filisur,
-2. dans le district de Hinterrhein: les communes de Fürstenau, Sils im
-Domleschg, Cazis, Thusis, Andeer, Zillis-Reischen,
 
 3
 
@@ -180,23 +187,25 @@ Domleschg, Cazis, Thusis, Andeer, Zillis-Reischen,
 
 Crédit
 
-3.
+2.
 
+dans le district de Hinterrhein: les communes de Fürstenau, Sils im
+Domleschg, Cazis, Thusis, Andeer, Zillis-Reischen,
 dans le district de Inn: les communes de Ardez, Lavin, Susch, Zernez,
 Ramosch, Samnaun, Tschlin, Scuol, Fuldera, Müstair, Santa Maria Val
 Müstair, Valchava,
 dans le district de Maloja: les communes de Bondo, Castasegna, Stampa, Vicosoprano,
 dans le district de Prättigau-Davos: les communes de Fideris, Jenaz,
 Küblis, Luzein, Grüsch, Schiers, Seewis im Prättigau, Klosters-Serneus,
-dans le district de Surselva: les communes de Castrisch, Ilanz,
-Schluein, Disentis/Mustér, Sumvitg, Trun,
+dans le district de Surselva: les communes de Castrisch, Ilanz, Schluein,
+Disentis/Mustér, Sumvitg, Trun,
 dans le district de Bernina: les communes de Brusio, Poschiavo,
 dans le district de Moesa: les communes de Lostallo, Mesocco, Soazza,
 Cama, Grono, Leggia, Roveredo (GR), San Vittore, Verdabbio.
 
+3.
 4.
 5.
-
 6.
 7.
 8.
@@ -217,9 +226,7 @@ Carona, Caslano, Croglio, Gentilino, Grancia, Gravesano, Lamone,
 Magliaso, Manno, Melide, Mezzovico-Vira, Montagnola, Monteggio,
 Morcote, Muzzano, Pambio-Noranco, Pazzallo, Pura, Rivera, Sigirino,
 Torricella-Taverne, Vico Morcote,
-6. dans le district de Mendrisio: les communes de Balerna, Castel San
-Pietro, Chiasso, Coldrerio, Genestrerio, Ligornetto, Mendrisio, Morbio
-Inferiore, Novazzano, Rancate, Riva San Vitale, Stabio, Vacallo.
+6. dans le district de Mendrisio: les communes de Balerna, Castel San Pietro, Chiasso, Coldrerio, Genestrerio, Ligornetto, Mendrisio, Morbio Inferiore, Novazzano, Rancate, Riva San Vitale, Stabio, Vacallo.
 7. dans le district de Riviera: les communes de Biasca, Claro, Cresciano,
 Iragna, Lodrino, Osogna,
 8. dans le district de Vallemaggia: la commune d’Avegno.
@@ -230,36 +237,18 @@ Détermination des zones économiques en redéploiement
 
 951.931.1
 
-n.
-
-Dans le canton de Vaud:
-1. dans le district d’Aigle: les communes d’Aigle, Bex, Noville, Ollon,
-Rennaz, Roche (VD), Villeneuve (VD),
-2. dans le district d’Aubonne: les communes d’Aubonne, Bière,
-3. dans le district d’Avenches: la commune d’Avenches,
-4. dans le district de Cossonay: les communes de Cossonay, Daillens,
-Eclépens, Mex (VD), Penthalaz, Penthaz, La Sarraz, Vufflens-la-Ville,
-5. dans le district de Grandson: les communes de Bonvillars, Champagne,
-Grandson, Onnens (VD), Sainte-Croix,
-6. dans le district de la Vallée: les communes de L’Abbaye, Le Chenit, Le
-Lieu,
-7. dans le district de Lavaux: les communes de Forel, Puidoux,
-8. dans le district de Morges: les communes d’Aclens, Bussigny-prèsLausanne, Denges, Echandens, Ecublens (VD), Etoy, Morges, Préverenges, Saint-Prex, Saint-Sulpice (VD), Tolochenaz,
-9. dans le district de Moudon: les communes de Lucens, Moudon,
-10. dans le district de Payerne: les communes de Corcelles-près-Payerne,
-Granges-près-Marnand, Henniez, Payerne, Seigneux,
-11. dans le district de Rolle: les communes d’Allaman, Mont-sur-Rolle,
-Rolle,
-12. dans le district de Vevey: les communes de Saint-Légier-La Chiésaz,
-Vevey,
-13. dans le district d’Echallens: les communes de Cugy (VD), Echallens,
-Etagnières, Goumoens-la-Ville,
-14. dans le district d’Orbe: les communes de Ballaigues, Chavornay, Orbe,
-Vallorbe, Vaulion, Vuiteboeuf,
-15. dans le district d’Oron: les communes de Carrouge (VD), Palézieux,
-16. dans le district d’Yverdon: les communes de Montagny-près-Yverdon,
-Yverdon-les-Bains, Yvonand.
-
+n.4 Dans le canton de Vaud:
+1. dans le district d’Aigle: les communes d’Aigle, de Bex, de Noville,
+d’Ollon, de Rennaz, de Roche (VD), de Villeneuve (VD),
+2. dans le district de Broye-Vully: les communes d’Avenches, de Carrouge (VD), de Corcelles-près-Payerne, de Granges-près-Marnand,
+d’Henniez, de Lucens, de Moudon, de Payerne, de Seigneux,
+3. dans le district de Lavaux-Oron: la commune de Palézieux,
+4. dans le district de Morges: la commune de Bière,
+5. dans le district du Jura-Nord vaudois: les communes de Ballaigues, de
+Bonvillars, de Champagne, de Chavornay, de Grandson, de L’Abbaye,
+du Chenit, du Lieu, de Montagny-près-Yverdon, d’Onnens (VD),
+d’Orbe, de Sainte-Croix, de Vallorbe, de Vaulion, de Vuiteboeuf,
+d’Yverdon-les-Bains, d’Yvonand.
 o.
 
 Dans le canton du Valais:
@@ -280,26 +269,34 @@ Le canton de Neuchâtel.
 q.
 
 Le canton du Jura.
-5
-
-951.931.1
 
 Art. 2
-
-Crédit
 
 Abrogation du droit en vigueur
 
 L’ordonnance du 30 juin 1997 concernant la détermination des zones économiques
-en redéploiement3 est abrogée.
-Art. 3
+en redéploiement5 est abrogée.
+Art. 36
 
-Entrée en vigueur
+Entrée en vigueur et durée de validité
 
-La présente ordonnance entre en vigueur le 1er juillet 2002.
+La présente ordonnance entre en vigueur le 1er juillet 2002 et a effet jusqu’au
+31 décembre 2010.
 
-3
+4
+5
+6
+
+Nouvelle teneur selon le ch. I de l’O du DFE du 28 nov. 2007, en vigueur depuis le 1er
+janv. 2008 (RO 2007 6907).
+[RO 1997 1617, 1998 1820, 1999 3669, 2000 1120]
+Nouvelle teneur selon le ch. I de l’O du DFE du 28 nov. 2007, en vigueur depuis le 1er
+janv. 2008 (RO 2007 6907).
+
+5
+
+951.931.1
 
 6
 
-RO 1997 1617, 1998 1820, 1999 3669, 2000 1120]
+Crédit
