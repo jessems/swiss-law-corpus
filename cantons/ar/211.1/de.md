@@ -3,42 +3,51 @@ jurisdiction: "AR"
 number: "211.1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2007-10-30"
-source: "https://www.lexfind.ch/tolv/186919/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/186923/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2298"
 format: "pdf"
 ---
 
-1009
+Anhang
+1044
 
 Ausserrhodische Gesetzessammlung
 
-211.1
-
-Ausserrhodische Gesetzessammlung
+asdf211.1
 
 Gesetz
 über die Einführung
 des Schweizerischen Zivilgesetzbuches1)
-Änderung vom 20. August 20072)
-Der Kantonsrat von Appenzell Ausserrhoden
+Änderung vom 26. Juni 20062)
+Der Regierungsrat von Appenzell Ausserrhoden
 beschliesst:
 
 I.
 Das Gesetz vom 27. April 1969 über die Einführung des Schweizerischen
 Zivilgesetzbuches (EG zum ZGB) wird wie folgt geändert:
 
-Abs. 3
-Dem Gemeinderat kommen folgende, im Zivilgesetzbuch und im Partnerschaftsgesetz (PartG; SR 211.231) enthaltene Obliegenheiten zu:
-(Ziff. 1–3 unverändert)
-3.bis Art. 9 Abs. 2 PartG (Ungültigkeit einer eingetragenen Partnerschaft)
-(Ziff. 4–26 unverändert)
+Art. 35a
+(Abs. 1 und 2 unverändert)
+3
 
-II.
-Die Änderung tritt am 30. Oktober 2007 in Kraft.
+Die kantonale Stiftungsaufsicht steht unter der Aufsicht des Departementes
+Inneres und Kultur. Das Departement Inneres und Kultur kann geeignete Dritte
+zur Aufgabenerfüllung beiziehen oder – mit Genehmigung des Regierungsrates – die Aufgabe geeigneten Dritten übertragen.
+(Abs. 4 unverändert)
+
+5
+
+Die in den Absätzten 1 und 2 genannten Aufgaben können im Rahmen einer
+Interkantonalen Vereinbarung vom Kantonsrat auch einer Aufsichtsbehörde
+eines anderen Kantons oder einer gemeinsamen Einrichtung des öffentlichen
+Rechts übertragen werden.
+
+I.
+Die Änderung tritt am 1. Januar 2008 in Kraft.
 
 1)
 2)
 
 SR 210
-Vgl. lf. Nr. 1006 und Abl. 2007, S. 837 ff.
+Änderung aufgrund II. von bGS 212.02
