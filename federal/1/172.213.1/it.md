@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/57"
 title: "Ordinanza del 17 novembre 1999 sull'organizzazione del Dipartimento federale di giustizia e polizia (Org-DFGP)"
 short: "Org-DFGP"
 lang: "it"
-version: "2007-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20071101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-57-20071101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-57-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di giustizia e polizia
 172.213.1
 
 (Org-DFGP)
-del 17 novembre 1999 (Stato 1° novembre 2007)
+del 17 novembre 1999 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoverso 2 e 47 capoverso 2 della legge del 21 marzo 19971
@@ -642,23 +642,23 @@ Competenze speciali
 
 1 Fedpol è competente per pronunciare divieti d’entrata in Svizzera nei riguardi di
 
-stranieri che compromettono la sicurezza interna o esterna del Paese. Previa consultazione del DFAE, trasmette i casi politicamente rilevanti e le proposte di espulsione
+stranieri che minacciano la sicurezza interna o esterna del Paese. Previa consultazione del DFAE, trasmette i casi politicamente rilevanti e le proposte di espulsione
 dalla Svizzera secondo l’articolo 121 capoverso 2 della Costituzione federale42 al
-Dipartimento; quest’ultimo li può sottoporre per decisione al Consiglio federale.
+Dipartimento; quest’ultimo li può sottoporre per decisione al Consiglio federale.43
 2 Dirige, in Svizzera e all’estero, le ricerche di persone e di cose nonché di persone
 
 scomparse.
 3 È l’autorità di decisione per i documenti d’identità richiesti all’estero secondo la
 
-legge del 22 giugno 200143 sui documenti d’identità.
+legge del 22 giugno 200144 sui documenti d’identità.
 4 Prende provvedimenti in collaborazione con i Cantoni per prevenire la violenza in
 
-occasione di manifestazioni sportive.44
+occasione di manifestazioni sportive.45
 5 È responsabile della messa al sicuro, del sequestro e della confisca del materiale di
 
-propaganda con contenuti che incitano alla violenza.45
+propaganda con contenuti che incitano alla violenza.46
 
-Sezione 5:46 Ufficio federale della migrazione
+Sezione 5:47 Ufficio federale della migrazione
 Art. 12
 
 Obiettivi e funzioni
@@ -675,6 +675,7 @@ a.
 44
 45
 46
+47
 
 10
 
@@ -685,9 +686,10 @@ ricongiungimento familiare,
 2. l’ammissione di manodopera straniera, tenuto conto degli interessi globali dell’economia, delle possibilità di integrazione professionale e
 sociale a lungo termine e delle esigenze scientifiche e culturali della
 Svizzera;
-
 Introdotto dal n. I dell’O del 17 ott. 2007 (RU 2007 4787).
 RS 101
+Nuovo testo giusta il n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 4787).
 RS 143.1
 Introdotto dal n. I dell’O del 17 ott. 2007 (RU 2007 4787).
 Introdotto dal n. I dell’O del 17 ott. 2007 (RU 2007 4787).
@@ -781,7 +783,7 @@ Compiti speciali
 1 L’UFM istruisce i ricorsi interposti al Consiglio federale per violazione di trattati
 
 internazionali concernenti la libera circolazione delle persone e il domicilio.
-Prepara, d’intesa con il DFAE, trattati internazionali sulla riammissione e il transito nonché su partenariati in materia di migrazione e li esegue.47
+Prepara, d’intesa con il DFAE, trattati internazionali sulla riammissione e il transito nonché su partenariati in materia di migrazione e li esegue.48
 
 2
 
@@ -802,21 +804,21 @@ cittadinanza svizzera.
 
 2 È autorizzato a interporre ricorso presso il Tribunale federale contro decisioni
 
-cantonali di ultima istanza in materia di diritto degli stranieri e di cittadinanza.48
+cantonali di ultima istanza in materia di diritto degli stranieri e di cittadinanza.49
 3 È competente in materia di riconoscimento di apolidi.
 
-Sezione 6:49 ...
+Sezione 6:50 ...
 Art. 15 e 16
 
-Sezione 7:50 ...
+Sezione 7:51 ...
 Art. 17 e 18
-
-47
 
 48
 
 49
+
 50
+51
 
 12
 
@@ -834,14 +836,14 @@ Organizzazione del Dipartimento federale di giustizia e polizia
 
 172.213.1
 
-Sezione 8: Ufficio federale di metrologia51
+Sezione 8: Ufficio federale di metrologia52
 Art. 19
 
 Obiettivi e funzioni
 
 1 L’Ufficio federale di metrologia (METAS) è l’autorità competente della Confe-
 
-derazione in materia di metrologia.52 Esso persegue in particolare gli obiettivi
+derazione in materia di metrologia.53 Esso persegue in particolare gli obiettivi
 seguenti:
 a.
 
@@ -853,7 +855,7 @@ mettere a disposizione le infrastrutture e le competenze metrologiche e di
 valutazione della conformità necessarie all’economia svizzera o assicurarne
 la mediazione.
 
-2 Per conseguire tali obiettivi, il METAS assolve le funzioni seguenti:53
+2 Per conseguire tali obiettivi, il METAS assolve le funzioni seguenti:54
 
 a.
 
@@ -873,13 +875,13 @@ valide a livello internazionale e sufficientemente precise e offre loro possibil
 
 d.
 
-...54
+...55
 
 Art. 20
 
 Compiti speciali
 
-1 Oltre alle sue funzioni principali, il METAS assolve i compiti seguenti:55
+1 Oltre alle sue funzioni principali, il METAS assolve i compiti seguenti:56
 
 a.
 
@@ -887,14 +889,13 @@ aiuta altri servizi federali e i Cantoni a risolvere problemi metrologici;
 
 b.
 
-...56
+...57
 
-c.57 assicura il segretariato della Commissione federale di metrologia.
-2 Il METAS58 rappresenta la Svizzera in seno alla Conferenza generale dei pesi e
+c.58 assicura il segretariato della Commissione federale di metrologia.
+2 Il METAS59 rappresenta la Svizzera in seno alla Conferenza generale dei pesi e
 
-delle misure conformemente al Trattato del 20 maggio 187559 sullo stabilimento di
+delle misure conformemente al Trattato del 20 maggio 187560 sullo stabilimento di
 un Ufficio internazionale di pesi e misure.
-51
 52
 53
 54
@@ -902,6 +903,7 @@ un Ufficio internazionale di pesi e misure.
 56
 57
 58
+59
 
 Nuovo testo giusta il n. III 2 dell’O del 10 mar. 2006 (RU 2006 1089).
 Nuovo testo giusta il n. III 2 dell’O del 10 mar. 2006 (RU 2006 1089).
@@ -922,7 +924,7 @@ Cancelleria federale e Dipartimenti federali
 3 Rappresenta inoltre la Svizzera in seno al Comitato dell’Organizzazione inter-
 
 nazionale di metrologia legale conformemente alla Convenzione del 12 ottobre
-195560 istitutiva di un’Organizzazione internazionale di metrologia legale.
+195561 istitutiva di un’Organizzazione internazionale di metrologia legale.
 Art. 21
 
 Competenze speciali
@@ -931,9 +933,9 @@ Competenze speciali
 
 di valutazione della conformità di strumenti e procedure di misurazione nell’ambito
 di accordi internazionali.
-2 ...61
+2 ...62
 
-Sezione 9:62 ...
+Sezione 9:63 ...
 Art. 22 a 24
 
 Capitolo 3: Unità dell’Amministrazione federale decentralizzata
@@ -959,13 +961,13 @@ a.
 
 esecuzione di sentenze della Corte penale federale;
 
-b. e c. ...63
+b. e c. ...64
 
-59
 60
 61
 62
 63
+64
 
 14
 
@@ -979,10 +981,11 @@ Organizzazione del Dipartimento federale di giustizia e polizia
 
 172.213.1
 
-d.64 decisione circa l’autorizzazione di perseguire penalmente funzionari federali,
+d.65 decisione circa l’autorizzazione di perseguire penalmente funzionari federali,
 nella misura in cui tale decisione sia delegata al MPC dall’articolo 7
-capoverso 1 dell’ordinanza del 30 dicembre 195865 concernente la legge sulla responsabilità;
-...66.
+capoverso 1 dell’ordinanza del 30 dicembre 195866 concernente la legge
+sulla responsabilità;
+...67.
 
 e.
 Art. 27
@@ -1001,25 +1004,25 @@ diritto estero e di diritto internazionale, l’Istituto svizzero di diritto com
 (ISDC) rende accessibili ad autorità e privati informazioni sul diritto estero e redige
 perizie su questioni giuridiche che rientrano nel suo campo d’attività.
 2 Il suo statuto, i suoi compiti e la sua organizzazione sono retti dalla legge federale
-del 6 ottobre 197867 sull’Istituto svizzero di diritto comparato.
+del 6 ottobre 197868 sull’Istituto svizzero di diritto comparato.
 
 Sezione 3: Istituto federale della proprietà intellettuale
 Art. 29
-1 Conformemente alla legge federale del 24 marzo 199568 sullo statuto e sui compiti
+1 Conformemente alla legge federale del 24 marzo 199569 sullo statuto e sui compiti
 dell’Istituto federale della proprietà intellettuale (LIPI), l’IPI è l’autorità competente
 della Confederazione in materia di diritto dei beni immateriali. Esso assolve i suoi
-compiti conformemente alle leggi e agli accordi internazionali vigenti69.
+compiti conformemente alle leggi e agli accordi internazionali vigenti70.
 2 L’IPI assolve i compiti relativi a questioni economiche generali e gli altri compiti
 
 affidatigli dal Consiglio federale sotto la vigilanza del Dipartimento.
 
-64
 65
 66
-
 67
+
 68
 69
+70
 
 Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° feb. 2004
 (RU 2004 433).
@@ -1039,9 +1042,9 @@ Cancelleria federale e Dipartimenti federali
 
 3 L’IPI è autorizzato, nella sua sfera di competenze, a presentare ricorso davanti al
 
-Tribunale federale.70
+Tribunale federale.71
 
-Sezione 4:71 Autorità federale di sorveglianza dei revisori
+Sezione 4:72 Autorità federale di sorveglianza dei revisori
 Art. 29a
 1 L’Autorità
 
@@ -1052,8 +1055,8 @@ di società con azioni quotate in borsa e per la concessione dell’assistenza a
 
 2 Il suo statuto, i suoi compiti e le sue competenze nonché la sua organizzazione si
 
-basano sulla legge del 16 dicembre 200572 sui revisori, sull’ordinanza del 22 agosto
-200773 sui revisori e sui pertinenti accordi internazionali.
+basano sulla legge del 16 dicembre 200573 sui revisori, sull’ordinanza del 22 agosto
+200774 sui revisori e sui pertinenti accordi internazionali.
 
 Capitolo 4: Disposizioni finali
 Art. 30
@@ -1067,11 +1070,11 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2000.
 
-70
-
 71
+
 72
 73
+74
 
 16
 
@@ -1091,31 +1094,31 @@ Allegato
 Diritto vigente: abrogazione e modifica
 I
 L’atto normativo seguente è abrogato:
-Ordinanza del 7 settembre 197774 sulla rappresentanza del Consiglio federale davanti alla Corte e Commissione europee dei diritti dell’uomo
+Ordinanza del 7 settembre 197775 sulla rappresentanza del Consiglio federale davanti alla Corte e Commissione europee dei diritti dell’uomo
 II
 Gli atti normativi seguenti sono modificati come segue:
 
-1. Ordinanza dell’11 agosto 199975 concernente la Commissione
+1. Ordinanza dell’11 agosto 199976 concernente la Commissione
 svizzera di ricorso in materia d’asilo
 Art. 17 Titolo e cpv. 1
 ...
 
-2. Ordinanza del 9 maggio 197976 sui compiti dei dipartimenti,
+2. Ordinanza del 9 maggio 197977 sui compiti dei dipartimenti,
 dei gruppi e degli uffici
 Art. 6 e 7
 Abrogati
 
-3. Ordinanza del 28 marzo 199077 sulle competenze delegate ai
+3. Ordinanza del 28 marzo 199078 sulle competenze delegate ai
 dipartimenti e agli uffici loro subordinati (ordinanza sulla delega
 di competenze)
 Art. 9–14
 Abrogati
 
-74
 75
 76
-
 77
+
+78
 
 [RU 1977 1549]
 [RU 1999 2413, 2000 291, 2001 2197, 2004 1659. RU 2006 4705 n. I 1]
@@ -1131,35 +1134,35 @@ Abrogati
 
 Cancelleria federale e Dipartimenti federali
 
-4. Ordinanza del 30 dicembre 195878 concernente la legge
+4. Ordinanza del 30 dicembre 195879 concernente la legge
 sulla responsabilità
 Art. 7 cpv. 1
 ...
 
-5. Ordinanza del 25 novembre 199879 sull’organizzazione del Governo e
+5. Ordinanza del 25 novembre 199880 sull’organizzazione del Governo e
 dell’Amministrazione
 Allegato
 ...
 
-6. Ordinanza del 25 febbraio 199880 sul materiale bellico
+6. Ordinanza del 25 febbraio 199881 sul materiale bellico
 Sostituzione di un’espressione
 Negli articoli 13 capoverso 2, 14 capoverso 1 e 20 e nel titolo dell’articolo 20,
 l’espressione «Ministero pubblico della Confederazione» è sostituita da «Ufficio
 federale di polizia».
 
-7. Ordinanza del 14 novembre 197381 sulla navigazione aerea
+7. Ordinanza del 14 novembre 197382 sulla navigazione aerea
 Art. 122c cpv. 3
 ...
 
-8. Ordinanza del 26 marzo 198082 sugli esplosivi
+8. Ordinanza del 26 marzo 198083 sugli esplosivi
 Art. 5 cpv. 2
 ...
 
-78
 79
 80
 81
 82
+83
 
 18
 
