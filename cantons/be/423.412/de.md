@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.412"
 title: "Verordnung über die regionale Kulturkonferenz Bern"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/117577/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/117592/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21385"
 format: "pdf"
 ---
@@ -17,8 +17,8 @@ Verordnung
 2002]
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 13c und Artikel 17 des Kulturförderungsgesetzes vom 11. Februar 1975 [BSG 423.11]
-(KFG),
+gestützt auf Artikel 13c und Artikel 17 des Kulturförderungsgesetzes vom 11. Februar 1975 (KFG [BSG
+423.11]),
 auf Antrag der Erziehungsdirektion,
 beschliesst:
 I. Allgemeines
@@ -110,19 +110,18 @@ Statistik ermittelten bernischen Gemeinden der Agglomeration Bern.
 
 Bremgarten bei Bern, Fraubrunnen, Frauenkappelen, Grafenried, Ittigen, Jegenstorf, Kaufdorf, Kehrsatz,
 Kirchlindach, Köniz, Mattstetten, Meikirch, Moosseedorf, Münchenbuchsee, Münsingen, Muri bei Bern,
-Neuenegg, Niederwichtrach, Oberwichtrach, Ostermundigen, Rubigen, Schalunen, Stettlen, Toffen,
-Trimstein, Urtenen, Vechigen, Wohlen bei Bern, Worb und Zollikofen.
+Neuenegg, Ostermundigen, Rubigen, Schalunen, Stettlen, Toffen, Trimstein, Urtenen, Vechigen,
+Wichtrach, Wohlen bei Bern, Worb und Zollikofen. [Fassung vom 24. 10. 2007]
 Art. 8
 Weitere Gemeinden
 1 Weitere beitragspflichtige umliegende Gemeinden sind Ballmoos, Bätterkinden, Belpberg, Biglen, Bowil,
 
-Büren zum Hof, Deisswil bei Münchenbuchsee, Diemerswil, Englisberg, Etzelkofen, Gelterfingen,
-Gerzensee, Grosshöchstetten, Hindelbank, Iffwil, Jaberg, Kiesen, Kirchdorf, Kirchenthurnen, Konolfingen,
-Krauchthal, Laupen, Limpach, Lohnstorf, Mühleberg, Mühledorf, Mühlethurnen, Münchringen,
-Niedermuhlern, Oberbalm, Oberdiessbach, Oppligen, Radelfingen, Rapperswil BE, Riggisberg,
-Rüeggisberg, Rümligen, Schlosswil, Schüpfen, Seedorf, Tägertschi* [* Vom Regierungsrat am 11. Juni 1997
-in Anwendung von Artikel 27 des Publikationsgesetzes berichtigt (RRB Nr. 1407).], Wahlern, Walkringen,
-Wiggiswil, Zäziwil, Zimmerwald und Zuzwil.
+Büren zum Hof, Deisswil bei Münchenbuchsee, Diemerswil, Etzelkofen, Gelterfingen, Gerzensee,
+Grosshöchstetten, Hindelbank, Iffwil, Jaberg, Kiesen, Kirchdorf, Kirchenthurnen, Konolfingen, Krauchthal,
+Laupen, Limpach, Lohnstorf, Mühleberg, Mühledorf, Mühlethurnen, Münchringen, Niedermuhlern,
+Oberbalm, Oberdiessbach, Oppligen, Radelfingen, Rapperswil BE, Riggisberg, Rüeggisberg, Rümligen,
+Schlosswil, Schüpfen, Seedorf, Tägertschi, Wahlern, Wald (BE), Walkringen, Wiggiswil, Zäziwil und
+Zuzwil. [Fassung vom 24. 10. 2007]
 2 Die Gemeinden Aarberg, Grossaffoltern und Lyss sind in der Region Bern zur Hälfte beitragspflichtige
 
 umliegende Gemeinden.
@@ -139,8 +138,8 @@ mindestens regionaler Bedeutung im Sinne von Artikel 11 Absatz 2 des Kulturförd
 IV. Schlussbestimmung
 Art. 10
 Inkrafttreten
-
 Diese Verordnung tritt am 1. August 1997 in Kraft.
+
 Bern, 28. Mai 1997
 Im Namen des Regierungsrates
 Der Präsident: Lauri
@@ -148,6 +147,9 @@ Der Staatsschreiber: Nuspliger
 Anhang
 28.5.1997 V
 BAG 97–46, in Kraft am 1. 8. 1997
-Änderung
+Änderungen
 18.9.2002 V
 BAG 02–61, in Kraft am 1. 1. 2004
+24.10.2007 V
+über die Einteilung der Schuldbetreibungs- und Konkursregionen in Weibelkreise, BAG 07–131 (II.), in
+Kraft am 1. 1. 2008
