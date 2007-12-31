@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.261.1"
 title: "Verordnung für die Wahl der Delegierten der Bernischen Lehrerversicherungskasse"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/116233/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/116248/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21230"
 format: "pdf"
 ---
@@ -408,7 +408,7 @@ ordonnance débute le 1er février 2006 et prend fin le 31 juillet 2010.
 Art. 35
 Modification d’un acte législatif
 L’ordonnance du 21 décembre 1994 sur le statut du personnel enseignant (OSE) est modifiée comme
-suit: [RSB 430.251.0]
+suit: [Abrogée par O du 28. 3. 2007 sur le statut du corps enseignant (OSE); RSB 430.251.0; ROB 07–57]
 Art. 36
 Entrée en vigueur
 La présente ordonnance entre en vigueur avec effet rétroactif au 1er juin 2005.
@@ -417,7 +417,7 @@ Berne, le 24 août 2005
 Au nom du Conseil-exécutif,
 le président: Annoni
 le chancelier: Nuspliger
-Annexe
+Annexe [Teneur du 24. 10. 2007]
 Commune
 
 Cercle électoral
@@ -1290,10 +1290,6 @@ Oberbipp
 
 Haute-Argovie
 
-Oberönz
-
-Haute-Argovie
-
 Oberösch
 
 Haute-Argovie
@@ -2009,7 +2005,10 @@ Seeland
 Appendice
 24.8.2005 O
 ROB 05–105; en vigueur dès le 1. 6. 2005
-Modification
+Modifications
 1.11.2006 O
 ROB 06–127 (II.); O concernant la subdivision des régions de poursuite et d’administration des faillites en
 cercles pour la nomination des agents et des agentes de poursuites; en vigueur dès le 1. 1. 2007
+24.10.2007 O
+ROB 07–131 (II.); O concernant la subdivision des régions de poursuite et d’administration des faillites en
+cercles pour la nomination des agents et des agentes de poursuites; en vigueur dès le 1. 1. 2008
