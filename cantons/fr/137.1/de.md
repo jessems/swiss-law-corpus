@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "137.1"
 title: "Gesetz über den Anwaltsberuf"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/27646/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/27647/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5931"
 format: "pdf"
 ---
@@ -33,11 +33,12 @@ Freiburger Anwaltspatentes sowie die Streitigkeiten über das
 Anwaltshonorar.
 Art. 2
 Geltungsbereich
-1 Dieses Gesetz gilt für die Personen, die öffentlich ihre Dienste als
+Dieses Gesetz gilt für die Personen, die öffentlich ihre Dienste als
 Anwältinnen oder Anwälte anbieten.
 2 Die Spezialgesetzgebung regelt, ob und inwieweit die den Anwaltsberuf
 ausübenden Personen ein Monopol für die Verbeiständung und Vertretung
 von Parteien vor den Freiburger Behörden besitzen.
+1
 
 1
 
@@ -68,21 +69,22 @@ a) Zusammensetzung
 1 Der Anwaltskommission gehören sieben Mitglieder und fünf
 Ersatzmitglieder an, darunter zwei vom Freiburger Anwaltsverband
 vorgeschlagene Mitglieder, die im Register der Anwältinnen und Anwälte
-eingetragen sind, zwei vom Kantonsgericht und vom Verwaltungsgericht
-vorgeschlagene Mitglieder sowie zwei weitere Mitglieder und die
-Vorsteherin oder der Vorsteher der Sicherheits- und Justizdirektion.
+eingetragen sind, zwei vom Kantonsgericht vorgeschlagene Mitglieder
+sowie zwei weitere Mitglieder und die Vorsteherin oder der Vorsteher der
+Sicherheits- und Justizdirektion.
 2 Die Kommission wird von der Vorsteherin oder vom Vorsteher der
 Sicherheits- und Justizdirektion oder von einer Vizepräsidentin oder einem
 Vizepräsidenten, die oder der von der Kommission aus ihren Mitgliedern
 bezeichnet wird, präsidiert.
 Art. 5
 b) Befugnisse
-1 Die Kommission übt die Oberaufsicht über die diesem Gesetz
+Die Kommission übt die Oberaufsicht über die diesem Gesetz
 unterstellten Personen aus.
 2 Sie hat zudem folgende Befugnisse:
 a) Sie entscheidet über die Eintragungen und Streichungen.
 b) Sie entscheidet über die Zulassung zur Berufsausübung von
 Anwältinnen und Anwälten aus Staaten, die nicht der Europäischen
+1
 
 2
 
@@ -113,7 +115,6 @@ Ersatzmitgliedern zusammen. Die Mehrheit der Mitglieder muss im
 Besitze des Anwaltspatentes sein.
 2 Die Prüfungskommission tagt mit fünf Mitgliedern, darunter mindestens
 zwei im Register eingetragenen Anwältinnen und Anwälten.
-
 Art. 7
 b) Befugnisse
 Die Prüfungskommission organisiert die Anwaltsprüfungen sowie die vom
@@ -121,8 +122,11 @@ Anwaltsgesetz des Bundes vorgesehenen Eignungsprüfungen und
 Gespräche zur Prüfung der beruflichen Fähigkeiten. Sie entscheidet über
 die Prüfungsergebnisse.
 Art. 8
+
 Amt für Justiz
+
 1 Das Amt für Justiz bereitet die Entscheide der Anwaltskommission und
+
 der Prüfungskommission vor und führt sie aus. Es führt das Sekretariat
 dieser Kommissionen.
 2 Es hat insbesondere folgende Befugnisse:
@@ -160,22 +164,25 @@ beizulegenden Dokumente fest. Die Bescheinigungen dürfen nicht älter als
 drei Monate sein.
 Art. 11
 Auskunftspflicht
-1
 Die Zivil-, Straf- und Verwaltungsjustizbehörden teilen der
 Anwaltskommission unverzüglich alle Tatsachen mit, die die Löschung
 aus dem Register nach sich ziehen könnten.
 2 Die Betreibungsämter teilen der Anwaltskommission unverzüglich
 Kopien der provisorischen und definitiven Verlustscheine mit, die gegen
 eine den Anwaltsberuf ausübende Person ausgestellt wurden.
+1
+
 Art. 12
 Einsichtnahme
-1 Die Einsicht in das Register erfolgt nach den Bestimmungen des
+Die Einsicht in das Register erfolgt nach den Bestimmungen des
 Anwaltsgesetzes des Bundes. Diese Vorschriften gelten sinngemäss für die
 Einsicht in die Liste.
 2 Der Zugang der Justiz- und Aufsichtsbehörden zum Register und zur
 Liste kann im Rahmen eines elektronischen Abrufverfahrens gewährleistet
 werden.
 3 Im Übrigen gilt die Gesetzgebung über den Datenschutz.
+1
+
 4
 
 Anwaltsberuf – G
@@ -189,11 +196,16 @@ betroffenen Person veröffentlicht.
 2 Die Veröffentlichung des dauernden, befristeten und des vorsorglich
 angeordneten Berufsausübungsverbotes richtet sich nach Artikel 36.
 Art. 14
+
 Verzicht; Korrektur der Eintragungen
+
 1 Die im Register oder in der Liste eingetragene Person kann jederzeit
+
 beantragen, dass ihre Eintragung gestrichen wird.
-2 Sie kann aufgrund der Gesetzgebung über den Datenschutz jederzeit
+Sie kann aufgrund der Gesetzgebung über den Datenschutz jederzeit
 verlangen, dass die sie betreffenden Daten korrigiert werden.
+2
+
 4. KAPITEL
 Anwältinnen und Anwälte aus Staaten,
 die nicht der EU oder der EFTA angehören
@@ -210,7 +222,7 @@ Ausübung des Anwaltsberufs im freien Dienstleistungsverkehr durch
 Anwälte aus Mitgliedstaaten der EU und der EFTA gelten sinngemäss.
 Art. 16
 Im Kanton niedergelassene Anwältinnen und Anwälte
-1 Staatsangehörige von Ländern, die nicht der EU oder der EFTA
+Staatsangehörige von Ländern, die nicht der EU oder der EFTA
 angehören, können eine Bewilligung zur Ausübung des Anwaltsberufs im
 Kanton bekommen, wenn sie ein Freiburger Anwaltspatent haben und
 folgende Bedingungen erfüllen:
@@ -220,6 +232,8 @@ Bundes, die sinngemäss gelten.
 2 Das Amt für Justiz führt die Liste dieser Anwältinnen und Anwälte. Die
 Bestimmungen der Artikel 12 und 13 gelten für die Einsichtnahme in die
 Liste und die Veröffentlichung der darin enthaltenen Daten.
+1
+
 5
 
 Anwaltsberuf – G
@@ -231,17 +245,21 @@ Anwaltsberuf – G
 Die Einzelheiten der Berufsausübung werden von den sinngemäss
 geltenden Bestimmungen des Anwaltsgesetzes des Bundes und dieses
 Gesetzes geregelt.
-
 5. KAPITEL
 Anwaltspatent
 Art. 17
+
 Grundsätze
+
 1 Wer das Anwaltspatent erlangen will, muss ein Praktikum absolvieren
+
 und eine Prüfung bestehen.
-2
 Die Zulassung zum Praktikum erfolgt durch eine von der
 Anwaltskommission erteilte Bewilligung. Die Bewilligung ist fünf Jahre
 gültig; sie kann auf begründetes Gesuch hin verlängert werden.
+
+2
+
 Art. 18
 Zulassung zum Praktikum
 Um zum Praktikum zugelassen zu werden, muss die betreffende Person:
@@ -254,16 +272,23 @@ gegenseitige Anerkennung der Diplome vereinbart hat;
 c) die in Artikel 8 Abs. 1 Bst. a–c BGFA aufgeführten Voraussetzungen
 erfüllen.
 Art. 19
+
 Praktikantenregister
+
 1 Das Amt für Justiz führt das Praktikantenregister.
 2 Der Staatsrat bestimmt die im Register enthaltenen Daten und bezeichnet
+
 die zur Einsicht befugten Personen.
+
 3 Die Bestimmungen der Artikel 12, 13 und 14 gelten sinngemäss für die
+
 Einsichtnahme in das Register und für die Veröffentlichung der darin
 enthaltenen Daten sowie für den Verzicht auf die Eintragung und für die
 Korrektur der Daten.
 Art. 20
+
 Dauer des Praktikums
+
 1 Die Mindestdauer des Praktikums beträgt 18 Monate.
 
 6
@@ -276,10 +301,12 @@ Anwaltsberuf – G
 
 ausgeübt, so kann die Anwaltskommission diese Dauer um höchstens 6
 Monate herabsetzen.
-
 Art. 21
+
 Praktikumsleiter
+
 1 Das Praktikum ist während mindestens 12 Monaten in der Kanzlei einer
+
 im Freiburger Register eingetragenen Person zu absolvieren.
 2 Der übrige Teil des Praktikums kann bei einer Gerichtsbehörde oder bei
 der Staatsanwaltschaft geleistet werden. Die Anwaltskommission kann
@@ -291,7 +318,7 @@ Bundes absolviert werden kann.
 Praktikantinnen und Praktikanten.
 Art. 22
 Stellung der Praktikantinnen und Praktikanten
-1 Die Praktikantinnen und Praktikanten üben ihre Tätigkeit unter der
+Die Praktikantinnen und Praktikanten üben ihre Tätigkeit unter der
 Leitung und Verantwortung von Praktikumsleiterinnen und -leitern aus.
 2 Die Bestimmungen über die Anwältinnen und Anwälte gelten sinngemäss
 für die Praktikantinnen und Praktikanten.
@@ -307,9 +334,14 @@ dieser Vertrag legt namentlich Minimalbeträge fest, die dem
 Ausbildungsstand Rechnung tragen. Falls kein Gesamtarbeitsvertrag
 zustande kommt, setzt der Staatsrat die Entlöhnung in einem
 Normalarbeitsvertrag fest.
+1
+
 Art. 23
+
 Prüfung
+
 1 Die Prüfung soll Aufschluss darüber geben, ob die betroffene Person die
+
 zur Ausübung des Anwaltsberufs erforderlichen Kenntnisse und
 Fähigkeiten besitzt.
 2 Die Prüfung erstreckt sich auf die Hauptgebiete des Rechts und auf die
@@ -345,16 +377,22 @@ die oder der in der Sache entschieden hat.
 2
 Handelt es sich um Angelegenheiten, die einer kantonalen
 Verwaltungsjustizbehörde unterbreitet wurden oder unterbreitet werden
-könnten, so ist das Verwaltungsgericht für die Streitigkeit zuständig.
+könnten, so ist das Kantonsgericht für die Streitigkeit zuständig.
 3 Bei Zivil- oder Strafangelegenheiten, die nicht vor eine Justizbehörde
 gebracht wurden, fällt die Streitigkeit in die Zuständigkeit des
 Moderationshofes des Kantonsgerichts.
 Art. 27
+
 Verfahren
+
 1 Das auf diese Streitigkeiten anwendbare Verfahren richtet sich nach den
+
 Artikeln 382 ff. der Zivilprozessordnung.
+
 2 Ist jedoch allein der Betrag des Honorars und der Auslagen streitig, so
+
 findet eine Verhandlung nur auf Verlangen einer Partei statt.
+
 Art. 28
 Beschwerde
 Gegen die Urteile einer Einzelrichterin, eines Einzelrichters, einer
@@ -393,15 +431,24 @@ Diese regelt auch das Verfahren im Falle einer Bestreitung.
 7. KAPITEL
 Disziplinarverfahren
 Art. 32
+
 Grundsätze
+
 1 Die Anwaltskommission wird von Amtes wegen oder auf Anzeige hin
+
 tätig.
-2 Das Disziplinarverfahren richtet sich nach dem Anwaltsgesetz des
+Das Disziplinarverfahren richtet sich nach dem Anwaltsgesetz des
 Bundes, den Bestimmungen dieses Kapitels sowie dem Gesetz über die
 Verwaltungsrechtspflege.
+
+2
+
 Art. 33
+
 Summarischer Entscheid
+
 1 Erscheint eine Anzeige von vornherein als unzulässig oder offensichtlich
+
 unbegründet, so kann die Anwaltskommission auf die Weiterverfolgung
 verzichten.
 2 Der Entscheid über die Nichtweiterverfolgung wird summarisch
@@ -429,20 +476,23 @@ Berufsausübungsverbot auszusprechen, setzt sie der betroffenen Person
 eine Frist, um eine Stellungnahme einzureichen und eine zusätzliche
 Untersuchung zu beantragen.
 Art. 35
+
 Kosten
+
 1 Die Kosten des Disziplinarverfahrens, bestehend aus einer Gebühr und
+
 den Auslagen, gehen zu Lasten der vom Entscheid betroffenen Person.
+
 2 Wird das Verfahren ohne Aussprechung einer Massnahme abgeschlossen,
+
 so kann die betroffene Person oder die anzeigende Person, die das
 Verfahren durch ihr leichtfertiges, verwerfliches oder unkorrektes
 Verhalten veranlasst hat, ganz oder teilweise zur Tragung der Kosten
 verurteilt werden.
+
 Art. 36
-
 Veröffentlichung
-
 1 Das dauernde Berufsausübungsverbot wird im Amtsblatt veröffentlicht.
-
 Die Anwaltskommission kann das vorsorglich angeordnete oder das
 befristete Berufsausübungsverbot veröffentlichen.
 2
