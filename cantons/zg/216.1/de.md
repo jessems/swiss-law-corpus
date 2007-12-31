@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "216.1"
 title: "Einführungsgesetz zum Schweizerischen Obligationenrecht"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/109947/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/109948/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20604"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ BGS 222.1
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 216.1
 2
@@ -109,16 +109,17 @@ Die vom Regierungsrat bezeichnete Direktion
 a) führt das Verfahren gemäss dem Bundesgesetz über die Rahmenmietverträge und deren Allgemeinverbindlicherklärung1) durch;
 b) führt das Verfahren und die Massnahmen gemäss dem Bundesgesetz über
 die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen2) durch;
-c) erteilt Bewilligungen für die Gewährung und Vermittlung von Konsumkrediten für die private Nutzung (Art. 39 und 40 KKG3)) und von Krediten für den gewerblichen Gebrauch (Interkantonales Konkordat zur Bekämpfung von Missbräuchen im Zinswesen4));
+c) erteilt Bewilligungen für die Gewährung und Vermittlung von Konsumkrediten für die private Nutzung (Art. 39 und 40 KKG3));4)
 d) erteilt Bewilligungen für den Handel mit Sprengmitteln und pyrotechnischen Gegenständen und überwacht deren Verkehr (Art. 10 ff. BG über
 explosionsgefährliche Stoffe5));
 e) vollzieht das Bundesgesetz über das Gewerbe der Reisenden6).
+
 SR 221.213.15
 SR 221.215.311
 3)
 SR 221.214.1
 4)
-BGS 216.2
+Fassung gemäss Änderung vom 30. Nov. 2006 (GS 29, 67); wirksam ab 1. Jan. 2008.
 5)
 SR 941.41
 6)
@@ -127,7 +128,7 @@ SR 943.1
 2)
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 216.1
 §7
@@ -152,15 +153,14 @@ Gemeinderat
 Der Gemeinderat
 a) kann bei gegebenem öffentlichen Interesse der Gemeinde den Auflagenvollzug einer Schenkung verlangen (Art. 246 Abs. 2 OR);
 b) ist Wahlbehörde der Gantbeamtung.
+
 §9
 Schlichtungsstelle für die Gleichstellung von Frau und Mann
 1
 Wer einen Rechtsstreit aus einem privatrechtlichen oder öffentlichrechtlichen Arbeitsverhältnis gemäss dem Bundesgesetz über die Gleichstellung von Frau und Mann4) anheben will, hat zunächst die Schlichtungsstelle
 für die Gleichstellung von Frau und Mann bei der Volkswirtschaftsdirektion
 um eine Vermittlungsverhandlung zu ersuchen.
-2
-Betrifft ein solcher Rechtsstreit nicht ausschliesslich die Gleichstellung
-von Frau und Mann, kann die Schlichtungsstelle für arbeitsrechtliche Streitigkeiten um die Vermittlungsverhandlung ersucht werden.
+
 SR 822.31
 SR 221.411
 3)
@@ -173,14 +173,15 @@ SR 151.1
 4
 
 216.1
+2
+Betrifft ein solcher Rechtsstreit nicht ausschliesslich die Gleichstellung
+von Frau und Mann, kann die Schlichtungsstelle für arbeitsrechtliche Streitigkeiten um die Vermittlungsverhandlung ersucht werden.
 3
 Der Regierungsrat regelt Organisation und Verfahren in einer Verordnung1).
 
 2. Abschnitt
 Besondere Bestimmungen
-§ 10
-Bekämpfung von Missbräuchen im Zinswesen
-Der Kanton ist Mitglied des interkantonalen Konkordats über Massnahmen zur Bekämpfung von Missbräuchen im Zinswesen2).
+§ 10 2)
 
 3. Abschnitt
 Freiwillige öffentliche Versteigerung
@@ -197,14 +198,15 @@ a) bei Fahrnisversteigerungen am Ort der Versteigerung;
 b) bei Grundstückversteigerungen am Ort der gelegenen Sache. Liegt ein
 Grundstück in verschiedenen Gemeinden, kann die Versteigerung in jeder
 dieser Gemeinden stattfinden. Liegen mehrere gemeinsam zu versteigernde Grundstücke derselben Eigentümerschaft in verschiedenen Gemeinden, können die Auftraggebenden wahlweise die Gantbeamtung einer dieser Gemeinden mit der Versteigerung aller Grundstücke beauftragen.
+
 1)
 2)
 
 BGS 216.5
-BGS 216.2
+Aufgehoben durch Änderung vom 30. Nov. 2006 (GS 29, 67); wirksam ab 1. Jan. 2008.
 
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 216.1
 § 13
@@ -285,7 +287,7 @@ Nach Beendigung der Versteigerung haben Protokollführende und Steigerungsleiten
 Personalien zu unterzeichnen.
 
 7
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 216.1
 4. Abschnitt
@@ -349,4 +351,4 @@ BGS 111.1
 2)
 
 9
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
