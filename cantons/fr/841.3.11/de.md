@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "841.3.11"
 title: "Ausführungsverordnung zum Gesetz vom 16. November 1965 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, abgeändert durch das Gesetz vom 11. November 1970"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/23670/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/23671/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5362"
 format: "pdf"
 ---
@@ -71,8 +71,11 @@ so ist der Gemeinderat zuständig, der ihre Einweisung angeordnet hat.
 einer freiburgischen Anstalt untergebracht sind, ist das Gesuch bei dieser
 Amtsstelle einzureichen.
 Art. 2
+
 Aufgaben und Pflichten der Gemeinden
+
 1 Auf Begehren ist der Gemeinderat beim Ausfüllen des Gesuchsformulars
+
 behilflich. Nötigenfalls vervollständigt er es, verlangt die fehlenden
 Beweismittel und nimmt gemäss Artikel 12 des Gesetzes die notwendigen
 Erhebungen vor. Er kann mit dieser Aufgabe auch eine Person oder
@@ -114,52 +117,66 @@ Verwendung der Renten sind sinngemäss auf die Ergänzungsleistungen
 anwendbar.
 Art. 5
 Krankheitskosten
-1 Für die Anrechnung der Kosten für Arzt, Zahnarzt, Arzneien,
+Für die Anrechnung der Kosten für Arzt, Zahnarzt, Arzneien,
 Krankenpflege sowie für Hilfsmittel wird grundsätzlich auf das Datum der
 Rechnungsstellung abgestellt. Vorbehalten bleiben die Fälle, wo der
 Anspruch auf die Ergänzungsleistung im Verlaufe des Jahres entsteht bzw.
 dahinfällt, sowie der Wohnsitzwechsel zwischen Kantonen mit
 verschiedenen Systemen.
 2 Die AHV-Kasse regelt die Zahlungsbedingungen.
+1
+
 Art. 5bis
 ...
 
 Mietzinsabzug
 
 Art. 5ter Persönliche Auslagen
-Für die Berechnung der Ergänzungsleistungen nach Artikel 1 Abs. 2 des
+Für die Berechnung der Ergänzungsleistung nach Artikel 2 Bst. b des
 Gesetzes wird der Betrag, welcher Heiminsassen für ihre persönlichen
 Auslagen zu überlassen ist, auf 320 Franken im Monat pro Person
 festgesetzt.
 Art. 5quater Kosten für den Heimaufenthalt
-Die Kosten für den Heimaufenthalt werden folgendermassen
+Die Tagestaxen werden bis zu den folgenden Höchstbeträgen
 berücksichtigt:
-a) In anerkannten Pflegeheimen nach Artikel 5 PflHG sind
-Pensionskosten bis zu den folgenden Referenz-Tagestaxen zulässig:
-– 94 Franken für nicht pflegebedürftige Personen und Personen auf
-Pflegebedarfsstufe A;
-– 95 Franken für Personen auf Pflegebedarfsstufe B;
+
+1
+
+Fr.
+
+a) Pflegeheime für Betagte
+b) Sonderheime für Behinderte
+oder Schwererziehbare
+
+160.–
+140.–
 3
 
 Ergänzungsleistungen zur AHV/IV – V
 
 841.3.11
 
-– 96 Franken für Personen auf Pflegebedarfsstufe C;
-– 97 Franken für Personen auf Pflegebedarfsstufe D.
+c) Andere Heime
+106.–
+2 Innerhalb der Höchstgrenzen nach Absatz 1 gelten auch die folgenden
+Kriterien:
+a) In anerkannten Pflegeheimen nach Artikel 5 PflHG sind
+Pensionskosten bis zu den folgenden Referenz-Tagestaxen zulässig:
+– 95 Franken für nicht pflegebedürftige Personen und Personen auf
+Pflegebedarfsstufe A;
+– 96 Franken für Personen auf Pflegebedarfsstufe B;
+– 97 Franken für Personen auf Pflegebedarfsstufe C;
+– 98 Franken für Personen auf Pflegebedarfsstufe D.
 Die Betreuungskosten werden bis zu dem Betrag berücksichtigt, der
 nach den Kriterien in Artikel 22 PflHG festgesetzt wird.
-b) Für Heime, die dem Gesetz vom 20. Mai 1986 über Hilfe an
+b) Für Heime, die dem Gesetz vom 20. Mai 1986 für Hilfe an
 Sonderheime für Behinderte oder Schwererziehbare unterstellt sind,
 wird die von der Direktion für Gesundheit und Soziales festgesetzte
 Referenz-Tagestaxe berücksichtigt.
-c) In Heimen, die nicht unter die Kategorien nach den Buchstaben a und b
-fallen, werden Aufenthaltskosten bis zu 105 Franken pro Tag
-berücksichtigt. Diese Referenz-Tagestaxe beinhaltet die Pension und
-die Pflege. Zusätzlich verrechnete Pflegekosten für Pensionäre, die
-eine Hilflosenentschädigung der Alters-, der Invaliden- oder der
-Unfallversicherung beziehen, können bis zum Betrag dieser
-Entschädigung berücksichtigt werden.
+c) In Heimen nach Absatz 1 Bst. c können die verrechneten Pflegekosten
+für Personen, die eine Hilflosenrente der Alters-, der Invaliden- oder
+der Unfallversicherung beziehen, über die festgesetzte Grenze hinaus
+bis zum Betrag dieser Entschädigung berücksichtigt werden.
 Art. 5quinquies Angerechneter Vermögensanteil
 Bei Altersrentnern, die in einem Heim oder einer Heilanstalt leben, wird
 das Nettovermögen, das den nicht anrechenbaren Betrag übersteigt, zu
@@ -174,6 +191,13 @@ Kenntnis hatte oder bei Aufwendung der nötigen Sorgfalt hätte haben
 können, ein unvollständiges oder unrichtiges Gesuch bescheinigt oder die
 in Artikel 2 Abs. 2 dieser Verordnung erwähnten Änderungen nicht innert
 nützlicher Frist gemeldet hat.
+
+4
+
+Ergänzungsleistungen zur AHV/IV – V
+
+841.3.11
+
 Art. 7
 Weisungen an die Gemeindeorgane
 Die AHV-Kasse kann Ausführungsvorschriften administrativer Natur
@@ -182,24 +206,18 @@ Art. 8
 Buchhaltung, Revision und Geschäftsbericht
 1 Die AHV-Kasse hat über die Ergänzungsleistungen gemäss den
 eidgenössischen Vorschriften Buch zu führen.
-
-4
-
-Ergänzungsleistungen zur AHV/IV – V
-
-841.3.11
-
-2
-
-Der Kontrollstelle der AHV-Kasse obliegt auch die Revision der
+2 Der Kontrollstelle der AHV-Kasse obliegt auch die Revision der
 Ergänzungsleistungen, welche einmal im Jahr gemäss den eidgenössischen
 Vorschriften stattfindet.
 3 Die AHV-Kasse unterbreitet dem Staatsrat jedes Jahr einen
 Geschäftsbericht zuhanden des Grossen Rates und des Bundesamtes für
 Sozialversicherung.
 Art. 9
+
 Finanzierung
+
 1 Der Anteil jeder Gemeinde wird jährlich im umgekehrten Verhältnis der
+
 Gemeindeklassifikation berechnet, wobei die Wohnbevölkerung nach
 Massgabe der letzten eidgenössischen Volkszählung als Koeffizient dient.
 2 Die Gemeinden entrichten der Finanzverwaltung spätestens bis Ende
@@ -214,11 +232,19 @@ Art. 10
 Für die bis zum 30. Juni 1971 eingereichten Gesuche beginnt der Anspruch
 auf die Ergänzungsleistung am 1. Januar 1971, vorausgesetzt, dass die
 anderen gesetzlichen Bedingungen erfüllt sind.
+
 Art. 11
 Angesichts der allgemeinen Erhöhung der Ergänzungsleistungen werden
 die in Artikel 9 Abs. 2 dieses Beschlusses vorgesehenen Quartalvorschüsse
 der Gemeinden für 1971 auf Grund eines Viertels der um 75 % erhöhten
 Beteiligung für 1970 berechnet.
+
+5
+
+Ergänzungsleistungen zur AHV/IV – V
+
+841.3.11
+
 Art. 12
 Inkrafttreten
 Dieser Beschluss tritt am 1. Januar 1971 in Kraft. Er setzt denjenigen vom
@@ -227,12 +253,6 @@ September 1966, 3. November 1967 und 7. Februar 1969, ausser Kraft. Er
 ist im Amtsblatt zu veröffentlichen, in die Amtliche Gesetzessammlung
 aufzunehmen und im Sonderdruck herauszugeben.
 ⎯⎯⎯⎯⎯⎯⎯
-
-5
-
-Ergänzungsleistungen zur AHV/IV – V
-
-841.3.11
 
 Genehmigung
 Diese Verordnung ist vom Bundesrat am 16.4.1971 genehmigt worden.
