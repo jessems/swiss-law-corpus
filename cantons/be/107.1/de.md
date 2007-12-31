@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "107.1"
 title: "Gesetz über die Information der Bevölkerung"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/129803/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/129806/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23090"
 format: "pdf"
 ---
@@ -21,9 +21,9 @@ beschliesst:
 I. Allgemeine Bestimmungen
 1. Zweck
 Art. 1
-Dieses Gesetz regelt die Grundsätze und das Verfahren zur Information der Bevölkerung über die Tätigkeit
-der Behörden, so namentlich den Grundsatz der Transparenz, das Recht auf Information und auf Einsicht
-in Akten.
+Dieses Gesetz regelt die Grundsätze und das Verfahren zur Information der Bevölkerung über die
+Tätigkeit der Behörden, so namentlich den Grundsatz der Transparenz, das Recht auf Information und auf
+Einsicht in Akten.
 2. Geltungsbereich
 Art. 2
 1 Dieses Gesetz gilt für alle Behörden des Kantons und der Gemeinden.
@@ -116,19 +116,23 @@ Gemeindeversammlung. Jede stimmberechtigte Person kann verlangen, dass ihre Äus
 Stimmabgaben nicht aufgezeichnet werden.
 Art. 11
 2. Sitzungen
-1 Die Sitzungen des Grossen Gemeinderates oder Stadtrates sind öffentlich.
+1 Die Sitzungen des Grossen Gemeinderates oder Stadtrates sowie der Regionalversammlung einer
+
+Regionalkonferenz sind öffentlich. [Fassung vom 17. 6. 2007]
 2 Bild- und Tonaufzeichnungen oder -übertragungen durch Medienschaffende sind zulässig. Sie dürfen
 
 den Ratsbetrieb nicht beeinträchtigen.
-3 Die Sitzungen des Gemeinderates und der Kommissionen sowie die darüber geführten
+3 Die Sitzungen des Gemeinderates, der Geschäftsleitung sowie der Geschäftsstelle einer
 
-Diskussionsprotokolle sind nicht öffentlich, ausser ein Gemeindeerlass oder das einsetzende Organ sehe
-die Öffentlichkeit vor. [Fassung vom 16. 3. 1998]
-Art. 12
+Regionalkonferenz und der Kommissionen sowie die darüber geführten Diskussionsprotokolle sind nicht
+öffentlich, ausser ein Gemeindeerlass oder das einsetzende Organ sehe die Öffentlichkeit vor. [Fassung
+vom 17. 6. 2007]
 
+Art. 12 [Fassung vom 17. 6. 2007]
 3. Unterlagen
 Die Gemeinden gewährleisten den Zugang zu den Entscheidgrundlagen der Gemeindeversammlungen,
-des Grossen Gemeinderates oder des Stadtrates. Artikel 5 gilt sinngemäss.
+des Grossen Gemeinderates oder des Stadtrates sowie der Regionalversammlung einer
+Regionalkonferenz. Artikel 5 gilt sinngemäss.
 5. Gemeindeverbindungen
 Art. 13
 Für die Organe von Gemeindeverbindungen ist die Öffentlichkeit nach den gleichen Grundsätzen zu
@@ -174,11 +178,11 @@ Art. 18
 über den Grossen Rat orientiert.
 Art. 19
 4. Öffentliche Unternehmen
+
 1 Öffentliche Unternehmen und mit öffentlichen Aufgaben betraute Private informieren über ihre Tätigkeit
 
 im übertragenen Aufgabenbereich wie Behörden.
 2 Vor Volksabstimmungen, welche sie direkt betreffen, informieren sie sachlich und verhältnismässig.
-
 3 Sie enthalten sich jeglicher Einflussnahme auf Wahlen und jeder Unterstützung von Parteien,
 
 Abstimmungskomitees oder anderen politischen Interessengruppen.
@@ -248,6 +252,7 @@ Art. 25
 2 Die Befugnisse der Gerichtsbehörden in Ermittlungs- und Voruntersuchungsverfahren bleiben
 
 vorbehalten.
+
 Art. 26
 11. Gemeindebehörden
 1 Die Gemeindebehörden informieren über Gemeindeangelegenheiten, soweit nicht überwiegende
@@ -324,7 +329,6 @@ Verwaltung verlangt werden.
 
 IV. Organisation
 1. Akkreditierung von Medienschaffenden
-
 Art. 32
 1. Kanton
 1 Medienschaffende, die sich regelmässig mit bernischen Angelegenheiten befassen, haben ein Recht auf
@@ -376,13 +380,13 @@ Art. 38
 2. Inkrafttreten
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 Bern, 2. November 1993
+
 Im Namen des Grossen Rates
 Der Präsident: Bieri
 Der Staatsschreiber: Nuspliger
 RRB Nr. 1147 vom 13. April 1994:
 Inkraftsetzung auf den 1. Januar 1995
 Anhang
-
 2.11.1993 G
 BAG 94–36, in Kraft am 1. 1. 1995
 Änderungen
@@ -390,3 +394,5 @@ BAG 94–36, in Kraft am 1. 1. 1995
 über die Organisation und die Aufgaben der Staatskanzlei, BAG 95–83 (Art. 19), in Kraft am 1. 1. 1996
 16.3.1998 G
 Gemeindegesetz, BAG 98–57 (Art. 140), in Kraft am 1. 1. 1999
+17.6.2007 G
+Gemeindegesetz, BAG 07–103 (II.), in Kraft am 1. 1. 2008
