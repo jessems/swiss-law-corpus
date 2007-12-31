@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "110.200"
 title: "Gesetz über Einteilung des Kantons Graubünden in Bezirke und Kreise"
 lang: "de"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/50578/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/50584/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9558"
 format: "pdf"
 ---
@@ -70,8 +70,8 @@ Kreis Rheinwald mit den Gemeinden Hinterrhein, Medels i.Rh. 3 , Nufenen, Splüge
 
 4.
 
-Kreis Schams mit den Gemeinden Andeer, Ausserferrera, Casti-Wergenstein, Clugin, Donath 5 , Innerferrera, Lohn,
-Mathon, Patzen-Fardün 6 , Pignia, Rongellen und Zillis-Reischen;
+Kreis Schams mit den Gemeinden Andeer, Ausserferrera 5 , Casti-Wergenstein, Clugin, Donath 6 , Innerferrera 7 ,
+Lohn, Mathon, Patzen-Fardün 8 , Pignia, Rongellen und Zillis-Reischen;
 
 5.
 
@@ -116,7 +116,7 @@ Bezirk Landquart umfassend:
 
 1.
 
-Kreis Fünf Dörfer mit den Gemeinden Haldenstein, Igis, Mastrils, Says, Trimmis, Untervaz und Zizers;
+Kreis Fünf Dörfer mit den Gemeinden Haldenstein, Igis, Mastrils, Says 9 , Trimmis 10 , Untervaz und Zizers;
 
 2.
 
@@ -165,8 +165,8 @@ Kreis Churwalden mit den Gemeinden Churwalden, Malix, Parpan, Praden und Tschier
 
 3.
 
-Kreis Schanfigg mit den Gemeinden Arosa, Calfreisen, Castiel, Langwies, Lüen, Maladers, Molinis, Pagig, Peist
-und St. Peter.
+Kreis Schanfigg mit den Gemeinden Arosa, Calfreisen, Castiel, Langwies, Lüen, Maladers, Molinis, Pagig 11 , Peist
+und St. Peter 12 .
 
 X.
 
@@ -190,7 +190,7 @@ Kreis Küblis mit den Gemeinden Conters i.P., Küblis und Saas i.P.;
 
 5.
 
-Kreis Luzein mit den Gemeinden Luzein, St. Antönien 7 und St. Antönien-Ascharina 8 ;
+Kreis Luzein mit den Gemeinden Luzein, St. Antönien 13 und St. Antönien-Ascharina 14 ;
 
 6.
 
@@ -198,7 +198,7 @@ Kreis Schiers mit den Gemeinden Grüsch und Schiers;
 
 7.
 
-Kreis Seewis mit den Gemeinden Fanas, Seewis 9 und Valzeina.
+Kreis Seewis mit den Gemeinden Fanas, Seewis 15 und Valzeina.
 
 XI.
 
@@ -216,8 +216,8 @@ Sagogn, Schluein, Schnaus, Sevgein, Valendas und Versam;
 
 3.
 
-Kreis Lumnezia/Lugnez mit den Gemeinden Camuns 10 , Cumbel, Duvin, Degen, Lumbrein, Morissen, St. Martin,
-Surcasti 11 , Surcuolm, Tersnaus 12 , Uors-Peiden 13 , Vals, Vignogn, Vella und Vrin;
+Kreis Lumnezia/Lugnez mit den Gemeinden Camuns 16 , Cumbel, Duvin, Degen, Lumbrein, Morissen, St. Martin,
+Surcasti 17 , Surcuolm, Tersnaus 18 , Uors-Peiden 19 , Vals, Vignogn, Vella und Vrin;
 
 4.
 
@@ -233,9 +233,9 @@ Art.
 
 Änderungen
 
-1 Die Vorschriften des kantonalen Gemeindegesetzes 14 über die Eingemeindung und über die Festsetzung und
+1 Die Vorschriften des kantonalen Gemeindegesetzes 20 über die Eingemeindung und über die Festsetzung
 
-Änderung von Gemeindegrenzen finden sinngemäss auf die zum gleichen Bezirk gehörenden Kreise Anwendung.
+und Änderung von Gemeindegrenzen finden sinngemäss auf die zum gleichen Bezirk gehörenden Kreise Anwendung.
 2 Die Festsetzung und Änderung von Gemeinde- und Kreisgrenzen gilt ohne weiteres auch für den Bezirk.
 3 Änderungen im Bestand der Bezirke können nur durch Revision dieses Gesetzes erfolgen.
 
@@ -258,7 +258,7 @@ Art.
 
 Aufhebung bisherigen Rechts
 
-Mit dem In-Kraft-Treten dieses Gesetzes wird das gleichnamige Gesetz vom 1. April 1851 15 aufgehoben.
+Mit dem In-Kraft-Treten dieses Gesetzes wird das gleichnamige Gesetz vom 1. April 1851 21 aufgehoben.
 Endnoten
 
 1
@@ -281,8 +281,8 @@ GRP 2005/2006, 815
 
 5
 
-Donath und Patzen-Fardün zur Gemeinde Donat vereinigt; GRB vom 26. November 2002; B vom 17. September 2002,
-177; GRP 2002/2003, 700; die Ortsnamen wurden wie folgt geändert: Patzen in Pazen und Fardün in Farden.
+Ausserferrera und Innerferrera zur Gemeinde Ferrera vereinigt; GRB vom 3. Dezember 2007; B vom 14. August 2007,
+418; GRP 2007/2008, 349; am 1. Januar 2008 in Kraft getreten.
 
 6
 
@@ -291,39 +291,69 @@ Donath und Patzen-Fardün zur Gemeinde Donat vereinigt; GRB vom 26. November 200
 
 7
 
-St. Antönien und St. Antönien-Ascharina zur Gemeinde St. Antönien vereinigt; GRB vom 1. September 2006; B vom 30.
-Mai 2006, 331; GRP 2006/2007, 272
+Ausserferrera und Innerferrera zur Gemeinde Ferrera vereinigt; GRB vom 3. Dezember 2007; B vom 14. August 2007,
+418; GRP 2007/2008, 349; am 1. Januar 2008 in Kraft getreten.
 
 8
 
-St. Antönien und St. Antönien-Ascharina zur Gemeinde St. Antönien vereinigt; GRB vom 1. September 2006; B vom 30.
-Mai 2006, 331; GRP 2006/2007, 272
+Donath und Patzen-Fardün zur Gemeinde Donat vereinigt; GRB vom 26. November 2002; B vom 17. September 2002,
+177; GRP 2002/2003, 700; die Ortsnamen wurden wie folgt geändert: Patzen in Pazen und Fardün in Farden.
 
 9
 
-Seewis im Prättigau
+Says und Trimmis zur Gemeinde Trimmis vereinigt; GRB vom 3. Dezember 2007; B vom 14. August 2007, 383; GRP
+2007/2008, 344; am 1. Januar 2008 in Kraft getreten.
 
 10
+
+Says und Trimmis zur Gemeinde Trimmis vereinigt; GRB vom 3. Dezember 2007; B vom 14. August 2007, 383; GRP
+2007/2008, 344; am 1. Januar 2008 in Kraft getreten.
+
+11
+
+Pagig und St. Peter zur Gemeinde St. Peter-Pagig vereinigt; GRB vom 3. Dezember 2007; B vom 14. August 2007, 400;
+GRP 2007/2008, 348; am 1. Januar 2008 in Kraft getreten.
+
+12
+
+Pagig und St. Peter zur Gemeinde St. Peter-Pagig vereinigt; GRB vom 3. Dezember 2007; B vom 14. August 2007, 400;
+GRP 2007/2008, 348; am 1. Januar 2008 in Kraft getreten.
+
+13
+
+St. Antönien und St. Antönien-Ascharina zur Gemeinde St. Antönien vereinigt; GRB vom 1. September 2006; B vom 30.
+Mai 2006, 331; GRP 2006/2007, 272
+
+14
+
+St. Antönien und St. Antönien-Ascharina zur Gemeinde St. Antönien vereinigt; GRB vom 1. September 2006; B vom 30.
+Mai 2006, 331; GRP 2006/2007, 272
+
+15
+
+Seewis im Prättigau
+
+16
 
 Camuns, Surcasti, Tersnaus und Uors-Peiden zur Gemeinde Suraua vereinigt; GRB vom 27. November 2001; B vom
 11. September 2001, 407; GRP 2001/2002, 434
 
-11
+17
 
 Camuns, Surcasti, Tersnaus und Uors-Peiden zur Gemeinde Suraua vereinigt; siehe FN zu Camuns
 
-12
+18
 
 Camuns, Surcasti, Tersnaus und Uors-Peiden zur Gemeinde Suraua vereinigt; siehe FN zu Camuns
 
-13
+19
 
 Camuns, Surcasti, Tersnaus und Uors-Peiden zur Gemeinde Suraua vereinigt; siehe FN zu Camuns
 
-14
+20
 
 BR 175.050
 
-15
+21
 
 aRB 17 und Änderungen gemäss Sachwortregister BR
