@@ -3,11 +3,13 @@ jurisdiction: "TI"
 number: "270.100"
 title: "Codice di procedura civile"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/110549/it"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/110575/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20648"
 format: "pdf"
 ---
+
+3.3.2.1: Codice di procedura civile - 17 febbraio 1971
 
 3.3.2.1
 Codice
@@ -16,7 +18,7 @@ di procedura civile
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
 visto il messaggio 5 gennaio 1954 n. 463 del Consiglio di Stato,
-d e c r e: t a
+d e c r e t a :
 LIBRO I
 DISPOSIZIONI GENERALI
 TITOLO I
@@ -92,14 +94,16 @@ Nelle azioni previste dalle legge federale sulla esecuzione e sul fallimento il 
 domanda si determina come segue:
 a) nelle azioni di rivendicazione (art. 107 e 108 LEF), di esclusione di beni dal fallimento (art. 242 LEF), di
 contestazione o accertamento del ritorno a miglior fortuna (art. 265a cpv. 4 LEF) e nelle cause di
-opposizione al decreto di sequestro (art. 278 LEF) fa stato il valore di stima dei beni;1)
+[1]
+opposizione al decreto di sequestro (art. 278 LEF) fa stato il valore di stima dei beni;
 b) nelle azioni revocatorie (art. 285-288 LEF) fa stato il valore dell’atto da revocare;
 c)
 nelle cause di contestazione di graduatoria (art. 148 e 250 LEF) fa stato l’importo aﬀermato o
 contestato.
 La stessa disposizione è applicabile quando la contestazione verte sul rango del credito;
 d) nelle cause di partecipazione al pignoramento (art. 111 LEF) e di accertamento del credito o del rango
-nel concordato (art. 315 LEF) fa stato l’importo del credito per il quale si procede;2)
+[2]
+nel concordato (art. 315 LEF) fa stato l’importo del credito per il quale si procede;
 e) in tutti gli altri casi qui non espressamente previsti il valore è determinato dall’oggetto della domanda
 conformemente alle disposizioni di questa legge.
 Riconvenzione
@@ -138,30 +142,47 @@ Quando l’appellabilità dipende dal valore delle domande, questo è determinat
 prese dall’appellante nell’ultimo atto di causa davanti al giudice di prima istanza.
 CAPITOLO III
 Della competenza per territorio
-Determinazione del foro 3)
+[3]
+Determinazione del foro
+[4]
 1
-Art. 164)
+Art. 16
 La competenza per territorio è regolata dalla legge federale sul foro in materia civile.
 2
 Questa legge federale si applica anche per la determinazione del foro nelle azioni sottoposte al diritto
 privato cantonale.
 Art. 17
+
+…
+
 Art. 18
+
+…
+
 Art. 19
+
+…
+
 Art. 20
 Art. 21
 Art. 22
 Art. 23
 Art. 24
 
-…5)
-…6)
-…7)
-…8)
-...9)
-…10)
-…11)
-…12)
+[5]
+[6]
+[7]
+
+[8]
+…
+[9]
+...
+[10]
+…
+[11]
+…
+[12]
+…
 CAPITOLO IV
 Dei conflitti di competenza
 
@@ -181,13 +202,15 @@ a)
 se è marito, moglie, partner registrato, convivente, ascendente o discendente, patrigno o matrigna,
 ﬁgliastro o ﬁgliastra, fratello o sorella, fratellastro o sorellastra, zio o zia, nipote, suocero o suocera,
 genero o nuora, cugino o cugina, cognato o cognata di una delle parti o dei patrocinatori o
-procuratori;13)
+[13]
+procuratori;
 b. se egli, o i suoi congiunti nei suddetti gradi hanno interesse nella causa o in altra vertente su identica
 questione di diritto;
 c.
 se ha dato un referto nella causa, se è stato patrocinatore di una parte, o ha deposto in essa come
 perito, oppure ne ha conosciuto come magistrato in altro grado del processo o come arbitro; o vi è
-intervenuto come procuratore pubblico o giudice dell’istruzione e dell’arresto;14)
+[14]
+intervenuto come procuratore pubblico o giudice dell’istruzione e dell’arresto;
 d. se è tutore, curatore, datore di lavoro, erede presunto di una delle parti, se inoltre è amministratore o
 gerente di una persona giuridica che ha interesse nella causa.
 Ricusazione
@@ -195,13 +218,13 @@ Art. 27
 Le parti possono ricusare il giudice o il segretario nei casi in cui questi sono esclusi, come pure:
 a. se vi è grave inimicizia tra il giudice o il segretario e alcuna delle parti;
 b. in ogni altro caso in cui esistono gravi ragioni.
+
 Procedimento
 1) esclusione
 1Il giudice o il segretario che riconosce in sé un caso di esclusione, ha l’obbligo di astenersi dal
 Art. 28
 suo ufficio e di darne immediatamente comunicazione alle parti.
 2Una parte che vuol contestare l’esclusione deve presentare la relativa domanda entro 5 giorni: questa
-
 viene trasmessa per decisione al giudice competente giusta l’art. 31.
 3Se il giudice o il segretario omette di escludersi, la parte può proporre domanda perché venga dichiarata
 l’esclusione nei modi previsti per la ricusazione.
@@ -238,38 +261,52 @@ egli viene sostituito dal segretario aggiunto o, in sua mancanza, da altra perso
 pretore o dal presidente della Camera civile del tribunale d’appello.
 CAPITOLO VI
 Art. 32
+
+...
+
 Art. 33
+
+...
+
 Art. 34
 
-...15)
-...16)
-...17)
+...
+
+[15]
+[16]
+[17]
 TITOLO II
 Del procuratore pubblico
 
 Art. 35
+
+...
+
 Art. 36
+
+...
+
 Art. 37
 
-...18)
-...19)
-...20)
+...
+
+[18]
+[19]
+[20]
 TITOLO III
 Delle parti e dei loro patrocinatori
 CAPITOLO I
 Delle parti
 SEZIONE I
-Delle parti in generale
 
+Delle parti in generale
 Capacità processuale
 1Ogni persona avente l’esercizio dei diritti civili, nonché le società in nome collettivo e quelle in
 Art. 38
 accomandita, possono procedere in lite con atti propri.
 2Le persone civilmente incapaci e quelle inabilitate devono essere rappresentate, assistite o autorizzate al
 processo, a norma delle leggi che regolano il loro stato e la loro incapacità.
-
 3Ai minori, agli interdetti ed agli inabilitati, capaci di discernimento spetta la capacità processuale per la
-
 tutela dei diritti di cui possono liberamente disporre.
 Esercizio personale della capacità processuale
 1La capacità processuale comprende quella di compiere personalmente tutti gli atti processuali.
@@ -277,10 +314,12 @@ Art. 39
 2
 Quando il giudice ritiene che la persona non è capace di proporre e di discutere con la necessaria
 chiarezza la propria causa, la diﬃda a munirsi entro breve termine di un patrocinatore, con la comminatoria
-della designazione di un patrocinatore d’ufficio.21)
+[21]
+della designazione di un patrocinatore d’ufficio.
 3
 La disciplina della difesa d’uﬃcio e del gratuito patrocinio è retta dalla Legge sul patrocinio d’uﬃcio e
-sull’assistenza giudiziaria.22)
+[22]
+sull’assistenza giudiziaria.
 Comparsa delle parti
 1Le parti compaiono personalmente o per mezzo di un patrocinatore.
 Art. 40
@@ -322,6 +361,7 @@ b) omessa partecipazione ad un altro atto processuale
 Art. 46
 ritenuto che il litisconsorte diligente rappresenta gli altri.
 2La medesima disposizione si applica all’appello principale, all’appello adesivo, e alla risposta all’atto di
+
 appello.
 c) completazione dell’indicazione della controparte
 Art. 47
@@ -329,8 +369,9 @@ Quando l’atto processuale è stato diretto solo contro parte degli interessati
 parte che lo ha presentato a volervi rimediare entro un termine adeguato, con la comminatoria dello stralcio
 della causa dal ruolo, come all’art. 45.
 Norme per il litisconsorzio facoltativo
-
-Art. 4823) Nel litisconsorzio facoltativo, i litisconsorti non proﬁttano degli atti processuali, ivi comprese le
+[23]
+Art. 48
+Nel litisconsorzio facoltativo, i litisconsorti non proﬁttano degli atti processuali, ivi comprese le
 impugnazioni, compiuti da altri litisconsorti.
 SEZIONE III
 Dell’intervento
@@ -381,16 +422,18 @@ Art. 55
 L’interveniente non può contestare il giudizio emanato tra le parti principali, eccetto nei casi
 seguenti:
 a) se non ha potuto proporre atti processuali perché intervenuto tardivamente senza sua colpa o perché
+
+b)
+
 impedito dalla parte principale;
-b) se la parte principale ha omesso per dolo o per negligenza grave la produzione di mezzi di azione o di
+se la parte principale ha omesso per dolo o per negligenza grave la produzione di mezzi di azione o di
 difesa.
 SEZIONE IV
 Della denuncia di lite
+
 Denuncia
-Art. 56
-
 1La parte che in caso di soccombenza crede di avere diritto a garanzia, regresso o indennità
-
+Art. 56
 verso un terzo, o che teme da un terzo una molestia, può in ogni stadio di causa denunciargli la lite.
 2Il terzo può per gli stessi motivi denunciarla ad un altro, e così di seguito.
 3La denuncia della lite tiene luogo della chiamata in causa ove sia prevista da convenzione o dal diritto
@@ -434,32 +477,40 @@ La parte convenuta come possessore di una cosa che pretende detenere a nome d’
 far ﬁssare a questi un termine dal giudice giusta l’art. 61 cpv. 1, entro il quale dovrà dichiarare se assume in
 proprio la causa del denunciante. Si applicano le disposizioni dell’art. 61 cpv. 3-4.
 CAPITOLO II
-Dei patrocinatori24)
+Dei patrocinatori
+
+[24]
+
 Rappresentanza processuale
 1Quali patrocinatori possono fungere esclusivamente gli avvocati ammessi al libero esercizio
 Art. 64
 della professione nel Cantone e le persone che detengono una rappresentanza legale (art. 55, 168 cpv. 3,
-279, 392, 393, 394, 518, 554, 595 CCS; art. 543 cpv. 3 CO; art. 317 cpv. 2 LEF).25)
+[25]
+279, 392, 393, 394, 518, 554, 595 CCS; art. 543 cpv. 3 CO; art. 317 cpv. 2 LEF).
 2
 La Legge federale sulla libera circolazione degli avvocati e la Legge sull’avvocatura stabiliscono le norme
 concernenti l’Ordine degli avvocati, l’ammissione della professione, la disciplina e la responsabilità degli
-avvocati. 26)
-3I praticanti possono esercitare la rappresentanza processuale sotto la vigilanza dell’avvocato presso il
 
+[26]
+avvocati.
+3I praticanti possono esercitare la rappresentanza processuale sotto la vigilanza dell’avvocato presso il
 quale esercitano la pratica.
 Estensione della rappresentanza processuale
-Art. 64a27) 1La rappresentanza processuale è pure riconosciuta a:
+[27] 1
+Art. 64a
+La rappresentanza processuale è pure riconosciuta a:
 – rappresentanti o impiegati di associazioni professionali o di categoria
 – fiduciari con l’autorizzazione cantonale
 – amministratori d’immobili oggetto della lite
-
 limitatamente alle cause:
 a) derivanti da contratto di locazione o d’affitto di valore inappellabile (art. 291 segg. CPC);
 b) proposte nella procedura per controversie in materia di locazione di locali di abitazione e commerciali e
-di affitto (art. 404 segg. CPC);28)
+[28]
+di affitto (art. 404 segg. CPC);
 c) proposte con istanza di sfratto (art. 506 segg. CPC);
 d) derivanti da contratto di locazione e d’aﬃtto e relative a procedimenti cautelari (art. 376 segg. CPC) e
-sommari in tema di esecuzione e fallimenti (art. 19 segg. LALEF);29)
+[29]
+sommari in tema di esecuzione e fallimenti (art. 19 segg. LALEF);
 e) derivanti da contratto di lavoro nei limiti stabiliti dagli art. 416-418 CPC;
 f) derivanti da controversie tra fornitori e consumatori finali.
 2Alle persone sopraindicate sarà riconosciuta la rappresentanza processuale solo alla condizione che:
@@ -469,9 +520,12 @@ c) siano degni di fiducia e non esistano a loro carico attestati di carenza di b
 d) siano ritenute dal giudice capaci di proporre e discutere la causa con la necessaria chiarezza (art. 39
 cpv. 2 CPC).
 3Nelle cause di competenza del giudice di pace la rappresentanza processuale è riconosciuta alle persone
-ritenute dal giudice capaci di proporre e discutere con la necessaria chiarezza la causa.30).
+[30]
+ritenute dal giudice capaci di proporre e discutere con la necessaria chiarezza la causa.
+.
 4Gli enti e le corporazioni del diritto pubblico possono farsi rappresentare dai membri dei loro organi o da
-loro funzionari espressamente autorizzati a tal fine.31)
+[31]
+loro funzionari espressamente autorizzati a tal fine.
 Procura processuale
 1L’avvocato deve essere autorizzato mediante procura ed ha la funzione di rappresentante
 Art. 65
@@ -484,14 +538,17 @@ acquiescenza) nonché per la stipulazione del compromesso arbitrale.
 personalmente compiuti.
 Art. 66
 
-…32)
+…
+
+[32]
 
 Retribuzione
 1Il patrocinatore d’ufficio è indennizzato dalla parte se è nominato conformemente all’art. 39.
 Art. 67
 2
 Nel caso di assistenza giudiziaria, il patrocinatore d’uﬃcio riceverà dallo Stato un’indennità secondo
-quanto stabilito dalla Legge sul patrocinio d’ufficio e sull’assistenza giudiziaria.33)
+[33]
+quanto stabilito dalla Legge sul patrocinio d’ufficio e sull’assistenza giudiziaria.
 CAPITOLO III
 Dei doveri delle parti e dei patrocinatori
 Doveri delle parti
@@ -501,6 +558,7 @@ convenienze, di non turbare l’andamento delle udienze e di non fare uso di esp
 offensive.
 2In caso di mancanza a tale dovere il giudice potrà inﬂiggere alla parte, mediante ordinanza motivata,
 un’ammenda sino a fr. 100.3Se le contumelie si trovano in allegazioni scritte il giudice le interseca.
+
 Doveri dei patrocinatori
 1I medesimi doveri di lealtà, di probità e di ossequio alle norme di convenienza di cui all’articolo
 Art. 69
@@ -514,13 +572,13 @@ Art. 70
 Chiunque vuol far valere in giudizio un diritto deve proporre l’azione al giudice competente.
 
 Azione di accertamento
-
 Art. 71
 Chiunque ha interesse giuridico e immediato a che l’esistenza o l’inesistenza di un diritto,
 l’autenticità o la falsità di un documento vengano accertate, può proporre azione di accertamento.
-Congiunzione e riunione di azioni 34)
-1
-Art. 7235)
+[34]
+Congiunzione e riunione di azioni
+[35] 1
+Art. 72
 Il giudice può ordinare la congiunzione di azioni:
 a) quando sia dato un caso di litisconsorzio e una delle azioni non sia riservata ad altro giudice per ragioni
 di materia;
@@ -556,16 +614,21 @@ Art. 77
 2Dopo la notiﬁcazione la domanda può essere ritirata e sostituita soltanto con il consenso del convenuto; in
 mancanza di questo consenso il ritiro della domanda vale come desistenza.
 3L’attore dovrà in caso di desistenza rifondere al convenuto le spese giudiziarie e di patrocinio
-equitativamente tassate.36)
+[36]
+equitativamente tassate.
 Produzione dei mezzi di azione e di difesa,
 chiusura della fase delle allegazioni
-Art. 7837) 1L’attore con la petizione e il convenuto con la risposta devono addurre, in una sola volta, i fatti,
-le domande, le eccezioni e le motivazioni di diritto. È riservato il caso di cui agli art. 175 e 176.
+[37] 1
+Art. 78
+L’attore con la petizione e il convenuto con la risposta devono addurre, in una sola volta, i
+fatti, le domande, le eccezioni e le motivazioni di diritto. È riservato il caso di cui agli art. 175 e 176.
 2Le eccezioni processuali non addotte con la risposta sono perenti. I mezzi di prova devono essere addotti
 unitamente ai fatti.
 Art. 79
 
-...38)
+...
+
+[38]
 
 Completazioni successive
 1) fatti ed eccezioni
@@ -581,7 +644,6 @@ La successiva adduzione di prove è ammessa:
 a) quando avvenga in seguito alla richiesta del giudice (art. 89) oppure in sede di assunzione suppletoria
 di prove (art. 191 segg.);
 b) quando, all’infuori di questi casi, sia dato un caso di restituzione in intero (art. 138).
-
 3) errori di calcolo e di scrittura
 Art. 82
 La rettifica di errori di calcolo e di scrittura è sempre ammessa.
@@ -605,22 +667,24 @@ Applicazione della legge
 1Il giudice applica d’uﬃcio il diritto federale, quello ticinese, quello dei Cantoni confederati e i
 Art. 87
 trattati con l’estero.
-2Gli statuti e le consuetudini locali devono essere provati in quanto ignoti al giudice. 39)
+2Gli statuti e le consuetudini locali devono essere provati in quanto ignoti al giudice. [39]
 3Per l’accertamento del diritto straniero fa stato l’art. 16 della legge federale sul diritto internazionale
-privato.40)
-4Il giudice non è limitato nella sua indagine ai giustificativi offerti dalle parti. 41)
+[40]
+privato.
+4Il giudice non è limitato nella sua indagine ai giustificativi offerti dalle parti. [41]
 Facoltà di indagine del giudice
 1) assunzione d’ufficio di prove
 Art. 88
 In ogni stadio di causa che precede l’ordinanza di chiusura dell’istruttoria è in facoltà del
-42)
+[42]
 giudice:
 a) di ordinare d’ufficio le perizie e le ispezioni;
 b)
 di riassumere testimoni già uditi, in quanto le ragioni della riassunzione risultassero da successive
 emergenze di causa riconoscibili dal giudice;
 c) di ordinare l’interrogatorio formale delle parti;
-d) di invitare le parti, entro i limiti degli art. 74 e 75, a completare entro un determinato termine le loro
+d)
+di invitare le parti, entro i limiti degli art. 74 e 75, a completare entro un determinato termine le loro
 adduzioni di fatto e di diritto e a modificare le loro domande.
 2) Invito alle parti a completare le prove
 Art. 89
@@ -630,6 +694,7 @@ Valutazione delle prove
 Art. 90
 Il giudice valuta le prove secondo il suo libero convincimento in base alle risultanze del processo
 e ne dà ragione nella sentenza.
+
 Direzione del procedimento
 Art. 91
 Il giudice dirige il procedimento ﬁssando d’uﬃcio il termine per le comparse e per la
@@ -647,7 +712,6 @@ Art. 93
 se è stata presentata fuori della medesima, ne fissa la discussione per l’udienza successiva.
 2Se la diﬃcoltà della domanda lo richiede, il giudice può ordinare che la discussione sia preceduta da un
 unico scambio di atti scritti; in questo caso assegna all’istante un termine per introdurre la domanda,
-
 rispettivamente al convenuto per introdurre la risposta.
 3Le domande di proroga di termini (art. 130) e di rinvio dell’udienza (art. 136) sono dispensate dalla notiﬁca
 alla controparte.
@@ -657,9 +721,12 @@ Art. 94
 casi pronuncia sulla domanda processuale mediante decreto (art. 96).
 2Sono riservate le disposizioni diverse del codice.
 1) ordinanze
-1Le ordinanze sono emanate giusta l’art. 286 e non sono appellabili.
 Art. 95
-2Il giudice può, d’ufficio o su domanda di parte e previo contraddittorio, modificare l’ordinanza. 43)
+
+1Le ordinanze sono emanate giusta l’art. 286 e non sono appellabili.
+
+2Il giudice può, d’ufficio o su domanda di parte e previo contraddittorio, modificare l’ordinanza. [43]
+
 2) decreti
 1I decreti sono emanati giusta gli art. 285 e 287.
 Art. 96
@@ -668,9 +735,11 @@ contestata.
 3L’impugnazione dei decreti non ha eﬀetto sospensivo, salvo che la legge lo preveda o conceda al giudice
 la facoltà di accordarlo. Inoltre il giudice, su istanza di parte o d’uﬃcio, può concedere eﬀetto sospensivo
 all’appello contro un decreto, ogni qualvolta lo ritenga indispensabile, in particolare ai ﬁni dell’economia
-processuale.44)
+[44]
+processuale.
 4Il gravame si propone nel termine ordinario, nelle forme dell’appellazione, ed è trattato, se non è stato
-concesso effetto sospensivo, con la prima appellazione sospensiva.45)
+[45]
+concesso effetto sospensivo, con la prima appellazione sospensiva.
 Presupposti ed eccezioni processuali
 1) presupposti processuali
 Art. 97
@@ -678,7 +747,8 @@ Il giudice esamina d’uﬃcio, in ogni stadio di causa, se esistono i presuppos
 segnatamente:
 1. la giurisdizione;
 2. l’assenza di un motivo di esclusione;
-3. la competenza per materia, per valore e quella territoriale se il foro è imperativo; 46)
+[46]
+3. la competenza per materia, per valore e quella territoriale se il foro è imperativo;
 4. la capacità delle parti e la legittimazione dei loro rappresentanti, se il giudice ha motivo di dubbio;
 5. l’ammissibilità di ogni singolo atto processuale, in particolare del litisconsorzio necessario;
 6. la prestazione delle garanzie per le spese processuali (art. 153, 312, 314).
@@ -691,9 +761,11 @@ giudicata.
 3) procedura preliminare di accertamento
 1Il giudice può ordinare l’accertamento preliminare dei presupposti e delle eccezioni processuali
 Art. 99
+
 (art. 181).
 2Qualora il presupposto mancasse o l’eccezione risultasse fondata, il giudice respinge la petizione o
-l’istanza senza entrare nel merito della lite.47)
+[47]
+l’istanza senza entrare nel merito della lite.
 3Se il difetto può essere sanato entro un breve termine, il giudice lo assegna.
 Giudizio
 Art. 100 1Il giudice statuisce sui presupposti e sulle eccezioni processuali mediante decreto (art. 96).
@@ -708,7 +780,6 @@ Successione nel processo
 Art. 102
 In caso di decesso di una parte o in un altro caso di successione a titolo universale, il
 successore subentra alla parte nel processo.
-
 2) per successione a titolo particolare
 Art. 103 In caso di acquisto dell’oggetto litigioso a titolo di successione particolare si applica l’art. 110.
 Sospensione obbligatoria del processo
@@ -751,11 +822,13 @@ Art. 111
 La parte lesa ha facoltà di promuovere prima l’azione civile, salvo il disposto dell’art. 4 del
 Codice di procedura penale, se il medesimo fatto può dar luogo in pari tempo a un’azione civile o a una
 penale.
+
 Effetti del giudizio penale
 1Se la parte lesa è costituita parte civile, la sentenza penale di condanna pronunciata nel
 Art. 112
 Cantone fa stato solo per l’accertamento dell’esistenza del fatto che ha costituito oggetto di giudizio penale;
-è riservato l’art. 94 cpv. 3 del Codice di procedura penale.48)
+[48]
+è riservato l’art. 94 cpv. 3 del Codice di procedura penale.
 2Se il giudizio penale è stato proferito dopo quello civile, è data la restituzione in intero giusta l’art. 346 e
 seguenti.
 Atti cautelari
@@ -769,7 +842,6 @@ Delle forme degli atti
 SEZIONE I
 Degli atti in generale
 Forma degli atti
-
 Art. 114
 Gli atti del processo per i quali la legge non richiede forme determinate, possono essere
 compiuti nella forma più idonea al conseguimento del loro scopo.
@@ -781,7 +853,8 @@ sono diretti, le parti, il loro domicilio, i motivi della domanda e le conclusio
 3
 Gli atti illeggibili, sconvenienti o prolissi, come pure quelli che non adempiono le esigenze di forma previste
 da questo codice, sono rinviati alla parte interessata, con l’invito a porvi rimedio entro un breve termine
-fissato dal giudice, ad eccezione dei casi di nullità espressamente previsti dal codice.49)
+[49]
+fissato dal giudice, ad eccezione dei casi di nullità espressamente previsti dal codice.
 Numero delle copie
 1Gli atti scritti devono essere presentati in tante copie quante sono le parti compresi i
 Art. 116
@@ -812,12 +885,18 @@ udienza preliminare o di altre comparizioni.
 2Il segretario deve leggere o dare da leggere queste dichiarazioni a coloro che le hanno fatte, invitandoli a
 sottoscriverle.
 3Se qualcuno di essi non può o non vuole sottoscrivere, ne è fatta espressa menzione.
-4Il verbale è sottoscritto da chi ha diretto l’udienza e può essere impugnato solo con la denuncia di falso. 50)
-Riassunto scritto e conclusioni scritte51)
-1Quando la causa è introdotta dalla sola istanza scritta e motivata di una parte, il giudice
-Art. 119a52)
-può autorizzare la controparte a produrre all’udienza di discussione un riassunto scritto delle proprie
-allegazioni orali, in tante copie come all’art. 116, da annettere al verbale.
+
+4Il verbale è sottoscritto da chi ha diretto l’udienza e può essere impugnato solo con la denuncia di
+
+[50]
+falso.
+[51]
+Riassunto scritto e conclusioni scritte
+[52] 1
+Art. 119a
+Quando la causa è introdotta dalla sola istanza scritta e motivata di una parte, il giudice può
+autorizzare la controparte a produrre all’udienza di discussione un riassunto scritto delle proprie allegazioni
+orali, in tante copie come all’art. 116, da annettere al verbale.
 2Parimenti, il giudice può autorizzare le parti a produrre all’udienza del dibattimento ﬁnale un riassunto
 scritto delle proprie allegazioni orali in tante copie come all’art. 116, da annettere al verbale.
 3Nelle cause non soggette alla procedura ordinaria appellabile, con il consenso del giudice, le parti possono
@@ -827,12 +906,12 @@ SEZIONE II
 Delle notificazioni
 Notificazioni
 a) persone domiciliate nel Cantone
-Art. 12053) 1La notiﬁcazione di atti giudiziari avviene con la consegna di un esemplare di essi al
+[53]
+1La notiﬁcazione di atti giudiziari avviene con la consegna di un esemplare di essi al
+Art. 120
 destinatario.
-
 2La consegna avviene nel luogo in cui il destinatario dimora o in cui svolge la sua attività.
 3Se il destinatario non è presente, la consegna sarà fatta a persona adulta della sua famiglia o a un suo
-
 impiegato presente.
 4Se il destinatario ha un rappresentante, la notificazione è fatta a quest’ultimo.
 5Quando la notificazione non sia possibile, l’atto è rinviato al giudice con la relativa menzione.
@@ -847,7 +926,8 @@ alle persone giuridiche di diritto privato ed alle società commerciali nella pe
 amministratori o procuratori;
 d) arrestati, detenuti e internati
 d) agli arrestati, detenuti e internati nella persona del loro tutore; se questi non è stato designato, nella
-persona del direttore dell’istituto o del pretore della giurisdizione ove sono poste le carceri;54)
+[54]
+persona del direttore dell’istituto o del pretore della giurisdizione ove sono poste le carceri;
 e) incapaci
 e) ai minori e agli interdetti, nella persona del loro rappresentante legale;
 f) comunioni o litisconsorti
@@ -861,13 +941,18 @@ diocesano.
 2Se le persone indicate alle lettere a, b, c, d non si trovano nel loro uﬃcio, la notiﬁcazione viene fatta ad un
 impiegato o funzionario.
 h) assenti di cui è nota la dimora
-Art. 12255) Se il destinatario è assente dal Cantone ma è noto il luogo ove si trova, gli atti giudiziari gli
+[55]
+Art. 122
+Se il destinatario è assente dal Cantone ma è noto il luogo ove si trova, gli atti giudiziari gli
 possono essere notiﬁcati nei modi consentiti dai regolamenti postali o per il tramite dell’Autorità giudiziaria
 del luogo. Sono riservate le disposizioni dei trattati.
 i) assenti di ignota dimora
-Art. 12356) 1Se il destinatario è assente dal Cantone, non è provvisto di rappresentante ed è ignoto il
+[56]
+1Se il destinatario è assente dal Cantone, non è provvisto di rappresentante ed è ignoto il
+Art. 123
 luogo ove dimora, qualora apparisse motivo di sua curatela a’ sensi della legge civile, il giudice trasmette
 l’atto alla competente Autorità tutoria invitandola a delegare un curatore che provveda alla rappresentanza
+
 dell’assente in giudizio.
 2Se non ricorrono le condizioni per la nomina di un curatore, la notiﬁca di un atto giudiziario destinato a
 persona assente e di ignota dimora avviene mediante pubblicazione sul Foglio uﬃciale del Cantone e, se il
@@ -877,22 +962,26 @@ sunto essenziale minimo dell’atto giudiziario senza offendere le convenienze.
 Forma della notificazione
 1La notiﬁcazione degli atti avviene, per regola, mediante invio postale raccomandato, con o
 Art. 124
-senza ricevuta di ritorno, in conformità dei regolamenti postali.57)
+[57]
+senza ricevuta di ritorno, in conformità dei regolamenti postali.
 2Eccezionalmente, e quando il giudice lo ritenga opportuno o se una intimazione a mezzo posta non è
 riuscita, la notiﬁcazione è fatta per mezzo di usciere di qualunque Autorità o di agente della polizia
-cantonale o comunale.58)
+[58]
+cantonale o comunale.
 3Se è fatta a mezzo usciere o di agente di polizia non può esser eseguita di notte né di giorno festivo
-riconosciuto, salvo espressa autorizzazione del giudice e ciò solo in casi urgenti.59)
+[59]
+riconosciuto, salvo espressa autorizzazione del giudice e ciò solo in casi urgenti.
 4L’usciere, o l’agente di polizia, che eseguisce la notiﬁcazione dell’atto, attesta in calce o a tergo dell’atto e
 in una sua copia da ritornare al giudice, l’avvenuta consegna al destinatario o a chi per esso. La ﬁrma di
-ricevuta del destinatario dispensa dalla formalità della relazione.60)
+[60]
+ricevuta del destinatario dispensa dalla formalità della relazione.
 5La notiﬁcazione di un atto per la quale sono state rispettate le prescrizioni della presente legge è ritenuta
-per validamente effettuata anche se il destinatario ha rifiutato o impedito la consegna.61)
+[61]
+per validamente effettuata anche se il destinatario ha rifiutato o impedito la consegna.
 6Riservati i casi in cui procedono congiuntamente, ai litisconsorti il giudice intima gli atti di causa
-contemporaneamente.62)
-
-7L’inosservanza delle disposizioni concernenti la notificazione ne produce la nullità. 63)
-
+[62]
+contemporaneamente.
+7L’inosservanza delle disposizioni concernenti la notificazione ne produce la nullità. [63]
 Termine per la notificazione
 Art. 125
 Il giudice avanti al quale è pendente la lite fa notiﬁcare ogni atto di parte entro 3 giorni dalla
@@ -905,30 +994,35 @@ trasmette subito all’autorità giudiziaria competente e ne dà comunicazione a
 SEZIONE III
 Delle udienze e dell’ordine nel processo
 Direzione dell’udienza
-Art. 127 1Le udienze sono dirette dal giudice singolo o dal presidente della Camera. 64)
+[64]
+Art. 127 1Le udienze sono dirette dal giudice singolo o dal presidente della Camera.
 2Il giudice, che dirige l’udienza, accorda la parola e prende le opportune misure aﬃnché la trattazione della
 causa avvenga in modo ordinato.
 3Le udienze sono pubbliche, pena la loro nullità.
 4Il giudice, d’uﬃcio o a richiesta di parte, può tuttavia ordinare che l’udienza sia tenuta a porte chiuse se
 ragioni di ordine pubblico, di buon costume o di convenienza, rendono opportuno il provvedimento.
 Disciplina del processo
-Art. 12865) Il giudice mantiene la disciplina del processo. Chiunque contravviene all’ordine delle udienze o
-turba l’andamento della causa viene ammonito dal giudice e, se del caso, fatto allontanare dall’aula; in casi
-gravi può esser condannato seduta stante ad una multa sino a fr. 100.- o all’arresto sino a 3 giorni. Questi
-provvedimenti sono inappellabili.
+[65]
+Art. 128
+Il giudice mantiene la disciplina del processo. Chiunque contravviene all’ordine delle udienze
+o turba l’andamento della causa viene ammonito dal giudice e, se del caso, fatto allontanare dall’aula; in
+casi gravi può esser condannato seduta stante ad una multa sino a fr. 100.- o all’arresto sino a 3 giorni.
+Questi provvedimenti sono inappellabili.
 CAPITOLO II
 Dei termini e delle ferie
 Termini
 1) termini stabiliti dalla legge
 Art. 129
 I termini stabiliti dalla legge per il compimento degli atti del processo sono perentori; non
+
 possono essere abbreviati né prorogati né sospesi per accordo delle parti.
 2) termini stabiliti dal giudice
 Art. 130 1Il termine assegnato dal giudice per il compimento di un atto di parte non può essere inferiore a
 giorni 5, né superiore a giorni 30. Il giudice può prorogarlo.
 2La domanda di proroga deve essere presentata, corredata delle necessarie prove, prima della scadenza
 del termine. Di regola la proroga non può avere una durata superiore al termine originario e sarà concessa
-solo per motivi rilevanti e con ordinanza motivata.66)
+[66]
+solo per motivi rilevanti e con ordinanza motivata.
 Computo
 Art. 131 1Nel computo dei termini non è compreso il giorno dell’intimazione.
 2Il termine ﬁssato a mesi o ad anni scade nel giorno corrispondente per numero a quello in cui comincia a
@@ -938,17 +1032,18 @@ decorrere. Mancando tale giorno nell’ultimo mese, il termine scade l’ultimo 
 consegna alla posta ha avuto luogo prima della sua scadenza.
 5Il termine è pure osservato quando la memoria, inoltrata da una persona avente domicilio, dimora abituale
 o stabile organizzazione all’estero, perviene ad una rappresentanza diplomatica o consolare svizzera il
-giorno della scadenza.67)
+[67]
+giorno della scadenza.
 Sospensione dei termini
-Art. 13268) La decorrenza dei termini previsti dalla legge o stabiliti dal giudice rimane sospesa durante le
+[68]
+Art. 132
+La decorrenza dei termini previsti dalla legge o stabiliti dal giudice rimane sospesa durante le
 ferie, ove non sia diversamente disposto.
 Ferie
-Art. 133
-
-1Le ferie giudiziarie sono stabilite:
-
+Art. 133 1Le ferie giudiziarie sono stabilite:
 a) 7 giorni prima e 7 giorni dopo la Pasqua e il Natale;
-b) dal 15 luglio al 15 agosto. 69)
+[69]
+b) dal 15 luglio al 15 agosto.
 2Durante le ferie è in facoltà del giudice di emanare ordinanze e decreti e di pronunciare sentenze, di moto
 proprio e, in caso di urgenza, su domanda di parte.
 CAPITOLO III
@@ -972,12 +1067,15 @@ Rinvio
 Art. 136
 La parte o il suo patrocinatore può chiedere tempestivamente il rinvio della udienza se impedita
 per motivi gravi, in particolare per malattia, per infortunio, per servizio militare, per impegni parlamentari o
-per comparsa avanti ad altro tribunale.70)
+[70]
+per comparsa avanti ad altro tribunale.
 2
 Il giudice respinge l’istanza di rinvio se la ritiene non giustiﬁcata, intempestiva o incompatibile con le
-necessità del proseguimento del processo.71)
+[71]
+necessità del proseguimento del processo.
 3Il provvedimento sul rinvio è emanato con ordinanza (articolo 95).
 Restituzione in intero
+
 a) contro il lasso dei termini
 Art. 137
 La restituzione in intero per inosservanza di un termine è concessa se l’istante o il suo
@@ -987,10 +1085,8 @@ così tardi da renderne impossibile l’osservanza;
 b) perché l’impedimento di compiere in tempo utile l’atto processuale era dovuto a un fatto grave, che non
 poteva essere evitato.
 b) per omessa indicazione di fatti o produzione di prove
-Art. 138
-La restituzione in intero, per produrre nuovi mezzi di azione o di difesa che appaiono inﬂuenti
-per l’esito del processo, è ammessa se la parte dimostra che l’omissione non è imputabile a sua
-negligenza.
+Art. 138 La restituzione in intero, per produrre nuovi mezzi di azione o di difesa che appaiono influenti per
+l’esito del processo, è ammessa se la parte dimostra che l’omissione non è imputabile a sua negligenza.
 Termini
 Art. 139
 La restituzione in intero contro il lasso dei termini deve essere chiesta entro 10 giorni dalla
@@ -1008,8 +1104,9 @@ determinante sul seguito della procedura e sul giudizio, il giudice accorda eﬀ
 all’appellazione.
 CAPITOLO IV
 Della nullità e dell’annullabilità degli atti
-
-Art. 14272) 1Gli atti di procedura sono nulli:
+[72] 1
+Art. 142
+Gli atti di procedura sono nulli:
 a) se emanano da un giudice incompetente o se difettano di un altro presupposto processuale;
 b) se la parte contro la quale l’atto è diretto non è stata messa in condizione di rispondere;
 c) se la nullità è espressamente comminata dalla legge.
@@ -1042,6 +1139,7 @@ Nullità della sentenza
 Art. 146
 La nullità della sentenza contro la quale è dato il rimedio dell’appello o della cassazione può
 essere proposta soltanto nei limiti e secondo le forme stabilite per questi mezzi di impugnazione.
+
 TITOLO VII
 Delle spese, delle ripetibili e dell’assistenza giudiziaria
 CAPITOLO I
@@ -1066,11 +1164,11 @@ Art. 149
 Le spese degli atti giudiziari compiuti dal procuratore pubblico sono a carico dello Stato, salvo
 diversa disposizione del giudice.
 Ripetibili
+[73]
 Art. 150
 Sono ripetibili le spese indispensabili causate dal processo e una adeguata indennità per gli
-onorari di patrocinio. Quest’ultima è ﬁssata entro i limiti della tariﬀa dell’ordine degli avvocati, tenendo conto
+onorari di patrocinio. Quest’ultima è ﬁssata entro i limiti della tariﬀa del Consiglio di Stato, tenendo conto
 della natura e del valore della lite e delle prestazioni indispensabili del patrocinatore.
-
 Desistenza, transazione e acquiescenza
 Art. 151 Se la causa è stata tolta per desistenza, transazione od accettazione della domanda, le tasse, le
 spese e le ripetibili sono stabilite e ripartite a richiesta di parte, dal giudice adito.
@@ -1078,7 +1176,8 @@ Responsabilità aggravata
 1Qualora risulti che la parte soccombente abbia agito con manifesta ingiustizia, il giudice
 Art. 152
 dichiara, anche d’uﬃcio, che la lite è temeraria e, se ne fu fatta domanda, la condanna a risarcire l’altra
-parte di ogni spesa e danno che avesse incontrato, o subito, a motivo dell’indebita lite.73)
+[74]
+parte di ogni spesa e danno che avesse incontrato, o subito, a motivo dell’indebita lite.
 2La liquidazione di tali danni e spese può essere rimessa a separato giudizio.
 Cauzione
 1Il convenuto può chiedere, in ogni stadio della lite, che l’attore presti cauzione per il rimborso
@@ -1096,12 +1195,17 @@ divorzio o per salari e mercedi, né in quelle promosse in seguito ad ingiunzion
 giatanza (art. 452).
 CAPITOLO II
 Dell’assistenza giudiziaria
-Art. 155-157 ...74)
+[75]
+Art. 155-157 ...
+[76]
 Art. 158
-…75)
-Art. 159-162 …76)
+…
+
+[77]
+Art. 159-162 …
+[78]
 Art. 162a
-…77)
+…
 TITOLO VIII
 Diritto processuale suppletorio
 In genere
@@ -1128,13 +1232,8 @@ d) la precisa, articolata esposizione dei fatti che sono posti a fondamento dell
 e) l’indicazione specifica, per ciascun fatto, dei mezzi di prova offerti o invocati;
 f) le disposizioni di legge invocate;
 g) le domande formulate in termini precisi e distinti, con l’eventuale richiesta dell’esecuzione effettiva;
-
-h)
-i)
-
-l’elenco degli annessi;
-la data e la firma della parte o del suo patrocinatore;
-
+h) l’elenco degli annessi;
+i) la data e la firma della parte o del suo patrocinatore;
 Annessi
 Art. 166 1Devono essere annessi alla petizione:
 a) la procura rilasciata dall’attore al patrocinatore;
@@ -1145,9 +1244,10 @@ d) un estratto particolareggiato delle poste di dare e avere dal quale risulti e
 l’oggetto della domanda se si tratta di conti.
 2Gli annessi devono essere elencati con le lettere dell’alfabeto.
 Litispendenza
-1
-Art. 16778) La consegna della petizione alla cancelleria del giudice o ad un ufficio postale ha per effetto la
-prevenzione del foro e l’interruzione della prescrizione o perenzione dell’azione.
+[79] 1
+Art. 167
+La consegna della petizione alla cancelleria del giudice o ad un uﬃcio postale ha per eﬀetto
+la prevenzione del foro e l’interruzione della prescrizione o perenzione dell’azione.
 2
 Se l’azione è stata respinta per difetto di competenza del giudice adito e se viene riproposta entro un
 termine di trenta giorni, fa stato per la litispendenza la data dell’introduzione della prima petizione.
@@ -1157,10 +1257,11 @@ che il ritiro costituisca desistenza (art. 77), e se la ripropone entro un termi
 SEZIONE II
 Della risposta
 Termine per rispondere
-Art. 168 1La petizione è notificata entro tre giorni al convenuto al quale il giudice fissa un termine da 15 a
+Art. 168 1La petizione è notiﬁcata entro tre giorni al convenuto al quale il giudice ﬁssa un termine da 15 a
 30 giorni per la presentazione della risposta.
 2Se il convenuto non è domiciliato o dimorante nella Svizzera, il giudice può accordare un più lungo termine
 secondo le circostanze.
+
 Mancata produzione della risposta
 1Se la parte convenuta non introduce l’atto di risposta entro il termine che le fu assegnato, il
 Art. 169
@@ -1191,15 +1292,19 @@ alla risposta.
 2Gli annessi devono essere numerati con cifre arabiche.
 SEZIONE III
 Delle domande riconvenzionali
-
 Proponibilità
-Art. 17279) La domanda riconvenzionale è proponibile se è materialmente connessa con la domanda
+[80]
+Art. 172
 principale.
+
+La domanda riconvenzionale è proponibile se è materialmente connessa con la domanda
+
 Forma della riconvenzione
 Art. 173 1La riconvenzione deve essere proposta con la risposta.
 2Il giudice assegna all’attore un termine per rispondere alla domanda riconvenzionale.
+[81]
 3
-Gli articoli 165-171 e 175-176 sono applicabili per analogia. 80)
+Gli articoli 165-171 e 175-176 sono applicabili per analogia.
 4L’attore rispondendo alla riconvenzione non può ridiscutere i fatti di petizione, tranne con allegato di
 replica.
 5La riconvenzione rimane pendente anche quando la domanda principale diventa caduca, o è ritirata.
@@ -1218,9 +1323,14 @@ risposta.
 2Alla replica sono applicabili gli art. 165, 166 e 168 di questo codice.
 Duplica
 1
+
 Art. 176
+
+1
+
 Il convenuto può duplicare entro il termine perentorio di trenta giorni, nelle forme previste dagli
-art. 170 e 171 di questo codice.81)
+[82]
+art. 170 e 171 di questo codice.
 2L’art 169 è applicabile per analogia, limitatamente ai fatti della replica.
 CAPITOLO II
 Dell’istruzione della causa
@@ -1236,20 +1346,23 @@ mancata comparsa a tale udienza, è applicabile l’art. 135. Le spese cagionate
 all’udienza sono messe a carico dell’altra parte.
 3Il convenuto che non ha risposto alla petizione (art. 169) non è citato né per l’udienza preliminare né a
 comparire personalmente, tranne nel caso in cui il giudice, prevedendo che non vi siano prove da
-assumere, intenda procedere nel corso dell’udienza medesima al dibattimento finale (art. 280 cpv. 1).82)
+[83]
+assumere, intenda procedere nel corso dell’udienza medesima al dibattimento finale (art. 280 cpv. 1).
 Scopo dell’udienza
 1) Chiarificazione delle allegazioni
-Art. 178 1Il giudice interroga le parti sulle ragioni di fatto e di diritto e sulla rilevanza delle prove. 83)
+[84]
+Art. 178 1Il giudice interroga le parti sulle ragioni di fatto e di diritto e sulla rilevanza delle prove.
 2Egli richiama la loro attenzione su eventuali lacune od oscurità e chiede spiegazioni sui fatti che rimangono
 incerti.
 2) Tentativo di conciliazione
 Art. 179 1Il giudice deve cercare di conciliare le parti se la natura della causa lo consente.
 2L’esperimento di conciliazione può essere rinnovato in qualunque stadio del processo.
 3) Notificazione delle prove e opposizione alle stesse
-1
-Art. 18084) Le parti notiﬁcano le prove nei limiti dell’art. 78 cpv. 2 ed indicano i fatti per i quali viene
-
-chiesta l’assunzione; il giudice interroga le parti per stabilire se tali fatti siano contestati.85)
+[85] 1
+Art. 180
+Le parti notiﬁcano le prove nei limiti dell’art. 78 cpv. 2 ed indicano i fatti per i quali viene
+[86]
+chiesta l’assunzione; il giudice interroga le parti per stabilire se tali fatti siano contestati.
 2Dei testimoni devono essere fornite almeno il nome, il cognome e un recapito sicuro.
 3Le opposizioni alle prove devono essere formulate e discusse all’udienza preliminare.
 4) Decisioni su questioni pregiudiziali e preliminari
@@ -1263,17 +1376,22 @@ Ordinanza sulle prove
 1Chiusa l’udienza preliminare, il giudice stabilisce con ordinanza le prove che ammette e ﬁssa
 Art. 182
 l’ordine e la data d’inizio della loro assunzione.
-2Il giudice che rifiuta una prova deve motivare il diniego al più tardi con la sentenza. 86)
+2Il giudice che rifiuta una prova deve motivare il diniego al più tardi con la sentenza. [87]
 3L’ordinanza sulle prove può essere modiﬁcata dal giudice, sentite le parti, quando prove nel frattempo
 assunte rendano irrilevanti altre prove o non più giustiﬁcato il loro ordine d’assunzione; in caso di
-opposizione di una parte, è applicabile il cpv. 2.87)
+[88]
+opposizione di una parte, è applicabile il cpv. 2.
+[89]
 4
-I testimoni vengono assunti, di regola, in una sola udienza. 88)
+I testimoni vengono assunti, di regola, in una sola udienza.
 5
 Al termine dell’udienza di audizione dei testimoni, il giudice, sentite le parti, esamina la possibilità di
-rinunciare o meno all’assunzione dei testimoni che non si sono presentati.89)
+[90]
+rinunciare o meno all’assunzione dei testimoni che non si sono presentati.
+[91]
 6
-Per l’edizione di documenti è applicabile l’art. 213a. 90)
+Per l’edizione di documenti è applicabile l’art. 213a.
+
 SEZIONE II
 Disposizioni generali circa l’istruzione probatoria
 Onere della prova
@@ -1288,8 +1406,9 @@ giudice e riservati i disposti concernenti la mancata comparsa di una parte e l�
 3Le nozioni di fatto della comune esperienza, i fatti di pubblica notorietà e quelli che sono al beneﬁcio di una
 presunzione legale non devono essere provati.
 Assunzione delle prove in presenza delle parti
+[92]
 1
-Art. 18591)
+Art. 185
 Le parti hanno diritto di assistere all’assunzione delle prove e di prendere visione dei
 documenti prodotti.
 2
@@ -1311,18 +1430,19 @@ assumerla personalmente o delegare il giudice che sarebbe competente per ragione
 assistervi, in quanto sia compatibile con le leggi di quel Cantone.
 4Quando una prova deve essere assunta per rogatoria, il giudice chiamato ad assumerla è avvertito che la
 legge ticinese permette ma non richiede la presenza delle parti.
-
 Valore e irrevocabilità delle prove acquisite
 Art. 187 Un mezzo di prova fa fede non solo per chi lo ha prodotto ma anche contro di lui e non vi si può
 rinunciare senza il consenso di tutte le parti e del giudice.
 Mezzi di prova
 Art. 188 La verità di un fatto viene accertata in giudizio mediante:
-a) …92)
+[93]
+a) …
 b) i documenti
 c) i testimoni
 d) l’ispezione
 e) le perizie
-f) ...93)
+[94]
+f) ...
 g) l’interrogatorio formale delle parti.
 Assunzione delle prove
 1Se le prove non possono essere assunte nell’udienza convocata a tale scopo, il giudice ﬁssa,
@@ -1334,32 +1454,41 @@ intero (art. 346 lett. d).
 Assunzione di prove all’estero
 Art. 190
 Se la prova deve essere assunta all’estero, dopo esperite le altre prove, il giudice ﬁssa un
+
 termine trascorso il quale emanerà la sentenza salvo la restituzione in intero.
 Sezione III
-Dell’assunzione suppletoria delle prove e della chiusura dell’istruttoria 94)
+Dell’assunzione suppletoria delle prove e della chiusura dell’istruttoria
+
+[95]
+
 1) per ordine del giudice
+[96]
 1Terminato l’esame delle prove ammesse in sede di udienza preliminare, il giudice può
-Art. 19195)
+Art. 191
 chiedere alla parte, alla quale incombe l’onere, di addurre altre prove (art. 89), quando un fatto non fosse
 accertato o fosse accertato in modo insufficiente.
 2Egli può, se lo ritiene opportuno ai ﬁni dell’istruzione, fare uso di questa facoltà già prima che l’assunzione
 di tali prove sia ultimata.
 Chiusura dell’istruttoria
-Art. 191a96)
-Entro 10 giorni dall’assunzione dell’ultima prova, il giudice emana un’ordinanza con la
-quale dichiara chiusa l’istruttoria e cita le parti al dibattimento finale.
+[97]
+Art. 191a
+Entro 10 giorni dall’assunzione dell’ultima prova, il giudice emana un’ordinanza con la quale
+dichiara chiusa l’istruttoria e cita le parti al dibattimento finale.
 2) su istanza di parte
 1
 Art. 192
 Le parti possono chiedere durante l’istruttoria o, al più tardi entro 10 giorni dalla chiusura della
-stessa, l’assunzione di prove la cui esistenza o concludenza risultassero successivamente.97)
+[98]
+stessa, l’assunzione di prove la cui esistenza o concludenza risultassero successivamente.
 2Il giudice, sentita l’altra parte, decide con ordinanza come all’articolo 182.
 SEZIONE IV
 Dei mezzi di prova in particolare
 A. Della confessione
 Art. 193-196
 
-…98)
+…
+
+[99]
 B. Dei documenti
 1) Disposizioni generali
 
@@ -1372,7 +1501,6 @@ Art. 198
 Un documento redatto all’estero sarà ritenuto pubblico se tale qualità risulta da un’attestazione
 della competente autorità estera, autenticata dalla rappresentanza diplomatica o consolare svizzera, oppure
 da un’attestazione della rappresentanza medesima.
-
 Presunzione di autenticità
 Art. 199
 La scrittura privata ﬁrmata si ha per riconosciuta se la parte, contro la quale è prodotta, non la
@@ -1392,17 +1520,20 @@ originali; il giudice prenderà le opportune misure perché l’ispezione non ec
 essere prodotti in giudizio o la cui produzione potrebbe ledere gli interessi legittimi di terzi.
 3È applicabile l’art. 185.
 Traduzione
+
 1La parte che produce un documento non redatto in lingua italiana è tenuta, su richiesta del
 Art. 203
 giudice o della controparte, a unirvi la traduzione.
 2Il giudice può, d’ufficio o su istanza di parte, ordinare una traduzione ufficiale.
+
 Distruzione di documenti
 1Se per il fatto di una delle parti un documento prodotto è sottratto, scompare o diventa
 Art. 204
 illeggibile, la controparte ne può provare il tenore con ogni altro mezzo di prova ed anche con il proprio
 giuramento.
 2Il giuramento viene prestato secondo la formalità, adattata alle circostanze, prevista per il giuramento di
-edizione.99)
+[100]
+edizione.
 Acquisizione dei documenti al processo
 Art. 205
 I documenti prodotti rimangono acquisiti agli atti sino alla ﬁne della causa, a meno che il giudice
@@ -1410,7 +1541,9 @@ non disponga altrimenti per motivi di necessità o di utilità.
 2) Dell’edizione di documenti
 Dell’onere di edizione della controparte.
 Casi in cui può essere richiesta l’edizione
-Art. 206100) Ogni parte è in diritto di richiedere dall’altra la produzione dei documenti che sono in suo
+[101]
+Art. 206
+Ogni parte è in diritto di richiedere dall’altra la produzione dei documenti che sono in suo
 possesso e che appaiono rilevanti per l’accertamento dei fatti di causa.
 Forma della domanda
 Art. 207 1La parte che domanda l’edizione di documenti deve indicare:
@@ -1418,17 +1551,20 @@ a) la designazione, almeno approssimativa, del documento o del suo contenuto;
 b) le circostanze di fatto che intende provare;
 c) la legittimità della domanda di edizione (art. 206).
 2La parte che chiede l’edizione, deve fornire queste indicazioni al giudice in sede di udienza preliminare; la
-controparte discute l’istanza seduta stante.101)
+[102]
+controparte discute l’istanza seduta stante.
 3Il giudice decide l’istanza contemporaneamente all’ordinanza sulle prove, tranne nel caso di edizione da
-parte di terzi.102)
+[103]
+parte di terzi.
 Giuramento di edizione
-Art. 208103) 1La controparte che nega di possedere il documento deve confermare la sua dichiarazione
+[104] 1
+Art. 208
+La controparte che nega di possedere il documento deve confermare la sua dichiarazione
 giurando o promettendo “che l’atto non trovasi in suo possesso; che non l’ha fatto scomparire
 intenzionalmente e che ignora dove si trovi”.
 2Il giudice può modificare la formula adattandola alle circostanze.
 3Prima del giuramento o della promessa il giudice rende attenta la parte sull’obbligo di dire la verità e sulle
 conseguenze penali di una falsa dichiarazione.
-
 Sanzioni
 1Il falso giuramento o la falsa promessa sono puniti con l’arresto sino a 3 mesi o con la multa
 Art. 209
@@ -1444,12 +1580,17 @@ Obbligo di edizione di terzi
 1
 Art. 211
 I terzi possono essere tenuti alla produzione dei documenti che sono in loro possesso e che
-appaiono rilevanti per l’accertamento dei fatti di causa.104)
+[105]
+appaiono rilevanti per l’accertamento dei fatti di causa.
 2La domanda di edizione in forma scritta deve essere prodotta al giudice in un numero di copie suﬃciente al
 più tardi all'udienza preliminare; essa va intimata alla controparte e al terzo e deve essere formulata giusta
-l’art. 207 CPC.105)
+[106]
+l’art. 207 CPC.
+
 3La controparte discute l’istanza seduta stante. Al terzo viene assegnato un termine non superiore a 20
-giorni per formulare le proprie osservazioni.106)
+
+[107]
+giorni per formulare le proprie osservazioni.
 Esonero dall’obbligo
 Art. 212 Il terzo è esonerato dall’obbligo di produzione se l’istanza è respinta o se presta il giuramento di
 cui all’art. 208.
@@ -1457,11 +1598,13 @@ Conseguenze dell’inadempienza
 Art. 213
 Il terzo che non adempie all’obbligo di produzione dei documenti è deferito al foro penale per
 rifiuto di obbedienza alla autorità (art. 292 CPS).
-Decisione di edizione107)
-Art. 213a108)
-Sulla domanda di edizione dalla controparte il giudice decide mediante ordinanza, mentre
-su quella da terzi decide con decreto (art. 96), a meno che il terzo si dica disposto all’edizione, e ﬁssa un
-termine per la produzione, se ammette la domanda.
+[108]
+Decisione di edizione
+[109]
+Art. 213a
+Sulla domanda di edizione dalla controparte il giudice decide mediante ordinanza,
+mentre su quella da terzi decide con decreto (art. 96), a meno che il terzo si dica disposto all’edizione, e
+fissa un termine per la produzione, se ammette la domanda.
 Ritardo nella produzione
 Art. 214
 Se la procedura per richiamo di documenti in mano di terzi dà luogo ad eccessivo ritardo, il
@@ -1487,7 +1630,6 @@ servire.
 documento è eliminato dagli atti della lite.
 3Se essa insiste nella produzione, il giudice interpella l’altra parte se mantiene l’eccezione di falso. Se
 quest’ultima non compare, rifiuta di rispondere o desiste dall’eccezione, la scrittura si ritiene riconosciuta.
-
 3) autori e complici
 Art. 218 Se l’eccezione è mantenuta, il giudice invita l’eccipiente ad indicare le persone che ritiene autrici
 o complici del falso e le deferisce all’autorità giudiziaria penale.
@@ -1505,6 +1647,7 @@ privati.
 Art. 221
 L’attore deve indicare i mezzi di prova e produrre le scritture di confronto che sono in suo
 possesso; se non lo fa entro un congruo termine, che gli sarà concesso a seconda delle circostanze, si
+
 reputa desistente.
 3) facoltà del giudice
 1Il giudice ha facoltà di farsi consegnare da terzi scritture per il confronto, o di richiamarle o
@@ -1539,15 +1682,16 @@ verità alle domande che le vengono rivolte.
 Esclusione
 Art. 228 Non possono essere sentiti come testimoni:
 1. il ﬁdanzato, il coniuge ancorché divorziato, il partner registrato, l’ex partner registrato, il partner
-convivente;109)
+[110]
+convivente;
 2. gli ascendenti e discendenti legittimi adottivi e naturali di una delle parti, i suoi fratelli e fratellastri, le
 sue sorelle e sorellastre salvo che nelle questioni di stato, di separazione o di divorzio;
 3. i minori d’anni dodici.
 4. coloro che hanno operato in veste di consulenti in materia matrimoniale o familiare oppure in veste di
 mediatori in materia familiare e il curatore del minorenne nella causa di stato dei suoi genitori (art. 146
-CCS).110)
+[111]
+CCS).
 Testimoni sentiti senza delazione di giuramento
-
 Art. 229 Sono sentiti senza delazione di giuramento:
 1. i cognati, gli zii, i nipoti, i cugini germani, i suoceri, il genero e la nuora, il patrigno e la matrigna, di una
 delle parti e le persone indicate al n. 2 dell’articolo precedente nel caso in cui ne è ammessa
@@ -1557,19 +1701,27 @@ sono in grado di farsi un concetto adeguato dell’importanza del giuramento o d
 3. coloro che hanno un interesse nella lite;
 4. coloro che per effetto di una condanna penale sono privati dei diritti civici.
 Facoltà di non deporre
-Art. 230111) Non possono essere obbligati a deporre:
+[112]
+Art. 230
+Non possono essere obbligati a deporre:
 a) le persone designate al n. 1 dell’articolo precedente, tranne nelle questioni di stato;
 b) gli ecclesiastici per tutto quanto fu loro confidato nell’esercizio del loro ministero;
 c) i notai, i medici, le levatrici e i loro ausiliari per tutto ciò che fu loro conﬁdato nell’esercizio professionale
 e coloro che non possono rispondere senza violare un segreto industriale, a meno che gli interessati li
 prosciolgano dall’obbligo di serbare il segreto;
-d) gli avvocati, conformemente all’art. 13 della Legge federale sulla libera circolazione degli avvocati;
-e) le persone che deponendo esporrebbero a un grave disonore se stessi o quei congiunti indicati all’art.
-228;
+
+d)
+e)
 f)
+g)
+
+gli avvocati, conformemente all’art. 13 della Legge federale sulla libera circolazione degli avvocati;
+le persone che deponendo esporrebbero a un grave disonore se stessi o quei congiunti indicati all’art.
+228;
 i funzionari della Confederazione Svizzera, dei Cantoni e dei Comuni su fatti di cui hanno avuto notizia
 nell’esercizio delle loro funzioni, se il diritto amministrativo federale o cantonale lo vieta.
-g) i tutori e i curatori su fatti cui hanno avuto notizia nell’esercizio delle loro funzioni.
+i tutori e i curatori su fatti cui hanno avuto notizia nell’esercizio delle loro funzioni.
+
 Provvedimenti relativi all’esame testimoniale
 1Il giudice decide mediante ordinanza le questioni circa l’ammissibilità di un testimonio, la
 Art. 231
@@ -1586,18 +1738,24 @@ Assenza ingiustificata
 Art. 233
 Il giudice condanna il testimonio che non compare e che non giustiﬁca la sua assenza ad una
 multa da fr. 200.-- a fr. 500.-- e, se del caso (art. 182 cpv. 5), lo cita nuovamente, sotto comminatoria di una
-multa sino a fr. 1000.-- e dell’ordine di accompagnamento.112)
+[113]
+multa sino a fr. 1000.-- e dell’ordine di accompagnamento.
 2Se il testimonio dà seguito alla seconda citazione e giustiﬁca la mancata comparizione alla prima, il giudice
 può revocare o ridurre la multa.
 3
 Se il testimonio, citato ulteriormente, non compare senza giustiﬁcazione, il giudice ne ordina
-l’accompagnamento e lo punisce con la multa sino a fr. 1000.-.113)
+[114]
+l’accompagnamento e lo punisce con la multa sino a fr. 1000.-.
 4Il teste impedito a comparire per malattia, servizio militare o altro motivo grave deve giustiﬁcare la sua
-assenza al giudice in forma scritta non appena ricevuta la citazione o conosciuto l’impedimento.114)
+[115]
+assenza al giudice in forma scritta non appena ricevuta la citazione o conosciuto l’impedimento.
 Esame
-1I testimoni vengono interrogati separatamente; tuttavia il giudice, può ordinare il confronto dei
 Art. 234
-testimoni quando le loro deposizioni non concordano sopra circostanze rilevanti.115)
+
+1I testimoni vengono interrogati separatamente; tuttavia il giudice, può ordinare il confronto dei
+
+[116]
+testimoni quando le loro deposizioni non concordano sopra circostanze rilevanti.
 2Il giudice chiede al testimonio il nome, il cognome, l’età, lo stato civile, la professione, il luogo di attinenza e
 il domicilio, i suoi rapporti di parentela o di affinità con le parti e il grado degli stessi.
 3Il giudice invita il testimonio a dichiarare se ha qualche motivo di inimicizia con le parti, se ha da sperare un
@@ -1611,11 +1769,12 @@ Art. 235
 
 1Il giudice rende attento il testimonio sul suo obbligo di testimoniare e di dire la verità e sulle
 
-conseguenze penali di una falsa testimonianza e gli deferisce il giuramento.116)
+[117]
+conseguenze penali di una falsa testimonianza e gli deferisce il giuramento.
 2Il giuramento si presta con la formula seguente:
 “Secondo le vostre convinzioni religiose, giurate innanzi a Dio o promettete sul vostro onore di rispondere
 conformemente alla verità e di nulla tacere”.
-3Il testimonio, udita la formula, presta il giuramento pronunciando le parole “lo giuro” o “lo prometto”. 117)
+3Il testimonio, udita la formula, presta il giuramento pronunciando le parole “lo giuro” o “lo prometto”. [118]
 Audizione
 Art. 236 1Il giudice interroga il testimonio.
 2Le parti ed i loro difensori possono essere presenti all’esame e proporre altre domande; il giudice decide
@@ -1623,6 +1782,7 @@ sulla loro ammissibilità seduta stante.
 3La parte ha diritto di far annotare a verbale le domande rifiutate dal giudice.
 4Le parti ed i loro patrocinatori non possono interrompere le deposizioni di un testimonio; il giudice
 ammonisce il contravventore. In caso di recidiva lo condanna ad una multa da fr. 10.- a fr. 50.- e può farlo
+
 allontanare.
 Testimonianza
 1Il testimonio si esprime oralmente sui fatti di sua conoscenza, senza far uso di note scritte,
@@ -1635,11 +1795,13 @@ Verbale
 Art. 238
 scrivere, per quanto possibile, con le sue parole mantenendo le espressioni dialettali non facilmente
 traducibili.
-2Il testimone, interrogato dal giudice, dichiara se approva il verbale o se deve essere corretto. 118)
-3Il verbale viene firmato su ogni foglio dal testimonio e da chi ha diretto l’udienza. 119)
+2Il testimone, interrogato dal giudice, dichiara se approva il verbale o se deve essere corretto. [119]
+3Il verbale viene firmato su ogni foglio dal testimonio e da chi ha diretto l’udienza. [120]
 4La dichiarazione del testimonio di non sapere o di non potere scrivere viene espressamente verbalizzata.
 Nullità
-Art. 238bis120) 1L’inosservanza delle disposizioni relative all’assunzione dei testimoni (art. 228, 234 cpv.
+[121] 1
+Art. 238bis
+L’inosservanza delle disposizioni relative all’assunzione dei testimoni (art. 228, 234 cpv.
 3, 4) e alla loro audizione (art. 235, 238, cpv. 2 e 3) rende nulla la testimonianza.
 2L’adempimento di queste disposizioni deve risultare dal verbale, sottoscritto dal testimonio e da chi ha
 diretto l’udienza.
@@ -1668,9 +1830,7 @@ Obbligo delle parti
 1Le parti e i terzi hanno l’obbligo di consentire le ispezioni ordinate dal giudice sulle cose in loro
 Art. 243
 possesso e sulla loro persona.
-
 2Il fatto che si tratta di provare deve essere tenuto per vero, se la parte rifiuta di prestarsi all’ispezione.
-
 Obbligo dei terzi
 1I terzi, che possono essere tenuti a testimoniare, hanno l’obbligo di consentire le ispezioni
 Art. 244
@@ -1681,16 +1841,20 @@ Modo di procedere
 Art. 245 1Il giudice cita, quando occorra, i testimoni ed i periti a partecipare all’ispezione.
 2Le parti e i loro patrocinatori possono parteciparvi salvo che la natura dell’esposizione o la salvaguardia di
 un segreto non si opponga alla loro presenza (art. 185).
+
 Riproduzioni e rilievi
 Art. 246
 Il giudice può ordinare che siano eseguiti rilievi e riproduzioni anche fotograﬁche di oggetti,
 documenti e luoghi.
-Art. 246bis121)
+[122]
+Art. 246bis
 all’ispezione.
 
 Il giudice può aﬃdare al segretario, sotto la sua vigilanza, la direzione degli atti relativi
 
-Art. 246ter122) 1L’ispezione di pubblici registri, in quanto tendente ad accertare l’esistenza o il contenuto
+[123] 1
+Art. 246ter
+L’ispezione di pubblici registri, in quanto tendente ad accertare l’esistenza o il contenuto
 di iscrizioni o documenti, può avvenire nella forma di un’autorizzazione rilasciata dal giudice alle parti di
 procedere esse medesime alla ricerca, facendo trasmettere al giudice dal tenitore del registro fotocopia o
 estratto di quanto rilevato nel termine assegnato.
@@ -1706,19 +1870,23 @@ termine adeguato.
 4Quando la perizia è proposta da una delle parti il giudice, ricevuti i quesiti, li intima alla controparte,
 ﬁssando un termine per formulare eventuali controquesiti e, se essa lo riterrà opportuno, per sollevare
 opposizione ai quesiti. Un termine uguale sarà ﬁssato per le eventuali opposizioni ai controquesiti, con
-l’intimazione di questi alle parti.123)
+[124]
+l’intimazione di questi alle parti.
 5Quando la perizia è ordinata dal giudice, questi, ricevuti i quesiti delle parti entro uno stesso termine, li
-intima fissando un termine ulteriore per sollevare eventuali opposizioni.124)
-6In caso di opposizione il giudice sente le parti. 125)
+[125]
+intima fissando un termine ulteriore per sollevare eventuali opposizioni.
+6In caso di opposizione il giudice sente le parti. [126]
 7Il giudice decide con ordinanza sull’ammissibilità dei quesiti proposti e può a sua volta formulare quelli che
-ritiene utili per il proprio convincimento.126)
+[127]
+ritiene utili per il proprio convincimento.
 Nomina
 Art. 248 1La perizia è eseguita da uno o tre periti designati dal giudice.
 2I motivi di esclusione e di ricusa dei giudici si applicano anche ai periti.
 Doveri
-1
-Art. 249127) Chiunque sia uﬃcialmente autorizzato all’esercizio della scienza, dell’arte o del mestiere, non
-può rifiutare la sua opera come perito.
+[128] 1
+Art. 249
+Chiunque sia uﬃcialmente autorizzato all’esercizio della scienza, dell’arte o del mestiere,
+non può rifiutare la sua opera come perito.
 2
 Il perito esegue i suoi accertamenti in base agli atti ed alle risultanze di causa; se necessario, il perito può
 chiedere al giudice di autorizzare l’acquisizione di ulteriori prove nel rispetto del contraddittorio.
@@ -1729,7 +1897,6 @@ CPS.
 4
 Il giudice può inﬂiggere una multa disciplinare ﬁno a fr. 3 000.- al perito che non adempia con diligenza il
 proprio ufficio.
-
 Termine e sanzione
 1Il referto peritale deve essere motivato e presentato per iscritto entro il termine stabilito dal
 Art. 250
@@ -1740,11 +1907,13 @@ comminatoria di una multa disciplinare fino a fr. 500.- in caso di inosservanza.
 Collegio peritale
 Art. 251 Se sono stati nominati tre periti, il rapporto deve essere allestito dopo deliberazione collegiale; in
 caso di divergenza, ognuno dei periti presenta una relazione separata.
+
 Completazione e nuova perizia
 Art. 252 1Copia del referto viene comunicata alle parti.
 2Il giudice assegna loro un termine improrogabile non superiore a 15 giorni, per chiederne la completazione
 o la delucidazione orale o scritta; la completazione o la delucidazione scritta del referto escludono
-l’audizione del perito.128)
+[129]
+l’audizione del perito.
 3L’elenco dei nuovi quesiti deve essere unito all’istanza.
 4Il giudice decide con ordinanza sulla richiesta e sull’ammissibilità dei nuovi quesiti.
 5Una designazione di nuovi periti potrà avvenire solo nel caso in cui i periti hanno dichiarato di non poter
@@ -1759,11 +1928,16 @@ Art. 267
 Art. 268
 Art. 269
 
-...129)
-...130)
-...131)
-...132)
-...133)
+[130]
+...
+[131]
+...
+[132]
+...
+[133]
+...
+[134]
+...
 G. Dell’interrogatorio formale
 
 Ammissibilità
@@ -1772,32 +1946,36 @@ Ammissibilità
 Art. 270
 l’accertamento di fatti importanti per la lite. Il giudice deve interrogarle entrambe se si tratta di fatti comuni.
 2Se all’interrogatorio formale si procede d’uﬃcio, non ha luogo nessuna formulazione preventiva di
-domande.134)
+[135]
+domande.
 2) ad istanza di parte
 1Ogni parte può domandare l’interrogatorio dell’altra parte mediante istanza, indicando le
 Art. 271
 circostanze sulle quali l’interrogatorio deve vertere.
 2
 Il giudice decide con ordinanza sulla concludenza e sull’ammissibilità della prova e può formulare
-domande proprie.135)
+[136]
+domande proprie.
 Ordinanza
 Art. 272 1L’ordinanza che ammette l’interrogatorio ﬁssa l’udienza ed ammonisce la persona interroganda
 sulle conseguenze della mancata comparizione, del riﬁuto di rispondere o di una falsa dichiarazione (art.
-276).136)
+[137]
+276).
 2I patrocinatori possono assistere all’interrogatorio.
 3Le domande vengono rivolte alla parte interrogata dal giudice sulla base del questionario proposto dalla
-parte istante (art. 271 cpv. 1). Il giudice può estendere o modificare le domande proposte.137)
+[138]
+parte istante (art. 271 cpv. 1). Il giudice può estendere o modificare le domande proposte.
 Persona soggetta all’interrogatorio
 1La parte capace di obbligarsi civilmente deve rispondere personalmente. Se essa è incapace
 Art. 273
 civilmente, ma capace di discernimento e ha constatato essa stessa i fatti, è interrogata personalmente; in
-
 caso contrario sarà interrogato, in sua vece, il suo rappresentante legale.
 2Il giudice designa quale delle persone deve essere sottoposta all’interrogatorio se la facoltà d’obbligare la
 persona giuridica spetta a più persone fisiche insieme o separatamente; egli procederà nel medesimo modo
 se la parte è un litisconsorzio.
 3L’obbligato principale sarà interrogato di regola prima di ogni altro obbligato.
 4Se la parte è un massa fallimentare il giudice può ordinare l’interrogatorio tanto dell’amministrazione
+
 quanto del fallito.
 Ammonimento
 Art. 274
@@ -1809,7 +1987,8 @@ Art. 275
 Le domande, nella loro forma deﬁnitiva, vengono intimate alle parti, in forma di ordinanza, solo
 al momento di procedere all’interrogatorio; l’interrogatorio deve avvenire sulle sole domande proposte ed
 eventualmente corrette dal giudice, il quale ha la facoltà di chiedere alla persona interrogata precisazioni e
-chiarimenti che riguardano il tema delle singole domande.138)
+[139]
+chiarimenti che riguardano il tema delle singole domande.
 2La persona interrogata non può servirsi di scritti e di note preparate, tranne che si tratti di conteggi, di cifre,
 di date o di simili particolarità.
 Valutazione della prova e presunzioni
@@ -1822,7 +2001,9 @@ provare.
 chiaro e preciso avvertendola che, in caso contrario, egli potrà ammettere per vero il fatto dedotto nella
 domanda.
 Nullità
-Art. 277139) 1L’inosservanza delle disposizioni relative alle persone incapaci (art. 273 cpv. 1)
+[140] 1
+Art. 277
+L’inosservanza delle disposizioni relative alle persone incapaci (art. 273 cpv. 1)
 all’ammonimento (art. 274) e all’interrogatorio (art. 275 cpv. 1) rende nullo l’interrogatorio.
 2L’adempimento di queste disposizioni deve risultare dal verbale e deve inoltre indicare singolarmente le
 domande e le risposte e fare risultare che la persona interrogata ha preso atto degli ammonimenti di cui
@@ -1841,19 +2022,23 @@ Citazione
 1Nel corso dell’udienza preliminare, se non vi sono prove da assumere, o in un’udienza
 Art. 280
 appositamente indetta entro un mese dall’assunzione dell’ultima prova, le parti procedono al dibattimento
-finale.140)
+[141]
+finale.
 2La citazione deve essere notificata almeno 10 giorni prima dell’udienza.
 3Quando siano state assunte prove, ogni parte ha facoltà di produrre ﬁno a 5 giorni prima del dibattimento
-un allegato conclusionale. Tali allegati dovranno essere notificati alle parti contemporaneamente.141)
+[142]
+un allegato conclusionale. Tali allegati dovranno essere notificati alle parti contemporaneamente.
 4Se compare una sola parte, il giudice procede come all’art. 135 cpv. 1, se nessuna delle parti compare, il
 giudice procede nei propri incombenti come all’art. 134 cpv. 2. Con il consenso del giudice, le parti possono
 anche concordemente rinunciare ad essere citate per il dibattimento ﬁnale, venendo ﬁssato unicamente il
-termine per le conclusioni scritte, o rinunciare pure ad esse.142)
-
+[143]
+termine per le conclusioni scritte, o rinunciare pure ad esse.
 Arringhe
 Art. 281 1Nel dibattimento ﬁnale l’attore espone la causa, il convenuto risponde; l’attore può replicare e il
 convenuto duplicare.
+
 2Le parti hanno facoltà di restringere la domanda; per il resto non possono modiﬁcarla, salvo quanto
+
 previsto dagli articoli 74 lett. b e 75 lett. c.
 Verbale
 Art. 282
@@ -1863,7 +2048,9 @@ contenute negli allegati scritti.
 CAPITOLO IV
 Delle sentenze e dei provvedimenti
 Sentenze dei giudici di pace e dei pretori
-Art. 283143) Le sentenze devono essere pronunciate e notiﬁcate entro tre mesi dalla data ﬁssata per il
+[144]
+Art. 283
+Le sentenze devono essere pronunciate e notiﬁcate entro tre mesi dalla data ﬁssata per il
 dibattimento, anche se le parti non si sono presentate.
 Sentenze di una Camera del Tribunale di appello
 1Se il giudice è una Camera del Tribunale di appello, terminato il dibattimento, procede nella
@@ -1890,11 +2077,15 @@ e) l’esposizione dei motivi di fatto e di diritto;
 f) i dispositivi;
 g)
 la ﬁrma del giudice, rispettivamente del presidente della Camera, e del segretario, nonché il bollo
-d’ufficio.144)
+[145]
+d’ufficio.
 Ordinanze
-1Le ordinanze processuali (art. 95) sono emanate con le formalità del precedente articolo,
 Art. 286
-tranne quelle della lettera e) e senza la firma del segretario.145)
+
+1Le ordinanze processuali (art. 95) sono emanate con le formalità del precedente articolo,
+
+[146]
+tranne quelle della lettera e) e senza la firma del segretario.
 2Tali provvedimenti sono annunciati verbalmente e registrati a verbale, se presi all’udienza, altrimenti sono
 comunicati per dispositivo nei modi di notificazione previsti dalla legge.
 3L’obbligo di motivare le ordinanze esiste soltanto nei casi espressamente previsti dalla legge, salvo che la
@@ -1910,11 +2101,11 @@ Art. 288
 eventuali aventi diritto.
 2Due copie della sentenza, con la relazione delle notiﬁcazioni fatte, rimangono deposte presso la
 cancelleria.
-
 Restituzione dei documenti
 Art. 289
 I documenti prodotti dalle parti vengono loro restituiti, trascorsi 10 giorni dal giorno nel quale la
 sentenza è divenuta esecutiva.
+
 Esecutività
 Art. 290 Le sentenze sono esecutive:
 a) se inappellabili, dal giorno successivo a quello della notificazione;
@@ -1945,15 +2136,17 @@ Art. 294
 domiciliate o dimoranti nel Cantone.
 2Essi si spiegano oralmente, espongono i fatti e le loro ragioni, propongono le domande, producono i
 documenti e indicano i mezzi di prova di cui intendono valersi. Tutte le eccezioni devono essere proposte
-cumulativamente con il merito.146)
+[147]
+cumulativamente con il merito.
 3Il giudice richiama l’attenzione delle parti sull’insuﬃcienza delle loro conclusioni, le invita, ove occorra, a
 completare e a meglio specificare i fatti e i mezzi di prova necessari all’accertamento della verità.
 Mancata comparizione
 1Se le parti, o una di esse, non compaiono all’udienza, il giudice procede nella lite giudicando in
 Art. 295
 base all’istanza e alle prove addotte; la citazione deve rendere edotte le parti sulle conseguenze della
-mancata comparsa.147)
-2...148)
+[148]
+mancata comparsa.
+2...[149]
 Istruzione della causa
 1Se i fatti sono contestati, il giudice ordina la prova, stabilendo a verbale quelli che devono
 Art. 296
@@ -1968,7 +2161,6 @@ Verbale
 Art. 298
 Tutti gli atti processuali devono ﬁgurare a verbale; le allegazioni delle parti vi sono
 sommariamente riassunte.
-
 Sentenza
 Art. 299
 
@@ -1980,7 +2172,9 @@ Art. 300
 La sentenza è impugnabile soltanto con ricorso in cassazione.
 
 Avvocati
-Art. 301149) Il patrocinio di avvocati iscritti all’Albo e di persone in possesso della licenza o del dottorato in
+[150]
+Art. 301
+Il patrocinio di avvocati iscritti all’Albo e di persone in possesso della licenza o del dottorato in
 giurisprudenza non è ammesso nelle cause di competenza del giudice di pace.
 TITOLO III
 Delle cause portate direttamente in appello
@@ -1988,12 +2182,15 @@ Ammissibilità
 1Le cause di natura patrimoniale appellabili al Tribunale federale di valore superiore ai fr.
 Art. 302
 100’000.- possono, per accordo delle parti, proporsi direttamente alla Camera civile di appello quale prima
-istanza. L’accordo delle parti non è necessario se il valore della lite supera i fr. 200’000.-.150)
+[151]
+istanza. L’accordo delle parti non è necessario se il valore della lite supera i fr. 200’000.-.
 2Tale facoltà è esclusa per le cause concernenti i diritti di vicinato, le servitù prediali e gli oneri fondiari,
 escluse le rendite fondiarie, la posa dei termini, la rettiﬁcazione delle mappe, la divisione del vincolo
 ipotecario e dell’onere fondiario in caso di frazionamento nonché le azioni possessorie e di nuove opere.
 Procedura
-Art. 303151) Le competenze conferite dalla legge al giudice ad eccezione di quelle che comportano una
+[152]
+Art. 303
+Le competenze conferite dalla legge al giudice ad eccezione di quelle che comportano una
 decisione su questioni pregiudiziali o preliminari e sul merito, giusta l’art. 181, sono esercitate dal
 presidente della Camera o da un giudice delegato.
 Completazione dell’istruttoria
@@ -2025,13 +2222,15 @@ Art. 307 1Le sentenze e i decreti dei pretori sono appellabili se non è altrime
 2L’appellazione di uno o più dispositivi di una sentenza non deduce in appello i dispositivi non appellati.
 3L’appello di un litisconsorte non giova agli altri litisconsorti salvo quanto previsto all’art. 46 per il
 litisconsorzio necessario.
-
 Termine dell’appello
+
 1L’appello si propone entro il termine di venti giorni dalla notiﬁcazione della sentenza, ridotto a
 Art. 308
 dieci giorni nella procedura sommaria e in quella accelerata, nonché nei procedimenti in materia di
-protrazione dei contratti di locazione e di affitto, di assistenza tra parenti e di diritto di risposta.152)
+[153]
+protrazione dei contratti di locazione e di affitto, di assistenza tra parenti e di diritto di risposta.
 2L’atto di appello deve essere inoltrato presso la cancelleria del giudice che ha pronunciato la sentenza.
+
 Forma e contenuto dell’appello
 1L’appello si propone mediante atto redatto in tanti esemplari quante sono le parti, compresi i
 Art. 309
@@ -2056,22 +2255,31 @@ deve dichiarare se i gravami sono mantenuti, altrimenti gli stessi si riterranno
 4Se è chiesto l’annullamento della sentenza (art. 146) l’appellante deve indicare anche gli atti della
 procedura di prima istanza che devono essere annullati.
 5La dichiarazione di appello è nulla se mancano le formalità di cui alle lett. a, b, c, d, e, f di questo articolo.
-Effetto sospensivo dell’appello153)
+[154]
+Effetto sospensivo dell’appello
 Art. 310 1L’appello sospende di regola l’esecuzione del giudizio.
 2Il pretore può però, se richiesto, ordinare nel giudizio la provvisoria esecuzione:
 a) nei procedimenti esecutivi previsti da questo codice;
 b) quando il ritardo nell’esecuzione può cagionare un danno grave o difficilmente riparabile.
 3Il pretore subordina di regola la provvisoria esecuzione alla prestazione di un’adeguata garanzia.
-4Sono provvisoriamente esecutivi senza cauzione e senza espressa menzione nella sentenza: 154)
-a) le misure provvisionali giusta l’art. 137 CCS; 155)
+4Sono provvisoriamente esecutivi senza cauzione e senza espressa menzione nella sentenza: [155]
+[156]
+a) le misure provvisionali giusta l’art. 137 CCS;
 b) le sentenze in materia di Camera di consiglio, riservato l’art. 370 cpv. 3;
 c) i provvedimenti cautelari, riservato l’art. 382 cpv.3;
-d) le sentenze nella procedura sommaria di esecuzione e fallimento, riservato l’art. 21 cpv. 3 LALEF; 156)
-e) le sentenze in materia di procedura accelerata, riservato l’art. 398 cpv. 2;
-f) le sentenze in materia di protrazione dei contratti di locazione e di affitto, riservato l’art. 411 cpv. 3;
-g) i decreti di sfratto dei conduttori, riservato l’art. 508 cpv. 2.
-h) le sentenze in materia di diritto di risposta. 157)
+[157]
+le sentenze nella procedura sommaria di esecuzione e fallimento, riservato l’art. 21 cpv. 3 LALEF;
+le sentenze in materia di procedura accelerata, riservato l’art. 398 cpv. 2;
+le sentenze in materia di protrazione dei contratti di locazione e di affitto, riservato l’art. 411 cpv. 3;
+i decreti di sfratto dei conduttori, riservato l’art. 508 cpv. 2.
+[158]
+h) le sentenze in materia di diritto di risposta.
 5Per i decreti processuali fa stato l’art. 96 cpv. 3.
+d)
+e)
+f)
+g)
+
 Trasmissione degli atti al Tribunale di appello
 Art. 311
 La cancelleria della pretura registra gli atti che le sono pervenuti, vi appone le date in cui furono
@@ -2086,13 +2294,17 @@ giudiziarie.
 2L’appello è dichiarato deserto con decreto del giudice se il deposito non viene presentato entro il termine
 suddetto.
 Notificazione dell’atto di appello
-Art. 313158) Dopo il versamento dell’anticipazione di cui all’art. 312 la Camera notiﬁca un esemplare
 
+[159]
+Art. 313
+Dopo il versamento dell’anticipazione di cui all’art. 312 la Camera notiﬁca un esemplare
 dell’atto di appello alla parte appellata e a ciascuno dei litisconsorti a meno che non abbiano un
 patrocinatore comune.
 Esame preliminare
-Art. 313bis159) La Camera civile di appello può, prima della notiﬁcazione dell’atto di appello, decidere con
-breve motivazione la reiezione dello stesso, qualora si riveli inammissibile o manifestamente infondato.
+[160]
+Art. 313bis
+La Camera civile di appello può, prima della notiﬁcazione dell’atto di appello, decidere
+con breve motivazione la reiezione dello stesso, qualora si riveli inammissibile o manifestamente infondato.
 Diritti dell’appellato
 Art. 314
 La parte appellata può entro il termine di venti giorni dalla notiﬁcazione dell’atto di appello,
@@ -2138,15 +2350,15 @@ Facoltà di indagine del giudice
 Art. 322 Se lo ritiene utile per la formazione del proprio convincimento il giudice può:
 a) ordinare d’ufficio l’assunzione delle prove giusta l’art. 88 lett. a, b, c;
 b) ordinare, su istanza di parte, l’assunzione di quelle prove che vennero oﬀerte, ma che furono riﬁutate
-dal pretore (art. 182 cpv. 2; 192; 213a).160)
+[161]
+dal pretore (art. 182 cpv. 2; 192; 213a).
 Forma dell’assunzione delle prove
 Art. 323 L’assunzione delle prove di cui all’articolo precedente viene eseguita dalla Camera o da una sua
 delegazione, oppure per rogatoria.
+
 Dibattimento
-Art. 324
-
 1La Camera può, d’uﬃcio, citare le parti per un dibattimento orale se lo ritiene utile per la sua
-
+Art. 324
 decisione.
 2Se entrambe le parti sono appellanti, salvo accordo fra le stesse, il presidente stabilisce l’ordine della
 discussione.
@@ -2182,7 +2394,8 @@ rifiutati i necessari mezzi di prova;
 f) se si verifica uno dei motivi di revisione della sentenza previsti da questo codice;
 g)
 se è stata manifestamente violata una norma di diritto materiale o formale, oppure in caso di
-valutazione manifestamente erronea di atti di causa o di prove.161)
+[162]
+valutazione manifestamente erronea di atti di causa o di prove.
 Termine
 1Il ricorso per cassazione si propone entro il termine di 20 giorni dalla notiﬁcazione della
 Art. 328
@@ -2205,10 +2418,13 @@ Art. 330
 Il ricorso non sospende l’esecuzione della sentenza salvo diversa disposizione del presidente
 della Camera di cassazione civile.
 Procedura
-Art. 331 1Al ricorso sono applicabili per analogia gli art. 308 cpv. 2, 311, 312, 313, 313bis, 316, 317, 318,
-319 e 325.162)
-2Il termine per le osservazioni al ricorso è di 20 giorni, ridotto a 10 giorni nella procedura sommaria e in
+Art. 331
 
+1Al ricorso sono applicabili per analogia gli art. 308 cpv. 2, 311, 312, 313, 313bis, 316, 317, 318,
+
+[163]
+319 e 325.
+2Il termine per le osservazioni al ricorso è di 20 giorni, ridotto a 10 giorni nella procedura sommaria e in
 quella accelerata.
 3Non è ammesso il ricorso adesivo.
 Sentenza della Camera
@@ -2259,11 +2475,10 @@ quando è supposta la inesistenza di un fatto la cui verità è positivamente st
 quanto nell’altro caso se il fatto non costituisce un punto controverso sul quale la sentenza ebbe a
 pronunciare.
 Competenza
+
 Art. 341 1La domanda di revisione di una sentenza del pretore o del giudice di pace si propone mediante
 appello, rispettivamente mediante ricorso per cassazione.
-
 2La domanda di revisione di una sentenza della Camera civile o della Camera di cassazione civile si
-
 propone alla Camera che ha giudicato.
 Domanda e procedura
 Art. 342
@@ -2292,7 +2507,8 @@ c) se è stato annullato un giudizio civile, penale o amministrativo decisivo pe
 d) se dopo la sentenza si sia trovato un documento decisivo, che la parte non ha potuto produrre prima
 senza sua colpa come pure nel caso dell’art. 189 se trattasi di prova decisiva;
 e) se la sentenza sia stata l’effetto di un reato del giudice o del dolo di una parte a danno dell’altra.
-f) per i motivi previsti all’art. 423c (art. 148 cpv. 2 CCS). 163)
+[164]
+f) per i motivi previsti all’art. 423c (art. 148 cpv. 2 CCS).
 Condizioni
 1La restituzione è ammessa nei casi di cui all’art. 346 lett. a, b, e, qualora il reato sia stato
 Art. 347
@@ -2306,8 +2522,9 @@ Art. 348
 dal momento in cui il richiedente è venuto a conoscenza dei motivi che la giustificano. Essa non può tuttavia
 essere proposta se sono trascorsi 10 anni, e, nel caso degli art. 189 cpv. 2 e 190, se è trascorso un anno
 dalla notificazione della sentenza.
+[165]
 2
-È riservato quanto previsto all’art. 423c. 164)
+È riservato quanto previsto all’art. 423c.
 Forma
 1La domanda si propone con azione ordinaria dinanzi al giudice che ha giudicato in prima
 Art. 349
@@ -2318,17 +2535,18 @@ Effetti
 Art. 350 1La domanda di restituzione non sospende l’esecuzione della sentenza.
 2Se viene accolta, ne è fatta menzione a margine della precedente sentenza e nel relativo protocollo.
 TITOLO V
+
 Fine del processo senza sentenza
 Lite diventata senza oggetto
-
 1Il giudice, udite le parti, stralcia la causa se una lite diventa senza oggetto o priva di interesse
 Art. 351
 giuridico.
 2La mancanza di interesse è presunta se, nel corso di due anni consecutivi, nessuna delle parti ha
-compiuto un atto processuale. In tal caso il giudice, d’ufficio, stralcia la causa dal ruolo.165)
+[166]
+compiuto un atto processuale. In tal caso il giudice, d’ufficio, stralcia la causa dal ruolo.
 3I termini di cui al cpv. 2 non decorrono quando il processo rimane sospeso giusta l’art. 107 e quando le
-parti sono in attesa dell’emanazione della sentenza.166)
-
+[167]
+parti sono in attesa dell’emanazione della sentenza.
 Transazione, acquiescenza e desistenza
 1La transazione conclusa tra le parti davanti al giudice o consegnata al giudice per essere
 Art. 352
@@ -2365,28 +2583,30 @@ Citazione
 1Il giudice ﬁssa il giorno e l’ora dell’udienza in calce o a tergo dell’istanza e ne ordina la
 Art. 356
 notificazione alle parti.
-2L’udienza dovrà essere indetta non prima di 5 e non oltre 20 giorni dalla notificazione dell’atto. 167)
+2L’udienza dovrà essere indetta non prima di 5 e non oltre 20 giorni dalla notificazione dell’atto. [168]
 Procedura
 Art. 357
 Il giudice cerca di conciliare le parti. Egli può prendere conoscenza dei documenti di cui
 intendono valersi ed effettuare un’ispezione.
 Transazione e acquiescenza
-Art. 358168) Se è conclusa una transazione o se il convenuto accetta la domanda è redatto un verbale che,
-firmato dalle parti e da chi ha diretto l’udienza, ha forza di sentenza esecutiva.
+[169]
+Art. 358
+Se è conclusa una transazione o se il convenuto accetta la domanda è redatto un verbale
+che, firmato dalle parti e da chi ha diretto l’udienza, ha forza di sentenza esecutiva.
 Mancata comparsa delle parti
 Art. 359 L’esperimento di conciliazione cade se una parte non compare.
+
 TITOLO II
 Della procedura sommaria
 CAPITOLO I
 Della procedura di camera di consiglio
-
 I. Procedura non contenziosa
 1Nei casi non soggetti a contraddittorio (art. 2 LAC), l’istanza è inoltrata al pretore per iscritto,
 Art. 360
 succintamente motivata e corredata dei documenti.
 2Il pretore ha facoltà di assumere informazioni d’uﬃcio e provocare spiegazioni da altri interessati; egli
 pronuncia entro breve tempo.
-3Le decisioni possono essere impugnate in conformità con l’art 370. 169)
+3Le decisioni possono essere impugnate in conformità con l’art 370. [170]
 II. Procedura contenziosa
 Art. 361 Nei casi dell’art. 4 LAC ed in quelli nei quali la legge prevede la procedura di camera di consiglio
 senza stabilire norme per la stessa, essa è regolata dalle norme seguenti.
@@ -2430,13 +2650,14 @@ Provvedimenti cautelari
 Art. 371
 Il giudice può decretare provvedimenti cautelari in qualsiasi momento della procedura e anche
 prima della discussione.
+
 Rinvio ad altra procedura
-Art. 372170) 1Se per la complessità della causa, o per la diﬃcoltà dell’assunzione delle prove, il giudice lo
+[171] 1
+Art. 372
+Se per la complessità della causa, o per la diﬃcoltà dell’assunzione delle prove, il giudice lo
 trova necessario, egli può eccezionalmente rinviare, mediante ordinanza, le parti alla procedura accelerata
 decretando le eventuali misure cautelari.
-
 2Il giudizio emanato in tale procedimento è appellabile come all’articolo 370.
-
 CAPITOLO II
 Delle azioni possessorie
 Competenza
@@ -2455,7 +2676,9 @@ la liquidazione del danno, se l’istruttoria sulla domanda di risarcimento potr
 domanda possessoria.
 Istanza per inibire l’uso illecito di un fondo a
 scopo di posteggio di veicoli
-Art. 375bis171) 1L’avente diritto che intende inibire nei confronti di una cerchia indeterminata di persone
+[172] 1
+Art. 375bis
+L’avente diritto che intende inibire nei confronti di una cerchia indeterminata di persone
 l’uso illecito di un fondo a scopo di posteggio di veicoli presenta un’istanza al giudice di pace del luogo dove
 si trova l’immobile.
 2Il giudice, se sono resi verosimili il diritto della parte procedente e la turbativa dello stesso, autorizza
@@ -2464,18 +2687,22 @@ posteggio di veicoli e che commina ai contravventori la multa da fr. 20.- a fr. 
 pure pubblicata all’albo comunale.
 3Alla procedura è applicabile l’art. 360.
 Competenza, querela e procedura contravvenzionale
+[173]
 1
-Art. 375ter172)
+Art. 375ter
 La competenza di inﬂiggere la multa a coloro che contravvengono al divieto
-intenzionalmente o per negligenza spetta al Dipartimento delle istituzioni.173)
+[174]
+intenzionalmente o per negligenza spetta al Dipartimento delle istituzioni.
 2In caso di violazione del divieto aﬃsso in loco, l’avente diritto o il suo rappresentante, entro il termine
 perentorio di tre giorni dalla conoscenza del fatto, possono sporgere per iscritto querela contro il
 trasgressore all’autorità designata nel cpv. 1.
 3
 Contro la decisione del Dipartimento delle istituzioni il denunciato e, in caso di assoluzione, il querelante
-possono ricorrere alla Pretura penale.174)
+[175]
+possono ricorrere alla Pretura penale.
+[176]
 4
-È applicabile la Legge di procedura per le contravvenzioni. 175)
+È applicabile la Legge di procedura per le contravvenzioni.
 5Le spese della procedura sono di regola a carico del denunciato o, in caso di assoluzione, del
 denunciante.
 CAPITOLO III
@@ -2490,21 +2717,26 @@ a) nelle azioni possessorie;
 b) per impedire un danno che minaccia di prodursi;
 c) per la conservazione in genere dell’oggetto della lite e dello stato di fatto esistente;
 d) per prestazioni di alimenti e per misure provvisionali come all’art. 137 CCS; in tali misure è compreso il
-blocco del registro fondiario.176).
+
+blocco del registro fondiario.
+
+[177]
+
+.
+
 Giudice competente
-1
-Art. 377177) I provvedimenti cautelari sono ordinati dal giudice competente.
+[178] 1
+Art. 377
+I provvedimenti cautelari sono ordinati dal giudice competente.
 2
 In sede di appello essi sono di competenza del presidente della camera o del giudice delegato.
 3
 …
 Domanda
-
 1La domanda di provvedimenti cautelari presentata all’udienza è decisa seduta stante, udita la
 Art. 378
 parte avversa, se è presente.
 2Negli altri casi si propone mediante istanza scritta, succintamente motivata e corredata dei documenti.
-
 Contraddittorio
 1Il giudice cita di regola le parti per il contraddittorio, e può ordinare nel frattempo misure
 Art. 379
@@ -2529,7 +2761,8 @@ Art. 382 1Possono essere impugnati soltanto i provvedimenti cautelari emanati pr
 2Non possono essere impugnati provvedimenti cautelari in liti promosse davanti al giudice di pace o al
 pretore come istanza unica (art. 291-301).
 3L’appello non è sospensivo, salvo diversa ordinanza del presidente della Camera adita (art. 310 cpv. 4 lett.
-c).178)
+[179]
+c).
 Responsabilità
 Art. 383 1L’istante è responsabile dei danni causati da provvedimenti cautelari ingiustificati.
 2Nel caso in cui è fornita una garanzia, il giudice assegna alla parte interessata un termine perentorio di 30
@@ -2540,24 +2773,33 @@ Art. 384
 In caso di cessazione del pericolo o di cambiamento delle condizioni che lo hanno determinato,
 il provvedimento cautelare può in ogni tempo essere modificato o revocato dal giudice che lo ha ordinato.
 Ferie
-Art. 384bis179) Le ferie giudiziarie non sospendono il procedimento cautelare.
+Art. 384bis
+
+[180]
+
+Le ferie giudiziarie non sospendono il procedimento cautelare.
 CAPITOLO IV
 Dei provvedimenti in tema di esecuzione e fallimento
+
 Art. 385-386
+
+...
+
 Art. 387-388
 
-...180)
-...181)
+...
+
+[181]
+[182]
+
 TITOLO III
 Procedura accelerata
 CAPITOLO I
 Principi generali
-
 Applicabilità
 Art. 389 Nei casi nei quali la legge prescrive la procedura accelerata senza stabilire norme per la stessa,
 si applicano le disposizioni del presente capitolo.
 Petizione e risposta
-
 1L’azione si propone mediante petizione succintamente motivata corredata dai relativi
 Art. 390
 documenti, e con l’indicazione speciﬁca degli altri mezzi di prova di cui l’istante intende valersi, compresa la
@@ -2565,23 +2807,27 @@ domanda di edizione di documenti in mano di terzi o della controparte.
 2Entro 10 giorni dall’intimazione della petizione il convenuto deve produrre il suo allegato di risposta con gli
 stessi requisiti, e con tutte le sue eccezioni d’ordine e di merito.
 3I mezzi di prova invocati devono specificatamente riferirsi ai singoli fatti che si vogliono provare.
-
 Riconvenzione
 Art. 391 1La riconvenzione è ammessa soltanto per pretese compensabili con quelle della petizione.
 2La domanda riconvenzionale è proposta con la risposta.
 3Il convenuto prende posizione su di essa in sede di replica orale.
 Omissione della risposta
-Art. 392182) Con l’intimazione della petizione al convenuto, il giudice cita già le parti all’udienza preliminare,
-da tenersi entro i seguenti 30 giorni, avvertendo che, nel caso di mancata presentazione della risposta, non
-possono più essere contestati i fatti della petizione e che l’istruttoria avviene solo sulle prove addotte
-dall’attore.
+[183]
+Art. 392
+Con l’intimazione della petizione al convenuto, il giudice cita già le parti all’udienza
+preliminare, da tenersi entro i seguenti 30 giorni, avvertendo che, nel caso di mancata presentazione della
+risposta, non possono più essere contestati i fatti della petizione e che l’istruttoria avviene solo sulle prove
+addotte dall’attore.
 Art. 393
 
-…183)
+…
+
+[184]
 
 Udienza preliminare
-1
-Art. 394184) All’udienza le parti possono replicare e duplicare e discutono preliminarmente e
+[185] 1
+Art. 394
+All’udienza le parti possono replicare e duplicare e discutono preliminarmente e
 cumulativamente le domande di prove indicate negli atti di causa.
 2
 Al termine dell’udienza preliminare, il giudice emana a verbale l’ordinanza sulle prove e ﬁssa il giorno nel
@@ -2604,10 +2850,17 @@ La sentenza deve essere intimata entro 10 giorni dal dibattimento.
 Impugnazione
 Art. 398 1Il termine per l’appellazione e quello per la risposta è di 10 giorni.
 2L’impugnazione non ha eﬀetto sospensivo, salvo che il presidente della Camera adita non disponga
-diversamente (art. 310 cpv. 4 lett. e).185)
+[186]
+diversamente (art. 310 cpv. 4 lett. e).
 Termini
-Art. 398bis186) Le ferie non interrompono il decorso dei termini.
+Art. 398bis
+
+[187]
+
 Diritto suppletorio
+
+Le ferie non interrompono il decorso dei termini.
+
 Art. 399
 Per tutto quanto non è espressamente contemplato nel presente Capitolo si applicheranno per
 analogia le disposizioni sulla procedura ordinaria.
@@ -2621,7 +2874,6 @@ Della procedura in materia di garanzia nel commercio del bestiame
 Autorità competente
 1Il giudice di pace e il pretore, giusta le rispettive competenze, sono le autorità incaricate di
 Art. 401
-
 dirigere la procedura preliminare stabilita dagli art. 5 a 14 dell’Ordinanza federale del 14 novembre 1911 in
 materia di garanzia nel commercio del bestiame.
 2La competenza è determinata in base al prezzo di vendita.
@@ -2634,12 +2886,16 @@ La procedura principale deve essere promossa, sotto pena di perenzione dell’az
 giorni dall’intimazione del rapporto peritale, previsto dall’art. 13 dell’Ordinanza federale.
 TITOLO IV
 Della procedura per le controversie in materia di locazione di locali d’abitazione e commerciali e di
-affitto187)
-Ricorso al giudice188)
-1
-Art. 404189) Il ricorso al giudice della parte soccombente nella decisione dell’autorità di conciliazione e
+[188]
+affitto
+[189]
+Ricorso al giudice
+[190] 1
+Art. 404
+Il ricorso al giudice della parte soccombente nella decisione dell’autorità di conciliazione e
 quello della parte che persiste nella sua pretesa non conciliata (art. 274f CO) si propongono, con istanza
-scritta, al pretore competente.190)
+[191]
+scritta, al pretore competente.
 2L’istanza deve essere presentata in tante copie quante sono le parti, più una per il giudice, e deve
 contenere:
 a) l’esatta indicazione delle parti e del loro domicilio;
@@ -2648,23 +2904,36 @@ c) l’indicazione dei mezzi di prova, allegando la decisione dell’autorità d
 verbale che attesta la mancata intesa;
 d) la data e la firma della parte o del suo patrocinatore.
 Intimazione
-Art. 405191) Il giudice appone in calce o a tergo dell’istanza il giorno e l’ora dell’udienza di discussione e ne
-ordina l’intimazione alle parti. Nel contempo richiede all’autorità di conciliazione la trasmissione dell’intero
-incarto.
-Udienza di discussione192)
-Art. 406193) 1La risposta, la replica e la duplica avvengono oralmente. Tutte le eccezioni devono essere
+[192]
+Art. 405
+Il giudice appone in calce o a tergo dell’istanza il giorno e l’ora dell’udienza di discussione e
+ne ordina l’intimazione alle parti. Nel contempo richiede all’autorità di conciliazione la trasmissione
+dell’intero incarto.
+[193]
+Udienza di discussione
+[194] 1
+Art. 406
+La risposta, la replica e la duplica avvengono oralmente. Tutte le eccezioni devono essere
 proposte cumulativamente con il merito. È esclusa ogni riconvenzionale.
 2Le parti possono essere tenute a comparire personalmente se sono domiciliate o dimoranti nel Cantone.
-Ordinanza sulle prove e loro assunzione194)
-Art. 407195) Il giudice stabilisce d’uﬃcio i fatti indicando a verbale quelli che devono essere provati, i mezzi
-di prova per accertarli e il giorno e l’ora della loro assunzione.
+[195]
+Ordinanza sulle prove e loro assunzione
+[196]
+Art. 407
+Il giudice stabilisce d’uﬃcio i fatti indicando a verbale quelli che devono essere provati, i
+mezzi di prova per accertarli e il giorno e l’ora della loro assunzione.
 Mancata comparizione e omissioni di atti processuali
-Art. 408196) 1Se una parte non compare all’udienza il giudice procede nella lite giudicando in base ai fatti e
-alle prove addotte.
+[197] 1
+Art. 408
+Se una parte non compare all’udienza il giudice procede nella lite giudicando in base ai fatti
+
+e alle prove addotte.
 2Se una parte omette un altro atto processuale, la causa continua senza l’atto omesso.
 Mezzi di prova
-Art. 409197) 1I documenti che suﬀragano le rispettive ragioni devono essere prodotti dall’attore con l’istanza
-scritta e dal convenuto al principio dell’udienza di discussione.
+[198] 1
+Art. 409
+I documenti che suﬀragano le rispettive ragioni devono essere prodotti dall’attore con
+l’istanza scritta e dal convenuto al principio dell’udienza di discussione.
 2Con la replica e la duplica le parti possono ancora produrre documenti. Un’ulteriore produzione di
 documenti sarà consentita dal giudice solo se la loro concludenza dovesse risultare da successivi atti della
 lite.
@@ -2673,26 +2942,34 @@ lite.
 4Nei casi che riguardano la protezione da pigioni abusive e in qualsiasi altra fattispecie che ciò renda
 necessario il pretore può farsi assistere da un perito.
 Dibattimento e sentenza
-Art. 410198) 1Assunte le prove le parti procedono seduta stante, o al più tardi entro 10 giorni dall’ultima
-
+[199] 1
+Art. 410
+Assunte le prove le parti procedono seduta stante, o al più tardi entro 10 giorni dall’ultima
 prova, al dibattimento finale.
 2La sentenza deve essere intimata entro 10 giorni dall’udienza di dibattimento.
 Impugnazioni
-Art. 411199) 1Nei confronti della sentenza del pretore è proponibile, a dipendenza del valore della lite, il
+[200] 1
+Art. 411
+Nei confronti della sentenza del pretore è proponibile, a dipendenza del valore della lite, il
 rimedio dell’appello o del ricorso per cassazione.
 2Il termine per la presentazione dei mezzi di impugnazione e quello per la risposta sono di 10 giorni.
 3L’appello non ha eﬀetto sospensivo salvo che il presidente della Camera adita non disponga
 diversamente.
 Termini
-Art. 412200) 1Il termine per il compimento di ogni atto processuale è di 10 giorni.
+[201] 1
+Art. 412
+Il termine per il compimento di ogni atto processuale è di 10 giorni.
 2Le ferie non interrompono il decorso dei termini.
 Provvedimenti cautelari
-Art. 413201) 1Il giudice, su istanza di parte, può decretare provvedimenti cautelari in qualsiasi momento
+[202] 1
+Art. 413
+Il giudice, su istanza di parte, può decretare provvedimenti cautelari in qualsiasi momento
 della lite, al più presto a far tempo dall’introduzione dell’istanza all’Ufficio di conciliazione.
 2I provvedimenti cautelari non sono impugnabili.
 Spese e ripetibili
-1
-Art. 414202) Il giudice decide secondo il suo prudente criterio sulla tassa di giustizia e sulle ripetibili.
+[203] 1
+Art. 414
+Il giudice decide secondo il suo prudente criterio sulla tassa di giustizia e sulle ripetibili.
 2
 Il giudice esenta la parte soccombente senza temerarietà dalle spese inerenti le prove che hanno eﬀetti
 finanziariamente gravosi. Se particolari circostanze lo giustificano può esentare le parti da qualsiasi spesa.
@@ -2707,7 +2984,9 @@ vengono calcolate sul valore complessivo dei canoni relativi alla durata della p
 Il giudice deve inﬂiggere una multa di fr. 500.-- alla parte temeraria e metterle a carico le tasse e le spese o
 parte di esse. Per le ripetibili sono applicabili gli art. 148 e segg. CPC.
 Diritto suppletorio
-Art. 415203) Per tutto quanto non è espressamente contemplato nel presente titolo si applicano per
+[204]
+Art. 415
+Per tutto quanto non è espressamente contemplato nel presente titolo si applicano per
 analogia le disposizioni della procedura prevista davanti ai pretori come istanza unica (art. 292 e segg.).
 TITOLO V
 Della procedura per azioni derivanti dal contratto di lavoro
@@ -2716,16 +2995,21 @@ Competenza
 Art. 416
 Le azioni concernenti le controversie derivanti dal contratto di lavoro sono proposte, quando il
 valore non sia superiore ai fr. 2000.--, al giudice di pace e, quando il valore non ecceda i fr. 30'000.--, al
-pretore, secondo le disposizioni seguenti.204)
+
+[205]
+pretore, secondo le disposizioni seguenti.
 2Il valore della lite è determinato dall’ammontare della domanda indipendentemente da eventuali domande
 riconvenzionali.
 3Le azioni concernenti le controversie derivanti dal contratto di lavoro e relative alle pretese di cui all’art. 5
 della Legge federale sulla parità dei sessi devono essere proposte, dopo l’esperimento di conciliazione,
 dalla parte che persiste nella sua pretesa non conciliata, mediante domanda scritta al Pretore. in questo
 caso le disposizioni seguenti si applicano, fatte salve le eccezioni previste dalla legge (art. 417 cpv. 2),
-indipendentemente dal valore della lite.205)
+[206]
+indipendentemente dal valore della lite.
 Procedura
-Art. 417206) 1La procedura è la seguente:
+[207] 1
+Art. 417
+La procedura è la seguente:
 a) la citazione sarà spiccata dal giudice su istanza, anche solo verbale, della parte attrice; il giudice cita le
 parti che si spiegano oralmente, espongono i fatti e le loro ragioni, propongono le domande, producono
 i documenti e indicano i mezzi di prova di cui intendono valersi. Tutte le eccezioni devono essere
@@ -2734,7 +3018,6 @@ b) è ammesso il patrocinio di avvocati e di impiegati di associazioni professio
 c) il giudice procede d’uﬃcio a tutte le indagini necessarie per stabilire i fatti decisivi di causa; egli non è
 vincolato dalla domanda di prova delle parti;
 d) il giudice deve ordinare la disgiunzione del giudizio su una eventuale riconvenzione quando questa dia
-
 luogo ad una istruzione troppo lunga in confronto a quella richiesta dalla domanda principale.
 L’attore in questo caso può, prima della sentenza deﬁnitiva sulla riconvenzione, esigere la somma
 riconosciuta nei limiti dell’art. 323 b), cpv. 2 del Codice delle obbligazioni;
@@ -2746,38 +3029,51 @@ a) la domanda deve essere presentata per iscritto, essere corredata di tutta la 
 specificatamente gli altri mezzi di prova di cui l’istante intende valersi;
 b) entro 10 giorni dall’intimazione della domanda la parte convenuta deve produrre la sua risposta con gli
 stessi requisiti dell’atto introduttivo;
-c) alle parti è data la facoltà di replicare e di duplicare oralmente. 207)
-Diritto suppletorio 208)
-Art. 418209)
-Per quanto non stabilito diversamente nel presente titolo, sono applicabili l’art. 295 cpv. 1
-in caso di mancata comparsa e gli artt. 389 e segg. che regolano la procedura accelerata (Titolo III, capitolo
-1).
-TITOLO VA210)
+[208]
+c) alle parti è data la facoltà di replicare e di duplicare oralmente.
+[209]
+Diritto suppletorio
+[210]
+Art. 418
+Per quanto non stabilito diversamente nel presente titolo, sono applicabili l’art. 295 cpv.
+1 in caso di mancata comparsa e gli artt. 389 e segg. che regolano la procedura accelerata (Titolo III,
+capitolo 1).
+[211]
+TITOLO VA
 Della procedura per azioni derivanti da contratti tra consumatori finali e fornitori
-Art. 418a211)
-Le azioni concernenti le controversie derivanti da contratti tra consumatori ﬁnali e fornitori
-devono essere proposte, quando il valore non sia superiore ai fr. 20'000.--, davanti a un Uﬃcio di
+[212]
+Art. 418a
+Le azioni concernenti le controversie derivanti da contratti tra consumatori ﬁnali e
+fornitori devono essere proposte, quando il valore non sia superiore ai fr. 20'000.--, davanti a un Uﬃcio di
 conciliazione. Il Consiglio di Stato istituisce con decreto esecutivo uno o più Uﬃci di conciliazione e ne
 stabilisce la procedura.
-Art. 418b212)
+[213]
+Art. 418b
 Se la procedura di conciliazione non ha esito, l’azione può essere proposta, quando il
 valore non superi i fr. 2'000.--, al giudice di pace e al pretore quando lo ecceda.
-Art. 418c213)
+[214]
+Art. 418c
 Per la procedura giudiziaria tornano applicabili gli art. 291 segg. CPC se la causa non
 raggiunge il valore di fr. 8000.-- e gli art. 389 segg. CPC per importi da fr. 8000.-- sino a fr. 20'000.--.
-Art. 418d214)
+Art. 418d
+
+[215]
 
 L’istanza per il tentativo di conciliazione crea la prevenzione di foro.
-TITOLO VB215)
+[216]
+TITOLO VB
 Della procedura per le controversie concernenti la concorrenza sleale
 1
 
-Art. 418e216)
+[217]
+1
+Art. 418e
 Le azioni concernenti le controversie in materia di concorrenza sleale devono essere
 proposte al pretore, indipendentemente dal valore litigioso.
 2
 Sono applicabili gli art. 291 segg. CPC se la causa non raggiunge il valore di fr. 8000.-- e gli art. 389 segg.
-CPC per importi da fr. 8000.-- sino a fr. 20'000.-- e se il valore della lite non è determinabile.217)
+[218]
+CPC per importi da fr. 8000.-- sino a fr. 20'000.-- e se il valore della lite non è determinabile.
 3
 Nei confronti della sentenza è proponibile, a dipendenza del valore della lite, il rimedio dell’appello o del
 ricorso per cassazione. Se il valore non è determinabile l’impugnazione avverrà nella forma dell’appello.
@@ -2786,20 +3082,25 @@ Sono riservate le azioni proposte direttamente in appello, connesse con una cont
 legge federale che prevede un’istanza cantonale unica e quelle per le quali una legge federale prevede un
 altro foro (art. 12 LCSI).
 TITOLO VI
-Diritto delle persone e di famiglia 218)
+Diritto delle persone e di famiglia
 Capitolo I
-Norme generali219)
-Procedura applicabile220)
-1
-Art. 419221) Le azioni previste dall’art. 4 LAC cifre da 1bis a 10 e dall’art. 4a LAC, sono proposte secondo
-la procedura sommaria prevista dagli art. 361 segg., riservate le norme seguenti;
+[220]
+Norme generali
+
+[219]
+
+[221]
+Procedura applicabile
+[222] 1
+Art. 419
+Le azioni previste dall’art. 4 LAC cifre da 1bis a 10 e dall’art. 4a LAC, sono proposte
+secondo la procedura sommaria prevista dagli art. 361 segg., riservate le norme seguenti;
 a) il giudice ordina la comparizione personale di coniugi e dei partner registrati e cerca di conciliarli; è sua
 facoltà di sentirli anche separatamente;
 b) è ammesso il patrocinio di avvocati;
 c) è data facoltà al giudice di assumere prove d’ufficio.
 2
 Le azioni di nullità del matrimonio, di annullamento dell’unione domestica registrata, di divorzio, di
-
 scioglimento dell’unione domestica registrata e di separazione, sono proposte e trattate secondo le norme
 del presente titolo; se queste ultime non vi derogano, rimangono applicabili le norme sulla procedura
 ordinaria.
@@ -2807,9 +3108,11 @@ ordinaria.
 Le azioni di modiﬁca della sentenza di divorzio, di separazione o di scioglimento dell’unione domestica
 registrata e quelle di accertamento e di contestazione della ﬁliazione sono proposte e trattate secondo la
 procedura ordinaria.
-Accertamento dei fatti222)
+[223]
+Accertamento dei fatti
+[224]
 1
-Art. 419a223)
+Art. 419a
 Il giudice valuta le prove secondo libero convincimento.
 2
 Può assumere come prove l’interrogatorio informale delle parti e di terzi, informazioni e rapporti scritti di
@@ -2819,14 +3122,16 @@ Le persone che non possono essere sentite come testimoni non possono essere chia
 informazioni.
 4
 Nelle azioni di scioglimento dell’unione domestica registrata le parti devono produrre il certiﬁcato di
-registrazione della loro unione.224)
+[225]
+registrazione della loro unione.
 Assunzione di prove d’ufficio
+[226]
 1
-Art. 419b225)
-Il giudice può, in ogni stadio della causa, assumere prove d’uﬃcio, in particolare per quel
-che concerne i ﬁgli minorenni; può ordinare la comparizione delle parti per interrogarle sui fatti della causa e
-assumere quelle ulteriori prove o informazioni che valgono a formare o a completare la sua convinzione,
-valendosi anche dell’opera dei magistrati dell’ordine penale e delle autorità amministrative.
+Art. 419b
+Il giudice può, in ogni stadio della causa, assumere prove d’uﬃcio, in particolare per
+quel che concerne i ﬁgli minorenni; può ordinare la comparizione delle parti per interrogarle sui fatti della
+causa e assumere quelle ulteriori prove o informazioni che valgono a formare o a completare la sua
+convinzione, valendosi anche dell’opera dei magistrati dell’ordine penale e delle autorità amministrative.
 2
 Il giudice può avvalersi dell’aiuto di operatori sociali, sanitari o pedagogici, ai quali può chiedere
 informazioni sulla situazione dei minorenni interessati.
@@ -2838,19 +3143,25 @@ discendenza se non sono pericolosi per la salute.
 Il risultato delle indagini deve essere comunicato alle parti, alle quali deve essere concesso il diritto di
 discuterle, con l’eccezione dell’art. 185 cpv. 2 e 3.
 Misure provvisionali
+[227]
 1
-Art. 419c226)
+Art. 419c
 Le misure provvisionali ai sensi dell’art. 137 CCS nonché quelle ai sensi degli art. 281,
 282, 283 e 284 CCS sono trattate secondo la procedura prevista dagli art. 376 segg.
 2
+
+2
+
 Il giudice può ordinare la disgiunzione del giudizio sulle singole domande cautelari.
-3
 Il termine per l’appellazione e quello per le osservazioni è di dieci giorni, non sospesi dalle ferie.
 4
 È escluso l’appello adesivo.
+3
+
 Audizione dei figli
+[228]
 1
-Art. 419d227)
+Art. 419d
 Il giudice del divorzio o un consulente da lui designato sente personalmente i ﬁgli
 minorenni, in modo appropriato, a meno che la loro età o altri motivi gravi vi si oppongano.
 2
@@ -2866,8 +3177,9 @@ Il minorenne capace di discernimento, che non è stato sentito in violazione del
 interporre appello contro il dispositivo della sentenza relativo all’autorità parentale, alle relazioni con i
 genitori o alle misure di protezione del figlio.
 Rappresentanza dei figli
+[229]
 1
-Art. 419e228)
+Art. 419e
 Il giudice del divorzio istituisce una curatela di rappresentanza nei casi previsti dal diritto
 federale (art. 146 CCS) con ordinanza motivata, che deve essere notiﬁcata al minorenne capace di
 discernimento che ne ha fatto richiesta; trasmette la sua decisione all’autorità tutoria per la designazione del
@@ -2880,12 +3192,11 @@ sentenza relativo all’autorità parentale, alle relazioni con i genitori o all
 La remunerazione del curatore è stabilita dal giudice, avuto riguardo alla tariﬀa applicabile in materia di
 tutele e curatele, e viene ripartita tra i genitori tenuto conto degli obblighi di mantenimento e dell’esito del
 processo; lo Stato anticipa le spese e l’onorario del curatore.
-
 Forma e notificazione della sentenza
-1
-Art. 419f229)
-La convenzione sugli eﬀetti del divorzio, omologata dal giudice, deve ﬁgurare nel
-dispositivo della sentenza, rispettivamente esservi allegata quale parte integrante.
+[230] 1
+Art. 419f
+La convenzione sugli eﬀetti del divorzio, omologata dal giudice, deve ﬁgurare nel dispositivo
+della sentenza, rispettivamente esservi allegata quale parte integrante.
 2
 I dispositivi della sentenza relativi all’autorità parentale, alle relazioni personali e alle misure di protezione
 del figlio devono essere notificati, con un estratto della sentenza su tali punti, anche:
@@ -2896,26 +3207,31 @@ b) al ﬁglio minorenne capace di discernimento, nelle ipotesi previste dagli ar
 I dispositivi e la motivazione della sentenza relativi alla ripartizione delle prestazioni di uscita vanno
 notificati anche agli istituti di previdenza professionale interessati (art. 141 cpv. 2 CCS).
 Notificazione degli atti giudiziari
+[231]
 1
-Art. 419g230)
+Art. 419g
 Gli atti giudiziari sono notiﬁcati anche al rappresentante del minorenne nella causa di
 divorzio o di separazione personale, limitatamente alle questioni riguardanti l’autorità parentale, le relazioni
 personali o le misure di protezione del figlio.
 2Se la notiﬁcazione degli atti giudiziari deve essere fatta nella forma degli assenti, è pubblicata in riassunto
 e in modo da non offendere le convenienze, giusta l’art. 123 cpv. 2.
-Capitolo II231)
+[232]
+Capitolo II
 Divorzio su richiesta comune
-Introduzione della domanda 232)
-1
-Art. 420233) La richiesta comune di divorzio si propone al giudice competente con istanza scritta ﬁrmata da
-entrambi i coniugi in tre copie; l’istanza deve contenere:234)
+[233]
+Introduzione della domanda
+[234] 1
+Art. 420
+La richiesta comune di divorzio si propone al giudice competente con istanza scritta ﬁrmata
+[235]
+da entrambi i coniugi in tre copie; l’istanza deve contenere:
 a) il nominativo dei coniugi e il loro domicilio;
 b) gli atti di stato civile di cui all’art. 419a cpv. 4 e i certificati di domicilio dei coniugi;
 c)
 la convenzione relativa all’accordo completo o parziale sulle conseguenze accessorie del divorzio,
 comprese le conclusioni comuni sui ﬁgli (autorità parentale, custodia, relazioni personali, prestazioni
+
 finanziarie);
-d)
 la documentazione sulla situazione ﬁnanziaria dei coniugi, in particolare l’ultima tassazione, l’ultima
 dichiarazione delle imposte, il certiﬁcato di salario, l’attestato degli istituti di previdenza professionale
 interessati che confermi l’attuabilità della regolamentazione adottata e l’importo degli averi determinanti
@@ -2930,10 +3246,14 @@ documentazione; egli può assumere ulteriori informazioni sulla situazione dei f
 Se la richiesta comune presenta un vizio di forma o difetta della documentazione prescritta, il giudice ﬁssa
 d’uﬃcio un termine per rimediare, avvertendo i coniugi che trascorso tale termine non si entrerà nel merito
 della domanda.
+d)
+
 Accordo completo
-a) audizione dei coniugi e istruttoria 235)
-1
-Art. 421236) Ricevuta la domanda comune, il giudice convoca entro breve termine i coniugi, per sentirli
+[236]
+a) audizione dei coniugi e istruttoria
+[237] 1
+Art. 421
+Ricevuta la domanda comune, il giudice convoca entro breve termine i coniugi, per sentirli
 prima separatamente e poi insieme.
 2
 Le parti devono comparire personalmente e possono essere patrocinate da un avvocato; eccezionalmente
@@ -2950,20 +3270,22 @@ nuova udienza; se in quest’occasione interviene un accordo, i coniugi sottoscr
 Se non interviene alcun accordo, il giudice procede come in caso di domanda su richiesta comune con
 accordo parziale.
 b) periodo di riflessione
+[238]
 1
-Art. 421a237)
-Se il giudice ritiene l’accordo omologabile, ﬁssa ai coniugi un periodo di riﬂessione di due
-
-mesi, allo spirare del quale essi gli confermano per scritto e personalmente la loro volontà di divorziare e il
-contenuto della loro convenzione; il giudice ha la facoltà di fissare un’ulteriore udienza.
+Art. 421a
+Se il giudice ritiene l’accordo omologabile, ﬁssa ai coniugi un periodo di riﬂessione di
+due mesi, allo spirare del quale essi gli confermano per scritto e personalmente la loro volontà di divorziare
+e il contenuto della loro convenzione; il giudice ha la facoltà di fissare un’ulteriore udienza.
 2
 In caso di mancata conferma della volontà di divorziare o di mancata comparsa dell’uno o dell’altro
 coniuge, il giudice comunica loro che stralcerà la procedura dal ruolo, se entro trenta giorni l’uno o l’altro
 coniuge non introdurrà una domanda unilaterale di divorzio.
 Accordo parziale
-a) audizione dei coniugi e istruttoria 238)
-1
-Art. 422239) Ricevuta la domanda di divorzio comune con accordo parziale, il giudice assegna a ogni
+[239]
+a) audizione dei coniugi e istruttoria
+[240] 1
+Art. 422
+Ricevuta la domanda di divorzio comune con accordo parziale, il giudice assegna a ogni
 coniuge un termine non prorogabile di dieci giorni per produrre un allegato contenente le sue motivazioni e
 conclusioni sui punti contestati e le relative richieste di prove, qualora non emergessero dalla domanda di
 divorzio.
@@ -2977,23 +3299,25 @@ il loro consenso sospendere la procedura.
 4
 Il giudice può ordinare ulteriori scambi di allegati.
 b) periodo di riflessione
-Art. 422a240)
+[241]
+Art. 422a
 Il giudice ﬁssa il periodo di riﬂessione di due mesi quando i coniugi gli demandano la
 decisione sulle conseguenze accessorie per le quali non hanno trovato un accordo.
 c) procedura probatoria
-
 1
-
-Art. 422b241)
-La procedura probatoria sui punti contestati ha inizio solo dopo lo spirare del periodo di
-riflessione.
+[242]
+Art. 422b
+La procedura probatoria sui punti contestati ha inizio solo dopo lo spirare del periodo
+di riflessione.
 2
 Il giudice cita i coniugi a un’udienza di discussione, durante la quale essi possono ancora esprimersi
+
 oralmente sui punti contestati e offrire i mezzi di prova.
 3Rimane riservato, per l’ammissione di fatti e di mezzi di prova nuovi, l’art. 423a.
 Appello
+[243]
 1
-Art. 422c242)
+Art. 422c
 In caso di divorzio su richiesta comune, lo scioglimento del matrimonio può essere
 impugnato con il rimedio dell’appello soltanto per vizi della volontà o per violazione delle prescrizioni federali
 di procedura (art. 149 cpv. 1 CCS).
@@ -3004,11 +3328,16 @@ divorzio.
 3
 Se l’azione viene sostituita, la causa diventa contenziosa e viene trasmessa al giudice che ha statuito sulla
 domanda comune di divorzio.
-Capitolo III243)
+[244]
+Capitolo III
 Divorzio su richiesta unilaterale
-Procedura244)
-1
-Art. 423245) L’azione unilaterale di divorzio si propone mediante petizione (art. 165 segg.).
+Procedura
+
+[245]
+
+[246] 1
+Art. 423
+L’azione unilaterale di divorzio si propone mediante petizione (art. 165 segg.).
 2
 Le parti devono comparire personalmente all’udienza preliminare; il giudice interroga i coniugi sulla durata
 della loro separazione e sui motivi che rendono impossibile la continuazione del matrimonio.
@@ -3019,30 +3348,34 @@ secondo l’art. 422c cpv. 3.
 4
 Se la parte convenuta non conferma il suo accordo nel termine di due mesi, la causa continua nelle forme
 della procedura ordinaria.
-Capitolo IV246)
+[247]
+Capitolo IV
 Allegazioni nuove, rimedi di diritto e restituzione in intero
 Fatti nuovi, mezzi di prova nuovi
-e nuove conclusioni247)
+[248]
+e nuove conclusioni
+[249]
 1
-Art. 423a248)
+Art. 423a
 Nelle cause di divorzio, di separazione personale, di nullità del matrimonio e di modiﬁca
 della sentenza di divorzio o di separazione, fatti nuovi, mezzi di prova nuovi e nuove conclusioni fondate su
-
 fatti nuovi e mezzi di prova nuovi sono ammessi se proposti entro trenta giorni dall’assunzione delle prove
 ammesse all’udienza preliminare; il giudice decide con ordinanza.
 2
 Le spese provocate dall’invocazione di fatti nuovi e di mezzi di prova nuovi sono poste a carico della parte
 che avrebbe potuto produrli in tempo utile.
 Scioglimento dell’unione domestica registrata
-Art. 423aa249)
+[250]
+Art. 423aa
 Gli articoli del presente capitolo si applicano per analogia allo scioglimento dell’unione
 domestica registrata su richiesta unilaterale (art. 30 della legge sull’unione domestica registrata del 18
 giugno 2004).
 Rimedi di diritto
+[251]
 1
-Art. 423b250)
-Le sentenze possono essere impugnate nei modi e nelle forme stabilite per l’appello; il
-termine per l’appellazione e quello per la risposta è di venti giorni.
+Art. 423b
+Le sentenze possono essere impugnate nei modi e nelle forme stabilite per l’appello;
+il termine per l’appellazione e quello per la risposta è di venti giorni.
 2
 I fatti nuovi, i mezzi di prova nuovi e le nuove conclusioni sono ammessi, alle condizioni previste dall’art.
 138 CCS, al più tardi con la presentazione dell’appello, rispettivamente della risposta.
@@ -3054,19 +3387,28 @@ L’istituto di previdenza professionale è legittimato ad appellare il disposit
 ripartizione delle prestazioni d’uscita, se il giudice statuisce senza la conferma di attuabilità prevista dall’art.
 141 cpv. 1 CCS.
 Restituzione in intero
+[252]
+Art. 423c
+
 1
-Art. 423c251)
-La convenzione sugli eﬀetti patrimoniali del divorzio passata in giudicato può fare oggetto
-di una domanda di restituzione in intero, per vizi nella conclusione del contratto, entro un anno
+
+La convenzione sugli eﬀetti patrimoniali del divorzio passata in giudicato può fare
+
+oggetto di una domanda di restituzione in intero, per vizi nella conclusione del contratto, entro un anno
 dall’emanazione della sentenza.
 2
 Per il resto si applicano le norme sulla restituzione in intero (art. 346 segg.).
-Capitolo V252)
+[253]
+Capitolo V
 Azioni di competenza dell’autorità amministrativa e rettificazione
 di atti di stato civile
-In generale253)
-1
-Art. 424254) Le azioni in materia di stato delle persone, di fondazioni e di diritto di famiglia che non sono
+In generale
+
+[254]
+
+[255] 1
+Art. 424
+Le azioni in materia di stato delle persone, di fondazioni e di diritto di famiglia che non sono
 devolute al giudice devono essere proposte all’autorità amministrativa competente secondo la legge di
 applicazione e complemento del Codice civile svizzero.
 2
@@ -3076,8 +3418,9 @@ diversamente, per le procedure dinanzi all’autorità amministrativa.
 Le decisioni delle competenti autorità amministrative sono impugnabili mediante appello, entro il termine di
 venti giorni, alla Camera civile del Tribunale di appello.
 Appello
+[256]
 1
-Art. 424a255)
+Art. 424a
 L’appello ha eﬀetto sospensivo, a meno che la decisione impugnata non disponga
 altrimenti.
 2
@@ -3087,8 +3430,9 @@ La Camera civile del Tribunale di appello può citare le parti per interrogarle 
 prove o informazioni supplementari, valendosi se necessario dell’opera di magistrati della giurisdizione
 penale e amministrativa; alle parti deve essere garantito il diritto di esprimersi sulle nuove risultanze.
 Rettificazione di atti di stato civile
+[257]
 1
-Art. 424b256)
+Art. 424b
 La domanda di rettiﬁcazione giudiziaria di atti di stato civile (art. 42 CCS) si propone al
 pretore con la procedura di camera di consiglio.
 2
@@ -3100,8 +3444,8 @@ Forma della domanda
 1L’azione di mantenimento e di modiﬁca del contributo (art. 279 e 286 CCS) e quella per la
 Art. 425
 ﬁssazione ed il riparto dell’obbligo di assistenza (art. 329), viene proposta mediante istanza scritta al
-
-pretore.257)
+[258]
+pretore.
 2L’istanza deve contenere l’indicazione delle parti, del loro domicilio e delle ragioni che la giustificano.
 Notificazione
 Art. 426
@@ -3119,53 +3463,73 @@ stante, o, se ciò non è possibile, in seduta successiva, da tenersi entro 10 g
 5Espletato ogni incombente, il pretore ﬁssa l’udienza per la discussione orale e pronuncia, se possibile,
 seduta stante e in ogni caso entro 10 giorni.
 Impugnazione
-Art. 428 1La sentenza può essere impugnata nei modi e nelle forme stabilite per l’appello.
-2Il termine per l’appellazione e quello per la risposta è di 10 giorni. 258)
+Art. 428
+
+1La sentenza può essere impugnata nei modi e nelle forme stabilite per l’appello.
+
+2Il termine per l’appellazione e quello per la risposta è di 10 giorni. [259]
+
 Termini
-Art. 428bis259) Le ferie non interrompono il decorso dei termini.
+Art. 428bis
+
+[260]
+
+Le ferie non interrompono il decorso dei termini.
+
 Azione di regresso
 Art. 429
 Le azioni di regresso dello Stato o di altri interessati vengono trattate secondo la procedura del
 presente titolo.
-TITOLO VIII260)
+[261]
+TITOLO VIII
 Della procedura in materia di protezione della personalità
 (diritto di risposta)
 Istanza
-Art. 429a261)
-L’istanza per ottenere che sia ordinata la pubblicazione della risposta a norma dell’art. 28 1
-CCS va promossa in forma scritta al Pretore competente. Essa deve contenere l’indicazione del nome delle
-parti e del loro domicilio e essere corredata dei documenti atti a suffragarla.
+[262]
+Art. 429a
+L’istanza per ottenere che sia ordinata la pubblicazione della risposta a norma dell’art.
+1
+28 CCS va promossa in forma scritta al Pretore competente. Essa deve contenere l’indicazione del nome
+delle parti e del loro domicilio e essere corredata dei documenti atti a suffragarla.
 Notificazione e udienza
+[263]
 1Il Pretore notiﬁca una copia dell’istanza alle parti e le cita, nello spazio di 24 ore, per
-Art. 429b262)
+Art. 429b
 l’udienza, da tenersi entro 10 giorni, con l’avvertimento che questa avverrà anche in assenza di una delle
 parti e che non saranno concesse restituzioni in intero.
 2La risposta, la replica e la duplica si svolgono oralmente.
 3Tutte le eccezioni devono essere proposte cumulativamente con il merito. È esclusa ogni riconvenzionale.
 Mezzi di prova
-Art. 429c263)
+[264]
+Art. 429c
 
 Oltre ai documenti, possono essere assunti solo mezzi di prova disponibili all’udienza.
 
 Dibattimento e sentenza
+[265]
 1Assunte le prove, le parti procedono seduta stante al dibattimento.
-Art. 429d264)
+Art. 429d
 2La sentenza dev’essere intimata entro 10 giorni dall’udienza.
 Impugnazione
+[266]
 1Le decisioni possono essere impugnate avanti la Camera civile di appello. Il termine per
-Art. 429e265)
+Art. 429e
 l’appellazione e quello per la risposta è di 10 giorni.
 2L’impugnazione non ha effetto sospensivo (art. 281 cpv. 4 CCS).
 Termini
-Art. 429f266)
+Art. 429f
+
+[267]
 
 I termini sono improrogabili. Le ferie non interrompono il decorso dei termini.
 
 Diritto suppletorio
-Art. 429g267)
+[268]
+Art. 429g
 Per tutto ciò che non è espressamente contemplato dal presente Capitolo, si applicano,
 per analogia, le disposizioni sulla procedura sommaria.
-TITOLO IX268)
+[269]
+TITOLO IX
 Dei procedimenti di provocazione
 CAPITOLO I
 Delle gride e dell’accertamento dei diritti contestati
@@ -3176,6 +3540,7 @@ proprietà immobiliare in seguito a contratto, la pubblicazione di una grida, al
 reali che gravano la proprietà.
 2La pubblicazione deve essere chiesta entro 3 mesi dall’iscrizione del trapasso nel registro fondiario
 provvisorio.
+
 Domanda, decisione ed impugnazione
 Art. 431 1L’istanza di pubblicazione della grida viene presentata al pretore della giurisdizione nella quale i
 beni sono situati, unitamente alla prova dell’iscrizione del trapasso di proprietà.
@@ -3217,7 +3582,6 @@ contestata.
 Obblighi del contraddicente
 1Il pretore assegna al contraddicente, di cui venne contestato un diritto, un termine come all’art.
 Art. 438
-
 168, per promuovere con la procedura ordinaria l’azione di accertamento del diritto.
 2Il diritto è perento se l’azione non è proposta entro il termine assegnato o prorogato.
 3Il riconoscimento di diritti che non siano stati enunciati nella contraddizione non può essere chiesto.
@@ -3233,6 +3597,7 @@ Emissione di cartelle ipotecarie o di rendita fondiaria
 1L’emissione di cartelle ipotecarie o di rendita fondiaria nei Comuni nei quali non è ancora stato
 Art. 441
 introdotto il registro fondiario deﬁnitivo deve essere preceduta dall’accertamento dei diritti reali che gravano
+
 i fondi oggetto del pegno.
 2È applicabile la procedura di cui al presente Capitolo.
 CAPITOLO II
@@ -3258,7 +3623,8 @@ Art. 445
 Chiunque voglia eseguire qualsiasi lavoro in un immobile in proprietà collettiva (art. 646-654
 CCS) o sul fondo altrui per eﬀetto di una servitù stabilita dalla legge (art. 119 LAC) deve procedere in via di
 provocazione per nuova opera.
-TITOLO X269)
+[270]
+TITOLO X
 Delle prove a futura memoria
 Premesse
 Art. 446 Il giudice, su istanza di parte, decreta d’urgenza l’assunzione di prove a futura memoria, quando
@@ -3272,8 +3638,9 @@ d) la designazione dei mezzi di prova di cui si chiede l’assunzione;
 e) la giustificazione dei motivi per i quali si chiede la prova;
 f) la firma del richiedente o del suo patrocinatore.
 Procedura
-Art. 448270) Prima di decidere il giudice ordina, di regola, il contraddittorio. Se il giudice accoglie la
-
+[271]
+Art. 448
+Prima di decidere il giudice ordina, di regola, il contraddittorio. Se il giudice accoglie la
 domanda, alla controparte deve essere data la possibilità di partecipare alla prova.
 Assunzione
 Art. 449 1Le prove vengono assunte nei modi previsti da questo codice.
@@ -3282,14 +3649,17 @@ impedisce la loro riassunzione o completazione nella procedura di merito.
 Competenza
 Art. 450 1La prova a futura memoria viene assunta:
 a) dal giudice del luogo ove si trova l’immobile oggetto della controversia;
-b) dal giudice competente a conoscere il merito della controversia in tutti gli altri casi. 271)
+[272]
+b) dal giudice competente a conoscere il merito della controversia in tutti gli altri casi.
 2Se la causa è pendente dinanzi al giudice d’appello la prova è assunta dal presidente della camera o dal
 giudice delegato.
+
 Impugnazione
 Art. 451
 Se l’azione di merito cui la prova a futura memoria si riferisce è appellabile, i decreti che ne
 rifiutano l’assunzione possono essere impugnati. Quelli che ammettono la prova sono invece inappellabili.
-TITOLO XI272)
+[273]
+TITOLO XI
 Dei giudizi di giattanza
 Casi
 1Chiunque con atti scritti o giudiziari abbia vantato un’azione o un diritto contro un terzo, può da
@@ -3309,7 +3679,8 @@ art. 361 segg.
 2Se la provocazione è confermata o accettata, il giudice assegna al provocato un termine giusta l’art. 168
 per insinuare la petizione nelle forme della procedura ordinaria.
 3Il provocato segue il foro del provocante.
-TITOLO XII273)
+[274]
+TITOLO XII
 Dell’arbitrato
 Procedura arbitrale
 Art. 455
@@ -3317,7 +3688,8 @@ La clausola compromissoria, il compromesso, la procedura davanti agli arbitri, l
 arbitrali, la loro impugnazione ed esecuzione sono regolate dal concordato intercantonale sull’arbitrato
 (Decreto legislativo 17 febbraio 1971 concernente l’adesione del Cantone Ticino al concordato
 intercantonale sull’arbitrato).
-TITOLO XIII274)
+[275]
+TITOLO XIII
 Dell’offerta di pagamento e dei depositi
 Offerta di pagamento
 Art. 456
@@ -3332,11 +3704,7 @@ f)
 nel caso di accettazione la menzione del pagamento o della consegna della cosa, la quietanza
 rilasciata dal creditore e, se d’uopo, la menzione della restituzione del titolo di credito;
 g) la firma delle parti presenti, e in caso di rifiuto la corrispondente menzione;
-
-h)
-
-la firma del notaio ed il segno del suo tabellionato.
-
+h) la firma del notaio ed il segno del suo tabellionato.
 Notificazione della relazione
 1Il notaio notiﬁca copia della relazione nel modo stabilito per gli atti giudiziari al creditore che
 Art. 457
@@ -3349,6 +3717,7 @@ Deposito
 Art. 458
 forma dei provvedimenti cautelari giusta gli art. 376 e segg.
 2Il decreto che ammette il deposito viene intimato alle parti.
+
 Liberazione del debitore
 Art. 459
 Il debitore è liberato a far tempo dal giorno del deposito, se il decreto non è contestato o se il
@@ -3358,7 +3727,8 @@ Art. 460
 Il deposito non può essere consegnato o restituito se durante la lite sulla validità dello stesso
 sopravvengono pignoramenti o sequestri a carico del deponente o del creditore, se non quando sono state
 definite le controversie relative.
-TITOLO XIV275)
+[276]
+TITOLO XIV
 Dei procedimenti riguardanti le successioni
 CAPITOLO I
 Dell’apposizione dei sigilli
@@ -3393,7 +3763,6 @@ Art. 464 1Le parti interessate o i loro rappresentanti, devono essere citate all
 accidentalmente oppure per frode e farne menzione nel verbale.
 4Nel caso in cui l’autorità fiscale rimuove i sigilli, è in obbligo di rimetterli, informandone il pretore.
 Ricorso
-
 Art. 465
 
 Contro le operazioni del pretore gli interessati possono appellarsi.
@@ -3408,9 +3777,11 @@ assistere da periti.
 concordemente da tutti gli interessati.
 3L’inventario dovrà essere allestito entro il termine assegnato dal pretore. IL termine potrà essere prorogato
 se le circostanze lo richiedono.
+
 Persone che possono intervenire
 Art. 467 1Hanno diritto di assistere all’erezione dell’inventario:
-a) il coniuge superstite e il partner registrato superstite; 276)
+[277]
+a) il coniuge superstite e il partner registrato superstite;
 b) gli eredi legittimi presunti;
 c) gli eredi istituiti e i legatari;
 d) l’esecutore testamentario.
@@ -3451,15 +3822,15 @@ Art. 470
 dell’inventario ebbero in loro potere i beni della successione od abitarono la casa in cui gli stessi erano
 collocati.
 2Essi devono giurare o promettere che dopo l’apertura della successione non hanno asportato, né veduto
-asportare, né sanno essere stato asportato o nascosto alcun oggetto o valore.277)
-3Si applicano per il resto le norme sul giuramento di edizione. 278)
-4...279)
+[278]
+asportare, né sanno essere stato asportato o nascosto alcun oggetto o valore.
+3Si applicano per il resto le norme sul giuramento di edizione. [279]
+4...[280]
 Custodia dei beni
 1Le parti o, in difetto di accordo, il pretore ad istanza di una delle parti o del notaio designano la
 Art. 471
 persona alla quale vanno consegnati in custodia i mobili, i semoventi, le carte, il denaro e i valori.
 2Il notaio provvede in ogni caso alla custodia e amministrazione delle cose che possono essere facilmente
-
 sottratte, salvo diversa disposizione del pretore.
 3Gli oggetti di rapido deterioramento e di costosa manutenzione sono venduti all’incanto o, per espressa
 autorizzazione del pretore, anche con trattative private.
@@ -3470,6 +3841,7 @@ qualche pretesa, il notaio fa menzione delle domande e delle osservazioni delle 
 Chiusura dell’inventario
 Art. 473 Terminate le operazioni d’inventario, il notaio lo chiude e ne dà comunicazione entro 15 giorni al
 pretore.
+
 Beneficio d’inventario
 Art. 474 1Le medesime forme fanno stato per l’inventario di cui gli art. 580 segg. CCS. La sua confezione
 deve essere preceduta dagli atti previsti dagli art. 92 e 93 LAC e 582 CCS.
@@ -3514,9 +3886,7 @@ Art. 481 1Il notaio procede alla formazione delle quote valendosi, se occorre, d
 pretore.
 Contestazioni
 Art. 482
-
 Ricevuti gli atti, il pretore assegna alla parte opponente un termine di 20 giorni per proporre le
-
 proprie domande giusta la procedura di camera di consiglio (art. 361 e segg.).
 Sorteggio
 Art. 483 1Dopo aver stabilito in modo deﬁnitivo le quote, il notaio cita le parti per il sorteggio, a meno che
@@ -3526,6 +3896,7 @@ quale, citate tutte le parti, procede al sorteggio.
 Vendita ai pubblici incanti
 1Se è chiesta la vendita ai pubblici incanti di determinati beni (art. 612 CCS) essa deve essere
 Art. 484
+
 preceduta da due pubblicazioni nel Foglio ufficiale del Cantone.
 2La pubblicazione è inoltre affissa all’albo del Comune dove si trovano i beni.
 3Se una parte lo domanda, l’incanto deve avere luogo nel Comune in cui si trovano i beni.
@@ -3541,7 +3912,8 @@ Pagamento delle spese
 Art. 486 1Gli onorari e le spese del notaio e dei periti sono corrisposti secondo la tariﬀa, a tassazione del
 pretore, salvo appellazione alla camera civile di appello se sono contestate dalle parti.
 2Le spese sono a carico della comunione ereditaria.
-TITOLO XV280)
+[281]
+TITOLO XV
 Delle cauzioni giudiziarie
 Procedura
 1Se una parte è tenuta o oﬀre di prestare cauzione, deve presentarla al giudice giusta la
@@ -3562,11 +3934,12 @@ b) il riconoscimento di un’obbligazione scaduta e constatata mediante atto pub
 cui siano attuate le condizioni;
 c) le decisioni di Autorità amministrative equiparate dalla legge alle sentenze giudiziali.
 Azioni di rendiconto e fattispecie facilmente accertabili
+[282]
 1
-Art. 488a281)
-Si propongono pure, nelle forme del procedimento esecutivo, le azioni riguardanti casi di
-fattispecie immediatamente accertabili, in particolare le azioni di rendiconto di cui agli art. 400 cpv. 1, 418k
-cpv. 1 e 550 cpv. 2 del Codice delle obbligazioni.
+Art. 488a
+Si propongono pure, nelle forme del procedimento esecutivo, le azioni riguardanti casi
+di fattispecie immediatamente accertabili, in particolare le azioni di rendiconto di cui agli art. 400 cpv. 1,
+418k cpv. 1 e 550 cpv. 2 del Codice delle obbligazioni.
 2
 Se la situazione di fatto non può essere suﬃcientemente chiarita, il giudice, in sede di procedura di
 opposizione, rinvia le parti alla procedura ordinaria.
@@ -3574,7 +3947,6 @@ CAPITOLO II
 Del precetto esecutivo
 Forma dell’esecuzione
 Art. 489 L’esecuzione si propone con precetto esecutivo.
-
 Casi in cui non occorre il precetto
 Art. 490
 Il precetto esecutivo non è necessario per prestazioni già stabilite nel dispositivo di una
@@ -3584,12 +3956,17 @@ Art. 491 Il precetto esecutivo deve contenere, a pena di nullità:
 a) l’indicazione delle parti e del loro domicilio;
 b) l’indicazione del titolo esecutivo;
 c) la designazione chiara e precisa della prestazione domandata;
-d) la comminatoria che, non essendo eseguita entro il termine di 10 giorni, si procederà all’esecuzione
-effettiva;
+
+d)
 e)
+f)
+
+la comminatoria che, non essendo eseguita entro il termine di 10 giorni, si procederà all’esecuzione
+effettiva;
 l’avvertimento che il precettato ha il diritto di fare opposizione avanti il giudice entro il termine di 10
 giorni;
-f) la firma del procedente o del suo patrocinatore.
+la firma del procedente o del suo patrocinatore.
+
 Notificazione
 Art. 492 Il precetto è intimato al precettato a cura del procedente nelle forme previste per gli atti giudiziari
 (art. 120 e segg.).
@@ -3637,9 +4014,7 @@ Provvedimenti in caso di disobbedienza
 Art. 499
 dell’usciere o dell’agente della forza pubblica o da deposizioni di due testimoni, il pretore promuove
 immediatamente l’azione penale e ordina ogni ulteriore provvedimento a tutela del diritto dell’attore.
-
 2La multa è notificata al Dipartimento delle finanze.
-
 Casi speciali
 a) attribuzioni di immobili e di diritti reali
 1Se l’obbligato riﬁuta di cedere un immobile oppure di concedere un diritto reale sopra un
@@ -3648,8 +4023,10 @@ immobile e in qualunque caso di mantenimento o immissione in possesso, il pretor
 di cui all’art. 498 immette il procedente nell’effettivo possesso dell’immobile o del diritto reale.
 2Il pretore può ordinare con il medesimo decreto a tutti gli interessati, specialmente agli inquilini, coloni od
 affittuari di riconoscere il procedente come legittimo possessore o proprietario.
+
 3Egli può pure ordinare l’immediata espulsione di qualunque illegittimo detentore.
 4Se nello stabile si trovano mobili che non appartengono all’istante e non vengono sgombrati, questi può
+
 procedere direttamente allo sgombero facendone consegna all’usciere, agente della forza pubblica o
 municipale presente, che erige un circostanziato verbale e lo rimette al pretore.
 b) consegna di oggetti
@@ -3684,7 +4061,12 @@ Art. 505
 Nei casi non specialmente previsti dalle disposizioni precedenti, il pretore ordina nel decreto le
 modalità opportune per l’esecuzione.
 Ferie
-Art. 505bis282) I termini previsti in questo Capitolo non subiscono interruzioni per la ricorrenza delle ferie.
+[283]
+Art. 505bis
+ferie.
+
+I termini previsti in questo Capitolo non subiscono interruzioni per la ricorrenza delle
+
 CAPITOLO IV
 Della procedura sommaria per lo sfratto dei conduttori
 Istanza di sfratto
@@ -3697,27 +4079,32 @@ Art. 507 1Il pretore cita le parti entro otto giorni all’udienza.
 2All’udienza le parti dovranno esporre oralmente le loro rispettive ragioni od eccezioni e produrre, sotto
 perenzione, tutti i documenti che le suffragano.
 3Potrà essere accordata la prova testimoniale e peritale a condizione che i testimoni o i periti vengano
-
 assunti seduta stante o, se ciò non è possibile, in una seduta che dovrà aver luogo entro 5 giorni. In questa
 seconda e ultima udienza dovrà essere espleto ogni incombente, compresa la discussione orale.
-4Nei casi previsti dall’art. 274g CO la procedura applicabile è quella di cui agli art. 404 e segg. 283)
+4Nei casi previsti dall’art. 274g CO la procedura applicabile è quella di cui agli art. 404 e segg. [284]
 Decreto
 1Il decreto deve essere emanato entro tre giorni dall’ultima udienza. Se il pretore respinge
 Art. 508
 l’opposizione dovrà ordinare, con lo stesso decreto, anche lo sfratto.
+
 2Il decreto è appellabile; il ricorso non ha eﬀetto sospensivo, salvo diversa disposizione del presidente della
-camera adita (art. 310 cpv. 4 lett. g).284)
+
+[285]
+camera adita (art. 310 cpv. 4 lett. g).
 3È riservata l’azione per danni, da proporre con la procedura ordinaria.
 Termini
 Art. 509
 
 I termini previsti in questo Capitolo non subiscono interruzioni per la ricorrenza delle ferie.
 CAPITOLO V
-Del riconoscimento delle decisioni di altri tribunali svizzeri 285)
+Del riconoscimento delle decisioni di altri tribunali svizzeri
+
+[286]
 
 Sentenze di Tribunali confederati
-1
-Art. 510286) Le sentenze e le decisioni di provvedimenti cautelari in materia civile pronunciate in un altro
+[287] 1
+Art. 510
+Le sentenze e le decisioni di provvedimenti cautelari in materia civile pronunciate in un altro
 Cantone, sono eseguite nel Canton Ticino come fossero sentenze pronunciate da Autorità ticinesi, se sono
 munite di un attestato dell’Autorità competente del Cantone in cui sono state rese certiﬁcante il loro
 carattere esecutorio.
@@ -3736,43 +4123,57 @@ camera di consiglio (art. 360).
 L’opposizione è proposta al pretore nelle forme della procedura contenziosa di camera di consiglio (art.
 361 e segg.).
 Sentenze di pagamento o di prestazioni di garanzia
-Art. 510bis287) Ove si tratti di pagamento in denaro o di prestazioni di garanzia, le sentenze di un’autorità
-della Confederazione o di tribunali confederati sono esecutive in conformità dell’art. 81 LEF e del
+[288]
+Art. 510bis
+Ove si tratti di pagamento in denaro o di prestazioni di garanzia, le sentenze di
+un’autorità della Confederazione o di tribunali confederati sono esecutive in conformità dell’art. 81 LEF e del
 Concordato intercantonale concernente la garanzia reciproca per l’esecuzione legale delle prestazioni
 fondate sul diritto pubblico.
-Capitolo VI288)
+[289]
+Capitolo VI
 Del riconoscimento di decisioni straniere
-Competenza della Camera civile d’appello 289)
-Art. 511290) 1La Camera civile d’appello è competente per riconoscere e dichiarare esecutive, secondo le
+[290]
+Competenza della Camera civile d’appello
+[291] 1
+Art. 511
+La Camera civile d’appello è competente per riconoscere e dichiarare esecutive, secondo le
 norme della legge federale sul diritto internazionale privato (LDIP), le sentenze civili pronunziate all’estero.
 2L’istanza è proposta e trattata nelle forme della procedura contenziosa di camera di consiglio (art. 361 e
 segg.).
 3Sono riservate le disposizioni relative alla Convenzione di Lugano del 16 settembre 1988 (in seguito
-Convenzione).291)
+[292]
+Convenzione).
 Sentenze di pagamento o di prestazione di garanzie
-Art. 512292) Il riconoscimento di sentenze di pagamento in denaro o di prestazioni di garanzia avviene, ad
+[293]
+Art. 512
+Il riconoscimento di sentenze di pagamento in denaro o di prestazioni di garanzia avviene, ad
 opera del giudice normalmente competente, nell’ambito del procedimento di rigetto deﬁnitivo
 dell’opposizione secondo la LEF, fatta eccezione per le decisioni di prestazioni di denaro che soggiacciono
 alla Convenzione di Lugano.
 Decisioni in materia di fallimento
-Art. 513293) 1Per riconoscere le decisioni straniere previste dalla LDIP agli
+[294] 1
+Art. 513
+Per riconoscere le decisioni straniere previste dalla LDIP agli
 – art. 166: decreto di fallimento
-
 – art. 173: graduatoria
 – art. 175: omologazione di concordato o di procedimento analogo
 è competente la Camera di esecuzione e fallimenti del tribunale di appello. Essa è pure competente per la
 pronunzia di provvedimenti conservativi secondo l’art. 168 LDIP.
+
 2L’istanza è proposta e trattata nelle forme della procedura contenziosa di camera di consiglio (art. 361
+
 segg.). Nei casi previsti agli art. 173 cpv. 3 e 175 LDIP saranno sentiti i creditori domiciliati in Svizzera.
 Azione revocatoria e impugnazione della graduatoria
-Art. 513a294)
+[295]
+Art. 513a
 L’azione revocatoria (art. 171 LDIP) e l’impugnazione della graduatoria (art. 172 cpv. 2
 LDIP) sono proposte, secondo la procedura normalmente applicabile, al giudice avente competenza
 ordinaria per tali azioni.
 Convenzione di Lugano del 16 settembre 1988:
 a) competenza
+[296]
 1Il pretore del domicilio del convenuto o del luogo dell’esecuzione è competente per
-Art. 513b295)
+Art. 513b
 riconoscere o dichiarare esecutive le decisioni che condannano al pagamento di una somma di denaro o ad
 altre prestazioni cui torna applicabile la Convenzione di Lugano.
 2Egli è competente anche per adottare i provvedimenti cautelari di cui all’art. 39 della Convenzione secondo
@@ -3780,23 +4181,28 @@ la procedura degli art. 376 segg. CPC.
 3La Camera civile d’appello è competente per pronunciarsi sull’opposizione ai sensi degli art. 36 e 40 della
 Convenzione.
 b) procedura
+[297]
 1L’istanza di riconoscimento o di exequatur è inoltrata al Pretore nelle forme della
-Art. 513c296)
+Art. 513c
 procedura non contenziosa di camera di consiglio (art. 360).
 2L’opposizione è proposta alla Camera civile d’appello nelle forme della procedura contenziosa di camera di
 consiglio (art. 361 e segg.).
 3L’opposizione ai sensi dell’art. 40 della Convenzione deve essere proposta nel termine di due mesi
 dall’intimazione della sentenza del Pretore.
-Capitolo VII297)
+[298]
+Capitolo VII
 Dell’assistenza giudiziaria internazionale
 Atti nelle forme del diritto straniero
+[299]
 1Al Pretore sono assegnate le competenze di cui all’art. 11 cpv. 3 LDIP.
-Art. 513d298)
+Art. 513d
 2La domanda viene introdotta con istanza scritta e succintamente motivata ed è trattata nelle forme della
-procedura non contenziosa di camera di consiglio.299)
-3Trattandosi di dichiarazione di un richiedente essa può essere stilata anche in lingua straniera. 300)
+[300]
+procedura non contenziosa di camera di consiglio.
+3Trattandosi di dichiarazione di un richiedente essa può essere stilata anche in lingua straniera. [301]
 Esecuzione dell’assistenza
-Art. 513e301)
+[302]
+Art. 513e
 Per l’esecuzione degli atti di assistenza giudiziaria internazionale sono competenti:
 a) il Tribunale di appello per la notificazione di atti giudiziari;
 b) il pretore per l’esecuzione delle rogatorie, eccezione fatta per i casi in cui la legge sull’organizzazione
@@ -3814,19 +4220,24 @@ ancora avuto luogo.
 3Gli altri processi pendenti sono retti dal Codice di procedura civile del 24.6.1924; ad essi sono tuttavia
 applicabili le disposizioni che regolano gli atti processuali (Titolo VI).
 In relazione alla revisione del 2 novembre 1987
+[303]
+Art. 514bis
+Le disposizioni introdotte con la revisione del 2 novembre 1987 si applicano, ad
 
-Art. 514bis302) Le disposizioni introdotte con la revisione del 2 novembre 1987 si applicano, ad eccezione
-degli art. 302 e 416 cpv. 1, anche ai processi già pendenti al momento della loro entrata in vigore.
+eccezione degli art. 302 e 416 cpv. 1, anche ai processi già pendenti al momento della loro entrata in
+vigore.
 In relazione alla revisione del 20 dicembre 2000
-1
-Art. 515303) Le disposizioni introdotte con la revisione del 20 dicembre 2000 si applicano a tutti i processi
-pendenti al momento della loro entrata in vigore.
+[304] 1
+Art. 515
+Le disposizioni introdotte con la revisione del 20 dicembre 2000 si applicano a tutti i
+processi pendenti al momento della loro entrata in vigore.
 2
 Fanno eccezione gli art. 176 cpv. 1, 188 lett. a), 193 a 196, 392 a 394 cpv. 2 e 3, i quali si applicano ai
 processi introdotti dopo l’entrata in vigore della modifica.
 In relazione alla revisione del 29 novembre 1999
+[305]
 1
-Art. 515a304)
+Art. 515a
 Le disposizioni introdotte con la revisione del 29 novembre 1999 sono applicabili
 immediatamente a tutte le procedure pendenti al momento dell’entrata in vigore della nuova legge.
 2
@@ -3834,7 +4245,8 @@ Nelle cause di divorzio o di separazione personale pendenti al 1° gennaio 2000,
 il presidente della Camera civile di appello, assegna alle parti un termine per presentare eventuali nuove
 conclusioni e indicare nuovi mezzi di prova.
 In relazione alla revisione del 24.6.2002
-Art. 515b305)
+[306]
+Art. 515b
 Le disposizioni sulle spese e le ripetibili nelle controversie in materia di locazione di locali
 d’abitazione e commerciali e di aﬃtto, introdotte con la revisione del 24 giugno 2002, sono applicabili
 immediatamente a tutte le procedure pendenti davanti al pretore al momento dell’entrata in vigore della
@@ -3877,14 +4289,14 @@ Art. 518 Con l’entrata in vigore di questo Codice, sono abrogate le leggi segu
 a) il Codice di procedura civile del 1899/1924 con le sue successive modificazioni, riservato l’art. 514;
 b) gli art. 15-37 della legge cantonale 8 marzo 1911 di attuazione della legge federale sull’esecuzione e
 sul fallimento;
-c)
-l’art. 4 della legge 20 aprile 1923 stabilente la devoluzione delle mansioni di competenza dei
 
+c)
 d)
 e)
 f)
 g)
 
+l’art. 4 della legge 20 aprile 1923 stabilente la devoluzione delle mansioni di competenza dei
 commissari di governo ad altri organi giudiziari o amministrativi;
 il decreto legislativo del 18 dicembre 1911 circa la procedura in materia di garanzia nel commercio del
 bestiame;
@@ -3896,1156 +4308,727 @@ Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum, il presente Codice è pubblicato nel
 Art. 519
 Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato fissa la data dell’entrata in vigore 306).
+2Il Consiglio di Stato fissa la data dell’entrata in vigore [307].
 
 Pubblicato nel BU 1971, 267.
 
-Note:
-1)
+[1]
+[2]
+[3]
+[4]
+[5]
+[6]
+[7]
+[8]
 
 Lett. modificata dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 278.
-
-2)
-
 Lett. modificata dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 278.
-
-3)
-
 Nota marginale modificata dalla L 28.1.2002; in vigore dal 29.3.2002 - BU 2002, 79.
-
-4)
-
 Art. modificato dalla L 28.1.2002; in vigore dal 29.3.2002 - BU 2002, 79.
-
-5)
-
 Art. abrogato dalla L 28.1.2002; in vigore dal 29.3.2002 - BU 2002, 79.
-
-6)
-
 Art. abrogato dalla L 28.1.2002; in vigore dal 29.3.2002 - BU 2002, 79.
+Art. abrogato dalla L 28.1.2002; in vigore dal 29.3.2002 - BU 2002, 79; precedente modifica: BU 1991, 69.
 
-7)
-1991, 69.
-
-Art. abrogato dalla L 28.1.2002; in vigore dal 29.3.2002 - BU 2002, 79; precedente modiﬁca: BU
-
-8)
-Art. abrogato dalla L 28.1.2002; in vigore dal 29.3.2002 - BU 2002, 79; precedenti modiﬁche:
-BU 1991, 69; BU 1997, 278.
-9)
-
+Art. abrogato dalla L 28.1.2002; in vigore dal 29.3.2002 - BU 2002, 79; precedenti modiﬁche: BU 1991, 69; BU
+1997, 278.
+[9]
 Art. abrogato dalla L 28.1.1991; in vigore dall’8.3.1991 - BU 1991, 69.
-
-10)
-1991, 69.
-
-Art. abrogato dalla L 28.1.2002; in vigore dal 29.3.2002 - BU 2002, 79; precedente modiﬁca: BU
-
-11)
-
+[10]
+Art. abrogato dalla L 28.1.2002; in vigore dal 29.3.2002 - BU 2002, 79; precedente modifica: BU 1991, 69.
+[11]
 Art. abrogato dalla L 28.1.2002; in vigore dal 29.3.2002 - BU 2002, 79.
-
-12)
-1991, 69.
-
-Art. abrogato dalla L 28.1.2002; in vigore dal 29.3.2002 - BU 2002, 79; precedente modiﬁca: BU
-
-13)
-
+[12]
+Art. abrogato dalla L 28.1.2002; in vigore dal 29.3.2002 - BU 2002, 79; precedente modifica: BU 1991, 69.
+[13]
 Lett. modificata dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 578.
-
-14)
-
+[14]
 Lett. modificata dalla L 19.12.1994; in vigore dal 1.1.1996 - BU 1995, 544.
-
-15)
-
+[15]
 Art. abrogato dalla L 24.10.1988; in vigore dal 1.1.1990 - BU 1989, 337.
-
-16)
-Art. abrogato dalla L 5.10.1993; in vigore dal 1.1.1994 - BU 1993, 417; precedente abrogazione
-del cpv. 2 - BU 1989, 337.
-17)
-
+[16]
+Art. abrogato dalla L 5.10.1993; in vigore dal 1.1.1994 - BU 1993, 417; precedente abrogazione del cpv. 2 BU 1989, 337.
+[17]
 Art. abrogato dalla L 24.10.1988; in vigore dal 1.1.1990 - BU 1989, 337.
-
-18)
-Art. abrogato dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000
-R provvisorio - BU 1999, 358).
-19)
-Art. abrogato dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000
-R provvisorio - BU 1999, 358).
-20)
-
-Art. abrogato dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000
-
-R provvisorio - BU 1999, 358).
-21)
-Cpv. modiﬁcato dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 219; precedente modiﬁca:
-BU 2001, 57.
-22)
-
+[18]
+Art. abrogato dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000 R provvisorio
+- BU 1999, 358).
+[19]
+Art. abrogato dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000 R provvisorio
+- BU 1999, 358).
+[20]
+Art. abrogato dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000 R provvisorio
+- BU 1999, 358).
+[21]
+Cpv. modificato dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 219; precedente modifica: BU 2001, 57.
+[22]
 Cpv. modificato dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 219.
-
-23)
-
+[23]
 Art. modificato dalla L 2.11.1987; in vigore dal 1.1.1988 - BU 1987, 343.
-
-24)
-
+[24]
 Titolo modificato dalla L 16.4.1985; in vigore dal 1.1.1986 - BU 1985, 383.
 
-25)
+[25]
+[26]
+[27]
 
 Cpv. modificato dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 278.
-
-26)
-
 Cpv. modificato dalla L 16.9.2002; in vigore dall’ 8.11.2002 - BU 2002, 373.
 
-27)
-Numero dell’art. modiﬁcato dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 278; introdotto
-dalla L 16.4.1985; in vigore dal 1.1.1986 - BU 1985, 383.
-28)
-
+Numero dell’art. modiﬁcato dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 278; introdotto dalla L
+16.4.1985; in vigore dal 1.1.1986 - BU 1985, 383.
+[28]
 Lett. modificata dalla L 9.11.1992; in vigore dal 1.7.1993 - BU 1993, 25.
-
-29)
-
+[29]
 Lett. modificata dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 278.
-
-30)
-
+[30]
 Cpv. introdotto dalla L 11.3.1991; in vigore dal 3.5.1991 - BU 1991, 147.
-
-31)
-
+[31]
 Cpv. introdotto dalla L 11.3.1991; in vigore dal 3.5.1991 - BU 1991, 147.
-
-32)
-
+[32]
 Art. abrogato dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 219.
-
-33)
-
+[33]
 Cpv. modificato dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 219.
-
-34)
-
+[34]
 Nota marginale modificata dalla L 20.12.2000; in vigore dal 1.4.2001 - BU 2001, 57.
-
-35)
-
+[35]
 Art. modificato dalla L 20.12.2000; in vigore dal 1.4.2001 - BU 2001, 57.
-
-36)
-
+[36]
 Cpv. modificato dalla L 2.11.1987, in vigore dal 1.1.1988 - BU 1987, 343.
-
-37)
-
+[37]
 Art. modificato dalla L 2.11.1987, in vigore dal 1.1.1988 - BU 1987, 343.
-
-38)
-
+[38]
 Art. abrogato dalla L 2.11.1987, in vigore dal 1.1.1988 - BU 1987, 343.
-
-39)
-
+[39]
 Cpv. modificato dalla L 28.1.1991; in vigore dall’8.3.1991 - BU 1991, 69.
-
-40)
-
+[40]
 Cpv. modificato dalla L 28.1.1991; in vigore dall’8.3.1991 - BU 1991, 69.
-
-41)
-
+[41]
 Cpv. introdotto dalla L 28.1.1991; in vigore dall’8.3.1991 - BU 1991, 69.
-
-42)
-
+[42]
 Frase modificata dalla L 20.12.2000; in vigore dal 1.4.2001 - BU 2001, 57.
-
-43)
-
+[43]
 Cpv. modificato dalla L 2.11.1987; in vigore dal 1.1.1988 - BU 1987, 343.
-
-44)
-
+[44]
 Cpv. modificato dalla L 2.11.1987; in vigore dal 1.1.1988 - BU 1987, 343.
-
-45)
-
+[45]
 Cpv. modificato dalla L 2.11.1987; in vigore dal 1.1.1988 - BU 1987, 343.
-
-46)
-
+[46]
 Cifra modificata dalla L 28.1.2002; in vigore dal 29.3.2002 - BU 2002, 79.
-
-47)
-
+[47]
 Cpv. modificato dalla L 2.11.1987; in vigore dal 1.1.1988 - BU 1987, 343.
-
-48)
-
+[48]
 Cpv. modificato dalla L 4.12.1995; in vigore dal 16.1.1996 - BU 1996, 15.
-
-49)
-Cpv. modiﬁcato dalla L 20.12.2000; in vigore dal 1.4.2001 - BU 2001, 57; introdotto dalla L
-2.11.1987 - BU 1987, 343.
-50)
-
+[49]
+Cpv. modiﬁcato dalla L 20.12.2000; in vigore dal 1.4.2001 - BU 2001, 57; introdotto dalla L 2.11.1987 - BU
+1987, 343.
+[50]
 Cpv. modificato dalla L 25.3.1975; in vigore dal 1.1.1976 - BU 1975, 313.
-
-51)
-
+[51]
 Nota marginale modificata dalla L 12.3.1997; in vigore dal 25.4.1997 - BU 1997, 190.
-
-52)
-Numero e art. modiﬁcati dalla L 12.3.1997; in vigore dal 25.4.1997 - BU 1997, 190; introdotto
-dalla L 2.11.1987 - BU 1987, 343.
-53)
-
+[52]
+Numero e art. modiﬁcati dalla L 12.3.1997; in vigore dal 25.4.1997 - BU 1997, 190; introdotto dalla L
+2.11.1987 - BU 1987, 343.
+[53]
 Art. modificato dalla L 25.3.1975; in vigore dal 1.1.1976 - BU 1975, 313.
-
-54)
-
+[54]
 Lett. modificata dalla L 25.3.1975; in vigore dal 1.1.1976 - BU 1975, 313.
-
-55)
-
+[55]
 Art. modificato dalla L 25.3.1975; in vigore dal 1.1.1976 - BU 1975, 313.
-
-56)
-
+[56]
 Art. modificato dalla L 25.3.1975; in vigore dal 1.1.1976 - BU 1975, 313.
-
-57)
-
+[57]
 Cpv. modificato dalla L 25.3.1975; in vigore dal 1.1.1976 - BU 1975, 313.
-
-58)
-
+[58]
 Cpv. modificato dalla L 25.3.1975; in vigore dal 1.1.1976 - BU 1975, 313.
-
-59)
-
+[59]
 Cpv. modificato dalla L 25.3.1975; in vigore dal 1.1.1976 - BU 1975, 313.
-
-60)
-
+[60]
 Cpv. modificato dalla L 25.3.1975; in vigore dal 1.1.1976 - BU 1975, 313.
-
-61)
-
+[61]
 Cpv. modificato dalla L 25.3.1975; in vigore dal 1.1.1976 - BU 1975, 313.
+[62]
+Cpv. modiﬁcato dalla L 2.11.1987; in vigore dal 1.1.1988 - BU 1987, 343; precedente modiﬁca: BU 1975,
 
-62)
-Cpv. modiﬁcato dalla L 2.11.1987; in vigore dal 1.1.1988 - BU 1987, 343; precedente modiﬁca:
-BU 1975, 313.
-63)
+313.
+[63]
+[64]
+[65]
+[66]
+[67]
+[68]
+[69]
+[70]
+[71]
+[72]
+[73]
+[74]
+[75]
+[76]
+[77]
+[78]
 
 Cpv. introdotto dalla L 2.11.1987; in vigore dal 1.1.1988 - BU 1987, 343.
-
-64)
-
 Cpv. modificato dalla L 25.3.1975; in vigore dal 1.1.1986 - BU 1975, 313.
-
-65)
-
 Art. modificato dalla L 25.3.1975; in vigore dal 1.1.1976 - BU 1975, 313.
-
-66)
-
 Cpv. modificato dalla L 25.3.1975; in vigore dal 1.1.1976 - BU 1975, 313.
-
-67)
-
 Cpv. introdotto dalla L 28.1.191; in vigore dall’ 8.3.1991 - BU 1991, 69.
-
-68)
-
 Art. modificato dalla L 25.3.1975; in vigore dal 1.1.1976 - BU 1975, 313.
-
-69)
-
 Lett. modificata dalla L 20.12.2000; in vigore dal 1.4.2001 - BU 2001, 57.
-
-70)
-
 Cpv. modificato dalla L 19.12.1994; in vigore dal 1.3.1995 - BU 1995, 105.
-
-71)
-
 Cpv. modificato dalla L 19.12.1994; in vigore dal 1.3.1995 - BU 1995, 105.
-
-72)
-
 Art. modificato dalla L 25.3.1975; in vigore dal 1.1.1976 - BU 1975, 313.
-
-73)
-
+Art. modificato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 755.
 Cpv. modificato dalla L 2.11.1987; in vigore dal 1.1.1988 - BU 1987, 343.
-
-74)
-
+Art. abrogati dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 219.
+Art. abrogato dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 219; precedente modifica: BU 1987, 343.
 Art. abrogati dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 219.
 
-75)
-Art. abrogato dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 219; precedente modiﬁca: BU
-1987, 343.
-76)
-
-Art. abrogati dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 219.
-
-77)
-Art. abrogato dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 219; introdotto dalla L
-12.3.1997 - BU 1997, 278.
-78)
-
+Art. abrogato dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 219; introdotto dalla L 12.3.1997 - BU
+1997, 278.
+[79]
 Art. modificato dalla L 28.1.2002; in vigore dal 29.3.2002 - BU 2002, 79.
-
-79)
-
+[80]
 Art. modificato dalla L 28.1.2002; in vigore dal 29.3.2002 - BU 2002, 79.
-
-80)
-
-Cpv. modiﬁcato dalla L 20.12.2000; in vigore dal 1.4.2001 - BU 2001, 57; precedente modiﬁca:
-
-BU 1975, 313.
-81)
-
+[81]
+Cpv. modiﬁcato dalla L 20.12.2000; in vigore dal 1.4.2001 - BU 2001, 57; precedente modiﬁca: BU 1975,
+313.
+[82]
 Cpv. modificato dalla L 20.12.2000; in vigore dal 1.4.2001 - BU 2001, 57.
-
-82)
-
+[83]
 Cpv. modificato dalla L 2.11.1987; in vigore dal 1.1.1988 - BU 1987, 343.
-
-83)
-
+[84]
 Cpv. modificato dalla L 2.11.1987; in vigore dal 1.1.1988 - BU 1987, 343.
-
-84)
-
+[85]
 Art. modificato dalla L 2.11.1987; in vigore dal 1.1.1988 - BU 1987, 343.
-
-85)
-
+[86]
 Cpv. modificato dalla L 19.12.1994; in vigore dal 1.3.1995 - BU 1995, 105.
-
-86)
-
+[87]
 Cpv. modificato dalla L 2.11.1987; in vigore dal 1.1.1988 - BU 1987, 343.
-
-87)
-Cpv. modiﬁcato dalla L 2.11.1987; in vigore dal 1.1.1988 - BU 1987, 343; introdotto dalla L
-25.3.1975 - BU 1975, 313.
-88)
-Cpv. reintrodotto dalla L 20.12.2000; in vigore dal 1.4.2001 - BU 2001, 57; precedente modiﬁca:
-BU 1987, 343.
-89)
-Cpv. reintrodotto dalla L 20.12.2000; in vigore dal 1.4.2001 - BU 2001, 57; precedente modiﬁca:
-BU 1987, 343.
-90)
-Cpv. modiﬁcato dalla L 20.12.2000; in vigore dal 1.4.2001 - BU 2001, 57; introdotto dalla L
-25.3.1975 - BU 1975, 313.
-91)
-Art. modiﬁcato dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al
-3.2.2000 R provvisorio - BU 1999, 358).
-92)
-
+[88]
+Cpv. modiﬁcato dalla L 2.11.1987; in vigore dal 1.1.1988 - BU 1987, 343; introdotto dalla L 25.3.1975 - BU
+1975, 313.
+[89]
+Cpv. reintrodotto dalla L 20.12.2000; in vigore dal 1.4.2001 - BU 2001, 57; precedente modiﬁca: BU 1987,
+343.
+[90]
+Cpv. reintrodotto dalla L 20.12.2000; in vigore dal 1.4.2001 - BU 2001, 57; precedente modiﬁca: BU 1987,
+343.
+[91]
+Cpv. modiﬁcato dalla L 20.12.2000; in vigore dal 1.4.2001 - BU 2001, 57; introdotto dalla L 25.3.1975 - BU
+1975, 313.
+[92]
+Art. modiﬁcato dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000 R
+provvisorio - BU 1999, 358).
+[93]
 Lett. abrogata dalla L 20.12.2000; in vigore dal 1.4.2001 - BU 2001, 57.
-
-93)
-
+[94]
 Lett. abrogata dalla L 4.12.1995; in vigore dal 16.1.1996 - BU 1996, 15.
-
-94)
-
+[95]
 Titolo modificato dalla L 20.12.2000; in vigore dal 1.4.2001 - BU 2001, 57.
-
-95)
-
+[96]
 Art. modificato dalla L 25.3.1975; in vigore dal 1.1.1976 - BU 1975, 313.
-
-96)
-
+[97]
 Art. introdotto dalla L 20.12.2000; in vigore dal 1.4.2001 - BU 2001, 57.
 
-97)
-Cpv. modiﬁcato dalla L 20.12.2000; in vigore dal 1.4.2001 - BU 2001, 57; precedenti modiﬁche:
-BU 1995, 313; BU 1997, 343.
-98)
+[98]
 
+Cpv. modiﬁcato dalla L 20.12.2000; in vigore dal 1.4.2001 - BU 2001, 57; precedenti modiﬁche: BU 1995,
+313; BU 1997, 343.
+[99]
 Art. abrogati dalla L 20.12.2000; in vigore dal 1.4.2001 - BU 2001, 57.
-
-99)
-
+[100]
 Cpv. modificato dalla L 12.3.1997; in vigore dal 25.4.1997 - BU 1997, 190.
-
-100)
-
+[101]
 Art. modificato dalla L 20.12.2000; in vigore dal 1.4.2001 - BU 2001, 57.
-
-101)
-
+[102]
 Cpv. introdotto dalla L 19.12.1994; in vigore dal 1.3.1995 - BU 1995, 105.
-
-102)
-
+[103]
 Cpv. introdotto dalla L 19.12.1994; in vigore dal 1.3.1995 - BU 1995, 105.
-
-103)
-
+[104]
 Art. modificato dalla L 4.12.1995; in vigore dal 16.1.1996 - BU 1996, 15.
-
-104)
-
+[105]
 Cpv. modificato dalla L 20.12.2000; in vigore dal 1.4.2001 - BU 2001, 57.
-
-105)
-
+[106]
 Cpv modificato dalla L 19.12.1994; in vigore dal 1.3.1995 - BU 1995, 105.
-
-106)
-
+[107]
 Cpv. modificato dalla L 19.12.1994; in vigore dal 1.3.1995 - BU 1995, 105.
-
-107)
-
+[108]
 Nota marginale modificata dalla L 20.12.2000; in vigore dal 1.4.2001 - BU 2001, 57.
-
-108)
-Numero e art. modiﬁcato dalla L 20.12.2000; in vigore dal 1.4.2001 - BU 2001, 57; precedenti
-modifiche: BU 1975, 313; BU 1987, 343.
-
-109)
-
+[109]
+Numero e art. modiﬁcato dalla L 20.12.2000; in vigore dal 1.4.2001 - BU 2001, 57; precedenti modiﬁche: BU
+1975, 313; BU 1987, 343.
+[110]
 Cifra modificata dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 578.
-
-110)
-Cifra introdotta dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al
-3.2.2000 R provvisorio - BU 1999, 358).
-111)
-Art. modiﬁcato dalla L 16.9.2002; in vigore dall’ 8.11.2002 - BU 2002, 373; precedenti
-modifiche: BU 1990, 23; BU 1999, 358; BU 2000, 19.
-112)
-
+[111]
+Cifra introdotta dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000 R
+provvisorio - BU 1999, 358).
+[112]
+Art. modiﬁcato dalla L 16.9.2002; in vigore dall’ 8.11.2002 - BU 2002, 373; precedenti modiﬁche: BU 1990,
+23; BU 1999, 358; BU 2000, 19.
+[113]
 Cpv. modificato dalla L 20.12.2000; in vigore dal 1.4.2001 - BU 2001, 57.
-
-113)
-
+[114]
 Cpv. modificato dalla L 20.12.2000; in vigore dal 1.4.2001 - BU 2001, 57.
-
-114)
-
+[115]
 Cpv. introdotto dalla L 19.12.1994, in vigore dal 1.3.1995 - BU 1995, 105.
-
-115)
-
+[116]
 Cpv. modificato dalla L 2.11.1987, in vigore dal 1.1.1988 - BU 1987, 343.
-
-116)
-
+[117]
 Cpv. modificato dalla L 25.3.1975, in vigore dal 1.1.1976 - BU 1975, 313.
-
-117)
-
+[118]
 Cpv. modificato dalla L 25.3.1975, in vigore dal 1.1.1976 - BU 1975, 313.
-
-118)
-
+[119]
 Cpv. modificato dalla L 25.3.1975, in vigore dal 1.1.1976 - BU 1975, 313.
-
-119)
-
+[120]
 Cpv. modificato dalla L 25.3.1975, in vigore dal 1.1.1976 - BU 1975, 313.
-
-120)
-
+[121]
 Art. introdotto dalla L 25.3.1975, in vigore dal 1.1.1976 - BU 1975, 313.
-
-121)
-
+[122]
 Art. introdotto dalla L 25.3.1975, in vigore dal 1.1.1976 - BU 1975, 313.
-
-122)
-
+[123]
 Art. introdotto dalla L 2.11.1987, in vigore dal 1.1.1988 - BU 1987, 343.
-
-123)
-
+[124]
 Cpv. modificato dalla L 2.11.1987, in vigore dal 1.1.1988 - BU 1987, 343.
-
-124)
-
+[125]
 Cpv. introdotto dalla L 2.11.1987, in vigore dal 1.1.1988 - BU 1987, 343.
-
-125)
-
+[126]
 Cpv. introdotto dalla L 2.11.1987, in vigore dal 1.1.1988 - BU 1987, 343.
-
-126)
-
+[127]
 Cpv. introdotto dalla L 2.11.1987, in vigore dal 1.1.1988 - BU 1987, 343.
-
-127)
-Art. modiﬁcato dalla L 20.12.2000; in vigore dal 1.4.2001 - BU 2001, 57; precedente modiﬁca:
-BU 1975, 313.
-128)
-
+[128]
+Art. modiﬁcato dalla L 20.12.2000; in vigore dal 1.4.2001 - BU 2001, 57; precedente modiﬁca: BU 1975,
+313.
+[129]
 Cpv modificato dalla L 19.12.1994; in vigore dal 1.3.1995 - BU 1995, 105.
-
-129)
-
+[130]
+Art. abrogati dalla L 4.12.1995; in vigore dal 16.1.1996 - BU 1996, 15.
+[131]
+Art. abrogato dalla L 4.12.1995; in vigore dal 16.1.1996 - BU 1996, 15; precedente modifica: BU 1995, 105.
+[132]
+Art. abrogati dalla L 4.12.1995; in vigore dal 16.1.1996 - BU 1996, 15.
+[133]
+Art. abrogato dalla L 4.12.1995; in vigore dal 16.1.1996 - BU 1996, 15; precedente modifica: BU 1975, 313.
+[134]
 Art. abrogati dalla L 4.12.1995; in vigore dal 16.1.1996 - BU 1996, 15.
 
-130)
-Art. abrogato dalla L 4.12.1995; in vigore dal 16.1.1996 - BU 1996, 15; precedente modiﬁca: BU
-1995, 105.
-131)
-
-Art. abrogati dalla L 4.12.1995; in vigore dal 16.1.1996 - BU 1996, 15.
-
-132)
-Art. abrogato dalla L 4.12.1995; in vigore dal 16.1.1996 - BU 1996, 15; precedente modiﬁca: BU
-1975, 313.
-133)
-
-Art. abrogati dalla L 4.12.1995; in vigore dal 16.1.1996 - BU 1996, 15.
-
-134)
+[135]
+[136]
+343.
+[137]
+[138]
+[139]
+343.
+[140]
+[141]
+[142]
+[143]
 
 Cpv. introdotto dalla L 2.11.1987, in vigore dal 1.1.1988 - BU 1987, 343.
-
-135)
-Cpv. modiﬁcato dalla L 20.12.2000; in vigore dal 1.4.2001 - BU 2001, 57; precedente modiﬁca:
-BU 1987, 343.
-136)
-
+Cpv. modiﬁcato dalla L 20.12.2000; in vigore dal 1.4.2001 - BU 2001, 57; precedente modiﬁca: BU 1987,
 Cpv. modificato dalla L 2.11.1987, in vigore dal 1.1.1988 - BU 1987, 343.
-
-137)
-
 Cpv. introdotto dalla L 2.11.1987, in vigore dal 1.1.1988 - BU 1987, 343.
-
-138)
-Cpv. modiﬁcato dalla L 20.12.2000; in vigore dal 1.4.2001 - BU 2001, 57; precedente modiﬁca:
-BU 1987, 343.
-139)
-
+Cpv. modiﬁcato dalla L 20.12.2000; in vigore dal 1.4.2001 - BU 2001, 57; precedente modiﬁca: BU 1987,
 Art. modificato dalla L 25.3.1975, in vigore dal 1.1.1976 - BU 1975, 313.
-
-140)
-
+Cpv. modificato dalla L 2.11.1987; in vigore dal 1.1.1988 - BU 1987, 343.
 Cpv. modificato dalla L 2.11.1987; in vigore dal 1.1.1988 - BU 1987, 343.
 
-141)
-
-Cpv. modificato dalla L 2.11.1987; in vigore dal 1.1.1988 - BU 1987, 343.
-
-142)
-Cpv. modiﬁcato dalla L 2.11.1987; in vigore dal 1.1.1988 - BU 1987, 343; introdotto dalla L
-25.3.1975 - BU 1975, 313.
-143)
-
+Cpv. modiﬁcato dalla L 2.11.1987; in vigore dal 1.1.1988 - BU 1987, 343; introdotto dalla L 25.3.1975 - BU
+1975, 313.
+[144]
 Art. modificato dalla L 20.12.2000; in vigore dal 1.4.2001 - BU 2001, 57.
-
-144)
-
+[145]
 Lett. modificata dalla L 25.3.1975; in vigore dal 1.1.1976 - BU 1975, 313.
-
-145)
-
+[146]
 Cpv. modificato dalla L 25.3.1975; in vigore dal 1.1.1976 - BU 1975, 313.
-
-146)
-
+[147]
 Cpv modificato dalla L 19.12.1994; in vigore dal 1.3.1995 - BU 1995, 105.
-
-147)
-
+[148]
 Cpv modificato dalla L 19.12.1994; in vigore dal 1.3.1995 - BU 1995, 105.
-
-148)
-
+[149]
 Cpv. abrogato dalla L 19.12.1994; in vigore dal 1.3.1995 - BU 1995, 105.
-
-149)
-
+[150]
 Art. modificato dalla L 11.3.1991; in vigore dal 3.5.1991 - BU 1991, 147.
-
-150)
-
+[151]
 Cpv. modificato dalla L 2.11.1987; in vigore dal 1.1.1988 - BU 1987, 343.
-
-151)
-
+[152]
 Art. modificato dalla L 25.3.1975; in vigore dal 1.1.1976 - BU 1975, 313.
-
-152)
-
+[153]
 Cpv. modificato dalla L 2.11.1987, in vigore dal 1.1.1988 - BU 1987, 343.
-
-153)
-Nota marginale modiﬁcata dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal
-1.1.2000 al 3.2.2000 R provvisorio - BU 1999, 358).
-154)
-
-Cpv. modificato dalla L 25.3.1975, in vigore dal 1.1.1976 - BU 1975, 313.
-
-155)
-Lett. modiﬁcata dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al
+[154]
+Nota marginale modiﬁcata dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al
 3.2.2000 R provvisorio - BU 1999, 358).
-156)
-
+[155]
+Cpv. modificato dalla L 25.3.1975, in vigore dal 1.1.1976 - BU 1975, 313.
+[156]
+Lett. modiﬁcata dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000 R
+provvisorio - BU 1999, 358).
+[157]
 Lett. modificata dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 278.
-
-157)
-
+[158]
 Lett. introdotta dalla L 2.11.1987, in vigore dal 22.1.1988 - BU 1988, 64.
-
-158)
-
+[159]
 Art. modificato dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 219.
-
-159)
-
+[160]
 Art. introdotto dalla L 2.11.1987, in vigore dal 1.1.1988 - BU 1987, 343.
-
-160)
-Lett. modiﬁcata dalla L 20.12.2000; in vigore dal 1.4.2001 - BU 2001, 57; precedente modiﬁca:
-BU 1975, 313.
-161)
-
+[161]
+Lett. modiﬁcata dalla L 20.12.2000; in vigore dal 1.4.2001 - BU 2001, 57; precedente modiﬁca: BU 1975,
+313.
+[162]
 Lett. modificata dalla L 25.3.1975; in vigore dal 1.1.1976 - BU 1975, 313.
-
-162)
-
+[163]
 Cpv. modificato dalla L 2.11.1987; in vigore dal 1.1.1988 - BU 1987, 343.
-
-163)
-Lett. introdotta dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al
-3.2.2000 R provvisorio - BU 1999, 358).
-164)
-Cpv. introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al
-3.2.2000 R provvisorio - BU 1999, 358).
-165)
-
+[164]
+Lett. introdotta dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000 R
+provvisorio - BU 1999, 358).
+[165]
+Cpv. introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000 R
+provvisorio - BU 1999, 358).
+[166]
 Cpv. modificato dalla L 2.11.1987, in vigore dal 1.1.1988 - BU 1987, 343.
-
-166)
-
+[167]
 Cpv. introdotto dalla L 2.11.1987, in vigore dal 1.1.1988 - BU 1987, 343.
-
-167)
-
+[168]
 Cpv. modificato dalla L 25.3.1975, in vigore dal 1.1.1976 - BU 1975, 313.
-
-168)
-
+[169]
 Art. modificato dalla L 25.3.1975, in vigore dal 1.1.1976 - BU 1975, 313.
 
-169)
+[170]
+[171]
+[172]
+[173]
+[174]
+[175]
+[176]
+[177]
 
 Cpv. introdotto dalla L 2.11.1987, in vigore dal 1.1.1988 - BU 1987, 343.
-
-170)
-
 Art. modificato dalla L 25.3.1975, in vigore dal 1.1.1976 - BU 1975, 313.
-
-171)
-
 Art. introdotto dalla L 2.11.1987, in vigore dal 1.1.1988 - BU 1987, 343.
-
-172)
-
 Art. introdotto dalla L 2.11.1987, in vigore dal 1.1.1988 - BU 1987, 343.
-
-173)
-
 Cpv. modificato dal DL 20.9.2004; in vigore dal 12.11.2004 - BU 2004, 388.
-
-174)
-
 Cpv. modificato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 129.
-
-175)
-
 Cpv. modificato dal DL 20.9.2004; in vigore dal 12.11.2004 - BU 2004, 388.
 
-176)
-Lett. modiﬁcata dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al
-3.2.2000 R provvisorio - BU 1999, 358); precedenti modifiche: BU 1975, 313; BU 1985, 299.
-177)
-
+Lett. modiﬁcata dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000 R
+provvisorio - BU 1999, 358); precedenti modifiche: BU 1975, 313; BU 1985, 299.
+[178]
 Art. modificato dalla L 28.1.2002; in vigore dal 29.3.2002 - BU 2002, 79.
-
-178)
-
+[179]
 Cpv. introdotto dalla L 25.3.1975, in vigore dal 1.1.1976 - BU 1975, 313.
-
-179)
-
+[180]
 Art. introdotto dalla L 25.3.1975; in vigore dal 1.1.1976 - BU 1975, 313.
-
-180)
-
+[181]
 Art. abrogati dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 278.
-
-181)
-Art. abrogati dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 278; precedente modiﬁca: BU
-1975, 313.
-182)
-
+[182]
+Art. abrogati dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 278; precedente modifica: BU 1975, 313.
+[183]
 Art. modificato dalla L 20.12.2000; in vigore dal 1.4.2001 - BU 2001, 57.
-
-183)
-
+[184]
 Art. abrogati dalla L 20.12.2000; in vigore dal 1.4.2001 - BU 2001, 57.
-
-184)
-
+[185]
 Art. modificato dalla L 20.12.2000; in vigore dal 1.4.2001 - BU 2001, 57.
-
-185)
-
+[186]
 Cpv. introdotto dalla L 25.3.1975, in vigore dal 1.1.1976 - BU 1975, 313.
-
-186)
-
+[187]
 Art. introdotto dalla L 2.11.1987, in vigore dal 1.1.1988 - BU 1987, 343.
-
-187)
-
+[188]
 Titolo modificato dalla L 9.11.1992; in vigore dal 1.7.1993 - BU 1993, 25.
-
-188)
-
+[189]
 Nota marginale modificata dalla L 9.11.1992; in vigore dal 1.7.1993 - BU 1993, 25.
-
-189)
-
+[190]
 Art. modificato dalla L 9.11.1992; in vigore dal 1.7.1993 - BU 1993, 25.
-
-190)
-
+[191]
 Cpv. modificato dalla L 28.1.2002; in vigore dal 29.3.2002 - BU 2002, 79.
-
-191)
-
+[192]
 Art. modificato dalla L 9.11.1992; in vigore dal 1.7.1993 - BU 1993, 25.
-
-192)
-
+[193]
 Nota marginale modificata dalla L 9.11.1992; in vigore dal 1.7.1993 - BU 1993, 25.
-
-193)
-
+[194]
 Art. modificato dalla L 9.11.1992; in vigore dal 1.7.1993 - BU 1993, 25.
-
-194)
-
+[195]
 Nota marginale modificata dalla L 9.11.1992; in vigore dal 1.7.1993 - BU 1993, 25.
-
-195)
-
+[196]
 Art. modificato dalla L 9.11.1992; in vigore dal 1.7.1993 - BU 1993, 25.
-
-196)
-
+[197]
 Art. modificato dalla L 9.11.1992; in vigore dal 1.7.1993 - BU 1993, 25.
-
-197)
-
+[198]
 Art. modificato dalla L 9.11.1992; in vigore dal 1.7.1993 - BU 1993, 25.
-
-198)
-
+[199]
 Art. modificato dalla L 9.11.1992; in vigore dal 1.7.1993 - BU 1993, 25.
-
-199)
-Art. modiﬁcato dalla L 9.11.1992; in vigore dal 1.7.1993 - BU 1993, 25; precedenti modiﬁche:
-BU 1975, 313; BU 1987, 343.
-200)
-
+[200]
+Art. modiﬁcato dalla L 9.11.1992; in vigore dal 1.7.1993 - BU 1993, 25; precedenti modiﬁche: BU 1975, 313;
+BU 1987, 343.
+[201]
 Art. modificato dalla L 9.11.1992; in vigore dal 1.7.1993 - BU 1993, 25.
-
-201)
-Art. modiﬁcato dalla L 9.11.1992; in vigore dal 1.7.1993 - BU 1993, 25; precedente modiﬁca:
-BU 1975, 313.
-202)
-
+[202]
+Art. modificato dalla L 9.11.1992; in vigore dal 1.7.1993 - BU 1993, 25; precedente modifica: BU 1975, 313.
+[203]
 Art. modificato dalla L 24.6.2002; in vigore dal 1.1.2003 - BU 2002, 306.
-
-203)
-
+[204]
 Art. modificato dalla L 9.11.1992; in vigore dal 1.7.1993 - BU 1993, 25.
-
-204)
-Cpv. modiﬁcato dalla L 25.6.2001; in vigore dal 1.10.2001 - BU 2001, 279; precedenti
-modifiche: BU 1972, 81; BU 1985, 167; BU 1987, 343; BU 1989, 63; BU 1997, 565; BU 1998, 3.
-205)
-
+[205]
+Cpv. modiﬁcato dalla L 25.6.2001; in vigore dal 1.10.2001 - BU 2001, 279; precedenti modiﬁche: BU 1972,
+81; BU 1985, 167; BU 1987, 343; BU 1989, 63; BU 1997, 565; BU 1998, 3.
+[206]
 Cpv. introdotto dalla L 27.6.1996; in vigore dal 18.4.1997 - BU 1997, 189.
-
-206)
-
+[207]
 Art. modificato dalla L 13.3.1972, in vigore dal 1.1.1972 - BU 1972, 81.
 
-207)
+[208]
+[209]
+[210]
+81.
+[211]
+[212]
+241.
+[213]
 
 Cpv. introdotto dalla L 27.6.1996; in vigore dal 18.4.1997 - BU 1997, 189.
-
-208)
-
 Nota marginale modificata dalla L 13.3.1972; in vigore dal 1.1.1972 - BU 1972, 81.
-
-209)
-Art. modiﬁcato dalla L 19.12.1994; in vigore dal 1.3.1995 - BU 1995, 105; precedente modiﬁca:
-BU 1972, 81.
-210)
-
+Art. modiﬁcato dalla L 19.12.1994; in vigore dal 1.3.1995 - BU 1995, 105; precedente modiﬁca: BU 1972,
 Titolo introdotto dalla L 4.11.1985; in vigore dal 1.11.1986 - BU 1986, 241.
+Art. modiﬁcato dalla L 20.6.2006; in vigore dal 18.8.2006 - BU 2006, 295; precedente modiﬁca: BU 1986,
 
-211)
-Art. modiﬁcato dalla L 20.6.2006; in vigore dal 18.8.2006 - BU 2006, 295; precedente modiﬁca:
-BU 1986, 241.
-212)
-Art. modiﬁcato dalla L 3.11.1997; in vigore dal 1.1.1998 - BU 1997, 565 e BU 1998, 3; introdotto
-dalla L 4.11.1985 - BU 1986, 241.
-213)
-Art. modiﬁcato dalla L 20.6.2006; in vigore dal 18.8.2006 - BU 2006, 295; precedente modiﬁca:
-BU 1986, 241.
-214)
-Art. modiﬁcato dalla L 28.1.2002; in vigore dal 29.3.2002 - BU 2002, 79; introdotto dalla L
+Art. modiﬁcato dalla L 3.11.1997; in vigore dal 1.1.1998 - BU 1997, 565 e BU 1998, 3; introdotto dalla L
 4.11.1985 - BU 1986, 241.
-215)
-
+[214]
+Art. modiﬁcato dalla L 20.6.2006; in vigore dal 18.8.2006 - BU 2006, 295; precedente modiﬁca: BU 1986,
+241.
+[215]
+Art. modiﬁcato dalla L 28.1.2002; in vigore dal 29.3.2002 - BU 2002, 79; introdotto dalla L 4.11.1985 - BU
+1986, 241.
+[216]
 Titolo introdotto dalla L 28.1.1991; in vigore dal 3.5.1991 - BU 1991, 148.
-
-216)
-Art. modiﬁcato dalla L 20.12.2000; in vigore dal 1.4.2001 - BU 2001, 57; introdotto dalla L
-28.1.1991 - BU 1991, 148.
-217)
-
+[217]
+Art. modiﬁcato dalla L 20.12.2000; in vigore dal 1.4.2001 - BU 2001, 57; introdotto dalla L 28.1.1991 - BU
+1991, 148.
+[218]
 Cpv. modificato dalla L 20.6.2006; in vigore dal 18.8.2006 - BU 2006, 295.
-
-218)
-
+[219]
 Titolo modificato dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
-
-219)
-Capitolo introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al
+[220]
+Capitolo introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000 R
+provvisorio - BU 1999, 358).
+[221]
+Nota marginale modiﬁcata dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al
 3.2.2000 R provvisorio - BU 1999, 358).
-220)
-Nota marginale modiﬁcata dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal
-1.1.2000 al 3.2.2000 R provvisorio - BU 1999, 358).
-221)
-Art. modiﬁcato dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 578; precedenti modiﬁche:
-BU 1998, 125; BU 2000, 19; R provvisorio - BU 1999, 358.
-222)
-Nota marginale modiﬁcata dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal
-1.1.2000 al 3.2.2000 R provvisorio - BU 1999, 358).
-
-223)
-Art. modiﬁcato dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al
-3.2.2000 R provvisorio - BU 1999, 358); precedenti modifiche: BU 1973, 201; BU 1978, 25.
-224)
-
+[222]
+Art. modiﬁcato dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 578; precedenti modiﬁche: BU 1998,
+125; BU 2000, 19; R provvisorio - BU 1999, 358.
+[223]
+Nota marginale modiﬁcata dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al
+3.2.2000 R provvisorio - BU 1999, 358).
+[224]
+Art. modiﬁcato dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000 R
+provvisorio - BU 1999, 358); precedenti modifiche: BU 1973, 201; BU 1978, 25.
+[225]
 Cpv. modificato dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 578.
-
-225)
-Art. introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000
-R provvisorio - BU 1999, 358).
-226)
-Art. introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000
-R provvisorio - BU 1999, 358).
-227)
-Art. introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000
-R provvisorio - BU 1999, 358).
-228)
-Art. introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000
-R provvisorio - BU 1999, 358).
-229)
-Art. introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000
-R provvisorio - BU 1999, 358).
-230)
-Art. introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000
-R provvisorio - BU 1999, 358).
-231)
-Capitolo introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al
+[226]
+Art. introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000 R
+provvisorio - BU 1999, 358).
+[227]
+Art. introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000 R
+provvisorio - BU 1999, 358).
+[228]
+Art. introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000 R
+provvisorio - BU 1999, 358).
+[229]
+Art. introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000 R
+provvisorio - BU 1999, 358).
+[230]
+Art. introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000 R
+provvisorio - BU 1999, 358).
+[231]
+Art. introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000 R
+provvisorio - BU 1999, 358).
+[232]
+Capitolo introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000 R
+provvisorio - BU 1999, 358).
+[233]
+Nota marginale modiﬁcata dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al
 3.2.2000 R provvisorio - BU 1999, 358).
-232)
-Nota marginale modiﬁcata dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal
-1.1.2000 al 3.2.2000 R provvisorio - BU 1999, 358).
-233)
-Art. modiﬁcato dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al
-3.2.2000 R provvisorio - BU 1999, 358); precedente modifica: BU 1978, 25.
-234)
+[234]
+Art. modiﬁcato dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000 R
+provvisorio - BU 1999, 358); precedente modifica: BU 1978, 25.
+
+[235]
+[236]
 
 Frase modificata dalla L 28.1.2002; in vigore dal 29.3.2002 - BU 2002, 79.
 
-235)
-Nota marginale modiﬁcata dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal
-1.1.2000 al 3.2.2000 R provvisorio - BU 1999, 358).
-236)
-Art. modiﬁcato dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al
-3.2.2000 R provvisorio - BU 1999, 358); precedente modifica: BU 1975, 313.
-237)
-Art. introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000
-R provvisorio - BU 1999, 358).
-238)
-Nota marginale modiﬁcata dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal
-1.1.2000 al 3.2.2000 R provvisorio - BU 1999, 358).
-239)
-Art. modiﬁcato dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al
+Nota marginale modiﬁcata dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al
 3.2.2000 R provvisorio - BU 1999, 358).
-240)
-Art. introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000
-R provvisorio - BU 1999, 358).
-241)
-Art. introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000
-R provvisorio - BU 1999, 358).
-242)
-Art. introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000
-R provvisorio - BU 1999, 358).
-243)
-Capitolo introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al
+[237]
+Art. modiﬁcato dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000 R
+provvisorio - BU 1999, 358); precedente modifica: BU 1975, 313.
+[238]
+Art. introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000 R
+provvisorio - BU 1999, 358).
+[239]
+Nota marginale modiﬁcata dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al
 3.2.2000 R provvisorio - BU 1999, 358).
-244)
-Nota marginale modiﬁcata dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal
-1.1.2000 al 3.2.2000 R provvisorio - BU 1999, 358).
-
-245)
-Art. modiﬁcato dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al
-3.2.2000 R provvisorio - BU 1999, 358); precedenti modifiche: BU 1978, 25; BU 1997, 47.
-246)
-Capitolo introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al
+[240]
+Art. modiﬁcato dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000 R
+provvisorio - BU 1999, 358).
+[241]
+Art. introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000 R
+provvisorio - BU 1999, 358).
+[242]
+Art. introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000 R
+provvisorio - BU 1999, 358).
+[243]
+Art. introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000 R
+provvisorio - BU 1999, 358).
+[244]
+Capitolo introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000 R
+provvisorio - BU 1999, 358).
+[245]
+Nota marginale modiﬁcata dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al
 3.2.2000 R provvisorio - BU 1999, 358).
-247)
-Nota marginale modiﬁcata dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal
-1.1.2000 al 3.2.2000 R provvisorio - BU 1999, 358).
-248)
-Art. modiﬁcato dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al
-3.2.2000 R provvisorio - BU 1999, 358); introdotto dalla L 30.9.1996 - BU 1997, 47.
-249)
-
+[246]
+Art. modiﬁcato dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000 R
+provvisorio - BU 1999, 358); precedenti modifiche: BU 1978, 25; BU 1997, 47.
+[247]
+Capitolo introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000 R
+provvisorio - BU 1999, 358).
+[248]
+Nota marginale modiﬁcata dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al
+3.2.2000 R provvisorio - BU 1999, 358).
+[249]
+Art. modiﬁcato dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000 R
+provvisorio - BU 1999, 358); introdotto dalla L 30.9.1996 - BU 1997, 47.
+[250]
 Art. introdotto dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 578.
-
-250)
-Art. introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000
-R provvisorio - BU 1999, 358).
-251)
-Art. introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000
-R provvisorio - BU 1999, 358).
-252)
-Capitolo introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al
+[251]
+Art. introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000 R
+provvisorio - BU 1999, 358).
+[252]
+Art. introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000 R
+provvisorio - BU 1999, 358).
+[253]
+Capitolo introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000 R
+provvisorio - BU 1999, 358).
+[254]
+Nota marginale modiﬁcata dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al
 3.2.2000 R provvisorio - BU 1999, 358).
-253)
-Nota marginale modiﬁcata dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal
-1.1.2000 al 3.2.2000 R provvisorio - BU 1999, 358).
-254)
-Art. modiﬁcato dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al
-3.2.2000 R provvisorio - BU 1999, 358).
-255)
-Art. introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000
-R provvisorio - BU 1999, 358).
-256)
-Art. introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000
-R provvisorio - BU 1999, 358).
-257)
-
+[255]
+Art. modiﬁcato dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000 R
+provvisorio - BU 1999, 358).
+[256]
+Art. introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000 R
+provvisorio - BU 1999, 358).
+[257]
+Art. introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000 R
+provvisorio - BU 1999, 358).
+[258]
 Cpv. modificato dalla L 20.12.1977, in vigore dal 1.1.1978 - BU 1978, 25.
-
-258)
-
+[259]
 Cpv. introdotto dalla L 2.11.1987, in vigore dal 1.1.1988 - BU 1987, 343.
-
-259)
-
+[260]
 Art. introdotto dalla L 2.11.1987, in vigore dal 1.1.1988 - BU 1987, 343.
-
-260)
-
+[261]
 Titolo introdotto dalla L 2.11.1987, in vigore dal 1.1.1988 - BU 1987, 343.
 
-261)
+[262]
+[263]
+[264]
+[265]
+[266]
+[267]
+[268]
+[269]
+[270]
+[271]
+[272]
+[273]
+[274]
+[275]
+[276]
+[277]
+[278]
+[279]
+[280]
+[281]
+[282]
+[283]
+[284]
+[285]
+[286]
+[287]
 
 Art. introdotto dalla L 2.11.1987, in vigore dal 22.1.1988 - BU 1988, 64.
-
-262)
-
 Art. introdotto dalla L 2.11.1987, in vigore dal 22.1.1988 - BU 1988, 64.
-
-263)
-
 Art. introdotto dalla L 2.11.1987, in vigore dal 22.1.1988 - BU 1988, 64.
-
-264)
-
 Art. introdotto dalla L 2.11.1987, in vigore dal 22.1.1988 - BU 1988, 64.
-
-265)
-
 Art. introdotto dalla L 2.11.1987, in vigore dal 22.1.1988 - BU 1988, 64.
-
-266)
-
 Art. introdotto dalla L 2.11.1987, in vigore dal 22.1.1988 - BU 1988, 64.
-
-267)
-
 Art. introdotto dalla L 2.11.1987, in vigore dal 22.1.1988 - BU 1988, 64.
-
-268)
-
 Numerazione del titolo modificata dalla L 2.11.1987, in vigore dal 1.1.1988 - BU 1987, 343.
-
-269)
-
 Numerazione del titolo modificata dalla L 2.11.1987, in vigore dal 1.1.1988 - BU 1987, 343.
-
-270)
-
 Art. modificato dalla L 25.3.1975, in vigore dal 1.1.1976 - BU 1975, 313.
-
-271)
-
 Cpv. modificato dalla L 2.11.1987, in vigore dal 1.1.1988 - BU 1987, 343.
-
-272)
-
 Numerazione del titolo modificata dalla L 2.11.1987, in vigore dal 1.1.1988 - BU 1987, 343.
-
-273)
-
 Numerazione del titolo modificata dalla L 2.11.1987, in vigore dal 1.1.1988 - BU 1987, 343.
-
-274)
-
 Numerazione del titolo modificata dalla L 2.11.1987, in vigore dal 1.1.1988 - BU 1987, 343.
-
-275)
-
 Numerazione del titolo modificata dalla L 2.11.1987, in vigore dal 1.1.1988 - BU 1987, 343.
-
-276)
-
 Lett. modificata dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 578.
-
-277)
-
 Cpv. modificato dalla L 4.12.1995; in vigore dal 16.1.1996 - BU 1996, 15.
-
-278)
-
 Cpv. modificato dalla L 4.12.1995; in vigore dal 16.1.1996 - BU 1996, 15.
-
-279)
-
 Cpv. abrogato dalla L 4.12.1995; in vigore dal 16.1.1996 - BU 1996, 15.
-
-280)
-
 Numerazione del titolo modificata dalla L 2.11.1987, in vigore dal 1.1.1988 - BU 1987, 343.
-
-281)
-
 Art. introdotto dalla L 20.12.2000; in vigore dal 1.4.2001 - BU 2001, 57.
-
-282)
-
 Art. introdotto dalla L 25.3.1975, in vigore dal 1.1.1976 - BU 1975, 313.
-
-283)
-
 Cpv. introdotto dalla L 9.11.1992; in vigore dal 1.7.1993 - BU 1993, 25.
-
-284)
-
 Cpv. modificato dalla L 25.3.1975; in vigore dal 1.1.1976 - BU 1975, 313.
-
-285)
-
 Sottotitolo modificato dalla L 28.1.1991; in vigore dall’8.3.1991 - BU 1991, 69.
 
-286)
-Art. modiﬁcato dalla L 8.10.2003; in vigore dal 1.1.2004 - BU 2003, 441; precedente
-abrogazione della lett. b): BU 2002, 79.
-287)
-
+Art. modiﬁcato dalla L 8.10.2003; in vigore dal 1.1.2004 - BU 2003, 441; precedente abrogazione della lett.
+b): BU 2002, 79.
+[288]
 Art. introdotto dalla L 28.1.1991; in vigore dall’8.3.1991 - BU 1991, 69.
-
-288)
-
+[289]
 Capitolo introdotto dalla L 28.1.1991; in vigore dall’8.3.1991 - BU 1991, 69.
-
-289)
-
+[290]
 Nota marginale modificata dalla L 20.4.1993; in vigore dal 28.5.1993 - BU 1993, 226.
-
-290)
-
+[291]
 Art. modificato dalla L 28.1.1991; in vigore dall’8.3.1991 - BU 1991, 69.
-
-291)
-
+[292]
 Cpv. introdotto dalla L 20.4.1993; in vigore dal 28.5.1993 - BU 1993, 226.
-
-292)
-Art. modiﬁcato dalla L 20.4.1993; in vigore dal 28.5.1993 - BU 1993, 226; precedente modiﬁca:
-BU 1991, 69.
-293)
-
+[293]
+Art. modiﬁcato dalla L 20.4.1993; in vigore dal 28.5.1993 - BU 1993, 226; precedente modiﬁca: BU 1991,
+69.
+[294]
 Art. modificato dalla L 28.1.1991; in vigore dall’8.3.1991 - BU 1991, 69.
-
-294)
-Numero dell’ art. modiﬁcato dalla L 20.4.1993; in vigore dal 28.5.1993 - BU 1993, 226;
-introdotto il 28.1.1991 - BU 1991, 69.
-295)
-
+[295]
+Numero dell’ art. modiﬁcato dalla L 20.4.1993; in vigore dal 28.5.1993 - BU 1993, 226; introdotto il
+28.1.1991 - BU 1991, 69.
+[296]
 Art. introdotto dalla L 20.4.1993; in vigore dal 28.5.1993 - BU 1993, 226.
-
-296)
-
+[297]
 Art. introdotto dalla L 20.4.1993; in vigore dal 28.5.1993 - BU 1993, 226.
-
-297)
-
+[298]
 Capitolo introdotto dalla L 28.1.1991; in vigore dall’8.3.1991 - BU 1991, 69.
+[299]
+Numero dell’art. modiﬁcato dalla L 20.4.1993; in vigore dal 28.5.1993 - BU 1993, 226; introdotto il 28.1.1991
 
-298)
-Numero dell’art. modiﬁcato dalla L 20.4.1993; in vigore dal 28.5.1993 - BU 1993, 226; introdotto
-il 28.1.1991 - BU 1991, 69.
-299)
-Cpv. modiﬁcato dalla L 20.4.1993; in vigore dal 28.5.1993 - BU 1993, 226; introdotto il
-28.1.1991 - BU 1991, 69.
-300)
-
-Cpv. modiﬁcato dalla L 20.4.1993; in vigore dal 28.5.1993 - BU 1993, 226; introdotto il
-
-28.1.1991 - BU 1991, 69.
-301)
-
+- BU 1991, 69.
+[300]
+Cpv. modiﬁcato dalla L 20.4.1993; in vigore dal 28.5.1993 - BU 1993, 226; introdotto il 28.1.1991 - BU 1991,
+69.
+[301]
+Cpv. modiﬁcato dalla L 20.4.1993; in vigore dal 28.5.1993 - BU 1993, 226; introdotto il 28.1.1991 - BU 1991,
+69.
+[302]
 Art. introdotto dalla L 10.5.2006; in vigore dal 14.7.2006 - BU 2006, 232 e 279.
-
-302)
-
+[303]
 Art. introdotto dalla L 2.11.1987; in vigore dal 1.1.1988 - BU 1987, 343.
-
-303)
-Art. modiﬁcato dalla L 25.6.2001; in vigore dal 1.10.2001 - BU 2001, 279; precedenti modiﬁche:
-BU 1985, 197; BU 2001, 57.
-304)
-Art. introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000
-R provvisorio - BU 1999, 358).
-305)
-
+[304]
+Art. modiﬁcato dalla L 25.6.2001; in vigore dal 1.10.2001 - BU 2001, 279; precedenti modiﬁche: BU 1985,
+197; BU 2001, 57.
+[305]
+Art. introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 19 (dal 1.1.2000 al 3.2.2000 R
+provvisorio - BU 1999, 358).
+[306]
 Art. introdotto dalla L 24.6.2002; in vigore dal 1.1.2003 - BU 2002, 306.
-
-306)
-
+[307]
 Entrata in vigore: 1 gennaio 1972 - BU 1971, 267.
