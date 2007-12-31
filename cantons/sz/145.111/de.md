@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "145.111"
 title: "Vollzugsverordnung zur Personal- und Besoldungsverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/83017/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/83024/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16814"
 format: "pdf"
 ---
@@ -14,51 +14,38 @@ Vollzugsverordnung zur Personal- und Besoldungsverordnung
 
 1
 
-(Vom 3. Dezember 1991)
+(Vom 4. Dezember 2007)
 
 Der Regierungsrat des Kantons Schwyz,
-gestützt auf § 67 der Personal- und Besoldungsverordnung vom 26. Juni 1991,
-
-2
+gestützt auf § 67 der Personal- und Besoldungsverordnung vom 26. Juni 1991,2
 
 beschliesst:
-
 I. Allgemeine Bestimmungen
 §1
 
 Geltungsbereich
 
 1
-
-Diese Vollzugsverordnung gilt für alle Mitarbeiter des Kantons, soweit die Personal- und Besoldungsverordnung angewendet wird.
+Diese Vollzugsverordnung gilt für alle Mitarbeiterinnen und Mitarbeiter des
+Kantons, soweit die Personal- und Besoldungsverordnung angewendet wird.
 2
 Vorbehalten bleiben besondere Verordnungen für einzelne Personalgruppen.
+
 §2
 
-Gleichstellung
+Nebenamtliche Mitarbeiterinnen und Mitarbeiter
 
-Begriffe wie Mitarbeiter, Beamte und Angestellte beziehen sich in gleicher Weise
-auf Männer und Frauen.
+Für Aufgaben, die ausserhalb der engeren Verwaltungs-, Anstalts- und Gerichtsorganisation nebenberuflich erfüllt werden können und die nicht an einen bestimmten Beschäftigungsgrad gebunden sind, werden nebenamtliche Mitarbeiterinnen und Mitarbeiter eingesetzt.
 §3
-
-3
-
-§4
-
-Nebenämter
-
-Aufgaben, die ausserhalb der engeren Verwaltungs-, Anstalts- und Gerichtsorganisation nebenberuflich erfüllt werden können und die nicht an einen bestimmten Beschäftigungsgrad gebunden sind, werden von nebenamtlichen Mitarbeitern wahrgenommen.
-§5
-
-4
 
 Stellenplan
 
 1
-
-In den Stellenplan werden die Stellen von Beamten und Angestellten aufgenommen, die von der Gesetzgebung vorgeschrieben werden, die vom Regierungsrat bewilligt werden oder die von den Gerichten angefordert werden. Ausgenommen sind Stellen, die nur vorübergehend besetzt werden oder die mit einem
-Beschäftigungsgrad versehen werden, der die Hälfte der Normalarbeitszeit nicht
-erreicht.
+In den Stellenplan werden die Stellen von Beamtinnen und Beamten sowie
+Angestellten aufgenommen, die von der Gesetzgebung vorgeschrieben, vom
+Regierungsrat bewilligt oder von den Gerichten angefordert werden. Ausgenommen sind:
+a) Stellen, die während weniger als drei Monaten besetzt werden;
+b) Stellen für Praktikantinnen und Praktikanten sowie für Lehrlinge.
 2
 Der Stellenplan verzeichnet ausserdem:
 a) die Zuordnung der Stellen zu den Departementen, Anstalten, Gerichten und
@@ -66,1171 +53,1098 @@ zur Staatskanzlei;
 b) die Einreihung der Stellen nach dem Einreihungsplan (Anhang);
 c) den bewilligten Beschäftigungsgrad jeder Stelle.
 3
-Im Stellenplan wird die Besetzung der Stellen mit den jeweiligen Stelleninhabern und ihrem Beschäftigungsgrad laufend nachgeführt.
-SRSZ 1.2.2007
+Im Stellenplan wird laufend nachgeführt, wer die Stellen mit welchem Beschäftigungsgrad besetzt.
+
+II. Organisation
+§4
+
+Anstellungsbehörde
+
+1
+Anstellungsbehörde sind:
+a) der Regierungsrat bei Führungskräften I und II gemäss Einreihungsplan;
+
+SRSZ 1.2.2009
 
 1
 
 145.111
-II. Organisation
-§6
-
-5
+b) die Departemente bei Führungskräften III und Mitarbeiterinnen und Mitarbeitern ab Lohnklasse 23 gemäss Einreihungsplan;
+c) die Ämter bei den übrigen Mitarbeiterinnen und Mitarbeitern.
+2
+Sie entscheiden in ihrer Eigenschaft als Anstellungsbehörde über:
+a) die Besetzung offener Stellen (§ 5 PBV);
+b) die Begründung des Arbeitsverhältnisses (§ 13 PBV);
+c) die Verlängerung der Probezeit (§ 17 Abs. 2 PBV);
+d) die Änderung des Arbeitsverhältnisses (§ 18 PBV);
+e) die Bewilligung von Teilzeitarbeit (§ 34 PBV);
+f) die Wohnsitzpflicht (§ 38 PBV);
+g) die Einreihung, die Einweisung und die Neueinreihung (§§ 44 Abs. 2, 45,
+46 und 46a PBV).
+3
+Vorbehalten bleiben das Wahlrecht des Kantonsrates und die Befugnisse der
+Gerichte und Anstalten nach der Gesetzgebung. Soweit keine andere Regelung
+gilt, sind die selbstständigen Anstalten den Departementen gleichgestellt.
+§5
 
 Regierungsrat
 
-1
-
 Der Regierungsrat übt die Aufsicht über das Personalwesen aus und erlässt die
-Vollzugsvorschriften, Weisungen und personalrechtlichen Verfügungen.
+Vollzugsvorschriften, Weisungen und personalrechtlichen Beschlüsse.
 2
-Er beschliesst insbesondere über:
-a) die Begründung der Arbeitsverhältnisse der Angestellten;
-b) die Änderung und Beendigung der Arbeitsverhältnisse der Angestellten;
-c) die Gewährung von besoldetem Urlaub im öffentlichen Interesse;
-d) die Gewährung von Rechtsschutz;
-e) die Bewilligung von Nebenbeschäftigungen;
-f) den Stellenplan, den Einreihungsplan und die Einreihung der Stellen in die
-Lohnklassen;
-g) die Einzeleinweisung in die Lohnklassen und Lohnstufen;
-h) die Beförderung in den Lohnklassen und Lohnstufen;
-i) den Teuerungsausgleich;
-k) die Gewährung von Leistungszulagen und ausserordentlichen Zulagen;
-l) die Festsetzung von Überbrückungsrenten;
-m) die Festsetzung von Abfindungen und Entschädigungen;
-n) die Vergütung von Verbesserungsvorschlägen;
-o) die Erteilung eines Verweises.
+Er beschliesst insbesondere über
+a) den Stellenplan und den Einreihungsplan (§§ 4 und 44 PBV);
+b) die Einreihung, Einweisung und Beförderung der Beamtinnen und Beamten
+(§ 7 Abs. 2 PBV);
+c) die Festsetzung von Überbrückungsrenten (§ 21e PBV);
+d) die Festsetzung von Abfindungen und Entschädigungen (§ 21g PBV);
+e) die Gewährung von Rechtsschutz (§ 27 Abs. 2 PBV);
+f) die Anerkennung als Kadermitarbeiterin oder Kadermitarbeiter (§ 43 Abs. 2
+PBV);
+g) die Beförderung von Führungskräften I und II gemäss Einreihungsplan (§ 47
+PBV);
+h) den Teuerungsausgleich (§ 48 PBV);
+i) die Gewährung von Leistungszulagen, Arbeitsmarktzulagen und Funktionszulagen (§§ 50, 52 und 52a PBV).
 3
-Vorbehalten bleiben das Wahlrecht des Kantonsrates und die Befugnisse der
-Gerichte nach der Gesetzgebung.
+Der Regierungsrat vertritt den Kanton im Klageverfahren vor dem Verwaltungsgericht (§ 62 PBV).
+1
+
+§6
+
+Departemente
+
+Den Departementen obliegt die Vorbereitung der Stellenplanung.
+Sie entscheiden über
+a) die Beendigung des Arbeitsverhältnisses (§ 18 PBV);
+b) die Versetzung in den vorzeitigen Ruhestand (§ 21d PBV);
+c) die Erteilung eines Verweises (§ 30a PBV);
+d) die Bewilligung einer Nebenbeschäftigung (§ 39 PBV);
+e) die Beförderungen, die nicht dem Regierungsrat vorbehalten sind.
+1
+2
+
+2
+
+145.111
 §7
-
-6
-
-Personaldelegation
-
-1
-
-Der Regierungsrat bestellt eine Personaldelegation, die vom Vorsteher des
-Finanzdepartementes geleitet wird und der zwei weitere Mitglieder des Regierungsrates angehören.
-2
-Die Personaldelegation wirkt auf eine rechtsgleiche und leistungsgerechte
-Besoldung und Beförderung der Mitarbeiter hin.
-3
-Sie nimmt zu folgenden Anträgen an den Regierungsrat Stellung:
-a) die Beförderung in den Lohnklassen und Lohnstufen;
-b) die Gewährung von Leistungszulagen und ausserordentlichen Zulagen.
-§8
-1
-
-7
 
 Finanzdepartement
 
+1
 Das Finanzdepartement bearbeitet die allgemeinen Personalfragen des Kantons.
+2
 Seine Aufgaben sind insbesondere:
 a) die Entwicklung von personalpolitischen Grundsätzen;
 b) die Vorbereitung der Gesetzgebung im Personalbereich;
 c) die Vorbereitung von personalrechtlichen Erlassen und Weisungen des Regierungsrates;
-d) die Koordination der Personalplanung;
-e) die Zusammenarbeit mit den Personalorganisationen der Verwaltung.
-3
-Dem Finanzdepartement ist das Amt für Personal und Informatik unterstellt.
-2
+d) die Zusammenarbeit mit den Personalorganisationen der Verwaltung.
 
-2
+§8
 
-145.111
-§9
-
-8
-
-Departemente und Gerichte
-
-1
-
-Die Departemente und Gerichte sind für die Rekrutierung, den Einsatz und die
-Führung ihrer Mitarbeiter zuständig.
-2
-Ihre Aufgaben sind insbesondere:
-a) die Vorbereitung der Stellenplanung;
-b) die Vorbereitung von Anträgen in Bezug auf die Begründung, die Änderung
-und die Beendigung von Arbeitsverhältnissen, die dem Regierungsrat als Anstellungsbehörde zu stellen sind;
-c) die Begründung, die Änderung und die Beendigung von Arbeitsverhältnissen
-von Auszubildenden sowie von Angestellten, die in einem befristeten Arbeitsverhältnis oder während weniger als der Hälfte der Normalarbeitszeit tätig
-sind;
-d) die Mitarbeiterbeurteilung;
-e) die Vorbereitung der Beförderung in den Lohnklassen und Lohnstufen sowie
-der Gewährung von Leistungszulagen und ausserordentlichen Zulagen;
-f) die Gewährung von unbesoldetem Urlaub und die Umwandlung des Dienstaltersgeschenkes in besoldeten Urlaub;
-g) die fachspezifische Fortbildung der Mitarbeiter.
-3
-Vorbehalten bleiben die besonderen Aufgaben der Anstalten und die weitergehenden Befugnisse der Gerichte nach der Gesetzgebung.
-§ 10
-
-9
-
-Amt für Personal und Informatik
+Personalamt
 a) Aufgaben
 
 1
-
-Das Amt für Personal und Informatik betreut das Personalwesen des Kantons.
-Es führt das Sekretariat der Personaldelegation, unterstützt das Finanzdepartement in allgemeinen Personalfragen und erfüllt weitere Aufgaben, die nicht in
-die Zuständigkeit einer anderen Stelle fallen.
+Das Personalamt betreut das Personalwesen des Kantons. Es unterstützt das
+Finanzdepartement in allgemeinen Personalfragen und erfüllt weitere Aufgaben,
+die nicht in die Zuständigkeit einer anderen Stelle fallen.
 2
 Seine Aufgaben sind insbesondere:
 a) die Unterstützung der mit der Personalführung beauftragten Stellen durch
 Information, Beratung und die Mithilfe bei Personalentscheiden;
-b) die Information und Beratung der Mitarbeiter;
-c) die Führung des Stellenplans nach den Beschlüssen des Regierungsrates;
-d) die Abgabe von Mitberichten vor personalrechtlichen Entscheiden;
+b) die Information und Beratung der Mitarbeiterinnen und Mitarbeiter;
+c) die Führung des Stellenplans nach den Beschlüssen des Regierungsrates
+und die Koordination der Stellenplanung;
+d) die Durchführung der öffentlichen Ausschreibung;
 e) die Koordination der Mitarbeiterbeurteilung und des Vorschlagswesens;
-f) die Organisation und Durchführung der allgemeinen Fortbildung der Mitarbeiter;
-g) das Erfassen, Auswerten und Speichern der Daten über die Arbeitsverhältnisse der Mitarbeiter;
+f) die Organisation des Meldewesens;
+g) das Erfassen, Auswerten und Speichern der Daten über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter sowie die Führung und Archivierung der Personaldossiers;
 h) die Organisation des Lehrlingswesens;
-i) die Lohn- und Versicherungsverwaltung sowie die Ausfertigung aller lohnwirksamen Personalentscheide.
-k) die Ausfertigung von Verträgen, wenn Arbeitsverhältnisse begründet oder
-geändert werden.
-§ 11
+i) die Lohn- und Versicherungsverwaltung sowie die Ausfertigung aller lohnwirksamen Personalentscheide;
+j) die Ausfertigung von Verträgen zur Begründung, Änderung oder Beendigung
+von Arbeitsverhältnissen sowie von Arbeitszeugnissen.
+3
+Die Mitarbeiterinnen und Mitarbeiter sowie die Anstellungsbehörden erteilen
+dem Personalamt alle Auskünfte, die für seine Aufgabenerfüllung erforderlich
+sind.
 
-10
+§9
 
-b) Information
+b) Mitberichte
 
+Das Personalamt wirkt auf einen rechtsgleichen Vollzug der Personalvorschriften hin.
+2
+Die Anstellungsbehörden holen vor folgenden personalrechtlichen Entscheiden
+den Mitbericht des Personalamtes ein:
+a) Schaffung neuer Stellen;
+b) Begründung, Änderung und Beendigung von Arbeitsverhältnissen;
+c) Erst- und Neueinreihung in den Lohnklassen und Beförderung in den Lohnstufen und Bandbreitenbereichen;
 1
 
-Die Anstellungsbehörden, Departemente, Anstalten und Mitarbeiter haben dem
-Amt für Personal und Informatik alle Auskünfte zu erteilen, die für seine Aufgabenerfüllung erforderlich sind.
-
-SRSZ 1.2.2007
+SRSZ 1.2.2009
 
 3
 
 145.111
-2
-
-Das Amt für Personal und Informatik darf mit den Departementen, Anstalten
-und Gerichten und mit den Stellen, die mit der Personalführung beauftragt sind,
-direkt verkehren.
-3
-Das Amt für Personal und Informatik organisiert das Meldewesen.
-§ 12
-
-11
-
-c) Mitwirkung
-
-1
-
-Das Amt für Personal und Informatik unterstützt die Departemente, Anstalten
-und Gerichte bei der Suche und Rekrutierung von geeigneten Mitarbeitern.
-2
-Das Amt für Personal und Informatik führt die öffentliche Ausschreibung durch
-und begleitet das Auswahlverfahren von Führungskräften.
-§ 13
-
-12
-
-d) Mitberichte
-
-1
-
-Die Departemente und Anstalten holen vor folgenden personalrechtlichen Entscheiden den Mitbericht des Amtes für Personal und Informatik ein:
-a) Schaffung neuer Stellen;
-b) Anstellung sowie Einreihung, Einzeleinweisung und Beförderung von Mitarbeitern in der Besoldung;
-c) Änderung und Beendigung von Arbeitsverhältnissen;
 d) Festsetzung von Überbrückungsrenten sowie Gewährung von Abfindungen
 und Entschädigungen;
 e) Gewährung von besoldetem Urlaub und Beteiligung an Weiterbildungskosten;
 f) Vergütung von Überstunden und von nicht bezogenen Ferien.
-2
-Das Amt für Personal und Informatik wirkt auf einen rechtsgleichen und leistungsgerechten Vollzug der Personalvorschriften hin.
-§ 14
-
-13
-
+3
+Weicht der Mitbericht des Personalamts vom Antrag eines Amtes ab und
+kommt keine Einigung zustande, obliegt die Antragstellung dem Departement.
+4
+Weicht der Mitbericht des Personalamts vom Antrag eines Departements ab
+und kommt keine Einigung zustande, entscheidet der Regierungsrat.
 III. Arbeitszeit
-§ 15
+§ 10
 
-Allgemeine wöchentliche Arbeitszeit
+Normalarbeitszeit
 
 1
-
 Die wöchentliche Normalarbeitszeit von 42 Stunden im Jahresdurchschnitt
 wird erreicht durch eine tägliche Arbeitszeit von 8 Stunden 35 Minuten und den
 Bezug von fünf arbeitsfreien Tagen pro Jahr.
 2
-Der Bezug der fünf arbeitsfreien Tage pro Jahr ist mit dem Vorgesetzten zu
-vereinbaren.
-§ 15a
-1
+Der Bezug der fünf arbeitsfreien Tage pro Jahr ist mit dem oder der Vorgesetzten zu vereinbaren.
 
-14
+§ 11
 
 Jahresarbeitszeit
 
-Die Vorsteher der Departemente, Ämter, Dienststellen und Anstalten sowie die
-Gerichtspräsidenten können mit dem Mitarbeiter von der Normalarbeitszeit
-abweichende Arbeitszeiten unter Einhaltung der Jahresarbeitszeit vereinbaren.
-2
-Vereinbarungen, die von Vorstehern von Ämtern, Dienststellen und Anstalten
-abgeschlossen worden sind, bedürfen der Genehmigung des zuständigen Departementsvorstehers.
-4
-
-145.111
-§ 16
-
-15
+Die Anstellungsbehörden können mit dem Mitarbeiter oder der Mitarbeiterin von
+der Normalarbeitszeit abweichende Arbeitszeiten unter Einhaltung der Jahresarbeitszeit vereinbaren.
+§ 12
 
 Allgemeine tägliche Arbeitszeit
 
 1
-
-Die Arbeit wird von Montag bis Freitag während der Block- und der Gleitzeit
-geleistet.
+Die Arbeit wird grundsätzlich von Montag bis Freitag während der Block- und
+der Gleitzeit geleistet.
+2
 Zur Arbeitszeit zählt eine Pause von fünfzehn Minuten pro Halbtag.
 3
 Der Regierungsrat regelt die Einzelheiten.
-2
 
-§ 17
-
-16
+§ 13
 
 Wahl der persönlichen Arbeitszeit
 
 1
-
-Der Mitarbeiter wählt seine Arbeitszeit im Rahmen der allgemeinen täglichen
-Arbeitszeit.
+Die Mitarbeiterinnen und Mitarbeiter wählen ihre Arbeitszeit im Rahmen der
+allgemeinen täglichen Arbeitszeit.
 2
 Die Wahlfreiheit wird durch folgende Bestimmungen eingeschränkt:
 a) die Arbeitszeit muss die gesamte Blockzeit umfassen;
 b) die Mittagspause beträgt mindestens 30 Minuten;
 c) betriebsnotwendige Regelungen bleiben vorbehalten.
-§ 18
+
+§ 14
 
 Arbeitsfreie Tage
 
 Arbeitsfrei sind:
 a) Samstage und Sonntage;
+4
+
+145.111
 b) Neujahr, Dreikönige, St. Josef, Karfreitag, Ostermontag, Pfingstmontag,
 Auffahrt, Fronleichnam, 1. August, Maria Himmelfahrt, Allerheiligen, Maria
-Empfängnis, Weihnachten, Stephanstag, Patroziniumsfest am Arbeitsort;
+Empfängnis, Weihnachten, Stefanstag, von der Gemeindeversammlung bezeichneter Feiertag am Arbeitsort;
 c) Nachmittag des Schmutzigen Donnerstags, Nachmittag des 24. Dezembers,
 Nachmittag des 31. Dezembers.
-§ 19
-
-17
+§ 15
 
 Unregelmässige Arbeitszeit
 
+Für Mitarbeiterinnen und Mitarbeiter, die aus dienstlichen Gründen unregelmässige Arbeitszeit zu leisten haben, gelten die §§ 12 bis 14 nicht.
+2
+Die persönliche Arbeitszeit dieser Mitarbeiterinnen und Mitarbeiter richtet sich
+nach den Einsatzplänen. Sie haben Anspruch auf regelmässige Freitage, insbesondere auf mindestens zwei arbeitsfreie Wochenenden pro Monat.
+3
+Die jährliche Soll-Arbeitszeit ist auch für die Mitarbeiterinnen und Mitarbeiter
+mit unregelmässiger Arbeitszeit massgebend.
 1
 
-Für Mitarbeiter, die aus dienstlichen Gründen unregelmässige Arbeitszeit zu
-leisten haben, gelten die §§ 16 bis 18 nicht.
-2
-Die persönliche Arbeitszeit dieser Mitarbeiter richtet sich nach den Dienstplänen. Sie haben Anspruch auf regelmässige Freitage, insbesondere auf mindestens zwei arbeitsfreie Wochenende pro Monat.
-3
-Das Amt für Personal und Informatik errechnet unter Berücksichtigung der allgemeinen wöchentlichen Arbeitszeit und der arbeitsfreien Tage die jährliche
-Soll-Arbeitszeit. Sie ist auch für die Mitarbeiter mit unregelmässiger Arbeitszeit
-massgebend.
-§ 20
+§ 16
 
 Teilzeitarbeit
 
+Die Vorschriften über die Arbeitszeit sind auf Mitarbeiterinnen und Mitarbeiter,
+die Teilzeitarbeit leisten, sinngemäss anzuwenden.
+2
+Die Mitarbeiterinnen und Mitarbeiter mit regelmässiger Teilzeitarbeit leisten
+den ihrem Beschäftigungsgrad entsprechenden Teil der jährlichen SollArbeitszeit.
 1
 
-Die Vorschriften über die Arbeitszeit sind auf Mitarbeiter, die Teilzeitarbeit
-leisten, sinngemäss anzuwenden.
-2
-Die Mitarbeiter mit regelmässiger Teilzeitarbeit leisten den ihrem Beschäftigungsgrad entsprechenden Teil der jährlichen Soll-Arbeitszeit nach § 19 Abs. 3.
-§ 21
+§ 17
 
 Überstunden
 a) Grundsätze
 
 1
-
-Als Überstunden zählt die Arbeitszeit, die auf ausdrückliche Anordnung des
-Vorgesetzten über die persönliche Arbeitsverpflichtung hinaus geleistet wird.
-
-SRSZ 1.2.2007
-
-5
-
-145.111
+Als Überstunden zählt die Arbeitszeit, die auf schriftliche Anordnung der oder
+des Vorgesetzten über die persönliche Arbeitsverpflichtung hinaus geleistet wird.
 2
-
 Die Überstunden sind durch Freizeit im gleichen Ausmass auszugleichen,
 sobald es aus betrieblichen Gründen möglich ist.
 3
-Ist eine Kompensation innerhalb eines Jahres aus betrieblichen Gründen ausgeschlossen, entscheiden die Departementsvorsteher oder die Gerichtspräsidenten über einen späteren Ausgleich oder über die Vergütung.
-§ 22
+Ist eine Kompensation innerhalb eines Jahres aus betrieblichen Gründen ausgeschlossen, entscheidet die Departementsvorsteherin oder der Departementsvorsteher über einen späteren Ausgleich oder über die Vergütung. Bei den Gerichten entscheidet darüber die Gerichtspräsidentin oder der Gerichtspräsident.
+
+§ 18
 
 b) Ausnahmen
 
-Mitarbeiter, die in den Lohnklassen 23 bis 29 eingereiht sind, haben einen
-Kompensations- oder Vergütungsanspruch, soweit ihre Überstunden im Monatsdurchschnitt zehn Stunden übersteigen.
-§ 23
+Mitarbeiterinnen und Mitarbeiter, die in den Kaderlohnklassen oder in den Lohnklassen 23 bis 29 eingereiht sind, haben einen Kompensations- oder Vergütungsanspruch, soweit ihre Überstunden im Monatsdurchschnitt zehn Stunden
+übersteigen.
+§ 19
 
 Arbeitszeitkontrolle
 
 Der Regierungsrat erteilt Weisung über die Arbeitszeitkontrolle.
-§ 24
+SRSZ 1.2.2009
 
-18
+5
+
+145.111
+§ 20
 
 Arbeitsverhinderung
 a) Meldung
 
-1
-
-Ist ein Mitarbeiter wegen Krankheit oder Unfall arbeitsunfähig, hat er seine
-Arbeitsverhinderung und die Wiederaufnahme der Arbeit seinem Vorgesetzten zu
-melden.
+Bei Arbeitsunfähigkeit wegen Krankheit oder Unfall haben die Mitarbeiterinnen
+und Mitarbeiter ihre Arbeitsverhinderung und die Wiedererlangung der Arbeitsfähigkeit der oder dem Vorgesetzten zu melden.
 2
-Dauert die Arbeitsverhinderung länger als fünf Arbeitstage, hat der Mitarbeiter
-dem Vorgesetzten ein Arztzeugnis einzureichen.
+Dauert die Arbeitsverhinderung länger als fünf Arbeitstage, haben sie der oder
+dem Vorgesetzten ein Arztzeugnis einzureichen. Die oder der Vorgesetzte leitet
+das Arztzeugnis an das Personalamt weiter.
 3
-Dauert die Arbeitsverhinderung längere Zeit, darf über das Amt für Personal
-und Informatik ein Arztzeugnis angefordert oder eine vertrauensärztliche Untersuchung verlangt werden.
-§ 25
-
-19
-
-b) Besoldung
-
+Dauert die Arbeitsverhinderung länger als 30 Tage, kann das Personalamt eine
+vertrauensärztliche Untersuchung verlangen.
 1
 
-Der Mitarbeiter hat im Umfang seiner Arbeitsunfähigkeit Anspruch auf einen
-besoldeten Urlaub.
-Der unbefristet angestellte Mitarbeiter hat im Umfang seiner Arbeitsunfähigkeit
-Anspruch auf Lohnfortzahlung während zwölf Monaten, der befristet angestellte
-Mitarbeiter während eines Viertels der vertraglichen Dauer des Arbeitsverhältnisses. Der Kanton tritt im Rahmen dieser Lohnfortzahlung in die Ansprüche des
-Mitarbeiters gegenüber haftpflichtigen Dritten und der Sozialversicherungen ein.
+§ 21
+
+b) Lohnfortzahlung
+
+Im unbefristeten Arbeitsverhältnis besteht während der Dauer und im Umfang
+der Arbeitsunfähigkeit Anspruch auf Lohnfortzahlung während höchstens zwei
+Jahren. Die Lohnfortzahlung umfasst während des ersten Jahres der Arbeitsverhinderung 100 % und während des zweiten Jahres 80 % der Besoldung.
+2
+Im befristeten Arbeitsverhältnis besteht während der Dauer und im Umfang der
+Arbeitsunfähigkeit Anspruch auf Lohnfortzahlung während höchstens eines
+Viertels der vertraglichen Dauer des Arbeitsverhältnisses, längstens jedoch bis
+zum Ende des befristeten Arbeitsvertrages. Die Lohnfortzahlung umfasst 100 %
+der Besoldung.
 3
-Ist nach Ende der Lohnfortzahlung über die Ansprüche gegenüber den Sozialversicherungen noch nicht rechtskräftig entschieden, kann der Regierungsrat
-dem Mitarbeiter gegen schriftliche Abtretung dieser Ansprüche angemessene
-Vorschüsse ausrichten. Ein nach Verrechnung mit den abgetretenen Sozialversicherungsleistungen verbleibender Fehlbetrag hat der Mitarbeiter dem Kanton
-zurückzuerstatten.
-2
-
-§ 26
+Bei Eintritt der Arbeitsunfähigkeit während der Probezeit besteht ein Anspruch
+auf Lohnfortzahlung während höchstens der Dauer der Probezeit. Die Lohnfortzahlung umfasst 100 % der Besoldung.
 1
 
-c) Unfallversicherung
+§ 22
 
-Die Mitarbeiter werden nach den Vorschriften des Bundesgesetzes über die
-Unfallversicherung (UVG) gegen Berufs- und Nichtberufsunfälle und gegen
-Berufskrankheiten versichert.
+c) Teil- und volle Arbeitsleistungen
+
+Teilarbeitsleistungen verlängern die Anspruchsfrist nicht.
+Nach voller Arbeitsleistung während zwölf zusammenhängenden Monaten wird
+ein neuer Anspruch auf Lohnfortzahlung begründet. Bei einem kürzeren Arbeitseinsatz entsteht nur dann ein neuer Anspruch, wenn die erneute Arbeitsverhinderung eine andere Ursache hat.
+3
+In Härtefällen kann der Regierungsrat die Anspruchsfrist verlängern.
+1
 2
-Die Prämien gehen zulasten des Kantons.
+
+§ 23
+
+d) Abtretung und Kürzung
+
+Allfällige Leistungen der Sozialversicherungen oder von haftpflichtigen Dritten
+sowie Einkünfte aus einem Ersatzerwerb fallen im Rahmen der Lohnfortzahlung
+dem Kanton zu. Dieser kann verlangen, dass ihm Leistungen der Sozialversicherungen direkt ausbezahlt werden.
+2
+Ist die Arbeitsunfähigkeit absichtlich oder grobfahrlässig verschuldet, kann der
+Regierungsrat den Anspruch kürzen.
+1
+
+§ 24
+
+e) Unfallversicherung
+
+Die Mitarbeiterinnen und Mitarbeiter werden nach den Vorschriften des Bundesgesetzes über die Unfallversicherung (UVG)3 gegen Berufs- und Nichtberufsunfälle und gegen Berufskrankheiten versichert.
+1
+
 6
 
 145.111
-IV. Ferien
-§ 27
-
-20
-
-Anspruch
-
-1
-
-Für den Ferienanspruch ist das Kalenderjahr massgebend, in dem das Altersjahr erfüllt wird.
+Die Prämien gehen zu Lasten des Kantons. Die Prämien für die Versicherung
+von Nichtberufsunfällen können teilweise auf die Mitarbeiterinnen und Mitarbeiter überwälzt werden.
+3
+Der Regierungsrat regelt die Einzelheiten.
 2
-Lehrlinge und jugendliche Mitarbeiter bis zum 20. Altersjahr haben einen
-jährlichen Ferienanspruch von 25 Arbeitstagen.
-§ 28
 
-21
+IV. Ferien
+§ 25
+
+Lehrlinge und jugendliche Mitarbeitende
+
+Lehrlinge haben einen jährlichen Ferienanspruch von 25 Arbeitstagen.
+Jugendliche Mitarbeiterinnen und Mitarbeiter haben bis zum vollendeten 20.
+Altersjahr denselben Ferienanspruch.
+1
+2
+
+§ 26
 
 Anteilmässiger Anspruch
-
-1
 
 Der Ferienanspruch besteht nur im Verhältnis zur Beschäftigungsdauer, wenn:
 a) das Arbeitsverhältnis nicht die volle Normalarbeitszeit beansprucht oder
 nicht während des ganzen Kalenderjahres besteht;
-b) der Mitarbeiter während insgesamt mindestens 15 Arbeitstagen unbesoldet
-beurlaubt war;
-c) der Mitarbeiter während insgesamt mindestens 50 Arbeitstagen wegen Arbeitsunfähigkeit oder wegen Dienstabwesenheit besoldet beurlaubt war.
-2
-Hat der Mitarbeiter schon mehr Ferien bezogen als ihm zustehen, erfolgt wahlweise eine entsprechende Lohnkürzung oder eine Kürzung des Ferienanspruchs
-im nächsten Kalenderjahr.
-§ 29
+b) die Mitarbeiterin oder der Mitarbeiter während insgesamt mindestens 15
+Arbeitstagen unbesoldet beurlaubt war;
+c) die Mitarbeiterin oder der Mitarbeiter während insgesamt mindestens 50
+Arbeitstagen wegen Arbeitsunfähigkeit oder wegen Dienstabwesenheit besoldet beurlaubt war.
+§ 27
 
 Krankheit oder Unfall während der Ferien
 
 Ferientage können nachbezogen werden, soweit Krankheits- oder Unfalltage
 während der Ferien durch ein Arztzeugnis ausgewiesen werden.
-§ 30
+§ 28
 
 Ferienbezug
 a) Grundsatz
 
+Die Mitarbeiterinnen und Mitarbeiter müssen ihre Ferien grundsätzlich im
+laufenden Kalenderjahr beziehen.
+2
+Sie sprechen den Ferienbezug mit ihrer oder ihrem Vorgesetzten ab. Er ist mit
+Rücksicht auf den Dienstbetrieb anzusetzen.
+3
+Übersteigt der Ferienbezug den Anspruch, erfolgt nach Wahl der Mitarbeiterin
+oder des Mitarbeiters eine entsprechende Lohnkürzung oder eine Kürzung des
+Ferienanspruchs im nächsten Kalenderjahr.
 1
 
-Der Mitarbeiter muss seine Ferien grundsätzlich im laufenden Kalenderjahr
-beziehen.
-2
-Der Ferienbezug wird zwischen Vorgesetztem und Mitarbeiter vereinbart. Er ist
-mit Rücksicht auf den Dienstbetrieb anzusetzen.
-§ 31
-
-22
+§ 29
 
 b) nicht bezogene Ferien
 
 1
+Ein Ferienanspruch bis zu fünf Arbeitstagen darf auf das folgende Kalenderjahr
+übertragen werden. Weiter gehende Übertragungen sind nur aus wichtigen Gründen und mit Bewilligung der Departementsvorsteherin oder des Departementsvorstehers zulässig. Bei den Gerichten entscheidet darüber die Gerichtspräsidentin oder der Gerichtspräsident.
 
-Ein Ferienanspruch bis zu fünf Arbeitstagen darf ausnahmsweise auf das folgende Kalenderjahr übertragen werden. Weitergehende Übertragungen sind nur
-aus wichtigen Gründen und mit Bewilligung der Departementsvorsteher oder der
-Gerichtspräsidenten zulässig.
-2
-Endet das Arbeitsverhältnis, wird der Ferienanspruch für das Austrittsjahr vergütet, soweit die Ferien nicht bezogen werden können.
-§ 32
-
-Ferienentschädigung
-
-Mitarbeitern mit unregelmässiger Teilzeitarbeit wird zur Abgeltung des auf die
-Ferien entfallenden Besoldungsanspruchs eine Ferienentschädigung vergütet.
-SRSZ 1.2.2007
+SRSZ 1.2.2009
 
 7
 
 145.111
-V. Urlaub
-§ 33
+2
+Endet das Arbeitsverhältnis, wird der Ferienanspruch für das Austrittsjahr
+vergütet, soweit die Ferien nicht bezogen werden können.
 
-23
+§ 30
+
+Ferienentschädigung
+
+1
+Mitarbeiterinnen und Mitarbeitern mit unregelmässiger Teilzeitarbeit wird zur
+Abgeltung des auf die Ferien entfallenden Besoldungsanspruchs eine Ferienentschädigung vergütet.
+2
+Die Ferienentschädigung wird zum Stundenlohn hinzugerechnet. Sie beträgt:
+a) 8,33 % bei einem Ferienanspruch von vier Wochen;
+b) 10,64 % bei einem Ferienanspruch von fünf Wochen;
+c) 13,04 % bei einem Ferienanspruch von sechs Wochen.
+
+V. Urlaub
+§ 31
 
 Begriffe
 
-1
-
-Durch die Gewährung von Urlaub wird der Mitarbeiter ohne Änderung seines
-Arbeitsverhältnisses für begrenzte Zeit von seiner Pflicht zur Arbeitsleistung
-befreit.
+Durch die Gewährung von Urlaub werden die Mitarbeiterinnen und Mitarbeiter
+ohne Änderung ihres Arbeitsverhältnisses für begrenzte Zeit von ihrer Pflicht zur
+Arbeitsleistung befreit.
 2
-Bei besoldetem Urlaub bleibt der Besoldungsanspruch des Mitarbeiters während des Urlaubs bestehen. Er wird für Mitarbeiter mit unregelmässiger Teilzeitarbeit aufgrund der durchschnittlichen Besoldung während der letzten zwölf
-Monate berechnet.
+Bei besoldetem Urlaub bleibt der Besoldungsanspruch während des Urlaubs
+bestehen. Bei unregelmässiger Teilzeitarbeit wird der Besoldungsanspruch aufgrund der durchschnittlichen Besoldung während der letzten zwölf Monate berechnet.
 3
 Bei unbesoldetem Urlaub entfällt der Besoldungsanspruch während des Urlaubs.
-§ 34
+1
+
+§ 32
 
 Kurzurlaub
 
-Der Vorgesetzte ist berechtigt, einem Mitarbeiter aus folgenden Gründen einen
-besoldeten Kurzurlaub zu bewilligen:
-a) zivile und kirchliche Trauung
-je 1 Tag
+In folgenden Fällen wird den Mitarbeiterinnen und Mitarbeitern ein besoldeter
+Kurzurlaub gewährt:
+a) Eigene Trauung oder Eintragung der Partnerschaft
+2 Tage
 b) Trauung in der eigenen Familie
 1 Tag
-c) Geburt eines eigenen Kindes
-2 Tage
+c) Geburt eines eigenen Kindes oder Adoption
+3 Tage
 d) Todesfall im eigenen Haushalt
 3 Tage
 e) Todesfall in der Familie
 1 Tag
 f) Tod von nahe stehenden Bekannten
 ½ Tag
-g) unaufschiebbare private Verpflichtungen
-bis 3 Tage
-§ 35
+2
+In den Fällen von Absatz 1 Buchstaben a, c, d und e wird der Kurzurlaub
+nachgewährt, wenn er mit arbeitsfreien Tagen oder Ferientagen zusammenfällt.
+3
+Der oder die Vorgesetzte kann bei unaufschiebbaren privaten Verpflichtungen
+für höchstens 3 Tage einen besoldeten Kurzurlaub bewilligen.
+4
+In besonderen Fällen, namentlich bei Naturereignissen, kann der Regierungsrat
+einem bestimmten Personenkreis für die erforderliche Dauer einen Kurzurlaub
+bewilligen.
+1
+
+8
+
+145.111
+§ 33
 
 Dienstabwesenheit
 a) Begriffe
 
 Als Dienstabwesenheit werden anerkannt:
 a) Militärdienst in der schweizerischen Armee;
-b) Instruktions- und Pflichtdienste im Zivilschutz;
-c) Leiterkurse und Leitertätigkeit von «Jugend und Sport»;
-d) freiwillige Dienstleistungen, sofern dafür ein Anspruch auf Erwerbsersatz
+b) Zivildienst;
+c) Instruktions- und Pflichtdienste im Zivilschutz;
+d) Leiterkurse und Leitertätigkeit von «Jugend und Sport»;
+e) freiwillige Dienstleistungen, sofern dafür ein Anspruch auf Erwerbsersatz
 besteht;
-e) Kurse, Übungen und Rapporte im Rahmen der Gesamtverteidigung;
-f) Feuerwehrdienst.
-§ 36
+f) Kurse, Übungen und Rapporte ziviler Führungsstäbe;
+g) Schadenwehrdienst.
+§ 34
 
 b) Meldung
 
-1
-
-Der Mitarbeiter hat dem Vorgesetzten Art, Dauer und Zeitpunkt der Dienstabwesenheit zu melden, sobald sie bekannt sind.
-Kann der Mitarbeiter den Zeitpunkt seiner Dienstabwesenheit beeinflussen,
-legt er sie im Einvernehmen mit dem Vorgesetzten fest.
-
+Die Mitarbeiterinnen und Mitarbeiter melden der oder dem Vorgesetzten Art,
+Dauer und Zeitpunkt der Dienstabwesenheit, sobald sie bekannt sind.
 2
-
-§ 37
+Kann der Zeitpunkt der Dienstabwesenheit beeinflusst werden, ist er im Einvernehmen mit der oder dem Vorgesetzten festzulegen.
 1
+
+§ 35
 
 c) Besoldung
 
-Der Mitarbeiter hat während der Dienstabwesenheit Anspruch auf besoldeten
-Urlaub.
-
-8
-
-145.111
+Die Mitarbeiterinnen und Mitarbeiter haben während der Dienstabwesenheit
+Anspruch auf besoldeten Urlaub.
 2
-
 Der Besoldungsanspruch entfällt für die Zeit der zusätzlichen Dienstabwesenheit, wenn:
-a) die Militärdienste während der letzten vier Kalenderjahre zusammen länger
-als zwölf Monate gedauert haben;
+a) die Militärdienste oder der Zivildienst während der letzten vier Kalenderjahre
+zusammen länger als zwölf Monate gedauert haben;
 b) Instruktions- und Pflichtdienste im Zivilschutz während des Kalenderjahres
 zusammen länger als 15 Arbeitstage gedauert haben;
-c) die übrigen Dienstabwesenheiten nach § 35 Buchstabe c bis f während des
-Kalenderjahres zusammen länger als zehn Arbeitstage gedauert haben.
+c) die übrigen Dienstabwesenheiten nach § 33 Buchstaben d bis g während
+des Kalenderjahres zusammen länger als zehn Arbeitstage gedauert haben.
 3
-Der Mitarbeiter hat während der Zeit der zusätzlichen Dienstabwesenheit Anspruch auf unbesoldeten Urlaub.
-§ 38
+Die Mitarbeiterinnen und Mitarbeiter haben während der Zeit der zusätzlichen
+Dienstabwesenheit Anspruch auf unbesoldeten Urlaub.
+1
+
+§ 36
 
 d) Rückerstattung
 
+Bei der Leistung von zusammenhängendem Militär- oder Zivildienst von über
+zwei Monaten wird den Mitarbeiterinnen und Mitarbeitern der besoldete Urlaub
+im Rahmen der Höchstdauer nach § 35 Abs. 2 Buchstabe a unter der Bedingung gewährt, dass das Arbeitsverhältnis anschliessend mindestens zwei Jahre
+fortdauert.
+2
+Wird diese Bedingung nicht erfüllt, ist die Differenz zwischen der ausgerichteten Besoldung und dem Erwerbsersatz anteilmässig zurückzuerstatten.
 1
 
-Leistet der Mitarbeiter einen zusammenhängenden Militärdienst von über zwei
-Monaten, wird ihm der besoldete Urlaub im Rahmen der Höchstdauer nach § 37
-Abs. 2 Buchstabe a unter der Bedingung gewährt, dass er anschliessend mindestens zwei Jahre im Dienst des Kantons bleibt.
-2
-Wird diese Bedingung nicht erfüllt, muss der Mitarbeiter die Differenz
-zwischen der ausgerichteten Besoldung und dem Erwerbsersatz anteilmässig
-zurückerstatten.
-§ 39
-
-24
-
-e) Erwerbsersatz
-
-1
-
-Der Erwerbsersatz während eines besoldeten Urlaubs fällt dem Kanton zu, der
-Erwerbsersatz während eines unbesoldeten Urlaubs verbleibt dem Mitarbeiter.
-Verdient der Mitarbeiter beim Kanton nur einen Teil seines Erwerbseinkommens,
-hat der Kanton einen anteilmässigen Anspruch auf den Erwerbsersatz.
-2
-Der Mitarbeiter hat die Meldekarte für den Erwerbsersatz unverzüglich dem
-Amt für Personal und Informatik einzureichen.
-§ 40
-
-25
+§ 37
 
 Mutterschaftsurlaub
 
+Die Mitarbeiterin hat nach der Niederkunft Anspruch auf einen Mutterschaftsurlaub von 14 Wochen. Sie hat während des Mutterschaftsurlaubs Anspruch auf
+80 % der Besoldung.
 1
 
-Die Mitarbeiterin hat nach der Niederkunft Anspruch auf einen Mutterschaftsurlaub von 14 Wochen. Die Mitarbeiterin hat während dem Mutterschaftsurlaub
-Anspruch auf 80 % der Besoldung.
-2
-Dauert das Arbeitsverhältnis zum Zeitpunkt der Niederkunft schon mindestens
-zwei Jahre, hat die Mitarbeiterin Anspruch auf einen Mutterschaftsurlaub von 16
-Wochen. Mindestens 14 Wochen des Mutterschaftsurlaubs müssen nach der Niederkunft bezogen werden. Die Mitarbeiterin hat während des Mutterschaftsurlaubs
-Anspruch auf volle Besoldung.
-3
-Der Erwerbsersatz fällt dem Kanton zu. § 39 Abs. 1 Satz 2 und Abs. 2 Vollzugsverordnung zur Personal- und Besoldungsverordnung gelten sinngemäss.
-§ 41
-
-26
-
-Fort- und Weiterbildung
-a) Fortbildung
-
-1
-
-Die Mitarbeiter können während der Arbeitszeit Fortbildungskurse besuchen,
-die vom Amt für Personal und Informatik organisiert oder von den Departementen, Ämtern, Anstalten oder Gerichten angeordnet oder bewilligt werden.
-
-SRSZ 1.2.2007
+SRSZ 1.2.2009
 
 9
 
 145.111
 2
+Dauert das Arbeitsverhältnis zum Zeitpunkt der Niederkunft schon mindestens
+zwei Jahre, hat die Mitarbeiterin Anspruch auf einen Mutterschaftsurlaub von 16
+Wochen, wobei mindestens 14 Wochen nach der Niederkunft bezogen werden
+müssen. Die Mitarbeiterin hat während des Mutterschaftsurlaubs Anspruch auf
+100% der Besoldung.
 
-Fortbildungskurse dauern grundsätzlich maximal sechs Arbeitstage. Bei einer
-längeren Kursdauer ist eine Bewilligung des Regierungsrates erforderlich.
-3
-Der Kanton trägt die Kurskosten.
-§ 42
-
-27
-
-b) Weiterbildung
-
-1
-
-Die Mitarbeiter können während der Arbeitszeit eine Weiterbildung absolvieren,
-um zusätzliche berufliche Qualifikationen zu erwerben. Sie können zu diesem
-Zweck besoldeten oder unbesoldeten Urlaub beantragen.
-2
-Die Departementsvorsteher und die Gerichtspräsidenten sind zuständig, unbesoldeten Urlaub zu gewähren.
-3
-Der Regierungsrat ist zuständig:
-a) besoldeten Urlaub von höchstens 40 Arbeitstagen im Kalenderjahr zu gewähren, sofern die Weiterbildung auch im Interesse des Kantons liegt;
-b) die Beteiligung an den Kosten der Weiterbildung zu bewilligen.
-§ 43
-
-28
-
-c) Verpflichtung
-
-1
-
-Beansprucht ein Mitarbeiter für eine Weiterbildung mehr als 20 Arbeitstage, so
-kann ihm ein besoldeter Urlaub gewährt werden, wenn er sich vertraglich verpflichtet, nach Abschluss der Weiterbildung noch mindestens zwei Jahre im
-Dienste des Kantons zu verbleiben.
-2
-Leistet der Kanton neben dem besoldeten Urlaub zusätzlich noch einen
-10 000 Franken übersteigenden Beitrag an die Weiterbildungskosten, so muss
-sich der Mitarbeiter vertraglich verpflichten, nach Abschluss der Weiterbildung
-noch mindestens drei Jahre im Dienste des Kantons zu verbleiben.
-3
-Hält der Mitarbeiter diese vertragliche Verpflichtung nicht ein, so muss er die
-ausgerichtete Besoldung sowie die vom Kanton geleisteten Weiterbildungskosten
-anteilmässig zurückerstatten.
-§ 44
+§ 38
 
 Unbesoldeter Urlaub
 
+Ein unbesoldeter Urlaub kann gewährt werden, wenn der Grund für die Freistellung überwiegend im Interesse der Mitarbeiterin oder des Mitarbeiters liegt.
+2
+Für die Bewilligung ist die Anstellungsbehörde zuständig.
 1
 
-Ein unbesoldeter Urlaub wird gewährt, wenn der Grund für die Freistellung
-überwiegend im Interesse des Mitarbeiters liegt.
-2
-Für die Bewilligung sind die Departementsvorsteher und Gerichtspräsidenten
-zuständig.
+§ 39
 
-VI. Nebenbeschäftigung
-§ 45
+Erwerbsersatz
+
+1
+Der Erwerbsersatz während eines besoldeten Urlaubs und für Dienstleistungen
+im Sinne von § 33 an arbeitsfreien Tagen fällt dem Kanton zu. Verdienen die
+Mitarbeiterinnen und Mitarbeiter beim Kanton nur einen Teil ihres Erwerbseinkommens, hat der Kanton einen anteilmässigen Anspruch auf den Erwerbsersatz.
+2
+Der Erwerbsersatz während eines unbesoldeten Urlaubs verbleibt den Mitarbeiterinnen und Mitarbeitern.
+3
+Die Mitarbeiterinnen und Mitarbeiter haben die Meldekarte für den Erwerbsersatz unverzüglich dem Personalamt einzureichen.
+
+VI. Aus- und Weiterbildung
+§ 40
+
+Aus- und Weiterbildung
+a) Begriffe
+
+Mit einer Ausbildung erwerben die Mitarbeiterinnen und Mitarbeiter zusätzliche berufliche Qualifikationen.
+2
+Die Weiterbildung dient der Erweiterung der Kenntnisse und Fähigkeiten der
+Mitarbeiterinnen und Mitarbeiter.
 1
 
-Unerlaubte Nebenbeschäftigung
+§ 41
 
-Der Mitarbeiter darf keine Nebenbeschäftigung ausüben, die mit seiner Aufgabenerfüllung nicht vereinbart werden kann.
+b) Interne Aus- oder Weiterbildung
+
+Die Mitarbeiterinnen und Mitarbeiter können während der Arbeitszeit Kurse
+oder Lehrgänge besuchen, die durch den Kanton selber oder in Zusammenarbeit
+mit anderen Kantonen angeboten werden.
 2
-Unvereinbar ist insbesondere eine Nebenbeschäftigung,
-a) die den Eindruck der Befangenheit bei der Ausübung der Dienstpflichten
-erwecken kann;
-b) die zur Verwertung von Kenntnissen führen kann, die der Geheimhaltungspflicht unterliegen;
+Vor der Anmeldung haben die Mitarbeiterinnen und Mitarbeiter das Einverständnis der oder des Vorgesetzten einzuholen.
+3
+Eine interne Aus- oder Weiterbildung kann während der Arbeitszeit besucht
+werden. Die Mitarbeiterinnen und Mitarbeiter haben Anspruch auf Auslagenund Spesenersatz.
+1
+
+§ 42
+
+c) Externe Aus- oder Weiterbildung
+
+1
+Die Mitarbeiterinnen und Mitarbeiter können für Kurse oder Lehrgänge, die
+nicht durch den Kanton selber oder in Zusammenarbeit mit anderen Kantonen
+
 10
 
 145.111
-c) welche die Vertrauenswürdigkeit des Mitarbeiters in seiner dienstlichen
-Stellung beeinträchtigen kann.
+angeboten werden, um Kostenbeteiligung ersuchen. Als Kostenbeteiligung gilt
+auch die Gewährung von besoldetem Urlaub.
+2
+Über das Gesuch wird unter Berücksichtigung des beidseitigen Interesses an
+der Aus- oder Weiterbildung entschieden.
+3
+Der Regierungsrat erlässt Richtlinien über die Kostenbeteiligung.
+§ 43
 
-§ 46
+d) Weiterbildungsvereinbarung
+
+Beträgt die Kostenbeteiligung des Kantons mehr als Fr. 5 000.--, hat die oder
+der Vorgesetzte mit der Mitarbeiterin oder dem Mitarbeiter eine Weiterbildungsvereinbarung abzuschliessen. Darin sind namentlich der Umfang und die Art
+und Weise der Unterstützung, die Verpflichtungsdauer sowie die Rückzahlungspflicht bei Nichteinhaltung der Vereinbarung zu regeln.
+2
+Die Mitarbeiterin oder der Mitarbeiter muss sich in der Weiterbildungsvereinbarung verpflichten, nach Abschluss der Weiterbildung noch mindestens zwei
+Jahre im Dienste des Kantons zu verbleiben.
+3
+Bei einer Kostenbeteiligung des Kantons von mehr als Fr. 10 000.-- bedarf die
+Weiterbildungsvereinbarung der Genehmigung durch die Departementsvorsteherin oder den Departementsvorsteher.
+4
+Bei einer Kostenbeteiligung des Kantons von mehr Fr. 35 000.-- bedarf die
+Weiterbildungsvereinbarung der Genehmigung durch den Regierungsrat. Diesfalls beträgt die Verpflichtungsdauer mindestens drei Jahre.
+1
+
+VII. Nebenbeschäftigung
+§ 44
+
+Unerlaubte Nebenbeschäftigung
+
+Nebenbeschäftigungen, die mit der Aufgabenerfüllung nicht vereinbart werden
+können, sind nicht erlaubt.
+2
+Unvereinbar ist insbesondere eine Nebenbeschäftigung, die geeignet ist,
+a) den Eindruck der Befangenheit zu erwecken;
+b) zur Verwertung von Kenntnissen zu führen, die der Geheimhaltungspflicht
+unterliegen;
+c) die Vertrauenswürdigkeit in der dienstlichen Stellung zu beeinträchtigen.
+1
+
+§ 45
 
 Bewilligungspflichtige Nebenbeschäftigung
 
-1
-
-Der Mitarbeiter darf ohne Bewilligung des Regierungsrates oder der Gerichte
-keine Nebenbeschäftigung ausüben, die Arbeitszeit beansprucht oder die seine
-Arbeitsleistung beeinträchtigt.
+Nebenbeschäftigungen, die Arbeitszeit beanspruchen oder die Arbeitsleistung
+beeinträchtigen können, unterliegen der Bewilligungspflicht.
 2
-Die Nebenbeschäftigung kann bewilligt werden, wenn der ordentliche Dienstbetrieb gewährleistet bleibt und wenn keine öffentlichen Interessen entgegenstehen. Mit der Bewilligung wird der Mitarbeiter im erforderlichen Ausmass von
-der Arbeitsleistung freigestellt. Gleichzeitig wird ein besoldeter oder unbesoldeter Urlaub gewährt.
+Die Departementsvorsteherin oder der Departementsvorsteher kann die Nebenbeschäftigung bewilligen, wenn der ordentliche Dienstbetrieb gewährleistet
+bleibt und keine öffentlichen Interessen entgegenstehen. Bei den Gerichten
+entscheidet darüber die Gerichtspräsidentin oder der Gerichtspräsident.
 3
-Anstelle eines unbesoldeten Urlaubs kann dem Mitarbeiter gestattet werden,
-einen Teil seiner Arbeit ausserhalb der allgemeinen täglichen Arbeitszeit zu
-leisten.
-
-§ 47
-
-Öffentliche Ämter
-
+Mit der Bewilligung wird den Mitarbeiterinnen und Mitarbeitern im erforderlichen Ausmass besoldeter oder unbesoldeter Urlaub gewährt.
+4
+Besteht die Nebenbeschäftigung in der Ausübung eines öffentlichen Amtes,
+kann die Mitarbeiterin oder der Mitarbeiter pro Kalenderjahr höchstens 15 Arbeitstage als besoldeten Urlaub beanspruchen.
 1
 
-Wird die Nebenbeschäftigung in öffentlichen Ämtern bewilligt, kann der Mitarbeiter pro Kalenderjahr höchstens 15 Arbeitstage als besoldeten Urlaub beanspruchen.
-2
-Zusätzliche Urlaubstage für öffentliche Ämter werden nicht besoldet.
-
-§ 48
-
-Ablieferung von Entschädigungen
-
-1
-
-Honorare und Besoldungsbeiträge, die von Dritten für dienstliche Tätigkeiten
-und Nebenbeschäftigungen während der Arbeitszeit ausgerichtet werden, hat der
-Mitarbeiter dem Kanton abzuliefern.
-2
-Ausgenommen sind Entschädigungen für die Nebenbeschäftigung in öffentlichen Ämtern und für Nebenbeschäftigungen während eines unbesoldeten Urlaubs.
-
-VII. Besoldung
-
-§ 49
-
-29
-
-Lohn
-a) Grundlage
-
-1
-
-Die Beamten und Angestellten werden nach Massgabe des Einreihungsplans
-(Anhang) und auf der Basis der Einweisung in eine Lohnklasse und in eine
-Lohnstufe besoldet.
-2
-Der Regierungsrat erlässt Richtlinien über die Einweisung in die Lohnklassen
-und Lohnstufen und über die Besoldung der Auszubildenden.
-SRSZ 1.2.2007
+SRSZ 1.2.2009
 
 11
 
 145.111
-§ 50
+§ 46
 
-b) Beförderung
+Entschädigungen
 
+Honorare und Besoldungsbeiträge, die von Dritten für dienstliche Tätigkeiten
+und Nebenbeschäftigungen während der Arbeitszeit ausgerichtet werden, haben
+die Mitarbeiterinnen und Mitarbeiter dem Kanton abzuliefern.
+2
+Ausgenommen sind Entschädigungen für die Nebenbeschäftigung in öffentlichen Ämtern und für Nebenbeschäftigungen während eines unbesoldeten Urlaubs.
 1
 
-Die Beförderung in eine höhere Lohnklasse erfolgt auf den Zeitpunkt der Übernahme eines erweiterten Aufgaben-, Kompetenz- und Verantwortungsbereiches.
-2
-Die Beförderung in den Lohnstufen erfolgt auf den 1. Januar.
-§ 50a
-
-30
-
-Leistungszulage
-
-1
-
-Die Leistungszulage beträgt mindestens 500 Franken und höchstens 6 % des
-Grundlohns gemäss § 41 Personal- und Besoldungsverordnung.
-2
-Die Leistungszulage kann vom Regierungsrat und dem Gerichtspräsidenten
-ausgerichtet werden, wenn ein Mitarbeiter Ziele und Projekte mit herausragenden, messbaren Ergebnissen realisiert hat.
-3
-Der Regierungsrat erlässt hierzu Richtlinien.
-§ 51
+VIII. Mitarbeiterbeurteilung
+§ 47
 
 Mitarbeiterbeurteilung
 a) Ziele
 
-Die Mitarbeiterbeurteilung ist ein Führungsinstrument und dient folgenden Zielen:
-a) Erkennen und Entwickeln der Fähigkeiten der Mitarbeiter;
-b) Feststellen und Fördern der Leistung der Mitarbeiter;
-c) Einsatz der Mitarbeiter nach ihren Fähigkeiten;
-d) Anerkennung und Belohnung der Leistungen der Mitarbeiter.
-§ 51a
+Die Mitarbeiterbeurteilung dient dazu,
+a) die Fähigkeiten der Mitarbeiterinnen und Mitarbeiter zu erkennen und zu
+entwickeln;
+b) die Leistung der Mitarbeiterinnen und Mitarbeiter festzustellen und zu fördern;
+c) die Mitarbeiterinnen und Mitarbeiter nach ihren Fähigkeiten einzusetzen;
+d) die Leistungen der Mitarbeiterinnen und Mitarbeiter anzuerkennen und zu
+belohnen.
+§ 48
 
-31
+b) Inhalt und Wirkung
 
-b) Instrumente
-
+Gegenstand der Beurteilung bilden insbesondere die Arbeitsergebnisse, die
+Arbeitsausführung und das Verhalten der Mitarbeiterinnen und Mitarbeiter. Bei
+Vorgesetzten wird zudem die Führungsfähigkeit beurteilt.
+2
+Im Rahmen der Mitarbeiterbeurteilung werden Zielvereinbarungen in qualitativer und quantitativer Hinsicht getroffen.
+3
+Die Mitarbeiterbeurteilung stellt die Grundlage für die Beförderung in den
+Lohnstufen oder den Bandbreitenbereichen dar.
 1
 
-Die Mitarbeiterbeurteilung findet in Form einer Standortbestimmung einmal pro
-Jahr statt.
-2
-Im Rahmen der Standortbestimmung werden Zielvereinbarungen in qualitativer
-und quantitativer Hinsicht getroffen.
-3
-Der Vorgesetzte ist verpflichtet, auf Wunsch des Mitarbeiters eine Potenzialbeurteilung durchzuführen. Die Potenzialbeurteilung kann erst dann stattfinden,
-wenn der Mitarbeiter seit einer gewissen Zeit in der gleichen Funktion und mit
-den gleichen Aufgaben beschäftigt worden ist.
-§ 51b
+§ 49
+
+c) Verfahren
+
 1
-
-32
-
-c) Ablauf
-
-Die Standortbestimmung besteht aus einer Selbsteinschätzung des Mitarbeiters und einer Beurteilung durch den Vorgesetzten.
-Ist der Mitarbeiter mit der Beurteilung durch den Vorgesetzten nicht einverstanden, so kann er beim nächsthöheren Vorgesetzten eine Überprüfung der
-Beurteilung verlangen. In den kantonalen Berufs- und Mittelschulen übernehmen die Präsidenten der Schulräte diese Aufgabe.
-3
-Keiner Überprüfung unterliegen Beurteilungen des Departementsvorstehers und
-des Gerichtspräsidenten.
+Die Mitarbeiterbeurteilung findet einmal pro Jahr sowie in den gesetzlich vorgesehenen Fällen statt. Der Regierungsrat erteilt Weisung über den Ablauf der
+Mitarbeiterbeurteilung.
 2
+Wer mit der Beurteilung durch die Vorgesetzte oder den Vorgesetzten nicht
+einverstanden ist, kann bei der oder dem nächsthöheren Vorgesetzten eine
+Überprüfung verlangen. Als solche oder solcher gilt bei Departementsvorsteherinnen und Departementsvorstehern der Regierungsrat.
+
+IX. Besoldung
+§ 50
+
+Neueinreihung und Beförderung
+
+1
+Die Neueinreihung in eine andere Lohnklasse erfolgt auf den Zeitpunkt der
+Übernahme des veränderten Aufgaben-, Kompetenz- oder Verantwortungsbereichs.
 
 12
 
 145.111
-§ 52
+Die Beförderung in den Lohnstufen und den Bandbreitenbereichen erfolgt auf
+den 1. Januar.
+2
 
-33
+§ 51
 
-d) Durchführung
+Leistungszulage
 
+Die Leistungszulage beträgt mindestens 500 Franken und höchstens 6 % des
+Grundlohns gemäss der Allgemeinen Lohntabelle oder der Kaderlohntabelle
+(Anhang zur Personal- und Besoldungsverordnung).
+2
+Der Regierungsrat erlässt Richtlinien über die Ausrichtung von Leistungszulagen.
 1
 
-Der Regierungsrat erteilt Weisung über die Durchführung der Mitarbeiterbeurteilung.
-2
-Entscheide über die Beförderung der Mitarbeiter in den Lohnstufen und über
-die Ausrichtung von Leistungszulagen sind auf der Grundlage der Mitarbeiterbeurteilung zu treffen.
-§ 53
+§ 52
 
 Dienstaltersgeschenk
-a) Grundlage
+a) Berechnungsgrundlage
 
-Das Dienstaltersgeschenk wird auf der Grundlage des von Januar bis November
-ausgerichteten Lohnes und des ordentlichen Monatslohnes im Dezember berechnet. Keine Berücksichtigung finden allfällige Zulagen und Vergütungen, die
-in diesem Berechnungszeitraum ausgerichtet werden.
-§ 54
+1
+Das Dienstaltersgeschenk wird auf der Grundlage der Besoldung im Erfüllungsmonat und dem durchschnittlichen Pensum während der letzten fünf Jahre
+vor dem Erfüllungsmonat berechnet.
+2
+Keine Berücksichtigung finden Sozialzulagen und Vergütungen, die in diesem
+Berechnungszeitraum ausgerichtet werden.
+
+§ 53
 
 b) besoldeter Urlaub
 
-1
-
-Will der Mitarbeiter ein Dienstaltersgeschenk ganz oder teilweise in der Form
-eines besoldeten Urlaubes beziehen, teilt er es dem Departement oder dem
-Gericht rechtzeitig mit.
+Wollen die Mitarbeiterinnen und Mitarbeiter ein Dienstaltersgeschenk ganz
+oder teilweise in der Form eines besoldeten Urlaubes beziehen, haben sie dies
+der oder dem Vorgesetzten frühzeitig mitzuteilen.
 2
 Die Umrechnung des Dienstaltersgeschenkes in besoldeten Urlaub erfolgt bei
 vollem Beschäftigungsgrad auf folgender Berechnungsgrundlage:
-3 Prozent des Arbeitslohnes
+3 % der Besoldung
 8 Arbeitstage
-4 Prozent des Arbeitslohnes
+4 % der Besoldung
 10 Arbeitstage
-5 Prozent des Arbeitslohnes
+5 % der Besoldung
 12 Arbeitstage
-6 Prozent des Arbeitslohnes
+6 % der Besoldung
 14 Arbeitstage
-7 Prozent des Arbeitslohnes
+7 % der Besoldung
 16 Arbeitstage
-8 Prozent des Arbeitslohnes
+8 % der Besoldung
 18 Arbeitstage
-9 Prozent des Arbeitslohnes
+9 % der Besoldung
 20 Arbeitstage
 3
 Bei Teilzeitarbeit oder bei teilweisem Barbezug des Dienstaltersgeschenkes
 wird der besoldete Urlaub anteilmässig festgesetzt.
+1
 
-§ 55
-
-34
+§ 54
 
 Familienzulage
 a) Voraussetzungen
 
 1
-
-Der Mitarbeiter, der regelmässig während mindestens der halben Normalarbeitszeit tätig ist, hat Anspruch auf eine Familienzulage, wenn er eine der folgenden Voraussetzungen erfüllt:
+Mitarbeiterinnen und Mitarbeiter haben Anspruch auf eine Familienzulage,
+wenn sie regelmässig während mindestens 20 % der Normalarbeitszeit tätig sind
+und eine der folgenden Voraussetzungen erfüllen:
 a) Unterhalt durch Pflege und Erziehung für mindestens ein Kind;
-b) ...
-c) Unterhaltsbeiträge an mindestens ein Kind.
+b) Unterhaltsbeiträge an mindestens ein Kind.
 2
 Der Anspruch, der den Unterhalt eines Kindes voraussetzt, stimmt mit dem
-Gesetz über die Familienzulagen überein. Der Anspruch, der Unterhaltsbeiträge
-voraussetzt, entsteht nur, wenn diese insgesamt mindestens Fr. 6000.- pro
+Gesetz über die Familienzulagen4 überein. Der Anspruch, der Unterhaltsbeiträge
+voraussetzt, entsteht nur, wenn diese insgesamt mindestens Fr. 6000.-- pro
 Kalenderjahr betragen.
 
-SRSZ 1.2.2007
+SRSZ 1.2.2009
 
 13
 
 145.111
-§ 56
-
-35
+§ 55
 
 b) Höhe
 
-1
+Die Familienzulage beträgt:
+a) Fr. 170.-- pro Monat, wenn die Mitarbeiterin oder der Mitarbeiter regelmässig während mindestens der halben Normalarbeitszeit tätig ist;
+b) Fr. 85.-- pro Monat bei einem tieferen Beschäftigungsgrad.
+§ 56
 
-Erfüllt der Mitarbeiter die Voraussetzungen nach § 55 Abs. 1 Buchstabe a,
-beträgt die Familienzulage Fr. 170.- pro Monat.
+c) Anspruchskonkurrenz
+
+1
+Bei mehrfachem Anspruch auf eine Familienzulage für das gleiche Kind steht
+der Anspruch der Mitarbeiterin oder dem Mitarbeiter mit dem höheren Beschäftigungsgrad zu.
 2
-Die Familienzulage nach § 55 Abs. 1 Buchstabe c beträgt Fr. 100.- pro Monat.
+Sind beide Anspruchsberechtigten regelmässig während weniger als der halben
+Normalarbeitszeit tätig, haben beide einen eigenständigen Anspruch auf eine
+Familienzulage.
+2
+Im Übrigen richtet sich die Anspruchskonkurrenz nach dem Gesetz über die
+Familienzulagen.
+
 § 57
-
-36
-
-c) Anteil
-
-1
-
-Haben zwei Mitarbeiter für das gleiche Kind Anspruch, wird die Familienzulage
-anteilmässig, aber insgesamt nur einmal ausgerichtet.
-2
-Wenn der Mitarbeiter Teilzeitarbeit leistet, wird die Familienzulage anteilmässig ausgerichtet. Ist der Mitarbeiter während eines Monats unbesoldet beurlaubt,
-wird keine Familienzulage ausgerichtet.
-§ 58
-
-37
 
 d) Meldepflicht
 
-Der Mitarbeiter hat dem Amt für Personal und Informatik alle Tatsachen zu
-melden, die seinen Anspruch auf die Familienzulage beeinflussen. Nachforderung und Rückerstattung von Familienzulagen richten sich nach dem Gesetz
-über die Familienzulagen.
-§ 59
+1
+Die Mitarbeiterinnen und Mitarbeiter haben Tatsachen oder Ereignisse, die
+sich auf den Anspruch auf die Familienzulage auswirken, dem Personalamt zu
+melden.
+2
+Die Nachforderung und die Rückerstattung von Familienzulagen richten sich
+nach dem Gesetz über die Familienzulagen.
+
+§ 58
 
 Leistung im Todesfall
 
-Stirbt ein Mitarbeiter, wird die Besoldung mit den Zulagen für den Sterbemonat
-und die zwei nachfolgenden Monate ausgerichtet.
+Stirbt eine Mitarbeiterin oder ein Mitarbeiter, wird die Besoldung für den Sterbemonat und die zwei nachfolgenden Monate ausgerichtet.
+§ 59
+
+Abrechnungspflicht
+
+Mitarbeiterinnen und Mitarbeiter, die aufgrund der tatsächlich geleisteten Arbeitszeit besoldet werden, haben der oder dem Vorgesetzten monatlich eine
+Abrechnung einzureichen.
 § 60
 
-Abrechnung
-
-Wird der Lohn aufgrund der tatsächlich geleisteten Arbeitszeit festgesetzt, hat
-der Mitarbeiter die Abrechnung monatlich seinem Vorgesetzten einzureichen.
-§ 61
-
-38
-
 Zahlungen
-
-1
 
 Die Zahlungen durch den Kanton erfolgen bargeldlos auf folgende Zeitpunkte:
 a) Lohn und Sozialzulagen: spätestens auf den 25. jedes Monats;
 b) Lohn und Sozialzulagen, für die eine Abrechnungspflicht besteht: spätestens
-20 Tage nach der Einreichung der ordnungsgemässen Abrechnung;
-c) 13. Monatslohn, Dienstaltersgeschenk und Leistungszulage: im November.
+auf den 25. des auf die Einreichung der Abrechnung folgenden Monats;
+c) 13. Monatslohn, Dienstaltersgeschenk: im November.
 2
-Forderungen des Kantons oder der Versicherungskasse, die mit dem Arbeitsverhältnis zusammenhängen, können mit Besoldungsansprüchen des Mitarbeiters
-verrechnet werden, soweit sie pfändbar sind.
-VIII. Vergütungen
-§ 62
+Forderungen des Kantons oder der Pensionskasse, die mit dem Arbeitsverhältnis zusammenhängen, können mit Besoldungsansprüchen der Mitarbeiterinnen
+und Mitarbeiter verrechnet werden, soweit sie pfändbar sind.
 1
-
-Allgemeines
-
-Vergütungen werden grundsätzlich aufgrund der erbrachten und abgerechneten
-Leistungen ausgerichtet.
 
 14
 
 145.111
-2
+X. Vergütungen
+§ 61
 
-Der Regierungsrat kann einzelnen Personalgruppen oder einzelnen Mitarbeitern
-pauschale Vergütungen zusprechen.
-§ 63
-
-Nebenamtliche Mitarbeiter
+Allgemeines
 
 1
-
-Nebenamtliche Mitarbeiter, die sporadisch halb- oder ganztagesweise tätig
-sind, haben grundsätzlich Anspruch auf Taggelder und Stundenentschädigungen
-für Aktenstudium und schriftliche Arbeiten.
+Vergütungen werden grundsätzlich aufgrund der erbrachten und abgerechneten
+Leistungen ausgerichtet.
 2
-Nebenamtliche Mitarbeiter, die auf Dauer eine Funktion mit einem umschriebenen Aufgaben-, Kompetenz- und Verantwortungsbereich erfüllen, haben Anspruch auf eine Pauschalvergütung. Der Regierungsrat setzt die Pauschalvergütung unter Berücksichtigung des Einreihungsplanes und des Umfanges der
-Arbeitsleistung fest.
+Der Regierungsrat kann einzelnen Personalgruppen oder einzelnen Mitarbeiterinnen oder Mitarbeitern pauschale Vergütungen zusprechen.
+
+§ 62
+
+Nebenamtliche Mitarbeiterinnen und Mitarbeiter
+
+Nebenamtliche Mitarbeiterinnen und Mitarbeiter, die sporadisch halb- oder
+ganztagesweise tätig sind, haben grundsätzlich Anspruch auf Taggelder und
+Stundenentschädigungen für Aktenstudium und schriftliche Arbeiten.
+2
+Nebenamtliche Mitarbeiterinnen und Mitarbeiter, die auf Dauer eine Funktion
+mit einem umschriebenen Aufgaben-, Kompetenz- und Verantwortungsbereich
+erfüllen, haben Anspruch auf eine Pauschalvergütung. Der Regierungsrat setzt
+die Pauschalvergütung nach Anhörung des Personalamtes unter Berücksichtigung des Umfanges der Arbeitsleistung fest.
 3
-Nebenamtliche Mitarbeiter haben nebst der Vergütung keinen Anspruch auf
-Besoldung bei Arbeitsverhinderung, auf Dienstaltersgeschenke, auf Zulagen und
-Ferien.
-§ 64
+Es besteht kein Anspruch auf Besoldung bei Arbeitsverhinderung, auf Dienstaltersgeschenke, auf Zulagen und Ferien.
+1
+
+§ 63
 
 Überstunden
 
 Die Vergütung für eine Überstunde beträgt 1/2000 der Jahresbesoldung bei
 vollem Beschäftigungsgrad ohne Zulagen.
-§ 65
+§ 64
 
 Nacht- und Sonntagsarbeit
 
-1
-
-Nachtarbeit ist die Arbeit, die zwischen 20.00 und 6.00 Uhr geleistet wird.
+Nachtarbeit ist die Arbeit, die zwischen 20.00 und 06.00 Uhr geleistet wird.
 Sonntagsarbeit ist die Arbeit an Sonntagen und an arbeitsfreien Tagen nach
-§ 18 Abs. 1 Buchstabe b.
+§ 15 Abs. 1 Buchstabe b.
 2
 Die Vergütung für die Nacht- oder Sonntagsarbeit wird für die Personalgruppen
-mit unregelmässiger Arbeitszeit nach § 19 vom Regierungsrat festgesetzt.
+mit unregelmässiger Arbeitszeit nach § 15 vom Regierungsrat festgesetzt.
 3
 Die Vergütung wird zusätzlich zum Lohn ausgerichtet.
-§ 66
+1
+
+§ 65
 
 Pikettdienst
 
-Die Vergütung für den Pikettdienst wird für die Personalgruppen mit unregelmässiger Arbeitszeit nach § 19 vom Regierungsrat festgesetzt.
-§ 67
-
-Ferienentschädigung
-
-Mitarbeitern mit unregelmässiger Teilzeitarbeit, die aufgrund der tatsächlich
-geleisteten Arbeitszeit mit einem Stundenlohn besoldet werden, wird zum Stundenlohn eine Ferienentschädigung von 8,33 Prozent (vier Wochen Ferien),
-10,64 Prozent (fünf Wochen Ferien) bzw. 13,04 Prozent (sechs Wochen Ferien)
-separat hinzugerechnet.
-§ 68
+Die Vergütung für den Pikettdienst wird für die Personalgruppen mit unregelmässiger Arbeitszeit nach § 15 vom Regierungsrat festgesetzt.
+§ 66
 
 Verbesserungsvorschläge
 
-Wird die Organisation oder der Arbeitsablauf auf Vorschlag eines Mitarbeiters
-wesentlich verbessert, kann ihm der Regierungsrat eine angemessene Vergütung
-zusprechen.
-SRSZ 1.2.2007
+Trägt der Vorschlag eines Mitarbeiters oder einer Mitarbeiterin zu einer wesentlichen Verbesserung der Organisation oder des Arbeitsablaufs bei, kann der Regierungsrat ihm oder ihr eine angemessene Vergütung zusprechen.
+SRSZ 1.2.2009
 
 15
 
 145.111
-IX. Spesen
-§ 69
+XI. Spesen
+§ 67
 
 Allgemeines
 
+Die Mitarbeiterinnen und Mitarbeiter haben nach Massgabe der nachfolgenden
+Bestimmungen Anspruch auf den Ersatz von Auslagen und Spesen, die sie zur
+Aufgabenerfüllung notwendigerweise tätigen müssen.
+2
+Die Spesen werden grundsätzlich aufgrund der nachgewiesenen und abgerechneten Auslagen entschädigt.
+3
+Der Regierungsrat kann einzelnen Personalgruppen oder einzelnen Mitarbeiterinnen und Mitarbeitern pauschalen Spesenersatz zusprechen.
 1
 
-Der Mitarbeiter hat nach Massgabe der nachfolgenden Bestimmungen Anspruch auf den Ersatz von Auslagen und Spesen, die er zur Aufgabenerfüllung
-notwendigerweise tätigen muss. Die Spesen werden grundsätzlich aufgrund der
-nachgewiesenen und abgerechneten Auslagen entschädigt.
+§ 68
+
+Dienstreisen und -fahrten
+a) Öffentliche Verkehrsmittel
+
+1
+Für Dienstreisen werden in der Regel die Kosten der Reise mit den öffentlichen
+Verkehrsmitteln ersetzt.
 2
-Der Regierungsrat kann einzelnen Personalgruppen oder einzelnen Mitarbeitern
-pauschalen Spesenersatz zusprechen.
+Mitarbeiterinnen und Mitarbeiter, die während mindestens der halben Normalarbeitszeit tätig sind, haben Anspruch auf Kostenersatz für ein Halbtaxabonnement. Bei Bezug des Halbtaxabonnements sind die dementsprechend verbilligten Fahrkarten anrechenbar.
+
+§ 69
+
+b) Verwendung von Privatfahrzeugen
+
+1
+Ist die Benützung der öffentlichen Verkehrsmittel für eine Dienstfahrt im Einzelfall nicht möglich oder unwirtschaftlich, können die Mitarbeiterinnen und
+Mitarbeiter ein Privatfahrzeug verwenden.
+2
+Für die regelmässige Benützung eines Privatfahrzeuges für Dienstfahrten ist
+eine Bewilligung der Departementsvorsteherin oder des Departementsvorstehers
+erforderlich. Sie wird erteilt, wenn die Aufgabenerfüllung die regelmässige Benützung des Privatfahrzeuges bedingt.
+
 § 70
 
-Öffentliche Verkehrsmittel
-a) Fahrkarten
-
-1
-
-Mitarbeitern, die während mindestens der halben Normalarbeitszeit tätig sind,
-werden die Kosten für ein Halbtaxabonnement ersetzt.
-2
-Muss ein Mitarbeiter eine Dienstreise unternehmen, werden ihm in der Regel
-die Kosten der Reise mit den öffentlichen Verkehrsmitteln ersetzt.
-3
-Anrechenbar sind die mit dem Halbtaxabonnement verbilligten Fahrkarten.
-§ 71
-
-39
-
-Privatfahrzeuge
-a) Benützung für Dienstfahrten
-
-1
-
-Ist die Benützung der öffentlichen Verkehrsmittel bedingt durch das Reiseziel
-nicht möglich oder unwirtschaftlich, kann der Mitarbeiter im Einzelfall ein Privatfahrzeug für eine Dienstfahrt verwenden.
-2
-Bedingt die Aufgabenerfüllung des Mitarbeiters die regelmässige Benützung
-eines Privatfahrzeuges für Dienstfahrten, ist eine Bewilligung des Regierungsrates erforderlich. Sie wird erteilt, wenn der Mitarbeiter in der Regel an mindestens drei Tagen pro Woche Dienstfahrten zu besorgen hat.
-§ 72
-
-40
-
-b) Kostenersatz
-
-1
+c) Kostenersatz für Privatfahrzeuge
 
 Der Kostenersatz für die Benützung eines Privatfahrzeuges für Dienstfahrten
-beträgt 70 Rappen pro Kilometer.
+beträgt 75 Rappen pro Kilometer.
 2
-Mitarbeitern, die im Einzelfall ein Privatfahrzeug für eine Dienstfahrt verwenden, werden die erforderlichen Parkgebühren ersetzt. Mitarbeitern, die eine
-Bewilligung zur regelmässigen Benützung eines Privatfahrzeuges für Dienstfahrten besitzen, wird für die Dauerbenützung eines Parkplatzes am Arbeitsort eine
-reduzierte Parkgebühr in Rechnung gestellt und werden die erforderlichen auswärtigen Parkgebühren ersetzt
-§ 73
+Mitarbeiterinnen und Mitarbeitern, die im Einzelfall ein Privatfahrzeug für eine
+Dienstfahrt verwenden, werden die erforderlichen Parkgebühren ersetzt.
+3
+Mitarbeiterinnen und Mitarbeitern, die eine Bewilligung zur regelmässigen
+Benützung eines Privatfahrzeuges für Dienstfahrten besitzen, wird für die Dauerbenützung eines Parkplatzes am Arbeitsort eine reduzierte Parkgebühr in
+Rechnung gestellt. Zudem werden ihnen die erforderlichen auswärtigen Parkgebühren ersetzt.
+1
 
-41
+16
+
+145.111
+§ 71
 
 Auswärtige Verpflegung
 
-Mitarbeiter, die sich aus dienstlichen Gründen ausserhalb ihres Arbeitsortes
-aufhalten müssen und sich nicht am gewohnten Ort verpflegen können, haben
-Anspruch auf folgende Auslagen für auswärtige Verpflegung:
+Wenn sich Mitarbeiterinnen und Mitarbeiter aus dienstlichen Gründen ausserhalb ihres Arbeitsortes aufhalten müssen und sich nicht am gewohnten Ort
+verpflegen können, werden ihnen folgende Auslagen ersetzt:
 a) Aussendienst je Halbtag
-Fr. 5.b) Morgenessen
-Fr. 7.c) Hauptmahlzeiten
-Fr. 20.16
-
-145.111
-§ 74
-
-42
+Fr.
+5.-b) Hauptmahlzeit
+Fr. 25.--.
+§ 72
 
 Auswärtige Übernachtung
 
-Muss der Mitarbeiter aus dienstlichen Gründen ausserhalb seines Wohnortes
-übernachten, werden ihm die belegten Kosten für die auswärtige Übernachtung
-ersetzt.
-§ 75
+Wenn Mitarbeiterinnen und Mitarbeiter aus dienstlichen Gründen ausserhalb
+ihres Wohnortes übernachten müssen, werden ihnen die belegten Kosten für die
+auswärtige Übernachtung und das Frühstück ersetzt.
+§ 73
 
 Telefon- und Posttaxen
 
+Wenn Mitarbeiterinnen und Mitarbeiter dienstliche Gespräche mit dem
+privaten Telefonapparat führen müssen, werden ihnen die Gesprächstaxen ersetzt.
+2
+Wenn sie dienstliche Postsendungen privat frankieren müssen, werden ihnen
+die Posttaxen ersetzt.
 1
 
-Muss der Mitarbeiter dienstliche Gespräche mit dem privaten Telefonapparat
-führen, werden ihm die Gesprächstaxen ersetzt.
-2
-Muss der Mitarbeiter dienstliche Postsendungen privat frankieren, werden ihm
-die Posttaxen ersetzt.
-§ 76
+§ 74
 
 Angeordneter Umzug
 
-Muss der Mitarbeiter an einen Dienstort oder in eine Dienstwohnung umziehen,
-werden ihm die belegten Transportkosten ersetzt.
-§ 77
+Wenn Mitarbeiterinnen und Mitarbeiter an einen Dienstort oder in eine Dienstwohnung umziehen müssen, werden ihnen die belegten Umzugskosten ersetzt.
+§ 75
 
 Kleiderentschädigung
 
-Der Mitarbeiter hat Anspruch auf eine angemessene Kleiderentschädigung, wenn
-er
-a) Dienstkleider tragen muss, die nicht vom Kanton bezahlt werden;
-b) Zivilkleider trägt und diese wegen der besonderen Arbeit ausserordentlich
+Die Mitarbeiterinnen und Mitarbeiter haben Anspruch auf eine angemessene
+Kleiderentschädigung, wenn sie
+a) Dienstkleider tragen müssen, die nicht vom Kanton bezahlt werden;
+b) Zivilkleider tragen und diese wegen der besonderen Arbeit ausserordentlich
 stark abgenutzt oder verschmutzt werden.
-§ 78
+§ 76
 
 Büroentschädigung
 
 1
-
-Stellt der Kanton dem Mitarbeiter den benötigten Arbeitsraum nicht zur Verfügung, wird ihm eine Büroentschädigung ausgerichtet.
-Die Büroentschädigung beträgt Fr. 1200.- bis Fr. 4800.- im Kalenderjahr. Bei
-der Festsetzung der Höhe der Büroentschädigung sind die zeitliche Dauer und
-Häufigkeit der Benützung des privaten Arbeitsraumes und die Nachteile zu
+Stellt der Kanton den Mitarbeiterinnen und Mitarbeitern den benötigten
+Arbeitsraum nicht zur Verfügung, wird ihnen eine Büroentschädigung ausgerichtet.
+2
+Die Büroentschädigung beträgt Fr. 1200.-- bis Fr. 4800.-- im Kalenderjahr.
+Bei der Festsetzung der Höhe der Büroentschädigung sind die zeitliche Dauer
+und Häufigkeit der Benützung des privaten Arbeitsraumes und die Nachteile zu
 berücksichtigen, die durch den Publikumsverkehr in der eigenen Wohnung entstehen.
 
-2
-
-X. Übergangs- und Schlussbestimmungen
-§ 79
-
-Übergangsbestimmungen
-
-1
-
-Die öffentlich-rechtlichen Dienstverhältnisse der Beamten werden auf den
-1. Januar 1992 angepasst. Die privatrechtlichen Arbeitsverträge der Angestellten
-werden auf den 1. Januar 1992 in öffentlich-rechtliche Verträge überführt.
-2
-Die bis zum 31. Dezember 1991 anrechenbaren Dienstjahre werden nach
-bisherigem Recht berechnet. Nach neuem Recht gelten als Dienstjahre zwölf
-Monate öffentlich-rechtlichen Dienstes beim Kanton.
-SRSZ 1.2.2007
+SRSZ 1.2.2009
 
 17
 
 145.111
-§ 80
+XII. Übergangs- und Schlussbestimmungen
+§ 77
+
+Übergangsbestimmung zur Änderung vom 3. Dezember 1991
+
+Die bis zum 31. Dezember 1991 anrechenbaren Dienstjahre werden nach demjenigen Recht berechnet, welches bis zum Inkrafttreten der Vollzugsverordnung
+zur Personal- und Besoldungsverordnung vom 3. Dezember 19915 Geltung hatte. Seither gelten als Dienstjahre zwölf Monate öffentlich-rechtlichen Dienstes
+beim Kanton.
+§ 78
 
 Aufhebung bisherigen Rechts
 
-Mit Inkrafttreten dieser Verordnung werden die Ausführungsvorschriften zur
-Verordnung über die Besoldung der Behörden und das Dienstverhältnis des
-43
-Staatspersonals vom 17. September 1973 und alle dem neuen Recht widersprechenden Vorschriften aufgehoben.
-§ 81
+Mit Inkrafttreten dieser Verordnung wird die Vollzugsverordnung zur Personalund Besoldungsverordnung vom 3. Dezember 19916 aufgehoben.
+§ 79
+
+Änderung bisherigen Rechts
+
+a) Personal- und Besoldungsreglement für die Lehrpersonen an Mittel- und
+Berufsschulen vom 4. Juli 2000:7
+
+§4
+Stellenplan
+In Bezug auf den Stellenplan gelten die Bestimmungen der Personal- und Besoldungsverordnung und der Vollzugsverordnung über die Personal- und Besoldungsverordnung.
+Abs. 2 wird aufgehoben.
+Anstellungsbehörde
+§5
+In den Berufsfachschulen richtet sich die Zuständigkeit zur Anstellung nach
+der Verordnung über Berufsbildung, Berufsberatung und Weiterbildung.8
+2
+In den Mittelschulen stellt der Regierungsrat den Rektor an. Die übrigen Mitglieder der Schulleitung bestimmt der Regierungsrat auf Vorschlag des Rektors.
+Der Rektor stellt die Lehrpersonen und die übrigen Mitarbeitenden im Rahmen
+der kantonalen Vorschriften an.
 1
 
-Inkrafttreten
+b) Reglement über die kantonalen Spezialdienste der Volksschule vom
+14. Juni 2006:9
 
-Diese Verordnung wird zusammen mit dem Einreihungsplan im Anhang im
-Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+§ 10 Abs. 2
 2
-44
-Sie tritt am 1. Januar 1992 in Kraft.
+Anstellungsbehörde ist bis 30. Juni 2008 das Amt für Schuldienste, danach
+das Amt für Volksschulen und Sport.
+c) Verordnung über die Gebühren und Entschädigungen für die amtliche Fleischkontrolle vom 16. Dezember 1997:10
 
+§5
+Nebenamtliche Fleischkontrolleure werden mit 120 Franken je Arbeitsstunde
+entlöhnt. Für die Benützung des Privatfahrzeuges erhalten sie 75 Rappen pro
+Kilometer.
 18
 
 145.111
+§ 80
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 2008 in Kraft.11
+Sie wird zusammen mit dem Einreihungsplan im Anhang im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+1
+2
+
 Anhang:
-45
 Einreihung der Funktionen zu den Lohnklassen und Funktionskategorien
 
-Gehaltsklasse
+Kaderlohnsystem
+Kader- Allgemeine Verwaltung
+lohnklasse
 
-Allgemeine Verwaltung
+K11
 
 Technik und Handwerk
 
@@ -1239,92 +1153,199 @@ Erziehung und Soziales
 Gerichte, Justiz und
 Polizei
 
+Staatsschreiber
+Führungskraft I
+
+Führungskraft I
+
+Kantons- und Verwaltungsgerichtspräsident
+Führungskraft I
+
+K10
+
+Führungskraft I
+
+Führungskraft I
+
+Führungskraft I
+
+K09
+
+Führungskraft I
+
+Führungskraft I
+
+Gerichtspräsident
+Richter
+Führungskraft I
+
+K08
+
+Führungskraft I
+
+Führungskraft I
+
+Richter
+Führungskraft I
+
+K07
+
+Führungskraft I
+Führungskraft II
+
+Führungskraft I
+Führungskraft II
+
+Rektor
+
+Führungskraft I
+Führungskraft II
+
+K06
+
+Führungskraft II
+
+Führungskraft II
+
+Rektor
+
+Führungskraft II
+
+K05
+
+Führungskraft II
+
+Führungskraft II
+
+Rektor
+
+Führungskraft II
+
+K04
+
+Führungskraft II
+Führungskraft III
+
+Führungskraft II
+Führungskraft III
+
+Schulleitungsmitglieder
+
+Führungskraft II
+Führungskraft III
+
+K03
+
+Führungskraft III
+
+Führungskraft III
+
+Schulleitungsmitglieder
+
+Führungskraft III
+
+K02
+
+Führungskraft III
+
+Führungskraft III
+
+Führungskraft III
+
+K01
+
+Führungskraft III
+
+Führungskraft III
+
+Führungskraft III
+
+SRSZ 1.2.2009
+
+19
+
+145.111
+
+Allgemeines Lohnsystem12
+Lohnklasse
+
+Allgemeine Verwaltung
+
+Technik und Handwerk
+
 29
 
-Staatsschreiber
+Wiss. Fachspezialist
+
+Techn. Fachspezialist
 
 28
 
-Staatsschreiber
-Führungskraft I
+Wiss. Fachspezialist
 
-Führungskraft I
-
-Führungskraft I
+Techn. Fachspezialist
 
 27
 
-Führungskraft I
+Wiss. Fachspezialist
 
-Führungskraft I
+Techn. Fachspezialist
 
-Führungskraft I
 Richter
 
 26
 
-Führungskraft I
+Wiss. Fachspezialist
 
-Führungskraft I
+Techn. Fachspezialist
 
-Rektor
-
-Führungskraft I
+Richter
 Staatsanwalt
 
 25
 
-Führungskraft II
+Wissenschaftlicher
+Sachbearbeiter
 Chefrevisor
 
-Führungskraft II
-
-Rektor
-
-Führungskraft II
+Techn. Fachspezialist
 
 24
 
-Führungskraft II
 Chefrevisor
 Wissenschaftlicher
 Sachbearbeiter
 
-Führungskraft II
 Techn. Spezialist
 Wissenschaftlicher
 Sachbearbeiter
 
-Rektor
-
-Führungskraft II
 Untersuchungsrichter
 Gerichtsschreiber
 
 23
 
-Führungskraft II
 Chefrevisor
 Wissenschaftlicher
 Sachbearbeiter
 
-Führungskraft II
 Techn. Spezialist
 Wissenschaftlicher
 Sachbearbeiter
 
+Untersuchungsrichter
+Gerichtsschreiber
+
 22
 
-Führungskraft III
 Wissenschaftlicher
 Sachbearbeiter
 Revisor
 Verwalter
 
-Führungskraft III
-Techn. Spezialist
 Wissenschaftlicher
 Sachbearbeiter
+Techn. Spezialist
 
 Mittelschullehrer
 Psychologe
@@ -1332,19 +1353,16 @@ Schulinspektor
 
 21
 
-Führungskraft III
 Wissenschaftlicher
 Sachbearbeiter
 Revisor
 Verwalter
 
-Führungskraft III
-Techn. Spezialist
 Wissenschaftlicher
 Sachbearbeiter
+Techn. Spezialist
 
 Mittelschullehrer
-Führungskraft III
 Berufsschullehrer/Berater
 Psychologe
 Schulinspektor
@@ -1352,7 +1370,6 @@ Internatserzieher
 
 20
 
-Führungskraft III
 Wissenschaftlicher
 Sachbearbeiter
 Sachbearbeiter I
@@ -1360,46 +1377,26 @@ Revisor
 Verwalter
 Rechnungsführer I
 
-Führungskraft III
 Wissenschaftlicher
 Sachbearbeiter
 Techn. Sachbearbeiter I
 
 Mittelschullehrer
-Führungskraft III
 Berufsschullehrer/Berater
 Psychologe
 Schulinspektor
 Internatserzieher
 
-SRSZ 1.2.2007
-
-Gerichtspräsident
-
-Führungskraft II
-Untersuchungsrichter
-Gerichtsschreiber
-
-Führungskraft III
-Untersuchungsrichter
-Gerichtsschreiber
-
 19
 
-145.111
-19
-
-Führungskraft III
 Sachbearbeiter I
 Einschätzer I
 Verwalter
 Rechnungsführer I
 
-Führungskraft III
 Techn. Sachbearbeiter I
 
 Mittelschullehrer
-Führungskraft III
 Berufsschullehrer/Berater
 Schulinspektor
 Berufsberater
@@ -1421,6 +1418,17 @@ Berufsschullehrer/Berater Polizei-Sachbearbeiter I
 Berufsberater
 Therapeut
 
+20
+
+Erziehung und Soziales
+
+Gerichte, Justiz und
+Polizei
+
+Untersuchungsrichter
+Gerichtsschreiber
+
+145.111
 17
 
 Ressortleiter
@@ -1536,9 +1544,6 @@ Haus-/Anlagewart
 Gruppenleiter
 Polizei-Sachbearbeiter II
 
-20
-
-145.111
 11
 
 Gruppenleiter
@@ -1559,6 +1564,11 @@ Haus-/Anlagewart
 Gruppenleiter
 Polizei-Sachbearbeiter II
 
+SRSZ 1.2.2009
+
+21
+
+145.111
 10
 
 Gruppenleiter
@@ -1578,8 +1588,6 @@ Hauswirtschaftl. Betriebsleiter
 Haus-/Anlagewart
 Equipenchef
 
-Polizei-Anwärter
-
 9
 
 Verwaltungsangestellter
@@ -1617,7 +1625,7 @@ Betriebsangestellter
 StrassenunterhaltsAngestellter
 Forst-/Landwirtschaftl.
 Angestellter
-Hauswirtschaftl. Angestellter
+Hausw
 
 6
 
@@ -1630,14 +1638,6 @@ Forst-/Landwirtschaftl.
 Angestellter
 Hauswirtschaftl. Angestellter
 
-SRSZ 1.2.2007
-
-21
-
-145.111
-
-1
-
 5
 
 Büro-Angestellter
@@ -1649,6 +1649,11 @@ Forst-/Landwirtschaftl.
 Gehilfe
 Hauswirtschaftl. Angestellter
 
+22
+
+Polizei-Anwärter
+
+145.111
 4
 
 Bürohilfe
@@ -1693,114 +1698,32 @@ Forst-/Landwirtschaftl.
 Gehilfe
 Hauswirtschaftl. Gehilfe
 
-GS 18-175 mit Änderungen vom 16. November 1993 (GS 18-372), vom 4. November 1997
-(GS 19-234), vom 27. Juni 2000 (GS 19-621), vom 19. Dezember 2000 (GS 19-651), vom 10.
-Dezember 2003 (GS 20-472), vom 14. Dezember 2004 (GS 20-606), vom 9. August 2005 (GS
-21-31) und vom 7. November 2006 (GS 21-94).
-2
+1
+
+GS 21-155 mit Änderung vom 19. Februar 2008 (GS 22-1).
 SRSZ 145.110.
 3
-Aufgehoben am 27. Juni 2000.
+SR 832.20.
 4
-Abs. 1 in der Fassung vom 27. Juni 2000.
+SRSZ 370.100.
 5
-Abs. 2 in der Fassung vom 27. Juni 2000.
+GS 19-624.
 6
-Abs. 3 Bst. a in der Fassung vom 27. Juni 2000.
+GS 18-175.
 7
-Abs. 3 in der Fassung vom 10. Dezember 2003.
+SRSZ 145.112; GS 19-624.
 8
-Abs. 2 Bst. b, c und e in der Fassung vom 27. Juni 2000.
+SRSZ 622.110.
 9
-Überschrift, Abs. 1 und 2 Bst. k in der Fassung vom 10. Dezember 2003 und Abs. 2 Bst. g in
-der Fassung vom 27. Juni 2000.
+SRSZ 614.211; GS 21-76.
 10
-Abs. 1, 2 und 3 in der Fassung vom 10. Dezember 2003.
+SRSZ 582.312; GS 19-270.
 11
-Abs. 1 und 2 in der Fassung vom 10. Dezember 2003.
+Abl 2007 2387. Änderung vom 19. Februar 2008 ist am 1. Januar 2008 in Kraft getreten.
 12
-Abs. 1 und 2 in der Fassung vom 10. Dezember 2003.
+Lohnstufe 20 in der Fassung vom 19. Februar 2008
+2
 
-22
-
-145.111
-13
-
-Aufgehoben am 27. Juni 2000.
-Neu eingefügt am 10. Dezember 2003.
-15
-Abs. 2 in der Fassung vom 10. Dezember 2003.
-16
-Abs. 2 Bst. b in der Fassung vom 10. Dezember 2003.
-17
-Abs. 3 in der Fassung vom 10. Dezember 2003.
-18
-Abs. 3 in der Fassung vom 10. Dezember 2003.
-19
-Abs. 2 und 3 in der Fassung vom 27. Juni 2000.
-20
-Fassung vom 27. Juni 2000 (Abs. 3 aufgehoben).
-21
-Abs. 1 Bst. a in der Fassung vom 27. Juni 2000.
-22
-Abs. 2 in der Fassung vom 27. Juni 2000.
-23
-Abs. 1 in der Fassung vom 27. Juni 2000.
-24
-Abs. 2 in der Fassung vom 10. Dezember 2003.
-25
-Abs. 1 in der Fassung vom und Abs. 3 neu eingefügt am 7. November 2006; Abs. 2 in der Fassung vom 9. August 2005.
-26
-Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 10. Dezember 2003. Bisheriger Abs.
-2 wird zu Abs. 3.
-27
-Abs. 3 Bst. a in der Fassung vom 10. Dezember 2003.
-28
-Fassung vom 10. Dezember 2003.
-29
-Fassung vom 27. Juni 2000.
-30
-Neu eingefügt am 10. Dezember 2003.
-31
-Neu eingefügt am 10. Dezember 2003.
-32
-Neu eingefügt am 10. Dezember 2003.
-33
-Überschrift in der Fassung vom 10. Dezember 2003.
-34
-Abs. 1 Bst. b und Abs. 3 aufgehoben am 14. Dezember 2004.
-35
-Abs. 1 in der Fassung vom 14. Dezember 2004.
-36
-Abs. 1 in der Fassung vom 14. Dezember 2004.
-37
-Fassung vom 10. Dezember 2003.
-38
-Abs. 2 in der Fassung vom 27. Juni 2000.
-39
-Fassung vom 4. November 1997.
-40
-Abs. 1 in der Fassung vom 19. Dezember 2000 und Abs. 2 in der Fassung vom 4. November
-1997.
-41
-Abs. 1 Bst. c in der Fassung vom 19. Dezember 2000 und Abs. 2 Bst. a-c in der Fassung vom
-16. November 1993.
-42
-Abs. 2 und 3 aufgehoben am 14. Dezember 2004.
-43
-GS 16-327.
-44
-In Kraft getreten am 1. Januar 1992 (Abl 1992 21); Änderung vom 16. November 1993 am
-1. Januar 1994 (Abl 1993 1473), vom 4. November 1997 am 1. Januar 1998 (Abl 1997 1680),
-vom 27. Juni 2000 am 1. Juli 2000 (Abl 2000 1006), vom 19. Dezember 2000 am 1. Januar
-2001 (Abl 2000 2014), vom 10. Dezember 2003 am 1. Januar 2004 (Abl 2003 2049) vom 14.
-Dezember 2004 am 1. April 2005 (Abl 2004 2103), vom 9. August 2005 am 12. August 2005
-(Abl 2005 1301) und vom 7. November 2006 am 1. Januar 2007 (Abl 2006 1995).
-45
-Funktionseinreihungen der Rubrik „Erziehung und Soziales“ in den Gehaltsklassen 15 bis 21
-gemäss dem Personal- und Besoldungsreglement für die Lehrpersonen an Mittel- und Berufsschulen vom 4. Juli 2000 (SRSZ 145.112) geändert (Abl 2000 993).
-14
-
-SRSZ 1.2.2007
+SRSZ 1.2.2009
 
 23
