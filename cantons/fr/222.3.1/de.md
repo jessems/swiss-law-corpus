@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "222.3.1"
 title: "Ausführungsgesetz über den Mietvertrag und den nichtlandwirtschaftlichen Pachtvertrag"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/24835/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/24838/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5535"
 format: "pdf"
 ---
@@ -58,8 +58,8 @@ Zusammensetzung
 1 Die Kommissionen setzen sich aus einem Vorsitzenden, einem
 stellvertretenden Vorsitzenden und zu gleichen Teilen aus Vertretern der
 Vermieter und Vertretern der Mieter zusammen.
-2 Die Kommissionsmitglieder werden nach Anhören der betroffenen Kreise
-vom Staatsrat für vier Jahre ernannt.
+2 Die Kommissionsmitglieder werden gemäss der Spezialgesetzgebung
+gewählt. Die betroffenen Kreise werden vorgängig angehört.
 3 Die Sekretäre werden vom Staatsrat nach Anhören der Kommissionen
 ernannt.
 Art. 4
@@ -68,9 +68,10 @@ Für die Sitzungen der Kommissionen ist die Anwesenheit von drei
 Mitgliedern erforderlich. Der Vorsitzende bezeichnet turnusgemäss seine
 beiden Beisitzer, die jeweils die genannten Kreise vertreten.
 Art. 5
+…
+
 Vereidigung
-Die Kommissionsmitglieder und die Sekretäre werden vom Oberamtmann
-des Ortes vereidigt, an dem sie gewöhnlich tagen.
+
 Art. 6
 Ausstand
 Die Artikel 53–56 des Gesetzes vom 22. November 1949 über die
@@ -232,6 +233,7 @@ Mietvertrag und nichtlandwirtschaftlicher Pachtvertrag – G
 
 berechtigt sind, die Streitsache innert 30 Tagen nach der Eröffnung an das
 Mietgericht weiterzuziehen.
+
 Art. 18
 Ergänzendes Recht
 1 Das Verfahren soll so einfach wie möglich sein. Die Beweismittel sind so
