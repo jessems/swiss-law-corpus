@@ -1,187 +1,152 @@
 ---
 jurisdiction: "AI"
 number: "831.210"
-title: "Verordnung zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
+title: "Verordnung über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2005-10-31"
-source: "https://www.lexfind.ch/tolv/187811/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/2278/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/792"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 1
 
-926
+831.210
 
-Verordnung
-zum Bundesgesetz über Ergänzungsleistungen
-zur Alters-, Hinterlassenen- und Invalidenversicherung
-vom 14. September 19981
+Verordnung über Ergänzungsleistungen
+zur Alters-, Hinterlassenenund Invalidenversicherung
+vom 22. Oktober 2007
+
 Der Grosse Rat des Kantons Appenzell I. Rh.,
-gestützt auf das Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 19. März 1965 (ELG) sowie Art. 27 Abs. 1 der
-Kantonsverfassung vom 24. Wintermonat 1872,2
+in Vollzug der eidgenössischen Gesetzgebung über die Ergänzungsleistungen zur
+Alters-, Hinterlassenen- und Invalidenversicherung sowie gestützt auf Ziff. I. Abs. 2
+des Landsgemeindebeschlusses betreffend die Umsetzung der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA)
+vom 29. April 2007 und Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat
+1872,
 beschliesst:
-I. Persönliche und wirtschaftliche Voraussetzungen
-Art. 13
-Der Anspruch auf Ergänzungsleistungen richtet sich nach Art. 2 ELG.
 
-Anspruch
-
-Art. 24
-Soweit diese Verordnung keine abweichende Regelung vorsieht, werden die kantonalen Ergänzungsleistungen aufgrund der jeweiligen Höchstansätze des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung berechnet.
+l. Allgemeine Bestimmungen
+Art. 1
+Der Anspruch auf Ergänzungsleistungen richtet sich nach der Bundesgesetzgebung
+über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung.
 
 Grundsatz
 
-Art. 35
-Der Freibetrag für selbstbewohnte Liegenschaften beschränkt sich auf den Wert von
-Art. 3c Abs. 1 lit. c ELG.
-
-Freibetrag
-von
-Liegenschaften
-
-Art. 46
+Art. 2
 1
 
-Kosten, die durch den Aufenthalt in Heimen entstehen, werden wie folgt anerkannt:
+Die Standeskommission bestimmt die maximal anrechenbaren Tagestaxen für in
+Heimen oder Spitälern lebende Personen.
 
-1 Mit Revisionen vom 7. Oktober 2002 und 31. Oktober 2005.
-2 Titel und Ingress abgeändert durch GrR vom 31. Oktober 2005.
-3 Abgeändert durch GrRB vom 31. Oktober 2005.
-4 Abändert (erster Satz) und aufgehoben (zweiter Satz) durch GrRB vom 31. Oktober 2005.
-5 Abgeändert durch GrRB vom 31. Oktober 2005.
-6 Abgeändert (Abs. 1 Lemmata 1 und 3) durch GrRB vom 7. Oktober 2002 (Inkrafttreten: 1. Januar
-2003). Abgeändert durch GrRB vom 31. Oktober 2005.
-
-Kosten in Heimen
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-
-926
-
-–
-
-–
-–
+Heimaufenthalt
 
 2
 
-in einem Altersheim höchstens im Betrag des um 90% erhöhten Betrages für
-den allgemeinen Lebensbedarf für Alleinstehende gemäss Art. 3b Abs. 1 lit. a
-ELG;
-in einem Pflegeheim oder einem Spital im Kanton Appenzell I.Rh. im Ausmass
-der Allgemein-Tagestaxe im Pflegeheim Appenzell;
-bei Invalidenwohnheimen im Kanton Appenzell I.Rh. im Ausmass der AllgemeinTagestaxe im Rahmen von Art. 3a Abs. 3 ELG.
+Bei der Bemessung der Tagestaxen sind die Art des Aufenthaltes und die Pflegebedürftigkeit zu berücksichtigen.
+3
+
+Heimähnliche Situationen können den Heimen gleichgestellt werden. Die Standeskommission regelt die Einzelheiten.
+Art. 3
+Für in Heimen oder Spitälern lebende Personen wird ein Betrag für persönliche Auslagen anerkannt. Er beträgt bei Aufenthalt:
+a) in einem Altersheim oder Invalidenwohnheim: 27 Prozent
+b)
+
+in einem Pflegeheim oder Spital: 16 Prozent
+
+des Betrages für den allgemeinen Lebensbedarf für Alleinstehende.
+
+Persönliche
+Auslagen
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
+
+831.210
 
 2
 
-Kosten, die durch Aufenthalt in einem Pflegeheim, Invalidenwohnheim oder einem
-Spital ausserhalb des Kantons Appenzell I.Rh. entstehen, werden berücksichtigt,
-wenn aus medizinischen Gründen oder infolge Invalidität ein ausserkantonaler Aufenthalt notwendig ist oder wenn im Kanton Appenzell I.Rh. nicht genügend Heimplätze zur Verfügung stehen. Die Kosten werden im Rahmen von Art. 3a Abs. 3 ELG
-vergütet.
-Art. 51
-Persönliche Auslagen für Heimbewohner
-
-In Heimen wohnenden Personen werden für persönliche Auslagen bei Aufenthalt in
-einem Pflegeheim oder Spital 16%, Altersheim oder Invalidenwohnheim 27%
-des Betrages für den allgemeinen Lebensbedarf für Alleinstehende gemäss Art. 3b
-Abs. 1 lit. a ELG als Ausgabe angerechnet.
-Art. 62
-
+Art. 4
 Vermögensverzehr
 
-Bei Altersrentnern in Heimen und Spitälern wird ein Fünftel des gemäss Art. 3c Abs.
-1 lit. c ELG anzurechnenden Vermögens als Einnahme angerechnet.
-II. Organisation, Verfahren, Finanzierung
+Für in Heimen oder Spitälern lebende Personen werden als Vermögensverzehr 20
+Prozent des den bundesgesetzlichen Freibetrag übersteigenden Reinvermögens
+angerechnet.
 
-Art. 73
-Kantonale
-Ausgleichskasse
+Krankheits- und
+Behinderungskosten
 
 1
 
-Mit den Aufgaben, die sich aus der Durchführung der Gesetzgebung über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung ergeben,
-wird die Ausgleichskasse des Kantons Appenzell I.Rh. (nachfolgend Ausgleichskasse genannt) betraut.
+Art. 5
+Die Vergütung der Krankheits- und Behinderungskosten erfolgt im Rahmen der
+Bundesgesetzgebung über Ergänzungsleistungen zur Alters-, Hinterlassenen- und
+Invalidenversicherung. Sie erfolgt maximal bis zu den dort aufgeführten Ansätzen.
+
 2
 
-Die Ausgleichskasse informiert die möglichen Anspruchsberechtigten in angemessener Weise.
-3
+Es werden ausschliesslich Ausgaben vergütet, die einer wirtschaftlichen und
+zweckmässigen Leistungserbringung entsprechen. Die Standeskommission regelt
+die Einzelheiten.
 
-Die Verwaltungskosten gehen zu Lasten des Kantons.
+II. Zuständigkeit und Finanzierung
+Art. 6
+AHV-Ausgleichskasse Appenzell
+I.Rh.
 
-1 Abgeändert durch GrRB vom 31. Oktober 2005.
-2 Abgeändert durch GrRB vom 31. Oktober 2005.
-3 Abgeändert (Abs. 1) durch GrRB vom 31. Oktober 2005.
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-3
-
-926
-
-Art. 81
-Gesuche um Gewährung einer Ergänzungsleistung sind bei der Ausgleichskasse in
-Appenzell oder deren Zweigstelle in Oberegg einzureichen. Die Ausgleichskasse
-entscheidet über das Gesuch.
-
-Gesuchseinreichung
-und
-Entscheid
-
-Art. 92
 1
 
-Die Verwaltungs- und Gerichtsbehörden, die Arbeitgeber und alle Stellen, die den
-Anspruchsberechtigten betreuen, sind verpflichtet, der Ausgleichskasse kostenlos
-die zur Durchführung dieser Verordnung erforderlichen Auskünfte zu erteilen und die
-nötigen Unterlagen einzureichen.
-
-Auskunftsund
-Schweigepflicht
-
+Gesuche um Ergänzungsleistungen sind schriftlich bei der AHV-Ausgleichskasse
+Appenzell I.Rh. (nachfolgend Ausgleichskasse genannt) oder deren Zweigstelle in
+Oberegg einzureichen.
 2
 
-Wer Ergänzungsleistungen bezieht oder für sich oder einen andern solche beantragt, hat der Ausgleichskasse alle Auskünfte zu erteilen und die Unterlagen einzureichen, die zur Prüfung der massgebenden Verhältnisse notwendig sind.
-Art. 103
-Art. 114
-Die Berichterstattung über die Ergänzungsleistungen erfolgt jährlich zusammen mit
-dem Geschäftsbericht über die Alters-, Hinterlassenen- und Invalidenversicherung
-zuhanden des Grossen Rates.
+Zuständig für die Festsetzung, Auszahlung und Rückforderung der Ergänzungsleistungen ist die Ausgleichskasse.
+3
 
-Berichterstattung
+Sie sorgt für eine angemessene Information der anspruchsberechtigten Personen.
+Art. 7
 
-Art. 125
-Die nach Abzug der Bundesbeiträge verbleibenden jährlichen Aufwendungen gehen
-zu Lasten des Kantons.
+Auskunft
 
-1 Abgeändert durch GrRB vom 31. Oktober 2005.
-2 Abgeändert (Abs. 1 und 2) und aufgehoben (Abs. 3) durch GrRB vom 31. Oktober 2005.
-3 Aufgehoben durch GrRB vom 31. Oktober 2005.
-4 Abgeändert durch GrRB vom 31. Oktober 2005.
-5 Abgeändert durch GrRB vom 31. Oktober 2005.
+Heime und Spitäler sind verpflichtet, der Ausgleichskasse alle für die Festsetzung
+und Überprüfung des Leistungsanspruchs nötigen Auskünfte zu erteilen.
+Art. 8
 
-Finanzierung der
-Leistungen
+Finanzierung
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Die nach Abzug der Bundesbeiträge verbleibenden jährlichen Aufwendungen und
+Verwaltungskosten werden vom Kanton getragen.
 
-926
+III. Schlussbestimmungen
 
-4
-
-III. Schlussbestimmung1
-
-Art. 13 - 142
-Art. 153
-Inkrafttreten und
+Art. 9
 Aufhebung bisherigen Rechts
 
+Mit dem Inkrafttreten dieser Verordnung werden alle mit ihr in Widerspruch stehenden Erlasse aufgehoben, insbesondere
+a) die Verordnung zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 14. September 1998;
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
+3
+
+b)
+
+831.210
+
+die Verordnung über ausserordentliche Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 28. November 1989.
+Art. 10
+
 1
 
-Diese Verordnung tritt nach Annahme durch den Grossen Rat am 1. Januar 1999 in
-Kraft.
-Vom Eidg. Departement des Innern genehmigt am: 22. Oktober 1998 und 13. November 2002.
+Diese Verordnung tritt nach Annahme durch den Grossen Rat unter dem Vorbehalt
+der Genehmigung durch den Bund am 1. Januar 2008 in Kraft.
+2
 
-1 Titel abgeändert durch GrRB vom 31. Oktober 2005.
-2 Aufgehoben durch GrRB vom 7. Oktober 2002 (Inkrafttreten: 1. Januar 2003).
-3 Abgeändert (Abs. 1) und aufgehoben (Abs. 2) durch GrRB vom 31. Oktober 2005.
+Sie wird mit der Annahme eines gleichlautenden Gesetzes durch die Landsgemeinde aufgehoben.
+3
+
+Die Standeskommission hebt den Art. 9 dieser Verordnung nach deren Vollzug auf.
+
+Vom Bundesamt für Sozialversicherungen genehmigt am 16. November 2007.
+
+Inkrafttreten
