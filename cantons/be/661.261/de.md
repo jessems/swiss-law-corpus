@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.261"
 title: "Verordnung über die Steuerbefreiung juristischer Personen"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/109683/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/109696/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20579"
 format: "pdf"
 ---
@@ -15,14 +15,14 @@ format: "pdf"
 Verordnung
 über die Steuerbefreiung juristischer Personen (SBV)
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 111 Buchstabe a des Steuergesetzes vom 21. Mai 2000 (StG) [BSG 661.11] ,
+gestützt auf Artikel 111 Buchstabe a des Steuergesetzes vom 21. Mai 2000 (StG) [BSG 661.11],
 auf Antrag der Finanzdirektion,
 beschliesst:
 1. Geltungsbereich
 Art. 1
 Diese Verordnung regelt die Voraussetzungen und das Verfahren für die Befreiung juristischer Personen
 von der Steuerpflicht gemäss Artikel 83 Absatz 1 Buchstaben d, e, f, g, h, i und m des Steuergesetzes
-[BSG 661.11] .
+[BSG 661.11].
 2. Steuerbefreite juristische Personen
 Art. 2
 Landeskirchen, Kirchgemeinden und jüdische Gemeinden
@@ -47,34 +47,21 @@ Vorsorge dienen.
 Art. 4
 2. Umschreibung der beruflichen Vorsorge
 1 Die berufliche Vorsorge umfasst die Deckung der Risiken Alter, Invalidität und Tod.
-2 Sie kann ausserdem die Unterstützung der Vorsorgenehmerin und des Vorsorgenehmers oder ihrer bzw.
+2 Sie kann ausserdem die Unterstützung der Vorsorgenehmerin und des Vorsorgenehmers oder ihrer
 
-seiner Hinterlassenen in Notlagen, wie bei Krankheit, Unfall, Invalidität oder Arbeitslosigkeit, vorsehen.
+bzw. seiner Hinterlassenen in Notlagen, wie bei Krankheit, Unfall, Invalidität oder Arbeitslosigkeit,
+vorsehen.
 3 Als Unterstützungsleistungen im Sinne von Absatz 2 gelten Leistungen, die zur Bestreitung des
 
 notwendigen Lebensunterhaltes dienen.
-4 Die Alters-, Hinterlassenen- und Invalidenleistungen der beruflichen Vorsorge dürfen zusammen mit den
+4 ... [Aufgehoben am 17. 10. 2007]
+5 ... [Aufgehoben am 17. 10. 2007]
 
-übrigen Leistungen aus bundesrechtlich geordneten Sozialversicherungen in der Regel 100 Prozent des
-letzten Erwerbseinkommens nicht übersteigen. Kapitalleistungen dürfen den entsprechenden Barwert der
-Renten nicht übersteigen.
-5 Das beitragspflichtige Einkommen darf in der Regel das Erwerbseinkommen nicht übersteigen. Sind
-
-Vorsorgenehmerinnen und Vorsorgenehmer in verschiedenen Einrichtungen der beruflichen Vorsorge
-versichert, ist das beitragspflichtige Einkommen gesamthaft zu würdigen.
 Art. 5
 3. Begünstigtenordnung
-
-Als Begünstigte sind folgende Personen zugelassen:
-a
-b
-
-im Erlebensfall die Vorsorgenehmerin bzw. der Vorsorgenehmer;
-im Falle des Todes des Vorsorgenehmers die gesetzlichen Erben, die geschiedene Frau sowie
-Personen, die vom Vorsorgenehmer unterhalten oder in erheblichem Masse unterstützt worden
-sind.
-
+... [Aufgehoben am 17. 10. 2007]
 Art. 6
+
 4. Vorsorgetätigkeit
 1 Die Vorsorgeeinrichtung hat ihre Tätigkeit sofort nach der Errichtung aufzunehmen.
 2 Bei Abschluss von Versicherungen oder bei Eintritt in bestehende Versicherungen muss die
@@ -98,17 +85,11 @@ Art. 8
 1 Gemeinsame Vorsorgeeinrichtungen verschiedener Unternehmen haben die Beitragsreserven und das
 
 freie Stiftungsvermögen nach den einzelnen Unternehmen rechnungsmässig klar abzugrenzen.
-2 Die ein bestimmtes Unternehmen betreffenden Beitragsreserven und das freie Stiftungsvermögen dürfen
+2 Die ein bestimmtes Unternehmen betreffenden Beitragsreserven und das freie Stiftungsvermögen
 
-nur für die Begünstigten des entsprechenden Unternehmens verwendet werden.
+dürfen nur für die Begünstigten des entsprechenden Unternehmens verwendet werden.
 Art. 9
-7. Mehrere Vorsorgeeinrichtungen oder -pläne
-1 Ein Unternehmen kann je für bestimmte Gruppen seines Personals besondere Vorsorgeeinrichtungen
-
-begründen oder für solche Gruppen innerhalb einer Einrichtung besondere Vorsorgepläne mit
-unterschiedlichen Leistungssystemen vorsehen.
-2 Die Aufteilung des Personals in verschiedene Gruppen hat nach objektiven Kriterien zu erfolgen.
-
+... [Aufgehoben am 17. 10. 2007]
 Art. 10
 Steuerbefreiung wegen Gemeinnützigkeit oder öffentlichem Zweck
 1. Gemeinnützigkeit
@@ -128,7 +109,6 @@ Gewinn und Kapital ausschliesslich diesen Zwecken gewidmet sind.
 3 Die Steuerbefreiung kann nur gewährt werden, wenn der Übertragung der öffentlichen Aufgabe ein
 
 öffentlich-rechtlicher Akt zugrunde liegt.
-
 Art. 12
 3. Gemeinsame Bestimmungen
 1 Eine juristische Person hat nur Anspruch auf eine Steuerbefreiung, wenn sie auch tatsächlich im Sinne
@@ -144,6 +124,7 @@ Zwecks dar.
 4 Dient die Verfolgung des gemeinnützigen oder öffentlichen Zwecks auch Erwerbs- oder
 
 Selbsthilfezwecken oder ist die Tätigkeit einer juristischen Person auf die Erzielung eines Gewinnes
+
 ausgerichtet, verfolgt sie einen unternehmerischen Zweck und kann nicht von der Steuerpflicht befreit
 werden.
 Art. 13
@@ -153,17 +134,22 @@ Burgergemeinden und burgerliche Korporationen
 
 und das Vermögen, soweit diese
 a
-b
-
-c
-d
 
 durch Gesetz oder Gemeindereglement der Vormundschaftspflege gewidmet sind;
+
+b
+
 durch Gesetz oder Gemeindereglement der Armenpflege gewidmet sind, d.h. für die dauernde
 oder vorübergehende Unterstützung Bedürftiger sowie zur Bekämpfung der Ursachen der Armut
 verwendet werden;
+
+c
+
 als burgerlicher Stipendienfonds der Unterstützung Bedürftiger dienen;
-in einer andern Form dazu dienen, öffentliche Aufgaben von Kanton oder Gemeinden zu erfüllen;
+
+d
+
+in einer andern Form dazu dienen, öffentliche Aufgaben von Kanton oder Gemeinden zu erfüllen.
 
 2 Gewinn und Vermögen sind nur soweit von der Steuer befreit, als sie in dem Zeitraum, für den die
 
@@ -190,7 +176,7 @@ Aufwendungen Prozente des Vermögens ausmacht. Der Kapitalisationssatz beträgt 
 höchstens sechs Prozente. Er wird auf eine Dezimale, ohne Berücksichtigung der zweiten, berechnet.
 3 Die aus dem allgemeinen, grundsätzlich steuerbaren Burgervermögen erbrachten Leistungen an den
 
-Kanton, an Gemeinden (Art. 247 StG [BSG 661.11] ) oder Gemeindeverbände sowie an Institutionen, die
+Kanton, an Gemeinden (Art. 247 StG [BSG 661.11]) oder Gemeindeverbände sowie an Institutionen, die
 durch den Kanton oder die Gemeinden in erheblichem Masse unterstützt werden, gelten als
 geschäftsmässig begründeter Aufwand. Sie berechtigen aber nicht zu einem Vermögensabzug im Sinne
 von Absatz 2, wenn die dort genannten Voraussetzungen nicht erfüllt sind.
@@ -200,17 +186,16 @@ Steuerbefreiung wegen Kultuszweck
 
 Steuerpflicht befreit für den Gewinn und das Kapital, die ausschliesslich und unwiderruflich diesen
 Zwecken gewidmet sind.
-
 2 Dient die Verfolgung des Kultuszweckes auch Erwerbs- oder Selbsthilfezwecken, hat die juristische
 
 Person keinen Anspruch auf Steuerbefreiung.
 Art. 16
 Politische Parteien
-1 Politische Parteien sind von der Gewinn- und Kapitalsteuer befreit, soweit sie als Verein konstituiert sind,
+1 Politische Parteien sind von der Gewinn- und Kapitalsteuer befreit, soweit sie als Verein konstituiert
 
-im Kanton Bern Sitz haben und dort ihre Tätigkeit ausüben. Aus den Statuten und dem Parteiprogramm
-muss ersichtlich sein, dass der Zweck und die Tätigkeit ausschliesslich auf die dauernde, demokratische
-Teilnahme am politischen Leben ausgerichtet ist.
+sind, im Kanton Bern Sitz haben und dort ihre Tätigkeit ausüben. Aus den Statuten und dem
+Parteiprogramm muss ersichtlich sein, dass der Zweck und die Tätigkeit ausschliesslich auf die dauernde,
+demokratische Teilnahme am politischen Leben ausgerichtet ist.
 2 Die Steuerbefreiung entfällt, wenn die Partei während vier aufeinanderfolgenden Jahren weder an
 
 kantonalen noch an Gemeindewahlen Kandidaten gestellt hat.
@@ -256,9 +241,13 @@ Art. 21
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2001 in Kraft.
 Bern, 18. Oktober 2000
-
 Im Namen des Regierungsrates
 Die Präsidentin: Andres
 Der Staatsschreiber: Nuspliger
 Anhang
-18. 10. 2000 V BAG 00–93, in Kraft am 1. 1. 2001
+18.10.2000 V
+BAG 00–93, in Kraft am 1. 1. 2001
+Änderungen
+
+17.10.2007 V
+BAG 07–109, in Kraft am 1. 1. 2008
