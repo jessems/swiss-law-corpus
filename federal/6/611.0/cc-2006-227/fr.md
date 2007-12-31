@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/227"
 title: "Loi du 7 octobre 2005 sur les finances de la Confédération (Loi sur les finances, LFC)"
 short: "LFC"
 lang: "fr"
-version: "2006-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/227/20060501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-227-20060501-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/227/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-227-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les finances de la Confédération
 611.0
 
 (Loi sur les finances, LFC)
-du 7 octobre 2005 (Etat le 25 avril 2006)
+du 7 octobre 2005 (Etat le 1er janvier 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 126 et 173, al. 2, de la Constitution (Cst.)1,
@@ -788,6 +788,58 @@ Limitation des crédits supplémentaires
 Les suppléments au budget ne doivent pas, dans la mesure du possible, dépasser le
 montant total des parts de crédits qui ne seront probablement pas utilisées.
 
+Section 64
+
+Blocage et libération de crédits
+
+Art. 37a
+
+Blocage de crédits
+
+L’Assemblée fédérale peut, par l’arrêté sur le budget, bloquer partiellement:
+a.
+
+les crédits d’engagement;
+
+b.
+
+les plafonds de dépenses;
+
+c.
+
+les crédits budgétaires engendrant des dépenses.
+
+Art. 37b
+
+Libération de crédits
+
+1 Le Conseil fédéral est autorisé à lever totalement ou partiellement, dans les cas
+
+suivants, le blocage de crédits décidé par l’Assemblée fédérale:
+a.
+
+une grave récession l’exige;
+
+b.
+
+des paiements doivent être effectués en raison d’une obligation légale ou
+d’une promesse formelle.
+
+2 La libération des crédits pour cause de grave récession est soumise à l’approbation
+
+de l’Assemblée fédérale. Le Conseil fédéral établit un rapport sur les autres libérations dans les messages sur les crédits supplémentaires ou dans le compte d’Etat.
+
+4
+
+Introduite par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2008 321; FF 2007 297).
+
+11
+
+611.0
+
+Gestion financière
+
 Chapitre 4
 Section 1
 
@@ -831,14 +883,8 @@ Transparence des coûts
 1 Les unités administratives tiennent une comptabilité analytique adaptée à leurs be-
 
 soins.
-
-11
-
-611.0
-
-Gestion financière
-
 2 La comptabilité analytique facilite la gestion des unités administratives; elle fournit
+
 des données permettant l’élaboration et l’évaluation du budget ainsi que la présentation des comptes. Elle garantit la transparence des coûts nécessaire à une activité
 efficace de l’administration.
 3 Elle est régie par les normes fixées dans les règlements d’application.
@@ -853,6 +899,12 @@ Activités commerciales
 Les unités administratives ne peuvent fournir des prestations commerciales à des
 tiers que si une loi les y autorise.
 
+12
+
+Finances de la Confédération - LF
+
+611.0
+
 Section 2
 Gestion par mandat de prestations et enveloppe budgétaire (GMEB)
 Art. 42
@@ -862,7 +914,7 @@ Compétence
 1 L’Assemblée fédérale approuve, par la voie du budget annuel, les enveloppes bud-
 
 gétaires des unités administratives GMEB au sens de l’art. 44 de la loi du 21 mars
-1997 sur l’organisation du gouvernement et de l’administration4.
+1997 sur l’organisation du gouvernement et de l’administration5.
 2 L’Assemblée fédérale peut, dans la perspective d’une gestion des prestations, fixer
 
 des objectifs de coût et de recettes pour certains groupes de produits.
@@ -884,11 +936,6 @@ de l’administration.
 2 Une unité administrative GMEB peut dépasser le montant des charges ou des
 
 dépenses d’investissement prévu par l’enveloppe budgétaire:
-
-4
-
-12
-
 a.
 
 si elle est en mesure, au cours de l’exercice comptable, de couvrir les charges et les dépenses d’investissement supplémentaires par des revenus non
@@ -898,13 +945,7 @@ b.
 
 si elle utilise les réserves constituées selon l’art. 46.
 
-RS 172.010
-
-Finances de la Confédération - LF
-
 Art. 44
-
-611.0
 
 Domaine des transferts
 
@@ -928,8 +969,17 @@ Réserves
 
 a.
 
+5
+
 des crédits n’ont pas été utilisés ou ne l’ont pas été entièrement en raison de
 retards liés à un projet (réserves affectées);
+RS 172.010
+
+13
+
+611.0
+
+Gestion financière
 
 b.
 
@@ -969,13 +1019,6 @@ des finances.
 3 Toute dérogation à ces normes est expressément motivée dans l’annexe des comp-
 
 tes annuels.
-
-13
-
-611.0
-
-Gestion financière
-
 4 Le Conseil fédéral s’emploie à harmoniser les normes de présentation des comptes
 
 de la Confédération, des cantons et des communes.
@@ -1005,7 +1048,13 @@ d’entraîner une sortie de fonds.
 3 Des provisions sont constituées en vue de couvrir des engagements existants dont
 
 la date d’exécution ou le montant des sorties de fonds qu’ils entraîneront sont indéterminés.
+14
+
+Finances de la Confédération - LF
+
 Art. 50
+
+611.0
 
 Principes d’évaluation
 
@@ -1045,10 +1094,6 @@ envers des tiers.
 
 dépréciation est prévisible.
 
-14
-
-Finances de la Confédération - LF
-
 Section 3
 
 Modes de financement spéciaux
@@ -1056,8 +1101,6 @@ Modes de financement spéciaux
 Art. 52
 
 Fonds spéciaux
-
-611.0
 
 1 Les fonds spéciaux sont des fonds alloués à la Confédération par des tiers qui les
 
@@ -1075,6 +1118,13 @@ tion d’une tâche définie. Un tel financement requiert une base légale.
 2 Les dépenses qui ne servent pas à acquérir des éléments de fortune ne peuvent être
 
 inscrites à l’actif que si elles doivent être couvertes au moyen de recettes affectées.
+
+15
+
+611.0
+
+Gestion financière
+
 Art. 54
 
 Fonds de tiers et cofinancements
@@ -1112,12 +1162,6 @@ c.
 les unités de l’administration fédérale décentralisée qui tiennent leur propre
 comptabilité.
 
-15
-
-611.0
-
-Gestion financière
-
 2 Le Conseil fédéral peut, par une ordonnance:
 
 a.
@@ -1149,8 +1193,14 @@ l’Assemblée fédérale, les objectifs financiers et budgétaires généraux.
 
 a.
 
+16
+
 ils planifient, dirigent et coordonnent la gestion financière dans leur
 domaine;
+
+Finances de la Confédération - LF
+
+611.0
 
 b.
 
@@ -1186,13 +1236,7 @@ sont présentées. Au demeurant, l’unité administrative requérante répond d
 4 En règle générale, un projet est financé par une seule unité administrative. Le
 
 Conseil fédéral peut prévoir des exceptions.
-16
-
-Finances de la Confédération - LF
-
 Art. 58
-
-611.0
 
 Département fédéral des finances
 
@@ -1220,6 +1264,12 @@ bilan dans l’administration fédérale.
 2 L’AFF est habilitée à représenter la Confédération devant les tribunaux en vue de
 
 recouvrer des créances contestées ou de faire rejeter des prétentions pécuniaires non
+17
+
+611.0
+
+Gestion financière
+
 fondées. Elle peut renoncer au recouvrement si celui-ci paraît voué à l’échec ou si le
 coût est disproportionné par rapport au montant litigieux.
 Art. 60
@@ -1248,13 +1298,6 @@ trésorerie centrale pour la gestion de leurs liquidités.
 2 L’AFF et l’unité administrative rattachée fixent d’un commun accord les modalités
 
 du rattachement.
-
-17
-
-611.0
-
-Gestion financière
-
 Art. 62
 
 Placement des capitaux disponibles
@@ -1281,6 +1324,8 @@ Exécution
 1 Le Conseil fédéral édicte les dispositions d’exécution.
 2 Il détermine notamment:
 
+18
+
 a.
 
 le plan comptable général;
@@ -1297,41 +1342,29 @@ d.
 
 les sous-catégories des crédits budgétaires et des crédits d’engagement.
 
+Finances de la Confédération - LF
+
 Art. 64
+
+611.0
 
 Abrogation du droit en vigueur
 
-La loi fédérale du 6 octobre 1989 sur les finances de la Confédération5 est abrogée.
+La loi fédérale du 6 octobre 1989 sur les finances de la Confédération6 est abrogée.
 Art. 65
 
 Modification du droit en vigueur
 
 Les lois mentionnées ci-après sont modifiées comme suit:
-1. Loi du 13 décembre 2002 sur le Parlement6
+1. Loi du 13 décembre 2002 sur le Parlement7
 Art. 25, al. 1, 1re phrase, et 3
 ...
 Art. 142, al. 1, let. a, et 4
 ...
 Art. 143, al. 2 et 3bis
 ...
-5
-
-6
-
-18
-
-[RO 1990 985, 1995 836 ch. II, 1996 3042, 1997 2022 annexe ch. 2 2465 appendice
-ch. 11, 1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch. 7,
-2001 707 art. 31 ch. 2, 2002 2471, 2003 535 3543 annexe ch. II 7 4265 5191,
-2004 1633 ch. I 6 1985 annexe ch. II 3 2143]
-RS 171.10. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-Finances de la Confédération - LF
-
-611.0
-
 2. Loi du 21 mars 1997 sur l’organisation du gouvernement et
-de l’administration7
+de l’administration8
 Art. 44
 ...
 Art. 65
@@ -1351,7 +1384,25 @@ francs; pour l’exercice 2006, de 1 milliard de francs.
 
 l’art. 16, al. 2, pour les années 2004 à 2006 dépasse celui des sommes à débiter pendant cette même période, le solde du compte sera ramené à zéro à fin 2006.
 2. Disposition transitoire ad art. 64 (Abrogation du droit en vigueur)
-La loi du 6 octobre 1989 sur les finances de la Confédération8 reste applicable:
+La loi du 6 octobre 1989 sur les finances de la Confédération9 reste applicable:
+6
+
+7
+8
+
+[RO 1990 985, 1995 836 ch. II, 1996 3042, 1997 2022 annexe ch. 2 2465 appendice
+ch. 11, 1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch. 7,
+2001 707 art. 31 ch. 2, 2002 2471, 2003 535 3543 annexe ch. II 7 4265 5191,
+2004 1633 ch. I 6 1985 annexe ch. II 3 2143]
+RS 171.10. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+RS 172.010. La modification mentionnée ci-dessous est insérée dans ladite loi.
+
+19
+
+611.0
+
+Gestion financière
+
 a.
 
 à l’exécution du dernier budget approuvé avant l’entrée en vigueur de la présente loi, y compris ses suppléments;
@@ -1367,25 +1418,17 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er mai 20069
+Date de l’entrée en vigueur: 1er mai 200610
 L’entrée en vigueur des art. 41 et 55 sera fixée ultérieurement.
-
-7
-8
 
 9
 
-RS 172.010. La modification mentionnée ci-dessous est insérée dans ladite loi.
+10
+
+20
+
 [RO 1990 985, 1995 836 ch. II, 1996 3042, 1997 2022 annexe ch. 2 2465 appendice
 ch. 11, 1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch. 7,
 2001 707 art. 31 ch. 2, 2002 2471, 2003 535 3543 annexe ch. II 7 4265 5191,
 2004 1633 ch. I 6 1985 annexe ch. II 3 2143]
 ACF du 5 avril 2006 (RO 2006 1294)
-
-19
-
-611.0
-
-20
-
-Gestion financière
