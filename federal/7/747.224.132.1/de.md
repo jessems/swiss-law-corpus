@@ -4,8 +4,8 @@ sr: "747.224.132.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/304"
 title: "Verordnung des UVEK vom 14. Februar 2005 über die Inkraftsetzung der Verordnung über Sicherheitspersonal in der Fahrgastschifffahrt"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/304/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-304-20060101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/304/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-304-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Sicherheitspersonal in der Fahrgastschifffahrt
 
 747.224.132.1
 
-vom 14. Februar 2005 (Stand am 26. April 2005)
+vom 14. Februar 2005 (Stand am 1. Januar 2008)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation,
@@ -30,12 +30,9 @@ der von der Zentralkommission für die Rheinschifffahrt am 25. November 2004
 beschlossenen und in dieser Inkraftsetzungsverordnung beigefügten Fassung3 auf
 der Rheinstrecke von der schweizerischen Landesgrenze bis zur Mittleren Rheinbrücke in Basel auf den 1. Januar 2006 in Kraft gesetzt.
 Art. 2
-1 Der Kanton Basel-Stadt, vertreten durch die Rheinschifffahrtsdirektion Basel, ist
+1 Die Schweizerischen Rheinhäfen sind mit dem Vollzug der FSV4 beauftragt.5
+2 Zuständige Behörde im Sinne von § 1.04 ist das Bundesamt für Verkehr6.
 
-mit dem Vollzug der FSV4 beauftragt.
-2 Zuständige Behörde im Sinne von § 1.04 ist das Bundesamt für Wasser und Geo-
-
-logie.
 Art. 3
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
@@ -43,13 +40,20 @@ AS 2005 1831
 1
 SR 747.201
 2
-Der Text des Beschlusses (2004-II-22) kann beim Bundesamt für Wasser und Geologie
-(BWG), 2501 Biel eingesehen oder bezogen werden.
+Der Text des Beschlusses (2004-II-22) kann beim Bundesamt für Verkehr (BAV),
+3003 Bern, eingesehen oder bezogen werden.
 3
-SR 747.224.132. Diese Verordnung wird weder in der AS noch in der SR veröffentlicht.
+SR 747.224.132. Diese V wird weder in der AS noch in der SR veröffentlicht.
 Separatdrucke sind beim BBL, Verkauf Bundespublikationen, 3003 Bern, erhältlich.
 4
 SR 747.224.132
+5
+Fassung gemäss Ziff. I 7 der V des UVEK vom 22. Nov. 2007 über Anpassungen im
+Zusammenhang mit der Gründung der Schweizerischen Rheinhäfen, in Kraft seit 1. Jan.
+2008 (AS 2007 7069).
+6
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 
 1
 
@@ -57,4 +61,4 @@ SR 747.224.132
 
 2
 
-Binnenschifffahrt
+Rheinschifffahrt
