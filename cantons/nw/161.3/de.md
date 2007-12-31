@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "161.3"
 title: "Gesetz über die Entschädigung der Behördenmitglieder"
 lang: "de"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/67908/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/67912/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13238"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ Art. 4
 Entschädigung für Landratssitzungen
 
 Die Entschädigung für Landratssitzungen, inbegriffen Entschädigung für das Aktenstudium, beträgt jährlich pauschal Fr.
-3000.-.
+3320.- 15 .
 Art. 5
 
 Präsidialzulagen
@@ -62,23 +62,24 @@ Präsidialzulagen
 Die Präsidialzulagen betragen:
 1.
 
-Landratspräsidium: je Amtsjahr Fr. 6000.-, wovon Fr. 2000.- als Spesenvergütung gelten;
+Landratspräsidium: je Amtsjahr Fr. 6645.- 15 , wovon Fr. 2215.- 15 als Spesenvergütung gelten;
 
 2.
 
-Landratsvizepräsidium: je Amtsjahr Fr. 1200.-, wovon Fr. 400.- als Spesenvergütung gelten;
+Landratsvizepräsidium: je Amtsjahr Fr. 1330.- 15 , wovon Fr. 440.- 15 als Spesenvergütung gelten;
 
 3.
 
 für die Präsidien von landrätlichen Kommissionen: Zuschlag von 50 Prozent des Sitzungsgeldes, mindestens Fr.
-60.- je Sitzung.
+65.- 15 je Sitzung.
 
 Art. 6
 
 Sitzungsgeld für Kommissionssitzungen, Stundenvergütung
 
-1 Das Sitzungsgeld für Kommissionssitzungen beträgt für Mitglieder des Landrates Fr. 120.- je Halbtagessitzung;
-dauert die Sitzung weniger als zwei Stunden, beträgt das Sitzungsgeld Fr. 60.-.
+1 Das Sitzungsgeld für Kommissionssitzungen beträgt für Mitglieder des Landrates Fr. 130.- 15 je Halbtagessitzung;
+
+dauert die Sitzung weniger als zwei Stunden, beträgt das Sitzungsgeld Fr. 65.- 15 .
 2 Für eine schriftliche Berichterstattung oder einschlägige Arbeiten durch ein Kommissionsmitglied kann die
 Kommission eine angemessene Vergütung festsetzen.
 
@@ -88,7 +89,7 @@ Spesenentschädigung
 1. für Sitzungen im Kanton
 
 Die pauschale Spesenentschädigung, insbesondere für die Reise zu Landrats- und Kommissionssitzungen sowie für
-Parkierungsgebühren, beträgt jährlich Fr. 300.-; vorbehalten bleibt Art. 8.
+Parkierungsgebühren, beträgt jährlich Fr. 330.- 15 ; vorbehalten bleibt Art. 8.
 Art. 8
 
 2. für kantonsexterne Sendungen
@@ -99,9 +100,9 @@ Art. 9
 Beiträge an die Fraktionen
 
 1 Die Fraktionen erhalten einen jährlichen Beitrag zur Deckung ihrer Kosten, bestehend aus einem Grundbeitrag von
-Fr. 4000.- und einem Beitrag von Fr. 600.- je Fraktionsmitglied.
 
-2 Landratsmitglieder, die keiner Fraktion angehören, erhalten einen jährlichen Beitrag von Fr. 600.-.
+Fr. 4430.- 15 und einem Beitrag von Fr. 665.- 15 je Fraktionsmitglied.
+2 Landratsmitglieder, die keiner Fraktion angehören, erhalten einen jährlichen Beitrag von Fr. 665.- 15 .
 
 Art. 10
 
@@ -121,16 +122,16 @@ Art. 11
 
 Gehalt
 
-1 Das Jahresgehalt für die hauptamtliche Tätigkeit beträgt Fr. 135‘000.- je Mitglied des Regierungsrates.
+1 Das Jahresgehalt für die hauptamtliche Tätigkeit beträgt Fr. 158'520.- je Mitglied des Regierungsrates. 14
 2 Die Präsidialzulagen betragen:
 
 1.
 
-Landammann: Fr. 12‘000.-;
+Landammann: Fr. 13'920.–;
 
 2.
 
-Landesstatthalterin oder Landesstatthalter: Fr. 3000.-.
+Landesstatthalterin oder Landesstatthalter: Fr. 3'480.–. 14
 
 3 Das Sitzungsgeld für die Teilnahme an den Sitzungen des Landrates, des Regierungsrates, von Kommissionen und
 von Ausschüssen ist in diesem Jahresgehalt inbegriffen.
@@ -139,14 +140,14 @@ Art. 12
 
 Spesenpauschale
 
-Jedes Mitglied des Regierungsrates erhält eine pauschale Spesenvergütung im Betrag von Fr. 8000.- je Jahr.
+Jedes Mitglied des Regierungsrates erhält eine pauschale Spesenvergütung im Betrag von Fr. 8860.- 15 je Jahr.
 Art. 13
 
-Anpassung des Gehalts
+Anpassung des Gehalts 14
 
-Das Gehalt und die Präsidialzulagen gemäss Art. 11 entsprechen dem Stand per 1. Juli 1998; deren Anpassung erfolgt
-jährlich im gleichen Umfang wie die Veränderung der Lohnsumme des Personals des Kantons gemäss Art. 33 Abs. 1
-Ziff. 2 und 3 des Personalgesetzes 3 .
+Das Gehalt und die Präsidialzulagen gemäss Art. 11 entsprechen dem Stand per 1. Januar 2007; deren Anpassung
+erfolgt jährlich im gleichen Umfang wie die Veränderung der Lohnsumme des Personals des Kantons gemäss Art. 33
+Abs. 1 Ziff. 2 und im hälftigen Umfang gemäss Ziff. 3 des Personalgesetzes 3 .
 Art. 14
 
 Beiträge
@@ -196,9 +197,9 @@ Art. 18
 Versicherung gegen Unfall
 
 1 Bei Berufsunfällen haben die Mitglieder des Regierungsrates Anspruch auf das volle Gehalt bis zur Wiedererlangung
+
 der Arbeitsfähigkeit oder bis zum Bezug von Altersleistungen gemäss Art. 24 und 25 sowie auf die Bezahlung der
 Heilungskosten im Rahmen der Versicherungsbedingungen.
-
 2 Bei Nichtberufsunfällen haben die Mitglieder des Regierungsrates Anspruch auf die Bezahlung der Heilungskosten
 sowie auf das volle Gehalt für die Dauer der ersten sechs Monate, während sich für die folgende Zeit der
 Gehaltsanspruch auf den Betrag der Versicherungsleistung vermindert.
@@ -281,11 +282,15 @@ bis zu 4 volle Amtsjahre: 21 Prozent;
 2.
 
 je weiteres volles Amtsjahr: 3 Prozent, höchstens jedoch 45 Prozent.
-2 Die Kürzung der Übergangsrente richtet sich sinngemäss nach Art. 22.
 
-3 Die Übergangsrente wird bis zum Anspruchsbeginn auf Alters- oder Hinterlassenenleistungen entrichtet; sie wird
-während dem Bezug einer Abgangsentschädigung aufgeschoben.
+2 Die vorstehenden Renten entsprechen einem Umwandlungssatz von 7.2 Prozent. Bei der Festsetzung der Rente
+werden die aktuell gültigen Umwandlungssätze gemäss Art. 11 des Gesetzes über die kantonale Pensionskasse
+(Pensionskassengesetz) 4 für die Berechnung herangezogen. 14
+3 Die Kürzung der Übergangsrente richtet sich sinngemäss nach Art. 22. 14
 
+4 Die Übergangsrente wird bis zum Anspruchsbeginn auf Alters- oder Hinterlassenenleistungen entrichtet; sie wird
+
+während des Bezugs einer Abgangsentschädigung aufgeschoben. 14
 d)
 
 Altersleistungen
@@ -295,9 +300,8 @@ Art. 24
 Altersrente
 
 1 Das ehemalige Mitglied des Regierungsrates hat ab Anspruchsbeginn auf eine ordentliche AHV-Altersrente einen
-
 Anspruch auf eine Altersrente.
-2 Der Betrag der jährlichen Altersrente wird, bezogen auf das anrechenbare Gehalt gemäss Abs. 3, wie folgt abgestuft:
+2 Der Betrag der jährlichen Altersrente wird, bezogen auf das anrechenbare Gehalt gemäss Abs. 4, wie folgt abgestuft:
 
 1.
 
@@ -305,11 +309,14 @@ bis zu 4 vollen Amtsjahren: 21 Prozent;
 
 2.
 
-je weiteres volles Amtsjahr: 3 Prozent, höchstens jedoch 45 Prozent.
+je weiteres volles Amtsjahr: 3 Prozent, höchstens jedoch 45 Prozent. 14
 
-3 Das anrechenbare Gehalt entspricht dem zuletzt entrichteten Bruttogehalt, ohne Anrechnung der Präsidialzulagen;
-von diesem Gehalt wird 80 Prozent des Betrages der maximalen einfachen AHV-Altersrente (Koordinationsabzug)
-abgezogen.
+3 Die vorstehenden Renten entsprechen einem Umwandlungssatz von 7.2 Prozent. Bei der Festsetzung der Rente
+werden die aktuell gültigen Umwandlungssätze gemäss Art. 11 des Gesetzes über die kantonale Pensionskasse
+(Pensionskassengesetz) 4 für die Berechnung herangezogen. 14
+4 Das anrechenbare Gehalt entspricht dem zuletzt entrichteten Bruttogehalt ohne Anrechnung der Präsidialzulagen;
+von diesem Gehalt wird 80 Prozent des Betrages von 7/8 der maximalen einfachen AHV-Altersrente
+(Koordinationsabzug) abgezogen. Dieser Koordinationsabzug beträgt mindestens Fr. 25'320.-. 14
 
 Art. 25
 
@@ -369,6 +376,7 @@ a) allgemein
 1 Die Höhe der Ehegattenrente beträgt beim Tod eines aktiven Mitgliedes des Regierungsrates 30 Prozent des
 anrechenbaren Gehalts, zahlbar bis das ehemalige Mitglied des Regierungsrates eine ordentliche AHV-Altersrente
 erhalten hätte.
+
 2 Die Höhe der Ehegattenrente beträgt beim Tod eines Invalidenrentners zwei Drittel der laufenden Invalidenrente,
 zahlbar bis zum Anspruchsbeginn auf eine ordentliche AHV-Altersrente. Danach beträgt sie zwei Drittel der ordentlichen
 Altersrente. Die ordentliche Altersrente wird berechnet mit der Annahme, das ehemalige Mitglied des Regierungsrates
@@ -381,7 +389,6 @@ b) Kürzung bei grossem Altersunterschied
 
 Ist die überlebende Ehegattin oder der überlebende Ehegatte mehr als 20 Jahre jünger als das ehemalige Mitglied des
 Regierungsrates, vermindert sich die Rente für jedes diesen Altersunterschied übersteigende Jahr um zweieinhalb
-
 Prozent der ordentlichen Ehegattenrente.
 Art. 30
 
@@ -454,6 +461,7 @@ Art. 35
 
 1 Der Anspruch auf Invalidenleistungen beginnt mit der Aufhebung der Amtstätigkeit, frühestens jedoch nach
 Beendigung der Zahlungen der Krankentaggeld- oder Unfalltaggeldversicherung.
+
 2 Der Anspruch erlischt:
 
 1.
@@ -474,7 +482,6 @@ Art. 36
 3. Berechnung
 
 Ist das ehemalige Mitglied des Regierungsrates im Sinne der IV mindestens zu zwei Dritteln invalid, wird eine volle
-
 Invalidenrente gewährt. Die jährliche Vollinvalidenrente beträgt bis zum Anspruchsbeginn auf eine ordentliche AHVAltersrente 60 Prozent des zuletzt bezogenen anrechenbaren Gehalts. Danach wird sie abgelöst durch die Altersrente.
 Die ordentliche Altersrente wird berechnet mit der Annahme, das ehemalige Mitglied des Regierungsrates sei bis zum
 Anspruchsbeginn auf eine ordentliche AHV-Altersrente im Amt verblieben.
@@ -547,14 +554,15 @@ Präsidium II: 100 Prozent;
 wirtschaftlichen Folgen von Invalidität, Alter und Tod versichert. Die Leistung von Sozialversicherungsbeiträgen und von
 Beiträgen an die Prämien der Krankentaggeld- und Unfallversicherung richtet sich sinngemäss nach Art. 14 Ziff. 3 und 4.
 Im weitern sind Art. 19 und 20 sinngemäss anwendbar.
-3 Das Jahresgehalt für die Vizepräsidien des Obergerichts und des Verwaltungsgerichts beträgt Fr. 3600.-.
+
+3 Das Jahresgehalt für die Vizepräsidien des Obergerichts und des Verwaltungsgerichts beträgt Fr. 4100.- 15 .
 
 Art. 42
 
 b) Vorsitzende der Gerichtsabteilungen
 
 Das Gesamtgericht kann den Vorsitzenden der Gerichtsabteilungen eine zusätzliche Entschädigung bis höchstens Fr.
-2200.- je Jahr ausrichten; die Gerichtspräsidien haben keinen Anspruch auf eine zusätzliche Entschädigung.
+2435.- 15 je Jahr ausrichten; die Gerichtspräsidien haben keinen Anspruch auf eine zusätzliche Entschädigung.
 Art. 43
 
 c) Anpassung der Gehälter
@@ -564,14 +572,14 @@ Art. 44
 
 2. Spesenpauschale für Gerichtspräsidien
 
-Zusätzlich zum Gehalt der Gerichtspräsidien wird eine jährliche pauschale Spesenvergütung im Betrag von Fr. 2000.- für
-vollamtliche und Fr. 1000.- für nebenamtliche Präsidentinnen und Präsidenten entrichtet.
+Zusätzlich zum Gehalt der Gerichtspräsidien wird eine jährliche pauschale Spesenvergütung im Betrag von Fr. 2215.15 für vollamtliche und Fr. 1105.- 15 für nebenamtliche Präsidentinnen und Präsidenten entrichtet.
 Art. 45
 
 3. Sitzungsgeld
 
-1 Das Sitzungsgeld für Gerichtssitzungen beträgt für Mitglieder des Gerichtes Fr. 120.- je Halbtagessitzung; dauert die
-Sitzung weniger als zwei Stunden, beträgt das Sitzungsgeld Fr. 60.-.
+1 Das Sitzungsgeld für Gerichtssitzungen beträgt für Mitglieder des Gerichtes Fr. 130.- 15 je Halbtagessitzung; dauert
+
+die Sitzung weniger als zwei Stunden, beträgt das Sitzungsgeld Fr. 65.- 15 .
 2 Für die Leitung einer Gerichtssitzung, für die Durchführung eines Vorverfahrens oder für die Durchführung einer
 Anhörung durch eine Richterin oder einen Richter setzt die zuständige Gerichtsabteilung eine angemessene Vergütung
 fest.
@@ -581,10 +589,11 @@ Art. 46
 
 4. Aktenstudium
 
-1 Die Gerichte setzen die Entschädigung für das Aktenstudium im Rahmen von Fr. 30.- bis Fr. 250.- einheitlich je
-Richterin beziehungsweise Richter und je Fall fest; bei Prozessen mit ausserordentlichem Zeitaufwand, insbesondere
+1 Die Gerichte setzen die Entschädigung für das Aktenstudium im Rahmen von Fr. 35.- 15 bis Fr. 275.- 15 einheitlich
+
+je Richterin beziehungsweise Richter und je Fall fest; bei Prozessen mit ausserordentlichem Zeitaufwand, insbesondere
 wenn in einem Fall ein nochmaliges oder zusätzliches Aktenstudium notwendig ist, kann die Entschädigung für das
-Aktenstudium höchstens auf Fr. 500.- festgelegt werden.
+Aktenstudium höchstens auf Fr. 555.- 15 festgelegt werden.
 2 Für ein schriftliches Referat einer Richterin oder eines Richters setzt die zuständige Gerichtsabteilung eine
 angemessene Vergütung fest.
 3 Im Gehalt der Gerichtspräsidien ist die Entschädigung für das Aktenstudium inbegriffen.
@@ -593,8 +602,9 @@ Art. 47
 
 Friedensrichter
 
-1 Die Friedensrichter beziehen als Entschädigung Fr. 120.- je Halbtagessitzung; dauert die Sitzung weniger als zwei
-Stunden, beträgt das Sitzungsgeld Fr. 60.-.
+1 Die Friedensrichter beziehen als Entschädigung Fr. 130.- 15 je Halbtagessitzung; dauert die Sitzung weniger als
+
+zwei Stunden, beträgt das Sitzungsgeld Fr. 65.- 15 .
 2 Im weiteren beziehen die Friedensrichter als Entschädigung die in der Gesetzgebung 5 festgesetzten Gebühren.
 
 Art. 48
@@ -619,16 +629,18 @@ Art. 50
 
 Sitzungsgeld
 
-Das Sitzungsgeld für Kommissionssitzungen beträgt Fr. 120.- je Halbtagessitzung; dauert die Sitzung weniger als zwei
-Stunden, beträgt das Sitzungsgeld Fr. 60.-.
+Das Sitzungsgeld für Kommissionssitzungen beträgt Fr. 130.- 15 je Halbtagessitzung; dauert die Sitzung weniger als
+zwei Stunden, beträgt das Sitzungsgeld Fr. 65.- 15 .
 Art. 51
 
 Schriftliche Berichterstattung, Aktenstudium
 
 1 Für eine schriftliche Berichterstattung oder einschlägige Arbeiten durch ein Kommissionsmitglied kann die
 Kommission eine angemessene Vergütung festsetzen.
+
 2 Muss vor einer Sitzung ein umfangreiches Dossier studiert werden, kann die Kommission eine angemessene
-Vergütung festsetzen; die Vergütung beträgt in der Regel Fr. 30.- je Stunde.
+
+Vergütung festsetzen; die Vergütung beträgt in der Regel Fr. 35.- 15 je Stunde.
 3 Die Entschädigung für besondere Facharbeiten setzt der Regierungsrat fest.
 
 Art. 52
@@ -636,7 +648,7 @@ Art. 52
 Zulage für die Sitzungsleitung
 
 Für die Sitzungsleitung erhält das betreffende Kommissionsmitglied eine Zulage im Umfang von 50 Prozent des
-Sitzungsgeldes, mindestens Fr. 60.- je Sitzung.
+Sitzungsgeldes, mindestens Fr. 65.- 15 je Sitzung.
 6.
 
 Gemeinsame Bestimmungen
@@ -713,6 +725,7 @@ Versicherung gegen Unfall
 Behördentätigkeit versichert.
 2 Die Gerichtspräsidien haben bei Berufsunfällen Anspruch auf das volle Gehalt bis zur Wiedererlangung der
 Arbeitsfähigkeit oder Pensionierung sowie auf die Bezahlung der Heilungskosten im Rahmen der
+
 Versicherungsbedingungen.
 3 Bei Nichtberufsunfällen haben die Behördenmitglieder gemäss Abs. 2 Anspruch auf die Bezahlung der
 Heilungskosten sowie auf das volle Gehalt für die Dauer von sechs Monaten, während sich für die folgende Zeit der
@@ -725,7 +738,6 @@ Versicherung gegen Krankheit
 
 1 Die Gerichtspräsidien haben bei Krankheit für die ersten sechs Monate Anspruch auf das volle Gehalt, während sich
 für die folgende Zeit der Gehaltsanspruch auf den Betrag der Leistung der Krankentaggeldversicherung vermindert.
-
 2 Die Versicherungsleistung während der vollen Gehaltszahlung fällt in die Staatskasse.
 
 IV.
@@ -770,10 +782,8 @@ Regierungsrates.
 
 Art. 61
 
-Gehaltsfortzahlung für den Regierungsrat
+... 14
 
-Mitglieder des Regierungsrates, die im Jahre 1998 nicht mehr gewählt wurden, erhalten die Gehaltsfortzahlung gemäss
-Art. 19.
 Art. 62
 
 Ruhegehalt und Witwenrente für den Obergerichts-präsidenten und den
@@ -796,12 +806,14 @@ Art. 64
 Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum; es ist im Amtsblatt zu veröffentlichen.
+
 2 Es tritt unter Vorbehalt der Annahme der Änderung der Kantonsverfassung betreffend die Wahl der kantonalen
+
 Gerichte 10 sowie der zugehörigen Änderung des Gerichtsgesetzes 11 auf den 1. Juli 2000 in Kraft und ist in die
 Gesetzessammlung aufzunehmen.
 3 Alle mit ihm im Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere die Vollziehungsverordnung
-
 vom 2. Juli 1997 zum Gesetz über die kantonalen und kommunalen Behörden (Behördenverordnung) 12 .
+
 Endnoten
 1
 
@@ -854,3 +866,12 @@ A 1997, 1063, 1538; 1998, 1007
 13
 
 Fassung gemäss Landratsbeschluss vom 5. Mai 2004, A 2004, 807, 1270; in Kraft seit 1. Juli 2004
+
+14
+
+Fassung gemäss Landratsbeschluss vom 19. September 2007, A 2007, 1541, 1791;
+in Kraft seit 1. Januar 2008
+
+15
+
+Teuerungsausgleich gestützt auf Art. 57 per 1. Januar 2008
