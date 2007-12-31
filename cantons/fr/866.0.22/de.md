@@ -1,350 +1,323 @@
 ---
 jurisdiction: "FR"
 number: "866.0.22"
-title: "Beschluss über Massnahmen gegen unerlaubte Arbeit im Baugewerbe"
+title: "Ausführungsverordnung zur Bundesgesetzgebung gegen die Schwarzarbeit"
 lang: "de"
-version: "2003-12-01"
-source: "https://www.lexfind.ch/tolv/26494/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/26498/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5786"
 format: "pdf"
 ---
 
 866.0.22
-Beschluss
-vom 18. Juni 2001
+Ausführungsverordnung
+vom 18. Dezember 2007
 
-über Massnahmen gegen unerlaubte Arbeit im Baugewerbe
-(MUABB)
+zur Bundesgesetzgebung gegen die Schwarzarbeit
+(AVGSA)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf Artikel 55 des Gesetzes vom 8. Mai 1848 über die
-Organisation des Staatsrates und seiner Direktionen;
+gestützt auf das Bundesgesetz vom 17. Juni 2005 über Massnahmen zur
+Bekämpfung der Schwarzarbeit (Bundesgesetz gegen die Schwarzarbeit;
+BGSA);
+gestützt auf die Verordnung vom 6. September 2006 über die Massnahmen
+zur Bekämpfung der Schwarzarbeit (Verordnung gegen die Schwarzarbeit;
+VOSA);
+gestützt auf die Verordnung vom 2. Juni 2004 über die flankierenden
+Massnahmen zum freien Personenverkehr (FMV);
 in Erwägung:
-Als Antwort auf die Interpellation Eveline Krauskopf/Benoît Rey vom
-26. November 1998 über die Bekämpfung der Schwarzarbeit im
-Baugewerbe beschloss der Staatsrat am 19. Januar 1999, eine
-Arbeitsgruppe zur Prüfung der zu ergreifenden Massnahmen einzusetzen.
-Aufgrund des Berichts dieser Arbeitsgruppe stellte der Staatsrat fest, dass
-die Sozialpartner einen Konsens gefunden hatten darüber, wie die
-Schwarzarbeit im Baugewerbe zu bekämpfen sei. Er beauftragte deshalb
-deren Organisationen, in Zusammenarbeit mit den betroffenen kantonalen
-Behörden die Möglichkeit von Kontrollen zu prüfen.
-Im Jahr 2000 wurden die Vorbereitungsarbeiten abgeschlossen und zwei
-Inspektoren für das Baugewerbe eingestellt. Zudem wurden die
-Beziehungen zwischen den verschiedenen Parteien (Arbeitgeber,
-Gewerkschaften und kantonale Behörden) in einem Entwurf zu einer
-Vereinbarung geregelt, die unterzeichnet werden soll, sobald dieser
-Beschluss verabschiedet ist.
-Auf Antrag der Volkswirtschafts-, Verkehrs- und Energiedirektion,
+Am 1. Januar 2008 wird das Bundesgesetz vom 17. Juni 2005 über
+Massnahmen zur Bekämpfung der Schwarzarbeit (Bundesgesetz gegen
+Schwarzarbeit; BGSA) in Kraft treten. Der Kanton Freiburg muss deshalb
+Vollzugsbestimmungen zu diesem Gesetz erlassen. Um in Bezug auf die
+entsprechenden
+kantonalen
+Aufgaben
+vorzugreifen,
+hat
+die
+Volkswirtschaftsdirektion
+bereits
+2005
+beschlossen,
+die
+Ausführungsbestimmungen zum oben erwähnten Bundesgesetz in ihren
+Gesetzesentwurf über die Beschäftigung und den Arbeitsmarkt (BAMG)
+aufzunehmen. Dieser wurde am 16. November 2005 in die Vernehmlassung
+gegeben.
+Infolge
+verschiedener
+Verschiebungen
+konnte
+der
+Gesetzesentwurf jedoch nicht innerhalb der vorgesehenen Frist dem
+Grossen Rat vorgelegt werden.
+Deshalb muss bis zur Verabschiedung des kantonalen Gesetzesentwurfs die
+Ausführung des BGSA über die vorliegende Verordnung sichergestellt
+werden, die folglich nur vorübergehend in Kraft treten wird.
+Auf Antrag der Volkswirtschaftsdirektion,
 
 beschliesst:
 
 1
 
-Massnahmen gegen unerlaubte Arbeit im Baugewerbe – B
+Bekämpfung der Schwarzarbeit – V
 
-866.0.22
-
-1. KAPITEL
-Allgemeine Bestimmungen
 Art. 1
-Gegenstand und Ziel
-Dieser Beschluss soll durch die Einführung von Kontroll- und
-Sanktionsmassnahmen und unter Einbezug der betroffenen Institutionen
-und Partner die unerlaubte Arbeit (Schwarzarbeit) im Baugewerbe
-bekämpfen.
-Art. 2
-Definitionen
-1 Als unerlaubte Arbeit gelten namentlich:
-a) die versteckte Beschäftigung von ausländischen Arbeitnehmerinnen
-und Arbeitnehmern unter Verletzung von Bestimmungen des
-Ausländerrechts;
-b) die Beschäftigung von Arbeitnehmerinnen und Arbeitnehmern, die bei
-den obligatorischen Sozialversicherungen nicht angemeldet sind;
-c) die nicht gemeldete Beschäftigung von Arbeitnehmerinnen und
-Arbeitnehmern, die Leistungen der Arbeitslosenversicherung oder
-einer andern Sozial- oder Privatversicherung beziehen;
-d) Arbeiten, die von Arbeitnehmerinnen und Arbeitnehmern in
-Verletzung eines Gesamtarbeitsvertrages, insbesondere in ihrer
-Freizeit, ausgeführt werden;
-e) die Ausführung von Arbeiten im Rahmen eines Arbeitsverhältnisses,
-dem eine falsche Bezeichnung gegeben wird, um die einschlägigen
-gesetzlichen Bestimmungen zu umgehen (Scheinselbständigkeit);
-f) die in Verletzung der gesetzlichen Meldepflicht bei den
-Steuerbehörden nicht gemeldete Beschäftigung von Arbeitnehmerinnen
-und Arbeitnehmern;
-g) die Ausführung von Arbeiten gegen ein Entgelt, das weder in der
-Buchhaltung ausgewiesen noch gemäss den einschlägigen Gesetzen
-gemeldet wird.
-2 Unter Baugewerbe versteht man die Berufe des Bauhaupt- und
-Baunebengewerbes sowie die Baudienstleistungen. Das Bauhauptgewerbe
-umfasst insbesondere die Maurer, die Berufe des Tiefbaus und verwandte
-Berufe
-wie
-Gerüstmonteure
-und
-Unterlagsbodenleger;
-das
-Baunebengewerbe umfasst insbesondere die Maler und Gipser, Schreiner,
-Zimmerleute, Metallbauer, Glaser, Bodenleger, Installateure aller Art
-(Sanitär,
-Heizung,
-Lüftung,
-Elektrizität,
-Lifte
-usw.)
-und
-2
-
-Massnahmen gegen unerlaubte Arbeit im Baugewerbe – B
 
 866.0.22
 
-Landschaftsgärtner; die Baudienstleistungen umfassen insbesondere die
-Reinigungsunternehmen.
-2. KAPITEL
-Organisation von Kontrollen
-Art. 3
-Tripartite Kommission
-1 Unter der Bezeichnung Tripartite Aufsichtskommission zur Bekämpfung
-der Schwarzarbeit im Baugewerbe (Kommission) wird eine Kommission
-mit einem Präsidenten und zwölf Mitgliedern eingesetzt, die sich
-paritätisch aus Vertretern der Arbeitgeber, der Arbeitnehmer und des
-Kantons zusammensetzt.
-2 Die Mitglieder der Kommission und deren Präsident, der grundsätzlich
-nicht aus dem erwähnten Personenkreis stammt, werden vom Staatsrat
-nach Artikel 2 des Gesetzes vom 22. September 1982 betreffend die Dauer
-der öffentlichen Nebenämter ernannt.
-3 Die
-Arbeitgeber- und Arbeitnehmerverbände können Vertreter
-vorschlagen.
-4 Die Kommission ist der Volkswirtschaftsdirektion administrativ
-zugewiesen.
-5 Die Beziehungen zwischen den Sozialpartnern und dem Kanton werden
-in einer besonderen Vereinbarung geregelt, die auch die Arbeitsweise der
-Kommission regelt.
-Art. 4
-Kompetenzen der Kommission
-1 Die Kommission hat folgende Aufgaben:
-a) Sie schlägt dem Staatsrat Massnahmen zur Bekämpfung der
-unerlaubten Arbeit vor.
-b) Sie sorgt dafür, dass die Einhaltung der Gesetzesbestimmungen und
-Gesamtarbeitsverträge im Baugewerbe kontrolliert wird.
-c) Sie sorgt dafür, dass Unternehmen und Bauplätze regelmässig
-kontrolliert werden.
-d) Auf Grund der Berichte ergreift sie geeignete Massnahmen und
-analysiert deren Auswirkungen.
-2 Sie übernimmt die übrigen Aufgaben, die ihr dieser Beschluss überträgt.
+Gegenstand
 
-3
-
-Massnahmen gegen unerlaubte Arbeit im Baugewerbe – B
-
-866.0.22
-
-Art. 5
-Inspektoren für das Baugewerbe
-1 Die Kommission stellt zur Durchführung der Kontrollen kompetente und
-ausgebildete Inspektoren an.
-2 Der Kanton kann einen Legitimationsausweis an die Inspektoren
-abgeben, die die Voraussetzungen nach Artikel 6 erfüllen. Er kann diese
-Personen vereidigen.
-Art. 6
-
-Ausbildung
-
-1 Die Inspektoren für das Baugewerbe müssen über eine Ausbildung oder
-
-über Berufserfahrung verfügen, die gewährleistet, dass ihre Sachkenntnisse
-zur Ausübung dieser Funktion ausreichen.
-2 Sie müssen zudem regelmässig Weiterbildungskurse besuchen, die vom
-Kanton in Zusammenarbeit mit den Sozialpartnern organisiert werden.
-Art. 7
-Schweigepflicht
-Die Inspektoren, die Kommissionsmitglieder und deren Mitarbeiterinnen
-und Mitarbeiter sowie die Mitarbeiterinnen und Mitarbeiter der in Artikel
-14 Abs. 2 erwähnten Behörden sind zur Verschwiegenheit verpflichtet
-über alle Feststellungen oder Angelegenheiten, die ihnen beim Vollzug
-dieses Beschlusses zur Kenntnis gelangen. Die Auskunfts- und
-Mitwirkungspflicht bleibt vorbehalten.
-Art. 8
-Kontrollen
-Die Inspektoren für das Baugewerbe führen Besuche in Betrieben,
-Werkstätten, Baustellen und allen anderen Arbeitsstellen durch und
-überprüfen die Einhaltung der einschlägigen gesamtarbeitsvertraglichen
-und gesetzlichen Bestimmungen über unerlaubte Arbeit.
-2 Die Kontrollen können von Amtes wegen oder auf Anzeige hin erfolgen.
 1
 
-Art. 9
-Kompetenzen
-1 Die Inspektoren können alle Überprüfungen vornehmen, mit denen
-Verstösse gegen die einschlägigen Bestimmungen und die
-Widerrechtlichkeit einer Beschäftigung nachgewiesen werden können. Sie
-dürfen insbesondere :
-a) einen Betrieb oder eine Arbeitsstelle jederzeit betreten;
-b) von Arbeitgebern und Arbeitnehmern alle zweckdienlichen Auskünfte
-verlangen ;
-c) alle erforderlichen Dokumente einsehen und fotokopieren;
-ausnahmsweise dürfen sie diese Dokumente auch mitnehmen, wenn
-4
+Diese Verordnung führt provisorisch die Bundesgesetzgebung über
+Massnahmen zur Bekämpfung der Schwarzarbeit aus.
+2 Sie bezeichnet die kantonalen Organe, die mit der Ausführung dieser
+Gesetzgebung beauftragt sind.
+Art. 2
 
-Massnahmen gegen unerlaubte Arbeit im Baugewerbe – B
+Staatsrat
+
+1
+
+Der Staatsrat übt die Oberaufsicht über die Anwendung dieser
+Verordnung aus.
+2 Er legt auf Antrag der in Artikel 3 erwähnten Kommission regelmässig
+die kantonale Strategie bei der Bekämpfung der Schwarzarbeit fest.
+Art. 3
+
+Kommission
+
+1 Die durch die Verordnung über die flankierenden Massnahmen zum freien
+
+Personenverkehr errichtete Aufsichtskommission über den Arbeitsmarkt
+(die Kommission) erfüllt die Aufgaben, die ihr gemäss der vorliegenden
+Verordnung übertragen werden.
+2 Sie legt die kantonalen Ziele und Aktionspläne für die Bekämpfung der
+Schwarzarbeit fest.
+Art. 4
+
+Kantonale Amtsstelle
+a) Stellung
+Das Amt für den Arbeitsmarkt (das Amt) ist das nach der
+Bundesgesetzgebung vorgesehene kantonale Kontrollorgan, das mit der
+Bekämpfung der Schwarzarbeit beauftragt ist.
+Art. 5
+
+b) Aufgaben
+
+1 Das Amt führt Kontrollen gemäss der Bundesgesetzgebung durch und
+
+setzt dafür seine Inspektorinnen und Inspektoren ein.
+Bei Bedarf kann es die Dienste aussenstehender Fachpersonen
+beanspruchen.
+3 Es sorgt dafür, dass die mit den Kontrollen betrauten Personen über die
+erforderlichen Kenntnisse und Fähigkeiten in der Arbeitsmarktkontrolle
+verfügen.
+4 Es sorgt dafür, dass die Mitarbeiterinnen und Mitarbeiter das
+Amtsgeheimnis und die Vorschriften über den Datenschutz beachten.
+5 Es stellt sicher, dass Personen, die im kantonalen Kontrollorgan oder für
+dieses Organ arbeiten, nicht in einem direkten wirtschaftlichen
+Konkurrenzverhältnis zu den kontrollierten Betrieben stehen.
+2
+
+2
+
+Bekämpfung der Schwarzarbeit – V
+
+Art. 6
 
 866.0.22
 
-das Unternehmen oder die betroffene Person eine Kopie erhalten oder
-ihre Zustimmung gegeben hat;
-d) die Identität der Arbeitnehmerinnen und Arbeitnehmer kontrollieren;
-e) das Vorweisen von Aufenthalts- und Arbeitsbewilligungen verlangen.
-2 Die Inspektoren dürfen auf keinen Fall Massnahmen ergreifen, die die
-persönliche Freiheit der kontrollierten Arbeitgeber und Arbeitnehmer
-beeinträchtigen (Durchsuchung, Verhaftung usw.). Sie können sich wenn
-nötig von der Polizei unterstützen lassen, insbesondere wenn es zur
-Durchführung von Kontrollen im Sinne der Buchstaben d und e
-erforderlich ist.
-3 Wenn die Polizei von den Inspektoren zu Hilfe gerufen wird, übergibt sie
-diesen sofort alle Dokumente und Auskünfte, die sie erhalten hat.
+c) Befugnisse
+
+1
+
+Das Amt verfügt Sanktionen im Bereich des öffentlichen
+Beschaffungswesens und der Finanzhilfen gemäss den Gesetzgebungen des
+Bundes und des Kantons.
+2 Das Gesetz über die Verwaltungsrechtspflege (VRG) ist auf seine
+Verfügungen anwendbar.
+3 Das Amt stellt der zuständigen Bundesbehörde, den betroffenen
+kantonalen Behörden und der Kommission eine Kopie seiner Verfügungen
+zu. Die Kommission leitet diese an die betroffenen paritätischen Organe
+weiter.
+Art. 7
+Kontrollen
+Kontrollen können von Amtes wegen oder auf Anzeige durchgeführt
+werden.
+2 Sie werden entsprechend den Bestimmungen der Bundesgesetzgebung
+ausgeführt.
+1
+
+Art. 8
+
+Delegation der Kontrolltätigkeiten
+a) Im Allgemeinen
+1 Die Kontrolltätigkeiten können auf Antrag der Kommission gemäss der
+Bundesgesetzgebung delegiert werden.
+2 Die Delegation von Kontrolltätigkeiten wird im Einzelnen in einer
+Leistungsvereinbarung zwischen dem Amt und dem beauftragten Dritten
+geregelt. Die Leistungsvereinbarung regelt insbesondere den Umfang der
+Delegation, die Kontrolldichte, den Inhalt der Kontrollprotokolle und die
+Entschädigung des beauftragten Kontrollorgans.
+3 Wurde das Kontrollorgan durch einen Gesamtarbeitsvertrag eingesetzt, so
+kann es lediglich Betriebe kontrollieren, die dem betreffenden
+Gesamtarbeitsvertrag unterstehen.
+4 Wird die Kontrolltätigkeit an Dritte delegiert, stellt das Amt sicher, dass
+die kontrollierenden Personen in keinem direkten wirtschaftlichen
+Konkurrenzverhältnis zu den kontrollierten Personen stehen.
+Art. 9
+
+b) Im Baugewerbe
+
+1
+
+Für das Jahr 2008 werden die Kontrollen im Baugewerbe von den
+Inspektoren durchgeführt, die gemäss dem Beschluss vom 18. Juni 2001
+über Massnahmen gegen unerlaubte Arbeit im Baugewerbe (MUABB)
+angestellt wurden.
+2 Die Sozialpartner können den Umfang der Kontrollen und die geeigneten
+Strukturen für deren Ausführung gestützt auf die Vereinbarung vom 5. Juli
+3
+
+Bekämpfung der Schwarzarbeit – V
+
+866.0.22
+
+2001 bestimmen, die sie über die Kontrolle der Baustellen und der
+Bauunternehmungen im Kanton Freiburg abgeschlossen haben.
+3 Sie können die administrativen Aufgaben in Verbindung mit dem
+Kontrollorgan einer paritätischen Kommission übertragen, die an der oben
+erwähnten Vereinbarung beteiligt ist.
+4 Während des in Absatz 1 genannten Zeitraumes werden die von den
+Inspektoren des Baugewerbes durchgeführten Kontrollen mindestens im
+gleichen Umfang wie nach MUABB finanziert.
+5 Im Übrigen ist Artikel 8 Abs. 2 dieser Verordnung anwendbar.
 Art. 10
 
-Pflichten der Arbeitgeber und der andern kontrollierten
-Personen
-Arbeitgeber und andere Personen, die kontrolliert werden, haben die
-Pflicht, den zuständigen Organen auf deren Verlangen hin alle
-zweckdienlichen Dokumente herauszugeben und Auskünfte zu erteilen. Sie
-müssen den zuständigen Organen zudem jederzeit freien Zutritt zu den
-Arbeitsstellen und Verwaltungsräumen gewähren.
+Kontrollprotokolle und Anzeigerapporte
+
+1 Das Kontrollprotokoll wird gemäss den Vorschriften des Bundesgesetzes
+
+erstellt. Es wird umgehend an das Amt weitergeleitet. Gegebenenfalls
+erstellt das Amt daraufhin einen Anzeigerapport.
+2 Der Anzeigerapport informiert über die festgestellten Verstösse und die
+Identität der betroffenen Personen. Er wird zusammen mit dem
+Kontrollprotokoll an die Kommission und die Entscheidbehörden
+weitergeleitet.
+3 Die Kommission leitet den Anzeigerapport an die betroffenen
+paritätischen Kommissionen weiter.
+4 In seinem Anzeigerapport ersucht das Amt die betroffenen Behörden,
+über die festgestellten Verstösse zu entscheiden. Diese informieren das
+Amt und die Kommission über ihre Entscheide und die ausgesprochenen
+Sanktionen gemäss den Vorschriften des Bundesrechts.
+5 Die Kommission informiert die betroffenen paritätischen Kommissionen
+über die ausgesprochenen Sanktionen.
 Art. 11
-Protokolle
-1 Die Inspektoren halten die gemachten Feststellungen (Vorliegen oder
-Nichtvorliegen von Verstössen) in einem Protokoll fest. Werden Verstösse
-festgestellt, so sind im Protokoll der Sachverhalt und, wenn möglich, die
-verletzten Gesetzesbestimmungen aufzuführen.
-2 Ein Protokoll darf nur Feststellungen erwähnen, die im Zusammenhang
-mit der Bekämpfung der unerlaubten Arbeit stehen. Andere Feststellungen,
-sei es bezüglich des Betriebs oder der kontrollierten Person, dürfen nicht
-erwähnt werden.
-3 Das Protokoll ist soweit möglich vom Arbeitgeber, einem seiner Vertreter
-oder von der kontrollierten Person sofort auf der Arbeitsstelle zu
-unterzeichnen.
-4 Das Protokoll wird unverzüglich der Kommission zugestellt.
+
+Massnahmen
+
+1 Besteht ein Verdacht auf Schwarzarbeit und weigert sich der Betrieb, bei
+
+der Feststellung des Sachverhalts mitzuwirken, so kann das Amt auf Antrag
+der kontrollierenden Personen die umgehende Schliessung eines Betriebes
+anordnen.
+2 In seinem Entscheid weist das Amt den fehlbaren Betrieb darauf hin, dass
+bei Wegfallen der Gründe, die zur Schliessung des Betriebs geführt haben,
+die angeordnete Schliessung aufgehoben werden kann. Die Aufhebung der
+Schliessung eines Betriebs wird ebenfalls vom Amt verfügt.
+3 Die Verfügung des Amts über eine Betriebsschliessung ist ein
+Zwischenentscheid im Sinne von Artikel 4 Abs. 2 VRG. Eine allfällige
+Beschwerde hat keine aufschiebende Wirkung.
+
+4
+
+Bekämpfung der Schwarzarbeit – V
+
+866.0.22
+
+4 Das Amt leitet seine Verfügungen über Massnahmen zur Information an
+
+die Kommission weiter.
+Art. 12
+
+Gebühren und Kosten
+
+1 Wird ein Fall von Schwarzarbeit aufgedeckt, so auferlegt das Amt die
+
+durch das Verfahren verursachten Kosten einschliesslich der Kosten für
+Expertisen ganz oder teilweise den kontrollierten Arbeitgeberinnen und
+Arbeitgebern oder Betrieben.
+2 Die Gebühren werden gemäss Bundesgesetzgebung festgesetzt.
+Art. 13
+Amtsgeheimnis und Datenschutz
+Personen, die beim Vollzug dieser Verordnung mitwirken, sind
+verpflichtet, über Informationen, die ihnen in Ausübung ihrer Funktion zur
+Kenntnis gelangen, gegenüber Dritten Stillschweigen zu bewahren. Sie sind
+ebenfalls verpflichtet, die Gesetzgebung über den Datenschutz zu befolgen.
+Art. 14
+
+Finanzierung
+
+1 Die Finanzierung richtet sich nach der Bundesgesetzgebung.
+2 Wird die Kontrolltätigkeit delegiert, so erfolgt die Entschädigung in Form
+
+eines Betrags je durchgeführte Kontrolle. Die Höhe der Entschädigung wird
+in der Leistungsvereinbarung festgelegt.
+Art. 15
+Steuerbestimmungen
+Für kleine Arbeitsentgelte aus unselbständiger Erwerbstätigkeit von
+Personen, die der ordentlichen Steuer oder der Quellensteuer unterstellt
+sind, ist die Steuer ohne Berücksichtigung der übrigen Einkünfte, allfälliger
+Berufskosten und Sozialabzüge zu einem Satz von 5 Prozent zu erheben;
+Voraussetzung ist, dass der Arbeitgeber die Steuer im Rahmen des
+vereinfachten Abrechnungsverfahrens nach den Artikeln 2 und 3 BGSA
+entrichtet. Damit sind die Einkommenssteuern von Bund, Kanton,
+Gemeinde und Kirche abgegolten.
+2 Der Artikel 76 Abs. 1 Bst b des Gesetzes vom 6. Juni 2000 über die
+direkten Kantonssteuern (DStG) gilt sinngemäss.
+3 Die Schuldnerin oder der Schuldner der steuerbaren Leistung ist
+verpflichtet, die Steuern periodisch der zuständigen AHV-Ausgleichskasse
+abzuliefern.
+4 Die AHV-Ausgleichskasse stellt der steuerpflichtigen Person eine
+Aufstellung oder eine Bestätigung über den Steuerabzug aus. Sie überweist
+der zuständigen Steuerbehörde die einkassierten Steuerzahlungen.
+1
 
 5
 
-Massnahmen gegen unerlaubte Arbeit im Baugewerbe – B
+Bekämpfung der Schwarzarbeit – V
 
 866.0.22
 
-3. KAPITEL
-Verfahren
-Art. 12
-Grundsatz
-1 Die Kommission ergreift die notwendigen Massnahmen. Sie leitet das
-Protokoll an die zuständigen Behörden oder Organe weiter, damit diese
-wegen der bei der Kontrolle festgestellten Verstösse die erforderlichen
-Ermittlungen einleiten und Entscheide treffen können. Dem Arbeitgeber,
-gegebenenfalls auch dem Arbeitnehmer oder der betroffenen Person, wird
-eine Kopie des Protokolls zur Kenntnis zugestellt.
-2 Mit Protokollen, die ihr von paritätischen Kommissionen oder von
-Behörden zugestellt werden, verfährt die Kommission in gleicher Weise.
-Art. 12a
-1 Stellt der Inspektor einen Fall unerlaubter Arbeit fest, so erhebt die
-Kommission beim betroffenen Unternehmen eine Gebühr.
-2 Die Gebühr richtet sich nach dem Aufwand, den die Bearbeitung des
-Berichts verursacht; sie beträgt höchstens 750 Franken.
-3 Gegen die Gebührenverfügung kann innert zehn Tagen ab Eröffnung bei
-der Kommission Einsprache erhoben werden.
-Art. 13
-Strafverfolgung
-1 Die Kommission leitet die Akten und Protokolle an die Behörden weiter,
-die für die Verfolgung der festgestellten Verstösse zuständig sind.
-2 Jede Behörde ergreift, ohne möglichen Gerichtsverfahren vorzugreifen,
-die Sanktionen und administrativen Massnahmen, die sich aus den für das
-betreffende Gebiet anwendbaren Bestimmungen ergeben.
-3 Die Verwaltungs- und Gerichtsbehörden informieren die Kommission
-über rechtskräftige Entscheidungen, Verfügungen und Urteile.
-4 Die Kommission stellt dem Staatsrat einmal jährlich einen Bericht über
-ihre Tätigkeit sowie über die Sanktionen zu, die ihr nach Absatz 3
-mitgeteilt wurden.
+5 Das Recht auf eine Bezugsprovision nach Artikel 76 Abs. 4 DStG wird
 
-6
+auf die zuständige AHV-Ausgleichskasse übertragen.
+6 Die Einkünfte, die der Besteuerung nach den Absätzen 1–5 unterstehen,
 
-Massnahmen gegen unerlaubte Arbeit im Baugewerbe – B
-
-866.0.22
-
-4. KAPITEL
-Zusammenarbeit
-Art. 14
-
-Zusammenarbeit zwischen der Kommission und anderen
-Behörden und Organisationen
-1 Die Kommission koordiniert ihre Tätigkeit mit Arbeitnehmer- und
-Arbeitgeberverbänden sowie mit anderen Berufsorganisationen.
-2
-Die für das Arbeitsinspektorat, den Arbeitsmarkt und die
-Arbeitslosenversicherung, die Beschäftigung, die Fremdenpolizei, den
-Zivilstand und das Steuerwesen zuständigen Behörden sowie die Behörden
-und
-privaten
-Organisationen,
-die
-mit
-dem
-Vollzug
-der
-Sozialversicherungsgesetzgebung betraut sind, arbeiten im Rahmen ihrer
-Aufgaben bei der Bekämpfung der unerlaubten Arbeit aktiv mit der
-Kommission zusammen. Sie informieren die Kommission über
-Feststellungen, die sie im Rahmen ihrer normalen Tätigkeit machen und
-die ein Indiz für die Ausführung von unerlaubter Arbeit sein können.
-3 Die Behörden und Organisationen nach Absatz 2 müssen sich an der
-Durchführung von Ausbildungskursen (Art. 6) beteiligen.
-5. KAPITEL
-Finanzierung
-Art. 15
-Kommissionsentschädigungen
-Die Kommissionsmitglieder werden nach dem Beschluss vom
-28. November 1983 betreffend die Entschädigungen der Mitglieder der
-Kommissionen der Staatsverwaltung und dem Beschluss vom
-28. Dezember 1984 über die Stundenentschädigungen der Mitglieder
-gewisser Kommissionen des Staates für die ausserhalb von Sitzungen
-geleisteten Arbeiten sowie der mit einem Auftrag betrauten Personen
-entschädigt.
+sind von der Besteuerung nach Artikel 71 DStG ausgenommen.
 Art. 16
-Höhe des Kantonsbeitrags
-1 Grundsätzlich übernimmt der Kanton zwei Drittel der anrechenbaren
-Betriebskosten. Die Kosten werden gemäss den Regeln der
-Kantonsverwaltung festgelegt.
-2 Die Höhe des Kantonsbeitrags wird im Voranschlag festgelegt.
 
-7
+Rechtsmittel
 
-Massnahmen gegen unerlaubte Arbeit im Baugewerbe – B
+1 Verfügungen, die das Amt in Anwendung der vorliegenden Verordnung
 
-866.0.22
-
-3
-
-Das Amt für den Arbeitsmarkt kontrolliert die Verwendung der
-kantonalen Gelder. Die Kommission informiert zu diesem Zweck das Amt
-von Amtes wegen oder auf Antrag.
-6. KAPITEL
-Verschiedene Bestimmungen
+erlässt, sind mit Beschwerde nach dem Gesetz über die
+Verwaltungsrechtspflege anfechtbar.
+2 Verfügungen, die in Anwendung von Artikel 15 erlassen werden, sind mit
+Beschwerde nach der Spezialgesetzgebung anfechtbar.
 Art. 17
-Datenschutz
-Die gesammelten und bearbeiteten Daten dürfen nur zu den Zwecken
-benutzt werden, die sich aus dem direkten Vollzug dieses Beschlusses
-ergeben.
+
+Aufhebung bisherigen Rechts
+
+Der Beschluss vom 18. Juni 2001 über Massnahmen gegen unerlaubte
+Arbeit im Baugewerbe (MUABB) (SGF 866.0.22) wird aufgehoben.
 Art. 18
 
-Inkrafttreten und Veröffentlichung
+Inkrafttreten
 
-1 Dieser Beschluss tritt am 1. Juli 2001 in Kraft.
-2 Die Artikel 3, 4, 5, 15 und 16 werden rückwirkend auf den 1. Januar
+Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
-2001 in Kraft gesetzt.
-3 Dieser Beschluss wird im Amtsblatt veröffentlicht und in die Amtliche
-Gesetzessammlung aufgenommen.
-
-8
+6
