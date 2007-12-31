@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "240.11"
 title: "Verordnung über den Zivilprozess"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/66172/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/66174/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12839"
 format: "pdf"
 ---
@@ -1585,13 +1585,18 @@ sinngemäss die Bestimmungen der Art. 137 bis 189.
 
 Eine zweite Verhandlung ist nur dann anzusetzen, wenn dies für die
 Erledigung der Streitsache zweckmässig oder notwendig erscheint.
-Art. 118
+Art. 11844
 
 3. Urteil
 
-Das Urteil ist möglichst rasch nach Abschluss des Beweisverfahrens und der
-stattgehabten Verhandlung zu fällen und den Parteien mit kurzer
-Begründung schriftlich zuzustellen.
+1
+
+Das Urteil ist möglichst rasch nach Abschluss des Beweisverfahrens und
+der stattgehabten Verhandlung zu fällen und den Parteien zuzustellen.
+2
+
+Art. 194 und 195 sind sinngemäss anwendbar.
+
 2. Abschnitt: Verfahren vor Kantonsgericht
 1. Unterabschnitt: Schriftenwechsel
 Art. 119
@@ -1853,7 +1858,7 @@ oder anderes verlangt wird, ist nach Eintritt der Rechtshängigkeit nur im
 Rahmen der Zuständigkeit des angerufenen Gerichtes bis zu den
 Parteivorträgen an der Hauptverhandlung zulässig, sofern der neue
 Anspruch mit dem bisher geltend gemachten in engem Zusammenhang
-steht. 44
+steht. 45
 2
 
 Art. 132 Abs. 2 und 3 gilt sinngemäss.
@@ -1883,6 +1888,27 @@ Er bereitet den Prozess so vor, dass die Hauptverhandlung über die
 Streitsache in der Regel an einer einzigen Tagfahrt zum Abschluss gebracht
 werden kann. Er erlässt die erforderlichen prozessleitenden Anordnungen.
 
+Art. 135a46
+
+Instruktionsverhandlung
+
+1
+Das Gerichtspräsidium
+durchführen.
+
+kann
+
+jederzeit
+
+Instruktionsverhandlungen
+
+2
+Die Instruktionsverhandlung dient der freien Erörterung des Streitgegenstandes, der Ergänzung des Sachverhaltes, dem Versuch einer Einigung,
+der Beweisabnahme und der Vorbereitung der Hauptverhandlung.
+3
+
+Den Verlauf der Verhandlung bestimmt das Gerichtspräsidium nach freiem
+Ermessen; es kann weitere Mitglieder des Gerichts beiziehen.
 Art. 136
 
 B. Beweisverfügungen
@@ -1902,6 +1928,7 @@ Art. 137
 A. Beweisgegenstand
 
 1
+
 Ein Beweis ist nur abzunehmen über erhebliche bestrittene Tatsachen und
 über Übungen oder Gebräuche. Hat der Richter davon sichere Kenntnis, ist
 der Beweis nicht abzunehmen.
@@ -1934,7 +1961,12 @@ D. Gemeinsamkeit der Beweismittel
 Alle Beweismittel können von beiden Parteien gleichmässig benutzt werden.
 Auf beantragte Beweismittel kann nur mit Zustimmung der Gegenpartei
 verzichtet werden.
+
+Zivilprozessordnung
+
 Art. 141
+
+240.11
 
 E. Schutzmassnahmen
 
@@ -1949,11 +1981,6 @@ F. Freie Beweiswürdigung
 Der Richter würdigt den Beweis im Rahmen des pflichtgemässen
 Ermessens nach freier Überzeugung. Er wägt mit das Verhalten der
 Parteien im Prozess, wie das Nichtbefolgen einer persönlichen Vorladung,
-
-Zivilprozessordnung
-
-240.11
-
 das Verweigern der Beantwortung der richterlichen Fragen und das
 Vorenthalten möglicher Beweismittel.
 Art. 143
@@ -1974,7 +2001,6 @@ A. Beweisführung
 1. im allgemeinen
 
 1
-
 Der Urkundenbeweis wird geführt durch Vorlegung von Originalen,
 Fotokopien sowie amtlich beglaubigten Abschriften oder Auszügen.
 2
@@ -1999,16 +2025,21 @@ hat der Beweisführer die Beweisstellen genau zu bezeichnen.
 Wenn sich eine Urkunde auf andere Urkunden wie Nebenverträge oder
 Rechnungsbeilagen bezieht, sind auch diese einzureichen.
 3
+
 Stellen, welche für den Prozess unerheblich sind, dürfen mit Zustimmung
 des Gerichtspräsidenten unzugänglich gemacht werden.
-
 Art. 146
 
 3. Einsichtnahme an Ort und Stelle
 
 Können Urkunden infolge ihrer Beschaffenheit oder aus andern Gründen
 dem Gericht nicht vorgelegt werden, sind sie an Ort und Stelle einzusehen.
+
+Zivilprozessordnung
+
 Art. 147
+
+240.11
 
 B. Editionspflicht
 1. der Parteien
@@ -2023,17 +2054,13 @@ absichtlich beseitigt oder untauglich gemacht, würdigt der Richter dieses
 Verhalten nach Art. 142.
 
 Art. 148
-1
 
 2. von Drittpersonen
 
+1
+
 Dritte können zur Edition einer Urkunde oder einer amtlich beglaubigten
 Abschrift verhalten werden, wenn eine Partei sich darauf beruft.
-
-Zivilprozessordnung
-
-240.11
-
 2
 
 Bezieht sich jedoch der Inhalt der Urkunde auf Tatsachen, worüber sie als
@@ -2042,6 +2069,7 @@ befreit. Ist die Weigerung nur in bezug auf einzelne Teile der Urkunde
 begründet, die der Einsicht entzogen werden können, besteht die
 Verpflichtung zur Edition unter Anwendung von Art. 145 Abs. 3.
 3
+
 Bestreitet der Dritte den Besitz der Urkunde, kann er über ihren Verbleib
 als Zeuge einvernommen werden.
 4
@@ -2053,14 +2081,15 @@ Art. 149
 3. vorzeitige Edition
 
 1
+
 Bedarf eine Partei zur Ausarbeitung einer Rechtsschrift oder zur Vornahme
 einer andern Rechtsvorkehr vor Erlass der Beweisverfügung einer Urkunde,
 die sich im Besitze der Gegenpartei oder eines Dritten befindet, kann sie
 ihre Edition verlangen.
 2
-
 Der Gerichtspräsident entscheidet über das Begehren nach Anhören der
 Gegenpartei unter vorläufiger Prüfung der Erheblichkeit des Beweismittels.
+
 Art. 150
 
 C. Beweis der Echtheit
@@ -2087,6 +2116,11 @@ müssten oder die Befragung sie psychisch schädigen könnte;
 b. Personen, denen das erforderliche Geistes- oder Sinnesvermögen zur
 Wahrnehmung der streitigen Tatsache gefehlt hat oder die unfähig sind,
 früher gemachte Wahrnehmungen in verständlicher Form mitzuteilen;
+
+Zivilprozessordnung
+
+240.11
+
 c. Geistliche über Tatsachen, die ihnen unter dem Siegel der
 Verschwiegenheit anvertraut worden sind;
 d. in Sachen einer juristischen Person deren Organe, in Sachen einer
@@ -2099,13 +2133,8 @@ f. in Scheidungs- und Trennungsverfahren sowie in Verfahren auf
 Abänderung von Ehescheidungs- und Ehetrennungsurteilen Personen
 und deren Hilfspersonen, die bei einer Ehe- oder Familienberatung oder
 bei einer Stelle für Familienmediation für die Ehegatten tätig gewesen
-sind.45
-
-Zivilprozessordnung
-
+sind.47
 Art. 153
-
-240.11
 
 2. Zeugnisverweigerungsrecht
 
@@ -2113,12 +2142,13 @@ Art. 153
 
 Das Zeugnis kann verweigert werden:
 a. über Fragen, deren Beantwortung für den Zeugen, seinen Verlobten,
-Ehegatten, Blutsverwandten und Verschwägerten in gerader Linie, die
-Adoptiveltern oder das Adoptivkind, die Stiefeltern oder das Stiefkind,
-Bruder oder Schwester, Mündel oder Schutzbefohlene die Gefahr
-strafrechtlicher Verfolgung oder eine schwere Beeinträchtigung der Ehre
-zur Folge hätte, oder diesen Personen einen unmittelbaren
-vermögensrechtlichen Schaden verursachen könnte;46
+Ehegatten, eingetragenen Partner oder faktischen Lebenspartner,
+Blutsverwandten und Verschwägerten in gerader Linie, die Adoptiveltern
+oder das Adoptivkind, die Stiefeltern oder das Stiefkind, Bruder oder
+Schwester, Mündel oder Schutzbefohlene die Gefahr strafrechtlicher
+Verfolgung oder eine schwere Beeinträchtigung der Ehre zur Folge hätte,
+oder diesen Personen einen unmittelbaren vermögensrechtlichen
+Schaden verursachen könnte;48
 b. von den in Art. 321 Ziff. 1 StGB genannten Personen über Tatsachen,
 die nach dieser Vorschrift unter das Berufsgeheimnis fallen, sofern der
 Berechtigte sie nicht ermächtigt, das Geheimnis zu offenbaren.
@@ -2127,23 +2157,22 @@ Berechtigte sie nicht ermächtigt, das Geheimnis zu offenbaren.
 Die Berufung auf das Bankgeheimnis ist kein Zeugnisverweigerungsgrund.
 
 3
-
 Für die Zeugnispflicht von Behörden und Beamten über Wahrnehmungen
 in Ausübung ihres Amtes sind die Vorschriften des Bundes oder der
 Kantone massgebend.
+
 Art. 154
 
 C. Entscheid über die Zeugnispflicht
 
 1
-
 Über das Recht zur Zeugnisverweigerung und über die Strafe des
 Ungehorsams (Art. 157 ff.) entscheidet der Gerichtspräsident und an der
 Hauptverhandlung das Gericht.
 2
+
 Gegen den Entscheid über das Recht zur Zeugnisverweigerung können
 der Zeuge und die Parteien Rekurs erheben.
-
 Art. 155
 
 D. Ausschluss von den Verhandlungen
@@ -2162,14 +2191,19 @@ Zeugenvorladung kurz umschreiben.
 
 Er kann dem Zeugen aufgeben, bestimmte Urkunden und Gegenstände
 zur Verhandlung mitzubringen.
+
+Zivilprozessordnung
+
 Art. 157
+
+240.11
 
 F. Folgen der Zeugnisverweigerung
 
 1
 
 Wer als Zeuge unbefugt die Aussage verweigert, ist mit Busse bis 30 000
-Franken zu bestrafen.47
+Franken zu bestrafen.49
 2
 
 Gegen den Entscheid kann der Zeuge Rekurs erheben.
@@ -2192,22 +2226,17 @@ Der Gerichtspräsident kann einen ohne rechtzeitige und genügende
 Entschuldigung ausgebliebenen Zeugen zu den Kosten der Verhandlung
 verurteilen, wenn durch sein Ausbleiben ein neuer Termin nötig wird.
 3
-
 Er kann überdies bei nochmaligem Ausbleiben gegen den Zeugen einen
 Vorführungsbefehl erlassen. Diese Massnahme ist in der Vorladung
 ausdrücklich anzukündigen.
-
-Zivilprozessordnung
 4
-
-240.11
 
 Gegen diese Entscheide ist der Rekurs zulässig.
 
 5
+
 Der Zeuge haftet den Parteien für allen durch sein Ausbleiben
 verschuldeten Schaden.
-
 Art. 159
 
 H. Einvernahme
@@ -2252,7 +2281,12 @@ Art. 161
 
 Der Richter kann jederzeit eine nochmalige Einvernahme des Zeugen
 anordnen.
+
+Zivilprozessordnung
+
 Art. 162
+
+240.11
 
 4. Konfrontation
 
@@ -2264,6 +2298,7 @@ Art. 163
 5. Auswärtige Einvernahme
 
 1
+
 Ausserhalb des Kantons wohnende Zeugen kann der Gerichtspräsident auf
 dem Rechtshilfeweg befragen lassen. Den Parteien wird von der
 Verhandlung rechtzeitig Kenntnis gegeben.
@@ -2281,26 +2316,21 @@ schriftlich einreichen. Diese schriftliche Fragestellung kann vom
 Gerichtspräsidenten angeordnet werden, insbesondere wenn die
 Zeugeneinvernahme durch einen auswärtigen Richter erfolgt. Der Richter ist
 an die schriftliche Fragestellung der Parteien nicht gebunden.
-
-Zivilprozessordnung
-
 Art. 165
-
-240.11
 
 7. Protokollierung des Zeugnisses
 a. im allgemeinen
 
 1
 Die Zeugenaussagen sind zu protokollieren. Das Protokoll ist dem Zeugen
-vorzulesen oder vorzulegen und von ihm zu unterschreiben.48
+vorzulesen oder vorzulegen und von ihm zu unterschreiben.50
 2
 
-...49
+...51
 
 3
 
-...50
+...52
 
 Art. 166
 
@@ -2343,6 +2373,11 @@ den Bestimmungen des kantonalen Gebührentarifs.
 Erfüllt der Zeuge seine Zeugnispflicht mangelhaft, kann der
 Gerichtspräsident die Auszahlung von Vergütungen ganz oder teilweise
 verweigern. Gegen seinen Entscheid ist der Rekurs zulässig.
+
+Zivilprozessordnung
+
+240.11
+
 d. Augenschein
 Art. 169
 
@@ -2375,11 +2410,6 @@ der Richter nach Art. 142.
 Dritte sind verpflichtet, an sich und an den in ihrem Gewahrsam
 befindlichen Sachen den Augenschein zu dulden, soweit sie nicht in
 sinngemässer Anwendung von Art. 153 zur Weigerung berechtigt sind. Bei
-
-Zivilprozessordnung
-
-240.11
-
 unbefugter Weigerung gelangen die Bestimmungen für den ungehorsamen
 Zeugen zur Anwendung.
 3
@@ -2409,9 +2439,9 @@ B. Ablehnung
 Wer als Richter ausgeschlossen oder abgelehnt werden könnte, kann nicht
 Sachverständiger sein.
 2
-
 Den Parteien ist Gelegenheit zu geben, vor der Ernennung des
 Sachverständigen Einwendungen vorzubringen.
+
 Art. 174
 
 C. Verfahren
@@ -2420,7 +2450,12 @@ C. Verfahren
 Der Sachverständige hat seinen Auftrag gewissenhaft und unparteiisch
 auszuführen. Er wird bei der Ernennung auf diese Pflicht unter Hinweis auf
 Art. 307 StGB aufmerksam gemacht.
+
+Zivilprozessordnung
+
 Art. 175
+
+240.11
 
 2. Instruktion
 
@@ -2434,9 +2469,9 @@ Er kann den Parteien Gelegenheit geben, sich zur Fragestellung an den
 Sachverständigen zu äussern und Abänderungs- oder Ergänzungsanträge
 zu stellen.
 3
+
 Dem Sachverständigen werden die zur Erfüllung seines Auftrages
 notwendigen Akten zur Verfügung gestellt.
-
 Art. 176
 
 3. Mitwirkungs- und Duldungspflicht
@@ -2457,12 +2492,7 @@ Art. 177
 Der Sachverständige erstattet sein begründetes Gutachten nach Anweisung
 des Gerichtspräsidenten entweder schriftlich oder mündlich an der
 Hauptverhandlung.
-
-Zivilprozessordnung
-
 Art. 178
-
-240.11
 
 5. Säumnisfolgen
 
@@ -2485,7 +2515,6 @@ Art. 179
 D. Mitteilung und Ergänzung des Gutachtens
 
 1
-
 Die Parteien erhalten Gelegenheit, zum Gutachten Stellung zu nehmen
 und innert angesetzter Frist eine Erläuterung und Ergänzung oder neue
 Begutachtung zu beantragen.
@@ -2503,6 +2532,11 @@ E. Entschädigung
 
 Der Sachverständige hat Anspruch auf Vergütung seiner Auslagen sowie
 auf Honorar nach Ermessen des Richters.
+
+Zivilprozessordnung
+
+240.11
+
 f. Parteibefragung
 Art. 181
 
@@ -2513,9 +2547,9 @@ A. Persönliche Befragung
 Jede Partei kann auf Antrag oder von Amtes wegen persönlich über den
 Sachverhalt befragt werden.
 2
+
 Aussagen, welche die befragte Partei in der persönlichen Befragung zu
 eigenen Gunsten macht, bilden keinen Beweis.
-
 Art. 182
 
 2. Verfahren
@@ -2545,11 +2579,6 @@ ist.
 Ist die Partei eine juristische Person oder eine Kollektiv- oder
 Kommanditgesellschaft, bestimmt der Richter, wer als Organ oder
 Gesellschafter befragt wird.
-
-Zivilprozessordnung
-
-240.11
-
 3
 
 Ist eine Konkursmasse Partei, kann der Richter den Gemeinschuldner
@@ -2562,9 +2591,9 @@ d. Verweis auf die Zeugeneinvernahme
 Auf die Parteibefragung finden die Art. 159 bis 167 sinngemässe
 Anwendung mit Ausnahme des Hinweises auf die strafrechtlichen Folgen.
 2
-
 Das Gericht kann die Anwesenheit der Gegenpartei, nicht aber ihres
 Vertreters, bei der Parteibefragung ausschliessen.
+
 Art. 186
 
 B. Beweisaussage
@@ -2585,6 +2614,10 @@ Ermessens nach freier Überzeugung.
 4
 
 Die Bestimmungen der Art. 183 bis 185 sind anwendbar.
+
+Zivilprozessordnung
+
+240.11
 
 g. Schriftliche Auskünfte
 Art. 187
@@ -2620,18 +2653,14 @@ Der Vorsitzende eröffnet die Verhandlung, stellt fest, ob die Parteien
 erschienen sind, und stellt anschliessend die Frage, ob noch neue, in den
 Akten nicht enthaltene Anbringen und Vorfragen geltend gemacht werden.
 2
-3
 
 Es werden, soweit nötig, neue Akten verlesen.
+
+3
 
 Das Gericht entscheidet im Streitfalle,
 a. ob eine Vorfrage separat oder zusammen mit der Hauptsache behandelt
 werde;
-
-Zivilprozessordnung
-
-240.11
-
 b. ob infolge neuer Tatsachen und Beweismittel die Hauptverhandlung
 verschoben werde.
 Art. 191
@@ -2667,7 +2696,11 @@ kann der Vorsitzende die Redefrist beschränken.
 
 Die Parteien können auf ihre Vorträge verzichten.
 
+Zivilprozessordnung
+
 Art. 193
+
+240.11
 
 4. Beschränkung der Verhandlung
 
@@ -2680,7 +2713,7 @@ Einreden beschränkt werden.
 Mit Zustimmung der Parteien kann diesfalls
 Parteiverhandlung Umgang genommen werden.
 
-Art. 193a51
+Art. 193a53
 
 auch
 
@@ -2694,7 +2727,7 @@ B. Urteil
 Die Mitglieder der Gerichte sind zur Stimmabgabe verpflichtet.
 Art. 194
 
-2. Inhalt 52
+2. Inhalt 54
 
 1
 
@@ -2708,46 +2741,76 @@ Dem Urteil ist der Tatbestand zugrunde zu legen, wie er zur Zeit der
 Ausfällung vorliegt.
 3
 
-Das Urteil ist mit einer Rechtsmittelbelehrung zu versehen, sofern ein
-ordentliches Rechtsmittel zulässig ist.
-Art. 195
+Das Urteil enthält:
+a. die Bezeichnung und die Zusammensetzung des Gerichts;
+b. den Ort und das Datum des Urteils;
+c. die Bezeichnung der Parteien und ihrer Vertretung;
+d. den Urteilsspruch (Dispositiv);
+e. die Angabe der Personen und Behörden, denen das Urteil mitzuteilen ist;
+f. die Rechtsmittelbelehrung, sofern ein ordentliches Rechtsmittel zulässig
+ist;
+g. gegebenenfalls die Entscheidgründe;
+h. die Unterschrift des Gerichtspräsidiums und des Gerichtsschreibers.55
+Art. 19556
+1
 
-3. Eröffnung53
+3. Eröffnung
 
-Das Urteil wird den Parteien mit den Entscheidgründen beförderlichst
-schriftlich mitgeteilt.
+Das Gericht kann sein Urteil ohne schriftliche Begründung eröffnen.
+
+2
+
+Eine schriftliche Begründung ist nachzuliefern, wenn dies eine Partei innert
+20 Tagen seit der Eröffnung verlangt.
+3
+
+Dies gilt sinngemäss auch für alle
+Verordnung.
+
+Verfügungen gemäss
+
+dieser
+
+4
+
+Vorbehalten bleiben die amtliche Veröffentlichung von Erwägungen mit
+grundsätzlicher Bedeutung sowie die besonderen Vorschriften über die an
+das Bundesgericht weiterziehbaren und die nach Bundesrecht der
+Abänderung unterliegenden Entscheide.
 Art. 196
 
-4. Rechtskraft 54
+4. Rechtskraft 57
 
 1
 Urteile, gegen die kein Rechtsmittel mit aufschiebender Wirkung gegeben
 ist, treten mit der offiziellen Eröffnung in Rechtskraft.
+2
+
+Für Urteile, die durch Appellation weitergezogen werden können, wird die
+Rechtskraft bis zum unbenützten Ablauf der Rechtsmittelfrist oder der Frist
+für das Verlangen einer schriftlichen Begründung des Urteils aufgeschoben;
+vorbehalten bleibt der Eintritt der Rechtskraft im Zeitpunkt eines
+ausdrücklichen Verzichts auf Begründung oder Appellation.58
+3
+Kann das Obergericht auf die Appellation nicht eintreten, beginnt die
+Rechtskraft mit dem Nichteintretensentscheid des Obergerichtes.
 
 Zivilprozessordnung
 
 240.11
 
-2
-
-Für Urteile, die durch Appellation weitergezogen werden können, wird die
-Rechtskraft bis zum unbenützten Ablauf der Rechtsmittelfrist aufgeschoben;
-vorbehalten bleibt der Eintritt der Rechtskraft im Zeitpunkt eines
-ausdrücklichen Appellationsverzichtes.
-3
-
-Kann das Obergericht auf die Appellation nicht eintreten, beginnt die
-Rechtskraft mit dem Nichteintretensentscheid des Obergerichtes.
 4
+
 Bei Rückzug der Appellation beginnt die Rechtskraft am Tage des
 Appellationsrückzuges.
 5
+
 Fällt die Appellation mangels Zahlung eines Kostenvorschusses dahin, tritt
 die Rechtskraft mit Ablauf der Zahlungsfrist ein.
 6
+
 Die Gerichtskanzlei stellt auf Begehren die Bescheinigung über die
 Rechtskraft eines Urteils aus.
-
 5. Unterabschnitt: Säumnisurteil
 Art. 197
 
@@ -2791,6 +2854,7 @@ Art. 201
 E. Rechtsmittel
 
 1
+
 Gegen ein Säumnisurteil sind die gleichen Rechtsmittel zulässig wie gegen
 die übrigen Urteile.
 2
@@ -2800,19 +2864,16 @@ der Frist zur Einreichung des Wiedereinsetzungsbegehrens oder nach dem
 rechtskräftigen abweisenden Entscheid über die Wiedereinsetzung.
 6. Unterabschnitt: Prozesserledigung ohne Urteil
 Art. 202
-1
 
 A. Abschreibung
+
+1
 
 Wird eine Klage zurückgezogen, vom Beklagten anerkannt, durch
 Vergleich erledigt oder gegenstandslos, verfügt der Gerichtspräsident die
 Abschreibung des Prozesses und entscheidet über die Kostenauferlegung,
 wozu nötigenfalls die Parteien anzuhören sind.
-
-Zivilprozessordnung
 2
-
-240.11
 
 Gegen diese Verfügung ist der Rekurs zulässig.
 
@@ -2821,15 +2882,19 @@ Art. 203
 B. Wirkung
 
 1
-
 Ein Abschreibungsbeschluss hat die Wirkung eines nicht appellablen
 Urteils.
+
+Zivilprozessordnung
+
+240.11
+
 2
+
 Ein vor Gericht abgeschlossener oder ihm eingereichter Vergleich ist in den
 Abschreibungsbeschluss aufzunehmen.
-
-Art. 204 bis Art. 20955
-3. Abschnitt: Verfahren bei arbeitsvertragsrechtlichen Streitigkeiten56
+Art. 204 bis Art. 20959
+3. Abschnitt: Verfahren bei arbeitsvertragsrechtlichen Streitigkeiten60
 Art. 210
 
 A. Verfahrensgrundsätze
@@ -2842,7 +2907,7 @@ Die Streitigkeiten sind im beschleunigten Verfahren (Art. 75) zu behandeln.
 
 Der Richter stellt den Sachverhalt von Amtes wegen fest.
 
-Art. 21157
+Art. 21161
 1
 
 B. Verfahren
@@ -2861,11 +2926,11 @@ vorhandenen Beweismittel.
 der
 
 3
+
 Das Gerichtspräsidium kann die Klageschrift zur Verbesserung oder
 Ergänzung zurückweisen oder den Kläger zur mündlichen Verbesserung
 oder Ergänzung seiner Begehren vorladen.
-
-Art. 211a58
+Art. 211a62
 
 1a. Klageantwort
 
@@ -2900,6 +2965,8 @@ Art. 214
 
 Der Gerichtspräsident trifft die weiteren für
 Hauptverhandlung erforderlichen Verfügungen.
+Art. 215
+1
 
 die
 
@@ -2907,20 +2974,18 @@ Vorbereitung
 
 der
 
-Zivilprozessordnung
-
-Art. 215
-
-240.11
-
 5. Hauptverhandlung
 a. Vertretung und Verbeiständung
 
-1
 Die Parteien haben in der Regel persönlich zu erscheinen. Die
 Parteivertretung durch Anwälte oder andere Dritte ausser durch
+
+Zivilprozessordnung
+
+240.11
+
 Familienmitglieder, den Vormund, Beistand oder Prokuristen ist nicht
-zulässig. 59
+zulässig. 63
 2
 
 Die Vertretung durch Anwälte oder Verbandsfunktionäre kann vom
@@ -2932,9 +2997,9 @@ andere persönliche Grunde es als gerechtfertigt erscheinen lassen.
 Verbeiständung durch einen Anwalt ist zulässig.
 
 4
-
 Bei Streitigkeiten über Diskriminierungen im Erwerbsleben ist die
-Parteivertretung zulässig.60
+Parteivertretung zulässig.64
+
 Art. 216
 1
 
@@ -2946,13 +3011,12 @@ Die Form der Verhandlung bestimmt der Richter.
 
 Er macht vor der Fällung des Urteils einen Versuch zur gütlichen
 Erledigung.
-Art. 217
+Art. 21765
 
 6. Urteil
 
-Das Urteil wird den Parteien mit kurzen Erwägungen beförderlichst schriftlich
-mitgeteilt.
-Art. 21861
+Das Urteil wird den Parteien beförderlichst schriftlich mitgeteilt.
+Art. 21866
 
 Art. 219
 1
@@ -2964,7 +3028,7 @@ Das Verfahren ist kostenlos, soweit dies das Bundesrecht vorschreibt.
 2
 
 In begründeten Ausnahmefällen
-zugesprochen werden. 62
+zugesprochen werden. 67
 Art. 220
 
 kann
@@ -2977,7 +3041,7 @@ C. Anwendung der übrigen Prozessbestimmungen
 
 Im übrigen finden die Bestimmungen über das Verfahren vor Kantonsgericht
 sinngemässe Anwendung.
-Art. 221 bis Art. 22963
+Art. 221 bis Art. 22968
 
 III. Titel: Besondere Verfahren
 1. Abschnitt: Summarisches Verfahren
@@ -2989,20 +3053,19 @@ A. Anwendbarkeit der allgemeinen Verfahrensvorschriften
 Die allgemeinen Verfahrensvorschriften der vorstehenden Titel gelten
 sinngemäss für das summarische Verfahren, soweit durch die
 nachfolgenden Bestimmungen, durch andere Erlasse wie namentlich die
+Ausführungsbestimmungen zum Eherecht69 sowie durch die Natur der
+Rechtssache keine abweichenden Regeln gegeben sind.70
 
 Zivilprozessordnung
 
-240.11
-
-Ausführungsbestimmungen zum Eherecht64 sowie durch die Natur der
-Rechtssache keine abweichenden Regeln gegeben sind.65
 Art. 231
+
+240.11
 
 B. Verfahren
 1. Begehren und Antwort
 
 1
-
 Die Begehren sind in der Regel schriftlich mit kurzer Begründung bei der
 zuständigen Instanz einzureichen; ausnahmsweise kann gestattet werden,
 das Gesuch mündlich zu Protokoll zu erklären.
@@ -3017,13 +3080,14 @@ Art. 232
 a. Zulässigkeit
 
 1
+
 Als Beweismittel sind Urkunden, Augenschein, persönliche Befragung der
 Parteien und schriftliche Auskünfte zulässig.
 2
+
 Andere Beweismittel werden nur zugelassen, wenn der Kläger nicht ins
 ordentliche Verfahren verwiesen werden kann, oder wenn sie das Verfahren
 nicht wesentlich verzögern.
-
 Art. 233
 
 b. Bezeichnung
@@ -3049,42 +3113,49 @@ Art. 235
 a. im allgemeinen
 
 1
-Aus Zweckmässigkeitsgründen kann eine mündliche Verhandlung
-angesetzt werden. In Fällen nach SchKG ist immer eine mündliche
-Verhandlung anzusetzen.
-2
 
+Aus Zweckmässigkeitsgründen kann eine mündliche Verhandlung
+angesetzt werden. Auf Antrag einer Partei ist immer eine mündliche
+Verhandlung anzusetzen.71
+2
 Beim Ausbleiben einer oder beider Parteien entscheidet die zuständige
 Instanz auf Grund der Akten.
+
 Art. 236
 
 b. in familienrechtlichen Sachen
 
 1
+
 In familienrechtlichen Sachen haben die Parteien in der Regel persönlich
 zu erscheinen.
 2
 
 Beim unentschuldigten Ausbleiben einer oder beider Parteien kann der
 Gerichtspräsident nötigenfalls einen Vorführungsbefehl erlassen.
-
-Zivilprozessordnung
-
 Art. 237
-
-240.11
 
 c. freiwillige Gerichtsbarkeit
 
 Ist nach der Natur des Begehrens eine beklagte Partei nicht vorhanden oder
 nicht anzuhören, entscheidet die zuständige Instanz auf einseitiges
 Vorbringen.
-Art. 238
+
+Zivilprozessordnung
+Art. 23872
+
+240.11
 
 5. Entscheid
 
-Steht dem Eintreten auf das Begehren nichts entgegen, trifft die zuständige
-Instanz ihren Entscheid ohne Verzug.
+1
+
+Steht dem Eintreten auf das Begehren nichts entgegen, so trifft die
+zuständige Instanz ihren Entscheid ohne Verzug.
+2
+
+Art. 195 gilt sinngemäss.
+
 Art. 239
 
 6. Rechtskraft
@@ -3103,14 +3174,14 @@ Ist die Berechtigung des Begehrens lediglich glaubhaft zu machen, ist das
 ordentliche Gericht an den Entscheid im summarischen Verfahren nicht
 gebunden.
 4
-
 Fehlerhafte Anordnungen, die auf einseitigen Antrag ergangen sind,
 können aufgehoben oder abgeändert werden, wenn nicht gesetzliche
 Vorschriften oder Gründe der Rechtssicherheit entgegenstehen.
-Art. 24066
+
+Art. 24073
 2. Unterabschnitt: Entscheide und Massnahmen aufgrund von
-Bundesgesetzen67
-Art. 24168
+Bundesgesetzen74
+Art. 24175
 
 A. SchKG
 
@@ -3123,6 +3194,7 @@ Art. 242
 B. ZGB, OR, weitere Bundesgesetze
 
 1
+
 Das summarische Verfahren findet Anwendung auf alle dem
 Kantonsgerichtspräsidium
 nach
@@ -3134,22 +3206,17 @@ Bundesgesetzen zugewiesenen Entscheide. Für Entscheide gemäss Art. 34
 Abs. 1 Bst. b des Gesetzes über die Gerichtsorganisation bleibt das
 ordentliche Verfahren vorbehalten. Für Entscheide in Scheidungs- und
 Trennungssachen bleiben die Bestimmungen des besonderen Verfahrens
-der Scheidung bzw. Trennung auf gemeinsames Begehren vorbehalten.69
+der Scheidung bzw. Trennung auf gemeinsames Begehren vorbehalten.76
 2
 
 Ist ein Prozess hängig, so entscheidet das Präsidium des für die
 Hauptsache zuständigen Gerichts über die Massnahmen. Ist kein Prozess
-hängig, so ist das Kantonsgerichtspräsidium zuständig.70
+hängig, so ist das Kantonsgerichtspräsidium zuständig.77
 3
 
 Das summarische Verfahren findet auch Anwendung auf alle Entscheide,
 die der Obergerichtskommission nach den Einführungserlassen zu
-Bundesgesetzen obliegen.71
-
-Zivilprozessordnung
-
-240.11
-
+Bundesgesetzen obliegen.78
 3. Unterabschnitt: Befehlsverfahren
 Art. 243
 
@@ -3159,6 +3226,11 @@ Das Befehlsverfahren ist zulässig:
 a. zur Vollstreckung rechtskräftiger gerichtlicher Entscheide;
 b. zur schnellen Handhabung klaren Rechtes bei nicht streitigen oder sofort
 beweisbaren tatsächlichen Verhältnissen;
+
+Zivilprozessordnung
+
+240.11
+
 c. zum Erlass vorsorglicher Massnahmen, die vor Anheben oder während
 eines Rechtsstreites zur Abwendung drohenden Schadens notwendig
 sind, und sofern diese Voraussetzungen glaubhaft gemacht sind.
@@ -3198,10 +3270,10 @@ Vorsorgliche Massnahmen, die dem Gesuchsgegner Schaden zufügen
 könnten, werden auf Begehren des Beklagten von der Leistung einer
 angemessenen Sicherheit abhängig gemacht.
 2
-
 Der Gerichtspräsident kann von einer vorsorglichen Massnahme absehen
 oder die bereits getroffene Massnahme aufheben, wenn der Beklagte
 seinerseits angemessene Sicherheit leistet.
+
 Art. 247
 
 2. Fristansetzung zur Klage
@@ -3223,12 +3295,7 @@ Art. 248
 Vorsorgliche Massnahmen können aufgehoben, abgeändert oder durch
 neue ersetzt werden, wenn sie sich nachträglich als ungerechtfertigt
 erwiesen oder wenn sich die Umstände geändert haben.
-
-Zivilprozessordnung
-
 Art. 249
-
-240.11
 
 E. Schadenersatzpflicht
 
@@ -3243,6 +3310,11 @@ Verschulden trifft.
 Der Schadenersatzanspruch verjährt in einem Jahr, von der Rechtskraft
 des Entscheides über den der Massnahme zugrundeliegenden Anspruch
 bzw. vom unbenützten Ablauf der angesetzten Klagefrist an gerechnet.
+
+Zivilprozessordnung
+
+240.11
+
 3
 
 Wurde Sicherheit geleistet, setzt der Gerichtspräsident für die Einleitung
@@ -3258,9 +3330,9 @@ Können die tatsächlichen Verhältnisse nicht genügend abgeklärt werden,
 weist der Richter das Begehren wegen Illiquidität ab. Dem Kläger steht die
 Klage im ordentlichen Verfahren offen.
 2
+
 Diese Bestimmung gilt nicht für vorsorgliche Massnahmen und für
 Anordnungen im Vollstreckungsverfahren.
-
 4. Unterabschnitt: Vorsorgliche Beweisführung
 Art. 251
 
@@ -3275,7 +3347,6 @@ Art. 252
 B. Zuständigkeit
 
 1
-
 Ist der Prozess hängig, ist das Gesuch schriftlich und im Doppel bei dem
 betreffenden Gericht einzureichen.
 2
@@ -3298,7 +3369,6 @@ Art. 254
 2. Beweisabnahme
 
 1
-
 Der Gerichtspräsident entscheidet über das Begehren, in der Regel ohne
 vorher die Gegenpartei anzuhören.
 2
@@ -3309,11 +3379,7 @@ Die Vorschriften über die Beweisabnahme finden sinngemäss Anwendung.
 
 Die Gegenpartei ist soweit möglich zur Beweisabnahme vorzuladen.
 
-Zivilprozessordnung
-
 Art. 255
-
-240.11
 
 3. Kostenvorschuss
 
@@ -3332,7 +3398,12 @@ Durchführung der Beweisabnahme verzichten.
 Über die endgültige Tragung der Kosten wird im Hauptverfahren
 entschieden, soweit nicht eine vorherige Kostenverfügung durch den
 Gerichtspräsidenten angezeigt ist.
+
+Zivilprozessordnung
+
 Art. 256
+
+240.11
 
 D. Verhältnis zur ordentlichen Beweisführung
 
@@ -3374,7 +3445,7 @@ Art. 259
 
 A. Anwendung des Konkordates
 
-Für das Schiedsverfahren findet das Konkordat über die Schiedsgerichtsbarkeit vom 27. März / 27. August 196972 Anwendung.
+Für das Schiedsverfahren findet das Konkordat über die Schiedsgerichtsbarkeit vom 27. März / 27. August 196979 Anwendung.
 Art. 260
 
 B. Zuständige Behörde
@@ -3382,37 +3453,36 @@ B. Zuständige Behörde
 Die in Art. 3 Bst. a bis e und g des Konkordates umschriebenen Befugnisse
 werden in Anwendung von Art. 45 Abs. 2 des Konkordates dem
 Kantonsgerichtspräsidenten übertragen.
-
-Zivilprozessordnung
-
-240.11
-
-3. Abschnitt: Scheidung und Trennung auf gemeinsames Begehren73
-Art. 260a74
+3. Abschnitt: Scheidung und Trennung auf gemeinsames Begehren80
+Art. 260a81
 
 A. Anwendungsbereich
 
 Das Verfahren findet Anwendung bei Scheidungen und Trennungen, die von
 den Ehegatten gemeinsam verlangt werden.
-Art. 260b75
+Art. 260b82
 1
+2
 
 B. Form des Begehrens
 
 Das gemeinsame Begehren ist schriftlich einzureichen.
-
-2
 
 Das Begehren hat zu enthalten:
 a. die genaue Bezeichnung der Ehegatten;
 b. den gemeinsamen, von beiden Ehegatten persönlich unterzeichneten
 Antrag auf Scheidung oder Trennung der Ehe;
 c. eine allfällige Vereinbarung über die Scheidungs- bzw. Trennungsfolgen.
+
+Zivilprozessordnung
+
+240.11
+
 3
 
 Dem Begehren sind der Familienschein sowie die für die Genehmigung
 einer allfälligen Vereinbarung notwendigen Unterlagen beizulegen.
-Art. 260c76
+Art. 260c83
 1
 
 C. Anhörung
@@ -3424,7 +3494,7 @@ Die Ehegatten sind einzeln und gemeinsam anzuhören.
 Die Ehegatten können noch vor der ersten Anhörung zur Einreichung
 fehlender oder zur Ergänzung unvollständiger Unterlagen aufgefordert
 werden.
-Art. 260d77
+Art. 260d84
 
 D. Bedenkzeit
 
@@ -3435,16 +3505,16 @@ vollständig abgeschlossen und eine allfällige Anhörung der Kinder
 durchgeführt worden ist. Eine allfällige Vereinbarung der Ehegatten muss
 genehmigungsfähig sein.
 2
+
 Die Erfüllung dieser Voraussetzungen wird in einer Verfügung festgestellt.
 Gleichzeitig wird die zweimonatige Bedenkzeit angesetzt.
-
-Art. 260e78
+Art. 260e85
 
 E. Fehlen der Voraussetzungen
 
 Fehlen die Voraussetzungen für eine Scheidung oder Trennung auf
 gemeinsames Begehren, wird dies in einer Verfügung festgestellt.
-Art. 260f79
+Art. 260f86
 
 F. Teileinigung
 1. Allgemein
@@ -3453,7 +3523,7 @@ Ist die Teileinigung voraussichtlich genehmigungsfähig und beantragen die
 Ehegatten die gerichtliche Beurteilung der umstrittenen Scheidungs- oder
 Trennungsfolgen, so stellt dies das Kantonsgerichtspräsidium in einer
 Verfügung fest und setzt die zweimonatige Bedenkzeit an.
-Art. 260g80
+Art. 260g87
 
 2. umstrittene Scheidungs- oder Trennungsfolgen
 
@@ -3469,10 +3539,6 @@ einzureichen.
 Es finden die Bestimmungen über das Verfahren vor Kantonsgericht
 sinngemäss Anwendung.
 
-Zivilprozessordnung
-
-240.11
-
 IV. Titel: Rechtsmittel
 1. Abschnitt: Appellation
 Art. 261
@@ -3480,8 +3546,9 @@ Art. 261
 A. Zulässigkeit
 
 1
+
 Die Appellation an das Obergericht kann gegen ein Endurteil des
-Kantonsgerichts ergriffen werden.81
+Kantonsgerichts ergriffen werden.88
 2
 
 Entscheide über Vor- oder Zwischenfragen sind unter den gleichen
@@ -3490,7 +3557,12 @@ a. wenn dadurch sofort ein Endentscheid herbeigeführt und ein
 bedeutender Aufwand an Zeit oder Kosten für ein weitläufiges
 Beweisverfahren erspart werden kann;
 b. wenn ein schwer wiedergutzumachender Nachteil droht.
+
+Zivilprozessordnung
+
 Art. 262
+
+240.11
 
 B. Wirkung
 
@@ -3506,7 +3578,7 @@ Ist die Appellation zulässig, sind andere Rechtsmittel nicht statthaft.
 
 Die Appellation hemmt die Rechtskraft des angefochtenen Urteils oder
 Entscheides hinsichtlich der Appellationspunkte. Werden die Unterhaltsbeiträge für den Ehegatten angefochten, so können auch die Unterhaltsbeiträge
-für die Kinder neu beurteilt werden.82
+für die Kinder neu beurteilt werden.89
 Art. 263
 
 C. Verfahren
@@ -3515,12 +3587,12 @@ C. Verfahren
 1
 
 Die Appellation ist innert 20 Tagen schriftlich beim Kantonsgericht zu
-erklären. Die Frist beginnt mit der schriftlichen Eröffnung des Urteils oder
-Entscheides.83
+erklären. Die Frist beginnt mit der schriftlichen Eröffnung des begründeten
+Urteils oder Entscheides.90
 2
 
 In der Appellation ist auszuführen, welche Punkte des Urteils oder
-Entscheides angefochten werden.84
+Entscheides angefochten werden.91
 Art. 264
 
 2. Behandlung
@@ -3528,22 +3600,23 @@ Art. 264
 1
 
 Das Kantonsgerichtspräsidium gibt der Gegenpartei vom Eingang und
-Inhalt der Appellationserklärung Kenntnis. 85
+Inhalt der Appellationserklärung Kenntnis.92
 2
 
-Die Appellationserklärung wird mit den Prozessakten erst nach Bezahlung
-der dem Appellanten auferlegten erstinstanzlichen Gerichtskosten an das
-Obergericht weitergeleitet.
-Art. 26586
+Die Appellationserklärung wird mit den Prozessakten umgehend an das
+Obergericht weitergeleitet. Das Kantonsgericht informiert das Obergericht
+über die Bezahlung der dem Appellanten auferlegten erstinstanzlichen
+Gerichtskosten.93
+Art. 26594
 
 3. Schriftenwechsel
 
 1
-
 Das Obergericht setzt dem Appellanten eine Frist zur Begründung der
 Appellation. Werden die Appellationsanträge nicht begründet, wird
-angenommen, der Appellant verweise auf die Akten.87
+angenommen, der Appellant verweise auf die Akten.95
 2
+
 Ist die Appellationserklärung ungenügend oder unklar, so ist der Appellant
 vom Obergerichtspräsidium zur Ergänzung oder Verdeutlichung
 aufzufordern.
@@ -3551,6 +3624,7 @@ aufzufordern.
 
 Danach wird dem Appellaten
 Appellationsbegründung gesetzt.
+Art. 266
 
 eine
 
@@ -3562,26 +3636,20 @@ Stellungnahme
 
 zur
 
-Zivilprozessordnung
-
-Art. 266
-
-240.11
-
 4. Anschlussappellation
 
 1
 
 Der Appellat kann innert 20 Tagen seit Mitteilung der Appellation oder ihrer
-Berichtigung die Anschlussappellation erklären. 88
+Berichtigung die Anschlussappellation erklären.96
 2
 
 Auf die Anschlussappellation sind die Art. 263 bis 265 sinngemäss
 anwendbar.
 3
+
 Wird die Appellation zurückgezogen oder wird darauf nicht eingetreten, fällt
 die Anschlussappellation dahin.
-
 Art. 267
 
 5. Neue Vorbringen
@@ -3590,29 +3658,36 @@ Art. 267
 
 Neue Behauptungen und Beweismittel sind zulässig, es sei denn, dass sie
 infolge groben Verschuldens vor der ersten Instanz nicht vorgebracht
-wurden. 89
+wurden.97
 2
+
 In Scheidungs- und Trennungsverfahren können neue Tatsachen und
 Beweismittel in der Appellationsbegründung und in der Stellungnahme
 uneingeschränkt vorgebracht werden. Neue Rechtsbegehren sind
+
+Zivilprozessordnung
+
+240.11
+
 zuzulassen, sofern sie durch neue Tatsachen oder Beweismittel veranlasst
-worden sind.90
+worden sind.98
 3
+
 Der Gegenpartei ist in allen Fällen Gelegenheit einzuräumen, zu
 nachträglich vorgebrachten Behauptungen oder Beweismitteln Stellung zu
-nehmen.91
-
+nehmen.99
 Art. 268
 
 6. Verhandlung
 
 1
+
 Für die Appellationsverhandlung gelten sinngemäss die Verfahrensbestimmungen vor erster Instanz.
 2
 
 Wurde von der Möglichkeit einer schriftlichen Appellationsbegründung
 Gebrauch gemacht, so findet eine mündliche Parteiverhandlung nur auf
-Anordnung des Obergerichtspräsidiums oder auf ausdrücklichen Parteiantrag hin statt. 92
+Anordnung des Obergerichtspräsidiums oder auf ausdrücklichen Parteiantrag hin statt.100
 Art. 269
 
 7. Ausbleiben der Parteien
@@ -3627,48 +3702,47 @@ Wird die Appellation gutgeheissen, entscheidet das Obergericht in der Regel
 ohne Rückweisung an die Vorinstanz.
 2. Abschnitt: Rekurs
 Art. 271
-1
 
 A. Zulässigkeit und Wirkung
 
+1
+
 Der Rekurs an die Obergerichtskommission ist zulässig:
 a. gegen alle Verfügungen und Entscheide des Kantonsgerichtspräsidiums
-im summarischen Verfahren;93
+im summarischen Verfahren;101
 b. gegen alle Entscheide des Kantonsgerichtspräsidiums nach Massgabe
-von Art. 34 Abs. 1 Bst. b des Gerichtsorganisationsgesetzes;94
+von Art. 34 Abs. 1 Bst. b des Gerichtsorganisationsgesetzes;102
 c. gegen Entscheide des Kantonsgerichtspräsidiums in den in dieser
-Verordnung genannten Fällen;95
+Verordnung genannten Fällen;103
 d. gegen Kostenentscheide gemäss Art. 97 sowie Entscheide betreffend die
-Entschädigung des unentgeltlichen Rechtsbeistandes;96
+Entschädigung des unentgeltlichen Rechtsbeistandes;104
+e. gegen alle Verfügungen und Entscheide des Kantonsgerichtspräsidiums
+im Verfahren der Scheidung und Trennung auf gemeinsames
+Begehren.105
+2
+Der Rekurs hat die Überprüfung der angefochtenen Verfügung oder des
+angefochtenen Entscheides in tatbeständlicher und rechtlicher Hinsicht zum
+Gegenstand.
+3
+
+Dem Rekurs kommt im Umfang der Rekursanträge aufschiebende Wirkung
+zu, soweit das Obergerichtspräsidium nichts anderes anordnet. Werden die
+Unterhaltsbeiträge für einen Ehegatten angefochten, so können auch die
+Unterhaltsbeiträge für die Kinder neu beurteilt werden.106
+Art. 272
+1
+
+B. Verfahren
+1. Frist und Form
+
+Der Rekurs ist innert 20 Tagen seit der schriftlichen Eröffnung der
+begründeten Verfügung oder des begründeten Entscheides schriftlich bei
+der Obergerichtskommission einzureichen.107
 
 Zivilprozessordnung
 
 240.11
 
-e. gegen alle Verfügungen und Entscheide des Kantonsgerichtspräsidiums
-im Verfahren der Scheidung und Trennung auf gemeinsames
-Begehren.97
-2
-
-Der Rekurs hat die Überprüfung der angefochtenen Verfügung oder des
-angefochtenen Entscheides in tatbeständlicher und rechtlicher Hinsicht zum
-Gegenstand.
-3
-Dem Rekurs kommt im Umfang der Rekursanträge aufschiebende Wirkung
-zu, soweit das Obergerichtspräsidium nichts anderes anordnet. Werden die
-Unterhaltsbeiträge für einen Ehegatten angefochten, so können auch die
-Unterhaltsbeiträge für die Kinder neu beurteilt werden.98
-
-Art. 272
-
-B. Verfahren
-1. Frist und Form
-
-1
-
-Der Rekurs ist innert 20 Tagen seit der schriftlichen Eröffnung der
-angefochtenen Verfügung oder des angefochtenen Entscheides schriftlich
-bei der Obergerichtskommission einzureichen. 99
 2
 
 In der Rekursschrift ist ein bestimmter Antrag auf Änderung der
@@ -3678,17 +3752,19 @@ wird dem Rekurrenten eine kurze Frist zur Behebung des Mangels
 angesetzt, unter der Androhung, dass sonst auf den Rekurs nicht
 eingetreten werde. Der angefochtene Entscheid soll beigelegt werden.
 3
+
 Aus zureichenden Gründen kann der Obergerichtspräsident die Frist zur
 Begründung des Rekurses erstrecken.
 4
+
 Die Vorinstanz kann in dringenden Fällen die Rekursfrist bis auf einen Tag
 abkürzen.
-
 Art. 273
 
 2. Behandlung
 
 1
+
 Nach Übermittlung der Akten an die Obergerichtskommission wird der
 Rekurs der Gegenpartei unter Fristansetzung zur Beantwortung und der
 Vorinstanz zur freigestellten Vernehmlassung zugestellt, sofern er sich nicht
@@ -3696,7 +3772,7 @@ sofort als unzulässig oder unbegründet erweist.
 2
 
 Das Obergerichtspräsidium kann vom Rekurrenten einen Kostenvorschuss
-verlangen. 100
+verlangen.108
 3
 
 Eine mündliche Verhandlung findet in der Regel nicht statt.
@@ -3709,18 +3785,17 @@ Art. 274
 
 Bei Rekursen im summarischen Verfahren sind neue Behauptungen und
 Beweismittel zulässig, es sei denn, dass sie infolge groben Verschuldens
-vor der ersten Instanz nicht vorgebracht wurden.101
+vor der ersten Instanz nicht vorgebracht wurden.109
 2
-
 In Scheidungs- und Trennungsverfahren können neue Tatsachen und
 Beweismittel in der Rekursschrift und in der Stellungnahme uneingeschränkt
 vorgebracht werden. Neue Rechtsbegehren sind zuzulassen, sofern sie
-durch neue Tatsachen oder Beweismittel veranlasst worden sind.102
+durch neue Tatsachen oder Beweismittel veranlasst worden sind.110
 3
 
 Der Gegenpartei ist in allen Fällen Gelegenheit einzuräumen, zu
 nachträglich vorgebrachten Behauptungen oder Beweismitteln Stellung zu
-nehmen.103
+nehmen.111
 Art. 275
 
 C. Entscheid
@@ -3732,10 +3807,6 @@ der Regel ohne Rückweisung an die Vorinstanz.
 2
 
 Für die Überbindung der Kosten gilt sinngemäss Art. 93.
-
-Zivilprozessordnung
-
-240.11
 
 3
 
@@ -3752,8 +3823,13 @@ a. wenn die Gerichtsinstanz das Urteil oder den Entscheid auf aktenwidrige
 tatsächliche Annahmen gestützt hat;
 b. wenn das angefochtene Urteil oder der angefochtene Entscheid auf einer
 Verletzung klaren Rechtes beruht.
+
+Zivilprozessordnung
+
 Art. 277
 1
+
+240.11
 
 B. Wirkung
 
@@ -3770,16 +3846,8 @@ C. Verfahren
 1. Frist und Form
 
 1
-
 Die Kassationsbeschwerde ist innert 20 Tagen seit der Eröffnung des
-angefochtenen
-Urteils
-oder
-Entscheides
-schriftlich
-bei
-der
-Obergerichtskommission einzureichen.104
+begründeten Urteils oder Entscheides schriftlich bei der Obergerichtskommission einzureichen.112
 2
 
 In der Beschwerdeschrift ist unter Angabe der Kassationsgründe und
@@ -3790,9 +3858,9 @@ eine kurze Frist zur Behebung des Mangels angesetzt, unter der Androhung,
 dass sonst auf die Beschwerde nicht eingetreten werde. Der angefochtene
 Entscheid soll beigelegt werden.
 3
+
 Aus zureichenden Gründen kann der Obergerichtspräsident die Frist zur
 Begründung der Kassationsbeschwerde erstrecken.
-
 Art. 279
 
 2. Behandlung
@@ -3803,7 +3871,7 @@ Nach Übermittlung der Akten an die Obergerichtskommission wird die
 Kassationsbeschwerde an die Gegenpartei zur Stellungnahme innert
 20 Tagen und an die Vorinstanz zur freigestellten Vernehmlassung
 zugestellt, sofern sie sich nicht sofort als unzulässig oder unbegründet
-erweist.105
+erweist.113
 2
 
 Innert einer vom Obergerichtspräsidenten zu setzenden Frist hat der
@@ -3818,12 +3886,7 @@ Art. 280
 3. Umfang der Prüfung
 
 Die Beschwerdeinstanz überprüft nur die geltend gemachten Kassationsgründe.
-
-Zivilprozessordnung
-
 Art. 281
-
-240.11
 
 D. Folgen der Gutheissung
 
@@ -3835,15 +3898,19 @@ Prozess zur Verbesserung des Mangels und zur Neubeurteilung an die
 Vorinstanz zurückgewiesen.
 4. Abschnitt: Revision
 Art. 282
+1
 
 A. Zulässigkeit
-
-1
 
 Ein rechtskräftiges Urteil wird durch Revision aufgehoben, wenn eine Partei
 Tatsachen oder Beweismittel entdeckt, welche den Entscheid verhindert
 oder für sie günstiger gestaltet hätten und die sie auch bei Anwendung der
 erforderlichen Sorgfalt nicht rechtzeitig hätte beibringen können.
+
+Zivilprozessordnung
+
+240.11
+
 2
 
 Gegen einen Abschreibungsbeschluss aufgrund von Klageanerkennung,
@@ -3853,8 +3920,8 @@ werden, wenn sie nachweist, dass die Parteierklärung unwirksam ist.
 
 Die rechtskräftige Vereinbarung über die vermögensrechtlichen
 Scheidungs- bzw. Trennungsfolgen kann bei Mängeln im Vertragsschluss
-mit Revision angefochten werden.106
-Art. 283107
+mit Revision angefochten werden.114
+Art. 283115
 
 B. Wirkung
 
@@ -3862,18 +3929,17 @@ Das Revisionsgesuch hemmt Rechtskraft und Vollstreckbarkeit des
 angefochtenen Urteils nicht. Das Präsidium des angerufenen Gerichtes oder
 der Einzelrichter kann, allenfalls gegen Sicherheitsleistung, aufschiebende
 Wirkung erteilen und vorsorgliche Massnahmen treffen.
-Art. 283a108 C. Zuständigkeit
+Art. 283a116 C. Zuständigkeit
 Zur Behandlung des Revisionsgesuches ist diejenige richterliche Behörde
 zuständig, welche in letzter Instanz in der Sache selbst entschieden hat.
 Art. 284
 
-D. Verfahren109
+D. Verfahren117
 1. Frist
 
 1
-
 Das Revisionsgesuch ist innert 90 Tagen seit der Entdeckung der
-Revisionsgründe zu stellen. 110
+Revisionsgründe zu stellen. 118
 2
 
 Wurde durch ein Verbrechen oder Vergehen zum Nachteil des
@@ -3893,16 +3959,12 @@ Das schriftliche Revisionsgesuch hat unter Nachweis der Zulässigkeit den
 bestimmten Antrag zu enthalten, in welchem Umfange das angefochtene
 Urteil aufzuheben und wie statt dessen zu erkennen sei; überdies ist
 nachzuweisen, dass seit der Entdeckung der Revisionsgründe noch nicht
-90 Tage vergangen sind.111
+90 Tage vergangen sind.119
 2
 
 Das angefochtene Urteil soll beigelegt werden.
 
-Zivilprozessordnung
-
 Art. 286
-
-240.11
 
 3. Behandlung
 
@@ -3910,8 +3972,9 @@ Art. 286
 
 Stellt sich das Revisionsgesuch nicht sofort als unzulässig oder
 unbegründet dar, wird der Gegenpartei unter Fristansetzung Gelegenheit zur
-schriftlichen Beantwortung gegeben.112
+schriftlichen Beantwortung gegeben.120
 2
+
 Innert einer vom Präsidenten des angerufenen Gerichtes oder vom
 Einzelrichter zu setzenden Frist hat der Revisionskläger den Vorschuss für
 das Revisionsverfahren zu bezahlen.
@@ -3923,24 +3986,30 @@ verzichten.
 
 Die neuen Beweise, die als erheblich erscheinen, werden abgenommen.
 
-Art. 287113
+Art. 287121
 
 E. Folgen der Gutheissung
 
 Wird das Revisionsgesuch gutgeheissen, hebt das Gericht das frühere Urteil
 auf und fällt ein neues Urteil in der Hauptsache und über die Kosten.
+
+Zivilprozessordnung
+
 Art. 288
 
-F. Rechtsmittel114
+240.11
+
+F. Rechtsmittel122
 
 1
+
 Gegen das im Revisionsverfahren ergangene Urteil sind diejenigen
 Rechtsmittel zulässig, die gegenüber dem ursprünglichen Urteil der
 betreffenden Instanz gegeben waren.
 2
-
 Wurde ein Revisionsgesuch abgewiesen, so kann die unterliegende Partei
-ein zweites nur stellen, wenn sie es auf andere Gründe stützt. 115
+ein zweites nur stellen, wenn sie es auf andere Gründe stützt. 123
+
 5. Abschnitt: Erläuterung und Berichtigung
 Art. 289
 
@@ -3962,11 +4031,11 @@ Art. 290
 2. Verfahren
 
 1
+
 Das Gesuch um Erläuterung ist schriftlich begründet beim erkennenden
 Gericht einzureichen. Die mangelhaften und zu erläuternden Stellen sind
 wörtlich anzuführen.
 2
-
 Das Gesuch ist der Gegenpartei zur Beantwortung
 Stillschweigen wird als Einverständnis angesehen.
 
@@ -3981,7 +4050,6 @@ Art. 291
 3. Entscheid
 
 1
-
 Das Gericht entscheidet ohne mündliche Verhandlung auf Grund der
 Akten. Erachtet es das Gesuch als begründet, erteilt es die nötigen
 Erläuterungen, darf jedoch nicht mehr auf die Rechtsfrage eintreten.
@@ -3990,12 +4058,7 @@ Erläuterungen, darf jedoch nicht mehr auf die Rechtsfrage eintreten.
 Die Mitteilung des schriftlichen Erläuterungsentscheides gilt als Eröffnung
 des ursprünglichen Urteils im Umfange der erläuterten Punkte und lässt die
 Rechtsmittelfristen erneut laufen.
-
-Zivilprozessordnung
-
 Art. 292
-
-240.11
 
 B. Berichtigung
 
@@ -4017,7 +4080,12 @@ schweizerischer Gerichte
 Vorsorgliche Massnahmen, die von Gerichten anderer Kantone oder von
 inländischen Schiedsgerichten angeordnet worden sind, werden vollstreckt,
 soweit sie nach obwaldnerischem Recht zulässig sind.
+
+Zivilprozessordnung
+
 Art. 295
+
+240.11
 
 3. ausländische Entscheide
 
@@ -4052,15 +4120,16 @@ Urteile und Entscheide über andere Verpflichtungen werden im
 Befehlsverfahren vollstreckt, soweit nicht schon das erkennende Gericht
 Vollstreckungsmassnahmen getroffen hat.
 2
-
 Macht der Entscheid die Pflichten einer Partei von einer Bedingung oder
 Gegenleistung abhängig, wird im Befehlsverfahren entschieden, ob die
 Bedingung eingetreten oder die Gegenleistung erbracht ist.
+
 Art. 298
 
 3. bei Einsprachen Dritter
 
 1
+
 Über die Einsprache eines Dritten, der behauptet, die Vollstreckung
 verletze in unzulässiger Weise seine Rechte, wird im Befehlsverfahren
 entschieden.
@@ -4068,16 +4137,13 @@ entschieden.
 
 Der Richter kann die vorläufige Einstellung der Vollstreckung anordnen.
 
-Zivilprozessordnung
-
 Art. 299
-
-240.11
 
 C. Vollstreckungsmittel
 1. Ordnungsbusse und Ungehorsamsstrafe
 
 1
+
 Der Beklagte kann unter Androhung von Ordnungsbusse oder Bestrafung
 wegen Ungehorsams gemäss Art. 292 StGB zur Erfüllung seiner Pflichten
 angehalten werden.
@@ -4102,9 +4168,13 @@ Für die Ersatzvornahme oder die Anwendung von Zwang kann der Richter
 die Hilfe des Gemeindepräsidenten jener Gemeinde beanspruchen, wo die
 Massnahmen zu treffen sind.
 3
-
 Der Gemeindepräsident kann den Vollzug von der Leistung eines
 Kostenvorschusses abhängig machen. Nötigenfalls kann er die Hilfe der
+
+Zivilprozessordnung
+
+240.11
+
 Polizeiorgane beanspruchen, sofern der Richter diese nicht direkt mit der
 Vollstreckung beauftragt.
 Art. 301
@@ -4136,8 +4206,8 @@ Art. 303
 
 A. Inkrafttreten
 
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens dieser Verordnung.116
-Art. 304117
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens dieser Verordnung.124
+Art. 304125
 
 B. Anwendbarkeit des neuen Rechts
 
@@ -4150,9 +4220,7 @@ Prozesshandlungen, die nach bisherigem Recht erfolgt sind, behalten ihre
 Wirkung.
 3
 
-...118
-
-Zivilprozessordnung
+...126
 
 1
 
@@ -4167,6 +4235,43 @@ Zivilprozessordnung
 10
 11
 12
+
+LB XIII, 88; geändert durch Nachtrag vom 22. Dezember 1983, vom Bundesrat
+genehmigt am 6. September 1984, in Kraft seit 1. Januar 1984 (LB XVIII, 302),
+Nachtrag vom 22. November 1996, in Kraft seit 15. Februar 1997 (LB XXIV, 150),
+Nachtrag vom 15. Oktober 1999, vom Eidgenössischen Justiz- und Polizeidepartement
+genehmigt am 10. November 1999, in Kraft seit 1. Januar 2000 (LB XXV, 339),
+Nachtrag vom 25. Oktober 2002, in Kraft seit 1. Dezember 2002 (ABl 2002, 1324), das
+Einführungsgesetz zur Änderung des Strafgesetzbuches und des Jugendstrafrechts
+(Einführungsgesetz zum AT StGB) vom 14. Oktober 2005, in Kraft seit 1. Januar 2007
+(ABl 2005, 1249), das Gesetz über die Bereinigung der amtlichen Gesetzessammlung
+(Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (ABl 2007,
+420), Nachtrag vom 14. September 2007, vom Eidgenössischen Justiz- und
+Polizeidepartement genehmigt am 29. Oktober 2007 (Art. 235 Abs. 1), in Kraft seit
+1. Januar
+2008
+(ABl 2007,
+1522),
+und
+das
+Einführungsgesetz
+zum
+Partnerschaftsgesetz vom 25. Oktober 2007, in Kraft seit 1. Januar 2008 (ABl 2007,
+1755)
+GDB 101
+GDB 134.1
+Fassung gemäss Nachtrag vom 25. Oktober 2002
+SR 272
+Aufgehoben durch Nachtrag vom 25. Oktober 2002
+Aufgehoben durch Nachtrag vom 22. November 1996
+Aufgehoben durch Nachtrag vom 25. Oktober 2002
+Aufgehoben durch Nachtrag vom 22. November 1996
+Aufgehoben durch Nachtrag vom 22. November 1996
+Aufgehoben durch Nachtrag vom 22. November 1996
+Eingefügt durch Nachtrag vom 15. Oktober 1999
+
+Zivilprozessordnung
+
 13
 14
 15
@@ -4222,29 +4327,28 @@ Zivilprozessordnung
 65
 66
 67
+68
+69
+70
+71
+72
+73
+74
+75
+76
+77
+78
+79
+80
+81
+82
+83
+84
+85
+86
 
 240.11
 
-LB XIII, 88; geändert durch Nachtrag vom 22. Dezember 1983, in Kraft seit 1. Januar
-1984 (LB XVIII, 302), Nachtrag vom 22. November 1996, in Kraft seit 15. Februar 1997
-(LB XXIV, 150), Nachtrag vom 15. Oktober 1999, in Kraft seit 1. Januar 2000 (LB XXV,
-339), Nachtrag vom 25. Oktober 2002, in Kraft seit 1. Dezember 2002 (ABl 2002,
-1324), das Einführungsgesetz zur Änderung des Strafgesetzbuches und des
-Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom 14. Oktober 2005, in Kraft
-seit 1. Januar 2007 (ABl 2005, 1249), und das Gesetz über die Bereinigung der
-amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit
-1. August 2007 (ABl 2007, 420)
-GDB 101
-GDB 134.1
-Fassung gemäss Nachtrag vom 25. Oktober 2002
-SR 272
-Aufgehoben durch Nachtrag vom 25. Oktober 2002
-Aufgehoben durch Nachtrag vom 22. November 1996
-Aufgehoben durch Nachtrag vom 25. Oktober 2002
-Aufgehoben durch Nachtrag vom 22. November 1996
-Aufgehoben durch Nachtrag vom 22. November 1996
-Aufgehoben durch Nachtrag vom 22. November 1996
-Eingefügt durch Nachtrag vom 15. Oktober 1999
 Eingefügt durch Nachtrag vom 15. Oktober 1999
 Geändert durch Nachtrag vom 22. November 1996
 Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 12.)
@@ -4276,86 +4380,95 @@ Aufgehoben durch Nachtrag vom 22. November 1996
 Fassung gemäss Nachtrag vom 22. November 1996
 Geändert durch Nachtrag vom 22. November 1996
 Eingefügt durch Nachtrag vom 22. November 1996
+Fassung gemäss Nachtrag vom 14. September 2007
 Geändert durch Nachtrag vom 22. November 1996
+Eingefügt durch Nachtrag vom 14. September 2007
 Eingefügt durch Nachtrag vom 15. Oktober 1999
-Geändert durch Nachtrag vom 15. Oktober 1999
+Geändert durch EG zum Partnerschaftsgesetz vom 25. Oktober 2007 (Anhang,
+Ziff. II. 6.)
 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 4.)
 Geändert durch Nachtrag vom 22. November 1996
 Aufgehoben durch Nachtrag vom 22. November 1996
 Aufgehoben durch Nachtrag vom 22. November 1996
 Eingefügt durch Nachtrag vom 22. November 1996
 Geändert durch Nachtrag vom 22. November 1996
+Fassung von Abs. 3 gemäss Nachtrag vom 14. September 2007
+Fassung gemäss Nachtrag vom 14. September 2007
 Geändert durch Nachtrag vom 22. November 1996
-Geändert durch Nachtrag vom 22. November 1996
+Geändert durch Nachtrag vom 14. September 2007
 Aufgehoben durch Nachtrag vom 22. November 1996
 Geändert durch Nachtrag vom 22. November 1996
 Fassung gemäss Nachtrag vom 22. November 1996
 Eingefügt durch Nachtrag vom 22. November 1996
 Geändert durch Nachtrag vom 22. November 1996
 Eingefügt durch Nachtrag vom 22. November 1996
+Fassung gemäss Nachtrag vom 14. September 2007
 Aufgehoben durch Nachtrag vom 22. November 1996
 Geändert durch Nachtrag vom 22. November 1996
 Aufgehoben durch Nachtrag vom 22. November 1996
 GDB 211.311
 Geändert durch Nachtrag vom 15. Oktober 1999
+Geändert durch Nachtrag vom 14. September 2007
+Fassung gemäss Nachtrag vom 14. September 2007
 Aufgehoben durch Nachtrag vom 22. November 1996
 Geändert durch Nachtrag vom 22. November 1996
+Fassung gemäss Nachtrag vom 22. November 1996
+Geändert durch Nachtrag vom 15. Oktober 1999
+Geändert durch Nachtrag vom 22. November 1996
+Geändert durch Nachtrag vom 22. November 1996
+GDB 240.4
+Eingefügt durch Nachtrag vom 15. Oktober 1999
+Eingefügt durch Nachtrag vom 15. Oktober 1999
+Eingefügt durch Nachtrag vom 15. Oktober 1999
+Eingefügt durch Nachtrag vom 15. Oktober 1999
+Eingefügt durch Nachtrag vom 15. Oktober 1999
+Eingefügt durch Nachtrag vom 15. Oktober 1999
+Eingefügt durch Nachtrag vom 15. Oktober 1999
 
 Zivilprozessordnung
 
-68
+87
 
-Fassung gemäss Nachtrag vom 22. November 1996
-Geändert durch Nachtrag vom 15. Oktober 1999
-70 Geändert durch Nachtrag vom 22. November 1996
-71 Geändert durch Nachtrag vom 22. November 1996
-72 GDB 240.4
-73 Eingefügt durch Nachtrag vom 15. Oktober 1999
-74 Eingefügt durch Nachtrag vom 15. Oktober 1999
-75 Eingefügt durch Nachtrag vom 15. Oktober 1999
-76 Eingefügt durch Nachtrag vom 15. Oktober 1999
-77 Eingefügt durch Nachtrag vom 15. Oktober 1999
-78 Eingefügt durch Nachtrag vom 15. Oktober 1999
-79 Eingefügt durch Nachtrag vom 15. Oktober 1999
-80 Eingefügt durch Nachtrag vom 15. Oktober 1999
-81 Geändert durch Nachtrag vom 22. November 1996
-82 Geändert durch Nachtrag vom 15. Oktober 1999
-83 Geändert durch Nachtrag vom 22. November 1996
-84 Geändert durch Nachtrag vom 15. Oktober 1999
-85 Geändert durch Nachtrag vom 22. November 1996
-86 Fassung gemäss Nachtrag vom 22. November 1996
-87 Geändert durch Nachtrag vom 15. Oktober 1999
-88 Geändert durch Nachtrag vom 22. November 1996
-89 Geändert durch Nachtrag vom 22. November 1996
-90 Geändert durch Nachtrag vom 15. Oktober 1999
-91 Eingefügt durch Nachtrag vom 15. Oktober 1999
-92 Eingefügt durch Nachtrag vom 22. November 1996
-93 Geändert durch Nachtrag vom 22. November 1996
-94 Geändert durch Nachtrag vom 22. November 1996
-95 Geändert durch Nachtrag vom 22. November 1996
-96 Eingefügt durch Nachtrag vom 22. November 1996
-97 Eingefügt durch Nachtrag vom 15. Oktober 1999
+Eingefügt durch Nachtrag vom 15. Oktober 1999
+Geändert durch Nachtrag vom 22. November 1996
+89 Geändert durch Nachtrag vom 15. Oktober 1999
+90 Geändert durch Nachtrag vom 14. September 2007
+91 Geändert durch Nachtrag vom 15. Oktober 1999
+92 Geändert durch Nachtrag vom 22. November 1996
+93 Geändert durch Nachtrag vom 14. September 2007
+94 Fassung gemäss Nachtrag vom 22. November 1996
+95 Geändert durch Nachtrag vom 15. Oktober 1999
+96 Geändert durch Nachtrag vom 22. November 1996
+97 Geändert durch Nachtrag vom 22. November 1996
 98 Geändert durch Nachtrag vom 15. Oktober 1999
-99 Geändert durch Nachtrag vom 22. November 1996
-100 Geändert durch Nachtrag vom 22. November 1996
+99 Eingefügt durch Nachtrag vom 15. Oktober 1999
+100 Eingefügt durch Nachtrag vom 22. November 1996
 101 Geändert durch Nachtrag vom 22. November 1996
-102 Geändert durch Nachtrag vom 15. Oktober 1999
-103 Eingefügt durch Nachtrag vom 15. Oktober 1999
-104 Geändert durch Nachtrag vom 22. November 1996
-105 Geändert durch Nachtrag vom 22. November 1996
-106 Eingefügt durch Nachtrag vom 15. Oktober 1999
-107 Fassung gemäss Nachtrag vom 22. November 1996
-108 Eingefügt durch Nachtrag vom 22. November 1996
+102 Geändert durch Nachtrag vom 22. November 1996
+103 Geändert durch Nachtrag vom 22. November 1996
+104 Eingefügt durch Nachtrag vom 22. November 1996
+105 Eingefügt durch Nachtrag vom 15. Oktober 1999
+106 Geändert durch Nachtrag vom 15. Oktober 1999
+107 Geändert durch Nachtrag vom 14. September 2007
+108 Geändert durch Nachtrag vom 22. November 1996
 109 Geändert durch Nachtrag vom 22. November 1996
-110 Geändert durch Nachtrag vom 22. November 1996
-111 Geändert durch Nachtrag vom 22. November 1996
-112 Geändert durch Nachtrag vom 22. November 1996
-113 Fassung gemäss Nachtrag vom 22. November 1996
-114 Geändert durch Nachtrag vom 22. November 1996
-115 Geändert durch Nachtrag vom 22. November 1996
-116 Vom Regierungsrat auf 1. Januar 1974 in Kraft gesetzt
-117 Fassung gemäss Nachtrag vom 22. November 1996
-118 Aufgehoben durch Nachtrag vom 22. November 1996
-69
+110 Geändert durch Nachtrag vom 15. Oktober 1999
+111 Eingefügt durch Nachtrag vom 15. Oktober 1999
+112 Geändert durch Nachtrag vom 14. September 2007
+113 Geändert durch Nachtrag vom 22. November 1996
+114 Eingefügt durch Nachtrag vom 15. Oktober 1999
+115 Fassung gemäss Nachtrag vom 22. November 1996
+116 Eingefügt durch Nachtrag vom 22. November 1996
+117 Geändert durch Nachtrag vom 22. November 1996
+118 Geändert durch Nachtrag vom 22. November 1996
+119 Geändert durch Nachtrag vom 22. November 1996
+120 Geändert durch Nachtrag vom 22. November 1996
+121 Fassung gemäss Nachtrag vom 22. November 1996
+122 Geändert durch Nachtrag vom 22. November 1996
+123 Geändert durch Nachtrag vom 22. November 1996
+124 Vom Regierungsrat auf 1. Januar 1974 in Kraft gesetzt
+125 Fassung gemäss Nachtrag vom 22. November 1996
+126 Aufgehoben durch Nachtrag vom 22. November 1996
+88
 
 240.11
