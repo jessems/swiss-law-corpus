@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "211.1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/78124/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/78132/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15678"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 211.1
 Gesetz über die Einführung des
 Schweizerischen Zivilgesetzbuches
-Vom 4. April 1954 (Stand 1. Januar 2007)
+Vom 4. April 1954 (Stand 1. Januar 2008)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 52 des Schlusstitels des Schweizerischen Zivilgesetzbu1
@@ -155,9 +155,9 @@ Person, der Verwandten und Verschwägerten in auf- und absteigender
 Linie ohne Beschränkung sowie der Verwandten und Verschwägerten
 3
 in der Seitenlinie bis zum dritten Grad römischer Berechnung; )
-b) in Sachen von Kollektiv- und Kommanditgesellschaften, an denen sie
+c) in Sachen von Kollektiv- und Kommanditgesellschaften, an denen sie
 beteiligt ist;
-c) in Sachen einer natürlichen oder juristischen Person, deren gesetzlicher
+d) in Sachen einer natürlichen oder juristischen Person, deren gesetzlicher
 Vertreter oder Bevollmächtigter sie allein oder mit Dritten zusammen
 ist.
 2
@@ -815,9 +815,8 @@ I. Zuständigkeit
 1
 Die Aufsicht über Stiftungen wird vom zuständigen Departement ausgeübt.
 2
-Das gleiche Departement führt auch die Aufsicht über die Vorsorgeeinrichtungen nach Artikel 48 des Bundesgesetzes über die berufliche Alters-,
 4
-Hinterlassenen- und Invalidenvorsorge vom 25. Juni 1982 (BVG) ).
+... )
 § 50. II. Ausübung
 Über die Ausübung der Aufsicht erlässt der Regierungsrat die erforderlichen Bestimmungen. Die Aufsichtsbehörde kann Stiftungsorgane, die
 ihren Pflichten nicht nachkommen oder die sich ihren Anordnungen wi5
@@ -849,7 +848,7 @@ ________________
 Klagen auf Anfechtung eines Vereinsbeschlusses werden im ordentlichen Verfahren behandelt; Klagen auf Auflösung eines Vereins nach § 224 1. litera b
 ZPO dagegen im Untersuchungsverfahren.
 § 49 Fassung vom 4. Mai 1997.
-SR 831.40.
+§ 49 Absatz 2 aufgehoben am 31. Januar 2007 Sozialgesetz.
 § 50 Satz 2 eingefügt am 4. Mai 1997.
 § 50 Absatz 2 aufgehoben durch § 24 DelG vom 5. April 1981; GS 88, 683.
 
@@ -1028,13 +1027,7 @@ ter 9
 § 60 . ) III. Auflösung der eingetragenen Partnerschaft, Art. 34 PartG
 bis
 §§ 60 und 60 gelten sinngemäss für den Unterhaltsbeitrag nach Auflösung der eingetragenen Partnerschaft.
-Fünfter Titel
-Die Wirkungen der Ehe im allgemeinen
-10
 
-§ 61. ) A. Eheschutzrechtliche Massnahmen, Art. 166 ff. ZGB, und
-Massnahmen zum Schutz der eingetragenen Partnerschaft,
-Art. 13-17, 22 PartG
 ________________
 1
 
@@ -1053,8 +1046,6 @@ ________________
 )
 9
 )
-10
-)
 2
 3
 
@@ -1071,9 +1062,15 @@ bis
 § 60 eingefügt am 7. September 1999.
 ter
 § 60 eingefügt am 28. Juni 2006.
-§ 61 Fassung vom 28. Juni 2006.
 
 211.1
+Fünfter Titel
+Die Wirkungen der Ehe im allgemeinen
+1
+
+§ 61. ) A. Eheschutzrechtliche Massnahmen, Art. 166 ff. ZGB, und
+Massnahmen zum Schutz der eingetragenen Partnerschaft,
+Art. 13-17, 22 PartG
 Der Amtsgerichtspräsident ist in folgenden Fällen zuständig:
 a) Ermächtigung zur ausserordentlichen Vertretung (Art. 166 Abs. 2
 Ziff. 1 ZGB, Art. 15 Abs. 2 PartG);
@@ -1082,42 +1079,28 @@ c) Verpflichtung zur Auskunftserteilung und Vorlegung von Urkunden
 (Art. 170 Abs. 2 ZGB, Art. 16 Abs. 2 PartG);
 d) Eheschutzmassnahmen und Massnahmen zum Schutz der eingetragenen Partnerschaft (Art. 172-179 ZGB, Art. 13 Abs. 2, 13 Abs. 3, 15
 Abs. 4, 17 Abs. 2, 17 Abs. 4, 22 PartG).
-1
+2
 
 § 62. ) B. Ehe- und Familienberatungsstellen,
 Art. 171 ZGB
 1
-2
+3
 Die Einwohnergemeinden ) sorgen dafür, dass den Eheleuten in allen
 Regionen des Kantons private oder öffentliche Beratungsstellen zur Verfügung stehen.
 2
 Die Gesamtheit der Einwohnergemeinden trägt die Kosten. Die Einwohnergemeinden können eine gemeinsame Organisation damit betrauen die
-3
+4
 Aufgabe und die Abrechnung durchzuführen. )
 3
 Kommen die Einwohnergemeinden ihrer Aufgabe nicht oder ungenügend nach, kann der Regierungsrat zulasten der Einwohnergemeinden
 private oder öffentliche Beratungsstellen bestimmen. Der Kantonsrat
 bewilligt die dafür erforderlichen Kredite und verteilt die Kosten nach
-4
-Absatz 2. )
 5
-
-§§ 63. - 66. ... )
-Sechster Titel
-
-Das Güterrecht der Ehegatten
+Absatz 2. )
 6
 
-§ 67. ) A. Zuständigkeit
-Art. 185 ff, 195 a, 203, 218, 230, 235, 250 ZGB, Art. 11 SchlTZGB,
-Art. 20, 23, 25 PartG
-Der Amtsgerichtspräsident ist in folgenden Fällen zuständig:
-a) Anordnung und Aufhebung der Gütertrennung (Art. 185, 187 Abs. 2,
-189, 191 Abs. 1 ZGB) und Aufhebung eines Vermögensvertrages
-(Art. 25 Abs. 4 PartG);
-b) Ansetzung von Zahlungsfristen und Anordnung der Sicherstellung
-(Art. 203 Abs. 2, 218 Abs. 1, 235 Abs. 2, 250 Abs. 2 ZGB, Art. 11
-SchlTZGB, Art. 23 PartG);
+§§ 63. - 66. ... )
+
 ________________
 1
 
@@ -1133,30 +1116,45 @@ ________________
 2
 3
 
+§ 61 Fassung vom 28. Juni 2006.
 § 62 Fassung vom 6. Dezember 1987.
 Fassung vom 7. Juni 1998.
 § 62 Absatz 2 Fassung vom 7. Juni 1998.
 § 62 Absatz 3 Fassung vom 7. Juni 1998.
 §§ 63-66 aufgehoben am 6. Dezember 1987.
-§ 67 Fassung vom 28. Juni 2006.
 
 17
 
 211.1
-c) Zustimmung zur Ausschlagung und Annahme von Erbschaften
+Sechster Titel
+
+Das Güterrecht der Ehegatten
+1
+
+§ 67. ) A. Zuständigkeit
+Art. 185 ff, 195 a, 203, 218, 230, 235, 250 ZGB, Art. 11 SchlTZGB,
+Art. 20, 23, 25 PartG
+Der Amtsgerichtspräsident ist in folgenden Fällen zuständig:
+a) Anordnung und Aufhebung der Gütertrennung (Art. 185, 187 Abs. 2,
+189, 191 Abs. 1 ZGB) und Aufhebung eines Vermögensvertrages
+(Art. 25 Abs. 4 PartG);
+e) Ansetzung von Zahlungsfristen und Anordnung der Sicherstellung
+(Art. 203 Abs. 2, 218 Abs. 1, 235 Abs. 2, 250 Abs. 2 ZGB, Art. 11
+SchlTZGB, Art. 23 PartG);
+f) Zustimmung zur Ausschlagung und Annahme von Erbschaften
 (Art. 230 Abs. 2 ZGB);
-d) Durchsetzung des Anspruchs auf Inventaraufnahme (Art. 195 a Abs. 1
+g) Durchsetzung des Anspruchs auf Inventaraufnahme (Art. 195 a Abs. 1
 ZGB, Art. 20 Abs. 1 PartG).
 § 68.
 
 B. Güterrechtliche Auseinandersetzung, Art. 192, 204, 236 ZGB, Art.
-1
+2
 25 PartG )
 1
 Die Gerichtsschreibereien haben alle Gütertrennungs-, Ehescheidungsund Ehetrennungsurteile dem Amtschreiber des Wohnsitzes der Ehegatten
 zu übermitteln. Bei getrennten Wohnsitzen der Ehegatten innerhalb des
 Kantons ist der Amtschreiber am Wohnsitz des klagenden Ehegatten zuständig. Massgebend ist der Wohnsitz im Zeitpunkt der Rechtskraft des
-2
+3
 Urteils. )
 2
 Der Amtschreiber hat, wenn die Ehegatten im Kanton wohnhaft sind, die
@@ -1168,21 +1166,11 @@ sind.
 Wenn nicht beide Ehegatten im Kanton Solothurn Wohnsitz haben, so ist
 die Güterausscheidung nur vorzunehmen, sofern der Ehegatte, der zur
 Zeit des Scheidungsurteils im Kanton Solothurn wohnt, dies ausdrücklich
-3
+4
 verlangt. )
 4
-Die Absätze 1-3 gelten sinngemäss bei der Auflösung einer eingetragenen Partnerschaft, wenn die Partner einen Vermögensvertrag abgeschlos4
+Die Absätze 1-3 gelten sinngemäss bei der Auflösung einer eingetragenen Partnerschaft, wenn die Partner einen Vermögensvertrag abgeschlos5
 sen haben (Art. 25 PartG). )
-5
-
-§ 69. ) C. Eheverträge, Art. 182 ff. ZGB, und Vermögensverträge, Art. 25
-PartG
-Eheverträge und Vermögensverträge werden vom Amtschreiber oder vom
-Notar verurkundet, auch wenn sie Eigentumsverhältnisse an Grundstücken
-betreffen.
-6
-
-§§ 70. - 71. ... )
 
 ________________
 1
@@ -1194,25 +1182,32 @@ ________________
 )
 5
 )
-6
-)
 2
 3
 
 18
 
+§ 67 Fassung vom 28. Juni 2006.
 § 68 Sachüberschrift Fassung vom 28. Juni 2006.
 § 68 Absatz 1 Fassung vom 6. Dezember 1987.
 § 68 Absatz 3 Fassung vom 20. Mai 1979; GS 88, 102.
 § 68 Absatz 4 angefügt am 28. Juni 2006.
-§ 69 Fassung vom 28. Juni 2006.
-§§ 70 und 71 aufgehoben am 6. Dezember 1987.
 
 211.1
+1
+
+§ 69. ) C. Eheverträge, Art. 182 ff. ZGB, und Vermögensverträge, Art. 25
+PartG
+Eheverträge und Vermögensverträge werden vom Amtschreiber oder vom
+Notar verurkundet, auch wenn sie Eigentumsverhältnisse an Grundstücken
+betreffen.
+2
+
+§§ 70. - 71. ... )
 Zweite Abteilung
 
 Die Verwandtschaft
-1
+3
 
 Siebenter Titel )
 Die Entstehung des Kindesverhältnisses
@@ -1226,12 +1221,36 @@ Klagen nach Art. 256, 258, 259, 260a, 261, 269 und 269a ZGB
 Die Klage auf Feststellung oder Anfechtung des Kindesverhältnisses beurteilt das Amtsgericht im Untersuchungsverfahren.
 Zweiter Abschnitt
 Die Vaterschaft des Ehemannes
-2
+4
 
 § 73. ) Zuständigkeit für die Anfechtung
 Art. 259 Abs. 2 Ziff. 3 ZGB
 Für die Anfechtung der Anerkennung ist die Vormundschaftsbehörde der
 Wohnsitzgemeinde und der Bürgerrat der Heimatgemeinde des Ehemannes zuständig.
+
+________________
+1
+
+)
+)
+)
+
+2
+3
+
+4
+
+)
+
+§ 69 Fassung vom 28. Juni 2006.
+§§ 70 und 71 aufgehoben am 6. Dezember 1987.
+Siebenter und achter Titel mit den §§ 72-93 Fassung vom 4. Dezember 1977;
+GS 87, 370;
+§§ 73 und 75 Fassung vom 29. Januar 1995; GS 93, 462.
+
+19
+
+211.1
 Dritter Abschnitt
 Anerkennung und Vaterschaftsurteil
 § 74.
@@ -1240,23 +1259,6 @@ Anerkennung, Zuständigkeit
 Art. 260 Abs. 3 ZGB
 Zur Beurkundung von Anerkennungen ist wahlweise zuständig der Zivilstandsbeamte des Wohnsitzes oder des Heimatortes des Anerkennenden
 oder der Mutter oder des Geburtsortes des Kindes.
-
-________________
-1
-
-)
-
-2
-
-)
-
-Siebenter und achter Titel mit den §§ 72-93 Fassung vom 4. Dezember 1977;
-GS 87, 370;
-§§ 73 und 75 Fassung vom 29. Januar 1995; GS 93, 462.
-
-19
-
-211.1
 1
 
 § 75. ) Zuständigkeit für die Anfechtung
@@ -1291,7 +1293,6 @@ Das Departement ) kann von sich aus ergänzende Erhebungen vornehmen.
 § 79. Beschwerderecht
 5
 Gegen die Verfügungen des Departementes ) nach § 77 kann beim Verwaltungsgericht Beschwerde erhoben werden.
-
 ________________
 1
 
@@ -1596,47 +1597,46 @@ Die allgemeine Ordnung der Vormundschaft
 Erster Abschnitt
 
 Die vormundschaftlichen Organe
-§ 113. A. Vormundschaftsbehörde
+1
+
+§ 113. ) A. Vormundschaftsbehörde
 I. Örtliche Zuständigkeit
 1
 Die vom Zivilgesetzbuch der Vormundschaftsbehörde übertragenen
-Rechte und Pflichten stehen zu:
-a) der Vormundschaftsbehörde der Einwohnergemeinde über alle Einwohner;
-b) der Vormundschaftsbehörde der heimatlichen Einwohnergemeinde
-über diejenigen ihrer Bürger, die sich ausserhalb der Schweiz aufhalten
+Rechte und Pflichten stehen zu
+a) der Vormundschaftsbehörde der Sozialregion nach den §§ 27 und 28
+des Sozialgesetzes über alle Einwohner;
+
+________________
+1
+
+)
+
+§ 113 Fassung vom 31. Januar 2007 Sozialgesetz.
 
 25
 
 211.1
-und für die das internationale Privatrecht die heimatliche Behörde als
+h) der Vormundschaftsbehörde der Sozialregion, welche die heimatliche
+Einwohnergemeinde umfasst, über diejenigen ihrer Bürger, die sich ausserhalb der Schweiz aufhalten und für die das internationale Privatrecht die heimatliche Behörde als zuständig erklärt.
+2
+Die Einwohnergemeinden können eigene Vormundschaftsbehörden
+bestimmen.
 1
-zuständig erklärt. )
-... )
-3
-3
-... )
-2
 
-2
-
-4
-
-§ 114. ) II. Regionale Vormundschaftszentren
-Die Einwohnergemeinden
-können nach den Bestimmungen des Gemein5
-degesetzes ) über die Zusammenarbeit gemeinsame regionale Vormundschaftszentren bilden. Das Vormundschaftszentrum kann ganz oder teilweise die Aufgaben der kommunalen Amtsvormundschaften und der
-Vormundschaftsbehörden übernehmen.
+§ 114. ... )
 § 115. III. Protokoll
-1
 Die Vormundschaftsbehörde führt ein Protokoll über ihre Verhandlungen
 und Beschlüsse sowie ein Verzeichnis der Bevormundeten und Verbeiständeten mit Angabe der als Vormund oder Beistand ernannten Personen,
 der Zeit ihrer Ernennung, der Rechnungsablage und der Entlassung. Bei
 Beiratschaften hat das Verzeichnis sinngemäss die entsprechenden Angaben zu enthalten.
 2
 Das Departement kann die Protokolle stichprobenweise nachprüfen oder
-6
+2
 nachprüfen lassen. )
-7
+1
+
+3
 
 § 116. ) B. Aufsichtsbehörde, Art. 361 ZGB.
 I. Organ
@@ -1650,12 +1650,12 @@ bis
 130
 , 131, 131 , 153 und 158 dieses Gesetzes auf ein Amt oder die
 Oberämter übertragen, die im Namen des Departementes entscheiden.
-8
+4
 
 § 117. ) II. Aufgaben
 Das Departement ist berechtigt, Weisungen zu erlassen, von sich aus
 Massnahmen einzuleiten und die geeigneten Verfügungen zu treffen.
-9
+5
 
 § 118. ) C. Beschwerdeinstanz und Rechtsmittel, Art. 420, 378 ZGB
 Gegen Beschlüsse der Vormundschaftsbehörde kann innert 10 Tagen
@@ -1675,24 +1675,12 @@ ________________
 )
 5
 )
-6
-)
-7
-)
-8
-)
-9
-)
 2
 3
 
 26
 
-§ 113 Absatz 1 Fassung vom 29. Januar 1995; GS 93, 462.
-§ 113 Absatz 2 aufgehoben mit Gemeindegesetz vom 16. Februar 1992.
-§ 113 Absatz 3 aufgehoben mit Gemeindegesetz vom 16. Februar 1992.
-§ 114 Fassung vom 16. März 2004.
-BGS 131.1.
+§ 114 aufgehoben am 31. Januar 2007 Sozialgesetz.
 § 115 Absatz 2 Fassung vom 16. März 2004.
 § 116 Fassung vom 16. März 2004.
 § 117 Fassung vom 16. März 2004.
@@ -3242,7 +3230,7 @@ erwachsen, sind dabei anzurechnen.
 Beträgt die Entschädigung für eine materielle Enteignung mehr als die
 Hälfte des Verkehrswertes, sind das entschädigungspflichtige Gemeinwesen und der Eigentümer berechtigt, die formelle Enteignung geltend zu
 3
-machen. Das Verfahren richtet sich nach den §§ 288 ff hievor. )
+machen. Das Verfahren richtet sich nach den §§ 228 ff hievor. )
 bis 4
 
 § 232 . ) 2a) Entschädigungsvertrag
@@ -3619,8 +3607,9 @@ Bei Strassen I. und II. Klasse können die Eigentümer angrenzender, be1
 reits bestehender Waldungen durch das Bau- und Justizdepartement )
 verpflichtet werden, im Rahmen der in § 256 genannten Abstände für eine
 angemessene Durchlichtung zu sorgen, soweit dies im Interesse der Verkehrssicherheit oder des Strassenunterhaltes notwendig ist. Zuständig zur
-Anordnung ist bei Kantonsstrassen das Bau-Departement und bei Gemei2
-destrassen der Gemeinderat. )
+Anordnung ist bei Kantonsstrassen das Bau- und Justizdepartement und
+2
+bei Gemeidestrassen der Gemeinderat. )
 2
 Der Strasseneigentümer hat für allfälligen Schaden eine Entschädigung
 zu entrichten, die mangels Einigung im Schätzungsverfahren festgelegt
@@ -5249,6 +5238,7 @@ quater
 - 11. Mai 2004 am 1. April 2004;
 - 16. März 2004 am 1. Januar 2005;
 - 12. Juli 2005 am 1. August 2005;
-- 28. Juni 2006 am 1. Januar 2007.
+- 28. Juni 2006 am 1. Januar 2007;
+- 31. Januar 2007 am 1. Januar 2008.
 
 91
