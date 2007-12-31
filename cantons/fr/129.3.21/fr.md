@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "129.3.21"
 title: "Beschluss betreffend die Festsetzung des Rangs der untergeordneten Behörden bei den öffentlichen Feierlichkeiten"
 lang: "fr"
-version: "1996-07-01"
-source: "https://www.lexfind.ch/tolv/19445/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/19448/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4508"
 format: "pdf"
 ---
@@ -37,7 +37,7 @@ de police est réglé comme suit :
 – les membres des conseils communaux.
 Art. 2
 Dans la ville de Fribourg, le procureur général prend rang immédiatement
-après le Tribunal cantonal et le Tribunal administratif.
+après le Tribunal cantonal.
 
 1
 
