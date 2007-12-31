@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "731.1"
 title: "Gesetz über die Gewässer"
 lang: "de"
-version: "2004-09-11"
-source: "https://www.lexfind.ch/tolv/109302/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/109305/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20544"
 format: "pdf"
 ---
@@ -13,11 +13,9 @@ format: "pdf"
 
 Gesetz über die Gewässer (GewG)
 vom 25. November 19991)
-
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 41 Bst. b und e der Kantonsverfassung2),
 beschliesst:
-
 1. Abschnitt
 
 Allgemeine Bestimmungen
@@ -30,6 +28,11 @@ Es führt Bundesrecht3) ein.
 §2
 Geltungsbereich
 Das Gesetz findet Anwendung auf alle ober- und unterirdischen, öffentlichen und privaten Gewässer.
+§3
+Generelle Zuständigkeit
+1
+Die Baudirektion vollzieht das eidgenössische und kantonale Gewässerrecht, soweit die Zuständigkeit in diesem Gesetz nicht anders geregelt oder
+vom Regierungsrat nicht einer anderen Instanz zugewiesen ist.
 GS 26, 591
 Verfassung des Kantons Zug vom 31. Jan. 1894 (KV; BGS 111.1).
 3)
@@ -42,20 +45,16 @@ den Schutz der Gewässer vom 24. Jan. 1991 (SR 814.20), über den Wasserbau vom 
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 731.1
-§3
-Generelle Zuständigkeit
-1
-Die Baudirektion vollzieht das eidgenössische und kantonale Gewässerrecht1), soweit die Zuständigkeit in diesem Gesetz nicht anders geregelt oder
-vom Regierungsrat nicht einer anderen Instanz zugewiesen ist.
 2
 Sie fördert und überwacht den Vollzug dieses Gesetzes. Werden Mängel
 festgestellt, veranlasst sie deren Behebung durch die Pflichtigen.
+
 §4
 Gewässerschutzfachstelle
-Das Amt für Umweltschutz ist die kantonale Gewässerschutzfachstelle2).
+Das Amt für Umweltschutz ist die kantonale Gewässerschutzfachstelle.
 §5
 Verordnungsrecht
 1
@@ -69,6 +68,10 @@ und Anlagen (§ 23 und § 24 Abs. 1);
 b) die Dünge- und Nutzungsbeschränkungen innerhalb des Gewässerraumes
 (§ 64);
 c) die Abstufung der finanziellen Beteiligung der Gemeinwesen bei der freiwilligen Öffnung eingedolter Gewässer (§ 80).
+§ 5bis 1)
+Programmvereinbarungen
+Der Regierungsrat ist zuständig für den Abschluss von Programmvereinbarungen im Sinne der Bundesgesetze über den Wasserbau vom 21. Juni
+19912) sowie des Gewässerschutzgesetzes vom 24. Januar 19913).
 §6
 Ausnahmen
 1
@@ -76,13 +79,12 @@ Falls die Einhaltung der Vorschriften dieses Gesetzes samt seinen Ausführungsbe
 2
 In Fällen, in denen die Zuständigkeit nicht bei der Gemeinde liegt, ist
 sie, sofern ihre Meinung nicht bekannt ist, vor dem Entscheid anzuhören.
-
-Bundesgesetz über die Wasserbaupolizei vom 22. Juni 1877 (SR 721.10), über die Nutzbarmachung der
-Wasserkräfte vom 22. Dez. 1916 (SR 721.80), über den Schutz der Gewässer vom 24. Jan. 1991 (SR 814.20)
-und über den Wasserbau vom 21. Juni 1991 (SR 721.100).
-2)
-Art. 49 Abs. 1 Gewässerschutzgesetz vom 24. Jan. 1991 (GSchG; SR 814.20).
+Fassung gemäss Änderung vom 5. Juli 2007 (GS 29, 333); in Kraft am 1. Jan. 2008.
+SR 721.100
+3)
+SR 814.20
 1)
+2)
 
 2
 
@@ -127,7 +129,7 @@ Die privaten Gewässer werden eingeteilt in:
 § 4 Gesetz über Strassen und Wege vom 30. Mai 1996 (GSW; BGS 751.14).
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 731.1
 a) private Gewässer 1. Klasse:
@@ -203,7 +205,7 @@ bauliche Massnahmen am Gewässer.
 § 38 Planungs- und Baugesetz vom 26. Nov. 1998 (PBG; BGS 721.11).
 
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 731.1
 § 16
@@ -288,7 +290,7 @@ entsprechende Verlegung bzw. Verlängerung der Unter-, Über- oder Durchquerung 
 Die Kosten der Verlegung bzw. der Verlängerung haben die Berechtigten
 in der Regel vollumfänglich zu tragen.
 7
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 731.1
 § 23
@@ -360,7 +362,7 @@ e) den landschaftstypischen Charakter der Ufervegetation.
 Wer Ufervegetation entlang einem Gewässer beseitigen will, bedarf
 einer kantonalen Bewilligung. Die Rodungsbewilligung bleibt vorbehalten.
 9
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 731.1
 § 30
@@ -432,7 +434,7 @@ Bundesgesetz über die Binnenschifffahrt vom 3. Okt. 1975 (SR 747.201); Einführ
 vom 26. Jan. 1995 (BGS 933.21).
 
 11
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 731.1
 5
@@ -508,7 +510,7 @@ Wasserkräfte auf kleinere Wasserwerke vom 26. Dez. 1917 (SR 721.801) i.V.m. Art
 1)
 
 13
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 731.1
 b) über die Dauer der Nutzung, welche für die Wasserkraft höchstens 80
@@ -591,7 +593,7 @@ Die Konzession kann nur mit Zustimmung der Behörde übertragen werden.
 2
 Die Zustimmung darf nur verweigert werden, wenn die neue Bewerberin oder der neue Bewerber den Erfordernissen des Gesetzes und der Konzession nicht genügt oder Gründe des öffentlichen Wohls entgegenstehen.
 15
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 731.1
 § 49
@@ -664,7 +666,7 @@ Art. 7 Abs. 3 GSchG
 § 7 GSW
 
 17
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 731.1
 II. Ableitung des Abwassers
@@ -743,7 +745,7 @@ Zentrale Abwasserreinigungsanlage
 Die an das Abwasserreinigungssystem angeschlossenen Gemeinden bilden einen Zweckverband zum Bau, Betrieb, Unterhalt, Sanierung und zum
 Ersatz der zentralen Abwasserreinigungsanlage Schönau, Cham, der Hauptsammelkanäle sowie der Nebenanlagen.
 19
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 731.1
 2
@@ -819,7 +821,7 @@ Art. 14 Abs. 6 GSchG
 1)
 
 21
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 731.1
 § 68
@@ -862,9 +864,9 @@ VII. Schadendienst
 § 72
 Zuständigkeit
 1
-Die Einsatzzentrale der Kantonspolizei ist Meldestelle für Schadenfälle.
+Die Einsatzleitzentrale der Polizei1) ist Meldestelle für Schadenfälle.
 2
-Der Schadendienst richtet sich nach dem Gesetz über den Feuerschutz1).
+Der Schadendienst richtet sich nach dem Gesetz über den Feuerschutz2).
 3
 Die Koordination der Folgemassnahmen bei Gefährdung oder Verunreinigung eines Gewässers fällt in die kantonale Zuständigkeit.
 
@@ -890,11 +892,13 @@ II. Wasserbauliche Sicherung
 Die Grundeigentümerinnen und Grundeigentümer des Gewässerraumes
 tragen die Kosten der wasserbaulichen Massnahmen an öffentlichen Gewässern, welche ihnen der Kanton in Rechnung stellt, abzüglich allfälliger eidgenössischer oder kantonaler Beiträge.
 1)
+2)
 
+Fassung gemäss § 28 Ziff. 11 PolOrgG vom 30. Nov. 2006 (GS 29, 33); in Kraft am 1. Jan. 2008.
 § 33 ff. Gesetz über den Feuerschutz vom 15. Dez. 1994 (BGS 722.21).
 
 23
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 731.1
 § 75
@@ -960,7 +964,7 @@ IV. Unterhalt
 Die Eigentümerinnen oder Eigentümer des Gewässerraumes tragen die
 Kosten des Unterhalts an öffentlichen Gewässern abzüglich allfälliger eidgenössischer oder kantonaler Beiträge für Gewässer im Wald.
 25
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 731.1
 § 82
@@ -1039,7 +1043,7 @@ Sie erlassen Vorschriften über die Anschluss-, Betriebs- und Unterhaltsgebühre
 Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen vom 11. März 1974 (Verwaltungsgebührentarif; BGS 641.1).
 
 27
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 731.1
 2
@@ -1118,7 +1122,7 @@ Mit der Genehmigung des neuen Organisationsstatuts durch den Regierungsrat werde
 Art. 689 f. ZGB
 
 29
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 731.1
 a) das bisherige Organisationsstatut vom 23. Oktober 19691) samt dessen
@@ -1189,7 +1193,7 @@ Inkrafttreten am 1. Mai 2000
 2)
 
 31
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 731.1
 Anhang
@@ -1254,7 +1258,7 @@ Grienbach
 Cham:
 Tobelbach
 33
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 731.1
 Private Gewässer 1. Klasse sind vorläufig:
