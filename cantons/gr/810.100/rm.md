@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "810.100"
 title: "Wasserrechtsgesetz des Kantons Graubünden"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/41689/rm"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/41691/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7936"
 format: "pdf"
 ---
@@ -386,7 +386,9 @@ Art.
 Durada da la concessiun
 
 1 L'emprima concessiun dura 60 onns a partir dal di che l'ovra vegn messa en funcziun.
-2 Sch'i vegnan duvradas vinavant parts essenzialas d'in implant existent en il rom d'ina renovaziun da la concessiun,
+2 Sch'i vegnan duvradas vinavant
+
+parts essenzialas d'in implant existent en il rom d'ina renovaziun da la concessiun,
 
 dura la concessiun 40 onns.
 3 En cas motivads po la regenza approvar duradas da concessiun divergentas.
@@ -586,7 +588,7 @@ Pussaivladads da reducziun
 
 Sch'il manaschi d'in implant electric vegn restrenschì considerablamain per consequenza da lavurs da renovaziun, po il
 chantun – sin dumonda motivada – reducir transitoriamain en moda adequata tant la taglia sin ovras idraulicas sco er sia
-part da la taglia sin implants da pumpadi.
+part da la taglia sin implants da pumpadi .
 Art.
 
 36
@@ -669,7 +671,7 @@ Art.
 
 Recumpra
 
-1 Las vischnancas concessiunaras pon stipular in dretg da recumpra cun il concessiunari.
+1 Las vischnancas concessiunaras pon stipular in dretg da recumpra cun il concessiunari .
 2 La cunvegna da recumpra sto cuntegnair almain il suandant:
 
 a)
@@ -745,7 +747,7 @@ valitaziun renconuschida en general a sias uras.
 2 Sin dumonda dal chantun e da las vischnancas è il concessiunari obligà da tut temp da metter a disposiziun tut ils
 
 documents e tut las infurmaziuns ch'èn necessaris per calcular l'indemnisaziun, sco ils quints annuals d'amortisaziun, ils
-quints da las reservas da la scadenza da la concessiun e da las renovaziuns.
+quints da las reservas da la scadenza da la concessiun e da las renovaziuns .
 3 Il departament cumpetent e las vischnancas pon prender invista da las actas da taglia dals concessiunaris.
 
 Art.
@@ -1105,7 +1107,7 @@ La lescha federala davart ils implants electrics da current lev e da current fer
 dals artitgels 68, 69 e 70.
 IV.
 
-Disposiziuns penalas 17
+Disposiziuns penalas 17)
 
 Art.
 
@@ -1181,20 +1183,19 @@ La lescha da vischnancas da l'avrigl 1974 25 vegn midada sco suonda:
 art. 9 lit. f:
 f)
 
-dar e midar essenzialmain concessiuns per utilisar las auas, conceder auters dretgs d'utilisaziun speziala ed exequir
-il dretg da scadenza da la concessiun en il senn da la legislaziun davart il dretg da las auas;
+dar e midar essenzialmain concessiuns per utilisar las auas, conceder auters dretgs d'utilisaziun speziala ed
+exequir il dretg da scadenza da la concessiun en il senn da la legislaziun davart il dretg da las auas;
 
 art. 10 lit. d:
 d)
-
-dar e midar essenzialmain concessiuns per utilisar las auas, conceder auters dretgs d'utilisaziun speziala cun ina
-durada da passa 30 onns sco er exequir il dretg da scadenza da la concessiun en il senn da la legislaziun davart
-il dretg da las auas;
 
 Art.
 
 81
 
+dar e midar essenzialmain concessiuns per utilisar las auas, conceder auters dretgs d'utilisaziun speziala
+cun ina durada da passa 30 onns sco er exequir il dretg da scadenza da la concessiun en il senn da la
+legislaziun davart il dretg da las auas;
 4. Disposiziuns transitorias
 a) concessiuns anc betg dadas
 
@@ -1266,7 +1267,9 @@ abolì tenor il conclus dal pievel dals 7da favrer 1999; vesair A tar l'art. 11 
 
 5
 
-versiun tenor l'art. 46 da la lescha davart las finanzas, DG 710.100; entra en vigur il 1. da schaner 2005
+versiun tenor l'art. 46 da la lescha davart las finanzas; CUL 2004, 3345; la lescha è vegnida abolida per il 1 da schaner
+2008 cun l'entrada en vigur da la nova lescha davart las finanzas e la surveglianza da las finanzas, DG 710.100;
+areguard las cumpetenzas cf. las explicaziuns tenor la missiva da la regenza dals 2 da mars 2004, 144.
 
 6
 
