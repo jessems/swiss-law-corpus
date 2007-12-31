@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "331.211"
 title: "Spitalverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/214/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/215/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/42"
 format: "pdf"
 ---
@@ -30,42 +30,40 @@ Zu diesem Zweck wird eine Kontaktgruppe, bestehend aus Vertretungen gemäss § 9
 des Kantons und des Spitals, gebildet, welche mindestens einmal pro
 Quartal zusammenkommt.
 3
-Geplante Massnahmen, welche die Eigentümerstrategie tangieren können, sind von den Spitälern dem Departement Gesundheit und Soziales
-vorgängig mitzuteilen. Die Realisierung der Massnahmen bedarf der
-Zustimmung des Regierungsrats.
-§ 1a 3)
-1
+… 3)
+§ 1a 4)
 Die Spitäler sind zur Nutzung von Synergien und zur Koordination mit Synergienutzung
 und Koordination
 anderen Leistungserbringern verpflichtet.
 2
 Nachgewiesener Nutzen aus Synergie- und Koordinationsmassnahmen
 kann im Rahmen des Leistungseinkaufs honoriert werden.
+3
+Die Spitäler weisen sich im Rahmen ihres Jahresberichts über die
+getroffenen Massnahmen im Bereich Synergienutzung und Koordination
+aus.
+1
 
 1) SAR 331.200
 2) Fassung
 
 gemäss Änderung vom 13. September 2006, in Kraft seit
 15. September 2006 (AGS 2006 S. 69).
-3) Eingefügt durch Änderung vom 13. September 2006, in Kraft seit
+3) Aufgehoben durch Verordnung vom 14. November 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 512).
+4) Eingefügt durch Änderung vom 13. September 2006, in Kraft seit
 15. September 2006 (AGS 2006 S. 69).
 
 1
 
 331.211
 
-Spitalverordnung (SpiV)
-
-Die Spitäler weisen sich im Rahmen ihres Jahresberichts über die
-getroffenen Massnahmen im Bereich Synergienutzung und Koordination
-aus.
-3
-
 Abgrenzung § 14
 und § 15 SpiG
 
+Spitalverordnung (SpiV)
+
 § 1b 1)
-1
 Von den Gesamtkosten für Neu-, Um- und Erweiterungsbauten werden
 die Kosten für Medizintechnik und Mobiliar (SKP 7 bis 9) 2) für Neu- und
 Ersatzbeschaffungen ausgeschieden und gemäss § 15 SpiG abgegolten.
@@ -78,6 +76,7 @@ Die definitive Kostenverteilung erfolgt mit der Genehmigung der Projekteingabe.
 4
 Bei wesentlichen Projektänderungen im Sinne von § 7 Abs. 2 wird die
 Kostenverteilung überprüft und bei Bedarf neu festgelegt.
+1
 
 B. Abgeltungen des Kantons im Bereich Investitionen
 
@@ -103,12 +102,16 @@ Departement Finanzen und Ressourcen, das Departement Gesundheit und
 Soziales sowie das betreffende Spital vertreten. Die Federführung im
 Baukoordinationsausschuss liegt beim Departement Gesundheit und
 Soziales. Die Federführung in der Projektleitung liegt bis zur Genehmigung des Kredits für die Bauinvestition oder bei überwiegend gesundheitspolitischen oder anwenderspezifischen Fragestellungen beim Departement Gesundheit und Soziales und in der Ausführungsphase oder bei
+überwiegend baufachtechnischen Fragestellungen beim Departement
+Finanzen und Ressourcen. 3)
 
 1) Eingefügt
 
 durch Änderung vom 13. September 2006, in Kraft seit
 15. September 2006 (AGS 2006 S. 69).
 2) SKP: Spitalbau-Kontenplan
+3) Fassung gemäss Änderung vom 13. September 2006, in Kraft seit
+15. September 2006 (AGS 2006 S. 69).
 
 2
 
@@ -116,8 +119,6 @@ Spitalverordnung (SpiV)
 
 331.211
 
-überwiegend baufachtechnischen Fragestellungen beim Departement
-Finanzen und Ressourcen. 1)
 § 3
 1
 Bauvorhaben an Spitälern im Sinne von § 14 Abs. 2 SpiG werden durch Spitäler gemäss
@@ -126,11 +127,11 @@ eine Projektüberwachungsstelle (PÜS) begleitet.
 2
 In der PÜS sind das Departement Finanzen und Ressourcen sowie das
 Departement Gesundheit und Soziales vertreten. Das Departement
-Gesundheit und Soziales führt den Vorsitz. 2)
+Gesundheit und Soziales führt den Vorsitz. 1)
 3
 Der Regierungsrat bestimmt im Übrigen die Organisation der PÜS in
 einem separaten Reglement.
-§ 4 3)
+§ 4 2)
 1
 Die Inangriffnahme der Planung (Projektantrag) und das Bauprojekt Genehmigungs(Projekteingabe) bedürfen der Genehmigung der nach Massgabe der verfahren
 Finanzkompetenz zuständigen Behörde.
@@ -142,24 +143,28 @@ Nach Vorliegen der vollständigen Gesuchsunterlagen teilt das Departement Gesund
 § 5
 1
 Mit dem Gesuch um Genehmigung des Projektantrags und des Projektie- Gesuch
-rungskredits sind insbesondere folgende Unterlagen einzureichen: 4)
+rungskredits sind insbesondere folgende Unterlagen einzureichen: 3)
 a) Bericht mit Ausführungen zum Betriebskonzept und zum Bedürfnisnachweis in Bezug auf die Spitalkonzeption,
 b) detailliertes Raumprogramm,
 c) Konzeptpläne oder Machbarkeitsstudien,
 d) Kostenschätzung der Investitionskosten,
 e) Wirtschaftlichkeitsberechnung der Investition,
+f) Grob-Terminprogramm (Planungsdauer, Realisationszeit, Bauvollendung),
+g) Unterlagen über einen allfälligen Landerwerb.
+2
+... 4)
 
 1) Fassung
 
-gemäss Änderung vom 13. September 2006, in Kraft seit
-15. September 2006 (AGS 2006 S. 69).
-2) Fassung gemäss Ziffer 11 der Verordnung 2 über die Umsetzung der
+gemäss Ziffer 11 der Verordnung 2 über die Umsetzung der
 Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
 2005 S. 751).
+2) Fassung gemäss Änderung vom 13. September 2006, in Kraft seit
+15. September 2006 (AGS 2006 S. 69).
 3) Fassung gemäss Änderung vom 13. September 2006, in Kraft seit
 15. September 2006 (AGS 2006 S. 69).
-4) Fassung gemäss Änderung vom 13. September 2006, in Kraft seit
-15. September 2006 (AGS 2006 S. 69).
+4) Aufgehoben durch Änderung vom 13. September 2006, in Kraft seit 15.
+September 2006 (AGS 2006 S. 69).
 
 3
 
@@ -167,55 +172,55 @@ Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
 
 Spitalverordnung (SpiV)
 
-f)
-
-Grob-Terminprogramm (Planungsdauer, Realisationszeit, Bauvollendung),
-Unterlagen über einen allfälligen Landerwerb.
-
-g)
-... 1)
-3
-Mit dem Gesuch um Genehmigung der Projekteingabe und des Baukredits sind insbesondere folgende Unterlagen einzureichen 2):
+Mit dem Gesuch um Genehmigung der Projekteingabe und des Baukredits sind insbesondere folgende Unterlagen einzureichen 1):
 a) Bericht mit Ausführungen zum Betriebskonzept und zum Bedürfnisnachweis in Bezug auf die Spitalkonzeption;
 b) detailliertes Raumprogramm;
 c) sämtliche Projektpläne;
-d) 3) Kostenermittlung der Investitionskosten gemäss SKP aufgeteilt nach
+d) 2) Kostenermittlung der Investitionskosten gemäss SKP aufgeteilt nach
 Investitionen und Unterhalt im Sinne von § 1b dieser Verordnung,
 e) Wirtschaftlichkeitsberechnung der Investition;
 f) Unterlagen über einen allfälligen Landerwerb;
 g) Abweichungen des Konzepts oder des Raumprogramms gegenüber
 der Projektierungseingabe mit Begründung;
 h) Terminprogramm;
-i) 4) detaillierte Berechnungen der Energiekennzahl vor und nach der
+i) 3) detaillierte Berechnungen der Energiekennzahl vor und nach der
 Sanierung und Nachweis der Einhaltung der Planungsrichtwerte für
 Spitäler.
 4
 Das Departement Gesundheit und Soziales kann, soweit dies zur Prüfung
-und Beurteilung des Gesuchs notwendig ist, weitere Unterlagen verlangen. 5)
+und Beurteilung des Gesuchs notwendig ist, weitere Unterlagen verlangen. 4)
 5
 Das Departement Gesundheit und Soziales verfasst in Absprache mit
 dem Departement Finanzen und Ressourcen Richtlinien über die Planung
 und Realisierung von Bauten des Gesundheitswesens. Darin sind weitere
 Einzelheiten der für die Planung, die Projektierung sowie das Bauprojekt
-erforderlichen Gesuchsunterlagen geregelt. 6)
-2
+erforderlichen Gesuchsunterlagen geregelt. 5)
+3
 
-1) Aufgehoben
+Projektplanung
 
+§ 6 6)
+Die Planung des Projekts hat nach den Unterlagen des genehmigten
+Projektantrages zu erfolgen.
+1
+
+1) Fassung des Einleitungssates gemäss Änderung vom 13. September 2006, in
+
+Kraft seit 15. September 2006 (AGS 2006 S. 69).
+2) Fassung gemäss Änderung vom 13. September 2006, in Kraft seit 15. September
+
+2006 (AGS 2006 S. 69).
 durch Änderung vom 13. September 2006, in Kraft seit 15.
 September 2006 (AGS 2006 S. 69).
-2) Fassung des Einleitungssates gemäss Änderung vom 13. September 2006, in
-Kraft seit 15. September 2006 (AGS 2006 S. 69).
-3) Fassung gemäss Änderung vom 13. September 2006, in Kraft seit 15. September
-2006 (AGS 2006 S. 69).
-4) Eingefügt durch Änderung vom 13. September 2006, in Kraft seit 15.
-September 2006 (AGS 2006 S. 69).
-5) Fassung gemäss Ziff. 43 der Verordnung 1 über die Umsetzung der
+4) Fassung gemäss Ziff. 43 der Verordnung 1 über die Umsetzung der
 Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 2005 S. 392).
-6) Fassung gemäss Ziffer 11 der Verordnung 2 über die Umsetzung der
+5) Fassung gemäss Ziffer 11 der Verordnung 2 über die Umsetzung der
 Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
 2005 S. 751).
+6) Fassung gemäss Änderung vom 13. September 2006, in Kraft seit 15. September
+2006 (AGS 2006 S. 69).
+3) Eingefügt
 
 4
 
@@ -223,14 +228,11 @@ Spitalverordnung (SpiV)
 
 331.211
 
-§ 6 1)
-1
-Die Planung des Projekts hat nach den Unterlagen des genehmigten Projektplanung
-Projektantrages zu erfolgen.
 2
 Änderungen während der Planungsphase sind in der Projekteingabe
 transparent darzustellen und zu begründen.
-§ 7 2)
+
+§ 7 1)
 1
 Die Ausführung des Bauprojekts hat nach den genehmigten Plänen und Projektausführung
 Unterlagen der Projekteingabe zu erfolgen.
@@ -244,7 +246,7 @@ lassen. Zuständig ist jene Behörde, die die Projekteingabe genehmigt hat.
 Für die Beschaffung des Baukredits für Bauten der Spitäler im Sinne von Baufinanzierung;
 § 14 Abs. 2 SpiG ist die Trägerschaft des Spitals in Absprache mit dem Bauschuld
 Departement Finanzen und Ressourcen zuständig. Das Departement
-Finanzen und Ressourcen kann Teilablösungen des Baukredits vornehmen. 3)
+Finanzen und Ressourcen kann Teilablösungen des Baukredits vornehmen. 2)
 2
 Bauschulden für Bauten der Spitäler im Sinne von § 14 Abs. 2 SpiG
 werden durch den Kanton ab Beginn des ersten vollen Betriebsjahres nach
@@ -252,21 +254,30 @@ der Bauübergabe verzinst und in der Regel innert 25 Jahren amortisiert.
 3
 Das Departement Finanzen und Ressourcen stellt dem Departement
 Gesundheit und Soziales jährlich für den Zinsaufwand über die gesamten
-Bauschulden Rechnung. 4)
-
+Bauschulden Rechnung. 3)
+§ 9
+1
+Die Spitäler melden dem Departement Gesundheit und Soziales geplante Zweckentfremdung und
+Änderungen der Nutzung von Anlagen und Liegenschaften. 4)
+Veräusserung
+2
+Eine Zweckentfremdung im Sinne von § 14 Abs. 6 SpiG liegt vor, wenn von Bauten
+die Verwendung von Anlagen und Liegenschaften oder Teilen davon
+nicht oder nicht mehr dem ursprünglichen Subventionszweck entspricht. 5)
 1) Fassung gemäss Änderung vom 13. September 2006, in Kraft seit 15. September
-
-2006 (AGS 2006 S. 69).
-2) Fassung gemäss Änderung vom 13. September 2006, in Kraft seit 15. September
 
 2006 (AGS 2006 S. 69).
 gemäss Ziff. 43 der Verordnung 1 über die Umsetzung der
 Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 2005 S. 392).
-4) Fassung gemäss Ziff. 43 der Verordnung 1 über die Umsetzung der
+3) Fassung gemäss Ziff. 43 der Verordnung 1 über die Umsetzung der
 Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 2005 S. 392).
-3) Fassung
+4) Fassung gemäss Änderung vom 13. September 2006, in Kraft seit 15. September
+2006 (AGS 2006 S. 69).
+5) Fassung gemäss Änderung vom 13. September 2006, in Kraft seit 15. September
+2006 (AGS 2006 S. 69).
+2) Fassung
 
 5
 
@@ -274,77 +285,61 @@ Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 
 Spitalverordnung (SpiV)
 
-Zweckentfremdung und
-Veräusserung
-von Bauten
-
-1
-
-§ 9
-Die Spitäler melden dem Departement Gesundheit und Soziales geplante
-Änderungen der Nutzung von Anlagen und Liegenschaften. 1)
-2
-Eine Zweckentfremdung im Sinne von § 14 Abs. 6 SpiG liegt vor, wenn
-die Verwendung von Anlagen und Liegenschaften oder Teilen davon
-nicht oder nicht mehr dem ursprünglichen Subventionszweck entspricht. 2)
-3
 Im Streitfall entscheidet der Regierungsrat über das Vorliegen einer
-Zweckentfremdung. 3)
+Zweckentfremdung. 1)
 4
 Der dem Kanton bei Zweckentfremdung oder Veräusserung von
 Anlagen oder Liegenschaften zufallende Ertrag erstreckt sich auf jene
-Vermögensteile, die vom Kanton finanziert wurden. 4)
+Vermögensteile, die vom Kanton finanziert wurden. 2)
 5
 Als Ertrag gilt ein angemessener Verkaufspreis oder im Falle der Vermietung ein angemessener Mietzins. Die Berechnung richtet sich nach
-marktüblichen Werten sowie nach den allgemeinen Richtlinien der Immobilienbewirtschaftung. 5)
+marktüblichen Werten sowie nach den allgemeinen Richtlinien der Immobilienbewirtschaftung. 3)
 6
-Die Zweckentfremdung darf erst nach Einigung über den zu entgeltenden Ertrag realisiert werden. 6)
+Die Zweckentfremdung darf erst nach Einigung über den zu entgeltenden Ertrag realisiert werden. 4)
 7
 Der Ertrag ist bei mehreren Finanzierungsbeteiligten im Verhältnis der
-Beteiligung zuzuordnen. 7)
+Beteiligung zuzuordnen. 5)
 8
 Im Fall einer hypothekarischen Belastung der Liegenschaft oder von
 Liegenschaftsteilen hat die Trägerschaft des Spitals durch geeignete
 Massnahmen sicherzustellen, dass die Rechte des Kantons nicht tangiert
 werden. Sie holt dazu vorgängig die Zustimmung des Departements
-Gesundheit und Soziales ein. 8)
+Gesundheit und Soziales ein. 6)
+3
 
-1) Fassung gemäss Änderung vom 13. September 2006, in Kraft seit 15. September
-
-2006 (AGS 2006 S. 69).
-2) Fassung gemäss Änderung vom 13. September 2006, in Kraft seit 15. September
-
-2006 (AGS 2006 S. 69).
-3) Fassung gemäss Änderung vom 13. September 2006, in Kraft seit 15. September
-
-2006 (AGS 2006 S. 69).
-4) Fassung gemäss Änderung vom 13. September 2006, in Kraft seit 15. September
-
-2006 (AGS 2006 S. 69).
-durch Änderung vom 13. September 2006, in Kraft seit 15.
-September 2006 (AGS 2006 S. 69).
-6) Eingefügt durch Änderung vom 13. September 2006, in Kraft seit 15.
-September 2006 (AGS 2006 S. 69).
-7) Eingefügt durch Änderung vom 13. September 2006, in Kraft seit 15.
-September 2006 (AGS 2006 S. 69).
-8) Eingefügt durch Änderung vom 13. September 2006, in Kraft seit 15.
-September 2006 (AGS 2006 S. 69).
-5) Eingefügt
-
-6
-
-Spitalverordnung (SpiV)
-
-331.211
+Unterhalt
 
 § 10
-Der Unterhalt im Sinne von § 15 SpiG definiert sich gemäss SIA-Norm Unterhalt
+Der Unterhalt im Sinne von § 15 SpiG definiert sich gemäss SIA-Norm
 469 und umfasst die Gesamtheit der Massnahmen zur Bewahrung und
 Wiederherstellung des Sollzustandes von Gebäuden und dazugehörigen
 Anlagen. Die Unterhaltskosten sind die Summe aus Instandhaltungskosten
 (Bewahren der Gebrauchstauglichkeit durch einfache und regelmässige
 Massnahmen) und Instandsetzungskosten (Wiederherstellen der
 Gebrauchstauglichkeit und Sicherheit).
+
+1) Fassung gemäss Änderung vom 13. September 2006, in Kraft seit 15. September
+
+2006 (AGS 2006 S. 69).
+2) Fassung gemäss Änderung vom 13. September 2006, in Kraft seit 15. September
+
+2006 (AGS 2006 S. 69).
+durch Änderung vom 13. September 2006, in Kraft seit 15.
+September 2006 (AGS 2006 S. 69).
+4) Eingefügt durch Änderung vom 13. September 2006, in Kraft seit 15.
+September 2006 (AGS 2006 S. 69).
+5) Eingefügt durch Änderung vom 13. September 2006, in Kraft seit 15.
+September 2006 (AGS 2006 S. 69).
+6) Eingefügt durch Änderung vom 13. September 2006, in Kraft seit 15.
+September 2006 (AGS 2006 S. 69).
+3) Eingefügt
+
+6
+
+Spitalverordnung (SpiV)
+
+331.211
+
 § 11
 1
 Das Verhältnis zwischen dem Kanton als Eigentümer und der einzelnen Nutzungsrecht
@@ -359,12 +354,12 @@ Die Zuständigkeit zum Abschluss dieser Vereinbarung liegt beim
 Departement Finanzen und Ressourcen. 1)
 § 12
 Gesuche um Genehmigung von strukturbildenden neuen Investitionen Strukturbildende
-Investitioim ambulanten und im stationären Bereich sind dem Departement neue
+Investitioim stationären Bereich sind dem Departement Gesundheit und Soziales neue
 nen; bauliche
-Gesundheit und Soziales einzureichen. Besteht seitens des Spitals Massnahmen
-Unsicherheit, ob es sich beim geplanten Vorhaben um eine
-strukturbildende neue Investition handelt, ist das Departement Gesundheit
-und Soziales um eine Stellungnahme zu ersuchen. 2)
+einzureichen. Besteht seitens des Spitals Unsicherheit, ob es sich beim Massnahmen
+geplanten Vorhaben um eine strukturbildende neue Investition handelt, ist
+das Departement Gesundheit und Soziales um eine Stellungnahme zu
+ersuchen. 2)
 2
 Als strukturbildende neue Investitionen im Sinne von § 15 SpiG gelten
 Massnahmen, die entweder auf der betrieblichen Seite zu zusätzlichen
@@ -373,17 +368,28 @@ Gebäudestrukturen führen. Dazu gehören insbesondere: 3)
 a) Massnahmen, die nicht zur Erfüllung des Leistungsauftrags gemäss
 Spitalkonzeption dienen,
 b) Massnahmen, die zu den strategischen Grundsätzen der gesundheitspolitischen Gesamtplanung in Widerspruch stehen,
+c) Massnahmen, die zwar durch den Leistungsauftrag gemäss
+Spitalkonzeption abgedeckt sind, aber zu einer Mengenausweitung
+führen.
+3
+Bauliche Massnahmen, die zwingend mit übrigen Investitionen im Sinne
+von § 15 SpiG verbunden und bezüglich Umfang und Kosten von untergeordneter Bedeutung sind, werden im Rahmen der Leistungsfinanzierung
+abgegolten. 4)
 1
 
 1) Fassung gemäss Änderung vom 13. September 2006, in Kraft seit 15. September
 
 2006 (AGS 2006 S. 69).
-2) Fassung gemäss Änderung vom 13. September 2006, in Kraft seit 15. September
+2) Fassung gemäss Verordnung vom 14. November 2007, in Kraft seit 1. Januar
 
-2006 (AGS 2006 S. 69).
+2008 (AGS 2007 S. 512).
 3) Fassung gemäss Änderung vom 13. September 2006, in Kraft seit 15. September
 
 2006 (AGS 2006 S. 69).
+durch Änderung vom 13. September 2006, in Kraft seit 15.
+September 2006 (AGS 2006 S. 69).
+
+4) Eingefügt
 
 7
 
@@ -391,16 +397,7 @@ b) Massnahmen, die zu den strategischen Grundsätzen der gesundheitspolitischen 
 
 Spitalverordnung (SpiV)
 
-c)
-
-Massnahmen, die zwar durch den Leistungsauftrag gemäss
-Spitalkonzeption abgedeckt sind, aber zu einer Mengenausweitung
-führen.
-3
-Bauliche Massnahmen, die zwingend mit übrigen Investitionen im Sinne
-von § 15 SpiG verbunden und bezüglich Umfang und Kosten von untergeordneter Bedeutung sind, werden im Rahmen der Leistungsfinanzierung
-abgegolten. 1)
-§ 13 2)
+§ 13 1)
 FremdfinanzieBei einer geplanten Fremdfinanzierung von übrigen Investitionen im
 rung von übrigen
 Sinne von § 15 SpiG holt das Spital beim Departement Finanzen und
@@ -412,7 +409,9 @@ I. Allgemeines
 
 Zuständigkeiten
 
-§ 14 3)
+Vertragspartner
+
+§ 14 2)
 1
 Rahmenverträge werden in der Regel für die Dauer von vier Jahren
 durch den Regierungsrat abgeschlossen. Das Departement Gesundheit und
@@ -425,14 +424,18 @@ Das Departement Gesundheit und Soziales prüft rechtzeitg mit Blick auf
 eine neue Rahmenvertragsperiode die Notwendigkeit von Anpassungen
 bei den übergeordneten Instrumenten der gesundheitspolitischen Gesamtplanung und der Spitalkonzeption mit den Leistungsaufträgen und stellt
 die entsprechenden Anträge an die dafür zuständigen Instanzen.
+§ 15 3)
+Vertragspartner des Departements Gesundheit und Soziales ist ein einzelnes Spital mit einem Leistungsauftrag oder eine Spitalgruppe mit
+einem gemeinsamen Leistungsauftrag.
 
-1) Eingefügt
+1) Fassung
 
-durch Änderung vom 13. September 2006, in Kraft seit 15.
-September 2006 (AGS 2006 S. 69).
-2) Fassung gemäss Ziff. 43 der Verordnung 1 über die Umsetzung der
+gemäss Ziff. 43 der Verordnung 1 über die Umsetzung der
 Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 2005 S. 392).
+2) Fassung gemäss Ziff. 43 der Verordnung 1 über die Umsetzung der
+Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
+2005 S. 393).
 3) Fassung gemäss Ziff. 43 der Verordnung 1 über die Umsetzung der
 Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 2005 S. 393).
@@ -443,25 +446,20 @@ Spitalverordnung (SpiV)
 
 331.211
 
-§ 15 1)
-Vertragspartner des Departements Gesundheit und Soziales ist ein ein- Vertragspartner
-zelnes Spital mit einem Leistungsauftrag oder eine Spitalgruppe mit
-einem gemeinsamen Leistungsauftrag.
-
 II. Leistungseinkauf
-§ 16 2)
+§ 16 1)
 1
 Auf der Grundlage der gesundheitspolitischen Gesamtplanung und der Grundsätze zum
-Leistungseinkauf
-Spitalkonzeption ermittelt das Departement Gesundheit und Soziales den 3)
+Spitalkonzeption ermittelt das Departement Gesundheit und Soziales den Leistungseinkauf
+2)
 Bedarf an benötigten Spitalleistungen.
 2
 Der Leistungseinkauf hat zum Ziel, den Spitälern, die gestützt auf die
 Spitalkonzeption über einen entsprechenden Leistungsauftrag verfügen
 und einen Rahmenvertrag haben, Abgeltungen in Form leistungsorientierter Pauschalen nach DRG (Diagnostic related groups) zu leisten. Der
 Leistungseinkauf orientiert sich an den Grundsätzen des Wettbewerbs und
-der Effizienz. 4)
-§ 17 5)
+der Effizienz. 3)
+§ 17 4)
 1
 Auf Verlangen des Departements Gesundheit und Soziales reichen die Grundlagen des
 Leistungseinkauf
@@ -475,28 +473,7 @@ c) Angaben über Investitionen gemäss § 15 SpiG.
 Das Departement Gesundheit und Soziales erstellt aufgrund der eingereichten Unterlagen einen Leistungs- und Kostenvergleich unter den
 Spitälern (Benchmark) und unterbreitet pro Spital ein Einkaufsangebot
 mit Leistungen, Preisen und Mengen.
-
-1) Fassung
-
-gemäss Ziff. 43 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 393).
-2) Fassung gemäss Ziff. 43 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 393).
-3) Fassung gemäss Änderung vom 13. September 2006, in Kraft seit 15. September
-2006 (AGS 2006 S. 69).
-4) Eingefügt durch Änderung vom 13. September 2006, in Kraft seit 15.
-September 2006 (AGS 2006 S. 69).
-5) Fassung gemäss Änderung vom 13. September 2006, in Kraft seit 15. September
-2006 (AGS 2006 S. 69).
-
-9
-
-331.211
-
-Spitalverordnung (SpiV)
-
+3
 Das Einkaufsangebot ist unterteilt in:
 a) die Abgeltung patientenbezogener Leistungen (Preis und Menge),
 b) die Abgeltung im Sinne von § 15 SpiG;
@@ -507,11 +484,37 @@ In den Vergleich können auch andere Spitäler, die keinen Leistungsauftrag und 
 5
 Das Departement Gesundheit und Soziales sorgt für eine periodische
 Revision der DRG-Codierung. Festgestellte Falschcodierungen werden
+1) Fassung
+
+gemäss Ziff. 43 der Verordnung 1 über die Umsetzung der
+Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
+2005 S. 393).
+2) Fassung gemäss Änderung vom 13. September 2006, in Kraft seit 15. September
+2006 (AGS 2006 S. 69).
+3) Eingefügt durch Änderung vom 13. September 2006, in Kraft seit 15.
+September 2006 (AGS 2006 S. 69).
+4) Fassung gemäss Änderung vom 13. September 2006, in Kraft seit 15. September
+2006 (AGS 2006 S. 69).
+
+9
+
+331.211
+
+Spitalverordnung (SpiV)
+
 mit einem angemessenen Abschlag zum laufenden Einkaufsangebot, der
 separat ausgewiesen wird, berücksichtigt.
-3
+
+Angebote
+
+Auswertung und
+Verhandlungen
+
+Vertragsabschlus
+s
 
 § 18 1)
+1
 Das Departement Gesundheit und Soziales unterbreitet das gemäss § 17
 errechnete Einkaufsangebot dem betreffenden Spital.
 2
@@ -520,19 +523,6 @@ und gibt seinerseits dem Departement Gesundheit und Soziales sein
 Angebot mit Leistungen, Preisen und Mengen bekannt.
 3
 Das Spital erstellt zudem eine Übersicht über die realisierten Massnahmen der Synergienutzung und deren Wirkung.
-
-Angebote
-
-1
-
-Auswertung und
-Verhandlungen
-
-1
-
-Vertragsabschlus
-s
-
 § 19 2)
 Das Departement Gesundheit und Soziales wertet die Angebote der
 Spitäler aus.
@@ -542,6 +532,8 @@ bei der Auswertung angemessen berücksichtigt werden.
 3
 Das Departement Gesundheit und Soziales nimmt mit den Spitälern
 unter Bekanntgabe des Zeitplans Verhandlungen auf.
+1
+
 § 20
 1
 Leistungsverträge sind soweit möglich vor Beginn der entsprechenden
@@ -549,6 +541,9 @@ Leistungsvertragsperiode abzuschliessen. 3)
 2
 Der Vertragsabschluss hat immer mit dem ausdrücklichen Vorbehalt der
 Genehmigung der finanziellen Mittel durch den Grossen Rat zu erfolgen.
+3
+Das Departement Gesundheit und Soziales informiert den Regierungsrat
+über den Abschluss und das Ergebnis der Verhandlungen. 4)
 
 1) Fassung gemäss Änderung vom 13. September 2006, in Kraft seit 15. September
 
@@ -559,6 +554,11 @@ Genehmigung der finanziellen Mittel durch den Grossen Rat zu erfolgen.
 3) Fassung gemäss Änderung vom 13. September 2006, in Kraft seit 15. September
 
 2006 (AGS 2006 S. 69).
+gemäss Ziff. 43 der Verordnung 1 über die Umsetzung der
+Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
+2005 S. 394).
+
+4) Fassung
 
 10
 
@@ -566,11 +566,7 @@ Spitalverordnung (SpiV)
 
 331.211
 
-3
-Das Departement Gesundheit und Soziales informiert den Regierungsrat
-über den Abschluss und das Ergebnis der Verhandlungen. 1)
-
-§ 21 2)
+§ 21 1)
 Zuständig für den Erlass der Verfügung im Sinne von § 18 Abs. 1 SpiG ist Verfügung
 der Regierungsrat auf Antrag des Departements Gesundheit und Soziales.
 § 22
@@ -582,32 +578,35 @@ verträge neu verhandelt werden.
 Zahlungen
 2
 Bis zum Abschluss des neuen Leistungsvertrags werden auf der Grundlage des alten Leistungsvertrags vorläufige Zahlungen ausgerichtet.
-§ 23 3)
+§ 23 2)
 Das Departement Gesundheit und Soziales sorgt für die Veröffentlichung Veröffentlichung
 der mit den Spitälern getroffenen Abmachungen in geeigneter Form.
 
 III. Controlling
-§ 24 4)
+§ 24 3)
 1
-Das Spital erstattet dem Departement Gesundheit und Soziales innert Halbjahres5)
+Das Spital erstattet dem Departement Gesundheit und Soziales innert Halbjahres4)
 spätestens 45 Tagen nach Abschluss des Halbjahres einen Bericht der berichte
 Spitalführung (Verwaltungsrat, Vereinsvorstand, Stiftungsrat), der über
 die wesentlichen Soll-Ist-Abweichungen im Betrieb sowie über die diesbezüglich getroffenen Massnahmen Aufschluss gibt. Das Departement
-Gesundheit und Soziales kann hierzu beim Spital ergänzende Informatio-
+Gesundheit und Soziales kann hierzu beim Spital ergänzende Informationen einholen. Wenn keine besonderen Vorkommnisse bestehen, genügt
+eine einfache Mitteilung. 5)
+2
+Im Übrigen regelt der Rahmenvertrag, welche Daten das Spital dem
+Departement Gesundheit und Soziales zur Verfügung zu stellen hat.
 
 1) Fassung
 
 gemäss Ziff. 43 der Verordnung 1 über die Umsetzung der
 Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 2005 S. 394).
-2) Fassung gemäss Ziff. 43 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 394).
-3) Fassung gemäss Änderung vom 13. September 2006, in Kraft seit 15. September
+2) Fassung gemäss Änderung vom 13. September 2006, in Kraft seit 15. September
 2006 (AGS 2006 S. 69).
-4) Fassung gemäss Ziff. 43 der Verordnung 1 über die Umsetzung der
+3) Fassung gemäss Ziff. 43 der Verordnung 1 über die Umsetzung der
 Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 2005 S. 394).
+4) Fassung gemäss Änderung vom 13. September 2006, in Kraft seit 15. September
+2006 (AGS 2006 S. 69).
 5) Fassung gemäss Änderung vom 13. September 2006, in Kraft seit 15. September
 2006 (AGS 2006 S. 69).
 
@@ -617,51 +616,56 @@ Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 
 Spitalverordnung (SpiV)
 
-nen einholen. Wenn keine besonderen Vorkommnisse bestehen, genügt
-eine einfache Mitteilung. 1)
-2
-Im Übrigen regelt der Rahmenvertrag, welche Daten das Spital dem
-Departement Gesundheit und Soziales zur Verfügung zu stellen hat.
-
 Statistik
+
+1
 
 Reporting
 
 Planung
 
-§ 25 2)
-1
+§ 25 1)
 Das Departement Gesundheit und Soziales holt jährlich die vom Bundesamt für Statistik von den Spitälern verlangten Statistiken (Medizinische Statistik, Krankenhausstatistik) ein.
 2
 Das Departement Gesundheit und Soziales kann weitere Daten einverlangen, soweit diese zur Erfüllung seiner Aufgaben notwendig sind. Diese
 Daten dürfen ausschliesslich zur Erfüllung dieser Aufgaben verwendet
 werden.
-§ 25a 3)
+§ 25a 2)
 Die Spitäler legen dem Departement Gesundheit und Soziales bis spätestens Ende Mai eine Zusammenstellung über die Verwendung der gemäss
 § 15 SpiG geleisteten Abgeltungen des Vorjahres vor.
 § 26
 Die Spitäler erstellen für die unter § 14 und § 15 SpiG fallenden Investitionen je separat eine auf die Planungsinstrumente des Kantons (Aufgaben- und Finanzplan; Budget) abgestimmte Planung.
 2
-Diese Planung ist dem Departement Gesundheit und Soziales einzureichen. 4)
+Diese Planung ist dem Departement Gesundheit und Soziales einzureichen. 3)
 3
 Die Planung der Investitionen der Spitäler gemäss § 14 Abs. 1 SpiG ist
-mit dem Baukoordinationsausschuss zu koordinieren. 5)
+mit dem Baukoordinationsausschuss zu koordinieren. 4)
 1
+
+D. Finanzierung
+
+Gemeindebeiträge;
+Grundsatz
+
+§ 27
+1
+Die Beiträge der Gemeinden im Sinne von § 23 Abs. 2 SpiG werden
+monatlich geleistet.
+2
+Die monatlichen Beiträge der Gemeinden erfolgen als Akontozahlung
+und nach Massgabe der Finanzkraft im Sinne von § 23 Abs. 3 SpiG.
 
 1) Fassung gemäss Änderung vom 13. September 2006, in Kraft seit 15. September
 
 2006 (AGS 2006 S. 69).
-2) Fassung gemäss Änderung vom 13. September 2006, in Kraft seit 15. September
-
-2006 (AGS 2006 S. 69).
 durch Änderung vom 13. September 2006, in Kraft seit 15.
 September 2006 (AGS 2006 S. 69).
-4) Fassung gemäss Ziff. 43 der Verordnung 1 über die Umsetzung der
+3) Fassung gemäss Ziff. 43 der Verordnung 1 über die Umsetzung der
 Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 2005 S. 395).
-5) Eingefügt durch Änderung vom 13. September 2006, in Kraft seit 15.
+4) Eingefügt durch Änderung vom 13. September 2006, in Kraft seit 15.
 September 2006 (AGS 2006 S. 69).
-3) Eingefügt
+2) Eingefügt
 
 12
 
@@ -669,15 +673,6 @@ Spitalverordnung (SpiV)
 
 331.211
 
-D. Finanzierung
-§ 27
-1
-Die Beiträge der Gemeinden im Sinne von § 23 Abs. 2 SpiG werden Gemeindebeiträge;
-monatlich geleistet.
-Grundsatz
-2
-Die monatlichen Beiträge der Gemeinden erfolgen als Akontozahlung
-und nach Massgabe der Finanzkraft im Sinne von § 23 Abs. 3 SpiG.
 § 28
 1
 Die monatlichen Akontozahlungen betragen einen Zwölftel der budge- Akontozahlungen
@@ -700,6 +695,9 @@ der Basis diagnosebezogener Fallpauschalen berechneten effektiven Kosten der Gru
 § 30
 Gemeindebeiträge gemäss § 23 Abs. 5 SpiG werden vom Spital der Spezialkliniken
 zuständigen Gemeinde direkt in Rechnung gestellt.
+2
+Die Rechnungstellung gegenüber dem Kanton erfolgt entsprechend der
+Regelung im Rahmenvertrag.
 1
 
 1) Fassung gemäss Änderung vom 13. September 2006, in Kraft seit 15. September
@@ -719,10 +717,6 @@ Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 331.211
 
 Spitalverordnung (SpiV)
-
-Die Rechnungstellung gegenüber dem Kanton erfolgt entsprechend der
-Regelung im Rahmenvertrag.
-2
 
 E. Übergangs- und Schlussbestimmungen
 § 31 1)
@@ -750,6 +744,7 @@ f) das Reglement über die Projektorganisation III. Bauetappe Kantonsspital Aara
 § 33
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt
 am 1. Juli 2004 in Kraft.
+
 1) Aufgehoben durch Ziffer III./1. der Verordnung über die Einrichtungen für
 
 Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsverordnung)
@@ -766,9 +761,3 @@ S. 67, 213, 487; Bd. 13 S. 23, 123, 232, 401; Bd. 14 S. 45, 105, 213, 236, 465,
 7) in der AGS nicht publiziert
 
 14
-
-Spitalverordnung (SpiV)
-
-331.211
-
-15
