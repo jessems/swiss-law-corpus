@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "781.1"
 title: "Gesetz zur Ausführung der Bundesgesetzgebung über den Strassenverkehr"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/23946/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/23949/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5400"
 format: "pdf"
 ---
@@ -145,11 +145,8 @@ der Strassen berühren.
 Bundesrecht und die Ausführungsbestimmungen zu diesem Gesetz
 übertragen werden.
 Art. 8
-
 Kommission für administrative Massnahmen
-
 1 Die Kommission für administrative Massnahmen ist zuständig für die
-
 Entscheide über:
 a) die Verweigerung oder den Entzug des Führer- oder
 Lernfahrausweises;
@@ -214,7 +211,7 @@ Grundsatz
 Beschwerde gemäss dem Gesetz über die Verwaltungsrechtspflege
 anfechtbar.
 2 Insbesondere kann gegen Entscheide der Kommission für administrative
-Massnahmen beim Verwaltungsgericht Beschwerde erhoben werden.
+Massnahmen beim Kantonsgericht Beschwerde erhoben werden.
 Art. 13
 ...
 
@@ -290,24 +287,31 @@ a) die Anordnung einer Blutuntersuchung;
 b) die Anordnung der Sicherstellung von Urin;
 c) die Entbindung des Arztes von der Untersuchungspflicht in den im
 Bundesrecht vorgesehenen Fällen.
+
 3
 
 Art. 22
+
 Zuwiderhandlung gegen kantonales Recht
+
 1 Die Ausführungsbestimmungen zu diesem Gesetz können für die in ihnen
+
 bezeichneten Widerhandlungen eine Busse von 50 bis 2000 Franken
 vorsehen.
 2 Die Busse wird vom Oberamtmann gemäss der Strafprozessordnung
 ausgesprochen.
 KAPITEL VI
 Ordnungsbussen
+
 Art. 23
 1. Kantonspolizei
-1 Die Kantonspolizei ist für die Verhängung von Ordnungsbussen im
+Die Kantonspolizei ist für die Verhängung von Ordnungsbussen im
 Strassenverkehr gemäss OBG und OBV zuständig.
 2 Wird die Busse nicht sofort oder innert 30 Tagen bezahlt, so wird die
 Zuwiderhandlung dem Oberamtmann angezeigt; dieser erlässt einen
 Strafbefehl.
+1
+
 Art. 24
 
 2. Gemeinden
@@ -344,12 +348,18 @@ verbleibt den Gemeinden.
 KAPITEL VII
 Schluss- und Übergangsbestimmungen
 Art. 27
+
 Aufhebung und Übergangsrecht
+
 1 Das Ausführungsgesetz vom 25. Februar 1960 zum Bundesgesetz vom
+
 19. Dezember 1958 über den Strassenverkehr ist aufgehoben.
+
 2 Der Staatsrat urteilt jedoch über die Beschwerden gegen die Entscheide
+
 nach Artikel 8 dieses Gesetzes, die vom Polizeidepartement vor
 Inkrafttreten dieses Gesetzes getroffen worden sind.
+
 Art. 28
 Vollzug und Inkrafttreten
 Der Staatsrat ist mit dem Vollzug dieses Gesetzes beauftragt. Er setzt das
