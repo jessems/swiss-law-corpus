@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.10"
 title: "Loi sur la formation professionnelle"
 lang: "fr"
-version: "2005-08-15"
-source: "https://www.lexfind.ch/tolv/58856/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/58857/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11135"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ février
 
 Loi
 sur la formation professionnelle (LFP)
+
+Etat au
+er
+1 janvier 2008
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
@@ -1406,18 +1410,17 @@ TITRE IX
 Dispositions transitoires et finales
 Voies de droit
 
-Art. 73 1Les décisions prises en application de la présente loi peuvent faire
-l'objet d'un recours dans les vingt jours au département puis, dans le même
-délai, auprès du Tribunal administratif.
+Art. 734) 1Les décisions prises en application de la présente loi peuvent faire
+l'objet d'un recours au département puis auprès du Tribunal administratif.
 2
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19794), s'applique pour le surplus.
+19795), s'applique pour le surplus.
 Abrogation
 
 Art. 74 Sont abrogées:
-a) la loi sur la formation professionnelle, du 23 juin 19815);
-b) la loi sur la formation professionnelle élémentaire, du 24 mars 19826).
+a) la loi sur la formation professionnelle, du 23 juin 19816);
+b) la loi sur la formation professionnelle élémentaire, du 24 mars 19827).
 
 Modifications de la Art. 75 La loi sur le fonds pour la formation et le
 loi sur le fonds
@@ -1441,10 +1444,12 @@ e) promouvoir et soutenir la formation en entreprise ou en institution;
 4)
 5)
 6)
+7)
 
 18
 
 RSN 414.111
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
 RSN 152.130
 RLN VIII 30
 RLN VIII 258
@@ -1682,12 +1687,12 @@ Modalités .....................................................................
 45
 46
 
-TITRE VI
-Organisation
-
 21
 
 414.10
+TITRE VI
+Organisation
+
 CHAPITRE PREMIER
 Principes
 Organisation ...........................................................................................
@@ -1769,19 +1774,19 @@ TITRE IX
 Dispositions transitoires et finales
 Voies de droit ..........................................................................................
 Abrogation ..............................................................................................
-Modifications de la loi sur le fonds pour la formation et le
-perfectionnement professionnels ............................................................
-Dispositions transitoires ..........................................................................
 22
 
 73
 74
-75
-76
 
 414.10
+Modifications de la loi sur le fonds pour la formation et le
+perfectionnement professionnels ............................................................
+Dispositions transitoires ..........................................................................
 Référendum et entrée en vigueur ...........................................................
 
+75
+76
 77
 
 23
