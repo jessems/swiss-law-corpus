@@ -3,11 +3,13 @@ jurisdiction: "TI"
 number: "150.110"
 title: "Regolamento di applicazione della Legge sull’esercizio dei diritti politici"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/101071/it"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/101086/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19714"
 format: "pdf"
 ---
+
+1.3.1.2: R di applicazione della L sull’esercizio dei diritti politici - 18 novembre 1998
 
 1.3.1.2
 Regolamento
@@ -44,11 +46,12 @@ Notifica
 1Il Municipio che procede all’iscrizione nel catalogo elettorale di un cittadino per la sua
 Art. 3
 condizione di domiciliato, deve notificare al Municipio del precedente domicilio l’avvenuta iscrizione.
-2 1)
+2 [1]
 …
 Consultazione
+[2]
 1
-Art. 42)
+Art. 4
 Il catalogo elettorale può essere consultato da ogni avente diritto di voto del Comune durante
 gli orari di apertura della Cancelleria comunale.
 2
@@ -64,9 +67,10 @@ per successive elezioni o votazioni cantonali o comunali, salvo decisione contra
 2
 Il diritto di voto è ammesso in presenza di una decisione in tal senso cresciuta in giudicato e notiﬁcata al
 Comune di domicilio dalla Commissione giuridica prevista dalla LASP. In base a questa decisione il
-Comune procederà ad aggiornare il catalogo elettorale ai sensi e nei termini dell’art. 8 LEDP.3)
-C. Convocazione delle Assemblee
+[3]
+Comune procederà ad aggiornare il catalogo elettorale ai sensi e nei termini dell’art. 8 LEDP.
 
+C. Convocazione delle Assemblee
 Per le elezioni comunali
 Art. 7
 La risoluzione municipale relativa alla convocazione dell’Assemblea deve contenere, oltre a
@@ -74,7 +78,8 @@ quanto previsto dalla legge, l’indicazione di tutti i termini determinanti per
 dell’elezione; in particolare:
 a) il termine per il ritiro di proposte e candidati al fine di permettere l’elezione tacita;
 b) il termine per la rinuncia alla candidatura;
-c) …4)
+[4]
+c) …
 d) i termini e le modalità per l’esercizio del diritto di voto agevolato;
 e) l’indicazione degli orari di apertura della cancelleria per il deposito degli atti concernenti l’elezione.
 Revoca della convocazione
@@ -126,9 +131,9 @@ Delegati
 1Ogni gruppo ha diritto a un delegato e a un supplente per ogni Ufficio elettorale.
 Art. 15
 2Il delegato ha diritto di assistere a tutte le operazioni di voto e di spoglio; ha diritto di ﬁrmare il verbale, ma
+
 non ha diritto di voto in seno all’Ufficio elettorale.
 3I gruppi comunicano al Municipio, di regola almeno 3 giorni prima dell’inizio delle operazioni di voto, i nomi
-
 dei delegati, dei loro supplenti, gli orari di presenza e l’Uﬃcio elettorale per il quale sono stati designati. Il
 Municipio trasmette queste informazioni agli Uffici elettorali interessati.
 4
@@ -137,7 +142,8 @@ rappresentante dei proponenti comunica al Dipartimento delle istituzioni entro i
 precedente la data delle elezioni i nomi dei delegati e dei loro supplenti e il gruppo di Comuni per il quale
 sono stati designati. Il Dipartimento trasmette queste informazioni agli Uﬃci elettorali interessati per il
 tramite dei Municipi. Questi delegati sostituiscono quelli designati a livello comunale secondo il capoverso 3
-dal momento dell’arrivo del materiale dell’elezione nei locali designati per lo spoglio in forma raggruppata.5)
+[5]
+dal momento dell’arrivo del materiale dell’elezione nei locali designati per lo spoglio in forma raggruppata.
 Locali di voto e cabine
 Art. 16
 I locali di voto e le cabine devono garantire la segretezza del voto.
@@ -161,8 +167,9 @@ no ad entrambe le domande principali.
 l’elettore non ha risposto a questa domanda.
 3Non è ammessa l’utilizzazione di schede con l’indicazione dell’espressione del voto prestampata.
 c) per le elezioni
+[6]
 1
-Art. 206)
+Art. 20
 La scheda uﬃciale per le elezioni a sistema maggioritario contiene: la data dell’elezione, la
 designazione del potere da eleggere, il cognome, il nome, la data di nascita ed il domicilio dei candidati.
 2
@@ -189,24 +196,30 @@ Termini e luogo
 1Nelle elezioni per il rinnovo dei poteri federali, cantonali e comunali le candidature devono
 Art. 23
 essere presentate entro le ore 18:00 del sett’ultimo lunedì antecedente le operazioni di voto.
+
 2Tale termine non vale per:
+
 a) l’elezione dei Giudici di pace e dei loro supplenti;
 b) l’elezione del Sindaco;
-
 c) le elezioni complementari comunali con il sistema della maggioranza assoluta.
 3La presentazione delle candidature in doppio esemplare avviene:
 a) alla Cancelleria dello Stato per le elezioni federali e cantonali e per i Giudici di pace e i loro supplenti;
 b) alla Cancelleria comunale per ogni elezione comunale.
-Estratti del casellario giudiziale:
-elezioni cantonali
+[7]
+Estratti del casellario giudiziale
+[8]
 1
-Art. 247)
-È valido ai ﬁni della presentazione della candidatura l’estratto del casellario giudiziale rilasciato
-nei sei mesi precedenti la data dell’elezione; esso deve essere presentato in originale alla Cancelleria dello
-Stato.
+Art. 24
+È valido ai ﬁni della presentazione della candidatura l’estratto del casellario giudiziale
+rilasciato nei sei mesi precedenti la data dell’elezione; esso deve essere presentato in originale alla
+Cancelleria dello Stato.
 2
 La Cancelleria dello Stato pubblica nel Foglio uﬃciale, al più tardi quattro settimane prima la data
 dell’elezione, l’elenco dei candidati riportando ciò che risulta nell’estratto del casellario giudiziale.
+3
+Per l’elezione del Municipio, la pubblicazione delle liste all’albo comprende le iscrizioni figuranti nell’estratto
+[9]
+del casellario giudiziale.
 Cauzione
 Art. 25
 All’atto della presentazione delle candidature la dichiarazione della Cancelleria di cui all’art. 61
@@ -217,14 +230,17 @@ La rinuncia alla candidatura di cui all’art. 64 della legge non dà diritto al
 dei proponenti.
 Art. 27
 
-…8)
+…
+
+[10]
 H. Esercizio del diritto di voto e agevolazioni
 
 Esercizio del diritto di voto: legittimazione
-Art. 289)
-L’elettore, se necessario, deve documentare la propria identità all’Uﬃcio elettorale presentando
-il passaporto, la carta d’identità o altro documento che consenta la sua identiﬁcazione; nel caso di votazioni
-consegna inoltre la carta di legittimazione di voto.
+[11]
+Art. 28
+L’elettore, se necessario, deve documentare la propria identità all’Uﬃcio elettorale
+presentando il passaporto, la carta d’identità o altro documento che consenta la sua identiﬁcazione; nel
+caso di votazioni consegna inoltre la carta di legittimazione di voto.
 Voto accompagnato
 Art. 29
 L’accertamento dell’incapacità ﬁsica avviene ad opera dell’Uﬃcio elettorale di caso in caso,
@@ -245,13 +261,18 @@ delegato e un segretario preposti alle operazioni di voto.
 2Il verbale delle operazioni di voto anticipato va consegnato al Presidente dell’Uﬃcio elettorale principale,
 unitamente alle schede e all’elenco dei votanti.
 Voto per corrispondenza nelle elezioni
-a) richiesta10)
+[12]
+a) richiesta
 1
 Art. 32
 L’elettore che intende votare per corrispondenza deve presentare la richiesta scritta alla
 Cancelleria comunale del Comune nel cui catalogo elettorale è iscritto entro le ore 18.00 del lunedì
-precedente il giorno dell’elezione.11)
+[13]
+precedente il giorno dell’elezione.
 2
+
+2
+
 Se il motivo che impedisce all’avente diritto di recarsi personalmente al locale di voto sopravviene
 successivamente, la richiesta può eccezionalmente essere presentata anche dopo la scadenza di tale
 termine, fino all’apertura degli Uffici elettorali.
@@ -260,12 +281,9 @@ Nei casi di cui all’art. 32 della legge, la richiesta deve essere accompagnata
 per le lett. a) e b), da una dichiarazione della direzione del relativo istituto che attesti la degenza nello
 stesso;
 per la lett. c), da un certiﬁcato medico che attesti l’impedimento di recarsi personalmente al locale di
-
--
-
 voto;
-per le lett. d), e) e f), non è necessaria alcuna dichiarazione. 12)
-
+[14]
+per le lett. d), e) e f), non è necessaria alcuna dichiarazione.
 b) modalità
 1Il Sindaco, chi ne fa le veci o il segretario comunale, trasmette senza indugio al richiedente
 Art. 33
@@ -284,12 +302,14 @@ elettorale; nei Comuni con più Uffici elettorali la consegna va fatta all’Uff
 7L’Uﬃcio elettorale principale registra nell’elenco dei votanti i cittadini che hanno votato per corrispondenza,
 apre le buste di trasmissione e, nel rispetto del segreto del voto, depone le schede nell’urna.
 Voto per corrispondenza nelle elezioni federali
-e cantonali: cittadini all’estero13)
+[15]
+e cantonali: cittadini all’estero
 1
 Art. 34
 Per poter votare per corrispondenza nelle elezioni federali e cantonali i cittadini all’estero
 devono ossequiare la procedura di annuncio e di iscrizione nel catalogo elettorale prescritte dal diritto
-federale.14)
+[16]
+federale.
 2L’annuncio dev’essere rinnovato prima della scadenza di un termine di quattro anni dall’ultima notiﬁca,
 nelle forme stabilite dal diritto federale.
 3Le Cancellerie dei Comuni nel cui catalogo elettorale i cittadini all’estero sono stati iscritti secondo la
@@ -314,6 +334,7 @@ delegare tale compito al segretario comunale o ad un altro funzionario.
 Comune; analogamente si procede quando lo spoglio avviene in modo centralizzato per più Comuni.
 4Il Municipio, o i Municipi interessati, mettono a disposizione il personale necessario per la ripresa dei dati.
 L. Elezioni prorogate
+
 Notifica al Dipartimento e procedura
 1Se nei termini stabiliti per le elezioni generali non viene depositata alcuna proposta di candidati
 Art. 37
@@ -323,21 +344,15 @@ presentazione delle nuove candidature.
 2Per l’elezione prorogata, la presentazione delle candidature avviene secondo le norme generali con le
 variazioni che seguono:
 a) all’atto del deposito delle candidature, non si esige la dichiarazione scritta di accettazione da parte dei
-
-b)
-c)
-
 candidati;
-il Sindaco avverte immediatamente i candidati della loro candidatura;
+b) il Sindaco avverte immediatamente i candidati della loro candidatura;
+c)
 ogni candidato può dichiarare al Sindaco entro due giorni dalla ricevuta di tale notiﬁca di riﬁutare la
 candidatura; in tal caso il gruppo che lo propone può sostituirlo entro tre giorni dalla notifica.
-
-3
-
-…15)
+3 [17]
+…
 M. Finanziamento dei gruppi politici, delle campagne elettorali cantonali
 e dei candidati
-
 Comunicazione, termini e pubblicazione
 1La comunicazione di cui all’art. 114 della Legge deve aver luogo annualmente entro il 31
 Art. 38
@@ -381,22 +396,25 @@ segretezza.
 2Le liste depositate in Municipio non possono essere consultate.
 3Per la messa a disposizione per visione delle liste con le ﬁrme stralciate (art. 125 cpv. 2 della legge) si
 devono rendere invisibili le firme valide.
+
 O. Informazione ai cittadini in occasione delle votazioni
-popolari cantonali e comunali16)
+[18]
+popolari cantonali e comunali
 Opuscolo informativo
-Art. 42a17) In occasione delle votazioni popolari cantonali e comunali, ai cittadini è inviato un opuscolo
+[19]
+Art. 42a
+In occasione delle votazioni popolari cantonali e comunali, ai cittadini è inviato un opuscolo
 informativo, che viene distribuito con il materiale di voto.
 Principi generali
-1
-
-1
-
-Art. 42b18) L’informazione deve essere succinta, accurata, attraente e comprensibile.
+[20] 1
+Art. 42b
+L’informazione deve essere succinta, accurata, attraente e comprensibile.
 2
 Nel limite del possibile bisognerà tener conto delle diverse opinioni.
 Contenuti
-1
-Art. 42c19) Per le votazioni cantonali, l’opuscolo informativo contiene:
+[21] 1
+Art. 42c
+Per le votazioni cantonali, l’opuscolo informativo contiene:
 a) una breve presentazione dell’oggetto sottoposto a votazione;
 b)
 le argomentazioni alla base della revisione costituzionale, della legge, del decreto legislativo o del
@@ -415,8 +433,8 @@ Se un controprogetto è opposto a un’iniziativa popolare, l’opuscolo informa
 ambedue i temi del Gran Consiglio e del comitato che ha promosso l’iniziativa, come pure, se del caso,
 l’opinione del comitato che avversa entrambi gli oggetti.
 Competenze e termini
-1
-Art. 42d20)
+[22] 1
+Art. 42d
 Entro cinque giorni dalla conclusione delle deliberazioni del Gran Consiglio o dalla
 pubblicazione nel Foglio uﬃciale del risultato della domanda di referendum, il Dipartimento competente per
 materia prepara una documentazione e un testo di base all’attenzione del Dipartimento delle istituzioni.
@@ -431,10 +449,11 @@ comunicazione esterni all’Amministrazione.
 4
 Il Consiglio di Stato approva sollecitamente il testo definitivo dell’opuscolo informatico da inviare ai cittadini
 Votazioni comunali
-1
-Art. 42e21) Gli art. da 42b a 42d si applicano per analogia alle votazioni comunali derivanti da referendum
-o da iniziative popolari; l’opuscolo informativo da inviare ai cittadini riﬂette sia l’opinione del Consiglio
-comunale, sia quella del comitato che ha promosso il referendum o l’iniziativa popolare.
+[23] 1
+Art. 42e
+Gli art. da 42b a 42d si applicano per analogia alle votazioni comunali derivanti da
+referendum o da iniziative popolari; l’opuscolo informativo da inviare ai cittadini riﬂette sia l’opinione del
+Consiglio comunale, sia quella del comitato che ha promosso il referendum o l’iniziativa popolare.
 2
 Il Municipio dirige la procedura preparatoria, interpella i comitati che hanno promosso il referendum o
 l’iniziativa popolare e adotta il testo definitivo dell’opuscolo informativo da inviare ai cittadini.
@@ -443,196 +462,167 @@ Per l’allestimento dell’opuscolo informativo, i termini previsti dall’art.
 caso di referendum, dalla pubblicazione all’albo della decisione con la quale il Municipio ha riconosciuto la
 regolarità e la ricevibilità della domanda; nel caso di iniziativa popolare, i termini decorrono dalla
 pubblicazione all’albo della risoluzione del Consiglio comunale.
+[24]
 4
-Le disposizioni precedenti si applicano per analogia alle votazioni consultive. 22)
-P. Dichiarazione di fedeltà alla Costituzione ed alle leggi 23)
-Formula per la dichiarazione di fedeltà24)
-1
-Art. 42f25) L’Autorità designata per il rilascio della dichiarazione chiede all’eletto di esprimere la propria
+Le disposizioni precedenti si applicano per analogia alle votazioni consultive.
+P. Dichiarazione di fedeltà alla Costituzione ed alle leggi
+
+[25]
+
+[26]
+Formula per la dichiarazione di fedeltà
+[27] 1
+Art. 42f
+L’Autorità designata per il rilascio della dichiarazione chiede all’eletto di esprimere la propria
 fedeltà ponendogli la seguente domanda:
 «Dichiara di essere fedele alla Costituzione e alle leggi e di adempiere coscienziosamente tutti i doveri del
 suo ufficio?».
+
 L’eletto risponde: «Lo dichiaro».
 2
 L’Autorità consegna l’attestato per la firma.
-Gran Consiglio e Consiglio Comunale26)
-1
-Art. 42g27) I deputati al Gran Consiglio, nonché i membri del Consiglio comunale, nella seduta costitutiva,
-rilasciano la dichiarazione di fedeltà alla Costituzione ed alle leggi, ﬁrmando il relativo attestato che viene
-loro consegnato.
+[28]
+Gran Consiglio e Consiglio Comunale
+[29] 1
+Art. 42g
+I deputati al Gran Consiglio, nonché i membri del Consiglio comunale, nella seduta
+costitutiva, rilasciano la dichiarazione di fedeltà alla Costituzione ed alle leggi, ﬁrmando il relativo attestato
+che viene loro consegnato.
 2
 I deputati e i consiglieri comunali che subentrano nel corso della legislatura fanno altrettanto all’inizio della
 prima seduta cui partecipano.
-Subingresso alla carica di municipale28)
-
-Art. 42h29) In caso di subingresso nella carica di municipale o di supplente, il Municipio comunica
+[30]
+Subingresso alla carica di municipale
+[31]
+Art. 42h
+In caso di subingresso nella carica di municipale o di supplente, il Municipio comunica
 immediatamente il nome del subentrante al Giudice di pace, che convoca tempestivamente l’interessato e
 procede alla proclamazione come nel caso dell’elezione normale, entro il sabato successivo alla data del
 subingresso o della designazione per difetto di subentrante.
 Verbale di proclamazione dei Municipi
-Art. 42i30) Il Giudice di pace tiene un verbale delle operazioni di proclamazione.
+[32]
+Art. 42i
+Il Giudice di pace tiene un verbale delle operazioni di proclamazione.
 Una copia del verbale viene conservata presso l’archivio della Giudicatura di pace unitamente al verbale di
 proclamazione o alle liste in caso di nomina tacita; la seconda copia viene trasmessa dal Giudice al
 Municipio interessato.
 Tasse
-Art. 42l31) Il Giudice di pace percepisce, a carico del Comune interessato, le seguenti tasse di cancelleria:
+[33]
+Art. 42l
+Il Giudice di pace percepisce, a carico del Comune interessato, le seguenti tasse di
+cancelleria:
 a)
 per la proclamazione o la dichiarazione di fedeltà alla Costituzione ed alle leggi da parte dell’intero
 corpo municipale, fr. 100.--;
-b) per la proclamazione o la dichiarazione di fedeltà alla Costituzione ed alle leggi da parte del Sindaco,
-fr. 50.--;
+b) per la proclamazione o la dichiarazione di fedeltà alla Costituzione ed alle leggi da parte del Sindaco, fr.
+50.--;
 c) per la proclamazione o la dichiarazione di fedeltà alla Costituzione ed alle leggi in caso di subingresso
 di municipale o di supplente, secondo il numero dei proclamati, da fr. 20.-- a fr. 100.--.
 Applicazione per analogia
-Art. 42m32) Le disposizioni precedenti si applicano per analogia al rilascio, davanti ai Giudici di pace, della
+[34]
+Art. 42m
+Le disposizioni precedenti si applicano per analogia al rilascio, davanti ai Giudici di pace, della
 dichiarazione di fedeltà alla Costituzione ed alle leggi da parte del Presidente, dei membri e dei supplenti
 degli Uffici patriziali e delle Delegazioni consortili.
 Art. 43
 
-...33)
+...
+
+[35]
 
 Entrata in vigore
+[36]
 Art. 44
-Ottenuta l’approvazione 34)del Consiglio federale, il presente regolamento, unitamente ai suoi
+Ottenuta l’approvazione
+del Consiglio federale, il presente regolamento, unitamente ai suoi
 allegati:
 a) modello di iniziativa popolare cantonale,
 b) modello di domanda di referendum,
 è pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi del Cantone Ticino ed entra
-immediatamente in vigore.35)
+[37]
+immediatamente in vigore.
+
 Pubblicato nel BU 1998, 394.
-Note:
-1)
+
+[1]
+[2]
+[3]
 
 Cpv. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 363.
-
-2)
-
 Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 363.
-
-3)
-
 Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 363.
 
-4)
+[4]
+[5]
+[6]
+[7]
+[8]
 
 Lett. abrogata dal R 23.12.2003; in vigore dal 1.1.2004 - BU 2003, 512.
-
-5)
-
 Cpv. introdotto dal R 1.7.2003, in vigore dal 4.7.2003 - BU 2003, 229.
-
-6)
-
 Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 363.
+Nota marginale modificata dal R 27.11.2007; in vigore dal 1.1.2008 - BU 2007, 757.
 
-7)
-Art. reintrodotto dal R 5.12.2006; in vigore dal 1.1.2007 - BU 2006, 502; precedenti modiﬁche:
-BU 2003, 363; BU 2003, 512.
-8)
-
+Art. reintrodotto dal R 5.12.2006; in vigore dal 1.1.2007 - BU 2006, 502; precedenti modiﬁche: BU 2003, 363;
+BU 2003, 512.
+[9]
+Cpv. introdotto dal R 27.11.2007; in vigore dal 1.1.2008 - BU 2007, 757.
+[10]
 Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 363.
-
-9)
-
+[11]
 Art. modificato dal R 12.4.2005; in vigore dal 15.4.2005 - BU 2005, 139.
-
-10)
-
+[12]
 Nota marginale modificata dal R 12.4.2005; in vigore dal 15.4.2005 - BU 2005, 139.
-
-11)
-
+[13]
 Cpv. modificato dal R 12.4.2005; in vigore dal 15.4.2005 - BU 2005, 139.
-
-12)
-
+[14]
 Cpv. modificato dal R 14.12.2004; in vigore dal 1.1.2005 - BU 2004, 463.
-
-13)
-
+[15]
 Nota marginale modificata dal R 12.4.2005; in vigore dal 15.4.2005 - BU 2005, 139.
-
-14)
-
+[16]
 Cpv. modificato dal R 12.4.2005; in vigore dal 15.4.2005 - BU 2005, 139.
-
-15)
-
+[17]
 Cpv. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 363.
-
-16)
-
+[18]
 Titolo introdotto dal R 7.12.1999; in vigore dal 28.12.1999 - BU 1999, 351.
-
-17)
-
+[19]
 Art. introdotto dal R 7.12.1999; in vigore dal 28.12.1999 - BU 1999, 351.
-
-18)
-
+[20]
 Art. introdotto dal R 7.12.1999; in vigore dal 28.12.1999 - BU 1999, 351.
-
-19)
-
+[21]
 Art. introdotto dal R 7.12.1999; in vigore dal 28.12.1999 - BU 1999, 351.
-
-20)
-
+[22]
 Art. introdotto dal R 7.12.1999; in vigore dal 28.12.1999 - BU 1999, 351.
-
-21)
-
+[23]
 Art. introdotto dal R 7.12.1999; in vigore dal 28.12.1999 - BU 1999, 351.
-
-22)
-
+[24]
 Cpv. introdotto dal R 12.4.2005; in vigore dal 15.4.2005 - BU 2005, 139.
-
-23)
-
+[25]
 Titolo introdotto dal R 21.3.2000; in vigore dal 24.3.2000 - BU 2000, 95.
-
-24)
-Nota marginale modiﬁcata dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 363;
-precedente modifica: BU 2000, 359.
-25)
-
+[26]
+Nota marginale modiﬁcata dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 363; precedente modiﬁca:
+BU 2000, 359.
+[27]
 Art. modificato dal R 29.11.2000; in vigore dal 1.12.2000 - BU 2000, 359.
-
-26)
-
+[28]
 Nota marginale modificata dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 363.
-
-27)
-Art. modiﬁcato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 363; precedenti
-modifiche: BU 2000, 95; BU 2000, 359.
-28)
-
+[29]
+Art. modiﬁcato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 363; precedenti modiﬁche: BU 2000,
+95; BU 2000, 359.
+[30]
 Nota marginale modificata dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 363.
-
-29)
-Art. modiﬁcato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 363; precedenti
-modifiche: BU 2000, 95; BU 2000, 359.
-30)
-
+[31]
+Art. modiﬁcato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 363; precedenti modiﬁche: BU 2000,
+95; BU 2000, 359.
+[32]
 Art. introdotto dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 363.
-
-31)
-
+[33]
 Art. introdotto dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 363.
-
-32)
-
+[34]
 Art. introdotto dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 363.
-
-33)
-
+[35]
 Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 363.
-
-34)
-
+[36]
 Approvazione federale: 18 novembre 1998 - BU 1998, 401.
-
-35)
-
+[37]
 Entrata in vigore: 1° dicembre 1998 - BU 1998, 394.
