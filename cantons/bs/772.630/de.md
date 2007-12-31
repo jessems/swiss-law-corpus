@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.630"
 title: "Verordnung betreffend Fernwärmetarife"
 lang: "de"
-version: "2007-10-01"
-source: "https://www.lexfind.ch/tolv/12156/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/12159/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3063"
 format: "pdf"
 ---
@@ -37,7 +37,8 @@ der Netzbelastung der angeschlossenen Apparate richtet.
 
 1.2.1.
 
-Einheitspreis . . . . . . . . . . . . . . . . . . . . . . . . . 8,65 Rp./kWh
+Einheitspreis . . . . . . . . . . . . . . . . . . . . . . . . . 9.15 Rp./kWh
+zuzüglich der jeweils geltenden CO2-Abgabe gemäss Bundesgesetz über die Reduktion der CO2-Emissionen vom 8. Oktober 1999.
 
 1.2.2.
 
@@ -62,10 +63,10 @@ Zusätzlich sind Akontozahlungen zu leisten.
 SG 772.300.
 § 1: Ziff. 1.2, 1.3.1 und 1.3.2 in der Fassung des RRB vom 13. 2. 1996 (wirksam
 seit 1. 1. 1996, publiziert am 24. 2. 1996). Abschn. II enthält folgende Übergangsbestimmung: Für die Aufteilung des Verbrauchs vor und nach dem Zeitpunkt der Tarifänderung wird ein gleichmässiger Verbrauch vorausgesetzt.
-Ziff. 1.2.1 in der Fassung des RRB vom 25. 9. 2007 (wirksam seit 1. 10. 2007).
+Ziff. 1.2.1 in der Fassung des RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008).
 
 1
-1. 10. 2007 77
+1. 1. 2008 78
 
 772.630
 
@@ -104,6 +105,10 @@ Fernwärme bezogen wird.
 
 Ab 1. Januar 1995 wird auf allen Energiepreisen die Mehrwertsteuer erhoben.
 
+3.4.
+
+Ab 1. Januar 2008 wird auf fossilen Energieträgern die CO2-Abgabe gemäss Bundesgesetz über die Reduktion der CO2-Emissionen vom 8. Oktober 1999 erhoben.
+
 3)
 
 Diese Verordnung ersetzt die bisherigen Vertragstarife betreffend
@@ -118,6 +123,6 @@ Fernwärme und tritt auf den 1. Oktober 1989 in Kraft. Sie ist zu publizieren.
 § 3 Ziff. 3.3 beigefügt durch RRB vom 29. 11. 1994 (wirksam seit 1. 1. 1995);
 Abschn. II enthält folgende Übergangsbestimmung: Die Einheitspreise und die
 Mehrwertsteuer für Abrechnungsperioden, die früher begonnen haben, werden ermittelt, indem ein gleichmässiger Verbrauch vorausgesetzt und dieser in
-einem Anteil vor dem 1. Januar 1995 und in einen Anteil nach dem 31. Dezember 1994 aufgeteilt wird.
+einem Anteil vor dem 1. Januar 1995 und in einen Anteil nach dem 31. Dezember 1994 aufgeteilt wird. Ziff. 3.4 beigefügt durch RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008).
 
 2
