@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/408_408_408"
 title: "Ordinanza del 16 gennaio 1991 sul collocamento e il personale a prestito (Ordinanza sul collocamento, OC)"
 short: "OC"
 lang: "it"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/408_408_408/20060701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-408_408_408-20060701-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/408_408_408/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-408_408_408-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul collocamento e il personale a prestito
 823.111
 
 (Ordinanza sul collocamento; OC)
-del 16 gennaio 1991 (Stato 27 giugno 2006)
+del 16 gennaio 1991 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 41 capoverso 1 della legge federale del 6 ottobre 19891
@@ -258,7 +258,8 @@ Condizioni per il rilascio di un’autorizzazione per attività
 di collocamento in relazione con l’estero
 (art. 3 cpv. 3 LC)
 
-Le imprese che esercitano un’attività di collocamento in relazione con l’estero devono disporre di personale che, per i Paesi interessati, conosca segnatamente:
+Le imprese che esercitano un’attività di collocamento in relazione con l’estero
+devono disporre di personale che, per i Paesi interessati, conosca segnatamente:
 a.
 
 le disposizioni in materia di emigrazione e di inizio di un’attività lucrativa;
@@ -275,12 +276,10 @@ Domanda d’autorizzazione
 1 La domanda d’autorizzazione deve essere presentata per scritto all’autorità desi-
 
 gnata dal Cantone.
-2 IL Segretariato di Stato d’economia (Seco)7 mette a disposizione dei Cantoni i
-
+2 La Segreteria di Stato dell’economia (SECO)7 mette a disposizione dei Cantoni i
 formulari per la domanda d’autorizzazione.
-3 La
+3 La competente autorità cantonale trasmette alla SECO, con il proprio parere, le
 
-competente autorità cantonale trasmette al Seco, con il proprio parere, le
 domande d’autorizzazione per esercitare un’attività di collocamento in relazione con
 l’estero.
 Art. 12
@@ -302,9 +301,9 @@ quelli presentati nella propria domanda d’autorizzazione.
 
 Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999
 (RU 1999 2711).
-Nuova denominazione giusta l’art. 22 cpv. 1 n. 13 dell’O del 17 nov. 1999, in vigore dal
-1° lug. 1999 (RU 2000 187). Di detta modificazione è stato tenuto conto in tutto il
-presente testo.
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
+modifica è stato tenuto conto in tutto il presente testo.
 
 Collocamento e personale a prestito – O
 
@@ -360,11 +359,9 @@ disporre nella decisione di revoca che l’impresa potrà inoltrare una nuova
 domanda d’autorizzazione solo dopo la scadenza di un periodo d’attesa di
 due anni al massimo.
 
-2 La competente autorità cantonale comunica al Seco tutte le sanzioni prese in appli-
+2 La competente autorità cantonale comunica alla SECO tutte le sanzioni prese in
+applicazione dell’articolo 5 LC. Essa gli comunica in particolare i nomi delle persone che hanno dimostrato di non essere in grado di esercitare adeguatamente l’attività di collocatore.
 
-cazione dell’articolo 5 LC. Essa gli comunica in particolare i nomi delle persone che
-hanno dimostrato di non essere in grado di esercitare adeguatamente l’attività di
-collocatore.
 Art. 16
 
 Soppressione dell’autorizzazione
@@ -405,10 +402,11 @@ Osservazione del mercato del lavoro
 tente autorità cantonale, all’inizio di ogni anno, il numero di persone collocate
 durante l’anno civile trascorso, suddivise secondo il sesso e l’origine (svizzera o
 estera).
-2 Il Seco assicura una procedura di notificazione uniforme.
+2 La SECO assicura una procedura di notificazione uniforme.
 3 Il collocatore la cui attività è sottoposta ad autorizzazione può essere obbligato a
 
-fornire al Seco, nell’ambito di rilevamenti parziali e in forma anonima, ulteriori particolari personali delle persone in cerca d’impiego o loro caratteristiche che interessano il mercato del lavoro.
+fornire alla SECO, nell’ambito di rilevamenti parziali e in forma anonima, ulteriori
+particolari personali delle persone in cerca d’impiego o loro caratteristiche che interessano il mercato del lavoro.
 Art. 19
 
 Protezione dei dati
@@ -599,11 +597,11 @@ Oggetto
 1 La fornitura di personale a prestito comprende il lavoro temporaneo, il lavoro a
 
 prestito e la cessione occasionale di lavoratori ad imprese acquisitrici.
-2 È considerato lavoro temporaneo se lo scopo e la durata del contratto di lavoro
+2 È considerata lavoro temporaneo se lo scopo e la durata del contratto di lavoro
 
 concluso fra il datore di lavoro e il lavoratore sono limitati a un solo impiego presso
 un’impresa acquisitrice.
-3 È considerato lavoro a prestito se:
+3 È considerata lavoro a prestito se:
 
 a.
 
@@ -799,20 +797,18 @@ d.
 
 di deposito in contanti.
 
+11
+
+823.111
 Art. 38
+
+Mercato del lavoro e occasioni di lavoro
 
 Liberazione della cauzione
 (art. 14 cpv. 2 LC)
 
 La cauzione è liberata al più presto un anno dopo la revoca o la soppressione
 dell’autorizzazione. Se a questo momento lavoratori forniti a prestito hanno ancora
-
-11
-
-823.111
-
-Mercato del lavoro e occasioni di lavoro
-
 crediti salariali da far valere nei confronti del prestatore, una parte equivalente della
 cauzione è bloccata fino al momento in cui questi crediti sono liquidati o estinti.
 Art. 39
@@ -832,8 +828,7 @@ la disoccupazione.
 sensi dell’articolo 37 lettere b-d fornite dal prestatore stesso.12
 4 L’ufficio cantonale del lavoro è competente per
 
-determinare l’impiego delle cauzioni ai sensi dell’articolo 37 lettera a, come pure delle cauzioni ai sensi dell’articolo
-37 lettere b-d fornite da terzi per il prestatore.13
+determinare l’impiego delle cauzioni ai sensi dell’articolo 37 lettera a, come pure delle cauzioni ai sensi dell’articolo 37 lettere b-d fornite da terzi per il prestatore.13
 
 Art. 40
 
@@ -843,12 +838,11 @@ Domanda d’autorizzazione
 1 La domanda d’autorizzazione deve essere inoltrata per iscritto all’autorità desi-
 
 gnata dal Cantone.
-2 Il Seco mette a disposizione dei Cantoni i formulari per le domande d’autoriz-
+2 La SECO mette a disposizione dei Cantoni i formulari per le domande d’autoriz-
 
 zazione.
-3 La
+3 La competente autorità cantonale trasmette alla SECO, con il proprio parere, le
 
-competente autorità cantonale trasmette al Seco, con il proprio parere, le
 domande d’autorizzazione per esercitare un’attività di fornitura di personale a prestito all’estero.
 Art. 41
 
@@ -925,11 +919,9 @@ disporre nella decisione di revoca che l’impresa potrà inoltrare una nuova
 domanda d’autorizzazione solo dopo la scadenza di un periodo d’attesa di
 due anni al massimo.
 
-2 La competente autorità cantonale comunica al Seco tutte le sanzioni prese in appli-
+2 La competente autorità cantonale comunica alla SECO tutte le sanzioni prese in
+applicazione dell’articolo 16 LC. Essa gli comunica in particolare i nomi delle persone che hanno dimostrato di non essere in grado di esercitare adeguatamente la fornitura di personale a prestito.
 
-cazione dell’articolo 16 LC. Essa gli comunica in particolare i nomi delle persone
-che hanno dimostrato di non essere in grado di esercitare adeguatamente la fornitura
-di personale a prestito.
 Art. 45
 
 Soppressione dell’autorizzazione
@@ -973,9 +965,10 @@ b.
 
 il numero, il sesso e l’origine (svizzera o estera) dei lavoratori forniti a prestito.
 
-3 Il Seco assicura una procedura di notificazione uniforme.
+3 La SECO assicura una procedura di notificazione uniforme.
 4 Il prestatore la cui attività è sottoposta ad autorizzazione può essere obbligato a
-fornire al Seco, nell’ambito di rilevamenti parziali e in forma anonima, ulteriori particolari personali delle persone in cerca d’impiego o loro caratteristiche che interessano il mercato del lavoro.
+fornire alla SECO, nell’ambito di rilevamenti parziali e in forma anonima, ulteriori
+particolari personali delle persone in cerca d’impiego o loro caratteristiche che interessano il mercato del lavoro.
 
 Art. 47
 
@@ -1215,10 +1208,10 @@ Obbligo di rendere conto e di presentare un rapporto
 
 1 Gli organi paritetici sono tenuti a informare in qualsiasi momento l’autorità di
 
-vigilanza, ossia il Seco, riguardo alla situazione in materia di perfezionamento dei
+vigilanza, ossia la SECO, riguardo alla situazione in materia di perfezionamento dei
 lavoratori forniti a prestito, all’applicazione di un piano di pensionamento anticipato
 a tali lavoratori nonché alle pene convenzionali inflitte e alle spese di controllo
-addossate ai prestatori responsabili. Ogni anno presentano un rapporto al Seco.
+addossate ai prestatori responsabili. Ogni anno presentano un rapporto alla SECO.
 2 Le associazioni del settore interinale interessate da tali disciplinamenti sono auto-
 
 rizzate a consultare detti rapporti.
@@ -1246,7 +1239,7 @@ Registrazione delle domande d’impiego e dei posti vacanti
 1 Le autorità preposte al mercato del lavoro registrano secondo criteri uniformi le
 
 persone in cerca d’impiego che si presentano e i posti vacanti annunciati.
-2 Il Seco fissa questi criteri d’intesa con le competenti autorità cantonali.
+2 La SECO fissa questi criteri d’intesa con le competenti autorità cantonali.
 3 Le autorità preposte al mercato del lavoro mettono a concorso i posti vacanti in
 
 modo che siano aperti a candidati di ambo i sessi. Sono possibili deroghe unicamente nei casi in cui la legge lo preveda o se l’attività in questione può essere svolta
@@ -1314,10 +1307,11 @@ Art. 54
 Formazione
 (art. 31 capoverso 4 LC)
 
-1 I corsi di formazione e di perfezionamento sovvenzionati dal Seco e destinati al
+1 I corsi di formazione e di perfezionamento sovvenzionati dalla SECO e destinati al
+
 personale delle autorità preposte al mercato del lavoro, nei limiti del possibile, sono
 aperti anche ai collocatori privati e ai prestatori.
-2 Il Seco può finanziare in parte o interamente questi corsi. Le spese per i progetti
+2 La SECO può finanziare in parte o interamente questi corsi. Le spese per i progetti
 
 sono pure computabili come spese di corso.
 
@@ -1459,9 +1453,9 @@ Osservazione statistica del mercato del lavoro
 1 Le competenti autorità cantonali rilevano i dati menzionati negli articoli 18 e 46 e
 
 allestiscono la statistica prevista nell’articolo 53.
-2 Gli uffici del lavoro trasmettono i risultati delle loro rilevazioni al Seco, il quale si
+2 Gli uffici del lavoro trasmettono i risultati delle loro rilevazioni alla SECO, il quale
 
-assicura che tale operazione avvenga in modo uniforme e pubblica i risultati.
+si assicura che tale operazione avvenga in modo uniforme e pubblica i risultati.
 Art. 59a31
 
 Elenco delle imprese private di collocamento e di fornitura
@@ -1490,7 +1484,7 @@ Art. 60
 Rapporto dei Cantoni sul mercato del lavoro
 (art. 36 cpv. 2 LC)
 
-1 Gli uffici cantonali del lavoro fanno rapporto al Seco:
+1 Gli uffici cantonali del lavoro fanno rapporto alla SECO:
 
 a.
 
@@ -1500,7 +1494,7 @@ b.
 
 ogni anno sul collocamento privato e sulla fornitura di personale a prestito.
 
-2 Il Seco pubblica direttive riguardanti la presentazione di questi rapporti.
+2 La SECO pubblica direttive riguardanti la presentazione di questi rapporti.
 
 Art. 6132
 
@@ -1510,26 +1504,8 @@ Art. 62
 Vigilanza
 (art. 31 e 40 LC)
 
-Il Seco vigila sull’esecuzione della presente ordinanza.
-Art. 63
-
-Abrogazione del diritto previgente
-(art. 42 LC)
-
-Sono abrogati:
-a.
-
-l’ordinanza d’esecuzione I del 21 dicembre 195133 della legge federale concernente il servizio di collocamento;
-
-b.
-
-l’ordinanza d’esecuzione II del 6 novembre 195934 della legge federale concernente il servizio di collocamento;
-
-c.
-
-il regolamento d’esecuzione del 10 luglio 188835 per la legge federale sulle
-operazioni delle agenzie d’emigrazione.
-
+La SECO vigila sull’esecuzione della presente ordinanza.
+Art. 6333
 Art. 64
 
 Entrata in vigore
@@ -1538,13 +1514,10 @@ La presente ordinanza entra in vigore il 1° luglio 1991.
 
 32
 33
-34
-35
 
 Abrogato dal n. I dell’O del 9 dic. 2005, con effetto dal 15 gen. 2006 (RU 2006 5).
-[RU 1951 1257]
-[RU 1959 1013]
-[CS 10 237]
+Abrogato dal n. IV 40 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
 21
 
