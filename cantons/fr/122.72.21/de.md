@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.21"
 title: "Beschluss über die Einreihung der Funktionen des Staatspersonals"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/20961/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/20964/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
 format: "pdf"
 ---
@@ -81,7 +81,6 @@ vorgenommen.
 2 Diese Einreihung wird in Richtlinien festgehalten, die vom Staatsrat
 genehmigt und den Anstellungsbehörden sowie dem Amt für Personal und
 Organisation zugestellt werden.
-
 Art. 6
 Zuordnung der Arbeitsstellen
 Jede Arbeitsstelle wird einer Referenzfunktion und einer Funktionsklasse
@@ -293,6 +292,7 @@ Gesetz über die Besoldungen des Staatspersonals
 Hochschulausbildung
 Hochschule für Technik und Architektur
 Höhere Technische Lehranstalt
+
 5
 
 Staatspersonal, Einreihung der Funktionen – B
@@ -728,14 +728,13 @@ Vorsteher/in des Betreibungsamtes
 Gerichtsschreiber-Adjunkt/in beim
 Bezirksgericht
 Gerichtsschreiber-Adjunkt/in beim
-Kantonsgericht oder beim Verwaltungsgericht
+Kantonsgericht
 Gerichtsschreiber/in bei der
 Jugendstrafkammer
 Chefgerichtsschreiber/in beim Bezirksgericht
 Chefgerichtsschreiber/in beim Kantonsgericht
-oder beim Verwaltungsgericht
 Gerichtsschreiber/in-Berichterstatter/in beim
-Verwaltungsgericht
+Kantonsgericht
 Friedensrichter/in im Vollamt
 Substitut/in des Staatsanwaltes
 Untersuchungsrichter/in
@@ -791,6 +790,7 @@ a
 a
 
 22–24
+
 10
 
 Staatspersonal, Einreihung der Funktionen – B
@@ -996,6 +996,7 @@ a
 24
 26
 26
+
 12
 
 Staatspersonal, Einreihung der Funktionen – B
@@ -1053,8 +1054,8 @@ Berater – Schulinspektoren – Schuldirektoren
 Pädagogische Mitarbeiterin/
 Pädagogischer Mitarbeiter
 Pädagogische Beraterin/Pädagogischer Berater
-Logopäde/in
-Schulpsychologe/in
+…
+…
 Schul- und Berufsberater/in
 Schulverwalter/in
 Schulinspektor/in
@@ -1094,9 +1095,8 @@ a
 a
 
 21
-20
-21
-21
+
+22
 19–24
 21–28
 26–27
@@ -2099,7 +2099,7 @@ Röntgentechniker/in
 Adjunkt/in der Chefin/des Chefs eines
 medizinisch-technischen Sektors
 Chef/in eines medizinisch–technischen Sektors
-Psychologe/in
+…
 Betriebs– und Hauswirtschaftspersonal
 Verkäufer/in
 Briefträger/in
@@ -2116,7 +2116,6 @@ a
 a
 
 18–20
-21–22
 
 a
 
