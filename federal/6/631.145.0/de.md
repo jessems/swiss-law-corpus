@@ -4,1216 +4,597 @@ sr: "631.145.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1819_1819_1819"
 title: "Verordnung vom 13. November 1985 über Zollvorrechte der internationalen Organisationen, der Staaten in ihren Beziehungen zu diesen Organisationen und der Sondermissionen fremder Staaten"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1819_1819_1819/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1819_1819_1819-20070501-de-pdf-a.pdf"
-format: "pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1819_1819_1819/20080101/de/xml/fedlex-data-admin-ch-eli-cc-1985-1819_1819_1819-20080101-de-xml-1.xml"
+format: "akn"
 ---
+
+631.145.0
 
 Verordnung
 
-631.145.0
+über Zollvorrechte der internationalen Organisationen, <br>der Staaten in ihren Beziehungen zu diesen Organisationen <br>und der Sondermissionen fremder Staaten
 
-über Zollvorrechte der internationalen Organisationen,
-der Staaten in ihren Beziehungen zu diesen Organisationen
-und der Sondermissionen fremder Staaten
-vom 13. November 1985 (Stand am 1. Mai 2007)
+vom 13. November 1985 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 2 Absatz 2, 8 Absatz 1 Buchstabe a, 2 Buchstabe a und 130
-des Zollgesetzes vom 18. März 20051,2
+
+gestützt auf die Artikel 2 Absatz 2, 8 Absatz 1 Buchstabe a, 2 Buchstabe a und 130 des Zollgesetzes vom 18. März 2005[^1],[^2]
+
 verordnet:
 
-Erstes Kapitel:
-Internationale Organisationen mit Sitz in der Schweiz
-Erster Abschnitt:
-Vorrechte der Organisationen
-Art. 1
+# Erstes Kapitel: Internationale Organisationen mit Sitz in der Schweiz
 
-Umfang der Abgabenfreiheit
+## Erster Abschnitt: Vorrechte der Organisationen
 
-1 Alle für den amtlichen Gebrauch der internationalen Organisationen bestimmten
+###### Art. 1 Umfang der Abgabenfreiheit
 
-Gegenstände sind von den Einfuhrabgaben befreit.
-2 Die abgabenfrei zugelassenen Gegenstände dürfen innert der Frist von drei Jahren
+<sup>1</sup> Alle für den amtlichen Gebrauch der internationalen Organisationen bestimmten Gegenstände sind von den Einfuhrabgaben befreit.
 
-seit der abgabenfreien Veranlagung nicht veräussert werden, ohne dass vorher die
-Einfuhrabgaben entrichtet werden. Die zuständige Zollkreisdirektion kann in Fällen,
-die die vorzeitige Veräusserung rechtfertigen, Erleichterungen gewähren.3
-3 Die Einfuhr von Motorfahrzeugen und der Bezug von abgabenfreiem Treibstoff
+<sup>1bis</sup> Als «internationale Organisation» im Sinne dieser Verordnung gelten institutionelle Begünstigte nach Artikel 2 Absatz 1 Buchstaben a, b, c, i, j, k, l und m des Gaststaatgesetzes vom 22. Juni 2007[^3], sofern sie aufgrund von völkerrechtlichen Verträgen, von Vereinbarungen oder von Beschlüssen, die in Übereinstimmung mit dem Gaststaatgesetz getroffen wurden, Zollvorrechte geniessen.[^4]
 
-richtet sich nach den Bestimmungen der Artikel 21, 24 und 27–29.
-Art. 2
+<sup>2</sup> Die abgabenfrei zugelassenen Gegenstände dürfen innert der Frist von drei Jahren seit der abgabenfreien Veranlagung nicht veräussert werden, ohne dass vorher die Einfuhrabgaben entrichtet werden. Die zuständige Zollkreisdirektion kann in Fällen, die die vorzeitige Veräusserung rechtfertigen, Erleichterungen gewähren.[^5]
 
-Allgemeines Verfahren
+<sup>3</sup> Die Einfuhr von Motorfahrzeugen und der Bezug von abgabenfreiem Treibstoff richtet sich nach den Bestimmungen der Artikel 21, 24 und 27–29.
 
-Die Sendungen müssen an eine internationale Organisation oder an einen ihrer
-Spezialdienste (Sekretariat, Bibliothek, Verwaltung usw.) adressiert und für den
-Adressaten bestimmt sein.
+###### Art. 2 Allgemeines Verfahren
 
-AS 1985 1819
-1
-SR 631.0
-2
-Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-3
-Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
+Die Sendungen müssen an eine internationale Organisation oder an einen ihrer Spezialdienste (Sekretariat, Bibliothek, Verwaltung usw.) adressiert und für den Adressaten bestimmt sein.
 
-1
+###### Art. 3[^6] Sendungen, die im Bahn-, Strassen-, Flug-, Post- und Kurierverkehr eingehen oder aus einem schweizerischen offenen Zolllager, Lager für Massengüter oder Zollfreilager kommen
 
-631.145.0
-Art. 34
+<sup>1</sup> Vorbehältlich von Absatz 4 sind Sendungen, die im Bahn-, Strassen-, Flug-, Post und Kurierverkehr eingehen oder aus einem schweizerischen offenen Zolllager, Lager für Massengüter oder Zollfreilager kommen, der Zollstelle zuzuleiten, die dem Sitz der empfangenden Organisation am nächsten liegt. Der Antrag auf abgabenfreie Veranlagung ist mit einem besonderen Anmeldeformular bei dieser Zollstelle einzureichen.
 
-Grundlagen der Zollerhebung
+<sup>2</sup> Auf dem besonderen Anmeldeformular hat die Organisation den Inhalt der Sendung anzugeben und den amtlichen Zweck durch die Unterschrift des Chefs der Organisation oder seines bevollmächtigten Vertreters und durch den Stempel der Organisation zu bescheinigen.
 
-Sendungen, die im Bahn-, Strassen-, Flug-, Post- und Kurierverkehr
-eingehen oder aus einem schweizerischen offenen Zolllager, Lager
-für Massengüter oder Zollfreilager kommen
+<sup>3</sup> Als Belege sind dem besonderen Anmeldeformular die Transport- und Zolldokumente, welche die Sendung begleiten, sowie die vom Absender ausgestellten Rechnungen oder der Lieferschein beizugeben.
 
-1 Vorbehältlich von Absatz 4 sind Sendungen, die im Bahn-, Strassen-, Flug-, Post
+<sup>4</sup> Für Sendungen mit einer anderen Bestimmung als dem Sitz der Organisation kann das besondere Anmeldeformular der zuständigen Zollkreisdirektion unter Angabe der Einfuhrzollstelle im Voraus zur Genehmigung zugestellt werden; diese überweist es der betreffenden Zollstelle für die abgabenfreie Zulassung.
 
-und Kurierverkehr eingehen oder aus einem schweizerischen offenen Zolllager,
-Lager für Massengüter oder Zollfreilager kommen, der Zollstelle zuzuleiten, die dem
-Sitz der empfangenden Organisation am nächsten liegt. Der Antrag auf abgabenfreie
-Veranlagung ist mit einem besonderen Anmeldeformular bei dieser Zollstelle einzureichen.
-2 Auf dem besonderen Anmeldeformular hat die Organisation den Inhalt der Sen-
+<sup>5</sup> Verträgt die Veranlagung einer Sendung, für die das besondere Anmeldeformular fehlt, keinen Aufschub, so kann die Sendung provisorisch veranlagt werden. Es obliegt der empfangenden Organisation, entsprechend den Absätzen 1–4 nachträglich die abgabenfreie Zulassung innert 60 Tagen zu beantragen.
 
-dung anzugeben und den amtlichen Zweck durch die Unterschrift des Chefs der
-Organisation oder seines bevollmächtigten Vertreters und durch den Stempel der
-Organisation zu bescheinigen.
-3 Als Belege sind dem besonderen Anmeldeformular die Transport- und Zolldoku-
+###### Art. 4[^7]
 
-mente, welche die Sendung begleiten, sowie die vom Absender ausgestellten Rechnungen oder der Lieferschein beizugeben.
-4 Für Sendungen mit einer anderen Bestimmung als dem Sitz der Organisation kann
+###### Art. 5[^8] Vereinfachtes Verfahren für Drucksachensendungen
 
-das besondere Anmeldeformular der zuständigen Zollkreisdirektion unter Angabe
-der Einfuhrzollstelle im Voraus zur Genehmigung zugestellt werden; diese überweist es der betreffenden Zollstelle für die abgabenfreie Zulassung.
-5 Verträgt die Veranlagung einer Sendung, für die das besondere Anmeldeformular
-fehlt, keinen Aufschub, so kann die Sendung provisorisch veranlagt werden. Es
-obliegt der empfangenden Organisation, entsprechend den Absätzen 1–4 nachträglich die abgabenfreie Zulassung innert 60 Tagen zu beantragen.
+Im Post- und Kurierverkehr oder als Luftfracht beförderte Sendungen mit Drucksachen, Büchern und Veröffentlichungen, die an internationale Organisationen adressiert und für deren ausschliesslichen Gebrauch bestimmt sind, werden den Empfängern ohne das in Artikel 3 Absatz 2 erwähnte besondere Anmeldeformular zugestellt.
 
-Art. 45
-Art. 56
+## Zweiter Abschnitt: Vorrechte der leitenden und der hohen Beamten
 
-Vereinfachtes Verfahren für Drucksachensendungen
+###### Art. 6 Umfang der Abgabenfreiheit
 
-Im Post- und Kurierverkehr oder als Luftfracht beförderte Sendungen mit Drucksachen, Büchern und Veröffentlichungen, die an internationale Organisationen
-adressiert und für deren ausschliesslichen Gebrauch bestimmt sind, werden den
-Empfängern ohne das in Artikel 3 Absatz 2 erwähnte besondere Anmeldeformular
-zugestellt.
+<sup>1</sup> Die leitenden Beamten und die zu ihrem Haushalt gehörenden Familienmitglieder sind berechtigt, alle Gegenstände, die zu ihrem persönlichen Gebrauch bestimmt sind, abgabenfrei einzuführen. Davon ausgeschlossen sind Baustoffe.
 
-4
-5
-6
+<sup>2</sup>
 
-2
+Die hohen Beamten und die zu ihrem Haushalt gehörenden Familienmitglieder sind berechtigt, folgende für ihren persönlichen Gebrauch bestimmten Gegenstände abgabenfrei einzuführen:
 
-Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-Aufgehoben durch Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, mit Wirkung
-seit 1. Mai 2007 (SR 631.01).
-Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
+- a. Hausrat, neu oder gebraucht, der im Zusammenhang mit ihrer Ersteinrichtung eingeführt wird; diese Erleichterung kann nur einmal und nur innert fünf Jahren seit dem Postenantritt beansprucht werden;
+- b. alle anderen Gegenstände, unter Ausschluss der Baustoffe. Hierunter fallen auch Hausratgegenstände, die einzeln und unabhängig von der Ersteinrichtung gemäss Buchstabe a angeschafft werden.
 
-Zollvorrechte der internationalen Organisationen
+<sup>3</sup> Anspruch auf abgabenfreie Einfuhr von Hausrat besteht nur, wenn der Berechtigte seinen Wohnsitz in der Schweiz hat.
 
-631.145.0
+<sup>4</sup> Nach den Absätzen 1 und 2 abgabenfrei zugelassene Gegenstände dürfen weder entgeltlich noch unentgeltlich in der Schweiz abgetreten werden, ohne vorher die Bewilligung der zuständigen Zolldirektion eingeholt und die Einfuhrabgaben entrichtet zu haben. Die Veräusserung solcher Gegenstände richtet sich nach Artikel 32.
 
-Zweiter Abschnitt:
-Vorrechte der leitenden und der hohen Beamten
-Art. 6
+<sup>5</sup> Die Einfuhr von Motorfahrzeugen und der Bezug von abgabenfreiem Treibstoff richtet sich nach den Artikeln 21, 24 und 27–29.
 
-Umfang der Abgabenfreiheit
+###### Art. 7[^9] Verfahren bei Sendungen
 
-1 Die leitenden Beamten und die zu ihrem Haushalt gehörenden Familienmitglieder
+<sup>1</sup> Unter Vorbehalt der nachfolgenden Bestimmungen ist Artikel 3 auf Sendungen anwendbar, die an die in Artikel 6 genannten Personen adressiert sind.
 
-sind berechtigt, alle Gegenstände, die zu ihrem persönlichen Gebrauch bestimmt
-sind, abgabenfrei einzuführen. Davon ausgeschlossen sind Baustoffe.
-2 Die hohen Beamten und die zu ihrem Haushalt gehörenden Familienmitglieder
+<sup>2</sup> Die Sendungen müssen an die Berechtigten adressiert sein, unter Angabe ihrer dienstlichen Stellung. Diese unterschreiben das besondere Anmeldeformular für die Veranlagung persönlich.
 
-sind berechtigt, folgende für ihren persönlichen Gebrauch bestimmten Gegenstände
-abgabenfrei einzuführen:
-a.
+<sup>3</sup> Für Sendungen, die an hohe Beamte und an die zu ihrem Haushalt gehörenden Familienmitglieder adressiert sind, muss das besondere Anmeldeformular vom Chef der Organisation oder von seinem bevollmächtigten Vertreter beglaubigt und mit dem Stempel der Organisation versehen sein.
 
-Hausrat, neu oder gebraucht, der im Zusammenhang mit ihrer Ersteinrichtung eingeführt wird; diese Erleichterung kann nur einmal und nur innert
-fünf Jahren seit dem Postenantritt beansprucht werden;
+<sup>4</sup>
 
-b.
+Hohe Beamte, die die abgabenfreie Einfuhr von Gegenständen für ihre Ersteinrichtung beanspruchen wollen, haben der zuständigen Zollkreisdirektion vorzulegen:
 
-alle anderen Gegenstände, unter Ausschluss der Baustoffe. Hierunter fallen
-auch Hausratgegenstände, die einzeln und unabhängig von der Ersteinrichtung gemäss Buchstabe a angeschafft werden.
+- a. ein genaues Verzeichnis der einzuführenden Gegenstände in Französisch, Deutsch oder Italienisch;
+- b. einen Antrag auf einem besonderen Anmeldeformular, das vom Berechtigten unterschrieben, vom Chef der Organisation oder von seinem bevollmächtigten Vertreter beglaubigt und mit dem Stempel der Organisation versehen ist.
 
-3 Anspruch auf abgabenfreie Einfuhr von Hausrat besteht nur, wenn der Berechtigte
+<sup>5</sup> Nachsendungen von Hausrat sind bei der Einfuhr der ersten Sendung oder innerhalb der folgenden zwei Monate mit einem besonderen und detaillierten Verzeichnis (Reserveliste) anzumelden. Sie sind innert Jahresfrist seit Veranlagung der ersten Sendung einzuführen.
 
-seinen Wohnsitz in der Schweiz hat.
-4 Nach den Absätzen 1 und 2 abgabenfrei zugelassene Gegenstände dürfen weder
+<sup>6</sup> Das Recht auf Beschau nach Artikel 36 des Zollgesetzes vom 18. März 2005 bleibt vorbehalten.
 
-entgeltlich noch unentgeltlich in der Schweiz abgetreten werden, ohne vorher die
-Bewilligung der zuständigen Zolldirektion eingeholt und die Einfuhrabgaben entrichtet zu haben. Die Veräusserung solcher Gegenstände richtet sich nach Artikel 32.
-5 Die Einfuhr von Motorfahrzeugen und der Bezug von abgabenfreiem Treibstoff
+###### Art. 8 Verfahren im Reiseverkehr[^10]
 
-richtet sich nach den Artikeln 21, 24 und 27–29.
-Art. 77
+<sup>1</sup>
 
-Verfahren bei Sendungen
+Bei der Einfuhr von Gegenständen durch folgende Personen im Reiseverkehr gilt folgendes Verfahren:
 
-1 Unter Vorbehalt der nachfolgenden Bestimmungen ist Artikel 3 auf Sendungen
+- a. leitende Beamte der internationalen Organisationen und zu ihrem Haushalt gehörende Familienmitglieder: Die Abgabenfreiheit wird für alle Gegenstände auf blosse mündliche Anmeldung hin zugestanden;
+- b. hohe Beamte der internationalen Organisationen und zu ihrem Haushalt gehörende Familienmitglieder: Gegenstände, die gestützt auf die allgemeinen Bestimmungen der Zollgesetzgebung nicht abgabenfrei zugelassen werden können, sind provisorisch zu veranlagen oder im Transitverfahren nach einer zuständigen Zollstelle zu veranlagen. Die Einfuhrabgaben sind zu hinterlegen. Die Abgabenbefreiung wird gewährt, sofern der Berechtigte das besondere Anmeldeformular unterschrieben und mit dem Sichtvermerk des Chefs oder seines bevollmächtigten Stellvertreters sowie mit dem Stempel der Organisation versehen der zuständigen Zollstelle vorgelegt hat.[^11]
 
-anwendbar, die an die in Artikel 6 genannten Personen adressiert sind.
-2 Die Sendungen müssen an die Berechtigten adressiert sein, unter Angabe ihrer
+<sup>2</sup> In Fällen, in denen Berechtigte nach Absatz 1 Buchstabe b im Voraus wissen, dass sie auf ihrer Reise bestimmte Gegenstände kaufen werden, kann das ausgefüllte, unterschriebene und beglaubigte besondere Anmeldeformular der zuständigen Zollkreisdirektion vor Antritt der Reise zur Genehmigung vorgelegt werden. Dieses besondere Anmeldeformular hat der Berechtigte dann anlässlich der Einfuhr der Gegenstände der Zollstelle abzugeben.[^12]
 
-dienstlichen Stellung. Diese unterschreiben das besondere Anmeldeformular für die
-Veranlagung persönlich.
-3 Für Sendungen, die an hohe Beamte und an die zu ihrem Haushalt gehörenden
+<sup>3</sup> Für Nahrungsmittel des täglichen Bedarfs, die über eine Zollstelle der französisch-genferischen Grenzregion eingeführt werden, kann die Abgabenbefreiung in einem vereinfachten Verfahren beansprucht werden.[^13]
 
-Familienmitglieder adressiert sind, muss das besondere Anmeldeformular vom Chef
-der Organisation oder von seinem bevollmächtigten Vertreter beglaubigt und mit
-dem Stempel der Organisation versehen sein.
+<sup>4</sup> Bei der Einfuhr von Gegenständen durch einen Beauftragten der unter Absatz 1 genannten Personen (Chauffeur usw.), erfolgt die Zollbehandlung nach den Absätzen 1 Buchstabe b, 2 und 3.
 
-7
+<sup>5</sup> Die leitenden und die hohen Beamten sowie die zu ihrem Haushalt gehörenden Familienmitglieder sind von der Kontrolle ihres persönlichen Gepäcks befreit, sofern nicht triftige Gründe vermuten lassen, dass es Gegenstände enthält, die nicht für den amtlichen oder für den persönlichen Gebrauch bestimmt sind oder deren Ein- oder Ausfuhr nach der Bundesgesetzgebung verboten ist.
 
-Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
+<sup>6</sup> Die in den Absätzen 1–5 erwähnten Erleichterungen werden nur gewährt, wenn die einreisende Person ihren Ausweis des Eidgenössischen Departements für auswärtige Angelegenheiten vorweist.
 
-3
+## Dritter Abschnitt: Vorrechte der übrigen Beamten
 
-631.145.0
+###### Art. 9 Umfang der Abgabenfreiheit
 
-Grundlagen der Zollerhebung
+<sup>1</sup> Beamte ausländischer Nationalität, die ihren Wohnsitz nach der Schweiz verlegen, sind vorbehältlich des Artikels 11 berechtigt, anlässlich ihrer Ersteinrichtung neues oder gebrauchtes Übersiedlungsgut sowie Lebensmittel, alkoholische Getränke und Tabakwaren für ihren persönlichen Gebrauch abgabenfrei einzuführen. Diese Erleichterung kann nur einmal beansprucht werden, es sei denn, der Beamte kehre nach einer Abwesenheit von mindestens drei Jahren in die Schweiz zurück.
 
-4 Hohe Beamte, die die abgabenfreie Einfuhr von Gegenständen für ihre Ersteinrich-
+<sup>2</sup> Bei einer amtlichen Versetzung eines Beamten vom Ausland in die Schweiz kann die Frist von drei Jahren auf Gesuch der betreffenden Organisation hin durch die zuständige Zolldirektion gekürzt werden.
 
-tung beanspruchen wollen, haben der zuständigen Zollkreisdirektion vorzulegen:
-a.
+<sup>3</sup> Die Abgabenbefreiung ist auf die Mengen beschränkt, die den üblichen Bedarf des Beamten und der zu seinem Haushalt gehörenden Familienmitglieder nicht übersteigen.
 
-ein genaues Verzeichnis der einzuführenden Gegenstände in Französisch,
-Deutsch oder Italienisch;
+<sup>4</sup> Die abgabenfrei zugelassenen Gegenstände dürfen weder entgeltlich noch unentgeltlich in der Schweiz abgetreten werden, ohne vorher die Bewilligung der zuständigen Zolldirektion eingeholt und die Einfuhrabgaben entrichtet zu haben. Die Veräusserung solcher Gegenstände richtet sich nach Artikel 32.
 
-b.
+<sup>5</sup> Die Einfuhr von Motorfahrzeugen richtet sich nach den Artikeln 23–25 und 27.
 
-einen Antrag auf einem besonderen Anmeldeformular, das vom Berechtigten
-unterschrieben, vom Chef der Organisation oder von seinem bevollmächtigten Vertreter beglaubigt und mit dem Stempel der Organisation versehen ist.
+###### Art. 10 Verfahren
 
-5 Nachsendungen von Hausrat sind bei der Einfuhr der ersten Sendung oder inner-
+<sup>1</sup> Die Abgabenfreiheit ist vom Berechtigten über die Organisation, der er angehört, innert fünf Jahren seit seinem Postenantritt zu beantragen. Die Einfuhr hat innert der gleichen Frist zu erfolgen.
 
-halb der folgenden zwei Monate mit einem besonderen und detaillierten Verzeichnis
-(Reserveliste) anzumelden. Sie sind innert Jahresfrist seit Veranlagung der ersten
-Sendung einzuführen.
-6 Das Recht auf Beschau nach Artikel 36 des Zollgesetzes vom 18. März 2005 bleibt
+<sup>2</sup> Der Antrag auf Abgabenbefreiung ist bei der zuständigen Zolldirektion einzureichen. Das Vorgehen richtet sich nach Artikel 7 Absatz 4.
 
-vorbehalten.
-Art. 8
+<sup>3</sup> Nachsendungen sind bei der Einfuhr der ersten Sendung oder innert der folgenden zwei Monate mit einem besonderen und detaillierten Verzeichnis (Reserveliste) anzumelden. Sie sind innert Jahresfrist seit Veranlagung der ersten Sendung einzuführen. Lebensmittel, alkoholische Getränke und Tabakwaren sind von der Reserveliste ausgeschlossen.[^14]
 
-Verfahren im Reiseverkehr8
+<sup>4</sup> Das Recht auf Beschau nach Artikel 36 des Zollgesetzes vom 18. März 2005 bleibt vorbehalten. Will die Zollstelle die Sendung beschauen und wünscht der Empfänger, dass dies in seinem Domizil geschieht, hat er die hiefür vorgesehene Gebühr zu entrichten.[^15]
 
-1 Bei der Einfuhr von Gegenständen durch folgende Personen im Reiseverkehr gilt
+## Vierter Abschnitt: Vorrechte des vorübergehend bei internationalen Organisationen<br>angestellten Personals
 
-folgendes Verfahren:
-a.
+###### Art. 11 Zollbehandlung des Übersiedlungsgutes
 
-leitende Beamte der internationalen Organisationen und zu ihrem Haushalt
-gehörende Familienmitglieder: Die Abgabenfreiheit wird für alle Gegenstände auf blosse mündliche Anmeldung hin zugestanden;
+<sup>1</sup> Vorübergehend angestellte Personen können das Übersiedlungsgut, welches für ihren persönlichen Gebrauch oder für den Gebrauch der zu ihrem Haushalt gehörenden Familienmitglieder bestimmt ist, im Zollverfahren der vorübergehenden Verwendung und unter Sicherstellung der Einfuhrabgaben einführen.[^16]
 
-b.
+<sup>2</sup> Die Interessenten haben der Zollstelle in zweifacher Ausfertigung in französischer, deutscher, italienischer oder englischer Sprache ein Verzeichnis mit den einzuführenden Gegenständen vorzulegen.[^17]
 
-hohe Beamte der internationalen Organisationen und zu ihrem Haushalt
-gehörende Familienmitglieder: Gegenstände, die gestützt auf die allgemeinen Bestimmungen der Zollgesetzgebung nicht abgabenfrei zugelassen werden können, sind provisorisch zu veranlagen oder im Transitverfahren nach
-einer zuständigen Zollstelle zu veranlagen. Die Einfuhrabgaben sind zu hinterlegen. Die Abgabenbefreiung wird gewährt, sofern der Berechtigte das
-besondere Anmeldeformular unterschrieben und mit dem Sichtvermerk des
-Chefs oder seines bevollmächtigten Stellvertreters sowie mit dem Stempel
-der Organisation versehen der zuständigen Zollstelle vorgelegt hat.9
+<sup>3</sup> Diese Erleichterung wird unter dem Vorbehalt gewährt, dass die Gegenstände am Ende des Aufenthalts wieder ausgeführt werden.
 
-2 In Fällen, in denen Berechtigte nach Absatz 1 Buchstabe b im Voraus wissen, dass
+<sup>4</sup> Verlegt die Person ihren Wohnsitz in die Schweiz, so kann sie die Gegenstände, die sie mindestens sechs Monate im Ausland benutzt hat und die sie persönlich weiterbenutzen wird, abgabenfrei einführen.
 
-sie auf ihrer Reise bestimmte Gegenstände kaufen werden, kann das ausgefüllte,
-unterschriebene und beglaubigte besondere Anmeldeformular der zuständigen
-Zollkreisdirektion vor Antritt der Reise zur Genehmigung vorgelegt werden. Dieses
-besondere Anmeldeformular hat der Berechtigte dann anlässlich der Einfuhr der
-Gegenstände der Zollstelle abzugeben.10
+<sup>5</sup> Die Einfuhr von Motorfahrzeugen richtet sich nach Artikel 26.
 
-8
-9
-10
+## Fünfter Abschnitt: Vorrechte der ständigen Missionen oder anderen Vertretungen bei zwischenstaatlichen Organisationen[^18] bei internationalen Organisationen mit Sitz in der Schweiz
 
-4
+###### Art. 12 Vorrechte der ständigen Missionen oder anderen Vertretungen bei zwischenstaatlichen Organisationen
 
-Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
+<sup>1</sup> Die ständigen Missionen oder anderen Vertretungen bei zwischenstaatlichen Organisationen bei den internationalen Organisationen sind berechtigt, Gegenstände, die für ihren amtlichen Gebrauch bestimmt sind, abgabenfrei einzuführen.
 
-Zollvorrechte der internationalen Organisationen
+<sup>2</sup> Diese Erleichterungen werden nur gewährt, wenn die Artikel 1–5 eingehalten werden.
 
-631.145.0
+###### Art. 13 Persönliche Vorrechte
 
-3 Für Nahrungsmittel des täglichen Bedarfs, die über eine Zollstelle der französisch-
+<sup>1</sup> Den Chefs der ständigen Missionen oder anderen Vertretungen bei zwischenstaatlichen Organisationen und den zu ihrem Haushalt gehörenden Familienmitgliedern werden die Erleichterungen gewährt, die den leitenden Beamten der internationalen Organisationen zustehen (Art. 6 Abs. 1 und 8 Abs. 1 Bst. a, 4 und 5).
 
-genferischen Grenzregion eingeführt werden, kann die Abgabenbefreiung in einem
-vereinfachten Verfahren beansprucht werden.11
-4 Bei der Einfuhr von Gegenständen durch einen Beauftragten der unter Absatz 1
+<sup>2</sup> Den Mitgliedern des diplomatischen Personals der ständigen Missionen oder anderen Vertretungen bei zwischenstaatlichen Organisationen und den zu ihrem Haushalt gehörenden Familienmitgliedern werden die Erleichterungen gewährt, die den hohen Beamten der internationalen Organisationen zustehen (Art. 6 Abs. 2 und 8 Abs. 1 Bst. b und 2–5).
 
-genannten Personen (Chauffeur usw.), erfolgt die Zollbehandlung nach den Absätzen 1 Buchstabe b, 2 und 3.
-5 Die leitenden und die hohen Beamten sowie die zu ihrem Haushalt gehörenden
+<sup>3</sup> Den Mitgliedern des Verwaltungs- und technischen Personals und den Mitgliedern des dienstlichen Hauspersonals werden die Erleichterungen gewährt, die in Artikel 9 vorgesehen sind.
 
-Familienmitglieder sind von der Kontrolle ihres persönlichen Gepäcks befreit, sofern
-nicht triftige Gründe vermuten lassen, dass es Gegenstände enthält, die nicht für den
-amtlichen oder für den persönlichen Gebrauch bestimmt sind oder deren Ein- oder
-Ausfuhr nach der Bundesgesetzgebung verboten ist.
-6 Die in den Absätzen 1–5 erwähnten Erleichterungen werden nur gewährt, wenn die
+<sup>4</sup> Das Verfahren richtet sich nach den Artikeln 7, 8 und 10.
 
-einreisende Person ihren Ausweis des Eidgenössischen Departements für auswärtige
-Angelegenheiten vorweist.
+<sup>5</sup> Auf Mitglieder der ständigen Missionen oder anderen Vertretungen bei zwischenstaatlichen Organisationen, die neben ihrer amtlichen Tätigkeit eine auf persönlichen Gewinn gerichtete berufliche oder gewerbliche Tätigkeit ausüben, sind Vorrechte, welche diese Verordnung vorsieht, im Zusammenhang mit dieser Tätigkeit nicht anwendbar.
 
-Dritter Abschnitt:
-Vorrechte der übrigen Beamten
-Art. 9
+## Sechster Abschnitt: Vorrechte der Delegationen und der Beobachterdelegationen
 
-Umfang der Abgabenfreiheit
+###### Art. 14 Amtliches Büromaterial
 
-1 Beamte ausländischer Nationalität, die ihren Wohnsitz nach der Schweiz verlegen,
+<sup>1</sup> Büromaterial, Formulare und Veröffentlichungen zu amtlichen Zwecken werden abgabenfrei zugelassen, wenn der Einfuhrzollstelle eine vom Delegationschef unterschriebene Verwendungserklärung vorgelegt und das nicht verwendete Material wieder ausgeführt oder veranlagt wird.[^19]
 
-sind vorbehältlich des Artikels 11 berechtigt, anlässlich ihrer Ersteinrichtung neues
-oder gebrauchtes Übersiedlungsgut sowie Lebensmittel, alkoholische Getränke und
-Tabakwaren für ihren persönlichen Gebrauch abgabenfrei einzuführen. Diese Erleichterung kann nur einmal beansprucht werden, es sei denn, der Beamte kehre
-nach einer Abwesenheit von mindestens drei Jahren in die Schweiz zurück.
-2 Bei einer amtlichen Versetzung eines Beamten vom Ausland in die Schweiz kann
+<sup>2</sup> Möbel, Büromaschinen und andere Gegenstände wie Filme, Diapositive, Rundfunk- und Fernsehgeräte usw., die für den amtlichen Gebrauch bestimmt sind, werden im Verfahren der vorübergehenden Verwendung und unter Sicherstellung der Einfuhrabgaben veranlagt, wenn der Einfuhrzollstelle eine vom Delegationschef unterschriebene Verwendungserklärung vorgelegt wird.[^20]
 
-die Frist von drei Jahren auf Gesuch der betreffenden Organisation hin durch die
-zuständige Zolldirektion gekürzt werden.
-3 Die Abgabenbefreiung ist auf die Mengen beschränkt, die den üblichen Bedarf des
+###### Art. 15 Persönliche Vorrechte
 
-Beamten und der zu seinem Haushalt gehörenden Familienmitglieder nicht übersteigen.
-4 Die abgabenfrei zugelassenen Gegenstände dürfen weder entgeltlich noch unent-
+<sup>1</sup> Vorsitzenden von Konferenzen und Versammlungen werden auf Antrag der internationalen Organisationen an die zuständige Zolldirektion für die Dauer der Konferenz bzw. Versammlung die Erleichterungen gewährt, die den leitenden Beamten zustehen (Art. 6 Abs. 1 und 8 Abs. 1 Bst. a, 4 und 5).
 
-geltlich in der Schweiz abgetreten werden, ohne vorher die Bewilligung der zuständigen Zolldirektion eingeholt und die Einfuhrabgaben entrichtet zu haben. Die Veräusserung solcher Gegenstände richtet sich nach Artikel 32.
-5 Die Einfuhr von Motorfahrzeugen richtet sich nach den Artikeln 23–25 und 27.
+<sup>2</sup> Den Delegationschefs werden für die Dauer der Konferenz oder Versammlung, an der sie teilnehmen, die gleichen Vorrechte eingeräumt.
 
-11
+<sup>3</sup> Delegierte von Mitgliedstaaten und Beobachter-Delegierte, deren Rang dem eines diplomatischen Vertreters gleichwertig ist, sind berechtigt, die in ihrem persönlichen Gepäck befindlichen Gegenstände und die für ihren persönlichen Bedarf oder für offizielle Empfänge bestimmten alkoholischen Getränke und Tabakwaren abgabenfrei einzuführen, wenn sie in der Schweiz an einer Konferenz oder Versammlung teilnehmen. Sie sind von der Kontrolle ihres persönlichen Gepäcks befreit. Diese Personen sind ebenfalls berechtigt, Treibstoff abgabenfrei zu beziehen (Art. 28 und 29).
 
-Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
+<sup>4</sup> Mitglieder des Verwaltungs- und technischen Personals haben keine Vorrechte; die Kontrolle ihres persönlichen Gepäcks wird jedoch auf das Notwendigste beschränkt.
 
-5
+## Siebenter Abschnitt: Vorrechte der mit Missionen internationaler Organisationen<br>betrauten Experten
 
-631.145.0
-Art. 10
+###### Art. 16
 
-Grundlagen der Zollerhebung
+<sup>1</sup> Mit Aufträgen internationaler Organisationen betraute Experten sind berechtigt, die in ihrem persönlichen Gepäck befindlichen Gegenstände abgabenfrei einzuführen. Sie sind von der Kontrolle ihres persönlichen Gepäcks befreit.
 
-Verfahren
+<sup>2</sup> Mit Aufträgen internationaler Organisationen betraute Experten, die einen diplomatischen Rang haben, sind ausserdem berechtigt, Treibstoff abgabenfrei zu beziehen (Art. 28 und 29).
 
-1 Die Abgabenfreiheit ist vom Berechtigten über die Organisation, der er angehört,
+# Zweites Kapitel: Internationale Organisationen mit Sitz im Ausland
 
-innert fünf Jahren seit seinem Postenantritt zu beantragen. Die Einfuhr hat innert der
-gleichen Frist zu erfolgen.
-2 Der Antrag auf Abgabenbefreiung ist bei der zuständigen Zolldirektion einzu-
-
-reichen. Das Vorgehen richtet sich nach Artikel 7 Absatz 4.
-3 Nachsendungen sind bei der Einfuhr der ersten Sendung oder innert der folgenden
-
-zwei Monate mit einem besonderen und detaillierten Verzeichnis (Reserveliste)
-anzumelden. Sie sind innert Jahresfrist seit Veranlagung der ersten Sendung einzuführen. Lebensmittel, alkoholische Getränke und Tabakwaren sind von der Reserveliste ausgeschlossen.12
-4 Das Recht auf Beschau nach Artikel 36 des Zollgesetzes vom 18. März 2005 bleibt
-
-vorbehalten. Will die Zollstelle die Sendung beschauen und wünscht der Empfänger,
-dass dies in seinem Domizil geschieht, hat er die hiefür vorgesehene Gebühr zu
-entrichten.13
-
-Vierter Abschnitt:
-Vorrechte des vorübergehend bei internationalen Organisationen
-angestellten Personals
-Art. 11
-
-Zollbehandlung des Übersiedlungsgutes
-
-1 Vorübergehend angestellte Personen können das Übersiedlungsgut, welches für
-
-ihren persönlichen Gebrauch oder für den Gebrauch der zu ihrem Haushalt gehörenden Familienmitglieder bestimmt ist, im Zollverfahren der vorübergehenden Verwendung und unter Sicherstellung der Einfuhrabgaben einführen.14
-2 Die Interessenten haben der Zollstelle in zweifacher Ausfertigung in französischer,
-
-deutscher, italienischer oder englischer Sprache ein Verzeichnis mit den einzuführenden Gegenständen vorzulegen.15
-3 Diese Erleichterung wird unter dem Vorbehalt gewährt, dass die Gegenstände am
-
-Ende des Aufenthalts wieder ausgeführt werden.
-4 Verlegt die Person ihren Wohnsitz in die Schweiz, so kann sie die Gegenstände,
-
-die sie mindestens sechs Monate im Ausland benutzt hat und die sie persönlich
-weiterbenutzen wird, abgabenfrei einführen.
-5 Die Einfuhr von Motorfahrzeugen richtet sich nach Artikel 26.
-
-12
-13
-14
-15
-
-6
-
-Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-
-Zollvorrechte der internationalen Organisationen
-
-631.145.0
-
-Fünfter Abschnitt:
-Vorrechte der ständigen Missionen bei internationalen Organisationen
-mit Sitz in der Schweiz
-Art. 12
-
-Vorrechte der ständigen Missionen
-
-1 Die ständigen Missionen bei den internationalen Organisationen sind berechtigt,
-
-Gegenstände, die für ihren amtlichen Gebrauch bestimmt sind, abgabenfrei einzuführen.
-2 Diese Erleichterungen werden nur gewährt, wenn die Artikel 1–5 eingehalten wer-
-
-den.
-Art. 13
-
-Persönliche Vorrechte
-
-1 Den Chefs der ständigen Missionen und den zu ihrem Haushalt gehörenden Fami-
-
-lienmitgliedern werden die Erleichterungen gewährt, die den leitenden Beamten der
-internationalen Organisationen zustehen (Art. 6 Abs. 1 und 8 Abs. 1 Bst. a, 4 und 5).
-2 Den Mitgliedern des diplomatischen Personals der ständigen Missionen und den zu
-
-ihrem Haushalt gehörenden Familienmitgliedern werden die Erleichterungen gewährt, die den hohen Beamten der internationalen Organisationen zustehen (Art. 6
-Abs. 2 und 8 Abs. 1 Bst. b und 2–5).
-3 Den Mitgliedern des Verwaltungs- und technischen Personals und den Mitgliedern
-
-des dienstlichen Hauspersonals werden die Erleichterungen gewährt, die in Artikel 9
-vorgesehen sind.
-4 Das Verfahren richtet sich nach den Artikeln 7, 8 und 10.
-5 Auf Mitglieder der ständigen Missionen, die neben ihrer amtlichen Tätigkeit eine
-
-auf persönlichen Gewinn gerichtete berufliche oder gewerbliche Tätigkeit ausüben,
-sind Vorrechte, welche diese Verordnung vorsieht, im Zusammenhang mit dieser
-Tätigkeit nicht anwendbar.
-
-Sechster Abschnitt:
-Vorrechte der Delegationen und der Beobachterdelegationen
-Art. 14
-
-Amtliches Büromaterial
-
-1 Büromaterial, Formulare und Veröffentlichungen zu amtlichen Zwecken werden
-
-abgabenfrei zugelassen, wenn der Einfuhrzollstelle eine vom Delegationschef unterschriebene Verwendungserklärung vorgelegt und das nicht verwendete Material
-wieder ausgeführt oder veranlagt wird.16
-
-16
-
-Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-
-7
-
-631.145.0
-
-Grundlagen der Zollerhebung
-
-2 Möbel, Büromaschinen und andere Gegenstände wie Filme, Diapositive, Rund-
-
-funk- und Fernsehgeräte usw., die für den amtlichen Gebrauch bestimmt sind, werden im Verfahren der vorübergehenden Verwendung und unter Sicherstellung der
-Einfuhrabgaben veranlagt, wenn der Einfuhrzollstelle eine vom Delegationschef
-unterschriebene Verwendungserklärung vorgelegt wird.17
-Art. 15
-
-Persönliche Vorrechte
-
-1 Vorsitzenden von Konferenzen und Versammlungen werden auf Antrag der inter-
-
-nationalen Organisationen an die zuständige Zolldirektion für die Dauer der Konferenz bzw. Versammlung die Erleichterungen gewährt, die den leitenden Beamten zustehen (Art. 6 Abs. 1 und 8 Abs. 1 Bst. a, 4 und 5).
-2 Den Delegationschefs werden für die Dauer der Konferenz oder Versammlung, an
-
-der sie teilnehmen, die gleichen Vorrechte eingeräumt.
-3 Delegierte von Mitgliedstaaten und Beobachter-Delegierte, deren Rang dem eines
-
-diplomatischen Vertreters gleichwertig ist, sind berechtigt, die in ihrem persönlichen
-Gepäck befindlichen Gegenstände und die für ihren persönlichen Bedarf oder für
-offizielle Empfänge bestimmten alkoholischen Getränke und Tabakwaren abgabenfrei einzuführen, wenn sie in der Schweiz an einer Konferenz oder Versammlung teilnehmen. Sie sind von der Kontrolle ihres persönlichen Gepäcks befreit.
-Diese Personen sind ebenfalls berechtigt, Treibstoff abgabenfrei zu beziehen (Art.
-28 und 29).
-4 Mitglieder des Verwaltungs- und technischen Personals haben keine Vorrechte; die
-
-Kontrolle ihres persönlichen Gepäcks wird jedoch auf das Notwendigste beschränkt.
-
-Siebenter Abschnitt:
-Vorrechte der mit Missionen internationaler Organisationen
-betrauten Experten
-Art. 16
-1 Mit Aufträgen internationaler Organisationen betraute Experten sind berechtigt, die
-
-in ihrem persönlichen Gepäck befindlichen Gegenstände abgabenfrei einzuführen.
-Sie sind von der Kontrolle ihres persönlichen Gepäcks befreit.
-2 Mit Aufträgen internationaler Organisationen betraute Experten, die einen diplo-
-
-matischen Rang haben, sind ausserdem berechtigt, Treibstoff abgabenfrei zu beziehen (Art. 28 und 29).
-
-17
-
-8
-
-Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-
-Zollvorrechte der internationalen Organisationen
-
-631.145.0
-
-Zweites Kapitel:
-Internationale Organisationen mit Sitz im Ausland
-Art. 17
-
-Amtliches Büromaterial
+###### Art. 17 Amtliches Büromaterial
 
 Es gilt Artikel 14.
-Art. 18
 
-Persönliche Vorrechte
+###### Art. 18 Persönliche Vorrechte
 
-1 Leitende Beamte, die in Ausübung ihrer dienstlichen Tätigkeit in die Schweiz
+<sup>1</sup> Leitende Beamte, die in Ausübung ihrer dienstlichen Tätigkeit in die Schweiz kommen, sind berechtigt, alle Gegenstände abgabenfrei einzuführen. Sie sind von der Kontrolle ihres persönlichen Gepäcks befreit.
 
-kommen, sind berechtigt, alle Gegenstände abgabenfrei einzuführen. Sie sind von
-der Kontrolle ihres persönlichen Gepäcks befreit.
-2 Vorsitzenden von Konferenzen und Versammlungen werden auf Antrag der inter-
+<sup>2</sup> Vorsitzenden von Konferenzen und Versammlungen werden auf Antrag der internationalen Organisationen an die zuständige Zolldirektion für die Dauer der Konferenz bzw. Versammlung dieselben Erleichterungen zugestanden.
 
-nationalen Organisationen an die zuständige Zolldirektion für die Dauer der Konferenz bzw. Versammlung dieselben Erleichterungen zugestanden.
-3 Hohe Beamte, die in Ausübung ihrer dienstlichen Tätigkeit in die Schweiz kom-
+<sup>3</sup> Hohe Beamte, die in Ausübung ihrer dienstlichen Tätigkeit in die Schweiz kommen, sind berechtigt, die in ihrem persönlichen Gepäck befindlichen Waren und die für ihren persönlichen Bedarf oder für offizielle Empfänge bestimmten alkoholischen Getränke und Tabakwaren abgabenfrei einzuführen. Sie sind von der Kontrolle ihres persönlichen Gepäcks befreit. Diese Personen sind ebenfalls berechtigt, Treibstoff abgabenfrei zu beziehen (Art. 28 und 29).
 
-men, sind berechtigt, die in ihrem persönlichen Gepäck befindlichen Waren und die
-für ihren persönlichen Bedarf oder für offizielle Empfänge bestimmten alkoholischen Getränke und Tabakwaren abgabenfrei einzuführen. Sie sind von der Kontrolle ihres persönlichen Gepäcks befreit. Diese Personen sind ebenfalls berechtigt,
-Treibstoff abgabenfrei zu beziehen (Art. 28 und 29).
-4 Die übrigen Beamten haben keine Vorrechte; die Kontrolle ihres persönlichen
+<sup>4</sup> Die übrigen Beamten haben keine Vorrechte; die Kontrolle ihres persönlichen Gepäcks wird jedoch auf das Notwendigste beschränkt.
 
-Gepäcks wird jedoch auf das Notwendigste beschränkt.
-5 Delegierte von Mitgliedstaaten und Beobachter-Delegierte, die in der Schweiz an
+<sup>5</sup> Delegierte von Mitgliedstaaten und Beobachter-Delegierte, die in der Schweiz an einer Konferenz oder Versammlung teilnehmen und deren Rang dem eines diplomatischen Vertreters gleichwertig ist, sind berechtigt, die in ihrem persönlichen Gepäck befindlichen Gegenstände und die für ihren persönlichen Bedarf oder für offizielle Empfänge bestimmten alkoholischen Getränke und Tabakwaren abgabenfrei einzuführen. Sie sind von der Kontrolle ihres persönlichen Gepäcks befreit. Diese Personen sind ebenfalls berechtigt, Treibstoff abgabenfrei zu beziehen (Art. 28 und 29).
 
-einer Konferenz oder Versammlung teilnehmen und deren Rang dem eines diplomatischen Vertreters gleichwertig ist, sind berechtigt, die in ihrem persönlichen
-Gepäck befindlichen Gegenstände und die für ihren persönlichen Bedarf oder für
-offizielle Empfänge bestimmten alkoholischen Getränke und Tabakwaren abgabenfrei einzuführen. Sie sind von der Kontrolle ihres persönlichen Gepäcks befreit.
-Diese Personen sind ebenfalls berechtigt, Treibstoff abgabenfrei zu beziehen
-(Art. 28 und 29).
-6 Mitglieder des Verwaltungs- und technischen Personals haben keine Vorrechte; die
+<sup>6</sup> Mitglieder des Verwaltungs- und technischen Personals haben keine Vorrechte; die Kontrolle ihres persönlichen Gepäcks wird jedoch auf das Notwendigste beschränkt.
 
-Kontrolle ihres persönlichen Gepäcks wird jedoch auf das Notwendigste beschränkt.
-7 Mit Missionen der internationalen Organisationen betraute Experten sind berech-
+<sup>7</sup> Mit Missionen der internationalen Organisationen betraute Experten sind berechtigt, die in ihrem persönlichen Gepäck befindlichen Gegenstände abgabenfrei einzuführen. Sie sind von der Kontrolle ihres persönlichen Gepäcks befreit.
 
-tigt, die in ihrem persönlichen Gepäck befindlichen Gegenstände abgabenfrei einzuführen. Sie sind von der Kontrolle ihres persönlichen Gepäcks befreit.
-8 Mit Missionen der internationalen Organisationen betraute Experten, die einen
-diplomatischen Rang haben, sind ausserdem berechtigt, Treibstoff abgabenfrei zu
-beziehen (Art. 28 und 29).
+<sup>8</sup> Mit Missionen der internationalen Organisationen betraute Experten, die einen diplomatischen Rang haben, sind ausserdem berechtigt, Treibstoff abgabenfrei zu beziehen (Art. 28 und 29).
 
-9
+###### Art. 18a[^21] Internationale Konferenzen
 
-631.145.0
+Unter Vorbehalt besonderer Bestimmungen aus völkerrechtlichen Verträgen, bei denen die Schweiz Partei ist, finden die Artikel 17 und 18 analog auf internationale Konferenzen nach Artikel 2 Absatz 1 Buchstabe h des Gaststaatgesetzes vom 22. Juni 2007[^22] Anwendung.
 
-Grundlagen der Zollerhebung
+# Drittes Kapitel: Sondermissionen fremder Staaten
 
-Drittes Kapitel:
-Sondermissionen fremder Staaten
-Art. 1918
+###### Art. 19[^23] Amtliches Büromaterial
 
-Amtliches Büromaterial
+<sup>1</sup> Büromaterial, Formulare und Veröffentlichungen für den amtlichen Gebrauch werden abgabenfrei zugelassen, wenn der Einfuhrzollstelle eine vom Chef der Sondermission unterschriebene Verwendungserklärung vorgelegt und das nicht verwendete Material wieder ausgeführt oder veranlagt wird.
 
-1 Büromaterial,
+<sup>2</sup> Möbel, Büromaschinen und andere Gegenstände wie Filme, Diapositive, Rundfunk- und Fernsehgeräte usw., die für den amtlichen Gebrauch bestimmt sind, werden im Verfahren der vorübergehenden Verwendung und unter Sicherstellung der Einfuhrabgaben veranlagt, wenn der Einfuhrzollstelle eine vom Chef der Sondermission unterschriebene Verwendungserklärung vorgelegt wird.
 
-Formulare und Veröffentlichungen für den amtlichen Gebrauch
-werden abgabenfrei zugelassen, wenn der Einfuhrzollstelle eine vom Chef der
-Sondermission unterschriebene Verwendungserklärung vorgelegt und das nicht
-verwendete Material wieder ausgeführt oder veranlagt wird.
+###### Art. 20 Persönliche Vorrechte
 
-2 Möbel, Büromaschinen und andere Gegenstände wie Filme, Diapositive, Rund-
+<sup>1</sup> Den Chefs der Sondermissionen werden für die Dauer der Konferenz oder Versammlung die Erleichterungen gewährt, die den leitenden Beamten zustehen (Art. 6 Abs. 1 und 8 Abs. 1 Bst. a, 4 und 5).
 
-funk- und Fernsehgeräte usw., die für den amtlichen Gebrauch bestimmt sind, werden im Verfahren der vorübergehenden Verwendung und unter Sicherstellung der
-Einfuhrabgaben veranlagt, wenn der Einfuhrzollstelle eine vom Chef der Sondermission unterschriebene Verwendungserklärung vorgelegt wird.
-Art. 20
+<sup>2</sup> Mitglieder von Sondermissionen, deren Rang dem eines diplomatischen Vertreters gleichwertig ist, sind berechtigt, die in ihrem persönlichen Gepäck befindlichen Gegenstände und die für ihren persönlichen Bedarf oder für offizielle Empfänge bestimmten alkoholischen Getränke und Tabakwaren abgabenfrei einzuführen. Sie sind von der Kontrolle ihres persönlichen Gepäcks befreit. Diese Personen sind ebenfalls berechtigt, Treibstoff abgabenfrei zu beziehen (Art. 28 und 29).
 
-Persönliche Vorrechte
+<sup>3</sup> Mitglieder des Verwaltungs- und technischen Personals haben keine Vorrechte; die Kontrolle ihres Gepäcks wird jedoch auf das Notwendigste beschränkt.
 
-1 Den Chefs der Sondermissionen werden für die Dauer der Konferenz oder Ver-
+# Viertes Kapitel: Bestimmungen über die Motorfahrzeuge und den Kauf <br>von abgabenfreiem Treibstoff
 
-sammlung die Erleichterungen gewährt, die den leitenden Beamten zustehen (Art. 6
-Abs. 1 und 8 Abs. 1 Bst. a, 4 und 5).
-2 Mitglieder von Sondermissionen, deren Rang dem eines diplomatischen Vertreters
+## Erster Abschnitt: Motorfahrzeuge
 
-gleichwertig ist, sind berechtigt, die in ihrem persönlichen Gepäck befindlichen
-Gegenstände und die für ihren persönlichen Bedarf oder für offizielle Empfänge bestimmten alkoholischen Getränke und Tabakwaren abgabenfrei einzuführen. Sie
-sind von der Kontrolle ihres persönlichen Gepäcks befreit. Diese Personen sind
-ebenfalls berechtigt, Treibstoff abgabenfrei zu beziehen (Art. 28 und 29).
-3 Mitglieder des Verwaltungs- und technischen Personals haben keine Vorrechte; die
+###### Art. 21 Motorfahrzeuge für internationale Organisationen mit Sitz<br>in der Schweiz und für ständige Missionen oder andere Vertretungen bei zwischenstaatlichen Organisationen
 
-Kontrolle ihres Gepäcks wird jedoch auf das Notwendigste beschränkt.
+<sup>1</sup> Die internationalen Organisationen mit Sitz in der Schweiz und die ständigen Missionen oder anderen Vertretungen bei zwischenstaatlichen Organisationen sind berechtigt, die für ihren amtlichen Gebrauch bestimmten Motorfahrzeuge abgabenfrei einzuführen oder zu kaufen.
 
-Viertes Kapitel:
-Bestimmungen über die Motorfahrzeuge und den Kauf
-von abgabenfreiem Treibstoff
-Erster Abschnitt:
-Motorfahrzeuge
-Art. 21
+<sup>2</sup> Strassenfahrzeuge und Motorboote dürfen während dreier Jahre, Flugzeuge während unbeschränkter Dauer nicht verkauft werden.
 
-Motorfahrzeuge für internationale Organisationen mit Sitz
-in der Schweiz und für ständige Missionen
+<sup>3</sup> Für Motorräder, Kleinmotorräder und Motorfahrräder gilt Artikel 1 Absätze 1 und 2.
 
-1 Die internationalen Organisationen mit Sitz in der Schweiz und die ständigen Mis-
+###### Art. 22 Motorfahrzeuge für leitende Beamte, für hohe Beamte<br>und für Missionschefs sowie für Mitglieder des diplomatischen <br>Personals mit Wohnsitz in der Schweiz
 
-sionen sind berechtigt, die für ihren amtlichen Gebrauch bestimmten Motorfahrzeuge abgabenfrei einzuführen oder zu kaufen.
+<sup>1</sup> Die in den Artikeln 6 und 13 Absätze 1 und 2 genannten Personen sind berechtigt, alle drei Jahre ein Personenauto und ein Motorboot für ihren persönlichen Gebrauch abgabenfrei einzuführen oder zu kaufen. Sie sind ebenfalls berechtigt, ein für den persönlichen Gebrauch bestimmtes Flugzeug abgabenfrei einzuführen.
 
-18
+<sup>2</sup> Personenwagen und Motorboote dürfen während dreier Jahre, Flugzeuge während unbeschränkter Dauer nicht verkauft werden.
 
-10
+<sup>3</sup> Die Einfuhrveranlagung, die Abtretung gemäss Artikel 24 Absatz 3 oder die endgültige Wiederausfuhr eines nach den Artikeln 21 und 22 abgabenfrei zugelassenen Motorfahrzeugs geben unverzüglich Anspruch, ein neues Fahrzeug abgabenfrei einzuführen oder zu kaufen.[^24]
 
-Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
+<sup>4</sup> Personenautomobile, Motorboote und Flugzeuge, die der Gesuchsteller vor seinem Postenantritt während mindestens sechs Monaten im Ausland benutzt hat, werden gestützt auf Artikel 14 der Zollverordnung vom 1. November 2006[^25] abgabenfrei zugelassen.[^26]
 
-Zollvorrechte der internationalen Organisationen
+<sup>5</sup> Für Motorräder, Kleinmotorräder und Motorfahrräder gilt Artikel 6 Absätze 1 und 2.
 
-631.145.0
+###### Art. 23 Motorfahrzeuge für die übrigen Beamten, für das Verwaltungs- und technische Personal sowie für das dienstliche Hauspersonal<br>der ständigen Missionen oder anderen Vertretungen bei zwischenstaatlichen Organisationen
 
-2 Strassenfahrzeuge und Motorboote dürfen während dreier Jahre, Flugzeuge wäh-
+<sup>1</sup> Die in den Artikeln 9 und 13 Absatz 3 genannten Personen, die in der Schweiz den Wohnsitz haben, sind berechtigt, bei der Ersteinrichtung in der Schweiz oder bei der Rückkehr in die Schweiz, nach einer Abwesenheit von mindestens drei Jahren, ein Personenautomobil und ein Motorboot für ihren persönlichen Gebrauch abgabenfrei einzuführen oder zu kaufen.
 
-rend unbeschränkter Dauer nicht verkauft werden.
-3 Für Motorräder, Kleinmotorräder und Motorfahrräder gilt Artikel 1 Absätze 1
+<sup>2</sup> Diese Erleichterungen können nur einmal beansprucht werden, und die Einfuhr oder der Kauf muss innert fünf Jahren seit dem Postenantritt erfolgen.
 
-und 2.
-Art. 22
+<sup>3</sup> Die Fahrzeuge dürfen während dreier Jahre nicht verkauft werden.
 
-Motorfahrzeuge für leitende Beamte, für hohe Beamte
-und für Missionschefs sowie für Mitglieder des diplomatischen
-Personals mit Wohnsitz in der Schweiz
+<sup>4</sup> Personenautomobile, Motorboote und Flugzeuge, die der Gesuchsteller vor seinem Postenantritt während mindestens sechs Monaten im Ausland benutzt hat, werden gestützt auf Artikel 14 der Zollverordnung vom 1. November 2006[^27] abgabenfrei zugelassen.[^28]
 
-1 Die in den Artikeln 6 und 13 Absätze 1 und 2 genannten Personen sind berechtigt,
+<sup>5</sup> Für Motorräder, Kleinmotorräder und Motorfahrräder gilt Artikel 9 Absätze 1 und 2.
 
-alle drei Jahre ein Personenauto und ein Motorboot für ihren persönlichen Gebrauch
-abgabenfrei einzuführen oder zu kaufen. Sie sind ebenfalls berechtigt, ein für den
-persönlichen Gebrauch bestimmtes Flugzeug abgabenfrei einzuführen.
-2 Personenwagen und Motorboote dürfen während dreier Jahre, Flugzeuge während
+###### Art. 24 Verfahren für die abgabenfreie Zulassung; Abtretung von<br>Fahrzeugen
 
-unbeschränkter Dauer nicht verkauft werden.
-3 Die Einfuhrveranlagung, die Abtretung gemäss Artikel 24 Absatz 3 oder die end-
+<sup>1</sup> Berechtigte, die gestützt auf die Artikel 21–23 die Abgabenfreiheit für ein Motorfahrzeug beanspruchen wollen, haben der zuständigen Zolldirektion auf speziellem Formular ein Gesuch einzureichen. Darin haben sie sich zu verpflichten, das Fahrzeug während der festgelegten Dauer weder entgeltlich noch unentgeltlich in der Schweiz abzutreten, ohne vorher die Bewilligung der zuständigen Zolldirektion eingeholt und die Einfuhrabgaben entrichtet zu haben.
 
-gültige Wiederausfuhr eines nach den Artikeln 21 und 22 abgabenfrei zugelassenen
-Motorfahrzeugs geben unverzüglich Anspruch, ein neues Fahrzeug abgabenfrei
-einzuführen oder zu kaufen.19
-4 Personenautomobile, Motorboote und Flugzeuge, die der Gesuchsteller vor seinem
+<sup>2</sup> Verpflichtungen betreffend Motorfahrzeuge, die für den amtlichen Gebrauch der internationalen Organisation oder der ständigen Mission oder anderen Vertretungen bei zwischenstaatlichen Organisationen bestimmt sind, müssen vom Chef der Organisation oder der ständigen Mission oder anderen Vertretung bei zwischenstaatlichen Organisationen oder von ihren bevollmächtigten Vertretern unterschrieben und mit dem Amtsstempel versehen sein. Verpflichtungen für persönliche Fahrzeuge sind vom Chef der internationalen Organisation oder der ständigen Mission oder anderen Vertretung bei zwischenstaatlichen Organisationen oder von ihren bevollmächtigten Vertretern zu beglaubigen und mit dem Amtsstempel zu versehen.
 
-Postenantritt während mindestens sechs Monaten im Ausland benutzt hat, werden
-gestützt auf Artikel 14 der Zollverordnung vom 1. November 200620 abgabenfrei
-zugelassen.21
-5 Für Motorräder, Kleinmotorräder und Motorfahrräder gilt Artikel 6 Absätze 1
+<sup>3</sup> Nach den Artikeln 21, 22 oder 23 abgabenfrei zugelassene Motorfahrzeuge können mit Einwilligung der zuständigen Zolldirektion ohne Bezahlung der Einfuhrabgaben an eine internationale Organisation, eine ständige Mission oder andere Vertretung bei zwischenstaatlichen Organisationen oder an eine Person abgetreten werden, die laut dieser Verordnung die Abgabenfreiheit beanspruchen kann. Der Erwerber hat schriftlich die Verpflichtungen des Abtretenden zu übernehmen. Für Strassenfahrzeuge und Motorboote wird dem Erwerbenden der bis zum Zeitpunkt der Handänderung abgelaufene Teil der dreijährigen Verpflichtungsfrist angerechnet.
 
-und 2.
-Art. 23
+<sup>4</sup> Wird der Berechtigte im Rahmen der gleichen Organisation, auf Antrag einer anderen Organisation oder auf Anordnung seiner Regierung ins Ausland versetzt, so können Strassenfahrzeuge und Motorboote, deren abgabenfreie Zulassung weniger als drei Jahre zurückliegt, unter Entrichtung von ermässigten Einfuhrabgaben in der Schweiz verkauft werden. Die ermässigte Einfuhrabgabe beträgt vor Ablauf der Frist von:
 
-Motorfahrzeuge für die übrigen Beamten, für das Verwaltungs- und
-technische Personal sowie für das dienstliche Hauspersonal
-der ständigen Missionen
+| [tab]a. | 1 Jahr: | 75 Prozent; |
+|---|---|---|
+| [tab]b. | 2 Jahren: | 50 Prozent; |
+| [tab]c. | 3 Jahren: | 25 Prozent. |
 
-1 Die in den Artikeln 9 und 13 Absatz 3 genannten Personen, die in der Schweiz den
+<sup>5</sup> Der zuständigen Zolldirektion ist eine offizielle Bestätigung über den Wegzug vorzulegen.
 
-Wohnsitz haben, sind berechtigt, bei der Ersteinrichtung in der Schweiz oder bei der
-Rückkehr in die Schweiz, nach einer Abwesenheit von mindestens drei Jahren, ein
-Personenautomobil und ein Motorboot für ihren persönlichen Gebrauch abgabenfrei
-einzuführen oder zu kaufen.
-2 Diese Erleichterungen können nur einmal beansprucht werden, und die Einfuhr
+<sup>6</sup> …[^29]
 
-oder der Kauf muss innert fünf Jahren seit dem Postenantritt erfolgen.
-3 Die Fahrzeuge dürfen während dreier Jahre nicht verkauft werden.
+###### Art. 25 Beendung der dienstlichen Tätigkeit unter Beibehaltung des <br>Wohnsitzes in der Schweiz
 
-19
-20
-21
+<sup>1</sup> Verliert der Halter eines nach Artikel 22 oder 23 abgabenfrei zugelassenen Motorfahrzeugs seinen Anspruch auf die vorgesehenen Erleichterungen und behält er seinen Wohnsitz in der Schweiz bei, hat er die Einfuhrabgaben für das Fahrzeug zu entrichten.
 
-Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-SR 631.01
-Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
+<sup>2</sup> Um der seit der abgabenfreien Zulassung verstrichenen Zeitspanne Rechnung zu tragen, können die in Artikel 24 Absatz 4 vorgesehenen Ermässigungen gewährt werden.
 
-11
+###### Art. 26 Einfuhr von Motorfahrzeugen durch internationale Organisationen, <br>ständige Missionen oder andere Vertretungen bei zwischenstaatlichen Organisationen oder Personen, die ihren Sitz oder Wohnsitz <br>nicht in der Schweiz haben
 
-631.145.0
+<sup>1</sup> Motorfahrzeuge, die von den in den Artikeln 17 und 18 bezeichneten internationalen Organisationen, ständigen Missionen oder anderen Vertretungen bei zwischenstaatlichen Organisationen oder Personen eingeführt werden, werden abgabenfrei zugelassen, wenn der Halter sich auf einem speziellen Formular verpflichtet, das Fahrzeug während unbeschränkter Dauer weder entgeltlich noch unentgeltlich in der Schweiz abzutreten. Am Ende des vorübergehenden Aufenthalts des Berechtigten ist das Fahrzeug wiederauszuführen oder in ein offenes Zolllager oder Zollfreilager zu verbringen. Andernfalls sind die Einfuhrabgaben zu entrichten, es sei denn, zufolge einer Änderung des Status (z.B. endgültige Anstellung usw.) könne eine neue Abgabenbefreiung zugestanden werden.[^30]
 
-Grundlagen der Zollerhebung
+<sup>2</sup> Artikel 24 Absatz 4 ist auf solche Fahrzeuge nicht anwendbar.
 
-4 Personenautomobile, Motorboote und Flugzeuge, die der Gesuchsteller vor seinem
+###### Art. 27 Behandlung beschädigter Motorfahrzeuge
 
-Postenantritt während mindestens sechs Monaten im Ausland benutzt hat, werden
-gestützt auf Artikel 14 der Zollverordnung vom 1. November 200622 abgabenfrei
-zugelassen.23
-5 Für Motorräder, Kleinmotorräder und Motorfahrräder gilt Artikel 9 Absätze 1
+Ist ein nach den Artikeln 21, 22, 23 oder 26 abgabenfrei zugelassenes Motorfahrzeug durch Zufall oder höhere Gewalt vernichtet oder beschädigt worden, so kann das Fahrzeug oder können Teile davon gegen Entrichtung der von der zuständigen Zolldirektion in jedem Einzelfall festgelegten Einfuhrabgaben veräussert werden. Die Zolldirektion kann diese Einfuhrabgaben ganz oder teilweise erlassen, wenn die Umstände es rechtfertigen.
 
-und 2.
-Art. 24
+## Zweiter Abschnitt: Abgabenfreier Treibstoff
 
-Verfahren für die abgabenfreie Zulassung; Abtretung von
-Fahrzeugen
-
-1 Berechtigte, die gestützt auf die Artikel 21–23 die Abgabenfreiheit für ein Motor-
-
-fahrzeug beanspruchen wollen, haben der zuständigen Zolldirektion auf speziellem
-Formular ein Gesuch einzureichen. Darin haben sie sich zu verpflichten, das Fahrzeug während der festgelegten Dauer weder entgeltlich noch unentgeltlich in der
-Schweiz abzutreten, ohne vorher die Bewilligung der zuständigen Zolldirektion eingeholt und die Einfuhrabgaben entrichtet zu haben.
-2 Verpflichtungen betreffend Motorfahrzeuge, die für den amtlichen Gebrauch der
-
-internationalen Organisation oder der ständigen Mission bestimmt sind, müssen vom
-Chef der Organisation oder der ständigen Mission oder von ihren bevollmächtigten
-Vertretern unterschrieben und mit dem Amtsstempel versehen sein. Verpflichtungen
-für persönliche Fahrzeuge sind vom Chef der internationalen Organisation oder der
-ständigen Mission oder von ihren bevollmächtigten Vertretern zu beglaubigen und
-mit dem Amtsstempel zu versehen.
-3 Nach den Artikeln 21, 22 oder 23 abgabenfrei zugelassene Motorfahrzeuge können
-
-mit Einwilligung der zuständigen Zolldirektion ohne Bezahlung der Einfuhrabgaben
-an eine internationale Organisation, eine ständige Mission oder an eine Person
-abgetreten werden, die laut dieser Verordnung die Abgabenfreiheit beanspruchen
-kann. Der Erwerber hat schriftlich die Verpflichtungen des Abtretenden zu übernehmen. Für Strassenfahrzeuge und Motorboote wird dem Erwerbenden der bis zum
-Zeitpunkt der Handänderung abgelaufene Teil der dreijährigen Verpflichtungsfrist
-angerechnet.
-4 Wird der Berechtigte im Rahmen der gleichen Organisation, auf Antrag einer ande-
-
-ren Organisation oder auf Anordnung seiner Regierung ins Ausland versetzt, so können Strassenfahrzeuge und Motorboote, deren abgabenfreie Zulassung weniger als
-drei Jahre zurückliegt, unter Entrichtung von ermässigten Einfuhrabgaben in der
-Schweiz verkauft werden. Die ermässigte Einfuhrabgabe beträgt vor Ablauf der Frist
-von:
-
-22
-23
-
-12
-
-a.
-
-1 Jahr:
-
-75 Prozent;
-
-b.
-
-2 Jahren:
-
-50 Prozent;
-
-c.
-
-3 Jahren:
-
-25 Prozent.
-
-SR 631.01
-Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-
-Zollvorrechte der internationalen Organisationen
-
-631.145.0
-
-5 Der zuständigen Zolldirektion ist eine offizielle Bestätigung über den Wegzug vor-
-
-zulegen.
-6 ...24
-
-Art. 25
-
-Beendung der dienstlichen Tätigkeit unter Beibehaltung des
-Wohnsitzes in der Schweiz
-
-1 Verliert der Halter eines nach Artikel 22 oder 23 abgabenfrei zugelassenen Motor-
-
-fahrzeugs seinen Anspruch auf die vorgesehenen Erleichterungen und behält er seinen Wohnsitz in der Schweiz bei, hat er die Einfuhrabgaben für das Fahrzeug zu
-entrichten.
-2 Um der seit der abgabenfreien Zulassung verstrichenen Zeitspanne Rechnung zu
-
-tragen, können die in Artikel 24 Absatz 4 vorgesehenen Ermässigungen gewährt
-werden.
-Art. 26
-
-Einfuhr von Motorfahrzeugen durch internationale Organisationen,
-ständige Missionen oder Personen, die ihren Sitz oder Wohnsitz
-nicht in der Schweiz haben
-
-1 Motorfahrzeuge, die von den in den Artikeln 17 und 18 bezeichneten internationa-
-
-len Organisationen, ständigen Missionen oder Personen eingeführt werden, werden
-abgabenfrei zugelassen, wenn der Halter sich auf einem speziellen Formular verpflichtet, das Fahrzeug während unbeschränkter Dauer weder entgeltlich noch unentgeltlich in der Schweiz abzutreten. Am Ende des vorübergehenden Aufenthalts
-des Berechtigten ist das Fahrzeug wiederauszuführen oder in ein offenes Zolllager
-oder Zollfreilager zu verbringen. Andernfalls sind die Einfuhrabgaben zu entrichten,
-es sei denn, zufolge einer Änderung des Status (z.B. endgültige Anstellung usw.)
-könne eine neue Abgabenbefreiung zugestanden werden.25
-2 Artikel 24 Absatz 4 ist auf solche Fahrzeuge nicht anwendbar.
-
-Art. 27
-
-Behandlung beschädigter Motorfahrzeuge
-
-Ist ein nach den Artikeln 21, 22, 23 oder 26 abgabenfrei zugelassenes Motorfahrzeug
-durch Zufall oder höhere Gewalt vernichtet oder beschädigt worden, so kann das
-Fahrzeug oder können Teile davon gegen Entrichtung der von der zuständigen
-Zolldirektion in jedem Einzelfall festgelegten Einfuhrabgaben veräussert werden.
-Die Zolldirektion kann diese Einfuhrabgaben ganz oder teilweise erlassen, wenn die
-Umstände es rechtfertigen.
-
-24
-25
-
-Aufgehoben durch Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, mit Wirkung
-seit 1. Mai 2007 (SR 631.01).
-Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-
-13
-
-631.145.0
-
-Grundlagen der Zollerhebung
-
-Zweiter Abschnitt:
-Abgabenfreier Treibstoff
-Art. 28
-
-Berechtigte
+###### Art. 28 Berechtigte
 
 Anspruch auf abgabenfreien Treibstoff für Amts- oder Dienstfahrzeuge und für Privatfahrzeuge haben:
-a.
 
-die internationalen Organisationen mit Sitz in der Schweiz;
+- a. die internationalen Organisationen mit Sitz in der Schweiz;
+- b. die leitenden und hohen Beamten dieser internationalen Organisationen;
+- c. die ständigen Missionen oder anderen Vertretungen bei zwischenstaatlichen Organisationen bei den internationalen Organisationen mit Sitz in der Schweiz;
+- d. die Chefs der ständigen Missionen oder anderen Vertretungen bei zwischenstaatlichen Organisationen und die Mitglieder des diplomatischen Personals dieser Missionen;
+- e. die in Artikel 18 Absätze 1 und 3 genannten Beamten internationaler Organisationen, wenn sie sich in Ausübung ihrer dienstlichen Tätigkeit in die Schweiz begeben;
+- f. die in den Artikeln 15 Absatz 1 und 18 Absatz 2 genannten Vorsitzenden von Konferenzen und Versammlungen;
+- g. die in Artikel 15 Absatz 2 genannten Delegationschefs sowie die in den Artikeln 15 Absatz 3 und 18 Absatz 5 genannten Delegierten von Mitgliedstaaten und die Beobachter-Delegierten, wenn sie in der Schweiz an einer Konferenz oder Versammlung teilnehmen;
+- h. die mit Missionen der internationalen Organisationen betrauten Experten (Art. 16 Abs. 2 und 18 Abs. 8);
+- i. die in Artikel 20 Absätze 1 und 2 genannten Chefs und Mitglieder von Sondermissionen, wenn sie in der Schweiz an einer Konferenz oder Versammlung teilnehmen.
 
-b.
+###### Art. 29 Verfahren für den Bezug abgabenfreien Treibstoffs
 
-die leitenden und hohen Beamten dieser internationalen Organisationen;
+<sup>1</sup>
 
-c.
+Jeder Berechtigte, der abgabenfreien Treibstoff zu tanken wünscht, muss Inhaber eines Treibstoffausweises sein, der auf Antrag hin erteilt wird:[^31]
 
-die ständigen Missionen bei den internationalen Organisationen mit Sitz in
-der Schweiz;
+- a. vom Büro der Vereinten Nationen in Genf
+  - 1. für die Organisationen der Vereinten Nationen und ihre Spezialinstitutionen,
+  - 2. für die ständigen Missionen oder anderen Vertretungen bei zwischenstaatlichen Organisationen bei der Organisation der Vereinten Nationen,
+  - 3. für die in Artikel 28 Buchstaben e–h genannten Berechtigten, die im Zusammenhang mit der Organisation der Vereinten Nationen in die Schweiz kommen;
+- b.[^32]
+  von der Zollkreisdirektion Genf:
+  - 1. für die übrigen internationalen Organisationen mit Sitz in Genf,
+  - 2. für die ständigen Missionen oder andere Vertretungen bei zwischenstaatlichen Organisationen bei diesen Organisationen,
+  - 3. für die in Artikel 28 Buchstaben e–h genannten Berechtigten, die im Zusammenhang mit einer anderen internationalen Organisation als derjenigen der Vereinten Nationen in die Schweiz kommen,
+  - 4. für die Berechtigten nach Artikel 28 Buchstabe i;
+- c.[^33] von der Zollkreisdirektion Basel für die Bank für Internationalen Zahlungsausgleich;
+- d.[^34] von der Zollstelle Bern für die internationalen Organisationen und die internationalen Büros mit Sitz an einem anderen Ort als Genf.
 
-d.
+<sup>2</sup> Dieser Ausweis kann nur denjenigen Berechtigten abgegeben werden, die sich auf einem speziellen Formular der Eidgenössischen Zollverwaltung gegenüber verpflichten, den abgabenfrei getankten Treibstoff nur für das darin aufgeführte Motorfahrzeug zu verwenden, und zwar
 
-die Chefs der ständigen Missionen und die Mitglieder des diplomatischen
-Personals dieser Missionen;
+- a. für den amtlichen Gebrauch der internationalen Organisation oder der ständigen Mission oder anderen Vertretung bei zwischenstaatlichen Organisationen;
+- b. für den ausschliesslichen Gebrauch des Berechtigten oder der zu seinem Haushalt gehörenden Familienmitglieder.
 
-e.
+<sup>3</sup> Der Treibstoff wird gegen Vorweisung des Treibstoffausweises von den durch die Oberzolldirektion bezeichneten Tankstellen abgegeben.
 
-die in Artikel 18 Absätze 1 und 3 genannten Beamten internationaler Organisationen, wenn sie sich in Ausübung ihrer dienstlichen Tätigkeit in die
-Schweiz begeben;
+<sup>4</sup> …[^35]
 
-f.
+<sup>5</sup> Der Treibstoffausweis ist unverzüglich der Ausgabestelle zurückzugeben, wenn das fragliche Fahrzeug veräussert wird oder wenn der Inhaber des Ausweises das Recht auf Abgabenfreiheit verliert.
 
-die in den Artikeln 15 Absatz 1 und 18 Absatz 2 genannten Vorsitzenden
-von Konferenzen und Versammlungen;
+# Fünftes Kapitel: Diplomatisches Kuriergepäck
 
-g.
+###### Art. 30
 
-die in Artikel 15 Absatz 2 genannten Delegationschefs sowie die in den Artikeln 15 Absatz 3 und 18 Absatz 5 genannten Delegierten von Mitgliedstaaten und die Beobachter-Delegierten, wenn sie in der Schweiz an einer
-Konferenz oder Versammlung teilnehmen;
+<sup>1</sup> Die internationalen Organisationen, die ständigen Missionen oder anderen Vertretungen bei zwischenstaatlichen Organisationen sowie die Delegierten der Mitgliedstaaten und die Beobachter-Delegierten sind berechtigt, amtliche Korrespondenz und für den amtlichen Gebrauch bestimmte Gegenstände in versiegelten Gepäckstücken zu versenden oder zu empfangen.
 
-h.
+<sup>2</sup> Mit Missionen betraute Experten können versiegeltes Kuriergepäck empfangen.
 
-die mit Missionen der internationalen Organisationen betrauten Experten
-(Art. 16 Abs. 2 und 18 Abs. 8);
+<sup>3</sup> Als «amtliche Korrespondenz» gelten die gesamte Korrespondenz, die Akten oder andere amtliche Schriftstücke (auch in Form von Datenträgern).
 
-i.
+<sup>4</sup> Als «für den amtlichen Gebrauch bestimmte Gegenstände» gelten Chiffriermaschinen, Amts- und Siegelstempel, Einsätze für Trockenstempelpresse, Sicherheitsschlösser und Schlüssel.
 
-die in Artikel 20 Absätze 1 und 2 genannten Chefs und Mitglieder von Sondermissionen, wenn sie in der Schweiz an einer Konferenz oder Versammlung teilnehmen.
+<sup>5</sup> Für andere Gegenstände ist die Kurierübermittlung untersagt. Gegenstände aller Art wie Ausstellungsgüter, Waffen, Munition usw. sind auf gewöhnliche Weise zu versenden.
 
-Art. 29
+<sup>6</sup> Das Kuriergepäck muss deutlich sichtbare äussere Kennzeichen tragen und vom zuständigen Dienst der Organisation, der Regierung, der ständigen Mission oder anderen Vertretung bei zwischenstaatlichen Organisationen oder der Delegation plombiert oder versiegelt sein. Es muss entweder vom «Träger eines Kurierausweises» (Passierschein) oder von einem Kuriergepäck-Ausweis begleitet sein.
 
-Verfahren für den Bezug abgabenfreien Treibstoffs
+<sup>7</sup> Der Kurierausweis und der Kuriergepäck-Ausweis müssen vom Dienst, der den Verschluss angebracht hat, ausgestellt sein und bescheinigen, dass das Gepäck nur amtliche Schriftstücke oder/und für den amtlichen Gebrauch bestimmte Gegenstände enthält.
 
-1 Jeder Berechtigte, der abgabenfreien Treibstoff zu tanken wünscht, muss Inhaber
+<sup>8</sup> Das Kuriergepäck darf weder geöffnet noch zurückgehalten werden.
 
-eines Treibstoffausweises sein, der auf Antrag hin erteilt wird:26
-a.
+# Sechstes Kapitel: Verschiedene Bestimmungen
 
-26
+###### Art. 31 Ein- und Ausfuhrverbote und -beschränkungen
 
-14
+<sup>1</sup> Gemäss dem mit der Schweiz abgeschlossenen Abkommen sind die auf Grund dieser Verordnung abgabenfrei eingeführten Gegenstände ebenso wie auch die ausgeführten Gegenstände den Ein- und Ausfuhrverboten und -beschränkungen wirtschaftlicher oder finanzieller Natur nicht unterstellt.
 
-vom Büro der Vereinten Nationen in Genf
-1. für die Organisationen der Vereinten Nationen und ihre Spezialinstitutionen,
-2. für die ständigen Missionen bei der Organisation der Vereinten Nationen,
-3. für die in Artikel 28 Buchstaben e–h genannten Berechtigten, die im
-Zusammenhang mit der Organisation der Vereinten Nationen in die
-Schweiz kommen;
-Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
+<sup>2</sup> Die übrigen Bestimmungen der Bundesgesetzgebung, insbesondere die Massnahmen betreffend das Gesundheitswesen, die Tierseuchen, den Kulturgütertransfer, den Arten- und den Pflanzenschutz, bleiben vorbehalten.[^36]
 
-Zollvorrechte der internationalen Organisationen
+###### Art. 32 Veräusserung von abgabenfrei zugelassenen Gegenständen
 
-631.145.0
+<sup>1</sup> Mit Zustimmung der zuständigen Zolldirektion können die nach den Artikeln 6 Absätze 1 und 2, 8 Absätze 1 Buchstabe b und 2–4 und Artikel 9 abgabenfrei zugelassenen Gegenstände gleich nach der Einfuhr an Personen abgetreten werden, die Anspruch auf Abgabenbefreiung solcher Gegenstände haben. Der Erwerber hat die Verpflichtung des Abtretenden zu übernehmen.
 
-b.27 von der Zollkreisdirektion Genf:
-1. für die übrigen internationalen Organisationen mit Sitz in Genf,
-2. für die ständigen Missionen bei diesen Organisationen,
-3. für die in Artikel 28 Buchstaben e–h genannten Berechtigten, die im
-Zusammenhang mit einer anderen internationalen Organisation als derjenigen der Vereinten Nationen in die Schweiz kommen,
-4. für die Berechtigten nach Artikel 28 Buchstabe i;
-c.28 von der Zollkreisdirektion Basel für die Bank für Internationalen Zahlungsausgleich;
-d.29 von der Zollstelle Bern für die internationalen Organisationen und die internationalen Büros mit Sitz an einem anderen Ort als Genf.
-2 Dieser Ausweis kann nur denjenigen Berechtigten abgegeben werden, die sich auf
+<sup>2</sup> Werden die Gegenstände an andere Personen abgetreten, sind die Einfuhrabgaben nachträglich zu entrichten. Wenn die Umstände es rechtfertigen, kann die zuständige Zolldirektion Erleichterungen gewähren.
 
-einem speziellen Formular der Eidgenössischen Zollverwaltung gegenüber verpflichten, den abgabenfrei getankten Treibstoff nur für das darin aufgeführte Motorfahrzeug zu verwenden, und zwar
-a.
+<sup>3</sup> Für Gegenstände nach Absatz 1 (mit Ausnahme der alkoholischen Getränke und der Tabakwaren) sind bei der Veräusserung keine Abgaben zu entrichten, wenn seit ihrer Einfuhr ein Jahr vergangen ist.
 
-für den amtlichen Gebrauch der internationalen Organisation oder der ständigen Mission,
+###### Art. 33[^37] Nachträgliche Einfuhrveranlagung
 
-b.
+Unter Vorbehalt von Bestimmungen, die Erleichterungen vorsehen, sind auf Gegenstände, die gestützt auf diese Verordnung vorerst abgabenfrei zugelassen wurden, bei der nachträglichen Veranlagung alle Einfuhrvorschriften anwendbar.
 
-für den ausschliesslichen Gebrauch des Berechtigten oder der zu seinem
-Haushalt gehörenden Familienmitglieder.
+###### Art. 34[^38] Rückerstattung der Einfuhrabgaben
 
-3 Der Treibstoff wird gegen Vorweisung des Treibstoffausweises von den durch die
+Die bei einer endgültigen Einfuhrveranlagung bezahlten Abgaben werden nicht rückerstattet; auch dann nicht, wenn diese Verordnung die Abgabenbefreiung an sich zugelassen hätte.
 
-Oberzolldirektion bezeichneten Tankstellen abgegeben.
-4 ...30
-5 Der Treibstoffausweis ist unverzüglich der Ausgabestelle zurückzugeben, wenn
+###### Art. 35[^39] Sicherstellung der Einfuhrabgaben
 
-das fragliche Fahrzeug veräussert wird oder wenn der Inhaber des Ausweises das
-Recht auf Abgabenfreiheit verliert.
+In Fällen, in denen diese Verordnung die vorübergehende abgabenfreie Zulassung im Verfahren der vorübergehenden Verwendung vorsieht, kann die Zollverwaltung die Einfuhrabgaben als verbürgt betrachten, wenn die betreffende Organisation oder ständige Mission oder andere Vertretung bei zwischenstaatlichen Organisationen eine entsprechende Verpflichtung unterschreibt.
 
-Fünftes Kapitel:
-Diplomatisches Kuriergepäck
-Art. 30
-1 Die internationalen Organisationen, die ständigen Missionen sowie die Delegierten
+###### Art. 36 Stellvertretung
 
-der Mitgliedstaaten und die Beobachter-Delegierten sind berechtigt, amtliche Korrespondenz und für den amtlichen Gebrauch bestimmte Gegenstände in versiegelten
-Gepäckstücken zu versenden oder zu empfangen.
-27
-28
-29
-30
+In Fällen, in denen gestützt auf diese Verordnung der Chef der Organisation oder ständigen Mission oder anderen Vertretung bei zwischenstaatlichen Organisationen ermächtigt ist, die Unterschriftsberechtigung einem Stellvertreter zu übertragen, muss dessen Name und Unterschriftsprobe ordnungsgemäss der zuständigen Zolldirektion mitgeteilt werden.
 
-Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-Eingefügt durch Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-Aufgehoben durch Ziff. I der V vom 23. Aug. 1989 (AS 1989 1768).
+###### Art. 37 Zusammenarbeit
 
-15
+Nach Massgabe der mit der Schweiz abgeschlossenen Abkommen arbeiten die betreffenden internationalen Organisationen und die Zollverwaltung zusammen, um die Anwendung dieser Verordnung zu erleichtern und Missbräuche zu verhindern.
 
-631.145.0
+###### Art. 38 Berechtigte
 
-Grundlagen der Zollerhebung
+<sup>1</sup> Das Eidgenössische Departement für auswärtige Angelegenheiten ersucht die internationalen Organisationen, ihm die Liste der Beamten, für die diese Verordnung gilt, periodisch zuzustellen; es ist ferner dafür besorgt, dass ihm die eingetretenen Änderungen laufend gemeldet, die in der Schweiz zu organisierenden Versammlungen und Konferenzen frühzeitig angekündigt und die Namen und Eigenschaften der Personen gemeldet werden, die, ohne einer ständigen Mission oder andere Vertretung bei zwischenstaatlichen Organisationen anzugehören, in der Schweiz einen vorübergehenden Auftrag erfüllen und nach dieser Verordnung Zollvorrechte geniessen.
 
-2 Mit Missionen betraute Experten können versiegeltes Kuriergepäck empfangen.
-3 Als «amtliche Korrespondenz» gelten die gesamte Korrespondenz, die Akten oder
-andere amtliche Schriftstücke (auch in Form von Datenträgern).
-4 Als «für den amtlichen Gebrauch bestimmte Gegenstände» gelten Chiffriermaschi-
+<sup>2</sup> Das Eidgenössische Departement für auswärtige Angelegenheiten unterrichtet unverzüglich die Oberzolldirektion.
 
-nen, Amts- und Siegelstempel, Einsätze für Trockenstempelpresse, Sicherheitsschlösser und Schlüssel.
-5 Für andere Gegenstände ist die Kurierübermittlung untersagt. Gegenstände aller
+<sup>3</sup> Es führt die Listen des Personals der ständigen Missionen oder anderen Vertretungen bei zwischenstaatlichen Organisationen laufend nach und unterrichtet die zuständige Zolldirektion über die eintretenden Änderungen.
 
-Art wie Ausstellungsgüter, Waffen, Munition usw. sind auf gewöhnliche Weise zu
-versenden.
-6 Das Kuriergepäck muss deutlich sichtbare äussere Kennzeichen tragen und vom
-
-zuständigen Dienst der Organisation, der Regierung, der ständigen Mission oder der
-Delegation plombiert oder versiegelt sein. Es muss entweder vom «Träger eines
-Kurierausweises» (Passierschein) oder von einem Kuriergepäck-Ausweis begleitet
-sein.
-7 Der Kurierausweis und der Kuriergepäck-Ausweis müssen vom Dienst, der den
-
-Verschluss angebracht hat, ausgestellt sein und bescheinigen, dass das Gepäck nur
-amtliche Schriftstücke oder/und für den amtlichen Gebrauch bestimmte Gegenstände
-enthält.
-8 Das Kuriergepäck darf weder geöffnet noch zurückgehalten werden.
-
-Sechstes Kapitel:
-Verschiedene Bestimmungen
-Art. 31
-
-Ein- und Ausfuhrverbote und -beschränkungen
-
-1 Gemäss dem mit der Schweiz abgeschlossenen Abkommen sind die auf Grund die-
-
-ser Verordnung abgabenfrei eingeführten Gegenstände ebenso wie auch die ausgeführten Gegenstände den Ein- und Ausfuhrverboten und -beschränkungen wirtschaftlicher oder finanzieller Natur nicht unterstellt.
-2 Die übrigen Bestimmungen der Bundesgesetzgebung, insbesondere die Massnah-
-
-men betreffend das Gesundheitswesen, die Tierseuchen, den Kulturgütertransfer,
-den Arten- und den Pflanzenschutz, bleiben vorbehalten.31
-Art. 32
-
-Veräusserung von abgabenfrei zugelassenen Gegenständen
-
-1 Mit Zustimmung der zuständigen Zolldirektion können die nach den Artikeln 6
-
-Absätze 1 und 2, 8 Absätze 1 Buchstabe b und 2–4 und Artikel 9 abgabenfrei zugelassenen Gegenstände gleich nach der Einfuhr an Personen abgetreten werden, die
-Anspruch auf Abgabenbefreiung solcher Gegenstände haben. Der Erwerber hat die
-Verpflichtung des Abtretenden zu übernehmen.
-
-31
-
-16
-
-Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-
-Zollvorrechte der internationalen Organisationen
-
-631.145.0
-
-2 Werden die Gegenstände an andere Personen abgetreten, sind die Einfuhrabgaben
-
-nachträglich zu entrichten. Wenn die Umstände es rechtfertigen, kann die zuständige
-Zolldirektion Erleichterungen gewähren.
-3 Für Gegenstände nach Absatz 1 (mit Ausnahme der alkoholischen Getränke und
-
-der Tabakwaren) sind bei der Veräusserung keine Abgaben zu entrichten, wenn seit
-ihrer Einfuhr ein Jahr vergangen ist.
-Art. 3332
-
-Nachträgliche Einfuhrveranlagung
-
-Unter Vorbehalt von Bestimmungen, die Erleichterungen vorsehen, sind auf
-Gegenstände, die gestützt auf diese Verordnung vorerst abgabenfrei zugelassen
-wurden, bei der nachträglichen Veranlagung alle Einfuhrvorschriften anwendbar.
-Art. 3433
-
-Rückerstattung der Einfuhrabgaben
-
-Die bei einer endgültigen Einfuhrveranlagung bezahlten Abgaben werden nicht
-rückerstattet; auch dann nicht, wenn diese Verordnung die Abgabenbefreiung an
-sich zugelassen hätte.
-Art. 3534
-
-Sicherstellung der Einfuhrabgaben
-
-In Fällen, in denen diese Verordnung die vorübergehende abgabenfreie Zulassung
-im Verfahren der vorübergehenden Verwendung vorsieht, kann die Zollverwaltung
-die Einfuhrabgaben als verbürgt betrachten, wenn die betreffende Organisation oder
-ständige Mission eine entsprechende Verpflichtung unterschreibt.
-Art. 36
-
-Stellvertretung
-
-In Fällen, in denen gestützt auf diese Verordnung der Chef der Organisation oder
-ständigen Mission ermächtigt ist, die Unterschriftsberechtigung einem Stellvertreter
-zu übertragen, muss dessen Name und Unterschriftsprobe ordnungsgemäss der
-zuständigen Zolldirektion mitgeteilt werden.
-Art. 37
-
-Zusammenarbeit
-
-Nach Massgabe der mit der Schweiz abgeschlossenen Abkommen arbeiten die
-betreffenden internationalen Organisationen und die Zollverwaltung zusammen, um
-die Anwendung dieser Verordnung zu erleichtern und Missbräuche zu verhindern.
-
-32
-33
-34
-
-Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-
-17
-
-631.145.0
-Art. 38
-
-Grundlagen der Zollerhebung
-
-Berechtigte
-
-1 Das Eidgenössische Departement für auswärtige Angelegenheiten ersucht die inter-
-
-nationalen Organisationen, ihm die Liste der Beamten, für die diese Verordnung gilt,
-periodisch zuzustellen; es ist ferner dafür besorgt, dass ihm die eingetretenen Änderungen laufend gemeldet, die in der Schweiz zu organisierenden Versammlungen
-und Konferenzen frühzeitig angekündigt und die Namen und Eigenschaften der
-Personen gemeldet werden, die, ohne einer ständigen Mission anzugehören, in der
-Schweiz einen vorübergehenden Auftrag erfüllen und nach dieser Verordnung Zollvorrechte geniessen.
-2 Das
-
-Eidgenössische Departement für auswärtige Angelegenheiten unterrichtet
-unverzüglich die Oberzolldirektion.
-
-3 Es führt die Listen des Personals der ständigen Missionen laufend nach und unter-
-
-richtet die zuständige Zolldirektion über die eintretenden Änderungen.
-Art. 39
-
-Familienmitglieder
+###### Art. 39 Familienmitglieder
 
 Im Sinne dieser Verordnung sind unter dem Ausdruck «zu ihrem Haushalt gehörende Familienmitglieder» die Personen zu verstehen, die einen Ausweis der gleichen Kategorie wie der Berechtigte besitzen und die keiner Erwerbstätigkeit nachgehen.
-Art. 40
 
-Ausweise
+###### Art. 40 Ausweise
 
-Personen, denen das Eidgenössische Departement für auswärtige Angelegenheiten
-Ausweise erteilt hat, sind gehalten, diese den Zollbehörden auf Ersuchen vorzuweisen. Das Eidgenössische Departement für auswärtige Angelegenheiten informiert die
-Oberzolldirektion über die Art der gültigen Ausweise.
-Art. 41
+Personen, denen das Eidgenössische Departement für auswärtige Angelegenheiten Ausweise erteilt hat, sind gehalten, diese den Zollbehörden auf Ersuchen vorzuweisen. Das Eidgenössische Departement für auswärtige Angelegenheiten informiert die Oberzolldirektion über die Art der gültigen Ausweise.
 
-Personen schweizerischer Nationalität
+###### Art. 41 Personen schweizerischer Nationalität
 
 Diese Verordnung ist auf Personen schweizerischer Nationalität nicht anwendbar.
-Art. 42
 
-Wohnsitz
+###### Art. 42 Wohnsitz
 
-Wo der Wohnsitz in der Schweiz massgebend ist, bestimmt sich dieser nach den
-Artikeln 23 ff. des Zivilgesetzbuches35.
+Wo der Wohnsitz in der Schweiz massgebend ist, bestimmt sich dieser nach den Artikeln 23 ff. des Zivilgesetzbuches[^40].
 
-35
+###### Art. 43 Abtretung von Kompetenzen
 
-18
+<sup>1</sup>
 
-SR 210
+Die Kompetenzen bei der Anwendung dieser Verordnung sind wie folgt geregelt:[^41]
 
-Zollvorrechte der internationalen Organisationen
+- a. Die Zolldirektion Genf ist zuständig zur Behandlung der Fragen betreffend die internationalen Organisationen mit Sitz in Genf und die in Genf tagenden internationalen Konferenzen sowie der Fragen betreffend die ständigen Missionen oder anderen Vertretungen bei zwischenstaatlichen Organisationen oder Beobachtermissionen bei diesen Organisationen oder Konferenzen.
+- b.[^42] Die Zollstellen Bardonnex (Genève-Routes), Genf-La Praille, und Genf-Flughafen sind, je nach Verkehrsart, zuständig für die Zollbehandlung der im Bahn-, Post-, Kurier- Flug- und Strassenverkehr eingehenden oder aus einem offenen Zolllager, einem Lager für Massengüter oder einem Zollfreilager kommenden Sendungen, die an die unter Buchstabe a hiervor genannten Organisationen und Missionen adressiert sind. Die Zollkreisdirektion Genf kann gewisse Veranlagungen auf eine bestimmte Zollstelle beschränken.
+- c.[^43] Die Zollstelle Bern ist zuständig zur Behandlung der Fragen betreffend die internationalen Organisationen mit Sitz in Bern und die in Bern tagenden Konferenzen.
+- d.[^44] Die Zollkreisdirektion, in deren Kreis sich der Sitz einer internationalen Organisation befindet oder eine Konferenz im Sinne dieser Verordnung abgehalten wird, überwacht die richtige Anwendung dieser Verordnung, insbesondere was allgemein die Zollbehandlung der Personen im Reiseverkehr betrifft.
 
-Art. 43
+<sup>2</sup> Die genannten Stellen verhandeln für alle in ihrer Zuständigkeit stehenden Fälle direkt mit den Organisationen mit Sitz in der Schweiz und mit den ersuchenden Personen.
 
-631.145.0
+<sup>3</sup> In allen anderen Fällen, einschliesslich für Fragen, die den Rahmen dieser Verordnung überschreiten, holen die betreffenden Stellen auf dem Dienstweg Weisungen bei der Oberzolldirektion ein.
 
-Abtretung von Kompetenzen
-
-1 Die Kompetenzen bei der Anwendung dieser Verordnung sind wie folgt geregelt:36
-
-a.
-
-Die Zolldirektion Genf ist zuständig zur Behandlung der Fragen betreffend
-die internationalen Organisationen mit Sitz in Genf und die in Genf tagenden
-internationalen Konferenzen sowie der Fragen betreffend die ständigen Missionen oder Beobachtermissionen bei diesen Organisationen oder Konferenzen.
-
-b.37 Die Zollstellen Bardonnex (Genève-Routes), Genf-La Praille, und GenfFlughafen sind, je nach Verkehrsart, zuständig für die Zollbehandlung der
-im Bahn-, Post-, Kurier- Flug- und Strassenverkehr eingehenden oder aus
-einem offenen Zolllager, einem Lager für Massengüter oder einem Zollfreilager kommenden Sendungen, die an die unter Buchstabe a hiervor genannten Organisationen und Missionen adressiert sind. Die Zollkreisdirektion
-Genf kann gewisse Veranlagungen auf eine bestimmte Zollstelle beschränken.
-c.38 Die Zollstelle Bern ist zuständig zur Behandlung der Fragen betreffend die
-internationalen Organisationen mit Sitz in Bern und die in Bern tagenden
-Konferenzen.
-d.39 Die Zollkreisdirektion, in deren Kreis sich der Sitz einer internationalen
-Organisation befindet oder eine Konferenz im Sinne dieser Verordnung
-abgehalten wird, überwacht die richtige Anwendung dieser Verordnung, insbesondere was allgemein die Zollbehandlung der Personen im Reiseverkehr
-betrifft.
-2 Die genannten Stellen verhandeln für alle in ihrer Zuständigkeit stehenden Fälle di-
-
-rekt mit den Organisationen mit Sitz in der Schweiz und mit den ersuchenden Personen.
-3 In allen anderen Fällen, einschliesslich für Fragen, die den Rahmen dieser Verord-
-
-nung überschreiten, holen die betreffenden Stellen auf dem Dienstweg Weisungen
-bei der Oberzolldirektion ein.
-Art. 44
-
-Anwendung der Bestimmungen der Zollgesetzgebung
+###### Art. 44 Anwendung der Bestimmungen der Zollgesetzgebung
 
 Soweit diese Verordnung nichts anderes bestimmt, sind die allgemeinen Bestimmungen der Zollgesetzgebung massgebend.
 
-36
-37
-38
-39
+# Siebentes Kapitel: Schlussbestimmungen
 
-Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-
-19
-
-631.145.0
-
-Grundlagen der Zollerhebung
-
-Siebentes Kapitel:
-Schlussbestimmungen
-Art. 4540
-
-Vollzug
+###### Art. 45[^45] Vollzug
 
 Die Eidgenössische Zollverwaltung vollzieht diese Verordnung.
-Art. 46
 
-Aufhebung bisherigen Rechts
+###### Art. 46 Aufhebung bisherigen Rechts
 
-Das Zollreglement vom 23. April 195241 betreffend die Organisation der Vereinten
-Nationen und die ihr angeschlossenen Spezialinstitutionen wird aufgehoben.
-Art. 47
+Das Zollreglement vom 23. April 1952[^46] betreffend die Organisation der Vereinten Nationen und die ihr angeschlossenen Spezialinstitutionen wird aufgehoben.
 
-Inkrafttreten
+###### Art. 47 Inkrafttreten
 
 Diese Verordnung tritt am 1. Dezember 1985 in Kraft.
 
-40
-41
-
-20
-
-Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-In der AS nicht veröffentlicht.
-
-Zollvorrechte der internationalen Organisationen
-
-631.145.0
 Anhang
 
-Liste der internationalen Organisationen und Organismen,
-auf welche die Verordnung anwendbar ist
+# Liste der internationalen Organisationen und Organismen, <br>auf welche die Verordnung anwendbar ist
+
 (Alphabetische Reihenfolge; offizielle, meist französische Abkürzungen)
-A. Internationale Organisationen und Organismen mit Sitz in der Schweiz
+
+## A. Internationale Organisationen und Organismen mit Sitz in der Schweiz
+
 Allgemeines Zoll- und Handelsabkommen (GATT) (verwaltet durch die «Commission intérimaire de l’Organisation internationale du commerce» = ICITO)
+
 Asiatische Entwicklungsbank, Büro in Zürich
+
 Bank für internationalen Zahlungsausgleich (BIZ/BRI)
-Büro der Organisation der Vereinten Nationen für industrielle Entwicklung
-(ONUDI) in Zürich
+
+Büro der Organisation der Vereinten Nationen für industrielle Entwicklung (ONUDI) in Zürich
+
 Europäische Freihandelsassoziation (AELE)
+
 Europäische Organisation für Kernphysikalische Forschung (CERN)
+
 ICITO, siehe Allgemeines Zoll- und Handelsabkommen (GATT)
+
 Internationale Arbeitsorganisation (OIT)
+
 Internationale Organisation für Zivilschutz (OIPC)
+
 Internationaler Fernmeldeverein (UIT)
+
 Internationales Erziehungsamt (BIE)
+
 Interparlamentarische Union (UIP)
-Kommission für Völkerrecht (= Organ der Generalversammlung der Organisation
-der Vereinten Nationen)
+
+Kommission für Völkerrecht (= Organ der Generalversammlung der Organisation der Vereinten Nationen)
+
 Meteorologische Weltorganisation (OMM)
+
 Organisation der Vereinten Nationen (ONU) (Büro der Vereinten Nationen in Genf)
+
 Vereinigung Eisenerz exportierender Staaten (APEF)
+
 Weltgesundheitsorganisation (OMS)
+
 Weltorganisation für geistiges Eigentum (OMPI)
+
 Weltpostverein (UPU)
+
 Zwischenstaatliches Komitee für Auswanderung (CIM)
+
 Zwischenstaatliche Organisation für den internationalen Eisenbahnverkehr (OTIF)
-B. Internationale Organisation mit Sitz im Ausland
+
+## B. Internationale Organisation mit Sitz im Ausland
+
 Ernährungs- und Landwirtschaftsorganisation (FAO)
+
 Europarat
+
 Europäische Patentorganisation (OEB)
+
 Europäische Weltraumorganisation (ESA)
-21
-
-631.145.0
-
-Grundlagen der Zollerhebung
 
 Europäisches Zentrum für mittelfristige Wettervorhersage (CEPM)
+
 Internationale Atomenergieagentur (AIEA)
+
 Internationale Fernmeldesatellitenorganisation (INTELSAT)
+
 Internationale Zivilluftfahrtsorganisation (OACI)
+
 Internationaler Gerichtshof
+
 Organisation der Vereinten Nationen für industrielle Entwicklung (ONUDI)
+
 Organisation für Erziehung, Wissenschaft und Kultur (UNESCO)
+
 Organisation für wirtschaftliche Zusammenarbeit und Entwicklung (OCDE)
+
 Weltorganisation für Tourismus (OMT)
 
-22
+[^1]: SR 631.0
+[^2]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
+[^3]: SR 192.12
+[^4]: Eingefügt durch Anhang Ziff. 8 der Gaststaatverordnung vom 7. Dez. 2007 (SR 192.121).
+[^5]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
+[^6]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
+[^7]: Aufgehoben durch Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, mit Wirkung seit 1. Mai 2007 (SR 631.01).
+[^8]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
+[^9]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
+[^10]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
+[^11]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
+[^12]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
+[^13]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
+[^14]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
+[^15]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
+[^16]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
+[^17]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
+[^18]: Ausdruck gemäss Anhang Ziff. 8 der Gaststaatverordnung vom 7. Dez. 2007 (SR 192.121). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^19]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
+[^20]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
+[^21]: Eingefügt durch Anhang Ziff. 8 der Gaststaatverordnung vom 7. Dez. 2007 (SR 192.121).
+[^22]: SR 192.12
+[^23]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
+[^24]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
+[^25]: SR 631.01
+[^26]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
+[^27]: SR 631.01
+[^28]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
+[^29]: Aufgehoben durch Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, mit Wirkung seit 1. Mai 2007 (SR 631.01).
+[^30]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
+[^31]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
+[^32]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
+[^33]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
+[^34]: Eingefügt durch Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
+[^35]: Aufgehoben durch Ziff. I der V vom 23. Aug. 1989 (AS 1989 1768).
+[^36]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
+[^37]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
+[^38]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
+[^39]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
+[^40]: SR 210
+[^41]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
+[^42]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
+[^43]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
+[^44]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
+[^45]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
+[^46]: In der AS nicht veröffentlicht.
