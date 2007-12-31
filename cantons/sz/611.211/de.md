@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "611.211"
 title: "Vollzugsverordnung zur Verordnung über die Volksschule"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/84975/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/84977/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17223"
 format: "pdf-layout"
 ---
@@ -147,9 +147,9 @@ Für die Unterstützung von Schülerinnen und Schülern mit besonderen pädagogi
 
 <sup>4</sup> Es entscheidet im gleichen Verfahren über die Aufhebung der Sonderschulung oder der sonderschulischen Massnahmen und kann in diesen Fällen nach Anhören des Schulträgers die Zuweisung in eine besondere Klasse direkt vornehmen.
 
-###### § 13 Finanzierung – a) Heilpädagogische Früherziehung
+###### § 13[^3] Finanzierung – a) Angebote im Bereich Sonderschulung
 
-Der Regierungsrat kann zur Sicherung der heilpädagogischen Früherziehung Leistungsvereinbarungen mit Frühberatungs- und Therapiestellen abschliessen.
+Der Regierungsrat kann zur Sicherung der Angebote im Bereich der Sonderschulung Leistungsvereinbarungen mit privaten Anbietern und Institutionen abschliessen.
 
 ###### § 14 b) Gemeindebeitrag
 
@@ -218,9 +218,9 @@ Die Amtsdauer der nach bisherigem Recht bestellten Schulkommissionen der Heilpä
 
 ###### § 22 Aufhebung und Änderung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Beschlusses werden der Regierungsratsbeschluss betreffend den Vollzug der Verordnung über die Volksschulen (Volksschul-Statut) vom 18. Februar 1974[^3] und die Verordnung über die Verteilung der Kosten der Sonderschulung vom 21. April 1998[^4] aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten dieses Beschlusses werden der Regierungsratsbeschluss betreffend den Vollzug der Verordnung über die Volksschulen (Volksschul-Statut) vom 18. Februar 1974[^4] und die Verordnung über die Verteilung der Kosten der Sonderschulung vom 21. April 1998[^5] aufgehoben.
 
-<sup>2</sup> Die Vollzugsverordnung zur Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule vom 10. Dezember 2002[^5] wird wie folgt geändert:
+<sup>2</sup> Die Vollzugsverordnung zur Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule vom 10. Dezember 2002[^6] wird wie folgt geändert:
 
 | § 8a | Weiterbildung |
 |---|---|
@@ -242,13 +242,14 @@ Die Amtsdauer der nach bisherigem Recht bestellten Schulkommissionen der Heilpä
 
 ###### § 23 Veröffentlichung, Inkrafttreten
 
-<sup>1</sup> Dieser Beschluss tritt am 1. August 2006[^6] in Kraft.
+<sup>1</sup> Dieser Beschluss tritt am 1. August 2006[^7] in Kraft.
 
 <sup>2</sup> Er wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 21-69.
+[^1]: GS 21-69 mit Änderung vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159c).
 [^2]: SRSZ 611.210.
-[^3]: GS 16-375.
-[^4]: GS 19-304.
-[^5]: GS 20-319.
-[^6]: Abl 2006 1064.
+[^3]: Fassung vom 11. Dezember 2007.
+[^4]: GS 16-375.
+[^5]: GS 19-304.
+[^6]: GS 20-319.
+[^7]: Abl 2006 1064. Änderung vom 11. Dezember 2007 ist am 1. Januar 2008 (Abl 2007 2402) in Kraft getreten.
