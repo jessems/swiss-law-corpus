@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "143.110"
 title: "Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "1998-12-01"
-source: "https://www.lexfind.ch/tolv/82910/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/82912/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16795"
 format: "pdf-layout"
 ---
@@ -25,20 +25,21 @@ beschliesst:
 
 Der Regierungsrat ist die oberste leitende und vollziehende Behörde des Kantons.
 
-###### § 2 Aufgaben
+###### § 2[^2] Aufgaben
 
 <sup>1</sup> Der Regierungsrat erfüllt seine Aufgaben, indem er
 
 - a) seine Regierungstätigkeit ausübt;
 - b) die kantonale Verwaltung leitet;
 - c) wichtige Verwaltungshandlungen selbst vornimmt;
-- d) in der Verwaltungsrechtspflege tätig ist;
-- e) bei der Rechtssetzung des Kantons und des Bundes mitwirkt;
-- f) die Beziehungen zur Öffentlichkeit pflegt.
+- d) Programmvereinbarungen mit dem Bund abschliesst;
+- e) in der Verwaltungsrechtspflege tätig ist;
+- f) bei der Rechtssetzung des Kantons und des Bundes mitwirkt;
+- g) die Beziehungen zur Öffentlichkeit pflegt.
 
 <sup>2</sup> Er handelt dabei im Rahmen von Verfassung und Gesetz sowie unter Wahrung der Rechte des Volkes und des Kantonsrates.
 
-###### § 3[^2] Regierungstätigkeit
+###### § 3[^3] Regierungstätigkeit
 
 <sup>1</sup> Der Regierungsrat übt seine Regierungstätigkeit aus, indem er
 
@@ -63,6 +64,10 @@ Der Regierungsrat ist die oberste leitende und vollziehende Behörde des Kantons
 
 Der Regierungsrat nimmt wichtige Verwaltungshandlungen selbst vor. Vorbehalten bleibt die Übertragung an nachgeordnete Instanzen durch die Gesetzgebung.
 
+###### § 5a[^4] Abschluss von Programmvereinbarungen
+
+Der Regierungsrat ist für den Abschluss von Programmvereinbarungen mit dem Bund zuständig. Vorbehalten bleibt die Übertragung an nachgeordnete Instanzen durch die Gesetzgebung.
+
 ###### § 6 Rechtspflege
 
 Der Regierungsrat entscheidet über Beschwerden nach Massgabe der Gesetzgebung.
@@ -76,7 +81,7 @@ Der Regierungsrat beteiligt sich an der Rechtssetzung, indem er
 - c) im Rahmen seiner Befugnisse eigene Verordnungen erlässt;
 - d) die Vernehmlassungen verfasst, zu denen er vom Bund aufgefordert wird.
 
-###### § 8[^3] Beziehungen zur Öffentlichkeit
+###### § 8[^5] Beziehungen zur Öffentlichkeit
 
 <sup>1</sup> Der Regierungsrat informiert die Öffentlichkeit über seine Tätigkeit und fördert den Kontakt zwischen der Bevölkerung und der Verwaltung.
 
@@ -162,7 +167,7 @@ Die Staatskanzlei erfüllt ihre Aufgaben, indem sie
 
 # III. Die Departemente
 
-###### § 20[^4] Bestand
+###### § 20[^6] Bestand
 
 Es bestehen folgende Departemente:
 
@@ -226,7 +231,7 @@ Es bestehen folgende Departemente:
 
 <sup>3</sup> Sind mehrere Departemente an einem Geschäft interessiert, das vom Regierungsrat zu behandeln ist, wird ein Mitberichtsverfahren durchgeführt. Die leitende Stelle sorgt für die zeitgerechte Durchführung des Mitberichtsverfahrens und die Vollständigkeit der Akten.
 
-###### § 28[^5] Interdepartementale Ausschüsse
+###### § 28[^7] Interdepartementale Ausschüsse
 
 <sup>1</sup> Der Regierungsrat kann für die Abstimmung sachlich abgegrenzter Tätigkeiten interdepartementale Konferenzen oder Ausschüsse einsetzen.
 
@@ -242,7 +247,7 @@ Es bestehen folgende Departemente:
 
 ###### § 30 Aufhebung bisherigen Rechts
 
-Die Geschäftsordnung für den Regierungsrat des Kantons Schwyz vom 22. März 1968[^6] wird mit Inkrafttreten dieser Verordnung aufgehoben.
+Die Geschäftsordnung für den Regierungsrat des Kantons Schwyz vom 22. März 1968[^8] wird mit Inkrafttreten dieser Verordnung aufgehoben.
 
 ###### § 31 Inkrafttreten
 
@@ -250,12 +255,14 @@ Die Geschäftsordnung für den Regierungsrat des Kantons Schwyz vom 22. März 19
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach ihrem Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des lnkrafttretens.[^7]
+<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des lnkrafttretens.[^9]
 
-[^1]: GS 17-620 mit Änderungen vom 29. Januar 1992 (GS 18-210); in Kraft getreten am 1. Juli 1992 (GS 18-211).
-[^2]: Abs. 3 neu eingefügt am 16. September 1998; in Kraft getreten am 1. Dezember 1998 (AbI 1998 1332).
-[^3]: Abs. 1 in der Fassung vom 29. Januar 1992.
-[^4]: Buchstabe b) in der Fassung vom 29. Januar 1992.
-[^5]: Abs. 2 in der Fassung vom 29. Januar 1992.
-[^6]: GS 15-477, 16-242.
-[^7]: 1. Januar 1987 (GS 17-625).
+[^1]: GS 17-620 mit Änderungen vom 29. Januar 1992 (GS 18-210), vom 16. September 1998 (Geschäftsordnung KR, GS 19-323) und vom 28. März 2007 (Umsetzung NFA, GS 21-115a).
+[^2]: Abs. 1 Bst. d neu eingefügt am 28. März 2007; bisherige Bst. d-f werden zu Bst. e-g.
+[^3]: Abs. 3 neu eingefügt am 16. September 1998.
+[^4]: Neu eingefügt am 28. März 2007.
+[^5]: Abs. 1 in der Fassung vom 29. Januar 1992.
+[^6]: Bst. b in der Fassung vom 29. Januar 1992.
+[^7]: Abs. 2 in der Fassung vom 29. Januar 1992.
+[^8]: GS 15-477, 16-242.
+[^9]: 1. Januar 1987 (GS 17-625). Änderungen vom 29. Januar 1992 sind am 1. Juli 1992, vom 16. September 1998 am 1. Dezember 1998 (Abl 1998 1332) und vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398) in Kraft getreten.
