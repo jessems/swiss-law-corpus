@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "151.2"
 title: "Gesetz über die Rechtsstellung der Mitglieder des Regierungsrats"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/105357/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/105361/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20138"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ GS 23, 493
 BGS 111.1
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 151.2
 c) Verwaltungsrats-, Geschäftsführungs- und Kontrollstellenmandate von
@@ -122,7 +122,7 @@ Die Berechnung der massgebenden Jahre erfolgt vom Tag des Amtsantritts bis zum T
 Fassung gemäss Änderung vom 29. Jan. 1998 (GS 26, 11); in Kraft am 1. März 1998.
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 151.2
 Die ausserordentlichen Sparbeiträge werden unabhängig vom Alter der
@@ -139,9 +139,11 @@ Amt die Wahl zwischen:
 – der Weiterführung der Versicherung bei der Pensionskasse bis zur Vollendung des 64. Altersjahres auf eigene Kosten gemäss Bst. e, mit der
 Möglichkeit des jederzeitigen Austritts aus der Kasse im Rahmen des
 Freizügigkeitsrechts oder der jederzeitigen Geltendmachung des Anspruchs auf Rücktrittsrente.
-d) Wählen die Versicherten die Rücktrittsrente, so wird ihr Sparguthaben in
-eine Rente umgewandelt; der für das Rücktrittsalter 64 geltende gesetzliche Umwandlungssatz von 7,2 Prozent reduziert sich für jeden bis zum
-Alter 64 fehlenden Monat um 0,01 Prozentpunkte, beträgt aber mindestens 4 Prozent.
+d) Wählen die Versicherten die Rücktrittsrenten, so wird ihr Sparguthaben in
+eine Rente umgewandelt; der für das Rücktrittsalter 65 geltende Umwandlungssatz gemäss dem Gesetz über die Zuger Pensionskasse reduziert sich
+für jeden bis zum Alter 65 fehlenden Monat um 0,01 Prozent, beträgt aber
+mindestens 4 Prozent. Der Kanton erstattet der Pensionskasse bei Rentenbeginn die Kosten für die Versicherungsleistungen, welche die im
+Pensionskassengesetz vorgesehenen Leistungen übersteigen.1)
 e) Wird die Versicherung bei der Pensionskasse weitergeführt, so haben die
 Versicherten der Kasse die gesamten gesetzlichen Risiko- und Zusatzbeiträge (Arbeitnehmer- und Arbeitgeberanteil) zu entrichten; zur Äufnung
 ihres persönlichen Sparguthabens können sie Einlagen im Rahmen von
@@ -152,12 +154,13 @@ Schlussbestimmungen
 §9
 Änderung bisherigen Rechts
 Der Kantonsratsbeschluss über die Geschäftsordnung des Kantonsrates
-vom 1. Dezember 19321) wird wie folgt geändert:
-
+vom 1. Dezember 19322) wird wie folgt geändert:
 1)
+2)
 
 4
 
+Fassung gemäss § 38 Ziff. 3 Pensionskassengesetz vom 31. Aug. 2006 (GS 29, 435); in Kraft am 1. Jan. 2008.
 Die Änderungen sind in der GO KR publiziert.
 
 151.2
@@ -196,7 +199,7 @@ ausserordentlichen Sparbeiträge (§ 8 Bst. a) werden die bisherigen Amtsjahre a
 Fassung gemäss Änderung vom 29. Januar 1998 (GS 26, 11); in Kraft am 1. März 1998.
 
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 151.2
 § 11
