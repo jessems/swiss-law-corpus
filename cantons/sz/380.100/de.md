@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "380.100"
 title: "Gesetz über die Sozialhilfe"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/83071/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/83072/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16821"
 format: "pdf"
 ---
@@ -46,6 +46,7 @@ Subsidiarität
 In der Sozialhilfe ist in erster Linie die private Hilfe in Anspruch zu nehmen.
 Reicht die private Hilfe nicht aus, wirkt die öffentliche Sozialhilfe mit oder
 ersetzt sie.
+
 2
 
 §3
@@ -71,7 +72,7 @@ Einzelfalles.
 2
 Eigenständigkeit und Menschenwürde des Hilfesuchenden sind zu achten und
 zu fördern; insbesondere ist ihm ein angemessenes Mitspracherecht zu gewähren.
-SRSZ 31.1.2002
+SRSZ 1.2.2008
 
 1
 
@@ -131,20 +132,20 @@ nicht eine andere Instanz zuständig erklärt wird.
 1
 2
 
+2
+
 Regierungsrat
 
 Der Regierungsrat übt die Oberaufsicht über die öffentliche Sozialhilfe aus.
 Er erlässt die zu diesem Gesetz erforderlichen Vollzugsvorschriften.
 
+380.100
 § 10
 
 Departement
 
 Dem zuständigen Departement obliegen:
 a) Aufsicht über die öffentliche Sozialhilfe der Gemeinden und der kantonalen
-2
-
-380.100
 Spezialdienste;
 b) Koordination von öffentlicher und privater Sozialhilfe auf kantonaler Ebene;
 c) Vermittlung des Verkehrs zwischen den kommunalen Fürsorgebehörden und
@@ -172,13 +173,21 @@ e) Abklärungen für die Rechtspflege;
 f) Vollzug von Aufträgen und Anordnungen der Fürsorge- und Vormundschaftsbehörden und Zusammenarbeit mit anderen Behörden.
 § 12
 
+3
+
 Organisation
+
+1
 
 Die Sozialhilfe der Gemeinden wird gewährt durch:
 a) private oder öffentliche Institutionen, denen die Gemeinden diese Aufgaben
 übertragen;
 b) Sozialdienste einzelner oder mehrerer Gemeinden, sofern diese Aufgabe
 privaten oder öffentlichen Institutionen nicht übertragen wird.
+2
+Um Sozialhilfe fachgerecht zu gewähren, können mehrere Gemeinden einen
+regionalen Sozialdienst führen. Die Gemeinderäte der beteiligten Gemeinwesen
+schliessen dazu einen Zusammenarbeitsvertrag ab.
 
 4. Spezialdienste und private Sozialdienste
 § 13
@@ -186,6 +195,11 @@ privaten oder öffentlichen Institutionen nicht übertragen wird.
 Spezialdienste
 
 Der Kanton kann besondere Spezialdienste (Ehe-, Schwangerschafts- und Familienberatung, den sozial-medizinischen Dienst, Jugendberatung, Schutzaufsicht
+SRSZ 1.2.2008
+
+3
+
+380.100
 usw.), die nicht Teile der Sozialhilfe der Gemeinden sind, oder für die er nach
 Bundesrecht zuständig ist, privaten Institutionen übertragen oder selber führen.
 § 14
@@ -194,11 +208,7 @@ Private Sozialdienste
 
 Sofern private Institutionen Gewähr für eine fachgerechte Sozialhilfe bieten,
 können ihnen die öffentlichen Spezialdienste bestimmte Aufgaben übertragen.
-SRSZ 31.1.2002
 
-3
-
-380.100
 III. Arten der Sozialhilfe
 
 A. Wirtschaftliche Hilfe
@@ -225,33 +235,33 @@ Erziehung sowie eine ihren Fähigkeiten entsprechende Ausbildung zu ermöglichen
 4
 Wirtschaftliche Hilfe darf weder gepfändet noch abgetreten werden.
 § 17
+1
 
 Arten
-
-1
 
 Die wirtschaftliche Hilfe wird in der Regel in Bargeld, ausnahmsweise durch
 Erteilen von Gutsprachen oder auf andere Weise, gewährt.
 2
 Für Leistungen, die ein Hilfsempfänger von Dritten erwirkt (Ärzte, Spitäler,
 Wohnungsvermieter usw.) hat die Fürsorgebehörde nur einzustehen, soweit sie
-hiefür im voraus oder rechtzeitig Gutsprache geleistet hat.
+hiefür im Voraus oder rechtzeitig Gutsprache geleistet hat.
 3
 In dringenden Fällen, namentlich bei plötzlich eintretender Krankheit oder bei
 Unglücksfällen, darf die Gutsprache nicht verweigert werden, wenn die Hilfeleistung nach den Umständen sofort gewährt werden musste und die Gutsprache
 verlangt wird, sobald feststeht, dass für die Hilfeleistung keine andere Kostendeckung erwartet werden kann.
+4
+
+380.100
 § 18
-1
 
 Unterstützungswohnsitz
+
+1
 
 Der Unterstützungswohnsitz fällt in der Regel mit dem zivilrechtlichen Wohnsitz im Sinne von Art. 23 ff. ZGB zusammen.
 2
 Abweichende Bestimmungen über den Unterstützungswohnsitz (Beginn und
 Beendigung, Heim- und Anstaltsaufenthalt, Aufenthalt in Familienpflege, Wohnsitz der Familienangehörigen usw.) gemäss Bundesrecht sind auch im innerkantonalen Verhältnis anwendbar.
-4
-
-380.100
 
 2. Zahlungs- und Kostenersatzpflicht
 § 19
@@ -263,6 +273,7 @@ Wohngemeinde
 Die Wohngemeinde ist zahlungspflichtig für Personen mit Wohnsitz im Kanton.
 Vorbehalten bleibt der Rückgriff auf andere Kostenträger nach Bundesrecht
 oder Staatsverträgen.
+
 2
 
 § 20
@@ -301,6 +312,11 @@ Den amtlichen Verkehr zwischen den Gemeinden und mit den ausserkantonalen und au
 Departement.
 2
 Für das Verfahren (Unterstützungsanzeige, Abrechnung usw.) sind die Bestimmungen des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger sinngemäss anwendbar.
+SRSZ 1.2.2008
+
+5
+
+380.100
 
 3. Familienrechtliche Unterhalts- und Unterstützungspflicht, Rückerstattung
 § 24
@@ -316,12 +332,9 @@ zu machen.
 3
 Die Verwaltungskosten für die Vollstreckung von Unterhaltsansprüchen im
 Sinne von Art. 290 ZGB können dem Zahlungspflichtigen auferlegt werden.
-SRSZ 31.1.2002
-
-5
-
-380.100
 § 25
+
+4
 
 Rückerstattung
 
@@ -336,6 +349,12 @@ während ihrer Unmündigkeit erhalten hat.
 3
 Gegenüber Erben von Personen, die wirtschaftliche Hilfe bezogen haben, erstreckt sich die Rückerstattungspflicht höchstens auf die empfangene Erbschaft
 unter Berücksichtigung des Verwandtschaftsgrades und der persönlichen Beziehungen zum Erblasser.
+3a
+Wirtschaftliche Hilfe, die als Vorschuss im Hinblick auf Leistungen einer
+Sozialversicherung, einer Privatversicherung oder eines Dritten gewährt worden
+ist und für die rückwirkend Nachzahlungen entrichtet werden, ist zurückzuerstatten. Das Vorschuss leistende Gemeinwesen kann bei der Versicherung oder
+beim Dritten die direkte Auszahlung der Nachzahlung im Umfang der geleisteten
+Vorschüsse verlangen.
 4
 Wirtschaftliche Hilfe, die jemand für sich während seiner Unmündigkeit oder
 bis zum Abschluss einer ordentlichen Ausbildung genossen hat, muss der Empfänger nicht zurückerstatten.
@@ -351,94 +370,33 @@ kostentragenden Gemeinwesens geltend zu machen.
 
 B. Persönliche Hilfe
 § 27
+1
 
 Grundsatz
 
-1
-
 Wer in einer besonderen Lebenslage der Hilfe bedarf, kann bei der von der
 Fürsorgebehörde bezeichneten Stelle um Beratung und Betreuung nachsuchen.
+
+6
+
+380.100
 2
+
 Diese gewährt die persönliche Hilfe selbst oder vermittelt die Dienstleistungen
 anderer öffentlicher oder privater Stellen.
 3
 Benötigt der Hilfesuchende wirtschaftliche Hilfe, so ist der Fürsorgebehörde
 Antrag zu stellen.
+
 IV. Heime und andere Betriebe
-§ 28
+§§ 28 -32
 
-Zuständigkeit
+5
 
-1
-
-Die Gemeinden sind zuständig zur Errichtung, zum Unterhalt und zum Betrieb
-der erforderlichen Alters- und Pflegeheime, Bürgerheime sowie Kinderheime.
-2
-Mehrere Gemeinden können solche Heime in Form eines Zweckverbandes oder
-durch vertragliche Regelungen gemeinsam errichten und betreiben.
-3
-Anstelle der Gemeinden können Private solche Heime bauen und betreiben.
-§ 29
-1
-
-3
-
-Kantonsbeiträge:
-a) Alters- und Pflegeheime, Bürgerheime sowie Kinderheime
-
-Der Kanton fördert den Neu- und Umbau von Alters- und Pflegeheimen, Bürgerheimen sowie Kinderheimen durch Gewährung von Beiträgen an die Gemein6
-
-380.100
-den sowie an private gemeinnützige Institutionen.
-2
-Kantonsbeiträge werden nur gewährt, wenn das Bauvorhaben einem kommunalen oder regionalen Bedürfnis entspricht und sich die Standortgemeinde oder
-die interessierten Gemeinden des Einzugsgebietes an den Baukosten angemessen beteiligen.
-3
-Der Kantonsbeitrag beträgt 20 %.
-4
-Der Regierungsrat regelt die Höhe der anrechenbaren Kosten und entscheidet
-endgültig über den Beitrag.
-§ 30
-
-b) Ausserkantonale Heime und Betriebe
-
-1
-
-Der Kanton kann Bau- und Betriebsbeiträge an ausserkantonale Heime und
-andere Betriebe für Personen aller Altersstufen gewähren, die einer besonderen
-Behandlung und Betreuung bedürfen.
-2
-Voraussetzung ist, dass diese Heime oder Betriebe für den Vollzug dieses Gesetzes notwendig sind und innerhalb des Kantons keine gleichwertigen Einrichtungen in hinreichendem Masse zur Verfügung stehen.
-3
-Über Baubeiträge entscheidet unter Vorbehalt von § 30 Abs. 2 der Kantonsverfassung der Kantonsrat, über Betriebsbeiträge im Rahmen des Voranschlages der
-Regierungsrat.
-§ 31
-
-Bedingungen und Auflagen
-
-1
-
-Beitragszusicherungen können mit Auflagen und Bedingungen verbunden
-werden. Insbesondere kann verlangt werden, dass die Pensionstaxen in einem
-angemessenen Rahmen gehalten werden und dass die Heime hinsichtlich
-Standort den regionalen Bedürfnissen Rechnung tragen und baulich den besonderen Bedürfnissen der Gesundheit und Sicherheit genügen.
-2
-Bei Zweckentfremdung eines Heimes durch den Beitragsempfänger sind die
-Beiträge der öffentlichen Hand zurückzuerstatten. Die Rückerstattungspflicht
-erlischt nach 20 Jahren seit Baubeginn. Die Höhe der Rückerstattung richtet
-sich nach der Dauer der zweckentsprechenden Benützung.
-§ 32
-
-Bewilligungspflicht für private Heime
-
-1
-
-Zur Führung privater Heime und von Betrieben der privaten Sozialhilfe ist eine
-Bewilligung des Regierungsrates einzuholen.
-2
-Die Bewilligung wird erteilt, wenn die baulichen und betrieblichen Voraussetzungen der Zweckbestimmung des Heimes entsprechen.
 V. Kostentragung
 § 33
+
+6
 
 Gemeinden
 
@@ -446,14 +404,7 @@ Gemeinden
 
 Die Gemeinden tragen die Kosten:
 a) der kommunalen Sozialhilfe;
-
-SRSZ 31.1.2002
-
-7
-
-380.100
-b) der materiellen Hilfe, soweit die Gemeinde zahlungspflichtig ist;
-c) des Baus, Unterhalts und Betriebes von Heimen gemäss § 28 des Gesetzes.
+b) der materiellen Hilfe, soweit die Gemeinde zahlungspflichtig ist.
 2
 Sofern die Gemeinde bestimmte Aufgaben, die in ihren Zuständigkeitsbereich
 fallen, privaten Sozialdiensten überträgt, hat sie sich an den Kosten angemessen
@@ -486,6 +437,11 @@ Formloses Verfahren
 
 Das Verfahren vor der von der Fürsorgebehörde bezeichneten Stelle ist formlos.
 Gegen deren Tätigkeit kann Aufsichtsbeschwerde an die Fürsorgebehörde erhoben werden.
+SRSZ 1.2.2008
+
+7
+
+380.100
 § 36
 
 Verfahren vor der Fürsorgebehörde
@@ -498,22 +454,20 @@ Rechtsmittel
 
 Gegen Verfügungen der Fürsorgebehörde kann Beschwerde an den Regierungsrat
 erhoben werden.
+
 Vll. Schluss- und Übergangsbestimmungen
 § 38
 
 Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieses Gesetzes werden das Gesetz über die öffentliche
-4
+7
 Fürsorge vom 7. April 1965 und die dazugehörende Vollziehungsverordnung
-5
-vom 20. September 1965 aufgehoben.
 8
-
-380.100
+vom 20. September 1965 aufgehoben.
 § 39
 
-6
+9
 
 Übergangsbestimmungen
 
@@ -528,28 +482,32 @@ Volksabstimmung, Inkraftsetzung
 Dieses Gesetz wird der Volksabstimmung unterbreitet.
 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-7
+10
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 2
 
 1
 
-GS 17-435 mit Änderungen vom 27. Januar 1994 (GS 18-508) und vom 7. Februar 2001
-(Finanzausgleichsgesetz, Abl 2001 281).
+GS 17-435 mit Änderungen vom 27. Januar 1994 (GS 18-508), vom 7. Februar 2001 (Finanzausgleichsgesetz, GS 20-41) und vom 28. März 2007 (SEG, GS 21-124b).
 2
-Angenommen in der Volksabstimmung vom 4. Dezember 1983 mit 12 026 Ja gegen 9338
-Nein (Abl 1983 1061).
+Angenommen in der Volksabstimmung vom 4. Dezember 1983 mit 12 026 Ja gegen 9338 Nein
+(Abl 1983 1061).
 3
-Abs. 3 in der Fassung vom 7. Februar 2001.
+Abs. 2 neu eingefügt am 28. März 2007.
 4
-GS 15-77, 16-144.
+Abs. 3a neu eingefügt am 28. März 2007.
 5
-GS 15-163.
+Aufgehoben am 28. März 2007.
 6
-Abs. 2 am 27. Januar 1994 aufgehoben.
+Abs. 1 Bst. c aufgehoben am 28. März 2007.
 7
-1. Januar 1985 (GS 17-442); Änderungen vom 27. Januar 1994 am 1. Januar 1996 (GS 18509) und vom 7. Februar 2001 am 1. Januar 2002 (2001 970) in Kraft getreten.
-
-SRSZ 31.1.2002
-
+GS 15-77, 16-144.
+8
+GS 15-163.
 9
+Abs. 2 am 27. Januar 1994 aufgehoben.
+10
+1. Januar 1985 (GS 17-442); Änderungen vom 27. Januar 1994 am 1. Januar 1996 (GS 18509), vom 7. Februar 2001 am 1. Januar 2002 (Abl 2001 970) und vom 28. März 2007 am 1.
+Januar 2008 (Abl 2007 2051) in Kraft getreten.
+
+8
