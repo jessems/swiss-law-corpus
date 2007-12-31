@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "231.1"
 title: "Kantonale Zivilstandsverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/127586/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/127589/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22773"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Kantonale Zivilstandsverordnung
 (ZVO)
 (vom 1. Dezember 2004)1
 Der Regierungsrat,
-gestützt auf § 32 des EG zum ZGB vom 2. April 19112,
+gestützt auf § 32 des EG zum ZGB vom 2. April 19113,
 beschliesst:
 
 A. Zivilstandskreise
@@ -32,17 +32,17 @@ Vereinbarungen unterliegen der Genehmigung durch die kantonale
 Aufsichtsbehörde.
 
 B. Geschäftsbetrieb
-§ 2.5 Die Gemeinde stellt dem Zivilstandsamt mindestens ein Amtsräume
+§ 2.6 Die Gemeinde stellt dem Zivilstandsamt mindestens ein Amtsräume
 würdiges Lokal zur Vornahme der Trauungen und zur Beurkundung
 von eingetragenen Partnerschaften sowie zweckdienliche Räumlichkeiten für die übrigen zivilstandsamtlichen Tätigkeiten zur Verfügung.
-§ 3.5 1 Das Zivilstandsamt legt im Einvernehmen mit dem Ge- Öffnungszeiten
+§ 3.6 1 Das Zivilstandsamt legt im Einvernehmen mit dem Ge- Öffnungszeiten
 meinderat die Öffnungszeiten des Zivilstandsamtes und die Zeiten
 fest, während denen Ehepaare getraut und Partnerschaften beurkundet werden. Das Zivilstandsamt macht die Zeiten bekannt.
 2 An Sonn- und allgemeinen Feiertagen sowie an lokalen Feiertagen der Sitzgemeinde des Zivilstandsamtes werden keine Trauungen
 oder Beurkundungen von Partnerschaften vorgenommen. Davon ausgenommen sind Nottrauungen nach Art. 62 Abs. 3 der eidgenössischen
-Zivilstandsverordnung (ZStV)3 und Notbeurkundungen nach Art. 75a
-Abs. 3 ZStV3.
-1. 1. 07 - 55
+Zivilstandsverordnung (ZStV)4 und Notbeurkundungen nach Art. 75a
+Abs. 3 ZStV4.
+1. 1. 08 - 59
 
 1
 
@@ -63,14 +63,22 @@ Datensicherung
 § 5. Die Gemeinde sorgt für eine sichere Aufbewahrung der
 Register, Belege und elektronischen Datenträger.
 
+Sprachlich
+vermittelnde
+Personen
+
+§ 5 a.7 Für den Beizug von sprachlich vermittelnden Personen
+gemäss Art. 3 Abs. 2 ZStV4 gilt die Dolmetscherverordnung vom 26./
+27. November 20032.
+
 C. Personal
 Urkundspersonen ohne
 Fachausweis
 
 § 6. Personen, die den eidgenössischen Fachausweis erst nach
-ihrer Ernennung zur Zivilstandsbeamtin oder zum Zivilstandsbeamten erwerben werden (Art. 4 Abs. 4 ZStV3)5, erhalten die Berechtigung
+ihrer Ernennung zur Zivilstandsbeamtin oder zum Zivilstandsbeamten erwerben werden (Art. 4 Abs. 4 ZStV4)6, erhalten die Berechtigung
 zum elektronischen Abschliessen einer Beurkundung gemäss Art. 28
-ZStV3 nur, wenn sie mindestens drei Monate auf einem Zivilstandsamt
+ZStV4 nur, wenn sie mindestens drei Monate auf einem Zivilstandsamt
 tätig gewesen sind. Die Leiterin oder der Leiter des Zivilstandsamtes
 kann die Frist auf sechs Monate verlängern.
 
@@ -100,7 +108,6 @@ Aus- und
 Weiterbildung
 
 § 10. Die kantonale Aufsichtsbehörde kann Aus- und Weiterbildungskurse für obligatorisch erklären.
-
 2
 
 Kantonale Zivilstandsverordnung (ZVO)
@@ -110,7 +117,7 @@ Kantonale Zivilstandsverordnung (ZVO)
 D. Aufsichtsbehörden
 § 11. 1 Der Gemeinderat ist Aufsichts- und Beschwerdeinstanz, Gemeinderat
 soweit die Organisation des Zivilstandsamtes in Frage steht.
-2 Er beurteilt ausserdem Übertretungen gemäss Art. 91 ZStV3.
+2 Er beurteilt ausserdem Übertretungen gemäss Art. 91 ZStV4.
 § 12. 1 Kantonale Aufsichtsbehörde ist das Gemeindeamt des Kantonale Aufsichtsbehörde
 Kantons Zürich.
 2 Der kantonalen Aufsichtsbehörde kommen die im Bundesrecht
@@ -119,9 +126,9 @@ a. Inspektion der Zivilstandsämter,
 b. fachliche Unterstützung der Zivilstandsämter,
 c. Benutzerverwaltung für Infostar und Vergabe der Benutzerrechte,
 d. periodische Prüfung der Vorkehrungen der Gemeinden zur Datensicherung,
-e. Behandlung von Beschwerden gemäss Art. 90 Abs. 1 ZStV3, unter
+e. Behandlung von Beschwerden gemäss Art. 90 Abs. 1 ZStV4, unter
 Vorbehalt der Zuständigkeit des Gemeinderates,
-f. Mitteilungen gemäss Art. 1 Abs. 5 ZStV3.
+f. Mitteilungen gemäss Art. 1 Abs. 5 ZStV4.
 
 E. Finanzierung
 § 13. 1 Die Gemeinden tragen sämtliche Kosten ihres Zivilstandsamtes, einschliesslich die Kosten der obligatorisch erklärten Aus- und
@@ -139,7 +146,7 @@ für die Beurkun2. das Zivilstandsamt am zürcherischen Heimatort einer der bete
 ten Personen,
 3. das Zivilstandsamt am Sitz der Behörde, die erstinstanzlich entschieden hat.
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 3
 
@@ -147,9 +154,9 @@ ten Personen,
 
 Kantonale Zivilstandsverordnung (ZVO)
 
-2 Verwaltungsverfügungen des Bundes gemäss Art. 22 Abs. 2 ZStV3
+2 Verwaltungsverfügungen des Bundes gemäss Art. 22 Abs. 2 ZStV4
 und ausländische Entscheidungen oder Urkunden gemäss Art. 23 Abs. 1
-ZStV3 werden vom Zivilstandsamt am Heimatort einer der beteiligten
+ZStV4 werden vom Zivilstandsamt am Heimatort einer der beteiligten
 Personen beurkundet.
 
 b. Mitteilung
@@ -167,13 +174,13 @@ kantonalen Aufsichtsbehörde
 
 § 16. 1 Besteht bei der Beurkundung des Personenstandes, in
 einem Eheschliessungsverfahren oder in einem Verfahren zur Eintragung einer Partnerschaft ein Bezug zum Ausland, werden die Akten
-der kantonalen Aufsichtsbehörde zur Prüfung unterbreitet.5
+der kantonalen Aufsichtsbehörde zur Prüfung unterbreitet.6
 2 Die kantonale Aufsichtsbehörde prüft insbesondere
 a. die Frage der Namensführung, wenn ausländisches Recht auf den
 Namen anwendbar ist oder sein könnte,
 b. die vorgelegten Urkunden, wenn der das Kind anerkennende
 Vater oder das Kind nicht Schweizer Bürger ist,
-c.5 die Akten des Vorbereitungsverfahrens, wenn die Braut, der Bräutigam, eine einzutragende Partnerin oder ein einzutragender Partner
+c.6 die Akten des Vorbereitungsverfahrens, wenn die Braut, der Bräutigam, eine einzutragende Partnerin oder ein einzutragender Partner
 das Schweizer Bürgerrecht nicht besitzt.
 3 Die kantonale Aufsichtsbehörde kann ein Zivilstandsamt von der
 Vorlegungspflicht ganz oder teilweise befreien.
@@ -224,7 +231,7 @@ aufgehoben.
 4 Die Zivilstandsämter erstatten jährlich Bericht an die kantonale
 Aufsichtsbehörde über den Stand der Rückerfassung in ihrem Zivilstandskreis.
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 5
 
@@ -233,18 +240,21 @@ Inkrafttreten
 
 Kantonale Zivilstandsverordnung (ZVO)
 
-§ 24. 1 Diese Verordnung tritt nach Genehmigung4 durch den
+§ 24. 1 Diese Verordnung tritt nach Genehmigung5 durch den
 Bund auf den 1. Januar 2005 in Kraft.
-2 § 15 tritt mit Art. 22 und 43 Abs. 1–3 ZStV3 in Kraft.
+2 § 15 tritt mit Art. 22 und 43 Abs. 1–3 ZStV4 in Kraft.
 
 1
 
 OS 59, 388.
-LS 230.
-3 SR 211.112.2.
-4 Vom Bund genehmigt am 22. Dezember 2004.
-5 Fassung gemäss RRB vom 29. November 2006 (OS 61, 485; ABl 2006, 1696).
+LS 211.17.
+3 LS 230.
+4 SR 211.112.2.
+5 Vom Bund genehmigt am 22. Dezember 2004.
+6 Fassung gemäss RRB vom 29. November 2006 (OS 61, 485; ABl 2006, 1696).
 In Kraft seit 1. Januar 2007.
+7 Eingefügt durch RRB vom 29. November 2006 (OS 61, 485; ABl 2006, 1696).
+In Kraft seit 1. Januar 2008.
 2
 
 6
@@ -333,7 +343,7 @@ Regensdorf
 Boppelsen, Buchs, Dällikon, Dänikon,
 Hüttikon, Otelfingen und Regensdorf
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 7
 
