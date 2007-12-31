@@ -3,48 +3,129 @@ jurisdiction: "SG"
 number: "716.1"
 title: "Verordnung zum eidgenössischen Rohrleitungsgesetz"
 lang: "de"
-version: "2000-04-01"
-source: "https://www.lexfind.ch/tolv/73503/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/73511/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14547"
 format: "pdf"
 ---
+
+Gesetzessammlung des Kantons St.Gallen
 
 716.1
 
 Verordnung
 zum eidgenössischen Rohrleitungsgesetz
-vom 21. September 1993 1
+vom 21. September 1993 (Stand 30. Oktober 2007)
+
 Landammann und Regierungsrat des Kantons St.Gallen
 erlassen
-in Anwendung von Art. 17 f. des Grossratsbeschlusses über
-umweltgefährdende Stoffe und Anlagen vom 6. April 19892,
-in Ausführung von Art. 52 Abs. 3 des eidgenössischen Rohrleitungsgesetzes
-vom 4. Oktober 19633
-als Verordnung:
+in Anwendung von Art. 17 f. des Grossratsbeschlusses über umweltgefährdende
+Stoffe und Anlagen vom 6. April 19891,
+in Ausführung von Art. 52 Abs. 3 des eidgenössischen Rohrleitungsgesetzes vom
+4. Oktober 19632
+als Verordnung:3
+Art. 1*
 
 Zuständigkeit
 a) Bewilligung
-Art. 1.
-1 Das Amt für Umweltschutz bewilligt Bau und Betrieb von
-Rohrleitungsanlagen.
-2 Es erteilt einem Betreiber eines Gasverteilnetzes mit einem Betriebsdruck
-von höchstens 1 bar eine generelle Bewilligung für Bau und Betrieb, wenn
-dieser es beantragt und nachweist, dass er Gewähr für ordnungsgemässen Bau
-und Betrieb bietet.
-b) Aufsicht
-Art. 2.
-1 Das Baudepartement übt die Aufsicht aus.
-2 Es kann Dritte beiziehen.
-Art. 3.4
+
+Das Amt für Umwelt und Energie bewilligt Bau und Betrieb von Rohrleitungsanlagen.
 1
 
-Vollzugsbeginn
-Art. 4.
-1 Diese Verordnung wird ab 1. Oktober 1993 angewendet.
+Es erteilt einem Betreiber eines Gasverteilnetzes mit einem Betriebsdruck von
+höchstens 1 bar eine generelle Bewilligung für Bau und Betrieb, wenn dieser es beantragt und nachweist, dass er Gewähr für ordnungsgemässen Bau und Betrieb
+bietet.
+2
 
-1 nGS 28–79. Im Amtsblatt veröffentlicht am 27. September 1993, ABl
-1993, 2140; in Vollzug ab 1. Oktober 1993. Geändert durch Art. 10 VKoV
-vom 24. November 1998, nGS 34–13 (sGS 731.21).
-2 sGS 672.53.
-3 SR 746.1.
-4 Aufgehoben durch VKoV.
+Art. 2
+
+b) Aufsicht
+
+1
+
+Das Baudepartement übt die Aufsicht aus.
+
+2
+
+Es kann Dritte beiziehen.
+
+Art. 3*
+
+1
+2
+3
+
+…
+
+sGS 672.53.
+SR 746.1.
+nGS 28–79; nGS 34–11. Im Amtsblatt veröffentlicht am 27. September 1993, ABl 1993, 2140;
+in Vollzug ab 1. Oktober 1993.
+
+nGS 28-79
+
+716.1
+Art. 4
+1
+
+2
+
+Vollzugsbeginn
+
+Diese Verordnung wird ab 1. Oktober 1993 angewendet.
+
+716.1
+
+* Änderungstabelle - Nach Bestimmung
+Bestimmung
+Erlass
+Art. 1
+Art. 3
+
+Änderungstyp
+Grunderlass
+geändert
+aufgehoben
+
+nGS-Fundstelle
+28-79
+42–101
+34–13
+
+Erlassdatum
+21.09.1993
+30.10.2007
+24.11.1998
+
+Vollzugsbeginn
+01.10.1993
+keine Angabe
+keine Angabe
+
+Änderungstyp
+Grunderlass
+aufgehoben
+geändert
+
+nGS-Fundstelle
+28-79
+34–13
+42–101
+
+* Änderungstabelle - Nach Erlassdatum
+Erlassdatum
+21.09.1993
+24.11.1998
+30.10.2007
+
+Vollzugsbeginn
+01.10.1993
+keine Angabe
+keine Angabe
+
+Bestimmung
+Erlass
+Art. 3
+Art. 1
+
+3
