@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/592"
 title: "Ordonnance du 18 août 2004 sur les médicaments vétérinaires (OMédV)"
 short: "OMédv"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-592-20060101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-592-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les médicaments vétérinaires
 812.212.27
 
 (OMédV)
-du 18 août 2004 (Etat le 13 décembre 2005)
+du 18 août 2004 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 5, al. 2, let. b, 42, al. 3, 44 et 82, al. 2, de la loi du 15 décembre 2000
@@ -958,11 +958,11 @@ b.
 
 dans les commerces de détail dont l’assortiment médicamenteux est majoritairement constitué de médicaments vétérinaires;
 
-c.
-
-dans les exploitations d’animaux de rente.
-
+c.18 dans les exploitations enregistrées conformément à l’art. 3, al. 3, de l’ordonnance du 23 novembre 2005 sur la production primaire19.
 2 Ils sont notamment habilités:
+
+18
+19
 
 a.
 
@@ -980,16 +980,20 @@ c.
 à prescrire, dans des cas particuliers, des visites des exploitations supplémentaires à celles qui sont prévues par la convention Médvét lorsque des
 contrôles ou des inspections font apparaître des manquements compromettant la sécurité alimentaire ou la santé des animaux;
 
-d.
-
-à prélever des échantillons d’animaux vivants ou abattus, de médicaments et
-d’aliments pour animaux;
+Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 14 nov. 2007 sur la coordination des
+inspections, en vigueur depuis le 1er janv. 2008 (RS 910.15).
+RS 916.020
 
 13
 
 812.212.27
 
 Substances thérapeutiques
+
+d.
+
+à prélever des échantillons d’animaux vivants ou abattus, de médicaments et
+d’aliments pour animaux;
 
 e.
 
@@ -1013,18 +1017,46 @@ une directive technique la forme et le contenu des contrôles. En collaboration 
 les offices fédéraux compétents, il veille à ce que les contrôles prévus par la présente
 ordonnance soient coordonnés avec les contrôles relevant de la compétence desdits
 offices.
-Art. 31
+Art. 3120
 
-Fréquence des contrôles
+Fréquence et délégation des inspections
 
-1 S’agissant des commerces de détail et des pharmacies vétérinaires privées qui
+1 Les commerces de détail et les pharmacies vétérinaires privées qui détiennent des
 
-détiennent des médicaments pour animaux de rente, ils doivent être contrôlés au
-moins tous les cinq ans; s’agissant des cabinets vétérinaires pour animaux de compagnie et des détenteurs d’animaux de rente, ils doivent être contrôlés au moins tous
-les dix ans.
-2 Tout contrôle supplémentaire est fonction des risques.
+médicaments pour animaux de rente sont inspectés tous les cinq ans au minimum,
+les cabinets vétérinaires soignant uniquement des animaux de compagnie, tous les
+dix ans au minimum.
+2 Des inspections supplémentaires sont effectuées en fonction des risques.
+3 La fréquence des inspections effectuées dans les exploitations de production pri-
+
+maire est fixée conformément à l’ordonnance du 14 novembre 2007 sur la coordination des inspections21.
+4 Les cantons peuvent déléguer les inspections à des services accrédités conformé-
+
+ment à la norme ISO/IEC 1702022 «Critères généraux pour le fonctionnement de
+différents types d’organismes procédant à l’inspection» et à l’ordonnance du 17 juin
+1996 sur l’accréditation et la désignation23.
+
+20
+21
+22
+
+23
+
+14
+
+Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 14 nov. 2007 sur la coordination des
+inspections, en vigueur depuis le 1er janv. 2008 (RS 910.15).
+RS 910.15
+Le texte de cette norme est disponible auprès de l’Association suisse de normalisation,
+Bürglistrasse 29, 8400 Winterthour (www.snv.ch), tél.: 052 224 54 82,
+fax: 052 224 54 74, courriel: verkauf@snv.ch.
+RS 946.512
+
+Médicaments vétérinaires
 
 Art. 32
+
+812.212.27
 
 Obligation de collaborer
 
@@ -1056,8 +1088,6 @@ Comptes rendus périodiques à l’institut
 
 1 Les organes de contrôle rendent compte périodiquement à l’institut:
 
-14
-
 a.
 
 du nombre d’exploitations contrôlées;
@@ -1066,8 +1096,6 @@ b.
 
 du nombre et du type de contestations;
 
-Médicaments vétérinaires
-
 c.
 
 des mesures administratives ordonnées;
@@ -1075,8 +1103,6 @@ des mesures administratives ordonnées;
 d.
 
 des plaintes pénales déposées.
-
-812.212.27
 
 2 L’institut évalue ces comptes rendus et les publie sous une forme appropriée.
 
@@ -1088,7 +1114,7 @@ Exigences auxquelles doivent satisfaire les organes de contrôle
 
 sente ordonnance doivent disposer d’un système d’assurance-qualité conforme aux
 normes internationales reconnues et être accrédités conformément à l’ordonnance du
-17 juin 1996 sur l’accréditation et la désignation18.
+17 juin 1996 sur l’accréditation et la désignation24.
 2 Les inspecteurs doivent justifier de qualifications professionnelles adéquates et
 
 d’une expérience pratique; ils doivent en outre suivre régulièrement une formation
@@ -1096,7 +1122,7 @@ continue.
 3 Les inspecteurs doivent être indépendants des exploitations qu’ils inspectent. Ils
 
 sont tenus de se récuser lorsqu’ils se trouvent dans l’un des cas prévus par l’art. 10
-de la loi fédérale du 20 décembre 1968 sur la procédure administrative19.
+de la loi fédérale du 20 décembre 1968 sur la procédure administrative25.
 
 Section 2
 Exigences relatives au traitement des données de consommation
@@ -1105,6 +1131,19 @@ Art. 35
 Devoir de communication
 
 L’institut peut demander la mise à disposition des données suivantes:
+
+24
+25
+
+RS 946.512
+RS 172.021
+
+15
+
+812.212.27
+
+Substances thérapeutiques
+
 a.
 
 s’agissant des personnes soumises à l’obligation de tenir un registre des
@@ -1132,26 +1171,13 @@ Collections de données
 2 Les organes de contrôle compétents en vertu de la présente ordonnance sont autori-
 
 sés à traiter les données personnelles de leur propre chef.
-
-18
-19
-
-RS 946.512
-RS 172.021
-
-15
-
-812.212.27
-
-Substances thérapeutiques
-
 3 L’institut peut mettre les données recueillies à la disposition de l’OFSP, de l’OVF
 
 et de l’OFAG.
 4 Les données peuvent être publiées sous forme anonymisée.
 5 Le traitement des données personnelles est soumis à la loi fédérale du 19 juin 1992
 
-sur la protection des données20.
+sur la protection des données26.
 
 Chapitre 6
 
@@ -1172,11 +1198,27 @@ Art. 39
 
 Dispositions transitoires
 
-1 ...21
+1 ...27
 2 Les organes de contrôle doivent satisfaire aux exigences fixées à l’art. 34 dans un
 
 délai de cinq ans à compter de l’entrée en vigueur de la présente ordonnance.
-3 ...22
+3 ...28
+26
+27
+28
+
+16
+
+RS 235.1
+Abrogé par le ch. II 1 de l’annexe 2 à l’O du 23 nov. 2005 sur les denrées alimentaires et
+les objets usuels, avec effet au 1er janv. 2006 (RS 817.02).
+Abrogé par le ch. II 1 de l’annexe 2 à l’O du 23 nov. 2005 sur les denrées alimentaires et
+les objets usuels, avec effet au 1er janv. 2006 (RS 817.02).
+
+Médicaments vétérinaires
+
+812.212.27
+
 4 Les prémélanges pour aliments médicamenteux dont l’information n’indique pas si
 
 le mélange est adapté au procédé de préparation prévu (art. 19, let. c) peuvent encore
@@ -1196,21 +1238,12 @@ al. 2 à 4.
 3 Les art. 9 et 18 à 21 entrent en vigueur le 1er juillet 2005.
 4 Les art. 8, al. 2, et 11, al. 2, let. c, entrent en vigueur le 1er janvier 2006.
 
-20
-21
-22
-
-16
-
-RS 235.1
-Abrogé par le ch. II 1 de l’annexe 2 à l’O du 23 nov. 2005 sur les denrées alimentaires et
-les objets usuels, avec effet au 1er janv. 2006 (RS 817.02).
-Abrogé par le ch. II 1 de l’annexe 2 à l’O du 23 nov. 2005 sur les denrées alimentaires et
-les objets usuels, avec effet au 1er janv. 2006 (RS 817.02).
-
-Médicaments vétérinaires
+17
 
 812.212.27
+
+Substances thérapeutiques
+
 Annexe 1
 (art. 10, al. 2)
 
@@ -1269,22 +1302,22 @@ Obligation d’archiver
 
 vétérinaire pendant au moins trois ans.
 
-17
+18
+
+Médicaments vétérinaires
 
 812.212.27
-
-Substances thérapeutiques
 
 2 Le vétérinaire est tenu d’archiver les copies de ces documents dans la documenta-
 
 tion visée à l’art. 27, al. 2. Toute autre visite de l’exploitation doit également y être
 consignée.
 
-18
+19
 
 812.212.27
 
-Médicaments vétérinaires
+Substances thérapeutiques
 
 Annexe 2
 (art. 12 à 14)
@@ -1384,13 +1417,13 @@ V
 
 oral, parentéral
 
-Remarques
+20
 
-19
+Remarques
 
 812.212.27
 
-Substances thérapeutiques
+Médicaments vétérinaires
 
 Principe actif
 
@@ -1528,13 +1561,13 @@ Ag
 oral
 topique
 
-20
-
 Remarques
+
+21
 
 812.212.27
 
-Médicaments vétérinaires
+Substances thérapeutiques
 
 Principe actif
 
@@ -1663,6 +1696,8 @@ oral, parentéral
 topique
 oral
 
+22
+
 Remarques
 
 Prophylaxie des
@@ -1670,11 +1705,9 @@ infections
 mammaires chez la
 vache
 
-21
-
 812.212.27
 
-Substances thérapeutiques
+Médicaments vétérinaires
 
 Principe actif
 
@@ -1794,8 +1827,6 @@ topique
 intramammaire, oral et
 topique
 
-22
-
 Ai
 D
 
@@ -1814,9 +1845,11 @@ Désinfectant pour poissons;
 délai d’attente selon
 Swissmedic
 
+23
+
 812.212.27
 
-Médicaments vétérinaires
+Substances thérapeutiques
 
 Principe actif
 
@@ -1918,6 +1951,8 @@ Gonadoréline et D-PHE6gonadoréline
 Gonadotrophine
 Goudron de bois résineux
 
+24
+
 Tonique utérin post-partum
 pour les vaches et les truies
 Désinfectant pour trayons
@@ -1966,11 +2001,9 @@ Swissmedic
 Maladies des onglons chez
 les ruminants et les porcs
 
-23
-
 812.212.27
 
-Substances thérapeutiques
+Médicaments vétérinaires
 
 Principe actif
 
@@ -2087,8 +2120,6 @@ Romifidine
 
 Tr
 
-24
-
 parentéral
 
 oral
@@ -2131,9 +2162,11 @@ pour chevaux;
 délai d’attente selon
 Swissmedic
 
+25
+
 812.212.27
 
-Médicaments vétérinaires
+Substances thérapeutiques
 
 Principe actif
 
@@ -2180,27 +2213,26 @@ D
 
 oral, topique
 
+26
+
 Usage ophtalmique
 délai d’attente selon
 Swissmedic
 
-25
+Médicaments vétérinaires
 
 812.212.27
-
-Substances thérapeutiques
-
 Annexe 3
 (art. 37)
 
 Modification du droit en vigueur
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-1. Ordonnance du 17 octobre 2001 sur les médicaments23
+1. Ordonnance du 17 octobre 2001 sur les médicaments29
 Art. 29, al. 3
 ...
 
-2. Ordonnance du 1er mars 1995 sur l’hygiène des viandes24
+2. Ordonnance du 1er mars 1995 sur l’hygiène des viandes30
 Préambule
 ...
 Art. 13
@@ -2214,35 +2246,34 @@ Art. 20
 Art. 47, al. 2
 Abrogé
 
-23
-24
-
-26
+29
+30
 
 RS 812.212.21. La modification mentionnée ci-dessous est insérée dans ladite
 ordonnance.
 [RO 1995 1666, 1998 1575 annexe ch. 1, 1999 1523 annexe ch. 1, 2003 4955 art. 5,
 2004 3079 art. 43 al. 2 ch. 1. RO 2005 5493 annexe ch. 1]
 
-Médicaments vétérinaires
-
-812.212.27
-
-3. Ordonnance du 27 juin 1995 sur les épizooties25
-Art. 302, al. 3, let. c
-Abrogé
-
-25
-
-RS 916.401
-
 27
 
 812.212.27
 
+3. Ordonnance du 27 juin 1995 sur les épizooties31
+Art. 302, al. 3, let. c
+Abrogé
+
+31
+
+28
+
+RS 916.401
+
 Substances thérapeutiques
 
-Annexe 426
+Médicaments vétérinaires
+
+812.212.27
+Annexe 432
 (art. 10a)
 
 Substances et préparations dont l’administration
@@ -2250,9 +2281,7 @@ aux animaux de rente est interdite
 Il est interdit d’administrer aux animaux de rente les substances et les préparations
 suivantes:
 
-26
-
-28
+32
 
 a.
 
@@ -2277,3 +2306,11 @@ le métronidazole, les nitrofuranes (y compris la furazolidone), le ronidazole.
 
 Introduite par le ch. II 1 de l’annexe 2 à l’O du 23 nov. 2005 sur les denrées alimentaires
 et les objets usuels, en vigueur depuis le 1er janv. 2006 (RS 817.02).
+
+29
+
+812.212.27
+
+30
+
+Substances thérapeutiques
