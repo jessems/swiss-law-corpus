@@ -3,266 +3,91 @@ jurisdiction: "TG"
 number: "831.3"
 title: "Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/89178/de"
+version: "2008-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/831.3/versions/2274/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18019"
-format: "pdf"
+format: "lexwork"
 ---
 
 831.3
 
-Gesetz über Ergänzungsleistungen zur Alters-,
-Hinterlassenen- und Invalidenversicherung
-vom 25. August 1971 1)
+Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
 
-I. Persönliche und wirtschaftliche Voraussetzungen
-§ 1 2)
-1
-Der Anspruch auf Ergänzungsleistungen richtet sich nach dem
-Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und
-Invalidenversicherung 3).
-2
-Abweichende Regelungen in Staatsverträgen bleiben vorbehalten.
-§ 2 4)
-1
-Der Betrag für den allgemeinen Lebensbedarf entspricht den jeweils
-höchstzulässigen Ansätzen gemäss Artikel 3b Absatz 1 Buchstabe a des
-Bundesgesetzes 3).
-2)2 Kosten, die durch den Aufenthalt in einem Altersheim entstehen,
-werden höchstens im Rahmen des um drei Viertel erhöhten Betrages für
-den allgemeinen Lebensbedarf für Alleinstehende gemäss Artikel 3b
-Absatz 1 Buchstabe a Ziffer 1 des Bundesgesetzes berücksichtigt.
-§ 3 4)
-Der Freibetrag für Liegenschaften gemäss Artikel 3c Absatz 1 Buchstabe
-c des Bundesgesetzes 3) beträgt Fr. 75 000.–.
+vom 25.04.2007 (Stand 01.01.2008)
 
-Anspruch
+# 1. Zuständigkeit
 
-Betrag für den
-allgemeinen
-Lebensbedarf
+###### § 1 Gemeindezweigstelle
 
-Freibetrag
+<sup>1</sup> Gesuche um Ausrichtung von Ergänzungsleistungen sind schriftlich bei der Gemeindezweigstelle am Wohnsitz der gesuchstellenden Person einzureichen.
 
-1) Vom Eidgenössischen Departement des Innern genehmigt am 17. November
+###### § 2 Kantonale Ausgleichskasse
 
-1971, in Kraft gesetzt auf den 1. Januar 1972.
+<sup>1</sup> Die kantonale Ausgleichskasse ist für die Festsetzung, Auszahlung und allfällige Rückforderung von Ergänzungsleistungen zuständig.
 
-2) Fassung gemäss G vom 8. September 2004, vom Bund genehmigt am 1. Dezem-
+<sup>2</sup> Sie informiert die möglicherweise anspruchsberechtigten Personen in angemessener Weise.
 
-ber 2004, in Kraft gesetzt auf den 1. Januar 2005.
+# 2. Anspruchsberechtigung und Bemessung
 
-3) SR 831.30
-4) Fassung gemäss
+###### § 3 Grundsatz
 
-G vom 28. September 1998, vom Bund genehmigt am
-16. Dezember 1998, in Kraft gesetzt auf den 1. Januar 1999.
+<sup>1</sup> Der Anspruch auf Ergänzungsleistungen richtet sich nach dem Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung[^1].
 
-1/2005
+###### § 4 Begrenzung der Tagestaxe
 
-1
+<sup>1</sup> Der Regierungsrat bestimmt die maximal anrechenbare Tagestaxe für in Heimen oder Spitälern lebende Personen im Rahmen von Fr. 85 bis Fr. 300.
 
-831.3
+<sup>2</sup> Bei der Bemessung der Tagestaxe sind die Art des Aufenthaltes und die Pflege- oder Betreuungsbedürftigkeit zu berücksichtigen.
 
-Ergänzungsleistungen zur AHV/IV - G
+<sup>3</sup> Besondere Formen der Unterbringung können den Heimen gleichgestellt werden.
 
-Vermögensverzehr
+###### § 5 Vermögensverzehr
 
-§ 3a 1)
-Für Altersrentner in einem Heim oder Spital wird als Vermögensverzehr
-im Sinne von Artikel 5 Absatz 3 Buchstabe b des Bundesgesetzes 2) ein
-Fünftel angerechnet.
+<sup>1</sup> Für in Heimen oder Spitälern lebende Personen werden als Vermögensverzehr 20 Prozent angerechnet.
 
-Mietzins
+###### § 6 Persönliche Auslagen
 
-§ 4 1)
-Als Ausgabe wird der tatsächliche Mietzins einschliesslich der Nebenkosten bis zu den jeweiligen Höchstbeträgen gemäss Artikel 5 Absatz 1
-Buchstabe b des Bundesgesetzes 2) anerkannt.
+<sup>1</sup> Für in Heimen oder Spitälern lebende Personen werden bezogen auf den Betrag für den allgemeinen Lebensbedarf für Alleinstehende folgende Ansätze für persönliche Auslagen anerkannt:
 
-Persönliche
-Auslagen
+- 1. bei Aufenthalt in einem Altersheim oder Invalidenwohnheim 25 Prozent;
+- 2. bei Aufenthalt in einem Pflegeheim oder Spital 15 Prozent.
 
-§ 4a 3)
-Bei Aufenthalt in einem Heim oder Spital wird der Betrag für persönliche
-Auslagen anerkannt. Dieser wird aufgrund des Betrages für den
-allgemeinen Lebensbedarf für Alleinstehende gemäss Artikel 3b Absatz 1
-Buchstabe a Ziffer 1 des Bundesgesetzes 2) berechnet und beträgt 15
-Prozent bei Aufenthalt in einem Pflegeheim oder Spital, 25 Prozent bei
-Aufenthalt in einem Altersheim oder Invalidenwohnheim.
+###### § 7 Krankheits- und Behinderungskosten
 
-II. Organisation und Verfahren
-Kantonale
-Ausgleichskasse
+<sup>1</sup> Der Anspruch auf Vergütung der ausgewiesenen Krankheits- und Behinderungskosten im Sinne von Art. 14 Abs. 1 lit. a bis lit. f des Bundesgesetzes besteht, soweit sie nicht von Dritten erbracht wird, im Umfang einer einfachen, wirtschaftlichen und zweckmässigen Leistungserbringung.
 
-Einreichung
-der Gesuche
+<sup>2</sup> Als Höchstbeträge für Krankheits- und Behinderungskosten gelten die in Art. 14 Abs. 3 bis Abs. 5 des Bundesgesetzes festgelegten Ansätze.
 
-§ 5
-1)1 Die Anwendung dieses Gesetzes wird der kantonalen Ausgleichskasse
-übertragen. Diese zieht die Gemeindezweigstellen zur Mithilfe heran und
-informiert die möglichen Anspruchsberechtigten in angemessener Weise.
-2
-Die der kantonalen Ausgleichskasse erwachsenden Kosten gehen zu
-Lasten des Kantons.
-§ 6
-1
-Gesuche um Ausrichtung von Ergänzungsleistungen sind der Gemeindezweigstelle am Wohnsitz des Gesuchstellers einzureichen.
-2
-Die kantonale Ausgleichskasse entscheidet über die Gesuche.
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten.
 
-1) Fassung
+###### § 8 Auskunft
 
-gemäss G vom 28. September 1998, vom Bund genehmigt am
-16. Dezember 1998, in Kraft gesetzt auf den 1. Januar 1999.
-2) SR 831.30
-3) Fassung gemäss G vom 8. September 2004, vom Bund genehmigt am 1. Dezember 2004, in Kraft gesetzt auf den 1. Januar 2005.
+<sup>1</sup> Heime und Spitäler sind verpflichtet, der kantonalen Ausgleichskasse alle für die Festsetzung und Überprüfung des Leistungsanspruchs nötigen Auskünfte zu erteilen.
 
-2
+# 3. Finanzierung
 
-1/2005
+###### § 9 Ergänzungsleistungen
 
-Ergänzungsleistungen zur AHV/IV - G
+<sup>1</sup> Der Kanton trägt die Kosten der Ergänzungsleistungen, soweit sie nicht vom Bund vergütet werden.
 
-§ 7 1)
-Das kantonale Gesundheitsamt ist Abklärungsstelle gemäss Artikel 13a
-Absatz 2 der Verordnung des eidgenössischen Departementes des Innern
-über die Vergütung von Krankheits- und Behinderungskosten bei den
-Ergänzungsleistungen 2).
-§ 8
-1
-Die Ergänzungsleistungen werden durch die kantonale Ausgleichskasse
-ausbezahlt.
-2
-Die Auszahlung erfolgt in der Regel an den Anspruchsberechtigten. Die
-Vorschriften der Bundesgesetzgebung über die Ausrichtung der Renten
-der Alters- und Hinterlassenenversicherung sind sinngemäss anwendbar.
-§ 9
-Unrechtmässig bezogene Ergänzungsleistungen hat die kantonale
-Ausgleichskasse vom Bezüger oder seinen Erben zurückzufordern. Für
-die Rückerstattung solcher Leistungen und deren Erlass sind die Vorschriften des Bundesgesetzes über die Alters- und Hinterlassenenversicherung 3) sinngemäss anwendbar.
-2
-Die rechtskräftigen Rückerstattungsverfügungen sind vollstreckbaren
-gerichtlichen Urteilen im Sinne von Artikel 80 des Bundesgesetzes über
-Schuldbetreibung und Konkurs 4) gleichgestellt.
-1
+###### § 10 Verwaltungskosten
 
-831.3
+<sup>1</sup> Der Kanton trägt die Kosten der kantonalen Ausgleichskasse, soweit sie nicht vom Bund vergütet werden.
 
-Abklärungsstelle
+<sup>2</sup> Die Gemeinde trägt die Kosten der Gemeindezweigstelle.
 
-Auszahlung
-der Leistungen
+# 4. Schlussbestimmung
 
-Rückerstattung
+###### § 11 Aufhebung bisherigen Rechtes
 
-III. Finanzierung
-§ 10
-Die nach Abzug des Bundesbeitrages verbleibenden jährlichen Aufwendungen werden vom Kanton und von den Gemeinden je zur Hälfte
-getragen.
+<sup>1</sup> Das Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 25. August 1971 wird aufgehoben.
 
-Verteilung
-zwischen Kanton
-und Gemeinden
+18/2007
 
-1) Fassung gemäss G vom 8. September 2004, vom Bund genehmigt am 1. Dezem-
+# Änderungstabelle - Nach Paragraph
 
-ber 2004, in Kraft gesetzt auf den 1. Januar 2005.
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 25.04.2007 | 01.01.2008 | Erstfassung | 18/2007 |
 
-2) SR 831.301.1
-3) SR 831.10
-4) SR 281.1
-
-1/2005
-
-3
-
-831.3
-
-Ergänzungsleistungen zur AHV/IV - G
-
-Anteile der
-einzelnen
-Gemeinden
-
-§ 11
-Die Anteile der einzelnen Munizipalgemeinden werden nach ihrer im
-Vorjahr ausgewiesenen Steuerkraft festgesetzt. Die Steuerkraft wird nach
-dem Ertrag der einfachen Steuer zu 100 % pro Kopf der Bevölkerung
-bemessen.
-
-Beschaffung der
-kantonalen Mittel
-
-§ 12
-Die vom Kanton für die Ergänzungsleistungen benötigten Mittel werden
-aufgebracht
-1. aus den dem Kanton zufallenden Erträgnissen aus der Verpachtung
-der Jagd und der Erteilung von Jagdpatenten;
-2. aus allgemeinen Staatsmitteln.
-
-IV. Rechtspflege
-Verfügungen,
-Einspracheentscheide
-
-Rechtsschutz
-
-Strafanzeige
-
-§ 13 1)
-Die kantonale Ausgleichskasse ist für den Erlass von Verfügungen und
-Einspracheentscheiden zuständig.
-§ 14 1)
-1
-Gegen Einspracheentscheide oder Verfügungen, gegen welche eine
-Einsprache ausgeschlossen ist, kann innert 30 Tagen nach der Eröffnung
-Beschwerde bei der kantonalen Rekurskommission für die Alters- und
-Hinterlassenenversicherung erhoben werden.
-2
-Im übrigen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege 2).
-§ 15
-Strafbare Handlungen gemäss Artikel 16 des Bundesgesetzes 3) sind von
-der kantonalen Ausgleichskasse beim zuständigen Bezirksamt anzuzeigen.
-
-1) Fassung gemäss G vom 8. September 2004, vom Bund genehmigt am 1. Dezem-
-
-ber 2004, in Kraft gesetzt auf den 1. Januar 2005.
-
-2) 170.1
-3) SR 831.30
-
-4
-
-1/2005
-
-Ergänzungsleistungen zur AHV/IV - G
-
-831.3
-
-V. Schlussbestimmungen
-§ 16
-Der Grosse Rat wird ermächtigt, dieses Gesetz künftigen Änderungen des
-Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenenund Invalidenversicherung 1) anzupassen.
-§ 17
-Dieses Gesetz tritt nach Annahme durch das Volk und nach Genehmigung durch das Eidgenössische Departement des Innern auf einen vom
-Regierungsrat festzusetzenden Zeitpunkt in Kraft.
-2
-Damit wird das Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 23. Mai 1966 aufgehoben.
-Ferner werden aufgehoben die Grossratsbeschlüsse vom 13. Dezember
-1968 und vom 25. Januar 1971 sowie die Regierungsratsbeschlüsse vom
-19. November 1968 und vom 23. November 1970.
-1
-
-Anpassung an
-künftiges
-Bundesrecht
-
-Inkrafttreten,
-Aufhebung
-bisherigen
-Rechtes
-
-1) SR 831.30
-
-1/2005
-
-5
+[^1]: SR 831.30
