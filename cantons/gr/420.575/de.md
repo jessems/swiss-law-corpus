@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "420.575"
 title: "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/47839/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/47849/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9006"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ b. Anerkennung der Fachmaturität im Besonderen und der Fachhochschulreife im Al
 4) Änderung vom 16. Juni 2005
 5) Änderung vom 16. Juni 2005
 
-1.01.2011
+01.04.2013
 
 1
 
@@ -88,7 +88,6 @@ Sie arbeitet dabei zusammen mit dem Bund und mit der Schweizerischen Universitä
 Die Gesundheitsdirektorenkonferenz vollzieht die Vereinbarung in ihrem Zuständigkeitsbereich. Sie kann den Vollzug an Dritte übertragen; in
 jedem Fall obliegt ihr die Oberaufsicht.
 Art. 6
-1
 Anerkennungsreglemente legen für einzelne Ausbildungsabschlüsse oder
 für Gruppen verwandter Ausbildungsabschlüsse insbesondere fest:
 a. die Voraussetzungen der Anerkennung (Artikel 7),
@@ -97,6 +96,7 @@ c. die Voraussetzungen für die Anerkennung ausländischer Ausbildungsabschlüss
 2
 Die Anerkennungsbehörde erlässt nach Anhören der unmittelbar beteiligten Berufsorganisationen und Berufsverbände das Anerkennungsreglement. Im Fall einer Delegation des Vollzugs gemäss Artikel 5 Absatz 3
 obliegt ihr die Genehmigung des Anerkennungsreglements.
+1
 
 1) Änderung vom 16. Juni 2005
 2) Änderung vom 16. Juni 2005
@@ -104,17 +104,17 @@ obliegt ihr die Genehmigung des Anerkennungsreglements.
 
 2
 
-1.01.2011
+01.04.2013
 
 Vereinbarung über die Anerkennung von Ausbildungsabschlüssen
 
 420.575
 
 Das Anerkennungsreglement, bzw. dessen Genehmigung, bedarf der Zustimmung von zwei Dritteln der stimmberechtigten Mitglieder der zuständigen Anerkennungsbehörde.
+
 3
 
 Art. 7
-1
 Die Anerkennungsvoraussetzungen nennen die minimalen Anforderun- Anerkennungsgen, denen ein Ausbildungsabschluss genügen muss. Schweizerische Aus- voraussetzungen
 bildungs- und Berufsstandards sowie allenfalls internationale Anforderungen sind dabei in angemessener Weise zu berücksichtigen.
 2
@@ -127,6 +127,8 @@ a. die Dauer der Ausbildung,
 b. die Zulassungsvoraussetzungen zur Ausbildung,
 c. die Lehrgegenstände und
 d. die Qualifikation des Lehrpersonals.
+1
+
 Art. 8
 1
 Die Anerkennung weist aus, dass der Ausbildungsabschluss den in dieser Wirkungen der
@@ -149,7 +151,7 @@ Publikation
 anerkannten Ausbildungsabschlüsse.
 1
 
-1.01.2011
+01.04.2013
 
 3
 
@@ -163,8 +165,7 @@ Rechtsschutz 2 )
 
 Art. 10
 Über die Anfechtung von Reglementen und Entscheiden der Anerkennungsbehörden durch einen Kanton und über andere Streitigkeiten zwischen den Kantonen entscheidet auf staatsrechtliche Klagen hin das Bundesgericht gemäss Artikel 83 litera b des Bundesgesetzes über die Bundesrechtspflege vom 16. Dezember 1943.
-2
-Gegen Entscheide der Anerkennungsbehörden kann von betroffenen Privaten binnen 30 Tagen seit Eröffnung bei einer vom Vorstand der jeweili1
+1
 
 1) Reglemente: für die Anerkennung der Diplome in bildender Kunst, AGS 1996,
 
@@ -187,21 +188,25 @@ und der Hochschuldiplome in Psychomotoriktherapie KA 2007, 2826; über die
 Anerkennung von Berufsmaturitätsausweisen für die Zulassung zu den
 universitären Hochschulen (Passarellenreglement); über die Anerkennung der
 Abschlüsse von Fachmittelschulen KA 2007, 2639; über die Anerkennung der
-Diplome im Bereich der Sonderpädagogik (Vertiefungsrichtung Heilpädagogische Früherziehung und Vertiefungs-richtung Schulische Heilpädagogik)
+Diplome im Bereich der Sonderpädagogik (Vertiefungsrichtung Heilpädagogische Früherziehung und Vertiefungsrichtung Schulische Heilpädagogik)
 KA 2011, 02; über die Anerkennung von Hochschuldiplomen für Lehrkräfte der
 Vorschulstufe und der Primarstufe KA 2011, 11; über die Anerkennung von
-Hochschuldiplomen für Lehrkräfte der Sekundarstufe I KA 2011,20; Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung (Berufsfachschulvereinbarung, BFSV) KA 2011, 28
+Hochschuldiplomen für Lehrkräfte der Sekundarstufe I KA 2011,20; Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung (Berufsfachschulvereinbarung, BFSV) KA 2011, 28; der
+GDK über die Anerkennung und Nachprüfung von ausländischen
+Berufsqualifikationen in Osteopathie, KA 2012, 4089; über die Änderung der
+Gebührenverordnung der GDK, KA 2013, 911
 2) Änderung vom 16. Juni 2005
 
 4
 
-1.01.2011
+01.04.2013
 
 Vereinbarung über die Anerkennung von Ausbildungsabschlüssen
 
 420.575
 
-gen Konferenz eingesetzten Rekurskommission schriftlich und begründet
+2
+Gegen Entscheide der Anerkennungsbehörden kann von betroffenen Privaten binnen 30 Tagen seit Eröffnung bei einer vom Vorstand der jeweiligen Konferenz eingesetzten Rekurskommission schriftlich und begründet
 Beschwerde erhoben werden. Die allgemeinen Verfahrensgrundsätze des
 Bundesgesetzes über das Verwaltungsverfahren vom 20. Dezember 1968
 finden sinngemäss Anwendung. Entscheide der Rekurskommissionen
@@ -211,6 +216,7 @@ mit staatsrechtlicher Beschwerde angefochten werden.
 3
 Der Vorstand der jeweiligen Konferenz regelt die Zusammensetzung und
 die Organisation der Rekurskommission in einem Reglement.
+
 Art. 11
 Wer einen im Sinne von Artikel 8 Absatz 4 geschützten Titel führt, ohne Strafbestimmung
 über einen anerkannten Ausbildungsabschluss zu verfügen, oder wer einen
@@ -229,28 +235,27 @@ der Höhe von mindestens Fr. 100.– bis höchstens Fr. 2 000.– erhoben werden
 3
 Der Vorstand der jeweiligen Konferenz legt die einzelnen Entscheidgebühren in einem Gebührenreglement fest.
 Art. 12bis
+1
 Die EDK führt eine Liste über Lehrpersonen, denen im Rahmen eines Liste über Lehrohne
 kantonalen Entscheides die Unterrichtsberechtigung oder die Berufsaus- personen
 Unterrichtsübungsbewilligung entzogen wurde. Die Kantone sind verpflichtet, die berechtigung 3 )
 Personendaten gemäss Absatz 2 dem Generalsekretariat der EDK nach
 Rechtskraft des entsprechenden Entscheides mitzuteilen.
-2
-Die Liste enthält den Namen der Lehrperson, das Datum des Diploms oder
-der Berufsausübungsbewilligung, das Datum der Entzugsverfügung, die
-Entzugsbehörde und die Dauer des Entzugs, gegebenenfalls das Datum des
-1
 
 1) Zulässige Strafe richtet sich nach Art. 4 Abs. 1 StPO (nur noch Busse)
 2) Änderung vom 16. Juni 2005
 3) Änderung vom 16. Juni 2005
 
-1.01.2011
+01.04.2013
 
 5
 
 420.575
 
 Vereinbarung über die Anerkennung von Ausbildungsabschlüssen
+Die Liste enthält den Namen der Lehrperson, das Datum des Diploms oder
+der Berufsausübungsbewilligung, das Datum der Entzugsverfügung, die
+Entzugsbehörde und die Dauer des Entzugs, gegebenenfalls das Datum des
 Entzugs des Lehrdiploms. Kantonale und kommunale Behörden im Bildungsbereich erhalten auf schriftliche Anfrage hin Auskunft über eine allfällige Eintragung, wenn sie ein berechtigtes Interesse nachweisen und sich die
 Anfrage auf eine bestimmte Person bezieht.
 3
@@ -264,6 +269,7 @@ Tagen seit Zustellung des Eintragungsbescheides bei der Rekurskommission gemäss
 6
 Im Übrigen finden die Grundsätze des Datenschutzrechtes des Kantons
 Bern sinngemäss Anwendung.
+2
 
 Register über
 Gesundheitsfachpersonen 1 )
@@ -286,19 +292,19 @@ andere rechtskräftige aufsichtsrechtliche Massnahmen werden unter Nennung der v
 Die für die Diplomerteilung zuständigen und die in den Kantonen mit der
 Aufsicht über die Berufe des Gesundheitswesens betrauten Stellen sorgen
 für die unverzügliche Übermittlung der Daten.
-6
-Bei Nachweis eines berechtigten Interesses werden auf schriftliche Anfrage Auskünfte über konkrete Einträge gemäss Absatz 4 Satz 1 und 2,
-insbesondere an kantonale und ausländische Behörden, Krankenversiche1) Änderung vom 16. Juni 2005
+1) Änderung vom 16. Juni 2005
 
 6
 
-1.01.2011
+01.04.2013
 
 Vereinbarung über die Anerkennung von Ausbildungsabschlüssen
 
 420.575
 
-rer und Arbeitgeber erteilt. Auskünfte über Einträge betreffend aufsichtsrechtliche Massnahmen werden nur den für die Erteilung von Berufsausübungsbewillligungen zuständigen Behörden erteilt.
+6
+Bei Nachweis eines berechtigten Interesses werden auf schriftliche Anfrage Auskünfte über konkrete Einträge gemäss Absatz 4 Satz 1 und 2,
+insbesondere an kantonale und ausländische Behörden, Krankenversicherer und Arbeitgeber erteilt. Auskünfte über Einträge betreffend aufsichtsrechtliche Massnahmen werden nur den für die Erteilung von Berufsausübungsbewillligungen zuständigen Behörden erteilt.
 7
 Für die Erteilung von Auskünften an Private und ausserkantonale Stellen
 wird eine Kanzleigebühr erhoben.
@@ -314,6 +320,7 @@ gewährleistet.
 10
 Im Übrigen finden die Grundsätze des Datenschutzrechtes des Kantons
 Bern sinngemäss Anwendung.
+
 Art. 13
 1
 Der Beitritt zu dieser Vereinbarung wird dem Vorstand der Schweizeri- Beitritt/Kündischen Konferenz der kantonalen Erziehungsdirektoren gegenüber erklärt. gung
@@ -333,11 +340,10 @@ Die Änderungen vom 16. Juni 2005 wurden von der Schweizerischen
 Konferenz der kantonalen Erziehungsdirektoren und der Schweizerischen
 Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren im
 Einvernehmen mit der Konferenz der kantonalen Sozialdirektoren beschlossen.
-
 1) Von der EDK am 27. Oktober 1994 auf den 1. Januar 1995 in Kraft gesetzt
 2) Vom EDI am 24. November 1994 genehmigt
 
-1.01.2011
+01.04.2013
 
 7
 
@@ -395,4 +401,4 @@ Fachangestellte Gesundheit
 
 8
 
-1.01.2011
+01.04.2013
