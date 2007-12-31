@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "831.0.1"
 title: "Sozialhilfegesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/180633/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/180636/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32081"
 format: "pdf"
 ---
@@ -307,7 +307,8 @@ Falles beauftragte Sozialarbeiter nehmen an den Sitzungen mit beratender
 Stimme teil.
 Art. 20
 b) Aufgaben
-Die Sozialkommission entscheidet über die Gewährung, die
+1 Die
+Sozialkommission entscheidet über die Gewährung, die
 Verweigerung, die Änderung, die Aufhebung und die Rückerstattung der
 materiellen Hilfe nach Artikel 7; sie setzt die Art, die Dauer und den
 Betrag der Hilfe fest.
@@ -319,8 +320,6 @@ nachkommt oder wenn sich die Eingliederungsmassnahme als ungeeignet
 erweist.
 2 Sie bestimmt den Sozialhilfe-Wohnsitz.
 3 ...
-1
-
 2. Kanton
 Art. 21
 Amt
@@ -347,10 +346,12 @@ Sozialhilfe – G
 Es sorgt dafür, dass die Gemeinden, die Sozialdienste und die
 Sozialkommission ihre Aufgaben auf dem Gebiet der Sozialhilfe
 wahrnehmen.
-
 Art. 22
+
 Direktion
+
 1 Die für die Sozialhilfe zuständige Direktion 1) erlässt die Konzepte für die
+
 Eingliederungsmassnahmen, nachdem sie geprüft hat, ob sie sinnvoll und
 geeignet sind und nicht in Konkurrenz zum Arbeitsmarkt stehen. Hierzu
 befragt sie die Vollzugsorgane und entsprechende Kreise, die unter das
@@ -388,11 +389,8 @@ ein und bestimmt ihre Zusammensetzung, Organisation und Arbeitsweise.
 3. KAPITEL
 Verfahren
 Art. 23
-
 Gesuch
-
 1 Wer Sozialhilfe beziehen möchte, muss sich an den Sozialdienst wenden,
-
 zu dem seine Wohnsitz- oder Aufenthaltsgemeinde gehört.
 2 Die Krankenhäuser informieren das Kantonale Sozialamt unverzüglich
 über den Eintritt von Bedürftigen, die vorübergehend im Kanton sind.
@@ -465,11 +463,13 @@ muss sie zurückerstatten.
 
 Art. 30
 b) Bei unrechtmässigem Bezug
-1 Wer infolge unwahrer oder unvollständiger Angaben materielle Hilfe
+infolge unwahrer oder unvollständiger Angaben materielle Hilfe
 erhalten hat, hat den zu Unrecht bezogenen Betrag zurückzuerstatten.
 2 Ein Erlass kann hingegen gewährt werden, wenn der Gesuchsteller
 gutgläubig gehandelt hat und wenn die Rückerstattung des zu Unrecht
 bezogenen Betrages für ihn eine grosse Härte bedeuten würde.
+1 Wer
+
 Art. 31
 c) Verjährung
 Der Anspruch auf Rückerstattung erlischt 10 Jahre nach der letzten
@@ -560,7 +560,7 @@ Behörde schriftlich Einsprache erhoben werden.
 enthalten.
 Art. 36
 Beschwerde
-Einspracheentscheide können beim Verwaltungsgericht mit Beschwerde
+Einspracheentscheide können beim Kantonsgericht mit Beschwerde
 angefochten werden.
 Art. 37
 Einsprache- und Beschwerdeberechtigung
