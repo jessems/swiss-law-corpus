@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/443"
 title: "Ordonnance du 25 août 1999 sur l'utilisation des organismes en milieu confiné (Ordonnance sur l'utilisation confinée, OUC)"
 short: "OUC"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/443/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-443-20070101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/443/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-443-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’utilisation des organismes en milieu confiné
 814.912
 
 (Ordonnance sur l’utilisation confinée, OUC)
-du 25 août 1999 (Etat le 5 décembre 2006)
+du 25 août 1999 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 29b, al. 2 et 3, 29f, 38, al. 3, 39, al. 1, 41, al. 2 et 3, 44, al. 3, 46, al. 2 et 3,
@@ -886,38 +886,7 @@ Chapitre 4
 
 Dispositions finales
 
-Art. 30
-
-Dispositions transitoires
-
-1 Les activités impliquant des organismes génétiquement modifiés ou pathogènes qui
-
-doivent être notifiées ou qui sont soumises à autorisation peuvent être effectuées
-sans notification ou autorisation jusqu’au 31 octobre 2000.
-2 Les entreprises assujetties à l’ordonnance du 27 février 1991 sur les accidents
-
-majeurs (état au 31 octobre 1999)15 avant l’entrée en vigueur de la présente ordonnance peuvent poursuivre des activités impliquant des organismes génétiquement
-modifiés ou pathogènes jusqu’au 31 octobre 2002 sans que:
-a.
-
-les mesures de sécurité prévues à l’art. 10 de la présente ordonnance soient
-prises, si les mesures de sécurité prévues par l’ordonnance sur les accidents
-majeurs (état au 31 octobre 1999) sont respectées;
-
-b.
-
-la responsabilité civile soit couverte.
-
-3 Les activités de la classe 1 ou 2 impliquant tout autre organisme génétiquement
-
-modifié peuvent être poursuivies jusqu’au 31 octobre 2001 sans que les mesures de
-sécurité prévues à l’art. 10 de la présente ordonnance soient prises, si les mesures de
-sécurité prévues par les directives du 18 septembre 1995 de la Commission suisse
-interdisciplinaire sur la sécurité biologique16 sont respectées.
-4 Les activités de la classe 2 impliquant tout autre organisme non génétiquement
-
-modifié, pathogène, qui ont débuté avant l’entrée en vigueur de la présente ordonnance peuvent être poursuivies jusqu’au 31 octobre 2001 sans que les mesures de
-sécurité prévues à l’art. 10 de la présente ordonnance soient prises.
+Art. 3015
 Art. 31
 
 Entrée en vigueur
@@ -927,14 +896,13 @@ La présente ordonnance entre en vigueur le 1er novembre 1999.
 14
 
 15
-16
 
 Introduit par le ch. I 3 de l’O du 19 nov. 2003 sur les modifications d’ordonnances dues
 à la loi sur le génie génétique (RO 2003 4793). Abrogé par le ch. II 82 de l’O
 du 8 nov. 2006 portant adaptation d’ordonnances du Conseil fédéral à la révision totale de
 la procédure fédérale, avec effet au 1er janv. 2007 (RO 2006 4705).
-RS 814.012
-Disponibles auprès de l’OFEV, 3003 Berne
+Abrogé par le ch. IV 35 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
 13
 
@@ -1187,7 +1155,7 @@ c.
 
 les activités impliquant des organismes non génétiquement modifiés, qui
 sont pathogènes pour les plantes, les champignons ou les lichens, lorsqu’elles sont conformes aux critères de l’annexe 2 de l’ordonnance du
-25 août 1999 sur la dissémination dans l’environnement17.
+25 août 1999 sur la dissémination dans l’environnement16.
 
 4 Les analyses de matériel clinique (diagnostic microbiologique médical) sont, en
 règle générale, attribuées à la classe 2. Si des organismes pathogènes du groupe 3
@@ -1195,7 +1163,7 @@ sont enrichis à des fins de diagnostic et s’il en résulte un risque accru po
 et l’environnement, alors cette activité doit être attribuée à la classe 3. Si l’on travaille avec des organismes du groupe 4, l’activité doit être attribuée, dans tous les
 cas, à la classe 4.
 
-17
+16
 
 RS 814.911
 
@@ -1445,13 +1413,13 @@ Nature des déchets et type de traitement.
 Activité
 a.
 
-18
+17
 
 Noms et qualifications des personnes responsables de l’activité;
 Noms et qualifications des personnes responsables de la surveillance de
 la sécurité biologique.
 
-Description détaillée de l’évaluation du risque prévue à l’art. 818;
+Description détaillée de l’évaluation du risque prévue à l’art. 817;
 Classe de l’activité.
 
 Dans le cas d’une notification, un résumé de l’évaluation du risque suffit.
@@ -1496,7 +1464,7 @@ Evaluation du risque
 a.
 b.
 
-Description détaillée de l’évaluation du risque prévue à l’art. 819;
+Description détaillée de l’évaluation du risque prévue à l’art. 818;
 Classe de l’activité.
 
 Informations concernant les activités des classes 3 et 4
@@ -1504,7 +1472,7 @@ Responsabilités
 a.
 b.
 
-19
+18
 
 Noms et qualifications des personnes responsables de l’activité;
 Noms et qualifications des personnes responsables de la surveillance de
@@ -1655,7 +1623,7 @@ d.
 
 le respect des principes des bonnes pratiques microbiologiques au sens de
 l’annexe 3, ch. 1, al. 1, de l’ordonnance du 25 août 1999 sur la protection des
-travailleurs contre les risques liés aux microorganismes20, mise à disposition
+travailleurs contre les risques liés aux microorganismes19, mise à disposition
 de douches et de dispositifs de décontamination pour le personnel compris;
 
 e.
@@ -1687,7 +1655,7 @@ Mesures de sécurité supplémentaires
 rité suivantes, correspondant aux niveaux de sécurité 1 à 4, doivent être prises en
 plus des mesures générales:
 
-20
+19
 
 24
 
@@ -1742,7 +1710,7 @@ Niveau de sécurité
 Bâtiment
 1
 
-Zone de travail séparée21
+Zone de travail séparée20
 
 –
 
@@ -1793,7 +1761,7 @@ travail
 5
 
 Accès à la zone de travail à travers un
-sas23
+sas22
 
 –
 
@@ -1831,7 +1799,7 @@ l’environnement immédiat
 
 +
 
-21
+20
 
 Située dans un bâtiment séparé ou dans le même bâtiment mais séparée des autres zones
 de travail.
@@ -1841,10 +1809,10 @@ Sas = l’accès doit se faire par une chambre séparée de la zone contrôlée.
 du sas doit être séparé de l’autre côté par des vestiaires ou des douches, et de préférence
 par des portes verrouillables.
 
+21
 22
-23
 
-22
+21
 
 17
 
@@ -1864,7 +1832,7 @@ Mesures de sécurité
 
 L’air entrant et sortant de la zone de
 travail doit être filtré par un filtre
-HEPA24
+HEPA23
 
 Protection de l'équilibre écologique
 
@@ -1971,13 +1939,14 @@ sortant)
 
 (pour l’air
 entrant et
-sortant)25
+sortant)24
 
 Equipement
 9
 
-Surfaces résistantes aux acides, aux
-bases, aux solvants et aux désinfectants
+Surfaces résistantes aux acides,
+aux bases, aux solvants et aux
+désinfectants
 
 10
 
@@ -2013,7 +1982,7 @@ Douches
 
 (paillasse)
 
-26
+25
 
 (minimiser
 les aérosols)
@@ -2025,7 +1994,7 @@ bâtiment)
 (empêcher
 les aérosols)
 (dans le
-laboratoire)27
+laboratoire)26
 
 22
 
@@ -2058,8 +2027,8 @@ travail
 
 –
 
+23
 24
-25
 
 HEPA = High Efficiency Particulate Air
 En cas d’utilisation de virus qui ne sont pas retenus par le filtre HEPA, des mesures
@@ -2071,11 +2040,11 @@ permettant de transférer sans danger le matériel contaminé vers un autoclave 
 dehors du laboratoire et offrant un niveau de protection équivalent.
 Requis si le contact cutané avec les organismes ne peut être évité
 
+25
 26
+
 27
 
-28
-
 26
 
 (tenue de
@@ -2084,7 +2053,7 @@ laboratoire)
 (tenue de
 laboratoire)
 
-28
+27
 
 814.912
 
@@ -2175,7 +2144,7 @@ Construction en dur à toit imperméable et disposant de portes automatiques ver
 
 2
 
-Zone de travail séparée29
+Zone de travail séparée28
 
 –
 
@@ -2198,7 +2167,7 @@ manière à permettre les fumigations
 
 +
 
-30
+29
 
 4
 
@@ -2257,14 +2226,14 @@ zone de travail
 
 +
 
-29
+28
 
 Située dans un bâtiment séparé ou dans le même bâtiment mais séparée des autres zones
 de travail.
 Ces mesures peuvent être modifiées, remplacées ou omises, si l’office compétent
 l’autorise (art. 19).
 
-30
+29
 
 25
 
@@ -2307,7 +2276,7 @@ l’environnement immédiat
 
 L’air entrant et sortant de la zone de
 travail doit être filtré par un filtre
-HEPA331
+HEPA330
 
 –
 
@@ -2371,15 +2340,16 @@ sortant)
 
 (pour l’air
 entrant et
-sortant)32
+sortant)31
 
 Equipement
 +
 
 10
 
-Surfaces résistantes aux acides, aux
-bases, aux solvants et aux désinfectants
+Surfaces résistantes aux acides,
+aux bases, aux solvants et aux
+désinfectants
 
 11
 
@@ -2409,8 +2379,8 @@ Autoclave
 
 Douches
 
+30
 31
-32
 
 HEPA = High Efficiency Particulate Air
 En cas d’utilisation de virus qui ne sont pas retenus par le filtre HEPA, des mesures
@@ -2421,8 +2391,8 @@ Ou à l’extérieur du laboratoire, dans la zone contrôlée, avec des procédu
 permettant de transférer sans danger le matériel contaminé vers un autoclave situé en
 dehors du laboratoire et offrant un niveau de protection équivalent.
 
+32
 33
-34
 
 28
 
@@ -2439,7 +2409,7 @@ les aérosols)
 (dans le
 bâtiment)
 
-33
+32
 
 (empêcher
 les aérosols)
@@ -2450,7 +2420,7 @@ les aérosols)
 +
 
 (dans le
-laboratoire)34
+laboratoire)33
 
 (dans le
 laboratoire,
@@ -2545,7 +2515,7 @@ laboratoire)
 (tenue de
 laboratoire)
 
-35
+34
 
 (minimiser)
 
@@ -2621,7 +2591,7 @@ et la vermine
 
 +
 
-35
+34
 
 Requis si le contact cutané avec les organismes ne peut être évité
 
@@ -2679,7 +2649,7 @@ animaux
 2
 
 Animalerie séparée par une porte
-verrouillable36
+verrouillable35
 
 +
 
@@ -2746,7 +2716,7 @@ travail
 7
 
 Accès à la zone de travail à travers un
-sas38
+sas37
 
 –
 
@@ -2758,8 +2728,9 @@ sas38
 
 8
 
-Fenêtre de sécurité ou autre installation permettant d’observer la zone de
-travail
+Fenêtre de sécurité ou autre
+installation permettant d’observer la
+zone de travail
 
 –
 
@@ -2783,7 +2754,7 @@ l’environnement immédiat
 
 +
 
-36
+35
 
 Locaux dans lesquels sont normalement gardés des animaux de laboratoire ou de
 reproduction.
@@ -2793,8 +2764,8 @@ Sas = l’accès doit se faire par une chambre séparée de la zone contrôlée.
 du sas doit être séparé de l’autre côté par des vestiaires ou des douches et de préférence
 par des portes verrouillables
 
+36
 37
-38
 
 30
 
@@ -2806,7 +2777,7 @@ par des portes verrouillables
 la dissémination de
 microorganismes)
 
-37
+36
 
 32
 
@@ -2832,7 +2803,7 @@ Niveau de sécurité
 
 L’air entrant et sortant de la zone de
 travail doit être filtré par un filtre
-HEPA39
+HEPA38
 
 11
 
@@ -2860,7 +2831,7 @@ désinfectants
 la dissémination de
 microorganismes)
 
-40
+39
 (pour l’air
 sortant)
 
@@ -2911,7 +2882,7 @@ matériel imperméable)
 
 (pour l’air
 entrant et
-sortant)41
+sortant)40
 
 Equipement
 (paillasse)
@@ -2936,7 +2907,7 @@ Equipement
 
 +
 
-Cages d’isolement42 équipées de
+Cages d’isolement41 équipées de
 filtres ou locaux isolés
 
 –
@@ -2978,8 +2949,8 @@ Douches
 
 –
 
+38
 39
-40
 
 HEPA = High Efficiency Particulate Air
 Ces mesures peuvent être modifiées, remplacées ou omises, si l’office compétent
@@ -2993,10 +2964,10 @@ Ou à l’extérieur du laboratoire, dans la zone contrôlée, avec des procédu
 permettant de transférer sans danger le matériel contaminé vers un autoclave situé en
 dehors du laboratoire et offrant un niveau de protection équivalent.
 
+40
 41
-42
 
-43
+42
 
 +
 
@@ -3020,7 +2991,7 @@ les aérosols)
 +
 
 (dans le
-laboratoire)43
+laboratoire)42
 
 (dans le
 laboratoire,
@@ -3140,9 +3111,9 @@ inoffensive)
 (tenue de
 laboratoire)
 
-44
+43
 
-45
+44
 
 Tableau 4
 Mesures de sécurité supplémentaires applicables aux activités effectuées dans
@@ -3176,7 +3147,7 @@ Niveau de sécurité
 Bâtiment
 1
 
-Zone de travail séparée46
+Zone de travail séparée45
 
 –
 
@@ -3191,8 +3162,8 @@ manière à permettre les fumigations
 
 +
 
+43
 44
-45
 
 Requis si le contact cutané avec les organismes ne peut être évité.
 Ces mesures peuvent être modifiées, remplacées ou omises, si l’office compétent
@@ -3202,12 +3173,12 @@ de travail.
 Ces mesures peuvent être modifiées, remplacées ou omises, si l’office compétent
 l’autorise (art. 19).
 
+45
 46
-47
 
 32
 
-47
+46
 
 42
 
@@ -3256,7 +3227,7 @@ travail
 5
 
 Accès à la zone de travail à travers un
-sas48
+sas47
 
 –
 
@@ -3298,7 +3269,7 @@ l’environnement immédiat
 
 L’air entrant et sortant de la zone de
 travail doit être filtré par un filtre
-HEPA49
+HEPA48
 
 –
 
@@ -3333,7 +3304,7 @@ travail
 +
 (pour l’air
 entrant et
-sortant)50
+sortant)49
 
 +
 
@@ -3371,7 +3342,7 @@ collecté et retenu en cas de déversement
 
 +
 
-48
+47
 
 Sas = l’accès doit se faire par une chambre séparée de la zone contrôlée. Le côté propre
 du sas doit être séparé de l’autre côté par des vestiaires ou des douches et de préférence
@@ -3382,11 +3353,11 @@ particulières concernant l’air sortant sont nécessaires
 Ces mesures peuvent être modifiées, remplacées ou omises, si l’office compétent
 l’autorise (art. 19).
 
+48
 49
 50
-51
 
-51
+50
 
 33
 
@@ -3463,8 +3434,9 @@ Equipement
 
 14
 
-Surfaces résistantes aux acides, aux
-bases, aux solvants et aux désinfectants
+Surfaces résistantes aux acides,
+aux bases, aux solvants et aux
+désinfectants
 
 15
 
@@ -3492,17 +3464,17 @@ Autoclave
 
 Exigences en matière d’étanchéité
 
-20
-
-Tenue spéciale dans la zone de travail
-
-52
+51
 
 En cas d’utilisation de virus qui ne sont pas retenus par le filtre HEPA, des mesures
 particulières concernant l’air sortant sont nécessaires
 Ou à l’extérieur du laboratoire, dans la zone contrôlée, avec des procédures validées
 permettant de transférer sans danger le matériel contaminé vers un autoclave situé en
 dehors du laboratoire et offrant un niveau de protection équivalent.
+
+52
+
+34
 
 (paillasse)
 
@@ -3527,7 +3499,7 @@ et murs)
 
 +46
 (minimiser
-les aérosols)52
+les aérosols)51
 
 +
 
@@ -3552,6 +3524,10 @@ bâtiment)
 
 +
 
+(minimiser
+la dissémination
+d’organismes)
+
 46
 
 (empêcher
@@ -3563,7 +3539,7 @@ les aérosols)
 +
 
 (dans le
-laboratoire)53
+laboratoire)52
 
 (dans le
 laboratoire,
@@ -3574,50 +3550,13 @@ entrée)
 
 +
 
-(minimiser
+(empêcher
 la dissémination
 d’organismes)
 
 (empêcher
 la dissémination
 d’organismes)
-
-+
-
-+
-
-(empêcher
-la dissémination
-d’organismes)
-
-Organisation du travail
-
-53
-
-34
-
-+
-
-(tenue de
-laboratoire)
-
-(tenue de
-laboratoire)
-
-(vêtements
-de protection appropriés et le
-cas échéant
-chaussures)
-
-+
-
-(habillage et
-déshabillage
-complet y
-compris
-chaussures
-à l’entrée et
-à la sortie)
 
 814.912
 
@@ -3636,6 +3575,25 @@ Niveau de sécurité
 
 4
 
++
+
++
+
++
+
+(vêtements
+de protection appropriés et le
+cas échéant
+chaussures)
+
+(habillage et
+déshabillage
+complet y
+compris
+chaussures
+à l’entrée et
+à la sortie)
+
 –
 
 +
@@ -3653,6 +3611,13 @@ Niveau de sécurité
 +
 
 +
+
+Organisation du travail
++
+
+20
+
+Tenue spéciale dans la zone de travail
 
 21
 
@@ -3705,19 +3670,25 @@ contaminés, y compris les solutions
 utilisées dans le processus, avant
 l’évacuation finale
 
-54
+53
 
 Ces mesures peuvent être modifiées, remplacées ou omises, si l’office compétent
 l’autorise (art. 19).
 Requis si le contact cutané avec les organismes ne peut être évité.
 
-55
+54
 
-55
+(tenue de
+laboratoire)
+
+(tenue de
+laboratoire)
+
+54
 
 +
 
-54
+53
 
 (minimiser
 la dissémination
@@ -3774,11 +3745,11 @@ Annexe 5
 
 Modification du droit en vigueur
 1. Ordonnance du 19 octobre 1988 relative à l’étude de l’impact
-sur l’environnement56
+sur l’environnement55
 Annexe
 ...
 
-2. Ordonnance du 27 février 1991 sur les accidents majeurs57
+2. Ordonnance du 27 février 1991 sur les accidents majeurs56
 Art. 1, al. 2, let. b, al. 3 et 5
 ...
 Art. 5, al. 1, let. c
@@ -3794,8 +3765,8 @@ Annexe 3.2, phrase introductive, et let. e et f
 Annexe 4.2, ch. 1, al. 3, 2e phrase
 ...
 
+55
 56
-57
 
 36
 
