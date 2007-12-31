@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259"
 title: "Legge federale del 21 giugno 1991 sulla pesca (LFSP)"
 short: "LFSP"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2259_2259_2259-20070101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2259_2259_2259-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla pesca
 923.0
 
 (LFSP)1
-del 21 giugno 1991 (Stato 13 giugno 2006)
+del 21 giugno 1991 (Stato 1° gennaio 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 24sexies e 25 della Costituzione federale2;3
@@ -161,20 +161,20 @@ Specie, razze e varietà allogene
 
 1 L’autorizzazione della Confederazione è necessaria per:
 
-2
-
 a.
+
+2
 
 importare e introdurre nelle acque svizzere specie, razze e varietà allogene di
 pesci e di gamberi;
 
-b.
-
-introdurre nelle acque di una regione del Paese specie, razze e varietà estranee di pesci e di gamberi.
-
 923.0
 
 Legge federale
+
+b.
+
+introdurre nelle acque di una regione del Paese specie, razze e varietà estranee di pesci e di gamberi.
 
 2 L’autorizzazione è concessa se il richiedente fornisce la prova che:
 
@@ -252,10 +252,6 @@ i.
 
 la reimmissione di acqua;
 
-k.
-
-il drenaggio agricolo;
-
 Abrogato dal n. I 18 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
 delle procedure d’approvazione dei piani (RU 1999 3071; FF 1998 2029).
 
@@ -264,6 +260,10 @@ delle procedure d’approvazione dei piani (RU 1999 3071; FF 1998 2029).
 923.0
 
 Pesca
+
+k.
+
+il drenaggio agricolo;
 
 l.
 
@@ -355,29 +355,25 @@ c.
 
 l’informazione del pubblico sulla fauna e sulla flora acquatiche.
 
-2 Gli aiuti finanziari della Confederazione sono compresi tra il 25 ed il 40 per cento
+2 Gli aiuti finanziari della Confederazione sono calcolati in funzione dell’importanza
 
-delle spese computabili, graduate in funzione della capacità economica del beneficiario.
-3 Di norma, la Confederazione concede aiuti finanziari a terzi solo se anche i Cantoni
+dei provvedimenti di cui al capoverso 1 lettere a-c per la protezione e lo sfruttamento
+dei pesci e dei gamberi; ammontano al massimo al 40 per cento delle spese.8
+3 ...9
 
-concedono un aiuto in funzione della loro propria capacità finanziaria.
 Art. 13
 
 Formazione e perfezionamento professionale
 
-1 L’Ufficio federale dell’ambiente8 sostiene le autorità competenti nell’organizzazio-
+1 L’Ufficio
 
-ne dei corsi necessari per la formazione specialistica dei pescatori professionisti e dei
-piscicoltori.9
+federale dell’ambiente10 sostiene le autorità competenti
+nell’organizzazio-ne dei corsi necessari per la formazione specialistica dei pescatori
+professionisti e dei piscicoltori.11
 2 Può organizzare corsi di perfezionamento per gli organi incaricati di sorvegliare la
 
 pesca.
-Art. 14
 
-Assegni per figli ai pescatori professionisti
-
-I pescatori professionisti che esercitano la pesca come attività principale hanno diritto agli assegni per figli giusta la legge federale del 20 giugno 195210 sugli assegni
-familiari nell’agricoltura.
 7
 8
 
@@ -385,21 +381,33 @@ familiari nell’agricoltura.
 
 10
 
+11
+
 Nuovo testo giusta il n. 12 dell’all. alla LF del 9 ott. 1992 sulla statistica federale,
 in vigore dal 1° ago. 1993 (RS 431.01; RU 1995 872).
+Nuovo testo giusta il n. II 32 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore
+dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+Abrogato dal n. II 32 della LF del 6 ott. 2006 (Nuova impostazione della perequazione
+finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal
+1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
 La designazione dell’unità amministrativa è stata adattata in applicazione
 dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 Di detta modifica è stato tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I 18 della LF del 18 giu. 1999 sul coordinamento e la
 semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
 (RU 1999 3071 3124; FF 1998 2029).
-RS 836.1
 
 5
 
 923.0
+Art. 14
 
 Pesca
+
+Assegni per figli ai pescatori professionisti
+
+I pescatori professionisti che esercitano la pesca come attività principale hanno diritto agli assegni per figli giusta la legge federale del 20 giugno 195212 sugli assegni
+familiari nell’agricoltura.
 
 Sezione 6: Responsabilità civile
 Art. 15
@@ -411,7 +419,7 @@ delle acque danneggiate.
 
 razione del danno l’indennità ricevuta per ristabilire la situazione anteriore.
 
-Sezione 7: Disposizioni penali11
+Sezione 7: Disposizioni penali13
 Art. 16
 
 Delitti
@@ -448,7 +456,21 @@ Contravvenzioni
 
 a.
 
+12
+13
+
+6
+
 disattende le misure di protezione;
+
+RS 836.1
+A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
+la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
+della LF del 13. dic. 2002 (RU 2006 3459).
+
+923.0
+
+Legge federale
 
 b.
 
@@ -462,24 +484,13 @@ intimata con la comminatoria delle sanzioni del presente articolo.
 
 2 Il tentativo e la complicità sono punibili.
 3 Se l’autore ha agito per negligenza, la pena è della multa.
-11
-
-6
-
-A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
-la chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
-della LF del 13. dic. 2002 (RU 2006 3459).
-
-923.0
-
-Legge federale
 
 Art. 18
 
 Applicazione del diritto penale amministrativo
 
 Ai reati secondo la presente legge si applicano per analogia gli articoli 6 e 7 della
-legge federale del 22 marzo 197412 sul diritto penale amministrativo.
+legge federale del 22 marzo 197414 sul diritto penale amministrativo.
 Art. 19
 
 Divieto di esercitare la pesca
@@ -497,36 +508,27 @@ Perseguimento penale
 1 Il perseguimento penale e il giudizio delle infrazioni incombono ai Cantoni.
 2 L’Ufficio federale di veterinaria persegue e giudica le infrazioni in materia di
 importazione. In caso di concorso di infrazione alla legge federale del 1° ottobre
-192513 sulle dogane, l’inchiesta è condotta dall’Amministrazione federale delle
+192515 sulle dogane, l’inchiesta è condotta dall’Amministrazione federale delle
 dogane che pronuncia pure il decreto penale.
 3 Se un atto costituisce contemporaneamente un’infrazione giusta il capoverso 2 e
 
-un’infrazione alla legge federale del 9 marzo 197814 sulla protezione degli animali,
-alla legge federale sulle dogane, alla legge federale dell’8 dicembre 190515 sul commercio delle derrate alimentari e degli oggetti d’uso e consumo o alla legge federale
-del 1° luglio 196616 sulle epizoozie, perseguibile dalla medesima autorità amministrativa della Confederazione, la pena applicabile è quella prevista per l’infrazione
-più grave; tale pena può essere aumentata in modo appropriato.
-
-Sezione 8: Esecuzione
-Art. 21
-
-Confederazione
-
-1 Il Consiglio federale emana le disposizioni d’esecuzione.
-2 La Confederazione sorveglia l’esecuzione della presente legge da parte dei Cantoni.
-3 Nella misura in cui il servizio doganale lo consente, le guardie federali di confine
-
-devono assecondare nell’esercizio delle loro funzioni gli organi cantonali incaricati
-di sorvegliare la pesca nelle acque svizzere di confine.
-
-12
-13
+un’infrazione alla legge federale del 9 marzo 197816 sulla protezione degli animali,
+alla legge federale del 1° ottobre 1925 sulle dogane, alla legge federale dell’8 dicembre 190517 sul commercio delle derrate alimentari e degli oggetti d’uso e consumo o
+alla legge federale del 1° luglio 196618 sulle epizoozie, perseguibile dalla medesima
 14
 15
 
 16
+17
+
+18
 
 RS 313
-RS 631.0
+[CS 6 475; RU 1956 639, 1959 1400 art. 11 n. III, 1973 644, 1974 1857 all. n. 7, 1980
+1793 n. I 1, 1992 1670 n. III, 1994 1634 n. I 3, 1995 1816, 1996 3371 all. 2 n. 2, 1997
+2465 all. n. 13, 2000 1300 art. 92 1891 n. VI 6, 2002 248 n. I 1 art. 41, 2004 4763
+all. n. II 1, 2006 2197 all. n. 50. RU 2007 1411 art. 131 cpv. 1]. Vedi ora la L del 18 mar.
+2005 sulle dogane (RS 631.0).
 RS 455
 [CS 4 463; RU 1979 1758, 1985 1992 n. I 1, 1991 362 n. II 404. RU 1995 1469 art. 58
 lett. a]. Vedi ora la LF del 9 ott. 1992 sulle derrate alimentari e gli oggetti d’uso
@@ -539,13 +541,27 @@ RS 916.40
 
 Pesca
 
+autorità amministrativa della Confederazione, la pena applicabile è quella prevista
+per l’infrazione più grave; tale pena può essere aumentata in modo appropriato.
+
+Sezione 8: Esecuzione
+Art. 21
+
+Confederazione
+
+1 Il Consiglio federale emana le disposizioni d’esecuzione.
+2 La Confederazione sorveglia l’esecuzione della presente legge da parte dei Cantoni.
+3 Nella misura in cui il servizio doganale lo consente, le guardie federali di confine
+
+devono assecondare nell’esercizio delle loro funzioni gli organi cantonali incaricati
+di sorvegliare la pesca nelle acque svizzere di confine.
 4 L’autorità federale che esegue un’altra legge federale o un trattato internazionale è
 
 competente, nell’adempimento del suo compito, anche per l’esecuzione della presente legge. Prima di decidere consulta i Cantoni interessati. L’Ufficio federale
-dell’ambiente e gli altri servizi federali interessati partecipano all’esecuzione conformemente agli articoli 62a e 62b della legge del 21 marzo 199717 sull’organizzazione del Governo e dell’Amministrazione.18
+dell’ambiente e gli altri servizi federali interessati partecipano all’esecuzione conformemente agli articoli 62a e 62b della legge del 21 marzo 199719 sull’organizzazione del Governo e dell’Amministrazione.20
 5 Se per determinati compiti la procedura di cui al capoverso 4 è inadeguata, il Con-
 
-siglio federale ne disciplina l’esecuzione da parte dei servizi federali interessati.19
+siglio federale ne disciplina l’esecuzione da parte dei servizi federali interessati.21
 Art. 22
 
 Cantoni
@@ -555,7 +571,7 @@ Cantoni
 spetti alla Confederazione.
 2 Essi emanano le prescrizioni necessarie.
 
-Art. 22a20
+Art. 22a22
 
 Informazione e consulenza
 
@@ -563,6 +579,29 @@ Informazione e consulenza
 
 autorità e del pubblico sull’importanza e sullo stato delle acque ittiche.
 2 Essi raccomandano misure appropriate di protezione e conservazione.
+
+19
+20
+
+21
+
+22
+
+8
+
+RS 172.010
+Introdotto dal n. I 18 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
+delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124;
+FF 1998 2029).
+Introdotto dal n. I 18 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
+delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124;
+FF 1998 2029).
+Introdotto dal n. 3 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997
+(RU 1997 1155 1176; FF 1993 II 1213).
+
+923.0
+
+Legge federale
 
 Art. 23
 
@@ -585,29 +624,6 @@ Acque intercantonali
 
 tonali nell’ambito della presente legge.
 2 Se un accordo non può essere raggiunto, la decisione spetta al Consiglio federale.
-
-17
-18
-
-19
-
-20
-
-8
-
-RS 172.010
-Introdotto dal n. I 18 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
-delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124;
-FF 1998 2029).
-Introdotto dal n. I 18 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
-delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124;
-FF 1998 2029).
-Introdotto dal n. 3 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997
-(RU 1997 1155 1176; FF 1993 II 1213).
-
-923.0
-
-Legge federale
 
 Art. 25
 
@@ -637,25 +653,11 @@ le specie e le razze minacciate (art. 5).
 
 2 Le disposizioni la cui durata non supera tre mesi non sottostanno all’approvazione.
 
-Art. 26a21
-Art. 26b22
-
-Sezione 9: Disposizioni finali
-Art. 27
-
-Abrogazione e modificazione di leggi federali
-
-1. La legge federale del 14 dicembre 197323 sulla pesca è abrogata.
-2. La legge federale del 19 aprile 197824 sulla formazione professionale è modificata
-come segue:
-Art. 1 cpv. 3
-...
-
-21
-
-22
+Art. 26a23
+Art. 26b24
 
 23
+
 24
 
 Introdotto dal n. 11 dell’all. alla LF del 21 mar. 2003 sull’ingegneria genetica
@@ -665,10 +667,6 @@ Originario art. 26a. Introdotto dal n. I 18 della LF del 18 giu. 1999 sul coordi
 semplificazione delle procedure d’approvazione dei piani (RU 1999 3071; FF 1998 2029).
 Abrogato dal n. 129 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
 con effetto dal 1° gen. 2007 (RS 173.32).
-[RU 1975 2345, 1985 660 n. I 81, 1992 1860 art. 75 n. 1]
-[RU 1979 1687, 1985 660 I 21, 1987 600 art. 17 n. 3, 1991 857 all. n. 4,
-1992 288 all. n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 cpv. 2 all. n. 1, 1998 1822 art. 2,
-1999 2374 I 2, 2003 187 n. II 2. RU 2003 4557 all. n. I1].
 
 9
 
@@ -676,7 +674,17 @@ con effetto dal 1° gen. 2007 (RS 173.32).
 
 Pesca
 
-3. La legge federale del 16 dicembre 194325 sull’organizzazione giudiziaria
+Sezione 9: Disposizioni finali
+Art. 27
+
+Abrogazione e modificazione di leggi federali
+
+1. La legge federale del 14 dicembre 197325 sulla pesca è abrogata.
+2. La legge federale del 19 aprile 197826 sulla formazione professionale è modificata
+come segue:
+Art. 1 cpv. 3
+...
+3. La legge federale del 16 dicembre 194327 sull’organizzazione giudiziaria
 è modificata come segue:
 Art. 99 lett. d
 ...
@@ -693,6 +701,13 @@ Referendum e entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Fatto salvo il capoverso 3, essa entra in vigore il 1° gennaio:
 
+25
+26
+
+27
+
+10
+
 a.
 
 che segue un termine di due anni dopo la scadenza del termine referendario,
@@ -703,20 +718,10 @@ b.
 che segue un termine di due anni dopo l’accettazione della legge in votazione
 popolare.
 
-3 L’articolo 6 entra in vigore dopo la scadenza inutilizzata del termine di referendum
-
-o dopo l’accettazione della legge da parte del popolo.
-Data dell’entrata in vigore
-art. 6: 1° ottobre 199126
-Disposizioni rimanenti: 1° gennaio 199427
-
-25
-
-26
-27
-
-10
-
+[RU 1975 2345, 1985 660 n. I 81, 1992 1860 art. 75 n. 1]
+[RU 1979 1687, 1985 660 I 21, 1987 600 art. 17 n. 3, 1991 857 all. n. 4,
+1992 288 all. n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 cpv. 2 all. n. 1, 1998 1822 art. 2,
+1999 2374 I 2, 2003 187 n. II 2. RU 2003 4557 all. n. I1].
 [CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784,
 1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42, 1980 31
 n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36 n. 1,
@@ -728,5 +733,27 @@ all. n. 6 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 
 1029 art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133
 all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1,
 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1].
+
+Legge federale
+
+923.0
+
+3 L’articolo 6 entra in vigore dopo la scadenza inutilizzata del termine di referendum
+
+o dopo l’accettazione della legge da parte del popolo.
+Data dell’entrata in vigore: 1° gennaio 199428
+Art. 6: 1° ottobre 199129
+
+28
+29
+
 DCF del 1° ott. 1991 (RU 1991 2268; FF 1991 II 1232).
 DCF del 1° ott. 1991 (RU 1991 2268; FF 1991 II 1232).
+
+11
+
+923.0
+
+12
+
+Pesca
