@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "854.11"
 title: "Fischereiverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/79593/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/79595/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16057"
 format: "pdf"
 ---
@@ -36,8 +36,8 @@ angewendet.6
 Zuständigkeit
 Art. 2.7
 1 Soweit diese Verordnung nichts anderes bestimmt, vollzieht das Amt für
-Jagd und Fischerei die eidgenössischen und kantonalen Vorschriften über die
-Fischerei8 und erteilt die erforderlichen Bewilligungen.
+Natur, Jagd und Fischerei die eidgenössischen und kantonalen Vorschriften
+über die Fischerei8 und erteilt die erforderlichen Bewilligungen.
 Grenzgewässer
 Art. 3.
 1 Für die Fischerei in interkantonalen und internationalen Gewässern bleiben
@@ -180,9 +180,9 @@ Krebsarten.
 Die Ausübung der Angelfischerei ist vor allem Personen zu ermöglichen,
 die im Einzugsgebiet des gepachteten Gewässers wohnen.
 b) Mitteilung
-Art. 21. 37
+Art. 21.37
 1 Statuten, Taxansätze und Betriebsvorschriften sowie deren Änderungen
-werden dem Amt für Jagd und Fischerei mitgeteilt. Auf Ende jedes
+werden dem Amt für Natur, Jagd und Fischerei mitgeteilt. Auf Ende jedes
 Kalenderjahres ist ein Verzeichnis der Vereinsmitglieder und der Bewerber
 um die Vereinsmitgliedschaft mit Angabe des Datums der Aufnahmegesuche
 einzureichen.
@@ -223,11 +223,11 @@ Bewerbung für Einzelpachten zugelassen werden, wenn keine anderen
 Bewerbungen vorliegen.
 
 Unterpacht
-Art. 23. 42
+Art. 23.42
 1
 Für den Unterpächter gelten die gleichen Voraussetzungen wie für den
-Pächter. Die Unterpacht bedarf der Zustimmung des Amtes für Jagd und
-Fischerei.
+Pächter. Die Unterpacht bedarf der Zustimmung des Amtes für Natur, Jagd
+und Fischerei.
 2
 Vereinspachten dürfen nur unterverpachtet werden an:
 a) Fischereivereine, die sich aus mindestens fünf Personen zusammensetzen;
@@ -257,9 +257,9 @@ Art. 24bis.45
 Pflichten des Pächters
 Art. 25.46
 1 Der Pachtzins ist jährlich zum Voraus, spätestens bis zum 31. Mai, dem
-Amt für Jagd und Fischerei zu entrichten.
+Amt für Natur, Jagd und Fischerei zu entrichten.
 2
-Der Pächter hat sich bis zum 15. Dezember beim Amt für Jagd und
+Der Pächter hat sich bis zum 15. Dezember beim Amt für Natur, Jagd und
 Fischerei durch Bescheinigung der in Art. 53 Abs. 1 dieser Verordnung
 genannten Aufsichtsorgane über die Erfüllung seiner fischereiwirtschaftlichen
 Verpflichtungen auszuweisen. Pächter und Vereinsmitglieder können die
@@ -337,7 +337,7 @@ der Fischereiberechtigte.
 4
 Die politische Gemeinde kann die Angelfischerei an bestimmten Orten, wie
 in Häfen, auf Brücken, an Landestellen für Schiffe, verbieten. Das Verbot
-bedarf der Zustimmung des Finanzdepartementes.
+bedarf der Zustimmung des Volkswirtschaftsdepartementes.
 Pachtfischerei
 a) Fisch- und Krebsfang in der Nacht 53
 Art. 34.
@@ -348,10 +348,10 @@ a)55 während der Sommerzeit von 23.00 bis 04.00 Uhr;
 b)56 in der übrigen Zeit von 19.00 bis 06.00 Uhr.
 2 Ausnahmen können bewilligt werden.
 b) Fanggeräte für Angelfischer
-Art. 35. 57
+Art. 35.57
 1
 Fische dürfen nur mit der Angelrute, Krebse auf Bewilligung des Amtes für
-Jagd und Fischerei nur mit Reusen gefangen werden.
+Natur, Jagd und Fischerei nur mit Reusen gefangen werden.
 2
 Untersagt ist:
 a) die Verwendung von:
@@ -368,14 +368,13 @@ b) den Fisch mit einem Angelgerät absichtlich an einem anderen Körperteil
 als dem Maul zu fischen;
 c) mit der Hand zu fischen.
 3
-Das Amt für Jagd und Fischerei kann Ausnahmen bewilligen, insbesondere
-die Verwendung von zwei Ruten für den Fischfang in stehenden Gewässern,
-sowie andere Fanggeräte und Fangmethoden gestatten oder vorschreiben
-sowie für fischereiwirtschaftliche oder wissenschaftliche Zwecke anwenden
+Das Amt für Natur, Jagd und Fischerei kann Ausnahmen bewilligen,
+insbesondere die Verwendung von zwei Ruten für den Fischfang in stehenden
+Gewässern, sowie andere Fanggeräte und Fangmethoden gestatten oder
+vorschreiben sowie für fischereiwirtschaftliche oder wissenschaftliche
 
-oder anwenden lassen.
+Zwecke anwenden oder anwenden lassen.
 4 58
-...
 
 Jugendfischerei
 Art. 35bis.59
@@ -419,9 +418,23 @@ bewilligt werden.
 
 IV. Fischereiwirtschaft
 Schonzeiten
-Art. 39. 64
+Art. 39.64
 1
 Die Schonzeiten dauern für:
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+h)
+i)
+k)
+l)
+m)
+n)
+
 vom
 
 bis
@@ -435,22 +448,11 @@ Bach- und Flussforellen
 15. März
 15. März
 
-e)
-f)67
-
 Seesaiblinge
 
 1. Oktober
 
 31. Januar
-
-g)
-h)
-i)
-k)
-l)
-m)
-n)
 
 Äschen
 Felchen
@@ -472,28 +474,39 @@ Krebse
 31. Mai
 31. Juli
 
-a)
-b)
-c)65
-d)66
-
 2 Ganzjährig geschont sind Bachneunaugen, Schneider, Strömer, Nasen,
 
 Bitterlinge und Moderlieschen.
-3 Während der Schonzeit gefangene Fische und Krebse sind sofort und mit
+3
+Während der Schonzeit gefangene Fische und Krebse sind sofort und mit
 aller Sorgfalt in das Herkunftsgewässer oder in ein bezeichnetes Gewässer
-zurückzusetzen.68 Werden sie nicht in ein Gewässer des Pächters
+zurückzusetzen.65 Werden sie nicht in ein Gewässer des Pächters
+zurückversetzt, so hat dieser einen Anspruch auf Entschädigung.
+4 Die Pächter können mit Zustimmung des Amtes für Natur, Jagd und
+Fischerei für weitere Fischarten Schonzeiten einführen oder die Schonzeiten
+verlängern, wenn der Pachtvertrag dafür keine Einschränkungen vorsieht und
 
-zurückversetzt, so hat dieser einen Anspruch auf Entschädigung.69
-4 Die Pächter können mit Zustimmung des Amtes für Jagd und Fischerei für
-weitere Fischarten Schonzeiten einführen oder die Schonzeiten verlängern,
-wenn der Pachtvertrag dafür keine Einschränkungen vorsieht und es
-fischökologisch zweckmässig ist.70
+es fischökologisch zweckmässig ist.
 
 Schonmasse
-Art. 40. 71
-1
-Als Mindestmasse für den Fang gelten:
+Art. 40.66
+1 Als Mindestmasse für den Fang gelten:
+
+a) Seeforellen
+b) Bach- und
+Flussforellen
+c)
+d)
+e) Seesaiblinge
+f)
+g) Äschen
+h) Felchen
+i) Hechte
+k) Zander
+l) Barsche
+m) Aale
+n) Krebse
+
 in Gewässern unter 800 m
 Meereshöhe
 cm
@@ -502,30 +515,15 @@ in Gewässern ab 800 m
 Meereshöhe
 cm
 
-Seeforellen
-Bach- und
-Flussforellen
-
 50
 25
 
 40
 22
 
-e) Seesaiblinge
-f)74
-
 25
 
 25
-
-g)
-h)
-i)
-k)
-l)
-m)
-n)
 
 35
 25
@@ -543,28 +541,15 @@ n)
 50
 12
 
-a)
-b)
-c)72
-d)73
-
-Äschen
-Felchen
-Hechte
-Zander
-Barsche
-Aale
-Krebse
-
 2 Die Mindestmasse werden gemessen:
 
 1. bei Fischen von der Kopfspitze bis zu den Enden der natürlich
 ausgebreiteten Schwanzflosse;
 2. bei Krebsen vom Stirnschnabel bis zum Schwanzende.
-3 In Flüssen und Bächen, die als Aufstiegsgewässer für erwachsene
+3
+In Flüssen und Bächen, die als Aufstiegsgewässer für erwachsene
 Seeforellen oder als Aufenthaltsgewässer für junge Seeforellen bezeichnet
 werden, sind für die Forellen folgende Fangmasse einzuhalten:
-
 Ende Schonzeit bis 14. Juli
 15. Juli bis Anfang Schonzeit
 
@@ -579,72 +564,68 @@ cm
 
 40
 
-4
+4 Fische und Krebse, welche die Mindestmasse nicht aufweisen, sind
 
-Fische und Krebse, welche die Mindestmasse nicht aufweisen, sind
 sorgfältig, gegebenenfalls durch Abschneiden der Angel und unverzüglich in
-das Gewässer zurückzusetzen.75
+das Gewässer zurückzusetzen.67
 5
-Die Pächter können mit Zustimmung des Amtes für Jagd und Fischerei die
-Mindestmasse erhöhen, wenn der Pachtvertrag dafür keine Einschränkungen
-vorsieht und es fischökologisch zweckmässig ist.76
+Die Pächter können mit Zustimmung des Amtes für Natur, Jagd und
+Fischerei die Mindestmasse erhöhen, wenn der Pachtvertrag dafür keine
+Einschränkungen vorsieht und es fischökologisch zweckmässig ist.
 
 Schonbereiche
-Art. 40bis.77, 78
-1 Der Fischfang ist im Bereich bis zu 100 m oberhalb und 200 m unterhalb
-von Fischtreppen und ähnlichen Aufstiegsstellen verboten.
-2
-Das Amt für Jagd und Fischerei legt den Schonbereich und die Dauer des
-Verbotes bei den Aufstiegsstellen fest, soweit dies für den freien Durchzug
-der Fische erforderlich ist. Sie kennzeichnet das Verbot.
-Anlandungspflicht
-Art. 40ter. 79
+Art. 40bis.68
 1
-Ausserhalb der Schonzeit gefangene Fische und Krebse, die das
+Der Fischfang ist im Bereich bis zu 100 m oberhalb und 200 m unterhalb
+von Fischtreppen und ähnlichen Aufstiegsstellen verboten.
+2 Das Amt für Natur, Jagd und Fischerei legt den Schonbereich und die Dauer
+des Verbotes bei den Aufstiegsstellen fest, soweit dies für den freien
+Durchzug der Fische erforderlich ist. Sie kennzeichnet das Verbot.
+Anlandungspflicht
+Art. 40ter. 69
+1 Ausserhalb der Schonzeit gefangene Fische und Krebse, die das
 Mindestmass erreicht haben, werden nicht ins Gewässer zurückgesetzt.
 Wirtschaftspläne
 Art. 41.
-1
-Für jeden Pachtkreis wird ein Wirtschaftsplan erstellt, der einen Bestandteil
+1 Für jeden Pachtkreis wird ein Wirtschaftsplan erstellt, der einen Bestandteil
 des Pachtvertrages bildet.
-2 Die Wirtschaftspläne enthalten Angaben über die besonderen Pflichten des
+2
+Die Wirtschaftspläne enthalten Angaben über die besonderen Pflichten des
 Pächters, wie den Pflichteinsatz, die Herkunft des Besatzmaterials, die Anzahl
 der Fischereiberechtigten eines Pachtkreises und die besonderen
-
 Schonmassnahmen.
 3 Der Pächter kann verpflichtet werden, bei der Durchführung des
 Wirtschaftsplanes unentgeltlich mitzuwirken.
-
 Laichfischfang
-Art. 42. 80
-1 Das Amt für Jagd und Fischerei kann zur Gewinnung von Laichmaterial den
-Fang von Fischen und Krebsen während der Schonzeit bewilligen, anordnen
-oder selbst vornehmen.
-Elektrofischerei
-Art. 43. 81
+Art. 42.70
 1
-Das Amt für Jagd und Fischerei kann die Verwendung von
-Elektrofanggeräten insbesondere bewilligen:82
+Das Amt für Natur, Jagd und Fischerei kann zur Gewinnung von
+Laichmaterial den Fang von Fischen und Krebsen während der Schonzeit
+bewilligen, anordnen oder selbst vornehmen.
+Elektrofischerei
+
+Art. 43.71
+1
+Das Amt für Natur, Jagd und Fischerei kann die Verwendung von
+Elektrofanggeräten insbesondere bewilligen:
 a) für die Bewirtschaftung von Aufzuchtgewässern;
 b) für den Laichfischfang;
-c) für Bestandesregulierungen83;
+c) für Bestandesregulierungen72;
 d) für Bestandeserhebungen;
 e) für Schadenermittlungen;
-f)84 für Vorsorgemassnahmen.
+f) für Vorsorgemassnahmen.
 2 Die Bewilligung kann mit Auflagen versehen werden.
-3
-Elektrofanggeräte dürfen nur unter Aufsicht oder von Personen eingesetzt
+3 Elektrofanggeräte dürfen nur unter Aufsicht oder von Personen eingesetzt
 werden, die für eine sichere und zweckmässige Verwendung Gewähr bieten.
 Die Einsatzleiter können zum Besuch eines Kurses verpflichtet werden.
-4
-Es dürfen nur Geräte verwendet werden, die für diesen Zweck zugelassen
+4 Es dürfen nur Geräte verwendet werden, die für diesen Zweck zugelassen
 sind.
 Fischmarkierungen
-Art. 44. 85
-1 Fischmarkierungen dürfen nur mit Bewilligung des Amtes für Jagd und
-Fischerei durchgeführt werden. Sie kann Markierungsversuche anordnen.
+Art. 44.73
+1 Fischmarkierungen dürfen nur mit Bewilligung des Amtes für Natur, Jagd
+und Fischerei durchgeführt werden. Sie kann Markierungsversuche anordnen.
 2 Der Fang von markierten Fischen ist unter Angabe von Fangort, Fangzeit
-und Fischgrösse dem Amt für Jagd und Fischerei zu melden.
+und Fischgrösse dem Amt für Natur, Jagd und Fischerei zu melden.
 Fischeinsätze
 Art. 45.
 1
@@ -652,9 +633,10 @@ Das Einsetzen von Fischen in private Gewässer, die aus öffentlichen
 Gewässern gespiesen werden, sowie in öffentliche Gewässer ist
 bewilligungspflichtig.
 Statistik
-Art. 46. 86
-1 Die Fischereiberechtigten führen eine Fangstatistik nach den Weisungen des
-Amtes für Jagd und Fischerei.87
+Art. 46.74
+1
+Die Fischereiberechtigten führen eine Fangstatistik nach den Weisungen des
+Amtes für Natur, Jagd und Fischerei.75
 2
 Wird die Fangstatistik nicht oder nicht weisungsgemäss geführt, so kann die
 Fischereiberechtigung auf bestimmte Zeit entzogen oder die Erteilung
@@ -673,46 +655,52 @@ und zur Förderung der Fisch- und Krebsbestände und zur Gewährleistung der
 Fischereiausübung, insbesondere zur Durchführung
 fischereiwissenschaftlicher und fischereiwirtschaftlicher Erhebungen.
 
-V. Schutz der Lebensräume88
+V. Schutz der Lebensräume76
 Wasserentnahmen und Wasserableitungen
-Art. 49. 89
-1 Wasserentnahmen und Wasserableitungen bedürfen einer Bewilligung nach
-dem Bundesgesetz über den Schutz der Gewässer vom 24. Januar 199190.
-2 Die für die Bewilligungserteilung zuständige Behörde holt die
-
-Stellungnahme des Amtes für Jagd und Fischerei ein.
-
+Art. 49.77
+1
+Wasserentnahmen und Wasserableitungen bedürfen einer Bewilligung nach
+dem Bundesgesetz über den Schutz der Gewässer vom 24. Januar 199178.
+2
+Die für die Bewilligungserteilung zuständige Behörde holt die
+Stellungnahme des Amtes für Natur, Jagd und Fischerei ein.
 Sichernde Massnahmen und Entschädigungen
-Art. 50. 91
-1 Bei der Erteilung von Bewilligungen für Eingriffe, welche die Gewässer,
+Art. 50.79
+1
+Bei der Erteilung von Bewilligungen für Eingriffe, welche die Gewässer,
 den Wasserhaushalt, die Wasserläufe, die Ufer oder den Grund der Gewässer
-verändern, ordnet das Amt für Jagd und Fischerei zulasten des Gesuchstellers
-Massnahmen an, mit denen Fischen, Krebsen und Fischnährtieren günstige
-Lebensbedingungen gesichert werden.92
-2 Bei der Erteilung von Wasserrechtskonzessionen 93 entscheidet das
-Finanzdepartement über die Massnahmen zugunsten der Fischerei.
-3
-Kann eine Beeinträchtigung des Regals nicht verhindert werden, leistet der
+verändern, ordnet das Amt für Natur, Jagd und Fischerei zulasten des
+Gesuchstellers Massnahmen an, mit denen Fischen, Krebsen und
+Fischnährtieren günstige Lebensbedingungen gesichert werden.80
+2 Bei der Erteilung von Wasserrechtskonzessionen 81 entscheidet das
+Volkswirtschaftsdepartement über die Massnahmen zugunsten der Fischerei.
+
+3 Kann eine Beeinträchtigung des Regals nicht verhindert werden, leistet der
+
 Gesuchsteller soweit möglich Realersatz. Er entschädigt verbleibende
 Verluste und Ertragsausfälle. Er entrichtet die Entschädigung dem Amt für
-Jagd und Fischerei zugunsten des Fondes für fischereiliche Verbesserungen.
-Diese entschädigt daraus den Pächter für seinen Ertragsausfall.
+Natur, Jagd und Fischerei zugunsten des Fondes für fischereiliche
+Verbesserungen. Diese entschädigt daraus den Pächter für seinen
+Ertragsausfall.
+
 Fischereiliche Schäden
-Art. 51. 94
-1 Unerlaubte technische Eingriffe, Wasserentnahmen und
+Art. 51.82
+1
+Unerlaubte technische Eingriffe, Wasserentnahmen und
 Gewässerverschmutzungen, die den Fischbestand, den Krebsbestand oder die
 Futterorganismen gefährden, sind durch die Aufsichtsorgane unverzüglich
-dem Amt für Jagd und Fischerei anzuzeigen.
+dem Amt für Natur, Jagd und Fischerei anzuzeigen.
 2 Die Verantwortlichkeit richtet sich nach der Bundesgesetzgebung über die
 Fischerei.
-3 Die Entschädigung für die Beeinträchtigung des Regals wird in den Fond für
-fischereiliche Verbesserungen eingelegt.
-Fond für fischereiliche Verbesserungen
-Art. 52. 95
-1 Das Amt für Jagd und Fischerei führt den Fond für fischereiliche
-Verbesserungen.96
-2
-Er dient der Mitfinanzierung von Massnahmen, die zur Verbesserung und
+3
+Die Entschädigung für die Beeinträchtigung des Regals wird in den Fonds
+für fischereiliche Verbesserungen eingelegt.
+Fonds für fischereiliche Verbesserungen
+Art. 52.83
+1
+Das Amt für Natur, Jagd und Fischerei führt den Fonds für fischereiliche
+Verbesserungen.
+2 Er dient der Mitfinanzierung von Massnahmen, die zur Verbesserung und
 Erhaltung der Fisch- und Krebsbestände und ihrer Lebensräume beitragen.
 Beiträge können insbesondere ausgerichtet werden für:
 a) Neubegründungen von Fisch- und Krebsbeständen;
@@ -721,58 +709,52 @@ c) Einrichtungen zur Erhaltung der freien Fischwanderung;
 d) Fischeinsätze;
 e) fischereifördernde Arbeiten Dritter;
 f) fischereiwissenschaftliche Geräte und Arbeiten.
-3 Der Fond wird aus Mitteln geäufnet, die dem Staat aufgrund dieser
-Verordnung zufliessen.97
+3 Der Fonds wird aus Mitteln geäufnet, die dem Staat aufgrund dieser
+Verordnung zufliessen.
 
-VI. Aufsicht 98
+VI. Aufsicht 84
 Aufsichtsorgane
-Art. 53. 99
-1
-Aufsichtsorgane sind:
+Art. 53.85
+1 Aufsichtsorgane sind:
 a) die staatlichen Fischereiaufseher;
 b) die privaten Fischereiaufseher der Pachtgewässer;
 c) die ehrenamtlichen Fischereiaufseher der Patentgewässer;
-d)100 die staatlichen Wildhüter.
+d) die staatlichen Wildhüter.
 2 Private Fischereiaufseher sind die von den Fischereivereinen mit
-Zustimmung des Amtes für Jagd und Fischerei angestellten Personen. Ihr
-Zuständigkeitsbereich ist auf die vom Verein gepachteten Gewässer
+Zustimmung des Amtes für Natur, Jagd und Fischerei angestellten Personen.
+Ihr Zuständigkeitsbereich ist auf die vom Verein gepachteten Gewässer
 beschränkt. Private und ehrenamtliche Fischereiaufseher werden vom Amt für
-Jagd und Fischerei in Zusammenarbeit mit dem kantonalen Fischereiverband
-ausgebildet. Sie haben den Pflichteid oder das Handgelübde vor dem
-Bezirksammann zu leisten.
+Natur, Jagd und Fischerei in Zusammenarbeit mit dem kantonalen
+Fischereiverband ausgebildet. Sie haben den Pflichteid oder das Handgelübde
+vor dem Bezirksammann zu leisten.
 3 Polizeibeamte unterstützen die Aufsichtsorgane bei ihrer Tätigkeit.
 4
-Das Finanzdepartement erlässt Vorschriften über die Ausübung der
-Fischereiaufsicht.
+Das Volkswirtschaftsdepartement erlässt Vorschriften über die Ausübung
+der Fischereiaufsicht.
 Ausweispflicht, Kontrollrecht
 Art. 54.
 1 Der Fischereiberechtigte hat bei der Ausübung der Fischerei den Ausweis
 über die Fischereiberechtigung mit sich zu führen und ihn den
 Aufsichtsorganen und den Grundeigentümern auf Verlangen vorzuweisen.
-
-2
-
-Auf Verlangen der Aufsichtsorgane sind die Fischereigeräte und die
+2 Auf Verlangen der Aufsichtsorgane sind die Fischereigeräte und die
 gefangenen Fische vorzuweisen. Taschen, Behälter, Boote, Motorfahrzeuge
 und andere Behältnisse sind auf Verlangen zu öffnen.
-
 Anzeigepflicht
-Art. 55.101
-1
-Die Aufsichtsorgane sind verpflichtet, Übertretungen eidgenössischer und
-kantonaler Fischereivorschriften dem Amt für Jagd und Fischerei und der
-Staatsanwaltschaft anzuzeigen.
+Art. 55.86
+1 Die Aufsichtsorgane sind verpflichtet, Übertretungen eidgenössischer und
+kantonaler Fischereivorschriften dem Amt für Natur, Jagd und Fischerei und
+der Staatsanwaltschaft anzuzeigen.
 
 VII. Strafen und Massnahmen
 Widerhandlungen
-Art. 56. 102
+Art. 56. 87
 1
 Wer den Bestimmungen in Art. 4, 11, 26, 28, 34 bis 40bis, 40ter, 46 oder 54
 dieser Verordnung oder den gestützt darauf erlassenen Vorschriften oder
 Verfügungen zuwiderhandelt, wird, soweit nicht Bundesrecht zur Anwendung
-kommt103, mit Busse bestraft.
+kommt88, mit Busse bestraft.
 Beschlagnahme
-Art. 57.104
+Art. 57.89
 1 Auf die Beschlagnahme werden die Vorschriften des Strafprozessgesetzes
 vom 1. Juli 1999 sachgemäss angewendet. Beschlagnahmt werden:
 a) die bei der unerlaubten Fischerei verwendeten Fanggeräte;
@@ -782,66 +764,65 @@ c) widerrechtlich gefangene Fische, Krebse und Fischnährtiere.
 Beschlagnahmte Fische, Krebse und Fischnährtiere werden zugunsten des
 Pächters oder des Staates verwertet.
 Strafverfahren
-Art. 58.105
-1
-Das Strafverfahren bei Widerhandlungen gegen eidgenössische und
+Art. 58.90
+1 Das Strafverfahren bei Widerhandlungen gegen eidgenössische und
 kantonale Vorschriften über die Fischerei richtet sich nach dem
 Strafprozessgesetz vom 1. Juli 1999.
 Entzug der Fischereiberechtigung
 Art. 59.
-1
-Nach rechtskräftiger Verurteilung wegen Übertretung fischereirechtlicher
+1 Nach rechtskräftiger Verurteilung wegen Übertretung fischereirechtlicher
 Vorschriften kann der Entzug der Fischereiberechtigung auf die Dauer von
 längstens fünf Jahren verfügt werden.
 
 VIII. Schlussbestimmungen
 Änderung bisherigen Rechts
 Art. 60.
-Die Naturschutzverordnung vom 17. Juni 1975 106 wird wie folgt geändert:
+Die Naturschutzverordnung vom 17. Juni 1975 91 wird wie folgt geändert:
 
 Art. 17 Abs. 2 (neu).
-1
-Beeinträchtigt die Errichtung des Schutzgebietes die
+1 Beeinträchtigt die Errichtung des Schutzgebietes die
 fischereiliche Nutzung, so bedarf die Schutzverordnung überdies
 der Genehmigung des Finanzdepartementes.
 Aufhebung bisherigen Rechts
 Art. 61.
-1 Die Verordnung über die Fischerei vom 29. Dezember 1952 107 wird
+1 Die Verordnung über die Fischerei vom 29. Dezember 1952 92 wird
 aufgehoben.
 
-Schlussbestimmungen des II. Nachtrags vom 25. Februar 1986108
+Schlussbestimmungen des II. Nachtrags vom 25. Februar 198693
 II.
 1. Die Verordnung über die Fischerei im Bodensee-Obersee vom 27. März
-1984109 wird wie folgt geändert:
+198494 wird wie folgt geändert:
 Jugendpatent
 
 Art. 16bis (neu).
-1 Das Jugendpatent berechtigt zur Ausübung der
+1
+Das Jugendpatent berechtigt zur Ausübung der
 Jugendfischerei:
 a)vom Ufer aus;
-
 b)vom stehenden Boot aus, wenn der Jugendliche von einem
 Inhaber des Sportpatentes oder des Berufsfischerpatentes
 begleitet ist.
 2. Die Fischereiverordnung für den st.gallischen Rhein vom 9. Februar
-1982110 wird wie folgt geändert:
+198295 wird wie folgt geändert:
 
 In Art. 7 Abs. 1 lit. a wird das Datum «1. September» ersetzt
 durch «1. August» .
 Art. 7 Abs. 2.
+
 1 Für Forellen, ausgenommen Regenbogenforellen, mit einer
+
 Länge von mehr als 40 cm dauert die Schonzeit vom 1. August
 bis 31. Januar.
 
-Schlussbestimmung des III. Nachtrags vom 13. Januar 1987111
+Schlussbestimmung des III. Nachtrags vom 13. Januar 198796
 II.
 Der Regierungsratsbeschluss über den Fischfang während der Sommerzeit
-vom 24. März 1981112 wird aufgehoben.
+vom 24. März 198197 wird aufgehoben.
 
-Schlussbestimmungen des IV. Nachtrags vom 29. August 1995113
+Schlussbestimmungen des IV. Nachtrags vom 29. August 199598
 II.
 1. Die Verordnung über die Fischerei im Bodensee-Obersee vom 27. März
-1984114 wird wie folgt geändert:
+198499 wird wie folgt geändert:
 
 Art. 5.
 1
@@ -850,15 +831,16 @@ versehenen Schnur, einer einfachen Angel und einem natürlichen
 Köder (ausgenommen Köderfisch) ist vom Ufer sowie von
 Ufermauern aus ohne Patent gestattet.
 Art. 8 Abs. 2 (neu).
-1 Berufsfischer können zu Bewirtschaftungsaufgaben,
+1
+Berufsfischer können zu Bewirtschaftungsaufgaben,
 insbesondere zum Laichfischfang, verpflichtet werden.
 Art. 13 Abs. 2 lit. a, b und c.
 1 Gestattet sind:
-a)das Setzen von freitreibenden Schwebsätzen 115 an
+a)das Setzen von freitreibenden Schwebsätzen 100 an
 Ostermontag, Auffahrt, Pfingstmontag und 1. August, wenn
 dieser auf einen Wochentag zwischen Montag und Freitag
 fällt;
-b)das Setzen von Bodennetzen 116 ab 17.00 Uhr, ausgenommen
+b)das Setzen von Bodennetzen 101 ab 17.00 Uhr, ausgenommen
 an Karfreitag, Ostersonntag, Pfingstsonntag und an
 Weihnachten;
 c)das Leeren von Trappnetzen und Reusen bis 9.00 Uhr;
@@ -883,14 +865,14 @@ Angelfischerei» ersetzt.
 Uferpatent
 
 Art. 15.
-1
-Das Uferpatent berechtigt zur Ausübung der Angelfischerei
+1 Das Uferpatent berechtigt zur Ausübung der Angelfischerei
 vom Ufer aus.
 Bootpatent
 
 Art. 16.
 1 Das Bootpatent berechtigt zur Ausübung der Angelfischerei
 auf der Halde und auf dem Hohen See.
+
 Jugendpatent
 
 Art. 16bis (neu).
@@ -902,15 +884,13 @@ Berufsfischerpatentes auf dem offenen See.
 Fischerei an öffentlichen Ruhetagen
 
 Art. 16ter (neu).
-1
-Die Angelfischerei wird in der Zeit vom 1. Mai bis 30.
+1 Die Angelfischerei wird in der Zeit vom 1. Mai bis 30.
 September an öffentlichen Ruhetagen auf der Halde ab 17.00
 Uhr nur vom Ufer aus ausgeübt.
 Behandlung der gefangenen Fische
 
 Art. 16quater (neu).
-1
-Das Filetieren von gefangenen Fischen auf dem See ist
+1 Das Filetieren von gefangenen Fischen auf dem See ist
 verboten.
 2 Das Hältern von gefangenen Fischen ist verboten.
 Mitführen gefangener Fische
@@ -924,13 +904,12 @@ Art. 17bis (neu).
 einer Maschenweite zwischen 33 mm und 49,9 mm verwendet.
 In Art. 22 wird «Art. 14» durch «Art. 14, 16quinquies» ersetzt.
 2. Die Fischereiverordnung für den st.gallischen Rhein vom 9. Februar
-1982117 wird wie folgt geändert:
+1982102 wird wie folgt geändert:
 
 Art. 4 Abs. 3 zweiter Satz (neu). Angeln mit Widerhaken sind
 verboten.
 Art. 5.
-1
-Als Köderfische werden nur tote Fische verwendet, für die
+1 Als Köderfische werden nur tote Fische verwendet, für die
 weder Schonmasse noch Schonzeiten bestehen und keine Fische
 der Fischarten mit Gefährdungsstatus 1 bis 3.
 Art. 7 Abs. 1 lit. d und e (neu). Die Schonzeiten dauern für:
@@ -959,7 +938,6 @@ Anlandepflicht
 Art. 8bis (neu).
 1 Ausserhalb der Schonzeit gefangene Fische, die das
 Mindestmass erreicht haben, werden nicht ins Gewässer
-
 zurückgesetzt.
 Statistik
 
@@ -968,14 +946,14 @@ Art. 10bis (neu).
 Weisungen der Jagd- und Fischereiverwaltung.
 In Art. 13 Abs. 1 lit. b wird «privaten» durch «ehrenamtlichen»
 ersetzt, in lit. c wird «Jagdaufseher und» gestrichen, und in Abs.
+
 2 wird «private» durch «ehrenamtliche» ersetzt.
 Art. 14 Abs. 1.
-1
-Wer den Bestimmungen in Art. 4 bis 9 sowie 10bis bis 12
+1 Wer den Bestimmungen in Art. 4 bis 9 sowie 10bis bis 12
 dieser Verordnung zuwiderhandelt, wird, soweit nicht
 Bundesrecht zur Anwendung kommt, mit Busse bestraft.
 Art. 14 Abs. 2 wird aufgehoben.
-3. Der Taxtarif für die Fischerei vom 8. November 1977 118 wird wie folgt
+3. Der Taxtarif für die Fischerei vom 8. November 1977 103 wird wie folgt
 geändert:
 
 Nr.
@@ -1062,6 +1040,8 @@ Landgarn
 
 Klusgarn
 
+250.-
+
 4
 
 St.Gallischer Teil des Walensees
@@ -1082,8 +1062,6 @@ kleines Bootpatent zur Angel- und Hegenefischerei vom
 stehenden Boot aus:
 413 .1 für ein Kalenderjahr
 413 .2 für dreissig Tage
-
-250.-
 
 10.-
 
@@ -1142,13 +1120,14 @@ Abschnitt II Ziff. 3 des V. Nachtrag zur V über die Jägerprüfung vom
 Amtsnotariate, nGS 35-43 (sGS 911.21); Abschnitt II Ziff. 17 des III.
 Nachtrags zur Haushaltverordnung vom 5. Dezember 2000, nGS 36-30 (sGS
 151.53); Abschnitt II Ziff. 3 des III. Nachtrags zur StPV vom 12. Dezember
-2006, nGS 32-42 (sGS 962.11).
+2006, nGS 32-42 (sGS 962.11); Abschnitt II Ziff. 57 des VI. Nachtrags zum
+GeschR vom 30. Oktober 2007, nGS 42-101 (sGS 141.3).
 2 sGS 854.1.
 3 SR 923.
 4 Art. 2 GNG, sGS 751.1.
 5 Art. 2 GNG, sGS 751.1.
 6 Fassung gemäss III. Nachtrag.
-7 Geändert durch V. Nachtrag zur V über die Jägerprüfung.
+7 Geändert durch VI. Nachtrag zum GeschR.
 8 Fischerei, SR 923; sGS 854.
 9 Vertrag zwischen den Ständen St.Gallen und Schwyz betreffend die
 Festsetzung der Staatsgrenze auf dem Zürichsee, sGS 115.3; Interkantonale
@@ -1156,7 +1135,6 @@ Vereinbarung zwischen den Kantonen Thurgau und St.Gallen über die
 Fischerei in den Grenzgewässern, sGS 854.311; V über die Fischerei im
 Bodensee-Obersee, sGS 854.312; Fischereiverordnung für den st.gallischen
 Rhein, sGS 854.331; Übereinkommen zwischen den Kantonen Graubünden
-
 und St.Gallen betreffend Ausübung der Fischerei auf der Grenzstrecke im
 Rhein, sGS 854.332; Übereinkunft zwischen den Kantonen Zürich, Schwyz,
 Glarus und St.Gallen über die Fischerei im Zürichsee, Linthkanal und
@@ -1165,6 +1143,7 @@ Fischerei im Zürichsee, Linthkanal und Walensee, sGS 854.352; Vertrag
 zwischen den Kantonen Schwyz und St.Gallen über die Schwebnetzfischerei
 im Zürichsee-Obersee, sGS 854.371; Vereinbarung über die Ausübung der
 Fischerei im Walensee, sGS 854.372; Übereinkunft zwischen den Kantonen
+
 Zürich und St.Gallen über die Fischerei in den zürcherisch-st.gallischen
 Grenzgewässern, sGS 854.373; Interkantonale Vereinbarung zwischen den
 Kantonen Appenzell A.Rh. und St.Gallen über die fischereiliche
@@ -1209,99 +1188,83 @@ Fischerei.
 34 Art. 52 dieser V.
 35 Eingefügt durch IV. Nachtrag.
 36 Fassung gemäss IV. Nachtrag.
-37 Geändert durch V. Nachtrag zur V über die Jägerprüfung.
+37 Geändert durch VI. Nachtrag zum GeschR.
 38 Fassung gemäss III. Nachtrag.
 39 Eingefügt durch IV. Nachtrag.
 40 Eingefügt durch III. Nachtrag.
 41 Eingefügt durch III. Nachtrag.
-42 Geändert durch V. Nachtrag zur V über die Jägerprüfung.
+42 Geändert durch VI. Nachtrag zum GeschR.
 43 Geändert durch VII. Nachtrag zur EDBO-MS.
 44 Eingefügt durch IV. Nachtrag.
 45 Eingefügt durch III. Nachtrag; aufgehoben durch IV. Nachtrag.
-46 Geändert durch III. Nachtrag zur StPV.
+46 Geändert durch VI. Nachtrag zum GeschR.
 47 Fassung gemäss IV. Nachtrag.
 48 Fassung gemäss IV. Nachtrag.
 49 Abs. 3 aufgehoben durch IV. Nachtrag.
 50 Aufgehoben durch IV. Nachtrag.
-51 Geändert durch III. Nachtrag zur Haushaltverordnung.
+51 Geändert durch VI. Nachtrag zum GeschR.
 52 Vgl. BG über die Fischerei vom 21. Juni 1991, SR 923.0; Art. 116 EG
 zum Schweizerischen Zivilgesetzbuch, sGS 911.1.
 53 Fassung gemäss IV. Nachtrag.
 54 Fassung gemäss IV. Nachtrag.
 55 Fassung gemäss III. Nachtrag.
-
 56 Fassung gemäss III. Nachtrag.
-57 Geändert durch V. Nachtrag zur V über die Jägerprüfung.
+57 Geändert durch VI. Nachtrag zum GeschR.
 58 Abs. 4 aufgehoben durch IV. Nachtrag.
 59 Eingefügt durch II. Nachtrag.
 60 Fassung gemäss IV. Nachtrag.
 61 Fassung gemäss IV. Nachtrag.
 62 Fassung von Abs. 2 gemäss IV. Nachtrag.
 63 SR 923.01, Anhang 1 (aufgehoben), nunmehr eidgV zum BG über die
-Fischerei vom 24. November 1993, SR 923.01.
-64 Geändert durch V. Nachtrag zur V über die Jägerprüfung.
-65 Aufgehoben durch IV. Nachtrag.
-66 Aufgehoben durch IV. Nachtrag.
-67 Aufgehoben durch IV. Nachtrag.
-68 Vgl. Art. 4 Abs. 2 des BG über die Fischerei, SR 923.0 (aufgehoben),
-nunmehr BG über die Fischerei vom 21. Juni 1991, SR 923.0.
-69 Bisheriger Abs. 2 zu Abs. 3 geworden durch IV. Nachtrag.
-70 Eingefügt durch IV. Nachtrag.
-71 Geändert durch V. Nachtrag zur V über die Jägerprüfung.
-72 Aufgehoben durch IV. Nachtrag.
-73 Aufgehoben durch IV. Nachtrag.
-74 Aufgehoben durch IV. Nachtrag.
-75 Vgl. Art. 4 Abs. 2 des BG über die Fischerei, SR 923.0 (aufgehoben),
-nunmehr BG über die Fischerei vom 21. Juni 1991, SR 923.0.
-76 Eingefügt durch IV. Nachtrag.
-77 Eingefügt durch Nachtrag.
-78 Geändert durch V. Nachtrag zur V über die Jägerprüfung.
-79 Eingefügt durch IV. Nachtrag.
-80 Geändert durch V. Nachtrag zur V über die Jägerprüfung.
-81 Geändert durch V. Nachtrag zur V über die Jägerprüfung.
-82 Fassung des Ingresses gemäss IV. Nachtrag.
-83 Vgl. Art. 3 des BG über die Fischerei, SR 923.0 (aufgehoben), nunmehr
-BG über die Fischerei vom 21. Juni 1991, SR 923.0.
-84 Eingefügt durch III. Nachtrag.
-85 Geändert durch V. Nachtrag zur V über die Jägerprüfung.
-86 Geändert durch V. Nachtrag zur V über die Jägerprüfung.
-87 Vgl. Art. 11 des BG über die Fischerei, SR 923.0 (aufgehoben), nunmehr
-BG über die Fischerei vom 21. Juni 1991, SR 923.0.
-88 Vgl. Art. 7 ff. des BG über die Fischerei, SR 923.0 (aufgehoben),
-nunmehr BG über die Fischerei vom 21. Juni 1991, SR 923.0.
-89 Geändert durch V. Nachtrag zur V über die Jägerprüfung.
-90 SR 814.20.
-91 Geändert durch V. Nachtrag zur V über die Jägerprüfung.
-92 Vgl. Art. 8 und 9 des BG über die Fischerei, SR 923.0 (aufgehoben),
-nunmehr BG über die Fischerei vom 21. Juni 1991, SR 923.0.
-93 Vgl. Art. 12 ff. GNG, sGS 751.1.
-94 Geändert durch V. Nachtrag zur V über die Jägerprüfung.
-95 Geändert durch V. Nachtrag zur V über die Jägerprüfung.
-96 Fassung gemäss IV. Nachtrag.
-97 Abs. 3 zweiter Satz aufgehoben durch IV. Nachtrag.
-98 Vgl. Art. 23 des BG über die Fischerei, SR 923.0 (aufgehoben), nunmehr
-BG über die Fischerei vom 21. Juni 1991, SR 923.0.
-99 Geändert durch V. Nachtrag zur V über die Jägerprüfung.
-100 Eingefügt durch IV. Nachtrag.
-101 Geändert durch III. Nachtrag zur StPV.
-102 Fassung gemäss IV. Nachtrag.
-103 Vgl. Art. 16 ff. des BG über die Fischerei, SR 923.0 (aufgehoben),
-nunmehr BG über die Fischerei vom 21. Juni 1991, SR 923.0.
-104 Geändert durch V über die Amtsnotariate.
-105 Geändert durch V über die Amtsnotariate.
-106 sGS 671.1.
-107 nGS 6, 145.
-108 nGS 21-63.
-109 sGS 854.312.
-110 sGS 854.331.
-111 nGS 22-20.
-112 nGS 16-31 (sGS 854.13).
-113 nGS 30-100.
-114 sGS 854.312.
-115 Art. 9 der eidgV über die Fischerei im Bodensee-Obersee vom 4.
-Dezember 1978, SR 923.31.
-116 Art. 13 der eidgV über die Fischerei im Bodensee-Obersee vom 4.
-Dezember 1978, SR 923.31.
 
-117 sGS 854.331.
-118 sGS 854.2.
+Fischerei vom 24. November 1993, SR 923.01.
+64 Geändert durch VI. Nachtrag zum GeschR.
+65 Vgl. Art. 4 Abs. 2 des BG über die Fischerei, SR 923.0 (aufgehoben),
+nunmehr BG über die Fischerei vom 21. Juni 1991, SR 923.0.
+66 Geändert durch VI. Nachtrag zum GeschR.
+67 Vgl. Art. 4 Abs. 2 des BG über die Fischerei, SR 923.0 (aufgehoben),
+nunmehr BG über die Fischerei vom 21. Juni 1991, SR 923.0.
+68 Geändert durch VI. Nachtrag zum GeschR.
+69 Eingefügt durch IV. Nachtrag.
+70 Geändert durch VI. Nachtrag zum GeschR.
+71 Geändert durch VI. Nachtrag zum GeschR.
+72 Vgl. Art. 3 des BG über die Fischerei, SR 923.0 (aufgehoben), nunmehr
+BG über die Fischerei vom 21. Juni 1991, SR 923.0.
+73 Geändert durch VI. Nachtrag zum GeschR.
+74 Geändert durch VI. Nachtrag zum GeschR.
+75 Vgl. Art. 11 des BG über die Fischerei, SR 923.0 (aufgehoben), nunmehr
+BG über die Fischerei vom 21. Juni 1991, SR 923.0.
+76 Vgl. Art. 7 ff. des BG über die Fischerei, SR 923.0 (aufgehoben),
+nunmehr BG über die Fischerei vom 21. Juni 1991, SR 923.0.
+77 Geändert durch VI. Nachtrag zum GeschR.
+78 SR 814.20.
+79 Geändert durch VI. Nachtrag zum GeschR.
+80 Vgl. Art. 8 und 9 des BG über die Fischerei, SR 923.0 (aufgehoben),
+nunmehr BG über die Fischerei vom 21. Juni 1991, SR 923.0.
+81 Vgl. Art. 12 ff. GNG, sGS 751.1.
+82 Geändert durch VI. Nachtrag zum GeschR.
+83 Geändert durch VI. Nachtrag zum GeschR.
+84 Vgl. Art. 23 des BG über die Fischerei, SR 923.0 (aufgehoben), nunmehr
+BG über die Fischerei vom 21. Juni 1991, SR 923.0.
+85 Geändert durch VI. Nachtrag zum GeschR.
+86 Geändert durch VI. Nachtrag zum GeschR.
+87 Fassung gemäss IV. Nachtrag.
+88 Vgl. Art. 16 ff. des BG über die Fischerei, SR 923.0 (aufgehoben),
+nunmehr BG über die Fischerei vom 21. Juni 1991, SR 923.0.
+89 Geändert durch V über die Amtsnotariate.
+90 Geändert durch V über die Amtsnotariate.
+91 sGS 671.1.
+92 nGS 6, 145.
+93 nGS 21-63.
+94 sGS 854.312.
+95 sGS 854.331.
+96 nGS 22-20.
+97 nGS 16-31 (sGS 854.13).
+98 nGS 30-100.
+99 sGS 854.312.
+100 Art. 9 der eidgV über die Fischerei im Bodensee-Obersee vom 4.
+Dezember 1978, SR 923.31.
+101 Art. 13 der eidgV über die Fischerei im Bodensee-Obersee vom 4.
+Dezember 1978, SR 923.31.
+102 sGS 854.331.
+103 sGS 854.2.
