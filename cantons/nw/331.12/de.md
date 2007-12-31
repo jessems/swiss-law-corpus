@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "331.12"
 title: "Verordnung über Pflegebeiträge in Schutzgebieten"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/65840/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/65843/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12765"
 format: "pdf"
 ---
@@ -44,127 +44,86 @@ BEITRÄGE
 
 § 3
 
-Grundsatz
+Grundsatz 7
 
-Die Beiträge setzen sich zusammen aus einem Sockelbeitrag gemäss Art. 76 des Bundesgesetzes über die
-Landwirtschaft (Landwirtschaftsgesetz, LwG) 3 und Beiträgen des Kantons beziehungsweise der Gemeinden für
-weitergehende Leistungen.
+Die Beiträge setzen sich zusammen aus einem Sockelbeitrag für die Pflege gemäss § 4 und kantonalen
+beziehungsweise kommunalen Zusatzbeiträgen für die Bewirtschaftungserschwernisse gemäss § 5.
 § 4
 
-Sockelbeitrag
+Sockelbeitrag 7
 
-1 Der Sockelbeitrag besteht aus den Beiträgen gemäss Art. 76 LwG 3 .
-2 Kann der Sockelbeitrag des Bundes nicht beansprucht werden und werden Zusatzbeiträge ausgerichtet, leistet der
-Kanton beziehungsweise die Gemeinde den Sockelbeitrag.
-
-§ 5
-
-Zusatzbeiträge
-
-1 Zusatzbeiträge werden ausbezahlt:
+1 Der Sockelbeitrag besteht entweder aus:
 
 1.
 
-für Pflege und Qualität (Grundnutzungstypen):
-innerhalb der
-ausserhalb der
-landwirtschaftlichen landwirtschaftlichen
-Nutzfläche
-Nutzfläche
-Fr. je Are
-Fr. je Are
+Ökobeiträgen gemäss Art. 44 – 49 der Direktzahlungsverordnung (DZV) 3 und Beiträgen für die biologische
+Qualität gemäss Art. 3 der Öko-Qualitätsverordnung (ÖQV) 5 oder
 
 2.
 
--
+Beiträgen des Kantons beziehungsweise der Gemeinde.
 
-extensiv genutzte Wiesen mit
-sehr spätem Schnitt (Streue)
+2 Der Kanton beziehungsweise die Gemeinde richtet nur einen Sockelbeitrag aus, wenn keine Beiträge gemäss Abs. 1
+Ziff. 1 beansprucht werden können.
+3 Die kantonalen beziehungsweise kommunalen Beiträge gemäss Abs. 1 Ziff. 2 bemessen sich innerhalb der
 
-7.-
+landwirtschaftlichen Nutzfläche nach den Ansätzen gemäss Art. 49 DZV 3 und § 15 der Vollzugsverordnung zum
+Landwirtschaftsgesetz (Landwirtschaftsverordnung) 4 und ausserhalb der landwirtschaftlichen Nutzfläche entsprechend
+diesen Ansätzen für diejenige Zone, welche der betreffenden Fläche am nächsten liegt.
+§ 5
 
-4.-
+Zusatzbeiträge 7
 
--
+Zusatzbeiträge werden ausbezahlt:
+1.
 
-extensiv genutzte Wiesen
-(Schnittnutzung)
-
-6.-
-
-2.-
-
--
-
-wenig intensiv genutzte Wiesen
-
-1.-
-
-1.-
-
--
-
-geweidetes Streueland mit
-angepasstem Tierbesatz
-
-2.-
-
-2.-
-
-für Erschwernisse bei der Schnittnutzung von Streue, von extensiv und wenig intensiv genutzten Wiesen:
+für Bewirtschaftungserschwernisse:
 
 Fr. je Are
 
-3.
-
--
-
-Handarbeit (mähen, bearbeiten, wegführen)
+- Differenzierte Schnitttermine, schonende Mahd,
+vermehrte Handarbeit (mit abgelegener Lage zum Hof)
 
 1.50 bis 13.50
 
 -
 
-Kleinparzellen (bis 50 Aren)
+Kleinparzellen (mit abgelegener Lage zum Hof)
 
-1.- bis 2.-
+1.00 bis 2.00
 
--
+- Strukturreichtum (Büsche, Gräben und andere
+Hindernisse)
 
-Verbuschung, Gräben und andere Hindernisse
+1.00 bis 2.00
 
-1.- bis 2.-
-
--
-
-Nässe (teilweise - extrem)
-
-1.- bis 2.-
+2.
 
 -
 
-Zufahrt (erschwert - nicht möglich)
+Nässe, geringe Tragfähigkeit des Terrains
 
-1.- bis 2.-
+1.00 bis 2.00
 
-für Pflegeeingriffe:
-Die vereinbarten Pflegeeingriffe wie das Entbuschen, Zäunen usw., welche über das übliche Mass hinausgehen,
-werden gemäss Aufwand und nach den Tarifen der Eidgenössischen Forschungsanstalt für Agrarwirtschaft und
-Landtechnik (FAT) entschädigt.
-2 Richtet der Kanton für die gleiche Leistung auf derselben landwirtschaftlichen Nutzfläche gleichzeitig einen Beitrag
+-
 
-nach Art. 3 Abs. 2 des kantonalen Landwirtschaftsgesetzes 4 aus, wird der Zusatzbeitrag nach Abs. 1 um diesen
-Beitrag gekürzt.
+Zugang oder Zufahrt erschwert
+
+1.00 bis 2.00
+
+für ausserordentliche Pflegeeingriffe:
+Die vereinbarten Pflegeeingriffe wie das Entbuschen, Zäunen usw., welche über
+das übliche Mass hinausgehen, werden gemäss Aufwand und nach den Tarifen
+der Eidgenössischen Forschungsanstalt für Agrarwirtschaft und Landtechnik
+(FAT) entschädigt.
+
 § 6
 
-Abgeltung von Mindererträgen
+Abgeltung von Mindererträgen 7
 
-1 Muss die aktuelle, standortgerechte Nutzung extensiviert werden (z. B. in Pufferzonen), können die Mindererträge
-aufgrund der effektiven Ertragsdifferenz (Deckungsbeiträge) während 12 Jahren im Maximum mit Fr. 15.- je Are
+Muss die aktuelle, standortgerechte Nutzung extensiviert werden (z. B. in Pufferzonen), können die Mindererträge
+aufgrund der effektiven Ertragsdifferenz (Deckungsbeiträge) während 20 Jahren im Maximum mit Fr. 17.00 je Are
 abgegolten werden.
-2 Solange Abgeltungen von Mindererträgen entrichtet werden, entfallen die Beiträge für die Grundnutzungstypen (§ 5
-Abs. 1 Ziff. 1).
-
 § 7
 
 Definition des Nutzungstyps
@@ -193,13 +152,14 @@ Herbstweide durchgeführt werden;
 
 auf wenig intensiv genutzten Wiesen ist die beschränkte Düngung mit hofeigenem Mist sowie eine Herbstweide ab
 September erlaubt.
+3 Die Bewirtschaftungsbestimmungen aus Vernetzungsprojekten nach ÖQV 5 gelten auch für Naturschutzflächen.
 
+Sind für Naturschutzflächen innerhalb von Vernetzungsprojekten Bestimmungen notwendig, die von den Bestimmungen
+für die übrigen Massnahmen-Flächen abweichen, so ist dies in den Vernetzungsprojekten zu berücksichtigen. 7
 III.
-
-VERFAHREN
-
 § 9
 
+VERFAHREN
 Vertragsdauer
 
 Die Pflegevereinbarung wird auf eine Dauer von sechs Jahren, beziehungsweise für den Rest der Geltungsdauer eines
@@ -248,16 +208,27 @@ Verhältnissen an, wenn sich trotz Einhaltung der bisherigen Bestimmungen der Pf
 
 Die Gemeinden können den Kanton im Rahmen von Leistungsaufträgen mit der Erfüllung ihrer Aufgaben beim Vollzug
 der Pflegevereinbarungen betrauen.
+ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN 7
+
 IV.
-
-SCHLUSSBESTIMMUNGEN
-
 § 15
 
 Aufhebung bisherigen Rechts
 
 Das Reglement vom 20. Juni 1995 über Pflegebeiträge in Schutzgebieten von nationaler und kantonaler Bedeutung 6
 wird aufgehoben.
+§ 15a
+
+Übergangsbestimmungen für die Änderung vom 9. September 2008 7
+
+1 Verträge oder Vereinbarungen gemäss § 2, die vor der Änderung vom 9. September 2008 abgeschlossen wurden,
+sind in Absprache mit der Bewirtschafterin oder dem Bewirtschafter rückwirkend auf den 1. Januar 2008 den geänderten
+gesetzlichen Bestimmungen anzupassen.
+2 Ist die Bewirtschafterin oder der Bewirtschafter nicht bereit, den Vertrag oder die Vereinbarung den geänderten
+gesetzlichen Bestimmungen anzupassen, gilt bis zum Ende der vereinbarten Vertragsdauer die bisherige Regelung.
+
+Verträge und Vereinbarungen, die nach Abs. 2 nicht angepasst werden, sind innert Frist zu kündigen und nach Ablauf
+der Vertragsdauer unter Beachtung der geänderten gesetzlichen Bestimmungen neu abzuschliessen.
 § 16
 
 Inkrafttreten
@@ -274,11 +245,11 @@ NG 331.1
 
 3
 
-SR 910.1
+SR 910.13
 
 4
 
-NG 821.1
+NG 821.11
 
 5
 
@@ -287,3 +258,7 @@ SR 910.14
 6
 
 A 1995, 1145
+
+7
+
+Fassung gemäss Regierungsratsbeschluss vom 9. September 2008, A 2008, 1841; in Kraft seit 1. Januar 2008
