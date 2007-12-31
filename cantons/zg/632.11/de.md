@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "632.11"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/106528/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/106530/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20254"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ Aufgehoben durch Änderung vom 28. Nov. 2006 (GS 28, 869); in Kraft am 1. Jan. 2
 2)
 
 1
-2. A. – 1. 4. 2007 – 1
+2. A. – 1. 1. 2008 – 3
 
 632.11
 §3
@@ -116,7 +116,7 @@ das Bestehen einer effektiven Unternutzung.
 Der Anspruch auf Reduktion des Marktmietwertes setzt kumulativ
 voraus:
 3
-2. A. – 1. 4. 2007 – 1
+2. A. – 1. 1. 2008 – 3
 
 632.11
 a) Mindestgrösse der Wohnung: 5 Zimmer;
@@ -195,24 +195,24 @@ werden, können nur die tatsächlichen Kosten abgezogen werden.
 § 14
 Schuldzinsen
 1
-Zinsen für das im Betrieb angelegte eigene Kapital sind nicht abzugsfähig. Zum eigenen Kapital zählen auch Guthaben des andern Eheteils und der
-gemeinsam mit dem Steuerpflichtigen veranlagten minderjährigen Kinder.
-5
-2. A. – 1. 4. 2007 – 1
+Zinsen für das im Betrieb angelegte eigene Kapital sind nicht abzugsfähig. Zum eigenen Kapital zählen auch Guthaben des andern Eheteils, der ein5
+2. A. – 1. 1. 2008 – 3
 
 632.11
+getragenen Partnerin oder des eingetragenen Partners und der gemeinsam mit
+dem Steuerpflichtigen veranlagten minderjährigen Kinder.1)
 2
 Baurechtszinsen für die private Eigennutzung des Baurechtsgrundstückes können nicht abgezogen werden.
-
-§ 151)
+§ 152)
 Abzug bei Erwerbstätigkeit beider Eheteile
+oder beider eingetragenen Partnerinnen oder Partner
 1
 Als Erwerbseinkommen gelten die steuerbaren Einkünfte aus unselbständiger oder selbständiger Erwerbstätigkeit abzüglich der Aufwendungen
 nach den §§ 25 – 28 StG und der allgemeinen Abzüge nach § 30 Bst. d – f StG.
 2
 Ersatzeinkünfte wie insbesondere Taggelder der Erwerbsersatzordnung
 oder von Versicherungen sind dem Erwerbseinkommen gleichgestellt.
-§ 161)
+§ 162)
 Krankheits- und Unfallkosten; behinderungsbedingte Kosten
 1
 Als Krankheits- und Unfallkosten sowie behinderungsbedingte Kosten
@@ -233,24 +233,63 @@ Abzug von Spesen bei Tätigkeit für gemeinnützige Organisationen
 Spesen, welche die steuerpflichtige Person im Rahmen ihrer Tätigkeit für
 eine steuerbefreite gemeinnützige Organisation aufwendet, ohne dass diese
 zurückerstattet werden, sind den abzugsfähigen Zuwendungen an gemeinnützige Organisationen gleichgestellt.
-§ 181)
-Sozialabzüge
-1
-Bei unverheirateten Eltern mit gemeinsamem Haushalt hat derjenige Elternteil Anspruch auf den grossen persönlichen Abzug, den Kinderabzug und
 1)
+2)
 
 6
 
+Fassung gemäss Änderung vom 2. Okt. 2007 (GS 29, 349); in Kraft am 1. Jan. 2008.
 Fassung gemäss Änderung vom 28. Nov. 2006 (GS 28, 869); in Kraft am 1. Jan. 2007.
 
 632.11
-den Eheleutetarif, der die grösseren finanziellen Beiträge und den bedeutenderen Teil der Obhut oder Betreuung leistet. Im Zweifelsfall steht der Anspruch der Mutter zu.
+§ 181)
+Sozialabzüge
+1
+Bei unverheirateten Eltern mit gemeinsamem Haushalt hat derjenige
+Elternteil Anspruch auf den grossen persönlichen Abzug, den Kinderabzug
+und den Eheleutetarif, der die grösseren finanziellen Beiträge und den bedeutenderen Teil der Obhut oder Betreuung leistet. Im Zweifelsfall steht der
+Anspruch der Mutter zu.
 2
-Bei unverheirateten Eltern ohne gemeinsamen Haushalt hat bei alternierender Obhut derjenige Elternteil Anspruch auf den grossen persönlichen Abzug, den Kinderabzug und den Eheleutetarif, der Unterhaltsbeiträge für die
-Kinder erhält. Werden keine Unterhaltsbeiträge bezahlt, hat der Elternteil mit
-dem bedeutenderen Anteil an der tatsächlichen Betreuung des Kindes Anspruch auf den grossen persönlichen Abzug, den Kinderabzug und den Eheleutetarif.
+Bei unverheirateten Eltern ohne gemeinsamen Haushalt hat bei alternierender Obhut derjenige Elternteil Anspruch auf den grossen persönlichen
+Abzug, den Kinderabzug und den Eheleutetarif, der Unterhaltsbeiträge für
+die Kinder erhält. Werden keine Unterhaltsbeiträge bezahlt, hat der Elternteil
+mit dem bedeutenderen Anteil an der tatsächlichen Betreuung des Kindes Anspruch auf den grossen persönlichen Abzug, den Kinderabzug und den Eheleutetarif.
 3
 Der andere Elternteil unterliegt dem Ledigentarif; er kann den Unterstützungsabzug geltend machen und hat Anspruch auf den kleinen persönlichen Abzug.
+§ 18bis 2)
+Vereinfachtes Abrechnungsverfahren
+1
+Für kleine Arbeitsentgelte aus unselbständiger Erwerbstätigkeit ist die
+Steuer ohne Berücksichtigung der übrigen Einkünfte, allfälliger Berufskosten
+und Sozialabzüge zu einem Satz von 4,5 Prozent zu erheben; Voraussetzung
+ist, dass die Arbeitgebenden die Steuer im Rahmen des vereinfachten Abrechnungsverfahrens nach den Artikeln 2 und 3 des Bundesgesetzes über
+Massnahmen zur Bekämpfung der Schwarzarbeit vom 17. Juni 20053) entrichten. Damit sind die Einkommenssteuern von Kanton und Gemeinden
+abgegolten. Die Finanzdirektion regelt die Verteilung.
+2
+Die Arbeitgebenden sind verpflichtet, bei Fälligkeit von Geldleistungen
+die geschuldete Steuer zurückzubehalten und bei anderen Leistungen (insbesondere Naturalleistungen und Trinkgeldern) die geschuldete Steuer von
+den Arbeitnehmenden einzufordern und periodisch der zuständigen AHVAusgleichskasse abzuliefern. Die Arbeitgebenden haften für die Entrichtung
+der Steuer.
+3
+Die AHV-Ausgleichskasse stellt den steuerpflichtigen Personen eine
+Aufstellung oder eine Bestätigung über den Steuerabzug aus. Sie überweist
+die einkassierten Steuerzahlungen an die Steuerbehörde des Kantons, in dem
+die steuerpflichtigen Arbeitnehmenden ihren Wohnsitz haben. Die AHVAusgleichskasse erhält eine Bezugsprovision.
+Fassung gemäss Änderung vom 28. Nov. 2006 (GS 28, 869); in Kraft am 1. Jan. 2007.
+Fassung gemäss Änderung vom 6. Nov. 2007 (GS 29, 399); in Kraft am 1. Jan. 2008.
+3)
+SR 822.41
+1)
+2)
+
+7
+2. A. – 1. 1. 2008 – 3
+
+632.11
+4
+Einkünfte, die dieser vereinfachten Besteuerung unterliegen, sind von
+der Quellensteuerpflicht gemäss §§ 79 ff. des Steuergesetzes ausgenommen.
+
 C. Vermögenssteuer
 § 19
 Hausrat und persönliche Gebrauchsgegenstände
@@ -275,22 +314,16 @@ Wertpapiere und Forderungen
 Bei der Bewertung von Wertpapieren mit regelmässiger Kursnotierung
 ist auf den durchschnittlichen Kurswert im letzten Monat der Steuerperiode
 oder dem Ende der Steuerpflicht abzustellen.
-1)
-
-Fassung gemäss Änderung vom 28. Nov. 2006 (GS 28, 869); in Kraft am 1. Jan. 2007.
-
-7
-2. A. – 1. 4. 2007 – 1
-
-632.11
 2
 Bei der Bewertung bestrittener oder nachweisbar unsicherer Rechte und
 Forderungen ist dem Grad der Verlustwahrscheinlichkeit Rechnung zu tragen.
-
 § 22
 Vermögensbemessung bei Aufwandbesteuerung
 Das steuerbare Vermögen entspricht in der Regel mindestens dem bei der
 Einkommenssteuer zugrunde gelegten und mit 5 Prozent kapitalisierten Aufwand gemäss § 14 Abs. 3 StG.
+8
+
+632.11
 2. Abschnitt
 Juristische Personen
 § 23
@@ -318,21 +351,21 @@ c) Förderung von innovativer Wirtschaftstätigkeit.
 4
 Die Ermässigung wird als prozentuale Reduktion der Gewinn- und
 Kapitalsteuern gewährt.
-8
-
-632.11
 5
 Steuererleichterungen können mit Bedingungen und Auflagen verbunden werden.
 6
 Steuererleichterungen können widerrufen werden, insbesondere bei
 Wegfall der Voraussetzungen. Die nicht bezogenen Steuern können bei
 Widerruf ganz oder teilweise nachgefordert werden.
-
 § 25
 Verdeckte Gewinnausschüttung
 1
 Die Beurteilung als verdeckte Gewinnausschüttung setzt voraus, dass
 die oder der Begünstigte oder eine dieser oder diesem nahestehende Person
+9
+2. A. – 1. 1. 2008 – 3
+
+632.11
 eine enge Beziehung insbesondere in Form einer Beteiligung am Unternehmen hat.
 2
 Als verdeckte Gewinnausschüttungen gelten namentlich:
@@ -353,15 +386,6 @@ Waren und Debitoren, verbunden sind;
 c) andere unmittelbar drohende Verlustrisiken, die im Geschäftsjahr bestehen.
 2
 Bisherige Rückstellungen werden dem steuerbaren Gewinn zugerechnet, soweit sie nicht mehr begründet sind.
-
-1)
-
-Aufgehoben durch Änderung vom 28. Nov. 2006 (GS 28, 869); in Kraft am 1. Jan. 2007.
-
-9
-2. A. – 1. 4. 2007 – 1
-
-632.11
 § 28
 Verdecktes Eigenkapital
 1
@@ -373,6 +397,13 @@ Für Gesellschaften und Genossenschaften, die vorwiegend sozialen
 Wohnungsbau mit Hilfe öffentlicher Mittel betreiben, darf das steuerbare
 Eigenkapital auf einen Zehntel beschränkt werden.
 
+1)
+
+Aufgehoben durch Änderung vom 28. Nov. 2006 (GS 28, 869); in Kraft am 1. Jan. 2007.
+
+10
+
+632.11
 3. Abschnitt
 Quellensteuer
 § 29
@@ -394,9 +425,6 @@ Steuerbezug
 1
 Die an der Quelle erhobene Steuer ist im Zeitpunkt der Fälligkeit oder
 Verrechnung der steuerbaren Leistung geschuldet.
-10
-
-632.11
 2
 Der Steuerbetrag ist in der Regel innert 30 Tagen nach Fälligkeit von der
 Schuldnerin oder dem Schuldner der steuerbaren Leistung der Steuerverwaltung zu überweisen.
@@ -406,6 +434,10 @@ zuviel bezahlten Steuern Vergütungszinsen geleistet.
 4
 Im Übrigen gelten die allgemeinen Regeln des Steuerbezugs.
 
+11
+2. A. – 1. 1. 2008 – 3
+
+632.11
 4. Abschnitt
 Inventar
 § 33
@@ -434,15 +466,15 @@ Die Zahlungsfrist beträgt 30 Tage.
 5
 Nach dem allgemeinen Fälligkeitstermin zugestellte nachträgliche
 Steuerrechnungen sind innert 30 Tagen nach Rechnungsstellung zu bezahlen.
-11
-2. A. – 1. 4. 2007 – 1
 
-632.11
 § 35
 Sofortige Fälligkeit und Zahlungspflicht
 Die ganze Steuerforderung wird mit dem Tod fällig. In den folgenden Fällen wird sie fällig und ist sofort zahlbar:
 a) am Tage, an dem die Steuerpflicht infolge dauernden Wegzuges ins Ausland endet;
 b) mit der Anmeldung zur Löschung einer steuerpflichtigen juristischen Person im Handelsregister;
+12
+
+632.11
 c) im Zeitpunkt, wo eine steuerpflichtige Person mit Wohnsitz oder Sitz im
 Ausland ihren Geschäftsbetrieb, ihre Beteiligung an einem Geschäftsbetrieb, ihre Betriebsstätte oder ihren Grundbesitz aufgibt oder grundpfandgesicherte Guthaben zurückbezahlt erhält;
 d) bei Konkurseröffnung über die steuerpflichtige Person.
@@ -470,9 +502,6 @@ oder zur Verrechnung stehende Guthaben der steuerpflichtigen Person verzinst.
 Unterbleibt gemäss Abs. 2 auf Begehren der steuerpflichtigen Person die
 Rückerstattung eines Steuerguthabens und ist an die Steuer des Folgejahres
 anzurechnen, wird dieses Steuerguthaben höchstens im Ausmass des Betrages der Jahressteuer verzinst.
-12
-
-632.11
 § 38
 Ausgleichszins
 Ausgleichszinsen auf dem nachzuzahlenden Steuerrechnungsbetrag werden
@@ -480,6 +509,10 @@ a) bei natürlichen Personen nach Ablauf eines Jahres und
 b) bei juristischen Personen nach Ablauf eines halben Jahres
 nach Eintritt der allgemeinen Fälligkeit der Steuer für das betreffende
 Steuerjahr berechnet.
+13
+2. A. – 1. 1. 2008 – 3
+
+632.11
 § 39
 Zinslose Steuerrückerstattung, Verrechnung
 1
@@ -487,6 +520,7 @@ Nicht verlangte Steuern werden ohne Zins zurückerstattet.
 2
 Steuerguthaben der steuerpflichtigen Person können mit nicht bezahlten,
 fälligen Steuerforderungen verrechnet werden.
+
 6. Abschnitt
 Gebühren
 § 40
@@ -500,6 +534,7 @@ Für Auskünfte wird eine Gebühr bis zu 100 Franken erhoben.
 Nichteinhalten der Zahlungsfristen
 Für eingeschriebene Mahnungen wegen Nichteinhaltens der Zahlungsfristen, für die Einleitung einer Betreibung, die Sicherstellung sowie das Begehren um Rechtsöffnung wird eine Bearbeitungsgebühr bis zu 100 Franken
 verlangt.
+
 7. Abschnitt
 Grundstückgewinnsteuer
 § 42
@@ -508,8 +543,8 @@ Bei unüberbauten Grundstücken, welche innert einer Frist von in der Regel drei
 sind bei der durch die Überführung ins Geschäftsvermögen vorzunehmenden
 Besteuerung die Investitionen für die Steuersatzberechnung als Anlagekosten
 mitzuberücksichtigen.
-13
-2. A. – 1. 4. 2007 – 1
+
+14
 
 632.11
 8. Abschnitt
@@ -546,7 +581,8 @@ Der Steuerbezug erfolgt jährlich.
 
 SR 642.11
 
-14
+15
+2. A. – 1. 1. 2008 – 3
 
 632.11
 § 47
@@ -586,8 +622,7 @@ mit der Steuererklärung einzureichen.
 
 SR 642.21
 
-15
-2. A. – 1. 4. 2007 – 1
+16
 
 632.11
 2
@@ -630,7 +665,8 @@ Schlussbestimmungen
 SR 672.201
 Aufgehoben durch Änderung vom 28. Nov. 2006 (GS 28, 869); in Kraft am 1. Jan. 2007.
 
-16
+17
+2. A. – 1. 1. 2008 – 3
 
 632.11
 § 57
@@ -653,7 +689,7 @@ Rückwirkend auf den 1. Januar 2001 werden folgende Erlasse aufgehoben:
 6. Regierungsratsbeschluss betreffend Entschädigung der Gemeinden bei
 Nachlass-Inventaraufnahmen für die direkte Bundessteuer vom 13. Juni
 19956);
-7. Vollziehungsverordnung zum Bundesgesetz über die direkte Bundes-steuer vom 4. Januar 19957);
+7. Vollziehungsverordnung zum Bundesgesetz über die direkte Bundessteuer vom 4. Januar 19957);
 8. Vollziehungsverordnung zum Bundesgesetz über die Verrechnungssteuer
 vom 30. Dezember 19668);
 9. Vollziehungsverordnung zum Bundesratsbeschluss über die pauschale
@@ -678,5 +714,4 @@ GS 19, 403
 2)
 3)
 
-17
-2. A. – 1. 4. 2007 – 1
+18
