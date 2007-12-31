@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1898_1898_1898"
 title: "Ordinanza del 5 dicembre 1983 sulla responsabilità civile in materia nucleare (ORCN)"
 short: "ORCN"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1898_1898_1898/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1898_1898_1898-20040101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1898_1898_1898/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1898_1898_1898-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla responsabilità civile in materia nucleare
 732.441
 
 (ORCN)
-del 5 dicembre 1983 (Stato 12 agosto 2003)
+del 5 dicembre 1983 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 1 capoverso 3, 11 capoversi 2 e 3, 14 capoversi 2 e 3 e 35 della legge
@@ -51,9 +51,7 @@ di uranio 233 e 235 è inferiore a 150 g in totale;
 
 e.
 
-agli elementi combustibili d’uranio sinterizzati non irradiati, anche se contengono più di 150 g d’uranio 235, qualora sia provato che una reazione a
-catena autogena è impossibile viste le condizioni esistenti nell’impianto
-nucleare o durante il trasporto;
+agli elementi combustibili d’uranio sinterizzati non irradiati, anche se contengono più di 150 g d’uranio 235, qualora sia provato che una reazione a catena autogena è impossibile viste le condizioni esistenti nell’impianto nucleare o durante il trasporto;
 
 f.3
 
@@ -94,9 +92,9 @@ della legge) coprono i danni nucleari, compresi i costi delle perizie extragiudi
 di difesa degli interessi delle vittime e le spese di salvataggio secondo l’articolo 70
 della legge federale del 2 aprile 19085 sul contratto d’assicurazione.
 3 Le somme supplementari di 100 milioni di franchi (cpv. 1 e art. 12 della legge) e di
+
 5 milioni di franchi (art. 11 cpv. 1 della legge) coprono segnatamente le seguenti
 spese procedurali:
-
 a.
 
 le spese di difesa dell’esercente o del titolare della licenza di trasporto;
@@ -163,6 +161,7 @@ Contributi
 1 I contributi delle persone civilmente responsabili (art. 14 della legge) ammontano
 
 a:
+
 Franchi
 
 a.
@@ -205,9 +204,10 @@ per il deposito intermedio di Würenlingen
 nucleari in transito ammontano al 100 per cento dei premi per le prestazioni assicurative legali dell’assicurazione privata di responsabilità civile; non sono considerate
 eventuali riduzioni dovute, ad esempio, ad una franchigia convenuta tra stipulante e
 assicuratore.8
-2 L’Ufficio federale dell’energia s’informa presso gli assicuratori privati circa i premi
-che riscuotono per i danni nucleari.
+2 L’Ufficio
 
+federale dell’energia s’informa presso gli assicuratori privati circa i
+premi che riscuotono per i danni nucleari.
 Art. 6
 
 Tassazione e scadenza
@@ -216,9 +216,9 @@ Tassazione e scadenza
 2 In linea di massima, i contributi sono determinati una volta all’anno per gli eser-
 
 centi di impianti nucleari, in ogni singolo caso per i titolari di licenze di trasporto.9
-3 I contributi sono pagabili 30 giorni dopo che la decisione concernente il loro
-ammontare è divenuta esecutiva.
+3 I contributi sono pagabili 30 giorni dopo che la decisione concernente il loro am-
 
+montare è divenuta esecutiva.
 Art. 7
 
 Pretese nei confronti della Confederazione
@@ -253,13 +253,14 @@ Istituzione e amministrazione
 
 mente autonomo, per la copertura dei danni nucleari (il fondo).
 2 L’Ufficio federale dell’energia gestisce il fondo. Ne pubblica i conti annui, il
+
 bilancio e lo stato patrimoniale.10
-3 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC) incarica una società di revisione indipendente dell’esame dei conti
+3 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunica-
+
+zioni (DATEC) incarica una società di revisione indipendente dell’esame dei conti
 annui del fondo. Il rapporto di tale società è trasmesso agli obbligati al pagamento di
 contributi. È fatta salva la vigilanza finanziaria esercitata dal Controllo federale delle
-finanze conformemente alla legge del 28 giugno 196711 sul Controllo delle
-finanze.12
-
+finanze conformemente alla legge del 28 giugno 196711 sul Controllo delle finanze.12
 Art. 9
 
 Entrate e uscite
@@ -284,7 +285,10 @@ a.
 
 le prestazioni secondo gli articoli 12 e 13 della legge;
 
-b.13 le spese amministrative, comprese le spese di liquidazione dei sinistri;
+b.13
+
+le spese amministrative, comprese le spese di liquidazione dei sinistri;
+
 c.
 
 gli interessi secondo l’articolo 10 capoverso 2.
@@ -328,9 +332,9 @@ Imputazione delle spese
 1 Mediante decisione, le spese per provvedimenti delle autorità in virtù dell’arti-
 
 colo 4 della legge sono imputate all’obbligato al pagamento.
-2 La legislazione cantonale fissa le competenze e la procedura per le spese sostenute
+2 L’autorità federale competente decide in merito alle spese della Confederazione.
 
-dal Cantone e i Comuni. La decisione cantonale di ultima istanza può essere impugnata con ricorso di diritto amministrativo al Tribunale federale.
+...14
 3 L’autorità federale competente decide in merito alle spese della Confederazione. Le
 
 disposizioni dell’organizzazione giudiziaria federale disciplinano la procedura e i
@@ -350,17 +354,16 @@ Diritto previgente: abrogazioni
 
 1.
 
-L’ordinanza del 13 giugno 196014 concernente il Fondo per danni nucleari
+L’ordinanza del 13 giugno 196015 concernente il Fondo per danni nucleari
 tardivi;
 
 2.
 
-Il decreto del Consiglio federale del 19 dicembre 196015 concernente i contributi al Fondo per danni nucleari tardivi;
+Il decreto del Consiglio federale del 19 dicembre 196016 concernente i contributi al Fondo per danni nucleari tardivi;
 
 3.
 
-L’ordinanza del 30 novembre 198116 sulla copertura della responsabilità
-civile connessa con l’esercizio delle centrali nucleari.
+L’ordinanza del 30 novembre 198117 sulla copertura della responsabilità civile connessa con l’esercizio delle centrali nucleari.
 
 2 Il Fondo per danni nucleari tardivi essendo sciolto, i suoi attivi e passivi sono tra-
 
@@ -374,7 +377,10 @@ La presente ordinanza entra in vigore il 1° gennaio 1984.
 14
 15
 16
+17
 
+Per. abrogato dal n. IV 21 dell'O del 22 ago. 2007 concernente l'aggiornamento formale
+del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 [RU 1960 592, 1969 81 n. II F n. 3]
 [RU 1960 1692]
 [RU 1981 2003]
