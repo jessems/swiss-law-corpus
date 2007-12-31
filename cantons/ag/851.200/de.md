@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "851.200"
 title: "Gesetz über die öffentliche Sozialhilfe und die soziale Prävention"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/26/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/28/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8"
 format: "pdf"
 ---
@@ -39,11 +39,10 @@ eingetragene Partnerschaft der Ehe gleichgestellt.
 1
 Personen, die Leistungen nach diesem Gesetz geltend machen, beziehen Mitwirkungsoder erhalten haben, sind verpflichtet, über ihre Verhältnisse wahrheits- und Meldepflicht
 
-1) Eingefügt
+1) Eingefügt durch Ziff. I./11. des Gesetzes über die Anpassungen der kantonalen
 
-durch Ziffer 11 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 117).
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 329).
 
 1
 
@@ -320,12 +319,12 @@ Betreuung Dritten übertragen. 1)
 Der Regierungsrat legt auf der Grundlage der Abgeltungen des Bundes
 die Entschädigungen an die Gemeinden fest. 2)
 
-1) Fassung gemäss Gesetz vom 22. Juni 2004, in Kraft seit 1. Januar 2005 (AGS
+1) Fassung
 
-2004 S. 189).
-2) Eingefügt durch Gesetz vom 22. Juni 2004, in Kraft seit 1. Januar 2005 (AGS
-
-2004 S. 189).
+gemäss Gesetz vom 22. Juni 2004, in Kraft seit 1. Januar 2005
+(AGS 2004 S. 189).
+2) Eingefügt durch Gesetz vom 22. Juni 2004, in Kraft seit 1. Januar 2005
+(AGS 2004 S. 189).
 
 6
 
@@ -370,21 +369,18 @@ Rückerstattungsforderungen sind unverzinslich.
 5
 Besondere Bestimmungen des Bundesrechts bleiben vorbehalten.
 
-1) Fassung gemäss Gesetz vom 22. Juni 2004, in Kraft seit 1. Januar 2005 (AGS
+1) Fassung
 
-2004 S. 190).
-2) Eingefügt durch Gesetz vom 22. Juni 2004, in Kraft seit 1. Januar 2005 (AGS
-
-2004 S. 190).
-3) Eingefügt durch Gesetz vom 22. Juni 2004, in Kraft seit 1. Januar 2005 (AGS
-
-2004 S. 190).
-4) Eingefügt durch Gesetz vom 22. Juni 2004, in Kraft seit 1. Januar 2005 (AGS
-
-2004 S. 190).
-5) Eingefügt durch Gesetz vom 22. Juni 2004, in Kraft seit 1. Januar 2005 (AGS
-
-2004 S. 190).
+gemäss Gesetz vom 22. Juni 2004, in Kraft seit 1. Januar 2005
+(AGS 2004 S. 190).
+2) Eingefügt durch Gesetz vom 22. Juni 2004, in Kraft seit 1. Januar 2005
+(AGS 2004 S. 190).
+3) Eingefügt durch Gesetz vom 22. Juni 2004, in Kraft seit 1. Januar 2005
+(AGS 2004 S. 190).
+4) Eingefügt durch Gesetz vom 22. Juni 2004, in Kraft seit 1. Januar 2005
+(AGS 2004 S. 190).
+5) Eingefügt durch Gesetz vom 22. Juni 2004, in Kraft seit 1. Januar 2005
+(AGS 2004 S. 190).
 
 7
 
@@ -581,9 +577,10 @@ Die Gemeinde am zivilrechtlichen Wohnsitz des Kindes entscheidet auf Zuständigk
 und Verfahren
 Gesuch über die Bevorschussung.
 
-1) Fassung gemäss Gesetz vom 9. Mai 2006, in Kraft seit 1. Januar 2007 (AGS
+1) Fassung
 
-2006 S. 148).
+gemäss Gesetz vom 9. Mai 2006, in Kraft seit 1. Januar 2007
+(AGS 2006 S. 148).
 
 11
 
@@ -882,50 +879,14 @@ Vorbehalten bleiben besondere Subventionsbestimmungen.
 Für die Ausbildung von Personen, die im Rahmen dieses Gesetzes tätig Schulgelder
 sind, kann der Kanton Schulgelder ganz oder teilweise übernehmen.
 § 56 1)
-§ 57
-1
-Der Betrieb von stationären Einrichtungen mit sozialer Zweckbestim- Stationäre
-Einrichtungen mit
-mung bedarf einer Bewilligung der zuständigen kantonalen Behörde.
-sozialer Zweck2
-Davon ausgenommen sind stationäre Einrichtungen mit sozialer Zweck- bestimmung
-bestimmung, deren Aufsicht durch besondere Organe gewährleistet ist.
-3
-Die Bewilligung wird erteilt, wenn
-a) die fachkundige Leitung sichergestellt ist,
-b) die fachlich adäquate, dem Zweck entsprechende Betreuung der in
-der stationären Einrichtung lebenden Personen durch geeignetes und
-genügend Personal gewährleistet ist und
-c) die baulichen und betrieblichen Verhältnisse der vorgesehenen Verwendung entsprechen.
-4
-Jede Änderung der für die Bewilligungserteilung notwendigen Voraussetzungen ist der Bewilligungsbehörde sofort zu melden.
-5
-Die Bewilligung wird vorübergehend oder dauernd entzogen, wenn die
-Voraussetzungen, die für die Bewilligungserteilung erfüllt sein müssen,
-nicht mehr gegeben sind.
-6
-Die zuständige kantonale Behörde führt die Aufsicht. Ihr sind auf Verlangen Zutritt zu den Räumlichkeiten zu gewähren sowie unter Beachtung
-des Datenschutzes die erforderlichen Auskünfte zu erteilen und Unterlagen zur Verfügung zu stellen.
-1) Aufgehoben
-
-durch § 38 Abs. 3 des Gesetzes über die Einrichtungen für
-Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz) vom 2.
-Mai 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 133).
-
-17
-
-851.200
-
-Sozialhilfe- und Präventionsgesetz (SPG)
+§ 57 2)
 
 Siebter Teil
 
 Rechtsschutz
-Rechtsmittel
-
 § 58
 1
-Verfügungen und Entscheide der Sozialbehörden können mit
+Verfügungen und Entscheide der Sozialbehörden können mit Rechtsmittel
 Beschwerde beim Bezirksamt angefochten werden.
 2
 Die Entscheide des Bezirksamtes können an das Verwaltungsgericht
@@ -934,7 +895,22 @@ weitergezogen werden.
 Die Beschwerdefrist beträgt 20 Tage.
 4
 Im Übrigen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli
-1968 1).
+1968 3).
+
+1) Aufgehoben
+
+durch § 38 Abs. 3 des Gesetzes über die Einrichtungen für
+Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz) vom 2.
+Mai 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 133).
+2) Aufgehoben durch Ziff. II./2. des Pflegegesetzes (PflG) vom 26. Juni 2007, in
+Kraft seit 1. Januar 2008 (AGS 2007 S. 356).
+3) SAR 271.100
+
+17
+
+851.200
+
+Sozialhilfe- und Präventionsgesetz (SPG)
 
 Achter Teil
 
@@ -947,7 +923,7 @@ Leistungen
 1
 Mit Busse wird bestraft, wer durch unwahre oder unvollständige Angaben, durch Verschweigen von veränderten Verhältnissen oder in anderer
 Weise für sich oder andere Leistungen nach diesem Gesetz unrechtmässig
-erwirkt. Gehilfenschaft und Versuch sind strafbar. 2)
+erwirkt. Gehilfenschaft und Versuch sind strafbar. 1)
 2
 Im Übrigen gelten die Vorschriften des Schweizerischen Strafgesetzbuches (StGB) betreffend Übertretungen.
 3
@@ -961,23 +937,9 @@ Neunter Teil
 § 60
 1
 Der Kanton bleibt weiterhin Kostenträger für die nach dem Gesetz über
-die Armenfürsorge vom 12. März 1936 3) dauernd durch ihn unterstützten
+die Armenfürsorge vom 12. März 1936 2) dauernd durch ihn unterstützten
 Personen mit Aargauer Bürgerrecht.
-
-1) SAR 271.100
-2) Fassung gemäss Ziffer I./18. der Übergangsverordnung über die Umsetzung der
-
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 332).
-3) AGS Bd. 2 S. 560; Bd. 7 S. 221; Bd. 10 S. 200, 310 (aufgehoben: AGS Bd. 11
-S. 26)
-
-18
-
-Sozialhilfe- und Präventionsgesetz (SPG)
-
-851.200
-
+2
 Auf die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängigen Gesuche und Verfahren und deren Kostenverteilung ist das bisherige Recht
 anwendbar, soweit es um Ansprüche oder Leistungen für die Zeit vor dem
 Inkrafttreten geht.
@@ -992,7 +954,23 @@ Rechtsschutz sich nach dem bisherigen Recht richtet. Diese Zuständigkeit
 verbleibt darüber hinaus beim Kanton, wenn
 a) die rückerstattungspflichtige Person nicht mehr im Kanton Aargau
 Wohnsitz hat oder
-b) der Kanton eine schriftliche Rückerstattungsverpflichtung, eine
+
+1) Fassung gemäss Ziffer I./18. der Übergangsverordnung über die Umsetzung der
+
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 332).
+2) AGS Bd. 2 S. 560; Bd. 7 S. 221; Bd. 10 S. 200, 310 (aufgehoben: AGS Bd. 11
+S. 26)
+
+18
+
+Sozialhilfe- und Präventionsgesetz (SPG)
+
+851.200
+
+b)
+
+der Kanton eine schriftliche Rückerstattungsverpflichtung, eine
 pfandrechtliche Sicherstellung oder eine Forderungsabtretung besitzt.
 5
 Bestehende Therapieeinrichtungen im Sinne von § 15 Abs. 1 haben
@@ -1007,8 +985,6 @@ Stationären Einrichtungen mit sozialer Zweckbestimmung, die bereits
 vor Inkrafttreten dieses Gesetzes in Betrieb waren, kann bei Vorliegen
 wichtiger Gründe die Bewilligung unter erleichterten Bedingungen erteilt
 werden.
-2
-
 § 61
 1
 Aufhebung
@@ -1023,32 +999,33 @@ vorschulpflichtige
 Kinder
 (Säuglingsfürsorgegesetz) vom 12. November 1946 3);
 c) das Gesetz über die Trinkerfürsorge vom 28. Dezember 1915 4).
+2
+Das Gesundheitsgesetz (GesG) vom 10. November 1987 5) wird wie folgt
+geändert:
+Text im betreffenden Erlass eingefügt.
+Das Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli 1968 6) wird wie folgt geändert:
+3
+
+Text im betreffenden Erlass eingefügt.
+Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EG ZGB)
+vom 27. März 1911 1) wird wie folgt geändert:
+4
+
 1) Heute: Departement Gesundheit und Soziales
 2) AGS Bd. 11 S. 13; 1995 S. 146 (SAR 851.100)
 3) AGS Bd. 3 S. 479; Bd. 5 S. 303 (SAR 855.100)
 4) AGS Bd. 2 S. 128; Bd. 10 S. 310 (SAR 853.100)
+5) AGS Bd. 12 S. 533; 1995 S. 146; 1996 S. 44; 1999 S. 372, 393 (SAR 301.100)
+6) AGS Bd. 7 S. 199; Bd. 9 S. 543; Bd. 10 S. 498; Bd. 11 S. 190, 216, 574; Bd. 12
+
+S. 396; Bd. 14 S. 366, 509; 1996 S. 171, 348; 1997 S. 356; 1999 S. 120; 2000 S.
+242 (SAR 271.100)
 
 19
 
 851.200
 
 Sozialhilfe- und Präventionsgesetz (SPG)
-
-Das Gesundheitsgesetz (GesG) vom 10. November 1987 1) wird wie folgt
-geändert:
-
-2
-
-Text im betreffenden Erlass eingefügt.
-Das Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli 1968 2) wird wie folgt geändert:
-
-3
-
-Text im betreffenden Erlass eingefügt.
-Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EG ZGB)
-vom 27. März 1911 3) wird wie folgt geändert:
-
-4
 
 Text im betreffenden Erlass eingefügt.
 
@@ -1071,22 +1048,12 @@ Dieses Gesetz ist nach Annahme durch das Volk in der Gesetzessammlung zu publizi
 Inkrafttretens.
 
 Angenommen in der Volksabstimmung vom 10. Juni 2001.
-Inkrafttreten: 1. Januar 2003 4)
+Inkrafttreten: 1. Januar 2003 2)
 
-1) AGS Bd. 12 S. 533; 1995 S. 146; 1996 S. 44; 1999 S. 372, 393 (SAR 301.100)
-2) AGS Bd. 7 S. 199; Bd. 9 S. 543; Bd. 10 S. 498; Bd. 11 S. 190, 216, 574; Bd. 12
+1) AGS Bd. 1 S. 603; Bd. 7 S. 219; Bd. 8 S. 196; Bd. 9 S. 511; Bd. 10 S. 201, 305,
 
-S. 396; Bd. 14 S. 366, 509; 1996 S. 171, 348; 1997 S. 356; 1999 S. 120; 2000 S.
-242 (SAR 271.100)
-3) AGS Bd. 1 S. 603; Bd. 7 S. 219; Bd. 8 S. 196; Bd. 9 S. 511; Bd. 10 S. 201, 305,
 496, 497, 596; Bd. 11 S. 27, 79, 479; Bd. 12 S. 390, 499; 1995 S. 138; 1999 S.
 116, 367 (SAR 210.100)
-4) RRB vom 6. März 2002 (AGS 2002 S. 275)
+2) RRB vom 6. März 2002 (AGS 2002 S. 275)
 
 20
-
-Sozialhilfe- und Präventionsgesetz (SPG)
-
-851.200
-
-21
