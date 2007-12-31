@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "251.100"
 title: "Gesetz über die Strafrechtspflege"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/398/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/400/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/85"
 format: "pdf"
 ---
@@ -42,8 +42,8 @@ gerichtspolizeilichen Obliegenheiten. Sie nimmt unter der Leitung der
 
 1) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
 
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 316).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 316).
 2) Aufgehoben durch § 64 Abs. 2 des Gesetzes über die Gewährleistung der
 öffentlichen Sicherheit (Polizeigesetz, PolG) vom 6. Dezember 2005, in Kraft
 seit 1. Januar 2007 (AGS 2006 S. 97).
@@ -92,14 +92,14 @@ gemäss § 64 Abs. 2 des Gesetzes über die Gewährleistung der
 seit 1. Januar 2007 (AGS 2006 S. 97).
 2) Fassung gemäss Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember 1977
 (AGS Bd. 9 S. 489).
-3) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-2002 S. 355).
-4) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-2002 S. 355).
-5) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-2002 S. 355).
-6) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-2002 S. 355).
+3) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
+4) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
+5) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
+6) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 7) Fassung gemäss Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember 1977
 (AGS Bd. 9 S. 489).
 
@@ -134,16 +134,15 @@ ren Bestimmungen zuständig.
 Haben die Verwaltungsbehörden eine Busse oder eine Geldstrafe ausgesprochen und wird diese nicht bezahlt und ist sie auf dem Betreibungswege uneinbringlich, überweisen sie die Akten an die Staatsanwaltschaft.
 Diese beantragt dem Strafbefehlsrichter die Ausfällung einer Ersatzfreiheitsstrafe. Über Einsprachen gegen den Strafbefehl entscheidet der Präsident des Bezirksgerichts als Einzelrichter endgültig.
 
-1) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
+1) Fassung
 
-2002 S. 355).
-2) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 355).
+gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
+2) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 3) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 316).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 316).
 
 3
 
@@ -191,16 +190,16 @@ Im Rahmen seiner Kompetenz gemäss Absatz 1 beurteilt der Einzelrichter
 (AGS Bd. 9 S. 489).
 2) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
 
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 316).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 316).
 3) Aufgehoben durch Ziffer I./5. der Übergangsverordnung über die Umsetzung
-der neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 316).
-4) Eingefügt durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-2002 S. 355).
+der neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 316).
+4) Eingefügt durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 5) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 317).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 317).
 
 4
 
@@ -240,15 +239,15 @@ und 3 ... 5)
 
 1) Aufgehoben durch Ziffer I./5. der Übergangsverordnung über die Umsetzung
 
-der neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 317).
-2) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-2002 S. 355).
+der neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 317).
+2) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 3) Aufgehoben durch Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember
 1977 (AGS Bd. 9 S. 489).
-4) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-2002 S. 355).
-5) Aufgehoben durch Ziff. 5 des Gesetzes über Massnahmen zur Erneuerung der
+4) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
+5) Aufgehoben durch Ziff. 5. des Gesetzes über Massnahmen zur Erneuerung der
 Justiz vom 9. September 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 361).
 
 5
@@ -298,10 +297,10 @@ Der Grosse Rat wählt auf Vorschlag des Regierungsrates die erforderliche Anzahl
 2) SR 311.1
 3) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
 
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 317).
-4) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-2002 S. 355).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 317).
+4) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 5) Fassung gemäss Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember 1977
 (AGS Bd. 9 S. 489).
 6) Aufgehoben durch Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember
@@ -349,19 +348,19 @@ e) 1) …
 
 1) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
 
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 317).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 317).
 2) Fassung gemäss Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember 1977
 (AGS Bd. 9 S. 489).
 3) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 318).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 318).
 4) Aufgehoben durch Ziffer I./5. der Übergangsverordnung über die Umsetzung
-der neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 318).
+der neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 318).
 5) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 318).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 318).
 
 7
 
@@ -409,8 +408,8 @@ Jugendanwaltschaft oder mit deren Einwilligung angeordnet werden. 6)
 
 1) Aufgehoben durch Ziffer I./5. der Übergangsverordnung über die Umsetzung
 
-der neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 318).
+der neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 318).
 2) Fassung gemäss Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember 1977
 
 (AGS Bd. 9 S. 489).
@@ -422,11 +421,11 @@ November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 318).
 (AGS Bd. 9 S. 489).
 5) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
 
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 318).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 318).
 6) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 318).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 318).
 
 8
 
@@ -470,23 +469,25 @@ die Erweiterung der Justizvollzugsanstalt in Lenzburg und des Jugend- Einrichtun
 heimes Aarburg. 1)
 1
 
-1) Eingefügt durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
+1) Eingefügt
 
-2002 S. 355).
+durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
+
 2) Fassung gemäss Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember 1977
 
 (AGS Bd. 9 S. 489).
 3) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
 
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 318).
-4) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-2002 S. 355).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 318).
+4) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 5) Fassung gemäss Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember 1977
 (AGS Bd. 9 S. 489).
 6) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 318).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 318).
 
 9
 
@@ -528,20 +529,19 @@ Personenbezeichnungen
 § 23a 5)
 Die in diesem Gesetz verwendeten Funktions-, Berufs- und Personenbezeichnungen beziehen sich auf beide Geschlechter.
 
-1) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
+1) Fassung
 
-2002 S. 355).
-2) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 355).
+gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
+2) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 3) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 318).
-4) Eingefügt durch Gesetz vom 5. Dezember 1995, in Kraft seit 1. Juli 1996 (AGS
-1996 S. 98).
-5) Eingefügt durch Gesetz vom 5. Dezember 1995, in Kraft seit 1. Juli 1996 (AGS
-1996 S. 98).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 318).
+4) Eingefügt durch Gesetz vom 5. Dezember 1995, in Kraft seit 1. Juli 1996
+(AGS 1996 S. 98).
+5) Eingefügt durch Gesetz vom 5. Dezember 1995, in Kraft seit 1. Juli 1996
+(AGS 1996 S. 98).
 
 10
 
@@ -649,18 +649,18 @@ der nach kantonalem Recht strafbaren Handlungen.
 (AGS Bd. 9 S. 489).
 2) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
 
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 319).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 319).
 3) Aufgehoben durch § 96 des Gerichtsorganisationsgesetzes (GOG) vom 11. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 290).
 4) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 319).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 319).
 
 12
 
-Strafprozessordnung
-
 251.100
+
+Strafprozessordnung
 
 § 32
 1
@@ -705,8 +705,10 @@ Amtshandlungen im ganzen Kanton vorzunehmen.
 
 1) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
 
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 319).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 319).
+
+vom
 
 13
 
@@ -764,10 +766,12 @@ besonderen Fällen kann die Staatsanwaltschaft die Erledigung von
 1) SAR 250.100
 2) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
 
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 319).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 319).
 
 14
+
+vom
 
 Strafprozessordnung
 
@@ -804,19 +808,19 @@ Staatsanwaltschaft in der Regel dem örtlich zuständigen Bezirksamt
 
 1) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
 
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 319).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 319).
 2) SAR 250.100; SR 351.71
-3) Eingefügt durch Gesetz vom 5. Dezember 1995, in Kraft seit 1. Juli 1996 (AGS
-1996 S. 98).
+3) Eingefügt durch Gesetz vom 5. Dezember 1995, in Kraft seit 1. Juli 1996
+(AGS 1996 S. 98).
 4) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 319).
-5) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-2002 S. 355).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 319).
+5) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 6) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 319).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 319).
 
 15
 
@@ -841,33 +845,31 @@ Ein Untersuchungsrichter, Staatsanwalt, Richter oder Protokollführer hat
 von Amtes wegen in den Ausstand zu treten, 4)
 a) 5) wenn Beschuldigter, Geschädigter, Verletzter oder Partei in einem
 Privatstrafverfahren sind:
-1. er selbst, sein Ehegatte bzw. eingetragener Partner, auch wenn
-die Ehe oder die eingetragene Partnerschaft aufgelöst worden ist,
-2. Personen, die mit ihm, seinem Ehegatten bzw. eingetragenen
-Partner in gerader Linie oder in der Seitenlinie bis zum Grade
-der Geschwisterkinder verwandt oder verschwägert sind,
-3. Personen, denen er, sein Ehegatte bzw. eingetragener Partner
-Vormund oder Beistand ist oder war,
-4. Personen, mit denen er, sein Ehegatte bzw. eingetragener Partner
-durch einen Arbeitsvertrag verbunden ist,
-b) in Verfahren, in denen als gesetzlicher Vertreter, Bevollmächtigter
-oder Anwalt eine Person auftritt oder aufgetreten ist, zu der er in
-einem Verhältnis im Sinne von litera a Ziff. 1–3 steht,
+1. er selbst, sein Ehegatte beziehungsweise eingetragener Partner,
+auch wenn die Ehe oder die eingetragene Partnerschaft aufgelöst
+worden ist,
+2. Personen, die mit ihm, seinem Ehegatten beziehungsweise
+eingetragenen Partner in gerader Linie oder in der Seitenlinie bis
+zum Grade der Geschwisterkinder verwandt oder verschwägert
+sind,
+3. Personen, denen er, sein Ehegatte beziehungsweise eingetragener Partner Vormund oder Beistand ist oder war,
+4. Personen, mit denen er, sein Ehegatte beziehungsweise
+eingetragener Partner durch einen Arbeitsvertrag verbunden ist,
 
 1) Eingefügt durch Dekret über die Anpassung der Strafprozessordnung an das
 
 Bundesgesetz über internationale Rechtshilfe in Strafsachen vom 9. März 1982,
 in Kraft seit 1. Januar 1983 (AGS Bd. 10 S. 722).
-2) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-2002 S. 355).
+2) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 3) Fassung gemäss § 450 des Zivilrechtspflegegesetzes (Zivilprozessordnung,
-ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S.
-398).
+ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12
+S. 398).
 4) Fassung des Einleitungssatzes gemäss Gesetz vom 2. Juli 2002, in Kraft seit
 1. Januar 2003 (AGS 2002 S. 355).
-5) Fassung gemäss Ziffer 7 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 114).
+5) Fassung gemäss Ziff. I./7. des Gesetzes über die Anpassungen der kantonalen
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 326).
 
 16
 
@@ -875,6 +877,11 @@ Strafprozessordnung
 
 251.100
 
+b)
+
+in Verfahren, in denen als gesetzlicher Vertreter, Bevollmächtigter
+oder Anwalt eine Person auftritt oder aufgetreten ist, zu der er in
+einem Verhältnis im Sinne von litera a Ziff. 1–3 steht,
 c) 1) wenn er in der gleichen Sache in einer anderen amtlichen Stellung
 oder als Zeuge, Sachverständiger oder Anwalt am Verfahren teilgenommen hat.
 § 42 2)
@@ -904,24 +911,19 @@ zu begründen ist.
 3
 Bestehen Zweifel über die Ausstandspflicht oder wird von einer Partei
 ein Ablehnungsgrund oder von einem Beamten Befangenheit geltend
-gemacht, entscheiden über den Austritt 5)
-1. 1) eines Untersuchungsrichters oder eines Staatsanwaltes: der Präsident
-der Beschwerdekammer des Obergerichtes,
-1) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
+gemacht, entscheiden über den Austritt 1)
 
-2002 S. 355).
+1) Fassung
+
+gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 2) Fassung gemäss Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember 1977
-
 (AGS Bd. 9 S. 489).
 3) Fassung des Einleitungssatztes gemäss Gesetz vom 2. Juli 2002, in Kraft seit
-
 1. Januar 2003 (AGS 2002 S. 355).
-gemäss § 450 des Zivilrechtspflegegesetzes (Zivilprozessordnung,
-ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S.
-398).
-5) Fassung des Einleitungssatzes gemäss Gesetz vom 2. Juli 2002, in Kraft seit
-1. Januar 2003 (AGS 2002 S. 355).
-4) Fassung
+4) Fassung gemäss § 450 des Zivilrechtspflegegesetzes (Zivilprozessordnung,
+ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12
+S. 398).
 
 17
 
@@ -929,10 +931,10 @@ ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S.
 
 Strafprozessordnung
 
-2.
-
-eines Bezirksgerichtspräsidenten: eine Kommission des Obergerichtes,
-3. 2) von Bezirksrichtern oder Oberrichtern: das Gericht, die Abteilung,
+1. 2) eines Untersuchungsrichters oder eines Staatsanwaltes: der Präsident
+der Beschwerdekammer des Obergerichtes,
+2. eines Bezirksgerichtspräsidenten: eine Kommission des Obergerichtes,
+3. 3) von Bezirksrichtern oder Oberrichtern: das Gericht, die Abteilung,
 Kammer oder Kommission selbst, wenn nicht die Mehrzahl der
 Richter davon betroffen ist, andernfalls eine Kommission des Obergerichtes,
 3bis. aller oder so vieler Oberrichter, dass keine gültige Verhandlung mehr
@@ -940,11 +942,11 @@ stattfinden kann: so viele ausserordentliche Ersatzrichter, als zur
 Beurteilung der Ausstandsfrage und nötigenfalls der Hauptsache
 selbst erforderlich sind; der Obergerichtspräsident bezeichnet diese
 Ersatzrichter durch Los aus der Zahl der Gerichtspräsidenten der in
-der Sache nicht beteiligten Bezirke, 3)
-4. eines Gerichtsschreibers: das urteilende Gericht. 4)
+der Sache nicht beteiligten Bezirke, 4)
+4. eines Gerichtsschreibers: das urteilende Gericht. 5)
 4
 Über den Ausstand wird unter Austritt der betroffenen Richter unter
-Zuziehung von Ersatzrichtern entschieden. 5)
+Zuziehung von Ersatzrichtern entschieden. 6)
 5
 Die über den Austritt entscheidende Behörde bestimmt nötigenfalls
 zugleich den Stellvertreter.
@@ -956,33 +958,29 @@ ordentlicherweise zuständigen Beamten vorzukehren.
 Nichtbeachtung
 a) Eines Ausstandsgrundes
 
-§ 44 6)
+§ 44 7)
 Wirkt in einem Strafverfahren ein Untersuchungsrichter, Staatsanwalt,
 Richter oder Protokollführer mit, der selbst oder dessen Verlobter, Ehegatte, eingetragener Partner, Verwandter oder Verschwägerter in gerader
-Linie Beschuldigter, Verletzter oder Geschädigter oder Partei im Privatstrafverfahren ist, so wird das Verfahren ungültig und das Urteil nichtig. 7)
 1
 
-1) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
+1) Fassung des Einleitungssatzes gemäss Gesetz vom 2. Juli 2002, in Kraft seit
 
-2002 S. 355).
-2) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 355).
-3) Eingefügt durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 355).
-gemäss § 450 des Zivilrechtspflegegesetzes (Zivilprozessordnung,
-ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S.
-398).
+1. Januar 2003 (AGS 2002 S. 355).
+gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
+3) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
+4) Eingefügt durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 5) Fassung gemäss § 450 des Zivilrechtspflegegesetzes (Zivilprozessordnung,
-ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S.
-398).
-6) Fassung gemäss Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember 1977
+ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12
+S. 398).
+6) Fassung gemäss § 450 des Zivilrechtspflegegesetzes (Zivilprozessordnung,
+ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12
+S. 398).
+7) Fassung gemäss Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember 1977
 (AGS Bd. 9 S. 489).
-7) Fassung gemäss Ziffer 7 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 115).
-4) Fassung
+2) Fassung
 
 18
 
@@ -990,6 +988,7 @@ Strafprozessordnung
 
 251.100
 
+Linie Beschuldigter, Verletzter oder Geschädigter oder Partei im Privatstrafverfahren ist, so wird das Verfahren ungültig und das Urteil nichtig. 1)
 2
 Wirkt einer der genannten Beamten in einem Strafverfahren mit, obwohl
 ein anderer Ausstandsgrund gegen ihn vorliegt, so sind die
@@ -998,7 +997,6 @@ Beschlüsse, bei denen er mitgewirkt hat, mit Beschwerde und Urteile, bei
 denen er mitgewirkt hat, mit Berufung anfechtbar. Durch Nichtanfechtung
 trotz Kenntnis des Ausstandsgrundes seitens der Parteien wird der Mangel
 geheilt.
-
 § 45
 Wirkt ein Beamter bei einem Strafverfahren mit, gegen den ein Ableh- b) Eines Ablehnungsgrund vorgelegen hatte, so können seine Untersuchungshandlungen nungsgrundes
 und Verfügungen sowie die Beschlüsse und Urteile, bei denen er
@@ -1007,7 +1005,7 @@ Ablehnungsgrund nicht vor oder in der betreffenden Verhandlung geltend
 machen konnte, weil er ihr nicht bekannt war.
 
 E. Disziplinarbefugnisse und Sitzungspolizei
-§ 46 1)
+§ 46 2)
 1
 Wer in irgendeiner Eigenschaft, insbesondere als Beschuldigter oder 1. DisziplinarZeuge, in einem Strafverfahren mitzuwirken hat und dabei die ihm oblie- befugnisse
 genden gesetzlichen Pflichten verletzt oder sich eines ungebührlichen
@@ -1021,14 +1019,13 @@ Der Präsident hält Ruhe und Ordnung in der Sitzung aufrecht. Er kann, 2. Sitzu
 wer seinen Befehlen nicht Folge leistet, aus der Sitzung wegweisen und
 ihn ausserdem mit einer Ordnungsbusse bis Fr. 1'000.– belegen oder für
 höchstens 24 Stunden sofort in Arrest setzen lassen. Er kann auch zur
-Aufrechterhaltung von Ruhe und Ordnung die Öffentlichkeit der Verhandlung zeitweise ausschliessen. 2)
 
-1) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
+1) Fassung gemäss Ziff. I./7. des Gesetzes über die Anpassungen der kantonalen
 
-2002 S. 355).
-2) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 355).
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 326).
+2) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 
 19
 
@@ -1036,10 +1033,11 @@ Aufrechterhaltung von Ruhe und Ordnung die Öffentlichkeit der Verhandlung zeitw
 
 Strafprozessordnung
 
+Aufrechterhaltung von Ruhe und Ordnung die Öffentlichkeit der Verhandlung zeitweise ausschliessen. 1)
+2
 Die Parteien, ihre Vertreter und Beistände sowie die Zeugen und Sachverständigen stehen unter dem Schutze des Präsidenten.
 3
-Der Untersuchungsrichter hat die gleichen Befugnisse wie der Präsident. 1)
-2
+Der Untersuchungsrichter hat die gleichen Befugnisse wie der Präsident. 2)
 
 F. Vorladungen, Zustellungen, Fristen und Protokolle
 
@@ -1070,16 +1068,17 @@ einem urteilsfähigen, über 16 Jahre alten Familiengenossen übergeben
 werden.
 3
 In besonders dringlichen Fällen oder wenn eine vor dem Untersuchungsrichter oder Gericht erschienene Person auf eine spätere Verhandlung vorzuladen ist, kann die Vorladung mündlich erfolgen. Sie ist in
-diesen Fällen im Protokoll vorzumerken. 2)
+diesen Fällen im Protokoll vorzumerken. 3)
 4
 Diese Bestimmungen gelten auch für andere gerichtliche Zustellungen.
+1) Fassung
 
-1) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 355).
-2) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 355).
+gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
+2) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
+3) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 
 20
 
@@ -1124,14 +1123,13 @@ an die zuständige Amtsstelle weiterzuleiten.
 3
 Die vom Gesetz bestimmten Fristen können vom Untersuchungsrichter
 und vom Gericht nicht erstreckt werden. Vom Untersuchungsrichter oder
-1) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
+1) Fassung
 
-2002 S. 355).
-2) Aufgehoben durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 355).
+gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
+2) Aufgehoben durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 3) Fassung gemäss Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember 1977
-
 (AGS Bd. 9 S. 489).
 
 21
@@ -1179,18 +1177,16 @@ In der Untersuchung ist das Protokoll den Personen, die an der Verhandlung mitge
 Sie sowie der Untersuchungsrichter und sein Protokollführer unterzeichnen es mit den Berichtigungen und Ergänzungen, die sie bei der Verlesung des Protokolls angebracht haben. Weigert sich jemand, das Protokoll
 1
 
-1) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
+1) Fassung
 
-2002 S. 355).
+gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 2) Fassung gemäss Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember 1977
-
 (AGS Bd. 9 S. 489).
 3) Fassung gemäss Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember 1977
-
 (AGS Bd. 9 S. 489).
-4) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 355).
+4) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 
 22
 
@@ -1228,19 +1224,18 @@ Der Beschuldigte hat vom Beginn des Ermittlungsverfahrens an das 2. Frei gewähl
 Verteidigung
 Recht, einen Verteidiger zu wählen.
 
-1) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
+1) Fassung
 
-2002 S. 355).
+gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 2) SR 312.5
-3) Eingefügt durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 355).
+3) Eingefügt durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 4) Eingefügt durch Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 319).
-5) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-2002 S. 355).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 319).
+5) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 
 23
 
@@ -1293,15 +1288,15 @@ nach den Bestimmungen der Zivilprozessordnung vertreten und verbeiständen lasse
 1. Januar 2003 (AGS 2002 S. 355).
 2) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
 
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 320).
-3) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-2002 S. 355).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 320).
+3) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 4) Fassung gemäss Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember 1977
 (AGS Bd. 9 S. 489).
 5) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 320).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 320).
 
 24
 
@@ -1342,19 +1337,19 @@ Kind oder durch Geschwister. 4)
 2
 Bei der Bezeichnung des amtlichen Verteidigers, Beistandes oder Vertreters ist auf die Wünsche der Partei angemessen Rücksicht zu nehmen.
 
-1) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
+1) Fassung
 
-2002 S. 355).
+gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 2) Eingefügt durch Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 320).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 320).
 3) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 320).
-4) Fassung gemäss Ziffer 7 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 115).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 320).
+4) Fassung gemäss Ziff. I./7. des Gesetzes über die Anpassungen der kantonalen
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 327).
 
 25
 
@@ -1398,26 +1393,26 @@ und gegebenenfalls ein psychiatrisches Gutachten einzuholen. 5)
 Diese Befragungen und Erhebungen sind durchzuführen, soweit es für
 die Beurteilung erforderlich ist. Die kommunalen und kantonalen Behör-
 
-1) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
+1) Fassung
 
-2002 S. 355).
+gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 2) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 320).
-3) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-2002 S. 355).
-4) Eingefügt durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-2002 S. 355).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 320).
+3) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
+4) Eingefügt durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 5) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 320).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 320).
 
 26
 
-Strafprozessordnung
-
 251.100
+
+Strafprozessordnung
 
 den erteilen die für die Bestimmung des Tagessatzes erforderlichen Auskünfte unentgeltlich. 1)
 § 63
@@ -1460,8 +1455,10 @@ Umstände und seine Beweggründe anzugeben.
 
 1) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
 
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 321).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 321).
+
+vom
 
 27
 
@@ -1491,7 +1488,7 @@ ausserdem eine der folgenden Voraussetzungen gegeben ist:
 Spuren der Tat vernichten, Zeugen oder Mitschuldige zu falscher
 Aussage verleiten oder sonst den Zweck der Untersuchung gefährden
 werde,
-3. 1)
+3. … 1)
 2
 Aus sicherheitspolizeilichen Gründen kann ein Haftbefehl erlassen
 werden, wenn die Freiheit des Beschuldigten mit Gefahr für andere verbunden ist, insbesondere, wenn eine Fortsetzung der strafbaren Tätigkeit
@@ -1517,15 +1514,14 @@ Der Haftbefehl, der schriftlich zu erlassen ist, soll enthalten:
 1. die genaue Bezeichnung des Beschuldigten,
 2. die Angabe der Tat, deren er beschuldigt wird, der Strafbestimmungen und des Grundes der Verhaftung,
 3. die Ermächtigung für den Träger des Befehls, diesen zu vollziehen,
-1) Aufgehoben durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
+1) Aufgehoben
 
-2002 S. 355).
-2) Fassung gemäss Ziff. 5 des Gesetzes über Massnahmen zur Erneuerung der
-
+durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
+2) Fassung gemäss Ziff. 5. des Gesetzes über Massnahmen zur Erneuerung der
 Justiz vom 9. September 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 361).
-3) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 355).
+3) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 
 28
 
@@ -1555,9 +1551,10 @@ nehmen. Beamte sind in solchen Fällen zur Hilfeleistung verpflichtet.
 Über den Vollzug der Verhaftung hat der ausführende Beamte einen
 schriftlichen Rapport zu erstatten.
 4
-Von jeder Verhaftung sind den Angehörigen der verhafteten Person
-sofort Kenntnis zu geben, wenn der Untersuchungszweck es nicht verbietet. Sind Fürsorgemassnahmen für die Angehörigen erforderlich, so ist
-auch der Gemeinderat des Wohnortes zu benachrichtigen. 1)
+Von jeder Verhaftung ist den Angehörigen der verhafteten Person sofort
+Kenntnis zu geben, wenn der Untersuchungszweck es nicht verbietet.
+Sind Fürsorgemassnahmen für die Angehörigen erforderlich, so ist auch
+der Gemeinderat des Wohnortes zu benachrichtigen. 1)
 § 71 2)
 1
 Der Verhaftete ist unverzüglich, spätestens innert 24 Stunden seit der f) Einvernahme
@@ -1574,13 +1571,12 @@ Jedermann ist zur vorläufigen Festnahme berechtigt:
 Festnahme
 1. wenn eine Person bei Ausführung oder beim Versuch eines Verbre- a) Vorauschens oder Vergehens auf frischer Tat betroffen oder unmittelbar setzungen
 nach der Tat als Täter bezeichnet wird,
-1) Fassung
+1) Fassung gemäss Ziff. I./7. des Gesetzes über die Anpassungen der kantonalen
 
-gemäss Ziffer 7 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 115).
-2) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-2002 S. 355).
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 327).
+2) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 
 29
 
@@ -1640,12 +1636,11 @@ Der Verhaftete ist auch nach einer solchen Versetzung bis zur rechtskräftigen V
 1) Fassung gemäss Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember 1977
 
 (AGS Bd. 9 S. 489).
-2) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 355).
-3) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 355).
+gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
+3) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
+2) Fassung
 
 30
 
@@ -1684,15 +1679,14 @@ heitsleistung
 Sicherheit dafür, dass er sich jederzeit vor der zuständigen Behörde oder a) Voraussetzungen
 zur Erstehung einer Strafe stellen werde.
 
-1) Eingefügt durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
+1) Eingefügt
 
-2002 S. 355).
-2) Eingefügt durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 355).
-3) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 355).
+durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
+2) Eingefügt durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
+3) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 
 31
 
@@ -1749,9 +1743,10 @@ Rückerstattung der Sicherheit entscheidet die Behörde, bei der die Strafsache 
 1) Fassung gemäss Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember 1977
 
 (AGS Bd. 9 S. 489).
-2) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
+gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 
-2002 S. 355).
+2) Fassung
 
 32
 
@@ -1797,12 +1792,11 @@ kenntlich zu machen.
 1) Fassung gemäss Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember 1977
 
 (AGS Bd. 9 S. 489).
-2) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 355).
+gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 3) Fassung gemäss Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember 1977
-
 (AGS Bd. 9 S. 489).
+2) Fassung
 
 33
 
@@ -1853,15 +1847,13 @@ Beschwerdekammer des Obergerichtes aufgrund der Akten und auf
 1) Fassung gemäss Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember 1977
 
 (AGS Bd. 9 S. 489).
-2) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 355).
-3) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 355).
-4) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 355).
+gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
+3) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
+4) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
+2) Fassung
 
 34
 
@@ -1903,19 +1895,16 @@ nach Abschluss des Verfahrens vernichtet werden.
 Ist es wahrscheinlich, dass sich der Beschuldigte oder Verdächtige in 3. Hauseiner Wohnung oder andern Räumen verborgen hält oder sich darin durchsuchung
 Beweisgegenstände oder Spuren der strafbaren Tat oder des Täters vorfinden, so können diese Räume durchsucht werden.
 
-1) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
+1) Fassung
 
-2002 S. 355).
+gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 2) Bundesgesetz betreffend die Überwachung des Post- und Fernmeldeverkehrs
-
 (BÜPF) vom 6. Oktober 2000 (SR 780.1)
-3) Eingefügt durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 355).
+3) Eingefügt durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 4) SR 312.8
-5) Fassung
-
-gemäss § 64 Abs. 2 des Gesetzes über die Gewährleistung der
+5) Fassung gemäss § 64 Abs. 2 des Gesetzes über die Gewährleistung der
 öffentlichen Sicherheit (Polizeigesetz, PolG) vom 6. Dezember 2005, in Kraft
 seit 1. Januar 2007 (AGS 2006 S. 97).
 6) Eingefügt durch Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember 1977
@@ -1974,12 +1963,12 @@ Die körperliche Untersuchung einer Frau ist in allen Fällen einem Arzt
 oder einer fachkundigen Frau zu übertragen.
 1
 
-1) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
+1) Fassung
 
-2002 S. 355).
-2) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 355).
+gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
+2) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 
 36
 
@@ -2023,9 +2012,10 @@ henden Bestimmungen erwähnten Zwangsmittel zuständig. Für die Überwachung de
 Beschwerdekammer des Obergerichts erforderlich. Der Präsident der
 Beschwerdekammer des Obergerichts entscheidet auf Antrag des Untersuchungsrichters oder der Staatsanwaltschaft über die Durchführung von
 
-1) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
+1) Fassung
 
-2002 S. 355).
+gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 
 37
 
@@ -2055,31 +2045,31 @@ vor Gericht zu erscheinen und Zeugnis abzulegen.
 § 97
 Zur Zeugnisverweigerung sind berechtigt:
 1. 4) die Verwandten und die Verschwägerten des Beschuldigten in gerader Linie ohne Rücksicht auf den Grad und in der Seitenlinie bis und
-mit dem zweiten Grade unter Einschluss der Ehegatten bzw. der eingetragenen Partner von Geschwistern,
-2. 5) der Ehegatte bzw. eingetragene Partner des Beschuldigten,
+mit dem zweiten Grade unter Einschluss der Ehegatten beziehungsweise der eingetragenen Partner von Geschwistern,
+2. 5) der Ehegatte beziehungsweise eingetragene Partner des Beschuldigten,
 3. die Adoptiv-, Pflege- oder Stiefeltern, -kinder und -geschwister.
 2
-Das Zeugnisverweigerungsrecht gilt auch dann, wenn die Ehe bzw. die
-eingetragene Partnerschaft nicht mehr besteht, durch welche das Verhältnis begründet wurde. 6)
+Das Zeugnisverweigerungsrecht gilt auch dann, wenn die Ehe beziehungsweise die eingetragene Partnerschaft nicht mehr besteht, durch
+welche das Verhältnis begründet wurde. 6)
 1
 
 1) Bundesgesetz über die Verwendung von DNA-Profilen im Strafverfahren und
 
 zur Identifizierung von unbekannten oder vermissten Personen (DNA-ProfilGesetz) vom 20 Juni 2003 (SR 363)
 2) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 321).
-3) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-2002 S. 355).
-4) Fassung gemäss Ziffer 7 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 115).
-5) Fassung gemäss Ziffer 7 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 115).
-6) Fassung gemäss Ziffer 7 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 115).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 321).
+3) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
+4) Fassung gemäss Ziff. I./7. des Gesetzes über die Anpassungen der kantonalen
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 327).
+5) Fassung gemäss Ziff. I./7. des Gesetzes über die Anpassungen der kantonalen
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 327).
+6) Fassung gemäss Ziff. I./7. des Gesetzes über die Anpassungen der kantonalen
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 327).
 
 38
 
@@ -2123,16 +2113,16 @@ und die Zeugnisverweigerungsgründe aufgeklärt.
 2
 Der Zeuge ist hierauf eindringlich zur Wahrheit zu ermahnen und auf die
 Straffolgen des falschen Zeugnisses aufmerksam zu machen. Er ist
-1) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
+1) Fassung
 
-2002 S. 355).
+gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 2) Eingefügt durch Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 321).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 321).
 3) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 321).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 321).
 
 39
 
@@ -2235,19 +2225,18 @@ Der Untersuchungsrichter oder das Gericht ernennt einen oder mehrere 2. Wahl
 Im
 Sachverständige und teilt ihre Namen den Parteien mit. Erheben die Par- a)
 Allgemeinen
-1) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
+1) Fassung
 
-2002 S. 355).
+gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 2) Fassung gemäss Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember 1977
-
 (AGS Bd. 9 S. 489).
 3) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 321).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 321).
 4) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 321).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 321).
 
 41
 
@@ -2299,15 +2288,14 @@ selber oder durch den Sachverständigen erfolgen soll. 3)
 Die Instruktion des Sachverständigen erfolgt schriftlich oder mündlich.
 Den Parteien ist Gelegenheit zu geben, über den Gegenstand des Gutachtens zusätzliche Fragen zu beantragen.
 
-1) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
+1) Fassung
 
-2002 S. 355).
+gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 2) Fassung gemäss Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember 1977
-
 (AGS Bd. 9 S. 489).
-3) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 355).
+3) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 
 42
 
@@ -2358,9 +2346,10 @@ Kenntnis zu geben.
 Wird ein Verbrechen vermutet, so ist sofort die Staatsanwaltschaft zu
 benachrichtigen.
 
-1) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
+1) Fassung
 
-2002 S. 355).
+gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 
 43
 
@@ -2412,15 +2401,14 @@ Kosten
 Die Kosten des Strafverfahrens setzen sich zusammen aus
 a) den Auslagen und Gebühren im Vorverfahren;
 
-1) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
+1) Fassung
 
-2002 S. 355).
-2) Eingefügt durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 355).
-3) Eingefügt durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 355).
+gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
+2) Eingefügt durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
+3) Eingefügt durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 
 44
 
@@ -2523,14 +2511,14 @@ tätig ist oder tätig gewesen ist und bei dieser Gelegenheit von der strafbaren
 
 1) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
 
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 321).
-2) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-2002 S. 355).
-3) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-2002 S. 355).
-4) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-2002 S. 355).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 321).
+2) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
+3) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
+4) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 
 46
 
@@ -2580,13 +2568,12 @@ das weitere Vorgehen entscheidet.
 Die Gemeindepolizei versieht die Funktionen der gerichtlichen Polizei
 bis zum Eingreifen der kantonalen Amtsstellen.
 
-1) Eingefügt durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
+1) Eingefügt
 
-2002 S. 355).
+durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 2) SAR 531.200
-3) Fassung
-
-gemäss § 64 Abs. 2 des Gesetzes über die Gewährleistung der
+3) Fassung gemäss § 64 Abs. 2 des Gesetzes über die Gewährleistung der
 öffentlichen Sicherheit (Polizeigesetz, PolG) vom 6. Dezember 2005, in Kraft
 seit 1. Januar 2007 (AGS 2006 S. 98).
 
@@ -2638,17 +2625,15 @@ Die Namen der befragten Personen sind auf Verlangen geheim zu halten,
 wenn nicht ernsthafte Anhaltspunkte für eine Ehrverletzung oder eine
 andere Straftat vorliegen.
 
-1) Eingefügt durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
+1) Eingefügt
 
-2002 S. 355).
+durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 2) Fassung gemäss Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember 1977
-
 (AGS Bd. 9 S. 489).
-3) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 355).
+3) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 4) Eingefügt durch Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember 1977
-
 (AGS Bd. 9 S. 489).
 
 48
@@ -2697,10 +2682,10 @@ Taten
 durch § 64 Abs. 2 des Gesetzes über die Gewährleistung der
 öffentlichen Sicherheit (Polizeigesetz, PolG) vom 6. Dezember 2005, in Kraft
 seit 1. Januar 2007 (AGS 2006 S. 98).
-2) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-2002 S. 355).
-3) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-2002 S. 355).
+2) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
+3) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 4) Eingefügt durch § 64 Abs. 2 des Gesetzes über die Gewährleistung der
 öffentlichen Sicherheit (Polizeigesetz, PolG) vom 6. Dezember 2005, in Kraft
 seit 1. Januar 2007 (AGS 2006 S. 98).
@@ -2757,18 +2742,16 @@ befürchten ist, dass ihm die Kenntnis des Gutachtens zum Nachteil
 gereichen würde.
 1
 
-1) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
+1) Fassung
 
-2002 S. 355).
-2) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 355).
-3) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 355).
-4) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 355).
+gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
+2) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
+3) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
+4) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 
 50
 
@@ -2807,19 +2790,17 @@ Einstellung sind die Beweise zu erheben, deren Verlust zu befürchten ist.
 Die Untersuchung wird definitiv eingestellt, wenn der Beschuldigte
 schon zur Zeit der Tat unzurechnungsfähig war. Allfällige Massnahmen
 
-1) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
+1) Fassung
 
-2002 S. 355).
-2) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 355).
+gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
+2) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 3) Fassung gemäss Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember 1977
-
 (AGS Bd. 9 S. 489).
 4) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 322).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 322).
 
 51
 
@@ -2866,18 +2847,18 @@ Die Kosten der eingestellten Untersuchung trägt in der Regel der Staat.
 
 1) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
 
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 322).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 322).
 2) Fassung gemäss Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember 1977
 (AGS Bd. 9 S. 489).
 3) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 322).
-4) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-2002 S. 355).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 322).
+4) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 5) Eingefügt durch Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 322).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 322).
 
 52
 
@@ -2988,11 +2969,11 @@ Vornahme der allfällig notwendig erscheinenden Aktenergänzung und
 nach Mitteilung an die Parteien dem Gericht zur Einstellung des
 Verfahrens vor. Auf Antrag einer Partei hat vor dem Entscheid eine
 mündliche Verhandlung stattzufinden.
-1) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
+1) Fassung
 
-2002 S. 355).
+gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 2) Fassung gemäss Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember 1977
-
 (AGS Bd. 9 S. 489).
 
 54
@@ -3040,10 +3021,10 @@ erscheinen.
 (AGS Bd. 9 S. 489).
 2) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
 
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 322).
-3) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-2002 S. 355).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 322).
+3) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 4) Fassung gemäss Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember 1977
 (AGS Bd. 9 S. 489).
 
@@ -3219,9 +3200,10 @@ Verfahrens durch die Staatsanwaltschaft gelten.
 Grundsätzen der Zivilprozessordnung.
 1
 
-1) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
+1) Fassung
 
-2002 S. 355).
+gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 
 58
 
@@ -3266,14 +3248,14 @@ Entschädigung),
 
 1) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
 
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 322).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 322).
 2) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 323).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 323).
 3) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 323).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 323).
 
 59
 
@@ -3324,10 +3306,12 @@ wegen zu Gunsten des Verurteilten, der keine Berufung einreicht, vorbehalten.
 
 1) Eingefügt durch Ziffer I./5. der Übergangsverordnung über die Umsetzung der
 
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 323).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 323).
 
 60
+
+vom
 
 Strafprozessordnung
 
@@ -3365,22 +3349,20 @@ e) wenn der am Erscheinen vor Gericht verhinderte Angeklagte das
 Gericht ermächtigt, das Urteil in seiner Abwesenheit auf Grundlage
 der Akten zu fällen, und das Gericht die Anwesenheit des Angeklagten in der Verhandlung nicht als erforderlich erachtet.
 
-1) Eingefügt durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
+1) Eingefügt
 
-2002 S. 355).
+durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 2) Fassung gemäss Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember 1977
-
 (AGS Bd. 9 S. 489).
-3) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 355).
+3) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 4) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 323).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 323).
 5) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 323).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 323).
 
 61
 
@@ -3422,21 +3404,18 @@ Das Privatstrafverfahren findet Anwendung:
 1. 5) bei Tätlichkeiten (Art. 126 Abs. 1 StGB),
 2. 1) bei unbefugtem Eindringen in ein Datenverarbeitungssystem
 (Art. 143bis StGB),
-1) Eingefügt durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
+1) Eingefügt
 
-2002 S. 355).
-2) Eingefügt durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 355).
+durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
+2) Eingefügt durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 3) Aufgehoben durch Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember
-
 1977 (AGS Bd. 9 S. 489).
 4) Aufgehoben durch Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember
-
 1977 (AGS Bd. 9 S. 489).
-5) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 355).
+5) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 
 62
 
@@ -3458,24 +3437,23 @@ unlauteren Wettbewerbes, des Patent-, Marken-, Muster- und Modellund des Urheber
 9. 6) bei Übertretung eines allgemeinen Verbotes gemäss §§ 309 ff. des
 Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom 18. Dezember 1984.
 
-1) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
+1) Fassung
 
-2002 S. 355).
-2) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 355).
-3) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 355).
+gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
+gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
+3) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 4) Aufgehoben durch § 450 des Zivilrechtspflegegesetzes (Zivilprozessordnung,
-
-ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S.
-398).
+ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12
+S. 398).
 5) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 323).
-6) Eingefügt durch Ziff. 5 des Gesetzes über Massnahmen zur Erneuerung der
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 323).
+6) Eingefügt durch Ziff. 5. des Gesetzes über Massnahmen zur Erneuerung der
 Justiz vom 9. September 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 361).
+2) Fassung
 
 63
 
@@ -3515,17 +3493,17 @@ das Vermittlungsverfahren vor dem Friedensrichter aufgestellten Vorschriften. 5)
 
 1) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
 
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 323).
-2) Fassung gemäss Ziff. 5 des Gesetzes über Massnahmen zur Erneuerung der
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 323).
+2) Fassung gemäss Ziff. 5. des Gesetzes über Massnahmen zur Erneuerung der
 Justiz vom 9. September 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 361).
-3) Eingefügt durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-2002 S. 355).
-4) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-2002 S. 355).
+3) Eingefügt durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
+4) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 5) Fassung gemäss § 450 des Zivilrechtspflegegesetzes (Zivilprozessordnung,
-ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S.
-398).
+ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12
+S. 398).
 
 64
 
@@ -3577,14 +3555,14 @@ die Gegenklage in ein getrenntes Verfahren verweisen.
 Die Bestimmungen des Strafgesetzbuches über den Strafantrag bleiben
 vorbehalten.
 
-1) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
+1) Fassung
 
-2002 S. 355).
+gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 2) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 323).
-3) Fassung gemäss Ziff. 5 des Gesetzes über Massnahmen zur Erneuerung der
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 323).
+3) Fassung gemäss Ziff. 5. des Gesetzes über Massnahmen zur Erneuerung der
 Justiz vom 9. September 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 361).
 
 65
@@ -3635,19 +3613,18 @@ Der Instruktionsrichter vernimmt die Parteien über den Sachverhalt und
 die Beweismittel zu Protokoll. Wenn besondere Umstände es rechtfertigen, kann er die Parteien vorgängig verhalten, ihre Anbringen schriftlich
 einzureichen.
 
-1) Eingefügt durch Ziff. 5 des Gesetzes über Massnahmen zur Erneuerung der
+1) Eingefügt durch Ziff. 5. des Gesetzes über Massnahmen zur Erneuerung der
 
 Justiz vom 9. September 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 361).
-2) Eingefügt durch Ziff. 5 des Gesetzes über Massnahmen zur Erneuerung der
+2) Eingefügt durch Ziff. 5. des Gesetzes über Massnahmen zur Erneuerung der
 
 Justiz vom 9. September 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 361).
-3) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 355).
+gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 4) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 324).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 324).
+3) Fassung
 
 66
 
@@ -3694,9 +3671,10 @@ Beweisantrag als zurückgezogen, was der säumigen Partei bei der Ansetzung der 
 1
 Das Gericht entscheidet über die Tragung der Verfahrens- und Partei- 2. Kostentragung
 kosten nach den Bestimmungen der Zivilprozessordnung.
-1) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
+1) Fassung
 
-2002 S. 355).
+gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 
 67
 
@@ -3741,22 +3719,19 @@ zusammen mit einer Begründung für die Anordnung einer unbedingten Freiheitsstr
 einer Weisung sowie mit einer Erklärung der Bedeutung des bedingten Strafvollzugs,
 6. die Verpflichtung, umgangene Taxen und Gebühren nachzubezahlen,
 
-1) Eingefügt durch Ziff. 5 des Gesetzes über Massnahmen zur Erneuerung der
+1) Eingefügt durch Ziff. 5. des Gesetzes über Massnahmen zur Erneuerung der
 
 Justiz vom 9. September 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 361).
-2) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 355).
-3) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 355).
+gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
+3) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 4) Fassung gemäss Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember 1977
-
 (AGS Bd. 9 S. 489).
 5) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 324).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 324).
+2) Fassung
 
 68
 
@@ -3793,24 +3768,20 @@ Ist Einsprache erhoben worden und werden begründete Einwendungen
 gemacht, so kann der Strafbefehlsrichter weitere Ermittlungen anordnen
 1
 
-1) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
+1) Fassung
 
-2002 S. 355).
+gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 2) Fassung gemäss Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember 1977
-
 (AGS Bd. 9 S. 489).
-3) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 355).
-4) Eingefügt durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 355).
+3) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
+4) Eingefügt durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 5) Fassung gemäss Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember 1977
-
 (AGS Bd. 9 S. 489).
-6) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 355).
+6) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 
 69
 
@@ -3852,27 +3823,24 @@ ist.
 Die Einleitung eines Strafverfahrens durch den Bezirksamtmann bleibt
 in allen Fällen vorbehalten.
 
-1) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
+1) Fassung
 
-2002 S. 355).
-2) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 355).
+gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
+2) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 3) Fassung gemäss Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember 1977
-
 (AGS Bd. 9 S. 489).
-4) Eingefügt durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 355).
+4) Eingefügt durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 5) Fassung gemäss Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember 1977
-
 (AGS Bd. 9 S. 489).
 
 70
 
-Strafprozessordnung
-
 251.100
+
+Strafprozessordnung
 
 D. Richterliche Entscheide nach der Urteilsfällung
 § 200 1)
@@ -3911,8 +3879,10 @@ Massnahmenvollzug gemäss Art. 95 Abs. 5 StGB.
 
 1) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
 
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 324).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 324).
+
+vom
 
 71
 
@@ -3963,8 +3933,8 @@ nicht anders bestimmt.
 
 1) Aufgehoben durch Ziffer I./5. der Übergangsverordnung über die Umsetzung
 
-der neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 326).
+der neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 326).
 
 72
 
@@ -4006,16 +3976,16 @@ A. Allgemeine Bestimmungen
 Die Rechtsmittel stehen den Parteien zu, dem Zivilkläger jedoch nur für 1. Legitimation
 im Allgemeinen
 seine privatrechtlichen Ansprüche.
-1) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
+1) Fassung
 
-2002 S. 355).
+gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 2) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 326).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 326).
 3) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 326).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 326).
 
 73
 
@@ -4026,8 +3996,8 @@ Strafprozessordnung
 Die Staatsanwaltschaft kann von ihnen auch zu Gunsten des Verurteilten
 Gebrauch machen.
 3
-Der gesetzliche Vertreter, Ehegatte bzw. eingetragene Partner eines
-Beschuldigten oder Verurteilten kann selbständig die Rechtsmittel einlegen. 1)
+Der gesetzliche Vertreter oder der Ehegatte beziehungsweise der eingetragene Partner eines Beschuldigten oder Verurteilten kann selbständig
+die Rechtsmittel einlegen. 1)
 2
 
 2. Rechte des
@@ -4073,11 +4043,10 @@ Beschuldigten oder Verurteilten abgeändert wird, so ist der Entscheid von
 Amtes wegen auch zu Gunsten der andern Beschuldigten und Verurteilten
 abzuändern, wenn hiefür die Voraussetzungen gegeben sind.
 
-1) Fassung
+1) Fassung gemäss Ziff. I. / 7. des Gesetzes über die Anpassungen der kantonalen
 
-gemäss Ziffer 7 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 115).
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 327).
 
 74
 
@@ -4120,14 +4089,13 @@ erhalten hat, einzureichen.
 § 215
 Die Beschwerde hemmt den Vollzug der Verfügungen und Beschlüsse 3. Wirkung
 nicht. Der Präsident der Beschwerdekammer kann jedoch die sofortige
-1) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
+1) Fassung
 
-2002 S. 355).
+gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 2) Dahingefallen durch die Aufhebung des Geschwornengerichtes gemäss Gesetz
-
 vom 24. Januar 1977, in Kraft seit 31. Dezember 1977 (AGS Bd. 9 S. 489).
 3) Fassung gemäss Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember 1977
-
 (AGS Bd. 9 S. 489).
 
 75
@@ -4179,17 +4147,15 @@ Begründung einzureichen.
 Die Berufungserklärung und deren Begründung werden der Gegenpartei
 zur Erstattung der Antwort innert zwanzig Tagen zugestellt.
 
-1) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
+1) Fassung
 
-2002 S. 355).
-2) Eingefügt durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 355).
+gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
+2) Eingefügt durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 3) Fassung gemäss Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember 1977
-
 (AGS Bd. 9 S. 489).
 4) Fassung gemäss Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember 1977
-
 (AGS Bd. 9 S. 489).
 
 76
@@ -4232,14 +4198,13 @@ Amtes wegen das Beweisverfahren ergänzen oder wiederholen. Es soll in
 der Regel von dem durch die erste Instanz festgestellten Sachverhalt in
 wesentlichen Punkten nicht abweichen, ohne die diesbezügliche Beweisabnahme zu wiederholen.
 
-1) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
+1) Fassung
 
-2002 S. 355).
+gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 2) Fassung gemäss Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember 1977
-
 (AGS Bd. 9 S. 489).
-3) Fassung gemäss Ziff. 5 des Gesetzes über Massnahmen zur Erneuerung der
-
+3) Fassung gemäss Ziff. 5. des Gesetzes über Massnahmen zur Erneuerung der
 Justiz vom 9. September 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 361).
 
 77
@@ -4282,14 +4247,13 @@ geringere Bestrafung herbeizuführen oder eine andere Beurteilung
 des Zivilpunktes zu bewirken,
 2. wenn durch eine strafbare Handlung auf das Ergebnis des Strafverfahrens eingewirkt wurde,
 
-1) Eingefügt durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
+1) Eingefügt
 
-2002 S. 355).
+durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 2) Aufgehoben durch Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember
-
 1977 (AGS Bd. 9 S. 489).
 3) Aufgehoben durch Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember
-
 1977 (AGS Bd. 9 S. 489).
 
 78
@@ -4311,8 +4275,9 @@ herbeizuführen.
 
 § 231 1)
 Ist der Verurteilte gestorben, so können neben dem gesetzlichen Vertreter, 2. Berechtigung
-dem Ehegatten bzw. dem eingetragenen Partner auch seine Verwandten in
-gerader Linie und seine Geschwister die Wiederaufnahme nachsuchen.
+dem Ehegatten beziehungsweise dem eingetragenen Partner auch seine
+Verwandten in gerader Linie und seine Geschwister die Wiederaufnahme
+nachsuchen.
 § 232
 1
 Das Wiederaufnahmegesuch ist unter genauer Bezeichnung der Tat- 3. Gesuch
@@ -4333,13 +4298,12 @@ Bewilligung des Gesuches.
 Dem Entscheid vorgängig ist eine mündliche Verhandlung anzuordnen,
 wenn eine Partei dies beantragt oder das Gericht es als notwendig erachtet.
 
-1) Fassung
+1) Fassung gemäss Ziff. I./7. des Gesetzes über die Anpassungen der kantonalen
 
-gemäss Ziffer 7 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 115).
-2) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-2002 S. 355).
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 327).
+2) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 
 79
 
@@ -4390,9 +4354,10 @@ Wird im Urteil eine Freiheitsstrafe ausgesprochen, ohne dass der Vollzug eingest
 stationäre therapeutische Massnahme oder Verwahrung angeordnet, so
 wird der Verurteilte in die Anstalt oder Einrichtung eingewiesen, die nach
 
-1) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
+1) Fassung
 
-2002 S. 355).
+gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 
 80
 
@@ -4435,17 +4400,17 @@ Rücksicht auf das Vorliegen eines Entlassungsgesuches der Entlassungsbehörde u
 zu unterbreiten. 5)
 1) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
 
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 326).
-2) Eingefügt durch Ziff. 5 des Gesetzes über Massnahmen zur Erneuerung der
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 326).
+2) Eingefügt durch Ziff. 5. des Gesetzes über Massnahmen zur Erneuerung der
 Justiz vom 9. September 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 361).
-3) Eingefügt durch Ziff. 5 des Gesetzes über Massnahmen zur Erneuerung der
+3) Eingefügt durch Ziff. 5. des Gesetzes über Massnahmen zur Erneuerung der
 Justiz vom 9. September 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 361).
 4) Fassung gemäss Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember 1977
 (AGS Bd. 9 S. 489).
 5) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 326).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 326).
 
 81
 
@@ -4497,17 +4462,17 @@ Kanton und Gemeinden (GAT I) vom 2. Juli 2002, in Kraft seit 1. Januar 2003
 (AGS 2002 S. 388).
 3) SR 312.4
 4) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 326).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 326).
 5) Eingefügt durch Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 326).
-6) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-2002 S. 355).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 326).
+6) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 7) Fassung des Einleitungssatzes gemäss Ziffer I./5. der Übergangsverordnung
 über die Umsetzung der neuen Bundesgestzgebung im Strafrecht und
-Strafprozessrecht vom 22. November 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 327).
+Strafprozessrecht vom 22. November 2006, in Kraft seit 1. Januar 2007
+(AGS 2006 S. 327).
 2) Fassung
 
 82
@@ -4548,13 +4513,13 @@ vereinbar sind oder
 
 1) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
 
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 327).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 327).
 2) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 327).
-3) Eingefügt durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-2002 S. 355).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 327).
+3) Eingefügt durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 
 83
 
@@ -4599,17 +4564,17 @@ Verordnung. 5)
 
 1) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
 
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 327).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 327).
 2) Heute: Departement Gesundheit und Soziales
-3) Eingefügt durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-2002 S. 355).
+3) Eingefügt durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 4) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 327).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 327).
 5) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 327).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 327).
 
 84
 
@@ -4641,28 +4606,28 @@ Massnahmenvollzuges zu verwenden.
 Art. 9 und 13-15
 7)
 b) Die betroffene erwachsene Person, die eine ihr zugewiesene Arbeit JStG) 5)
-verweigert, hat einen nach Massgabe ihrer Vermögens- und Ein1) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
+verweigert, hat einen nach Massgabe ihrer Vermögens- und Ein1) Fassung
 
-2002 S. 355).
+gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 2) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 327).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 327).
 3) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 327).
-4) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-2002 S. 355).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 327).
+4) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 5) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 328).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 328).
 6) Fassung des Einleitungssatzes gemäss Ziffer I./5. der Übergangsverordnung
 über die Umsetzung der neuen Bundesgestzgebung im Strafrecht und
-Strafprozessrecht vom 22. November 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 328).
+Strafprozessrecht vom 22. November 2006, in Kraft seit 1. Januar 2007
+(AGS 2006 S. 328).
 7) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 328).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 328).
 
 85
 
@@ -4708,16 +4673,16 @@ Kantonale Koordinationsstelle für die Bearbeitung der Daten im Strafregister ge
 und Gemeinden (GAT III) vom 22. Februar 2005, in Kraft seit 1. Januar 2006
 (AGS 2005 S. 566).
 2) Aufgehoben durch Ziffer I./5. der Übergangsverordnung über die Umsetzung
-der neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 328).
+der neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 328).
 3) Aufgehoben durch Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember
 1977 (AGS Bd. 9 S. 489).
 4) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 328).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 328).
 5) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 328).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 328).
 
 86
 
@@ -4755,34 +4720,44 @@ Entscheidungsfreiheit besteht.
 § 248b 4)
 Der Regierungsrat ist zuständig, den Beitritt zu interkantonalen Konkor- 1ter. Konkordate
 daten, welche die Strafrechtspflege betreffen, zu erklären.
-§ 249
-Das Gesetz über die Einrichtung der Bezirksämter vom 16. März 1854 1) 2. Organisation
-des Bezirksamtes
-erhält folgenden § 2bis: ...
 
 1) Fassung gemäss Ziffer I./5. der Übergangsverordnung über die Umsetzung der
 
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 328).
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 328).
 2) Aufgehoben durch Ziffer I./5. der Übergangsverordnung über die Umsetzung
-der neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 328).
-3) Fassung gemäss Ziff. 5 des Gesetzes über Massnahmen zur Erneuerung der
+der neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 328).
+3) Fassung gemäss Ziff. 5. des Gesetzes über Massnahmen zur Erneuerung der
 Justiz vom 9. September 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 361).
-4) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-2002 S. 355).
+4) Fassung gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
 
 87
 
 251.100
+
+Strafprozessordnung
+
+§ 248c 1)
+1
+Der Regierungsrat ist im Rahmen der bewilligten Globalkredite und
+Leistungsvereinbarungen mit dem beschlossenen Ziele endgültig zuständig für den Abschluss von Leistungsvereinbarungen gemäss Art. 7 Abs. 3 des Bundesgesetzes über die LeisBund
+tungen des Bundes für den Straf- und Massnahmenvollzug (LSMG) vom
+5. Oktober 1984 2).
+quater.
+
+§ 249
+2. Organisation
+des Bezirksamtes
 
 3. Aufhebung
 bisherigen Rechts
 
 4. Übergangsbestimmungen
 
-Strafprozessordnung
-
+Das Gesetz über die Einrichtung der Bezirksämter vom 16. März 1854 3)
+erhält folgenden § 2bis: ...
 § 250
 Mit dem Inkrafttreten dieses Gesetzes sind alle ihm widersprechenden
 Bestimmungen aufgehoben, insbesondere:
@@ -4799,35 +4774,42 @@ Dieses Gesetz findet auf die im Zeitpunkt seines Inkrafttretens anhängigen Stra
 und Spezialuntersuchungen als ausserordentliche Untersuchungsbeamte nach neuem Recht zu Ende.
 3. Befinden sich die Akten nach abgeschlossenem Ermittlungsverfahren
 oder nach abgeschlossener Untersuchung bei der Staatsanwaltschaft,
-so ordnet diese eine Untersuchung nach neuem Recht an oder erhebt
-nach neuem Recht Anklage.
-4. Die Bezirksgerichte führen in den bei ihnen hängigen Fällen das
-Verfahren nach neuem Recht zu Ende.
-5. In den beim Kriminalgericht hängigen Fällen wird das Verfahren,
-einschliesslich das Rechtsmittelverfahren, nach bisherigem Recht zu
-Ende geführt, wenn sie ohne Beizug der Geschwornen 2) zu beurteilen
-sind; die übrigen Fälle sowie die bei der Anklagekammer hängigen
-Anklagen und die von ihr bereits zugelassenen, den Angeklagten
-jedoch noch nicht eröffneten Anklagen sind dem Geschwornengericht 3) oder den örtlich zuständigen Bezirksgerichten zur Fortsetzung des Verfahrens nach neuem Recht zu überweisen.
-6. Kassationsgericht und Anklagekammer behandeln nach bisherigem
-Recht die bei ihnen hängigen Beschwerden und Haftentlassungs1) AGS Bd. 1 S. 121; dieser Erlass wurde aufgehoben durch § 46 Abs. 2 des
 
-Organisationsgesetzes vom 26. März 1985, in Kraft seit 1. Januar 1986 (AGS
-Bd. 11 S. 575).
-2) Dahingefallen durch die Aufhebung des Geschwornengerichtes gemäss Gesetz
-vom 24. Januar 1977, in Kraft seit 31. Dezember 1977 (AGS Bd. 9 S. 489).
-3) Dahingefallen durch die Aufhebung des Geschwornengerichtes gemäss Gesetz
-vom 24. Januar 1977, in Kraft seit 31. Dezember 1977 (AGS Bd. 9 S. 489).
+1) Eingefügt durch Ziff. I./2. des Gesetzes zur Umsetzung der Neugestaltung des
+
+Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen im
+Kanton Aargau (NFA-Gesetz Aargau, NFAG) vom 26. Juni 2007, in Kraft seit
+1. Januar 2008 (AGS 2007 S. 332).
+2) SR 341
+3) AGS Bd. 1 S. 121; dieser Erlass wurde aufgehoben durch § 46 Abs. 2 des
+Organisationsgesetzes vom 26. März 1985, in Kraft seit 1. Januar 1986
+(AGS Bd. 11 S. 575).
 
 88
 
 Strafprozessordnung
 
+4.
+5.
+
+6.
+
 7.
 
 251.100
 
-gesuche, während auf die beim Obergericht hängigen Beschwerden
+so ordnet diese eine Untersuchung nach neuem Recht an oder erhebt
+nach neuem Recht Anklage.
+Die Bezirksgerichte führen in den bei ihnen hängigen Fällen das
+Verfahren nach neuem Recht zu Ende.
+In den beim Kriminalgericht hängigen Fällen wird das Verfahren,
+einschliesslich das Rechtsmittelverfahren, nach bisherigem Recht zu
+Ende geführt, wenn sie ohne Beizug der Geschwornen 1) zu beurteilen
+sind; die übrigen Fälle sowie die bei der Anklagekammer hängigen
+Anklagen und die von ihr bereits zugelassenen, den Angeklagten
+jedoch noch nicht eröffneten Anklagen sind dem Geschwornengericht 2) oder den örtlich zuständigen Bezirksgerichten zur Fortsetzung des Verfahrens nach neuem Recht zu überweisen.
+Kassationsgericht und Anklagekammer behandeln nach bisherigem
+Recht die bei ihnen hängigen Beschwerden und Haftentlassungsgesuche, während auf die beim Obergericht hängigen Beschwerden
 in Zuchtpolizeisachen das neue Verfahrensrecht anzuwenden ist.
 Wird ein Urteil des Kriminalgerichts auf Beschwerde hin aufgehoben
 und die Sache zur neuen Verhandlung zurückgewiesen, so hat das
@@ -4844,6 +4826,13 @@ Gesetzes und ist mit dem Vollzug beauftragt.
 
 Vom Bundesrat genehmigt am 17. Dezember 1958.
 Inkrafttreten: 1. Januar 1960
+
+1) Dahingefallen durch die Aufhebung des Geschwornengerichtes gemäss Gesetz
+
+vom 24. Januar 1977, in Kraft seit 31. Dezember 1977 (AGS Bd. 9 S. 489).
+2) Dahingefallen durch die Aufhebung des Geschwornengerichtes gemäss Gesetz
+
+vom 24. Januar 1977, in Kraft seit 31. Dezember 1977 (AGS Bd. 9 S. 489).
 
 89
 
