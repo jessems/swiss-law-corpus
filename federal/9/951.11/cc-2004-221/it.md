@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/221"
 title: "Legge federale del 3 ottobre 2003 sulla Banca nazionale svizzera (Legge sulla Banca nazionale, LBN)"
 short: "LBN"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/221/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-221-20070101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/221/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-221-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla Banca nazionale svizzera
 951.11
 
 (Legge sulla Banca nazionale, LBN)
-del 3 ottobre 2003 (Stato 13 giugno 2006)
+del 3 ottobre 2003 (Stato 1° gennaio 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 99, 100 e 123 della Costituzione federale1;
@@ -579,10 +579,9 @@ Credito
 
 della ripartizione annuale dell’utile tra Confederazione e Cantoni per garantirne una
 distribuzione costante a medio termine. I Cantoni ne sono previamente informati.
-3 La quota versata ai Cantoni è ripartita in ragione di 5/8 in funzione della loro popo-
+3 La quota versata ai Cantoni è ripartita in funzione della loro popolazione residente.
 
-lazione residente e di 3/8 in funzione della loro capacità finanziaria. Il Consiglio
-federale disciplina i dettagli dopo aver sentito i Cantoni.
+Il Consiglio federale disciplina i dettagli dopo aver sentito i Cantoni.8
 Art. 32
 
 Liquidazione
@@ -624,15 +623,20 @@ almeno 20 giorni prima del giorno fissato.
 
 siglio di banca. Deve inoltre specificare quali punti, con le relative proposte, sono
 stati inseriti su richiesta degli azionisti; tale richiesta dev’essere firmata da almeno
-venti azionisti ed essere presentata per scritto al presidente del Consiglio di banca,
-tempestivamente prima dell’invio della convocazione.
+
+8
 
 10
+
+Nuovo testo giusta il n. II 33 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore
+dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
 
 Legge sulla Banca nazionale
 
 951.11
 
+venti azionisti ed essere presentata per scritto al presidente del Consiglio di banca,
+tempestivamente prima dell’invio della convocazione.
 3 Non possono essere prese decisioni su punti che non sono stati annunciati nella
 
 convocazione.
@@ -799,7 +803,7 @@ j.
 
 stabilisce in un regolamento le indennità ai suoi membri e la rimunerazione
 dei membri della Direzione generale; l’articolo 6a capoversi 1–6 della legge
-federale del 24 marzo 20008 sul personale federale è applicabile per analogia;
+federale del 24 marzo 20009 sul personale federale è applicabile per analogia;
 
 k.
 
@@ -851,7 +855,7 @@ Revoca e nomina sostitutiva
 
 funzioni nel corso del mandato i membri della Direzione generale e i loro supplenti
 che non adempiano più i requisiti per l’esercizio del mandato o che abbiano commesso una colpa grave.
-8
+9
 
 RS 172.220.1
 
@@ -917,7 +921,8 @@ essere composto di una o più persone fisiche o giuridiche. La durata del mandat
 revisori è di un anno. La rielezione è possibile.
 2 I revisori devono possedere le particolari qualifiche professionali di cui all’arti-
 
-colo 727b CO9 ed essere indipendenti dal Consiglio di banca, dalla Direzione generale e dagli azionisti determinanti.
+colo 727b CO10 ed essere indipendenti dal Consiglio di banca, dalla Direzione
+generale e dagli azionisti determinanti.
 Art. 48
 
 Compiti
@@ -930,7 +935,7 @@ di utilizzazione dell’utile iscritto a bilancio corrispondono alle esigenze le
 tività della Banca nazionale. La Banca deve tenere a sua disposizione tutti i documenti usuali e fornirgli le informazioni necessarie all’esercizio del suo obbligo di
 verifica.
 
-9
+10
 
 14
 
@@ -971,7 +976,7 @@ Responsabilità
 
 1 La responsabilità della Banca nazionale, dei suoi organi e dei suoi impiegati è retta
 
-dalla legge del 14 marzo 195810 sulla responsabilità.
+dalla legge del 14 marzo 195811 sulla responsabilità.
 2 Per gli atti di diritto privato, la Banca nazionale, i suoi organi e i suoi impiegati
 
 rispondono secondo il diritto privato.
@@ -987,10 +992,10 @@ sotto forma di decisioni impugnabili.
 2 Le decisioni passate in giudicato che ordinano il pagamento di somme di denaro
 
 sono assimilate alle decisioni esecutive ai sensi dell’articolo 80 della legge federale
-dell’11 aprile 188911 sulla esecuzione e sul fallimento.
+dell’11 aprile 188912 sulla esecuzione e sul fallimento.
 
-10
 11
+12
 
 RS 170.32
 RS 281.1
@@ -1001,7 +1006,7 @@ RS 281.1
 
 Credito
 
-Art. 5312
+Art. 5313
 
 Giurisdizione
 
@@ -1044,7 +1049,7 @@ Art. 57
 
 Riduzione del capitale azionario, trasferimento del fondo di riserva
 
-1 Gli articoli 732–735 CO13 non sono applicabili alla riduzione del capitale azionario
+1 Gli articoli 732–735 CO14 non sono applicabili alla riduzione del capitale azionario
 
 della Banca nazionale dagli attuali 50 milioni di franchi a 25 milioni di franchi
 (art. 25).
@@ -1052,8 +1057,8 @@ della Banca nazionale dagli attuali 50 milioni di franchi a 25 milioni di franch
 
 capoverso 1.
 
-12
 13
+14
 
 16
 
@@ -1086,10 +1091,10 @@ Art. 59
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:14 1° maggio 2004
+Data dell’entrata in vigore:15 1° maggio 2004
 Allegato n. II/5 art. 4: 1° gennaio 2005
 
-14
+15
 
 DCF del 24 mar. 2004 (RU 2004 2002)
 
@@ -1107,36 +1112,36 @@ I
 I seguenti atti legislativi sono abrogati:
 1.
 
-legge federale del 21 settembre 193915 che istituisce un libro del debito della
+legge federale del 21 settembre 193916 che istituisce un libro del debito della
 Confederazione;
 
 2.
 
-legge federale del 23 dicembre 195316 sulla Banca nazionale;
+legge federale del 23 dicembre 195317 sulla Banca nazionale;
 
 3.
 
-decreto federale del 26 giugno 193017 sulla partecipazione della Banca
+decreto federale del 26 giugno 193018 sulla partecipazione della Banca
 nazionale svizzera alla Banca dei pagamenti internazionali;
 
 4.
 
-decreto federale del 28 novembre 199618 concernente il rinnovo del privilegio d’emissione della Banca nazionale svizzera.
+decreto federale del 28 novembre 199619 concernente il rinnovo del privilegio d’emissione della Banca nazionale svizzera.
 
 II
 Gli atti legislativi qui appresso sono modificati come segue:
 
-1. Legge federale del 16 dicembre 194319 sull’organizzazione giudiziaria
+1. Legge federale del 16 dicembre 194320 sull’organizzazione giudiziaria
 Art. 98 lett. abis
 ...
 Art. 116 lett. d
 ...
 
-15
 16
 17
 18
 19
+20
 
 18
 
@@ -1161,21 +1166,21 @@ Legge sulla Banca nazionale
 
 951.11
 
-2. Codice delle obbligazioni20
+2. Codice delle obbligazioni21
 Art. 1028 cpv. 2
 ...
 Art. 1118
 ...
 
-3. Legge federale del 6 ottobre 198921 sulle finanze della Confederazione
+3. Legge federale del 6 ottobre 198922 sulle finanze della Confederazione
 Art. 36 cpv. 3
 ...
 
-4. Legge federale del 18 marzo 199422 sui fondi di investimento
+4. Legge federale del 18 marzo 199423 sui fondi di investimento
 Art. 64 e 70 cpv. 1 lett. d
 Abrogati
 
-5. Legge dell’8 novembre 193423 sulle banche
+5. Legge dell’8 novembre 193424 sulle banche
 Art. 1bis
 ...
 Art. 4
@@ -1184,17 +1189,17 @@ Capo quinto (art. 7–9)
 Abrogato
 Art. 23bis cpv. 3 e 4
 ...
-20
 21
-
 22
+
 23
+24
 
 RS 220. Le modifiche qui appresso sono state inserite nel codice menzionato.
 [RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11, 1998 1202
 art. 7 n. 3 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2, 2002 2471,
 2003 535 4265 5191, 2004 1633 n. I 6 2143. RU 2006 1275 art. 64]
-RS 951.31
+[RU 1994 2523, 2000 2355 all. n. 27, 2006 2197 all. n. 135. RU 2006 5379 all. n . I].
 RS 952.0. Le modifiche qui appresso sono state inserite nella L menzionata.
 
 19
@@ -1217,13 +1222,13 @@ Art. 48
 Art. 49 cpv. 1 lett. e
 ...
 
-6. Legge del 24 marzo 199524 sulle borse
+6. Legge del 24 marzo 199525 sulle borse
 Art. 10bis
 ...
 Art. 34bis
 ...
 
-24
+25
 
 20
 

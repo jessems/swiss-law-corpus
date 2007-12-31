@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/221"
 title: "Bundesgesetz vom 3. Oktober 2003 über die Schweizerische Nationalbank (Nationalbankgesetz, NBG)"
 short: "NBG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/221/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-221-20070101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/221/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-221-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 951.11
 
 (Nationalbankgesetz, NBG)
-vom 3. Oktober 2003 (Stand am 13. Juni 2006)
+vom 3. Oktober 2003 (Stand am 1. Januar 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 99, 100 und 123 der Bundesverfassung1,
@@ -159,9 +159,9 @@ Art. 9
 
 Geschäfte mit Finanzmarktteilnehmern
 
-1 Zur Erfüllung der geld- und währungspolitischen Aufgaben nach Artikel 5 Absät-
+1 Zur Erfüllung der geld- und währungspolitischen Aufgaben nach Artikel 5 Ab-
 
-ze 1 und 2 kann die Nationalbank:
+sätze 1 und 2 kann die Nationalbank:
 a.
 
 für Banken und andere Finanzmarktteilnehmer verzinsliche und unverzinsliche Konten führen und Vermögenswerte in Verwahrung nehmen;
@@ -188,10 +188,9 @@ f.
 
 die in diesem Artikel bezeichneten Vermögenswerte halten und verwalten.
 
-2 Die
+2 Die Nationalbank legt die allgemeinen Bedingungen fest, zu denen sie die Ge-
 
-Nationalbank legt die allgemeinen Bedingungen fest, zu denen sie die
-Geschäfte nach Absatz 1 abschliesst.
+schäfte nach Absatz 1 abschliesst.
 Art. 10
 
 Geschäfte mit anderen Zentralbanken und mit internationalen
@@ -303,15 +302,14 @@ Ausgestaltung
 
 1 Die Nationalbank legt den Satz für die Mindestreserven fest, welche die Banken im
 
-Durchschnitt eines bestimmten Zeitraums halten müssen. Als Mindestreserven
-gelten auf Schweizerfranken lautende, von den Banken gehaltene Münzen, Banknoten und Giroguthaben bei der Nationalbank.
+Durchschnitt eines bestimmten Zeitraums halten müssen. Als Mindestreserven gelten auf Schweizerfranken lautende, von den Banken gehaltene Münzen, Banknoten
+und Giroguthaben bei der Nationalbank.
 2 Der Mindestreservesatz darf 4 Prozent der kurzfristigen, auf Schweizerfranken
 
 lautenden Verbindlichkeiten der Banken nicht überschreiten. Als kurzfristige Verbindlichkeiten gelten Verbindlichkeiten auf Sicht oder mit einer Restlaufzeit von
 höchstens drei Monaten sowie Verbindlichkeiten gegenüber Kunden in Spar- oder
-Anlageform (ohne gebundene Vorsorgegelder). Soweit der Gesetzeszweck es
-zulässt, können einzelne Kategorien von Verbindlichkeiten teilweise oder ganz von
-der Reservepflicht befreit werden.
+Anlageform (ohne gebundene Vorsorgegelder). Soweit der Gesetzeszweck es zulässt, können einzelne Kategorien von Verbindlichkeiten teilweise oder ganz von der
+Reservepflicht befreit werden.
 4
 
 SR 235.1
@@ -387,9 +385,7 @@ mit ausländischen Aufsichts- und Überwachungsbehörden zusammenarbeiten und di
 
 b.
 
-ausländischen Aufsichts- und Überwachungsbehörden nicht öffentlich
-zugängliche Auskünfte und Unterlagen über Systembetreiber übermitteln,
-sofern diese Behörden:
+ausländischen Aufsichts- und Überwachungsbehörden nicht öffentlich zugängliche Auskünfte und Unterlagen über Systembetreiber übermitteln, sofern diese Behörden:
 1. solche Informationen ausschliesslich zur direkten Beaufsichtigung oder
 Überwachung von solchen Systemen oder deren Teilnehmern verwenden, und
 2. an das Amts- oder Berufsgeheimnis gebunden sind.
@@ -509,8 +505,7 @@ Anstalten des öffentlichen Rechts sowie für Kantonalbanken im Sinne von Artike
 des Bankengesetzes vom 8. November 19347.
 3 Die Eintragung wird verweigert, wenn die Erwerberin oder der Erwerber trotz
 
-Verlangen der Nationalbank nicht ausdrücklich erklärt, die Aktien im eigenen
-Namen und auf eigene Rechnung erworben zu haben und zu halten.
+Verlangen der Nationalbank nicht ausdrücklich erklärt, die Aktien im eigenen Namen und auf eigene Rechnung erworben zu haben und zu halten.
 Art. 27
 
 Kotierungsbestimmungen
@@ -553,8 +548,7 @@ tals ausgerichtet.
 2 Der Betrag des Bilanzgewinns, der die Dividendenausschüttung übersteigt, fällt zu
 
 einem Drittel an den Bund und zu zwei Dritteln an die Kantone. Das Departement
-und die Nationalbank vereinbaren für einen bestimmten Zeitraum die Höhe der
-7
+und die Nationalbank vereinbaren für einen bestimmten Zeitraum die Höhe der jähr7
 
 SR 952.0
 
@@ -564,11 +558,11 @@ SR 952.0
 
 Kredit
 
-jährlichen Gewinnausschüttungen an Bund und Kantone mit dem Ziel, diese mittelfristig zu verstetigen. Die Kantone werden vorgängig informiert.
-3 Der den Kantonen zufallende Anteil wird zu 5/8 unter Berücksichtigung ihrer
-Wohnbevölkerung und zu 3/8 unter Berücksichtigung ihrer Finanzkraft verteilt. Der
-Bundesrat regelt die Einzelheiten nach Anhörung der Kantone.
+lichen Gewinnausschüttungen an Bund und Kantone mit dem Ziel, diese mittelfristig
+zu verstetigen. Die Kantone werden vorgängig informiert.
+3 Der den Kantonen zufallende Anteil wird unter Berücksichtigung ihrer Wohn-
 
+bevölkerung verteilt. Der Bundesrat regelt die Einzelheiten nach Anhörung der Kantone.8
 Art. 32
 
 Liquidation
@@ -610,20 +604,25 @@ Einberufung, Verhandlungsgegenstände
 1 Die Generalversammlung wird wenigstens 20 Tage vor dem Versammlungstag von
 
 der Präsidentin oder vom Präsidenten des Bankrats schriftlich einberufen.
-2 In
-
-der Einberufung sind die Verhandlungsgegenstände sowie die Anträge des
-Bankrats bekannt zu geben. Bekannt zu geben sind auch Verhandlungsgegenstände
-mit Anträgen von Aktionärinnen und Aktionären; diese müssen von mindestens
+8
 
 10
+
+Fassung gemäss Ziff. II 33 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
 
 Nationalbankgesetz
 
 951.11
 
+2 In
+
+der Einberufung sind die Verhandlungsgegenstände sowie die Anträge des
+Bankrats bekannt zu geben. Bekannt zu geben sind auch Verhandlungsgegenstände
+mit Anträgen von Aktionärinnen und Aktionären; diese müssen von mindestens
 zwanzig Aktionärinnen und Aktionären unterzeichnet sein und der Präsidentin oder
 dem Präsidenten rechtzeitig vor Erlass der Einladung schriftlich eingereicht werden.
+
 3 Über Anträge zu Verhandlungsgegenständen, die nicht in der Einberufung ange-
 
 kündigt wurden, können keine Beschlüsse gefasst werden.
@@ -688,10 +687,6 @@ Wahl und Amtsdauer
 1 Der Bankrat besteht aus elf Mitgliedern. Der Bundesrat wählt sechs Mitglieder, die
 
 Generalversammlung fünf.
-2 Der Bundesrat bezeichnet die Präsidentin oder den Präsidenten sowie die Vizeprä-
-
-sidentin oder den Vizepräsidenten.
-3 Die Amtsdauer beträgt vier Jahre.
 
 11
 
@@ -699,6 +694,10 @@ sidentin oder den Vizepräsidenten.
 
 Kredit
 
+2 Der Bundesrat bezeichnet die Präsidentin oder den Präsidenten sowie die Vizeprä-
+
+sidentin oder den Vizepräsidenten.
+3 Die Amtsdauer beträgt vier Jahre.
 4 Die Mitglieder des Bankrats sind wieder wählbar. Die gesamte Amtszeit eines
 
 Mitglieds darf zwölf Jahre nicht überschreiten.
@@ -764,6 +763,10 @@ e.
 
 Er überwacht die Anlage der Aktiven und das Risikomanagement.
 
+Nationalbankgesetz
+
+951.11
+
 f.
 
 Er verabschiedet den Jahresbericht und die Jahresrechnung zuhanden von
@@ -773,15 +776,10 @@ g.
 
 Er bereitet die Generalversammlung vor und führt ihre Beschlüsse aus.
 
-Nationalbankgesetz
-
-951.11
-
 h.
 
 Er stellt die Wahlvorschläge für die Mitglieder des Direktoriums und deren
-Stellvertreterinnen und Stellvertreter auf und kann Abberufungsanträge
-zuhanden des Bundesrats stellen.
+Stellvertreterinnen und Stellvertreter auf und kann Abberufungsanträge zuhanden des Bundesrats stellen.
 
 i.
 
@@ -792,7 +790,7 @@ j.
 
 Er legt in einem Reglement die Entschädigungen für seine Mitglieder sowie
 die Entlöhnung der Mitglieder des Direktoriums fest. Artikel 6a Absätze 1–6
-des Bundespersonalgesetzes vom 24. März 20008 gilt sinngemäss.
+des Bundespersonalgesetzes vom 24. März 20009 gilt sinngemäss.
 
 k.
 
@@ -834,11 +832,7 @@ müssen zudem das Schweizer Bürgerrecht haben und in der Schweiz wohnhaft sein.
 
 sisches oder kantonales Amt bekleiden. Der Bankrat kann Ausnahmen bewilligen,
 wenn die Übernahme des Mandats im Interesse der Aufgabenerfüllung der Nationalbank liegt.
-3 Die Voraussetzungen dieses Artikels gelten auch für die Stellvertreterinnen und
-
-Stellvertreter der Direktoriumsmitglieder.
-
-8
+9
 
 SR 172.220.1
 
@@ -847,6 +841,10 @@ SR 172.220.1
 951.11
 
 Kredit
+
+3 Die Voraussetzungen dieses Artikels gelten auch für die Stellvertreterinnen und
+
+Stellvertreter der Direktoriumsmitglieder.
 
 Art. 45
 
@@ -912,22 +910,18 @@ Wahl und Voraussetzungen
 1 Die Generalversammlung wählt die Revisionsstelle. Sie kann aus einer oder meh-
 
 reren natürlichen oder juristischen Personen bestehen. Die Revisorinnen und Revisoren werden für eine Amtsdauer von einem Jahr gewählt. Wiederwahl ist möglich.
-2 Die Revisorinnen und Revisoren müssen besondere fachliche Voraussetzungen im
-
-Sinne von Artikel 727b OR9 erfüllen und vom Bankrat, vom Direktorium und den
-massgeblichen Aktionärinnen und Aktionären unabhängig sein.
-
-9
 
 14
 
-SR 220
-
 Nationalbankgesetz
 
-Art. 48
-
 951.11
+
+2 Die Revisorinnen und Revisoren müssen besondere fachliche Voraussetzungen im
+
+Sinne von Artikel 727b OR10 erfüllen und vom Bankrat, vom Direktorium und den
+massgeblichen Aktionärinnen und Aktionären unabhängig sein.
+Art. 48
 
 Aufgaben
 
@@ -969,14 +963,16 @@ Verantwortlichkeit
 
 1 Die Haftung der Nationalbank, ihrer Organe und Angestellten richtet sich nach
 
-dem Bundesgesetz vom 14. März 195810 über die Verantwortlichkeit des Bundes
+dem Bundesgesetz vom 14. März 195811 über die Verantwortlichkeit des Bundes
 sowie seiner Behördenmitglieder und Beamten.
 2 Soweit die Nationalbank, ihre Organe oder ihre Angestellten privatrechtlich auftre-
 
 ten, haften sie nach Privatrecht.
 
 10
+11
 
+SR 220
 SR 170.32
 
 15
@@ -996,9 +992,9 @@ in Form einer Verfügung.
 2 Auf
 
 Geldzahlung gerichtete rechtskräftige Verfügungen sind vollstreckbaren
-Urteilen im Sinne von Artikel 80 des Bundesgesetzes vom 11. April 188911 über
+Urteilen im Sinne von Artikel 80 des Bundesgesetzes vom 11. April 188912 über
 Schuldbetreibung und Konkurs gleichgestellt.
-Art. 5312
+Art. 5313
 
 Rechtspflege
 
@@ -1035,8 +1031,8 @@ Zahlungs- und Effektenabwicklungssysteme
 
 Betreiber von Zahlungssystemen mit hohem Betragsvolumen oder von Effektenabwicklungssystemen haben sich innerhalb von drei Monaten nach Inkrafttreten
 dieses Gesetzes bei der Nationalbank zu melden.
-11
 12
+13
 
 16
 
@@ -1052,7 +1048,7 @@ Art. 57
 
 Herabsetzung des Aktienkapitals, Übertragung des Reservefonds
 
-1 Die Artikel 732–735 OR13 sind auf die Herabsetzung des Aktienkapitals der Natio-
+1 Die Artikel 732–735 OR14 sind auf die Herabsetzung des Aktienkapitals der Natio-
 
 nalbank von bisher 50 Millionen Franken auf neu 25 Millionen Franken (Art. 25)
 nicht anwendbar.
@@ -1079,12 +1075,12 @@ Art. 59
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:14
+Datum des Inkrafttretens:15
 Anhang Ziff. II 5 Art. 4: 1. Januar 2005
 alle übrigen Bestimmungen: 1. Mai 2004
 
-13
 14
+15
 
 SR 220
 BRB vom 24. März 2004 (AS 2004 2002)
@@ -1103,34 +1099,34 @@ I
 Folgende Erlasse werden aufgehoben:
 1.
 
-Bundesgesetz vom 21. September 193915 über das eidgenössische Schuldbuch
+Bundesgesetz vom 21. September 193916 über das eidgenössische Schuldbuch
 
 2.
 
-Nationalbankgesetz vom 23. Dezember 195316
+Nationalbankgesetz vom 23. Dezember 195317
 
 3.
 
-Bundesbeschluss vom 26. Juni 193017 über die Beteiligung der Schweizerischen Nationalbank an der Bank für Internationalen Zahlungsausgleich
+Bundesbeschluss vom 26. Juni 193018 über die Beteiligung der Schweizerischen Nationalbank an der Bank für Internationalen Zahlungsausgleich
 
 4.
 
-Bundesbeschluss vom 28. November 199618 über die Erneuerung des ausschliesslichen Rechts der Schweizerischen Nationalbank zur Ausgabe von
+Bundesbeschluss vom 28. November 199619 über die Erneuerung des ausschliesslichen Rechts der Schweizerischen Nationalbank zur Ausgabe von
 Banknoten
 
 II
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-1. Bundesrechtspflegegesetz vom 16. Dezember 194319
+1. Bundesrechtspflegegesetz vom 16. Dezember 194320
 Art. 98 Bst. abis
 ...
 Art. 116 Bst. d
 ...
-15
 16
 17
 18
 19
+20
 
 18
 
@@ -1157,40 +1153,41 @@ Nationalbankgesetz
 
 951.11
 
-2. Obligationenrecht20
+2. Obligationenrecht21
 Art. 1028 Abs. 2
 ...
 Art. 1118
 ...
 
-3. Finanzhaushaltgesetz vom 6. Oktober 198921
+3. Finanzhaushaltgesetz vom 6. Oktober 198922
 Art. 36 Abs. 3
 ...
 
-4. Anlagefondsgesetz vom 18. März 199422
+4. Anlagefondsgesetz vom 18. März 199423
 Art. 64
 Aufgehoben
 Art. 70 Abs. 1 Bst. d
 Aufgehoben
 
-5. Bankengesetz vom 8. November 193423
+5. Bankengesetz vom 8. November 193424
 Art. 1bis
 ...
 Art. 4
 ...
 
-20
 21
-
 22
+
 23
+24
 
 SR 220. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 [AS 1990 985, 1995 836 Ziff. II, 1996 3042, 1997 2022 Anhang Ziff. 2 2465 Anhang
 Ziff. 11, 1998 1202 Art. 7 Ziff. 3, 2847 Anhang Ziff. 5, 1999 3131, 2000 273 Anhang
 Ziff. 7, 2001 707 Art. 31 Ziff. 2, 2002 2471, 2003 535, 3543 Anhang Ziff. II 7 4265 5191,
 2004 1633 Ziff. I 6 2143. AS 2006 1275 Art. 64]
-SR 951.31
+[AS 1994 2523, 2000 2355 Anhang Ziff. 27. AS 2006 5379 Anhang Ziff. I]. Siehe heute:
+das Kollektivanlagengesetz vom 23. Juni 2006 (SR 951.31).
 SR 952.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 19
@@ -1217,13 +1214,13 @@ Art. 48
 Art. 49 Abs. 1 Bst. e
 ...
 
-6. Börsengesetz vom 24. März 199524
+6. Börsengesetz vom 24. März 199525
 Art. 10bis
 ...
 Art. 34bis
 ...
 
-24
+25
 
 20
 
