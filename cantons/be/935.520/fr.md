@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.520"
 title: "Lotterieverordnung"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/99546/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/99554/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19471"
 format: "pdf"
 ---
@@ -193,11 +193,11 @@ Art. 15
 Procédure
 1 La demande d’autorisation d’exploiter une tombola ou un loto, rédigée sur le formulaire officiel, est
 
-adressée à l’autorité de police communale du lieu de l’opération en temps utile, mais au minimum deux
-mois avant la manifestation.
-2 L’autorité de police communale transmet la demande, accompagnée de son corapport, à la préfecture
+adressée à l’autorité communale compétente [Teneur du 17. 10. 2007] du lieu de l’opération en temps utile,
+mais au minimum deux mois avant la manifestation.
+2 L’autorité communale compétente [Teneur du 17. 10. 2007] transmet la demande, accompagnée de son
 
-qui décide.
+corapport, à la préfecture qui décide.
 3 L’autorisation est notifiée par l’autorité qui la délivre. Cette dernière fixe simultanément le montant de
 
 l’émolument qui lui est dû et encaisse la redevance due au canton et à la commune.
@@ -273,8 +273,8 @@ l’administration communale à la remise des lots.
 Art. 22
 Saturation
 Dans les communes où il y a risque de saturation, l’autorité délivrant les autorisations peut, sur
-proposition de l’autorité de police communale, ordonner que les autorisations d’exploiter un loto seront
-accordées à tour de rôle.
+proposition de l’autorité communale compétente [Teneur du 17. 10. 2007] , ordonner que les autorisations
+d’exploiter un loto seront accordées à tour de rôle.
 Art. 23
 Demande
 La demande d’autorisation d’exploiter un loto contient notamment les indications suivantes:
@@ -588,3 +588,5 @@ bilingue de Bienne (O sur le statut particulier, OStP); en vigueur dès le 1. 1.
 ROB 06–9; en vigueur dès le 1. 1. 2007
 26.4.2006 O
 ROB 06–54; en vigueur dès le 1. 1. 2007
+17.10.2007 O
+ROB 07–107 (art. 17); O sur la police (OPol); en vigueur dès le 1. 1. 2008
