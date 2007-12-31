@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "832.17"
 title: "VEREINBARUNG zwischen dem Kanton Obwalden einerseits und dem Inselspital Bern anderseits über die Hospitalisation von KVG-Patienten mit Wohnsitz im Kanton Obwalden mit medizinisch begründeter Indikation (gemäss Artikel 41 Absatz 3 des Krankenversicherungsgesetzes KVG)."
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/65295/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/65296/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12634"
 format: "pdf"
 ---
@@ -206,15 +206,8 @@ Baserates und fachbereichsspezifische Fallpauschale (Neurorehabilitation) Insel
 3.1 Baserates
 Baserate Insel (Art. 41 Abs. 3 KVG)
 pro Kostengewicht 1.0 der CW-Version 5.1,
-Grouper 1.6, CHOP-Version 8
-CHF 6'545.--
-
-Baserate Insel (Art. 41 Abs. 1 KVG) *
-pro Kostengewicht 1.0 der CW-Version 5.1,
-Grouper 1.6, CHOP-Version 8
-CHF 10'886.--
-
-3.2 Akute Neurorehabilitation (NREH) Insel
+Grouper 1.7, CHOP-Version 9
+CHF 6'624.-3.2 Akute Neurorehabilitation (NREH) Insel
 1
 
 1
@@ -225,10 +218,8 @@ erfolgen. Die Behandlungs-Programme der Neurorehabilitation umfassen fixe Therap
 Weiterführende externe Rehabilitationsaufenthalte fallen nicht unter die vorliegende
 Pauschale.
 
-Erneuerter Anhang 1 vom 28. September 2006 gemäss Nachtrag zum RRB vom 5. Dezember 2006 (GDB 832.172)
-
-* Fälle ohne medizinische Gründe für ausserkantonale Hospitalisation (P3 Versicherte, allgemeine Abteilung ganze
-Schweiz), Preise zur Information
+Erneuerter Anhang 1 vom 24. September 2007 gemäss Nachtrag vom 16. Oktober 2007 zum RRB vom 4. Januar 2005
+(GDB 832.172)
 1
 
 2
@@ -239,10 +230,6 @@ Spitalentlassung gelten nicht als neuer Fall.
 3
 
 Die Neurorehabilitation wird durch folgende Fallbereichspauschale abgegolten:
-
-Fachbereichsspezifische Fallpauschale
-(Art. 41 Abs. 3 KVG)
-CHF 38'536.--
 
 innerhalb
 
@@ -257,12 +244,9 @@ nach
 einer
 
 Fachbereichsspezifische Fallpauschale
-(Art. 41 Abs. 1 KVG K) *
-CHF 72'137.--
-
-Die Tarife für 2007 (gültig ab 1.1.2007) wurden auf dem geprüften Rechnungsabschluss
-(Kostenrechnung 2005) berechnet und ausgehandelt und bilden das Verhandlungsergebnis mit
-santésuisse (OKP-Bereich) ab.
+(Art. 41 Abs. 3 KVG)
+CHF 47'450.-Die Tarife für 2008 (gültig ab 1.1.2008) wurden auf dem geprüften Rechnungsabschluss
+(Kostenrechnung 2006) berechnet und ausgehandelt und bilden grundsätzlich das Verhandlungsergebnis ab.
 
 4.
 
@@ -320,7 +304,7 @@ Dauer länger als HTP2 (LOS > HTP2)
 
 1)
 
-Gemäss Regeln TAR APDRG 2006 und Fakturierungsregeln Version 2006
+Gemäss Regeln TAR APDRG 2007 und Fakturierungsregeln Version 2007
 
 Anhang 1
 
@@ -401,7 +385,7 @@ Codiergrundlagen
 1
 
 Grundlage für die Codierung sind bis zur Einführung von SwissDRG die Kostengewichte
-APDRG CW-Version 5.1/Gruoper 1.6/CHOP-Version 8.
+APDRG CW-Version 5.1/Gruoper 1.7/CHOP-Version 9.
 
 2
 
@@ -421,8 +405,8 @@ Kantonen zu ihrer Information zugestellt. Weitergehende Reports sind nicht Gegen
 dieser Vereinbarung.
 
 10. Inkraftsetzung
-Dieser Anhang tritt per 01.01.2007 in Kraft und gilt für die Rechnungsstellung der Austritte ab
-01.01.2007 mit Gültigkeit bis 31.12.2007.
+Dieser Anhang tritt per 01.01.2008 in Kraft und gilt für die Rechnungsstellung der Austritte ab
+01.01.2008 mit Gültigkeit bis 31.12.2008.
 
 Anhang 1
 
