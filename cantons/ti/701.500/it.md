@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "701.500"
 title: "Legge sui territori soggetti a pericoli naturali"
 lang: "it"
-version: "2006-12-15"
-source: "https://www.lexfind.ch/tolv/115811/it"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/115814/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21185"
 format: "pdf"
 ---
@@ -158,25 +158,34 @@ Capitolo II
 Sussidiamento degli interventi
 Per gli interventi
 1
-Art. 21
-Salvo contrarie disposizioni legislative cantonali speciali, il Cantone accorda sussidi agli enti
-competenti ai sensi dell’art. 19:
-a. fino al 50% dei costi per interventi sussidiati dalla Confederazione;
-b. fino al 75% dei costi per interventi non sussidiati dalla Confederazione. 16)
-2In casi particolari e giustificati il Gran Consiglio può andare oltre i limiti massimi stabiliti dal capoverso 1.
-3Il Cantone può subordinare le sue prestazioni finanziarie alle condizioni seguenti:
-a. i Comuni devono partecipare alle spese proporzionalmente alla propria capacità finanziaria;
-b. il beneﬁciario deve fornire una prestazione proporzionata alla propria capacità economica, allo sforzo
-che si può ragionevolmente pretendere da lui ed alle altre possibilità ﬁnanziarie delle quali potrebbe
+Art. 2116)
+Salvo contrarie disposizioni legislative cantonali speciali, nei limiti determinati dalla
+pianiﬁcazione ﬁnanziaria e dai crediti stanziati, il Cantone accorda sussidi agli enti competenti ai sensi
+dell’art. 19. Il sussidio è composto da una parte federale e da una parte cantonale.
+2
+Il sussidio totale massimo è di 75%. In casi particolari e giustiﬁcati il Gran Consiglio può andare oltre tale
+limite massimo.
+3
+La percentuale di sussidio è comunque stabilita tenendo conto segnatamente dell’entità degli interventi e
+delle capacità finanziarie degli enti competenti.
+4
+Il Cantone può subordinare le sue prestazioni finanziarie alle condizioni seguenti:
+a) i Comuni devono partecipare alle spese proporzionalmente alla propria capacità finanziaria;
+b) il beneﬁciario deve fornire una prestazione proporzionata alla propria capacità economica, allo sforzo
+che si può ragionevolmente pretendere da lui e alle altre possibilità ﬁnanziarie delle quali potrebbe
 valersi;
-c. i terzi, in particolare gli usufruttuari e i responsabili di danni, devono partecipare al finanziamento.
-4Le percentuali di sussidio sono comunque stabilite tenendo conto dell’entità degli interventi, nonché delle
-capacità finanziarie degli enti competenti e dei sussidi federali.
+c) i terzi, in particolare gli usufruttuari e i responsabili di danni, devono partecipare al finanziamento.
+5
+Per quanto la presente legge non dispone diversamente, è applicabile la Legge sui sussidi cantonali del 22
+giugno 1994.
 Fissazione dei sussidi
 a) autorità competente
-Art. 22
-I sussidi sono accordati dal Consiglio di Stato quando non superino i fr. 200 000.- e negli altri
-casi dal Gran Consiglio.
+1
+Art. 2217)
+I sussidi sono concessi ﬁno a fr. 200’000.-- dal Consiglio di Stato; per importi superiori la
+competenza è del Gran Consiglio.
+2Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale amministrativo cantonale entro il
+termine di 15 giorni.
 b) computo
 1I sussidi sono stabiliti in base al preventivo di spesa.
 Art. 23
@@ -184,21 +193,19 @@ Art. 23
 pezze giustificative.
 Art. 24
 
-…17)
+…18)
+
 TITOLO V
 Norme transitorie e finali
-
 Diritto intertemporale
-
 1Fino all’entrata in vigore del PCPR le domande di sussidiamento saranno trattate secondo il
 Art. 25
 diritto anteriore.
 2I progetti e le domande di sussidiamento pendenti al momento dell’entrata in vigore del PCPR saranno
 decisi conformemente alla presente legge.
-
 Modifica di leggi esistenti
 1
-Art. 2618)
+Art. 2619)
 La legge circa il sussidio delle opere di arginatura del 18 ottobre 1938 è abrogata.
 2
 La legge sui consorzi del 21 luglio 1913 è così modificata:
@@ -206,13 +213,13 @@ Art. 3. cpv. 2 (nuovo)
 2
 Il sussidiamento delle stesse da parte del Cantone è regolato dalla legge sui territori soggetti a pericoli
 naturali del 29 gennaio 1990.
-3 19)
+3 20)
 …
 Entrata in vigore
 1Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel
 Art. 27
-Bollettino ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in vigore.20)
-2L’entrata in vigore dell’art. 26 21)è diﬀerita ﬁno alla data di adozione del PCPR da parte del Consiglio di
+Bollettino ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in vigore.21)
+2L’entrata in vigore dell’art. 26 22)è diﬀerita ﬁno alla data di adozione del PCPR da parte del Consiglio di
 Stato ai sensi dell’art. 17 della presente legge.
 
 Pubblicata nel BU 1990, 93.
@@ -273,34 +280,35 @@ Art. modiﬁcato dalla L 4.12.2000; in vigore dal 2.2.2001 - BU 2001, 7; precede
 Art. modiﬁcato dalla L 4.12.2000; in vigore dal 2.2.2001 - BU 2001, 7; introdotto dalla L
 14.3.1994 - BU 1994, 445.
 14)
-
 Nota marginale modiﬁcata dalla L 4.12.2000; in vigore dal 2.2.2001 - BU 2001, 7; precedente
-
 modifica BU 1999, 74.
 15)
 
 Cpv. modificato dalla L 4.12.2000; in vigore dal 2.2.2001 - BU 2001, 7.
 
 16)
-
-Cpv. modificato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 529.
-
+Art. modiﬁcato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 714; precedente modiﬁca:
+BU 2006, 529.
 17)
 
-Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 529.
+Art. modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 714.
 
 18)
 
-Entrata in vigore dell’art. 26: 4 settembre 1995 - BU 1995, 401.
+Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 529.
 
 19)
 
-Cpv. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 529.
+Entrata in vigore dell’art. 26: 4 settembre 1995 - BU 1995, 401.
 
 20)
 
-Entrata in vigore: 27 marzo 1990 - BU 1990, 93.
+Cpv. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 529.
 
 21)
+
+Entrata in vigore: 27 marzo 1990 - BU 1990, 93.
+
+22)
 
 Entrata in vigore dell’art. 26: 4 settembre 1995 - BU 1995, 401.
