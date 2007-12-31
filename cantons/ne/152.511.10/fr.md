@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.10"
 title: "Règlement concernant les traitements de la fonction publique"
 lang: "fr"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/56814/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/56816/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10761"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant les traitements de la fonction publique (RTFP)
 
 Etat au
 er
-1 juillet 2007
+1 janvier 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -383,33 +383,24 @@ engagé par
 contrat de droit
 privé
 
-Art. 12 1La rémunération du personnel engagé par contrat de droit privé
+Art. 122) 1La rémunération du personnel engagé par contrat de droit privé
 correspond en règle générale à celle du personnel nommé.
-2
 
-En l'absence des titres d'enseignement requis, la rétribution est toutefois
-réduite de 15%.
-3
-
-Les étudiant-es en 2e année de formation pédagogique au sein de la HEPBEJUNE, engagé-es en 2e année de formation en emploi en vue de l'obtention
-du diplôme d'enseignant des degrés secondaires 1 et 2, sont rémunéré-es
-selon la classification salariale correspondant à leur titre universitaire et leur
-fonction, avec un salaire réduit de 5% et sans annuité de haute-paie.
-4
-
-La formation en emploi décrite à l'alinéa 3 ne compte pas comme année de
-service.
-
-3
-
-152.511.10
 Université
 a) professeur-es
 
 Art. 13 1L'échelle des traitements des professeur-es de l'Université est fixée
 comme suit (base 2001):
+
+2
+
+En l'absence des titres d'enseignement requis, la rétribution est toutefois
+réduite de 15%.
+
 Tarif A .........................................................
 Tarif B .........................................................
+
+2)
 
 Minimum
 Fr.
@@ -423,6 +414,11 @@ Fr.
 170.984.–
 151.706.–
 
+Teneur selon A du 28 novembre 2007 (FO 2007 N° 91)
+
+3
+
+152.511.10
 2
 
 Le Conseil d'Etat peut, dans l'intérêt de l'enseignement, accorder un
@@ -500,9 +496,6 @@ la fonction.
 L'augmentation intervient à la fin de l'année civile. Si les rapports de service
 ont commencé en cours d'année, le droit à l'augmentation n'est reconnu
 qu'aux fonctionnaires entré-es en fonction avant le 1er juillet.
-4
-
-152.511.10
 3
 
 Lorsque le ou la fonctionnaire est absent-e plus de 120 jours ouvrables durant
@@ -512,6 +505,9 @@ l'année de référence, son traitement n'est pas augmenté.
 Ne sont pas considérés comme absences au sens de la présente disposition
 les jours résultant de l'octroi de congés de courte durée, de maternité et
 d'adoption, les jours destinés à l'accomplissement d'un service militaire ou de
+4
+
+152.511.10
 protection civile obligatoire, ainsi que les jours consacrés à l'exercice d'une
 charge publique dans les limites fixées à l'article 31 LSt.
 5
@@ -580,10 +576,6 @@ personnel
 en règle générale au traitement minimum de la classe inférieure prévue pour la
 enseignant
 a) traitement initial fonction.
-
-5
-
-152.511.10
 b) passage dans
 la classe
 supérieure
@@ -597,6 +589,10 @@ c) haute-paie
 Art. 26 1La différence entre le minimum et le maximum d'une classe constitue
 la haute-paie qui s'acquiert en dix annuités égales à partir du 1er janvier de
 l'année qui suit l'expiration d'un délai d'attente d'une année complète de
+
+5
+
+152.511.10
 service, à la condition que l'intéressé-e soit en possession d'un titre l'habilitant
 à enseigner dans le canton.
 2
@@ -660,19 +656,23 @@ celle-ci.
 Les allocations pour perte de gain sont acquises à l'Etat jusqu'à concurrence
 du traitement et des allocations diverses versées aux titulaires de fonctions
 publiques.
-
-6
-
-152.511.10
 En cas de maladie
 ou d'accident
 a) fonctionnaires
 
-Art. 292) 1En cas d’absence liée à la maladie et/ou aux suites d’accidents, les
+Art. 293) 1En cas d’absence liée à la maladie et/ou aux suites d’accidents, les
 titulaires de fonctions publiques bénéficient de tout ou partie de leur traitement
 pendant:
 a) 180 jours durant l’engagement provisoire;
 b) 720 jours dès la nomination.
+
+3)
+
+6
+
+Teneur selon A du 2 mai 2007 (FO 2007 N° 33)
+
+152.511.10
 2
 
 Aussi longtemps que 180 jours d’absence totale ou partielle par période de
@@ -682,7 +682,7 @@ absences du/de la titulaire est servi à 80%.
 3
 
 Lorsque la maladie ou l'accident sont d'origine professionnelle au sens de la
-loi fédérale sur l'assurance-accidents (LAA), du 20 mars 19813), le traitement
+loi fédérale sur l'assurance-accidents (LAA), du 20 mars 19814), le traitement
 est servi à 100% durant 720 jours par période de 900 jours.
 4
 
@@ -697,15 +697,12 @@ b) membres du
 personnel
 enseignant
 
-Art. 30 1Les membres du personnel enseignant nommés empêchés de
-remplir leurs fonctions pour cause de maladie ou d'accident reçoivent leur
-traitement complet aussi longtemps que la caisse cantonale de remplacement
-indemnise leur remplaçant.
-2
+Art. 305) Les modalités et la durée du versement du traitement des membres
+du personnel enseignant empêchés de remplir leurs fonctions pour cause de
+maladie ou d’accident sont régies par l’article 5 du règlement d’exécution de la
+loi sur la Caisse cantonale de remplacement du personnel des établissements
+d’enseignement public, du 8 mai 19876).
 
-Le droit au traitement cesse et les dispositions de la loi concernant la Caisse
-de pensions de l'Etat de Neuchâtel (LCP), du 19 mars 19904), sont applicables
-dès que les prestations de la caisse de remplacement prennent fin.
 En cas de décès
 
 Art. 31 1En cas de décès survenu pendant les rapports de service, le
@@ -736,18 +733,6 @@ besoin
 peut lui allouer un montant correspondant à tout ou partie du traitement et ce
 
 pendant une durée limitée.
-
-2)
-3)
-4)
-
-Teneur selon A du 2 mai 2007 (FO 2007 N° 33)
-RS 832.20
-RSN 152.551
-
-7
-
-152.511.10
 Imputation des
 prestations
 d'assurance
@@ -764,6 +749,17 @@ l'Etat
 Art. 34 1Le droit au traitement est réduit ou supprimé lorsque le ou la titulaire
 de fonction publique a, par faute grave, causé, entretenu ou aggravé la
 maladie ou l'accident dont il ou elle a été victime.
+4)
+5)
+6)
+
+RS 832.20
+Teneur selon A du 21 novembre 2007 (FO 2007 N° 89)
+RSN 410.423.10
+
+7
+
+152.511.10
 2
 
 Commet notamment une faute grave le ou la titulaire de fonction publique qui,
@@ -827,14 +823,10 @@ Remplacement
 dans une fonction
 supérieure
 
-8
-
 Art. 38 1Le ou la titulaire de fonction publique qui, pendant plus de deux mois
 consécutifs, accomplit temporairement un remplacement dans une fonction
 supérieure à la sienne a droit, dès le début du 2e mois, à une indemnité
 mensuelle fixée de cas en cas par le Conseil d'Etat, mais dont le montant ne
-
-152.511.10
 peut être supérieur aux deux tiers de la différence entre le traitement maximum
 prévu pour la fonction ordinaire et le traitement maximum prévu pour la
 fonction supérieure.
@@ -844,9 +836,12 @@ L'indemnité est versée si le remplacement a été ordonné ou approuvé par
 l'autorité de nomination.
 Travaux spéciaux
 
+8
+
 Art. 39 Les inconvénients consécutifs à l'accomplissement de travaux
 spéciaux sont indemnisés, conformément à l'article 60, lettre a, LSt.
 
+152.511.10
 Rétribution
 spéciale
 
@@ -860,18 +855,18 @@ Abrogation
 
 Art. 41 Sont abrogés:
 a) le règlement concernant les traitements de la fonction publique, du
-18 décembre 19965);
-b) l'arrêté concernant l'office du personnel de l'Etat, du 14 juillet 19826);
+18 décembre 19967);
+b) l'arrêté concernant l'office du personnel de l'Etat, du 14 juillet 19828);
 c) l'arrêté relatif à l'allocation de ménage prévue par la loi concernant le
-personnel relevant du budget de l'Etat, du 25 juin 19847);
-d) l'arrêté relatif aux frais d'assurance casco, du 8 janvier 19868);
+personnel relevant du budget de l'Etat, du 25 juin 19849);
+d) l'arrêté relatif aux frais d'assurance casco, du 8 janvier 198610);
 e) l'arrêté fixant les valeurs des prestations en nature dont bénéficient certains
 membres du personnel des établissements et institutions dépendant de
-l'Etat, du 5 février 19929);
+l'Etat, du 5 février 199211);
 f) l'arrêté fixant le montant de l'indemnité kilométrique versée aux titulaires de
-fonctions publiques, du 20 décembre 200210);
+fonctions publiques, du 20 décembre 200212);
 g) l'arrêté fixant l'indemnité forfaitaire pour le service "piquet d'été", du 24 mai
-200011).
+200013).
 
 Entrée en vigueur
 et publication
@@ -883,29 +878,29 @@ Art. 42 1Le présent règlement entre en vigueur avec effet rétroactif au
 Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
 législation neuchâteloise.
 
-5)
+7)
 
 FO 1996 N° 97
 RLN VIII 340
-7)
-RLN X 277
-8)
-RLN XI 296
 9)
-RLN XVI 228
+RLN X 277
 10)
-FO 2002 N° 97
+RLN XI 296
 11)
+RLN XVI 228
+12)
+FO 2002 N° 97
+13)
 FO 2000 N° 41
-6)
+8)
 
 9
 
 152.511.10
 
-20
-avril
-2005
+1er
+janvier
+2008
 
 Tableau des fonctions
 des différents services de l'administration cantonale
@@ -1591,6 +1586,7 @@ Substitut exécutif ............................................................
 08
 Substitut administratif .................................................................
 07
+
 15
 
 152.511.10
@@ -1937,6 +1933,7 @@ Chef/fe de service .............................................................
 Chef/fe de la section MA + conducteurs/trices .......................
 Adjoint/e au/à la chef/fe de service .........................................
 Chef/fe de section administrative ............................................
+
 18
 
 09
@@ -2425,7 +2422,7 @@ Département
 Service/entité
 
 DFAS
-Service du traitement de l'information
+Service informatique de l'Entité neuchâteloise14)
 
 Fonctions
 Chef/fe de service ...................................................................
@@ -2466,11 +2463,7 @@ Département
 Service/entité
 Office/sous-entité
 
-209
-
-Département
-Service/entité
-Office/sous-entité
+15)
 
 Classes
 16
@@ -2506,13 +2499,14 @@ Classes
 04
 
 DFAS
-Service du traitement de l'information
+Service informatique de l'Entité neuchâteloise15)
 Centre d'impression
 
 Fonctions
 Responsable du centre d'impression ......................................
 Technicien/ne d'exploitation I .................................................
-200
+
+14)
 
 06
 05
@@ -2523,20 +2517,26 @@ Classes
 09
 04
 
+Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
+Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
+
+23
+
+152.511.10
+200
+209
+
+Département
+Service/entité
+Office/sous-entité
+
 DFAS
-Service du traitement de l'information
+Service informatique de l'Entité neuchâteloise16)
 Bureau de gestion des bases de données
 
 Fonctions
 Responsable du bureau de gestion des bases de données....
 Collaborateur/trice administratif/ve .........................................
-
-Classes
-07
-04
-23
-
-152.511.10
 Collaborateur/trice administratif/ve .........................................
 200
 
@@ -2574,26 +2574,6 @@ Service/entité
 Département
 Service/entité
 
-Département
-Service/entité
-
-Classes
-13
-09
-07
-06
-05
-04
-03
-
-DFAS
-Service de l'action sociale
-
-Fonctions
-Chef/fe de service ...................................................................
-Juriste .....................................................................................
-Collaborateur/trice administratif/ve .........................................
-
 24
 
 Classes
@@ -2618,8 +2598,8 @@ Collaborateur/trice administratif/ve .........................................
 Collaborateur/trice administratif/ve .........................................
 Collaborateur/trice administratif/ve .........................................
 Collaborateur/trice administratif/ve .........................................
-200
-213
+
+16)
 
 Classes
 16
@@ -2653,14 +2633,36 @@ Collaborateur/trice administratif/ve .........................................
 200
 212
 
+Classes
+07
+04
 02
 
+Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
+
 Classes
-16
-10
+13
+09
+07
+06
 05
+04
+03
 
 152.511.10
+200
+213
+
+Département
+Service/entité
+
+DFAS
+Service de l'action sociale
+
+Fonctions
+Chef/fe de service ...................................................................
+Juriste .....................................................................................
+Collaborateur/trice administratif/ve .........................................
 200 Département
 Service/entité
 214 Office/sous-entité
@@ -2684,6 +2686,15 @@ Collaborateur/trice administratif/ve ........................................
 Service/entité
 215 Office/sous-entité
 
+10
+09
+09
+08
+06
+06
+05
+03
+
 Classes
 11
 08
@@ -2703,14 +2714,8 @@ Collaborateur/trice administratif/ve .........................................
 200 Département
 217 Service/entité
 
-10
-09
-09
-08
-06
-06
-05
-03
+Classes
+12
 
 DFAS
 Service de l'action sociale
@@ -2727,7 +2732,9 @@ Collaborateur/trice administratif/ve .........................................
 216 Service/entité
 
 Classes
-12
+16
+10
+05
 
 Classes
 15
@@ -2746,11 +2753,6 @@ Contrôleur/euse-réviseur/euse ...............................................
 Gestionnaire UE .....................................................................
 Réviseur/euse ........................................................................
 Secrétaire ...............................................................................
-Collaborateur/trice administratif/ve ........................................
-Collaborateur/trice administratif/ve ........................................
-Collaborateur/trice administratif/ve ........................................
-Collaborateur/trice administratif/ve ........................................
-Collaborateur/trice administratif/ve ........................................
 
 Classes
 15
@@ -2759,15 +2761,15 @@ Classes
 06
 06
 06
-05
-04
-03
-02
-01
 
 25
 
 152.511.10
+Collaborateur/trice administratif/ve ........................................
+Collaborateur/trice administratif/ve ........................................
+Collaborateur/trice administratif/ve ........................................
+Collaborateur/trice administratif/ve ........................................
+Collaborateur/trice administratif/ve ........................................
 200 Département
 218 Service/entité
 
@@ -2783,20 +2785,6 @@ Collaborateur/trice administratif/ve .........................................
 200 Département
 Service/entité
 219 Office/sous-entité
-
-DFAS
-Service des mineurs et des tutelles
-Office des mineurs de La Chaux-de-Fonds
-
-Fonctions
-Chef/fe de l'office des mineurs de La Chaux-de-Fonds .........
-Assistant/e social/e ................................................................
-Assistant/e social/e ................................................................
-Collaborateur/trice administratif/ve .........................................
-Collaborateur/trice administratif/ve .........................................
-200 Département
-Service/entité
-220 Office/sous-entité
 
 Classes
 13
@@ -2827,6 +2815,26 @@ Classes
 04
 03
 
+DFAS
+Service des mineurs et des tutelles
+Office des mineurs de La Chaux-de-Fonds
+
+Fonctions
+Chef/fe de l'office des mineurs de La Chaux-de-Fonds .........
+Assistant/e social/e ................................................................
+Assistant/e social/e ................................................................
+Collaborateur/trice administratif/ve .........................................
+Collaborateur/trice administratif/ve .........................................
+200 Département
+Service/entité
+220 Office/sous-entité
+
+05
+04
+03
+02
+01
+
 Classes
 13
 09
@@ -2853,6 +2861,10 @@ Collaborateur/trice administratif/ve ........................................
 05
 Collaborateur/trice administratif/ve ........................................
 04
+
+26
+
+152.511.10
 200 Département
 Service/entité
 222 Office/sous-entité
@@ -2865,10 +2877,6 @@ Fonctions
 Classes
 Chef/fe de l'office de surveillance des lieux d'accueil ............
 11
-
-26
-
-152.511.10
 200 Département
 223 Service/entité
 
@@ -2942,13 +2950,6 @@ Voyer-chef/fe RC ...............................................................
 Gestionnaire du système d'information ..................................
 Ingénieur/e chef/fe de projet/planification ...............................
 Ingénieur/e chef/fe de projet ...................................................
-Secrétaire général/e ...............................................................
-Technicien/ne-chef/fe direction des travaux ...........................
-Technicien/ne-chef/fe entretien des chaussées .....................
-Responsable de projets ..........................................................
-Responsable informatique de gestion ....................................
-Responsable informatique technique .....................................
-Responsable système qualité .................................................
 
 Classes
 16
@@ -2974,16 +2975,16 @@ Classes
 09
 09
 09
-09
-09
-09
-08
-08
-08
-08
 27
 
 152.511.10
+Secrétaire général/e ...............................................................
+Technicien/ne-chef/fe direction des travaux ...........................
+Technicien/ne-chef/fe entretien des chaussées .....................
+Responsable de projets ..........................................................
+Responsable informatique de gestion ....................................
+Responsable informatique technique .....................................
+Responsable système qualité .................................................
 Analyste-programmeur/euse ..................................................
 Chef/fe d'équipe de la signalisation routière ...........................
 Chef/fe d'équipe principal/e ....................................................
@@ -3025,12 +3026,23 @@ Collaborateur/trice administratif/ve .........................................
 Dessinateur/trice .....................................................................
 Téléphoniste-réceptionniste ....................................................
 Collaborateur/trice administratif/ve .........................................
-300
-303
 
-Département
-Service/entité
+28
 
+09
+09
+09
+08
+08
+08
+08
+07
+07
+07
+07
+07
+07
+07
 06
 06
 06
@@ -3063,41 +3075,36 @@ Service/entité
 03
 02
 
+152.511.10
+300
+303
+
+Département
+Service/entité
+
 DGT
 Service de la protection de l'environnement
 
 Fonctions
-Chef/fe de service ..................................................................
-Adjoint/e au/à la chef/fe de service ........................................
-Chef/fe de laboratoire ............................................................
-Responsable constructions et sites contaminés ....................
-Responsable protection de l'air ..............................................
-Hydrogéologue ......................................................................
-Ingénieur/e .............................................................................
-Responsable évacuation et traitement des eaux ...................
-Ingénieur/e .............................................................................
-28
-
-07
-07
-07
-07
-07
-07
-07
-
 Classes
+Chef/fe de service ..................................................................
 16
+Adjoint/e au/à la chef/fe de service ........................................
 13
+Chef/fe de laboratoire ............................................................
 11
+Responsable constructions et sites contaminés ....................
 11
+Responsable protection de l'air ..............................................
 11
+Hydrogéologue ......................................................................
 10
+Ingénieur/e .............................................................................
 10
+Responsable évacuation et traitement des eaux ...................
 10
+Ingénieur/e .............................................................................
 09
-
-152.511.10
 Responsable des permis de construire .................................
 08
 Chargé/e de l'information .......................................................
@@ -3146,6 +3153,14 @@ Collaborateur/trice administratif/ve .........................................
 Département
 Service/entité
 
+Classes
+14
+09
+09
+08
+05
+04
+
 DGT
 Service de l'aménagement du territoire
 
@@ -3161,19 +3176,6 @@ Secrétaire ....................................................................
 Technicien/ne-dessinateur/trice ..............................................
 Collaborateur/trice administratif/ve .........................................
 Collaborateur/trice administratif/ve .........................................
-300
-306
-
-Département
-Service/entité
-
-Classes
-14
-09
-09
-08
-05
-04
 
 Classes
 16
@@ -3188,6 +3190,15 @@ Classes
 04
 03
 
+29
+
+152.511.10
+300
+306
+
+Département
+Service/entité
+
 DGT
 Service des mensurations cadastrales
 
@@ -3201,20 +3212,6 @@ Chef/fe de l'office de La Chaux-de-Fonds ..............................
 Chef/fe de projet en mensuration ...........................................
 Ingénieur/e en géomatique .....................................................
 Ingénieur/e-géomètre .............................................................
-
-Classes
-15
-13
-12
-11
-10
-09
-09
-09
-09
-29
-
-152.511.10
 Chef/fe de projet en mensuration ...........................................
 Gestionnaire base de données ...............................................
 Spécialiste qualifié/e en mensuration .....................................
@@ -3254,31 +3251,6 @@ Collaborateur/trice administratif/ve .........................................
 Département
 Service/entité
 
-Département
-Service/entité
-
-Classes
-14
-10
-07
-04
-04
-03
-
-DEP
-Secrétariat général
-
-Fonctions
-Secrétaire général/e ..............................................................
-Conseiller/ère stratégique ......................................................
-Economiste ............................................................................
-Collaborateur/trice administratif/ve ........................................
-Secrétaire ..............................................................................
-Collaborateur/trice administratif/ve ........................................
-Chauffeur/euse du Conseil d'Etat ..........................................
-
-30
-
 Classes
 15
 12
@@ -3308,9 +3280,19 @@ Garde faune ....................................................................
 Pisciculteur/trice adjoint/e .......................................................
 Secrétaire comptable ..............................................................
 Collaborateur/trice administratif/ve .........................................
-400
-401
 
+30
+
+Classes
+15
+13
+12
+11
+10
+09
+09
+09
+09
 08
 07
 07
@@ -3319,15 +3301,31 @@ Collaborateur/trice administratif/ve .........................................
 03
 
 Classes
-16
-11
+14
 10
-06
-06
-05
+07
 04
+04
+03
 
 152.511.10
+400
+401
+
+Département
+Service/entité
+
+DEP
+Secrétariat général
+
+Fonctions
+Secrétaire général/e ..............................................................
+Conseiller/ère stratégique ......................................................
+Economiste ............................................................................
+Collaborateur/trice administratif/ve ........................................
+Secrétaire ..............................................................................
+Collaborateur/trice administratif/ve ........................................
+Chauffeur/euse du Conseil d'Etat ..........................................
 400
 402
 
@@ -3358,50 +3356,12 @@ Service/entité
 Département
 Service/entité
 
-405
-
-Département
-Service/entité
-Office/sous-entité
-
-Département
-Service/entité
-
 Classes
-16
-14
-10
-05
-
-DEP
-Service de promotion économique
-Office des vins et des produits du terroir
-
-Fonctions
-Chef/fe d'office ........................................................................
-Assistant/e de direction ...........................................................
-400
-406
-
-Classes
-14
-10
-08
+15
+11
+11
+11
 07
-06
-05
-03
-
-DEP
-Service de promotion économique
-
-Fonctions
-Chef/fe de service ...................................................................
-Adjoint/e au/à la chef/fe de service et chef/fe d'office .............
-Chef/fe de projets ...................................................................
-Secrétaire ...............................................................................
-400
-
 07
 05
 05
@@ -3423,15 +3383,60 @@ Secrétaire ....................................................................
 404
 
 Classes
-15
+16
 11
-11
-11
-07
+10
+06
+06
+05
+04
 
 Classes
-11
+14
+10
+08
+07
 06
+05
+03
+
+DEP
+Service de promotion économique
+
+Fonctions
+Chef/fe de service ...................................................................
+Adjoint/e au/à la chef/fe de service et chef/fe d'office .............
+Chef/fe de projets ...................................................................
+Secrétaire ...............................................................................
+
+Classes
+16
+14
+10
+05
+
+31
+
+152.511.10
+400
+405
+
+Département
+Service/entité
+Office/sous-entité
+
+DEP
+Service de promotion économique
+Office des vins et des produits du terroir
+
+Fonctions
+Chef/fe d'office ........................................................................
+Assistant/e de direction ...........................................................
+400
+406
+
+Département
+Service/entité
 
 DEP
 Service de l'emploi
@@ -3444,19 +3449,6 @@ Comptable ......................................................................
 Responsable informatique .....................................................
 Secrétaire ..............................................................................
 Collaborateur/trice administratif/ve ........................................
-
-Classes
-16
-12
-09
-07
-07
-05
-04
-
-31
-
-152.511.10
 400
 407
 
@@ -3464,17 +3456,6 @@ Département
 Service/entité
 Office/sous-entité
 
-DEP
-Service de l'emploi
-Direction de la formation
-
-Fonctions
-Chef/fe de la direction de la formation, adjoint/e au/à la
-chef/fe de service ....................................................................
-Assistant/e au/à la chef/fe de la direction de la formation
-Conseiller/ère spécialisé/e aux indépendants ........................
-Collaborateur/trice administratif/ve .........................................
-400
 408
 
 Département
@@ -3487,33 +3468,10 @@ Département
 Service/entité
 Office/sous-entité
 
-410
-
-Département
-Service/entité
-Office/sous-entité
-
-Classes
-11
-09
+12
 09
 07
-05
 04
-03
-
-DEP
-Service de l'emploi
-Office de surveillance
-
-Fonctions
-Chef/fe d'office ........................................................................
-Adjoint/e au/à la chef/fe d'office ..............................................
-Collaborateur/trice spécialisé/e ...............................................
-Contrôleur/euse du marché de l'emploi ..................................
-Collaborateur/trice administratif/ve .........................................
-
-32
 
 Classes
 11
@@ -3535,14 +3493,10 @@ Conseiller/ère spécialisé/e en matière de libre circulation
 des personnes ........................................................................
 Conseiller/ère en personnel ....................................................
 Conseiller/ère en information ..................................................
-Secrétaire ...............................................................................
-Collaborateur/trice administratif/ve .........................................
-400
 
-12
-09
-07
-04
+32
+
+Classes
 
 DEP
 Service de l'emploi
@@ -3559,15 +3513,57 @@ Collaborateur/trice administratif/ve .........................................
 400
 
 Classes
+16
+12
+09
+07
+07
+05
+04
+
+DEP
+Service de l'emploi
+Direction de la formation
+
+Fonctions
+Chef/fe de la direction de la formation, adjoint/e au/à la
+chef/fe de service ....................................................................
+Assistant/e au/à la chef/fe de la direction de la formation
+Conseiller/ère spécialisé/e aux indépendants ........................
+Collaborateur/trice administratif/ve .........................................
+400
+
+Classes
+11
+06
 
 Classes
 11
 09
+09
 07
-07
-04
+05
 
 152.511.10
+Secrétaire ...............................................................................
+Collaborateur/trice administratif/ve .........................................
+400
+410
+
+Département
+Service/entité
+Office/sous-entité
+
+DEP
+Service de l'emploi
+Office de surveillance
+
+Fonctions
+Chef/fe d'office ........................................................................
+Adjoint/e au/à la chef/fe d'office ..............................................
+Collaborateur/trice spécialisé/e ...............................................
+Contrôleur/euse du marché de l'emploi ..................................
+Collaborateur/trice administratif/ve .........................................
 400
 411
 
@@ -3575,36 +3571,11 @@ Département
 Service/entité
 Office/sous-entité
 
-DEP
-Service de l'emploi
-Office des emplois temporaires
-
-Fonctions
-Chef/fe de bureau ...................................................................
-Conseiller/ère en personnel ....................................................
-Secrétaire ...............................................................................
-Collaborateur/trice spécialisé/e ...............................................
-Collaborateur/trice spécialisé/e ...............................................
-400
 412
 
 Département
 Service/entité
 Office/sous-entité
-
-DEP
-Service de l'emploi
-Direction juridique
-
-Fonctions
-Chef/fe de la direction juridique, adjoint/e au/à la chef/fe de
-service ...................................................................................
-Juriste adjoint/e au/à la chef/fe direction juridique .................
-Juriste ....................................................................................
-Collaborateur/trice administratif/ve ........................................
-Collaborateur/trice administratif/ve ........................................
-400
-413
 
 Département
 Service/entité
@@ -3615,35 +3586,12 @@ Département
 Service/entité
 Office/sous-entité
 
-415
-
-Département
-Service/entité
-Office/sous-entité
-
+Classes
 12
 10
 09
 04
 03
-
-Classes
-14
-10
-04
-03
-
-DEP
-Service des étrangers
-Section de la main-d'œuvre étrangère
-
-Fonctions
-Chef/fe de la section main-d'œuvre étrangère .......................
-Collaborateur/trice administratif/ve ........................................
-Collaborateur/trice administratif/ve ........................................
-400
-
-Classes
 
 DEP
 Service des étrangers
@@ -3662,10 +3610,71 @@ Classes
 03
 02
 
+DEP
+Service de l'emploi
+Direction juridique
+
+Fonctions
+Chef/fe de la direction juridique, adjoint/e au/à la chef/fe de
+service ...................................................................................
+Juriste adjoint/e au/à la chef/fe direction juridique .................
+Juriste ....................................................................................
+Collaborateur/trice administratif/ve ........................................
+Collaborateur/trice administratif/ve ........................................
+400
+413
+
+Classes
+11
+09
+07
+07
+04
+
+DEP
+Service de l'emploi
+Office des emplois temporaires
+
+Fonctions
+Chef/fe de bureau ...................................................................
+Conseiller/ère en personnel ....................................................
+Secrétaire ...............................................................................
+Collaborateur/trice spécialisé/e ...............................................
+Collaborateur/trice spécialisé/e ...............................................
+400
+
+04
+03
+
+Classes
+14
+10
+04
+03
+
+DEP
+Service des étrangers
+Section de la main-d'œuvre étrangère
+
+Fonctions
+Chef/fe de la section main-d'œuvre étrangère .......................
+Collaborateur/trice administratif/ve ........................................
+Collaborateur/trice administratif/ve ........................................
+
 Classes
 08
 05
 02
+
+33
+
+152.511.10
+400
+415
+
+Département
+Service/entité
+Office/sous-entité
 
 DEP
 Service des étrangers
@@ -3678,6 +3687,11 @@ Collaborateur/trice administratif/ve .........................................
 Collaborateur/trice administratif/ve .........................................
 Collaborateur/trice administratif/ve .........................................
 Collaborateur/trice administratif/ve .........................................
+400
+416
+
+Département
+Service/entité
 
 Classes
 10
@@ -3686,15 +3700,6 @@ Classes
 04
 03
 02
-
-33
-
-152.511.10
-400
-416
-
-Département
-Service/entité
 
 DEP
 Service de l'asile et des réfugiés
@@ -3749,27 +3754,6 @@ Veilleur/euse ..................................................................
 Collaborateur/trice administratif/ve ........................................
 Aide de cuisine ......................................................................
 Collaborateur/trice administratif/ve ........................................
-400
-418
-
-Département
-Service/entité
-Office/sous-entité
-
-DEP
-Service de l'asile et des réfugiés
-Office de la procédure d'asile
-
-Fonctions
-Chef/fe d'office .......................................................................
-Responsable CVR et auditions ..............................................
-Collaborateur/trice scientifique ..............................................
-Collaborateur/trice spécialisé/e ..............................................
-Coordinateur/trice CVR et responsable auditions ..................
-Auditeur/trice ..........................................................................
-Collaborateur/trice administratif/ve ........................................
-Collaborateur/trice administratif/ve ........................................
-Collaborateur/trice spécialisé/e ..............................................
 
 34
 
@@ -3792,18 +3776,28 @@ Classes
 02
 02
 
-Classes
-12
-09
-08
-08
-07
-05
-04
-03
-03
-
 152.511.10
+400
+418
+
+Département
+Service/entité
+Office/sous-entité
+
+DEP
+Service de l'asile et des réfugiés
+Office de la procédure d'asile
+
+Fonctions
+Chef/fe d'office .......................................................................
+Responsable CVR et auditions ..............................................
+Collaborateur/trice scientifique ..............................................
+Collaborateur/trice spécialisé/e ..............................................
+Coordinateur/trice CVR et responsable auditions ..................
+Auditeur/trice ..........................................................................
+Collaborateur/trice administratif/ve ........................................
+Collaborateur/trice administratif/ve ........................................
+Collaborateur/trice spécialisé/e ..............................................
 400
 419
 
@@ -3837,40 +3831,8 @@ Département
 Service/entité
 Office/sous-entité
 
-DEP
-Service de la consommation
-Office de vérification en métrologie
-
-Fonctions
-Chef/fe d'office .......................................................................
-Vérificateur/trice en métrologie ..............................................
-400
-421
-
 Département
 Service/entité
-
-Département
-Service/entité
-
-Classes
-08
-05
-
-DEP
-Service de l'inspection et de la santé au travail
-
-Fonctions
-Chef/fe de service ...................................................................
-Médecin-inspecteur/trice du travail .........................................
-Hygiéniste-inspecteur/trice du travail ......................................
-Inspecteur/trice du travail ........................................................
-Inspecteur/trice spécialisé/e ...................................................
-Collaborateur/trice administratif/ve .........................................
-Laborantin/e ............................................................................
-Collaborateur/trice administratif/ve .........................................
-400
-422
 
 Classes
 16
@@ -3890,6 +3852,44 @@ Classes
 02
 02
 
+DEP
+Service de la consommation
+Office de vérification en métrologie
+
+Fonctions
+Chef/fe d'office .......................................................................
+Vérificateur/trice en métrologie ..............................................
+400
+421
+
+Classes
+12
+09
+08
+08
+07
+05
+04
+03
+03
+
+Classes
+08
+05
+
+DEP
+Service de l'inspection et de la santé au travail
+
+Fonctions
+Chef/fe de service ...................................................................
+Médecin-inspecteur/trice du travail .........................................
+Hygiéniste-inspecteur/trice du travail ......................................
+Inspecteur/trice du travail ........................................................
+Inspecteur/trice spécialisé/e ...................................................
+Collaborateur/trice administratif/ve .........................................
+Laborantin/e ............................................................................
+Collaborateur/trice administratif/ve .........................................
+
 Classes
 14
 12
@@ -3899,6 +3899,14 @@ Classes
 05
 05
 04
+35
+
+152.511.10
+400
+422
+
+Département
+Service/entité
 
 DEP
 Service de l'économie agricole
@@ -3914,21 +3922,6 @@ Collaborateur/trice scientifique ...............................................
 Inspecteur/trice SICL ..............................................................
 Collaborateur/trice technique ..................................................
 Collaborateur/trice administratif/ve .........................................
-
-Classes
-15
-11
-11
-09
-09
-08
-07
-06
-05
-04
-35
-
-152.511.10
 400
 423
 
@@ -3953,68 +3946,8 @@ Collaborateur/trice administratif/ve .........................................
 Département
 Service/entité
 
-DEP
-Service de la viticulture et station d'essais viticoles
-
-Fonctions
-Chef/fe de service ...................................................................
-Collaborateur/trice scientifique ...............................................
-Secrétaire ...............................................................................
-Chef/fe caviste ........................................................................
-Aide-caviste, concierge ...........................................................
-Collaborateur/trice administratif/ve .........................................
-400
-425
-
 Département
 Service/entité
-
-Département
-Service/entité
-
-Département
-Service/entité
-
-Classes
-12
-09
-04
-03
-01
-
-DEP
-Observatoire cantonal
-
-Fonctions
-Directeur/trice .........................................................................
-Chef/fe de groupe ...................................................................
-
-36
-
-Classes
-15
-10
-09
-08
-06
-05
-05
-05
-05
-04
-03
-
-DEP
-Service du commerce et des patentes
-
-Fonctions
-Chef/fe de service ...................................................................
-Adjoint/e au/à la chef/fe de service .........................................
-Collaborateur/trice administratif/ve .........................................
-Collaborateur/trice administratif/ve .........................................
-Collaborateur/trice administratif/ve .........................................
-400
-427
 
 Classes
 15
@@ -4039,8 +3972,8 @@ Laborantin/e médical/e, responsable de l'assur. qualité .........
 Secrétaire ...............................................................................
 Laborantin/e ............................................................................
 Collaborateur/trice administratif/ve .........................................
-400
-426
+
+36
 
 Classes
 12
@@ -4050,11 +3983,72 @@ Classes
 06
 04
 
+DEP
+Service de la viticulture et station d'essais viticoles
+
+Fonctions
+Chef/fe de service ...................................................................
+Collaborateur/trice scientifique ...............................................
+Secrétaire ...............................................................................
+Chef/fe caviste ........................................................................
+Aide-caviste, concierge ...........................................................
+Collaborateur/trice administratif/ve .........................................
+400
+425
+
 Classes
-16
-14
+15
+11
+11
+09
+09
+08
+07
+06
+05
+04
+
+Classes
+15
+10
+09
+08
+06
+05
+05
+05
+05
+04
+03
 
 152.511.10
+400
+426
+
+Département
+Service/entité
+
+DEP
+Service du commerce et des patentes
+
+Fonctions
+Chef/fe de service ...................................................................
+Adjoint/e au/à la chef/fe de service .........................................
+Collaborateur/trice administratif/ve .........................................
+Collaborateur/trice administratif/ve .........................................
+Collaborateur/trice administratif/ve .........................................
+400
+427
+
+Département
+Service/entité
+
+DEP
+Observatoire cantonal
+
+Fonctions
+Directeur/trice .........................................................................
+Chef/fe de groupe ...................................................................
 Directeur/trice adjoint/e scientifique ........................................
 Directeur/trice adjoint/e technique ..........................................
 Chef/fe de projet .....................................................................
@@ -4076,6 +4070,32 @@ Réorganisation de l'entité en cours.
 
 Département
 Service/entité
+
+Classes
+12
+09
+04
+03
+01
+
+Classes
+16
+14
+14
+14
+12
+11
+11
+10
+09
+08
+07
+06
+05
+05
+05
+04
+01
 
 DEP
 Caisse cantonale neuchâteloise de compensation
@@ -4099,34 +4119,6 @@ Calculateur/trice, chef/fe de groupe ........................................
 Calculateur/trice ......................................................................
 Collaborateur/trice administratif/ve .........................................
 Instructeur/trice .......................................................................
-Secrétaire ...............................................................................
-Collaborateur/trice administratif/ve .........................................
-Concierge ...............................................................................
-Collaborateur/trice administratif/ve .........................................
-Instructeur/trice .......................................................................
-Téléphoniste-réceptionniste ...................................................
-Collaborateur/trice administratif/ve .........................................
-400
-429
-
-Département
-Service/entité
-
-14
-14
-12
-11
-11
-10
-09
-08
-07
-06
-05
-05
-05
-04
-01
 
 Classes
 15
@@ -4147,13 +4139,21 @@ Classes
 04
 04
 04
-04
-03
-03
-02
-02
-02
-01
+37
+
+152.511.10
+Secrétaire ...............................................................................
+Collaborateur/trice administratif/ve .........................................
+Concierge ...............................................................................
+Collaborateur/trice administratif/ve .........................................
+Instructeur/trice .......................................................................
+Téléphoniste-réceptionniste ...................................................
+Collaborateur/trice administratif/ve .........................................
+400
+429
+
+Département
+Service/entité
 
 DEP
 Office de l'assurance invalidité
@@ -4163,15 +4163,6 @@ Directeur/trice d'office .......................................................
 Adjoint/e de direction ..............................................................
 Juriste .....................................................................................
 Chef/fe de groupe ...................................................................
-
-Classes
-14
-12
-11
-10
-37
-
-152.511.10
 Médecin ..................................................................................
 Chef/fe de groupe ...................................................................
 Conseiller/ère OP ...................................................................
@@ -4188,6 +4179,23 @@ Collaborateur/trice administratif/ve .........................................
 
 Département
 Service/entité
+
+Classes
+14
+12
+11
+10
+10
+09
+09
+08
+08
+07
+06
+05
+04
+03
+02
 
 DEP
 Caisse cantonale neuchâteloise d'assurancechômage
@@ -4211,33 +4219,16 @@ Collaborateur/trice administratif/ve .........................................
 Collaborateur/trice administratif/ve .........................................
 Collaborateur/trice technique ..................................................
 Opérateur/trice de saisie ........................................................
-400
-431
 
-Département
-Service/entité
-
-Département
-Service/entité
-
-Classes
-14
-11
-06
-06
-05
-04
-
-DIPAC
-Secrétariat général
-
-Fonctions
-Secrétaire général/e ...............................................................
-Adjoint/e au/à la secrétaire général/e .....................................
-Juriste de département ...........................................................
-Collaborateur/trice scientifique ...............................................
-Administrateur/trice CCR ........................................................
 38
+
+04
+03
+03
+02
+02
+02
+01
 
 Classes
 14
@@ -4258,6 +4249,13 @@ Classes
 02
 01
 01
+
+152.511.10
+400
+431
+
+Département
+Service/entité
 
 DEP
 Site de Cernier
@@ -4272,26 +4270,18 @@ Collaborateur/trice administratif/ve .........................................
 500
 501
 
-10
-09
-09
-08
-08
-07
-06
-05
-04
-03
-02
+Département
+Service/entité
 
-Classes
-16
-12
-12
-09
-07
+DIPAC
+Secrétariat général
 
-152.511.10
+Fonctions
+Secrétaire général/e ...............................................................
+Adjoint/e au/à la secrétaire général/e .....................................
+Juriste de département ...........................................................
+Collaborateur/trice scientifique ...............................................
+Administrateur/trice CCR ........................................................
 Secrétaire ...............................................................................
 Secrétaire ...............................................................................
 Collaborateur/trice administratif/ve .........................................
@@ -4302,6 +4292,20 @@ Collaborateur/trice administratif/ve .........................................
 Département
 Service/entité
 Office/sous-entité
+
+Département
+Service/entité
+
+Classes
+16
+12
+12
+09
+07
+06
+05
+04
+03
 
 DIPAC
 Secrétariat général
@@ -4328,15 +4332,15 @@ Collaborateur/trice administratif/ve .........................................
 500
 503
 
-Département
-Service/entité
+Classes
+14
+11
+06
+06
+05
+04
 
-Département
-Service/entité
-
-Département
-Service/entité
-
+Classes
 13
 10
 09
@@ -4353,14 +4357,31 @@ Service/entité
 03
 02
 
+DIPAC
+Service de l'enseignement obligatoire
+
+Fonctions
+Chef/fe de service ...................................................................
+Adjoint/e au/à la chef/fe de service .........................................
+Inspecteur/trice d'écoles .........................................................
+Assistant/e d'inspection scolaire .............................................
+
 Classes
 15
 12
 12
 09
-07
-05
-04
+39
+
+152.511.10
+Responsable finances et informatique ...................................
+Secrétaire ...............................................................................
+Collaborateur/trice administratif/ve .........................................
+500
+504
+
+Département
+Service/entité
 
 DIPAC
 Service de la formation universitaire
@@ -4374,111 +4395,14 @@ Collaborateur/trice administratif/ve .........................................
 500
 505
 
-Classes
-
-DIPAC
-Service de l'enseignement obligatoire
-
-Fonctions
-Chef/fe de service ...................................................................
-Adjoint/e au/à la chef/fe de service .........................................
-Inspecteur/trice d'écoles .........................................................
-Assistant/e d'inspection scolaire .............................................
-Responsable finances et informatique ...................................
-Secrétaire ...............................................................................
-Collaborateur/trice administratif/ve .........................................
-500
-504
-
-06
-05
-04
-03
-
-Classes
-16
-12
-06
-04
-02
-
-DIPAC
-Lycée Denis-de-Rougemont, Neuchâtel
-
-Fonctions
-Secrétaire ...............................................................................
-Technicien/ne .........................................................................
-
-Classes
-08
-06
-39
-
-152.511.10
-Collaborateur/trice administratif/ve .........................................
-Préparateur/trice en biologie ..................................................
-Préparateur/trice en chimie ....................................................
-Collaborateur/trice administratif/ve .........................................
-500
-506
-
-Département
-Service/entité
-
-DIPAC
-Lycée Blaise-Cendrars, La Chaux-de-Fonds
-
-Fonctions
-Secrétaire ...............................................................................
-Collaborateur/trice administratif/ve .........................................
-Médiathécaire .........................................................................
-Laborantin/e en biologie .........................................................
-Laborantin/e en chimie ...........................................................
-Collaborateur/trice administratif/ve .........................................
-Préparateur/trice .....................................................................
-500
-507
-
 Département
 Service/entité
 
 Département
 Service/entité
 
-Classes
-16
-12
-10
-10
-07
-07
-06
-05
-04
-03
-
-DIPAC
-Haute école neuchâteloise
-
-Fonctions
-Responsable financier/ère et administratif/ve de la HEN .......
-Administrateur/trice réseau .....................................................
-Administrateur/trice système ..................................................
-Responsable administratif/ve .................................................
-Secrétaire ...............................................................................
-Secrétaire ...............................................................................
-Secrétaire ...............................................................................
-Bibliothécaire ..........................................................................
-Médiathécaire .........................................................................
-Collaborateur/trice administratif/ve .........................................
-Préparateur/trice département E ............................................
-Préparateur/trice département M ............................................
-Préparateur/trice département MT ..........................................
-Collaborateur/trice administratif/ve .........................................
-Collaborateur/trice administratif/ve .........................................
-Employé/e de maison .............................................................
-
-40
+Département
+Service/entité
 
 Classes
 07
@@ -4504,33 +4428,94 @@ Secrétaire ....................................................................
 Collaborateur/trice administratif/ve .........................................
 Collaborateur/trice administratif/ve .........................................
 Collaborateur/trice administratif/ve .........................................
-500
-508
 
+40
+
+Classes
+08
+06
 04
 04
 04
 03
 
+DIPAC
+Lycée Blaise-Cendrars, La Chaux-de-Fonds
+
+Fonctions
+Secrétaire ...............................................................................
+Collaborateur/trice administratif/ve .........................................
+Médiathécaire .........................................................................
+Laborantin/e en biologie .........................................................
+Laborantin/e en chimie ...........................................................
+Collaborateur/trice administratif/ve .........................................
+Préparateur/trice .....................................................................
+500
+507
+
 Classes
-13
-08
-08
-08
-08
+16
+12
+06
+04
+02
+
+DIPAC
+Lycée Denis-de-Rougemont, Neuchâtel
+
+Fonctions
+Secrétaire ...............................................................................
+Technicien/ne .........................................................................
+Collaborateur/trice administratif/ve .........................................
+Préparateur/trice en biologie ..................................................
+Préparateur/trice en chimie ....................................................
+Collaborateur/trice administratif/ve .........................................
+500
+506
+
+07
+05
+04
+
+Classes
+16
+12
+10
+10
+07
 07
 06
 05
-05
-04
-04
-04
 04
 03
-02
-02
 
 152.511.10
+500
+508
+
+Département
+Service/entité
+
+DIPAC
+Haute école neuchâteloise
+
+Fonctions
+Responsable financier/ère et administratif/ve de la HEN .......
+Administrateur/trice réseau .....................................................
+Administrateur/trice système ..................................................
+Responsable administratif/ve .................................................
+Secrétaire ...............................................................................
+Secrétaire ...............................................................................
+Secrétaire ...............................................................................
+Bibliothécaire ..........................................................................
+Médiathécaire .........................................................................
+Collaborateur/trice administratif/ve .........................................
+Préparateur/trice département E ............................................
+Préparateur/trice département M ............................................
+Préparateur/trice département MT ..........................................
+Collaborateur/trice administratif/ve .........................................
+Collaborateur/trice administratif/ve .........................................
+Employé/e de maison .............................................................
 500
 509
 
@@ -4557,17 +4542,6 @@ Employé/e de cafétéria ......................................................
 Département
 Service/entité
 
-DIPAC
-Centre Pierre-Coullery
-
-Fonctions
-Bibliothécaire documentaliste .................................................
-Intendant/e ..............................................................................
-Responsable du secrétariat ....................................................
-Secrétaire comptable ..............................................................
-Collaborateur/trice administratif/ve .........................................
-Employé/e de maison .............................................................
-500
 511
 
 Département
@@ -4583,6 +4557,36 @@ Classes
 04
 04
 03
+02
+
+DIPAC
+Centre Pierre-Coullery
+
+Fonctions
+Bibliothécaire documentaliste .................................................
+Intendant/e ..............................................................................
+Responsable du secrétariat ....................................................
+Secrétaire comptable ..............................................................
+Collaborateur/trice administratif/ve .........................................
+Employé/e de maison .............................................................
+500
+
+Classes
+13
+08
+08
+08
+08
+07
+06
+05
+05
+04
+04
+04
+04
+03
+02
 02
 
 Classes
@@ -4602,6 +4606,15 @@ Secrétaire général/e ........................................................
 Directeur/trice administratif/ve ................................................
 Collaborateur/trice personnel/le du/de la recteur/trice ............
 Responsable de la communication .........................................
+
+Classes
+16
+15
+12
+12
+41
+
+152.511.10
 Responsable du service académique .....................................
 Chef/fe du service juridique ....................................................
 Ingénieur/e de sécurité ...........................................................
@@ -4623,35 +4636,6 @@ Assistant/e de direction et responsable du secrétariat du
 rectorat ...................................................................................
 Responsable du secrétariat général .......................................
 Editeur/trice de pages Web ....................................................
-
-Classes
-16
-15
-12
-12
-12
-11
-11
-10
-10
-10
-10
-10
-09
-09
-09
-09
-09
-09
-09
-08
-08
-07
-07
-06
-41
-
-152.511.10
 Responsable relations internationales ....................................
 Secrétaire ...............................................................................
 Adjoint/e au/à la responsable des ressources humaines .......
@@ -4674,6 +4658,25 @@ Département
 Service/entité
 Office/sous-entité
 
+07
+07
+06
+06
+06
+05
+05
+05
+05
+04
+04
+04
+04
+03
+03
+02
+02
+01
+
 DIPAC
 Université
 SITEL
@@ -4692,15 +4695,26 @@ Chef de projet informatique I ..................................................
 Ingénieur/e de développement ...............................................
 Administrateur/trice d'exploitation ...........................................
 Assistant/e de direction ..........................................................
-Technicien/ne en informatique ................................................
-Technicien/ne d'exploitation réseaux ......................................
-Assistant/e en téléphonie/Réceptionniste Unimail ..................
-500
-513
 
-Département
-Service/entité
-Office/sous-entité
+42
+
+12
+11
+11
+10
+10
+10
+10
+10
+09
+09
+09
+09
+09
+09
+09
+08
+08
 
 Classes
 16
@@ -4716,9 +4730,17 @@ Classes
 08
 07
 07
-06
-05
-04
+
+152.511.10
+Technicien/ne en informatique ................................................
+Technicien/ne d'exploitation réseaux ......................................
+Assistant/e en téléphonie/Réceptionniste Unimail ..................
+500
+513
+
+Département
+Service/entité
+Office/sous-entité
 
 DIPAC
 Université
@@ -4731,24 +4753,18 @@ Horticulteur/trice .............................................................
 Horticulteur/trice .....................................................................
 Secrétaire ...............................................................................
 Technicien/ne horticulteur/trice ...............................................
+500
+514
 
-42
+Département
+Service/entité
+Office/sous-entité
 
-06
-06
-05
-05
-05
-05
-04
-04
-04
-04
-03
-03
-02
-02
-01
+515
+
+Département
+Service/entité
+Office/sous-entité
 
 Classes
 14
@@ -4757,14 +4773,6 @@ Classes
 05
 05
 05
-
-152.511.10
-500
-514
-
-Département
-Service/entité
-Office/sous-entité
 
 DIPAC
 Université
@@ -4780,11 +4788,20 @@ Collaborateur/trice administratif/ve .........................................
 Secrétaire ...............................................................................
 Collaborateur/trice administratif/ve .........................................
 500
-515
 
-Département
-Service/entité
-Office/sous-entité
+06
+05
+04
+
+Classes
+08
+08
+05
+05
+05
+04
+04
+01
 
 DIPAC
 Université
@@ -4812,25 +4829,6 @@ Secrétaire ....................................................................
 Collaborateur/trice administratif/ve .........................................
 Laborantin/e en biologie .........................................................
 Laborantin/e médical/e ...........................................................
-Préparateur/trice .....................................................................
-Secrétaire ...............................................................................
-Gardien/ne d'animaux .............................................................
-500
-516
-
-Département
-Service/entité
-Office/sous-entité
-
-Classes
-08
-08
-05
-05
-05
-04
-04
-01
 
 Classes
 08
@@ -4854,9 +4852,18 @@ Classes
 03
 03
 03
-03
-03
-02
+43
+
+152.511.10
+Préparateur/trice .....................................................................
+Secrétaire ...............................................................................
+Gardien/ne d'animaux .............................................................
+500
+516
+
+Département
+Service/entité
+Office/sous-entité
 
 DIPAC
 Université
@@ -4870,18 +4877,6 @@ Administrateur/trice système ..................................................
 Electronicien/ne-informaticien/ne ...........................................
 Assistant/e de direction ..........................................................
 Technicien/ne informaticien/ne ...............................................
-
-Classes
-12
-11
-10
-07
-07
-06
-06
-43
-
-152.511.10
 Mécanicien/ne ........................................................................
 Secrétaire ...............................................................................
 Collaborateur/trice administratif/ve .........................................
@@ -4892,61 +4887,11 @@ Département
 Service/entité
 Office/sous-entité
 
-DIPAC
-Université
-Institut de physique
-
-Fonctions
-Administrateur/trice de l'Institut de physique ..........................
-Chef/fe technique ...................................................................
-Collaborateur/trice technique ..................................................
-Collaborateur/trice technique ..................................................
-Collaborateur/trice technique ..................................................
-Technicien/ne d'exploitation ...................................................
-Technicien/ne constructeur/trice..............................................
-Laborantin/e ............................................................................
-Préparateur/trice .....................................................................
-Technicien/ne constructeur/trice .............................................
-Mécanicien/ne de précision ....................................................
-Monteur/euse en app. électroniques ......................................
-Secrétaire ...............................................................................
-Secrétaire commission de recherche .....................................
-Secrétaire ...............................................................................
-Secrétaire réceptionniste ........................................................
-500
 518
 
 Département
 Service/entité
 Office/sous-entité
-
-519
-
-Département
-Service/entité
-Office/sous-entité
-
-Classes
-08
-06
-04
-04
-
-DIPAC
-Université
-Faculté des sciences économiques et sociales
-
-Fonctions
-Assistant/e de direction ..........................................................
-Secrétaire de faculté ...............................................................
-Analyste-programmeur/euse / technicien/ne ..........................
-Secrétaire ...............................................................................
-Collaborateur/trice administratif/ve .........................................
-Secrétaire ...............................................................................
-Collaborateur/trice administratif/ve .........................................
-Collaborateur/trice administratif/ve .........................................
-
-44
 
 Classes
 10
@@ -4975,23 +4920,75 @@ Secrétaire de faculté ........................................................
 Analyste-programmeur/euse / technicien/ne ..........................
 Collaborateur/trice administratif/ve .........................................
 Secrétaire ...............................................................................
-500
 
+44
+
+Classes
+12
+11
+10
+07
+07
+06
+06
 04
 04
 03
+
+DIPAC
+Université
+Institut de physique
+
+Fonctions
+Administrateur/trice de l'Institut de physique ..........................
+Chef/fe technique ...................................................................
+Collaborateur/trice technique ..................................................
+Collaborateur/trice technique ..................................................
+Collaborateur/trice technique ..................................................
+Technicien/ne d'exploitation ...................................................
+Technicien/ne constructeur/trice..............................................
+Laborantin/e ............................................................................
+Préparateur/trice .....................................................................
+Technicien/ne constructeur/trice .............................................
+Mécanicien/ne de précision ....................................................
+Monteur/euse en app. électroniques ......................................
+Secrétaire ...............................................................................
+Secrétaire commission de recherche .....................................
+Secrétaire ...............................................................................
+Secrétaire réceptionniste ........................................................
+500
+
+03
+03
+02
 
 Classes
 08
-08
 06
-05
 04
 04
-03
-01
 
 152.511.10
+500
+519
+
+Département
+Service/entité
+Office/sous-entité
+
+DIPAC
+Université
+Faculté des sciences économiques et sociales
+
+Fonctions
+Assistant/e de direction ..........................................................
+Secrétaire de faculté ...............................................................
+Analyste-programmeur/euse / technicien/ne ..........................
+Secrétaire ...............................................................................
+Collaborateur/trice administratif/ve .........................................
+Secrétaire ...............................................................................
+Collaborateur/trice administratif/ve .........................................
+Collaborateur/trice administratif/ve .........................................
 500
 520
 
@@ -5013,21 +5010,6 @@ Département
 Service/entité
 Office/sous-entité
 
-DIPAC
-Université
-Service des bibliothèques de l'Université
-
-Fonctions
-Chef/fe du service des bibliothèques de l'université ...............
-Bibliothécaire responsable .....................................................
-Bibliothécaire responsable .....................................................
-Bibliothécaire responsable .....................................................
-Bibliothécaire ..........................................................................
-Collaborateur/trice administratif/ve .........................................
-Aide en bibliothèque ...............................................................
-500
-522
-
 Département
 Service/entité
 
@@ -5036,45 +5018,6 @@ Service/entité
 Département
 Service/entité
 Office/sous-entité
-
-524
-
-Département
-Service/entité
-Office/sous-entité
-
-525
-
-Département
-Service/entité
-Office/sous-entité
-
-Classes
-11
-05
-
-DIPAC
-Service de la jeunesse
-Office des bourses
-
-Fonctions
-Chef/fe de l'office des bourses ...............................................
-Collaborateur/trice administratif/ve .........................................
-500
-
-Classes
-15
-11
-05
-
-DIPAC
-Service de la jeunesse
-Office de la petite enfance
-
-Fonctions
-Chef/fe de l'office de la petite enfance ....................................
-Secrétaire ...............................................................................
-500
 
 Classes
 11
@@ -5098,9 +5041,71 @@ Classes
 07
 05
 
+DIPAC
+Université
+Service des bibliothèques de l'Université
+
+Fonctions
+Chef/fe du service des bibliothèques de l'université ...............
+Bibliothécaire responsable .....................................................
+Bibliothécaire responsable .....................................................
+Bibliothécaire responsable .....................................................
+Bibliothécaire ..........................................................................
+Collaborateur/trice administratif/ve .........................................
+Aide en bibliothèque ...............................................................
+500
+522
+
 Classes
-09
+08
+08
+06
+05
 04
+04
+03
+01
+
+Classes
+15
+11
+05
+
+DIPAC
+Service de la jeunesse
+Office de la petite enfance
+
+Fonctions
+Chef/fe de l'office de la petite enfance ....................................
+Secrétaire ...............................................................................
+
+Classes
+11
+05
+
+45
+
+152.511.10
+500
+524
+
+Département
+Service/entité
+Office/sous-entité
+
+DIPAC
+Service de la jeunesse
+Office des bourses
+
+Fonctions
+Chef/fe de l'office des bourses ...............................................
+Collaborateur/trice administratif/ve .........................................
+500
+525
+
+Département
+Service/entité
+Office/sous-entité
 
 DIPAC
 Service de la jeunesse
@@ -5112,16 +5117,6 @@ Chef/fe d'office ...............................................................
 Documentaliste cantonal/e .....................................................
 Administrateur/trice .................................................................
 Collaborateur/trice administratif/ve .........................................
-
-Classes
-14
-09
-06
-03
-
-45
-
-152.511.10
 500
 526
 
@@ -5129,23 +5124,41 @@ Département
 Service/entité
 Office/sous-entité
 
-DIPAC
-Service de la jeunesse
-Office régional d'orientation scolaire et
-professionnelle du Littoral neuchâtelois
-
-Fonctions
-Chef/fe d'office ........................................................................
-Psychologue-conseiller/ère ....................................................
-Documentaliste-informateur/trice ............................................
-Secrétaire ...............................................................................
-Collaborateur/trice administratif/ve .........................................
-500
 527
 
 Département
 Service/entité
 Office/sous-entité
+
+528
+
+Département
+Service/entité
+Office/sous-entité
+
+Classes
+13
+09
+07
+05
+03
+
+DIPAC
+Service de la jeunesse
+Centre de bilan et de préparation à la validation
+des acquis
+
+Fonctions
+Secrétaire ...............................................................................
+
+46
+
+Classes
+13
+09
+07
+05
+03
 
 DIPAC
 Service de la jeunesse
@@ -5159,20 +5172,40 @@ Documentaliste-informateur/trice ............................................
 Secrétaire ...............................................................................
 Collaborateur/trice administratif/ve .........................................
 500
-528
 
-Département
-Service/entité
-Office/sous-entité
+Classes
+14
+09
+06
+03
 
+DIPAC
+Service de la jeunesse
+Office régional d'orientation scolaire et
+professionnelle du Littoral neuchâtelois
+
+Fonctions
+Chef/fe d'office ........................................................................
+Psychologue-conseiller/ère ....................................................
+Documentaliste-informateur/trice ............................................
+Secrétaire ...............................................................................
+Collaborateur/trice administratif/ve .........................................
+500
+
+Classes
+09
+04
+
+Classes
+04
+
+152.511.10
+500
 529
 
 Département
 Service/entité
 Office/sous-entité
-
-Classes
-04
 
 DIPAC
 Service de la jeunesse
@@ -5193,49 +5226,6 @@ Psychologue ....................................................................
 Secrétaire comptable ..............................................................
 Collaborateur/trice administratif/ve .........................................
 Secrétaire ...............................................................................
-
-46
-
-Classes
-13
-09
-07
-05
-03
-
-DIPAC
-Service de la jeunesse
-Centre de bilan et de préparation à la validation
-des acquis
-
-Fonctions
-Secrétaire ...............................................................................
-500
-
-Classes
-13
-09
-07
-05
-03
-
-Classes
-14
-14
-13
-13
-11
-11
-11
-10
-09
-09
-09
-05
-04
-04
-
-152.511.10
 500
 530
 
@@ -5256,6 +5246,12 @@ Département
 Service/entité
 Office/sous-entité
 
+Département
+Service/entité
+
+Classes
+08
+
 DIPAC
 Service de la jeunesse
 Service des sports
@@ -5271,60 +5267,21 @@ Gestionnaire base de données ...............................................
 500
 532
 
-Département
-Service/entité
-
-533
-
-Département
-Service/entité
-Office/sous-entité
-
-534
-
-Département
-Service/entité
-Office/sous-entité
-
-535
-
-Département
-Service/entité
-Office/sous-entité
-
 Classes
-05
-05
+14
+14
+13
+13
+11
+11
+11
+10
+09
+09
+09
 05
 04
-03
-
-DIPAC
-Service des affaires culturelles
-Conservatoire de musique de La Chaux-de-Fonds
-
-Fonctions
-Bibliothécaire ..........................................................................
-Secrétaire ...............................................................................
-Collaborateur/trice administratif/ve .........................................
-500
-
-Classes
-15
-12
-05
-
-DIPAC
-Service des affaires culturelles
-Conservatoire de musique de Neuchâtel
-
-Fonctions
-Bibliothécaire ..........................................................................
-Responsable de la comptabilité ..............................................
-Secrétaire ...............................................................................
-Collaborateur/trice administratif/ve .........................................
-Collaborateur/trice administratif/ve .........................................
-500
+04
 
 Classes
 14
@@ -5342,15 +5299,48 @@ Fonctions
 Chef/fe du service des affaires culturelles ..............................
 Adjoint/e au/à la chef/fe de service .........................................
 Secrétaire ...............................................................................
+
+Classes
+15
+12
+05
+
+47
+
+152.511.10
 500
+533
 
-Classes
-08
+Département
+Service/entité
+Office/sous-entité
 
-Classes
-05
-05
-04
+DIPAC
+Service des affaires culturelles
+Conservatoire de musique neuchâtelois17)
+
+Fonctions
+Administrateur ........................................................................
+Bibliothécaire ..........................................................................
+Responsable de la comptabilité ..............................................
+Secrétaire ...............................................................................
+Collaborateur/trice administratif/ve .........................................
+Collaborateur/trice administratif/ve .........................................
+500
+534
+500
+535
+
+Département
+Service/entité
+Office/sous-entité
+Département
+Service/entité
+Office/sous-entité
+
+DIPAC
+Service des affaires culturelles
+18)
 
 DIPAC
 Service des affaires culturelles
@@ -5361,15 +5351,6 @@ Chef/fe de service .............................................................
 Architecte ................................................................................
 Technicien/ne .........................................................................
 Archéologue médiéviste .........................................................
-
-Classes
-14
-08
-08
-07
-47
-
-152.511.10
 Historien/ne des monuments ..................................................
 Technicien/ne en archéologie .................................................
 Bibliothécaire ..........................................................................
@@ -5380,6 +5361,20 @@ Collaborateur/trice administratif/ve .........................................
 Département
 Service/entité
 Office/sous-entité
+
+18)
+
+48
+
+Classes
+14
+08
+08
+07
+07
+06
+04
+04
 
 DIPAC
 Service des affaires culturelles
@@ -5403,12 +5398,16 @@ Aide archiviste ................................................................
 Caissier/ère vendeur/euse ......................................................
 Conservateur/trice-restaurateur/trice ......................................
 Guide ......................................................................................
-500
-537
 
-Département
-Service/entité
-Office/sous-entité
+17)
+
+Classes
+09
+05
+05
+05
+04
+03
 
 Classes
 15
@@ -5429,6 +5428,17 @@ Classes
 03
 03
 
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97) avec effet rétroactif au 27 août 2007
+Abrogé par A du 19 décembre 2007 (FO 2007 N° 97) avec effet rétroactif au 27 août 2007
+
+152.511.10
+500
+537
+
+Département
+Service/entité
+Office/sous-entité
+
 DIPAC
 Service des affaires culturelles
 Service des archives de l'Etat
@@ -5441,13 +5451,6 @@ Documentaliste .................................................................
 Bibliothécaire ..........................................................................
 Collaborateur/trice administratif/ve .........................................
 
-48
-
-07
-06
-04
-04
-
 Classes
 13
 10
@@ -5455,3 +5458,5 @@ Classes
 05
 04
 03
+
+49
