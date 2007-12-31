@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "131.1"
 title: "Gesetz über das Gemeindewesen"
 lang: "de"
-version: "2007-08-20"
-source: "https://www.lexfind.ch/tolv/126161/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/126169/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22579"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gemeindegesetz
 Gesetz
 über das Gemeindewesen
 (Gemeindegesetz)
-(vom 6. Juni 1926)1, 2
+(vom 6. Juni 1926)1
 Erster Titel: Gemeindeeinteilung und Gemeindeaufgaben
 § 1. 1 Die Gemeinden werden eingeteilt in politische Gemeinden, A. Gemeindeevangelisch-reformierte Kirchgemeinden, römisch-katholische Kirch- einteilung
 gemeinden, Primarschulgemeinden und Schulgemeinden der Oberstufe.
@@ -48,7 +48,7 @@ zugeteilt werden soll.
 der Gemeindeeinteilung oder wird durch sie die Zahl der Gemeinden
 vermehrt, so erfolgt sie durch Gesetz.
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 1
 
@@ -137,7 +137,7 @@ dahin zurückkehren und dieses Entscheidungsrecht innerhalb Jahresfrist vom Tage
 2 Auswärts wohnende Bürger, deren Bürgergemeinde gänzlich unter andere Gemeinden aufgeteilt wird, haben das Recht, zu erklären,
 welcher dieser Gemeinden sie angehören wollen. Machen sie von
 diesem Recht keinen Gebrauch, so entscheidet der Regierungsrat.
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 3
 
@@ -234,7 +234,7 @@ aufheben. Ebenso sind die Oberbehörden befugt, ihre Genehmigung
 zu widerrufen, sofern sich Übelstände zeigen, insbesondere wenn die
 Zivilgemeinden die ihnen übertragenen Aufgaben nicht in angemessener Weise erfüllen oder wenn sie ungebührlich belastet werden.
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 5
 
@@ -305,7 +305,7 @@ Erwerbsverhältnissen des Eingebürgerten. Der Regierungsrat erlässt
 Bestimmungen über die Höhe der Gebühren für den Erwerb des
 Kantonsbürgerrechts und die Höchstbeträge der Einkaufsgebühren
 derjenigen Bürgerrechtsbewerber, zu deren Aufnahme die Gemeinde
-verpflichtet ist.3 Er kann die Gebühren nach der Dauer der Niederlassung oder aus andern Gründen abstufen oder erlassen.
+verpflichtet ist.2 Er kann die Gebühren nach der Dauer der Niederlassung oder aus andern Gründen abstufen oder erlassen.
 3 Die Höhe der Einkaufsgebühren aller übrigen Bürgerrechtsbewerber wird von der Gemeinde festgesetzt.
 § 25. Kantonsbürger und Bürger anderer Kantone, die als solche 2. Erlass der
 ununterbrochen während mindestens zehn Jahren in der Gemeinde Einkaufsgebühr
@@ -330,7 +330,7 @@ dem Gemeinderat zurückgegeben werden.
 wenn die Zurückhaltung der Ausweisschriften bundesrechtlich zulässig
 oder von den Untersuchungsbehörden oder Gerichten angeordnet ist.
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 7
 
@@ -376,7 +376,7 @@ F. Verfahren
 
 § 31. Das Verfahren bei der Erteilung des Gemeinde- und
 Kantonsbürgerrechtes und bei der Entlassung daraus wird durch eine
-Verordnung des Regierungsrates3 geregelt.
+Verordnung des Regierungsrates2 geregelt.
 
 8
 
@@ -415,7 +415,7 @@ anderen schweizerischen Gemeinde niederlassen, einen Heimatschein der Schriften
 aus. Wer ausserhalb der Niederlassungsgemeinde Aufenthalt nimmt,
 erhält von dieser einen Heimatausweis.
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 9
 
@@ -439,17 +439,15 @@ Personendaten8 es zulässt.
 Rechte der
 Privatpersonen
 
-§ 39.3 Die Auskunftserteilung an Private und die Schutzrechte
-der Betroffenen richten sich nach dem Datenschutzgesetz8.
+§ 39. Die Auskunftserteilung an Private und die Schutzrechte der
+Betroffenen richten sich nach dem Datenschutzgesetz8.
 
 Rechte
-der Kirchen
-und andern
-religiösen
+der religiösen
 Gemeinschaften
 
-§ 39 a.29 1 Staatlich anerkannte Kirchen erhalten aus dem Einwohnerregister der Niederlassungsgemeinde die Mitteilungen, deren
-sie zur Erfassung ihrer Mitglieder bedürfen.
+§ 39 a. 1 Das Recht der von der Verfassung anerkannten kirchlichen Körperschaften beziehungsweise der von der Verfassung anerkannten jüdischen Gemeinden auf Angaben aus dem Einwohnerregister richtet sich nach § 15 des Kirchengesetzes4 beziehungsweise § 7 des
+Gesetzes über die anerkannten jüdischen Gemeinden5.65
 2 Der Regierungsrat kann andern religiösen Gemeinschaften
 christlicher oder jüdischer Zugehörigkeit das gleiche Recht einräumen, wenn sie
 1. entweder im Kanton mehr als 3000 Mitglieder zählen und in der
@@ -490,7 +488,7 @@ dienen;
 6.26 langfristige Verbindlichkeiten gegenüber Dritten;
 7. Eingehung von Bürgschaften und Leistung von Kautionen.
 4 Für die Gemeindewahlen bleiben die Vorschriften des Gesetzes
-über die politischen Rechte4, 55 vorbehalten.
+über die politischen Rechte3, 55 vorbehalten.
 § 42. Die Gemeindeversammlung tritt zusammen:
 1. auf Anordnung der Gemeindevorsteherschaft;
 2. infolge vorher beschlossener Vertagung;
@@ -506,7 +504,7 @@ Akten sind den Stimmberechtigten zwei Wochen vor der Versammlung zur Einsicht au
 2 Die Gemeindeversammlung soll zeitlich so angesetzt werden,
 dass der Besuch dem grössten Teil der Stimmberechtigten möglich ist
 und dass sie nicht mit dem Sonntag-Vormittagsgottesdienst zusammenfällt.
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 11
 
@@ -600,7 +598,7 @@ Antrag verbleibt. Über diesen wird gemäss Absatz 4 abgestimmt.
 4 Ein Antrag gilt als angenommen, wenn er mehr zustimmende als
 ablehnende Stimmen auf sich vereinigt.
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 13
 
@@ -701,7 +699,7 @@ den Antrag mündlich in der Versammlung.
 4 Die Gemeindevorsteherschaft kann der Versammlung einen Gegenvorschlag in der Form des ausgearbeiteten Entwurfes unterbreiten.
 5 Der Initiant oder die Mehrheit der Mitglieder des Initiativkomitees können die Initiative bis zum Beschluss der Gemeindeversammlung über das Initiativbegehren zurückziehen.
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 15
 
@@ -721,8 +719,9 @@ Gegenstand der Gemeindeverwaltung von allgemeinem Interesse eine
 Anfrage an die Gemeindevorsteherschaft zu richten.
 2 Die Anfragen sind spätestens zehn Arbeitstage vor der Gemeindeversammlung der Gemeindevorsteherschaft schriftlich einzureichen.
 3 Die Gemeindevorsteherschaft beantwortet die Anfrage in der
-Gemeindeversammlung. Eine Beratung und Beschlussfassung über
-die Antwort findet nicht statt.
+Gemeindeversammlung. Sie teilt ihre Antwort dem Stimmberechtigten spätestens zu Beginn der Gemeindeversammlung schriftlich mit.64
+4 Der Stimmberechtigte hat das Recht auf eine kurze Stellungnahme. Eine Beratung und Beschlussfassung über die Antwort findet
+nicht statt.63
 §§ 52 und 53.56
 
 K. Protokoll
@@ -750,7 +749,6 @@ I. Organisation
 § 56. Die Gemeindeordnung kann die Besorgung von Verwaltungszweigen besonderen Kommissionen mit selbständigen Verwaltungsbefugnissen übertragen. In solchen Kommissionen führt ein Mitglied der Gemeindevorsteherschaft von Amtes wegen den Vorsitz.
 Ihre Anträge gehen, soweit die Gemeindeversammlung sie zu behandeln hat, an die Gemeindevorsteherschaft, die sie mit ihrem Antrag
 weiterleitet.
-
 16
 
 Gemeindegesetz
@@ -780,7 +778,7 @@ der Behörde übertragen werden.
 Übernahme der Gutsverwaltung und die Mitglieder des Gemeinderates können nicht zur Übernahme der Gemeindeschreiberstelle verpflichtet werden.
 § 60. 1 Für die Wählbarkeit in Gemeindebehörden und Gemeinde- 6. Wählbarkeit,
 ämter, für Amtsdauer und Amtszwang sowie für Wahlablehnung, Ent- Amtszwang und
-lassung und Rücktritt gilt das Gesetz über die politischen Rechte4, 55. Amtsdauer
+lassung und Rücktritt gilt das Gesetz über die politischen Rechte3, 55. Amtsdauer
 2 Gemeindebehörden, die nur zur Besorgung einzelner Geschäfte
 gewählt worden sind, lösen sich auf, sobald sie ihre Aufgabe erfüllt
 haben.
@@ -790,7 +788,7 @@ Gemeindebeamten in ihre Aufgaben eingeführt werden.
 oder seines Vertreters, des neuen Beamten und eines Vertreters der
 Gemeindevorsteherschaft. Erfolgt ein Wechsel im Amt des Gemeindeschreibers oder des leitenden Beamten für den Gemeindehaushalt,
 wirkt auch ein Vertreter des Bezirksrats mit.26
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 17
 
@@ -888,7 +886,7 @@ besondere Protokolle führen.26
 Sitzung und über die in der Zwischenzeit getroffenen Präsidialverfügungen und Zirkularbeschlüsse zum Zwecke der Genehmigung verlesen oder aufgelegt.
 3 . . .23
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 19
 
@@ -983,7 +981,7 @@ miteinander vereinigt, so wird nur eine Schulpflege gewählt.
 3 Wo die Schulgemeinde mit der politischen Gemeinde verschmolzen ist, bestellt die politische Gemeinde eine Schulpflege, der ein vom
 Gemeinderat bezeichnetes Mitglied des Gemeinderates von Amtes
 wegen angehören muss.
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 21
 
@@ -1067,7 +1065,7 @@ wohner zählen, können durch die Gemeindeordnung im Rahmen der Gemeinden
 folgenden Bestimmungen die Gemeindeversammlung aufheben und
 deren Befugnisse einem Grossen Gemeinderat übertragen, soweit sie
 nicht den Stimmberechtigten vorbehalten bleiben.
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 23
 
@@ -1102,7 +1100,7 @@ I. Wahlen
 
 § 90.55 Die Wahlen durch die Gemeinde richten sich nach den
 entsprechenden Bestimmungen des Gesetzes über die politischen
-Rechte4.
+Rechte3.
 
 II. Abstimmungen
 1. Obligatorisches
@@ -1169,7 +1167,7 @@ a. die Abstimmung über eine Grundsatzfrage, die für die Behörden Abstimmungsg
 verbindlich sind,
 b. die zusätzliche Abstimmung über einzelne Punkte einer Vorlage,
 c. die zusätzliche Abstimmung über eine Variante zu einzelnen Punkten der Vorlage,
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 25
 
@@ -1187,7 +1185,7 @@ und d richtet sich das Verfahren nach den für eine gleichzeitige Abstimmung üb
 das Recht zu, seine vom Grossen Gemeinderat abgelehnten Anträge
 neben den Anträgen und Beschlüssen des letzteren zur Abstimmung
 zu bringen.
-2 Das Verfahren richtet sich nach den für eine gleichzeitige Abstimmung über Initiative und Gegenvorschlag geltenden Vorschriften5.
+2 Das Verfahren richtet sich nach den für eine gleichzeitige Abstimmung über Initiative und Gegenvorschlag geltenden Vorschriften.
 
 7. Initiativen
 
@@ -1230,14 +1228,14 @@ wird durch die Gemeindeordnung bestimmt.
 2 Die Wahl erfolgt nach dem Verhältniswahlverfahren gemäss den
 Vorschriften über die Wahl der Mitglieder des Kantonsrates.55
 3 Bildet das Gemeindegebiet einen einzigen Wahlkreis, kommt
-§ 104 des Gesetzes über die politischen Rechte4 nicht zur Anwendung.57
+§ 104 des Gesetzes über die politischen Rechte3 nicht zur Anwendung.57
 4 Ist das Gemeindegebiet in mehrere Wahlkreise eingeteilt, kann
 die Gemeindeordnung vom Quorum gemäss § 102 Abs. 3 des Gesetzes
-über die politischen Rechte4 abweichen.57
+über die politischen Rechte3 abweichen.57
 § 102.55 1 Die Mitglieder des Grossen Gemeinderates müssen in B. Rechtsden Ausstand treten, wenn sie bei einem Beratungsgegenstand persön- stellung der
 Behördenlich beteiligt sind.
 mitglieder
-2 Im Übrigen gelten die Bestimmungen des Gesetzes über die politischen Rechte4 betreffend die Wählbarkeit, die Unvereinbarkeit, den
+2 Im Übrigen gelten die Bestimmungen des Gesetzes über die politischen Rechte3 betreffend die Wählbarkeit, die Unvereinbarkeit, den
 Amtszwang, die Amtsdauer und die Entschädigung.
 § 103. Die in der Gemeinde verbürgerten Mitglieder des Grossen C. Bürgerliche
 Gemeinderates bilden die bürgerliche Abteilung, der die Besorgung Angelegenheiten
@@ -1254,7 +1252,7 @@ Prüfung der Rechnung und des Geschäftsberichtes.
 § 106.26 Die Verhandlungen des Grossen Gemeinderates sind III. Öffentöffentlich, und die Beschlüsse werden öffentlich bekanntgemacht. Aus lichkeit
 wichtigen Gründen kann die Öffentlichkeit der Verhandlungen aufgehoben werden.
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 27
 
@@ -1348,7 +1346,7 @@ Bezirksschulpflege zu richten.
 § 115.19 Die Anträge der Fürsorgebehörde, welche der Grosse D. FürsorgeGemeinderat zu behandeln hat, gehen an den Gemeinderat, der sie mit behörde
 seinem Antrag weiterleitet.
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 29
 
@@ -1436,7 +1434,7 @@ Referendums, und durch die Gemeindebehörden bewilligt werden.
 2 Die §§ 24−26 und 28 des Finanzhaushaltsgesetzes11 finden sinngemäss Anwendung.
 § 120.26 1 Übersteigt eine Ausgabe den bewilligten Betrag, ohne C. Kreditüberdass sich dies notwendig aus der Sache ergibt, ist eine Ergänzung der schreitung
 Bewilligung einzuholen.
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 31
 
@@ -1530,7 +1528,7 @@ tenrahmen gegliedert. Die Gemeinden können den Voranschlag überdies gemäss de
 wenn der Ausfall durch Eigenkapital oder durch Vorfinanzierungen
 gedeckt ist.
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 33
 
@@ -1617,7 +1615,7 @@ Direktion48 Kenntnis zu geben.
 2 Bei Wahrnehmung pflichtwidrigen oder saumseligen Verhaltens
 hat der Bezirksrat über die fehlbaren Behördemitglieder oder Gemeindebeamten Ordnungsstrafen zu verhängen und nötigenfalls gegen sie Strafanzeige zu erstatten.
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 35
 
@@ -1709,7 +1707,7 @@ Folge haben oder wenn sie Rücksichten der Billigkeit in ungebührlicher Weise v
 3 Im Übrigen richtet sich die Beschwerde nach den Bestimmungen
 des zweiten Abschnittes des Verwaltungsrechtspflegegesetzes6.
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 37
 
@@ -1720,7 +1718,7 @@ Gemeindegesetz
 II. Stimmrechtsrekurs
 
 § 151 a.54 1 Die Verletzung der politischen Rechte sowie der Vorschriften über ihre Ausübung kann mit Stimmrechtsrekurs gemäss
-dem Gesetz über die politischen Rechte4 geltend gemacht werden.
+dem Gesetz über die politischen Rechte3 geltend gemacht werden.
 2 Wird beanstandet, im Rahmen einer Gemeindeversammlung
 oder der Versammlung eines Grossen Gemeinderates seien Vorschriften über die politischen Rechte oder ihre Ausübung verletzt worden,
 so kann eine Person, die an der Versammlung teilgenommen hat,
@@ -1801,7 +1799,7 @@ das Aufsichtsrecht über die in Betracht kommenden Schulen eingeräumt werden so
 erproben, sind die Gemeinden ermächtigt, in der Gemeindeordnung Verwaltungsführung
 für befristete Versuchsprojekte Kompetenzzuweisungen vorzunehmen, die von den Bestimmungen des vierten und fünften Titels des
 Gemeindegesetzes abweichen.
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 39
 
@@ -1825,7 +1823,7 @@ Gemeindegesetz
 
 Anhang:
 Verzeichnis der Gemeinden des Kantons Zürich
-Stand 1. Januar 2007
+Stand 1. Januar 2008
 
 Die politischen Gemeinden14
 
@@ -1893,7 +1891,7 @@ Bubikon
 Dürnten
 Fischenthal
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 41
 
@@ -2062,7 +2060,7 @@ Aussersihl
 Enge
 Fraumünster
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 Friesenberg
 Hard
@@ -2246,7 +2244,7 @@ Berg a. I.
 Buch a. I.
 Dorf
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 45
 
@@ -2395,7 +2393,7 @@ Küsnacht-Erlenbach42 Zollikon
 Die christkatholische Kirchgemeinde Zürich
 umfassend den ganzen Kanton
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 47
 
@@ -2543,7 +2541,7 @@ WangenBrüttisellen
 
 Bezirk Uster
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 49
 
@@ -2666,7 +2664,7 @@ Trüllikon
 Truttikon
 Volken
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 51
 
@@ -2791,7 +2789,7 @@ OetwilWeiningen
 Geroldswil
 Unterengstringen
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 53
 
@@ -2811,19 +2809,19 @@ Neschwil
 Bezirk Winterthur
 Wiesendangen
 Bezirk Andelfingen
-Guntalingen, Rudolfingen, Trüllikon, Wildensbuch
+Guntalingen, Trüllikon, Wildensbuch
 Bezirk Bülach
-Breite-Hakab, Oberwil
+Oberwil
 Bezirk Dielsdorf
 Adlikon, Niederhasli, Oberhasli, Stadel, Watt, Windlach
 
 1
 
-OS 33, 339 und GS I, 40.
-In Kraft seit 22. Juni 1926.
-3 LS 141.11.
-4 LS 161.
-5 Aufgehoben; OS 43, 290 und GS I, 229.
+OS 33, 339 und GS I, 40. In Kraft seit 22. Juni 1926.
+LS 141.11.
+3 LS 161.
+4 LS 180.1.
+5 LS 184.1.
 6 LS 175.2.
 7 LS 211.1.
 8 LS 236.1.
@@ -2879,7 +2877,7 @@ seit 1. Januar 1991 (OS 51, 350).
 51, 851). In Kraft seit 1. Juli 1992 (OS 52, 23).
 10
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 55
 
@@ -2950,7 +2948,13 @@ seit 1. April 2005 (OS 60, 67).
 412). In Kraft seit 21. August 2006 (OS 61, 219).
 62 Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005,
 412). In Kraft seit 20. August 2007 (OS 61, 219).
+63 Eingefügt durch G vom 7. Mai 2007 (OS 62, 418; ABl 2006, 1239). In Kraft seit
+1. Januar 2008.
+64 Fassung gemäss G vom 7. Mai 2007 (OS 62, 418; ABl 2006, 1239). In Kraft seit
+1. Januar 2008.
+65 Fassung gemäss G über die anerkannten jüdischen Gemeinden vom 9. Juli
+2007 (OS 62, 476; ABl 2006, 634). In Kraft seit 1. Januar 2008.
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 57
