@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "641.1"
 title: "Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen"
 lang: "de"
-version: "2005-05-21"
-source: "https://www.lexfind.ch/tolv/109567/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/109571/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20564"
 format: "pdf"
 ---
@@ -31,7 +31,9 @@ A. Entscheide des Regierungsrates
 aller Art
 
 50 bis 4 400
-105 bis 440
+105 bis
+
+440
 
 180
 
@@ -49,7 +51,7 @@ Aufgehoben durch Änderung EG ZGB vom 30. Aug. 2001 (GS 27, 203).
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 641.1
 B. Amtshandlungen des Erziehungsrates
@@ -134,86 +136,86 @@ Aufgehoben durch EG Landwirtschaft vom 29. Juni 2000 (GS 26, 709).
 …1)
 …1)
 Beglaubigung der Unterschrift von Privaten
+20
 Beglaubigung der Unterschrift von Beamten
 und Urkundspersonen
-28a. Apostille
+9
+28.bis Apostille
+20
 29. Erstellung von Protokollauszügen und Abschriften
 einschliesslich Beglaubigung je Normalformatseite
+30 bis
+65
 30. Erstellen von Photokopien je Normalformatseite
+2
 31. Beglaubigung von vorgelegten Protokollauszügen,
 Abschriften und Photokopien je Normalformatseite
+20
 32. Zeugnisse und Bescheinigungen aller Art
-33. Beglaubigung der Unterschriften eines Heimatscheines
-34. Kraftloserklärung eines Heimatscheines
-35. Kraftloserklärung eines Passes
-36. Persönlicher Steuerausweis
-37. Prüfung der Jahresrechnung von Stiftungen pro Jahr
-38. Andere Verwaltungsentscheide, Bewilligungen, Genehmigungen, Kontrollen und Dienstleistungen aller Art2)
-
-20
-9
-20
-30 bis
-
 20 bis
-
-50 bis
-
-65
-2
-20
 45
+33. Beglaubigung der Unterschriften eines Heimatscheines
 6
+34. Kraftloserklärung eines Heimatscheines
 45
+35. Kraftloserklärung eines Passes
 45
+36. Persönlicher Steuerausweis
 9
-440
-
-50 bis 2400
-
+37. Prüfung der Jahresrechnung von Stiftungen pro Jahr
+50 bis 440
+38. Andere Verwaltungsentscheide, Bewilligungen, Geneh50 bis 2400
+migungen, Kontrollen und Dienstleistungen aller Art2)
+bis
+38. Aufschaltung einer privaten Sicherheitseinrichtung zur direkten Alarmierung der Polizei3)
+2 000 bis 10 000
+ter
+38. Jährliche Abonnementsgebühren für eine
+private Sicherheitseinrichtung mit direkter
+Alarmierung der Polizei3)
+500 bis 5 000
+38.quater Der Polizeitransport einer Person, gegen die eine
+fürsorgerische Freiheitsentziehung angeordnet wurde,
+in eine geeignete Anstalt wird nach dem für die
+Benützung des Rettungsdienstes jeweils geltenden
+Gebührentarif4) in Rechnung gestellt.3)
 E. Amtshandlungen der Gemeinde- und Bürgerräte
-39. …
+39. …5)
 40. Aufsicht über Fideikommisse und Stiftungen sowie die
 Prüfung der Stiftungsrechnungen, soweit die Stiftungen
 nicht Bestandteil des Gemeindevermögens sind
-(Art. 84 ZGB und §§ 8 und 12 EG ZGB), pro Jahr4)
-41. … 3)
-42. Niederlassungs- oder Aufenthaltsbewilligung
-43. Begutachtung von Wirtspatenten und von
-Alkoholverkaufspatenten
-44.5)
-45.5)
-46. Verschiebung der Polizeistunde
-3)
-
+(Art. 84 ZGB und §§ 8 und 12 EG ZGB), pro Jahr6)
 50 bis
 
 440
-25
-
-50 bis
-
-105
-
-50 bis
-
-105
 
 Aufgehoben durch EG Landwirtschaft vom 29. Juni 2000 (GS 26, 709).
 Fassung gemäss § 31 Gastgewerbegesetz vom 25. Jan. 1996 (GS 25, 229).
 3)
-Aufgehoben durch Änderung EG ZGB vom 30. Aug. 2001 (GS 27, 203).
+Fassung gemäss § 28 Ziff. 10 PolOrgG vom 26. Nov. 2006 (GS 29, 22); in Kraft am 1. Jan. 2008.
 4)
-Fassung gemäss Änderung EG ZGB vom 30. Aug. 2001 (GS 27, 203); in Kraft am 17. Nov. 2001.
+BGS 826.192
 5)
-Aufgehoben durch § 30 Gastgewerbegesetz vom 25. Jan. 1996 (GS 25, 229).
+Aufgehoben durch Änderung EG ZGB vom 30. Aug. 2001 (GS 27, 203).
+6)
+Fassung gemäss Änderung EG ZGB vom 30. Aug. 2001 (GS 27, 203); in Kraft am 17. Nov. 2001.
 1)
 2)
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 641.1
+41. … 1)
+42. Niederlassungs- oder Aufenthaltsbewilligung
+25
+43. Begutachtung von Wirtspatenten und von
+Alkoholverkaufspatenten
+50 bis 105
+44.2)
+45.2)
+46. Verschiebung der Polizeistunde
+50 bis 105
 47. Ausservormundschaftliche Aufbewahrung und
 Verwaltung von Wertschriften: jährlich 1 Promille
 des Betrages, mindestens
@@ -258,32 +260,35 @@ sowie des Einlegens von Leitungen
 45 Rappen
 oder m2 Boden, wöchentlich
 61. Andere Verwaltungsentscheide, Bewilligungen, Geneh50 bis 2 400
-migungen, Kontrollen und Dienstleistungen aller Art1)
-
+migungen, Kontrollen und Dienstleistungen aller Art3)
 F. Amtshandlungen der Gemeindepräsidenten
 62. …
-63. … 2)
+63. … 4)
+4)
+
+Aufgehoben durch Änderung EG ZGB vom 30. Aug. 2001 (GS 27, 203).
+Aufgehoben durch § 30 Gastgewerbegesetz vom 25. Jan. 1996 (GS 25, 229).
+3)
+Fassung gemäss § 31 Gastgewerbegesetz vom 25. Jan. 1996 (GS 25, 229).
+4)
+Aufgehoben durch Änderung EG ZGB vom 30. Aug. 2001 (GS 27, 203).
+1)
 2)
 
+4
+
+641.1
 G. Amtshandlungen der Gemeindeweibel
 64.
 65.
 66.
 67.
 
-1)
-2)
-
-4
-
 Zustellung einer Kündigung
 Zustellung eines Gerichtsbefehls
 Aufnahme von Tatbeständen
 Zuschlag für den Zeitaufwand über 1⁄2 Stunde,
 pro 1⁄2 Stunde
-
-Fassung gemäss § 31 Gastgewerbegesetz vom 25. Jan. 1996 (GS 25, 229).
-Aufgehoben durch Änderung EG ZGB vom 30. Aug. 2001 (GS 27, 203).
 
 15 bis
 15 bis
@@ -294,16 +299,15 @@ Aufgehoben durch Änderung EG ZGB vom 30. Aug. 2001 (GS 27, 203).
 230
 25
 
-641.1
 H. Amtshandlungen der Gemeinde- und Bürgerkanzleien
-68. Beglaubigung einer Unterschrift
+68. Beglaubigung einer Unterschrift1)
 69. Erstellung von Protokollauszügen und Abschriften
 einschliesslich Beglaubigung, je Normalformatseite
 70. Erstellung von Photokopien je Normalformatseite
 71. Beglaubigung von vorgelegten Protokollauszügen,
 Abschriften und Photokopien, je Normalformatseite
 72. Lebensschein
-73. Niederlassungs-, Aufenthaltbestätigung, Handlungsfähigkeitszeugnis1)
+73. Niederlassungs-, Aufenthaltbestätigung, Handlungsfähigkeitszeugnis2)
 74. Zeugnisse und Bescheinigungen aller Art
 75. Amtliche Bekanntmachungen
 76. Aufnahme eines Wechselprotestes: 1 % des Betrages,
@@ -316,10 +320,10 @@ pro 1⁄2 Stunde
 80. Heimatausweis
 81. Verlängerung eines Heimatausweises
 82. Bürgerrechtsbestätigung
-83. …2)
-84. …2)
+83. …3)
+84. …3)
 
-9
+15
 20 bis
 
 45
@@ -349,35 +353,45 @@ J. Öffentliche Beurkundungen
 85. Stiftungen (Art. 81 ZGB)
 86. Abschluss, Abänderung und Aufhebung
 des Ehevertrages
+
+105 bis 1 150
+105 bis 1 150
+
+Fassung gemäss § 17 Grundbuchgebührentarif vom 27. Sept. 2007 (GS 29, 577); in Kraft am 22. Dez. 2007.
+Fassung gemäss Änderung EG ZGB vom 30. Aug. 2001 (GS 27, 203); in Kraft am 17. Nov. 2001.
+3)
+Aufgehoben durch Bundesrecht zu den Ausweisschriften.
+1)
+2)
+
+5
+2. A. – 1. 1. 2008 – 3
+
+641.1
 87. Begründung der Gemeinderschaft (Art. 337 ZGB)
 88. Letztwillige Verfügung (Art. 498 ZGB), Erb- und
 Verpfründungsvertrag
 89. Verträge betreffend Handänderung, Abtretung, Dienstbarkeiten, Kaufrecht, Vor- und Rückkaufsrecht
+89.bis Errichtung und Änderung von Pfanderrichtungsverträgen1)
 90. Beschlüsse von Aktiengesellschaften, Kommanditaktiengesellschaften und Gesellschaften mit
 beschränkter Haftung
-1)
-2)
-
-105 bis 1 150
-105 bis 1 150
-105 bis 1 150
-105 bis 1 150
-105 bis 2 200
-220 bis 10 700
-
-Fassung gemäss Änderung EG ZGB vom 30. Aug. 2001 (GS 27, 203); in Kraft am 17. Nov. 2001.
-Aufgehoben durch Bundesrecht zu den Ausweisschriften.
-
-5
-2. A. – 1. 1. 2007 – 0
-
-641.1
 91. Bürgschaftserklärungen: 1 Promille des Betrages,
 im Rahmen von
 92. Wenn die Verhandlungen, Rechtsberatungen und die
 Ausfertigung der Urkunde mehr als eine Stunde
 beanspruchen, so kann ein Zuschlag von 10 bis 50
 Prozent erhoben werden.
+
+105 bis 1 150
+105 bis 1 150
+105 bis 2 200
+100 bis
+
+500
+
+220 bis 10 700
+105 bis 2 200
+
 K. Vormundschaftssachen
 93. Anordnung und Aufhebung von Vormundschaften,
 Beiratschaften und Beistandschaften
@@ -390,20 +404,31 @@ Gemeinde eine jährliche Entschädigung nach Massgabe der Bemühungen ausgericht
 98. Prüfung einer Vormundschaft, Beistandschaftsoder Beiratschaftsrechnung, sofern Vermögen oder
 Erwerb vorhanden sind
 
-105 bis 2 200
-
 50 bis
 25 bis
 
+440
+105
 45
 
 45
 45
 50 bis
+
+440
 
 L. Erbschaftssachen
 99. Aufbewahrung letztwilliger Verfügungen und
 Registereintrag (§ 68 EG ZGB)
+1)
+
+6
+
+25
+
+Fassung gemäss § 17 Grundbuchgebührentarif vom 27. Sept. 2007 (GS 29, 577); in Kraft am 22. Dez. 2007.
+
+641.1
 100. Siegelung der Verlassenschaft (§ 71 EG ZGB)
 50 bis
 Ausserdem für jede mitwirkende Person eine Entschädigung pro 1⁄2 Stunde Zeitaufwand von
@@ -420,18 +445,17 @@ Ausserdem für jede Eröffnungsverfügung
 an den Testamentsvollstrecker (Art. 517 ZGB)
 und bezügliche Bescheinigung, je
 15 bis
-1)
+104. Aufnahme des Verzeichnisses über den Bestand
+des Vermögens, bezügliche Mitteilungen und
+Rechnungsruf (§ 75 f. EG ZGB)1)
+50 bis
+105. Teilung des Nachlasses, Bildung von Losen und
+Anordnung der Versteigerung des reinen Nachlasses:
+2 % des reinen Nachlasses, mindestens der Betrag
+zur Deckung der ausgewiesenen Aufwendungen
+105.bis Begehren auf Verschollenerklärung1)
+50 bis
 
-6
-
-440
-105
-
-Fassung gemäss Änderung EG ZGB vom 30. Aug. 2001 (GS 27, 203); in Kraft am 17. Nov. 2001.
-
-440
-
-25
 230
 25
 440
@@ -439,23 +463,9 @@ Fassung gemäss Änderung EG ZGB vom 30. Aug. 2001 (GS 27, 203); in Kraft am 17.
 540
 440
 15
+
 50
-
-641.1
-104. Aufnahme des Verzeichnisses über den Bestand
-des Vermögens, bezügliche Mitteilungen und
-Rechnungsruf (§ 75 f. EG ZGB)1)
-105. Teilung des Nachlasses, Bildung von Losen und
-Anordnung der Versteigerung des reinen Nachlasses:
-2 % des reinen Nachlasses, mindestens der Betrag
-zur Deckung der ausgewiesenen Aufwendungen
-105.bis Begehren auf Verschollenerklärung1)
-
-50 bis
-
 540
-
-50 bis
 
 230
 
@@ -480,6 +490,16 @@ Für Fahrnis und lebende Inventur
 120 bis 240
 Für Grundstücke
 240 bis 700
+1)
+2)
+
+Fassung gemäss Änderung EG ZGB vom 30. Aug. 2001 (GS 27, 203); in Kraft am 17. Nov. 2001.
+Fassung gemäss § 21 Abs. 2 EG OR vom 28. Aug. 2003 (GS 27, 837); in Kraft am 1. Jan. 2004.
+
+7
+2. A. – 1. 1. 2008 – 3
+
+641.1
 N. Allgemeine Bestimmungen
 108. Die zuständige Behörde oder Amtsstelle setzt gleichzeitig mit der gebührenpflichtigen Verfügung den Betrag fest oder lässt ihn unter besonderer Rechnungsstellung mitteilen.
 Der Einzug obliegt der Kanzlei oder dem Rechnungsführer der Behörde.
@@ -489,16 +509,6 @@ insbesondere für Bekanntmachungen, Prüfungen, Expertisen, Übersetzungen, Guta
 Ersatz in jedem Falle nebst den Gebühren verlangt werden kann.
 Für Amtshandlungen, welche geläufige fremdsprachige Ausfertigungen
 betreffen, kann ein Zuschlag bis zu 100 % der Gebühr erhoben werden.
-1)
-2)
-
-Fassung gemäss Änderung EG ZGB vom 30. Aug. 2001 (GS 27, 203); in Kraft am 17. Nov. 2001.
-Fassung gemäss § 21 Abs. 2 EG OR vom 28. Aug. 2003 (GS 27, 837); in Kraft am 1. Jan. 2004.
-
-7
-2. A. – 1. 1. 2007 – 0
-
-641.1
 110. Alle Behörden und Beamten haben über die bezogenen Gebühren eine
 Kontrolle zu führen.
 111. Die von den kantonalen Behörden bezogenen Gebühren fallen in die
@@ -518,8 +528,15 @@ werden.
 Vorschriften über folgende Gebühren werden vorbehalten:
 a) Zivilstandswesen;
 b) Ausstellung von Pässen;
-c) Amt für Ausländerfragen;1)
+c) Amt für Migration;1)
 d) Untersuchungen des Kantonschemikers;
+1)
+
+8
+
+Fassung gemäss § 28 Ziff 10 PolOrgG vom 26. Nov. 2006 (GS 29, 33); in Kraft am 1. Jan. 2008.
+
+641.1
 e) Liegenschaftsschätzungen;
 f) kriegswirtschaftliche Gebühren;
 g) Grundbuchwesen;
@@ -530,13 +547,6 @@ Der Regierungsrat ist befugt, in einzelnen Fällen weitere besondere Gebühren f
 117. Die Einwohnergemeinden können in ihren Bauordnungen von den in
 Ziff. 48–60 enthaltenen Ansätzen abweichen. Desgleichen sind sie ermächtigt, für die in dieser Verordnung vorgesehenen Stunden- und Taggeldentschädigungen in ihren gemeindlichen Besoldungsreglementen
 abweichende Ansätze vorzusehen.
-1)
-
-8
-
-Fassung gemäss § 22 EG ANAG vom 28. Nov. 1996 (GS 25, 501); in Kraft am 1. Febr. 1997.
-
-641.1
 118. Der Regierungsrat ist befugt, die vorstehenden Gebühren periodisch der
 ausgewiesenen Teuerung anzupassen.
 119. Dieser Tarif tritt auf den 1. April 1974 in Kraft.
@@ -547,4 +557,4 @@ Der Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen (Ve
 GS 17, 581
 
 9
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
