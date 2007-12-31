@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/468"
 title: "Ordinanza del 20 settembre 2002 sui documenti d'identità dei cittadini svizzeri (Ordinanza sui documenti d'identità, ODI)"
 short: "ODI"
 lang: "it"
-version: "2006-09-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20060904/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-468-20060904-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-468-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui documenti d’identità dei cittadini svizzeri
 143.11
 
 (Ordinanza sui documenti d’identità, ODI)
-del 20 settembre 2002 (Stato 4 luglio 2006)
+del 20 settembre 2002 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 1 capoverso 3, 3, 4 capoverso 3, 5 capoverso 2, 9 e 15 della legge
@@ -165,7 +165,7 @@ possono essere rilasciati per 3 anni. Il Dipartimento disciplina i dettagli.
 
 Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
 
-Documenti d’identità - O
+Documenti d’identità – O
 
 143.11
 
@@ -299,7 +299,7 @@ tamente all’autorità di rilascio il modulo di richiesta di un passaporto prov
 
 4
 
-Documenti d’identità - O
+Documenti d’identità – O
 
 Art. 14
 
@@ -326,8 +326,7 @@ renderla verosimile. Chi intende iscrivere un nome d’arte deve dimostrare di e
 generalmente noto nella società con questo nome. La decisione su questa richiesta
 spetta all’autorità di rilascio.
 6 Sulla carta d’identità non sono possibili iscrizioni aggiuntive particolari secondo
-l’articolo 2 capoverso 4 e 5 LDI, fatta salva quella concernente il cognome
-d’affinità.11
+l’articolo 2 capoverso 4 e 5 LDI, fatta salva quella concernente il cognome d’affinità.11
 
 Art. 14a12
 
@@ -453,7 +452,7 @@ di 30 giorni lavorativi.
 Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
 Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
 
-Documenti d’identità - O
+Documenti d’identità – O
 
 143.11
 
@@ -583,7 +582,7 @@ stato civile o un tribunale.
 Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006
 (RU 2006 2611).
 
-Documenti d’identità - O
+Documenti d’identità – O
 
 143.11
 
@@ -637,21 +636,12 @@ contenga errori e non sia danneggiato.
 
 mento e accedere al contenuto del microchip presso un punto di controllo dei dati
 biometrici (art. 58 cpv. 4).
-3 Il servizio preposto alla stesura dei documenti informa il titolare:
 
 18
 19
 20
 21
 22
-
-a.
-
-dell’obbligo di controllare il documento d’identità secondo il capoverso 1;
-
-b.
-
-dell’obbligo di trattare il documento d’identità con cura secondo l’articolo 27b; e
 
 Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
 Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006
@@ -663,9 +653,20 @@ Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 200
 9
 
 143.11
-c.
 
 Cittadinanza. Domicilio. Dimora
+
+3 Il servizio preposto alla stesura dei documenti informa il titolare:
+
+a.
+
+dell’obbligo di controllare il documento d’identità secondo il capoverso 1;
+
+b.
+
+dell’obbligo di trattare il documento d’identità con cura secondo l’articolo 27b; e
+
+c.
 
 della possibilità di verificare il buon funzionamento del passaporto biometrico secondo il capoverso 2.
 
@@ -724,12 +725,21 @@ in base alla LDI, nonché dati amministrativi e altri dati.
 
 non è ancora stato rilasciato alcun documento d’identità secondo la LDI possono
 essere elaborati in relazione:
-a.
 
 23
 24
 
 10
+
+Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
+Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006
+(RU 2006 2611).
+
+Documenti d’identità – O
+
+143.11
+
+a.
 
 al blocco del documento d’identità;
 
@@ -740,14 +750,6 @@ al deposito di un documento d’identità;
 c.
 
 al ritiro di un documento d’identità;
-
-Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
-Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006
-(RU 2006 2611).
-
-Documenti d’identità - O
-
-143.11
 
 d.
 
@@ -804,11 +806,6 @@ Elaborazione dati off line
 1 Se non è possibile una trasmissione on line dei dati, l’Ufficio federale decide in
 
 merito ad altre possibilità per la registrazione dei dati in ISA.
-2 Se sopraggiungono difficoltà presso le rappresentanze all’estero, in particolare per
-
-l’elaborazione elettronica dei dati, l’Ufficio federale stabilisce una regolamentazione
-previa consultazione del DFAE.
-
 25
 
 Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006
@@ -820,6 +817,10 @@ Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006
 
 Cittadinanza. Domicilio. Dimora
 
+2 Se sopraggiungono difficoltà presso le rappresentanze all’estero, in particolare per
+
+l’elaborazione elettronica dei dati, l’Ufficio federale stabilisce una regolamentazione
+previa consultazione del DFAE.
 Art. 35
 
 Rettifica e riunione dei dati
@@ -877,17 +878,17 @@ b.
 
 i numeri dei passaporti biometrici controllati;
 
+Introdotta dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
+
+Documenti d’identità – O
+
 c.
+
+143.11
 
 le indicazioni relative al controllo (esame completo del funzionamento del
 microchip e verifica dell’identità del titolare mediante il confronto con i dati
 biometrici che figurano sul microchip).
-
-Introdotta dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
-
-Documenti d’identità - O
-
-143.11
 
 3 Sono autorizzati a consultare online i dati del sistema:
 
@@ -943,6 +944,12 @@ Coordina la sua attività con le autorità coinvolte in ISA.
 
 essa.
 
+13
+
+143.11
+
+Cittadinanza. Domicilio. Dimora
+
 Sezione 4: Diritti delle persone interessate
 Art. 42
 
@@ -954,12 +961,6 @@ suo riguardo.
 2 L’informazione è data per scritto ed è gratuita. Comprende tutti i dati memorizzati
 
 nel sistema d’informazione sul richiedente.
-13
-
-143.11
-
-Cittadinanza. Domicilio. Dimora
-
 3 Per rifiutare, limitare o differire l’informazione è applicabile l’articolo 9 della
 
 legge del 19 giugno 199227 sulla protezione dei dati.
@@ -974,10 +975,10 @@ Gli altri diritti delle persone interessate sono retti dall’articolo 25 della 
 
 Sezione 5: Ripartizione dei costi tra Confederazione e Cantoni
 Art. 44
-1 La Confederazione finanzia l’allacciamento e la gestione delle linee di trasmissio-
+1 La Confederazione finanzia l’allacciamento e la gestione delle linee di trasmis-
 
-ne dei dati dal computer centrale a un raccordo centrale (distributore principale) del
-capoluogo cantonale.
+sione dei dati dal computer centrale a un raccordo centrale (distributore principale)
+del capoluogo cantonale.
 2 I Cantoni assumono i costi d’istallazione e di gestione per la distribuzione capillare
 
 sul loro territorio.
@@ -995,19 +996,11 @@ cui al capoverso 4 esclusivamente presso la Confederazione.30
 6 Le autorità che gestiscono i centri per la registrazione dei dati biometrici e i punti
 
 di controllo dei dati biometrici assumono i costi di gestione e i costi per la sostituzione degli apparecchi.31
-
-Capitolo 4: Emolumenti
-Art. 4532
-
-Emolumenti per i documenti d’identità
-
-Chi richiede un documento d’identità versa un emolumento.
 27
 28
 29
 30
 31
-32
 
 14
 
@@ -1016,14 +1009,18 @@ RS 235.1
 Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
 Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
 Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
-Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006
-(RU 2006 2611).
 
-Documenti d’identità - O
-
-Art. 46
+Documenti d’identità – O
 
 143.11
+
+Capitolo 4: Emolumenti
+Art. 4532
+
+Emolumenti per i documenti d’identità
+
+Chi richiede un documento d’identità versa un emolumento.
+Art. 46
 
 Emolumenti per altre prestazioni
 
@@ -1082,6 +1079,20 @@ di costo variabili del materiale e dei salari, secondo l’indice usuale nel ram
 
 2 Gli emolumenti sono arrotondati ai cinque franchi superiori o inferiori.
 
+32
+33
+
+Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006
+(RU 2006 2611).
+Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006
+(RU 2006 2611).
+
+15
+
+143.11
+
+Cittadinanza. Domicilio. Dimora
+
 Art. 49
 
 Spese
@@ -1090,8 +1101,6 @@ Spese
 
 se assieme agli emolumenti.
 2 Sono spese tutti i costi supplementari dovuti alle singole prestazioni di servizio:
-
-33
 
 a.
 
@@ -1104,15 +1113,6 @@ i costi dei lavori che le unità amministrative fanno eseguire da terzi;
 c.
 
 le spese di materiale e di distribuzione.
-
-Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006
-(RU 2006 2611).
-
-15
-
-143.11
-
-Cittadinanza. Domicilio. Dimora
 
 Art. 50
 
@@ -1150,6 +1150,12 @@ Assunzione delle spese nel caso di errori e ritardi
 
 danneggiato, le viene gratuitamente fornito un documento d’identità sostitutivo se
 segnala il difetto:
+
+34
+35
+
+16
+
 a.
 
 entro 30 giorni lavorativi dal ricevimento di un passaporto biometrico rilasciato in Svizzera;
@@ -1162,6 +1168,13 @@ c.
 
 entro 10 giorni lavorativi dal ricevimento di qualsiasi altro documento
 d’identità.
+Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
+Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006
+(RU 2006 2611).
+
+Documenti d’identità – O
+
+143.11
 
 2 In Svizzera il termine di consegna del documento d’identità è di 15 giorni lavorati-
 
@@ -1172,20 +1185,6 @@ un termine di consegna più lungo.
 
 biometrici della persona richiedente sono registrati presso un centro per la registrazione dei dati biometrici. Esso è di 30 giorni lavorativi in Svizzera e di 60 giorni
 lavorativi all’estero. In casi motivati, ad esempio in caso di problemi tecnici, il
-
-34
-35
-
-16
-
-Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
-Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006
-(RU 2006 2611).
-
-Documenti d’identità - O
-
-143.11
-
 Dipartimento può decidere un termine più lungo. La proroga del termine è pubblicata sul Foglio federale.
 4 Se il termine di consegna non è rispettato, la persona richiedente può reclamare
 
@@ -1211,13 +1210,24 @@ Art. 54
 1 Contro le decisioni delle autorità cantonali competenti può essere interposto ricor-
 
 so conformemente al diritto cantonale. Le decisioni cantonali di ultima istanza sono
-impugnabili con ricorso di diritto amministrativo dinanzi al Tribunale federale.
+impugnabili con ricorso dinanzi al Tribunale federale.36
 2 L’autorità di decisione per i documenti d’identità richiesti all’estero è l’Ufficio
 
 federale.
 3 I rimedi giuridici sono disciplinati dalle disposizioni generali sull’amministrazione
 
 della giustizia federale.
+
+36
+
+Nuovo testo giusta il n. IV 1 dell'O del 22 ago. 2007 concernente l'aggiornamento formale
+del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477).
+
+17
+
+143.11
+
+Cittadinanza. Domicilio. Dimora
 
 Capitolo 6: Passaporti diplomatici e di servizio
 Art. 55
@@ -1239,11 +1249,6 @@ delle loro famiglie e ai loro accompagnatori;
 c.
 
 alle persone in missione ufficiale all’estero, per la durata della missione;
-17
-
-143.11
-
-Cittadinanza. Domicilio. Dimora
 
 d.
 
@@ -1256,12 +1261,11 @@ accompagnatori;
 
 f.
 
-ai presidenti del Consiglio nazionale e del Consiglio degli Stati e alle persone che esercitano una funzione in seno alle Camere federali e che viaggiano
-all’estero nell’ambito di una commissione parlamentare.
+ai presidenti del Consiglio nazionale e del Consiglio degli Stati e alle persone che esercitano una funzione in seno alle Camere federali e che viaggiano all’estero nell’ambito di una commissione parlamentare.
 
 2 Essi possono essere consegnati all’avente diritto per una durata limitata o illimita-
 
-ta.36
+ta.37
 3 Il passaporto diplomatico biometrico e il passaporto di servizio biometrico sono
 
 tuttavia rilasciati per una durata massima di:
@@ -1271,11 +1275,11 @@ cinque anni;
 
 b.
 
-tre anni alle persone che al momento della domanda non hanno ancora compiuto 3 anni.37
+tre anni alle persone che al momento della domanda non hanno ancora compiuto 3 anni.38
 
-4 Il DFAE disciplina i dettagli.38
+4 Il DFAE disciplina i dettagli.39
 
-Art. 5639
+Art. 5640
 
 Particolarità
 
@@ -1285,18 +1289,11 @@ do i capitoli 1–5 della presente ordinanza.
 2 Gestisce un centro per la registrazione dei dati biometrici per il rilascio e il control-
 
 lo dei passaporti biometrici. Può inoltre gestire un punto di controllo dei dati biometrici.
-Art. 57
 
-Decisioni
-
-Le decisioni e gli ordini di servizio del DFAE relativi al rilascio e alla consegna
-nonché al ritiro dei passaporti diplomatici e di servizio non sono decisioni soggette
-all’ordinaria procedura di ricorso.
-
-36
 37
 38
 39
+40
 
 18
 
@@ -1308,12 +1305,20 @@ Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 200
 Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006
 (RU 2006 2611).
 
-Documenti d’identità - O
+Documenti d’identità – O
+
+Art. 57
 
 143.11
 
+Decisioni
+
+Le decisioni e gli ordini di servizio del DFAE relativi al rilascio e alla consegna
+nonché al ritiro dei passaporti diplomatici e di servizio non sono decisioni soggette
+all’ordinaria procedura di ricorso.
+
 Capitolo 7: Disposizioni finali
-Art. 5840
+Art. 5841
 
 Esecuzione
 
@@ -1333,7 +1338,7 @@ controllo dei dati biometrici situati sul loro territorio. La Confederazione ges
 centri per la registrazione dei dati biometrici e i punti di controllo dei dati biometrici
 situati all’estero nonché il centro per la registrazione e il punto di controllo di cui
 all’articolo 56.
-Art. 58a41
+Art. 58a42
 
 Progetto pilota e rapporto di valutazione
 
@@ -1350,14 +1355,9 @@ limitata a 100 000 esemplari. Raggiunta questa cifra, il Dipartimento può sospe
 acquistare e installare due apparecchi di registrazione per ogni centro per la registrazione dei dati biometrici. S’incarica inoltre di acquistare e installare un apparecchio
 di controllo dei dati biometrici per ogni centro per la registrazione dei dati biometrici
 in Svizzera, fatto salvo il centro di cui all’articolo 56 capoverso 2.
-5 Al più tardi due anni dopo l’inizio del progetto pilota, l’Ufficio federale presenta
 
-un rapporto al Consiglio federale. Tale rapporto valuta le esperienze fatte durante il
-progetto pilota e costituisce la base per eventuali adeguamenti delle basi legali
-applicabili ai passaporti biometrici.
-
-40
 41
+42
 
 Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006
 (RU 2006 2611).
@@ -1369,6 +1369,11 @@ Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 200
 
 Cittadinanza. Domicilio. Dimora
 
+5 Al più tardi due anni dopo l’inizio del progetto pilota, l’Ufficio federale presenta
+
+un rapporto al Consiglio federale. Tale rapporto valuta le esperienze fatte durante il
+progetto pilota e costituisce la base per eventuali adeguamenti delle basi legali
+applicabili ai passaporti biometrici.
 Art. 59
 
 Abrogazione del diritto previgente
@@ -1376,68 +1381,68 @@ Abrogazione del diritto previgente
 Le seguenti ordinanze sono abrogate:
 1.
 
-Ordinanza del 17 luglio 195942 concernente il passaporto svizzero;
+Ordinanza del 17 luglio 195943 concernente il passaporto svizzero;
 
 2.
 
-Ordinanza del 18 maggio 199443 relativa alla carta d’identità svizzera.
+Ordinanza del 18 maggio 199444 relativa alla carta d’identità svizzera.
 
 Art. 60
 
 Modifica del diritto vigente
 
 Le seguenti ordinanze sono modificate come segue:
-1. Ordinanza del 27 ottobre 1999 44 sugli emolumenti in materia di stato civile
+1. Ordinanza del 27 ottobre 1999 45 sugli emolumenti in materia di stato civile
 Allegato 1, n. 2.1
 ...
 Allegato 4, n. 3.1–3.1.2
 Abrogati
-2. Ordinanza del 17 novembre 1999 45 sull’organizzazione
+2. Ordinanza del 17 novembre 199946 sull’organizzazione
 del Dipartimento federale di giustizia e polizia
 Art. 11 cpv. 4
 ...
-3. Ordinanza RIPOL del 19 giugno 1995 46
+3. Ordinanza RIPOL del 19 giugno 1995 47
 Art. 3 cpv. 3 lett. i
 ...
-4. Ordinanza del 30 gennaio 198547 sulle tasse delle rappresentanze
+4. Ordinanza del 30 gennaio 198548 sulle tasse delle rappresentanze
 diplomatiche e consolari svizzere
 Art. 14
 Abrogato
+
+43
+44
+45
+46
+47
+48
+
+20
+
+[RU 1959 583, 1969 81 n. II lett. C n. 1]
+[RU 1994 1412]
+RS 172.042.110. La modifica qui apresso è inserita nel testo menzionato.
+RS 172.213.1. La modifica qui apresso è inserita nel testo menzionato.
+RS 172.213.61. La modifica qui apresso è inserita nel testo menzionato.
+[RU 1985 294, 1988 1910, 1989 220 n. II, 1996 2976, 1999 3480 art. 17 n. 2,
+2000 1480, 2001 1370. RU 2004 815 art. 16]
+
+Documenti d’identità – O
+
 Art. 61
+
+143.11
 
 Disposizioni transitorie
 
 1 Le perdite di documenti d’identità rilasciati prima del 1° gennaio 2003 non posso-
 
 no essere registrate in ISA.
-
-42
-43
-44
-45
-46
-47
-
-20
-
-[RU 1959 583, 1969 81 n. II lett. C n. 1]
-[RU 1994 1412]
-RS 172.042.110. La modificazione qui apresso è stata inserita nel testo menzionato.
-RS 172.213.1. La modificazione qui apresso è stata inserita nel testo menzionato.
-RS 172.213.61. La modificazione qui apresso è stata inserita nel testo menzionato.
-[RU 1985 294, 1988 1910, 1989 220 n. II, 1996 2976, 1999 3480 art. 17 n. 2,
-2000 1480, 2001 1370. RU 2004 815 art. 16]
-
-Documenti d’identità - O
-
-143.11
-
 2 Per impedire i rilasci multipli non autorizzati, le autorità di rilascio consultano la
+
 banca dati della Confederazione sulla carta d’identità 95 e il loro registro cantonale,
 fintantoché vi si trovano registrazioni su documenti d’identità validi. A questo scopo
 possono comparare i dati ISA con il loro registro valido.
-
-Art. 61bis 48
+Art. 61bis 49
 
 Nuovo documento d’identità con cognome d’affinità
 
@@ -1455,7 +1460,7 @@ Entrata in vigore
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° ottobre 2002.
 2 Gli articoli 59 e 60 entrano in vigore il 1° gennaio 2003.
 
-48
+49
 
 Introdotto dal n. I dell’O del 2 lug. 2003 (RU 2003 2195).
 
@@ -1465,7 +1470,7 @@ Introdotto dal n. I dell’O del 2 lug. 2003 (RU 2003 2195).
 
 Cittadinanza. Domicilio. Dimora
 
-Allegato 149
+Allegato 150
 (art. 30 cpv. 1)
 
 Autorizzazione per l’elaborazione o la consultazione dei dati
@@ -1793,7 +1798,7 @@ Nome del campo dei dati
 Record doc. d’id. + banca dati
 I. Dati del documento d’identità
 
-49
+50
 
 22
 
@@ -1806,7 +1811,7 @@ E
 
 143.11
 
-Documenti d’identità - O
+Documenti d’identità – O
 
 DFAE A. int.
 rilascio
@@ -2424,7 +2429,7 @@ ODI.
 
 143.11
 
-Documenti d’identità - O
+Documenti d’identità – O
 
 DFAE A. int. rilascio: Autorità di rilascio interne del DFAE per passaporti
 diplomatici, passaporti di servizio e passaporti provvisori
@@ -2463,7 +2468,7 @@ ordinari (art. 12 cpv. 1 lett. c LDI) e dei passaporti biometrici
 
 Cittadinanza. Domicilio. Dimora
 
-Allegato 250
+Allegato 251
 (art. 47)
 
 Emolumenti per i documenti d’identità (art. 45)
@@ -2531,7 +2536,7 @@ c.
 Supplementi facoltativi (giusta il capoverso 2):
 a.
 
-50
+51
 
 26
 
@@ -2570,9 +2575,9 @@ Nuovo testo giusta il n. II dell’O del 17 mar. 2006, in vigore dal 4 set. 2006
 
 143.11
 
-Documenti d’identità - O
+Documenti d’identità – O
 
-Allegato 351
+Allegato 352
 (art. 53 cpv. 2)
 
 Ripartizione degli emolumenti tra Confederazione e Cantoni
@@ -2656,7 +2661,7 @@ Altre persone
 34.40
 75.—
 
-51
+52
 
 Centri per la
 registrazione dei

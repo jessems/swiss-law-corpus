@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/468"
 title: "Ordonnance du 20 septembre 2002 sur les documents d'identité des ressortissants suisses (Ordonnance sur les documents d'identité, OLDI)"
 short: "OLDI"
 lang: "fr"
-version: "2006-09-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20060904/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-468-20060904-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-468-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les documents d’identité des ressortissants suisses
 143.11
 
 (Ordonnance sur les documents d’identité, OLDI)
-du 20 septembre 2002 (Etat le 4 juillet 2006)
+du 20 septembre 2002 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 1, al. 3, 3, 4, al. 3, 5, al. 2, 9 et 15 de la loi du 22 juin 2001
@@ -1013,11 +1013,9 @@ traitées.
 2 Les renseignements sont fournis par écrit et gratuitement. Ils comprennent toutes
 
 les données sur le requérant qui sont enregistrées dans le système d’information.
-9 de la loi fédérale du 19 juin 1992 sur la protection des données27
-s’applique au refus, à la restriction et au report de la communication des renseignements.
+3 L’art. 9 de la loi fédérale du 19 juin 1992 sur la protection des données27 s’appli-
 
-3 L’art.
-
+que au refus, à la restriction et au report de la communication des renseignements.
 4 Toute personne peut demander la rectification des données inexactes la concernant.
 
 Art. 43
@@ -1047,11 +1045,14 @@ d’acquisition et d’exploitation de leurs appareils si ceux-ci ne font pas pa
 son ensemble relève de la Confédération. Elle est soumise au droit fédéral des marchés publics.29
 27
 28
+29
 
 14
 
 RS 235.1
 RS 235.1
+Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
+(RO 2006 2611).
 
 Documents d'identité - O
 
@@ -1118,14 +1119,11 @@ Montant des émoluments
 
 Le montant des émoluments figure à l’annexe 2.
 
-29
 30
 31
 32
 33
 
-Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
 Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
 (RO 2006 2611).
 Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
@@ -1292,8 +1290,7 @@ Voies de droit
 Art. 54
 1 Les décisions de l’autorité cantonale compétente sont susceptibles de recours
 conformément au droit cantonal applicable. Les décisions cantonales de dernière
-instance peuvent faire l’objet d’un recours de droit administratif devant le Tribunal
-fédéral.
+instance peuvent faire l’objet d’un recours devant le Tribunal fédéral.36
 2 L’office
 
 est l’autorité de décision pour les documents d’identité demandés à
@@ -1345,15 +1342,18 @@ pour les présidents du Conseil national et du Conseil des Etats et pour les
 personnes exerçant une fonction aux Chambres fédérales qui voyagent à
 l’étranger dans le cadre d’une commission parlementaire.
 
-2 Ils peuvent être remis aux ayants droit pour une durée limitée ou illimitée.36
+2 Ils peuvent être remis aux ayants droit pour une durée limitée ou illimitée.37
 3 Le passeport diplomatique biométrique et le passeport de service biométrique sont
 
 toutefois établis:
 
 36
+37
 
 18
 
+Nouvelle teneur selon le ch. IV 1 de l’O du 22 août 2007 relative à la mise à jour formelle
+du droit fédéral, en vigueur depuis le 1er janv. 2008 (RO 2007 4477).
 Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
 (RO 2006 2611).
 
@@ -1368,11 +1368,11 @@ pour une durée maximale de cinq ans;
 b.
 
 pour une durée maximale de trois ans pour les personnes âgées de moins de
-trois ans au moment de la demande.37
+trois ans au moment de la demande.38
 
-4 Le DFAE règle les détails.38
+4 Le DFAE règle les détails.39
 
-Art. 5639
+Art. 5640
 
 Particularités
 
@@ -1394,7 +1394,7 @@ Chapitre 7
 
 Dispositions finales
 
-Art. 5840
+Art. 5841
 
 Exécution
 
@@ -1416,10 +1416,10 @@ biométrique situés sur leur territoire. La Confédération exploite les centre
 biométrique et les points de contrôle biométrique situés à l’étranger, ainsi que le
 centre de saisie et le point de contrôle visés à l’art. 56.
 
-37
 38
 39
 40
+41
 
 Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
 (RO 2006 2611).
@@ -1436,7 +1436,7 @@ Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 
 
 Droit de cité. Etablissement. Séjour
 
-Art. 58a41
+Art. 58a42
 
 Projet pilote et rapport d’évaluation
 
@@ -1468,27 +1468,27 @@ Abrogation du droit en vigueur
 Sont abrogées:
 1.
 
-Ordonnance du 17 juillet 1959 relative aux passeports42;
+Ordonnance du 17 juillet 1959 relative aux passeports43;
 
 2.
 
-Ordonnance du 18 mai 1994 relative à la carte d’identité suisse43.
+Ordonnance du 18 mai 1994 relative à la carte d’identité suisse44.
 
 Art. 60
 
 Modification du droit en vigueur
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-1. Ordonnance du 27 octobre 1999 sur les émoluments en matière d’état civil44
+1. Ordonnance du 27 octobre 1999 sur les émoluments en matière d’état civil45
 Annexe 1, ch. 2.1
 ...
 Annexe 4, ch. 3.1 à 3.1.2
 Abrogés
 
-41
 42
 43
 44
+45
 
 20
 
@@ -1504,14 +1504,14 @@ Documents d'identité - O
 143.11
 
 2. Ordonnance du 17 novembre 1999 sur l’organisation du Département fédéral de
-justice et police45
+justice et police46
 Art. 11, al. 4
 ...
-3. Ordonnance RIPOL du 19 juin 199546
+3. Ordonnance RIPOL du 19 juin 199547
 Art. 3, al. 3, let. i
 ...
 4. Ordonnance du 30 janvier 1985 sur les émoluments à percevoir
-par les représentations diplomatiques et consulaires suisses47
+par les représentations diplomatiques et consulaires suisses48
 Art. 14
 Abrogé
 Art. 61
@@ -1526,7 +1526,7 @@ crite dans ISA.
 rités d’établissement sont tenues de consulter la banque de données fédérale sur la
 carte d’identité 95 et leurs registres cantonaux aussi longtemps qu’y figurent des
 enregistrements de documents d’identité valables. A cet effet, elles peuvent comparer les données d’ISA avec celles de leurs registres.
-Art. 61bis48
+Art. 61bis49
 
 Nouveau document d’identité avec nom d’alliance
 
@@ -1545,10 +1545,10 @@ Entrée en vigueur
 l’al. 2.
 2 Les art. 59 et 60 entrent en vigueur le 1er janvier 2003.
 
-45
 46
 47
 48
+49
 
 RS 172.213.1. La disposition mentionnée ci-dessous est insérée dans ladite ordonnance.
 RS 172.213.61. La disposition mentionnée ci-dessous est insérée dans ladite ordonnance.
@@ -1562,7 +1562,7 @@ Introduit par le ch. I de l’O du 2 juillet 2003 (RO 2003 2195).
 
 Droit de cité. Etablissement. Séjour
 
-Annexe 149
+Annexe 150
 (art. 30, al. 1)
 
 Autorisation de traiter ou de consulter des données enregistrées
@@ -1848,7 +1848,7 @@ d’identité + banque de données
 I. Données relatives aux documents
 d’identité
 
-49
+50
 
 22
 
@@ -2560,7 +2560,7 @@ ordinaires (art. 12, al. 1, let. c, LDI) et les passeports biométriques
 
 Droit de cité. Etablissement. Séjour
 
-Annexe 250
+Annexe 251
 (art. 47)
 
 Emoluments pour les documents d’identité (art. 45)
@@ -2637,7 +2637,7 @@ c.
 
 Suppléments facultatifs (al. 2)
 
-50
+51
 
 26
 
@@ -2679,7 +2679,7 @@ Nouvelle teneur selon le ch. II de l’O du 17 mars 2006, en vigueur depuis le 4
 
 Documents d'identité - O
 
-Annexe 351
+Annexe 352
 (art. 53, al. 2)
 
 Répartition des émoluments entre la Confédération et les cantons
@@ -2760,7 +2760,7 @@ Autres personnes
 34.40
 75.—
 
-51
+52
 
 Centres de saisie
 biométrique
