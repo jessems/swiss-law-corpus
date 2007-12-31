@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.111.2"
 title: "Statut der Universität Bern"
 lang: "fr"
-version: "2007-02-01"
-source: "https://www.lexfind.ch/tolv/114066/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/114077/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21025"
 format: "pdf"
 ---
@@ -191,27 +191,30 @@ proposition de la faculté concernée, si le détenteur ou la détentrice du tit
 l'Université en matière de recherche et d'enseignement.
 Art. 16
 Titre de professeur(e) titulaire
-1 La direction de l'Université peut, sur proposition des facultés, de la Conférence des unités universitaires
+1 La direction de l’Université peut, sur proposition des facultés et de la Conférence des unités
 
-centrales et de la Conférence cantonale des institutions de formation du personnel enseignant, délivrer le
+universitaires centrales, délivrer le titre de professeur ou de professeure titulaire aux privat-docents ou aux
 
-titre de professeur ou de professeure titulaire
-a
+chargés de cours travaillant à l’Université. Ces derniers doivent justifier d’une activité de recherche ou
+d’enseignement fructueuse de longue date et posséder des compétences scientifiques ou professionnelles
+reconnues. La direction de l’Université fixe les exigences en détail. [Teneur du 6. 2. 2008]
+2 Le droit de porter le titre s’éteint en cas de cessation de l’activité universitaire. [Teneur du 6. 2. 2008]
+3 ... [Abrogé le 6. 2. 2008]
 
-aux privat-docents travaillant à l'Université,
+Art. 16a [Introduit le 6. 2. 2008]
+Titre de professeur(e) associé(e)
+1 La direction de l’Université peut, sur proposition des facultés et de la Conférence des unités
 
-b
+universitaires centrales, délivrer le titre de professeur associé ou de professeure associée aux personnes
+exerçant à titre principal la fonction de privat-docent à l’Université, à condition que ces dernières soient au
+bénéfice d’une habilitation. La direction de l’Université fixe les exigences en détail.
+2 Le droit de porter le titre s’éteint en cas de cessation de l’activité universitaire. En cas d’abandon de
 
-aux chargés de cours de l'Université, qui se sont distingués par leur activité de recherche et
-d'enseignement.
+l’activité à la suite d’une maladie ou d’une invalidité et en cas de départ à l’âge légal de la retraite, le titre
+peut continuer d’être porté.
+3 La transformation du titre de professeur associé ou de professeure associée en titre de professeur ou
 
-2 Le droit de porter le titre s'éteint en cas de cessation de l'activité universitaire. En cas d'abandon de
-
-l'activité à la suite d'une maladie ou d'une invalidité et en cas de départ à l'âge légal de la retraite, le titre
-peut continuer d'être porté.
-3 La transformation du titre de professeur ou de professeure ordinaire en titre de professeur ou
-
-professeure honoraire est réservée.
+professeure honoraire ou de professeur ou professeure titulaire est réservée.
 Art. 17
 Titre de professeur(e) honoraire
 1 Le sénat peut, sur proposition de la direction de l'Université, conférer le titre de professeur ou de
@@ -224,12 +227,15 @@ activité d'enseignement, avec l'Université.
 institutions de formation du personnel enseignant jouissent du droit de proposition.
 Art. 18
 Titre de docteur(e) honoris causa
-1 Les facultés peuvent, au nom de l'Université, délivrer le titre de docteur ou docteure honoris causa à des
+1 Les facultés peuvent, au nom de l’Université, délivrer le titre de docteur ou docteure honoris causa à des
 
 personnalités ayant rendu des services exceptionnels à la science ou à la profession ou pour honorer
-l'œuvre de toute une vie.
-2 En règle générale, chaque faculté ne délivre pas plus d'un titre de docteur honoris causa par année.
-3 Les facultés fixent les autres conditions dans leur règlement d'organisation.
+l’oeuvre de toute une vie. La direction de l’Université dispose du même droit sous réserve d’une
+confirmation par le sénat. [Teneur du 6. 2. 2008]
+2 En règle générale, les facultés ou la direction de l’Université ne délivrent pas plus [Teneur du 6. 2. 2008]
+
+d'un titre de docteur honoris causa par année.
+3 Les facultés peuvent fixer d’autres conditions dans leur règlement d’organisation. [Teneur du 6. 2. 2008]
 
 Art. 19
 Autres grades et titres
@@ -270,9 +276,9 @@ Art. 22
 Compétences
 1 La direction de l'Université est responsable de l'élaboration et du choix des méthodes d'évaluation, du
 
-suivi et de l'analyse des évaluations ainsi que de la mise en œuvre de celles-ci pour l'Université dans son
-ensemble. Elle est assistée de la Commission d'évaluation (commission permanente) qui constitue un
-organe consultatif.
+suivi et de l'analyse des évaluations ainsi que de la mise en uvre de celles-ci pour l'Université dans son
+ensemble. Elle est assistée de la Commission d’assurance et de développement de la qualité [Teneur du
+24. 10. 2007] (commission permanente) qui constitue un organe consultatif.
 2 Les facultés et d'autres unités administratives équivalentes sont responsables de la mise en œuvre des
 
 évaluations à leur niveau. Elles peuvent organiser également leurs propres évaluations, en plus de celles
@@ -282,7 +288,7 @@ qui sont prescrites.
 équivalentes et leur apporteune aide technique.
 4 Le droit de participation et de codécision des membres du corps enseignant visés à l'article 21, 1er
 
-alinéa, lettres b à e LUni [RSB 436.11], des assistants et assistantes ainsi que des étudiants et étudiantes
+alinéa, lettres b à e LUni [RSB 436.11] , des assistants et assistantes ainsi que des étudiants et étudiantes
 est garanti.
 Art. 23
 Mise en œuvre
@@ -315,6 +321,7 @@ Représentation de l'Université à l'extérieur
 2 Il, elle ou un autre membre habilité par le règlement interne de la direction de l'Université conclut des
 
 contrats et d'autres conventions, notamment des conventions de prestations, avec des tiers au nom de
+
 l'Université.
 Art. 26
 Collaboration spécifique avec des tiers
@@ -324,7 +331,6 @@ Collaboration spécifique avec des tiers
 aux organes et commissions dépendant des unités interfacultaires et unités universitaires centrales ainsi
 qu'à ces unités elles-mêmes.
 2 Ces organismes informent régulièrement la direction de l'Université de leur collaboration.
-
 3 La direction de l'Université aide les facultés et les autres unités administratives à défendre leurs intérêts
 
 vis-à-vis des tiers.
@@ -364,37 +370,34 @@ Art. 30
 1 L'Université coordonne les activités bibliothécaires.
 2 Elle conclut une convention de prestations avec la bibliothèque municipale et universitaire.
 
-Art. 31
-Collegium generale et Commission académique
-1 Afin de promouvoir le dialogue interdisciplinaire et la collaboration de l'Université avec le public,
+Art. 31 [Teneur du 6. 2. 2008]
+Collegium generale et Forum für Universität und Gesellschaft [Teneur du 24. 10. 2007]
+1 Afin de promouvoir le dialogue interdisciplinaire et la collaboration de l’Université avec le public,
 
-l'Université dispose du Collegium generale et de la Commission académique:
-a
+l’Université dispose du Collegium generale et du Forum für Universität und Gesellschaft de l’Université de
+Berne. Ce dernier forme une unité indépendante rattachée à l’Université de Berne et investie d’un mandat
+spécial au sens de l’article 49 LUni [RSB 436.11].
+2 Le Collegium generale organise des activités interdisciplinaires et des manifestations de culture
 
-Le Collegium generale organise des activités interdisciplinaires et des manifestations de culture
-générale à l'intention de la communauté universitaire et du grand public.
+générale à l’intention de la communauté universitaire et du grand public.
+3 Le Forum für Universität und Gesellschaft entretient, sur mandat de l’Université, le dialogue entre celle-
 
-b
+ci-ci et la société. Il s’interroge sur des problématiques scientifiques et sociétales en vue de faciliter
 
-La Commission académique se penche sur des questions d'actualité et sur certains problèmes
-de société qu'elle met au programme d'activités interdisciplinaires de recherche et
-d'enseignement.
+l’échange réciproque entre la société et l’Université et d’améliorer leur compréhension mutuelle. Il mène à
+cette fin des projets interdisciplinaires. Le sénat fixe les modalités de détail dans un règlement.
+4 Le Collegium generale et le Forum für Universität und Gesellschaft coordonnent leurs activités.
+5 Les facultés et les autres unités administratives sont tenues de participer à la planification et à la mise
 
-Ces deux commissions coordonnent leurs activités.
-2 ... [Abrogé le 12. 12. 2001]
-3 Les facultés et les autres unités administratives sont tenues de participer à la planification et à la mise
-
-en œuvre des activités et des projets organisés par le Collegium generale et la Commission académique.
+en œuvre des activités et des projets organisés par le Collegium generale et par le Forum für Universität
+und Gesellschaft.
 Art. 32
 Université du troisième âge
 L'Université soutient l'activité de la Fondation de l'Université du troisième âge et collabore avec elle.
-
 Art. 33
 Activités de relations publiques universitaires
 1. Par le service d'information
-1 L'Université gère un service d'information, qui dépend de la Commission de l'information (commission
-
-permanente).
+1 L'Université gère un service d'information. [Teneur du 24. 10. 2007]
 2 Le service d'information informe régulièrement de manière appropriée la communauté universitaire et le
 
 public des principaux aspects de la vie universitaire et se tient à la disposition des citoyens et des
@@ -458,7 +461,6 @@ facultaires qui préparent ou prennent des décisions concernant le personnel ou
 2. Association des étudiants et des étudiantes (AEB)
 Art. 37
 Adhésion et organisation
-
 1 Les étudiants et les étudiantes immatriculés forment l'Association des étudiants et des étudiantes de
 
 l'Université de Berne (AEB). L'AEB est une corporation de droit public dotée de la personnalité juridique.
@@ -589,6 +591,7 @@ Octroi d'un congé
 grossesse, de stage lié à la formation et ne s'inscrivant pas dans le programme d'études, de service
 militaire ou de service civil sont dans l'incapacité totale de suivre les cours pendant une longue période
 peuvent se voir octroyer un congé par la direction de l'Université.
+
 2 Un congé est octroyé pour un semestre, au maximum deux fois d'affilée et au plus quatre fois.
 3 Les étudiants et étudiantes bénéficiant d'un congé ne peuvent suivre aucun cours mais sont autorisés à
 
@@ -667,6 +670,7 @@ soit perdu ou ne lui soit pas acheminé. [Anciens alinéas 1 à 3]
 
 concernant la présentation des formulaires, les pièces à produire pour l'immatriculation, le formulaire de
 contrôle, le livret d'étudiant et la carte de légitimation. [Anciens alinéas 1 à 3]
+
 2. Discipline
 Art. 52
 1 Les étudiants et les étudiantes qui contreviennent au règlement interne ou qui, dans le cadre de leurs
@@ -677,7 +681,6 @@ de la doyenne de la faculté concernée et dans les cas graves, du recteur ou de
 
 l'Université et prendre les autres mesures propres à maintenir la bonne marche de l'Université. La
 poursuite judiciaire est réservée.
-
 3 Les règles disciplinaires s'appliquant au personnel universitaire sont régies par les prescriptions de la
 
 législation cantonale sur le personnel.
@@ -725,6 +728,7 @@ dérogation à cette représentation.
 Art. 57
 Représentation du corps enseignant visé à l'article 21, 1er alinéa, lettres b à e LUni, des assistants et
 assistantes et des étudiants et étudiantes
+
 1 Le corps enseignant visé à l'article 21, 1er alinéa, lettres bà eLUni [RSB 436.11] , les assistants et les
 
 assistantes ainsi que les étudiants et les étudiantes sont en principe représentés dans une juste proportion
@@ -788,6 +792,7 @@ visé à l'article 21, 1er alinéa, lettres bà eLUni [RSB 436.11], des assistan
 
 4. Participation et codécision dans les instituts et cliniques ainsi que dans les unités
 interfacultaires et les unités universitaires centrales
+
 Art. 62
 Instituts et cliniques
 1 Les règlements d'organisation des facultés peuvent prévoir la participation et la codécision du personnel
@@ -797,7 +802,6 @@ universitaire ainsi que des étudiants et des étudiantes dans les instituts et 
 
 Art. 63
 Unités interfacultaires et unités universitaires centrales
-
 1 L'organe dont dépend chaque unité peut prévoir la participation et la codécision du personnel
 
 universitaire dans les unités interfacultaires et les unités universitaires centrales. Il édicte pour ce faire les
@@ -1076,6 +1080,7 @@ l'extérieur.
 3 Ils se chargent de certains domaines d'activité, président les commissions spécialisées de la direction
 
 de l'Université et remplissent d'autres tâches qui leur sont assignées par la législation sur l'Université ou le
+
 règlement interne.
 Art. 71
 4. Directeur ou directrice académique et directeur administratif ou directrice administrative
@@ -1083,7 +1088,6 @@ Le directeur ou la directrice académique et le directeur administratif ou la di
 respectivement à la tête de la direction académique et de la direction administrative et remplissent les
 tâches qui leur sont assignées par le règlement interne ou par le recteur ou la rectrice.
 1.3 Commissions
-
 1.3.1 Commissions permanentes
 Art. 72
 Types de commission
@@ -1092,7 +1096,7 @@ Types de commission
 a
 
 Commissions investies de tâches concernant l'Université dans son ensemble:
-1. Commission académique,
+1. ... [Abrogé le 24. 10. 2007]
 2. Collegium generale.
 
 b
@@ -1100,7 +1104,7 @@ b
 Commissions spécialisées de la direction de l'Université:
 1. Commission des finances et de planification, [Teneur du 29. 6. 2005]
 2. ... [Abrogé le 29. 6. 2005]
-3. Commission pour la présentation de rapports et l'évaluation,
+3. Commission d’assurance et de développement de la qualité, [Teneur du 24. 10. 2007]
 4. Commission pour la promotion de la relève universitaire.
 
 c
@@ -1115,7 +1119,7 @@ Commission des services centraux:
 3. Commission des relations internationales,
 4. Commission de l'égalité entre l'homme et la femme à l'Université de Berne,
 5. Commission des services informatiques,
-6. Commission de l'information,
+6. ... [Abrogé le 24. 10. 2007]
 7. Commission bibliothécaire centrale de l'Université (CBCU).
 
 2 Les séances des commissions permanentes ne sont pas publiques.
@@ -1136,6 +1140,7 @@ communauté universitaire.
 représentante avec voix consultative dans chacune des commissions désignées par le sénat.
 Art. 74
 Tâches
+
 1. En général
 1 Les commissions permanentes
 
@@ -1216,6 +1221,7 @@ l'autoadministration dans les limites de la législation sur l'Université.
 2 Les facultés sont organisées en instituts et cliniques. Certains instituts et cliniques peuvent être
 
 regroupés en départements. Les règlements d'organisation des facultés règlent leur statut et leurs tâches.
+
 3 Les règlements d'organisation des facultés peuvent prévoir la formation de commissions et de comités
 
 permanents.
@@ -1228,7 +1234,6 @@ Tâches
 1 Les facultés remplissent les tâches qui leur sont assignées par la législation sur l'Université, le sénat et
 
 la direction de l'Université. Elles se voient attribuer les tâches qu'aucun autre organe universitaire n'est
-
 mieux à même d'accomplir (principe de subsidiarité).
 2 Elles sont notamment chargées, dans les limites de leur compétence,
 
@@ -1320,6 +1325,7 @@ h
 les grades, titres et diplômes délivrés par la faculté.
 
 Art. 82
+
 Règlements d'études
 1 Les facultés édictent des règlements d'études.
 2 Ces règlements comprennent au minimum, sous réserve de réglementations cantonales et fédérales,
@@ -1394,7 +1400,6 @@ Généralités
 1 Le sénat peut créer des unités universitaires centrales chargées d'accomplir des tâches scientifiques ou
 
 d'autres tâches dévolues à l'Université. Ces unités accomplissent leurs tâches conformément à la décision
-
 instituant leur création, en collaboration avec l'organe ou la commission dont elles dépendent.
 2 Les unités universitaires centrales qui pratiquent une activité scientifique dépendent chacune d'une
 
@@ -1461,6 +1466,7 @@ décerner.
 4 Le sénat fixe les modalités de détail dans un règlement.
 
 Art. 91
+
 Centre de coordination de la formation continue
 1 Le Centre de coordination de la formation continue (CCFC) aide et encadre les facultés, les instituts et
 
@@ -1526,6 +1532,7 @@ Taxes d'utilisation
 1 Une taxe couvrant la totalité des coûts est prélevée pour l'utilisation de services tels que les services
 
 informatiques, les photocopieuses et les divers distributeurs automatiques.
+
 2 L'utilisation de l'infrastructure universitaire par des tiers, telle que la location de salles ou la fréquentation
 
 des bibliothèques n'est admise que dans la mesure où elle n'entrave pas le fonctionnement de l'Université.
@@ -1536,7 +1543,6 @@ particulier, les taxes prélevées pour l'utilisation de l'infrastructure univer
 réduites ou supprimées.
 Art. 96
 2. Pour les bibliothèques en particulier
-
 1 La fréquentation des bibliothèques universitaires est en principe gratuite pour les membres de la
 
 communauté universitaire.
@@ -1583,6 +1589,7 @@ facultés peuvent continuer d'appliquer cette réglementation jusqu'à la fin de
 2000/2001.
 Art. 102
 3. Limitations de la durée des études
+
 Les règlements d'études prévoient des délais transitoires pour l'introduction de limitations de la durée des
 études pour les étudiants et étudiantes déjà immatriculés.
 Art. 103
@@ -1591,7 +1598,6 @@ Jusqu'à l'entrée en vigueur des dispositions légales concernant la Conférenc
 de formation du personnel enseignant prévues par l'article 50 LUni [RSB 436.11 du 5. 9. 1996] , la
 Conférence des institutions de formation des enseignants visée à l'article 4, 2e alinéa de la loi du 7 février
 1954 sur l'Université [RSB 436.11 du 7. 2. 1954] exerce les droits de participation et de codécision dévolus
-
 à la Conférence cantonale des institutions de formation du personnel enseignant.
 Art. 104
 Entrée en vigueur
@@ -1625,3 +1631,12 @@ ROB 05–68; en vigueur dès le 1. 9. 2005
 ROB 06–35; en vigueur dès le 1. 5. 2006
 22.11.2006 St
 ROB 07–14; en vigueur dès le 1. 2. 2007
+24.10.2007 St
+ROB 07–125; en vigueur dès le 1. 1. 2008
+6.2.2008 St
+ROB 08–20; en vigueur dès le 1. 3. 2008
+Disposition transitoire
+Les personnes qui détiennent actuellement le titre de professeur ou de professeure titulaire, exercent leur
+fonction à titre principal et sont au bénéfice d’une habilitation, obtiennent en remplacement de ce titre celui
+de professeur associé ou professeure associée au 1er mars 2008. La direction de l’Université statue sur
+les exceptions pour des motifs importants.
