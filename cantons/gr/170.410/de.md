@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.410"
 title: "Personalverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/49873/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/49881/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9422"
 format: "pdf"
 ---
@@ -476,10 +476,10 @@ wird die Zulage entsprechend reduziert.
 5 Beziehen zwei teilzeitlich angestellte Mitarbeitende dieselbe Besondere Sozialzulage, darf die Gesamtsumme die volle
 
 Zulage nicht übersteigen.
-6 Die Besondere Sozialzulage wird in dem Monat, in dem der Anspruch beginnt oder erlischt, ganz ausgerichtet.
+6 Die Besondere Sozialzulage wird in dem Monat, in dem der Anspruch beginnt oder erlischt, ganz
 
-Änderungen in der Anspruchsberechtigung sind dem POA unverzüglich zu melden. Verspätet gemeldeten Ansprüchen
-wird rückwirkend für höchstens fünf Jahre entsprochen.
+ausgerichtet. Änderungen in der Anspruchsberechtigung sind dem POA unverzüglich zu melden. Verspätet gemeldeten
+Ansprüchen wird rückwirkend für höchstens fünf Jahre entsprochen.
 Art.
 
 23
@@ -1413,6 +1413,7 @@ Ausgleich von Krankheits- oder Unfalltagen während der Ferien
 
 Erholungszweck der Ferien dadurch vereitelt wird.
 2 Der Ausgleich ist mit einem Arztzeugnis, das die Arbeitsunfähigkeit vom ersten Tag an bescheinigt, geltend zu machen.
+
 3 Werden die Ferien während teilweiser krankheits- oder unfallbedingter Arbeitsunfähigkeit bezogen, zählen sie voll.
 
 Davon ausgenommen ist der Bezug einzelner Ferientage.
@@ -1512,6 +1513,7 @@ Abschiedsgeschenk
 1 Die Dienststellen können austretenden Mitarbeitenden nach fünf erfüllten Dienstjahren ein Abschiedsgeschenk
 
 überreichen.
+
 2 Der Wert des Geschenkes darf nach 5 Dienstjahren höchstens 100 Franken, nach 10 Dienstjahren höchstens 200
 
 Franken und nach 15 Dienstjahren höchstens 400 Franken betragen.
@@ -1783,17 +1785,25 @@ oder des Mitarbeiters im Interesse des Kantons liegt.
 
 a)
 
-Interessengrad 1: Aus- oder Weiterbildung im überwiegenden Interesse des Kantons;
+Interessengrad 1:
+
+Aus- oder Weiterbildung im überwiegenden Interesse
+des Kantons;
 
 b)
 
-Interessengrad 2: Aus- oder Weiterbildung im beidseitigen Interesse von Kanton und
-Mitarbeiterin oder Mitarbeiter;
+Interessengrad 2:
+
+Aus- oder Weiterbildung im beidseitigen Interesse von
+Kanton und Mitarbeiterin oder Mitarbeiter;
 
 c)
 
-Interessengrad 3: Aus- oder Weiterbildung vorwiegend oder ausschliesslich im
-privaten Interesse der Mitarbeiterin oder des Mitarbeiters.
+Interessengrad 3:
+
+Aus- oder Weiterbildung vorwiegend oder
+ausschliesslich im privaten Interesse der Mitarbeiterin
+oder des Mitarbeiters.
 
 4 Die Übernahme der Kosten wird in der Regel nach folgendem Schema berechnet:
 
@@ -1811,14 +1821,13 @@ bis zu
 
 bis zu
 
-Kurskosten und
-Spesen
+Kurskosten und Spesen
 
 100 Prozent
 
 50 Prozent
 
-–
+--
 
 Lohnkosten
 
@@ -1826,7 +1835,7 @@ Lohnkosten
 
 100 Prozent
 
-–
+--
 
 5 Über die Höhe der Kostenbeteiligung entscheidet die Dienststelle im Einvernehmen mit dem POA.
 
@@ -1839,7 +1848,6 @@ Art.
 1 Übersteigen die Aufwendungen des Kantons (Kurskosten, Spesen, Lohnkosten einschliesslich Funktionszulagen,
 
 Besondere Sozialzulagen, 13. Monatslohn und Beiträge an soziale Einrichtungen) pro zusammenhängende Aus- oder
-
 Weiterbildung 8 000 Franken, ist die Mitarbeiterin oder der Mitarbeiter unter den nachfolgenden Voraussetzungen zur
 Rückzahlung des übersteigenden Teils verpflichtet.
 2 Die Rückzahlungspflicht entsteht, wenn die Mitarbeiterin oder der Mitarbeiter innert zwei Jahren nach Beendigung der
@@ -1930,7 +1938,7 @@ BR 170.400
 
 6
 
-Artikel 16 Absatz 2 tritt am 1. Januar 2008 in Kraft – siehe FN zu Art. 70
+Artikel 16 Absatz 2 tritt am 1. Januar 2008 in Kraft – siehe Art. 70 Abs. 2
 
 7
 
@@ -1946,7 +1954,7 @@ BR 170.400
 
 10
 
-Artikel 42 Absatz 1 dritter Satz tritt am 1. Januar 2008 in Kraft – siehe FN zu Art. 70.
+Artikel 42 Absatz 1 dritter Satz tritt am 1. Januar 2008 in Kraft – siehe Art. 70 Abs. 2.
 
 11
 
