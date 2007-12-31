@@ -3,877 +3,702 @@ jurisdiction: "LU"
 number: "1"
 title: "Verfassung des Kantons Luzern"
 lang: "de"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/57033/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/57046/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10797"
 format: "pdf"
 ---
 
-Staatsverfassung
-des Kantons Luzern
-vom 29. Januar 1875 *
+Nr. 1
+Verfassung des Kantons Luzern
+vom 17. Juni 2007* (Stand 1. Januar 2008)
 
-I. Allgemeine Grundsätze 1
+Die Luzernerinnen und Luzerner,
+in Verantwortung vor Gott, gegenüber den Mitmenschen und der Natur und im Bestreben, Luzern als starken Kanton weiterzuentwickeln,
+geben sich folgende Verfassung:
+
+I. Allgemeines
 §1
 
-Kanton Luzern als Bundesglied 2
+Kanton Luzern
 
-Der Kanton Luzern ist ein demokratischer Freistaat und als solcher, soweit die Kantonalsouveränität durch
-die Bundesverfassung nicht beschränkt wird, ein souveränes Bundesglied der Schweizerischen
-Eidgenossenschaft.
 1
+
+Der Kanton Luzern ist ein freiheitlicher, demokratischer und sozialer Rechtsstaat.
 
 2
 
-Die Souveränität beruht in der Gesamtheit des Volkes.
+Er ist ein Kanton der Schweizerischen Eidgenossenschaft.
 
 §2
 
-Glaubens- und Gewissensfreiheit
+Grundsätze staatlichen Handelns
 
-Die Glaubens- und Gewissensfreiheit und die freie Ausübung gottesdienstlicher Handlungen werden nach
-Massgabe der Art. 49–52 und 58 der Bundesverfassung gewährleistet.
-§3
-
-Schulen
-
-Der Kanton sorgt unter Beobachtung der Vorschriften des Art. 27 der Bundesverfassung für den
-öffentlichen Unterricht.
 1
+
+Grundlage und Schranke staatlichen Handelns ist das Recht.
 
 2
 
-Die Leitung der öffentlichen Schulen steht ausschliesslich den Staatsbehörden zu.
+Staatliches Handeln muss im öffentlichen Interesse liegen und verhältnismässig sein.
 
-Die Freiheit des Privatunterrichts wird unter Wahrung der gesetzlichen Aufsicht der Staatsbehörde über die
-Erreichung des Lehrziels der öffentlichen Primarschule grundsätzlich anerkannt.
 3
 
-4
+Staatliche Organe und Private handeln nach Treu und Glauben.
 
-Den Gemeinden wird die Wahl der Volksschullehrer gewährleistet.
+§3
+
+Individuelle Verantwortung
+
+1
+
+Jede Person hat die Pflichten zu erfüllen, die ihr durch die Rechtsordnung auferlegt
+werden.
+2
+
+Sie trägt Verantwortung für sich selbst und Mitverantwortung für die Gemeinschaft
+und die Erhaltung der Lebensgrundlagen.
+* K 2007 253 und G 2007 189; Abkürzung KV. Nach Einsicht in die Botschaft vom 22. November 2005
+(GR 2006 1693) hat der Grosse Rat den Entwurf der Kantonsverfassung am 30. Januar 2007 beschlossen. Die Verfassung wurde in der Volksabstimmung vom 17. Juni 2007 angenommen (K 2007 1772).
+Am 12. Juni 2008 haben die eidgenössischen Räte die Verfassung gewährleistet (BBl 2008 5789).
+
+2
+
+Nr. 1
+
+3
+
+Sie trägt nach ihren Kräften zur Bewältigung der Aufgaben in Staat und Gesellschaft
+bei.
 
 §4
 
-Rechtsgleichheit
-
-Es gibt im Kanton Luzern keine Vorrechte, weder der Orte, noch der Geburt, der Personen oder Familien,
-sondern alle Bürger sind an politischen Rechten und vor dem Gesetze gleich.
+Solidarität und Subsidiarität
+Kanton und Gemeinden beachten den Grundsatz der Solidarität. Sie setzen sich für den
+Ausgleich in der Gesellschaft und zwischen den Kantonsteilen ein. Wer Ausgleichsleistungen in Anspruch nehmen will, hat selbst alles Zumutbare zu unternehmen, um seine
+Lage zu verbessern.
 1
 
 2
 
-Jeder Bürger hat, wenn er die erforderlichen Eigenschaften besitzt, Zutritt zu allen Stellen und Ämtern.
+Kanton und Gemeinden handeln nach dem Grundsatz der Subsidiarität. Sie übernehmen Aufgaben von öffentlichem Interesse, soweit Einzelne oder Organisationen sie
+nicht angemessen erfüllen. Der Kanton übernimmt jene Aufgaben, welche die Kraft der
+Gemeinden übersteigen oder die einer einheitlichen Regelung bedürfen.
 
 §5
+
+Zusammenarbeit mit Bund und Kantonen
+
 1
 
-Persönliche Freiheit, Gewährleistung des ordentlichen Richters
-
-Die persönliche Freiheit und die Unverletzlichkeit der Wohnung sind gewährleistet.
-
-Niemand darf gerichtlich verfolgt, verhaftet oder in Verhaft gehalten und keine Hausuntersuchung darf
-vorgenommen werden, ausser in den vom Gesetze vorgesehenen Fällen und auf die vom Gesetze
-vorgeschriebene Weise.
+Der Kanton wirkt an der Gestaltung des Bundes mit und unterstützt ihn bei der Erfüllung seiner Aufgaben.
 2
 
-Absatz 3 3
+Er wahrt seine Interessen beim Bund.
 
+3
+
+Er nimmt seinen Gestaltungsspielraum bei der Erfüllung der Aufgaben wahr, die ihm
+der Bund überträgt.
 4
 
-Eine ungesetzliche Verhaftung gibt dem Betreffenden Anspruch auf volle Entschädigung.
-
-5
-
-Niemand darf seinem ordentlichen Richter entzogen werden.
+Er arbeitet mit den anderen Kantonen zusammen.
 
 §6
-
-Meinungs- und Pressefreiheit
-
-Die Freiheit der Meinungsäusserung in Wort und Schrift sowie die Freiheit der Presse ist gesichert. Der
-Richter bestraft den Missbrauch dieser Freiheit nach gesetzlicher Vorschrift.
 1
-
-Wegen eines Pressevergehens darf vor einem richterlichen Urteile keine Verhaftung vorgenommen werden,
-ausgenommen, wo es sich um ein Kriminalverbrechen handelt.
 2
+
+Gliederung des Kantons
+Das Kantonsgebiet gliedert sich in Gemeinden.
+Es wird in Wahlkreise aufgeteilt.
+
+3
+
+Zur dezentralen Erfüllung von Gerichts- und Verwaltungsaufgaben werden weitere
+Einteilungen gebildet.
 
 §7
-1
 
-Petitionsrecht
+Amtssprache
 
-Das freie Petitionsrecht ist gewährleistet.
-
-Jeder Einwohner, einzeln oder mit andern vereint, jede Gemeinde oder Korporation hat das Recht, den
-Behörden Wünsche, Anliegen oder Beschwerden schriftlich in anständiger Fassung einzureichen.
-2
+Die Amtssprache ist Deutsch.
 
 §8
 
-Vereinsfreiheit
-
-Die Verfassung garantiert die Befugnis der Einwohner, unter sich Vereine zu bilden, welche weder in ihren
-Zwecken noch in den dafür bestimmten Mitteln rechtswidrig oder staatsgefährlich sind.
 §9
 
-Eigentumsgarantie
+Wappen
+Das Wappen des Kantons ist hälftig gespalten in Blau und Weiss.
 
-Die Verfassung sichert die Unverletzlichkeit des Eigentums jeder Art für Private, Gemeinden und vom
-Staate anerkannte geistliche und weltliche Korporationen oder die gerechte und vorläufige Entschädigung für
-die Güter, deren Abtretung das öffentliche Interesse fordern sollte.
-1
+Hauptort
+Hauptort des Kantons ist die Stadt Luzern.
 
-2
+Nr. 1
 
-Die Forderung der Entschädigung, wenn sie streitig wird, ist Rechtssache.
-
-§ 10
-
-Handels- und Gewerbefreiheit
-
-Die Handels- und Gewerbefreiheit ist anerkannt. Das Gesetz wird, innert den Grenzen der Bundesverfassung,
-diejenigen beschränkenden Bestimmungen festsetzen, welche das allgemeine Wohl erfordert.
-§ 11 4
-
-Einkommens- und Vermögenssteuer
-
-Einkommen und Vermögen sind nach den Bestimmungen der Gesetzgebung zu versteuern.
-
-§ 12
-1
-
-Abschaffung der Feudallasten
-
-Die fortdauernde Loskäuflichkeit der Zehnten und Grundzinse ist gesichert.
-
-Der Noval- oder Neubruchzehnten von Rüti- oder Waldboden, wenn er nicht während der letzten zehn Jahre
-geleistet wurde, ist ohne Entschädigung aufgehoben. Das Gesetz bestimmt das Nähere.
-2
-
-Der Boden soll mit keiner nicht loskäuflichen Last, gemäss welcher der Grundeigentümer etwas leisten
-muss, belegt sein, noch belegt werden.
 3
 
-§ 12 bis 5 Beiträge an Güterstrassen, Förderung der Landwirtschaft
-Für die Anlage öffentlicher Güterstrassen leistet der Kanton Beiträge, ebenso für Bodenverbesserungen und
-andere Bestrebungen zur Verbesserung des land- und alpwirtschaftlichen Betriebes, an welche der Bund
-Unterstützungen gewährt. Die Voraussetzungen, unter denen die Beiträge geleistet werden, sowie deren
-Höhe stellt ein Gesetz fest.
-§ 13 6
+II. Grundrechte
+§ 10
 
-Amtszwang
+Gewährleistung der Grundrechte
 
-Wer durch unmittelbare Volkswahl mit der Bekleidung eines Amtes betraut wird, ist in der Regel
-verpflichtet, es mindestens für eine Amtsdauer anzunehmen.
-§ 14 7
-§ 15
-
-Verbot ausländischer Titel, Orden und Pensionen
-
-Kein Beamter darf bürgerliche oder militärische Stellen, Titel, Orden oder Pensionen von fremden Staaten
-ohne Bewilligung der obersten Landesbehörde annehmen (Art. 12 der Bundesverfassung).
-§ 16 8
-
-Dienstverhältnis der Behördemitglieder und des Personals
-im öffentlichen Dienst 8a
-
-Das Dienstverhältnis, die Rechte, die Pflichten und die Verantwortlichkeit der Mitglieder des Grossen
-Rates, des Regierungsrates, des Obergerichts und des Verwaltungsgerichts sowie der andern Behörden und
-aller im Dienst der öffentlichen Gemeinwesen und ihrer Anstalten stehenden Personen werden, unter
-Vorbehalt der Verfassungsbestimmungen, im Gesetz geregelt. 8a
 1
 
-Das Gesetz kann auch bestimmen, in welchem Alter die ihm unterstellten Personen in den Ruhestand zu
-treten haben.
+Die Würde des Menschen ist zu achten und zu schützen.
+
 2
+
+Die Grundrechte sind nach Massgabe der Bundesverfassung 1 gewährleistet.
+
+III. Aufgaben von Kanton und Gemeinden
+§ 11
+
+Aufgaben
+
+Kanton und Gemeinden nehmen die Aufgaben wahr, die ihnen durch die Gesetzgebung
+übertragen sind, namentlich in den Bereichen
+a. öffentliche Sicherheit und Ordnung,
+b. wirtschaftliche Entwicklung,
+c. Bildung,
+d. Gesundheit,
+e. soziale Sicherheit,
+f. Raumplanung,
+g. Verkehr und Infrastruktur,
+h. Umweltschutz und Energie,
+i. Kultur,
+j. Sport.
+
+§ 12
+
+Grundsätze
+Kanton und Gemeinden beachten bei der Erfüllung ihrer Aufgaben, dass Würde, Rechte und Freiheiten der Menschen geschützt werden und dass die öffentliche Ordnung gewahrt bleibt.
+1
+
+2
+
+Sie achten darauf, dass die Familie als Grundgemeinschaft der Gesellschaft geschützt
+und in Ergänzung zu persönlicher Verantwortung und privater Initiative gefördert wird,
+insbesondere durch finanzielle Ausgleichsleistungen und familienergänzende Kinderbetreuung.
+3
+
+Sie achten darauf, dass die natürlichen Lebensgrundlagen erhalten werden und dass die
+wirtschaftliche Entwicklung allen dient.
+
+1
+
+SR 101
+
+4
+
+Nr. 1
+
+§ 13
+
+Erfüllung der Aufgaben
+
+1
+
+Kanton und Gemeinden erfüllen ihre Aufgaben bevölkerungsnah, wirksam und kostenbewusst.
+2
+
+Der Kanton erfüllt seine Aufgaben dezentral, wenn sie sich dafür eignen und der wirtschaftliche Einsatz der Mittel es erlaubt.
+
+§ 14
+
+Übertragung von Aufgaben
+
+1
+
+Kanton und Gemeinden können die Erfüllung von Aufgaben im Rahmen der Gesetzgebung Personen und Organisationen des öffentlichen oder des privaten Rechts übertragen.
+
+2
+
+Sie können Organisationen des öffentlichen und des privaten Rechts schaffen oder sich
+daran beteiligen.
+3
+
+Das Gesetz stellt den Rechtsschutz und die Aufsicht sicher.
+
+§ 15
+Überprüfung der Aufgaben
+Die Aufgaben sind regelmässig daraufhin zu überprüfen, ob sie notwendig und finanziell tragbar sind und ob sie wirksam, wirtschaftlich und vom geeigneten Leistungserbringer erfüllt werden.
+
+IV. Politische Rechte und Bürgerrecht
+1. Politische Rechte
+a. Stimmrecht
+
+§ 16
+
+Stimmberechtigung
+
+Das Stimmrecht steht allen Schweizerinnen und Schweizern zu, die im Kanton Luzern
+politischen Wohnsitz haben und in eidgenössischen Angelegenheiten stimmberechtigt
+sind.
 
 § 17
 
-Unvereinbarkeit wegen Verwandtschaft und Schwägerschaft
+Inhalt des Stimmrechts
 
-In einer richterlichen oder verwaltenden Behörde dürfen nicht gleichzeitig Mitglieder sein: Ehegatten,
-Blutsverwandte in gerader Linie und in der Seitenlinie bis und mit dem dritten Grad; Stiefeltern und
-Stiefkinder, Adoptiveltern und Adoptivkinder, Schwiegereltern und Schwiegerkinder, Schwägerinnen und
-Schwäger, solange die Personen, durch welche die Schwägerschaft begründet wurde, am Leben sind. 9
-1
+Das Stimmrecht umfasst das Recht, an Wahlen und Abstimmungen teilzunehmen, Initiativen und Referenden zu unterzeichnen und, unter Vorbehalt besonderer Wählbarkeitsvoraussetzungen, gewählt zu werden.
 
-2
+Nr. 1
 
-Das gleiche ist zu beobachten zwischen Präsident und Schreiber einer solchen Behörde.
+5
+
+b. Wahlen
 
 § 18
 
-Gewaltentrennung
+Volkswahlen
 
-Die vollziehende und richterliche Gewalt dürfen nie vereinigt werden. Das Gesetz hat die Grenzen dieser
-Gewalten sorgfältig auszuscheiden.
-1
-
-Bei Kompetenzstreitigkeiten zwischen der vollziehenden und richterlichen Gewalt (Konflikten) entscheidet
-die gesetzgebende Gewalt.
-2
+Die Stimmberechtigten wählen
+a. den Kantonsrat,
+b. den Regierungsrat,
+c. die Luzerner Mitglieder des Nationalrates und des Ständerates,
+d. den Gemeinderat,
+e. die Mitglieder des Gemeindeparlamentes, sofern ein solches besteht,
+f. weitere in der Rechtsordnung bezeichnete Behörden.
 
 § 19
-
-Wehrpflicht
-
-Sämtliche im Kanton wohnenden Schweizer Bürger sind nach Massgabe der Verfassung und Gesetzgebung
-des Bundes wehrpflichtig.
-§ 20
-
-Vertretung in Rechtssachen, Schiedsgerichtsbarkeit
-
-Jedem Bürger ist freigestellt, seine Rechtssachen entweder persönlich zu verfechten oder deren Verfechtung
-nach Massgabe eidgenössischer oder kantonaler Gesetze andern zu übertragen.
 1
 
-Kein Mitglied des Regierungsrates oder des Obergerichts darf die Rechtssachen anderer zum Verfechten
-übernehmen.
-2
+Wahlverfahren und Wahlkreise
 
-Schiedsrichterliche Urteile nach gesetzlichen Formen haben gleiche Rechtskraft wie die Urteile der
-richterlichen Behörden und werden wie diese vollzogen.
+Der Kantonsrat wird nach dem Proporzverfahren gewählt.
+
+2
+Das Gesetz bestimmt mindestens fünf Wahlkreise. Eine angemessene Vertretung der
+Kantonsteile ist zu gewährleisten.
 3
+
+Die Sitze werden nach der Bevölkerungszahl auf die Wahlkreise verteilt.
+
+4
+
+Der Regierungsrat und die Mitglieder des Ständerates werden nach dem Majorzverfahren gewählt. Dabei bildet der Kanton einen einzigen Wahlkreis.
+
+c. Initiativen
+
+§ 20
+
+Verfassungsinitiative
+
+5000 Stimmberechtigte können die Einleitung des Verfahrens zur Totalrevision oder die
+Änderung einzelner Teile der Kantonsverfassung verlangen.
 
 § 21
 
-Gemeindebürgerrecht, Niederlassungsfreiheit
+Gesetzesinitiative
 
-Jeder Bürger des Kantons kann das Bürgerrecht in jeder andern Gemeinde nach gesetzlichen Bestimmungen
-an sich bringen; jedoch muss derjenige, der sich einbürgern will, bereits drei Jahre in der betreffenden
-Gemeinde gewohnt haben.
-1
-
-Jeder Schweizer Bürger geniesst nach Massgabe der Bundesverfassung das Recht freier Niederlassung in
-jeder Gemeinde des Kantons.
-2
+4000 Stimmberechtigte können den Erlass, die Änderung oder die Aufhebung eines Gesetzes verlangen.
 
 § 22
 
-Kantonsbürgerrecht
-
-Vorbehältlich der Bestimmungen der Bundesgesetzgebung in betreff der Bürgerrechtserteilung an
-Ausländer (Art. 44 der Bundesverfassung) wird das Kantonsbürgerrecht an Nichtkantonsbürger nach
-gesetzlichen Bestimmungen erteilt.
+Verfahrensbestimmungen
+Die Frist zur Einreichung der Unterschriften beträgt ein Jahr seit der amtlichen Veröffentlichung des Begehrens.
 1
 
-Das Ortsbürgerrecht 10 bildet die Grundlage des Kantonsbürgerrechts. Niemand kann jedoch letzteres
-erlangen, ohne wenigstens drei Jahre im Kanton gewohnt zu haben.
 2
+3
 
-Zwischentitel 11
-§ 23 12
+Der Kantonsrat beschliesst die Annahme oder die Ablehnung der Initiative.
 
-Einteilung des Kantons
+Für die Initiative auf Teilrevision der Kantonsverfassung und die Gesetzesinitiative
+gilt:
 
-Der Kanton Luzern ist in fünf Ämter, in Gerichtsbezirke, Friedensrichterkreise und in Gemeinden eingeteilt.
+6
 
-§ 24 13
+Nr. 1
 
-Hauptort des Kantons
+a. Die Begehren können in der Form der allgemeinen Anregung oder des ausgearbeiteten Entwurfes eingereicht werden.
+b. Sie müssen die Einheit der Form und die Einheit der Materie beachten.
+c. Einer Initiative kann der Kantonsrat einen Gegenentwurf gegenüberstellen.
 
-Die Stadt Luzern ist der Hauptort des Kantons.
+d. Referenden
 
-II. Stimmrecht 14
-§ 25 15
+§ 23
 
-Inhalt des Stimmrechts
+Obligatorisches Referendum
 
-Das Stimmrecht umfasst die Befugnis der stimmberechtigten Bürger, an Volkswahlen und
-Volksabstimmungen teilzunehmen, Volksbegehren zu unterzeichnen und, unter Vorbehalt besonderer
-Wählbarkeitsvoraussetzungen, vom Volke gewählt zu werden.
+Den Stimmberechtigten sind zur Abstimmung vorzulegen:
+a. der Beschluss über die Einleitung der Totalrevision der Kantonsverfassung und Änderungen der Kantonsverfassung,
+b. Gesetze und Beschlüsse des Kantonsrates, mit denen freibestimmbare Ausgaben für
+Vorhaben im Gesamtbetrag von mehr als 25 Millionen Franken bewilligt werden;
+bei wiederkehrenden Ausgaben ist vom Gesamtbetrag der einzelnen Betreffnisse
+auszugehen; ist dieser nicht feststellbar, ist der zehnfache Betrag einer Jahresausgabe massgebend,
+c. interkantonale und andere Verträge, die für den Kanton freibestimmbare Ausgaben
+von mehr als 25 Millionen Franken zur Folge haben,
+d. Vorlagen, die dem fakultativen Referendum unterliegen, wenn der Kantonsrat dies
+beschliesst,
+e. Initiativen, die der Kantonsrat ablehnt,
+f. Änderungen des Kantonsgebietes, ausgenommen Grenzbereinigungen,
+g. weitere, im Gesetz vorgesehene Beschlüsse des Kantonsrates.
+
+§ 24
+
+Fakultatives Referendum
+
+Den Stimmberechtigten sind auf Verlangen zur Abstimmung vorzulegen:
+a. Gesetze,
+b. Beschlüsse des Kantonsrates, mit denen freibestimmbare Ausgaben für Vorhaben im
+Gesamtbetrag von 3 bis 25 Millionen Franken bewilligt werden; bei wiederkehrenden Ausgaben ist vom Gesamtbetrag der einzelnen Betreffnisse auszugehen; ist dieser nicht feststellbar, ist der zehnfache Betrag einer Jahresausgabe massgebend,
+c. interkantonale und andere Verträge, die für den Kanton freibestimmbare Ausgaben
+von 3 bis 25 Millionen Franken zur Folge haben oder Gesetzesrecht beinhalten,
+d. Vereinigungen oder Aufteilungen von Gemeinden, die der Kantonsrat beschliesst,
+e. weitere, im Gesetz vorgesehene Beschlüsse des Kantonsrates.
+
+§ 25
+1
+
+Verfahrensbestimmungen zum fakultativen Referendum
+
+3000 Stimmberechtigte oder ein Viertel der Gemeinden können eine Volksabstimmung
+verlangen.
+
+Nr. 1
+
+7
+
+2
+Die Frist zur Einreichung der Unterschriften beträgt 60 Tage seit der amtlichen Veröffentlichung der Vorlage.
+
+e. Mitwirkung
+
 § 26
+
+Parteien
+
 1
 
-Stimmfähigkeit
+Die politischen Parteien wirken bei der Meinungs- und Willensbildung mit.
 
-Das Stimmrecht im Kanton und in den Gemeinden kann erlangen, wer stimmfähig ist. 16
-
-Stimmfähig sind Schweizerinnen und Schweizer, die das achtzehnte Altersjahr vollendet haben und von der
-Stimmfähigkeit nicht ausgeschlossen sind. 17
 2
 
-3
+Kanton und Gemeinden können sie in dieser Aufgabe unterstützen.
 
-Den Ausschluss von der Stimmfähigkeit ordnet das Gesetz. 16
+§ 27
 
-§ 27 18
+Vernehmlassungen
 
-Stimmberechtigung im Kanton
+1
 
-Im Kanton ist stimmberechtigt, wer stimmfähig ist und im Kantonsgebiet seinen politischen Wohnsitz hat.
-Das Gesetz bestimmt, wie und bis zu welchem Zeitpunkt vor einer Wahl oder Abstimmung der politische
-Wohnsitz zu begründen ist.
+Jede Person hat das Recht, im Rahmen von Vernehmlassungen zu kantonalen Verfassungs- und Gesetzesentwürfen sowie zu weiteren kantonalen Vorhaben von allgemeiner
+Tragweite Stellung zu nehmen.
+2
+
+Die politischen Parteien, die Gemeinden und die interessierten Kreise werden zur Stellungnahme eingeladen.
+
+2. Bürgerrecht
 § 28
-
-Stimmberechtigung in der Gemeinde 19
-
-In der Einwohnergemeinde ist stimmberechtigt, wer stimmfähig ist und im Gemeindegebiet seinen
-politischen Wohnsitz hat. Das Gesetz bestimmt, wie und bis zu welchem Zeitpunkt vor einer Wahl oder
-Abstimmung der politische Wohnsitz zu begründen ist. 19
 1
 
-In den Bürger-, Korporations- und Kirchgemeinden steht das Stimmrecht den Gemeindeangehörigen zu, die
-gleicherorts in der Einwohnergemeinde stimmberechtigt sind. 19a
+Wer das Bürgerrecht einer Luzerner Gemeinde besitzt, ist Bürger oder Bürgerin des
+Kantons.
 2
 
-Wenn jedoch die Bürgergemeinde Steuern erhebt, steht das Stimmrecht allen Stimmberechtigten der
-Einwohnergemeinde zu, ausgenommen bei Volksabstimmungen über die Erteilung des
-Gemeindebürgerrechts. 19a
+Das Gesetz regelt die Einbürgerung.
+
+V. Kantonale Behörden
+1. Gemeinsame Bestimmungen
+§ 29
+
+Grundsätze
+
+1
+
+Der Kantonsrat, der Regierungsrat und das Kantonsgericht nehmen die Aufgaben wahr,
+die ihnen Verfassung und Gesetz zuweisen.
+2
+
+Keine Behörde übt ihre Macht unbegrenzt und unkontrolliert aus.
+
 3
 
-4
+Die Behörden wirken zusammen und stimmen ihre Tätigkeiten aufeinander ab.
 
-Für die Realkorporations- und Kirchgemeinden kann das Gesetz die Stimmberechtigung ausdehnen. 19a
+8
 
-§ 29 20
-1
-
-Stimmregister
-
-Das Stimmrecht wird durch den Eintrag im Stimmregister nachgewiesen.
-
-2
-
-Die Anlage und Bereinigung der Stimmregister ordnet das Gesetz.
-
-Zwischentitel 21
+Nr. 1
 
 § 30
 
-Demokratische Regierungsform
+Wählbarkeit
 
-Das souveräne Volk übt seine Souveränitätsrechte teils unmittelbar durch seine stimmberechtigten 22 Bürger
-selbst aus, teils überträgt es deren Ausübung seinen Stellvertretern.
-
-III. Revision der Staatsverfassung 23
-1. Grundsätze 23
-
-§ 31 24
-
-Zulässigkeit der Revision, obligatorisches Referendum
-
-Die Verfassung kann auf dem Wege der nachfolgenden Bestimmungen revidiert werden, wenn die absolute
-Mehrheit der an der Abstimmung teilnehmenden Bürger es verlangt.
-
-2. Totalrevision 25
-
-§ 32 26
-
-Einleitung
-
-Die Totalrevision der Verfassung kann durch einen Beschluss des Grossen Rates oder durch eine
-Volksinitiative mit 5000 Unterschriften verlangt werden.
 1
 
-Eine Volksinitiative ist dem Grossen Rat zur Stellungnahme zu unterbreiten. Im übrigen wird das Verfahren
-der Initiative durch das Gesetz bestimmt.
+In den Kantonsrat, in den Regierungsrat und in die Gerichte ist wählbar, wer in kantonalen Angelegenheiten stimmberechtigt ist.
 2
 
-Die Einleitung der Totalrevision ist dem Volk innert sechs Monaten seit dem Beschluss des Grossen Rates
-oder seiner Stellungnahme zur Volksinitiative zur Abstimmung zu unterbreiten.
-3
+Das Gesetz kann für die Mitglieder der Gerichte weitere Wählbarkeitsvoraussetzungen
+festlegen.
 
-§ 33 27
+§ 31
 
-Verfahren
+Amtsdauer
 
-Der Regierungsrat legt dem Grossen Rat Botschaft und Entwurf einer neuen Verfassung zur zweimaligen
-Beratung vor.
 1
 
-Er setzt zur Ausarbeitung von Botschaft und Entwurf einer neuen Verfassung eine Projektorganisation ein,
-welche die Vielgestaltigkeit des Kantons repräsentiert.
+Die Mitglieder des Kantonsrates, des Regierungsrates und der Gerichte werden für vier
+Jahre gewählt.
+
 2
 
-3
+Die Wahlen des Kantonsrates und des Regierungsrates finden gleichzeitig statt.
 
-Der Entwurf ist nach den für den Grossen Rat geltenden Vorschriften zu beraten.
+§ 32
 
-§ 34 28
-
-§ 34 bis 29
-§ 34 ter 30 Volksabstimmungen
-Der Regierungsrat kann Volksabstimmungen über Grundsatzfragen mit oder ohne Varianten veranlassen. Er
-ist bei der weiteren Ausarbeitung des Verfassungsentwurfs an die Abstimmungsergebnisse gebunden.
+Eid und Gelübde
+Jedes Mitglied des Kantonsrates, des Regierungsrates und der Gerichte legt vor Amtsantritt den Eid oder das Gelübde ab.
 1
 
-Der vom Grossen Rat nach zweimaliger Beratung angenommene Entwurf der neuen Verfassung wird dem
-Volk unterbreitet. Er kann als Ganzes oder in Teilen, mit oder ohne Varianten zu einzelnen Bestimmungen,
-zur Abstimmung vorgelegt werden.
 2
 
-Lehnt das Volk den Entwurf der neuen Verfassung oder Entwürfe von Teilen ab, legt der Regierungsrat dem
-Grossen Rat einen abgeänderten Verfassungsentwurf zur Beratung vor. Der vom Grossen Rat nach
-zweimaliger Beratung angenommene Entwurf wird dem Volk unterbreitet. Wird dieser Entwurf, der als
-Ganzes, mit oder ohne Varianten zu einzelnen Bestimmungen, zur Abstimmung vorzulegen ist, vom Volk
-erneut abgelehnt, ist die Totalrevision der Verfassung gescheitert.
-3
+Wer den Eid oder das Gelübde nicht ablegt, verzichtet auf das Amt.
 
-§ 35 30a
+§ 33
 
-3. Teilrevision 31
+Unvereinbarkeiten
 
-§ 35 bis 32 Volksinitiative auf Teilrevision
-Die Aufhebung oder Abänderung bestimmter Artikel der Verfassung oder die Aufstellung neuer
-Verfassungsbestimmungen kann auch auf dem Wege der Initiative erfolgen, wenn 5000 stimmberechtigte 33
-Bürger beim Grossen Rate unterschriftlich 34 ein Begehren um Aufhebung oder Abänderung bestehender
-oder Aufstellung neuer Verfassungsbestimmungen stellen.
 1
 
-Solche Begehren können in der Form der allgemeinen Anregung oder des ausgearbeiteten Entwurfs
-eingereicht werden.
-2
+Die Mitglieder des Kantonsrates, des Regierungsrates und des Kantonsgerichtes können nur einer dieser Behörden angehören.
 
+2
+Das Gesetz bestimmt, welche weiteren Funktionen in der Kantonsverwaltung und in
+den Gerichten mit der Mitgliedschaft in diesen Behörden nicht vereinbar sind.
 3
 
-Das Nähere bestimmt das Gesetz.
+Es legt weitere Unvereinbarkeiten fest.
 
-§ 36 35
+§ 34
+
+Immunität
+
+Wer von seinem Rederecht im Kantonsrat und in dessen Kommissionen Gebrauch
+macht, kann für seine Äusserungen rechtlich nicht verantwortlich gemacht werden.
+
+§ 35
+
+Information
+Die Behörden informieren die Öffentlichkeit rechtzeitig über ihre Ziele und Tätigkeiten.
+
+Nr. 1
+
+9
+
+2. Kantonsrat
+a. Organisation
+
+§ 36
+
+Stellung und Zusammensetzung
+
 1
 
-Teilrevision durch den Grossen Rat
+Der Kantonsrat ist die gesetzgebende Behörde des Kantons und führt die Oberaufsicht.
 
-Der Grosse Rat kann Änderungen der Verfassung beschliessen.
-
-Eine Verfassungsänderung darf nur Gegenstände enthalten, zwischen denen ein sachlicher Zusammenhang
-besteht.
 2
 
-3
-
-Verfassungsänderungen unterliegen der Volksabstimmung.
-
-IV. Organisation des Kantons 36
-1. Befugnisse der Stimmberechtigten 36
+Er besteht aus 120 Mitgliedern.
 
 § 37
 
-Abstimmung über Änderungen der Bundesverfassung
+Amtsantritt
 
-Jede Veränderung der Schweizerischen Bundesverfassung muss dem souveränen Volke in den Gemeinden
-zur Annahme oder Verwerfung vorgelegt werden.
-1
-
-2
-
-Das Ergebnis der daherigen Abstimmung gilt zugleich als Standesstimme (Art. 121 der Bundesverfassung).
+Nach der Neuwahl treten die Mitglieder des Kantonsrates vor Ende Juni zur konstituierenden Sitzung zusammen.
 
 § 38
 
-Mitwirkungsrechte des Kantons im Bund
+Sitzungen
 
-Die durch die Art. 86, 89 und 93 der Bundesverfassung den Kantonen eingeräumten Rechte (Verlangen
-einer Abstimmung über Bundesgesetze und Bundesbeschlüsse, Verlangen einer ausserordentlichen
-Einberufung der Bundesversammlung und Vorschlagsrecht) können für den Kanton Luzern sowohl durch
-Beschluss des Grossen Rates als vom Volke direkt ausgeübt werden.
 1
 
-Wenn wenigstens 4000 stimmberechtigte 37 Bürger unterschriftlich 38 beim Regierungsrat das Begehren um
-eine diesfällige Volksabstimmung stellen, so hat der Regierungsrat dieselbe anzuordnen.
+Der Kantonsrat versammelt sich regelmässig zu Sitzungen.
+
 2
+
+Ein Viertel seiner Mitglieder können eine ausserordentliche Sitzung verlangen.
 
 3
 
-Bezüglich dieser Abstimmung finden die Vorschriften des § 39 analoge Anwendung.
-
-§ 39 39
-
-Volksabstimmung über Gesetze und Konkordate
-
-Gesetze und Konkordate unterliegen der Volksabstimmung, wenn das fakultative Volksreferendum
-zustande kommt (§ 40) oder wenn der Grosse Rat die Vorlage von sich aus der Volksabstimmung unterstellt.
-1
-
-Gesetze, welche freibestimmbare Ausgaben von mehr als 10 Millionen Franken zur Folge haben,
-unterliegen überdies der Volksabstimmung nach § 39 bis Abs. 1b und c.
-2
-
-§ 39 bis 40 Volksabstimmung über Bewilligung von Ausgaben
-Beschlüsse des Grossen Rates, welche freibestimmbare Ausgaben für einen bestimmten Zweck bewilligen,
-unterliegen der Volksabstimmung:
-1
-
-a. bei einer Ausgabenhöhe von 3 bis 10 Millionen Franken, wenn das fakultative Volksreferendum
-zustande kommt (§ 40) oder der Grosse Rat eine Volksabstimmung beschliesst; 40c
-b. bei einer Ausgabenhöhe von mehr als 10 bis höchstens 25 Millionen Franken, wenn das fakultative
-Volksreferendum zustande kommt (§ 40) oder mindestens 36 Mitglieder des Grossen Rates eine
-Volksabstimmung verlangen; 40d
-c.
-
-2
-
-bei einer Ausgabenhöhe von mehr als 25 Millionen Franken 40b .
-
-Die massgebende Höhe einmaliger Ausgaben entspricht dem Gesamtbetrag des für einen bestimmten
-
-Zweck zu bewilligenden Kredites.
-
-Bei wiederkehrenden Ausgaben ist der Gesamtbetrag der einzelnen Betreffnisse und, wenn sich dieser nicht
-feststellen lässt, der zehnfache Betrag einer Jahresausgabe massgebend.
-3
-
-Vorbehalten bleiben die besonderen gesetzlichen Bestimmungen für die Kantonsstrassen auf dem Gebiete
-der Stadt Luzern. 40a
+Die Sitzungen des Kantonsrates sind öffentlich. Aus wichtigen Gründen kann die Öffentlichkeit ausgeschlossen werden.
 4
 
-§ 40
+Der Kantonsratspräsident oder die Kantonsratspräsidentin hat den Vorsitz.
 
-Volksreferendum: Verfahrensvorschriften
+§ 39
 
-Das fakultative Volksreferendum kommt zustande, wenn mindestens 3000 Stimmberechtigte innert 60
-Tagen seit Veröffentlichung der Vorlage beim Regierungsrat unterschriftlich eine Volksabstimmung
-verlangen. 41
+Beschlussfassung
+
 1
 
-Die Volksabstimmung ist auf Anordnung des Regierungsrates durchzuführen, und zwar beim
-obligatorischen Volksreferendum innert Jahresfrist seit der abschliessenden Beschlussfassung des Grossen
-Rates und beim fakultativen Volksreferendum innert Jahresfrist seit Ablauf der Referendumsfrist. 42
-2
-
-Der Grosse Rat kann eine Vorlage für die Volksabstimmung durch einen besonderen Beschluss aufteilen
-und über die einzelnen Teile am gleichen Abstimmungstag gesondert abstimmen lassen. 41
-3
-
-4
-
-Zur Annahme der Vorlage bedarf es der absoluten Mehrheit der gültig Stimmenden. 41
-
-§ 41
-
-Inkrafttreten referendumspflichtiger Vorlagen
-
-Vor Ablauf der für das Verlangen einer Volksabstimmung verfassungsmässig eingeräumten Frist
-beziehungsweise vor Abhaltung der stattzufindenden Abstimmung tritt kein Erlass des Grossen Rates der
-obbezeichneten Art in Kraft.
-§ 41 bis 43 Gesetzesinitiative
-Das Gesetzgebungsrecht kann vom Volke unmittelbar auf dem Wege der Initiative ausgeübt werden. Die
-Ausübung dieses Rechts erfolgt in der Weise, dass 4000 stimmberechtigte 44 Bürger beim Grossen Rate
-unterschriftlich 45 ein Begehren um Erlass, Aufhebung oder Abänderung eines Gesetzes stellen.
-1
-
-Solche Begehren können in der Form der allgemeinen Anregung oder des ausgearbeiteten Entwurfs
-eingereicht werden.
-2
-
-3
-
-Das Nähere bestimmt ein zu erlassendes Gesetz.
-
-§ 42 46
-
-Massgebendes Mehr bei Volksabstimmungen
-
-Bei allen kantonalen Volksabstimmungen fallen für die Berechnung der absoluten Mehrheit der Stimmenden
-nur die gültigen Stimmzettel in Betracht. Im übrigen wird das Abstimmungsverfahren durch das Gesetz
-
-näher geregelt.
-§ 43 47
-
-Wahl des Grossen Rates
-
-Die Stimmberechtigten wählen im Verhältniswahlverfahren die ihren Wahlkreisen zugeteilten Mitglieder
-des Grossen Rates.
-1
-
-2
-
-Die Gesamterneuerung erfolgt alle vier Jahre. 47a
-
-3
-
-Wahlkreise, Wahlverfahren und Wahltermin sind durch das Gesetz zu ordnen. 47a
-
-§ 44
-
-Abberufung des Grossen Rates
-
-Das souveräne Volk kann den Grossen Rat auch vor Ablauf der Amtsdauer abberufen, wenn von einer
-ordentlichen Versammlung des Grossen Rates bis zur folgenden 5000 stimmberechtigte 48 Bürger
-unterschriftlich 49 beim Regierungsrate das Begehren um eine Volksabstimmung über Abberufung des
-Grossen Rates stellen und in der hierauf binnen vier Wochen zu veranstaltenden Volksabstimmung die
-absolute Mehrheit der an der Abstimmung teilnehmenden Bürger für die Abberufung sich ausspricht. 50
-1
-
-Rücksichtlich dieser Abstimmung finden die Vorschriften über das Verfahren bei
-Totalrevisionsabstimmungen sinngemässe Anwendung. 50
-2
-
-Ist die Abberufung ausgesprochen, so sollen binnen vier Wochen gleichzeitig in allen Wahlkreisen des
-Kantons die Wahlen in den neuen Grossen Rat stattfinden. 51
-3
-
-4
-
-Der neugewählte Grosse Rat hat die Amtsdauer der abtretenden Behörde zu vollenden. 51
-
-§ 44 bis 52 Wahl der Ständeräte
-Die in kantonalen Angelegenheiten Stimmberechtigten wählen jeweilen an dem gleichen Tage, an welchem
-die Neuwahl des Schweizerischen Nationalrates stattfindet, erstmals im Jahre 1905, die zwei Mitglieder,
-welche der Kanton Luzern in den Ständerat abzuordnen hat.
-1
-
-Absatz 2 52a
-
-2. Grosser Rat 53
-
-a. Zusammensetzung des Grossen Rates 53
-
-§ 45 54
-
-Zahl der Mitglieder, Verteilung auf die Wahlkreise
-
-Der Grosse Rat besteht aus 120 Mitgliedern, die den Wahlkreisen im Verhältnis ihrer schweizerischen
-Wohnbevölkerung zugeteilt werden. 54c
-1
-
-Zur schweizerischen Wohnbevölkerung gehören alle Schweizer Bürger, die nach kantonalem Recht als
-Niedergelassene in einer Gemeinde des Kantons angemeldet sind. 54a
-2
-
-Der Grosse Rat stellt jeweils aufgrund der kantonalen Bevölkerungsstatistik fest, wie viele Sitze den
-einzelnen Wahlkreisen zufallen. Stichtag ist der 1. Januar des Jahres vor dem Wahljahr. 54b
-3
-
-§ 46 55
-
-Wahlfähigkeit
-
-Als Mitglied des Grossen Rates ist wählbar, wer in kantonalen Angelegenheiten stimmberechtigt ist.
-§ 46 bis 56
-
-b. Zuständigkeit des Grossen Rates 57
-
-§ 47 58
-
-Begriff und Gegenstand der Rechtsetzung
-
-Die Rechte und Pflichten der natürlichen und juristischen Personen, die Organisation der Gemeinwesen, das
-Verfahren vor den Behörden und die Ausübung des Stimmrechts sind durch allgemein gefasste Vorschriften
-(Rechtssätze) zu ordnen.
-§ 48 59
-
-Verfassungsänderungen und Gesetze
-
-Der Grosse Rat erlässt unter Vorbehalt der Verordnungsbefugnisse die kantonalen Rechtssätze in Form von
-Verfassungsänderungen oder Gesetzen.
-1
+Der Kantonsrat ist beschlussfähig, wenn die Mehrheit seiner Mitglieder anwesend ist.
 
 2
 
 Verfassungsänderungen und Gesetze sind zweimal zu beraten.
 
-§ 49 60
-
-Vorbehalt des Verordnungsrechts
-
-Zum Verordnungsrecht gehören alle Rechtssätze, die nicht dem obligatorischen oder fakultativen
-Volksreferendum unterstehen.
-1
-
-Der Grosse Rat kann in den Bereichen Organisation, Personalwesen, Entschädigungen sowie Gebühren
-Verordnungsrecht erlassen, wenn ihn ein Gesetz dazu ermächtigt. 60a
-2
-
-Durch Gesetz kann der Grosse Rat auch dem Regierungsrat, dem Erziehungsrat, dem Obergericht und dem
-Verwaltungsgericht für bestimmte Gegenstände ihres Zuständigkeitsbereiches Verordnungsbefugnisse
-einräumen. Vorbehalten bleibt ferner die Befugnis des Regierungsrates zum Erlass von
-Vollzugsverordnungen.
 3
 
-§ 50 61
+Im Kantonsrat entscheidet die Mehrheit der gültig abgegebenen Stimmen. Das Gesetz
+kann für bestimmte Geschäfte eine andere Stimmenzahl festlegen.
 
-Konkordate
+§ 40
+1
+2
 
-Der Grosse Rat beschliesst mit Dekret sowohl den Beitritt zu Konkordaten als auch den Austritt, soweit nicht
-der Regierungsrat durch Gesetz oder Dekret als zuständig erklärt wird.
-§ 51 62
+Unabhängigkeit der Mitglieder
+Die Mitglieder des Kantonsrates beraten und stimmen ohne Weisungen.
+Sie legen ihre Interessenbindungen offen.
 
-Wahlgeschäfte
+§ 41
+1
+2
 
-Der Grosse Rat wählt:
-a. seinen Präsidenten und die übrigen Mitglieder des Büros für die durch das Gesetz zu bestimmende
-Amtsdauer;
-b. die Behördemitglieder und Beamten, deren Wahl ihm nach Verfassung oder Gesetz zusteht.
-§ 52 63
+Kommissionen
 
-Finanz- und Grundstückgeschäfte
+Der Kantonsrat bildet aus seiner Mitte Kommissionen.
 
-Der Grosse Rat ist zuständig für die folgenden Finanz- und Grundstückgeschäfte:
-a.
+Die Kommissionen beraten die Geschäfte vor, treffen Abklärungen, erstatten dem Kantonsrat Bericht und stellen Antrag. Zur Erfüllung ihrer Aufgaben verfügen sie über die
+vom Gesetz bezeichneten Verfahrensrechte und besonderen Untersuchungsbefugnisse.
 
-jährliche Festsetzung des Voranschlages und des Steuerfusses;
+10
 
-b. Bewilligung von freibestimmbaren Ausgaben, welche die vom Gesetz zu bestimmende
-Ausgabenbefugnis des Regierungsrates übersteigen;
-c. Abnahme der jährlich vorzulegenden Staatsrechnung und der Abrechnungen über Ausgaben für Bauten,
-die ausserhalb des Voranschlages bewilligt wurden;
-d. Ermächtigung des Regierungsrates zur Aufnahme von Anleihen und Darlehen;
-e. Genehmigung von Bürgschaftserklärungen des Staates, wenn die vom Staat einzugehenden
-Verpflichtungen einen vom Gesetz zu bestimmenden Betrag übersteigen;
-f. Genehmigung von Rechtsgeschäften über den entgeltlichen Erwerb und die Veräusserung von
-Grundstücken durch den Staat, wenn der Vertragswert einen durch das Gesetz zu bestimmenden Betrag
-übersteigt.
-§ 52 bis 63a
+Nr. 1
 
-Ausgleich des Finanzhaushalts
+3
+Die Sitzungen der Kommissionen sind nicht öffentlich. Die Kommissionen können
+Ausnahmen beschliessen.
 
-Der Finanzhaushalt des Kantons (Laufende Rechnung) ist ohne Aufwandüberschüsse zu gestalten.
-Allfällige Bilanzfehlbeträge sind innert vier bis acht Jahren abzutragen.
+§ 42
+1
+2
+
+Fraktionen
+Die Mitglieder des Kantonsrates können sich zu Fraktionen zusammenschliessen.
+Fraktionen bestehen aus mindestens fünf Kantonsratsmitgliedern.
+
+§ 43
+
+Verhältnis zum Regierungsrat
+
 1
 
-Unter Beachtung von Artikel 100 der Bundesverfassung 63b ist bei der Einnahmen- und Ausgabenpolitik die
-Konjunkturlage zu berücksichtigen.
+Der Kantonsrat kann vom Regierungsrat die Vorbereitung von Geschäften verlangen,
+deren Behandlung in seiner Zuständigkeit liegt.
 2
+
+Arbeitet der Kantonsrat ein Geschäft selbst aus, legt er es dem Regierungsrat zur Stellungnahme vor.
+
+b. Aufgaben
+
+§ 44
+
+Wahlen
+
+1
+
+Der Kantonsrat wählt
+a. aus seiner Mitte einen Präsidenten oder eine Präsidentin und einen Vizepräsidenten
+oder eine Vizepräsidentin für ein Jahr,
+b. seine Kommissionen,
+c. den Regierungspräsidenten oder die Regierungspräsidentin und den Vizepräsidenten
+oder die Vizepräsidentin für ein Jahr,
+d. auf Antrag des Regierungsrates den Staatsschreiber oder die Staatsschreiberin für
+vier Jahre,
+e. die Mitglieder der Gerichte und für zwei Jahre das Präsidium des Kantonsgerichtes.
+2
+
+Das Gesetz kann weitere Wahlzuständigkeiten festlegen.
 
 3
 
-Die Gesetzgebung regelt das Nähere.
+Bei seinen Wahlen berücksichtigt der Kantonsrat die Vertretung der politischen Parteien in angemessener Weise.
 
-§ 53 64
-
-Planungsbeschlüsse
-
-Der Grosse Rat behandelt die Planungsvorlagen, die ihm der Regierungsrat gemäss Auftrag oder aus eigener
-Initiative vorlegt.
+§ 45
 1
-
-Gegenstand der Planungsvorlagen ist die staatliche Tätigkeit im gesamten oder in einzelnen
-Aufgabenbereichen.
 2
 
-Bei der Behandlung von Planungsvorlagen kann der Grosse Rat dem Regierungsrat Weisungen für die
-weitere Planung und Aufträge nach § 61 Abs. 3 erteilen.
+Rechtsetzung
+
+Der Kantonsrat erlässt die wichtigen Rechtssätze in der Form des Gesetzes.
+
+Zu den wichtigen Rechtssätzen gehören insbesondere die Bestimmungen, für welche
+die Kantonsverfassung ausdrücklich ein Gesetz vorsieht, und die wesentlichen Bestimmungen über
+a. die Rechtsstellung Einzelner, namentlich bei der Ausübung der politischen Rechte,
+b. die Organisation der Behörden und die Verfahren,
+c. die Aufgaben des Kantons und Zweck, Art und Umfang seiner Leistungen,
+
+Nr. 1
+
+11
+
+d. den Gegenstand von Abgaben, die Grundsätze ihrer Bemessung und den Kreis der
+Abgabepflichtigen mit Ausnahme von Gebühren in geringer Höhe.
 3
 
-§ 54 65
-
-Oberaufsicht
-
-Der Grosse Rat führt die Oberaufsicht über die Staatsverwaltung und den Geschäftsgang in der
-Rechtspflege.
-1
-
-Der Grosse Rat behandelt namentlich die periodischen Rechenschaftsberichte des Regierungsrates, des
-Obergerichts und des Verwaltungsgerichts sowie die Berichte, die er sich von diesen Behörden nach Bedarf
-auch in der Zwischenzeit über bestimmte Gegenstände ihrer Geschäftsführung vorlegen lässt.
-2
-
-Der Regierungsrat hat dem Grossen Rat auf Anfrage einzelner Mitglieder über Gegenstände seiner
-Geschäftsführung Auskunft zu erteilen.
-3
-
-Der Grosse Rat ist auf Grund seiner Oberaufsicht nicht befugt, in den Zuständigkeitsbereich der
-beaufsichtigten Behörden einzugreifen.
+Das Gesetz kann die Befugnis, Rechtssätze zu erlassen, dem Regierungsrat, dem Kantonsgericht oder den mit der Erfüllung öffentlicher Aufgaben beauftragten weiteren Personen und Organisationen übertragen, soweit dies nicht durch die Kantonsverfassung
+ausgeschlossen wird.
 4
+Der Kantonsrat kann in den Bereichen Organisation und Personal Verordnungen erlassen, soweit das Gesetz dies vorsieht.
 
-§ 55 66
+§ 46
+
+Planung
+
+Der Kantonsrat behandelt grundlegende Planungsvorlagen.
+
+§ 47
+
+Finanzgeschäfte
+Der Kantonsrat beschliesst über
+a. die jährliche Festsetzung des Voranschlags und des Steuerfusses,
+b. die Ausgaben, welche die Befugnisse des Regierungsrates übersteigen,
+c. die Genehmigung der Jahresrechnung und weiterer Rechnungen, soweit das Gesetz
+dies vorsieht.
+
+§ 48
+
+Verträge
+
+1
+
+Der Kantonsrat genehmigt interkantonale Verträge und Verträge mit rechtsetzendem
+Inhalt, soweit nicht der Regierungsrat allein für den Abschluss zuständig ist.
+2
+Der Regierungsrat konsultiert die Kommissionen des Kantonsrates zu Verhandlungen
+im Hinblick auf den Abschluss genehmigungspflichtiger Verträge.
+
+§ 49
 
 Weitere Geschäfte
 
-Der Grosse Rat ist ferner zuständig für die folgenden Geschäfte:
-a.
+Der Kantonsrat
+a. übt die Rechte auf Einreichung des fakultativen Referendums und der Kantonsinitiative beim Bund aus,
+b. entscheidet Zuständigkeitskonflikte zwischen dem Kantonsrat, dem Regierungsrat
+und dem Kantonsgericht,
+c. beschliesst über Amnestien und Begnadigungen,
+d. behandelt Petitionen,
+e. entscheidet über die Gültigkeit von Volksinitiativen,
+f. behandelt weitere Geschäfte, die ihm das Gesetz zuweist.
 
-Behandlung der parlamentarischen Vorstösse seiner Mitglieder;
+§ 50
 
-b. Begnadigungen und Amnestien;
-c.
-
-Behandlung von Petitionen;
-
-d. weitere Geschäfte, welche Verfassung oder Gesetz ihm übertragen.
-§ 56 67
-
-Delegationsverbot
-
-Der Grosse Rat darf seine verfassungsmässigen Befugnisse an keine andern Behörden übertragen.
-
-c. Organisation und Verfahren 68
-
-§ 57 69
-
-Gesetz und Geschäftsordnung
-
-Die Organisation des Grossen Rates und seine Befugnisse sowie die Mitwirkung des Regierungsrates, der
-obersten Gerichtsbehörden und der kantonalen Verwaltung im Grossen Rat sind durch das Gesetz zu ordnen.
+Oberaufsicht
+Der Kantonsrat hat die Oberaufsicht über den Regierungsrat, die Verwaltung und andere Träger öffentlicher Aufgaben sowie über die Geschäftsführung des Kantonsgerichtes.
 1
 
-69a
-
-Das Beratungsverfahren und die andern ratsinternen Belange kann der Grosse Rat durch eine
-Geschäftsordnung regeln.
+12
 2
 
-§ 58 70
+Nr. 1
 
-Konstituierung
+Er behandelt namentlich die Rechenschaftsberichte.
 
-Nach den Neuwahlen treten die Mitglieder des neugewählten Grossen Rates auf Einladung des
-Regierungsrates vor Ende Juni zur konstituierenden Sitzung zusammen.
-1
+3. Regierungsrat
+a. Organisation
 
-2
-
-Die Amtsdauer des abtretenden Grossen Rates endet, sobald der neugewählte konstituiert ist.
-
-Werden die Neuwahlen einzelner Wahlkreise aufgehoben, so haben die bisherigen Mitglieder der
-betroffenen Wahlkreise im neugewählten Grossen Rat mitzuwirken, bis die Neuwahlen in ihren Wahlkreisen
-genehmigt sind.
-3
-
-§ 59 71
-1
-
-Öffentlichkeit der Sitzungen
-
-Die Sitzungen des Grossen Rates sind öffentlich.
-
-Der Grosse Rat kann jedoch aus wichtigen Gründen die geheime Beratung bestimmter Geschäfte
-beschliessen.
-2
-
-§ 60 72
-
-Einzelinitiative der Ratsmitglieder
-
-Die Mitglieder und Kommissionen sind befugt, dem Grossen Rat Entwürfe zu Verfassungsänderungen,
-Gesetzen und andern Beschlüssen vorzulegen.
-1
-
-Solche Geschäfte dürfen erst behandelt werden, wenn der Regierungsrat Gelegenheit zur schriftlichen
-Stellungnahme erhalten hat.
-2
-
-d. Mitwirkung des Regierungsrates 73
-
-§ 61 74
-1
-
-Rechte und Pflichten gegenüber dem Grossen Rat
-
-Der Regierungsrat ist befugt, dem Grossen Rat Geschäfte zur Behandlung vorzulegen.
-
-Die Mitglieder des Regierungsrates haben an den Sitzungen des Grossen Rates und seiner Kommissionen
-beratende Stimme und Antragsrecht.
-2
-
-3
-
-Der Grosse Rat kann dem Regierungsrat den verbindlichen Auftrag erteilen:
-
-a. Botschaft und Entwurf zu einer Verfassungsänderung, einem Gesetz oder einem andern Beschluss des
-Grossen Rates vorzulegen;
-b. einen Gegenstand aus dem Geschäftsbereich des Grossen Rates oder des Regierungsrates zu prüfen und
-darüber Bericht zu erstatten.
-§ 62 75
-
-3. Verwaltungsbehörden 76
-
-a. Regierungsrat 76
-
-§ 63 77
+§ 51
 
 Stellung und Zusammensetzung
 
@@ -883,2021 +708,623 @@ Der Regierungsrat ist die oberste leitende und vollziehende Behörde des Kantons
 
 2
 
-Er besteht aus fünf Mitgliedern. 77a
+Er besteht aus fünf Mitgliedern.
 
-§ 64 78
-1
-
-Wahl
-
-Als Mitglied des Regierungsrates ist wählbar, wer in kantonalen Angelegenheiten stimmberechtigt ist.
-
-Die in kantonalen Angelegenheiten Stimmberechtigten wählen den Regierungsrat im
-Mehrheitswahlverfahren.
-2
-
-Die Gesamterneuerungswahlen finden gleichzeitig mit der Neuwahl des Grossen Rates für eine Amtsdauer
-von vier Jahren statt. Der neugewählte Regierungsrat tritt sein Amt am 1. Juli nach der Wahl an.
 3
 
-4
+Der Regierungspräsident oder die Regierungspräsidentin hat den Vorsitz.
 
-Das Nähere regelt das Gesetz.
+§ 52
 
-§ 65 79
+Amtsantritt
+Nach der Gesamterneuerungswahl treten die Mitglieder des Regierungsrates ihr Amt am
+1. Juli an.
 
-Unvereinbarkeit
+§ 53
 
-Die Mitglieder des Regierungsrates dürfen nicht gleichzeitig Mitglieder des Grossen Rates oder einer
-gerichtlichen Behörde sein.
+Kollegialprinzip
+
+Der Regierungsrat fasst und vertritt seine Beschlüsse als Kollegialbehörde.
+
+§ 54
+
+Verhältnis zum Kantonsrat
+
 1
 
+Der Regierungsrat bereitet die Geschäfte des Kantonsrates vor, sofern dieser sie nicht
+selbständig ausarbeitet.
 2
 
-Es dürfen nicht mehr als zwei Mitglieder des Regierungsrates der Bundesversammlung angehören.
+Die Mitglieder des Regierungsrates nehmen beratend an den Sitzungen des Kantonsrates und seiner Kommissionen teil und können Anträge stellen. Das Gesetz kann für die
+Sitzungsteilnahme Ausnahmen vorsehen.
 
-§ 66 80
-§ 67 81
+3
+
+Der Staatsschreiber oder die Staatsschreiberin stellt die Koordination zwischen dem
+Regierungsrat und dem Kantonsrat sicher und leitet die Staatskanzlei.
+
+b. Aufgaben
+
+§ 55
 
 Regierungstätigkeit
 
 Der Regierungsrat
-a. beurteilt die für den Kanton und die Regionen bedeutsamen Entwicklungen und trifft die erforderlichen
-Vorkehren,
-b. bestimmt im Rahmen der Rechtsordnung die wesentlichen Ziele und Mittel des staatlichen Handelns,
+a. plant und koordiniert die Ziele und Mittel für die Erfüllung der kantonalen Aufgaben,
+b. vertritt den Kanton nach innen und aussen,
+
+Nr. 1
+
+13
+
+c. pflegt die Beziehungen mit den Behörden inner- und ausserhalb des Kantons.
+
+§ 56
+
+Rechtsetzung
+
+1
+
+Der Regierungsrat erlässt Vollzugsverordnungen und, soweit ihn das Gesetz dazu ermächtigt, weitere Verordnungen.
+2
+Er kann in Fällen zeitlicher Dringlichkeit Verordnungen zur Einführung übergeordneten Rechts erlassen. Diese Verordnungen sind innert zweier Jahre in das ordentliche
+Recht zu überführen.
+3
+
+Um ausserordentlichen Lagen, wie unmittelbar drohenden erheblichen Störungen der
+öffentlichen Sicherheit oder sozialen Notständen, zu begegnen, kann der Regierungsrat
+die notwendigen Verordnungen erlassen. Diese Verordnungen fallen spätestens zwei
+Jahre nach ihrem Inkrafttreten dahin.
+
+§ 57
+
+Führung der Verwaltung
+
+1
+
+Der Regierungsrat führt die kantonale Verwaltung und bestimmt ihre Aufgaben.
+
+2
+
+Die Mitglieder des Regierungsrates stehen je einem Departement vor.
+
+§ 58
+
+Finanzgeschäfte
+
+1
+
+Der Regierungsrat entwirft den Voranschlag und erstellt die Jahresrechnung sowie weitere Rechnungen.
+2
+Er beschliesst über
+a. einmalige freibestimmbare Ausgaben bis zu dem im Gesetz festgelegten Betrag,
+b. nicht im Voranschlag enthaltene gebundene Ausgaben,
+c. die Bewirtschaftung der Anlagen des Finanzvermögens,
+d. die Beschaffung der für die Finanzierung notwendigen Mittel.
+
+§ 59
+
+Verträge
+
+1
+
+Der Regierungsrat führt die Verhandlungen bei interkantonalen und anderen Verträgen.
+
+2
+
+Er schliesst Verträge unter Vorbehalt des Genehmigungsrechtes des Kantonsrates ab.
+
+3
+
+Er ist allein für den Abschluss zuständig
+a. innerhalb seiner Finanz- und Rechtsetzungsbefugnisse,
+b. wenn ihn ein Gesetz oder ein genehmigter Vertrag dazu ermächtigt.
+
+§ 60
+
+Weitere Geschäfte
+
+Der Regierungsrat
+a. sorgt für die Umsetzung der Gesetzgebung und der Beschlüsse des Kantonsrates
+sowie für die Umsetzung und Durchsetzung der rechtskräftigen Urteile,
+
+14
+b.
 c.
-
-setzt für seine Tätigkeiten Schwerpunkte,
-
-d. koordiniert die staatlichen Tätigkeiten,
+d.
 e.
+f.
 
-vertritt den Kanton nach innen und aussen,
+Nr. 1
+entscheidet über Beschwerden, soweit das Gesetz dies vorsieht,
+trifft Massnahmen zur Wahrung der öffentlichen Ordnung und Sicherheit,
+legt Rechenschaft über die kantonale Verwaltung ab,
+übt die Mitwirkung im Bund aus, soweit nicht der Kantonsrat zuständig ist,
+behandelt weitere Geschäfte, die ihm die Rechtsordnung zuweist.
 
-f. pflegt die Beziehungen mit den Behörden des Bundes und anderer Kantone und macht namentlich bei
-der Erarbeitung von Lösungen in Bundesangelegenheiten seinen Einfluss geltend,
-g.
+4. Gerichte
+§ 61
 
-pflegt die Beziehungen mit den Behörden der Luzerner Gemeinden,
+Grundsätze
+Der Kanton gewährleistet eine unabhängige, unparteiische und verlässliche Rechtsprechung.
 
-h. informiert die Öffentlichkeit über die staatlichen Ziele und Tätigkeiten.
-§ 67 bis 82 Rechtsetzung
-
-Der Regierungsrat legt dem Grossen Rat Entwürfe zu Verfassungsänderungen, Gesetzen, Dekreten und
-Grossratsbeschlüssen vor.
 1
 
 2
 
-Er erlässt die Vollzugsverordnungen zu eidgenössischem und kantonalem Recht.
+Wo es die Art der Rechtssache zulässt, soll Vermittlung angeboten und Verständigung
+angestrebt werden.
 
-Er kann in Fällen zeitlicher Dringlichkeit gesetzesvertretende Verordnungen zur Einführung übergeordneten
-Rechts erlassen. Diese sind innert zweier Jahre in das ordentliche Recht zu überführen.
+§ 62
+
+Aufgabe und Organisation
+Die Gerichte entscheiden über Rechtsstreitigkeiten in Zivil-, Straf- und Verwaltungssachen.
+
+1
+
+2
+
+Das Gesetz regelt Organisation, Zuständigkeit und Verfahren und bezeichnet die weiteren Justizbehörden.
+
 3
 
-Er kann die notwendigen Verordnungen erlassen, um ausserordentlichen Lagen, wie unmittelbar drohenden
-erheblichen Störungen der öffentlichen Sicherheit oder sozialen Notständen, zu begegnen. Diese
-Verordnungen fallen spätestens zwei Jahre nach ihrem Inkrafttreten dahin.
+Es können interkantonale Justizbehörden geschaffen werden.
+
+§ 63
+
+Kantonsgericht
+
+1
+
+Das Kantonsgericht ist die oberste richterliche Behörde des Kantons.
+
+2
+
+Es urteilt in Abteilungen, denen Sachgebiete zugewiesen sind.
+
+3
+
+Das Gesetz bestimmt die Wahl- und die Rechtsetzungsbefugnisse.
+
+§ 64
+
+Erstinstanzliche Gerichtsbarkeit
+
+1
+
+Das Gesetz sieht erstinstanzliche Gerichte für Zivil- und Strafsachen vor und bezeichnet die erstinstanzlichen richterlichen Behörden für Verwaltungssachen.
+
+2
+
+Es regelt die richterlichen Aufgaben der Strafverfolgungsbehörden und die Strafbefugnis von Verwaltungsbehörden des Kantons und der Gemeinden.
+
+§ 65
+1
+
+Gerichtsverwaltung
+
+Das Kantonsgericht leitet die Gerichtsverwaltung.
+
+Nr. 1
+
+15
+
+2
+Es stellt dem Kantonsrat und dem Regierungsrat Anträge und vertritt alle ihm unterstellten Justizbehörden.
+3
+
+Es erstattet dem Kantonsrat Bericht.
+
+§ 66
+
+Aufsicht
+
+1
+
+Das Kantonsgericht übt die Aufsicht über die übrigen Gerichte und die anderen ihm
+unterstellten Justizbehörden aus.
+
+2
+
+Durch Gesetz können weitere Aufsichtsorgane eingesetzt werden.
+
+5. Ombudsstelle
+§ 67
+Durch Gesetz kann eine Ombudsstelle geschaffen werden. Sie vermittelt in Konflikten
+zwischen Privaten und Behörden.
+
+VI. Gemeinden
+§ 68
+
+Stellung
+
+1
+
+Die Gemeinden sind öffentlich-rechtliche Gebietskörperschaften und haben im Rahmen des kantonalen Rechts Rechtsetzungs- und Entscheidungsbefugnisse.
+
+2
+
+Die Autonomie der Gemeinden ist gewährleistet. Die Gesetzgebung bestimmt ihren
+Umfang und gewährt einen möglichst grossen Handlungsspielraum.
+
+§ 69
+
+Aufgaben
+
+Die Gemeinden erfüllen ihre eigenen und die ihnen vom Kanton übertragenen Aufgaben.
+
+§ 70
+
+Organisation
+
+1
+
+Die Gemeinden geben sich eine demokratische Organisation und legen deren Grundzüge in einer Gemeindeordnung fest.
+2
+
+Organe der Gemeinden sind insbesondere die Stimmberechtigten und der Gemeinderat.
+Die Gemeinden können ein Parlament einsetzen.
+
+16
+
+§ 71
+
+Nr. 1
+Zusammenarbeit der Gemeinden
+
+1
+
+Die Gemeinden können zusammenarbeiten. Die Mitwirkungsrechte der Stimmberechtigten sind zu wahren.
+2
+
+Das Gesetz kann Gemeinden zur Zusammenarbeit verpflichten, wenn eine Aufgabe nur
+so zweckmässig erfüllt werden kann.
+3
+
+Der Kanton ermöglicht die Zusammenarbeit mit Gemeinden benachbarter Kantone.
+
+§ 72
+1
+
+Zusammenarbeit zwischen Kanton und Gemeinden
+
+Kanton und Gemeinden arbeiten partnerschaftlich zusammen.
+
+2
+
+Der Kanton fördert die Gemeinden mit dem Ziel, ihre Leistungsfähigkeit und Wirtschaftlichkeit zu steigern. Er unterstützt insbesondere die Zusammenarbeit der Gemeinden und kann Gebietsreformen fördern.
+
+§ 73
+
+Aufsicht
+Die Gemeinden sorgen bei der Aufgabenerfüllung und der Festlegung ihrer Organisation für eine wirksame Kontrolle und Steuerung.
+
+1
+
+2
+
+Der Kanton richtet dezentral organisierte Aufsichtsbehörden ein, welche die Gemeinden unter Respektierung ihres Gestaltungsfreiraumes unterstützen. Das Gesetz regelt die
+aufsichtsrechtlichen Massnahmen.
+3
+
+Die Gemeindeerlasse sind dem Kanton zur Genehmigung zu unterbreiten, sofern das
+Gesetz dies vorsieht. Wenn das Gesetz nichts anderes festlegt, beschränkt sich die Prüfung der Erlasse auf deren Rechtmässigkeit.
+
+§ 74
+
+Veränderungen in Bestand und Gebiet der Gemeinden
+
+1
+
+Über Veränderungen im Bestand und im Gebiet von Gemeinden beschliessen deren
+Stimmberechtigte.
+2
+Vereinigungen und Aufteilungen von Gemeinden bedürfen der Genehmigung des Kantonsrates, Verlegungen von Gemeindegrenzen jener des Regierungsrates.
+3
+
+Auf Antrag einer betroffenen Gemeinde kann der Kantonsrat die Vereinigung oder die
+Aufteilung von Gemeinden beschliessen, sofern eine wirksame und wirtschaftliche Aufgabenerfüllung dies erfordert. Die betroffenen Gemeinden sind anzuhören. Der Beschluss unterliegt dem fakultativen Referendum.
 4
+Haben Bestandes- oder Gebietsveränderungen einen Kantonswechsel zur Folge, bedürfen sie der Zustimmung der Stimmberechtigten der betroffenen Gemeinden und des
+Kantons.
 
-§ 67 ter 83 Leitung der Verwaltung
+Nr. 1
+
+§ 75
+
+17
+Korporationen
+
+Korporationen sind öffentlich-rechtliche Körperschaften nach kantonalem Recht. Das
+Gesetz regelt das Nähere.
+
+VII. Finanzordnung
+§ 76
 1
 
-Der Regierungsrat leitet die kantonale Verwaltung.
+Finanzhaushalt
 
-Er sorgt für eine rechtmässige, bürgernahe und leistungsfähige Verwaltung und für deren zweckmässige
-Organisation im Rahmen von Verfassung und Gesetz.
-2
-
-§ 67 quater 84 Weitere Aufgaben
-1
-
-Der Regierungsrat entscheidet im Rahmen der gesetzlichen Zuständigkeiten über Beschwerden.
+Kanton und Gemeinden verwenden die öffentlichen Mittel wirtschaftlich und wirksam.
 
 2
 
-Er schliesst im Rahmen seiner Zuständigkeit Verwaltungsvereinbarungen und Konkordate ab.
-
+Das Gesetz stellt sicher, dass die Finanzhaushalte von Kanton und Gemeinden ausgeglichen sind und allfällige Fehlbeträge innert einer angemessenen Frist abgetragen werden.
 3
+Die Finanzhaushalte von Kanton und Gemeinden sind unabhängig und fachkundig zu
+prüfen.
 
-Weitere Aufgaben können ihm durch Gesetz übertragen werden.
+§ 77
 
-§ 67 quinquies 85 Organisation und Verfahren
-1
+Beschaffung von Mitteln
 
-Der Regierungsrat fasst seine Beschlüsse gemeinsam.
+Kanton und Gemeinden beschaffen ihre Mittel insbesondere
+a. durch Erhebung von Steuern und anderen Abgaben,
+b. aus Leistungen des Bundes und Dritter,
+c. aus Anlagen und ihren Erträgen,
+d. durch Aufnahme von Darlehen und von Anleihen.
 
-Den Vorsitz im Regierungsrat führt der Schultheiss. Die Stellvertretung obliegt dem Statthalter. Sie werden
-vom Grossen Rat auf eine Amtsdauer von einem Jahr gewählt.
-2
-
-3
-
-Das Nähere regelt das Gesetz.
-
-b. Kantonale Verwaltung 86
-
-§ 68 87
-
-Departemente
-
-Die kantonale Verwaltung wird in Departemente gegliedert.
-
-§ 68 bis 88
-§ 68 ter 89 Weitere Verwaltungsorgane
-Verwaltungsaufgaben des Kantons können selbständigen Anstalten, interkantonalen oder interkommunalen
-Organisationen oder gemischtwirtschaftlichen Unternehmen übertragen werden. Es können auch
-privatrechtliche Organisationen mit der Erfüllung solcher Aufgaben betraut werden, sofern die Aufsicht des
-Regierungsrates sichergestellt ist.
-§ 68 quater 90 Organisation und Verfahren
-Das Gesetz regelt das Nähere über die Organisation der kantonalen Verwaltung und das
-Verwaltungsverfahren.
-§ 69 91
-Zwischentitel 92
-
-§ 70 93
-§ 71 93a
-Zwischentitel 94
-
-§ 72 95
-§ 72 bis 96
-
-4. Richterliche Behörden 96a
-
-a. Obergericht 96a
-
-§ 73 96b
-
-Aufgaben und Befugnisse
-
-Das Obergericht ist die oberste kantonale Gerichts- und Aufsichtsbehörde in der Zivil- und
-Strafrechtspflege.
-1
-
-Über den Geschäftsgang in der Zivil- und Strafrechtspflege erstattet das Obergericht dem Grossen Rat nach
-§ 54 Abs. 2 der Staatsverfassung Bericht.
-2
-
-§ 74 96c
-
-Wahl und Wählbarkeit
-
-1
-
-Die Mitglieder und Ersatzleute des Obergerichts werden vom Grossen Rat gewählt.
-
-2
-
-Wählbar ist, wer in kantonalen Angelegenheiten stimmberechtigt ist.
-
-§ 75 96d
-
-Unvereinbarkeit, Zugehörigkeit zur Bundesversammlung
-
-Die Mitglieder des Obergerichts können dem Grossen Rat sowie Behörden, die der Aufsicht des
-Obergerichts unterstehen, nicht angehören. Sie dürfen keine andere hauptberufliche Tätigkeit ausüben.
-1
-
-Der Schweizerischen Bundesversammlung dürfen nicht mehr als zwei Mitglieder des Obergerichts
-angehören.
-2
-
-§ 76 96e
-
-Präsident und Vizepräsident
-
-Aus den Mitgliedern des Obergerichts wählt der Grosse Rat für eine Amtsdauer von zwei Jahren den
-Präsidenten und den Vizepräsidenten.
-1
-
-2
-
-Wiederwahl ist zulässig.
-
-§ 77 97
-
-Geschäftsordnung
-
-Das Obergericht gibt sich eine Geschäftsordnung, die der Genehmigung des Grossen Rates bedarf.
 § 78
 
-Öffentlichkeit der Verhandlungen
-
-Die Parteiverhandlungen vor dem Obergerichte sowie vor allen richterlichen Behörden sind in der Regel
-öffentlich.
+Finanzausgleich
+Der Kanton sorgt für einen angemessenen Ausgleich der finanziellen Leistungsfähigkeit der Gemeinden.
 1
 
 2
 
-Die Ausnahmen hat das Gesetz zu bestimmen.
+Er stärkt ihre finanzielle Autonomie, insbesondere indem er ihnen ausreichende Finanzierungsquellen belässt.
 
-Ob und inwieweit auch die Beratung und Abstimmung öffentlich sein sollen, bleibt dem Gesetze zu
-bestimmen überlassen.
+VIII. Religionsgemeinschaften
+§ 79
+
+Öffentlich-rechtliche Anerkennung
+
+1
+
+Die römisch-katholische, die evangelisch-reformierte und die christkatholische Landeskirche sind anerkannte Körperschaften des öffentlichen Rechts.
+
+2
+
+Der Kantonsrat kann weitere Religionsgemeinschaften als öffentlich-rechtliche Körperschaften anerkennen. Das Gesetz regelt die Voraussetzungen und das Verfahren.
+
+18
+
+§ 80
+
+Nr. 1
+Organisation und Finanzierung
+
+1
+
+Die öffentlich-rechtlichen Körperschaften sind autonom. Sie regeln das Stimm- und
+Wahlrecht ihrer Mitglieder und die Grundzüge ihrer Organisation in einem Erlass, der
+ihren Stimmberechtigten zur Abstimmung vorzulegen ist.
+
+2
+
+Der Erlass kann eine Gliederung in öffentlich-rechtliche Gebietskörperschaften vorsehen.
+
 3
 
-b. Kriminalgericht 98
+Die Körperschaften sind berechtigt, bei ihren Mitgliedern und bei juristischen Personen
+Steuern zu erheben.
+4
 
-§ 79 99
+Die Erträge der Besteuerung juristischer Personen sind für soziale und kulturelle Tätigkeiten einzusetzen.
+
+5
+
+Das Gesetz regelt das Nähere.
+
+IX. Änderung der Kantonsverfassung
+§ 81
+
+Grundsatz
+
+Die Kantonsverfassung kann jederzeit ganz oder teilweise geändert werden.
+
+§ 82
+
+Teilrevision
+Mit einer Teilrevision können einzelne Verfassungsbestimmungen oder mehrere sachlich zusammenhängende Verfassungsbestimmungen geändert werden.
+
+X. Schlussbestimmungen
+§ 83
+
+Aufhebung der Staatsverfassung
+Die Staatsverfassung des Kantons Luzern vom 29. Januar 1875 2 wird aufgehoben.
+
+§ 84
+
+Beschränkte Weitergeltung bisherigen Rechts
+
+1
+
+Erlasse, die von einer Behörde beschlossen wurden, die nicht mehr zuständig ist, oder
+die in einem Verfahren beschlossen wurden, das nicht mehr gleich geregelt ist, bleiben
+in Kraft. Ihre Änderung richtet sich nach neuem Recht.
+2
+
+Die Mitglieder der Behörden bleiben bis zum Ablauf der Amtsperiode nach bisherigem
+Recht im Amt.
+
+2
+
+G VI 79 und Z I 41 (SRL Nr. 1). Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
+
+Nr. 1
+
+19
+
+3
+Bis zur gesetzlichen Neuordnung der obersten richterlichen Behörde nach den
+§§ 63, 65 und 66 gelten die §§ 73, 77 und 86bis der Staatsverfassung von 1875 3.
+Die übrigen Bestimmungen dieser Verfassung über die Gerichte gelten sinngemäss für
+das Obergericht und das Verwaltungsgericht.
+4
+
+Bis zu einer neuen gesetzlichen Regelung bilden die Stadt Luzern, die übrigen Gemeinden des Amtes Luzern, die Gemeinden des Amtes Hochdorf, jene des Amtes Sursee, jene des Amtes Willisau und jene des Amtes Entlebuch je einen Wahlkreis nach
+bisherigem Recht.
+5
+
+Für Initiativen und Referenden, bei denen im Zeitpunkt des Inkrafttretens dieser Verfassung die Sammelfrist läuft oder bei denen die Volksabstimmung ausstehend ist, gilt
+bisheriges Recht.
+6
+
+Bis zum Inkrafttreten einer gesetzlichen Regelung gelten die §§ 17, 45 Absatz 3, 75
+Absatz 1, 85, 91 und 92 der Staatsverfassung von 1875 4 weiter.
+
+§ 85
+
+Neuwahlen
+
+1
+
+Die nächsten Neuwahlen der Gemeinderäte und der Gemeindeparlamente sowie der
+Amtsgerichte finden im Jahr 2008 statt.
+2
+
+Die nächsten Neuwahlen des Kantonsrates, des Regierungsrates und der Luzerner Mitglieder des Ständerates finden im Jahr 2011 statt.
+3
+Die Wahl der Mitglieder des Ständerates findet gleichzeitig mit der Neuwahl des Nationalrates statt.
+
+§ 86
+Referendum der Gemeinden
+Die Stimmberechtigten oder, wenn ein solches besteht, das Gemeindeparlament sind zuständig, für die Gemeinde das Referendum zu ergreifen, sofern in der Gemeindeordnung
+kein anderes Organ bestimmt ist.
+§ 87
+Formelle Anpassung von Teilrevisionen
+Änderungen der Staatsverfassung von 1875 nach Verabschiedung dieser Verfassung
+durch den Grossen Rat werden formal an diese Verfassung angepasst. Die entsprechenden Beschlüsse des Grossen Rates unterliegen nicht dem Referendum.
+§ 88
+
+Inkrafttreten
+
+Die Verfassung tritt am 1. Januar 2008 in Kraft.
+
+3
+4
+
+siehe Anhang
+siehe Anhang
+
+20
+
+Nr. 1
+Anhang
+
+Weiter geltende Bestimmungen
+der Staatsverfassung vom 29. Januar 1875
+Gemäss § 84 Absätze 3 und 6 der Verfassung des Kantons Luzern vom 17. Juni 2007
+gelten bis zum Erlass der dort genannten gesetzlichen Regelungen die folgenden
+Bestimmungen der Staatsverfassung vom 29. Januar 1875 weiter:
+Bestimmungen gemäss § 84 Absatz 3:
+
+§ 73
 
 Aufgaben und Befugnisse
-
-Das Kriminalgericht beurteilt erstinstanzlich alle Straffälle, die das Gesetz ihm zuweist.
-§ 80 100
-
-Wahl und Wählbarkeit
-
-Der Grosse Rat wählt die Mitglieder und Ersatzleute des Kriminalgerichts und aus dessen Mitgliedern den
-Präsidenten.
+Das Obergericht ist die oberste kantonale Gerichts- und Aufsichtsbehörde in der Zivilund Strafrechtspflege.
 1
 
 2
+Über den Geschäftsgang in der Zivil- und Strafrechtspflege erstattet das Obergericht
+dem Grossen Rat nach § 54 Abs. 2 der Staatsverfassung Bericht.
 
-Wählbar ist, wer in kantonalen Angelegenheiten stimmberechtigt ist.
+§ 77
+Geschäftsordnung
+Das Obergericht gibt sich eine Geschäftsordnung, die der Genehmigung des Grossen
+Rates bedarf.
+§ 86bis
 
-§ 81 101
-
-c. Gewerbegericht und Handelsgericht 102
-
-§ 82 103 Vorbehalt der Gesetzgebung
-Der Gesetzgebung bleibt überlassen, für gewerbliche Streitsachen ein oder mehrere gewerbliche
-Schiedsgerichte und für kommerzielle Rechtsfälle ein Handelsgericht aufzustellen und dessen Wahlart,
-
-Zusammensetzung und Kompetenz zu bestimmen.
-
-d. Amtsgerichte 104
-
-§ 83 105 Bestand, Wahl und Wählbarkeit
+Zuständigkeit, Geschäftsordnung
+Das Verwaltungsgericht beurteilt als letzte oder einzige kantonale Instanz die Verwaltungsstreitsachen, die das Gesetz ihm zuweist; es führt die Aufsicht über die untern
+verwaltungsgerichtlichen Behörden.
 1
 
-In jedem Amtsgerichtskreis besteht ein Amtsgericht.
-
-Die Stimmberechtigten des Amtsgerichtskreises wählen die Mitglieder und Ersatzleute des Amtsgerichts
-und aus den Mitgliedern den Amtsgerichtspräsidenten.
 2
-
+Das Verwaltungsgericht gibt sich eine Geschäftsordnung, die der Genehmigung des
+Grossen Rates bedarf.
 3
 
-Wählbar ist, wer in kantonalen Angelegenheiten stimmberechtigt ist.
+Über den Geschäftsgang im Bereiche seiner Zuständigkeit und Aufsicht erstattet das
+Verwaltungsgericht dem Grossen Rat nach § 54 Abs. 2 Bericht.
 
-§ 84 106 Aufgaben und Befugnisse
-Die Amtsgerichte und ihre Einzelrichter besorgen die Aufgaben der Zivil- und Strafrechtspflege, die das
-Gesetz ihnen zuweist.
+Nr. 1
 
-e. Friedensrichter 107
+21
 
-§ 85 108 Wahl, Zuständigkeit, Wählbarkeit, Unvereinbarkeit
+Bestimmungen gemäss § 84 Absatz 6:
+
+§ 17
+
+Unvereinbarkeit wegen Verwandtschaft und Schwägerschaft
+In einer richterlichen oder verwaltenden Behörde dürfen nicht gleichzeitig Mitglieder
+sein: Ehegatten, Blutsverwandte in gerader Linie und in der Seitenlinie bis und mit dem
+dritten Grad; Stiefeltern und Stiefkinder, Adoptiveltern und Adoptivkinder, Schwiegereltern und Schwiegerkinder, Schwägerinnen und Schwäger, solange die Personen, durch
+welche die Schwägerschaft begründet wurde, am Leben sind.
 1
 
+2
+
+Das gleiche ist zu beobachten zwischen Präsident und Schreiber einer solchen Behörde.
+
+§ 45
+
+Zahl der Mitglieder [des Grossen Rates], Verteilung auf die Wahlkreise
+Der Grosse Rat stellt jeweils aufgrund der kantonalen Bevölkerungsstatistik fest, wie
+viele Sitze den einzelnen Wahlkreisen zufallen. Stichtag ist der 1. Januar des Jahres vor
+dem Wahljahr.
+3
+
+§ 75
+
+Unvereinbarkeit, Zugehörigkeit zur Bundesversammlung
+Die Mitglieder des Obergerichts können dem Grossen Rat sowie Behörden, die der
+Aufsicht des Obergerichts unterstehen, nicht angehören. Sie dürfen keine andere hauptberufliche Tätigkeit ausüben.
+1
+
+§ 85
+1
+
+Wahl, Zuständigkeit, Wählbarkeit, Unvereinbarkeit
 Die Stimmberechtigten jedes Friedensrichterkreises wählen einen Friedensrichter.
 
 2
 
 Wählbar ist, wer in einer Einwohnergemeinde des Friedensrichterkreises stimmberechtigt ist.
-
-Dem Friedensrichter obliegen die Vermittlung von Streitsachen und andere Aufgaben der Zivil- und
-Strafrechtspflege, die das Gesetz ihm zuweist.
 3
+
+Dem Friedensrichter obliegen die Vermittlung von Streitsachen und andere Aufgaben
+der Zivil- und Strafrechtspflege, die das Gesetz ihm zuweist.
 
 4
 
 Der Friedensrichter kann dem Amtsgericht seines Amtsgerichtskreises nicht angehören.
 
-f. Vorbehalt abweichender Gesetzgebung 109
+§ 91
 
-§ 86
-
-Grundsatz
-
-Mit Beziehung auf die §§ 73 bis und mit 85 bleibt der Gesetzgebung vorbehalten, die Organisation der
-gesamten bürgerlichen und Strafrechtspflege abweichend festzusetzen und demnach Bestand, Wahlart und
-Befugnisse der erforderlichen Gerichtsbehörden und Beamten zu bestimmen.
-
-g. Verwaltungsgericht 110
-
-§ 86 bis 111 Zuständigkeit, Geschäftsordnung
-Das Verwaltungsgericht beurteilt als letzte oder einzige kantonale Instanz die Verwaltungsstreitsachen, die
-das Gesetz ihm zuweist; es führt die Aufsicht über die untern verwaltungsgerichtlichen Behörden.
+Kirchgemeinden
+Die Kirchgemeinden sind die vom Staate anerkannten Körperschaften der Angehörigen
+einer Konfession.
 1
 
 2
 
-Das Verwaltungsgericht gibt sich eine Geschäftsordnung, die der Genehmigung des Grossen Rates bedarf.
+Die Stimmberechtigten der Kirchgemeinde bestellen im Jahre der ordentlichen Neuwahl des Grossen Rates einen Kirchenrat, dessen Mitgliederzahl durch das Gesetz
+bestimmt wird. Der Amtsantritt erfolgt auf den 1. August.
 
-Über den Geschäftsgang im Bereiche seiner Zuständigkeit und Aufsicht erstattet das Verwaltungsgericht
-dem Grossen Rat nach § 54 Abs. 2 Bericht.
-3
+22
 
-V. Die Gemeinden 112
-§ 87 113
+§ 92
 
-Rechtsstellung der Gemeinden
+Nr. 1
 
-Die Gemeinden sind von der Verfassung und der Gesetzgebung anerkannte öffentlich-rechtliche
-Gebietskörperschaften. Sie haben im Rahmen des kantonalen Rechts auf ihrem Gemeindegebiet hoheitliche
-Rechtsetzungs- und Entscheidungsbefugnisse.
-1
-
-Die Autonomie der Gemeinden ist gewährleistet. Ihr Umfang wird durch die kantonale und die
-eidgenössische Gesetzgebung bestimmt.
-2
-
-Die Gemeinden erfüllen die ihnen vom Kanton übertragenen Aufgaben in der gesetzlich vorgeschriebenen
-Quantität und Qualität. Sie können dieses Ziel allein, durch Zusammenarbeit oder durch Zusammenschluss
-mit anderen Gemeinden erreichen.
-3
-
-4
-
-Die Gesetzgebung regelt insbesondere
-
-a.
-
-die Aufsicht des Kantons unter Respektierung des Gestaltungsfreiraums der Gemeinden,
-
-b. die aufsichtsrechtlichen Massnahmen gegen Gemeinden, die ihre Aufgaben nicht erfüllen.
-§ 88 114
-
-Gesellschaftliche und politische Funktion der Gemeinden
-
-Als direktdemokratische, politische Einheiten nehmen die Gemeinden die Bedürfnisse der Bevölkerung
-wahr und geben dieser die Möglichkeit zur direkten Mitgestaltung ihres engeren Lebensumfeldes.
-1
-
-2
-
-Als lokale politische Entscheidungszentren
-
-a.
-
-erfüllen die Gemeinden ihre eigenen und die ihnen vom Kanton übertragenen Aufgaben,
-
-b. gestalten sie im Rahmen ihrer Kompetenzen die wirtschaftlichen, kulturellen und gesellschaftlichen
-Bedingungen in der Gemeinde,
-c.
-
-vertreten sie ihre Interessen nach aussen.
-
-§ 89 115
-
-Zusammenarbeit zwischen Kanton und Einwohnergemeinden
-
-Die Gesetzgebung regelt die Zusammenarbeit zwischen dem Kanton und den Einwohnergemeinden sowie
-die Organisation des Kantons nach folgenden Zielen und Grundsätzen:
-1
-
-Kanton und Einwohnergemeinden
-a. arbeiten partnerschaftlich zusammen, indem der Kanton die Gesamtverantwortung trägt und die
-Einwohnergemeinden die Verantwortung für ihre Entscheidungen und Handlungen übernehmen,
-b. übernehmen die öffentlichen Aufgaben nach dem Subsidiaritätsprinzip, wobei angestrebt wird,
-Kompetenz und Verantwortung für eine Aufgabe in der Regel in einer Hand zu vereinigen,
-c. koordinieren die Einnahmen- und Ausgabenteilung mit der Aufgabenzuteilung, wobei die nicht
-beeinflussbaren Unterschiede in der finanziellen Belastung und Leistungsfähigkeit der Gemeinden mit dem
-Ziel der Verteilungsgerechtigkeit auszugleichen sind.
-
-Der Kanton fördert die Entwicklung der Einwohnergemeinden mit dem Ziel, deren Wirtschaftlichkeit und
-Leistungsfähigkeit zu steigern und die Gemeindeautonomie zu stärken. Er unterstützt die Zusammenarbeit
-unter den Einwohnergemeinden und fördert die Gebietsreform.
-2
-
-§ 90
-
-Bürgergemeinden
-
-Die Bürgergemeinden 119 umfassen alle in einer Gemeinde Heimatberechtigten ohne Rücksicht auf deren
-Wohnort. Sie sind Genossenschaften, denen das Eigentum des Gemeindearmenfonds zusteht.
-1
-
-Absätze 2 und 3 119
-
-Die Bürgergemeinden 119 können mit Bewilligung des Grossen Rates für die Besorgung ihrer
-Angelegenheiten eigene Behörden aufstellen. Wo dieses nicht der Fall ist, bleibt dieselbe den politischen
-Gemeinderäten übertragen.
-4
-
-Wo die Bürgergemeinde eine eigene Behördenorganisation hat, wird der Bürgerrat alle vier Jahre neu
-gewählt. Das Gesetz regelt den Wahltermin und den Amtsantritt. 119a
-5
-
-§ 91 120 Kirchgemeinden
-1
-
-Die Kirchgemeinden sind die vom Staate anerkannten Körperschaften der Angehörigen einer Konfession.
-
-Die Stimmberechtigten der Kirchgemeinde bestellen im Jahre der ordentlichen Neuwahl des Grossen Rates
-einen Kirchenrat, dessen Mitgliederzahl durch das Gesetz bestimmt wird. Der Amtsantritt erfolgt auf den 1.
-August.
-2
-
-§ 92 121 Kirchenverfassungen
-Die stimmberechtigten Angehörigen einer Konfession können mit Genehmigung des Grossen Rates eine
-kantonale Kirchenverfassung beschliessen, die an Stelle der durch Staatsverfassung und Gesetz vorgesehenen
-Organisation tritt.
+Kirchenverfassungen
+Die stimmberechtigten Angehörigen einer Konfession können mit Genehmigung des
+Grossen Rates eine kantonale Kirchenverfassung beschliessen, die an Stelle der durch
+Staatsverfassung und Gesetz vorgesehenen Organisation tritt.
 1
 
 2
 
 Das Nähere regelt das Gesetz.
-
-§ 93
-
-Korporationsgemeinden
-
-Wo in einer Gemeinde Korporationsgut vorhanden ist, bilden die Anteilhaber an demselben eine
-Korporationsgemeinde. Die stimmberechtigten Korporationsbürger 122 wählen die Korporationsverwaltung
-und geben sich unter Vorbehalt der Ratifikation durch den Regierungsrat ihr Reglement.
-1
-
-2
-
-Die Korporationsgüterverwaltungen bestehen in der Regel aus drei Mitgliedern.
-
-Die Neuwahl des Korporationsrates erfolgt alle vier Jahre. Das Gesetz regelt den Wahltermin und den
-Amtsantritt. 122a
-3
-
-§ 94 123
-§ 94 bis 125 Änderung der Gemeindeeinteilung
-Der Gesetzgebung stehen die Bildung neuer sowie die Auflösung und Vereinigung bestehender Einwohner-,
-Bürger- 126 und Korporationsgemeinden zu.
-1
-
-Die Neuumschreibung bestehender und die Errichtung neuer Kirchgemeinden aller Konfessionen obliegen
-dem Grossen Rat. 127
-2
-
-VI. Wahlvorschriften 128
-§ 95 129 Volkswahlen
-Die Volkswahlen werden in geheimer Abstimmung an der Urne vollzogen, soweit nicht das Gesetz für
-Gemeindewahlen die offene Wahl durch die Gemeindeversammlung zulässt.
-1
-
-Im ersten Wahlgang des Urnenverfahrens entscheidet die absolute Mehrheit der gültig Stimmenden, im
-zweiten Wahlgang die höhere Stimmenzahl (relatives Mehr) und bei Stimmengleichheit das Los.
-2
-
-Das Gesetz kann anstelle des Urnenverfahrens die stille Wahl gestatten nach folgenden Grundsätzen: Die
-Stimmberechtigten des Wahlkreises können bei der zuständigen Behörde Wahlvorschläge einreichen; wenn
-auf allen gültigen Wahlvorschlägen nicht mehr wählbare Kandidaten vorgeschlagen werden, als Sitze zu
-besetzen sind, so gelten die Vorgeschlagenen ohne Urnenabstimmung als gewählt.
-3
-
-Die Einwohner- und Bürgergemeinden 130 sind berechtigt, in der vom Gesetz bestimmten Form für die
-Wahl der Gemeinderäte, der Gemeindeausschüsse und der in einer Sonderorganisation vorgesehenen
-Vertretung der Bürgerschaft (Grosser Gemeinderat) das Verhältniswahlverfahren einzuführen oder
-aufzuheben.
-4
-
-5
-
-Im übrigen ist das Verfahren bei Wahlen und Abstimmungen durch das Gesetz zu regeln.
-
-§ 96
-
-Berücksichtigung der politischen Minderheiten
-
-Bei der Bestellung des Regierungsrates, des Erziehungsrates, der Gerichte und der Kommissionen des
-Grossen Rates ist auf die Vertretung der politischen Parteien angemessen 131 Rücksicht zu nehmen, ebenso
-bei der Bestellung der Gemeinderäte und der Gemeindeausschüsse der Einwohner- und Bürgergemeinden 132
-, in denen diese Behörden nicht nach dem Verhältniswahlverfahren gewählt werden. 133
-1
-
-Absatz 2 134
-§ 96 bis 134a Wahljahr
-Die nächsten Neuwahlen der Gemeindebehörden (Gemeinderat, Bürgerrat und Korporationsrat), der
-Gemeindeparlamente (Grosser Stadtrat, Einwohnerrat und Grosser Bürgerrat) sowie der Betreibungsbeamten
-und ihrer Stellvertreter finden 1996 statt.
-1
-
-Die nächsten Neuwahlen der vom Volk zu wählenden richterlichen Behörden (Amtsgerichte,
-Amtsstatthalter und ihrer Stellvertreter, Konkursbeamte, Grundbuchverwalter und Friedensrichter) und der
-Schulpflegen finden 1997, die übernächsten im Jahr 2000 statt.
-2
-
-Für die Behörden gemäss Absatz 1 wird die 1991 begonnene Amtsdauer bis 1996 verlängert. Für die
-Behörden gemäss Absatz 2 endet die 1997 beginnende Amtsdauer im Jahr 2000.
-3
-
-§ 97 135
-§§ 98, 99, 100 136
-
-* G VI 79 und Z I 41. Die Staatsverfassung wurde am 29. Januar 1875 vom Grossen Rat beschlossen und in der gemeindeweisen
-Volksabstimmung vom 28. Februar 1875 mit 13 091 Ja gegen 5021 Nein angenommen (K 1875 193 und G VI 118). Am 6. März 1875
-wurde sie vom Grossen Rat in Kraft erklärt (G VI 116). Gewährleistungsbeschluss der Bundesversammlung vom 2. Juli 1875 (G VI 171
-und AS 1 592).
-Fassung des Titels gemäss Änderung vom 28. Juni 1976 (G 1976 239). Der Titel lautete ursprünglich wie folgt: Staatsverfassung des
-Kantons Luzern vom Jahre 1875.
-1 Fassung gemäss Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-2 Gemäss Änderung vom 28. Juni 1976 (G 1976 239) wurde bei allen Paragraphen eine Sachüberschrift eingefügt; auf diese redaktionelle
-Änderung wird bei den folgenden Paragraphen nicht besonders hingewiesen.
-3 Aufgehoben durch Änderung vom 4. November 1958, in Kraft seit dem 1. Januar 1959 (G XV 440).
-4 Fassung gemäss Änderung vom 11. März 1924, in Kraft seit dem 4. März 1925 (G X 548).
-5 Eingefügt durch Änderung vom 23. Mai 1906, in Kraft seit dem 27. November 1906 (G IX 1).
-6 Fassung gemäss Änderung vom 12. Mai 1948, in Kraft seit dem 19. Oktober 1948 (G XIV 34).
-7 Aufgehoben durch Änderung vom 11. März 1997, in Kraft seit dem 1. Januar 1998 (G 1997 277).
-8 Fassung gemäss Änderung vom 12. Mai 1948, in Kraft seit dem 19. Oktober 1948 (G XIV 34).
-8a Fassung gemäss Änderung vom 11. März 1997, in Kraft seit dem 1. Januar 1998 (G 1997 277).
-9 Fassung gemäss Änderung vom 29. Juni 1970, in Kraft seit dem 1. Januar 1971 (G XVII 606).
-10 Der Ausdruck «Ortsbürgerrecht» ist durch das Gemeindegesetz vom 9. Oktober 1962 (SRL Nr. 150) überholt; neue Bezeichnung:
-«Gemeindebürgerrecht».
-11 Der Zwischentitel «II. Titel: Einteilung des Kantons und politischer Stand der Bürger» wurde aufgehoben durch Änderung vom 28. Juni
-1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-12 Teilweise geändert durch Änderung vom 26. November 1890, in Kraft seit dem 4. Februar 1891 (G VII 151), und durch Änderung vom
-12. Mai 1926, in Kraft seit dem 30. November 1926 (G XI 3).
-13 Fassung gemäss Änderung vom 11. Oktober 1882, in Kraft seit dem 30. November 1882 (G VI 418).
-14 Eingefügt durch Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-15 Fassung gemäss Änderung vom 12. Mai 1970, in Kraft seit dem 1. September 1970 (G XVII 592).
-16 Fassung gemäss Änderung vom 12. Mai 1970, in Kraft seit dem 1. September 1970 (G XVII 592).
-17 Fassung gemäss Änderung vom 11. März 1991, in Kraft seit dem 1. August 1991 (G 1991 121).
-18 Fassung gemäss Änderung vom 26. Januar 1987, in Kraft seit dem 1. Januar 1988 (G 1987 289).
-19 Fassung gemäss Änderung vom 26. Januar 1987, in Kraft seit dem 1. Januar 1988 (G 1987 289).
-19a Fassung gemäss Änderung vom 12. Mai 1970, in Kraft seit dem 1. September 1970 (G XVII 592).
-20 Fassung gemäss Änderung vom 12. Mai 1970, in Kraft seit dem 1. September 1970 (G XVII 592).
-21 Die Zwischentitel «III. Titel: Öffentliche Gewalten» sowie «l. Abschnitt: Souveräne Gewalt» wurden aufgehoben durch Änderung vom
-28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-
-22 Gemäss Änderung vom 12. Mai 1970, in Kraft seit dem 1. September 1970 (G XVII 592), wurde der Ausdruck «stimmfähig» durch
-«stimmberechtigt» ersetzt.
-23 Eingefügt durch Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-24 Fassung gemäss Änderung vom 26. November 1890, in Kraft seit dem 4. Februar 1891 (G VII 151).
-25 Eingefügt durch Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-26 Fassung gemäss Änderung vom 29. Juni 1993, in Kraft seit dem 1. Januar 1994 (G 1993 433).
-27 Fassung gemäss Änderung vom 20. November 2000, in Kraft seit dem 1. April 2001 (G 2001 65).
-28 Aufgehoben durch Änderung vom 20. November 2000, in Kraft seit dem 1. April 2001 (G 2001 65).
-29 Aufgehoben durch Änderung vom 20. November 2000, in Kraft seit dem 1. April 2001 (G 2001 65).
-30 Fassung gemäss Änderung vom 20. November 2000, in Kraft seit dem 1. April 2001 (G 2001 65).
-30a Aufgehoben durch Änderung vom 20. November 2000, in Kraft seit dem 1. April 2001 (G 2001 65).
-31 Eingefügt durch Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-32 Eingefügt durch Änderung vom 26. November 1890 (G VII 151) und neu gefasst gemäss G vom 23. Mai 1906, in Kraft seit dem 27.
-November 1906 (G IX 3).
-33 Gemäss Änderung vom 12. Mai 1970, in Kraft seit dem 1. September 1970 (G XVII 592), wurde der Ausdruck «stimmfähig» durch
-«stimmberechtigt» ersetzt.
-34 Gemäss Änderung vom 13. Mai 1969, in Kraft seit dem 1. November 1969 (G XVII 511), wurden die Worte «mit amtlich beglaubigter
-Unterschrift» durch «unterschriftlich» ersetzt.
-35 Fassung gemäss Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-36 Eingefügt durch Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-37 Gemäss Änderung vom 12. Mai 1970, in Kraft seit dem 1. September 1970 (G XVII 592), wurde der Ausdruck «stimmfähig» durch
-«stimmberechtigt» ersetzt.
-38 Gemäss Änderung vom 13. Mai 1969, in Kraft seit dem 1. November 1969 (G XVII 511), wurden die Worte «durch amtlich beglaubigte
-und gemeindeweise geordnete Unterschriften» durch «unterschriftlich» ersetzt.
-39 Fassung gemäss Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-40 Eingefügt durch Änderung vom 8. Juli 1969, in Kraft seit dem 1. November 1969 (G XVII 528).
-40a Eingefügt durch Änderung vom 14. September 1982, in Kraft seit dem 1. Juli 1983 (G 1983 37).
-40b Fassung des Absatzes 1b und c gemäss Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-40c Fassung gemäss Änderung vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 257).
-40d Fassung gemäss Änderung vom 11. Mai 1998, in Kraft seit dem 1. Juni 1999 (G 1998 357).
-41 Fassung gemäss Änderung vom 8. Juli 1969, in Kraft seit dem 1. November 1969 (G XVII 528).
-42 Fassung gemäss Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-
-43 Eingefügt durch Änderung vom 23. Mai 1906, in Kraft seit dem 27. November 1906 (G IX 2).
-44 Gemäss Änderung vom 12. Mai 1970, in Kraft seit dem 1. September 1970 (G XVII 592), wurde der Ausdruck «stimmfähig» durch
-«stimmberechtigt» ersetzt.
-45 Gemäss Änderung vom 13. Mai 1969, in Kraft seit dem 1. November 1969 (G XVII 511), wurden die Worte «mit amtlich beglaubigter
-Unterschrift» durch «unterschriftlich» ersetzt.
-46 Fassung gemäss Änderung vom 12. Mai 1925, in Kraft seit dem 2. Dezember 1925 (G X 587).
-47 Fassung gemäss Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-47a Fassung gemäss Änderung vom 22. November 1993, in Kraft seit dem 1. Januar 1995 (G 1994 129).
-48 Gemäss Änderung vom 12. Mai 1970, in Kraft seit dem 1. September 1970 (G XVII 592), wurde der Ausdruck «stimmfähig» durch
-«stimmberechtigt» ersetzt.
-49 Gemäss Änderung vom 13. Mai 1969, in Kraft seit dem 1. November 1969 (G XVII 511), wurden die Worte «durch amtlich beglaubigte
-und gemeindeweise geordnete Unterschriften» durch «unterschriftlich» ersetzt.
-50 Fassung gemäss Änderung vom 26. November 1890, in Kraft seit dem 4. Februar 1891 (G VII 151).
-51 Fassung gemäss Änderung vom 1. Dezember 1904, in Kraft seit dem 25. Januar 1905 (G VIII 436).
-52 Eingefügt durch Änderung vom 1. Dezember 1904, in Kraft seit dem 25. Januar 1905 (G VIII 436).
-52a Aufgehoben durch Änderung vom 4. November 1958, in Kraft seit dem 1. Januar 1959 (G XV 440).
-53 Fassung gemäss Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-54 Fassung gemäss Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-54a Fassung gemäss Änderung vom 17. September 1990, in Kraft seit dem 1. Januar 1991 (G 1990 571).
-54b Eingefügt durch Änderung vom 17. September 1990, in Kraft seit dem 1. Januar 1991 (G 1990 571).
-54c Fassung gemäss Änderung vom 11. Mai 1998, in Kraft seit dem 1. Juni 1999 (G 1998 357).
-55 Fassung gemäss Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-56 Am 29. Januar 1951 (G XIV 220) wurde folgender § 46 bis eingefügt: «Als Stichtag für die Begründung des Wohnsitzes gilt für die
-Grossrats- und Regierungsratswahlen im Jahre 1951, in Abweichung von § 27 Abs. 2 der Staatsverfassung, der 13. Februar.» Diese
-Bestimmung ist überholt.
-57 Eingefügt durch Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-58 Fassung gemäss Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-59 Fassung gemäss Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-60 Fassung gemäss Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-60a Fassung gemäss Änderung vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 257).
-61 Fassung gemäss Änderung vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 257).
-62 Fassung gemäss Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-
-63 Fassung gemäss Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-63a Eingefügt durch Änderung vom 3. Juli 2000, in Kraft seit dem 1. Januar 2001 (G 2000 357).
-63b SR 101
-64 Fassung gemäss Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-65 Fassung gemäss Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-66 Fassung gemäss Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-67 Fassung gemäss Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-68 Eingefügt durch Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-69 Fassung gemäss Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-69a Fassung gemäss Änderung vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 257).
-70 Fassung gemäss Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-71 Fassung gemäss Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-72 Fassung gemäss Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-73 Eingefügt durch Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-74 Fassung gemäss Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-75 Aufgehoben durch Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-76 Fassung gemäss Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-77 Fassung gemäss Änderung vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 257).
-77a Fassung gemäss Änderung vom 22. September 2002, in Kraft seit dem 1. Juli 2003 (K 2002 2349 und G 2003 290).
-78 Fassung gemäss Änderung vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 257).
-79 Fassung gemäss Änderung vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 257).
-80 Aufgehoben durch Änderung vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 257).
-81 Fassung gemäss Änderung vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 257).
-82 Eingefügt durch Änderung vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 257).
-83 Eingefügt durch Änderung vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 257).
-84 Eingefügt durch Änderung vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 257).
-85 Eingefügt durch Änderung vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 257).
-86 Eingefügt durch Änderung vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 257).
-87 Fassung gemäss Änderung vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 257).
-
-88 Der am 4. November 1958 (G XV 440) eingefügte § 68 bis wurde am 28. Juni 1976 (G 1976 239) aufgehoben.
-89 Eingefügt durch Änderung vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 257).
-90 Eingefügt durch Änderung vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 257).
-91 Aufgehoben durch Änderung vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 257).
-92 Der Zwischentitel «c. Erziehungsrat» und die §§ 70 und 71 wurden durch Änderung vom 13. März 1995, in Kraft seit dem 1. Juli 1999
-(G 1995 262), aufgehoben.
-93 Der Zwischentitel «c. Erziehungsrat» und die §§ 70 und 71 wurden durch Änderung vom 13. März 1995, in Kraft seit dem 1. Juli 1999
-(G 1995 262), aufgehoben.
-93a Der Zwischentitel «c. Erziehungsrat» und die §§ 70 und 71 wurden durch Änderung vom 13. März 1995, in Kraft seit dem 1. Juli 1999
-(G 1995 262), aufgehoben.
-94 Der Zwischentitel «c. Amtsstatthalter» und der § 72 wurden durch Änderung vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995
-257), aufgehoben.
-95 Der Zwischentitel «c. Amtsstatthalter» und der § 72 wurden durch Änderung vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995
-257), aufgehoben.
-96 Der am 11. Oktober 1882 (G VI 418) eingefügte § 72 bis wurde am 28. Juni 1976 (G 1976 239) aufgehoben.
-96a Fassung gemäss Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-96b Fassung gemäss Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-96c Fassung gemäss Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-96d Fassung gemäss Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-96e Fassung gemäss Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-97 Fassung gemäss Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-98 Eingefügt durch Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-99 Fassung gemäss Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-100 Fassung gemäss Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-101 Aufgehoben durch Änderung vom 26. November 1890, in Kraft seit dem 4. Februar 1891 (G VII 151).
-102 Eingefügt durch Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-103 Fassung gemäss Änderung vom 26. November 1890, in Kraft seit dem 4. Februar 1891 (G VII 151).
-104 Eingefügt durch Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-105 Fassung gemäss Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-106 Fassung gemäss Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-107 Eingefügt durch Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-
-108 Fassung gemäss Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-109 Eingefügt durch Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-110 Eingefügt durch Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-111 Eingefügt durch Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-112 Fassung gemäss Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-113 Fassung gemäss Änderung vom 26. Juni 2001, in Kraft seit dem 1. Januar 2002 (G 2001 313).
-114 Fassung gemäss Änderung vom 26. Juni 2001, in Kraft seit dem 1. Januar 2002 (G 2001 313).
-115 Fassung gemäss Änderung vom 26. Juni 2001, in Kraft seit dem 1. Januar 2002 (G 2001 313).
-119 Gemäss Änderung vom 12. Mai 1970, in Kraft seit dem 1. September 1970 (G XVII 592), wurde der Ausdruck «Ortsbürgergemeinde»
-durch «Bürgergemeinde» ersetzt und die Absätze 2 und 3 auf-gehoben.
-119a Fassung gemäss Änderung vom 22. November 1993, in Kraft seit dem 1. Januar 1995 (G 1994 129).
-120 Fassung gemäss Änderung vom 4. November 1958, in Kraft seit dem 1. Januar 1959 (G XV 440).
-121 Fassung gemäss Änderung vom 4. November 1958, in Kraft seit dem 1. Januar 1959 (G XV 440).
-122 Gemäss Änderung vom 12. Mai 1970, in Kraft seit dem 1. September 1970 (G XVII 592), wurden die Worte «nach § 27 stimmfähigen
-Genossen» durch «stimmberechtigten Korporationsbürger» ersetzt.
-122a Fassung gemäss Änderung vom 22. November 1993, in Kraft seit dem 1. Januar 1995 (G 1994 129).
-123 Aufgehoben durch Änderung vom 26. Juni 2001, in Kraft seit dem 1. Januar 2002 (G 2001 313).
-125 Eingefügt durch Änderung vom 11. Oktober 1882, in Kraft seit dem 30. November 1882(G VI 418); Absatz 1 neu gefasst gemäss G
-vom 11. März 1924, in Kraft seit dem 4. März 1925(G X 548).
-126 Gemäss Änderung vom 12. Mai 1970, in Kraft seit dem 1. September 1970 (G XVII 592), wurde der Ausdruck «Ortsbürgergemeinde»
-durch «Bürgergemeinde» ersetzt.
-127 Fassung gemäss Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-128 Fassung gemäss Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-129 Fassung gemäss Änderung vom 4. November 1958, in Kraft seit dem 1. Januar 1959 (G XV 440).
-130 Gemäss Änderung vom 12. Mai 1970, in Kraft seit dem 1. September 1970 (G XVII 592), wurde der Ausdruck «Ortsbürgergemeinde»
-durch «Bürgergemeinde» ersetzt.
-131 Gemäss Änderung vom 28. Juni 1976 (G 1976 239) wurden die Ausdrücke «des Obergerichtes, des Kriminalgerichtes, der
-Amtsgerichte» durch «der Gerichte» und «billige Rücksicht zu nehmen» durch «angemessen Rücksicht zu nehmen» ersetzt.
-132 Gemäss Änderung vom 12. Mai 1970, in Kraft seit dem 1. September 1970 (G XVII 592), wurde der Ausdruck «Ortsbürgergemeinde»
-durch «Bürgergemeinde» ersetzt.
-133 Fassung gemäss Änderung vom 15. Mai 1934, in Kraft seit dem 28. November 1934 (G XI 506).
-134 Aufgehoben durch Änderung vom 4. November 1958, in Kraft seit dem 1. Januar 1959 (G XV 440).
-134a Eingefügt durch Änderung vom 22. November 1993, in Kraft seit dem 1. Januar 1995 (G 1994 129).
-
-135 Aufgehoben durch Änderung vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (G 1976 239).
-136 Aufgehoben durch Änderung vom 12. Mai 1948, in Kraft seit dem 19. Oktober 1948 (G XIV 34).
-
-I. Tabelle der Änderungen der Staatsverfassung des Kantons Luzern vom 29. Januar 1875 (G VI 79)
-Nr. der
-Änderung
-
-Ändernder Erlass
-
-1.
-
-G betreffend Abände- 11. 10. 82
-rung der Staatsverfassung des Kantons
-Luzern vom Jahre
-1875
-G betreffend Abände- 26. 11. 90
-rung der Staatsverfassung des Kantons
-Luzern vom Jahre
-1875
-
-2.
-
-3.
-
-4.
-
-5.
-
-6.
-
-7.
-
-8.
-
-9.
-
-Datum
-
-G über Abänderung 1. 12. 04
-der Staatsverfassung
-des Kantons Luzern
-vom Jahre 1875, die
-Wahlart des Regierungsrates und der
-Mitglieder des Ständerates betreffend
-G betreffend Ergän- 23. 5. 06
-zung der Staatsverfassung des Kantons
-Luzern vom Jahre
-1875 (Bodenverbesserung und Anlage
-öffentlicher Güterstrassen)
-G betreffend Ergän- 23. 5. 06
-zung der Staatsverfassung des Kantons
-Luzern vom Jahre
-1875 (Gesetzgebungsinitiative)
-G betreffend Abände- 23. 5. 06
-rung der §§ 35bis und
-39 der Staatsverfassung (Erleichterung
-der Ausübung der
-Verfassungsinitiative
-und des Gesetzesreferendums)
-G betreffend Ergän- 3. 3. 09
-zung und Abänderung
-der Staatsverfassung
-des Kantons Luzern
-vom Jahre 1875 (Einführung der Verhältniswahl)
-G betreffend die
-11. 3. 24
-Abänderung der §§ 11
-und 94bis der Staatsverfassung vom Jahre
-1875
-G über Abänderung
-der Staatsverfassung
-vom Jahre1875
-(Wahlart der Amtsstatthalter)
-
-25. 11. 24
-
-Kantonsblatt
-Jahrgang
-Seite
-
-Gesetzes-Slg.
-Band/Jahrgang
-Seite
-
-Geänderte
-Stellen
-
-K 1882 1159
-
-G VI 418
-
-K 1890 833
-
-G VII 151
-
-Art der
-Änderung
-
-Volksabstimmung
-
-Inkrafttreten
-
-Gewährleistung
-durch Bundesversammlung
-
-§§ 5, 23, 24,
-geändert
-39, 43, 58, 66,
-72, 75, 94, 100;
-Anhang
-§§ 72bis, 94bis eingefügt
-§ 81
-aufgehoben
-§§ 23, 27, 31, geändert
-33, 34, 39, 43,
-44, 46, 70, 82,
-95, 96, 100;
-Anhang
-§ 35bis
-§§ 44, 63, 64, geändert
-95, 99
-eingefügt
-§ 44bis
-
-12. 11. 82
-(G VI 427;
-K 1882 1351)
-
-30. 11. 82
-(G VI 427)
-
-19. 12. 82
-(G VI 432;
-AS 6 624)
-
-4. 1. 91
-(G VII 167;
-K 1891 209)
-
-4. 2. 91
-(G VII 167)
-
-12. 6. 91
-(G VII 207;
-AS 12 127)
-
-8. 1. 05
-(G VIII 439;
-K 1905 69)
-
-25. 1. 05
-(G VIII 439)
-
-eingefügt
-31. 3. 05
-(G VIII 444;
-AS 21 297)
-
-K 1904 1061
-
-G VII 436
-
-K 1906 483
-
-G IX 1
-
-§ 12bis
-
-eingefügt
-
-1. 7. 06
-(G IX 5;
-K 1906 685)
-
-27. 11. 06
-(G IX 5)
-
-13. 4. 07
-(G IX 6;
-AS 23 91)
-
-K 1906 485
-
-G IX 2
-
-§ 41bis
-
-eingefügt
-
-1. 7. 06
-(G IX 5;
-K 1906 685)
-
-27. 11. 06
-(G IX 5)
-
-13. 4. 07
-(G IX 6;
-AS 23 91)
-
-K 1906 486
-
-G IX 3
-
-§§ 35bis, 39
-
-geändert
-
-1. 7. 06
-(G IX 5;
-K 1906 685)
-
-27. 11. 06
-(G IX 5)
-
-13. 4. 07
-(G IX 6;
-AS 23 91)
-
-K 1909 227
-
-G IX 168
-
-§§ 23, 43, 95
-
-geändert
-
-4. 4. 09
-(K 1909 363)
-
-3. 6. 09
-(G IX 172)
-
-14. 12. 10
-(G IX 173;
-AS 27 30)
-
-K 1924 1019
-
-G X 548
-
-§§ 11, 94bis
-
-geändert
-
-11. 1. 25
-(K 1925 37)
-
-4. 3. 25
-(G X 552)
-
-1. 4. 25
-(AS 41 234)
-
-K 1924 1021
-
-G X 550
-
-§ 72
-
-geändert
-
-11. 1. 25
-(K 1925 37)
-
-4. 3. 25
-(G X 552)
-
-1. 4. 25
-(AS 41 234)
-
-10.
-
-G betreffend die
-12. 5. 25
-Abänderung der
-§§ 39, 40 und 42 der
-Staatsverfassung
-(Referendum und
-Berechnung des absoluten Mehrs bei kantonalen Volksabstimmungen)
-
-K 1925 439
-
-G X 587
-
-§§ 39, 40, 42
-
-geändert
-
-14. 6. 25
-(K 1925 527)
-
-2. 12. 25
-(G X 589)
-
-22. 4. 26
-(AS 42 228)
-
-11.
-
-G betreffend die
-12. 5. 26
-Abänderung des § 43
-der Staatsverfassung
-von 1875 (Grossratswahlen)
-
-K 1926 548
-
-G XI 3
-
-§§ 23, 43, 95
-
-geändert
-
-18. 7. 26
-(K 1926 655)
-
-30. 11. 26
-(G XI 5)
-
-1. 4. 27
-(G XI 7;
-AS 43 84)
-
-12.
-
-G betreffend die
-16. 5. 28
-Abänderung des § 60
-der Staatsverfassung
-von 1875 (Taggelder
-und Reiseentschädigungen an die Mitglieder des Grossen
-Rates)
-Verfassungs-Gesetz 7. 3. 33
-betreffend die Grossratswahlkreise
-G betreffend die
-18. 7. 33
-Abänderung der §§ 58
-und 99 der Staatsverfassung vom Jahre
-1875
-G betreffend Abände- 15. 5. 34
-rung und Ergänzung
-der §§ 95 und 96 der
-Staatsverfassung
-(Volkswahlen und
-Minderheitsvertretung)
-G betreffend Abände- 15. 5. 34
-rung des § 27 der
-Staatsverfassung
-(Stimmfähigkeitsverlust)
-G über Abänderung 13. 5. 41
-des § 72 der Staatsverfassung von 1875
-(Reorganisation des
-Amtsstatthalteramtes
-Luzern)
-G über die Abände- 12. 5. 48
-rung der §§ 13, 14 und
-16 sowie die Aufhebung der §§ 58 Abs. 1,
-98, 99 und 100 der
-Staatsverfassung vom
-Jahre 1875
-
-K 1928 1091
-
-G XI 120
-
-§ 60
-
-geändert
-
-2. 12. 28
-28. 12. 28
-(K 1928 1208) (G XI 122)
-
-13. 3. 29
-(G XI 123;
-AS 45 67)
-
-K 1933 405
-
-G XI 431
-
-§ 43
-
-geändert
-
-9. 4. 33
-(K 1933 609)
-
-K 1933 1477
-
-G XI 478
-
-§§ 58, 99
-
-geändert
-
-22. 10. 33
-30. 10. 33
-(K 1933 1646) (G XI 480)
-
-23. 6. 33
-(G XI 433;
-AS 49 411)
-22. 12. 33
-(G XI 481;
-AS 49 993)
-
-K 1934 797
-
-G XI 506
-
-§§ 95, 96
-
-geändert
-
-15. 7. 34
-(K 1934 957)
-
-28. 11. 34
-(G XI 511)
-
-4. 4. 35
-(G XI 512;
-AS 51 223)
-
-K 1934 795
-
-G XI 509
-
-§ 27
-
-geändert
-
-15. 7. 34
-(K 1934 957)
-
-28. 11. 34
-(G XI 511)
-
-4. 4. 35
-(G XI 512;
-AS 51 223)
-
-K 1941 966
-
-G XII 358
-
-§ 72
-
-geändert
-
-7. 9. 41
-24. 11. 41
-(K 1941 1208) (G XII 359)
-
-11. 12. 41
-(AS 57 1423)
-
-K 1948 711
-
-G XIV 34
-
-§§ 98, 99, 100 aufgehoben
-§§ 13, 14, 16, geändert
-58
-
-22. 8. 48
-(K 1948 814)
-
-19. 10. 48
-(G XIV 36)
-
-21. 12. 48
-(AS 64 1224)
-
-21. 10. 50
-
-K 1950 817
-
-G XIV 210
-
-§ 43
-
-geändert
-
-3. 12. 50
-(K 1950 933)
-
-8. 3. 51
-
-27. 3. 52
-(BBl 1952
-I 644)
-
-29. 1. 51
-
-K 1951 123
-
-G XIV 220
-
-§ 46
-§ 46bis
-
-geändert
-eingefügt
-
-25. 2. 51
-(K 1951 226)
-
-8. 3. 51
-(G XIV 251)
-
-26. 4. 51
-(BBl 1951
-
-13.
-
-14.
-
-15.
-
-16.
-
-17.
-
-18.
-
-19.
-
-20.
-
-G betreffend Abänderung des § 43
-Abs. 3 der Staatsverfassung von 1875
-(Vertretungszahl)
-G über die Abänderung des § 46 der
-
-9. 5. 33
-(G XI 432)
-
-21.
-
-22.
-
-23.
-
-24.
-
-25.
-
-Staatsverfassung
-vom Jahre 1875
-G über die Abänderung und Ergänzung der Staatsverfassung vom Jahre
-1875
-
-G über die Abänderung des § 43 der
-Staatsverfassung
-(Mitgliederzahl des
-Grossen Rates)
-G über die Abänderung des § 72 der
-Staatsverfassung
-(Reorganisation der
-Statthalterämter)
-G über die Abänderung der Staatsverfassung vom Jahre
-1875 (Abschaffung
-der Unterschriftsbeglaubigung bei
-Volksbegehren)
-G über die Abänderung der Staatsverfassung vom Jahre
-1875 (Referendum)
-
-II 17)
-4. 11. 58
-
-K 1958 1108
-
-G XV 440
-
-7. 12. 58
-1. 1. 59
-(K 1958 1266)
-
-20. 3. 59
-(BBl 1959
-I 570)
-
-G XVI 330
-
-§§ 5, 29,
-geändert
-44bis, 46, 53,
-55, 63, 64, 68,
-70, 87, 88, 89,
-91, 92; Titel
-vor § 95; §§ 95,
-96
-§ 68bis
-eingefügt
-§ 43
-geändert
-
-11. 12. 62
-
-K 1962 1321
-
-27. 1. 63
-(K 1963 127)
-
-5. 3. 63
-(G XVI 335)
-
-20. 6. 63
-(BBl 1963
-I 1424)
-
-15. 4. 69
-
-K 1969 560
-
-G XVII 500
-
-§ 72
-
-geändert
-
-4. 5. 69
-(K 1969 641)
-
-1. 7. 69
-
-9. 10. 69
-(BBl 1969
-II 1091)
-
-13. 5. 69
-
-K 1969 988
-
-G XVII 511
-
-§§ 32, 35bis,
-38, 39, 41bis,
-44
-
-geändert
-
-14. 9. 69
-1. 11. 69
-(K 1969 1296) (G XVII 551)
-
-11. 12. 69
-(BBl 1969
-II 1542)
-
-8. 7. 69
-
-K 1969 990
-
-G XVII 528
-
-§§ 39, 40
-§ 39bis
-
-geändert
-eingefügt
-
-14. 9. 69
-1. 11. 69
-(K 1969 1301) (G XVII 551)
-
-11. 12. 69
-(BBl 1969
-II 1542)
-
-7. 6. 70
-(K 1970 791)
-
-17. 12. 70
-(BBl 1970
-II 1648)
-
-26.
-
-Verfassungsgesetz
-über das Stimmrecht
-
-12. 5. 70
-
-K 1970 705
-
-G XVII 592
-
-27.
-
-Verfassungsgesetz
-über das Frauenstimmrecht im Kanton und in den
-Gemeinden
-Verfassungsgesetz
-über den Termin der
-Grossratswahlen
-Änderung zur Abschaffung der
-Mehrfachkandidatur bei den Grossratswahlen
-Änderung betreffend:
-1. Organisation,
-Zuständigkeit
-und Geschäftsführung des
-Grossen Rates
-2. Redaktionelle
-Änderungen
-
-29. 6. 70
-
-K 1970 971
-
-G XVII 606
-
-§§ 25, 26, 27, geändert
-28, 29, 30, 32,
-34, 35bis, 36,
-38, 41bis, 44,
-46, 83, 88, 89,
-90, 93, 94bis,
-95, 96
-§§ 17, 26
-geändert
-
-15. 9. 70
-
-K 1970 1328
-
-G XVII 702
-
-§ 46
-
-26. 11. 74
-
-K 1974 1472
-
-G XVIII 626
-
-§ 46
-
-28. 6. 76
-
-K 1976 698
-
-G 1976 239
-
-28.
-
-29.
-
-30.
-
-Titel vor
-§§ 23, 30;
-§§ 62, 68bis,
-72bis, 97
-Alle Paragraphen erhalten
-eine Sachüberschrift
-Titel; Titel vor § 1; §§ 36, 39,
-39bis, 40, 43; Titel vor § 45;
-§§ 45, 46, 47, 48, 49, 50, 51,
-52, 53, 54, 55, 56, 57, 58, 59,
-
-1. 9. 70
-(G XVII 643)
-
-25. 10. 70
-1. 1. 71
-(K 1970 1542)
-
-10. 6. 71
-(BBl 1971
-1513)
-
-geändert
-
-25. 10. 70
-1. 1. 71
-(K 1970 1547)
-
-geändert
-
-22. 6. 75
-(K 1975 993)
-
-10. 6. 71
-(BBl 1971
-1513)
-17. 12. 75
-(BBl 1975
-II 2298)
-
-aufgehoben
-
-5. 12. 76
-1. 1. 77
-(K 1976 1389)
-
-geändert
-
-geändert
-
-1. 1. 76
-
-23. 6. 77
-(BBl 1977
-II 1037)
-
-14. 9. 82
-
-K 1982 1001
-
-32.
-
-Änderung über die
-Einführung des fakultativen und des
-obligatorischen Referendums gegen
-Kreditbeschlüsse
-des Grossen Rates
-für den Bau neuer
-und die Korrektion
-bestehender Kantonsstrassen
-Änderung
-
-60, 61; Titel vor § 63; §§ 67,
-72; Titel vor § 73; §§ 73, 74,
-75, 76, 77, 79, 80, 83, 84, 85;
-Titel vor § 87; §§ 87, 94, 94bis;
-Titel vor § 95; § 96
-Titel vor §§ 25, 31, 32, 35bis,
-eingefügt
-37, 47, 57, 61, 70, 72, 79, 82,
-83, 85, 86, 86bis; § 86bis
-G 1983 37
-§ 39bis
-geändert
-
-7. 12. 86
-
-—
-
-G 1986 253
-
-§ 26
-
-geändert
-
-7. 12. 86
-7. 12. 86
-(K 1986 1727) (G 1986 253)
-
-33.
-
-Änderung
-
-26. 1. 87
-
-K 1987 174
-
-G 1987 289
-
-§§ 27, 28
-
-geändert
-
-6. 12. 87
-1. 1. 88
-(K 1987 1962)
-
-34.
-
-Änderung
-
-17. 9. 90
-
-K 1990 1865
-
-G 1990 571
-
-§ 45
-
-geändert
-
-2. 12. 90
-
-1. 1. 91
-
-35.
-
-Änderung
-
-11. 3. 91
-
-K 1991 660
-
-G 1991 121
-
-§ 26
-
-geändert
-
-2. 6. 91
-
-1. 8. 91
-
-36.
-
-Änderung
-
-29. 6. 93
-
-K 1993 1529
-
-G 1993 433
-
-28. 11. 93
-1. 1. 94
-(K 1993 3015)
-
-37.
-
-Änderung
-
-22. 11. 93
-
-K 1993 2839
-
-G 1994 129
-
-38.
-
-Änderung
-
-13. 3. 95
-
-K 1995 733
-
-G 1995 257
-
-39.
-
-Änderung
-
-11. 3. 97
-
-K 1997 776
-
-G 1997 277
-
-40.
-
-Änderung
-
-11. 5. 98
-
-K 1998 1245
-
-G 1998 357
-
-§§ 32, 33, 34, geändert
-35
-§§ 34bis, 34ter eingefügt
-§§ 43, 89, 90, geändert
-93
-§ 96bis
-eingefügt
-§§ 66, 69;
-aufTitel vor
-gehoben
-§ 72; § 72
-§§ 39bis, 49,
-geändert
-50, 57, 63–65,
-67; § 68;
-Titel vor § 70
-§§ 67bis–
-eingefügt
-67quinquies;
-Titel vor § 68;
-§§ 68ter–68quater
-§ 14
-aufgehoben
-§ 16
-geändert
-§§ 39bis, 45
-geändert
-
-41.
-
-Änderung
-
-13. 3. 95
-
-K 1995 738
-
-G 1995 262
-
-Titel vor § 70, auf§§ 70 und 71 gehoben
-
-25. 6. 95
-1. 7. 99
-(K 1995 1918)
-
-42.
-
-Änderung
-
-3. 7. 00
-
-K 2000 1736
-
-G 2000 357
-
-§ 52bis
-
-26. 11. 00
-1. 1. 01
-(K 2000 3043)
-
-31.
-
-eingefügt
-
-27. 2. 83
-(K 1983 266)
-
-1. 7. 83
-
-12. 6. 94
-1. 1. 95
-(K 1994 1656)
-25. 6. 95
-1. 7. 95
-(K 1995 1913)
-
-8. 6. 97
-1. 1. 98
-(K 1997 1692)
-27. 9. 98
-
-1. 6. 99
-
-13. 12. 83
-(BBl 1983
-IV 593)
-
-18. 6. 87
-(BBl 1987
-II 966)
-21. 6. 89
-(BBl 1989
-II 952)
-3. 10. 91
-(BBl 1991
-IV 198)
-3. 10. 91
-(BBl 1991
-IV 200)
-14. 12. 94
-(BBl 1995
-I 10)
-14. 3. 96
-(BBl 1996
-I 1357)
-16. 9. 96
-(BB1 1996
-IV 864)
-
-15. 6. 98
-(BBl 1998
-III 3597)
-10. 6. 99
-(BBl 1999
-V 5181)
-16. 9. 96
-(BBl 1996
-IV 864)
-11. 12. 01
-(BBl 2001
-VI 6542)
-
-43.
-
-Änderung
-
-20. 11. 00
-
-K 2000 2912
-
-G 2001 65
-
-§§ 34, 34bis, 35 aufgehoben 4. 3. 01
-geändert
-(K 2001 582)
-§§ 33, 34ter
-
-1. 4. 01
-
-11. 12. 01
-(BBl 2001
-VI 6542)
-
-44.
-
-Änderung
-
-26. 6. 01
-
-K 2001 1703
-
-G 2001 313
-
-§ 94
-§§ 87–89
-
-aufgehoben 23. 9. 01
-1. 1. 02
-geändert
-(K 2001 2502)
-
-§ 63
-
-geändert
-
-23. 9. 02
-(BBl 2002
-VI 6595)
-15. 9. 03
-(BBl 2003
-VI 6875)
-
-45.
-
-Änderung
-(Volksinitiative)
-
-22. 9. 02
-
-K 2001 721
-
-G 2003 290
-
-22. 9. 02
-1. 7. 03
-(K 2002 2349)
-
-II. Initiativbegehren zur Änderung der Staatsverfassung, die in Volksabstimmungen verworfen
-wurden
-Nr.
-
-Art der Initiative
-und Eingabedatum
-
-Initiativbegehren
-
-Stellungnahme des
-Grossen Rates
-
-Volksabstimmung
-
-1.
-
-allgemeine Anregung
-4. 3. 1905
-(K 1905 183)
-
-teilweise Ablehnung
-8. 3. 1905
-(K 1905 183)
-
-2. 4. 1905
-(K 1905 318)
-
-2.
-
-ausgearbeiteter Entwurf
-11. 4. 1919
-(K 1921 190)
-
-1. Reduktion der Mitgliederzahl des
-Regierungsrates auf 5
-2. Unvereinbarkeit des Oberrichteramtes
-mit der Mitgliedschaft in Verwaltungen
-oder Vorständen privater Unternehmungen
-3. Volkswahl der Amtsstatthalter und deren
-Stellvertreter
-4. Einführung der Gesetzesinitiative
-5. Aufnahme verschiedener steuerrechtlicher Grundsätze
-6. Beteiligung der Gemeinden am Ertrag der
-Steuern für Getränke und Gastwirtschaften und an den Gebühren für Markt-,
-Hausier- und Gewerbepatente
-7. Einführung von Staatsbeiträgen für
-Bodenverbesserungen und für öffentliche
-Güterstrassen
-Errichtung einer Alters- und Hinterlassenenversicherung
-(Einfügung von § 11bis)
-
-6. 3. 1921
-(K 1921 368)
-
-3.
-
-allgemeine Anregung
-24. 11. 1923
-(K 1923 1299)
-
-Ablehnung und Gegenvorschlag
-28. 12. 1920
-(K 1921 190)
-teilweise Ablehnung
-28. 11. 1923
-(K 1923 1299)
-
-4.
-
-ausgearbeiteter Entwurf
-26. 11. 1923
-(K 1924 281)
-
-Ablehnung
-4. 3. 1924
-(K 1924 281)
-
-30. 3. 1924
-(K 1924 361)
-
-5.
-
-ausgearbeiteter Entwurf
-24. 11. 1924
-(K 1926 545)
-
-Ablehnung
-2. 12. 1925
-(K 1926 547)
-Gegenvorschlag
-12. 5. 1926
-(K 1926 548)
-
-18. 7. 1926
-(K 1926 655)
-
-1. Reduktion der Mitgliederzahl des
-Grossen Rates (1 Mandat auf 1300 Seelen
-der schweizerischen Wohnbevölkerung)
-2. Wahl des Grossen Rates nach dem
-Nationalratsproporz
-3. Unvereinbarkeit verschiedener gerichtlicher und administrativer Ämter
-mit dem Grossratsmandat
-4. Reduktion der Mitgliederzahl des
-Obergerichts auf 9
-Ausweitung der Zuständigkeit des
-Obergerichts auf Verwaltungsstreitigkeiten
-Unvereinbarkeit der Zugehörigkeit
-zum Obergericht und zur Bundesversammlung
-5. Reduktion der Mitglieder der Amtsgerichte
-6. Beschränkung der Anzahl Amtsstatthalter auf 5, Volkswahl der Amtsstatthalter, Unvereinbarkeit dieses Amtes mit
-andern Amts- und Berufstätigkeiten
-Volkswahl der Richter, Staatsanwälte
-und Amtsstatthalter (Änderung der
-§§ 73, 74 und 80 sowie Einfügung der
-§§ 80bis und 80ter)
-«Trennung der richterlichen, exekutiven und
-gesetzgebenden Gewalten und Einführung
-des Nationalratsproporzes»
-(Änderung der §§ 30, 45, 46 sowie
-Einfügung von § 83bis)
-
-30. 12. 1923
-(K 1924 1)
-
-III. Vom Grossen Rat beschlossene Änderungen, die in Volksabstimmungen abgelehnt wurden
-Nr. der
-Änderung
-
-Ändernder Erlass
-
-Beschluss des
-Grossen Rates
-
-Zur Änderung
-vorgeschlagene
-Paragraphen
-
-Volksabstimmung
-
-1.
-
-G betreffend die Abänderung der §§ 83, 84
-und 86 der Staatsverfassung (Mitgliederzahl
-der Amtsgerichte)
-G über die Ergänzung der Staatsverfassung
-vom Jahre 1875 (Ermächtigung der Gemeinden zur Einführung des Frauenstimmrechts
-in Gemeindeangelegenheiten)
-Änderung über die Herabsetzung des Stimmrechtsalters auf 18 Jahre
-
-12. 5. 1926
-(K 1926 1109)
-
-§§ 83, 84, 86
-
-23. 1. 1927
-(K 1927 87)
-
-14. 6. 1960
-(K 1960 1008)
-
-§ 93bis
-
-4. 12. 1960
-(K 1960 1149)
-
-7. 4. 1981
-(K 1981 396)
-
-§ 26 Abs. 2
-
-29. 11. 1982
-(K 1981 1302)
-
-2.
-
-3.
