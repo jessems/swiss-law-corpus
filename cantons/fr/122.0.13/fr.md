@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/29459/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/29466/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "pdf"
 ---
@@ -31,37 +31,41 @@ a) le Secrétariat général (SG-DICS) ;
 b) le Service de l’enseignement obligatoire de langue française (SEnOF) ;
 c) le Service de l’enseignement obligatoire de langue allemande
 (SEnOA) ;
-d) le Service de l’enseignement secondaire du deuxième degré (S2) ;
-e) le Service des affaires universitaires (SAfU) ;
-f) le Service de l’orientation professionnelle et de la formation des
+d) le Service de l’enseignement spécialisé et des mesures d’aide
+(SESAM) ;
+e) le Service de l’enseignement secondaire du deuxième degré (S2) ;
+f) le Service des affaires universitaires (SAfU) ;
+g) le Service de l’orientation professionnelle et de la formation des
 adultes (SOPFA) ;
-g) le Service des subsides de formation (SSF) ;
-h) le Service du sport (SSpo) ;
-i) le Service de la culture (SeCu) ;
-j) le Service archéologique (SAEF) ;
-k) le Service des biens culturels (SBC) ;
-l) le Service des ressources (SRess).
-2 Lui sont rattachées administrativement les unités suivantes :
-
+h) le Service des subsides de formation (SSF) ;
+i) le Service du sport (SSpo) ;
+j) le Service de la culture (SeCu) ;
+k) le Service archéologique (SAEF) ;
+l) le Service des biens culturels (SBC) ;
+m) le Service des ressources (SRess).
 1
 
 Unités administratives des Directions et de la Chancellerie – O
+
+122.0.13
+
+2 Lui sont rattachées administrativement les unités suivantes :
 
 a)
 b)
 c)
 d)
-
-122.0.13
+e)
 
 l’Université (Uni) ;
 la Haute Ecole pédagogique (HEP) ;
-l’Ecole du personnel soignant (EPS) ;
+la Haute Ecole de santé Fribourg (HEdS-FR) ;
+la Haute Ecole fribourgeoise de travail social (HEF-TS) ;
 l’Office cantonal du matériel scolaire (OCMS).
 
 Art. 2
 Direction de la sécurité et de la justice (DSJ)
-1 La Direction de la sécurité et de la justice comprend les unités
+La Direction de la sécurité et de la justice comprend les unités
 administratives subordonnées suivantes :
 a) le Secrétariat général (SG-DSJ) ;
 b) la Police cantonale (Pol) ;
@@ -72,8 +76,7 @@ e) le Service de la police du commerce (SPoCo) ;
 f) le Service de la justice (SJ) ;
 g) le Service de l’application des sanctions pénales et des prisons
 (SASPP) ;
-bis
-g ) le Service de probation (SProb) ;
+gbis) le Service de probation (SProb) ;
 h) …
 i) le Service de la surveillance des fondations et de la prévoyance
 professionnelle (SSFP) ;
@@ -85,32 +88,34 @@ c) le Ministère public (MP) ;
 d) les Etablissements de Bellechasse (EB) ;
 e) l’Autorité cantonale de surveillance en matière de protection des
 données (APrD).
-Art. 3
-Direction des institutions, de l’agriculture et des forêts (DIAF)
-1 La Direction des institutions, de l’agriculture et des forêts comprend les
-unités administratives subordonnées suivantes :
-a) le Secrétariat général (SG-DIAF) ;
+1
+
 2
 
 Unités administratives des Directions et de la Chancellerie – O
 
 122.0.13
 
+Art. 3
+Direction des institutions, de l’agriculture et des forêts (DIAF)
+1 La Direction des institutions, de l’agriculture et des forêts comprend les
+unités administratives subordonnées suivantes :
+a) le Secrétariat général (SG-DIAF) ;
 b) le Service de l’état civil et des naturalisations (SECiN) ;
 c) le Service des communes (SCom) ;
 d) le Service de l’agriculture (SAgri) ;
-e) …
+e) le Laboratoire cantonal (LC) ;
 f) le Service vétérinaire (SVet) ;
 g) le Service des forêts et de la faune (SFF).
 2 Lui sont rattachées administrativement les unités suivantes :
 a) les Préfectures ;
 b) le Bureau de l’égalité hommes-femmes et de la famille (BEF) ;
 c) l’Institut agricole de l’Etat de Fribourg (IAG) ;
-d) l’Etablissement d’assurance des animaux de rente (SANIMA) ;
+d) l’Etablissement d’assurance des animaux de rente (Sanima) ;
 e) …
 Art. 4
 Direction de l’économie et de l’emploi (DEE)
-1 La Direction de l’économie et de l’emploi comprend les unités
+La Direction de l’économie et de l’emploi comprend les unités
 administratives subordonnées suivantes :
 a) le Secrétariat général (SG-DEE) ;
 b) la Promotion économique du canton de Fribourg (PromFR) ;
@@ -123,35 +128,37 @@ h) le Service du logement (SLog).
 2 Lui sont rattachées administrativement les unités suivantes :
 a) la Caisse publique de chômage (CPCh) ;
 b) la Haute Ecole fribourgeoise de technique et de gestion (HEF-TG).
-Art. 5
-Direction de la santé et des affaires sociales (DSAS)
-1 La Direction de la santé et des affaires sociales comprend les unités
-administratives subordonnées suivantes :
-a) le Secrétariat général (SG-DSAS) ;
-b) le Service de la santé publique (SSP) ;
+1
+
 3
 
 Unités administratives des Directions et de la Chancellerie – O
 
 122.0.13
 
+Art. 5
+Direction de la santé et des affaires sociales (DSAS)
+1 La Direction de la santé et des affaires sociales comprend les unités
+administratives subordonnées suivantes :
+a) le Secrétariat général (SG-DSAS) ;
+b) le Service de la santé publique (SSP) ;
 c) le Service du médecin cantonal (SMC) ;
 d) le Service dentaire scolaire (SDS) ;
 e) le Service psycho-social (SPsy) ;
 f) le Service de pédopsychiatrie (SPP) ;
 g) le Service de planning familial et d’information sexuelle (SPFIS) ;
-h) le Laboratoire cantonal (LC) ;
+h) …
 i) le Service de la prévoyance sociale (SPS) ;
 j) le Service de l’action sociale (SASoc) ;
 k) le Service de l’enfance et de la jeunesse (SEJ) ;
 l) …
 2 Lui sont rattachées administrativement les unités suivantes :
-a) l’Hôpital cantonal (HC) ;
+a) le Réseau hospitalier fribourgeois (RHF) ;
 b) l’Hôpital psychiatrique cantonal (HPC) ;
 c) l’Etablissement cantonal des assurances sociales (ECAS).
 Art. 6
 Direction des finances (DFIN)
-1 La Direction des finances comprend les unités administratives
+La Direction des finances comprend les unités administratives
 subordonnées suivantes :
 a) le Secrétariat général (SG-DFIN) ;
 b) l’Administration des finances (AFin) ;
@@ -163,8 +170,7 @@ g) le Service du cadastre et de la géomatique (SCG) ;
 h) les Registres fonciers (par district : RFSa, RFSi, RFGr, RFLac, RFGl,
 RFBr, RFVe).
 2 Lui sont rattachées administrativement les unités suivantes :
-a) l’Inspection des finances (IF) ;
-b) la Caisse de prévoyance du personnel de l’Etat (CPPEF).
+1
 
 4
 
@@ -172,6 +178,8 @@ Unités administratives des Directions et de la Chancellerie – O
 
 122.0.13
 
+a) l’Inspection des finances (IF) ;
+b) la Caisse de prévoyance du personnel de l’Etat (CPPEF).
 Art. 7
 
 Direction de l’aménagement, de l’environnement
@@ -204,10 +212,6 @@ Art. 10
 Organigrammes
 La présente ordonnance est complétée par les organigrammes des
 Directions et de la Chancellerie d’Etat figurant en annexe.
-Art. 11
-Exécution et entrée en vigueur
-La Direction des finances est chargée de l’exécution de la présente
-ordonnance, qui entre en vigueur le 1er janvier 2003.
 
 5
 
@@ -215,8 +219,13 @@ Unités administratives des Directions et de la Chancellerie – O
 
 122.0.13
 
+Art. 11
+Exécution et entrée en vigueur
+La Direction des finances est chargée de l’exécution de la présente
+ordonnance, qui entre en vigueur le 1er janvier 2003.
+
 Annexe
-Les organigrammes des Directions et de la Chancellerie d’Etat ne sont pas
-publiés dans la BDLF. Ils peuvent être consultés dans le RSF.
+[Les organigrammes des Directions et de la Chancellerie d’Etat ne sont
+reproduits que dans le RSF et dans la version PDF.]
 
 6

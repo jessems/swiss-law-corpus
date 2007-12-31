@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/29459/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/29466/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "pdf"
 ---
@@ -29,26 +29,34 @@ Verwaltungseinheiten unterstellt:
 a) das Generalsekretariat (GS-EKSD);
 b) das Amt für französischsprachigen obligatorischen Unterricht (FOA);
 c) das Amt für deutschsprachigen obligatorischen Unterricht (DOA);
-d) das Amt für Unterricht der Sekundarstufe 2 (S2);
-e) das Amt für Universitätsfragen (UFA);
-f) das Amt für Berufsberatung und Erwachsenenbildung (BEA);
-g) das Amt für Ausbildungsbeiträge (ABBA);
-h) das Amt für Sport (SpA);
-i) das Amt für Kultur (KA);
-j) das Amt für Archäologie (AAFR);
-k) das Amt für Kulturgüter (KGA);
-l) das Amt für Ressourcen (RA).
+d) das Amt für Sonderpädagogik (SoA);
+e) das Amt für Unterricht der Sekundarstufe 2 (S2);
+f) das Amt für Universitätsfragen (UFA);
+g) das Amt für Berufsberatung und Erwachsenenbildung (BEA);
+h) das Amt für Ausbildungsbeiträge (ABBA);
+i) das Amt für Sport (SpA);
+j) das Amt für Kultur (KA);
+k) das Amt für Archäologie (AAFR);
+l) das Amt für Kulturgüter (KGA);
+m) das Amt für Ressourcen (RA).
 2 Folgende Einheiten sind ihr administrativ zugewiesen:
 a) die Universität (Uni);
-b) die Pädagogische Hochschule (PH);
 1
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
+b)
+c)
+d)
+e)
+
 122.0.13
 
-c) die Krankenpflegeschule (KPS);
-d) die Kantonale Lehrmittelverwaltung (KLV).
+die Pädagogische Hochschule (PH);
+die Hochschule für Gesundheit Freiburg (HfG-FR);
+die Hochschule Freiburg für Soziale Arbeit (HFSA);
+die Kantonale Lehrmittelverwaltung (KLV).
+
 Art. 2
 Sicherheits- und Justizdirektion (SJD)
 1 Der Sicherheits- und Justizdirektion sind folgende Verwaltungseinheiten
@@ -81,15 +89,15 @@ Direktion der Institutionen und der Land- und Forstwirtschaft
 folgende Verwaltungseinheiten unterstellt:
 a) das Generalsekretariat (GS-ILFD);
 b) das Amt für Zivilstandswesen und Einbürgerungen (ZEA);
-c) das Amt für Gemeinden (GemA);
-d) das Amt für Landwirtschaft (LwA);
 2
 
 122.0.13
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
-e) …
+c) das Amt für Gemeinden (GemA);
+d) das Amt für Landwirtschaft (LwA);
+e) das Kantonale Laboratorium (KL);
 f) das Veterinäramt (VetA);
 g) das Amt für Wald, Wild und Fischerei (WaldA).
 2 Folgende Einheiten sind ihr administrativ zugewiesen:
@@ -97,11 +105,11 @@ a) die Oberämter;
 b) das Büro für die Gleichstellung von Frau und Mann und für
 Familienfragen (GFB);
 c) das Landwirtschaftliche Institut des Kantons Freiburg (LIG);
-d) die Nutztierversicherungsanstalt (SANIMA);
+d) die Nutztierversicherungsanstalt (Sanima);
 e) …
 Art. 4
 Volkswirtschaftsdirektion (VWD)
-1 Der Volkswirtschaftsdirektion sind folgende Verwaltungseinheiten
+Der Volkswirtschaftsdirektion sind folgende Verwaltungseinheiten
 unterstellt:
 a) das Generalsekretariat (GS-VWD);
 b) die Wirtschaftsförderung Kanton Freiburg (WIF);
@@ -114,15 +122,16 @@ h) das Wohnungsamt (WA).
 2 Folgende Einheiten sind ihr administrativ zugewiesen:
 a) die Öffentliche Arbeitslosenkasse (ÖALK);
 b) die Fachhochschule Freiburg für Technik und Wirtschaft (FHF-TW).
+1
+
 Art. 5
 Direktion für Gesundheit und Soziales (GSD)
-1
 Der Direktion für Gesundheit und Soziales
 Verwaltungseinheiten unterstellt:
 a) das Generalsekretariat (GS-GSD);
 b) das Amt für Gesundheit (GesA);
-c) das Kantonsarztamt (KAA);
-d) der Schulzahnpflegedienst (SZPD);
+
+1
 
 sind
 
@@ -134,29 +143,43 @@ Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
 122.0.13
 
+c) das Kantonsarztamt (KAA);
+d) der Schulzahnpflegedienst (SZPD);
 e) der Psychosoziale Dienst (PSD);
 f) der Kinder- und Jugendpsychiatrische Dienst (KJPD);
 g) der Dienst für Familienplanung und Sexualinformation (FSD);
-h) das Kantonale Laboratorium (KL);
+h) …
 i) das Sozialvorsorgeamt (SVA);
 j) das Kantonale Sozialamt (KSA);
 k) das Jugendamt (JA);
 l) …
 2 Folgende Einheiten sind ihr administrativ zugewiesen:
-a) das Kantonsspital (KS);
+a) das Freiburger Spitalnetz (FSN);
 b) das Kantonale Psychiatrische Spital (KPS);
 c) die Kantonale Sozialversicherungsanstalt (KSVA).
 Art. 6
+
 Finanzdirektion (FIND)
+
 1 Der Finanzdirektion sind folgende Verwaltungseinheiten unterstellt:
-a) das Generalsekretariat (GS-FIND);
-b) die Finanzverwaltung (FinV);
-c) die Kantonale Steuerverwaltung (KSTV);
-d) das Amt für Erbschafts- und Schenkungssteuern (ESSA);
-e) das Amt für Personal und Organisation (POA);
-f) das Amt für Informatik und Telekommunikation (ITA);
-g) das Amt für Vermessung und Geomatik (VGA);
-h) die Grundbuchämter (nach Bezirk: GBSa, GBSense, GBGr, GBSee,
+
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+h)
+
+das Generalsekretariat (GS-FIND);
+die Finanzverwaltung (FinV);
+die Kantonale Steuerverwaltung (KSTV);
+das Amt für Erbschafts- und Schenkungssteuern (ESSA);
+das Amt für Personal und Organisation (POA);
+das Amt für Informatik und Telekommunikation (ITA);
+das Amt für Vermessung und Geomatik (VGA);
+die Grundbuchämter (nach Bezirk: GBSa, GBSense, GBGr, GBSee,
 GBGl, GBBr, GBVi).
 2 Folgende Einheiten sind ihr administrativ zugewiesen:
 a) das Finanzinspektorat (FI);
@@ -165,12 +188,12 @@ Art. 7
 Raumplanungs-, Umwelt- und Baudirektion (RUBD)
 Der Raumplanungs-, Umwelt und Baudirektion sind folgende
 Verwaltungseinheiten unterstellt:
-a) das Generalsekretariat (GS-RUBD);
-b) das Bau- und Raumplanungsamt (BRPA);
 4
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
+a)
+b)
 c)
 d)
 e)
@@ -178,6 +201,8 @@ f)
 
 122.0.13
 
+das Generalsekretariat (GS-RUBD);
+das Bau- und Raumplanungsamt (BRPA);
 das Amt für Umwelt (AfU);
 das Tiefbauamt (TBA);
 das Autobahnamt (ABA);
@@ -208,9 +233,8 @@ Die Finanzdirektion wird mit dem Vollzug dieser Verordnung beauftragt,
 die am 1. Januar 2003 in Kraft tritt.
 
 Anhang
-Die Organigramme der Direktionen und der Staatskanzlei sind in der
-BDLF nicht veröffentlicht. Sie können in der SGF eingesehen werden.
-
+[Die Organigramme der Direktionen und der Staatskanzlei können in der
+SGF und in der PDF-Datei eingesehen werden.]
 5
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
