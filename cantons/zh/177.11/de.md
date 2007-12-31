@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.11"
 title: "Personalverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/128561/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/128565/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22910"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ f. die nebenamtlichen Mitglieder und Ersatzmitglieder der Steuerrekurskommission
 2 Die Bestimmungen des Personalgesetzes2 über die Beendigung
 des Arbeitsverhältnisses durch Kündigung sind nicht anwendbar.
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 1
 
@@ -127,7 +127,7 @@ denen die Inhaberin oder der Inhaber der Stelle ausgesetzt ist.
 umschreiben, soweit erforderlich, die Richtpositionen und die Voraus- der Richtsetzungen für die Zuordnung einer Stelle. Die Umschreibungen wer- positionen
 den nach Funktionsbereichen gegliedert.
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 3
 
@@ -226,7 +226,7 @@ werden.
 2 Ist der Aufstieg nach § 16 gestützt auf § 21 ausgesetzt, ist mit der
 Qualifikation «Gut» die Beförderung um eine Stufe zulässig.
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 5
 
@@ -318,7 +318,7 @@ Solche Zulagen sind nach den Bestimmungen zum Einreihungsverfahren zu begründen
 3 Besondere Leistungen können durch einmalige Zulagen oder
 andere Anreize, wie zusätzliche Frei-Tage oder Naturalien, belohnt
 werden. Der Regierungsrat regelt die Einzelheiten.
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 7
 
@@ -402,7 +402,7 @@ kann für Referate oder die Beteiligung an der Prozessleitung nach
 Massgabe der geleisteten Arbeit zusätzlich ganze oder halbe Taggelder
 gewähren.
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 9
 
@@ -489,7 +489,7 @@ des kantonalen Finanzhaushalts sowie das wirtschaftliche Umfeld.
 2 Die Teuerungszulage wird in den Grundlohn eingebaut.
 3 Der Regierungsrat regelt die Einzelheiten.
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 11
 
@@ -578,7 +578,7 @@ vertretenen Bereiche oder Berufsgruppen betreffen, jedoch nur soweit
 und innert derselben Frist, innert welcher auch die Amtsleitung ein
 Vernehmlassungsrecht hat.
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 13
 
@@ -672,11 +672,11 @@ LS 177.10.
 2005.
 8 Aufgehoben durch RRB vom 5. Mai 2004 (OS 59, 351). In Kraft seit 1. Januar
 2005.
-9 Fassung gemäss RRB vom 6. Dezember 2006 (OS 61, 593). In Kraft seit
-1. Januar 2007.
+9 Fassung gemäss RRB vom 5. Dezember 2007 (OS 62, 561). In Kraft seit
+1. Januar 2008.
 2
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 15
 
@@ -724,95 +724,95 @@ Minimum (ES 0)
 28
 29
 
-40 840
-41 394
-42 095
-42 963
-44 004
-45 209
-46 622
-48 262
-50 151
-52 303
-54 739
-57 481
-60 545
-63 957
-67 737
-71 904
-76 479
-81 494
-86 962
-92 150
-98 606
-105 589
-112 365
-120 481
-129 203
-138 555
-148 566
-159 263
-170 669
+44 702
+45 286
+46 027
+46 943
+48 050
+49 369
+50 915
+52 717
+54 783
+57 135
+59 803
+62 803
+66 159
+69 894
+74 030
+78 591
+83 603
+89 087
+94 300
+100 814
+107 877
+114 747
+122 998
+131 884
+141 430
+151 668
+162 623
+174 333
+186 817
 
-55 778
-56 513
-57 446
-58 599
-59 991
-61 650
-63 596
-65 854
-68 452
-71 415
-74 769
-78 540
-82 762
-87 456
-91 894
-97 630
-103 931
-110 069
-117 595
-125 785
-134 666
-144 279
-154 653
-165 824
-177 829
-190 702
-204 480
-219 199
-234 899
+56 782
+57 530
+58 480
+59 654
+61 071
+62 760
+64 741
+67 039
+69 684
+72 700
+76 115
+79 954
+84 252
+89 030
+93 548
+99 387
+105 802
+112 050
+119 712
+128 049
+137 090
+146 876
+157 437
+168 809
+181 030
+194 135
+208 161
+223 145
+239 127
 
-63 405
-64 246
-65 311
-66 622
-68 212
-70 104
-72 324
-74 900
-77 865
-81 243
-85 068
-89 373
-93 423
-98 779
-104 710
-110 492
-117 678
-125 547
-134 132
-143 473
-153 604
-164 568
-176 402
-189 143
-202 835
-217 517
-233 233
-244 886*
-256 919**
+64 546
+65 402
+66 487
+67 821
+69 440
+71 366
+73 626
+76 248
+79 267
+82 705
+86 599
+90 982
+95 105
+100 557
+106 595
+112 481
+119 796
+127 807
+136 546
+146 056
+156 369
+167 530
+179 577
+192 548
+206 486
+221 432
+237 431
+249 294*
+261 544**
 
 * In Lohnklasse 28 entspricht das 2. Maximum der LS 5.
 ** In Lohnklasse 29 entspricht das 2. Maximum der LS 4.
