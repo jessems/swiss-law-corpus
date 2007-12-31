@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "215.11"
 title: "Mittelschulverordnung"
 lang: "de"
-version: "2000-08-01"
-source: "https://www.lexfind.ch/tolv/75258/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/75260/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14967"
 format: "pdf"
 ---
@@ -299,12 +299,12 @@ Untersuchenden Stellung zu nehmen.
 
 IV. Lehrer
 Urlaub
-a) im allgemeinen
-Art. 38.
+a) im Allgemeinen
+Art. 38.26
 1
 Für die Erteilung von Urlaub an Lehrer sind zuständig:
 a) der Rektor bis zu einer Woche;
-b) das Erziehungsdepartement bis zu vier Wochen;
+b) das Bildungsdepartement bis zu vier Wochen;
 c) der Erziehungsrat für mehr als vier Wochen.
 2
 Die zuständige Instanz beschliesst über die Dauer des Urlaubs und über die
@@ -313,15 +313,15 @@ Ausrichtung von Besoldung und Spesenvergütungen.
 Anspruch auf Urlaub besteht nicht.
 b) zur Fortbildung
 Art. 39.
-1 Der Erziehungsrat kann Lehrern nach jeweils wenigstens zehnjährigem
-Schuldienst als Hauptlehrer26 an staatlichen Mittelschulen im Kanton 27 einen
+1
+Der Erziehungsrat kann Lehrern nach jeweils wenigstens zehnjährigem
+Schuldienst als Hauptlehrer27 an staatlichen Mittelschulen im Kanton 28 einen
 besoldeten Fortbildungsurlaub von längstens einem Semester gewähren.
 2
 Er beschliesst nach Anhören des Rektors aufgrund der vom Grossen Rat
 bewilligten Kredite.
-3
-Er kann die Urlaubsgewährung mit Auflagen verbinden.
-Konvent28
+3 Er kann die Urlaubsgewährung mit Auflagen verbinden.
+Konvent29
 a) Sitzungen
 Art. 40.
 1
@@ -334,7 +334,8 @@ angekündigte Geschäfte dürfen nur beraten werden.
 Die Mitglieder sind zur Teilnahme verpflichtet.
 b) Beschlüsse
 Art. 41.
-1 Der Konvent ist beschlussfähig, wenn die Mehrheit der Mitglieder
+1
+Der Konvent ist beschlussfähig, wenn die Mehrheit der Mitglieder
 anwesend ist.
 2
 Die Beschlüsse werden durch einfaches Mehr der Stimmenden gefasst.
@@ -347,32 +348,32 @@ Anträge von Lehrern zur Tagesordnung sind dem Rektor vor der
 Einberufung des Konventes schriftlich einzureichen.
 d) Ordnungsanträge
 Art. 43.
-1
-Ordnungsanträge sind Anträge, die sich auf den Gang des Verfahrens
+1 Ordnungsanträge sind Anträge, die sich auf den Gang des Verfahrens
 beziehen, wie Anträge auf Schluss der Diskussion oder auf Rückkommen.
-2 Sie sind sofort zu behandeln.
+2
+Sie sind sofort zu behandeln.
 3
 Rückkommensanträge sind bis Verhandlungsschluss zulässig.
 
 V. Besondere Bestimmungen für einzelne Schulen
-1. Lehrerseminar29
+1. Lehrerseminar30
 Lehramtskurs
-Art. 44.
+Art. 44.31
 1
 Zum Eintritt in den Ausbildungsgang für Inhaber eines Maturitätszeugnisses
 (Lehramtskurs) sind neben den Inhabern eines st.gallischen oder eines vom
-Bund anerkannten Maturitätszeugnisses30berechtigt:
+Bund anerkannten Maturitätszeugnisses32berechtigt:
 a) Inhaber eines kantonalen oder eines ausländischen Maturitätszeugnisses,
 das vom Erziehungsrat als einem st.gallischen Maturitätszeugnis
 gleichwertig anerkannt wird;
-b) Studierende der Interstaatlichen 31 Maturitätsschule für Erwachsene, die
+b) Studierende der Interstaatlichen 33 Maturitätsschule für Erwachsene, die
 über eine abgeschlossene Berufslehre verfügen und die Voraussetzungen
 
 für die definitive Promotion in das sechste Semester erfüllen.
 
-2. Arbeits- und Hauswirtschaftslehrerinnenseminar32
+2. Arbeits- und Hauswirtschaftslehrerinnenseminar34
 Praktikum
-Art. 45.
+Art. 45.35
 1
 Vor Eintritt in das Seminar haben die Schülerinnen ein von der
 Aufsichtskommission anerkanntes Praktikum zu bestehen. Die Dauer des
@@ -380,54 +381,47 @@ Praktikums wird von der Aufsichtskommission aufgrund der Vorbildung
 festgesetzt.
 2
 Der Erziehungsrat erlässt Richtlinien.
-3 Gibt das charakterliche Verhalten der Schülerin während des Praktikums zu
+3
+Gibt das charakterliche Verhalten der Schülerin während des Praktikums zu
 schweren Klagen Anlass, so kann die Aufsichtskommission den Eintritt in das
 Seminar verweigern.
 
-3. Übungsschulen33
-Organisation
-Art. 46.
-1
-Das Erziehungsdepartement regelt auf Antrag der Rektoratskommission die
-Organisation der Übungsschulen der Lehrerseminare und des Arbeits- und
-Hauswirtschaftslehrerinnenseminars.
-Vereinbarungen
-Art. 47.
-1
-Das Erziehungsdepartement ist berechtigt, mit Schulgemeinden
-Vereinbarungen über die Führung der Übungsschulen abzuschliessen.
+3. Übungsschulen36
+Art. 46.37
+Art. 47.38
 
-Vbis. Schulbesuch ausserhalb des Kantons St.Gallen 34
+Vbis. Schulbesuch ausserhalb des Kantons St.Gallen 39
 Beiträge
-Art. 47bis.35
-1 Der Erziehungsrat stellt die Beitragsberechtigung nach Art. 84bis des
-Mittelschulgesetzes36 fest.
+Art. 47bis.40
+1
+Der Erziehungsrat stellt die Beitragsberechtigung nach Art. 84bis des
+Mittelschulgesetzes41 fest.
 
 VI. Schlussbestimmungen
 Aufhebung bisherigen Rechts
 Art. 48.
-1
-Es werden aufgehoben:
-a) die Kantonsschulordnung vom 12. Dezember 1955 37;
+1 Es werden aufgehoben:
+a) die Kantonsschulordnung vom 12. Dezember 1955 42;
 b) der Regierungsratsbeschluss über die Mitverantwortung der Schüler an der
-Kantonsschule St.Gallen vom 3. März 197038;
-c) die Seminarordnung vom 4. Januar 1955 39;
+Kantonsschule St.Gallen vom 3. März 197043;
+c) die Seminarordnung vom 4. Januar 1955 44;
 d) die Verordnung über die Ausbildung von Inhabern der Hochschulreife
-zum Primarlehrer vom 17. April 197340;
+zum Primarlehrer vom 17. April 197345;
 e) die Verordnung über die Ausbildung von Berufsleuten zum Primarlehrer
-vom 17. April 197341;
+vom 17. April 197346;
 f) die Schulordnung des kantonalen Arbeits- und
-Hauswirtschaftslehrerinnenseminars vom 8. Dezember 197042.
+Hauswirtschaftslehrerinnenseminars vom 8. Dezember 197047.
 Vollzugsbeginn
 Art. 49.
-1
-Diese Verordnung wird ab Beginn des Schuljahres 1981/82 angewendet.
+1 Diese Verordnung wird ab Beginn des Schuljahres 1981/82 angewendet.
 
-1 Im Amtlichen Schulblatt veröffentlicht am 15. April 1981, SchBl 1981,
-99; in Vollzug ab Beginn des Schuljahres 1981/82. Nachtrag vom 2. Mai
-1989, nGS 24-31; Abschnitt II Ziff. 7 des VII. Nachtrags zur EDBO-MS vom
-15. Januar 1996, nGS 31-31 (sGS 143.4); II. Nachtrag vom 12. August 1997,
-nGS 32-66; III. Nachtrag vom 6. Juni 2000, nGS 35-37.
+1 nGS 16-19. Im Amtlichen Schulblatt veröffentlicht am 15. April 1981,
+SchBl 1981, 99; in Vollzug ab Beginn des Schuljahres 1981/82. Nachtrag
+vom 2. Mai 1989, nGS 24-31; Abschnitt II Ziff. 7 des VII. Nachtrags zur
+EDBO-MS vom 15. Januar 1996, nGS 31-31 (sGS 143.4); II. Nachtrag vom
+12. August 1997, nGS 32-66; III. Nachtrag vom 6. Juni 2000, nGS 35-37;
+Abschnitt II Ziff. 12 des VI. Nachtrags zur GeschR vom 30. Oktober 2007,
+nGS 42-101 (sGS 141.3).
 2 Fassung gemäss II. Nachtrag.
 3 sGS 215.1.
 4 Art. 4 MSG, sGS 215.1.
@@ -436,12 +430,12 @@ nGS 32-66; III. Nachtrag vom 6. Juni 2000, nGS 35-37.
 7 Art. 22 und 23 MSG, sGS 215.1.
 8 Art. 24 und 25 MSG, sGS 215.1.
 9 Art. 2 RTG, sGS 454.1.
-
 10 Fassung gemäss II. Nachtrag.
 11 Aufgehoben durch II. Nachtrag.
 12 Aufgehoben durch III. Nachtrag.
 13 Geändert durch VII. Nachtrag zur EDBO-MS.
 14 Art. 31 MSG, sGS 215.1.
+
 15 Art. 4 lit. a MSG, sGS 215.1.
 16 Art. 296 ff. des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
 1907, SR 210.
@@ -455,21 +449,28 @@ nGS 32-66; III. Nachtrag vom 6. Juni 2000, nGS 35-37.
 24 sGS 215.1.
 25 Art. 296 ff. des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
 1907, SR 210.
-26 Art. 51 MSG, sGS 215.1.
-27 Art. 4 MSG, sGS 215.1.
-28 Art. 60 und 61 MSG, sGS 215.1.
-29 Art. 13 ff. MSG, sGS 215.1.
-30 Art. 1 ff. der Maturitäts-Anerkennungsverordnung vom 15. Februar 1995,
+26 Geändert durch VI. Nachtrag zum GeschR.
+27 Art. 51 MSG, sGS 215.1.
+28 Art. 4 MSG, sGS 215.1.
+29 Art. 60 und 61 MSG, sGS 215.1.
+30 Art. 13 ff. MSG, sGS 215.1.
+31 Überholt durch Gesetz über die Pädagogische Fachhochschule Rorschach
+vom 17. Juni 1999, nGS 34-61 (sGS 216.1).
+32 Art. 1 ff. der Maturitäts-Anerkennungsverordnung vom 15. Februar 1995,
 SR 413.11.
-31 Fassung gemäss II. Nachtrag.
-32 Art. 20 und 21 MSG, sGS 215.1.
-33 Art. 19 und 21 MSG, sGS 215.1.
-34 Eingefügt durch Nachtrag.
-35 Fassung gemäss III. Nachtrag.
-36 sGS 215.1.
-37 nGS 8, 31; nGS 10-37; nGS 11-9; nGS 12-44 (sGS 215.31).
-38 nGS 13-87 (sGS 215.311).
-39 nGS 8, 43; nGS 10-38 (sGS 215.532).
-40 nGS 9, 84 (sGS 215.534).
-41 nGS 9, 87 (sGS 215.535).
-42 nGS 7, 386; nGS 7, 775; nGS 10-39 (sGS 215.552).
+33 Fassung gemäss II. Nachtrag.
+34 Art. 20 und 21 MSG, sGS 215.1.
+35 Überholt durch Gesetz über die Pädagogische Fachhochschule Rorschach
+vom 17. Juni 1999, nGS 34-61 (sGS 216.1).
+36 Art. 19 und 21 MSG, sGS 215.1.
+37 Aufgehoben durch VI. Nachtrag zum GeschR.
+38 Aufgehoben durch VI. Nachtrag zum GeschR.
+39 Eingefügt durch Nachtrag.
+40 Fassung gemäss III. Nachtrag.
+41 sGS 215.1.
+42 nGS 12-44 (sGS 215.31).
+43 nGS 13-87 (sGS 215.311).
+44 nGS 10-38 (sGS 215.532).
+45 nGS 9, 84 (sGS 215.534).
+46 nGS 9, 87 (sGS 215.535).
+47 nGS 10-39 (sGS 215.552).
