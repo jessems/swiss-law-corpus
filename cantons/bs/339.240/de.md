@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "339.240"
 title: "Vereinbarung über Dienstleistungen der Sanität Basel auf dem Gebiet des Kantons Basel-Landschaft"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/13409/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/13411/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3253"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ GS 34.0065.
 GS 33.1122, SGS 934.11.
 
 1
-1. 5. 2007 76
+1. 1. 2008 78
 
 339.240
 
@@ -87,22 +87,21 @@ Sanitätsdienst: Vereinbarung mit BL
 339.240
 
 Abgeltung für gemeinwirtschaftliche Leistungen
-§ 6. Der Kanton Basel-Landschaft vergütet dem Kanton Basel-Stadt
-für die Inanspruchnahme der Dienstleistungen der Sanität Basel einen
-jährlichen Pauschalbeitrag zur Abgeltung der erbrachten gemeinwirtschaftlichen Leistungen (nicht durch die Tarife gedeckte Betriebs- und
-Bereitschaftskosten, Kosten für den laufenden Unterhalt von Katastrophenmaterial, Kosten für die Ausbildung von Rettungssanitäterinnen
-und Rettungssanitätern, Einsatzzentrale für die Nummer 144, Kosten
-für die Planung und Einsatzbereitschaft des Katastrophenelements,
-Kosten für Mietleitungen nach Liestal, Dornach und Laufen etc.).
+§ 6.3) Der Kanton Basel-Landschaft vergütet dem Kanton BaselStadt für die Inanspruchnahme der Dienstleistungen der Sanität Basel
+einen jährlichen Pauschalbeitrag zur Abgeltung der erbrachten gemeinwirtschaftlichen Leistungen (nicht durch die Tarife gedeckte Betriebs- und Bereitschaftskosten, Kosten für den laufenden Unterhalt
+von Katastrophenmaterial, Kosten für die Ausbildung von Rettungssanitäterinnen und Rettungssanitätern, Einsatzzentrale für die Nummer
+144, Kosten für die Planung und Einsatzbereitschaft des Katastrophenelements, Kosten für Mietleitungen nach Liestal, Dornach und Laufen
+etc.).
 2
 Der Pauschalbeitrag wird jährlich in zwei Raten, jeweils zu Semesterbeginn, vergütet.
 3
-Der Pauschalbeitrag für das Jahr 2007 wird im Rahmen der BL/BSStandards vom 4. Januar 2005 für den Leistungseinkauf zwischen Basel-Landschaft und Basel-Stadt rückwirkend per 1. Januar 2007 zwischen den Vertragspartnern festgelegt.
+Die Pauschalbeiträge für die Jahre 2007 und 2008 werden im Rahmen
+der BL/BS-Standards vom 4. Januar 2005 für den Leistungseinkauf zwischen Basel-Landschaft und Basel-Stadt rückwirkend per 1. Januar
+2007 bzw. 1. Januar 2008 zwischen den Vertragspartnern festgelegt.
 4
 Der Kanton Basel-Landschaft leistet eine Akonto-Zahlung in der
-Höhe von 200'000 Franken pro Semester. Nach der gegenseitigen Einigung der Vertragspartner über den Pauschalbeitrag 2007 gemäss Abs. 1
-wird eine Ausgleichzahlung zu Gunsten oder zu Lasten des Kantons
-Basel-Landschaft geleistet.
+Höhe von CHF 200'000 pro Semester. Nach der gegenseitigen Einigung der Vertragspartner über die Pauschalbeiträge 2007 und 2008 gemäss Abs. 1 wird eine Ausgleichzahlung zu Gunsten oder zu Lasten des
+Kantons Basel-Landschaft geleistet.
 Haftung
 § 7. Der Kanton Basel-Landschaft übernimmt keine Haftung für
 Schäden, die durch die Sanität Basel bei Einsätzen gemäss dieser Vereinbarung verursacht werden. Die Sanität Basel verpflichtet sich, für
@@ -110,19 +109,28 @@ solche im Rahmen der massgeblichen gesetzlichen Vorschriften Schäden einzustehe
 Unstimmigkeiten
 § 8. Soweit sich bei der Anwendung dieser Vereinbarung Unklarheiten ergeben sollten, werden sich die Volkswirtschafts- und Sanitätsdirektion des Kantons Basel-Landschaft und das Sicherheitsdepartement des Kantons Basel-Stadt um eine Verständigung bemühen.
 Kommt keine Einigung zustande, entscheiden die beiden Kantonsregierungen über die weiteren Schritte.
-Dauer
-§ 9. Diese Vereinbarung wird für das Jahr 2007 abgeschlossen.
+
+3)
+
+§ 6 Abs. 3 und 4 in der Fassung des Nachtrags I vom 22./29. 1. 2008 (wirksam seit
+1. 1. 2008, publiziert am 2. 2. 2008).
 
 3
-1. 5. 2007 76
+1. 1. 2008 78
 
 339.240
 
 Sanitätsdienst
 
+Dauer
+§ 9. Diese Vereinbarung wird für das Jahr 2007 abgeschlossen.
+Die Vertragspartner sind übereingekommen, dass die Vereinbarung
+auch für das Jahr 2008 gilt.4)
+2
+
 Schlussbestimmungen
 § 10. Diese Vereinbarung ist zu publizieren. Sie wird rückwirkend auf
-den 1. Januar 2007 wirksam.3)
+den 1. Januar 2007 wirksam.5)
 2
 Diese Vereinbarung wird in vier Originalen gefertigt und unterzeichnet. Beide Vereinbarungspartner erhalten je zwei Originale.
 Liestal, den 5. März 2007
@@ -137,8 +145,11 @@ Sicherheitsdepartement
 des Kantons Basel-Stadt
 Der Vorsteher: Hanspeter Gass
 
-3)
+4)
+
+§ 9 Abs. 2 beigefügt durch Nachtrag I vom 22./29. 1. 2008 (wirksam seit 1. 1.
+2008, publiziert am 2. 2. 2008).
+5)
+Publiziert am 21. 4. 2007.
 
 4
-
-Publiziert am 21. 4. 2007.
