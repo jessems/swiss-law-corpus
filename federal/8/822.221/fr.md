@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031"
 title: "Ordonnance du 19 juin 1995 sur la durée du travail et du repos des conducteurs professionnels de véhicules automobiles (Ordonnance sur les chauffeurs, OTR 1)"
 short: "OTR 1"
 lang: "fr"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20070701-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ professionnels de véhicules automobiles
 822.221
 
 (Ordonnance sur les chauffeurs, OTR 1)
-du 19 juin 1995 (Etat le 1er juillet 2007)
+du 19 juin 1995 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 56 et 103 de la loi fédérale du 19 décembre 1958
@@ -633,8 +633,8 @@ remise à l’autorité cantonale.
 Introduit par le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
 (RO 2006 1689).
 RS 741.51
-Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1er juillet
-2007 (RO 2007 2191).
+Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le
+1er juillet 2007 (RO 2007 2191).
 RS 822.223
 
 9
@@ -1064,7 +1064,8 @@ les données soient extraites de la mémoire du tachygraphe numérique et
 déchargées sur un support de données externe, et ce:
 1. au plus tard tous les trois mois, à compter du premier jour de
 l’enregistrement,
-2. avant qu’un véhicule ou un tachygraphe ne soit loué ou vendu à une autre entreprise, ou
+2. avant qu’un véhicule ou un tachygraphe ne soit loué ou vendu à une
+autre entreprise, ou
 3. lorsque le tachygraphe ne fonctionne plus correctement, mais que les
 données peuvent encore être déchargées;
 
@@ -1335,18 +1336,16 @@ Protection des travailleurs
 
 g.
 
-gêne l’autorité d’exécution dans ses contrôles, refuse soit de la laisser pénétrer dans l’entreprise, soit de lui remettre les documents de contrôle et les
-données enregistrées, soit de lui donner les renseignements nécessaires, ou
-lui fournit des renseignements contraires à la vérité;
+...52
 
 h.
 
 manipule le système global du tachygraphe numérique de telle sorte que ce
-dernier fournit des données fausses.52
+dernier fournit des données fausses.53
 
 3 Quiconque enfreint les devoirs ou les prescriptions à observer selon les disposi-
 
-tions spéciales (art. 19 et 20) sera puni de l’amende.53
+tions spéciales (art. 19 et 20) sera puni de l’amende.54
 4 L’employeur qui incite un conducteur à commettre un acte punissable en vertu de
 
 la présente ordonnance ou qui n’empêche pas, selon ses possibilités, une telle infraction, est passible de la même peine que le conducteur. Le juge pourra atténuer la
@@ -1367,44 +1366,50 @@ Section 7
 
 Exécution
 
-Art. 2354
+Art. 2355
 
 Tâches des cantons
 
-1 Les cantons appliquent la présente ordonnance. Ils désignent les organes compé-
+1 Les cantons exécutent la présente ordonnance. Ils désignent les organes compétents
 
-tents pour délivrer, retirer et déclarer non valables les cartes de conducteur, les cartes
-d’entreprise et les cartes de contrôle, et les autorités chargées de l’exécution. Ces
-dernières présentent un rapport tous les deux ans à l’Office fédéral des routes.
-2 Les autorités d’exécution mènent des contrôles sur la route et dans les entreprises.
+pour délivrer, retirer et déclarer non valables les cartes de conducteur, les cartes
+d’entreprise et les cartes de contrôle; ils désignent également les autorités chargées
+de l’exécution.56
+2 Le contrôle, sur la route et dans les entreprises, de la durée du travail et du repos
 
-Le Département fédéral de l’environnement, des transports, de l’énergie et de la
-communication en fixe le nombre minimal.
-3 Les contrôles d’entreprises sont effectués au siège social de l’entreprise ou dans
-
-ses succursales (art. 18, al. 4). Si le siège social de l’entreprise ne se trouve pas dans
-le canton où le véhicule est immatriculé, le canton d’immatriculation informe l’autorité compétente pour contrôler l’entreprise. Si l’entreprise saisit toutes les données
+est régi par l’ordonnance du 28 mars 2007 sur le contrôle de la circulation routière57.58
+3 ...59
 
 52
 53
 54
+55
+56
+57
+58
+59
 
 20
 
+Abrogée par le ch. I de l’O du 28 mars 2007, avec effet au 1er janv. 2008
+(RO 2007 2191).
 Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
 (RO 2006 1689).
-Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1er juillet
-2007 (RO 2007 2191).
+Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le
+1er juillet 2007 (RO 2007 2191).
 Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
 (RO 2006 1689).
+Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 2191).
+RS 741.013
+Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 2191).
+Abrogé par le ch. I de l’O du 28 mars 2007, avec effet au 1er janv. 2008 (RO 2007 2191).
 
 Ordonnance sur les chauffeurs – OTR 1
 
 822.221
 
-par des moyens de contrôle selon l’art. 13, let. b, c et d, les données peuvent être
-transmises aux autorités de contrôle sous la forme qu’elles souhaitent, y compris par
-voie électronique dans le respect des mesures de sécurité nécessaires.
 4 Les autorités d’exécution dressent une liste des entreprises ayant leur siège social
 
 ou une succursale dans le canton. Elles tiennent une liste des livrets de travail délivrés à chaque entreprise.
@@ -1414,20 +1419,20 @@ Tâches de la Confédération
 
 1 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
 
-communication55 peut édicter des instructions générales pour l’application de la présente ordonnance.
-2 L’Office fédéral des routes56 peut autoriser dans des cas individuels, pour des raisons impérieuses, des dérogations à certaines dispositions.
+communication60 peut édicter des instructions générales pour l’application de la présente ordonnance.
+2 L’Office fédéral des routes61 peut autoriser dans des cas individuels, pour des raisons impérieuses, des dérogations à certaines dispositions.
 3 L’Office fédéral des routes détermine la forme et l’aspect des cartes de tachygra-
 
-phe en accord avec les prescriptions internationales et les diffuse.57
+phe en accord avec les prescriptions internationales et les diffuse.62
 4 L’Administration fédérale des douanes est compétente pour délivrer, retirer et
 
-déclarer non valables les cartes d’entreprises.58
+déclarer non valables les cartes d’entreprises.63
 
 Section 8
 
 ...
 
-Art. 25 à 2859
+Art. 25 à 2864
 
 Section 9
 
@@ -1436,11 +1441,11 @@ Entrée en vigueur
 Art. 29
 La présente ordonnance entre en vigueur le 1er octobre 1995.
 
-55
-56
-57
-58
-59
+60
+61
+62
+63
+64
 
 Nouvelle expression selon l’art. 1 ch. 21 de l’O du 22 juin 1998, en vigueur depuis le
 1er janv. 1998 (RO 1998 1796).

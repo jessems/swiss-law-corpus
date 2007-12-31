@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031"
 title: "Ordinanza del 19 giugno 1995 sulla durata del lavoro e del riposo dei conducenti professionali di veicoli a motore (Ordinanza per gli autisti, OLR 1)"
 short: "OLR 1"
 lang: "it"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20070701-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ dei conducenti professionali di veicoli a motore1
 
 822.221
 
-del 19 giugno 1995 (Stato 1° luglio 2007)
+del 19 giugno 1995 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 56 e 103 della legge del 19 dicembre 19582 sulla circolazione
@@ -560,8 +560,9 @@ non sono più soddisfatte le condizioni per il rilascio.
 
 3 Una modifica delle indicazioni contenute nelle carte per l’odocronografo esige il
 
-rilascio di una nuova carta. Il titolare deve notificare all’autorità competente, entro 14
-giorni, ogni modifica intervenuta. La vecchia carta perde la sua validità con la consegna della nuova carta.
+rilascio di una nuova carta. Il titolare deve notificare all’autorità competente, entro
+14 giorni, ogni modifica intervenuta. La vecchia carta perde la sua validità con la
+consegna della nuova carta.
 4 Le carte per l’odocronografo possono essere prorogate. La domanda di proroga può
 
 essere inoltrata al più presto sei mesi prima della scadenza della validità delle carte. Se
@@ -1290,27 +1291,28 @@ mette a disposizione di terzi la sua carta per l’odocronografo oppure ne utili
 
 g.
 
-ostacola l’autorità d’esecuzione nell’attività di controllo, le rifiuta l’accesso
-all’azienda o la consegna dei documenti di controllo e dei dati memorizzati o
-le informazioni necessarie oppure le rilascia informazioni non veritiere;
+...53
 
 h.
 
 manipola l’intero sistema dell’odocronografo digitale in modo tale che i dati
-da esso forniti sono errati.53
+da esso forniti sono errati.54
 
 3 Chiunque contravviene agli obblighi o alle prescrizioni da osservare secondo le
 
-disposizioni speciali (art. 19 e 20) è punito con la multa.54
+disposizioni speciali (art. 19 e 20) è punito con la multa.55
 51
 52
 53
+54
 
 18
 
 Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
 (RU 2007 2191).
 Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2191).
+Abrogata dal n. I dell’O del 28 mar. 2007, con effetto dal 1° gen. 2008
 (RU 2007 2191).
 Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006
 (RU 2006 1689).
@@ -1337,27 +1339,18 @@ messa l’infrazione è competente anche il Cantone che l’accerta.
 del Cantone nel quale il veicolo è immatricolato.
 
 Sezione 7: Esecuzione
-Art. 2355
+Art. 2356
 
 Compiti dei Cantoni
 
 1 I Cantoni applicano la presente ordinanza. Essi designano gli uffici competenti per il
 
 rilascio, la revoca e la dichiarazione di non validità delle carte del conducente,
-dell’azienda e del controllo nonché le autorità competenti per l’esecuzione. Queste
-ultime presentano ogni due anni rapporto all’Ufficio federale delle strade.
-2 Le autorità d’esecuzione effettuano controlli sulla strada e nelle aziende. Il Dipar-
+dell’azienda e del controllo nonché le autorità competenti per l’esecuzione.57
+2 Il controllo dei periodi di riposo e di lavoro sulla strada e nelle aziende è retto
 
-timento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni
-(DATEC) ne stabilisce il numero minimo.
-3 I controlli delle aziende sono effettuati presso la sede sociale dell’azienda o nelle sue
-
-succursali (art. 18 cpv. 4). Se la sede sociale dell’azienda non è ubicata nel Cantone in
-cui è immatricolato il veicolo, il Cantone d’immatricolazione informa l’autorità
-competente per il controllo dell’azienda. Se l’azienda registra tutti i dati con i mezzi di
-controllo giusta l’articolo 13 lettere b, c e d, tali dati possono essere trasmessi
-all’autorità di controllo anche per via elettronica nella forma da essa richiesta e in
-osservanza delle necessarie misure di sicurezza.
+dall’ordinanza del 28 marzo 200758 sul controllo della circolazione stradale.59
+3 ...60
 4 Le autorità d’esecuzione approntano un elenco delle aziende aventi la sede sociale o
 
 una succursale nel Cantone. Esse tengono un elenco dei libretti di lavoro rilasciati a
@@ -1366,17 +1359,31 @@ Art. 24
 
 Compiti della Confederazione
 
-1 Il DATEC56 può emanare istruzioni generali per l’esecuzione della presente ordi-
+1 Il DATEC61 può emanare istruzioni generali per l’esecuzione della presente ordi-
 
 nanza.
-54
+2 Nel caso particolare, l’Ufficio federale delle strade62 può autorizzare, per motivi
+
+impellenti, deroghe a singole disposizioni.
 55
 56
+57
+58
+59
+60
+61
 
 Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
 (RU 2007 2191).
 Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006
 (RU 2006 1689).
+Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008
+(RU 2007 2191).
+RS 741.013
+Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008
+(RU 2007 2191).
+Abrogato dal n. I dell’O del 28 mar. 2007, con effetto dal 1° gen. 2008
+(RU 2007 2191).
 Nuova espr. giusta l’art. 1 n. 21 dell’O del 22 giu. 1998, in vigore dal 1° gen. 1998
 (RU 1998 1796).
 
@@ -1386,26 +1393,24 @@ Nuova espr. giusta l’art. 1 n. 21 dell’O del 22 giu. 1998, in vigore dal 1°
 
 Tutela dei lavoratori
 
-2 Nel caso particolare, l’Ufficio federale delle strade57 può autorizzare, per motivi
-impellenti, deroghe a singole disposizioni.
 3 L’Ufficio federale delle strade, in conformità con le prescrizioni internazionali, fissa
 
-la forma e l’aspetto delle carte per l’odocronografo e li pubblica.58
+la forma e l’aspetto delle carte per l’odocronografo e li pubblica.63
 4 L’Amministrazione federale delle dogane è competente per il rilascio, la revoca e la
 
-dichiarazione di non validità delle carte per le officine.59
+dichiarazione di non validità delle carte per le officine.64
 
 Sezione 8: ...
-Art. 25 a 2860
+Art. 25 a 2865
 
 Sezione 9: Entrata in vigore
 Art. 29
 La presente ordinanza entra in vigore il 1° ottobre 1995.
 
-57
-58
-59
-60
+62
+63
+64
+65
 
 20
 
