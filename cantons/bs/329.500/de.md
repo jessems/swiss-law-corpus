@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "329.500"
 title: "Beschluss des Regierungsrates betreffend Genehmigung des Pflegeheim-Rahmenvertrages"
 lang: "de"
-version: "2007-11-25"
-source: "https://www.lexfind.ch/tolv/15840/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/15842/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3698"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ Der Kanton gewährt Vertragsheimen mit einem hohen Liegenschaftsaufwand oder mit
 Bewohner in einer vertretbaren Höhe gehalten werden können.
 
 1
-1. 1. 2008 78
+1. 1. 2010 83
 
 329.500
 
@@ -106,17 +106,18 @@ sich an den Kosten des Abschlusses und der Durchführung des Rahmenvertrages zu 
 Ein Rechtsanspruch auf Abschluss eines Einzelvertrages besteht
 nicht.
 
+4. Leistungen und Eintrittsprozedere
+4.1 Leistungen der Vertragsheime
+Die Vertragsheime gewährleisten die Pflege und Betreuung von Personen, die aus somatischen, psychischen oder sozialen Gründen nicht
+mehr in der angestammten Umgebung bleiben können, aber keine Spitalpflege benötigen gemäss den in «Grundangebot und Basisqualität in
+
 3
-1. 1. 2008 78
+1. 1. 2010 83
 
 329.500
 
 Spitalexterne Kranken- und Betagtenpflege
 
-4. Leistungen und Eintrittsprozedere
-4.1 Leistungen der Vertragsheime
-Die Vertragsheime gewährleisten die Pflege und Betreuung von Personen, die aus somatischen, psychischen oder sozialen Gründen nicht
-mehr in der angestammten Umgebung bleiben können, aber keine Spitalpflege benötigen gemäss den in «Grundangebot und Basisqualität in
 Alters- und Pflegeheimen» definierten Normen. Damit übernehmen
 sie eine im öffentlichen Interesse liegende Aufgabe und leisten einen
 Beitrag zur Entlastung der Spitäler.
@@ -145,6 +146,11 @@ und Bewohnern, Angehörigen und Vertragsheimen.
 Die finanziellen Leistungen sind nicht indexiert.
 Die Pflegebeihilfen zugunsten von Einwohnerinnen und Einwohnern von Riehen und Bettingen werden von den Landgemeinden finanziert. Ebenso werden die Beratungs- und Vermittlungsleistungen von
 Riehen und Bettingen für ihr Gemeindegebiet selber erbracht.
+4.4 Pflegebedarfsnachweis, Anmeldung und Warteliste
+Voraussetzung für eine definitive Anmeldung und für die Aufnahme
+auf die Warteliste ist ein für einen Pflegeplatz ausreichender Pflegebedarfsnachweis. Dieser wird aufgrund einer Pflegebedarfsabklärung
+durch eine Fachperson der Abteilung Langzeitpflege resp. der zuständigen Gemeindebehörde ausgestellt. Die Anmeldung für einen Pflegeplatz erfolgt für Personen mit Wohnsitz in der Stadt Basel bei der Abteilung Langzeitpflege des Fachdepartementes, für Personen mit
+Wohnsitz in Riehen oder in Bettingen bei der von der Gemeinde bezeichneten Stelle.
 
 4
 
@@ -152,11 +158,6 @@ Pflegeheim-Rahmenvertrag
 
 329.500
 
-4.4 Pflegebedarfsnachweis, Anmeldung und Warteliste
-Voraussetzung für eine definitive Anmeldung und für die Aufnahme
-auf die Warteliste ist ein für einen Pflegeplatz ausreichender Pflegebedarfsnachweis. Dieser wird aufgrund einer Pflegebedarfsabklärung
-durch eine Fachperson der Abteilung Langzeitpflege resp. der zuständigen Gemeindebehörde ausgestellt. Die Anmeldung für einen Pflegeplatz erfolgt für Personen mit Wohnsitz in der Stadt Basel bei der Abteilung Langzeitpflege des Fachdepartementes, für Personen mit
-Wohnsitz in Riehen oder in Bettingen bei der von der Gemeinde bezeichneten Stelle.
 Die Vertragsheime nehmen in der Regel Pflegebedürftige auf, die
 seit mindestens fünf Jahren Wohnsitz im Kanton Basel-Stadt haben. Ist
 in einem Vertragsheim ein Pflegeplatz frei und ist die Warteliste dieses
@@ -179,18 +180,24 @@ sind nicht zulässig.
 In den Einzelverträgen kann vereinbart werden, dass bei der Vergabe von Wartepositionen bestimmten Personengruppen (z.B. Quartierbewohnerinnen und -bewohner, bestehende Verbindung zum
 Heim, Religion etc.) Priorität zukommt. Eine Priorisierung nach wirtschaftlichen Kriterien (z.B. Selbstzahlerinnen und -zahler vs. Ergänzungsleistungsbezügerinnen und -bezüger) ist nicht zulässig.
 
+5. Tagestaxen1)
+5.1 Grundsatz
+Das Vertragsheim stellt den Bewohnerinnen und Bewohnern die erbrachten Leistungen in Form einer Tagestaxe, differenziert nach
+Pflegeaufwandgruppe, monatlich in Rechnung. Die Tagestaxen pro
+Pflegeaufwandgruppe werden im Einzelvertrag zwischen dem Fachdepartement und der jeweiligen Heimträgerschaft festgehalten.
+
+1)
+
+Die aktuellen Tagestaxen können bei der Abteilung Langzeitpflege erfragt
+werden (Tel. 061 205 32 52 oder E-Mail: sekretariat.alp@bs.ch).
+
 5
-1. 1. 2008 78
+1. 1. 2010 83
 
 329.500
 
 Spitalexterne Kranken- und Betagtenpflege
 
-5. Tagestaxen
-5.1 Grundsatz
-Das Vertragsheim stellt den Bewohnerinnen und Bewohnern die erbrachten Leistungen in Form einer Tagestaxe, differenziert nach
-Pflegeaufwandgruppe, monatlich in Rechnung. Die Tagestaxen pro
-Pflegeaufwandgruppe werden im Einzelvertrag zwischen dem Fachdepartement und der jeweiligen Heimträgerschaft festgehalten.
 Für die mit der Tagestaxe abgegoltenen Leistungen darf keine weitere Verrechnung stattfinden. Nicht in der Tagestaxe enthaltene Nebenkosten gemäss Anhang 1 können separat in Rechnung gestellt werden. Für Zimmer besonderer Grösse, Ausstattung oder Lage können
 die Heime Zu- oder Abschläge von der Tagestaxe von bis zu +/–
 CHF 10.– pro Tag vorsehen. Darüber hinausgehende Zuschläge können im Einzelfall von der Abteilung Langzeitpflege bewilligt werden.
@@ -283,7 +290,7 @@ auf den bisherigen Wert einen Zuschlag von CHF 2.– pro Jahr, maximal
 aber den Einheitswert.
 
 7
-1. 1. 2008 78
+1. 1. 2010 83
 
 329.500
 
@@ -349,7 +356,7 @@ sind betragsmässig auf die Höhe von drei entgangenen HE-Monatszahlungen beschr
 Heim an die Abteilung Langzeitpflege zu entrichten.
 
 9
-1. 1. 2008 78
+1. 1. 2010 83
 
 329.500
 
@@ -413,7 +420,7 @@ Liegen die tatsächlichen Kosten für Unterhalt und Reparaturen unterhalb dieses
 Fremdkapitals zu verwenden.
 
 11
-1. 1. 2008 78
+1. 1. 2010 83
 
 329.500
 
@@ -486,7 +493,7 @@ Pflege und Betreuung:
 Alltagsgestaltung und Aktivierung: 0,02 Stellen/Platz
 
 13
-1. 1. 2008 78
+1. 1. 2010 83
 
 329.500
 
@@ -556,7 +563,7 @@ Folgende Abrechnungs- und Zahlungsmodalitäten werden vereinbart:
 Die Auszahlung der Liegenschaftsbeiträge erfolgt in der Regel jährlich in zwei Raten. Anfang Jahr erfolgt eine Akontozahlung, in der Jahresmitte die Differenzzahlung.
 
 15
-1. 1. 2008 78
+1. 1. 2010 83
 
 329.500
 
@@ -625,7 +632,7 @@ dass sich die subventionierten Vertragsheime in Berücksichtigung ihrer
 in guten Treuen eingegangenen Verpflichtungen, namentlich gegenüber den Mitarbeitenden, der neuen Lage anpassen können.
 
 17
-1. 1. 2008 78
+1. 1. 2010 83
 
 329.500
 
@@ -684,7 +691,7 @@ Der Präsident: Richard Widmer
 Die Geschäftsführerin: Claudia Roche
 
 19
-1. 1. 2008 78
+1. 1. 2010 83
 
 329.500
 
@@ -745,14 +752,14 @@ Der Regierungsrat des Kantons Basel-Stadt beschliesst:
 Das Gesundheitsdepartement wird zur Unterzeichnung des Nachtrags Nr. 1 zum Pflegeheim-Rahmenvertrag für die Jahre 2007 bis 2011
 vom 20./14. November 2006 zwischen dem Verband der gemeinnützigen Basler Alters- und Pflegeheime (VAP) einerseits und dem Kanton
 Basel-Stadt andererseits ermächtigt.
-Dieser Beschluss ist zu publizieren.1)
+Dieser Beschluss ist zu publizieren.2)
 
-1)
+2)
 
 Wirksam seit 25. 11. 2007.
 
 21
-1. 1. 2008 78
+1. 1. 2010 83
 
 329.500
 
