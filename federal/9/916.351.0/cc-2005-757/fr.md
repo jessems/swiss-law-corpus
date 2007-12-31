@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/757"
 title: "Ordonnance du 23 novembre 2005 sur la qualité du lait (OQL)"
 short: "OQL"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/757/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-757-20070101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/757/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-757-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la qualité du lait
 916.351.0
 
 (OQL)
-du 23 novembre 2005 (Etat le 5 décembre 2006)
+du 23 novembre 2005 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 37 de la loi du 9 octobre 1992 sur les denrées alimentaires1,
@@ -126,15 +126,15 @@ Système de déduction selon la qualité
 Les organisations de producteurs et d’acheteurs de lait conviennent d’un système
 uniforme et contraignant de déduction sur le prix du lait qui ne remplit pas les exigences qualitatives (système de déduction selon la qualité). Les recettes issues du
 système de déduction selon la qualité doivent être utilisées pour le financement du
-contrôle de la qualité (art. 7) et, le cas échéant, d'autres mesures préventives destinées à promouvoir la qualité du lait.
+contrôle de la qualité (art. 7) et, le cas échéant, d’autres mesures préventives destinées à promouvoir la qualité du lait.
 3
 4
 
 2
 
-Nouvelle teneur selon le ch. I de l'O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4863).
-Introduit par le ch. I de l'O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+Introduit par le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4863).
 
 916.351.0
@@ -199,13 +199,13 @@ composé de représentants des organisations de producteurs et d’acheteurs de 
 7
 8
 
-Nouvelle teneur selon le ch. I de l'O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4863).
 Le texte de cette norme peut être obtenu auprès du Centre d’information suisse pour les
 normes techniques (switec), Bürglistrasse 29, 8400 Winterthur, (www.snv.ch),
 téléphone: 052 224 54 54, courriel: verkauf@snv.ch, télécopie: 052 224 54 74.
 RS 946.512
-Introduit par le ch. I de l'O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+Introduit par le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4863).
 
 3
@@ -267,6 +267,30 @@ si les règles relatives à l’administration de médicaments sont respectées.
 3 S’il existe un soupçon qu’il ne remplisse pas les conditions sanitaires ou les exi-
 
 gences relatives aux médicaments, l’animal devra être examiné par un vétérinaire.
+4 La fréquence des inspections est fixée conformément à l’ordonnance du 14 no-
+
+vembre 2007 sur la coordination des inspections10.11
+
+9
+10
+11
+
+4
+
+RS 946.512
+RS 910.15
+Introduit par le ch. 2 de l'annexe à l'O du 14 nov. 2007 sur la coordination des inspections,
+en vigueur depuis le 1er janv. 2008 (RS 910.15).
+
+916.351.0
+
+Qualité du lait
+
+5 Les cantons peuvent déléguer les inspections à des services accrédités conformé-
+
+ment à la norme ISO/IEC 1702012 «Critères généraux pour le fonctionnement de
+différents types d’organismes procédant à l’inspection»et à l’ordonnance du 17 juin
+1996 sur l’accréditation et la désignation13.14
 
 Section 5
 
@@ -277,17 +301,6 @@ Art. 13
 
 10 % au maximum, aux frais du besoin minimal en personnel spécialisé reconnu par
 l’office fédéral pour fournir la consultation et la formation continue dans les domaines de la production et de la transformation laitières.
-
-9
-
-4
-
-RS 946.512
-
-916.351.0
-
-Qualité du lait
-
 2 L’activité de consultation est exercée dans le cadre d’une convention de prestations
 
 définie par l’office fédéral en accord avec la branche professionnelle.
@@ -325,7 +338,25 @@ qualité.
 3 Les frais d’analyse et de procédure sont supportés entièrement ou en partie par les
 
 exploitations fautives.
+
+12
+
+13
+14
+
+Le texte de cette norme est disponible auprès de l’Association suisse de normalisation,
+Bürglistrasse 29, 8400 Winterthour (www.snv.ch), tél.: 052 224 54 82,
+fax: 052 224 54 74, courriel: verkauf@snv.ch..
+RS 946.512
+Introduit par le ch. 2 de l'annexe à l'O du 14 nov. 2007 sur la coordination des inspections,
+en vigueur depuis le 1er janv. 2008 (RS 910.15).
+
+5
+
+916.351.0
 Art. 15
+
+Agriculture
 
 Voies de droit
 
@@ -345,21 +376,15 @@ Art. 17
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 7 décembre 1998 sur la qualité du lait10 est abrogée.
+L’ordonnance du 7 décembre 1998 sur la qualité du lait15 est abrogée.
 Art. 18
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2007.
 
-10
-
-[RO 1999 1157, 2001 1337 annexe ch. 3, 2002 1409]
-
-5
-
-916.351.0
+15
 
 6
 
-Agriculture
+[RO 1999 1157, 2001 1337 annexe ch. 3, 2002 1409]

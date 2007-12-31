@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/757"
 title: "Milchqualitätsverordnung vom 23. November 2005 (MQV)"
 short: "MQV"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/757/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-757-20070101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/757/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-757-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Milchqualitätsverordnung
 916.351.0
 
 (MQV)
-vom 23. November 2005 (Stand am 5. Dezember 2006)
+vom 23. November 2005 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 37 des Lebensmittelgesetzes vom 9. Oktober 19921
@@ -123,26 +123,28 @@ für Milch, die den Qualitätsanforderungen nicht entspricht (Qualitätsabzugssy
 Die Erträge aus dem Qualitätsabzugssystem sind für die Finanzierung von Kosten der
 Qualitätskontrolle (Art. 7) und für allfällige weitere Präventionsmassnahmen zur
 Förderung der Milchqualität zu verwenden.
-
-3
-4
-
-2
-
-Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4863).
-Eingefügt durch Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4863).
-
-Milchqualitätsverordnung
-
 Art. 75
-
-916.351.0
 
 Kostenübernahme bei der Qualitätskontrolle
 
 1 Der Bund beteiligt sich im Rahmen der bewilligten Kredite an der Qualitätskontrolle
 
 der Milch.
+
+3
+4
+5
+
+2
+
+Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4863).
+Eingefügt durch Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4863).
+Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4863).
+
+Milchqualitätsverordnung
+
+916.351.0
+
 2 Die Kosten der Qualitätskontrolle der Milch, welche die bewilligten Kredite des
 
 Bundes übersteigen, tragen die Organisationen der Produzentinnen und Produzenten
@@ -186,13 +188,19 @@ der Qualitätskontrolle beauftragt werden.
 1bis Es setzt für die Koordination und Weiterentwicklung einen Fachausschuss mit
 
 Vertreterinnen und Vertretern der Organisationen der Produzentinnen und Produzenten und Milchkäuferinnen und Milchkäufer ein.8
-5
+2 Es legt die technischen Mindeststandards fest, die von den Prüflaboratorien zu
+
+beachten sind.
+3 Das
+
+Bundesamt kann zur Weiterentwicklung der Qualitätskontrolle Versuche
+anordnen. Diese werden vom nationalen Referenzlaboratorium geleitet.
+
 6
 
 7
 8
 
-Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4863).
 Der Text dieser Norm kann beim Schweizerischen Informationszentrum für technische
 Regeln (switec) Bürglistrasse 29, 8400 Winterthur (www.snv.ch),
 Telefon: 052 224 54 54; Email: verkauf@snv.ch; Fax: 052 224 54 74, bezogen werden.
@@ -202,17 +210,9 @@ Eingefügt durch Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS
 3
 
 916.351.0
+Art. 11
 
 Landwirtschaft
-
-2 Es legt die technischen Mindeststandards fest, die von den Prüflaboratorien zu
-
-beachten sind.
-3 Das
-
-Bundesamt kann zur Weiterentwicklung der Qualitätskontrolle Versuche
-anordnen. Diese werden vom nationalen Referenzlaboratorium geleitet.
-Art. 11
 
 Nationales Referenzlaboratorium
 
@@ -258,12 +258,34 @@ ob die Vorschriften über die Arzneimittel eingehalten sind.
 3 Liegt ein Verdacht vor, dass ein Tier den Gesundheits- oder Arzneimittelanforde-
 
 rungen nicht entspricht, muss es tierärztlich untersucht werden.
+4 Die Inspektionsfrequenz richtet sich nach der Inspektionskoordinationsverordnung
+
+vom 14. November 200710.11
+5 Die Kantone können zur Inspektion Stellen beiziehen, die nach der europäischen
+
+Norm ISO/IEC 1702012 «Allgemeine Kriterien für den Betrieb verschiedener Typen
+von Stellen, die Inspektionen durchführen» und der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199613 akkreditiert sind.14
 
 9
+10
+11
+12
+
+13
+14
 
 4
 
 SR 946.512
+SR 910.15
+Eingefügt durch Anhang Ziff. 2 der Inspektionskoordinationsverordnung vom
+14. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 910.15).
+Der Text dieser Norm kann bei der Schweizerischen Normen-Vereinigung,
+Bürglistrasse 29, 8400 Winterthur (www.snv.ch), Telefon: 052 224 54 82,
+Fax: 052 224 54 74, E-Mail: verkauf@snv.ch bezogen werden.
+SR 946.512
+Eingefügt durch Anhang Ziff. 2 der Inspektionskoordinationsverordnung vom
+14. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 910.15).
 
 Milchqualitätsverordnung
 
@@ -330,14 +352,14 @@ Art. 17
 
 Aufhebung bisherigen Rechts
 
-Die Milchqualitätsverordnung vom 7. Dezember 199810 wird aufgehoben.
+Die Milchqualitätsverordnung vom 7. Dezember 199815 wird aufgehoben.
 Art. 18
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
-10
+15
 
 6
 
