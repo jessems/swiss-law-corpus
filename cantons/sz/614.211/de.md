@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "614.211"
 title: "Reglement über die kantonalen Spezialdienste der Volksschule"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/83222/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/83223/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16850"
 format: "pdf-layout"
 ---
@@ -67,7 +67,7 @@ Der Dienst für Sonderschulung erfüllt folgende Aufgaben:
 
 ###### § 6 Logopädischer Dienst
 
-1 Der Logopädische Dienst erfüllt folgende Aufgaben:
+<sup>1</sup> Der Logopädische Dienst erfüllt folgende Aufgaben:
 
 - a) Durchführung der Abklärung, Diagnose-Stellung und Therapie bei Kindern mit Sprach- Sprech- und Stimmstörungen, sowie Störungen der Schriftsprache;
 - b) Beratung von Erziehungsberechtigten, weiteren Bezugspersonen, Fachpersonen im Vorschul- und Schulbereich sowie Behörden und Institutionen bei Fragen zur Prävention und Rehabilitation der sprachlichen Kommunikationsfähigkeit;
@@ -100,14 +100,11 @@ Schulärztliche Reihenuntersuchungen sind obligatorisch und werden regelmässig 
 
 <sup>2</sup> Für die Angestellten des Logopädischen Dienstes und des Legasthenie- und Dyskalkulietherapeutischen Dienstes (Therapiepersonal) gilt das Personalrecht für die Lehrpersonen an der Volksschule, soweit dieses Reglement keine abweichenden Bestimmungen enthält.
 
-###### § 10 Arbeitsverhältnis – a) Anstellungsbehörde
+###### § 10[^4] Arbeitsverhältnis – a) Anstellungsbehörde
 
 <sup>1</sup> Zwischen dem Kanton und den Therapeutinnen/Therapeuten wird ein öffentlich-rechtliches vertragliches Arbeitsverhältnis begründet. Es ist in der Regel unbefristet.
 
-<sup>2</sup> Anstellungsbehörde ist:
-
-- a) der Regierungsrat, wenn das Arbeitsverhältnis unbefristet ist und das Arbeitspensum mindestens die Hälfte der Normalarbeitszeit beträgt;
-- b) das Erziehungsdepartement, wenn das Arbeitsverhältnis befristet ist oder das Arbeitspensum weniger als die Hälfte der Normalarbeitszeit beträgt.
+<sup>2</sup> Anstellungsbehörde ist bis 30. Juni 2008 das Amt für Schuldienste, danach das Amt für Volksschulen und Sport.
 
 ###### § 11 b) Anforderungen
 
@@ -182,11 +179,11 @@ Solange der Kanton die Dyskalkulie- und Legasthenietherapie im bisherigen Rahmen
 
 ###### § 23 Aufhebung von Erlassen
 
-Mit dem Inkrafttreten dieses Reglements wird das Reglement über die kantonalen Therapiedienste an den Volksschulen vom 10. Dezember 2002[^4] aufgehoben.
+Mit dem Inkrafttreten dieses Reglements wird das Reglement über die kantonalen Therapiedienste an den Volksschulen vom 10. Dezember 2002[^5] aufgehoben.
 
 ###### § 24 Inkrafttreten
 
-<sup>1</sup> Dieses Reglement tritt am 1. August 2006 in Kraft.[^5]
+<sup>1</sup> Dieses Reglement tritt am 1. August 2006 in Kraft.[^6]
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
@@ -229,8 +226,9 @@ Ausbildung:
 - − Diplom für Psychomotorik-Therapie
 - − Diplom für Ergotherapie
 
-[^1]: GS 21-76.
+[^1]: GS 21-76 mit Änderung vom 4. Dezember 2007 (VVzPBV; GS 21-155c).
 [^2]: SRSZ 611.210.
 [^3]: SRSZ 612.110.
-[^4]: GS 20-348.
-[^5]: Abl 2006 1068.
+[^4]: Abs. 2 in der Fassung vom 4. Dezember 2007.
+[^5]: GS 20-348.
+[^6]: Abl 2006 1068. Änderung vom 4. Dezember 2007 ist am 1. Januar 2008 in Kraft getreten (Abl 2007 2387).
