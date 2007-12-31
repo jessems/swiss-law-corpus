@@ -4,8 +4,8 @@ sr: "235.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/363"
 title: "Ordonnance du 7 juin 2004 relative au système d'information Ordipro du Département fédéral des affaires étrangères (O Ordipro)"
 lang: "fr"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/363/20040701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-363-20040701-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/363/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-363-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ du Département fédéral des affaires étrangères
 235.21
 
 (O Ordipro)
-du 7 juin 2004 (Etat le 22 juin 2004)
+du 7 juin 2004 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 6 de la loi fédérale du 24 mars 2000 sur le traitement des données
@@ -34,55 +34,9 @@ Objet
 1 La présente ordonnance règle l’exploitation du système d’information Ordipro du
 
 Département fédéral des affaires étrangères (département).
-2 Sont traitées dans le système Ordipro les données concernant:
+2 Sont traitées dans le système Ordipro les données concernant les personnes bénéfi-
 
-a.
-
-les membres des représentations diplomatiques et consulaires en Suisse,
-ainsi que les personnes autorisées à les accompagner en Suisse;
-
-b.
-
-les membres des missions permanentes auprès des organisations internationales en Suisse;
-
-c.
-
-les membres des délégations permanentes d’organisations internationales
-auprès des organisations internationales en Suisse;
-
-d.
-
-les membres des représentations permanentes auprès de la Conférence du
-désarmement en Suisse;
-
-e.
-
-les membres des bureaux d’observateurs et des organismes assimilés établis
-en Suisse;
-
-f.
-
-les membres des missions spéciales en Suisse;
-
-g.
-
-les employés des organisations internationales établies en Suisse;
-
-h.
-
-les personnes autorisées à accompagner en Suisse les personnes mentionnées
-aux let. b à g.
-
-RO 2004 2951
-1
-RS 235.2
-
-1
-
-235.21
-
-Protection des données
-
+ciaires visées à l’art. 2, al. 2, de la loi du 22 juin 2007 sur l’Etat hôte2.3
 Art. 2
 
 But et contenu du système d’information
@@ -90,8 +44,8 @@ But et contenu du système d’information
 1 Le système Ordipro sert à l’accomplissement des tâches confiées à l’autorité com-
 
 pétente pour le service du protocole du département (protocole) et à la Mission permanente de la Suisse auprès de l’Office des Nations Unies et des autres organisations internationales à Genève (mission), conformément à la Convention de Vienne
-du 18 avril 1961 sur les relations diplomatiques2, à la Convention de Vienne du
-24 avril 1963 sur les relations consulaires3, ainsi qu’aux accords de siège selon
+du 18 avril 1961 sur les relations diplomatiques4, à la Convention de Vienne du
+24 avril 1963 sur les relations consulaires5, ainsi qu’aux accords de siège selon
 l’annexe 1. Il sert en particulier:
 a.
 
@@ -103,6 +57,26 @@ b.
 à l’établissement et à la gestion des différentes catégories de cartes de légitimation.
 
 2 Il comprend les fichiers du protocole et de la mission.
+
+RO 2004 2951
+1
+RS 235.2
+2
+RS 192.12
+3
+Nouvelle teneur selon le ch. 6 de l’annexe à l’O du 7 décembre 2007 sur l’Etat hôte
+(RS 192.121).
+4
+RS 0.191.01
+5
+RS 0.191.02
+
+1
+
+235.21
+
+Protection des données
+
 3 Le département est habilité à mettre à jour l’annexe 1.
 
 Section 2
@@ -165,17 +139,8 @@ nom du prédécesseur;
 
 m. date de l’arrivée et du départ;
 n.
-2
-3
-
-2
 
 date de l’entrée en fonction;
-
-RS 0.191.01
-RS 0.191.02
-
-Système d'information Ordipro du DFAE
 
 o.
 
@@ -184,8 +149,6 @@ type du permis de travail en Suisse;
 p.
 
 données concernant les cartes de légitimation;
-
-235.21
 
 q.
 
@@ -205,16 +168,41 @@ dettes;
 
 u.
 
-litiges, procédures pénales, civiles et administratives.
+litiges, procédures pénales, civiles et administratives;
 
+v.6 numéro d’assuré au sens de l’art. 50c de la loi fédérale du 20 décembre 1946
+sur l’assurance-vieillesse et survivants7 (numéro d’assuré AVS);
+w.8 lieu de naissance.
+6
+7
+8
+
+2
+
+Introduite par le ch. 6 de l’annexe à l’O du 7 décembre 2007 sur l’Etat hôte (RS 192.121).
+RS 831.10
+Introduite par le ch. 6 de l’annexe à l’O du 7 décembre 2007 sur l’Etat hôte (RS 192.121).
+
+Système d'information Ordipro du DFAE
+
+Art. 3a9
+
+235.21
+
+Saisie courante du numéro d’assuré AVS
+
+Si des personnes domiciliées en Suisse mais ne disposant pas encore de numéro
+d’assuré sont enregistrées dans Ordipro, les services visés à l’art. 4 demandent à la
+Centrale de compensation de l’assurance-vieillesse et survivants (CdC) l’attribution
+et la communication du numéro d’assuré AVS de ces personnes. La procédure est
+réglée par les art. 133bis et 134quater du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants10.
 Art. 4
 
 Traitement des données personnelles
 
-1 Les données des personnes visées à l’art. 1, al. 2, let. a, sont collectées et traitées
+1 Les données des personnes visées à l’art. 1, al. 2, sont collectées et traitées par le
 
-par le protocole, celles des personnes visées à l’art. 1, al. 2, let. b à h, le sont par la
-mission.
+protocole et par la mission.11
 2 Pour s’acquitter de leurs tâches légales, les autorités de l’Administration fédérale
 des douanes traitent dans le système Ordipro les données des personnes visées à
 l’art. 1, al. 2. Lorsqu’elles traitent ces données, elles sont responsables du respect
@@ -259,7 +247,7 @@ l’Office fédéral de la police (fedpol);
 
 d.
 
-l’Office fédéral de l’immigration, de l’intégration et de l’émigration (IMES);
+l’Office fédéral des migrations (ODM)12;
 
 e.
 
@@ -267,7 +255,30 @@ l’Administration fédérale des douanes (AFD);
 
 f.
 
-la Caisse cantonale de compensation de Genève.
+la Caisse cantonale de compensation de Genève;
+
+g.13 la Caisse de compensation de Berne.
+
+9
+10
+11
+12
+13
+
+Introduit par le ch. 3 de l’annexe à l’O du 21 nov. 2007 sur l’harmonisation de registres,
+en vigueur depuis le 1er janv. 2008 (RS 431.021).
+RS 831.101
+Nouvelle teneur selon le ch. 6 de l’annexe à l’O du 7 décembre 2007 sur l’Etat hôte
+(RS 192.121).
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+Introduite par le ch. 6 de l’annexe à l’O du 7 décembre 2007 sur l’Etat hôte (RS 192.121).
+
+3
+
+235.21
+
+Protection des données
 
 3 Les services des automobiles et les offices de la circulation routière des cantons ont
 
@@ -275,12 +286,7 @@ un droit d’accès limité au contrôle des véhicules et à la vérification d
 conducteurs.
 4 L’étendue de l’accès accordé aux autorités autorisées est réglée dans l’annexe 2.
 
-3
-
-235.21
 Art. 6
-
-Protection des données
 
 Octroi du droit d’accès individuel
 
@@ -295,7 +301,7 @@ Les données sont régulièrement communiquées aux autorités et institutions p
 suivantes, afin qu’elles puissent s’acquitter de tâches légales:
 a.
 
-l’Office fédéral des réfugiés (ODR);
+l’Office fédéral des migrations (ODM)14;
 
 b.
 
@@ -325,15 +331,35 @@ g.
 
 les autorités de la Confédération et des cantons chargées de percevoir la taxe
 d’exemption de l’obligation de servir, uniquement pour les citoyens suisses
-âgés de 20 à 30 ans.
+âgés de 20 à 30 ans;
 
+h.15 les services chargés de tenir les registres des habitants;
+i.16 la CdC pour l’attribution et la communication du numéro d’assuré AVS.
 Art. 8
 
 Communication des données à des personnes
 
 Les données visées à l’art. 3, let. a à i, m à q et s peuvent être communiquées à des
 personnes morales et physiques qui font état d’un besoin particulier.
+
+14
+15
+16
+
+4
+
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+Introduite par le ch. 3 de l’annexe à l’O du 21 nov. 2007 sur l’harmonisation de registres,
+en vigueur depuis le 1er janv. 2008 (RS 431.021).
+Introduite par le ch. 3 de l’annexe à l’O du 21 nov. 2007 sur l’harmonisation de registres,
+en vigueur depuis le 1er janv. 2008 (RS 431.021).
+
+Système d'information Ordipro du DFAE
+
 Art. 9
+
+235.21
 
 Communication des données dans le cadre de l’entraide
 administrative
@@ -347,10 +373,6 @@ Elles sont communiquées par le protocole ou par la mission, en fonction des com
 requérante en a besoin pour s’acquitter de ses tâches légales et que le traitement des
 données personnelles est compatible avec l’objectif défini en la matière par la loi.
 
-4
-
-Système d'information Ordipro du DFAE
-
 Section 3
 
 Protection et sécurité des données
@@ -359,8 +381,6 @@ Art. 10
 
 Droit d’accès
 
-235.21
-
 1 Toute personne peut demander aux autorités compétentes selon l’art. 4, par écrit et
 
 en justifiant de son identité, des renseignements sur les données la concernant.
@@ -368,7 +388,7 @@ en justifiant de son identité, des renseignements sur les données la concernan
 3 La communication des renseignements demandés peut être refusée, restreinte ou
 
 différée, conformément à l’art. 9 de la loi fédérale du 19 juin 1992 sur la protection
-des données4.
+des données17.
 Art. 11
 
 Droit de rectification
@@ -398,7 +418,16 @@ techniques conformes aux dispositions sur la protection des données.
 3 Tout traitement de données doit être protégé au moyen de profils d’utilisateurs
 
 individuels et de mots de passe.
+17
+
+RS 235.1
+
+5
+
+235.21
 Art. 14
+
+Protection des données
 
 Journalisation
 
@@ -412,17 +441,6 @@ Surveillance et coordination
 
 personnelles dans le système Ordipro au sens de la présente ordonnance et des
 directives qui en découlent.
-
-4
-
-RS 235.1
-
-5
-
-235.21
-
-Protection des données
-
 2 Ils coordonnent leurs activités avec les autres autorités participant au système
 
 Ordipro selon l’art. 5.
@@ -458,18 +476,47 @@ Obligation de proposer les données aux Archives fédérales
 Avant de les détruire, le protocole et la mission proposent aux Archives fédérales les
 données personnelles qu’ils ont traitées.
 
-Section 5
+6
+
+Système d'information Ordipro du DFAE
+
+Section 518
+
+Dispositions finales
+
+Art. 17a
+
+Dispositions transitoires relatives à la modification
+du 21 novembre 2007
+
+235.21
+
+Le numéro d’assuré AVS des personnes déjà enregistrées dans Ordipro à la date de
+la première attribution globale et de la communication du numéro d’assuré AVS est
+saisi. La procédure est réglée par les art. 133bis et 134quater du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants19.
+
+Section 620
 
 Entrée en vigueur
 
 Art. 18
 La présente ordonnance entre en vigueur le 1er juillet 2004.
 
-6
+18
+19
+20
 
-Système d'information Ordipro du DFAE
+Introduite par le ch. 3 de l’annexe à l’O du 21 nov. 2007 sur l’harmonisation de registres,
+en vigueur depuis le 1er janv. 2008 (RS 431.021).
+RS 831.101
+Anciennement section 5.
+
+7
 
 235.21
+
+Protection des données
+
 Annexe 1
 (art. 2, al. 1)
 
@@ -505,11 +552,11 @@ Accord du 11 juin 1955 entre le Conseil fédéral suisse et l’Organisation eur
 pour la recherche nucléaire pour déterminer le statut juridique de cette organisation
 en Suisse (RS 0.192.122.42);
 
-7
+8
+
+Système d'information Ordipro du DFAE
 
 235.21
-
-Protection des données
 
 Accord du 19 mars 1993 entre le Conseil fédéral suisse et le Comité international de
 la Croix-Rouge en vue de déterminer le statut juridique du Comité en Suisse
@@ -538,27 +585,22 @@ Accord du 10 février 1987 entre le Conseil fédéral suisse et la Banque des r�
 Accord du 20 mars 1997 entre la Confédération suisse et le Centre Sud en vue de
 déterminer le statut juridique du Centre en Suisse (RS 0.192.122.972.11).
 
-8
-
-Système d'information Ordipro du DFAE
+9
 
 235.21
-Annexe 25
+
+Protection des données
+
+Annexe 221
 (art. 5, al. 4)
 
 Matrice d’accès
 
-5
+21
+
+10
 
 Le texte de cette annexe n’est pas publié dans le Recueil officiel des lois fédérales et le
 Recueil systématique du droit fédéral. Des tirés à part peuvent être obtenus auprès de la
 Mission permanente de la Suisse auprès de l’Office des Nations Unies et des autres
 organisations internationales à Genève, Case postale 194, 1211 Genève 20.
-
-9
-
-235.21
-
-10
-
-Protection des données

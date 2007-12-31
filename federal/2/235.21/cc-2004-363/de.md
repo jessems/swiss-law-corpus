@@ -4,8 +4,8 @@ sr: "235.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/363"
 title: "Verordnung vom 7. Juni 2004 über das Informationssystem Ordipro des Eidgenössischen Departements für auswärtige Angelegenheiten (Ordipro-Verordnung)"
 lang: "de"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/363/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-363-20040701-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/363/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-363-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Angelegenheiten
 235.21
 
 (Ordipro-Verordnung)
-vom 7. Juni 2004 (Stand am 22. Juni 2004)
+vom 7. Juni 2004 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 6 des Bundesgesetzes vom 24. März 20001 über die
@@ -33,54 +33,9 @@ Gegenstand
 1 Diese Verordnung regelt den Betrieb des Informationssystems Ordipro (Ordipro)
 
 des Eidgenössischen Departements für auswärtige Angelegenheiten (Departement).
-2 Im Ordipro werden die Daten bearbeitet:
+2 Im Ordipro werden die Daten der begünstigten Personen nach Artikel 2 Absatz 2
 
-a.
-
-der Mitglieder der diplomatischen und konsularischen Vertretungen in der
-Schweiz sowie der Personen, die zu ihrer Begleitung in die Schweiz ermächtigt sind;
-
-b.
-
-der Mitglieder der ständigen Missionen bei den internationalen Organisationen in der Schweiz;
-
-c.
-
-der Mitglieder der ständigen Delegationen der internationalen Organisationen bei den internationalen Organisationen in der Schweiz;
-
-d.
-
-der Mitglieder der ständigen Vertretungen bei der Abrüstungskonferenz in
-der Schweiz;
-
-e.
-
-der Mitglieder der Beobachterbüros und der ihnen gleichgestellten Organisationen in der Schweiz;
-
-f.
-
-der Mitglieder der Sondermissionen in der Schweiz;
-
-g.
-
-der Personen, die von den internationalen Organisationen in der Schweiz
-beschäftigt werden;
-
-h.
-
-der Personen, die zur Begleitung der Personen nach den Buchstaben b–g in
-der Schweiz ermächtigt sind.
-
-AS 2004 2951
-1
-SR 235.2
-
-1
-
-235.21
-
-Datenschutz
-
+des Gaststaatgesetzes vom 22. Juni 20072 bearbeitet.3
 Art. 2
 
 Zweck und Inhalt des Informationssystems
@@ -90,8 +45,8 @@ Zweck und Inhalt des Informationssystems
 Departementes zuständigen Behörde (Protokoll) und der ständigen Mission der
 Schweiz beim Büro der Vereinten Nationen und bei den anderen internationalen
 Organisationen in Genf (Mission) gemäss dem Wiener Übereinkommen vom
-18. April 19612 über die diplomatischen Beziehungen, dem Wiener Übereinkommen
-vom 24. April 19633 über die konsularischen Beziehungen sowie den Sitzabkommen
+18. April 19614 über die diplomatischen Beziehungen, dem Wiener Übereinkommen
+vom 24. April 19635 über die konsularischen Beziehungen sowie den Sitzabkommen
 gemäss Anhang 1. Es dient insbesondere:
 a.
 
@@ -101,6 +56,25 @@ Aufenthalts der erfassten Personen;
 b.
 
 der Ausstellung und Verwaltung der verschiedenen Kategorien von Legitimationskarten.
+
+AS 2004 2951
+1
+SR 235.2
+2
+SR 192.12
+3
+Fassung gemäss Anhang Ziff. 2 der Gaststaatverordnung vom 7. Dez. 2007
+(SR 192.121).
+4
+SR 0.191.01
+5
+SR 0.191.02
+
+1
+
+235.21
+
+Datenschutz
 
 2 Es umfasst die Datensammlungen des Protokolls und der Mission.
 3 Das Departement ist ermächtigt, Anhang 1 nachzuführen.
@@ -146,8 +120,7 @@ Titel und Funktion;
 
 i.
 
-Arbeitgeber (Vertretung, internationale Organisation, allfälliger weiterer
-Arbeitgeber);
+Arbeitgeber (Vertretung, internationale Organisation, allfälliger weiterer Arbeitgeber);
 
 j.
 
@@ -162,18 +135,12 @@ l.
 Nachfolger von (Name der ersetzten Person);
 
 m. Datum Ankunft/Abreise;
-n.
-2
-3
 
 2
+
+n.
 
 Datum Arbeitsaufnahme;
-
-SR 0.191.01
-SR 0.191.02
-
-Ordipro-Verordnung
 
 o.
 
@@ -182,8 +149,6 @@ Art der Arbeitsbewilligung in der Schweiz;
 p.
 
 Legitimationskartendaten;
-
-235.21
 
 q.
 
@@ -203,16 +168,31 @@ Schulden;
 
 u.
 
-Streitfälle, Straf-, Zivil- und Verwaltungsverfahren.
+Streitfälle, Straf-, Zivil- und Verwaltungsverfahren;
 
+Ordipro-Verordnung
+
+235.21
+
+v.6 Versichertennummer im Sinne von Artikel 50c des Bundesgesetzes vom
+20. Dezember 19467 über die Alters- und Hinterlassenenversicherung
+(AHV-Nummer);
+w.8 Geburtsort.
+Art. 3a9
+
+Laufende Erfassung der AHV-Versichertennummer
+
+Werden im Ordipro Personen mit Wohnsitz in der Schweiz neu erfasst, die noch
+keine AHV-Versichertennummer haben, so verlangen die zuständigen Stellen nach
+Artikel 4 die Zuweisung und Bekanntgabe der AHV-Versichertennummer von der
+Zentralen Ausgleichsstelle (ZAS). Das Verfahren richtet sich nach den Artikeln 133bis und 134quater der Verordnung vom 31. Oktober 194710 über die Altersund Hinterlassenenversicherung.
 Art. 4
 
 Bearbeitung der Personendaten
 
-1 Die Daten der Personen nach Artikel 1 Absatz 2 Buchstabe a werden vom Proto-
+1 Die Daten der Personen nach Artikel 1 Absatz 2 werden vom Protokoll und von
 
-koll, diejenigen der Personen nach Artikel 1 Absatz 2 Buchstaben b–h von der
-Mission beschafft und bearbeitet.
+der Mission beschafft und bearbeitet.11
 2 Behörden der Eidgenössischen Zollverwaltung bearbeiten in Ordipro zur Erfüllung
 
 ihrer gesetzlichen Aufgaben Daten über die Personen nach Artikel 1 Absatz 2. Sie
@@ -238,10 +218,16 @@ Grenze;
 
 d.
 
-die internationalen Organisationen in der Schweiz auf die Daten der von
-ihnen beschäftigten Personen sowie deren Begleitpersonen.
+die internationalen Organisationen in der Schweiz auf die Daten der von ihnen beschäftigten Personen sowie deren Begleitpersonen.
 
 2 Ausschliesslich zur Identitätsabklärung sind zugriffsberechtigt:
+
+6
+7
+8
+9
+10
+11
 
 a.
 
@@ -251,34 +237,47 @@ b.
 
 die von den Kantonen und Gemeinden bezeichneten Polizeistellen;
 
+Eingefügt durch Anhang Ziff. 2 der Gaststaatverordnung vom 7. Dez. 2007
+(SR 192.121).
+SR 831.10
+Eingefügt durch Anhang Ziff. 2 der Gaststaatverordnung vom 7. Dez. 2007
+(SR 192.121).
+Eingefügt durch Anhang Ziff. 3 der Registerharmonisierungsverordnung vom
+21. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 431.021).
+SR 831.101
+Fassung gemäss Anhang Ziff. 2 der Gaststaatverordnung vom 7. Dez. 2007
+(SR 192.121).
+
+3
+
+235.21
+
+Datenschutz
+
 c.
 
 das Bundesamt für Polizei (fedpol);
 
 d.
 
-das Bundesamt für Zuwanderung, Integration und Auswanderung (IMES);
+das Bundesamt für Migration (BFM)12;
 
 e.
 
-die Eidgenösschische Zollverwaltung (EZV);
+die Eidgenössische Zollverwaltung (EZV);
 
 f.
 
-die kantonale Ausgleichskasse Genf.
+die kantonale Ausgleichskasse Genf;
 
+g.13 die Ausgleichskasse Bern.
 3 Die Motorfahrzeugkontrollen/Strassenverkehrsämter der Kantone sind ausschliess-
 
 lich zur Kontrolle der Fahrzeuge und zur Identitätsabklärung der Fahrzeugführer und
 Fahrzeugführerinnen zugriffsberechtigt.
 4 Der Umfang des Zugriffs der berechtigten Behörden ist in Anhang 2 geregelt.
 
-3
-
-235.21
 Art. 6
-
-Datenschutz
 
 Erteilung der individuellen Zugriffsberechtigung
 
@@ -292,9 +291,17 @@ Regelmässige Bekanntgabe der Daten
 
 Folgenden Behörden und privaten Institutionen werden zur Erfüllung gesetzlicher
 Aufgaben regelmässig Daten bekannt gegeben:
+
+12
+13
+14
+15
+
+4
+
 a.
 
-dem Bundesamt für Flüchtlinge;
+dem BFM14;
 
 b.
 
@@ -302,7 +309,7 @@ den Steuerbehörden des Bundes, der Kantone und der Gemeinden;
 
 c.
 
-dem Bundesamt für Sozialversicherung;
+dem Bundesamt für Sozialversicherung15;
 
 d.
 
@@ -311,8 +318,7 @@ dem Bundesamt für Gesundheit;
 e.
 
 den Erbringern von vergütungsfreien, mehrwertsteuerfreien und zollfreien
-Leistungen gemäss den Sitzabkommen nach Anhang 1 an Personen nach
-Artikel 1 Absatz 2 zur Überprüfung von deren Berechtigung;
+Leistungen gemäss den Sitzabkommen nach Anhang 1 an Personen nach Artikel 1 Absatz 2 zur Überprüfung von deren Berechtigung;
 
 f.
 
@@ -321,8 +327,23 @@ den Statistikämtern des Bundes, der Kantone und der Gemeinden in anonymisierter
 g.
 
 den Behörden für die Wehrpflichtersatzabgabe des Bundes und der Kantone,
-ausschliesslich für die Schweizerbürger im Alter zwischen 20 und 30 Jahren.
+ausschliesslich für die Schweizerbürger im Alter zwischen 20 und 30 Jahren;
 
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Eingefügt durch Anhang Ziff. 2 der Gaststaatverordnung vom 7. Dez. 2007
+(SR 192.121).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+
+Ordipro-Verordnung
+
+235.21
+
+h.16 den für die Führung der Einwohnerregister zuständigen Stellen;
+i.17 der ZAS für die Zuweisung und Bekanntgabe der AHV-Versichertennummer.
 Art. 8
 
 Bekanntgabe der Daten an Personen
@@ -344,12 +365,6 @@ der Daten erfolgt, je nach Zuständigkeit, durch das Protokoll oder die Mission.
 Behörde eine Liste zur Erfüllung ihrer gesetzlichen Aufgabe benötigt und die Bearbeitung der Personendaten mit dem Bearbeitungszweck nach dem Gesetz vereinbar
 ist.
 
-4
-
-Ordipro-Verordnung
-
-235.21
-
 3. Abschnitt: Datenschutz und Datensicherheit
 Art. 10
 
@@ -359,9 +374,9 @@ Auskunftsrecht
 
 Ausweisung ihrer Identität Auskunft über die von ihr erfassten Daten verlangen.
 2 Die Auskunft erfolgt schriftlich und kostenlos.
-3 Die Auskunft kann gemäss Artikel 9 des Bundesgesetzes vom 19. Juni 19924 über
-
+3 Die Auskunft kann gemäss Artikel 9 des Bundesgesetzes vom 19. Juni 199218 über
 den Datenschutz verweigert, eingeschränkt oder aufgeschoben werden.
+
 Art. 11
 
 Berichtigungsrecht
@@ -377,7 +392,22 @@ Personendaten vorschriftsgemäss bearbeitet werden.
 2 Sie vergewissern sich, dass die Personendaten, die sie in das Ordipro eingeben
 
 oder die sie bekannt geben, richtig, vollständig und nachgeführt sind.
+16
+17
+18
+
+Eingefügt durch Anhang Ziff. 3 der Registerharmonisierungsverordnung vom
+21. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 431.021).
+Eingefügt durch Anhang Ziff. 3 der Registerharmonisierungsverordnung vom
+21. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 431.021).
+SR 235.1
+
+5
+
+235.21
 Art. 13
+
+Datenschutz
 
 Datensicherheit
 
@@ -407,17 +437,6 @@ erlassenen Weisungen.
 2 Sie koordinieren ihre Tätigkeiten mit den anderen am Ordipro beteiligten Behör-
 
 den nach Artikel 5.
-
-4
-
-SR 235.1
-
-5
-
-235.21
-
-Datenschutz
-
 3 Sie üben die Aufsicht aus über die Einhaltung des Datenschutzes und der Daten-
 
 sicherheit.
@@ -444,22 +463,48 @@ Buchstaben t und u bestehen.
 4 Der Hersteller der Legitimationskarten vernichtet alle gespeicherten Daten spätes-
 
 tens zehn Tage, nachdem er sie erhalten hat.
+
+6
+
+Ordipro-Verordnung
+
 Art. 17
+
+235.21
 
 Anbietepflicht an das Bundesarchiv
 
 Das Protokoll und die Mission bieten die von ihnen bearbeiteten Personendaten vor
 ihrer Vernichtung dem Bundesarchiv an.
 
-5. Abschnitt: Inkrafttreten
+5. Abschnitt:19 Schlussbestimmungen
+Art. 17a
+
+Übergangsbestimmung zur Änderung vom 21. November 2007
+
+Für die im Zeitpunkt der erstmaligen und umfassenden Zuweisung und Bekanntgabe
+der AHV-Versichertennummer in Ordipro verzeichneten Personen wird die AHVVersichertennummer erfasst. Das Verfahren richtet sich nach den Artikeln 133bis
+und 134quater der Verordnung vom 31. Oktober 194720 über die Alters- und Hinterlassenenversicherung.
+
+6. Abschnitt:21 Inkrafttreten
 Art. 18
 Diese Verordnung tritt am 1. Juli 2004 in Kraft.
 
-6
+19
+20
+21
 
-Ordipro-Verordnung
+Eingefügt durch Anhang Ziff. 3 der Registerharmonisierungsverordnung vom
+21. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 431.021).
+SR 831.101
+Ursprünglich 5. Abschn.
+
+7
 
 235.21
+
+Datenschutz
+
 Anhang 1
 (Art. 2 Abs. 1)
 
@@ -498,11 +543,11 @@ Abkommen vom 11. Juni 1955 zwischen dem Schweizerischen Bundesrat und der
 Europäischen Organisation für Kernphysikalische Forschung zur Festlegung des
 rechtlichen Statuts dieser Organisation in der Schweiz (SR 0.192.122.42);
 
-7
+8
+
+Ordipro-Verordnung
 
 235.21
-
-Datenschutz
 
 Abkommen vom 19. März 1993 zwischen dem Schweizerischen Bundesrat und dem
 Internationalen Komitee vom Roten Kreuz zur Festlegung der rechtlichen Stellung
@@ -539,26 +584,22 @@ Abkommen vom 20. März 1997 zwischen der Schweizerischen Eidgenossenschaft
 und dem Centre Sud zur Festlegung des rechtlichen Statuts des Centre in der
 Schweiz (SR 0.192.122.972.11).
 
-8
-
-Ordipro-Verordnung
-
-235.21
-Anhang 25
-(Art. 5 Abs. 4)
-
-Zugriffsmatrix
-
-5
-
-Der Text dieses Anhanges wird in der Amtlichen und der Systematischen Sammlungen
-des Bundesrechts nicht veröffentlicht. Separatdrucke sind bei der Ständigen Mission der
-Schweiz beim Büro der Vereinten Nationen und den anderen internationalen Organisationen in Genf, Postfach 194, 1211 Genf 20 erhältlich.
-
 9
 
 235.21
 
+Datenschutz
+
+Anhang 222
+(Art. 5 Abs. 4)
+
+Zugriffsmatrix
+
+22
+
 10
 
-Datenschutz
+Der Text dieses Anhanges wird in der Amtlichen und der Systematischen Sammlungen
+des Bundesrechts nicht veröffentlicht. Separatdrucke sind bei der Ständigen Mission
+der Schweiz beim Büro der Vereinten Nationen und den anderen internationalen
+Organisationen in Genf, Postfach 194, 1211 Genf 20 erhältlich.

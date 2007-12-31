@@ -4,8 +4,8 @@ sr: "235.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/363"
 title: "Ordinanza del 7 giugno 2004 sul sistema di informazione Ordipro del Dipartimento federale degli affari esteri (Ordinanza Ordipro)"
 lang: "it"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/363/20040701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-363-20040701-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/363/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-363-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ del Dipartimento federale degli affari esteri
 235.21
 
 (Ordinanza Ordipro)
-del 7 giugno 2004 (Stato 22 giugno 2004)
+del 7 giugno 2004 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 6 della legge federale del 24 marzo 20001 sul trattamento di dati
@@ -31,55 +31,9 @@ Oggetto
 1 La presente ordinanza disciplina il funzionamento del sistema di informazione
 
 Ordipro (Ordipro) del Dipartimento federale degli affari esteri (Dipartimento).
-2 Ordipro serve al trattamento dei dati:
+2 Ordipro serve al trattamento dei dati concernenti le persone beneficiarie di cui
 
-a.
-
-dei membri delle rappresentanze diplomatiche e consolari in Svizzera e delle
-persone autorizzate ad accompagnarli in Svizzera;
-
-b.
-
-dei membri delle missioni permanenti presso le organizzazioni internazionali
-in Svizzera;
-
-c.
-
-dei membri delle delegazioni permanenti di organizzazioni internazionali
-presso le organizzazioni internazionali in Svizzera;
-
-d.
-
-dei membri delle rappresentanze permanenti presso la Conferenza sul disarmo in Svizzera;
-
-e.
-
-dei membri degli uffici di osservatori e delle organizzazioni loro equiparate
-in Svizzera;
-
-f.
-
-dei membri delle missioni speciali in Svizzera;
-
-g.
-
-delle persone che lavorano per le organizzazioni internazionali in Svizzera; e
-
-h.
-
-delle persone autorizzate ad accompagnare in Svizzera le persone di cui alle
-lettere b–g.
-
-RU 2004 2951
-1
-RS 235.2
-
-1
-
-235.21
-
-Protezione dei dati
-
+all’articolo 2 capoverso 2 della legge del 22 giugno 20072 sullo Stato ospite.3
 Art. 2
 
 Scopo e contenuto del sistema di informazione
@@ -88,8 +42,8 @@ Scopo e contenuto del sistema di informazione
 
 collo presso il Dipartimento (Protocollo) e della Missione permanente della Svizzera
 presso l’Ufficio delle Nazioni Unite e presso le altre organizzazioni internazionali a
-Ginevra (Missione) conformemente alla Convenzione di Vienna del 18 aprile 19612
-sulle relazioni diplomatiche, alla Convenzione di Vienna del 24 aprile 19633 sulle
+Ginevra (Missione) conformemente alla Convenzione di Vienna del 18 aprile 19614
+sulle relazioni diplomatiche, alla Convenzione di Vienna del 24 aprile 19635 sulle
 relazioni consolari e agli accordi di sede ai sensi dell’allegato 1. Segnatamente,
 serve:
 a.
@@ -102,6 +56,24 @@ al rilascio e alla gestione delle diverse categorie di carte di legittimazione.
 
 2 Comprende le collezioni di dati del Protocollo e della Missione.
 3 Il DFAE è autorizzato ad aggiornare l’allegato 1.
+
+RU 2004 2951
+1
+RS 235.2
+2
+RS 192.12
+3
+Nuovo testo giusta il n. 6 dell’all. all’O del 7 dic. 2007 sullo Stato ospite (RS 192.121).
+4
+RS 0.191.01
+5
+RS 0.191.02
+
+1
+
+235.21
+
+Protezione dei dati
 
 Sezione 2: Dati e loro trattamento
 Art. 3
@@ -159,12 +131,6 @@ l.
 successore di (nome della persona sostituita);
 
 m. data di arrivo e di partenza;
-
-2
-3
-
-2
-
 n.
 
 data di entrata in servizio;
@@ -173,11 +139,6 @@ o.
 
 tipo di permesso di lavoro in Svizzera;
 
-RS 0.191.01
-RS 0.191.02
-
-Sistema d'informazione Ordipro del DFAE
-
 p.
 
 dati della carta di legittimazione;
@@ -185,8 +146,6 @@ dati della carta di legittimazione;
 q.
 
 targa e attribuzione;
-
-235.21
 
 r.
 
@@ -202,16 +161,41 @@ debiti;
 
 u.
 
-controversie, procedure penali, civili e amministrative.
+controversie, procedure penali, civili e amministrative;
 
+v.6 numero d’assicurato di cui all’articolo 50c della legge federale del 20 dicembre 19467 sull’assicurazione per la vecchiaia e per i superstiti (numero
+d’assicurato AVS);
+w.8 luogo di nascita.
+
+6
+7
+8
+
+2
+
+Introdotta dal n. 6 dell’all. all’O del 7 dic. 2007 sullo Stato ospite (RS 192.121).
+RS 831.10
+Introdotta dal n. 6 dell’all. all’O del 7 dic. 2007 sullo Stato ospite (RS 192.121).
+
+Sistema d'informazione Ordipro del DFAE
+
+Art. 3a9
+
+235.21
+
+Registrazione corrente del numero d’assicurato AVS
+
+In caso d’iscrizione in Ordipro di persone domiciliate in Svizzera a cui non è ancora
+stato assegnato un numero d’assicurato AVS, i servizi competenti di cui all’articolo 4 devono richiedere l’attribuzione e la comunicazione del numero d’assicurato
+AVS presso l’Ufficio centrale di compensazione (UCC). La procedura è disciplinata
+dagli articoli 133bis e 134quater dell’ordinanza del 31 ottobre 194710 sull’assicurazione per la vecchiaia e per i superstiti.
 Art. 4
 
 Trattamento dei dati personali
 
-1 I dati delle persone di cui all’articolo 1 capoverso 2 lettera a sono raccolti e trattati
+1 I dati delle persone di cui all’articolo 1 capoverso 2 sono raccolti e trattati dal
 
-dal Protocollo, quelli delle persone di cui all’articolo 1 capoverso 2 lettere da b ad h
-dalla Missione.
+Protocollo e dalla Missione.11
 2 Per adempiere i compiti legali, gli enti dell’Amministrazione federale delle dogane
 elaborano in Ordipro dati sulle persone di cui all’articolo 1 capoverso 2. Per quel che
 riguarda questo trattamento di dati, essi sono responsabili del rispetto delle disposizioni legali sulla protezione dei dati.
@@ -256,8 +240,7 @@ l’Ufficio federale di polizia (fedpol);
 
 d.
 
-l’Ufficio federale dell’immigrazione, dell’integrazione e dell’emigrazione
-(IMES);
+Ufficio federale della migrazione (UFM)12
 
 e.
 
@@ -265,7 +248,29 @@ l’Amministrazione federale delle dogane (AFD);
 
 f.
 
-la cassa cantonale di compensazione di Ginevra.
+la cassa cantonale di compensazione di Ginevra;
+
+g.13 la cassa di compensazione di Berna.
+
+9
+10
+11
+12
+13
+
+Introdotto dal n. 3 dell’all. all’O del 21 nov. 2007 sull’armonizzazione dei registri, in
+vigore dal 1° gen. 2008 (RS 431.021).
+RS 831.101
+Nuovo testo giusta il n. 6 dell’all. all’O del 7 dic. 2007 sullo Stato ospite (RS 192.121).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+Introdotta dal n. 6 dell’all. all’O del 7 dic. 2007 sullo Stato ospite (RS 192.121).
+
+3
+
+235.21
+
+Protezione dei dati
 
 3 Gli uffici cantonali per i controlli ai veicoli e la circolazione stradale sono autoriz-
 
@@ -273,12 +278,7 @@ zati ad accedere ai dati esclusivamente per il controllo dei veicoli e per chiar
 sull’identità dei conducenti.
 4 L’entità dell’accesso degli enti autorizzati è definita nell’allegato 2.
 
-3
-
-235.21
 Art. 6
-
-Protezione dei dati
 
 Concessione dell’autorizzazione individuale di accesso
 
@@ -294,7 +294,7 @@ I dati sono comunicati ad intervalli regolari agli enti ed agli istituti privati
 qui di seguito per lo svolgimento dei compiti affidati loro per legge:
 a.
 
-all’Ufficio federale dei rifugiati;
+UFM14;
 
 b.
 
@@ -322,15 +322,36 @@ forma anonimizzata;
 g.
 
 alle autorità per la tassa d’esenzione dall’obbligo militare della Confederazione e dei Cantoni, esclusivamente per quel che riguarda i cittadini svizzeri
-tra i 20 ed i 30 anni.
+tra i 20 ed i 30 anni;
 
+h.15 ai servizi competenti per la tenuta dei registri degli abitanti;
+i.16 all’UCC per l’attribuzione e la comunicazione del numero d’assicurato
+AVS.
 Art. 8
 
 Comunicazione dei dati a persone
 
 Alle persone giuridiche o fisiche che dimostrano un’esigenza particolare possono
 essere comunicati i dati di cui all’articolo 3 lettere a–i, m–q ed s.
+
+14
+15
+16
+
+4
+
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+Introdotta dal n. 3 dell’all. all’O del 21 nov. 2007 sull’armonizzazione dei registri, in
+vigore dal 1° gen. 2008 (RS 431.021).
+Introdotta dal n. 3 dell’all. all’O del 21 nov. 2007 sull’armonizzazione dei registri, in
+vigore dal 1° gen. 2008 (RS 431.021).
+
+Sistema d'informazione Ordipro del DFAE
+
 Art. 9
+
+235.21
 
 Comunicazione dei dati nel quadro dell’assistenza amministrativa
 
@@ -343,12 +364,6 @@ Protocollo o dalla Missione, a seconda della competenza.
 ne ha bisogno per svolgere le mansioni affidategli per legge e se il trattamento dei
 dati personali concorda con lo scopo del trattamento ai sensi della legge.
 
-4
-
-Sistema d'informazione Ordipro del DFAE
-
-235.21
-
 Sezione 3: Protezione e sicurezza dei dati
 Art. 10
 
@@ -358,7 +373,7 @@ Diritto di ricevere informazioni
 
 servizi competenti di cui all’articolo 4 informazioni sui dati raccolti che la concernono.
 2 Le informazioni sono rilasciate per scritto e sono gratuite.
-3 Ai sensi dell’articolo 9 della legge federale del 19 giugno 19924 sulla protezione
+3 Ai sensi dell’articolo 9 della legge federale del 19 giugno 199217 sulla protezione
 dei dati, le informazioni possono essere rifiutate, limitate o differite.
 
 Art. 11
@@ -390,7 +405,17 @@ conformemente alle disposizioni relative al diritto sulla protezione dei dati,.
 3 Ogni trattamento di dati deve essere protetto con profili personali degli utenti e con
 
 parole di identificazione.
+
+17
+
+RS 235.1
+
+5
+
+235.21
 Art. 14
+
+Protezione dei dati
 
 Registrazione degli accessi
 
@@ -406,17 +431,6 @@ in Ordipro ai sensi della presente ordinanza e delle istruzioni che ne discendon
 
 sensi dell’articolo 5.
 3 Esercitano la vigilanza sul rispetto della protezione e della sicurezza dei dati.
-
-4
-
-RS 235.1
-
-5
-
-235.21
-
-Protezione dei dati
-
 4 Vigilanza il produttore delle carte di legittimazione per quel che riguarda il rispetto
 
 delle norme di protezione dei dati e la cancellazione elettronica tempestiva dei dati
@@ -446,15 +460,45 @@ Obbligo di proporre i dati all’Archivio federale
 Prima di distruggerli, il Protocollo e la Missione propongono i dati personali che
 hanno trattato all’Archivio federale.
 
-Sezione 5: Entrata in vigore
-Art. 18
-La presente ordinanza entra in vigore il 1° luglio 2004.
+Sezione 5:18 Disposizioni finali
+Art. 17a
+
+Disposizioni transitorie concernenti la modifica del 21 novembre
+2007
+
+Il numero d’assicurato AVS delle persone già iscritte in Ordipro al momento della
+prima attribuzione e comunicazione completa del numero d’assicurato AVS viene
+
+18
 
 6
+
+Introdotta dal n. 3 dell’all. all’O del 21 nov. 2007 sull’armonizzazione dei registri, in
+vigore dal 1° gen. 2008 (RS 431.021).
 
 Sistema d'informazione Ordipro del DFAE
 
 235.21
+
+registrato. La procedura è disciplinata dagli articoli 133bis e 134quater dell’ordinanza
+del 31 ottobre 194719 sull’assicurazione per la vecchiaia e per i superstiti.
+
+Sezione 6: 20 Entrata in vigore
+Art. 18
+La presente ordinanza entra in vigore il 1° luglio 2004.
+
+19
+20
+
+RS 831.101
+Originaria Sezione 5.
+
+7
+
+235.21
+
+Protezione dei dati
+
 Allegato 1
 (art. 2 cpv. 1)
 
@@ -480,18 +524,18 @@ Accordo del 28 settembre 1971 tra il Consiglio federale svizzero e l’Unione in
 Accordo del 9 dicembre 1970 tra il Consiglio federale svizzero e l’Organizzazione
 mondiale della proprietà intellettuale per determinare lo statuto giuridico di questa
 organizzazione in Svizzera (RS 0.192.122.23);
-Accordo del 17 novembre 1983 tra il Consiglio federale svizzero e l’Unione internazionale per la protezione delle novità vegetali per determinare lo statuto giuridico in
-Svizzera (RS 0.192.122.25);
+Accordo del 17 novembre 1983 tra il Consiglio federale svizzero e l’Unione internazionale per la protezione delle novità vegetali per determinare lo statuto giuridico
+in Svizzera (RS 0.192.122.25);
 Accordo del 15 novembre 1946 concernente lo statuto giuridico in Svizzera
 dell’Ufficio internazionale di educazione (con Proc. verb.) (RS 0.192.122.41);
 Accordo dell’11 giugno 1955 tra il Consiglio federale svizzero e l’Organizzazione
 europea per le ricerche nucleari per determinare lo statuto giuridico di questa organizzazione in Svizzera (RS 0.192.122.42);
 
-7
+8
+
+Sistema d'informazione Ordipro del DFAE
 
 235.21
-
-Protezione dei dati
 
 Accordo del 19 marzo 1993 tra il Consiglio federale svizzero e il Comitato internazionale della Croce Rossa per determinare lo Statuto giuridico del Comitato in
 Svizzera (RS 0.192.122.50);
@@ -506,15 +550,16 @@ mondiale del commercio per determinare lo statuto giuridico dell’Organizzazion
 Svizzera (RS 0.192.122.632);
 Accordo del 10 agosto 1961 tra il Consiglio federale svizzero e l’Associazione
 europea di libero scambio per determinare lo statuto giuridico di questa Associazione in Svizzera (RS 0.192.122.632.3);
-Accordo del 18 maggio 1987 tra il Consiglio federale svizzero e l’Ufficio internazionale dei tessili e dell’abbigliamento per determinare lo statuto giuridico in Svizzera (RS 0.192.122.632.5);
+Accordo del 18 maggio 1987 tra il Consiglio federale svizzero e l’Ufficio internazionale dei tessili e dell’abbigliamento per determinare lo statuto giuridico in
+Svizzera (RS 0.192.122.632.5);
 Accordo del 10 febbraio 1988 tra il Consiglio federale svizzero e l’Organizzazione
 intergovernativa per i trasporti internazionali per ferrovia (OTIF) per determinare lo
 statuto giuridico di questa organizzazione in Svizzera (RS 0.192.122.742);
 Accordo del 9 dicembre 1976 tra il Consiglio federale svizzero e l’Associazione dei
 Paesi Esportatori di Minerali di Ferro per determinare lo statuto giuridico di questa
 associazione in Svizzera (RS 0.192.122.931);
-Scambio di lettere del 7 aprile/3 maggio 1954 concernente lo statuto giuridico
-in Svizzera del Comitato intergovernativo per le migrazioni europee
+Scambio di lettere del 7 aprile/3 maggio 1954 concernente lo statuto giuridico in
+Svizzera del Comitato intergovernativo per le migrazioni europee
 (RS 0.192.122.935);
 Accordo del 10 febbraio 1987 tra il Consiglio federale svizzero e la Banca dei
 Regolamenti Internazionali al fine di determinare lo status giuridico della Banca in
@@ -522,27 +567,22 @@ Svizzera (RS 0.192.122.971.3);
 Accordo del 20 marzo 1997 fra il Consiglio federale svizzero e il Centro Sud inteso
 a determinare lo statuto giuridico del Centro in Svizzera (RS 0.192.122.972.11).
 
-8
-
-Sistema d'informazione Ordipro del DFAE
+9
 
 235.21
-Allegato 25
+
+Protezione dei dati
+
+Allegato 221
 (art. 5 cpv. 4)
 
 Matrice di accesso
 
-5
+21
+
+10
 
 Il testo dell’all. 2 non è pubblicato né nella RU né nella RS. Se ne possono ordinare
 estratti alla Missione permanente della Svizzera presso l’Ufficio delle Nazioni Unite e
 presso le altre organizzazioni internazionali a Ginevra, casella postale 194,
 1211 Ginevra 20.
-
-9
-
-235.21
-
-10
-
-Protezione dei dati
