@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "711.611.4"
 title: "Richtwerte für Abstellplätze für Motorfahrzeuge (§ 42) (Anhang IV)"
 lang: "de"
-version: "1979-07-01"
-source: "https://www.lexfind.ch/tolv/78629/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/78630/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15786"
 format: "pdf"
 ---
@@ -12,80 +12,172 @@ format: "pdf"
 711.611.4
 Richtwerte für Abstellplätze für
 Motorfahrzeuge (§ 42)
-(Anhang IV)
-1 Abstellplatz ist erforderlich
-für je
+(Anhang IV) (Stand 1. Januar 2008)
+Parkfelder
+Angebot
+Personal Besucher,
+Kunden
+
+Art der Nutzung
+
+Bezugseinheit
+(Bruttogeschossfläche BGF)
+
+Einfamilien- und Mehrfamilienhäuser
+
+Pro 100 m2 BGF
+oder pro Wohnung
 2
-
-Bemerkungen
-
-Einfamilien- und
-Mehrfamilienhäuser
-
-100 m Bruttogeschossfläche
-oder 1 Wohnung
-
-Alterssiedlung
-
-2 Wohnungen
-
-Industrie- und Gewerbebauten
-
-Beschäftigte: 2,5 Arbeitsplätze
-Besucher:
-7-8 Arbeitsplätze
-
-Firmenbusse
-berücksichtigen
-
-Dienstleistungsbetriebe, öffentliche
-und private Verwaltung, Post, Banken,
-Arzt, Coiffeur
-
-Beschäftigte: 2,5 Arbeitsplätze
-Besucher:
-4 Arbeitsplätze
-
-1 Arbeitsplatz
-entspricht etwa
+Pro 100 m BGF
 2
-25 m Bruttogeschossfläche
+Pro 100 m BGF
 
+1,0
+
+0,1
+
+1,0
+0,1
+
+0,2
+0,01
+
+Pro 100 m2 BGF
+
+2,0
+
+1,0
+
+Pro 100 m BGF
+
+2,0
+
+0,5
+
+Pro 100 m2 VF
+(Verkaufsfläche)
+
+2,0
+
+8,0
+
+1,5
+
+3,5
+
+Industrie, Gewerbe
+Lagerräume, Lagerplätze
+Dienstleistungsbetriebe
+Kundenintensive Dienstleistungsbetriebe
+z.B.
+Bank
+Post
+Öffentliche Verw. mit Schalterbetrieb
+Reisebüro
+Arzt, Zahnarzt
+Therapie
+Kopierzentrale
+Chemische Reinigung
+Coiffeur
+usw.
+Übrige Dienstleistungsbetriebe z.B.
+Öffentliche Verw. ohne Schalterbetrieb
+Ingenieur-, Architekturbüro
+Anwaltskanzlei
+Versicherung, Krankenkasse
+Verwaltung von Industriebetrieben
+Treuhandbüro
+Labors
+Speditionsbetrieb
+usw.
 Verkaufsgeschäfte
+Kundenintensive Verkaufsgeschäfte z.B.
+Lebensmittel
+Apotheke, Drogerie
+Warenhaus
+Kiosk
+Übrige Verkaufsgeschäfte z.B.
+Papeterie
+Buchhandlung
+Haushaltsgeschäft, Eisenwaren
+Uhren, Schmuck
+Möbel
+Fachmärkte
 
-Beschäftigte: 2,5 Arbeitsplätze
-Besucher:
-1,2 Arbeitsplätze
-
-1 Arbeitsplatz
-entspricht etwa
 2
-25 m Nettoladenfläche
 
-Restaurant, Café, Bar
+2
 
-3 Sitzplätze
-
-Hotel, Motel
-
-2 Betten
-
-Unterhaltungsstätten 5 Sitzplätze
-(Theater, Konzertsaal,
-Kino, Versammlungssaal)
-Schulen, Spitäler,
-Kirchen, Sportanlagen, Stadien , Einkaufszentren, Supermärkte, Bahnstationen u. a.
-
-Bei fest vermieteten Abstellplätzen zusätzlich
-10% Besucherparkplätze
-
-Mehrfachnutzung
-anstreben
-
-siehe SNV Norm Nr. 640 601
-
-Ergänzend ist die SNV Norm Nr. 640 601, erhältlich bei der Vereinigung
-Schweizerischer Strassenfachmänner (VSS), Seefeldstrasse 9, 8008 Zürich,
-heranzuziehen.
+Pro 100 m VF
 
 1
+
+711.611.4
+
+Art der Nutzung
+
+Gastbetriebe
+Hotel
+Jugendherberge
+Restaurant, Café, Bar
+Kleinspital, Klinik
+Alters- und Pflegeheim, Sanatorium
+Unterhaltung, Kultur, Religion
+Kino
+Theater, Oper, Konzertsaal
+Museum, Ausstellungsraum, Galerie
+Bibliothek
+Diskothek
+
+Kirche, Moschee, Synagoge
+Friedhof
+
+Schulen, Spitäler, Kirchen, Sportanlagen,
+Stadien Einkaufszentren, Supermärkte,
+Bahnhofstationen u.a.
+
+2
+
+Bezugseinheit
+(Bruttogeschossfläche BGF)
+
+Pro Bett
+Pro Bett
+Pro Sitzplatz
+Pro Bett
+Pro Bett
+Pro Sitzplatz
+Pro Sitzplatz
+Pro 100 m2 Fläche
+Pro 100 m2 Fläche
+Pro Sitzplatz bzw.
+pro 100 m2 Tanzfläche
+Pro Besucherparkplatz
+Pro 100 m2 Fläche
+
+Parkfelder
+Angebot
+Personal Besucher,
+Kunden
+
+0,5
+0,1
+0,2
+1,0
+0,5
+
+0,5
+0,3
+0,2
+0,2
+1,0
+1,0
+0,3
+0,1
+0,1
+
+Siehe SN 640281 «Parkieren, Angebot an
+Parkfeldern für Personenwagen» erhältlich
+beim Schweizerischen Verband der Strassenund Verkehrsfachleute VSS, Seefeldstrasse 9,
+8008 Zürich. In der Norm sind weitere Details
+geregelt.
