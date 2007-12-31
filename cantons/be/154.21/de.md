@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "de"
-version: "2007-11-01"
-source: "https://www.lexfind.ch/tolv/124481/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/124497/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -6710,780 +6710,527 @@ erfolgt.
 
 nach Aufwand
 
-Anhang VC [Fassung vom 23. 3. 2005]
-Gebührentarif der Kantonspolizei
+Anhang VC [Fassung vom 17. 10. 2007]
+Gebührentarif Kantonspolizei (Kapo)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch
-Multiplikation des in Artikel 4 vom allgemeinen Teil angegebenen Wertes. Für Gebühren nach Zeitaufwand
-ist Artikel 8 des allgemeinen Teils anzuwenden.
+Multiplikation des in Artikel 4, Absatz 2, vom allgemeinen Teil angegebenen Wertes. Für Gebühren nach
+Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
 1.
 
-Polizeikosten in Strafsachen
+Arbeitsleistungen von
+Mitarbeitenden
 
 1.1
 
-Tatbestandsaufnahmen,
-Auswertungen, Gutachten und
-Vorabklärungen in
-Ermittlungsverfahren, pro
-Einsatzstunde (sofern nicht Proforma-Rechnung angezeigt)
-
-nach Zeitaufwand [Fassung
-vom 17. 9. 2003]
-
-1.2
-
-Tests und Messungen
-
-1.2.1
-
-Atemlufttest
-
-25
-
-1.2.2
-
-Urin-Schnelltest D.A.R.T
-
-40
-
-1.2.3
-
-Urin-Schnelltest Triage 8
-
-80
-
-1.2.4
-
-Zuführen von Personen ins IRM
-zwecks Blutentnahme
-
-nach Zeitaufwand [Fassung
-
-1.2.5
-
-Radlastmessungen pro Fahrzeug
-
-15
-
-1.2.6
-
-Grundgebühr für
-15
-Schallpegelmessungen,
-Bremstestgerät,
-Dieselrauchtestgerät,
-Strahlenmessung/Fahrzeugmessung
-usw.
-
-1.3
-
-Bildmaterial
-
-1.3.1
-
-Fotos, lose, pro Stück
-
-10
-
-1.3.2
-
-Radar- und Video-Printfotos
-
-10
-
-1.3.3
-
-a) Radarfotos und b) Fotos
-schwarz/weiss, aufgezogen und
-beschriftet, 13x18 cm, pro Stück
-
-15
-
-1.3.4
-
-Fotos von Spezialdiensten,
-aufgezogen, beschriftet, pro Stück
-
-20
-
-1.3.5
-
-Videokassette mit
-Aufnahmesequenz
-
-30
-
-1.3.6
-
-Vidista-Auswertung, pro Auswertung 40
-
-1.4
-
-Planmaterial
-
-1.4.1
-
-Skizzen
-
-25
-
-1.4.2
-
-Pläne von Spezialdiensten (pro A4Format)
-
-80
-
-1.4.3
-
-Map (A4-Kartenausschnitt) mit
-eingezeichneten Unfallpunkten
-
-80
-
-1.5
-
-Unfall-Informationen
-
-1.5.1
-
-Unfall-Kurzinformation (pro
-Papierbogen)
-
-10
-
-1.5.2
-
-Unfall-Volltextinformationen (Pro
-Papierbogen)
-
-25
-
-1.6
-
-Diebesfallen, pauschal
-
-50
-
-1.7
-
-Einsatz von Diensthunden, pauschal 40
-pro Hund
-
-1.8
-
-Gebühren aus den übrigen
-Abschnitten kommen auch bei
-Strafsachen zur Anwendung
-
-2.
-
-Andere Polizeikosten
-
-2.1.1
-
-Bestätigung für Versicherungen
-
-30
-
-2.1.2
-
-Aufnahme von
-Ausweisverlustmeldungen
-
-20
-
-2.2
-
-Gutachten und Beratung in SVGAngelegenheiten, [Fassung vom 17.
+Instruktionen, Vor- und
+Nachbereitungsarbeiten,
+Arbeitsstunden vor Ort
 
 nach Zeitaufwand
 
-9. 2003]
+1.2
 
-vom 17. 9. 2003]
+Tatbestandesaufnahmen,
+Auswertungen, Gutachten und
+Vorabklärungen in
+Ermittlungsverfahren (sofern
+verrechenbar),
+Spezialmessungen
+(Lärmakkustik)
 
-40
+nach Zeitaufwand
+
+1.3
+
+Zuführungen von Personen in
+jegliche Institutionen
+
+nach Zeitaufwand
+
+1.4
+
+Untersuchungen, Gutachten,
+Expertisen in Fachbereichen
+
+nach Zeitaufwand
+
+1.5
+
+Erstellen von Unfallplänen und
+anderen räumlichen Plänen
+
+nach Zeitaufwand
+
+1.6
+
+Arbeiten für Dritte (im
+Auftragsverhältnis)
+
+nach Zeitaufwand
+
+1.7
+
+Über den ordentlichen
+nach Zeitaufwand
+Polizeidienst (Grundversorgung)
+hinausgehender Sicherheitsdienst
+inkl. Pikettstellung bei Anlässen
+und Veranstaltungen, sofern nicht
+anderweitig durch ein anderes
+Gemeinwesen geregelt
+
+1.8
+
+Suchaktionen (einzelfallweise)
+
+2.
+
+Einsatzmittel, Material und
+Gerätschaften
+
+2.1
+
+Einsatzmittel
+
+2.1.1
+
+Allgemeine Einsatzmittel
+
+nach Aufwand
+
+2.1.2
+
+Einsatz von Diensthunden,
+pauschal pro Hund
+
+100
+
+2.1.3
+
+Diebesfallen pauschal
+
+50
+
+2.2
+
+Material
+
+2.2.1
+
+Allgemeines Material
+
+nach Aufwand
+
+2.2.2
+
+Einsatzverbrauchsmaterial
+
+nach Aufwand
+
+2.2.3
+
+Bildmaterial, pro Einzelabgabe
+
+50
+
+2.2.4
+
+Pläne von Spezialdiensten
+
+80
+
+2.2.5
+
+Ausleihgebühr
+Signalisationsmaterial pro Stück
+und Tag
+
+20
 
 2.3
 
-Brennstoffabgabe bei Panne
+Gerätschaften
 
 2.3.1
+
+Pauschale Einsatzgebühr für
+100
+Apparatebenutzungen inkl.
+Unterhalt des Gerätes (zusätzlich
+zu Kostenverrechnung Ziffer 1
+des Tarifs)
+
+2.3.2
+
+Bootskran «MarsUto»
+
+2.3.2.1
+
+pro Bewegung mit oder ohne
+Kreuz und Gurten.
+
+50
+
+2.3.2.2
+
+Stehenlassen eines Boots am
+Kran pro Tag
+
+100
+
+nach Zeitaufwand
+
+2.3.2.3
+
+Stehenlassen eines Boots am
+Kranplatz pro Tag
+
+20
+
+2.3.3
+
+Radblockiersysteme (z.B. Sheriff) 50
+pro Tag
+
+3.
+
+Fahrzeuge und Boote
+
+3.1
+
+Grundgebühren
+
+3.1.1
+
+Grundgebühren Motorräder und
+Personenwagen
+
+3.1.2
+
+Grundgebühren Spezialfahrzeuge 100
+
+3.1.3
+
+Grundgebühren
+Wasserwerferfahrzeug inkl.
+Begleitmannschaft (sofern nicht
+anders geregelt)
+
+3.2
+
+Gebrauchsentschädigungen
+
+3.2.1
+
+Motorräder pro Kilometer
+
+1
+
+3.2.2
+
+Personenwagen pro Kilometer
+
+1.5
+
+3.2.3
+
+Spezialfahrzeuge pro Kilometer
+
+2.5
+
+3.2.4
+
+Betriebsstunden
+Spezialfahrzeuge, wenn keine
+Kilometerentschädigung
+geschuldet ist
+
+70
+
+3.2.5
+
+Wasserwerferfahrzeug inkl.
+Begleitmannschaft pro 24
+Stunden (sofern nicht anders
+geregelt)
+
+10 000
+
+3.3
+
+Boote
+
+3.3.1
+
+Ruderboot pro Stunde
+
+50
+
+3.3.2
+
+Boote mit Aussenbordmotor pro
+Stunde
+
+100
+
+3.3.3
+
+Boote mit Innenbordmotor pro
+Stunde
+
+150
+
+3.3.4
+
+Boote mit mehreren Motoren pro
+Stunde
+
+200
+
+3.4
+
+Abschleppgebühren von
+Fahrzeugen
+
+3.4.1
+
+Bearbeitungsgebühr Polizei
+Motorräder
+
+100
+
+3.4.2
+
+Bearbeitungsgebühr Polizei
+Personenwagen
+
+150
+
+3.4.3
+
+Kosten der polizeifremden
+Abschleppfirma
+
+nach Aufwand
+
+3.5
+
+Abgabe Betriebsstoffe bei Panne
+
+3.5.1
 
 Benzin/5 Liter
 
 20
 
-2.3.2
+3.5.2
 
 Diesel/20 Liter
 
-40
+80
 
-2.4
+3.6
 
-Lärmmessungen
-
-2.4.1
-
-Arbeitsstunde vor Ort
-
-nach Zeitaufwand [Fassung
-vom 17. 9. 2003]
-
-2.4.2
-
-Grundgebühr für einfache
-Messungen mit
-Schallpegelmesser/Industrie- und
-Gewerbelärm
+Einstellgebühren
 
 60
 
-2.4.3
+1000
 
-Grundgebühr für
-Schallpegelmessungen mit
-Aufzeichnungen
-
-90
-
-2.5
-
-ARV-Angelegenheiten
-
-2.5.1
-
-Befreiungsverfügung pro Person
-
-2.5.2
-
-Bewilligung für die Verwendung von 40
-mehreren Diagrammscheiben (Taxi
-ausgenommen)
-
-2.5.3
-
-Expertisen, Untersuchungen und
-zusätzliche Auswertungen,
-
-nach Zeitaufwand [Fassung
-
-2.5.4
-
-Mahnung bei
-Bewilligungserneuerungen
-
-20
-
-2.6
+3.6.1
 
 Einstellgebühr für polizeilich
-sichergestellte Fahrzeuge (ohne
-Fahr- und Motorfahrräder), pro Tag
+sichergestellte Fahrzeuge aller
+Art pro Tag (ab Zeitpunkt der
+Freigabe)
 
 10
 
-2.7
+3.6.2
 
-Einsammeln zurückgelassener
-Fahrzeuge
-
-2.7.1
-
-Fahrräder/Motorfahrräder
-
-10
-
-2.7.2
-
-Motorräder
-
-30
-
-2.7.3
-
-Motorwagen
-
-80
-
-2.8
-
-Organisation, Vorbereitung und
-Begleitung von Spezialtransporten
-inkl. Wartezeit (Toleranz 15 Min.)
-
-nach Zeitaufwand [Fassung
-
-2.9
-
-Apparatebenützung
-(Metallsuchgerät, Notstromaggregat,
-pH-Meter, Messkamera, PCAutograph, KTD- und TZ-Geräte,
-usw.
-
-2.9.1
-
-Arbeitsstunde vor Ort
-
-40
-
-vom 17. 9. 2003]
-
-vom 17. 9. 2003]
-
-nach Zeitaufwand [Fassung
-vom 17. 9. 2003]
-
-2.9.2
-
-ohne Wartungskosten, pauschal
-
-50
-
-2.9.3
-
-mit Wartungskosten, pauschal
-
-100
-
-2.9.4
-
-Signalisationsmaterial; ausgeliehen
-pro Stück + Tag (ohne Transport)
-
-5–20
-
-2.10
-
-Benachrichtigung und Meldungen
-mittels Telekommunikation,
-pauschal
-
-2.10.1
-
-Funk-, Fonie- und Faxmeldung (pro 10
-Seite)
-
-2.10.2
-
-Inland
-
-10
-
-2.10.3
-
-Ausland
+Einstellgebühr für polizeilich
+sichergestellte Schiffe aller Art
+pro Tag (ab Zeitpunkt der
+Freigabe)
 
 20
 
-2.10.4
+4.
 
-Meldung für Radio- und
-Fernsehdurchgabe
+Alarmanlagen und
+Interventionen
 
-15
+4.1
 
-2.10.5
+Jährliche Anschlussgebühr für
+Alarmanlagen gegen Überfall,
+Einbruch und Brand mit direktem
+Polizeianschluss
 
-Telefonauslagen
+4.1.1
 
-Effektive Kosten
+Einbruch-/Überfallalarmsysteme
+(Typ A)
 
-2.11
+600
 
-Über den ordentlichen Polizeidienst nach Zeitaufwand [Fassung
-(Grundversorgung) hinausgehender vom 17. 9. 2003]
-Sicherheitsdienst inkl. Pikettstellung
-bei Anlässen und Veranstaltungen,
+4.1.2
 
-2.12
+Einbruch-/Überfallalarmsysteme
+(Typ B)
 
-Instruktion für Institutionen mit
-kommerzieller Zwecksetzung pro
-Vorbereitungs- und Einsatzstunde
+200
 
-2.13
+4.1.3
 
-Arbeitsunterlagen und
-Instruktionshilfen
-
-2.13.1
-
-Prokifolien (pro Folie)
-
-5
-
-2.13.2
-
-Farblaserkopien, Blatt A4
-
-10
-
-2.13.3
-
-Diskette mit Datenfiles
-
-25
-
-2.13.4
-
-Jahresstatistik (Heft)
-
-30
-
-2.14
-
-Suchaktionen einzelfallweise bis zu
-den effektiven Kosten
-
-80
-
-2.15 [Fassung vom 23. 3. 2005] Alarmanlagen gegen Überfall,
-Einbruch und Brand
-2.15.1
-
-mit direktem Polizeianschluss
-a
-
-Jährliche Anschlussgebühr
-für:
-Einbruch/Überfallalarmsysteme (Typ
-A)
-Einbruch/Überfallalarmsysteme (Typ
-B)
 Brandalarmsysteme (Typ F)
 
-b
+200
+
+4.1.4
 
 Die jährliche Anschlussgebühr
 entfällt bei Alarmanlagen aus
 Objekten, die rein ideellen
-Zwecken dienen (z. B.
-Museen)
-
-c
-
-Einmalige Behandlungs- und
-Aufschaltgebühr, inkl.
-Erstellung des
-Einsatzdispositivs, exkl.
-Brandalarmsysteme (fällig
-zum Zeitpunkt der
-Aufschaltung)
-
-600
-
-200
-
-200
-
-600
-
-2.15.2 [Fassung vom 23. 3.
-2005]
-
-Gebühr für Fehlalarme (exkl.
-Feueralarme) aus Alarmanlagen mit
-und ohne direktem Polizeianschluss,
-wenn dadurch ein Polizeieinsatz
-ausgelöst wurde. Verrechnung ab
-dem 2. Fehlalarm pro Kalenderjahr
-a
-
-bei Alarmanlagen mit
-Polizeianschluss oder
-Alarmanlagen, deren Alarme
-von einer privaten
-Alarmzentrale mittels
-Alarmlink der Kantonspolizei
-übermittelt werden
-
-b
-
-bei Alarmanlagen, deren
-Alarme von einer privaten
-Alarmzentrale telefonisch
-oder auf andere Weise (ohne
-Verwendung des Alarmlinks)
-der Kantonspolizei übermittelt
-werden
-
-c
-
-bei Alarmanlagen, deren
-Alarme direkt telefonisch oder
-auf andere Weise der
-Kantonspolizei übermittelt
-werden (weder
-Polizeianschluss noch
-Alarmübermittlung durch eine
-private Alarmzentrale)
-
-400
-
-450
-
-500
-
-2.15.3 [Aufgehoben am 23. 3.
-2005]
-
-2.16
-
-Gebühr für die Zollkontrolle auf
-Flugplätzen,
-
-nach Zeitaufwand [Fassung
-
-2.17
-
-Dauernde Übernahme
-gemeindepolizeilicher Aufgaben
-
-Effektive Kosten
-
-3.
-
-Kosten für die Verwendung von
-Motorfahrzeugen
-
-3.1.1
-
-Grundgebühr PW
-
-3.1.2
-
-Grundgebühr für Spezialfahrzeuge 100
-(Autotransporter Lastwagen, Cars,
-Luxomobil, Kommandowagen, usw.)
-
-3.1.3
-
-Grundgebühr Transporte (z. B.
-Unfall-, Tiertransporte usw.)
-
-3.2
-
-Kilometerentschädigung
-
-3.2.1
-
-Personenwagen und Motorräder pro 1.5
-km
-
-3.2.2
-
-Spezialfahrzeuge pro km
-
-2.5
-
-3.3.1
-
-Betriebsstunde Luxoaggregat
-
-70
-
-3.3.2
-
-Arbeit von Polizeimitarbeitenden
-
-nach Zeitaufwand [Fassung
-
-vom 17. 9. 2003]
-
-60
-
-100
-
-vom 17. 9. 2003]
-
-4.
-
-Kosten der Seepolizei
-
-4.1
-
-Arbeit von Polizeimitarbeitenden
-
-nach Zeitaufwand [Fassung
-vom 17. 9. 2003]
+Zwecken dienen (z.B.: Museen)
 
 4.2
 
-Materialbenützung je nach Einsatz
-
-50 bis 1000
+Einmalige Behandlungs- und
+Aufschaltgebühr inkl. Erstellung
+des Einsatzdispositives, exkl.
+Brandalarmsysteme
 
 4.3
 
-Materialersatz
-(Verbrauch/Beschädigung)
+Gebühr für Fehlalarme (ohne
+Feueralarme) aus Alarmanlagen
+mit und ohne direkten
+Polizeianschluss, wenn dadurch
+ein Einsatz der Polizei ausgelöst
+worden ist. Verrechnung ab dem
+2. Fehlalarm pro Kalenderjahr
 
-Effektive Kosten
+4.3.1
 
-4.4
+bei Alarmanlagen mit
+400
+Polizeianschluss oder
+Alarmanlagen, deren Alarme von
+einer privaten Alarmzentrale
+mittels Alarmlink der
+Kantonspolizei übermittelt werden
 
-Zentrifugal-Wasserpumpe, pro
-Stunde
+4.3.2
 
-40
+bei Alarmanlagen, deren Alarme 450
+von einer privaten Alarmzentrale
+telefonisch oder auf andere Art
+und Weise (ohne Verwendung
+des Alarmlinks) der
+Kantonspolizei übermittelt werden
 
-4.5
+4.3.3
 
-Tauchereinsätze für Dritte, pro
-Einsatzstunde
-
-100
-
-4.6
-
-Boote
-
-4.6.1
-
-Ruderboote pro Stunde
-
-20
-
-4.6.2
-
-Boote mit Aussenbordmotoren, pro
-Stunde
-
-100
-
-4.6.3
-
-Boote mit Innenbordmotor, pro
-Stunde
-
-120
-
-4.6.4
-
-Boote mit zwei Innenbordmotoren,
-pro Stunde
-
-170
-
-4.7
-
-Bergungskosten bei eingeschalteten 50
-Sturmwarnleuchten pro Ereignis
-zusätzlich
-
-4.8
-
-Lagergebühr für beschlagnahmte
-10
-Boote auf staatseigenem Areal oder
-in staatseigenen Räumen pro Tag
-
-4.9
-
-Bootskran «MarsUto»
-
-4.9.1
-
-pro Bewegung (zeitlicher Aufwand
-50
-max. 30 Min.) mit Kreuz und Gurten
-
-4.9.2
-
-ohne Kreuz und Gurten
-
-40
-
-(Das Überschreiten des erwähnten
-Zeitaufwandes wird mit zusätzlich 30
-Fr. pro weitere 30 Min. verrechnet)
-4.9.3
-
-Stehenlassen eines Bootes am Kran 100
-für Reparaturen und Unterhalt
-(Wasserpauschale inbegriffen), pro
-Tag
-
-4.9.4
-
-Stehenlassen eines Bootes auf dem 20
-Kranplatz mit Transportbock, pro
-Tag
-
-4.9.5
-
-Strombenützung pauschal, pro Tag
-
-4.9.6
-
-Umtriebsentschädigung bei
-50
-Nichtbenützen der Anlage trotz
-vorheriger Reservierung (allfällige
-Abmeldung mindestens 24 Stunden
-vorher)
-
-4.10
-
-Kopien ab Windaufzeichnungsrollen 20
-oder Auswertung derselben
-
-4.11
-
-Erhebungen im Zusammenhang mit 80
-versunkenen Schiffen, wenn die
-Gefahr einer
-Gewässerverschmutzung besteht,
-pro Stunde
+bei Alarmanlagen, deren Alarme 500
+direkt telefonisch oder auf andere
+Art und Weise der Kantonspolizei
+übermittelt werden (weder
+Polizeianschluss, noch
+Alarmübermittlung durch eine
+private Alarmzentrale)
 
 5.
 
-Verschiedenes
-
-5
+Andere Gebühren
 
 5.1
 
+Formulare und Bestätigungen
+
+600
+
+5.1.1
+
+Bestätigungen gegenüber
+Versicherungen
+
+30
+
+5.1.2
+
+Aufnahme
+Ausweisverlustmeldung
+
+20
+
 5.2
 
-Die Gebühren gemäss Ziffer 2 bis 4
-dieses Anhangs können reduziert
-werden, wenn
-a
+ARV-Angelegenheiten
+
+5.2.1
+
+Befreiungsverfügung pro Person
+
+5.2.2
+
+Bewilligung für die Verwendung 40
+von mehreren Diagrammscheiben
+(ausgenommen Taxi)
+
+5.2.3
+
+Mahnung bei
+Bewilligungserneuerung
+
+6.
+
+Verschiedenes
+
+6.1
+
+Die Gebühren dieses Anhangs
+können reduziert werden, wenn
+
+6.1.1
 
 die vollumfängliche
-Gebührenerhebung
-offensichtlich zu unbilliger
-Härte führen würde;
+Gebührenerhebung offensichtlich
+zu unbilliger Härte führen würde
 
-b
+6.1.2
 
 die Amtshandlung für eine
-Organisation mit dauerndem
-oder vorübergehendem
-gemeinnützigen oder
-wohltätigem Zweck erfolgt;
+Organisation mit dauerndem oder
+vorübergehendem
+gemeinnützigen oder wohltätigen
+Zweck erfolgt
 
-c
+6.1.3
 
 der Anlass im kulturellen oder
 wirtschaftlichen, insbesondere
 touristischen Interesse einer
-breiteren Öffentlichkeit liegt,
-der sportlichen Ertüchtigung
-Vieler dient oder im Rahmen
-der Rechtsordnung politische
-Zwecke verfolgt.
+breiteren Öffentlichkeit liegt, der
+sportlichen Ertüchtigung Vieler
+dient oder im Rahmen der
+Rechtsordnung politische Zwecke
+verfolgt
+
+6.2
 
 Über Reduktionsgesuche bis zu
-5000 Franken entscheidet die
-Polizeikommandantin oder der
-Polizeikommandant. Diesen Betrag
-übersteigende Gesuche beurteilt die
-Polizei- und Militärdirektion (POM)
+einem Verzichtswert von Franken
+5000.00 entscheidet das
+Polizeikommando abschliessend.
+Diesen Betrag übersteigende
+Gesuche beurteilt die Polizei- und
+Militärdirektion (POM).
+
+40
+
+20
 
 Anhang VI
 Gebührentarif der Finanzdirektion
@@ -7514,6 +7261,10 @@ Abteilung Finanzausgleich
 
 Steuerverwaltung
 
+gebührenfrei
+
+10 bis 40
+
 2.1
 
 Stundungsentscheide in
@@ -7533,14 +7284,6 @@ bis zu einem Betrag von
 weniger als 2000 Franken
 pro Jahr
 
-gebührenfrei
-
-10 bis 40
-
-gebührenfrei
-
-gebührenfrei
-
 b
 
 ab einem Betrag von 2000
@@ -7555,6 +7298,10 @@ Franken
 Bearbeitung von
 Fristerstreckungsgesuchen in
 Steuersachen [Fassung vom 27.
+
+gebührenfrei
+
+gebührenfrei
 
 50 bis 1000
 
@@ -7646,9 +7393,10 @@ Programme, Disketten usw.
 
 ... [Aufgehoben am 20. 10. 2004]
 
+Anhang VII [Fassung vom 27. 11. 2002]
+
 30 bis 1000
 
-Anhang VII [Fassung vom 27. 11. 2002]
 Gebührentarif der Erziehungsdirektion
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch
 Multiplikation des in Artikel 4 vom allgemeinen Teil angegebenen Wertes. Für Gebühren nach Zeitaufwand
@@ -7809,8 +7557,6 @@ Jährliche Benützungskarte für
 AHV-Berechtigte und Personen in
 Ausbildung
 
-20
-
 3.9.3
 
 Einzelausleihen an Private (Nicht- 2
@@ -7823,6 +7569,8 @@ Mahnungen
 4.
 
 Amt für Hochschulen
+
+20
 
 10 bis 50
 
@@ -8056,13 +7804,12 @@ nach dem Zeitaufwand.
 1.2
 
 Bereich Energie
+
+1.3
+
 a
 
 Ausnahmebewilligungen kWerte
-
-100
-
-1.3
 
 b
 
@@ -8076,6 +7823,8 @@ Bewilligungen gemäss der
 kantonalen Energieverordnung
 (kEnV) sowie der
 Bundesenergiegesetzgebung
+
+100
 
 50 bis 200
 
@@ -8117,6 +7866,14 @@ einer bestehenden oder in
 Ausführung begriffenen
 Rohrleitungsanlage
 
+1000 bis 20 000
+
+600 bis 3000
+
+200 bis 500
+
+100 bis 500
+
 Die Kosten für die Tätigkeit des
 Eidgenössischen
 Rohrleitungsinspektorates oder
@@ -8142,15 +7899,6 @@ Vermessungswerke
 
 für den numerischen Datenbezug, je
 Hektare
-
-1000 bis 20 000
-
-600 bis 3000
-
-200 bis 500
-
-100 bis 500
-
 a
 
 Informationsebene Fixpunkte
@@ -8210,8 +7958,10 @@ d
 
 Informationsebene Höhen
 
-8
+gemäss Tarif des Bundesamtes für
+Landestopografie (swisstopo)
 
+8
 2
 0.5
 
@@ -8223,9 +7973,9 @@ Informationsebene Höhen
 4
 1
 
-gemäss Tarif des Bundesamtes für
-Landestopografie (swisstopo)
 2.1.2
+
+2.1.3
 
 für den grafischen Datenbezug je
 Plan und Grösse
@@ -8249,8 +7999,6 @@ gebührenfrei
 50
 100
 100
-
-2.1.3
 
 Der Datenbezug kann mit dem Amt
 für Geoinformation für einen längeren
@@ -8320,6 +8068,18 @@ d
 
 Informationsebene Höhen
 
+1.2
+0.4
+0.1
+
+1.8
+0.6
+0.15
+
+2.4
+0.8
+0.2
+
 gemäss Tarif des Bundesamtes für
 Landestopografie (swisstopo)
 2.1.4
@@ -8331,19 +8091,6 @@ a
 der Bund und der Kanton
 (ohne deren selbständigen
 Anstalten und Körperschaften),
-
-1.2
-
-0.4
-0.1
-
-1.8
-0.6
-0.15
-
-2.4
-0.8
-0.2
 
 b
 
@@ -8407,10 +8154,6 @@ b
 jeder weitere Datensatz der
 gleichen Bestellung
 
-135
-
-60
-
 Beim Übersichtsplan und beim
 Parzellenplan zum Übersichtsplan gilt
 der Perimeter einer Standard-CDROM als Datensatz.
@@ -8418,10 +8161,14 @@ der Perimeter einer Standard-CDROM als Datensatz.
 
 Geografische Daten in grafischer
 Form
+
+135
+
+60
+
 Gebühren gemäss Ziffern 2.3
 zuzüglich Materialkosten (Papier, Film
 usw.)
-
 2.5
 
 Zugriff mit Informatikmitteln auf
@@ -8698,6 +8445,9 @@ Nutzungsbewilligungen nach WNG
 
 Baubewilligungen nach Art. 19 WNG: 100 bis 20 000
 1 Promille der Baukosten, zusätzlich:
+
+3.3.6
+
 a
 
 Behandlung unerledigter,
@@ -8714,8 +8464,6 @@ Gesuch
 nach Zeitaufwand
 
 50
-
-3.3.6
 
 Weitere Verfügungen nach WNG und 100 bis 2000
 nach der
@@ -9105,6 +8853,7 @@ Mobile Ölabscheider, pro Tag
 150 bis 500
 
 150 bis 500
+
 50 bis 100
 
 100 bis 300
@@ -9288,15 +9037,14 @@ Lärmimmissionen usw.
 
 Pauschal-/Grundgebühr
 
-–
-
-Bearbeitungsgebühr
-
 120
 
 100 bis 800
+–
 
 b
+
+Bearbeitungsgebühr
 
 Wasserbaupolizeibewilligungen
 120
@@ -9368,7 +9116,6 @@ Bearbeitungsgebühr
 Hinzu kommen
 Gebühren pro Laufmeter
 für:
-
 gebührenfrei
 –
 
@@ -9494,7 +9241,6 @@ Pauschal/Grundgebühr
 auf Grund von Art. 59/66
 SBG,
 Zustimmungserklärung
-
 120
 –
 
@@ -9552,6 +9298,7 @@ bleiben vorbehalten. Sie
 bedürfen der Zustimmung der
 Finanzdirektion. Ausstellung
 der Verfügung
+
 120
 –
 
@@ -9608,10 +9355,10 @@ Gewässern
 200 bis 2000
 
 Anhang IX
+
 Gebührentarif für die Regierungsstatthalterämter
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch
 Multiplikation des in Artikel 4 vom allgemeinen Teil angegebenen Wertes. Für Gebühren nach Zeitaufwand
-
 ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
 1.
@@ -9703,6 +9450,8 @@ eines Berichtes, Passation und
 Eintragung von jedem
 erwerbsfähigen Mündel
 
+20
+
 3.4.1
 
 Jedes Mündel bezahlt zudem
@@ -9710,8 +9459,6 @@ einen Zuschlag bei einem reinen
 Vermögen
 von über Fr. 10 000.– bis Fr. 20
 000.–
-
-20
 
 15
 
@@ -9904,14 +9651,15 @@ von über Fr. 1 000 000.– bis Fr. 2 150
 von über Fr. 2 000 000.–
 4.10
 
-250
-
 Anordnung des öffentlichen
 Inventars, Entgegennahme und
 Kontrolle der Eingaben sowie die
 Überweisung der Akten an die
 Notarin oder den Notar bei einem
 Rohvermögen
+
+250
+
 bis Fr. 75 000.–
 
 100
@@ -10453,3 +10201,5 @@ berechnet sich die Jahresgebühr 2007 nach bisherigem Recht, sofern der Gemeinde
 dem Inkrafttreten dieser Änderung erteilt worden ist.
 29.8.2007 V
 BAG 07–93, in Kraft am 1. 11. 2007
+17.10.2007 V
+BAG 07–108, in Kraft am 1. 1. 2008
