@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457"
 title: "Loi fédérale du 21 juin 1932 sur l'alcool (LAlc)"
 short: "LAlc"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/48/425_437_457/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-48-425_437_457-20070101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/48/425_437_457/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-48-425_437_457-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Loi fédérale sur l’alcool
 
 680
 
-du 21 juin 1932 (Etat le 13 juin 2006)
+du 21 juin 1932 (Etat le 1er janvier 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 32bis de la constitution1,2
@@ -1546,7 +1546,7 @@ FF 1976 III 1).
 Nouvelle teneur selon le ch. 11 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
 (RS 313.0).
 A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
-selon la clé de conversion de l'art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
 de la LF du 13 déc. 2002 (RO 2006 3459).
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
 (RO 1997 379 389; FF 1996 I 341).
@@ -2051,16 +2051,14 @@ Art. 73
 d’autres autorités
 
 d’autres services de l’administration fédérale, ainsi qu’aux autorités
-cantonales et communales. Il fixe les contributions aux frais qui doivent être versées par la Régie fédérale des alcools. Si la collaboration
-des autorités cantonales et communales est requise, les contributions
-peuvent être mesurées selon la capacité financière des cantons.136
+cantonales et communales. Il fixe les contributions aux frais qui doivent être versées par la Régie fédérale des alcools. ...136.137
 
 2 En outre, les offices de la Confédération, des cantons, des districts,
 
 des cercles et des communes doivent, dans les limites de leurs attributions, prêter leur concours à la Régie fédérale des alcools. Ils doivent
 entre autres lui dénoncer toute contravention dont ils auraient officiellement connaissance et l’aider à constater les faits et à poursuivre
 les coupables.
-Art. 74137
+Art. 74138
 II. ...
 
 Art. 75
@@ -2071,7 +2069,7 @@ Les fonctionnaires et employés fédéraux, de même que toutes les
 autres personnes chargées de l’exécution de la présente loi, sont tenus,
 à l’égard des tiers, de garder secrètes les constatations qu’ils font dans
 l’exercice de leurs fonctions.
-Art. 76a138
+Art. 76a139
 
 Ia. Dispositions
 transitoires de la
@@ -2089,11 +2087,14 @@ fédéral peut fixer pour l’eau-de-vie de fruits à pépins un taux d’imposi
 
 Abrogé par le ch. I de la LF du 4 oct. 1996 (RO 1997 379; FF 1996 I 341).
 Abrogé par le ch. I de la LF du 4 oct. 1996 (RO 1997 379; FF 1996 I 341).
-Nouvelle teneur selon le ch. I de la LF du 19 déc. 1969, en vigueur depuis le
+Phrase abrogée par le ch. II 13 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT), avec
+effet au 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641)
+137 Nouvelle teneur selon le ch. I de la LF du 19 déc. 1969, en vigueur depuis le
 1er avril 1970 (RO 1970 529 530; FF 1969 I 1006).
-137 Abrogé par le ch. II 4 de la LF du 24 juin 1977 (9e revision de l’AVS) (RO 1978 391;
+138 Abrogé par le ch. II 4 de la LF du 24 juin 1977 (9e revision de l’AVS) (RO 1978 391;
 FF 1976 III 1).
-138 Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
+139 Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er fév. 1997
 (RO 1997 379 389; FF 1996 I 341).
 
 31
@@ -2115,27 +2116,27 @@ transitoires
 
 1 Tous les droits et obligations dérivant de la législation sur l’alcool
 
-sont régis par les dispositions de la présente loi...139
+sont régis par les dispositions de la présente loi...140
 2 Les rapports de droit découlant de l’application de l’art. 18 de la loi
 
-fédérale du 23 décembre 1886140 concernant les spiritueux et de
+fédérale du 23 décembre 1886141 concernant les spiritueux et de
 l’allocation d’indemnités forfaitaires à des distilleries concessionnaires
 demeurent en vigueur.
 3 L’activité des autorités est réglée par les prescriptions de la présente
 
-loi, dès son entrée en vigueur...141
+loi, dès son entrée en vigueur...142
 4 Lors de l’entrée en vigueur de la présente loi, les réserves disponi-
 
 bles de la Régie fédérale des alcools, dont le montant sera fixé par
 arrêté fédéral, devront être réparties entre les cantons conformément à
-l’art. 22 de la loi fédérale du 29 juin 1900142 sur l’alcool. Le solde sera
+l’art. 22 de la loi fédérale du 29 juin 1900143 sur l’alcool. Le solde sera
 converti en un fonds d’exploitation de la Régie fédérale des alcools.
 Art. 77
 II. Clause
 abrogatoire
 
 Sont abrogées, dès l’entrée en vigueur de la présente loi, la loi fédérale
-du 29 juin 1900143 sur l’alcool ainsi que toutes les autres prescriptions
+du 29 juin 1900144 sur l’alcool ainsi que toutes les autres prescriptions
 qui lui sont contraires.
 Art. 78
 
@@ -2145,14 +2146,14 @@ et exécution
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 Il édicte les prescriptions nécessaires à son exécution.
-Date de l’entrée en vigueur: 1er janvier 1933144
+Date de l’entrée en vigueur: 1er janvier 1933145
 
-139
 140
 141
 142
 143
 144
+145
 
 32
 
