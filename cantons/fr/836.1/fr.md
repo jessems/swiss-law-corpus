@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "836.1"
 title: "Gesetz über die Familienzulagen"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/22658/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/22660/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5166"
 format: "pdf"
 ---
@@ -161,8 +161,11 @@ douze mois dès le moment où il en a eu connaissance.
 1
 
 Art. 14
+
 k) Restitution des allocations indûment perçues
+
 1 Les allocations indûment touchées doivent être restituées. La restitution
+
 peut ne pas être demandée, lorsque l’ayant droit était de bonne foi et serait
 mis par elle dans une situation difficile.
 2 Le droit de demander la restitution se prescrit par une année à compter du
@@ -375,10 +378,12 @@ Dans tous les cas, le solde est versé à un fonds géré par la Caisse
 cantonale de compensation pour allocations familiales pour servir les frais
 éventuels de surcompensation, sous réserve d’une reprise de ce solde par
 une autre caisse lorsqu’il y a fusion ou absorption.
-
 Art. 32
+
 Contrôle et révision
+
 1 Chaque année, les caisses reconnues fournissent à la Direction en charge
+
 de l’aide sociale 1) (ci-après : la Direction) leur rapport de gestion, leurs
 comptes et le rapport des vérificateurs.
 2 Les caisses reconnues doivent être contrôlées chaque année par un organe
@@ -406,11 +411,13 @@ c) les employeurs qui ne sont pas affiliés à une caisse professionnelle ou
 interprofessionnelle reconnue.
 Art. 35
 f) Fichier central
-1 L’Etablissement cantonal des assurances sociales est responsable du
+L’Etablissement cantonal des assurances sociales est responsable du
 contrôle de l’affiliation des employeurs assujettis à la présente loi.
 2 Les caisses professionnelles et interprofessionnelles reconnues lui
 fournissent la liste de leurs affiliés et lui annoncent régulièrement les
 mutations intervenues dans leur fichier.
+1
+
 9
 
 Allocations familiales – L
@@ -425,11 +432,13 @@ dispositions de l’article 34.
 de passage d’une caisse à une autre.
 Art. 37
 h) Exonération fiscale
-1 Les caisses de compensation professionnelles et interprofessionnelles
+Les caisses de compensation professionnelles et interprofessionnelles
 reconnues ainsi que la Caisse cantonale de compensation pour allocations
 familiales sont exonérées de tout impôt direct cantonal et communal.
 2 Les contributions payées aux caisses constituent des frais généraux
 déductibles selon les dispositions de la loi sur les impôts cantonaux directs.
+1
+
 Art. 38
 
 2. Régime des personnes sans activité lucrative de condition
@@ -439,17 +448,20 @@ sans activité lucrative de condition modeste est confiée à la Caisse
 cantonale de compensation pour allocations familiales.
 V. Contentieux
 Art. 39
+
 1. Voies de droit
+
 1 Les décisions des caisses sont sujettes à réclamation auprès de celles-ci,
+
 dans les trente jours dès leur communication. La réclamation est écrite; elle
 est brièvement motivée et contient les conclusions du réclamant. La
 réclamation peut aussi être consignée dans un procès-verbal que le
 réclamant doit signer, lors d’un entretien personnel.
 1bis Les décisions sur réclamation sont sujettes à recours au Tribunal
-administratif.
+cantonal.
 2 Tout différend, portant sur l’application de la présente loi et ne pouvant
 pas faire l’objet d’une décision, peut être directement porté devant le
-Tribunal administratif par voie d’action.
+Tribunal cantonal par voie d’action.
 Art. 40
 2. Qualité pour agir
 1 A qualité pour former réclamation, pour recourir ou pour intenter action
@@ -467,7 +479,6 @@ Allocations familiales – L
 
 Le même droit appartient aux mêmes conditions aux personnes
 mentionnées à l’article 9 al. 2.
-
 Art. 41
 ...
 
@@ -490,8 +501,11 @@ conformément aux règles de la loi d’organisation judiciaire et à celles du
 code de procédure pénale.
 VII. Dispositions transitoires et finales
 Art. 44
+
 1. Droit supplétif
+
 1 Pour tout ce qui n’est pas expressément réglé par la présente loi, il est fait
+
 renvoi aux dispositions de la loi fédérale sur l’assurance-vieillesse et
 survivants, applicables par analogie.
 2 Sont réservées les règles spéciales ou les conventions que le Conseil
