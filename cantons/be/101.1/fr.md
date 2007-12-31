@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "101.1"
 title: "Verfassung des Kantons Bern"
 lang: "fr"
-version: "2006-06-01"
-source: "https://www.lexfind.ch/tolv/130191/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/130239/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23149"
 format: "pdf"
 ---
@@ -702,7 +702,8 @@ f
 
 d'autres arrêtés du Grand Conseil qui ne portent pas sur une question de procédure, si la loi le
 prescrit ou si le Grand Conseil ou 70 de ses membres le décident. Les élections, les affaires
-judiciaires, le compte d'Etat et le budget sont exclus. [Teneur du 22. 9. 2002]
+judiciaires, le rapport de gestion [Teneur du 24. 2. 2008] et le budget sont exclus. [Teneur du 22. 9.
+2002]
 
 2 La demande de vote populaire doit être signée par 10 000 citoyens et citoyennes dans les trois mois qui
 
@@ -870,8 +871,8 @@ les traités intercantonaux qui ne ressortissent pas exclusivement au Conseil-ex
 
 Art. 75
 Planification
-Le Grand Conseil traite le programme gouvernemental de législature, le plan financier et d'autres plans
-fondamentaux concernant des domaines particuliers.
+Le Grand Conseil traite le programme gouvernemental de législature, le plan intégré «missionfinancement» [Teneur du 24. 2. 2008] et d'autres plans fondamentaux concernant des domaines
+particuliers.
 Art. 76
 Compétences financières
 Le Grand Conseil arrête
@@ -881,7 +882,7 @@ le budget,
 
 b
 
-le compte d'Etat,
+le rapport de gestion [Teneur du 24. 2. 2008] ,
 
 c
 
@@ -1067,9 +1068,9 @@ Conseil-exécutif s'ils sont d'une importance mineure ou s'ils se situent dans l
 législatives.
 Art. 89
 Compétences financières
-1 Le Conseil-exécutif élabore le plan financier et arrête le budget et le compte d'Etat à l'intention du Grand
+1 Le Conseil-exécutif élabore le plan intégré «mission-financement» [Teneur du 24. 2. 2008] et arrête le
 
-Conseil.
+budget et le rapport de gestion [Teneur du 24. 2. 2008] à l'intention du Grand Conseil.
 2 Il arrête
 
 a
@@ -1293,26 +1294,44 @@ charge financière qu'elle occasionne reste supportable.
 Art. 101a [Introduit le 3. 3. 2002; la garantie fédérale a été accordée à cet article par arrêté fédéral du 12. 3.
 2003; ROB 03–57]
 
-Frein au déficit
+Frein à l’endettement appliqué au compte de fonctionnement [Teneur du 24. 2. 2008]
 1 Le budget ne peut présenter d'excédent de charges.
-2 L'excédent de charges du compte d'Etat est reporté au budget du deuxième exercice suivant, dans la
+2 L'excédent de charges du rapport de gestion [Teneur du 24. 2. 2008] est reporté au budget du deuxième
 
-mesure où il ne peut pas être couvert par le capital propre.
+exercice suivant, dans la mesure où il ne peut pas être couvert par le capital propre.
 3 Lors de l'adoption du budget, le Grand Conseil peut déroger à l'alinéa 1, si trois cinquièmes au moins de
 
-ses membres le décident. Lors de l'approbation du compte d'Etat, l'alinéa 2 n'est pas applicable au
+ses membres le décident. Lors de l'approbation du rapport de gestion [Teneur du 24. 2. 2008] , l'alinéa 2
 
-montant de l'excédent de charges fixé dans le budget. Le découvert doit être amorti dans les quatre ans.
-4 Lors de l'approbation du compte d'Etat, le Grand Conseil peut déroger à l'alinéa 2, dans une mesure à
+n'est pas applicable au montant de l'excédent de charges fixé dans le budget. Le découvert doit être
+amorti dans les quatre ans.
+4 Lors de l'approbation du rapport de gestion [Teneur du 24. 2. 2008] , le Grand Conseil peut déroger à
 
-déterminer, si trois cinquièmes au moins de ses membres le décident. Le découvert doit être amorti dans
-les quatre ans.
-Art. 101b [Introduit le 3. 3. 2002; la garantie fédérale a été accordée à cet article par arrêté fédéral du 12. 3.
-2003; ROB 03–57]
+l'alinéa 2, dans une mesure à déterminer, si trois cinquièmes au moins de ses membres le décident. Le
+découvert doit être amorti dans les quatre ans.
+5 Les gains comptables et les amortissements réalisés sur les placements du patrimoine financier ne sont
 
-Frein à l'augmentation des impôts
-Toute augmentation de la quotité d'impôt par le Grand Conseil qui induit globalement un accroissement
-des recettes fiscales du canton nécessite l'approbation de la majorité des membres du Grand Conseil.
+pas pris en compte dans l’application des alinéas 1 et 2. [Introduit le 24. 2. 2008]
+Art. 101b [Teneur du 24. 2. 2008]
+Frein à l’endettement appliqué au compte des investissements [Teneur du 24. 2. 2008]
+1 Le degré d’autofinancement de l’investissement net doit être de 100 pour cent au moins à moyen terme.
+2 Si le degré d’autofinancement de l’investissement net inscrit dans le budget est inférieur à 100 pour
+
+cent, il doit être compensé dans le plan intégré «mission-financement».
+3 Un découvert figurant dans le rapport de gestion doit être compensé dans le budget de la deuxième
+
+année qui suit ainsi que les trois années suivantes.
+4 Le Grand Conseil peut décider à la majorité de trois cinquièmes de ses membres de prolonger à huit
+
+ans le délai de la compensation du découvert ou de renoncer entièrement à la compensation.
+5 Les alinéas 1 à 4 s’appliquent uniquement lorsque la quote-part de l’endettement brut, qui se définit
+
+comme le rapport entre l’endettement brut et le revenu cantonal, excède un taux de 12 pour cent. La
+valeur déterminante est la quote-part à la fin de l’année civile qui précède.
+Art. 101c [Introduit le 24. 2. 2008]
+Frein à l’augmentation des impôts
+Toute augmentation de la quotité d’impôt par le Grand Conseil qui induit globalement un accroissement
+des recettes fiscales du canton nécessite l’approbation de la majorité des membres du Grand Conseil.
 Art. 102
 Ressources financières
 Le canton tire ses ressources notamment
@@ -1361,6 +1380,7 @@ compte de la capacité économique des contribuables.
 
 économiquement faibles, à maintenir la volonté du particulier d'exercer une activité lucrative et à
 encourager la prévoyance individuelle.
+
 3 Les impôts des personnes morales sont calculés de manière à préserver leur compétitivité et en prenant
 
 en considération les prestations sociales qu'elles versent et les efforts qu'elles entreprennent pour garantir
@@ -1377,7 +1397,6 @@ Surveillance financière
 2 La législation règle la surveillance financière sur les organisations et les personnes qui reçoivent des
 
 prestations cantonales.
-
 7. Communes
 7.1 Dispositions générales
 Art. 107
@@ -1429,10 +1448,25 @@ Coopération intercommunale
 2 Les communes peuvent participer à des syndicats de communes ou à d'autres organisations afin
 
 d'assumer ensemble certaines tâches. La loi peut les y obliger.
+
 3 La loi détermine le contenu nécessaire des statuts des organisations intercommunales.
 4 Les droits de participation du corps électoral et des autorités des communes qui sont membres d'une
 
 organisation intercommunale seront sauvegardés.
+Art. 110a [Introduit le 17. 6. 2007]
+Coopération régionale
+1 Le canton prévoit des collectivités de droit communal particulières en vue de la coopération régionale
+
+des communes sur une base contraignante.
+2 La législation fixe les tâches et le périmètre des collectivités; elle règle les questions d’organisation et de
+
+procédure.
+3 La création et la dissolution d’une collectivité requièrent la majorité des votants et celle des communes
+
+concernées.
+4 Le corps électoral exprime sa volonté lors de votations régionales. Le droit de vote appartient aux
+
+personnes domiciliées dans le périmètre de la collectivité qui ont le droit de vote en matière cantonale.
 Art. 111
 Organisation
 1 Le canton fixe les grandes lignes de l'organisation communale. Il règle le régime financier des
@@ -1444,7 +1478,6 @@ dispose pas autrement.
 7.2 Dispositions spéciales
 7.2.1 Communes municipales
 Art. 112
-
 Tâches
 1 Les communes municipales remplissent les tâches que la Confédération et le canton leur attribuent.
 2 Elles peuvent assumer d'autres tâches, dans la mesure où celles-ci ne ressortissent pas exclusivement
@@ -1456,7 +1489,7 @@ Impôts, péréquation financière
 
 ainsi que sur les gains de fortune, en se fondant sur l'assiette des impôts cantonaux. Elles fixent la quotité
 des impôts.
-2 Elles peuvent prélever d'autres impôts pour autant que la loi le prévoit.
+2 Elles peuvent prélever d'autres impôts pour autant que la loi le prévoie.
 3 La péréquation financière atténue les inégalités résultant des différences de capacité contributive entre
 
 les communes municipales et tend à équilibrer la charge fiscale.
@@ -1473,6 +1506,7 @@ d'organisation en institue un.
 
 Art. 116
 Votations
+
 1 Le règlement d'organisation est obligatoirement soumis au vote populaire. La loi détermine les objets qui
 
 sont nécessairement réglés dans le règlement d'organisation.
@@ -1503,7 +1537,6 @@ les assume pas elle-même.
 7.2.2 Autres communes
 Art. 119
 Communes bourgeoises
-
 1 Les communes bourgeoises pourvoient au bien public dans la mesure de leurs moyens.
 2 Elles s'acquittent des tâches qui leur incombent de par la tradition.
 
@@ -1531,6 +1564,7 @@ Autonomie, droit de proposition
 3 Elles ont un droit de préavis et de proposition dans les affaires cantonales et intercantonales qui les
 
 concernent.
+
 Art. 123
 Organisation, finances
 1 Les Eglises nationales désignent démocratiquement leurs autorités.
@@ -1587,6 +1621,7 @@ sur lesquelles le corps électoral se prononcera séparément, soit préalableme
 4 Si le corps électoral rejette le projet, l'organe chargé de la révision totale élabore un second projet. Si
 
 celui-ci est également rejeté par le corps électoral, l'arrêté ordonnant la révision est caduc.
+
 10. Dispositions transitoires et finales
 Art. 130
 Entrée en vigueur
@@ -1615,7 +1650,6 @@ décembre 1976 sont abrogés.
 2 Les dispositions du droit en vigueur qui sont contraires à la présente Constitution sont abrogées.
 
 Art. 132
-
 Maintien provisoire en vigueur
 1 Les actes normatifs édictés par une autorité qui n'est plus compétente ou selon une procédure qui n'est
 
@@ -1649,6 +1683,7 @@ District de Laufon
 1 Les articles 105 à 108 de l'ancienne Constitution s'appliquent à la séparation du district de Laufon du
 
 canton de Berne.
+
 2 Cette disposition entre en vigueur aussitôt que la séparation aura été approuvée par la Confédération
 
 lors d'un vote populaire.
@@ -1657,21 +1692,30 @@ Au nom du Grand Conseil,
 la présidente: Zbinden
 le chancelier: Nuspliger
 Appendice
-6.6.1993 L
+6.6.1993 Const
 ROB 94–1; en vigueur dès le 1. 1. 1995
 Modifications
-3.3.2002 L
+3.3.2002 Const
 ROB 02–33; en vigueur dès le 1. 5. 2002
 Disposition transitoire
 L'article 101a, alinéa 2 n'est pas applicable au compte d'Etat de l'exercice 2002.
 Entrée en vigueur
 La présente modification entre en vigueur le 1ermai 2002. Elle s'applique pour la première fois au budget
 de l'exercice 2003.
-Limitation de la durée de validité
-L'article 101b est abrogé dès l'adoption par le Grand Conseil de l'arrêté sur la quotité d'impôt de l'année
-fiscale 2009.
-22.9.2002 L
+Limitation de la durée de validité [Abrogée le 24. 2. 2008; ROB 08–58]
+La limitation de la durée de validité de l'article 101b est abrogée. [Teneur du 24. 2. 2008; ROB 08–58]
+22.9.2002 Const
 ROB 04–9; en vigueur dès le 1. 1. 2006 (art. 72 et 73) et le 1. 6. 2006 (art. 61 et 62)
-25.9.2005 O
-
+25.9.2005 Const
 ROB 05–115; en vigueur dès le 1. 6. 2006
+17.6.2007 Const
+ROB 07–102; en vigueur dès le 1. 1. 2008
+Les Chambres fédérales ont accordé leur garantie à cette modification constitutionnelle le 12 juin 2008 (FF
+2008, p. 5263).(ROB 09–37)
+24.2.2008 Const
+ROB 08–58; en vigueur dès le 1. 1. 2008
+La présente modification entre en vigueur le 1er janvier 2008. Elle est mise en application la première fois
+pour le budget 2009 et le plan intégré «mission-financement» 2010–2012 ainsi que le rapport de gestion
+2009.
+Les Chambres fédérales ont accordé leur garantie à cette modification constitutionnelle le 1er décembre
+2008 (Conseil des Etats) et le 18 décembre 2008 (Conseil national).(ROB 09–14)
