@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/499"
 title: "Ordinanza del DFI del 28 giugno 2005 concernente l'autorizzazione speciale per la lotta antiparassitaria in generale (OALPar)"
 short: "OALPar"
 lang: "it"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/499/20050801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-499-20050801-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/499/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-499-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ antiparassitaria in generale
 814.812.32
 
 (OALPar)
-del 28 giugno 2005 (Stato 26 luglio 2005)
+del 28 giugno 2005 (Stato 1° gennaio 2008)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 7 capoverso 3, 8 capoversi 3 e 4, 12 capoversi 3 e 4 nonché 23
@@ -262,16 +262,17 @@ Art. 13
 stabiliti secondo l’ordinanza del 18 maggio 20053 sugli emolumenti in materia di
 prodotti chimici.
 
-Sezione 6: Ricorsi
+Sezione 6:4 ...
 Art. 14
-Contro le decisioni secondo la presente ordinanza può essere interposto ricorso alla
-Commissione di ricorso in materia di prodotti chimici.
 
 3
+4
 
 4
 
 RS 813.153.1
+Abrogata dal n. V 12 dell'O del 22 ago. 2007 concernente l'aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
 Autorizzazione speciale per la lotta antiparassitaria in generale
 
@@ -415,16 +416,17 @@ interessati e descrivere le specie protette.
 
 2
 
-Legislazione in materia di protezione dell’ambiente, della
-salute e dei lavoratori
+Legislazione in materia di protezione dell’ambiente,
+della salute e dei lavoratori
 
 2.1
 
 Leggi
 
 Sapere elencare e illustrare gli obiettivi e i contenuti essenziali delle leggi, delle ordinanze e delle
-direttive di cui bisogna tenere conto per un’utilizzazione appropriata e sicura dei pesticidi (in
-particolare i relativi atti normativi nelle legislazioni in materia di prodotti chimici, salute e
+direttive di cui bisogna tenere conto per un’utilizzazione appropriata e sicura dei pesticidi
+(in particolare i relativi atti normativi nelle
+legislazioni in materia di prodotti chimici, salute e
 sicurezza sul lavoro, protezione dell’ambiente e
 trasporto di merci pericolose).
 
@@ -582,12 +584,12 @@ Autorizzazione speciale per la lotta antiparassitaria in generale
 
 3.16 Antidoto
 
+4
+
 814.812.32
 
 Sapere spiegare il termine antidoto sulla base di un
 esempio.
-
-4
 
 Impiego e smaltimento appropriati
 
@@ -805,7 +807,7 @@ Esperienza professionale sufficiente
 1. Chi intende chiedere una conferma dell’UFSP in base all’esperienza professionale
 maturata in Svizzera o in uno Stato membro dell’UE o dell’AELS, deve adempiere i
 requisiti fissati nell’articolo 3 della direttiva 74/556/CEE del Consiglio, del 4 giugno
-19744, relativa alle modalità delle misure transitorie nel settore delle attività attinenti
+19745, relativa alle modalità delle misure transitorie nel settore delle attività attinenti
 al commercio e alla distribuzione dei prodotti tossici e alle attività che comportano
 l’utilizzazione professionale di tali prodotti, comprese le attività di intermediari.
 2. Per esperienza professionale sufficiente si intende:
@@ -848,7 +850,7 @@ ritenuta pienamente valida da un organismo professionale competente.
 3. Esercita un’attività con funzioni dirigenziali in un’impresa chi ha svolto in
 un’azienda industriale o commerciale del settore professionale corrispondente:
 
-4
+5
 
 a.
 

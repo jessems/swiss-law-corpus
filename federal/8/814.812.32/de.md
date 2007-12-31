@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/499"
 title: "Verordnung des EDI vom 28. Juni 2005 über die Fachbewilligung für die allgemeine Schädlingsbekämpfung (VFB-S)"
 short: "VFB-S"
 lang: "de"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/499/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-499-20050801-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/499/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-499-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Schädlingsbekämpfung
 814.812.32
 
 (VFB-S)
-vom 28. Juni 2005 (Stand am 26. Juli 2005)
+vom 28. Juni 2005 (Stand am 1. Januar 2008)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 7 Absatz 3, 8 Absätze 3 und 4, 12 Absätze 3 und 4 sowie
@@ -105,7 +105,9 @@ Art. 5
 
 Prüfungsausweis nach bisherigem Recht
 
-Der Prüfungsausweis, der nach bisherigem Recht zur allgemeinen Schädlingsbekämpfung berechtigt, in Verbindung mit einem anerkannten Zertifikat für die Schädlingsbekämpfung, berechtigt zum Bezug einer Fachbewilligung nach dieser Verordnung bei einer Prüfungsstelle.
+Der Prüfungsausweis, der nach bisherigem Recht zur allgemeinen Schädlingsbekämpfung berechtigt, in Verbindung mit einem anerkannten Zertifikat für die
+Schädlingsbekämpfung, berechtigt zum Bezug einer Fachbewilligung nach dieser
+Verordnung bei einer Prüfungsstelle.
 Art. 6
 
 Gleichgestellte Fachbewilligungen
@@ -254,16 +256,17 @@ Art. 13
 
 liengebührenverordnung vom 18. Mai 20053.
 
-6. Abschnitt: Beschwerden
+6. Abschnitt:4 ...
 Art. 14
-Gegen Verfügungen nach dieser Verordnung kann bei der Rekurskommission für
-Chemikalien Beschwerde erhoben werden.
 
 3
+4
 
 4
 
 SR 813.153.1
+Aufgehoben durch Ziff. V 12 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
 Fachbewilligung für die allgemeine Schädlingsbekämpfung
 
@@ -322,7 +325,10 @@ fortpflanzungsgefährdend.
 Wirkungen von
 Schädlingsbekämpfungsmitteln
 
-Für wichtige Schädlingsbekämpfungsmittel die toxischen Wirkungen auf den Menschen mit den Symptomen erklären können (Organophosphate, Carbamate, Pyrethroide, Phosphide, Antikoagulantien).
+Für wichtige Schädlingsbekämpfungsmittel die
+toxischen Wirkungen auf den Menschen mit den
+Symptomen erklären können (Organophosphate,
+Carbamate, Pyrethroide, Phosphide, Antikoagulantien).
 
 1.4
 
@@ -334,7 +340,8 @@ Das Prinzip Dosis-Wirkung bzw. KonzentrationWirkung erläutern können.
 
 Risiko
 
-Den Zusammenhang zwischen Gefährlichkeit, Exposition und Risiko eines Stoffes erklären können.
+Den Zusammenhang zwischen Gefährlichkeit,
+Exposition und Risiko eines Stoffes erklären können.
 
 1.6
 
@@ -356,21 +363,22 @@ nennen können, die dabei von Bedeutung sind.
 
 1.8
 
-Umweltverträglichkeit Schädlingsbekämpfungsmittel hinsichtlich Abbaubarkeit und Umweltverhalten anhand von Entscheidungshilfen beurteilen können.
+6
+
+Umweltverträglichkeit Schädlingsbekämpfungsmittel hinsichtlich Abbaubarkeit und Umweltverhalten anhand von
+Entscheidungshilfen beurteilen können.
+
+Fachbewilligung für die allgemeine Schädlingsbekämpfung
 
 1.9
 
 Vorsorgeprinzip
 
-6
+814.812.32
 
 Das Vorsorgeprinzip und seine Bedeutung in der
 Schädlingsbekämpfung («so viel wie nötig, so wenig
 wie möglich») erläutern können.
-
-Fachbewilligung für die allgemeine Schädlingsbekämpfung
-
-814.812.32
 
 1.10 Schädlinge
 
@@ -380,14 +388,16 @@ beschreiben und Exemplare bestimmen können.
 
 1.11 Resistenzen
 
-Die Problematik der Resistenzbildung durch Anwendung von Schädlingsbekämpfungsmitteln erläutern
-können (Ursachen, Präventionsmassnahmen).
+Die Problematik der Resistenzbildung durch
+Anwendung von Schädlingsbekämpfungsmitteln
+erläutern können (Ursachen, Präventionsmassnahmen).
 
 1.12 Nichtzieltiere
 
-Situationen von Verfahren oder Anwendungen erläutern können, bei denen Nichtzieltiere gefährdet sind.
-Betroffene Wirbeltierarten nennen und geschützte
-Arten beschreiben können.
+Situationen von Verfahren oder Anwendungen
+erläutern können, bei denen Nichtzieltiere gefährdet
+sind. Betroffene Wirbeltierarten nennen und
+geschützte Arten beschreiben können.
 
 2
 
@@ -407,16 +417,32 @@ Sicherheitsdatenblätter Den grundlegenden Aufbau und Inhalte von Sicherheitsdat
 Vollzugsbehörde
 
 3
-
-Massnahmen zum Schutz der Umwelt und der Gesundheit
-
 3.1
 
+Die Ziele und wesentlichen Inhalte der Gesetze,
+Verordnungen und Richtlinien, die zum sachgemässen und sicheren Umgang mit Schädlingsbekämpfungsmitteln berücksichtigt werden müssen,
+aufzählen und erläutern können (insbesondere die
+entsprechenden Erlasse in den Gesetzgebungen über
+Chemikalien, Gesundheit und Sicherheit bei der
+Arbeit, Umweltschutz und Transport gefährlicher
+Güter).
+
+Die Vollzugsbehörden für den Gesundheits-, den
+Arbeitnehmer- und den Umweltschutz nennen
+können.
+
+Massnahmen zum Schutz der Umwelt und der Gesundheit
 Kennzeichnung gefähr- Das Kennzeichnungssystem, die Gefahrenmerkmale
 licher Eigenschaften
 und -symbole sowie die Bedeutung der R- und
 von Chemikalien
 S-Sätze erläutern können.
+
+7
+
+814.812.32
+
+Schutz des ökologischen Gleichgewichts
 
 3.2
 
@@ -435,20 +461,6 @@ Für ausgewählte Mittel, Verfahren und Einsatzorte
 mögliche Risiken für Anwender, indirekt Betroffene,
 Nichtzieltiere oder die Umwelt beschreiben können.
 
-Die Ziele und wesentlichen Inhalte der Gesetze,
-Verordnungen und Richtlinien, die zum sachgemässen und sicheren Umgang mit Schädlingsbekämpfungsmitteln berücksichtigt werden müssen, aufzählen und erläutern können (insbesondere die entsprechenden Erlasse in den Gesetzgebungen über Chemikalien, Gesundheit und Sicherheit bei der Arbeit,
-Umweltschutz und Transport gefährlicher Güter).
-
-Die Vollzugsbehörden für den Gesundheits-, den
-Arbeitnehmer- und den Umweltschutz nennen
-können.
-
-7
-
-814.812.32
-
-Schutz des ökologischen Gleichgewichts
-
 3.4
 
 Organisatorische
@@ -456,7 +468,8 @@ Massnahmen
 
 Auf die Mittel, Zieltierart und Zielort zugeschnittene
 organisatorische Massnahmen zum Schutz indirekt
-Betroffener (z.B. Bewohner) und der Umwelt erläutern können.
+Betroffener (z.B. Bewohner) und der Umwelt
+erläutern können.
 
 3.5
 
@@ -489,7 +502,8 @@ Schutzkleidung) erläutern können.
 Arbeitsmedizinische
 Untersuchungen
 
-Kriterien zur Notwendigkeit medizinischer Untersuchungen an Schädlingsbekämpferinnen und Schädlingsbekämpfern nennen können.
+Kriterien zur Notwendigkeit medizinischer Untersuchungen an Schädlingsbekämpferinnen und
+Schädlingsbekämpfern nennen können.
 
 3.9
 
@@ -512,21 +526,29 @@ behandelten Räume erforderlich sind.
 
 3.12 Störfälle
 
-Wichtige Störfälle im Zusammenhang mit Schädlingsbekämpfungsmitteln, deren Ursachen, Verkettungen und Auswirkungen kennen.
+Wichtige Störfälle im Zusammenhang mit
+Schädlingsbekämpfungsmitteln, deren Ursachen,
+Verkettungen und Auswirkungen kennen.
 
 3.13 Notfallplan und
 Notfallmeldung
 
 Alarm- und Einsatzpläne verstehen und anwenden
 können; die Notfallstellen und wichtige Angaben für
-eine Notfallmeldung nennen können (z.B. Schweizerisches Toxikologisches Informationszentrum
-[STIZ]).
+eine Notfallmeldung nennen können (z.B.
+Schweizerisches Toxikologisches Informationszentrum [STIZ]).
+
+8
+
+Fachbewilligung für die allgemeine Schädlingsbekämpfung
+
+814.812.32
 
 3.14 Erste-Hilfe-Vorsorge
 
 Geräte, Medikamente, Einrichtungen nennen können,
-die für die erste Hilfe bei Vergiftungen mit bestimmten Schädlingsbekämpfungsmitteln bereitzuhalten
-sind.
+die für die erste Hilfe bei Vergiftungen mit
+bestimmten Schädlingsbekämpfungsmitteln bereitzuhalten sind.
 
 3.15 Erste-HilfeMassnahmen
 
@@ -538,12 +560,6 @@ Notfall situationsgerecht umsetzen können.
 
 Den Begriff Antidot an einem Beispiel erläutern
 können.
-
-8
-
-Fachbewilligung für die allgemeine Schädlingsbekämpfung
-
-814.812.32
 
 4
 
@@ -593,8 +609,9 @@ Beschreiben können, wie man Schädlingsbekämpfungsmittel fachgerecht und siche
 Entsorgung
 
 Beschreiben können, wie Reste von Mitteln, von
-Gebrauchslösungen und Spülflüssigkeiten von Geräten zu entsorgen und welche Vorschriften zu beachten
-sind.
+Gebrauchslösungen und Spülflüssigkeiten von
+Geräten zu entsorgen und welche Vorschriften zu
+beachten sind.
 
 5
 
@@ -769,12 +786,12 @@ Hinreichende Berufserfahrung
 1. Wer eine Bestätigung des BAG, gestützt auf die Berufserfahrung in der Schweiz
 oder in einem EU- oder EFTA-Mitgliedstaat, beantragt, muss die Anforderungen
 erfüllen, die festgelegt sind in Artikel 3 der Richtlinie 74/556/EWG des Rates vom
-4. Juni 19744 über die Einzelheiten der Übergangsmassnahmen auf dem Gebiet der
+4. Juni 19745 über die Einzelheiten der Übergangsmassnahmen auf dem Gebiet der
 Tätigkeiten des Handels mit und der Verteilung von Giftstoffen und der Tätigkeiten,
 die die berufliche Verwendung dieser Stoffe umfassen, einschliesslich der Vermittlertätigkeiten.
 2. Als hinreichende Berufserfahrung gilt:
 
-4
+5
 
 a.
 
@@ -807,8 +824,9 @@ eine ununterbrochene fünfjährige Tätigkeit als Arbeitnehmerin bzw. Arbeitnehm
 vorherige Ausbildung nachweist, die durch ein staatlich anerkanntes Zeugnis
 bestätigt ist oder von einem zuständigen Berufsverband als vollwertig angesehen wird.
 
-ABl. L 307 vom 18.11.1974, S. 1. Die Texte der in dieser Verordnung erwähnten Rechtsakte der EU können bei der Anmeldestelle für Chemikalien, 3003 Bern, gegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse www.cheminfo.ch
-abgerufen werden.
+ABl. L 307 vom 18.11.1974, S. 1. Die Texte der in dieser Verordnung erwähnten Rechtsakte der EU können bei der Anmeldestelle für Chemikalien, 3003 Bern, gegen
+Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse
+www.cheminfo.ch abgerufen werden.
 
 13
 
