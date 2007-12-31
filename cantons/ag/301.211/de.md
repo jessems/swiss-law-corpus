@@ -1,0 +1,190 @@
+---
+jurisdiction: "AG"
+number: "301.211"
+title: "Pflegeverordnung"
+lang: "de"
+version: "2008-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/301.211/versions/583/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/1322"
+format: "lexwork"
+---
+
+301.211
+
+Pflegeverordnung
+
+(PflV)
+
+Vom 14.11.2007 (Stand 01.01.2008)
+
+Der Regierungsrat des Kantons Aargau,
+
+gestützt auf die §§ 12 Abs. 3, 19 Abs. 3 und 24 des Pflegegesetzes (PflG) vom 26. Juni 2007[^1] sowie § 2 Abs. 1 lit. a Ziff. 1 des Gesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung im Kanton Aargau (Ergänzungsleistungsgesetz Aargau, ELG-AG) vom 26. Juni 2007[^2],
+
+beschliesst:
+
+###### § 1 Bewilligungspflicht für stationäre Pflegeeinrichtungen; Bewilligungsvoraussetzungen
+
+<sup>1</sup> Die Heimleitung muss über eine abgeschlossene Ausbildung als Heimleiterin beziehungsweise Heimleiter oder eine vergleichbare Ausbildung sowie über Führungserfahrung und einen guten Leumund verfügen.
+
+<sup>2</sup> Die Pflegedienstleitung muss über eine abgeschlossene und durch das Schweizerische Rote Kreuz anerkannte Ausbildung in Gesundheits- und Krankenpflege sowie über Führungserfahrung und einen guten Leumund verfügen.
+
+<sup>3</sup> Die Stellvertretung der Pflegedienstleitung muss über die in Absatz 2 genannte Ausbildung verfügen.
+
+<sup>4</sup> Der Stellenplan muss in Bezug auf die Stellenprozente und die beruflichen Qualifikationen auf die Betreuungs- und Pflegebedürfnisse der Bewohnerinnen und Bewohner abgestimmt sein. Das Departement Gesundheit und Soziales erlässt hierzu Richtlinien, welche insbesondere einen Richtstellenplan enthalten.
+
+<sup>5</sup> Das Gebäude und die Ausstattung müssen derart sein, dass eine einwandfreie Pflege und Betreuung jederzeit gewährleistet ist.
+
+<sup>6</sup> Die bau-, feuer- und lebensmittelpolizeilichen Anforderungen müssen erfüllt sein.
+
+<sup>7</sup> Nicht unter die Bewilligungspflicht gemäss § 6 Abs. 1 PflG fällt die Betreuung und Pflege von Personen im Rahmen der Verwandten- und Nachbarschaftshilfe sowie der Ehegattin oder des Ehegatten, der Lebenspartnerin oder des Lebenspartners und der eingetragenen Partnerin oder des eingetragenen Partners.
+
+###### § 2 Zuständige Behörde
+
+<sup>1</sup> Zuständige Behörde gemäss § 6 PflG ist das Departement Gesundheit und Soziales.
+
+###### § 3 Gesuch
+
+<sup>1</sup> Das Gesuch um Erteilung der Bewilligung zur Eröffnung und zum Betrieb einer stationären Pflegeeinrichtung ist schriftlich dem Departement Gesundheit und Soziales einzureichen und muss folgende Angaben und Unterlagen enthalten:
+
+- a) Betriebskonzept mit Angaben über Art und Umfang der aufzunehmenden Personengruppen, das Betreuungs- und Pflegeangebot sowie die Organisations- und Führungsstruktur,
+- b) Statuten oder Stiftungsurkunde der Trägerschaft und Personalien der Mitglieder des geschäftsführenden Trägerschaftsorgans,
+- c) Personalien, Qualifikation und Strafregisterauszug der Heimleitung und der Pflegedienstleitung sowie Angaben zu deren Stellvertretungen,
+- d) Stellenplan inklusive Angaben zu Funktion und Qualifikation des Personals,
+- e) Anzahl Plätze sowie Anzahl der Bewohnerinnen und Bewohner der stationären Pflegeinrichtungen inklusive Angaben zur Pflegebedürftigkeit,
+- f) Bestätigungen über die Erfüllung der bau-, feuer- und lebensmittelpolizeilichen Anforderungen,
+- g) Angaben zur ärztlichen, pharmazeutischen und pflegerischen Betreuung inklusive Notfallkonzept,
+- h) Angaben zu weiteren Dienstleistungen der stationären Pflegeeinrichtung,
+- i) Angaben zur Qualitätssicherung,
+- k) Tarife und Taxen.
+
+<sup>2</sup> Das Departement Gesundheit und Soziales kann von der Trägerschaft und der Leitung zusätzliche Unterlagen einfordern.
+
+<sup>3</sup> Bei Gesuchen, die diesen Anforderungen nicht genügen, ist eine angemessene Nachfrist zur Verbesserung anzusetzen unter Androhung des Nichteintretens.
+
+###### § 4 Änderung der Verhältnisse
+
+<sup>1</sup> Wesentliche Änderungen der Organisation oder der Tätigkeit sind dem Departement Gesundheit und Soziales umgehend schriftlich und unter Beilage der erforderlichen Unterlagen zu melden.
+
+<sup>2</sup> Als wesentliche Änderungen gelten insbesondere:
+
+- a) Erweiterung oder Änderung des Angebots,
+- b) Änderung der Statuten oder der Stiftungsurkunde,
+- c) Wechsel der Heimleitung, der Pflegedienstleitung oder des Präsidiums der Trägerschaft,
+- d) Standortwechsel der Einrichtung und massgebliche Änderungen bei den Räumlichkeiten,
+- e) Änderung des Betriebskonzepts.
+
+<sup>3</sup> Das Departement Gesundheit und Soziales nimmt, soweit erforderlich, eine entsprechende Anpassung der bestehenden Bewilligung vor.
+
+###### § 5 Pflegeheimliste
+
+<sup>1</sup> Das Gesuch um Aufnahme auf die Pflegeheimliste ist, soweit möglich zusammen mit dem Gesuch gemäss § 3, schriftlich dem Departement Gesundheit und Soziales einzureichen und muss folgende Angaben und Unterlagen enthalten:
+
+- a) Angaben zur Bedarfssituation im Einzugsgebiet der stationären Pflegeeinrichtung,
+- b) Bezeichnung der Gemeinden, welche nach Auffassung der stationären Pflegeeinrichtung zu deren Einzugsgebiet gehören.
+
+###### § 6 Qualitätssicherung
+
+<sup>1</sup> Das Departement Gesundheit und Soziales setzt für die Sicherstellung der Qualitäts- und Leistungsfähigkeit im ambulanten und im stationären Bereich je eine aus Vertretungen des Kantons und der Leistungserbringer paritätisch zusammengesetzte Steuerungsgruppe ein.
+
+<sup>2</sup> Die Leistungserbringer der ambulanten und stationären Langzeitpflege sind verpflichtet, dem Departement Gesundheit und Soziales jährlich ein gemäss den Vorgaben der Steuerungsgruppe erstelltes Qualitäts-Reporting einzureichen.
+
+<sup>3</sup> Die Leistungserbringer sind verpflichtet, sich auf ihre Kosten und gemäss den Vorgaben der Steuerungsgruppe extern auditieren zu lassen.
+
+<sup>4</sup> Das Departement Gesundheit und Soziales sorgt für eine standardisierte Auswertung des Qualitäts-Reportings und der Audits. Es kann damit Dritte beauftragen.
+
+<sup>5</sup> Den Leistungserbringern wird in geeigneter Form Kenntnis von der Auswertung gegeben.
+
+###### § 7 Forum für Altersfragen
+
+<sup>1</sup> Das Forum für Altersfragen umfasst maximal 20 Mitglieder.
+
+<sup>2</sup> Bei der Zusammensetzung ist eine ausgewogene Vertretung der Regionen zu gewährleisten.
+
+###### § 8 Hilfe und Pflege zu Hause; Grundsätze
+
+<sup>1</sup> Die Gemeinden richten das Angebot im Bereich Hilfe und Pflege zu Hause darauf aus, Personen aller Altersgruppen, die Hilfe und/oder Pflege benötigen, das Verbleiben zu Hause zu ermöglichen, solange es für sie und ihr persönliches Umfeld realisierbar ist und ihre Sicherheit gewährleistet ist.
+
+<sup>2</sup> Das Angebot orientiert sich am Bedarf und umfasst sowohl Langzeit- als auch Akutsituationen.
+
+<sup>3</sup> Das Angebot muss im Weiteren die spezialisierten Pflegeangebote der Kinderspitex und der ambulanten Onkologiepflege umfassen.
+
+###### § 9 Inhaltliches Mindestangebot
+
+<sup>1</sup> Das Mindestangebot im Bereich Hilfe zu Hause umfasst
+
+- a) die Hilfe und Unterstützung im Haushalt (hauswirtschaftliche Leistungen),
+- b) die Unterstützung bei der Erledigung von Alltagsaufgaben,
+- c) als Überbrückung die stellvertretende Übernahme der Haushaltsführung sowie der Kinderbetreuung, wenn der betreuende Elternteil ausfällt.
+
+<sup>2</sup> Das Mindestangebot im Bereich Pflege zu Hause umfasst
+
+- a) Gesundheitsförderung und -erhaltung,
+- b) Unterstützung in der Behandlung und im Umgang mit Auswirkungen von Krankheiten und deren Therapien,
+- c) Beratung, Begleitung pflegender Angehöriger und Koordination der notwendigen Leistungen.
+
+###### § 10 Zeitliches Mindestangebot
+
+<sup>1</sup> Leistungen der Hilfe zu Hause sind tagsüber anzubieten
+
+- a) von Montag bis Freitag,
+- b) am Wochenende, soweit dies zur Entlastung des betreuenden Umfelds erforderlich ist.
+
+<sup>2</sup> Leistungen der Pflege zu Hause sind anzubieten
+
+- a) tagsüber an allen Wochentagen,
+- b) abends und nachts ausschliesslich bei bestehenden Betreuungsverhältnissen.
+
+###### § 11 Anerkannte Tagestaxen gemäss § 2 Abs. 1 lit. a Ziff. 1 ELG-AG
+
+<sup>1</sup> Bei Personen, die dauernd oder längere Zeit in einem Heim oder Spital leben (in Heimen oder Spitälern lebende Personen) wird gemäss § 2 Abs. 1 lit. a Ziff. 1 ELG–AG als Ausgabe eine Tagestaxe von maximal Fr. 150.– anerkannt.
+
+###### § 12 Auskunftspflicht
+
+<sup>1</sup> Die ambulanten und stationären Leistungserbringer reichen dem Departement Gesundheit und Soziales bis Ende März die Somed-Statistik beziehungsweise die Spitex-Statistik ein, soweit diese nicht direkt von den eidgenössischen oder kantonalen statistischen Ämtern erhältlich sind. Das Departement Gesundheit und Soziales kann weitere Informationen und Daten einholen, soweit diese zur Erfüllung seiner Aufgaben notwendig sind.
+
+<sup>2</sup> Das Departement Gesundheit und Soziales stellt den Gemeinden die für deren Aufgabenerfüllung erforderlichen Daten in geeigneter Form zur Verfügung. Vorbehalten bleibt die in Leistungsvereinbarungen getroffenen Abmachungen über die Auskunftspflicht der Leistungserbringer gegenüber den Gemeinden.
+
+###### § 13 Übergangsrecht
+
+<sup>1</sup> Die Gemeinden sorgen für die Erstellung der Planung gemäss § 11 Abs. 1 PflG bis spätestens 2 Jahren nach Genehmigung der Pflegeheimkonzeption durch den Regierungsrat.
+
+<sup>2</sup> Das Mindesangebot gemäss den §§ 9 und 10 muss spätestens ab 1. Januar 2009 umgesetzt sein.
+
+<sup>3</sup> Bei bestehenden stationären Pflegeeinrichtungen kann bei nachgewiesener Qualitäts- und Leistungsfähigkeit die Bewilligung auch erteilt werden, wenn die Voraussetzung gemäss § 1 Abs. 1 nicht erfüllt ist. Bei einem späteren Wechsel der Heimleitung muss § 1 Abs. 1 jedoch vollständig erfüllt sein.
+
+<sup>4</sup> Für die unter § 20 Abs. 2 PflG fallenden Bauvorhaben gelten die Bestimmungen der Vollziehungsverordnung zum Gesetz über den Bau, Ausbau und Betrieb sowie die Finanzierung der Spitäler und Krankenheime (Spitalgesetz) vom 20. März 1972[^3].
+
+###### § 14 Publikation und Inkrafttreten
+
+<sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 2008 in Kraft.
+
+Aarau, 14. November 2007
+
+Regierungsrat Aargau
+
+Landammann
+
+Hasler
+
+Staatsschreiber
+
+Dr. Grünenfelder
+
+2007 S. 504
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 14.11.2007 | 01.01.2008 | Erlass | Erstfassung | 2007 S. 504 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 14.11.2007 | 01.01.2008 | Erstfassung | 2007 S. 504 |
+
+[^1]: SAR 301.200
+[^2]: SAR 831.300
+[^3]: AGS Bd. 8 S. 93; aufgehoben (AGS 2007 S. 510)
