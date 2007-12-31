@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1371_1371_1371"
 title: "Ordonnance du 12 avril 1995 sur la compensation des risques dans l'assurance-maladie (OCoR)"
 short: "OCoR"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1371_1371_1371/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1371_1371_1371-20070101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1371_1371_1371/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1371_1371_1371-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ dans l’assurance-maladie (OCoR1)
 
 832.112.1
 
-du 12 avril 1995 (Etat le 5 décembre 2006)
+du 12 avril 1995 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 18 et 105 de la loi fédérale du 18 mars 1994 sur l’assurance-maladie2
@@ -504,22 +504,15 @@ Dispositions finales
 1 L’ordonnance IX du 31 août 199229 sur l’assurance-maladie concernant la com-
 
 pensation des risques entre les caisses-maladie (ordonnance IX) est abrogée.
-2 La compensation des risques 1994 et 1995 est soumise à l’ancien droit. Si la com-
-
-pensation des risques est transférée du Concordat suisse des assureurs maladie à
-l’institution commune, l’art. 15 de la présente ordonnance est également applicable à
-la compensation des risques selon l’ancien droit, dans la mesure où l’OFSP n’a pas
-déjà notifié une décision.
-3 Pour les années civiles 1995 et 1996, les assureurs fournissent leurs données à l’or-
-
-gane chargé de gérer la compensation des risques tant d’après les art. 3 et 12 de
-l’ordonnance IX que d’après les art. 2 et 10 de la présente ordonnance.
+2 et 3 ...30
 4 La présente ordonnance entre en vigueur le 1er janvier 1996 et s’applique jusqu’au
 
 31 décembre 2005.
 5 La durée de validité de la présente ordonnance est prolongée de 5 ans après l’expi-
 
-ration du délai prévu à l’al. 4.30
+ration du délai prévu à l’al. 4.31
+
+Disposition finale de la modification du 15 juin 199832
 
 26
 27
@@ -527,6 +520,8 @@ ration du délai prévu à l’al. 4.30
 28
 29
 30
+31
+32
 
 8
 
@@ -537,30 +532,27 @@ Conseil fédéral à la révision totale de la procédure fédérale, avec effet
 Nouvelle teneur selon le ch. I de l’O du 9 nov. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5643).
 [RO 1992 1738, 1993 2013]
+Abrogés par le ch. IV 52 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 Introduit par le ch. I de l’O du 9 nov. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5643).
+RO 1998 1841. Abrogée par le ch. IV 52 de l’O du 22 août 2007 relative à la mise à jour
+formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
 Compensation des risques
 
 832.112.1
 
-Disposition finale de la modification du 15 juin 199831
-La compensation des risques 1997 et la compensation des risques 1998 s’effectuent
-selon le droit antérieur.
-
-Disposition finale de la modification du 3 décembre 200432
-L’art. 6, al. 4, ne s’applique pas au versement des acomptes selon le calcul provisoire de la compensation pour l’année 2005.
-
-Disposition finale de la modification du 9 novembre 200533
+Disposition finale de la modification du 3 décembre 200433
+Disposition finale de la modification du 9 novembre 200534
 La présente modification s’applique à la compensation définitive des risques à partir
 de l’année 2004.
 
-31
-32
 33
+34
 
-RO 1998 1841
-RO 2004 5079
+RO 2004 5079. Abrogée par le ch. IV 52 de l’O du 22 août 2007 relative à la mise à jour
+formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 RO 2005 5643
 
 9
