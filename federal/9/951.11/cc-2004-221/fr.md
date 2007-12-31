@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/221"
 title: "Loi fédérale du 3 octobre 2003 sur la Banque nationale suisse (Loi sur la Banque nationale, LBN)"
 short: "LBN"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/221/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-221-20070101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/221/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-221-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la Banque nationale suisse
 951.11
 
 (Loi sur la Banque nationale, LBN)
-du 3 octobre 2003 (Etat le 13 juin 2006)
+du 3 octobre 2003 (Etat le 1er janvier 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 99, 100 et 123 de la Constitution1,
@@ -617,10 +617,9 @@ capital-actions est versé.
 
 tion et pour deux tiers aux cantons. Le département et la Banque nationale conviennent pour une période donnée du montant annuel du bénéfice versé à la Confédération et aux cantons, dans le but d’assurer une répartition constante à moyen terme.
 Les cantons sont informés préalablement.
-3 La part revenant aux cantons est répartie à raison de ⅝ en fonction de leur popula-
+3 La part revenant aux cantons est répartie en fonction de leur population résidante.
 
-tion résidente ordinaire et à raison de ⅜ en fonction de leur capacité financière. Le
-Conseil fédéral règle les modalités après avoir entendu les cantons.
+Le Conseil fédéral règle les modalités après avoir entendu les cantons.8
 Art. 32
 
 Liquidation
@@ -659,7 +658,13 @@ de banque, sur demande de l’organe de révision ou si des actionnaires représ
 ensemble 10 % au moins du capital-actions le requièrent par écrit en indiquant les
 objets à inscrire à l’ordre du jour ainsi que leurs propositions.
 
+8
+
 10
+
+Nouvelle teneur selon le ch. II 33 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
+vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
 
 Loi sur la Banque nationale
 
@@ -843,7 +848,7 @@ j.
 
 il fixe dans un règlement le montant des indemnités de ses membres ainsi
 que le salaire des membres de la direction générale; l’art. 6a, al. 1 à 6, de la
-loi du 24 mars 2000 sur le personnel de la Confédération8 est applicable par
+loi du 24 mars 2000 sur le personnel de la Confédération9 est applicable par
 analogie;
 
 k.
@@ -885,7 +890,7 @@ Conditions
 chable et avoir une expérience reconnue dans les domaines monétaire, bancaire et
 financier. Ils doivent être de nationalité suisse et avoir leur domicile en Suisse.
 
-8
+9
 
 RS 172.220.1
 
@@ -976,8 +981,7 @@ Election et conditions
 d’une ou de plusieurs personnes physiques ou morales. Les réviseurs sont élus pour
 un an. Leur mandat est renouvelable.
 2 Les réviseurs doivent avoir les qualifications professionnelles particulières définies
-à l’art. 727b CO9; ils doivent être indépendants du conseil de banque, de la direction
-générale et des principaux actionnaires.
+à l’art. 727b CO10; ils doivent être indépendants du conseil de banque, de la direction générale et des principaux actionnaires.
 
 Art. 48
 
@@ -1017,7 +1021,7 @@ Echange d’informations
 La Banque nationale est autorisée à transmettre aux autorités suisses chargées de la
 surveillance des marchés financiers les renseignements et les documents non accessibles au public dont elles ont besoin pour s’acquitter de leurs tâches.
 
-9
+10
 
 RS 220
 
@@ -1033,7 +1037,7 @@ Responsabilité
 
 1 La responsabilité de la Banque nationale, de ses organes et de ses employés est
 
-régie par la loi du 14 mars 1958 sur la responsabilité10.
+régie par la loi du 14 mars 1958 sur la responsabilité11.
 2 Pour les actes relevant du droit privé, la responsabilité de la Banque nationale, de
 
 ses organes et de ses employés est régie par le droit privé.
@@ -1052,8 +1056,8 @@ sont rendues sous la forme de décisions sujettes à recours.
 2 Les décisions entrées en force qui ordonnent le paiement d’une somme d’argent
 
 sont assimilées à des jugements exécutoires au sens de l’art. 80 de la loi fédérale du
-11 avril 1889 sur la poursuite pour dettes et la faillite11.
-Art. 5312
+11 avril 1889 sur la poursuite pour dettes et la faillite12.
+Art. 5313
 
 Voies de droit
 
@@ -1088,9 +1092,9 @@ Abrogation et modification du droit en vigueur
 
 Art. 55
 L’abrogation et la modification du droit en vigueur sont réglées en annexe.
-10
 11
 12
+13
 
 16
 
@@ -1118,7 +1122,7 @@ Art. 57
 
 Réduction du capital-actions et transfert du fonds de réserve
 
-1 Les art. 732 à 735 CO13 ne sont pas applicables à la réduction du capital-actions de
+1 Les art. 732 à 735 CO14 ne sont pas applicables à la réduction du capital-actions de
 
 la Banque nationale, qui passe de 50 millions à 25 millions de francs (art. 25).
 2 Le fonds de réserve est transféré aux provisions visées à l’art. 30, al. 1.
@@ -1147,11 +1151,11 @@ Art. 59
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur:14 1er mai 2004
+Date de l’entrée en vigueur:15 1er mai 2004
 Annexe ch. II/5 art. 4: 1er janvier 2005
 
-13
 14
+15
 
 RS 220
 ACF du 24 mars 2004 (RO 2004 2002)
@@ -1170,36 +1174,36 @@ I
 Les actes mentionnés ci-après sont abrogés:
 1.
 
-la loi fédérale du 21 septembre 1939 sur le livre de la dette de la Confédération15;
+la loi fédérale du 21 septembre 1939 sur le livre de la dette de la Confédération16;
 
 2.
 
-la loi du 23 décembre 1953 sur la Banque nationale16;
+la loi du 23 décembre 1953 sur la Banque nationale17;
 
 3.
 
 l’arrêté fédéral du 26 juin 1930 sur la participation de la Banque nationale
-suisse à la Banque des Règlements Internationaux17;
+suisse à la Banque des Règlements Internationaux18;
 
 4.
 
 l’arrêté fédéral du 28 novembre 1996 renouvelant le privilège d’émission de
-la Banque nationale suisse18.
+la Banque nationale suisse19.
 
 II
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-1. Loi fédérale d’organisation judiciaire du 16 décembre 194319
+1. Loi fédérale d’organisation judiciaire du 16 décembre 194320
 Art. 98, let. abis
 ...
 Art. 116, let. d
 ...
 
-15
 16
 17
 18
 19
+20
 
 18
 
@@ -1225,41 +1229,41 @@ Loi sur la Banque nationale
 
 951.11
 
-2. Code des obligations20
+2. Code des obligations21
 Art. 1028, al. 2
 ...
 Art. 1118
 ...
 
-3. Loi fédérale du 6 octobre 1989 sur les finances de la Confédération21
+3. Loi fédérale du 6 octobre 1989 sur les finances de la Confédération22
 Art. 36, al. 3
 ...
 
-4. Loi fédérale du 18 mars 1994 sur les fonds de placement22
+4. Loi fédérale du 18 mars 1994 sur les fonds de placement23
 Art. 64
 Abrogé
 Art. 70, al. 1, let. d
 Abrogée
 
-5. Loi du 8 novembre 1934 sur les banques23
+5. Loi du 8 novembre 1934 sur les banques24
 Art. 1bis
 ...
 Art. 4
 ...
 Chapitre V (art. 7 à 9)
 Abrogé
-20
 21
-
 22
+
 23
+24
 
 RS 220. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 [RO 1990 985, 1995 836 ch. II, 1996 3042, 1997 2022 annexe ch. 2 2465 appendice
 ch. 11, 1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch. 7,
 2001 707 art. 31 ch. 2, 2002 2471, 2003 535 3543 annexe ch. II 7 4265 5191,
 2004 1633 ch. I 6 2143]
-RS 951.31
+[RO 1994 2523, 2000 2355 annexe ch. 27. RO 2006 5379 annexe ch. I]
 RS 952.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
 19
@@ -1284,13 +1288,13 @@ Art. 48
 Art. 49, al. 1, let. e
 ...
 
-6. Loi du 24 mars 1995 sur les bourses24
+6. Loi du 24 mars 1995 sur les bourses25
 Art. 10bis
 ...
 Art. 34bis
 ...
 
-24
+25
 
 20
 
