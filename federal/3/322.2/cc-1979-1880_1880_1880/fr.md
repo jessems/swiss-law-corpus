@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1880_1880_1880"
 title: "Ordonnance du 24 octobre 1979 concernant la justice pénale militaire (OJPM)"
 short: "OJPM"
 lang: "fr"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1880_1880_1880/20050701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1880_1880_1880-20050701-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1880_1880_1880/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1880_1880_1880-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernant la justice pénale militaire
 322.2
 
 (OJPM)
-du 24 octobre 1979 (Etat le 12 juillet 2005)
+du 24 octobre 1979 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 81, al. 5, 195, al. 5, 199 et 214 du code pénal militaire du 13 juin 1927 (CPM)1,
@@ -40,9 +40,9 @@ Mutation6
 1 Les demandes de transfert à la justice militaire doivent être adressées à l’auditeur
 
 en chef par la voie hiérarchique.
-2 Le transfert a lieu conformément aux dispositions de l’ordonnance du 7 décembre
+2 Le transfert a lieu conformément aux dispositions de l’ordonnance du 10 décembre
 
-1998 sur les contrôles militaires7 et de l’ordonnance du 19 novembre 2003 concernant les obligations militaires8.9
+2004 sur les contrôles militaires7 et de l’ordonnance du 19 novembre 2003 concernant les obligations militaires8.9
 
 RO 1979 1880
 1
@@ -52,7 +52,11 @@ RS 322.1
 3
 RS 510.10
 4
-RS 631.0
+[RS 6 469; RO 1956 635, 1959 1397 art. 11 ch. III, 1973 644, 1974 1857 annexe ch. 7,
+1980 1793, 1992 1670 ch. III, 1994 1634 ch. I 3, 1995 1816, 1996 3371 annexe 2 ch. 2,
+1997 2465 appendice ch. 13, 2000 1300 art. 92 1891 ch. VI 6, 2002 248 ch. I 1 art. 41,
+2004 4763 annexe ch. II 1, 2006 2197annexe ch. 50. RO 2007 1411 art. 131 al. 1]. Voir
+actuellement la loi du 18 mars 2005 (RS 631.0)
 5
 Nouvelle teneur selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4541).
@@ -60,13 +64,12 @@ Nouvelle teneur selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 29 nov. 1993, en vigueur depuis le 1er janv. 1994
 (RO 1993 3298).
 7
-[RO 1999 941 2903 art. 121 ch. 1, 2001 190 ch. I art. 121 ch. 1. RO 2004 5299 art. 43].
-Voir actuellement l'O du 10 déc. 2004 (RS 511.22).
+RS 511.22
 8
 RS 512.21
 9
-Nouvelle teneur selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4541).
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5631).
 
 1
 
@@ -1314,7 +1317,7 @@ personne assurée par cette assurance;
 
 Introduit par le ch. I de l’O du 29 nov. 1993 (RO 1993 3298). Nouvelle teneur selon le
 ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4541).
-Nouvelle teneur selon le ch. 4 de l'annexe à l'O du 27 avril 2005, en vigueur depuis le
+Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 27 avril 2005, en vigueur depuis le
 1er juillet 2005 (RO 2005 2885).
 
 322.2
@@ -1938,239 +1941,166 @@ Compétence des tribunaux militaires
 Ch. 1
 
 For de l’incorporation
-(art. 26 PPM)
+(Art. 26 PPM)
 
-Les militaires incorporés dans les Grandes Unités et corps de troupe, formations de
+1 Les militaires incorporés dans les Grandes Unités et corps de troupe, formations de
+
 l’armée et formations d’application sont soumis à la juridiction des tribunaux militaires comme suit:
-Tribunal militaire 1
-
-rég ter 1
-br bl 1
+Tribunal militaire 1 rég ter 1
 br inf 2
-militaires francophones du cdmt gren 1
-militaires francophones de la FOAP bl 3
-militaires francophones de la FOAP séc mil 7
-
-Tribunal militaire 2
-
-br log 1
-FOAP inf 3
-FOAP av 31
-militaires francophones de la FOAP art 1
-militaires francophones de la FOAP G, sauv 5
-militaires francophones de la FOAP inf 6
+br bl 1
+Tribunal militaire 2 militaires francophones de la br log 1
+militaires francophones de la FOAP inf 3/6
+militaires francophones de la FOAP bl/art
+militaires francophones de la FOAP G/sauv 5
+militaires francophones de la FOAP av 31
 militaires francophones de la FOAP DCA 33
-militaires francophones de la FOAP aide cdmt FA 34
-
-Tribunal militaire 3
-
-br inf mont 10
+Tribunal militaire 3 br inf mont 10
+militaires francophones de la séc mil
 militaires francophones de la br aide cdmt 41
-militaires francophones de la FOAP trm et aide cdmt 1
 militaires francophones de la FOAP log 2
-militaires francophones engagées pour la promotion
-de la paix
-
-Tribunal militaire 4
-
-militaires germanophones de la rég ter 1
+militaires francophones de la FOAP aide cdmt 30
+militaires francophones engagés pour la promotion de la paix
+Tribunal militaire 4 br log 1
 br aide cdmt 41
-cdmt gren 1
-FOAP art 1
-FOAP log 2
-FOAP bl 3
-FOAP séc mil 7
-militaires germanophones de la br log 1
-militaires germanophones de la br bl 1
+militaires germanophones de la rég ter 1
+militaires germanophones de la séc mil
 militaires germanophones de la br inf 2
-militaires germanophones de la FOAP inf 3
+militaires germanophones de la br bl 1
+militaires germanophones de la FOAP bl/art
+militaires germanophones de la FOAP log 2
+Tribunal militaire 5 rég ter 2
+br inf 4
+br inf 5
+militaires germanophones de la FOAP G/sauv 5
+militaires germanophones de la FOAP av 31
+militaires germanophones de la FOAP DCA 33
 
 106
 
 28
 
-Nouvelle teneur selon le ch. II al. 1 de l’O du 29 oct. 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4541, 2004 807).
+Nouvelle teneur selon le ch. II de l’O du 31 oct. 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 5631).
 
 322.2
 
 Ordonnance
 
-Tribunal militaire 5
-
-rég ter 2
-br inf 4
-br inf 5
-FOAP G, sauv5
-FOAP DCA 33
-militaires germanophones de la FOAP av 31
-
-Tribunal militaire 6
-
-rég ter 4
+Tribunal militaire 6 rég ter 4
 br inf 7
 br bl 11
-FOAP trm et aide cdmt 1
-FOAP inf 6
-FOAP aide cdmt FA 34
-militaires germanophones engagées pour la promotion
-de la paix
-
-Tribunal militaire 7
-
-rég ter 3
+militaires germanophones de la FOAP aide cdmt 30
+militaires germanophones engagés pour la promotion de la paix
+Tribunal militaire 7 rég ter 3
 br inf mont 12
 militaires germanophones de la br inf mont 9
 militaires germanophones de la br inf mont 10
-
-Tribunal militaire 8
-
-br inf mont 9
-militaires italophones engagées pour la promotion
-de la paix
+militaires germanophones de la FOAP inf 3/6
+Tribunal militaire 8 br inf mont 9
+militaires italophones engagés pour la promotion de la paix
 tous les militaires italophones
-
 Ch. 2
 
 For des écoles, des stages de formation et des cours
-(art. 27 PPM)
+(Art. 27 PPM)
 
-1 Les militaires d’une école, d’un stage de formation ou d’un cours qui accomplis-
+1 Les militaires d’une école, d’un stage de formation ou d’un cours qui accom-
 
-sent un service en dehors des formations sont, pour ce qui est de la poursuite et du
-jugement des infractions, justiciables:
+plissent un service en dehors des formations sont, pour ce qui est de la poursuite et
+du jugement d’infractions, justiciables:
 a.
 
-En cas de service dans le cadre d’une formation d’application: du tribunal
+en cas de service dans le cadre d’une formation d’application: du tribunal
 militaire compétent à l’égard de ce dernier;
 
 b.
 
-En cas de service dans le cadre de l’instruction supérieure des cadres (ISC):
+en cas de service dans le cadre de l’instruction supérieure des cadres (ISC):
 du tribunal militaire compétent à l’égard de cette dernière;
 
 c.
 
-Dans tous les autres cas: du tribunal militaire compétent à l’égard de
-l’emplacement du commandement. Ce tribunal reste compétent dans le cas
-d’un déplacement provisoire de l’école, du stage de formation ou du cours et
-aussi dans le cas d’une répartition des troupes sur divers emplacements.
+dans tous les autres cas: du tribunal militaire compétent à l’égard de
+l’emplacement du commandement; ce tribunal reste compétent dans le cas
+d’un déplacement provisoire de l’école, du stage de formation ou du cours,
+et dans le cas d’une répartition des troupes sur divers emplacements.
+
+2 Les compétences sont réglées comme suit:
+Militaires germanophones Militaires francophones
+
+Formations d’application (FOAP)
+FOAP inf 3/6
+FOAP bl/art
+FOAP G/sauv 5
+FOAP log 2
+FOAP aide cdmt 30
+FOAP av 31
+FOAP DCA 33
+Instruction supérieure des cadres (ISC)
+
+Trib mil 7
+Trib mil 4
+Trib mil 5
+Trib mil 4
+Trib mil 6
+Trib mil 5
+Trib mil 5
+Trib mil 5
+
+Trib mil 2
+Trib mil 2
+Trib mil 2
+Trib mil 3
+Trib mil 3
+Trib mil 2
+Trib mil 2
+Trib mil 3
+
+3 Les militaires italophones de toutes les écoles, stages de formation et cours sont
+justiciables du tribunal militaire 8.
 
 29
 
 322.2
+Ch. 3
 
 Justice pénale militaire
 
-2 Les compétences sont réglées comme suit:
-
-Formations d’application:
-FOAP art 1
-FOAP log 2
-FOAP inf 3
-FOAP bl 3
-FOAP G, sauv 5
-FOAP inf 6
-FOAP séc mil 7
-FOAP av 31
-FOAP DCA 33
-FOAP aide cdmt FA 34
-FOAP trm et aide cdmt 1
-Instruction supérieure des cadres (ISC)
-
-Militaires
-germanophones
-
-Militaires
-francophones
-
-Mil Ger 4
-Mil Ger 4
-Mil Ger 4
-Mil Ger 4
-Mil Ger 5
-Mil Ger 6
-Mil Ger 4
-Mil Ger 5
-Mil Ger 5
-Mil Ger 6
-Mil Ger 6
-Mil Ger 5
-
-Trib mil 2
-Trib mil 3
-Trib mil 2
-Trib mil 1
-Trib mil 2
-Trib mil 2
-Trib mil 1
-Trib mil 2
-Trib mil 2
-Trib mil 2
-Trib mil 3
-Trib mil 3
-
-3 Les militaires italophones de toutes les écoles, stages de formation et cours sont
-
-justiciables du tribunal militaire 8.
-Ch. 3
-
 For du lieu de commission
-(art. 28 PPM)
+(Art. 28 PPM)
 
 La compétence locale des tribunaux militaires est la suivante:
-Tribunal militaire 1
-Tribunal militaire 2
-
-Tribunal militaire 3
-
-Tribunal militaire 4
-
-Tribunal militaire 5
+Tribunal militaire 1 Partie de la zone de la rég ter 1: canton de Genève, canton de
+Vaud
+Tribunal militaire 2 Partie de la zone de la rég ter 1: canton du Jura, canton de
+Neuchâtel, canton de Fribourg à l’exception des
+arrondissements de la Singine et du Lac, canton de Berne:
+districts de Courtelary, de Moutier et de La Neuveville
+Tribunal militaire 3 Partie de la zone de la rég ter 1: canton du Valais à l’exception
+des districts de Brigue, de Conche, de Loèche, de Rarogne
+oriental, de Rarogne occidental et de Viège
+Tribunal militaire 4 Partie de la zone de la rég ter 1: canton de Berne à l’exception
+des districts de Courtelary, de Moutier et de La Neuveville,
+canton du Valais: districts de Brigue, de Conche, de Loèche, de
+Rarogne oriental, de Rarogne occidental et de Viège, canton de
+Fribourg: arrondissements de la Singine et du Lac
+Tribunal militaire 5 Zone de la rég ter 2: canton de Bâle-Ville, canton de BâleCampagne, canton de Soleure, canton d’Argovie, canton de
+Lucerne, canton d’Obwald, canton de Nidwald
+Tribunal militaire 6 Zone de la rég ter 4: canton de Schaffhouse, canton de Zurich,
+canton de Thurgovie, canton de Saint-Gall, canton d’Appenzell
+Rh.-Int., canton d’Appenzell Rh.-Ext., canton de Glaris
+Tribunal militaire 7 Partie de la zone de la rég ter 3: canton de Zoug, canton de
+Schwyz, canton d’Uri, canton des Grisons à l’exception du
+district de Moësa
+Tribunal militaire 8 Partie de la zone de la rég ter 3: canton du Tessin, canton des
+Grisons: district de Moësa
 
 30
 
-Partie de la zone de la rég ter 1: canton de Genève, canton de
-Vaud
-Partie de la zone de la rég ter 1: canton du Jura, canton de
-Neuchâtel, canton de Fribourg à l’exception des arrondissements de la Singine et du Lac, canton de Berne: districts de
-Courtelary, de Moutier et de La Neuveville
-Partie de la zone de la rég ter 1: canton du Valais
-à l’exception des districts de Brigue, de Conches, de Loèche,
-de Rarogne oriental, de Rarogne occidental et de Viège
-Partie de la zone de la rég ter 1: canton de Berne
-à l’exception des districts de Courtelary, de Moutier et de
-La Neuveville, canton du Valais: districts de Brigue,
-de Conches, de Loèche, de Rarogne oriental, de Rarogne
-occidental et de Viège, canton de Fribourg: arrondissements
-de la Singine et du Lac
-Zone de la rég ter 2: canton de Bâle-Ville, canton de BâleCampagne, canton de Soleure, canton d’Argovie, canton de
-Lucerne, canton d’Obwald, canton de Nidwald
+322.2
 
 Ordonnance
-
-Tribunal militaire 6
-
-Tribunal militaire 7
-Tribunal militaire 8
-
-322.2
-
-Zone de la rég ter 4: canton de Schaffhouse, canton de
-Zurich, canton de Thurgovie, canton de Saint-Gall, canton
-d’Appenzell Rh.-Int., canton d’Appenzell Rh.-Ext., canton
-de Glaris
-Partie de la zone de la rég ter 3: canton de Zoug, canton de
-Schwyz, canton d’Uri, canton des Grisons à l’exception du
-district de Moësa
-Partie de la zone de la rég ter 3: canton du Tessin, canton des
-Grisons: district de Moësa
-
-31
-
-322.2
-
-Justice pénale militaire
 
 Annexe 2107
 (art. 96)
@@ -2242,8 +2172,6 @@ m. les commandants de bataillon et de groupe;
 
 107
 
-32
-
 n.
 
 les commandants d’aérodrome;
@@ -2259,9 +2187,13 @@ le commandant infrastructure et exploitation;
 Nouvelle teneur selon le ch. II de l’O du 29 oct. 2003, en vigueur depuis le 1er mars 2004
 (RO 2003 4541, 2004 943).
 
-Ordonnance
+31
 
 322.2
+
+32
+
+Justice pénale militaire
 
 q.
 
@@ -2275,17 +2207,21 @@ s.
 
 les militaires de métier avec le grade d’officier en tant qu’instructeur d’unité.
 
-33
-
 322.2
 
-Justice pénale militaire
+Ordonnance
 
 Annexe 3108
 
 108
 
-34
-
 Abrogée par le ch. II al. 2 de l’O du 29 oct. 2003, avec effet au 1er janv. 2004
 (RO 2003 4541).
+
+33
+
+322.2
+
+34
+
+Justice pénale militaire

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1880_1880_1880"
 title: "Ordinanza del 24 ottobre 1979 concernente la giustizia penale militare (OGPM)"
 short: "OGPM"
 lang: "it"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1880_1880_1880/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1880_1880_1880-20050701-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1880_1880_1880/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1880_1880_1880-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente la giustizia penale militare
 322.2
 
 (OGPM)
-del 24 ottobre 1979 (Stato 12 luglio 2005)
+del 24 ottobre 1979 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 81 capoverso 5, 195 capoverso 5, 199 e 214 del Codice penale
@@ -40,15 +40,9 @@ la via di servizio, all’uditore in capo.
 2 Il
 
 trasferimento avviene conformemente alle disposizioni dell’ordinanza del
-7 dicembre 19986 sui controlli militari e dell’ordinanza del 19 novembre 20037
+10 dicembre 20046 sui controlli militari e dell’ordinanza del 19 novembre 20037
 concernente l’obbligo di prestare servizio militare.8
-Art. 29
 
-Obbligo di servizio dei membri della giustizia militare
-
-1 I membri della giustizia militare si tengono costantemente pronti a entrare in servi-
-
-zio, sempre che non siano in congedo o dispensati. Nel quadro del totale obbligatorio
 RU 1979 1880
 1
 RS 321.0
@@ -57,28 +51,34 @@ RS 322.1
 3
 RS 510.10
 4
-RS 631.0
+[CS 6 475; RU 1956 639, 1959 1400 art. 11 n. III, 1973 644, 1974 1857 all. n. 7, 1980
+1793 n. I 1, 1992 1670 n. III, 1994 1634 n. I 3, 1995 1816, 1996 3371 all. 2 n. 2, 1997
+2465 all. n. 13, 2000 1300 art. 92 1891 n. VI 6, 2002 248 n. I 1 art. 41, 2004 4763
+all. n. II 1, 2006 2197 all. n. 50. RU 2007 1411 art. 131 cpv. 1]. Vedi ora la L
+del 18 mar. 2005 sulle dogane (RS 631.0)
 5
 Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4541).
 6
-[RU 1999 941 2903 art. 121 n. 1, 2001 190 I art. 121 n. 1. RU 2004 5299 art. 43]. Vedi
-ora l'O del 10 dic. 2004 sui controlli militari (RS 511.22).
+RS 511.22
 7
 RS 512.21
 8
-Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4541).
-9
-Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4541).
+Nuovo testo giusta il n. I dell’O del 31 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5631).
 
 1
 
 322.2
+Art. 29
 
 Giustizia penale militare
 
+Obbligo di servizio dei membri della giustizia militare
+
+1 I membri della giustizia militare si tengono costantemente pronti a entrare in servi-
+
+zio, sempre che non siano in congedo o dispensati. Nel quadro del totale obbligatorio
 dei loro giorni di servizio, essi prestano servizio secondo il bisogno per l’intera
 durata dell’obbligo di prestare servizio militare. Essi sono soggetti all’obbligo di
 prestare servizio militare fino alla fine dell’anno in cui compiono 50 anni. L’obbligo
@@ -124,18 +124,15 @@ Ordini di marcia
 Qualsiasi convocazione a un’attività di servizio da parte di un ufficio o di un organo
 di comando competente vale, per il giudice istruttore destinatario, quale ordine di
 marcia.
-Art. 6
-
-Uniforme
-
-1 I membri della giustizia militare prestano servizio in uniforme.
-
+9
 10
 11
 12
 
 2
 
+Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4541).
 RS 512.21
 Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4541).
@@ -146,6 +143,11 @@ Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 200
 
 Ordinanza
 
+Art. 6
+
+Uniforme
+
+1 I membri della giustizia militare prestano servizio in uniforme.
 2 Eccezionalmente, l’uditore in capo può ordinare che il servizio sia compiuto in abiti
 
 borghesi.
@@ -188,14 +190,10 @@ Ordine generale di servizio
 1 All’inizio dell’anno, i presidenti dei tribunali militari emanano un ordine generale
 
 di servizio che dev’essere approvato dall’uditore in capo. L’ordine contiene le prescrizioni generali di servizio per l’attività del tribunale, nonché:
-a.
 
 13
 14
 15
-
-il nome, il grado, l’indirizzo privato e professionale, i relativi numeri di telefono e di telefax e l’indirizzo di posta elettronica dei membri della giustizia
-militare attribuiti;
 
 Introdotto dal n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994 (RU 1993 3298).
 Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
@@ -208,6 +206,11 @@ Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 200
 322.2
 
 Giustizia penale militare
+
+a.
+
+il nome, il grado, l’indirizzo privato e professionale, i relativi numeri di telefono e di telefax e l’indirizzo di posta elettronica dei membri della giustizia
+militare attribuiti;
 
 b.
 
@@ -269,15 +272,11 @@ Contabile, firme
 1 La cancelleria del tribunale tiene la contabilità. In caso di servizio attivo o di ser-
 
 vizio d’assistenza ad ogni tribunale militare è assegnato un contabile.19
-2 Il conto generale, i controlli e i giustificativi sono firmati dal presidente del tribuna-
-
-le.20
 
 16
 17
 18
 19
-20
 
 4
 
@@ -288,12 +287,14 @@ Nuova espr. giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 200
 (RU 2003 4541). Di detta modifica é stato tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994
 (RU 1993 3298).
-Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4541).
 
 322.2
 
 Ordinanza
+
+2 Il conto generale, i controlli e i giustificativi sono firmati dal presidente del tribuna-
+
+le.20
 
 Sezione 3: Tribunali militari21
 Art. 1322
@@ -335,7 +336,7 @@ ufficiale superiore della giustizia militare.
 2 Spontaneamente, su richiesta dell’interessato o su richiesta del giudice istruttore,
 
 l’uditore in capo può affidare anche l’assunzione preliminare delle prove ad un ufficiale superiore della giustizia militare.
-
+20
 21
 22
 23
@@ -343,6 +344,8 @@ l’uditore in capo può affidare anche l’assunzione preliminare delle prove a
 25
 26
 
+Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4541).
 Nuova espr. giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4541). Di detta modifica é stato tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
@@ -539,7 +542,8 @@ Conflitto di giurisdizione tra tribunali militari
 
 adito per primo avvia la procedura di composizione con memoria scritta e motivata
 al tribunale militare di cassazione. Il presidente del tribunale militare di cassazione si
-
+fa inviare un parere scritto dal presidente dell’altro tribunale militare, dopo di che il
+tribunale militare di cassazione decide.
 37
 38
 
@@ -554,8 +558,6 @@ Nuova espr. giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 200
 
 Ordinanza
 
-fa inviare un parere scritto dal presidente dell’altro tribunale militare, dopo di che il
-tribunale militare di cassazione decide.
 2 Se il conflitto di giurisdizione tra tribunali militari trae origine da una decisione
 dell’uditore in capo giusta l’articolo 31 della procedura penale militare, anche
 l’uditore in capo deve, dopo i tribunali interessati, dare il suo parere per scritto.
@@ -604,9 +606,14 @@ Revoca della segnalazione
 segnalazione nel Repertorio svizzero dei segnalamenti dev’essere revocata
 quando non ve ne siano più i motivi (arresto, desistenza dal procedimento, assoluzione ecc.).
 
+2 La revoca è ordinata:
+
+a.
 39
 40
 41
+
+dal giudice istruttore, durante l’istruzione preparatoria;
 
 Nuova espr. giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4541). Di detta modifica é stato tenuto conto in tutto il presente testo.
@@ -620,12 +627,6 @@ Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 200
 322.2
 
 Giustizia penale militare
-
-2 La revoca è ordinata:
-
-a.
-
-dal giudice istruttore, durante l’istruzione preparatoria;
 
 b.
 
@@ -674,9 +675,11 @@ Opposizione
 perquisizione, gli oggetti sono sigillati e posti sotto custodia (art. 67 cpv. 3 PPM). Il
 giudice istruttore fa rapporto al presidente del tribunale militare e presenta la sua
 domanda. Il presidente del tribunale militare chiede il parere scritto dell’interessato.
-
+Notifica per scritto la sua decisione, brevemente motivata, al giudice istruttore e
+all’interessato.44
 42
 43
+44
 
 10
 
@@ -684,13 +687,13 @@ Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 200
 (RU 2003 4541).
 Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4541).
+Nuovo testo giusta il n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994
+(RU 1993 3298).
 
 322.2
 
 Ordinanza
 
-Notifica per scritto la sua decisione, brevemente motivata, al giudice istruttore e
-all’interessato.44
 2 Se spetta al tribunale decidere sull’ammissibilità della perquisizione, l’interessato
 
 dev’essere udito a verbale o dev’essergli offerta la possibilità di esprimersi per
@@ -754,24 +757,13 @@ custoditi permanentemente per ragioni storiche o giuridiche.
 3 Gli atti concernenti reati militari possono essere distrutti soltanto quando la persona
 
 giudicata è deceduta da almeno 5 anni, e:
-a.
 
-44
 45
 46
 
+a.
+
 se è stata assolta o punita soltanto disciplinarmente: non appena è stata prosciolta dall’obbligo militare;
-Nuovo testo giusta il n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994
-(RU 1993 3298).
-Introdotto dal n. I dell’O del 29 nov. 1993 (RU 1993 3298). Nuovo testo giusta il n. I
-dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 4541).
-Introdotto dal n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994 (RU 1993 3298).
-
-11
-
-322.2
-
-Giustizia penale militare
 
 b.
 
@@ -779,7 +771,16 @@ se è stata condannata esclusivamente per reati giusta gli articoli 61 a 85 del
 CPM a una multa, agli arresti o all’incarcerazione: non appena ha superato i
 60 anni d’età;
 
+Introdotto dal n. I dell’O del 29 nov. 1993 (RU 1993 3298). Nuovo testo giusta il n. I
+dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 4541).
+Introdotto dal n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994 (RU 1993 3298).
+
+11
+
+322.2
 c.
+
+Giustizia penale militare
 
 in tutti gli altri casi: non appena ha superato i 90 anni d’età.
 
@@ -1287,11 +1288,11 @@ Comunicazione di sentenze all’estero
 Le sentenze da notificare all’estero sono trasmesse al destinatario per il tramite
 dell’Ufficio dell’uditore in capo.
 
-Sezione 3:...67
+Sezione 3: 67 ...
 Art. 63
 
-Sezione 4: Pretese di diritto civile
-Art. 64 e 6568
+Sezione 4:68 ...
+Art. 64 e 65
 
 Capitolo 3: Rimedi giuridici
 Art. 66
@@ -1315,8 +1316,8 @@ presidente competente.
 
 Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4541).
-Abrogato dal n. I dell’O del 20 nov. 1996 (RU 1996 3259).
-Abrogati dal n. I dell’O del 29 nov. 1993 (RU 1993 3298).
+Abrogata dal n. I dell’O del 20 nov. 1996 (RU 1996 3259).
+Abrogata dal n. I dell’O del 29 nov. 1993 (RU 1993 3298).
 Nuovo testo giusta il n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994
 (RU 1993 3298).
 
@@ -1456,11 +1457,11 @@ Giustizia penale militare
 
 2 Sono applicabili gli articoli 221 e 222 del CPM e l’articolo 46 della presente ordinanza.
 
-Sezione 2: ...77
-Art. 78 a 8578
+Sezione 2: 77 ...
+Art. 78 a 85
 
-Sezione 3: Esecuzione della pena per gli obiettori di coscienza
-Art. 86 a 9079
+Sezione 3:78 ...
+Art. 86 a 90
 
 Capitolo 2: Procedura in caso di reati contro l’onore
 Art. 91
@@ -1494,19 +1495,17 @@ zione preparatoria. In queste caso, dev’essere indicato se l’organo che ordi
 3 In occasione del primo interrogatorio, il giudice istruttore informa la parte lesa sulle
 
 prescrizioni formali per la querela e le dà la possibilità, se del caso, di completarla o
-precisarla.80
+precisarla.79
+
 77
 78
 79
-80
 
 22
 
-Abrogata(i) dal n. I dell’O del 19 set. 1988 (RU 1988 1552). Vedi anche le disp. fin. di
-detta modificazione alla fine del presente testo.
-Abrogata(i) dal n. I dell’O del 19 set. 1988 (RU 1988 1552). Vedi anche le disp. fin. di
-detta modificazione alla fine del presente testo.
-Abrogati dal n. I dell’O del 29 nov. 1993 (RU 1993 3298).
+Abrogata dal n. I dell’O del 19 set. 1988 (RU 1988 1552). Vedi anche le disp. fin. di detta
+modifica alla fine del presente testo.
+Abrogata dal n. I dell’O del 29 nov. 1993 (RU 1993 3298).
 Introdotto dal n. I dell’O del 20 nov. 1996, in vigore dal 1° gen. 1997 (RU 1996 3259).
 
 322.2
@@ -1525,7 +1524,7 @@ procedimento è decisa dal tribunale.
 stesi dall’autorità che ha desistito dal procedimento.
 
 Capitolo 3: Ordinamento disciplinare
-Art. 9481
+Art. 9480
 
 Divieto di delega
 
@@ -1537,7 +1536,7 @@ e al sostituto di quest’ultimo, alle persone direttamente subordinate al capo
 dell’esercito e allo Stato maggiore di condotta dell’esercito (Personale dell’esercito).
 2 Il potere disciplinare delegato non può esserlo oltre.
 
-Art. 9582
+Art. 9581
 
 Potere disciplinare
 
@@ -1564,8 +1563,8 @@ gli altri casi.
 
 tato:
 
+80
 81
-82
 
 a.
 
@@ -1598,7 +1597,7 @@ Art. 96
 Attribuzioni penali e competenze
 
 Le attribuzioni penali e le competenze sono determinate nell’allegato 2.
-Art. 9783
+Art. 9782
 
 Delega del potere disciplinare
 
@@ -1612,7 +1611,7 @@ successivo. In ogni caso, gli arresti devono essere eseguiti in Svizzera.
 dell’esercito e al suo sostituto nei casi di:
 a.
 
-infrazione alla legge federale del 23 giugno 195084 concernente la protezione
+infrazione alla legge federale del 23 giugno 195083 concernente la protezione
 delle opere militari o ad atti normativi o misure poggianti sulla medesima;
 
 b.
@@ -1646,8 +1645,8 @@ Locali d’arresti
 Nelle piazze d’armi dev’essere a disposizione un numero sufficiente di locali d’arresti. Se stazionata altrove, la truppa deve provvedere affinché vi siano a disposizione
 appropriati locali d’arresti.
 
+82
 83
-84
 
 24
 
@@ -1659,7 +1658,7 @@ RS 510.518
 
 Ordinanza
 
-Art. 99a85
+Art. 99a84
 Art. 100
 
 Procedura disciplinare dinnanzi al tribunale
@@ -1673,7 +1672,7 @@ dell’uditore in capo e, se del caso, al Cantone d’esecuzione.
 riscossione.
 
 Capitolo 4: Giurisdizione
-Art. 10186
+Art. 10185
 
 Giurisdizione in caso di reati in materia di circolazione stradale
 
@@ -1682,24 +1681,24 @@ domicilio al luogo di lavoro o al luogo d’impiego e viceversa, i militari di p
 sottostanno alla giurisdizione militare soltanto se le prescrizioni sulla circolazione
 sono state violate in relazione con un altro reato punibile ai sensi del Codice penale
 militare. Questa disposizione si applica anche nei casi in cui le persone summenzionate utilizzano un veicolo di servizio o indossano l’uniforme.
-Art. 101a87
+Art. 101a86
 
 Autorizzazione a procedere
 
 1 L’autorizzazione per attuare un processo penale ordinario giusta gli articoli 219
 
-capoverso 2 e 222 capoverso 1 CPM è rilasciata dall’Ufficio dell’uditore in capo.88
+capoverso 2 e 222 capoverso 1 CPM è rilasciata dall’Ufficio dell’uditore in capo.87
 2 Sono riservate le attribuzioni del comandante in capo dell’esercito.
 3 L’autorizzazione giusta l’articolo 222 del CPM non è richiesta quando un organo
 
-competente applica la legge federale del 24 giugno 197089 concernente le multe
+competente applica la legge federale del 24 giugno 197088 concernente le multe
 disciplinari inflitte agli utenti della strada o una procedura cantonale di multe disciplinari.
 
+84
 85
 86
 87
 88
-89
 
 Introdotto dal n. I dell’O del 20 nov. 1996 (RU 1996 3259). Abrogato dal n. I dell’O del
 29 ott. 2003, con effetto dal 1° mar. 2004 (RU 2003 4541, 2004 943).
@@ -1723,52 +1722,53 @@ Abrogazioni
 Sono abrogati:
 1.
 
-l’ordinanza del 27 dicembre 192790 concernente la vigilanza, durante il servizio, degli obbligati al servizio militare condannati condizionalmente;
+l’ordinanza del 27 dicembre 192789 concernente la vigilanza, durante il servizio, degli obbligati al servizio militare condannati condizionalmente;
 
 2.
 
-il decreto del Consiglio federale del 18 settembre 193391 concernente le
+il decreto del Consiglio federale del 18 settembre 193390 concernente le
 disposizioni esecutive dell’articolo 3 numero 3 del Codice penale militare;
 
 3.
 
-il decreto del Consiglio federale del 29 settembre 194792 su la procedura
+il decreto del Consiglio federale del 29 settembre 194791 su la procedura
 penale per il Corpo delle guardie di confine;
 
 4.
 
-il decreto del Consiglio federale del 15 maggio 195193 per l’esecuzione del
+il decreto del Consiglio federale del 15 maggio 195192 per l’esecuzione del
 Codice penale militare e della legge sull’organizzazione giudiziaria e procedura penale per l’armata federale;
 
 5.
 
-l’ordinanza del 29 maggio 195194 concernente la contabilità della giustizia
+l’ordinanza del 29 maggio 195193 concernente la contabilità della giustizia
 militare;
 
 6.
 
-l’ordinanza del 29 gennaio 195495 concernente la giustizia penale militare;
+l’ordinanza del 29 gennaio 195494 concernente la giustizia penale militare;
 
 7.
 
-il decreto del Consiglio federale del 14 febbraio 196896 sull’esecuzione degli
+il decreto del Consiglio federale del 14 febbraio 196895 sull’esecuzione degli
 arresti repressivi per gli obiettori di coscienza;
 
 8.
 
-l’ordinanza del 15 maggio 196897 concernente l’esecuzione dell’ordinamento
+l’ordinanza del 15 maggio 196896 concernente l’esecuzione dell’ordinamento
 disciplinare;
 
 9.
 
-l’ordinanza del 24 febbraio 197198 sull’esecuzione militare della detenzione;
+l’ordinanza del 24 febbraio 197197 sull’esecuzione militare della detenzione;
 
-10. il decreto del Consiglio federale del 3 novembre 197199 concernente i tribunali militari e i tribunali territoriali;
-11. la decisione del Dipartimento militare federale del 4 agosto 1965100 concernente la delega dei poteri disciplinari riguardo agli ufficiali istruttori distaccati all’estero;
-12. la decisione del Dipartimento militare federale del 20 gennaio 1966101
+10. il decreto del Consiglio federale del 3 novembre 197198 concernente i tribunali militari e i tribunali territoriali;
+11. la decisione del Dipartimento militare federale del 4 agosto 196599 concernente la delega dei poteri disciplinari riguardo agli ufficiali istruttori distaccati all’estero;
+12. la decisione del Dipartimento militare federale del 20 gennaio 1966100
 concernente la delega dei poteri disciplinari al capo dello stato maggiore
 generale.
 
+89
 90
 91
 92
@@ -1780,7 +1780,6 @@ generale.
 98
 99
 100
-101
 
 26
 
@@ -1807,19 +1806,19 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1980.
 
-Disposizioni finali della modificazione del 19 settembre 1988102
+Disposizioni finali della modifica del 19 settembre 1988101
 1 I reclutandi e i militari che si trovano in detenzione militare al momento dell’entra-
 
 ta in vigore della presente modificazione scontano la loro pena conformemente alle
 attuali disposizioni fino al 31 dicembre 1988. Dopo questa data, il resto della pena è
-scontato giusta le disposizioni del Codice penale svizzero103.
+scontato giusta le disposizioni del Codice penale svizzero102.
 2 Se il giudice ha ordinato l’esecuzione militare della detenzione e questa non è
 
 ancora iniziata prima dell’entrata in vigore della presente modificazione, la pena è
 scontata secondo le disposizioni del Codice penale svizzero.
 
+101
 102
-103
 
 RU 1988 1552
 RS 311.0
@@ -1830,7 +1829,7 @@ RS 311.0
 
 Giustizia penale militare
 
-Allegato 1104
+Allegato 1103
 (art. 14)
 
 Competenza dei tribunali militari
@@ -1846,76 +1845,65 @@ singoli tribunali militari come segue:
 Tribunale militare 1
 
 reg ter 1
-br bl 1
 br fant 2
-militari francofoni del cdo gran 1
-militari francofoni della Formazione d’addestramento
-(FOA) bl 3
-militari francofoni della FOA sic mil 7
+br bl 1
 
 Tribunale militare 2
 
-br log 1
-FOA fant 3
-FOA av 31
-militari francofoni della FOA art 1
-militari francofoni della FOA G, salv 5
-militari francofoni della FOA fant 6
+militari francofoni della br log 1
+militari francofoni della FOA fant 3/6
+militari francofoni della FOA bl/art
+militari francofoni della FOA G/salv 5
+militari francofoni della FOA av 31
 militari francofoni della FOA DCA 33
-militari francofoni della FOA aiuto cond FA 34
 
 Tribunale militare 3
 
 br fant mont 10
+militari francofoni della Sic mil
 militari francofoni della br aiuto cond 41
-militari francofoni della FOA trm/aiuto cond 1
 militari francofoni della FOA log 2
+militari francofoni della FOA aiuto cond 30
 militari francofoni in impiego di promovimento della pace
 
 Tribunale militare 4
 
-militari germanofoni della reg ter 1
+br log 1
 br aiuto cond 41
-cdo gran 1
-FOA art 1
-FOA log 2
-FOA bl 3
-FOA sic mil 7
-militari germanofoni della br log 1
-militari germanofoni della br bl 1
+militari germanofoni della reg ter 1
+militari germanofoni della Sic mil
 militari germanofoni della br fant 2
-militari germanofoni della FOA fant 3
-
-104
-
-28
-
-Nuovo testo giusta il n. II cpv. 1 dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4541, 2004 807).
-
-322.2
-
-Ordinanza
+militari germanofoni della br bl 1
+militari germanofoni della FOA bl/art
+militari germanofoni della FOA log 2
 
 Tribunale militare 5
 
 reg ter 2
 br fant 4
 br fant 5
-FOA G, salv 5
-FOA DCA 33
+militari germanofoni della FOA G/salv 5
 militari germanofoni della FOA av 31
+militari germanofoni della FOA DCA 33
+
+103
+
+28
+
+Nuovo testo giusta il n. II dell’O del 31 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5631).
+
+322.2
+
+Ordinanza
 
 Tribunale militare 6
 
 reg ter 4
 br fant 7
 br bl 11
-FOA trm/aiuto cond 1
-FOA fant 6
-FOA aiuto cond FA 34
-militari germanofoni in impiego di promovimento della
-pace
+militari germanofoni della FOA aiuto cond 30
+militari germanofoni in impiego di promovimento della pace
 
 Tribunale militare 7
 
@@ -1923,6 +1911,7 @@ reg ter 3
 br fant mont 12
 militari germanofoni della br fant mont 9
 militari germanofoni della br fant mont 10
+militari germanofoni della FOA fant 3/6
 
 Tribunale militare 8
 
@@ -1945,95 +1934,79 @@ competente per quest’ultima;
 
 b.
 
-in caso di servizi presso l’Istruzione superiore dei quadri, al tribunale militare competente per quest’ultima;
+in caso di servizi presso l’Istruzione superiore dei quadri (ISQ), al tribunale
+militare competente per quest’ultima;
 
 c.
 
-in tutti gli altri casi, al tribunale militare competente per la sede del comando.
-Detto tribunale è competente anche durante la dislocazione temporanea della
-scuola, del corso di formazione o del corso e anche nel caso della ripartizione
-delle truppe su diverse sedi.
-
-29
-
-322.2
-
-Giustizia penale militare
+in tutti gli altri casi, al tribunale militare competente per la sede del comando; detto tribunale è competente anche durante la dislocazione temporanea
+della scuola, del corso di formazione o del corso e anche nel caso della ripartizione delle truppe su diverse sedi.
 
 2 I militari sono giudicabili come segue:
+
+Formazioni d’addestramento (FOA)
+FOA fant 3/6
+FOA bl/art
+FOA G/salv 5
+FOA log 2
+FOA aiuto cond 30
+FOA av 31
+FOA DCA 33
+Istruzione superiore dei quadri (ISQ)
+
 militari germanofoni
 
 militari francofoni
 
-trib mil 4
-trib mil 4
-trib mil 4
-trib mil 4
-trib mil 5
-trib mil 6
-trib mil 4
-trib mil 5
-trib mil 5
-trib mil 6
-trib mil 6
-trib mil 5
+Trib mil 7
+Trib mil 4
+Trib mil 5
+Trib mil 4
+Trib mil 6
+Trib mil 5
+Trib mil 5
+Trib mil 5
 
-trib mil 2
-trib mil 3
-trib mil 2
-trib mil 1
-trib mil 2
-trib mil 2
-trib mil 1
-trib mil 2
-trib mil 2
-trib mil 2
-trib mil 3
-trib mil 3
-
-Formazioni d’addestramento
-FOA art 1
-FOA log 2
-FOA fant 3
-FOA bl 3
-FOA G, salv 5
-FOA fant 6
-FOA sic mil 7
-FOA av 31
-FOA DCA 33
-FOA aiuto cond FA 34
-FOA trm/aiuto cond 1
-Istruzione superiore dei quadri
+Trib mil 2
+Trib mil 2
+Trib mil 2
+Trib mil 3
+Trib mil 3
+Trib mil 2
+Trib mil 2
+Trib mil 3
 
 3 Per i partecipanti italofoni a tutte le scuole, a tutti i corsi di formazione e a tutti i
 
 corsi è competente il tribunale militare 8.
+
+29
+
+322.2
 N. 3
+
+Giustizia penale militare
 
 Foro del luogo del reato commesso
 (art. 28 PPM)
 
 I tribunali militari sono competenti per luogo come segue:
 Tribunale militare 1
+Tribunale militare 2
+
+Tribunale militare 3
+
+Tribunale militare 4
 
 Parti del settore della reg ter 1: Cantone di Ginevra; Cantone
 di Vaud
-
-Tribunale militare 2
-
 Parti del settore della reg ter 1: Cantone del Giura; Cantone
 di Neuchâtel; Cantone di Friburgo, eccettuati i distretti della
 Singine e del Lago; Cantone di Berna: distretti di Courtelary,
 Moutier e La Neuveville
-
-Tribunale militare 3
-
 Parti del settore della reg ter 1: Cantone del Vallese,
 eccettuati i distretti di Briga, Goms, Leuk, Östlich Raron,
 Westlich Raron e Visp
-
-Tribunale militare 4
-
 Parti del settore della reg ter 1: Cantone di Berna, eccettuati i
 distretti di Courtelary, Moutier e La Neuveville; Cantone del
 Vallese: distretti di Briga, Goms, Leuk, Östlich Raron,
@@ -2046,12 +2019,6 @@ Settore della reg ter 2: Cantone di Basilea Città; Cantone di
 Basilea Campagna; Cantone di Soletta; Cantone di Argovia;
 Cantone di Lucerna; Cantone di Obvaldo; Cantone di
 Nidvaldo
-
-30
-
-Ordinanza
-
-322.2
 
 Tribunale militare 6
 
@@ -2071,13 +2038,13 @@ Tribunale militare 8
 Parti del settore della reg ter 3: Cantone Ticino; Cantone dei
 Grigioni: distretto della Moesa
 
-31
+30
 
 322.2
 
-Giustizia penale militare
+Ordinanza
 
-Allegato 2105
+Allegato 2104
 (art. 96)
 
 Competenza e attribuzioni penali nel diritto penale disciplinare
@@ -2144,12 +2111,9 @@ l.
 il comando dei granatieri;
 
 m. i comandanti dei battaglioni e dei gruppi;
-
-105
-
-32
-
 n.
+
+104
 
 i comandanti d’aerodromo;
 
@@ -2176,21 +2140,17 @@ istruttori d’unità.
 Nuovo testo giusta il n. II dell’O del 29 ott. 2003, in vigore dal 1° mar. 2004
 (RU 2003 4541, 2004 943).
 
+31
+
 322.2
 
-Ordinanza
+Giustizia penale militare
 
-Allegato 3106
+Allegato 3105
 
-106
+105
+
+32
 
 Abrogato dal n. II cpv. 2 dell’O del 29 ott. 2003, con effetto dal 1° gen. 2004
 (RU 2003 4541).
-
-33
-
-322.2
-
-34
-
-Giustizia penale militare

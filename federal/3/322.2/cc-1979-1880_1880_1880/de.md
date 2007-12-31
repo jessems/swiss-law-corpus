@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1880_1880_1880"
 title: "Verordnung vom 24. Oktober 1979 über die Militärstrafrechtspflege (MStV)"
 short: "MStV"
 lang: "de"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1880_1880_1880/20050701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1880_1880_1880-20050701-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1880_1880_1880/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1880_1880_1880-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 322.2
 
 (MStV)
-vom 24. Oktober 1979 (Stand am 12. Juli 2005)
+vom 24. Oktober 1979 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 81 Absatz 5, 195 Absatz 5, 199 und 214 des Militärstrafgesetzes
@@ -36,10 +36,11 @@ Versetzung
 1 Gesuche um Versetzung zur Militärjustiz sind auf dem Dienstweg an den Ober-
 
 auditor zu richten.
-2 Die Versetzung erfolgt nach den Bestimmungen der Verordnung vom 7. Dezember
+2 Die
 
-19987 über das militärische Kontrollwesen und der Verordnung vom 19. November
-20038 über die Militärdienstpflicht.9
+Versetzung erfolgt nach den Bestimmungen der Verordnung vom
+10. Dezember 20047 über das militärische Kontrollwesen und der Verordnung vom
+19. November 20038 über die Militärdienstpflicht.9
 
 AS 1979 1880
 1
@@ -49,7 +50,10 @@ SR 322.1
 3
 SR 510.10
 4
-SR 631.0
+[BS 6 465; AS 1956 587, 1959 1343 Art. 11 Ziff. III, 1973 644, 1974 1857 Anhang Ziff.
+7, 1980 1793 Ziff. I 1, 1992 1670 Ziff. III, 1994 1634 Ziff. I 3, 1995 1816, 1996 3371 Anhang 2 Ziff. 2, 1997 2465 Anhang Ziff. 13, 2000 1300 Art. 92 1891 Ziff. VI 6, 2002 248
+Ziff. I 1 Art. 41, 2004 4763 Anhang Ziff. II 1, 2006 2197 Anhang Ziff. 50. AS 2007 1411
+Art. 131 Abs. 1]. Siehe heute: das Zollgesetz vom 18. März 2005 (SR 631.0).
 5
 Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4541).
@@ -57,13 +61,12 @@ Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
 Fassung gemäss Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994
 (AS 1993 3298).
 7
-[AS 1999 941 2903 Art. 121 Ziff. 1, 2001 190 I Art. 121 Ziff. 1. AS 2004 5299 Art. 43].
-Heute: die V vom 10 Dez. 2004 (SR 511.22).
+SR 511.22
 8
 SR 512.21
 9
-Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4541).
+Fassung gemäss Ziff. I der V vom 31. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5631).
 
 1
 
@@ -436,8 +439,7 @@ vom Präsidenten des Militärgerichts:
 2. der Urteilsspruch (Dispositiv),
 3.33 am Ende jedes Monats eine Zusammenstellung über die beim Gericht
 hängigen Geschäfte,
-4.34 jährlich auf einen vom Oberauditor festzulegenden Zeitpunkt der
-Bericht über die Tätigkeit des Gerichtes;
+4.34 jährlich auf einen vom Oberauditor festzulegenden Zeitpunkt der Bericht über die Tätigkeit des Gerichtes;
 
 b.
 
@@ -561,7 +563,7 @@ Sperre von Ausweisen
 Identitätskarte abgenommen und deren Neuausgabe gesperrt werden.
 2 Anträge für die Sperrung von Ausweisschriften gegenüber Schweizern im Ausland
 
-sind an den Oberauditorat zu richten.
+sind an das Oberauditorat zu richten.
 Art. 28
 
 Fahndung
@@ -675,7 +677,7 @@ Einspruch
 
 1 Erhebt der Inhaber von Schriftstücken, Bild- und Tonträgern gegen deren Durchsu-
 
-chung Einspruch, so werden sie versiegelt und verwahrt (Art. 67 Abs. 3 MStP ). Der
+chung Einspruch, so werden sie versiegelt und verwahrt (Art. 67 Abs. 3 MStP). Der
 Untersuchungsrichter erstattet dem Präsidenten des Militärgerichts Bericht und stellt
 Antrag. Der Präsident holt die schriftliche Stellungnahme des Betroffenen ein. Er
 eröffnet seinen Entscheid dem Untersuchungsrichter und dem Betroffenen mit kurzer
@@ -915,7 +917,7 @@ Verteidigung in der Voruntersuchung
 1 Der Untersuchungsrichter übergibt dem Beschuldigten spätestens bei der Schluss-
 
 einvernahme die Liste der amtlichen Verteidiger des Gerichts und weist ihn darauf
-hin, dass ihm unter Vorbehalt wichtiger Gründe (Art. 127 Abs. 3 MStP ein Wahlrecht zusteht. Die Übergabe der Liste ist im Protokoll festzuhalten.54
+hin, dass ihm unter Vorbehalt wichtiger Gründe (Art. 127 Abs. 3 MStP) ein Wahlrecht zusteht. Die Übergabe der Liste ist im Protokoll festzuhalten.54
 2 Wird der Beschuldigte voraussichtlich für länger als fünf Tage in Untersuchungs-
 
 haft versetzt, so ist ihm in der Regel ein amtlicher Verteidiger beizugeben, falls er
@@ -924,13 +926,11 @@ Art. 45
 
 Ausdehnung der Voruntersuchung
 
-1 Der
+1 Der Untersuchungsrichter dehnt die Voruntersuchung auf alle seit Erlass des Be-
 
-Untersuchungsrichter dehnt die Voruntersuchung auf alle seit Erlass des
-Befehls zur Voruntersuchung neu bekanntgewordenen oder begangenen strafbaren
+fehls zur Voruntersuchung neu bekanntgewordenen oder begangenen strafbaren
 Handlungen des Beschuldigten aus, wenn dieser dafür der Militärgerichtsbarkeit
 untersteht. Er dehnt die Voruntersuchung ferner auf Personen aus, die an der Straftat
-
 51
 52
 53
@@ -961,7 +961,7 @@ Weitere strafbare Handlungen
 1 Hat
 
 neben dem Beschuldigten noch eine andere Person eine der Militärstrafgerichtsbarkeit unterstehende strafbare Handlung begangen, so beantragt der Untersuchungsrichter der zur Anordnung einer Untersuchung zuständigen Stelle (Art. 101
-MStP ) den Erlass eines Untersuchungsbefehls.
+MStP) den Erlass eines Untersuchungsbefehls.
 
 2 Sind an der Straftat des Beschuldigten Personen beteiligt, die der zivilen Straf-
 
@@ -1084,7 +1084,7 @@ Berechnung der Dauer von Freiheitsstrafen
 Die Dauer einer Freiheitsstrafe ist zu berechnen:
 a.
 
-bei Tagen mit 24 aufeinanderfolgenden Stunden je Tag;
+bei Tagen mit 24 aufeinander folgenden Stunden je Tag;
 
 b.
 
@@ -1192,8 +1192,7 @@ stellt:
 
 a.
 
-dem Verteidiger (zwei Exemplare, wovon eines für die beurteilte Person;
-allenfalls ein zusätzliches Exemplar für deren gesetzliche Vertretung);
+dem Verteidiger (zwei Exemplare, wovon eines für die beurteilte Person; allenfalls ein zusätzliches Exemplar für deren gesetzliche Vertretung);
 
 b.
 
@@ -1221,8 +1220,7 @@ g.
 
 dem Kommandanten, der den Befehl zur Voruntersuchung erteilt hat oder
 der Dienststelle, die den Antrag auf Einleitung eines Strafverfahrens gestellt
-hat zur Kenntnisnahme und zur Weiterleitung an den Kommandanten der
-aktuellen Einteilungseinheit der verurteilten Person;
+hat zur Kenntnisnahme und zur Weiterleitung an den Kommandanten der aktuellen Einteilungseinheit der verurteilten Person;
 
 h.
 
@@ -1256,7 +1254,7 @@ in Fällen von Spionage oder Störung der militärischen Sicherheit: der Bundesa
 
 Armee und den Kommandanten der Teilstreitkräfte und der Höheren Kaderausbildung Urteile in anonymisierter Fassung zu übermitteln; gegebenenfalls kann statt der
 Urteilszustellung ein Bericht erstattet werden.
-4 Für die Zustellung von Urteilen, die geheimzuhaltende Tatsachen enthalten, sind
+4 Für die Zustellung von Urteilen, die geheim zu haltende Tatsachen enthalten, sind
 
 Artikel 154 Absatz 2 MStP und Artikel 58 dieser Verordnung zu beachten.
 Art. 6166
@@ -1457,7 +1455,10 @@ Besonderes Antragsrecht
 
 MStP), im Sinne der Artikel 145, 146 und 148 MStG einen Strafantrag zu stellen
 oder ihn zurückzuziehen, ist vom Antragsrecht des Verletzten unabhängig.
+2 Stellt die zuständige Stelle allein Strafantrag, so hat sie vor der Anordnung einer
 
+Voruntersuchung abzuklären, ob die Sache gütlich beigelegt oder disziplinarisch
+erledigt werden kann.
 76
 77
 78
@@ -1477,10 +1478,6 @@ Aufgehoben durch Ziff. I der V vom 29. Nov. 1993 (AS 1993 3298)
 
 MStV
 
-2 Stellt die zuständige Stelle allein Strafantrag, so hat sie vor der Anordnung einer
-
-Voruntersuchung abzuklären, ob die Sache gütlich beigelegt oder disziplinarisch
-erledigt werden kann.
 3 Die Antragsfrist (Art. 148a MStG) gilt auch für die antragsberechtigte Stelle.
 
 Art. 92
@@ -1519,9 +1516,8 @@ Delegationsverbot
 1 Kommandanten und Militärbehörden dürfen weder ihre Disziplinarstrafgewalt noch
 
 ihre Disziplinarstrafbefugnisse auf untergeordnete Stellen übertragen. Vorbehalten
-bleibt die Befugnis des Chefs VBS, seine Disziplinarstrafgewalt dem Chef der
-Armee und seinem Stellvertreter, den Direktunterstellten des Chefs der Armee und
-dem Führungsstab der Armee (Personelles) zu übertragen.
+bleibt die Befugnis des Chefs VBS, seine Disziplinarstrafgewalt dem Chef der Armee und seinem Stellvertreter, den Direktunterstellten des Chefs der Armee und dem
+Führungsstab der Armee (Personelles) zu übertragen.
 2 Die übertragene Disziplinarstrafgewalt darf nicht weiter übertragen werden.
 
 80
@@ -1552,8 +1548,7 @@ begangen werden;
 b.
 
 den zuständigen kantonalen Militärbehörden in leichten Fällen der
-1. Nichterfüllung der Inspektionspflicht, der Nichtbefolgung von Dienstvorschriften sowie des Missbrauchs und der Verschleuderung von
-Material im Bereich der Mannschafts- und Offiziersausrüstung,
+1. Nichterfüllung der Inspektionspflicht, der Nichtbefolgung von Dienstvorschriften sowie des Missbrauchs und der Verschleuderung von Material im Bereich der Mannschafts- und Offiziersausrüstung,
 2. Nichterfüllung der Schiesspflicht und der Zuwiderhandlung gegen die
 Vorschriften des Schiesswesens ausser Dienst;
 
@@ -1747,7 +1742,7 @@ Verordnung vom 29. Januar 195495 über die Militärstrafrechtspflege;
 
 7.
 
-+Bundesratsbeschluss vom 14. Februar 196896 über den Vollzug der Haftstrafe an Dienstverweigerern aus Gewissensgründen;
+Bundesratsbeschluss vom 14. Februar 196896 über den Vollzug der Haftstrafe an Dienstverweigerern aus Gewissensgründen;
 
 8.
 
@@ -1755,10 +1750,9 @@ Verordnung vom 15. Mai 196897 über den Vollzug der Disziplinarstrafordnung;
 
 9.
 
-Verordnung vom 24. Februar 197198 über den militärischen Vollzug der
-Gefängnisstrafe;
+Verordnung vom 24. Februar 197198 über den militärischen Vollzug der Gefängnisstrafe;
 
-Urpsrünglich Art. 101.
+Ursprünglich Art. 101.
 Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4541).
 SR 741.03. Heute: Ordnungsbussengesetz.
@@ -1832,73 +1826,64 @@ wie folgt zuständig:
 Militärgericht 1
 
 Ter Reg 1
-Pz Br 1
 Inf Br 2
-französischsprachige Angehörige der Armee des Gren Kdo 1
-französischsprachige Angehörige der Armee des LVb Pz 3
-französischsprachige Angehörige der Armee des LVb Mil Sich 7
+Pz Br 1
 
 Militärgericht 2
 
-Log Br 1
-LVb Inf 3
-LVb Fl 31
-französischsprachige Angehörige der Armee des LVb Art 1
-französischsprachige Angehörige der Armee des LVb G, Rttg 5
-französischsprachige Angehörige der Armee des LVb Inf 6
+französischsprachige Angehörige der Armee der Log Br 1
+französischsprachige Angehörige der Armee des LVb Inf 3/6
+französischsprachige Angehörige der Armee des LVb Pz/Art
+französischsprachige Angehörige der Armee des LVb G/Rttg 5
+französischsprachige Angehörige der Armee des LVb Fl 31
 französischsprachige Angehörige der Armee des LVb Flab 33
-französischsprachige Angehörige der Armee des LVb FULW 34
 
 Militärgericht 3
 
 Geb Inf Br 10
+französischsprachige Angehörige der Armee der Mil Sich
 französischsprachige Angehörige der Armee der FU Br 41
-französischsprachige Angehörige der Armee des LVb Uem/FU1
 französischsprachige Angehörige der Armee des LVb Log 2
+französischsprachige Angehörige der Armee des LVb FU 30
 französischsprachige Angehörige der Armee im friedensfördernden Einsatz
 
 Militärgericht 4
 
-deutschsprachige Angehörige der Armee der Ter Reg 1
+Log Br 1
 FU Br 41
-Gren Kdo 1
-LVb Art 1
-LVb Log 2
-LVb Pz 3
-LVb Mil Sich 7
-deutschsprachige Angehörige der Armee der Log Br 1
-deutschsprachige Angehörige der Armee der Pz Br 1
+deutschsprachige Angehörige der Armee der Ter Reg 1
+deutschsprachige Angehörige der Armee der Mil Sich
 deutschsprachige Angehörige der Armee der Inf Br 2
-deutschsprachige Angehörige der Armee des LVb Inf 3
-
-104
-
-28
-
-Fassung gemäss Ziff. II Abs. 1 der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4541, 2004 807).
-
-322.2
-
-MStV
+deutschsprachige Angehörige der Armee der Pz Br 1
+deutschsprachige Angehörige der Armee des LVb Pz/Art
+deutschsprachige Angehörige der Armee des LVb Log 2
 
 Militärgericht 5
 
 Ter Reg 2
 Inf Br 4
 Inf Br 5
-LVb G, Rttg 5
-LVb Flab 33
+deutschsprachige Angehörige der Armee des LVb G/Rttg 5
 deutschsprachige Angehörige der Armee des LVb Fl 31
+deutschsprachige Angehörige der Armee des LVb Flab 33
+
+104
+
+28
+
+Fassung gemäss Ziff. II der V vom 31. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5631).
+
+322.2
+
+MStV
 
 Militärgericht 6
 
 Ter Reg 4
 Inf Br 7
 Pz Br 11
-LVb Uem/FU 1
-LVb Inf 6
-LVb FULW 34
+deutschsprachige Angehörige der Armee des LVb FU 30
 deutschsprachige Angehörige der Armee im friedensfördernden
 Einsatz
 
@@ -1908,6 +1893,7 @@ Ter Reg 3
 Geb Inf Br 12
 deutschsprachige Angehörige der Armee der Geb Inf Br 9
 deutschsprachige Angehörige der Armee der Geb Inf Br 10
+deutschsprachige Angehörige der Armee des LVb Inf 3/6
 
 Militärgericht 8
 
@@ -1936,29 +1922,19 @@ zuständigen Militärgericht;
 c.
 
 in allen übrigen Fällen: dem für den Standort des Kommandos zuständigen
-Militärgericht. Dieses Gericht bleibt auch zuständig bei einer vorübergehenden örtlichen Verlegung der Schule, des Lehrgangs oder des Kurses oder bei
+Militärgericht; dieses Gericht bleibt auch zuständig bei einer vorübergehenden örtlichen Verlegung der Schule, des Lehrgangs oder des Kurses oder bei
 einer Verteilung der Truppen auf verschiedene Standorte.
-
-29
-
-322.2
-
-Militärstrafrechtspflege
 
 2 Es gilt folgende Zuständigkeit:
 
 Lehrverbände (LVb)
-LVb Art 1
+LVb Inf 3/6
+LVb Pz/Art
+LVb G/Rttg 5
 LVb Log 2
-LVb Inf 3
-LVb Pz 3
-LVb G, Rttg 5
-LVb Inf 6
-LVb Mil Sich 7
+LVb FU 30
 LVb Fl 31
 LVb Flab 33
-LVb FULW 34
-LVb Uem/FU 1
 Höhere Kaderausbildung (HKA)
 
 deutschsprachige
@@ -1967,31 +1943,29 @@ Angehörige der Armee
 französischsprachige
 Angehörige der Armee
 
-Mil Ger 4
-Mil Ger 4
-Mil Ger 4
+Mil Ger 7
 Mil Ger 4
 Mil Ger 5
-Mil Ger 6
 Mil Ger 4
+Mil Ger 6
 Mil Ger 5
 Mil Ger 5
-Mil Ger 6
-Mil Ger 6
 Mil Ger 5
 
 Mil Ger 2
-Mil Ger 3
-Mil Ger 2
-Mil Ger 1
-Mil Ger 2
-Mil Ger 2
-Mil Ger 1
-Mil Ger 2
 Mil Ger 2
 Mil Ger 2
 Mil Ger 3
 Mil Ger 3
+Mil Ger 2
+Mil Ger 2
+Mil Ger 3
+
+29
+
+322.2
+
+Militärstrafrechtspflege
 
 3 Für italienischsprachige Teilnehmer und Teilnehmerinnen in allen Schulen, Lehr-
 
@@ -2012,9 +1986,10 @@ Teilgebiet Ter Reg 1: Kanton Jura, Kanton Neuenburg, Kanton
 Freiburg ohne Sensebezirk und Seebezirk, Kanton Bern: Amtsbezirke Courtelary, Moutier und La Neuveville
 Teilgebiet Ter Reg 1: Kanton Wallis ohne Bezirke Brig, Goms,
 Leuk, östlich Raron, westlich Raron und Visp
-Teilgebiet Ter Reg 1: Kanton Bern ohne Amtsbezirke Courtelary, Moutier und La Neuveville, Kanton Wallis: Bezirke Brig,
-Goms, Leuk, Östlich Raron, Westlich Raron und Visp, Kanton
-Freiburg: Sensebezirk und Seebezirk
+Teilgebiet Ter Reg 1: Kanton Bern ohne Amtsbezirke
+Courtelary, Moutier und La Neuveville, Kanton Wallis: Bezirke
+Brig, Goms, Leuk, Östlich Raron, Westlich Raron und Visp,
+Kanton Freiburg: Sensebezirk und Seebezirk
 
 Militärgericht 5
 
