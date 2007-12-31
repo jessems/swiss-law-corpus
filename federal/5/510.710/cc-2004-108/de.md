@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/108"
 title: "Verordnung vom 11. Februar 2004 über den militärischen Strassenverkehr (VMSV)"
 short: "VMSV"
 lang: "de"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/108/20070401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-108-20070401-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/108/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-108-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 510.710
 
 (VMSV)
-vom 11. Februar 2004 (Stand am 1. April 2007)
+vom 11. Februar 2004 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2, 3, 8, 43, 57, 106 des Strassenverkehrsgesetzes
@@ -282,14 +282,15 @@ SR 741.41
 3
 
 510.710
-Art. 8
+Art. 812
 
 Organisation und Verwaltung
 
 Anhörung der zivilen Behörden
 
 Die anordnenden Organe nehmen vor Ausführung der Verkehrsmassnahmen mit
-den zuständigen zivilen Behörden der Kantone und Gemeinden Rücksprache.
+den zuständigen zivilen Behörden des Bundes, der Kantone und der Gemeinden
+Rücksprache.
 Art. 9
 
 Signalisation, Zeichen und Weisungen
@@ -327,6 +328,17 @@ Eigentum des Bundes, die das VBS verwaltet, werden durch das SVSAA verfügt.
 ausgeschlossen, so muss die Verfügung im Bundesblatt und im kantonalen Amtsblatt veröffentlicht werden. Die Bestimmungen über die Geheimhaltung bleiben
 vorbehalten.
 
+12
+
+4
+
+Fassung gemäss Anhang 4 Ziff. II 3 der Nationalstrassenverordnung vom
+7. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 725.111).
+
+Militärischer Strassenverkehr
+
+510.710
+
 2. Abschnitt
 Verkehrsmassnahmen für den militärischen Strassenverkehr
 Art. 13
@@ -336,12 +348,6 @@ Ausnahmen von zivilen Verkehrsmassnahmen
 1 Ausnahmen von zivilen Verboten und Beschränkungen dürfen für militärische
 
 Strassenbenützer nur angeordnet werden, wenn militärische Bedürfnisse es
-4
-
-Militärischer Strassenverkehr
-
-510.710
-
 erfordern und die nötigen Sicherheitsmassnahmen sowie Vorkehrungen im Interesse des übrigen Verkehrs getroffen worden sind.
 2 Das zivile Vorschriftssignal «Höchstbreite 2,3 m» gilt nicht für Militärfahrzeu-
 
@@ -388,6 +394,13 @@ Anhörung
 
 Grundeigentümer an und erlässt die notwendigen Auflagen und Sicherheitsmassnahmen. Die Verkehrs- und/oder Transportoffiziere oder die Truppenkommandanten und Truppenkommandantinnen können auf die vorgängige Anhörung
 verzichten, wenn die Umstände eine solche nicht zulassen.
+
+5
+
+510.710
+
+Organisation und Verwaltung
+
 2 Erteilt das SVSAA Ausnahmen von Verboten für Fahrzeuge mit gefährlicher
 
 oder wassergefährdender Ladung, so ist vorgängig das ASTRA anzuhören.
@@ -397,12 +410,6 @@ Militärische Strassensignalisation
 
 Die militärischen Strassensignale (gelb-schwarz) richten sich an alle Führer und
 Führerinnen von Militärfahrzeugen. Sie gehen den zivilen Signalen vor.
-
-5
-
-510.710
-
-Organisation und Verwaltung
 
 3. Kapitel: Militärische Fahrberechtigungen
 1. Abschnitt: Allgemeine Bestimmungen
@@ -435,6 +442,8 @@ Fahrberechtigungskategorien
 
 1 Die Fahrberechtigung wird für folgende Hauptkategorien erteilt:
 Code
+
+6
 
 a.
 
@@ -484,9 +493,11 @@ Anhänger.
 
 E
 
-2 Das SVSAA kann:
+Militärischer Strassenverkehr
 
-6
+510.710
+
+2 Das SVSAA kann:
 
 a.
 
@@ -497,11 +508,7 @@ b.
 die Fahrberechtigungen auf bestimmte Kategorien oder Fahrzeugtypen
 erweitern oder beschränken.
 
-Militärischer Strassenverkehr
-
 Art. 20
-
-510.710
 
 Ausbildungskontrolle
 
@@ -522,7 +529,7 @@ im besoldeten Truppendienst befinden.
 
 und Fahrzeugführerinnen von militärisch immatrikulierten
 Kranwagen benötigen keinen Kranführerausweis der Kategorie A gemäss der
-Kranverordnung vom 27. September 199912.
+Kranverordnung vom 27. September 199913.
 
 Art. 22
 
@@ -541,6 +548,9 @@ Art. 23
 Voraussetzungen
 
 Angehörige der Armee werden zur Ausbildung als Fahrzeugführer oder Fahrzeugführerin zugelassen, wenn:
+
+13
+
 a.
 
 ein militärisches Bedürfnis besteht;
@@ -557,28 +567,23 @@ d.
 
 sie den geforderten Führerausweis besitzen;
 
-e.
-
-ihnen der zivile Führerausweis noch nie für mehr als einen Monat entzogen worden ist.
-
-Art. 24
-
-Eignungsprüfung
-
-1 Zum Führen von Motorrädern und von Fahrzeugen über 7,5 t ist das Bestehen
-
-der Eignungsprüfung A notwendig. Zum Führen aller übrigen Fahrzeuge, ausser
-
-12
-
 SR 832.312.15
 
 7
 
 510.710
+e.
+
+Art. 24
 
 Organisation und Verwaltung
 
+ihnen der zivile Führerausweis noch nie für mehr als einen Monat entzogen worden ist.
+Eignungsprüfung
+
+1 Zum Führen von Motorrädern und von Fahrzeugen über 7,5 t ist das Bestehen
+
+der Eignungsprüfung A notwendig. Zum Führen aller übrigen Fahrzeuge, ausser
 nicht geländegängiger Personenwagen bis 3,5 t Gesamtgewicht, ist das Bestehen
 der Eignungsprüfung B erforderlich.
 2 Der LVb Log 2 bestimmt den Inhalt der Eignungsprüfung sowie die Anforde-
@@ -630,19 +635,19 @@ ist am Fahrzeug die blaue Tafel mit weissem L anzubringen.
 2 Als Fahrausbildung gelten die übrigen begleiteten oder unbegleiteten militärisch
 angeordneten Fahrten zu Ausbildungs- und Übungszwecken. Für diese Fahrten
 darf die blaue Tafel mit dem weissen L nicht angebracht werden.
-3 Bis zum Erreichen der Prüfungsreife sind in der Fahrschule und Fahrausbildung
-
-Personentransporte untersagt. Ab Erreichen der Prüfungsreife kann ein militärischer Verkehrsexperte oder eine militärische Verkehrsexpertin der entsprechenden
-Kategorie die Berechtigung zum Personentransport in der Ausbildungskontrolle
-für Fahrzeugführer oder Fahrzeugführerin eintragen.
 
 8
 
 Militärischer Strassenverkehr
 
-Art. 29
-
 510.710
+
+3 Bis zum Erreichen der Prüfungsreife sind in der Fahrschule und Fahrausbildung
+
+Personentransporte untersagt. Ab Erreichen der Prüfungsreife kann ein militärischer Verkehrsexperte oder eine militärische Verkehrsexpertin der entsprechenden
+Kategorie die Berechtigung zum Personentransport in der Ausbildungskontrolle
+für Fahrzeugführer oder Fahrzeugführerin eintragen.
+Art. 29
 
 Militärische Verkehrsexperten Verkehrsexpertinnen
 
@@ -664,7 +669,7 @@ Das SVSAA bestimmt im Einvernehmen mit dem ASTRA die einzelnen Kategorien die Au
 Art. 31
 1 Das SVSAA legt im Einvernehmen mit dem ASTRA, auf Basis der Verordnung
 
-vom 27. Oktober 197613 über die Zulassung von Personen und Fahrzeugen zum
+vom 27. Oktober 197614 über die Zulassung von Personen und Fahrzeugen zum
 Strassenverkehr (VZV), die Anforderungen für die theoretische und praktische
 Prüfung fest.
 2 Die Führerprüfungen sind von militärischen Verkehrsexperten oder Verkehrs-
@@ -681,7 +686,7 @@ Fahrzeugführer oder die Fahrzeugführerin in eine andere Funktion zu versetzen
 oder für eine andere Kategorie auszubilden. Nach der dritten nicht bestandenen
 theoretischen Führerprüfung ist er oder sie in eine andere Funktion zu versetzen.
 
-13
+14
 
 SR 741.51
 
@@ -823,7 +828,7 @@ Art. 39
 Grundsatz
 
 Das SVSAA kann in begründeten Einzelfällen mit Zustimmung des ASTRA für
-Militärfahrzeuge Ausnahmen von der VTS14 sowie von den Vorschriften über
+Militärfahrzeuge Ausnahmen von der VTS15 sowie von den Vorschriften über
 Masse und Gewichte der Fahrzeuge und deren Ladung anordnen.
 Art. 40
 
@@ -845,14 +850,14 @@ Rauch-, Abgas- oder Geräuschwerte etc.), die zum Zeitpunkt der Erstellung der
 Typengenehmigung des Fahrzeuges gelten, finden auch auf später erstmals in
 Verkehr gesetzte Militärfahrzeuge desselben Typs Anwendung.
 
-2 Die Vorschriften des ADR15 sowie der SDR16, die den Bau und die Ausrüstung
+2 Die Vorschriften des ADR16 sowie der SDR17, die den Bau und die Ausrüstung
 
 von Fahrzeugen betreffen, gelten nicht für Militärfahrzeuge für den Stückgutverkehr, die vor dem 1. Januar 2000 in Verkehr gesetzt wurden und deren Verwendungszweck in den Geltungsbereich dieser Verordnung fällt. Sie sind jedoch
 anwendbar für Fahrzeuge mit festverbundenen Tanks oder Gefässbatterien. Ausnahmen sind im Anhang 1 aufgeführt.
 3 Gepanzerte Rad- und Raupenfahrzeuge, die über eine Bordfeuerlöschanlage oder
 
 über einen Feuerlöscher von mindestens 2,5 Kilogramm verfügen, sind von der
-Ausrüstungspflicht mit Feuerlöscher gemäss Artikel 114 VTS17 befreit.
+Ausrüstungspflicht mit Feuerlöscher gemäss Artikel 114 VTS18 befreit.
 4 Die periodischen Prüfungsintervalle von Militärfahrzeugen werden durch das
 
 SVSAA festgelegt.
@@ -863,10 +868,10 @@ Typengenehmigung
 Das SVSAA ist für die Typengenehmigung zuständig, sofern das Fahrzeug nicht
 einer zivilen Typengenehmigung entspricht.
 
-14
 15
 16
 17
+18
 
 12
 
@@ -962,7 +967,7 @@ aus anderen dienstlichen oder militärischen Gründen mitfahren müssen.
 
 dürfen Zivilpersonen in Militärfahrzeugen in Notfällen oder zur
 Hilfeleistung mitgeführt werden. Ferner auch im Rahmen von Truppeneinsätzen,
-die gemäss der Verordnung vom 8. Dezember 199718 über den Einsatz militärischer Mittel für zivile Zwecke (VEMZ) bewilligt wurden.
+die gemäss der Verordnung vom 8. Dezember 199719 über den Einsatz militärischer Mittel für zivile Zwecke (VEMZ) bewilligt wurden.
 Art. 48
 
 Private Verwendung ziviler Fahrzeuge
@@ -975,7 +980,7 @@ Dienstliche Verwendung ziviler Fahrzeuge
 1 In besonderen Fällen kann die vorübergehende dienstliche Verwendung ziviler
 
 Personenwagen bewilligt werden. Für diese gelten im Übrigen die Artikel 144 ff.
-VVA19.
+VVA20.
 2 Die Verwendungsbeschränkungen für zivile Arbeitsfahrzeuge und zivile land-
 
 wirtschaftliche Fahrzeuge gelten nicht, wenn die Fahrzeuge von der Truppe eingesetzt werden.
@@ -1005,8 +1010,8 @@ fahrzeuge ist verboten. Auf den übrigen Ausnahme- und Arbeitsfahrzeugen dürfen
 sich Mitfahrende nötigenfalls während der Fahrt ausserhalb der Führerkabine
 aufhalten. Sie müssen sich genügend festhalten können.
 
-18
 19
+20
 
 14
 
@@ -1236,14 +1241,14 @@ zeugen zur Beförderung gefährlicher Güter benötigen nur Fahrzeugführer und
 Fahrzeugführerinnen von Fahrzeugen der Kategorie 930 und 930E, die auf oder in
 SDR/ADR-konformen Fahrzeugen Gefahrgutmengen über der Freigrenze mitführen. Fahrzeugführer oder Fahrzeugführerinnen der übrigen Kategorien benötigen
 keine SDR/ADR-Bescheinigung, für Gefahrguttransporte. Sie erhalten jedoch
-eine Ausbildung, angelehnt an die Vorschriften des ADR20.
+eine Ausbildung, angelehnt an die Vorschriften des ADR21.
 3 Die
 
 SDR/ADR-Bescheinigung über die Schulung von Fahrzeugführern oder
 Fahrzeugführerinnen zur Beförderung von gefährlichen Gütern wird durch das
 SVSAA erteilt.
 
-20
+21
 
 SR 0.741.621
 
@@ -1311,7 +1316,7 @@ Militärischer Strassenverkehr
 
 2 Die Fahrunfähigkeit gilt in jedem Fall als erwiesen, wenn Drogen und andere
 
-Substanzen nach BetmG21 konsumiert wurden.
+Substanzen nach BetmG22 konsumiert wurden.
 3 Bei Konsum von Medikamenten und anderen Stoffen, welche die Fahrfähigkeit
 
 beeinträchtigen können, muss der Fahrzeugführer oder die Fahrzeugführerin dies
@@ -1368,7 +1373,7 @@ Motorfahrzeuge über 2,55 m Breite, ausgenommen dickwandige Kühlfahrzeuge mit e
 
 Wegweisung, Vorbeimärsche, Leitungsbau sind auf Autostrassen und Autobahnen verboten.
 
-21
+22
 
 SR 812.121 (Art. 1, 3, 7, 8)
 
@@ -1733,7 +1738,7 @@ Art. 89
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 17. August 199422 über den militärischen Strassenverkehr
+Die Verordnung vom 17. August 199423 über den militärischen Strassenverkehr
 (VMSV) wird aufgehoben.
 Art. 90
 
@@ -1741,7 +1746,7 @@ Art. 90
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-22
+23
 
 [AS 1994 2211, 1996 158, 1997 2779 Ziff. II 29, 1998 1796 Art. 1 Ziff. 1]
 
@@ -1751,10 +1756,10 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 
 Organisation und Verwaltung
 
-1. Die Signalisationsverordnung vom 5. September 197923 (SSV):
+1. Die Signalisationsverordnung vom 5. September 197924 (SSV):
 Art. 101 Abs. 8 erster Satz
 ...
-2. Die Verkehrszulassungsverordnung vom 27. Oktober 197624:
+2. Die Verkehrszulassungsverordnung vom 27. Oktober 197625:
 Art. 130 Abs. 1 zweiter Satz
 ...
 Art. 91
@@ -1771,7 +1776,7 @@ gen für den Stückgutverkehr für Gefahrguttransporte keine Zulassungsbescheini
 4 Sofern nicht anders im Fahrzeugausweis spezifiziert, können Militärfahrzeuge
 
 mit Kompressionszündung über 3,5 Tonnen Gesamtgewicht sowie Sachentransportanhänger des Typs 85 und 87 mit Plane bis 31. Dezember 2010 als EX/II
-Beförderungseinheiten gemäss ADR25 verwendet werden.
+Beförderungseinheiten gemäss ADR26 verwendet werden.
 5 Vor dem 1. Januar 1995 im Verkehr gesetzte Militäranhänger werden nicht mit
 einem Unterlegkeil ausgerüstet.
 6 Militärfahrzeuge, die vor dem 1. Juli 1983 erstmals zum Verkehr zugelassen
@@ -1789,9 +1794,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. März 2004 in Kraft.
 
-23
 24
 25
+26
 
 26
 
@@ -1809,7 +1814,7 @@ Kennzeichnung der Versandstücke, Container, Fahrzeuge und Aggregate.
 
 1105
 
-26
+27
 
 Werden gefährliche Güter befördert, die in Anhang 2 nicht aufgeführt sind, gilt die SDR/ADR (SR 0.741.621).
 
@@ -1831,7 +1836,7 @@ Die Einreihung und der Transport gefährlicher Güter richten sich grundsätzlic
 
 Geltungsbereich und Anwendbarkeit
 
-Anhang 126
+Anhang 127
 (Art. 41 Abs. 2, 58)
 
 510.710
@@ -2710,14 +2715,14 @@ Strassenstrecken mit Tunnels
 
 Militärischer Strassenverkehr
 
-Anhang 227
+Anhang 228
 (Art. 58)
 
 510.710
 
 42
 
-27
+28
 
 In nicht metallenen Innen- und Aussenverpackungen
 In Verpackungen bis 50 kg pro Versandstück

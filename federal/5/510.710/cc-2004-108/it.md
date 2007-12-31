@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/108"
 title: "Ordinanza dell' 11 febbraio 2004 sulla circolazione stradale militare (OCSM)"
 short: "OCSM"
 lang: "it"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/108/20070401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-108-20070401-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/108/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-108-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla circolazione stradale militare
 510.710
 
 (OCSM)
-dell’11 febbraio 2004 (Stato 1° aprile 2007)
+dell’11 febbraio 2004 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2, 3, 8, 43, 57, 106 della legge federale del 19 dicembre 19581 sulla
@@ -241,6 +241,14 @@ strade pubbliche, eccettuate le autostrade e le semiautostrade.
 2 La polizia militare può inoltre ordinare provvedimenti di circolazione in occasione
 
 di spostamenti:
+
+4
+5
+6
+7
+8
+9
+
 a.
 
 su autostrade e semiautostrade;
@@ -253,19 +261,6 @@ c.
 
 di veicoli e di trasporti speciali.
 
-Art. 8
-
-Consultazione delle autorità civili
-
-Prima dell’esecuzione dei provvedimenti di circolazione, gli organi che dispongono
-tali provvedimenti consultano le autorità civili competenti dei Cantoni e dei Comuni.
-4
-5
-6
-7
-8
-9
-
 RS 741.621
 RS 0.741.621
 RS 321.0
@@ -276,9 +271,16 @@ RS 741.41
 3
 
 510.710
-Art. 9
+Art. 810
 
 Organizzazione e amministrazione
+
+Consultazione delle autorità civili
+
+Prima dell’esecuzione dei provvedimenti di circolazione, gli organi che dispongono
+tali provvedimenti consultano le autorità civili competenti della Confederazione, dei
+Cantoni e dei Comuni.
+Art. 9
 
 Segnaletica, segni e istruzioni
 
@@ -321,6 +323,17 @@ dall’UCNEs.
 circolazione pubblica, la relativa decisione deve essere pubblicata nel Foglio federale e nel Foglio ufficiale cantonale. Sono fatte salve le disposizioni concernenti la
 tutela del segreto.
 
+10
+
+4
+
+Nuovo testo giusta il n. II 3 dell’all. 4 all’O del 7 nov. 2007 sulle strade nazionali, in
+vigore dal 1° gen. 2008 (RS 725.111).
+
+Circolazione stradale militare
+
+510.710
+
 Sezione 2: Provvedimenti per la circolazione stradale militare
 Art. 13
 
@@ -333,13 +346,7 @@ circolazione in generale.
 2 Il segnale civile di prescrizione «Larghezza massima 2,3 m» non si applica ai
 
 veicoli militari.
-4
-
-Circolazione stradale militare
-
 Art. 14
-
-510.710
 
 Competenza per i provvedimenti di circolazione temporanei
 
@@ -383,6 +390,12 @@ misure di sicurezza necessarie. Se le circostanze non lo consentono, gli ufficia
 della circolazione e dei trasporti o i comandanti di truppa possono rinunciare alla
 consultazione preliminare.
 
+5
+
+510.710
+
+Organizzazione e amministrazione
+
 2 L’UCNEs consulta l’USTRA prima di concedere deroghe a divieti riguardanti
 
 veicoli con carichi pericolosi o suscettibili d’inquinare le acque.
@@ -392,12 +405,6 @@ Segnaletica stradale militare
 
 I segnali stradali militari (gialli e neri) sono rivolti a tutti i conducenti di veicoli
 militari. Essi hanno la priorità sui segnali civili.
-
-5
-
-510.710
-
-Organizzazione e amministrazione
 
 Capitolo 3: Autorizzazioni a condurre militari
 Sezione 1: Disposizioni generali
@@ -435,6 +442,8 @@ Categorie di autorizzazioni a condurre
 
 1 L’autorizzazione a condurre è rilasciata per le seguenti categorie principali:
 Codice
+
+6
 
 a.
 
@@ -484,9 +493,11 @@ rimorchi.
 
 E
 
-2 L’UCNEs può:
+Circolazione stradale militare
 
-6
+510.710
+
+2 L’UCNEs può:
 
 a.
 
@@ -497,11 +508,7 @@ b.
 estendere o limitare le autorizzazioni a condurre a determinate categorie o
 tipi di veicoli.
 
-Circolazione stradale militare
-
 Art. 20
-
-510.710
 
 Controllo dell’istruzione
 
@@ -517,7 +524,7 @@ Autobus e autogrù
 i militari trasportati siano in servizio di truppa con diritto al soldo.
 2 I conducenti di autogrù immatricolate militarmente non necessitano di una patente
 
-di gruista della categoria A ai sensi dell’ordinanza sulle gru del 27 settembre 199910.
+di gruista della categoria A ai sensi dell’ordinanza sulle gru del 27 settembre 199911.
 Art. 22
 
 Trasporti eseguiti da civili a favore della truppa
@@ -564,20 +571,21 @@ Esame d’idoneità
 1 Per condurre motociclette e veicoli con un peso superiore a 7,5 t è necessario
 
 superare l’esame d’idoneità A. Per condurre tutti i rimanenti veicoli, eccettuate le
-automobili non fuoristrada fino a un peso totale massimo di 3,5 t, è necessario
-superare l’esame d’idoneità B.
-2 La FOA log 2 stabilisce i contenuti e le esigenze dell’esame d’idoneità.
-
-10
+11
 
 RS 832.312.15
 
 7
 
 510.710
-Art. 25
 
 Organizzazione e amministrazione
+
+automobili non fuoristrada fino a un peso totale massimo di 3,5 t, è necessario
+superare l’esame d’idoneità B.
+2 La FOA log 2 stabilisce i contenuti e le esigenze dell’esame d’idoneità.
+
+Art. 25
 
 Licenza di condurre civile
 
@@ -627,20 +635,20 @@ fino al momento in cui il conducente è pronto a superare l’esame. A partire d
 momento, i periti della circolazione militare della pertinente categoria possono
 iscrivere nel controllo dell’istruzione per conducenti l’autorizzazione a effettuare
 trasporti di persone.
+
+8
+
+Circolazione stradale militare
+
 Art. 29
+
+510.710
 
 Periti della circolazione militare
 
 1 Chi procede a un esame militare di conducente deve essere titolare della pertinente
 
 licenza di perito della circolazione militare.
-
-8
-
-Circolazione stradale militare
-
-510.710
-
 2 L’UCNEs emana, d’intesa con l’USTRA, istruzioni concernenti l’istruzione e il
 
 perfezionamento nonché gli esami dei periti della circolazione militare e organizza
@@ -657,7 +665,7 @@ d’esame delle singole categorie nonché il relativo equipaggiamento.
 
 Sezione 3: Esame di conducente
 Art. 31
-1 Sulla base dell’ordinanza del 27 ottobre 197611 sull’ammissione alla circolazione
+1 Sulla base dell’ordinanza del 27 ottobre 197612 sull’ammissione alla circolazione
 
 di persone e veicoli (Ordinanza sull’ammissione alla circolazione, OAC), l’UCNEs
 stabilisce, d’intesa con l’USTRA, le esigenze dell’esame teorico e pratico.
@@ -676,7 +684,7 @@ pratico di conducente, il conducente è trasferito a un’altra funzione o è is
 un’altra categoria. Dopo il terzo insuccesso all’esame teorico di conducente, il
 conducente è trasferito a un’altra funzione.
 
-11
+12
 
 RS 741.51
 
@@ -803,10 +811,10 @@ Art. 39
 
 Principio
 
-L’UCNEs, d’intesa con l’USTRA, può, in singoli casi motivati, ordinare per i veicoli militari deroghe all’ OETV12 nonché alle prescrizioni concernenti le dimensioni e
+L’UCNEs, d’intesa con l’USTRA, può, in singoli casi motivati, ordinare per i veicoli militari deroghe all’ OETV13 nonché alle prescrizioni concernenti le dimensioni e
 il peso dei veicoli e del loro carico.
 
-12
+13
 
 RS 741.41
 
@@ -835,12 +843,12 @@ costruzione, l’equipaggiamento, le dimensioni e il peso dei veicoli (potenza d
 motore, valori limite di fumo, gas di scarico o rumore ecc.) valevoli all’atto del
 rilascio dell’approvazione del tipo del pertinente veicolo sono pure applicabili ai
 veicoli militari dello stesso tipo messi in circolazione per la prima volta ulteriormente.
-2 Le prescrizioni dell’ADR13 e della SDR14, riguardanti la costruzione e l’equipaggiamento di veicoli, non sono applicabili ai veicoli militari per il traffico di collettame che sono stati messi in circolazione prima del 1º gennaio 2000 e il cui uso rientra
+2 Le prescrizioni dell’ADR14 e della SDR15, riguardanti la costruzione e l’equipaggiamento di veicoli, non sono applicabili ai veicoli militari per il traffico di collettame che sono stati messi in circolazione prima del 1º gennaio 2000 e il cui uso rientra
 nel campo d’applicazione della presente ordinanza. Esse sono tuttavia applicabili ai
 veicoli provvisti di cisterne fisse o batterie di recipienti. Le eccezioni sono indicate
 nell’allegato 1.
 3 I veicoli blindati ruotati o cingolati muniti di un impianto antincendio di bordo o di
-un estintore di almeno 2,5 chilogrammi sono esentati dall’obbligo di essere equipaggiati con estintori ai sensi dell’articolo 114 OETV15.
+un estintore di almeno 2,5 chilogrammi sono esentati dall’obbligo di essere equipaggiati con estintori ai sensi dell’articolo 114 OETV16.
 4 Gli intervalli degli esami periodici dei veicoli militari sono stabiliti dall’UCNEs.
 
 Art. 42
@@ -864,9 +872,9 @@ l’indicazione della formazione.
 dei veicoli militari loro consegnati. In casi motivati, l’UCNEs può rinunciare, per 30
 giorni al massimo, a un’immatricolazione con targhe di controllo civili.
 
-13
 14
 15
+16
 
 12
 
@@ -950,7 +958,7 @@ prestare soccorso nonché nel quadro di impieghi della truppa autorizzati confor
 
 Organizzazione e amministrazione
 
-mente all’ordinanza dell’8 dicembre 199716 concernente l’impiego di mezzi militari
+mente all’ordinanza dell’8 dicembre 199717 concernente l’impiego di mezzi militari
 a favore di attività civili e attività fuori del servizio (OIMC).
 Art. 48
 
@@ -966,7 +974,7 @@ Uso di veicoli civili per ragioni di servizio
 1 In casi particolari, può essere autorizzata l’utilizzazione temporanea, in servizio
 
 militare, di automobili civili. A tali automobili civili si applicano per il rimanente gli
-articoli 144 segg. OAE17.
+articoli 144 segg. OAE18.
 2 Le limitazioni prescritte per l’uso di veicoli da lavoro civili e di veicoli agricoli
 civili non sono valevoli quando tali veicoli sono impiegati dalla truppa.
 
@@ -1002,8 +1010,8 @@ sportelli chiusi, visori notturni e intensificatori della luce residua, possono 
 trasportati militari soltanto se sono state adottate le misure di sicurezza di cui
 all’articolo 67.
 
-16
 17
+18
 
 14
 
@@ -1212,7 +1220,7 @@ al trasporto di merci pericolose soltanto i conducenti di veicoli delle categori
 930E che trasportano merci pericolose al di sopra del limite libero su o in veicoli
 conformi alla SDR/ADR. I conducenti delle rimanenti categorie non devono essere
 titolari di un certificato SDR/ADR per trasporti di merci pericolose. Essi ricevono
-tuttavia un’istruzione conformemente alle prescrizioni dell’ADR18.
+tuttavia un’istruzione conformemente alle prescrizioni dell’ADR19.
 3 Il certificato SDR/ADR concernente l’istruzione di conducenti per il trasporto di
 
 merci pericolose è rilasciato dall’UCNEs.
@@ -1230,7 +1238,7 @@ inabile alla guida. L’inabilità alla guida è considerata in ogni caso provat
 conducente contravviene alle prescrizioni degli articoli 60 a 63.
 2 I superiori sorvegliano di massima l’idoneità dei conducenti alla guida.
 
-18
+19
 
 RS 0.741.621
 
@@ -1276,7 +1284,7 @@ truppa deve astenersi dal consumo di bevande alcoliche nelle sei ore che precedo
 la corsa.
 2 L’inidoneità alla guida è considerata in ogni caso provata se il conducente ha
 
-consumato droghe o altre sostanze ai sensi della LStup19.
+consumato droghe o altre sostanze ai sensi della LStup20.
 3 Il conducente annuncia immediatamente al medico di truppa il consumo di medi-
 
 camenti e di altre sostanze che possono pregiudicare l’idoneità alla guida e informa
@@ -1292,7 +1300,7 @@ Deroghe al diritto civile
 
 sempre che la presente ordinanza non preveda deroghe o disposizioni complementari.
 
-19
+20
 
 18
 
@@ -1703,17 +1711,17 @@ Art. 89
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 17 agosto 199420 sulla circolazione stradale militare (OCSM) è
+L’ordinanza del 17 agosto 199421 sulla circolazione stradale militare (OCSM) è
 abrogata.
 Art. 90
 
 Modifica del diritto vigente
 
 Le ordinanze qui appresso sono modificate come segue:
-1. Odinanza del 5 settembre 197921 sulla segnaletica stradale (OSStr)
+1. Odinanza del 5 settembre 197922 sulla segnaletica stradale (OSStr)
 Art. 101 cpv. 8 primo periodo
 ...
-2. Ordinanza sull’ammissione alla circolazione del 27 ottobre 197622
+2. Ordinanza sull’ammissione alla circolazione del 27 ottobre 197623
 Art. 130 cpv. 1 secondo periodo
 …
 Art. 91
@@ -1726,7 +1734,7 @@ Disposizioni transitorie
 fine percorso e/o un odocronografo entro il 31 dicembre 2010.
 3 I veicoli militari messi in circolazione prima del 1° gennaio 2000 non necessitano
 
-di alcun certificato d’ammissione conformemente all’ADR23, allegato B, capitolo
+di alcun certificato d’ammissione conformemente all’ADR24, allegato B, capitolo
 9.1 per il traffico di collettame nell’ambito del trasporti di merci pericolose.
 4 Salvo specificazione contraria nella licenza di circolazione, i veicoli militari con
 
@@ -1746,10 +1754,10 @@ lazione, sempre che i veicoli trattori ammessi e la velocità massima consentita
 indicati su un pannello applicato al rimorchio. La licenza è depositata presso il
 fornitore del rimorchio.
 
-20
 21
 22
 23
+24
 
 [RU 1994 2211, 1996 158, 1997 2779 II 29, 1998 1796 art. 1 n. 1]
 RS 741.21. La modific qui appresso é inserita nell’O menzionata.
@@ -1770,10 +1778,10 @@ La presente ordinanza entra il vigore il 1° marzo 2004.
 26
 
 510.710
-Allegato 124
+Allegato 125
 (art. 41 cpv. 2, 58)
 
-Se sono trasportate merci pericolose non menzionate nell'allegato 2, si applica l’SDR/ADR (RS 741.621).
+Se sono trasportate merci pericolose non menzionate nell’allegato 2, si applica l’SDR/ADR (RS 741.621).
 
 I veicoli militari con cisterne fisse (veicoli cisterna), cisterne smontabili, contenitori-cisterna, casse mobili cisterna, cisterne mobili
 nonché veicoli batteria e contenitori per gas ad elementi multipli (CGEM) sono soggetti all’SDR/ADR.
@@ -1799,7 +1807,7 @@ fuori del servizio.
 
 1101
 
-24
+25
 
 Campo d’applicazione e applicabilità
 
@@ -1896,13 +1904,13 @@ trasporti secondo i numeri 1201 lettera b e 1401 lettera a.
 
 Restrizioni al trasporto emanate dalle autorità competenti
 
-1600
-
-numeri 8103, 8104, 8105, 8109 e 8201;
-
 parte 9.
 
 b.
+
+1600
+
+numeri 8103, 8104, 8105, 8109 e 8201;
 
 Quando non sono superati i valori calcolati conformemente al numero 1502, le merci pericolose possono essere trasportate in colli
 nella medesima unità di trasporto, senza che si debbano applicare le seguenti disposizioni del presente allegato:
@@ -1917,14 +1925,10 @@ Le merci pericolose esenti giusta i numeri 1200–1401 non sono considerate nel 
 
 per le materie liquide e i gas compressi: la capacità nominale (volume nominale) del recipiente in litri.
 
-Quando nella medesima unità di trasporto sono trasportate merci pericolose, la somma delle quantità di materie e di oggetti, moltiplicata per il rispettivo fattore della merce pericolosa menzionato nella colonna 8 dell'allegato 2, non deve superare 1000 kg (limite
-libero).
-
-per le materie solide, i gas liquefatti, i gas liquefatti refrigerati e i gas disciolti sotto pressione: la massa netta in kg;
-
-b.
-
 c.
+
+Quando nella medesima unità di trasporto sono trasportate merci pericolose, la somma delle quantità di materie e di oggetti, moltiplicata per il rispettivo fattore della merce pericolosa menzionato nella colonna 8 dell’allegato 2, non deve superare 1000 kg (limite
+libero).
 
 510.710
 
@@ -1932,11 +1936,15 @@ c.
 
 per gli oggetti: la massa lorda in kg; per gli oggetti della classe 1: la massa netta in kg della materia esplosiva;
 
+per le materie solide, i gas liquefatti, i gas liquefatti refrigerati e i gas disciolti sotto pressione: la massa netta in kg;
+
+a.
+
 Salvo indicazione contraria, nell’allegato 2 sono utilizzate le seguenti unità di misura:
 
 1501
 
-a.
+b.
 
 Esenzioni relative alle quantità trasportate per unità di trasporto
 
@@ -1957,7 +1965,7 @@ la classe 7. I trasporti di tale natura devono essere annunciati all’UCNEs con
 
 b.
 
-Le merci pericolose sono menzionate nell'allegato 2 unitamente alle pertinenti disposizioni speciali.
+Le merci pericolose sono menzionate nell’allegato 2 unitamente alle pertinenti disposizioni speciali.
 
 Parte 3
 Lista delle merci pericolose e delle disposizioni speciali
@@ -1992,6 +2000,9 @@ Organizzazione e amministrazione
 
 31
 
+i serbatoi sono fusti cilindrici in lega di alluminio (spessore della parete 2–3 mm), muniti di aperture di riempimento con
+dispositivi di chiusura e di raccordi di svuotamento nella parte superiore;
+
 durante il trasporto, tali raccordi sono chiusi ermeticamente con tappi di gomma oppure mediante appositi dispositivi di
 chiusura;
 
@@ -2007,6 +2018,8 @@ veicolo;
 nel documento di trasporto sono riportate le seguenti informazioni:
 «Serbatoio di carburante per velivoli, vuoto, ultimo contenuto trasportato: No ONU 1223 cherosene, 3, III».
 
+b.
+
 c.
 
 d.
@@ -2021,12 +2034,7 @@ Tutte le altre disposizioni dell’SDR/ADR rimangono applicabili.
 
 la capacità di ogni serbatoio non è superiore ai 1500 litri;
 
-i serbatoi sono fusti cilindrici in lega di alluminio (spessore della parete 2–3 mm), muniti di aperture di riempimento con
-dispositivi di chiusura e di raccordi di svuotamento nella parte superiore;
-
-b.
-
-In deroga alle disposizioni dell'SDR/ADR, i serbatoi di carburante vuoti, non ripuliti, per i velivoli delle Forze aeree, che hanno
+In deroga alle disposizioni dell’SDR/ADR, i serbatoi di carburante vuoti, non ripuliti, per i velivoli delle Forze aeree, che hanno
 contenuto cherosene (No ONU 1223), possono essere trasportati come imballaggi vuoti, non ripuliti, della classe 3, se vengono
 rispettate le seguenti condizioni:
 
@@ -2304,11 +2312,11 @@ nonché con merci alla rinfusa.
 
 Le unità di trasporto con cisterne fisse o mobili devono essere munite della segnalazione di colore arancio.
 
-Sempre che l'intera unità di trasporto ne sia dotata, in caso di trasporti di colli che eccedono il limite libero devono per principio
+Sempre che l’intera unità di trasporto ne sia dotata, in caso di trasporti di colli che eccedono il limite libero devono per principio
 essere esposti i pannelli di segnalazione di colore arancio. Le deroghe e le eccezioni sono disciplinate conformemente al numero 8110.
 
-In situazione straordinaria o in caso di trasporti di munizioni che soggiacciono a prescrizioni di sicurezza più restrittive (cfr. numero 8302 e merci contrassegnate con una stella nella colonna 3 dell'allegato 2), è vietato apporre qualsiasi identificazione delle merci
-pericolose alle unità di trasporto.
+In situazione straordinaria o in caso di trasporti di munizioni che soggiacciono a prescrizioni di sicurezza più restrittive (cfr. numero 8302 e merci contrassegnate con una stella nella colonna 3 dell’allegato 2), è vietato apporre qualsiasi identificazione delle
+merci pericolose alle unità di trasporto.
 
 8105
 
@@ -2332,7 +2340,7 @@ In situazione normale, il settore «Protezione delle informazioni e delle opere 
 di pericolo, vietare di apporre qualsiasi identificazione delle merci pericolose (capitolo 1.10 ADR; impedimento di furti e usi
 impropri).
 
-In situazione particolare la decisione incombe all'organo competente per l'impiego o al comandante, che stabilisce le pertinenti
+In situazione particolare la decisione incombe all’organo competente per l’impiego o al comandante, che stabilisce le pertinenti
 misure a livello temporale, spaziale e materiale nelle regole di impiego e di comportamento (Rules of Engagement [ROE]/Rules of
 Behavior [ROB]).
 
@@ -2350,7 +2358,7 @@ di veicoli con i quali sono trasportate merci pericolose in cisterne fisse o in 
 
 di veicoli batteria aventi una capacità totale superiore a 1 m3;
 
-di veicoli che trasportano merci pericolose in contenitori-cisterna, cisterne mobili o CGEM di capacità individuale superiore a 3 m3 su un'unità di trasporto;
+di veicoli che trasportano merci pericolose in contenitori-cisterna, cisterne mobili o CGEM di capacità individuale superiore a 3 m3 su un’unità di trasporto;
 
 di veicoli di rifornimento leggeri;
 
@@ -2388,7 +2396,7 @@ Chi trasporta merci pericolose oltre il limite libero deve avere assolto la pert
 
 8201
 
-La truppa in servizio con soldo che trasporta merci pericolose in colli oltre il limite libero non è tenuta a recare con sé l'equipaggiamento di protezione individuale menzionato nelle istruzioni scritte.
+La truppa in servizio con soldo che trasporta merci pericolose in colli oltre il limite libero non è tenuta a recare con sé l’equipaggiamento di protezione individuale menzionato nelle istruzioni scritte.
 
 8112
 
@@ -2407,7 +2415,7 @@ Organizzazione e amministrazione
 
 i conducenti di veicoli batteria aventi una capacità totale superiore a 1 m3;
 
-i conducenti di veicoli che trasportano merci pericolose in contenitori-cisterna, cisterne mobili o CGEM aventi una capacità individuale superiore a 3 m3 su un'unità di trasporto;
+i conducenti di veicoli che trasportano merci pericolose in contenitori-cisterna, cisterne mobili o CGEM aventi una capacità individuale superiore a 3 m3 su un’unità di trasporto;
 
 i conducenti di veicoli di rifornimento leggeri.
 
@@ -2431,7 +2439,7 @@ frequentare un corso di base completo ed eventuali corsi di specializzazione.
 
 L’UCNEs rilascia i certificati ADR per i militari e gli impiegati del DDPS.
 
-I certificati ADR civili rilasciati in Svizzera mantengono la loro integrale validità nell'esercito.
+I certificati ADR civili rilasciati in Svizzera mantengono la loro integrale validità nell’esercito.
 
 8207
 
@@ -2498,7 +2506,7 @@ infiammabili o con pericolo d’esplosione.
 
 8400
 
-Per le munizioni soggette a prescrizioni di sicurezza più restrittive (contrassegnate con una stella nella colonna 3 dell'allegato 2) a
+Per le munizioni soggette a prescrizioni di sicurezza più restrittive (contrassegnate con una stella nella colonna 3 dell’allegato 2) a
 causa del pericolo di abuso o furto, si applicano le disposizioni/prescrizioni di sicurezza potenziate stabilite nelle pertinenti istruzioni del capo dell’esercito. Deve inoltre essere considerato il numero 8110.
 
 8302
@@ -2548,7 +2556,7 @@ lunghezza ca. 1 km);
 Riehen, Äussere Baselstrasse (tratta tra Rauracherstrasse e Bäumlihofstrasse, lunghezza ca. 200 m)1;
 Riehen, Rauracherstrasse (tratta tra Äussere Baselstrasse e Bäumlihofstrasse, lunghezza ca. 200 m)1;
 
-Elenco dei tratti stradali sui quali il trasporto di determinate merci pericolose è vietato oppure limitato (colonna 13 dell'allegato 2).
+Elenco dei tratti stradali sui quali il trasporto di determinate merci pericolose è vietato oppure limitato (colonna 13 dell’allegato 2).
 
 Parte 10
 Elenco dei tratti stradali il cui transito con merci pericolose è sottoposto a restrizioni
@@ -2713,7 +2721,7 @@ Galerie du Marcoletc
 
 510.710
 
-Le limitazioni sono valevoli il sabato, la domenica e i giorni festivi menzionati all’art. 91 cpv. 1 dell'O sulle norme della circolazione stradale,
+Le limitazioni sono valevoli il sabato, la domenica e i giorni festivi menzionati all’art. 91 cpv. 1 dell’O sulle norme della circolazione stradale,
 ONC (RS 741.11). Per gli altri giorni, esse sono valevoli dalle ore 17.00 alle ore 07.00. Per queste gallerie decade l’obbligo di autorizzazione
 giusta la colonna 11 dell’all. 2.
 Tutti i trasporti di merci pericolose, indipendentemente dalla quantità trasportata, devono essere annunciati all’UCNEs.
@@ -2721,14 +2729,14 @@ Sono ammesse soltanto le quantità esenti da autorizzazione giusta la colonna 10
 
 Organizzazione e amministrazione
 
-Allegato 225
+Allegato 226
 (art. 58)
 
 510.710
 
 43
 
-25
+26
 
 In recipienti contenenti al massimo 50 l
 
@@ -2811,7 +2819,7 @@ Al di fuori delle ore d’ufficio
 Ufficio della circolazione e della navigazione dell’esercito
 CH-3003 Berna
 
-Autorità che rilascia il visto o l'autorizzazione
+Autorità che rilascia il visto o l’autorizzazione
 
 +41 (0)31 324 10 43
 +41 (0)79 211 11 31
@@ -22927,8 +22935,8 @@ SOLIDI o miscele di solidi
 4.1
 CONTENENTI LIQUIDO
 INFIAMMABILE avente un punto
-d'infiammabilità inferiore o uguale a
-60°C, N.A.S.
+d’infiammabilità inferiore o uguale
+a 60°C, N.A.S.
 
 1,1,1,2-TETRAFLUOROETANO
 (gas refrigerante R 134a)
