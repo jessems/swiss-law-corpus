@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV G/1/2"
 title: "Kantonale Natur- und Heimatschutzverordnung"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/37666/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/37667/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7444"
 format: "pdf"
 ---
@@ -310,30 +310,27 @@ zu halten ist; der Eigentümer ist vorgängig anzuhören.
 4. Zusätzliche Bestimmungen für Biotope
 Art. 22 *
 Eingriffe in Biotope
-1 Als Biotope, für deren Beeinträchtigung durch Bauvorhaben oder bei Erd-
-
-arbeiten eine Bewilligung nach Artikel 8 des Gesetzes erforderlich ist, gelten
+1 Als Biotope, für deren Beeinträchtigung durch Bauvorhaben oder bei Erdarbeiten eine Bewilligung nach Artikel 8 des Gesetzes erforderlich ist, gelten
 die im Anhang der Eidgenössischen Verordnung aufgeführten Lebensraumtypen, insbesondere Tümpel, Sumpfgebiete, Teiche, Hecken, Feldgehölze
 und Trockenmauern.
-2
-Der Regierungsrat kann zusätzliche, kantonal zu schützende Lebensraumtypen bezeichnen.
-3 Das Abbrennen von dürrem Gras, Streue, Schilf oder Hecken ohne entsprechende Bewilligung der zuständigen kantonalen Verwaltungsbehörde
+2 Der Regierungsrat kann zusätzliche, kantonal zu schützende Lebensraumtypen bezeichnen.
+3
+Das Abbrennen von dürrem Gras, Streue, Schilf oder Hecken ohne entsprechende Bewilligung der zuständigen kantonalen Verwaltungsbehörde
 ist untersagt.
+
 Art. 23
 Ersatz
-1
-Als Ersatz im Sinne von Artikel 8 Absatz 2 des Gesetzes ist der gleiche
+1 Als Ersatz im Sinne von Artikel 8 Absatz 2 des Gesetzes ist der gleiche
 Objekttyp in gleicher Qualität in der Nähe des Eingriffsortes neu zu schaffen.
 Dabei ist eine gute ökologische Vernetzung anzustreben.
 2 Der Ersatz kann nur dann in Form einer finanziellen Abgeltung geleistet
 werden, wenn ein Ersatz im Sinne von Absatz 1 nicht möglich oder unzweckmässig ist.
-3
-Die Höhe der finanziellen Abgeltung ist aufgrund des Mehrwertes des
+3 Die Höhe der finanziellen Abgeltung ist aufgrund des Mehrwertes des
 Bodens sowie der Seltenheit, der Einmaligkeit und der Naturnähe des
 beeinträchtigten Objektes festzulegen. Die Höhe entspricht mindestens dem
 für die Schaffung von Realersatz notwendigen Betrag.
 
-7. 5. 2006 – 30/31
+7. 1. 2008 – 33
 
 7
 
@@ -354,7 +351,6 @@ Departements.
 IV. Ausgrabungen und Funde
 Art. 25 *
 1
-
 Ausgrabungen von bzw. Untersuchungen an geschichtlichen Stätten oder
 naturwissenschaftlich besonders bedeutsamen Objekten bedürfen der
 Bewilligung der zuständigen kantonalen Verwaltungsbehörde.
@@ -366,15 +362,17 @@ V. Beiträge und Abgeltungen
 1. Allgemeines
 Art. 26 *
 Grundsatz
-1 Die kantonalen Beiträge werden so festgelegt, dass die ordentlichen Bundesbeiträge ausgelöst werden können und die Beitragsempfänger in allen
-Gemeinden gleichgestellt sind.
-2
-Wo aufgrund des Gesetzes eine Beitragsverpflichtung der Gemeinden besteht, setzt sich der kantonale Beitrag aus dem Kantonsbeitrag und dem
-Gemeindebeitrag zusammen.
-3 Beitragszusicherungen für Vorhaben, die drei Jahre nach der Beitragszusicherung noch nicht begonnen worden sind, binden den Kanton nicht mehr.
-Im Falle von höherer Gewalt oder unvorhersehbarer Umstände verlängert
-das zuständige Departement die Geltungsdauer der Beitragszusicherung
-entsprechend.
+1 Die Beitragsleistung des Kantons erfolgt im Rahmen von Programmvereinbarungen mit dem Bund, in Kombination mit Einzelhilfen des Bundes oder
+bei Projekten ohne Unterstützung des Bundes. Die kantonalen Beiträge
+werden so festgelegt, dass die Beitragsempfänger in allen Gemeinden
+gleichgestellt sind.
+2 Gewährt der Bund eine Finanzhilfe einzeln durch Verfügung, so wird der
+kantonale Beitrag so festgelegt, dass die ordentliche Bundeshilfe ausgelöst
+werden kann. Der kantonale Beitrag setzt sich aus dem Kantonsbeitrag und
+dem Gemeindebeitrag zusammen, wenn aufgrund des Gesetzes eine
+Beitragsverpflichtung der Gemeinden besteht.
+3
+Beitragszusicherungen für Vorhaben, die drei Jahre nach der Beitragszusicherung noch nicht begonnen worden sind, binden den Kanton nicht mehr.
 
 8
 
@@ -382,6 +380,9 @@ Kantonale Natur- und Heimatschutzverordnung
 
 IV G/1/2
 
+Im Falle von höherer Gewalt oder unvorhersehbarer Umstände verlängert
+das zuständige Departement die Geltungsdauer der Beitragszusicherung
+entsprechend.
 Art. 27 *
 Beitragsgesuch
 Für die Geltendmachung eines Beitrages im Sinne von Artikel 12 des Gesetzes ist der zuständigen kantonalen Verwaltungsbehörde ein schriftliches
@@ -408,11 +409,10 @@ Art. 30 *
 Nichteinhaltung von Verpflichtungen
 Stellen die Behörden des Kantons, der Gemeinden oder die KNHK bei
 einem der unter Schutz gestellten Objekte die Nichteinhaltung der auferlegten Bedingungen oder sonstige Mängel fest, so erstatten sie der zuständigen kantonalen Verwaltungsbehörde Meldung; diese trifft die notwendigen
-Massnahmen (Verpflichtung zur Einhaltung der Bedingungen, Geltendmachung der Rückerstattung gemäss Art. 15 des Gesetzes, Strafanzeige
-gemäss Art. 20 des Gesetzes, Verpflichtung zur Wiederherstellung und nötigenfalls Anordnung der Ersatzvornahme oder Verpflichtung zu Schadenersatz gemäss Art. 22 des Gesetzes).
+
 ** Aufgehoben LR 15. Februar per LG 2006
 
-7. 5. 2006 – 30/31
+1. 7. 2008 – 33
 
 9
 
@@ -420,26 +420,26 @@ IV G/1/2
 
 Kantonale Natur- und Heimatschutzverordnung
 
+Massnahmen (Verpflichtung zur Einhaltung der Bedingungen, Geltendmachung der Rückerstattung gemäss Art. 15 des Gesetzes, Strafanzeige
+gemäss Art. 20 des Gesetzes, Verpflichtung zur Wiederherstellung und nötigenfalls Anordnung der Ersatzvornahme oder Verpflichtung zu Schadenersatz gemäss Art. 22 des Gesetzes).
 2. Einmalige Beiträge
 Art. 31*
 Beiträge Ortsbildschutz, Denkmalpflege und geschichtliche Stätten
-1 Bei Projekten, für die keine Bundesbeiträge ausgerichtet werden, beträgt
+1
 
-der Kantonsbeitrag maximal 20 Prozent der beitragsberechtigten Kosten.
-2 Der Gemeindebeitragssatz beträgt bei finanzstarken Gemeinden 40 Pro-
-
-zent, bei den übrigen Gemeinden 30 Prozent des kantonalen Beitrags. Bei
-Gemeinden, welche durch Aufgaben auf dem Gebiet des Ortsbildschutzes
-und der Denkmalpflege ausserordentlich belastet werden, kann der
-Gemeindebeitrag zu Lasten des Kantons um maximal einen Drittel herabgesetzt werden.
+Bei Projekten, die weder im Rahmen von Programmvereinbarungen mit
+dem Bund verwirklicht noch durch Einzelhilfen des Bundes unterstützt
+werden, beträgt der Kantonsbeitrag maximal 20 Prozent der beitragsberechtigten Kosten.
+2 Bis zum 31. Dezember 2010 beträgt der Gemeindebeitragssatz bei finanzstarken Gemeinden 40 Prozent, bei den übrigen Gemeinden 30 Prozent des
+aus kantonalen Mitteln finanzierten Anteils am Gesamtbeitrag. Bei Gemeinden, welche durch Aufgaben in diesem Bereich des Natur- und Heimatschutzes ausserordentlich belastet werden, kann der Gemeindebeitrag zu
+Lasten des Kantons um maximal einen Drittel herabgesetzt werden.
 Art. 32 *
 Beiträge Biotop- und Artenschutz
-1 Der Kanton bemisst seine Beiträge so, dass zusammen mit den Beiträgen
-
-des Bundes bei Objekten von lokaler Bedeutung bis zu 50 Prozent, bei
-Objekten von regionaler Bedeutung bis zu 80 Prozent und bei Objekten von
-nationaler Bedeutung bis zu 100 Prozent der beitragsberechtigten Kosten
-gedeckt werden.
+1 Der Kanton bemisst seine Beiträge so, dass bei Objekten von lokaler
+Bedeutung bis zu 50 Prozent, bei Objekten von regionaler Bedeutung bis zu
+80 Prozent und bei Objekten von nationaler Bedeutung bis zu 100 Prozent
+der beitragsberechtigten Kosten gedeckt werden. Diese Ansätze verstehen
+sich unter Einbezug von allfälligen Einzelhilfen des Bundes.
 2
 Wo sich die Standortgemeinde bei der Restfinanzierung beteiligt oder
 diese übernimmt, kann der Kanton bei Gemeinden, die durch Aufgaben auf
@@ -447,17 +447,12 @@ dem Gebiet des Natur- und Landschaftsschutzes ausserordentlich belastet
 sind, seinen Beitragssatz um maximal 10 Prozent erhöhen.
 3
 . . . . . .**
-Art. 33
+
+Art. 33 *
 Beiträge Landschaftsschutz
-Bei Projekten, für die keine Bundesbeiträge ausgerichtet werden, beträgt
-der Kantonsbeitrag maximal 20 Prozent der beitragsberechtigten Kosten.
-Art. 34
-Beiträge Ausgrabungen und Funde
-1 Bei Projekten, für die keine Bundesbeiträge ausgerichtet werden, beträgt
-der Kantonsbeitrag maximal 20 Prozent der beitragsberechtigten Kosten.
-2 Der Gemeindebeitragssatz beträgt bei finanzstarken Gemeinden 40 Prozent, bei den übrigen Gemeinden 30 Prozent des kantonalen Beitrags. Bei
-Gemeinden, welche durch Aufgaben in diesem Bereich des Natur- und Landschaftsschutzes ausserordentlich belastet werden, kann der Gemeindebeitrag zu Lasten des Kantons um maximal einen Drittel herabgesetzt
-werden.
+Bei Projekten von nationaler Bedeutung betragen die Kantonsbeiträge
+65 Prozent, bei denjenigen von regionaler Bedeutung 50 Prozent und denjenigen von lokaler Bedeutung 35 Prozent. Diese Ansätze verstehen sich
+unter Einbezug von allfälligen Einzelhilfen des Bundes.
 
 ** Aufgehoben LR 15. Februar per LG 2006
 
@@ -467,40 +462,40 @@ Kantonale Natur- und Heimatschutzverordnung
 
 IV G/1/2
 
+Art. 34 *
+Beiträge Ausgrabungen und Funde
+1 Bei Projekten, die weder im Rahmen von Programmvereinbarungen mit
+dem Bund verwirklicht noch durch Einzelhilfen des Bundes unterstützt
+werden, beträgt der Kantonsbeitrag maximal 20 Prozent der beitragsberechtigten Kosten.
+2 Bis zum 31. Dezember 2010 beträgt der Gemeindebeitragssatz bei finanzstarken Gemeinden 40 Prozent, bei den übrigen Gemeinden 30 Prozent des
+aus kantonalen Mitteln finanzierten Anteils am Gesamtbeitrag. Bei Gemeinden, welche durch Aufgaben in diesem Bereich des Natur- und Heimatschutzes ausserordentlich belastet werden, kann der Gemeindebeitrag zu
+Lasten des Kantons um maximal einen Drittel herabgesetzt werden.
+
 Art. 35*
 Abgeltung landschaftsschutzbedingter Mehraufwendungen
 1 In Landschaftsschutzgebieten gemäss Artikel 12 Absatz 3 des Gesetzes
+
 kann der Kanton im Rahmen der zur Verfügung stehenden Mittel Beiträge an
 die offensichtlich durch die Schutzgebietsauflagen verursachten Mehrkosten bei standortgebundenen und betriebsnotwendigen Bauten der Landund Forstwirtschaft ausrichten.
-2 Bei der Bemessung der Beitragshöhe werden die Auflagen berücksichtigt,
+2
+Bei der Bemessung der Beitragshöhe werden die Auflagen berücksichtigt,
 die Bauten ausserhalb Bauzonen aus den allgemeinen Landschaftsschutzbestimmungen erwachsen.
-
 3. Bewirtschaftungsbeiträge bei schützenswerten Lebensräumen
 Art. 36 *
 Bewirtschaftungsbeiträge bei Biotopen
-1 Die Bewirtschaftungsbeiträge aufgrund dieser Verordnung bilden für den
+1
 
+Die Bewirtschaftungsbeiträge aufgrund dieser Verordnung bilden für den
 Bewirtschafter einen Anreiz für eine den Zielen des Naturschutzes angepasste Bewirtschaftung von naturschützerisch bedeutsamen Flächen. Sie
 werden zusätzlich zu den Beiträgen für extensiv genutzte Flächen gemäss
 der eidgenössischen Direktzahlungsverordnung ausgerichtet.
 2
 Die Beiträge für trockene und feuchte Magerstandorte werden in Form von
-Zuschlägen für eine vielfältige Flora und Fauna und für besonderen Bewirtschaftungsaufwand ausgerichtet. Sie betragen 3 bis 10 Franken pro Are und
+Zuschlägen für eine vielfältige Flora und Fauna und für besonderen Bewirtschaftungsaufwand ausgerichtet. Sie betragen 8 bis 15 Franken pro Are und
 Jahr. Diese Beitragssätze können durch das zuständige Departement periodisch der Teuerung angepasst werden.
-3
-Für Flächen, für die trotz angepasster Bewirtschaftung keine flächenbezogenen ökologischen Direktzahlungen ausgerichtet werden, können die
+3 Für Flächen, für die trotz angepasster Bewirtschaftung keine flächenbezogenen ökologischen Direktzahlungen ausgerichtet werden, können die
 Beiträge nach Absatz 2 um den Betrag erhöht werden, den diese Direktzahlungen ausmachen würden.
-4 Ist in Biotopen von nationaler Bedeutung eine minimale Bewirtschaftung
-auch unter Berücksichtigung der ordentlichen Beiträge des Bundes und des
-Kantons nicht mehr gewährleistet, so können die Beiträge nach Absatz 2 so
-erhöht werden, dass dem Bewirtschafter der ungedeckte Aufwand abgegolten wird.
-Art. 37 *
-Abgeltungen beim Biotopschutz
-1 Nutzungseinschränkungen oder Leistungen ohne entsprechenden Ertrag,
-die zum Schutze von Objekten von regionaler oder nationaler Bedeutung
-erforderlich sind, werden durch den Kanton unter Berücksichtigung allfälliger anderer Beiträge an die angepasste Bewirtschaftung der Flächen separat abgegolten.
-
-7. 5. 2006 – 30/31
+1. 7. 2008 – 33
 
 11
 
@@ -508,9 +503,19 @@ IV G/1/2
 
 Kantonale Natur- und Heimatschutzverordnung
 
-2 Das
+4 Ist in Biotopen von nationaler Bedeutung eine minimale Bewirtschaftung
 
-zuständige Departement legt die Abgeltungen fest, sofern darüber
+auch unter Berücksichtigung der Bewirtschaftungsbeiträge gemäss Absatz 2
+sowie einer allfälligen Einzelhilfe des Bundes nicht mehr gewährleistet, so
+können die Bewirtschaftungsbeiträge so erhöht werden, dass dem Bewirtschafter der ungedeckte Aufwand abgegolten wird.
+Art. 37 *
+Abgeltungen beim Biotopschutz
+1
+
+Nutzungseinschränkungen oder Leistungen ohne entsprechenden Ertrag,
+die zum Schutze von Objekten von regionaler oder nationaler Bedeutung
+erforderlich sind, werden durch den Kanton unter Berücksichtigung allfälliger anderer Beiträge an die angepasste Bewirtschaftung der Flächen separat abgegolten.
+2 Das zuständige Departement legt die Abgeltungen fest, sofern darüber
 keine Vereinbarung gemäss Artikel 38 zustande kommt.
 Art. 38 *
 Verträge beim Biotopschutz
@@ -518,7 +523,8 @@ Verträge beim Biotopschutz
 
 und Abgeltungen werden aufgrund entsprechender Verträge mit dem Bewirtschafter ausgerichtet, welche für den Kanton durch die zuständige kantonale Verwaltungsbehörde abgeschlossen
 werden.
-2 Soweit Bauten und Anlagen oder nichtlandwirtschaftliche Nutzungen
+2
+Soweit Bauten und Anlagen oder nichtlandwirtschaftliche Nutzungen
 betroffen sind, werden allfällige Abgeltungen mit dem Grundeigentümer vereinbart.
 4. Auszahlung der Kantonsbeiträge
 Art. 39 *
@@ -530,9 +536,14 @@ c. bei Arbeiten und Massnahmen nach deren Abschluss und aufgrund einer
 detaillierten, durch die zuständige kantonale Verwaltungsbehörde genehmigten Abrechnung mit den entsprechenden Belegen. Bei langfristigen
 Massnahmen können nach Massgabe des Fortschreitens der Arbeiten
 Teilzahlungen erfolgen.
-2
-Stehen aufgrund der Budgetkredite nicht genügend Mittel für die Auszahlung der zugesicherten kantonalen Beiträge zur Verfügung, erfolgt die
+2 Stehen aufgrund der Budgetkredite nicht genügend Mittel für die Auszahlung der zugesicherten kantonalen Beiträge zur Verfügung, erfolgt die
 Zahlung zum nächstmöglichen Zeitpunkt.
+
+12
+
+Kantonale Natur- und Heimatschutzverordnung
+
+IV G/1/2
 
 VI. Schlussbestimmungen
 Art. 40
@@ -542,12 +553,6 @@ verpflichtet, Verstösse gegen den Arten- oder den Biotopschutz anzuzeigen.
 Art. 41
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 1992 in Kraft.
-12
-
-Kantonale Natur- und Heimatschutzverordnung
-
-IV G/1/2
-
 Änderungen der Verordnung:
 LR 8. Febr. 1995 (SBE 6. Bd. Heft 1 S. 11)
 (Art. 30, 36 Abs. 3 [n], 37 [+]) in Kraft ab 1. April 1995
@@ -555,19 +560,22 @@ LR 11. Dez. 2002 (SBE 8. Bd. Heft 6 S. 351)
 Titel, Ingress, Art. (1, 2, 3 Abs. 2, 4, 6), 7a (n), 8 Abs. 1 Bst. e, 9 Bst. a
 und b, 10, Titel III., Titel 1., Art. 12 (+), Titel 2., Titel 3., Art. (15), 19
 Abs. 2, Titel 4., Art. 21a (n), 21b (n), (21c [n]), Titel IV., Art. (22), Titel V.,
-Art. (23, 24, 26, 27, 28, 29 Abs. 2), 29 a (n), 29 b (n), (29 c [n]), 30 Abs. 1,
+Art. (23, 24, [26], 27, 28, 29 Abs. 2), 29 a (n), 29 b (n), (29 c [n]), 30 Abs. 1,
 (2) und 3, (31, 32), 33 (+), 34 Abs. 2 (n) (bisheriger Text Abs. 1), Titel
 VI., Art. 35 (+), 35 a (n), 36 (+) in Kraft ab 1. Januar 2003. Die Artikel
 sind neu durchnummeriert: 7a zu 8, 8 –11 zu 9 –12, 21a zu 22, 21b zu
-23, 21c zu 24, 22 –29 zu 25 – 32, 29 a zu 33, 29 b zu 34, 29c zu 35,
-30 – 32 zu 36 – 38, 34 zu 39, 35 a zu 40, 38 zu 41.
-LR 15. Febr. 2006 (SBE 9. Bd. Heft 6 S. 000)
+23, 21c zu 24, 22 –29 zu 25 – 30, (31), (32), 29 a zu (33), 29 b zu (34),
+29c zu 35, 30 – 32 zu (36 )– 38, 34 zu 39, 35 a zu 40, 38 zu 41.
+LR 15. Febr. 2006 (SBE 9. Bd. Heft 6 S. 289)
 Art. 1 Abs. 3, 2, 3 (+), 4, 5, 6 Abs. 3, 7, 12 Abs. 1 und 2, 13 Abs. 1 und
 3, 13a (n), 13b (n), 14 Abs. 2 und 4, 15, 17 Abs. 2, 20, 21 Abs. 2, 22
 Abs. 3, 23a (n), 24, 25, 26 Abs. 3, 27, 28 Bst. b, d, e und g, 29 (+), 30,
-32 Abs. 3 (+), 35 Abs. 2, 36 Abs. 2, 37 Abs. 2, 38 Abs. 1, 39 Abs. 1
+32 Abs. 3 (+), 35 Abs. 2, (36 Abs. 2), 37 Abs. 2, 38 Abs. 1, 39 Abs. 1
 Bst. c in Kraft ab LG 2006
+LR 23. Jan. 2008 (SBE 10. Bd. Heft 7 S. 440)
+Art. 26 Abs. 1 und 2, 31, 32 Abs. 1, 33, 34, 36 Abs. 2 und 4 in Kraft
+ab 1. Januar 2008
 
-7. 5. 2006 – 30/31
+1. 7. 2008 – 33
 
 13
