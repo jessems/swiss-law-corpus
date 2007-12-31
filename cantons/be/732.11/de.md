@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "732.11"
 title: "Gesetz über Bau und Unterhalt der Strassen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/107371/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/107394/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20332"
 format: "pdf"
 ---
@@ -87,9 +87,16 @@ Die öffentlichen Strassen werden nach ihrer Bestimmung und Bedeutung eingeteilt
 2. Kantonsstrassen [Fassung vom 19. 4. 2004] ;
 3. Gemeindestrassen;
 4. öffentliche Strassen privater Eigentümer.
-Art. 6
+Art. 6 [Fassung vom 28. 11. 2006]
 1. Nationalstrassen
-Die Nationalstrassen werden vom Bund bestimmt.
+1 Die Nationalstrassen werden vom Bund bestimmt.
+2 Der Regierungsrat ist befugt, mit dem Bund Leistungsvereinbarungen über den Unterhalt und Betrieb
+
+der Nationalstrassen abzuschliessen. Er kann diese Kompetenz an die Bau-, Verkehrs- und
+Energiedirektion übertragen.
+3 Der Regierungsrat kann durch Vereinbarung mit anderen Kantonen eine Trägerschaft für die
+
+gemeinsame Erfüllung dieser Aufgabe bilden.
 Art. 7 [Fassung vom 12. 2. 1985]
 2. Kantonsstrassen, Begriff [Fassung vom 19. 4. 2004]
 Kantonsstrassen [Fassung vom 19. 4. 2004] sind die vom Kanton [Fassung vom 19. 4. 2004] zum Zwecke
@@ -117,6 +124,7 @@ B. Privatstrassen
 
 gelegenen Güter- und Waldwege aufstellen.
 Art. 12
+
 IV. Strassenhoheit, Eigentum und Vermarchung
 1 Unter Vorbehalt der Befugnisse des Bundes steht die Strassenhoheit dem Kanton und im Rahmen des
 
@@ -124,15 +132,13 @@ Gesetzes den Gemeinden zu.
 2 Der Kanton [Fassung vom 19. 4. 2004] und die Gemeinden haben die Pflicht, im Bereich ihrer Hoheit
 
 öffentliche Strassen zu bauen und zu unterhalten (Strassenbaulast). Vorbehalten bleiben abweichende
-
 gesetzliche Vorschriften.
 3 Die Strassenhoheit erstreckt sich ferner auf die dem Verkehr tatsächlich offenstehenden Privatstrassen,
 
 soweit es das Gesetz bestimmt.
-4 Kantonsstrassen [Fassung vom 19. 4. 2004] stehen im Eigentum des Kantons [Fassung vom 19. 4. 2004] ,
+4 Kantonsstrassen stehen im Eigentum des Kantons, Gemeindestrassen im Eigentum der Gemeinden.
 
-Gemeindestrassen mit Einschluss der städtischen Nationalstrassen im Eigentum der Gemeinde.
-Ausnahmen in besonderen Fällen bleiben vorbehalten.
+Ausnahmen in besonderen Fällen bleiben vorbehalten. [Fassung vom 28. 11. 2006]
 5 Die öffentlichen Strassen und ihre Bestandteile sind durch die Strasseneigentümer in eigenen Kosten
 
 vermarchen und in das Grundbuch aufnehmen zu lassen. Vorbehalten bleiben die Beiträge und
@@ -192,6 +198,7 @@ Interesse liegt und zweckmässig ist. [Fassung vom 12. 2. 1985]
 
 Art. 15
 VII. Widmung und Widerruf der Widmung
+
 1 Die durch den Kanton [Fassung vom 19. 4. 2004] , die Gemeinden oder ihre Unterabteilungen zur
 
 allgemeinen Benützung erstellten Strassen gelten mit der Übergabe an den Verkehr als dem
@@ -264,10 +271,10 @@ Neuanlage und Ausbau
 Art. 18
 A. Planung und Projektierung der Strassen
 I. Zuständigkeit [Randtitel Fassung vom 12. 2. 1985]
-1 Die Planung und Projektierung der Nationalstrassen ist Sache des Bundes in Zusammenarbeit mit dem
 
-Kanton. Dieser zieht die berührten Gemeinden bei; für städtische Nationalstrassen gilt Artikel 79. [Fassung
-vom 12. 2. 1985]
+1 Der Bund regelt die Zuständigkeit für Planung und Projektierung der Nationalstrassen. [Fassung vom 28.
+
+11. 2006]
 2 Der Kanton [Fassung vom 19. 4. 2004] ist verantwortlich für die Planung und die Projektierung der
 
 Kantonsstrassen [Fassung vom 19. 4. 2004] . Er zieht die beteiligten Gemeindebehörden, Regionsorgane
@@ -349,11 +356,11 @@ Grundstückes zu entschädigen.
 Art. 19
 B. Landerwerb und Massnahmen im Interesse der Bodennutzung
 1. Allgemeine Vorschriften
+
 1 Das für öffentliche Strassen erforderliche Land ist, sofern ein freihändiger Erwerb ausser Betracht fällt,
 
 im Enteignungs- oder Landumlegungsverfahren zu erwerben. Die anwendbare Erwerbsart wird von der
 zuständigen Baubehörde bestimmt.
-
 2 Durch die Neuanlage oder den Ausbau einer Strasse verursachte Anpassungen gehen zu Lasten des
 
 Strassenbaus; Artikel 65 Absatz 3 und 66 bleiben vorbehalten. [Fassung vom 12. 2. 1985]
@@ -427,7 +434,6 @@ der Konzession das zur Erstellung der Strasse notwendige Enteignungsrecht.
 und Umfang anerkannt, so kann der Enteignungsrichter zur Bestimmung der Entschädigung angerufen
 werden, auch wenn kein rechtskräftiger Strassen- oder Überbauungsplan [Fassung vom 12. 2. 1985]
 vorliegt.
-
 4 Für die Enteignung von Land zum Nationalstrassenbau gilt Bundesrecht. Der Regierungsrat kann
 
 anordnen, dass das Bundesrecht auch für die Enteignung von Land zum Bau einer vom Bund
@@ -488,6 +494,7 @@ werden und die Umwelt durch die Folgen des Strassenbaus möglichst wenig beeintr
 2 Im übrigen ist, namentlich für den Immissionsschutz, die Umweltschutzgesetzgebung massgebend.
 
 Art. 24c [Eingefügt am 12. 2. 1985]
+
 1c Wohnschutzmassnahmen
 1 Die Verkehrsbelastung von Wohngebieten ist gering zu halten. Wenn nötig sind durch geeignete
 
@@ -534,10 +541,10 @@ beeinträchtigen, eine für die Siedlung wesentliche Gliederung des Strassenraum
 und Vorplätze beseitigen, so ist zu prüfen, ob andere zweckmässige Lösungen möglich sind.
 Art. 25
 2. Vorübergehende Schutzvorkehren
-Die Grundeigentümer sind verpflichtet, zeitweilige Einrichtungen für den Strassenbau sowie zum
-Schutze der Strassen vor nachteiligen Einwirkungen der Natur, die ausserhalb des Strassengebietes
-angelegt werden müssen, zu dulden. Für den hieraus entstehenden Schaden ist angemessener Ersatz zu
-leisten, der im Streitfall vom Enteignungsrichter [Fassung vom 12. 2. 1985] bestimmt wird.
+Die Grundeigentümer sind verpflichtet, zeitweilige Einrichtungen für den Strassenbau sowie zum Schutze
+der Strassen vor nachteiligen Einwirkungen der Natur, die ausserhalb des Strassengebietes angelegt
+werden müssen, zu dulden. Für den hieraus entstehenden Schaden ist angemessener Ersatz zu leisten,
+der im Streitfall vom Enteignungsrichter [Fassung vom 12. 2. 1985] bestimmt wird.
 Art. 26
 3. Beleuchtung
 1 Nach Massgabe der Verkehrsbedürfnisse sind zu beleuchten
@@ -556,10 +563,7 @@ und, soweit dies dem Pflichtigen zumutbar ist, gefährliche Strassenstellen und 
 
 1985]
 3 ... [Aufgehoben am 12. 2. 1985]
-4 Soweit die Kosten der Beleuchtung von städtischen Nationalstrassen nicht durch Bundesbeiträge
-
-gedeckt werden, leistet der Kanton die in Artikel 39 Absatz 5 und Artikel 46 Absatz 3 vorgesehenen
-Beiträge.
+4 ... [Aufgehoben am 28. 11. 2006]
 5 Die Gemeinden können durch Reglement den Grundeigentümern Beiträge an die
 
 Strassenbeleuchtungskosten auferlegen; die Bestimmungen des Baugesetzes [BSG 721.0] über die
@@ -616,11 +620,11 @@ Art. 29
 die getroffenen Sicherheitsvorkehren dies gestatten.
 Art. 30
 II. Neuanlage und Ausbau von Nationalstrassen
-1 Die Vorschriften dieses Gesetzes über die Neuanlage und den Ausbau von Hauptstrassen finden auf die
+1 Der Bund regelt die Neuanlage und den Ausbau der Nationalstrassen. [Fassung vom 28. 11. 2006]
+2 Soweit der Kanton zuständig ist, finden die Vorschriften dieses Gesetzes sinngemäss Anwendung.
 
-Nationalstrassen sinngemäss Anwendung.
-2 Für die städtischen Nationalstrassen gelten sinngemäss die Vorschriften über Gemeindestrassen.
-3 Die Gesetzgebung über die Nationalstrassen bleibt vorbehalten.
+[Fassung vom 28. 11. 2006]
+3 ... [Aufgehoben am 28. 11. 2006]
 
 Art. 31 [Fassung vom 12. 2. 1985]
 III. Neuanlage und Ausbau von Kantonsstrassen [Fassung vom 19. 4. 2004]
@@ -670,7 +674,7 @@ Baubewilligung (Art. 14) vorbehalten. [Fassung vom 2. 5. 1995]
 und dafür erforderliche Projektierungsaufträge erteilen. [Fassung vom 12. 2. 1985]
 
 Art. 31b [Fassung vom 2. 5. 1995]
-1b Ordentliche und delegierte Ausgabenbefugnisse [Fassung vom 2. 5. 1995]
+1b Ordentliche und delegierte Ausgabenbefugnisse
 1 Die Kosten für die Projektierung und Realisierung der nachstehend erwähnten Strassenbauvorhaben
 
 gelten als neue Ausgaben und werden von dem gemäss den ordentlichen Ausgabenbefugnissen
@@ -772,9 +776,8 @@ f
 Flächen und Rechte, die zur Leistung von Realersatz benötigt werden; Artikel 23 Absatz 2 gilt
 sinngemäss. [Eingefügt am 12. 2. 1985]
 
-2
+2 In den Strassenplänen können Baulinien gemäss Artikel 90 oder 91 des Baugesetzes [BSG 721.0]
 
-In den Strassenplänen können Baulinien gemäss Artikel 90 oder 91 des Baugesetzes [BSG 721.0]
 festgelegt werden, besonders für unübersichtliche Stellen, wie Kurven, Strasseneinmündungen,
 Kreuzungen und Bahnübergänge. Es können auch Nebenbaulinien für Garagen und andere Klein- und
 Fahrnisbauten bestimmt werden. Bei der Bemessung der Baulinienabstände ist namentlich auf die
@@ -976,6 +979,22 @@ werden. [Fassung vom 12. 2. 1985]
 Erstellungskosten städtischer Nationalstrassen beträgt nach Abzug des Bundesanteils 50 Prozent.
 [Fassung vom 29. 9. 1968]
 
+Art. 39a [Eingefügt am 28. 11. 2006]
+2a Beiträge an Verkehrsinfrastrukturen in Agglomerationen
+1 Der Kanton kann im Rahmen des Voranschlags Verkehrsinfrastrukturen in Städten und
+
+Agglomerationen unterstützen, für die der Bund Beiträge ausrichtet.
+2 Die Staatsbeiträge betragen höchstens 50 Prozent der vom Bund nicht gedeckten anrechenbaren
+
+Kosten.
+Art. 39b [Eingefügt am 28. 11. 2006]
+2b Beiträge für Lärm- und Schallschutzmassnahmen
+Erbringen die Gemeinden die in der Programmvereinbarung vorgesehenen Leistungen, vergütet ihnen der
+Kanton die entstandenen Kosten entsprechend dem Anteil der Bundesbeiträge an den Gesamtkosten.
+Art. 39c [Eingefügt am 28. 11. 2007]
+2c Beiträge an Hauptstrassen
+Der Kanton leistet Beiträge entsprechend dem Anteil an den Globalbeiträgen des Bundes an
+Gemeindestrassen, die vom Bund als Hauptstrassen eingereiht sind.
 Art. 40
 3. Zusammenwirken und Beiträge benachbarter Gemeinden
 1 Benachbarte Gemeinden sind verpflichtet, bei der Neuanlage, dem Ausbau und der Umgestaltung von
@@ -1029,7 +1048,6 @@ gewährleisten.
 
 Strasseneigentümers, es sei denn, die Pflicht hiezu hafte nach öffentlich-rechtlichen oder privatrechtlichen
 Bestimmungen auf andern Personen oder Grundstücken.
-
 3 Zur Unkrautbekämpfung dürfen chemische Mittel nur eingesetzt werden, wenn das Unkraut die Strasse
 
 erheblich beschädigen würde und nicht auf andere zumutbare Weise beseitigt werden kann. Angrenzende
@@ -1056,9 +1074,8 @@ leisten. [Fassung vom 27. 11. 2000]
 2 An einen nicht vorschriftsgemässen Unterhalt werden keine Beiträge geleistet. [ Fassung vom 12. 2.
 
 1985]
-3 Der Kanton gewährt an die Kosten des Unterhalts und Betriebs städtischer Nationalstrassen
+3 ... [Aufgehoben am 28. 11. 2006]
 
-angemessene Beiträge. [Fassung vom 29. 9. 1968]
 Art. 47
 4. Winterdienst [Randtitel Fassung vom 12. 2. 1985]
 1 Öffentliche Strassen sind, soweit dies dem Unterhaltspflichtigen zumutbar ist, den Verkehrsbedürfnissen
@@ -1078,6 +1095,7 @@ Strassenbenützung gewährleistet bleibt. Sie können mit dem Strassenunterhalts
 [Fassung vom 19. 4. 2004] einen entsprechenden Winterdienst für Kantonsstrassen [Fassung vom 19. 4.
 2004] vereinbaren. Die Strassenbenützer sind, soweit nötig, auf besondere Verhältnisse hinzuweisen.
 [Fassung vom 12. 2. 1985]
+
 5 Auf allen Kantonsstrassen [Fassung vom 19. 4. 2004] sorgen die Gemeinden auf eigene Kosten, soweit
 
 erforderlich, für die Offenhaltung der seitlichen Zugänge und im Siedlungsbereich für die Schneeabfuhr.
@@ -1098,7 +1116,6 @@ Art. 48
 
 vermehrte Reinigung notwendig, so ist der Unterhaltspflichtige berechtigt, vom Verursacher angemessene
 Entschädigung zu fordern. [Fassung vom 17. 9. 1992]
-
 2 Werden Gemeindestrassen stark mit Motorfahrzeugen des Bundes oder einer Bundesanstalt befahren,
 
 so führt auf Ersuchen der Gemeinde die kantonale Bau- Verkehrs- und Energiedirektion [Fassung vom 19.
@@ -1143,6 +1160,7 @@ Unterhaltspflichtige die Strasse auf Kosten des Verursachers reinigen lassen.
 
 Vorplätzen, Dächern und dergleichen auf die öffentlichen Strassen ist nicht gestattet. An Dächern, welche
 an die Strassengrenze oder über die Strasse vorspringen, sind Dachkännel mit bis zur Erde reichenden
+
 Rohren sowie die erforderlichen Schneefänge anzubringen.
 4 Nach der Abhaltung von Märkten auf öffentlichen Strassen und Plätzen haben die Veranstalter für deren
 
@@ -1162,7 +1180,6 @@ Bauarbeiten oder zur Schonung der Strassen, insbesondere des Fahrbahnbelages, n�
 3 Bei Gemeindestrassen und öffentlichen Strassen privater Eigentümer obliegen die Aufgaben nach
 
 Absatz 1 und 2 den Gemeinden. Die Zustimmung nach Artikel 82 Absatz 3 bleibt vorbehalten.
-
 Art. 53
 IV. Besondere Benützung der Strasse
 1. Gebrauchserlaubnis
@@ -1245,7 +1262,6 @@ Strasseneigentümer keinen Anspruch auf Entschädigung.
 
 gesetzlichen Vorschriften und anerkannten Regeln der Technik zu errichten und zu unterhalten. Er haftet
 für allen durch den Bau und Betrieb der Anlagen verursachten Schaden nach den gesetzlichen
-
 Bestimmungen.
 6 Soweit dieser Artikel nicht etwas anderes bestimmt, findet Artikel 53 auf die Sondernutzungsbewilligung
 
@@ -1289,6 +1305,7 @@ Verlegung bestehender Haltestellen verlangen.
 Fünfter Abschnitt
 Bestimmungen über die den öffentlichen Strassen benachbarten Grundstücke
 Art. 57
+
 I. Schutz der Strasse und des Verkehrs
 1. Natürliche Veränderungen
 1 Ist der Bestand einer öffentlichen Strasse oder die Verkehrssicherheit infolge natürlicher Veränderungen
@@ -1310,7 +1327,6 @@ andere Weise ist untersagt. Vorbehalten bleibt Artikel 59.
 2 Insbesondere sind in der Bauverbotszone (Art. 63 ff.) alle die Sicht behindernden Bepflanzungen,
 
 Einfriedigungen, Ablagerungen und Einrichtungen untersagt.
-
 3 Bäume, Stangen und baufällige Konstruktionen aller Art, welche dem Wind und den
 
 Witterungseinflüssen nicht genügend Widerstand leisten und auf die Strasse zu stürzen drohen, sind zu
@@ -1353,6 +1369,7 @@ II. Wasserabfluss
 
 aufzunehmen, auch wenn es über Entwässerungsschalen, Rinnen oder Durchlässe abfliesst.
 Grundeigentümer und Bewirtschafter haben Abzugsgräben und Durchlässe stets offenzuhalten. Sie dürfen
+
 die Abflussverhältnisse nicht zum Nachteil der Strasse verändern. [Fassung vom 12. 2. 1985]
 2 Der Strasseneigentümer hat das Strassenwasser in Entwässerungsanlagen zu fassen und wegzuleiten
 
@@ -1503,6 +1520,7 @@ Baubewilligungsverfahrens wird nicht eingerechnet.
 3 Im Streitfall bestimmt der Enteignungsrichter die Entschädigung.
 
 Art. 68
+
 V. Lichtraumprofil
 1 In der Regel ist das Lichtraumprofil der Strasse beidseitig mindestens 50 cm über die Fahrbahnränder
 
@@ -1518,7 +1536,6 @@ Gebäuden befestigte bewegliche Gegenstände.
 
 Lichtraumprofil öffentlicher Strassen aufgehen.
 Art. 69
-
 VI. Vorplätze
 1 Beim Neu- oder Umbau von Gebäuden, deren Benützung einen Vorplatz gegen die Strasse erfordert,
 
@@ -1566,6 +1583,7 @@ Strassenverkehr [SR 741.01] Anwendung.
 3 Im Rahmen dieser Vorschriften können die Gemeinden über das Anbringen von Aussenreklamen
 
 Reglemente aufstellen.
+
 Art. 73
 X. Bäume, Sträucher, landwirtschaftliche Kulturen
 1 Längs einer öffentlichen Strasse darf der Grundeigentümer hochstämmige Bäume nur in Ortschaften
@@ -1631,6 +1649,7 @@ Vorschriften der Artikel 58 und 59.
 
 öffentlichen Verkehrsraums haben.
 Art. 76
+
 XIII. Eigentumsbeschränkungen zugunsten geplanter Strassen
 1 Für geplante Strassen gelten die Beschränkungen dieses Abschnittes sinngemäss vom Zeitpunkt der
 
@@ -1643,7 +1662,6 @@ Sechster Abschnitt
 Beschränkungen des Grundeigentums und Entschädigung
 Art. 77
 Verweisung auf das Baugesetz [Randtitel Fassung vom 12. 2. 1985]
-
 1 Die Bestimmungen des Baugesetzes [Fassung vom 12. 2. 1985] über die Beschränkungen des
 
 Grundeigentums und die Entschädigung finden sinngemäss Anwendung, wenn es sich um Strassenpläne,
@@ -1697,9 +1715,10 @@ Strassenbaupolizei für die im Eigentum des Kantons [Fassung vom 19. 4. 2004] st
 2 Strassenaufsichtsbehörde für die übrigen Strassen im Gemeindegebiet ist der Gemeinderat oder die im
 
 Gemeindereglement bezeichnete Behörde. [Fassung vom 12. 2. 1985]
-3 Die Strassenaufsichtsbehörden werden durch die Polizeiorgane des Kantons [Fassung vom 19. 4.
+3 Die Strassenaufsichtsbehörden werden durch die Polizeiorgane des Kantons [Fassung vom 19. 4. 2004]
 
-2004]und der Gemeinden unterstützt. [Fassung vom 12. 2. 1985]
+und der Gemeinden unterstützt. [Fassung vom 12. 2. 1985]
+
 4 ... [Aufgehoben am 12. 2. 1985]
 
 Art. 81
@@ -1713,7 +1732,6 @@ Art. 81
 
 Art. 82 [Fassung vom 19. 4. 2004]
 4. Signalisation
-
 1 Die Aufsicht über die Signalisation und Markierung auf öffentlichen Strassen ist Sache des Kantons.
 2 Die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion führt die Signalisation und Markierung
 
@@ -1775,6 +1793,7 @@ b Verfahren [Randtitel Fassung vom 12. 2. 1985]
 
 Zustandes, die Ersatzvornahme, die Verfügungen der kantonalen Aufsichtsbehörden und die Rechtspflege
 sind sinngemäss anwendbar. [Fassung vom 12. 2. 1985]
+
 2 Liegt Gefahr im Verzug, so kann die Strassenaufsichtsbehörde ihre Verfügung für sofort vollstreckbar
 
 erklären. [Fassung vom 12. 2. 1985]
@@ -1782,7 +1801,7 @@ erklären. [Fassung vom 12. 2. 1985]
 4 ... [Aufgehoben am 12. 2. 1985]
 
 Art. 85
-2. Strafen [Fassung vom 12. 2. 1985]
+2. Strafen [Randtitel Fassung vom 12. 2. 1985]
 1 Widerhandlungen gegen die Vorschriften des vierten und fünften Abschnittes dieses Gesetzes, die
 
 dazugehörenden Ausführungsbestimmungen sowie gegen gestützt darauf erlassene
@@ -1838,6 +1857,7 @@ Strassen sind aus allgemeinen Mitteln zu finanzieren, nötigenfalls auf dem Anle
 den Bau und Unterhalt von Gemeindestrassen ohne städtische Nationalstrassen werden zur Verfügung
 gestellt:
 1. 15% des jährlichen Reinertrages der Motorfahrzeugsteuer;
+
 2. bis zu 50% des zu allgemeinen Strassenzwecken bestimmten jährlichen Bundesbeitrags aus
 dem Reinertrag des Zolls auf Treibstoffen zu motorischen Zwecken;
 3. wenn nötig ein zusätzlicher Budgetkredit.
@@ -1889,6 +1909,7 @@ GS 1964/6, in Kraft am 1. 4. 1964
 über die Änderung von Beitrags- und Abgabevorschriften, GS 1968/204 (Art. 14), in Kraft am 1. 1. 1969
 7.6.1970 G
 Baugesetz, GS 1970/163 (Art. 115), in Kraft am 1. 1. 1971
+
 7.6.1970 G
 über Grundsätze des verwaltungsinternen Verfahrens sowie die Delegation von Verwaltungsbefugnissen
 des Regierungsrates, GS 1970/207 (Art. 29), in Kraft am 1. 1. 1971
@@ -1897,7 +1918,6 @@ GS 1974/319, in Kraft am 7. 3. 1975
 12.2.1985 G
 GS 1985, in Kraft am 1. 1. 1986
 Übergangsbestimmungen:
-
 1. beim Inkrafttreten der Gesetzesänderung bereits geplante Strassenbauten können –
 vorbehältlich Ziffer 2 – nach bisherigem Recht ausgeführt werden, wenn
 a
@@ -1942,3 +1962,5 @@ Gemeindegesetz, BAG 05–14 (II.), in Kraft am 1. 5. 2005
 Baugesetz, BAG 05–49 (II.), in Kraft am 1. 8. 2005
 14.12.2004 G
 über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
+28.11.2006 G
+BAG 07–90, in Kraft am 1. 1. 2008
