@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "177.11.2"
 title: "RÈGLEMENT pour les examens d'avocat"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/91745/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/91750/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18405"
 format: "pdf"
 ---
 
-Adopté le 03.12.2002, entrée en vigueur le 01.01.2003 - Etat au 01.04.2004 (en vigueur)
+Adopté le 03.12.2002, entrée en vigueur le 01.01.2003 - Etat au 01.01.2008 (en vigueur)
 
 RÈGLEMENT
 pour les examens d'avocat
@@ -21,9 +21,9 @@ du 3 décembre 2002
 
 LE TRIBUNAL CANTONAL DU CANTON DE VAUD
 
-vu les articles 3, alinéa 1er, 7, alinéa 1er, lettre b, 31 et 32 de la loi fédérale sur la libre circulation des avocats du 23 juin
-2000 (LLCA) A
-vu les articles 16, 26 à 29 et 41 de la loi vaudoise sur la profession d'avocat du 24 septembre 2002 B
+vu les articles 3, alinéa 1er, 7, alinéa 1er, lettre b, 31 et 32 de la loi fédérale sur la libre circulation des avocats
+du 23 juin 2000 (LLCA){A}
+vu les articles 16, 26 à 29 et 41 de la loi vaudoise sur la profession d'avocat du 24 septembre 2002{B}
 arrête
 
 Art. 1
@@ -32,33 +32,33 @@ Art. 1
 Les avocats désignés par le Tribunal cantonal pour faire partie de la commission doivent être inscrits au registre cantonal
 des avocats et avoir au moins cinq ans de pratique dans le Canton de Vaud. Ils ne peuvent siéger lorsqu'un des candidats a
 fait son stage dans leur étude.
-Art. 2
+Art. 2 1
 1
 
-Le président de la commission fixe le délai d'inscription.
-
+Le président de la commission annonce la date de chaque session et le délai d'inscription par publication dans la Feuille
+des avis officiels trois mois au moins avant le début de la session.
 2
 
-Il peut limiter à dix le nombre de candidats par session et refuser de ce fait l'inscription d'un candidat ; celui qui se voit
-refuser son inscription peut alors se présenter à la session suivante.
+Il peut limiter à dix-huit le nombre de candidats par session et refuser de ce fait l'inscription d'un candidat ; celui qui se
+voit refuser son inscription peut alors se présenter à la session suivante.
 3
 
 Les éventuels refus d'inscription des candidats qui se présentent pour la première fois sont déterminés par l'ordre inverse
 des dates d'entrée en stage. Le candidat qui a subi un échec peut se voir refuser son inscription à la session suivante.
-Art. 3
+Art. 3 1
 1
 
 Le non-paiement de la taxe d'examen dans le délai imparti vaut retrait de l'inscription.
 
 2
 
-Sauf cas de force majeure, le candidat qui, pendant les trois mois qui précèdent la première épreuve de la session, retire
-une inscription acceptée, doit payer la moitié de la taxe d'examen ; son inscription à la session suivante peut être refusée.
+Sauf cas de force majeure, le candidat qui retire une inscription acceptée doit payer la moitié de la taxe d'examen ; son
+inscription à la session suivante peut être refusée.
 3
 
 Le candidat qui, sans motif légitime, se retire de l'examen ou ne se présente pas est censé avoir échoué.
 
-Art. 4
+Art. 4 1
 1
 
 Toutes les épreuves se déroulent dans les locaux du Tribunal cantonal.
@@ -70,10 +70,6 @@ des épreuves aux candidats avant la session.
 3
 
 Le candidat dispose de quatre heures pour chaque épreuve écrite.
-
-4
-
-Les éléments de l'épreuve de plaidoirie sont remis aux candidats six heures avant qu'ils ne plaident.
 
 5
 
@@ -100,19 +96,24 @@ demande d'admission aux examens; il peut se faire remettre les lois spéciales d
 
 La Cour administrative arrête la liste mentionnée à l'alinéa 1.
 
-Art. 7
-1
-
-Dans son rapport, la commission apprécie chaque épreuve et lui donne une note, en utilisant l'échelle de 0 à 10.
-
 177.11.2
-2
 
 R. examens d'avocat
 
-Elle conclut son rapport par une proposition sur l'octroi ou le refus du brevet.
+Art. 7 1
+1
+
+Les épreuves écrites sont corrigées et appréciées par deux membres de la commission, lesquels établissent un préavis à
+l'intention de la commission qui statue.
+2
+
+Chaque épreuve est notée suivant une échelle de 0 à 10.
 
 3
+
+La commission établit un rapport qu'elle conclut par une proposition d'octroi ou de refus du brevet.
+
+4
 
 Les notes décernées par la commission et les propositions faites par elle ne lient pas la Cour administrative ni, en cas de
 recours, le Tribunal cantonal.
@@ -228,10 +229,6 @@ lien vers acte en vigueur
 
 Règlement pour les examens d'avocat (REAv)
 du 03.12.2002
-Préambule
-Comm. A :
-Comm. B :
-
 Art. 9
 
 lien vers article
