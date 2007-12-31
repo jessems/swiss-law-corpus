@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "921.11"
 title: "Landwirtschaftsgesetz"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/75198/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/75201/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14952"
 format: "pdf"
 ---
 
 921.11
 Landwirtschaftsgesetz
-Vom 4. Dezember 1994 (Stand 1. August 2005)
+Vom 4. Dezember 1994 (Stand 1. Januar 2008)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 100, 121 und 122 der Kantonsverfassung vom
@@ -225,7 +225,8 @@ Minderwerte aufgehoben.
 Der Kanton leistet Beiträge an Strukturverbesserungen, an welchen er
 mitwirkt und an die in der Regel auch der Bund einen Beitrag leistet.
 2
-Der Kantonsbeitrag beträgt im Allgemeinen bis 35% der anerkannten
+4
+Der Kantonsbeitrag beträgt im Allgemeinen bis 42% ) der anerkannten
 Kostenvoranschlagssumme oder der Abrechnungssumme, wenn diese kleiner ist.
 3
 Bei schwer finanzierbaren Projekten kann ausnahmsweise ein erhöhter
@@ -235,7 +236,7 @@ An die periodische Wiederinstandstellung von Zufahrtsstrassen zu Berghöfen kann
 5
 Der Kantonsbeitrag bemisst sich nach der volkswirtschaftlichen Bedeutung der Strukturverbesserungen, den agrar- und umweltpolitischen Rahmenbedingungen sowie der Belastung und dem Leistungsvermögen der
 beteiligten Grundeigentümer und Grundeigentümerinnen.
-bis 4
+bis 5
 
 § 10 . ) Kürzung und Entzug von Beiträgen
 1
@@ -254,6 +255,8 @@ ________________
 )
 4
 )
+5
+)
 2
 
 4
@@ -264,6 +267,7 @@ bis
 ter
 § 9 eingefügt am 5. November 2003.
 § 10 Fassung vom 5. November 2003.
+Prozentsatz Fassung vom 30. Oktober 2007.
 bis
 § 10 eingefügt am 5. November 2003.
 
@@ -406,7 +410,7 @@ Bäuerliches Bodenrecht
 
 § 19. ) Geltungsbereich
 Die Vorschriften der Bundesgesetzgebung über das bäuerliche Bodenrecht
-finden auch Anwendung auf Nebenerwerbsbetriebe, für deren Bewirtschaftung mindestens die Hälfte einer Standardarbeitskraft nötig ist.
+finden auch Anwendung auf Nebenerwerbsbetriebe, für deren Bewirtschaftung mindestens 0.75 Standardarbeitskräfte (SAK) gemäss der Landwirtschaftlichen Begriffsverordnung des Bundes nötig sind.
 § 20. Kantonale Vorkaufsrechte
 Strukturverbesserungsgenossenschaften (§ 9) steht an landwirtschaftlichen Grundstücken das Vorkaufsrecht zu, sofern das Grundstück in ihrem
 2
@@ -447,7 +451,7 @@ ________________
 2
 3
 
-§ 19 Fassung vom 5. November 2003.
+§ 19 Fassung vom 3. September 2008.
 § 20 Absatz 1 Fassung vom 5. November 2003.
 § 22 Absatz 2 Fassung vom 5. November 2003.
 
@@ -538,12 +542,10 @@ Starthilfen für innovative, überbetriebliche Projekte stellt der Kanton im
 Rahmen des Globalbudgets des Amtes für Landwirtschaft zur Verfügung.
 § 28. Vollzug
 Der Regierungsrat erlässt in Ausführung von § 27 nach Anhörung der zuständigen Organisationen Richtlinien über die Bewirtschaftung und setzt
-6
-Höhe und Bedingungen für Abgeltungen fest. ) Er berücksichtigt hierbei
-die von der Landwirtschaft erbrachten gemeinwirtschaftlichen Leistungen.
-2
-Das zuständige Departement ermittelt die beitragsberechtigten Betriebe
-und Landflächen und richtet die Abgeltungen im Einzelfall aus.
+Höhe und Bedingungen für Abgeltungen fest. Er berücksichtigt hierbei die
+von der Landwirtschaft erbrachten gemeinwirtschaftlichen Leistungen. Er
+kann zudem mit Nachbarkantonen Vereinbarungen abschliessen und de6
+ren Vorschriften für den Kanton Solothurn verbindlich erklären. )
 1
 
 ________________
@@ -567,13 +569,16 @@ Viertes Kapitel Titel Fassung vom 5. November 2003.
 § 27 Absatz 6 angefügt am 5. November 2003.
 bis
 § 27 eingefügt am 5. November 2003.
-§ 28 Absatz 1 Satz 1 Fassung vom 5. November 2003.
+§ 28 Absatz 1 Fassung vom 3. September 2008.
 
 9
 
 921.11
-3
+2
 
+Das zuständige Departement ermittelt die beitragsberechtigten Betriebe
+und Landflächen und richtet die Abgeltungen im Einzelfall aus.
+3
 Die Gemeinden sind nach Massgabe der einschlägigen Bestimmungen zur
 Mitwirkung beim Vollzug der Massnahmen verpflichtet und bezeichnen
 1
@@ -662,10 +667,11 @@ nach Massgabe des Bundesrechtes zu.
 Der Regierungsrat regelt die Organisation des Tierschutzes im einzelnen,
 insbesondere die Zuständigkeiten der Tierschutzorgane, ordnet das Verfahren und erlässt Vorschriften über die Ausbildung von Tierpflegern,
 über Wildtierhaltung, über den Handel und die Werbung mit Tieren, über
-Tierversuche, über Sportveranstaltungen mit Tieren und über Dopingkontrollen.
+
 11
 
 921.11
+Tierversuche, über Sportveranstaltungen mit Tieren und über Dopingkontrollen.
 Siebentes Kapitel
 
 Tiergesundheit
@@ -695,8 +701,6 @@ Tierseuchen und zur Überwachung der Lebensmittelsicherheit auf Tierhaltungsbetr
 2
 Der Kanton überwacht die Entsorgung von tierischen Abfällen gemäss
 Bundesgesetzgebung. Die Gemeinden sorgen gemäss Vorgaben des Kantons für den Bau und Unterhalt von Sammelstellen. Sie beteiligen sich an
-den Kosten für die Entsorgung und können Verursacher, die gewerbsmässig solche Abfälle verursachen, zur Kostentragung beiziehen.
-
 ________________
 1
 
@@ -711,6 +715,7 @@ Achtes Kapitel Titel Fassung vom 5. November 2003.
 § 41 Fassung vom 5. November 2003.
 
 921.11
+den Kosten für die Entsorgung und können Verursacher, die gewerbsmässig solche Abfälle verursachen, zur Kostentragung beiziehen.
 1
 
 Zweiter Abschnitt )
@@ -744,18 +749,15 @@ Für weitere Massnahmen gelten die Bestimmungen der Vollzugsverordnung und die W
 
 § 44. ) Massnahmen im Einzelnen
 Der Regierungsrat kann aus seuchenpolizeilichen Gründen und zur Sicherstellung der Lebensmittelsicherheit Anordnungen zum Schutze der Gesundheit von Mensch und Tier treffen.
-6
+bis 6
 
-... )
-7
+§ 44 . ) Leistungen im Zusammenhang mit der Bekämpfung der Bovinen
+Virus-Diarrhoe (BVD)
+Der Regierungsrat richtet im Rahmen des Bekämpfungsprogramms des
+BVD-Virus bei Rindern (Bovinae) gemäss Artikel 174 a – i der Tierseuchen7
+verordnung des Bundes vom 27. Juni 1995 ) dem Halter oder der Halterin
+für jedes zu schlachtende oder anderweitig dem Tode zuzuführende PITier eine Entschädigung von maximal 300 Franken aus.
 
-§ 45. Tierseuchenkasse, allgemeines )
-1
-Der Kanton führt zur Erfüllung der finanziellen Obliegenheiten, die ihm
-aus dem Vollzug der Tierseuchengesetzgebung erwachsen, eine Tierseuchenkasse.
-2
-Die Tierseuchenkasse wird als Spezialfinanzierung der kantonalen Verwaltungsrechnung geführt und aus dem Kantonsbeitrag (§ 46), den Beiträgen der Gemeinden (§ 47), den Beiträgen der Tierhalter und Tierhalte8
-rinnen (§ 48) sowie den gesetzlich vorgesehenen Gebühren geäufnet. )
 ________________
 1
 
@@ -770,8 +772,6 @@ ________________
 )
 7
 )
-8
-)
 2
 3
 
@@ -780,14 +780,26 @@ Marginalie zu § 42 Fassung vom 5. November 2003.
 Zweiter Abschnitt aufgehoben am 5. November 2003.
 Marginalie zu § 43 Fassung vom 5. November 2003.
 § 44 Fassung vom 5. November 2003.
-Dritter Abschnitt aufgehoben am 5. November 2003.
-Marginalie zu § 45 Fassung vom 5. November 2003.
-§ 45 Absatz 2 Fassung vom 5. November 2003.
+bis
+§ 44 eingefügt am 3. September 2008.
+SR 916.401.
 
 13
 
 921.11
 1
+
+... )
+2
+
+§ 45. Tierseuchenkasse, allgemeines )
+1
+Der Kanton führt zur Erfüllung der finanziellen Obliegenheiten, die ihm
+aus dem Vollzug der Tierseuchengesetzgebung erwachsen, eine Tierseuchenkasse.
+2
+Die Tierseuchenkasse wird als Spezialfinanzierung der kantonalen Verwaltungsrechnung geführt und aus dem Kantonsbeitrag (§ 46), den Beiträgen der Gemeinden (§ 47), den Beiträgen der Tierhalter und Tierhalte3
+rinnen (§ 48) sowie den gesetzlich vorgesehenen Gebühren geäufnet. )
+4
 
 § 46. ) Kantonsbeitrag
 1
@@ -798,7 +810,7 @@ sowie einen anteilmässigen Beitrag an die Grundkosten der Tierseuchenbekämpfun
 2
 Er wird jeweils aufgrund des Aufwandes im letzten abgerechneten Jahr
 festgelegt.
-2
+5
 
 § 47. ) Gemeindebeiträge
 Die jährlichen Gemeindebeiträge betragen die Hälfte des Kantonsbeitrages. Sie werden aufgrund der Einwohnerzahlen gemäss der kantonalen
@@ -809,16 +821,9 @@ Die Beiträge der Tierhalter und Tierhalterinnen nach § 45 werden vom Regierung
 Die Tierseuchenkasse entschädigt Tierverluste und übernimmt die Kosten
 für die Tierseuchenpolizei nach den Vorschriften des Bundes- und des kantonalen Rechtes.
 2
-Sie leistet Beiträge an die beitragsberechtigten Kosten von Um- und Er3
+Sie leistet Beiträge an die beitragsberechtigten Kosten von Um- und Er6
 satzbauten regionaler Notschlachtanlagen. )
 1
-
-Vierter Abschnitt
-
-Vollzugsbestimmungen
-§ 50. Zuständigkeit
-Der Regierungsrat regelt in der Vollzugsverordnung die Einzelheiten des
-Verfahrens und der Organisation.
 
 ________________
 1
@@ -826,17 +831,31 @@ ________________
 )
 )
 )
-
+4
+)
+5
+)
+6
+)
 2
 3
 
 14
 
+Dritter Abschnitt aufgehoben am 5. November 2003.
+Marginalie zu § 45 Fassung vom 5. November 2003.
+§ 45 Absatz 2 Fassung vom 5. November 2003.
 § 46 Fassung vom 5. November 2003.
 § 47 Fassung vom 5. November 2003.
 § 49 Absatz 2 angefügt am 5. November 2003.
 
 921.11
+Vierter Abschnitt
+
+Vollzugsbestimmungen
+§ 50. Zuständigkeit
+Der Regierungsrat regelt in der Vollzugsverordnung die Einzelheiten des
+Verfahrens und der Organisation.
 Neuntes Kapitel
 
 Viehhandel
@@ -864,7 +883,11 @@ Die Förderung umfasst auch die Berufs- und Weiterbildung in landwirtschaftliche
 § 54. Bäuerliches Bildungszentrum
 1
 Der Kanton führt zu diesem Zwecke am Wallierhof ein kantonales bäuerliches Bildungszentrum.
+15
+
+921.11
 2
+
 Das Bildungszentrum umfasst die kantonale Landwirtschaftsschule und
 die kantonale Hauswirtschaftsschule (Bäuerinnenschule). Der Kantonsrat
 kann weitere Bildungseinrichtungen beschliessen und bestehende aufheben.
@@ -874,12 +897,7 @@ Der Regierungsrat regelt in der Vollzugsverordnung Organisation und
 Betrieb des Bildungszentrums. Er umschreibt die Bildungstätigkeiten der
 Schule im einzelnen. Für die Lehraufsicht und das Prüfungswesen können
 Berufsverbände beigezogen werden.
-
-15
-
-921.11
 2
-
 Für das Lehr-, Hauswirtschafts- und Betriebspersonal gilt das Staatspersonalgesetz, soweit in der Spezialgesetzgebung nicht abweichende Vorschriften enthalten sind.
 § 56. Höhere landwirtschaftliche Ausbildung
 1
@@ -942,15 +960,16 @@ von ihnen beschäftigten Arbeitnehmer und Arbeitnehmerinnen, die keinen Anspruch
 2
 Zur Durchführung sind bestehende öffentlich-rechtliche und private Familienausgleichskassen beizuziehen, die die Höhe der Zulagen im Einzelfall
 festsetzen und auszahlen sowie die Beiträge der Arbeitgeber und Arbeitgeberinnen erheben.
+
+17
+
+921.11
 Zwölftes Kapitel
 
 Finanzierung und Beiträge
 § 63. Finanzierung
 Der Kantonsrat bewilligt im Rahmen der verfassungsmässigen Befugnisse
 die nach diesem Gesetz notwendigen Ausgaben.
-17
-
-921.11
 § 64. Beiträge
 1
 Der Kanton leistet Beiträge nach diesem Gesetz, entweder in Ergänzung
@@ -983,21 +1002,71 @@ Anwendbar ist das Gesetz über den Rechtsschutz in Verwaltungssachen.
 Besondere Rechtsmittel des Bundesrechtes bleiben vorbehalten.
 5
 Die Vorschriften über die Verfahrenskoordination bleiben vorbehalten.
-5
+
+________________
+1
+
+)
+)
+)
+4
+)
+2
+3
+
+18
+
+§ 64 Absatz 2 Fassung vom 5. November 2003.
+§ 64 Absatz 3 Fassung vom 5. November 2003.
+§ 65 Absatz 1 Fassung vom 4. Mai 1997.
+§ 65 Absatz 2 Fassung vom 4. Mai 1997.
+
+921.11
+1
 
 § 66. Beschwerde an das Verwaltungsgericht )
 1
-6
+2
 Das Verwaltungsgericht beurteilt zudem Beschwerden gegen: )
 a) Verfügungen kantonaler Schätzungsstellen und Schätzungsexperten
 nach diesem Gesetz und den Vollzugsbestimmungen dazu;
-b) Einspracheentscheide der Schätzungskomissionen von Strukturverbesserungsgenossenschaften, ausgenommen Entscheide über die Neuzu7
+b) Einspracheentscheide der Schätzungskomissionen von Strukturverbesserungsgenossenschaften, ausgenommen Entscheide über die Neuzu3
 teilungen; )
-c) Verfügungen des Departements und der Kommission für Investitionshilfen in der Landwirtschaft gemäss der Verordnung über Investitions8
+c) Verfügungen des Departements und der Kommission für Investitionshilfen in der Landwirtschaft gemäss der Verordnung über Investitions4
 hilfen in der Landwirtschaft. )
 2
-9
+5
 ... )
+3
+Das Gesetz über den Rechtsschutz in Verwaltungssachen ist anwendbar.
+6
+
+§ 67. ... )
+Vierzehntes Kapitel
+
+Zuständigkeiten und Vollzug
+§ 68. Regierungsrat
+1
+Der Vollzug des Gesetzes obliegt dem Regierungsrat.
+2
+Der Regierungsrat kann öffentliche und private Organisationen zur Mitwirkung beim Vollzug beiziehen und ihnen Entscheidbefugnisse einräumen.
+§ 69. Volkswirtschaftsdepartement
+1
+Zuständiges Departement im Sinne des vorliegenden Gesetze ist das
+Volkswirtschaftsdepartement, sofern der Regierungsrat nicht ein anderes
+7
+Departement bezeichnet. )
+2
+Das Departement kann für einzelne Sachgebiete die ihm unterstellten
+Amtsstellen mit dem Vollzug betrauen.
+3
+Dem Departement steht ein allgemeines Kontrollrecht über den Vollzug
+der Massnahmen zu; den Betroffenen obliegt eine entsprechende Auskunftspflicht.
+4
+Das Departement sorgt für die Verfahrenskoordination mit anderen
+Dienststellen wie Umwelt, Forst, Raumplanung und Gesundheit (insbeson8
+dere Lebensmittelkontrolle). )
+
 ________________
 1
 
@@ -1014,79 +1083,26 @@ ________________
 )
 8
 )
-9
-)
 2
 3
 
-18
-
-§ 64 Absatz 2 Fassung vom 5. November 2003.
-§ 64 Absatz 3 Fassung vom 5. November 2003.
-§ 65 Absatz 1 Fassung vom 4. Mai 1997.
-§ 65 Absatz 2 Fassung vom 4. Mai 1997.
 § 66 Marginalie Fassung vom 24. Juni 2004.
 § 66 Absatz 1 Einleitungssatz Fassung vom 24. Juni 2004.
 § 66 Absatz 1 Buchstabe b Fassung vom 5. November 2003.
 § 66 Absatz 1 Buchstabe c Fassung vom 5. November 2003.
 § 66 Absatz 2 aufgehoben am 24. Juni 2004.
-
-921.11
-3
-
-Das Gesetz über den Rechtsschutz in Verwaltungssachen ist anwendbar.
-1
-
-§ 67. ... )
-Vierzehntes Kapitel
-
-Zuständigkeiten und Vollzug
-§ 68. Regierungsrat
-1
-Der Vollzug des Gesetzes obliegt dem Regierungsrat.
-2
-Der Regierungsrat kann öffentliche und private Organisationen zur Mitwirkung beim Vollzug beiziehen und ihnen Entscheidbefugnisse einräumen.
-§ 69. Volkswirtschaftsdepartement
-1
-Zuständiges Departement im Sinne des vorliegenden Gesetze ist das
-Volkswirtschaftsdepartement, sofern der Regierungsrat nicht ein anderes
-2
-Departement bezeichnet. )
-2
-Das Departement kann für einzelne Sachgebiete die ihm unterstellten
-Amtsstellen mit dem Vollzug betrauen.
-3
-Dem Departement steht ein allgemeines Kontrollrecht über den Vollzug
-der Massnahmen zu; den Betroffenen obliegt eine entsprechende Auskunftspflicht.
-4
-Das Departement sorgt für die Verfahrenskoordination mit anderen
-Dienststellen wie Umwelt, Forst, Raumplanung und Gesundheit (insbeson3
-dere Lebensmittelkontrolle). )
-§ 70. Private Organisationen
-Soweit private Organisationen mit amtlichen Aufgaben betraut werden,
-4
-ist das Verantwortlichkeitsgesetz ) auf sie und auf die für sie handelnden
-Personen sinngemäss anwendbar.
-
-________________
-1
-
-)
-)
-)
-4
-)
-2
-3
-
 § 67 aufgehoben am 24. Juni 2004.
 § 69 Absatz 1 Fassung vom 5. November 2003.
 § 69 Absatz 4 Fassung vom 5. November 2003.
-BGS 124.21.
 
 19
 
 921.11
+§ 70. Private Organisationen
+Soweit private Organisationen mit amtlichen Aufgaben betraut werden,
+1
+ist das Verantwortlichkeitsgesetz ) auf sie und auf die für sie handelnden
+Personen sinngemäss anwendbar.
 Fünfzehntes Kapitel
 
 Schluss- und Übergangsbestimmungen
@@ -1096,31 +1112,26 @@ Durch dieses Gesetz werden alle widersprechenden früheren Erlasse aufgehoben.
 2
 Insbesondere werden aufgehoben
 a) § 268 Absatz 2 des Gesetzes über die Einführung des Schweizerischen
-1
+2
 Zivilgesetzbuches vom 4. April 1954 );
-b) Einführungsgesetz zum Bundesgesetz über die Erhaltung des bäuerli2
+b) Einführungsgesetz zum Bundesgesetz über die Erhaltung des bäuerli3
 chen Grundbesitzes vom 23. November 1952 );
-3
+4
 c) Gesetz über die Förderung der Tierzucht vom 10. März 1985 );
 d) Gesetz über die Bekämpfung von Tierseuchen vom 28. September
-4
-1986 );
 5
+1986 );
+6
 e) Gesetz über die Viehversicherung vom 1. April 1962 ).
 f) Die Beitragsverordnung zum kantonalen Landwirtschaftsgesetz (BLV)
-6
 7
+8
 vom 2. April 1996 ) wird aufgehoben. )
 § 72. Weitergeltung bisherigen Rechts
 Früher erlassene Vollzugsverordnungen gelten weiter, soweit sie diesem
 Gesetz nicht widersprechen.
 § 73. Hängige Verfahren
 Die bei Inkrafttreten dieses Gesetzes hängigen Verwaltungs- und Gerichtsverfahren sind nach bisherigem Recht zu behandeln.
-§ 74. Inkrafttreten
-Das Gesetz tritt nach Annahme durch das Volk auf einen vom Regierungs8
-rat zu bestimmenden Zeitpunkt in Kraft. )
-Inkrafttreten am 1. Januar 1996.
-Publiziert im Amtsblatt vom 9. Februar 1996.
 
 ________________
 1
@@ -1143,6 +1154,7 @@ ________________
 
 20
 
+BGS 124.21.
 GS 79, 267 (BGS 211.1).
 GS 79, 57 (BGS 922.11).
 GS 90, 21 (BGS 926.511).
@@ -1150,7 +1162,24 @@ GS 90, 564 (BGS 926.711).
 GS 82, 239 (BGS 926.721).
 GS 93,912 (BGS 921.13).
 § 71 Absatz 2 Buchstabe f angefügt am 5. November 2003.
+
+921.11
+§ 74. Inkrafttreten
+Das Gesetz tritt nach Annahme durch das Volk auf einen vom Regierungs1
+rat zu bestimmenden Zeitpunkt in Kraft. )
+Inkrafttreten am 1. Januar 1996.
+Publiziert im Amtsblatt vom 9. Februar 1996.
+
+________________
+1
+
+)
+
 Inkrafttreten der Änderungen vom:
 - 4. Mai 1997 am 1. Juli 1997;
 - 5. November 2003 am 1. März 2004;
-- 24. Juni 2004 am 1. August 2005.
+- 24. Juni 2004 am 1. August 2005;
+- 30. Oktober 2007 am 1. Januar 2008;
+- 3. September 2008 am 1. Januar 2008.
+
+21
