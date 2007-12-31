@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX E/1/1"
 title: "Einführungsgesetz zum Bundesgesetz über den Wald"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/33595/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/33598/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6842"
 format: "pdf"
 ---
@@ -114,15 +114,19 @@ aufzulegen.
 3. Abschnitt: Betreten und Befahren des Waldes
 Art. 10 *
 Zugänglichkeit (Art. 14 WaG)
-1 Der Wald ist grundsätzlich der Allgemeinheit zugänglich.
-2 Vorrichtungen, die die Zugänglichkeit des Waldes einschränken, sind verboten. Ausgenommen sind Vorrichtungen, die im Interesse der Walderhaltung erstellt werden.
+1
+
+Der Wald ist grundsätzlich der Allgemeinheit zugänglich.
+
+2 Vorrichtungen, die die Zugänglichkeit des Waldes einschränken, sind ver-
+
+boten. Ausgenommen sind Vorrichtungen, die im Interesse der Walderhaltung erstellt werden.
 3 Die zuständige kantonale Verwaltungsbehörde entscheidet nach Anhören
 der Waldeigentümer, der Standortgemeinden und der weiteren betroffenen
 Verwaltungsbehörden über Einschränkungen der Zugänglichkeit und Bewilligungen von Veranstaltungen gemäss Artikel 14 Absatz 2 WaG.
 4
 Einer Bewilligung bedarf es für diejenigen Veranstaltungen, bei welchen
 die Zahl der zu erwartenden Personen 200 überschreitet. Sind Waldreservate betroffen, ist jede Veranstaltung bewilligungspflichtig.
-
 Art. 11*
 Motorfahrzeugverkehr (Art. 15 WaG)
 1
@@ -311,7 +315,7 @@ mit standortgerechten Baumarten, trotz Regulierung der Wildbestände ohne
 Schutzmassnahmen nicht gesichert werden, beschliesst das zuständige
 Departement ein Schadenverhütungskonzept und ordnet die zu treffenden
 Massnahmen an.
-7. 5. 2006 – 30/31
+1. 7. 2007– 32
 
 7
 
@@ -336,76 +340,73 @@ Art. 27 *
 Ausbildung (Art. 30 WaG)
 1 Für
 
-Personen, die im Wald gewerbsmässig Holzernte- und Motorsägearbeiten ausführen, ist die Grundausbildung nach den Richtlinien der Eidgenössischen forstlichen Ausbildungskommission oder eine gleichwertige
-Ausbildung obligatorisch. Für Personen mit beruflicher Erfahrung kann die
-zuständige kantonale Verwaltungsbehörde Ausnahmen bewilligen.
+Personen, die im Wald gewerbsmässig Holzernte- und Motorsägearbeiten ausführen, ist die Grundausbildung nach den Richtlinien der
+Eidgenössischen forstlichen Ausbildungskommission oder eine gleichwertige Ausbildung obligatorisch. Für Personen mit beruflicher Erfahrung kann
+die zuständige kantonale Verwaltungsbehörde Ausnahmen bewilligen.
 2
-Die zuständige kantonale Verwaltungsbehörde sorgt für die Aus- und
-Weiterbildung des Forstpersonals.
+Für die Ausbildung der Waldarbeiter gemäss Artikel 30 WaG sorgt die
+zuständige kantonale Verwaltungsbehörde.
 3
-Der Regierungsrat kann mit andern Kantonen Vereinbarungen treffen über
-die Errichtung, den Ausbau und den Betrieb von forstlichen Lehrstätten.
+. . . . . . **
 Art. 28 *
 Beratung und Information (Art. 30 und 34 WaG)
 Die zuständige kantonale Verwaltungsbehörde nimmt die Beratungs- und
 Informationspflicht gemäss den Artikeln 30 und 34 WaG wahr.
 2. Abschnitt: Finanzierung
-Art. 29
+Art. 29 *
 Grundsätze (Art. 35 WaG)
-1 Der Kanton fördert im Rahmen der bewilligten Kredite die durch den Bund
+1
 
-unterstützten Massnahmen zur Walderhaltung und zum Schutz von Menschen und erheblichen Sachwerten vor Naturereignissen sowie die Ausbildung, Forschung und Grundlagenbeschaffung.
+Der Kanton fördert Massnahmen in den Bereichen Schutzwald, Biodiversität des Waldes, Waldwirtschaft, Schutz vor Naturereignissen sowie
+Forschung und Grundlagenbeschaffung.
+
+** Aufgehoben LG 6. Mai 2007
+
 8
 
 Kantonales Waldgesetz
 
 IX E/1/1
 
-2 Der Kanton kann seine finanziellen Leistungen davon abhängig machen,
+2 Er
 
-dass
-a. sich die Empfänger angemessen an den Kosten beteiligen;
-b. Dritte, insbesondere Nutzniesser und Schadenverursacher, zur Mitfinanzierung herangezogen werden;
-c. die Massnahmen wirtschaftlich und fachkundig durchgeführt werden;
-d. eine dauerhafte, für die Walderhaltung günstige Regelung von Konflikten
-getroffen wird;
-e. die Forstbetriebe eine transparente, mit andern Forstbetrieben vergleichbare Betriebsabrechnung führen;
-f. sich die Empfänger an Selbsthilfemassnahmen der Wald- und Holzwirtschaft beteiligen.
-3 Kosten, die aus nachteiligen Nebennutzungen entstehen, werden nicht
+leistet nach Massgabe von Artikel 30 Förderungsbeiträge, wenn die
+Massnahmen den Grundsätzen gemäss Artikel 35 Absatz 1 WaG sowie den
+Zielsetzungen und Prioritäten von Programmvereinbarungen mit dem Bund
+entsprechen.
+3
+Die Zusicherung der Beiträge an Waldeigentümer oder anderen Leistungserbringern erfolgt aufgrund von Leistungsvereinbarungen oder im Rahmen
+von Einzelprojekten.
+4
+Kosten, die aus nachteiligen Nebennutzungen entstehen, werden nicht
 subventioniert.
-4 Der Kanton trägt die nach Abzug der Bundessubventionen verbleibenden
-Restkosten für:
+5
+Der Kanton trägt die Kosten für:
 a. die Grundlagenbeschaffung der forstlichen Planung;
 b. die überbetriebliche forstliche Planung;
 c. die Gewinnung und Lagerung des forstlichen Vermehrungsgutes;
 d. die Wildschadenverhütungsmassnahmen, soweit diese nicht durch die
 Mittel des kantonalen Wildschadenfonds abgedeckt werden können.
-Art. 30 *
+Art. 30*
 Beiträge (Art. 36 – 39 WaG)
-1 Der Kanton leistet im Rahmen der bewilligten Budgetkredite Beiträge von
-
-10 – 40 Prozent an die vom Bund unterstützten Massnahmen gemäss den
-Artikeln 36 – 39 WaG. Vorbehalten bleibt Absatz 5.
+1 Der Kanton leistet im Rahmen der bewilligten Budgetkredite Beiträge
+a. von höchstens 90 Prozent an die anerkannten Leistungen für Massnahmen zur Erfüllung der Schutzwaldfunktionen einschliesslich der
+Verhütung und Behebung von Waldschäden, welche den Schutzwald
+gefährden;
+b. von höchstens 80 Prozent an die anerkannten Leistungen für Massnahmen zum Schutz von Menschen und erheblichen Sachwerten vor Naturereignissen und zur Förderung der Biodiversität im Wald;
+c. von höchstens 70 Prozent an die anerkannten Leistungen für Massnahmen zur Verbesserung der Wirtschaftlichkeit der Waldbewirtschaftung
+und der forstlichen Infrastrukturen wie Walderschliessungen und WaldWeide-Ausscheidungen, sowie für Jungwaldpflege im Nutzwald.
 2
-An die unter Absatz 1 aufgeführten Beiträge kann in Härtefällen oder beim
-Vorliegen besonders schwieriger Verhältnisse ein Zusatzbeitrag von bis zu
-10 Prozent gewährt werden.
-3
-Beiträge werden für Massnahmen ausgerichtet, die nach den Vorschriften
-des Bundes und des Kantons ausgeführt werden.
-4
-Die Kantonsbeiträge werden unter Berücksichtigung der zu erwartenden
-Bundesbeiträge, der wirtschaftlichen Leistungsfähigkeit der Gesuchsteller,
-der Bedeutung und der Kosten der Projekte, deren Schwierigkeitsgrad und
-Lage festgelegt.
-5 Es können auch Beiträge unabhängig von den Leistungen des Bundes
-gesprochen werden.
-6 Die Zuständigkeit zur Zusicherung von Beiträgen richtet sich nach dem
-Finanzhaushaltgesetz1).
+Bei Einzelprojekten gelten die Höchstansätze gemäss Absatz 1 unter
+Einbezug von allfälligen Förderungsbeiträgen des Bundes.
+3 Die Bemessung der Beiträge richtet sich nach den Kriterien des Bundesgesetzes für die Gewährung der Förderungsbeiträge des Bundes im jeweiligen Massnahmenbereich.
 
-1) GS VI A/1/2
-
-7. 5. 2006 – 30/31
+3. Abschnitt: Forstreservefonds
+Art. 31
+Verpflichtung
+Gemeinden, Tagwen und Korporationen mit Waldeigentum sind verpflichtet,
+Forstreservefonds zu erhalten und zu speisen.
+1. 7. 2007– 32
 
 9
 
@@ -413,11 +414,6 @@ IX E/1/1
 
 Kantonales Waldgesetz
 
-3. Abschnitt: Forstreservefonds
-Art. 31
-Verpflichtung
-Gemeinden, Tagwen und Korporationen mit Waldeigentum sind verpflichtet,
-Forstreservefonds zu erhalten und zu speisen.
 Art. 32 *
 Einlage
 1 In die Forstreservefonds sind einzulegen:
@@ -428,8 +424,7 @@ Einräumung von Dienstbarkeiten;
 c. die durch Rodungen entstehenden Mehrwerte, soweit es sich nicht um
 Ausgleichsbeiträge gemäss Artikel 6 des Gesetzes handelt;
 d. die Zinsen der Forstreservefonds.
-2
-Die zuständige kantonale Verwaltungsbehörde legt die jährlichen Einlagen
+2 Die zuständige kantonale Verwaltungsbehörde legt die jährlichen Einlagen
 gemäss Absatz 1 Buchstabe a fest.
 
 Art. 33 *
@@ -444,23 +439,25 @@ Verwaltungsbehörde.
 4. Abschnitt: Fonds für Walderhaltung
 Art. 34
 Zweckbestimmung
-Der Kanton führt einen Fonds für Walderhaltung. Er ist bestimmt für Massnahmen, für die keine oder nur eine ungenügende Subventionierung möglich ist, insbesondere für:
+Der Kanton führt einen Fonds für Walderhaltung. Er ist bestimmt für
+Massnahmen, für die keine oder nur eine ungenügende Subventionierung
+möglich ist, insbesondere für:
 a. Neubegründungen von Wald;
 b. Ertragsausfall bei Nutzungsbeschränkungen;
 c. Ablösung von nachteiligen Nutzungen im Sinne von Artikel 16 WaG;
 d. Massnahmen zugunsten des Natur- und Landschaftsschutzes im Wald
 und am Waldrand.
+Art. 35
+Einlagen
+In diesen Fonds sind einzulegen:
+a. Ersatzabgaben gemäss Artikel 5 dieses Gesetzes;
+b. Ausgleichsbeiträge gemäss Artikel 6 dieses Gesetzes;
 10
 
 Kantonales Waldgesetz
 
 IX E/1/1
 
-Art. 35
-Einlagen
-In diesen Fonds sind einzulegen:
-a. Ersatzabgaben gemäss Artikel 5 dieses Gesetzes;
-b. Ausgleichsbeiträge gemäss Artikel 6 dieses Gesetzes;
 c. andere für die Walderhaltung bestimmte Beiträge;
 d. die Zinsen dieses Fonds.
 Art. 36 *
@@ -477,21 +474,22 @@ c. Verfügungen missachtet, die auf dieses Gesetz oder das Bundesgesetz
 abgestützt sind.
 Art. 38
 Enteignungen (Art. 16 und 48 WaG)
-1
+1 Wenn Massnahmen zur Walderhaltung oder die Erstellung von Bauten und
 
-Wenn Massnahmen zur Walderhaltung oder die Erstellung von Bauten und
 Anlagen zum Schutze vor Naturereignissen es erfordern, können sich der
 Kanton und die Gemeinden das benötigte Grundeigentum und allfällige
 Dienstbarkeiten durch Enteignung verschaffen.
-2 Das Verfahren bei Enteignungen gemäss Absatz 1 sowie gemäss Artikel 16
+2
+Das Verfahren bei Enteignungen gemäss Absatz 1 sowie gemäss Artikel 16
 WaG richtet sich nach den Bestimmungen des Einführungsgesetzes zum
 Zivilgesetzbuch.
 Art. 39
 Rechtsschutz
 Soweit dieses Gesetz nichts anderes bestimmt, richtet sich der Rechtsschutz gegen Verwaltungsentscheide nach dem Verwaltungsrechtspflegegesetz1).
+
 1) GS III G/1
 
-7. 5. 2006 – 30/31
+1. 7. 2007– 32
 
 11
 
@@ -561,14 +559,19 @@ LG 1. Mai 2005
 (SBE 9. Bd. Heft 4 S. 213)
 (Art. 40 Abs. 1) in Kraft ab sofort
 LG 7. Mai 2006
-(SBE 9. Bd. Heft 4 S. 213)
-Art. 1, 2, 4 Abs. 1, 2 und 4, 6 Abs. 2, 7 Abs. 1, 3 und 4, 8, 1 0 Abs. 3,
+(SBE 10. Bd. Heft 1 S. 85)
+Art. 1, 2, 4 Abs. 1, 2 und 4, 6 Abs. 2, 7 Abs. 1, 3 und 4, 8, 10 Abs. 3,
 11 Abs. 2 und 3, 14, 15 Abs. 2 und 4, 16 Abs. 1 und 3, 17, 18 Abs. 1
 und 3, 19, 20 Abs. 2, 21 Abs. 1, 22, 23, 24, 25, 26 Abs. 3, 27 Abs. 1
-und 2, 28, 30 Abs. 4, 5 und 6 (n), 32 Abs. 2, 33 Abs. 2, 36, Titel 7. Kapitel, 40 Abs. 1 und 4, 41, 42 in Kraft ab sofort
+(und 2), 28, (30 Abs. 4, 5 und 6 [n]), 32 Abs. 2, 33 Abs. 2, 36, Titel
+7. Kapitel, 40 Abs. 1 und 4, 41, 42 in Kraft ab sofort (Art. 17 und 19
+genehm. Bundeskanzlei 3. November 2006)
+LG 6. Mai 2007
+(SBE 10. Bd. Heft 5 S. 327)
+Art. 27 Abs. 2 und 3 (+), 29, 30 in Kraft ab 1. Januar 2008 (NFA)
 
 1) Genehm. Eidg. Departement des Innern, 4. Juli 1995
 
-7. 5. 2006 – 30/31
+1. 7. 2008– 32
 
 13
