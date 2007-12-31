@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/38"
 title: "Verordnung vom 26. November 2003 über die Förderung von preisgünstigem Wohnraum (Wohnraumförderungsverordnung, WFV)"
 short: "WFV"
 lang: "de"
-version: "2004-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/38/20040201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-38-20040201-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/38/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-38-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 842.1
 
 (Wohnraumförderungsverordnung, WFV)
-vom 26. November 2003 (Stand am 27. Januar 2004)
+vom 26. November 2003 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 46 Absatz 1 des Bundesgesetzes vom 21. März 20031 über die
@@ -44,11 +44,9 @@ Art. 2
 
 Begriffe
 
-1 Anlagekosten:
+1 Anlagekosten: die Grundstückskosten und die Erstellungs- beziehungsweise Er-
 
-die Grundstückskosten und die Erstellungs- beziehungsweise
-
-Erwerbskosten.
+werbskosten.
 2 Grundstückskosten: die Kosten und die Nebenkosten für den Grundstückserwerb,
 
 die Aufwendungen für Abfindungen, für Planungsarbeiten und für die Finanzierung
@@ -76,9 +74,9 @@ Erneuerung von bestehendem Wohnraum
 1 Die Investitionen müssen einen angemessenen wertvermehrenden Anteil aufwei-
 
 sen.
-2 Das
+2 Das Eidgenössische Volkswirtschaftsdepartement (Departement) legt den Mindest-
 
-Eidgenössische Volkswirtschaftsdepartement (Departement) legt den Mindestumfang an Investitionen fest.
+umfang an Investitionen fest.
 Art. 4
 
 Förderung bei Baurechten
@@ -307,8 +305,7 @@ Vermögensgrenzen
 
 1 Die Zinsvergünstigung auf dem Darlehen wird gewährt, wenn die Wohnung von
 
-ein oder zwei volljährigen Personen bewohnt wird, deren Vermögen abzüglich
-ausgewiesener Schulden insgesamt 144 000 Franken nicht übersteigt.
+ein oder zwei volljährigen Personen bewohnt wird, deren Vermögen abzüglich ausgewiesener Schulden insgesamt 144 000 Franken nicht übersteigt.
 2 Bei Haushalten mit mehr als zwei volljährigen Personen erhöht sich die Vermö-
 
 gensgrenze um 40 000 Franken pro zusätzliche Person.
@@ -413,11 +410,9 @@ Handänderung
 Handänderung einer mit Bundeshilfe geförderten Liegenschaft muss vom
 Bundesamt genehmigt werden.
 
-2 Das
+2 Das Bundesamt erteilt die Genehmigung, wenn sich die Erwerberin oder der Er-
 
-Bundesamt erteilt die Genehmigung, wenn sich die Erwerberin oder der
-Erwerber verpflichtet:
-
+werber verpflichtet:
 4
 
 6
@@ -626,8 +621,7 @@ die Ausrichtung von Tantiemen verbietet;
 d.
 
 bei der Auflösung der Gesellschaft, Genossenschaft oder Stiftung den nach
-Rückzahlung des einbezahlten Gesellschafts-, Genossenschafts- oder Stiftungskapitals verbleibenden Teil des Vermögens dem in Buchstabe a
-erwähnten Zweck zuwendet; das Gesellschafts-, Genossenschafts- oder Stiftungskapital darf höchstens zum Nennwert zurückbezahlt werden.
+Rückzahlung des einbezahlten Gesellschafts-, Genossenschafts- oder Stiftungskapitals verbleibenden Teil des Vermögens dem in Buchstabe a erwähnten Zweck zuwendet; das Gesellschafts-, Genossenschafts- oder Stiftungskapital darf höchstens zum Nennwert zurückbezahlt werden.
 
 2 Die Statuten und die Statutenänderungen sind der zuständigen Stelle zur Überprü-
 
@@ -659,18 +653,29 @@ Geschäftsbericht und Rechnungslegung
 einen Geschäftsbericht nach den Grundsätzen der Artikel 662–670 OR9.
 2 Das Bundesamt kann weitere Anforderungen an die Rechnungslegung stellen.
 
-Art. 40
+Art. 4010
+
+Revisionspflicht
+
+1 Die Revisionspflicht richtet sich nach dem OR11.
+2 Die Dachorganisationen und die Emissionszentralen müssen in jedem Fall eine
+ordentliche Revision nach Artikel 727 OR vornehmen lassen.
+3 Das Bundesamt verlangt eine eingeschränkte Revision von Organisationen des
+
+gemeinnützigen Wohnungsbaus, die im Rahmen von Artikel 727a OR auf eine
+Revision verzichtet haben. Die Revision ist durch eine unabhängige Person mit einer
+Zulassung durch die Eidgenössische Revisionsaufsichtsbehörde durchzuführen.
+4 Verfügt eine Organisation nach Absatz 3 über höchstens 30 mit Bundeshilfe geför-
+
+derte Wohnungen, so kann das Bundesamt eine prüferische Durchsicht der Jahresrechnung nach den Vorgaben des Bundesamtes gestatten, wenn die prüfende Person
+die nötige Sachkunde hat.
+Art. 40a12
 
 Kontrolle
 
-1 Die
+1 Die Dachorganisationen, die Hypothekar-Bürgschaftseinrichtungen und die Emis-
 
-Organisationen des gemeinnützigen Wohnungsbaus sind verpflichtet, eine
-unabhängige Kontrollstelle mit anerkannter Befähigung einzusetzen.
-
-2 Dachorganisationen, Hypothekar-Bürgschaftseinrichtungen und Emissionszentra-
-
-len sind zudem verpflichtet:
+sionszentralen sind verpflichtet:
 a.
 
 dem Bundesamt Reglemente für den Vollzug des WFG zur Genehmigung zu
@@ -688,34 +693,12 @@ vorzulegen;
 
 d.
 
-Revisoren und Revisorinnen zu beauftragen, welche die Anforderungen nach
-der Verordnung vom 15. Juni 199210 über die fachlichen Anforderungen an
-besonders befähigte Revisoren erfüllen;
-
-e.
-
 dem Bundesamt jederzeit weiter gehende Einsicht in die Geschäftstätigkeit
 zu gewähren.
 
-3 Das Bundesamt kann Dachorganisationen, Hypothekar-Bürgschaftseinrichtungen
+2 Das Bundesamt kann Dachorganisationen, Hypothekar-Bürgschaftseinrichtungen
 
 und Emissionszentralen mit Leistungsaufträgen insbesondere verpflichten, vorgegebene Kontenpläne zu berücksichtigen.
-Art. 41
-
-Bürgschaft für Anleihensobligationen von Emissionszentralen
-
-Die Bürgschaft des Bundesamtes erfolgt in der Form der Solidarbürgschaft nach
-Artikel 496 OR11.
-Art. 42
-
-Rückbürgschaft
-
-1 Die Rückbürgschaft des Bundesamtes erfolgt in der Form der Solidarbürgschaft
-
-nach Artikel 496 OR12.
-2 Mit der Rückbürgschaft werden mindestens 70 Prozent des Regressanspruches der
-
-Hypothekar-Bürgschaftseinrichtung gegenüber dem Hauptschuldner verbürgt.
 
 9
 10
@@ -725,14 +708,32 @@ Hypothekar-Bürgschaftseinrichtung gegenüber dem Hauptschuldner verbürgt.
 10
 
 SR 220
-SR 221.302
+Fassung gemäss Ziff. I der V vom 28. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 7125).
 SR 220
-SR 220
+Eingefügt durch Ziff. I der V vom 28. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 7125).
 
 Wohnraumförderungsverordnung
 
+Art. 41
+
 842.1
 
+Bürgschaft für Anleihensobligationen von Emissionszentralen
+
+Die Bürgschaft des Bundesamtes erfolgt in der Form der Solidarbürgschaft nach
+Artikel 496 OR13.
+Art. 42
+
+Rückbürgschaft
+
+1 Die Rückbürgschaft des Bundesamtes erfolgt in der Form der Solidarbürgschaft
+
+nach Artikel 496 OR14.
+2 Mit der Rückbürgschaft werden mindestens 70 Prozent des Regressanspruches der
+
+Hypothekar-Bürgschaftseinrichtung gegenüber dem Hauptschuldner verbürgt.
 3 Eine Rückbürgschaft wird gewährt, wenn die Eigentümerin oder der Eigentümer
 
 die Anlagekosten beziehungsweise die Erneuerungskosten mindestens zu 10 Prozent
@@ -761,22 +762,33 @@ digung, die Entschädigung der Dachorganisationen sowie die für die auszurichte
 5 Der Fonds der Schweizerischen Stiftung zur Förderung von Wohneigentum wird
 
 nach den Bestimmungen des Wohnbau- und Eigentumsförderungsgesetzes vom
-4. Oktober 197413 (WEG) weiter geführt.
+4. Oktober 197415 (WEG) weiter geführt.
 Art. 44
 
 Kapitalbeteiligungen
 
 Die Beteiligung des Bundes am Kapital von Organisationen des gemeinnützigen
 Wohnungsbaus darf in der Regel 50 Prozent des Gesellschafts-, Genossenschaftsoder Stiftungskapitals nicht übersteigen.
+
+13
+14
+15
+
+SR 220
+SR 220
+SR 843
+
+11
+
+842.1
 Art. 45
+
+Wohnverhältnisse
 
 Ausserordentliche Beendigung der Förderung
 
 Die Zusammenarbeit mit Organisationen des gemeinnützigen Wohnungsbaus wird
 beendet bei:
-
-13
-
 a.
 
 mangelhafter Auftragserfüllung;
@@ -788,14 +800,6 @@ Verstössen gegen die Rechnungslegungsvorschriften;
 c.
 
 Verletzung statutarischer Vorschriften.
-
-SR 843
-
-11
-
-842.1
-
-Wohnverhältnisse
 
 5. Abschnitt: Forschung
 Art. 46
@@ -834,6 +838,8 @@ Grund des Gesetzes getroffenen Massnahmen wissenschaftlich zu evaluieren und die
 Forschung zu fördern.
 2 Es kann insbesondere Daten erheben und bearbeiten hinsichtlich:
 
+12
+
 a.
 
 Einkommen und Vermögen;
@@ -842,6 +848,8 @@ b.
 
 Alter und familiärer Situation;
 
+Wohnraumförderungsverordnung
+
 c.
 
 Massnahmen der sozialen Hilfe;
@@ -849,6 +857,8 @@ Massnahmen der sozialen Hilfe;
 d.
 
 Belegung der Wohnungen.
+
+842.1
 
 3 Das Bundesamt trifft alle technischen und organisatorischen Massnahmen, welche
 
@@ -859,13 +869,7 @@ Bundesamt Personendaten nach Artikel 50 Absatz 2 WFG Dritten nur bekannt
 geben, wenn:
 a.
 
-12
-
 die Empfängerinnen und Empfänger sich verpflichten, diese zu anonymisieren, sofern der Zweck der Bearbeitung dies erlaubt;
-
-Wohnraumförderungsverordnung
-
-842.1
 
 b.
 
@@ -913,7 +917,13 @@ Berechnung der Kosten
 
 Berechnungsgrundlage für die von Fachleuten zu erstellenden Kostenvoranschläge
 sind in der Regel die Preise, die zur Zeit der Einreichung der Gesuche gelten.
+
+13
+
+842.1
 Art. 52
+
+Wohnverhältnisse
 
 Änderung der Projekte und der ausgeführten Bauten
 
@@ -931,13 +941,7 @@ ten unverzüglich der zuständigen Stelle zu melden.
 
 Stelle genehmigte Projektänderungen, auf ausgewiesene Teuerung oder auf andere
 nicht beeinflussbare Ursachen zurückzuführen sind.
-
-13
-
-842.1
 Art. 54
-
-Wohnverhältnisse
 
 Abrechnung
 
@@ -972,9 +976,15 @@ Art. 56
 
 Gesuch um Zinsvergünstigung
 
-1 Die Mieterinnen und Mieter beziehungsweise die Eigentümerinnen und Eigentü-
+1 Die Mieterinnen und Mieter beziehungsweise die Eigentümerinnen und Eigen-
 
-mer haben ein Gesuch um Zinsvergünstigung einzureichen. Das Gesuch muss eine
+tümer haben ein Gesuch um Zinsvergünstigung einzureichen. Das Gesuch muss eine
+14
+
+Wohnraumförderungsverordnung
+
+842.1
+
 Bescheinigung der Steuerbehörde enthalten, mit der nachgewiesen wird, dass die
 massgebenden Einkommens- und Vermögensvorschriften eingehalten werden.
 2 Die Mieterinnen und Mieter müssen Auskünfte über die Belegung der Wohnung
@@ -988,14 +998,7 @@ Tag des Monats, in dem das Gesuch eingereicht wird, gewährt.
 4 Eigentümerinnen und Eigentümer, die ihr Wohneigentum selbst bewohnen, haben
 
 das Gesuch vor der Zusicherung von Bundeshilfe einzureichen.
-
-14
-
-Wohnraumförderungsverordnung
-
 Art. 57
-
-842.1
 
 Information der Mieterschaft
 
@@ -1021,12 +1024,21 @@ zu viel bezogenen Beträge an die Mieterschaft gesetzt.
 
 8. Abschnitt: Altrechtlich gewährte Darlehen
 Art. 60
-1 Das
+1 Das Departement erlässt Bestimmungen für Wohnbaugenossenschaften, die ge-
 
-Departement erlässt Bestimmungen für Wohnbaugenossenschaften, die
-gestützt auf den Bundesbeschluss vom 7. Oktober 194714 über Wohnungsfürsorge
-für Bundespersonal Darlehen erhalten haben. Dabei regelt es insbesondere die
-Mietzinsgestaltung sowie die Überprüfung der Mietzinse.
+stützt auf den Bundesbeschluss vom 7. Oktober 194716 über Wohnungsfürsorge für
+Bundespersonal Darlehen erhalten haben. Dabei regelt es insbesondere die Mietzinsgestaltung sowie die Überprüfung der Mietzinse.
+
+16
+
+[BS 10 964; AS 1958 93. BBl 1994 III 895 Ziff. I 1]
+
+15
+
+842.1
+
+Wohnverhältnisse
+
 2 Zur Sicherung der Zweckerhaltung werden im Grundbuch auf den geförderten
 
 Wohnungen ein Zweckentfremdungsverbot und eine Veräusserungsbeschränkung
@@ -1041,16 +1053,6 @@ Bundesamt regelt in einem Vertrag mit der Pensionskasse des Bundes
 (PUBLICA) die Verwaltung der Hypothekardarlehen, die den Wohnbaugenossenschaften des Bundes aus Mitteln der Eidgenössischen Versicherungskasse (EVK)
 beziehungsweise der PUBLICA gewährt wurden.
 
-14
-
-[BS 10 964; AS 1958 93. BBl 1994 III 895 Ziff. I 1]
-
-15
-
-842.1
-
-Wohnverhältnisse
-
 9. Abschnitt: Schlussbestimmungen
 Art. 61
 
@@ -1059,31 +1061,31 @@ Aufhebung bisherigen Rechts
 Folgende Erlasse werden aufgehoben:
 1.
 
-Verordnung (1) vom 22. Februar 196615 über Bundeshilfe zur Förderung des
+Verordnung (1) vom 22. Februar 196617 über Bundeshilfe zur Förderung des
 Wohnungsbaues;
 
 2.
 
-Verordnung (2) vom 22. Februar 196616 über Bundeshilfe zur Förderung des
+Verordnung (2) vom 22. Februar 196618 über Bundeshilfe zur Förderung des
 Wohnungsbaues;
 
 3.
 
-Verordnung vom 24. Januar 199217 über die Einkommens- und Vermögensgrenzen bei der Verbilligung der Mietzinse;
+Verordnung vom 24. Januar 199219 über die Einkommens- und Vermögensgrenzen bei der Verbilligung der Mietzinse;
 
 4.
 
-Verordnung vom 18. Februar 197618 über die Bruttoanlagekosten bei der
+Verordnung vom 18. Februar 197620 über die Bruttoanlagekosten bei der
 Verbilligung der Mietzinse;
 
 5.
 
-Verordnung vom 20. November 199119 über die Mietzinsfestsetzung bei
+Verordnung vom 20. November 199121 über die Mietzinsfestsetzung bei
 Wohnbauten mit Bundeshilfe;
 
 6.
 
-Vollzugsverordnung III vom 16. September 197020 zum Bundesgesetz über
+Vollzugsverordnung III vom 16. September 197022 zum Bundesgesetz über
 Massnahmen zur Förderung des Wohnungsbaues (Erschliessungshilfe).
 
 Art. 62
@@ -1092,12 +1094,12 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Februar 2004 in Kraft.
 
-15
-16
 17
 18
 19
 20
+21
+22
 
 16
 
