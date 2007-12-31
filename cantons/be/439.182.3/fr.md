@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.182.3"
 title: "Verordnung der Schweizerischen Sanitätsdirektorenkonferenz (SDK) über die Anerkennung kantonaler Ausbildungsabschlüsse im Gesundheitswesen in der Schweiz"
 lang: "fr"
-version: "1999-07-01"
-source: "https://www.lexfind.ch/tolv/112580/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/112594/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20860"
 format: "pdf"
 ---
@@ -13,10 +13,15 @@ format: "pdf"
 20 mai 1999
 
 Ordonnance
-de la CDS concernant la reconnaissance
-des diplômes cantonaux sanctionnant
-des formations de la santé publique en Suisse
-(Ordonnance de reconnaissance des diplômes suisses, ORDS)
+de la Conférence des directeurs cantonaux des affaires sanitaires
+(CDS) [Selon la décision prise par l'assemblée plénière du 4 décembre 2003, la CDS s'appelle depuis le 1 er
+janvier 2004: «Conférence suisse des directrices et directeurs cantonaux de la santé publique (Conférence des
+directeurs sanitaires, CDS)»] concernant la reconnaissance des diplômes
+
+cantonaux sanctionnant des formations de la santé publique en
+Suisse (Ordonnance de reconnaissance des diplômes suisses, ORDS)
+[Teneur du 22. 11. 2007]
+
 Vu l'article 4 alinéa 2, l'article 5 alinéa 3, l'article 6 et l'article 10 de l'accord intercantonal sur la
 reconnaissance des diplômes de fin d'études du 18 février 1993 (accord 93), la Conférence des directeurs
 cantonaux des affaires sanitaires décide:
@@ -55,9 +60,9 @@ fixés par contrat entre les parties (contrat de prestations).
 
 Art. 6
 Règlements de la CDS
+
 Les règlements suivants s'appliquent tels quels en tant que dispositions d'application de la CDS dès
 l'entrée en vigueur de cette ordonnance, conformément à l'article 4 alinéa 2:
-
 a
 
 Règlement de la Conférence des directeurs cantonaux des affaires sanitaires concernant les
@@ -84,17 +89,27 @@ l'approbation de la CDS (art. 6 al. 3 de l'accord 1993).
 ce que les règlements édictés ultérieurement par la CRS ou par d'autres tiers renferment les exigences
 suivantes en matière de formation:
 a
-b
-c
-d
-e
-f
 
 les qualifications attestées par le diplôme
+
+b
+
 la procédure d'examen relative à ces qualifications
+
+c
+
 les conditions d'accès à la formation
+
+d
+
 la durée de la formation
+
+e
+
 les qualifications des enseignants
+
+f
+
 les objectifs de la formation (connaissances théoriques et aptitudes pratiques)
 
 3 Les règlements de la CRS et ceux d'autres tiers sont soumis à l'approbation de la CDS (art. 6 al. 3 de
@@ -109,10 +124,10 @@ CDS sont considérés comme reconnus par la CDS.
 2 Il en va de même pour les diplômes obtenus selon les règlements d'autres tiers qui ont été approuvés
 
 par la CDS.
-3 Les diplômes enregistrés par la CRS sur la base de la convention cantons-CRS de 1976 sont considérés
+3 Les diplômes enregistrés par la CRS sur la base de la convention cantons-CRS de 1976 sont
 
-comme reconnus au sens de l'accord intercantonal sur la reconnaissance des diplômes de fin d'études du
-18 février 1993.
+considérés comme reconnus au sens de l'accord intercantonal sur la reconnaissance des diplômes de fin
+d'études du 18 février 1993.
 Art. 9
 Autres diplômes
 1 Les diplômes obtenus à l'issue d'une filière de formation selon l'appendice I avant la mise en vigueur des
@@ -121,24 +136,32 @@ prescriptions de formation correspondantes de la CRS ou durant la période trans
 considérés comme reconnus par la CDS lorsque la CRS les reconnaît équivalents à ceux qu'elle
 réglemente elle-même, concernant:
 a
-b
-c
 
 les connaissances théoriques,
+
+b
+
 les aptitudes pratiques,
+
+c
+
 la durée de la formation.
 
 2 La CRS règle la procédure d'examen de l'équivalence ainsi que les périodes transitoires. En cas de
 
 dérogations manifestes aux exigences de la formation, cette procédure doit assurer l'équivalence des
+
 diplômes en la subordonnant à des conditions appropriées, telles que:
 -
 
 l'attestation d'une durée minimale de pratique dans la profession concernée
 ou
-- la réussite d'un examen théorique et pratique.
-Les frais de procédure sont à la charge de la requérante/du requérant.
 
+-
+
+la réussite d'un examen théorique et pratique.
+
+Les frais de procédure sont à la charge de la requérante/du requérant.
 3 En cas de délégation des tâches d'exécution à d'autres tiers (art. 5 al. 2), les alinéas 1 et 2 sont
 
 applicables par analogie.
@@ -153,16 +176,17 @@ et 9 pourront obtenir soit une telle mention, soit une attestation correspondant
 
 correspondant. Les titres professionnels figurent à l'appendice III.
 Section IV: Voies de droit
-Art. 11
-Protection juridique
-1 La CRS garantit une voie de recours contre ses décisions. La commission de recours de la CRS tient
+Art. 11 [Teneur du 22. 11. 2007; entrée en vigueur le 1 er janvier 2008]
+Voies de droit [Teneur du 22. 11. 2007]
+1 Les décisions de la CDS peuvent faire l’objet d’un recours motivé, adressé par écrit dans un délai de 30
 
-lieu d'organe compétent.
-2 En cas de délégation des tâches à d'autres tiers (art. 5 al. 2), l'alinéa premier est applicable par analogie.
-3 En application de l'article 84 alinéa 1, lettres a et b de la loi fédérale d'organisation judiciaire du 16
+jours suivant leurs notifications à la Commission de recours de la CDIP [Conférence suisse des directrices et
+directeurs cantonaux de l’instruction publique] et de la CDS. Les dispositions de la loi du 17 juin 2005 sur le
+Tribunal administratif fédéral (LTAF) [RS 173.32] s’appliquent mutatis mutandis.
+2 Les décisions de la Commission de recours peuvent quant à elles faire l’objet d’un recours de droit
 
-décembre 1943 [RS 173.110] , les décisions d'une commission de recours et celles de la CDS peuvent faire
-l'objet d'un recours de droit public auprès du Tribunal fédéral.
+public auprès du Tribunal fédéral en application de l’article 82 de la loi du 17 juin 2005 sur le Tribunal
+fédéral (LTF) [RS 173.110].
 Section V: Dispositions finales
 Art. 12
 Dispositions transitoires
@@ -175,66 +199,211 @@ la convention cantons-CRS de 1976 jusqu'à l'entrée en vigueur du contrat de pr
 l'article 5 alinéa 1, mais au plus tard jusqu'au 31 décembre 2000.
 Art. 13
 Entrée en vigueur
-Cette ordonnance entre en vigueur le 1 er juillet 1999.
+Cette ordonnance entre en vigueur le 1er juillet 1999.
+,
 Approuvée par l'assemblée plénière de la Conférence des directeurs cantonaux des affaires sanitaires
 selon l'article 6 de l'accord intercantonal sur la reconnaissance des diplômes de fin d'études du 18 février
 1993, en date du 20 mai 1999.
-Annexe I
-Formations réglementées et surveillées par la Croix-Rouge suisse sur mandat de la CDS selon l'article 5:
+Annexe I [Teneur du 22. 11. 2007]
+Formations réglementées et surveillées par la Croix-Rouge suisse sur mandat de la CDS selon l’article 5:
 Diplômes et certificats professionnels:
--
+–
+
+infirmières et infirmiers
+
+–
 
 soins infirmiers niveau I
+
+–
+
 soins infirmiers niveau II
+
+–
+
 infirmières et infirmiers en soins généraux
+
+–
+
 infirmières et infirmiers en soins psychiatriques
+
+–
+
 infirmières et infirmiers en hygiène maternelle et en pédiatrie
+
+–
+
 sages-femmes
+
+–
+
 ambulancières et ambulanciers
+
+–
+
 techniciennes et techniciens en salle d'opération
+
+–
+
 laborantines et laborantins médicaux
+
+–
+
 techniciennes et techniciens en radiologie médicale
+
+–
+
+orthoptistes
+
+–
+
 diététiciennes et diététiciens
 
--
+–
 
 ergothérapeutes
+
+–
+
 physiothérapeutes
+
+–
+
 hygiénistes dentaires
-infirmières de la santé publique
+
+–
+
+infirmière et infirmier de santé publique
+
+–
+
 infirmières-assistantes et infirmiers-assistants CC CRS
+
+–
+
+assistantes et assistants en soins et santé communautaire
+
+–
+
 masseuses et masseurs médicaux
+
+–
+
 aides soignantes et aides soignants
 
-Annexe II
+Annexe II [Teneur du 22. 11. 2007]
 Formations réglementées et surveillées par la Conférence des directeurs cantonaux des affaires
 sanitaires:
 Diplôme:
+–
+
 Chiropraticiennes et chiropraticiens
-Annexe III
-Titres professionnels selon l'article 10 alinéa 2:
--
+
+–
+
+Ostéopathes
+
+Annexe III [Teneur du 22. 11. 2007]
+Titres professionnels selon l'article 10, alinéa 2:
+–
 
 chiropraticiennes et chiropraticiens diplômés
+
+–
+
+ostéopathes
+
+–
+
+infirmières et infirmiers diplômés
+
+–
+
 infirmières et infirmiers diplômés niveau I
+
+–
+
 infirmières et infirmiers diplômés niveau II
+
+–
+
 infirmières et infirmiers en soins généraux diplômés
+
+–
+
 infirmières et infirmiers en soins psychiatriques diplômés
+
+–
+
 infirmières et infirmiers en hygiène maternelle et pédiatrie diplômés
+
+–
+
 infirmières et infirmiers en soins communautaires (Sarnen) diplômés
+
+–
+
 sages-femmes diplômées
+
+–
+
 ambulancières et ambulanciers diplômés
+
+–
+
 techniciennes et techniciens en salle d'opération diplômés
+
+–
+
 laborantines et laborantins médicaux diplômés
+
+–
+
 techniciennes et techniciens en radiologie médicale diplômés
+
+–
+
+orthoptistes diplômés
+
+–
+
 diététiciennes et diététiciens diplômés
+
+–
+
 ergothérapeutes diplômés
+
+–
+
 physiothérapeutes diplômés
+
+–
+
 hygiénistes dentaires diplômés
-infirmières de la santé publique diplômées
+
+–
+
+infirmières et infirmiers de santé publique diplômés
+
+–
+
 infirmières-assistantes et infirmiers-assistants CC CRS
+
+–
+
+assistantes et assistants en soins et santé communautaire qualifiés
+
+–
+
 masseuses et masseurs médicaux certifiés
+
+–
+
 aides soignantes et aides soignants certifiés
 
 Appendice
-20. 5. 1999 O ROB 00-45; en vigueur dès le 1. 7. 1999
+20.5.1999 O
+ROB 00-45; en vigueur dès le 1. 7. 1999
+Modification
+22.11.2007 O
+ROB 08–90; en vigueur dès le 1. 1. 2008

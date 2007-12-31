@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.182.3"
 title: "Verordnung der Schweizerischen Sanitätsdirektorenkonferenz (SDK) über die Anerkennung kantonaler Ausbildungsabschlüsse im Gesundheitswesen in der Schweiz"
 lang: "de"
-version: "1999-07-01"
-source: "https://www.lexfind.ch/tolv/112580/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/112594/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20860"
 format: "pdf"
 ---
@@ -13,10 +13,13 @@ format: "pdf"
 20. Mai 1999
 
 Verordnung
-der SDK über die Anerkennung
-kantonaler Ausbildungsabschlüsse
-im Gesundheitswesen in der Schweiz
-(Anerkennungsverordnung Inland AVO Inland])
+der Schweizerischen Sanitätsdirektorenkonferenz (SDK [Gemäss Beschluss
+der Plenarversammlung vom 4. Dezember 2003 heisst die Schweizerische Sanitätsdirektorenkonferenz (SDK) seit
+dem 1. Januar 2004 neu «Schweizerische Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren
+(Gesundheitsdirektorenkonferenz, GDK)»]) über die Anerkennung kantonaler
+
+Ausbildungsabschlüsse im Gesundheitswesen in der Schweiz
+(Anerkennungsverordnung Inland, AVO Inland) [Titel Fassung vom 22.11.2007]
 Gestützt auf Artikel 4 Absatz 2, Artikel 5 Absatz 3, Artikel 6 und Artikel 10 der Interkantonalen
 Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 1993 (KK 93)
 beschliesst die Schweizerische Sanitätsdirektorenkonferenz:
@@ -57,6 +60,7 @@ Art. 6
 Reglemente der SDK
 Folgende Reglemente sind ab Inkrafttreten dieser Verordnung als Vollzugsregelungen der SDK zu Artikel
 4 Absatz 2 unverändert anzuwenden:
+
 a
 
 Statut der Schweizerischen Sanitätsdirektorenkonferenz für die einheitliche Prüfung von
@@ -81,17 +85,27 @@ genehmigen (Artikel 6 Absatz 3 KK 93).
 künftige SRK-Reglemente oder die Reglemente anderer Dritter folgende Ausbildungsanforderungen
 enthalten:
 a
-b
-c
-d
-e
-f
 
 die mit dem Abschluss ausgewiesene Qualifikation
+
+b
+
 das Prüfungsverfahren für diese Qualifikation
+
+c
+
 Zulassungsvoraussetzungen zur Ausbildung
+
+d
+
 Dauer der Ausbildung
+
+e
+
 Qualifikation der Lehrkräfte
+
+f
+
 Ziele der Ausbildung (theoretische Kenntnisse und praktische Fähigkeiten).
 
 3 Die Reglemente des SRK sowie anderer Dritter (Artikel 6 Absatz 3 KK 93) bedürfen der Genehmigung
@@ -114,9 +128,18 @@ Andere Abschlüsse
 
 der Übergangsfrist nach Inkrafttreten der entsprechenden Ausbildungsbestimmungen des SRK erworben
 wurden, gelten als SDK-anerkannt, wenn das SRK sie in Bezug auf
-a theoretische Kenntnisse
-b praktische Fähigkeiten
-c Dauer der Ausbildung
+a
+
+theoretische Kenntnisse
+
+b
+
+praktische Fähigkeiten
+
+c
+
+Dauer der Ausbildung
+
 als den SRK-Abschlüssen gleichwertig anerkennt.
 2 Das SRK regelt das Verfahren für die Prüfung der Gleichwertigkeit und die Übergangsfristen. In diesem
 
@@ -126,13 +149,16 @@ die Gleichwertigkeit der Abschlüsse durch geeignete Auflagen wie
 
 Nachweis einer Mindestdauer praktischer Tätigkeit im betreffenden Beruf
 oder
-- Ablegen einer theoretischen und praktischen Berufsprüfung sichergestellt wird.
+
+-
+
+Ablegen einer theoretischen und praktischen Berufsprüfung sichergestellt wird.
+
 Die Verfahrensgebühren sind von den Gesuchstellerinnen/Gesuchstellern zu tragen.
 3 Die Absätze 1 und 2 sind bei einer Delegation des Vollzuges an andere Dritte (Artikel 5 Absatz 2)
 
 entsprechend anzuwenden.
 Art. 10
-
 Abschluss, Titel
 1 Nach dieser Verordnung anerkannte Abschlüsse tragen den Vermerk «Der Abschluss ist schweizerisch
 
@@ -144,91 +170,237 @@ machen.
 
 den entsprechenden geschützten Berufstitel zu tragen. Die Berufstitel sind im Anhang III aufgeführt.
 IV. Abschnitt: Rechtspflege
-Art. 11
-Rechtsschutz
-1 Das SRK gewährleistet gegen seine Entscheide als Rechtsmittel einen Rekurs.
+Art. 11 [In Kraft seit dem 1. 1. 2008]
+Rechtsmittel [Fassung vom 22. 11. 2007]
+1 Gegen Entscheide der GDK kann binnen 30 Tagen seit Eröffnung schriftlich und begründet Beschwerde
 
-Zuständig ist die Rekurskommission des SRK.
-2 Bei einer Delegation an andere Dritte (Artikel 5 Absatz 2) ist Absatz 1 entsprechend anzuwenden.
-3 Beschwerdeentscheide einer Rekurskommission und Entscheide der SDK sind gemäss Artikel 84 Absatz
+bei der Rekurskommission der EDK [Schweizerische Konferenz der kantonalen Erziehungsdirektorinnen und direktoren] und GDK erhoben werden. Die Vorschriften des Bundesgesetzes vom 17. Juni 2005 über das
+Bundesverwaltungsgericht (Verwaltungsgerichtsgesetz, VGG [SR 173.32]) finden sinngemäss
+Anwendung.
+2 Die Beschwerdeentscheide der Rekurskommission können gemäss Artikel 82 des Bundesgesetzes vom
 
-1 Buchstabe a und b des Bundesgesetzes über die Organisation der Bundesrechtspflege vom 16.
-Dezember 1943 [SR 173.110] beim Bundesgericht mit der staatsrechtlichen Beschwerde anfechtbar.
+17. Juni 2005 über das Bundesgericht (Bundesgerichtsgesetz, BGG [SR 173.110]) beim Bundesgericht mit
+der Beschwerde angefochten werden.
 V. Abschnitt: Schlussbestimmungen
 Art. 12
 Übergangsbestimmungen
 1 Mit Inkrafttreten dieser Verordnung sind die Ziffern 2.3 (Registrierung) und 3.2 (Anerkennung) der
 
 Kantonsvereinbarung 1976 nicht mehr anwendbar.
-2 Im Übrigen bleibt das SRK unter Vorbehalt der Aufsicht der SDK zum Vollzug der Kantonsverein-barung
+2 Im Übrigen bleibt das SRK unter Vorbehalt der Aufsicht der SDK zum Vollzug der Kantonsvereinbarung
 
 1976 bis zum Inkrafttreten des gemäss Artikel 5 Absatz 1 abzuschliessenden Leistungsvertrages befugt,
 längstens jedoch bis zum 31. Dezember 2000.
 Art. 13
 Inkrafttreten
 Diese Verordnung tritt am 1. Juli 1999 in Kraft.
+,
 Genehmigt gemäss Artikel 6 der Interkantonalen Vereinbarung über die Anerkennung von
 Ausbildungsabschlüssen vom 18. Februar 1993 von der Plenarversammlung der SDK am 20. Mai 1999.
-Anhang I
+Anhang I [Fassung vom 22. 11. 2007]
 Vom SRK im Auftrag der SDK gemäss Artikel 5 geregelte und überwachte Ausbildungsgänge:
 Diplome und Berufsausweise:
 -
 
+Pflegefachfrau und Pflegefachmann
+
+-
+
 Gesundheits- und Krankenpflege Niveau I
+
+-
+
 Gesundheits- und Krankenpflege Niveau II
+
+-
+
 Krankenschwestern und -pfleger in allgemeiner Krankenpflege
+
+-
+
 Krankenschwestern und -pfleger in psychiatrischer Krankenpflege
-Krankenschwestern und -pfleger in Kinderkrankenpflege,
-Wochen- und Säuglingspflege
+
+-
+
+Krankenschwestern und -pfleger in Kinderkrankenpflege, Wochen- und Säuglingspflege
+
+-
+
 Hebammen
+
+-
+
 Rettungssanitäterinnen und Rettungssanitäter
+
+-
+
 Technische Operationsassistentinnen und -assistenten
+
+-
+
 Medizinische Laborantinnen und Laboranten
 
 -
 
 Fachleute für medizinisch-technische Radiologie
+
+-
+
+Orthoptistinnen und Orthoptisten
+
+-
+
 Ernährungsberaterinnen und Ernährungsberater
+
+-
+
 Ergotherapeutinnen und Ergotherapeuten
+
+-
+
 Physiotherapeutinnen und Physiotherapeuten
+
+-
+
 Dentalhygienikerinnen und Dentalhygieniker
 
 -
 
-Gesundheitsschwester
+Gesundheitsschwestern und -pfleger
+
+-
+
 Krankenpflegerinnen und -pfleger FA SRK
+
+-
+
+Fachangestellte Gesundheit und Fachangestellter Gesundheit
+
+-
+
 Medizinische Masseurinnen und Masseure
+
+-
+
 Pflegeassistentinnen und -assistenten
 
-Anhang II
-Von der Schweizerischen Sanitätsdirektorenkonferenz reglementierte und überwachte Ausbildungsgänge:
+Anhang II [Fassung vom 22. 11. 2007]
+Von der SDK reglementierte und überwachte Ausbildungsgänge:
 Diplom:
-Chiropraktorin und Chiropraktor
-Anhang III
+-
+
+Chiropraktorinnen und Chiropraktoren
+
+-
+
+Osteopathinnen und Osteopathen
+
+Anhang III [Fassung vom 22. 11. 2007]
 Berufstitel gemäss Artikel 10 Absatz 2:
 -
 
 diplomierte/r Chiropraktorin und Chiropraktor
-diplomierte/ Krankenschwester und -pfleger Niveau I
+
+-
+
+Osteopathin/Osteopath
+
+-
+
+diplomierte/r Pflegefachfrau und -fachmann
+
+-
+
+Pflegefachfrau und -fachmann DN I
+
+-
+
+diplomierte/r Krankenschwester und -pfleger Niveau I
+
+-
+
 diplomierte/r Krankenschwester und -pfleger Niveau II
+
+-
+
 diplomierte/r Krankenschwester und -pfleger in allgemeiner Krankenpflege
+
+-
+
 diplomierte/r Krankenschwester und -pfleger in psychiatrischer Krankenpflege
-diplomierte/r Krankenschwester und -pfleger in Kinderkrankenpflege,
-Wochen- und Säuglingspflege
+
+-
+
+diplomierte/r Krankenschwester und -pfleger in Kinderkrankenpflege, Wochen- und
+Säuglingspflege
+
+-
+
 diplomierte/r Krankenschwester und -pfleger in Gemeindekrankenpflege (Sarnen)
+
+-
+
 diplomierte Hebamme
+
+-
+
 diplomierte/r Rettungssanitäterin und Rettungssanitäter
-diplomierte/r Technische/r Operationsassistentin und -assistent
+
+-
+
+diplomierte/r Technische/r Operationsfachfrau/-mann
+
+-
+
 diplomierte/r Medizinische/r Laborantin und Laborant
+
+-
+
 diplomierte/r Fachfrau und Fachmann für medizinisch-technische Radiologie
+
+-
+
+diplomierte/r Orthoptistin und Orthoptist
+
+-
+
 diplomierte/r Ernährungsberaterin und Ernährungsberater
+
+-
+
 diplomierte/r Ergotherapeutin und Ergotherapeut
+
+-
+
 diplomierte/r Physiotherapeutin und Physiotherapeut
+
+-
+
 diplomierte/r Dentalhygienikerin und Dentalhygieniker
-diplomierte Gesundheitsschwester
+
+-
+
+diplomierte/r Gesundheitsschwester und -pfleger
+
+-
+
 Krankenpflegerin und -pfleger FA SRK
+
+-
+
+gelernte/r Fachangestellte Gesundheit und Fachangestellter Gesundheit
+
+-
+
 Medizinische/r Masseurin und Masseur mit Fähigkeitsausweis
+
+-
+
 Pflegeassistentin und -assistent mit Ausweis
 
 Anhang IV
-20. 5. 1999 V BAG 00–45, in Kraft am 1. 7. 1999
+20.5.1999 V
+BAG 00–45, in Kraft am 1. 7. 1999
+Änderungen
+22.11.2007 V
+BAG 08–90, in Kraft am 1. 1. 2008
