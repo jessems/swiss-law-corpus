@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "632.1"
 title: "Gesetz über die Gemeindesteuern"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/18502/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/18504/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4329"
 format: "pdf"
 ---
@@ -67,11 +67,8 @@ scolaires.
 CHAPITRE II
 Impôts communaux ordinaires
 Art. 3
-
 Impôts ordinaires
-
 1 Les impôts communaux ordinaires sont :
-
 1. pour les personnes physiques :
 a) l’impôt sur le revenu ;
 b) l’impôt sur la fortune.
@@ -102,16 +99,24 @@ Exceptionnellement, le Conseil d’Etat peut autoriser une commune à
 3 Les coefficients de l’impôt sur le revenu et sur la fortune ne peuvent être
 différents.
 Art. 5
+
 b) de l’impôt sur le bénéfice et sur le capital
+
 1 Le coefficient de l’impôt sur le bénéfice et sur le capital est fixé dans les
+
 limites de l’article 4 al. 1.
+
 2 Les coefficients de l’impôt sur le bénéfice et sur le capital ne peuvent être
+
 différents.
 Art. 6 à 8
 ...
 Art. 9
+
 Relations intercommunales
+
 1 Est assimilé au domicile le séjour d’un contribuable en dehors de son
+
 domicile. Dans ce cas, les impôts annuels sur le revenu et sur la fortune
 sont répartis entre la commune du domicile et celle du séjour, au prorata du
 temps.
@@ -195,10 +200,14 @@ c) les apprentis et étudiants sans revenus imposables ;
 d) les personnes notoirement indigentes.
 4 Il n’y a pas de répartition intercommunale de l’impôt personnel.
 Art. 15
-Droits de succession et donation
+
+Impôt sur les successions et les donations
+
 1 Les communes peuvent décider le prélèvement de centimes additionnels
-aux droits d’enregistrement perçus sur les libéralités entre vifs ou pour
-cause de mort, jusqu’à concurrence du taux des droits perçus par l’Etat.
+
+à l’impôt sur les successions et les donations perçu sur les libéralités entre
+vifs ou pour cause de mort, jusqu’à concurrence du taux fixé par la loi sur
+l’impôt sur les successions et les donations.
 2 Une attribution faite à titre de capital constitutif de fondation est
 assimilable à une libéralité.
 3 Les centimes additionnels sont dus à la commune du dernier domicile du
@@ -217,12 +226,11 @@ immeubles situés sur leur territoire, jusqu’à concurrence du taux fixé par 
 loi sur les droits de mutation et les droits sur les gages immobiliers.
 Art. 17
 Impôt spécial des immeubles
-Les communes peuvent prélever des centimes additionnels à l’impôt
+1 Les communes peuvent prélever des centimes additionnels à l’impôt
 spécial cantonal sur les immeubles appartenant aux sociétés, associations
 et fondations.
 2 Le taux de cet impôt est au maximum de 50 centimes par franc payé à
 l’Etat.
-1
 
 5
 
@@ -248,11 +256,8 @@ Art. 22
 Impôt sur les véhicules
 
 Art. 23
-
 Impôts sur divertissements, commerce, chiens
-
 1 Les communes sont autorisées à prélever :
-
 a) un impôt sur les spectacles et divertissements ;
 b) un impôt sur les appareils de jeu, dont le montant ne peut dépasser 400
 francs par an et par appareil ;
@@ -296,7 +301,7 @@ CHAPITRE V
 Impôts scolaires
 Art. 34
 Assiette et taux
-1 Les communes et les cercles scolaires publics peuvent prélever des
+Les communes et les cercles scolaires publics peuvent prélever des
 impôts, dans la forme prévue aux articles 27, 28 et 29 pour subvenir :
 a) à l’établissement, à la reconstruction ou à l’entretien des bâtiments
 scolaires ;
@@ -305,6 +310,8 @@ b) au paiement du traitement des instituteurs et institutrices.
 3 Toutes les autres dépenses scolaires non couvertes par les revenus de
 fondations spéciales sont prélevées sur la caisse communale et ne peuvent,
 en aucun cas, faire l’objet d’un impôt spécial.
+1
+
 Art. 35 à 37
 ...
 
@@ -336,8 +343,11 @@ Si une commune ou un cercle scolaire refusent de recourir à l’imposition
 qu’exige leur situation financière, le Conseil d’Etat peut les y contraindre
 et, au besoin, décider quels impôts devront être perçus et à quels taux.
 Art. 41
+
 Taxation et perception
+
 1 Les communes et les cercles scolaires peuvent procéder à la taxation pour
+
 leurs impôts spéciaux. Les communes fixent la valeur fiscale des
 immeubles, exonérés selon la loi sur les impôts cantonaux, mais qui sont
 imposables en vertu de la présente loi.
@@ -364,8 +374,7 @@ réclamation auprès de l’autorité communale.
 1bis En cas de perception des impôts communaux par le Service cantonal
 des contributions, les voies de droit sont celles qui s’appliquent aux impôts
 cantonaux correspondants.
-2 La décision sur réclamation est sujette à recours au Tribunal
-administratif.
+2 La décision sur réclamation est sujette à recours au Tribunal cantonal.
 3 La procédure est régie par l’application analogique des dispositions de la
 loi sur les impôts cantonaux relatives aux voies de droit et, pour le surplus,
 par le code de procédure et de juridiction administrative.
@@ -373,7 +382,7 @@ par le code de procédure et de juridiction administrative.
 conformément à la loi sur les droits d’enregistrement.
 Art. 43
 Conflits de souveraineté
-Le Tribunal administratif connaît des conflits de souveraineté fiscale qui
+Le Tribunal cantonal connaît des conflits de souveraineté fiscale qui
 surgissent entre communes ou cercles scolaires.
 Art. 44
 
@@ -388,24 +397,22 @@ perception est régie exclusivement par les prescriptions relatives à l’impô
 cantonal correspondant.
 3 Pour le surplus, les règles relatives à l’impôt cantonal de même nature
 sont applicables par analogie.
-
 Art. 45
 b) Exception
 Pour la perception des impôts exclusivement communaux, le conseil
 communal fixe les échéances, les intérêts étant fixés conformément aux
 règles relatives aux impôts ordinaires.
-
+Art. 46
+Force exécutoire
+Les décisions définitives des autorités de perception, de réclamation et de
+recours sont assimilées aux jugements exécutoires au sens de l’article 80
+de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite.
 9
 
 Impôts communaux – L
 
 632.1
 
-Art. 46
-Force exécutoire
-Les décisions définitives des autorités de perception, de réclamation et de
-recours sont assimilées aux jugements exécutoires au sens de l’article 80
-de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite.
 Art. 47
 Hypothèque légale
 1 Les immeubles imposables sont grevés d’une hypothèque légale
@@ -440,16 +447,18 @@ communaux et paroissiaux ;
 – l’article 93 de la loi du 11 mai 1950 sur les impôts cantonaux ;
 – l’article 9, al. 3 et 4, du tarif des droits d’enregistrement du 4 mai
 1934.
+Art. 49
+1 Le Conseil d’Etat est chargé de la publication et de l’exécution de la
+
+présente loi ; il fixera la date de son entrée en vigueur. 1)
+2 L’entrée en vigueur peut être munie d’effet rétroactif.
+
 10
 
 Impôts communaux – L
 
 632.1
 
-Art. 49
-1 Le Conseil d’Etat est chargé de la publication et de l’exécution de la
-présente loi ; il fixera la date de son entrée en vigueur. 1)
-2 L’entrée en vigueur peut être munie d’effet rétroactif.
 1) Date d’entrée en vigueur : 1er janvier 1964, à l’exception des articles 1 à 11
 et 34 à 37 qui sont entrés en vigueur le 1er janvier 1963 (ACE 26.7.1963);
 
