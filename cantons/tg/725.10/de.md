@@ -3,267 +3,167 @@ jurisdiction: "TG"
 number: "725.10"
 title: "Verordnung des Regierungsrates zum Gesetz über Strassen und Wege vom 14. September 1992"
 lang: "de"
-version: "1993-01-01"
-source: "https://www.lexfind.ch/tolv/91170/de"
+version: "2008-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/725.10/versions/621/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18347"
-format: "pdf"
+format: "lexwork"
 ---
 
 725.10
 
-Verordnung des Regierungsrates zum Gesetz über
-Strassen und Wege vom 14. September 1992
-vom 15. Dezember 1992
+Verordnung des Regierungsrates zum Gesetz über Strassen und Wege vom 14. September 1992
 
-I. Allgemeine Bestimmungen
-§ 1
-1 Soweit diese Verordnung nichts anderes bestimmt, ist das Departement
-für Bau und Umwelt zuständiges Departement im Sinne des Gesetzes 1).
-Es übt die direkte Aufsicht über den Vollzug des Gesetzes aus.
-2 Soweit das Gesetz 1) oder diese Verordnung nichts anderes bestimmen,
-ist das Tiefbauamt für den Vollzug des Gesetzes zuständig.
-§ 2
-1 Die Strassen- und Wegverzeichnisse von Kanton und Gemeinden nach
-§ 8 Absatz 2 des Gesetzes 1) haben mindestens folgende Angaben zu enthalten:
-1. Länge des Strassenstückes;
-2. durchschnittliche Breite;
-3. Art des Belages.
-2 Kanton und Gemeinden führen ihre Verzeichnisse laufend nach und
-stellen sie sich bei Bedarf gegenseitig zur Verfügung.
-§ 3
-Sieht das Gesetz 1) oder diese Verordnung eine öffentliche Bekanntmachung oder Auflage vor, hat die Publikation im Amtsblatt sowie in den
-Publikationsorganen der betroffenen Gemeinden zu erfolgen.
+vom 15.12.1992 (Stand 01.01.2008)
 
-1)
+# 1. Allgemeine Bestimmungen
 
-Zuständigkeit,
-Aufsicht
+###### § 1 Zuständigkeit, Aufsicht
 
-Strassenverzeichnis
+<sup>1</sup> Soweit diese Verordnung nichts anderes bestimmt, ist das Departement für Bau und Umwelt zuständiges Departement im Sinne des Gesetzes[^1]. Es übt die direkte Aufsicht über den Vollzug des Gesetzes aus.
 
-Publikation
+<sup>2</sup> Soweit das Gesetz oder diese Verordnung nichts anderes bestimmen, ist das Tiefbauamt für den Vollzug des Gesetzes zuständig.
 
-725.1
+###### § 2 Strassenverzeichnis
 
-1/1999
+<sup>1</sup> Die Strassen- und Wegverzeichnisse von Kanton und Gemeinden nach § 8 Absatz 2 des Gesetzes haben mindestens folgende Angaben zu enthalten:
 
-1
+- 1. Länge des Strassenstückes;
+- 2. durchschnittliche Breite;
+- 3. Art des Belages.
 
-725.10
+<sup>2</sup> Kanton und Gemeinden führen ihre Verzeichnisse laufend nach und stellen sie sich bei Bedarf gegenseitig zur Verfügung.
 
-Strassen und Wege – RRV
+###### § 3 Publikation
 
-II. Bau
+<sup>1</sup> Sieht das Gesetz oder diese Verordnung eine öffentliche Bekanntmachung oder Auflage vor, hat die Publikation im Amtsblatt sowie in den Publikationsorganen der betroffenen Gemeinden zu erfolgen.
 
-Anordnung von
-Versuchsphasen
+# 2. Bau
 
-Landerwerb durch
-den Kanton
+###### § 4 Anordnung von Versuchsphasen
 
-UVP-pflichtige
-Vorhaben
+<sup>1</sup> Die Anordnung von Versuchsphasen für bauliche Massnahmen zur Verkehrsberuhigung oder -lenkung gemäss § 13 Absatz 1 des Gesetzes[^2] ist öffentlich bekanntzumachen.
 
-Signalisationen
+###### § 5 Landerwerb durch den Kanton
 
-§ 4
-Die Anordnung von Versuchsphasen für bauliche Massnahmen zur
-Verkehrsberuhigung oder -lenkung gemäss § 13 Absatz 1 des Gesetzes 1)
-ist öffentlich bekanntzumachen.
-§ 5
-1 Verträge für freihändigen Landerwerb gemäss § 20 des Gesetzes 1)
-können für Strassen und Wege des Kantons bis zu einem Erwerbspreis
-von Fr. 50 000.– vom Tiefbauamt, in den übrigen Fällen vom Departement abgeschlossen werden.
-2 Die Einleitung eines Enteignungsverfahrens für Strassen und Wege des
-Kantons bedarf der Ermächtigung des Regierungsrates. Im übrigen
-werden die Interessen des Kantons im Enteignungsverfahren durch das
-Departement wahrgenommen.
-§ 6
-Ist für ein Ausführungsprojekt eine Umweltverträglichkeitsprüfung nach
-Artikel 9 des Bundesgesetzes über den Umweltschutz 2) erforderlich, hat
-die zuständige Behörde nach Durchführung der öffentlichen Auflage und
-der Bereinigung allfälliger Einsprachen einen Feststellungsentscheid
-betreffend die Umweltverträglichkeit des Vorhabens zu fällen und
-öffentlich bekanntzumachen.
-§ 7
-Soweit Ausführungsprojekte Signalisationen nach dem Bundesgesetz
-über den Strassenverkehr 3) beinhalten, sind die Signalisationspläne vor
-der öffentlichen Auflage der Verkehrskommission zur Stellungnahme zu
-unterbreiten.
+<sup>1</sup> Verträge für freihändigen Landerwerb gemäss § 20 des Gesetzes können für Strassen und Wege des Kantons bis zu einem Erwerbspreis von Fr. 50 000.– vom Tiefbauamt, in den übrigen Fällen vom Departement abgeschlossen werden.
 
-1)
-725.1
-2)
-SR 814.01
-3)
+<sup>2</sup> Die Einleitung eines Enteignungsverfahrens für Strassen und Wege des Kantons bedarf der Ermächtigung des Regierungsrates. Im übrigen werden die Interessen des Kantons im Enteignungsverfahren durch das Departement wahrgenommen.
 
-SR 741.01
+###### § 6 UVP-pflichtige Vorhaben
 
-2
+<sup>1</sup> Ist für ein Ausführungsprojekt eine Umweltverträglichkeitsprüfung nach Artikel 9 des Bundesgesetzes über den Umweltschutz[^3] erforderlich, hat die zuständige Behörde nach Durchführung der öffentlichen Auflage und der Bereinigung allfälliger Einsprachen einen Feststellungsentscheid betreffend die Umweltverträglichkeit des Vorhabens zu fällen und öffentlich bekanntzumachen.
 
-1/1999
+###### § 7 \* …
 
-Strassen und Wege – RRV
+# 3. Benützung der Strassen und Wege
 
-725.10
+###### § 8 Bewilligung, Konzession
 
-III. Benützung der Strassen und Wege
-§ 8
-1 Gesuche für Bewilligungen oder Konzessionen nach den §§ 34 und 35
-des Gesetzes 1) sind spätestens einen Monat vor der geplanten Inanspruchnahme mit den für die Beurteilung erforderlichen Unterlagen bei
-der Gemeindebehörde einzureichen.
-2 Ist der Kanton für die Erteilung der Bewilligung oder der Konzession
-zuständig, leitet die Gemeindebehörde das Gesuch mit ihrer Stellungnahme an das Tiefbauamt weiter.
-3 Werden durch Gesuche um Bewilligungen oder Konzessionen in der
-Zuständigkeit der Gemeinden kantonale Interessen berührt, holt die
-Gemeinde vor ihrem Entscheid die Stellungnahme des Tiefbauamtes ein.
-§ 9
-Bewilligungen nach § 34 Absatz 2 Ziffer 1 des Gesetzes 1) in der Zuständigkeit des Kantons erteilt nach Anhörung des Tiefbauamtes das Departement für Justiz und Sicherheit.
-§ 10
-Für die Erteilung von Konzessionen durch den Regierungsrat nach § 35
-des Gesetzes werden je nach Art und Dauer der Nutzung Gebühren
-zwischen 200 und 2000 Franken erhoben. In besonderen Fällen kann der
-Mindestansatz unterschritten oder der Höchstansatz überschritten
-werden.
+<sup>1</sup> Gesuche für Bewilligungen oder Konzessionen nach den §§ 34 und 35 des Gesetzes sind spätestens einen Monat vor der geplanten Inanspruchnahme mit den für die Beurteilung erforderlichen Unterlagen bei der Gemeindebehörde einzureichen.
 
-Bewilligung,
-Konzession
+<sup>2</sup> Ist der Kanton für die Erteilung der Bewilligung oder der Konzession zuständig, leitet die Gemeindebehörde das Gesuch mit ihrer Stellungnahme an das Tiefbauamt weiter.
 
-Zuständige
-Behörde des
-Kantons
+<sup>3</sup> Werden durch Gesuche um Bewilligungen oder Konzessionen in der Zuständigkeit der Gemeinden kantonale Interessen berührt, holt die Gemeinde vor ihrem Entscheid die Stellungnahme des Tiefbauamtes ein.
 
-Konzessionsgebühren des
-Kantons
+###### § 9 Zuständige Behörde des Kantons
 
-IV. Anstossende Grundstücke
-§ 11
-Oberflächenwasser privater Grundstücke darf nicht frei auf Strassen und
-Wege des Kantons abgeleitet werden. Das Tiefbauamt kann Ausnahmen
-bewilligen.
-§ 12
-Für die Gestaltung von Zufahrten und Zugängen sind die einschlägigen
-Normen der Schweizerischen Normen-Vereinigung (SNV) massgebend.
-In besonderen Fällen können Abweichungen durch das Tiefbauamt
-bewilligt werden.
-1)
+<sup>1</sup> Bewilligungen nach § 34 Absatz 2 Ziffer 1 des Gesetzes[^4] in der Zuständigkeit des Kantons erteilt nach Anhörung des Tiefbauamtes das Departement für Justiz und Sicherheit.
 
-Oberflächenwasser
+###### § 10 Konzessionsgebühren des Kantons
 
-Zufahrten,
-Zugänge
+<sup>1</sup> Für die Erteilung von Konzessionen durch den Regierungsrat nach § 35 des Gesetzes werden je nach Art und Dauer der Nutzung Gebühren zwischen 200 und 2 000 Franken erhoben. In besonderen Fällen kann der Mindestansatz unterschritten oder der Höchstansatz überschritten werden.
 
-725.1
+# 4. Anstossende Grundstücke
 
-1/1999
+###### § 11 Oberflächenwasser
 
-3
+<sup>1</sup> Oberflächenwasser privater Grundstücke darf nicht frei auf Strassen und Wege des Kantons abgeleitet werden. Das Tiefbauamt kann Ausnahmen bewilligen.
 
-725.10
+###### § 12 Zufahrten, Zugänge
 
-Beeinträchtigung
-des Lichtraumes
+<sup>1</sup> Für die Gestaltung von Zufahrten und Zugängen sind die einschlägigen Normen der Schweizerischen Normen-Vereinigung (SNV) massgebend. In besonderen Fällen können Abweichungen durch das Tiefbauamt bewilligt werden.
 
-Aussichts- oder
-Uferwege
+###### § 13 Beeinträchtigung des Lichtraumes
 
-Einfriedungen,
-Mauern, Terraingestaltungen
+<sup>1</sup> Durch Publikation im Amtsblatt und in der Tagespresse macht das Tiefbauamt jeweils rechtzeitig auf die Pflicht zur Freihaltung des Lichtraumes von Strassen und Wegen nach § 42 Absätzen 2 und 3 des Gesetzes aufmerksam. Es weist darauf hin, dass nach Ablauf einer Frist von zwei Wochen seit der Publikation die notwendigen Arbeiten im Unterlassungsfall durch den Unterhaltsdienst des Tiefbauamtes ausgeführt werden.
 
-Ausnahmebewilligung
+<sup>2</sup> Die entsprechenden Kosten können dem Pflichtigen durch das Tiefbauamt überbunden werden.
 
-Strassen und Wege – RRV
+###### § 14 Aussichts- oder Uferwege
 
-§ 13
-1 Durch Publikation im Amtsblatt und in der Tagespresse macht das
-Tiefbauamt jeweils rechtzeitig auf die Pflicht zur Freihaltung des Lichtraumes von Strassen und Wegen nach § 42 Absätzen 2 und 3 des
-Gesetzes 1) aufmerksam. Es weist darauf hin, dass nach Ablauf einer Frist
-von zwei Wochen seit der Publikation die notwendigen Arbeiten im
-Unterlassungsfall durch den Unterhaltsdienst des Tiefbauamtes ausgeführt werden.
-2 Die entsprechenden Kosten können dem Pflichtigen durch das Tiefbauamt überbunden werden.
-§ 14
-Beschränkungen für Bepflanzungen längs Aussichts- oder Uferwegen
-nach § 42 Absatz 5 des Gesetzes 1) werden für Wege im kantonalen Netz
-durch das Departement erlassen.
-§ 15
-Einfriedungen, Mauern und Terraingestaltungen nach § 43 Absatz 1 Satz
-2 des Gesetzes 1) dürfen unter Vorbehalt von § 41 des Gesetzes entlang
-von Trottoirs des Kantons direkt an der Strassengrenze erstellt werden,
-wenn das Tiefbauamt vorgängig informiert wurde und es nicht innert 20
-Tagen seit Eingang der Mitteilung ein formelles Gesuch für eine Ausnahmebewilligung nach § 47 des Gesetzes verlangt.
-§ 16
-1 Gesuche für Ausnahmebewilligungen nach § 47 des Gesetzes 1) sind mit
-den für die Beurteilung des Begehrens erforderlichen Unterlagen bei der
-Gemeindebehörde einzureichen.
-2 Ist der Kanton für die Bewilligung zuständig, leitet die Gemeindebehörde das Gesuch mit ihrer Stellungnahme an das Tiefbauamt weiter.
+<sup>1</sup> Beschränkungen für Bepflanzungen längs Aussichts- oder Uferwegen nach § 42 Absatz 5 des Gesetzes werden für Wege im kantonalen Netz durch das Departement erlassen.
 
-V. Besondere Bestimmungen
+###### § 15 Einfriedungen, Mauern, Terraingestaltungen
 
-Verkehrsknoten
+<sup>1</sup> Einfriedungen, Mauern und Terraingestaltungen nach § 43 Absatz 1 Satz 2 des Gesetzes[^5] dürfen unter Vorbehalt von § 41 des Gesetzes entlang von Trottoirs des Kantons direkt an der Strassengrenze erstellt werden, wenn das Tiefbauamt vorgängig informiert wurde und es nicht innert 20 Tagen seit Eingang der Mitteilung ein formelles Gesuch für eine Ausnahmebewilligung nach § 47 des Gesetzes verlangt.
 
-§ 17
-Vereinbarungen betreffend Bau und Unterhalt nach § 48 Absatz 1 des
-Gesetzes 1) schliesst für den Kanton das Departement ab.
+###### § 16 Ausnahmebewilligung
 
-1)
+<sup>1</sup> Gesuche für Ausnahmebewilligungen nach § 47 des Gesetzes sind mit den für die Beurteilung des Begehrens erforderlichen Unterlagen bei der Gemeindebehörde einzureichen.
 
-4
+<sup>2</sup> Ist der Kanton für die Bewilligung zuständig, leitet die Gemeindebehörde das Gesuch mit ihrer Stellungnahme an das Tiefbauamt weiter.
 
-725.1
+# 5. Besondere Bestimmungen
 
-1/1999
+###### § 17 \* Leistungsvereinbarungen, Verkehrsknoten
 
-Strassen und Wege – RRV
+<sup>1</sup> Das Departement ist im Rahmen der bewilligten Kredite zuständig für den Abschluss von Leistungsvereinbarungen nach § 26a des Gesetzes und von Vereinbarungen nach § 48 Absatz 1 des Gesetzes.
 
-§ 18
-Vor der Erteilung einer Bewilligung nach § 52 des Gesetzes 1) holt die
-Gemeindebehörde eine Stellungnahme des Tiefbauamtes ein, soweit
-Staatsstrassen betroffen sind.
+###### § 17a \* Verträge, Beteiligungen
 
-725.10
+<sup>1</sup> Der Regierungsrat ist im Rahmen der bewilligten Kredite zuständig für den Abschluss von Verträgen oder den Entscheid über Beteiligungen gemäss § 48a des Gesetzes.
 
-Strassenreklamen
+###### § 18 Strassenreklamen
 
-VI. Fuss- und Wanderwege
-§ 19
-1 Fachstellen des Kantons sind:
-1. für Fusswege das Amt für Raumplanung;
-2. für Wanderwege das Tiefbauamt.
-2 Die Fachstellen beraten in Zusammenarbeit mit privaten Fachorganisationen die Gemeinden bei der Planung und Erstellung des Fuss- und
-Wanderwegnetzes.
-§ 20
-1 Anordnungen betreffend den Ersatz von Wanderwegen nach § 11
-Absatz 4 des Gesetzes 1) erlässt das Departement.
+<sup>1</sup> Vor der Erteilung einer Bewilligung nach § 52 des Gesetzes holt die Gemeindebehörde eine Stellungnahme des Tiefbauamtes ein, soweit Staatsstrassen betroffen sind.
 
-Fachstellen
+<sup>.</sup>
 
-Ersatzanordnungen
+# 6. Fuss- und Wanderwege
 
-VII. Übergangs- und Schlussbestimmungen
-§ 21
-Bis zur Rechtskraft des Netzbeschlusses des Grossen Rates nach § 5
-Absatz 3 des Gesetzes 1) gelten
-1. das bisherige Strassen- und Wegnetz des Kantons als kantonales
-Strassen- und Wegnetz,
-2. die in der Thurgauer Wanderkarte, Ausgabe 1991, enthaltenen
-Wanderwege als Wanderwegnetz des Kantons.
+###### § 19 Fachstellen
 
-Strassen- und
-Wegnetz des
-Kantons
+<sup>1</sup> Fachstellen des Kantons sind:
 
-§ 22 2)
-§ 23
-Diese Verordnung tritt am 1. Januar 1993 in Kraft.
+- 1. für Fusswege das Amt für Raumplanung;
+- 2. für Wanderwege das Tiefbauamt.
 
-Inkrafttreten
+<sup>2</sup> Die Fachstellen beraten in Zusammenarbeit mit privaten Fachorganisationen die Gemeinden bei der Planung und Erstellung des Fuss- und Wanderwegnetzes.
 
-1)
-725.1
-2)
+###### § 20 Ersatzanordnungen
 
-Aufhebung bisherigen Rechtes, ABl. 1993, Seite 7.
+<sup>1</sup> Anordnungen betreffend den Ersatz von Wanderwegen nach § 11 Absatz 4 des Gesetzes[^6] erlässt das Departement.
 
-1/1999
+# 7. Übergangs- und Schlussbestimmungen
 
-5
+###### § 21 Strassen- und Wegnetz des Kantons
+
+<sup>1</sup> Bis zur Rechtskraft des Netzbeschlusses des Grossen Rates nach § 5 Absatz 3 des Gesetzes gelten
+
+- 1. das bisherige Strassen- und Wegnetz des Kantons als kantonales Strassen- und Wegnetz,
+- 2. die in der Thurgauer Wanderkarte, Ausgabe 1991, enthaltenen Wanderwege als Wanderwegnetz des Kantons.
+
+###### § 22 ...[^7]
+
+###### § 23 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 1993 in Kraft.
+
+ABl. 1/1993
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 15.12.1992 | 01.01.1993 | Erstfassung | ABl. 1/1993 |
+| § 7 | 18.12.2007 | 01.01.2008 | aufgehoben | 51/2007 |
+| § 17 | 18.12.2007 | 01.01.2008 | geändert | 51/2007 |
+| § 17a | 18.12.2007 | 01.01.2008 | eingefügt | 51/2007 |
+
+[^1]: 725.1
+[^2]: 725.1
+[^3]: SR 814.01
+[^4]: 725.1
+[^5]: 725.1
+[^6]: 725.1
+[^7]: Aufhebung bisherigen Rechtes. ABl 1993, Seite 7.
