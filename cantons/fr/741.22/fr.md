@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "741.22"
 title: "Verordnung über das Strassenunterhaltspersonal"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/18099/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/18100/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4235"
 format: "pdf"
 ---
@@ -55,10 +55,15 @@ cantonales.
 CHAPITRE 3
 Temps de travail
 Art. 3
+
 Horaire
+
 1 L’horaire de travail peut varier selon les saisons. En moyenne annuelle, il
+
 correspond à quarante-deux heures par semaine.
+
 2 Au début de la saison hivernale, un tableau fixant les horaires de travail
+
 et des services spéciaux est établi et communiqué aux surveillants rattachés
 à la centrale, aux chefs d’intervention et aux intervenants.
 3 L’horaire de travail et des services spéciaux est approuvé par le chef de la
@@ -97,7 +102,6 @@ Personnel d'entretien des routes – O
 Afin que les heures de repos soient respectées, les heures
 supplémentaires des chauffeurs doivent être compensées dès leur
 accomplissement.
-
 Art. 6
 
 Services spéciaux
@@ -109,32 +113,32 @@ consécutives de ce service.
 3 Lorsqu’un membre du personnel est appelé à intervenir, la durée
 d’intervention, y compris le déplacement, compte comme heure
 supplémentaire de travail.
-
 Art. 7
 b) Service de permanence de jour
 Le personnel ERN peut être tenu d’accomplir une partie de son horaire
 ordinaire, au centre, le samedi, le dimanche ou un jour chômé.
 Art. 8
+
 c) Service de permanence de nuit
+
 1 Le personnel ERN peut être tenu d’accomplir une partie de son horaire
+
 ordinaire la nuit, au centre.
+
 2 Lorsque le personnel ERN accomplit une période de service de nuit (du
+
 lundi soir au lundi matin suivant), son congé hebdomadaire tombe le lundi
 et le mardi qui suivent immédiatement cette période. Lorsque le lundi est
 un jour chômé, il a droit au mardi et au mercredi de congé.
 Art. 9
-
 d) Service de surveillance hivernal
-
 1 Le personnel ERC peut être tenu d’accomplir, en lieu et place de son
-
 horaire ordinaire, un service de surveillance hivernal.
-Durant celui-ci, il contrôle l’état des tronçons de routes qui lui sont
+2 Durant celui-ci, il contrôle l’état des tronçons de routes qui lui sont
 attribués.
 3 En cas de nécessité, il met en œuvre les moyens adéquats.
 4 Le service de surveillance du samedi et du dimanche ainsi que des jours
 chômés est compensé par des jours de congé.
-2
 
 3
 
@@ -172,10 +176,15 @@ Les chefs d’équipe ERN, les chauffeurs cantonniers et le personnel désigné
 par le chef ERN sont tenus, en principe, de prendre le repas de midi à l’un
 des centres.
 Art. 14
+
 Véhicule de service
+
 1 Les conducteurs de véhicules de service sont tenus de suivre strictement
+
 les règles de la circulation et les directives de service.
+
 2 Les conducteurs et utilisateurs de machines et engins (p. ex chasse-neige,
+
 saleuse) sont tenus de suivre scrupuleusement les instructions et normes
 d’utilisation.
 
@@ -271,32 +280,29 @@ Fr.
 – déplacement sur ordre (art. 18 de l’ordonnance
 et 126 RPers)
 0.65/km (dégressif)
-
+3. Service de piquet à domicile :
 6
 
 Personnel d'entretien des routes – O
 
 741.22
 
-3. Service de piquet à domicile :
 – par jour ou par nuit
-
-13.–
-
 4. Service de surveillance :
 – par nuit
 – par nuit de samedi à dimanche
 – par jour
 
-34.90
-47.90
-13.–
+15.–
+38.60
+52.90
+15.–
 
-5. Indemnités d’inconvénient pour heures supplémentaires
-la nuit, le dimanche ou un jour chômé, sauf durant
-les services de surveillance
+5. Indemnités d’inconvénient pour heures
+supplémentaires la nuit, le dimanche ou un jour
+chômé, sauf durant les services de surveillance
 
-6.60
+7.30
 
 ANNEXE 2
 Indemnités du personnel de l’entretien des routes nationales
@@ -309,14 +315,12 @@ Total
 – repas (ne comptant pas comme temps de travail)
 Total
 
-Fr.
-
-51.80
+57.20
 11.50
-63.30
-19.50
+68.70
+21.50
 15.80
-35.30
+37.30
 
 7
 
@@ -330,9 +334,10 @@ un dimanche ou un jour chômé :
 – repas (comptant comme temps de travail)
 Total
 4. Indemnité pour piquet à domicile (jour ou nuit)
-5. Indemnité d’inconvénient pour heures supplémentaires
-la nuit de 20 à 6 heures (y c. le samedi dès 20 heures
-jusqu’au lundi à 6 heures ainsi que les jours chômés),
+5. Indemnité d’inconvénient pour heures
+supplémentaires la nuit de 20 à 6 heures
+(y c. le samedi dès 20 heures jusqu’au lundi
+à 6 heures ainsi que les jours chômés),
 sauf durant les services de permanence
 6. Repas obligatoire au centre :
 – uniquement le repas de midi ne comptant pas
@@ -346,12 +351,12 @@ déjeuner au centre
 centre d’entretien sur ordre (repas pris au restaurant)
 8. Déplacements sur ordre
 
-71.30
+78.70
 11.50
-82.80
-13.–
+90.20
+15.–
 
-6.60
+7.30
 
 15.80
 
