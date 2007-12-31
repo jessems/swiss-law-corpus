@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "215.1"
 title: "Mittelschulgesetz"
 lang: "de"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/72291/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/72295/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14310"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ Art. 4.8
 1 Der Staat führt:
 a) die Kantonsschulen am Burggraben St.Gallen, am Brühl St.Gallen,
 Heerbrugg, Sargans, Wattwil und Wil;
-b) ...
+b)
 c) 9
 d) 10
 e) 11
@@ -311,23 +311,17 @@ jede staatliche Mittelschule einen Schularzt. Die Wahl bedarf der
 Genehmigung der Regierung47.
 2 Die Aufgaben des Schularztes richten sich nach den Vorschriften des
 Gesundheitsgesetzes48.
-Studien- und Berufsberatung 49
-Art. 38.
-1
-Der Staat unterhält eine Studien- und Berufsberatungsstelle 50 zur
-Information und Beratung des Schülers über Studium und Berufspraxis.
-2
-Die Regierung 51 beschliesst über Einrichtung und Organisation im Rahmen
-der vom Grossen Rat bewilligten Kredite.
+Art. 38.49
 Schülerberatung
 Art. 39.
-1 Die Mittelschule sorgt für die persönliche Beratung des Schülers durch
+1
+Die Mittelschule sorgt für die persönliche Beratung des Schülers durch
 geeignete Personen, insbesondere Klassenlehrer, Religionslehrer und
 Schülerberater.
 2
 Sie trifft die erforderlichen Massnahmen im Rahmen der bewilligten
 Kredite.
-Art. 40. 52
+Art. 40. 50
 1
 
 III. Schüler
@@ -346,7 +340,7 @@ Vorzeitiger Austritt
 Art. 43.
 1
 Der vorzeitige Austritt aus der Mittelschule bedarf der schriftlichen
-Erklärung des Inhabers der elterlichen Gewalt oder des mündigen53 Schülers.
+Erklärung des Inhabers der elterlichen Gewalt oder des mündigen51 Schülers.
 2
 Bei vorzeitigem Austritt besteht Anspruch auf eine Bestätigung über den
 Schulbesuch.
@@ -357,22 +351,19 @@ Art. 44.
 1
 Der Schüler hat die Vorschriften der Schulordnung zu beachten und sich in
 Schule und Öffentlichkeit anständig und rücksichtsvoll zu verhalten.
-2
-Er ist berechtigt, seine Glaubensansichten und politischen Auffassungen im
+2 Er ist berechtigt, seine Glaubensansichten und politischen Auffassungen im
 Rahmen der verfassungsmässigen Freiheitsrechte zu vertreten. Er hat Lehrer
 und Mitschüler als Persönlichkeiten zu achten und verletzende Äusserungen
 zu unterlassen.
 Mitwirkung
 a) des Schülers
 Art. 45.
-
 1
-
 Der Schüler hat das Recht, allein oder mit anderen Schülern Beschwerden,
 Anfragen und Anregungen zu Schulfragen einzureichen. Beschwerden sind
 schriftlich abzufassen.
-
 b) der Schülerorganisation
+
 Art. 46.
 1
 Die Gesamtheit der Schüler einer Schule kann die Schülerorganisation
@@ -383,8 +374,7 @@ Schüler zugestimmt haben.
 Die Schülerorganisation ist berechtigt, Anfragen und Anträge zu
 Schulangelegenheiten einzureichen sowie an der Gestaltung des Schullebens
 mitzuwirken. Sie wird beim Erlass der Schulordnung angehört.
-3
-Sie kann in den Schulorganen mitwirken, wenn die Führungsstruktur es
+3 Sie kann in den Schulorganen mitwirken, wenn die Führungsstruktur es
 vorsieht.
 Disziplinarordnung
 Art. 47.
@@ -403,7 +393,8 @@ IV. Lehrer
 1. Beginn und Ende des Dienstverhältnisses
 Lehrkräfte
 Art. 48.
-1 Unterricht erteilen Hauptlehrer, Lehrbeauftragte und Stellvertreter.
+1
+Unterricht erteilen Hauptlehrer, Lehrbeauftragte und Stellvertreter.
 Lehrvoraussetzungen
 Art. 49.
 1 Voraussetzung der Wahl oder der Erteilung eines Lehrauftrages ist neben
@@ -417,37 +408,38 @@ Art. 50.
 Genügt das Ergebnis nicht, so kann der Erziehungsrat eine weitere
 Ausschreibung anordnen oder die Lehrerstelle durch Berufung besetzen.
 Wahl der Hauptlehrer
-Art. 51. 54
-1 Die Hauptlehrer werden vom Erziehungsrat gewählt. Für die Wahl der
+Art. 51. 52
+1
+Die Hauptlehrer werden vom Erziehungsrat gewählt. Für die Wahl der
 Religionslehrer haben die kirchlichen Behörden das Vorschlagsrecht.
 2 Das Dienstverhältnis der Hauptlehrer kann unter Beachtung einer
 dreimonatigen Frist auf das Ende eines Semesters gekündigt werden.
 Lehrauftrag
 a) unbefristeter
 Art. 52.
-1 Der unbefristete Lehrauftrag wird vom Erziehungsrat erteilt. 55.
+1 Der unbefristete Lehrauftrag wird vom Erziehungsrat erteilt. 53.
 2
 Der unbefristete Lehrauftrag kann unter Beachtung einer dreimonatigen
 Frist auf das Ende eines Semesters gekündigt werden.
 b) befristeter
 Art. 53.
-1 Der befristete Lehrauftrag wird von der zuständigen Stelle des Staates 56 für
+1
+Der befristete Lehrauftrag wird von der zuständigen Stelle des Staates 54 für
 längstens ein Jahr erteilt. Erneuerung ist möglich.
 Stellvertreter
 Art. 54.
-1
-Ein Stellvertreter wird eingesetzt, wenn eine Stelle vorübergehend nicht
+1 Ein Stellvertreter wird eingesetzt, wenn eine Stelle vorübergehend nicht
 versehen werden kann.
-
 2
-
 Stellvertretungen von längstens drei Monaten regelt der Rektor. Bei längerer
 Dauer gelten die Vorschriften über den befristeten Lehrauftrag sachgemäss.
-
 Ergänzende Vorschriften
 Art. 55.
-1 Für das Dienstverhältnis der Lehrer und der Inhaber von Schulämtern gelten
-die Vorschriften für das Staatspersonal57, soweit dieses Gesetz nichts anderes
+
+1
+
+Für das Dienstverhältnis der Lehrer und der Inhaber von Schulämtern gelten
+die Vorschriften für das Staatspersonal55, soweit dieses Gesetz nichts anderes
 bestimmt.
 
 2. Rechte und Pflichten
@@ -458,12 +450,12 @@ Gesetzgebung, des Lehrplans und den Weisungen der Schulbehörden zu
 führen sowie durch erzieherische Tätigkeit die Erfüllung des Bildungsauftrags
 zu fördern. Er hat den Schüler als Persönlichkeit zu achten und verletzende
 Äusserungen zu unterlassen.
-2 Die Methodenfreiheit ist innerhalb des Lehrplans gewährleistet.
+2
+Die Methodenfreiheit ist innerhalb des Lehrplans gewährleistet.
 Pflichtpensum und Funktionszulagen
 Art. 57.
-1
-Zahl der Pflichtlektionen und Entlastung von Lektionen für Hauptlehrer und
-Inhaber von Schulämtern sowie Funktionszulagen setzt die Regierung 58 durch
+1 Zahl der Pflichtlektionen und Entlastung von Lektionen für Hauptlehrer und
+Inhaber von Schulämtern sowie Funktionszulagen setzt die Regierung 56 durch
 Verordnung fest.
 Zusätzliche Aufgaben
 Art. 58.
@@ -479,8 +471,7 @@ Fortbildung
 Art. 59.
 1 Der Lehrer ist zu fachlicher und pädagogischer Fortbildung berechtigt und
 verpflichtet.
-2
-Der Staat gewährt Beiträge.
+2 Der Staat gewährt Beiträge.
 Mitwirkung
 a) Konvent
 aa) Zusammensetzung
@@ -488,7 +479,8 @@ Art. 60.
 1
 Hauptlehrer und Lehrbeauftragte mit unbefristetem Lehrauftrag bilden den
 Konvent der Mittelschule.
-2 Der Konvent wird vom Rektor einberufen und geleitet. Ein Drittel der
+2
+Der Konvent wird vom Rektor einberufen und geleitet. Ein Drittel der
 Mitglieder kann die Einberufung verlangen.
 bb) Zuständigkeit
 Art. 61.
@@ -498,127 +490,128 @@ b) lässt sich zu Lehrplänen, zu Reglementen und zur Schulordnung
 vernehmen;
 c) unterbreitet Vorschläge für die Wahl der Mitglieder der
 Rektoratskommission;
-d)59 wählt ein Mitglied als Vertreter in der Aufsichtskommission.
+57
+d) wählt ein Mitglied als Vertreter in der Aufsichtskommission.
 b) Konferenzen
 Art. 62.
 1 Zur Behandlung besonderer Angelegenheiten einer Abteilung oder einer
 Klasse bilden die Lehrer Abteilungs- oder Klassenkonferenzen.
-2
-Sie organisieren sich selbst. Vorbehalten bleiben Vorschriften des
+2 Sie organisieren sich selbst. Vorbehalten bleiben Vorschriften des
 Erziehungsrates.
 c) Fachgruppen
 Art. 63.
-1 Die Lehrer eines oder mehrerer Fächer schliessen sich zu Fachgruppen
+1
+Die Lehrer eines oder mehrerer Fächer schliessen sich zu Fachgruppen
 zusammen, bei Bedarf auch innerhalb einzelner Schulen.
 2 Die Fachgruppen behandeln besondere Fragen ihres Faches zuhanden der
-
 Rektorenkonferenz oder der Schulleitung. Sie organisieren sich selbst.
 
-V. Eltern unmündiger Schüler60
-Zusammenarbeit Schule und Eltern unmündiger Schüler 61
+V. Eltern unmündiger Schüler58
+
+Zusammenarbeit Schule und Eltern unmündiger Schüler 59
 Art. 64.
-1 Schule und Eltern unmündiger Schüler 62 arbeiten in Erziehung und
+1 Schule und Eltern unmündiger Schüler 60 arbeiten in Erziehung und
 Ausbildung zusammen.
-2 Die Schule informiert in geeigneter Weise über wichtige
+2
+Die Schule informiert in geeigneter Weise über wichtige
 Schulangelegenheiten, über besondere Schulanlässe und über Fragen, die für
-die Eltern unmündiger Schüler63 von Interesse sind.
+die Eltern unmündiger Schüler61 von Interesse sind.
 Auskunft über Leistung und Verhalten
 Art. 65.
-1 Schulleitung und Lehrer informieren die Eltern unmündiger Schüler 64 und
+1
+Schulleitung und Lehrer informieren die Eltern unmündiger Schüler 62 und
 geben ihnen Gelegenheit zur Aussprache, wenn Leistung oder Verhalten des
 Kindes zu Bemerkungen Anlass gibt.
-2 Die Eltern unmündiger Schüler 65 können Auskunft über Leistung und
+2
+Die Eltern unmündiger Schüler 63 können Auskunft über Leistung und
 Verhalten des Kindes verlangen und in dessen Arbeiten Einsicht nehmen.
 Besuchsrecht
 Art. 66.
-1
-Die Eltern unmündiger Schüler 66 können nach Absprache mit der
+1 Die Eltern unmündiger Schüler 64 können nach Absprache mit der
 Schulleitung Unterrichtsstunden des Kindes besuchen.
 
 VI. Behörden
-1. Regierung67
+1. Regierung65
 Stellung
 Art. 67.
-1 Die oberste Leitung der Mittelschulen obliegt der Regierung 68.
+1
+Die oberste Leitung der Mittelschulen obliegt der Regierung 66.
 Vereinbarungen
 Art. 68.
-1
-Die Regierung 69 kann mit anderen Kantonen oder Staaten Vereinbarungen
+1 Die Regierung 67 kann mit anderen Kantonen oder Staaten Vereinbarungen
 über den Schulbesuch abschliessen.
 Zuteilung von Studienplätzen
 Art. 69.
 1 Sind an schweizerischen Hochschulen für Studenten, die dem Kanton
 St.Gallen zugerechnet werden, die Studienplätze beschränkt, so kann die
-Regierung70 durch Verordnung Vorschriften über die Zuteilung erlassen.
-2
-Die Zuteilung soll im wesentlichen nach Fähigkeit, Leistung und Neigung
+Regierung68 durch Verordnung Vorschriften über die Zuteilung erlassen.
+2 Die Zuteilung soll im wesentlichen nach Fähigkeit, Leistung und Neigung
 des Bewerbers erfolgen.
 
 2. Erziehungsrat
 Stellung und Aufgaben
 Art. 70.
-1
-Der Erziehungsrat leitet und beaufsichtigt die Mittelschulen.
-2 Neben den durch Gesetz und Verordnung übertragenen Aufgaben obliegt
+1 Der Erziehungsrat leitet und beaufsichtigt die Mittelschulen.
+2
+Neben den durch Gesetz und Verordnung übertragenen Aufgaben obliegt
 ihm insbesondere:
 a) Wahl der Aufsichtskommission und deren Präsidenten für jede
 Mittelschule;
 b) Beaufsichtigung des Unterrichts;
 c) Behandlung der Jahres- und Zwischenberichte der Mittelschulen und
 Anordnung von Massnahmen;
-d) Vorbereitung der der Regierung71 zustehenden Geschäfte.
-Art. 71. 72
+d) Vorbereitung der der Regierung69 zustehenden Geschäfte.
+Art. 71. 70
 1
 
 Fachkommissionen
 Art. 72.
-1 Für besondere Aufgaben kann der Erziehungsrat Fachkommissionen
+1
+Für besondere Aufgaben kann der Erziehungsrat Fachkommissionen
 bestellen.
 
 3. Aufsichtskommission
 Stellung und Aufgaben
 Art. 73.
-
-1 Die Aufsichtskommission unterstützt den Erziehungsrat in der
-
+1
+Die Aufsichtskommission unterstützt den Erziehungsrat in der
 Aufsichtstätigkeit. Neben den durch Gesetz und Verordnung übertragenen
 Aufgaben obliegt ihr insbesondere:
 a) Mitwirkung bei der Vorbereitung der Wahl von Hauptlehrern und der
+
 Erteilung unbefristeter Lehraufträge;
 b) Beaufsichtigung des Unterrichts durch Schulbesuche;
 c) Mitwirkung an Aufnahme- und Abschlussprüfung und Erwahrung des
 Prüfungsergebnisses zuhanden des Erziehungsrates;
 d) Vorbereitung der dem Erziehungsrat zustehenden Geschäfte der Schule;
-e) weitere von Regierung 73 oder Erziehungsrat übertragene Aufgaben.
+e) weitere von Regierung 71 oder Erziehungsrat übertragene Aufgaben.
 2
 Der Erziehungsrat erlässt ein Pflichtenheft.
 
 Zusammensetzung
 Art. 74.
 1 Die Aufsichtskommission umfasst wenigstens sieben Mitglieder.
-2
-Als Präsident und Vizepräsident sind nur Mitglieder des Erziehungsrates
+2 Als Präsident und Vizepräsident sind nur Mitglieder des Erziehungsrates
 wählbar.
 3 Rektor und Vertreter des Konventes nehmen an den Sitzungen mit
-beratender Stimme teil.74
+beratender Stimme teil.72
 
 4. Departement
 Stellung und Aufgaben
 Art. 75.
 1
-Das zuständige Departement75 erfüllt die Aufgaben, die ihm durch Gesetz,
-Verordnung oder Beschluss der Regierung76 übertragen werden.
+Das zuständige Departement73 erfüllt die Aufgaben, die ihm durch Gesetz,
+Verordnung oder Beschluss der Regierung74 übertragen werden.
 
 VII. Verwaltungsverfahren und Rechtsschutz
 Grundsatz
 Art. 76.
 1 Verwaltungsverfahren und Rechtsschutz richten sich nach den Vorschriften
-des Gesetzes über die Verwaltungsrechtspflege77, soweit dieses Gesetz nichts
+des Gesetzes über die Verwaltungsrechtspflege75, soweit dieses Gesetz nichts
 anderes bestimmt.
 Beschwerden
 Art. 77.
-1
-Beschwerden gegen Lehrer, Abteilungsvorstände und Prorektoren sind an
+1 Beschwerden gegen Lehrer, Abteilungsvorstände und Prorektoren sind an
 den Rektor, Beschwerden gegen den Rektor und die Rektoratskommission an
 den Erziehungsrat zu richten.
 Rekurs
@@ -629,7 +622,7 @@ Verfügungen unterer Organe können mit Rekurs beim Rektor angefochten
 werden, soweit dieses Gesetz nicht den Weiterzug an Aufsichtskommission
 oder Erziehungsrat vorsieht.
 b) Aufsichtskommission
-Art. 79.78
+Art. 79.76
 1
 Verfügungen und Entscheide des Rektors können mit Rekurs bei der
 Aufsichtskommission angefochten werden, soweit dieses Gesetz nicht den
@@ -643,7 +636,7 @@ c) Schülerurlaub.
 3 Die Aufsichtskommission kann einen Ausschuss als Rekurskommission
 einsetzen.
 c) Erziehungsrat
-Art. 80.79
+Art. 80.77
 1 Mit Rekurs beim Erziehungsrat können angefochten werden:
 a) ...
 b) Verfügungen der Rektoratskommission sowie Verfügungen und
@@ -654,7 +647,10 @@ d) Verfügungen des Rektors über das Dienstverhältnis der Lehrer.
 VIII. Nichtstaatliche Mittelschulen
 Anerkennung von Abschlusszeugnissen
 Art. 81.
-1 Der Staat kann Abschlusszeugnisse nichtstaatlicher Mittelschulen
+
+1
+
+Der Staat kann Abschlusszeugnisse nichtstaatlicher Mittelschulen
 anerkennen, wenn:
 a) die Schule im Kanton St.Gallen geführt wird;
 b) Ausbildung und Abschluss jenen der staatlichen Mittelschulen
@@ -663,6 +659,7 @@ c) die kantonale Anerkennung Voraussetzung der eidgenössischen
 Anerkennung ist.
 2 Über die Anerkennung beschliesst der Erziehungsrat auf Gesuch des
 Schulträgers.
+
 Staatsbeiträge
 a) Mittelschulen
 Art. 82.
@@ -670,15 +667,15 @@ Art. 82.
 a) Mittelschulen, die von einem nichtstaatlichen Träger ohne
 Erwerbscharakter im Kanton St.Gallen geführt werden;
 b) Ausbildungsstätten für Berufe der Sonderpädagogik.
-2 Die Regierung 80 schliesst mit dem Träger eine Vereinbarung über die
-Beitragsleistung ab. Sie81 kann die Beitragsleistung mit Auflagen,
+2
+Die Regierung 78 schliesst mit dem Träger eine Vereinbarung über die
+Beitragsleistung ab. Sie79 kann die Beitragsleistung mit Auflagen,
 insbesondere über Schulbetrieb, Aufnahmebedingungen und Aufsicht,
 verbinden, um die Gleichwertigkeit der Ausbildung mit staatlichen Schulen
 sicherzustellen.
 b) Maturitätsschulen für Erwachsene
 Art. 83.
-1
-Der Staat kann Beiträge an Maturitätsschulen gewähren, die Berufsleute auf
+1 Der Staat kann Beiträge an Maturitätsschulen gewähren, die Berufsleute auf
 das Hochschulstudium vorbereiten.
 2
 Art. 82 Abs. 2 dieses Gesetzes wird sachgemäss angewendet.
@@ -687,12 +684,11 @@ Art. 84.
 1 Staatsbeiträge werden im Rahmen der vom Grossen Rat bewilligten Kredite
 ausgerichtet.
 
-VIIIbis. Mittelschulen im Grenzgebiet zum Kanton St.Gallen82
+VIIIbis. Mittelschulen im Grenzgebiet zum Kanton St.Gallen80
 Übernahme von Schulgeldern
 a) Voraussetzungen
-Art. 84bis.83
-1
-Der Staat kann das Schulgeld für den Besuch ausserkantonaler staatlicher
+Art. 84bis.81
+1 Der Staat kann das Schulgeld für den Besuch ausserkantonaler staatlicher
 Mittelschulen im Grenzgebiet ganz oder teilweise übernehmen, wenn:
 a) der Schüler dauernden Aufenthalt in einer Randregion des Kantons
 St.Gallen hat;
@@ -705,102 +701,60 @@ staatlichen Mittelschule erfüllt;
 e) der Schülerbestand die zweckmässige Weiterführung bestehender
 Abteilungen der staatlichen Mittelschule gewährleistet.
 b) Vereinbarung
-Art. 84ter. 84
-1 Die Regierung 85 schliesst mit dem Standortkanton der ausserkantonalen
+Art. 84ter. 82
+1 Die Regierung 83 schliesst mit dem Standortkanton der ausserkantonalen
 Mittelschule eine Vereinbarung über den Schulbesuch ab.
 2
 Die Vereinbarung regelt insbesondere die Höhe des Schulgeldes und die
 Aufnahmebedingungen nach Art. 84bis lit. d dieses Gesetzes.
 c) Kredite
-Art. 84quater.86
+Art. 84quater.84
 1
 Art. 84 dieses Gesetzes wird sachgemäss angewendet.
 
 IX. Schlussbestimmungen
 Vollzugsvorschriften
 Art. 85.
-
-1 Die Regierung 87 erlässt durch Verordnung die zum Vollzug dieses Gesetzes
-
+1 Die Regierung 85 erlässt durch Verordnung die zum Vollzug dieses Gesetzes
 erforderlichen Vorschriften, insbesondere über:
 a) die Organisation und die Führung der staatlichen Mittelschulen;
-b) 88
+
+b) 86
 c) die Schülerorganisation;
 d) die Fortbildung und die Beurlaubung der Lehrer;
 e) die Disziplinarordnung für Schüler.
 
-Art. 86. 89
+Art. 86. 87
 1
 
-Aufhebung bisherigen Rechts
-Art. 87.
-1
-Es werden aufgehoben:
-a)90
-b)91
-c)92
-d)93
-e)94
-f)95
-g) Ziff. 1 des Grossratsbeschlusses über den Neubau des kantonalen Arbeitsund Hauswirtschaftslehrerinnenseminars in Gossau vom 24. September
-197896.
+Art. 87. 88
 Übergangsbestimmung
 Art. 88.
-1
-Die Amtsdauer der vor Vollzugsbeginn dieses Gesetzes gewählten
+1 Die Amtsdauer der vor Vollzugsbeginn dieses Gesetzes gewählten
 Hauptlehrer und Hilfslehrer mit ständigem Lehrauftrag sowie Inhaber von
 Schulämtern endet spätestens am 15. April 1984.
 Vollzugsbeginn
 Art. 89.
-1 Dieses Gesetz wird gleichzeitig mit dem Gesetz über die Pädagogische
-Hochschule97 in Vollzug gesetzt. Die Regierung 98 bestimmt den
+1
+Dieses Gesetz wird gleichzeitig mit dem Gesetz über die Pädagogische
+Hochschule89 in Vollzug gesetzt. Die Regierung 90 bestimmt den
 Vollzugsbeginn.
 
-Schlussbestimmungen des II. Nachtragsgesetzes vom 7. Januar 198899
-II.
-1. Das Langschuljahr 1988/89 und sein erstes Semester beginnen am
-16. April 1988. Das zweite Semester beginnt am 1. Dezember 1988 und
-dauert bis 31. Juli 1989.
-2. Die in das Langschuljahr 1988/89 fallenden Ferien betragen für die
-Schüler gesamthaft 20 Wochen.
-III.
-Die Amtsdauer 1988/92 von Rektor, Prorektoren, Abteilungsvorständen und
-Hauptlehrern beginnt am 16. April 1988 und endet am 31. Juli 1992.
-
-Schlussbestimmungen des VII. Nachtragsgesetzes vom 6. April 1995100
-II.
-
-Im Mittelschulgesetz wird «Regierungsrat» unter Anpassung an den Text
-durch «Regierung» ersetzt.
-
-Schlussbestimmungen des IX. Nachtragsgesetzes vom 17. Juni 1999101.
-II.
-Die Regierung bestimmt den Beginn:
-a) des letzten Ausbildungsgangs der allgemeinen Diplommittelschule nach
-Art. 11 des Mittelschulgesetzes102 in der bisherigen Fassung; 103
-b) des ersten Ausbildungsgangs der allgemeinen Diplommittelschule nach
-Art. 11 des Mittelschulgesetzes104 in der Fassung gemäss Abschnitt I
-dieses Nachtragsgesetzes.105
-III.
-
-Die Regierung bestimmt den Beginn des letzten Ausbildungsgangs der
-Verkehrsschule nach Art. 12 des Mittelschulgesetzes106. 107
-
-1 nGS 16-17; nGS 25-24; nGS 32-89. Vom Grossen Rat erlassen am
-22. April 1980; nach unbenützter Referendumsfrist rechtsgültig geworden am
-12. Juni 1980; in Vollzug ab Beginn des Schuljahres 1981/82. Geändert durch
-NG vom 10. Januar 1985, nGS 20-8; II. NG vom 7. Januar 1988, nGS 23-5;
-III. NG vom 26. Mai 1988, nGS 24-20; IV. NG vom 9. November 1989, nGS
-24-57; V. NG vom 1. April 1993, nGS 28-27; VI. NG vom 12. August 1993,
-nGS 29-31; VII. NG vom 6. April 1995, nGS 30-89; Abschnitt II Ziff. 6 des
-III. NG zum VRP vom 9. November 1995, nGS 31-27 (sGS 951.1); Abschnitt
-IV des III. NG zum VSG vom 18. Juni 1998, nGS 33-57 (sGS 213.1);
-VIII. NG vom 29. November 1998, nGS 34-6; IX. NG vom 17. Juni 1999,
-nGS 34-60; Art. 31 GPFR vom 17. Juni 1999, nGS 34-61 (sGS 216.1); X. NG
-vom 26. Mai 2000, nGS 37-55; Abschnitt II des II. Nachtragsgesetzes zum
-StipG vom 10. Januar 2002, nGS 38-40 (sGS 211.5); XI. Nachtrag vom
-29. Juni 2004, nGS 39-73; Abschnitt II Ziff. 5 des V. Nachtrags zur VRP vom
-23. Januar 2007, nGS 42-55 (sGS 951.1).
+1 nGS 16-17; nGS 25-24; nGS 32-89; nGS 37-68. Vom Grossen Rat
+erlassen am 22. April 1980; nach unbenützter Referendumsfrist rechtsgültig
+geworden am 12. Juni 1980; in Vollzug ab Beginn des Schuljahres 1981/82.
+Geändert durch NG vom 10. Januar 1985, nGS 20-8; II. NG vom 7. Januar
+1988, nGS 23-5; III. NG vom 26. Mai 1988, nGS 24-20; IV. NG vom
+9. November 1989, nGS 24-57; V. NG vom 1. April 1993, nGS 28-27; VI.
+NG vom 12. August 1993, nGS 29-31; VII. NG vom 6. April 1995, nGS 3089; Abschnitt II Ziff. 6 des III. NG zum VRP vom 9. November 1995, nGS
+31-27 (sGS 951.1); Abschnitt IV des III. NG zum VSG vom 18. Juni 1998,
+nGS 33-57 (sGS 213.1); VIII. NG vom 29. November 1998, nGS 34-6;
+IX. NG vom 17. Juni 1999, nGS 34-60; Art. 31 GPFR vom 17. Juni 1999,
+nGS 34-61 (sGS 216.1); X. NG vom 26. Mai 2000, nGS 37-55; Abschnitt II
+des II. Nachtragsgesetzes zum StipG vom 10. Januar 2002, nGS 38-40 (sGS
+211.5); XI. Nachtrag vom 29. Juni 2004, nGS 39-73; Abschnitt II Ziff. 5 des
+V. Nachtrags zur VRP vom 23. Januar 2007, nGS 42-55 (sGS 951.1); Art. 47
+EG-BB vom 23. September 2007, nGS 42-115 (sGS 231.1).
 2 ABl 1979, 1537.
 3 nGS 25-61 (sGS 111.1).
 4 Eingefügt durch III. NG.
@@ -834,77 +788,117 @@ StipG vom 10. Januar 2002, nGS 38-40 (sGS 211.5); XI. Nachtrag vom
 32 Aufgehoben durch GPFR.
 33 Aufgehoben durch GPFR.
 34 Aufgehoben durch GPFR.
-35 Aufgehoben durch GPFR.
-36 Aufgehoben durch GPFR.
-37 Aufgehoben durch GPFR.
-38 Aufgehoben durch GPFR.
-39 Aufgehoben durch GPFR.
-40 Aufgehoben durch GPFR.
-41 Abs. 2 aufgehoben durch GPFR.
-42 Geändert durch III. NG zum VSG.
-43 Fassung gemäss II. NG.
-44 Fassung des zweiten und dritten Satzes gemäss II. NG.
-45 Fassung gemäss VII. NG.
-46 Fassung gemäss VII. NG.
-47 Fassung gemäss VII. NG.
-48 sGS 311.1.
-49 Fassung gemäss IX. NG.
-50 Fassung gemäss IX. NG.
-51 Fassung gemäss VII. NG.
-52 Aufgehoben durch IX. NG.
 
-53 Fassung gemäss IX. NG.
-54 Geändert durch III. NG zum VSG.
-55 Geändert durch III. NG zum VSG.
-56 Geändert durch III. NG zum VRP.
-57 sGS 14.
-58 Fassung gemäss VII. NG.
-59 Eingefügt durch V. NG.
-60 Fassung gemäss IX. NG.
-61 Fassung gemäss IX. NG.
-62 Fassung gemäss IX. NG.
-63 Fassung gemäss IX. NG.
-64 Fassung gemäss IX. NG.
-65 Fassung gemäss IX. NG.
-66 Fassung gemäss IX. NG.
-67 Fassung gemäss VII. NG.
-68 Fassung gemäss VII. NG.
-69 Fassung gemäss VII. NG.
-70 Fassung gemäss VII. NG.
-71 Fassung gemäss VII. NG.
-72 Aufgehoben durch VI. NG.
-73 Fassung gemäss VII. NG.
-74 Fassung gemäss V. NG.
-75 Erziehungsdepartement, Art. 23 GeschR, sGS 141.3.
-76 Fassung gemäss VII. NG.
-77 sGS 951.1.
-78 Geändert durch V. Nachtrag zur VRP.
-79 Geändert durch V. Nachtrag zur VRP.
-80 Fassung gemäss VII. NG.
-81 Fassung gemäss VII. NG.
-82 Eingefügt durch III. NG.
-83 Eingefügt durch III. NG.
-84 Eingefügt durch III. NG.
-85 Fassung gemäss VII. NG.
-86 Eingefügt durch III. NG.
-87 Fassung gemäss VII. NG.
-88 Aufgehoben durch GPFR.
-89 Überholt.
-90 Überholt.
-91 Überholt.
-92 Überholt.
-93 Überholt.
-94 Überholt.
-95 Überholt.
-96 sGS 215.559.
-97 sGS 215.2.
-98 Fassung gemäss VII. NG.
-99 nGS 23-5.
-100 nGS 30-89.
-101 nGS 34-60
-102 sGS 215.1.
-103 1. August 1999.
-104 sGS 215.1.
-105 1. August 2000.
-106 sGS 215.1.
-107 1. August 1999.
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+62
+63
+64
+65
+66
+67
+68
+69
+70
+71
+72
+73
+74
+75
+76
+77
+78
+79
+80
+81
+82
+83
+84
+85
+86
+87
+88
+89
+90
+
+Aufgehoben durch GPFR.
+Aufgehoben durch GPFR.
+Aufgehoben durch GPFR.
+Aufgehoben durch GPFR.
+Aufgehoben durch GPFR.
+Aufgehoben durch GPFR.
+Abs. 2 aufgehoben durch GPFR.
+Geändert durch III. NG zum VSG.
+Fassung gemäss II. NG.
+Fassung des zweiten und dritten Satzes gemäss II. NG.
+Fassung gemäss VII. NG.
+Fassung gemäss VII. NG.
+Fassung gemäss VII. NG.
+sGS 311.1.
+Aufgehoben durch EG-BB.
+Aufgehoben durch IX. NG.
+Fassung gemäss IX. NG.
+Geändert durch III. NG zum VSG.
+Geändert durch III. NG zum VSG.
+Geändert durch III. NG zum VRP.
+sGS 14.
+Fassung gemäss VII. NG.
+Eingefügt durch V. NG.
+Fassung gemäss IX. NG.
+Fassung gemäss IX. NG.
+Fassung gemäss IX. NG.
+Fassung gemäss IX. NG.
+Fassung gemäss IX. NG.
+Fassung gemäss IX. NG.
+Fassung gemäss IX. NG.
+Fassung gemäss VII. NG.
+Fassung gemäss VII. NG.
+Fassung gemäss VII. NG.
+Fassung gemäss VII. NG.
+Fassung gemäss VII. NG.
+Aufgehoben durch VI. NG.
+Fassung gemäss VII. NG.
+Fassung gemäss V. NG.
+Bildungsdepartement, Art. 23 GeschR, sGS 141.3.
+Fassung gemäss VII. NG.
+sGS 951.1.
+Geändert durch V. Nachtrag zur VRP.
+Geändert durch V. Nachtrag zur VRP.
+Fassung gemäss VII. NG.
+Fassung gemäss VII. NG.
+Eingefügt durch III. NG.
+Eingefügt durch III. NG.
+Eingefügt durch III. NG.
+Fassung gemäss VII. NG.
+Eingefügt durch III. NG.
+Fassung gemäss VII. NG.
+Aufgehoben durch GPFR.
+Überholt.
+Überholt.
+sGS 215.2.
+Fassung gemäss VII. NG.
