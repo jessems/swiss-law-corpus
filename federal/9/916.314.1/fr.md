@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/787_787_787"
 title: "Ordonnance du 27 juin 1984 sur l'aide au service consultatif et sanitaire en matière d'élevage porcin (OSSP)"
 short: "OSSP"
 lang: "fr"
-version: "2003-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/787_787_787/20030501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-787_787_787-20030501-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/787_787_787/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-787_787_787-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ en matière d’élevage porcin
 916.314.1
 
 (OSSP)
-du 27 juin 1984 (Etat le 6 mai 2003)
+du 27 juin 1984 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 142, al. 1 let. b, de la loi du 29 avril 1998 sur l’agriculture1;2
@@ -49,10 +49,10 @@ Conditions
 
 nisation et le financement (section 3) ainsi que celles concernant les mesures et
 l’activité consultative (section 4) sont observées.
-2 En outre, la subvention fédérale est subordonnée au versement, par le canton,
+2 En outre, la subvention fédérale est subordonnée au versement, par le canton, d’une
 
-d’une subvention annuelle d’au moins 90 % de la subvention fédérale à l’organisation desservant le canton. La subvention du canton est calculée à parts égales
-d’après le nombre:
+subvention annuelle d’au moins 90 % de la subvention fédérale à l’organisation desservant le canton. La subvention du canton est calculée à parts égales d’après le
+nombre:
 a.
 
 d’exploitations affiliées au SSP;
@@ -65,8 +65,7 @@ RO 1959 1141
 1
 RS 910.1
 2
-Nouvelle teneur selon l’art. 15 al. 2 de l’O du 13 janv. 1999 sur l’aide au Service
-consultatif et sanitaire en matière d’élevage de petits ruminants (RS 916.405.4).
+Nouvelle teneur selon l’art. 15 al. 2 de l’O du 13 janv. 1999 sur l’aide au Service consultatif et sanitaire en matière d’élevage de petits ruminants (RS 916.405.4).
 3
 RS 916.40
 
@@ -93,8 +92,8 @@ Montant de la subvention
 
 1 La subvention fédérale annuelle au SSP s’élève au maximum à 450 000 francs.
 2 Elle s’élève au maximum à 40 pour cent des frais subventionnables pour lesquels
-l’organisation peut présenter des justificatifs.
 
+l’organisation peut présenter des justificatifs.
 Art. 4
 
 Frais subventionnables
@@ -121,8 +120,8 @@ Répartition
 entre elles par moitié d’après le nombre des exploitations du SSP et par moitié
 d’après le nombre de leurs truies.
 2 Si la subvention fédérale à une organisation est réduite sur la base de l’art. 2, al. 3,
-ou 3, al. 2, la différence reste acquise à la Confédération.
 
+ou 3, al. 2, la différence reste acquise à la Confédération.
 Art. 65
 
 Section 3
@@ -146,8 +145,7 @@ tions.
 2
 
 Nouvelle teneur selon le ch.1 de l'annexe à l'O du 9 avril 2003 (RO 2003 956).
-Abrogé par l’art. 15 al. 2 de l’O du 13 janv. 1999 sur l’aide au Service consultatif et
-sanitaire en matière d’élevage de petits ruminants (RS 916.405.4).
+Abrogé par l’art. 15 al. 2 de l’O du 13 janv. 1999 sur l’aide au Service consultatif et sanitaire en matière d’élevage de petits ruminants (RS 916.405.4).
 
 Service consultatif et sanitaire en matière d'élevage porcin
 
@@ -171,8 +169,9 @@ Coordination
 
 les régions à desservir, afin de couvrir la totalité du territoire suisse et d’éviter des
 chevauchements. Les cantons seront consultés.
-2 Par l’intermédiaire d’un organe de coordination approprié, les organisations doivent assurer l’exécution uniforme de l’activité consultative et des mesures techniques sur l’ensemble du territoire suisse.
+2 Par l’intermédiaire d’un organe de coordination approprié, les organisations doi-
 
+vent assurer l’exécution uniforme de l’activité consultative et des mesures techniques sur l’ensemble du territoire suisse.
 Art. 10
 
 Financement
@@ -227,7 +226,6 @@ teurs de porcs non affiliés qui en font la demande et prennent les frais à leu
 3
 
 916.314.1
-
 Art. 12
 
 Agriculture
@@ -238,9 +236,10 @@ Vétérinaires-conseils et techniciens
 
 ciens agricoles de l’activité consultative et de l’exécution des mesures. En règle générale, elles engagent un technicien agricole occupé à plein temps par 10 000 truies
 détenues dans les exploitations affiliées.
-2 Les vétérinaires-conseils et les techniciens agricoles collaborent avec les vétérinaires cantonaux, les vétérinaires traitants, les organisations d’élevage et les services
-cantonaux de vulgarisation agricole.
+2 Les vétérinaires-conseils et les techniciens agricoles collaborent avec les vétérinai-
 
+res cantonaux, les vétérinaires traitants, les organisations d’élevage et les services
+cantonaux de vulgarisation agricole.
 Art. 13
 
 Exploitations reconnues
@@ -296,15 +295,15 @@ Service consultatif et sanitaire en matière d'élevage porcin
 
 Section 5
 
-Surveillance et commission du SSP7
+Surveillance7
 
 Art. 15
 
-Surveillance
+...8
 
 916.314.1
 
-1 Le SSP est soumis à la surveillance de l’Office vétérinaire fédéral.8
+1 Le SSP est soumis à la surveillance de l’Office vétérinaire fédéral.9
 2 Les organes du SSP doivent fournir les renseignements nécessaires
 
 a.
@@ -315,7 +314,7 @@ plan agricole;
 c.
 
 A l’Office vétérinaire fédéral, concernant les questions techniques relevant
-de la médecine vétérinaire et de la protection des animaux ainsi que du versement de la subvention fédérale.9
+de la médecine vétérinaire et de la protection des animaux ainsi que du versement de la subvention fédérale.10
 
 3 Les offices fédéraux sont invités aux séances et assemblées des organes du SSP. Ils
 
@@ -323,72 +322,53 @@ reçoivent la documentation et les procès-verbaux des séances.
 4 Le rapport annuel, les comptes annuels, le budget, le règlement et les tarifs doivent
 
 être transmis aux offices fédéraux et aux cantons.
-Art. 16
-
-Commission du SSP
-
-1 Le Département nomme une commission du SSP composée de sept à neuf mem-
-
-bres. Il désigne le président et le secrétaire, choisis parmi les membres de la commission.
-2 L’Office fédéral de l’agriculture et l’Office vétérinaire fédéral participent aux séances de la commission.
-3 La commission:
-
-a.
-
-Surveille le respect de la présente ordonnance et du règlement du SSP;
-
-b.
-
-Conseille le SSP;
-
-c.10 Propose, le cas échéant, à l’Office vétérinaire fédéral de refuser ou de réduire la subvention fédérale, ou d’en exiger le remboursement, ainsi que de
-prendre des mesures ressortissant à sa tâche de surveillance;
-d.11 Adresse chaque année à l’Office vétérinaire fédéral un rapport sur son activité et ses constatations.
-
-7
-8
-9
-10
-11
-
-Nouvelle teneur selon l’art. 15 al. 2 de l’O du 13 janv. 1999 sur l’aide au Service
-consultatif et sanitaire en matière d’élevage de petits ruminants (RS 916.405.4).
-Nouvelle teneur selon l’art. 15 al. 2 de l’O du 13 janv. 1999 sur l’aide au Service
-consultatif et sanitaire en matière d’élevage de petits ruminants (RS 916.405.4).
-Nouvelle teneur selon l’art. 15 al. 2 de l’O du 13 janv. 1999 sur l’aide au Service
-consultatif et sanitaire en matière d’élevage de petits ruminants (RS 916.405.4).
-Nouvelle teneur selon l’art. 15 al. 2 de l’O du 13 janv. 1999 sur l’aide au Service
-consultatif et sanitaire en matière d’élevage de petits ruminants (RS 916.405.4).
-Nouvelle teneur selon l’art. 15 al. 2 de l’O du 13 janv. 1999 sur l’aide au Service
-consultatif et sanitaire en matière d’élevage de petits ruminants (RS 916.405.4).
-
-5
-
-916.314.1
-
-Agriculture
-
-4 Les membres de la commission sont indemnisés par la Confédération, conformé-
-
-ment au tarif de l’ordonnance du 12 décembre 1996 sur les indemnités journalières
-et sur les autres indemnités versées aux membres des commissions extraparlementaires12.13
-Art. 1714
+Art. 1611
+Art. 1712
 
 Section 6
 
 Dispositions finales
 
-Art. 1815
+Art. 1813
 
 Exécution
 
 L’Office vétérinaire fédéral est chargé de l’exécution, à moins que la présente ordonnance n’en dispose autrement.
+
+7
+
+8
+
+9
+10
+11
+
+12
+13
+
+Nouvelle teneur selon le ch. II 11 de l’O du 12 sept. 2007 concernant l'abrogation et l'adaptation d'ordonnances dans le cadre de la réorganisation des commissions extraparlementaires, en vigueur depuis le 1er janv. 2008 (RO 2007 4525).
+Abrogé par le ch. II 11 de l’O du 12 sept. 2007 concernant l'abrogation et l'adaptation
+d'ordonnances dans le cadre de la réorganisation des commissions extraparlementaires,
+avec effet au 1er janv. 2008 (RO 2007 4525).
+Nouvelle teneur selon l’art. 15 al. 2 de l’O du 13 janv. 1999 sur l’aide au Service consultatif et sanitaire en matière d’élevage de petits ruminants (RS 916.405.4).
+Nouvelle teneur selon l’art. 15 al. 2 de l’O du 13 janv. 1999 sur l’aide au Service consultatif et sanitaire en matière d’élevage de petits ruminants (RS 916.405.4).
+Abrogé par le ch. II 11 de l’O du 12 sept. 2007 concernant l'abrogation et l'adaptation
+d'ordonnances dans le cadre de la réorganisation des commissions extraparlementaires,
+avec effet au 1er janv. 2008 (RO 2007 4525).
+Abrogé par l’art. 15 al. 2 de l’O du 13 janv. 1999 sur l’aide au Service consultatif et sanitaire en matière d’élevage de petits ruminants (RS 916.405.4).
+Nouvelle teneur selon l’art. 15 al. 2 de l’O du 13 janv. 1999 sur l’aide au Service consultatif et sanitaire en matière d’élevage de petits ruminants (RS 916.405.4).
+
+5
+
+916.314.1
 Art. 19
+
+Agriculture
 
 Abrogation du droit en vigueur
 
 L’arrêté du Conseil fédéral du 2 juillet 1965 sur l’aide au service consultatif et sanitaire en matière d’élevage porcin et sur la lutte contre les maladies dangereuses du
-porc16 est abrogé.
+porc14 est abrogé.
 Art. 20
 
 Disposition transitoire
@@ -402,19 +382,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1985.
 
-12
-13
 14
-15
-16
 
 6
 
-RS 172.311
-Nouvelle teneur selon l’art. 15 al. 2 de l’O du 13 janv. 1999 sur l’aide au Service
-consultatif et sanitaire en matière d’élevage de petits ruminants (RS 916.405.4).
-Abrogé par l’art. 15 al. 2 de l’O du 13 janv. 1999 sur l’aide au Service consultatif et
-sanitaire en matière d’élevage de petits ruminants (RS 916.405.4).
-Nouvelle teneur selon l’art. 15 al. 2 de l’O du 13 janv. 1999 sur l’aide au Service
-consultatif et sanitaire en matière d’élevage de petits ruminants (RS 916.405.4).
 [RO 1965 476]
