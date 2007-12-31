@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "651.711"
 title: "Verordnung über die Quellensteuer"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/180564/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/180565/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32076"
 format: "pdf"
 ---
@@ -55,7 +55,9 @@ Die Tarife B und C sind sinngemäss auch bei Partnerschaften gemäss
 Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher
 Paare (Partnerschaftsgesetz, PartG) vom 18. Juni 2004 1) anzuwenden. 2)
 4
-Die Tarife sowie die Berechnungsgrundlagen sind im Anhang 2 festgelegt.
+Die Tarife A, B und C werden je separat für Personen, die der Kirchensteuerpflicht unterstehen, und für solche ohne Zugehörigkeit zu einer
+Landeskirche festgelegt. Diese Tarife sowie die Berechnungsgrundlagen
+finden sich im Anhang 2. 3)
 
 Spezialtarif bei
 Nebenerwerb
@@ -68,17 +70,12 @@ Lotteriegewinnen
 Massgebende
 Verhältnisse
 
-Ordentliche
-Veranlagung bei
-Vergütungen aus
-dem Ausland
-
 § 3
 Als Nebenerwerb gilt eine Erwerbstätigkeit, wenn die wöchentliche
 Arbeitszeit weniger als 15 Stunden und die monatlichen Bruttoeinkünfte
 weniger als Fr. 2'000.– betragen, sofern die steuerpflichtige Person oder
 deren anderer Eheteil daneben weitere Einkünfte erzielt.
-§ 4 3)
+§ 4 4)
 1
 Beträgt am massgebenden Stichtag das Wertschriftenvermögen einer
 quellensteuerpflichtigen Person weniger als Fr. 100'000.– oder resultieren
@@ -95,16 +92,15 @@ Veranlagung verlangen.
 § 5
 Für den Steuerabzug massgebend sind die Verhältnisse im Zeitpunkt der
 Auszahlung, Überweisung, Gutschrift oder Verrechnung.
-§ 6
-Erhält die steuerpflichtige Person die Vergütungen von einer Leistungsschuldnerin oder einem Leistungsschuldner im Ausland und werden diese
-nicht von einer Betriebsstätte oder einer festen Einrichtung in der Schweiz
-getragen, unterliegen sie der ordentlichen Veranlagung.
 
 1) SR 211.231
 2) Eingefügt durch Verordnung vom 8. November 2006, in Kraft seit 1. Januar
 
 2007 (AGS 2006 S. 373).
-3) Fassung gemäss Verordnung vom 16. Oktober 2002, in Kraft seit 1. Januar 2003
+3) Fassung gemäss Verordnung vom 24. Oktober 2007, in Kraft seit 1. Januar 2008
+
+(AGS 2007 S. 383).
+4) Fassung gemäss Verordnung vom 16. Oktober 2002, in Kraft seit 1. Januar 2003
 
 (AGS 2002 S. 430).
 
@@ -114,6 +110,13 @@ V Quellensteuer
 
 651.711
 
+§ 6
+Erhält die steuerpflichtige Person die Vergütungen von einer Leistungs- Ordentliche
+bei
+schuldnerin oder einem Leistungsschuldner im Ausland und werden diese Veranlagung
+Vergütungen aus
+nicht von einer Betriebsstätte oder einer festen Einrichtung in der Schweiz dem Ausland
+getragen, unterliegen sie der ordentlichen Veranlagung.
 § 7
 Die in einem Kalenderjahr massgebende Einkommenslimite für die Nachträgliche
 Durchführung der nachträglichen ordentlichen Veranlagung gemäss § 119 ordentliche
@@ -148,24 +151,17 @@ der die Besteuerung an der Quelle aus. In diesen Fällen ist das Quellensteuerve
 das Einkommen der steuerpflichtigen Person nicht die Einkommenslimite
 gemäss § 7 dieser Verordnung übersteigt.
 
-B. Quellensteuern für natürliche und juristische Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in
-der Schweiz
-§ 12
-1
-Übernimmt die Schuldnerin oder der Schuldner der steuerbaren Leistung Allgemeine
-die Quellensteuer zu eigenen Lasten, so gilt als steuerbare Leistung der Bestimmungen
-der steuerpflichtigen Person ausbezahlte Betrag zuzüglich der auf diesen
-Betrag entfallenden Steuer.
-
 3
 
 651.711
 
 V Quellensteuer
 
-Die Quellensteuer wird nicht erhoben, wenn die steuerbaren Bruttoeinkünfte weniger als die im Anhang 1 festgelegten Beträge ausmachen.
+B. Quellensteuern für natürliche und juristische Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in
+der Schweiz
 
-2
+Allgemeine
+Bestimmungen
 
 Künstlerinnen
 und Künstler,
@@ -176,6 +172,14 @@ und Referenten
 
 Vorsorgeleistungen
 
+§ 12
+1
+Übernimmt die Schuldnerin oder der Schuldner der steuerbaren Leistung
+die Quellensteuer zu eigenen Lasten, so gilt als steuerbare Leistung der
+der steuerpflichtigen Person ausbezahlte Betrag zuzüglich der auf diesen
+Betrag entfallenden Steuer.
+2
+Die Quellensteuer wird nicht erhoben, wenn die steuerbaren Bruttoeinkünfte weniger als die im Anhang 1 festgelegten Beträge ausmachen.
 § 13
 Ist bei Gruppen der Anteil des einzelnen Mitglieds nicht bekannt oder
 schwer zu ermitteln, wird für die Bestimmung des Steuersatzes das durchschnittliche Tageseinkommen pro Kopf berechnet.
@@ -197,9 +201,6 @@ Quellensteuern
 
 Meldepflichten
 
-Rückerstattung;
-Allgemeines
-
 § 15 1)
 1
 Arbeitgebende haben die Anstellung von ausländischen Personen ohne
@@ -207,15 +208,6 @@ Niederlassungsbewilligung innert 8 Tagen dem Kantonalen Steueramt zu
 melden.
 2
 Das Migrationsamt des Kantons erstattet dem Kantonalen Steueramt laufend Meldung über die erteilten Arbeits- und Niederlassungsbewilligungen.
-3
-Die Einwohnerkontrolle erstattet dem Gemeindesteueramt laufend Meldung über geänderte Familienverhältnisse im Sinne der §§ 9 und 11 dieser
-Verordnung (Heirat, Scheidung und tatsächliche oder rechtliche Trennung).
-§ 16
-Das Kantonale Steueramt erstattet der steuerpflichtigen Person auf
-Gesuch hin oder von Amtes wegen zuviel abgezogene Quellensteuern
-direkt zurück.
-1
-
 1) Fassung gemäss Verordnung vom 16. Oktober 2002, in Kraft seit 1. Januar 2003
 
 (AGS 2002 S. 430).
@@ -226,15 +218,23 @@ V Quellensteuer
 
 651.711
 
+Die Einwohnerkontrolle erstattet dem Gemeindesteueramt laufend Meldung über geänderte Familienverhältnisse im Sinne der §§ 9 und 11 dieser
+Verordnung (Heirat, Scheidung und tatsächliche oder rechtliche Trennung).
+3
+
+§ 16
+1
+Das Kantonale Steueramt erstattet der steuerpflichtigen Person auf Rückerstattung;
+Gesuch hin oder von Amtes wegen zuviel abgezogene Quellensteuern Allgemeines
+direkt zurück.
 2
 Dem Gesuch ist eine Bescheinigung der Arbeitgeberin oder des Arbeitgebers über die Höhe des Bruttolohnes und der Steuerabzüge beizulegen.
-
 § 17
 Gründe für eine
 Eine Rückerstattung durch das Kantonale Steueramt erfolgt:
 Rückerstattung
 a) bei falscher Tarifanwendung;
-b) für die Kirchensteuer von steuerpflichtigen Personen, die keiner Landeskirche angehören;
+b) … 1)
 c) für zu Unrecht abgezogenen Feuerwehrpflichtersatz;
 d) zur individuellen Gewährung folgender im Tarif nicht berücksichtigter Abzüge
 1. Schuldzinsen nach Massgabe der geltenden Ausscheidungsgrundsätze (§ 40 lit. a des Gesetzes),
@@ -247,21 +247,14 @@ lit. d des Gesetzes),
 (§ 40 lit. e des Gesetzes),
 6. Einkäufe fehlender Beitragsjahre in die Pensionskassen (§ 40
 lit. d des Gesetzes),
-1)
-7. Krankheits-, Unfall- und behinderungsbedingte Kosten (§ 40 lit.
+7. 2) Krankheits-, Unfall- und behinderungsbedingte Kosten (§ 40 lit.
 i und lit. ibis StG),
-2) Anpassung des Kinderabzugs für volljährige Kinder in Ausbil8.
-dung, für deren Unterhalt die steuerpflichtige Person zur Hauptsache aufkommt (§ 42 Abs. 1 lit. a StG);
-e) zur Vermeidung der Doppelbesteuerung nach den Abkommen des
-Bundes.
-§ 18
-Die Bezugsprovision beträgt 2 % der abgezogenen Quellensteuern.
+1)
+8. Anpassung des Kinderabzugs für volljährige Kinder in Ausbildung, für deren Unterhalt die steuerpflichtige Person zur Hauptsache aufkommt (§ 42 Abs. 1 lit. a StG);
 
-Bezugsprovision
+1) Aufgehoben durch Verordnung vom 24. Oktober 2007, in Kraft seit 1. Januar
 
-1) Eingefügt durch Verordnung vom 8. November 2006, in Kraft seit 1. Januar
-
-2007 (AGS 2006 S. 373).
+2008 (AGS 2007 S. 383).
 2) Eingefügt durch Verordnung vom 8. November 2006, in Kraft seit 1. Januar
 
 2007 (AGS 2006 S. 373).
@@ -272,23 +265,138 @@ Bezugsprovision
 
 V Quellensteuer
 
+e)
+
+Bezugsprovision
+
 Aufteilung des
 Steuerbetrages;
 Teilablieferungen
 
+Schlussabrechnung
+
+zur Vermeidung der Doppelbesteuerung nach den Abkommen des
+Bundes.
+
+§ 18
+Die Bezugsprovision beträgt 2 % der abgezogenen Quellensteuern.
 § 19
 Das Kantonale Steueramt nimmt auf Ende des nächstfolgenden Monats
 nach Ablauf jedes Kalenderquartals Teilablieferungen der eingegangenen
 Quellensteuern an die entsprechenden kantonalen Steuerhoheiten (Einwohner- und Kirchgemeinden) vor.
-
-Schlussabrechnung
-
 § 20
+1
 Das Kantonale Steueramt erstellt nach Ablauf jedes Kalenderjahres eine
 Schlussabrechnung und weist die sich ergebenden Anteile den entsprechenden Steuerhoheiten (Bund, Kanton, Einwohner- und Kirchgemeinden) zu.
 2
 Auf den Anteilen der Kirchgemeinden ist ein Abzug für Verwaltungskosten von 5 % vorzunehmen.
+
+Cbis. Vereinfachtes Abrechnungsverfahren (§§ 119a
+und 128a StG) 2)
+
+Anwendbares
+Recht
+
+Besteuerungsgrundlage
+
+§ 20a 3)
+Soweit sich aus den §§ 119a beziehungsweise 128a des Gesetzes und aus
+den Bestimmungen dieses Abschnitts nichts anderes ergibt, gelten die
+entsprechenden Bestimmungen des Gesetzes betreffend Quellensteuern
+und die Bestimmungen dieser Verordnung sinngemäss.
+§ 20b 4)
+Die Steuer wird auf der Grundlage des vom Arbeitgebenden der AHVAusgleichskasse gemeldeten Bruttolohns erhoben.
 1
+
+1) Eingefügt durch Verordnung vom 8. November 2006, in Kraft seit 1. Januar
+
+2007 (AGS 2006 S. 373).
+2) Eingefügt durch Verordnung vom 4. Juli 2007, in Kraft seit 1. Januar 2008
+
+(AGS 2007 S. 363).
+3) Eingefügt durch Verordnung vom 4. Juli 2007, in Kraft seit 1. Januar 2008
+
+(AGS 2007 S. 363).
+4) Eingefügt durch Verordnung vom 4. Juli 2007, in Kraft seit 1. Januar 2008
+
+(AGS 2007 S. 364).
+
+6
+
+V Quellensteuer
+
+651.711
+
+Beträgt der jährliche Bruttolohn weniger als der Minimalbetrag für das
+AHV-Abrechnungsverfahren, entfällt eine Quellenbesteuerung nach dem
+vereinfachten Abrechnungsverfahren und die Einkünfte sind nach den
+Regeln des massgebenden Veranlagungsverfahrens zu versteuern. Vorbehalten bleibt das vereinfachte Abrechnungsverfahren bei Lohnzahlungen
+von in Privathaushalten beschäftigten Personen sowie bei einer freiwilligen Unterstellung.
+2
+
+§ 20c 1)
+1
+Für die Abrechnung und die Ablieferung der Quellensteuer an die Ablieferung der
+zuständige AHV-Ausgleichskasse gelten die Bestimmungen der Verord- Quellensteuer
+durch den
+nung über die Alters- und Hinterlassenenversicherung (AHVV) vom Arbeitgebebende
+n
+31. Oktober 1947 2) über das vereinfachte Verfahren sinngemäss.
+2
+Wird die Steuer auf Mahnung der AHV-Ausgleichskasse hin nicht
+bezahlt, erstattet diese der kantonalen Steuerverwaltung desjenigen Kantons Meldung, in welchem der Arbeitgebende seinen Sitz oder Wohnsitz
+hat. Bei Bedarf sorgt die kantonale Steuerverwaltung für eine entsprechende Weitermeldung, damit die zuständige Steuerbehörde den Bezug
+der Steuern nach den Vorschriften der Steuergesetzgebung durchführen
+kann.
+§ 20d 3)
+1
+Die AHV-Ausgleichskassen mit Sitz im Kanton haben die im verein- Ablieferung der
+fachten Verfahren erhobenen Quellensteuern an die Steuerbehörde des Quellensteuer
+durch die AHVKantons abzuliefern, in welchem der Arbeitnehmende am 31. Dezember Ausgleichskassen
+der massgebenden Abrechnungsperiode seinen Wohnsitz hatte.
+2
+Hat der Arbeitnehmende Wohnsitz oder Aufenthalt im Ausland, haben
+die AHV-Ausgleichskassen die im vereinfachten Verfahren erhobenen
+Quellensteuern an die Steuerbehörde des Kantons abzuliefern, in welchem
+der Arbeitnehmende am 31. Dezember der massgebenden Abrechnungsperiode seinen Arbeitsort hatte.
+3
+Sind der AHV-Ausgleichskasse weder Wohnsitz noch Arbeitsort des
+Arbeitnehmenden bekannt, sind die Quellensteuern mit der Steuerbehörde
+am Sitz des Arbeitgebenden abzurechnen.
+4
+Die Abrechnungen der Quellensteuern haben bis spätestens Ende Juni
+des nächsten Jahres zu erfolgen.
+
+1) Eingefügt durch Verordnung vom 4. Juli 2007, in Kraft seit 1. Januar 2008
+
+(AGS 2007 S. 364).
+2) SR 831.101
+3) Eingefügt durch Verordnung vom 4. Juli 2007, in Kraft seit 1. Januar 2008
+
+(AGS 2007 S. 364).
+
+7
+
+651.711
+
+Verteilung der
+Quellensteuer
+
+Bezugsprovision
+
+V Quellensteuer
+
+§ 20e 1)
+In der jährlichen Schlussabrechnung sind die mit dem vereinfachten
+Abrechnungsverfahren erhobenen Quellensteuern auf Bund sowie gestützt
+auf das Verhältnis der Steuerfüsse auf Kanton, Einwohner- und Kirchgemeinden zu verteilen.
+2
+Auf den Anteilen der Kirchgemeinden ist ein Abzug für Verwaltungskosten von 5 % vorzunehmen.
+1
+
+§ 20f 2)
+Den AHV-Ausgleichskassen wird eine Bezugsprovision von 10 % der
+abgelieferten Quellensteuern gewährt.
 
 D. Schluss- und Übergangsbestimmungen
 
@@ -319,11 +427,17 @@ Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt
 am 1. Januar 2001 in Kraft.
 2
 Mit dem Inkrafttreten dieser Verordnung ist die Verordnung über die
-Quellensteuer vom 2. November 1994 1) aufgehoben.
+Quellensteuer vom 2. November 1994 3) aufgehoben.
 
-1) AGS Bd. 14 S. 669; 1996 S. 366; 1998 S. 362 (SAR 651.711)
+1) Eingefügt durch Verordnung vom 4. Juli 2007, in Kraft seit 1. Januar 2008
 
-6
+(AGS 2007 S. 364).
+2) Eingefügt durch Verordnung vom 4. Juli 2007, in Kraft seit 1. Januar 2008
+
+(AGS 2007 S. 364).
+3) AGS Bd. 14 S. 669; 1996 S. 366; 1998 S. 362 (SAR 651.711)
+
+8
 
 651.711
 
@@ -354,12 +468,11 @@ Vorsorgeeinrichtungen
 Fr. 1'000.– im Kalenderjahr
 
 Anhang 2 und 3 1)
-Die beiden Anhänge werden durch Verweisung publiziert. Sie können
-beim Kantonalen Steueramt, Sektion Spezialsteuern, Quellensteuern, und
-bei der Staatskanzlei eingesehen und bezogen werden.
+Die beiden geänderten Anhänge werden durch Verweisung publiziert. Sie
+können beim Kantonalen Steueramt, Sektion Spezialsteuern, Quellensteuern, und bei der Staatskanzlei eingesehen und bezogen werden.
 
-1) Fassung gemäss Verordnung vom 8. November 2006, in Kraft seit 1. Januar
+1) Fassung gemäss Verordnung vom 24. Oktober 2007, in Kraft seit 1. Januar 2008
 
-2007 (AGS 2006 S. 373).
+(AGS 2007 S. 383).
 
-7
+9
