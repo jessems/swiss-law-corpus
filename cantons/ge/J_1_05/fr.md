@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 05"
 title: "Loi sur l'inspection et les relations du travail"
 lang: "fr"
-version: "2007-01-27"
-source: "https://www.lexfind.ch/tolv/175292/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/175293/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31408"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ décrète ce qui suit :
 
 Chapitre I Dispositions générales
 Art. 1 But et champ d'application
-1 La présente loi définit le rôle du département de la solidarité et de l’emploi (1) (ci-après : le département) dans les domaines suivants :
+1 La présente loi définit le rôle du département de la solidarité et de l'emploi (1) (ci-après : le département) dans les domaines suivants :
 a) la prévention des risques professionnels et la promotion de la santé et de la sécurité au travail;
 b) la protection de l'environnement en relation avec l'activité des entreprises en matière de contrôle des émissions gazeuses et sonores de leurs installations, la gestion des
 risques industriels, ainsi que l'utilisation des organismes en milieu confiné;
@@ -125,8 +125,31 @@ Art. 12 Protection des jeunes travailleurs
 1 Les jeunes travailleurs font l'objet d'une protection accrue.
 2 L'occupation des jeunes gens de moins de 15 ans est en principe interdite. L'office est compétent pour délivrer une autorisation si une des exceptions prévues par le droit fédéral est
 réalisée.
-3 Les dispositions de la loi sur l'orientation, la formation professionnelle et le travail des jeunes gens, du 21 juin 1985, sont également applicables aux jeunes gens occupés dans les
-entreprises soumises à la loi sur le travail.
+Art. 12A(3) Jeunes gens libérés de la scolarité obligatoire
+1 L'office accorde un permis au jeune homme ou à la jeune fille autorisé à prendre un emploi en application de l'article 11, alinéas 2 et 3, de la loi sur l'instruction publique, du 6
+novembre 1940.
+2 Le permis est délivré sur préavis de l'autorité scolaire et des services intéressés de l'office de la jeunesse à la suite d'une visite médicale.
+3 Le permis peut être retiré en tout temps si l'intérêt du jeune homme ou de la jeune fille l'exige et si son emploi est préjudiciable à sa santé physique ou morale ou à son travail scolaire.
+Art. 12B(3) Contrôle des conditions de travail des jeunes gens
+L'office prend les dispositions tendant à :
+a) assurer aux jeunes gens des mesures de protection à l'engagement;
+b) s'assurer de l'application des dispositions fédérales de protection des travailleurs et travailleuses, applicables aux jeunes gens;
+c) contrôler les conditions de travail des jeunes gens non soumis aux dispositions fédérales précitées.
+Art. 12C(3) Engagement et retrait du droit d'occuper des jeunes gens
+1 Au moment de l'engagement du jeune travailleur ou de la jeune travailleuse, l'employeur ou l'employeuse doit :
+a) se faire remettre l'attestation d'âge certifiant que le jeune travailleur ou la jeune travailleuse est libéré de la scolarité obligatoire au sens de la loi sur l'instruction publique, du 6
+novembre 1940;
+b) exiger le certificat médical prévu à l'article 18 de la loi sur la formation professionnelle, du 15 juin 2007;
+c) s'il s'agit d'une personne ressortissante d'un pays étranger, s'assurer et, le cas échéant, faire le nécessaire pour que les conditions particulières soient remplies.
+2 L'office peut retirer à l'employeur ou à l'employeuse le droit d'engager ou d'occuper des jeunes travailleurs ou jeunes travailleuses dans la mesure où il ou elle contrevient à ses
+obligations légales.
+Art. 12D(3) Contrôle des conditions de travail des personnes en formation
+1 L'office s'assure, en collaboration avec l'office pour l'orientation, la formation professionnelle et continue, des conditions de travail des personnes en formation soumises à la loi sur la
+formation professionnelle, du 15 juin 2007.
+2 Le jour de l'enseignement professionnel, la personne en formation ne doit pas avoir été occupée par l'entreprise formatrice avant 8 heures et doit avoir bénéficié d'un repos de 12
+heures consécutives.
+3 Si l'enseignement professionnel ou les examens ont lieu en dehors de l'horaire normal de la personne en formation, l'entreprise formatrice doit accorder à la personne en formation un
+congé équivalent sans retenue de salaire, ni compensation des heures manquées.
 
 Section 5 Autres compétences de l'office
 Art. 13 Travail à domicile
@@ -158,6 +181,7 @@ technique permet d'appliquer et qui sont adaptées aux conditions d'exploitation
 article.
 6 L'office ordonne toute mesure provisionnelle ou d'exécution nécessaire. Il recourt en cas de nécessité à des tiers ou à des mesures d'exécution forcée conformément au chapitre VI
 de la présente loi.
+
 7 La procédure est réglée par le Conseil d'Etat, qui veille en particulier à la coordination des actions des différentes autorités compétentes en matière de protection de l'environnement.
 
 Chapitre IV Relations du travail
@@ -182,7 +206,6 @@ d) d'assurer la coordination et l'échange régulier des différentes sources d'
 e) d'assister le conseil de surveillance dans l'élaboration des propositions d'adoption, de modification ou d'abrogation de contrats-type de travail comprenant des salaires
 minimaux obligatoires, conformément à l'article 34 de la présente loi.
 Art. 20 Sous-enchère salariale
-
 1 Dans le cadre des mesures d'accompagnement décrétées par la loi fédérale sur les travailleurs détachés et conformément à l'article 19, alinéa 4, lettre c, l'observatoire est en
 particulier chargé de recueillir les éléments permettant au conseil de surveillance de détecter l'existence, au sein d'une branche économique ou d'une profession, d'une sous-enchère
 salariale abusive et répétée, au sens de l'article 360a du code des obligations.
@@ -242,6 +265,7 @@ fédérale permettant d'étendre le champ d'application de la convention collect
 3 L'office peut être désigné en qualité d'organe de contrôle spécial.
 Art. 31 Obligation d'informer
 1 Les associations contractantes ou les commissions paritaires sont tenues d'adresser à l'office, dans les quinze jours qui suivent leur signature, toutes les conventions collectives de
+
 travail applicables à Genève, sous peine des sanctions prévues à l'article 46 de la présente loi.
 2 Il en va de même des accords complémentaires ou des modifications de ces conventions collectives.
 Art. 32 Information et documentation
@@ -265,7 +289,6 @@ Art. 35 Autorité compétente
 1 L'office est l'autorité compétente au sens de l'article 7, alinéa 1, lettre d, de la loi sur les travailleurs détachés.
 2 L'office veille à la coordination des activités de contrôle menées par les différents organes compétents, notamment les commissions paritaires et leur donne les instructions prévues
 par l'article 14 de la loi sur les travailleurs détachés.
-
 3 Le prononcé des sanctions et mesures administratives prévues par l'article 9 de la loi sur les travailleurs détachés est du ressort de l'office.
 Art. 36 Obligation d'annonce
 1 L'annonce des travailleurs détachés doit être effectuée auprès de l'office.
@@ -326,6 +349,7 @@ n'applique pas ces mesures, celles-ci sont appliquées d'office et à ses frais.
 5 L'office est habilité à requérir l'intervention de la gendarmerie pour la mise en œuvre d'un moyen de contrainte ou dans les cas de force majeure.
 Art. 45 Non-respect des usages
 1 Lorsqu'une entreprise visée par l'article 25 de la présente loi ne respecte pas les usages, l'office rend une décision de refus de délivrance de l'attestation prévue par ledit article. Il en
+
 va de même lorsque l'entreprise conteste les usages que l'office entend lui appliquer.
 2 De plus, selon la fréquence et la gravité de la violation des usages, l'office peut refuser la délivrance de toute nouvelle attestation pour une durée de trois mois à cinq ans.
 3 L'office peut également porter ces mesures à la connaissance du maître de l'ouvrage, des collectivités publiques intéressées et du conseil de surveillance.
@@ -342,10 +366,10 @@ Art. 48(2) Contraventions au droit fédéral
 1 Le département prononce les amendes prévues par :
 a) l'article 61, alinéa 2, de la loi fédérale sur le travail;
 b) l'article 61 de la loi fédérale sur la protection de l'environnement, sous réserve des compétences dévolues par la loi à une autre autorité cantonale;
-c) l'article 13 de la loi fédérale sur la sécurité d’installations et d’appareils techniques;
+c) l'article 13 de la loi fédérale sur la sécurité d'installations et d'appareils techniques;
 d) l'article 12, alinéa 1, de la loi fédérale sur les travailleurs détachés;
 e) l'article 292 du code pénal suisse, pour les décisions que le département a assorties de la menace des peines prévues par cet article.
-2 Le département peut déléguer ces compétences à l’office.
+2 Le département peut déléguer ces compétences à l'office.
 3 Les articles 212 à 216 du code de procédure pénale s'appliquent.
 
 Chapitre VII Dispositions finales et transitoires
@@ -388,9 +412,11 @@ vigueur
 
 30.05.2006
 17.11.2006
+15.06.2007
 
 30.05.2006
 27.01.2007
+01.01.2008
 
 (a) Modification à la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999 (b) Modification à la loi sur le service de l’emploi et la location de
 services,
@@ -398,3 +424,4 @@ du 18 septembre 1992
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1)
 2. n.t. : 46, 48
+3. n. : 12A, 12B, 12C, 12D; a. : 12/3
