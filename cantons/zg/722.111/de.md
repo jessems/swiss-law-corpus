@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "722.111"
 title: "Vollziehungsverordnung zum Gesetz über die Gebäudeversicherung"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/110269/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/110272/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20626"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ GS 21, 393
 BGS 722.11
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 722.111
 §2
@@ -132,7 +132,7 @@ Siehe R vom 16. Sept. 1980 betr. Ermittlung der Versicherungswerte und Schadenab
 2)
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 722.111
 III. Finanzierung
@@ -145,39 +145,39 @@ Franken aufgerundete Versicherungswert.
 Für die Berechnung der Bauversicherungsprämie wird auf den bei Bauvollendung ermittelten Versicherungswert abgestellt. Liegt jedoch die vom
 Gebäudeeigentümer beantragte Deckungssumme unter diesem Wert, so wird
 für die Berechnung der Prämie auf die beantragte Deckungssumme abgestellt.
-§8
+3
+Die eidgenössische Stempelabgabe auf Versicherungsprämien ist in der
+Grundprämie, der Bauversicherungsprämie und in der Prämie für die Zusatzversicherung nicht enthalten und wird separat ausgewiesen und in Rechnung
+gestellt.1)
+§ 81)
 Grundprämie
 1
 Die einheitliche Grundprämie beträgt 0,55 Promille des jeweiligen auf
-tausend Franken aufgerundeten Versicherungswertes, im Minimum jedoch
-Fr. 10.–. Der Prämienbetrag wird nach kaufmännischen Grundsätzen auf den
-nächsten Franken auf- oder abgerundet.1)
+tausend Franken aufgerundeten Versicherungswertes, im Minimum jedoch 10
+Franken. Der Prämienbetrag wird auf 5 Rappen auf- oder abgerundet.
 2
-15 Rappen der Grundprämie der Gebäudeversicherung sind für die
-Schadensverhütung und -bekämpfung bestimmt.2)
-§9
+11 Rappen der Grundprämie der Gebäudeversicherung sind für die
+Schadensverhütung und -bekämpfung bestimmt.
+§ 91)
 Bauversicherungsprämie
 1
-Die Prämie für die Bauversicherung beträgt 50 Prozent der Grundprämie, im Minimum jedoch Fr. 10.–. Der Prämienbetrag wird nach kaufmännischen Grundsätzen auf den nächsten Franken auf- oder abgerundet.1)
+Die Prämie für die Bauversicherung beträgt 50 Prozent der Grundprämie, im Minimum jedoch 10 Franken. Der Prämienbetrag wird auf 5 Rappen
+auf- oder abgerundet.
 2
-Siebeneinhalb Rappen der Prämie für die Bauversicherung sind für die
-Schadensverhütung und -bekämpfung bestimmt.2)
-§ 10
-Prämie für Zusatzversicherung
+Fünfeinhalb Rappen der Prämie für die Bauversicherung sind für die
+Schadensverhütung und -bekämpfung bestimmt.
+§ 101)
+Prämie für die Zusatzversicherung
 1
 Die Prämie für die Zusatzversicherung gemäss § 4 Abs. 2 dieser Verordnung beträgt 0,55 Promille des jeweiligen auf tausend Franken aufgerundeten
-Zusatzversicherungswertes. Der Prämienbetrag wird nach kaufmännischen
-Grundsätzen auf den nächsten Franken auf- oder abgerundet.1)
+Zusatzversicherungswertes, im Minimum jedoch 10 Franken. Der Prämienbetrag wird auf 5 Rappen auf- oder abgerundet.
 2
-15 Rappen der Grundprämie der Gebäudeversicherung sind für die
-Schadensverhütung und -bekämpfung bestimmt.2)
+11 Rappen für die Prämie der Zusatzversicherung sind für die Schadensverhütung und -bekämpfung bestimmt.
 1)
-2)
 
 4
 
-Fassung gemäss Änderung vom 4. Nov. 2003 (GS 27, 853); in Kraft am 1. Jan. 2004.
-Fassung gemäss Änderung vom 30. Sept. 2003 (GS 27, 831); in Kraft am 1. Jan. 2004.
+Fassung gemäss Änderung vom 19. Sept. 2007 (GS 29, 339); in Kraft am 1. Jan. 2008.
 
 722.111
 § 11
@@ -217,7 +217,7 @@ selbst zu tragen.1)
 Fassung gemäss Änderung vom 22. Juni 2004 (GS 28, 117); in Kraft am 1. Jan. 2005.
 
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 722.111
 § 15
@@ -268,4 +268,4 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Januar 1980 in Kraft.
 
 7
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
