@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "807.110"
 title: "Strassenverordnung des Kantons Graubünden"
 lang: "de"
-version: "2006-03-01"
-source: "https://www.lexfind.ch/tolv/41747/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/41755/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7940"
 format: "pdf"
 ---
@@ -12,19 +12,24 @@ format: "pdf"
 807.110 Strassenverordnung des Kantons Graubünden (StrV)
 Von der Regierung erlassen am 20. Dezember 2005
 I.
-Art.
 
 Allgemeine Bestimmungen
+
+Art.
+
 1
 
 Nationalstrassen
 
-1 Vorbehältlich anderweitiger bundesrechtlicher Regelungen stehen die Nationalstrassen auf Kantonsgebiet im Eigentum
+1
 
-des Kantons.
-2 Der Vollzug der kantonalen Aufgaben gemäss Nationalstrassenrecht obliegt dem Departement. Dieses kann einzelne
+1 Die Nationalstassen auf Kantonsgebiet stehen im Eigentum des Bundes.
 
-Aufgaben an das Tiefbauamt delegieren.
+2
+
+2 Der Vollzug der Aufgaben gemäss Nationalstrassenrecht obliegt dem Departement. Dieses kann einzelne Aufgaben
+
+an das Tiefbauamt delegieren.
 3 Bei Nationalstrassenprojekten ist die Regierung für die kantonale Stellungnahme an den Bund zuständig. Das
 
 Departement führt vorgängig bei den betroffenen kantonalen Amtsstellen ein Mitberichtsverfahren durch.
@@ -164,7 +169,7 @@ Langsamverkehr
 Stellungnahme vorzulegen. Als erhebliche Eingriffe gelten die Aufhebung und Verlegung von Wegabschnitten sowie
 Bauten, Anlagen und Vorkehrungen, welche die Benützung dauernd beeinträchtigen.
 5 Bei erheblichen Eingriffen kann die Fachstelle der entscheidenden Behörde Auflagen und Bedingungen beantragen.
-6 Begründet ein erheblicher Eingriff in das Fuss- und Wanderwegnetz eine Ersatzpflicht 1 , ist in der Regel der
+6 Begründet ein erheblicher Eingriff in das Fuss- und Wanderwegnetz eine Ersatzpflicht 3 , ist in der Regel der
 
 Verursacher zum Ersatz verpflichtet.
 Art.
@@ -456,7 +461,9 @@ Entschädigung für wertvermehrende Aufwendungen leisten zu müssen.
 
 und ohne Anspruch auf Entschädigung zu entfernen oder zu versetzen, wenn strassenseits ein öffentliches Interesse
 dies verlangt.
-4 Mehrwert- und Beseitigungsreverse können im Grundbuch angemerkt werden.
+4
+
+Mehrwert- und Beseitigungsreverse können im Grundbuch angemerkt werden.
 
 V.
 Art.
@@ -476,7 +483,7 @@ Gemeinden übertragen.
 Strassenreklamen.
 4 Die Bewilligung von Betriebs- und Hotelwegweisern sowie von touristischen Signalisationen fällt in die Zuständigkeit
 
-der Kantonspolizei 2 .
+der Kantonspolizei 4 .
 Art.
 
 25
@@ -494,7 +501,7 @@ Ablehnungsgründe
 1 Unzulässig sind Strassenreklamen, welche die Verkehrssicherheit beeinträchtigen, mit Signalen oder Markierungen
 
 verwechselt werden oder durch ihre Ausgestaltung deren Wirkung herabsetzen könnten.
-2 In Ergänzung zum Bundesrecht 3 nicht gestattet sind insbesondere:
+2 In Ergänzung zum Bundesrecht 5 nicht gestattet sind insbesondere:
 
 a)
 
@@ -785,9 +792,8 @@ Finanzkraftgruppe
 2 Für die Berechnung der Beiträge werden die Baukosten für die Planie, den Belag und die Berandungen sowie die
 
 Aufwendungen für die Projektierung und die Bauleitung berücksichtigt.
-3 Bei subventionierten Hauptstrassen haben die Gemeinden die nach Abzug der Bundesbeiträge oder anderer
+3 ... 6
 
-Zuwendungen verbleibenden Kosten zu übernehmen, höchstens jedoch im Umfang ihres Anteils gemäss Absatz 1.
 Art.
 
 36
@@ -799,8 +805,6 @@ a) für Strassenbeanspruchung
 
 a)
 
-pro m'
-
 pro Stück
 
 Fr.
@@ -809,43 +813,43 @@ Fr.
 
 Fr.
 
-– bis 30 cm Ø
+- bis 30 cm Ø
 
 300.–
 
 3.–
 
-– bis 50 cm Ø
+- bis 50 cm Ø
 
 500.–
 
 5.–
 
-– über 50 cm Ø
+- über 50 cm Ø
 
 800.–
 
 10.–
 
-– bis 50 cm Ø
+- bis 50 cm Ø
 
 250.–
 
 2.50
 
-– über 50 cm Ø
+- über 50 cm Ø
 
 400.–
 
 5.–
 
-– bis 4 Rohre
+- bis 4 Rohre
 
 500.–
 
 5.–
 
-– über 4 Rohre
+- über 4 Rohre
 
 800.–
 
@@ -860,10 +864,9 @@ Unterirdische Leitungen
 
 b)
 
-Grundgebühr
+Grundgebühr pro m'
 
-Leitungen mit
-Strassenaufbruch
+Leitungen mit Strassenaufbruch
 
 durchgestossene Leitungen
 
@@ -878,13 +881,16 @@ Schächte und dergleichen
 Bodenanker und
 Betonvernagelungen
 
-Oberirdische elektrische Leitungen
-
 100.–
 500.–
 
 10.–
 
+300.–
+
+3.–
+
+Oberirdische elektrische Leitungen
 –
 
 Holzstangenleitungen
@@ -896,24 +902,21 @@ Gittermastenleitungen
 
 –
 
-300.–
-
-3.–
-
-– bis 25 kV
+- bis 25 kV
 
 400.–
 
 5.–
 
-– 25 kV bis 132 kV
+- 25 kV bis 132 kV
 
 500.–
 
 10.–
 
-Gittermastenleitungen, über
-132 kV
+Gittermastenleitungen, über 132
+kV
+
 600.–
 
 15.–
@@ -926,16 +929,16 @@ Holzstangen
 
 –
 
-Beton- und
-Metallrohrmasten
+Beton- und Metallrohrmasten
 
 500.–
+
+–
 
 Gittermasten
 
 800.–
 
-–
 c)
 
 Seilbahnen
@@ -954,30 +957,24 @@ Geleiseanlagen
 
 e)
 
-Einfriedungen auf dem
-Strassengrundstück
-
-300.–
+Einfriedungen auf dem Strassengrundstück 300.–
 
 30.–
 
-Gerüste
-
-100.–
-
 f)
 
+Gerüste
 –
+
 g)
 
+100.–
 Stützen oder Schwellen
 
-Unter- und Überführungen
-(Strassen, Geleise, Skipisten und
-dergleichen)
+Unter- und Überführungen (Strassen,
+Geleise, Skipisten und dergleichen)
 
 10.–
-
 500.–
 
 100.–
@@ -1038,7 +1035,8 @@ neue Bauten und Anlagen
 
 –
 
-Anpassung bestehender Bauten und Anlagen
+Anpassung bestehender Bauten
+und Anlagen
 
 200.– bis 1 000.–
 
@@ -1052,14 +1050,15 @@ Art.
 
 c) für gesteigerten Gemeingebrauch
 
-1 Für den Gemeingebrauch übersteigende Inanspruchnahmen von Kantonsstrassen werden folgende Gebühren
+1 Für den Gemeingebrauch übersteigende Inanspruchnahmen von Kanntonsstrassen werden folgende Gebühren
 
 erhoben:
+
 Fr.
 a)
 
-Benützung von Passstrassen mit Wintersperre
-
+Benützung von Passstrassen mit
+Wintersperre
 –
 
 Grundgebühr pro Tag
@@ -1068,8 +1067,9 @@ Grundgebühr pro Tag
 
 –
 
-Ansatz pro km und Tag während tatsächlicher
-Nutzung
+Ansatz pro km und Tag während
+tatsächlicher Nutzung
+
 100.– bis 200.–
 
 b)
@@ -1080,15 +1080,14 @@ Märkte und sportliche Veranstaltungen
 
 c)
 
-Leitungsanschlüsse an Strassenentwässerung
+Leitungsanschlüsse an
+Strassenentwässerung
 
 300.–
 
 d)
 
-Kabelrohranlagen ohne Strassenquerungen
-
-300.– bis 500.–
+Kabelrohranlagen ohne Strassenquerungen 300.– bis 500.–
 
 2 Für alle weiteren, den Gemeingebrauch übersteigenden Nutzungen von Kantonsstrassen sind kostendeckende
 
@@ -1150,25 +1149,25 @@ Aufhebung bisherigen Rechts
 Mit Erlass dieser Verordnung werden aufgehoben:
 a)
 
-die Ausführungsbestimmungen zum Strassengesetz vom 16. Dezember 1985 4 ;
+die Ausführungsbestimmungen zum Strassengesetz vom 16. Dezember 1985 7 ;
 
 b)
 
-die Gebührenordnung zum Strassengesetz vom 23. Dezember 1985 5 ;
+die Gebührenordnung zum Strassengesetz vom 23. Dezember 1985 8 ;
 
 c)
 
 der Regierungsbeschluss vom 29. November 1999 über die Offenhaltung der Kantonsstrassen für den
-Motorfahrzeugverkehr im Winter 6 ;
+Motorfahrzeugverkehr im Winter 9 ;
 
 d)
 
-die Verordnung über die Strassenreklamen vom 5. Mai 1980 7 ;
+die Verordnung über die Strassenreklamen vom 5. Mai 1980 10 ;
 
 e)
 
 die Richtlinien der Regierung vom 24. September 1990 zur vorläufigen Regelung der Einführung des
-Bundesgesetzes über Fuss- und Wanderwege im Kanton Graubünden 8 .
+Bundesgesetzes über Fuss- und Wanderwege im Kanton Graubünden 11 .
 
 Art.
 
@@ -1176,48 +1175,60 @@ Art.
 
 In-Kraft-Treten
 
-1 Diese Verordnung tritt mit dem Strassengesetz des Kantons Graubünden 9 in Kraft.
-2 Davon ausgenommen sind die Artikel 26, 28 und 29, welche am 1. März 2006 in Kraft treten 10 .
+1 Diese Verordnung tritt mit dem Strassengesetz des Kantons Graubünden 12 in Kraft.
+2 Davon ausgenommen sind die Artikel 26, 28 und 29, welche am 1. März 2006 in Kraft treten 13 .
 
 Endnoten
 1
 
-Art. 7 Bundesgesetz über Fuss- und Wanderwege, SR 704
+Fassung gemäss RB vom 27. November 2007; tritt am 1. Januar 2008 in Kraft.
 
 2
+
+Fassung gemäss RB vom 27. November 2007; tritt am 1. Januar 2008 in Kraft.
+
+3
+
+Art. 7 Bundesgesetz über Fuss- und Wanderwege, SR 704
+
+4
 
 Art. 6 Abs. 1 Vollziehungsverordnung zur grossrätlichen Ausführungsverordnung zum Bundesgesetz über den
 Strassenverkehr, BR 870.110
 
-3
+5
 
 SR 741.21
 
-4
-
-AGS 1985, 1465 und Änderungen gemäss Register Amtliche Gesetzessammlung
-
-5
-
-AGS 1985, 1470 und AGS 1998, 4294
-
 6
 
-AGS 1999, 4552
+Aufgehoben gemäss RB vom 27. November 2007; tritt am 1. Januar 2008 in Kraft.
 
 7
 
-AGS 1980, 669, AGS 1996, 3750 und AGS 1998, 4295
+AGS 1985, 1465 und Änderungen gemäss Register Amtliche Gesetzessammlung
 
 8
 
-AGS 1990, 2386
+AGS 1985, 1470 und AGS 1998, 4294
 
 9
 
-1. Januar 2006
+AGS 1999, 4552
 
 10
+
+AGS 1980, 669, AGS 1996, 3750 und AGS 1998, 4295
+
+11
+
+AGS 1990, 2386
+
+12
+
+1. Januar 2006
+
+13
 
 Diese Bestimmungen treten gleichzeitig mit den am 17. August 2005 geänderten Vorschriften der
 Signalisationsverordnung (SR 741.21) in Kraft.
