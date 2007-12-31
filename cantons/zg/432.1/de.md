@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "432.1"
 title: "Gesetz über den Natur- und Landschaftsschutz"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/103829/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/103833/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19978"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ BGS 111.1
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 432.1
 3
@@ -52,6 +52,7 @@ Naturobjekte sind ästhetisch, erdgeschichtlich oder naturkundlich bedeutsame Ob
 Ökologische Ausgleichsflächen sind Landschaftsteile, die zur Vernetzung der Biotope und zur Aufwertung intensiv genutzter Gebiete im Sinne des Naturschutzes gesichert oder allenfalls neu geschaffen werden.
 5
 Artenschutz bedeutet Schutz einzelner Tier- oder Pflanzenarten. Schutzwürdig sind insbesondere Arten, die gefährdet oder selten sind oder deren Bestand ohne Schutzmassnahmen nicht gewährleistet ist.
+
 §3
 Zuständigkeiten
 a) Kantonsbehörden
@@ -71,29 +72,28 @@ Bedeutung;
 f) legt die Nutzung und Pflege der in den Schutzplänen enthaltenen Gebiete
 auf dem Verordnungsweg fest;
 g) erlässt Richtlinien für die Abgeltung von Pflegeleistungen und Nutzungseinschränkungen in Natur- und Landschaftsschutzgebieten, bei Naturobjekten und bei ökologischen Ausgleichsmassnahmen (Abgeltungsrichtlinien).
+h) ist zuständig für den Abschluss von Programmvereinbarungen im Sinne
+des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli 1966.1)
 3
 Im Übrigen sind vollziehende Behörden
 a) die Baudirektion mit dem Amt für Raumplanung als Fachstelle im Sinne
 des Bundesrechts;
-b) die Direktion des Innern1) für im Wald gelegene Schutzzonen und den
-Artenschutz nach Jagdgesetz2), wobei sie in wichtigen Fällen die Baudirektion zur Mitwirkung einlädt.
 1)
-2)
 
 2
 
-Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
-Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz) vom 25. Okt. 1990
-(GS 23, 813).
+Fassung gemäss Änderung vom 5. Juli 2007 (GS 29, 332); in Kraft am 1. Jan. 2008.
 
 432.1
+b) die Direktion des Innern1) für im Wald gelegene Schutzzonen und den
+Artenschutz nach Jagdgesetz2), wobei sie in wichtigen Fällen die Baudirektion zur Mitwirkung einlädt.
 §4
 b) Gemeindebehörden
 1
 Die Einwohnergemeinden können für Naturschutzgebiete, Landschaftsschutzzonen und Naturobjekte von lokaler Bedeutung sowie für den ökologischen Ausgleich innerhalb des Siedlungsgebietes Schutzmassnahmen im Sinne dieses Gesetzes treffen.
 2
 In diesen Fällen ist statt der im Gesetz genannten Kantonsbehörden die
-Gemeindebehörde zuständig. Die Direktion des Innern1) ist jedoch vollziehende Behörde für Schutzmassnahmen in Waldflächen.
+Gemeindebehörde zuständig. Die Direktion des Innern3) ist jedoch vollziehende Behörde für Schutzmassnahmen in Waldflächen.
 3
 Die Abgeltungsrichtlinien gelten auch für die Massnahmen der Gemeinden.
 2. Abschnitt
@@ -115,18 +115,22 @@ Eigenart.
 3
 Die Zone B schützt die Zone A vor schädigenden Einflüssen und bildet
 den Übergang zur umgebenden Landschaft.
+Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
+Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz) vom 25. Okt. 1990
+(GS 23, 813).
+3)
+Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
+1)
+2)
+
+3
+2. A. – 1. 1. 2008 – 3
+
+432.1
 §7
 Schutz- und Unterhaltsmassnahmen in der Zone A
 1
 In der Zone A ist alles untersagt, was den besonderen Charakter des Gebietes beeinträchtigen oder Pflanzen und Tiere gefährden könnte. Insbesondere untersagt sind: das Pflücken, Ausgraben und Vernichten von Pflanzen,
-1)
-
-Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
-
-3
-2. A. – 1. 1. 2007 – 0
-
-432.1
 das Einfangen und Stören von Tieren, das Errichten von Bauten und Anlagen
 jeder Art; ferner Ablagerungen, Abgrabungen und Materialentnahmen jeder
 Art, Entwässerungen, Acker- und Gartenbau, Düngung und chemische
@@ -136,7 +140,6 @@ jeder Art, insbesondere von Anlagen der Wasserversorgung und Wasserkraftnutzung,
 2
 Erfasst die Zone A Waldareal, wird dieses entweder als Waldreservat
 ausgeschieden oder dem Naturschutzziel entsprechend bewirtschaftet.
-
 §8
 Schutz- und Unterhaltsmassnahmen in der Zone B
 1
@@ -153,7 +156,6 @@ Landschaftsschutzzonen
 Schutzpläne und Bestimmungen für die Landschaftsschutzzonen werden
 einzeln erlassen. Die land- und forstwirtschaftliche Nutzung des Bodens
 bleibt in Berücksichtigung des Schutzziels grundsätzlich gewährleistet.
-
 § 10
 Ufervegetation und Ufergehölze
 1
@@ -161,7 +163,6 @@ Ufervegetation und Ufergehölze sind bundesrechtlich geschützt.
 2
 Soweit es die Verhältnisse erlauben, fördert die zuständige Direktion die
 Neuanlage von Ufervegetation und Ufergehölzen oder schafft Voraussetzungen für deren Gedeihen.
-
 1)
 
 4
@@ -205,7 +206,7 @@ SR 451.1
 SR 922.0
 
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 432.1
 2
@@ -215,6 +216,7 @@ mit Grundeigentümern und Bewirtschaftern oder für Verfügungen.
 3
 Die zuständige Direktion ist nach Anhörung der Grundeigentümer, der
 Bewirtschafter und der Einwohnergemeinde berechtigt, die Naturschutzgebiete zu markieren und einzuzäunen sowie für Unberechtigte ein Betretungsverbot zu erlassen.
+
 § 15
 Vorsorglicher Schutz, Aufsicht
 1
@@ -223,8 +225,7 @@ von Naturschutzgebieten und Landschaftsschutzzonen sowie von geschützten
 Arten und Naturobjekten.
 2
 Die zuständige Direktion beaufsichtigt die Schutzzonen und überwacht
-in Zusammenarbeit mit der Kantonspolizei und den Gemeindebehörden die
-Einhaltung der Schutz- und Pflegemassnahmen.
+in Zusammenarbeit mit der Polizei und den Gemeindebehörden die Einhaltung der Schutz- und Pflegemassnahmen.1)
 
 § 16
 Ausnahmen
@@ -242,14 +243,19 @@ bewilligen.
 2
 Die jährlich wiederkehrenden Aufwendungen für Massnahmen nach
 diesem Gesetz sind der Laufenden Rechnung zu belasten.
+
+1)
+
+6
+
+Fassung gemäss § 28 Ziff. 9 PolOrgG vom 26. Nov. 2006 (GS 29, 33); in Kraft am 1. Jan. 2008.
+
+432.1
 § 18
 Abgeltung von Aufwendungen
 1
 Der Grundeigentümer oder Bewirtschafter hat Anspruch auf angemessene Abgeltung, wenn er mit Rücksicht auf eine Schutzzone, ein Naturobjekt
-oder im Interesse von Massnahmen des ökologischen Ausgleichs die bisheri6
-
-432.1
-ge Nutzung einschränkt oder eine Leistung ohne entsprechenden wirtschaftlichen Ertrag erbringt. Die finanziellen Leistungen sind wenn möglich zwischen Gemeinwesen, Grundeigentümer und Bewirtschafter vertraglich, sonst
+oder im Interesse von Massnahmen des ökologischen Ausgleichs die bisherige Nutzung einschränkt oder eine Leistung ohne entsprechenden wirtschaftlichen Ertrag erbringt. Die finanziellen Leistungen sind wenn möglich zwischen Gemeinwesen, Grundeigentümer und Bewirtschafter vertraglich, sonst
 vom Gemeinwesen mittels Verfügung zu regeln.
 2
 Der Regierungsrat kann Beiträge an die ausgewiesenen Aufwendungen
@@ -278,18 +284,18 @@ Der Kanton und die Einwohnergemeinden informieren die Bevölkerung
 2
 In die Inventare der Biotope und Landschaften von nationaler Bedeutung
 kann beim Amt für Raumplanung Einblick genommen werden.
-§ 21
-Planauflage
-1
-Die Pläne über die Schutzzonen und die Pläne für Massnahmen des ökologischen Ausgleichs sind auf der Gemeindekanzlei öffentlich aufzulegen.
 1)
 
 BGS 721.11 (Fassung gemäss § 75 Bst. c PBG)
 
 7
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 432.1
+§ 21
+Planauflage
+1
+Die Pläne über die Schutzzonen und die Pläne für Massnahmen des ökologischen Ausgleichs sind auf der Gemeindekanzlei öffentlich aufzulegen.
 2
 Die Auflagefrist beträgt 30 Tage. Die Auflage ist im Amtsblatt zweimal
 zu publizieren. Die Betroffenen sind soweit möglich direkt zu benachrichtigen. Für die Gewährleistung des rechtlichen Gehörs ist die Amtsblattpublikation massgebend.
@@ -307,62 +313,59 @@ Einspracheverfahren
 1
 Wer von den beabsichtigten Schutzmassnahmen betroffen ist und ein
 schutzwürdiges Interesse an deren Unterlassung oder Änderung hat oder wer
-letztinstanzlich die Beschwerde an den Bundesrat oder die Verwaltungsgerichtsbeschwerde an das Bundesgericht ergreifen kann, ist zur Einsprache berechtigt. Die Einsprache muss innert der Auflagefrist beim Regierungsrat
-eingereicht werden und hat einen Antrag und eine Begründung zu enthalten.
+letztinstanzlich die Beschwerde an den Bundesrat oder die Verwaltungsgerichtsbeschwerde an das Bundesgericht ergreifen kann, ist zur Einsprache berechtigt. Die Einsprache muss innert der Auflagefrist beim Regierungsrat eingereicht werden und hat einen Antrag und eine Begründung zu enthalten.
 2
 Den Einsprachen kommt keine aufschiebende Wirkung zu.
 3
 Die vorstehenden Bestimmungen über das Verfahren gelten sinngemäss
 auch für den Erlass eines Schutzplanes durch die Einwohnergemeinde.
+
 § 24
 Rechtsschutz
 Ein nach diesem Gesetz getroffener behördlicher Entscheid kann von den
 Parteien gemäss Verwaltungsrechtspflegegesetz1) weitergezogen werden.
-5. Abschnitt
-Straf- und Schlussbestimmungen
-§ 25
-Strafbestimmungen
-1
-Wer diesem Gesetz zuwiderhandelt oder gegen kantonale Schutzbestimmungen für Pflanzen und Tiere verstösst, wird gemäss § 8 des Polizeistrafgesetzes2) bestraft. Die Bestrafung gemäss den Bestimmungen des Bundesrechts
-bleibt vorbehalten.
+
 1)
 
 8
 
 BGS 162.1
 
-2)
-
-BGS 311.1
-
 432.1
+5. Abschnitt
+Straf- und Schlussbestimmungen
+§ 25
+Strafbestimmungen
+1
+Wer diesem Gesetz zuwiderhandelt oder gegen kantonale Schutzbestimmungen für Pflanzen und Tiere verstösst, wird gemäss § 8 des Polizeistrafgesetzes1) bestraft. Die Bestrafung gemäss den Bestimmungen des Bundesrechts
+bleibt vorbehalten.
 2
 Wer ein aufgrund des Gesetzes geschütztes Objekt schädigt, kann verpflichtet werden, die widerrechtlich getroffenen Massnahmen auf eigene
 Kosten rückgängig zu machen oder die Wiederherstellungskosten zu übernehmen.
-
 § 26
-Änderung bisherigen Rechts1)
+Änderung bisherigen Rechts2)
 Folgende Erlasse werden geändert:
-Ziffer 1
 § 27
 Aufgehobene Erlasse
 Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes werden aufgehoben:
-a) das Gesetz über die Erhaltung und Pflege von Naturschutzgebieten (Naturschutzgesetz) vom 2. September 19822) mit Änderung vom 15. Dezember 19882);
-b) § 38bis des Baugesetzes für den Kanton Zug vom 18. Mai 19673);
+a) das Gesetz über die Erhaltung und Pflege von Naturschutzgebieten (Naturschutzgesetz) vom 2. September 19823) mit Änderung vom 15. Dezember 19883);
+b) § 38bis des Baugesetzes für den Kanton Zug vom 18. Mai 19674);
 c) § 28 Abs. 2 des Gesetzes über die Fischerei im Kanton Zug vom 25. Mai
-19614);
+19615);
 § 28
 Inkrafttreten
 Das Gesetz tritt unter Vorbehalt des Referendums gemäss § 34 der Kantonsverfassung auf den 1. Januar 1994 in Kraft.
 
+BGS 311.1
 Die Änderungen sind in den entsprechenden Erlassen eingebaut und werden nicht abgedruckt.
-GS 22, 329; GS 23, 267
 3)
-GS 19, 349
+GS 22, 329; GS 23, 267
 4)
+GS 19, 349
+5)
 GS 18, 223
 1)
 2)
 
 9
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
