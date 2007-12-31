@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/397"
 title: "Ordinanza della Commissione federale delle case da gioco del 12 giugno 2007 sugli obblighi di diligenza delle case da gioco relativi alla lotta contro il riciclaggio di denaro (Ordinanza della CFCG sulla lotta contro il riciclaggio di denaro, ORD-CFCG)"
 short: "ORD-CFCG"
 lang: "it"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/397/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-397-20070701-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/397/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-397-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
