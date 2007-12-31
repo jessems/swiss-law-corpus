@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "213.550"
 title: "Verordnung über die kantonale Lehrerversicherungskasse"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/80057/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/80058/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16167"
 format: "pdf"
 ---
@@ -61,66 +61,66 @@ c) weiteres in Schule und Erziehung tätiges Personal der Träger öffentlicher
 Schulen sowie der in lit. a dieser Bestimmung genannten gemeinnützigen
 Institutionen.
 c) Lehrer der Privatschulen
-Art. 4.
-1 Das Erziehungsdepartement kann den Beitritt zur Versicherungskasse für
-Lehrer von Privatschulen, die der regelmässigen Aufsicht des
-Bezirksschulrates unterstehen, durch Vertrag regeln.
+Art. 4.7
+1 Das Bildungsdepartement kann den Beitritt zur Versicherungskasse für
+Lehrer von Privatschulen, die der regelmässigen Aufsicht der regionalen
+Schulaufsicht unterstehen, durch Vertrag regeln.
 2 Als Mitglieder werden Lehrer aufgenommen, die in einem festen,
 hauptberuflichen Arbeitsverhältnis zur Privatschule stehen und ihre Tätigkeit
 im Kanton St.Gallen ausüben.
 Versicherungsarten
 Art. 5.
+
 1 Die Versicherung gliedert sich in:
 
 a) Rentenversicherung;
-abis)7 Risikoversicherung;
+abis)8 Risikoversicherung;
 b) Sparversicherung.
 
 Zuteilung
 a) Rentenversicherung
-Art. 6.8
+Art. 6.9
 1 Der Rentenversicherung wird zugeteilt, wer:
 a) im laufenden Jahr wenigstens das 25. Altersjahr vollendet;
 b) einen Beschäftigungsgrad von wenigstens 50 Prozent aufweist;
 c) ein auf Dauer ausgerichtetes Dienstverhältnis mit gleichmässiger
 Besoldung aufweist.
 abis) Risikoversicherung
-Art. 6bis. 9
+Art. 6bis. 10
 1 Der Risikoversicherung wird zugeteilt, wer im laufenden Jahr wenigstens
 das 18. und höchstens das 24. Altersjahr vollendet.
 b) Sparversicherung
-Art. 7.10
-1 Der Sparversicherung wird zugeteilt, wer weder der Rentenversicherung
+Art. 7.11
+1
+Der Sparversicherung wird zugeteilt, wer weder der Rentenversicherung
 noch der Risikoversicherung zugeteilt ist.
 Aufnahmeverfahren
 Art. 8.
 1
 Die Kassenverwaltung entscheidet über die Aufnahme in die
 Versicherungskasse und die Zuteilung.
-2
-Die Arbeitgeber melden der Kassenverwaltung die zu versichernden
+2 Die Arbeitgeber melden der Kassenverwaltung die zu versichernden
 Personen.
-3 Die Kassenverwaltung regelt die ärztliche Untersuchung beim Eintritt in die
-Kasse. 11
+3
+Die Kassenverwaltung regelt die ärztliche Untersuchung beim Eintritt in die
+Kasse. 12
 Versicherungsereignisse
 Art. 9.
 1
 Die Arbeitgeber melden der Kassenverwaltung die Versicherungsereignisse.
-2
-Die Kassenverwaltung trifft die zur Abklärung erforderlichen Massnahmen.
+2 Die Kassenverwaltung trifft die zur Abklärung erforderlichen Massnahmen.
 Auskunfts- und Meldepflichten
 Art. 10.
-1
-Versicherte und Rentenbezüger sowie ihre anspruchsberechtigten
+1 Versicherte und Rentenbezüger sowie ihre anspruchsberechtigten
 Angehörigen sind der Kassenverwaltung und dem Vertrauensarzt gegenüber
 zu den Auskünften verpflichtet, die für die Versicherung von Bedeutung sind.
-2 Versicherte und Rentenbezüger haften für Nachteile, die der
+2
+Versicherte und Rentenbezüger haften für Nachteile, die der
 Versicherungskasse aus unrichtigen, unvollständigen oder ungenauen
 Angaben oder aus verspäteten Meldungen erwachsen.
 Versicherte Besoldung
-Art. 11. 12
-1
-Als versichert gilt:
+Art. 11. 13
+1 Als versichert gilt:
 a) für den Lehrer der öffentlichen Volksschule:
 1. ab 28 Wochenlektionen 100 Prozent des aktuellen Gehaltes, vermindert
 um den Koordinationsabzug;
@@ -139,11 +139,11 @@ Koordinationsabzug.
 Als Wochenlektionen gelten die wöchentlichen Unterrichtslektionen nach
 Art. 77 Abs. 1 lit. a zuzüglich die auf wöchentliche Lektionen
 umgerechnete Präsenz nach Art. 77 Abs. 2 des Volksschulgesetzes vom
-13. Januar 198313;
+13. Januar 198314;
 b) für die Kindergärtnerin der öffentlichen Volksschule:
 1. ab 23 Wochenlektionen 100 Prozent des aktuellen Gehaltes, vermindert
-um den Koordinationsabzug;
 
+um den Koordinationsabzug;
 2. ab 20 Wochenlektionen 90 Prozent des aktuellen Gehaltes, vermindert um
 den Koordinationsabzug;
 3. ab 17 Wochenlektionen 75 Prozent des aktuellen Gehaltes, vermindert um
@@ -159,7 +159,7 @@ Koordinationsabzug.
 Als Wochenlektionen gelten die wöchentlichen Unterrichtslektionen nach
 Art. 28ter Abs. 1 lit. a zuzüglich die auf wöchentliche Lektionen
 umgerechnete Präsenz nach Art. 28ter Abs. 2 des Kindergartengesetzes
-vom 23. Juni 197414;
+vom 23. Juni 197415;
 c) für einen anderen Versicherten die der Kassenverwaltung für den
 Beschäftigungsgrad gemeldete Besoldung, vermindert um den
 Koordinationsabzug.
@@ -167,12 +167,13 @@ Koordinationsabzug.
 Erfährt ein Mitglied der Rentenversicherung eine individuelle
 Verminderung der regelmässigen Besoldung, setzt ihm die Kassenverwaltung
 eine Frist von 30 Tagen, innert der es die Beibehaltung der bisherigen
-versicherten Besoldung erklären kann.15 Es übernimmt die
-Arbeitgeberbeiträge für die Differenz.16
-3 Nach Vollendung des 60. Altersjahrs kann die versicherte Besoldung in der
+versicherten Besoldung erklären kann.16 Es übernimmt die
+Arbeitgeberbeiträge für die Differenz.17
+3
+Nach Vollendung des 60. Altersjahrs kann die versicherte Besoldung in der
 Rentenversicherung nicht mehr erhöht werden. Vorbehalten bleibt die
 Erhöhung im Ausmass, das der Erweiterung des Beschäftigungsgrades
-entspricht.17
+entspricht.18
 
 Koordinationsabzug
 Art. 12.
@@ -186,10 +187,11 @@ Art. 13.
 Versicherungsart an gezählt.
 2
 Bruchteile eines Jahres werden in Tagen berechnet. Ein ganzer Monat zählt
-als 30 Tage.18
+als 30 Tage.19
 b) Urlaub und Einstellung im Dienst
 Art. 14.
-1 Für die Zeit eines unbezahlten Urlaubs oder einer vorübergehenden
+1
+Für die Zeit eines unbezahlten Urlaubs oder einer vorübergehenden
 Einstellung im Dienst entrichtet der Arbeitnehmer die Arbeitnehmer- und in
 der Regel auch die Arbeitgeberbeiträge.
 2
@@ -203,30 +205,32 @@ Dienstverhältnis auflöst oder die Voraussetzungen der obligatorischen
 Versicherung nach BVG nicht mehr erfüllt, scheidet aus der
 Versicherungskasse aus. Art. 2 Abs. 2 dieser Verordnung bleibt vorbehalten.
 Freimitgliedschaft
-Art. 16.
+Art. 16.20
 1
 Die Kassenverwaltung kann in begründeten Ausnahmefällen auf Gesuch das
-Verbleiben in der Versicherungskasse bewilligen.19
+Verbleiben in der Versicherungskasse bewilligen.
 2
 Die Bewilligung wird erteilt, wenn die Bezahlung der Beiträge sichergestellt
 ist.
 3
-Das Erziehungsdepartement kann auf Gesuch die Übernahme von
-Arbeitgeberbeiträgen von Freimitgliedern nach Abs. 1 lit. b bewilligen, wenn
-sich das Freimitglied verpflichtet, nach Abschluss der Weiterbildung für eine
+Das Bildungsdepartement kann auf Gesuch die Übernahme von
+Arbeitgeberbeiträgen von Freimitgliedern nach Abs. 1 bewilligen, wenn sich
+das Freimitglied verpflichtet, nach Abschluss der Weiterbildung für eine
 angemessene Zeit im st.gallischen Schuldienst tätig zu sein.
 Wechsel der Versicherungsart
 Art. 17.
-1 Der Versicherte, welcher die Voraussetzungen einer anderen
 
+1
+
+Der Versicherte, welcher die Voraussetzungen einer anderen
 Versicherungsart erfüllt, scheidet in der Regel aus der bisherigen
 Versicherungsart aus und tritt in die neue Versicherungsart ein.
 2
-Es gelten die jeweiligen Aus- und Eintrittsbestimmungen. 20
-3 21
+Es gelten die jeweiligen Aus- und Eintrittsbestimmungen. 21
+3 22
 ...
 
-Art. 18.22
+Art. 18.23
 Kürzung der Leistungen
 Art. 19.
 1
@@ -245,28 +249,28 @@ die Unfallversicherung eingegangen ist.
 B. Rentenversicherung
 I. Finanzierung
 Jahresbeitrag
-a) Grundbeitrag 23
+a) Grundbeitrag 24
 Art. 20.
 1
 Der jährliche Grundbeitrag beträgt für den Versicherten und für den
-Arbeitgeber je 6,25 Prozent der versicherten Besoldung.24
+Arbeitgeber je 6,25 Prozent der versicherten Besoldung.25
 2
 Der Jahresbeitrag des Versicherten wird in monatlichen Raten von der
 Besoldung abgezogen.
 b) Zuschlag
-Art. 20bis.25
-1
-Versicherter und Arbeitgeber leisten einen jährlichen Zuschlag nach Anhang
+Art. 20bis.26
+1 Versicherter und Arbeitgeber leisten einen jährlichen Zuschlag nach Anhang
 2 dieser Verordnung.
 Dauer der Beitragspflicht
 Art. 21.
 1
 Die Beitragspflicht erlischt mit Ablauf des 63. Altersjahres, spätestens
 jedoch mit dem Rentenanspruch.
-2 Die Beitragspflicht kann auf Antrag des Versicherten zur Verbesserung
+2
+Die Beitragspflicht kann auf Antrag des Versicherten zur Verbesserung
 gekürzter Renten über das 63. Altersjahr hinaus verlängert werden.
 Nachzahlungen
-Art. 22.26
+Art. 22.27
 1
 Für individuelle Erhöhungen der versicherten Besoldung leisten der
 Arbeitgeber und der Rentenversicherte je zur Hälfte eine Nachzahlung nach
@@ -283,7 +287,7 @@ Besoldungsordnung für das Staatspersonal gewährten generellen
 Reallohnverbesserungen als allgemeine Erhöhung.
 Einkaufssummen
 a) allgemein
-Art. 23. 27
+Art. 23. 28
 1 In die Versicherungskasse sind die Austrittsleistungen aus der bisherigen
 beruflichen Vorsorge einzubringen und für den Einkauf zu verwenden.
 2
@@ -292,13 +296,13 @@ bis zum erreichbaren Altersrentensatz zum Zeitpunkt des Eintritts erhöht
 werden. Bestehen keine Ausstände aus einem Vorbezug für Wohneigentum
 und ist der Gesundheitszustand gut, so ist die Erhöhung bis zum vollendeten
 55. Altersjahr möglich.
-3
-Einzukaufen sind individuelle Erhöhungen:
+
+3 Einzukaufen sind individuelle Erhöhungen:
 
 a) infolge Erweiterung des Beschäftigungsgrades;
 b) solange die versicherte Besoldung den der allgemeinen
 Besoldungsentwicklung angepassten Stand vor ihrer individuellen
-Verminderung nicht erreicht.28
+Verminderung nicht erreicht.29
 
 b) Ratenzahlung
 Art. 24.
@@ -306,7 +310,7 @@ Art. 24.
 Für die Entrichtung der Einkaufssumme kann dem Rentenversicherten ein
 verzinsbares Darlehen gewährt werden, wenn die Rückzahlung mit
 monatlichen Ratenzahlungen bis zum Erreichen des 60. Altersjahrs
-gewährleistet ist. 29
+gewährleistet ist. 30
 2 Die monatliche Rate beträgt in der Regel wenigstens 1 Prozent der
 versicherten Besoldung.
 3
@@ -314,14 +318,14 @@ Der Darlehenszinsfuss wird jährlich auf 1. Februar neu festgelegt. Er
 entspricht dem variablen Zinsfuss der Versicherungskasse für erstrangige
 Hypothekardarlehen, wenigstens jedoch dem Zinssatz nach Art. 12 der
 eidgenössischen Verordnung über die berufliche Alters-, Hinterlassenen- und
-Invalidenvorsorge (BVV 2).30
+Invalidenvorsorge (BVV 2).31
 Ausgleich der Teuerung auf Renten
 Art. 25.
 1
 Eine nach Beginn der Rente eintretende Teuerung wird im Rahmen der
 finanziellen Möglichkeiten der Versicherungskasse durch eine von dieser zu
 tragenden Teuerungszulage ausgeglichen.
-2 31
+2 32
 ...
 
 II. Leistungen
@@ -329,13 +333,14 @@ II. Leistungen
 
 Altersrentenanspruch
 a) Grundsatz
-Art. 26.
-1 Der Rentenversicherte hat nach erfülltem 63. Altersjahr Anspruch auf eine
+Art. 26.33
+1
+Der Rentenversicherte hat nach erfülltem 63. Altersjahr Anspruch auf eine
 Altersrente, wenn das Dienstverhältnis nicht verlängert wird.
 2
 Scheidet ein Rentenversicherter nach erfülltem 60. Altersjahr infolge
 besonderer Verhältnisse, insbesondere wegen verminderter Arbeitsfähigkeit
-oder aus dienstlichen Gründen, aus, so kann ihm das Erziehungsdepartement
+oder aus dienstlichen Gründen, aus, so kann ihm das Bildungsdepartement
 seine Altersrente vorzeitig zusprechen.
 b) Lehrer und Kindergärtnerin
 1. ordentliche Pensionierung
@@ -348,14 +353,14 @@ in den Ruhestand treten.
 Art. 28.
 1
 Der Lehrer und die Kindergärtnerin haben Anspruch auf eine ungekürzte
-Altersrente, wenn sie unter Beachtung der Fristen des Volksschulgesetzes32
+Altersrente, wenn sie unter Beachtung der Fristen des Volksschulgesetzes34
 frühestens ein Jahr vor dem ordentlichen Übertritt in den Ruhestand
 pensioniert werden.
 3. freiwillige vorzeitige Pensionierung mit Rentenkürzung
 Art. 29.
 1
 Der Lehrer und die Kindergärtnerin haben Anspruch auf eine gekürzte
-Altersrente, wenn sie nach erfülltem 60. Altersjahr in den Ruhestand treten.33
+Altersrente, wenn sie nach erfülltem 60. Altersjahr in den Ruhestand treten.35
 2
 Art. 28 dieser Verordnung bleibt vorbehalten.
 c) übrige Rentenversicherte
@@ -365,11 +370,13 @@ Der Rentenversicherte hat Anspruch auf eine gekürzte Altersrente, wenn er
 nach erfülltem 60. Altersjahr freiwillig aus dem Dienst ausscheidet.
 d) Höhe
 1. Grundsatz
-Art. 31. 34
+Art. 31. 36
 1
 Der Altersrentensatz setzt sich zusammen aus den durch Einkauf und
 Beitragsjahre erworbenen Prozentpunkten.
+
 2
+
 Er erhöht sich mit jedem vollen Beitragsjahr um 50/38 Prozentpunkte und
 beträgt höchstens 50 Prozentpunkte.
 
@@ -392,11 +399,13 @@ eine entsprechende Teilrente ausgerichtet.
 Kinderrenten
 Art. 35.
 1 Kinder eines Altersrentners haben Anspruch auf eine Kinderrente.
-2 Die Kinderrente beträgt für:
+2
+Die Kinderrente beträgt für:
 a)
 b)
 c)
 d)
+3
 
 ein Kind
 zwei Kinder
@@ -408,7 +417,7 @@ vier und mehr Kinder
 54 Prozent der Altersrente
 70 Prozent der Altersrente
 
-3 Art. 43 dieser Verordnung wird sachgemäss angewendet.
+Art. 43 dieser Verordnung wird sachgemäss angewendet.
 
 Überbrückungsleistungen
 a) Anspruch
@@ -417,26 +426,26 @@ Art. 36.
 andauert und der nicht mehr beitragspflichtig ist, hat beim Übertritt in den
 Ruhestand Anspruch auf eine Kapitalabfindung. Sie entspricht der seit dem
 erfüllten 63. Altersjahr nicht ausbezahlten Altersrente ohne Teuerungszulage.
-2 Versicherte, die in den Ruhestand treten und wenigstens das 60. Altersjahr
+2
+Versicherte, die in den Ruhestand treten und wenigstens das 60. Altersjahr
 erfüllt haben, können bis zum Zeitpunkt des Übertritts in den Ruhestand
 schriftlich die Ausrichtung einer rückzahlbaren Überbrückungsrente in der
 Höhe von höchstens zwei Dritteln der maximalen einfachen Altersrente der
-eidgenössischen Alters- und Hinterlassenenversicherung verlangen.35
+eidgenössischen Alters- und Hinterlassenenversicherung verlangen.37
 b) Aus- und Rückzahlung
 Art. 37.
-1
-Die Auszahlung der Überbrückungsrente beginnt frühestens mit der
+1 Die Auszahlung der Überbrückungsrente beginnt frühestens mit der
 Ausrichtung der Altersrente und dauert längstens bis zum Beginn des
 Anspruchs auf eine Rente der eidgenössischen Alters- und
-Hinterlassenenversicherung.36 Sie erlischt spätestens am Ende des Monats, in
+Hinterlassenenversicherung.38 Sie erlischt spätestens am Ende des Monats, in
 dem das ordentliche Rentenalter nach der eidgenössischen Alters- und
-Hinterlassenenversicherung erreicht wird.37 Stirbt der Bezüger einer
+Hinterlassenenversicherung erreicht wird.39 Stirbt der Bezüger einer
 Überbrückungsrente, so wird diese letztmals im Sterbemonat ausgerichtet.
 2 Die Überbrückungsrente ist nach versicherungstechnischen Grundsätzen
 zurückzuzahlen:
-a)38 durch Einmaleinlage, fällig zu Beginn des dem Abschluss der
+a)40 durch Einmaleinlage, fällig zu Beginn des dem Abschluss der
 Auszahlung folgenden Monats;
-b)39 durch lebenslängliche Kürzung der Altersrente.
+b)41 durch lebenslängliche Kürzung der Altersrente.
 3 Die ausbezahlte Überbrückungsrente hat keine Wirkung auf die
 Hinterlassenenleistungen.
 2. Hinterlassenenleistungen
@@ -444,62 +453,62 @@ Hinterlassenenleistungen.
 Ehegattenrente
 a) Anspruch
 1. Grundsatz
-Art. 38. 40
+Art. 38. 42
 1 Beim Tod eines Versicherten, eines Alters- oder eines Invalidenrentners hat
 der überlebende Ehegatte Anspruch auf eine Ehegattenrente, wenn er:
+
 a) für den Unterhalt eines oder mehrerer Kinder aufkommen muss;
 b) das 45. Altersjahr zurückgelegt und die Ehe wenigstens fünf Jahre
 gedauert hat.
-
-2
-
-Erfüllt der überlebende Ehegatte keine der Voraussetzungen nach Abs. 1
+2 Erfüllt der überlebende Ehegatte keine der Voraussetzungen nach Abs. 1
 dieser Bestimmung, so hat er Anspruch auf eine Kapitalabfindung in der
 Höhe von drei Jahresrenten.
 3 Der überlebende Ehegatte, den am Tod ein schweres Verschulden trifft, ist
 von Ehegattenrente und Kapitalabfindung ausgeschlossen.
-4 Der Anspruch auf die Ehegattenrente beginnt am Tag, nach dem der
+4
+Der Anspruch auf die Ehegattenrente beginnt am Tag, nach dem der
 Anspruch des Verstorbenen auf Lohn, Alters- oder Invalidenrente erloschen
 ist.
 
 2. Wiederverheiratung
 Art. 39.
-1 Heiratet der überlebende Ehegatte, so bleibt ihm der Rentenanspruch
+1
+Heiratet der überlebende Ehegatte, so bleibt ihm der Rentenanspruch
 gewahrt. Der Anspruch ruht jedoch während der Dauer der neuen Ehe.
-2
-Dem überlebenden Ehegatten wird auf Antrag innert eines Jahrs nach Heirat
+2 Dem überlebenden Ehegatten wird auf Antrag innert eines Jahrs nach Heirat
 eine Kapitalabfindung in Höhe von drei Jahresrenten als Auskauf der
 Rentenanwartschaft ausgerichtet.
-3
-Erwirbt der überlebende Ehegatte einen Anspruch auf eine weitere
+3 Erwirbt der überlebende Ehegatte einen Anspruch auf eine weitere
 Ehegattenrente, so wird diese auf die frühere Ehegattenrente angerechnet.
 b) Höhe
 Art. 40.
 1 Die Ehegattenrente beträgt 70 Prozent der im 63. Altersjahr erreichbaren
-Altersrente oder der vor dem Tod bezogenen Alters- oder Invalidenrente.41
+Altersrente oder der vor dem Tod bezogenen Alters- oder Invalidenrente.43
 2 Ist der Ehegatte mehr als 15 Jahre jünger als der verstorbene Ehegatte, so
 ermässigt sich der Rentensatz für jedes über diesen Altersunterschied
 hinausgehende Jahr um 2 Prozentpunkte.
 c) Anspruch des geschiedenen Ehegatten
 Art. 41.
-1 Die Ansprüche der geschiedenen Ehegatten richten sich in Voraussetzung
+1
+Die Ansprüche der geschiedenen Ehegatten richten sich in Voraussetzung
 und Höhe nach den Vorschriften des BVG über die Ansprüche der
 geschiedenen Frau.
 Waisenrente
 a) Anspruch
 1. Grundsatz
 Art. 42.
-1
-Die Kinder eines verstorbenen Versicherten oder eines Alters- oder
+1 Die Kinder eines verstorbenen Versicherten oder eines Alters- oder
 Invalidenrentners haben Anspruch auf eine Waisenrente.
 2. Beginn und Dauer
 Art. 43.
 1 Der Anspruch beginnt nach dem Tag, an dem der Anspruch des
 Verstorbenen auf Lohn, Alters- oder Invalidenrente erloschen ist.
-2 Der Anspruch dauert bis zum vollendeten 18. Altersjahr des Kindes,
+2
+Der Anspruch dauert bis zum vollendeten 18. Altersjahr des Kindes,
 längstens bis zum vollendeten 25. Altersjahr, wenn das Kind noch in
-Ausbildung, erwerbsunfähig oder zu höchstens 20 Prozent erwerbsfähig ist.42
-3 Die Kassenverwaltung kann die Waisenrente zusprechen:
+Ausbildung, erwerbsunfähig oder zu höchstens 20 Prozent erwerbsfähig ist.44
+3
+Die Kassenverwaltung kann die Waisenrente zusprechen:
 a) unter den Voraussetzungen nach Abs. 2 dieser Bestimmung bis längstens
 zum 30. Altersjahr;
 b) bei Invalidität der Waise in Härtefällen über das 30. Altersjahr hinaus.
@@ -507,7 +516,8 @@ b) Höhe
 Art. 44.
 1 Die Höhe entspricht derjenigen der Kinderrenten nach Art. 35 Abs. 2 dieser
 Verordnung. Die Renten werden gleichmässig unter die Kinder verteilt.
-2 Vollwaisen erhalten eine doppelte Waisenrente.
+2
+Vollwaisen erhalten eine doppelte Waisenrente.
 3 Gehörten beide verstorbenen Elternteile der Versicherungskasse an, so wird
 nur eine Vollwaisenrente ausgerichtet. Sie bemisst sich nach dem höheren der
 beiden Beträge, die sich durch Umrechnung der versicherten Besoldungen auf
@@ -515,59 +525,62 @@ den gemeinsamen, jedoch auf 100 Prozent begrenzten versicherten
 Beschäftigungsgrad ergeben.
 3. Invalidenleistungen
 
-Invalidität43
-Art. 45. 44
-1 Die Kassenverwaltung stellt die Invalidität auf der Grundlage der Verfügung
-der eidgenössischen Invalidenversicherung45 oder des Vertrauensarztes fest.
+Invalidität45
+Art. 45. 46
+1
+Die Kassenverwaltung stellt die Invalidität auf der Grundlage der Verfügung
+
+der eidgenössischen Invalidenversicherung47 oder des Vertrauensarztes fest.
 2
 Der Begriff der Invalidität richtet sich nach dem Bundesgesetz über die
-Invalidenversicherung46.
+Invalidenversicherung48.
 
 Invalidenrente
 a) Anspruch
-Art. 45bis.47
+Art. 45bis.49
 1 Ein Rentenversicherter, der infolge Krankheit oder Unfalls erwerbsunfähig
 geworden ist und deshalb seine bisherige oder eine andere zumutbare
 Tätigkeit nicht mehr oder nicht mehr voll ausüben kann, hat Anspruch auf
 eine lebenslängliche Invalidenrente.
 2 Der Anspruch auf die Invalidenrente beginnt mit der Ausrichtung der
-Invalidenrente der eidgenössischen Invalidenversicherung48.
+Invalidenrente der eidgenössischen Invalidenversicherung50.
 b) Höhe
 Art. 46.
 1 Die Invalidenrente entspricht der im 63. Altersjahr erreichbaren
-Altersrente.49
+Altersrente.51
 2 Bei Teilinvalidität wird eine entsprechende Teilrente ausgerichtet.
-Überbrückungsrente50
-Art. 47. 51
-1 Ergibt die vertrauensärztliche Untersuchung eine teilweise oder volle
+Überbrückungsrente52
+Art. 47. 53
+1
+Ergibt die vertrauensärztliche Untersuchung eine teilweise oder volle
 Erwerbsunfähigkeit, hat der Versicherte nach Ablauf der Lohnfortzahlung
 Anspruch auf eine Überbrückungsrente in der Höhe der Invalidenrente nach
 dieser Verordnung zuzüglich der entsprechenden minimalen Invalidenrente
-der eidgenössischen Invalidenversicherung52. Bei Teilinvalidität wird die
+der eidgenössischen Invalidenversicherung54. Bei Teilinvalidität wird die
 Überbrückungsrente entsprechend gekürzt.
 2
 Die Überbrückungsrente wird bis zur Ausrichtung der Invalidenrente der
-eidgenössischen Invalidenversicherung53 ausgerichtet. Die anstelle der
-eidgenössischen Invalidenversicherung54 ausgerichtete Invalidenrente wird
+eidgenössischen Invalidenversicherung55 ausgerichtet. Die anstelle der
+eidgenössischen Invalidenversicherung56 ausgerichtete Invalidenrente wird
 zurückgefordert, soweit sie von der eidgenössischen Invalidenversicherung
 rückwirkend ausgerichtet wird.
 Ersatzrente
-Art. 47bis.55
+Art. 47bis.57
 1
 Entsteht kein Anspruch auf eine Invalidenrente der eidgenössischen
-Invalidenversicherung56, so wird eine Ersatzrente in der Höhe der
+Invalidenversicherung58, so wird eine Ersatzrente in der Höhe der
 vertrauensärztlich festgestellten Teilinvalidität ausgerichtet.
 Kinderrente
 Art. 48.
-1 Kinder eines Invalidenrentners haben Anspruch auf eine InvalidenKinderrente.
+1
+Kinder eines Invalidenrentners haben Anspruch auf eine InvalidenKinderrente.
 2
 Die Invaliden-Kinderrente entspricht der Kinderrente des Altersrentners.
 Art. 35 Abs. 2 und Art. 43 dieser Verordnung werden sachgemäss
 angewendet.
 Leistungskürzung
 Art. 49.
-1
-Erzielt ein Invalidenrentner einen regelmässigen Arbeitsverdienst oder
+1 Erzielt ein Invalidenrentner einen regelmässigen Arbeitsverdienst oder
 andere Bezüge aus Erwerbstätigkeit, eine andere Rente, die zusammen mit
 den Invalidenleistungen die auf den aktuellen Zeitpunkt angepasste
 Besoldung, welche der Rentenberechtigte zuletzt erzielt hat, einschliesslich
@@ -579,7 +592,7 @@ aus Krankheit und Unfall.
 Die Kürzung oder der Entzug der Invalidenleistungen dauert längstens bis
 zum vollendeten 63. Altersjahr.
 Entzug
-Art. 50. 57
+Art. 50. 59
 1
 Die Kassenverwaltung kann dem Rentenbezüger die Invalidenrente ganz
 oder teilweise entziehen, wenn er:
@@ -588,36 +601,34 @@ Beschäftigung auszuüben;
 b) sich einer Eingliederungsmassnahme der eidgenössischen
 Invalidenversicherung widersetzt;
 c) sich weigert, der Kassenverwaltung auf Verlangen wahre und vollständige
+
 Auskunft über einen anderweitigen Verdienst zu geben.
 4. Freizügigkeitsleistungen und Abfindungen
 
 Austritt
-
 a) Grundsatz
-Art. 51. 58
-1
-Ein Rentenversicherter, der ohne Anspruch auf eine Rente ganz oder
+Art. 51. 60
+1 Ein Rentenversicherter, der ohne Anspruch auf eine Rente ganz oder
 teilweise aus der Versicherungskasse ausscheidet, hat Anspruch auf eine
 Austrittsleistung.
-2
-Je Franken erreichte Altersrente wird ein Betrag nach Anhang 3 dieser
+2 Je Franken erreichte Altersrente wird ein Betrag nach Anhang 3 dieser
 Verordnung ausgerichtet. Die Austrittsleistung wird nach Art. 16 des
-Freizügigkeitsgesetzes59 berechnet und entspricht wenigstens dem
-Mindestbetrag nach Art. 17 des Freizügigkeitsgesetzes60.
+Freizügigkeitsgesetzes61 berechnet und entspricht wenigstens dem
+Mindestbetrag nach Art. 17 des Freizügigkeitsgesetzes62.
 3 Noch geschuldete Nachzahlungen, Eintrittsleistungen und
 Einkaufsbeteiligungen des Arbeitgebers werden zuzüglich Zinsen nach den
-Bestimmungen des Freizügigkeitsgesetzes61 von den Austrittsleistungen
+Bestimmungen des Freizügigkeitsgesetzes63 von den Austrittsleistungen
 abgezogen.
-b) Bundesrecht62
-Art. 52. 63
+b) Bundesrecht64
+Art. 52. 65
 1
 Die Versicherungskasse erfüllt die Ansprüche auf Austrittsleistungen nach
 den bundesrechtlichen Vorschriften.
-2
-Sie erhebt keine gesonderten Risikobeiträge für den Vorsorgeschutz.
+2 Sie erhebt keine gesonderten Risikobeiträge für den Vorsorgeschutz.
 Abfindung nicht rentenberechtigter Angehöriger
 Art. 53.
-1 Hinterlässt ein Rentenversicherter keine Rentenberechtigten und hat er
+1
+Hinterlässt ein Rentenversicherter keine Rentenberechtigten und hat er
 selbst keine Renten bezogen, so leistet die Versicherungskasse an bedürftige
 Eltern, Geschwister oder elternlose Grosskinder bis zum vollendeten 16.
 Altersjahr eine Abfindung, wenn diese Angehörigen vom Versicherten
@@ -627,28 +638,27 @@ verstorbenen Versicherten geleisteten Einzahlungen ohne Zins nicht
 übersteigen.
 3 Verbleibende Arbeitnehmer- und Arbeitgeberzahlungen werden der
 Spezialreserve zugewiesen.
-Art. 54. 64
+Art. 54. 66
 1
 
 III. Übrige Vorschriften
 Bemessung der Leistungen
 Art. 55.
-1 Die Bemessung der Leistungen richtet sich nach der letzten versicherten
+1
+Die Bemessung der Leistungen richtet sich nach der letzten versicherten
 Besoldung und, mit Ausnahme der Bestimmungen über die Rentenkürzung,
 nach den Vorschriften im Zeitpunkt des Eintritts des
 Versicherungsereignisses.
 Rentenauszahlung
 Art. 56.
 1 Die Renten werden in monatlichen Raten ausbezahlt.
-2
-Der Rentenanspruch beginnt am Tag, nach dem der Anspruch auf das
+2 Der Rentenanspruch beginnt am Tag, nach dem der Anspruch auf das
 Gehalt, den Gehaltsnachgenuss oder auf eine andere Kassenrente erloschen
 ist.
-3
-Er erlischt auf Ende des dem Sterbemonat des Rentenbezügers folgenden
+3 Er erlischt auf Ende des dem Sterbemonat des Rentenbezügers folgenden
 Monats, soweit nichts anderes bestimmt ist.
 Vorbehalt
-Art. 57. 65
+Art. 57. 67
 1 Rentenversicherten mit gesundheitlichem Vorbehalt werden im ersten
 Versicherungsjahr für die Risiken Invalidität und Tod im Zusammenhang mit
 dem Vorbehalt Leistungen von 50 Prozent der vollen Ansätze gewährt.
@@ -658,23 +668,23 @@ Sicherung der Renten
 Art. 58.
 1 Der Anspruch auf Leistungen der Rentenversicherung kann vor der
 Fälligkeit weder verpfändet noch abgetreten werden. Vorbehalten bleiben die
-Bestimmungen des Bundesgesetzes über die Wohneigentumsförderung66 mit
-Mitteln der beruflichen Vorsorge und besondere Bestimmungen der
-Kassenverwaltung zur Wohneigentumsförderung. 67
-Sperrguthaben
 
-Art. 59. 68
+Bestimmungen des Bundesgesetzes über die Wohneigentumsförderung68 mit
+Mitteln der beruflichen Vorsorge und besondere Bestimmungen der
+Kassenverwaltung zur Wohneigentumsförderung. 69
+
+Sperrguthaben
+Art. 59. 70
 1 Dem Sperrguthaben des Rentenversicherten werden gutgeschrieben:
 a) eingebrachte Austrittsleistungen, soweit sie das Altersguthaben nach
-BVG69 übersteigen und nicht für den Einkauf verwendet werden müssen;
+BVG71 übersteigen und nicht für den Einkauf verwendet werden müssen;
 b) die Austrittsleistung nach Art. 51 dieser Verordnung bei Herabsetzung des
 versicherten Beschäftigungsgrades.
 2
 Das Guthaben wird zum aktuellen Zinssatz der St.Gallischen Kantonalbank
 für Freizügigkeitskonti verzinst und kann für die Verbesserung der eigenen
 Vorsorge verwendet werden.
-3
-Beim Ausscheiden aus der Rentenversicherung wird das Guthaben
+3 Beim Ausscheiden aus der Rentenversicherung wird das Guthaben
 zuzüglich Zinsen zur Austrittsleistung hinzugezählt, bei Eintritt eines
 Versicherungsereignisses ausbezahlt.
 Konkurrierende Ansprüche
@@ -708,11 +718,11 @@ Ehegattenrente ohne Kinder
 70 Prozent
 
 2 Genugtuungssummen werden für die Kürzung nicht mitberücksichtigt.
-3
+3 Kapitalleistungen von Dritten werden in Renten umgerechnet.
+4
 
-Kapitalleistungen von Dritten werden in Renten umgerechnet.
+Leistungen ausländischer Sozialversicherungen werden angerechnet.
 
-4 Leistungen ausländischer Sozialversicherungen werden angerechnet.
 5 Solange ein Dritter seine Leistung verweigert, gewährt die
 
 Versicherungskasse gegen Abtretung des Anspruchs die vollen Renten.
@@ -740,51 +750,54 @@ allgemeinen Sparkassenzinsfuss der St.Gallischen Kantonalbank zu verzinsen.
 Trifft den Versicherten kein Verschulden, so hat er keinen Zins zu tragen.
 2 Die Ansprüche der Versicherungskasse können mit Kassenleistungen
 verrechnet werden.
-3 Auf Rückerstattung kann ganz oder teilweise verzichtet werden, wenn den
+3
+Auf Rückerstattung kann ganz oder teilweise verzichtet werden, wenn den
 Bezüger an der unrichtigen Kassenleistung kein Verschulden trifft.
+
 Verjährung
 Art. 64.
 1
 Forderungen auf wiederkehrende Beiträge und Leistungen verjähren nach
 fünf Jahren, Forderungen auf einmalige Beiträge und Leistungen nach zehn
 Jahren.
-
-2 Art. 129 bis 142 OR 70 werden angewendet.
-
+2
+Art. 129 bis 142 OR 72 werden angewendet.
 Teuerungszulage
 Art. 65.
-1
-Die Teuerung wird wie bei den Besoldungen der Volksschullehrer 71 auf
+1 Die Teuerung wird wie bei den Besoldungen der Volksschullehrer 73 auf
 Beginn des folgenden Kalenderjahrs ausgeglichen. Wird den aktiven
 Volksschullehrern nicht der volle Teuerungsausgleich gewährt, beschliesst
-die Regierung 72 eine sachgemässe Regelung für den Teuerungsausgleich auf
-Renten73.
-2
-Tritt ein Versicherter nach dem 63. Altersjahr in den Ruhestand und bezieht
+die Regierung 74 eine sachgemässe Regelung für den Teuerungsausgleich auf
+Renten75.
+2 Tritt ein Versicherter nach dem 63. Altersjahr in den Ruhestand und bezieht
 er die Altersrente später, so wird die Teuerung auf den Zeitpunkt der
 ordentlichen Rentenberechtigung ausgeglichen.
-3 Die Regierung 74 erlässt nähere Vorschriften.
+3
+Die Regierung 76 erlässt nähere Vorschriften.
 
-Bbis. Risikoversicherung75
+Bbis. Risikoversicherung77
 Jahresbeitrag
-Art. 65bis.76
-1 Der Jahresbeitrag beträgt für den Versicherten und den Arbeitgeber je 0,75 77
+Art. 65bis.78
+1
+Der Jahresbeitrag beträgt für den Versicherten und den Arbeitgeber je 0,75 79
 Prozent der versicherten Besoldung.
 Ergänzende Vorschriften
-Art. 65ter. 78
+Art. 65ter. 80
 1 Die Bestimmungen dieser Verordnung über die Rentenversicherung mit
 Ausnahme von Art. 26 bis 37 werden sachgemäss angewendet.
 Austritt
-Art. 65quater.79
-1 Beim Austritt aus der Risikoversicherung werden keine Austrittsleistungen
+Art. 65quater.81
+1
+Beim Austritt aus der Risikoversicherung werden keine Austrittsleistungen
 fällig.
 
 C. Sparversicherung
 I. Finanzierung
 Jahresbeitrag
 Art. 66.
-1 Die Sparversicherten und der Arbeitgeber entrichten auf der versicherten
-Besoldung die gleichen Jahresbeiträge wie die Rentenversicherten.80
+1
+Die Sparversicherten und der Arbeitgeber entrichten auf der versicherten
+Besoldung die gleichen Jahresbeiträge wie die Rentenversicherten.82
 2 Die Beitragspflicht erlischt am Ende des 63. Altersjahrs, spätestens jedoch
 mit Entstehung des Rentenanspruchs. Die Beitragspflicht kann auf Antrag des
 Versicherten über das 63. Altersjahr ausgedehnt werden.
@@ -813,24 +826,23 @@ nach der Bundesgesetzgebung über die berufliche Vorsorge.
 entsprechend dem versicherungstechnischen Stand ändern.
 
 Ausserordentliche Einlage
-Art. 67bis.81
-1 Das Sparguthaben kann bis zum 60. Altersjahr im Umfang der fehlenden
+Art. 67bis.83
+1
+Das Sparguthaben kann bis zum 60. Altersjahr im Umfang der fehlenden
 Beitragssätze nach Art. 67 dieser Verordnung nach Massgabe der aktuellen
 versicherten Besoldung erhöht werden.
-Verzinsung
-Art. 68.82
-1
-Die Regierung legt die Verzinsung unter Berücksichtigung des
-versicherungstechnischen Standes der Sparversicherung fest. Der Zinssatz
 
+Verzinsung
+Art. 68.84
+1 Die Regierung legt die Verzinsung unter Berücksichtigung des
+versicherungstechnischen Standes der Sparversicherung fest. Der Zinssatz
 entspricht wenigstens dem Mindestzinssatz nach Art. 12 der eidgenössischen
 Verordnung über die berufliche Alters-, Hinterlassenen- und
-Invalidenvorsorge (BVV 2)83. Die Spargutschriften eines Kalenderjahres
+Invalidenvorsorge (BVV 2)85. Die Spargutschriften eines Kalenderjahres
 werden vom folgenden 1. Januar an verzinst.
 2 Eingebrachte Austrittsleistungen werden ab Eingang verzinst.
-
 Freie Mittel
-Art. 68bis.84
+Art. 68bis.86
 1 Die Regierung kann eine Verteilung von freien Mitteln entsprechend dem
 versicherungstechnischen Stand der Sparversicherung beschliessen.
 2 Sie berücksichtigt bei der Verteilung fachlich anerkannte Grundsätze.
@@ -845,18 +857,15 @@ Leistungsanspruchs erworben hat;
 b) den Spargutschriften für die im Fall von Invalidität oder Tod bis zum
 erfüllten 63. Altersjahr fehlende Zeit ohne Zinsen. Sie berechnen sich
 aufgrund der geltenden versicherten Besoldung.
-2
-Unterliegt die versicherte Besoldung Schwankungen, so berechnet sie sich
+2 Unterliegt die versicherte Besoldung Schwankungen, so berechnet sie sich
 nach den letzten zwölf Versicherungsmonaten.
 Leistungen
 a) bei Eintritt eines Versicherungsereignisses
 Art. 70.
-1
-Scheidet der Sparversicherte altershalber, infolge Tod oder Invalidität aus
+1 Scheidet der Sparversicherte altershalber, infolge Tod oder Invalidität aus
 dem Dienst aus, so werden Leistungen aufgrund des massgebenden
-Sparguthabens nach den Ansätzen des BVG85 gewährt.
-2
-Der Versicherte hat frühestens Anspruch auf Altersleistungen, wenn er das
+Sparguthabens nach den Ansätzen des BVG87 gewährt.
+2 Der Versicherte hat frühestens Anspruch auf Altersleistungen, wenn er das
 60. Altersjahr vollendet hat und das Dienst- oder Arbeitsverhältnis aufgelöst
 wird.
 3 Beim freiwilligen vorzeitigen Übertritt in den Ruhestand wird der
@@ -867,12 +876,12 @@ Prozentpunkte gekürzt. Der Umwandlungssatz für das ordentliche Rentenalter
 Prozent erhöht. Für jedes über das 33. Altersjahr hinausgehende vollendete
 Lebensjahr vermindert sich der Zuschlag um 1 Prozentpunkt.
 b) beim Austritt
-Art. 71. 86
+Art. 71. 88
 1 Ein Sparversicherter, der ohne Anspruch auf eine Rente aus der
 Versicherungskasse ausscheidet, hat Anspruch auf eine Austrittsleistung in
-Höhe des Sparguthabens nach Art. 15 des Freizügigkeitsgesetzes87,
+Höhe des Sparguthabens nach Art. 15 des Freizügigkeitsgesetzes89,
 wenigstens aber auf den Mindestbetrag nach Art. 17 des
-Freizügigkeitsgesetzes88.
+Freizügigkeitsgesetzes90.
 Ergänzende Vorschriften
 Art. 72.
 1 Die Vorschriften über die Rentenversicherung werden sachgemäss
@@ -887,24 +896,22 @@ Versicherungsarten Zuweisungen an eine Spezialreserve vornehmen, die für
 ergänzende Massnahmen der Personalfürsorge bestimmt ist.
 
 E. Verwaltung und Rechtsschutz
+
 Verwaltung
-Art. 74.89
+Art. 74.91
 1
 Zuständig für die Versicherungskasse ist das Finanzdepartement. Die
-
 versicherungsmässige Geschäftsführung obliegt der Kassenverwaltung, die
 Vermögensverwaltung dem Amt für Vermögensverwaltung.
 2 Die Verwaltungskommission (paritätische Kommission nach Art. 51 BVG)
-besteht aus dem Vorsteher des Erziehungsdepartementes als Präsident, fünf
-vom kantonalen Lehrerverein gewählten Versicherten und vier vom Verband
-St.Gallischer Schulgemeinden bezeichneten Mitgliedern.
-
+besteht aus dem Vorsteher des Bildungsdepartementes als Präsident, fünf vom
+kantonalen Lehrerverein gewählten Versicherten und vier vom Verband
+St.Gallischer Schulträger bezeichneten Mitgliedern.
 Versicherungstechnische Überprüfung
 Art. 75.
-1
-Jährlich wird eine versicherungstechnische Bilanz erstellt.
+1 Jährlich wird eine versicherungstechnische Bilanz erstellt.
 Rechtsschutz
-Art. 76.90
+Art. 76.92
 1 Über Streitigkeiten aus der Anwendung dieser Verordnung entscheidet das
 Finanzdepartement.
 2 Das Recht, Klage vor dem Versicherungsgericht zu erheben, bleibt
@@ -914,7 +921,7 @@ F. Schlussbestimmungen
 Änderung bisherigen Rechts
 Art. 77.
 Die Verordnung über die Teuerungszulagen an die Rentenbezüger der
-kantonalen Lehrerversicherungskasse vom 7. Dezember 197191 wird wie folgt
+kantonalen Lehrerversicherungskasse vom 7. Dezember 197193 wird wie folgt
 geändert:
 
 Im Ingress wird Art. 52bis durch Art. 64 ersetzt.
@@ -923,7 +930,7 @@ Aufhebung bisherigen Rechts
 Art. 78.
 1
 Die Verordnung über die kantonale Lehrerversicherungskasse vom 21.
-Januar 196492 wird aufgehoben.
+Januar 196494 wird aufgehoben.
 Übergangsbestimmungen
 a) Wahrung des Besitzstandes
 Art. 79.
@@ -937,14 +944,14 @@ werden.
 b) Frauen
 Art. 80.
 1
-Für Frauen werden Art. 35 bis 37 der bisherigen Verordnung 93 weiterhin
+Für Frauen werden Art. 35 bis 37 der bisherigen Verordnung 95 weiterhin
 angewendet, wenn sie 1940 oder früher geboren sind.
 2 Sie erwerben zusätzlich den Anspruch auf eine Ehegattenrente nach dieser
 Verordnung.
-3 Lehrerinnen, die vor 1. Januar 1984 94 das 50. Altersjahr vollendet haben,
+3 Lehrerinnen, die vor 1. Januar 1984 96 das 50. Altersjahr vollendet haben,
 können ohne Rentenkürzung auf Ende des Schuljahrs, in dem sie das 60.
 Altersjahr vollendet haben, in den Ruhestand treten. Sie haben Anspruch auf
-eine Ergänzungsleistung nach Art. 37bis der bisherigen Verordnung95.
+eine Ergänzungsleistung nach Art. 37bis der bisherigen Verordnung97.
 c) Männer
 Art. 81.
 1 Für Männer gelten folgende Bestimmungen, wenn sie 1932 oder früher
@@ -955,19 +962,19 @@ Jahrgang zusätzlicher Jahresbeitrag ab 1. Januar 1991 in Prozenten der jeweilig
 Besoldung
 
 1932
+
+2,5
+
 1931
 1930
 1929
 1928
+1927
 
-2,5
 6
 11
 20
 38
-
-1927
-
 91
 
 Bei versicherungstechnischem Rentenanspruch wird der zusätzliche
@@ -1012,7 +1019,7 @@ Vollzugsbeginn
 Art. 84.
 1 Diese Verordnung wird ab 1. Januar 1991 angewendet.
 
-Schlussbestimmungen des Nachtrags vom 20. Dezember 199496
+Schlussbestimmungen des Nachtrags vom 20. Dezember 199498
 III.
 1. Rentenansprüche, die vor Vollzugsbeginn dieses Nachtrags entstanden
 sind, bleiben erhalten.
@@ -1033,33 +1040,33 @@ Ansprüche nach den bundesrechtlichen Vorschriften werden gewahrt.
 bisherigem Recht getilgt.
 6. Art. 54 dieser Verordnung in der bisherigen Fassung gilt weiter, wenn ein
 Mitglied vor dem Jahr 1995 aus der Rentenversicherung ausgetreten ist
+
 und spätestens auf 31. Dezember 1999 wieder in die Rentenversicherung
 eintritt.
 7. Für Erhöhungen der versicherten Besoldung der Volksschullehrer und der
 Kindergärtnerinnen als Folge der Anrechnung von Dienstjahren bis zum 2.
-
 Maximum übernimmt der Arbeitgeber für alle am 31. Dezember 1994 in
 der Rentenversicherung Versicherten die ganze Nachzahlung. Die gleiche
-Regelung gilt für wiedereintretende Versicherte, die vor dem 31.
-Dezember 1994 einmal in der Rentenversicherung versichert waren.
+Regelung gilt für wiedereintretende Versicherte, die vor dem
+31. Dezember 1994 einmal in der Rentenversicherung versichert waren.
 
-Schlussbestimmungen des II. Nachtrags vom 18. November 199797
+Schlussbestimmungen des II. Nachtrags vom 18. November 199799
 II.
 
 Im ganzen Text wird «Regierungsrat» unter Anpassung an den Text durch
 «Regierung» ersetzt.
 
-Schlussbestimmungen des IV. Nachtrags vom 17. November 199898
+Schlussbestimmungen des IV. Nachtrags vom 17. November 1998100
 II.
 1. Für Erhöhungen der versicherten Besoldung der Volksschullehrer und der
 Kindergärtnerinnen als Folge der Anrechnung von Dienstjahren bis zur
 Klasse D Stufe 1 übernimmt der Arbeitgeber für alle am 31. Dezember
 1994 in der Rentenversicherung Versicherten die ganze Nachzahlung. Die
-gleiche Regelung gilt für wiedereintretende Versicherte, die vor dem 31.
-Dezember 1994 einmal in der Rentenversicherung versichert waren.
+gleiche Regelung gilt für wiedereintretende Versicherte, die vor dem
+31. Dezember 1994 einmal in der Rentenversicherung versichert waren.
 2. Für Rentenversicherte, die am 1. Januar 1999 das 60. Lebensjahr
-überschritten haben, entspricht die versicherte Besoldung vom 31.
-Dezember 1998 der versicherten Besoldung nach Art. 11 Abs. 3 dieser
+überschritten haben, entspricht die versicherte Besoldung vom
+31. Dezember 1998 der versicherten Besoldung nach Art. 11 Abs. 3 dieser
 Verordnung.
 
 Anhang 1
@@ -1154,50 +1161,38 @@ Altersjahr
 200
 200
 
+Anhang 2101
+Höhe des Jahresbeitrags ab 1. Januar 1999
+(in Prozenten der versicherten Besoldung)
+
 Jahresbeitrag
 Altersjahr Grundbeitrag zusätzlicher Beitrag Versicherter
 Prozent
 Prozent
 
+25
+
+6,25
+
+1,00
+
 zusätzlicher Beitrag Arbeitgeber
 Prozent
 
-Anhang 299
-Höhe des Jahresbeitrags ab 1. Januar 1999
-(in Prozenten der versicherten Besoldung)
+1,00
 
-25
 26
+
+6,25
+
+1,03
+
+1,04
+
 27
 28
 29
-
-6,25
-6,25
-6,25
-6,25
-6,25
-
-1,00
-1,03
-1,06
-1,10
-1,13
-
-1,00
-1,04
-1,08
-1,11
-1,16
-
 30
-
-6,25
-
-1,17
-
-1,21
-
 31
 32
 33
@@ -1265,7 +1260,15 @@ Höhe des Jahresbeitrags ab 1. Januar 1999
 6,25
 6,25
 6,25
+6,25
+6,25
+6,25
+6,25
 
+1,06
+1,10
+1,13
+1,17
 1,21
 1,25
 1,29
@@ -1300,6 +1303,10 @@ Höhe des Jahresbeitrags ab 1. Januar 1999
 3,00
 3,00
 
+1,08
+1,11
+1,16
+1,21
 1,26
 1,31
 1,38
@@ -1337,7 +1344,7 @@ Höhe des Jahresbeitrags ab 1. Januar 1999
 Das Altersjahr ergibt sich aus der Differenz zwischen dem Kalenderjahr und
 dem Geburtsjahr.
 
-Anhang 3100
+Anhang 3102
 Einkaufssummen für die Erhöhung des Altersrentensatzes um 1 Prozentpunkt
 (in Prozenten der versicherten Besoldung im Einkaufszeitpunkt)
 bzw.
@@ -1361,11 +1368,6 @@ Austrittsleistung (Franken)
 34
 35
 36
-37
-38
-39
-40
-41
 
 5,47
 5,50
@@ -1379,16 +1381,13 @@ Austrittsleistung (Franken)
 5,94
 6,02
 6,11
-6,20
-6,30
-6,41
-6,53
-6,66
 
+37
+38
+39
+40
+41
 42
-
-6,91
-
 43
 44
 45
@@ -1411,6 +1410,12 @@ Austrittsleistung (Franken)
 62
 63
 
+6,20
+6,30
+6,41
+6,53
+6,66
+6,91
 7,17
 7,44
 7,71
@@ -1443,7 +1448,8 @@ durch Nachtrag vom 20. Dezember 1994, nGS 30-7; II. Nachtrag vom
 18. November 1997, nGS 32-88; III. Nachtrag vom 30. Juni 1998, nGS 33-61;
 IV. Nachtrag vom 17. November 1998, nGS 33-93; V. Nachtrag vom
 17. Dezember 2002, nGS 38-5; VI. Nachtrag vom 10. Januar 2006, nGS 41-1;
-VII. Nachtrag vom 9. Januar 2007, nGS 42-8.
+VII. Nachtrag vom 9. Januar 2007, nGS 42-8; Abschnitt II Ziff. 10 des VI.
+Nachtrags zum GeschR vom 30. Oktober 2007, nGS 42-101 (sGS 141.3)
 2 sGS 213.51.
 3 SR 831.40.
 4 sGS 213.51.
@@ -1451,107 +1457,109 @@ VII. Nachtrag vom 9. Januar 2007, nGS 42-8.
 vom 25. Juni 1982, SR 831.40.
 6 BG über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 vom 25. Juni 1982, SR 831.40.
-7 Eingefügt durch Nachtrag.
-8 Fassung gemäss Nachtrag.
-9 Eingefügt durch Nachtrag.
-10 Fassung gemäss Nachtrag.
+7 Geändert durch VI. Nachtrag zum GeschR.
+8 Eingefügt durch Nachtrag.
+9 Fassung gemäss Nachtrag.
+10 Eingefügt durch Nachtrag.
 11 Fassung gemäss Nachtrag.
-12 Fassung von Abs. 1 gemäss III. Nachtrag.
-13 sGS 213.1.
-14 sGS 212.1.
-15 Fassung gemäss IV. Nachtrag.
-16 Fassung gemäss Nachtrag.
-17 Abs. 3 eingefügt durch IV. Nachtrag.
-18 Fassung von Abs. 2 gemäss Nachtrag.
-19 Fassung gemäss IV. Nachtrag.
-20 Fassung gemäss Nachtrag.
-21 Abs. 3 aufgehoben durch Nachtrag.
-22 Aufgehoben durch VI. Nachtrag.
-23 Fassung gemäss Nachtrag.
+12 Fassung gemäss Nachtrag.
+13 Fassung von Abs. 1 gemäss III. Nachtrag.
+14 sGS 213.1.
+15 sGS 212.1.
+16 Fassung gemäss IV. Nachtrag.
+17 Fassung gemäss Nachtrag.
+18 Abs. 3 eingefügt durch IV. Nachtrag.
+19 Fassung von Abs. 2 gemäss Nachtrag.
+20 Geändert durch VI. Nachtrag zum GeschR.
+21 Fassung gemäss Nachtrag.
+22 Abs. 3 aufgehoben durch Nachtrag.
+23 Aufgehoben durch VI. Nachtrag.
 24 Fassung gemäss Nachtrag.
-25 Eingefügt durch Nachtrag.
-26 Fassung gemäss VI. Nachtrag.
-27 Fassung gemäss Nachtrag.
-28 Fassung von Abs. 3 gemäss IV. Nachtrag.
-29 Fassung gemäss Nachtrag.
-30 Fassung von Abs. 3 gemäss Nachtrag.
-31 Abs. 2 aufgehoben durch IV. Nachtrag.
-32 sGS 213.1.
-33 Fassung gemäss IV. Nachtrag.
+25 Fassung gemäss Nachtrag.
+26 Eingefügt durch Nachtrag.
+27 Fassung gemäss VI. Nachtrag.
 
-34 Fassung gemäss Nachtrag.
-35 Fassung gemäss III. Nachtrag.
-36 Fassung gemäss III. Nachtrag.
+28 Fassung gemäss Nachtrag.
+29 Fassung von Abs. 3 gemäss IV. Nachtrag.
+30 Fassung gemäss Nachtrag.
+31 Fassung von Abs. 3 gemäss Nachtrag.
+32 Abs. 2 aufgehoben durch IV. Nachtrag.
+33 Geändert durch VI. Nachtrag zum GeschR.
+34 sGS 213.1.
+35 Fassung gemäss IV. Nachtrag.
+36 Fassung gemäss Nachtrag.
 37 Fassung gemäss III. Nachtrag.
 38 Fassung gemäss III. Nachtrag.
 39 Fassung gemäss III. Nachtrag.
-40 Fassung gemäss Nachtrag.
-41 Fassung gemäss Nachtrag.
+40 Fassung gemäss III. Nachtrag.
+41 Fassung gemäss III. Nachtrag.
 42 Fassung gemäss Nachtrag.
 43 Fassung gemäss Nachtrag.
 44 Fassung gemäss Nachtrag.
-45 BG über die Invalidenversicherung vom 19. Juni 1959, SR 831.20.
-46 BG über die Invalidenversicherung vom 19. Juni 1959, SR 831.20.
-47 Eingefügt durch Nachtrag.
+45 Fassung gemäss Nachtrag.
+46 Fassung gemäss Nachtrag.
+47 BG über die Invalidenversicherung vom 19. Juni 1959, SR 831.20.
 48 BG über die Invalidenversicherung vom 19. Juni 1959, SR 831.20.
-49 Fassung gemäss Nachtrag.
-50 Fassung gemäss Nachtrag.
+49 Eingefügt durch Nachtrag.
+50 BG über die Invalidenversicherung vom 19. Juni 1959, SR 831.20.
 51 Fassung gemäss Nachtrag.
-52 BG über die Invalidenversicherung vom 19. Juni 1959, SR 831.20.
-53 BG über die Invalidenversicherung vom 19. Juni 1959, SR 831.20.
+52 Fassung gemäss Nachtrag.
+53 Fassung gemäss Nachtrag.
 54 BG über die Invalidenversicherung vom 19. Juni 1959, SR 831.20.
-55 Eingefügt durch Nachtrag.
+55 BG über die Invalidenversicherung vom 19. Juni 1959, SR 831.20.
 56 BG über die Invalidenversicherung vom 19. Juni 1959, SR 831.20.
-57 Fassung gemäss Nachtrag.
-58 Fassung gemäss Nachtrag.
-59 BG über die Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und
-Invalidenvorsorge vom 17. Dezember 1993, SR 831.42.
-60 BG über die Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und
-Invalidenvorsorge vom 17. Dezember 1993, SR 831.42.
+57 Eingefügt durch Nachtrag.
+58 BG über die Invalidenversicherung vom 19. Juni 1959, SR 831.20.
+59 Fassung gemäss Nachtrag.
+60 Fassung gemäss Nachtrag.
 61 BG über die Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und
 Invalidenvorsorge vom 17. Dezember 1993, SR 831.42.
-62 Fassung gemäss Nachtrag.
-63 Fassung gemäss Nachtrag.
-64 Aufgehoben durch Nachtrag.
+62 BG über die Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und
+Invalidenvorsorge vom 17. Dezember 1993, SR 831.42.
+63 BG über die Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und
+Invalidenvorsorge vom 17. Dezember 1993, SR 831.42.
+64 Fassung gemäss Nachtrag.
 65 Fassung gemäss Nachtrag.
-66 SR 831.41 (aufgehoben).
-67 Fassung des zweiten Satzes gemäss Nachtrag.
-68 Fassung gemäss Nachtrag.
-69 BG über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+66 Aufgehoben durch Nachtrag.
+67 Fassung gemäss Nachtrag.
+68 SR 831.41 (aufgehoben).
+69 Fassung des zweiten Satzes gemäss Nachtrag.
+70 Fassung gemäss Nachtrag.
+71 BG über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 vom 25. Juni 1982, SR 831.40.
-70 BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs
+72 BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs
 (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
-71 sGS 213.51.
-72 Fassung gemäss II. Nachtrag.
-73 Abs. 1 zweiter Satz eingefügt durch Nachtrag.
+73 sGS 213.51.
 74 Fassung gemäss II. Nachtrag.
-75 Eingefügt durch Nachtrag.
-76 Eingefügt durch Nachtrag.
-77 Fassung gemäss II. Nachtrag.
+75 Abs. 1 zweiter Satz eingefügt durch Nachtrag.
+76 Fassung gemäss II. Nachtrag.
+77 Eingefügt durch Nachtrag.
 78 Eingefügt durch Nachtrag.
-79 Eingefügt durch Nachtrag.
-80 Fassung gemäss IV. Nachtrag.
-81 Eingefügt durch IV. Nachtrag.
-82 Fassung gemäss V. Nachtrag.
-83 SR 831.441.1.
-84 Eingefügt durch V. Nachtrag.
-85 BG über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+79 Fassung gemäss II. Nachtrag.
+80 Eingefügt durch Nachtrag.
+81 Eingefügt durch Nachtrag.
+82 Fassung gemäss IV. Nachtrag.
+83 Eingefügt durch IV. Nachtrag.
+84 Fassung gemäss V. Nachtrag.
+85 SR 831.441.1.
+86 Eingefügt durch V. Nachtrag.
+87 BG über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 vom 25. Juni 1982, SR 831.40.
-86 Fassung gemäss Nachtrag.
-87 BG über die Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und
+88 Fassung gemäss Nachtrag.
+89 BG über die Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und
 Invalidenvorsorge vom 17. Dezember 1993, SR 831.42.
-88 BG über die Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und
+90 BG über die Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und
 Invalidenvorsorge vom 17. Dezember 1993, SR 831.42.
-89 Fassung gemäss VI. Nachtrag.
-90 Fassung gemäss VI. Nachtrag.
-91 sGS 213.551.
-92 nGS 20-6 (sGS 213.55).
-93 nGS 20-6.
-94 Siehe nGS 18-101.
-95 nGS 20-6.
-96 nGS 30-7.
-97 nGS 32-88.
+91 Geändert durch VI. Nachtrag zum GeschR.
 
-98 nGS 33-93.
-99 Fassung gemäss IV. Nachtrag.
-100 Fassung gemäss Nachtrag.
+92 Fassung gemäss VI. Nachtrag.
+93 sGS 213.551.
+94 nGS 20-6 (sGS 213.55).
+95 nGS 20-6.
+96 Siehe nGS 18-101.
+97 nGS 20-6.
+98 nGS 30-7.
+99 nGS 32-88.
+100 nGS 33-93.
+101 Fassung gemäss IV. Nachtrag.
+102 Fassung gemäss Nachtrag.
