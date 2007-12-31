@@ -3,365 +3,289 @@ jurisdiction: "GR"
 number: "219.100"
 title: "Verordnung betreffend die Aufsicht über die Stiftungen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/48798/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/48801/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9202"
 format: "pdf"
 ---
 
-219.100 Verordnung betreffend die Aufsicht über die Stiftungen
-Gestützt auf Art. 21 Abs. 4 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch 1
-von der Regierung erlassen am 24. Juni 2003
-Art.
+219.100
+
+Verordnung betreffend die Aufsicht über die Stiftungen
+Gestützt auf Art. 21 Abs. 3 des Einführungsgesetzes zum Schweizerischen
+Zivilgesetzbuch 1)
+von der Regierung erlassen am 5. Februar 2008
+
+I.
+
+Allgemeine Bestimmungen
+
+Art. 1
+Diese Verordnung regelt die Zuständigkeit und das Verfahren bei der Auf- Geltungsbereich
+sicht über die Stiftungen des privaten und öffentlichen Rechts mit Sitz im
+Kanton Graubünden.
+Art. 2
+Die Finanzverwaltung des Kantons Graubünden ist Aufsichts- und Um- Zuständigkeit
+wandlungsbehörde (nachfolgend Aufsichtsbehörde genannt).
+
+II.
+
+Pflichten der Stiftungen
+
+Art. 3
+Die Stiftung erfüllt die ihr durch Gesetzgebung, Stiftungsurkunde und Grundsatz
+weitere Bestimmungen zugewiesenen Aufgaben.
+Art. 4
+Das oberste Stiftungsorgan unterbreitet der Aufsichtsbehörde unaufgefor- Jährliche Berichterstattung
+dert innert sechs Monaten nach Abschluss des Geschäftsjahres:
+a) die rechtsgültig unterzeichnete Jahresrechnung (Bilanz und Erfolgsrechnung) samt Genehmigungsprotokoll;
+b) das Wertschriftenverzeichnis;
+c) den Bericht der Revisionsstelle;
+d) den Bericht über die Geschäftstätigkeit;
+Art. 5
+Die Stiftung reicht auf Verlangen der Aufsichtsbehörde weitere Unterlagen Weitere
+Unterlagen
+ein.
+1) BR 210.100
+
+1.07.2008
 
 1
 
-Geltungsbereich
+219.100
 
-Diese Verordnung regelt die Zuständigkeit und das Verfahren bei der Aufsicht über die Stiftungen des privaten und
-öffentlichen Rechts sowie über die Vorsorgeeinrichtungen.
-Art.
+Verordnung betreffend die Aufsicht über die Stiftungen
 
-2
+Reglemente
 
-Zuständigkeit
-1. Im Allgemeinen
-a) Grundsatz
+Art. 6
+Neue oder revidierte Reglemente sind der Aufsichtsbehörde unaufgefordert einzureichen.
 
-1 Zuständig zur Ausübung der Aufsicht ist das Gemeinwesen, in dessen Aufgabenkreis die Erfüllung des
+Informationspflicht
 
-Stiftungszweckes fiele, wenn sie zur öffentlichen Aufgabe gemacht würde. Liegt der Stiftungszweck ausserhalb des
-Bereichs öffentlicher Aufgaben oder ergibt sich nach dem Stiftungszweck keine sichere Zuweisung, ist der Kreis der
-Destinatäre massgebend.
-2
+Art. 7
+Die Aufsichtsbehörde ist über Vorgänge in einer Stiftung zu benachrichtigen, die rasches Einschreiten erfordern und auf deren Vermögen oder auf
+deren weitere Tätigkeit wesentlichen Einfluss haben.
 
-2 Das Handelsregisteramt 3 holt zur Frage der Zuständigkeit der Aufsichtsbehörde die Stellungnahme der
+III.
+Grundsatz
 
-Finanzverwaltung ein.
-3 4
-
-Art.
-1
-
-b) Kantonale Aufsichtsbehörde
-
-5 Das Departement für Finanzen und Gemeinden ist kantonale Aufsichtsbehörde. Es nimmt seine Befugnisse durch die
-
-Finanzverwaltung wahr.
-2
-
-6 Gegen Weisungen, Verfügungen oder Entscheide der Finanzverwaltung kann die Verwaltungsbeschwerde gemäss
-
-Verwaltungsrechtspflegegesetz 7 ergriffen werden.
-3
-
-8 Das Departement für Finanzen und Gemeinden ist Umwandlungsbehörde (Art. 25 EGzZGB)
-
-4 9
-
-Art.
-
-2. Vorsorgeeinrichtungen
-
-Die Zuständigkeit betreffend die Aufsicht über die Vorsorgeeinrichtungen richtet sich nach dem Gesetz über die
-berufliche Vorsorge 10 und dem Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge 11 .
-Art.
-
-5
-
-3. Kirchliche Stiftungen
-
-Kirchliche Stiftungen unterstehen der Aufsicht der Religionsgemeinschaft, mit der sie organisch verbunden sind. Fehlen
-Bestimmungen betreffend die Aufsicht, so wird diese für die evangelische Landeskirche vom evangelischen Grossen
-Rat, für die katholische Landeskirche vom Corpus catholicum und für die übrigen Religionsgemeinschaften von der
-kantonalen Aufsichtsbehörde ausgeübt (Art. 3).
-Art.
-
-6
-
-4. Stiftungen des öffentlichen Rechts
-
-1 … 12
-2 Als Einrichtungen des öffentlichen Rechts gelten Stiftungen und Anstalten, welche vom Kanton oder einer Korporation
-
-des öffentlichen Rechts in Erfüllung einer öffentlichen Aufgabe errichtet werden.
-3 Dazu gehören auch Stiftungen, die von Privatpersonen zur Erfüllung einer öffentlichen Aufgabe errichtet und
-
-organisatorisch der öffentlichen Verwaltung der Gemeinde, des Kreises oder des Kantons eingefügt sind.
-Art.
-
-7
-
-Berichterstattung
-1. Im Allgemeinen
-
-1 Der Stiftungsrat hat der Aufsichtsbehörde unaufgefordert die von ihm erlassenen neuen oder revidierten Reglemente
-
-zur Prüfung einzureichen.
-2 Er hat ausserdem der Aufsichtsbehörde unaufgefordert innert sechs Monaten nach Abschluss des Geschäftsjahres
-
-folgende Unterlagen zur Prüfung einzureichen:
-a)
-
-die genehmigte und rechtsgültig unterzeichnete Jahresrechnung im Original sowie das dazugehörige
-Wertschriftenverzeichnis;
-
-b)
-
-den Bericht über die Geschäftstätigkeit;
-
-c)
-
-den Bericht der Kontrollstelle, soweit eine solche vorgesehen ist.
-
-3 Auf Verlangen der Aufsichtsbehörde sind weitere Unterlagen zur Prüfung einzureichen.
-4 Die Prüfung durch die Aufsichtsbehörde bewirkt keine Entlastung der verantwortlichen Organe der Stiftung.
-
-Art.
-
-8
-
-2. Vorsorgeeinrichtungen
-
-Der Stiftungsrat der Vorsorgeeinrichtung hat der Aufsichtsbehörde ausserdem unaufgefordert innert sechs Monaten
-nach Abschluss des Geschäftsjahres folgende Unterlagen zur Prüfung einzureichen:
-a)
-
-den Bericht des Experten für die berufliche Vorsorge über die periodische Überprüfung;
-
-b)
-
-den Bericht über die Einhaltung der Bestimmungen über die Sicherheit und Risikoverteilung, 13 wenn von den
-Erweiterungen der Anlagemöglichkeiten 14 Gebrauch gemacht wird;
-
-c)
-
-den Bericht über die Erfüllung der Informationspflicht gegenüber den Destinatären.
-
-Art.
-
-9
-
-Information der Aufsichtsbehörde
-1. Im Allgemeinen
-
-Der Stiftungsrat benachrichtigt die Aufsichtsbehörde unverzüglich über Vorgänge, die ein rasches Einschreiten erfordern
-und auf ihr Vermögen oder auf ihre weitere Tätigkeit wesentlichen Einfluss haben.
-Art.
-
-10
-
-2. Vorsorgeeinrichtungen
-
-Der Stiftungsrat der Vorsorgeeinrichtung meldet ausserdem insbesondere die Gefährdung von massgeblichen
-Vermögensteilen, Umstrukturierungen von Arbeitgeberfirmen sowie Personalentlassungen.
-Art.
-
-11
-
-Information der Destinatäre
-
-1 Der Stiftungsrat der Vorsorgeeinrichtung stellt den Destinatären die das Vorsorgeverhältnis regelnden Erlasse zu und
-
-informiert sie über deren Änderung oder Aufhebung.
-2 Er erteilt den Destinatären jährlich die sie betreffenden Auskünfte über Beiträge und Ansprüche auf Vorsorge- und
-
-Freizügigkeitsleistungen.
-3 Er informiert die Destinatäre jährlich in geeigneter Form über den Geschäftsgang und gewährt ihnen auf Anfrage
-
-Einblick in die Jahresrechnung und in den Bericht der Kontrollstelle.
-Art.
-
-12 15
-
-Art.
-
-13
+Verfügungen
 
 Aufsichtsmittel
-1. Im Allgemeinen
-
-Die Aufsichtsbehörde trifft geeignete Massnahmen, indem sie insbesondere:
-a)
-
-den Stiftungsorganen oder der Kontrollstelle Weisungen erteilt;
-
-b)
-
-die Änderung oder Neuschrift der Stiftungsurkunde oder anderer Rechtsgrundlagen der Stiftung genehmigt bzw.
-der Umwandlungsbehörde 16 beantragt;
-
-c)
-
-Beschlüsse des Stiftungsrates aufhebt oder ändert;
-
-d)
-
-Stiftungsorgane abberuft und eine interimistische Verwaltung einsetzt;
-
-e)
-
-Expertisen einholt;
-
-f)
-
-die Geschäftsführung und das Rechnungswesen am Sitz der Stiftung prüft;
-
-g)
-
-Ersatzvornahmen anordnet oder die Einsetzung eines Regierungskommissärs beantragt 17 ,
-
-h)
-
-Ordnungsbussen erhebt.
-
-Art.
-
-14
-
-2. Vorsorgeeinrichtungen
-
-Die Aufsichtsbehörde trifft bei Vorsorgeeinrichtungen überdies geeignete Massnahmen, indem sie insbesondere:
-a)
-
-die Registrierung von Vorsorgeeinrichtungen verfügt;
-
-b)
-
-die Änderung oder Löschung im Register für die berufliche Vorsorge verfügt;
-
-c)
-
-dem Experten für die berufliche Vorsorge Weisungen erteilt;
-
-d)
-
-die Vermögensübertragungen oder -aufteilungen unter Vorsorgeeinrichtungen genehmigt;
-
-e)
-
-den Zusammenschluss oder die Aufhebung von Vorsorgeeinrichtungen sowie deren Löschung im Handelsregister
-verfügt;
-
-f)
-
-… 18
-
-Art.
-
-15
-
-Stiftungsakten
-
-1 Die Aufsichtsbehörden haben die Stiftungsakten samt ihren Beschlüssen, Weisungen, Verfügungen und Entscheiden
-
-gesondert und übersichtlich aufzubewahren.
-2 Aufsichtsbehörden, denen mehr als zehn Stiftungen unterstehen, führen ein Stiftungsverzeichnis, welches folgende
-
-Angaben enthält: Name, Sitz, Datum der Eintragung ins Handelsregister, Zweckbestimmung, Vertreter der Stiftung und
-Domiziladresse.
-Art.
-
-16
-
-Aufhebung der Stiftung
-
-Die Löschung der Stiftung im Handelsregister bedarf der Zustimmung der Aufsichtsbehörde, sofern sie nicht vom Richter
-angeordnet wird (Art. 88 ZGB, Art. 104 der Verordnung des Bundesrates über das Handelsregister) 19 .
-Art.
-
-17
-
-Schlussbestimmungen
-
-1 Diese Verordnung tritt am 1. Juli 2003 in Kraft.
-2 Sie ersetzt die Verordnung der Regierung betreffend die Aufsicht über die Stiftungen vom 27. Juni 1994. 20
-
-Endnoten
-1
-
-BR 210.100
 
 2
 
-Fassung gemäss Verordnung über die Anpassung regierungsrätlicher Erlasse im Zusammenhang mit der
-Reorganisation und der Neuunterstellung des Amtes für Zivilrecht vom 1. Februar 2005; tritt rückwirkend auf den 1.
-Januar 2005 in Kraft
+Aufgaben der Aufsichtsbehörde
+
+Art. 8
+1
+Die Aufsichtsbehörde nimmt die ihr von der Gesetzgebung übertragenen
+Aufgaben wahr. Zur Erfüllung ihrer Aufgaben trifft sie die erforderlichen
+Anordnungen. Sie führt ein Register über die klassischen Stiftungen mit
+Sitz im Kanton Graubünden.
+2
+Die Aufsichtsbehörde nimmt Einsicht in die eingereichten Unterlagen.
+Diese Einsichtnahme bewirkt keine Entlastung der verantwortlichen Stiftungsorgane.
+Art. 9
+1
+Die Aufsichtsbehörde erlässt Verfügungen insbesondere über:
+a) die Unterstellung der Stiftung unter ihre Aufsicht;
+b) die Änderung oder Neuschrift der Stiftungsurkunde oder anderer
+Rechtsgrundlagen;
+c) die Genehmigung von Vermögensübertragungen und Fusionen;
+d) die Aufhebung der Stiftung.
+Art. 10
+Die Aufsichtsbehörde trifft zur Behebung von Mängeln geeignete Massnahmen, indem sie insbesondere:
+a) den Stiftungsorganen oder der Revisionsstelle Weisungen erteilt;
+b) Beschlüsse der Stiftungsorgane aufhebt oder ändert;
+c) Stiftungsorgane abberuft und eine interimistische Verwaltung einsetzt;
+d) Expertisen einholt;
+e) die Geschäftsführung und das Rechnungswesen am Sitz der Stiftung
+prüft;
+f) Ersatzvornahmen anordnet;
+g) Bussen verhängt.
+
+1.07.2008
+
+Verordnung betreffend die Aufsicht über die Stiftungen
+
+IV.
+
+219.100
+
+Gebühren
+
+Art. 11
+Die Aufsichtsbehörde erhebt für ihre Aufsichtstätigkeit anhand der jährli- Grundgebühr
+chen Berichterstattung die nachfolgenden Gebühren. Diese richten sich
+nach dem Bruttovermögen gemäss Bilanz.
+BruttovermöGebühr
+gen
+bis
+CHF
+100 000
+CHF
+150
+bis
+CHF
+300 000
+CHF
+250
+bis
+CHF
+500 000
+CHF
+400
+bis
+CHF
+700 000
+CHF
+600
+bis
+CHF
+1 000 000
+CHF
+650
+bis
+CHF
+2 000 000
+CHF
+800
+bis
+CHF
+3 000 000
+CHF
+850
+bis
+CHF
+4 000 000
+CHF
+950
+bis
+CHF
+5 000 000
+CHF
+1 000
+bis
+CHF
+6 000 000
+CHF
+1 200
+bis
+CHF
+8 000 000
+CHF
+1 250
+bis
+CHF
+10 000 000
+CHF
+1 300
+bis
+CHF
+12 000 000
+CHF
+1 650
+bis
+CHF
+14 000 000
+CHF
+1 700
+bis
+CHF
+16 000 000
+CHF
+1 800
+bis
+CHF
+18 000 000
+CHF
+1 900
+bis
+CHF
+20 000 000
+CHF
+2 000
+darüber
+CHF
+2 200
+Art. 12
+Die Gebühren für die weiteren Tätigkeiten der Aufsichtsbehörde betra- Übrige Gebühren
+gen je nach Zeitaufwand:
+– Übernahme der Aufsicht
+CHF
+150 - 2 500
+– Vermögensübertragungen/Fusionen
+CHF
+150 - 2 500
+– Liquidationen
+CHF
+150 - 2 500
+– Urkundenänderungen
+CHF
+150 - 2 500
+– Aufhebungen
+CHF
+150 - 2 500
+– Besondere aufsichtsbehördliche MassnahCHF
+150 - 2 500
+men und Entscheide
+- Mahnungen für ausstehende Jahresberichterstattungen:
+1. Mahnung
+CHF
+50
+2. Mahnung
+CHF
+150
+2
+Für andere Arbeiten der Aufsichtsbehörde werden die Ansätze des Departements für Finanzen und Gemeinden für Dienstleistungen der kantonalen Verwaltung an Dritte in Rechnung gestellt.
+1
+
+1.07.2008
 
 3
 
-Art. 103 der Handelsregisterverordnung; SR 221.411
+219.100
+
+Verordnung betreffend die Aufsicht über die Stiftungen
+
+Gebührenreduktion
+
+Art. 13
+Die Aufsichtsbehörde kann die Gebühren gemäss den vorstehenden Artikeln 11 und 12 bei Vorliegen eines Härtefalles auf begründetes Gesuch
+teilweise, jedoch höchstens bis zum minimalen Ansatz herabsetzen.
+
+Gebührenerhöhung
+
+Art. 14
+Die Gebühren dieser Verordnung können bis auf das Doppelte des einfachen oder des Höchstansatzes festgesetzt werden:
+a) für besonders schwierige und umfangreiche Amtsgeschäfte;
+b) wenn die Amtshandlung ausserhalb der üblichen Arbeitszeit oder des
+Amtssitzes vorgenommen wird;
+c) wenn die Ausfertigung in einer fremden Sprache erfolgt oder eine
+Übersetzung fremdsprachiger Texte vorgenommen wird (Amtsprachen ausgenommen).
+
+V.
+Inkrafttreten:
+Aufhebung
+bisherigen Rechts
+
+Schlussbestimmung
+
+Art. 15
+1
+Diese Verordnung tritt rückwirkend am 1. Januar 2008 in Kraft.
+2
+Auf diesen Zeitpunkt werden aufgehoben:
+a) Verordnung betreffend die Aufsicht über die Stiftungen vom 24. Juni
+2003 (BR 219.100) 1);
+b) Gebührentarif für die Aufsicht über die Stiftungen und die berufliche
+Vorsorge vom 10. Oktober 1993 (BR 219.110) 2).
+
+1) AGS 2003, KA 2084 und AGS 2005, KA 3525
+2) AGS 1993, 2870 und AGS 2003, KA 2083
 
 4
 
-Fassung gemäss Verordnung über die Anpassung regierungsrätlicher Erlasse im Zusammenhang mit der
-Reorganisation und der Neuunterstellung des Amtes für Zivilrecht vom 1. Februar 2005; tritt rückwirkend auf den 1.
-Januar 2005 in Kraft
-
-5
-
-Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4282; am 1. Januar 2007 in Kraft getreten
-
-6
-
-Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen an das
-Verwaltungsrechtspflegegesetz; AGS 2006, KA 2006_5026; am 1. Januar 2007 in Kraft getreten.
-
-7
-
-BR 370.100
-
-8
-
-Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4282; am 1. Januar 2007 in Kraft getreten
-
-9
-
-Fassung gemäss RB vom 17. Oktober 2005; tritt auf den 1. November 2005 in Kraft
-
-10
-
-Nunmehr nach Art. 21a EG zum ZGB, BR 210.100
-
-11
-
-Nunmehr nach der Interkantonalen Vereinbarung über die Ostschweizer BVG- und Stiftungsaufsicht vom 26.
-September 2005, BR 219.160
-
-12
-
-Aufgehoben gemäss Verordnung über die Anpassung regierungsrätlicher Erlasse im Zusammenhang mit der
-Reorganisation und der Neuunterstellung des Amtes für Zivilrecht vom 1. Februar 2005; tritt rückwirkend auf den 1.
-Januar 2005 in Kraft
-
-13
-
-Art. 50 BVV2; SR 831.441.1.
-
-14
-
-Art. 53 bis 56, Art. 56a Abs. 1 und 5 sowie Art. 57 Abs. 2 und 3 BVV2;
-
-15
-
-Aufgehoben gemäss RB vom 17. Oktober 2005; tritt auf den 1. November 2005 in Kraft
-
-16
-
-Art. 25 EGzZGB (BR 210.100)
-
-17
-
-Art. 24 Abs. 3 EGzZGB (BR 210.100)
-
-18
-
-Aufgehoben gemäss RB vom 17. Oktober 2005; tritt auf den 1. November 2005 in Kraft
-
-19
-
-SR 221.411
-
-20
-
-AGS 1994, 3037; AGS 1998, 4165
+1.07.2008

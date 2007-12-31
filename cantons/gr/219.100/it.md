@@ -3,358 +3,299 @@ jurisdiction: "GR"
 number: "219.100"
 title: "Verordnung betreffend die Aufsicht über die Stiftungen"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/48798/it"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/48801/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9202"
 format: "pdf"
 ---
 
-219.100 Ordinanza concernente la vigilanza sulle fondazioni
-emanata dal Governo il 24 giugno 2003
-in base all'art. 21 cpv. 4 della legge d'introduzione al Codice civile svizzero 1
-Art.
+219.100
+
+Ordinanza concernente la vigilanza sulle fondazioni
+emanata dal Governo il 5 febbraio 2008
+visto l'art. 21 cpv. 3 della legge d'introduzione al Codice civile svizzero 1)
+
+I.
+
+Disposizioni generali
+
+Art. 1
+La presente ordinanza disciplina la competenza e la procedura nella vigi- Campo
+lanza sulle fondazioni di diritto privato e pubblico con sede nel Cantone d'applicazione
+dei Grigioni.
+Art. 2
+L'Amministrazione delle finanze del Cantone dei Grigioni è autorità di vi- Competenza
+gilanza e di modificazione (di seguito autorità di vigilanza).
+
+II.
+
+Obblighi delle fondazioni
+
+Art. 3
+La fondazione adempie ai compiti assegnati dalla legislazione, dall'atto di Principio
+fondazione e da altre disposizioni.
+Art. 4
+L'organo supremo della fondazione sottopone spontaneamente all'autorità Rendiconto
+annuale
+di vigilanza entro sei mesi dalla chiusura dell'anno d'esercizio:
+a) il conto annuale validamente firmato (bilancio e conto economico),
+incluso il verbale di approvazione;
+b) l'elenco dei titoli;
+c) la relazione dell'ufficio di revisione;
+d) il rapporto relativo all'attività commerciale;
+Art. 5
+Su richiesta dell'autorità di vigilanza, la fondazione inoltra ulteriore docu- Ulteriore
+documentazione
+mentazione.
+
+1) CSC 210.100
+
+1.7.2008
 
 1
 
-Campo di validità
+219.100
 
-La presente ordinanza disciplina la competenza e la procedura nella vigilanza sulle fondazioni del diritto privato e
-pubblico, nonché sulle istituzioni di previdenza.
-Art.
+Ordinanza concernente la vigilanza sulle fondazioni
+
+Regolamenti
+
+Art. 6
+Regolamenti nuovi o riveduti devono essere sottoposti spontaneamente
+all'autorità di vigilanza.
+
+Obbligo
+d'informazione
+
+Art. 7
+L'autorità di vigilanza deve essere informata in merito a processi in una
+fondazione che richiedono un intervento rapido e che hanno un influsso
+importante sul suo patrimonio o sulla sua ulteriore attività.
+
+III.
+Principio
+
+Disposizioni
+
+Strumenti di
+vigilanza
 
 2
 
-Competenza
-1. In generale
-a) Principio
+Compiti dell'autorità di vigilanza
 
-1 È competente ad esercitare la vigilanza l'ente al quale spetterebbe la realizzazione del fine della fondazione, se questo
-
-divenisse compito pubblico. Se il fine della fondazione non rientra nella sfera dei compiti pubblici o in base al fine non si
-può assegnare la fondazione con sicurezza, fanno stato i destinatari.
+Art. 8
+1
+L'autorità di vigilanza adempie ai compiti assegnati dalla legislazione.
+Per l'adempimento dei suoi compiti adotta le misure necessarie. Essa tiene
+un registro sulle fondazioni classiche con sede nel Cantone dei Grigioni.
 2
+L'autorità di vigilanza prende visione della documentazione inoltrata.
+Questa presa in visione non comporta un discarico degli organi responsabili della fondazione.
+Art. 9
+1
+L'autorità di vigilanza emana disposizioni in particolare su:
+a) l'assoggettamento della fondazione alla sua vigilanza;
+b) la modifica o la nuova stesura dell'atto di fondazione o di altre basi
+giuridiche;
+c) l'approvazione di trasferimenti di patrimonio e di fusioni;
+d) lo scioglimento della fondazione.
+Art. 10
+Per l'eliminazione di vizi, l'autorità di vigilanza prende misure adeguate,
+in particolare:
+a) impartendo direttive agli organi di fondazione o all'ufficio di revisione;
+b) abrogando o modificando decisioni degli organi di fondazione;
+c) revocando gli organi di fondazione e insediando un'amministrazione
+interinale;
+d) commissionando perizie;
+e) esaminando la gestione e la contabilità nella sede della fondazione;
+f) disponendo esecuzioni sostitutive;
+g) comminando multe.
 
-2 In merito alla questione della competenza dell'autorità di vigilanza, l'Ufficio del registro di commercio 3 richiede il
+1.7.2008
 
-parere dell'Ufficio di diritto civile.
-3 4
+Ordinanza concernente la vigilanza sulle fondazioni
 
-Art.
+IV.
+
+219.100
+
+Tasse
+
+Art. 11
+Sulla base del rendiconto annuale, l'autorità di vigilanza riscuote le se- Tassa di base
+guenti tasse per la sua attività di vigilanza. Queste tasse si orientano al patrimonio lordo secondo il bilancio.
+Patrimonio
+Tassa
+lordo
+fino a
+CHF
+100 000
+CHF
+150
+fino a
+CHF
+300 000
+CHF
+250
+fino a
+CHF
+500 000
+CHF
+400
+fino a
+CHF
+700 000
+CHF
+600
+fino a
+CHF
+1 000 000
+CHF
+650
+fino a
+CHF
+2 000 000
+CHF
+800
+fino a
+CHF
+3 000 000
+CHF
+850
+fino a
+CHF
+4 000 000
+CHF
+950
+fino a
+CHF
+5 000 000
+CHF
+1 000
+fino a
+CHF
+6 000 000
+CHF
+1 200
+fino a
+CHF
+8 000 000
+CHF
+1 250
+fino a
+CHF
+10 000 000
+CHF
+1 300
+fino a
+CHF
+12 000 000
+CHF
+1 650
+fino a
+CHF
+14 000 000
+CHF
+1 700
+fino a
+CHF
+16 000 000
+CHF
+1 800
+fino a
+CHF
+18 000 000
+CHF
+1 900
+fino a
+CHF
+20 000 000
+CHF
+2 000
+oltre
+CHF
+2 200
+Art. 12
+Le tasse per le altre attività dell'autorità di vigilanza ammontano, in base Altre tasse
+al tempo impiegato, a:
+– assunzione della vigilanza
+CHF
+150 - 2 500
+– trasferimenti di patrimonio/fusioni
+CHF
+150 - 2 500
+– liquidazioni
+CHF
+150 - 2 500
+– modifiche di atti
+CHF
+150 - 2 500
+– soppressioni
+CHF
+150 - 2 500
+– misure e decisioni speciali dell'autorità di
+CHF
+150 - 2 500
+vigilanza
+– diffide per rendiconti annuali non inoltrati
+1a diffida
+CHF
+50
+2a diffida
+150
+CHF
+2
+Per altri lavori dell'autorità di vigilanza vengono fatturate le tariffe del
+Dipartimento delle finanze e dei comuni per prestazioni di servizi
+dell'Amministrazione cantonale a terzi.
 1
 
-b) Autorità cantonale di vigilanza
-
-5 Il Dipartimento delle finanze e dei comuni è autorità cantonale di vigilanza. Esso si assume le proprie incombenze
-
-tramite l'Amministrazione delle finanze.
-2
-
-6 Contro istruzioni, disposizioni o decisioni dell'Amministrazione delle finanze può essere presentato ricorso
-
-conformemente alla legge sulla giustizia amministrativa 7 .
-1
-
-8 Il Dipartimento delle finanze e dei comuni è autorità di modificazione (art. 25 LICC).
-
-4 9
-
-Art.
-
-2. Istituzioni di previdenza
-
-La competenza relativa alla vigilanza sulle istituzioni di previdenza si conforma alla legge sulla previdenza
-professionale 10 e alla legge federale sulla previdenza professionale per la vecchiaia, i superstiti e l'invalidità 11 .
-Art.
-
-5
-
-3. Fondazioni ecclesiastiche
-
-Le fondazioni ecclesiastiche sono soggette alla vigilanza della comunità religiosa alla quale sono organicamente
-collegate. In assenza di prescrizioni concernenti la vigilanza, essa viene esercitata per la Chiesa evangelica di Stato dal
-Gran Consiglio evangelico, per la Chiesa cattolica di Stato dal Corpus catholicum e per le altre comunità religiose
-dall’autorità cantonale di vigilanza (art. 3).
-Art.
-
-6
-
-4. Fondazioni di diritto pubblico
-
-1 … 12
-2 Sono considerate istituzioni di diritto pubblico le fondazioni e gli istituti costituiti dal Cantone o da una corporazione di
-
-diritto pubblico per assolvere un compito pubblico.
-3 Tra queste rientrano anche fondazioni costituite da privati per assolvere un compito pubblico e incorporate dal punto di
-
-vista organizzativo nell'amministrazione pubblica del comune, del circolo o del Cantone.
-Art.
-
-7
-
-Rapporto
-1. In generale
-
-1 Il consiglio di fondazione deve sottoporre spontaneamente per esame all’autorità di vigilanza i regolamenti nuovi o
-
-riveduti che ha emanato.
-2 Deve inoltre sottoporre spontaneamente per esame all’autorità di vigilanza, entro sei mesi dalla chiusura dell'anno
-
-d'esercizio, i documenti seguenti:
-a)
-
-l’originale del conto annuale approvato e validamente firmato, nonché il relativo elenco titoli;
-
-b)
-
-il rapporto relativo all’attività commerciale;
-
-c)
-
-il rapporto dell’ufficio di revisione, nella misura in cui un tale ufficio sia previsto.
-
-3 Su richiesta dell’autorità di vigilanza devono essere sottoposti ad esame altri documenti.
-4 L’esame da parte dell’autorità di vigilanza non comporta un discarico degli organi responsabili della fondazione.
-
-Art.
-
-8
-
-2. Istituzioni di previdenza
-
-Il consiglio di fondazione dell’istituzione di previdenza deve inoltre sottoporre spontaneamente per esame all’autorità di
-vigilanza, entro sei mesi dalla chiusura dell'anno d'esercizio, i documenti seguenti:
-a)
-
-il rapporto sulla verifica periodica dell’esperto in materia di previdenza professionale;
-
-b)
-
-il rapporto sul rispetto delle disposizioni sulla sicurezza e la ripartizione dei rischi 13 , se si fa uso dell’ampliamento
-delle possibilità di investimento 14 ;
-
-c)
-
-il rapporto sull’adempimento dell’obbligo di informazione verso i destinatari.
-
-Art.
-
-9
-
-Informazione dell’autorità di vigilanza
-1. In generale
-
-Il consiglio di fondazione informa immediatamente l’autorità di vigilanza in merito a processi che richiedono un intervento
-rapido e che hanno un influsso importante sul suo patrimonio o sulla sua ulteriore attività.
-Art.
-
-10
-
-2. Istituzioni di previdenza
-
-Il consiglio di fondazione dell’istituzione di previdenza notifica inoltre in particolare il rischio per parti importanti del
-patrimonio, ristrutturazioni di ditte di datori di lavoro, nonché licenziamenti di personale.
-Art.
-
-11
-
-Informazione dei destinatari
-
-1 Il consiglio di fondazione dell’istituzione di previdenza trasmette ai destinatari gli atti normativi che disciplinano il
-
-rapporto di previdenza e li informa riguardo alla loro modifica o abrogazione.
-2 Fornisce annualmente ai destinatari le relative informazioni sui contributi e sui diritti a prestazioni previdenziali e di
-
-libero passaggio.
-3 Informa annualmente in forma adeguata i destinatari sull’andamento commerciale e consente loro su richiesta di
-
-prendere visione del conto annuale e del rapporto dell’ufficio di revisione.
-Art.
-
-12 15
-
-Art.
-
-13
-
-Strumenti di vigilanza
-1. In generale
-
-L’autorità di vigilanza prende misure adeguate, in particolare:
-a)
-
-impartendo direttive agli organi di fondazione o all’ufficio di revisione;
-
-b)
-
-approvando la modifica o la nuova stesura dell’atto di fondazione o di altre basi giuridiche della fondazione risp.
-richiedendola all’autorità di modifica 16 ;
-
-c)
-
-abrogando o modificando decisioni del consiglio di fondazione;
-
-d)
-
-revocando gli organi di fondazione ed insediando un’amministrazione interinale;
-
-e)
-
-richiedendo perizie;
-
-f)
-
-esaminando la gestione e la contabilità nella sede della fondazione;
-
-g)
-
-disponendo esecuzioni sostitutive o chiedendo l’intervento di un commissario governativo 17 ;
-
-h)
-
-riscuotendo multe disciplinari.
-
-Art.
-
-14
-
-2. Istituzioni di previdenza
-
-Nel caso di istituzioni di previdenza l’autorità di vigilanza prende inoltre misure adeguate, in particolare:
-a)
-
-disponendo la registrazione di istituzioni di previdenza;
-
-b)
-
-disponendo la modifica o la cancellazione nel registro per la previdenza professionale;
-
-c)
-
-impartendo istruzioni all’esperto in previdenza professionale;
-
-d)
-
-approvando trasferimenti o ripartizioni patrimoniali tra le istituzioni di previdenza;
-
-e)
-
-disponendo la fusione o la soppressione di istituzioni di previdenza, nonché la loro cancellazione dal registro di
-commercio;
-
-f)
-
-... 18
-
-Art.
-
-15
-
-Atti di fondazione
-
-1 Le autorità di vigilanza devono conservare separatamente e in modo ordinato gli atti di fondazioni unitamente ai loro
-
-decreti, istruzioni, disposizioni e decisioni.
-2 Autorità di vigilanza le quali soprintendono a più di dieci fondazioni; tengono un elenco delle fondazioni che contiene le
-
-seguenti indicazioni: nome, sede, data dell’iscrizione nel registro di commercio, scopo, rappresentante della fondazione
-e domicilio.
-Art.
-
-16
-
-Soppressione della fondazione
-
-La cancellazione della fondazione dal registro di commercio necessita del consenso dell’autorità di vigilanza, nella
-misura in cui non venga ordinata dal giudice (art. 88 CC, art. 104 ordinanza del Consiglio federale sul registro di
-commercio). 19
-Art.
-
-17
-
-Disposizioni finali
-
-1 La presente ordinanza entra in vigore il 1° luglio 2003.
-2 Essa sostituisce l’ordinanza del Governo concernente la vigilanza sulle fondazioni del 27 giugno 1994. 20
-
-Note finali
-1
-
-CSC 210.100
-
-2
-
-Testo giusta ordinanza sull'adeguamento di atti normativi emanati dal Governo in relazione alla riorganizzazione e alla
-nuova subordinazione dell'Ufficio di diritto civile del 1° feb. 2005; entra in vigore retroattivamente al 1° gen. 2005.
+1.7.2008
 
 3
 
-Art. 103 dell'ordinanza sul registro di commercio, RS 221.411
+219.100
+
+Ordinanza concernente la vigilanza sulle fondazioni
+
+Riduzione delle
+tasse
+
+Art. 13
+In presenza di un caso di rigore, su richiesta motivata l'autorità di vigilanza può ridurre parzialmente, ma al massimo fino alla tassa minima, le
+tasse secondo gli articoli 11 e 12 precedenti.
+
+Aumento delle
+tasse
+
+Art. 14
+Le tasse della presente ordinanza possono essere aumentate fino al doppio
+della tassa semplice o della tassa massima:
+a) per affari ufficiali particolarmente difficili e complessi;
+b) se l'atto d'ufficio avviene al di fuori dell'usuale orario di lavoro o
+della sede ufficiale;
+c) se il documento viene steso in una lingua straniera o se vengono tradotti testi stesi in lingua straniera (escluse le lingue ufficiali).
+
+V.
+Entrata in vigore,
+abrogazione del
+diritto previgente
+
+Disposizione finale
+
+Art. 15
+1
+La presente ordinanza entra in vigore con effetto retroattivo al 1° gennaio 2008.
+2
+A tale data sono abrogate:
+a) Ordinanza concernente la vigilanza sulle fondazioni del 24 giugno
+2003 (CSC 219.100) 1);
+b) Tariffa per la vigilanza sulle fondazioni e per la previdenza professionale del 10 ottobre 1993 (CSC 219.110) 2).
+
+1) AGS 2003, FUC 2084 e AGS 2005, FUC 3525
+2) AGS 1993, 2870 e AGS 2003, FUC 2083
 
 4
 
-Testo giusta ordinanza sull'adeguamento di atti normativi emanati dal Governo in relazione alla riorganizzazione e alla
-nuova subordinazione dell'Ufficio di diritto civile del 1° feb. 2005; entra in vigore retroattivamente al 1° gen. 2005.
-
-5
-
-Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4282; entrato in vigore il 1° gen. 2007
-
-6
-
-Testo giusta ordinanza sull'adeguamento di ordinanze governative alla legge sulla giustizia amministrativa; AGS 2006,
-FUC 2006_5026; entrato in vigore il 1° gen. 2007
-
-7
-
-CSC 370.100
-
-8
-
-Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4282; entrato in vigore il 1° gen. 2007
-
-9
-
-Testo giusta DG del 17 ott. 2005; entra in vigore il 1° nov. 2005
-
-10
-
-Ora all'art. 21a LICC, CSC 210.100
-
-11
-
-Ora alla Convenzione intercantonale sulla vigilanza sulle fondazioni e LPP della Svizzera orientale del 26 set. 2005,
-CSC 219.160.
-
-12
-
-Abrogazione giusta ordinanza sull'adeguamento di atti normativi emanati dal Governo in relazione alla
-riorganizzazione e alla nuova subordinazione dell'Ufficio di diritto civile del 1° feb. 2005; entra in vigore
-retroattivamente al 1° gen. 2005.
-
-13
-
-Art. 50 OPP2; RS 831.441.1
-
-14
-
-Art. da 53 fino a 56, art. 56a cpv. 1 e 5, nonché art. 57 cpv. 2 e 3 OPP2
-
-15
-
-Abrogazione giusta DG del 17 ott. 2005; entra in vigore il 1° nov. 2005
-
-16
-
-Art. 25 LICC (CSC 210.100)
-
-17
-
-Art. 24 cpv. 3 LICC (CSC 210.100)
-
-19
-
-RS 221.411
-
-20
-
-AGS 1994, 3037; AGS 1998, 4165
+1.7.2008
