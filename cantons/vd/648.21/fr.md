@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "648.21"
 title: "LOI sur la dation en paiement d'impôts sur les successions et donations"
 lang: "fr"
-version: "2006-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/0f361bbb-6617-4086-9418-39ef6e2f6348/html"
+version: "2008-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/f7c106c6-b1b3-474c-ac94-abc3f9526273/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21436"
 format: "portal-html"
 ---
@@ -145,7 +145,7 @@ décrète
 
 <sup>2</sup> Dans les autres cas, les frais sont répartis par la Commission d'agrément compte tenu de l'ensemble des circonstances, et notamment du fait que la proposition émanait du contribuable ou de l'Etat.
 
-<sup>3</sup> La décision de la Commission d'agrément relative aux frais est susceptible de recours au Tribunal administratif sans préjudice de la procédure de dation en paiement, dans les trente jours dès la notification du rapport de la Commission d'agrément au contribuable.
+<sup>3</sup> La décision de la Commission d'agrément relative aux frais est susceptible de recours à la Cour de droit administratif et public sans préjudice de la procédure de dation en paiement, dans les trente jours dès la notification du rapport de la Commission d'agrément au contribuable.
 
 <sup>4</sup> L'Administration cantonale des impôts est compétente pour percevoir les frais selon la répartition effectuée par la Commission d'agrément.
 
