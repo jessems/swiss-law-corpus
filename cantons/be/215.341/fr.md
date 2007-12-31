@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.341"
 title: "Gesetz über die amtliche Vermessung"
 lang: "fr"
-version: "1996-09-01"
-source: "https://www.lexfind.ch/tolv/120816/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/120831/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21866"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Loi
 sur la mensuration officielle (LMO)
 Le Grand Conseil du canton de Berne,
-vu l'ordonnance fédérale du 18 novembre 1992 sur la mensuration officielle [RS 211.432.2] ,
+vu l'ordonnance fédérale du 18 novembre 1992 sur la mensuration officielle [RS 211.432.2],
 sur proposition du Conseil-exécutif,
 arrête:
 1. Généralités
@@ -39,10 +39,13 @@ Art. 4
 Surveillance cantonale
 La surveillance cantonale de la mensuration officielle est exercée par l'unité administrative compétente de
 la Direction des travaux publics, des transports et de l'énergie.
-Art. 5
+Art. 5 [Teneur du 28. 11. 2006]
 Programmes de mensuration
-Le service cantonal du cadastre convient avec la Confédération d'un programme annuel et d'un
-programme à long terme des travaux de mensuration.
+1 Le service cantonal du cadastre élabore en collaboration avec les communes un programme de
+
+réalisation pour la mensuration officielle.
+1 Ce programme constitue la base de la convention-programme conclue avec la Confédération.
+
 Art. 6
 Adjudication des travaux
 1 Le Conseil-exécutif règle par voie d'ordonnance l'adjudication des travaux d'abornement, de premier
@@ -54,14 +57,13 @@ relevé, de renouvellement et de mise à jour périodique.
 L'approbation de la Confédération est réservée.
 Art. 7
 Autorisations de dépenses
-1 Le conseil communal est compétent pour autoriser les dépenses incombant à la commune en matière de
 
-mensuration officielle.
+1 Le conseil communal est compétent pour autoriser les dépenses incombant à la commune en matière
 
+de mensuration officielle.
 2 L'organe communal compétent autorise les dépenses découlant des exigences supplémentaires
 
-relatives à la précision de la mensuration (art. 2) et des subventions aux frais d'abornement (art.23, 4 e
-al.).
+relatives à la précision de la mensuration (art. 2) et des subventions aux frais d'abornement (art.23, 4e al.).
 Art. 8
 Prêts
 1 Le canton alloue des avances sous forme de prêts sans intérêts aux communes pour les frais
@@ -114,13 +116,14 @@ Limites communales
 
 requiert l'accord des communes concernées et l'approbation de la Direction des travaux publics, des
 transports et de l'énergie.
-2 Lorsque les communes concernées ne peuvent s'entendre sur le tracé des limites ou que celui-ci ne peut
+2 Lorsque les communes concernées ne peuvent s'entendre sur le tracé des limites ou que celui-ci ne
 
-être approuvé, la décision appartient au Conseil-exécutif.
-3 Les modifications des limites communales sont régies par les dispositions de la Constitution cantonale et
+peut être approuvé, la décision appartient au Conseil-exécutif.
 
-de la législation sur les communes. Sur proposition d'une commune, le Conseil-exécutif peut ordonner la
-correction d'une limite communale inadéquate.
+3 Les modifications des limites communales sont régies par les dispositions de la Constitution cantonale
+
+et de la législation sur les communes. Sur proposition d'une commune, le Conseil-exécutif peut ordonner
+la correction d'une limite communale inadéquate.
 Art. 14
 Limites cantonales
 1 La détermination des limites cantonales nécessite l'accord des cantons concernés.
@@ -146,11 +149,12 @@ antérieurs et les contrats de servitude existants.
 répondent des frais supplémentaires ainsi causés.
 Art. 17
 2. Dans les régions d'exploitation extensive
-1 Dans les régions agricoles et forestières de montagne exploitées de façon extensive selon le cadastre
+1 Dans les régions agricoles et les régions forestières exploitées de façon extensive et situées dans la
 
-de la production animale, dans les régions alpestres et de pâturages ainsi que dans les régions
-improductives, les limites peuvent être déterminées à l'aide d'une description, sur la base de plans, de
-photos aériennes ou de tout autre document approprié.
+région de montagne et la région d’estivage selon le cadastre de la production agricole (zone III) [Teneur du
+28. 11. 2006], dans les régions alpestres et de pâturages ainsi que dans les régions improductives, les
+limites peuvent être déterminées à l'aide d'une description, sur la base de plans, de photos aériennes ou
+de tout autre document approprié.
 2 Une inspection locale aura lieu à titre exceptionnel si la situation est peu claire.
 
 Art. 18
@@ -173,23 +177,27 @@ modifications mineures.
 Art. 20
 Pose des signes de démarcation
 1 La pose des signes de démarcation est régie par le droit fédéral.
+
 2 Outre les exceptions prévues par le droit fédéral, il peut être renoncé à la pose de signes artificiels de
 
 démarcation
-
 a
 
 dans les régions nécessitant un remaniement parcellaire;
 
 b
-c
 
 dans les régions où les signes de démarcation risquent constamment d'être endommagés;
-dans les régions agricoles ou forestières en zone de montagne selon le cadastre de la production
-animale, dans les régions alpestres et de pâturages ainsi que dans les régions improductives;
-entre la chaussée et le trottoir d'une route ou entre deux routes.
+
+c
+
+dans les régions agricoles ou forestières situées dans la région de montagne et la région
+d’estivage selon le cadastre de la production agricole (zone III) [Teneur du 28. 11. 2006] , dans les
+régions alpestres et de pâturages ainsi que dans les régions improductives;
 
 d
+
+entre la chaussée et le trottoir d'une route ou entre deux routes.
 
 Art. 21
 Achèvement des travaux d'abornement
@@ -212,17 +220,17 @@ compétent.
 
 Art. 23
 Frais
-1 La commune répercute les frais d'abornement sur les propriétaires fonciers concernés. Les 3 e et 4 e
+1 La commune répercute les frais d'abornement sur les propriétaires fonciers concernés. Les 3e et 4e
 
 alinéas sont réservés.
 2 Les frais sont dus par la personne à laquelle le bien-fonds appartient au moment de leur facturation par
 
 voie de décision.
-3 Le canton alloue à la commune des subventions de 20 pour cent des frais pris en compte par la
+3 Le canton alloue à la commune des subventions de 30 pour cent des frais pris en compte par la
 
-Confédération pour l'abornement des régions agricoles et forestières en zone de montagne selon le
-cadastre de la production animale, des régions alpestres et de pâturages ainsi que des régions
-improductives.
+Confédération pour l'abornement des limites politiques et des limites de la propriété des régions agricoles
+et des régions forestières exploitées de façon extensive et situées dans la région de montagne et la région
+d’estivage selon le cadastre de la production agricole (zone III). [Teneur du 28. 11. 2006]
 4 La commune peut allouer des subventions aux frais d'abornement.
 
 3. Premier relevé et renouvellement
@@ -236,12 +244,13 @@ et altimétriques 2.
 Art. 25
 Autres éléments
 1 La commune procède au relevé et au renouvellement des autres éléments de la mensuration officielle.
-2 Elle conclut un contrat de droit public avec un tiers à cet effet, à moins qu'elle ne confie cette tâche à son
+2 Elle conclut un contrat de droit public avec un tiers à cet effet, à moins qu'elle ne confie cette tâche à
 
-propre service de mensuration par le biais d'un règlement de service.
+son propre service de mensuration par le biais d'un règlement de service.
 3 Les règlements de service et le contrat établis dans ce sens nécessitent l'approbation du service
 
 cantonal du cadastre.
+
 Art. 26
 Date et exécution des travaux de mensuration
 1 Dans le cadre des programmes de mensuration et d'entente avec la commune, le service cantonal du
@@ -268,9 +277,10 @@ lacunes éventuelles, elle remet le dossier, accompagné de son rapport et de sa
 cantonal du cadastre.
 Art. 28
 Approbation et reconnaissance
-1 Le service cantonal du cadastre approuve le plan du registre foncier, les autres extraits du catalogue des
+1 Le service cantonal du cadastre approuve le plan du registre foncier, les autres extraits du catalogue
 
-données établis en vue de la tenue du registre foncier et, le cas échéant, le plan des zones de glissement.
+des données établis en vue de la tenue du registre foncier et, le cas échéant, le plan des zones de
+glissement.
 2 Il se charge de faire reconnaître l'oeuvre cadastrale par la Confédération.
 
 Art. 29
@@ -279,6 +289,43 @@ Frais
 
 charge du canton.
 2 La commune assume les autres frais du premier relevé et du renouvellement.
+3 Le canton alloue à la commune les subventions suivantes sur les frais pris en compte par la
+
+Confédération: [Introduit le 28. 11. 2006]
+a
+
+Premier relevé et nouveau relevé
+1. les zones construites et les zones à bâtir (zone I): 35 pour cent;
+2. pour les régions agricoles et les régions forestières situées dans la région de plaine
+selon le cadastre de la production agricole (zone II): 45 pour cent;
+3. pour les régions agricoles et les régions forestières situées dans la région de montagne
+et la région d'estivage selon le cadastre de la production agricole (zone III): 45 pour
+cent.
+
+b
+
+Renouvellement
+1. pour les zones construites et les zones à bâtir (zone I): 15 pour cent;
+2. pour les régions agricoles et les régions forestières situées dans la région de plaine
+selon le cadastre de la production agricole (zone II): 20 pour cent;
+3. pour les régions agricoles et les régions forestières situées dans la région de montagne
+et la région d'estivage selon le cadastre de la production agricole (zone III): 30 pour
+cent;
+
+c
+
+Remaniements parcellaires
+1. pour les zones construites et les zones à bâtir (zone I): 20 pour cent;
+2. pour les régions agricoles et les régions forestières situées dans la région de plaine
+selon le cadastre de la production agricole (zone II): 30 pour cent;
+3. pour les régions agricoles et les régions forestières situées dans la région de montagne
+et la région d'estivage selon le cadastre de la production agricole (zone III): 30 pour
+cent.
+
+4 Lorsque, par suite de phénomènes naturels, des mesures sont prises et qu'elles équivalent à un premier
+
+relevé, les taux prévus pour le premier relevé et l'abornement s'appliquent par analogie. [Introduit le 28. 11.
+2006]
 
 4. Mise à jour
 Art. 30
@@ -305,12 +352,11 @@ une nouvelle période de cinq ans.
 4 Le Conseil-exécutif règle les droits et les obligations du géomètre conservateur ou de la géomètre
 
 conservatrice par voie d'ordonnance.
-
 Art. 33
 Compétences du service cantonal du cadastre
-1 Le règlement de service de la commune disposant de son propre service de mensuration et le contrat de
+1 Le règlement de service de la commune disposant de son propre service de mensuration et le contrat
 
-mise à jour nécessitent l'approbation du service cantonal du cadastre.
+de mise à jour nécessitent l'approbation du service cantonal du cadastre.
 2 En cas de violation grave ou répétée des devoirs du géomètre conservateur ou de la géomètre
 
 conservatrice ou pour d'autres justes motifs, le service cantonal du cadastre est habilité à annuler son
@@ -327,6 +373,7 @@ parcellaire est placée sous la responsabilité de l'ingénieur géomètre qui e
 
 documents à remettre.
 Art. 35
+
 Système d'annonces
 1 La notification des décisions rendues en matière de construction au géomètre conservateur ou à la
 
@@ -345,30 +392,32 @@ Mise à jour de l'abornement
 1 Le géomètre conservateur ou la géomètre conservatrice peut être chargé(e) de poser ou de rétablir des
 
 signes de démarcation.
-2 Les signes de démarcation manquants sont posés d'office dans le cadre de la mise à jour des bâtiments.
+2 Les signes de démarcation manquants sont posés d'office dans le cadre de la mise à jour des
+
+bâtiments.
 3 Dans le cadre d'une mise à jour, les limites peuvent être déterminées sur la base de plans, de photos
 
 aériennes ou de tout autre document approprié si les propriétaires fonciers concernés sont d'accord.
-Art. 37
+Art. 37 [Teneur du 28. 11. 2006]
 Frais
 1. Mise à jour périodique et mise à jour des points fixes planimétriques et altimétriques 2
-1 Les communes et le canton assument chacun la moitié des frais restants de la mise à jour périodique,
-
-après déduction des subventions fédérales.
-2 Le canton assume seul les frais de la mise à jour des points fixes planimétriques et altimétriques 2.
-
+Le canton assume, après déduction des subventions fédérales, les frais restants de la mise à jour
+périodique, de la mise à jour des points fixes planimétriques et altimétriques 2 ainsi que des adaptations
+particulières qui présentent un intérêt national exceptionnellement élevé.
 Art. 38
 2. Autres travaux de mise à jour
-1 Le géomètre conservateur ou la géomètre conservatrice et les services de mensuration fixent par voie de
+1 Le géomètre conservateur ou la géomètre conservatrice et les services de mensuration fixent par voie
 
-décision, conformément au tarif des émoluments, le montant dû pour leurs travaux de mise à jour.
+de décision, conformément au tarif des émoluments, le montant dû pour leurs travaux de mise à jour.
 2 Sont astreints au versement d'émoluments
 
 a
-b
 
 le mandant ou la mandante qui requiert une modification des limites de propriétés foncières, la
 pose ou le rétablissement de signes de démarcation;
+
+b
+
 le ou la bénéficiaire d'une autorisation, pour la mise à jour de bâtiments ou d'installations, de
 défrichements ou de reboisements;
 
@@ -377,7 +426,7 @@ c
 la commune, pour la mise à jour des bâtiments et des installations érigés en vertu d'une
 approbation des plans ou pour lesquels une autorisation fait défaut.
 
-3 La commune est habilitée à répercuter sur les auteurs les émoluments au sens du 2 e alinéa, lettre c.
+3 La commune est habilitée à répercuter sur les auteurs les émoluments au sens du 2e alinéa, lettre c.
 4 Le Conseil-exécutif établit un tarif des émoluments en tenant compte des coûts des traitements et des
 
 frais généraux ainsi que d'un supplément pour les profits et risques.
@@ -391,6 +440,7 @@ Compétence
 1 Le géomètre conservateur ou la géomètre conservatrice a pour tâche d'entretenir les éléments de la
 
 mensuration officielle.
+
 2 Il convient de supprimer les erreurs constatées dans le catalogue des données.
 
 Art. 41
@@ -432,7 +482,6 @@ délivrée par ces dernières.
 3 Le Conseil-exécutif règle par voie d'ordonnance les modalités du décompte entre la Confédération, le
 
 canton et la commune disposant de son propre service de mensuration.
-
 7. Voies de droit et exécution
 Art. 45
 Voies de droit
@@ -444,16 +493,24 @@ Ordonnances du Conseil-exécutif
 2 Il règle notamment
 
 a
-b
-c
-d
-e
 
 les émoluments dus pour la mise à jour permanente ainsi que la remise d'extraits et de
 restitutions de la mensuration officielle;
+
+b
+
 les droits et les obligations des géomètres conservateurs et des géomètres conservatrices;
+
+c
+
 l'accès direct par ordinateur aux données de la mensuration officielle;
+
+d
+
 la détermination de couches d'information supplémentaires;
+
+e
+
 le décompte des émoluments perçus pour l'autorisation de l'utilisation commerciale.
 
 8. Dispositions transitoires et finales
@@ -471,7 +528,7 @@ conservatrices
 1 Les contrats conclus entre les arrondissements de mise à jour et les géomètres d'arrondissement
 
 demeurent en vigueur jusqu'à leur échéance au 31 décembre 1997.
-2 La commune qui ne dispose pas de son propre service de mensuration conclut au 1 er janvier 1998 un
+2 La commune qui ne dispose pas de son propre service de mensuration conclut au 1er janvier 1998 un
 
 contrat de mise à jour avec un ingénieur géomètre breveté ou une ingénieure géomètre brevetée.
 Art. 49
@@ -505,14 +562,15 @@ présentation d'un document de mutation signé par un ingénieur géomètre brev
 géomètre brevetée.
 Art. 52
 Avances de frais
-1 L'octroi d'avances sur les frais des premiers relevés est régi par les anciennes dispositions si les contrats
+1 L'octroi d'avances sur les frais des premiers relevés est régi par les anciennes dispositions si les
 
-de mensuration ont été conclus avant l'entrée en vigueur de la présente loi.
+contrats de mensuration ont été conclus avant l'entrée en vigueur de la présente loi.
 2 La mise à jour des oeuvres cadastrales ne fait plus l'objet d'avances de frais.
 3 Les communes concernées sont tenues de rembourser au canton les avances octroyées pour la mise à
 
 jour des oeuvres cadastrales en vertu des anciennes dispositions en quatre annuités égales dans les
 quatre ans à compter de l'entrée en vigueur de la présente loi.
+
 Art. 53
 Mise à jour d'anciennes mensurations
 Les anciennes prescriptions techniques sont applicables à la mise à jour des oeuvres cadastrales
@@ -528,7 +586,7 @@ Les textes législatifs suivants sont abrogés:
 Laufonnais,
 3. décret du 22 novembre 1866 concernant les nouvelles avances cadastrales à faire aux
 communes du Jura bernois et du Laufonnais,
-4. décret du 1 er décembre 1874 concernant les arpentages parcellaires dans l'ancienne partie du
+4. décret du 1er décembre 1874 concernant les arpentages parcellaires dans l'ancienne partie du
 canton,
 5. décret du 23 novembre 1915 relatif à la mise au courant des parcellaires cadastraux,
 6. décret du 26 février 1930 sur l'encouragement des mensurations cadastrales,
@@ -547,14 +605,17 @@ Entrée en vigueur
 2 L'entrée en vigueur peut être échelonnée.
 
 Berne, 15 janvier 1996
-
 Au nom du Grand Conseil,
 le vice-président: Kaufmann
 le chancelier: Nuspliger
-ACE n o 1775 du 3 juillet 1996:
-entrée en vigueur le 1 er septembre 1996, à l'exception des articles 8, 2 e alinéa, 32, 33, 38, 52, 2 e et 3 e
+ACE no 1775 du 3 juillet 1996:
+entrée en vigueur le 1er septembre 1996, à l'exception des articles 8, 2e alinéa, 32, 33, 38, 52, 2e et 3e
 alinéas, 54, dernière partie («Art. 131 Abrogé.») et 55, chiffres 3 et 5.
-Ces articles entreront en vigueur le 1 er janvier 1998.
+Ces articles entreront en vigueur le 1er janvier 1998.
 Appendice
-Modifications
-15 janvier 1996 L ROB 96-60; en vigueur dès le 1. 9. 1996
+15.1.1996 L
+ROB 96–60; en vigueur dès le 1. 9. 1996
+Modification
+28.11.2006 L
+
+ROB 07–89; en vigueur dès le 1. 1. 2008
