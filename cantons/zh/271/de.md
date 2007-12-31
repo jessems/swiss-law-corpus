@@ -1,21 +1,19 @@
 ---
 jurisdiction: "ZH"
 number: "271"
-title: "Gesetzüber den Zivilprozess"
+title: "Zivilprozessordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/124995/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/124999/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22420"
 format: "pdf"
 ---
 
-Zivilprozessordnung
+Zivilprozessordnung (ZPO)
 
 271
 
-Gesetz
-über den Zivilprozess
-(Zivilprozessordnung)
+Zivilprozessordnung (ZPO)52
 (vom 13. Juni 1976)1
 I. Teil: Allgemeine Bestimmungen
 1. Abschnitt: Zuständigkeit
@@ -39,21 +37,19 @@ Person zu stellen.
 § 9.46
 § 10.32
 §§ 11–15.46
+§ 16. 1 Der Gerichtsstand bestimmt sich nach den Verhältnissen Massgebender
+Zeitpunkt
+zur Zeit, da die Klage rechtshängig wird.
+2 Im Fall von Art. 34 Abs. 2 des Gerichtsstandsgesetzes15 ist der
+Zeitpunkt der ersten Einreichung massgebend.44
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 1
 
 271
-Massgebender
-Zeitpunkt
 
-Zivilprozessordnung
-
-§ 16. 1 Der Gerichtsstand bestimmt sich nach den Verhältnissen
-zur Zeit, da die Klage rechtshängig wird.
-2 Im Fall von Art. 34 Abs. 2 des Gerichtsstandsgesetzes15 ist der
-Zeitpunkt der ersten Einreichung massgebend.44
+Zivilprozessordnung (ZPO)
 
 B. Sachliche Zuständigkeit
 Verweisung
@@ -100,16 +96,19 @@ Kosten, Vorbehalte, Begehren um Urteilspublikation und dergleichen
 nicht berücksichtigt, soweit sie neben dem Hauptbegehren geltend
 gemacht werden.
 
+d. Wiederkehrende
+Leistungen
+
+§ 21. Werden periodisch wiederkehrende Leistungen oder Nutzungen gefordert und bezieht sich der Rechtsstreit auf die Leistungspflicht oder das Nutzungsrecht überhaupt, so gilt als Streitwert der
+Kapitalwert. Bei ungewisser oder unbeschränkter Dauer gilt als Kapitalwert in der Regel der zwanzigfache Betrag der einjährigen Leistung
+oder Nutzung, bei Leibrenten jedoch der Barwert.
+
 2
 
-Zivilprozessordnung
+Zivilprozessordnung (ZPO)
 
 271
 
-§ 21. Werden periodisch wiederkehrende Leistungen oder Nut- d. Wiederzungen gefordert und bezieht sich der Rechtsstreit auf die Leistungs- kehrende
-pflicht oder das Nutzungsrecht überhaupt, so gilt als Streitwert der Leistungen
-Kapitalwert. Bei ungewisser oder unbeschränkter Dauer gilt als Kapitalwert in der Regel der zwanzigfache Betrag der einjährigen Leistung
-oder Nutzung, bei Leibrenten jedoch der Barwert.
 § 22. 1 Geht die Klage nicht auf Geldzahlung, ist der Wert mass- e. Geschätzter
 gebend, welchen die Parteien dem Streitgegenstand übereinstimmend Streitwert
 beilegen.
@@ -136,22 +135,20 @@ A. Prozessfähigkeit und Vertretung
 § 27. Eine Partei kann selbständig Prozesse führen, soweit sie Prozessfähigkeit
 handlungsfähig ist.
 a. Grundsatz
+§ 28. 1 Ist Gefahr im Verzug, können urteilsfähige Handlungs- b. Bei Rechtsgefährdung
+unfähige vorläufig selbst das Nötige vorkehren.
+2 Das Gericht gibt dem gesetzlichen Vertreter oder, wenn ein
+solcher nicht bekannt ist, der Vormundschaftsbehörde unverzüglich
+vom Prozess Kenntnis. Nötigenfalls bestellt es vorläufig selbst einen
+Vertreter.
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 3
 
 271
 
-Zivilprozessordnung
-
-b. Bei Rechtsgefährdung
-
-§ 28. 1 Ist Gefahr im Verzug, können urteilsfähige Handlungsunfähige vorläufig selbst das Nötige vorkehren.
-2 Das Gericht gibt dem gesetzlichen Vertreter oder, wenn ein
-solcher nicht bekannt ist, der Vormundschaftsbehörde unverzüglich
-vom Prozess Kenntnis. Nötigenfalls bestellt es vorläufig selbst einen
-Vertreter.
+Zivilprozessordnung (ZPO)
 
 Vertretung
 a. Im
@@ -192,15 +189,19 @@ Liegenschaft, eine Partei mit ausserkantonalem Wohnsitz auch einen
 anderen Vertreter allein zur Verhandlung abordnen. Im Übrigen
 befreien nur wichtige Hinderungsgründe von der Pflicht zum persönlichen Erscheinen.
 
+f. Im Scheidungs- und
+Trennungsprozess
+
+§ 33 a.38 Aus wichtigen Gründen oder auf Antrag des urteilsfähigen Kindes ordnet das Gericht dessen Vertretung an und weist die
+Vormundschaftsbehörde an, einen geeigneten Beistand zu bezeichnen
+(Art. 146 und 147 Abs. 1 ZGB8).
+
 4
 
-Zivilprozessordnung
+Zivilprozessordnung (ZPO)
 
 271
 
-§ 33 a.38 Aus wichtigen Gründen oder auf Antrag des urteils- f. Im Scheifähigen Kindes ordnet das Gericht dessen Vertretung an und weist die dungs- und
-Vormundschaftsbehörde an, einen geeigneten Beistand zu bezeichnen Trennungsprozess
-(Art. 146 und 147 Abs. 1 ZGB9).
 § 34. 1 Wer eine Partei vertritt, bedarf einer schriftlichen oder zu ProzessProtokoll erklärten Vollmacht. Das Gericht kann verlangen, dass die vollmacht
 a. Erfordernis
 Unterschrift des Vertretenen beglaubigt wird.
@@ -229,22 +230,19 @@ treten oder als Beklagte belangt werden, wenn sie an einem Rechts- Streitgenosse
 verhältnis beteiligt sind, über das für alle Beteiligten nur im gleichen
 Sinn entschieden werden kann.
 2 Rechtzeitige Prozesshandlungen eines Streitgenossen, ausgenommen Rechtsmittelerklärungen, wirken auch für säumige Streitgenossen.
-
-1. 1. 07 - 55
+§ 40. 1 Mehrere Personen können gemeinsam als Kläger auf- Einfache
+treten oder als Beklagte belangt werden, wenn für die Ansprüche das Streitgenossen
+Gericht zuständig sowie die gleiche Verfahrensart vorgesehen ist und
+wenn sich die Ansprüche überdies im wesentlichen auf die gleichen
+Tatsachen und Rechtsgründe stützen.
+1. 1. 08 - 59
 
 5
 
 271
 
-Zivilprozessordnung
+Zivilprozessordnung (ZPO)
 
-Einfache
-Streitgenossen
-
-§ 40. 1 Mehrere Personen können gemeinsam als Kläger auftreten oder als Beklagte belangt werden, wenn für die Ansprüche das
-Gericht zuständig sowie die gleiche Verfahrensart vorgesehen ist und
-wenn sich die Ansprüche überdies im wesentlichen auf die gleichen
-Tatsachen und Rechtsgründe stützen.
 2 Jeder Streitgenosse kann den Prozess unabhängig von den andern
 führen.
 3 Aus zureichenden Gründen kann das Gericht den Rechtsstreit
@@ -289,16 +287,16 @@ b. Wirkungen
 
 § 45. 1 Der Nebenintervenient nimmt den Prozess in der Lage
 auf, in der er ihn vorfindet.
-
-6
-
-Zivilprozessordnung
-
-271
-
 2 Er kann zu Gunsten der unterstützten Partei Angriffs- und Verteidigungsmittel vorbringen und Rechtsmittel einlegen. Das Vorgebrachte gilt als von der Hauptpartei erklärt, soweit es von ihr nicht
 ausdrücklich bestritten wird oder mit ihren Prozesshandlungen in
 Widerspruch steht.
+
+6
+
+Zivilprozessordnung (ZPO)
+
+271
+
 3 Der Prozess darf durch den Beitritt des Nebenintervenienten
 nicht wesentlich verzögert werden.
 
@@ -325,23 +323,21 @@ ihrer Stelle in den Prozess einzutreten.
 3 Der Erwerber nimmt den Prozess in der Lage auf, in der er ihn
 vorfindet.
 
-1. 1. 07 - 55
+3. Abschnitt: Grundsätze des Verfahrens
+§ 50. 1 Alle am Prozess Beteiligten haben nach Treu und Glauben Verhalten
+im Prozess
+zu handeln.
+2 Insbesondere sollen die Parteien zur Verfolgung ihrer Rechte nicht
+wissentlich ungerechte Prozesse führen und sich nur erlaubter Mittel
+bedienen. Dem Gericht gegenüber sind sie zur Wahrheit verpflichtet.
+1. 1. 08 - 59
 
 7
 
 271
 
-Zivilprozessordnung
+Zivilprozessordnung (ZPO)
 
-3. Abschnitt: Grundsätze des Verfahrens
-Verhalten
-im Prozess
-
-§ 50. 1 Alle am Prozess Beteiligten haben nach Treu und Glauben
-zu handeln.
-2 Insbesondere sollen die Parteien zur Verfolgung ihrer Rechte nicht
-wissentlich ungerechte Prozesse führen und sich nur erlaubter Mittel
-bedienen. Dem Gericht gegenüber sind sie zur Wahrheit verpflichtet.
 3 Böswillige oder mutwillige Prozessführung der Parteien wird disziplinarisch geahndet.
 
 Interesse
@@ -366,31 +362,37 @@ sowie bei Prozessen, für welche das beschleunigte oder ein einfaches
 und rasches Verfahren vorgeschrieben ist.
 2 Dem einfachen und raschen Verfahren unterstehen:
 1. Unterhalts- und Unterstützungssachen (Art. 280 Abs. 1 und
-Art. 329 Abs. 3 ZGB9);
+Art. 329 Abs. 3 ZGB8);
 2. Miet- und Pachtstreitigkeiten über Wohn- und Geschäftsräume
 sowie Streitigkeiten aus landwirtschaftlicher Pacht (Art. 274 d
 und 301 OR11; Art. 47 Abs. 1 BG über die landwirtschaftliche
 Pacht12);
-3.48 Arbeitsstreitigkeiten und Streitigkeiten aus der Arbeitsvermittlung und dem Personalverleih (Art. 10 und Art. 23 AVG19) bis zu
+48
+3. Arbeitsstreitigkeiten und Streitigkeiten aus der Arbeitsvermittlung und dem Personalverleih (Art. 10 und Art. 23 AVG19) bis zu
 einem Streitwert von Fr. 30 000 sowie Streitigkeiten nach Gleichstellungsgesetz2;
 4. Streitigkeiten wegen unlauteren Wettbewerbs (Art. 13 UWG14)
 ohne Streitwert und bis zu einem solchen von Fr. 8000;
 5. Streitigkeiten aus Verträgen zwischen Konsumenten und Anbietern (gestützt auf Art. 31sexies Abs. 3 BV erlassene Bundesgesetze)
 bis zu einem Streitwert von Fr. 8000;
-6.38 das gerichtliche Verfahren betreffend fürsorgerische Freiheitsentziehung (Art. 397 f Abs. 1 ZGB9).
+6.38 das gerichtliche Verfahren betreffend fürsorgerische Freiheitsentziehung (Art. 397 f Abs. 1 ZGB8).
 3 Prozesse, für welche das Bundesrecht das einfache und rasche
 Verfahren neu einführt, unterstehen den gleichen Regeln wie die Verfahren gemäss Abs. 2.
-8
 
-Zivilprozessordnung
+Einstellung
+des Verfahrens
 
-271
-
-§ 53 a.45 1 Aus zureichenden Gründen und im Fall von Art. 36 Einstellung
-Abs. 1 des Gerichtsstandsgesetzes15 kann das Verfahren eingestellt des Verfahrens
+§ 53 a.45 1 Aus zureichenden Gründen und im Fall von Art. 36
+Abs. 1 des Gerichtsstandsgesetzes15 kann das Verfahren eingestellt
 werden.
 2 Im Fall von Art. 35 Abs. 1 des Gerichtsstandsgesetzes15 muss das
 Verfahren eingestellt werden.
+
+8
+
+Zivilprozessordnung (ZPO)
+
+271
+
 § 54. 1 Es ist Sache der Parteien, dem Gericht das Tatsächliche Verhandlungsdes Rechtsstreits darzulegen. Dieses legt seinem Verfahren nur be- und
 Dispositionshauptete Tatsachen zugrunde.
 maxime
@@ -424,19 +426,18 @@ rensart und die gleiche sachliche Zuständigkeit wie für die Hauptklage
 vorgesehen sind.45 Verändert eine Widerklage wegen des Streitwerts
 die sachliche Zuständigkeit, so wird der Prozess von Amtes wegen
 dem zuständigen Gericht zur Weiterführung überwiesen.
+2 Eine beim Gericht rechtshängige Widerklage bleibt bestehen,
+auch wenn die Hauptklage dahinfällt.45
+3 Das Gericht kann die Widerklage abtrennen, wenn dadurch das
+Verfahren gefördert wird.
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 9
 
 271
 
-Zivilprozessordnung
-
-2 Eine beim Gericht rechtshängige Widerklage bleibt bestehen,
-auch wenn die Hauptklage dahinfällt.45
-3 Das Gericht kann die Widerklage abtrennen, wenn dadurch das
-Verfahren gefördert wird.
+Zivilprozessordnung (ZPO)
 
 Klageänderung
 
@@ -474,23 +475,23 @@ wenn die unterliegende Partei sich in guten Treuen zur Prozessführung
 veranlasst sah oder wenn dem Kläger die genaue Bezifferung seines
 Anspruchs nicht zuzumuten war und seine Klage grundsätzlich gutgeheissen wurde.
 4 Dem Kind dürfen im Scheidungs- oder Trennungsprozess der
-Eltern keine Gerichtskosten auferlegt werden (Art. 147 Abs. 3 ZGB9).38
+Eltern keine Gerichtskosten auferlegt werden (Art. 147 Abs. 3 ZGB8).38
 
 b. Bei Gegenstandslosigkeit
 und Vergleich
 
 § 65. 1 Wird der Prozess gegenstandslos oder entfällt das rechtliche Interesse an der Klage, entscheidet das Gericht nach Ermessen
 über die Kostenfolge.
-10
-
-Zivilprozessordnung
-
-271
-
 2 Bei einem Vergleich werden die Kosten in der Regel den Parteien
 je zur Hälfte auferlegt, wenn sie nichts anderes vereinbart haben.
 Solche Vereinbarungen sind für das Gericht nicht verbindlich, wenn
 dadurch die Gerichtskasse benachteiligt wird.
+
+10
+
+Zivilprozessordnung (ZPO)
+
+271
 
 § 66. 1 Hat eine Partei unnötigerweise Kosten verursacht, werden c. Unnötige
 Kosten
@@ -519,25 +520,22 @@ Diese Regelung gilt entsprechend für Dritte, welche nach § 66 Abs. 3
 kostenpflichtig sind.
 2 Bei einem Vergleich werden den Parteien keine Prozessentschädigungen zugesprochen, wenn sie nichts anderes vereinbart haben.
 § 68 a.38 1 Im Scheidungs- oder Trennungsprozess der Eltern darf b. Im Scheidas Kind nicht zur Bezahlung einer Prozessentschädigung verpflichtet dungs- und
-Trennungswerden (Art. 147 Abs. 3 ZGB9).
+Trennungswerden (Art. 147 Abs. 3 ZGB8).
 prozess
 2 Das Gericht entscheidet nach Massgabe des Kindsrechts über den
 Anpruch des Kindes auf Prozessentschädigung. Im Übrigen gilt § 89
 sinngemäss.
+§ 69. Die Prozessentschädigung wird nach Ermessen festgesetzt. c. Bemessung
+Die Parteien können dem Gericht bis zur Fällung des Entscheides ihre
+Rechnung vorlegen.
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 11
 
 271
 
-Zivilprozessordnung
-
-c. Bemessung
-
-§ 69. Die Prozessentschädigung wird nach Ermessen festgesetzt.
-Die Parteien können dem Gericht bis zur Fällung des Entscheides ihre
-Rechnung vorlegen.
+Zivilprozessordnung (ZPO)
 
 Streitgenossen
 
@@ -583,15 +581,15 @@ allfällige Staatsverträge;
 die Verwertung angeordnet wurde oder wenn sie innert der genannten Zeit eine gerichtliche Nachlassstundung verlangt hat;
 3. wenn auf sie provisorische oder definitive inländische oder ausländische Verlustscheine oder Pfandausfallscheine bestehen oder
 wenn sie sonst als zahlungsunfähig erscheint;
+4. wenn sie aus einem erledigten und nicht mehr weiterziehbaren
+Verfahren vor einer zürcherischen Gerichts- oder Verwaltungsbehörde Kosten oder Bussen schuldet;
 
 12
 
-Zivilprozessordnung
+Zivilprozessordnung (ZPO)
 
 271
 
-4. wenn sie aus einem erledigten und nicht mehr weiterziehbaren
-Verfahren vor einer zürcherischen Gerichts- oder Verwaltungsbehörde Kosten oder Bussen schuldet;
 5. wenn sie eine juristische Person oder Handelsgesellschaft ist, die
 sich in Liquidation befindet oder welcher der Aufschub der Konkurseröffnung bewilligt wurde;
 6. wenn sie ein Verein oder eine Stiftung und nicht im Handelsregister eingetragen ist;
@@ -615,9 +613,10 @@ leisten.
 zu leisten, wenn die Kautionsgründe bei allen Streitgenossen vor- bei notwendiger
 Streitgenossenliegen.
 schaft
-39
+52
 
 1.
+
 2.
 3.
 4.
@@ -625,7 +624,7 @@ schaft
 § 78.34 Keine Kautionen werden auferlegt:
 Verfahren ohne
 in Verfahren betreffend Scheidung und Trennung auf gemein- Kautionspflicht
-sames Begehren;
+sames Begehren und betreffend gerichtliche Auflösung der eingetragenen Partnerschaft auf gemeinsames Begehren;
 im einfachen und raschen Verfahren;
 im Verfahren vor Friedensrichter;
 im Verfahren betreffend Gegendarstellung.
@@ -635,20 +634,16 @@ Ermessen festgesetzt. Sie kann nachträglich erhöht oder herabgesetzt a. Höhe 
 der Kaution
 werden.
 2 Die Kaution kann in bar, durch Hinterlegung solider Wertschriften oder durch hinreichende Garantie einer im Kanton Zürich niedergelassenen Bank geleistet werden.
-
-1. 1. 07 - 55
+§ 80. 1 Leistet der Kläger, Widerkläger oder Rechtsmittelkläger b. Säumnisdie ihm auferlegte oder nachträglich erhöhte Kaution nicht fristgerecht, folgen
+so wird auf seine Klage oder sein Rechtsmittel nicht eingetreten.
+1. 1. 08 - 59
 
 13
 
 271
 
-Zivilprozessordnung
+Zivilprozessordnung (ZPO)
 
-b. Säumnisfolgen
-
-§ 80. 1 Leistet der Kläger, Widerkläger oder Rechtsmittelkläger
-die ihm auferlegte oder nachträglich erhöhte Kaution nicht fristgerecht,
-so wird auf seine Klage oder sein Rechtsmittel nicht eingetreten.
 2 Ist der Beklagte oder Widerbeklagte säumig und hat er die Klage
 oder Widerklage noch nicht beantwortet, so gilt § 130. Im Übrigen
 wird sein Vorbringen berücksichtigt, soweit es unbestritten geblieben
@@ -693,16 +688,15 @@ b. Wirkungen
 § 85. 1 Die unentgeltliche Prozessführung befreit die Partei von
 der Pflicht zur Bezahlung der Gerichtskosten und zur Leistung von
 Kautionen und Barvorschüssen.
-
-14
-
-Zivilprozessordnung
-
-271
-
 2 Die Bewilligung kann auch nur teilweise erteilt werden und sich
 insbesondere auf eine Befreiung von Kautionen und Barvorschüssen
 beschränken.
+
+14
+
+Zivilprozessordnung (ZPO)
+
+271
 
 § 86. Die unentgeltliche Prozessführung kann auch für das Sühn- c. Im Sühnverfahren
 verfahren bewilligt werden.
@@ -738,14 +732,14 @@ des Gesuches
 geltlichen Prozessführung oder Vertretung im Lauf des Prozesses der Bewilligung
 dahin, kann das Gericht die erteilte Bewilligung zurückziehen.
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 15
 
 271
 c. Nachzahlungspflicht
 
-Zivilprozessordnung
+Zivilprozessordnung (ZPO)
 
 § 92. Kommt die Partei, der die unentgeltliche Prozessführung
 oder Vertretung bewilligt wurde, durch den Ausgang des Prozesses
@@ -797,14 +791,14 @@ Rechtsbegehren in bestimmte Form und stellt dem Kläger unverzüglich von Amtes 
 
 16
 
-Zivilprozessordnung
+Zivilprozessordnung (ZPO)
 
 271
 
 3 Ergibt sich in der Sühnverhandlung, dass beide Parteien mit der
-Scheidung oder Trennung einverstanden sind, und stellen sie dort
-schriftlich ein gemeinsames Scheidungsbegehren, so überweist der
-Friedensrichter das Verfahren an das zuständige Scheidungsgericht.38
+Scheidung, Trennung oder Auflösung einverstanden sind, und stellen
+sie dort schriftlich ein gemeinsames Scheidungsbegehren bzw. ein
+gemeinsames Begehren auf Auflösung der eingetragenen Partnerschaft, so überweist der Friedensrichter das Verfahren an das zuständige Gericht.52
 
 § 99. 1 Bleibt der Kläger der Sühnverhandlung ohne genügende b. Ohne SühnEntschuldigung fern, schreibt der Friedensrichter die Klage als einst- verhandlung
 weilen zurückgezogen ab.
@@ -833,18 +827,20 @@ Weisung ausgestellt und an den Kläger versandt wurde.
 ten seit Ausstellung der Weisung beim Gericht rechtshängig, gilt die der Weisung
 Klage als einstweilen zurückgezogen.
 
-B. Rechtshängigkeit der Klage
-§ 102.34 1 Wo nichts anderes bestimmt ist, wird der Rechtsstreit Einreichung
-durch Einreichung der Weisung beim Gericht rechtshängig gemacht. der Weisung
-
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 17
 
 271
 
-Zivilprozessordnung
+Zivilprozessordnung (ZPO)
 
+B. Rechtshängigkeit der Klage
+Einreichung
+der Weisung
+
+§ 102.34 1 Wo nichts anderes bestimmt ist, wird der Rechtsstreit
+durch Einreichung der Weisung beim Gericht rechtshängig gemacht.
 2 Hat der Beklagte im Sühnverfahren Widerklage erhoben, wird sie
 durch Einreichung der Weisung ebenfalls rechtshängig. Im Fall von
 Art. 9 Abs. 2 IPRG17 wird die vor dem Friedensrichter erhobene Widerklage sofort rechtshängig.
@@ -887,15 +883,15 @@ nennen. Der Streitwert soll beziffert und das Rechtsbegehren kurz
 begründet werden.
 2 Ist der Prozess nach § 125 im schriftlichen Verfahren zu behandeln, so ist eine schriftliche Klagebegründung einzureichen, die den
 Erfordernissen von § 113 genügt.
-3 Hat eine Behörde Frist zur Klage angesetzt, ist diese Anordnung
-einzureichen.
 
 18
 
-Zivilprozessordnung
+Zivilprozessordnung (ZPO)
 
 271
 
+3 Hat eine Behörde Frist zur Klage angesetzt, ist diese Anordnung
+einzureichen.
 4 Erfüllt der Kläger die Anforderungen von Abs. 1 bis 3 nicht, setzt
 ihm das Gericht unter der Androhung, dass sonst auf die Klage nicht
 eingetreten werde, eine kurze Frist zur Behebung des Mangels an.
@@ -906,8 +902,7 @@ Rechts1. Klageänderung ist nur noch gemäss § 61 sowie zur Verdeut- der
 hängigkeit
 lichung des Rechtsbegehrens, zum Nachbringen von Nebenpunkten und zur Berichtigung von Rechnungsirrtümern zulässig.
 2.45 Wird eine weitere, identische Klage rechtshängig gemacht, verfährt das Gericht nach Art. 35 des Gerichtsstandsgesetzes15.
-45
-3. Die Klage kann nicht unter Vorbehalt der Wiedereinbringung
+3.45 Die Klage kann nicht unter Vorbehalt der Wiedereinbringung
 zurückgezogen werden, ausser zur Verbesserung bei fehlerhafter
 Klageeinleitung. Art. 34 Abs. 2 des Gerichtsstandsgesetzes15 bleibt
 vorbehalten und gilt auch für Fälle der sachlichen Unzuständigkeit.
@@ -928,19 +923,21 @@ besteht, ein gehöriger Sühnversuch führe zur gütlichen Erledigung.
 einer neuen Weisung, eines Vergleichs oder einer Klageanerkennung
 angesetzt unter der Androhung, dass bei Säumnis auf seine Klage nicht
 eingetreten werde.
-§ 110. 1 Das Gericht trifft die geeigneten vorsorglichen Massnah- Vorsorgliche
-men, wenn glaubhaft gemacht wird, dass einer Partei ein nicht leicht Massnahmen
-wiedergutzumachender Nachteil, besonders durch Veränderung des
-bestehenden Zustands, drohe.
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 19
 
 271
 
-Zivilprozessordnung
+Zivilprozessordnung (ZPO)
 
+Vorsorgliche
+Massnahmen
+
+§ 110. 1 Das Gericht trifft die geeigneten vorsorglichen Massnahmen, wenn glaubhaft gemacht wird, dass einer Partei ein nicht leicht
+wiedergutzumachender Nachteil, besonders durch Veränderung des
+bestehenden Zustands, drohe.
 2 In Fällen besonderer Dringlichkeit wird auf Antrag sofort eine
 vorläufige Anordnung getroffen, über deren Aufrechterhaltung als
 vorsorgliche Massnahme nach Anhörung der Gegenpartei entschieden wird. Dieser kann statt dessen eine Frist von höchstens zehn Tagen
@@ -975,19 +972,16 @@ Verfahren zu wiederholen ist.
 4 Überweisungen dieser Art unterbrechen die Rechtshängigkeit
 nicht.
 
-Behauptungslast
-
-§ 113. Im Hauptverfahren ist das Streitverhältnis darzustellen
-und das Begehren zu begründen. Die Parteien haben ihre Behauptungen bestimmt und vollständig aufzustellen und sich im einzelnen über
-das Vorbringen des Gegners auszusprechen. Beweismittel sollen schon
-im Hauptverfahren vorgelegt oder bezeichnet werden.
-
 20
 
-Zivilprozessordnung
+Zivilprozessordnung (ZPO)
 
 271
 
+§ 113. Im Hauptverfahren ist das Streitverhältnis darzustellen Behauptungsund das Begehren zu begründen. Die Parteien haben ihre Behauptun- last
+gen bestimmt und vollständig aufzustellen und sich im einzelnen über
+das Vorbringen des Gegners auszusprechen. Beweismittel sollen schon
+im Hauptverfahren vorgelegt oder bezeichnet werden.
 § 114. Die Parteien sind mit Anträgen zur Sache, Tatsachen- Verspätetes
 behauptungen, Einreden und Bestreitungen ausgeschlossen, die sie Vorbringen
 mit ihrem letzten Vortrag oder in ihrer letzten Rechtsschrift nicht vor- a. Grundsatz
@@ -1017,13 +1011,13 @@ berichtigen oder zu vereinfachen, insbesondere im Sinne von § 55.
 3 Die Referentenaudienz kann mit einem Augenschein und mit
 einer Vergleichsverhandlung verbunden werden.
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 21
 
 271
 
-Zivilprozessordnung
+Zivilprozessordnung (ZPO)
 
 B. Mündliches Verfahren
 Anwendungsbereich
@@ -1081,7 +1075,7 @@ so kann das Hauptverfahren für sie schriftlich durchgeführt werden.
 
 22
 
-Zivilprozessordnung
+Zivilprozessordnung (ZPO)
 
 271
 
@@ -1117,17 +1111,16 @@ Hauptverhandlung angedroht
 Entschuldigung fernblieb;
 3. einer Partei, die der Referentenaudienz ohne genügende Entschuldigung fernblieb.
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 23
 
 271
 
-Zivilprozessordnung
+Zivilprozessordnung (ZPO)
 
-3 Im Falle einer Scheidung oder Trennung auf gemeinsames Begehren erfolgt die Vorladung unter der Androhung, dass bei Ausbleiben
-eines oder beider Ehegatten auf das Begehren nicht eingetreten
-würde.38
+3 Im Falle einer Scheidung oder Trennung auf gemeinsames Begehren oder einer Auflösung der eingetragenen Partnerschaft auf gemeinsames Begehren erfolgt die Vorladung unter der Androhung, dass bei
+Ausbleiben eines oder beider Ehegatten oder einer oder beider Partnerinnen oder Partner auf das Begehren nicht eingetreten würde.52
 
 Säumnis im
 schriftlichen
@@ -1140,7 +1133,7 @@ Mangels Frist angesetzt unter der Androhung, dass bei erneuter Säumnis des Klä
 Verzicht auf Einreden angenommen werde.
 2 Diese Säumnisfolgen werden schon bei der ersten Aufforderung
 zur Einreichung der Klagebegründung oder Klageantwort angedroht:
-1. dem Beklagten, welcher der Sühneverhandlung ohne genügende
+1. dem Beklagten, welcher der Sühnverhandlung ohne genügende
 Entschuldigung fernblieb;
 2. einer Partei, die der Referentenaudienz ohne genügende Entschuldigung fernblieb.
 
@@ -1172,10 +1165,9 @@ Beweisgegenstand
 
 § 133.34 Beweis wird erhoben über erhebliche streitige Tatsachen,
 über Gewohnheitsrecht sowie über Handelsübungen und Ortsgebräuche. Hat das Gericht davon sichere Kenntnis, ist der Beweis nicht abzunehmen.
-
 24
 
-Zivilprozessordnung
+Zivilprozessordnung (ZPO)
 
 271
 
@@ -1215,13 +1207,13 @@ vor Beginn der Beweisabnahme vorgebracht werden.
 bezeichnet darin die zugelassenen Beweismittel und trifft die für die
 Abnahme der Beweise nötigen Anordnungen.
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 25
 
 271
 
-Zivilprozessordnung
+Zivilprozessordnung (ZPO)
 
 Direkter
 Beweisabnahmebeschluss
@@ -1278,7 +1270,7 @@ namentlich die Verweigerung der Mitwirkung bei der Beweiserhebung.
 
 26
 
-Zivilprozessordnung
+Zivilprozessordnung (ZPO)
 
 271
 
@@ -1317,13 +1309,13 @@ der Befragung
 durch das Gericht gestellt.
 2 Die Parteien können Ergänzungsfragen beantragen oder sie mit
 Bewilligung des Gerichts selbst stellen.
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 27
 
 271
 
-Zivilprozessordnung
+Zivilprozessordnung (ZPO)
 
 3 Der Befragte darf nur mit Bewilligung des Gerichts schriftliche
 Unterlagen benützen.
@@ -1349,14 +1341,18 @@ Zeugnisverweigerungsrecht
 a. Für alle
 Aussagen
 
-§ 158. Das Zeugnis können verweigern:
-1. die Blutsverwandten und Verschwägerten beider Parteien in gerader Linie und bis zum zweiten Grad der Seitenlinie; dasselbe
-gilt für das Stief- und Adoptivverhältnis oder ein diesem ähnliches Pflegeverhältnis;
-2. der Ehegatte und die geschiedenen Ehegatten einer Partei, letztere aber nur, sofern sich das Zeugnis auf die Zeit vor der Scheidung bezieht;
-3.47 die Lebenspartnerin oder der Lebenspartner einer Partei, sofern
-die beiden seit mindestens einem Jahr in einem gemeinsamen
-Haushalt leben; im Falle der Beendigung des gemeinsamen Haushaltes, sofern sich das Zeugnis auf die Zeit vor der Beendigung
-bezieht;
+§ 158.52 Das Zeugnis können verweigern:
+1. die Blutsverwandten und Verschwägerten beider Parteien in
+gerader Linie und bis zum zweiten Grad der Seitenlinie; dasselbe
+gilt für das Stief-, Partnerschafts- und Adoptivverhältnis oder ein
+diesem ähnliches Pflegeverhältnis;
+2. der Ehegatte, die eingetragene Partnerin oder der eingetragene
+Partner einer Partei;
+2 a. der geschiedene Ehegatte, die ehemalige Partnerin oder der ehemalige Partner einer Partei nach Auflösung der eingetragenen
+Partnerschaft, sofern sich das Zeugnis auf die Zeit vor der Scheidung oder der Auflösung der Partnerschaft bezieht;
+3. die Person, die mit einer Partei seit mindestens einem Jahr in faktischer Lebensgemeinschaft mit gemeinsamem Haushalt lebt; im
+Falle der Beendigung des gemeinsamen Haushaltes, sofern sich
+das Zeugnis auf die Zeit vor der Beendigung bezieht;
 4. der Vormund oder Beistand einer Partei.
 
 b. Für besondere Aussagen
@@ -1365,18 +1361,18 @@ b. Für besondere Aussagen
 1. Aussagen, die zur Schande oder zum unmittelbaren Nachteil des
 Zeugen oder der in § 158 Ziffern 1 und 2 genannten Personen
 gemacht werden müssten;
+
+28
+
+Zivilprozessordnung (ZPO)
+
+271
+
 2. Aussagen über Amtsgeheimnisse, solange die zuständige Behörde
 den Zeugen nicht zur Aussage ermächtigt hat. Der Zeuge hat den
 entsprechenden Entscheid einzuholen; das Gesuch kann auch vom
 Gericht gestellt werden. Die zuständige Behörde wägt das öffentliche Interesse und jenes privater Beteiligter an der Geheimhaltung gegen das Interesse an der Wahrheitsfindung im Prozess ab;
 sie kann die privaten Beteiligten vor ihrem Entscheid anhören.
-
-28
-
-Zivilprozessordnung
-
-271
-
 3.49 Aussagen über Tatsachen, welche dem Zeugen in seiner Stellung
 als Seelsorger, Arzt, Anwalt oder als deren Hilfsperson anvertraut
 worden sind oder die er in dieser Stellung wahrgenommen hat. Der
@@ -1390,7 +1386,7 @@ Geheimhaltung dasjenige des Beweisführers an der Offenbarung
 2 Sinngemäss gilt dies auch für Fabrikations- und Geschäftsgeheimnisse.
 § 160 a.38 Wer bei einer Ehe- oder Familienberatung oder bei d. Geheimniseiner Stelle für Familienmediation für die Ehegatten tätig gewesen ist, schutz in
 kann weder Zeugnis ablegen noch mündlich oder schriftlich Auskunft Ehesachen
-erteilen (Art. 139 Abs. 3 ZGB9).
+erteilen (Art. 139 Abs. 3 ZGB8).
 § 161. Wer als Zeuge in Frage kommt, kann von den Verhandlun- Ausschluss
 von den
 gen ausgeschlossen werden.
@@ -1404,17 +1400,18 @@ innert Frist genügend entschuldigt, so hat er die durch seine Säumnis
 verursachten Kosten und Entschädigungen zu tragen. Überdies kann
 er mit Ordnungsbusse bestraft oder, nach ergangener Androhung,
 polizeilich vorgeführt werden.
-2 Verweigert der Zeuge unbefugt die Aussage, wird er nach ergangener Androhung durch das erkennende Gericht mit Busse bis Fr. 500
-bestraft. Wenn er die Weigerung fortsetzt, wird er dem Strafrichter zur
-Bestrafung wegen Ungehorsams überwiesen. Die zivilrechtliche Schadenersatzpflicht des Zeugen gegenüber dem Beweisführer bleibt vorbehalten.50
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 29
 
 271
 
-Zivilprozessordnung
+Zivilprozessordnung (ZPO)
+
+2 Verweigert der Zeuge unbefugt die Aussage, wird er nach ergangener Androhung durch das erkennende Gericht mit Busse bis Fr. 500
+bestraft. Wenn er die Weigerung fortsetzt, wird er dem Strafrichter zur
+Bestrafung wegen Ungehorsams überwiesen. Die zivilrechtliche Schadenersatzpflicht des Zeugen gegenüber dem Beweisführer bleibt vorbehalten.50
 
 Form der
 Einvernahme
@@ -1465,18 +1462,15 @@ führt das Gericht einen Augenschein durch. Wenn die Umstände es
 rechtfertigen, wird der Augenschein einem Sachverständigen übertragen.
 2 Kann ein Gegenstand ohne Nachteil vor Gericht gebracht werden, ist er wie eine Urkunde einzureichen.
 
-Duldungspflicht
-
-§ 170. 1 Eine Partei hat den Augenschein an ihrer Person und an
-den Sachen in ihrem Gewahrsam zu dulden. Ihre Weigerung würdigt
-das Gericht nach § 148.
-
 30
 
-Zivilprozessordnung
+Zivilprozessordnung (ZPO)
 
 271
 
+§ 170. 1 Eine Partei hat den Augenschein an ihrer Person und an Duldungspflicht
+den Sachen in ihrem Gewahrsam zu dulden. Ihre Weigerung würdigt
+das Gericht nach § 148.
 2 Ein Dritter hat den Augenschein an seiner Person und an den
 Sachen in seinem Gewahrsam zu dulden, sofern er nicht bei sinngemässer Anwendung von §§ 158–160 zur Weigerung berechtigt ist.
 Unbefugte Weigerung zieht die in § 163 Abs. 2 genannten Folgen nach
@@ -1507,13 +1501,13 @@ Fragestellung an den Sachverständigen zu äussern und Änderungsoder Ergänzung
 3 Dem Sachverständigen werden die zur Erfüllung seines Auftrags
 notwendigen Akten zur Verfügung gestellt.
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 31
 
 271
 
-Zivilprozessordnung
+Zivilprozessordnung (ZPO)
 
 Erhebungen
 
@@ -1573,7 +1567,7 @@ am Verfahren
 
 32
 
-Zivilprozessordnung
+Zivilprozessordnung (ZPO)
 
 271
 
@@ -1611,13 +1605,13 @@ ler anhalten, ein Diktat niederzuschreiben.
 2 Bei Weigerung einer Partei wird nach § 148, bei Weigerung eines
 Dritten nach § 163 Abs. 2 verfahren.
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 33
 
 271
 
-Zivilprozessordnung
+Zivilprozessordnung (ZPO)
 
 4. Abschnitt: Erledigung des Prozesses
 Endentscheid
@@ -1670,7 +1664,7 @@ und der Rückzug wegen fehlerhafter Klageeinleitung zur Verbesserung sind davon 
 
 34
 
-Zivilprozessordnung
+Zivilprozessordnung (ZPO)
 
 271
 
@@ -1698,39 +1692,44 @@ Entscheid.
 
 6. Abschnitt: Besondere Vorschriften für Prozesse über den
 Personenstand und für familienrechtliche Prozesse
-§ 195 a.38 Klagen auf Scheidung oder Trennung der Ehe werden Klageanhebung
-mit Anhebung vor dem Friedensrichter rechtshängig (Art. 136 Abs. 2 beim Friedensrichter
-ZGB9).
-§ 196.39 Ohne Sühnverfahren werden beim Einzelrichter durch Direkte Klageerhebung beim
+§ 195 a.52 Klagen auf Scheidung oder Trennung der Ehe oder auf Klageanhebung
+gerichtliche Auflösung der eingetragenen Partnerschaft werden mit An- beim Friedenshebung vor dem Friedensrichter rechtshängig (Art. 136 Abs. 2 ZGB8). richter
+§ 196.52 Ohne Sühnverfahren werden beim Einzelrichter durch Direkte Klageerhebung beim
 schriftliche Eingabe rechtshängig gemacht:
 Einzelrichter39
-9
-1. Klagen auf Ungültigerklärung der Ehe (Art. 106 und 108 ZGB );
+8
+1. Klagen auf Ungültigerklärung der Ehe (Art. 106 und 108 ZGB )
+und auf Ungültigkeit der eingetragenen Partnerschaft (Art. 9 und
+10 PartG9);
 2. gemeinsame Scheidungs- und Trennungsbegehren (Art. 111, 112
-und 117 ZGB9);
-3. Klagen auf Feststellung des Personen- und Familienstandes sowie
-auf Anfechtung des Kindesverhältnisses;
+und 117 ZGB8) und gemeinsame Begehren auf Auflösung der eingetragenen Partnerschaft (Art. 29 PartG9);
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 35
 
 271
 
-Zivilprozessordnung
+Zivilprozessordnung (ZPO)
 
+3. Klagen auf Feststellung des Personen- und Familienstandes sowie
+auf Anfechtung des Kindesverhältnisses;
 4. Klagen auf Ergänzung oder Änderung von Entscheiden, soweit sie
 die Folgen einer Scheidung, Trennung oder Ungültigerklärung der
-Ehe betreffen, unter Vorbehalt der Zuständigkeit der Vormundschaftsbehörde gemäss Art. 134 Abs. 3 und 4 ZGB9;
+Ehe oder einer gerichtlichen Auflösung oder Ungültigerklärung
+der eingetragenen Partnerschaft betreffen, unter Vorbehalt der
+Zuständigkeit der Vormundschaftsbehörde gemäss Art. 134 Abs. 3
+und 4 ZGB8;
 5. Klagen auf Änderung von Entscheiden über den Unterhaltsbeitrag
-an das Kind (Art. 286 Abs. 2 und 3 ZGB9);
-6. Klagen der entmündigten Person auf Zustimmung zur Eheschliessung (Art. 94 Abs. 2 ZGB9).
+an das Kind (Art. 286 Abs. 2 und 3 ZGB8);
+6. Klagen der entmündigten Person auf Zustimmung zur Eheschliessung (Art. 94 Abs. 2 ZGB8) oder zur Eintragung einer Partnerschaft (Art. 3 Abs. 2 PartG9).
 § 196 a.40
 Zivilstandsurkunden
 und Belege
 
-§ 197.39 Mit der Klage oder dem gemeinsamen Scheidungs- oder
-Trennungsbegehren sind die erforderlichen Zivilstandsurkunden (Familienschein, Geburtsschein usw.) und Belege einzureichen.
+§ 197.52 Mit der Klage oder dem gemeinsamen Begehren auf
+Scheidung oder Trennung der Ehe oder auf gerichtliche Auflösung der
+eingetragenen Partnerschaft sind die erforderlichen Zivilstandsurkunden (Familienschein, Geburtsschein usw.) und Belege einzureichen.
 
 Verfahren
 a. Parteibefragung
@@ -1754,23 +1753,25 @@ sind zulässig, wenn sie unumgänglich sind. Die Leitung des Krankenhauses entl�
 jedoch schon vor Ablauf einer solchen Frist, sobald seine Anwesenheit
 für die Begutachtung nicht mehr nötig ist.
 
-c. Novenrecht
-
-§ 200. 1 Klageänderung und Widerklage sind auch im Berufungsund Rekursverfahren nach Massgabe von §§ 267 und 278 zulässig.
-2 In Prozessen über Ehescheidung oder Ehetrennung sind in der
-Begründung und Beantwortung des Rechtsmittels zudem neue Rechtsbegehren zulässig, soweit sie durch neue Tatsachen oder Beweismittel
-veranlasst worden sind (Art. 138 Abs. 1 ZGB9). § 115 bleibt vorbehalten.38
 36
 
-Zivilprozessordnung
+Zivilprozessordnung (ZPO)
 
 271
 
-§ 201. Im Prozess auf Ungültigerklärung der Ehe, welcher durch Ehesachen
-Klage eines Dritten eingeleitet wird, kann jeder Ehegatte gegen den a. Klagen
-Dritter
+§ 200. 1 Klageänderung und Widerklage sind auch im Berufungs- c. Novenrecht
+und Rekursverfahren nach Massgabe von §§ 267 und 278 zulässig.
+2 In Prozessen über Ehescheidung oder Ehetrennung oder über
+gerichtliche Auflösung einer eingetragenen Partnerschaft sind in der
+Begründung und Beantwortung des Rechtsmittels zudem neue Rechtsbegehren zulässig, soweit sie durch neue Tatsachen oder Beweismittel
+veranlasst worden sind (Art. 138 Abs. 1 ZGB8). § 115 bleibt vorbehalten.52
+§ 201. Im Prozess auf Ungültigerklärung der Ehe, welcher durch Ehe- und
+Klage eines Dritten eingeleitet wird, kann jeder Ehegatte gegen den Partnerschaftssachen52
 andern selbständig Rechtsbegehren stellen.
-§ 201 a.38 1 Eine Bestätigung gemäss Art. 111 Abs. 2 ZGB9 ist b. Scheidung auf
+a. Klagen
+Dritter
+
+§ 201 a.38 1 Eine Bestätigung gemäss Art. 111 Abs. 2 ZGB8 ist b. Scheidung auf
 sowohl bei der umfassenden Einigung als auch bei der Teileinigung gemeinsames
 Begehren
 erforderlich.
@@ -1780,7 +1781,7 @@ Hauptverfahren durch.
 3 Ergibt sich nach der ersten Anhörung oder nach Ablauf der Bedenkfrist, dass die Voraussetzungen für eine Scheidung oder Trennung
 auf gemeinsames Begehren nicht erfüllt sind, so trifft der Einzelrichter
 einen Endentscheid und setzt jedem Ehegatten Frist an, um zu erklären, ob er das Scheidungs- oder Trennungsbegehren durch eine
-Klage ersetzen will (Art. 113 ZGB9).
+Klage ersetzen will (Art. 113 ZGB8).
 § 201 b.38 1 Die Anhörung der Kinder erfolgt durch den Einzel- c. Anhörung
 richter oder durch den Referenten des Gerichts. Er kann damit eine der Kinder
 geeignete Drittperson beauftragen.
@@ -1796,27 +1797,39 @@ Stellung zu nehmen.
 § 202. 1 Mit dem Entscheid über Scheidung, Trennung oder Un- d. Folgen der
 Scheidung,
 gültigkeit der Ehe werden auch die Folgen geregelt.39
-Trennung oder
-2 Die güterrechtliche Auseinandersetzung der Parteien kann geUngültigtrennt und gesondert beurteilt werden, wenn sie mit erheblichen Wei- erklärung39
-terungen verbunden ist und die Ordnung der andern Scheidungsfolgen
-nicht davon abhängt.39
-3 Sind die Voraussetzungen von Art. 142 ZGB9 und Art. 25 a FZG20
-gegeben, überweist das Gericht die Streitsache dem Sozialversicherungsgericht zur Durchführung der Teilung der Austrittsleistungen.38
-§ 203.48 1 Wird die Vaterschaftsklage vom Beklagten anerkannt, Vaterschaftsund Unterhaltsso stellt der Einzelrichter durch Verfügung die Vaterschaft fest.
-sachen
 
-1. 1. 07 - 55
+Trennung oder
+Ungültigerklärung39
+
+1. 1. 08 - 59
 
 37
 
 271
 
-Zivilprozessordnung
+Zivilprozessordnung (ZPO)
 
+2 Die güterrechtliche Auseinandersetzung der Parteien kann getrennt und gesondert beurteilt werden, wenn sie mit erheblichen Weiterungen verbunden ist und die Ordnung der andern Scheidungsfolgen
+nicht davon abhängt.39
+3 Sind die Voraussetzungen von Art. 142 ZGB8 und Art. 25 a FZG20
+gegeben, überweist das Gericht die Streitsache dem Sozialversicherungsgericht zur Durchführung der Teilung der Austrittsleistungen.38
+
+e. Eingetragene
+Partnerschaften
+
+§ 202 a.51 1 Auf die gerichtliche Auflösung oder Ungültigerklärung eingetragener Partnerschaften sind § 201, § 201 a Abs. 2 und 3 und
+§ 202 sinngemäss anwendbar.
+2 Zum Entscheid über den Anspruch auf persönlichen Verkehr mit
+den Kindern der eingetragenen Partnerin oder des eingetragenen Partners gemäss Art. 27 Abs. 2 PartG9 überweist das Gericht die Streitsache der Vormundschaftsbehörde.
+
+Vaterschaftsund Unterhaltssachen
+
+§ 203.48 1 Wird die Vaterschaftsklage vom Beklagten anerkannt,
+so stellt der Einzelrichter durch Verfügung die Vaterschaft fest.
 2 Wird die Unterhaltsklage anerkannt, so nimmt der Einzelrichter
 davon Vormerk und verpflichtet die beklagte Partei zu den anerkannten Leistungen.
 3 Ebenso verfährt der Einzelrichter, wenn er einen von den Parteien geschlossenen Unterhaltsvertrag genehmigt (Art. 287 Abs. 3 und
-288 Abs. 2 Ziffer 1 ZGB9).
+288 Abs. 2 Ziffer 1 ZGB8).
 
 7. Abschnitt: Besondere Vorschriften für das Verfahren betreffend fürsorgerische Freiheitsentziehung33
 Verfahrensleitung
@@ -1827,92 +1840,90 @@ die Akten bei. Es stellt das Begehren unverzüglich den Verfahrensbeteiligten zu
 über Begehren betreffend vorsorgliche Massnahmen und aufschiebende Wirkung sowie von Amtes wegen über die Bestellung eines
 Rechtsbeistands.
 
-Wirkung
-des Gesuchs
-auf die
-Behandlung
-
-§ 203 b.33 Wer bei der Einweisung ein Gesuch um gerichtliche Beurteilung ankündigt oder nach der Einweisung ein solches einreicht,
-darf grundsätzlich nicht gegen seinen Willen behandelt werden. Ist in
-Notfällen, insbesondere bei Selbst- oder Fremdgefährdung, eine Behandlung unumgänglich, muss sie verhältnismässig sein und umgehend
-dokumentiert werden.
-
-Offizialmaxime
-
-§ 203 c.33 1 Das Gericht stellt den Sachverhalt von Amtes wegen
-fest.
-2 Es holt das psychiatrische Gutachten gemäss Art. 397 e Ziffer 5
-ZGB9 vor der Hauptverhandlung ein.
-
-Persönliche
-Befragung
-und Hauptverhandlung
-
-§ 203 d.33 1 Spätestens vier Arbeitstage nach Eingang des Gesuchs befragt das Gericht die betroffene Person persönlich und führt
-in der Regel die Hauptverhandlung durch.
-2 Kann die betroffene Person aus gesundheitlichen Gründen nicht
-persönlich befragt werden oder verweigert sie die Aussage, entscheidet
-das Gericht auf Grund der Akten. Es würdigt die Aussageverweigerung nach freier Überzeugung gemäss § 148.
-
-Entscheid
-Verfahrensbeteiligte
-
-§ 203 e.33 1 Das Gericht fällt unmittelbar nach der Hauptverhandlung den Entscheid, sofern keine dringenden Beweise abzunehmen sind.
-Es berücksichtigt dabei die Vorbringen der Verfahrensbeteiligten.
 38
 
-Zivilprozessordnung
-2
-
-1.
-2.
-3.
-
-4.39
+Zivilprozessordnung (ZPO)
 
 271
 
-Als Verfahrensbeteiligte gelten:
-die betroffene Person;
-die Anstaltsleitung, sofern die Einweisung durch einen Arzt erfolgt ist;
-die Vormundschaftsbehörde, wenn sie die Einweisung verfügt hat
+§ 203 b.33 Wer bei der Einweisung ein Gesuch um gerichtliche Be- Wirkung
+urteilung ankündigt oder nach der Einweisung ein solches einreicht, des Gesuchs
+die
+darf grundsätzlich nicht gegen seinen Willen behandelt werden. Ist in auf
+Behandlung
+Notfällen, insbesondere bei Selbst- oder Fremdgefährdung, eine Behandlung unumgänglich, muss sie verhältnismässig sein und umgehend
+dokumentiert werden.
+§ 203 c.33 1 Das Gericht stellt den Sachverhalt von Amtes wegen Offizialmaxime
+fest.
+2 Es holt das psychiatrische Gutachten gemäss Art. 397 e Ziffer 5
+ZGB8 vor der Hauptverhandlung ein.
+§ 203 d.33 1 Spätestens vier Arbeitstage nach Eingang des Ge- Persönliche
+suchs befragt das Gericht die betroffene Person persönlich und führt Befragung
+und Hauptin der Regel die Hauptverhandlung durch.
+verhandlung
+2 Kann die betroffene Person aus gesundheitlichen Gründen nicht
+persönlich befragt werden oder verweigert sie die Aussage, entscheidet
+das Gericht auf Grund der Akten. Es würdigt die Aussageverweigerung nach freier Überzeugung gemäss § 148.
+§ 203 e.33 1 Das Gericht fällt unmittelbar nach der Hauptverhand- Entscheid
+lung den Entscheid, sofern keine dringenden Beweise abzunehmen sind. Verfahrensbeteiligte
+Es berücksichtigt dabei die Vorbringen der Verfahrensbeteiligten.
+2 Als Verfahrensbeteiligte gelten:
+1. die betroffene Person;
+2. die Anstaltsleitung, sofern die Einweisung durch einen Arzt erfolgt ist;
+3. die Vormundschaftsbehörde, wenn sie die Einweisung verfügt hat
 oder wenn sie vormundschaftliche Massnahmen, die über die
 Vermögensverwaltung hinausgehen, angeordnet oder das Verfahren für solche Massnahmen eingeleitet hat;
-die der betroffenen Person nahestehenden Personen.
-
+4.39 die der betroffenen Person nahestehenden Personen.
 § 203 f.33 Wird das Gesuch gutgeheissen, kann das Gericht der Prozessgesuchstellenden Person eine Prozessentschädigung aus der Gerichts- entschädigung
 kasse zusprechen.
 
-III. Teil: Summarisches Verfahren
-1. Abschnitt: Allgemeine Vorschriften
-§ 204. Die Verfahrensvorschriften der vorstehenden Teile dieses Verweisung
-Gesetzes gelten sinngemäss für das summarische Verfahren, soweit
-dieser Teil oder andere Gesetze nichts anderes bestimmen.
-§ 205. Das Begehren wird beim Einzelrichter mündlich oder Einleitung
-des Verfahrens
-schriftlich rechtshängig gemacht und soll kurz begründet werden.
-§ 206. Steht dem Eintreten auf das Begehren nichts entgegen, so Verhandlung
-wird eine mündliche Verhandlung angeordnet oder dem Beklagten
-Gelegenheit zur schriftlichen Antwort gegeben.
-§ 207. Bleibt der Kläger der Verhandlung fern, wird auf Grund Säumnisfolgen
-der Akten entschieden. Ist seine Anwesenheit nötig, kann ihn der a. Kläger
-Richter unter der Androhung vorladen, dass bei Ausbleiben auf das
-Begehren nicht eingetreten werde.
-§ 208. Bleibt der Beklagte der Verhandlung ohne genügende b. Beklagter
-Entschuldigung fern oder beantwortet er das Begehren nicht auf erste
-Aufforderung hin, so wird Anerkennung der Sachdarstellung des Klägers und Verzicht auf Einreden angenommen.
-§ 209. 1 Als Beweismittel sind die persönliche Befragung der Par- Beweismittel
-teien nach § 149, schriftliche Auskünfte, Augenschein und Urkunden a. Zulässigkeit
-zulässig.
-
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 39
 
 271
 
-Zivilprozessordnung
+Zivilprozessordnung (ZPO)
 
+III. Teil: Summarisches Verfahren
+1. Abschnitt: Allgemeine Vorschriften
+Verweisung
+
+§ 204. Die Verfahrensvorschriften der vorstehenden Teile dieses
+Gesetzes gelten sinngemäss für das summarische Verfahren, soweit
+dieser Teil oder andere Gesetze nichts anderes bestimmen.
+
+Einleitung
+des Verfahrens
+
+§ 205. Das Begehren wird beim Einzelrichter mündlich oder
+schriftlich rechtshängig gemacht und soll kurz begründet werden.
+
+Verhandlung
+
+§ 206. Steht dem Eintreten auf das Begehren nichts entgegen, so
+wird eine mündliche Verhandlung angeordnet oder dem Beklagten
+Gelegenheit zur schriftlichen Antwort gegeben.
+
+Säumnisfolgen
+a. Kläger
+
+§ 207. Bleibt der Kläger der Verhandlung fern, wird auf Grund
+der Akten entschieden. Ist seine Anwesenheit nötig, kann ihn der
+Richter unter der Androhung vorladen, dass bei Ausbleiben auf das
+Begehren nicht eingetreten werde.
+
+b. Beklagter
+
+§ 208. Bleibt der Beklagte der Verhandlung ohne genügende
+Entschuldigung fern oder beantwortet er das Begehren nicht auf erste
+Aufforderung hin, so wird Anerkennung der Sachdarstellung des Klägers und Verzicht auf Einreden angenommen.
+
+Beweismittel
+a. Zulässigkeit
+
+§ 209. 1 Als Beweismittel sind die persönliche Befragung der Parteien nach § 149, schriftliche Auskünfte, Augenschein und Urkunden
+zulässig.
 2 Andere Beweismittel werden nur zugelassen, wenn der Kläger
 nicht nach §§ 221 und 226 auf das ordentliche Verfahren verwiesen
 werden kann oder wenn sie das Verfahren nicht wesentlich verzögern.
@@ -1935,30 +1946,28 @@ Rechtskraft
 § 212. 1 Die Entscheide im summarischen Verfahren stehen hinsichtlich der Rechtskraft denjenigen im ordentlichen Verfahren gleich.
 2 Ein zurückgezogenes Vollstreckungsbegehren kann erneuert
 werden, bis es erfüllt ist.
+40
+
+Zivilprozessordnung (ZPO)
+
+271
+
 3 Ist die Berechtigung des Begehrens lediglich glaubhaft zu machen,
 ist das ordentliche Gericht an den Entscheid im summarischen Verfahren nicht gebunden.
 4 Fehlerhafte Anordnungen, die auf einseitigen Antrag ergangen
 sind, können aufgehoben oder abgeändert werden, wenn nicht gesetzliche Vorschriften oder Gründe der Rechtssicherheit entgegenstehen.
 
 2. Abschnitt: Schuldbetreibungs- und Konkurssachen24
-Zuständigkeit
+§ 213.36 Der Einzelrichter entscheidet im summarischen Verfah- Zuständigkeit
 des
+ren über:
 Einzelrichters
-
-§ 213.36 Der Einzelrichter entscheidet im summarischen Verfahren über:
 1. die Zulassung des nachträglichen Rechtsvorschlages bei Gläubigerwechsel (Art. 77 SchKG16);
 2. die Rechtsöffnung (Art. 80–84 und Art. 279 SchKG16);
 3. die Aufhebung und Einstellung einer Betreibung (Art. 85
 SchKG16);
 4. die Aufnahme eines Güterverzeichnisses und die Anordnung vorsorglicher Massnahmen (Art. 83, 162, 170, 183 und 341 SchKG16);
 5. die Konkurseröffnung (Art. 166, 188, 190–192 und 309 SchKG16);
-
-40
-
-Zivilprozessordnung
-
-271
-
 5 a. die Anerkennung eines ausländischen Konkursdekrets und die
 Anordnung sichernder Massnahmen (Art. 167 Abs. 1, 168
 IPRG17);
@@ -1975,6 +1984,15 @@ summarischen Konkursverfahrens (Art. 230 und 231 SchKG16);
 11. die Bewilligung eines Arrestes (Art. 272 SchKG16) und die Auferlegung oder Änderung einer Arrestkaution (Art. 273 SchKG16);
 12. die Anerkennung eines von einer ausländischen Behörde genehmigten Nachlassverfahrens oder eines ähnlichen Verfahrens
 (Art. 175 IPRG17);
+
+1. 1. 08 - 59
+
+41
+
+271
+
+Zivilprozessordnung (ZPO)
+
 13. die Bewilligung des Rechtsvorschlages bei der Feststellung des
 neuen Vermögens (Art. 265 a Abs. 1–3 SchKG16);
 14. die Einsprache gegen den Arrestbefehl (Art. 278 SchKG16);
@@ -1984,319 +2002,425 @@ neuen Vermögens (Art. 265 a Abs. 1–3 SchKG16);
 18. die Anordnung der Gütertrennung (Art. 68 b Abs. 5 SchKG16);
 19. die Beseitigung von Einreden gegen ausserkantonale Entscheide
 (Art. 79 Abs. 2 SchKG16).
-§ 214.36 Die auf Geldzahlung oder Sicherheitsleistung gerichteten Rechtsöffnung
-rechtskräftigen Entscheide der Verwaltungsinstanzen des Kantons bei öffentlichZürich, seiner Gemeinden und seiner andern öffentlichrechtlichen rechtlichen
+Rechtsöffnung
+bei öffentlichrechtlichen
 Entscheiden
+
+§ 214.36 Die auf Geldzahlung oder Sicherheitsleistung gerichteten
+rechtskräftigen Entscheide der Verwaltungsinstanzen des Kantons
+Zürich, seiner Gemeinden und seiner andern öffentlichrechtlichen
 Körperschaften stehen hinsichtlich der Rechtsöffnung vollstreckbaren
-16
-gerichtlichen Urteilen gleich (Art. 80 Abs. 2 Ziffer 3 SchKG ).
+gerichtlichen Urteilen gleich (Art. 80 Abs. 2 Ziffer 3 SchKG16).
 
-1. 1. 07 - 55
-
-41
-
-271
-
-Zivilprozessordnung
-
-3. Abschnitt: Geschäfte auf Grund des Zivilgesetzbuches9
+3. Abschnitt: Geschäfte auf Grund des Zivilgesetzbuches8
 und des Obligationenrechtes11
 Geschäfte
 auf Grund
 des ZGB
-a. Zuständigkeit des Einzelrichters
+a. Zuständigkeit
+des Einzelrichters
 
 § 215.34 Der Einzelrichter entscheidet im summarischen Verfahren auf Grund des Zivilgesetzbuches über:
 a. Personenrecht:
-1. das Begehren um Gegendarstellung (Art. 28 l ZGB9):
-1 a. die Verschollenerklärung (Art. 35 ZGB9);
-2.39 die Bereinigung des Zivilstandsregisters (Art. 42 Abs. 1 ZGB9);
-3. die Feststellung von Leben und Tod einer Person (Art. 49
-Abs. 2 ZGB9);
+1.
+das Begehren um Gegendarstellung (Art. 28 l ZGB8):
+1 a. die Verschollenerklärung (Art. 35 ZGB8);
+2.39 die Bereinigung des Zivilstandsregisters (Art. 42 Abs. 1
+ZGB8);
+3.
+die Feststellung von Leben und Tod einer Person (Art. 49
+Abs. 2 ZGB8);
+52
 b. Familienrecht:
 4.40
 5.40
 6.
-6 a. die Ermächtigung eines Ehegatten zur Vertretung der ehelichen Gemeinschaft (Art. 166 ZGB9);
-6 b. die Ermächtigung eines Ehegatten zum Verkauf sowie zur
-Kündigung oder sonstigen Beschränkung der Rechte an der
-Wohnung der Familie (Art. 169 ZGB9);
-6 c. die Verpflichtung eines Ehegatten oder eines Dritten zur Auskunfterteilung (Art. 170 ZGB9);
-7. Massnahmen zum Schutz der ehelichen Gemeinschaft
-(Art. 172−179 ZGB9);
-7 a. Streitigkeiten unter Eheleuten über die Barauszahlung von
-Austrittsleistungen der Vorsorgeeinrichtungen gemäss Art. 5
-des Freizügigkeitsgesetzes20;
-7 b. Streitigkeiten unter Eheleuten über den Vorbezug oder die
-Verpfändung der Freizügigkeitsleistungen für Wohneigentum
-gemäss Art. 331 d Abs. 5 und Art. 331 e Abs. 5 OR11;
-7 c. Streitigkeiten unter Eheleuten über die Veräusserung eines
-landwirtschaftlichen Gewerbes gemäss Art. 40 des Bundesgesetzes über das bäuerliche Bodenrecht10;
-8. die Anordnung der Gütertrennung und die Wiederherstellung des früheren Güterstandes (Art. 185, 187, 189 und 191
-ZGB9);
-9. die Verpflichtung eines Ehegatten zur Mitwirkung bei der
-Aufnahme eines Inventars (Art. 195 a ZGB9);
-39
-10. das Festsetzen von Zahlungsfristen und Sicherheitsleistungen
-zwischen den Ehegatten (Art. 124 Abs. 2, 203, 218, 235, 250
-ZGB9 und Art. 11 Schlusstitel ZGB9);
+6 a. die Ermächtigung eines Ehegatten, einer eingetragenen
+Partnerin oder eines eingetragenen Partners zur Vertretung
+der Gemeinschaft (Art. 166 ZGB8, Art. 15 Abs. 2 PartG9);
+
 42
 
-Zivilprozessordnung
+Zivilprozessordnung (ZPO)
 
 271
 
-11. die Zuweisung von Vermögenswerten sowie die Zuteilung von
-Wohnung und Hausrat, sofern sich das Begehren gegen einen
-Ehegatten richtet (Art. 205, 244 Abs. 3, 245 und 251 ZGB9);
-12. die Ermächtigung eines Ehegatten zur Ausschlagung oder
-Annahme einer Erbschaft (Art. 230 ZGB9);
-13.39 die Anweisung an die Schuldner (Art. 132 Abs. 1 und Art. 291
-ZGB9) und die Sicherstellung der Unterhaltsbeiträge (Art. 132
-Abs. 2 und Art. 292 ZGB9);
-14. die Fristansetzung zur Genehmigung von Rechtsgeschäften
-eines Unmündigen oder Entmündigten (Art. 410 ZGB9);
-c. Erbrecht:
-15.
-16. die Anordnung des Inventars und die Sicherstellung bei Nacherbeneinsetzung (Art. 490 ZGB9);
-17. die Entgegennahme der von Zeugen übermittelten letztwilligen mündlichen Verfügung und der Weiterleitung an den
-Notar zur Aufbewahrung (Art. 507 ZGB9);
-18. Massregeln zur Sicherung des Erbganges (Art. 551 ZGB9),
-insbesondere Siegelung und Inventarisation, soweit dies nicht
-Sache der Vormundschaftsbehörde ist (Art. 552 und 553
-ZGB9, § 125 EG zum ZGB5), sowie die Anordnung von Erbschaftsverwaltung und Erbenaufruf (Art. 554 und 555 ZGB9);
-19. die Eröffnung von letztwilligen Verfügungen und Erbverträgen sowie die Benachrichtigung des Willensvollstreckers
-(Art. 556−558 und 517 ZGB9);
-20. die Ausstellung des Erbscheines an gesetzliche und eingesetzte Erben (Art. 559 ZGB9);
-21. die Entgegennahme von Ausschlagungserklärungen und die
-erforderlichen Anordnungen (Art. 570 und 574−576 ZGB9);
-22. die Anordnung des öffentlichen Inventars (Art. 580, 585 Abs. 2
-und 587 ZGB9) sowie des Rechnungsrufs, wenn die Erbschaft
-an das Gemeinwesen fällt (Art. 592 ZGB9);
-23. die Anordnung der amtlichen Liquidation (Art. 595 ZGB9);
-24. die Bestellung eines Vertreters für die Erbengemeinschaft
-(Art. 602 Abs. 3 ZGB9);
-25. die Verschiebung der Erbteilung und die Sicherung der Ansprüche der Miterben gegenüber zahlungsunfähigen Erben
-(Art. 604 ZGB9);
-26. die Mitwirkung bei der Teilung der Erbschaft und die Losbildung (Art. 609 und 611 ZGB9);
-
-1. 1. 07 - 55
+6 b. die Ermächtigung eines Ehegatten, einer eingetragenen
+Partnerin oder eines eingetragenen Partners zum Verkauf
+sowie zur Kündigung oder sonstigen Beschränkung der
+Rechte an der Wohnung der Familie bzw. der Gemeinschaft
+(Art. 169 ZGB8, Art. 14 PartG9);
+6 c. die Verpflichtung eines Ehegatten, einer eingetragenen
+Partnerin, eines eingetragenen Partners oder eines Dritten
+zur Auskunfterteilung (Art. 170 ZGB8, Art. 16 PartG9);
+7.
+Massnahmen zum Schutz der ehelichen Gemeinschaft oder
+der Gemeinschaft eingetragener Partnerinnen oder Partner
+(Art. 172–179 ZGB8, Art. 13, 15 Abs. 4, 17 und 22 PartG9);
+7 a. Streitigkeiten unter Eheleuten oder unter eingetragenen
+Partnerinnen oder Partnern über die Barauszahlung von
+Austrittsleistungen der Vorsorgeeinrichtungen gemäss Art. 5
+des Freizügigkeitsgesetzes20;
+7 b. Streitigkeiten unter Eheleuten oder unter eingetragenen
+Partnerinnen oder Partnern über den Vorbezug oder die
+Verpfändung der Freizügigkeitsleistungen für Wohneigentum gemäss Art. 331 d Abs. 5 und Art. 331 e Abs. 5 OR11;
+7 c. Streitigkeiten unter Eheleuten oder unter eingetragenen
+Partnerinnen oder Partnern über die Veräusserung eines
+landwirtschaftlichen Gewerbes gemäss Art. 40 des Bundesgesetzes über das bäuerliche Bodenrecht10;
+8.
+die Anordnung der Gütertrennung oder die Wiederherstellung des früheren Güterstandes (Art. 185, 187, 189 und 191
+ZGB8, Art. 25 PartG9);
+9.
+die Verpflichtung eines Ehegatten, einer eingetragenen
+Partnerin oder eines eingetragenen Partners zur Mitwirkung
+bei der Aufnahme eines Inventars (Art. 195 a ZGB8, Art. 20
+PartG9);
+10.
+das Festsetzen von Zahlungsfristen und Sicherheitsleistungen zwischen den Ehegatten oder zwischen eingetragenen
+Partnerinnen oder Partnern (Art. 124 Abs. 2, 203, 218, 235,
+250 ZGB8 und Art. 11 Schlusstitel ZGB8 sowie Art. 23, 25
+Abs. 1 und 33 PartG9);
+11.
+die Zuweisung von Vermögenswerten sowie die Zuteilung
+von Wohnung und Hausrat, sofern sich das Begehren gegen
+einen Ehegatten, eine eingetragene Partnerin oder einen
+eingetragenen Partner richtet (Art. 205, 244 Abs. 3, 245 und
+251 ZGB8, Art. 24 und 32 PartG9);
+12.
+die Ermächtigung eines Ehegatten zur Ausschlagung oder
+Annahme einer Erbschaft (Art. 230 ZGB8);
+1. 1. 08 - 59
 
 43
 
 271
+13.
 
-Zivilprozessordnung
+Zivilprozessordnung (ZPO)
 
-27. die Versteigerungs- oder Teilungsart vor Anhebung des Erbteilungsprozesses (Art. 612 und 613 ZGB9);
-28. die Beauftragung der Schätzungskommission mit der Feststellung des Anrechnungswertes von Grundstücken (Art. 618
-ZGB9, § 22 Abs. 3 EG zum ZGB5);
-29. die Fristansetzung an die Erben zur Anerkennung des vom
-Willensvollstrecker aufgestellten Teilungsplans oder zur Teilungsklage, sofern der Willensvollstrecker oder ein Erbe dies
-verlangt;
-d. Sachenrecht:
-30. Massnahmen zur Erhaltung der Sache bei Miteigentum
-(Art. 647 ZGB9);
-31. die Bewilligung der Durchleitung und Verlegung von Brunnen, Röhren, Leitungen und dergleichen durch ein fremdes
-Grundstück (Art. 691−693 ZGB9);
-32. die Einräumung eines Notweges oder Notbrunnens (Art. 694
-und 710 ZGB9);
-33. die Eintragung von Grundeigentum bei ausserordentlicher
-Ersitzung (Art. 662 ZGB9);
-34. Einsprachen gegen die Verfügung über ein Stockwerk
-(Art. 712 c ZGB9) sowie die Ernennung und Abberufung des
-Verwalters bei Stockwerkeigentum (Art. 712 q und 712 r
-ZGB9);
-35. die Ablösung und Verlegung von Grunddienstbarkeiten
-(Art. 736 und 742 ZGB9);
-36. die vorläufige Eintragung eines Bauhandwerkerpfandrechts,
-die Beurteilung hinreichender Sicherheit und die Hinterlegung
-der Forderungssumme (Art. 839 ZGB9) sowie entsprechende
-Anordnungen beim Stockwerkeigentum und beim Baurecht
-(Art. 712 i und 779 k ZGB9);
-37. die Fristansetzung zur Sicherstellung bei Nutzniessung, den
-Entzug des Besitzes und die Anordnung des Inventars
-(Art. 760, 762 und 763 ZGB9);
-38. die Anordnung der Liquidation des Nutzniessungsvermögens
-und der Abtretung von Nutzniessungsforderungen (Art. 766
-und 775 ZGB9);
-39. Massnahmen zur Sicherung des Grundpfandgläubigers
-(Art. 808 Abs. 1 und 2 und Art. 809−811 ZGB9);
-40. Anordnungen über die Stellvertretung und die Hinterlegung
-von Zahlungen bei Schuldbrief und Gült (Art. 860 und 861
-ZGB9);
+die Anweisung an die Schuldner (Art. 132 Abs. 1 und Art. 291
+ZGB8, Art. 34 Abs. 4 PartG9) und die Sicherstellung von
+Unterhaltsbeiträgen (Art. 132 Abs. 2 und Art. 292 ZGB8,
+Art. 34 Abs. 4 PartG9);
+14.
+die Fristansetzung zur Genehmigung von Rechtsgeschäften
+eines Unmündigen oder Entmündigten (Art. 410 ZGB8);
+c. Erbrecht:
+15.
+16.
+die Anordnung des Inventars und die Sicherstellung bei
+Nacherbeneinsetzung (Art. 490 ZGB8);
+17.
+die Entgegennahme der von Zeugen übermittelten letztwilligen mündlichen Verfügung und der Weiterleitung an den
+Notar zur Aufbewahrung (Art. 507 ZGB8);
+18.
+Massregeln zur Sicherung des Erbganges (Art. 551 ZGB8),
+insbesondere Siegelung und Inventarisation, soweit dies
+nicht Sache der Vormundschaftsbehörde ist (Art. 552 und
+553 ZGB8, § 125 EG zum ZGB5), sowie die Anordnung von
+Erbschaftsverwaltung und Erbenaufruf (Art. 554 und 555
+ZGB8);
+19.
+die Eröffnung von letztwilligen Verfügungen und Erbverträgen sowie die Benachrichtigung des Willensvollstreckers
+(Art. 556−558 und 517 ZGB8);
+20.
+die Ausstellung des Erbscheines an gesetzliche und eingesetzte Erben (Art. 559 ZGB8);
+21.
+die Entgegennahme von Ausschlagungserklärungen und die
+erforderlichen Anordnungen (Art. 570 und 574−576 ZGB8);
+22.
+die Anordnung des öffentlichen Inventars (Art. 580, 585
+Abs. 2 und 587 ZGB8) sowie des Rechnungsrufs, wenn die
+Erbschaft an das Gemeinwesen fällt (Art. 592 ZGB8);
+23.
+die Anordnung der amtlichen Liquidation (Art. 595 ZGB8);
+24.
+die Bestellung eines Vertreters für die Erbengemeinschaft
+(Art. 602 Abs. 3 ZGB8);
+25.
+die Verschiebung der Erbteilung und die Sicherung der Ansprüche der Miterben gegenüber zahlungsunfähigen Erben
+(Art. 604 ZGB8);
+26.
+die Mitwirkung bei der Teilung der Erbschaft und die Losbildung (Art. 609 und 611 ZGB8);
+27.
+die Versteigerungs- oder Teilungsart vor Anhebung des Erbteilungsprozesses (Art. 612 und 613 ZGB8);
 
 44
 
-Zivilprozessordnung
+Zivilprozessordnung (ZPO)
 
 271
 
-41. die Kraftloserklärung von Grundpfandtiteln (Art. 870 und 871
-ZGB9);
-42. die Vormerkung von Verfügungsbeschränkungen und vorläufigen Eintragungen im Grundbuch (Art. 960, 961 und 966
-ZGB9).
-§ 216.27 Verfahren gemäss § 215 Ziffern 6−12 werden nicht in das b. Eherechtliche
-ordentliche Verfahren überwiesen. Art. 139 ZGB9 findet sinngemäss Verfahren
-Anwendung.39
-§ 217. 1 Der Einzelrichter beauftragt den Notar mit der Durch- c. Mitwirkung
-führung seiner Anordnungen, insbesondere mit der Inventarisation in erbrecht(Art. 490, 553 und 580 ZGB9), der Siegelung (Art. 552 ZGB9), dem lichen Sachen
-Rechnungsruf (Art. 592 ZGB9), der amtlichen Liquidation (Art. 595
-ZGB9), der Vertretung der Erbengemeinschaft (Art. 602 ZGB9), der
-Mitwirkung bei der Erbteilung (Art. 609 ZGB9), der Losbildung
-(Art. 611 ZGB9) und der Erbschaftsverwaltung, soweit diese nicht
-dem Willensvollstrecker obliegt (Art. 554 ZGB9).
-2 Mit der Erbschaftsverwaltung, der amtlichen Liquidation und der
-Vertretung der Erbengemeinschaft können auch andere geeignete
-Personen betraut werden.
-§ 218. 1 Der Einzelrichter beaufsichtigt die von ihm Beauftragten. d. Aufsicht des
-2 Er beurteilt Beschwerden und Anzeigen gegen die Willensvoll- Einzelrichters
-strecker.
-3 . . .37
-4 Der Einzelrichter setzt die Entschädigung der von ihm beauftragten Personen fest.
-§ 219.34 Der Einzelrichter entscheidet im summarischen Verfah- Geschäfte
-auf Grund des
-ren auf Grund des Obligationenrechts über:
-Obligationena. Allgemeine Bestimmungen:
-rechts
-1. die Hinterlegung und den Verkauf der geschuldeten Sache bei a. Zuständigkeit des EinzelGläubigerverzug (Art. 92 und 93 OR11);
-richters
-11
-2. die Fristansetzung zur Vertragserfüllung (Art. 107 OR );
-b. Einzelne Vertragsverhältnisse:
-3. das Vorverfahren bei Gewährleistung im Viehhandel (Art. 202
-OR11);
-4. den Verkauf bei Beanstandung übersandter Kaufgegenstände
-(Art. 204 OR11);
-5. die Gewährung von Zahlungserleichterungen und die Rücknahme des Kaufgegenstandes beim Abzahlungs- und Vorauszahlungsvertrag (Art. 226 k und 228 OR11);
-1. 1. 07 - 55
+28.
+
+die Beauftragung der Schätzungskommission mit der Feststellung des Anrechnungswertes von Grundstücken (Art.
+618 ZGB8, § 22 Abs. 3 EG zum ZGB5);
+29.
+die Fristansetzung an die Erben zur Anerkennung des vom
+Willensvollstrecker aufgestellten Teilungsplans oder zur Teilungsklage, sofern der Willensvollstrecker oder ein Erbe dies
+verlangt;
+d. Sachenrecht:
+30.
+Massnahmen zur Erhaltung der Sache bei Miteigentum
+(Art. 647 ZGB8);
+31.
+die Bewilligung der Durchleitung und Verlegung von Brunnen, Röhren, Leitungen und dergleichen durch ein fremdes
+Grundstück (Art. 691−693 ZGB8);
+32.
+die Einräumung eines Notweges oder Notbrunnens (Art. 694
+und 710 ZGB8);
+33.
+die Eintragung von Grundeigentum bei ausserordentlicher
+Ersitzung (Art. 662 ZGB8);
+34.
+Einsprachen gegen die Verfügung über ein Stockwerk
+(Art. 712 c ZGB8) sowie die Ernennung und Abberufung
+des Verwalters bei Stockwerkeigentum (Art. 712 q und 712 r
+ZGB8);
+35.
+die Ablösung und Verlegung von Grunddienstbarkeiten
+(Art. 736 und 742 ZGB8);
+36.
+die vorläufige Eintragung eines Bauhandwerkerpfandrechts,
+die Beurteilung hinreichender Sicherheit und die Hinterlegung der Forderungssumme (Art. 839 ZGB8) sowie entsprechende Anordnungen beim Stockwerkeigentum und
+beim Baurecht (Art. 712 i und 779 k ZGB8);
+37.
+die Fristansetzung zur Sicherstellung bei Nutzniessung, den
+Entzug des Besitzes und die Anordnung des Inventars
+(Art. 760, 762 und 763 ZGB8);
+38.
+die Anordnung der Liquidation des Nutzniessungsvermögens und der Abtretung von Nutzniessungsforderungen
+(Art. 766 und 775 ZGB8);
+39.
+Massnahmen zur Sicherung des Grundpfandgläubigers
+(Art. 808 Abs. 1 und 2 und Art. 809−811 ZGB8);
+40.
+Anordnungen über die Stellvertretung und die Hinterlegung
+von Zahlungen bei Schuldbrief und Gült (Art. 860 und 861
+ZGB8);
+
+1. 1. 08 - 59
 
 45
 
 271
+41.
+42.
 
-Zivilprozessordnung
+Zivilprozessordnung (ZPO)
 
-6. die Bezeichnung des Sachverständigen zur Nachprüfung des
-Geschäftsergebnisses oder der Provisionsabrechnung (Art. 322 a
-und 322 c OR11);
-7. die Fristansetzung bei vertragswidriger Ausführung eines
-Werkes (Art. 366 OR11);
-8. die Fristansetzung zur Herstellung der neuen Auflage eines
-literarischen oder künstlerischen Werkes (Art. 383 OR11);
-9. den Verkauf und die Versteigerung von Kommissionsgut
-(Art. 427 und 435 OR11);
-10. den Verkauf und die Hinterlegung von Frachtgut (Art. 444,
-445 und 453 OR11);
-11. die Beurteilung der Deckung des Bürgschaftsgläubigers durch
-Pfandrechte (Art. 496 Abs. 2 OR11) und die Einstellung der
-Betreibung gegen den Bürgen bei Leistung von Realsicherheit (Art. 501 Abs. 2 OR11);
-c. Handelsgesellschaften und Genossenschaften;
-12. den vorläufigen Entzug der Vertretungsbefugnis (Art. 565
-Abs. 2, 603, 767, 814 Abs. 2 OR11);
-13. die Bestellung des Sachverständigen zur Prüfung der Gewinnund Verlustrechnung der Kommanditgesellschaft (Art. 600
-Abs. 3 OR11) und zur Sonderprüfung bei der Aktiengesellschaft (Art. 697 a–g OR11);
-14. die Abberufung von Mitgliedern der Verwaltung und der
-Kontrollstelle der Genossenschaft sowie anderer von der
-Generalversammlung gewählter Bevollmächtigter und Beauftragter, die Durchführung einer Neuwahl und die danach erforderlichen Massnahmen (Art. 890 Abs. 2 OR11);
-14 a. die Ernennung, Abberufung und Ersetzung von Revisoren
-bei der Aktiengesellschaft (Art. 727 e Abs. 3 und 727 f OR11);
-15. die Bestimmung, Abberufung und Ersetzung von Liquidatoren (Art. 583 Abs. 2, 619, 740, 741, 770, 823 und 913 OR11), den
-Verkauf zu einem Gesamtübernahmepreis und die Art der
-Veräusserung von Grundstücken (Art. 585 Abs. 3 und 619
-OR11);
-16. die Anordnung der Auskunfterteilung an Aktionäre und
-Gläubiger einer Aktiengesellschaft, an Mitglieder einer Gesellschaft mit beschränkter Haftung und Genossenschafter
-(Art. 697 Abs. 4, 697 h, 819 Abs. 2 und Art. 857 Abs. 3 OR11)
-sowie die Anordnung der Auskunftserteilung gemäss Art. 22
-des Bundesgesetzes über die Anlagefonds21;
+die Kraftloserklärung von Grundpfandtiteln (Art. 870 und
+871 ZGB8);
+die Vormerkung von Verfügungsbeschränkungen und vorläufigen Eintragungen im Grundbuch (Art. 960, 961 und 966
+ZGB8).
 
+b. Ehe- und
+partnerschaftliche Verfahren52
+
+§ 216.27 Verfahren gemäss § 215 Ziffern 6−12 werden nicht in das
+ordentliche Verfahren überwiesen. Art. 139 ZGB8 findet sinngemäss
+Anwendung.39
+
+c. Mitwirkung
+in erbrechtlichen Sachen
+
+§ 217. 1 Der Einzelrichter beauftragt den Notar mit der Durchführung seiner Anordnungen, insbesondere mit der Inventarisation
+(Art. 490, 553 und 580 ZGB8), der Siegelung (Art. 552 ZGB8), dem
+Rechnungsruf (Art. 592 ZGB8), der amtlichen Liquidation (Art. 595
+ZGB8), der Vertretung der Erbengemeinschaft (Art. 602 ZGB8), der
+Mitwirkung bei der Erbteilung (Art. 609 ZGB8), der Losbildung
+(Art. 611 ZGB8) und der Erbschaftsverwaltung, soweit diese nicht
+dem Willensvollstrecker obliegt (Art. 554 ZGB8).
+2 Mit der Erbschaftsverwaltung, der amtlichen Liquidation und der
+Vertretung der Erbengemeinschaft können auch andere geeignete
+Personen betraut werden.
+
+d. Aufsicht des
+Einzelrichters
+
+§ 218. 1 Der Einzelrichter beaufsichtigt die von ihm Beauftragten.
+2 Er beurteilt Beschwerden und Anzeigen gegen die Willensvollstrecker.
+3 . . .37
+4 Der Einzelrichter setzt die Entschädigung der von ihm beauftragten Personen fest.
+
+Geschäfte
+auf Grund des
+Obligationenrechts
+a. Zuständigkeit des Einzelrichters
+
+§ 219.34 Der Einzelrichter entscheidet im summarischen Verfahren auf Grund des Obligationenrechts über:
+a. Allgemeine Bestimmungen:
+1.
+die Hinterlegung und den Verkauf der geschuldeten Sache
+bei Gläubigerverzug (Art. 92 und 93 OR11);
+2.
+die Fristansetzung zur Vertragserfüllung (Art. 107 OR11);
+b. Einzelne Vertragsverhältnisse:
+3.
+das Vorverfahren bei Gewährleistung im Viehhandel (Art.
+202 OR11);
+4.
+den Verkauf bei Beanstandung übersandter Kaufgegenstände (Art. 204 OR11);
+5.
+die Gewährung von Zahlungserleichterungen und die Rücknahme des Kaufgegenstandes beim Abzahlungs- und Vorauszahlungsvertrag (Art. 226 k und 228 OR11);
 46
 
-Zivilprozessordnung
+Zivilprozessordnung (ZPO)
 
 271
 
-17. die Einberufung der Generalversammlung einer Aktiengesellschaft und einer Genossenschaft sowie der Gesellschafterversammlung einer Gesellschaft mit beschränkter Haftung
-(Art. 699 Abs. 4, 809 Abs. 3 und 881 Abs. 3 OR11);
-18. die Bezeichnung eines Vertreters der Gesellschaft oder
+6.
+
+die Bezeichnung des Sachverständigen zur Nachprüfung
+des Geschäftsergebnisses oder der Provisionsabrechnung
+(Art. 322 a und 322 c OR11);
+7.
+die Fristansetzung bei vertragswidriger Ausführung eines
+Werkes (Art. 366 OR11);
+8.
+die Fristansetzung zur Herstellung der neuen Auflage eines
+literarischen oder künstlerischen Werkes (Art. 383 OR11);
+9.
+den Verkauf und die Versteigerung von Kommissionsgut
+(Art. 427 und 435 OR11);
+10.
+den Verkauf und die Hinterlegung von Frachtgut (Art. 444,
+445 und 453 OR11);
+11.
+die Beurteilung der Deckung des Bürgschaftsgläubigers
+durch Pfandrechte (Art. 496 Abs. 2 OR11) und die Einstellung der Betreibung gegen den Bürgen bei Leistung von
+Realsicherheit (Art. 501 Abs. 2 OR11);
+c. Handelsgesellschaften und Genossenschaften;
+12.
+den vorläufigen Entzug der Vertretungsbefugnis (Art. 565
+Abs. 2, 603, 767, 814 Abs. 2 OR11);
+13.
+die Bestellung des Sachverständigen zur Prüfung der Gewinn- und Verlustrechnung der Kommanditgesellschaft
+(Art. 600 Abs. 3 OR11) und zur Sonderprüfung bei der Aktiengesellschaft (Art. 697 a–g OR11);
+14.
+die Abberufung von Mitgliedern der Verwaltung und der
+Kontrollstelle der Genossenschaft sowie anderer von der
+Generalversammlung gewählter Bevollmächtigter und Beauftragter, die Durchführung einer Neuwahl und die danach
+erforderlichen Massnahmen (Art. 890 Abs. 2 OR11);
+14 a. die Ernennung, Abberufung und Ersetzung von Revisoren
+bei der Aktiengesellschaft (Art. 727 e Abs. 3 und 727 f
+OR11)(a);
+15.
+die Bestimmung, Abberufung und Ersetzung von Liquidatoren (Art. 583 Abs. 2, 619, 740, 741, 770, 823(b) und 913 OR11),
+den Verkauf zu einem Gesamtübernahmepreis und die Art
+der Veräusserung von Grundstücken (Art. 585 Abs. 3 und
+619 OR11);
+
+(a)
+(b)
+
+Heute: Art. 731 b OR.
+Heute: Art. 826 Abs. 2 OR.
+
+1. 1. 08 - 59
+
+47
+
+271
+16.
+
+Zivilprozessordnung (ZPO)
+
+die Anordnung der Auskunfterteilung an Aktionäre und
+Gläubiger einer Aktiengesellschaft, an Mitglieder einer Gesellschaft mit beschränkter Haftung und Genossenschafter
+(Art. 697 Abs. 4, 697 h, 819 Abs. 2(a) und Art. 857 Abs. 3
+OR11) sowie die Anordnung der Auskunftserteilung gemäss
+Art. 22 des Bundesgesetzes über die Anlagefonds21;
+17.
+die Einberufung der Generalversammlung einer Aktiengesellschaft und einer Genossenschaft sowie der Gesellschafterversammlung einer Gesellschaft mit beschränkter
+Haftung (Art. 699 Abs. 4, 809 Abs. 3(b) und 881 Abs. 3 OR11);
+18.
+die Bezeichnung eines Vertreters der Gesellschaft oder
 Genossenschaft bei Anfechtung von Generalversammlungsbeschlüssen durch die Verwaltung (Art. 706 a Abs. 2, 808
-Abs. 5 und 891 Abs. 1 OR11);
-19. die Hinterlegung von Forderungsbeträgen bei der Liquidation
-(Art. 744, 770, 823 und 913 OR11);
-39
-20. die Ansetzung einer Nachfrist und die Auflösung einer
+Abs. 5(c) und 891 Abs. 1 OR11);
+19.
+die Hinterlegung von Forderungsbeträgen bei der Liquidation (Art. 744, 770, 823(d) und 913 OR11);
+20.39 die Ansetzung einer Nachfrist und die Auflösung einer
 Aktiengesellschaft oder Kommanditaktiengesellschaft gestützt auf Art. 2 Abs. 2 der Schlussbestimmungen zum Bundesgesetz über die Revision des Obligationenrechts (Aktienrecht) vom 4. Oktober 1991;
 d. Wertpapiere:
-21. die Kraftloserklärung von Wertpapieren und Versicherungspolicen (Art. 971, 977, 981−988, 1072−1080, 1098 und 1143
+21.
+die Kraftloserklärung von Wertpapieren und Versicherungspolicen (Art. 971, 977, 981−988, 1072−1080, 1098 und 1143
 OR11; Art. 13 des Bundesgesetzes über den Versicherungsvertrag13);
-22. die Hinterlegung der Wechselsumme mangels Vorlegung des
+22.
+die Hinterlegung der Wechselsumme mangels Vorlegung des
 Wechsels zur Zahlung (Art. 1032 OR11);
-23. das Verbot der Bezahlung eines abhanden gekommenen
-Wechsels und die Hinterlegung der Wechselsumme (Art. 1072
-OR11);
-24. das Erlöschen der einem Vertreter von der Gläubigerversammlung erteilten Vollmacht im Fall der Gläubigergemeinschaft bei Anleihensobligationen und die erforderlichen
-Massnahmen (Art. 1162 Abs. 3 und 4 OR11) sowie die Einberufung einer Gläubigerversammlung auf Gesuch der Anleihensgläubiger (Art. 1165 Abs. 3 OR11).
+23.
+das Verbot der Bezahlung eines abhanden gekommenen
+Wechsels und die Hinterlegung der Wechselsumme
+(Art. 1072 OR11);
+24.
+das Erlöschen der einem Vertreter von der Gläubigerversammlung erteilten Vollmacht im Fall der Gläubigergemeinschaft bei Anleihensobligationen und die erforderlichen Massnahmen (Art. 1162 Abs. 3 und 4 OR11) sowie die
+Einberufung einer Gläubigerversammlung auf Gesuch der
+Anleihensgläubiger (Art. 1165 Abs. 3 OR11).
+(a)
+
+Heute: Art. 802 Abs. 4 OR.
+Heute: Art. 805 Abs. 5 OR.
+(c) Heute: Art. 808 c OR.
+(d) Heute: Art. 826 Abs. 2 OR.
+(b)
+
+48
+
+Zivilprozessordnung (ZPO)
+
+271
+
 e. unlauterer Wettbewerb:
-25. Begehren um Anordnung vorsorglicher Massnahmen (Art. 14
-UWG14).
+25.
+Begehren um Anordnung vorsorglicher Massnahmen
+(Art. 14 UWG14).
 § 220. 1 Abgesehen von den angeführten Fällen bewilligt der b. Hinterlegung
 Einzelrichter die Hinterlegung von Geld, Wertpapieren und andern
 beweglichen Sachen, wenn hinreichende Gründe glaubhaft gemacht
 werden.
 2 Er erlässt die für die Herausgabe erforderlichen Verfügungen.
-
-1. 1. 07 - 55
-
-47
-
-271
-Illiquidität
-
-Zivilprozessordnung
-
-§ 221.34 Können die tatsächlichen Verhältnisse nicht genügend
+§ 221.34 Können die tatsächlichen Verhältnisse nicht genügend Illiquidität
 abgeklärt werden, überweist das Gericht das Begehren dem ordentlichen Gericht. Begehren um Gegendarstellung werden nicht überwiesen.
 
 4. Abschnitt: Befehlsverfahren
-Zulässigkeit
-
-§ 222. Das Befehlsverfahren vor dem Einzelrichter im summarischen Verfahren ist zulässig
+§ 222. Das Befehlsverfahren vor dem Einzelrichter im summari- Zulässigkeit
+schen Verfahren ist zulässig
 1. zur Vollstreckung rechtskräftiger gerichtlicher Entscheide;
 2.36 zur schnellen Handhabung klaren Rechts bei nicht streitigen oder
 sofort beweisbaren tatsächlichen Verhältnissen;
 3.45 zur Abwehr eines drohenden, nicht leicht wieder gutzumachenden Nachteils, besonders durch Veränderung des bestehenden
 Zustandes, falls diese Voraussetzungen glaubhaft gemacht werden und der Prozess über die Hauptsache noch nicht oder an
 einem anderen Gerichsstand rechtshängig ist.
-
-Anordnungen
-
 § 223. Die Verfügungen im Befehlsverfahren können bestehen
+Anordnungen
 1. in Befehlen und Verboten gegen bestimmte Personen unter Androhung von Rechtsnachteilen im Sinne von §§ 306 ff.;
 2. in Massnahmen, welche den Beklagten an der Verfügung über bestimmte Gegenstände hindern, wie in einer Beschlagnahme, der
 Sperrung öffentlicher Register oder der Beauftragung eines Dritten mit der Wahrung von Parteiinteressen;
 3. in der Zusprechung dinglicher Rechte an Grundstücken gemäss
-Art. 665 und 963 ZGB9.
-
-Provisorische
-Befehle und
+Art. 665 und 963 ZGB8.
+§ 224. 1 Macht der Kläger die Berechtigung glaubhaft, kann dem Provisorische
+Begehren auf seinen Antrag ohne Anhörung des Beklagten entspro- Befehle und
 Verbote
+chen werden.
 
-§ 224. 1 Macht der Kläger die Berechtigung glaubhaft, kann dem
-Begehren auf seinen Antrag ohne Anhörung des Beklagten entsprochen werden.
+1. 1. 08 - 59
+
+49
+
+271
+
+Zivilprozessordnung (ZPO)
+
 2 Gleichzeitig wird dem Beklagten Frist angesetzt, um beim Richter
 Einsprache zu erheben, unter der Androhung, dass die Verfügung
 sonst vollstreckbar werde. Die Einsprache soll kurz begründet werden.
 3 Wird Einsprache erhoben, fällt die provisorische Verfügung dahin, sofern der Richter nichts Gegenteiliges gemäss § 110 Abs. 2 anordnet, und es wird zur Verhandlung vorgeladen.
 
-48
+Allgemeine
+Verbote
 
-Zivilprozessordnung
-
-271
-
-§ 225. 1 Verbote, welche sich gegen einen unbestimmten Perso- Allgemeine
-nenkreis richten, besonders solche zum Schutz des Grundeigentums, Verbote
+§ 225. 1 Verbote, welche sich gegen einen unbestimmten Personenkreis richten, besonders solche zum Schutz des Grundeigentums,
 werden erlassen, wenn der Kläger sein Recht und die Störung glaubhaft macht. Der Richter kann dem zuständigen Gemeinderat Gelegenheit geben, öffentliche Interessen geltend zu machen, die dem Verbot
 entgegenstehen.
 2 Mit dem Verbot wird Zuwiderhandelnden, die kein besseres
@@ -2304,38 +2428,48 @@ Recht nachzuweisen vermögen, Polizeibusse bis Fr. 200 angedroht.
 Der Richter lässt das Verbot und die Androhung durch Publikation
 und örtliche Hinweistafeln bekannt machen. Er kann damit den
 Gemeindeammann beauftragen.
-§ 226. Fehlt es im Fall von § 222 Ziffer 2 an klarem Recht oder Illiquidität
+
+Illiquidität
+
+§ 226. Fehlt es im Fall von § 222 Ziffer 2 an klarem Recht oder
 sofort beweisbaren tatsächlichen Verhältnissen, so tritt der Richter auf
 das Begehren nicht ein. Dem Kläger steht die Klage im ordentlichen
 Verfahren offen.
-§ 227. 1 Vorsorgliche Massnahmen, welche dem Beklagten Scha- Besondere
-den zufügen können, werden auf sein Begehren von der Leistung einer Vorschriften
+
+Besondere
+Vorschriften
 für vorsorgliche
-angemessenen Sicherheit abhängig gemacht.
 Massnahmen
+a. Sicherstellung
+
+§ 227. 1 Vorsorgliche Massnahmen, welche dem Beklagten Schaden zufügen können, werden auf sein Begehren von der Leistung einer
+angemessenen Sicherheit abhängig gemacht.
 2 Der Richter kann von einer vorsorglichen Massnahme absehen
-a. Sicheroder die bereits getroffene Massnahme aufheben, wenn der Beklagte stellung
+oder die bereits getroffene Massnahme aufheben, wenn der Beklagte
 seinerseits angemessene Sicherheit leistet.
-§ 228. Ist nach dem Erlass vorsorglicher Massnahmen eine ge- b. Klagefrist
-richtliche Erledigung des Rechtsstreits erforderlich, wird dem Kläger
+
+b. Klagefrist
+
+§ 228. Ist nach dem Erlass vorsorglicher Massnahmen eine gerichtliche Erledigung des Rechtsstreits erforderlich, wird dem Kläger
 Frist zur Einleitung des ordentlichen Prozesses angesetzt unter der
 Androhung, dass sonst die Massnahme dahinfalle.
-§ 229. Vorsorgliche Massnahmen können aufgehoben oder geän- c. Aufhebung
-dert werden, wenn sie sich nachträglich als ungerechtfertigt erweisen und Änderung
+
+c. Aufhebung
+und Änderung
+
+§ 229. Vorsorgliche Massnahmen können aufgehoben oder geändert werden, wenn sie sich nachträglich als ungerechtfertigt erweisen
 oder wenn sich die Umstände geändert haben. Ist der Prozess rechtshängig geworden, ist der ordentliche Richter dafür zuständig.
+
+50
+
+Zivilprozessordnung (ZPO)
+
+271
+
 § 230. 1 Wenn der Anspruch, für den die vorsorgliche Massnahme d. Schadengetroffen wurde, nicht bestand oder nicht fällig war, so hat der Kläger ersatzpflicht
 den durch die Massnahme verursachten Schaden zu ersetzen. Der
 Richter kann die Ersatzpflicht ermässigen oder gänzlich von ihr entbinden, wenn der Kläger beweist, dass ihn kein Verschulden trifft.
 Art. 42 bis 44 OR11 finden sinngemäss Anwendung.
-
-1. 1. 07 - 55
-
-49
-
-271
-
-Zivilprozessordnung
-
 2 Der Schadenersatzanspruch verjährt in einem Jahr ab Rechtskraft
 des Entscheids über den der Massnahme zugrundeliegenden Anspruch bzw. ab unbenütztem Ablauf der dafür angesetzten Klagefrist.
 3 Wurde Sicherheit geleistet, setzt der Richter für die Einleitung
@@ -2343,36 +2477,33 @@ der Schadenersatzklage Frist an unter der Androhung, dass sonst die
 Sicherheit freigegeben werde.
 
 5. Abschnitt: Beweissicherung
-Vorsorgliche
-Beweisabnahme
-a. Zulässigkeit
-
-§ 231. Bevor der Prozess rechtshängig wird, nimmt der Einzelrichter im summarischen Verfahren Beweise ab, soweit ein Anspruch
-auf rasche Feststellung des Tatbestandes besteht (besonders in den
+§ 231. Bevor der Prozess rechtshängig wird, nimmt der Einzel- Vorsorgliche
+richter im summarischen Verfahren Beweise ab, soweit ein Anspruch Beweisabnahme
+auf rasche Feststellung des Tatbestandes besteht (besonders in den a. Zulässigkeit
 Fällen von Art. 204, 367, 427 und 445 OR11) oder wenn glaubhaft gemacht wird, die Abnahme sei später erschwert oder unmöglich. Die
 Beweisaussage gemäss § 150 ist ausgeschlossen.
-
-b. Zuständigkeit
-
-§ 232. Der Gerichtsstand bestimmt sich nach Art. 33 des Gerichtsstandsgesetzes15.45
-
-c. Verfahren
-
-§ 233. 1 In der Regel entscheidet der Richter über das Begehren,
+§ 232. Der Gerichtsstand bestimmt sich nach Art. 33 des Ge- b. Zuständigkeit
+richtsstandsgesetzes15.45
+§ 233. 1 In der Regel entscheidet der Richter über das Begehren, c. Verfahren
 ohne vorher die Gegenpartei anzuhören.
 2 Die Vorschriften über die Beweisabnahme finden sinngemäss
 Anwendung. Die Gegenpartei ist soweit möglich zur Beweisabnahme
 vorzuladen.
-
-Amtlicher
-Befund
-
-§ 234. Der nach Art. 33 des Gerichtsstandsgesetzes15 zuständige
-Gemeindeammann nimmt auf Verlangen einen Befund über den tatsächlichen Zustand auf, soweit dieser ohne besondere Fachkenntnisse
+§ 234. Der nach Art. 33 des Gerichtsstandsgesetzes15 zuständige Amtlicher
+Gemeindeammann nimmt auf Verlangen einen Befund über den tat- Befund
+sächlichen Zustand auf, soweit dieser ohne besondere Fachkenntnisse
 festgestellt werden kann.45 Die an der Sache Beteiligten werden wenn
 möglich zur Aufnahme des Befundes beigezogen. Im Bericht werden
 Zeit und Ort der Wahrnehmung sowie die Namen der Anwesenden
 erwähnt. Die Bestimmungen von §§ 147 und 149 GVG3 finden sinngemäss Anwendung.
+
+1. 1. 08 - 59
+
+51
+
+271
+
+Zivilprozessordnung (ZPO)
 
 Amtliche
 Zustellung von
@@ -2382,13 +2513,9 @@ a. Zulässigkeit
 § 235. 1 Erklärungen in zivilrechtlichen Angelegenheiten, insbesondere Kündigungen, werden durch den Gemeindeammann auf Verlangen amtlich zugestellt.
 2 Zuständig ist der Gemeindeammann am Wohnort oder Aufenthaltsort desjenigen, dem die Erklärung zugestellt werden soll.
 
-50
+b. Verfahren
 
-Zivilprozessordnung
-
-271
-
-§ 236. 1 Der Gemeindeammann fertigt die Erklärung dreifach b. Verfahren
+§ 236. 1 Der Gemeindeammann fertigt die Erklärung dreifach
 aus. Eine Ausfertigung stellt er innert zwei Tagen nach Eingang des
 Begehrens dem Adressaten persönlich zu. Auf der zweiten Ausfertigung lässt er vom Empfänger die Zustellung und deren Datum
 bescheinigen; diese Ausfertigung stellt er innert zwei weiteren Tagen
@@ -2398,72 +2525,76 @@ des Gemeindeammanns; er vermerkt darauf die genannten Zustellungen.
 eine andere Person erfolgen, wenn der Adressat nicht erreichbar ist.
 3 Der Gesuchsteller kann gegen doppelte Gebühr verlangen, dass
 die Zustellung schon am nächsten Tag erfolge.
-§ 237. Die Annahme einer amtlich zugestellten Erklärung darf c. Annahmenicht verweigert werden. Dem Empfänger steht es frei, dem Gesuch- pflicht
-steller auf demselben Weg eine Gegenerklärung zukommen zu lassen.
+
+c. Annahmepflicht
+
+§ 237. Die Annahme einer amtlich zugestellten Erklärung darf
+nicht verweigert werden. Dem Empfänger steht es frei, dem Gesuchsteller auf demselben Weg eine Gegenerklärung zukommen zu lassen.
 
 IV. Teil: Schiedsgerichte und Schiedsgutachten
-§ 238.34 Für die Schiedsgerichte findet unter Vorbehalt des Bun- Anwendung des
-desgesetzes über das internationale Privatrecht (IPRG17) das Konkor- Konkordats
-dat über die Schiedsgerichtsbarkeit6 Anwendung.
-§ 239.34 1 Die Amtshilfe an Schiedsgerichte gemäss Art. 3 lit. d Zuständige
-des Konkordats5, Art. 183 Abs. 2, Art. 184 Abs. 2 und Art. 185 IPRG17 Behörde
+Anwendung des
+Konkordats
+
+§ 238.34 Für die Schiedsgerichte findet unter Vorbehalt des Bundesgesetzes über das internationale Privatrecht (IPRG17) das Konkordat über die Schiedsgerichtsbarkeit6 Anwendung.
+
+Zuständige
+Behörde
+
+§ 239.34 1 Die Amtshilfe an Schiedsgerichte gemäss Art. 3 lit. d
+des Konkordats5, Art. 183 Abs. 2, Art. 184 Abs. 2 und Art. 185 IPRG17
 obliegt dem Bezirksgericht am Sitz des Schiedsgerichts.
 2 Die übrigen Befugnisse in Schiedssachen fallen in die Zuständigkeit des Obergerichts.
 §§ 240–257.25
-§ 258. 1 Ein Schiedsgutachten kann vereinbart werden zur Fest- Schiedsstellung von Tatsachen, die für ein Rechtsverhältnis erheblich sind, gutachten
+
+Schiedsgutachten
+
+§ 258. 1 Ein Schiedsgutachten kann vereinbart werden zur Feststellung von Tatsachen, die für ein Rechtsverhältnis erheblich sind,
 über das die Beteiligten frei verfügen können.
+
+52
+
+Zivilprozessordnung (ZPO)
+
+271
+
 2 Das Schiedsgutachten ist verbindlich, es sei denn, dass der Gutachter als Schiedsrichter hätte ausgeschlossen oder abgelehnt werden
 können, dass einer Partei bei dessen Bestellung eine Vorzugsstellung
 eingeräumt wurde, dass das Schiedsgutachten nicht ordnungsgemäss
 zustande gekommen ist oder dass es sich als offensichtlich unrichtig
 erweist.
 
-1. 1. 07 - 55
-
-51
-
-271
-
-Zivilprozessordnung
-
 V. Teil: Rechtsmittel
 1. Abschnitt: Berufung
-Zulässigkeit
-
-§ 259.34 1 Die Berufung ist zulässig gegen Vor-, Teil- und Endurteile
+§ 259.53 1 Die Berufung ist zulässig gegen Vor-, Teil- und End- Zulässigkeit
+urteile
 1. der Bezirksgerichte, der Arbeitsgerichte und der Mietgerichte;
-2.39 des Einzelrichters, wenn der Streitwert für die Berufung an das
-Bundesgericht erreicht wird oder wenn er nach der Natur der
-Sache nicht geschätzt werden kann.*
+2. des Einzelrichters, wenn der Streitwert Fr. 8000 erreicht oder wenn
+er nach der Natur der Sache nicht geschätzt werden kann.
 2 Im einfachen und raschen Verfahren wird das weitere Berufungsverfahren nach den Bestimmungen über den Rekurs durchgeführt.
 Die Erledigung erfolgt durch Beschluss.
-
-Berechtigung
-der Kindervertretung
-
-§ 259 a.38 Wurde dem Kind im Scheidungs- oder Trennungsprozess
-der Eltern ein Beistand bestellt, ist er zur Erklärung der Berufung befugt, soweit die Zuteilung der elterlichen Sorge, grundlegende Fragen
+§ 259 a.38 Wurde dem Kind im Scheidungs- oder Trennungsprozess Berechtigung
+der Eltern ein Beistand bestellt, ist er zur Erklärung der Berufung be- der Kinderfugt, soweit die Zuteilung der elterlichen Sorge, grundlegende Fragen vertretung
 des persönlichen Verkehrs oder Kindesschutzmassnahmen in Frage
-stehen (Art. 147 Abs. 2 ZGB9).
-
-Rechtskraft und
-aufschiebende
+stehen (Art. 147 Abs. 2 ZGB8).
+§ 260.31 1 Die Berufung hemmt Rechtskraft und Vollstreckbarkeit Rechtskraft und
+des Urteils, nach Stellung der Berufungsanträge jedoch nur in deren aufschiebende
 Wirkung
-
-§ 260.31 1 Die Berufung hemmt Rechtskraft und Vollstreckbarkeit
-des Urteils, nach Stellung der Berufungsanträge jedoch nur in deren
 Umfang.
 2 Im Verfahren betreffend fürsorgerische Freiheitsentziehung
 kommt der Berufung keine aufschiebende Wirkung zu. Die entscheidende Instanz oder die Berufungsinstanz kann jedoch auf Antrag die
 aufschiebende Wirkung gewähren.
 3 Wird im Scheidungsverfahren der Unterhaltsbeitrag für den Ehegatten angefochten, so können auch die Unterhaltsbeiträge für die
-Kinder neu beurteilt werden (Art. 148 Abs. 1 ZGB9).38
-
-Berufungserklärung
-
-§ 261. 1 Die Berufung ist innert zehn Tagen von der schriftlichen
-Mitteilung des Urteils an bei der ersten Instanz schriftlich zu erklären.
+Kinder neu beurteilt werden (Art. 148 Abs. 1 ZGB8).38
+§ 261. 1 Die Berufung ist innert zehn Tagen von der schriftlichen BerufungsMitteilung des Urteils an bei der ersten Instanz schriftlich zu erklären. erklärung
 2 Diese stellt der Gegenpartei eine Ausfertigung der Berufungserklärung zu.
+
+1. 1. 08 - 59
+
+53
+
+271
+
+Zivilprozessordnung (ZPO)
 
 Überweisung
 an die
@@ -2472,101 +2603,104 @@ Berufungsinstanz
 § 262. Innert zehn Tagen nach dem Eingang der Berufungserklärung stellt die erste Instanz sämtliche Prozessakten der Berufungsinstanz zu mit einem Bericht über die Wahrung der Berufungsfrist, die
 Berechnung des Streitwerts und die Kautionspflicht gemäss § 73.
 
-* Der Streitwert für die Berufung ans Bundesgericht gilt als erreicht, wenn er
-Fr. 8000 beträgt (OS 61, 480).
+Nichteintreten
 
-52
+§ 263. Ist die Berufung verspätet oder nicht zulässig, tritt die Berufungsinstanz ohne weiteres Verfahren darauf nicht ein.
 
-Zivilprozessordnung
+Berufungsschrift
 
-271
-
-§ 263. Ist die Berufung verspätet oder nicht zulässig, tritt die Be- Nichteintreten
-rufungsinstanz ohne weiteres Verfahren darauf nicht ein.
-§ 264. 1 Die Berufungsinstanz setzt dem Berufungskläger Frist Berufungsan, um die Berufungsanträge schriftlich zu stellen und sie zu begrün- schrift
-den; sie weist dabei auf das Novenrecht nach § 267 hin.
+§ 264. 1 Die Berufungsinstanz setzt dem Berufungskläger Frist
+an, um die Berufungsanträge schriftlich zu stellen und sie zu begründen; sie weist dabei auf das Novenrecht nach § 267 hin.
 2 Enthält weder die Berufungserklärung noch die Berufungsschrift
 bestimmte Anträge, so wird auf die Berufung nicht eingetreten. Unterbleibt die Begründung, wird auf Grund der Akten entschieden.
-§ 265. Dem Berufungsbeklagten wird die Berufungsschrift zuge- Berufungsstellt und Frist zur schriftlichen Antwort angesetzt. Es wird dabei auf antwort
+
+Berufungsantwort
+
+§ 265. Dem Berufungsbeklagten wird die Berufungsschrift zugestellt und Frist zur schriftlichen Antwort angesetzt. Es wird dabei auf
 die Möglichkeit der Anschlussberufung nach § 266 und auf das Novenrecht nach § 267 hingewiesen. Unterbleibt die Beantwortung, wird auf
 Grund der Akten entschieden.
-§ 266. 1 Mit der Berufungsantwort kann Anschlussberufung erklärt Anschlusswerden, wobei gleichzeitig die Anträge zu stellen und zu begründen berufung
+
+Anschlussberufung
+
+§ 266. 1 Mit der Berufungsantwort kann Anschlussberufung erklärt
+werden, wobei gleichzeitig die Anträge zu stellen und zu begründen
 sind. Fehlen Anträge, wird auf die Anschlussberufung nicht eingetreten; unterbleibt die Begründung, wird über die Anschlussberufung auf
 Grund der Akten entschieden. Dem Berufungskläger wird Gelegenheit zur schriftlichen Beantwortung der Anschlussberufung unter Hinweis auf das Novenrecht nach § 267 gegeben.
 2 Wird die Hauptberufung vor Schluss der Berufungsverhandlung
 oder des Schriftenwechsels zurückgezogen oder wird darauf nicht eingetreten, so fällt die Anschlussberufung dahin.
 3 Ficht eine Partei die einverständlich geregelten Scheidungsfolgen
-an, so kann die andere Partei mit der Berufungsantwort erklären, dass
-sie ihre Zustimmung zur Scheidung auf gemeinsames Begehren widerruft, wenn der betreffende Teil des Urteils geändert würde (Art. 149
-Abs. 2 ZGB9).38
-§ 267.34 1 Vor der Berufungsinstanz ist neues Vorbringen unter Novenrecht
+oder die gemeinsam beantragten Wirkungen der gerichtlichen Auflösung der eingetragenen Partnerschaft an, so kann die andere Partei
+mit der Berufungsantwort erklären, dass sie ihre Zustimmung zur
+Scheidung auf gemeinsames Begehren bzw. zur gerichtlichen Auflösung der Partnerschaft auf gemeinsames Begehren widerruft, wenn
+der betreffende Teil des Urteils geändert würde (Art. 149 Abs. 2
+ZGB8).52
+
+Novenrecht
+
+§ 267.34 1 Vor der Berufungsinstanz ist neues Vorbringen unter
 den Voraussetzungen von §§ 115 und 138 zulässig.
-2 In Prozessen über Ehescheidung oder Ehetrennung können zudem in der Begründung und Beantwortung von Berufung und Anschlussberufung uneingeschränkt neue Tatsachenbehauptungen, Bestreitungen und Einreden erhoben und neue Beweismittel bezeichnet
-werden (Art. 138 Abs. 1 ZGB9).38
 
-1. 1. 07 - 55
+54
 
-53
+Zivilprozessordnung (ZPO)
 
 271
 
-Zivilprozessordnung
+2 In Prozessen über Ehescheidung, Ehetrennung und gerichtliche
+Auflösung der eingetragenen Partnerschaft können zudem in der
+Begründung und Beantwortung von Berufung und Anschlussberufung
+uneingeschränkt neue Tatsachenbehauptungen, Bestreitungen und
+Einreden erhoben und neue Beweismittel bezeichnet werden (Art. 138
+Abs. 1 ZGB8).52
 
-Berufungsverhandlung
-
-§ 268. 1 Nach Ablauf der Frist zur Berufungs- oder Anschlussberufungsantwort werden die Parteien zur mündlichen Replik und
+§ 268. 1 Nach Ablauf der Frist zur Berufungs- oder Anschluss- Berufungsberufungsantwort werden die Parteien zur mündlichen Replik und verhandlung
 Duplik vorgeladen. Die Berufungsinstanz kann auch dafür das schriftliche Verfahren anordnen.
 2 Bleibt eine Partei der Verhandlung fern oder versäumt sie die
 Frist zur schriftlichen Eingabe, so ist sie mit ihrem Vortrag oder ihrer
 Rechtsschrift ausgeschlossen.
 3 Hat der Berufungsbeklagte keine Antwort eingereicht oder auf
 die Akten verwiesen, wird keine Berufungsverhandlung durchgeführt.
-
-Fürsorgerische
-Freiheitsentziehung
-a. Berufungserklärung
-
-§ 268 a.30 1 Die Berufung gegen Entscheide über die fürsorgerische Freiheitsentziehung ist bei der Berufungsinstanz innert fünf
-Tagen seit der mündlichen Eröffnung oder, wenn eine solche nicht
-erfolgt, seit der schriftlichen Mitteilung des begründeten Entscheids
+§ 268 a.30 1 Die Berufung gegen Entscheide über die fürsorge- Fürsorgerische
+rische Freiheitsentziehung ist bei der Berufungsinstanz innert fünf FreiheitsTagen seit der mündlichen Eröffnung oder, wenn eine solche nicht entziehung
+Berufungserfolgt, seit der schriftlichen Mitteilung des begründeten Entscheids a.
+erklärung
 einzureichen.
 2 Wird der Entscheid mündlich eröffnet, kann die Berufung
 sogleich bei der ersten Instanz erklärt werden. Diese entscheidet
 umgehend über Begehren betreffend aufschiebende Wirkung und
 reicht die Prozessakten bis Ende des folgenden Arbeitstages der
 Berufungsinstanz ein.
-
-b. Berufungsverfahren
-
-§ 268 b.30 1 Den Verfahrensbeteiligten wird, sofern für den Entscheid notwendig, die Berufungsschrift zugestellt. Die Frist zur schriftlichen Antwort beträgt zehn Tage. Für die Anschlussberufung und das
+§ 268 b.30 1 Den Verfahrensbeteiligten wird, sofern für den Ent- b. Berufungsscheid notwendig, die Berufungsschrift zugestellt. Die Frist zur schrift- verfahren
+lichen Antwort beträgt zehn Tage. Für die Anschlussberufung und das
 Novenrecht gelten §§ 266 und 267.
 2 Die Berufungsinstanz entscheidet ohne mündliche Hauptverhandlung.
-
-Umfang der
+§ 269. 1 Die Berufungsinstanz überprüft Verfahren und Entscheid Umfang der
 Überprüfung
-
-§ 269. 1 Die Berufungsinstanz überprüft Verfahren und Entscheid
 der ersten Instanz im Rahmen der Berufungsanträge.
 2 Prozessleitende Entscheide werden nicht überprüft, wenn dagegen der Rekurs zulässig war.
 
+1. 1. 08 - 59
+
+55
+
+271
 Berufungsentscheid
+
+Zivilprozessordnung (ZPO)
 
 § 270. Die Berufungsinstanz fällt im Rahmen der Berufungsanträge einen neuen Endentscheid. Statt dessen kann sie das erstinstanzliche Urteil aufheben und den Prozess zur Durchführung eines
 Beweisverfahrens, nötigenfalls auch zur Wiederholung und Ergänzung
 des Hauptverfahrens, und zur Neubeurteilung an die erste Instanz zurückweisen.
 
-54
-
-Zivilprozessordnung
-
-271
-
 2. Abschnitt: Rekurs
-§ 271.34 1 Im ordentlichen Verfahren ist der Rekurs zulässig, wenn Zulässigkeit
-der Streitwert für die Berufung an das Bundesgericht erreicht wird a. Im
-oder wenn er nach der Natur der Sache nicht geschätzt werden kann,* ordentlichen
+Zulässigkeit
+a. Im
+ordentlichen
 Verfahren
-gegen
+
+§ 271. 1 Im ordentlichen Verfahren ist der Rekurs zulässig, wenn
+der Streitwert Fr. 8000 erreicht oder wenn er nach der Natur der Sache
+nicht geschätzt werden kann, gegen53
 1. Erledigungsbeschlüsse der Bezirksgerichte, der Arbeitsgerichte
 und der Mietgerichte sowie Erledigungsverfügungen der Einzelrichter;
 2. Beschlüsse der Bezirksgerichte, der Arbeitsgerichte und der Mietgerichte sowie Verfügungen der Einzelrichter auf Grund von § 189;
@@ -2577,116 +2711,124 @@ Unzuständigkeitseinrede verworfen, die unentgeltliche Prozessführung verweiger
 Arrestkautionen oder vorsorgliche Massnahmen betreffen.
 2 Mit dem Rekurs nicht anfechtbar sind Anordnungen, die der
 Einsprache an das erkennende Gericht unterliegen.48
-§ 272.36 1 Im summarischen Verfahren ist der Rekurs nur gegen b. Im
-Erledigungsverfügungen zulässig und ausserdem nur dann, wenn der summarischen
-Streitwert für die Berufung an das Bundesgericht erreicht wird oder Verfahren
-unbestimmbar ist. Wird ein Entscheid über die Eröffnung des Konkurses (Art. 171 SchKG16), über die Bewilligung des Rechtsvorschlages
-bei der Wechselbetreibung (Art. 181 SchKG16) oder ein Einspracheentscheid des Arrestrichters (Art. 278 SchKG16) angefochten, ist der
-Rekurs ohne Rücksicht auf den Streitwert zulässig.*
+
+b. Im
+summarischen
+Verfahren
+
+§ 272. 1 Im summarischen Verfahren ist der Rekurs nur gegen
+Erledigungsverfügungen zulässig und ausserdem nur dann, wenn der
+Streitwert Fr. 8000 erreicht oder unbestimmbar ist. Wird ein Entscheid
+über die Eröffnung des Konkurses (Art. 171 SchKG16), über die Bewilligung des Rechtsvorschlages bei der Wechselbetreibung (Art. 181
+SchKG16) oder ein Einspracheentscheid des Arrestrichters (Art. 278
+SchKG16) angefochten, ist der Rekurs ohne Rücksicht auf den Streitwert zulässig.53
 2 Mit dem Rekurs nicht anfechtbar sind jedoch Erledigungsverfügungen,
 1. womit ein provisorischer Befehl nach § 224 erteilt wurde;
 2. womit eine Beweissicherung zugelassen wurde;
-3. welche die Zulassung eines nachträglichen Rechtsvorschlages und
-die Rechtsöffnung, sofern nicht die Vollstreckung eines ausländischen Entscheides in Frage steht, sowie die Konkurseröffnung in
-der Wechselbetreibung betreffen;
+56
 
-* Der Streitwert für die Berufung ans Bundesgericht gilt als erreicht, wenn er
-Fr. 8000 beträgt (OS 61, 480).
-1. 1. 07 - 55
-
-55
+Zivilprozessordnung (ZPO)
 
 271
 
-Zivilprozessordnung
-
+3. welche die Zulassung eines nachträglichen Rechtsvorschlages und
+die Rechtsöffnung, sofern nicht die Vollstreckung eines ausländischen Entscheides in Frage steht, sowie die Konkurseröffnung in
+der Wechselbetreibung betreffen;
 4. welche die Bewilligung des Rechtsvorschlages bei der Feststellung
 des neuen Vermögens betreffen;
 5. welche gemäss Art. 278 SchKG16 der Einsprache unterliegen.
-c. Berechtigung
-Dritter
-
-§ 273. Drittpersonen, wie Zeugen, Sachverständige, Besitzer von
-Urkunden und ausgeschlossene Nebenintervenienten, können gegen
+§ 273. Drittpersonen, wie Zeugen, Sachverständige, Besitzer von c. Berechtigung
+Urkunden und ausgeschlossene Nebenintervenienten, können gegen Dritter
 jeden Entscheid, der in ihre Rechte eingreift, Rekurs erheben, auch
 wenn den Parteien selbst der Weiterzug nicht gestattet ist.
-
-d. Ordnungsstrafen
-
-§ 274. Gegen Verweise und Ordnungsbussen ist der Rekurs einer
-Partei oder Dritter nicht zulässig, ausser gegen Ordnungsbussen gemäss § 306 Abs. 2 und Bussen gemäss § 163 Abs. 2.
-
-e. Namensänderungen
-
-§ 274 a.39 Für Rekurse gegen Verfügungen der zuständigen Direktion des Regierungsrates betreffend Namensänderungen sind die
+§ 274. Gegen Verweise und Ordnungsbussen ist der Rekurs einer d. OrdnungsPartei oder Dritter nicht zulässig, ausser gegen Ordnungsbussen ge- strafen
+mäss § 306 Abs. 2 und Bussen gemäss § 163 Abs. 2.
+§ 274 a.39 Für Rekurse gegen Verfügungen der zuständigen Di- e. Namensrektion des Regierungsrates betreffend Namensänderungen sind die änderungen
 §§ 280 a–j sinngemäss anwendbar.
-
-f. Berechtigung
-im Scheidungsund Trennungsprozess
-
-§ 274 b.38 Wurde dem Kind im Scheidungs- oder Trennungsprozess seiner Eltern ein Beistand bestellt, so steht diesem unter den
-Voraussetzungen von § 271 ein Rekurs gegen Entscheide zu, welche
+§ 274 b.38 Wurde dem Kind im Scheidungs- oder Trennungs- f. Berechtigung
+prozess seiner Eltern ein Beistand bestellt, so steht diesem unter den im ScheidungsTrennungsVoraussetzungen von § 271 ein Rekurs gegen Entscheide zu, welche und
+prozess
 die Zuteilung der elterlichen Sorge, grundlegende Fragen des persönlichen Verkehrs oder Kindsschutzmassnahmen betreffen (Art. 147
-Abs. 2 ZGB9).
-
-Rechtskraft
-und aufschiebende Wirkung
-
-§ 275.34 1 Der Rekurs hemmt die Rechtskraft und, unter Vorbehalt von Art. 28 l ZGB9, die Vollstreckbarkeit des angefochtenen Entscheids im Umfang der Rekursanträge. Die Rekursinstanz kann die
+Abs. 2 ZGB8).
+§ 275.34 1 Der Rekurs hemmt die Rechtskraft und, unter Vorbe- Rechtskraft
+halt von Art. 28 l ZGB8, die Vollstreckbarkeit des angefochtenen Ent- und aufschiescheids im Umfang der Rekursanträge. Die Rekursinstanz kann die bende Wirkung
 aufschiebende Wirkung entziehen oder deren Fortdauer von einer
 Sicherheitsleistung abhängig machen.
-2 Bei Massnahmen zum Schutze der ehelichen Gemeinschaft sowie
-bei vorsorglichen Massnahmen kann das urteilende Gericht in dringlichen Fällen einem Rekurs die aufschiebende Wirkung entziehen. Der
-Entscheid der Rekursinstanz bleibt vorbehalten.
-
-Frist und Form
-des Rekurses
-
-§ 276. 1 Der Rekurs ist innert zehn Tagen seit der schriftlichen
-Mitteilung des Entscheids der Rekursinstanz schriftlich einzureichen.
+2 Bei Massnahmen zum Schutze der ehelichen Gemeinschaft oder
+der eingetragenen Partnerschaft sowie bei vorsorglichen Massnahmen
+kann das urteilende Gericht in dringenden Fällen einem Rekurs die
+aufschiebende Wirkung entziehen. Der Entscheid der Rekursinstanz
+bleibt vorbehalten.52
+§ 276. 1 Der Rekurs ist innert zehn Tagen seit der schriftlichen Frist und Form
+Mitteilung des Entscheids der Rekursinstanz schriftlich einzureichen. des Rekurses
 Die erste Instanz kann in dringenden Fällen die Rekursfrist bis auf
 einen Tag abkürzen.
+
+1. 1. 08 - 59
+
+57
+
+271
+
+Zivilprozessordnung (ZPO)
+
 2 In der Rekursschrift sind die Rekursanträge zu stellen und zu begründen. Genügt die Rekursschrift diesen Anforderungen nicht, so
 wird dem Rekurrenten eine kurze Frist zur Behebung des Mangels
 angesetzt unter der Androhung, dass sonst auf den Rekurs nicht eingetreten werde. Der angefochtene Entscheid soll beigelegt werden.
 3 Aus zureichenden Gründen kann die Rekursinstanz die Frist zur
 Ergänzung der Begründung erstrecken.
-56
 
-Zivilprozessordnung
+Rekursantwort
 
-271
-
-§ 277. Erweist sich der Rekurs nicht sofort als unzulässig oder un- Rekursantwort
-begründet, wird er der Gegenpartei zur Beantwortung innert zehn
+§ 277. Erweist sich der Rekurs nicht sofort als unzulässig oder unbegründet, wird er der Gegenpartei zur Beantwortung innert zehn
 Tagen und der Vorinstanz zur freigestellten Vernehmlassung zugestellt.
 Die Frist kann aus zureichenden Gründen erstreckt oder abgekürzt
 werden.
-§ 278. Für den Anschlussrekurs und das Novenrecht gelten sinn- Anschlussrekurs und
-gemäss §§ 266 und 267.
 
+Anschlussrekurs und
 Novenrecht
 
-§ 279. Die Rekursinstanz überprüft Verfahren und Entscheid der Umfang der
-ersten Instanz im Rahmen der Rekursanträge. Prozessleitende Ent- Überprüfung
-scheide werden nicht überprüft, wenn gegen sie schon der Rekurs zulässig war.
-§ 280. 1 Die Rekursinstanz fällt im Rahmen der Rekursanträge Erledigung
+§ 278. Für den Anschlussrekurs und das Novenrecht gelten sinngemäss §§ 266 und 267.
+
+Umfang der
+Überprüfung
+
+§ 279. Die Rekursinstanz überprüft Verfahren und Entscheid der
+ersten Instanz im Rahmen der Rekursanträge. Prozessleitende Entscheide werden nicht überprüft, wenn gegen sie schon der Rekurs zulässig war.
+
+Erledigung
+
+§ 280. 1 Die Rekursinstanz fällt im Rahmen der Rekursanträge
 einen neuen Entscheid.
 2 Aus zureichenden Gründen kann sie den angefochtenen Entscheid aufheben und den Prozess zur Ergänzung des Verfahrens und
 zur Neubeurteilung an die erste Instanz zurückweisen.
-§ 280 a.38 1 In familienrechtlichen Angelegenheiten (Art. 90–456 Rekurs gegen
-familienrechtZGB9) ist der Rekurs zulässig
-liche Entscheide
-1. gegen Erledigungsentscheide der Bezirksräte;
+
+Rekurs gegen
+familienrechtliche Entscheide
 des Bezirksrates
-2. gegen Zwischenentscheide der Bezirksräte, wenn sie für den Be- a. Zulässigkeit;
-troffenen einen Nachteil zur Folge haben, der sich später voraus- Verweis
-sichtlich nicht mehr beheben lässt;
+a. Zulässigkeit;
+Verweis
+
+§ 280 a.38 1 In familienrechtlichen Angelegenheiten (Art. 90–456
+ZGB8) ist der Rekurs zulässig
+1. gegen Erledigungsentscheide der Bezirksräte;
+2. gegen Zwischenentscheide der Bezirksräte, wenn sie für den Betroffenen einen Nachteil zur Folge haben, der sich später voraussichtlich nicht mehr beheben lässt;
 3. gegen Teilentscheide der Bezirksräte.
 2 Das Verfahren richtet sich nach Bestimmungen über den Rekurs,
 soweit das Bundesrecht und die folgenden Bestimmungen nichts anderes anordnen.
-§ 280 b.38 1 Der Rekurs ist innert zehn Tagen seit der schriftlichen b. Frist
-Mitteilung des Entscheides der Rekursinstanz schriftlich einzureichen. und Form
+
+b. Frist
+und Form
+
+§ 280 b.38 1 Der Rekurs ist innert zehn Tagen seit der schriftlichen
+Mitteilung des Entscheides der Rekursinstanz schriftlich einzureichen.
+
+58
+
+Zivilprozessordnung (ZPO)
+
+271
+
 2 In der Rekursschrift sind die Rekursanträge zu stellen und zu begründen. Genügt die Rekursschrift diesen Anforderungen nicht, so
 wird dem Rekurrenten eine kurze Frist zur Behebung des Mangels angesetzt. Werden die Mängel nicht behoben, so kann der Rekurrent zur
 mündlichen Befragung gemäss § 55 durch den Referenten vorgeladen
@@ -2694,57 +2836,41 @@ werden.
 3 Der angefochtene Entscheid ist beizulegen oder genau zu bezeichnen. Die Beweismittel, auf die sich der Rekurrent beruft, sollen
 genau bezeichnet und soweit möglich beigelegt werden.
 
-1. 1. 07 - 55
-
-57
-
-271
-
-Zivilprozessordnung
-
-c. Aufschiebende Wirkung
-
-§ 280 c.38 1 Dem Lauf der Rekursfrist und der Einreichung des
-Rekurses kommen aufschiebende Wirkung zu, sofern der Bezirksrat
+§ 280 c.38 1 Dem Lauf der Rekursfrist und der Einreichung des c. AufschieRekurses kommen aufschiebende Wirkung zu, sofern der Bezirksrat bende Wirkung
 nicht aus besonderen Gründen etwas anderes angeordnet hat.
 2 Die Rekursinstanz kann eine gegenteilige Verfügung treffen.
-
-d. Mündliche
-Verhandlung
-
-§ 280 d.38 1 Die Rekursinstanz kann von Amtes wegen oder auf
-Antrag einer Partei eine mündliche Verhandlung anordnen. Diese
+§ 280 d.38 1 Die Rekursinstanz kann von Amtes wegen oder auf d. Mündliche
+Antrag einer Partei eine mündliche Verhandlung anordnen. Diese Verhandlung
 kann neben der schriftlichen Vernehmlassung durchgeführt werden
 oder auch an deren Stelle treten.
 2 Die Vorladung ist mit der Androhung zu verbinden, dass bei
 Nichterscheinen Verzicht auf die mündliche Darlegung des eigenen
 Standpunktes angenommen werde.
-
-e. Mitwirkung
-der Vorinstanzen
-
-§ 280 e.38 1 Erweist sich der Rekurs nicht sofort als unzulässig
-oder unbegründet, wird er den Vorinstanzen zur freigestellten Vernehmlassung zugestellt.
+§ 280 e.38 1 Erweist sich der Rekurs nicht sofort als unzulässig e. Mitwirkung
+oder unbegründet, wird er den Vorinstanzen zur freigestellten Ver- der Vorinstanzen
+nehmlassung zugestellt.
 2 Der Bezirksrat und die Vormundschaftsbehörde können aus zureichenden Gründen dazu angehalten werden, eine Vernehmlassung
 abzugeben oder an der Verhandlung teilzunehmen.
-
-f. Novenrecht
-
-§ 280 f.38 1 Neue Beweismittel sowie neue Tatsachenbehauptungen, Einreden und Bestreitungen sind in der ersten Rechtsschrift uneingeschränkt zulässig.
+§ 280 f.38 1 Neue Beweismittel sowie neue Tatsachenbehauptun- f. Novenrecht
+gen, Einreden und Bestreitungen sind in der ersten Rechtsschrift uneingeschränkt zulässig.
 2 Neue Anträge sind in der ersten Rechtsschrift im Rahmen des
 angefochtenen Entscheides zulässig.
-
-g. Schutzmassnahmen
-
-§ 280 g.38 1 Werden durch Vorkehrungen des Gerichts schutzwürdige Interessen einer Partei oder Dritter gefährdet, ordnet das Gericht
+§ 280 g.38 1 Werden durch Vorkehrungen des Gerichts schutzwür- g. Schutzdige Interessen einer Partei oder Dritter gefährdet, ordnet das Gericht massnahmen
 das zu ihrem Schutz Geeignete an.
 2 Aus den gleichen Gründen kann die Akteneinsicht beschränkt
 werden.
-
-h. Beweisverfahren
-
 § 280 h.38
 199.
+
+1. 1. 08 - 59
+
+Für das Beweisverfahren gelten auch die §§ 198 und h. Beweisverfahren
+
+59
+
+271
+
+Zivilprozessordnung (ZPO)
 
 i. Rückweisung
 
@@ -2759,38 +2885,45 @@ j. Mitteilung
 Direktion des Regierungsrates als zweitinstanzlicher Aufsichtsbehörde
 in Vormundschaftssachen mitzuteilen.
 
-58
-
-Für das Beweisverfahren gelten auch die §§ 198 und
-
-Zivilprozessordnung
-
-271
-
 3. Abschnitt: Nichtigkeitsbeschwerde
-§ 281. Gegen Vor-, Teil- und Endentscheide sowie gegen Rekurs- Zulässigkeit
-entscheide und Rückweisungen im Berufungsverfahren kann Nichtig- a. Endkeitsbeschwerde erhoben werden, wenn geltend gemacht wird, der an- entscheide
-gefochtene Entscheid beruhe zum Nachteil des Nichtigkeitsklägers
+Zulässigkeit
+a. Endentscheide
+
+§ 281. Gegen Vor-, Teil- und Endentscheide sowie gegen Rekursentscheide und Rückweisungen im Berufungsverfahren kann Nichtigkeitsbeschwerde erhoben werden, wenn geltend gemacht wird, der angefochtene Entscheid beruhe zum Nachteil des Nichtigkeitsklägers
 1. auf der Verletzung eines wesentlichen Verfahrensgrundsatzes,
 2. auf einer aktenwidrigen oder willkürlichen tatsächlichen Annahme
 oder
 3. auf einer Verletzung klaren materiellen Rechts.
-§ 282. 1 Unter den vorstehenden Voraussetzungen dürfen prozess- b. Prozessleitende Entscheide auch selbständig mit der Nichtigkeitsbeschwerde leitende
+
+b. Prozessleitende
 Entscheide
+
+§ 282. 1 Unter den vorstehenden Voraussetzungen dürfen prozessleitende Entscheide auch selbständig mit der Nichtigkeitsbeschwerde
 angefochten werden,
 1. wenn ein schwer wiedergutzumachender Nachteil droht;
 2. wenn damit ein bedeutender Aufwand an Zeit oder Kosten für ein
 weitläufiges Verfahren erspart werden kann.
 2 Die Unterlassung der selbständigen Anfechtung eines prozessleitenden Entscheides schliesst die Anfechtung eines darauf beruhenden Endentscheides nicht aus.
-§ 283. Zur Nichtigkeitsbeschwerde sind auch Dritte im Sinne von c. Berechtigung
+
+c. Berechtigung
 Dritter
+
+§ 283. Zur Nichtigkeitsbeschwerde sind auch Dritte im Sinne von
 § 273 berechtigt.
-§ 283 a.38 1 Wurde dem Kind im Scheidungs- oder Trennungspro- d. Berechtigung
-zess seiner Eltern ein Beistand bestellt, so steht diesem die Nichtig- im ScheidungsTrennungskeitsbeschwerde gegen Entscheide zu, welche die Zuteilung der elter- und
-prozess
-lichen Sorge, grundlegende Fragen des persönlichen Verkehrs oder
-Kindesschutzmassnahmen betreffen (Art. 147 Abs. 2 ZGB9).
-2 Lehnt es das Gericht ab, für das Kind der Ehegatten eine Vertretung anzuordnen, können das urteilsfähige Kind oder die Vormundschaftsbehörde diesen Entscheid mit Nichtigkeitsbeschwerde anfechten (Art. 146 ZGB9).
+
+d. Berechtigung
+im Scheidungsund Trennungsprozess
+
+§ 283 a.38 1 Wurde dem Kind im Scheidungs- oder Trennungsprozess seiner Eltern ein Beistand bestellt, so steht diesem die Nichtigkeitsbeschwerde gegen Entscheide zu, welche die Zuteilung der elterlichen Sorge, grundlegende Fragen des persönlichen Verkehrs oder
+Kindesschutzmassnahmen betreffen (Art. 147 Abs. 2 ZGB8).
+2 Lehnt es das Gericht ab, für das Kind der Ehegatten eine Vertretung anzuordnen, können das urteilsfähige Kind oder die Vormundschaftsbehörde diesen Entscheid mit Nichtigkeitsbeschwerde anfechten (Art. 146 ZGB8).
+
+60
+
+Zivilprozessordnung (ZPO)
+
+271
+
 § 284.31 Die Nichtigkeitsbeschwerde ist nicht zulässig gegen
 e. Ausschluss
 Entscheide einer Kassationsinstanz;
@@ -2798,51 +2931,44 @@ Entscheide einer Aufsichtsbehörde;
 Entscheide des Obergerichts gemäss Art. 3 lit. a und b des Konkordats über die Schiedsgerichtsbarkeit6;
 4. Entscheide des Obergerichts über Verweise und Ordnungsbussen, ausgenommen Ordnungsbussen gemäss § 306 Abs. 2 und
 Bussen gemäss § 163 Abs. 2;
-1.
-2.
-3.
-
-1. 1. 07 - 55
-
-59
-
-271
-
-Zivilprozessordnung
-
 5.39 Rekursentscheide des Obergerichts über Entscheide des Bezirksrates in Familienrechtssachen (§§ 280 a–j), sofern der Bezirksrat
 als Beschwerdeinstanz entschieden hat, sowie über Verfügungen
 der zuständigen Direktion des Regierungsrates betreffend Namensänderungen (§ 274 a);
 6. Entscheide betreffend fürsorgerische Freiheitsentziehung;
 7.47 Rekursentscheide betreffend vorsorgliche Massnahmen.
-f. Verhältnis
-zu andern
-Rechtsmitteln
+1.
+2.
+3.
 
-§ 285. 1 Gegen Entscheide, die der Berufung, dem Rekurs, der
-Einsprache an das erkennende Gericht oder dem Weiterzug an das
-Bundesgericht unterliegen, ist die Nichtigkeitsbeschwerde nur zulässig, wenn der Beschwerdeführer nachweist, dass er ohne Verschulden
+§ 285. 1 Gegen Entscheide, die der Berufung, dem Rekurs, der f. Verhältnis
+Einsprache an das erkennende Gericht oder dem Weiterzug an das zu andern
+Bundesgericht unterliegen, ist die Nichtigkeitsbeschwerde nur zuläs- Rechtsmitteln
+sig, wenn der Beschwerdeführer nachweist, dass er ohne Verschulden
 vom Nichtigkeitsgrund erst Kenntnis erhalten hat, als die genannten
 Rechtsmittel nicht mehr ergriffen werden konnten.
 2 Der Weiterzug an das Bundesgericht im Sinne von Abs. 1 gilt als
 gegeben, wenn das Bundesgericht frei überprüfen kann, ob der geltend
 gemachte Mangel vorliege. Die Nichtigkeitsbeschwerde ist stets
-zulässig, wenn eine Verletzung von Art. 8, 9, 29 oder 30 der Bundesverfassung8 oder von Art. 6 EMRK22 geltend gemacht wird.45
+zulässig, wenn eine Verletzung von Art. 8, 9, 29 oder 30 der Bundesverfassung7 oder von Art. 6 EMRK22 geltend gemacht wird.45
 3 Ist das Kassationsgericht auf eine Nichtigkeitsbeschwerde nicht
 eingetreten, weil es das Bundesgericht für die geltend gemachte Rüge
 als zuständig erachtete, und hat sich nachher das Bundesgericht als
 unzuständig erklärt, so kann der Beschwerdeführer innert zehn Tagen
 seit der Mitteilung des bundesgerichtlichen Entscheids mit schriftlicher Eingabe beim Kassationsgericht verlangen, dass es die Beschwerde behandle.
-
-Aufschiebende
-Wirkung
-
-§ 286. 1 Die Nichtigkeitsbeschwerde hemmt Rechtskraft und
-Vollstreckbarkeit des angefochtenen Entscheids nicht, sofern die Kassationsinstanz nichts anderes anordnet. Die Erteilung der aufschiebenden Wirkung kann von einer Sicherheitsleistung abhängig gemacht
+§ 286. 1 Die Nichtigkeitsbeschwerde hemmt Rechtskraft und Aufschiebende
+Vollstreckbarkeit des angefochtenen Entscheids nicht, sofern die Kas- Wirkung
+sationsinstanz nichts anderes anordnet. Die Erteilung der aufschiebenden Wirkung kann von einer Sicherheitsleistung abhängig gemacht
 werden.
 2 Über die Anordnung oder Änderung vorsorglicher Massnahmen
 entscheidet das Gericht, welches den angefochtenen Entscheid gefällt
 hat.
+1. 1. 08 - 59
+
+61
+
+271
+
+Zivilprozessordnung (ZPO)
 
 Frist
 
@@ -2854,77 +2980,76 @@ nachweist, dass er ohne Verschulden vom Nichtigkeitsgrund erst innert
 30 Tagen vor der Beschwerdeerhebung Kenntnis erhalten hat.
 2 . . .32
 
-60
-
-Zivilprozessordnung
-
-271
-
-§ 288. 1 Die Nichtigkeitsbeschwerde ist schriftlich einzureichen Form
+Form
 der Beschwerde
+
+§ 288. 1 Die Nichtigkeitsbeschwerde ist schriftlich einzureichen
 und muss enthalten:
 1. die genaue Bezeichnung des angefochtenen Entscheids;
 2. die Angabe, inwieweit der Entscheid angefochten wird und welche
 Änderungen beantragt werden;
 3. die Begründung der Anträge unter Nachweis der Nichtigkeitsgründe.
 2 Der angefochtene Entscheid soll beigelegt werden.
-§ 289. Erweist sich die Nichtigkeitsbeschwerde nicht sofort als Beantwortung
+
+Beantwortung
+
+§ 289. Erweist sich die Nichtigkeitsbeschwerde nicht sofort als
 unzulässig oder unbegründet, wird sie der Gegenpartei zur schriftlichen Beantwortung innert Frist und der Vorinstanz zur freigestellten
 Vernehmlassung zugestellt.
-§ 290. Die Kassationsinstanz überprüft nur die geltend gemach- Umfang der
+
+Umfang der
 Überprüfung
-ten Nichtigkeitsgründe.
-§ 291. Ist die Nichtigkeitsbeschwerde begründet, hebt die Kassa- Erledigung
-tionsinstanz den angefochtenen Entscheid auf. Sie kann einen neuen a. Im AllEntscheid in der Sache selbst fällen, wenn diese spruchreif ist. Andern- gemeinen
-falls wird der Prozess zur Verbesserung des Mangels und zur Neubeurteilung an die Vorinstanz zurückgewiesen.
-§ 292. 1 Bei Nichtigkeitsbeschwerden gegen Urteile ordnet die b. Verhandlung
+
+§ 290. Die Kassationsinstanz überprüft nur die geltend gemachten Nichtigkeitsgründe.
+
+Erledigung
+a. Im Allgemeinen
+
+§ 291. Ist die Nichtigkeitsbeschwerde begründet, hebt die Kassationsinstanz den angefochtenen Entscheid auf. Sie kann einen neuen
+Entscheid in der Sache selbst fällen, wenn diese spruchreif ist. Andernfalls wird der Prozess zur Verbesserung des Mangels und zur Neubeurteilung an die Vorinstanz zurückgewiesen.
+
+b. Verhandlung
+
+§ 292. 1 Bei Nichtigkeitsbeschwerden gegen Urteile ordnet die
 Kassationsinstanz, bevor sie einen abweichenden Entscheid in der
 Sache selbst erlässt, eine mündliche Verhandlung an, in welcher die
 Parteien ihre Standpunkte zur Sache zusammenfassen können.
 2 Diese Vorschrift findet keine Anwendung, wenn die Änderung
 nur die Kosten- und Entschädigungsbestimmungen betrifft.
-§ 292 a.38 Über Nichtigkeitsbeschwerden gegen Entscheide be- c. Behandlungstreffend vorsorgliche Massnahmen entscheidet die Kassationsinstanz frist
+
+c. Behandlungsfrist
+
+§ 292 a.38 Über Nichtigkeitsbeschwerden gegen Entscheide betreffend vorsorgliche Massnahmen entscheidet die Kassationsinstanz
 innert drei Monaten nach Abschluss des Schriftenwechsels.
+
+62
+
+Zivilprozessordnung (ZPO)
+
+271
 
 4. Abschnitt: Revision
 § 293. 1 Die Revision kann verlangen, wer nach Fällung des Zulässigkeit
 rechtskräftigen Endentscheids Tatsachen oder Beweismittel entdeckt,
 welche den Entscheid für ihn günstiger gestaltet hätten und die er auch
 bei Anwendung der erforderlichen Sorgfalt nicht rechtzeitig hätte beibringen können.
-
-1. 1. 07 - 55
-
-61
-
-271
-
-Zivilprozessordnung
-
 2 Gegen einen Endentscheid, der auf Grund von Klageanerkennung,
 Klagerückzug oder Vergleich ergangen ist, kann Revision verlangen,
 wer nachweist, dass die Parteierklärung zivilrechtlich unwirksam ist.
 3 Die Revision ist nur gegenüber Endentscheiden zulässig, die nicht
 oder nicht mehr mit Berufung oder Rekurs angefochten werden können.
-
-Aufschiebende
-Wirkung
-
-§ 294. Das Revisionsbegehren hemmt Rechtskraft und Vollstreckbarkeit des angefochtenen Entscheids nicht. Das Gericht kann,
+§ 294. Das Revisionsbegehren hemmt Rechtskraft und Voll- Aufschiebende
+streckbarkeit des angefochtenen Entscheids nicht. Das Gericht kann, Wirkung
 allenfalls gegen Sicherheitsleistung, aufschiebende Wirkung erteilen
 und vorsorgliche Massnahmen treffen.
-
-Frist
-
-§ 295. 1 Das Revisionsbegehren ist innert 90 Tagen seit der Entdeckung der Revisionsgründe bei dem Gericht zu stellen, welches in
+§ 295. 1 Das Revisionsbegehren ist innert 90 Tagen seit der Ent- Frist
+deckung der Revisionsgründe bei dem Gericht zu stellen, welches in
 letzter Instanz in der Sache selbst entschieden hat.
 2 Wurde durch ein Verbrechen oder Vergehen zum Nachteil des
 Revisionsklägers auf den Entscheid eingewirkt, läuft die Frist von der
 rechtskräftigen Erledigung des Strafverfahrens an.
-
-Form
+§ 296. 1 Das Revisionsbegehren ist schriftlich einzureichen und Form
 des Begehrens
-
-§ 296. 1 Das Revisionsbegehren ist schriftlich einzureichen und
 muss enthalten:
 1. die genaue Bezeichnung des angefochtenen Entscheids;
 2. den bestimmten Antrag, in welchem Umfang der angefochtene
@@ -2933,22 +3058,23 @@ Entscheid aufzuheben und wie statt dessen zu erkennen sei;
 4. den Nachweis, dass seit der Entdeckung der Revisionsgründe noch
 nicht 90 Tage verflossen sind.
 2 Der angefochtene Entscheid soll beigelegt werden.
-
-Beantwortung
-
-§ 297. Erweist sich das Revisionsbegehren nicht sofort als unzulässig oder unbegründet, gibt das Gericht der Gegenpartei Gelegenheit zur schriftlichen Beantwortung.
-
-Verfahren
-und Erledigung
-
-§ 298. Erweist sich das Revisionsbegehren nach Erhebung der
-Beweise als begründet, ergänzt das Gericht soweit nötig das Verfahren
+§ 297. Erweist sich das Revisionsbegehren nicht sofort als unzu- Beantwortung
+lässig oder unbegründet, gibt das Gericht der Gegenpartei Gelegenheit zur schriftlichen Beantwortung.
+§ 298. Erweist sich das Revisionsbegehren nach Erhebung der Verfahren
+Beweise als begründet, ergänzt das Gericht soweit nötig das Verfahren und Erledigung
 in der Sache selbst, hebt den angefochtenen Entscheid auf und fällt
 einen neuen Entscheid.
 
+1. 1. 08 - 59
+
+63
+
+271
 Bei
 summarischem
 Verfahren
+
+Zivilprozessordnung (ZPO)
 
 § 299. Verfügungen im summarischen Verfahren, gegen welche
 der Rekurs nicht oder nicht mehr offensteht, und Rekursentscheide im
@@ -2956,47 +3082,62 @@ summarischen Verfahren können mittels des Revisionsbegehrens
 innert 30 Tagen von der Entdeckung des Revisionsgrundes an angefochten werden, wenn die Voraussetzungen von § 293 vorliegen, wenn
 ihnen irrtümliche tatsächliche Annahmen zugrunde liegen oder wenn
 ihre formelle oder materielle Unrichtigkeit klar ist.
-62
-
-Zivilprozessordnung
-
-271
 
 VI. Teil: Vollstreckung
-§ 300. Vollstreckbar sind rechtskräftige Entscheide. Vorbehalten Vorausbleiben besondere Anordnungen über die aufschiebende Wirkung von setzungen
+Voraussetzungen
 a. Im
-Rechtsmitteln.
-
 Allgemeinen
 
-§ 301.45 Vollstreckt werden auch vorsorgliche Massnahmen, die b. Vorsorgliche
-von Gerichten anderer Kantone oder von inländischen Schiedsgerich- Massnahmen
+§ 300. Vollstreckbar sind rechtskräftige Entscheide. Vorbehalten
+bleiben besondere Anordnungen über die aufschiebende Wirkung von
+Rechtsmitteln.
+
+b. Vorsorgliche
+Massnahmen
 anderer
-ten angeordnet worden sind.
 schweizerischer
 Gerichte
-34
 
-§ 302.
-Auf Begehren einer Partei wird über die Frage der Voll- c. Ausländische
-streckbarkeit eines ausländischen Entscheides im Befehlsverfahren Entscheide
+§ 301.45 Vollstreckt werden auch vorsorgliche Massnahmen, die
+von Gerichten anderer Kantone oder von inländischen Schiedsgerichten angeordnet worden sind.
+
+c. Ausländische
+Entscheide
+
+§ 302.34 Auf Begehren einer Partei wird über die Frage der Vollstreckbarkeit eines ausländischen Entscheides im Befehlsverfahren
 ein besonderer Entscheid getroffen. Hat die Gegenpartei weder
 Wohnsitz noch Aufenthalt im Kanton Zürich, ist der Einzelrichter des
 Bezirksgerichts Zürich zuständig.
-§ 303. Die Vollstreckung einer Verpflichtung auf Geldzahlung Verfahren
-oder auf Sicherheitsleistung richtet sich nach dem Bundesgesetz über a. Nach
+
+Verfahren
+a. Nach
 SchKG16
+
+§ 303. Die Vollstreckung einer Verpflichtung auf Geldzahlung
+oder auf Sicherheitsleistung richtet sich nach dem Bundesgesetz über
 Schuldbetreibung und Konkurs16.
-§ 304. 1 Entscheide über andere Verpflichtungen werden im Be- b. Im Übrigen
-fehlsverfahren vollstreckt, soweit nicht schon das erkennende Gericht
+
+b. Im Übrigen
+
+§ 304. 1 Entscheide über andere Verpflichtungen werden im Befehlsverfahren vollstreckt, soweit nicht schon das erkennende Gericht
 Vollstreckungsanordnungen getroffen hat.
 2 Macht der Entscheid die Pflichten einer Partei von einer Bedingung oder einer Gegenleistung abhängig, so wird im Befehlsverfahren
 entschieden, ob diese Voraussetzung der Vollstreckung erfüllt sei.
-§ 305. 1 Über die Einsprache eines Dritten, welcher behauptet, c. Einsprache
-die Vollstreckung verletze seine Rechte, wird im Befehlsverfahren ent- Dritter
-schieden.
+
+c. Einsprache
+Dritter
+
+§ 305. 1 Über die Einsprache eines Dritten, welcher behauptet,
+die Vollstreckung verletze seine Rechte, wird im Befehlsverfahren entschieden.
 2 Der Richter kann die vorläufige Einstellung der Vollstreckung
 anordnen.
+
+64
+
+Zivilprozessordnung (ZPO)
+
+271
+
 § 306. 1 Der Beklagte kann unter Androhung von Ordnungsbusse Vollstreckungsoder Bestrafung wegen Ungehorsams gemäss Art. 292 StGB18 zur Er- mittel
 a. Ordnungsfüllung seiner Pflichten angehalten werden.
 busse und
@@ -3009,50 +3150,42 @@ Zwangsvollzug
 ermächtigen;
 2. die Anwendung von Zwang gegen den Pflichtigen oder gegen
 Sachen in dessen Gewahrsam anordnen.
-1. 1. 07 - 55
-
-63
-
-271
-
-Zivilprozessordnung
-
 2 Der Richter kann die Ersatzvornahme oder die Anwendung von
 Zwang dem Gemeindeammann jener Gemeinde übertragen, wo die
 Massnahmen zu treffen sind.
 3 Der Gemeindeammann kann den Vollzug von einem Kostenvorschuss abhängig machen. Nötigenfalls kann er die Hilfe der Polizeiorgane beanspruchen, sofern der Richter diese nicht direkt mit der
 Vollstreckung beauftragt.
-
-c. Abgabe
-einer Willenserklärung
-
-§ 308. 1 Ist der Beklagte zur Abgabe einer Willenserklärung verpflichtet, wird im Weigerungsfall seine Erklärung durch richterlichen
+§ 308. 1 Ist der Beklagte zur Abgabe einer Willenserklärung ver- c. Abgabe
+pflichtet, wird im Weigerungsfall seine Erklärung durch richterlichen einer Willenserklärung
 Entscheid ersetzt.
 2 Betrifft die Willenserklärung einen Eintrag im Grundbuch, erteilt
 der Richter die Ermächtigung zum Eintrag.
-
-d. Umwandlung
-in Schadenersatz
-
-§ 309. 1 Führen weder Strafandrohung noch Ersatzvornahme
-oder Zwang zur Erfüllung der Pflicht, so kann der Kläger Schadenersatz wegen Nichterfüllung verlangen.
+§ 309. 1 Führen weder Strafandrohung noch Ersatzvornahme d. Umwandlung
+oder Zwang zur Erfüllung der Pflicht, so kann der Kläger Schaden- in Schadenersatz
+ersatz wegen Nichterfüllung verlangen.
 2 Der Schadenersatz wird im Befehlsverfahren festgesetzt, wenn
 dies nicht schon durch das erkennende Gericht erfolgt ist.
-
-Gerichtsstand
-
 1.
 2.
 3.
 4.
 
 § 310.44 Für die Vollstreckung sind zuständig:
+Gerichtsstand
 die Gerichte am Ort, an dem die Zuständigkeit für die Hauptsache
 gegeben war;
 die Gerichte am Erfüllungsort;
 die Gerichte am Ort der gelegenen Sache;
 der Einzelrichter des Bezirksgerichts Zürich, sofern er gemäss
 § 302 für die Anerkennung des ausländischen Entscheides zuständig ist.
+
+1. 1. 08 - 59
+
+65
+
+271
+
+Zivilprozessordnung (ZPO)
 
 Einführungs- und Übergangsbestimmungen
 § 1. Dieses Gesetz tritt, sofern die Stimmberechtigten es annehmen, nach der amtlichen Veröffentlichung des Kantonsratsbeschlusses
@@ -3062,17 +3195,10 @@ Zeitpunkt in Kraft.
 Zeitpunkt seines Inkrafttretens rechtshängig sind.
 2 Die Dauer der Fristen, die im Zeitpunkt des Inkrafttretens laufen,
 richtet sich nach bisherigem Recht.
-
-64
-
-Zivilprozessordnung
-
-271
-
 § 3. 1 Die Zuständigkeit der Instanz, bei welcher ein Verfahren im
 Zeitpunkt des Inkrafttretens rechtshängig ist, beurteilt sich nach bisherigem Recht.
 2 Für die Zulässigkeit eines Rechtsmittels und für die aufschiebende Wirkung ist der Zeitpunkt der Fällung des angefochtenen Entscheides massgebend.
-§ 4.27 Für Verfahren, in welchen Rechtsverhältnisse nach bisherigem Ehegüterrecht (Art. 178−247 ZGB9 in der Fassung von 1907) zu
+§ 4.27 Für Verfahren, in welchen Rechtsverhältnisse nach bisherigem Ehegüterrecht (Art. 178−247 ZGB8 in der Fassung von 1907) zu
 beurteilen sind, gelten die Bestimmungen des bisherigen Rechts.
 
 Übergangsbestimmung G vom 24. September 1995 (OS 53, 271)
@@ -3081,6 +3207,12 @@ hängigen Verfahren Anwendung. Nach bisherigem Recht richten sich
 jedoch die Berufung gegen Urteile, die bereits eröffnet worden sind,
 sowie das Novenrecht für alle beim Inkrafttreten dieses Gesetzes
 bereits hängigen Verfahren.
+
+66
+
+Zivilprozessordnung (ZPO)
+
+271
 
 Übergangsbestimmungen G vom 21. Januar 2002 (OS 57, 204)
 Das Gesetz findet auch auf Verfahren Anwendung, die bei seinem
@@ -3094,21 +3226,10 @@ LS 151.
 4 LS 215.1.
 5 LS 230.
 6 LS 274.
-7 LS 312.
-8 SR 101.
-2
-
-1. 1. 07 - 55
-
-65
-
-271
-9
-
-Zivilprozessordnung
-
-SR 210.
-SR 211.412.11.
+7 SR 101.
+8 SR 210.
+9 SR 211.231.
+10 SR 211.412.11.
 11 SR 220.
 12 SR 221.213.2.
 13 SR 221.229.1.
@@ -3125,8 +3246,19 @@ SR 211.412.11.
 24 Die Bestimmungen über das beschleunigte und das summarische Verfahren
 gemäss §§ 213 und 214 (Schuldbetreibungs- und Konkurssachen) wurden vom
 Bundesrat am 22. Juli 1976 genehmigt.
-25 Aufgehoben durch G vom 10. März 1985 (OS 49, 370).
-26 Fassung gemäss G vom 7. Dezember 1986 (OS 50, 111). In Kraft seit 7. Juli
+2
+
+1. 1. 08 - 59
+
+67
+
+271
+25
+
+Zivilprozessordnung (ZPO)
+
+Aufgehoben durch G vom 10. März 1985 (OS 49, 370).
+Fassung gemäss G vom 7. Dezember 1986 (OS 50, 111). In Kraft seit 7. Juli
 1987 (OS 50, 115).
 27 Fassung gemäss RRB vom 9. September 1987 (OS 50, 210).
 28 Aufgehoben durch V über die gerichtliche Beurteilung im Personen- und
@@ -3151,17 +3283,7 @@ Familienrecht vom 17. März 1993 (OS 52, 410).
 38 Eingefügt durch G betreffend Anpassung des Prozessrechts im Personen- und
 Familienrecht vom 27. März 2000 (OS 56, 187). Vom Bund genehmigt am
 14. Juli 2000. In Kraft seit 1. Januar 2001 (OS 56, 245).
-10
-
-66
-
-Zivilprozessordnung
-
-271
-
-39
-
-Fassung gemäss G betreffend Anpassung des Prozessrechts im Personen- und
+39 Fassung gemäss G betreffend Anpassung des Prozessrechts im Personen- und
 Familienrecht vom 27. März 2000 (OS 56, 187). Vom Bund genehmigt am
 14. Juli 2000. In Kraft seit 1. Januar 2001 (OS 56, 245).
 40 Aufgehoben durch G betreffend Anpassung des Prozessrechts im Personenund Familienrecht vom 27. März 2000 (OS 56, 187). Vom Bund genehmigt am
@@ -3178,7 +3300,17 @@ Familienrecht vom 27. März 2000 (OS 56, 187). Vom Bund genehmigt am
 (OS 57, 215).
 46 Aufgehoben durch G vom 21. Januar 2002 (OS 57, 204). In Kraft seit 1. Juli
 2002 (OS 57, 215).
-47 Eingefügt durch G vom 27. Januar 2003 (OS 58, 97). In Kraft seit 1. Juli 2003
+26
+
+68
+
+Zivilprozessordnung (ZPO)
+
+271
+
+47
+
+Eingefügt durch G vom 27. Januar 2003 (OS 58, 97). In Kraft seit 1. Juli 2003
 (OS 58, 99).
 48 Fassung gemäss G vom 27. Januar 2003 (OS 58, 97). In Kraft seit 1. Juli 2003
 (OS 58, 99).
@@ -3187,7 +3319,14 @@ seit 1. Januar 2005 (OS 59, 144).
 50 Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil
 des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006
 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
+51 Eingefügt durch G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In
+Kraft seit 1. Januar 2008.
+52 Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In
+Kraft seit 1. Januar 2008.
+53 Fassung gemäss G über die Anpassung der Zivil- und Strafrechtspflege an das
+Bundesgerichtsgesetz vom 24. September 2007 (OS 62, 591; ABl 2007, 206). In
+Kraft seit 1. Januar 2008.
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
-67
+69
