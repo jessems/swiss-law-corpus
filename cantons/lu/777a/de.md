@@ -3,14 +3,14 @@ jurisdiction: "LU"
 number: "777a"
 title: "Beschluss über die Zuständigkeit zum Erlass von Verkehrsanordnungen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/59326/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/59328/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11227"
 format: "pdf"
 ---
 
 Beschluss
-über die Zuständigkeit zum Erlass von Verkehrsanordnungen
+über die Zuständigkeit zum Erlass von Verkehrsordnungen
 vom 5. September 2006 *
 
 Der Regierungsrat des Kantons Luzern,
@@ -23,14 +23,14 @@ auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes,
 beschliesst:
 
 I.
-1. Den Gemeinderäten der nachfolgend aufgeführten Gemeinden wird, ausser auf National- und
-Kantonsstrassen sowie in deren Verknüpfungsbereich mit anderen Strassen, die Kompetenz zum Erlass aller
-Verkehrsanordnungen übertragen:
+1. Den nachfolgend aufgeführten Gemeinden wird, ausser auf National- und Kantonsstrassen sowie in deren
+Verknüpfungsbereich mit anderen Strassen, die Kompetenz zum Erlass aller Verkehrsanordnungen
+übertragen: 4
 Adligenswil, Buttisholz, Eich, Emmen, Kriens, Luzern, Sempach, Vitznau und Willisau.
-2. Den Gemeinderäten der nachfolgend aufgeführten Gemeinden wird, ausser auf National- und
-Kantonsstrassen sowie in deren Verknüpfungsbereich mit anderen Strassen, die Kompetenz zum Erlass von
-Verkehrsanordnungen über Hinweissignale, touristische Signalisation, Markierungen und Leiteinrichtungen
-(Verkehrsanordnungen gemäss Wegleitung des Baudepartementes vom Mai 2000) erteilt:
+2. Den nachfolgend aufgeführten Gemeinden wird, ausser auf National- und Kantonsstrassen sowie in deren
+Verknüpfungsbereich mit anderen Strassen, die Kompetenz zum Erlass von Verkehrsanordnungen über
+Hinweissignale, touristische Signalisation, Markierungen und Leiteinrichtungen (Verkehrsanordnungen
+gemäss Wegleitung des Baudepartementes vom Mai 2000) erteilt: 5
 Aesch, Alberswil, Altbüron, Altishofen, Altwis, Ballwil, Beromünster, Buchrain, Büron, Dagmersellen,
 Dierikon, Doppleschwand, Ebersecken, Ebikon, Eschenbach, Escholzmatt, Ettiswil, Fischbach, Flühli,
 Gettnau, Geuensee, Gisikon, Grosswangen, Gunzwil, Hasle, Hämikon, Hergiswil, Hildisrieden, Hitzkirch,
@@ -39,13 +39,13 @@ Nebikon, Neudorf, Neuenkirch, Nottwil, Oberkirch, Ohmstal, Pfaffnau, Pfeffikon, 
 Rickenbach, Roggliswil, Römerswil, Romoos, Rothenburg, Ruswil, Schenkon, Schlierbach, Schongau,
 Schötz, Schüpfheim, Schwarzenberg, Sulz, Sursee, Triengen, Ufhusen, Wauwil, Weggis, Werthenstein,
 Wikon, Winikon, Wolhusen.
-Für den Erlass der übrigen Verkehrsanordnungen ist die Dienststelle Verkehr und Infrastruktur zuständig. 4
+Für den Erlass der übrigen Verkehrsanordnungen ist die Dienststelle Verkehr und Infrastruktur zuständig. 6
 3. In den übrigen Gemeinden ist die Dienststelle Verkehr und Infrastruktur für den Erlass aller
 Verkehrsanordnungen zuständig.
 4. Besondere Regelungen, insbesondere die Anordnungsbefugnis der Polizei, bleiben vorbehalten.
 
 II.
-Der Beschluss über die Zuständigkeit zum Erlass von Verkehrsanordnungen vom 12. Dezember 2000 5 wird
+Der Beschluss über die Zuständigkeit zum Erlass von Verkehrsanordnungen vom 12. Dezember 2000 7 wird
 aufgehoben.
 
 III.
@@ -61,8 +61,10 @@ Der Staatsschreiber: Viktor Baumeler
 1 SR 741.01
 2 SRL Nr. 776
 3 SRL Nr. 777
-4 Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 404).
-5 G 2000 410 (SRL Nr. 777a)
+4 Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+5 Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+6 Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 404).
+7 G 2000 410 (SRL Nr. 777a)
 
 Tabelle der Änderungen des Beschlusses über die Zuständigkeit zum Erlass von
 Verkehrsanordnungen vom 5. September 2006 (G 2006 240)
@@ -87,17 +89,24 @@ Art der
 Änderung
 
 1.
+2.
 
+Änderung
 Änderung
 
 12. 12. 06
+11. 12. 07
 
+—
 —
 
 G 2006 404
+G 2007 445
 
 Teil I, Ziffer 2
+Teil I, Ziffern 1 und 2
 
+geändert
 geändert
 
 1
