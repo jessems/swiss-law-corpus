@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "423.11"
 title: "Statut der Römisch-Katholischen Synode des Kantons Solothurn"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/75494/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/75495/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15039"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Statut der Römisch-katholischen Synode
 des Kantons Solothurn
 Beschluss des Verbandes der römisch-katholischen Kirchgemeinden des
 1
-Kantons Solothurn vom 21. Mai 1950 ) (Stand 1. Juli 2006)
+Kantons Solothurn vom 21. Mai 1950 ) (Stand 1. Januar 2008)
 
 § 1.
 Name
@@ -100,8 +100,8 @@ Präsident oder die Präsidentin der Synode führt den Vorsitz.
 Befugnisse der Synodalversammlung )
 1
 Die Synodalversammlung wählt:
-1. sieben Mitglieder des Synodalrates; sie achtet dabei auf eine angemes6
-sene regionale Verteilung; )
+1. sechs Mitglieder des Synodalrates; sie achtet dabei auf eine ange6
+messene regionale Verteilung; )
 2. den Präsidenten oder die Präsidentin der Synode sowie den Vizepräsidenten oder die Vizepräsidentin aus den nach Ziffer 1 gewählten Personen;
 3. die Rechnungsprüfungskommission.
 2
@@ -141,7 +141,7 @@ bis
 § 4 Absatz 1 eingefügt am 25. März 2006.
 § 4 Absatz 3 Fassung vom 30. Januar 2003.
 § 5 Sachüberschrift Fassung vom 25. März 2006.
-§ 5 Absatz 1 Ziffer 1 Fassung vom 25. März 2006.
+§ 5 Absatz 1 Ziffer 1 Fassung vom 7. November 2007.
 § 5 Absatz 2 Ziffer 2 Fassung vom 25. März 2006.
 § 5 Absatz 2 Ziffer 4 Fassung vom 30. Januar 2003.
 
@@ -162,7 +162,7 @@ mäss. )
 Bestand des Synodalrates )
 1
 5
-Der Synodalrat besteht aus sieben Mitgliedern. )
+Der Synodalrat besteht aus sechs Mitgliedern. )
 1bis
 Die Leitung der Bistumsregion "St. Verena" hat das Recht, im Synodal6
 rat mit beratender Stimme Einsitz zu nehmen. )
@@ -219,7 +219,7 @@ bis
 BGS 131.1; § 43 ff.
 § 5 Absatz 3 Fassung vom 25. März 2006.
 § 6 Sachüberschrift Fassung vom 25. März 2006.
-§ 6 Absatz 1 Fassung vom 25. März 2006.
+§ 6 Absatz 1 Fassung vom 7. November 2007.
 bis
 § 6 Absatz 1 eingefügt am 25. März 2006.
 § 7 Sachüberschrift Fassung vom 25. März 2006.
@@ -279,10 +279,9 @@ dem Synodalrat angehören. ... )
 bis 7
 
 § 10 . ) Übergangsbestimmung zu § 5 Absatz 1 Ziffer 1
-Zu Beginn der Amtsperiode 2006-2010 wählt die Synodalversammlung
-neun Mitglieder. Die Reduktion der Anzahl Mitglieder des Synodalrates
-auf sieben Mitglieder hat bis spätestens auf die Rechnungssitzung der
-Synodalversammlung im Jahre 2008 zu erfolgen.
+Zu Beginn der Amtsperiode 2006-2010 besteht der Synodalrat aus neun
+Mitgliedern. Die Reduktion der Anzahl Mitglieder des Synodalrates auf
+sechs Mitglieder hat bis spätestens auf die Rechnungssitzung der Synodalversammlung im Jahre 2008 zu erfolgen.
 
 ________________
 1
@@ -313,15 +312,15 @@ bis
 § 9 Absatz 3 Fassung vom 30. Januar 2003.
 § 10 Satz 2 aufgehoben am 30. Januar 2003.
 bis
-§ 10 angefügt am 25. März 2006.
+§ 10 Fassung vom 7. November 2007.
 
 423.11
-ter 1
+ter 1 .
 
 § 10 . ) Übergangsbestimmung zu § 6 Absatz 1
 Zu Beginn der Amtsperiode 2006-2010 besteht der Synodalrat aus neun
 Mitgliedern. Die Reduktion der Anzahl Mitglieder des Synodalrates auf
-sieben Mitglieder hat bis spätestens auf die Rechnungssitzung der Synodalversammlung im Jahre 2008 zu erfolgen.
+sechs Mitglieder hat bis spätestens auf die Rechnungssitzung der Synodalversammlung im Jahre 2008 zu erfolgen.
 2
 
 Vom Regierungsrat am 1. August 1950 genehmigt. )
@@ -336,10 +335,11 @@ ________________
 
 ter
 
-§ 10 angefügt am 25. März 2006.
+§ 10 Fassung vom 7. November 2007.
 Genehmigung durch den Regierungsrat der Änderungen vom:
 - 15. März 1997 am 22. April 1997; Inkrafttreten am 2. Mai 1997.
 - 30. Mai 2003 am 30. Mai 2003; Inkrafttreten am 1. April 2003;
-- 25. März 2006 am 26. Juni 2006; Inkrafttreten am 1. Juli 2006.
+- 25. März 2006 am 26. Juni 2006; Inkrafttreten am 1. Juli 2006;
+- 7. November 2007 am 22. Januar 2008; Inkrafttreten am 1. Januar 2008.
 
 5
