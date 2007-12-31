@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "731.101"
 title: "Loi sur les eaux"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/58760/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/58761/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11108"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur les eaux
 
 Etat au
 er
-1 janvier 2007
+1 janvier 2008
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat et d'une commission spéciale,
@@ -231,6 +231,7 @@ du lit d'un cours d'eau de l'Etat sont soumis à une autorisation du départemen
 qui a la faculté de prescrire des conditions et des charges.
 
 4)
+
 5)
 
 Teneur selon L du 24 mars 1958 et L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31
@@ -297,22 +298,26 @@ les matériaux nécessaires, y compris les arbres sur pied, et de les faire
 transporter et décharger aux lieux opportuns, ainsi que de faire démolir les
 bâtiments et les ouvrages gênant les travaux indispensables ou mettant en
 péril la sécurité publique.
-Répartition des
-frais
+Indemnités et
+aides fédérales
 
-Art. 209) 1Les frais d'entretien et de correction des cours d'eau de l'Etat ainsi
-que ceux des travaux nécessités par les catastrophes, sont répartis par
-décrets entre l'Etat, les propriétaires des fonds protégés et les
-concessionnaires d'eau d'usage industriel ou agricole, de force hydraulique ou
-d'hydrothermie.
-2
+Art. 19a9)
 
-Les frais peuvent être, en tout ou en partie, compensés avec les indemnités
-légales.
+1
+
+Le Conseil d’Etat est compétent pour:
+
+1. conclure avec la Confédération des conventions-programmes qui
+permettent d’allouer au canton des aides financières et des indemnités sous
+forme de contributions globales, notamment pour:
+a) la construction, la remise en état et le remplacement d’ouvrages et
+d’installations de protection;
 
 6)
 7)
+
 8)
+
 9)
 
 4
@@ -322,9 +327,33 @@ Teneur selon L du 24 mars 1958 et L du 25 janvier 2005 (FO 2005 N° 10) avec eff
 mai 2005
 Teneur selon L du 24 mars 1958 et L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31
 mai 2005
-L du 20 juin 2000 (FO 2000 N° 49)
+Introduit par L du 6 novembre 2007 (FO 2007 N° 86)
 
 731.101
+b) l’établissement de cadastres et de cartes des dangers, l’aménagement et
+l’exploitation de stations de mesures ainsi que la mise sur pied de
+services d’alerte, pour assurer la sécurité des agglomérations et des
+voies de communications;
+c) la revitalisation des eaux auxquelles des ouvrages ont porté atteinte;
+2. solliciter de la Confédération les indemnités et les aides financières qui
+peuvent être allouées individuellement au canton pour des projets
+particulièrement coûteux.
+2
+
+Il veille à fournir à la Confédération toutes les informations et les documents
+nécessaires.
+Répartition des
+frais
+
+Art. 2010) 1Les frais d'entretien et de correction des cours d'eau de l'Etat ainsi
+que ceux des travaux nécessités par les catastrophes, sont répartis par
+décrets entre l'Etat, les propriétaires des fonds protégés et les
+concessionnaires d'eau d'usage industriel ou agricole, de force hydraulique ou
+d'hydrothermie.
+2
+
+Les frais peuvent être, en tout ou en partie, compensés avec les indemnités
+légales.
 3
 
 Les propriétaires et les concessionnaires intéressés sont exonérés de toute
@@ -355,7 +384,7 @@ concessionnaires, s'il y a besoin urgent.
 Protection des
 couches aquifères
 
-Art. 2310) 1Les eaux souterraines, même quand elles se trouvent dans la
+Art. 2311) 1Les eaux souterraines, même quand elles se trouvent dans la
 profondeur utile à l'exercice de la propriété foncière, ne doivent être, de
 manière permanente ou importante, ni altérées dans leur qualité, ni diminuées
 dans leur volume.
@@ -364,6 +393,16 @@ dans leur volume.
 Les travaux de construction portant une atteinte temporaire aux eaux
 souterraines sont soumis à une autorisation du département qui prend les
 mesures utiles à la conservation future des eaux.
+
+10)
+11)
+
+L du 20 juin 2000 (FO 2000 N° 49)
+Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+
+5
+
+731.101
 Protection des
 sites
 
@@ -386,20 +425,9 @@ dispositions légales sur la santé publique et la pisciculture.
 
 Usage commun
 
-Art. 2611) 1Chacun a l'usage commun des lacs et des cours d'eau publics et
+Art. 2612) 1Chacun a l'usage commun des lacs et des cours d'eau publics et
 peut, dès lors, y puiser de l'eau en quantités modestes, y abreuver des
 animaux et y pratiquer les bains et les lavages usuels.
-
-10)
-11)
-
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-Teneur selon L du 24 mars 1958 et L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31
-mai 2005
-
-5
-
-731.101
 2
 
 L'ouverture d'un établissement de bains en eaux publiques est soumise à
@@ -443,6 +471,15 @@ l'hydrothermie.
 Quand il n'a pas la propriété ou le droit la suppléant, le requérant qui peut
 invoquer l'utilité publique a la faculté de demander à l'autorité concédante
 l'expropriation du bien-fonds ou la constitution de servitudes sur celui-ci.
+
+12)
+
+6
+
+Teneur selon L du 24 mars 1958 et L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31
+mai 2005
+
+731.101
 b) de concessions
 antérieures
 
@@ -478,10 +515,6 @@ ou agricole
 Art. 33 1La concession d'eau d'usage industriel ou agricole n'est accordée
 qu'aux personnes physiques ou morales ou aux communautés de personnes
 utilisant l'eau elles-mêmes.
-
-6
-
-731.101
 2
 
 Cependant, l'eau d'usage agricole peut aussi être concédée à des syndicats
@@ -509,13 +542,13 @@ fixées dans l'arrêté du Conseil d'Etat prévu par l'article 42.
 Autorité
 concédante
 
-Art. 3612) Jusqu'à trois cents litres à la minute, le prélèvement est concédé
+Art. 3613) Jusqu'à trois cents litres à la minute, le prélèvement est concédé
 par le département et, au-delà de cette quantité, par le Conseil d'Etat.
 
 Durée de la
 concession
 
-Art. 3713) 1La concession du département a une durée de cinq ans au
+Art. 3714) 1La concession du département a une durée de cinq ans au
 maximum et peut être renouvelée de cinq en cinq ans, tandis que celle du
 Conseil d'Etat est de quinze ans et est renouvelable de quinze en quinze ans.
 2
@@ -523,6 +556,16 @@ Conseil d'Etat est de quinze ans et est renouvelable de quinze en quinze ans.
 Toutefois, l'autorité concédante a la faculté d'augmenter jusqu'au double
 chacune de ces durées quand le concessionnaire n'est pas en mesure de
 prélever l'eau sans ouvrages permanents et coûteux.
+
+13)
+14)
+
+Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+
+7
+
+731.101
 Droit au
 renouvellement
 
@@ -532,20 +575,12 @@ renouvellement de celle-ci, à moins que les intérêts généraux ne s'y oppose
 
 Lors du renouvellement, le Conseil d'Etat a la faculté de modifier l'acte de
 concession au vu des circonstances.
-1
-
 Incessibilité et
 caducité
 
 Art. 39
 
-Contenu de la
-concession
-
-Art. 4014) 1L'acte de concession du Conseil d'Etat doit notamment contenir le
-nom et le domicile ou le siège du concessionnaire, la quantité et l'usage de
-l'eau accordée, la durée et les moyens du prélèvement, le mode de la
-restitution après usage, ainsi que le montant des taxes et redevances.
+1
 
 La concession est incessible.
 
@@ -554,7 +589,13 @@ La concession est incessible.
 Sauf disposition contraire de l'acte de concession, elle devient caduque de
 plein droit si les ouvrages de dérivation ou de pompage ne sont pas
 commencés dans les douze mois et poursuivis sans interruptions notables.
+Contenu de la
+concession
 
+Art. 4015) 1L'acte de concession du Conseil d'Etat doit notamment contenir le
+nom et le domicile ou le siège du concessionnaire, la quantité et l'usage de
+l'eau accordée, la durée et les moyens du prélèvement, le mode de la
+restitution après usage, ainsi que le montant des taxes et redevances.
 2
 
 Autant que possible, l'acte de concession du département a le même contenu,
@@ -566,17 +607,6 @@ Art. 41 L'acte de concession d'eau d'usage agricole peut prévoir, contre
 équitable indemnité, l'obligation, pour le concessionnaire, de laisser passer sur
 ses biens-fonds l'eau nécessaire à l'irrigation d'autres biens-fonds.
 
-12)
-
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-14)
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-13)
-
-7
-
-731.101
 Redevances
 
 Art. 42 1Le Conseil d'Etat fixe, par arrêté, les redevances, dues au mois ou à
@@ -609,9 +639,16 @@ Art. 45 Les règles sur les concessions de force hydraulique complètent par
 analogie la présente section de la loi, là où les dispositions précédentes ne
 s'appliquent pas.
 
+15)
+
+8
+
+Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+
+731.101
 Section III
 Force hydraulique
-Règles applicables Art. 4615)
+Règles applicables Art. 4616)
 
 La concession de force hydraulique est régie par les règles de la
 législation fédérale sur l'utilisation des forces hydrauliques et par les
@@ -620,13 +657,13 @@ dispositions qui suivent.
 Autorité
 compétente
 
-Art. 4716) L'autorité cantonale compétente au sens de la législation fédérale
+Art. 4717) L'autorité cantonale compétente au sens de la législation fédérale
 est le Conseil d'Etat, lequel accorde la concession de force hydraulique.
 
 Surveillance de la
 Confédération
 
-Art. 4817) 1Les projets d'utilisation de la force hydraulique sont soumis à
+Art. 4818) 1Les projets d'utilisation de la force hydraulique sont soumis à
 l'approbation de la Confédération avant l'octroi de la concession.
 2
 
@@ -635,7 +672,7 @@ l'oeuvre.
 Statut de la
 concession
 
-Art. 4918) 1La concession est personnelle et ne se transfère qu'avec
+Art. 4919) 1La concession est personnelle et ne se transfère qu'avec
 l'autorisation du Conseil d'Etat.
 2
 
@@ -644,31 +681,15 @@ si deux ou plusieurs communes sont concessionnaires, elles peuvent former
 entre elles une société exploitante, agréée par le Conseil d'Etat.
 Durée
 
-Art. 5019) 1Les concessions ont une durée de quatre-vingts ans au maximum
+Art. 5020) 1Les concessions ont une durée de quatre-vingts ans au maximum
 et elles sont renouvelables de cinquante en cinquante ans.
-
-15)
-
-Teneur selon L du 24 mars 1958
-Teneur selon L du 24 mars 1958
-17)
-Teneur selon L du 24 mars 1958
-18)
-Numérotation modifiée par L du 24 mars 1958
-19)
-Numérotation modifiée par L du 24 mars 1958
-16)
-
-8
-
-731.101
 2
 
 A chaque renouvellement, le Conseil d'Etat a la faculté de modifier l'acte de
 concession.
 Redevances
 
-Art. 5120) Le Conseil d'Etat fixe, par arrêté, les prestations et conditions
+Art. 5121) Le Conseil d'Etat fixe, par arrêté, les prestations et conditions
 imposées au concessionnaire, telles que la redevance annuelle, la livraison
 d'eau ou d'énergie, ainsi que la participation de l'Etat à l'administration et aux
 bénéfices de la concession.
@@ -676,28 +697,49 @@ bénéfices de la concession.
 Concessions
 communales
 
-Art. 5221) Les communes concédant la force hydraulique de leurs eaux
+Art. 5222) Les communes concédant la force hydraulique de leurs eaux
 doivent en faire la déclaration au département.
 
 Section IV
 Hydrothermie
-Règles applicables Art. 5322)
+Règles applicables Art. 5323)
 
 Les dispositions sur l'utilisation de la force hydraulique s'appliquent
 par analogie à l'utilisation de l'hydrothermie.
+16)
 
+Teneur selon L du 24 mars 1958
+Teneur selon L du 24 mars 1958
+18)
+Teneur selon L du 24 mars 1958
+19)
+Numérotation modifiée par L du 24 mars 1958
+20)
+Numérotation modifiée par L du 24 mars 1958
+21)
+Numérotation modifiée par L du 24 mars 1958
+22)
+Numérotation modifiée par L du 24 mars 1958 et teneur selon L du 25 janvier 2005 (FO 2005
+N° 10) avec effet au 31 mai 2005
+23)
+Numérotation modifiée par L du 24 mars 1958
+17)
+
+9
+
+731.101
 Section V
 Procédure
 Permis d'étude
 
-Art. 5423) 1Toute concession d'eau d'usage industriel ou agricole ou de
+Art. 5424) 1Toute concession d'eau d'usage industriel ou agricole ou de
 consommation, ainsi que toute concession de force hydraulique ou
 d'hydrothermie, est précédée d'une étude faite sur le terrain.
 2
 
 Le permis d'étude est accordé par le département sur le vu d'une demande
 suffisamment détaillée.
-Contenu du permis Art. 5524)
+Contenu du permis Art. 5525)
 
 1
 
@@ -713,7 +755,7 @@ personnels sur les immeubles où se font les travaux et les transports
 d'instruments destinés à l'étude, sont tenus de tolérer les recherches
 moyennant une pleine et prompte indemnité et un avertissement donné cinq
 jours d'avance.
-Validité et caducité Art. 5625)
+Validité et caducité Art. 5626)
 du permis
 
 1
@@ -722,26 +764,6 @@ Le permis n'est valable que pour le temps et le périmètre prescrits
 par le département, mais, suivant les circonstances, la durée peut être
 prolongée et le périmètre étendu.
 
-20)
-
-Numérotation modifiée par L du 24 mars 1958
-Numérotation modifiée par L du 24 mars 1958 et teneur selon L du 25 janvier 2005 (FO 2005
-N° 10) avec effet au 31 mai 2005
-22)
-Numérotation modifiée par L du 24 mars 1958
-23)
-Numérotation modifiée par L du 24 mars 1958 et teneur selon L du 25 janvier 2005 (FO 2005
-N° 10) avec effet au 31 mai 2005
-24)
-Numérotation modifiée par L du 24 mars 1958
-25)
-Numérotation modifiée par L du 24 mars 1958 et teneur selon L du 25 janvier 2005 (FO 2005
-N° 10) avec effet au 31 mai 2005
-21)
-
-9
-
-731.101
 2
 
 Le permis cesse d'être valable si l'étude n'est pas sérieusement commencée
@@ -750,7 +772,7 @@ Demande de
 concession et
 pièces annexes
 
-Art. 5726)
+Art. 5727)
 
 1
 
@@ -768,7 +790,7 @@ Toutes les pièces, y compris la demande, sont en deux exemplaires.
 Contenu de la
 demande
 
-Art. 5827) 1Dans sa demande, le requérant expose le motif et le mode du
+Art. 5828) 1Dans sa demande, le requérant expose le motif et le mode du
 prélèvement de l'eau ou de l'utilisation de la force hydraulique ou de
 l'hydrothermie et il indique la quantité demandée par un nombre fixe ou par
 deux nombres, maximum et minimum, d'unités appropriées.
@@ -776,9 +798,28 @@ deux nombres, maximum et minimum, d'unités appropriées.
 
 Pour le prélèvement de l'eau, la demande précise si l'eau est d'usage
 industriel ou agricole ou de consommation.
+
+24)
+
+Numérotation modifiée par L du 24 mars 1958 et teneur selon L du 25 janvier 2005 (FO 2005
+N° 10) avec effet au 31 mai 2005
+25)
+Numérotation modifiée par L du 24 mars 1958
+26)
+Numérotation modifiée par L du 24 mars 1958 et teneur selon L du 25 janvier 2005 (FO 2005
+N° 10) avec effet au 31 mai 2005
+27)
+Numérotation modifiée par L du 24 mars 1958 et teneur selon L du 25 janvier 2005 (FO 2005
+N° 10) avec effet au 31 mai 2005
+28)
+Numérotation modifiée par L du 24 mars 1958
+
+10
+
+731.101
 Avis communal
 
-Art. 5928) 1Le département consulte la commune sur le territoire de laquelle la
+Art. 5929) 1Le département consulte la commune sur le territoire de laquelle la
 concession sera exploitée.
 2
 
@@ -786,7 +827,7 @@ Dans les vingt jours, le Conseil communal joint son avis écrit au dossier qui
 est renvoyé au département.
 Mise à l'enquête
 
-Art. 6029) 1Dès que le dossier est complet, le département fait afficher la
+Art. 6030) 1Dès que le dossier est complet, le département fait afficher la
 demande de concession relevant du Conseil d'Etat, au moins trente jours dans
 toute commune intéressée et, pendant le même délai, la fait publier trois fois
 dans la Feuille officielle.
@@ -796,7 +837,7 @@ La demande de concession qui ressortit au département n'est ni affichée, ni
 publiée.
 Opposition
 
-Art. 6130) 1Les oppositions faites à une demande de concession affichée et
+Art. 6131) 1Les oppositions faites à une demande de concession affichée et
 publiée doivent être adressées, par écrit, au département, au plus tard dans
 les dix jours qui suivent le délai fixé à l'article précédent.
 2
@@ -807,32 +848,10 @@ suivent le début des travaux effectifs.
 Compétition de
 demandes
 
-Art. 6231) 1Au cas de compétition entre deux ou plusieurs requérants ou entre
+Art. 6232) 1Au cas de compétition entre deux ou plusieurs requérants ou entre
 un requérant et un opposant qui présente une demande dans le délai
 d'opposition, le Conseil d'Etat, toutes publications faites, cherche à concilier
 les intérêts contradictoires.
-
-26)
-
-Numérotation modifiée par L du 24 mars 1958 et teneur selon L du 25 janvier 2005 (FO 2005
-N° 10) avec effet au 31 mai 2005
-27)
-Numérotation modifiée par L du 24 mars 1958
-28)
-Numérotation modifiée par L du 24 mars 1958 et teneur selon L du 25 janvier 2005 (FO 2005
-N° 10) avec effet au 31 mai 2005
-29)
-Numérotation modifiée par L du 24 mars 1958 et teneur selon L du 25 janvier 2005 (FO 2005
-N° 10) avec effet au 31 mai 2005
-30)
-Numérotation modifiée par L du 24 mars 1958 et teneur selon L du 25 janvier 2005 (FO 2005
-N° 10) avec effet au 31 mai 2005
-31)
-Numérotation modifiée par L du 24 mars 1958
-
-10
-
-731.101
 2
 
 S'il n'y parvient pas, il donne la préférence au requérant qui sert le mieux les
@@ -840,7 +859,7 @@ intérêts généraux et utilise l'eau, la force hydraulique ou l'hydrothermie s
 l'économie la plus judicieuse.
 Registre
 
-Art. 6332) 1Le département dresse la carte géographique et le registre des
+Art. 6333) 1Le département dresse la carte géographique et le registre des
 concessions dont il dépose dans chaque bureau du registre foncier les extraits
 concernant le district.
 2
@@ -852,22 +871,44 @@ Section VI
 Ouvrages et travaux
 Approbation
 
-Art. 6433) 1Les ouvrages et les travaux sont exécutés selon les plans
+Art. 6434) 1Les ouvrages et les travaux sont exécutés selon les plans
 approuvés et ne peuvent être modifiés sans l'autorisation de l'autorité
 concédante.
+
+29)
+
+Numérotation modifiée par L du 24 mars 1958 et teneur selon L du 25 janvier 2005 (FO 2005
+N° 10) avec effet au 31 mai 2005
+30)
+Numérotation modifiée par L du 24 mars 1958 et teneur selon L du 25 janvier 2005 (FO 2005
+N° 10) avec effet au 31 mai 2005
+31)
+Numérotation modifiée par L du 24 mars 1958 et teneur selon L du 25 janvier 2005 (FO 2005
+N° 10) avec effet au 31 mai 2005
+32)
+Numérotation modifiée par L du 24 mars 1958
+33)
+Numérotation modifiée par L du 24 mars 1958 et teneur selon L du 25 janvier 2005 (FO 2005
+N° 10) avec effet au 31 mai 2005
+34)
+Numérotation modifiée par L du 24 mars 1958
+
+11
+
+731.101
 2
 
 Ils ne doivent pas nuire aux intérêts généraux même esthétiques.
 
 Inspection
 
-Art. 6534) La mise en service des installations et des machines est toujours
+Art. 6535) La mise en service des installations et des machines est toujours
 précédée d'une inspection faite par le département.
 
 Entretien des
 ouvrages
 
-Art. 6635) 1Tout concessionnaire est tenu de maintenir en parfait état le bassin
+Art. 6636) 1Tout concessionnaire est tenu de maintenir en parfait état le bassin
 d'accumulation, la section de cours d'eau, le lac, l'étang et les canaux qu'il
 utilise, ainsi que les ouvrages nécessaires à l'exercice de la concession.
 2
@@ -888,7 +929,7 @@ mêmes canaux, sont utilisés par plusieurs concessionnaires, l'entretien se fai
 Ouvrages de
 protection
 
-Art. 6736) 1Les concessionnaires supportent entièrement les frais de
+Art. 6737) 1Les concessionnaires supportent entièrement les frais de
 construction des ouvrages de protection rendus nécessaires par l'exercice de
 la concession.
 2
@@ -899,32 +940,15 @@ peuvent être tenus de payer aux concessionnaires une part équitable des frais.
 
 Chaque concessionnaire est tenu de ne pas altérer les couches aquifères.
 
-32)
-
-Numérotation modifiée par L du 24 mars 1958 et teneur selon L du 25 janvier 2005 (FO 2005
-N° 10) avec effet au 31 mai 2005
-33)
-Numérotation modifiée par L du 24 mars 1958
-34)
-Numérotation modifiée par L du 24 mars 1958 et teneur selon L du 25 janvier 2005 (FO 2005
-N° 10) avec effet au 31 mai 2005
-35)
-Teneur selon L du 24 mars 1958
-36)
-Teneur selon L du 24 mars 1958
-
-11
-
-731.101
 Inspections
 
-Art. 6837) 1Le département fait en tout temps les inspections utiles et ordonne
+Art. 6838) 1Le département fait en tout temps les inspections utiles et ordonne
 au concessionnaire les mesures à prendre dans un délai déterminé.
 2
 
 A l'expiration du délai, les mesures sont exécutées aux frais des intéressés.
 
-Non-responsabilité Art. 6938)
+Non-responsabilité Art. 6939)
 de l'Etat
 
 L'Etat ne répond pas des dommages causés par les travaux et les
@@ -935,15 +959,34 @@ Alimentation en eau potable
 Distribution en
 service public
 
-Art. 7039) La commune qui a le service public de l'eau potable doit la
+Art. 7040) La commune qui a le service public de l'eau potable doit la
 distribuer en tous lieux du territoire où le besoin s'en fait sentir et où les
 ouvrages et les conduites se posent sans frais excessifs.
 
 Distribution en
 service concédé
 
-Art. 7140) 1Dans la commune qui n'a pas le service public de l'eau potable ou
+Art. 7141) 1Dans la commune qui n'a pas le service public de l'eau potable ou
 qui, l'ayant, ne peut, cependant, l'étendre à tous les lieux de son territoire, le
+35)
+
+Numérotation modifiée par L du 24 mars 1958 et teneur selon L du 25 janvier 2005 (FO 2005
+N° 10) avec effet au 31 mai 2005
+36)
+Teneur selon L du 24 mars 1958
+37)
+Teneur selon L du 24 mars 1958
+38)
+Numérotation modifiée par L du 24 mars 1958 et teneur selon L du 25 janvier 2005 (FO 2005
+N° 10) avec effet au 31 mai 2005
+39)
+Numérotation modifiée par L du 24 mars 1958
+40)
+Numérotation modifiée par L du 24 mars 1958
+
+12
+
+731.101
 Conseil communal a la faculté de concéder la distribution à une autre
 commune, à des particuliers, des sociétés ou des syndicats.
 2
@@ -953,7 +996,7 @@ Le prix de vente de l'eau est approuvé par le Conseil communal.
 Statut des
 syndicats
 
-Art. 7241) Les syndicats de distribution d'eau ont la personnalité de droit
+Art. 7242) Les syndicats de distribution d'eau ont la personnalité de droit
 public et sont, par analogie, soumis aux dispositions relatives aux syndicats
 d'améliorations foncières.
 
@@ -963,14 +1006,14 @@ concessionnaire
 ou à une
 commune
 
-Art. 7342) La vente d'eau potable faite par une commune concessionnaire
+Art. 7343) La vente d'eau potable faite par une commune concessionnaire
 d'eau de l'Etat à un concessionnaire communal ou à une autre commune est
 soumise à l'autorisation du Conseil d'Etat, sauf au cas de l'article 74, lettre c.
 
 Entraide
 communale
 
-Art. 7443) Par décision du Conseil d'Etat, chaque commune peut être tenue,
+Art. 7444) Par décision du Conseil d'Etat, chaque commune peut être tenue,
 moyennant le paiement d'une taxe ou d'une équitable indemnité:
 a) d'inclure dans son service de distribution les habitations excentriques d'une
 autre commune;
@@ -982,36 +1025,14 @@ Obligations des
 propriétaires
 d'immeubles
 
-Art. 7544) Les propriétaires d'immeubles ont l'obligation de prendre l'eau
+Art. 7545) Les propriétaires d'immeubles ont l'obligation de prendre l'eau
 potable au réseau de distribution public ou concédé, à moins qu'ils n'aient la
 leur ou des droits à celle qui se trouve dans le voisinage.
 
-37)
-
-Numérotation modifiée par L du 24 mars 1958 et teneur selon L du 25 janvier 2005 (FO 2005
-N° 10) avec effet au 31 mai 2005
-38)
-Numérotation modifiée par L du 24 mars 1958
-39)
-Numérotation modifiée par L du 24 mars 1958
-40)
-Numérotation modifiée par L du 24 mars 1958
-41)
-Numérotation modifiée par L du 24 mars 1958
-42)
-Numérotation modifiée par L du 24 mars 1958
-43)
-Numérotation modifiée par L du 24 mars 1958
-44)
-Numérotation modifiée par L du 24 mars 1958
-
-12
-
-731.101
 Ouvrages et
 travaux
 
-Art. 7645) 1Les projets d'ouvrages et de travaux assurant ou étendant
+Art. 7646) 1Les projets d'ouvrages et de travaux assurant ou étendant
 notablement la distribution de l'eau potable doivent être approuvés par le
 Conseil d'Etat.
 2
@@ -1024,7 +1045,7 @@ Chaque projet comprend les plans et les exposés utiles à l'intelligence de
 l'oeuvre.
 Frais
 
-Art. 7746) 1Les ouvrages et les travaux de distribution de l'eau potable sont à
+Art. 7747) 1Les ouvrages et les travaux de distribution de l'eau potable sont à
 la charge des communes ou des concessionnaires.
 2
 
@@ -1035,14 +1056,35 @@ de contribuer aux frais.
 
 Il en est de même des propriétaires qui utilisent des conduites secondaires
 reliant à la conduite principale leurs constructions et autres ouvrages.
+
+41)
+
+Numérotation modifiée par L du 24 mars 1958
+Numérotation modifiée par L du 24 mars 1958
+43)
+Numérotation modifiée par L du 24 mars 1958
+44)
+Numérotation modifiée par L du 24 mars 1958
+45)
+Numérotation modifiée par L du 24 mars 1958
+46)
+Teneur selon L du 24 mars 1958 et L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31
+mai 2005
+47)
+Teneur selon L du 24 mars 1958
+42)
+
+13
+
+731.101
 Tarifs
 
-Art. 77a 47)
+Art. 77a 48)
 
 Arrêtés de
 protection
 
-Art. 7848) 1Le Conseil d'Etat prend les arrêtés propres à maintenir le volume
+Art. 7849) 1Le Conseil d'Etat prend les arrêtés propres à maintenir le volume
 et la pureté des eaux de consommation, à en contrôler tout prélèvement ainsi
 qu'à assurer des zones de protection aux captages ou pompages et aux
 ouvrages et conduites de distribution de l'eau potable.
@@ -1054,9 +1096,9 @@ elles sont graves et permanentes.
 
 CHAPITRE 5
 Commission des eaux
-Art. 79 49)
+Art. 79 50)
 
-CHAPITRE 650)
+CHAPITRE 651)
 Emoluments et taxes
 Pouvoirs du
 Conseil d'Etat
@@ -1068,30 +1110,12 @@ concession.
 
 Il sanctionne les tarifs communaux de vente d'eau potable.
 
-45)
-
-Teneur selon L du 24 mars 1958 et L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31
-mai 2005
-46)
-Teneur selon L du 24 mars 1958
-47)
-Abrogé par L du 20 mars 1972
-48)
-Teneur selon L du 24 mars 1958
-49)
-Abrogé par L du 22 octobre 1980 (CCE)
-50)
-Numérotation modifiée par L du 24 mars 1958
-
-13
-
-731.101
-CHAPITRE 751)
+CHAPITRE 752)
 Compétence des tribunaux, sanctions pénales et administratives
 Contestations
 judiciaires
 
-Art. 8152) Sont de la compétence des tribunaux, sauf dispositions contraires
+Art. 8153) Sont de la compétence des tribunaux, sauf dispositions contraires
 du droit fédéral:
 a) les contestations portant sur le caractère public (d'Etat et de domanialité
 communale) ou privé des eaux;
@@ -1106,11 +1130,28 @@ législation ou des engagements pris par lui;
 e) les différends, autres que ceux de la lettre c, surgissant entre les usagers
 des eaux quant à l'étendue de leurs droits et obligations.
 
+48)
+
+Abrogé par L du 20 mars 1972
+Teneur selon L du 24 mars 1958
+50)
+Abrogé par L du 22 octobre 1980 (CCE)
+51)
+Numérotation modifiée par L du 24 mars 1958
+52)
+Numérotation modifiée par L du 24 mars 1958
+53)
+Teneur selon L du 23 juin 1987 (RLN XIII 38)
+49)
+
+14
+
+731.101
 Compétence en
 raison de la
 matière et du lieu
 
-Art. 8253) 1Les contestations indiquées sous les lettres a, b et c de l'article
+Art. 8254) 1Les contestations indiquées sous les lettres a, b et c de l'article
 précédent sont du seul ressort de la cour civile du Tribunal cantonal.
 2
 
@@ -1123,17 +1164,17 @@ distribution
 publique ou
 concédée d'eau
 
-Art. 82a54) Les décisions communales relatives à une vente ou à une
+Art. 82a55) Les décisions communales relatives à une vente ou à une
 distribution publique ou concédée d'eau peuvent faire l'objet d'un recours au
 Tribunal administratif, conformément à la loi sur la procédure et la juridiction
-administratives, du 27 juin 197955).
+administratives, du 27 juin 197956).
 
 Contestations sur
 les indemnités de
 restriction à la
 propriété
 
-Art. 8356) 1Les dispositions sur l'expropriation matérielle de la loi sur
+Art. 8357) 1Les dispositions sur l'expropriation matérielle de la loi sur
 l'expropriation pour cause d'utilité publique, du 26 janvier 1987, sont
 applicables aux contestations concernant les indemnités expressément
 prévues pour certaines restrictions à la propriété foncière et dues par l'Etat, les
@@ -1144,39 +1185,19 @@ L'article 81, lettre b, est réservé.
 
 Procédure
 
-Art. 8457) 1Sauf dans les causes s'instruisant d'après les règles de la
+Art. 8458) 1Sauf dans les causes s'instruisant d'après les règles de la
 procédure orale, les dispositions de la procédure accélérée s'appliquent.
 2
 
 La procédure orale n'est toutefois pas suivie devant la cour civile du Tribunal
 cantonal et devant le Tribunal administratif.
-
-51)
-
-Numérotation modifiée par L du 24 mars 1958
-Teneur selon L du 23 juin 1987 (RLN XIII 38)
-53)
-Teneur selon L du 23 juin 1987 (RLN XIII 38)
-54)
-Introduit par L du 23 juin 1987 (RLN XIII 38)
-55)
-RSN 152.130
-56)
-Teneur selon L du 26 janvier 1987 (RLN XII 312)
-57)
-Teneur selon L du 27 juin 1979, avec effet au 1er juillet 1980 (RLN VII 356)
-52)
-
-14
-
-731.101
 Dispositions
 pénales:
 a) infractions
 générales à la
 loi
 
-Art. 8558) A moins qu'elles ne soient réprimées par la législation fédérale ou
+Art. 8559) A moins qu'elles ne soient réprimées par la législation fédérale ou
 par d'autres textes du droit cantonal, les infractions aux dispositions de fond de
 la loi et de ses règlements sont passibles de l'amende et les dispositions
 générales du code pénal neuchâtelois sont applicables.
@@ -1186,7 +1207,7 @@ spéciale de
 l'atteinte aux
 ouvrages
 
-Art. 8659) Quiconque, même par négligence, touche sans droit aux ouvrages,
+Art. 8660) Quiconque, même par négligence, touche sans droit aux ouvrages,
 installations et machines entrant dans les prévisions de la loi et de ses
 règlements, est puni de l'amende, sauf peine plus sévère disposée par le droit
 fédéral.
@@ -1201,12 +1222,30 @@ De plus, il peut faire cesser immédiatement une concession dont les clauses
 
 ont été gravement enfreintes.
 
-CHAPITRE 860)
+54)
+
+Teneur selon L du 23 juin 1987 (RLN XIII 38)
+Introduit par L du 23 juin 1987 (RLN XIII 38)
+56)
+RSN 152.130
+57)
+Teneur selon L du 26 janvier 1987 (RLN XII 312)
+58)
+Teneur selon L du 27 juin 1979, avec effet au 1er juillet 1980 (RLN VII 356)
+59)
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+60)
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+55)
+
+15
+
+731.101
+CHAPITRE 861)
 Dispositions transitoires et finales
 Concessions
 Art. 88 1Jusqu'à leur expiration ou à leur transfert, les concessions
-er
-postérieures au 1
+postérieures au 1er
 postérieures au 1er mars 1848 ou antérieures à cette date, mais renouvelées
 mars 1848
 
@@ -1244,15 +1283,11 @@ formalités du référendum, à la promulgation et à l'exécution de la présen
 
 Loi promulguée par le Conseil d'Etat le 12 mai 1953.
 
-58)
+61)
 
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
-60)
+16
+
 Numérotation modifiée par L du 24 mars 1958
-59)
-
-15
 
 731.101
 TABLE DES MATIERES
@@ -1270,8 +1305,6 @@ Surveillance de l'Etat .........................................................
 Carte géographique et carte géologique ..............................................
 Sources ................................................................................................
 Dérivations de sources et captages .....................................................
-
-16
 
 Article
 1
@@ -1296,6 +1329,7 @@ Extraction de matériaux .......................................................
 Entretien des cours d'eau et des lacs privés ........................................
 Travaux publics ....................................................................................
 Cas de nécessité ..................................................................................
+Indemnités et aides fédérales ..............................................................
 Répartition des frais .............................................................................
 Nouveau et ancien lits ..........................................................................
 Police du feu .........................................................................................
@@ -1311,6 +1345,7 @@ Protection des sites ...........................................................
 17
 18
 19
+19a
 20
 21
 22
@@ -1345,7 +1380,6 @@ b) d'autres eaux ...............................................................
 Concessionnaires d'eau industrielle ou agricole ..................................
 Concessionnaires d'eau de consommation ..........................................
 Vente communale d'eau industrielle ou agricole ..................................
-Autorité concédante .............................................................................
 
 31
 31
@@ -1353,9 +1387,10 @@ Autorité concédante ..........................................................
 33
 34
 35
-36
+17
 
 731.101
+Autorité concédante .............................................................................
 Durée de la concession ........................................................................
 Droit au renouvellement .......................................................................
 Incessibilité et caducité ........................................................................
@@ -1366,6 +1401,7 @@ Concession communale ...........................................................
 Déclaration au laboratoire cantonal ......................................................
 Règles complémentaires ......................................................................
 
+36
 37
 38
 39
@@ -1448,25 +1484,23 @@ Statut des syndicats ...........................................................
 Vente communale d'eau potable à un concessionnaire ou à une
 commune ..............................................................................................
 Entraide communale .............................................................................
-Obligations des propriétaires d'immeubles ...........................................
+
+18
 
 70
 71
 72
 73
 74
-75
-17
 
 731.101
-
-18
-
+Obligations des propriétaires d'immeubles ...........................................
 Ouvrages et travaux .............................................................................
 Frais .....................................................................................................
 Tarifs ....................................................................................................
 Arrêtés de protection ............................................................................
 
+75
 76
 77
 77a
@@ -1519,3 +1553,5 @@ Mise en vigueur ................................................................
 
 81
 82
+
+19
