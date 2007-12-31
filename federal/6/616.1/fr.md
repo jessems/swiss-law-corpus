@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/857_857_857"
 title: "Loi fédérale du 5 octobre 1990 sur les aides financières et les indemnités (Loi sur les subventions, LSu)"
 short: "LSu"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/857_857_857/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-857_857_857-20070101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/857_857_857/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-857_857_857-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les aides financières et les indemnités
 616.1
 
 (Loi sur les subventions, LSu)
-du 5 octobre 1990 (Etat le 13 juin 2006)
+du 5 octobre 1990 (Etat le 1er janvier 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu la compétence reconnue à la Confédération, en vertu de la Constitution1,
@@ -55,8 +55,7 @@ elles sont fixées conformément aux impératifs de la politique financière;
 
 e.
 
-elles favorisent une judicieuse répartition des tâches et des charges entre la
-Confédération et les cantons ainsi qu’une péréquation financière fédérale.
+...4
 
 2 La présente loi définit les principes applicables en matière de législation et fixe les
 
@@ -71,6 +70,7 @@ vues par le droit fédéral.
 2 Le chap. 3 est applicable sauf dispositions contraires d’autres lois ou arrêtés fédé-
 
 raux de portée générale.
+
 RO 1991 857
 1
 RS 101
@@ -78,6 +78,10 @@ RS 101
 [RS 1 3]
 3
 FF 1987 I 369
+4
+Abrogée par le ch. II 10 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
+avec effet au 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 
 1
 
@@ -91,10 +95,10 @@ sous forme de prestations pécuniaires à fonds perdu, dans la mesure où cela e
 compatible avec le but des prestations.
 4 Toutefois, le chap. 3 ne s’applique pas:
 
-a.
-
-aux prestations fournies à des Etats étrangers ou à des organisations internationales;
-
+a.5 aux prestations fournies à des Etats étrangers ou à des bénéficiaires d’aides
+financières ou d’autres mesures de soutien visés à l’art. 19 de la loi du
+22 juin 2007 sur l’Etat hôte6, à l’exclusion des organisations internationales
+non gouvernementales.
 b.
 
 aux prestations fournies à des institutions ayant leur siège à l’étranger.
@@ -141,6 +145,20 @@ Examen périodique
 1 Le Conseil fédéral examine périodiquement, tous les six ans au moins, si les actes
 
 normatifs régissant les aides et les indemnités sont conformes aux principes du présent chapitre.
+
+5
+6
+
+2
+
+Nouvelle teneur selon le ch. II 4 de l’annexe à la loi du 22 juin 2007 sur l’Etat hôte,
+en vigueur depuis le 1er janv. 2008 (RO 2007 6637; FF 2006 7603).
+RS 192.12
+
+616.1
+
+Loi fédérale
+
 2 Le Conseil fédéral fait rapport au Parlement sur les conclusions de cet examen. S’il
 
 y a lieu, il propose la révision ou l’abrogation d’actes législatifs et il veille à assurer
@@ -148,11 +166,6 @@ la modification ou l’abrogation d’ordonnances. Il tient compte ce faisant de
 3 Le Département fédéral des finances élabore, de concert avec les départements
 
 compétents, les projets et rapports requis et fait des propositions au Conseil fédéral.
-2
-
-616.1
-
-Loi fédérale
 
 Section 2
 
@@ -167,13 +180,10 @@ a.
 
 la tâche répond à l’intérêt de la Confédération;
 
-b.
+b.7
 
-selon les critères d’une juste répartition des tâches et des charges entre la
-Confédération et les cantons, ceux-ci ne doivent pas accomplir ou promouvoir seuls la tâche en question, de même que lorsque l’accomplissement ou
-l’encouragement de la tâche entraîne une très lourde charge pour certains
-cantons et qu’il n’est pas possible d’assurer une péréquation intercantonale
-suffisante;
+Selon les critères d’une juste répartition des tâches et des charges entre la
+Confédération et les cantons, ceux-ci ne doivent pas accomplir ou promouvoir seuls la tâche en question;
 
 c.
 
@@ -203,16 +213,28 @@ b.
 le montant de l’aide est fonction de l’intérêt de la Confédération ainsi que de
 l’intérêt des allocataires à sa réalisation;
 
-c.
-
-l’allocataire est tenu de fournir de son côté une prestation propre correspondant à sa capacité économique; s’agissant des aides allouées aux cantons (y
-compris leurs collectivités locales de droit public) équivaut à la capacité
-financière du canton;
-
+c.8 l’allocataire est tenu de fournir de son côté une prestation propre correspondant à sa capacité économique;
 d.
+
+7
+
+8
 
 l’allocataire tire pleinement parti de ses propres ressources et des autres
 sources de financement à sa disposition;
+
+Nouvelle teneur selon le ch. II 10 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+Nouvelle teneur selon le ch. II 10 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+
+3
+
+616.1
+
+Octroi de subventions
 
 e.
 
@@ -233,26 +255,21 @@ h.
 
 l’on peut autant que possible prendre en compte les impératifs de la politique
 financière, notamment en subordonnant l’octroi des prestations au volume
-des crédits disponibles et en fixant des taux plafonds.
+des crédits disponibles et en fixant des taux plafonds;
 
-3
+i.9
 
-616.1
+Les aides financières aux cantons peuvent être accordées dans le cadre de
+conventions-programmes et être fixées de manière globale ou forfaitaire.
 
-Octroi de subventions
+Art. 810
 
-Art. 8
+Aides financières complémentaires des cantons
 
-Aides financières des cantons
-
-1 Si le principe d’une judicieuse répartition des tâches et des charges entre la Confé-
-
-dération et les cantons l’exige, il faut prévoir qu’en règle générale, les aides ne sont
-versées que si les cantons, y compris leurs collectivités locales de droit public,
-allouent une aide adaptée à leur capacité financière.
-2 Les cantons qui complètent les prestations de la Confédération participent en principe à l’exécution. C’est par leur intermédiaire que les demandes seront présentées et
-les aides versées. L’activité des autorités concernées sera coordonnée de manière à
-éviter les procédures administratives multiples.
+Les cantons qui complètent les prestations de la Confédération participent en règle
+générale à l’exécution. C’est par leur intermédiaire que les demandes sont présentées
+et que les aides financières sont versées. L’activité des autorités concernées est
+coordonnée de manière à éviter les procédures administratives multiples.
 
 Section 3
 
@@ -280,6 +297,13 @@ les charges financières.
 2 Les dispositions légales prévoyant des indemnités pour les cantons ou pour leurs
 
 collectivités locales de droit public peuvent être édictées lorsque:
+
+9
+
+10
+
+4
+
 a.
 
 le droit fédéral régissant la délégation des tâches ne se borne pas à une simple législation-cadre;
@@ -289,23 +313,28 @@ b.
 les cantons sont appelés à accomplir des tâches qui vont au-delà de la simple
 exécution administrative de dispositions fédérales;
 
+Introduite par le ch. II 10 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+Nouvelle teneur selon le ch. II 10 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+
+616.1
+
+Loi fédérale
+
 c.
 
 le coût de l’accomplissement des tâches ne peut pas être mis pour l’essentiel
 à la charge des bénéficiaires ou des personnes qui ont rendu la mesure nécessaire;
 
-d.
-
-certains cantons supportent des charges particulièrement lourdes et qu’une
-péréquation intercantonale n’est pas possible.
-
+d.11 Les indemnités doivent être versées dans le cadre de conventions-programmes entre la Confédération et les cantons.
 Art. 10
 
 Autres conditions
 
 1 Les dispositions légales régissant les indemnités doivent prévoir que:
-
-4
 
 a.
 
@@ -315,10 +344,6 @@ b.
 
 le montant de l’indemnité est fonction de l’intérêt de ceux à qui incombe la
 tâche et des avantages inhérents à l’accomplissement de celle-ci;
-
-616.1
-
-Loi fédérale
 
 c.
 
@@ -348,15 +373,29 @@ prendre en compte dans le calcul de l’indemnité la marge de mon canton sur
 le plan de l’élaboration et de la décision, et la possibilité pour les bénéficiaires et les personnes qui ont rendu la mesure nécessaire de participer aux
 coûts;
 
-b.
-
-prévoir en principe le taux de l’indemnisation en fonction de la capacité
-financière du canton;
-
+b.12 Prévoir, en règle générale, l’octroi de l’indemnité dans le cadre d’une
+convention-programme et fixer cette indemnité de manière globale ou forfaitaire;
 c.
+
+11
+
+12
 
 prévoir le versement de l’indemnité au canton, même lorsque celui-ci confie
 la tâche à des tiers.
+
+Nouvelle teneur selon le ch. II 10 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+Nouvelle teneur selon le ch. II 10 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+
+5
+
+616.1
+
+Octroi de subventions
 
 Chapitre 3
 Dispositions générales applicables aux aides et aux indemnités
@@ -383,15 +422,7 @@ Prestations multiples
 1 Lorsque les prestations requises pour un projet remplissent les conditions de plu-
 
 sieurs actes normatifs, la dépense globale est repartie en fonction des intérêts en jeu.
-Les aides et les indemnités sont allouées proportionnellement. Si cela n’est pas pos-
-
-5
-
-616.1
-
-Octroi de subventions
-
-sible ou inopportun, la prestation est allouée au titre de l’acte normatif qui correspond au mieux à la tâche à subventionner.
+Les aides et les indemnités sont allouées proportionnellement. Si cela n’est pas possible ou inopportun, la prestation est allouée au titre de l’acte normatif qui correspond au mieux à la tâche à subventionner.
 2 Si plusieurs autorités accordent des prestations pour un même projet, la coordina-
 
 tion de la procédure incombe en principe à l’autorité qui sera vraisemblablement
@@ -417,6 +448,13 @@ soumis à son approbation.
 s’agit d’aides ou d’indemnités dont ils sont les seuls bénéficiaires ou pour lesquelles
 ils versent des prestations complémentaires.
 4 Les ordres de priorité sont portés à la connaissance des milieux intéressés.
+
+6
+
+616.1
+
+Loi fédérale
+
 5 L’autorité compétente rejette par voie de décision les demandes d’aides financières
 
 qui ne peuvent être acceptées dans un délai raisonnable en raison de l’ordre de
@@ -442,14 +480,8 @@ allouées pour des constructions.
 calcul des résultats financiers déterminants de l’entreprise est soumis aux règles suivantes:
 a.
 
-6
-
 les amortissements ne sont pris en compte qu’en tant qu’ils n’excèdent pas
 les taux usuels dans la branche;
-
-616.1
-
-Loi fédérale
 
 b.
 
@@ -468,19 +500,43 @@ Section 2
 
 Octroi des aides et indemnités
 
-Art. 16
+Art. 1613
 
 Forme juridique
 
-1 Les aides et les indemnités sont en principe allouées par voie de décision.
-2 Elles peuvent être allouées en vertu d’un contrat de droit public lorsque l’autorité
+1 Les aides financières et les indemnités sont en règle générale allouées par voie de
 
-compétente jouit d’une grande marge d’appréciation et qu’il y a lieu d’exclure que
-l’allocataire renonce unilatéralement à l’accomplissement de sa tâche.
-3 Les prestations destinées à des bénéficiaires multiples peuvent être allouées sans
+décision.
+2 Un contrat de droit public peut notamment être conclu:
 
-décision ou contrat formels.
-4 Une décision est nécessaire pour le rejet des requêtes.
+a.
+
+13
+
+lorsque l’autorité compétente jouit d’une grande marge d’appréciation;
+
+Nouvelle teneur selon le ch. I 2 de la LF du 22 juin 2007 sur la mise en œuvre de la
+réforme de la péréquation financière et de la répartition des tâches entre la Confédération
+et les cantons, en vigueur depuis le 1er janv. 2008 (RO 2007 5953; FF 2007 597).
+
+7
+
+616.1
+
+Octroi de subventions
+
+b.
+
+lorsque, en cas d’aide financière, il est souhaitable d’exclure que l’allocataire
+renonce unilatéralement à l’accomplissement de sa tâche.
+
+3 Les aides financières et les indemnités sont en règle générale allouées aux cantons
+
+sur la base de conventions-programmes.
+4 Les prestations destinées à un grand nombre de bénéficiaires peuvent être allouées
+
+sans décision ou contrat formels.
+5 Le rejet d’une requête doit faire l’objet d’une décision.
 
 Art. 17
 
@@ -519,12 +575,7 @@ toutes les charges requises en vue d’assurer le meilleur usage possible de la
 prestation et l’accomplissement adéquat de la tâche dans les délais et au
 moindre coût.
 
-7
-
-616.1
 Art. 18
-
-Octroi de subventions
 
 b. Fixation ultérieure du montant définitif
 
@@ -541,12 +592,24 @@ Art. 19
 
 Contrats: a. Principe
 
-1 La validité du contrat est subordonnée au respect de la forme écrite. L’art. 16, al. 3,
+1 La validité du contrat est subordonnée au respect de la forme écrite. L’art. 16, al.
 
-est réservé.
-2 A la fin des pourparlers, l’autorité adresse au requérant une proposition et lui
+3,14 est réservé.
+14
 
-impartit un délai pour accepter le contrat.
+8
+
+Actuellement «L’art. 16, al. 4»
+
+616.1
+
+Loi fédérale
+
+2 A la fin des pourparlers, l’autorité adresse au requérant une proposition sur la base
+
+de l’art. 17 ou de l’art. 20a et lui impartit un délai pour accepter le contrat. Si la
+proposition se réfère à une convention-programme et si elle touche les intérêts de
+communes, le canton la soumet pour avis aux communes concernées.15
 3 La proposition est notifiée au requérant et aux tiers habilités à recourir. Ceux-ci
 
 comme celui-là peuvent requérir dans les 30 jours une décision sujette à recours.
@@ -559,6 +622,21 @@ b. Teneur de la proposition et fixation ultérieure du montant définitif
 
 la décision prévue à l’art. 18, al. 2, l’autorité apportera au contrat une modification
 ou un complément selon la procédure fixée à l’art. 19.
+Art. 20a16
+
+Conventions-programmes
+
+1 Les conventions-programmes fixent les objectifs stratégiques à atteindre en com-
+
+mun et régissent la contribution de la Confédération et, en accord avec le Contrôle
+fédéral des finances, les modalités de la surveillance financière.
+2 Les conventions-programmes portent en règle générale sur plusieurs années.
+3 Si des communes fournissent des prestations prévues dans le cadre de conventions-
+
+programmes, le canton leur rembourse les frais engagés, au moins à hauteur de la
+part des contributions fédérales aux frais totaux.
+4 L’art. 23 ne s’applique pas aux conventions-programmes.
+
 Art. 21
 
 Directives applicables aux décomptes
@@ -579,12 +657,22 @@ traitement dans l’octroi des prestations.
 ouverts ou pour lesquelles le requérant ne peut faire valoir aucun droit (art. 13), les
 autorités fédérales fixent l’enveloppe financière de chaque canton après les avoir
 consultés. Les cantons établissent les ordres de priorité nécessaires.
+15
 
-8
+16
+
+Nouvelle teneur selon le ch. II 10 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+Introduit par le ch. II 10 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+
+9
 
 616.1
 
-Loi fédérale
+Octroi de subventions
 
 Section 3
 
@@ -631,7 +719,7 @@ Mise en chantier et acquisitions
 
 1 Le requérant ne peut mettre en chantier des travaux de construction ou préparer des
 
-acquisitions d’une certaine importance que si l’aide ou l’indemnité lui a été définitivement allouée par voie de décision ou en vertu d’un contrat que si elle lui a été
+acquisitions d’une certaine importance que si l’aide ou l’indemnité lui a été définitivement allouée par voie de décision ou en vertu d’un contrat, que si elle lui a été
 accordée provisoirement ou encore que si l’autorité compétente l’y a autorisé.
 2 L’autorité compétente peut autoriser la mise en chantier ou la préparation d’une
 
@@ -649,12 +737,13 @@ Modification des projets
 Des modifications importantes ou génératrices de frais supplémentaires ne peuvent
 être apportées aux projets qu’avec l’accord de l’autorité compétente.
 
-9
+10
 
 616.1
-Art. 28
 
-Octroi de subventions
+Loi fédérale
+
+Art. 28
 
 Aides en cas de non-accomplissement ou d’accomplissement
 défectueux de la tâche
@@ -718,15 +807,15 @@ l’allocataire.
 versées. Si l’allocataire a agi intentionnellement ou par négligence, elle perçoit en
 outre un intérêt annuel de 5 % à compter du jour du paiement.
 
-10
+11
 
 616.1
 
-Loi fédérale
+Octroi de subventions
 
 4 Les restitutions au sens de l’art. 12 de la loi fédérale du 22 mars 1974 sur le droit
 
-pénal administratif4 sont réservées.
+pénal administratif17 sont réservées.
 Art. 31
 
 Résiliation de contrats portant sur une aide ou une indemnité
@@ -751,44 +840,44 @@ mais au plus tard dix ans après sa naissance.
 la durée d’utilisation d’un bien a été fixée à plus de dix ans, le délai de prescription
 équivaut à la durée d’utilisation, mais il est de dix ans au moins à compter de la
 naissance du droit.
-4 Si le droit découle d’un acte punissable pour lequel le code pénal suisse5 prévoit un
-délai de prescription plus long, c’est ce dernier délai qui est applicable.
+4 Si le droit découle d’un acte punissable pour lequel le code pénal suisse18 prévoit
 
+un délai de prescription plus long, c’est ce dernier délai qui est applicable.
 Art. 33
 
 Interruption de la prescription
 
 La prescription est interrompue par toute sommation de paiement formulée par écrit.
 Elle est suspendue aussi longtemps que le débiteur ne peut être poursuivi en Suisse.
-Art. 346
-Art. 357
+Art. 3419
+Art. 3520
 
 Voies de droit
 
-1 Les voies de droit sont régies par les dispositions générales de la procédure fédé-
+1 Les voies de droit sont régies par les dispositions générales de la procédure fédéra-
 
-rale.
+le.
 2 Dans les cas où l’autorité compétente doit statuer sur un grand nombre de requêtes
 
 similaires, le Conseil fédéral peut prévoir que les décisions sont sujettes à opposition.
 
-4
-5
-6
-7
+17
+18
+19
+20
+
+12
 
 RS 313.0
 RS 311.0
 Abrogé par le ch. 49 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
-Nouvelle teneur selon le ch. 49 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-
-11
+fédéral, avec effet au 1er janv. 2007 (RO 2006 2197 1069 art. 1 let. b; FF 2001 4000).
+Nouvelle teneur selon le ch. 49 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069 art. 1 let. b; FF
+2001 4000).
 
 616.1
 
-Octroi de subventions
+Loi fédérale
 
 Section 5
 
@@ -813,7 +902,7 @@ Art. 37
 
 Délits
 
-Les art. 14 à 18 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif8
+Les art. 14 à 18 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif21
 s’appliquent à l’escroquerie en matière de prestations et de contributions, aux faux
 dans les titres, à l’obtention frauduleuse d’une constatation fausse, à la suppression
 de titres et à l’entrave à l’action pénale.
@@ -828,7 +917,7 @@ Poursuite pénale
 
 1 Les infractions prévues aux art. 37 et 38 seront poursuivies et jugées en vertu de la
 
-loi fédérale du 22 mars 1974 sur le droit pénal administratif9 par l’office fédéral
+loi fédérale du 22 mars 1974 sur le droit pénal administratif22 par l’office fédéral
 compétent sur le fond. Le Conseil fédéral peut déclarer compétente une autre unité
 administrative de la Confédération.
 2 Les organismes et les services cantonaux qui assurent l’exécution des actes norma-
@@ -845,17 +934,17 @@ Sanctions de droit administratif en matière d’aides
 définie à l’art. 11, al. 2 et 3, l’autorité compétente peut lui refuser l’octroi ou le
 versement d’aides ou lui demander la restitution des prestations déjà allouées, grevées d’un intérêt annuel de 5 % à compter du jour du paiement.
 
-8
-9
-
-12
+21
+22
 
 RS 313.0
 RS 313.0
+
+13
 
 616.1
 
-Loi fédérale
+Octroi de subventions
 
 2 Si les éléments constitutifs de l’une ou l’autre des infractions évoquées dans la pré-
 
@@ -894,430 +983,30 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er avril 199110
+Date de l’entrée en vigueur: 1er avril 199123
 
-10
+23
 
-ACF du 28 mars 1991 (RO 1991 870)
+14
 
-13
+ACF du 28 mars 1991
+
+Loi fédérale
 
 616.1
-
-Octroi de subventions
-
 Annexe
 
 Modifications du droit fédéral
-1. Loi du 23 mars 1962 sur les rapports entre les conseils11
-Art. 43, al. 3, let. e
-...
+...24
 
-2. Arrêté fédéral du 9 mars 1978 concernant la participation aux frais
-des mensurations cadastrales12
-Art. 1, al. 1, phrase introductive
-...
-Art. 2
-...
-Art. 3
-...
-Art. 4
-...
-Art. 5
-...
-Art. 7a
-...
+24
 
-11
-12
-
-14
-
-RS 171.11. Cette loi est abrogée, à l’exception de l’art. 8septies.
-[RO 1978 581, 1984 1504. RO 1992 2461 art. 11]
-
-Loi fédérale
-
-616.1
-
-3. Loi fédérale du 5 octobre 1984 sur les prestations de la Confédération
-dans le domaine de l’exécution des peines et des mesures13
-Art. 2, al. 1, phrase introductive, et al. 3
-...
-Art. 12, al. 3
-Abrogé
-
-4. Loi fédérale du 19 avril 1978 sur la formation professionnelle14
-Art. 64a
-...
-
-5. Loi fédérale du 28 juin 1968 sur l’aide aux universités15
-Art. 10, al. 1
-...
-Art. 13, al. 2, dernière phrase
-Abrogée
-
-6. Arrêté fédéral du 18 décembre 1917 concernant le développement
-des arts appliqués (arts décoratifs et industriels)16
-Art. 1
-...
-
-13
-14
-
-15
-16
-
-RS 341. La modification mentionnée ci-dessous est insérée dans ladite loi.
-[RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 al. 3, 1992 288 annexe ch. 17
-2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2, annexe ch. 1, 1998 1822 art. 2, 1999 2374
-ch. I 2, 2003 187 annexe ch. II 2. RO 2003 4557 annexe ch. I 1]
-[RO 1968 1633, 1972 787, 1985 660 ch. I 24. RO 1992 1027 art. 20]
-RS 442.2. La modification mentionnée ci-dessous est insérée dans ladite loi.
+Les modifications peuvent être consultées au RO 1991 857.
 
 15
 
 616.1
 
-Octroi de subventions
-
-7. Loi fédérale du 28 septembre 1962 sur le cinéma17
-Art. 5, let. D
-Abrogée
-Art. 7
-...
-Art. 21, let. A
-Abrogée
-
-8. Arrêté fédéral du 14 mars 1958 concernant l’encouragement
-de la conservation des monuments historiques18
-Art. 2
-...
-
-9. Loi fédérale du 1er juillet 1966 sur la protection de la nature et
-du paysage19
-Art. 16a
-...
-Art. 17
-...
-
-17
-18
-19
-
 16
 
-[RO 1962 1764, 1969 787 ch. II al. 1 ch. 6, 1970 509, 1974 1857 annexe ch. 4,
-1975 1801, 1987 1579, 1992 288 annexe ch. 18. RO 2002 1904 art. 35]
-[RO 1958 393, 1985 660 ch. I 31. RO 1996 214 ch. II 1]
-RS 451. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-Loi fédérale
-
-616.1
-
-10. Organisation militaire du 12 avril 190720
-Art. 74
-...
-Art. 125, al. 1
-...
-Art. 126
-...
-
-11. Loi fédérale du 6 octobre 1966 sur la protection des biens culturels
-en cas de conflit armé21
-Art. 23, al. 1, 1re phrase, et al. 3
-...
-
-12. Loi fédérale du 19 juin 1959 concernant la péréquation financière
-entre les cantons22
-Art. 6
-Abrogé
-
-13. Loi fédérale du 21 juin 1932 sur l’alcool23
-Art. 55
-Abrogé
-Art. 62, titre marginal, et al. 3
-...
-20
-
-21
-22
-23
-
-[RS 5 3; RO 1948 417, 1949 1595 art. 1 à 3, 5 let. a à d, 1952 335 342 art. 2,
-1959 2097 art. 48 al. 2 let. d, 1961 237, 1968 73 ch. I, III, 1970 46, 1972 909 art. 15 ch. 3,
-1975 11, 1979 114 art. 72 let. e, 1984 1324, 1990 1882, 1991 1412, 1992 288 annexe
-ch. 20 2392 ch. I 2 2521 art. 55 ch. 3, 1993 901 annexe ch. 5 3043
-annexe ch. 2, 1994 1622 art. 22 al. 2. RO 1995 4093 annexe ch. 7].
-RS 520.3. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 613.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 680. La modification mentionnée ci-dessous est insérée dans ladite loi.
-
-17
-
-616.1
-
 Octroi de subventions
-
-14. Loi fédérale du 22 juin 1979 sur l’aménagement du territoire24
-Art. 28
-...
-
-15. Loi du 22 juin 1877 sur la police des eaux25
-Art. 9, al. 1
-...
-Art. 10, al. 1 et 2
-...
-Art. 11, al. 1
-...
-
-16. Loi fédérale du 20 décembre 1957 sur les chemins de fer26
-Art. 60a
-...
-Art. 61, titre marginal
-...
-
-17. Loi fédérale du 23 septembre 1953 sur la navigation maritime
-sous pavillon suisse27
-Art. 61, al. 2
-...
-
-24
-25
-26
-27
-
-18
-
-RS 700. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 721.10. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-RS 742.101. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-RS 747.30. La modification mentionnée ci-dessous est insérée dans ladite loi.
-
-Loi fédérale
-
-616.1
-
-18. Loi du 7 octobre 1983 sur la protection de l’environnement28
-Art. 49, al. 1
-...
-Art. 52, al. 2
-...
-Art. 53
-Abrogé
-
-19. Loi du 8 octobre 1971 sur la protection des eaux29
-Art. 33, al. 1, phrase introductive
-...
-Art. 34
-...
-Art. 35
-...
-
-20. Loi fédérale du 22 juin 1962 concernant l’allocation
-de subventions pour la lutte contre les maladies rhumatismales30
-Art. 2, al. 1
-...
-Art. 6, al. 1 et art. 7
-Abrogés
-Art. 8
-...
-28
-29
-30
-
-RS 814.01. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-[RO 1972 958, 1979 1573 art. 38, 1980 1796, 1982 1961, 1984 1122 art. 66 ch. 3,
-1985 660 ch. I 51, 1991 362 ch. II 402, 1992 288 annexe ch. 32. RO 1992 1860 art. 74]
-RS 818.21. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-19
-
-616.1
-
-Octroi de subventions
-
-21. Loi fédérale du 30 septembre 1954 sur les mesures préparatoires
-en vue de combattre les crises et de procurer du travail31
-Art. 4, al. 2
-...
-
-22. Loi du 4 octobre 1974 encourageant la construction et l’accession
-à la propriété de logements32
-Art. 3, 2e phrase
-...
-Art. 12, 1re phrase
-...
-Art. 21
-...
-Art. 22, al. 1, 1re phrase
-...
-Art. 25, al. 1, 1re phrase
-...
-Art. 28, al. 1, 1re phrase, et al. 2
-...
-Art. 47, al. 1
-...
-Art. 53, al. 1
-...
-
-31
-32
-
-20
-
-RS 823.31. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 843. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-Loi fédérale
-
-616.1
-
-23. Loi fédérale du 20 mars 1970 concernant l’amélioration
-du logement dans les régions de montagne33
-Art. 3a
-...
-Art. 18
-...
-
-24. Loi fédérale du 28 juin 1974 sur l’aide en matière d’investissements
-dans les régions de montagne34
-Chapitre sixième (art. 31 à 33)
-Abrogés
-
-25. Loi du 3 octobre 1951 sur l’agriculture35
-Art. 15d, al. 2
-...
-Art. 16, al. 1, dernière phrase
-...
-Art. 39, al. 1
-...
-Art. 91
-...
-
-33
-34
-35
-
-RS 844. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-[RO 1975 392, 1980 1798, 1985 387, 1992 288 annexe
-ch. 43. RO 1997 2995 art. 25].
-[RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1971 1461 disp. fin. trans. tit. X,
-art. 6 ch. 7, 1974 763, 1975 1088, 1977 2249 ch. I 921 931 942, 1979 2060, 1982 1676
-annexe ch. 6, 1988 640, 1989 504 art. 33 let. c, 1991 362 ch. II 51 2611, 1992 1860
-art. 75 ch.5 1986 art. 36 al. 1, 1993 1410 art. 92 ch. 4 1571 2080 annexe ch. 11, 1994 28,
-1995 1469 art. 59 ch. 3 1837 3517 ch. I 2, 1996 2588 annexe ch. 2, 1997 1187 1190,
-1998 1822 art. 15. RO 1998 3033 annexe let. c].
-
-21
-
-616.1
-
-Octroi de subventions
-
-Art. 92, phrase introductive
-...
-Art. 94, al. 1
-...
-Art. 95
-...
-Art. 101, 103, al. 2, et 105
-Abrogés
-Art. 112, al. 1
-Biffer le membre de phrase «celui qui, intentionnellement, donne des indications
-fausses ou fallacieuses dans une demande de contribution».
-
-26. Loi fédérale du 14 décembre 1979 instituant des contributions
-à l’exploitation agricole du sol dans des conditions difficiles36
-Titre précédant l’art. 8
-...
-Art. 8
-Abrogé
-Art. 9
-...
-
-27. Loi fédérale du 23 mars 1962 sur les crédits d’investissements
-dans l’agriculture et l’aide aux exploitations paysannes37
-Chapitre II du Titre troisième (art. 50 à 53)
-Abrogés
-
-36
-37
-
-22
-
-[RO 1980 679, 1992 2104 ch. II 1, 1997 1190 ch. II 1. RO 1998 3033 annexe let. d]
-[RO 1962 1315, 1967 812, 1972 2749, 1977 2249 ch. I 961, 1991 362 ch. II 52, 1992 288
-annexe ch. 47 2104. RO 1998 3033 annexe let. f]
-
-Loi fédérale
-
-616.1
-
-28. Loi du 20 mars 1959 sur le blé38
-Art. 55
-Abrogé
-Art. 57, al. 1, 1re phrase
-...
-
-29. Loi du 15 juin 1962 sur la vente de bestiaux39
-Art. 10, al. 1, 1re phrase
-...
-Art. 13
-...
-
-30. Loi fédérale du 28 juin 1974 instituant une contribution aux frais
-des détenteurs de bétail de la région de montagne et de la région
-préalpine des collines40
-Art. 3 et 4
-Abrogés
-
-31. Arrêté du 7 octobre 1977 sur l’économie laitière 197741
-Art. 19, ch. 1, 1re proposition
-
-38
-
-39
-40
-41
-
-[RO 1959 1033, 1965 461, 1968 901, 1974 1676 1857 annexe ch. 19, 1976 1484,
-1981 1499, 1985 660 ch. I 71, 1991 2629, 1992 288 annexe ch. 48, 1993 325 ch. I 11,
-1995 1940 3470, 1996 2736, 1997 1190 ch. II 2. RO 2001 1539 ch. I 1]
-[RO 1962 1185, 1977 2249 ch. I 941, 1978 1407, 1992 288 annexe ch. 52, 1993 325
-ch. 13. RO 1998 3033 annexe let. i]
-[RO 1974 2063, 1980 679 art. 12, 1983 488, 1992 2104 ch. II 2, 1997 1190 ch. II 3.
-RO 1998 3033 annexe let. k]
-[RO 1979 257 453, 1986 276]. Il s’agit actuellement de l’art. 23 al. 1 let. a de l’AF du
-16 déc. 1988 sur l’économie laitière 1988 [RO 1989 504].
-
-23
-
-616.1
-
-Octroi de subventions
-
-32. Loi fédérale du 27 juin 1969 sur la commercialisation du fromage42
-Art. 14, al. 3
-Abrogé
-
-33. Arrêté fédéral du 23 juin 1948 sur l’organisation du Fonds de
-solidarité de la broderie suisse au métier à navette43
-Art. 9 à 11
-Abrogés
-
-34. Arrêté fédéral du 6 octobre 1978 instituant une aide financière
-en faveur des régions dont l’économie est menacée44
-Chapitre 8 (art. 16 à 18)
-Abrogés
-
-42
-43
-44
-
-24
-
-[RO 1969 1070, 1993 901 annexe ch. 28. RO 1998 3033 annexe let. n]
-[RO 1948 1137, 1971 1672 art. 9, 1992 288 annexe ch. 59. RO 1996 2521 art. 2 let. b]
-[RO 1979 240, 1985 400, 1992 288 annexe ch. 65]
