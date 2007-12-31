@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.3.11"
 title: "Reglement über das Handelsdiplom"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/19942/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/19944/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4603"
 format: "pdf"
 ---
@@ -71,7 +71,7 @@ Nach jeder Prüfungssession erstattet der Präsident der
 Prüfungskommission der Direktion jeweils Bericht über den Verlauf der
 Prüfungen.
 Art. 3
-1 Bei der Zusammensetzung der Prüfungskommission sind folgende
+Bei der Zusammensetzung der Prüfungskommission sind folgende
 Regeln zu beachten:
 1. Der Rektor oder der Direktor, der Vorsteher oder der für die Abteilung
 Verantwortliche und der Sekretär sind von Amtes wegen Mitglieder
@@ -91,6 +91,7 @@ Experten in Absprache mit dem Rektor oder Direktor vorzunehmen.
 2 Der Präsident der Prüfungskommission, der Rektor oder der Direktor, der
 Vorsteher oder der für die Abteilung verantwortliche Lehrer und der
 Sekretär bilden den Prüfungsausschuss.
+1
 
 2
 
@@ -205,10 +206,12 @@ Prüfungskommission bis zum 31. Juli die Durchführung einer
 ausserordentlichen Prüfungssession beantragen.
 4. Diplomprüfungen
 Art. 13
-1 Die Abschlussprüfungen bestehen aus schriftlichen und mündlichen
+Die Abschlussprüfungen bestehen aus schriftlichen und mündlichen
 Prüfungen.
 2 Sie erstrecken sich im wesentlichen auf den Stoff der zwei letzten
 Schuljahre der Handelsdiplom-Abteilung der betreffenden Schule.
+1
+
 Art. 14
 Die Noten, die in anderen als in den unter Artikel 1 genannten Schulen
 erlangt wurden, können nur als gültig anerkannt werden, wenn es sich um
@@ -243,7 +246,7 @@ Maschinenschreiben in der Muttersprache (zwei Stunden) oder eine
 Rechnungswesen gewählt haben, richtet sich die praktische Übung in
 diesem Fach (Art. 15 Bst. d) nach dem Lehrplan dieses Faches.
 Art. 16
-1 Die Themen und Fragen der schriftlichen Prüfung werden von den
+Die Themen und Fragen der schriftlichen Prüfung werden von den
 Examinatoren und Experten ausgewählt.
 2 In der gleichen Schule müssen die Kandidaten von Parallelklassen der
 gleichen Muttersprache und der gleichen Richtung die gleichen Fragen
@@ -251,6 +254,7 @@ erhalten.
 3 Die Themen und Fragen sind dem Präsidenten der Prüfungskommission
 zu unterbreiten. Dieser prüft sie und holt nötigenfalls die Meinung von
 Drittpersonen ein.
+1
 
 6
 
@@ -267,6 +271,7 @@ Betrug zu verhindern.
 Prüfungssession durch den Präsidenten der Prüfungskommission nach sich.
 Art. 18
 1 Jede Arbeit wird von zwei Mitgliedern der Prüfungskommission, dem
+
 Examinator und dem Experten, korrigiert; sie legen die Note fest, die der
 Kandidat verdient hat.
 2 Die Kandidaten müssen saubere Arbeiten abgeben, die ohne
@@ -389,6 +394,7 @@ Die Noten werden nach folgender Skala erteilt:
 1 = sehr schlecht
 Art. 31
 1 Die Jahresnote ist der Durchschnitt aller Noten des betreffenden Jahres,
+
 welches Bewertungsverfahren man auch anwenden mag; sie wird in
 Zehnteln ausgedrückt.
 2 Die Noten der mündlichen und der schriftlichen Prüfungen werden in
@@ -437,6 +443,7 @@ nicht vorkommen:
 – mehr als 3 Minuspunkte.
 Art. 34
 1 Nach Abschluss der Prüfungen erstellt und unterzeichnet der Präsident
+
 der Prüfungskommission für jeden Kandidaten eine Zusammenstellung
 seiner Noten. Die Übergabe dieses Protokolls an den Kandidaten gilt als
 Mitteilung des Ergebnisses.
@@ -444,10 +451,11 @@ Mitteilung des Ergebnisses.
 bekannt gegeben werden.
 6. Wiederholung der Diplomprüfungen
 Art. 35
-1 Hat ein Kandidat die Abschlussprüfungen gemäss Artikel 33 nicht
+Hat ein Kandidat die Abschlussprüfungen gemäss Artikel 33 nicht
 bestanden, so kann er zu einer zweiten Prüfung nur zugelassen werden,
 wenn er das letzte Schuljahr in allen Fächern wiederholt hat.
 2 Ein Kandidat kann sich den Prüfungen nicht mehr als dreimal stellen.
+1
 
 11
 
@@ -461,9 +469,8 @@ Der Rückzug ohne triftigen Grund während der Prüfungen oder der
 Ausschluss wegen Betrugs führen dazu, dass die Prüfung als nicht
 bestanden gilt.
 7. Rechtsmittel
-
 Art. 36
-Gegen die Verweigerung des Diploms oder den Ausschluss von den
+1 Gegen die Verweigerung des Diploms oder den Ausschluss von den
 Prüfungen kann beim Prüfungsausschuss schriftlich und begründet
 Einsprache erhoben werden.
 2 Die Einsprache ist innerhalb von fünf Tagen nach Mitteilung der
@@ -474,14 +481,14 @@ zwanzig Tagen, sofern keine besonderen Umstände vorliegen, von denen
 die Einsprecherin oder der Einsprecher benachrichtigt werden muss.
 4 Gegen die Verweigerung eines Diploms oder den Ausschluss von den
 Prüfungen können nur Willkür oder die Verletzung von Organisationsoder Verfahrensvorschriften geltend gemacht werden.
-1
-
 Art. 37
-1 Gegen den Einspracheentscheid des Prüfungsausschusses kann innert
+Gegen den Einspracheentscheid des Prüfungsausschusses kann innert
 zehn Tagen ab Mitteilung bei der Direktion Beschwerde eingereicht
 werden.
 2 Gegen den Entscheid der Direktion kann innerhalb von 30 Tagen nach
-Mitteilung beim Verwaltungsgericht Beschwerde erhoben werden.
+Mitteilung beim Kantonsgericht Beschwerde erhoben werden.
+1
+
 8. Schlussbestimmungen
 Art. 38
 Das Reglement vom 10. Juli 1987 über das Handelsdiplom wird
@@ -489,6 +496,7 @@ aufgehoben.
 Art. 39
 1 Dieses Reglement tritt am 1. September 1992 in Kraft.
 2 Es wird im Amtsblatt veröffentlicht, in die Amtliche Gesetzessammlung
+
 aufgenommen und im Sonderdruck herausgegeben.
 
 12
@@ -500,8 +508,8 @@ Handelsdiplom – R
 ⎯⎯⎯⎯⎯⎯⎯
 
 Genehmigung
-Dieses Reglement ist am 2.12.1991 vom Bundesamt für Industrie, Gewerbe
-und Arbeit genehmigt worden, gemäss Artikel 47 des Bundesgesetzes vom
-19.4.1978 über die Berufsbildung.
+Dieses Reglement ist am 2.12.1991 vom Bundesamt für Industrie,
+Gewerbe und Arbeit genehmigt worden, gemäss Artikel 47 des
+Bundesgesetzes vom 19.4.1978 über die Berufsbildung.
 
 13
