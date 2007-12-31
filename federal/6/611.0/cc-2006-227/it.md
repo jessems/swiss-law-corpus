@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/227"
 title: "Legge federale del 7 ottobre 2005 sulle finanze della Confederazione (LFC)"
 short: "LFC"
 lang: "it"
-version: "2006-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/227/20060501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-227-20060501-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/227/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-227-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle finanze della Confederazione
 611.0
 
 (LFC)
-del 7 ottobre 2005 (Stato 25 aprile 2006)
+del 7 ottobre 2005 (Stato 1° gennaio 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 126 e 173 capoverso 2 della Costituzione federale (Cost.)1;
@@ -755,6 +755,47 @@ Per quanto possibile, l’importo totale delle aggiunte al preventivo non deve s
 l’importo totale delle parti dei crediti a preventivo che non saranno probabilmente
 utilizzate.
 
+Sezione 6:4 Blocco e liberazione di crediti
+Art. 37a
+
+Blocco di crediti
+
+Nel decreto federale concernente il preventivo, l’Assemblea federale può bloccare
+parzialmente:
+a.
+
+crediti d’impegno;
+
+b.
+
+limiti di spesa;
+
+c.
+
+crediti a preventivo, nella misura in cui comportino spese.
+
+Art. 37b
+
+Liberazione di crediti
+
+1 Il Consiglio federale è autorizzato a sopprimere parzialmente o totalmente un
+
+blocco di crediti deciso dall’Assemblea federale, qualora:
+a.
+
+una grave recessione lo esiga; o
+
+b.
+
+debbano essere effettuati pagamenti in forza di un obbligo legale o di una
+promessa vincolante.
+
+2 La liberazione di crediti a causa di una grave recessione sottostà all’approvazione
+
+dell’Assemblea federale. Circa le altre liberazioni di crediti il Consiglio federale
+riferisce all’Assemblea federale nei messaggi sulle domande di crediti aggiuntivi o
+nell’ambito del consuntivo.
+
 Capitolo 4: Gestione finanziaria a livello amministrativo
 Sezione 1: Disposizioni generali
 Art. 38
@@ -770,8 +811,17 @@ Controllo interno
 1 Il Consiglio federale adotta le misure necessarie per:
 
 a.
+4
 
 proteggere il patrimonio della Confederazione;
+Introdotta dal n. I della LF del 5 ott. 2007, in vigore dal 1° gen. 2008 (RU 2008 321;
+FF 2007 295).
+
+11
+
+611.0
+
+Getione finanziaria
 
 b.
 
@@ -814,11 +864,6 @@ Attività commerciali
 
 Le unità amministrative possono fornire a terzi prestazioni commerciali soltanto per
 quanto siano autorizzate a farlo a norma di legge.
-11
-
-611.0
-
-Getione finanziaria
 
 Sezione 2:
 Gestione mediante mandati di prestazione e preventivo globale
@@ -829,12 +874,23 @@ Competenza
 
 1 L’Assemblea federale approva nel preventivo annuo i preventivi globali delle unità
 
-amministrative GEMAP secondo l’articolo 44 della legge del 21 marzo 19974
+amministrative GEMAP secondo l’articolo 44 della legge del 21 marzo 19975
 sull’organizzazione del Governo e dell’Amministrazione.
 2 L’Assemblea federale può determinare valori di pianificazione orientativi per i
 
 costi e i ricavi di singoli gruppi di prodotti.
+
+5
+
+12
+
+RS 172.010
+
+Finanze della Confederazione
+
 Art. 43
+
+611.0
 
 Preventivo globale
 
@@ -883,20 +939,10 @@ Riserve
 
 a.
 
-4
-
-12
-
 non utilizzano un credito o lo utilizzano solo parzialmente in seguito a ritardi
 dovuti a un progetto (riserve a destinazione vincolata);
 
-RS 172.010
-
-Finanze della Confederazione
-
 b.
-
-611.0
 
 pur rispettando gli obiettivi di prestazione,
 1. realizzano un maggiore ricavo netto grazie alla fornitura di prestazioni
@@ -906,6 +952,12 @@ supplementari non preventivate (riserve generali), o
 2 Su proposta del Consiglio federale, in merito alla costituzione di riserve l’Assem-
 
 blea federale decide insieme con il consuntivo.
+
+13
+
+611.0
+
+Getione finanziaria
 
 Capitolo 5: Presentazione dei conti
 Sezione 1: Principi e norme di riferimento
@@ -957,19 +1009,14 @@ comporterà verosimilmente un deflusso di fondi.
 
 incertezza circa il momento dell’adempimento o l’ammontare del futuro deflusso di
 fondi.
-
-13
-
-611.0
-
-Getione finanziaria
-
 Art. 50
 
 Principi di valutazione
 
 1 I beni patrimoniali sono iscritti a bilancio al valore di mercato.
 2 I beni amministrativi sono iscritti a bilancio:
+
+14
 
 a.
 
@@ -978,6 +1025,10 @@ al valore di acquisto, dedotti gli ammortamenti pianificati, oppure, se inferior
 b.
 
 in caso di partecipazioni rilevanti, proporzionalmente al valore del loro capitale proprio.
+
+Finanze della Confederazione
+
+611.0
 
 3 Si applica il principio della valutazione singola.
 
@@ -1031,14 +1082,7 @@ una base legale.
 
 iscritte a bilancio come attivi soltanto se devono essere coperte mediante entrate a
 destinazione vincolata.
-
-14
-
-Finanze della Confederazione
-
 Art. 54
-
-611.0
 
 Mezzi di terzi e cofinanziamenti
 
@@ -1051,6 +1095,11 @@ di fuori del conto economico.
 simili mandati e accordi. Tale disciplina richiede il benestare della Delegazione delle
 finanze; la Delegazione delle finanze consulta in merito il Controllo federale delle
 finanze.
+15
+
+611.0
+
+Getione finanziaria
 
 Sezione 4: Consuntivo consolidato
 Art. 55
@@ -1098,15 +1147,12 @@ le e all’Assemblea federale, gli obiettivi superiori in materia di politica fi
 di bilancio.
 2 In particolare, i dipartimenti e la Cancelleria federale:
 
+16
+
 a.
 
 pianificano, gestiscono e coordinano il sistema finanziario nel proprio
 ambito;
-15
-
-611.0
-
-Getione finanziaria
 
 b.
 
@@ -1123,7 +1169,11 @@ d.
 
 coadiuvano il DFF nella preparazione del preventivo e delle relative aggiunte, del consuntivo e del piano finanziario.
 
+Finanze della Confederazione
+
 Art. 57
+
+611.0
 
 Unità amministrative
 
@@ -1169,13 +1219,7 @@ finanziarie nell’Amministrazione federale.
 pretese pecuniarie contestate o la reiezione di pretese pecuniarie infondate. Essa può
 rinunciare all’esazione ove appaia che sarà infruttuosa o che il dispendio amministrativo e la spesa risulteranno sproporzionati all’ammontare litigioso.
 
-16
-
-Finanze della Confederazione
-
 Art. 60
-
-611.0
 
 Tesoreria centrale e raccolta di fondi
 
@@ -1187,7 +1231,12 @@ quello finanziario.
 3 Il piano finanziario, il preventivo e il consuntivo includono un prospetto, rispetti-
 
 vamente un rendiconto annuale concernente la tesoreria e la raccolta di fondi.
+17
+
+611.0
 Art. 61
+
+Getione finanziaria
 
 Aggregazione alla tesoreria centrale
 
@@ -1237,29 +1286,37 @@ d.
 
 le sottocategorie dei crediti a preventivo e d’impegno.
 
-17
-
-611.0
 Art. 64
-
-Getione finanziaria
 
 Diritto previgente: abrogazione
 
-La legge del 6 ottobre 19895 sulle finanze della Confederazione è abrogata.
+La legge del 6 ottobre 19896 sulle finanze della Confederazione è abrogata.
+
+6
+
+18
+
+[RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11,
+1998 1202 art. 7 n. 3 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2,
+2002 2471, 2003 535 4265 5191, 2004 1633 n. I 6 1985 all. n. II 3 2143]
+
+Finanze della Confederazione
+
 Art. 65
+
+611.0
 
 Modifica del diritto vigente
 
 Le leggi federali qui appresso sono modificate come segue:
-1. Legge del 13 dicembre 20026 sul Parlamento
+1. Legge del 13 dicembre 20027 sul Parlamento
 Art. 25 cpv. 1, primo periodo, e 3
 …
 Art. 142 cpv. 1 lett. a e 4
 …
 Art. 143 cpv. 2 e 3bis
 …
-2. Legge del 21 marzo 19977 sull’organizzazione del Governo
+2. Legge del 21 marzo 19978 sull’organizzazione del Governo
 e dell’Amministrazione
 Art. 44
 …
@@ -1285,25 +1342,20 @@ e di 1 miliardo per l’esercizio 2006.
 verso 2 per gli anni 2004–2006 superano gli addebiti da operare nello stesso periodo
 di tempo, alla fine del 2006 il saldo del condo è azzerato.
 
-5
-
-6
 7
+8
 
-18
+RS 171.10. Le modifiche qui appresso sono inserite nella L menzionata.
+RS 172.010. La modifica qui appresso è inserita nella L menzionata.
 
-[RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11,
-1998 1202 art. 7 n. 3 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2,
-2002 2471, 2003 535 4265 5191, 2004 1633 n. I 6 1985 all. n. II 3 2143]
-RS 171.10. Le modifiche qui appresso sono state inserite nella L menzionata.
-RS 172.010. La modifica qui appresso è stata inserita nella L menzionata.
-
-Finanze della Confederazione
+19
 
 611.0
 
+Getione finanziaria
+
 2. Disposizione transitoria dell’art. 64 (Diritto previgente: abrogazione)
-La legge del 6 ottobre 19898 sulle finanze della Confederazione continua ad applicarsi:
+La legge del 6 ottobre 19899 sulle finanze della Confederazione continua ad applicarsi:
 a.
 
 all’attuazione dell’ultimo preventivo deciso prima dell’entrata in vigore della presente legge, incluse le relative aggiunte;
@@ -1319,22 +1371,16 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell'entrata in vigore: 1° maggio 20069
+Data dell’entrata in vigore: 1° maggio 200610
 L’entrata in vigore degli articoli 41 e 55 sarà fissata ulteriormente
 
-8
-
 9
+
+10
+
+20
 
 [RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11,
 1998 1202 art. 7 n. 3 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2,
 2002 2471, 2003 535 4265 5191, 2004 1633 n. I 6 1985 all. n. II 3 2143]
 DCF del 5 apr. 2006 (RU 2006 1294).
-
-19
-
-611.0
-
-20
-
-Getione finanziaria
