@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "622.1"
 title: "Gesetz über den Bau und Unterhalt der Strassen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/65151/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/65153/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12603"
 format: "pdf"
 ---
@@ -193,9 +193,9 @@ den Gemeinden zu.
 2 Die Strassenhoheit erstreckt sich auch auf die dem Verkehr offenstehenden Privatstrassen, soweit es dieses Gesetz
 bestimmt.
 
-Art. 14
-
 Eigentum 16
+
+Art. 14
 
 1 Die Kantonsstrassen und deren Radstreifen stehen im Eigentum des Kantons, die Gemeindestrassen und deren
 Radstreifen im Eigentum der Gemeinde.
@@ -210,6 +210,22 @@ Strassenbaulast
 Die Strassenbaulast umfasst alle mit dem Bau, Unterhalt und Betrieb einer Strasse zusammenhängenden Aufgaben; die
 in den Artikeln 58 bis 60 enthaltenen Vorschriften über Beleuchtung, Reinigung, Schneeräumung und
 Glatteisbekämpfung bleiben vorbehalten.
+Art. 15a
+
+Vereinbarungen über Betrieb und Unterhalt 27
+
+1 Der Kanton kann im Rahmen von interkantonalen Verträgen oder von Leistungsvereinbarungen mit Gemeinwesen
+oder Privaten den Betrieb und den Unterhalt:
+
+1.
+
+von Nationalstrassen gegen Entgelt übernehmen;
+
+2.
+
+aller übrigen Strassen gegen Entgelt übernehmen oder übertragen.
+2 Der Regierungsrat schliesst die Verträge und die Leistungsvereinbarungen ab.
+
 II.
 
 ORGANISATION
@@ -315,7 +331,7 @@ Art. 22
 
 ... 21
 
-Art. 22a -22c
+Art. 22a –22c
 Art. 22d
 
 ... 21
@@ -346,6 +362,7 @@ c) Entscheid 16
 
 1 Der Landrat entscheidet auf Antrag des Regierungsrates über die allgemeine Linienführung sowie den
 Regelquerschnitt (einschliesslich Radstreifen und Trottoirs) von neu zu erstellenden oder auszubauenden
+
 Kantonsstrassen.
 2 Für Gemeindestrassen und Privatstrassen liegt dieser Entscheid beim Gemeinderat.
 
@@ -357,7 +374,6 @@ Vorsorgliche Freihaltung des Strassenraumes
 1 Die Strassenaufsichtsbehörde kann zur vorsorglichen Freihaltung des Strassenraumes Projektierungszonen
 festlegen; vor der Festlegung von Projektierungszonen für Kantonsstrassen sind die Gemeinden anzuhören.
 2 Die Festlegung der Projektierungszonen ist im Amtsblatt öffentlich bekanntzumachen, und die Pläne sind auf den
-
 Kanzleien der betroffenen Gemeinden während 30 Tagen aufzulegen.
 3 Während der Auflagefrist kann beim Regierungsrat Beschwerde geführt werden; sein Entscheid ist endgültig.
 4 Die bereinigten Projektierungszonen werden mit ihrer Veröffentlichung rechtswirksam.
@@ -394,7 +410,7 @@ Art. 27
 
 Ausarbeitung der Ausführungsprojekte
 
-1 Sobald ein generelles Projekt gemäss Art. 22d - Art. 22f rechtskräftig geworden ist, hat das Strassenbauorgan das
+1 Sobald ein generelles Projekt gemäss Art. 22d–Art. 22f rechtskräftig geworden ist, hat das Strassenbauorgan das
 Ausführungsprojekt auszuarbeiten.
 2 Dieses gibt Aufschluss über Art, Umfang und Lage des Werkes, die Einzelheiten seiner bautechnischen Gestaltung
 und die Baulinien.
@@ -434,7 +450,6 @@ Art. 29
 b) Wirkung
 
 1 Zwischen den Baulinien dürfen weder Neubauten noch andere mit dem Strassenbauvorhaben im Widerspruch
-
 stehende Anlagen errichtet werden.
 2 Unabhängig von der Einleitung oder dem Ausgang eines Strafverfahrens kann das Strassenbauorgan auf Kosten des
 Widerhandelnden die nötigen Massnahmen zur Wiederherstellung des rechtmässigen Zustandes treffen.
@@ -493,9 +508,10 @@ Eigentumsbeschränkung (Art. 33 Abs. 3) massgebend.
 3 Der Betroffene hat seine Ansprüche binnen Jahresfrist seit dem Inkrafttreten der Eigentumsbeschränkung beim
 Kanton für Kantonsstrassen und bei der Gemeinde für Gemeindestrassen anzumelden; werden die Ansprüche ganz
 oder teilweise bestritten, so ist das durch das kantonale Enteignungsrecht 8 vorgeschriebene Verfahren einzuleiten.
-4 Das Recht des Betroffenen, die Übernahme des Grundstückes durch die Gemeinde zu verlangen, bleibt vorbehalten
-(Art. 12 Baugesetz 9 ).
 
+4 Das Recht des Betroffenen, die Übernahme des Grundstückes durch die Gemeinde zu verlangen, bleibt vorbehalten
+
+(Art. 12 Baugesetz 9 ).
 2.
 
 Landerwerb
@@ -507,7 +523,6 @@ Landerwerb für öffentliche Strassen
 
 1 Das für den öffentlichen Strassenbau erforderliche Land ist, sofern ein freihändiger Erwerb ausser Betracht fällt, im
 Landumlegungs- oder Enteignungsverfahren zu erwerben.
-
 2 Der Landrat erlässt die für die verschiedenen Landerwerbsarten erforderlichen Verfahrensvorschriften.
 
 Art. 36
@@ -573,11 +588,11 @@ Im Rahmen von Art. 75 beschliessen über den Bau neuer und den Ausbau bestehende
 ihrer verfassungsmässigen Finanzkompetenz:
 1.
 
-der Regierungsrat bis zum Betrag von Fr. 400'000.–;
+der Regierungsrat bis zum Betrag von Fr. 400 000.–;
 
 2.
 
-der Landrat bis zum Betrag von Fr. 1'200'000.–.
+der Landrat bis zum Betrag von Fr. 1 200 000.–.
 
 Art. 42
 
@@ -585,9 +600,10 @@ Art. 42
 
 1 Die Gemeindeversammlung beschliesst den Bau neuer und den Ausbau bestehender Gemeindestrassen; sie kann
 diese Befugnis generell oder für ein einzelnes Projekt dem Gemeinderat übertragen.
-2 Für den Beschluss bis zum Betrag von Fr. 50'000.– ist der Gemeinderat zuständig; vorbehalten bleibt dessen
+2 Für den Beschluss bis zum Betrag von Fr. 50 000.– ist der Gemeinderat zuständig; vorbehalten bleibt dessen
 
 weitergehende Finanzkompetenz nach der Gemeindeordnung. 23
+
 Art. 43
 
 Privatstrassen
@@ -598,7 +614,6 @@ genehmigten Ausführungsprojektes den Bau neuer oder den Ausbau bestehender Priv
 2 Der Gemeinderat beschliesst auf Gesuch interessierter Grundeigentümer und Inhaber von Baurechten oder gestützt
 auf die Raumplanungsgesetzgebung den Bau neuer oder den Ausbau bestehender Privatstrassen, wenn das öffentliche
 Interesse es erfordert. Die Kosten sind vom Gemeinderat nach dem Perimeterverfahren zu verteilen. 18
-
 3 Der Beschluss des Gemeinderates ist aufgrund eines Ausführungsprojektes zu fassen und hat die beteiligten
 Grundstücke und deren Belastung festzulegen; bei der Festlegung der Belastung ist auf die Grösse der Grundstücke,
 denen die Privatstrasse dient auf das Ausmass des Gebrauchs sowie auf die bisherigen und künftigen Verhältnisse
@@ -669,6 +684,7 @@ unzumutbaren Belästigungen der Anwohner notwendig sind.
 2 Werden durch die Bauarbeiten öffentliche Einrichtungen wie Verkehrswege, Leitungen und ähnliche Anlagen
 betroffen, so ist nach Massgabe des öffentlichen Interesses deren Fortbenützung zu ermöglichen.
 3 Die wirtschaftliche Nutzung des Grundeigentums während des Strassenbaus ist sicherzustellen.
+
 4 Die Grundeigentümer sind verpflichtet, zeitweilige Schutzvorkehren sowie die nötigen Baueinrichtungen und
 Materialablagerungen neben der Strasse zu dulden; für den hieraus entstehenden Schaden ist voller Ersatz zu leisten,
 der im Streitfall durch den Enteignungsrichter bestimmt wird.
@@ -680,7 +696,6 @@ Art. 49
 Die Strassen dürfen dem Verkehr erst übergeben werden, wenn der Stand der Bauarbeiten und die getroffenen
 Sicherheitsvorkehren einen gefahrlosen Verkehr gestatten, und wenn die wirtschaftliche Nutzung des umliegenden
 Grundeigentums sichergestellt ist.
-
 Art. 50
 
 Künftige bauliche Massnahmen
@@ -748,6 +763,7 @@ Massnahmen zur Gewährleistung der Verkehrssicherheit
 
 1 Vorübergehende Einrichtungen zum Schutz der Strassen vor nachteiligen Einwirkungen der Natur, die ausserhalb
 des Strassengebietes angelegt werden müssen, sind von den Grundeigentümern zu dulden.
+
 2 Für den hieraus entstehenden Schaden ist voller Ersatz zu leisten, der im Streitfall durch den Enteignungsrichter
 festzusetzen ist.
 3 Sind zum Schutz der öffentlichen Strassen und zur Sicherung des Verkehrs ausserhalb des eigentlichen
@@ -755,7 +771,6 @@ Strassengebiets feste Schutzbauten notwendig, so kann das für diese Anlagen erf
 Enteignungsverfahren erworben werden.
 4 Der Träger der Strassenbaulast kann durch die Strassenaufsichtsbehörde zur Anordnung der erforderlichen
 Schutzvorrichtung verpflichtet werden.
-
 5 Die Kosten für Schutzvorrichtungen, die infolge von Veränderungen an benachbarten Grundstücken notwendig
 geworden sind, haben die Eigentümer dieser Grundstücke zu tragen, soweit die Veränderungen nicht auf
 Naturereignisse oder höhere Gewalt zurückzuführen sind.
@@ -819,6 +834,7 @@ Strassenentwässerung
 der anstossenden Grundstücke aufgenommen werden.
 2 Verändert der Anstösser die Abflussverhältnisse auf seinem Grundstück, hat er für genügende Abflussmöglichkeiten
 zu sorgen.
+
 3 Die Durchleitung des aus Strassenentwässerungsanlagen abgeleiteten Wassers haben die Eigentümer der
 anstossenden Grundstücke gegen volle Entschädigung eines allfälligen Schadens zu dulden; Wasser von öffentlichen
 Strassen darf entschädigungslos in vorhandene Kanalisationssysteme eingeleitet werden, sofern eine Anlage hiezu
@@ -899,8 +915,8 @@ Einrichtungen auf Nachbargrundstücken, Verbot
 Verkehrssicherheit gefährden oder die Flüssigkeit des Verkehrs beeinträchtigen, verboten; sie sind, soweit sie bereits
 bestehen, auf Verlangen des Trägers der Strassenbaulast zu beseitigen.
 2 Für den hieraus entstehenden Schaden ist voller Ersatz zu leisten; kann die Entschädigung nicht vereinbart werden,
-wird sie aufgrund des Enteignungsrechts 8 festgesetzt.
 
+wird sie aufgrund des Enteignungsrechts 8 festgesetzt.
 Art. 68
 
 Bewilligungspflicht
@@ -979,6 +995,7 @@ Art. 74
 Vorschriften zum Schutz der öffentlichen Strassen
 
 Es ist verboten:
+
 1.
 
 Transporte so vorzunehmen, dass die Strasse beschädigt werden kann;
@@ -1005,7 +1022,7 @@ Kostenverteilung 23
 
 1 Die Erstellungs- und Ausbaukosten der Kantonsstrassen gehen unter Vorbehalt von Art. 78 zulasten des Kantons.
 Die Nettoausgaben des Kantons für Neuanlage und Ausbau von Kantonsstrassen und Gemeindestrassen gemäss Art.
-77 Abs. 3 dürfen die Investitionsrechnung je Kalenderjahr mit höchstens Fr. 1'200'000.– belasten, sofern nicht der
+77 Abs. 3 dürfen die Investitionsrechnung je Kalenderjahr mit höchstens Fr. 1 200 000.– belasten, sofern nicht der
 Landrat unter Vorbehalt des Referendums weitere Kredite beschliesst.
 2 Die Erstellungs- und Ausbaukosten der Gemeindestrassen gehen unter Vorbehalt von Art. 77 Abs. 3 zulasten der
 Gemeinde; diese kann die interessierten Grundeigentümerinnen und Grundeigentümer sowie Inhaberinnen und Inhaber
@@ -1126,6 +1143,7 @@ Art. 84
 Strafbestimmungen
 
 1 Widerhandlungen gegen die Bestimmungen dieses Gesetzes und der sich darauf stützenden Erlasse und
+
 Verfügungen werden mit Busse 26 bestraft.
 2 Neben dem Eigentümer, Besitzer, Bauherrn oder Bauleiter sind auch die Bauunternehmer und ihre leitenden Organe
 sowie Bauhandwerker strafbar, wenn sie bei den Widerhandlungen mitgewirkt haben.
@@ -1311,3 +1329,7 @@ Der Begriff "Baudirektion" wurde durch "zuständige Direktion" ersetzt, A 2005, 
 26
 
 Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
+
+27
+
+Fassung gemäss Landratsbeschluss vom 24. Oktober 2007, A 2007, 1734, A 2008, 92; in Kraft seit 1. Januar 2008
