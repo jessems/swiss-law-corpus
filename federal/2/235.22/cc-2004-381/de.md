@@ -4,8 +4,8 @@ sr: "235.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/381"
 title: "Verordnung vom 7. Juni 2004 über die Vernetzte Verwaltung der Auslandschweizerinnen und Auslandschweizer (VERA-Verordnung)"
 lang: "de"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/381/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-381-20040701-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/381/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-381-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über die Vernetzte Verwaltung der Auslandschweizerinnen
 und Auslandschweizer
 (VERA-Verordnung)
-vom 7. Juni 2004 (Stand am 29. Juni 2004)
+vom 7. Juni 2004 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 6 des Bundesgesetzes vom 24. März 20001
@@ -211,11 +211,16 @@ Daten betreffend Sozialhilfe;
 u.
 
 Angaben über die Mitgliedschaft bei der «Genossenschaft Solidaritätsfonds
-der Auslandsschweizer» (Soliswiss) bei Vorliegen einer schriftlichen Einwilligung der immatrikulierten Person.
+der Auslandsschweizer» (Soliswiss) bei Vorliegen einer schriftlichen Einwilligung der immatrikulierten Person;
 
+v.6 Versichertennummer nach Artikel 50c des Bundesgesetzes vom 20. Dezember 19467 über die Alters- und Hinterlassenenversicherung (AHV-Versichertennummer).
 2 Für die Aufgaben im Rahmen der freiwilligen AHV werden folgende Personen-
 
 daten bearbeitet:
+
+6
+7
+
 a.
 
 Namen;
@@ -264,6 +269,25 @@ l.
 
 Daten betreffend Zu- und Wegzug.
 
+Eingefügt durch Anhang Ziff. 4 der Registerharmonisierungsverordnung vom
+21. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 431.021).
+SR 831.10
+
+3
+
+235.22
+
+Datenschutz
+
+Art. 3a8
+
+Laufende Erfassung der AHV-Versichertennummer
+
+Werden im VERA Personen mit schweizerischer Staatsbürgerschaft neu erfasst, die
+noch keine AHV-Versichertennummer haben, so verlangt VERA die Bekanntgabe
+der AHV-Versichertennummer von der Zentralen Ausgleichsstelle. Das Verfahren
+richtet sich nach Artikel 134quater der Verordnung vom 31. Oktober 19479 über die
+Alters- und Hinterlassenenversicherung.
 Art. 4
 
 Bearbeitung der Personendaten
@@ -279,11 +303,6 @@ werden folgenden Stellen zur Erfüllung ihrer gesetzlichen Aufgaben im Abrufverf
 a.
 
 der Politischen Direktion, Abteilung VI, Auslandschweizerdienst und Konsularischer Schutz;
-3
-
-235.22
-
-Datenschutz
 
 b.
 
@@ -300,8 +319,8 @@ Absatz 2 dieser Verordnung in einem durch die Direktion für Ressourcen und Auss
 zum Abruf zur Verfügung gestellt.
 
 3 Behörden können Personendaten im Einzelfall bekannt gegeben werden, wenn sie
-diese zur Erfüllung ihrer gesetzlichen Aufgaben benötigen.
 
+diese zur Erfüllung ihrer gesetzlichen Aufgaben benötigen.
 Art. 6
 
 Datenzugriff
@@ -312,6 +331,19 @@ im VERA soweit gewährt, als sie diese für die Erfüllung ihrer gesetzlichen Au
 2 Die Direktion für Ressourcen und Aussennetz des Departements, Konsularische
 
 Angelegenheiten, überprüft jährlich, ob die Voraussetzungen für die Zugriffsberechtigungen weiterhin bestehen.
+
+8
+9
+
+4
+
+Eingefügt durch Anhang Ziff. 4 der Registerharmonisierungsverordnung vom
+21. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 431.021).
+SR 831.101
+
+VERA-Verordnung
+
+235.22
 
 3. Abschnitt: Datenschutz und Datensicherheit
 Art. 7
@@ -324,7 +356,7 @@ bei der Direktion für Ressourcen und Aussennetz, Konsularische Angelegenheiten,
 schriftlich und unter Ausweisung ihrer Identität Auskunft über ihre Personendaten
 verlangen.
 2 Die Auskunft erfolgt schriftlich und kostenlos.
-3 Die Auskunft kann gemäss Artikel 9 des Bundesgesetzes vom 19. Juni 19926 über
+3 Die Auskunft kann gemäss Artikel 9 des Bundesgesetzes vom 19. Juni 199210 über
 
 den Datenschutz verweigert, eingeschränkt oder aufgeschoben werden.
 Art. 8
@@ -339,22 +371,10 @@ Sorgfaltspflichten
 1 Die Vertretungen sorgen dafür, dass die Personendaten vorschriftsgemäss bearbei-
 
 tet werden.
-
 2 Sie vergewissern sich, dass die Personendaten, die sie in das VERA eingeben oder
 
 die sie bekannt geben, richtig, vollständig und nachgeführt sind.
-
-6
-
-4
-
-SR 235.1
-
-VERA-Verordnung
-
 Art. 10
-
-235.22
 
 Datensicherheit
 
@@ -382,8 +402,19 @@ Aufsicht und Koordination
 übt die Aufsicht aus über die Bearbeitung der Personendaten im VERA im Sinne
 dieser Verordnung und der gestützt darauf erlassenen Weisungen.
 2 Sie koordiniert ihre Tätigkeiten mit den anderen am VERA beteiligten Behörden.
+10
 
-3 Sie übt die Aufsicht aus über die Einhaltung des Datenschutzes und der Datensicherheit.
+SR 235.1
+
+5
+
+235.22
+
+Datenschutz
+
+3 Sie übt die Aufsicht aus über die Einhaltung des Datenschutzes und der Daten-
+
+sicherheit.
 
 4. Abschnitt: Aufbewahrung, Archivierung und Vernichtung der Daten
 Art. 13
@@ -401,7 +432,7 @@ b.
 
 die Daten von Personen mit dem Anmeldestatus «gestorben».
 
-2 Vorbehalten bleibt Artikel 12 der Weisungen vom 28. September 19997 über die
+2 Vorbehalten bleibt Artikel 12 der Weisungen vom 28. September 199911 über die
 
 Anbietepflicht und die Ablieferungspflicht von Unterlagen an das Schweizerische
 Bundesarchiv hinsichtlich der Führung von Parallelarchiven.
@@ -412,18 +443,28 @@ Archivierung
 Die Direktion für Ressourcen und Aussennetz, Konsularische Angelegenheiten,
 bietet die Daten vor der Vernichtung dem Bundesarchiv an.
 
-7
+5. Abschnitt:12 Schlussbestimmungen
+Art. 14a
 
-In der AS nicht veröffentlicht.
+Übergangsbestimmung zur Änderung vom 21. November 2007
 
-5
+Für die im Zeitpunkt der erstmaligen und umfassenden Zuweisung und Bekanntgabe
+der AHV-Versichertennummer in VERA verzeichneten Personen wird die AHVVersichertennummer erfasst. Das Verfahren richtet sich nach den Artikeln 133bis
+und 134quater der Verordnung vom 31. Oktober 194713 über die Alters- und Hinterlassenenversicherung.
 
-235.22
-
-5. Abschnitt: Inkrafttreten
+6. Abschnitt:14 Inkrafttreten
 Art. 15
 Diese Verordnung tritt am 1. Juli 2004 in Kraft.
 
+11
+12
+13
+14
+
 6
 
-Datenschutz
+In der AS nicht veröffentlicht.
+Eingefügt durch Anhang Ziff. 4 der Registerharmonisierungsverordnung vom
+21. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 431.021).
+SR 831.101
+Ursprünglich 5. Abschn.
