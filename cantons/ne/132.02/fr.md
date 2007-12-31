@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "132.02"
 title: "Loi d'introduction de la loi fédérale sur le séjour et l'établissement des étrangers"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/55446/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/55448/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10443"
 format: "pdf"
 ---
@@ -20,15 +20,17 @@ des étrangers (LILSEE)
 
 Etat au
 er
-1 janvier 2007
+1 janvier 2008
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur le séjour et l'établissement des étrangers (LSEE), du 26
-mars 19311);
+1)
+mars 1931 ;
 vu la loi fédérale sur les mesures de contrainte en matière de droit des
 étrangers, du 18 mars 19942), modifiant la loi fédérale sur le séjour et
 l'établissement des étrangers (LSEE), du 26 mars 1931 et la loi fédérale sur
-l'asile (Las), du 5 octobre 19793);
+3)
+l'asile (Las), du 5 octobre 1979 ;
 sur la proposition du Conseil d'Etat, du 21 août 1996,
 décrète:
 
@@ -44,12 +46,14 @@ d'établissement des étrangers, d'intégration et de mesures de contrainte.
 Il exerce toutes les fonctions relatives à la police des étrangers qui ne sont
 pas dévolues à une autorité fédérale ou que la législation cantonale n'attribue
 pas à une autre autorité.
+
 3
 
 Il est chargé de veiller au respect par les employeurs de leurs obligations
 envers les travailleurs étrangers, y compris les obligations relatives au salaire
 et au logement.
 Art. 25)
+
 Art. 36)
 Président du
 tribunal de district
@@ -59,7 +63,9 @@ de séjour habituel, ou, à défaut, le président du tribunal du district dans 
 l'intéressé a été interpellé est l'autorité judiciaire compétente pour:
 a) autoriser l'autorité compétente à prolonger la détention de six mois au
 maximum (art. 13b, al. 2, LSEE);
-FO 1996 No 87
+o
+
+FO 1996 N 87
 1)
 RS 142.20
 2)
@@ -67,13 +73,13 @@ RO 1995, 146
 3)
 RS 142.31
 4)
-Teneur selon L du 30 septembre 1997 (FO 1997 N° 76)
+Teneur selon L du 30 septembre 1997 (FO 1997 N° 76 )
 5)
 Abrogé par L du 30 septembre 1997 (FO 1997 N° 76)
 6)
 Abrogé par L du 30 septembre 1997 (FO 1997 N° 76)
 7)
-Teneur selon L du 30 septembre 1997 (FO 1997 N° 76)
+Teneur selon L du 30 septembre 1997 (FO 1997 N° 76 )
 
 1
 
@@ -117,6 +123,7 @@ de séjour, aux conditions prévues à l'article 13a, LSEE.
 Si une décision de renvoi ou d'expulsion de première instance a été notifiée,
 l'étranger peut être mis ou maintenu en détention aux fins d'en assurer
 l'exécution, aux conditions prévues à l'article 13b, LSEE.
+
 Autorité
 compétente
 
@@ -127,6 +134,7 @@ l'étranger en détention (art. 13c, al. 6, LSEE).
 
 Elle notifie sa décision, si nécessaire traduite oralement dans une langue
 qu'elle comprend, à la personne détenue ou à son mandataire.
+
 Mineurs
 
 Art. 9 Les dispositions du présent chapitre concernant la mise en détention
@@ -146,18 +154,20 @@ le nom de la personne qu'elle désigne et se trouvant en Suisse.
 
 2
 
-Teneur selon L du 30 septembre 1997 (FO 1997 N° 76)
-Teneur selon L du 30 septembre 1997 (FO 1997 N° 76)
+Teneur selon L du 30 septembre 1997 (FO 1997 N° 76 )
+Teneur selon L du 30 septembre 1997 (FO 1997 N° 76 )
 
 132.02
 2
 
 Elle informe, dans une langue qu'elle comprend, la personne détenue de son
 droit d'être assistée immédiatement d'un mandataire et d'un interprète.
+
 3
 
 En outre, elle avise la personne désignée par le détenu et se trouvant en
 Suisse (art. 13d, al. 1, LSEE).
+
 2. examen
 
 Art. 11
@@ -175,6 +185,7 @@ détention (art. 13c, al. 4, LSEE).
 
 Si l'étranger a un mandataire, celui-ci est avisé du lieu et de l'heure de
 l'audience.
+
 3. lieu et régime
 
 Art. 12 1La détention administrative a lieu dès la 96e heure de détention dans
@@ -223,8 +234,8 @@ mandataire en sont informés.
 10)
 11)
 
-Teneur selon L du 30 septembre 1997 (FO 1997 N° 76)
-Teneur selon L du 30 septembre 1997 (FO 1997 N° 76)
+Teneur selon L du 30 septembre 1997 (FO 1997 N° 76 )
+Teneur selon L du 30 septembre 1997 (FO 1997 N° 76 )
 
 3
 
@@ -242,7 +253,8 @@ Procédure
 
 Art. 18 Sous réserve des dispositions de la présente loi, la procédure est
 réglée par la loi sur la procédure et la juridiction administratives (LPJA), du 27
-juin 197913).
+13)
+juin 1979 .
 
 Recours
 a) contre les
@@ -261,17 +273,18 @@ maintien ne sont pas sujettes à recours.
 Les recours contre les décisions d'assignation d'un lieu de résidence et
 d'interdiction de pénétrer dans une région déterminée n'ont pas d'effet
 suspensif (art. 13e, al. 3, LSEE).
+
 b) contre les
 décisions du
 président du
 tribunal de
 district
 
-Art. 20 1Les décisions du président du tribunal de district peuvent faire l'objet
-d'un recours au Tribunal administratif.
+Art. 2015) 1Les décisions du président du tribunal de district peuvent faire
+l'objet d'un recours au Tribunal administratif.
 2
 
-Le délai de recours est de vingt jours. Une motivation sommaire suffit.
+Le recours doit être sommairement motivé.
 
 3
 
@@ -291,15 +304,18 @@ Art. 21 En principe, les frais de détention sont à la charge de l'étranger.
 Frais de
 mandataire
 
-Art. 2215) Les honoraires du mandataire de l'étranger sont à la charge de ce
+Art. 2216) Les honoraires du mandataire de l'étranger sont à la charge de ce
 dernier, sous réserve de la législation cantonale en matière d'assistance
 pénale et administrative.
 
 Frais d'assistance
 et de rapatriement
 
-Art. 23 1L'Etat avance les frais d'assistance et de rapatriement des étrangers
+Art. 23 L'Etat avance les frais d'assistance et de rapatriement des étrangers
 occupés sans autorisation et qui sont renvoyés ou expulsés.
+
+1
+
 2
 
 Les dépenses entraînées par l'exécution de cette disposition sont mises à la
@@ -307,12 +323,15 @@ charge de l'employeur.
 
 12)
 
-Teneur selon L du 30 septembre 1997 (FO 1997 N° 76)
+Teneur selon L du 30 septembre 1997 (FO 1997 N° 76 )
 RSN 152.130
 14)
-Teneur selon L du 30 septembre 1997 (FO 1997 N° 76)
+Teneur selon L du 30 septembre 1997 (FO 1997 N° 76 )
 15)
-Teneur selon L du 27 juin 2006 (FO 2006 N° 50) avec effet au 1er janvier 2007
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
+16)
+er
+Teneur selon L du 27 juin 2006 (FO 2006 N° 50) ave c effet au 1 janvier 2007
 13)
 
 4
@@ -323,18 +342,19 @@ détention
 injustifiée:
 1. Principe
 
-Art. 2416) 1Lorsque le président du Tribunal de district ou l'autorité de recours
+Art. 2417) 1Lorsque le président du Tribunal de district ou l'autorité de recours
 juge la détention injustifiée, l'étranger peut demander une indemnité pour le
 préjudice que lui a causé sa détention.
 2
 
 Le contenu de l'alinéa 1 du présent article ainsi que de l'article 24a doit figurer
 in extenso au pied de la décision.
+
 2. Procédure
 
-Art. 24a17) 1La demande d'indemnité est soumise aux dispositions des
+Art. 24a18) 1La demande d'indemnité est soumise aux dispositions des
 articles 11 et 21, alinéa 1, de la loi sur la responsabilité des collectivités
-publiques et de leurs agents (loi sur la responsabilité), du 26 juin 198918),
+publiques et de leurs agents (loi sur la responsabilité), du 26 juin 198919),
 concernant la procédure et la compétence.
 2
 
@@ -344,7 +364,7 @@ sous peine de péremption.
 3
 
 Les dispositions de la loi sur la procédure et la juridiction administratives
-(LPJA), du 27 juin 197919), concernant l'action de droit administratif sont
+(LPJA), du 27 juin 197920), concernant l'action de droit administratif sont
 applicables pour le surplus.
 
 CHAPITRE 5
@@ -352,7 +372,7 @@ Dispositions finales
 Abrogation
 
 Art. 25 La loi d'introduction de la loi fédérale sur le séjour et l'établissement
-des étrangers, du 25 mars 199120), est abrogée.
+des étrangers, du 25 mars 199121), est abrogée.
 
 Référendum
 
@@ -370,16 +390,16 @@ fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 10 janvier 1997.
 L'entrée en vigueur est immédiate.
 
-16)
+17)
 
 Teneur selon L du 19 mars 2002 (FO 2002 N° 24) et L du 28 juin 2005 (FO 2005 N° 50)
 Introduit par L du 28 juin 2005 (FO 2005 N° 50)
-18)
-RSN 150.10
 19)
-RSN 152.130
+RSN 150.10
 20)
+RSN 152.130
+21)
 RLN XV 449
-17)
+18)
 
 5
