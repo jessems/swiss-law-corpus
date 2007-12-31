@@ -1,192 +1,526 @@
 ---
 jurisdiction: "BE"
 number: "432.271.1"
-title: "Verordnung über die besonderen Klassen und den Spezialunterricht der Volksschule"
+title: "Verordnung über die besonderen Massnahmen in der Volksschule"
 lang: "fr"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/115458/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/115475/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21151"
 format: "pdf"
 ---
 
 432.271.1
-28 mars 1973
+19 septembre 2007
 
 Ordonnance
-régissant les classes spéciales et l'enseignement spécialisé dans les
-classes de la scolarité obligatoire [Teneur du 4. 8. 1993]
+régissant les mesures pédagogiques particulières à l’école enfantine
+et à l’école obligatoire (OMPP)
 Le Conseil-exécutif du canton de Berne,
-vu l'article 20 du décret du 21 septembre 1971 concernant les classes spéciales et l'enseignement
-spécialisé dans des classes de la scolarité obligatoire [RSB 432.271] , [Teneur du 4. 8. 1993]
-sur proposition de la Direction de l'instruction publique,
+vu l’article 17, alinéa 3 de la loi du 19 mars 1992 sur l’école obligatoire (LEO) [RSB 432.210] ainsi que
+l’article 17 de la loi du 23 novembre 1983 sur les jardins d’enfants [RSB 432.11],
+sur proposition de la Direction de l’instruction publique,
 arrête:
-I. Dispositions générales
-Article premier
-La présente ordonnance s'applique aux classes à effectif réduit et à l'enseignement spécialisé tels qu'ils
-sont définis dans le décret concernant les classes spéciales et l'enseignement spécialisé dans des classes
-de la scolarité obligatoire.
+1. Dispositions générales
+Art. 1
+Objet
+1 La présente ordonnance régit les mesures pédagogiques particulières visant à permettre aux élèves de
+
+fréquenter les classes régulières de l’école enfantine et de l’école obligatoire, les procédures d’admission
+et le financement.
+2 La scolarisation et les offres en école spécialisée ainsi que l’éducation précoce spécialisée ne font pas
+
+l’objet de la présente ordonnance.
 Art. 2
-La création des classes citées à l'article premier ainsi que l'introduction de l'enseignement spécialisé
-[Teneur du 4. 8. 1993] comme aussi leur suppression sont soumises à l'assentiment de l'Office de
-l'éducation préscolaire, de l'enseignement primaire et de l'enseignement secondaire [Teneur du 29. 10.
-1997] .
+Mesures pédagogiques particulières
+1 On entend par mesures pédagogiques particulières les mesures compensatoires et les mesures
+
+destinées à favoriser le développement d’aptitudes, ainsi que l’enseignement spécialisé et les classes
+spéciales.
+2 Elles tiennent compte de la situation scolaire, personnelle et familiale ainsi que des possibilités et des
+
+spécificités individuelles de l’élève.
+3 Elles sont adaptées aux besoins de l’élève, tiennent compte de la spécificité des genres, sont définies
+
+dans le temps, sont coordonnées et s’appuient sur différentes formes d’enseignement et d’apprentissage.
+4 Elles font partie de l’offre scolaire de base d’une commune.
+
 Art. 3
-... [Abrogé le 4. 8. 1993]
+Intégration
+1 En règle générale, les élèves qui nécessitent des mesures pédagogiques particulières fréquentent les
+
+classes régulières.
+2 Les élèves qui ne sont pas scolarisés dans une classe régulière fréquentent de manière exclusive ou
+
+partielle une classe spéciale.
 Art. 4
-... [Abrogé le 21. 12. 1994]
+Modèles, concept
+1 Les mesures pédagogiques particulières sont mises en œuvre avec ou sans classes spéciales,
+
+conformément à l’un des modèle indiqués dans l’annexe 1.
+2 Les communes fixent le modèle et le concept dans un acte législatif.
+
+2. Mesures pédagogiques particulières
+2.1 Mesures compensatoires et mesures destinées à favoriser le développement d’aptitudes
 Art. 5
-... [Abrogé le 4. 8. 1993]
-II. Les classes du type A
+1 Les mesures compensatoires et les mesures destinées à favoriser le développement d’aptitudes
+
+encouragent la scolarisation individualisée et différenciée.
+2 On entend par mesures compensatoires et mesures destinées à favoriser le développement d’aptitudes
+
+a
+
+le recours, ordonné ou convenu, à des objectifs d’apprentissage individuels élevés ou revus à la
+baisse,
+
+b
+
+les mesures visant à favoriser l’intégration totale ou partielle de l’élève présentant un handicap
+dans une classe régulière,
+
+c
+
+les mesures destinées aux élèves ayant des problèmes d’intégration linguistique ou culturelle
+(intégration des élèves allophones),
+
+d
+
+les programmes d’introduction dans les classes régulières de la scolarité obligatoire sur deux ans
+destinés aux élèves dont le développement est retardé (programme d’introduction sur deux ans),
+
+e
+
+les mesures de soutien destinées aux élèves ayant des dons extraordinaires (soutien aux élèves
+surdoués),
+
+f
+
+la rythmique en tant que prestation de groupe facultative.
+
+3 La Direction de l’instruction publique règle les détails par voie d’ordonnance.
+4 Les programmes d’introduction dans les classes régulières de la scolarité obligatoire sur deux ans sont
+
+considérés comme une année de scolarité obligatoire.
+2.2 Enseignement spécialisé
 Art. 6
-1 ... [Abrogé le 4. 8. 1993]
-2 Les classes de ce type doivent être tenues au moins sous forme de classes à deux niveaux (inférieur et
+Définition
+1 L’enseignement spécialisé comprend, outre le soutien et la scolarisation des élèves nécessitant un
 
-supérieur), en règle générale toutefois à trois (inférieur, moyen, supérieur).
-3 Là où les conditions locales le permettent, des classes-ateliers peuvent être constituées. Dans ces
+soutien particulier, la prévention de l’apparition de troubles de l’apprentissage, le conseil au corps
+enseignant, aux parents et aux autorités ainsi que les interventions de courte durée.
+2 L’enseignement spécialisé est dispensé en complément de l’enseignement régulier, en coordination
 
-classes, on attachera une importance particulière à l'enseignement pratique par les travaux manuels.
+avec celui-ci et en étroite collaboration entre les membres du corps enseignant.
+3 Il recouvre les domaines suivants:
+
+a
+
+soutien pédagogique ambulatoire,
+
+b
+
+logopédie,
+
+c
+
+psychomotricité.
+
+4 On entend par intervention de courte durée:
+
+a
+
+le soutien à court terme d’élèves et d’enseignants et d’enseignantes qui se trouvent dans une
+situation difficile,
+
+b
+
+la mise en place de séquences d’enseignement permettant d’observer et d’évaluer l’élève en vue
+de déterminer les formes de soutien ultérieures.
+
+5 L’intervention de courte durée est unique et se déroule pendant douze semaines au maximum.
+
 Art. 7
-Pour les classes du type A, y compris les classes-ateliers, la Direction de l'instruction publique fixe un plan
-d'études cadre.
+Mise en œuvre
+En règle générale, l’enseignement spécialisé au sens de l’article 6, alinéa 3 est dispensé pendant le
+temps scolaire au sein de la classe, au sein d’un groupe ou, dans des cas exceptionnels justifiés,
+individuellement.
+2.3 Classes spéciales
 Art. 8
-Les élèves qui, en dépit d'une faiblesse de rendement scolaire, ne peuvent se joindre à aucune classe du
-type A (par exemple à cause d'une distance excessive à parcourir pour se rendre à l'école) suivront
-l'enseignement dans une classe de la scolarité obligatoire [Teneur du 4. 8. 1993] . Ils recevront un
-enseignement aussi adapté que possible à leurs capacités dans la classe normale.
+Formes, organisation et définition des classes spéciales
+1 On entend par classes spéciales
+
+a
+
+les classes de soutien,
+
+b
+
+les classes d’introduction.
+
+2 Elles sont organisées de manière à assurer la coopération et la perméabilité avec les classes régulières.
+3 Une classe spéciale est reconnue comme classe pour l’octroi d’une leçon au maître de classe et pour le
+
+calcul de la compensation des charges si les élèves de cette classe suivent au moins seize leçons
+hebdomadaires en moyenne.
+4 Les élèves qui suivent moins de huit leçons hebdomadaires ne sont pas pris en compte dans le calcul
+
+de la moyenne selon l’alinéa 3.
 Art. 9
-
-... [Abrogé le 4. 8. 1993]
+Classes de soutien
+Les classes de soutien assurent le soutien d’élèves présentant des troubles de l’apprentissage, des
+handicaps ou des troubles du comportement qui ne sont pas scolarisés dans une classe régulière.
 Art. 10
-... [Abrogé le 4. 8. 1993]
-III. Les classes du type B
+Classes d’introduction
+1 Les élèves dont le développement est retardé peuvent être scolarisés dans des classes d’introduction.
+2 L’élève ne peut être scolarisé dans une classe d’introduction que si cela n’entrave pas son intégration
+
+sociale sur le lieu de résidence.
+3 Dans les classes d’introduction, le programme scolaire de la première année est réparti sur deux ans.
+4 La fréquentation d’une classe d’introduction compte pour une année scolaire pour l’accomplissement de
+
+la scolarité obligatoire, pour autant que l’élève ne soit pas placé ensuite dans une classe de soutien.
+3. Procédure d'admission
 Art. 11
-1 Dans toutes les années de la scolarité obligatoire, les classes du type B peuvent comprendre un ou
+Compétence
+1 En accord avec la représentation légale de l’élève, la commission scolaire statue sur
 
-plusieurs niveaux d'enseignement.
-2 L'éducation et l'enseignement dispensés dans ces classes doivent permettre aux enfants de surmonter
+a
 
-leurs difficultés scolaires et de comportement, et tendent à les rendre aptes à réintégrer une classe
-normale. Les élèves nécessitant des soins semblables seront, autant que possible, groupés en une
-classe.
+les objectifs d’apprentissage individuels dans deux disciplines au plus sur proposition du maître
+ou de la maîtresse de classe,
+
+b
+
+les objectifs d’apprentissage individuels dans plus de deux disciplines sur la base du rapport et
+d’une proposition du service psychologique pour enfants et adolescents ou du service de
+pédopsychiatrie.
+
+2 La commission scolaire statue, sur proposition de la direction d’école, sur l’intégration des élèves
+
+allophones et la rythmique (art. 5, al. 2, lit. c et f).
+3 La commission scolaire statue, sur proposition du service psychologique pour enfants et adolescents ou
+
+du service de pédopsychiatrie et sur la base du rapport d’un service d’examen compétent, sur
+a
+
+le programme d’introduction sur deux ans (art. 5, al. 2, lit. d),
+
+b
+
+le soutien aux élèves surdoués (art. 5, al. 2, lit. e),
+
+c
+
+l’admission à l’enseignement spécialisé au sens de l’article 6, alinéa 3,
+
+d
+
+l’admission dans des classes spéciales et le retour en classe régulière.
+
+4 La Direction de l’instruction publique désigne les services d’examen compétents.
+5 L’inspection scolaire statue, sur la base du rapport et d’une proposition du service psychologique pour
+
+enfants et adolescents ou du service de pédopsychiatrie, d’entente avec la commission scolaire
+compétente et avec l’accord de l’Office des personnes âgées et handicapées, sur les mesures
+d’intégration des élèves présentant un handicap au sens de l’article 5, alinéa 2, lettre b.
 Art. 12
-L'enseignement donné dans les classes du type B se fonde en principe sur le plan d'études des écoles
-primaires du canton de Berne.
+Refus de la représentation légale
+En l’absence de l’accord de la représentation légale pour faire évaluer l’élève par le service psychologique
+pour enfants et adolescents, le service de pédopsychiatrie, ou un service d’examen compétent, la
+commission scolaire peut ordonner des mesures pédagogiques particulières sur la base d’un rapport de la
+direction d’école.
+4. Financement
+
 Art. 13
-Les enfants souffrant de carences affectives ou éducatives graves, ou qui présentent d'importants troubles
-du comportement ou du caractère ne peuvent pas être admis dans une classe du type B. Le cas échéant,
-on procédera selon l'article 18 de la loi du 19 mars 1992 sur l'école obligatoire [RSB 432.211] (LEO) [Teneur
-du 4. 8. 1993] .
-IV. Les classes du type C
+Gratuité
+Les mesures pédagogiques particulières sont gratuites pour les élèves.
 Art. 14
-Les classes du type C comprennent un ou plusieurs niveaux d'enseignement. [Teneur du 4. 8. 1993] En
-règle générale, les enfants atteints de mêmes troubles seront rassemblés en une classe.
+Pool de leçons
+1 L’Office de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation assigne aux
+
+communes responsables de la scolarité obligatoire (art. 5, al. 3 LEO [RSB 432.210]) un pool de leçons
+pour financer
+a
+
+le soutien aux élèves surdoués (art. 5, al. 2, lit. e),
+
+b
+
+les autres mesures pédagogiques particulières (art. 5, al. 2, lit. a, c à f [c, d et f] , art. 6 et art. 8).
+
+a
+2 Le pool de leçons est calculé conformément aux formules A et D indiquées à l’annexe 2.
+3 Les tâches définies aux articles 5 à 10, à l’exception de l’article 5, alinéa 2, lettre b, sont accomplies au
+
+moyen du pool de leçons.
+4 L’Office de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation procède tous les trois
+
+ans au réexamen des ressources attribuées ainsi qu’aux ajustements nécessaires.
 Art. 15
-En principe, l'enseignement donné dans les classes du type C se fonde sur le plan d'études de l'école
-obligatoire [Teneur du 4. 8. 1993] du canton de Berne.
-V. Les classes du type D
+Pool de leçons attribué au soutien des élèves surdoués
+1 Sont déterminants pour le calcul du pool de leçons attribué au soutien des élèves surdoués (art. 14, al.
+
+1, lit. a)
+a
+
+les ressources inscrites au budget,
+
+b
+
+le nombre total d’enfants et d’élèves qui fréquentent une école enfantine publique ou un
+établissement public de la scolarité obligatoire.
+
+2 Le pool de leçons est calculé conformément à la formule B indiquée à l’annexe 2.
+
 Art. 16
-1 Les classes du type D pour enfants normalement doués, mais en retard dans leur développement,
+Pool de leçons attribué aux autres mesures pédagogiques particulières
+1 Sont déterminants pour le calcul du pool de leçons attribué aux autres mesures pédagogiques
 
-peuvent être tenues sous forme de classes à un ou deux niveaux.
-2 La fréquentation d'une telle classe durant deux ans compte pour une année scolaire en ce qui concerne
+particulières (art. 14, al. 1, lit. b)
+a
 
-l'accomplissement de la scolarité obligatoire; si le retour dans une classe normale a lieu prématurément, la
-scolarité déjà accomplie dans cette classe est prise en considération pour le calcul du temps d'école.
+les ressources inscrites au budget,
+
+b
+
+le nombre total d’enfants et d’élèves qui fréquentent une école enfantine publique ou un
+établissement public de la scolarité obligatoire,
+
+c
+
+l’indice social reflétant la structure sociale,
+
+d
+
+l’effectif des classes.
+
+2 L’indice social est calculé conformément au modèle à quatre indicateurs décrit dans l’annexe 3.
+3 L’effectif des classes est calculé conformément à la formule C1 indiquée dans l’annexe 2.
+4 Le pool de leçons attribué aux autres mesures pédagogiques particulières est calculé conformément à la
+
+formule C indiquée dans l’annexe 2.
+5 L’Office de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation peut dans des cas
+
+exceptionnels et fondés allouer des leçons supplémentaires.
 Art. 17
-Les élèves en retard dans leur développement et qui, pour des raisons importantes (par exemple distance
-excessive à parcourir pour se rendre à l'école), ne peuvent fréquenter la classe du type D, recevront
-l'enseignement à l'école primaire générale où le programme de la première année sera réparti sur deux
-ans. Au surplus, les dispositions de l'article 16, 2 e alinéa, et de l'article 18 de la présente ordonnance sont
-applicables à ces élèves.
+Utilisation des ressources attribuées
+La Direction de l’instruction publique règle par voie d’ordonnance les détails relatifs à l’utilisation des
+leçons attribuées conformément aux articles 14 à 16.
 Art. 18
-Dans les classes du type D, l'enseignement est donné selon le programme de la première année scolaire
-du plan d'études des écoles primaires du canton de Berne. Le nombre hebdomadaire des leçons prévu au
-plan d'études des écoles primaires doit être atteint au terme de chaque année.
-VI. L'enseignement spécial
+
+Leçons attribuées à l’intégration des élèves présentant un handicap
+1 La répartition des leçons visant à soutenir l’intégration des élèves présentant un handicap (art. 5, al. 2,
+
+lit. b) s’effectue
+a
+
+dans les limites des ressources inscrites au budget,
+
+b
+
+individuellement pour les élèves faisant l’objet d’une mesure.
+
+2 L’Office de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation assume la gestion
+
+centralisée des leçons.
 Art. 19
-
-1 Les élèves qui présentent des troubles ou des handicaps peuvent bénéficier d'un appui pédagogique
-
-ambulatoire. Cet appui revêt la forme d'un enseignement spécialisé qui porte sur une partie des
-apprentissages et est dispensé autant que possible dans le cadre de l'enseignement général. [Teneur du 4.
-8. 1993] Normalement, il sera donné durant le temps réservé à l'enseignement ordinaire, mais en dehors
-de la classe. Si cela n'est pas possible, les élèves seront libérés dans une mesure correspondante de
-l'enseignement ordinaire de telle sorte que le nombre maximal prescrit de leçons hebdomadaires ne soit
-pas dépassé.
-2 Pour autant que l'enseignement spécialisé [Teneur du 4. 8. 1993] le permette, les enfants seront groupés.
-3 L'enseignement spécialisé comprend notamment
-
--
-
-la logopédie et
-la psychomotricité. [Teneur du 4. 8. 1993]
-
+Statistiques
+L’Office de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation recueille annuellement
+les données revêtant une importance pour le pilotage des mesures pédagogiques particulières.
+5. Dispositions transitoires et finales
 Art. 20
-1 La durée de l'enseignement spécialisé comprend une à deux leçons hebdomadaires de 45 minutes. Cet
-
-enseignement peut également être dispensé à raison de séquences plus courtes ou plus longues. [Teneur
-du 4. 8. 1993]
-2 Le temps consacré à l'enseignement spécialisé [Teneur du 4. 8. 1993] sera consigné dans un registre de
-
-contrôle.
+Mise en œuvre dans les communes
+Les communes mettent en œuvre les dispositions de la présente ordonnance et proposent les prestations
+définies aux articles 5, 6 et 8 jusqu’au 1er août 2011 au plus tard.
 Art. 21
-L'autorité compétente pour proposer un enseignement spécialisé [Teneur du 4. 8. 1993] décide de la durée
-et de la fin de cet enseignement.
-VII. Admission et transfert
+Leçons disponibles jusqu’au 31 juillet 2009 pour les autres mesures pédagogiques particulières
+1 Le nombre maximal de leçons qui est à disposition des communes jusqu’au 31 juillet 2009 pour les
+
+autres mesures pédagogiques particulières (art. 14, al. 1, lit. b) est calculé selon l’ancien droit. L’alinéa 2
+est réservé.
+2 L’Office de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation peut, dès l’entrée en
+
+vigueur de la présente ordonnance, allouer aux communes qui mettent en place des formes de
+scolarisation à orientation intégrative lors de projets de développement scolaires ou pédagogiques une
+augmentation du pool de leçons attribué jusqu’à concurrence de la valeur de référence au sens de l’article
+23, lettre a.
 Art. 22
-1 Le corps enseignant est tenu d'annoncer, pour examen, à l'autorité compétente (service psychologique
+Réduction du nombre de leçons disponibles jusqu’ici pour les autres mesures pédagogiques particulières
+Les communes dont le nombre de leçons attribué aux autres mesures pédagogiques particulières (art. 14,
+al. 1, lit. b) dépasse la valeur de référence au sens de l’article 16 doivent le réduire
+a
 
-pour enfants, service psychiatrique scolaire, médecin scolaire) les élèves qui, par leur comportement ou la
-faiblesse de leur rendement scolaire, se font remarquer de manière telle qu'un examen psychologique ou
-médical paraît indiqué. [Teneur du 4. 8. 1993]
-2 Avant d'annoncer l'enfant, le maître aura soin de requérir l'accord des parents ou du représentant légal
+à 122 pour cent au maximum de la valeur de référence au sens de l’article 16 jusqu’au 1er août
+2009,
 
-de l'enfant en vue de l'examen. Si l'accord ne peut être obtenu, le maître porte le cas devant la
-commission d'école.
-3 Les détenteurs de l'autorité parentale [Teneur du 4. 8. 1993] peuvent demander de leur propre initiative un
+b
 
-examen gratuit de leur enfant par une des autorités citées au premier alinéa.
+à 110 pour cent au maximum de la valeur de référence au sens de l’article 16 jusqu’au 1er août
+2012,
+
+c
+
+à la valeur de référence au sens de l’article 16 jusqu’au 1er août 2015.
+
 Art. 23
-Les heures d'école manquées en raison de l'examen prévu à l'article 22 comptent comme temps
-d'enseignement.
+Augmentation du nombre de leçons disponibles jusqu’ici pour les autres mesures pédagogiques
+particulières
+Les communes dont le nombre de leçons attribué aux autres mesures pédagogiques particulières (art. 14,
+al. 1, lit. b) est inférieur à la valeur de référence au sens de l’article 16 peuvent l’augmenter
+a
+
+à 92 pour cent au maximum de la valeur de référence au sens de l’article 16 jusqu’au 1er août
+2009,
+
+b
+
+à 95 pour cent au maximum de la valeur de référence au sens de l’article 16 jusqu’au 1er août
+2012,
+
+c
+
+à la valeur de référence au sens de l’article 16 jusqu’au 1er août 2015.
+
 Art. 24
-1 Les propositions des autorités chargées des examens ont en principe force obligatoire pour les
+Elèves des classes spéciales
+1 Les élèves peuvent suivre jusqu’au 31 juillet 2009 au plus tard
 
-commissions scolaires [Teneur du 4. 8. 1993] .
-2 Les rapports mentionneront la prise de position des parents relative à la proposition.
+a
 
-Art. 25 [Teneur du 4. 8. 1993]
-La procédure de transfert dans une classe spéciale ou d'admission dans l'enseignement spécialisé ainsi
-que le réexamen du placement et le passage d'une classe spéciale à l'école primaire générale se fondent
-sur les dispositions des articles 5 à 8 du décret concernant les classes spéciales et l'enseignement
-spécialisé dans des classes de la scolarité obligatoire [RSB 432.271] .
-VIII. Rétribution
+l’enseignement d’une classe spéciale au sens du décret du 21 septembre 1971 régissant les
+classes spéciales et l'enseignement spécialisé dans des classes de la scolarité obligatoire,
+
+b
+
+l’enseignement spécialisé dans le domaine «Legasthenie» (partie germanophone du canton) au
+sens de l’ordonnance du 28 mars 1973 régissant les classes spéciales et l’enseignement
+spécialisé dans les classes de la scolarité obligatoire.
+
+2 La commission scolaire statue en temps utile sur la scolarisation de ces élèves à partir du 1er août 2009.
+
+Art. 25
+Modification d'un acte législatif
+L’ordonnance du 28 mars 2007 sur le statut du corps enseignant (OSE) [RSB 430.251.0] est modifiée
+comme suit:
 Art. 26
-... [Abrogé le 4. 8. 1993]
-IX. Dispositions finales
-
+Abrogation d’un acte législatif
+L’ordonnance du 28 mars 1973 régissant les classes spéciales et l’enseignement spécialisé dans les
+classes de la scolarité obligatoire (RSB 432.271.1) est abrogée.
 Art. 27
-Le cas échéant, la Direction de l'instruction publique édicte des instructions concernant en particulier
--
-
-l'application des plans d'études (art. 7, 12, 15 et 18);
-l'enseignement spécialisé [Teneur du 4. 8. 1993] (art. 2, 19 et 20);
-la procédure d'admission et de transfert (art. 22 et 25);
-les traitements d'après l'article 15, 3 e alinéa, du décret concernant les classes spéciales de
-l'école primaire [RSB 432.271] .
-
-Art. 28
-La présente ordonnance entre en vigueur [1. 4. 1973] en même temps que le décret du 21 septembre 1971
-concernant les classes spéciales de l'école primaire. La prescription selon chiffre IV «Bulletin spécial» de
-l'ordonnance du 28 septembre 1965 concernant les livrets scolaires [Abrogé par O du 4. 8. 1993 sur l'école
-obligatoire; RSB 432.211.1] est abrogée.
-Berne, 28 mars 1973
+Entrée en vigueur
+La présente ordonnance entre en vigueur le 1er janvier 2008.
+Berne, le 19 septembre 2007
 Au nom du Conseil-exécutif,
-le président: Kohler
-le chancelier: Josi
+le président: Gasche
+le chancelier: Nuspliger
+Annexe 1
+(relative à l’art. 4)
+1. Modèles relatifs à la mise en œuvre des mesures particulières selon le groupe cible
+
+2. Mise en œuvre des mesures particulières dans le cadre d’un syndicat de communes ou d’une
+convention de coopération intercommunale
+Lors de la mise en œuvre intercommunale des mesures particulières, un concept général définit, en
+plus des aspects susmentionnés,
+a
+
+les communes partenaires
+
+b
+
+les organes et leurs compétences
+
+c
+
+les questions d’écolage
+
+Lors de la mise en œuvre intercommunale de mesures particulières, il convient de ne scolariser les
+élèves dont le développement est retardé dans une classe d’introduction centralisée que si cela
+n’entrave pas leur intégration sociale sur le lieu de résidence.
+CSp: classe spéciale (CdS = classe de soutien, Cdl = classe d'introduction), OAI: objectifs
+d’apprentissage individuels, SPE: Service psychologique pour enfants et adolescents, SPP: Service de
+pédopsychiatrie
+Annexe 2
+(relative aux art. 14 à 18)
+Calcul du pool de leçons
+A Pool de leçons
+L = LS + LA
+L
+
+=
+pool de leçons (total des leçons attribuées)
+
+LS =
+pool de leçons, exprimé en leçons hebdomadaires par commune [La commune est définie ici
+comme collectivité responsable de la scolarité obligatoire (art. 5, al. 3 LEO).], attribué au soutien des
+élèves surdoués (art. 5, al. 2, lit. e)
+LA =
+pool de leçons, exprimé en leçons hebdomadaires par commune [La commune est définie ici
+comme collectivité responsable de la scolarité obligatoire (art. 5, al. 3 LEO).], attribué aux autres
+mesures pédagogiques particulières, à l’exception de l’intégration des élèves présentant un
+handicap (art. 5, al. 2, lit. b)
+B Pool de leçons attribué aux mesures de soutien destinées aux élèves surdoués
+LS = Q • (ECo/ECa)
+Q
+
+=
+quotient des ressources affectées au soutien des élèves surdoués divisé par le coût moyen par
+leçon (égal au nombre total des leçons à disposition)
+
+ECo =
+effectif des élèves (école enfantine incluse) de la commune [La commune est définie ici comme
+collectivité responsable de la scolarité obligatoire (art. 5, al. 3 LEO).]
+
+ECa =
+effectif des élèves (école enfantine incluse) du canton de Berne
+C Pool de leçons attribué aux autres mesures
+LA = B • ECo/100 • S • M
+B
+
+=
+valeur de base (nombre de leçons variant en fonction des ressources disponibles)
+
+ECo =
+effectif des élèves (école enfantine incluse) de la commune [La commune est définie ici comme
+collectivité responsable de la scolarité obligatoire (art. 5, al. 3 LEO).]
+
+S
+
+=
+indice social (modèle à 4 indicateurs selon l’annexe 3, étant entendu que 1 ≤ S ≤ 1,7)
+
+M
+
+=
+effectif moyen des classes
+
+C1 Effectif moyen des classes
+M = 1 - (MCa - MCo) • 0.03
+Augmentation ou diminution du pool de leçons attribué aux autres mesures pédagogiques particulières
+(LA) de 3% par écart entier de l’effectif moyen des classes de la commune [La commune est définie ici
+comme collectivité responsable de la scolarité obligatoire (art. 5, al. 3 LEO).] par rapport à l’effectif moyen des
+classes du canton.
+MCa =
+effectif moyen des classes dans le canton
+MCo =
+effectif moyen des classes dans la commune [La commune est définie ici comme collectivité
+responsable de la scolarité obligatoire (art. 5, al. 3 LEO).], étant entendu que MCo ≥ 15
+D Formule finale
+Le pool de leçons est calculé à partir des formules précédentes conformément à la formule finale suivante:
+L = (Q • ECo/ECa) + [B • ECo /100 - S • {1 - (MCa - MCo) • 0.03}]
+Annexe 3
+(relative à l’art. 16, al. 2)
+
+Indice social
+Pour les communes-sièges d’écoles, l’indice social est calculé au moyen des quatre facteurs suivants:
+1. pourcentage des élèves étrangers
+(Source: statistiques scolaires cantonales, enquête annuelle)
+2. pourcentage des chômeurs (>15 ans)
+(Source: beco)
+3. pourcentage des immeubles à faible occupation
+(Source: Office fédéral de la statistique)
+4. sédentarité (pourcentage des habitants ayant le même domicile depuis plus de 5 ans)
+(Source: Office fédéral de la statistique)
+L’indice social oscille dans une fourchette allant de 1 à 1,70.
+L’indice social est calculé tous les trois ans et publié électroniquement.
 Appendice
-28. 3. 1973 O BL 1973/138; en vigueur dès le 1. 4. 1973
-Modifications
-4. 8. 1993 O BL 1993/533; O sur l'école obligatoire (art. 29); en vigueur dès le 1. 8. 1994
-21. 12. 1994 O ROB 95-18 (art. 74); O sur le statut du personnel enseignant; en vigueur dès le 1. 8. 1995
-29. 10. 1997 O ROB 97-99; en vigueur dès le 1. 1. 1998
+19.9.2007 O
+ROB 07–99; en vigueur dès le 1. 1. 2008
