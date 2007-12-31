@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1371_1371_1371"
 title: "Verordnung vom 12. April 1995 über den Risikoausgleich in der Krankenversicherung (VORA)"
 short: "VORA"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1371_1371_1371/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1371_1371_1371-20070101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1371_1371_1371/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1371_1371_1371-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in der Krankenversicherung
 832.112.1
 
 (VORA)1
-vom 12. April 1995 (Stand am 5. Dezember 2006)
+vom 12. April 1995 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 18 und 105 des Bundesgesetzes vom 18. März 1994
@@ -504,59 +504,38 @@ Schlussbestimmungen
 1 Die Verordnung IX vom 31. August 199229 über die Krankenversicherung betref-
 
 fend den Risikoausgleich unter den Krankenkassen (Verordnung IX) wird aufgehoben.
-2 Die Risikoausgleiche 1994 und 1995 werden nach bisherigem Recht durchgeführt.
-
-Wird die Durchführung dieser Risikoausgleiche vom Konkordat der Schweizerischen Krankenversicherer an die gemeinsame Einrichtung übertragen, ist Artikel 15
-dieser Verordnung auch auf die Risikoausgleiche nach bisherigem Recht anwendbar,
-sofern nicht bereits eine Verfügung des BAG eröffnet worden ist.
-3 Für die Kalenderjahre 1995 und 1996 liefern die Versicherer ihre Daten an die für
-
-die Durchführung des Risikoausgleichs zuständige Stelle sowohl nach den Artikeln 3 und 12 der Verordnung IX als auch nach den Artikeln 2 und 10 dieser Verordnung.
+2 und 3...30
 4 Diese Verordnung tritt am 1. Januar 1996 in Kraft und gilt bis zum 31. Dezember
 
 2005.
 5 Die Geltungsdauer dieser Verordnung wird um 5 Jahre ab Ablauf der Frist nach
 
-Absatz 4 verlängert.30
+Absatz 4 verlängert.31
 
-Schlussbestimmung der Änderung vom 15. Juni 199831
-Der Risikoausgleich 1997 und der Risikoausgleich 1998 werden nach bisherigem
-Recht durchgeführt.
+Schlussbestimmung der Änderung vom 15. Juni 199832
+Schlussbestimmung der Änderung vom 3. Dezember 200433
+Schlussbestimmung der Änderung vom 9. November 200534
+Diese Änderung gilt für den definitiven Risikoausgleich ab dem Jahre 2004.
 
 28
 29
 30
 31
+32
+33
+34
 
 8
 
 Fassung gemäss Ziff. I der V vom 9. Nov. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 5643).
 [AS 1992 1738, 1993 2013]
+Aufgehoben durch Ziff. IV 52 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 Eingefügt durch Ziff. I der V vom 9. Nov. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 5643).
-AS 1998 1841
-
-Risikoausgleich in der Krankenversicherung
-
-832.112.1
-
-Schlussbestimmung der Änderung vom 3. Dezember 200432
-Artikel 6 Absatz 4 gilt nicht für die Akontozahlung des provisorischen Risikoausgleichs für das Jahr 2005.
-
-Schlussbestimmung der Änderung vom 9. November 200533
-Diese Änderung gilt für den definitiven Risikoausgleich ab dem Jahre 2004.
-
-32
-33
-
-AS 2004 5079
+AS 1998 1841. Aufgehoben durch Ziff. IV 52 der V vom 22. Aug. 2007 zur formellen
+Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+AS 2004 5079. Aufgehoben durch Ziff. IV 52 der V vom 22. Aug. 2007 zur formellen
+Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 AS 2005 5643
-
-9
-
-832.112.1
-
-10
-
-Krankenversicherung
