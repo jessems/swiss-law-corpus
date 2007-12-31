@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "822.10"
 title: "Loi sur les allocations familiales"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/58578/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/58579/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11078"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur les allocations familiales (LAF)1)
 
 Etat au
 er
-1 janvier 2007
+1 janvier 2008
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition de la commission législative, du 20 septembre 1996,
@@ -71,6 +71,7 @@ L'administration de chaque caisse doit être séparée de celle des organisation
 professionnelles ou interprofessionnelles; elle est assumée par un organisme
 paritaire comprenant un nombre égal d'employeurs et d'employés.
 1)
+
 2)
 3)
 
@@ -157,6 +158,7 @@ approbation.
 4)
 5)
 6)
+
 7)
 
 2
@@ -387,6 +389,9 @@ Sortes
 d'allocations
 
 Art. 26 Les allocations familiales comprennent:
+a) les allocations pour enfant;
+b) les allocations de formation professionnelle;
+c) les allocations de naissance.
 
 Droit aux
 allocations
@@ -400,10 +405,6 @@ b) exceptions
 Art. 28 1Le droit aux allocations familiales est maintenu lorsque l'ayant droit
 est empêché de travailler sans sa faute, notamment en cas d'accident,
 maladie, chômage, service militaire.
-
-a) les allocations pour enfant;
-b) les allocations de formation professionnelle;
-c) les allocations de naissance.
 
 5
 
@@ -607,9 +608,8 @@ allocations familiales dans l'agriculture.
 
 Voies de droit
 
-Art. 46 1Les décisions des caisses peuvent faire l'objet d'un recours, dans les
-vingt jours auprès des commissions d'arbitrage qu'elles ont la faculté
-d'instituer.
+Art. 4626) 1Les décisions des caisses peuvent faire l'objet d'un recours auprès
+des commissions d'arbitrage qu'elles ont la faculté d'instituer.
 2
 
 Les décisions des caisses qui n'ont pas institué de commission d'arbitrage et
@@ -636,15 +636,18 @@ CHAPITRE 2
 Dispositions pénales
 En général
 
-Art. 4826) Celui qui contrevient à la présente loi ou à ses dispositions
+Art. 4827) Celui qui contrevient à la présente loi ou à ses dispositions
 d'exécution, notamment:
 a) celui qui, assujetti à la présente loi, ne s'affilie pas à une caisse de
 compensation;
 b) celui qui élude ou tente d'éluder de payer ses contributions;
+
 26)
+27)
 
 8
 
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
 Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
 
 822.10
@@ -664,7 +667,7 @@ CHAPITRE 3
 Dispositions finales
 Abrogation
 
-Art. 50 La loi sur les allocations familiales, du 25 juin 198627), est abrogée.
+Art. 50 La loi sur les allocations familiales, du 25 juin 198628), est abrogée.
 
 Référendum
 
@@ -681,7 +684,7 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 21 mai 1997.
 L'entrée en vigueur est fixée au 1er janvier 1998.
 
-27)
+28)
 
 RLN XII 25
 
