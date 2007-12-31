@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "321.130"
 title: "Kantonale Verordnung über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/119777/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/119786/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21704"
 format: "pdf"
 ---
@@ -17,9 +17,9 @@ Kantonale Verordnung
 Identifizierung von unbekannten oder vermissten Personen
 (Kantonale DNA-Profil-Verordnung)
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 88 Absatz 3 der Kantonsverfassung und Artikel 20 des Bundesgesetzes vom 20. Juni
-2003 über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten
-oder vermissten Personen (DNA-Profil-Gesetz [SR 363]),
+gestützt auf Artikel 88 Absatz 3 der Kantonsverfassung [BSG 101.1] und Artikel 20 des Bundesgesetzes
+vom 20. Juni 2003 über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von
+unbekannten oder vermissten Personen (DNA-Profil-Gesetz [SR 363]),
 auf Antrag der Justiz-, Gemeinde- und Kirchendirektion,
 beschliesst:
 
@@ -35,8 +35,8 @@ gemäss Artikel 6 DNA-Profil-Gesetz können auch ausserhalb eines Strafverfahren
 angeordnet werden.
 Art. 3
 Anfechtung der Probenahme
-Die Anordnung einer Probenahme durch die Polizei kann bei der Untersuchungsbehörde angefochten
-werden (Art. 7 Abs. 2 DNA-Profil-Gesetz).
+Die Anordnung einer Probenahme durch die Kantonspolizei [Fassung vom 17. 10. 2007] kann bei der
+Untersuchungsbehörde angefochten werden (Art. 7 Abs. 2 DNA-Profil-Gesetz).
 Art. 4
 Durchführung von Massenuntersuchungen
 Die Durchführung einer Massenuntersuchung gemäss Artikel 7 Absatz 3 Buchstabe a DNA-Profil-Gesetz
@@ -54,12 +54,13 @@ Die vorgängig befasste Behörde orientiert die Behörde, die sich mit derselben
 Art. 7
 
 Meldung von Löschungsereignissen
-1 Polizei, Untersuchungsbehörden, Gerichte und die für den Straf- und Massnahmenvollzug zuständigen
+1 Kantonspolizei [Fassung vom 17. 10. 2007] , Untersuchungsbehörden, Gerichte und die für den Straf- und
 
-Behörden melden nach Artikel 12 DNA-Profil-Verordnung der Koordinationsstelle Strafregister des Amtes
-für Betriebswirtschaft und Aufsicht das Eintreten der gesetzlichen Voraussetzungen für die Löschung von
-Profilen nach Artikel 16 bis 19 DNA-Profil-Gesetz. Sie stellen sicher, dass die Meldungen innert 20 Tagen
-nach Eintritt der gesetzlichen Voraussetzungen erfolgen.
+Massnahmenvollzug zuständigen Behörden melden nach Artikel 12 DNA-Profil-Verordnung der
+Koordinationsstelle Strafregister des Amtes für Betriebswirtschaft und Aufsicht das Eintreten der
+gesetzlichen Voraussetzungen für die Löschung von Profilen nach Artikel 16 bis 19 DNA-Profil-Gesetz. Sie
+stellen sicher, dass die Meldungen innert 20 Tagen nach Eintritt der gesetzlichen Voraussetzungen
+erfolgen.
 2 Verantwortlich für die Meldung ist die Behörde, die als Letzte mit der Sache befasst war. Diese Behörde
 
 holt auch die nach Artikel 15 DNA-Profil-Verordnung allenfalls notwendige richterliche Zustimmung ein.
@@ -95,3 +96,6 @@ Der Staatsschreiber: Nuspliger
 Anhang
 29.6.2005 V
 BAG 05–67, in Kraft am 1. 9. 2005
+Änderungen
+17.10.2007 V
+Polizeiverordnung, BAG 07–107 (Art. 17), in Kraft am 1. 1. 2008
