@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "640.100"
 title: "Legge tributaria"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/99392/it"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/99396/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19443"
 format: "pdf"
 ---
@@ -530,9 +530,9 @@ i premi e i contributi versati per le indennità per la perdita di guadagno, per
 disoccupazione e per l’assicurazione obbligatoria contro gli infortuni;
 g) i versamenti, premi e contributi per assicurazioni sulla vita, contro le malattie e, in quanto non compresi
 sotto la lettera f), contro gli infortuni, nonché gli interessi dei capitali a risparmio del contribuente e delle
-persone al cui sostentamento egli provvede, ﬁno a concorrenza di una somma globale di 10’000.-franchi per i coniugi che vivono in comunione domestica e di 5’000.-- franchi per gli altri contribuenti.
+persone al cui sostentamento egli provvede, ﬁno a concorrenza di una somma globale di 10’100.-franchi per i coniugi che vivono in comunione domestica e di 5’100.-- franchi per gli altri contribuenti.
 Per i contribuenti che non versano contributi alle istituzioni di previdenza professionale e a forme
-riconosciute della previdenza individuale vincolata queste somme sono aumentate di 4’100.-- franchi
+riconosciute della previdenza individuale vincolata queste somme sono aumentate di 4’200.-- franchi
 per i coniugi che vivono in comunione domestica e di 2’100.-- franchi per gli altri contribuenti;35)
 h) le prestazioni volontarie in contanti e in altri beni a persone giuridiche con sede in Svizzera che sono
 
@@ -549,8 +549,7 @@ l)
 le spese per disabilità del contribuente o delle persone disabili ai sensi della legge del 13 dicembre
 2002 sui disabili al cui sostentamento egli provvede, quando tali spese sono sopportate dal
 contribuente medesimo.38)
-2
-Se i coniugi vivono in comunione domestica, sono dedotti 7’400.-- franchi dal reddito lavorativo che uno dei
+2Se i coniugi vivono in comunione domestica, sono dedotti 7’500.-- franchi dal reddito lavorativo che uno dei
 coniugi consegue indipendentemente dalla professione, dal commercio o dall’impresa dell’altro; una
 deduzione analoga è concessa quando uno dei coniugi collabora in modo determinante alla professione, al
 commercio o all’impresa dell’altro.39)
@@ -572,17 +571,17 @@ Art. 3440)
 Sono dedotti dal reddito netto:
 a)
 per ogni ﬁglio minorenne, a tirocinio o agli studi ﬁno al 25.mo anno di età, al cui sostentamento il
-contribuente provvede, 10’800.-- franchi;
+contribuente provvede, 10’900.-- franchi;
 b)
-per ogni persona residente in Svizzera, totalmente o parzialmente incapace di esercitare un'attività
+per ogni persona residente in Svizzera, totalmente o parzialmente incapace di esercitare un’attività
 lucrativa al cui sostentamento il contribuente provvede, comprovatamente, per un importo di almeno
-5’600.-- franchi, una deduzione per sostentamento da 5’600.-- a 10’800.-- franchi al massimo; questa
+5’600.-- franchi, una deduzione per sostentamento da 5’600.-- a 10’900.-- franchi al massimo; questa
 deduzione non è ammessa per il coniuge e per i ﬁgli per i quali è già accordata la deduzione giusta la
 lettera a);
 c)
 per ogni ﬁglio ﬁno al 25.mo anno di età, al cui sostentamento il contribuente provvede e che, senza
 beneﬁciare di assegni o borse di studio, frequenta una scuola o corsi di formazione, oltre al periodo
-dell’obbligo, un massimo di 13'000.-- franchi secondo le modalità e nei limiti ﬁssati dal Consiglio di
+dell’obbligo, un massimo di 13’200.-- franchi secondo le modalità e nei limiti ﬁssati dal Consiglio di
 Stato tenuto conto dei costi supplementari sopportati.41)
 2
 Dal reddito, al netto delle deduzioni di cui al capoverso 1 e tenuto conto dei redditi che sottostanno ad altre
@@ -632,96 +631,96 @@ da fr.
 da fr.
 2
 
-11 600
-16 000
-19 200
-23 900
-27 700
-36 600
-48 200
-53 300
-66 900
-83 800
-104 400
-208 700
-348 800
+11’700
+16’200
+19’400
+24’200
+28’000
+37’000
+48’800
+53’900
+67’700
+84’800
+105’600
+211’100
+352’800
 
 a fr.
-11 500
+11’600
 a fr.
-15 900
+16’100
 a fr.
-19 100
+19’300
 a fr.
-23 800
+24’100
 a fr.
-27 600
+27’900
 a fr.
-36 500
+36’900
 a fr.
-48 100
+48’700
 a fr.
-53 200
+53’800
 a fr.
-66 800
+67’600
 a fr.
-83 700
+84’700
 a fr.
-104 300
+105’500
 a fr.
-208 600
+211’000
 a fr.
-348 700
+352’700
 in avanti
 
-Aliquote di
-Imposta dovuta
+Aliquote di Imposta dovuta
 ogni
 per il reddito
-categoria % massimo di ogni
+categoria massimo di ogni
+%
 categoria Fr.
-0.170
+0.168
 19.60
 5.321
-253.70
+259.05
 6.050
-447.30
+452.65
 3.990
-634.85
+644.15
 7.626
-924.65
+933.95
 9.621
-1 780.90
+1’799.85
 10.553
-3 005.05
+3’045.10
 11.174
-3 574.90
+3’614.95
 12.000
-5 206.90
+5’270.95
 11.794
-7 200.10
+7’287.70
 12.681
-9 812.40
+9’925.35
 13.302
-23 686.40
+23’958.95
 14.278
-43 689.90
+44’190.90
 15.076
 
 Aliquota
 effettiva del
 massimo di
 categoria %
-0.170
-1.595
-2.341
-2.667
-3.350
-4.879
-6.247
+0.168
+1.609
+2.345
+2.672
+3.347
+4.877
+6.252
 6.719
-7.794
-8.602
+7.797
+8.604
 9.407
 11.354
 12.529
@@ -751,114 +750,113 @@ da fr.
 da fr.
 3
 
-18 800
-22 700
-25 900
-30 500
-38 900
-43 900
-55 600
-73 200
-82 900
-112 400
-129 200
-167 900
-208 700
-278 400
-697 600
+19’000
+23’000
+26’200
+30’800
+39’300
+44’400
+56’200
+74’000
+83’800
+113’700
+130’700
+169’800
+211’100
+281’600
+705’600
 
 a fr.
+18’900
 a fr.
+22’900
 a fr.
+26’100
 a fr.
+30’700
 a fr.
+39’200
 a fr.
+44’300
 a fr.
+56’100
 a fr.
+73’900
 a fr.
+83’700
 a fr.
+113’600
 a fr.
+130’600
 a fr.
+169’700
 a fr.
+211’000
 a fr.
+281’500
 a fr.
+705’500
 in avanti
 
-18 700
-22 600
-25 800
-30 400
-38 800
-43 800
-55 500
-73 100
-82 800
-112 300
-129 100
-167 800
-208 600
-278 300
-697 500
-
-Aliquote di
-Imposta dovuta
+Aliquote di Imposta dovuta
 ogni
 per il reddito
-categoria % massimo di ogni
+categoria massimo di ogni
+%
 categoria Fr.
-0.154
+0.153
 28.95
 3.990
-184.55
+188.55
 4.434
-326.45
+330.45
 2.660
-448.80
+452.80
 3.990
-783.95
+791.95
 6.651
-1 116.50
+1’131.15
 7.981
-2 050.30
+2’072.90
 10.287
-3 860.80
+3’904.00
 11.262
-4 953.20
+5’007.70
 12.859
-8 746.60
+8’852.55
 12.238
-10 802.60
+10’933.00
 13.125
-15 882.00
+16’064.90
 14.011
-21 598.50
+21’851.45
 14.544
-31 735.65
+32’104.95
 14.898
-94 188.05
+95’272.45
 15.076
 
 Aliquota
 effettiva del
 massimo di
 categoria %
-0.154
-0.816
-1.265
-1.476
+0.153
+0.823
+1.266
+1.474
 2.020
-2.549
-3.694
-5.281
+2.553
+3.695
+5.282
 5.982
-7.788
-8.367
-9.464
-10.354
-11.403
-13.503
+7.792
+8.371
+9.466
+10.356
+11.404
+13.504
 
-I redditi inferiori a 11’500.-- franchi, per i contribuenti di cui alle categorie del capoverso 1, e a 18’700.-franchi, per i contribuenti di cui alle categorie del capoverso 2, sono esenti da imposta.
+I redditi inferiori a 11’600.-- franchi, per i contribuenti di cui alle categorie del capoverso 1, e a 18’900.-franchi, per i contribuenti di cui alle categorie del capoverso 2, sono esenti da imposta.
 Le frazioni di reddito inferiori a 100.-- franchi non sono computate.
 4
 Per l’applicazione delle aliquote dei capoversi 1 e 2 fa stato la situazione personale alla ﬁne del periodo
@@ -1017,9 +1015,8 @@ a fr.
 
 Aliquote di Imposta dovuta Aliquota
 ogni
-per il reddito
-effettiva del
-categoria massimo di
+per la sostanza effettiva del
+categoria massima di
 massimo di
 ‰
 ogni categoria categoria ‰
@@ -3277,11 +3274,10 @@ Cantone deve limitare il proprio diritto di imporre.140)
 2La revisione è esclusa se l’istante, ove avesse usato la diligenza che da lui poteva essere ragionevolmente
 pretesa, avrebbe potuto far valere già nel corso della procedura ordinaria il motivo di revisione invocato.
 Termine
-Art. 233141)
-La domanda di revisione deve essere presentata entro novanta giorni dalla scoperta del
-motivo di revisione per i casi previsti dalle lettere a), b) e c) del capoverso 1 dell’articolo 232 e entro trenta
-giorni per il caso della lettera d) del medesimo articolo, ma al più tardi entro dieci anni dalla notiﬁca della
-decisione o della sentenza
+Art. 233141) La domanda di revisione deve essere presentata entro novanta giorni dalla scoperta del motivo
+di revisione per i casi previsti dalle lettere a), b) e c) del capoverso 1 dell’articolo 232 e entro trenta giorni
+per il caso della lettera d) del medesimo articolo, ma al più tardi entro dieci anni dalla notifica della decisione
+o della sentenza
 Procedura e decisione
 Art. 234 1La revisione compete all’autorità che ha emanato la decisione o sentenza.
 2Se esiste un motivo di revisione, l’autorità annulla la decisione o la sentenza precedente e decide di nuovo.
@@ -4124,38 +4120,49 @@ a) del 0,5 per mille per immobili appartenenti a associazioni, fondazioni e altr
 b) del 1 per mille per immobili appartenenti a società di capitali, società cooperative di cui all’articolo 59
 capoverso 1 lettera a) e a fondi di investimento;
 c) del 1,5 per mille per immobili appartenenti a persone giuridiche aventi sede all’estero.
+2bis
+Per i periodi ﬁscali dal 2008 al 2011 compreso, ai ﬁni delle aliquote dell’imposta immobiliare cantonale
+delle persone giuridiche previste dall’art. 98 si applicano i supplementi d’imposta di cui al cpv. 2.167)
 3
-I supplementi d’imposta di cui ai capoversi 1 e 2 sono ridotti del 50 per cento nel caso di autofinanziamento
-a consuntivo superiore a zero, dopo il calcolo dell’imposta senza considerare il supplemento. Essi
-decadono interamente se il conto d’esercizio chiude in pareggio a consuntivo dopo il calcolo dell’imposta
-senza considerare il supplemento. Le imposte nel frattempo eventualmente pagate sono, nella stessa
-misura, restituite al contribuente. La restituzione avviene senza interessi.
+I supplementi d’imposta di cui ai cpv. 1 e 2 sono ridotti del 50% nel caso di autoﬁnanziamento a consuntivo
+superiore a zero, dopo il calcolo dell’imposta senza considerare il supplemento. I supplementi di cui ai cpv.
+bis
+1, 2 e 2 decadono interamente se il conto d’esercizio a consuntivo, dopo il calcolo dell’imposta senza
+considerare il supplemento, chiude in pareggio o con risultato positivo. Le imposte nel frattempo
+eventualmente pagate sono, nella stessa misura, restituite al contribuente. La restituzione avviene senza
+interessi.168)
 4
 Il riversamento ai comuni previsto dall’articolo 99 non si applica ai supplementi d’imposta di cui al presente
 articolo.
 5
 Ai ﬁni dell’applicazione del capoverso 3, sono determinanti l’autoﬁnanziamento ed il risultato del conto
 d’esercizio dopo il calcolo dell’imposta senza considerare il supplemento, dedotto il valore nominale della
-quota parte cantonale sui proventi della vendita degli attivi liberi della Banca Nazionale Svizzera.167)
+quota parte cantonale sui proventi della vendita degli attivi liberi della Banca Nazionale Svizzera.169)
 Partecipazione dei comuni alle imposte;
 decadenza transitoria
 1
-Art. 314d168)
+Art. 314d170)
 In deroga all’articolo 99 cpv. 1, non si fa luogo al riversamento ai comuni per le imposte
 immobiliari a partire dal periodo fiscale 2006 compreso.
 2
 In deroga all’articolo 140 non si fa luogo al riparto d’imposta ai comuni per le imposte sugli utili immobiliari
 relative ai trasferimenti di proprietà iscritti a registro fondiario, rispettivamente alle contrattazioni concluse a
 partire dall’anno 2006 compreso.
+2bis
+La deroga di cui al cpv. 2, è applicata anche alle imposte sugli utili immobiliari relative ai trasferimenti di
+proprietà iscritti a registro fondiario, rispettivamente alle contrattazioni concluse negli anni dal 2008 al 2011
+compresi.171)
 3
 In deroga all’articolo 168, non è riconosciuta la partecipazione ai comuni per le imposte di successione
 relative alle successioni apertesi a partire dall’anno 2006 compreso.
 4
-Le disposizioni dei tre precedenti capoversi hanno eﬀetto ﬁno all’entrata in vigore di misure di revisione dei
-compiti e dei flussi finanziari tra Cantone e comuni.
+Le disposizioni dei cpv. 1, 2 e 3 hanno eﬀetto ﬁno all’entrata in vigore di misure di revisione dei compiti e
+dei flussi finanziari tra Cantone e comuni.172)
 5
-Il Consiglio di Stato stabilisce la data di decadenza della presente disposizione transitoria, che decade
-comunque al più tardi il 31 dicembre 2007.
+bis
+Fatta riserva del cpv. 2
+il Consiglio di Stato stabilisce la decadenza della presente disposizione
+transitoria, che decade comunque al più tardi il 31 dicembre 2007.173)
 CAPITOLO III
 Imposizione alla fonte
 Cambiamento di regime di tassazione
@@ -4173,6 +4180,7 @@ Art. 316
 Per il calcolo dell’utile e la durata della proprietà dei trasferimenti avvenuti prima dell’entrata in
 vigore della legge la cui imposizione non è più oggetto di diﬀerimento secondo l’articolo 125 fa stato la
 situazione dell’ultimo trasferimento imponibile.
+
 CAPITOLO V
 Procedura
 Rimedi di diritto
@@ -4181,7 +4189,6 @@ Contro le tassazioni notiﬁcate prima dell’entrata in vigore della presente l
 sul maggior valore immobiliare, contro quelle emanate in virtu della Legge concernente l’imposta sul
 maggior valore immobiliare del 17 dicembre 1964 sono applicabili i rimedi di diritto e la procedura del diritto
 precedente.
-
 Revisione
 1Alla revisione delle decisioni già cresciute in giudicato al momento dell’entrata in vigore della
 Art. 318
@@ -4204,28 +4211,28 @@ Prescrizione
 Art. 321
 Per le procedure apertesi dopo l’entrata in vigore della legge i termini di cui agli articoli 267 e
 272 non si applicano ai periodi fiscali e alle fattispecie già prescritti in virtù del diritto precedente.
-CAPITOLO VII169)
+CAPITOLO VII174)
 Disposizioni concernenti il cambiamento delle basi temporali
 per le persone fisiche
 Principio
-Art. 321a170)
+Art. 321a175)
 Il nuovo diritto concernente la tassazione annuale per le persone ﬁsiche è applicabile per
 la prima volta al periodo ﬁscale 2003. La tassazione e la riscossione delle imposte ﬁno all’anno 2002
 compreso sono disciplinati dal vecchio diritto.
 Passaggio alla tassazione annuale delle
 persone fisiche
 a) Contribuenti interessati
-Art. 321b171)
+Art. 321b176)
 Il disciplinamento concernente il passaggio alla tassazione annuale delle persone ﬁsiche è
 applicabile ai contribuenti che sono assoggettati all’imposta nel Cantone all’inizio dell’anno 2003 e che lo
 erano anche durante il periodo fiscale 2001/2002.
 b) Imposta sul reddito e sulla sostanza
-Art. 321c172)
+Art. 321c177)
 Le imposte sul reddito e sulla sostanza del periodo ﬁscale 2003 sono tassate e riscosse
 conformemente al nuovo diritto.
 c) Proventi straordinari degli anni 2001 e 2002
 1
-Art. 321d173)
+Art. 321d178)
 I proventi straordinari conseguiti negli anni 2001 e 2002 o in un esercizio che si è
 concluso in questi anni soggiacciono, per l’anno ﬁscale in cui sono stati realizzati, a un’imposta annua
 intera. Sono riservati gli articoli 36, 37 e 38.
@@ -4235,20 +4242,18 @@ caso di cessazione del rapporto di lavoro, le componenti straordinarie del salar
 sostanza come il reddito proveniente dall’alienazione o dal rimborso di obbligazioni preponderatamente a
 interesse unico e da dividendi di sostanza, gli utili in capitale e di rivalutazione, lo scioglimento di
 accantonamenti e di riserve occulte, l’omissione degli ammortamenti e degli accantonamenti usuali nel
+
 rispettivo esercizio, nonché altri utili straordinari derivanti da un’attività lucrativa indipendente.
 Procedura di tassazione dei proventi straordinari
 degli anni 2001 e 2002
 1
-Art. 321e174)
+Art. 321e179)
 I proventi straordinari del medesimo anno sono cumulati e soggiacciono, assieme, ad una
 sola imposta annua intera.
 2
 L’imposta è calcolata applicando le aliquote valevoli per il periodo ﬁscale 2001/2002. La situazione
 personale è quella determinante all’inizio di quest’ultimo periodo fiscale.
 3
-
-3
-
 Le deduzioni sociali secondo l’articolo 34 non sono accordate. Le spese in relazione diretta con il
 conseguimento dei proventi straordinari possono essere dedotte.
 4
@@ -4258,7 +4263,7 @@ L’imposta comunale è assegnata al Comune dove sono dati i presupposti per l�
 l’articolo 277 capoverso 1.
 Spese straordinarie degli anni 2001 e 2002
 1
-Art. 321f175)
+Art. 321f180)
 Dal reddito imponibile tassato nel periodo ﬁscale 2001/2002 di contribuenti assoggettati
 nel Cantone il 1° gennaio 2003 possono essere dedotte le spese straordinarie sostenute mediamente negli
 anni 2001 e 2002.
@@ -4277,7 +4282,7 @@ considerata quale domanda di revisione.
 Modifica dell’assoggettamento nelle relazioni
 intercantonali negli anni 2001 o 2002
 1
-Art. 321g176)
+Art. 321g181)
 In caso di partenza dal Cantone negli anni 2001 o 2002 i proventi straordinari dell’articolo
 321d e le spese straordinarie dell’articolo 321f conseguiti o sostenuti ﬁno alla data di partenza sono
 imponibili, rispettivamente deducibili in Ticino.
@@ -4287,7 +4292,7 @@ straordinarie dell’articolo 321f conseguiti o sostenuti dalla data di arrivo n
 2002 sono imponibili, rispettivamente deducibili in Ticino.
 Dichiarazione di imposta per gli anni 2001 e 2002
 1
-Art. 321h177)
+Art. 321h182)
 I contribuenti devono presentare, nell’anno 2003, una dichiarazione di imposta
 completa compilata conformemente alle disposizioni concernenti la tassazione biennale praenumerando.
 Essa serve a determinare i redditi e le spese straordinari, a chiedere il rimborso dell’imposta preventiva, a
@@ -4298,7 +4303,7 @@ La dichiarazione di imposta deve essere comprensiva dei redditi straordinari (ar
 straordinarie di cui si chiede la deduzione (art. 321f).
 Tassazione intermedia per cessazione
 di attività negli anni 2001 o 2002
-Art. 321i178)
+Art. 321i183)
 In relazione all’articolo 55 lettera b) della Legge tributaria del 21 giugno 1994 la tassazione
 intermedia è data anche quando la cessazione dell’attività lavorativa ha una durata di almeno sei mesi
 senza interruzioni apprezzabili negli anni 2001 e 2002.
@@ -4308,15 +4313,15 @@ Applicazione della legge
 Art. 322 1Il Consiglio di Stato emana i Regolamenti e i Decreti esecutivi di applicazione della legge.
 2Esso deﬁnisce le autorità competenti previste dalla legge ed è autorizzato a delegare i propri compiti alle
 autorità amministrative a lui subordinate.
+
 Collaborazione in materia di imposta federale diretta
-Art. 323179)
+Art. 323184)
 Quando in materia di imposta federale diretta, di imposta preventiva, di tassa
 d’esenzione dall’obbligo militare o di convenzioni internazionali di doppia imposizione è prevista la
 collaborazione delle autorità cantonali, il Consiglio di Stato è autorizzato a designare le autorità competenti
 e a stabilire, entro i limiti del diritto federale, le necessarie disposizioni esecutive.
 TITOLO III
 Diritto previgente
-
 Abrogazioni
 1Con l’entrata in vigore della presente legge sono abrogati la Legge tributaria del 28 settembre
 Art. 324
@@ -4332,38 +4337,37 @@ Modificazioni
 Art. 325
 I.
 La Legge sulla compensazione intercomunale del 18 dicembre 1979 è modificata nel modo seguente:
-Art. 10 cpv. 1 lett. b) 180)
+Art. 10 cpv. 1 lett. b) 185)
 II.
 La Legge sulla costituzione di riserve di crisi al beneﬁcio di sgravi ﬁscali del 19 settembre 1988 è modiﬁcata
 nel modo seguente:
-Art. 2; 5; 8181)
+Art. 2; 5; 8186)
 III.
 La Legge per il riparto in sede comunale dell’imposta delle aziende idroelettriche, delle aziende del gas e
 dell’acqua potabile, delle imprese ferroviarie, tramvie e funicolari e delle aziende municipalizzate del 13
 novembre 1957 è modificata nel modo seguente:
-Ingresso182)
-Art. 3; 10183)
+Ingresso187)
+Art. 3; 10188)
 IV.
 La legge sull’imposta di bollo e sugli spettacoli cinematograﬁci del 20 ottobre 1986 è modiﬁcata nel modo
 seguente:
-agli art. 7 cpv. 3, 11 cpv. 1, 12 cpv. 1 e 2, 28 cpv. 1 e 2, 30 cpv. 2, 37 cpv. 2, 39, 42 cpv. 1 e 4, 43, 44
-cpv. 1 e 2, 47 il termine di Amministrazione cantonale delle contribuzioni è sostituito da quello di Divisione
-delle contribuzioni.
-Art. 22 cpv. 2 lett. b); 38; 39; 40; 41; 44; 52; 53 184)
+Art. 7 cpv. 3; 11 cpv. 1, 12 cpv. 1 e 2; 22 cpv. 2 lett. b); 28 cpv. 1 e 2; 30 cpv. 2; 37 cpv. 2; 38; 39; 40;
+41; 42 cpv. 1 e 4; 43; 44; 47; 52; 53.189)
 V.
 La Legge sull’assicurazione obbligatoria contro le malattie del 28 maggio 1986 è modiﬁcata nel seguente
 modo:
-Art. 16 cpv. 2 lett. a) b) c) 185)
+Art. 16 cpv. 2 lett. a) b) c) 190)
 VI.
 La Legge di sovvenzione cantonale alla costruzione delle ferrovie del 24 gennaio 1902 è modiﬁcata nel
 modo seguente:
 Art. 15 Stralcio.
 VII.
 La Legge sul notariato del 23 febbraio 1983 è modificata nel modo seguente:
-Art. 4186)
+Art. 4191)
 TITOLO IV
 Entrata in vigore
 Entrata in vigore
+
 1Decorsi i termini per l’esercizio del diritto di referendum la presente legge è pubblicata nel
 Art. 326
 Bollettino ufficiale delle leggi e degli atti esecutivi ed entra in vigore il 1° gennaio 1995.
@@ -4486,7 +4490,6 @@ Cpv. introdotto dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
 Cfr. DL conc. la concessione di ammortamenti accelerati per nuovi investimenti del 13.11.1996
 - BU 1996, 500 e modiﬁca del 21.2.2005 - BU 2005, 149; precedente modiﬁca: BU 2001, 29 (RL
 10.2.1.1.2).
-
 29)
 
 Cpv. modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
@@ -4512,8 +4515,8 @@ Lett. modificata dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
 Lett. modificata dalla L 19.6.2006; in vigore dal 1.1.2005 - BU 2006, 295.
 
 35)
-Lett. modiﬁcata dal 12.12.2006; in vigore dal 1.1.2007 - BU 2006, 541; precedenti modiﬁche:
-BU 1998, 351; BU 2001, 8; BU 2002, 225; BU 2004, 461.
+Lett. modiﬁcata dal DE 20.12.2007; in vigore dal 1.1.2008 - BU 2007, 767; precedenti modiﬁche:
+BU 1998, 351; BU 2001, 8; BU 2002, 225; BU 2004, 461; BU 2006, 541.
 36)
 Lett. modiﬁcata dalla L 19.6.2006; in vigore dal 1.1.2006 - BU 2006, 295; precedente modiﬁca:
 BU 2001, 8.
@@ -4525,17 +4528,17 @@ BU 2001, 8.
 Lett. introdotta dalla L 19.6.2006; in vigore dal 1.1.2005 - BU 2006, 295.
 
 39)
-Cpv. modiﬁcato dal 12.12.2006; in vigore dal 1.1.2007 - BU 2006, 541; precedenti modiﬁche:
-BU 1998, 351; BU 2002, 24; BU 2002, 311.
+Cpv. modiﬁcato dal DE 20.12.2007; in vigore dal 1.1.2008 - BU 2007, 763; precedenti modiﬁche:
+BU 1998, 351; BU 2002, 24; BU 2002, 311; BU 2006, 541.
 40)
-Art. modiﬁcato dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224; precedenti modiﬁche:
-BU 1995, 411; BU 1998, 351; BU 2001, 8.
+Art. modiﬁcato dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224; precedenti modiﬁche: BU
+1995, 411; BU 1998, 351; BU 2001, 8.
 41)
-Cpv. modiﬁcato dal 12.12.2006; in vigore dal 1.1.2007 - BU 2006, 541; precedenti modiﬁche:
-BU 2002, 311; BU 2004, 461.
+Cpv. modiﬁcato dal DE 20.12.2007; in vigore dal 1.1.2008 - BU 2007, 763; precedenti modiﬁche:
+BU 2002, 311; BU 2004, 461; BU 2006, 541.
 42)
-Art. modiﬁcato dal 12.12.2006; in vigore dal 1.1.2007 - BU 2006, 541; precedenti modiﬁche: BU
-1996, 479; BU 1998, 351; BU 2001, 8; BU 2002, 224 e 311; BU 2004, 461.
+Art. modiﬁcato dal DE 20.12.2007; in vigore dal 1.1.2008 - BU 2007, 763; precedenti modiﬁche:
+BU 1996, 479; BU 1998, 351; BU 2001, 8; BU 2002, 224 e 311; BU 2004, 461; BU 2006, 541.
 43)
 Art. abrogato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8; introdotto dalla L 6.2.2000
 - BU 2000, 75.
@@ -4664,9 +4667,7 @@ Nota marginale modificata dalla L 13.12.2006; in vigore dal 1.1.2007 - BU 2007, 
 Art. modiﬁcato dalla L 13.12.2006; in vigore dal 1.1.2007 - BU 2007, 45; precedente modiﬁca:
 BU 2001, 8.
 76)
-Cfr. DL conc. la concessione di ammortamenti accelerati per nuovi investimenti del 13.11.1996
-- BU 1996, 500 e modiﬁca del 21.2.2005 - BU 2005, 149; precedente modiﬁca: BU 2001, 29 (RL
-10.2.1.1.2).
+Cfr. DL conc. la concessione di ammortamenti accelerati per nuovi investimenti del 13.11.1996 BU 1996, 500 e modifica del 21.2.2005 - BU 2005, 149; precedente modifica: BU 2001, 29 (RL 10.2.1.1.2).
 77)
 
 Cpv. introdotto dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
@@ -5033,39 +5034,39 @@ Art. introdotto dalla L 14.12.2004; in vigore dal 1.1.2005 - BU 2005, 163.
 
 167)
 
-Cpv. introdotto dal DL 8.11.2005; in vigore dal 10.1.2006 - BU 2006, 20.
+Cpv. introdotto dalla L 19.12.2007; in vigore dal 1.1.2008 - BU 2008, 111.
 
 168)
 
-Art. introdotto dalla L 27.9.2005; in vigore dal 1.1.2006 - BU 2005, 389.
+Cpv. modificato dalla L 19.12.2007; in vigore dal 1.1.2008 - BU 2008, 111.
 
 169)
 
-Capitolo introdotto dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
+Cpv. introdotto dal DL 8.11.2005; in vigore dal 10.1.2006 - BU 2006, 20.
 
 170)
 
-Art. introdotti dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
+Art. introdotto dalla L 27.9.2005; in vigore dal 1.1.2006 - BU 2005, 389.
 
 171)
 
-Art. introdotto dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
+Cpv. introdotto dalla L 19.12.2007; in vigore dal 1.1.2008 - BU 2008, 111.
 
 172)
 
-Art. introdotti dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
+Cpv. modificato dalla L 19.12.2007; in vigore dal 1.1.2008 - BU 2008, 111.
 
 173)
 
-Art. introdotto dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
+Cpv. modificato dalla L 19.12.2007; in vigore dal 1.1.2008 - BU 2008, 111.
 
 174)
 
-Art. introdotto dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
+Capitolo introdotto dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
 
 175)
 
-Art. introdotto dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
+Art. introdotti dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
 
 176)
 
@@ -5076,35 +5077,55 @@ Art. introdotto dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
 Art. introdotti dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
 
 178)
-Art. introdotto dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224. L’articolo 321i è applicato
-retroattivamente agli eventi che si verificano negli anni 2001 e 2002 - BU 2002, 232.
+
+Art. introdotto dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
+
 179)
-Art. modiﬁcato dalla L 9.6.1997; in vigore dal 22.7.1997 - BU 1997, 375; precedente modiﬁca:
-BU 1995, 411.
+
+Art. introdotto dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
+
 180)
 
-Le modifiche qui appresse sono inserite nella L menzionata.
+Art. introdotto dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
 
 181)
 
-Le modifiche qui appresse sono inserite nella L menzionata.
+Art. introdotto dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
 
 182)
 
-Le modifiche qui appresse sono inserite nella L menzionata.
+Art. introdotti dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
 
 183)
-
-Le modifiche qui appresse sono inserite nella L menzionata.
-
+Art. introdotto dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224. L’articolo 321i è applicato
+retroattivamente agli eventi che si verificano negli anni 2001 e 2002 - BU 2002, 232.
 184)
-
-Le modifiche qui appresse sono inserite nella L menzionata.
-
+Art. modiﬁcato dalla L 9.6.1997; in vigore dal 22.7.1997 - BU 1997, 375; precedente modiﬁca:
+BU 1995, 411.
 185)
 
 Le modifiche qui appresse sono inserite nella L menzionata.
 
 186)
+
+Le modifiche qui appresse sono inserite nella L menzionata.
+
+187)
+
+Le modifiche qui appresse sono inserite nella L menzionata.
+
+188)
+
+Le modifiche qui appresse sono inserite nella L menzionata.
+
+189)
+
+Le modifiche qui appresse sono inserite nella L menzionata.
+
+190)
+
+Le modifiche qui appresse sono inserite nella L menzionata.
+
+191)
 
 Le modifiche qui appresse sono inserite nella L menzionata.
