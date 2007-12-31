@@ -4,8 +4,8 @@ sr: "951.931.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/241"
 title: "Verordnung vom 12. Juni 2002 über die Festlegung der wirtschaftlichen Erneuerungsgebiete"
 lang: "de"
-version: "2002-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/241/20020701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-241-20020701-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/241/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-241-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,27 +15,24 @@ der wirtschaftlichen Erneuerungsgebiete
 
 951.931.1
 
-vom 12. Juni 2002 (Stand am 2. Juli 2002)
+vom 12. Juni 2002 (Stand am 1. Januar 2008)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
-gestützt auf Artikel 2 der Verordnung vom 11. Dezember 20011 über die Hilfe
-zugunsten wirtschaftlicher Erneuerungsgebiete,
+gestützt auf Artikel 13 Absatz 2 der Verordnung vom 28. November 20071 über die
+Gewährung von Steuererleichterungen im Rahmen der Regionalpolitik,2
 verordnet:
-
 Art. 1
 
 Wirtschaftliche Erneuerungsgebiete
 
 Als wirtschaftliche Erneuerungsgebiete im Sinne des Bundesbeschlusses vom
-6. Oktober 19952 zugunsten wirtschaftlicher Erneuerungsgebiete gelten:
+6. Oktober 19953 zugunsten wirtschaftlicher Erneuerungsgebiete gelten:
 a.
 
 Im Kanton Bern:
 1. Im Amt Aarberg: die Gemeinden Aarberg, Bargen (BE), Kallnach,
 Lyss, Seedorf (BE),
-2. Im Amt Aarwangen: die Gemeinden Aarwangen, Auswil, Bannwil,
-Gutenburg, Kleindietwil, Langenthal, Leimiswil, Lotzwil, Madiswil,
-Rohrbach, Schwarzhäusern,
+2. Im Amt Aarwangen: die Gemeinden Aarwangen, Auswil, Bannwil, Gutenburg, Kleindietwil, Langenthal, Leimiswil, Lotzwil, Madiswil, Rohrbach, Schwarzhäusern,
 3. Im Amt Biel: die Gemeinden Biel (BE), Evilard
 4. Im Amt Büren: die Gemeinden Arch, Büren an der Aare, Busswil bei
 Büren, Lengnau (BE), Leuzigen, Meienried, Meinisberg, Oberwil bei
@@ -47,43 +44,55 @@ Plagne, Renan (BE), Romont (BE), Saint-Imier, Sonceboz-Sombeval,
 Sonvilier, Tramelan, Vauffelin, Villeret,
 7. Im Amt Erlach: die Gemeinden Gals, Gampelen, Ins, Müntschemier,
 Treiten,
-8. Im Amt Konolfingen: die Gemeinden Biglen, Bowil, Brenzikofen,
-Freimettigen, Grosshöchstetten, Herbligen, Kiesen, Konolfingen, Mirchel, Oberdiessbach, Oppligen, Walkringen, Zäziwil,
+8. Im Amt Konolfingen: die Gemeinden Biglen, Bowil, Brenzikofen, Freimettigen, Grosshöchstetten, Herbligen, Kiesen, Konolfingen, Mirchel,
+Oberdiessbach, Oppligen, Walkringen, Zäziwil,
 9. Im Bezirk Moutier: die Gemeinden Belprahon, Bévilard, Champoz,
-Châtelat, Corcelles (BE), Court, Crémines, Eschert, Grandval, Loveresse, Malleray, Monible, Moutier, Perrefitte, Pontenet, Reconvilier, Roches (BE), Saicourt, Saules (BE), Schelten, Seehof, Sornetan, Sorvilier,
-Souboz, Tavannes, Rebévelier,
+Châtelat, Corcelles (BE), Court, Crémines, Eschert, Grandval, Loveresse, Malleray, Monible, Moutier, Perrefitte, Pontenet, Reconvilier,
 
 AS 2002 1521
 1
-SR 951.931
+SR 901.022
 2
+Fassung gemäss Ziff. I der V des EVD vom 28. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6907).
+3
 SR 951.93
 
 1
 
 951.931.1
 
+10.
+11.
+
+12.
+13.
+14.
+15.
+16.
+
+2
+
 Kredit
 
-10. Im Bezirk La Neuveville: die Gemeinden Diesse, Lamboing, La Neuveville, Nods, Prêles,
-11. Im Amt Nidau: die Gemeinden Aegerten, Bellmund, Brügg, Epsach,
+Roches (BE), Saicourt, Saules (BE), Schelten, Seehof, Sornetan, Sorvilier, Souboz, Tavannes, Rebévelier,
+Im Bezirk La Neuveville: die Gemeinden Diesse, Lamboing, La Neuveville, Nods, Prêles,
+Im Amt Nidau: die Gemeinden Aegerten, Bellmund, Brügg, Epsach,
 Hagneck, Hermrigen, Jens, Ipsach, Ligerz, Merzligen, Mörigen, Nidau,
 Orpund, Port, Safnern, Scheuren, Schwadernau, Studen, Sutz-Lattrigen,
 Täuffelen, Tüscherz-Alfermée, Twann, Worben,
-12. Im Amt Niedersimmental: die Gemeinde Spiez,
-13. Im Amt Signau: die Gemeinden Langnau im Emmental, Lauperswil,
+Im Amt Niedersimmental: die Gemeinde Spiez,
+Im Amt Signau: die Gemeinden Langnau im Emmental, Lauperswil,
 Rüderswil, Signau, Trubschachen,
-14. Im Amt Thun: die Gemeinden Heimberg, Steffisburg, Thun, Uetendorf,
-15. Im Amt Trachselwald: die Gemeinden Affoltern im Emmental, Dürrenroth, Huttwil, Lützelflüh, Sumiswald, Walterswil (BE),
-16. Im Amt Wangen: die Gemeinden Attiswil, Niederbipp, Oberbipp,
-Wangen an der Aare, Wiedlisbach;
-
-2
+Im Amt Thun: die Gemeinden Heimberg, Steffisburg, Thun, Uetendorf,
+Im Amt Trachselwald: die Gemeinden Affoltern im Emmental, Dürrenroth, Huttwil, Lützelflüh, Sumiswald, Walterswil (BE),
+Im Amt Wangen: die Gemeinden Attiswil, Niederbipp, Oberbipp, Wangen an der Aare, Wiedlisbach;
 
 b.
 
 Im Kanton Luzern:
-die Gemeinden Entlebuch, Escholzmatt, Hasle (LU), Schüpfheim, Werthenstein, Emmen, Gelfingen, Hitzkirch, Hochdorf, Littau, Malters, Büron, Geuensee, Triengen, Winikon, Wolhusen, Dagmersellen, Egolzwil, Gettnau,
+die Gemeinden Entlebuch, Escholzmatt, Hasle (LU), Schüpfheim, Werthenstein, Emmen, Gelfingen, Hitzkirch, Hochdorf, Littau, Malters, Büron,
+Geuensee, Triengen, Winikon, Wolhusen, Dagmersellen, Egolzwil, Gettnau,
 Langnau bei Reiden, Nebikon, Reiden, Schötz, Wauwil, Wikon;
 
 c.
@@ -109,39 +118,30 @@ Im Kanton Freiburg:
 1. die Bezirke Glâne, Broye und Veveyse,
 2. im Bezirk See: die Gemeinden Courgevaux, Galmiz, Kerzers, Murten,
 Ried bei Kerzers, Bas-Vully,
-3. im Bezirk Sense: die Gemeinden Düdingen, Bösingen, Heitenried, St.
-Antoni, Schmitten (FR), Tafers, Ueberstorf, Wünnewil-Flamatt,
+3. im Bezirk Sense: die Gemeinden Düdingen, Bösingen, Heitenried,
+St. Antoni, Schmitten (FR), Tafers, Ueberstorf, Wünnewil-Flamatt,
 4. im Bezirk Gruyère: die Gemeinden Haut-Intyamon, Avry-devant-Pont,
 Broc, Bulle, Echarlens, Enney, Estavannens, Grandvillard, Gruyères,
-Gumefens, Marsens, Morlon, Le Pâquier (FR), Le Bry, Riaz, Sâles, Sorens, La Tour-de-Trême, Vaulruz, Villars-sous-Mont, Vuadens,
+Gumefens, Marsens, Morlon, Le Pâquier (FR), Le Bry, Riaz, Sâles,
+Sorens, La Tour-de-Trême, Vaulruz, Villars-sous-Mont, Vuadens,
 5. im Bezirk Saane: Belfaux, Chénens, Corminboeuf, Farvagny, Fribourg,
-Givisiez, Granges-Paccot, Grolley, Marly, Matran, Rossens (FR),
-Treyvaux, Villars-sur-Glâne, Vuisternens-en-Ogoz, Hauterive (FR);
+Givisiez, Granges-Paccot, Grolley, Marly, Matran, Rossens (FR), Treyvaux, Villars-sur-Glâne, Vuisternens-en-Ogoz, Hauterive (FR);
+
+Festlegung der wirtschaftlichen Erneuerungsgebiete
+
+951.931.1
 
 g.
 
 Im Kanton Solothurn:
 1. im Bezirk Gäu: die Gemeinde Oensingen,
-
-Festlegung der wirtschaftlichen Erneuerungsgebiete
-
-2.
-3.
-4.
-5.
-6.
-7.
-8.
-
-951.931.1
-
-im Bezirk Gösgen: die Gemeinden Niedergösgen, Trimbach,
-im Bezirk Lebern: die Gemeinde Grenchen,
-im Bezirk Olten: die Gemeinden Däniken, Dulliken, EppenbergWöschnau, Gretzenbach, Olten, Schönenwerd,
-im Bezirk Solothurn: die Gemeinde Solothurn,
-im Bezirk Thal: die Gemeinde Balsthal,
-im Bezirk Thierstein: die Gemeinden, Breitenbach, Büsserach, Meltingen, Nunningen,
-im Bezirk Wasseramt: die Gemeinden Biberist, Derendingen, Gerlafingen, Luterbach, Zuchwil;
+2. im Bezirk Gösgen: die Gemeinden Niedergösgen, Trimbach,
+3. im Bezirk Lebern: die Gemeinde Grenchen,
+4. im Bezirk Olten: die Gemeinden Däniken, Dulliken, EppenbergWöschnau, Gretzenbach, Olten, Schönenwerd,
+5. im Bezirk Solothurn: die Gemeinde Solothurn,
+6. im Bezirk Thal: die Gemeinde Balsthal,
+7. im Bezirk Thierstein: die Gemeinden, Breitenbach, Büsserach, Meltingen, Nunningen,
+8. im Bezirk Wasseramt: die Gemeinden Biberist, Derendingen, Gerlafingen, Luterbach, Zuchwil;
 
 h.
 
@@ -180,20 +180,21 @@ Samnaun, Tschlin, Scuol, Fuldera, Müstair, Santa Maria Val Müstair,
 Valchava,
 4. im Bezirk Maloja: die Gemeinden Bondo, Castasegna, Stampa, Vicosoprano,
 5. im Bezirk Prättigau-Davos: die Gemeinden Fideris, Jenaz, Küblis, Luzein, Grüsch, Schiers, Seewis im Prättigau, Klosters-Serneus,
-6. im Bezirk Surselva: die Gemeinden Castrisch, Ilanz, Schluein, Disentis/Mustér, Sumvitg, Trun,
 3
 
 951.931.1
 
 Kredit
 
-7.
-8.
+6.
 
+im Bezirk Surselva: die Gemeinden Castrisch, Ilanz, Schluein, Disentis/Mustér, Sumvitg, Trun,
 im Bezirk Bernina: die Gemeinden Brusio, Poschiavo,
 im Bezirk Moesa: die Gemeinden Lostallo, Mesocco, Soazza, Cama,
 Grono, Leggia, Roveredo (GR), San Vittore, Verdabbio;
 
+7.
+8.
 l.
 
 Im Kanton Thurgau:
@@ -209,44 +210,39 @@ Sant’Antonino, Sementina,
 Quinto,
 4. im Bezirk Locarno: die Gemeinden Contone, Cugnasco, Gerra (Verzasca), Gordola, Lavertezzo, Locarno, Losone, Magadino, Tenero-Contra,
 5. im Bezirk Lugano: die Gemeinden Agno, Agra, Barbengo, Bedano,
-Bioggio, Bironico, Cadempino, Camignolo, Carabbia, Carabietta, Carona, Caslano, Croglio, Gentilino, Grancia, Gravesano, Lamone, Magliaso, Manno, Melide, Mezzovico-Vira, Montagnola, Monteggio,
+Bioggio, Bironico, Cadempino, Camignolo, Carabbia, Carabietta,
+Carona, Caslano, Croglio, Gentilino, Grancia, Gravesano, Lamone,
+Magliaso, Manno, Melide, Mezzovico-Vira, Montagnola, Monteggio,
 Morcote, Muzzano, Pambio-Noranco, Pazzallo, Pura, Rivera, Sigirino,
 Torricella-Taverne, Vico Morcote,
-6. im Bezirk Mendrisio: die Gemeinden Balerna, Castel San Pietro,
-Chiasso, Coldrerio, Genestrerio, Ligornetto, Mendrisio, Morbio Inferiore, Novazzano, Rancate, Riva San Vitale, Stabio, Vacallo;
+6. im Bezirk Mendrisio: die Gemeinden Balerna, Castel San Pietro, Chiasso, Coldrerio, Genestrerio, Ligornetto, Mendrisio, Morbio Inferiore,
+Novazzano, Rancate, Riva San Vitale, Stabio, Vacallo;
 7. im Bezirk Riviera: die Gemeinden Biasca, Claro, Cresciano, Iragna,
 Lodrino, Osogna,
 8. im Bezirk Vallemaggia: die Gemeinde Avegno;
-n.
+n.4 Im Kanton Waadt:
+1. im Bezirk Aigle: die Gemeinden Aigle, Bex, Noville, Ollon, Rennaz,
+Roche (VD), Villeneuve (VD),
+2. im Bezirk Broye-Vully: die Gemeinden Avenches, Carrouge (VD),
+Corcelles-près-Payerne, Granges-près-Marnand, Henniez, Lucens,
+Moudon, Payerne, Seigneux,
+3. im Bezirk Lavaux-Oron: die Gemeinde Palézieux,
+4. im Bezirk Morges: die Gemeinde Bière,
+5. im Bezirk Jura-Nord vaudois: die Gemeinden Ballaigues, Bonvillars,
+Champagne, Chavornay, Grandson, L’Abbaye, Le Chenit, Le Lieu,
+4
 
 4
 
-Im Kanton Waadt:
-1. im Bezirk Aigle: die Gemeinden Aigle, Bex, Noville, Ollon, Rennaz,
-Roche (VD), Villeneuve (VD),
-2. im Bezirk Aubonne: die Gemeinden Aubonne, Bière,
-3. im Bezirk Avenches: die Gemeinde Avenches,
-4. im Bezirk Cossonay: die Gemeinden Cossonay, Daillens, Eclépens,
-Mex (VD), Penthalaz, Penthaz, La Sarraz, Vufflens-la-Ville,
-5. im Bezirk Grandson: die Gemeinden Bonvillars, Champagne, Grandson, Onnens (VD), Sainte-Croix,
-6. im Bezirk La Vallée: die Gemeinden, L’Abbaye, Le Chenit, Le Lieu,
-7. im Bezirk Lavaux: die Gemeinden Forel, Puidoux,
-8. im Bezirk Morges: die Gemeinden Aclens, Bussigny-près-Lausanne,
-Denges, Echandens, Ecublens (VD), Etoy, Morges, Préverenges, SaintPrex, Saint-Sulpice (VD), Tolochenaz,
+Fassung gemäss Ziff. I der V des EVD vom 28. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6907).
 
 Festlegung der wirtschaftlichen Erneuerungsgebiete
 
 951.931.1
 
-9. im Bezirk Moudon: die Gemeinden Lucens, Moudon,
-10. im Bezirk Payerne: die Gemeinden Corcelles-près-Payerne, Grangesprès-Marnand, Henniez, Payerne, Seigneux,
-11. im Bezirk Rolle: die Gemeinden Allaman, Mont-sur-Rolle, Rolle,
-12. im Bezirk Vevey: die Gemeinden Saint-Légier-La Chiésaz, Vevey,
-13. im Bezirk Echallens: die Gemeinden Cugy (VD), Echallens, Etagnières,
-Goumoens-la-Ville,
-14. im Bezirk Orbe: die Gemeinden Ballaigues, Chavornay, Orbe, Vallorbe, Vaulion, Vuiteboeuf,
-15. im Bezirk Oron: die Gemeinden Carrouge (VD), Palézieux,
-16. im Bezirk Yverdon: die Gemeinden Montagny-près-Yverdon, Yverdonles-Bains, Yvonand;
+Montagny-près-Yverdon, Onnens (VD), Orbe, Sainte-Croix, Vallorbe,
+Vaulion, Vuiteboeuf, Yverdon-les-Bains, Yvonand;
 o.
 
 Im Kanton Wallis:
@@ -270,16 +266,19 @@ Art. 2
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 30. Juni 19973 über die Festlegung wirtschaftlicher Erneuerungsgebiete wird aufgehoben.
-Art. 3
+Die Verordnung vom 30. Juni 19975 über die Festlegung wirtschaftlicher Erneuerungsgebiete wird aufgehoben.
+Art. 36
 
-Inkrafttreten
+Inkrafttreten und Geltungsdauer
 
-Diese Verordnung tritt am 1. Juli 2002 in Kraft.
+Diese Verordnung tritt am 1. Juli 2002 in Kraft und gilt bis am 31. Dezember 2010.
 
-3
+5
+6
 
 [AS 1997 1617, 1998 1820, 1999 3669, 2000 1120]
+Fassung gemäss Ziff. I der V des EVD vom 28. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6907).
 
 5
 

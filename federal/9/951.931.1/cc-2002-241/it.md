@@ -4,26 +4,26 @@ sr: "951.931.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/241"
 title: "Ordinanza del 12 giugno 2002 sulla determinazione delle zone di rilancio economico"
 lang: "it"
-version: "2002-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/241/20020701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-241-20020701-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/241/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-241-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 951.931.1
 Ordinanza
 sulla determinazione delle zone di rilancio economico
-del 12 giugno 2002 (Stato 2 luglio 2002)
+del 12 giugno 2002 (Stato 1° gennaio 2008)
 
 Il Dipartimento federale dell’economia,
-visto l’articolo 2 dell’ordinanza dell’11 dicembre 20011 sull’aiuto in favore delle
-zone di rilancio economico,
+visto l’articolo 13 capoverso 2 dell’ordinanza del 28 novembre 20071 concernente la
+concessione di agevolazioni fiscali in applicazione della politica regionale,2
 ordina:
-
 Art. 1
 
 Zone di rilancio economico
 
-Sono considerate zone di rilancio economico ai sensi del decreto federale del 6 ottobre 19952 in favore delle zone di rilancio economico:
+Sono considerate zone di rilancio economico ai sensi del decreto federale del 6
+ottobre 19953 in favore delle zone di rilancio economico:
 a.
 
 nel Cantone di Berna:
@@ -40,42 +40,56 @@ bei Büren, Pieterlen, Rüti bei Büren,
 6. nel distretto di Courtelary: i Comuni di Corgémont, Cormoret, Cortébert, Courtelary, La Ferrière, La Heutte, Mont-Tramelan, Orvin, Péry,
 Plagne, Renan (BE), Romont (BE), Saint-Imier, Sonceboz-Sombeval,
 Sonvilier, Tramelan, Vauffelin, Villeret,
-7. nel distretto di Erlach: i Comuni di Gals, Gampelen, Ins, Müntschemier, Treiten,
+7. nel distretto di Erlach: i Comuni di Gals, Gampelen, Ins, Müntschemier,
+Treiten,
 8. nel distretto di Konolfingen: i Comuni di Biglen, Bowil, Brenzikofen,
 Freimettigen, Grosshöchstetten, Herbligen, Kiesen, Konolfingen,
 Mirchel, Oberdiessbach, Oppligen, Walkringen, Zäziwil,
 9. nel distretto di Moutier: i Comuni di Belprahon, Bévilard, Champoz,
 Châtelat, Corcelles (BE), Court, Crémines, Eschert, Grandval,
-Loveresse, Malleray, Monible, Moutier, Perrefitte, Pontenet, Reconvilier, Roches (BE), Saicourt, Saules (BE), Schelten, Seehof, Sornetan,
-Sorvilier, Souboz, Tavannes, Rebévelier,
+Loveresse, Malleray, Monible, Moutier, Perrefitte, Pontenet, Reconvi-
 
 RU 2002 1521
 1
-RS 951.931
+RS 901.022
 2
-RS 951.93
+Nuovo testo giusta il n. I dell'O del DFE del 28 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6907).
+3
+[RU 1996 1918, 2001 1911, 2006 4031 2197 all. n. 144 4301]
 
 1
 
 951.931.1
 
+10.
+11.
+
+12.
+13.
+14.
+15.
+16.
+b.
+
 Credito
 
-10. nel distretto di La Neuveville: i Comuni di Diesse, Lamboing, La
+lier, Roches (BE), Saicourt, Saules (BE), Schelten, Seehof, Sornetan,
+Sorvilier, Souboz, Tavannes, Rebévelier,
+nel distretto di La Neuveville: i Comuni di Diesse, Lamboing, La
 Neuveville, Nods, Prêles,
-11. nel distretto di Nidau: i Comuni di Aegerten, Bellmund, Brügg, Epsach,
+nel distretto di Nidau: i Comuni di Aegerten, Bellmund, Brügg, Epsach,
 Hagneck, Hermrigen, Jens, Ipsach, Ligerz, Merzligen, Mörigen, Nidau,
 Orpund, Port, Safnern, Scheuren, Schwadernau, Studen, Sutz-Lattrigen,
 Täuffelen, Tüscherz-Alfermée, Twann, Worben,
-12. nel distretto di Niedersimmental: il Comune di Spiez,
-13. nel distretto di Signau: i Comuni di Langnau nell’Emmental,
+nel distretto di Niedersimmental: il Comune di Spiez,
+nel distretto di Signau: i Comuni di Langnau nell’Emmental,
 Lauperswil, Rüderswil, Signau, Trubschachen,
-14. nel distretto di Thun: i Comuni di Heimberg, Steffisburg, Thun, Uetendorf,
-15. nel distretto di Trachselwald: i Comuni di Affoltern nell’Emmental,
+nel distretto di Thun: i Comuni di Heimberg, Steffisburg, Thun, Uetendorf,
+nel distretto di Trachselwald: i Comuni di Affoltern nell’Emmental,
 Dürrenroth, Huttwil, Lützelflüh, Sumiswald, Walterswil (BE),
-16. nel distretto di Wangen: i Comuni di Attiswil, Niederbipp, Oberbipp,
+nel distretto di Wangen: i Comuni di Attiswil, Niederbipp, Oberbipp,
 Wangen an der Aare, Wiedlisbach.
-b.
 
 nel Cantone di Lucerna:
 i Comuni di Entlebuch, Escholzmatt, Hasle (LU), Schüpfheim, Werthenstein, Emmen, Gelfingen, Hitzkirch, Hochdorf, Littau, Malters, Büron,
@@ -108,22 +122,28 @@ nel Cantone di Friburgo:
 Ried bei Kerzers, Bas-Vully,
 3. nel distretto di Singine: i Comuni di Düdingen, Bösingen, Heitenried,
 St. Antoni, Schmitten (FR), Tafers, Ueberstorf, Wünnewil-Flamatt,
-4. nel distretto di Gruyère: i Comuni di Haut-Intyamon, Avry-devantPont, Broc, Bulle, Echarlens, Enney, Estavannens, Grandvillard,
-Gruyères, Gumefens, Marsens, Morlon, Le Pâquier (FR), Le Bry, Riaz,
-Sâles, Sorens, La Tour-de-Trême, Vaulruz, Villars-sous-Mont,
+4. nel distretto di Gruyère: i Comuni di Haut-Intyamon, Avry-devantPont, Broc, Bulle, Echarlens, Enney, Estavannens, Grandvillard, Gruyères, Gumefens, Marsens, Morlon, Le Pâquier (FR), Le Bry, Riaz, Sâles,
+Sorens,
+La
+Tour-de-Trême,
+Vaulruz,
+Villars-sous-Mont,
 Vuadens,
-5. nel distretto di Sarine: Belfaux, Chénens, Corminboeuf, Farvagny,
-Fribourg, Givisiez, Granges-Paccot, Grolley, Marly, Matran, Rossens
-(FR), Treyvaux, Villars-sur-Glâne, Vuisternens-en-Ogoz, Hauterive
-(FR).
 
 Determinazione delle zone di rilancio economico
+
+5.
 
 g.
 
 h.
 
 951.931.1
+
+nel distretto di Sarine: Belfaux, Chénens, Corminboeuf, Farvagny,
+Fribourg, Givisiez, Granges-Paccot, Grolley, Marly, Matran, Rossens
+(FR), Treyvaux, Villars-sur-Glâne, Vuisternens-en-Ogoz, Hauterive
+(FR).
 
 nel Cantone di Soletta:
 1. nel distretto di Gäu: il Comune di Oensingen,
@@ -146,8 +166,7 @@ j.
 
 nel Cantone di San Gallo:
 1. nel distretto di Werdenberg: i Comuni di Sennwald, Sevelen, Wartau,
-2. nel distretto di Oberrheintal: i Comuni di Oberriet (SG) e di Rüthi
-(SG),
+2. nel distretto di Oberrheintal: i Comuni di Oberriet (SG) e di Rüthi (SG),
 3. nel distretto di Unterrheintal: i Comuni di Balgach, Diepoldsau,
 Widnau,
 4. nel distretto di Alttoggenburg: i Comuni di Bütschwil, Kirchberg (SG),
@@ -167,25 +186,27 @@ nel Cantone dei Grigioni:
 Bravuogn, Filisur,
 2. nel distretto di Hinterrhein: i Comuni di Fürstenau, Sils im Domleschg,
 Cazis, Thusis, Andeer, Zillis-Reischen,
-3. nel distretto di Inn: i Comuni di Ardez, Lavin, Susch, Zernez,
-Ramosch, Samnaun, Tschlin, Scuol, Fuldera, Müstair, Santa Maria Val
-Müstair, Valchava,
-4. nel distretto di Maloja: i Comuni di Bondo, Castasegna, Stampa, Vicosoprano,
+
 3
 
 951.931.1
 
 Credito
 
-5.
+3.
 
-nel distretto di Prättigau-Davos: i Comuni di Fideris, Jenaz, Küblis,
-Luzein, Grüsch, Schiers, Seewis im Prättigau, Klosters-Serneus,
+nel distretto di Inn: i Comuni di Ardez, Lavin, Susch, Zernez,
+Ramosch, Samnaun, Tschlin, Scuol, Fuldera, Müstair, Santa Maria Val
+Müstair, Valchava,
+nel distretto di Maloja: i Comuni di Bondo, Castasegna, Stampa, Vicosoprano,
+nel distretto di Prättigau-Davos: i Comuni di Fideris, Jenaz, Küblis, Luzein, Grüsch, Schiers, Seewis im Prättigau, Klosters-Serneus,
 nel distretto di Surselva: i Comuni di Castrisch, Ilanz, Schluein, Disentis/Mustér, Sumvitg, Trun,
 nel distretto di Bernina: i Comuni di Brusio e di Poschiavo,
 nel distretto di Moesa: i Comuni di Lostallo, Mesocco, Soazza, Cama,
 Grono, Leggia, Roveredo (GR), San Vittore, Verdabbio.
 
+4.
+5.
 6.
 7.
 8.
@@ -201,7 +222,7 @@ Cadenazzo, Camorino, Giubiasco, Lumino, Moleno, Preonzo, Sant’Antonino, Sement
 2. nel distretto di Blenio: i Comuni di Dongio e di Malvaglia,
 3. nel distretto di Leventina: i Comuni di Airolo, Bodio, Chiggiogna,
 Chironico, Dalpe, Faido, Giornico, Personico, Pollegio, Prato (Leventina), Quinto,
-4. nel distretto di Locarno: i Comuni di Contone, Cugnasco, Gerra (Verzasca), Gordola, Lavertezzo, Locarno, Losone, Magadino, TeneroContra,
+4. nel distretto di Locarno: i Comuni di Contone, Cugnasco, Gerra (Verzasca), Gordola, Lavertezzo, Locarno, Losone, Magadino, Tenero-Contra,
 5. nel distretto di Lugano: i Comuni di Agno, Agra, Barbengo, Bedano,
 Bioggio, Bironico, Cadempino, Camignolo, Carabbia, Carabietta,
 Carona, Caslano, Croglio, Gentilino, Grancia, Gravesano, Lamone,
@@ -213,39 +234,33 @@ Chiasso, Coldrerio, Genestrerio, Ligornetto, Mendrisio, Morbio Inferiore, Novazz
 7. nel distretto di Riviera: i Comuni di Biasca, Claro, Cresciano, Iragna,
 Lodrino, Osogna,
 8. nel distretto di Vallemaggia: il Comune di Avegno.
-n.
+n.4 nel Cantone di Vaud:
+1. nel distretto di Aigle: i Comuni di Aigle, Bex, Noville, Ollon, Rennaz,
+Roche (VD), Villeneuve (VD),
+4
 
 4
 
-nel Cantone di Vaud:
-1. nel distretto di Aigle: i Comuni di Aigle, Bex, Noville, Ollon, Rennaz,
-Roche (VD), Villeneuve (VD),
-2. nel distretto di Aubonne: i Comuni di Aubonne e di Bière,
-3. nel distretto di Avenches: il Comune di Avenches,
-4. nel distretto di Cossonay: i Comuni di Cossonay, Daillens, Eclépens,
-Mex (VD), Penthalaz, Penthaz, La Sarraz, Vufflens-la-Ville,
-5. nel distretto di Grandson: i Comuni di Bonvillars, Champagne,
-Grandson, Onnens (VD), Sainte-Croix,
-6. nel distretto di la Vallée: i Comuni di L’Abbaye, Le Chenit, Le Lieu,
+Nuovo testo giusta il n. I dell'O del DFE del 28 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6907).
 
 Determinazione delle zone di rilancio economico
 
+2.
+3.
+4.
+5.
+
 951.931.1
 
-7. nel distretto di Lavaux: i Comuni di Forel e di Puidoux,
-8. nel distretto di Morges: i Comuni di Aclens, Bussigny-près-Lausanne,
-Denges, Echandens, Ecublens (VD), Etoy, Morges, Préverenges, SaintPrex, Saint-Sulpice (VD), Tolochenaz,
-9. nel distretto di Moudon: i Comuni di Lucens e di Moudon,
-10. nel distretto di Payerne: i Comuni di Corcelles-près-Payerne, Grangesprès-Marnand, Henniez, Payerne, Seigneux,
-11. nel distretto di Rolle: i Comuni di Allaman, Mont-sur-Rolle, Rolle,
-12. nel distretto di Vevey: i Comuni di Saint-Légier-La Chiésaz e di Vevey,
-13. nel distretto di Echallens: i Comuni di Cugy (VD), Echallens,
-Etagnières, Goumoens-la-Ville,
-14. nel distretto di Orbe: i Comuni di Ballaigues, Chavornay, Orbe,
-Vallorbe, Vaulion, Vuiteboeuf,
-15. nel distretto di Oron: i Comuni di Carrouge (VD) e di Palézieux,
-16. nel distretto di Yverdon: i Comuni di Montagny-près-Yverdon,
-Yverdon-les-Bains, Yvonand.
+nel distretto Broye-Vully: i Comuni di Avenches, Carrouge (VD), Corcelles-près-Payerne, Granges-près-Marnand, Henniez, Lucens, Moudon, Payerne, Seigneux,
+nel distretto di Lavaux-Oron: il Comune di Palézieux,
+nel distretto di Morges: il Comune di Bière,
+nel distretto Jura-Nord vaudois: i Comuni di Ballaigues, Bonvillars,
+Champagne, Chavornay, Grandson, L’Abbaye, Le Chenit, Le Lieu,
+Montagny-près-Yverdon, Onnens (VD), Orbe, Sainte-Croix, Vallorbe,
+Vaulion, Vuiteboeuf, Yverdon-les-Bains, Yvonand.
+
 o.
 
 nel Cantone del Vallese:
@@ -270,16 +285,19 @@ Art. 2
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 30 giugno 19973 sulla determinazione delle zone di rilancio economico è abrogata.
-Art. 3
+L’ordinanza del 30 giugno 19975 sulla determinazione delle zone di rilancio economico è abrogata.
+Art. 36
 
-Entrata in vigore
+Entrata in vigore e validità
 
-La presente ordinanza entra in vigore il 1° luglio 2002.
+La presente ordinanza entra in vigore il 1° luglio 2002 ed è valida fino al 31 dicembre 2010.
 
-3
+5
+6
 
 [RU 1997 1617, 1998 1820, 1999 3669, 2000 1120]
+Nuovo testo giusta il n. I dell'O del DFE del 28 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6907).
 
 5
 
