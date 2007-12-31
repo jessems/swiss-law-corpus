@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "611.1"
 title: "Gesetz über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle"
 lang: "fr"
-version: "2007-12-01"
-source: "https://www.lexfind.ch/tolv/97634/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/97641/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19169"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ sur la gestion et le contrôle administratifs
 et financiers du canton
 du 24 juin 1980
 ______________________________________________________________
-Le Conseil d'Etat du canton du Valais
+Le Grand Conseil du canton du Valais
 vu la nécessité d'une codification des principes relatifs à la gestion administrative et financière;
 vu les articles 25, 44, 53, 54 et 58 de la Constitution cantonale;
 sur la proposition du Conseil d'Etat,
@@ -257,8 +257,30 @@ départements et des services.
 4
 Les activités, les responsabilités et l’organisation du controlling sont spécifiées dans une ordonnance.
 
-Section 4: Types de crédits
-Art. 16
+Section 4: Types de dépenses et de crédits
+Art. 166
+Dépense liée
+Une dépense est considérée comme liée:
+a) lorsque le principe de la dépense et son montant sont prescrits par une
+disposition légale ou un jugement;
+b) lorsqu'elle est absolument indispensable à l'accomplissement d'une tâche
+administrative prescrite par la loi;
+c) lorsqu'elle découle impérativement de l'exécution d'un contrat approuvé par
+l'organe compétent;
+d) lorsqu'elle est nécessaire pour financer des travaux destinés à préserver la
+valeur de bâtiments existants et à en moderniser l'équipement;
+e) lorsqu'elle est nécessaire pour couvrir les frais de loyer concernant les unités administratives existantes qui se trouvent déjà dans des locaux loués;
+f) lorsqu'elle est nécessaire au remplacement d'équipements et d'installations
+existants, techniquement obsolètes ou défectueux.
+Art. 16bis6 Dépense nouvelle
+Une dépense est considérée comme nouvelle:
+a) lorsque l'organe compétent pour l'octroi de l'autorisation de dépense dispose d'une liberté d'action relativement grande quant au montant de la dé-
+
+611.1
+-7pense, à la date à laquelle elle sera engagée ou quant à d'autres modalités
+d'exécution essentielles;
+b) lorsqu'une loi qualifie la dépense de nouvelle.
+Art. 176
 Crédit d'engagement
 1
 Un crédit d'engagement est une autorisation de procéder, pour un objectif
@@ -274,12 +296,9 @@ Les tranches de dépenses figurent au budget.
 Un crédit d'engagement est périmé dès que le but est atteint ou que l'autorité
 compétente l'a annulé. A moins que l'autorité compétente ne prévoie des dispositions contraires lors de son octroi, le crédit d'engagement devient caduc
 après huit ans, si les travaux n'ont pas commencé.
-Art. 17
-Crédit d'objet
+Art. 17bis 6 Crédit d'objet
 Le crédit d'objet est un crédit d'engagement concernant un objet unique.
-
-611.1
--7Art. 18
+Art. 18
 Crédit-cadre
 1
 Le crédit-cadre est un crédit d'engagement concernant un programme.
@@ -313,7 +332,9 @@ au Conseil d'Etat de procéder jusqu'à un montant déterminé à une dépense
 concernant un but précis.
 2
 Les dépenses dont la base légale fait défaut lors de l'élaboration ou du vote du
-budget demeurent bloquées jusqu'à l'entrée en vigueur de la base légale.
+
+611.1
+-8budget demeurent bloquées jusqu'à l'entrée en vigueur de la base légale.
 Art. 213
 Crédit supplémentaire
 1
@@ -332,9 +353,7 @@ Art. 224,5 Dépassement, transfert et report de crédit
 1
 Les dépassements de crédits budgétaires sont admis pour les dépenses urgentes ou fixées impérativement dans la loi, ainsi que pour les dépenses couvertes
 durant le même exercice par des recettes correspondantes. Ces dépassements
-
-611.1
--8sont soumis au Grand Conseil dès qu'ils sont connus du Conseil d'Etat, mais
+sont soumis au Grand Conseil dès qu'ils sont connus du Conseil d'Etat, mais
 au plus tard avec le compte.
 2
 Il n’y a pas de transfert de crédit possible sous réserve des exceptions ciaprès. Pour le budget des investissements propres de l’Etat et des subventions
@@ -361,7 +380,10 @@ compte des investissements, hormis ceux qui sont couverts par des recettes
 correspondantes, ainsi que les crédits supplémentaires décidés par le Conseil
 d'Etat, en vertu de l'article 21 alinéa 1 sont en principe compensés par des
 montants correspondants à laisser sous d'autres crédits budgétaires.
-2
+
+611.1
+-92
+
 Aucune compensation de dépassements de crédits budgétaires ne peut être
 effectuée entre le compte de fonctionnement et le compte des investissements.
 3
@@ -382,10 +404,7 @@ budget.
 Art. 244
 Contenu et structure
 1
-La planification intégrée pluriannuelle doit comporter l'inventaire des investissements et des participations aux investissements ordonnés selon leur priorité, de même que les effets et les résultats à produire par l’Etat et son admi-
-
-611.1
--9nistration. La structure de la planification intégrée pluriannuelle reprend celle
+La planification intégrée pluriannuelle doit comporter l'inventaire des investissements et des participations aux investissements ordonnés selon leur priorité, de même que les effets et les résultats à produire par l’Etat et son administration. La structure de la planification intégrée pluriannuelle reprend celle
 du mandat de prestations politique présentée à l’article 15quater.
 2
 Elle donne une vue d'ensemble sur:
@@ -417,7 +436,9 @@ par les départements en termes de mandats de prestations opérationnels selon
 les principes et les modalités définis à l’article 15ter.
 3
 Un projet de budget complémentaire est élaboré si la situation économique le
-requiert. Le Conseil d'Etat peut proposer son approbation sous réserve.
+
+611.1
+- 10 requiert. Le Conseil d'Etat peut proposer son approbation sous réserve.
 4
 Si le budget n'est pas approuvé par le Grand Conseil, le Conseil d'Etat est
 autorisé à engager les dépenses indispensables au fonctionnement de l'administration.
@@ -440,9 +461,7 @@ b) la mention des crédits supplémentaires et des dépassements de crédits, et
 leur justification
 c) un tableau synoptique des crédits d'engagement utilisés et encore disponibles;
 d) un tableau synoptique des cautionnements et des garanties fournis par
-
-611.1
-- 10 l'Etat;
+l'Etat;
 e) un tableau des recettes et des dépenses du compte de fonctionnement indiquant la marge d'autofinancement;
 f) la classification fonctionnelle des dépenses;
 g) des rapports de controlling faisant le point de la mise en œuvre des mandats
@@ -450,18 +469,31 @@ de prestations politiques, résultant de la consolidation des rapports de
 controlling stratégiques et opérationnels.
 
 Section 6: Organes et compétences
-Art. 291,3 Grand Conseil
+Art. 291,3,6 Grand Conseil
 1
-Dans la mesure où des dépenses sans base légale au sens de l'article 3 de la
-présente loi ne sont pas soumises à la votation populaire, elles sont décidées
-par le Grand Conseil et approuvées avec le budget.
+Dans la mesure où les dépenses nouvelles, au sens de l'article 16bis de la présente loi, ne sont pas soumises à la votation populaire, elles sont, sous réserve
+de dispositions légales spéciales, décidées par le Grand Conseil et approuvées
+avec le budget.
 2
-La compétence déléguée au Conseil d'Etat, sur la base de dispositions spéciales, de décider un crédit d'objet est fixée de façon uniforme à un montant de
-deux millions de francs. Le Grand Conseil peut par décision modifier ce montant. Toutes les dispositions légales contraires sont abrogées.
-Art. 30
+La compétence déléguée au Conseil d'Etat, sur la base de dispositions spéciales, de décider un crédit d'engagement concernant une dépense nouvelle est
+fixée de façon uniforme à un montant de deux millions de francs. Le Grand
+Conseil peut, par décision, modifier ce montant.
+Art. 306
 Conseil d'Etat
-Sous réserve de dispositions légales contraires, les dépenses reposant sur une
-base légale sont décidées par le Conseil d'Etat et approuvées avec le budget.
+Sous réserve de dispositions légales contraires, les dépenses liées sont décidées
+par le Conseil d'Etat et approuvées avec le budget.
+Art. 30bis6 Conventions-programmes avec la Confédération
+1
+La compétence de conclure des conventions-programmes avec la Confédération appartient au Conseil d'Etat, sous réserve de l'approbation du Grand
+
+611.1
+- 11 Conseil pour les conventions dont le montant des dépenses brutes à charge du
+canton dépasse dix millions de francs
+2
+Le Conseil d'Etat ne peut déléguer sa compétence ni aux départements ni aux
+services.
+3
+Les conventions-programmes doivent respecter la planification intégrée pluriannuelle.
 Art. 313,4 Décisions
 Le Conseil d'Etat:
 a) élabore les projets de budget, de crédits complémentaires, de crédits supplémentaires et de compte, ainsi que le rapport de gestion adressés au
@@ -485,10 +517,7 @@ seul objet.
 Chaque dépense doit être calculée dans sa globalité. Le fractionnement des
 coûts d'un même objet, pour rester dans les limites de compétences, n'est pas
 admis.
-
-611.1
-- 11 3
-
+3
 Pour la détermination des compétences financières, il est tenu compte de la
 dépense nette pour les participations et subventions de l'Etat, et de la dépense
 brute pour les propres engagements et dépenses. Pour le calcul de la limite de
@@ -501,7 +530,9 @@ Le Conseil d'Etat peut déléguer ses compétences aux départements, services
 ou institutions.
 2
 Une ordonnance du Conseil d'Etat fixe les modalités d'exécution de cette délégation de compétences et les montants jusqu'à concurrence desquels les départements, services et institutions sont autorisés à s'engager et à donner des ordres de paiement dans le cadre du budget.
-Art. 334
+
+611.1
+- 12 Art. 334
 Départements
 1
 Les départements sont responsables:
@@ -538,10 +569,7 @@ de la charge financière.
 4
 Il étudie à intervalles réguliers, à l'intention du Conseil d'Etat également, la
 nécessité et l'opportunité des dépenses de fonctionnement et du compte d'investissement.
-
-611.1
-- 12 5
-
+5
 Sous réserve de dispositions légales contraires, il représente le canton devant
 les tribunaux pour le recouvrement de prétentions financières ou pour la défense d'intérêts patrimoniaux.
 Art. 34bis3 Procédures d'encaissement et de recouvrement
@@ -553,7 +581,10 @@ d'Etat.
 2
 Pour le recouvrement des créances cantonales de droit public, les organes
 chargés des tâches d'encaissement et de recouvrement peuvent consulter et
-utiliser les données fiscales, dans la mesure où celles-ci sont nécessaires à l'accomplissement des tâches précitées. Les données fiscales portées à la connaissance des organes chargés des tâches d’encaissement et de recouvrement sont
+utiliser les données fiscales, dans la mesure où celles-ci sont nécessaires à l'accomplissement des tâches précitées. Les données fiscales portées à la connais-
+
+611.1
+- 13 sance des organes chargés des tâches d’encaissement et de recouvrement sont
 protégées par le secret de fonction selon l’article 12 de la loi sur le statut des
 fonctionnaires du 11 mai 1983.
 3
@@ -585,10 +616,7 @@ Art. 36
 But, contenu et genre de haute surveillance et de surveillance
 1
 La haute surveillance et la surveillance de la gestion administrative ont pour
-but de s'assurer de la juste application des principes de la gestion administra-
-
-611.1
-- 13 tive, à savoir: la légalité, la proportionnalité, l'efficacité et la rationalité.
+but de s'assurer de la juste application des principes de la gestion administrative, à savoir: la légalité, la proportionnalité, l'efficacité et la rationalité.
 2
 Entre autres tâches:
 a) elles apprécient l'organisation et la marche des services, notamment en matière de gestion du personnel, de locaux et de matériel; elles agissent de
@@ -602,7 +630,9 @@ de s'assurer de la juste application des principes de la gestion financière pr�
 2
 Il comprend notamment:
 a) l'examen de l'engagement des dépenses;
-b) l'examen des projets de lois, d'arrêtés et de contrats en ce qui concerne leurs
+
+611.1
+- 14 b) l'examen des projets de lois, d'arrêtés et de contrats en ce qui concerne leurs
 incidences financières;
 c) la vérification du budget, du compte, des crédits d'engagement et de la
 comptabilité;
@@ -641,9 +671,7 @@ Conseil et les commissions des finances et de gestion dans l'exercice de leurs
 tâches de contrôle.
 2
 L'Inspection des finances est organiquement autonome et indépendante. Elle
-
-611.1
-- 14 est rattachée administrativement à la Présidence du Conseil d'Etat. Son chef et
+est rattachée administrativement à la Présidence du Conseil d'Etat. Son chef et
 les réviseurs sont nommés par le Conseil d'Etat, la commission des finances
 entendue. L'Inspection des finances a tout pouvoir d'investigation et peut effectuer son contrôle à l'improviste et en tout temps, sur sa propre initiative ou
 sur mandat confié par le Conseil d'Etat ou les commissions des finances et de
@@ -654,7 +682,9 @@ L'inspection des finances a notamment pour tâches:
 a) de contrôler sur le plan fiduciaire l'ensemble de la gestion financière du canton à toutes les phases de l'exécution du budget et de l'établissement du
 compte de l'Etat;
 b) d'organiser sur le plan technique et de surveiller les contrôles que doivent
-tenir les services et les offices pour leurs crédits et leurs crédits d'engagement;
+
+611.1
+- 15 tenir les services et les offices pour leurs crédits et leurs crédits d'engagement;
 c) de contrôler si l'emploi des crédits est conforme aux décisions des instances
 compétentes;
 d) de vérifier les comptabilités et les inventaires;
@@ -695,10 +725,7 @@ Documentation et renseignements
 1
 La chancellerie d'Etat communique à l'inspection des finances les objets acceptés en votation populaire, ainsi que toutes les décisions du Grand Conseil
 et du Conseil d'Etat relatives à la gestion financière. Les départements et les
-tribunaux transmettent à l'inspection des finances les instructions et les dispo-
-
-611.1
-- 15 sitions arrêtées en exécution des décisions précitées.
+tribunaux transmettent à l'inspection des finances les instructions et les dispositions arrêtées en exécution des décisions précitées.
 2
 Sur requête directe de l'inspection des finances, les institutions soumises à
 son contrôle lui remettent toutes les pièces et renseignements utiles.
@@ -714,7 +741,9 @@ L'Inspection des finances consigne par écrit le résultat de toutes ses investi
 des commissions des finances et de gestion du Grand Conseil.
 2
 Elle donne connaissance à l'instance contrôlée de ses observations. Celles-ci
-sont accompagnées d'une proposition.
+
+611.1
+- 16 sont accompagnées d'une proposition.
 3
 Lorsqu'une observation ou une proposition n'est pas liquidée dans le délai
 fixé par l'inspection des finances, celle-ci soumet le cas, accompagné d'une
@@ -743,8 +772,10 @@ Dispositions d'exécution
 Le Conseil d'Etat arrête les dispositions d'exécution de la présente loi dans des
 ordonnances et des règlements. Le règlement concernant l'Inspection des finances est soumis à l'approbation du Grand Conseil.
 Art. 53
-Modifications de dispositions en vigueur
 1
+
+Modifications de dispositions en vigueur
+
 Le Conseil d'Etat désignera un autre organe que l'inspection des finances pour
 l'accomplissement des tâches qui lui étaient dévolues par les dispositions existantes et qui ne concernent pas le contrôle de la gestion financière.
 Il s'agit notamment:
@@ -753,9 +784,7 @@ Il s'agit notamment:
 2
 En application de l'article 29, alinéa 2, de la présente loi, sont notamment
 modifiées les lois citées ci-après:
-
-611.1
-- 16 a) sans objet par la loi du 9 octobre 1996 sur la santé;
+a) sans objet par la loi du 9 octobre 1996 sur la santé;
 b) article 118bis (nouveau), de la loi du 4 juillet 1962 sur l'instruction publique: cf. loi sur l'instruction publique;
 c) abrogé par la modification de la loi sur les routes;
 d) sans objet par la loi sur l'agriculture du 28 septembre 1993;
@@ -763,7 +792,9 @@ e) article 17, alinéa 2, de la loi du 5 juillet 1932 sur les cours d'eau: voir 
 sur les cours d'eau;
 f) article 8, alinéa 1, de la loi du 3 février 1975 sur l'encouragement des entreprises de transports publics: voir cette loi.
 g) sans objet par la loi du 20 mars 1986 sur l'intégration et l'aide sociale.
-Art. 54
+
+611.1
+- 17 Art. 54
 Règlements existants
 Tant que les règlements d'application ne sont pas adoptés, les règlements existants restent en vigueur pour autant qu'ils ne soient pas en contradiction avec
 les dispositions de la présente loi.
@@ -805,6 +836,11 @@ RO/VS 2005, 43
 5
 Modification du 10 mai 2007: n.t.: art. 22
 BO No 24/2007
+6
+Modification du 13 septembre 2007: n.: art.
+16bis, 30bis; n.t.: art. 16, 17, 29, 30 (valable
+jusqu’au 31.12.2010)
+BO No 52/2007
 a.: abrogé; n .: nouveau; n.t.: nouvelle teneur
 
 Entrée en
@@ -818,3 +854,5 @@ vigueur
 
 1.5.2005
 1.12.2007
+
+1.1.2008
