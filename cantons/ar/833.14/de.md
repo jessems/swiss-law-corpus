@@ -3,13 +3,13 @@ jurisdiction: "AR"
 number: "833.14"
 title: "Gesetz über die Einführung des Bundesgesetzes über die Krankenversicherung"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/187106/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/187107/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1819"
 format: "pdf"
 ---
 
-818
+1022
 
 Ausserrhodische Gesetzessammlung
 
@@ -19,29 +19,32 @@ Gesetz
 über die Einführung des Bundesgesetzes
 über die Krankenversicherung
 (EG zum KVG)
-Änderung vom 17. Dezember 2002
-Der Regierungsrat des Kantons Appenzell A.Rh.
+Änderung vom 24. September 20071)
+Der Kantonsrat von Appenzell Ausserrhoden
 beschliesst:
+
 I.
 Das Gesetz vom 28. April 1996 über die Einführung des Bundesgesetzes über
 die Krankenversicherung (EG zum KVG) wird wie folgt geändert:
-Art. 9
+Art. 6
+Der Kantonsrat legt im Rahmen des Budgets jährlich die Höhe der Prämienverbilligung fest.
+Art. 7
 
-Einsprache und Beschwerde
+Finanzierung
 
 1
 
-Gegen Verfügungen über die Versicherungspflicht und über Prämienverbilligungen kann innerhalb von 30 Tagen bei der verfügenden Stelle Einsprache
-erhoben werden; davon ausgenommen sind prozess- und verfahrensleitende
-Verfügungen. Einer Einsprache gegen Verfügungen betreffend die Versicherungspflicht kommt keine aufschiebende Wirkung zu. Im Übrigen sind die Bestimmungen der Bundesgesetzgebung über den Allgemeinen Teil des Sozialversicherungsrechts1) zum Einspracheverfahren sinngemäss anwendbar.
-2
-Gegen Einspracheentscheide von Versicherern und gegen andere Einspracheentscheide oder Verfügungen, gegen welche eine Einsprache ausgeschlossen ist, kann innerhalb von 30 Tagen Beschwerde beim Verwaltungsgericht erhoben werden. Einer Beschwerde gegen Verfügungen betreffend die
-Versicherungspflicht kommt keine aufschiebende Wirkung zu.
-(Abs. 3 unverändert)
+Die nach Abzug der Bundesbeiträge und der Verwaltungskosten verbleibenden jährlichen Aufwendungen werden je zur Hälfte vom Kanton und den
+Gemeinden getragen.
 
+2
+
+Das Betreffnis der einzelnen Gemeinden richtet sich nach der Einwohnerzahl2).
 II.
-Diese Änderung tritt am 1. Januar 2003 in Kraft.
+Die Änderung tritt am 1. Januar 2008 in Kraft.
 
 1)
+2)
 
-ATSG (SR 830.1)
+Vgl. Abl. 2007, S. 995 ff.
+Art. 19 Abs. 3 Finanzausgleichsgesetz (bGS 613.1)
