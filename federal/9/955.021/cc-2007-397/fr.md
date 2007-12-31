@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/397"
 title: "Ordonnance de la Commission fédérale des maisons de jeu du 12 juin 2007 concernant les obligations de diligence des maisons de jeu en matière de lutte contre le blanchiment d'argent (Ordonnance de la CFMJ sur le blanchiment d'argent, OBA CFMJ)"
 short: "OBA CFMJ"
 lang: "fr"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/397/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-397-20070701-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/397/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-397-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
