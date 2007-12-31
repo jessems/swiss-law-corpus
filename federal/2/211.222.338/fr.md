@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1977/1931_1931_1931"
 title: "Ordonnance du 19 octobre 1977 sur le placement d'enfants (OPE)"
 short: "OPE"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1931_1931_1931/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1931_1931_1931-20030101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1931_1931_1931/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1931_1931_1931-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,15 +17,15 @@ réglant le placement d’enfants
 211.222.338
 
 (OPEE)1
-du 19 octobre 1977 (Etat le 25 février 2003)
+du 19 octobre 1977 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 316, al. 2, du code civil (CC)2,
-vu l’art. 26 de la loi fédérale du 22 juin 2001 relative à la Convention de La Haye
-sur l’adoption et aux mesures de protection de l’enfant en cas d’adoption
-internationale (LF-CLaH)3,
-vu l’art. 25, al. 1, de la loi fédérale du 26 mars 1931 sur le séjour et l’établissement
-des étrangers4,5
+vu l’art. 26 de la loi fédérale du 22 juin 2001 relative à la
+Convention de La Haye sur l’adoption et aux mesures de protection
+de l’enfant en cas d’adoption internationale (LF-CLaH)3
+vu l’art. 30, al. 1, let. c, de la loi fédérale du 16 décembre 2005
+sur les étrangers (LEtr)4,5
 arrête:
 
 Section 1
@@ -57,8 +57,8 @@ Les dispositions de droit public assurant la protection des mineurs, notamment d
 
 RO 1977 1931
 1
-Nouvelle teneur selon le ch. I de l’O du 29 nov. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 4167; 2003 374).
+Nouvelle teneur selon le ch. I de l'O du 29 nov. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 4167, 2003 374).
 2
 RS 210
 3
@@ -66,22 +66,20 @@ RS 211.221.31
 4
 RS 142.20
 5
-Nouvelle teneur selon le ch. I de l’O du 29 nov. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 4167).
+Nouvelle teneur selon le ch. I 1 de l'O du 24 oct. 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 5627).
 
 1
 
 211.222.338
-
 Art. 26
 
 Dispositions complémentaires et d'exécution du CC
 
 Autorités compétentes
 
-1 Les
+1 Les autorités suivantes (dénommées ci-après «les autorités») sont compétentes
 
-autorités suivantes (dénommées ci-après «les autorités») sont compétentes
 pour délivrer l’autorisation et pour exercer la surveillance:
 a.
 
@@ -93,9 +91,9 @@ b.
 s’agissant du placement en vue d’adoption, l’autorité centrale du canton de
 domicile du requérant, instituée conformément à l’art. 316, al. 1bis, CC.
 
-2 Les cantons peuvent charger d’autres autorités ou offices d’assumer les tâches
-visées à l’al. 1, let. a.
+2 Les cantons peuvent charger d’autres autorités ou offices d’assumer les tâches vi-
 
+sées à l’al. 1, let. a.
 Art. 3
 
 Droit cantonal
@@ -145,9 +143,9 @@ b.
 
 Lorsque l’enfant ne passe pas les fins de semaine chez ses parents nourriciers.
 
-Nouvelle teneur selon le ch. I de l’O du 29 nov. 2002, en vigueur depuis le 1er janv. 2003
+Nouvelle teneur selon le ch. I de l'O du 29 nov. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 4167).
-Nouvelle teneur selon le ch. I de l’O du 29 nov. 2002, en vigueur depuis le 1er janv. 2003
+Nouvelle teneur selon le ch. I de l'O du 29 nov. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 4167).
 
 Placement d'enfants à des fins d'entretien et en vue d'adoption
@@ -157,9 +155,9 @@ Placement d'enfants à des fins d'entretien et en vue d'adoption
 3 Les cantons peuvent renoncer à subordonner au régime de l’autorisation le place-
 
 ment d’un enfant dans sa parenté.
-Conditions générales mises à l’autorisation8
-
 Art. 5
+
+Conditions générales mises à l’autorisation8
 
 1 L’autorisation ne peut être délivrée que si les qualités personnelles, les aptitudes
 
@@ -182,16 +180,16 @@ que s’il existe un motif important.
 parents nourriciers doivent produire une déclaration du représentant légal
 compétent selon le droit du pays d’origine de l’enfant qui indique le motif du placement en Suisse. Lorsque cette déclaration n’est pas rédigée dans l’une des langues
 officielles de la Suisse, l’autorité peut en exiger la traduction.
+
 3 Les parents nourriciers doivent s’engager par écrit à pourvoir à l’entretien de
+
 l’enfant en Suisse comme si celui-ci était le leur et quelle que soit l’évolution du lien
 nourricier ainsi qu’à rembourser à la collectivité publique les frais d’entretien de
 l’enfant que celle-ci a assumés à leur place.
-
 Art. 6a11
 Art. 6b12
 
-Placement d’enfants de nationalité étrangère à des conditions
-facilitées
+Placement d’enfants de nationalité étrangère à des conditions facilitées
 
 Les dispositions fixées à l'article 6 ne s’appliquent pas lorsqu’il s’agit de placer un
 enfant de nationalité étrangère qui a vécu jusqu’alors à l’étranger et qui:13
@@ -224,7 +222,6 @@ Nouvelle teneur selon le ch. I de l'O du 29 nov. 2002, en vigueur depuis le 1er 
 3
 
 211.222.338
-
 Art. 7
 
 Dispositions complémentaires et d'exécution du CC
@@ -242,16 +239,15 @@ Art. 8
 Autorisation
 
 1 Les parents nourriciers doivent requérir l’autorisation avant d’accueillir l’enfant.
-2 L’autorisation leur est délivrée pour un enfant déterminé; elle peut être limitée
+2 L’autorisation leur est délivrée pour un enfant déterminé; elle peut être limitée dans
 
-dans le temps et assortie de charges et conditions.
+le temps et assortie de charges et conditions.
 3 L’enfant doit être convenablement assuré contre la maladie et les accidents ainsi
 
 qu’en matière de responsabilité civile.15
 4 L’autorisation délivrée pour l’accueil d’un enfant de nationalité étrangère qui a
-vécu jusqu’alors à l’étranger (art. 6) ne produit ses effets que lorsque le visa est
-accordé ou que l’octroi de l’autorisation de séjour est assuré (art. 8a).16
 
+vécu jusqu’alors à l’étranger (art. 6) ne produit ses effets que lorsque le visa est accordé ou que l’octroi de l’autorisation de séjour est assuré (art. 8a).16
 Art. 8a17
 
 Police cantonale des étrangers
@@ -261,8 +257,8 @@ Police cantonale des étrangers
 enfant de nationalité étrangère qui a vécu jusqu’alors à l’étranger, accompagnée de
 son rapport sur la famille nourricière.
 2 La police des étrangers décide de l’octroi du visa ou de l’assurance de l’octroi de
-l’autorisation de séjour pour l’enfant et communique sa décision à l’autorité.
 
+l’autorisation de séjour pour l’enfant et communique sa décision à l’autorité.
 Art. 8b18
 
 Obligation d'informer
@@ -310,9 +306,11 @@ Surveillance
 
 riciers des visites aussi fréquentes qu’il le faudra, mais une au moins par an.
 2 La personne chargée de ces visites doit s’assurer que les conditions auxquelles est
+
 subordonné le placement sont remplies; elle conseille les parents nourriciers et les
 aide à surmonter les difficultés qui se présentent.
 3 L’autorité peut renoncer à exiger ces visites lorsque la surveillance des conditions
+
 de placement peut être exercée de manière suffisante soit par le représentant légal,
 soit par celui qui a ordonné le placement ou y a procédé ou que d’autres raisons
 permettent de conclure que toute atteinte portée aux intérêts de l’enfant paraît exclue.
@@ -377,8 +375,8 @@ l’ensemble des circonstances, notamment les mobiles des futurs parents
 adoptifs, permettent de prévoir que l’adoption servira au bien de l’enfant.
 
 2 Les aptitudes des futurs parents adoptifs feront l’objet d’une attention particulière
-s’il existe des circonstances pouvant rendre leur tâche difficile, notamment:
 
+s’il existe des circonstances pouvant rendre leur tâche difficile, notamment:
 a.
 
 lorsqu’il est à craindre, au vu de l’âge de l’enfant, en particulier lorsqu’il a
@@ -391,8 +389,7 @@ lorsque l’enfant est handicapé physiquement ou mentalement;
 
 c.
 
-lorsqu’il s’agit de placer simultanément plusieurs enfants dans la même
-famille;
+lorsqu’il s’agit de placer simultanément plusieurs enfants dans la même famille;
 
 d.
 
@@ -416,9 +413,10 @@ Conditions supplémentaires d’octroi de l’autorisation s’agissant
 de l’accueil d’enfants originaires de l’étranger
 
 1 Lorsqu’un enfant ayant vécu jusqu’alors à l’étranger est placé en vue d’adoption,
-les futurs parents adoptifs doivent, en sus des conditions fixées à l’art. 11b, être
-prêts à accepter cet enfant avec ses particularités et lui apprendre à connaître son
-pays d’origine d’une manière adaptée à son âge.
+
+les futurs parents adoptifs doivent, en sus des conditions fixées à l’art. 11b, être prêts
+à accepter cet enfant avec ses particularités et lui apprendre à connaître son pays
+d’origine d’une manière adaptée à son âge.
 2 Ils doivent par ailleurs présenter:
 
 a.
@@ -442,9 +440,9 @@ la déclaration d’une autorité compétente selon le droit du pays d’origine
 l’enfant certifiant que celui-ci peut être confié à de futurs parents adoptifs en
 Suisse.
 
-3 Lorsque les documents visés à l’al. 2 ne sont pas rédigés dans une des langues
+3 Lorsque les documents visés à l’al. 2 ne sont pas rédigés dans une des langues offi-
 
-officielles de la Suisse, l’autorité peut en exiger la traduction.
+cielles de la Suisse, l’autorité peut en exiger la traduction.
 
 6
 
@@ -480,10 +478,15 @@ Autorisation
 
 futurs parents adoptifs doivent requérir l’autorisation avant d’accueillir
 l’enfant.
-2 L’autorisation peut être limitée dans le temps et assortie de conditions et de charges.
+
+2 L’autorisation peut être limitée dans le temps et assortie de conditions et de char-
+
+ges.
 3 L’enfant doit être convenablement assuré contre la maladie et les accidents ainsi
+
 qu’en matière de responsabilité civile.
 4 En cas d’accueil d’enfants originaires de l’étranger, l’autorité doit attirer l’attention
+
 des futurs parents adoptifs sur l’obligation d’entretien au sens de l’art. 20 LF-CLaH.
 5 L’autorisation délivrée pour l’accueil d’un enfant de nationalité étrangère ne pro-
 
@@ -495,7 +498,6 @@ Autorisation provisoire d’accueillir un enfant ayant vécu jusqu’alors
 à l’étranger
 
 1 Lorsque les futurs parents adoptifs remplissent les conditions prévues aux art. 11b
-
 et 11c, al. 1, l’autorisation provisoire d’accueillir un enfant ayant vécu jusqu’alors à
 l’étranger, en vue de son adoption, peut leur être délivrée même si cet enfant n’est
 pas encore déterminé.
@@ -530,10 +532,11 @@ conditions.
 Dispositions complémentaires et d'exécution du CC
 
 4 L’enfant ne peut être accueilli en Suisse par ses futurs parents adoptifs qu’une fois
+
 que le visa a été accordé ou que l’octroi de l’autorisation de séjour a été assuré.
 5 Après que l’enfant est entré sur le territoire suisse, l’autorité statue sur l’octroi
-d’une autorisation définitive.
 
+d’une autorisation définitive.
 Art. 11h
 
 Police cantonale des étrangers
@@ -577,16 +580,16 @@ Art. 11j
 
 Renvois à diverses dispositions
 
-Les art. 9, 10 et 11 de la présente ordonnance sont applicables par analogie à la
-modification des conditions de placement, à la surveillance et au retrait de l’autorisation.
+Les art. 9, 10 et 11 de la présente ordonnance sont applicables par analogie à la modification des conditions de placement, à la surveillance et au retrait de l’autorisation.
 
 Section 3
 
 Placement à la journée
 
 Art. 12
-1 Les personnes qui, publiquement, s’offrent à accueillir régulièrement dans leur
-foyer, à la journée et contre rémunération, des enfants de moins de 12 ans doivent
+1 Les personnes qui, publiquement, s’offrent à accueillir régulièrement dans leur fo-
+
+yer, à la journée et contre rémunération, des enfants de moins de 12 ans doivent
 l’annoncer à l’autorité.
 
 8
@@ -600,6 +603,7 @@ Placement d'enfants à des fins d'entretien et en vue d'adoption
 s’appliquent par analogie à la surveillance qu’exerce l’autorité en cas de placement à
 la journée (art. 5 et 10).
 3 Lorsqu’il est impossible de remédier à des manques ou de surmonter des difficultés
+
 en prenant d’autres mesures, ou que celles-ci apparaissent d’emblée insuffisantes,
 l’autorité interdit aux parents nourriciers d’accueillir d’autres enfants; elle en informe les représentants légaux des pensionnaires.
 
@@ -622,15 +626,13 @@ ou de leur faire suivre un traitement;
 b.
 
 Plusieurs enfants de moins de 12 ans, placés régulièrement à la journée
-(crèches,garderies et autres établissements analogues).
+(crèches, garderies et autres établissements analogues).
 
 2 Sont dispensés de requérir l’autorisation officielle:
 
 a.
 
-Les institutions cantonales, communales ou privées d’utilité publique
-soumises à une surveillance spéciale par la législation scolaire, sanitaire ou
-sociale;
+Les institutions cantonales, communales ou privées d’utilité publique soumises à une surveillance spéciale par la législation scolaire, sanitaire ou sociale;
 
 b.
 
@@ -672,16 +674,20 @@ d.
 
 L’aménagement et l’équipement des locaux destinés à la vie domestique, à
 l’enseignement et aux loisirs.
+
 9
 
 211.222.338
 
 Dispositions complémentaires et d'exécution du CC
 
-2 Lorsque l’institution dépend d’une personne morale, la demande doit être accompagnée d’un exemplaire de ses statuts ainsi que de renseignements sur ses organes.
-3 L’autorité peut exiger toute pièce justificative et demander des renseignements
-complémentaire s.
+2 Lorsque l’institution dépend d’une personne morale, la demande doit être accom-
 
+pagnée d’un exemplaire de ses statuts ainsi que de renseignements sur ses organes.
+3 L’autorité
+
+peut exiger toute pièce justificative et demander des renseignements
+complémentaire s.
 Art. 15
 
 Conditions dont dépend l’autorisation
@@ -695,9 +701,8 @@ des enfants semblent assurées;
 
 b.
 
-Si les qualités personnelles, l’état de santé, les aptitudes éducatives et la formation du directeur de l’établissement et de ses collaborateurs leur
-permettent d’assumer leur tâche et si l’effectif du personnel est suffisant par
-rapport au nombre des pensionnaires;
+Si les qualités personnelles, l’état de santé, les aptitudes éducatives et la formation du directeur de l’établissement et de ses collaborateurs leur permettent d’assumer leur tâche et si l’effectif du personnel est suffisant par rapport
+au nombre des pensionnaires;
 
 c.
 
@@ -715,13 +720,12 @@ Si l’établissement a une base économique sûre;
 
 f.
 
-Si les pensionnaires sont assurés convenablement contre la maladie et les
-accidents ainsi qu’en matière de responsabilité civile.
+Si les pensionnaires sont assurés convenablement contre la maladie et les accidents ainsi qu’en matière de responsabilité civile.
 
 2 Avant de délivrer l’autorisation l’autorité détermine de manière appropriée si les
+
 conditions d’accueil sont remplies, notamment en procédant à des visites, en ayant
 des entretiens, en prenant des renseignements et, s’il le faut, en recourant à des experts.
-
 Art. 16
 
 Autorisation
@@ -754,8 +758,8 @@ Lieu de séjour antérieur;
 
 c.
 
-Désignation du représentant légal et de celui qui a ordonné le placement ou
-y a procédé;
+Désignation du représentant légal et de celui qui a ordonné le placement ou y
+a procédé;
 
 Placement d'enfants à des fins d'entretien et en vue d'adoption
 
@@ -789,8 +793,7 @@ notamment les décisions d’agrandir, de transférer ou de cesser l’exploitat
 sionnaires doit être annoncé, surtout les maladies graves, les accidents ou les décès.
 3 L’autorisation délivrée ne peut être maintenue que si le bien-être des pensionnaires
 
-est assuré; au besoin, elle peut être modifiée et assortie de nouvelles charges et
-conditions.
+est assuré; au besoin, elle peut être modifiée et assortie de nouvelles charges et conditions.
 Art. 19
 
 Surveillance
@@ -798,12 +801,12 @@ Surveillance
 1 Les établissements reçoivent la visite d’un représentant qualifié de l’autorité aussi
 
 souvent que cela est nécessaire, mais au moins une fois tous les deux ans.
-2 Le représentant de l’autorité doit se renseigner de manière appropriée, notamment
+2 Le représentant de l’autorité doit se renseigner de manière appropriée, notamment à
 
-à l’occasion d’entretiens, sur l’état des pensionnaires et sur la manière dont on s’occupe d’eux.
-3 Il veille à ce que les conditions dont dépend l’autorisation soient remplies et que
+l’occasion d’entretiens, sur l’état des pensionnaires et sur la manière dont on s’occupe d’eux.
+3 Il veille à ce que les conditions dont dépend l’autorisation soient remplies et que les
 
-les charges et conditions s’y rapportant soient exécutées.
+charges et conditions s’y rapportant soient exécutées.
 Art. 20
 
 Retrait de l’autorisation
@@ -814,6 +817,7 @@ personnes expérimentées de donner des conseils ou d’intervenir, l’autorit�
 pour remédier aux manques constatés; elle en informe l’organisme avant la charge
 de l’institution.
 2 L’autorité peut soumettre l’établissement à une surveillance spéciale et arrêter à cet
+
 effet des prescriptions particulières.
 3 Si ces mesures n’ont pas d’effet ou apparaissent d’emblée insuffisantes, l’autorité
 
@@ -849,9 +853,8 @@ Des parents nourriciers qui accueillent des enfants pour la journée, en indiqua
 
 c.
 
-Des institutions, en indiquant l’identité du directeur et, le cas échéant,
-l’organisme qui a la charge de l’institution, le nombre des mineurs, les
-résultats des visites et, le cas échéant, les mesures prises.
+Des institutions, en indiquant l’identité du directeur et, le cas échéant, l’organisme qui a la charge de l’institution, le nombre des mineurs, les résultats
+des visites et, le cas échéant, les mesures prises.
 
 2 Le droit cantonal peut prévoir que d’autres données seront recueillies.22
 3 Le Département fédéral de justice et police peut ordonner l’établissement de statis-
@@ -868,15 +871,15 @@ Art. 23
 
 Communications
 
-1 Le contrôle des habitants de la commune doit annoncer à l’autorité les enfants
+1 Le contrôle des habitants de la commune doit annoncer à l’autorité les enfants nou-
 
-nouvellement arrivés, en âge de scolarité ou n’ayant pas encore 15 ans révolus, s’ils
+vellement arrivés, en âge de scolarité ou n’ayant pas encore 15 ans révolus, s’ils
 n’habitent pas chez leurs parents.
 2 Lorsque l’autorité apprend qu’un enfant sera placé chez des parents nourriciers
+
 domiciliés en dehors de son arrondissement, elle en informe l’autorité compétente;
 cette disposition est applicable par analogie en cas de changement de domicile des
 parents nourriciers.
-
 Art. 24
 
 Entraide juridique et administrative
@@ -914,7 +917,9 @@ Sanctions25
 
 tionnellement ou par négligence, ne remplit pas les obligations qui résultent de la
 présente ordonnance ou d’une décision prise en venu de celle-ci.26
-2 Lorsqu’une amende d’ordre a été prononcée, l’autorité peut, en cas de récidive intentionnelle, menacer le contrevenant des arrêts ou de l’amende pour insoumission à
+2 Lorsqu’une amende d’ordre a été prononcée, l’autorité peut, en cas de récidive in-
+
+tentionnelle, menacer le contrevenant des arrêts ou de l’amende pour insoumission à
 une décision de l’autorité, selon l’article 292 du code pénal suisse27.
 3 Les autorités ou les fonctionnaires qui, dans l’exercice de leurs fonctions, consta-
 
@@ -939,17 +944,15 @@ Art. 28
 
 Placements en cours
 
-1 Les autorisations délivrées jusqu’au 31 décembre 1977 en vertu du droit cantonal
+1 Les autorisations délivrées jusqu’au 31 décembre 1977 en vertu du droit cantonal et
 
-et qui devraient aussi être requises en vertu de la présente ordonnance restent en vigueur; au besoin, elles seront adaptées au nouveau droit jusqu’au 31 décembre 1978.
+qui devraient aussi être requises en vertu de la présente ordonnance restent en vigueur; au besoin, elles seront adaptées au nouveau droit jusqu’au 31 décembre 1978.
 2 Dans tous les cas, la surveillance est régie par les dispositions de la présente or-
 
 donnance.
-3 Une autorisation doit être demandée jusqu’au 30 juin 1978 pour les placements
+3 Une autorisation doit être demandée jusqu’au 30 juin 1978 pour les placements qui,
 
-qui, selon le droit actuel, ne sont pas soumis au régime de l’autorisation, mais qui en
-exigent une selon le nouveau droit; cette disposition s’applique par analogie aux
-communications prescrites par le nouveau droit.
+selon le droit actuel, ne sont pas soumis au régime de l’autorisation, mais qui en exigent une selon le nouveau droit; cette disposition s’applique par analogie aux communications prescrites par le nouveau droit.
 24
 25
 26
@@ -965,7 +968,6 @@ RS 210
 13
 
 211.222.338
-
 Art. 29
 
 Dispositions complémentaires et d'exécution du CC
@@ -977,9 +979,9 @@ Abrogation du droit cantonal
 sitions cantonales sur la protection des mineurs vivant en dehors de leur foyer sont
 abrogées dès l’entrée en vigueur de la présente ordonnance.
 2 Les dispositions cantonales sur l’organisation de la protection des mineurs vivant
+
 en dehors de leur foyer restent en vigueur aussi longtemps que les cantons n’en ont
 pas édicté d’autres.
-
 Art. 30
 
 Entrée en vigueur
