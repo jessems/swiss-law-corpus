@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "866.1.1"
 title: "Gesetz über die Beschäftigung und die Arbeitslosenhilfe"
 lang: "fr"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/23591/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/23593/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5350"
 format: "pdf"
 ---
@@ -198,11 +198,13 @@ mise en place d’un nombre suffisant de mesures relatives au marché du
 travail.
 Art. 13
 Commissions tripartites
-1 Le Conseil d’Etat désigne les membres des commissions tripartites
+Le Conseil d’Etat désigne les membres des commissions tripartites
 prévues à l’article 85c LACI.
 2 Il fixe, après consultation des partenaires sociaux, le nombre des
 commissions tripartites.
 3 Un règlement détermine leur organisation et leurs compétences.
+1
+
 Art. 14
 Commission cantonale de l’emploi
 1 Il est institué, sous le nom de Commission cantonale de l’emploi (ciaprès : la Commission), une commission consultative pour les questions de
@@ -292,8 +294,11 @@ annoncés.
 SECTION 2
 Application de la LACI
 Art. 19
+
 Caisse publique de chômage
+
 1 L’Etat de Fribourg gère une caisse publique de chômage, au sens de
+
 l’article 77 LACI, sous le nom de Caisse publique de chômage du canton
 de Fribourg (ci-après : la Caisse publique).
 2 La Caisse publique est un établissement autonome, sans personnalité
@@ -320,11 +325,8 @@ Conception.
 CHAPITRE III
 Mesures complémentaires cantonales de réinsertion professionnelle
 Art. 22
-
 Nature des mesures
-
 1 L’Etat met en place des mesures (ci-après : les mesures cantonales) en
-
 vue de garantir la réinsertion professionnelle des demandeurs d’emploi et
 des chômeurs.
 2 Ces mesures ne constituent pas des prestations au sens de la loi sur l’aide
@@ -334,11 +336,8 @@ normes qualitatives que celles qui sont destinées aux chômeurs pris en
 charge par la LACI, mais sont quantitativement limitées aux quotas dont
 disposent les offices régionaux.
 Art. 23
-
 Ayants droit
-
 1 On considère comme ayants droit les demandeurs d’emploi qui :
-
 a) sont inscrits auprès d’un office régional ;
 b) sont aptes au placement (art. 15 LACI) ;
 c) se rendent une fois par mois auprès de l’office régional pour un
@@ -369,18 +368,15 @@ Art. 24
 Exclusion du droit aux prestations
 
 2 Quiconque refuse une mesure ordonnée par l’autorité compétente ou ne
-se présente pas à l’office régional pour l’entretien mensuel de conseil ou de
-contrôle voit son droit aux prestations suspendu, à moins que la mesure ne
-puisse être raisonnablement exigée.
+se présente pas à l’office régional pour l’entretien mensuel de conseil ou
+de contrôle voit son droit aux prestations suspendu, à moins que la mesure
+ne puisse être raisonnablement exigée.
 3 Le droit aux prestations est rétabli avec effet à la date à laquelle l’ayant
 droit déclare, par écrit, accepter la mesure.
 
 Art. 25
-
 Genres de prestations
-
 1 L’Etat octroie les mesures cantonales suivantes :
-
 a) la clarification des aptitudes professionnelles et l’encadrement par les
 offices régionaux ;
 b) les programmes de qualification auprès d’entreprises, de collectivités
@@ -399,7 +395,6 @@ a) Office régional
 ayants droit, les conseille, les contrôle et les place selon les modalités
 prévues pour les demandeurs d’emploi soumis au droit fédéral.
 2 ...
-
 9
 
 Emploi et aide aux chômeurs – L
@@ -421,7 +416,6 @@ charge particulière dans des programmes de qualification.
 2 Le programme de qualification consiste en une occupation qualifiante de
 durée déterminée auprès d’entreprises, de collectivités publiques ou
 d’association à but non lucratif.
-
 Art. 31
 b) Obligations de l’organisateur
 1 L’organisateur du programme de qualification s’engage à former le
@@ -438,13 +432,14 @@ d’emploi ainsi que les critères déterminant la contribution de
 l’organisateur.
 Art. 32
 c) Conditions à remplir par l’entreprise
-1 Une entreprise peut organiser des programmes de qualification aux
+Une entreprise peut organiser des programmes de qualification aux
 conditions suivantes :
 a) ne pas avoir procédé à des licenciements économiques durant les dixhuit derniers mois ;
 b) respecter les conventions collectives de travail, les contrats types de
 travail et les usages professionnels et locaux.
 2 Le règlement définit le nombre de programmes que l’entreprise peut
 organiser ainsi que les modalités d’exécution.
+1
 
 10
 
@@ -499,12 +494,16 @@ Conseil d’Etat est compétent pour réduire ou augmenter, jusqu’à
 concurrence de 20 francs par habitant, la contribution des communes selon
 les besoins du Fonds de l’emploi.
 Art. 40
+
 Garantie de l’Etat
+
 1 L’Etat veille à ce que le Fonds de l’emploi couvre les dépenses selon
+
 l’article 39 al. 1 pendant six mois au moins.
 2 A défaut, il verse une contribution complémentaire.
 SECTION 2
 Voies de droit
+
 Art. 41
 Principe
 Les décisions prises en application de la présente loi sont sujettes à
@@ -522,7 +521,7 @@ peuvent, dans les trente jours, faire l’objet d’une opposition auprès des
 caisses de chômage.
 2ter Les décisions rendues sur opposition selon les alinéas précédents
 peuvent, dans les trente jours, faire l’objet d’un recours auprès du Tribunal
-administratif.
+cantonal.
 3 Les articles 100 à 103 LACI demeurent réservés.
 Art. 43
 ...
