@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/392_392_392"
 title: "Bundesgesetz vom 6. Oktober 1989 über die Arbeitsvermittlung und den Personalverleih (Arbeitsvermittlungsgesetz, AVG)"
 short: "AVG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/392_392_392/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-392_392_392-20070101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/392_392_392/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-392_392_392-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -340,13 +340,13 @@ c.
 kein anderes Gewerbe betreibt, welches die Interessen von Arbeitnehmern
 oder von Einsatzbetrieben gefährden könnte.
 
-2 Die für die Leitung verantwortlichen Personen müssen:
-
 5
 
 823.11
 
 Arbeitsmarkt und Arbeitsbeschaffung
+
+2 Die für die Leitung verantwortlichen Personen müssen:
 
 a.
 
@@ -414,20 +414,20 @@ die Bewilligungsvoraussetzungen nicht mehr erfüllt.
 2 Erfüllt der Verleiher einzelne der Bewilligungsvoraussetzungen nicht mehr, so hat
 
 ihm die Bewilligungsbehörde vor dem Entzug der Bewilligung eine Frist zur Wiederherstellung des rechtmässigen Zustandes zu setzen.
+
+6
+
+Arbeitsvermittlungsgesetz
+
 Art. 17
+
+823.11
 
 Auskunftspflicht
 
 1 Der Verleiher muss der Bewilligungsbehörde auf Verlangen alle erforderlichen
 
 Auskünfte erteilen und die nötigen Unterlagen vorlegen.
-
-6
-
-Arbeitsvermittlungsgesetz
-
-823.11
-
 2 Besteht der begründete Verdacht, dass jemand ohne Bewilligung gewerbsmässig
 
 Arbeitnehmer an Dritte verleiht, so kann die Bewilligungsbehörde von allen Beteiligten Auskünfte verlangen.
@@ -481,14 +481,6 @@ d.
 
 die Arbeitszeiten;
 
-e.
-
-der Lohn, allfällige Spesen und Zulagen sowie die Abzüge für die Sozialversicherung;
-
-f.
-
-die Leistungen bei Überstunden, Krankheit, Mutterschaft, Unfall, Militärdienst und Ferien;
-
 Eingefügt durch Art. 2 Ziff. 4 des BB vom 17. Dez. 2004 über die Genehmigung und
 Umsetzung des Prot. über die Ausdehnung des Freizügigkeitsabkommens auf die neuen
 EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits und der
@@ -499,9 +491,18 @@ flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. April 2006
 7
 
 823.11
-g.
 
 Arbeitsmarkt und Arbeitsbeschaffung
+
+e.
+
+der Lohn, allfällige Spesen und Zulagen sowie die Abzüge für die Sozialversicherung;
+
+f.
+
+die Leistungen bei Überstunden, Krankheit, Mutterschaft, Unfall, Militärdienst und Ferien;
+
+g.
 
 die Termine für die Auszahlung des Lohnes, der Zulagen und übrigen Leistungen.
 
@@ -547,12 +548,6 @@ verbindlich erklärter Gesamtarbeitsvertrag einen obligatorischen Beitrag an Wei
 für den Verleiher, wobei die Beiträge anteilsmässig nach Massgabe der Dauer des
 Einsatzes zu leisten sind. Der Bundesrat regelt die Einzelheiten.
 
-2 Das im allgemein verbindlich erklärten Gesamtarbeitsvertrag zur Kontrolle vor-
-
-gesehene paritätische Organ ist zur Kontrolle des Verleihers berechtigt. Bei nicht
-geringfügigen Verstössen muss es dem kantonalen Arbeitsamt Meldung erstatten
-und kann dem fehlbaren Verleiher:
-
 9
 10
 
@@ -570,6 +565,11 @@ Arbeitsvermittlungsgesetz
 
 823.11
 
+2 Das im allgemein verbindlich erklärten Gesamtarbeitsvertrag zur Kontrolle vor-
+
+gesehene paritätische Organ ist zur Kontrolle des Verleihers berechtigt. Bei nicht
+geringfügigen Verstössen muss es dem kantonalen Arbeitsamt Meldung erstatten
+und kann dem fehlbaren Verleiher:
 a.
 
 nach Massgabe des Gesamtarbeitsvertrages eine Konventionalstrafe auferlegen;
@@ -631,10 +631,6 @@ nichtig.
 
 eine Entschädigung verlangen kann, wenn der Einsatz weniger als drei Monate
 gedauert hat und der Arbeitnehmer weniger als drei Monate nach Ende dieses Einsatzes in den Einsatzbetrieb übertritt.
-4 Die Entschädigung darf nicht höher sein als der Betrag, den der Einsatzbetrieb dem
-Verleiher bei einem dreimonatigen Einsatz für Verwaltungsaufwand und Gewinn zu
-bezahlen hätte. Das bereits geleistete Entgelt für Verwaltungsaufwand und Gewinn
-muss der Verleiher anrechnen.
 
 11
 
@@ -647,6 +643,10 @@ Ausländer, in Kraft seit 1. Jan. 2008 (SR 142.20).
 
 Arbeitsmarkt und Arbeitsbeschaffung
 
+4 Die Entschädigung darf nicht höher sein als der Betrag, den der Einsatzbetrieb dem
+Verleiher bei einem dreimonatigen Einsatz für Verwaltungsaufwand und Gewinn zu
+bezahlen hätte. Das bereits geleistete Entgelt für Verwaltungsaufwand und Gewinn
+muss der Verleiher anrechnen.
 5 Verfügt der Verleiher nicht über die erforderliche Bewilligung, so ist der Verleih-
 
 vertrag nichtig. In diesem Fall sind die Bestimmungen des Obligationenrechts12 über
@@ -1216,6 +1216,13 @@ neten Informationssystem ein Verzeichnis über die bewilligten, privaten Vermitt
 2 Das Verzeichnis kann besonders schützenswerte Daten über den Entzug, die Auf-
 
 hebung oder die Nichterteilung einer Bewilligung enthalten.
+Art. 36
+
+Arbeitsmarktbeobachtung
+
+1 Der Bundesrat ordnet die zur Arbeitsmarktbeobachtung erforderlichen Erhebungen
+
+an.35
 
 31
 32
@@ -1237,13 +1244,6 @@ Eingefügt durch Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
 
 Arbeitsmarkt und Arbeitsbeschaffung
 
-Art. 36
-
-Arbeitsmarktbeobachtung
-
-1 Der Bundesrat ordnet die zur Arbeitsmarktbeobachtung erforderlichen Erhebungen
-
-an.35
 2 Die Arbeitsämter beobachten die Lage und Entwicklung des Arbeitsmarktes in
 
 ihren Kantonen. Sie erstatten dem SECO Bericht über die Arbeitsmarktlage sowie
@@ -1273,10 +1273,19 @@ mindestens eine kantonale Behörde für die Verfügungen der Arbeitsämter;
 
 b.38 das Bundesverwaltungsgericht für die erstinstanzlichen Verfügungen von
 Bundesbehörden;
-c.39 das Bundesgericht nach Massgabe des Bundesgerichtsgesetzes vom 17. Juni
+c.39
+
+das Bundesgericht nach Massgabe des Bundesgerichtsgesetzes vom 17. Juni
 200540;
+
 d.
 
+...41
+
+3 Das Verfahren vor den kantonalen Behörden richtet sich nach dem kantonalen Ver-
+
+fahrensrecht, soweit das Bundesrecht nichts anderes bestimmt. Für das Verfahren
+vor den Bundesbehörden gelten die allgemeinen Bestimmungen über die Bundesrechtspflege.42
 35
 36
 37
@@ -1285,10 +1294,9 @@ d.
 39
 40
 41
+42
 
 18
-
-...41
 
 Fassung gemäss Anhang Ziff. 14 des Bundesstatistikgesetzes vom 9. Okt. 1992, in Kraft
 seit 1. Aug. 1993 (SR 431.01).
@@ -1304,17 +1312,14 @@ in Kraft seit 1. Jan. 2007 (SR 173.32).
 SR 173.110
 Aufgehoben durch Anhang Ziff. 101 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+Fassung des Satzes gemäss Anhang Ziff. 101 des Verwaltungsgerichtsgesetzes vom
+17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32).
 
 Arbeitsvermittlungsgesetz
 
 823.11
 
-3 Das Verfahren vor den kantonalen Behörden richtet sich nach dem kantonalen Ver-
-
-fahrensrecht, soweit das Bundesrecht nichts anderes bestimmt. Für das Verfahren
-vor den Bundesbehörden gelten die allgemeinen Bestimmungen über die Bundesrechtspflege.42
-
-8. Kapitel: Strafbestimmungen
+8. Kapitel: Strafbestimmungen43
 Art. 39
 1 Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich:
 
@@ -1327,7 +1332,7 @@ b.
 als Vermittler oder Verleiher Ausländer entgegen den ausländerrechtlichen
 Vorschriften vermittelt oder als Arbeitnehmer anstellt. Vorbehalten bleibt
 eine zusätzliche Bestrafung nach Artikel 23 des Bundesgesetzes vom
-26. März 193143 über Aufenthalt und Niederlassung der Ausländer.
+26. März 193144 über Aufenthalt und Niederlassung der Ausländer.
 
 2 Mit Busse bis zu 40 000 Franken wird bestraft, wer vorsätzlich:
 
@@ -1362,12 +1367,24 @@ seine Schweigepflicht verletzt (Art. 7, 18 und 34).
 
 lung nach Absatz 1 oder Absatz 2 Buchstaben b–f begeht. In leichten Fällen kann
 von einer Bestrafung Umgang genommen werden.
+4 Mit Gefängnis oder Busse bis zu 40 000 Franken wird bestraft, wer durch unrich-
 
-42
+tige oder irreführende Angaben oder durch Verschweigen wesentlicher Tatsachen
+eine Bewilligung erwirkt.
+5 Auf Widerhandlungen in Geschäftsbetrieben sind die Artikel 6 und 7 des Verwal-
+
+tungsstrafrechtsgesetzes vom 26. März 193145 anwendbar.
+6 Die Strafverfolgung ist Sache der Kantone.
+
 43
 
-Fassung des Satzes gemäss Anhang Ziff. 101 des Verwaltungsgerichtsgesetzes vom
-17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32).
+44
+
+45
+
+Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
+von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
 [BS 1 121; AS 1949 221, 1987 1665, 1988 332, 1990 1587 Art. 3 Abs. 2, 1991 362
 Ziff. II 11 1034 Ziff. III, 1995 146, 1999 1111 2262 Anhang Ziff. 1, 2000 1891 Ziff. IV 2,
 2002 685 Ziff. I 1 701 Ziff. I 1 3988 Anhang Ziff. 3, 2003 4557 Anhang Ziff. II 2,
@@ -1375,20 +1392,13 @@ Ziff. II 11 1034 Ziff. III, 1995 146, 1999 1111 2262 Anhang Ziff. 1, 2000 1891 Z
 Art. 18 Ziff. 1 2197 Anhang Ziff. 3 3459 Anhang Ziff. 1 4745 Anhang Ziff. 1, 2007 359
 Anhang Ziff. 1. AS 2007 5437 Anhang Ziff. I]. Siehe heute: das BG vom 16. Dez. 2005
 über die Ausländerinnen und Ausländer (SR 142.20).
+SR 313.0
 
 19
 
 823.11
 
 Arbeitsmarkt und Arbeitsbeschaffung
-
-4 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer durch
-
-unrichtige oder irreführende Angaben oder durch Verschweigen wesentlicher Tatsachen eine Bewilligung erwirkt.44
-5 Auf Widerhandlungen in Geschäftsbetrieben sind die Artikel 6 und 7 des Verwal-
-
-tungsstrafrechtsgesetzes vom 26. März 193145 anwendbar.
-6 Die Strafverfolgung ist Sache der Kantone.
 
 9. Kapitel: Schlussbestimmungen
 Art. 40
@@ -1419,14 +1429,6 @@ Art. 96 Abs. 4
 ...
 2 Es werden aufgehoben:
 
-44
-45
-46
-47
-48
-
-20
-
 a.
 
 das Bundesgesetz vom 22. Juni 195147 über die Arbeitsvermittlung;
@@ -1436,18 +1438,7 @@ b.
 das Bundesgesetz vom 22. März 188848 betreffend den Geschäftsbetrieb von
 Auswanderungsagenturen.
 
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-SR 313.0
-SR 837.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-[AS 1951 1211]
-[BS 10 232]
-
-Arbeitsvermittlungsgesetz
-
 Art. 43
-
-823.11
 
 Übergangsbestimmungen
 
@@ -1461,7 +1452,22 @@ zu ihrem Ablauf, mindestens aber bis zum Ablauf der einjährigen Übergangsfrist
 
 treten dieses Gesetzes abgeschlossen worden sind, müssen innert sechs Monaten
 angepasst werden.
+
+46
+47
+48
+
+20
+
+SR 837.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+[AS 1951 1211]
+[BS 10 232]
+
+Arbeitsvermittlungsgesetz
+
 Art. 44
+
+823.11
 
 Referendum und Inkrafttreten
 
