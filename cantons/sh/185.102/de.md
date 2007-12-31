@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "185.102"
 title: "Reglement der Verwaltungskommission zur Verordnung über die Kantonale Pensionskasse Schaffhausen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/74413/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/74415/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14735"
 format: "pdf"
 ---
@@ -98,15 +98,17 @@ Spesenvergütungen an das Staatspersonal.
 
 Vorsorgeplan
 
-§ 13
+§ 13 3)
 Grunddaten
 
 Der Vorsorgeplan basiert auf folgenden Modellannahmen:
 Jährlicher Teuerungsausgleich:
-Verzinsung des Altersguthabens:
 
 1.5 %
-2.5 %
+
+Verzinsung des Altersguthabens:
+
+2.75%
 
 Modelllohnentwicklung
 Massgebliches
@@ -289,364 +291,371 @@ Lohnentwicklung
 
 1.60 %
 
-Die Erhöhung bezieht sich auf die versicherte Besoldung und ist auf den ersten Januar nach Vollendung des entsprechenden Alterjahres
+Die Erhöhung bezieht sich auf die versicherte Besoldung und ist auf den ersten Januar nach Vollendung des entsprechenden Altersjahres
 gerechnet.
-§ 14
+§ 14 3)
 Richtwerte
 
 Die Richtwerte der Altersguthaben am Ende des Kalenderjahres nach der Verbuchung der jährlichen Altersgutschriften und Zinsen sind in der
 folgenden Tabelle nach dem Alter der Versicherten in Prozent der versicherten Besoldung zusammengestellt:
+
 Vorsorgeplan Standard
-Massgebliches Alter
-
-Richtwert
-
-Massgebliches Alter
 
 Vorsorgeplan Plus
+
+Massgeb-liches
+Alter
+
 Richtwert
 
-Massgebliches Alter
+Massgeb-liches
+Alter
 
 Richtwert
 
-Massgebliches Alter
+Massgeb-liches
+Alter
+
+Richtwert
+
+Massgeb-liches
+Alter
 
 Richtwert
 
 25
 
-10
+11
 
 46
 
-315
+356
 
 25
 
-10
+11
 
 46
 
-321
+362
 
 26
 
-19
+22
 
 47
 
-340
+382
 
 26
 
-19
+22
 
 47
 
-350
+393
 
 27
 
-29
+32
 
 48
 
-364
+409
 
 27
 
-29
+32
 
 48
 
-380
+425
 
 28
 
-38
+43
 
 49
 
-389
+436
 
 28
 
-38
+43
 
 49
 
-410
+458
 
 29
-
-48
-
-50
-
-414
-
-29
-
-48
-
-50
-
-441
-
-30
-
-58
-
-51
-
-442
-
-30
-
-58
-
-51
-
-474
-
-31
-
-70
-
-52
-
-470
-
-31
-
-70
-
-52
-
-508
-
-32
-
-82
-
-53
-
-498
-
-32
-
-82
-
-53
-
-542
-
-33
-
-94
 
 54
+
+50
+
+464
+
+29
+
+54
+
+50
+
+491
+
+30
+
+65
+
+51
+
+494
+
+30
+
+65
+
+51
 
 527
 
+31
+
+78
+
+52
+
+525
+
+31
+
+78
+
+52
+
+564
+
+32
+
+92
+
+53
+
+557
+
+32
+
+92
+
+53
+
+602
+
 33
 
-94
+106
 
 54
 
-576
+588
 
-34
-
-106
-
-55
-
-555
-
-34
+33
 
 106
 
+54
+
+640
+
+34
+
+119
+
 55
 
-610
+620
 
-35
+34
 
-118
+119
 
-56
-
-585
-
-35
-
-118
-
-56
-
-647
-
-36
-
-132
-
-57
-
-616
-
-36
-
-132
-
-57
-
-683
-
-37
-
-146
-
-58
-
-647
-
-37
-
-146
-
-58
-
-720
-
-38
-
-161
-
-59
+55
 
 678
 
+35
+
+133
+
+56
+
+654
+
+35
+
+133
+
+56
+
+717
+
+36
+
+150
+
+57
+
+687
+
+36
+
+150
+
+57
+
+757
+
+37
+
+167
+
+58
+
+721
+
+37
+
+167
+
+58
+
+798
+
 38
 
-161
+185
 
 59
 
-758
+756
+
+38
+
+185
+
+59
+
+838
 
 39
 
-176
+203
 
 60
 
-709
+790
 
 39
 
-176
+203
 
 60
 
-795
+880
 
 40
 
-191
+220
 
 61
 
-740
+825
 
 40
 
-191
+220
 
 61
 
-833
+921
 
 41
 
-211
+242
 
 62
 
-772
+861
 
 41
 
-211
+242
 
 62
 
-871
+963
 
 42
 
-231
+264
 
 63
 
-804
+896
 
 42
 
-231
+264
 
 63
 
-910
+1006
 
 43
 
-250
+285
 
 64
 
-836
+932
 
 43
 
-250
+285
 
 64
 
-943
+1043
 
 44
 
-270
+307
 
 65
 
-868
+969
 
 44
 
-270
+307
 
 65
 
-975
+1080
 
 45
 
-291
+330
 
 45
 
-291
+330
 
-§ 15
+§ 15 3)
 Umwandlungs-sätze
+1Der Umwandlungssatz in Prozenten zur Bestimmung der jährlichen Rente ist der folgenden Tabelle zu entnehmen. Für Bruchteile von Jahren
 
-Der Umwandlungssatz zur Bestimmung der jährlichen Rente ist der folgenden Tabelle zu entnehmen. Für Bruchteile von Jahren werden
-Zwischenwerte berechnet. Die Umwandlungssätze basieren auf der VZ 2000 und einem technischen Zinssatz von 4%.
+werden Zwischenwerte berechnet. Die Umwandlungssätze basieren auf der VZ 2005 und einem technischen Zinssatz von 3.5%.
 Massgebliches Umwandlungssatz Massgebliches
 Alter
 Alter
@@ -655,33 +664,98 @@ Umwandlungssatz
 
 60
 
-6.19
+5.58
 
-64
+66
 
-6.78
+6.43
 
 61
 
-6.32
+5.70
+
+67
+
+6.61
+
+62
+
+5.83
+
+68
+
+6.79
+
+63
+
+5.97
+
+69
+
+7.00
+
+64
+
+6.11
+
+70
+
+7.22
 
 65
 
-6.95
+6.27
+
+2 Versicherten mit Geburtsjahrgang 1950 oder älter werden die Umwandlungssätze auf den 31. Dezember 2007 gerechnet nach folgender
+
+Tabelle festgeschrieben. Bei der Berechnung der Altersrente gilt dann der höhere der beiden Umwandlungssätze nach Abs. 1 oder Abs. 2.
+Massgebliches Umwandlungssatz Massgebliches
+Alter
+Alter
+
+Umwandlungssatz
+
+57
+
+5.81
 
 62
 
 6.46
 
-66
+58
 
-7.15
+5.93
 
 63
 
 6.62
 
-§ 16
+59
+
+6.06
+
+64
+
+6.78
+
+60
+
+6.19
+
+65
+
+6.95
+
+61
+
+6.32
+
+66
+
+7.15
+
+§ 16 3)
 Beitrag
 
 Die Aktiv-Versicherten und die Arbeitgeber leisten folgende Beiträge in Prozenten der versicherten Besoldung:
@@ -701,83 +775,83 @@ Totalbeitrag
 
 18 bis 24
 
-1.00
+0.800
 
-0.00
+0.000
 
-1.00
+0.800
 
-1.50
+1.200
 
 25 bis 30
 
-2.50
+2.000
 
-5.00
+5.500
 
-7.50
+7.500
 
-11.25
+11.250
 
 31 bis 35
 
-2.50
+2.000
 
-6.00
+6.500
 
-8.50
+8.500
 
-12.75
+12.750
 
 36 bis 40
 
-2.50
+2.000
 
-6.50
+7.000
 
-9.00
+9.000
 
-13.50
+13.500
 
 41 bis 45
 
-2.50
+2.000
 
-7.00
+7.750
 
-9.50
+9.750
 
-14.25
+14.625
 
 46 bis 50
 
-2.50
+2.000
 
-8.00
+8.750
 
-10.50
+10.750
 
-15.75
+16.125
 
 51 bis 55
 
-2.50
+2.000
 
-8.50
+9.250
 
-11.00
+11.250
 
-16.50
+16.875
 
 56 bis 65
 
-2.50
+2.000
 
-9.00
+9.500
 
-11.50
+11.500
 
-17.25
+17.250
 
 Vorsorgeplan Plus
 Aktiv-Versicherte
@@ -794,100 +868,100 @@ Totalbeitrag
 
 18 bis 24
 
-1.00
+0.800
 
-0.00
+0.000
 
-1.00
+0.800
 
-1.50
+1.200
 
 25 bis 30
 
-2.50
+2.000
 
-5.00
+5.500
 
-7.50
+7.500
 
-11.25
+11.250
 
 31 bis 35
 
-2.50
+2.000
 
-6.00
+6.500
 
-8.50
+8.500
 
-12.75
+12.750
 
 36 bis 40
 
-2.50
+2.000
 
-6.50
+7.000
 
-9.00
+9.000
 
-13.50
+13.500
 
 41 bis 45
 
-2.50
+2.000
 
-7.00
+7.750
 
-9.50
+9.750
 
-14.25
+14.625
 
 46 bis 50
 
-2.50
+2.000
 
-13.25
+14.125
 
-15.75
+16.125
 
-15.75
+16.125
 
 51 bis 55
 
-2.50
+2.000
 
-14.00
+14.875
 
-16.50
+16.875
 
-16.50
+16.875
 
 56 bis 63
 
-2.50
+2.000
 
-14.75
+15.250
 
-17.25
+17.250
 
-17.25
+17.250
 
 64 bis 65
 
-2.50
+2.000
 
-9.00
+9.500
 
-11.50
+11.500
 
-17.25
+17.250
 
-§ 17
+§ 17 3)
 Risikobeitrag der Arbeitgeber
 
-0.5% der Gesamtsumme der versicherten Besoldungen gelten als Risikobeitrag der Arbeitgeber und sind in den Arbeitgeberbeiträgen von § 16
+0.25% der Gesamtsumme der versicherten Besoldungen gelten als Risikobeitrag der Arbeitgeber und sind in den Arbeitgeberbeiträgen von § 16
 eingerechnet.
-§ 18
+§ 18 3)
 Altersgut-schriften
 
 Am Ende des Kalenderjahres oder bei Beendigung der Versicherungspflicht werden dem Alterssparkonto gemäss nachfolgender Tabelle die
@@ -903,51 +977,51 @@ Altersgutschrift
 
 25 bis 30
 
-10.00
+11.000
 
-10.00
+11.000
 
 31 bis 35
 
-12.50
+14.000
 
-12.50
+14.000
 
 36 bis 40
 
-15.00
+17.500
 
-15.00
+17.500
 
 41 bis 45
 
-20.00
+21.250
 
-20.00
+21.250
 
 46 bis 50
 
-23.00
+24.000
 
-28.25
+29.375
 
 51 bis 55
 
-25.00
+26.500
 
-30.50
+32.125
 
 56 bis 63
 
-26.25
+27.250
 
-32.00
+33.000
 
 64 bis 65
 
-26.00
+27.250
 
-26.00
+27.250
 
 4.
 
@@ -975,7 +1049,6 @@ zurückgezogen werden.
 
 werden, wenn die Vorbezüge zurückbezahlt sind. Nach vollendetem 57. Altersjahr wird der mögliche Einkaufsbetrag um den Vorbezug für
 Wohneigentum reduziert.
-
 6 Von den Begrenzungen ausgenommen sind Wiedereinkäufe nach einer Ehescheidung oder nach einer Auflösung einer eingetragenen
 
 Partnerschaft.
@@ -1038,7 +1111,7 @@ Die Höhe der provisorischen Rente gemäss § 63 Abs. 1 der Pensionskassenverord
 
 Überbrückungsrente
 
-§ 26
+§ 26 3)
 Überbrückungs-rente
 1 Eine Überbrückungsrente gemäss § 60 der Pensionskassenverordnung kann längstens bis zum Erreichen des ordentlichen AHV-Alters bezogen
 
@@ -1058,15 +1131,15 @@ Abzug
 4 Jahre
 3 Jahre
 
-33 %
-27 %
-21 %
+27.5 %
+23 %
+18.5 %
 
 2 Jahre
 1 Jahr
 
-15 %
-8%
+13 %
+7%
 
 8.
 
@@ -1158,6 +1231,9 @@ Amtsblatt 2007, S. 189
 2) Fassung gemäss B der Verwaltungskommission vom 16. März 2007,
 
 in Kraft getreten am 1. April 2007 (Amtsblatt 2007, S. 499).
+3) Fassung gemäss B der Verwaltungskommission vom 17. Oktober
+
+2007, in Kraft getreten am 1. Januar 2008, (Amtsblatt 2007, S. 1969).
 
 Anhang zum Reglement der Verwaltungskommission zur Verordnung über die Kantonale
 Pensionskasse Schaffhausen
@@ -1165,7 +1241,7 @@ Pensionskasse Schaffhausen
 
 Höhe des Zinssatzes der Altersguthaben für die Aktiv-Versicherten
 
-Das Altersguthaben der Aktiv-Versicherten wird mit einem Satz von jährlich 2.5% verzinst.
+Das Altersguthaben der Aktiv-Versicherten wird mit einem Satz von jährlich 2.75 % verzinst. 3)
 2.
 
 Sonderbeiträge gemäss § 27 des Reglements der Verwaltungskommission
