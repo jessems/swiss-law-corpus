@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "836.01"
 title: "LOI sur les allocations familiales"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/108576/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/108628/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20447"
 format: "pdf"
 ---
 
-Adopté le 30.11.1954, entrée en vigueur le 01.01.1955 - Etat au 01.01.2007 (en vigueur)
+Adopté le 30.11.1954, entrée en vigueur le 01.01.1955 - Etat au 01.01.2008 (en vigueur)
 
 LOI
 sur les allocations familiales
@@ -48,18 +48,19 @@ Elle est exemptée de tous les impôts cantonaux et communaux, y compris du droi
 a. de l'impôt foncier communal sans défalcation des dettes;
 b. du droit de mutation sur les transferts immobiliers;
 c. de l'impôt sur les gains immobiliers.
+
 Art. 3 2
 1
 
 Le Conseil d'Etat reçoit tous pouvoirs:
-a. pour conclure avec un ou plusieurs cantons des arrangements à l'effet de coordonner la législation vaudoise avec celle
-de ces cantons;
-b. pour déroger, lorsque les circonstances le justifient, à l'article 9, alinéa 2, à l'article 13 et à l'article 14 ci-après, en
-particulier pour alléger les formalités qui incombent aux personnes soumises à la présente loi, ainsi que pour harmoniser
-celle-ci avec la législation des autres cantons ou des autres pays;
-c. pour étendre aux enfants demeurant hors de Suisse le bénéfice des allocations familiales prévues au chapitre IV ci-après
-et, en cas de concours de droits résultant de la législation cantonale et de la législation étrangère, décider quelle est la
-législation applicable.
+a. pour conclure avec un ou plusieurs cantons des arrangements à l'effet de coordonner la législation vaudoise
+avec celle de ces cantons;
+b. pour déroger, lorsque les circonstances le justifient, à l'article 9, alinéa 2, à l'article 13 et à l'article 14 ci-après,
+en particulier pour alléger les formalités qui incombent aux personnes soumises à la présente loi, ainsi que pour
+harmoniser celle-ci avec la législation des autres cantons ou des autres pays;
+c. pour étendre aux enfants demeurant hors de Suisse le bénéfice des allocations familiales prévues au chapitre IV
+ci-après et, en cas de concours de droits résultant de la législation cantonale et de la législation étrangère,
+décider quelle est la législation applicable.
 
 Chapitre II
 
@@ -71,11 +72,12 @@ Art. 4 4, 5, 6, 10
 Sont obligatoirement affiliées à la Caisse générale, sous réserve des articles 3, lettre a, 4a, 5 et 8:
 1. les personnes tant physiques que morales :
 – qui ont leur domicile dans le Canton de Vaud, pour les travailleurs à leur service;
-– qui ont un siège ou une succursale dans le Canton de Vaud, pour les travailleurs au service de ce siège ou de cette
-succursale;
-– qui, sans avoir leur domicile, un siège ou une succursale dans le Canton de Vaud, y ont des travailleurs à leur
-service, pour ceux de ces derniers qui y sont domiciliés;
+– qui ont un siège ou une succursale dans le Canton de Vaud, pour les travailleurs au service de ce siège ou
+de cette succursale;
+– qui, sans avoir leur domicile, un siège ou une succursale dans le Canton de Vaud, y ont des travailleurs à
+leur service, pour ceux de ces derniers qui y sont domiciliés;
 2. l'administration cantonale et les administrations communales.
+
 2
 
 La Caisse générale dresse l'état des personnes et administrations auxquelles la présente loi est applicable. En cas de
@@ -113,29 +115,30 @@ Art. 6 3, 4, 5, 6, 7
 
 Pour être reconnues, les caisses professionnelles et interprofessionnelles de compensation pour allocations familiales
 doivent:
-1. grouper dans le Canton de Vaud au moins les deux tiers des employeurs de la profession ou des entreprises réunissant
-ensemble au moins trois cents travailleurs;
+1. grouper dans le Canton de Vaud au moins les deux tiers des employeurs de la profession ou des entreprises
+réunissant ensemble au moins trois cents travailleurs;
 2. fournir les sûretés prévues dans l'arrêté d'application A;
-3. avoir leur siège principal dans le Canton de Vaud et avoir été fondées sur l'initiative d'une association professionnelle
-ou interprofessionnelle représentative dans le Canton de Vaud d'une profession, d'un groupe de professions, ou d'un
-secteur économique déterminé. Par décision du conseil d'administration de la Caisse générale peuvent, cependant, être
-reconnues les caisses professionnelles dont le siège principal ne se trouve pas dans le Canton de Vaud mais dont
-l'activité s'étend à l'ensemble ou à une partie importante du territoire suisse et qui ont été fondées sur l'initiative d'une
-association professionnelle suisse;
-4. adopter pour les taux de cotisations et d'allocations un barème uniforme pour tous les affiliés. Pour les caisses qui
-exercent leur activité dans plusieurs cantons, le conseil d'administration de la Caisse générale peut autoriser la fixation
-d'un barème spécial de cotisations ou d'allocations pour le Canton de Vaud, à la condition que les affiliés domiciliés
-dans ce dernier ne soient pas financièrement désavantagés par rapport à leurs affiliés des autres cantons;
-5. tenir une comptabilité indépendante indiquant notamment l'état détaillé des frais généraux et présenter toute garantie de
-bonne gestion;
+3. avoir leur siège principal dans le Canton de Vaud et avoir été fondées sur l'initiative d'une association
+professionnelle ou interprofessionnelle représentative dans le Canton de Vaud d'une profession, d'un groupe de
+professions, ou d'un secteur économique déterminé. Par décision du conseil d'administration de la Caisse
+générale peuvent, cependant, être reconnues les caisses professionnelles dont le siège principal ne se trouve pas
+dans le Canton de Vaud mais dont l'activité s'étend à l'ensemble ou à une partie importante du territoire suisse
+et qui ont été fondées sur l'initiative d'une association professionnelle suisse;
+4. adopter pour les taux de cotisations et d'allocations un barème uniforme pour tous les affiliés. Pour les caisses
+qui exercent leur activité dans plusieurs cantons, le conseil d'administration de la Caisse générale peut autoriser
+la fixation d'un barème spécial de cotisations ou d'allocations pour le Canton de Vaud, à la condition que les
+affiliés domiciliés dans ce dernier ne soient pas financièrement désavantagés par rapport à leurs affiliés des
+autres cantons;
+5. tenir une comptabilité indépendante indiquant notamment l'état détaillé des frais généraux et présenter toute
+garantie de bonne gestion;
 6. s'engager à utiliser les cotisations de leurs membres exclusivement au paiement des allocations familiales, à la
 couverture de frais généraux rationnels et à la constitution d'un fonds de réserve;
-7. s'engager à payer les allocations familiales en se conformant aux modalités de paiement prévues au chapitre IV. Pour
-les caisses professionnelles dont le siège principal ne se trouve pas dans le Canton de Vaud, s'engager à payer des
-allocations familiales au moins égales à celles de la Caisse générale;
+7. s'engager à payer les allocations familiales en se conformant aux modalités de paiement prévues au chapitre IV.
+Pour les caisses professionnelles dont le siège principal ne se trouve pas dans le Canton de Vaud, s'engager à
+payer des allocations familiales au moins égales à celles de la Caisse générale;
 8. prendre l'engagement d'affecter à une oeuvre sociale en faveur de la famille, dans le cadre professionnel ou
-interprofessionnel ou sur le plan général, le solde actif en cas de liquidation, dans la mesure où ce solde n'est pas
-ristourné aux cotisants.
+interprofessionnel ou sur le plan général, le solde actif en cas de liquidation, dans la mesure où ce solde n'est
+pas ristourné aux cotisants.
 2
 
 Les caisses reconnues sont tenues de faire homologuer par le conseil d'administration de la Caisse générale l'adoption et la
@@ -156,14 +159,15 @@ Art. 7 5, 6
 1
 
 Les caisses professionnelles ou interprofessionnelles de compensation pour allocations familiales ont la faculté:
-1. de participer administrativement à la gestion d'autres oeuvres sociales professionnelles ou interprofessionnelles, mais à
-la condition de tenir des comptes séparés pour cette gestion;
+1. de participer administrativement à la gestion d'autres oeuvres sociales professionnelles ou interprofessionnelles,
+mais à la condition de tenir des comptes séparés pour cette gestion;
 2. d'obtenir du personnel de leurs affiliés, avec le consentement des associations des travailleurs intéressés, une
 participation directe ou indirecte au paiement des allocations;
-3. de fixer les montants de celles-ci à des chiffres supérieurs aux montants des allocations prévues dans la présente loi et
-d'instituer d'autres prestations en faveur des familles de leurs membres ou des familles des travailleurs de ces derniers;
-4. d'organiser le contrôle paritaire de leur gestion, lequel est obligatoire pour les caisses professionnelles lorsque les
-associations représentatives des travailleurs concernés le demandent.
+3. de fixer les montants de celles-ci à des chiffres supérieurs aux montants des allocations prévues dans la
+présente loi et d'instituer d'autres prestations en faveur des familles de leurs membres ou des familles des
+travailleurs de ces derniers;
+4. d'organiser le contrôle paritaire de leur gestion, lequel est obligatoire pour les caisses professionnelles lorsque
+les associations représentatives des travailleurs concernés le demandent.
 
 836.01
 
@@ -174,10 +178,10 @@ Art. 8 6
 
 Toute personne physique ou morale et toute administration occupant dans le Canton de Vaud plus de trois cents personnes
 peut être libérée par le conseil d'administration de la Caisse générale de l'obligation d'être affiliée à celle-ci:
-1. si elle s'engage à payer à son personnel, en se conformant aux modalités de paiement du chapitre IV, des allocations
-familiales au moins égales à celles que verse la caisse professionnelle ou interprofessionnelle à laquelle elle adhérerait à
-défaut d'une telle libération; en cas de doute, les allocations devront être au moins égales à celles que verse la Caisse
-générale;
+1. si elle s'engage à payer à son personnel, en se conformant aux modalités de paiement du chapitre IV, des
+allocations familiales au moins égales à celles que verse la caisse professionnelle ou interprofessionnelle à
+laquelle elle adhérerait à défaut d'une telle libération; en cas de doute, les allocations devront être au moins
+égales à celles que verse la Caisse générale;
 2. si elle fournit les sûretés prévues par arrêté du Conseil d'Etat A.
 2
 
@@ -254,32 +258,35 @@ Art. 10
 
 Allocations
 
-2, 3, 4, 5, 6, 9, 13, 18
+2, 3, 4, 5, 6, 9, 13, 18, 20
 
 1
 
 Les travailleurs, pour leurs enfants résidant en Suisse, et les travailleurs suisses ou ressortissants de l'un des Etats
 membres de l'Union européenne ou de l'Association européenne de libre échange, pour leurs enfants résidant dans l'un de
 ces états, ont droit aux allocations familiales suivantes :
-1. Une allocation pour enfant, de CHF 180.- au moins, dès le mois de la naissance, à la fin du mois au cours duquel
-l'enfant atteint l'âge de 16 ans.
-2. Une allocation de formation professionnelle, de CHF 250.- au moins, dès le mois qui suit le début de la formation ou
-des études accomplies en Suisse, jusqu'à la fin de la formation professionnelle ou desdites études, mais au plus tard
-jusqu'à 25 ans révolus ; le droit international demeure toutefois réservé.
-3. Une allocation spéciale, de CHF 250.- au moins, dès le mois qui suit l'accomplissement des 16 ans lorsque l'enfant est
+1.
+2.
+3.
+
+Une allocation pour enfant, de CHF 200.- au moins, dès le mois de la naissance, à la fin du mois au cours
+duquel l'enfant atteint l'âge de 16 ans.
+Une allocation de formation professionnelle, de CHF 250.- au moins, dès le mois qui suit le début de la
+formation ou des études accomplies en Suisse, jusqu'à la fin de la formation professionnelle ou desdites études,
+mais au plus tard jusqu'à 25 ans révolus ; le droit international demeure toutefois réservé.
+Une allocation spéciale, de CHF 250.- au moins, dès le mois qui suit l'accomplissement des 16 ans lorsque
 
 836.01
 
 L. allocations familiales
 
-incapable de gagner sa vie au sens de la législation fédérale sur l'assurance-invalidité, mais au plus tard jusqu'à 20 ans
-révolus.
-4. Une allocation pour famille nombreuse, de CHF 170.- au moins, à l'ayant droit défini à l'article 14 qui a plus de deux
-enfants. Le Conseil d'Etat règle la prise en considération des enfants donnant droit à cette allocation.
+l'enfant est incapable de gagner sa vie au sens de la législation fédérale sur l'assurance-invalidité, mais au plus
+tard jusqu'à 20 ans révolus.
+4. Une allocation pour famille nombreuse, de CHF 170.- au moins, à l'ayant droit défini à l'article 14 qui a plus de
+deux enfants. Le Conseil d'Etat règle la prise en considération des enfants donnant droit à cette allocation.
 5. ...
 6. ...
 2
-
 Le Conseil d'Etat fixe dans le règlement d'application Aà quelles conditions la formation professionnelle, les études ou
 l'incapacité de gain donnent droit aux allocations prévues aux chiffres 2 et 3.
 3
@@ -300,6 +307,7 @@ Art. 10a 13
 En plus des allocations mensuelles prévues à l'article 10, les travailleurs ont droit aux allocations spéciales Asuivantes :
 1. Une allocation de naissance pour toute naissance inscrite dans le registre de l'état civil en Suisse;
 2. Une allocation d'accueil lors du placement en vue d'adoption d'un enfant mineur en Suisse.
+
 2
 
 En cas de naissances multiples, l'allocation prévue au chiffre 1 est doublée; il en va de même de l'allocation du chiffre 2
@@ -315,12 +323,16 @@ travailleurs ainsi que le conseil d'administration de la Caisse générale et le
 Le Conseil d'Etat fixe par voie d'arrêté les renseignements comptables et statistiques que les caisses doivent lui fournir par
 le truchement du conseil d'administration de la Caisse générale. Si les renseignements demandés ne sont pas fournis dans le
 délai imparti, le Conseil d'Etat peut procéder à l'évaluation des données nécessaires.
-Art. 10c 5, 10
+Art. 10c 5, 10, 20
 1
 
-Le montant de l'allocation familiale est proportionnel au nombre d'heures, de jours ou de mois complets de travail. Si, en
-cas de travail à temps partiel, le nombre d'heures de travail n'est pas exactement déterminé, l'arrêté d'application peut fixer
-un autre mode de calcul.
+Les personnes qui paient des cotisations AVS sur un revenu annuel provenant d'une activité salariée et correspondant au
+minimum à la moitié du montant annuel de la rente de vieillesse complète minimale de l'AVS ont droit à des allocations
+entières.
+1bis
+
+Les personnes salariées qui ne réalisent pas le revenu annuel prévu à l'alinéa 1, ont droit à des allocations versées au pro
+rata du temps de travail. L’article 11, alinéa 2 est réservé.
 2
 
 Le montant de l'allocation est versé à l'ayant droit, directement ou par le truchement de l'employeur, au moins une fois par
@@ -328,8 +340,8 @@ mois en cas de travail à temps complet et à des intervalles correspondant en p
 de travail à temps partiel ou temporaire.
 3
 
-Lorsqu'une personne assume seule la garde de l'enfant, l'allocation complète est due si l'ayant droit exerce une activité
-salariée d'au moins 50 pour cent. Si ce taux n'est pas atteint, le mode de calcul fixé à l'alinéa 1 est applicable.
+…
+
 Art. 11 2, 3, 5
 1
 
@@ -352,8 +364,8 @@ Sont considérés comme enfants au sens de la présente loi:
 1. les enfants de parents mariés ou non mariés;
 2. les enfants du conjoint ou du partenaire enregistré;
 3. les enfants reconnus ou adoptés;
-4. les enfants au bénéfice soit d'un jugement déclaratif de paternité, soit d'une contribution d'entretien au sens du Code
-civil A;
+4. les enfants au bénéfice soit d'un jugement déclaratif de paternité, soit d'une contribution d'entretien au sens du
+Code civil A;
 5. les enfants entretenus en exécution d'une obligation alimentaire;
 6. les enfants recueillis à demeure dont le travailleur a la charge effective.
 
@@ -381,20 +393,22 @@ Art. 14 3, 4, 6, 7, 10, 19
 Le droit à l'allocation familiale appartient en priorité au travailleur désigné dans l'ordre suivant:
 1. Pour les parents mariés:
 – le parent qui est salarié à plein temps, si l'autre parent n'est salarié qu'à temps partiel;
-– par moitié à chacun des conjoints si l'un des deux en fait la demande et s'ils sont tous deux salariés à plein temps.
-Sans demande expresse, l'allocation est versée au père;
-– le parent qui a le taux d'activité le plus élevé lorsque les parents exercent tous deux une activité à temps partiel, le
-complément devant être demandé par l'autre parent pour atteindre une allocation entière au maximum;
-– par exception, si seul l'un des conjoints ou des partenaires enregistrés est le parent d'un enfant entretenu dans le
-ménage commun, le droit à l'allocation est réglé comme si les conjoints ou les partenaires étaient tous deux les
-parents de l'enfant.
+– par moitié à chacun des conjoints si l'un des deux en fait la demande et s'ils sont tous deux salariés à plein
+temps. Sans demande expresse, l'allocation est versée au père;
+– le parent qui a le taux d'activité le plus élevé lorsque les parents exercent tous deux une activité à temps
+partiel, le complément devant être demandé par l'autre parent pour atteindre une allocation entière au
+maximum;
+– par exception, si seul l'un des conjoints ou des partenaires enregistrés est le parent d'un enfant entretenu
+dans le ménage commun, le droit à l'allocation est réglé comme si les conjoints ou les partenaires étaient
+tous deux les parents de l'enfant.
 2. Pour les parents séparés judiciairement, divorcés ou dont le partenariat a été dissous :
 – le parent qui détient l'autorité parentale, selon décision judiciaire;
 – le parent qui a la garde de l'enfant;
 – le parent qui contribue pour la majeure partie à l'entretien de l'enfant.
 3. Pour les parents non mariés:
-– Si les parents font ménage commun, le droit à l'allocation est réglé comme si les parents étaient mariés. S'ils ne font
-pas ménage commun, le droit appartient au parent qui détient l'autorité parentale.
+– Si les parents font ménage commun, le droit à l'allocation est réglé comme si les parents étaient mariés.
+S'ils ne font pas ménage commun, le droit appartient au parent qui détient l'autorité parentale.
+
 2
 
 Le tiers faisant ménage commun avec le parent qui a la garde de l'enfant peut revendiquer l'allocation si elle n'est pas due
@@ -550,20 +564,20 @@ L'allocation de maternité est accordée lorsque le revenu familial est inférie
 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité B(ci-après: loi sur les PC AVS/AI).
 
 Allocations familiales
+4
 
 836.01
-
-4
 
 Le Conseil d'Etat Cfixe par voie réglementaire:
 1. les modalités d'évaluation du revenu familial net;
 2. le montant mensuel de l'allocation;
-3. les conditions d'octroi à la mère d'une allocation complémentaire destinée à compenser tout ou partie de sa perte de gain
-non couverte par des prestations d'assurances; il règle en outre le cas particulier de la femme qui travaille dans
-l'entreprise de son mari ou de la personne avec laquelle elle vit maritalement. Dans des cas d'exception, l'allocation
-complémentaire peut être accordée au père lorsqu'il subit lui-même une perte de gain non compensée par des prestations
-d'assurances.
+3. les conditions d'octroi à la mère d'une allocation complémentaire destinée à compenser tout ou partie de sa
+perte de gain non couverte par des prestations d'assurances; il règle en outre le cas particulier de la femme qui
+travaille dans l'entreprise de son mari ou de la personne avec laquelle elle vit maritalement. Dans des cas
+d'exception, l'allocation complémentaire peut être accordée au père lorsqu'il subit lui-même une perte de gain
+non compensée par des prestations d'assurances.
 4. ...
+
 5
 
 L'allocation et le cas échéant l'allocation complémentaire sont accordées en principe pour six mois. Elles peuvent toutefois
@@ -585,9 +599,11 @@ Art. 21d 11
 1
 
 Ces allocations se composent de:
-1. un montant mensuel fixe de Fr. 180.- destiné à couvrir divers frais non pris en charge par d'autres régimes sociaux;
-2. un montant mensuel de Fr. 550.- au maximum, déterminé en fonction de l'intensité de l'assistance prodiguée par le
-parent.
+1. un montant mensuel fixe de Fr. 180.- destiné à couvrir divers frais non pris en charge par d'autres régimes
+sociaux;
+2. un montant mensuel de Fr. 550.- au maximum, déterminé en fonction de l'intensité de l'assistance prodiguée par
+le parent.
+
 Art. 21e 11
 1
 
@@ -597,15 +613,17 @@ Art. 21f 11, 12
 1
 
 Les allocations sont versées aux familles qui réalisent les conditions cumulatives suivantes:
-1. l'enfant est âgé de 2 à 18 ans et bénéficie d'une contribution aux soins spéciaux pour mineurs impotents octroyée en
-application de la législation fédérale sur l'assurance-invalidité A(ci-après: LAI). A défaut d'une telle contribution,
-l'enfant doit présenter une atteinte à la santé et des limitations fonctionnelles analogues aux exigences de la LAI;
-2. la charge d'aide et de soutien supplémentaire provoquée par la dépendance de l'enfant est déterminée par des critères
-spécifiques, notamment ceux appliqués en matière d'assurance-invalidité fédérale;
+1. l'enfant est âgé de 2 à 18 ans et bénéficie d'une contribution aux soins spéciaux pour mineurs impotents
+octroyée en application de la législation fédérale sur l'assurance-invalidité A(ci-après: LAI). A défaut d'une telle
+contribution, l'enfant doit présenter une atteinte à la santé et des limitations fonctionnelles analogues aux
+exigences de la LAI;
+2. la charge d'aide et de soutien supplémentaire provoquée par la dépendance de l'enfant est déterminée par des
+critères spécifiques, notamment ceux appliqués en matière d'assurance-invalidité fédérale;
 3. les familles doivent justifier d'un revenu et d'une fortune égaux ou inférieurs :
-– à Fr. 70'000.--, selon le revenu imposable au sens de la loi sur les impôts directs cantonaux pour l'allocation fixe de
-l'article 21d, chiffre 1;
+– à Fr. 70'000.--, selon le revenu imposable au sens de la loi sur les impôts directs cantonaux pour
+l'allocation fixe de l'article 21d, chiffre 1;
 – aux limites fixées par la loi sur les PC à l'AVS/AI Bpour l'allocation de l'article 21d, chiffre 2.
+
 Art. 21g 11
 1
 
@@ -625,24 +643,24 @@ handicapé à domicile sont inscrites au budget de l'Etat.
 La répartition des dépenses et revenus entre Etat et communes, engagés à ce titre, s'effectue selon les principes établis
 dans la loi sur l'organisation et le financement de la politique sociale.
 
-836.01
-
-L. allocations familiales
-
 Chapitre Vquinquies
 Voies de droit et restitution
 Art. 22 11
 1
 
+Peuvent faire l'objet d'une opposition motivée, déposée dans les 30 jours auprès de l'organe d'application, les décisions :
+
+836.01
 –
 –
 –
 –
 
-Peuvent faire l'objet d'une opposition motivée, déposée dans les 30 jours auprès de l'organe d'application, les décisions:
-des caisses de compensation professionnelles et interprofessionnelles reconnues;
-ainsi que de la Caisse générale, en matière d'allocations familiales et d'allocations de maternité;
-de l'office AI en matière d'allocations en faveur des familles s'occupant d'un mineur handicapé à domicile;
+L. allocations familiales
+
+des caisses de compensation professionnelles et interprofessionnelles reconnues ;
+ainsi que de la Caisse générale, en matière d'allocations familiales et d'allocations de maternité ;
+de l'office AI en matière d'allocations en faveur des familles s'occupant d'un mineur handicapé à domicile ;
 du conseil de fondation du Fonds cantonal pour la famille.
 
 2
@@ -651,7 +669,7 @@ L'organe d'application réexamine la situation et rend une nouvelle décision mo
 recours.
 3
 
-La procédure d'opposition est gratuite; il n'est pas alloué de dépens.
+La procédure d'opposition est gratuite ; il n'est pas alloué de dépens.
 
 Art. 22a 11
 1
@@ -685,12 +703,10 @@ La demande de remise doit être motivée et adressée dans les 30 jours dès la 
 compétent.
 
 Chapitre VI
-Art. 23
 
 Dispositions pénales et transitoires
 
-3, 4, 6, 11, 17
-
+Art. 23 3, 4, 6, 11, 17
 1
 
 Celui qui, pour se procurer ou procurer à un tiers un avantage illicite, aura sciemment contrevenu aux dispositions de la
@@ -723,83 +739,70 @@ Art. 25
 
 Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi qui entrera en vigueur le 1er janvier 1955.
 
-Historique des modifications (LAlloc)
+Tableau des modifications ( LAlloc )
 
 836.01
 
 en vigueur
-Etat au 01.01.2007
-
-lien vers arborescence systématique
-actes liés
+Etat au 01.01.2008
 
 Loi sur les allocations familiales (LAlloc)
-lien vers acte en vigueur
-
 du 30.11.1954
 
 (RA/FAO 1954 352)
 
-(RA/FAO 1954 352)
-
-Entrée en vigueur le 01.01.1955
-
 EMPL :
-
-1er débat :
-
-2ème débat :
-
-3ème débat :
-
 09.11.1954 am 176
 
-22.11.1954 pm 666, 23.11.1954 am 727, pm 763, 766
-
+1er débat :
+2ème débat :
+22.11.1954 pm 666,
 30.11.1954 pm 943, 955
-
-30.11.1954 pm 955
-
-(RA/FAO 1956 469)
+23.11.1954 am 727, pm 763,
+766
 
 836.01-01
 
-modif. en bloc le 05.12.1956
-
-EMPL :
-
-1er débat :
-
-27.11.1956 am 577,
-602
-
-27.11.1956 am 620, pm 630, 28.11.1956 pm 739, 03.12.1956 pm 788,
-781
-819
+modif. en
 
 (RA/FAO 1956 469)
 
+ev le 01.01.1955
+
+(RA/FAO 1954 352)
+
+3ème débat :
+30.11.1954 pm 955
+
 ev le 01.01.1957
 
+(RA/FAO 1956 469)
+
+bloc le 05.12.1956
+EMPL :
+27.11.1956 am 577, 602
+
+1er débat :
 2ème débat :
+27.11.1956 am 620, pm 630, 03.12.1956 pm 788, 819
+28.11.1956 pm 739, 781
 
 3ème débat :
 05.12.1956 am 1017, 1024,
 1027
 
 Modifié par loi du 05.12.1956 sur les impôts communaux (R 1956 469)
-
 Art.
-2
-
 Alinéa(s)
+En vigueur le
+Etat
+2
+Modification
 2
 
 836.01-02
 
-Modification
-
-modif. en bloc le 26.02.1963
+modif. en
 
 (RA/FAO 1963 65)
 
@@ -809,16 +812,14 @@ ev le 01.04.1963
 
 (RA/FAO 1963 65)
 
+bloc le 26.02.1963
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 20.02.1963 pm 1219
 
+1er débat :
 20.02.1963 pm 1250, 1264
 
+2ème débat :
 26.02.1963 pm 1390, 1400
 
 Art.
@@ -826,36 +827,38 @@ Art.
 10
 11
 
-Alinéa(s)
+En vigueur le
+
+Etat
 Modification
 Modification
 Modification
 
+Alinéa(s)
 1
 2
 
-(RA/FAO 1965 290)
-
 historique article
 historique article
 historique article
 
-modif. diff. le 22.11.1965
+836.01-03
+
+modif. diff. le 22.11.1965 (RA/FAO 1965 290)
+
+ev le 01.01.1966
 
 EMPL :
-
-1er débat :
-
-2ème débat :
-
-3ème débat :
-
 15.11.1965 pm 189
 
-15.11.1965 pm 237, 16.11.1965 am 278, 280
+1er débat :
+15.11.1965 pm 237,
+16.11.1965 am 278, 280
 
+2ème débat :
 22.11.1965 pm 650, 667
 
+3ème débat :
 22.11.1965 pm 667, 674
 
 Art.
@@ -868,7 +871,56 @@ Art.
 23
 24
 
+En vigueur le
+
+30.09.1966
+
+Etat
+Modification
+Modification
+Modification
+Modification
+Abrogation
+Modification
+Modification
+Modification
+
 836.01-04
+
+modif. en
+
+(RA/FAO 1970 227)
+
+EMPL :
+25.05.1970 pm 503
+
+1er débat :
+25.05.1970 pm 523, 526
+
+2ème débat :
+27.05.1970 am 596, 602, 607
+
+Art.
+4
+6
+9
+10
+14
+16
+23
+24
+
+En vigueur le
+
+Etat
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Abrogation
 
 Alinéa(s)
 1c
@@ -879,24 +931,7 @@ Alinéa(s)
 2,3
 2,3
 
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Modification
-
-modif. en bloc le 27.05.1970
-
-(RA/FAO 1970 227)
-
-ev le 01.01.1966
-
 (RA/FAO 1965 290)
-
-836.01-03
 
 historique article
 historique article
@@ -911,49 +946,18 @@ ev le 01.06.1970
 
 (RA/FAO 1970 227)
 
-EMPL :
-
-1er débat :
-
-2ème débat :
-
-25.05.1970 pm 503
-
-25.05.1970 pm 523, 526
-
-27.05.1970 am 596, 602, 607
-
-Art.
+bloc le 27.05.1970
 
 Alinéa(s)
-
-4
-
 2
-
-Modification
-
-historique article
-
-6
-9
-10
-14
-16
-23
-24
-
 1a
 2
 
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Abrogation
+1
+2
+3
 
+historique article
 historique article
 historique article
 historique article
@@ -964,28 +968,22 @@ historique article
 
 836.01-05
 
-1
-2
-3
+modif. en
 
 (RA/FAO 1972 259)
-
-modif. en bloc le 27.11.1972
 
 ev le 01.01.1973
 
 (RA/FAO 1972 259)
 
+bloc le 27.11.1972
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 20.11.1972 pm 152
 
+1er débat :
 20.11.1972 pm 179, 187
 
+2ème débat :
 27.11.1972 pm 268, 269, 274
 
 Art.
@@ -1000,7 +998,19 @@ Art.
 13
 15
 
-836.01-06
+En vigueur le
+
+Etat
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
 
 Alinéa(s)
 1
@@ -1012,18 +1022,9 @@ Alinéa(s)
 1,3
 2
 
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
+836.01-06
 
-modif. en bloc le 18.09.1979
+modif. en
 
 (RA/FAO 1979 357)
 
@@ -1042,16 +1043,15 @@ ev le 01.01.1980
 
 (RA/FAO 1979 357)
 
+bloc le 18.09.1979
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 12.09.1979 am 1955
 
-12.09.1979 am 2021, pm 2032, 2046
+1er débat :
+12.09.1979 am 2021, pm
+2032, 2046
 
+2ème débat :
 18.09.1979 am 2089, 2094
 
 Art.
@@ -1077,61 +1077,34 @@ Art.
 21
 23
 
+En vigueur le
+
+Etat
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+
 Alinéa(s)
 1
 1
-
-1
-
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-4
-2
-
-Modification
-Modification
-Modification
-Modification
-Modification
-
-historique article
-historique article
-historique article
-historique article
-historique article
-
 2
 1,2,4
 1
@@ -1140,30 +1113,49 @@ historique article
 1
 2
 
+1
+
+4
+2
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+
 836.01-07
 
-(RA/FAO 1984 431)
-
-modif. diff. le 26.11.1984
-
-(RA/FAO 1984 431)
+modif. diff. le 26.11.1984 (RA/FAO 1984 431)
 
 ev le 29.01.1985
 
 EMPL :
-
-1er débat :
-
-2ème débat :
-
-3ème débat :
-
 12.11.1984 pm 100
 
+1er débat :
 12.11.1984 pm 126, 136
 
+2ème débat :
 19.11.1984 pm 197, 200
 
+3ème débat :
 26.11.1984 pm 552
 
 Art.
@@ -1172,114 +1164,105 @@ Art.
 14
 21
 
+En vigueur le
+01.01.1986
+01.01.1986
+
+Etat
+Modification
+Modification
+Modification
+Modification
+
 836.01-08
 
-Alinéa(s)
-historique article
-historique article
-historique article
-historique article
-
-Modification
-Modification
-Modification
-Modification
-
-1 ch.7
-3
-
-(RA/FAO 1986 144)
-
-modif. en bloc le 20.05.1986
-
-ev le 01.01.1987
+modif. en
 
 (RA/FAO 1986 144)
 
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 12.05.1986 pm 448
 
+1er débat :
 14.05.1986 pm 700
 
+2ème débat :
 20.05.1986 pm 822
 
 Art.
 2
 
+En vigueur le
+
+Etat
 Modification
+
+Alinéa(s)
+1 ch.7
+3
+
+(RA/FAO 1984 431)
+
+historique article
+historique article
+historique article
+historique article
+
+ev le 01.01.1987
+
+(RA/FAO 1986 144)
+
+bloc le 20.05.1986
 
 836.01-09
 
 Alinéa(s)
 2
 
+modif. diff. le 03.06.1991 (RA/FAO 1991 207)
+
 historique article
-
-(RA/FAO 1991 207)
-
-modif. diff. le 03.06.1991
 
 ev le 01.01.1992
 
 (RA/FAO 1991 207)
 
 EMPL :
-
-1er débat :
-
-2ème débat :
-
-3ème débat :
-
 21.05.1991 am 482, 519
 
+1er débat :
 21.05.1991 pm 652, 654
 
+2ème débat :
 29.05.1991 am 800, 816
-
-03.06.1991 pm 873, 881, 885
 
 Art.
 10
 21a
 21b
 
-836.01-10
+En vigueur le
+01.07.1992
+01.07.1992
 
-Alinéa(s)
-1-4
-
-historique article
-historique article
-historique article
-
+Etat
 Modification
 Introduction
 Introduction
 
-modif. en bloc le 24.09.1996
+836.01-10
 
-(RA/FAO 1996 324)
-
-ev le 01.01.1997
+modif. en
 
 (RA/FAO 1996 324)
 
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 18.09.1996 pm 3400
 
+1er débat :
 18.09.1996 pm 3417, 3418
 
+2ème débat :
 24.09.1996 pm 3666
 
 Art.
@@ -1288,44 +1271,59 @@ Art.
 14a
 14b
 
-836.01-11
+En vigueur le
 
-Alinéa(s)
-3
-
-historique article
-historique article
-historique article
-historique article
-
+Etat
 Introduction
 Modification
 Modification
 Modification
 
-modif. en bloc le 18.05.1998
+Alinéa(s)
+1-4
+
+3ème débat :
+03.06.1991 pm 873, 881, 885
+
+historique article
+historique article
+historique article
+
+ev le 01.01.1997
+
+(RA/FAO 1996 324)
+
+bloc le 24.09.1996
+
+Alinéa(s)
+3
+
+836.01-11
+
+modif. en
+
+historique article
+historique article
+historique article
+historique article
 
 (RA/FAO 1998 232)
 
 ev le 01.01.1999
+3ème débat :
+18.05.1998 pm 1086, 1095
 
 (RA/FAO 1998 232)
 
+bloc le 18.05.1998
 EMPL :
-
-1er débat :
-
-2ème débat :
-
-3ème débat :
-
 05.05.1998 am 482
 
+1er débat :
 05.05.1998 am 521
 
+2ème débat :
 12.05.1998 pm 849, 857
-
-18.05.1998 pm 1086, 1095
 
 Art.
 4
@@ -1339,6 +1337,37 @@ Art.
 21d
 21e
 21f
+21g
+21h
+21b
+22
+22a
+22b
+22c
+23
+
+En vigueur le
+
+Etat
+Modification
+Modification
+Modification
+Modification
+Introduction
+Modification
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Abrogation
+Modification
+Introduction
+Introduction
+Introduction
+Modification
 
 Alinéa(s)
 2
@@ -1349,111 +1378,71 @@ Alinéa(s)
 1-3
 5
 
-Modification
-Modification
-Modification
-Modification
-Introduction
-Modification
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-21g
-21h
-21b
-22
-22a
-22b
-22c
-23
-
 3 ch.4
 
 836.01-12
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-Introduction
-Introduction
-Abrogation
-Modification
-Introduction
-Introduction
-Introduction
-Modification
+modif. en
 
 (RA/FAO 1999 784)
 
-modif. en bloc le 14.12.1999
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
 
 ev le 01.01.2000
 
 (RA/FAO 1999 784)
 
+bloc le 14.12.1999
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 06.12.1999 pm 3881
 
+1er débat :
 06.12.1999 pm 5906
 
-14.12.1999 pm 6782, 6785, 6786
+2ème débat :
+14.12.1999 pm 6782, 6785,
+6786
 
 Art.
 21f
+
+En vigueur le
+
+Etat
+Modification
 
 Alinéa(s)
 1 ch.3
 
 836.01-13
 
-historique article
-
-Modification
-
-(RA/FAO 2001 642)
-
-modif. diff. le 12.11.2001
-
-ev le 01.06.2002
-
-(RA/FAO 2001 642)
+modif. diff. le 12.11.2001 (RA/FAO 2001 642)
 
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 06.11.2001 pm 4557
 
+1er débat :
 06.11.2001 pm 4616, 4623
 
+2ème débat :
 12.11.2001 pm 4772, 4774
 
 Art.
@@ -1463,43 +1452,52 @@ Art.
 10a
 10
 
-Alinéa(s)
+En vigueur le
+01.01.2003
+01.01.2003
+
+Etat
 Introduction
 Introduction
 Modification
 Introduction
 Abrogation
 
+Alinéa(s)
+
 1 ch.1-4, 2,5
 1 ch.5-6, 3,4
 
-836.01-14
-lien vers version 14
+historique article
 
-modif. en bloc le 24.11.2003
+ev le 01.06.2002
+
+(RA/FAO 2001 642)
+
+historique article
+historique article
+historique article
+historique article
+historique article
+
+836.01-14
+
+modif. en
 
 (RA/FAO 2003 782)
 
-historique article
-historique article
-historique article
-historique article
-historique article
+ev le 01.01.2005
 
 (RA/FAO 2004 852)
 
-ev le 01.01.2005
-
+bloc le 24.11.2003
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 03.11.2003 am 3938
 
+1er débat :
 11.11.2003 am 4432, 4433
 
+2ème débat :
 24.11.2003 am 4986
 
 Art.
@@ -1507,23 +1505,21 @@ Art.
 21h
 21h
 
+En vigueur le
+
+Etat
+Modification
+Modification
+Introduction
+
 Alinéa(s)
 1,2
 1
 2
 
 836.01-15
-lien vers version 15
 
-Modification
-Modification
-Introduction
-
-lien vers article
-lien vers article
-lien vers article
-
-modif. en bloc le 21.03.2006
+modif. en
 
 (RA/FAO 21.04.2006)
 
@@ -1535,27 +1531,42 @@ ev le 01.07.2006
 
 (RA/FAO 16.06.2006)
 
+bloc le 21.03.2006
 EMPL :
+07.03.2006 pm 8432
 
 1er débat :
+07.03.2006 pm 8432
 
 2ème débat :
-
-07.03.2006 pm 8432
-
-07.03.2006 pm 8432
-
 21.03.2006 pm 9271
 
 Art.
 15
 
+En vigueur le
+
+Etat
+Modification
+
 Alinéa(s)
 1
 
 836.01-16
-lien vers version 16
 
+modif. en
+
+(RA/FAO 11.07.2006)
+
+historique article
+
+ev le 01.01.2007
+
+(RA/FAO 05.09.2006)
+
+bloc le 20.06.2006
+EMPL :
+23.05.2006 pm 529
 Art.
 8b
 8b
@@ -1564,32 +1575,32 @@ Alinéa(s)
 1
 4-5
 
-Modification
+836.01-17
 
-lien vers article
+1er débat :
+2ème débat :
+23.05.2006 pm 529, 06.06.2006 pm 926, 987 13.06.2006 am 1117,
+pm 1220
+En vigueur le
 
-modif. en bloc le 20.06.2006
+modif. en
 
-(RA/FAO 11.07.2006)
-
+Etat
 Modification
 Introduction
 
-lien vers article
-lien vers article
+(RA/FAO 25.07.2006)
 
+historique article
 historique article
 
 ev le 01.01.2007
 
-(RA/FAO 05.09.2006)
+(RA/FAO 10.10.2006)
 
-historique article
-historique article
-
-836.01-17
-lien vers version 17
-
+bloc le 04.07.2006
+EMPL :
+20.06.2006 am 1349
 Art.
 23
 
@@ -1597,8 +1608,26 @@ Alinéa(s)
 1
 
 836.01-18
-lien vers version 18
 
+1er débat :
+2ème débat :
+20.06.2006 am 1349, 1629, 27.06.2006 pm 1922 04.07.2006 pm 2278
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+
+(RA/FAO 08.12.2006)
+
+historique article
+
+ev le 01.01.2007
+
+(RA/FAO 30.01.2007)
+
+bloc le 21.11.2006
 Art.
 10
 
@@ -1606,8 +1635,21 @@ Alinéa(s)
 1 ch.1-4
 
 836.01-19
-lien vers version 19
 
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+
+(RA/FAO 26.12.2006)
+
+historique article
+
+ev le 01.01.2007
+
+bloc le 19.12.2006
 Art.
 12
 14
@@ -1617,78 +1659,16 @@ Alinéa(s)
 1
 
 836.01-20
-lien vers version 20
 
-Art.
-10
-10c
-10c
-10c
+En vigueur le
 
-Alinéa(s)
-1 ch.1
-1
-1bis
-3
+modif. en
 
-modif. en bloc le 04.07.2006
-
-(RA/FAO 25.07.2006)
-
-Modification
-
-lien vers article
-
-modif. en bloc le 21.11.2006
-
-(RA/FAO 08.12.2006)
-
-Modification
-
-lien vers article
-
-modif. en bloc le 19.12.2006
-
-(RA/FAO 26.12.2006)
-
+Etat
 Modification
 Modification
-
-lien vers article
-lien vers article
-
-modif. en bloc le 25.09.2007
 
 (RA/FAO 09.10.2007)
-lien vers texte FAO
-
-Modification
-Modification
-Introduction
-Abrogation
-
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-
-ev le 01.01.2007
-
-(RA/FAO 10.10.2006)
-
-historique article
-
-ev le 01.01.2007
-
-(RA/FAO 30.01.2007)
-lien vers texte FAO
-
-historique article
-
-ev le 01.01.2007
-
-(RA/FAO )
-lien vers texte FAO
 
 historique article
 historique article
@@ -1696,9 +1676,90 @@ historique article
 ev le 01.01.2008
 
 (RA/FAO 04.12.2007)
-lien vers texte FAO
+
+bloc le 25.09.2007
+Actes liés
+Art.
+10
+10c
+10c
+10c
+
+836.01-21
+
+Alinéa(s)
+1 ch.1
+1
+1bis
+3
+
+En vigueur le
+
+modif. en
+bloc le 06.05.2008
+
+Etat
+Modification
+Modification
+Introduction
+Abrogation
+
+(RA/FAO 20.05.2008)
 
 historique article
+historique article
+historique article
+historique article
+
+ev le 01.01.2009
+
+(RA/FAO 12.09.2008)
+
+Actes liés
+Art.
+22a
+22a
+
+Alinéa(s)
+1-2
+3
+
+836.01-22
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+Introduction
+
+historique article
+historique article
+
+(RA/FAO 11.11.2008)
+
+bloc le 28.10.2008
+Art.
+22
+22
+22
+
+Alinéa(s)
+1
+2-3
+4
+
+En vigueur le
+Inconnue
+Inconnue
+Inconnue
+
+Etat
+Modification
+Abrogation
+Introduction
+
 historique article
 historique article
 historique article
@@ -1706,6 +1767,8 @@ historique article
 836.01
 
 Tableau des commentaires (LAlloc)
+
+en vigueur
 
 lien vers acte en vigueur
 
@@ -1715,112 +1778,73 @@ Art. 5
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 20.06.1952 sur les allocations familiales dans l’agriculture (RS 836.1)
 
 Art. 6
 
 lien vers article
 
-Comm. A :
+Comm. A : Règlement du 05.05.1981 d'application de la loi du 30.11.1954 sur les allocations familiales ( RSV
+836.01.1)
 
 Art. 8
 
 lien vers article
 
-Comm. A :
+Comm. A : Règlement du 05.05.1981 d'application de la loi du 30.11.1954 sur les allocations familiales ( RSV
+836.01.1)
 
-Art. 8a
+Art. 8a lien vers article
+Comm. A : Code civil suisse du 10.12.1907 (RS 210)
 
-lien vers article
+Art. 8b lien vers article
+Comm. A : Loi du 20.06.2006 sur l'accueil de jour des enfants ( RSV 211.22)
 
-Comm. A :
+Art. 10 lien vers article
+Comm. A : Règlement du 05.05.1981 d'application de la loi du 30.11.1954 sur les allocations familiales ( RSV
+836.01.1)
 
-Art. 8b
+Art. 10a lien vers article
+Comm. A : Voir arrêté du 13.12.2006 ﬁxant le montant minimum des allocations de naissance et d'accueil à
+partir du 01.01.2007
 
-lien vers article
+Art. 10b lien vers article
+Comm. A : Arrêté du 09.12.2004 ﬁxant le montant minimum des allocations familiales à partir du 01.01.2005 (
+RSV 836.01.5)
 
-Comm. A :
+Art. 11 lien vers article
+Comm. A : Voir art.15 du règlement du 05.05.1981 d'application de la loi du 30.11.1954 sur les allocations
+familiales ( RSV 836.01.1)
 
-Art. 10
+Art. 12 lien vers article
+Comm. A : Code civil suisse du 10.12.1907 (RS 210)
 
-lien vers article
+Art. 17 lien vers article
 
-Comm. A :
+Comm. A : Loi du 26.05.1965 sur l'organisation de la Caisse cantonale de compensation ( RSV 831.11)
 
-Art. 10a
+Art. 19 lien vers article
+Comm. A : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite ( RS 281.1)
 
-lien vers article
+Art. 21 lien vers article
+Comm. A : Voir règlement du 15.04.1987 sur le Fonds cantonal pour la famille ( RSV 850.457.1)
 
-Comm. A :
+Art. 21b lien vers article
+Comm. A : Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale ( RSV 850.01)
+Comm. B : Voir RSV section 831.200
+Comm. C : Règlement du 27.03.1992 sur l'allocation de maternité ( RSV 850.31.1)
 
-Art. 10b
+Art. 21f lien vers article
+Comm. A : Loi fédérale du 19.06.1959 sur l’assurance-invalidité (RS 831.20)
+Comm. B : Loi du 29.11.1965 sur les prestations complémentaires à l'AVS / AI ( RSV 831.21)
 
-lien vers article
+Art. 21g lien vers article
+Comm. A : Loi du 14.09.1993 instituant l'oﬃce de l'assurance-invalidité pour le Canton de Vaud ( RSV
+831.01)
 
-Comm. A :
+Art. 22a lien vers article
+Comm. A : Loi du 02.12.1959 sur le Tribunal des assurances ( RSV 173.41)
 
-Art. 11
-
-lien vers article
-
-Comm. A :
-
-Art. 12
-
-lien vers article
-
-Comm. A :
-
-Art. 17
-
-lien vers article
-
-Comm. A :
-
-Art. 19
-
-lien vers article
-
-Comm. A :
-
-en vigueur
-
-Art. 21
-
-lien vers article
-
-Comm. A :
-
-Art. 21b
-
-lien vers article
-
-Comm. A :
-Comm. B :
-Comm. C :
-
-Art. 21f
-
-lien vers article
-
-Comm. A :
-Comm. B :
-
-Art. 21g
-
-lien vers article
-
-Comm. A :
-
-Art. 22a
-
-lien vers article
-
-Comm. A :
-
-Art. 23
-
-lien vers article
-
-Comm. A :
-Comm. B :
+Art. 23 lien vers article
+Comm. A : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
+Comm. B : Code pénal suisse du 21.12.1937 (RS 311.0)
