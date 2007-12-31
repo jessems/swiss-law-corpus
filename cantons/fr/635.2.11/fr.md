@@ -1,51 +1,83 @@
 ---
 jurisdiction: "FR"
 number: "635.2.11"
-title: "Beschluss betreffend die Anwendung des Gesetzes vom 4. Mai 1934 über die Einregistrierungsgebühren"
+title: "Verordnung über die Erbschafts- und Schenkungssteuer"
 lang: "fr"
-version: "1997-02-01"
-source: "https://www.lexfind.ch/tolv/29074/fr"
+version: "2008-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/635.2.11/versions/8684/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6134"
-format: "pdf"
+format: "lexwork"
 ---
 
 635.2.11
-Arrêté
-du 26 juin 1979
 
-d’application de la loi du 4 mai 1934 sur les droits
-d’enregistrement
+Ordonnance sur l'impôt sur les successions et les donations
 
-Le Conseil d’Etat du canton de Fribourg
-Vu les articles 14 let. e al. 1, 36 et 74 al. 2 de la loi du 4 mai 1934 sur les
-droits d’enregistrement ;
+(OISD)
+
+du 14.10.2008 (version entrée en vigueur le 01.01.2008)
+
+Le Conseil d'Etat du canton de Fribourg
+
+Vu la loi du 14 septembre 2007 sur l'impôt sur les successions et les donations (LISD);
+
+Considérant:
+
+Les articles 18 al. 3 et 19 LISD délèguent au Conseil d'Etat la compétence de fixer les taux (facteurs) nécessaires pour opérer la capitalisation du droit d'usufruit, du droit d'habitation et des prestations périodiques (rentes temporaires ou viagères) ainsi que du droit de superficie.
+
+Pour le droit d'usufruit et le droit d'habitation, il faut fixer le rendement annuel moyen variant selon le genre de bien grevé avant de déterminer le taux de capitalisation de ces droits.
+
+L'article 31 al. 2 LISD délègue au Conseil d'Etat la compétence de fixer le taux de la commission d'encaissement des centimes additionnels communaux. Il n'y a pas lieu de s'écarter du taux de 2 % fixé par l'article 2 al. 2 de l'arrêté du 18 décembre 1990 concernant le prélèvement des centimes additionnels dus aux communes en matière de droits d'enregistrement.
+
 Sur la proposition de la Direction des finances,
 
-Arrête :
-Art. 1
-Les taux moyens mentionnés à l’article 14 let. e al. 1 de la loi du 4 mai
-1934 sur les droits d’enregistrement (LE) sont fixés comme suit :
-– pour les capitaux
-4%
-– pour les immeubles agricoles
-2%
-– pour les immeubles
-non agricoles
-4½%
-– pour le mobilier
-1% sur la valeur de l’inventaire fixé par le juge
-de paix.
-Art. 2
-Le taux d’intérêt pour la restitution de l’indu est identique à celui qui est
-fixé en exécution de l’article 149 al. 4 de la loi du 7 juillet 1972 sur les
-impôts cantonaux.
-Art. 3
-1 La Direction des finances est chargée de l’exécution du présent arrêté qui
-entre en vigueur le 1er juillet 1979.
-2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
-imprimé en livrets.
-1
+Arrête:
 
-635.2.11
+###### Art. 1
 
-2
+<sup>1</sup> Le rendement annuel des biens grevés d'un droit d'usufruit déterminant pour la capitalisation de ce droit est fixé aux taux moyens suivants:
+
+- a) pour les capitaux:
+- b) pour les immeubles non agricoles:
+- c) pour les immeubles agricoles:
+- d) pour les biens mobiliers:
+
+<sup>2</sup> Le rendement annuel du droit d'habitation est donné par la valeur locative annuelle de l'immeuble ou de la partie d'immeuble sur lequel le droit porte, fixée en application de l'arrêté du 9 avril 1992 concernant l'imposition des immeubles non agricoles[^1] et de l'arrêté du 25 octobre 1994 concernant l'imposition de la valeur locative du logement agricole[^2].
+
+###### Art. 2
+
+<sup>1</sup> Le taux de capitalisation du droit d'usufruit, du droit d'habitation et des prestations périodiques est de 4 %.
+
+<sup>2</sup> Le taux d'escompte du droit de superficie est de 4 %.
+
+###### Art. 3
+
+<sup>1</sup> Le taux de la commission d'encaissement des centimes additionnels communaux est de 2 %.
+
+###### Art. 4
+
+<sup>1</sup> Sont abrogés:
+
+- a) l'arrêté du 26 juin 1979 d'application de la loi du 4 mai 1934 sur les droits d'enregistrement (RSF 635.2.11);
+- b) l'arrêté du 18 décembre 1990 concernant le prélèvement des centimes additionnels dus aux communes en matière de droits d'enregistrement (RSF 635.2.12).
+
+###### Art. 5
+
+<sup>1</sup> La présente ordonnance entre en vigueur avec effet rétroactif au 1<sup>er</sup> janvier 2008.
+
+2008_110
+
+# Tableau des modifications – Par date d'adoption
+
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 14.10.2008 | Acte | acte de base | 01.01.2008 | 2008_110 |
+
+# Tableau des modifications – Par article
+
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 14.10.2008 | 01.01.2008 | 2008_110 |
+
+[^1]: RSF 631.33
+[^2]: RSF 631.36
