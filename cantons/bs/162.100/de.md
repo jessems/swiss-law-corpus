@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.100"
 title: "Personalgesetz"
 lang: "de"
-version: "2007-03-04"
-source: "https://www.lexfind.ch/tolv/15247/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/15252/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3603"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ Ausführungsbestimmungen erlassen.
 § 1 Abs. 3 beigefügt durch GRB vom 17. 1. 2007 (wirksam seit 4. 3. 2007; Ratschlag Nr. 06.1796.01).
 
 1
-1. 5. 2007 76
+1. 1. 2008 78
 
 162.100
 
@@ -129,7 +129,7 @@ Woche gekündigt werden. Danach beträgt die Kündigungsfrist 30 Tage
 jeweils auf das Ende eines Monats.
 
 3
-1. 5. 2007 76
+1. 1. 2008 78
 
 162.100
 
@@ -208,7 +208,7 @@ Diese Verpflichtung bleibt auch nach Beendigung des Arbeitsverhältnisses besteh
 Keine Geheimhaltungspflicht besteht in Fällen, in denen die Gesetzgebung die Aussage- oder Publikationspflicht vorsieht.
 
 5
-1. 5. 2007 76
+1. 1. 2008 78
 
 162.100
 
@@ -281,18 +281,24 @@ Basel-Stadt bis auf die Höhe seiner Leistungen in die Rechte der Mitarbeiterin 
 
 v. die beendigung des arbeitsverhältnisses
 Beendigungsarten
-§ 27. Das Arbeitsverhältnis endet durch:
+§ 27.2) Das Arbeitsverhältnis endet durch:
 a) ordentliche Kündigung
 b) Ablauf einer befristeten Anstellung
 c) fristlose Auflösung
-d) Auflösung in gegenseitigem Einvernehmen
-e) Invalidität
+d) Auflösung im gegenseitigen Einvernehmen
+e) Invalidität oder länger dauernde Arbeitsverhinderung
 f) Erreichen der Altersgrenze und Versetzung in den Ruhestand
 g) Tod
-h) Ablauf der Amtsdauer oder vorzeitige Auflösung des Arbeitsverhältnisses während der Amtsperiode.
+h) Ablauf der Amtsdauer oder vorzeitige Auflösung des Arbeitsverhältnisses während der Amtsperiode
+
+2)
+
+§ 27 in der Fassung von § 61 Abs. 2 Ziff. 1 des Pensionskassengesetzes vom 28. 6.
+2007 (wirksam seit 1. 1. 2008; Ratschlag Nr. 05.1314.01, Kommissionsbericht
+Nr. 05.1314.02).
 
 7
-1. 5. 2007 76
+1. 1. 2008 78
 
 162.100
 
@@ -354,34 +360,42 @@ Fristlose Auflösung
 § 32. Das Arbeitsverhältnis kann beidseitig ohne Einhaltung von Fristen aufgelöst werden, wenn ein Umstand vorliegt, bei dessen Vorhandensein der kündigenden Partei nach Treu und Glauben die Fortsetzung des Arbeitsverhältnisses nicht mehr zugemutet werden kann.
 Auflösung in gegenseitigem Einvernehmen
 § 33. Das Arbeitsverhältnis kann in gegenseitigem Einvernehmen jederzeit aufgelöst werden.
-Beendigung des Arbeitsverhältnisses infolge Invalidität
-§ 34. Mit Entstehung des Anspruches auf Invaliditätsleistungen der
-Pensionskasse endet das Arbeitsverhältnis im entsprechenden Umfang
-ohne Kündigung.
+Beendigung des Arbeitsverhältnisses infolge Invalidität oder länger
+dauernder Arbeitsverhinderung3)
+§ 34. Mit Beginn von Rentenzahlungen der Eidg. IV, spätestens jedoch nach 16-monatiger ganzer oder teilweiser Arbeitsverhinderung
+wegen Krankheit oder Unfall endet das Arbeitsverhältnis im entsprechenden Umfang ohne Kündigung.3)
 2
 Bei der Zusprechung einer Teilinvalidenrente ist das Arbeitsverhältnis den neuen Umständen anzupassen. Ist dies nicht möglich, so ist eine
 Umschulung im Sinne des IV-Gesetzes anzustreben. Wird eine zumutbare Umschulung abgelehnt, so kann das Arbeitsverhältnis auch gänzlich aufgehoben werden.
-Erreichen der Altersgrenze und vorzeitiger Ruhestand
-§ 35. Das Arbeitsverhältnis endet grundsätzlich am letzten Tag des
-Monates, in dem die Mitarbeiterin oder der Mitarbeiter die ordentliche
-Altersgrenze gemäss Pensionskassengesetz erreicht.
-2
-In personal-, arbeitsmarkt- oder finanzpolitisch ausserordentlichen
-Situationen kann der Regierungsrat Mitarbeiterinnen und Mitarbeiter,
-welche das 57. Altersjahr vollendet haben, vorzeitig pensionieren. Die
-vorzeitige Pensionierung erfolgt zu den Bedingungen, wie wenn die
-versicherte Person die ordentliche Altersgrenze erreicht hätte. Der Arbeitgeber vergütet der Pensionskasse die Mehrbelastung im Deckungskapital.
-3
-Erfolgt die vorzeitige Pensionierung im gegenseitigen Einvernehmen, so kann der Arbeitgeber zwecks Erhöhung der Rentenansprüche
-gegenüber der Pensionskasse eine Einmaleinlage zugunsten der versicherten Person leisten. Die Zuständigkeit liegt beim Regierungsrat.
+
+3)
+
+§ 34: Titel und Abs. 1 in der Fassung von § 61 Abs. 2 Ziff. 1 des Pensionskassengesetzes vom 28. 6. 2007 (wirksam seit 1. 1. 2008; Ratschlag Nr. 05.1314.01,
+Kommissionsbericht Nr. 05.1314.02).
 
 9
-1. 5. 2007 76
+1. 1. 2008 78
 
 162.100
 
 Staatspersonal: Dienstverhältnis
 
+Beendigung des Arbeitsverhältnisses infolge Alter und
+vorzeitiger Ruhestand4)
+§ 35.4) Falls keine anders lautende Abmachung zwischen Arbeitgeber
+und Arbeitnehmer bzw. Arbeitnehmerin getroffen wurde, endet das
+Arbeitsverhältnis grundsätzlich am letzten Tag des Monats, in dem die
+Mitarbeiterin oder der Mitarbeiter das 63. Altersjahr vollendet hat.
+2
+In personal-, arbeitsmarkt- und finanzpolitisch ausserordentlichen
+Situationen kann der Regierungsrat Mitarbeiterinnen und Mitarbeiter,
+welche das 58. Altersjahr vollendet haben, vorzeitig pensionieren. Die
+vorzeitige Pensionierung erfolgt zu den Bedingungen, wie wenn die
+versicherte Person das 63. Altersjahr erreicht hätte. Der Arbeitgeber
+vergütet der Pensionskasse die Mehrbelastung im Deckungskapital.
+3
+Erfolgt die vorzeitige Pensionierung im gegenseitigen Einvernehmen, so kann der Arbeitgeber zwecks Erhöhung der Rentenansprüche
+gegenüber der Pensionskasse eine Einmaleinlage zugunsten der versicherten Person leisten. Die Zuständigkeit liegt beim Regierungsrat.
 Abfindung bei Auflösung des Arbeitsverhältnisses
 § 36. Die Anstellungsbehörde setzt eine Abfindung fest:
 a) im Falle einer Kündigung wegen Verhinderung an der Aufgabenerfüllung gemäss § 30 Abs. 2 lit. a);
@@ -396,6 +410,17 @@ einer beruflichen Neuorientierung.
 Kündigung zur Unzeit
 § 37. Im Falle der Arbeitsverhinderung wegen Krankheit oder Unfall
 gilt eine Sperrfrist von 365 Tagen. Im Übrigen finden die Bestimmungen des Obligationenrechts über die Kündigung zur Unzeit nach Ablauf der Probezeit sinngemäss Anwendung.
+
+4)
+
+§ 35: Titel sowie Abs. 1 und 2 in der Fassung von § 61 Abs. 2 Ziff. 1 des Pensionskassengesetzes vom 28. 6. 2007 (wirksam seit 1. 1. 2008; Ratschlag Nr.
+05.1314.01, Kommissionsbericht Nr. 05.1314.02).
+
+10
+
+Personalgesetz
+
+162.100
 
 vi. wirkung der kündigung
 Kündigung während der Probezeit
@@ -414,15 +439,16 @@ einem anderen Arbeitsort an.
 Im Einverständnis mit der gekündigten Person kann der Regierungsrat anstelle der Weiterbeschäftigung eine Entschädigung von maximal
 zwei Jahresgehältern ausrichten.
 
-10
-
-Personalgesetz
+11
+1. 1. 2008 78
 
 162.100
 
+Staatspersonal: Dienstverhältnis
+
 vii. rechtsmittel, instanzen und verfahren
 Allgemeine Vorschriften
-§ 40.2) Verfügungen gemäss den §§ 24 und 25 sowie betreffend Kündigung, fristlose Auflösung des Arbeitsverhältnisses und Abfindungen
+§ 40.5) Verfügungen gemäss den §§ 24 und 25 sowie betreffend Kündigung, fristlose Auflösung des Arbeitsverhältnisses und Abfindungen
 nach § 36 Abs. 1 können mittels Rekurs bei der Personalrekurskommission und deren Entscheid nach den §§ 42 und 43 beim Regierungsrat
 oder beim Verwaltungsgericht angefochten werden. Der Rekurs ist vor
 allen Rekursinstanzen jeweils innert 10 Tagen nach der Zustellung der
@@ -441,7 +467,7 @@ kostenlos, ausser bei Mutwilligkeit.
 5
 Unter Vorbehalt der Regelungen in diesem Gesetz finden die Bestimmungen des Organisationsgesetzes und des Verwaltungsrechtspflegegesetzes Anwendung.
 Personalrekurskommission
-§ 41.3) Der Regierungsrat wählt auf seine Amtszeit eine weisungsunabhängige, paritätisch aus Vertreterinnen und Vertretern der Arbeitgeber- sowie der Arbeitnehmerschaft bestehende Personalrekurskommission, deren Präsidentin oder Präsidenten sowie mindestens zwei
+§ 41.6) Der Regierungsrat wählt auf seine Amtszeit eine weisungsunabhängige, paritätisch aus Vertreterinnen und Vertretern der Arbeitgeber- sowie der Arbeitnehmerschaft bestehende Personalrekurskommission, deren Präsidentin oder Präsidenten sowie mindestens zwei
 weitere Mitglieder als Stellvertretung. Die Mitglieder des Präsidiums
 verfügen über eine juristische Ausbildung.
 2
@@ -449,21 +475,20 @@ Die Präsidentin oder der Präsident der Personalrekurskommission
 trifft ohne Verzug die erforderlichen Anordnungen für die Durchführung des Verfahrens und stellt den Rekurs der Behörde, welche die angefochtene Verfügung erlassen hat, zur Stellungnahme zu. Bei komplizierten Sachverhalten kann ein weiterer Schriftenwechsel angeordnet
 werden.
 
-2)
+5)
 
-3)
+6)
 
 § 40 Abs. 1 und 3 in der Fassung des GRB vom 18. 1. 2006 (wirksam seit 1. 1.
 2006, publiziert am 21. 1. 2006; Ratschlag Nr. 04.0683.01).
 § 41 Abs. 5 in der Fassung des GRB vom 18. 1. 2006 (wirksam seit 1. 1. 2006, publiziert am 21. 1. 2006; Ratschlag Nr. 04.0683.01); Abs. 6 und 7 beigefügt durch
 denselben GRB; dadurch wurden die bisherigen Abs. 6 und 7 zu Abs. 8 und 9.
 
-11
-1. 5. 2007 76
+12
+
+Personalgesetz
 
 162.100
-
-Staatspersonal: Dienstverhältnis
 
 3
 
@@ -493,21 +518,22 @@ Abs. 2 ist die Personalrekurskommission untersuchende Behörde.
 Nach Abschluss der Untersuchung erstattet sie der vorgesetzten Behörde der beschwerdeführenden Person Bericht und empfiehlt allfällige Massnahmen. Im Untersuchungsverfahren haben sowohl die beschwerdeführende Person wie auch diejenige Person, gegen welche
 sich die Beschwerde richtet, Parteistellung.
 Regierungsrat
-§ 42.4) Entscheide der Personalrekurskommission betreffend Verfügungen gemäss den §§ 24 und 25 sowie Entscheide im Beschwerdeverfahren gemäss § 16 Abs. 1 und 2 können mittels Rekurs beim Regierungsrat angefochten werden. Dessen Entscheid ist endgültig. Vorbehalten bleiben Streitigkeiten im Sinne von Art. 6 Ziff. 1 EMRK.
+§ 42.7) Entscheide der Personalrekurskommission betreffend Verfügungen gemäss den §§ 24 und 25 sowie Entscheide im Beschwerdeverfahren gemäss § 16 Abs. 1 und 2 können mittels Rekurs beim Regierungsrat angefochten werden. Dessen Entscheid ist endgültig. Vorbehalten bleiben Streitigkeiten im Sinne von Art. 6 Ziff. 1 EMRK.
 
-4)
+7)
 
 § 42 in der Fassung des GRB vom 18. 1. 2006 (wirksam seit 1. 1. 2006, publiziert
 am 21. 1. 2006; Ratschlag Nr. 04.0683.01).
 
-12
-
-Personalgesetz
+13
+1. 1. 2008 78
 
 162.100
 
+Staatspersonal: Dienstverhältnis
+
 Verwaltungsgericht
-§ 43.5) Das Verwaltungsgericht ist zuständig zur Beurteilung von Rekursen gegen Entscheide der Personalrekurskommission betreffend
+§ 43.8) Das Verwaltungsgericht ist zuständig zur Beurteilung von Rekursen gegen Entscheide der Personalrekurskommission betreffend
 Kündigung, fristlose Auflösung des Anstellungsverhältnisses und Abfindung.
 2
 Das Verwaltungsgericht entscheidet mit drei Mitgliedern in einem
@@ -518,7 +544,7 @@ Fall auf eine Verhandlung verzichten.
 
 viii. änderungsbestimmungen
 Aufhebung und Änderung bisherigen Rechts
-§ 44.6)
+§ 44.9)
 a) Das Gesetz betreffend die Dienstverhältnisse der Beamten und
 Angestellten des Kantons Basel-Stadt sowie betreffend die Haftbarkeit von Behörden und Staat (Beamtengesetz) vom 25. April
 1968 wird aufgehoben.
@@ -536,17 +562,16 @@ Die Mitarbeiterinnen und Mitarbeiter erhalten öffentlich-rechtliche
 Arbeitsverträge. Der Regierungsrat kann eine Übergangsfrist vorsehen.
 Wirksamkeit
 § 47. Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum.
-Der Regierungsrat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit.7)
+Der Regierungsrat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit.10)
 
 2
 
-5)
+8)
 
 § 43 Abs. 1 in der Fassung des GRB vom 18. 1. 2006 (wirksam seit 1. 1. 2006, publiziert am 21. 1. 2006; Ratschlag Nr. 04.0683.01).
 § 44 lit. b–p enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen und Ergänzungen anderer Erlasse.
-7)
+10)
 Wirksam seit 1. 7. 2000.
-6)
+9)
 
-13
-1. 5. 2007 76
+14
