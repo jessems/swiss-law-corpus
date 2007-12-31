@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "427.11"
 title: "Reglement für die Hochschule für Wirtschaft Freiburg"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/26405/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/26407/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5772"
 format: "pdf"
 ---
@@ -43,8 +43,11 @@ Dienstleistungen anbietet.
 2 Sie ist Teil der Fachhochschule Freiburg für Technik und Wirtschaft
 (FHF-TW).
 Art. 2
+
 Ziele der Schule
+
 1 Die HSW vergibt den geschützten Titel «Betriebsökonomin FH» bzw.
+
 «Betriebsökonom FH».
 
 1
@@ -63,10 +66,12 @@ b) Vertiefung der Allgemeinbildung;
 c) Denkschulung und Förderung der Kreativität zum Zweck einer
 besseren und rationelleren Arbeits- und Entscheidungsplanung.
 2. Allgemeine Organisation der Ausbildung
-
 Art. 3
+
 Ausbildungswege
+
 1 Die HSW bietet zwei Ausbildungswege an:
+
 a) eine Vollzeitausbildung;
 b) eine berufsbegleitende Ausbildung.
 2 Die Ausbildungswege werden nach den Bestimmungen des Bundes und
@@ -161,8 +166,11 @@ Einvernehmen mit dem Bundesamt für Berufsbildung und Technologie
 auch Lehrbeauftragte ohne Hochschulabschluss beigezogen werden, wenn
 sie in der Berufswelt als Fachleute anerkannt werden.
 Art. 13
+
 Allgemeine Aufgaben
+
 1 Bei der Erfüllung ihrer Aufgaben müssen die Dozenten:
+
 a) in Übereinstimmung mit dem Unterrichtsprogramm unterrichten;
 b) in Zusammenarbeit mit dem Direktor die Unterrichtsmittel und die
 Stoffpläne ausarbeiten;
@@ -207,9 +215,13 @@ Einschreibegebühr
 2 Die Gebühr wird nicht zurückerstattet, auch wenn der Kandidat seine
 Einschreibung vor dem Unterrichtsbeginn zurückzieht.
 Art. 25
+
 Schulgeld
+
 1 Für den Besuch der Schule wird jedes Semester ein Schulgeld erhoben.
-2 Bricht ein Studierender das Studium ab oder wird er von der Schule
+2 Bricht ein
+
+Studierender das Studium ab oder wird er von der Schule
 ausgeschlossen, so wird das Schulgeld nicht zurückerstattet.
 3 Im Schulgeld nicht inbegriffen sind Hilfsmittel des Unterrichts; der Kauf
 von didaktischem Material geht zu Lasten der Studierenden.
@@ -252,7 +264,7 @@ b) Beschwerde
 1 Gegen die Einspracheentscheide kann innert zehn Tagen bei der
 Volkswirtschaftsdirektion Beschwerde erhoben werden.
 2 Gegen den Entscheid der Volkswirtschaftsdirektion kann beim
-Verwaltungsgericht Beschwerde erhoben werden.
+Kantonsgericht Beschwerde erhoben werden.
 Art. 65
 c) Rechtsmittelbelehrung
 In jedem Entscheid, der die Stellung eines Studierenden betrifft oder
