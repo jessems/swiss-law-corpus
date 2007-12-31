@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/746"
 title: "Verordnung des VBS vom 9. Dezember 2003 über das militärische Personal (V Mil Pers)"
 short: "V Mil Pers"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/746/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-746-20070101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/746/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-746-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des VBS
 172.220.111.310.2
 
 (V Mil Pers)
-vom 9. Dezember 2003 (Stand am 19. Dezember 2006)
+vom 9. Dezember 2003 (Stand am 1. Januar 2008)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
 (VBS),
@@ -428,7 +428,7 @@ Einsatzgruppen
 1 Die
 
 Funktionen der Berufsoffiziere ausgenommen Berufsmilitärpilotinnen und
--piloten, Berufsbordoperateure, Berufs-FLIR-Operateure sowie Berufsbordfotografinnen und –fotografen, und der Berufsunteroffiziere werden in Einsatzgruppen
+-piloten, Berufsbordoperateure, Berufs-FLIR-Operateure sowie Berufsbordfotografinnen und -fotografen, und der Berufsunteroffiziere werden in Einsatzgruppen
 gegliedert.
 
 2 Die Bewertung der Funktionen und deren Zuweisung in eine Einsatzgruppe wird in
@@ -605,10 +605,10 @@ Bereichs beibehält oder aus persönlichen Gründen aus dem vorgeschriebenen Woh
 
 heit oder Unfall wird die unbenutzte Unterkunft nach Absatz 1 während höchstens
 drei Monaten vergütet, wenn sie reserviert bleibt und bezahlt werden muss.
-4 Nach Zuweisung eines neuen Arbeitsortes mit Ausnahme des ersten Arbeitsortes
+4 Nach Zuweisung eines neuen Arbeitsortes, mit Ausnahme des ersten Arbeitsortes
 
-nach der Grundausbildung haben die Berechtigten nach Absatz 1 während höchstens
-drei Jahren Anspruch auf eine zusätzliche Vergütung für Mehrauslagen.
+nach der Grundausbildung, haben die Berechtigten nach Absatz 1 während höchstens sechs Jahren Anspruch auf eine zusätzliche Vergütung für Mehrauslagen.
+Dauert die Versetzung mangels geeigneter Nachfolge länger, so wird die Anspruchsdauer jeweils um ein Jahr verlängert, längstens jedoch bis zum Ende der Versetzung.20
 5 Die Ansätze der Vergütungen richten sich nach Anhang 1.
 6 Anwärterinnen und Anwärter haben nur Anspruch auf die Vergütung nach Ab-
 
@@ -626,21 +626,33 @@ sofern es der Dienst erfordert und die Platzverhältnisse erlauben.
 2 Für die Unterkunft in Kasernen und anderen Gebäuden des Bundes wird eine
 
 Vergütung nach Anhang 1 ausgerichtet.
-Art. 24
 
-Mahlzeitenvergütung für Nachtarbeit
+20
 
-Berufsoffiziere, einschliesslich höherer Stabsoffiziere, und Berufsunteroffiziere
-haben Anspruch auf die Mahlzeitenvergütung bei Nachtarbeit nach Anhang 1, wenn
-sie in Schulen und Kursen zwischen 20.00 Uhr und 06.30 Uhr während mindestens
-drei Stunden dienstlich beansprucht sind.
+Fassung gemäss Ziff. I der V des VBS vom 6. Dez. 2007 (AS 2007 6631).
 
 9
 
 172.220.111.310.2
-Art. 25
+Art. 2421
 
 Bundespersonal
+
+Vergütung für Zwischenmahlzeit bei Nachtarbeit
+
+Berufsoffiziere, einschliesslich höherer Stabsoffiziere, und Berufsunteroffiziere
+haben Anspruch auf die Vergütung für Zwischenmahlzeit bei Nachtarbeit nach
+Anhang 1, wenn sie in Schulen und Kursen zwischen 20.00 Uhr und 06.30 Uhr
+während mindestens drei Stunden dienstlich beansprucht sind.
+Art. 24a22
+
+Mahlzeitenvergütung bei Früh- und Abendarbeit am Arbeitsort
+
+Berufsoffiziere, einschliesslich höherer Stabsoffiziere, und Berufsunteroffiziere
+haben Anspruch auf die Mahlzeitenvergütung nach Anhang 1, wenn sie in Schulen,
+Kursen und Lehrgängen am Arbeitsort vor 05.30 Uhr oder nach 20.30 Uhr dienstlich
+beansprucht sind. Anwärterinnen und Anwärter haben keinen Anspruch.
+Art. 25
 
 Fahrten zwischen Wohnort, Arbeitsort und Einsatzort sowie bezahlte
 Besuchsreisen
@@ -677,6 +689,18 @@ tin und Anwärter zum Berufsmilitärpiloten mit der Aufnahme des militärischen
 Flugdienstes, für alle übrigen mit der Brevetierung, frühestens jedoch mit Ablauf der
 Probezeit.
 
+21
+22
+
+10
+
+Fassung gemäss Ziff. I der V des VBS vom 6. Dez. 2007 (AS 2007 6631).
+Eingefügt durch Ziff. I der V des VBS vom 6. Dez. 2007 (AS 2007 6631).
+
+Militärisches Personal
+
+172.220.111.310.2
+
 2. Abschnitt: Fachberufsoffiziere, -unteroffiziere und Berufssoldaten
 Art. 27
 1 Fachberufsoffiziere,
@@ -687,13 +711,12 @@ Kasernen oder anderen Gebäuden des Bundes berechtigt, sofern es der Dienst erfo
 2 Für die Unterkunft in Kasernen und anderen Gebäuden des Bundes wird eine
 
 Vergütung nach Anhang 1 ausgerichtet.
+2bis Fachberufsoffiziere, -unteroffiziere und Berufssoldaten haben Anspruch auf die
+
+Mahlzeitenvergütung nach Anhang 1, wenn sie in Schulen, Kursen und Lehrgängen
+am Arbeitsort vor 05.30 Uhr oder nach 20.30 Uhr dienstlich beansprucht sind.
+Während der Grundausbildung besteht kein Anspruch.23
 3 Die übrigen Vergütungen für Auslagen richten sich nach der BPV.
-
-10
-
-Militärisches Personal
-
-172.220.111.310.2
 
 3. Abschnitt: Zeitmilitärs
 Art. 28
@@ -710,8 +733,26 @@ Grundausbildung und Weiterbildung weist der Arbeitgeber eine angemessene Unterku
 3 Für
 
 betrieblich notwendige Mahlzeiten bei der Truppe werden die effektiven
-Kosten nach der Verordnung des VBS vom 12. Dezember 199520 über die Verwaltung der Armee (VVA-VBS) zurückerstattet.
+Kosten nach der Verordnung des VBS vom 12. Dezember 199524 über die Verwaltung der Armee (VVA-VBS) zurückerstattet.
+3bis Zeitmilitärs haben Anspruch auf die Mahlzeitenvergütung nach Anhang 1, wenn
+sie in Schulen, Kursen und Lehrgängen am Arbeitsort vor 05.30 Uhr oder nach
+20.30 Uhr dienstlich beansprucht sind. Während der Grundausbildung besteht kein
+Anspruch.25
 4 Die übrigen Vergütungen für Auslagen richten sich nach der BPV.
+
+23
+24
+25
+
+Eingefügt durch Ziff. I der V des VBS vom 6. Dez. 2007 (AS 2007 6631).
+SR 510.301.1
+Eingefügt durch Ziff. I der V des VBS vom 6. Dez. 2007 (AS 2007 6631).
+
+11
+
+172.220.111.310.2
+
+Bundespersonal
 
 8. Kapitel: Persönliches Dienstfahrzeug
 (Art. 71 BPV)
@@ -754,17 +795,7 @@ Berufsunteroffiziersanwärterinnen und -anwärtern während des Grundausbildungs
 2 Die Zuteilung von persönlichen Dienstfahrzeugen für hauptamtliche höhere Stabs-
 
 offiziere richtet sich nach Artikel 71 Absatz 2 Buchstabe a BPV.
-
-20
-
-SR 510.301.1
-
-11
-
-172.220.111.310.2
 Art. 31
-
-Bundespersonal
 
 Fachstelle Personenwagen
 
@@ -786,6 +817,13 @@ Fahrzeugzuteilung
 
 braucht-, Pool- oder Mietwagen zu. Für anspruchsberechtigte Anwärterinnen und
 Anwärter wird kein Neuwagen beschafft.
+
+12
+
+Militärisches Personal
+
+172.220.111.310.2
+
 2 Wird ein Neuwagen beschafft, so können die Personen nach Artikel 30 Absatz 1
 
 ein Fahrzeug auswählen. Dieses muss den Ansätzen nach Artikel 32 sowie den
@@ -819,13 +857,6 @@ des Halters, so muss dieser die entstandenen Kosten übernehmen.
 
 in den Fällen nach Absatz 4 zu Uneinigkeiten, so erlässt die FSPW eine Verfügung
 über die Kosten, insbesondere über die Differenz der linearen Abschreibung zum
-
-12
-
-Militärisches Personal
-
-172.220.111.310.2
-
 Marktwert. Die FSPW kann ein Gutachten eines Sachverständigen der Vereinigung
 der Automobil-Experten der Schweiz einholen.
 Art. 35
@@ -848,6 +879,13 @@ Fahrberechtigung bei privater Verwendung
 1 Zu Privatfahrten nach Artikel 35 Absatz 3 sind alle im Haushalt des Halters leben-
 
 den Familienangehörigen, einschliesslich der Lebenspartnerin oder des Lebenspartners, berechtigt.
+
+13
+
+172.220.111.310.2
+
+Bundespersonal
+
 2 Ferienfahrten und Lernfahrten von Familienangehörigen sind nur in Begleitung des
 
 Halters gestattet.
@@ -873,29 +911,17 @@ Haftung
 
 1 Die Haftung des Halters bei privater Verwendung des Fahrzeuges richtet sich nach
 
-den Bestimmungen des Strassenverkehrsgesetzes vom 19. Dezember 195821.
+den Bestimmungen des Strassenverkehrsgesetzes vom 19. Dezember 195826.
 2 Der Bund übernimmt das Haftpflicht- und Kaskorisiko für Dienst- und Privatfahr-
 
 ten.
 3 Bei beruflicher Verwendung des persönlichen Dienstfahrzeuges haftet der Halter
 
 gegenüber dem Bund nach den Bestimmungen des Verantwortlichkeitsgesetzes vom
-14. März 195822.
-21
-22
-
-SR 741.01
-SR 170.32
-
-13
-
-172.220.111.310.2
-
-Bundespersonal
-
+14. März 195827.
 4 Im Milizdienst richtet sich die Haftung des Halters gegenüber dem Bund nach den
 
-Bestimmungen des Militärgesetzes vom 3. Februar 199523.
+Bestimmungen des Militärgesetzes vom 3. Februar 199528.
 
 9. Kapitel: Schlussbestimmungen
 Art. 39
@@ -903,21 +929,40 @@ Art. 39
 Aufhebung bisherigen Rechts
 
 Folgende Verordnungen werden aufgehoben:
+
+26
+27
+28
+29
+30
+
+14
+
 1.
 
-Verordnung des VBS vom 24. Oktober 200124 über das Instruktionskorps
+Verordnung des VBS vom 24. Oktober 200129 über das Instruktionskorps
 (IKV-VBS);
 
 2.
 
-Verordnung des VBS vom 3. Dezember 199125 über das Überwachungsgeschwader (UeG-V VBS);
+Verordnung des VBS vom 3. Dezember 199130 über das Überwachungsgeschwader (UeG-V VBS);
 
 3.
 
-Verordnung des VBS vom 30. November 199526 über die Instruktorenwagen
+Verordnung des VBS vom 30. November 199531 über die Instruktorenwagen
 (VIW-VBS).
 
+SR 741.01
+SR 170.32
+SR 510.10
+[AS 2002 49]
+[AS 1992 21]
+
+Militärisches Personal
+
 Art. 40
+
+172.220.111.310.2
 
 Übergangsbestimmung für die Ausrichtung von Vergütungen
 bei Unterkunft am Arbeitsort vor dem 1. Januar 2004
@@ -945,23 +990,6 @@ Art. 42
 für Zeitmilitärs
 
 Die Verträge der Zeitmilitärs, die mit einer Geltungsdauer bis maximal 31. Dezember 2004 abgeschlossen worden sind, werden nach altem Recht vollzogen, soweit
-
-23
-24
-25
-26
-
-14
-
-SR 510.10
-[AS 2002 49]
-[AS 1992 21]
-[AS 1996 573, 2002 2833]
-
-Militärisches Personal
-
-172.220.111.310.2
-
 die Vertragsparteien diese nicht durch schriftlichen Arbeitsvertrag in das neurechtliche Arbeitsverhältnis überführen.
 Art. 43
 
@@ -969,14 +997,18 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
+31
+
+[AS 1996 573, 2002 2833]
+
 15
 
 172.220.111.310.2
 
 Bundespersonal
 
-Anhang 1
-(Art. 22–24, 26–28)
+Anhang 132
+(Art. 22–24a, 26–28)
 
 Ansätze der Vergütungen
 Fr.
@@ -991,27 +1023,39 @@ Die Vergütungen bei Unterkunft am Arbeitsort betragen:
 monatlich maximal (tatsächliche Auslagen gemäss
 Rechnungsbetrag oder Mietvertrag)
 
-800.–
+800.—
 
 1.2
 
 – nach Artikel 22 Absatz 4 monatlich pauschal
 
-600.–
+750.—
 
 2
 
 Die Vergütung bei Unterkunft in Kasernen oder anderen
 Gebäuden des Bundes nach den Artikeln 23 und 27 beträgt
 
-12.50
+15.50
 
 3
 
-Die Vergütung der Mahlzeiten bei Nachtarbeit nach Artikel 24
-beträgt
+Die Vergütung von Mahlzeiten beträgt:
 
-12.50
+3.1
+
+– bei Nachtarbeit nach Artikel 24
+
+3.2
+
+– bei Früh- und Abendarbeit nach den Artikeln 24a, 27 Absatz 2bis
+und 28 Absatz 3bis:
+– wenn die Möglichkeit der Verpflegung bei der Truppe besteht:
+– Frühstück
+– Nachtessen
+– wenn keine Möglichkeit der Verpflegung bei der Truppe besteht:
+– Frühstück
+– Nachtessen
 
 4
 
@@ -1020,12 +1064,20 @@ für Berufsmilitärpilotinnen und -piloten, Berufsbordoperateure,
 Berufs-FLIR-Operateure sowie Berufsbordfotografinnen und
 -fotografen nach Artikel 26 beträgt pro Jahr pauschal
 
-4800.–
+15.50
+
+7.—
+10.—
+12.50
+25.—
+
+4800.—
 
 Für die übrigen Spesen gelten die Artikel 41 ff. der Verordnung des EFD vom
-6. Dezember 200127 zur Bundespersonalverordnung (VBPV), insbesondere:
+6. Dezember 200133 zur Bundespersonalverordnung (VBPV), insbesondere:
 
-27
+32
+33
 
 16
 
@@ -1041,6 +1093,8 @@ die Vergütung von Übernachtungen nach Artikel 44;
 
 die Vergütung bei Umzug aus dienstlichen Gründen nach Artikel 49.
 
+Bereinigt gemäss Ziff. II der V des VBS vom 6. Dez. 2007 (AS 2007 6631) und Ziff. I
+der V des VBS vom 15. Okt. 2008, in Kraft seit 1. Jan. 2008 (AS 2008 4957).
 SR 172.220.111.31
 
 Militärisches Personal
