@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "800.1"
 title: "Gesundheitsgesetz"
 lang: "fr"
-version: "2007-02-01"
-source: "https://www.lexfind.ch/tolv/98233/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/98235/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19255"
 format: "pdf"
 ---
@@ -1006,18 +1006,18 @@ Art. 113 Etablissements médico-sociaux pour personnes âgées
 La participation du canton aux dépenses d'investissements des établissements
 médico-sociaux pour personnes âgées s'élève à 30 pour-cent des dépenses
 retenues.
-Art. 114 Centres médico-sociaux
-La participation du canton aux dépenses d'investissements des centres médicosociaux s'élève au 50 pour-cent des dépenses retenues, le solde étant à la
-charge des communes.
+Art. 1143 Centres médico-sociaux
+La participation du canton aux dépenses d'investissement des centres médicosociaux s’élève à 50 pour cent des dépenses retenues, le solde étant à la charge
+des communes, à l'exception des investissements financés par le compte d'exploitation.
 Art. 115 à 1242
 Abrogés
 Art. 1251 Etablissements médico-sociaux pour personnes âgées
 La participation du canton aux dépenses d’exploitation des établissements
 médico-sociaux pour personnes âgées s’élève à 30 pour cent des dépenses
 retenues, sur la base d’enquêtes périodiques et conformément à la planification.
-Art. 126 Centres médico-sociaux
+Art. 1263 Centres médico-sociaux
 1
-La participation du canton aux dépenses d'exploitation des centres médicosociaux s'élève à 50 pour-cent de l'excédent des dépenses retenues, le solde
+La participation du canton aux dépenses d’exploitation des centres médicosociaux s’élève à 62,5 pour cent de l’excédent de dépenses retenues, le solde
 étant pris en charge par les communes.
 2
 Le canton peut participer, jusqu'à 30 pour-cent des dépenses retenues, aux
@@ -1030,11 +1030,10 @@ Chapitre 1: Principes généraux
 Art. 131 Objet
 1
 Le présent titre a pour objet le contrôle des médicaments et dispositifs médicaux et de leur mise dans le commerce, dans l'intérêt de la santé publique et de
-la protection des êtres humains.
 
 800.1
-- 21 2
-
+- 21 la protection des êtres humains.
+2
 Les personnes qui livrent des médicaments et dispositifs médicaux dans le
 canton mais qui n'y sont pas domiciliées doivent également se conformer aux
 prescriptions de la présente loi.
@@ -1097,7 +1096,7 @@ faire le commerce de gros ou de détail, n'est accordée qu'aux personnes qui
 possèdent les titres, les qualifications et les connaissances nécessaires et qui
 disposent des locaux, équipements et installations appropriés.
 2
-Le Conseil d'Etat fixe par voie d'ordonnance les exi gences requises pour
+Le Conseil d'Etat fixe par voie d'ordonnance les exigences requises pour
 chaque activité.
 Art. 138 Prescription
 1
@@ -1374,13 +1373,16 @@ Publication
 
 L sur la santé du 9 février 1996
 1
-modification du 4 sept. 2003: n.: art. 100bis,
+Modification du 4 sept. 2003: n.: art. 100bis,
 127bis, 127ter, 127quater, 127quinquies; n.t.:
 art. 4, 95, 96, 98, 100, 101, 103, 105, 107, 118,
 119, 125
 2
-modification du 12 octobre 2006: a.: art. 95 à
+Modification du 12 octobre 2006: a.: art. 95 à
 112, 115 à 124, 127 à 130
+3
+Modification du 13 septembre 2007: n.t.: art.
+114, 126
 a.: abrogé, n.: nouveau, n.t.: nouvelle teneur
 
 RO/VS 1996, 37
@@ -1396,3 +1398,7 @@ RO/VS 2003, 37
 BO No 43/2006
 
 1.2.2007
+
+BO No 52/2007
+
+1.1.2008
