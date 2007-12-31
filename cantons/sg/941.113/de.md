@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "941.113"
 title: "Verordnung über die Organisation der Verwaltungsrekurskommission"
 lang: "de"
-version: "2004-10-01"
-source: "https://www.lexfind.ch/tolv/75536/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/75539/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15049"
 format: "pdf"
 ---
@@ -110,9 +110,9 @@ c) Verfügungen der Landwirtschaftlichen Kreditkasse des Kantons St.Gallen
 und der Landwirtschaftlichen Bürgschaftsgenossenschaft des Kantons
 St.Gallen betreffend den Vollzug der Vorschriften über Investitionskredite
 und Betriebshilfe in der Landwirtschaft20;
-d) Verfügungen des Veterinäramtes betreffend Entschädigungen für
-ungeniessbares Fleisch nach Art. 17 lit. b des Veterinärgesetzes21 und
-Art. 81bis der Tierseuchenverordnung22;
+d) Verfügungen des Amtes für Gesundheits- und Verbraucherschutz
+betreffend Entschädigungen für ungeniessbares Fleisch nach Art. 17 lit. b
+des Veterinärgesetzes21 und Art. 81bis der Tierseuchenverordnung22;
 e) ...
 f) Einspracheentscheide des kantonalen Steueramtes betreffend besondere
 Verfügungen über Grundstückwerte nach Art. 178bis Abs. 1 des
@@ -305,7 +305,8 @@ Oktober 1995, nGS 30-129; Art. 13 GWV vom 12. März 1996, nGS 31-45
 (sGS 553.11); Art. 66 JV vom 31. Oktober 1995, nGS 31-51 (sGS 853.11);
 Art. 25 VGS vom 5. Dezember 2000, nGS 36-23 (sGS 814.11); III. Nachtrag
 vom 16. Januar 2001, nGS 36-27; IV. Nachtrag vom 10. August 2004, nGS
-39-95.
+39-95; Abschnitt II Ziff. 71 des VI. Nachtrags zum GeschR vom 30. Oktober
+2007, nGS 42-101 (sGS 141.3).
 2 Fassung gemäss II. Nachtrag.
 3 sGS 941.1.
 4 Fassung gemäss IV. Nachtrag.
@@ -322,7 +323,7 @@ Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
 14 sGS 811.1.
 15 Fassung gemäss III. Nachtrag.
 16 Fassung gemäss IV. Nachtrag.
-17 Fassung gemäss III. Nachtrag.
+17 Geändert durch VI. Nachtrag zum GeschR.
 18 SR 221.213.2.
 19 SR 211.412.11.
 20 eidgV über die Betriebshilfe als soziale Begleitmassnahme in der
@@ -358,9 +359,8 @@ Landwirtschaft, sGS 611.78.
 SR 741.01.
 45 Siehe namentlich eidg Transportgesetz, SR 742.40; eidgV über die
 Personenbeförderungskonzession, SR 744.11; BG über die Binnenschifffahrt,
-SR 747.201; eidg Binnenschifffahrtsverordnung, SR 747.201.1; Bodensee-
 
-Schifffahrts-Ordnung, SR 747.223.1; G über die Schifffahrt auf den
+SR 747.201; eidg Binnenschifffahrtsverordnung, SR 747.201.1; BodenseeSchifffahrts-Ordnung, SR 747.223.1; G über die Schifffahrt auf den
 öffentlichen Gewässern, sGS 714.1; Schifffahrtsverordnung, sGS 714.11.
 46 Fassung gemäss III. Nachtrag.
 47 SR 210.
