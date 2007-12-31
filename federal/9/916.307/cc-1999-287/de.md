@@ -4,8 +4,8 @@ sr: "916.307"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/287"
 title: "Verordnung vom 26. Mai 1999 über die Produktion und das Inverkehrbringen von Futtermitteln (Futtermittel-Verordnung)"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/287/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-287-20060101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/287/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-287-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Futtermitteln
 916.307
 
 (Futtermittel-Verordnung)
-vom 26. Mai 1999 (Stand am 13. Dezember 2005)
+vom 26. Mai 1999 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 27a Absatz 2, 148a Absatz 3, 158 Absatz 2, 160
@@ -887,15 +887,12 @@ che enthalten, müssen die Gesuchsunterlagen zusätzlich zu den Anforderungen di
 2bis Für Futtermittel, die aus gentechnisch veränderten Organismen bestehen, solche
 enthalten oder aus solchen hergestellt wurden, müssen die Gesuchsunterlagen
 zusätzlich zu den Angaben nach dieser Verordnung die Angaben des Anhanges der
-Verordnung vom 19. November 199653 über das Bewilligungsverfahren für GVOLebensmittel, GVO-Zusatzstoffe und GVO-Verarbeitungshilfsstoffe enthalten.54
 
 48
 49
 50
 51
 52
-53
-54
 
 Fassung gemäss Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4065).
@@ -905,9 +902,6 @@ in Kraft seit 1. Nov. 1999 (SR 814.911).
 SR 814.911
 Fassung gemäss Anhang 5 Ziff. 6 der Freisetzungsverordnung vom 25. Aug. 1999,
 in Kraft seit 1. Nov. 1999 (SR 814.911).
-SR 817.021.35
-Eingefügt durch Ziff. I der V vom 26. Jan. 2005, in Kraft seit 1. März 2005
-(AS 2005 973).
 
 13
 
@@ -915,6 +909,7 @@ Eingefügt durch Ziff. I der V vom 26. Jan. 2005, in Kraft seit 1. März 2005
 
 Landwirtschaft
 
+Verordnung vom 19. November 199653 über das Bewilligungsverfahren für GVOLebensmittel, GVO-Zusatzstoffe und GVO-Verarbeitungshilfsstoffe enthalten.54
 3 Der
 
 Gesuchsteller hat Beweismittel, wie wissenschaftliche Publikationen, Versuchsprotokolle, Gutachten, amtliche Veröffentlichungen im Gesuch zu nennen oder
@@ -954,6 +949,23 @@ Erhebungen ohne Verschulden der Forschungsanstalt oder eines Dritten entstehen k
 termittel von Amtes wegen.
 4 Sie prüft das Gesuch nach den Grundsätzen der Risikoanalyse.55
 
+53
+54
+55
+
+14
+
+[AS 1996 2983. AS 2005 6353 Art. 11]. Siehe heute die V des EDI vom 23. Nov. 2005
+über gentechnisch veränderte Lebensmittel (SR 817.022.51).
+Eingefügt durch Ziff. I der V vom 26. Jan. 2005, in Kraft seit 1. März 2005
+(AS 2005 973).
+Eingefügt durch Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5555).
+
+Futtermittel-Verordnung
+
+916.307
+
 3. Kapitel:
 Registrierung und Zulassung von Produzenten und
 Inverkehrbringern56
@@ -965,23 +977,6 @@ Registrierungspflicht
 
 Futtermittel, auch für den Eigengebrauch, produziert, importiert, lagert,
 befördert oder in Verkehr bringt, muss für seine Aktivität beim Bundesamt registriert sein.
-
-55
-56
-57
-
-14
-
-Eingefügt durch Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5555).
-Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5555).
-Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5555).
-
-Futtermittel-Verordnung
-
-916.307
 
 2 Wer Mischfuttermittel, die bestimmte Zusatzstoffe enthalten, produziert, auch für
 
@@ -1011,6 +1006,11 @@ Zulassung
 in Verkehr bringt, muss vom Bundesamt zugelassen sein:
 a.
 
+56
+57
+58
+59
+
 Zusatzstoffe und bestimmte Produkte zur Tierfütterung:
 1. ernährungsphysiologische Zusatzstoffe,
 2. zootechnische Zusatzstoffe,
@@ -1020,8 +1020,20 @@ festgelegt sind,
 5. Proteinerzeugnisse aus Mikroorganismen der Gruppe der Bakterien,
 Hefen, Algen, niederen Pilze,
 6. Nebenprodukte der Gewinnung von Aminosäuren durch Fermentation;
+Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5555).
+Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5555).
+SR 916.020
+Eingefügt durch Ziff. I der V vom 16 Okt. 2002 (AS 2002 4065). Fassung gemäss Ziff. I
+der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5555).
 
+15
+
+916.307
 b.
+
+Landwirtschaft
 
 Vormischungen mit folgenden Zusatzstoffen:
 1. Kokzidiostatika und Histomonostatika,
@@ -1033,10 +1045,6 @@ Vormischungen mit folgenden Zusatzstoffen:
 
 Landwirtschaftsbetriebs Mischfuttermittel mit Zusatzstoffen oder Vormischungen
 herstellt, die folgende Zusatzstoffe enthalten, muss vom Bundesamt zugelassen sein:
-
-58
-59
-
 a.
 
 Kokzidiostatika und Histomonostatika;
@@ -1044,16 +1052,6 @@ Kokzidiostatika und Histomonostatika;
 b.
 
 Wachstumsförderer.
-
-SR 916.020
-Eingefügt durch Ziff. I der V vom 16 Okt. 2002 (AS 2002 4065). Fassung gemäss Ziff. I
-der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5555).
-
-15
-
-916.307
-
-Landwirtschaft
 
 3 Das
 
@@ -1087,7 +1085,25 @@ Bezug von Futtermitteln
 
 Die Produzenten dürfen nur Futtermittel aus Betrieben beziehen, die nach den
 Bestimmungen der Artikel 20 und 20a registriert oder zugelassen sind.
+
+60
+61
+62
+
+16
+
+Eingefügt durch Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5555).
+Eingefügt durch Ziff. I der V vom 16 Okt. 2002 (AS 2002 4065). Fassung gemäss Ziff. I
+der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5555).
+Ursprünglich Art. 21. Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit
+1. Jan. 2006 (AS 2005 5555).
+
+Futtermittel-Verordnung
+
 Art. 20d63
+
+916.307
 
 Aufzeichnungspflicht
 
@@ -1098,28 +1114,7 @@ die für die Rückverfolgbarkeit der Futtermittel relevanten Angaben aufzeichnen
 3 Die Aufzeichnungen nach Absatz 1 sind während mindestens drei Jahren aufzube-
 
 wahren und der Forschungsanstalt auf Verlangen abzugeben.
-
-60
-61
-62
-63
-
-16
-
-Eingefügt durch Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5555).
-Eingefügt durch Ziff. I der V vom 16 Okt. 2002 (AS 2002 4065). Fassung gemäss Ziff. I
-der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5555).
-Ursprünglich Art. 21. Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit
-1. Jan. 2006 (AS 2005 5555).
-Eingefügt durch Ziff. I der V vom 26 Jan. 2005 (AS 2005 973). Fassung gemäss Ziff. I
-der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5555).
-
-Futtermittel-Verordnung
-
 Art. 20e64
-
-916.307
 
 Gefahrenanalyse und kritische Lenkungspunkte (HACCP)
 
@@ -1171,20 +1166,30 @@ von Mischungen von Futtermitteln in einem Landwirtschaftsbetrieb für den Eigenb
 
 a.
 
+63
+64
+
 das HACCP-Verfahren anwenden; oder
 
+Eingefügt durch Ziff. I der V vom 26 Jan. 2005 (AS 2005 973). Fassung gemäss Ziff. I
+der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5555).
+Eingefügt durch Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5555).
+
+17
+
+916.307
 b.
 
-vom Bundesamt genehemigte Leitlinien für eine gute Verfahrenspraxis
+Landwirtschaft
+
+vom Bundesamt genehmigte Leitlinien für eine gute Verfahrenspraxis
 anwenden.
 
 7 Die Leitlinien für eine gute Verfahrenspraxis sind von der betreffenden Berufs-
 
 branche nach Anhörung der interessierten Kreise zu erarbeiten. Sie werden vom
 Bundesamt genehmigt, wenn sie:
-
-64
-
 a.
 
 eine ordnungsgemässe Durchführung der Bestimmungen dieses Abschnitts
@@ -1194,15 +1199,7 @@ b.
 
 die einschlägigen Verfahrensregeln (codes of practice) des Codex Alimentarius berücksichtigen.
 
-Eingefügt durch Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5555).
-
-17
-
-916.307
 Art. 20f65
-
-Landwirtschaft
 
 Marktrückzug von Futtermitteln
 
@@ -1228,6 +1225,12 @@ Besondere Anforderungen an Futtermittelproduzenten und -händler
 
 Departement legt die Anforderungen an die Futtermittelproduzenten und
 -händler fest in Bezug auf:
+
+65
+66
+
+18
+
 a.
 
 Räumlichkeiten und Ausrüstung;
@@ -1256,17 +1259,6 @@ g.
 
 Beanstandungen und Produktrückruf.
 
-2 Es bestimmt die Fälle, in denen die Anforderungen nach Absatz 1 auch für die
-
-Produktion von Mischungen von Futtermitteln in einem Landwirtschaftsbetrieb für
-den Eigenbedarf gelten, wenn Zusatzstoffe oder Vormischungen von Zusatzstoffen
-bei der Aufbereitung der Mischungen verwendet werden.
-
-65
-66
-
-18
-
 Eingefügt durch Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 5555).
 Eingefügt durch Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
@@ -1275,6 +1267,12 @@ Eingefügt durch Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
 Futtermittel-Verordnung
 
 916.307
+
+2 Es bestimmt die Fälle, in denen die Anforderungen nach Absatz 1 auch für die
+
+Produktion von Mischungen von Futtermitteln in einem Landwirtschaftsbetrieb für
+den Eigenbedarf gelten, wenn Zusatzstoffe oder Vormischungen von Zusatzstoffen
+bei der Aufbereitung der Mischungen verwendet werden.
 
 3b. Kapitel:67
 Besondere Bestimmungen über den Umgang mit gentechnisch
@@ -1320,7 +1318,23 @@ e.
 3 Dem Bundesamt ist auf Verlangen Einsicht in sämtliche Massnahme der Qualitäts-
 
 sicherung zu gewähren.
+
+67
+68
+69
+
+Ursprünglich Kap. 3a
+Eingefügt durch Ziff. I der V vom 26. Jan. 2005, in Kraft seit 1. März 2005
+(AS 2005 973).
+Fassung gemäss Ziff. I der V vom 26. Jan. 2005, in Kraft seit 1. März 2005
+(AS 2005 973).
+
+19
+
+916.307
 Art. 21a70
+
+Landwirtschaft
 
 Informations- und Buchführungspflichten
 
@@ -1333,27 +1347,9 @@ Mischfuttermittel, die aus gentechnisch veränderten Organismen hergestellt wurd
 einführt oder in Verkehr bringt, hat beim Inverkehrbringen dem Abnehmer:
 a.
 
-67
-68
-69
-70
-
 schriftlich mitzuteilen, dass das Produkt aus gentechnisch veränderten Organismen besteht, solche enthält oder aus solchen hergestellt wurde;
 
-Ursprünglich Kap. 3a
-Eingefügt durch Ziff. I der V vom 26. Jan. 2005, in Kraft seit 1. März 2005
-(AS 2005 973).
-Fassung gemäss Ziff. I der V vom 26. Jan. 2005, in Kraft seit 1. März 2005
-(AS 2005 973).
-Eingefügt durch Ziff. I der V vom 16. Okt. 2002 (AS 2002 4065). Fassung gemäss Ziff. I
-der V vom 26. Jan. 2005, in Kraft seit 1. März 2005 (AS 2005 973).
-
-19
-
-916.307
 b.
-
-Landwirtschaft
 
 schriftlich die entsprechenden international anerkannten spezifischen Erkennungsmarker oder, falls solche fehlen, die Identität der Organismen unter
 Angabe der wesentlichen Eigenschaften und Merkmale, anzugeben.
@@ -1381,11 +1377,9 @@ Futtermittel, die unbeabsichtigt Spuren nicht zugelassener gentechnisch verände
 Organismen enthalten oder aus solchen Organismen hergestellt wurden, dürfen in
 Verkehr gebracht werden, wenn:
 
+70
 71
 72
-73
-74
-75
 
 20
 
@@ -1397,25 +1391,24 @@ b.
 
 belegt werden kann, dass geeignete Massnahmen zur Vermeidung unerwünschter Verunreinigungen ergriffen wurden; und
 
+Eingefügt durch Ziff. I der V vom 16. Okt. 2002 (AS 2002 4065). Fassung gemäss Ziff. I
+der V vom 26. Jan. 2005, in Kraft seit 1. März 2005 (AS 2005 973).
+Eingefügt durch Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5555).
+Eingefügt durch Ziff. I der V vom 26. Jan. 2005, in Kraft seit 1. März 2005
+(AS 2005 973).
+
+Futtermittel-Verordnung
+
 c.
+
+916.307
 
 die gentechnisch veränderten Organismen nach der Richtlinie 90/220/EWG
 des Rates vom 23. April 199073, der Richtlinie 2001/18/EG des europäischen
 Parlaments und des Rates vom 12. März 200174 oder der Verordnung
 1829/2003 des europäischen Parlaments und des Rats vom 22. September
 200375 zugelassen sind, oder die Futtermittel nach Artikel 47 der Verordnung 1829/2003 des europäischen Parlaments und des Rats vom 22. September 2003 in Verkehr gebracht werden dürfen.
-
-Eingefügt durch Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5555).
-Eingefügt durch Ziff. I der V vom 26. Jan. 2005, in Kraft seit 1. März 2005
-(AS 2005 973).
-ABI. Nr. L 117 vom 8. Mai 1990, S. 15
-ABI. Nr. L 106 vom 17. April 2001, S. 1
-ABI. Nr. L 268 vom 18. Oktober 2003, S. 1
-
-Futtermittel-Verordnung
-
-916.307
 
 4. Kapitel: Bezeichnungen, Kennzeichnung
 Art. 22
@@ -1452,7 +1445,30 @@ che gemacht werden.
 4 Das Departement regelt die zusätzlichen spezifischen Angaben für die einzelnen
 
 Futtermittel-Kategorien.
+
+73
+74
+75
+76
+77
+78
+
+ABI. Nr. L 117 vom 8. Mai 1990, S. 15
+ABI. Nr. L 106 vom 17. April 2001, S. 1
+ABI. Nr. L 268 vom 18. Oktober 2003, S. 1
+Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5555).
+Fassung gemäss Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4065).
+Eingefügt durch Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5555).
+
+21
+
+916.307
 Art. 2379
+
+Landwirtschaft
 
 Kennzeichnung gentechnisch veränderter Organismen
 in Futtermitteln
@@ -1460,30 +1476,6 @@ in Futtermitteln
 1 Ausgangsprodukte und Einzelfuttermittel, Silierungszusätze, Diätfuttermittel sowie
 Mischfuttermittel, die aus gentechnisch veränderten Organismen bestehen, solche
 enthalten oder aus solchen hergestellt wurden, müssen mit dem Hinweis «gentechnisch verändertem X» oder «genetisch verändertem X» gekennzeichnet sein.80
-
-76
-77
-78
-79
-80
-
-Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5555).
-Fassung gemäss Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 4065).
-Eingefügt durch Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5555).
-Fassung gemäss Ziff. I der V vom 26. Jan. 2005, in Kraft seit 1. März 2005
-(AS 2005 973).
-Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5555).
-
-21
-
-916.307
-
-Landwirtschaft
-
 2 Von der Kennzeichnungspflicht ausgenommen sind Ausgangsprodukte, Einzelfut-
 
 termittel, Silierungszusätze oder Diätfuttermittel, die unbeabsichtigt zugelassene
@@ -1522,27 +1514,19 @@ Art. 23b83
 Anforderungen an die Verwendung
 
 1 Nutztieren dürfen nur sichere Futtermittel verfüttert werden.
-2 Die Verwender von Futtermitteln für Nutztiere dürfen nur Futtermittel aus Betrie-
 
-ben beziehen, die nach den Bestimmungen der Artikel 20 und 20a registriert oder
-zugelassen sind.
-3 Das Departement kann Bestimmungen erlassen über:
-
+79
+80
 81
 82
 83
 
 22
 
-a.
-
-die Produktion von Futtermitteln in einem Landwirtschaftsbetrieb für den
-Eigenbedarf;
-
-b.
-
-die Verwendung von Futtermitteln.
-
+Fassung gemäss Ziff. I der V vom 26. Jan. 2005, in Kraft seit 1. März 2005
+(AS 2005 973).
+Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5555).
 Eingefügt durch Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 5555).
 Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
@@ -1553,6 +1537,21 @@ Eingefügt durch Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
 Futtermittel-Verordnung
 
 916.307
+
+2 Die Verwender von Futtermitteln für Nutztiere dürfen nur Futtermittel aus Betrie-
+
+ben beziehen, die nach den Bestimmungen der Artikel 20 und 20a registriert oder
+zugelassen sind.
+3 Das Departement kann Bestimmungen erlassen über:
+
+a.
+
+die Produktion von Futtermitteln in einem Landwirtschaftsbetrieb für den
+Eigenbedarf;
+
+b.
+
+die Verwendung von Futtermitteln.
 
 5. Kapitel: Vollzug
 Art. 24
@@ -1588,12 +1587,6 @@ Firma oder Person, welche die Futtermittel gewinnt, herstellt, importiert, neu v
 5 Das Bundesamt veröffentlicht die Liste der zugelassenen und registrierten Produ-
 
 zenten und zwischengeschalteten Personen.86
-6 Das
-
-Bundesamt kann nach Anhörung der mitinteressierten Ämter provisorisch
-Höchstgehalte an unerwünschten Stoffen in Futtermitteln festlegen. Anschliessend
-wird der Antrag zur Anpassung des Anhanges 10 dem Departement unterbreitet.
-
 84
 85
 86
@@ -1608,9 +1601,15 @@ Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
 23
 
 916.307
-Art. 25a87
 
 Landwirtschaft
+
+6 Das
+
+Bundesamt kann nach Anhörung der mitinteressierten Ämter provisorisch
+Höchstgehalte an unerwünschten Stoffen in Futtermitteln festlegen. Anschliessend
+wird der Antrag zur Anpassung des Anhanges 10 dem Departement unterbreitet.
+Art. 25a87
 
 Anforderungen an die Kontrollen
 
@@ -1661,16 +1660,7 @@ Anforderungen an die Laboratorien
 Die mit der amtlichen Analyse von Futtermitteln betrauten Laboratorien müssen
 akkreditiert sein und ihre Tätigkeit gemäss der europäischen Norm EN ISO/CEI
 17025 «Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien»89 ausüben.
-Art. 26
 
-Zusammenarbeit der Behörden
-
-1 Die Zollorgane können vom Bundesamt zur Mithilfe bei der Kontrolltätigkeit bei-
-
-gezogen werden.
-2 Beim Vollzug von Vorschriften über Futtermittel, die aus gentechnisch veränderten
-
-Organismen bestehen oder solche enthalten, leitet und koordiniert das Bundesamt
 87
 88
 89
@@ -1687,8 +1677,18 @@ Telefon: 052 224 54 82, Fax: 052 224 54 74, Email: verkauf@snv.ch, bezogen werde
 
 Futtermittel-Verordnung
 
+Art. 26
+
 916.307
 
+Zusammenarbeit der Behörden
+
+1 Die Zollorgane können vom Bundesamt zur Mithilfe bei der Kontrolltätigkeit bei-
+
+gezogen werden.
+2 Beim Vollzug von Vorschriften über Futtermittel, die aus gentechnisch veränderten
+
+Organismen bestehen oder solche enthalten, leitet und koordiniert das Bundesamt
 das Verfahren unter Beizug des Bundesamtes für Umwelt (BAFU)90 und des Bundesamtes für Gesundheit (BAG). Das Bundesamt entscheidet mit Zustimmung des
 BAFU und des BAG.91
 3 Beim Vollzug von Vorschriften über andere als in Absatz 1 aufgeführte Futtermit-
@@ -1717,7 +1717,6 @@ trollstellen delegieren, die gemäss der europäischen Norm ISO/IEC 17020 «Allg
 durchführen»97 oder gemäss einer anderen Norm mit einem engeren Bezug zu den
 betreffenden übertragenen Aufgaben akkreditiert sind.
 2 Es sorgt dafür, dass diese Stellen:
-
 90
 91
 
@@ -1728,14 +1727,6 @@ betreffenden übertragenen Aufgaben akkreditiert sind.
 95
 96
 97
-
-a.
-
-über qualifiziertes und erfahrenes Personal, Infrastrukturen und Arbeitsverfahren verfügen, die eine unparteiische und einwandfreie Kontrolle der Einhaltung dieser Verordnung gewährleisten;
-
-b.
-
-die Kontrollresultate auf angemessene Weise übermitteln.
 
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
 ganzen Erlass berücksichtigt.
@@ -1762,6 +1753,14 @@ Telefon: 052 224 54 82, Fax: 052 224 54 74, Email: verkauf@snv.ch, bezogen werde
 916.307
 
 Landwirtschaft
+
+a.
+
+über qualifiziertes und erfahrenes Personal, Infrastrukturen und Arbeitsverfahren verfügen, die eine unparteiische und einwandfreie Kontrolle der Einhaltung dieser Verordnung gewährleisten;
+
+b.
+
+die Kontrollresultate auf angemessene Weise übermitteln.
 
 3 Das Bundesamt kann in Weisungen Pflichten und Anforderungen für die Stellen
 
@@ -1799,12 +1798,7 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Juli 1999 in Kraft.
 
 Schlussbestimmung zur Änderung vom 26. Januar 2005101
-Zusatzstoffe, Diätfuttermittel und Silierungszusätze, die vor Inkrafttreten dieser
-Änderung gemäss Artikel 7 Absatz 1 zugelassen oder gemäss Artikel 8 Absatz 1
-bewilligt waren und aus gentechnisch veränderten Organismen bestehen, solche
-enthalten oder daraus hergestellt wurden, dürfen noch bis zum 30. Juni 2006 produziert und in Verkehr gebracht werden. Werden für solche Futtermittel dem Bundesamt bis zum 1. Juli 2006 die zusätzlichen erforderlichen Unterlagen nach Artikel 18
-Absatz 2 oder 2bis eingereicht, dürfen sie auch nach dem 30. Juni 2006 bis zum
-Entscheid über die Zulassung oder die Bewilligung in Verkehr gebracht werden.
+
 98
 
 Fassung gemäss Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Jan. 2003
@@ -1813,6 +1807,7 @@ Fassung gemäss Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Jan. 2003
 [AS 1994 708, 1999 303 Ziff. I 18]
 100 Aufgehoben durch Ziff. I der V vom 16. Okt. 2002 (AS 2002 4065). Fassung gemäss Ziff.
 I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5555).
-101 AS 2005 973
+101 AS 2005 973. Aufgehoben durch Ziff. IV 70 der V vom 22. Aug. 2007 zur formellen
+Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
 26

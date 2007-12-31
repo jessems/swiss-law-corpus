@@ -4,8 +4,8 @@ sr: "916.307"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/287"
 title: "Ordinanza del 26 maggio 1999 concernente la produzione e la messa in commercio degli alimenti per animali (Ordinanza sugli alimenti per animali)"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/287/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-287-20060101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/287/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-287-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ degli alimenti per animali
 916.307
 
 (Ordinanza sugli alimenti per animali)
-del 26 maggio 1999 (Stato 13 dicembre 2005)
+del 26 maggio 1999 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 27a capoverso 2, 148a capoverso 3, 158 capoverso 2,
@@ -910,7 +910,8 @@ nell’ambiente, in vigore dal 1° nov. 1999 (RS 814.911).
 RS 814.911
 Nuovo testo giusta l’all. 5 n. 6 dell’O del 25 ago. 1999 sull’emissione deliberata
 nell’ambiente, in vigore dal 1° nov. 1999 (RS 814.911).
-RS 817.021.35
+[RU 1996 2983. RU 2005 6353 art. 11]. Vedi ora l'O del DFI del 23 nov. 2005
+concernente le derrate alimentari geneticamente modificate (RS 817.022.51).
 Introdotto dal n. I dell’O del 26 gen. 2005, in vigore dal 1° marzo 2005 (RU 2005 973).
 
 13
@@ -1799,13 +1800,6 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 1° luglio 1999.
 
 Disposizione finale della modifica del 26 gennaio 2005100
-Gli additivi, gli alimenti dietetici ed i coadiuvanti per l’insilamento, omologati
-secondo il diritto previgente giusta l’articolo 7 capoverso 1 o autorizzati giusta l’articolo 8 capoverso 1 e costituiti, contenenti o prodotti a partire da organismi geneticamente modificati, possono essere prodotti e messi in commercio fino al
-30 giugno 2006. Se per tali alimenti per animali è stata inoltrata all’Ufficio federale
-entro il 1° luglio 2006 la necessaria documentazione supplementare ai sensi
-dell’articolo 18 capoverso 2 o 2bis, questi possono continuare ad essere messi in
-commercio anche dopo il 30 giugno 2006, fino alla decisione di omologazione o di
-autorizzazione.
 
 98
 99
@@ -1813,6 +1807,8 @@ autorizzazione.
 [RU 1994 708, 1999 303 n. I 18]
 Abrogato dal n. I dell’O del 16 ott. 2002 (RU 2002 4065). Nuovo testo giusta il n. I dell’O
 del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5555).
-100 RU 2005 973
+100 RU 2005 973. Abrogata dal n. IV 70 dell’O del 22 ago. 2007 concernente
+l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007
+4477).
 
 26
