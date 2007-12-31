@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "672.431"
 title: "Regierungsratsbeschluss über die Bezeichnung der zuständigen Stellen des Staates für den Vollzug der eidgenössischen Lärmschutz-Verordnung"
 lang: "de"
-version: "1991-01-01"
-source: "https://www.lexfind.ch/tolv/72981/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/72984/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14437"
 format: "pdf"
 ---
@@ -22,26 +22,38 @@ Lärmschutz vom 8. November 19902
 als Beschluss:
 
 Zuständige Stellen
-a) Amt für Umweltschutz
-Art. 1.
-1 Das Amt für Umweltschutz ist zuständige Stelle des Staates für den Vollzug
-der eidgenössischen Lärmschutz-Verordnung3, soweit keine besonderen
-Vorschriften gelten.
-b) Tiefbau- und Strassenverwaltung
-Art. 2.
-1 Die Tiefbau- und Strassenverwaltung ist zuständige Stelle des Staates für:
-a) die Erstellung der Strassensanierungsprogramme für Staatsstrassen;
-b) die Erstellung der Mehrjahrespläne für die Staats- und Gemeindestrassen;
-c)4 Sanierungen und Schallschutzmassnahmen bei Verkehrsanlagen des
-Staates mit Ausnahme der Gewährung von Erleichterungen und soweit
+a) Amt für Umwelt und Energie
+Art. 1.3
+1 Das Amt für Umwelt und Energie ist zuständige Stelle des Kantons für den
+Vollzug der eidgenössischen Lärmschutz-Verordnung4, soweit keine
+besonderen Vorschriften gelten.
+b) Tiefbauamt
+Art. 2.5
+1 Das Tiefbauamt ist die zuständige Stelle des Kantons für:
+a) die Erstellung und Nachführung des Lärmbelastungskatasters;
+b) die Erstellung der Sanierungsprojekte für Kantonsstrassen;
+c) die Berichterstattung an den Bund über den Stand der ausgeführten und
+geplanten Sanierungen und Schallschutzmassnahmen;
+d) den Abschluss von Vereinbarungen mit dem Bund über die Mittelzuteilung
+für Kantons- und Gemeindestrassen als Finanzierungsprogramme;
+e) Sanierungen und Schallschutzmassnahmen bei Verkehrsanlagen des
+Kantons mit Ausnahme der Gewährung von Erleichterungen und soweit
 keine besonderen Vorschriften gelten;
-d) den Verkehr mit dem Bundesamt für Strassenbau.
+f) den Abschluss von Vereinbarungen mit Grundeigentümern über
+Schallschutzmassnahmen an Eisenbahnanlagen, wenn der Bund für die
+Emissionsbegrenzung zuständig ist;
+g) den Verkehr mit dem Bundesamt für Strassen und dem Bundesamt für
+Verkehr.
 Vollzugsbeginn
 Art. 3.
-1 Dieser Beschluss wird ab 1. Januar 1991 angewendet.
+1
+Dieser Beschluss wird ab 1. Januar 1991 angewendet.
 
-1 nGS 25–87. In Vollzug ab 1. Januar 1991. Geändert durch Art. 2 RRB-LS,
-nGS 29–41 (sGS 672.432).
+1 nGS 25-87; nGS 29-40; nGS 42-129. In Vollzug ab 1. Januar 1991.
+Geändert durch Art. 2 RRB-LS, nGS 29-41 (sGS 672.432); Abschnitt II
+Ziff. 36 des VI. Nachtrags zum GeschR vom 30. Oktober 2007, nGS 42-101
+(sGS 141.3); Nachtrag vom 11. Dezember 1007, nGS 43-25.
 2 sGS 672.43.
-3 Eidg Lärmschutzverordnung vom 15. Dezember 1986, SR 814.41.
-4 Geändert durch Art. 2 RRB-LS.
+3 Geändert durch VI. Nachtrag zum GeschR.
+4 Eidg Lärmschutzverordnung vom 15. Dezember 1986, SR 814.41.
+5 Fassung gemäss Nachtrag.
