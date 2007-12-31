@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "631.1"
 title: "Gesetz über den Finanz- und Lastenausgleich"
 lang: "de"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/110734/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/110757/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20662"
 format: "pdf"
 ---
@@ -174,8 +174,8 @@ berücksichtigt er den Zentrumsnutzen, die Standortvorteile und die Eigenfinanzi
 dieses Gesetzes massgebend ist.
 Art. 14
 Berücksichtigung der Zentrumslasten bei der Berechnung des Finanzausgleichs
-Bei der Berechnung des harmonisierten ordentlichen Steuerertrages gemäss Artikel 8 Absatz 2 werden die
-massgebenden Zentrumslasten der Gemeinden mit Zentrumsfunktionen vom Gesamtertrag der
+Bei der Berechnung des harmonisierten ordentlichen Steuerertrages gemäss Artikel 8 Absatz 2 werden
+die massgebenden Zentrumslasten der Gemeinden mit Zentrumsfunktionen vom Gesamtertrag der
 ordentlichen Gemeindesteuern abgezogen.
 Art. 15
 Pauschale Abgeltung
@@ -256,9 +256,9 @@ Voranschlages.
 IV. Lastenausgleich
 Art. 22
 Anwendungsbereich
-Die Aufgabenbereiche Lehrergehälter, Sozialhilfe [Fassung vom 25. 6. 2003] , Sozialversicherungen AHV, IV
-und EL sowie öffentlicher Verkehr werden durch den Kanton und die Gemeinden gemeinsam in der Form
-eines Lastenausgleichs finanziert. Dieser wird jährlich vollzogen.
+Die Aufgabenbereiche Lehrergehälter, Sozialhilfe [Fassung vom 25. 6. 2003] , Sozialversicherungen AHV,
+IV und EL sowie öffentlicher Verkehr werden durch den Kanton und die Gemeinden gemeinsam in der
+Form eines Lastenausgleichs finanziert. Dieser wird jährlich vollzogen.
 Art. 23
 Grundlagen
 1 Grundlage für die Berechnung des Lastenausgleichs ist das dem Vollzugsjahr vorangegangene Jahr.
@@ -306,23 +306,9 @@ Gemeinden finanziert.
 3 Die Gemeindeanteile werden nach der im Anhang wiedergegebenen Formel G berechnet.
 
 Art. 26
-Sozialversicherung AHV
-1 Die für den Lastenausgleich massgebenden Aufwendungen gemäss Artikel 16 des Einführungsgesetzes
-
-vom 23. Juni 1993 zum Bundesgesetz über die Alters- und Hinterlassenenversicherung [BSG 841.11]
-werden zu 50 Prozent vom Kanton und zu 50 Prozent durch die Gesamtheit der Gemeinden finanziert.
-2 Massgebend für die Bestimmung der Gemeindeanteile ist die Wohnbevölkerung.
-3 Die Gemeindeanteile werden nach der im Anhang wiedergegebenen Formel H berechnet.
-
+... [Aufgehoben am 28. 11. 2006]
 Art. 27
-Sozialversicherung IV
-1 Die für den Lastenausgleich massgebenden Aufwendungen gemäss Artikel 9 des Einführungsgesetzes
-
-vom 23. Juni 1993 zum Bundesgesetz über die Invalidenversicherung [BSG 841.21] werden zu 50 Prozent
-vom Kanton und zu 50 Prozent durch die Gesamtheit der Gemeinden finanziert.
-2 Massgebend für die Bestimmung der Gemeindeanteile ist die Wohnbevölkerung.
-3 Die Gemeindeanteile werden nach der im Anhang wiedergegebenen Formel I berechnet.
-
+... [Aufgehoben am 28. 11. 2006]
 Art. 28
 Sozialversicherung EL
 1 Die für den Lastenausgleich massgebenden Aufwendungen gemäss Artikel 6 des Gesetzes vom 16.
@@ -346,9 +332,10 @@ zu einem Drittel die Wohnbevölkerung.
 3 Die Gemeindeanteile werden nach der im Anhang wiedergegebenen Formel L berechnet.
 
 V. Entharmonisierungsverbot
+
 Art. 30
-In folgenden Fällen darf das Kriterium der Steuerkraft in Erlassen, Reglementen, Vereinbarungen sowie im
-Vollzug nicht berücksichtigt werden:
+In folgenden Fällen darf das Kriterium der Steuerkraft in Erlassen, Reglementen, Vereinbarungen sowie
+im Vollzug nicht berücksichtigt werden:
 a
 
 Staatsbeiträge an die Gemeinden,
@@ -423,6 +410,7 @@ Differenz während einer Übergangszeit von höchstens fünf Jahren ganz oder te
 2 Zusammenlegungswilligen Gemeinden kann der Regierungsrat für die Vorbereitung und Umsetzung
 
 projektbezogene Zuschüsse von bis zu 50 000 Franken ausrichten. [Fassung vom 25. 11. 2004]
+
 3 Sind am Zusammenschluss mehr als zwei Gemeinden beteiligt, so erhöht sich der Zuschuss um
 
 maximal 10 000 Franken pro zusätzliche Gemeinde, höchstens aber auf 100 000 Franken. [Eingefügt am
@@ -472,7 +460,6 @@ Zeitpunkt der Auszahlung ein Vergütungszins geschuldet.
 3 Es gelten die gleichen Zinssätze wie bei Verzugs- und Vergütungszinsen auf Steuerbeträgen.
 
 VII. Übergangs- und Schlussbestimmungen
-
 1. Steuerbelastungsverschiebung
 Art. 40
 Zweck
@@ -481,6 +468,7 @@ Gemeinden an den Kanton als Ausgleich für neu vom Kanton übernommene Aufgaben 
 Rahmen der Aufgabenteilung zwischen Kanton und Gemeinden.
 Art. 41
 Grundsätze
+
 1 Die Steuerbelastungsverschiebung von den Gemeinden an den Kanton darf für die Steuerpflichtigen
 
 nicht zu einer Erhöhung der Steuerbelastung führen.
@@ -624,7 +612,6 @@ im siebten Jahr zu 25 Prozent.
 
 3. Verschiedene Bestimmungen
 Art. 49
-
 Mittel des bisherigen Finanzausgleichsfonds
 1 Bei Inkrafttreten dieses Gesetzes werden die Mittel des Finanzausgleichsfonds gemäss Artikel 7 des
 
@@ -717,12 +704,12 @@ die Grundlagen, Kriterien und das Verfahren zur Verweigerung von Zuschüssen.
 Art. 53
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
-
 1. Gesetz vom 14. März 1995 über die Organisation der Gerichtsbehörden in Zivil- und Strafsachen
 (GOG) [BSG 161.1]:
 2. Kulturförderungsgesetz vom 11. Februar 1975 (KFG) [BSG 423.11]:
 3. Naturschutzgesetz vom 15. September 1992 [BSG 426.11]:
 4. Gesetz vom 20. Januar 1993 über die Anstellung der Lehrkräfte (LAG) [BSG 430.250]:
+
 5. Gesetz vom 23. Mai 1989 über Beiträge an Schiessanlagen und an das ausserdienstliche
 Schiesswesen [BSG 525.2]:
 6. Steuergesetz (StG) [BSG 661.11]:
@@ -731,7 +718,7 @@ Schiesswesen [BSG 525.2]:
 9. Gesetz vom 16. September 1993 über den öffentlichen Verkehr [BSG 762.4]:
 10. Gesundheitsgesetz vom 2. Dezember 1984 [BSG 811.01]:
 11. Gesetz vom 2. Dezember 1973 über Spitäler und Schulen für Spitalberufe (Spitalgesetz, SpG)
-[Aufgehoben durch Spitalversorgungsgesetz vom 5. 6. 2005, BSG 812.11; BAG 05-141] :
+[Aufgehoben durch Spitalversorgungsgesetz vom 5. 6. 2005, BSG 812.11; BAG 06-141] :
 12. Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Alters- und
 Hinterlassenenversicherung (EG AHVG) [BSG 841.11]:
 13. Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Invalidenversicherung (EG
@@ -739,7 +726,7 @@ IVG) [BSG 841.21]:
 14. Gesetz vom 16. November 1989 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und
 Invalidenversicherung (ELGK) [BSG 841.31]:
 15. Gesetz vom 12. Februar 1990 über die Förderung des Tourismus (TFG) [Aufgehoben durch
-Tourismusentwicklungsgesetz vom 20. 6. 2005,BSG 935.211]:
+Tourismusentwicklungsgesetz vom 20. 6. 2005, BSG 935.211]:
 Art. 54
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
@@ -760,8 +747,13 @@ Inkraftsetzung auf den 1. Oktober 2001:
 Die Artikel 40 bis 44, 52 und 53 Ziff. 6
 Auf den 1. Januar 2002:
 Alle übrigen Artikel
-Anhang I
+Anhang I [Aufgehoben am 28. 11. 2006]
 A Disparitätenabbau (Art. 10)
+DA =
+
+(100–HEI) x DAP x mhEpK x WB
+
+100
 
 DA
 
@@ -776,11 +768,13 @@ DAP
 = Disparitätenabbau in Prozent
 
 mhEpK = Mittlerer harmonisierter Steuerertrag pro Kopf
+
 WB
 
 = Wohnbevölkerung
 
 B Mindestausstattung (Art. 11)
+MA = [(mhEpK x MAP) – (hEpK + DApK] x WB
 
 MA
 
@@ -802,6 +796,13 @@ WB
 
 C Pauschale Abgeltung der Zentrumslasten Gemeinde Bern (Art. 16)
 Ausgleichsleistung der Gemeinden in der Agglomeration Bern
+ABe=
+
+PAZLBe x 0,25
+
+x hStEBe
+
+hStEBe
 
 ABe
 
@@ -815,6 +816,13 @@ hStEG
 
 D Pauschale Abgeltung der Zentrumslasten Gemeinde Biel (Art. 16)
 Ausgleichsleistung der Gemeinden in der Agglomeration Biel
+ABi =
+
+PAZLBi x 0,25
+
+x hStEG
+
+hStEBi
 
 ABi
 
@@ -825,6 +833,13 @@ hStEBi = Summe des harmonisierten Steuerertrages der Agglomeration Biel
 hStEG = Harmonisierter Steuerertrag der Gemeinde
 E Pauschale Abgeltung der Zentrumslasten Gemeinde Thun (Art. 16)
 Ausgleichsleistung der Gemeinden in der Agglomeration Thun
+ATh =
+
+PAZLTh x 0,25
+
+x hStEG
+
+hStETh
 
 ATh
 
@@ -837,8 +852,23 @@ hStEG
 = Harmonisierter Steuerertrag der Gemeinde
 
 F Lastenausgleich Lehrerbesoldungen (Art. 24)
+GA =
+
+(GSGn x 0,3
+
+x SZG) + (
+
+SZGn
+
+WBGn
+
+KZGn
 
 GA
+
+GSGn x 0,5
+
+x WBG) + (
 
 = Gemeindeanteil in Franken
 
@@ -851,11 +881,23 @@ SZG
 WBGn = Wohnbevölkerung aller Gemeinden
 WBG = Wohnbevölkerung der Gemeinde
 KZGn = Klassenzahl aller Gemeinden
+
+GSGn x 0,2
+
+x KZG)
+
 KZG
 
 = Klassenzahl der Gemeinde
 
 G Lastenausgleich Sozialhilfe [ Fassung vom 25. 6. 2003] (Art. 25)
+GA =
+
+GSGn
+
+x WBG
+
+WBGn
 
 GA
 
@@ -864,25 +906,16 @@ GA
 GSGn = Gesamtsumme aller Gemeinden gemäss Artikel 25
 WBGn = Wohnbevölkerung aller Gemeinden
 WBG = Wohnbevölkerung der Gemeinde
-H Lastenausgleich Sozialversicherung AHV (Art. 26)
-
-GA
-
-= Gemeindeanteil in Franken
-
-GSGn = Gesamtsumme aller Gemeinden gemäss Artikel 26
-WBGn = Wohnbevölkerung aller Gemeinden
-WBG = Wohnbevölkerung der Gemeinde
-I Lastenausgleich Sozialversicherung IV (Art. 27)
-
-GA
-
-= Gemeindeanteil in Franken
-
-GSGn = Gesamtsumme aller Gemeinden gemäss Artikel 27
-WBGn = Wohnbevölkerung aller Gemeinden
-WBG = Wohnbevölkerung der Gemeinde
+H Lastenausgleich Sozialversicherung AHV (Art. 26) [Aufgehoben am 28. 11. 2006]
+I Lastenausgleich Sozialversicherung IV (Art. 27) [Aufgehoben am 28. 11. 2006]
 K Lastenausgleich Sozialversicherung EL (Art. 28)
+GA =
+
+GSGn
+
+x WBG
+
+WBGn
 
 GA
 
@@ -892,14 +925,26 @@ GSGn = Gesamtsumme aller Gemeinden gemäss Artikel 28
 WBGn = Wohnbevölkerung aller Gemeinden
 WBG = Wohnbevölkerung der Gemeinde
 L Lastenausgleich öffentlicher Verkehr (Art. 29)
+GA = (
+
+GSGn x 0,67
+
+VAGn
+
+WBGn
 
 GA
+
+x VAG) + (
+
+GSGn x 0,33
+
+x WBG)
 
 = Gemeindeanteil in Franken
 
 GSGn = Gesamtsumme aller Gemeinden gemäss Artikel 29
 VAGn = Verkehrsangebot aller Gemeinden
-
 VAG
 
 = Verkehrsangebot der Gemeinde
@@ -915,3 +960,16 @@ BAG 01–48, in Kraft am 1. 10. 2001 (Art. 40 bis 44, Art. 52 und 53 Ziff. 6), a
 über den Straf- und Massnahmenvollzug, BAG 04–25 (Art. 92), in Kraft am 1. 7. 2004
 25.11.2004 G
 zur Förderung von Gemeindezusammenschlüssen, BAG 05–28 (Art. 11), in Kraft am 1. 6. 2005
+28.11.2006 EG
+zum BG über die Alters- und Hinterlassenenversicherung, BAG 07–84 (II.), in Kraft am 1. 1. 2008
+Übergangsbestimmung
+Im Jahr des Inkrafttretens dieser Änderung hat die Gesamtheit der Einwohnergemeinden ihren Anteil an
+den vom Kanton Bern an den Bund zu entrichtenden Beitrag an die Alters- und
+Hinterlassenenversicherung für das verflossene Kalenderjahr noch nach bisherigem Recht zu leisten.
+28.11.2006 EG
+zum BG über die Invalidenversicherung, BAG 07–85 (II.), in Kraft am 1. 1. 2008
+Übergangsbestimmung
+Im Jahr des Inkrafttretens dieser Änderung hat die Gesamtheit der Einwohnergemeinden ihren Anteil an
+
+den vom Kanton Bern an den Bund zu entrichtenden Beitrag an die Invalidenversicherung für das
+verflossene Kalenderjahr noch nach bisherigem Recht zu leisten.

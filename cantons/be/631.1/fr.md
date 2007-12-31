@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "631.1"
 title: "Gesetz über den Finanz- und Lastenausgleich"
 lang: "fr"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/110734/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/110757/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20662"
 format: "pdf"
 ---
@@ -311,30 +311,15 @@ des communes.
 3 Les parts des communes sont calculées conformément à la formule G indiquée en annexe.
 
 Art. 26
-Assurance sociale AVS
-1 Les coûts déterminants pour la compensation des charges conformément à l'article 16 de la loi du 23
-
-juin 1993 portant introduction de la loi fédérale sur l'assurance-vieillesse et survivants [RSB 841.11] sont
-financés à 50 pour cent par le canton et à 50 pour cent par l'ensemble des communes.
-2 La part de chaque commune est déterminée en fonction de la population résidante.
-3 Les parts des communes sont calculées conformément à la formule H indiquée en annexe.
-
+... [Abrogé le 28. 11. 2006]
 Art. 27
-Assurance sociale AI
-1 Les coûts déterminants pour la compensation des charges conformément à l'article 9 de la loi du 23 juin
-
-1993 portant introduction de la loi fédérale sur l'assurance-invalidité [RSB 841.21] sont financés à 50 pour
-cent par le canton et à 50 pour cent par l'ensemble des communes.
-2 La part de chaque commune est déterminée en fonction de la population résidante.
-3 Les parts des communes sont calculées conformément à la formule I indiquée en annexe.
-
+... [Abrogé le 28. 11. 2006]
 Art. 28
 Assurance sociale PC
 1 Les coûts déterminants pour la compensation des charges conformément à l'article 6 de la loi du 16
 
 novembre 1989 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité [RSB
 841.31] sont financés à 50 pour cent par le canton et à 50 pour cent par l'ensemble des communes.
-
 2 La part de chaque commune est déterminée en fonction de la population résidante.
 3 Les parts des communes sont calculées conformément à la formule K indiquée en annexe.
 
@@ -412,7 +397,6 @@ bases de calcul erronées.
 3 Le canton accorde aux communes le droit de consulter les données et documents qui leur sont
 
 nécessaires pour l'exécution de la présente loi, pour autant que celui-ci ne leur soit pas déjà garanti par la
-
 législation sur l'information du public.
 Art. 33
 Statistique financière
@@ -423,6 +407,7 @@ permanence l'impact des instruments de la présente loi.
 
 et les documents nécessaires à la statistique financière.
 Art. 34
+
 Compensation en cas de fusion de communes
 1 Le Conseil-exécutif accorde aux communes qui, du fait d'une fusion, subissent des pertes financières
 
@@ -473,7 +458,6 @@ connaissance des motifs de ce droit, mais dans tous les cas par dix ans à compt
 long, ce dernier est applicable.
 Art. 39
 Exigibilité et paiement d'intérêts
-
 1 Un intérêt moratoire est dû en cas de retard dans le paiement des obligations que la présente loi impose
 
 au canton et aux communes.
@@ -485,6 +469,7 @@ ladite somme pour la période écoulée depuis le paiement de la prestation.
 sur des impôts.
 VII. Dispositions transitoires et finales
 1. Transfert de la charge fiscale
+
 Art. 40
 But
 Les présentes dispositions transitoires ont pour but d'effectuer un transfert de la charge fiscale des
@@ -518,9 +503,9 @@ augmentation est soumise au référendum facultatif.
 du 25. 9. 2005] des jardins d'enfants et de l'école obligatoire conformément à l'article 24, 1er alinéa
 
 représente 30 pour cent à l'entrée en vigueur de la présente loi. Le Conseil-exécutif peut, dans les trois
-ans, relever ou abaisser ce chiffre dans les limites de la fourchette fixée à l'article 24, 1 er alinéa, et
-corriger ainsi des différences éventuellement apparues dans le transfert de la charge fiscale entre la
-budgétisation et la clôture des comptes de l'année d'entrée en vigueur.
+ans, relever ou abaisser ce chiffre dans les limites de la fourchette fixée à l'article 24, 1er alinéa, et corriger
+ainsi des différences éventuellement apparues dans le transfert de la charge fiscale entre la budgétisation
+et la clôture des comptes de l'année d'entrée en vigueur.
 5 L'indemnité forfaitaire versée aux communes de Berne, de Bienne et de Thoune en compensation des
 
 charges de centre ne fait partie intégrante du transfert de la charge fiscale qu'à raison de 50 pour cent.
@@ -534,7 +519,6 @@ conformément à l'article 43. Il en découle la base technique d'imposition.
 
 compensation des charges à partir de la base technique conformément au 1er alinéa. Il en découle la base
 théorique d'imposition.
-
 3 Le conseil communal est compétent pour arrêter la quotité d'impôt et le budget pour autant que la
 
 nouvelle quotité d'impôt n'excède pas la base théorique d'imposition conformément au 2e alinéa.
@@ -768,20 +752,13 @@ l'agriculture (RSB 917.14),
 3. décret du 4 novembre 1987 concernant l'adaptation des allocations familiales dans l'agriculture
 (RSB 917.142).
 Art. 55
-
 Entrée en vigueur
 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
 Berne, le 27 novembre 2000
 Au nom du Grand Conseil,
 la présidente: Keller-Beutler
 le chancelier: Nuspliger
-ACE no 2160 du 4 juillet 2001:
-Entrée en vigueur
-le 1er octobre 2001:
-les articles 40 à 44, 52 et 53 chiffre 6
-le 1er janvier 2002:
-les autres articles
-Annexe
+
 ACE no 2160 du 4 juillet 2001:
 Entrée en vigueur
 le 1er octobre 2001:
@@ -840,7 +817,6 @@ PCBe
 francs
 
 IFChBe = Indemnisation forfaitaire des charges de centre de Berne
-
 RHCoBe = Somme du rendement fiscal harmonisé des communes de l'agglomération de Berne
 RH
 
@@ -911,7 +887,9 @@ SCos
 
 PRCos = Population résidante de l'ensemble des communes
 PRCo = Population résidante de la commune
-H Compensation des charges «assurance sociale AVS» (art. 26) [Teneur du 25. 6. 2003]
+H Compensation des charges «assurance sociale AVS» (art. 26) [Abrogée le 28. 11. 2006]
+I Compensation des charges «assurance sociale AI» (art. 27) [Abrogée le 28. 11. 2006]
+K Compensation des charges «assurance sociale PC» (art. 28) [Teneur du 25. 6. 2003]
 
 PCo
 
@@ -919,10 +897,28 @@ PCo
 
 SCos
 
-= Somme de l'ensemble des communes selon l'art. 26
+= Somme de l'ensemble des communes selon l'art. 28
 
 PRCos = Population résidante de l'ensemble des communes
 PRCo = Population résidante de la commune
+L Compensation des charges «transports publics» (art. 29) [Teneur du 25. 6. 2003]
+
+PCo
+
+= Part de la commune en francs
+
+SCos
+
+= Somme de l'ensemble des communes selon l'art. 29
+
+OTPCos Offre de transports publics de l'ensemble des communes
+OTPCo Offre de transports publics de la commune
+PRCos = Population résidante de l'ensemble des communes
+
+PRCo
+
+= Population résidante de la commune
+
 Appendice
 27.11.2000 L
 ROB 01–48; en vigueur dès le 1. 10. 2001 et le 1. 1. 2002
@@ -933,4 +929,10 @@ ROB 04–25 (art. 92); L sur l'exécution des peines et mesures (LEPM); en vigue
 ROB 05–28 (art. 11); L sur l'encouragement des fusions de communes (L sur les fusions de communes,
 LFCo); en vigueur dès le 1. 6. 2005
 25.9.2005 L
-ROB 07–53 (II.); L sur le statut du personnel enseignant (LSE); en vigueur dès le 1. 8. 2007
+ROB 07–53 (II.); L sur le statut du corps enseignant (LSE); en vigueur dès le 1. 8. 2007
+28.11.2006 Li
+ROB 07–84 (II.); L portant introduction de la loi fédérale sur l'assurance-vieillesse et survivants (LiLAVS);
+en vigueur dès le 1. 1. 2008
+28.11.2006 Li
+ROB 07–85 (II.); L portant introduction de la loi fédérale sur l'assurance-invalidité (LiLAI); en vigueur dès le
+1. 1. 2008
