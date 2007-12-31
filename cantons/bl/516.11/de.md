@@ -3,23 +3,24 @@ jurisdiction: "BL"
 number: "516.11"
 title: "Verordnung über die Tierzucht und den Viehabsatz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/8292/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/8293/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2283"
 format: "pdf"
 ---
 
-516.11
-
 1
+
+516.11
 
 Verordnung
 über die Tierzucht und den Viehabsatz
 
-516.11
-
 2
 
+516.11
+
+Kanton Basel-Landschaft haben. Organisationen, die neu gegründet werden oder
 den Sitz in den Kanton verlegen, erhalten den Grundbeitrag nur, wenn die Mehrheit der Tiere im Kanton gehalten wird. Die tierbezogenen Beiträge werden nur
 für Tiere ausgezahlt, deren Besitzerinnen oder Besitzer im Kanton Basel-Landschaft wohnhaft sind.
 
@@ -27,49 +28,30 @@ Vom 28. November 2006
 B.
 GS 35.1025
 
-Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
-A.
-
 Tierzucht
 
 §4
 Ziele
-1
 Der Kanton fördert die Zucht wirtschaftlicher, funktioneller und gesunder Nutztiere, deren Produkte den Anforderungen des Marktes entsprechen.
 2
 Die kantonale Unterstützung soll die Landwirtinnen und Landwirte zur Herdebuchzucht und zur Teilnahme an einheimischen Zuchtprogrammen motivieren.
 
+1
+
+Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
+A.
+
 Allgemeines
 
-§1
+§ 11
 Geltungsbereich
-Diese Verordnung regelt den Vollzug der Massnahmen des Bundes und Kantons
-betreffend Zucht und Absatz landwirtschaftlicher Nutztiere.
+Diese Verordnung regelt den Vollzug der Massnahmen betreffend die Zucht und
+den Absatz landwirtschaftlicher Nutztiere.
 §2
 Zuständigkeit
 Das Landwirtschaftliche Zentrum Ebenrain (LZE) vollzieht die Verordnung. Es
 legt die Höhe und Anforderungen an die Beiträge fest, soweit sie nicht durch
 diese Verordnung bestimmt sind.
-§3
-
-Beiträge an kantonale Zucht- und viehwirtschaftliche
-Organisationen
-1
-Der Kanton unterstützt die Aktivitäten der kantonalen Zucht- und viehwirtschaftlichen Organisationen mit Beiträgen gemäss § 7 Absatz 1, § 9 Absatz 3, §
-10 Absatz 4 und 6, § 11 sowie § 15 Absatz 1 und 2. Die Beiträge werden verwendet für:
-a. Weiterbildung und Beratung der Mitglieder
-b. Organisation von Regional- und Eliteschauen
-c. Auszeichnung guter Zuchttiere
-d. Vermarktungsanlässe und -aktivitäten.
-2
-
-Die Organisationen müssen angemessene Eigenleistungen erbringen und
-ausweisen. Sie reichen dazu einen Voranschlag und die Abrechnung ein. Das
-LZE kann bei regelmässig wiederkehrenden Veranstaltungen auf den Voranschlag verzichten.
-3
-Die Organisationen erhalten die Grundbeiträge nur, wenn sie ihren Sitz im
-Kanton Basel-Landschaft haben. Organisationen, die neu gegründet werden oder
-78 - 1.1.2007
 
 §5
 Tiergattungen
@@ -84,14 +66,19 @@ Tiergattungen fördern.
 
 1
 
-§6
-Gemeinsame Förderungsbereiche von Bund und Kanton
-Der Kanton leistet zusammen mit dem Bund Beiträge an die:
-a. Herdebuchführung,
-b. Leistungsprüfungen,
-c. Zuchtwertschätzungen und Auswertungen züchterischer Daten,
-d. Durchführung von Programmen zur Erhaltung der Schweizer Rassen,
-e. Verbesserung der Qualität viehwirtschaftlicher Produkte.
+§ 61
+§3
+
+Beiträge an kantonale Zucht- und viehwirtschaftliche
+Organisationen
+1
+Der Kanton unterstützt die Aktivitäten der kantonalen Zucht- und viehwirtschaftlichen Organisationen mit Beiträgen gemäss § 7 Absatz 1, § 9 Absatz 3, §
+10 Absatz 4 und 6, § 11 sowie § 15 Absatz 1 und 2. Die Beiträge werden verwendet für:
+a. W eiterbildung und Beratung der Mitglieder
+b. Organisation von Regional- und Eliteschauen
+c. Auszeichnung guter Zuchttiere
+d. Vermarktungsanlässe und -aktivitäten.
+
 §7
 Rindviehzucht
 Der Kanton unterstützt die Aktivitäten der kantonalen Rindviehzuchtverbände
@@ -101,15 +88,14 @@ b. Mutterkuhhalter BL: 500 Franken und 2.50 Franken je weibliches Zuchttier.
 
 1
 
-2
+Die Organisationen müssen angemessene Eigenleistungen erbringen und
+ausweisen. Sie reichen dazu einen Voranschlag und die Abrechnung ein. Das
+LZE kann bei regelmässig wiederkehrenden Veranstaltungen auf den Voranschlag verzichten.
+3
+Die Organisationen erhalten die Grundbeiträge nur, wenn sie ihren Sitz im
 
-Der Kanton leistet an die Herdebuchführung, die Milch- und Fleischleistungsprüfungen sowie die Exterieurbeurteilung (LBE) der Schweizerischen Rindviehzuchtverbände den vom Bund festgelegten vollen Beitrag.
-78 - 1.1.2007
-
-516.11
-
-4
-
+...2
+3
 Das LZE unterstützt Regionalschauen und Schauen von Genossenschaften
 bzw. Viehzuchtvereinen mit einem Auffuhrbeitrag von 25 Franken pro Tier (Kühe,
 Rinder, Stiere). Für die Beitragsgewährung müssen mindestens 30 Tiere pro
@@ -118,19 +104,34 @@ Schauplatz aufgeführt werden.
 Der Kanton entrichtet zugunsten von linear beschriebenen/eingestuften Kühen
 der Milchvieh- und Fleischrassen, sowie Stiere der Fleischrassen einen Beitrag
 von 50 Franken, sofern diese in der Gesamtnote mindestens VG 85 erreicht
-haben.
 
 1
 
-3
+1
+2
+
+2
+
+Fassung vom 11. Dezember 2007 (GS 36.430), in Kraft seit 1. Januar 2008.
+
+80 - 1.1.2008
+
+2
+
+Aufgehoben am 11. Dezember 2007 (GS 36.430), mit Wirkung ab 1. Januar 2008.
+Aufgehoben am 11. Dezember 2007 (GS 36.430), mit Wirkung ab 1. Januar 2008.
+
+80 - 1.1.2008
+
 3
 
+516.11
+
+haben.
 §8
 Schweinezucht
 1
-Der Kanton leistet zugunsten der Herdebuchführung, Leistungsprüfungen und
-Erhebungen über Reproduktions- und Schlachtdaten den vom Bund festgelegten
-vollen Beitrag.
+...1
 2
 Der Kanton unterstützt die örtlichen Schweinezuchtbestände, sofern sie den
 Status "Kernzucht" oder "Zuchtvermehrung" haben, mit einem Beitrag von 25
@@ -140,13 +141,11 @@ Der Kanton entrichtet einen Ankaufsbeitrag von 250 Franken an den Kauf
 hochwertiger Zuchteber mit mindestens 90 Indexpunkten (entweder Gesamtzuchtwert Vaterlinie für die Mastferkelproduktion oder Gesamtzuchtwert Mutterlinie für die Erzeugung von Remonten). Dem Beitragsgesuch ist ein PedigreeAuszug und eine Kopie der Rechnung beizulegen.
 §9
 Schaf- und Ziegenzucht
-1
 Soweit die zuständigen schweizerischen Zuchtorganisationen die Exterieurbeurteilung/Herdebuchaufnahmen der Tiere nicht selber durchführen, kann das
 LZE diese Aufgabe übernehmen. Es schliesst hierzu eine Leistungsvereinbarung
 mit der zuständigen Schweizerischen Organisation ab. Einrichtung und Organisation der Schauplätze ist in jedem Fall Sache der lokalen Zuchtgenossenschaften.
 2
-Der Kanton entrichtet zugunsten der Schweizerischen Zuchtorganisationen und
-Leistungsprüfungen den vom Bund festgelegten vollen Beitrag.
+...2
 3
 Der Kanton unterstützt die Aktivitäten der Schafzuchtgenossenschaften mit
 einem Grundbeitrag von je 600 Franken und 2 Franken je Herdebuchtier, die
@@ -154,25 +153,18 @@ Ziegenzuchtgenossenschaft mit einem Grundbeitrag von 500 Franken und 2
 Franken je Herdebuchtier.
 4
 Die Interessengemeinschaft Schafzucht BL (IG-Schafzucht) erhält zu Gunsten
-ihrer jährlichen Weiterbildungsanlässe einen Beitrag von 300 Franken.
+ihrer jährlichen W eiterbildungsanlässe einen Beitrag von 300 Franken.
 5
 Der Kanton leistet Auffuhrbeiträge an zentralen Schauen für:
 a. Männliche Herdebuchtiere: 40 Franken
-b. Weibliche Herdebuchtiere: 12 Franken je Aue, 20 Franken je Ziege
-§ 10
+b. W eibliche Herdebuchtiere: 12 Franken je Aue, 20 Franken je Ziege
+
+4
 
 516.11
 
-Der Kanton leistet an das Herdebuch und die Leistungsprüfungen der Schweizerischen Pferdezuchtorganisationen den vom Bund festgelegten vollen Beitrag.
-2
-Der Kanton unterstützt die Arbeit der Pferdezuchtgenossenschaften mit einem
-Pauschalbeitrag von je 600 Franken und mit 60 Franken je beurteiltem Fohlen.
-3
-Der Kanton unterstützt Pferdezuchtgenossenschaften, die eine Hengststation
-betreiben, mit einem Beitrag von 1'000 Franken, sofern mindestens 12 Stuten
-belegt werden.
-4
-Der Kanton leistet einen Beitrag von 250 Franken je Warmblutstute, 200 Franken je Freibergerstute (Art. 12 Tierzuchtverordnung des Bundes) und 150 Franken je Haflingerstute, die mit Fohlen bei Fuss an der Schau vorgeführt wird.
+ken je Freibergerstute und 150 Franken je Haflingerstute, die mit Fohlen bei Fuss
+an der Schau vorgeführt wird.1
 5
 Der Kanton leistet einen Beitrag an die Ausbildung von Jungpferden, die den
 Feldtest Reiten / Freispringen bzw. Reiten / Fahren erfolgreich bestehen. Der
@@ -188,6 +180,30 @@ finanziellen Beitrag und auch personell.
 Das LZE kann auf Gesuch hin Projekte von Organisationen oder Privatpersonen zur Förderung der Tierzucht und Tierhaltung unterstützen. Es knüpft Bedingungen an die Unterstützung.
 
 1
+
+1
+
+§ 10
+Pferdezucht
+1
+...3
+2
+Der Kanton unterstützt die Arbeit der Pferdezuchtgenossenschaften mit einem
+Pauschalbeitrag von je 600 Franken und mit 60 Franken je beurteiltem Fohlen.
+3
+Der Kanton unterstützt Pferdezuchtgenossenschaften, die eine Hengststation
+betreiben, mit einem Beitrag von 1'000 Franken, sofern mindestens 12 Stuten
+belegt werden.
+4
+Der Kanton leistet einen Beitrag von 250 Franken je W armblutstute, 200 Fran1
+2
+3
+
+Aufgehoben am 11. Dezember 2007 (GS 36.430), mit Wirkung ab 1. Januar 2008.
+Aufgehoben am 11. Dezember 2007 (GS 36.430), mit Wirkung ab 1. Januar 2008.
+Aufgehoben am 11. Dezember 2007 (GS 36.430), mit Wirkung ab 1. Januar 2008.
+
+80 - 1.1.2008
 
 C.
 
@@ -210,41 +226,26 @@ Die Haftpflicht ist Sache der Tiereigentümer.
 6
 Das LZE verweigert als Marktorganisator den Markt-Transportbeitrag für Tiere
 aus schlechten Haltebedingungen.
-
-Pferdezucht
-
-78 - 1.1.2007
-
-78 - 1.1.2007
-
-516.11
-
-5
-
-516.11
-
-6
-
 § 13
 Schlachtschafmärkte
 Das LZE führt in Zusammenarbeit mit der IG-Schafzucht BL Schlachtschafmärkte
 durch, die via Proviande betreut werden.
-
-§ 17
-Aufhebung bisherigen Rechts
-Die Verordnung vom 20. Januar 2004 1 über die Tierzucht und den Viehabsatz
-wird aufgehoben.
-
 § 14
-
-§ 18
-Inkrafttreten
-Diese Verordnung tritt am 01. Januar 2007 in Kraft.
 
 Beiträge an die Remontierung von Kühen und Rindern der
 Milchviehrassen
 1
 Der Kanton entrichtet einen Beitrag von 250 Franken pro Tier zu Gunsten des
+1
+
+Fassung vom 11. Dezember 2007 (GS 36.430), in Kraft seit 1. Januar 2008.
+
+80 - 1.1.2008
+
+5
+
+516.11
+
 Käufers aus dem Talgebiet und der Hügelzone des Kantons Baselland für:
 a. Kühe und trächtige Rinder aus dem Berggebiet und der Hügelzone des
 Kantons Baselland. Tiere aus der Hügelzone, die innerhalb der Hügelzone
@@ -279,15 +280,18 @@ Schlussbestimmungen
 Rechtschutz
 Der Rechtsschutz richtet sich nach dem Verwaltungsverfahrensgesetz vom
 13. Juni 1988 1 .
+§ 17
+Aufhebung bisherigen Rechts
+Die Verordnung vom 20. Januar 2004 2 über die Tierzucht und den Viehabsatz
+wird aufgehoben.
+§ 18
+Inkrafttreten
+Diese Verordnung tritt am 01. Januar 2007 in Kraft.
 
 1
+2
 
 GS 29.677, SGS 175
-
-78 - 1.1.2007
-
-1
-
 GS 35.26, SGS 516.11
 
-78 - 1.1.2007
+80 - 1.1.2008
