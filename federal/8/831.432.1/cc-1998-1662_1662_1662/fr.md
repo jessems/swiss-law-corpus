@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/1662_1662_1662"
 title: "Ordonnance du 22 juin 1998 sur le «fonds de garantie LPP» (OFG)"
 short: "OFG"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1662_1662_1662/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1662_1662_1662-20050101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1662_1662_1662/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1662_1662_1662-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le «fonds de garantie LPP»
 831.432.1
 
 (OFG)
-du 22 juin 1998 (Etat le 23 novembre 2004)
+du 22 juin 1998 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 56, al. 3 et 4, 59, al. 2, et 97, al. 1, de la loi fédérale
@@ -178,14 +178,7 @@ Placement de la fortune et comptabilité
 La fortune du fonds de garantie est placée conformément aux art. 49 et suivants de
 l’ordonnance du 18 avril 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité (OPP 2) 9. Les art. 47 et 48 OPP 2 sont applicables en matière de
 comptabilité et d’établissement des comptes.
-Art. 14
 
-Système de cotisations
-
-1 Les subsides pour structure d’âge défavorable (art. 56, al. 1, let. a, LPP) et les
-
-dédommagements des caisses de compensation (art. 56, al. 1, let. h, LPP) sont
-financés par les cotisations des institutions de prévoyance enregistrées; les autres
 4
 5
 6
@@ -204,9 +197,16 @@ RS 831.441.1
 3
 
 831.432.1
+Art. 14
 
 Prévoyance professionnelle, vieillesse, survivants et invalidité
 
+Système de cotisations
+
+1 Les subsides pour structure d’âge défavorable (art. 56, al. 1, let. a, LPP) et les
+
+dédommagements des caisses de compensation (art. 56, al. 1, let. h, LPP) sont
+financés par les cotisations des institutions de prévoyance enregistrées; les autres
 prestations (art. 56, al. 1, let. b à g, LPP) sont financées par les cotisations de
 l’ensemble des institutions de prévoyance soumises à la LFLP10.11
 2 Les bases de calcul des cotisations sont fixées pour l’année civile pour laquelle
@@ -258,7 +258,6 @@ du fonds de garantie:
 12
 13
 14
-15
 
 4
 
@@ -270,6 +269,19 @@ b.
 
 la somme des bonifications de vieillesse pour une année civile;
 
+RS 831.42
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 18 août 2004, en vigueur depuis le
+1er janv. 2005 (RO 2004 4279 4653).
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 18 août 2004, en vigueur depuis le
+1er janv. 2005 (RO 2004 4279 4653).
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 18 août 2004, en vigueur depuis le
+1er janv. 2005 (RO 2004 4279 4653).
+RS 831.42
+
+Fonds de garantie LPP
+
+831.432.1
+
 c.
 
 la somme des prestations de sortie réglementaires selon l’art. 2 LFLP15;
@@ -277,20 +289,6 @@ la somme des prestations de sortie réglementaires selon l’art. 2 LFLP15;
 d.
 
 la somme des rentes en cours selon le compte d’exploitation.
-
-RS 831.42
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 18 août 2004, en vigueur depuis le
-1er janv. 2005 (RO 2004 4279 4653).
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 18 août 2004, en vigueur depuis le
-1er janv. 2005 (RO 2004 4279 4653).
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 18 août 2004, en vigueur depuis le
-1er janv. 2005 (RO 2004 4279 4653).
-RS 831.42
-RS 831.42
-
-Fonds de garantie LPP
-
-831.432.1
 
 2 Les institutions de prévoyance soumises à la LFLP, non enregistrées communi-
 
@@ -346,6 +344,10 @@ documents nécessaires à l’examen de la demande et de lui fournir les renseig
 3 La direction du fonds de garantie examine si les conditions légales ouvrant un droit
 aux prestations sont remplies et, à la demande de l’institution de prévoyance, rend
 une décision écrite.
+
+15
+
+RS 831.42
 
 5
 
@@ -514,25 +516,7 @@ L’ordonnance du 29 juin 1983 sur la surveillance et l’enregistrement des
 institutions de prévoyance professionnelle (OPP 1)21 est modifié comme suit:
 Art. 10, al. 2
 Abrogé
-Art. 29
-
-Disposition transitoire
-
-1 Les institutions de prévoyance qui, au moment de l’entrée en vigueur de la présente
-
-ordonnance, sont soumises à la LFLP22, mais non enregistrées conformément à
-l’art. 48 LPP, ont le devoir de s’annoncer par écrit, jusqu’au 31 octobre 1998, à la
-direction du fonds de garantie. Les autorités de surveillance informent les institutions concernées de l’obligation qui leur est faite.
-2 Les organes de contrôle des institutions de prévoyance tenues de s’annoncer auprès
-
-de la direction du fonds de garantie s’assurent que celles-ci se conforment à l’obligation qui leur est faite. Si une institution omet de s’annoncer, ils le mentionnent dans
-leur rapport et en informent sans délai la direction du fonds de garantie.
-3 Les cotisations au fonds de garantie au sens de l’art. 12 de la présente ordonnance
-
-sont perçues pour la première fois en l’an 2000.
-4 Les cotisations au fonds de garantie pour les années 1998 et 1999 sont perçues en
-
-application de l’ancien droit.
+Art. 2922
 Art. 30
 
 Entrée en vigueur
@@ -551,4 +535,5 @@ La présente ordonnance entre en vigueur le 1er juillet 1998.
 [RO 1986 867, 1989 1900, 1996 2243 ch. I 2.12 3451]
 [RO 1986 1703]
 RS 831.435.1
-RS 831.42
+Abrogé par le ch. IV 49 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
