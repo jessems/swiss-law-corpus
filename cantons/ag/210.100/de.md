@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.100"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/995/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/997/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/316"
 format: "pdf"
 ---
@@ -33,11 +33,10 @@ gegenwärtige Einführungsgesetz bezeichnet.
 2
 Mit Beschwerde können angefochten werden: 3)
 
-1) Fassung
+1) Fassung gemäss Ziff. I. / 5. des Gesetzes über die Anpassungen der kantonalen
 
-gemäss Ziffer 5 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 107).
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 318).
 2) SR 210. Die eingeklammerten Ziffern sind Artikel des Schweizerischen Zivilgesetzbuches, wenn keine andere Bezeichnung dabei enthalten ist.
 3) Fassung gemäss Gesetz vom 27. September 1977, in Kraft seit 1. Januar 1978
 (AGS Bd. 9 S. 511).
@@ -131,11 +130,12 @@ EG Zivilgesetzbuch
 Die Urkundsperson, der Zeuge und der Übersetzer dürfen nicht mit einer
 der Parteien verheiratet, in eingetragener Partnerschaft lebend, in gerader
 Linie verwandt oder verschwägert sein und auch nicht ihre Geschwister
-oder deren Ehegatten bzw. eingetragenen Partner sein.
+oder deren Ehegatten beziehungsweise eingetragenen Partner sein.
 2
-Es dürfen weder ihnen selbst, noch ihren Ehegatten bzw. eingetragenen
-Partnern, noch ihren Blutsverwandten in gerader Linie oder ihren
-Geschwistern durch die Urkunde Rechte oder Vorteile verschafft werden.
+Es dürfen weder ihnen selbst, noch ihren Ehegatten beziehungsweise
+eingetragenen Partnern, noch ihren Blutsverwandten in gerader Linie oder
+ihren Geschwistern durch die Urkunde Rechte oder Vorteile verschafft
+werden.
 § 12
 1
 Der Beurkundende hat am Schlusse die Urkunde zu unterzeichnen mit
@@ -160,12 +160,10 @@ Der Beglaubigende ist für die Echtheit der Unterschrift und die Richtigkeit der
 1
 Er darf eine Unterschrift nur beglaubigen, wenn sie vor ihm gezeichnet
 oder wenn sie ihm vom Aussteller persönlich als die seinige bezeichnet
+1) Fassung gemäss Ziff. I. / 5. des Gesetzes über die Anpassungen der kantonalen
 
-1) Fassung
-
-gemäss Ziffer 5 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 108).
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 319).
 
 4
 
@@ -473,20 +471,20 @@ Im summarischen Verfahren entscheidet
 1) Fassung gemäss Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003
 
 (AGS 2003 S. 165).
-gemäss Ziffer 5 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 108).
-3) Fassung gemäss Ziffer 5 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 108).
-4) Eingefügt durch Ziffer 5 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 108).
+2) Fassung gemäss Ziff. I. / 5. des Gesetzes über die Anpassungen der kantonalen
+
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 319).
+3) Fassung gemäss Ziff. I. / 5. des Gesetzes über die Anpassungen der kantonalen
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 319).
+4) Fassung gemäss Ziff. I. / 5. des Gesetzes über die Anpassungen der kantonalen
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 319).
 5) Aufgehoben durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September
 2003 (AGS 2003 S. 165).
 6) Fassung gemäss Gesetz vom 23. Juni 1987, in Kraft seit 1. Januar 1988 (AGS
 Bd. 12 S. 499).
-2) Fassung
 
 11
 
@@ -604,7 +602,7 @@ PartG).
 § 45c 6)
 Im summarischen Verfahren entscheidet das gemäss Bundesgesetz über
 den Gerichtsstand in Zivilsachen (Gerichtsstandsgesetz, GestG) vom
-24. März 2000 7) zuständige Gericht über die
+24. März 2000 7) zuständige Gericht über
 a) Festlegung von Unterhaltsbeiträgen (Art. 13 Abs. 2 PartG) und
 Anweisung an die Schuldner (Art. 13 Abs. 3 PartG),
 b) Uneinigkeit bei Rechtsgeschäften betreffend die gemeinsame Wohnung (Art. 14 Abs. 2 PartG),
@@ -612,21 +610,21 @@ b) Uneinigkeit bei Rechtsgeschäften betreffend die gemeinsame Wohnung (Art. 14 
 1) Aufgehoben durch Gesetz vom 23. Juni 1987, in Kraft seit 1. Januar 1988 (AGS
 
 Bd. 12 S. 499).
-durch Ziffer 5 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 108).
-3) Eingefügt durch Ziffer 5 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 108).
+2) Eingefügt durch Ziff. I. / 5. des Gesetzes über die Anpassungen der kantonalen
+
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 319).
+3) Eingefügt durch Ziff. I. / 5. des Gesetzes über die Anpassungen der kantonalen
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 319).
 4) SR 211.231
-5) Eingefügt durch Ziffer 5 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 109).
-6) Eingefügt durch Ziffer 5 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 109).
+5) Eingefügt durch Ziff. I. / 5. des Gesetzes über die Anpassungen der kantonalen
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 320).
+6) Eingefügt durch Ziff. I. / 5. des Gesetzes über die Anpassungen der kantonalen
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 320).
 7) SR 272
-2) Eingefügt
 
 14
 
@@ -648,8 +646,7 @@ Regelung der Aufhebung des Zusammenlebens (Art. 17 Abs. 2 und 4
 PartG),
 Aufnahme eines Inventars (Art. 20 Abs. 1 PartG),
 Beschränkung der Verfügungsbefugnis (Art. 22 PartG),
-Einräumung von Fristen bei Schulden zwischen eingetragenen
-Partnerinnen oder Partnern (Art. 23 PartG).
+Einräumung von Fristen bei Schulden zwischen eingetragenen Partnern (Art. 23 PartG).
 
 § 45d 1)
 Die Bestimmungen zum Eherecht (§§ 40–44) sind sinngemäss anwendbar.
@@ -668,11 +665,10 @@ b) Anfechtung der Anerkennung (259 Abs. 2 und 3, 260a),
 c) Vaterschaftsklage (261),
 d) Anfechtung der Adoption (269 und 269a).
 
-1) Eingefügt
+1) Eingefügt durch Ziff. I. / 5. des Gesetzes über die Anpassungen der kantonalen
 
-durch Ziffer 5 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 109).
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 320).
 2) Fassung gemäss Gesetz vom 27. September 1977, in Kraft seit 1. Januar 1978
 (AGS Bd. 9 S. 511).
 3) Fassung gemäss Gesetz vom 27. September 1977, in Kraft seit 1. Januar 1978
@@ -1752,21 +1748,17 @@ Die Gebühren, die für die Eintragungen in das Grundbuch und die damit
 verbundenen Vermessungsarbeiten erhoben werden dürfen (954), werden
 vom Grossen Rat festgesetzt und fallen in die Staatskasse.
 § 141 3)
-§ 141 4) 5)
+§ 141 4)
 Der Grosse Rat regelt Organisation und Verfahren der amtlichen Vermessung sowie die Kostenverteilung zwischen Kanton, Gemeinden und
 Grundeigentümern.
 2
 Der Regierungsrat regelt die Abgabe und Nutzung der Daten der amtlichen Vermessung und setzt die Verkaufspreise nach Massgabe der
 Fläche, der Datendichte und der Bestellmenge fest.
+3
+Der Regierungsrat ist im Rahmen der bewilligten Globalkredite und
+beschlossenen Ziele endgültig zuständig für den Abschluss von Programmvereinbarungen gemäss Art. 2 Abs. 2 der Verordnung der Bundesversammlung über die Finanzierung der amtlichen Vermessung
+(FVAV) 5). 6)
 1
-
-§ 142
-1
-Die Notare und Gemeindeschreiber haben die Verträge, die sie für das
-Grundbuch beurkunden, dem Grundbuchamt zur Eintragung anzumelden.
-2
-Die Beamten und Angestellten des Grundbuchamtes dürfen, auch wenn
-sie zur öffentlichen Beurkundung berechtigte Personen sind, diese Beurkundungen nicht selber vornehmen.
 
 1) Aufgehoben durch Ziff. 2 des Gesetzes über Massnahmen des Finanzpakets
 
@@ -1777,12 +1769,15 @@ sie zur öffentlichen Beurkundung berechtigte Personen sind, diese Beurkundungen
 3) Aufgehoben durch § 225 lit. c des Baugesetzes des Kantons Aargau vom 2. Feb-
 
 ruar 1971, in Kraft seit 1. Mai 1972 (AGS Bd. 8 S. 196).
-4) Eingefügt durch Ziff. 3 des Gesetzes über die Massnahmen 1994 zur Sanierung
+4) Fassung gemäss Ziff. 2 des Gesetzes über Massnahmen des Finanzpakets 1998
 
-des kantonalen Finanzhaushalts vom 21. März 1995, in Kraft seit 1. Januar 1996
-(AGS 1995 S. 138).
-5) Fassung gemäss Ziff. 2 des Gesetzes über Massnahmen des Finanzpakets 1998
 vom 9. März 1999, in Kraft seit 1. August 1999 (AGS 1999 S. 116).
+5) BBI 2005 S. 6029
+6) Eingefügt durch Ziff. I. / 1. des Gesetzes zur Umsetzung der Neugestaltung des
+
+Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen im
+Kanton Aargau (NFA-Gesetz Aargau, NFAG) vom 26. Juni 2007, in Kraft seit
+1. Januar 2008 (AGS 2007 S. 331).
 
 40
 
@@ -1790,6 +1785,13 @@ EG Zivilgesetzbuch
 
 210.100
 
+§ 142
+1
+Die Notare und Gemeindeschreiber haben die Verträge, die sie für das
+Grundbuch beurkunden, dem Grundbuchamt zur Eintragung anzumelden.
+2
+Die Beamten und Angestellten des Grundbuchamtes dürfen, auch wenn
+sie zur öffentlichen Beurkundung berechtigte Personen sind, diese Beurkundungen nicht selber vornehmen.
 § 143
 Der Regierungsrat trifft Anordnungen, damit in den Gemeinden die zu
 den Zwecken der Gemeindeverwaltung und der Liegenschaftsbeurkundung erforderlichen Kontrollen nach den Angaben der Grundbuchämter
@@ -1814,15 +1816,8 @@ massgebend.
 § 147 1)
 Vorläufige Eintragungen (961 und 966) können vom Gerichtspräsidenten
 im summarischen Verfahren angeordnet werden.
-§ 148 2)
-Das Begehren um Löschung oder Abänderung ungerechtfertigter Eintragungen oder um Löschung und Berichtigung fehlerhafter Eintragungen
-(975 und 977) ist wie das Begehren um Löschung wegen Untergang des
-dinglichen Rechtes (976), wenn darüber Streit entsteht, im beschleunigten
-Verfahren zu erledigen.
-1) Fassung gemäss Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003
 
-(AGS 2003 S. 165).
-2) Fassung gemäss Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003
+1) Fassung gemäss Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003
 
 (AGS 2003 S. 165).
 
@@ -1832,40 +1827,40 @@ Verfahren zu erledigen.
 
 EG Zivilgesetzbuch
 
+§ 148 1)
+Das Begehren um Löschung oder Abänderung ungerechtfertigter Eintragungen oder um Löschung und Berichtigung fehlerhafter Eintragungen
+(975 und 977) ist wie das Begehren um Löschung wegen Untergang des
+dinglichen Rechtes (976), wenn darüber Streit entsteht, im beschleunigten
+Verfahren zu erledigen.
+
 Schlusstitel
 
 Anwendungs- und Einführungsbestimmungen
 I. Die Anwendung bisherigen und neuen Rechtes
 1. Eheliches Güterrecht
-§ 149 1)
+§ 149 2)
 Zuständige Behörde zur Entgegennahme von Erklärungen gemäss Art. 8b
-des Schlusstitels zum Zivilgesetzbuch ist das Departement des Innern 2).
-§ 150 3)
+des Schlusstitels zum Zivilgesetzbuch ist das Departement des Innern 3).
+§ 150 4)
 Stehen Ehegatten, die vor dem 1. Januar 1988 geheiratet haben, unter
 einem Güterstand gemäss dem Zivilgesetzbuch in der Fassung vom 10.
 Dezember 1907 (Art. 9e und 10 des Schlusstitels ZGB), kommen folgende Vorschriften zur Anwendung:
-1. 4) Über Begehren eines Gläubigers auf Anordnung der Gütertrennung
+1. 5) Über Begehren eines Gläubigers auf Anordnung der Gütertrennung
 (Art. 185 ZGB, Fassung vom 10. Dezember 1907) wird im summarischen Verfahren entschieden.
 2. Der gemäss Art. 180 des Zivilgesetzbuches zuständige Richter
 entscheidet im summarischen Verfahren über Begehren um Wiederherstellung des früheren Güterstandes (Art. 187 Abs. 2 ZGB, Fassung
 vom 10. Dezember 1907) und über Begehren der Ehefrau um
-Sicherstellung ihres eingebrachten Gutes (Art. 189 Abs. 3 und 205
-ZGB, Fassung vom 10. Dezember 1907).
-§ 151 5)
-Über die Aufhebung einer vor dem 1. Januar 1988 begründeten fortgesetzten Gütergemeinschaft und über die Ausscheidung eines Kindes aus
-derselben (Art. 233–235 ZGB, Fassung vom 10. Dezember 1907) wird im
-summarischen Verfahren entschieden.
 
-1) Fassung gemäss Gesetz vom 23. Juni 1987, in Kraft seit 1. Januar 1988 (AGS
-
-Bd. 12 S. 499).
-2) Heute: Departement Volkswirtschaft und Inneres
-3) Fassung gemäss Gesetz vom 23. Juni 1987, in Kraft seit 1. Januar 1988 (AGS
-
-Bd. 12 S. 499).
-4) Fassung gemäss Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003
+1) Fassung gemäss Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003
 
 (AGS 2003 S. 165).
+2) Fassung gemäss Gesetz vom 23. Juni 1987, in Kraft seit 1. Januar 1988 (AGS
+
+Bd. 12 S. 499).
+3) Heute: Departement Volkswirtschaft und Inneres
+4) Fassung gemäss Gesetz vom 23. Juni 1987, in Kraft seit 1. Januar 1988 (AGS
+
+Bd. 12 S. 499).
 5) Fassung gemäss Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003
 
 (AGS 2003 S. 165).
@@ -1876,12 +1871,18 @@ EG Zivilgesetzbuch
 
 210.100
 
-§ 151a 1)
+Sicherstellung ihres eingebrachten Gutes (Art. 189 Abs. 3 und 205
+ZGB, Fassung vom 10. Dezember 1907).
+§ 151 1)
+Über die Aufhebung einer vor dem 1. Januar 1988 begründeten fortgesetzten Gütergemeinschaft und über die Ausscheidung eines Kindes aus
+derselben (Art. 233–235 ZGB, Fassung vom 10. Dezember 1907) wird im
+summarischen Verfahren entschieden.
+§ 151a 2)
 Das auf den 31. Dezember 1987 abgeschlossene Güterrechtsregister (Art.
 10e des Schlusstitels ZGB) und die Verzeichnisse gemäss Art. 9e Abs. 1
 und 10b Abs. 1 des Schlusstitels zum Zivilgesetzbuch werden auf dem
 Handelsregisteramt aufbewahrt.
-§ 151b 2)
+§ 151b 3)
 Zuständig zur Entgegennahme von Erklärungen gemäss Art. 20 Abs. 1
 des Bundesgesetzes vom 25. Juni 1891 betreffend die zivilrechtlichen
 Verhältnisse der Niedergelassenen und Aufenthalter, Fassung gemäss
@@ -1889,7 +1890,7 @@ Ziff. II/1 des Bundesgesetzes vom 5. Oktober 1984, in Kraft seit 1. Januar
 1988, ist das Handelsregisteramt.
 
 2. Sachenrecht
-§ 152 3)
+§ 152 4)
 § 153
 1
 Die bisherigen Pfand- und Kaufforderungstitel bleiben bestehen, ohne
@@ -1898,23 +1899,16 @@ dass sie einer Neuausfertigung bedürfen.
 Soweit auf sie das neue Recht zur Anwendung kommt, unterstehen sie
 den Bestimmungen über die Grundpfandverschreibung (Art. 33 des
 Schlusstitels).
-3
-Ihre spätere Ersetzung durch Titel des neuen Rechtes bleibt einer Verordnung des Grossen Rates vorbehalten.
-§ 154
-1
-Vom 1. Januar 1912 hinweg bis zur Einführung des eigentlichen
-Grundbuches findet die Einräumung, Übertragung, Änderung oder
-Löschung dinglicher Rechte an Grundstücken nicht mehr durch Fertigung,
-sondern durch Eintragung in ein Interimregister statt, das vom
-Grundbuchführer gemeindeweise geführt wird.
+1) Fassung gemäss Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003
 
-1) Eingefügt durch Gesetz vom 23. Juni 1987, in Kraft seit 1. Januar 1988 (AGS
-
-Bd. 12 S. 499).
+(AGS 2003 S. 165).
 2) Eingefügt durch Gesetz vom 23. Juni 1987, in Kraft seit 1. Januar 1988 (AGS
 
 Bd. 12 S. 499).
-3) Aufgehoben durch § 225 lit. c des Baugesetzes des Kantons Aargau vom 2. Feb-
+3) Eingefügt durch Gesetz vom 23. Juni 1987, in Kraft seit 1. Januar 1988 (AGS
+
+Bd. 12 S. 499).
+4) Aufgehoben durch § 225 lit. c des Baugesetzes des Kantons Aargau vom 2. Feb-
 
 ruar 1971, in Kraft seit 1. Mai 1972 (AGS Bd. 8 S. 196).
 
@@ -1924,10 +1918,21 @@ ruar 1971, in Kraft seit 1. Mai 1972 (AGS Bd. 8 S. 196).
 
 EG Zivilgesetzbuch
 
+Ihre spätere Ersetzung durch Titel des neuen Rechtes bleibt einer Verordnung des Grossen Rates vorbehalten.
+
+3
+
+§ 154
+Vom 1. Januar 1912 hinweg bis zur Einführung des eigentlichen
+Grundbuches findet die Einräumung, Übertragung, Änderung oder
+Löschung dinglicher Rechte an Grundstücken nicht mehr durch Fertigung,
+sondern durch Eintragung in ein Interimregister statt, das vom
+Grundbuchführer gemeindeweise geführt wird.
+2
 Die Eintragung erfolgt nach den Vorschriften des Zivilgesetzbuches mit
 sofortiger Grundbuchwirkung, aber noch ohne Grundbuchwirkung zu
 Gunsten gutgläubiger Dritter (Art. 48 des Schlusstitels).
-2
+1
 
 § 155
 1
@@ -1957,20 +1962,21 @@ des Grundbuches (955 Abs. 2).
 1
 Der Staat ist den Beteiligten für den Schaden verantwortlich, der ihnen
 aus der Führung der Interimregister entsteht.
-2
-Er ist ihnen auch verantwortlich für den Schaden, der durch Unrichtigkeiten in der Bereinigung der bisherigen Fertigungsprotokolle entsteht,
-jedoch nicht für den Schaden, der dadurch verursacht wird, dass beim
-öffentlichen Aufruf Rechte nicht angemeldet werden, deren Fortbestand
-durch die Eintragung im Grundbuch bedingt ist.
-§ 159
-Die näheren Vorschriften über die Führung der Interimregister, über das
-bei der Bereinigung zu beobachtende Verfahren, über die Anlegung des
 44
 
 210.100
 
 EG Zivilgesetzbuch
 
+2
+Er ist ihnen auch verantwortlich für den Schaden, der durch Unrichtigkeiten in der Bereinigung der bisherigen Fertigungsprotokolle entsteht,
+jedoch nicht für den Schaden, der dadurch verursacht wird, dass beim
+öffentlichen Aufruf Rechte nicht angemeldet werden, deren Fortbestand
+durch die Eintragung im Grundbuch bedingt ist.
+
+§ 159
+Die näheren Vorschriften über die Führung der Interimregister, über das
+bei der Bereinigung zu beobachtende Verfahren, über die Anlegung des
 Grundbuches und den Zeitpunkt seines Inkrafttretens erlässt der Grosse
 Rat.
 § 160
@@ -1999,11 +2005,6 @@ vom
 
 Text im betreffenden Erlass eingefügt.
 
-2. Änderung des Gesetzes über das Verfahren bei
-Verwaltungsstreitigkeiten vom 25. Juni 1841
-§ 162
-Text im betreffenden Erlass eingefügt.
-
 1) Eingefügt durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003
 
 (AGS 2003 S. 165).
@@ -2016,6 +2017,11 @@ S. 378 (SAR 221.100)
 210.100
 
 EG Zivilgesetzbuch
+
+2. Änderung des Gesetzes über das Verfahren bei
+Verwaltungsstreitigkeiten vom 25. Juni 1841
+§ 162
+Text im betreffenden Erlass eingefügt.
 
 3. Änderung des Flurgesetzes vom 24. Oktober 1875
 §§ 163– 164
@@ -2033,15 +2039,6 @@ Das Einführungsgesetz zum Schweizerischen Obligationenrecht vom
 27. Dezember 1911 3) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 
-III. Aufhebung bisherigen Rechtes
-§ 166
-Mit dem Inkrafttreten des Schweizerischen Zivilgesetzbuches treten alle
-ihm entgegenstehenden zivilrechtlichen Bestimmungen der kantonalen
-Gesetzgebung ausser Kraft.
-§ 167
-Insbesondere treten mit 1. Januar 1912 ausser Kraft:
-1. das Allgemeine Bürgerliche Gesetzbuch des Kantons Aargau,
-
 1) Eingefügt durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003
 
 (AGS 2003 S. 165).
@@ -2056,36 +2053,33 @@ Insbesondere treten mit 1. Januar 1912 ausser Kraft:
 
 EG Zivilgesetzbuch
 
-2.
-
-3.
-
-4.
-5.
-6.
-7.
-8.
-
 210.100
 
-das Gesetz vom 23. Mai 1867 zu teilweiser Abänderung des Allgemeinen Bürgerlichen Gesetzbuches betreffend die Legitimation
+III. Aufhebung bisherigen Rechtes
+§ 166
+Mit dem Inkrafttreten des Schweizerischen Zivilgesetzbuches treten alle
+ihm entgegenstehenden zivilrechtlichen Bestimmungen der kantonalen
+Gesetzgebung ausser Kraft.
+§ 167
+Insbesondere treten mit 1. Januar 1912 ausser Kraft:
+1. das Allgemeine Bürgerliche Gesetzbuch des Kantons Aargau,
+2. das Gesetz vom 23. Mai 1867 zu teilweiser Abänderung des Allgemeinen Bürgerlichen Gesetzbuches betreffend die Legitimation
 unehelicher Kinder,
-das Gesetz vom 29. Wintermonat 1867 betreffend Abänderung der
+3. das Gesetz vom 29. Wintermonat 1867 betreffend Abänderung der
 Bestimmungen des Allgemeinen Bürgerlichen Gesetzbuches über
 Bevormundung wegen Verschwendung und Verbeiständung der
 Weibspersonen und die Vollziehungsverordnung hiezu vom 17.
 Heumonat 1868,
-die Vollziehungsverordnung zum eidgenössischen Zivilstandsgesetz
+4. die Vollziehungsverordnung zum eidgenössischen Zivilstandsgesetz
 vom 24. Christmonat 1874,
-die zwei Gesetze vom 16. Wintermonat 1880 als Grundlage zu einer
+5. die zwei Gesetze vom 16. Wintermonat 1880 als Grundlage zu einer
 Hypothekarordnung,
-das Gesetz über Aufstellung von Bauvorschriften für Erweiterung
+6. das Gesetz über Aufstellung von Bauvorschriften für Erweiterung
 von Ortschaften vom 24. Hornung 1875,
-die §§ 45 lit. a und 58 Abs. 2 des Forstgesetzes vom 29. Hornung
+7. die §§ 45 lit. a und 58 Abs. 2 des Forstgesetzes vom 29. Hornung
 1860,
-die Regierungsverordnung vom 21. Christmonat 1847 betreffend
+8. die Regierungsverordnung vom 21. Christmonat 1847 betreffend
 Versicherung des Frauengutes.
-
 § 168
 Durch nachfolgende Erlasse werden aufgehoben:
 1. die Notariatsordnung vom 8. Mai 1811 und die beiden Gesetze vom
@@ -2095,20 +2089,24 @@ Fertigungsaktuare vom 11. Juli 1887, mit dem Inkrafttreten der in
 diesem Einführungsgesetz vorgesehenen grossrätlichen Verordnung
 betreffend Patentierung der Notare und der zur öffentlichen Beurkundung von Liegenschaftsverträgen berechtigten Gemeindeschreiber,
 2. die Regierungsverordnung vom 16. Wintermonat 1846 betreffend
-Versiegelung, gerichtliche Vermögensverzeichnisse und erbschaftliche Schuldenrüfe mit dem Inkrafttreten der in diesem Einführungsgesetz vorgesehenen regierungsrätlichen Verordnung betreffend
-Siegelung und Inventare,
-3. die Hypothekarordnung vom 1. März 1888, ferner die §§ 98–109 und
-115 des Gemeindeorganisationsgesetzes vom 26. Wintermonat 1841
-sowie die Bestimmung des Art. 47 lit. c der Staatsverfassung, wonach
-dem Gemeinderat das Fertigungs- und Hypothekarwesen zusteht,
-nach Massgabe der grossrätlichen Verordnung über die Einführung
-des Grundbuches.
+Versiegelung, gerichtliche Vermögensverzeichnisse und erbschaftliche Schuldenrüfe mit dem Inkrafttreten der in diesem Einfüh-
 
 47
 
 210.100
 
 EG Zivilgesetzbuch
+
+3.
+
+rungsgesetz vorgesehenen regierungsrätlichen Verordnung betreffend
+Siegelung und Inventare,
+die Hypothekarordnung vom 1. März 1888, ferner die §§ 98–109 und
+115 des Gemeindeorganisationsgesetzes vom 26. Wintermonat 1841
+sowie die Bestimmung des Art. 47 lit. c der Staatsverfassung, wonach
+dem Gemeinderat das Fertigungs- und Hypothekarwesen zusteht,
+nach Massgabe der grossrätlichen Verordnung über die Einführung
+des Grundbuches.
 
 IV. Schlussbestimmung
 § 169
