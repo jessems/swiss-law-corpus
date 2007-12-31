@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.000"
 title: "Steuergesetz für den Kanton Graubünden"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/43192/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/43230/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8092"
 format: "pdf"
 ---
@@ -39,11 +39,20 @@ eine Nachlass- und eine Schenkungssteuer von den natürlichen und juristischen P
 
 e)
 
-4 eine Sonderabgabe auf dem Kapital und Vermögen der natürlichen und juristischen Personen.
+... 4
 
+f)
+
+5 eine Kultussteuer für die Landeskirchen.
+
+2
+
+6 Der Kanton vollzieht die ihm durch das Bundesgesetz über die direkte Bundessteuer 7 und das Bundesgesetz über
+
+die Verrechnungssteuer 8 übertragenen Aufgaben.
 Art.
 
-1a 5
+1a 9
 
 II. Gleichstellung der Geschlechter
 
@@ -51,16 +60,16 @@ Personen-, Funktions- und Berufsbezeichnungen in diesem Gesetz und den dazugehö
 beziehen sich auf beide Geschlechter, soweit sich aus dem Sinn der Bestimmungen nicht etwas anderes ergibt.
 Art.
 
-1b 6
+1b 10
 
 III. Eingetragene Partnerschaft
 
-Die nach dem Partnerschaftsgesetz 7 registrierten Partner werden den verheirateten Steuerpflichtigen gleichgestellt.
+Die nach dem Partnerschaftsgesetz 11 registrierten Partner werden den verheirateten Steuerpflichtigen gleichgestellt.
 Art.
 
 2
 
-IV. Anwendung des Gesetzes
+IV. Anwendung des Gesetzes 12
 
 1 Steuerpflichtige und Steuerbehörden haben in der Ausübung ihrer Rechte und in der Erfüllung ihrer Pflichten nach Treu
 
@@ -74,43 +83,53 @@ Art.
 
 3
 
-V. Einfache Kantonssteuer und Steuerfuss
+V. Einfache Kantonssteuer und Steuerfuss 13
 
 1 Die nach den gesetzlichen Steuersätzen berechnete Steuer von Einkommen, Vermögen, Gewinn und Kapital sowie die
 
 Quellensteuer gilt als einfache Kantonssteuer zu 100 Prozent.
-2 Der Grosse Rat setzt jährlich den Steuerfuss in Prozenten der einfachen Kantonssteuer fest.
+2
+
+14 Der Grosse Rat setzt jährlich den Steuerfuss für die natürlichen Personen und den Steuerfuss für die juristischen
+
+Personen in Prozenten der einfachen Kantonssteuer fest. Die Differenz darf zehn Prozentpunkte nicht übersteigen.
 3 Für juristische Personen ist der am Ende der Steuerperiode geltende Steuerfuss massgebend.
 4
 
-8 Der Grosse Rat setzt jährlich den Steuerfuss in Prozenten der einfachen Kantonssteuer für die Quellensteuer der
+15 Der Grosse Rat setzt jährlich den Steuerfuss in Prozenten der einfachen Kantonssteuer für die Quellensteuer der
 
 Gemeinden sowie der Landeskirchen und deren Kirchgemeinden fest.
+5
+
+16 Der Grosse Rat setzt jährlich den Steuerfuss für die Kultussteuer fest; dieser beträgt mindestens 9 Prozent und
+
+höchstens 12 Prozent der einfachen Kantonssteuer.
+6 17 Werden die Steuerfüsse nicht bis in der Dezembersession festgelegt, gelten für die Quellensteuern die Steuerfüsse
+
+des laufenden Jahres auch für das Folgejahr.
 Art.
 1
 
 4
 
-VI. Geldwertveränderung
+VI. Einfache Kantonssteuer und Steuerfuss 18
 
-9 Weicht der Landesindex der Konsumentenpreise im Juli eines Kalenderjahres vom Stand Ende Dezember 1986 um
+19 Weicht der Landesindex der Konsumentenpreise im Juli eines Kalenderjahres vom Stand Ende Dezember 2005 20
 
-zehn Prozent oder ein Mehrfaches davon ab, ändern sich die in Artikel 10 Absatz 2 und 3, Artikel 31 Litera c, Artikel 36
-Litera h, Artikel 38, Artikel 39, Artikel 40a, Artikel 52 Absatz 1 und 3, Artikel 63 Absatz 1, Artikel 64 Absatz 1, Artikel 87,
-Artikel 91, Artikel 97c, Artikel 114 Absatz 1 bis 2 und Artikel 120 Absatz 1 in Franken festgelegten Beträge für das
-nächste Steuer- bzw. Kalenderjahr um zehn Prozent oder das entsprechende Mehrfache davon. Die Beträge der
-Sozialabzüge sind auf 100 Franken aufzurunden.
+um zehn Prozent oder ein Mehrfaches davon ab, ändern sich die in Artikel 31 Litera c, Artikel 35 Abs. 3, Artikel 36 Litera
+h und l, Artikel 38, Artikel 39, Artikel 40a, Artikel 52 Absatz 1 und 3, Artikel 63 Absatz 1, Artikel 64 Absatz 1, Artikel 87,
+Artikel 91, Artikel 114 Absatz 1 bis 2 und Artikel 120 Absatz 1 in Franken festgelegten Beträge für das nächste Steuerbzw. Kalenderjahr um zehn Prozent oder das entsprechende Mehrfache davon. Die Abzüge sind auf 100 Franken
+aufzurunden.
 2 Für juristische Personen sind die am Ende der Steuerperiode geltenden Beträge massgebend.
 
 Art.
 
 5
 
-VII. Steuererleichterungen
+VII. Steuererleichterungen 21
 
 Die Regierung kann, nach Anhören der beteiligten Gemeinden, im Interesse der bündnerischen Volkswirtschaft für
 längstens zehn Jahre Steuererleichterungen gewähren
-
 a)
 
 neuen Unternehmungen,
@@ -121,16 +140,15 @@ bestehenden Unternehmungen für die Aufnahme neuer Produktionszweige,
 
 c)
 
-... 10
+... 22
 
 d)
 
-um die Umstrukturierung von Unternehmungen in betrieblicher, produktions- oder absatzmässiger Hinsicht zu
-erleichtern.
+... 23
 
 2
 
-11 Der Entscheid der Regierung ist endgültig.
+24 Der Entscheid der Regierung ist endgültig.
 
 I.
 
@@ -147,7 +165,7 @@ Art.
 
 I. Unbeschränkte Steuerpflicht
 
-12 Natürliche Personen sind kraft persönlicher Zugehörigkeit unbeschränkt steuerpflichtig, wenn sie im Kanton ihren
+25 Natürliche Personen sind kraft persönlicher Zugehörigkeit unbeschränkt steuerpflichtig, wenn sie im Kanton ihren
 
 steuerrechtlichen Wohnsitz oder Aufenthalt haben.
 2 Steuerlichen Wohnsitz hat eine Person dort, wo sie sich mit der Absicht dauernden Verbleibens aufhält oder wo ihr das
@@ -189,7 +207,11 @@ an Grundstücken im Kanton Eigentum, Nutzniessung oder ähnliche Rechte haben,
 
 d)
 
-... 13
+... 26
+
+27 Als Betriebsstätte gilt eine feste Geschäftseinrichtung, in der die Geschäftstätigkeit eines Unternehmens oder ein
+freier Beruf ganz oder teilweise ausgeübt wird.
+2
 
 Art.
 
@@ -223,21 +245,21 @@ ausgerichtet werden,
 
 e)
 
-14 Leistungen aus schweizerischen privatrechtlichen Einrichtungen der beruflichen Vorsorge oder aus anerkannten
+28 Leistungen aus schweizerischen privatrechtlichen Einrichtungen der beruflichen Vorsorge oder aus anerkannten
 
 Formen der gebundenen Selbstvorsorge erhalten,
+29 als Arbeitnehmer von einem Arbeitgeber mit Sitz oder Betriebsstätte im Kanton Lohn oder andere Vergütungen
+
 f)
 
-15 als Arbeitnehmer von einem Arbeitgeber mit Sitz oder Betriebsstätte im Kanton Lohn oder andere Vergütungen
-
 beziehen für Arbeit im internationalen Verkehr.
-16 mit Grundstücken im Kanton handeln oder solche vermitteln.
+30 mit Grundstücken im Kanton handeln oder solche vermitteln.
 
 g)
 
 2 Kommen die Entgelte nicht den vorstehend genannten Personen, sondern Dritten zu, sind diese hiefür steuerpflichtig.
 
-9 17
+9 31
 
 Art.
 
@@ -260,31 +282,20 @@ IV. Besondere Verhältnisse
 
 1 Einkommen und Vermögen der Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, werden ohne
 
-Rücksicht auf den Güterstand zusammengerechnet. 18
+Rücksicht auf den Güterstand zusammengerechnet.
 2
 
-19 Die Einkommenssteuer berechnet sich auf dem gesamten Einkommen der Ehegatten. Zur Ermittlung des
+... 32
 
-Steuersatzes werden vom gesamten steuerbaren Einkommen 40 Prozent, mindestens 6 000 Franken, jedoch höchstens
-30 000 Franken, abgezogen. Dieser Abzug wird auch verwitweten, getrennt lebenden, geschiedenen und ledigen
-Steuerpflichtigen gewährt, wenn sie allein mit Kindern oder unterstützungsbedürftigen Personen, deren Unterhalt sie zur
-Hauptsache bestreiten, im eigenen Haushalt zusammenleben.
-20 Steuerpflichtige, denen ein Abzug nach Absatz 2 nicht gewährt wird, können zur Ermittlung des Steuersatzes vom
-gesamten steuerbaren Einkommen 20 Prozent, mindestens 4 000 Franken, jedoch höchstens 20 000 Franken,
-abziehen, wenn sie mit Kindern, deren Unterhalt sie zur Hauptsache bestreiten 21 , im eigenen Haushalt
-zusammenleben.
-3
-
-4 22 Für die Anwendung des Tarifs gemäss den Absätzen 2 und 3 sind die persönlichen Verhältnisse am Ende der
-
-Steuerperiode oder Steuerpflicht massgebend.
-5 23 Einkommen und Vermögen des Kindes, ausgenommen das Erwerbs- und Ersatzeinkommen sowie
+3 ... 33
+4 ... 34
+5 35 Einkommen und Vermögen des Kindes, ausgenommen das Erwerbs- und Ersatzeinkommen sowie
 
 Grundstückgewinne, werden bis zum Ende der Steuerperiode, die dem Eintritt der Mündigkeit vorangeht, dem Inhaber
 der elterlichen Sorge oder Obhut zugerechnet.
-6 24 Bei getrennt besteuerten Pflichtigen mit gemeinsamer elterlicher Sorge regelt die Regierung die Zuteilung der
+6 36 Bei getrennt besteuerten Pflichtigen mit gemeinsamer elterlicher Sorge regelt die Regierung die Zurechnung der
 
-Abzüge nach den Absätzen 2 und 3 sowie die Zurechnung der Steuerfaktoren des Kindes.
+Steuerfaktoren des Kindes.
 Art.
 
 11
@@ -297,10 +308,10 @@ Kommanditgesellschaften sowie von anderen Personengemeinschaften ohne juristisch
 Beteiligten anteilmässig zugerechnet.
 2 Sind die Beteiligungen ungewiss oder nicht nachweisbar, werden Einkommen und Vermögen als Ganzes nach den für
 
-natürliche Personen geltenden Regeln besteuert. 25
+natürliche Personen geltenden Regeln besteuert. 37
 3 ...
 
-26
+38
 
 4 Ausländische Handelsgesellschaften und andere ausländische Personengemeinschaften ohne juristische
 
@@ -313,18 +324,18 @@ Art.
 3. Steuernachfolge
 
 1 Stirbt der Steuerpflichtige, treten seine Erben in seine Rechte und Pflichten ein.
+
 2 Die Erben haften solidarisch für die vom Erblasser geschuldeten Steuern bis zur Höhe ihres Vermögenserwerbes mit
 
 Einschluss der Vorempfänge.
 3
 
-27 Der überlebende Ehegatte haftet mit seinem Erbteil und dem Betrag, den er aufgrund ehelichen Güterrechts vom
+39 Der überlebende Ehegatte haftet mit seinem Erbteil und dem Betrag, den er aufgrund ehelichen Güterrechts vom
 
 Vorschlag oder Gesamtgut über den gesetzlichen Anteil nach schweizerischem Recht hinaus erhält.
-
 Art.
 
-13 28
+13 40
 
 4. Haftung und Mithaftung für die Steuer
 
@@ -332,16 +343,15 @@ Art.
 
 Gesamtsteuer. Jeder Ehegatte haftet jedoch nur für seinen Anteil an der Gesamtsteuer, wenn der andere Ehegatte
 zahlungsunfähig ist.
+41 Die Inhaber der elterlichen Sorge haften solidarisch für denjenigen Teil an der Gesamtsteuer, der auf das
+Kindeseinkommen und das Kindesvermögen entfällt.
 2
 
-29 Die Inhaber der elterlichen Sorge haften solidarisch für denjenigen Teil an der Gesamtsteuer, der auf das
-
-Kindeseinkommen und das Kindesvermögen entfällt.
 3 Mit dem Steuerpflichtigen haften solidarisch
 
 a)
 
-30 die unter elterlicher Sorge stehenden Kinder bis zum Betrage des auf sie entfallenden Anteils an der
+42 die unter elterlicher Sorge stehenden Kinder bis zum Betrage des auf sie entfallenden Anteils an der
 
 Gesamtsteuer,
 b)
@@ -370,11 +380,17 @@ des reinen Nachlasses.
 
 f)
 
-31 der gemäss Artikel 176 mitwirkende Dritte für die Nachsteuer bis zum Betrag der hinterzogenen Steuer.
+43 der gemäss Artikel 176 mitwirkende Dritte für die Nachsteuer bis zum Betrag der hinterzogenen Steuer.
 
+g)
+
+44 Käufer und Verkäufer einer im Kanton gelegenen Liegenschaft bis zu drei Prozent der Kaufsumme für die vom
+
+Vermittler aus dieser Tätigkeit geschuldeten Steuern, wenn dieser in der Schweiz keinen steuerlichen Wohnsitz
+hat.
 Art.
 
-14 32
+14 45
 
 5. Besteuerung nach dem Aufwand
 a. Voraussetzungen
@@ -424,7 +440,7 @@ die Einkünfte, für die der Steuerpflichtige auf Grund eines von der Schweiz ab
 Doppelbesteuerungsabkommens ganz oder teilweise Befreiung oder Rückerstattung von an der Quelle
 erhobenen ausländischen Steuern beansprucht.
 
-33 Für die Veranlagung und den Bezug der Steuern nach dem Aufwand entschädigen die Gemeinden den Kanton. Die
+46 Für die Veranlagung und den Bezug der Steuern nach dem Aufwand entschädigen die Gemeinden den Kanton. Die
 Regierung legt die Höhe der Entschädigung fest.
 3
 
@@ -440,9 +456,11 @@ I. Steuerbare Einkünfte
 1. Im allgemeinen
 
 1 Der Einkommenssteuer unterliegen alle wiederkehrenden und einmaligen Einkünfte.
-2 Steuerbar sind auch die Naturaleinkünfte, insbesondere freie Kost und Wohnung, sowie der Wert selbstverbrauchter
+2
 
-Erzeugnisse und Waren des eigenen Betriebes. 34
+47 Steuerbar sind auch die Naturaleinkünfte, insbesondere freie Verpflegung und Unterkunft, sowie der Wert
+
+selbstverbrauchter Erzeugnisse und Waren des eigenen Betriebes; sie werden nach ihrem Marktwert bemessen.
 3 Das Einkommen wird mindestens nach dem Aufwand der daraus lebenden Personen eingeschätzt. Dem
 
 Steuerpflichtigen bleibt der Nachweis vorbehalten, dass der Aufwand aus steuerfreien Einkünften oder aus Vermögen
@@ -463,46 +481,50 @@ Art.
 3. Aus selbständiger Erwerbstätigkeit
 a. Grundsatz
 
-1 Steuerbar sind alle Einkünfte 35 aus dem Betrieb eines Unternehmens wie Handel, Industrie, Gewerbe, Land- und
+1 Steuerbar sind alle Einkünfte aus dem Betrieb eines Unternehmens wie Handel, Industrie, Gewerbe, Land- und
 
-Forstwirtschaft, 36 aus einem freien Beruf sowie aus jeder anderen selbständigen Erwerbstätigkeit.
-37 Zu den Einkünften aus selbständiger Erwerbstätigkeit zählen auch alle Kapitalgewinne 39 sowie die ganze oder
-
+Forstwirtschaft, aus einem freien Beruf sowie aus jeder anderen selbständigen Erwerbstätigkeit.
 2
 
-teilweise Verlegung der Erwerbstätigkeit ausserhalb der Schweiz. Als Geschäftsvermögen gelten alle Vermögenswerte,
-die ganz oder vorwiegend der selbständigen Erwerbstätigkeit dienen; gleiches gilt für Beteiligungen von mindestens 20
-Prozent am Grund- oder Stammkapital einer Kapitalgesellschaft oder Genossenschaft, sofern der Eigentümer sie im
-Zeitpunkt des Erwerbs zum Geschäftsvermögen erklärt.
-40 Werden Liegenschaften des betriebsnotwendigen Anlagevermögens 41 ohne anschliessende Veräusserung in das
+48 Zu den Einkünften aus selbständiger Erwerbstätigkeit zählen auch alle Kapitalgewinne 49 aus Veräusserung,
 
+Verwertung oder buchmässiger Aufwertung von Geschäftsvermögen. Der Veräusserung gleichgestellt ist die
+Überführung von Geschäftsvermögen in das Privatvermögen sowie die ganze oder teilweise Verlegung der
+Erwerbstätigkeit ausserhalb der Schweiz. Als Geschäftsvermögen gelten alle Vermögenswerte, die ganz oder
+vorwiegend der selbständigen Erwerbstätigkeit dienen; gleiches gilt für Beteiligungen von mindestens 20 Prozent am
+Grund- oder Stammkapital einer Kapitalgesellschaft oder Genossenschaft, sofern der Eigentümer sie im Zeitpunkt des
+Erwerbs zum Geschäftsvermögen erklärt.
 3
+
+50 Werden Liegenschaften des betriebsnotwendigen Anlagevermögens 51 ohne anschliessende Veräusserung in das
 
 Privatvermögen überführt, sind Gewinne nur in dem Umfang als Einkommen steuerbar, in dem früher Abschreibungen
 zugelassen worden waren. Werden diese Liegenschaften durch den Steuerpflichtigen oder dessen Rechtsnachfolger
 innert 5 Jahren veräussert, unterliegt der Gewinn der Einkommensbesteuerung. Der Veräusserung sind die in Artikel 42
 Absatz 2 aufgelisteten Tatbestände gleichgestellt.
-4
-
-42 Als selbständige Erwerbstätigkeit gilt auch die Veräusserung von Vermögenswerten, namentlich von Wertschriften
+4 52 Als selbständige Erwerbstätigkeit gilt auch die Veräusserung von Vermögenswerten, namentlich von Wertschriften
 
 und Liegenschaften, soweit die Veräusserung nicht im Rahmen der blossen Verwaltung eigenen Vermögens erfolgt.
-19 43
+5
+
+53 Für Steuerpflichtige, die eine ordnungsgemässe Buchhaltung führen, gilt Artikel 79 sinngemäss.
 
 Art.
+
+19 54
 
 b. Landwirtschaft
 
 1 Das landwirtschaftliche Einkommen ist nach dem Ergebnis der Buchhaltung oder aufgrund von Aufzeichnungen im
 
 Sinne von Artikel 127 Absatz 3 zu veranlagen.
-2 ... 44
+2 ... 55
 3 Die Gewinne aus der Veräusserung, Verwertung und buchmässigen Aufwertung von land- und forstwirtschaftlichen
 
 Grundstücken werden den steuerbaren Einkünften nur bis zur Höhe der Anlagekosten zugerechnet.
 Art.
 
-20 45
+20 56
 
 c. Umstrukturierungen
 
@@ -528,7 +550,6 @@ Artikel 83 Absatz 1 oder von fusionsähnlichen Zusammenschlüssen.
 145 ff. nachträglich besteuert, soweit während der der Umstrukturierung nachfolgenden fünf Jahre Beteiligungs- oder
 Mitgliedschaftsrechte zu einem über dem übertragenen steuerlichen Eigenkapital liegenden Preis veräussert werden; die
 juristische Person kann in diesem Fall entsprechende, als Gewinn versteuerte stille Reserven geltend machen.
-
 3 Werden stille Reserven auf eine steuerbefreite Unternehmung oder auf eine nach Artikel 89–89b besteuerte juristische
 
 Person übertragen, wird über die stillen Reserven abgerechnet. Davon ausgenommen sind die stillen Reserven auf den
@@ -541,17 +562,17 @@ Art.
 
 1 Steuerbar sind die Erträge aus beweglichem Vermögen, insbesondere
 
-46 Zinsen aus Guthaben einschliesslich die Einkünfte aus der Veräusserung oder Rückzahlung von Obligationen
+57 Zinsen aus Guthaben einschliesslich die Einkünfte aus der Veräusserung oder Rückzahlung von Obligationen
 
 a)
 
 mit überwiegender Einmalverzinsung (globalverzinsliche Obligationen, Diskont-Obligationen), die dem Inhaber
 anfallen,
-47 Dividenden, Gewinnanteile, Liquidationsüberschüsse 48 und geldwerte Vorteile aus Beteiligungen aller Art. Ein
+58 Dividenden, Gewinnanteile, Liquidationsüberschüsse und geldwerte Vorteile aus Beteiligungen aller Art. Ein bei
 
 b)
 
-bei der Rückgabe von Beteiligungsrechten im Sinne von Artikel 4a VStG 49 an die Kapitalgesellschaft oder
+der Rückgabe von Beteiligungsrechten im Sinne von Artikel 4a VStG 59 an die Kapitalgesellschaft oder
 Genossenschaft erzielter Vermögensertrag gilt in dem Jahr als realisiert, in welchem die
 Verrechnungssteuerforderung entsteht (Artikel 12 Absatz 1 und 1bis VStG);
 c)
@@ -569,16 +590,45 @@ Einkünfte aus immateriellen Gütern,
 
 f)
 
-50 Einkünfte aus Anteilen an kollektiven Kapitalanlagen gemäss Kollektivanlagengesetz 51 , soweit die
+60 Einkünfte aus Anteilen an kollektiven Kapitalanlagen gemäss Kollektivanlagengesetz 61 , soweit die
 
 Gesamterträge der kollektiven Kapitalanlage deren Erträge aus direktem Grundbesitz übersteigen.
 2
 
-52 Liquidationsüberschuss ist der Betrag, um den der Liquidationserlös die Gestehungskosten übersteigt. Als
+62 Liquidationsüberschuss ist der Betrag, um den der Liquidationserlös die Gestehungskosten übersteigt. Als
 
 Gestehungskosten gelten der Erwerbspreis, die mit dem Erwerb verbundenen Nebenkosten und die wertvermehrenden
 Aufwendungen. Kann der Erwerbspreis nicht nachgewiesen werden, gilt der Nominalwert als Erwerbspreis. Bei
 unentgeltlichem Erwerb ist der Erwerbspreis des Rechtsvorgängers massgebend.
+Art.
+
+21a 63
+
+1 Als Vermögensertrag gilt auch:
+
+a)
+
+Der Erlös aus dem Verkauf einer Beteiligung von mindestens 20 Prozent am Grund- oder Stammkapital einer
+Kapitalgesellschaft oder Genossenschaft aus dem Privatvermögen in das Geschäftsvermögen einer anderen
+natürlichen oder einer juristischen Person, soweit innert fünf Jahren nach dem Verkauf, unter Mitwirkung des
+Verkäufers, nicht betriebsnotwendige Substanz ausgeschüttet wird, die im Zeitpunkt des Verkaufs bereits
+vorhanden und handelsrechtlich ausschüttungsfähig war. Dies gilt sinngemäss auch, wenn innert fünf Jahren
+mehrere Beteiligte eine solche Beteiligung gemeinsam verkaufen oder Beteiligungen von insgesamt mindestens
+20 Prozent verkauft werden. Ausgeschüttete Substanz wird beim Verkäufer gegebenenfalls im Verfahren nach
+Artikel 145 ff. nachträglich besteuert;
+
+b)
+
+Der Erlös aus der Übertragung einer Beteiligung von mindestens 5 Prozent am Grund- oder Stammkapital einer
+Kapitalgesellschaft oder Genossenschaft aus dem Privatvermögen in das Geschäftsvermögen einer
+Personenunternehmung oder einer juristischen Person, an welcher der Veräusserer oder Einbringer nach der
+Übertragung zu mindestens 50 Prozent am Kapital beteiligt ist, soweit die gesamthaft erhaltene Gegenleistung
+den Nennwert der übertragenen Beteiligung übersteigt. Dies gilt sinngemäss auch, wenn mehrere Beteiligte die
+Übertragung gemeinsam vornehmen.
+
+2 Mitwirkung im Sinne von Absatz 1 Litera a liegt vor, wenn der Verkäufer weiss oder wissen muss, dass der
+
+Gesellschaft zwecks Finanzierung des Kaufpreises Mittel entnommen und nicht wieder zugeführt werden.
 Art.
 
 22
@@ -594,7 +644,7 @@ Einkünfte aus Vermietung, Verpachtung, Nutzniessung oder sonstiger Nutzung,
 b)
 
 der Mietwert von Gebäuden oder Gebäudeteilen, die sich der Steuerpflichtige kraft Eigentums oder eines
-Nutzungsrechtes für den Eigengebrauch zur Verfügung hält, 53
+Nutzungsrechtes für den Eigengebrauch zur Verfügung hält,
 
 c)
 
@@ -604,20 +654,27 @@ d)
 
 Einkünfte aus Ausbeutung von Wasserkräften, Kies, Sand und anderen Bestandteilen des Bodens.
 
+64 Als Mietwert von Gebäuden und Gebäudeteilen gilt der Betrag, den der Eigentümer oder Nutzungsberechtigte bei
+einer Drittvermietung erzielen würde.
 2
 
-54 Für die am Wohnsitz dauernd selbst bewohnte Liegenschaft werden 70 Prozent des Mietwertes berechnet. Einer
-
-offensichtlichen Unternutzung ist mit einer Eigenmietwertreduktion Rechnung zu tragen. Die Regierung regelt die
-Einzelheiten. 55
 3
 
-56 Der Mietwert gemäss Absatz 1 Litera b ist auch dann steuerbar, wenn das Grundstück zu einem erheblich vom
+65 Für die am Wohnsitz dauernd selbst bewohnte Liegenschaft werden 70 Prozent des Mietwertes berechnet. Einer
 
+offensichtlichen Unternutzung ist mit einer Eigenmietwertreduktion Rechnung zu tragen. Die Regierung regelt die
+Einzelheiten. 66
+4
+
+67 Für Härtefälle kann die Regierung eine Reduktion des Eigenmietwerts der Erstwohnung vorsehen. 68
+
+69 Der Mietwert gemäss Absatz 1 Litera b ist auch dann steuerbar, wenn das Grundstück zu einem erheblich vom
 Marktmietwert abweichenden Mietzins an eine nahestehende Person vermietet oder verpachtet wird.
-Art.
+5
 
-23 57
+23 70
+
+Art.
 
 6. Einkünfte aus Vorsorge
 
@@ -626,27 +683,27 @@ Art.
 beruflichen Vorsorge und aus anerkannten Formen der gebundenen Selbstvorsorge, mit Einschluss der
 Kapitalabfindungen und Rückzahlungen von Einlagen, Prämien und Beiträgen.
 2 Leibrenten sowie Einkünfte aus Verpfründung sind zu 40 Prozent steuerbar.
-3 ... 58
+3 ... 71
 
 Art.
 
-24 59
+24 72
 
 Art.
 
-25 60
+25 73
 
 Art.
 
-26 61
+26 74
 
 Art.
 
-27 62
+27 75
 
 Art.
 
-28 63
+28 76
 
 Art.
 
@@ -662,37 +719,38 @@ der Laufzeit einer rückkaufsfähigen Versicherung anfallende Versicherungssumme
 
 b)
 
-64 Erträge aus rückkaufsfähigen Kapitalversicherungen mit Einmalprämie im Erlebensfall oder bei Rückkauf, ausser
+77 Erträge aus rückkaufsfähigen Kapitalversicherungen mit Einmalprämie im Erlebensfall oder bei Rückkauf, ausser
 
 wenn diese Kapitalversicherungen der Vorsorge dienen. Als der Vorsorge dienend gilt die Auszahlung der
 Versicherungsleistung ab dem vollendeten 60. Altersjahr des Versicherten auf Grund eines mindestens
 fünfjährigen Vertragsverhältnisses, das vor Vollendung des 66. Altersjahres begründet wurde,
 c)
 
-65 Kapitalzahlungen aus anderen Versicherungen, soweit die Summe nicht zum Ausgleich eines eingetretenen
+78 Kapitalzahlungen aus anderen Versicherungen, soweit die Summe nicht zum Ausgleich eines eingetretenen
 
 Vermögensschadens dient,
 d)
 
-66 Leistungen aus Einrichtungen der beruflichen Vorsorge, aus anerkannten Formen der gebundenen
+79 Leistungen aus Einrichtungen der beruflichen Vorsorge, aus anerkannten Formen der gebundenen
 
 Selbstvorsorge und aus Freizügigkeitspolicen sowie gleichartige Zahlungen des Arbeitgebers,
 e)
 
-67 alle sonstigen Einkünfte, die an die Stelle der Einkünfte aus Erwerbstätigkeit treten, mit Einschluss der
+80 alle sonstigen Einkünfte, die an die Stelle der Einkünfte aus Erwerbstätigkeit treten, mit Einschluss der
 
 Leistungen nach Erwerbsersatzordnung,
+
 f)
 
-68 Entschädigungen für die Aufgabe oder Unterlassung einer Tätigkeit sowie für die Nichtausübung eines Rechts,
+81 Entschädigungen für die Aufgabe oder Unterlassung einer Tätigkeit sowie für die Nichtausübung eines Rechts,
 
 g)
 
-69 Einkünfte aus Wettbewerben, Lotterien und lotterieähnlichen Veranstaltungen,
+82 Einkünfte aus Wettbewerben, Lotterien und lotterieähnlichen Veranstaltungen,
 
 h)
 
-70 Unterhaltsbeiträge, die der getrennt lebende oder geschiedene Ehegatte für sich selbst erhält, sowie
+83 Unterhaltsbeiträge, die der getrennt lebende oder geschiedene Ehegatte für sich selbst erhält, sowie
 
 Unterhaltsbeiträge, die ein Elternteil für die unter seiner elterlichen Sorge oder Obhut stehenden Kinder erhält.
 Art.
@@ -712,57 +770,56 @@ der Erlös aus Bezugsrechten, sofern die Vermögensrechte zum Privatvermögen ge
 
 c)
 
-71 Einkünfte aus Korporationsteilrechten,
+84 Einkünfte aus Korporationsteilrechten,
 
 d)
 
-72 Einkünfte aus Versicherungen und Fürsorgekassen, die nachweislich zur Deckung von Arzt-, Spital- oder
+85 Einkünfte aus Versicherungen und Fürsorgekassen, die nachweislich zur Deckung von Arzt-, Spital- oder
 
 Heilungskosten bestimmt sind und dazu verwendet werden,
 e)
 
-73 Kapitalzahlungen, die anlässlich eines Stellenwechsels durch den Arbeitgeber oder durch eine
+86 Kapitalzahlungen, die anlässlich eines Stellenwechsels durch den Arbeitgeber oder durch eine
 
 Personalvorsorgeeinrichtung ausgerichtet werden, soweit sie vom Empfänger innert Jahresfrist zum Einkauf in
 eine Personalvorsorgeeinrichtung oder zum Erwerb einer Freizügigkeitspolice verwendet werden,
 f)
 
-74 Unterstützungen aus öffentlichen oder privaten Mitteln, die für den Lebensunterhalt notwendig sind,
+87 Unterstützungen aus öffentlichen oder privaten Mitteln, die für den Lebensunterhalt notwendig sind,
 
 g)
 
-75 Leistungen in Erfüllung familienrechtlicher Verpflichtungen, ausgenommen die Unterhaltsbeiträge nach Art. 29 lit.
+88 Leistungen in Erfüllung familienrechtlicher Verpflichtungen, ausgenommen die Unterhaltsbeiträge nach Art. 29 lit.
 
 h,
 h)
 
-76 der Sold für Militär-, Zivilschutz- und Feuerwehrdienst,
+89 der Sold für Militär-, Zivilschutz- und Feuerwehrdienst,
 
 i)
 
-77 Lidlohnzahlungen, die von den Eltern oder Grosseltern in den bisherigen ordentlichen Veranlagungen nicht
+90 Lidlohnzahlungen, die von den Eltern oder Grosseltern in den bisherigen ordentlichen Veranlagungen nicht
 
 abgezogen wurden,
 k)
 
-78 Zahlungen von Genugtuungssummen,
+91 Zahlungen von Genugtuungssummen,
 
 l)
 
-79 die Einkünfte aufgrund der Bundesgesetzgebung über Ergänzungsleistungen zur Alters-, Hinterlassenen- und
+92 die Einkünfte aufgrund der Bundesgesetzgebung über Ergänzungsleistungen zur Alters-, Hinterlassenen- und
 
 Invalidenversicherung sowie weitere Ergänzungsleistungen der öffentlichen Hand.
 m)
-
-80 die bei Glücksspielen in Spielbanken im Sinne des Spielbankengesetzes erzielten Gewinne.
-
 Art.
+
+93 die bei Glücksspielen in Spielbanken im Sinne des Spielbankengesetzes erzielten Gewinne.
 
 31
 
 III. Ermittlung des Reineinkommens
-
 1. Bei unselbständiger Erwerbstätigkeit
+
 1 Unselbständig Erwerbende können als Berufsunkosten abziehen
 
 a)
@@ -775,14 +832,18 @@ die notwendigen Mehrkosten für Verpflegung und Unterkunft ausserhalb der Wohnst
 
 c)
 
-die übrigen für die Ausübung des Berufes erforderlichen Kosten einschliesslich der mit diesem Beruf
-zusammenhängenden Weiterbildungskosten im Umfange von 10 Prozent der Erwerbseinkünfte, mindestens 800
-Franken, jedoch höchstens 2000 Franken; anstelle dieses Abzuges kann der Steuerpflichtige die notwendigen
-tatsächlichen Aufwendungen, die er nachweisen kann, geltend machen. 81
+94 die übrigen für die Ausübung des Berufes erforderlichen Kosten einschliesslich der mit diesem Beruf
+
+zusammenhängenden Weiterbildungskosten im Umfange von 10 Prozent der Erwerbseinkünfte, mindestens
+1 200 Franken, jedoch höchstens 3 000 Franken; anstelle dieses Abzuges kann der Steuerpflichtige die
+notwendigen tatsächlichen Aufwendungen, die er nachweisen kann, geltend machen,
+d)
+
+95 die notwendigen Umschulungskosten.
 
 2 Für Sitzungsgelder und ähnliche Einkünfte legt die Regierung eine Freigrenze sowie eine Pauschale als
 
-Gewinnungskosten fest. 82
+Gewinnungskosten fest. 96
 Art.
 
 32
@@ -793,56 +854,56 @@ a. Im Allgemeinen
 Selbständig Erwerbende können die geschäfts- oder berufsmässig begründeten Kosten abziehen, insbesondere
 a)
 
-die ausgewiesenen Abschreibungen für Wertverminderungen des Geschäftsvermögens, 83
+die ausgewiesenen Abschreibungen für Wertverminderungen des Geschäftsvermögens,
 
 b)
 
 die Rückstellungen für betragsmässig noch unbestimmte Verpflichtungen oder andere unmittelbar drohende
+
 Verlustrisiken, die im Geschäftsjahr bestehen,
+97 die Rücklagen für künftige Forschungs- und Entwicklungskosten im Rahmen der regierungsrätlichen
 
 c)
 
-84 die Rücklagen für künftige Forschungs- und Entwicklungskosten im Rahmen der regierungsrätlichen
-
-Ausführungsbestimmungen,
+Ausführungsbestimmungen, 98
 d)
 
-85 die eingetretenen und verbuchten Verluste auf Geschäftsvermögen,
+99 die eingetretenen und verbuchten Verluste auf Geschäftsvermögen,
 
 e)
 
-86 die im Rahmen des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)87
+100 die im Rahmen des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
-geleisteten periodischen und einmaligen Beiträge an Vorsorgeeinrichtungen zugunsten des eigenen Personals,
-sofern jede zweckwidrige Verwendung ausgeschlossen ist,
-88 die Zinsen auf Geschäftsschulden sowie Zinsen, die auf Beteiligungen nach Artikel 18 Absatz 2 entfallen.
+(BVG) 101 geleisteten periodischen und einmaligen Beiträge an Vorsorgeeinrichtungen zugunsten des eigenen
+Personals, sofern jede zweckwidrige Verwendung ausgeschlossen ist,
+102 die Zinsen auf Geschäftsschulden sowie Zinsen, die auf Beteiligungen nach Artikel 18 Absatz 2 entfallen.
 
 f)
+
+103 Nicht abziehbar sind Zahlungen von Bestechungsgeldern im Sinne des schweizerischen Strafrechts an
+schweizerische oder fremde Amtsträger.
 2
 
-89 Nicht abziehbar sind Zahlungen von Bestechungsgeldern im Sinne des schweizerischen Strafrechts an
-
-schweizerische oder fremde Amtsträger.
 Art.
 
 33
 
 b. Ersatzbeschaffung
 
-1 Beim Ersatz von Gegenständen des betriebsnotwendigen Anlagevermögens 90 durch gleichartige Vermögensobjekte
+1 Beim Ersatz von Gegenständen des betriebsnotwendigen Anlagevermögens durch gleichartige Vermögensobjekte
 
 können die stillen Reserven auf das Ersatzobjekt übertragen werden.
 2
 
-91 Ausgeschlossen ist die Übertragung von stillen Reserven ausserhalb der Schweiz.
+104 Ausgeschlossen ist die Übertragung von stillen Reserven ausserhalb der Schweiz.
 
 3 Wird der Ersatz nicht im gleichen Geschäftsjahr beschafft, kann im Umfange der stillen Reserven eine Rückstellung
 
-gebildet werden, die in der Regel innert zwei Jahren 92 zur Abschreibung auf dem Ersatzobjekt zu verwenden oder
+gebildet werden, die in der Regel innert zwei Jahren 105 zur Abschreibung auf dem Ersatzobjekt zu verwenden oder
 zugunsten der Erfolgsrechnung aufzulösen ist.
 4
 
-93 Als betriebsnotwendig gilt nur Anlagevermögen, das dem Betrieb unmittelbar dient; ausgeschlossen sind
+106 Als betriebsnotwendig gilt nur Anlagevermögen, das dem Betrieb unmittelbar dient; ausgeschlossen sind
 
 insbesondere Vermögensteile, die dem Unternehmen nur als Vermögensanlage oder nur durch ihren Ertrag dienen.
 Art.
@@ -852,7 +913,7 @@ Art.
 
 c. Abzug von Verlusten
 
-94 Verlustüberschüsse aus den sieben der Steuerperiode vorangegangenen Geschäftsjahren können abgezogen
+107 Verlustüberschüsse aus den sieben der Steuerperiode vorangegangenen Geschäftsjahren können abgezogen
 
 werden, soweit sie für die Berechnung des steuerbaren Einkommens der Vorjahre nicht berücksichtigt werden konnten.
 2 Mit Leistungen Dritter, die zum Ausgleich einer Unterbilanz im Rahmen einer Sanierung erbracht werden, können auch
@@ -861,7 +922,7 @@ Verluste verrechnet werden, die in früheren Geschäftsjahren entstanden sind un
 werden konnten.
 3
 
-95 Absatz 1 gilt auch bei der Verlegung des steuerrechtlichen Wohnsitzes oder des Geschäftsortes innerhalb der
+108 Absatz 1 gilt auch bei der Verlegung des steuerrechtlichen Wohnsitzes oder des Geschäftsortes innerhalb der
 
 Schweiz.
 Art.
@@ -872,26 +933,27 @@ Art.
 
 1 Bei privatem Vermögensbesitz können abgezogen werden
 
+109 die notwendigen Kosten der Verwaltung durch Dritte und die weder rückforderbaren noch anrechenbaren
+
 a)
 
-96 die notwendigen Kosten der Verwaltung 97 durch Dritte und die weder rückforderbaren noch anrechenbaren
-
 ausländischen Quellensteuern,
+110 die Kosten des Unterhalts von Grundstücken und die periodischen Baurechtszinsen.
+
 b)
+2
 
-die Kosten des Unterhalts von Grundstücken. 98
+111 Der Steuerpflichtige kann für überbaute Grundstücke anstelle der tatsächlichen Verwaltungs- und Unterhaltskosten
 
-2 Der Steuerpflichtige kann für überbaute Grundstücke bei Besitzesantritt anstelle der tatsächlichen Verwaltungs- und
+einen von der Regierung festgelegten Pauschalabzug beanspruchen. 112
+3
 
-Unterhaltskosten einen von der Regierung festgelegten Pauschalabzug beanspruchen. 99 Ein Wechsel von der
-Pauschale zum Abzug der tatsächlichen Kosten ist zulässig, wenn nachgewiesen wird, dass der Pauschalabzug auf die
-Dauer die tatsächlichen Kosten nicht deckt.
-3 Der Pauschalabzug ist nicht zulässig für Geschäfts- und Bürogebäude. Dasselbe gilt für andere Grundstücke, deren
+113 Der Pauschalabzug ist nicht zulässig für Geschäfts- und Bürogebäude sowie für Grundstücke mit einem
 
-jährlicher Bruttoertrag je Grundstück einen in der Vollziehungsverordnung festzusetzenden Betrag übersteigt. 100
+Bruttoertrag von mehr als 140 000 Franken.
 Art.
 
-36 101
+36 114
 
 4. Allgemeine Abzüge
 
@@ -899,10 +961,11 @@ Von den Einkünften werden abgezogen:
 Schuldzinsen
 a)
 
-die privaten Schuldzinsen im Umfang des nach Artikel 21 und 22 steuerbaren Vermögensertrages plus weitere 50
-000 Franken;
+die privaten Schuldzinsen im Umfang des nach Artikel 21 und 22 steuerbaren Vermögensertrages plus weitere
+50 000 Franken;
 
 Leibrenten
+
 b)
 
 40 Prozent der bezahlten Leibrenten sowie die dauernden Lasten;
@@ -934,53 +997,64 @@ Höchstbetrag nach BVG;
 Krankheits- und Unfallkosten
 g)
 
-102 die Krankheits- und Unfallkosten des Steuerpflichtigen und der von ihm unterhaltenen Personen, soweit der
+115 die Krankheits- und Unfallkosten des Steuerpflichtigen und der von ihm unterhaltenen Personen, soweit der
 
 Steuerpflichtige die Kosten selber trägt und diese 5 Prozent des reinen Einkommens im Bemessungsjahr
 übersteigen;
 Behindertenabzug
 gbis)
 
-103 die behinderungsbedingten Kosten des Steuerpflichtigen oder der von ihm unterhaltenen Personen mit
+116 die behinderungsbedingten Kosten des Steuerpflichtigen oder der von ihm unterhaltenen Personen mit
 
-Behinderungen im Sinne des Behindertengleichstellungsgesetzes vom 13. Dezember 2002 104 , soweit der
+Behinderungen im Sinne des Behindertengleichstellungsgesetzes vom 13. Dezember 2002 117 , soweit der
 Steuerpflichtige die Kosten selber trägt;
 Versicherungsabzug
 h)
 
-die Einlagen, Prämien und Beiträge des Steuerpflichtigen und der von ihm unterhaltenen Personen für die Lebens-,
-die Kranken- und die nicht unter Litera d fallende Unfallversicherung sowie die Zinsen von Sparkapitalien (bis
-höchstens 500 Franken) bis zum Gesamtbetrag von
+118 die Einlagen, Prämien und Beiträge des Steuerpflichtigen und der von ihm unterhaltenen Personen für die
+
+Lebens-, die Kranken- und die nicht unter Litera d fallende Unfallversicherung sowie die Zinsen von
+Sparkapitalien bis zum Gesamtbetrag von
 –
 
-6 000 Franken für verheiratete Personen, die in rechtlich und tatsächlich ungetrennter Ehe leben;
-
-–
-
-3 000 Franken für die übrigen Steuerpflichtigen;
+8 400 Franken für verheiratete Personen, die in rechtlich und tatsächlich ungetrennter Ehe leben;
 
 –
 
-für Steuerpflichtige ohne Beiträge gemäss Litera e und f erhöhen sich diese Abzüge um 1 600 Franken für
-gemeinsam steuerpflichtige Ehegatten und um 800 Franken für die übrigen Steuerpflichtigen;
+4 200 Franken für die übrigen Steuerpflichtigen;
 
 –
 
-die Abzüge erhöhen sich um 600 Franken für jedes minderjährige oder in beruflicher Ausbildung stehende
+für Steuerpflichtige ohne Beiträge gemäss Litera e und f erhöhen sich diese Abzüge um 2 200 Franken für
+gemeinsam steuerpflichtige Ehegatten und um 1 100 Franken für die übrigen Steuerpflichtigen;
+
+–
+
+die Abzüge erhöhen sich um 900 Franken für jedes minderjährige oder in beruflicher Ausbildung stehende
 Kind.
 
 Gemeinnützige Zuwendungen
 i)
 
-die freiwilligen Zuwendungen an juristische Personen mit Sitz in der Schweiz, die im Hinblick auf öffentliche oder
-ausschliesslich gemeinnützige Zwecke von der Steuerpflicht befreit sind (Artikel 78 Litera a - d und Litera f), bis zu
-10 Prozent des Reineinkommens; 105
+119 die freiwilligen Leistungen von Geld und übrigen Vermögenswerten an juristische Personen mit Sitz in der
 
+Schweiz, die im Hinblick auf öffentliche oder ausschliesslich gemeinnützige Zwecke von der Steuerpflicht befreit
+sind (Artikel 78 Litera a–d und Litera f) bis zu 20 Prozent des Reineinkommens
 Einkauf von Beitragsjahren
 k)
 
 die nach Gesetz und darauf beruhenden reglementarischen oder statutarischen Bestimmungen geleisteten Beiträge
 des Versicherten für den Einkauf von Beitragsjahren an anerkannte Einrichtungen der beruflichen Vorsorge.
+
+Kinderbetreuungsabzug
+l)
+
+120 die 500 Franken übersteigenden Kosten der Kinderbetreuung durch Dritte, wenn Kinder unter 14 Jahren, für die
+
+ein Kinderabzug gewährt wird, während der Arbeitszeit betreut werden; der Abzug beträgt maximal 6 000 Franken
+pro Kind; er wird alleinerziehenden Eltern sowie Zweiverdienerpaaren, die zu mehr als 120 Prozent erwerbstätig
+sind, gewährt. Der Abzug kann auf zwei Steuerpflichtige aufgeteilt werden; Konkubinatspaare können den Abzug
+nicht beanspruchen.
 
 Art.
 
@@ -1014,160 +1088,179 @@ Art.
 
 38
 
-IV. Sozialabzüge Steuerfreie Einkommensbeträge
+IV. Sozialabzüge
 
 1 Vom Reineinkommen werden abgezogen
 
+... 121
+
 a)
 
-106 5 500 Franken: bis zu einem Reineinkommen von 6 000 Franken,
-
-4 000 Franken: bei einem Reineinkommen von 6 001 bis 8 000 Franken,
-2 000 Franken: bei einem Reineinkommen von 8 001 bis 10 000 Franken,
-700 Franken: bei einem Reineinkommen von 10 001 bis 12 000 Franken;
 Zweiverdienerabzug
 b)
 
-107 2 500 Franken, wenn die gemeinsam veranlagten Ehegatten insgesamt zu mehr als 150 Prozent erwerbstätig
+122 500 Franken, wenn beide gemeinsam veranlagten Ehegatten ein Erwerbseinkommen erzielen;
 
-sind;
-Familienabzug
 c)
 
-2 000 Franken für den in ungetrennter Ehe lebenden Steuerpflichtigen. Dieser Abzug wird auch verwitweten,
-getrennt lebenden, geschiedenen und ledigen Steuerpflichtigen gewährt, wenn sie mit Kindern oder
-unterstützungsbedürftigen Personen, für die ein steuerfreier Betrag gemäss litera d oder f gewährt wird, im
-eigenen Haushalt zusammenleben;
+... 123
 
 Kinderabzüge
+124 5 000 Franken für jedes Kind im Vorschulalter, dessen finanziellen Unterhalt der Steuerpflichtige zur
+
 d)
 
-108 2 400 Franken für jedes minderjährige oder in beruflicher Ausbildung stehende Kind, dessen Unterhalt der
+Hauptsache bestreitet.
+8 000 Franken für ältere minderjährige Kinder sowie Kinder in schulischer oder beruflicher Ausbildung, deren
+finanziellen Unterhalt der Steuerpflichtige zur Hauptsache bestreitet. 125
+Der Abzug erhöht sich auf 14 000 Franken, wenn sich das Kind während der Woche am Ausbildungsort aufhält;
+... 126
 
-Steuerpflichtige zur Hauptsache bestreitet 109 und für das dem Steuerpflichtigen kein Abzug nach Artikel 36 litera
-c gewährt wird 110 ;
-Abzug für auswärtige Ausbildung
 e)
 
-111 1 200 Franken für jedes unter der elterlichen Sorge oder Obhut des Steuerpflichtigen stehende oder volljährige
-
-Kind, das in der auswärtigen schulischen oder beruflichen Ausbildung steht 112 ;
-6 000 Franken für jedes unter der elterlichen Sorge oder Obhut des Steuerpflichtigen stehende oder volljährige Kind,
-das in der schulischen oder beruflichen Ausbildung steht und sich hiefür ständig am auswärtigen Ausbildungsort
-
-aufhalten muss 113 .
-Stipendien werden jeweils zu zwei Dritteln angerechnet;
 Unterstützungsabzug
-114 2 400 Franken für jede vom Steuerpflichtigen unterhaltene, unterstützungsbedürftige Person; der Abzug kann
+127 5 000 Franken für jede erwerbsunfähige oder beschränkt erwerbsfähige Person, an deren Unterhalt der
 
 f)
 
-nicht beansprucht werden für den Ehegatten oder den Konkubinatspartner und für Kinder, für die ein Abzug nach
-litera d gewährt wird, sowie für Leistungen, für die ein Abzug nach Artikel 36 litera c gewährt wird 115 ,
-Kinderbetreuungsabzug
-116 2 000 Franken für jedes Kind unter 14 Jahren, für das ein Abzug nach Litera d gewährt wird, sofern während der
-
+Steuerpflichtige mindestens in der Höhe des Abzuges beiträgt. Der Abzug kann nicht gewährt werden für
+Ehegatten und Konkubinatspartner sowie für Kinder, für die ein Elternteil oder ein Konkubinatspartner einen
+Kinderabzug beanspruchen kann;
 g)
 
-Arbeitszeit Kosten für die Kinderbetreuung durch Dritte anfallen. Der Abzug wird alleinerziehenden Eltern und
-Zweiverdienerehepaaren, die zu mehr als 120 Prozent erwerbstätig sind, gewährt.
-117 Bei getrennt besteuerten Pflichtigen mit gemeinsamer elterlicher Sorge regelt die Regierung die Zuteilung der
+... 128
 
 h)
 
-Abzüge nach Litera c, d, e und g.
+129 Bei getrennt besteuerten Pflichtigen mit gemeinsamer elterlicher Sorge oder mit volljährigen Kindern in
+
+Ausbildung wird der Kinderabzug jedem Elternteil zur Hälfte gewährt, wenn beide Elternteile an den finanziellen
+Unterhalt beitragen. Die Übertragung auf den Konkubinatspartner ist möglich.
 i)
 
-... 118
+... 130
 
 k)
 
-... 119
+... 131
 
 l)
 
-... 120
+... 132
 
 m)
 
-... 121
+... 133
 
 n)
 
-... 122
+... 134
 
-2 ... 123
+2
+
+135 Die Sozialabzüge werden nach den Verhältnissen am Ende der Steuerperiode oder Steuerpflicht festgesetzt.
 
 Art.
+1
 
 39
 
 V. Steuerberechnung
 1. Steuersätze
 
-1 Die Einkommenssteuer beträgt
+136 Die Einkommenssteuer beträgt
 
-1%
+0,0 %
 
 für die ersten
 
-Fr.
+Fr. 15 000.–,
 
-5 000.–,
-
-2%
+2,5 %
 
 für die weiteren
 
-Fr.
-
-5 000.–,
+Fr. 1 000.–,
 
 4%
 
 für die weiteren
 
-Fr.
+Fr. 1 000.–,
 
-5 000.–,
+5%
+
+für die weiteren
+
+Fr. 1 000.–,
 
 6%
 
 für die weiteren
 
-Fr.
+Fr. 1 000.–,
 
-5 000.–,
+6,5 %
+
+für die weiteren
+
+Fr. 1 000.–,
+
+7%
+
+für die weiteren
+
+Fr. 2 000.–,
+
+8%
+
+für die weiteren
+
+Fr. 6 000.–,
 
 8,5 %
 
 für die weiteren
 
-Fr.
+Fr. 4 000.–,
 
-5 000.–,
+9%
+
+für die weiteren
+
+Fr. 4 000.–,
 
 9,5 %
 
 für die weiteren
 
-Fr.
+Fr. 4 000.–,
 
-5 000.–,
-
-10,5 %
+10,3 %
 
 für die weiteren
 
-Fr. 30 000.–,
+Fr. 20 000.–,
 
-11,0 %
+10,6 %
 
 für die weiteren
 
-Fr. 40 000.–,
+Fr. 20 000.–,
+
+10,7 %
+
+für die weiteren
+
+Fr. 20 000.–,
 
 11,2 %
+
+für die weiteren
+
+Fr. 100 000.–,
+
+11,3 %
 
 für die weiteren
 
@@ -1183,63 +1276,83 @@ Fr. 100 000.–,
 
 für die weiteren
 
-Fr. 100 000.–,
-
-11,7 %
-
-für die weiteren
-
-Fr. 100 000.–,
+Fr.300 000.–,
 
 11,0 %
 
 für das gesamte steuerbare Einkommen, wenn
 dieses
 
-Fr. 500 000.–
+Fr.700 000.–
 
 übersteigt.
+137 Zur Ermittlung des Steuersatzes von gemeinsam steuerpflichtigen Ehegatten wird das steuerbare Einkommen
+durch den Divisor von 1.9 geteilt.
 2
 
-124 Verwitweten, getrennt lebenden, geschiedenen und ledigen Steuerpflichtigen ohne Unterstützungspflichten wird für
-
-die Satzbestimmung ein Abzug von 3 Prozent des steuerbaren Einkommens, maximal von 2 000 Franken gewährt.
 3
 
-125 Beträgt das satzbestimmende Einkommen für Alleinstehende weniger als 10 000 Franken und für Verheiratete
+138 Die Entlastung nach Absatz 2 wird auch Steuerpflichtigen gewährt, wenn sie mit Kindern oder
 
-weniger als 12 000 Franken, wird die Einkommenssteuer nicht erhoben. Artikel 4 findet keine Anwendung. Die
-Grenzsteuerbelastung für die nächsten Einkommensstufen darf 30 Prozent nicht übersteigen.
+unterstützungsbedürftigen Personen zusammenleben, deren Unterhalt sie zur Hauptsache bestreiten. 139 Der
+Konkubinatspartner gilt nicht als unterstützungsbedürftige Person.
 4
 
-126 Ausgeschüttete Gewinne aus in der Schweiz unbeschränkt steuerpflichtigen Kapitalgesellschaften und
+140 Ausgeschüttete Gewinne aus in der Schweiz unbeschränkt steuerpflichtigen Kapitalgesellschaften und
 
 Genossenschaften werden zum halben Satz des steuerbaren Gesamteinkommens besteuert, sofern die steuerpflichtige
 Person mit mindestens 10 Prozent am Aktien-, Grund- oder Stammkapital beteiligt ist.
-40 127 2. Kapitalabfindungen
-a. Für wiederkehrende Leistungen
+5
+
+141 Massgebend sind die Verhältnisse am Ende der Steuerperiode oder Steuerpflicht.
 
 Art.
 
+39a 142
+
+2. Vereinfachtes Abrechnungsverfahren
+
+1 Für tiefe Arbeitsentgelte aus unselbständiger Erwerbstätigkeit ist die Steuer ohne Berücksichtigung von Abzügen zum
+
+Satz von 4.5 Prozent zu erheben, wenn der Arbeitgeber die Steuer nach den Artikeln 2 und 3 des Bundesgesetzes
+gegen die Schwarzarbeit 143 entrichtet. Damit sind die Einkommenssteuern von Kanton, Gemeinde und Kirche
+abgegolten. Ein Steuerfuss wird nicht erhoben.
+2 Die Regierung regelt die Zuteilung der Steuer auf die einzelnen Steuerhoheiten. 144
+3 Die Regierung kann den Steuersatz um maximal zwei Prozentpunkte erhöhen oder verringern, um einen
+
+gesamtschweizerisch einheitlichen Steuersatz zu erreichen.
+4 Der Arbeitgeber ist verpflichtet, die Steuern periodisch der zuständigen AHV-Ausgleichskasse abzuliefern. Er haftet für
+
+die Entrichtung der Steuer. Artikel 37a DBG 145 findet sinngemäss Anwendung.
+Art.
+
+40 146
+
+3. Kapitalabfindungen
+
+a. Für wiederkehrende Leistungen 147)
 Gehören zu den Einkünften Kapitalabfindungen für wiederkehrende Leistungen, so wird die Einkommenssteuer unter
 Berücksichtigung der übrigen Einkünfte und der zulässigen Abzüge zu dem Steuersatz berechnet, der sich ergäbe, wenn
 anstelle der einmaligen Leistung eine entsprechende jährliche Leistung ausgerichtet würde.
-40a 128
+40a 148
 
 Art.
+1
 
 b. Aus Vorsorge
 
-1 Kapitalleistungen nach Artikel 29 Absatz 1 litera d sowie Zahlungen bei Tod und für bleibende körperliche oder
+149 Kapitalleistungen nach Artikel 29 Absatz 1 litera d sowie Zahlungen bei Tod und für bleibende körperliche oder
 
 gesundheitliche Nachteile werden gesondert zu dem Satz besteuert, der sich ergäbe, wenn anstelle der Kapitalleistung
 eine jährliche Leistung von einem Fünfzehntel der Kapitalleistung ausgerichtet würde. Die Kapitalleistungen unterliegen
 stets einer vollen Jahressteuer. Die Jahressteuer wird mindestens zum Satz von 1.5 Prozent für Ehegatten, die in
 rechtlich und tatsächlich ungetrennter Ehe leben, und zum Satz von 2 Prozent für die übrigen Steuerpflichtigen erhoben.
-Die Maximalbelastung beträgt für Ehegatten 5.2 Prozent und für die übrigen Steuerpflichtigen 6 Prozent.
+Die Maximalbelastung beträgt für Ehegatten 2,6 Prozent und für die übrigen Steuerpflichtigen 4 Prozent.
 2 Die Sozialabzüge und die allgemeinen Abzüge werden nicht gewährt.
 3 Im gleichen Jahr ausgerichtete Kapitalleistungen werden zusammengerechnet.
-4 Kapitalleistungen unter 4 000 Franken werden nicht besteuert.
+4
+
+150 Kapitalleistungen unter 5 600 Franken werden nicht besteuert.
 
 3.
 
@@ -1263,7 +1376,7 @@ Gewinne des Landwirtes aus der Veräusserung land- und forstwirtschaftlicher Gru
 
 c)
 
-129 Gewinne aus der Veräusserung von Grundstücken durch juristische Personen im Sinne von Artikel 78 litera e-h;
+151 Gewinne aus der Veräusserung von Grundstücken durch juristische Personen im Sinne von Artikel 78 litera e-h;
 
 die Bestimmungen von Artikel 81 litera e und Artikel 84 finden analoge Anwendung.
 2 Die nicht in das Grundbuch aufgenommenen selbständigen und dauernden Rechte werden den Grundstücken
@@ -1288,11 +1401,11 @@ wirken,
 
 b)
 
-die Überführung von Grundstücken in das Geschäftsvermögen. 130
+die Überführung von Grundstücken in das Geschäftsvermögen.
 
 c)
 
-131 die Belastung eines Grundstückes mit privatrechtlichen Dienstbarkeiten oder öffentlich-rechtlichen
+152 die Belastung eines Grundstückes mit privatrechtlichen Dienstbarkeiten oder öffentlich-rechtlichen
 
 Eigentumsbeschränkungen, wenn diese die unbeschränkte Bewirtschaftung oder den Veräusserungswert des
 Grundstückes dauernd und wesentlich beeinträchtigen und dafür ein Entgelt entrichtet wird.
@@ -1305,22 +1418,23 @@ Art.
 Die Besteuerung wird aufgeschoben bei:
 a)
 
-132 Eigentumswechsel durch Erbgang (Erbfolge, Erbteilung, Vermächtnis), Erbvorbezug oder Schenkung;
-
-133 Eigentumswechsel unter Ehegatten im Zusammenhang mit dem Güterrecht sowie zur Abgeltung
+153 Eigentumswechsel durch Erbgang (Erbfolge, Erbteilung, Vermächtnis), Erbvorbezug oder Schenkung; 154
 
 b)
 
+155 Eigentumswechsel unter Ehegatten im Zusammenhang mit dem Güterrecht sowie zur Abgeltung
+
 ausserordentlicher Beiträge eines Ehegatten an den Unterhalt der Familie (Artikel 165 ZGB) und
 scheidungsrechtlicher Ansprüche, sofern beide Ehegatten einverstanden sind;
-134 Landumlegung zwecks Güterzusammenlegung, Abrundung landwirtschaftlicher Heimwesen, Quartierplanung,
-
 c)
 
+156 Landumlegung zwecks Güterzusammenlegung, Abrundung landwirtschaftlicher Heimwesen, Quartierplanung,
+
 Grenzbereinigung oder bei Landumlegungen im Enteignungsverfahren bzw. bei drohender Enteignung;
+
 d)
 
-... 135
+... 157
 
 Art.
 
@@ -1328,13 +1442,13 @@ Art.
 
 1
 
-III. Erstattung und Befreiung
+III. Erstattung 158
 
-136 Die Grundstückgewinnsteuer wird auf Gesuch hin ohne Zins zurückerstattet, soweit:
+159 Die Grundstückgewinnsteuer wird auf Gesuch hin ohne Zins zurückerstattet, soweit:
 
 a)
 
-der Erlös aus der Veräusserung der am Wohnsitz dauernd selbstbewohnten Erstliegenschaft innert zwei Jahren 137
+der Erlös aus der Veräusserung der am Wohnsitz dauernd selbstbewohnten Erstliegenschaft innert zwei Jahren
 zum Erwerb eines in der Schweiz liegenden Ersatzgrundstückes mit gleicher Verwendung benützt wird,
 
 b)
@@ -1344,7 +1458,9 @@ eines gleichartigen, selbstbewirtschafteten Ersatzgrundstückes in der Schweiz o
 eigenen, in der Schweiz gelegenen, selbstbewirtschafteten land- oder forstwirtschaftlichen Grundstücke
 verwendet wird.
 
-2 ... 138
+2
+
+160 Die zweijährige Frist kann auf begründetes Gesuch hin angemessen erstreckt werden.
 
 Art.
 
@@ -1382,7 +1498,7 @@ das Vermögensobjekt in der Unternehmung aktiviert wird.
 3 Entschädigungen für nachweisbare Inkonvenienzen im Enteignungsverfahren oder bei freiwilliger Abtretung von
 
 Grundstücken, an denen ein Enteignungsrecht besteht, gelten nicht als Erlös, werden jedoch, soweit sie Ersatz für
-ausfallende Einkünfte sind, nach Artikel 29 Absatz 1 litera d 139 besteuert.
+ausfallende Einkünfte sind, nach Artikel 29 Absatz 1 litera d 161 besteuert.
 Art.
 
 48
@@ -1410,8 +1526,8 @@ b. Aufwendungen
 a)
 
 Kosten für Erschliessungen, Bauten, Umbauten und andere dauernde Verbesserungen, die eine Werterhöhung des
-
 Grundstückes bewirkt haben,
+
 b)
 
 Grundeigentümerbeiträge, wie Perimeterbeiträge für Bau und Korrektion von Strassen, für Bodenverbesserungen,
@@ -1434,8 +1550,13 @@ Art.
 
 c. Geldwertveränderung
 
-Hat sich der Landesindex der Konsumentenpreise seit der letzten steuerbegründenden Veräusserung um mehr als 10
+1 Hat sich der Landesindex der Konsumentenpreise seit der letzten steuerbegründenden Veräusserung um mehr als 10
+
 Prozent verändert, sind die Anlagekosten im halben Ausmass der Veränderung anzupassen.
+2
+
+162 Die Geldwertkorrektur erfolgt nach dem Indexstand per 1. Januar des Anlagejahres und des Veräusserungsjahres.
+
 Art.
 
 51
@@ -1448,146 +1569,150 @@ Veräusserung von privaten Grundstücken im Kanton abgezogen werden.
 2 Für die Berechnung der Veräusserungsverluste sind die Artikel 46 bis 50 sinngemäss anwendbar.
 
 Art.
+1
 
 52
 
 VI. Veranlagung
 1. Steuersätze
 
-1 Die Grundstückgewinnsteuer beträgt:
+163 Die Grundstückgewinnsteuer beträgt:
 
 5%
 
 für die ersten
 
-Fr. 6 500.–,
+Fr. 9 100.–,
 
 6%
 
 für die weiteren
 
-Fr. 6 500.–,
+Fr. 9 100.–,
 
 7%
 
 für die weiteren
 
-Fr. 6 500.–,
+Fr. 9 100.–,
 
 8%
 
 für die weiteren
 
-Fr. 6 500.–,
+Fr. 9 100.–,
 
 9%
 
 für die weiteren
 
-Fr. 6 500.–,
+Fr. 9 100.–,
 
 10 %
 
 für die weiteren
 
-Fr. 6 500.–,
+Fr. 9 100.–,
 
 11 %
 
 für die weiteren
 
-Fr. 6 500.–,
+Fr. 9 100.–,
 
 12 %
 
 für die weiteren
 
-Fr. 6 500.–,
+Fr. 9 100.–,
 
 13 %
 
 für die weiteren
 
-Fr. 6 500.–,
+Fr. 9 100.–,
 
 14 %
 
 für die weiteren
 
-Fr. 6 500.–,
+Fr. 9 100.–,
 
 15 %
 
 für die weiteren
 
-Fr. 6 500.–,
+Fr. 9 100.–,
 
 16 %
 
 für die weiteren
 
-Fr. 6 500.–,
+Fr. 9 100.–,
 
 17 %
 
 für die weiteren
 
-Fr. 6 500.–,
+Fr. 9 100.–,
 
 18 %
 
 für die weiteren
 
-Fr. 6 500.–,
+Fr. 9 100.–,
 
 19 %
 
 für die weiteren
 
-Fr. 6 500.–,
+Fr. 9 100.–,
 
 20 %
 
 für die weiteren
 
-Fr. 6 500.–,
+Fr. 9 100.–,
 
 21 %
 
 für die weiteren
 
-Fr. 6 500.–,
+Fr. 9 100.–,
 
 22 %
 
 für die weiteren
 
-Fr. 6 500.–,
+Fr. 9 100.–,
 
 23 %
 
 für die weiteren
 
-Fr. 6 500.–,
+Fr. 9 100.–,
 
 24 %
 
 für die weiteren
 
-Fr. 6 500.–,
+Fr. 9 100.–,
 
 25 %
 
 für die weiteren
 
-Fr. 6 500.–,
+Fr. 9 100.–,
 
-und erreicht bei 136 500 Franken den Höchstsatz von 15 %.
+und erreicht bei 191 100 Franken den Höchstsatz von 15 %.
 2 Werden im gleichen Kalenderjahr mehrere Gewinne erzielt oder sind diese auf einen einheitlichen Vorgang
 
 zurückzuführen, ist für den Steuersatz der Gesamtgewinn massgebend. Für steuerlich bereits abgerechnete Gewinne ist
 die nach Massgabe des Gesamtgewinnes geschuldete Steuer nachzufordern.
-3 Gesamtgewinne unter 3000 Franken pro Jahr sind steuerfrei.
+
+3
+
+164 Gesamtgewinne unter 4 200 Franken pro Jahr sind steuerfrei.
 
 Art.
 
@@ -1595,7 +1720,7 @@ Art.
 
 2. Ermässigung und Erhöhung
 
-140 War das Grundstück während mehr als zehn Jahren im Eigentum des Veräusserers, wird der Steuerbetrag für
+165 War das Grundstück während mehr als zehn Jahren im Eigentum des Veräusserers, wird der Steuerbetrag für
 jedes weitere volle Jahr um 1.5 Prozent ermässigt, höchstens jedoch um 51 Prozent.
 1
 
@@ -1606,7 +1731,7 @@ den die Eigentumsdauer kürzer ist, um 2 Prozent erhöht.
 
 Eigentumsdauer auf die letzte steuerbegründende Veräusserung abzustellen. Diesem Eigentumswechsel wird die
 Überführung von Geschäftsvermögen in das Privatvermögen gleichgestellt.
-4 ... 141
+4 .... 166
 
 4.
 
@@ -1619,10 +1744,14 @@ Art.
 I. Gegenstand der Steuer
 
 1 Der Vermögenssteuer unterliegt das Reinvermögen.
-2 Nutzniessungsvermögen wird dem Nutzniesser zugerechnet. 142
+
+167 Vermögen, auf dem eine Nutzniessung oder ein Wohnrecht lasten, wird dem Nutzniesser beziehungsweise
+Wohnrechtsberechtigten zugerechnet, wenn dafür kein periodisches Entgelt geleistet wird.
+2
+
 3
 
-143 Bei Anteilen aus kollektiven Kapitalanlagen mit direktem Grundbesitz ist die Wertdifferenz zwischen den
+168 Bei Anteilen aus kollektiven Kapitalanlagen mit direktem Grundbesitz ist die Wertdifferenz zwischen den
 
 Gesamtaktiven der kollektiven Kapitalanlagen und deren direktem Grundbesitz steuerbar.
 Art.
@@ -1649,10 +1778,10 @@ Ertragsfähigkeit.
 2 Wohn- und Geschäftshäuser sind zum Mittel des Verkehrswertes und des zweifachen Ertragswertes der letzten drei
 
 Jahre zu bewerten.
-3 ... 144
+3 ... 169
 4
 
-145 Gebäude von historischer und denkmalpflegerischer Bedeutung, deren Erhaltung von den Eigentümern gewisse
+170 Gebäude von historischer und denkmalpflegerischer Bedeutung, deren Erhaltung von den Eigentümern gewisse
 
 Opfer verlangt, werden hauptsächlich zum Ertragswert besteuert.
 Art.
@@ -1679,25 +1808,27 @@ Art.
 1 Fahrnis und Forderungen, die zum Geschäftsvermögen gehören, werden zu dem für die Einkommenssteuer
 
 massgebenden Wert besteuert.
-2 ... 146
+2 ... 171
+
 3
 
-147 Hausrat und persönliche Gebrauchsgegenstände sind steuerfrei.
+172 Hausrat und persönliche Gebrauchsgegenstände sind steuerfrei.
 
 Art.
-1
 
 59
 
 4. Wertpapiere und Beteiligungen
 
-148 Als Steuerwert für regelmässig gehandelte Wertpapiere gilt der Kurswert an dem für die Vermögenssteuer
-
+173 Als Steuerwert für regelmässig gehandelte Wertpapiere gilt der Kurswert an dem für die Vermögenssteuer
 massgebenden Stichtag.
-149 Für nicht regelmässig gehandelte Aktien, Genossenschaftsanteile und andere Beteiligungsrechte ist der
-Verkehrswert nach dem inneren Wert zu ermitteln.
+1
+
 2
 
+174 Für nicht regelmässig gehandelte Aktien, Genossenschaftsanteile und andere Beteiligungsrechte ist der
+
+Verkehrswert nach dem inneren Wert zu ermitteln.
 3 Korporationsteilrechte sind steuerfrei.
 
 Art.
@@ -1735,116 +1866,106 @@ Solidar- und Bürgschaftsschulden, nur insoweit, als der Steuerpflichtige hiefü
 
 unentgeltlich und in Erfüllung familienrechtlicher Pflichten zugesichert worden ist.
 Art.
+1
 
 63
 
 IV. Steuerberechnung
 1. Steuerfreie Beträge
 
-1 Für die Steuerberechnung werden vom Reinvermögen abgezogen
+175 Für die Steuerberechnung werden vom Reinvermögen abgezogen
 
 a)
 
 für in ungetrennter Ehe lebende Ehegatten gesamthaft
 
-Fr. 40 000.–,
+Fr. 56 000.–,
 
 b)
 
 für jedes nicht selbständig besteuerte Kind
 
-Fr. 15 000, 150
+Fr. 21 000.–,
 
 c)
 
-für jeden andern Steuerpflichtigen
+für jeden anderen Steuerpflichtigen
 
-Fr. 30 000.–.
+Fr. 42 000.–.
 
 2 Für Steuerpflichtige, die Bezüger von Vollinvaliden- oder AHV-Renten sind, erhöht sich der steuerfreie Betrag um die
 
 Hälfte.
 3
 
-151 Die steuerfreien Beträge werden nach den Verhältnissen am Ende der Steuerperiode oder der Steuerpflicht
+176 Die steuerfreien Beträge werden nach den Verhältnissen am Ende der Steuerperiode oder der Steuerpflicht
 
 festgesetzt.
 4 Bei teilweiser Steuerpflicht werden die steuerfreien Beträge anteilmässig gewährt.
 
 Art.
+1
 
 64
 
 2. Steuersätze und Belastungsgrenze
 
-1 Die Vermögenssteuer beträgt
+177 Die Vermögenssteuer beträgt
 
-1
-
-‰
+1,0 %
 
 für die ersten
 
-Fr.
+Fr. 70 000.–,
 
-50 000.–,
-
-1,2 ‰
+1,2 %
 
 für die weiteren
 
-Fr.
+Fr. 42 000.–,
 
-30 000.–,
-
-1,5 ‰
+1,5 %
 
 für die weiteren
 
-Fr.
+Fr. 42 000.–,
 
-30 000.–,
-
-1,6 ‰
+1,6 %
 
 für die weiteren
 
-Fr.
+Fr. 56 000.–,
 
-40 000.–,
-
-1,7 ‰
+1,7 %
 
 für die weiteren
 
-Fr.
+Fr. 70 000.–,
 
-50 000.–,
-
-1,95 ‰
+1,95 %
 
 für die weiteren
 
-Fr. 100 000.–,
+Fr. 140 000.–,
 
-2,25 ‰
-
-für die weiteren
-
-Fr. 200 000.–,
-
-2,65 ‰
+2,25 %
 
 für die weiteren
 
-Fr. 500 000.–,
+Fr. 280 000.–,
 
-2,25 ‰
+2,65 %
+
+für die weiteren
+
+Fr. 700 000.–,
+
+2,25 %
 
 für das gesamte steuerbare Vermögen, wenn
 dieses
 
-Fr. 1 000 000.–
+Fr. 1 400 000.–
 
 übersteigt.
 2 Unbeschränkt Steuerpflichtige, deren Steuern auf dem Vermögen und dem Vermögensertrag 50 Prozent des Ertrages
@@ -1854,7 +1975,7 @@ verlangen. In jedem Falle ist jedoch eine Vermögenssteuer von 5 ‰ des steuerb
 Steuerausfall geht zu Lasten der beteiligten Gemeinwesen im Verhältnis ihres Bruttosteuerertrages.
 3
 
-152 Beteiligungen im Sinne von Artikel 39 Absatz 4 werden zum halben Satz des steuerbaren Gesamtvermögens
+178 Beteiligungen im Sinne von Artikel 39 Absatz 4 werden zum halben Satz des steuerbaren Gesamtvermögens
 
 besteuert.
 
@@ -1866,17 +1987,20 @@ Art.
 
 6.
 
-65 153
-
 ZEITLICHE BEMESSUNG
 
 Art.
+1
 
-66 154
+65 179
+
+66 180
 
 I. Steuerperiode
 
-1 Die Steuern für Einkommen und Vermögen werden für jede Steuerperiode festgesetzt und erhoben.
+181 Die Steuern für Einkommen und Vermögen werden für jede Steuerperiode festgesetzt und erhoben. Das gilt auch
+
+für die direkte Bundessteuer.
 2 Als Steuerperiode gilt das Kalenderjahr.
 3 Besteht die Steuerpflicht nur während eines Teils der Steuerperiode, wird die Steuer auf den in diesem Zeitraum
 
@@ -1889,7 +2013,7 @@ beschränkten Abzüge für regelmässig anfallende Kosten nur anteilmässig gew�
 Steuersatzes werden sie voll angerechnet.
 Art.
 
-67 155
+67 182
 
 II. Bemessung des Einkommens
 
@@ -1904,7 +2028,7 @@ aufgegeben wird. Bei Aufnahme der selbständigen Erwerbstätigkeit nach dem 30. 
 erstellt werden.
 Art.
 
-68 156
+68 183
 
 III. Bemessung des Vermögens
 
@@ -1917,15 +2041,14 @@ vorbehalten.
 Eigenkapital am Ende des in der Steuerperiode abgeschlossenen Geschäftsjahres.
 3
 
-157 Besteht die Steuerpflicht nur während eines Teils der Steuerperiode, wird die diesem Zeitraum entsprechende
+184 Besteht die Steuerpflicht nur während eines Teils der Steuerperiode, wird die diesem Zeitraum entsprechende
 
 Steuer erhoben. Artikel 70 Absatz 2 bleibt vorbehalten.
-
 4 Erbt der Steuerpflichtige während der Steuerperiode Vermögen, gilt Absatz 3 sinngemäss.
 
 Art.
 
-69 158
+69 185
 
 IV. Bemessung bei Ehepaaren
 
@@ -1938,7 +2061,7 @@ besteuert.
 der Steuerpflicht beider Ehegatten und als Beginn der Steuerpflicht des überlebenden Ehegatten.
 Art.
 
-70 159
+70 186
 
 V. Wechsel der Steuerpflicht
 
@@ -1956,18 +2079,28 @@ sinngemässer Anwendung der Grundsätze des Bundesrechts über das Verbot der in
 ausgeschieden.
 Art.
 
-71 160
+71 187
 
 VI. Ausführungsbestimmungen
 
 Die Regierung regelt die Einzelheiten der zeitlichen Bemessung.
+
+VERRECHNUNGSSTEUER 188
+
+7.
 Art.
 
-72 161
+72 189
 
+Rückerstattung
+
+1 Die Rückerstattung der Verrechnungssteuer erfolgt vollumfänglich in bar.
+2 Wo besondere Verhältnisse es rechtfertigen, ist die kantonale Steuerverwaltung zur Verrechnung mit den
+
+provisorischen oder definitiven Bundes-, Kantons-, Gemeinde- und Kirchensteuern berechtigt.
 Art.
 
-73 162
+73 190
 
 II.
 
@@ -1978,38 +2111,40 @@ Die Steuern der juristischen Personen
 STEUERPFLICHT
 
 Art.
+1
 
-74 163
+74 191
 
 I. Unbeschränkte Steuerpflicht
 
-164 Kapitalgesellschaften, Genossenschaften, Vereine, Stiftungen und die übrigen juristischen Personen 165 sind
-steuerpflichtig, wenn sich ihr Sitz oder ihre tatsächliche Verwaltung im Kanton befindet.
-1
+192 Kapitalgesellschaften, Genossenschaften, Vereine, Stiftungen und die übrigen juristischen Personen sind
 
-1bis 166 Verlegt eine juristische Person während einer Steuerperiode ihren Sitz oder die tatsächliche Verwaltung von
+steuerpflichtig, wenn sich ihr Sitz oder ihre tatsächliche Verwaltung im Kanton befindet.
+1bis 193 Verlegt eine juristische Person während einer Steuerperiode ihren Sitz oder die tatsächliche Verwaltung von
 
 einem Kanton in einen anderen Kanton, ist sie in den beteiligten Kantonen für die gesamte Steuerperiode steuerpflichtig.
 Veranlagungsbehörde im Sinne von Artikel 165 ist diejenige des Kantons des Sitzes oder der tatsächlichen Verwaltung
 am Ende der Steuerperiode.
 2
 
-167 Den übrigen juristischen Personen gleichgestellt sind die kollektiven Kapitalanlagen mit direktem Grundbesitz nach
+194 Den übrigen juristischen Personen gleichgestellt sind die kollektiven Kapitalanlagen mit direktem Grundbesitz nach
 
-Artikel 58 KAG 168 . Die Investmentgesellschaften mit festem Kapital nach Artikel 110 KAG werden wie
+Artikel 58 KAG 195 . Die Investmentgesellschaften mit festem Kapital nach Artikel 110 KAG werden wie
 Kapitalgesellschaften besteuert.
 3 Ausländische juristische Personen sowie die nach Artikel 11 Absatz 4 steuerpflichtigen ausländischen
 
 Handelsgesellschaften und Personengesamtheiten werden jenen inländischen juristischen Personen gleichgestellt,
 denen sie rechtlich oder tatsächlich am ähnlichsten sind.
-169 Eine Steuerpflicht auf Grund wirtschaftlicher Zugehörigkeit im Sinne von Artikel 75 Absatz 1 in einem anderen
+4
+
+196 Eine Steuerpflicht auf Grund wirtschaftlicher Zugehörigkeit im Sinne von Artikel 75 Absatz 1 in einem anderen
+
 Kanton als demjenigen des Sitzes oder der tatsächlichen Verwaltung besteht für die gesamte Steuerperiode, auch wenn
 sie während der Steuerperiode begründet, verändert oder aufgehoben wird.
-4
 
 5
 
-170 Der Gewinn und das Kapital werden zwischen den beteiligten Kantonen in sinngemässer Anwendung der
+197 Der Gewinn und das Kapital werden zwischen den beteiligten Kantonen in sinngemässer Anwendung der
 
 Grundsätze des Bundesrechts über das Verbot der interkantonalen Doppelbesteuerung ausgeschieden.
 Art.
@@ -2030,15 +2165,17 @@ im Kanton Betriebsstätten unterhalten,
 
 c)
 
-171 an Grundstücken im Kanton Eigentum, beschränkte dingliche Rechte oder diesen wirtschaftlich
+198 an Grundstücken im Kanton Eigentum, beschränkte dingliche Rechte oder diesen wirtschaftlich
 
-gleichkommende persönliche Nutzungsrechte haben 172 ,
-... 173
+gleichkommende persönliche Nutzungsrechte haben,
+199 alleine oder zusammen mit Dritten Beteiligungsrechte veräussern und dies wirtschaftlich der Veräusserung von
 
 d)
+
+Grundeigentum im Kanton gleichkommt.
 2
 
-174 Juristische Personen mit Sitz und tatsächlicher Verwaltung im Ausland sind ausserdem steuerpflichtig, wenn sie
+200 Juristische Personen mit Sitz und tatsächlicher Verwaltung im Ausland sind ausserdem steuerpflichtig, wenn sie
 
 a)
 
@@ -2048,6 +2185,11 @@ b)
 
 im Kanton gelegene Grundstücke vermitteln oder damit handeln.
 
+3
+
+201 Als Betriebsstätte gilt eine feste Geschäftseinrichtung, in der die Geschäftstätigkeit eines Unternehmens ganz oder
+
+teilweise ausgeübt wird.
 Art.
 
 76
@@ -2086,10 +2228,16 @@ a)
 die Teilhaber ausländischer Handelsgesellschaften oder anderer ausländischer Personengesamtheiten ohne
 juristische Persönlichkeit,
 
-b) 175
+b)
 
-die Fondsleitung eines Anlagefonds mit direktem Grundbesitz.
+202 die Fondsleitung eines Anlagefonds mit direktem Grundbesitz.
 
+c)
+
+203 Käufer und Verkäufer einer im Kanton gelegenen Liegenschaft bis zu drei Prozent der Kaufsumme für die vom
+
+Vermittler aus dieser Tätigkeit geschuldeten Steuern, wenn dieser in der Schweiz keinen steuerlichen Wohnsitz
+hat.
 4 Überträgt eine juristische Person Aktiven und Passiven auf eine andere juristische Person, sind die von ihr
 
 geschuldeten Steuern von der übernehmenden juristischen Person zu entrichten.
@@ -2119,7 +2267,7 @@ das Pfrund- und Kirchengut der beiden Landeskirchen und ihrer Kirchgemeinden,
 
 e)
 
-176 andere juristische Personen, die im kantonalen oder gesamtschweizerischen Interesse Kultuszwecke verfolgen,
+204 andere juristische Personen, die im kantonalen oder gesamtschweizerischen Interesse Kultuszwecke verfolgen,
 
 für den Gewinn und das Kapital, welche ausschliesslich, unwiderruflich und unmittelbar diesen Zwecken dienen,
 f)
@@ -2130,42 +2278,42 @@ und unwiderruflich diesen Zwecken dienen,
 
 g)
 
-177 inländische Sozialversicherungs- und Ausgleichskassen, insbesondere Arbeitslosen-, Krankenversicherungs-,
+205 inländische Sozialversicherungs- und Ausgleichskassen, insbesondere Arbeitslosen-, Krankenversicherungs-,
 
 Alters-, Invaliden- und Hinterlassenenversicherungskassen, soweit das Bundesrecht es vorsieht,
 h)
 
 Vorsorgeeinrichtungen von Unternehmungen mit Sitz oder Betriebsstätte in der Schweiz und von ihnen
 nahestehenden Unternehmungen, soweit ihre Einkünfte und Vermögenswerte dauernd und ausschliesslich der
-
 beruflichen Vorsorge dienen, ausgenommen Mehrwerte aus der Veräusserung von Liegenschaften.
-178 die ausländischen Staaten für ihre ausschliesslich dem unmittelbaren Gebrauch der diplomatischen und
 
 i)
 
+206 die ausländischen Staaten für ihre ausschliesslich dem unmittelbaren Gebrauch der diplomatischen und
+
 konsularischen Vertretungen bestimmten Liegenschaften, unter Vorbehalt des Gegenrechts.
-179 die kollektiven Kapitalanlagen mit direktem Grundbesitz, sofern deren Anleger ausschliesslich steuerbefreite
+207 die kollektiven Kapitalanlagen mit direktem Grundbesitz, sofern deren Anleger ausschliesslich steuerbefreite
 
 j)
 
 inländische Sozialversicherungs- und Ausgleichskassen nach Litera g oder steuerbefreite Einrichtungen der
 beruflichen Vorsorge nach Litera h sind.
-180 Die in Absatz 1 litera e-h und j genannten juristischen Personen unterliegen jedoch der Grundstückgewinnsteuer
-nach Artikel 41 ff., soweit das Bundesrecht dies zulässt.
 2
 
+208 Die in Absatz 1 litera e-h und j genannten juristischen Personen unterliegen jedoch der Grundstückgewinnsteuer
+
+nach Artikel 41 ff., soweit das Bundesrecht dies zulässt.
+
 2.
-
-GEWINNSTEUER
-
 Art.
 
+GEWINNSTEUER
 79
 
 I. Steuerobjekt
 1. Berechnung des Reingewinnes im allgemeinen
 
-1 Gegenstand der Gewinnsteuer 181 ist der Reingewinn. Dieser setzt sich zusammen
+1 Gegenstand der Gewinnsteuer ist der Reingewinn. Dieser setzt sich zusammen
 
 a)
 
@@ -2175,6 +2323,9 @@ b)
 
 aus allen vor Berechnung des Saldos der Erfolgsrechnung ausgeschiedenen Teilen des Geschäftsergebnisses, die
 nicht zur Deckung von geschäftsmässig begründetem Aufwand verwendet wurden, wie insbesondere
+
+c)
+
 –
 
 Kosten für die Anschaffung, Herstellung oder Wertvermehrung von Gegenständen des Anlagevermögens,
@@ -2208,25 +2359,23 @@ Gewinnvorwegnahmen,
 
 geschäftsmässig nicht begründete Zuwendungen an Dritte,
 
-182 aus den der Erfolgsrechnung nicht gutgeschriebenen Erträgen, mit Einschluss der Kapital-, Liquidations- und
-
-c)
+209 aus den der Erfolgsrechnung nicht gutgeschriebenen Erträgen, mit Einschluss der Kapital-, Liquidations- und
 
 Aufwertungsgewinne; der Liquidation ist hinsichtlich der stillen Reserven die Verlegung des Sitzes, der
 Verwaltung eines geschäftlichen Betriebes oder einer Betriebsstätte ins Ausland gleichgestellt,
-... 183
-
 d)
 
+.... 210
+
 2 Leistungen an Gesellschafter oder nahestehende Personen sind zum wirklichen Wert zu bewerten.
-3
 
-184 Leistungen, welche gemischtwirtschaftliche, im öffentlichen Interesse tätige Unternehmen überwiegend an
-
+211 Leistungen, welche gemischtwirtschaftliche, im öffentlichen Interesse tätige Unternehmen überwiegend an
 nahestehende Personen erbringen, sind zum jeweiligen Marktpreis, zu den jeweiligen Gestehungskosten zuzüglich
 eines angemessenen Aufschlages oder zum jeweiligen Endverkaufspreis abzüglich einer angemessenen Gewinnmarge
+3
+
 zu bewerten; das Ergebnis eines jeden Unternehmens ist entsprechend zu berichtigen. Die Regierung kann die
-entsprechenden Ausführungsbestimmungen erlassen. 185
+entsprechenden Ausführungsbestimmungen erlassen. 212
 Art.
 
 80
@@ -2237,7 +2386,7 @@ Zum steuerbaren Gewinn der Kapitalgesellschaften und Genossenschaften gehören a
 des Fremdkapitals, der zum Eigenkapital zu rechnen ist.
 Art.
 
-81 186
+81 213
 
 3. Geschäftsmässig begründeter Aufwand
 
@@ -2246,7 +2395,7 @@ Art.
 a)
 
 die Steuern des Bundes, der Kantone, der Gemeinden und der Kreise, ausgenommen die Strafsteuern und die
-Steuerbussen 187
+Steuerbussen
 
 b)
 
@@ -2260,7 +2409,7 @@ Verlustrisiken, die im Geschäftsjahr bestehen,
 d)
 
 die Rücklagen für künftige Forschungs- und Entwicklungskosten im Rahmen der regierungsrätlichen
-Ausführungsbestimmungen,
+Ausführungsbestimmungen, 214
 
 e)
 
@@ -2268,29 +2417,28 @@ Verluste auf Geschäftsvermögen, soweit sie verbucht worden sind,
 
 f)
 
-188 die im Rahmen des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+215 die im Rahmen des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
-(BVG) 189 periodischen und einmaligen Beiträge an Vorsorgeeinrichtungen zugunsten des eigenen Personals,
+(BVG) 216 periodischen und einmaligen Beiträge an Vorsorgeeinrichtungen zugunsten des eigenen Personals,
 sofern jede zweckwidrige Verwendung ausgeschlossen ist,
+217 die freiwilligen Leistungen von Geld und übrigen Vermögenswerten an juristische Personen mit Sitz in der
+
 g)
 
-freiwillige Zuwendungen an juristische Personen mit Sitz in der Schweiz, die im Hinblick auf öffentliche oder
-ausschliesslich gemeinnützige Zwecke von der Steuerpflicht befreit sind (Art. 78 lit. a-d und lit. f), bis zu 10
-Prozent des steuerbaren Reingewinns, 190
-
+Schweiz, die im Hinblick auf öffentliche oder ausschliesslich gemeinnützige Zwecke von der Steuerpflicht befreit
+sind (Art. 78 lit. a-d und lit. f), bis zu 20 Prozent des steuerbaren Reingewinns,
 h)
-
-Rabatte, Skonti, Umsatzbonifikationen und Rückvergütungen auf dem Entgelt für Lieferungen und Leistungen
-sowie die zur Verteilung an die Versicherten bestimmten Überschüsse von Versicherungsgesellschaften.
 
 2
 
-191 Wertberichtigungen sowie Abschreibungen auf den Gestehungskosten von Beteiligungen von mindestens 20
+Rabatte, Skonti, Umsatzbonifikationen und Rückvergütungen auf dem Entgelt für Lieferungen und Leistungen
+sowie die zur Verteilung an die Versicherten bestimmten Überschüsse von Versicherungsgesellschaften.
+218 Wertberichtigungen sowie Abschreibungen auf den Gestehungskosten von Beteiligungen von mindestens 20
 
 Prozent werden dem steuerbaren Gewinn zugerechnet, soweit sie nicht mehr begründet sind.
 3
 
-192 Nicht zum geschäftsmässig begründeten Aufwand gehören Zahlungen von Bestechungsgeldern im Sinne des
+219 Nicht zum geschäftsmässig begründeten Aufwand gehören Zahlungen von Bestechungsgeldern im Sinne des
 
 schweizerischen Strafrechts an schweizerische oder fremde Amtsträger.
 Art.
@@ -2310,7 +2458,7 @@ Kapitalzuwachs aus Erbschaft, Vermächtnis und Schenkung.
 
 Art.
 
-83 193
+83 220
 
 5. Umstrukturierungen
 
@@ -2353,7 +2501,6 @@ Genossenschaft zusammengefasst sind, können direkt oder indirekt gehaltene Bete
 am Grund- oder Stammkapital einer anderen Kapitalgesellschaft oder Genossenschaft, Betriebe oder Teilbetriebe sowie
 Gegenstände des betrieblichen Anlagevermögens zu den bisher für die Gewinnsteuer massgeblichen Werten
 übertragen werden. Vorbehalten bleibt die Übertragung auf eine Tochtergesellschaft nach Absatz 1 litera d.
-
 4 Werden im Fall einer Übertragung nach Absatz 3 während der nachfolgenden fünf Jahre die übertragenen
 
 Vermögenswerte veräussert oder wird während dieser Zeit die einheitliche Leitung aufgegeben, so werden die
@@ -2381,43 +2528,44 @@ Art.
 können die stillen Reserven auf das Ersatzobjekt übertragen werden.
 2
 
-194 Ausgeschlossen ist die Übertragung von stillen Reserven ausserhalb der Schweiz.
+221 Ausgeschlossen ist die Übertragung von stillen Reserven ausserhalb der Schweiz.
 
 3 Wird der Ersatz nicht im gleichen Geschäftsjahr beschafft, kann im Umfange der stillen Reserven eine Rückstellung
 
-gebildet werden. Diese ist in der Regel innert zwei Jahren zur Abschreibung auf dem Ersatzobjekt zu verwenden oder
-zugunsten der Erfolgsrechnung aufzulösen.
-195 Als betriebsnotwendig gilt nur Anlagevermögen, das dem Betrieb unmittelbar dient; ausgeschlossen sind
-insbesondere Vermögensteile, die dem Unternehmen nur als Vermögensanlage oder nur durch ihren Ertrag dienen.
+gebildet werden. Diese ist in der Regel innert zwei Jahren 222 zur Abschreibung auf dem Ersatzobjekt zu verwenden
+oder zugunsten der Erfolgsrechnung aufzulösen.
 4
 
-5
+223 Als betriebsnotwendig gilt nur Anlagevermögen, das dem Betrieb unmittelbar dient; ausgeschlossen sind
 
-196 Beim Ersatz von Beteiligungen können die stillen Reserven auf eine neue Beteiligung übertragen werden, sofern
-
+insbesondere Vermögensteile, die dem Unternehmen nur als Vermögensanlage oder nur durch ihren Ertrag dienen.
+224 Beim Ersatz von Beteiligungen können die stillen Reserven auf eine neue Beteiligung übertragen werden, sofern
 die veräusserte Beteiligung mindestens 20 Prozent des Grund- oder Stammkapitals der anderen Gesellschaft ausmacht
 und als solche während mindestens eines Jahres im Besitze der Kapitalgesellschaft oder Genossenschaft war.
+5
+
 Art.
 
 85
 
-7. 197 Sondervorschriften für Vereine, Stiftungen und kollektive Kapitalanlagen
+7. 225 Sondervorschriften für Vereine, Stiftungen und kollektive Kapitalanlagen
 
 1 Die statutarischen Mitgliederbeiträge an die Vereine und die Einlagen in das Vermögen der Stiftungen werden nicht
 
 zum steuerbaren Gewinn gerechnet.
 2
 
-198 Von den steuerbaren Erträgen der Vereine können die zur Erzielung dieser Erträge erforderlichen Aufwendungen
+226 Von den steuerbaren Erträgen der Vereine können die zur Erzielung dieser Erträge erforderlichen Aufwendungen
 
-in vollem Umfang abgezogen werden, andere Aufwendungen nur insoweit, als sie die Mitgliederbeiträge übersteigen.
-199 Die kollektiven Kapitalanlagen mit direktem Grundbesitz unterliegen der Gewinnsteuer für den Ertrag aus direktem
-Grundbesitz.
+in vollem Umfang abgezogen werden, andere Aufwendungen nur insoweit, als sie die Mitglieder-beiträge übersteigen.
 3
 
+227 Die kollektiven Kapitalanlagen mit direktem Grundbesitz unterliegen der Gewinnsteuer für den Ertrag aus direktem
+
+Grundbesitz.
 Art.
 
-86 200
+86 228
 
 8. Verlustverrechnung
 
@@ -2428,9 +2576,10 @@ Geschäftsperioden abgezogen werden, soweit sie den steuerbaren Reingewinn der V
 
 Artikel 82 litera a sind, können auch Verluste verrechnet werden, die in früheren Geschäftsperioden entstanden sind und
 noch nicht mit Gewinnen verrechnet werden konnten.
+
 3
 
-201 Die Absätze 1 und 2 gelten auch bei Verlegung des Sitzes oder der tatsächlichen Verwaltung innerhalb der
+229 Die Absätze 1 und 2 gelten auch bei Verlegung des Sitzes oder der tatsächlichen Verwaltung innerhalb der
 
 Schweiz.
 Art.
@@ -2441,100 +2590,54 @@ Art.
 II. Steuerberechnung
 1. Im allgemeinen
 
-202 Die Gewinnsteuer beträgt
+230 Die Gewinnsteuer beträgt
 
-3,50 %
+3,5 %
 
 für die ersten
 
-Fr. 10 000.–,
+Fr. 14 000.–,
 
-6,00 %
-
-für die weiteren
-
-Fr. 10 000.–,
-
-7,50 %
+6,0 %
 
 für die weiteren
 
-Fr. 50 000.–,
+Fr. 14 000.–,
 
-9,00 %
-
-für die weiteren
-
-Fr. 100 000.–,
-
-10,50 %
+7,5 %
 
 für die weiteren
 
-Fr. 100 000.–,
+Fr. 70 000.–,
 
-12,50 %
-
-für die weiteren
-
-Fr. 100 000.–,
-
-13,50 %
+9,0 %
 
 für die weiteren
 
-Fr. 100 000.–,
+Fr. 14 000.–,
 
-15,00 %
-
-für die weiteren
-
-Fr. 100 000.–,
-
-16,50 %
-
-für die weiteren
-
-Fr. 100 000.–,
-
-17,00 %
-
-für die weiteren
-
-Fr. 100 000.–,
-
-17,50 %
-
-für die weiteren
-
-Fr. 100 000.–,
-
-18,00 %
-
-für die weiteren
-
-Fr. 110 000.–,
-
-20,00 %
-
-für die weiteren
-
-Fr. 220 000.–,
-
-15,00 %
+7,0 %
 
 für den gesamten steuerbaren Gewinn, wenn
 dieser
 
-Fr. 1 200 000.–
+Fr. 112 000.–
 
 übersteigt.
-2 Vereine, Stiftungen und die übrigen juristischen Personen 203 bezahlen keine Gewinnsteuer, wenn der steuerbare
+2
 
-Reingewinn weniger als 20 000 Franken beträgt.
+231 Vereine, Stiftungen und die übrigen juristischen Personen bezahlen keine Gewinnsteuer, wenn der steuerbare
+
+Reingewinn weniger als 28 000 Franken beträgt.
+232 Juristische Personen mit den Merkmalen einer Domizilgesellschaft im Sinne von Artikel 89a oder einer gemischten
+Gesellschaft im Sinne von Artikel 89b mit überwiegenden Passiveinkünften aus in- oder ausländischen
+Konzerngesellschaften entrichten eine Steuer von 15 Prozent auf den Gewinnen aus Passiveinkünften. Die übrigen
+Gewinne unterliegen der ordentlichen Gewinnsteuer nach Artikel 89a. Vorbehalten bleiben Artikel 88 und 88a. 233
+3
+
 Art.
 
-88 204 2. Gesellschaften mit Beteiligungen
+88 234 2. Gesellschaften mit Beteiligungen
 a. Grundsatz
 
 1 Für Kapitalgesellschaften und Genossenschaften, welche mit mindestens 20 Prozent am Grund- oder Stammkapital
@@ -2544,7 +2647,7 @@ Verkehrswert von mindestens zwei Millionen Franken aufweist, ermässigt sich die
 Nettoertrages aus diesen Beteiligungen zu ihrem gesamten Reingewinn.
 2
 
-205 Der Nettoertrag entspricht dem Ertrag dieser Beteiligungen abzüglich des darauf entfallenden
+235 Der Nettoertrag entspricht dem Ertrag dieser Beteiligungen abzüglich des darauf entfallenden
 
 Finanzierungsaufwandes und eines Beitrages von 5 Prozent zur Deckung des Verwaltungsaufwandes; der Nachweis des
 effektiven Verwaltungsaufwandes bleibt vorbehalten. Als Finanzierungsaufwand gelten Schuldzinsen sowie weiterer
@@ -2553,7 +2656,7 @@ Aufwand, der wirtschaftlich den Schuldzinsen gleichzustellen ist.
 
 a)
 
-... 206
+... 236
 
 b)
 
@@ -2562,11 +2665,11 @@ darstellen,
 
 c)
 
-207 Aufwertungsgewinne,
+237 Aufwertungsgewinne,
 
 d)
 
-... 208
+... 238
 
 4 Der Ertrag aus einer Beteiligung wird bei der Berechnung der Ermässigung insoweit nicht berücksichtigt, als auf der
 
@@ -2574,7 +2677,7 @@ gleichen Beteiligung zu Lasten des steuerbaren Reingewinnes eine Abschreibung vo
 Gewinnausschüttung im Zusammenhang steht.
 Art.
 
-88a 209
+88a 239
 
 b. Kapitalgewinne auf Beteiligungen
 
@@ -2603,13 +2706,13 @@ Art.
 
 3. Holdinggesellschaften
 
-210 Juristische Personen, deren Zweck zur Hauptsache in der dauernden Verwaltung von Beteiligungen besteht und
+240 Juristische Personen, deren Zweck zur Hauptsache in der dauernden Verwaltung von Beteiligungen besteht und
 
 die in der Schweiz keine Geschäftstätigkeit ausüben, entrichten keine Gewinnsteuer, sofern die Beteiligungen oder die
 Erträge aus ihnen längerfristig mindestens zwei Drittel der gesamten Aktiven oder Erträge ausmachen.
 2
 
-211 Die Gewinnsteuer in eigener Progression 212 wird jedoch erhoben:
+241 Die Gewinnsteuer in eigener Progression wird jedoch erhoben:
 
 a)
 
@@ -2621,11 +2724,11 @@ b)
 auf den Erträgen, für die eine Entlastung von ausländischen Quellensteuern beansprucht wird und für die ein
 Staatsvertrag die ordentliche Besteuerung in der Schweiz voraussetzt.
 
-3 ... 213
+3 ... 242
 
 Art.
 
-89a 214
+89a 243
 
 4. Domizilgesellschaften
 
@@ -2633,7 +2736,7 @@ Art.
 
 keine Gewinnsteuern für Erträge aus Beteiligungen im Sinne von Artikel 88 sowie auf Kapital- und Aufwertungsgewinnen
 auf solchen Beteiligungen.
-2 Sie entrichten jedoch die Gewinnsteuer in eigener Progression 215 :
+2 Sie entrichten jedoch die Gewinnsteuer in eigener Progression:
 
 a)
 
@@ -2654,7 +2757,7 @@ von diesen vorweg abgezogen. Verluste aus Beteiligungen gemäss Absatz 1 können
 Beteiligungen verrechnet werden.
 Art.
 
-89b 216
+89b 244
 
 5. Gemischte Gesellschaften
 
@@ -2687,12 +2790,11 @@ Bestimmungen für die natürlichen Personen berechnet wird.
 3 Das steuerbare Eigenkapital von Kapitalgesellschaften und Genossenschaften wird um jenen Teil des Fremdkapitals
 
 erhöht, dem wirtschaftlich die Bedeutung von Eigenkapital zukommt.
-Art.
 
-91
-
-II. Steuerberechnung
+91 245 II. Steuerberechnung
 1. im allgemeinen
+
+Art.
 
 1 Die Kapitalsteuer der Kapitalgesellschaften und Genossenschaften beträgt
 
@@ -2702,9 +2804,9 @@ für die ersten
 
 2,5 ‰
 
-für den Restbetrag.
+für den Restbetrag
 
-Fr. 4 000 000.–,
+Fr. 5 600 000.–,
 
 2 Die Kapitalsteuer der Vereine, Stiftungen und übrigen juristischen Personen beträgt
 
@@ -2712,37 +2814,37 @@ Fr. 4 000 000.–,
 
 für die ersten
 
-Fr. 2 000 000.–,
+Fr. 2 800 000.–,
 
 2,5 ‰
 
 für die weiteren
 
-Fr. 8 000 000.–,
+Fr. 11 200 000.–,
 
 3,7 ‰
 
 für die weiteren
 
-Fr. 12 000 000.–,
+Fr. 16 800 000.–,
 
 4,5 ‰
 
 für die weiteren
 
-Fr. 18 000 000.–,
+Fr. 25 200 000.–,
 
 5,0 ‰
 
 für die weiteren
 
-Fr. 30 000 000.–,
+Fr. 42 000 000.–,
 
 5,7 ‰
 
 für den Restbetrag.
 
-3 Vom Reinvermögen der Vereine, Stiftungen und übrigen juristischen Personen werden 30 000 Franken abgezogen.
+3 Vom Reinvermögen der Vereine, Stiftungen und übrigen juristischen Personen werden 42 000 Franken abgezogen.
 
 Art.
 1
@@ -2751,15 +2853,16 @@ Art.
 
 2. Domizil- und Holdinggesellschaften
 
-217 Das steuerbare Eigenkapital besteht bei Holding- und Domizilgesellschaften aus dem einbezahlten Grund- oder
+246 Das steuerbare Eigenkapital besteht bei Holding- und Domizilgesellschaften sowie bei den nach Artikel 87 Absatz 3
 
-Stammkapital, den offenen Reserven und jenem Teil der stillen Reserven, der im Falle der Gewinnbesteuerung aus
-versteuertem Gewinn gebildet worden wäre. Die Kapitalsteuer beträgt 0.05 Promille, mindestens jedoch 300 Franken.
+besteuerten juristischen Personen aus dem einbezahlten Grund- oder Stammkapital, den offenen Reserven und jenem
+Teil der stillen Reserven, der im Falle der Gewinnbesteuerung aus versteuertem Gewinn gebildet worden wäre. Die
+Kapitalsteuer beträgt 0.05 Promille, mindestens jedoch 300 Franken.
 2
 
-218 Kultus- und Zuschlagssteuern werden nicht erhoben.
+247 Kultus- und Zuschlagssteuern werden nicht erhoben.
 
-3 ... 219
+3 ... 248
 
 4.
 
@@ -2767,15 +2870,15 @@ MINIMALSTEUER
 
 Art.
 
-93 220
+93 249
 
 Art.
 
-94 221
+94 250
 
 Art.
 
-95 222
+95 251
 
 5.
 
@@ -2788,15 +2891,15 @@ Art.
 
 I. Steuerperiode
 
-223 Die Steuern von Gewinn und Kapital werden für jede Steuerperiode festgesetzt und erhoben.
+252 Die Steuern von Gewinn und Kapital werden für jede Steuerperiode festgesetzt und erhoben.
 
 2 Als Steuerperiode gilt das Geschäftsjahr.
-
-224 In jedem Kalenderjahr, ausgenommen im Gründungsjahr, ist ein Geschäftsabschluss mit Bilanz und
-Erfolgsrechnung zu erstellen. Ausserdem ist ein Geschäftsabschluss erforderlich bei Verlegung des Sitzes, der
-Verwaltung, eines geschäftlichen Betriebes oder einer Betriebsstätte ins Ausland sowie bei Abschluss der Liquidation.
 3
 
+253 In jedem Kalenderjahr, ausgenommen im Gründungsjahr, ist ein Geschäftsabschluss mit Bilanz und
+
+Erfolgsrechnung zu erstellen. Ausserdem ist ein Geschäftsabschluss erforderlich bei Verlegung des Sitzes, der
+Verwaltung, eines geschäftlichen Betriebes oder einer Betriebsstätte ins Ausland sowie bei Abschluss der Liquidation.
 Art.
 
 97
@@ -2806,7 +2909,7 @@ II. Bemessung von Reingewinn und Kapital
 1 Die Gewinnsteuer wird nach dem in der Steuerperiode erzielten Reingewinn bemessen.
 2
 
-225 Die Kapitalsteuer wird nach dem Stand am Ende des Geschäftsjahres bemessen.
+254 Die Kapitalsteuer wird nach dem Stand am Ende des Geschäftsjahres bemessen.
 
 3 Umfasst ein Geschäftsjahr mehr oder weniger als 12 Monate, wird
 
@@ -2814,201 +2917,80 @@ a)
 
 der Steuersatz für die Gewinnsteuer nach dem auf 12 Monate berechneten Reingewinn bestimmt,
 
+255 die Kapitalsteuer für die tatsächliche Dauer der Steuerperiode berechnet.
+
 b)
 
-226 die Kapitalsteuer für die tatsächliche Dauer der Steuerperiode berechnet.
-
+256 Wird eine juristische Person aufgelöst oder verlegt sie ihren Sitz, die Verwaltung, einen geschäftlichen Betrieb oder
+eine Betriebsstätte ins Ausland, werden die aus nicht versteuertem Gewinn gebildeten stillen Reserven zusammen mit
+dem Reingewinn des letzten Geschäftsjahres besteuert.
 4
 
-227 Wird eine juristische Person aufgelöst oder verlegt sie ihren Sitz, die Verwaltung, einen geschäftlichen Betrieb oder
-
-eine Betriebsstätte ins Ausland, werden die aus nicht versteuertem Gewinn gebildeten stillen Reserven zusammen mit
-
-dem Reingewinn des letzten Geschäftsjahres besteuert.
 5 Ändern sich die für die interkantonale oder internationale Steuerausscheidung massgebenden Verhältnisse, ist auf den
 
 Zeitpunkt der Änderung eine Zwischenveranlagung durchzuführen.
-III. Sonderabgabe auf dem Kapital und Vermögen 228
-Art.
+III.
 
-97a
-
-I. Steuerpflicht
-
-Der Sonderabgabe unterliegen
-229 die nach diesem Gesetz steuerpflichtigen natürlichen Personen, Vereine, Stiftungen, übrigen juristischen
-
-a)
-
-Personen und Anlagefonds .
-b)
-
-die nach diesem Gesetz steuerpflichtigen Kapitalgesellschaften und Genossenschaften ohne die Domizil- und die
-Holdinggesellschaften.
+... 257
 
 Art.
 
-97b
-
-II. Steuerobjekt
-
-1 Die Sonderabgabe wird erhoben
-
-a)
-
-von den nach Artikel 97a lit. a steuerpflichtigen Personen auf dem steuerbaren Vermögen gemäss Artikel 54 ff.,
-
-b)
-
-von den nach Artikel 97a lit. b steuerpflichtigen Personen auf dem steuerbaren Kapital gemäss Artikel 90.
+97a 258
 
 Art.
 
-97c
-
-III. Steuersätze
-
-1 Die Sonderabgabe auf dem Vermögen und auf dem Kapital beträgt:
-
-0,1 ‰ bei
-
-Fr. 1 500 000.– bis
-
-Fr. 1 999 999.–,
-
-0,2 ‰ bei
-
-Fr. 2 000 000.– bis
-
-Fr. 2 499 999.–,
-
-0,3 ‰ bei
-
-Fr. 2 500 000.– bis
-
-Fr. 2 999 999.–,
-
-0,4 ‰ bei
-
-Fr. 3 000 000.– bis
-
-Fr. 3 999 999.–,
-
-0,5 ‰ bei
-
-Fr. 4 000 000.– bis
-
-Fr. 4 999 999.–,
-
-0,6 ‰ bei
-
-Fr. 5 000 000.– bis
-
-Fr. 5 999 999.–,
-
-0,7 ‰ bei
-
-Fr. 6 000 000.– bis
-
-Fr. 7 999 999.–,
-
-0,8 ‰ bei
-
-Fr. 8 000 000.– bis
-
-Fr. 9 999 999.–,
-
-0,9 ‰ bei
-
-Fr. 10 000 000.– bis
-
-Fr. 14 999 999.–,
-
-1,0 ‰ bei
-
-Fr. 15 000 000.– bis
-
-Fr. 19 999 999.–,
-
-1,1 ‰ bei
-
-Fr. 20 000 000.– bis
-
-Fr. 24 999 999.–,
-
-1,2 ‰ bei
-
-Fr. 25 000 000.– bis
-
-Fr. 29 999 999.–,
-
-1,3 ‰ bei
-
-Fr. 30 000 000.– bis
-
-Fr. 34 999 999.–,
-
-1,4 ‰ bei
-
-Fr. 35 000 000.– bis
-
-Fr. 39 999 999.–,
-
-1,5 ‰ bei
-
-Fr. 40 000 000.– bis
-
-Fr. 44 999 999.–,
-
-1,6 ‰ bei
-
-Fr. 45 000 000.– bis
-
-Fr. 49 999 999.–,
-
-1,7 ‰ bei
-
-Fr. 50 000 000.– bis
-
-Fr. 54 999 999.–,
-
-1,8 ‰ bei
-
-Fr. 55 000 000.– bis
-
-Fr. 59 999 999.–,
-
-1,9 ‰ bei
-
-Fr. 60 000 000.– bis
-
-Fr. 64 999 999.–,
-
-2,0 ‰ bei über
-
-65 000 000.– Franken
-
-2
-
-230 Beteiligungen im Sinne von Artikel 39 Absatz 4 werden zum halben Satz des steuerbaren Gesamtvermögens
-
-besteuert.
+97b 259
 
 Art.
 
-97d
+97c 260
 
-IV. Veranlagung und Erhebung
+Art.
 
-1 Die Bestimmungen über die Vermögenssteuer bzw. über die Kapitalsteuer finden sinngemäss Anwendung auf die
+97d 261
 
-Sonderabgabe.
-2 Die Sonderabgabe wird gleichzeitig mit der Vermögens- bzw. Kapitalsteuer veranlagt und bezogen.
+III.
+Art.
 
+Kultussteuer 262
+97e 263
+
+I. Grundsatz
+
+Der Kanton erhebt für die Landeskirchen die Kultussteuer auf der Gewinn- und Kapitalsteuer.
+Art.
+
+97f 264
+
+II. Steuerpflicht
+
+1 Steuerpflichtig sind die nach Artikel 74, 75, 78 und 187c Steuerpflichtigen.
+2 Von der Steuerpflicht ausgenommen sind die Steuerpflichtigen mit konfessionellen Zwecken, die keine Erwerbszwecke
+
+verfolgen.
+Art.
+
+97g 265
+
+III. Objekt und Erhebung
+
+1 Die Kultussteuer wird in Prozenten der einfachen Kantonssteuer erhoben.
+2 Veranlagung und Bezug erfolgen zusammen mit der Kantonssteuer durch die Kantonale Steuerverwaltung.
+3 Der Kanton erhebt für Veranlagung, Bezug und Abrechnung der Kultussteuer eine Gebühr von zwei Prozent der
+
+bezogenen Kultussteuer.
+Art.
+
+97h 266
+
+IV. Zuteilung der Mittel
+
+Die vereinnahmten Kultussteuern werden den beiden Landeskirchen im Verhältnis der Kirchenzugehörigen gemäss der
+letzten eidgenössischen Volkszählung zugeteilt.
 IV.
 Art.
 
-Quellensteuer 231
+Quellensteuer
 98
 
 I. Steuerpflichtige Personen
@@ -3017,12 +2999,13 @@ a. Ohne Niederlassungsbewilligung oder mit Wohnsitz im Ausland
 
 1 Der Besteuerung an der Quelle unterliegen
 
-232 ausländische Arbeitnehmer ohne fremdenpolizeiliche Niederlassungsbewilligung, die im Kanton
-
 a)
 
+267 ausländische Arbeitnehmer ohne fremdenpolizeiliche Niederlassungsbewilligung, die im Kanton
+
 steuerrechtlichen Wohnsitz oder Aufenthalt haben, für ihre Einkünfte aus unselbständiger Erwerbstätigkeit sowie
-für jedes Ersatzeinkommen,
+für jedes Ersatzeinkommen. Davon ausgenommen sind Einkünfte, die der Besteuerung nach Artikel 39a
+unterliegen,
 b)
 
 im Ausland wohnhafte Arbeitnehmer, die im Kanton für kurze Dauer oder als Grenzgänger oder
@@ -3037,37 +3020,37 @@ beziehen.
 
 2
 
-233 Ehegatten, die in rechtlich oder tatsächlich ungetrennter Ehe leben, werden im ordentlichen Verfahren veranlagt,
+268 Ehegatten, die in rechtlich oder tatsächlich ungetrennter Ehe leben, werden im ordentlichen Verfahren veranlagt,
 
 wenn einer der Ehegatten das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt.
 Art.
+1
 
 99
 
 b. Steuerberechnung
 
-234 Die Steuer wird von den Bruttoeinkünften nach Massgabe der für die Einkommenssteuer natürlicher Personen
-geltenden Steuersätze berechnet.
-1
+269 Die Steuer wird von den Bruttoeinkünften nach Massgabe der für die Einkommenssteuer natürlicher Personen
 
+geltenden Steuersätze berechnet.
 2 Naturalleistungen und Trinkgelder werden nach den für die eidgenössische Alters- und Hinterlassenenversicherung
 
 geltenden Ansätzen bewertet.
-235 Bei der Festsetzung der Steuertarife werden Pauschalen für Berufsunkosten (Artikel 31), Versicherungsprämien
-(Artikel 36 Litera d, e, f und h) sowie Abzüge für Familienlasten (Artikel 38 Litera d und f) berücksichtigt.
 3
 
+270 Bei der Festsetzung der Steuertarife werden Pauschalen für Berufsunkosten (Artikel 31), Versicherungsprämien
+
+(Artikel 36 Litera d, e, f und h) sowie Abzüge für Familienlasten (Artikel 38 Litera d und f) berücksichtigt.
 4
 
-236 Die Steuer für in ungetrennter Ehe lebende Ehegatten, die beide erwerbstätig sind, berechnet sich nach einem
+271 Die Steuer für in ungetrennter Ehe lebende Ehegatten, die beide erwerbstätig sind, berechnet sich nach einem
 
 Doppelverdienertarif, der die Pauschalen und Abzüge gemäss Absatz 3 sowie den Abzug bei Erwerbstätigkeit beider
 Ehepartner (Artikel 10 Absatz 2, 38 Litera b und c) berücksichtigt.
+272 Die Steuer für Steuerpflichtige im Sinne von Artikel 10 Absatz 3 berechnet sich nach einem Konkubinatstarif, der
+die Pauschalen und Abzüge gemäss Absatz 3 sowie den Abzug nach Artikel 10 Absatz 3 sinngemäss berücksichtigt.
 5
 
-237 Die Steuer für Steuerpflichtige im Sinne von Artikel 10 Absatz 3 berechnet sich nach einem Konkubinatstarif, der
-
-die Pauschalen und Abzüge gemäss Absatz 3 sowie den Abzug nach Artikel 10 Absatz 3 sinngemäss berücksichtigt.
 Art.
 1
 
@@ -3075,23 +3058,23 @@ Art.
 
 2. Künstler und Sportler
 
-238 Im Ausland wohnhafte berufsmässige Künstler, wie Musiker, Schauspieler und Artisten, sowie Sportler und
+273 Im Ausland wohnhafte berufsmässige Künstler, wie Musiker, Schauspieler und Artisten, sowie Sportler und
 
 Referenten werden für ihre Einkünfte aus der im Kanton ausgeübten persönlichen Tätigkeit und für weitere damit
 verbundene Entschädigungen an der Quelle besteuert.
 2
 
-239 Der Abzug an der Quelle erfolgt auch dann, wenn die Entschädigung nicht dem darbietenden Künstler, Sportler
+274 Der Abzug an der Quelle erfolgt auch dann, wenn die Entschädigung nicht dem darbietenden Künstler, Sportler
 
 oder Referenten, sondern einem Dritten zukommt.
 3 Der mit der Organisation der Darbietung im Kanton beauftragte Veranstalter ist für die Steuer solidarisch haftbar.
 4
 
-240 Die Steuern für Kanton und Gemeinde betragen je 6 Prozent der steuerbaren Einkünfte.
+275 Die Steuern für Kanton und Gemeinde betragen je 6 Prozent der steuerbaren Einkünfte.
 
 5
 
-241 Als steuerbare Einkünfte gelten die Bruttoeinkünfte, einschliesslich aller Zulagen und Nebenbezüge, nach Abzug
+276 Als steuerbare Einkünfte gelten die Bruttoeinkünfte, einschliesslich aller Zulagen und Nebenbezüge, nach Abzug
 
 der Gewinnungskosten.
 Art.
@@ -3103,7 +3086,6 @@ Art.
 1 Im Ausland wohnhafte Mitglieder der Verwaltung oder Geschäftsführung juristischer Personen mit Sitz oder
 
 tatsächlicher Verwaltung im Kanton werden für die ihnen ausgerichteten Tantiemen, Sitzungsgelder, festen
-
 Entschädigungen und ähnlichen Vergütungen an der Quelle besteuert.
 2 Im Ausland wohnhafte Mitglieder der Verwaltung oder Geschäftsführung ausländischer Unternehmungen, die im
 
@@ -3111,11 +3093,11 @@ Kanton Betriebsstätten oder geschäftliche Betriebe unterhalten, werden für di
 Tantiemen, Sitzungsgelder, festen Entschädigungen und ähnlichen Vergütungen an der Quelle besteuert.
 3
 
-242 Die Steuern für Kanton und Gemeinde betragen je 10 Prozent der Bruttoeinkünfte.
-
-102 243
+277 Die Steuern für Kanton und Gemeinde betragen je 10 Prozent der Bruttoeinkünfte.
 
 Art.
+
+102 278
 
 4. Hypothekargläubiger
 
@@ -3125,13 +3107,13 @@ durch Grundpfandrechte auf solchen Grundstücken sichergestellt sind, werden fü
 an der Quelle besteuert.
 2 Die Steuern für Kanton und Gemeinde betragen je 6 Prozent der Bruttoeinkünfte.
 
-103 244
-
 Art.
+
+103 279
 
 5. Empfänger von Vorsorgeleistungen
 
-245 Im Ausland wohnhafte Empfänger von Pensionen, Ruhegehältern oder anderen Vergütungen, die sie aufgrund
+280 Im Ausland wohnhafte Empfänger von Pensionen, Ruhegehältern oder anderen Vergütungen, die sie aufgrund
 eines früheren öffentlich-rechtlichen Arbeitsverhältnisses von einem Arbeitgeber oder einer Vorsorgekasse mit Sitz im
 Kanton erhalten, sind hiefür steuerpflichtig.
 1
@@ -3142,7 +3124,7 @@ aus anerkannten Formen der gebundenen Selbstvorsorge mit Sitz oder Betriebsstät
 steuerpflichtig.
 3
 
-246 Die Steuern für Kanton und Gemeinde betragen je 6 Prozent der Bruttoeinkünfte.
+281 Die Steuern für Kanton und Gemeinde betragen je 6 Prozent der Bruttoeinkünfte.
 
 Art.
 
@@ -3160,7 +3142,7 @@ bei Fälligkeit von Barleistungen die geschuldete Steuer zurückzubehalten und b
 
 b)
 
-247 dem Steuerpflichtigen eine Aufstellung oder Bestätigung über den Steuerabzug auszustellen,
+282 dem Steuerpflichtigen eine Aufstellung oder Bestätigung über den Steuerabzug auszustellen,
 
 c)
 
@@ -3170,7 +3152,7 @@ Unterlagen zu gewähren.
 
 2
 
-248 Der Steuerabzug ist auch dann vorzunehmen, wenn der Steuerpflichtige in einem anderen Kanton steuerpflichtig
+283 Der Steuerabzug ist auch dann vorzunehmen, wenn der Steuerpflichtige in einem anderen Kanton steuerpflichtig
 
 ist.
 3 Der Schuldner der steuerbaren Leistung haftet für die Entrichtung der Quellensteuer.
@@ -3186,12 +3168,12 @@ III. Vorbehalt der ordentlichen Veranlagung
 
 dem Steuerabzug an der Quelle nicht unterworfen ist, sowie für ihr Vermögen im ordentlichen Verfahren eingeschätzt.
 Für den Steuersatz gilt Artikel 9 sinngemäss.
-2 ... 249
-3 ... 250
+2 .... 284
+3 .... 285
 
 Art.
 
-105a 251
+105a 286
 
 2. Nachträgliche ordentliche Veranlagung
 
@@ -3209,7 +3191,7 @@ gesamte Einkommen und Vermögen auch dann durchgeführt, wenn der durch die Regi
 unterschritten wird.
 Art.
 
-105b 252 IV. Interkantonale Verhältnisse
+105b 287 IV. Interkantonale Verhältnisse
 1. Ausserkantonale Steuerpflichtige
 
 1 Ist der Steuerpflichtige, für den der Schuldner der steuerbaren Leistung mit Wohnsitz, Sitz oder Betriebsstätte im
@@ -3218,13 +3200,13 @@ Kanton den Steuerabzug vorgenommen hat, nicht im Kanton steuerpflichtig, überwe
 abgelieferten Steuern der zuständigen Steuerbehörde des zur Besteuerung befugten Kantons.
 2
 
-253 Verlegt eine nach Artikel 98 Absatz 1 litera a und Absatz 2 sowie Artikel 99 und 105a steuerpflichtige natürliche
+288 Verlegt eine nach Artikel 98 Absatz 1 litera a und Absatz 2 sowie Artikel 99 und 105a steuerpflichtige natürliche
 
 Person innerhalb der Schweiz ihren Wohnsitz oder Aufenthalt, steht dem jeweiligen Wohnsitz- oder Aufenthaltskanton
 das Besteuerungsrecht im Verhältnis zur Dauer der Steuerpflicht zu.
 Art.
 
-105c 254
+105c 289
 
 2. Ausserkantonale Schuldner
 
@@ -3239,7 +3221,7 @@ geschuldete Steuer zinslos angerechnet.
 ihm zinslos nachgefordert.
 Art.
 
-105d 255
+105d 290
 
 V. Anteile der Gemeinden und Kirchgemeinden
 
@@ -3277,20 +3259,22 @@ verteilt.
 Verhältnis der Kirchenzugehörigkeit in der betroffenen Gemeinde.
 Art.
 
-105e 256
+105e 291
 
 VI. Vollziehungsverordnung
 
-Die Regierung erlässt die erforderlichen Vorschriften für den Vollzug der Quellensteuern.
+Die Regierung erlässt die erforderlichen Vorschriften für den Vollzug der Quellensteuern. 292
 V.
 Art.
 
-Nachlasssteuer 257
+Nachlass- und Schenkungssteuer 293
 106
 
 I. Gegenstand der Steuer
+1. Nachlasssteuer 294
 
-Der Steuer unterliegt die Nachfolge in das Reinvermögen des Erblassers, insbesondere
+295 Der Nachlasssteuer unterliegt die Nachfolge in das Reinvermögen des Erblassers, insbesondere
+
 a)
 
 der Vermögensübergang kraft gesetzlicher, erbvertraglicher oder testamentarischer Erbfolge,
@@ -3309,16 +3293,41 @@ der Vermögensübergang infolge Schenkung auf den Todesfall,
 
 e)
 
-... 258
+... 296
 
 f)
 
-der Erwerb infolge Todes fällig werdender Kapitalzahlung aus Versicherung und aus Haftpflicht,
+297 der Erwerb infolge Todes fällig werdender Kapitalzahlung aus Versicherung und aus Haftpflicht, soweit dieser
 
+nicht als Einkommen besteuert wird,
 g)
+
+Art.
 
 der Vermögensübergang auf Grund eines Verpfründungsvertrages, soweit die Leistung des Pfrundnehmers die
 Leistung des Pfrundgebers übersteigt.
+106a 298
+
+2. Schenkungssteuer
+
+1 Der Schenkungssteuer unterliegt unbekümmert einer Schenkungsabsicht jede freiwillige Zuwendung unter Lebenden,
+
+mit der jemand aus seinem Vermögen einen anderen ohne entsprechende Gegenleistung bereichert.
+2 Als Schenkungen gelten auch
+
+a)
+
+die lebzeitige Zuwendung aus gegenseitigem Vertrag, soweit die Leistung des einen in offenbarem Missverhältnis
+zur Leistung des andern steht,
+
+b)
+
+die Zuwendung von Kapitalzahlungen an Dritte aus Versicherung, wenn die Auszahlung zu Lebzeiten des
+Versicherungsnehmers fällig wird,
+
+c)
+
+die lebzeitige Widmung eines Vermögens für einen besonderen Zweck.
 
 Art.
 
@@ -3326,7 +3335,8 @@ Art.
 
 II. Steuerpflicht
 
-Steuerpflichtig ist der Empfänger der Zuwendung, wenn
+1 Steuerpflichtig ist der Empfänger der Zuwendung, wenn
+
 a)
 
 der Erblasser zur Zeit seines Todes im Kanton steuerrechtlichen Wohnsitz oder Aufenthalt hatte,
@@ -3335,20 +3345,20 @@ b)
 
 der Erbgang im Kanton eröffnet wurde,
 
+299 die zuwendende Person zur Zeit der Ausrichtung der Zuwendung im Kanton steuerrechtlichen Wohnsitz oder
+
 c)
 
-die zuwendende Person zur Zeit der Ausrichtung des Vorempfanges im Kanton steuerrechtlichen Wohnsitz oder
 Aufenthalt hatte,
-
 d)
 
-der Pfrundnehmer zur Zeit des Vermögensüberganges im Kanton steuerrechtlichen Wohnsitz oder Aufenthalt hatte,
+... 300
 
 e)
 
-im Kanton gelegenes unbewegliches Vermögen zum Nachlass oder zum Vorempfang gehört oder auf den
-Pfrundgeber übertragen wird,
+301 im Kanton gelegenes unbewegliches Vermögen oder dingliche Rechte daran zum Nachlass gehören
 
+beziehungsweise übertragen werden,
 f)
 
 im Kanton gelegenes bewegliches Vermögen übergeht, das nach Staatsvertrag dem Betriebsstätte- oder dem
@@ -3356,32 +3366,39 @@ Belegenheitsstaat zur Besteuerung zugewiesen wird.
 
 2
 
-259 Der überlebende Ehegatte ist von der Steuer befreit.
+302 Der überlebende Ehegatte, die Nachkommen und der Konkubinatspartner sind von der Steuer befreit. Stief- und
 
+Pflegekinder sind den Nachkommen gleichgestellt.
+3
+
+303 Die Vermögenszuwendung an eine Stiftung mit unwiderruflicher Begünstigung des Zuwendenden oder Personen
+
+nach Absatz 2 ist der direkten Zuwendung an diese Begünstigten gleichgestellt.
+4
+
+304 Bei einer Nacherbeneinsetzung wird der Nachlass besteuert, wenn der Vorerbe oder der Nacherbe der
+
+Steuerpflicht unterliegen.
 Art.
+1
 
 108
 
 III. Zeitpunkt der Besteuerung
 
-1 Der Steueranspruch entsteht im Zeitpunkt des Vermögensüberganges.
-2 Der Erbauskauf wird im Zeitpunkt der Zuwendung nach Massgabe des Gesamtvermögens des Erblassers besteuert.
-3
+305 Der Steueranspruch entsteht im Zeitpunkt des Vermögensübergangs beziehungsweise der Zuwendung.
 
-260 Der Vorempfang wird im Zeitpunkt der Abtretung nach Massgabe des Gesamtvermögens des Zuwendenden
-
-besteuert. Kann das Gesamtvermögen nicht ermittelt werden, erfolgt die Besteuerung zum Maximalsatz.
-4 ... 261
+2 ... 306
+3 ... 307
+4 ... 308
 
 Art.
 
-109
-
-IV. Steuerbemessung
+109 309 IV. Steuerbemessung
 1. Berechnungsgrundlage
 
-1 Die Steuer wird nach dem Wert des gesamten unverteilten Reinvermögens am Todestag berechnet.
-2 Bei Verpfründung sind massgebend die Verhältnisse im Zeitpunkt des Abschlusses des Verpfründungsvertrages.
+1 Die Steuer wird nach dem Wert des gesamten unverteilten beziehungsweise zugewendeten Reinvermögens berechnet.
+2 Massgebend sind die Verhältnisse im Zeitpunkt des Todes beziehungsweise der Zuwendung.
 
 Art.
 
@@ -3395,8 +3412,7 @@ a. Aktiven
 
 a)
 
-unmittelbar einem Gewerbe-, Handels- oder Industriebetrieb dienende, überbaute Liegenschaften des
-Geschäftsvermögens einschliesslich betriebsnotwendiger Umschwung und Lagerplätze, 262
+... 310
 
 b)
 
@@ -3405,34 +3421,46 @@ auf längere Dauer land- oder forstwirtschaftlich genutzte Grundstücke. Dasselb
 
 c)
 
-263 Gebäude von historischer und denkmalpflegerischer Bedeutung, deren Erhaltung von den Eigentümern
+311 Gebäude von historischer und denkmalpflegerischer Bedeutung, deren Erhaltung von den Eigentümern gewisse
 
-gewisse Opfer verlangt.
+Opfer verlangt.
 3 Grundstücke, die der Kapitalanlage oder der Spekulation dienen, werden in jedem Fall zum Verkehrswert bewertet.
+4
 
+312 Nicht regelmässig gehandelte Aktien, Genossenschaftsanteile und andere Beteiligungsrechte werden nach Artikel
+
+59 Absatz 2 bewertet.
+5
+
+313 Werden die nach Absatz 2 Litera b bewerteten Grundstücke innert 10 Jahren der land- oder forstwirtschaftlichen
+
+Nutzung entzogen, erfolgt im Nachsteuerverfahren eine Besteuerung zum Verkehrswert.
 Art.
+1
 
 111
 
 b. Passiven
 
-1 Schulden des Erblassers, für die die Erben allein haften, werden in vollem Umfang abgezogen, andere Schulden, wie
+314 Die Schulden des Erblassers und die mit der Zuwendung an den Empfänger übertragenen Schulden werden
 
-Solidar- und Bürgschaftsschulden, nur insoweit, als die Erben hiefür aufkommen müssen.
+abgezogen. Eventualverpflichtungen wie Solidar- und Bürgschaftsschulden sind nur abzugsfähig, soweit die Erben hiefür
+aufkommen müssen
 2 Nutzniessungen, Wohnrechte, andere Nutzungsrechte und Verpflichtungen zu wiederkehrenden Leistungen, die vor
 
 dem Tode des Erblassers bestanden und nach dem Tode weiterbestehen, werden zum kapitalisierten Wert in Rechnung
-gestellt.
 
+gestellt.
 3 Bei teilweiser Steuerpflicht werden die Passiven anteilmässig angerechnet.
 
 Art.
+1
 
 112
 
 3. Abzüge
 
-1 Vom Reinvermögen werden abgezogen
+315 Für die Berechnung der Nachlasssteuer werden vom Reinvermögen abgezogen
 
 a)
 
@@ -3464,245 +3492,123 @@ zugewendete Vermögen dem steuerbegünstigten Zwecke dient und ihm nicht entfrem
 2 Die Regierung kann die Befreiung von der Nachlasssteuer auch auf ausserkantonale Empfänger ausdehnen, wenn und
 
 soweit der betreffende Kanton oder Staat Gegenrecht hält.
-Art.
+3
 
-114
-
-V. Steuerberechnung
-
-1 Steuerfrei sind
+316 Steuerfrei sind auch
 
 a)
 
-die 10 000 Franken nicht übersteigenden Erbschaftsanteile von Nachkommen oder bedürftigen Personen,
+die Zuwendung von üblichen Beiträgen zum Unterhalt und zur Ausbildung,
 
 b)
-
-... 264
-
-c)
-
-die 35 000 Franken nicht übersteigenden Erbschaftsanteile Minderjähriger, die durch den Tod des Erblassers zu
-Vollwaisen geworden sind und nicht über anderes Vermögen verfügen.
-
-2
-
-265 Die Nachlasssteuer wird auf dem gesamten Nachlass, einschliesslich der Vorempfänge, berechnet. Sie beträgt
-
-1%
-
-für die ersten
-
-Fr. 80 000.–,
-
-2%
-
-für die weiteren
-
-Fr. 20 000.–,
-
-3%
-
-für die weiteren
-
-Fr. 40 000.–,
-
-4%
-
-für die weiteren
-
-Fr. 60 000.–,
-
-5%
-
-für die weiteren
-
-Fr. 80 000.–,
-
-6%
-
-für die weiteren
-
-Fr. 120 000.–,
-
-4%
-
-für einen reinen Nachlass von über
-
-Fr. 400 000.–.
-
-3 Ist im Kanton nur ein Teil des Nachlasses steuerbar, ist die Steuer nach dem Satz zu entrichten, der dem gesamten
-
-Nachlass entspricht.
-4
-
-266 Die auf den überlebenden Ehegatten entfallende Steuer wird nicht erhoben.
-
-Art.
-
-115
-
-VI. Bezug und Haftung
-
-1 Die Steuer ist aus dem Nachlass vor dessen Verteilung zu bezahlen und wird gesamthaft bezogen.
-2 Die Empfänger der Vermögenswerte haften bis auf den Betrag ihres Anfalles solidarisch für die Steuer. Fällt ein Teil
-
-des Nachlasses ins Ausland und können keine Regressrechte geltend gemacht werden, beschränkt sich die Haftung der
-in der Schweiz wohnenden Vermögensempfänger auf den Teil der Steuer, der von ihnen insgesamt zu tragen ist.
-3 Im übrigen gelten sinngemäss Artikel 13 und Artikel 77.
-
-VI.
-Art.
-
-Schenkungssteuer 267
-116
-
-I. Gegenstand der Steuer
-1. Schenkung
-
-1 Der Steuer unterliegt jeder Vermögensübergang infolge Schenkung.
-2 Als Schenkung gilt, unbekümmert um die Schenkungsabsicht, jede Zuwendung unter Lebenden, mit der jemand aus
-
-seinem Vermögen einen andern ohne entsprechende Gegenleistung bereichert, insbesondere
-a)
-
-die lebzeitige Zuwendung aus gegenseitigem Vertrag, soweit die Leistung des einen in offenbarem Missverhältnis
-zur Leistung des andern steht,
-
-b)
-
-die Zuwendung von Kapitalzahlungen an Dritte aus Versicherung, wenn die Auszahlung zu Lebzeiten des
-Versicherungsnehmers fällig wird,
-
-c)
-
-die lebzeitige Widmung eines Vermögens für einen besonderen Zweck.
-
-Art.
-
-117
-
-2. Steuerfreie Zuwendungen
-
-1 Steuerfrei sind
-
-a)
-
-der Vermögensübergang, der die Nachlasssteuerpflicht begründet,
-
-b)
-
-die Zuwendung von Beiträgen zum Unterhalt und zur Ausbildung im üblichen Mass,
-
-c)
 
 die Zuwendungen zur Abwehr von Konkurs oder Pfändung,
 
-d)
+c)
 
 der Erlass von Forderungen gegenüber bedürftigen Schuldnern,
 
-e)
+d)
 
-Zuwendungen an juristische Personen gemäss Artikel 78, die ihren Sitz im Kanton haben, wenn die Schenkung
-dem steuerbegünstigten Zwecke dient und ihm nicht entfremdet werden kann.
-
-f)
-
-268 die Übertragung von Gebäuden im Sinne von Artikel 56 Absatz 4 und der für den Unterhalt erforderlichen Mittel
-
-auf eine Stiftung oder einen Verein, wenn damit die Erhaltung der Objekte bezweckt wird.
-2 Die Regierung kann die Befreiung auch auf ausserkantonale Beschenkte ausdehnen, wenn und soweit der betreffende
-
-Kanton oder Staat Gegenrecht hält.
-Art.
-
-118
-
-II. Steuerpflicht
-
-1 Steuerpflichtig ist der Beschenkte, wenn
-
-a)
-
-der Schenker zur Zeit des Vermögensüberganges im Kanton steuerrechtlichen Wohnsitz oder Aufenthalt hatte,
-
-b)
-
-im Kanton gelegenes Vermögen geschenkt wird,
-
-c)
-
-im Kanton gelegenes bewegliches Vermögen übergeht, das nach Staatsvertrag dem Betriebsstätte- oder dem
-Belegenheitsstaat zur Besteuerung zugewiesen wird.
-
-2
-
-269 Der Ehegatte ist von der Steuer befreit.
-
-3
-
-270 Der Steueranspruch entsteht im Zeitpunkt des Vermögensüberganges.
+die Übertragung von Gebäuden im Sinne von Artikel 56 Absatz 4 und der für den Unterhalt erforderlichen Mittel auf
+eine Stiftung oder einen Verein, wenn damit die Erhaltung der Objekte bezweckt wird.
 
 Art.
 
-119
+114 317
 
-III. Steuerbemessung
-
-1 Die Steuer wird nach dem Wert des geschenkten Reinvermögens berechnet. Für die sachliche Bemessung gelten
-
-sinngemäss die Bestimmungen über die Nachlasssteuer.
-2 Für die Ermittlung der gemischten Schenkung sind die Verhältnisse im Zeitpunkt des Vertragsabschlusses
-
-massgebend.
-Art.
-
-120
-
-IV. Steuerberechnung
+V. Steuerberechnung
 
 1 Für die Steuerberechnung werden abgezogen
 
 a)
 
+von den Zuwendungen an bedürftige Personen
+
+Fr. 14 000.–,
+
 b)
 
-271 von einer Schenkung an die Eltern, an die
+von den Zuwendungen an einen Elternteil
 
-Nachkommen sowie an die Adoptiv-, Stief- und
-Pflegekinder und deren Nachkommen
+Fr. 100 000.–,
 
-Fr. 10 000.–,
+c)
 
-von jeder anderen Schenkung
+von jeder anderen Zuwendung
 
-Fr. 5 000.–.
+Fr. 7 000.–.
 
-2 Erhält der Beschenkte von einem Schenker mehrere Zuwendungen, die auf die gleiche Veranlassung zurückzuführen
+2 Bei teilweiser Steuerpflicht werden die Abzüge anteilmässig gewährt.
+3 Die Steuer beträgt 10 Prozent.
+4 Bei mehreren Zuwendungen an den gleichen Empfänger durch die gleiche Person kann der steuerfreie Betrag
 
-sind, kann der steuerfreie Betrag nur einmal geltend gemacht werden.
+innerhalb eines Zeitraumes von fünf Jahren nur einmal geltend gemacht werden.
+Art.
 
-3 Bei teilweiser Steuerpflicht werden die steuerfreien Beträge anteilmässig gewährt.
-4 Die Schenkungssteuer beträgt 5 Prozent.
+114a 318
+
+VI. Unternehmensnachfolge
+
+1 Die auf Geschäftsvermögen entfallende Steuer wird um 75 Prozent ermässigt, soweit dieses unentgeltlich auf einen
+
+Begünstigten übertragen wird, welcher das entsprechende Unternehmen leitet.
+2 Die gleiche Ermässigung wird gewährt für eine Beteiligung von mindestens 40 Prozent an einer juristischen Person, die
+
+einen Geschäftsbetrieb führt, wenn der Begünstigte in leitender Funktion angestellt ist.
+3 Die Ermässigung nach Absatz 1 entfällt nachträglich, wenn innert 10 Jahren die Vermögenswerte dem Betrieb
+
+entzogen, die leitende unternehmerische Tätigkeit aufgegeben oder der Betrieb ins Ausland verlegt werden. Der Betrag,
+um den die Steuer ermässigt wurde, wird als Nachsteuer erhoben.
+Art.
+1
+
+115
+
+VII. Bezug und Haftung 319
+
+320 Die Nachlasssteuer ist aus dem Nachlass vor dessen Verteilung zu bezahlen und wird gesamthaft bezogen.
+
+2
+
+321 Mehrere Empfänger der Vermögenswerte haften bis auf den Betrag ihres Anfalles solidarisch für die Steuer. Fällt
+
+ein Teil des Nachlasses oder der Zuwendung ins Ausland und können keine Regressrechte geltend gemacht werden,
+beschränkt sich die Haftung der in der Schweiz wohnenden Vermögensempfänger auf den Teil der Steuer, der von
+ihnen insgesamt zu tragen ist.
+3 Im übrigen gelten sinngemäss Artikel 13 und Artikel 77.
+
+VI.
+
+... 322
 
 Art.
 
-121
+116 323
 
-V. Haftung
+Art.
 
-1 Wird eine Schenkung mehreren Personen gemeinsam gemacht, haftet jede für die Steuer bis zum Betrag der ihr
+117 324
 
-zugefallenen Schenkung.
-2 Fällt ein Teil der Schenkung ins Ausland und können keine Regressrechte geltend gemacht werden, beschränkt sich
+Art.
 
-die Haftung der in der Schweiz wohnenden Beschenkten auf den Teil der Steuer, der von ihnen insgesamt zu tragen ist.
-3 Im übrigen gelten sinngemäss Artikel 13 und Artikel 77.
+118 325
+
+Art.
+
+119 326
+
+Art.
+
+120 327
+
+Art.
+
+121 328
 
 VII.
 
-Verfahrensrecht 272
+Verfahrensrecht
 
 1.
 
@@ -3721,7 +3627,7 @@ amtlichen Tätigkeit gemachten Wahrnehmungen strengstes Stillschweigen zu wahren
 nach den gesetzlichen Vorschriften verantwortlich.
 2
 
-273 Steuerakten sind Dritten nicht zugänglich. Inländischen Gerichts- und Verwaltungsbehörden stehen sie offen, wenn
+329 Steuerakten sind Dritten nicht zugänglich. Inländischen Gerichts- und Verwaltungsbehörden stehen sie offen, wenn
 
 das Bundesrecht oder das Gesetzesrecht des Kantons es vorsehen oder soweit ein überwiegendes öffentliches
 Interesse gegeben ist. Die Steuerakten der gemeinsam veranlagten Ehegatten stehen beiden Ehepartnern offen.
@@ -3730,7 +3636,7 @@ Interesse gegeben ist. Die Steuerakten der gemeinsam veranlagten Ehegatten stehe
 Gesuch hin erteilt werden.
 Art.
 
-122a 274
+122a 330
 
 2. Amtshilfe unter Steuerbehörden
 
@@ -3738,7 +3644,7 @@ Die Steuerbehörden erteilen den Steuerbehörden des Bundes, der Kantone, Kreise
 benötigten Auskünfte und gewähren ihnen auf Verlangen Einsicht in die amtlichen Akten.
 Art.
 
-122b 275
+122b 331
 
 Datenbearbeitung
 
@@ -3775,26 +3681,24 @@ Art.
 
 3. Amtshilfe anderer Behörden
 
-276 Die Behörden des Bundes und des Kantons sowie der Bezirke, Kreise und Gemeinden erteilen den mit dem
+332 Die Behörden des Bundes und des Kantons sowie der Bezirke, Kreise und Gemeinden erteilen den mit dem
 
 Vollzug dieses Gesetzes betrauten Behörden ungeachtet einer allfälligen Geheimhaltungspflicht auf Ersuchen hin
 kostenlos alle erforderlichen Auskünfte. Sie können diese Behörden von sich aus informieren, wenn sie vermuten, dass
 eine Veranlagung unvollständig ist.
 2
 
-277 Die Grundbuchämter melden der Steuerverwaltung jede Handänderung innert Monatsfrist. Steht nicht klar fest,
+333 Die Grundbuchämter melden der Steuerverwaltung jede Handänderung innert Monatsfrist. Steht nicht klar fest,
 
 welcher Steuertatbestand verwirklicht ist, übermitteln sie der Steuerverwaltung zudem eine Kopie des
 Rechtsgrundausweises.
-
+334 Der Gemeindevorstand oder die von ihm bestimmte Amtsstelle am letzten Wohnsitz einer Person bringt die ihr
+mitgeteilten Todesfälle unverzüglich der kantonalen Steuerverwaltung zur Kenntnis.
 3
 
-278 Der Gemeindevorstand oder die von ihm bestimmte Amtsstelle am letzten Wohnsitz einer Person bringt die ihr
-
-mitgeteilten Todesfälle unverzüglich der kantonalen Steuerverwaltung zur Kenntnis.
 Art.
 
-123a 279
+123a 335
 
 II. Stellung der Ehegatten bei Einkommens- und Vermögenssteuern
 
@@ -3803,7 +3707,7 @@ II. Stellung der Ehegatten bei Einkommens- und Vermögenssteuern
 Steuerpflichtigen zukommenden Verfahrensrechte und Verfahrenspflichten gemeinsam aus.
 2 Sie unterschreiben die Steuererklärung gemeinsam. Ist die Steuererklärung nur von einem der beiden Ehegatten
 
-unterzeichnet, wird dem anderen Ehegatten eine Frist eingeräumt. 280 Nach deren unbenutztem Ablauf wird die
+unterzeichnet, wird dem anderen Ehegatten eine Frist eingeräumt. 336 Nach deren unbenutztem Ablauf wird die
 vertragliche Vertretung unter Ehegatten angenommen.
 3 Rechtsmittel und andere Eingaben gelten als rechtzeitig eingereicht, wenn ein Ehegatte innert Frist handelt.
 4 Sämtliche Mitteilungen der Steuerbehörden an verheiratete Steuerpflichtige, die in rechtlich und tatsächlich
@@ -3813,7 +3717,7 @@ oder tatsächlich getrennter Ehe leben, erfolgen an jeden Ehegatten gesondert, s
 mitgeteilt wurde.
 Art.
 
-123b 281
+123b 337
 
 III. Vertragliche Vertretung
 
@@ -3825,7 +3729,7 @@ lassen, soweit seine persönliche Mitwirkung nicht notwendig ist.
 schriftliche Vollmacht auszuweisen.
 Art.
 
-123c 282
+123c 338
 
 IV. Notwendige Vertretung
 
@@ -3847,9 +3751,9 @@ V. Fristen
 Erstreckungsgesuch innert der Frist gestellt worden ist.
 3
 
-283 Für die Berechnung, die Einhaltung und die Wiederherstellung der Fristen gelten die Vorschriften des
+339 Für die Berechnung, die Einhaltung und die Wiederherstellung der Fristen gelten die Vorschriften des
 
-Verwaltungsrechtspflegegesetzes 284 .
+Verwaltungsrechtspflegegesetzes 340 .
 Art.
 1
 
@@ -3858,14 +3762,14 @@ Art.
 VI. Verjährung
 1. Veranlagungsverjährung
 
-285 Das Recht, eine Steuer zu veranlagen, verjährt für periodische Steuern 5 Jahre nach Ablauf der Steuerperiode, für
+341 Das Recht, eine Steuer zu veranlagen, verjährt für periodische Steuern 5 Jahre nach Ablauf der Steuerperiode, für
 
 nicht periodische Steuern 5 Jahre nach Ablauf des Jahres, in dem der steuerbegründende Tatbestand eingetreten ist.
 2 Die Verjährung beginnt nicht oder steht still
 
 a)
 
-286 während der Dauer eines Einsprache-, Beschwerde- oder Revisionsverfahrens,
+342 während der Dauer eines Einsprache-, Beschwerde- oder Revisionsverfahrens,
 
 b)
 
@@ -3878,12 +3782,28 @@ ist.
 
 3
 
-287 Die Verjährung beginnt neu mit jeder auf Feststellung oder Geltendmachung der Steuerforderung gerichteten
+343 Die Verjährung beginnt neu mit:
 
-Amtshandlung, die dem Steuerpflichtigen oder Mithaftenden zur Kenntnis gebracht wird.
+a)
+
+jeder auf Feststellung oder Geltendmachung der Steuerforderung gerichteten Amtshandlung, die dem
+Steuerpflichtigen oder Mithaftenden zur Kenntnis gebracht wird,
+
+b)
+
+jeder ausdrücklichen Anerkennung der Steuerforderung durch den Steuerpflichtigen oder Mithaftenden,
+
+c)
+
+der Einreichung der Steuererklärung oder eines Erlassgesuches,
+
+d)
+
+der Einleitung einer Strafverfolgung wegen vollendeter Steuerhinterziehung oder wegen eines Steuervergehens.
+
 4
 
-288 Das Recht, eine Steuer zu veranlagen, ist 10 Jahre nach Ablauf der Steuerperiode auf jeden Fall verjährt.
+344 Das Recht, eine Steuer zu veranlagen, ist 10 Jahre nach Ablauf der Steuerperiode auf jeden Fall verjährt.
 
 Art.
 
@@ -3892,14 +3812,13 @@ Art.
 2. Bezugsverjährung
 
 1 Veranlagte Steuern verjähren 5 Jahre nach Eintritt der Rechtskraft.
-
 2
 
-289 Hinderung und Stillstand der Verjährung richten sich nach Artikel 125 Absatz 2 .
+345 Hinderung und Stillstand der Verjährung richten sich nach Artikel 125 Absatz 2 .
 
 3
 
-290 Die Verjährung beginnt neu mit:
+346 Die Verjährung beginnt neu mit:
 
 a)
 
@@ -3921,7 +3840,7 @@ wegen Steuervergehens.
 
 4
 
-291 Die Verjährung tritt in jedem Fall 10 Jahre nach Ablauf des Jahres ein, in dem die Steuern rechtskräftig festgesetzt
+347 Die Verjährung tritt in jedem Fall 10 Jahre nach Ablauf des Jahres ein, in dem die Steuern rechtskräftig festgesetzt
 
 worden sind.
 
@@ -3931,7 +3850,7 @@ VERANLAGUNGSVERFAHREN
 
 Art.
 
-126a 292
+126a 348
 
 I. Verfahrensrechte des Steuerpflichtigen
 
@@ -3953,16 +3872,16 @@ Art.
 II. Verfahrenspflichten
 1. Steuererklärung
 
-293 Die Steuerpflichtigen werden durch öffentliche Bekanntgabe oder Zustellung des Formulars zur Abgabe der
+349 Die Steuerpflichtigen werden durch öffentliche Bekanntgabe oder Zustellung des Formulars zur Abgabe der
 
-Steuererklärung aufgefordert. 294 Steuerpflichtige, die kein Formular erhalten, haben bei der Gemeindesteuerbehörde
+Steuererklärung aufgefordert. 350 Steuerpflichtige, die kein Formular erhalten, haben bei der Gemeindesteuerbehörde
 ein solches zu verlangen. Eine Steuererklärung ist auch bei Beendigung der Steuerpflicht einzureichen.
 2 Die Steuererklärung ist vom Steuerpflichtigen wahrheitsgemäss und vollständig auszufüllen, rechtsgültig zu
 
-unterzeichnen und mit den verlangten Unterlagen fristgerecht einzureichen. 295
+unterzeichnen und mit den verlangten Unterlagen fristgerecht einzureichen.
 3
 
-296 Natürliche Personen mit Einkommen aus selbständiger Erwerbstätigkeit und juristische Personen müssen der
+351 Natürliche Personen mit Einkommen aus selbständiger Erwerbstätigkeit und juristische Personen müssen der
 
 Steuererklärung die unterzeichneten Jahresrechnungen (Bilanz, Erfolgsrechnung und Anhang) der Bemessungsperiode
 oder, wenn sie nach dem Obligationenrecht nicht zur Führung von Geschäftsbüchern verpflichtet sind, Aufstellungen
@@ -3984,16 +3903,17 @@ von Sachverständigen einholen und die Bekanntgabe aller für eine richtige Vera
 verlangen.
 3
 
-297 Die Kosten der Handlungen gemäss Absatz 2 können ganz oder teilweise dem Steuerpflichtigen oder jeder
+352 Die Kosten der Handlungen gemäss Absatz 2 können ganz oder teilweise dem Steuerpflichtigen oder jeder
 
 anderen zur Auskunft verpflichteten Person auferlegt werden, die diese durch eine schuldhafte Verletzung von
 Verfahrenspflichten notwendig gemacht hat.
-298 Natürliche Personen mit Einkommen aus selbständiger Erwerbstätigkeit und juristische Personen müssen
-Geschäftsbücher, Aufstellungen nach Artikel 127 Absatz 3 und sonstige Belege, die mit ihrer Tätigkeit in Zusammenhang
-stehen, während 10 Jahren aufbewahren. Die Art und Weise der Führung, der Aufbewahrung und der Edition richtet sich
-nach den Bestimmungen des Obligationenrechts vom 30. März 1911 299 (Art. 957 und Art. 963 Abs. 2).
 4
 
+353 Natürliche Personen mit Einkommen aus selbständiger Erwerbstätigkeit und juristische Personen müssen
+
+Geschäftsbücher, Aufstellungen nach Artikel 127 Absatz 3 und sonstige Belege, die mit ihrer Tätigkeit in Zusammenhang
+stehen, während 10 Jahren aufbewahren. Die Art und Weise der Führung, der Aufbewahrung und der Edition richtet sich
+nach den Bestimmungen des Obligationenrechts vom 30. März 1911 354 (Art. 957 und Art. 963 Abs. 2).
 Art.
 
 129
@@ -4034,7 +3954,9 @@ Art.
 
 4. Meldepflicht Dritter
 
-Den Veranlagungsbehörden haben für jedes Steuerjahr eine Bescheinigung einzureichen
+355 Den Veranlagungsbehörden haben für jedes Steuerjahr bzw. für jede Steuerperiode eine Bescheinigung
+
+einzureichen
 a)
 
 juristische Personen über die den Mitgliedern der Verwaltung und anderer Organe ausgerichteten Leistungen,
@@ -4051,19 +3973,19 @@ Teilhaber von Bedeutung sind.
 
 d)
 
-300 Einrichtungen der beruflichen Vorsorge und der gebundenen Selbstvorsorge über die den Vorsorgenehmern
+356 Einrichtungen der beruflichen Vorsorge und der gebundenen Selbstvorsorge über die den Vorsorgenehmern
 
 oder Begünstigten erbrachen Leistungen.
-e) 301
-302 die kollektiven Kapitalanlagen mit direktem Grundbesitz über die Verhältnisse, die für die Besteuerung des
-
+e) 357
 f)
 
-direkten Grundbesitzes und dessen Erträge massgeblich sind.
-130a 303 III. Veranlagung im allgemeinen
-1. Ordentliche Veranlagung
+358 die kollektiven Kapitalanlagen mit direktem Grundbesitz über die Verhältnisse, die für die Besteuerung des
 
+direkten Grundbesitzes und dessen Erträge massgeblich sind.
 Art.
+
+130a 359 III. Veranlagung im allgemeinen
+1. Ordentliche Veranlagung
 
 Die Veranlagungsbehörde prüft die Steuererklärung, erlässt Auflagen, verlangt Beweismittel ein, nimmt die erforderlichen
 Untersuchungen vor und stellt die für eine vollständige und richtige Besteuerung massgebenden tatsächlichen und
@@ -4079,8 +4001,8 @@ Art.
 a)
 
 der Steuerpflichtige trotz Mahnung und Androhung einer Ermessenseinschätzung seine Verfahrenspflichten nicht
-erfüllt hat,
 
+erfüllt hat,
 b)
 
 die Steuerfaktoren mangels zuverlässiger Unterlagen nicht einwandfrei ermittelt werden können,
@@ -4090,13 +4012,12 @@ c)
 die ausgewiesenen Ergebnisse von den Erfahrungszahlen erheblich abweichen und der Steuerpflichtige hiefür
 keine hinlänglichen Gründe anzugeben vermag.
 
-2
-
-304 Die Veranlagung erfolgt unter Berücksichtigung aller im Zeitpunkt der Einschätzung bekannten Tatsachen und ist
-
+360 Die Veranlagung erfolgt unter Berücksichtigung aller im Zeitpunkt der Einschätzung bekannten Tatsachen und ist
 zu begründen. Insbesondere können Erfahrungszahlen, Vermögensentwicklung und Lebensaufwand des
 Steuerpflichtigen berücksichtigt werden.
-3 ... 305
+2
+
+3 .... 361
 
 Art.
 
@@ -4107,11 +4028,11 @@ Art.
 1 Die Veranlagungsverfügung ist dem Steuerpflichtigen schriftlich und mit Rechtsmittelbelehrung zu eröffnen.
 2
 
-306 Mit der Eröffnung sind die Abweichungen von der Steuererklärung einzeln anzugeben und kurz zu begründen.
+362 Mit der Eröffnung sind die Abweichungen von der Steuererklärung einzeln anzugeben und kurz zu begründen.
 
 3
 
-307 Haben es Steuerpflichtige ohne Zustelladresse in der Schweiz trotz Verlangen der Veranlagungsbehörde
+363 Haben es Steuerpflichtige ohne Zustelladresse in der Schweiz trotz Verlangen der Veranlagungsbehörde
 
 unterlassen, einen Bevollmächtigten im Inland zu bezeichnen, kann die Zustellung auf Kosten des Steuerpflichtigen
 durch Veröffentlichung im Kantonsamtsblatt ersetzt werden.
@@ -4130,31 +4051,35 @@ kantonale Steuerverwaltung eine Verfügung über Bestand und Umfang der Steuerpf
 
 Gegenrechtsvereinbarungen über die Erhebung der Quellensteuer im interkantonalen Verhältnis abschliessen.
 Art.
+1
 
 134
 
-2. Nachlasssteuer
+2. Nachlass- und Schenkungssteuer 364
 
-1 ... 308
+365 Die Erben oder deren Vertreter haben der Steuerverwaltung innert 90 Tagen seit dem Tod des Erblassers alle
 
-309 Die Erben oder an deren Stelle der Vertreter haben der Steuerverwaltung mangels einer Aufforderung innert sechs
-Monaten seit dem Tod des Erblassers bzw. seit dem Vorempfang eine Steuererklärung einzureichen.
+notwendigen Unterlagen zur Feststellung der Steuerpflicht wie Erbbescheinigung, Eheverträge, letztwillige Verfügungen,
+etc. einzureichen.
 2
 
+366 Jeder Empfänger einer lebzeitigen Zuwendung hat mangels Aufforderung der Steuerverwaltung innert 90 Tagen
+
+seit Ausrichtung der Zuwendung deren Gegenstand und Wert sowie die verwandtschaftliche Beziehung zum
+Zuwendenden anzuzeigen.
+3
+
+367 Die steuerpflichtigen Erben beziehungsweise Zuwendungsempfänger haben der Steuerverwaltung gemäss deren
+
+Anweisungen, spätestens aber innert sechs Monaten seit dem Tod des Erblassers beziehungsweise seit der Zuwendung
+eine Steuererklärung einzureichen.
 Art.
 
-135
-
-3. Schenkungssteuer
-
-1 Jeder im Sinne von Artikel 116 ff. Beschenkte hat innert neunzig Tagen seit dem Empfang der Zuwendung der
-
-kantonalen Steuerverwaltung eine Steuererklärung einzureichen.
-2 Mehrere Beschenkte können die Steuererklärung gemeinsam einreichen.
+135 368
 
 Art.
 
-135a 310
+135a 369
 
 4. Grundstückgewinnsteuer
 
@@ -4174,43 +4099,41 @@ Entscheid über den Bestand der subjektiven Steuerpflicht verlangen.
 betreffende Steuerperiode.
 
 3.
-
-RECHTSMITTEL UND BERICHTIGUNG
-
 Art.
 
+RECHTSMITTEL UND BERICHTIGUNG
 137
 
 I. Einsprache
 1. Voraussetzungen
 
-311 Gegen definitive Veranlagungsverfügungen kann der Steuerpflichtige innert 30 Tagen seit Zustellung der
-Veranlagungsverfügung bei der Veranlagungsbehörde schriftlich Einsprache erheben.
 1
 
+370 Gegen definitive Veranlagungsverfügungen kann der Steuerpflichtige innert 30 Tagen seit Zustellung der
+
+Veranlagungsverfügung bei der Veranlagungsbehörde schriftlich Einsprache erheben.
 2 Die von einem Miterben erhobene Einsprache gegen eine Veranlagungsverfügung über die Nachlasssteuer gilt auch
 
 für die übrigen von der Verfügung betroffenen Personen.
-312 Enthält eine Einsprache keinen Antrag, ist sie nicht begründet oder werden allfällige Beweismittel nicht genannt,
-kann die Veranlagungsbehörde den Steuerpflichtigen auffordern, seine Einsprache innert einer Frist von 10 Tagen zu
-ergänzen.
 3
 
+371 Enthält eine Einsprache keinen Antrag, ist sie nicht begründet oder werden allfällige Beweismittel nicht genannt,
+
+kann die Veranlagungsbehörde den Steuerpflichtigen auffordern, seine Einsprache innert einer Frist von 10 Tagen zu
+ergänzen.
+372 Eine Veranlagung nach pflichtgemässem Ermessen gemäss Artikel 131 kann der Steuerpflichtige nur wegen
+offensichtlicher Unrichtigkeit anfechten. Die Einsprache ist zu begründen und muss allfällige Beweismittel nennen.
+Genügt die Einsprache diesen Erfordernissen nicht, wird auf sie nicht eingetreten.
 4
 
-313 Eine Veranlagung nach pflichtgemässem Ermessen gemäss Artikel 131 Absatz 1 Litera a und b kann der
+137a 373
 
-Steuerpflichtige nur wegen offensichtlicher Unrichtigkeit anfechten. Die Einsprache ist zu begründen und muss allfällige
-Beweismittel nennen. Genügt die Einsprache diesen Erfordernissen nicht, wird auf sie nicht eingetreten.
 Art.
-
-137a 314
 
 2. Sprungbeschwerde
 
 Richtet sich die Einsprache gegen eine einlässlich begründete Veranlagungsverfügung, so kann sie mit Zustimmung des
 Einsprechers und der Veranlagungsbehörde als Beschwerde an das Verwaltungsgericht weitergeleitet werden.
-
 Art.
 
 138
@@ -4227,28 +4150,29 @@ Entscheid ist in jedem Fall zu begründen und mit Rechtsmittelbelehrung schriftl
 3 Das Einspracheverfahren ist kostenfrei. Dem Einsprecher können jedoch die Kosten besonderer Untersuchungen, die
 
 er durch grobe Verletzung seiner Verfahrenspflichten veranlasst hat, ganz oder teilweise überbunden werden.
-315 Einem Rückzug der Einsprache wird keine Folge gegeben, wenn nach den Umständen anzunehmen ist, dass die
-Veranlagung unrichtig war.
 4
 
+374 Einem Rückzug der Einsprache wird keine Folge gegeben, wenn nach den Umständen anzunehmen ist, dass die
+
+Veranlagung unrichtig war.
 Art.
-1
 
 139
 
 II. Beschwerde
 1. Voraussetzungen
 
-316 Gegen Einspracheentscheide und Entscheide über Steuererlasse kann der Steuerpflichtige innert 30 Tagen seit
-
+375 Gegen Einspracheentscheide und Entscheide über Steuererlasse kann der Steuerpflichtige innert 30 Tagen seit
 Zustellung des Entscheides beim Verwaltungsgericht schriftlich Beschwerde erheben.
+1
+
 2
 
-317 Die Beschwerde ist im Doppel einzureichen und hat das Rechtsbegehren, den Sachverhalt, einen ziffernmässigen
+376 Die Beschwerde ist im Doppel einzureichen und hat das Rechtsbegehren, den Sachverhalt, einen ziffernmässigen
 
 Antrag sowie eine kurze Begründung zu enthalten und ist zu unterschreiben. Die Beweismittel sind genau zu bezeichnen
 und soweit möglich beizulegen.
-3 … 318
+3 … 377
 4 Beweismittel, die der Veranlagungsbehörde absichtlich vorenthalten worden sind, darf das Verwaltungsgericht weder
 
 erheben noch entgegennehmen.
@@ -4259,18 +4183,19 @@ Art.
 
 2. Verfahren und Entscheid
 
-319 Innerhalb der Vernehmlassungsfrist kann die Gegenpartei Anschlussbeschwerde erklären und selbständig Anträge
+378 Innerhalb der Vernehmlassungsfrist kann die Gegenpartei Anschlussbeschwerde erklären und selbständig Anträge
 
 auf Abänderung der angefochtenen Veranlagung stellen.
-320 Im Beschwerdeverfahren hat das Verwaltungsgericht die gleichen Befugnisse wie die Veranlagungsbehörde im
-Veranlagungsverfahren. Eine mündliche Verhandlung findet nur ausnahmsweise statt.
 2
 
+379 Im Beschwerdeverfahren hat das Verwaltungsgericht die gleichen Befugnisse wie die Veranlagungsbehörde im
+
+Veranlagungsverfahren. Eine mündliche Verhandlung findet nur ausnahmsweise statt.
 3 Das Gericht kann, nach Anhören des Steuerpflichtigen, die Veranlagung auch zu dessen Nachteil abändern.
 
 Art.
 
-141 321 III. Revision
+141 380 III. Revision
 1. Voraussetzungen
 
 1 Rechtskräftige Veranlagungsverfügungen sowie Einsprache- und Beschwerdeentscheide können auf Antrag oder von
@@ -4283,8 +4208,8 @@ nachträglich erhebliche Tatsachen oder entscheidende Beweismittel entdeckt werd
 b)
 
 die erkennende Behörde erhebliche Tatsachen oder entscheidende Beweismittel, die ihr bekannt waren oder
-bekannt sein mussten, ausser acht gelassen oder in anderer Weise Verfahrensgrundsätze verletzt hat,
 
+bekannt sein mussten, ausser acht gelassen oder in anderer Weise Verfahrensgrundsätze verletzt hat,
 c)
 
 wenn ein Verbrechen oder ein Vergehen die Verfügung oder den Entscheid beeinflusst hat.
@@ -4294,7 +4219,7 @@ wenn ein Verbrechen oder ein Vergehen die Verfügung oder den Entscheid beeinflu
 Verfahren hätte geltend machen können, was er als Revisionsgrund vorbringt.
 Art.
 
-142 322
+142 381
 
 2. Verfahren
 
@@ -4309,18 +4234,19 @@ Steuerverwaltung zuständig; die Revision von Beschwerdeentscheiden ist Sache de
 anwendbar. Revisionsentscheide der Steuerverwaltung können innert 30 Tagen mit Beschwerde weitergezogen werden.
 Art.
 
-143 323
+143 382
 
 Art.
 
 144
 
-IV. Berichtigung 324
-
-325 Rechnungsfehler und Schreibversehen in rechtskräftigen Verfügungen und Entscheiden sind innert 5 Jahren seit
-der Eröffnung auf Antrag oder von Amtes wegen von der Behörde zu berichtigen, der sie unterlaufen sind.
 1
 
+IV. Berichtigung 383
+
+384 Rechnungsfehler und Schreibversehen in rechtskräftigen Verfügungen und Entscheiden sind innert 5 Jahren seit
+
+der Eröffnung auf Antrag oder von Amtes wegen von der Behörde zu berichtigen, der sie unterlaufen sind.
 2 Gegen die Berichtigung oder deren Ablehnung können die gleichen Rechtsmittel wie gegen die Verfügung oder
 
 Entscheidung ergriffen werden.
@@ -4330,26 +4256,27 @@ Entscheidung ergriffen werden.
 NACHSTEUERN
 
 Art.
-1
 
 145
 
 I. Voraussetzungen
 
-326 Ergibt sich auf Grund von Tatsachen oder Beweismitteln, welche der Veranlagungsbehörde nicht bekannt waren,
-
+385 Ergibt sich auf Grund von Tatsachen oder Beweismitteln, welche der Veranlagungsbehörde nicht bekannt waren,
 dass eine Veranlagung zu Unrecht unterblieben oder eine rechtskräftige Veranlagung unvollständig ist, oder ist eine
 unterbliebene oder unvollständige Veranlagung auf ein Verbrechen oder Vergehen gegen die Veranlagungsbehörde
 zurückzuführen, wird die nicht erhobene Steuer nebst Zins als Nachsteuer erhoben.
+1
+
 2
 
-327 Als neue Tatsache gilt auch die Nichteinhaltung der Sperrfrist gemäss Artikel 20 und Artikel 83.
+386 Als neue Tatsache gilt auch die Nichteinhaltung der Sperrfrist gemäss Artikel 20 und Artikel 83.
 
-328 Hat der Steuerpflichtige Einkommen, Vermögen, Reingewinn oder Eigenkapital in seiner Steuererklärung
-vollständig und genau angegeben und haben die Veranlagungsbehörden die Bewertung anerkannt, kann keine
-Nachsteuer erhoben werden, selbst wenn die Bewertung ungenügend war.
 3
 
+387 Hat der Steuerpflichtige Einkommen, Vermögen, Reingewinn oder Eigenkapital in seiner Steuererklärung
+
+vollständig und genau angegeben und haben die Veranlagungsbehörden die Bewertung anerkannt, kann keine
+Nachsteuer erhoben werden, selbst wenn die Bewertung ungenügend war.
 Art.
 1
 
@@ -4357,31 +4284,35 @@ Art.
 
 II. Verwirkung
 
-329 Das Recht, ein Nachsteuerverfahren einzuleiten, erlischt 10 Jahre nach Ablauf der Steuerperiode, für die eine
+388 Das Recht, ein Nachsteuerverfahren einzuleiten, erlischt 10 Jahre nach Ablauf der Steuerperiode, für die eine
 
 Veranlagung zu Unrecht unterblieben oder eine rechtskräftige Veranlagung unvollständig ist.
 2 Die Eröffnung der Strafverfolgung wegen Steuerhinterziehung gilt zugleich als Einleitung des Nachsteuerverfahrens.
 3 Das Recht, die Nachsteuer festzusetzen, erlischt 15 Jahre nach Ablauf der Steuerperiode, auf die sie sich bezieht.
 
 Art.
-1
 
 147
 
 III. Verfahren
 
-330 Das Nachsteuerverfahren wird von der kantonalen Steuerverwaltung durchgeführt.
+1
 
-331 Die Einleitung des Nachsteuerverfahrens wird dem Steuerpflichtigen unter Angabe der Gründe schriftlich eröffnet.
-Der Steuerpflichtige hat das Recht, sich vernehmen zu lassen und die Akten einzusehen.
+389 Das Nachsteuerverfahren wird von der kantonalen Steuerverwaltung durchgeführt.
+
 2
 
+390 Die Einleitung des Nachsteuerverfahrens wird dem Steuerpflichtigen unter Angabe der Gründe schriftlich eröffnet.
+
+Der Steuerpflichtige hat das Recht, sich vernehmen zu lassen und die Akten einzusehen.
 3 Ein Verfahren, das beim Tod des Steuerpflichtigen noch nicht eingeleitet oder noch nicht abgeschlossen ist, wird
 
 gegenüber den Erben eingeleitet oder fortgesetzt.
-332 Die Vorschriften über die allgemeinen Verfahrensgrundsätze, über das Veranlagungs- und Rechtsmittelverfahren
-sowie über den Steuerbezug sind sinngemäss anwendbar.
 4
+
+391 Die Vorschriften über die allgemeinen Verfahrensgrundsätze, über das Veranlagungs- und Rechtsmittelverfahren
+
+sowie über den Steuerbezug sind sinngemäss anwendbar.
 
 5.
 
@@ -4398,7 +4329,7 @@ I. Inventarpflicht und Sicherungsmassnahmen
 nur geringes Vermögen vorhanden ist.
 2
 
-333 In das Inventar ist das Vermögen des Erblassers sowie das Vermögen des in ungetrennter Ehe lebenden
+392 In das Inventar ist das Vermögen des Erblassers sowie das Vermögen des in ungetrennter Ehe lebenden
 
 Ehepartners und der unter seiner elterlichen Sorge stehenden minderjährigen Kinder mit Bestand am Todestag
 aufzunehmen.
@@ -4452,26 +4383,24 @@ entmündigter Erben beiwohnen.
 übertragen werden.
 
 6.
-
-BEZUG UND SICHERUNG
-
 Art.
 
+BEZUG UND SICHERUNG
 151
 
 I. Fälligkeit
 
 1 Es werden fällig
 
-334 die Einkommens- und Vermögenssteuern auf Ende Dezember des Steuerjahres; nach diesem allgemeinen
-
 a)
+
+393 die Einkommens- und Vermögenssteuern auf Ende Dezember des Steuerjahres; nach diesem allgemeinen
 
 Fälligkeitstermin in Rechnung gestellte Einkommens- und Vermögenssteuern werden mit der Zustellung der
 definitiven oder provisorischen Veranlagungsverfügung fällig,
-335 die Gewinn- und Kapitalsteuern mit der Zustellung der Veranlagungsverfügung; die Zustellung muss spätestens
-
 b)
+
+394 die Gewinn- und Kapitalsteuern mit der Zustellung der Veranlagungsverfügung; die Zustellung muss spätestens
 
 2 Monate nach Ende des Geschäftsjahres erfolgen,
 c)
@@ -4482,7 +4411,7 @@ die übrigen Steuern sowie die Bussen mit der Zustellung der Veranlagungs- oder 
 
 a)
 
-336 die Steuerpflicht im Kanton endet oder der Konkurs eröffnet wird,
+395 die Steuerpflicht in der Schweiz endet oder der Konkurs eröffnet wird,
 
 b)
 
@@ -4498,8 +4427,8 @@ Art.
 152
 
 II. Bezug
-1. Provisorischer und definitiver Bezug
 
+1. Provisorischer und definitiver Bezug
 1 Ist die Steuer im Zeitpunkt der Fälligkeit noch nicht definitiv veranlagt, wird sie provisorisch auf Grund der
 
 Steuererklärung, der letzten rechtskräftigen Veranlagung oder nach Massgabe des voraussichtlich geschuldeten
@@ -4507,29 +4436,39 @@ Betrages bezogen. Die provisorische Veranlagungsverfügung ist nicht anfechtbar.
 2 Zu wenig bezahlte Beträge werden nachgefordert, zuviel bezahlte Beträge samt Zins zurückerstattet.
 3
 
-337 Das Finanzdepartement setzt für jedes Kalenderjahr den Zinssatz fest. Der Entscheid ist endgültig.
+396 Das Finanzdepartement setzt für jedes Kalenderjahr den Zinssatz fest. Der Entscheid ist endgültig.
 
+4
+
+397 Differenzforderungen des Kantons oder Guthaben der Steuerpflichtigen bis zum Betrag des
+
+Rechnungsminimums 398 werden in der Einkommens- und Vermögenssteuer sowie in der Gewinn- und Kapitalsteuer
+ohne Verzinsung auf das Folgejahr übertragen.
 Art.
+1
 
 153
 
 2. Zahlung
 
-1 Es sind zu bezahlen
+399 Es sind zu bezahlen
 
 a)
 
-338 die Einkommens- und Vermögenssteuern in zwei Raten, deren Termine die Regierung festsetzt,
+die Einkommens- und Vermögenssteuern in zwei Raten, deren Termine die Regierung festsetzt, 400
+beziehungsweise innert 90 Tagen seit Rechnungstellung,
 
 b)
 
-die übrigen Steuern und die Bussen innert 90 Tagen seit der Fälligkeit.
+die übrigen Steuern und die Bussen innert 90 Tagen seit Rechnungstellung.
 
-2 Steht der Wegzug aus dem Kanton bevor, sind sämtliche Steuern und Bussen sofort zu bezahlen.
+2
+
+401 Steht der Wegzug ins Ausland bevor, sind sämtliche Steuern und Bussen sofort zu bezahlen.
 
 3
 
-339 Für verspätete Zahlung ist ein Verzugszins geschuldet. Das Finanzdepartement setzt für jedes Kalenderjahr den
+402 Für verspätete Zahlung ist ein Verzugszins geschuldet. Das Finanzdepartement setzt für jedes Kalenderjahr den
 
 Verzugszins fest; der Entscheid ist endgültig. Verfügungen betreffend die Festsetzung der Verzugszinsen stellen
 Veranlagungsverfügungen im Sinne von Artikel 137 dar.
@@ -4540,75 +4479,100 @@ Art.
 
 3. Zahlungserleichterungen
 
-340 Bei Vorliegen besonderer Verhältnisse kann die Steuerverwaltung für fällige Steuern, Zinsen oder Bussen die
+403 Bei Vorliegen besonderer Verhältnisse kann die Steuerverwaltung für fällige Steuern, Zinsen oder Bussen die
 
 Zahlungsfrist erstrecken oder Ratenzahlungen bewilligen. Sie kann dabei auf die Erhebung eines Verzugszinses
 verzichten. Die Steuerverwaltung entscheidet endgültig.
 2 Es können dabei angemessene Sicherheiten verlangt werden.
 3
 
-341 Nach Einleitung der Betreibung kann auf ein Gesuch um Zahlungserleichterung nicht mehr eingetreten werden.
+404 Nach Einleitung der Betreibung kann auf ein Gesuch um Zahlungserleichterung nicht mehr eingetreten werden.
 
 4
 
-342 Gewährte Zahlungserleichterungen entfallen, wenn ihre Voraussetzungen wegfallen oder wenn die Bedingungen,
+405 Gewährte Zahlungserleichterungen entfallen, wenn ihre Voraussetzungen wegfallen oder wenn die Bedingungen,
 
 an die sie geknüpft sind, nicht erfüllt werden.
 Art.
 
+154a 406
+
+4. Mahnung
+
+1 Wird die Forderung nach Ablauf der Zahlungsfrist nicht beglichen, erlässt die Steuerverwaltung eine Mahnung mit einer
+
+Frist von 10 Tagen.
+2 Geht die Zahlung innert Frist nicht ein, erlässt die Steuerverwaltung eine zweite Mahnung. Für die zweite Mahnung
+
+wird eine Gebühr erhoben, deren Höhe von der Regierung festzulegen ist. 407
+Art.
+1
+
 155
 
-4. Zwangsvollstreckung
+5. Zwangsvollstreckung 408
 
-1 Wird der geschuldete Betrag auf Mahnung hin nicht bezahlt, ist Betreibung einzuleiten.
+409 Wird der geschuldete Betrag auf Mahnung hin nicht bezahlt, ist Betreibung einzuleiten. Die Steuerverwaltung
+
+erhebt eine Betreibungsgebühr, deren Höhe von der Regierung festzulegen ist. 410
 2 Hat der Zahlungspflichtige keinen Wohnsitz in der Schweiz oder wurde Arrest gelegt, kann die Betreibung ohne
 
 vorgängige Mahnung eingeleitet werden.
 3 Die rechtskräftigen Veranlagungen, Verfügungen und Entscheide stehen vollstreckbaren Gerichtsurteilen im Sinne von
 
 Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs gleich.
-4 Die administrative Abschreibung nicht einbringlicher Steuern, Kosten oder Bussen wird in der Vollziehungsverordnung
+411 Steuern, Kosten oder Bussen, deren Bezug von vornherein aussichtslos ist, sind administrativ abzuschreiben. Über
+die administrativen Abschreibungen entscheidet:
+4
 
-geregelt. 343
+a)
+
+die kantonale Steuerverwaltung bis zum Betrag von 10 000 Franken,
+
+b)
+
+das Finanzdepartement für darüber hinausgehende Beträge.
+
 Art.
 
 156
 
-344 III. Erlass
+III. Erlass
+1. Im Allgemeinen 412
 
-1. Im Allgemeinen
 1 Steuern, Kosten oder Bussen können ganz oder teilweise erlassen werden, wenn der Steuerpflichtige in Not geraten ist
 
 oder wenn aus anderen Gründen die Bezahlung des geschuldeten Betrages für ihn eine grosse Härte bedeuten würde.
-345 Das Erlassgesuch ist mit schriftlicher Begründung und unter Beilage der nötigen Beweismittel der kantonalen
-Steuerverwaltung einzureichen. Auf ein Erlassgesuch, das erst nach Einleitung der Betreibung eingereicht wurde, kann
-nicht eingetreten werden.
 2
 
+413 Das Erlassgesuch ist mit schriftlicher Begründung und unter Beilage der nötigen Beweismittel der kantonalen
+
+Steuerverwaltung einzureichen. Auf ein Erlassgesuch, das erst nach Einleitung der Betreibung eingereicht wurde, kann
+nicht eingetreten werden.
 3 Über Erlassgesuche entscheiden
 
 a)
 
-346 die kantonale Steuerverwaltung bis zum Betrag von 5 000 Franken pro Kalenderjahr;
+414 die kantonale Steuerverwaltung bis zum Betrag von 5 000 Franken pro Kalenderjahr;
 
 b)
 
-347 das Finanzdepartement für darüber hinausgehende Beträge .
+415 das Finanzdepartement für darüber hinausgehende Beträge .
 
 c)
 
-... 348
+... 416
 
 Art.
 
-156a 349
+156a 417
 
 2. Besondere Verhältnisse
 
 1 Die Veranlagungsbehörde kann in besonderen Fällen, in denen ein Steuerbezug aussichtslos erscheint und ein
 
 Steuererlass gewährt werden könnte, eine Nullveranlagung erlassen.
-2 Die Regierung regelt die Einzelheiten. 350
+2 Die Regierung regelt die Einzelheiten. 418
 
 Art.
 
@@ -4626,34 +4590,34 @@ Art.
 
 V. Sicherstellung 1. Sicherstellungsverfügung
 
-351 Hat der Steuerpflichtige keinen Wohnsitz in der Schweiz oder erscheint die Bezahlung der von ihm geschuldeten
+419 Hat der Steuerpflichtige keinen Wohnsitz in der Schweiz oder erscheint die Bezahlung der von ihm geschuldeten
 
 Steuer oder Busse als gefährdet, kann die kantonale Steuerverwaltung auch vor rechtskräftiger Feststellung des
 Betrages jederzeit Sicherstellung verlangen.
 2 Die Verfügung hat den sicherzustellenden Betrag anzugeben und ist sofort vollstreckbar. Sie ist einem gerichtlichen
 
 Urteil im Sinne von Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs gleichgestellt.
-2bis 352 Die Sicherstellung muss in Geld, durch Hinterlegung sicherer, marktgängiger Wertschriften, mittels Grundpfand
+2bis 420 Die Sicherstellung muss in Geld, durch Hinterlegung sicherer, marktgängiger Wertschriften, mittels Grundpfand
 
 oder durch Bürgschaft geleistet werden.
 3
 
-353 Die Sicherstellungsverfügung ist dem Steuerpflichtigen schriftlich zu eröffnen und kann mit Beschwerde an das
+421 Die Sicherstellungsverfügung ist dem Steuerpflichtigen schriftlich zu eröffnen und kann mit Beschwerde an das
 
 Verwaltungsgericht weitergezogen werden.
 4
 
-354 Die Beschwerde hemmt die Vollstreckung der Sicherstellungsverfügung nicht.
-
-158a 355
+422 Die Beschwerde hemmt die Vollstreckung der Sicherstellungsverfügung nicht.
 
 Art.
+
+158a 423
 
 2. Arrest
 
 1 Die Sicherstellungsverfügung gilt als Arrestbefehl nach Artikel 274 des Bundesgesetzes über Schuldbetreibung und
 
-Konkurs 356 . Der Arrest wird durch das zuständige Betreibungsamt vollzogen.
+Konkurs 424 . Der Arrest wird durch das zuständige Betreibungsamt vollzogen.
 2 Die Einsprache gegen den Arrestbefehl nach Artikel 278 des Bundesgesetzes über Schuldbetreibung und Konkurs ist
 
 nicht zulässig.
@@ -4668,7 +4632,7 @@ Art.
 kantonalen Steuerverwaltung im Handelsregister gelöscht werden.
 2 Die Zustimmung wird erteilt, wenn alle Steuern und allfällige Bussen bezahlt oder sichergestellt sind.
 
-357 Art.
+425 Art.
 
 160
 
@@ -4677,20 +4641,24 @@ kantonalen Steuerverwaltung im Handelsregister gelöscht werden.
 1 Für die Steuern auf dem Wertzuwachs von Grundstücken besteht ein gesetzliches Pfandrecht gemäss Artikel 130 ff.
 
 EGzZGB.
+
 2 Der Käufer kann von der Steuerverwaltung Auskunft über die anfallenden Steuern und vom Verkäufer hierfür
 
 Sicherstellung verlangen. Kommt der Verkäufer dieser Aufforderung nicht nach, kann der Käufer die mutmassliche
 Steuer aus dem Kaufpreis sicherstellen.
-3 Die Parteien sind nach den Bestimmungen der Vollziehungsverordnung 358 auf das Pfandrecht aufmerksam zu
+3
 
-machen.
+426 Die Urkundsperson macht die Parteien ausdrücklich auf den Bestand des gesetzlichen Pfandrechts für
+
+Wertzuwachssteuern aus der aktuellen und aus früheren Handänderungen aufmerksam. Dies ist im
+Veräusserungsvertrag festzuhalten.
 Art.
 
-161 359
+161 427
 
 Art.
 
-162 360
+162 428
 
 Art.
 
@@ -4721,53 +4689,72 @@ Art.
 
 II. Kantonale Steuerverwaltung
 
-361 Der Vollzug dieses Gesetzes obliegt der kantonalen Steuerverwaltung, soweit die nachstehenden Vorschriften
+429 Der Vollzug dieses Gesetzes obliegt der kantonalen Steuerverwaltung, soweit die nachstehenden Vorschriften
 
 nichts anderes bestimmen.
-2 ... 362
+2
+
+430 Sie ist auch zuständig für die nach den Bestimmungen des Gemeinde- und Kirchensteuergesetzes übertragenen
+
+Aufgaben, soweit die nachstehenden Vorschriften nichts anderes bestimmen.
+Art.
+
+166 431
+
+III. Vollzug von Bundesrecht
+
+1 Die kantonale Steuerverwaltung ist das Verrechnungssteueramt im Sinne des Bundesgesetzes über die
+
+Verrechnungssteuer 432 und die kantonale Verwaltung für die direkte Bundessteuer im Sinne des
+Bundessteuergesetzes 433 .
+2 Die Veranlagung der direkten Bundessteuer erfolgt zusammen mit der Kantonssteuer durch die für Letztere
+
+zuständigen Behörden.
+3 Das Verwaltungsgericht ist die Rekurskommission im Sinne des Verrechnungssteuergesetzes 434 beziehungsweise
+
+des Bundessteuergesetzes 435 .
+4 Die Organe der Strafrechtspflege 436 sind für die Verfolgung und Beurteilung von Steuervergehen zuständig.
 
 Art.
 
-166 363
+167 437
 
 Art.
 
-167 364
+168 438
 
 Art.
-
-168 365
-
-Art.
-1
 
 169
 
-III. Gemeinden
+IV. Gemeinden
 1. Mitwirkung
 
-366 Die Gemeinden sind verpflichtet,
-367 die in der Vollziehungsverordnung 368 vorgeschriebenen Vorbereitungsarbeiten ohne Entschädigung zu
+1 Die Gemeinden sind verpflichtet,
 
 a)
 
-erledigen,
+439 die in den Ausführungsbestimmungen der Regierung 440 vorgeschriebenen Vorbereitungsarbeiten ohne
+
+Entschädigung zu erledigen,
 b)
 
-die von der kantonalen Steuerverwaltung veranlagten Steuern und die Verzugszinsen einzuziehen und sofort
-abzuliefern, sofern sie von der kantonalen Steuerverwaltung mit dem Bezug der Steuern betraut wurden,
+441 die von der zuständigen Behörde veranlagten Steuern und die Verzugszinsen einzuziehen und sofort
 
+abzuliefern, sofern sie von der kantonalen Steuerverwaltung mit dem Bezug der Steuern betraut wurden,
 c)
 
-369 für die Veranlagung der Einkommens- und Vermögenssteuern zu sorgen sowie ausstehende Steuerforderungen
+442 für die Veranlagung der Einkommens- und Vermögenssteuern zu sorgen sowie ausstehende Steuerforderungen
 
-zu beziehen und ohne Verzug abzuliefern, wenn der Steuerpflichtige den Kanton offensichtlich dauernd verlassen
-will (Artikel 151 Absatz 2 Litera a),
+zu beziehen und ohne Verzug abzuliefern, wenn der Steuerpflichtige die Schweiz offensichtlich dauernd
+verlassen will (Artikel 151 Absatz 2 Litera a),
+
+443 die Quellensteuern gemäss Artikel 98 sowie Artikel 100 zu erheben und sofort abzuliefern.
+
 d)
+2
 
-die Quellensteuern gemäss Artikel 98 sowie Artikel 100 zu erheben und sofort abzuliefern.
-
-2 ... 370
+444 Absatz 1 gilt sinngemäss auch für die direkte Bundessteuer.
 
 Art.
 1
@@ -4776,22 +4763,43 @@ Art.
 
 2. Mitarbeit bei der Veranlagung
 
-371 Die Gemeinde kann im Einvernehmen mit der kantonalen Steuerverwaltung bei der Veranlagung der Einkommens-
+445 Die Gemeinde kann im Einvernehmen mit der kantonalen Steuerverwaltung bei der Veranlagung der Einkommens-
 
-und Vermögenssteuern mitarbeiten.
+und Vermögenssteuern mitarbeiten. 446
 2
 
-372 Der Umfang der Mitarbeit 373 wird auf Antrag der Gemeinde durch die kantonale Steuerverwaltung festgelegt.
+447 Der Umfang der Mitarbeit 448 wird auf Antrag der Gemeinde durch die kantonale Steuerverwaltung festgelegt.
+
+3
+
+449 Im Rahmen ihrer Mitarbeit kann die Gemeinde
+
+a)
+
+selbständig Veranlagungsverfügungen für Bund, Kanton, Gemeinde sowie Landeskirchen und Kirchgemeinden
+erlassen,
+
+b)
+
+Ordnungsbussen verfügen,
+
+c)
+
+Einspracheentscheide erlassen.
+
+450 Die Mitarbeitenden der Gemeinden sind im Rahmen ihrer Tätigkeit zeichnungsberechtigt. Der Vorsteher der
+Steuerverwaltung regelt die Einzelheiten.
+4
 
 Art.
 
-171 374
+171 451
 
 3. Entschädigung
 
 1 Die Gemeinde erhält für die Veranlagung der Einkommens- und Vermögenssteuern eine Entschädigung nach den
 
-Bestimmungen der regierungsrätlichen Ausführungsbestimmungen 375 . Die Entschädigung ist nach den effektiven
+Bestimmungen der regierungsrätlichen Ausführungsbestimmungen 452 . Die Entschädigung ist nach den effektiven
 Leistungen und unter Berücksichtigung der Aufwendungen der Gemeinde zu bemessen. Die Regierung kann für alle
 Gemeinden zusammen maximal 2 Prozent des Kantonssteuerertrages aus der Einkommens- und Vermögenssteuer
 ausrichten.
@@ -4804,6 +4812,10 @@ für den Steuereinzug nach Artikel 169 Absatz 1 Litera b und c 1/2 Prozent der v
 b)
 
 für die Erhebung der Quellensteuern nach Artikel 169 Absatz 1 Litera d 2 Prozent der abgelieferten Steuern.
+
+3
+
+453 Absatz 2 gilt sinngemäss auch für die direkte Bundessteuer
 
 Art.
 
@@ -4837,11 +4849,11 @@ macht, dass er mit diesem in offensichtlicher Feindschaft oder in geschäftliche
 
 VIII.
 
-Strafbestimmungen 376
+Strafbestimmungen
 
 Art.
 
-173 377 I. Übertretungen
+173 454 I. Übertretungen
 1. Verletzung von Verfahrenspflichten
 
 Wer einer Pflicht, die ihm nach den Vorschriften dieses Gesetzes oder nach einer auf Grund dieses Gesetzes
@@ -4849,7 +4861,7 @@ getroffenen Anordnung obliegt, trotz Mahnung vorsätzlich oder fahrlässig nicht
 1000 Franken, in schweren Fällen oder im Wiederholungsfall bis zu 10 000 Franken bestraft.
 Art.
 
-174 378 2. Steuerhinterziehung
+174 455 2. Steuerhinterziehung
 a. Vollendete Begehung
 
 1 Mit Busse wird bestraft:
@@ -4895,9 +4907,9 @@ Steuerhinterziehung bewirkt oder an einer solchen mitwirkt, wird, ohne Rücksich
 Steuerpflichtigen, mit Busse bestraft.
 2
 
-379 Die Busse beträgt bis zu 10 000 Franken, in schweren Fällen oder im Wiederholungsfall bis zu 50 000 Franken.
+456 Die Busse beträgt bis zu 10 000 Franken, in schweren Fällen oder im Wiederholungsfall bis zu 50 000 Franken.
 
-176a 380
+176a 457
 
 Art.
 
@@ -4928,17 +4940,18 @@ Art.
 1 Werden mit Wirkung für eine juristische Person Verfahrenspflichten verletzt, Steuern hinterzogen oder Steuern zu
 
 hinterziehen versucht, wird die juristische Person gebüsst.
-381 Werden im Geschäftsbereich einer juristischen Person Teilnahmehandlungen (Anstiftung, Gehilfenschaft,
-Mitwirkung) an Steuerhinterziehungen Dritter begangen, ist Artikel 176 auf die juristische Person anwendbar.
 2
 
+458 Werden im Geschäftsbereich einer juristischen Person Teilnahmehandlungen (Anstiftung, Gehilfenschaft,
+
+Mitwirkung) an Steuerhinterziehungen Dritter begangen, ist Artikel 176 auf die juristische Person anwendbar.
 3
 
-382 Die Bestrafung der handelnden Organe oder Vertreter nach Artikel 176 bleibt vorbehalten.
+459 Die Bestrafung der handelnden Organe oder Vertreter nach Artikel 176 bleibt vorbehalten.
 
 4
 
-383 Bei Körperschaften und Anstalten des ausländischen Rechts und bei ausländischen Personengesamtheiten ohne
+460 Bei Körperschaften und Anstalten des ausländischen Rechts und bei ausländischen Personengesamtheiten ohne
 
 juristische Persönlichkeit gelten die Absätze 1 bis 3 sinngemäss.
 Art.
@@ -4947,19 +4960,20 @@ Art.
 
 5. Erben
 
-1 ... 384
-2 ... 385
-3 ... 386
+1 ... 461
+2 ... 462
+3 ... 463
 
 Art.
 
-178a 387
+178a 464
 
 6. Ehegatten
 
 1 Der in rechtlich oder tatsächlich ungetrennter Ehe lebende Steuerpflichtige wird nur für die Hinterziehung seiner
 
 eigenen Steuerfaktoren gebüsst. Vorbehalten bleibt Artikel 176.
+
 2 Jedem Ehegatten steht der Nachweis offen, dass die Hinterziehung seiner Steuerfaktoren durch den anderen
 
 Ehegatten ohne sein Wissen erfolgte oder dass er ausserstande war, die Hinterziehung zu verhindern. Gelingt dieser
@@ -4983,28 +4997,29 @@ Einstellung der Untersuchung auferlegt werden, wenn er die Strafverfolgung durch
 oder die Untersuchung wesentlich erschwert oder verzögert hat.
 4
 
-388 Im übrigen sind die im ordentlichen Veranlagungsverfahren anwendbaren Bestimmungen über die
+465 Im übrigen sind die im ordentlichen Veranlagungsverfahren anwendbaren Bestimmungen über die
 
 Verfahrensrechte des Steuerpflichtigen und die Mitwirkungspflichten von Drittpersonen und Amtsstellen sinngemäss
 anwendbar. Gegen die Strafverfügung können die gleichen Rechtsmittel erhoben werden wie gegen eine ordentliche
 Veranlagungsverfügung.
-389 Handelt es sich beim Gegenstand des Strafverfahrens nicht um einen Bagatellfall und bietet dieser in tatsächlicher
+5
+
+466 Handelt es sich beim Gegenstand des Strafverfahrens nicht um einen Bagatellfall und bietet dieser in tatsächlicher
+
 oder rechtlicher Hinsicht Schwierigkeiten, denen der Angeschuldigte nicht gewachsen ist, wird diesem auf sein Begehren
 hin ein amtlicher Verteidiger bestellt, wenn er nicht über die Mittel zur Bezahlung eines Verteidigers verfügt. Über das
 Begehren entscheidet das Finanz- und Militärdepartement.
-5
-
 Art.
-1
 
 180
 
 8. Behörden
 
-390 Die kantonale Steuerverwaltung beurteilt Übertretungen wegen Verletzung von Verfahrenspflichten sowie wegen
-
+467 Die kantonale Steuerverwaltung beurteilt Übertretungen wegen Verletzung von Verfahrenspflichten sowie wegen
 versuchter und vollendeter Steuerhinterziehung.
-2 ... 391
+1
+
+2 .... 468
 
 Art.
 1
@@ -5013,7 +5028,7 @@ Art.
 
 9. Verfolgungsverjährung
 
-392 Die Strafverfolgung verjährt:
+469 Die Strafverfolgung verjährt:
 
 a)
 
@@ -5028,15 +5043,14 @@ oder unvollständig veranlagt wurde oder der Steuerabzug an der Quelle nicht ges
 Jahre nach Ablauf des Kalenderjahres, in dem eine unrechtmässige Rückerstattung oder ein ungerechtfertigter
 Erlass erwirkt wurde oder Vermögenswerte im Inventarverfahren verheimlicht oder beiseite geschafft wurden.
 
-2
-
-393 Die Verjährung wird durch jede Strafverfolgungshandlung gegenüber dem Steuerpflichtigen oder gegenüber einer
-
+470 Die Verjährung wird durch jede Strafverfolgungshandlung gegenüber dem Steuerpflichtigen oder gegenüber einer
 der in Artikel 176 genannten Personen unterbrochen. Die Unterbrechung wirkt sowohl gegenüber dem Steuerpflichtigen
 wie gegenüber diesen andern Personen. Mit jeder Unterbrechung beginnt die Verjährungsfrist neu zu laufen; sie kann
 aber insgesamt nicht um mehr als die Hälfte ihrer ursprünglichen Dauer verlängert werden.
-3 ... 394
-4 ... 395
+2
+
+3 ... 471
+4 ... 472
 
 Art.
 
@@ -5049,43 +5063,42 @@ Art.
 sind.
 2
 
-396 Artikel 126 Absätze 2 bis 4 bleiben vorbehalten.
+473 Artikel 126 Absätze 2 bis 4 bleiben vorbehalten.
 
 Art.
-
-182a 397 II. Vergehen
-1. Steuerbetrug
-
 1
 
-398 Wer zum Zwecke der Steuerhinterziehung im Sinne von Artikel 174 bis 176 gefälschte, verfälschte oder inhaltlich
+182a 474 II. Vergehen
+1. Steuerbetrug
+
+475 Wer zum Zwecke der Steuerhinterziehung im Sinne von Artikel 174 bis 176 gefälschte, verfälschte oder inhaltlich
 
 unwahre Urkunden wie Geschäftsbücher, Bilanzen, Erfolgsrechnungen, Lohnausweise oder andere Bescheinigungen
 Dritter zur Täuschung gebraucht, wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.
 2 Die Bestrafung wegen Steuerhinterziehung bleibt vorbehalten.
 
-183 399
+183 476
 
 Art.
-1
 
 2. Veruntreuung von Quellensteuern
 
-400 Wer zum Steuerabzug an der Quelle verpflichtet ist und abgezogene Steuern zu seinem oder eines andern Nutzen
-
+477 Wer zum Steuerabzug an der Quelle verpflichtet ist und abgezogene Steuern zu seinem oder eines andern Nutzen
 verwendet, wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.
+1
+
 2 Werden Quellensteuern im Geschäftsbereich einer juristischen Person, einer Personenunternehmung, einer
 
 Körperschaft oder Anstalt des öffentlichen Rechts veruntreut, ist Absatz 1 auf die Personen anwendbar, die für sie
 gehandelt haben oder hätten handeln sollen.
-183a 401
+183a 478
 
 Art.
 
 3. Verfahren
 
-Das Verfahren richtet sich nach den Vorschriften des Gesetzes über die Strafrechtspflege. 402
-183b 403
+Das Verfahren richtet sich nach den Vorschriften des Gesetzes über die Strafrechtspflege.479
+183b 480
 
 Art.
 
@@ -5100,7 +5113,7 @@ unterbrochen. Die Unterbrechung wirkt gegenüber allen Beteiligten. Mit jeder Un
 neu zu laufen; sie kann aber insgesamt nicht um mehr als fünf Jahre hinausgeschoben werden.
 IX.
 
-Schluss- und Übergangsbestimmungen 404
+Schluss- und Übergangsbestimmungen
 
 Art.
 
@@ -5111,11 +5124,11 @@ I. Anpassung bisherigen Rechts
 
 1 In Artikel 2 Absatz 1 des Gesetzes über die Erhebung einer Kultussteuer von den juristischen Personen vom 26.
 
-Oktober 1958 405 werden die Worte «Vermögens- und Erwerbssteuer» ersetzt durch «Gewinn- und Kapitalsteuer».
+Oktober 1958 481 werden die Worte «Vermögens- und Erwerbssteuer» ersetzt durch «Gewinn- und Kapitalsteuer».
 2. Finanzsausgleichsgesetz
 2
 
-406 Das Gesetz über den interkommunalen Finanzausgleich vom 26. September 1993 wird wie folgt abgeändert:
+482 Das Gesetz über den interkommunalen Finanzausgleich vom 26. September 1993 wird wie folgt abgeändert:
 
 a)
 
@@ -5145,40 +5158,52 @@ e)
 Artikel 22 Litera a) aa: der Einkommens- und Vermögenssteuer der natürlichen Personen und der Gewinn- und
 Kapitalsteuer der juristischen Personen zum kantonalen Ansatz.
 
-3 ... 407
+3 ... 483
 
 4. Wasserrechtsgesetz
 4
 
-408 Das Wasserrechtsgesetz des Kantons Graubünden vom 12. März 1995 wird wie folgt geändert:
+484 Das Wasserrechtsgesetz des Kantons Graubünden vom 12. März 1995 wird wie folgt geändert:
 
 Artikel 33 Absatz 4: Der Kanton erhebt bei Werken mit einer installierten Leistung von über 300 kW eine
-
 Wasserwerksteuer in der Höhe der Hälfte des jeweiligen bundesrechtlichen Wasserzinsmaximums. In besonderen Fällen
+
 kann der Kanton auf die Ausschöpfung des Maximums verzichten.
 5. Einführungsgesetz zum ZGB
 5
 
-409 Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 12. Juni 1994 wird wie folgt geändert:
+485 Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 12. Juni 1994 wird wie folgt geändert:
 
 Artikel 130 Absatz 2: Pfandrechte, die allen anderen vorgehen, haben unter sich den gleichen Rang. Die übrigen
 gesetzlichen Pfandrechte erhalten den Rang nach Massgabe ihrer Entstehung.
 Art.
 
-185
+185 486
 
-II. Vollziehungsverordnung
-
-Der Grosse Rat erlässt die zum Vollzug dieses Gesetzes erforderlichen Vorschriften 410 , soweit nicht das Gesetz oder
-ein grossrätlicher Erlass die Regierung dazu ermächtigt.
 Art.
 
 186
 
-III. Rückvergütung für Arbeitsbeschaffungsreserven
+1
 
-Begünstigt der Bund die Bildung von Arbeitsbeschaffungsreserven der privaten Wirtschaft durch Steuererleichterungen,
-kann der Grosse Rat Bestimmungen über Steuererleichterungen für solche Reserven erlassen. 411
+III. Arbeitsbeschaffungsreserven 487
+
+488 Der Kanton fördert die Bildung von Arbeitsbeschaffungsreserven in sinngemässer Anwendung der jeweils
+
+geltenden Bestimmungen des Bundesrechts 489
+2
+
+490 Die Einlagen gelten als geschäftsmässig begründete Aufwendungen.
+
+3
+
+491 Die Arbeitsbeschaffungsreserven sind den aus versteuertem Einkommen oder Ertrag gebildeten offenen Reserven
+
+gleichgestellt.
+4
+
+492 Die Regierung regelt die Einzelheiten. 493 Sie kann die Zahl der Arbeitnehmer auf zehn herabsetzen.
+
 Art.
 
 187
@@ -5199,7 +5224,7 @@ massgebend ist.
 Recht, wenn dieses Gesetz nicht milder ist.
 Art.
 
-187a 412
+187a 494
 
 2. Liquidation von Immobiliengesellschaften
 
@@ -5217,7 +5242,7 @@ Beteiligungsabzug gewährt, kann die Steuerermässigung nicht gewährt werden.
 
 Art.
 
-187b 413
+187b 495
 
 3. Steueraufschubtatbestände
 
@@ -5229,19 +5254,18 @@ Kanton wird einer Realisierung gleichgesetzt.
 2 Artikel 88a findet sinngemäss Anwendung.
 3
 
-414 Auf Vermögensübertragungen im Konzern oder auf eine Tochtergesellschaft, die vor Inkrafttreten dieser
+496 Auf Vermögensübertragungen im Konzern oder auf eine Tochtergesellschaft, die vor Inkrafttreten dieser
 
-Teilrevision nach den Regeln des Fusionsgesetzes 415 behandelt wurden, finden Artikel 83 Absatz 2 und 4 sinngemäss
+Teilrevision nach den Regeln des Fusionsgesetzes 497 behandelt wurden, finden Artikel 83 Absatz 2 und 4 sinngemäss
 Anwendung.
 Art.
 
-187c 416
+187c 498
 
 Liegenschaftenvermittler
 
 Die Steuerpflicht nach Artikel 7 und Artikel 75 Absatz 1 umfasst auch Personen, die im Kanton gelegene Grundstücke
 vermitteln.
-
 Art.
 
 188
@@ -5257,7 +5281,7 @@ den Kalenderjahren 1985 und 1986.
 hineinreicht.
 Art.
 
-188a 417
+188a 499
 
 b. Wechsel zur Präponderanzmethode
 
@@ -5272,7 +5296,7 @@ Präponderanzmethode dem Geschäftsvermögen zugeordnet, gilt als Erlös im Sinn
 Vermögensobjekt in der Unternehmung aktiviert wird.
 Art.
 
-188b 418
+188b 500
 
 c. Jahressteuer
 
@@ -5286,7 +5310,7 @@ Bezugsrechten, die dem Privatvermögen zugehören und für Genugtuungsabfindunge
 den Bestimmungen dieser Teilrevision.
 Art.
 
-188c 419
+188c 501
 
 d. Leistungen aus BVG
 
@@ -5313,7 +5337,7 @@ gleichgestellt; dasselbe gilt für die Leistungen von Dritten, wenn der Steuerpf
 Erbgang, Vermächtnis oder Schenkung erworben hat.
 Art.
 
-188d 420
+188d 502
 
 e. Wechsel der zeitlichen Bemessung
 
@@ -5321,9 +5345,8 @@ e. Wechsel der zeitlichen Bemessung
 2 Die ausserordentlichen Einkünfte, die in den Jahren 1999 und 2000 oder in einem in diesen Jahren abgeschlossenen
 
 Geschäftsjahr erzielt werden, werden mit einer Jahressteuer nach den Bestimmungen des bisherigen Steuergesetzes
-erfasst 421 . Aufwendungen, die mit der Erzielung der ausserordentlichen Einkünfte unmittelbar zusammenhängen,
-können abgezogen werden. Die Jahressteuer wird zum Satz des Gesamteinkommens der Jahre 1999 und 2000
-erhoben.
+erfasst. Aufwendungen, die mit der Erzielung der ausserordentlichen Einkünfte unmittelbar zusammenhängen, können
+abgezogen werden. Die Jahressteuer wird zum Satz des Gesamteinkommens der Jahre 1999 und 2000 erhoben.
 3 Als ausserordentliche Einkünfte gelten insbesondere Kapitalabfindungen für wiederkehrende Leistungen oder bei
 
 Beendigung des Arbeitsverhältnisses, aussergewöhnliche Lohnbestandteile, aperiodische Vermögenszugänge wie
@@ -5336,7 +5359,7 @@ andere ausserordentliche Erträge aus selbständiger Erwerbstätigkeit.
 sind von den für die Steuerperiode 2001 und 2002 zugrunde gelegten steuerbaren Einkommen zusätzlich abzuziehen,
 solange die Steuerpflicht im Kanton besteht.
 
-4bis 422 Verlegt eine natürliche Person ihren steuerrechtlichen Wohnsitz im Jahre 2001 innerhalb der Schweiz, werden die
+4bis 503 Verlegt eine natürliche Person ihren steuerrechtlichen Wohnsitz im Jahre 2001 innerhalb der Schweiz, werden die
 
 ausserordentlichen Aufwendungen der Jahre 1999/2000 vom steuerbaren Einkommen der Steuerperiode 1999/2000 in
 Abzug gebracht; bereits rechtskräftige Veranlagungen werden in Wiedererwägung gezogen.
@@ -5365,7 +5388,7 @@ ausserordentlichen Einkünfte sind separat zu bezeichnen.
 Selbständigerwerbenden sowie das Vermögen von Nichterwerbstätigen für die Ausgleichskassen.
 Art.
 
-188e 423
+188e 504
 
 f. Wechsel der Steuerpflicht
 
@@ -5375,19 +5398,34 @@ andern Kanton aufgeteilt, falls der andere Kanton die zeitliche Bemessung gemäs
 Vergangenheitsbemessung vornimmt oder keine Artikel 70 entsprechende Bestimmung kennt.
 Art.
 
-188f 424
+188f 505
 
 g. Nachlasssteuer: Erbvorbezug
 
 1 Vor dem 1. Januar 2001 vollzogene Erbvorbezüge unter Ehegatten werden per 31. Dezember 2000 besteuert.
 
 Für die Bewertung des Vorempfanges sind die Verhältnisse zur Zeit der Ausrichtung massgebend.
-2 Vorempfänge auf Rechnung künftiger Erbschaft, die vor dem 1. Januar 2001 ausgerichtet und noch nicht besteuert
-wurden, werden im Zeitpunkt des Erbgangs zusammen mit dem übrigen Nachlass besteuert. Für die Bewertung des
-Vorempfanges sind die Verhältnisse zur Zeit der Ausrichtung massgebend.
+2
+
+506 Die noch nicht besteuerten Erbvorbezüge an die Nachkommen und an diesen gleichgestellte Personen werden mit
+
+dem Inkrafttreten dieser Teilrevision besteuert. Die Besteuerung erfolgt nach den vor dem Inkrafttreten der Teilrevision
+geltenden Steuersätzen zum Wert im Zeitpunkt der Ausrichtung des Vorempfangs.
+3
+
+507 Um Härten zu vermeiden, gewährt die Steuerverwaltung grosszügige Zahlungsfristen. Sie kann dabei auf die
+
+Erhebung eines Verzugszinses verzichten.
+4
+
+508 Andere Vorempfänge auf Rechnung künftiger Erbschaft, die vor dem 1. Januar 2001 ausgerichtet und noch nicht
+
+besteuert wurden, werden im Zeitpunkt des Erbgangs zusammen mit dem übrigen Nachlass besteuert. Die Besteuerung
+erfolgt nach den vor dem Inkrafttreten der Teilrevision geltenden Steuersätzen zum Wert im Zeitpunkt der Ausrichtung
+des Vorempfangs.
 Art.
 
-188g 425
+188g 509)
 
 h. Erbenhaftung
 
@@ -5417,9 +5455,10 @@ betreffenden Geschäftsbetrieb üblichen Abschreibungen.
 4 Die Jahressteuer wird auf Grund einer besonderen Steuererklärung veranlagt. Die verfahrens- und strafrechtlichen
 
 Bestimmungen dieses Gesetzes sind sinngemäss anwendbar.
+
 Art.
 
-189a 426
+189a 510
 
 b. Steuern als Aufwand
 
@@ -5429,10 +5468,9 @@ begründeten Aufwand dar.
 2 Entfällt die vertragliche Regelung für die Kraftwerkgesellschaften, stellen nur die für die nachfolgenden Geschäftsjahre
 
 geschuldeten Steuern geschäftsmässig begründeten Aufwand dar.
-
 Art.
 
-189b 427
+189b 511
 
 c. Stockwerkeigentümergemeinschaften
 
@@ -5452,7 +5490,7 @@ diesem Gesetz erhobene Steuer angerechnet.
 
 Art.
 
-191 428
+191 512
 
 Art.
 
@@ -5473,12 +5511,17 @@ V. Inkrafttreten und Aufhebung bisherigen Rechts
 2 Mit dem Inkrafttreten dieses Gesetzes sind die damit in Widerspruch stehenden Bestimmungen anderer Erlasse
 
 aufgehoben.
-3 Insbesondere ist das Steuergesetz vom 21. Juni 1964 429 mit den seitherigen Änderungen aufgehoben, soweit dieses
+3 Insbesondere ist das Steuergesetz vom 21. Juni 1964 513 mit den seitherigen Änderungen aufgehoben, soweit dieses
 
 Gesetz nichts anderes bestimmt.
 4 Ist in Bestimmungen des kantonalen Rechtes auf Vorschriften verwiesen, die durch das vorliegende Gesetz
 
 aufgehoben wurden, sind diese Verweisungen auf die entsprechenden Bestimmungen dieses Gesetzes zu beziehen.
+5
+
+514 Das Gesetz über die Erhebung einer Kultussteuer von den juristischen Personen vom 26. Oktober 1958 wird
+
+aufgehoben 515
 Endnoten
 1
 
@@ -5496,46 +5539,47 @@ Fassung gemäss Volksbeschluss vom 13. Juni 1999; B vom 17. November 1998, 209; 
 
 4
 
-Einfügung gemäss Art. 104 Ziff. 2 Strassengesetz, BR 807.100
+Aufgehoben gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 5
+
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+6
+
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+7
+
+Bundesgesetz über die direkte Bundessteuer (DBG) vom 14. Dezember 1990, SR 642.11
+
+9
 
 Einfügung gemäss Volksbeschluss vom 10. März 1996; B vom 11. Mai 1995, 89; GRP 1995/96, 284; auf 1. Januar 1997 in
 Kraft getreten
 
-6
+10
 
 Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 6.
 Februar 2007 rückwirkend auf den 1. Januar 2007 in Kraft gesetzt
 
-8
-
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
-
-9
-
-Fassung gemäss Volksbeschluss vom 13. Juni 1999, siehe FN zu Art. 1 lit. b
-
-10
-
-Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999, siehe FN zu Art. 1 lit. b
-
-11
-
-Einfügung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3319, am 1. Januar
-2007 in Kraft getreten.
-
 12
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999, siehe FN zu Art. 1 lit. b
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
 
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 13
 
-Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999, siehe FN zu Art. 1lit. b
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 14
 
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Dezember 2007 in Kraft gesetzt
 
 15
 
@@ -5543,51 +5587,59 @@ Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 16
 
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Dezember 2007 in Kraft gesetzt
 
 17
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999, siehe FN zu Art. 1 lit. b
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 18
 
-Art. 1 GVV (Grossrätliche Vollziehungsverordnung, AGS 1987, 1706)
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 19
 
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 20
 
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Landesindex der Konsumentenpreise Basis Dezember 2005 = 100 Punkte
 
 21
 
-Art. 1a GVV
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 22
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999, siehe FN zu Art. 1 lit. b
+Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999, siehe FN zu Art. 1 lit. b
 
 23
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999, siehe FN zu Art. 1 lit. b
+Aufgehoben gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 24
 
-Einfügung gemäss Volksbeschluss vom 13. Juni 1999, siehe FN zu Art. 1 lit. b
+Einfügung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3319, am 1. Januar
+2007 in Kraft getreten.
 
 25
 
-Art. 2 Abs. 1 GVV
+Fassung gemäss Volksbeschluss vom 13. Juni 1999, siehe FN zu Art. 1 lit. b
 
 26
 
-Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999, siehe FN zu Art. 1 lit. b
+Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999, siehe FN zu Art. 1lit. b
 
 27
 
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 28
 
@@ -5595,11 +5647,11 @@ Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 29
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999, siehe FN zu Art. 1 lit. b
+Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 30
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999, siehe FN zu Art. 1 lit. b
+Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 31
 
@@ -5607,28 +5659,39 @@ Fassung gemäss Volksbeschluss vom 13. Juni 1999, siehe FN zu Art. 1 lit. b
 
 32
 
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Aufgehoben gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 33
 
-Fassung gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP 2004/2005, 157; mit RB vom 6. Dezember 2004
-auf den 1. Januar 2005 in Kraft gesetzt.
+Aufgehoben gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 34
 
-Art. 3 GVV
+Aufgehoben gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 35
 
-Art. 4 GVV
+Fassung gemäss Volksbeschluss vom 13. Juni 1999, siehe FN zu Art. 1 lit. b
 
 36
 
-Art. 5 GVV
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 37
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Art. 2 ABzStG; BR 720.015
+
+38
+
+Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999, siehe FN zu Art. 1 lit. b
+
+39
+
+Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 40
 
@@ -5636,50 +5699,55 @@ Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 41
 
-Art. 7a GVV
+Fassung gemäss Volksbeschluss vom 13. Juni 1999, siehe FN zu Art. 1 lit. b
 
 42
 
-Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss Volksbeschluss vom 13. Juni 1999, siehe FN zu Art. 1 lit. b
 
 43
 
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Fassung gemäss Volksbeschluss vom 13. Juni 1999, siehe FN zu Art. 1 lit. b
 
 44
 
-Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
 
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 45
-
-Fassung gemäss GRB vom 18. Oktober 2005; B vom 29. August 2005, 947; GRP 2005/2006, 543; Mit RB vom 13.
-Februar 2006 rückwirkend auf den 1. Januar 2006 in Kraft gesetzt.
-
-46
-
-Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 6.
-Februar 2007 rückwirkend auf den 1. Januar 2007 in Kraft gesetzt
-
-47
-
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-
-48
-
-Art. 10a GVV
-
-50
-
-Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 6.
-Februar 2007 rückwirkend auf den 1. Januar 2007 in Kraft gesetzt
-
-52
 
 Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
+46
+
+Fassung gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP 2004/2005, 157; mit RB vom 6. Dezember 2004
+auf den 1. Januar 2005 in Kraft gesetzt.
+
+47
+
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+48
+
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
+50
+
+Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+
+51
+
+Art. 4 AbzStG; 720.015
+
+52
+
+Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
 53
 
-Art. 11 GVV
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 54
 
@@ -5687,63 +5755,63 @@ Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 55
 
-Art. 12 ff. RAB zum Steuergesetz; BR 720.015
+Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 56
 
-Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss GRB vom 18. Oktober 2005; B vom 29. August 2005, 947; GRP 2005/2006, 543; Mit RB vom 13.
+Februar 2006 rückwirkend auf den 1. Januar 2006 in Kraft gesetzt.
 
 57
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 6.
+Februar 2007 rückwirkend auf den 1. Januar 2007 in Kraft gesetzt
 
 58
 
-Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-
-59
-
-Aufgehoben gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 60
 
-Aufgehoben gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
-
-61
-
-Aufgehoben gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 6.
+Februar 2007 rückwirkend auf den 1. Januar 2007 in Kraft gesetzt
 
 62
 
-Aufgehoben gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 63
 
-Aufgehoben gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt
 
 64
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 65
 
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1; mit der Einfügung von Abs. 2 auf den 1.
+Januar 2008 neue Absatznumerierung (bisher Absatz 2)
 
 66
 
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Art. 5 ff. ABzStG; BR 720.015
 
 67
 
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 68
 
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Art. 10 ABzStG; BR 720.015
 
 69
 
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b; mit der Einfügung der Abs. 2 und 4 auf
+den 1. Januar 2008 neue Absatznumerierung (bisher Absatz 3)
 
 70
 
@@ -5751,31 +5819,31 @@ Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 71
 
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 72
 
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe zu Art. 1
+Aufgehoben gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 73
 
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Aufgehoben gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 74
 
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Aufgehoben gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 75
 
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Aufgehoben gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 76
 
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Aufgehoben gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 77
 
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 78
 
@@ -5787,107 +5855,106 @@ Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 80
 
-Einfügung gemäss Art. 14 Ziff. 2 Gesetz über die Spielautomaten und Spielbetriebe, BR 935.600
+Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 81
 
-Art. 13 GVV
+Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 82
 
-Art. 17, RAB zum Steuergesetz; BR 720.015
+Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 83
 
-Art. 14 GVV
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 84
 
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe Fussnote zu Art. 1
+Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 85
 
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe Fussnote zu Art. 1
+Fassung gemäss Volksbeschluss vom 10. März 1996; siehe zu Art. 1
 
 86
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 87
 
-SR 831.40
+Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 88
 
-Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 89
 
-Einfügung gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP 2004/2005, 157; mit RB vom 6. Dezember
-2004 auf den 1. Januar 2005 in Kraft gesetzt.
+Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 90
 
-Art. 15 Abs. 1 GVV
+Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 91
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 92
 
-Art. 15 Abs. 2–3 GVV
+Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 93
 
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Einfügung gemäss Art. 14 Ziff. 2 Gesetz über die Spielautomaten und Spielbetriebe, BR 935.600
 
 94
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 95
 
-Einfügung gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP 2004/2005, 157; mit RB vom 6. Dezember
-2004 auf den 1. Januar 2005 in Kraft gesetzt.
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 96
 
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Art. 11 ABzStG; BR 720.015
 
 97
 
-Art. 16 Abs. 1 GVV
+Fassung gemäss Volksbeschluss vom 10. März 1996; siehe Fussnote zu Art. 1
 
 98
 
-Art. 16 Abs. 2 GVV
+Art. 12 ff. ABzStG; BR 720.015
 
 99
 
-Art. 21, RAB zum Steuergesetz; BR 720.015
+Fassung gemäss Volksbeschluss vom 10. März 1996; siehe Fussnote zu Art. 1
 
 100
-
-Art. 16 Abs. 3 GVV
-
-101
 
 Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 102
 
-Fassung gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP 2004/2005, 157; mit RB vom 6. Dezember
-2004 auf den 1. Januar 2005 in Kraft gesetzt.
+Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 103
 
 Einfügung gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP 2004/2005, 157; mit RB vom 6. Dezember
 2004 auf den 1. Januar 2005 in Kraft gesetzt.
 
+104
+
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
 105
 
-Art. 22a ABzStG
+Art. 15 ABzStG; BR 720.015
 
 106
 
@@ -5899,271 +5966,299 @@ Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 108
 
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Einfügung gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP 2004/2005, 157; mit RB vom 6. Dezember
+2004 auf den 1. Januar 2005 in Kraft gesetzt.
 
 109
 
-Art. 1a GVV
+Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 110
 
-Art. 19 GVV
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 111
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 112
 
-Art. 19 GVV
+Art. 16 f. ABzStG; BR 720.015
 
 113
 
-Art. 19 GVV
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 114
 
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 115
 
-Art. 19, 20 und 20 a GVV
+Fassung gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP 2004/2005, 157; mit RB vom 6. Dezember
+2004 auf den 1. Januar 2005 in Kraft gesetzt.
 
 116
-
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-
-117
-
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-
-118
-
-Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999, siehe FN zu Art. 1 lit. b
-
-119
-
-Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999, siehe FN zu Art. 1 lit. b
-
-120
-
-Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999, siehe FN zu Art. 1 lit. b
-
-121
-
-Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999, siehe FN zu Art. 1 lit. b
-
-122
-
-Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999, siehe FN zu Art. 1 lit. b
-
-123
-
-Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999, siehe FN zu Art. 1 lit. b
-
-124
-
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
-
-125
-
-Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-
-126
-
-Einfügung gemäss GRB vom 18. Oktober 2005; B vom 29. August 2005, 947; GRP 2005/2006, 543; Mit RB vom 13.
-Februar 2006 rückwirkend auf den 1. Januar 2006 in Kraft gesetzt.
-
-127
-
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
-
-128
-
-Einfügung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1; Art. 40a ist rückwirkend auf den 1. Januar
-1996 in Kraft getreten
-
-129
-
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
-
-130
-
-Art. 22 GVV
-
-131
-
-Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-
-132
-
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-
-133
-
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-
-134
-
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
-
-135
-
-Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-
-136
-
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-
-137
-
-Art. 23 GVV
-
-138
-
-Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-
-139
-
-Recte: litera e
-
-140
-
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
-
-141
-
-Aufgehoben gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
-
-142
-
-Art. 24 GVV
-
-143
-
-Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 6.
-Februar 2007 rückwirkend auf den 1. Januar 2007 in Kraft gesetzt
-
-144
-
-Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-
-145
-
-Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-
-146
-
-Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-
-147
-
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-
-148
-
-Fassung gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP 2004/2005, 157; mit RB vom 6. Dezember
-2004 auf den 1. Januar 2005 in Kraft gesetzt.
-
-149
-
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
-
-150
-
-Art. 28 GVV
-
-151
-
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-
-152
-
-Einfügung gemäss GRB vom 18. Oktober 2005; B vom 29. August 2005, 947; GRP 2005/2006, 543; Mit RB vom 13.
-Februar 2006 rückwirkend auf den 1. Januar 2006 in Kraft gesetzt.
-
-153
-
-Aufgehoben gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
-
-154
-
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-
-155
-
-Fassung gemäss Volksbeschluss 13. Juni 1999; siehe FN zu Art. 1 lit. b
-
-156
-
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-
-157
-
-Fassung gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP 2004/2005, 157; mit RB vom 6. Dezember
-2004 auf den 1. Januar 2005 in Kraft gesetzt.
-
-158
-
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-
-159
-
-Fassung gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP 2004/2005, 157; mit RB vom 6. Dezember
-2004 auf den 1. Januar 2005 in Kraft gesetzt.
-
-160
-
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-
-161
-
-Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-
-162
-
-Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-
-163
-
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-
-164
-
-Fassung gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP 2004/2005, 157; mit RB vom 6. Dezember
-2004 auf den 1. Januar 2005 in Kraft gesetzt.
-
-166
 
 Einfügung gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP 2004/2005, 157; mit RB vom 6. Dezember
 2004 auf den 1. Januar 2005 in Kraft gesetzt.
 
+118
+
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+119
+
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+120
+
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+121
+
+Aufgehoben gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+122
+
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+123
+
+Aufgehoben gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+124
+
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+125
+
+Art. 18 ABzStG; BR 720.015
+
+126
+
+Aufgehoben gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+127
+
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+128
+
+Aufgehoben gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+129
+
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+130
+
+Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999, siehe FN zu Art. 1 lit. b
+
+131
+
+Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999, siehe FN zu Art. 1 lit. b
+
+132
+
+Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999, siehe FN zu Art. 1 lit. b
+
+133
+
+Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999, siehe FN zu Art. 1 lit. b
+
+134
+
+Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999, siehe FN zu Art. 1 lit. b
+
+135
+
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+136
+
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+137
+
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+138
+
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+139
+
+Art. 19 ABzStG; BR 720.015
+
+140
+
+Einfügung gemäss GRB vom 18. Oktober 2005; B vom 29. August 2005, 947; GRP 2005/2006, 543; Mit RB vom 13.
+Februar 2006 rückwirkend auf den 1. Januar 2006 in Kraft gesetzt.
+
+141
+
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+142
+
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+143
+
+Bundesgesetz über Massnahmen zur Bekämpfung der Schwarzarbeit (BGSA) vom 17. Juni 2005, SR 822.41
+
+144
+
+Art. 20 ABzStG; BR 720.015
+
+145
+
+Bundesgesetz über die direkte Bundessteuer vom 14. Dezember 1990 (DBG), SR 642.11
+
+146
+
+Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+
+147
+
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+148
+
+Einfügung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1; Art. 40a ist rückwirkend auf den 1. Januar
+1996 in Kraft getreten
+
+149
+
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+150
+
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+151
+
+Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+
+152
+
+Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
+153
+
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
+154
+
+Art. 21 ABzStG; BR 720.015
+
+155
+
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
+156
+
+Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+
+157
+
+Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
+158
+
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+159
+
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
+160
+
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+161
+
+Recte: litera e
+
+162
+
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+163
+
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+164
+
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+165
+
+Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+
+166
+
+Aufgehoben gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+
 167
+
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+168
 
 Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 6.
 Februar 2007 rückwirkend auf den 1. Januar 2007 in Kraft gesetzt
 
 169
 
-Einfügung gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP 2004/2005, 157; mit RB vom 6. Dezember
-2004 auf den 1. Januar 2005 in Kraft gesetzt.
+Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 170
 
-Einfügung gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP 2004/2005, 157; mit RB vom 6. Dezember
-2004 auf den 1. Januar 2005 in Kraft gesetzt.
+Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 171
 
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 172
 
-Art. 33a GVV
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 173
 
-Aufgehoben gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Fassung gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP 2004/2005, 157; mit RB vom 6. Dezember
+2004 auf den 1. Januar 2005 in Kraft gesetzt.
 
 174
 
@@ -6171,7 +6266,8 @@ Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 175
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 176
 
@@ -6179,25 +6275,26 @@ Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 177
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 178
 
-Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Einfügung gemäss GRB vom 18. Oktober 2005; B vom 29. August 2005, 947; GRP 2005/2006, 543; Mit RB vom 13.
+Februar 2006 rückwirkend auf den 1. Januar 2006 in Kraft gesetzt.
 
 179
 
-Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 6.
-Februar 2007 rückwirkend auf den 1. Januar 2007 in Kraft gesetzt
+Aufgehoben gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 180
 
-Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 6.
-Februar 2007 rückwirkend auf den 1. Januar 2007 in Kraft gesetzt
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 181
 
-Art. 34 GVV
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 182
 
@@ -6205,69 +6302,77 @@ Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 183
 
-Aufgehoben gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 184
 
-Einfügung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Fassung gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP 2004/2005, 157; mit RB vom 6. Dezember
+2004 auf den 1. Januar 2005 in Kraft gesetzt.
 
 185
 
-Die Regierung hat mit RB vom 19. August 1997 Art. 79 Abs. 3 rückwirkend auf den 1. Januar 1997 in Kraft gesetzt. Mit
-dem Inkrafttreten wird Art. 191 aufgehoben.
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 186
 
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Fassung gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP 2004/2005, 157; mit RB vom 6. Dezember
+2004 auf den 1. Januar 2005 in Kraft gesetzt.
 
 187
 
-Art. 34a GVV
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 188
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+189
+
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+190
+
+Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 191
 
-Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 192
 
-Einfügung gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP 2004/2005, 157; mit RB vom 6. Dezember
+Fassung gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP 2004/2005, 157; mit RB vom 6. Dezember
 2004 auf den 1. Januar 2005 in Kraft gesetzt.
 
 193
 
-Fassung und Einfügung der Absätze 5 und 6 gemäss GRB vom 18. Oktober 2005; B vom 29. August 2005, 947; GRP
-2005/2006, 543; Mit RB vom 13. Februar 2006 rückwirkend auf den 1. Januar 2006 in Kraft gesetzt.
+Einfügung gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP 2004/2005, 157; mit RB vom 6. Dezember
+2004 auf den 1. Januar 2005 in Kraft gesetzt.
 
 194
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-
-195
-
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 6.
+Februar 2007 rückwirkend auf den 1. Januar 2007 in Kraft gesetzt
 
 196
 
-Einfügung gemäss GRB vom 18. Oktober 2005; B vom 29. August 2005, 947; GRP 2005/2006, 543; Mit RB vom 13.
-Februar 2006 rückwirkend auf den 1. Januar 2006 in Kraft gesetzt.
+Einfügung gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP 2004/2005, 157; mit RB vom 6. Dezember
+2004 auf den 1. Januar 2005 in Kraft gesetzt.
 
 197
 
-Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 6.
-Februar 2007 rückwirkend auf den 1. Januar 2007 in Kraft gesetzt
+Einfügung gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP 2004/2005, 157; mit RB vom 6. Dezember
+2004 auf den 1. Januar 2005 in Kraft gesetzt.
 
 198
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 199
 
-Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 6.
-Februar 2007 rückwirkend auf den 1. Januar 2007 in Kraft gesetzt
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 200
 
@@ -6275,20 +6380,21 @@ Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 201
 
-Einfügung gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP 2004/2005, 157; mit RB vom 6. Dezember
-2004 auf den 1. Januar 2005 in Kraft gesetzt.
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 202
 
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 203
 
-Art. 33 GVV
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 204
 
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 205
 
@@ -6296,75 +6402,87 @@ Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 206
 
-Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 207
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 6.
+Februar 2007 rückwirkend auf den 1. Januar 2007 in Kraft gesetzt
 
 208
 
-Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 6.
+Februar 2007 rückwirkend auf den 1. Januar 2007 in Kraft gesetzt
 
 209
 
-Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 210
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Aufgehoben gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 211
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Einfügung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+
+212
+
+Die Regierung hat mit RB vom 19. August 1997 Art. 79 Abs. 3 rückwirkend auf den 1. Januar 1997 in Kraft gesetzt. Mit
+dem Inkrafttreten wird Art. 191 aufgehoben.
 
 213
 
-Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 214
 
-Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Art. 12 ff. ABzStG; BR 720.015
 
-216
+215
 
-Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 217
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 218
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 219
 
-Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Einfügung gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP 2004/2005, 157; mit RB vom 6. Dezember
+2004 auf den 1. Januar 2005 in Kraft gesetzt.
 
 220
 
-Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung und Einfügung der Absätze 5 und 6 gemäss GRB vom 18. Oktober 2005; B vom 29. August 2005, 947; GRP
+2005/2006, 543; Mit RB vom 13. Februar 2006 rückwirkend auf den 1. Januar 2006 in Kraft gesetzt.
 
 221
 
-Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 222
 
-Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Art. 15 ABzStG; BR 720.015
 
 223
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 224
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Einfügung gemäss GRB vom 18. Oktober 2005; B vom 29. August 2005, 947; GRP 2005/2006, 543; Mit RB vom 13.
+Februar 2006 rückwirkend auf den 1. Januar 2006 in Kraft gesetzt.
 
 225
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 6.
+Februar 2007 rückwirkend auf den 1. Januar 2007 in Kraft gesetzt
 
 226
 
@@ -6372,32 +6490,36 @@ Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 227
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 6.
+Februar 2007 rückwirkend auf den 1. Januar 2007 in Kraft gesetzt
 
 228
 
-Einfügung Abschnitt gemäss Art. 104 Ziff. 2 Strassengesetz, BR 807.100
+Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 229
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Einfügung gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP 2004/2005, 157; mit RB vom 6. Dezember
+2004 auf den 1. Januar 2005 in Kraft gesetzt.
 
 230
 
-Einfügung gemäss GRB vom 18. Oktober 2005; B vom 29. August 2005, 947; GRP 2005/2006, 543; Mit RB vom 13.
-Februar 2006 rückwirkend auf den 1. Januar 2006 in Kraft gesetzt.
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 231
 
-Abschnittsnummerierung gemäss Art. 104 Ziff. 2 Strassengesetz, BR 807.100
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 232
 
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 233
 
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Art. 24 ABzStG; BR 720.015
 
 234
 
@@ -6409,19 +6531,19 @@ Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 236
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 237
 
-Einfügung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 238
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 239
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 240
 
@@ -6429,27 +6551,29 @@ Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 241
 
-Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 242
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 243
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 244
 
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 245
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 246
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 247
 
@@ -6457,96 +6581,106 @@ Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 248
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 249
 
-Aufgehoben gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 250
 
-Aufgehoben gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 251
 
-Einfügung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 252
 
-Einfügung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 253
 
-Einfügung gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP 2004/2005, 157; mit RB vom 6. Dezember
-2004 auf den 1. Januar 2005 in Kraft gesetzt.
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 254
 
-Einfügung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 255
 
-Einfügung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 256
 
-Einfügung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 257
 
-Abschnittsnummerierung gemäss Art. 104 Ziff. 2 Strassengesetz, BR 807.100
+Aufgehoben gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 258
 
-Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Aufgehoben gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 259
 
-Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Aufgehoben gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 260
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Aufgehoben gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 261
 
-Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Aufgehoben gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 262
 
-Art. 37 GVV
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 263
 
-Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 264
 
-Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 265
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 266
 
-Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 267
 
-Abschnittsnummerierung gemäss Art. 104 Ziff. 2 Strassengesetz, BR 807.100
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 268
 
-Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 269
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 270
 
-Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 271
 
@@ -6554,7 +6688,7 @@ Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 272
 
-Abschnittsnummerierung gemäss Art. 104 Ziff. 2 Strassengesetz, BR 807.100
+Einfügung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 273
 
@@ -6562,146 +6696,154 @@ Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 274
 
-Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 275
+
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
+276
+
+Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
+277
+
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
+278
+
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
+279
+
+Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+
+280
+
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
+281
+
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
+282
+
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
+283
+
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
+284
+
+Aufgehoben gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+
+285
+
+Aufgehoben gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+
+286
+
+Einfügung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+
+287
+
+Einfügung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+
+288
 
 Einfügung gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP 2004/2005, 157; mit RB vom 6. Dezember
 2004 auf den 1. Januar 2005 in Kraft gesetzt.
 
-276
-
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-
-277
-
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
-
-278
-
-Fassung gemäss Art. 163 Ziff. 10 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch; Beschluss des Grossen
-Rates vom 20. Oktober 2004; B vom 29. Juni 2004, 1027; GRP 2004/2005, 615; mit RB vom 1. Februar 2005 auf den 1.
-Januar 2005 in Kraft gesetzt.
-
-279
-
-Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-
-280
-
-Art. 39 GVV
-
-281
-
-Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-
-282
-
-Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-
-283
-
-Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3319, am 1. Januar
-2007 in Kraft getreten.
-
-284
-
-BR 370.100
-
-285
-
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-
-286
-
-Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3319, am 1. Januar
-2007 in Kraft getreten.
-
-287
-
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
-
-288
-
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
-
 289
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Einfügung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 290
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Einfügung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 291
 
-Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Einfügung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 292
 
-Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Art. 25 ff. ABzStG; BR 720.015
 
 293
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 294
 
-Art. 38 GVV
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 295
 
-Art. 39 GVV
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 296
 
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 297
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 298
 
-Fassung gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP 2004/2005, 157; mit RB vom 6. Dezember
-2004 auf den 1. Januar 2005 in Kraft gesetzt.
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 299
 
-SR 220
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 300
 
-Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Aufgehoben gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 301
 
-Lit. e wird zu einem späteren Zeitpunkt in Kraft gesetzt.
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 302
 
-Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 6.
-Februar 2007 rückwirkend auf den 1. Januar 2007 in Kraft gesetzt
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 303
 
-Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 304
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 305
 
-Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 306
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Aufgehoben gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 307
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Aufgehoben gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 308
 
@@ -6709,93 +6851,102 @@ Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 309
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 310
 
-Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Aufgehoben gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 311
 
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 312
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 313
 
-Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 314
 
-Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3319, am 1. Januar
-2007 in Kraft getreten.
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 315
 
-Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 316
 
-Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3319, am 1. Januar
-2007 in Kraft getreten.
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 317
 
-Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3319, am 1. Januar
-2007 in Kraft getreten.
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 318
 
-Aufgehoben gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3320, am 1. Januar
-2007 in Kraft getreten.
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 319
 
-Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3320, am 1. Januar
-2007 in Kraft getreten.
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 320
 
-Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3320, am 1. Januar
-2007 in Kraft getreten.
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 321
 
-Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3320, am 1. Januar
-2007 in Kraft getreten.
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 322
 
-Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3320, am 1. Januar
-2007 in Kraft getreten.
+Aufgehoben gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 323
 
-Aufgehoben gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3320, am 1. Januar
-2007 in Kraft getreten.
+Aufgehoben gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 324
 
-Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3320, am 1. Januar
-2007 in Kraft getreten.
+Aufgehoben gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 325
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Aufgehoben gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 326
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Aufgehoben gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 327
 
-Einfügung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Aufgehoben gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 328
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Aufgehoben gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 329
 
@@ -6803,74 +6954,73 @@ Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 330
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 331
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Einfügung gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP 2004/2005, 157; mit RB vom 6. Dezember
+2004 auf den 1. Januar 2005 in Kraft gesetzt.
 
 332
 
-Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 333
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 334
 
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Fassung gemäss Art. 163 Ziff. 10 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch; Beschluss des Grossen
+Rates vom 20. Oktober 2004; B vom 29. Juni 2004, 1027; GRP 2004/2005, 615; mit RB vom 1. Februar 2005 auf den 1.
+Januar 2005 in Kraft gesetzt.
 
 335
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 336
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Art. 47 ABzStG; BR 720.015
 
 337
 
-Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3320, am 1. Januar
-2007 in Kraft getreten.
+Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 338
 
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 339
 
-Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3321, am 1. Januar
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3319, am 1. Januar
 2007 in Kraft getreten.
 
 340
 
-Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3321, am 1. Januar
-2007 in Kraft getreten.
+BR 370.100
 
 341
 
-Einfügung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3321, am 1. Januar
-2007 in Kraft getreten.
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 342
 
-Einfügung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3321, am 1. Januar
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3319, am 1. Januar
 2007 in Kraft getreten.
 
 343
 
-Art. 40 GVV
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 344
 
-Fassung der Marginalie gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP 2004/2005, 157; mit RB vom
-6. Dezember 2004 auf den 1. Januar 2005 in Kraft gesetzt.
+Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 345
 
-Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3321, am 1. Januar
-2007 in Kraft getreten.
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 346
 
@@ -6878,165 +7028,186 @@ Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 347
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 348
 
-Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 349
 
-Einfügung gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP 2004/2005, 157; mit RB vom 6. Dezember
-2004 auf den 1. Januar 2005 in Kraft gesetzt.
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 350
 
-Art. 48a, RAB zum Steuergesetz; BR 720.015
+Art. 48 ABzStG; BR 720.015
 
 351
+
+Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+
+352
+
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
+353
 
 Fassung gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP 2004/2005, 157; mit RB vom 6. Dezember
 2004 auf den 1. Januar 2005 in Kraft gesetzt.
 
-352
-
-Einfügung gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP 2004/2005, 157; mit RB vom 6. Dezember
-2004 auf den 1. Januar 2005 in Kraft gesetzt.
-
-353
-
-Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3321, am 1. Januar
-2007 in Kraft getreten.
-
 354
 
-Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3321, am 1. Januar
-2007 in Kraft getreten.
+SR 220
 
 355
 
-Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss GRB vom 17. Oktober 2006; GRP 2006/2007, 410; mit RB vom 6. Februar 2007 rückwirkend auf den
+1. Januar 2007 in Kraft gesetzt.
 
 356
 
-SR 281.1
+Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 357
 
-Fassung gemäss Art. 163 Ziff. 3 EGzZGB; BR 210.100
+Lit. e wird zu einem späteren Zeitpunkt in Kraft gesetzt.
 
 358
 
-Art. 41 GVV
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 6.
+Februar 2007 rückwirkend auf den 1. Januar 2007 in Kraft gesetzt
 
 359
 
-Aufhebung der Art. 161 und 162 gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 360
 
-Aufhebung der Art. 161 und 162 gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 361
 
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 362
 
-Aufgehoben gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 363
 
-Aufgehoben gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 364
 
-Aufgehoben gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 365
 
-Aufgehoben gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 366
 
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 367
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+368
+
+Aufgehoben gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 369
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 370
 
-Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 371
 
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 372
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+373
+
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3319, am 1. Januar
+2007 in Kraft getreten.
 
 374
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 375
 
-Art. 53, RAB zum Steuergesetz; BR 720.015
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3319, am 1. Januar
+2007 in Kraft getreten.
 
 376
 
-Abschnittsnummerierung gemäss Art. 104 Ziff. 2 Strassengesetz, BR 807.100
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3319, am 1. Januar
+2007 in Kraft getreten.
 
 377
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Aufgehoben gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3320, am 1. Januar
+2007 in Kraft getreten.
 
 378
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3320, am 1. Januar
+2007 in Kraft getreten.
 
 379
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3320, am 1. Januar
+2007 in Kraft getreten.
 
 380
 
-Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3320, am 1. Januar
+2007 in Kraft getreten.
 
 381
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3320, am 1. Januar
+2007 in Kraft getreten.
 
 382
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Aufgehoben gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3320, am 1. Januar
+2007 in Kraft getreten.
 
 383
 
-Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3320, am 1. Januar
+2007 in Kraft getreten.
 
 384
 
-Aufgehoben gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 6.
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
-Februar 2007 rückwirkend auf den 1. Januar 2007 in Kraft gesetzt
 385
 
-Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 386
 
-Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Einfügung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 387
 
-Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 388
 
@@ -7044,15 +7215,15 @@ Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 389
 
-Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 390
 
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 391
 
-Aufgehoben gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 392
 
@@ -7060,145 +7231,517 @@ Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 393
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
 394
 
-Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 395
 
-Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 396
 
-Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3320, am 1. Januar
+2007 in Kraft getreten.
 
 397
 
-Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 398
 
-Fassung gemäss Art. 230, Abs. 2, Ziff. 1 StPO, BR 350.000
+Art. 35 Abs. 2 Weisungen des Finanzdepartements über den kantonalen Finanzhaushalt vom 28. Dezember 2004
 
 399
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 400
 
-Fassung gemäss Art. 230, Abs. 2, Ziff. 1 StPO, BR 350.000
+Art. 49 ABzStG; BR 720.015
 
 401
 
-Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+402
+
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3321, am 1. Januar
+2007 in Kraft getreten.
 
 403
 
-Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3321, am 1. Januar
+2007 in Kraft getreten.
 
 404
 
-Abschnittsnummerierung gemäss Art. 104 Ziff. 2 Strassengesetz; BR 807.100
+Einfügung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3321, am 1. Januar
+2007 in Kraft getreten.
 
 405
 
-BR 720.400
+Einfügung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3321, am 1. Januar
+2007 in Kraft getreten.
 
 406
 
-Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 407
 
-Aufgehoben gemäss Art. 104 Ziff. 2 Strassengesetz, BR 807.100
+Art. 50 Abs. 1 ABzStG; BR 720.015
 
 408
 
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 409
 
-Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 410
 
-BR 720.010
+Art. 50 Abs. 2 ABzStG; BR 720.015
 
 411
 
-Art. 45–46 GVV
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
 412
 
-Einfügung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Fassung der Marginalie gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP 2004/2005, 157; mit RB vom
+6. Dezember 2004 auf den 1. Januar 2005 in Kraft gesetzt.
 
 413
 
-Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3321, am 1. Januar
+2007 in Kraft getreten.
 
 414
 
-Einfügung gemäss GRB vom 18. Oktober 2005; B vom 29. August 2005, 947; GRP 2005/2006, 543; Mit RB vom 13.
-Februar 2006 rückwirkend auf den 1. Januar 2006 in Kraft gesetzt.
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 415
 
-Bundesgesetz vom 3. Oktober 2003 über Fusion, Spaltung, Umwandlung und Vermögensübertragung
-(Fusionsgesetz, FusG), SR 221.301
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 416
 
-Einfügung gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP 2004/2005, 157; mit RB vom 6. Dezember
-2004 auf den 1. Januar 2005 in Kraft gesetzt.
+Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
 417
 
-Einfügung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Einfügung gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP 2004/2005, 157; mit RB vom 6. Dezember
+2004 auf den 1. Januar 2005 in Kraft gesetzt.
 
 418
 
-Einfügung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+Art. 51 ABzStG; BR 720.015
 
 419
 
-Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Fassung gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP 2004/2005, 157; mit RB vom 6. Dezember
+2004 auf den 1. Januar 2005 in Kraft gesetzt.
 
 420
 
-Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+Einfügung gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP 2004/2005, 157; mit RB vom 6. Dezember
+2004 auf den 1. Januar 2005 in Kraft gesetzt.
+
+421
+
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3321, am 1. Januar
+2007 in Kraft getreten.
 
 422
 
-Einfügung gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP 2004/2005, 157; mit RB vom 6. Dezember
-2004 auf den 1. Januar 2005 in Kraft gesetzt.
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3321, am 1. Januar
+2007 in Kraft getreten.
 
 423
 
 Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
-424
+425
+
+Fassung gemäss Art. 163 Ziff. 3 EGzZGB; BR 210.100
+
+426
+
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+427
+
+Aufhebung der Art. 161 und 162 gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+
+428
+
+Aufhebung der Art. 161 und 162 gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+
+429
+
+Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+
+430
+
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+431
+
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+432
+
+Art. 35 Abs. 3 Bundesgesetz über die Verrechnungssteuer (VStG) vom 13. Oktober 1965, SR 642.21
+
+433
+
+Art. 104 Abs. 2 und 3 Bundesgesetz über die direkte Bundessteuer (DBG) vom 14. Dezember 1990, SR 641.11
+
+434
+
+Art. 35 Abs. 2 VStG
+
+435
+
+Art. 104 Abs. 3 DBG
+
+436
+
+Art. 42 ff. Gesetz über die Strafrechtspflege (StPO) vom 8. Juni 1958, BR 350.000
+
+437
+
+Aufgehoben gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+
+438
+
+Aufgehoben gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+
+439
+
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+440
+
+Art. 53 ABzStG; BR 720.015
+
+441
+
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+442
+
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+443
+
+Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+
+444
+
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+445
+
+Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+
+446
+
+Art. 54 ABzStG; BR 720.015
+
+447
+
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
+449
+
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+450
+
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+451
+
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
+452
+
+Art. 59 ABzStG; BR 720.015
+
+453
+
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+454
+
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
+455
+
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
+456
+
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
+457
 
 Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
-425
+458
+
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
+459
+
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
+460
+
+Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
+461
+
+Aufgehoben gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 6.
+Februar 2007 rückwirkend auf den 1. Januar 2007 in Kraft gesetzt
+
+462
+
+Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
+463
+
+Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
+464
+
+Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
+465
+
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
+466
+
+Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
+467
+
+Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+
+468
+
+Aufgehoben gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+
+469
+
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
+470
+
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
+471
+
+Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
+472
+
+Aufgehoben gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
+473
+
+Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
+474
+
+Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
+475
+
+Fassung gemäss Art. 230, Abs. 2, Ziff. 1 StPO, BR 350.000
+
+476
+
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
+477
+
+Fassung gemäss Art. 230, Abs. 2, Ziff. 1 StPO, BR 350.000
+
+478
+
+Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
+480
+
+Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
+481
+
+Das Gesetz ist aufgehoben worden – siehe FN zu Art. 193 Abs. 5
+
+482
+
+Fassung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
+483
+
+Aufgehoben gemäss Art. 104 Ziff. 2 Strassengesetz, BR 807.100
+
+484
+
+Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+
+485
+
+Fassung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+
+486
+
+Aufgehoben gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+487
+
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+488
+
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+490
+
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+491
+
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+492
+
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+493
+
+Art. 66 ff. ABzStG; BR 720.015
+
+494
+
+Einfügung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+
+495
+
+Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
+496
+
+Einfügung gemäss GRB vom 18. Oktober 2005; B vom 29. August 2005, 947; GRP 2005/2006, 543; Mit RB vom 13.
+Februar 2006 rückwirkend auf den 1. Januar 2006 in Kraft gesetzt.
+
+498
+
+Einfügung gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP 2004/2005, 157; mit RB vom 6. Dezember
+2004 auf den 1. Januar 2005 in Kraft gesetzt.
+
+499
+
+Einfügung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+
+500
+
+Einfügung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
+
+501
+
+Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
+502
+
+Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
+503
+
+Einfügung gemäss GRB vom 18. Juni 2004; B vom 9. März 2004, 211; GRP 2004/2005, 157; mit RB vom 6. Dezember
+2004 auf den 1. Januar 2005 in Kraft gesetzt.
+
+504
+
+Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
+505
+
+Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
+
+506
+
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+507
+
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+508
+
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+509
 
 Fassung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 6.
 Februar 2007 rückwirkend auf den 1. Januar 2007 in Kraft gesetzt
 
-426
+510
 
 Einfügung gemäss Volksbeschluss vom 10. März 1996; siehe FN zu Art. 1
 
-427
+511
 
 Einfügung gemäss Volksbeschluss vom 13. Juni 1999; siehe FN zu Art. 1 lit. b
 
-428
+512
 
 Mit dem Inkrafttreten von Art. 79 Abs. 3 aufgehoben; siehe FN 3 zu diesem Artikel
 
-429
+513
 
 AGS 1964, 441 und Änderungen gemäss Register BR
+
+514
+
+Einfügung gemäss GRB vom 17. Oktober 2006; B vom 8. August 2006, 1155; GRP 2006/2007, 410; mit RB vom 16.
+Oktober 2007 auf den 1. Januar 2008 in Kraft gesetzt.
+
+515
+
+AGS 1958, 159 und AGS 2004, KA 773
