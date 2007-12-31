@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.113"
 title: "Verordnung über die Angebote zur sozialen Integration"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/102495/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/102504/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19855"
 format: "pdf"
 ---
@@ -662,7 +662,7 @@ Verpflegung festgesetzt.
 Art. 51
 Normkosten
 1. Betreuung
-1 Die Normkosten für die Betreuung je Kind und Stunde betragen für [Absatz 1 Fassung vom 22. 3. 2007]
+1 Die Normkosten für die Betreuung je Kind und Stunde betragen für [Absatz 1 Fassung vom 23. 4. 2008]
 
 CHF
 a
@@ -671,7 +671,7 @@ Kindertagesstätten, für maximal
 neun Stunden pro Tag und 240
 Tage pro Jahr
 
-10.55
+10.75
 
 b
 
@@ -679,7 +679,7 @@ Tagesschulen und Tageshorte,
 für maximal sieben Stunden pro
 Tag und 195 Tage pro Jahr
 
-10.65
+10.85
 
 c
 
@@ -687,7 +687,7 @@ Nachmittagshorte, für maximal
 vier Stunden pro Tag und 195
 Tage pro Jahr
 
-5.10
+5.20
 
 d
 
@@ -695,13 +695,13 @@ Mittagstische, für maximal zwei
 Stunden pro Tag und 195 Tage
 pro Jahr
 
-4.10
+4.20
 
 e
 
 die Betreuung bei Tageseltern
 
-8.15
+8.30
 
 2 Die vollen Normkosten können nur geltend gemacht werden, sofern die Öffnungszeit des Angebots bei
 
@@ -712,7 +712,7 @@ beträgt,
 
 b
 
-Mittagstischen mindestens 1,5 Stunden pro Tag und mindestens 190 Tage pro Jahr beträgt.
+Mittagstischen mindestens 1,5 Stunden pro Tag beträgt. [Fassung vom 23. 4. 2008]
 
 3 Für Angebote mit kürzeren Öffnungszeiten wird die Abgeltung proportional gekürzt.
 
@@ -739,33 +739,38 @@ Tagesschulen und Tageshorte: 1500 Franken.
 3 Für die Aufbauarbeiten von Tageselternvereinen, Mittagstischen und Nachmittagshorten kann in den
 
 ersten zwei Betriebsjahren eine jährliche Pauschale von höchstens je 5000 Franken abgegolten werden.
+4 Für Angebote, die Beiträge aus der Anstossfinanzierung des Bundes erhalten, erfolgt keine zusätzliche
+
+Abgeltung gemäss Absatz 1 bis 3. [Eingefügt am 23. 4. 2008]
 Art. 54
 Anpassung der Abgeltungsansätze
 Die GEF kann die Abgeltungsansätze jeweils auf Jahresbeginn im Umfang der vom Regierungsrat für das
 Kantonspersonal beschlossenen Anhebung der Gehälter anpassen.
-Art. 55
+Art. 55 [Fassung vom 23. 4. 2008]
 Berechnung
 1 Die Berechnung des lastenausgleichsberechtigten Betrags erfolgt auf der Grundlage der Normkosten für
 
-die gemäss Ermächtigung zugelassenen und auch tatsächlich besetzten Betreuungsplätze oder -stunden,
-für die den Eltern in Rechnung gestellten Verpflegungskosten sowie eines Zuschlags von höchstens fünf
-Prozent des Gesamtbetrags der Normkosten als Risikoabdeckung für nicht besetzte Plätze.
-2 Die effektiven Elternbeiträge, Beiträge aus der Anstossfinanzierung des Bundes und übrigen
+die gemäss Ermächtigung zugelassenen und auch tatsächlich besetzten Betreuungsplätze oder -stunden
+sowie eines Zuschlags von höchstens fünf Prozent der Normkosten als Risikoabdeckung für nicht besetzte
+Plätze oder Betreuungsstunden.
+2 Die effektiven Elternbeiträge für die Betreuung und die übrigen Betriebserträge mit Ausnahme der
 
-Betriebserträge, mit Ausnahme von freiwilligen Zuwendungen Dritter (Spenden, Legate und
-Sponsorenbeiträge), sind bei der Berechnung in Abzug zu bringen.
+Beiträge aus der Anstossfinanzierung des Bundes und von freiwilligen Zuwendungen Dritter (Spenden,
+Legate und Sponsorenbeiträge) sind bei der Berechnung in Abzug zu bringen.
 Art. 56
 Lastenausgleichsberechtigter Betrag
-1 Entsprechen die effektiven Kosten des Leistungsangebots den Normkosten oder liegen sie darüber,
 
-berechnet sich der lastenausgleichsberechtigte Betrag nach Artikel 55 zuzüglich allfälliger Kosten gemäss
-Artikel 53.
+1 Entsprechen die effektiven Kosten des Leistungsangebots (Gesamtkosten abzüglich effektive
 
-2 Liegen die effektiven Kosten des Leistungsangebots unter den Normkosten, werden bei der Berechnung
+Elternbeiträge für die Verpflegung) den Normkosten oder liegen sie darüber, berechnet sich der
+lastenausgleichsberechtigte Betrag nach Artikel 55 zuzüglich allfälliger Kosten gemäss Artikel 53.
+[Fassung vom 23. 4. 2008]
+2 Liegen die effektiven Kosten des Leistungsangebots (Gesamtkosten abzüglich effektive Elternbeiträge
 
-des lastenaugleichsberechtigten Betrages die effektiven Kosten zuzüglich eines Drittels der Differenz
-zwischen Normkosten und effektiven Kosten berücksichtigt. Im Übrigen berechnet sich der Betrag
-ebenfalls nach Artikel 55 zuzüglich allfälliger Kosten gemäss Artikel 53.
+für die Verpflegung) unter den Normkosten, werden bei der Berechnung des lastenausgleichsberechtigten
+Betrags die effektiven Kosten zuzüglich eines Drittels der Differenz zwischen Normkosten und effektiven
+Kosten berücksichtigt. Im Übrigen berechnet sich der Betrag ebenfalls nach Artikel 55 zuzüglich allfälliger
+Kosten gemäss Artikel 53. [Fassung vom 23. 4. 2008]
 3 Die Gemeinde regelt mit der Trägerschaft des Leistungsangebots die Verwendung der gemäss Absatz 2
 
 über die effektiven Kosten hinaus zum Lastenausgleich zugelassenen Beträge im Leistungsvertrag. Diese
@@ -824,6 +829,7 @@ Erziehungsberechtigten von Säuglingen und Kleinkindern bis zum vollendeten zwei
 Art. 60
 2. Grundsätze
 Die Angebote sind so auszugestalten, dass
+
 a
 
 ein gesundes Umfeld für das Kind und seine Familie erhalten, gestützt und gefördert wird,
@@ -893,12 +899,12 @@ zu erfolgen.
 3 Die GEF schliesst mit den Trägerschaften der Mütter- und Väterberatung auf den 1. Januar 2006
 
 Leistungsverträge ab. Diese Leistungsverträge sind so auszugestalten, dass die Vorgaben dieser
-Verordnung bis spätestens 1. Januar 2008 erfüllt sind.
+Verordnung bis spätestens 1. Januar 2009 [Fassung vom 23. 4. 2008] erfüllt sind.
+
 Art. 66
 Inkrafttreten
 Diese Verordnung tritt am 1. August 2005 in Kraft.
 Bern, 4. Mai 2005
-
 Im Namen des Regierungsrates
 Die Präsidentin: Egger-Jenzer
 Der Staatsschreiber: Nuspliger
@@ -910,3 +916,5 @@ BAG 05–54, in Kraft am 1. 8. 2005
 BAG 05–103, in Kraft am 1. 8. 2005
 22.3.2007 V
 BAG 07–42, in Kraft am 1. 1. 2007
+23.4.2008 V
+BAG 08–55, in Kraft am 1. 1. 2008

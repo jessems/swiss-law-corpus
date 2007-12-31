@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.113"
 title: "Verordnung über die Angebote zur sozialen Integration"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/102495/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/102504/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19855"
 format: "pdf"
 ---
@@ -642,31 +642,31 @@ repas.
 Art. 51
 Coûts normatifs
 1. Prise en charge
-1 Les coûts normatifs par heure et par enfant se montent à [Alinéa 1 selon teneur du 22. 3. 2007]
+1 Les coûts normatifs par heure et par enfant se montent à [Alinéa 1 selon teneur du 23. 4. 2008]
 
 a
 
-10.55 francs pour les garderies assurant une prise en charge quotidienne maximale de neuf
-heures par jour pendant au maximum 240 jours par année,
+10,75 francs dans les garderies, pour un maximum de neuf heures par jour et de 240 jours par
+année,
 
 b
 
-10.65 francs pour les écoles de jour et les écoles gardiennes assurant une prise en charge
-quotidienne maximale de sept heures pendant au maximum 195 jours par année,
+10,85 francs dans les écoles à journée continue et les écoles gardiennes, pour un maximum de
+sept heures par jour et de 195 jours par année,
 
 c
 
-5.10 francs pour les unités d’accueil de l’après-midi assurant une prise en charge quotidienne
-maximale de quatre heures pendant au maximum 195 jours par année,
+5,20 francs dans les unités d’accueil de l’après-midi, pour un maximum de quatre heures par jour
+et de 195 jours par année,
 
 d
 
-4.10 francs pour les cantines assurant une prise en charge quotidienne maximale de deux
-heures pendant au maximum 195 jours par année,
+4,20 francs dans les cantines, pour un maximum de deux heures par jour et de 195 jours par
+année,
 
 e
 
-8.15 francs pour les parents de jour.
+8,30 francs chez les parents de jour.
 
 2 Les coûts normatifs peuvent être appliqués dans leur intégralité à condition que les heures d’ouverture
 
@@ -706,42 +706,50 @@ b
 
 des cantines et des unités d’accueil de l’après-midi peut être rétribuée sous forme forfaitaire à hauteur de
 5000 francs par année au maximum.
+4 Les structures d’accueil recevant des subventions de la Confédération au titre du programme
+
+d’impulsion ne perçoivent pas de rétribution supplémentaire au sens des alinéas 1 à 3. [Introduit le 23. 4.
+2008]
+
 Art. 54
 Adaptation du montant des rétributions
 La SAP peut adapter le montant des rétributions au renchérissement avec effet au début d’une année à
 hauteur de l’augmentation des traitements arrêtée par le Conseil-exécutif pour le personnel cantonal.
-Art. 55
+Art. 55 [Teneur du 23. 4. 2008]
 Calcul
 1 Le montant admis à la compensation des charges est calculé sur la base des coûts normatifs pour les
 
 places ou les heures consignées dans l’autorisation d’admission à la compensation des charges et
-effectivement occupées, sur la base des coûts normatifs pour les frais de repas facturés aux parents ainsi
-que sur la base d’un supplément de cinq pour cent au maximum du total des coûts normatifs, en tant que
-couverture du risque lié aux places non occupées.
-2 Les contributions parentales effectives, les subventions allouées par la Confédération au titre du
+effectivement occupées ou effectuées, ainsi que sur la base d’un supplément de cinq pour cent au
+maximum des coûts normatifs, en tant que couverture du risque lié aux places non occupées ou aux
+heures de prise en charge non effectuées.
+2 Les contributions parentales effectives à la prise en charge des enfants et les recettes d’exploitation
 
-programme d’impulsion et les recettes d’exploitation autres que les donations volontaires de tiers (dons,
-legs et parrainages) doivent être déduites du montant ainsi obtenu.
+autres que les subventions allouées par la Confédération au titre du programme d’impulsion et que les
+donations volontaires de tiers (dons, legs et parrainages) doivent être déduites du montant ainsi obtenu.
 Art. 56
 Montant admis à la compensation des charges
-1 Si les coûts effectifs d’une prestation sont égaux ou supérieurs aux coûts normatifs, le montant admis à
+1 Si les coûts effectifs d’une prestation (coûts globaux, déduction faite des contributions parentales
 
-la compensation des charges est calculé conformément à l’article 55, majoré d’éventuels autres frais au
-sens de l’article 53.
-2 S’ils sont inférieurs aux coûts normatifs, le montant admis à la compensation des charges est calculé en
+effectives versées pour les repas) sont égaux ou supérieurs aux coûts normatifs, le montant admis à la
+compensation des charges est calculé conformément à l’article 55, majoré d’éventuels autres frais au sens
+de l’article 53. [Teneur du 23. 4. 2008]
+2 Si les coûts effectifs d’une prestation (coûts globaux, déduction faite des contributions parentales
 
-prenant en compte les coûts effectifs majorés du tiers de la différence entre les coûts normatifs et les
-coûts effectifs. Les autres principes de calcul définis à l’article 55 ainsi que l’article 53 sont applicables.
+effectives versées pour les repas) sont inférieurs aux coûts normatifs, le montant admis à la compensation
+des charges est calculé en prenant en compte les coûts effectifs majorés du tiers de la différence entre les
+coûts normatifs et les coûts effectifs. Les autres principes de calcul définis à l’article 55 ainsi que l’article
+53 sont applicables. [Teneur du 23. 4. 2008]
 3 Les contrats de prestations conclus entre les communes et les organismes responsables prévoient
 
 l’affectation des montants portés à la com-pensation des charges en sus des coûts effectifs au sens de
 l’alinéa 2. Ces fonds doivent être affectés aux activités des structures d’accueil extrafamilial.
+
 4 Si une commune rembourse à l’organe responsable d’une prestation un montant inférieur aux coûts
 
 normatifs, elle peut porter à la compensation des charges au maximum la somme effectivement versée.
 Art. 57
 Aide individuelle
-
 Les frais de prise en charge dans des structures d’accueil extrafamilial non subventionnées par les
 pouvoirs publics ne peuvent être remboursés à des parents ou des répondants se trouvant dans le
 dénuement, dans le cadre de l’aide sociale individuelle, qu’à titre exceptionnel et moyennant approbation
@@ -815,12 +823,12 @@ puériculture en veillant à ce qu’ils couvrent un bassin de population déter
 
 population soit délimité de manière que l’offre réponde aux besoins tout en étant financièrement
 avantageuse.
+
 3 Les prestations mises sur pied par les organismes responsables doivent être décentralisées de manière
 
 que tous les parents ou répondants domiciliés dans le bassin de population puissent en bénéficier.
 Art. 62
 4. Personnel
-
 1 Le personnel des centres de puériculture doit disposer d’une formation d’infirmier ou infirmière en
 
 hygiène maternelle et pédiatrie.
@@ -856,8 +864,8 @@ autant que les prestations remplissent les conditions requises par la présente 
 ordonnance à partir du 1er juillet 2006 au plus tard.
 3 La SAP conclut des contrats de prestations avec les centres de puériculture à partir du 1er janvier 2006.
 
-Leur contenu doit être conforme aux dispositions de la présente ordonnance d’ici le 1er janvier 2008 au
-plus tard.
+Leur contenu doit être conforme aux dispositions de la présente ordonnance d’ici le 1er janvier 2009
+[Teneur du 23. 4. 2008] au plus tard.
 Art. 66
 Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er août 2005.
@@ -870,6 +878,9 @@ Appendice
 ROB 05–54; en vigueur dès le 1. 8. 2005
 Modifications
 24.8.2005 O
+
 ROB 05–103; en vigueur dès le 1. 8. 2005
 22.3.2007 O
 ROB 07–42; en vigueur dès le 1. 1. 2007
+23.4.2008 O
+ROB 08–55; en vigueur dès le 1. 1. 2008
