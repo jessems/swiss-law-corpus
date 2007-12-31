@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "312.111"
 title: "Vollzugsverordnung zum Gesetz über die Landwirtschaft"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/81754/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/81757/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16589"
 format: "pdf-layout"
 ---
@@ -142,12 +142,9 @@ Das Landwirtschaftsamt vollzieht § 8 LG und die Bestimmungen dieser Verordnung 
 
 # VI. Tierzucht
 
-###### § 17 Regierungsrat
+###### § 17[^4] Regierungsrat
 
-Der Regierungsrat
-
-- a) gewährt im Sinne von § 9 Abs. 1 LG Beiträge an anerkannte Zuchtorganisationen;
-- b) schliesst mit den kantonalen Zuchtorganisationen eine Leistungsvereinbarung über die Durchführung von Ausstellungen und Wettbewerben ab.
+Der Regierungsrat schliesst mit den kantonalen Zuchtorganisationen Leistungsvereinbarungen über die Durchführung von Ausstellungen und Wettbewerben ab.
 
 ###### § 18 Landwirtschaftsamt
 
@@ -174,7 +171,7 @@ Das Landwirtschaftsamt vollzieht § 9 LG sowie die Bestimmungen dieser Verordnun
 
 ###### § 21 Regierungsrat
 
-Der Regierungsrat umschreibt die Anforderungen an die biologische Qualität (Art. 3 der Verordnung über die regionale Förderung der Qualität und der Vernetzung von ökologischen Ausgleichsflächen in der Landwirtschaft [ÖQV] vom 4. April 2001[^4]) und genehmigt regionale Vernetzungsprojekte (Art. 4 ÖQV).
+Der Regierungsrat umschreibt die Anforderungen an die biologische Qualität (Art. 3 der Verordnung über die regionale Förderung der Qualität und der Vernetzung von ökologischen Ausgleichsflächen in der Landwirtschaft [ÖQV] vom 4. April 2001[^5]) und genehmigt regionale Vernetzungsprojekte (Art. 4 ÖQV).
 
 ###### § 22 Landwirtschaftsamt
 
@@ -225,7 +222,7 @@ Das Meliorationsamt vollzieht die §§ 15 bis 20 LG sowie die Bestimmungen diese
 
 ###### § 29 Beitragsvoraussetzungen für einzelbetriebliche Massnahmen
 
-<sup>1</sup> Die Beitragsvoraussetzungen richten sich nach Art. 3 ff. der Verordnung über die Strukturverbesserungen in der Landwirtschaft (SVV) vom 7. Dezember 1998.[^5]
+<sup>1</sup> Die Beitragsvoraussetzungen richten sich nach Art. 3 ff. der Verordnung über die Strukturverbesserungen in der Landwirtschaft (SVV) vom 7. Dezember 1998.[^6]
 
 <sup>2</sup> Gesuchstellerinnen und Gesuchsteller haben die Finanzierbarkeit und langfristige Tragbarkeit der vorgesehenen Investition unter Berücksichtigung der Rahmenbedingungen der zukünftigen Agrarpolitik nachzuweisen durch:
 
@@ -238,7 +235,7 @@ Das Meliorationsamt vollzieht die §§ 15 bis 20 LG sowie die Bestimmungen diese
 
 <sup>1</sup> Die Beitragsvoraussetzungen richten sich nach Art. 11 SVV.
 
-<sup>2</sup> Der gemeinschaftliche Zusammenschluss von mehreren Grundeigentümern wird in der Verordnung über land- und forstwirtschaftliche Flurgenossenschaften sowie Einzelmassnahmen zur Bodenverbesserung vom 28. Juni 1979[^6] geregelt.
+<sup>2</sup> Der gemeinschaftliche Zusammenschluss von mehreren Grundeigentümern wird in der Verordnung über land- und forstwirtschaftliche Flurgenossenschaften sowie Einzelmassnahmen zur Bodenverbesserung vom 28. Juni 1979[^7] geregelt.
 
 ###### § 31 Beitragsberechtigte Massnahmen und Beitragshöhe
 
@@ -256,7 +253,7 @@ Das Meliorationsamt vollzieht die §§ 15 bis 20 LG sowie die Bestimmungen diese
 - h) Wasser- und Elektrizitätsversorgungen, Milchleitungen: 35 %;
 - i) periodische Wiederinstandstellung von Erschliessungsanlagen, Anlagen zur Erhaltung und Verbesserung des Wasserhaushaltes und Wasserversorgungen: 35 %.
 
-<sup>3</sup> Für Ökonomie- und Alpgebäude werden gemäss Verordnung des BLW über Investitionshilfen und soziale Begleitmassnahmen in der Landwirtschaft (IBLV) vom 26. November 2003[^7] pauschale Beiträge auf Grund des anrechenbaren Raumprogrammes pro Element, Gebäudeteil oder Einheit gewährt. Der maximale Beitragssatz beträgt 25 %.
+<sup>3</sup> Für Ökonomie- und Alpgebäude werden gemäss Verordnung des BLW über Investitionshilfen und soziale Begleitmassnahmen in der Landwirtschaft (IBLV) vom 26. November 2003[^8] pauschale Beiträge auf Grund des anrechenbaren Raumprogrammes pro Element, Gebäudeteil oder Einheit gewährt. Der maximale Beitragssatz beträgt 25 %.
 
 <sup>4</sup> Für gemeinschaftliche Bauten und Einrichtungen zur Aufbereitung, Lagerung und Vermarktung regionaler Erzeugnisse beträgt der maximale Beitragssatz 25 %.
 
@@ -268,7 +265,7 @@ Beiträge (Bund, Kanton und Bezirk) unter Fr. 10 000.-- sowie Investitionskredit
 
 ###### § 33 Regierungsrat
 
-<sup>1</sup> Der Regierungsrat ist beschwerdeberechtigte Aufsichtsbehörde (Art. 83 Abs. 3 des Bundesgesetzes über das bäuerliche Bodenrecht [BGBB] vom 4. Oktober 1991[^8]).
+<sup>1</sup> Der Regierungsrat ist beschwerdeberechtigte Aufsichtsbehörde (Art. 83 Abs. 3 des Bundesgesetzes über das bäuerliche Bodenrecht [BGBB] vom 4. Oktober 1991[^9]).
 
 <sup>2</sup> Er erlässt Weisungen über die Aufsicht.
 
@@ -310,7 +307,7 @@ Die Gemeinden können Grundbuchanmerkungen nach Art. 86 BGBB verlangen.
 
 ###### § 40 Landwirtschaftsamt
 
-Das Landwirtschaftsamt ist zur Einsprache gegen die Zupacht (Art. 33 des Bundesgesetzes über die landwirtschaftliche Pacht [LPG][^9]) sowie den Pachtzins für Grundstücke (Art. 43 LPG) berechtigt.
+Das Landwirtschaftsamt ist zur Einsprache gegen die Zupacht (Art. 33 des Bundesgesetzes über die landwirtschaftliche Pacht [LPG][^10]) sowie den Pachtzins für Grundstücke (Art. 43 LPG) berechtigt.
 
 ###### § 41 Amt für landwirtschaftliche Bildung und Beratung
 
@@ -326,22 +323,23 @@ Das Amt für landwirtschaftliche Bildung und Beratung
 
 ###### § 42 Aufhebung bisherigen Rechts
 
-Die Verordnung zur Öko-Qualitätsverordnung vom 17. April 2002 (§§ 5 – 7)[^10] wird aufgehoben.
+Die Verordnung zur Öko-Qualitätsverordnung vom 17. April 2002 (§§ 5 – 7)[^11] wird aufgehoben.
 
 ###### § 43 Inkrafttreten
 
-<sup>1</sup> Die Verordnung tritt am 1. Januar 2005 in Kraft.[^11]
+<sup>1</sup> Die Verordnung tritt am 1. Januar 2005 in Kraft.[^12]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-[^1]: Abl 2004 1834.
+[^1]: GS 20-593 mit Änderung vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159).
 [^2]: SRSZ 312.100.
 [^3]: SR 910.13.
-[^4]: SR 910.14.
-[^5]: SR 913.1.
-[^6]: SRSZ 312.310.
-[^7]: SR 913.211.
-[^8]: SR 211.412.11.
-[^9]: SR 221.213.2.
-[^10]: SRSZ 312.220.
-[^11]: Abl 2004 1842.
+[^4]: Fassung vom 11. Dezember 2007.
+[^5]: SR 910.14.
+[^6]: SR 913.1.
+[^7]: SRSZ 312.310.
+[^8]: SR 913.211.
+[^9]: SR 211.412.11.
+[^10]: SR 221.213.2.
+[^11]: SRSZ 312.220.
+[^12]: Abl 2004 1842. Änderung vom 11. Dezember 2007 ist am 1. Januar 2008 (Abl 2007 2402) in Kraft getreten.
