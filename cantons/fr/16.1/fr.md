@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "16.1"
 title: "Gesetz über die Haftung der Gemeinwesen und ihrer Amtsträger"
 lang: "fr"
-version: "1996-07-01"
-source: "https://www.lexfind.ch/tolv/26825/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/26827/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5829"
 format: "pdf"
 ---
@@ -35,8 +35,11 @@ collectivité publique en violant ses devoirs de fonction.
 2 Elle régit aussi la réparation du préjudice causé à autrui par certains actes
 licites.
 Art. 2
+
 Collectivités publiques
+
 1 Sont des collectivités publiques les corporations suivantes :
+
 a) l’Etat ;
 b) les communes et les associations de communes ;
 c) les autres corporations de droit public.
@@ -75,15 +78,20 @@ CHAPITRE II
 Responsabilité des collectivités publiques envers les tiers
 Art. 6
 Principes
-1 Les collectivités publiques répondent du préjudice que leurs agents
+Les collectivités publiques répondent du préjudice que leurs agents
 causent d’une manière illicite à autrui dans l’exercice de leurs fonctions.
 2 Le lésé ne peut faire valoir aucune prétention contre l’agent.
 3 La responsabilité de la collectivité est exclue lorsque le lésé n’a pas fait
 usage des moyens de droit qui étaient à sa disposition pour s’opposer à
 l’acte ou à l’omission préjudiciable.
+1
+
 Art. 7
+
 Réparation morale
+
 1 Si les circonstances le justifient, la victime de lésions corporelles ou, en
+
 cas de mort d’homme, la famille a droit à une indemnité équitable à titre de
 réparation morale.
 2
@@ -98,11 +106,17 @@ une indemnité, pour autant que la gravité de l’atteinte le justifie et que
 l’auteur ne lui ait pas donné satisfaction autrement. Un autre mode de
 réparation peut être substitué ou ajouté à l’allocation de cette indemnité.
 Art. 8
+
 Préjudice causé par des actes licites
+
 1 Celui qui subit un préjudice résultant de mesures de police prises pour
+
 parer à un état de nécessité a droit à une indemnité si l’équité le justifie.
+
 2 Les dispositions d’autres lois prévoyant ou excluant expressément une
+
 indemnisation en cas d’actes licites sont réservées.
+
 Art. 9
 Droit complémentaire
 Pour le surplus, les dispositions du code des obligations s’appliquent, en
@@ -115,8 +129,11 @@ L’agent répond envers la collectivité publique du dommage qu’il lui cause
 directement en violant intentionnellement ou par négligence grave ses
 devoirs de fonction.
 Art. 11
+
 Dommage indirect
+
 1 La collectivité publique qui a réparé, en application de la présente loi ou
+
 d’une autre loi, le préjudice causé à un tiers dispose d’une action récursoire
 contre l’agent qui a causé le préjudice en violant intentionnellement ou par
 négligence grave ses devoirs de fonction.
@@ -124,11 +141,12 @@ négligence grave ses devoirs de fonction.
 la collectivité.
 Art. 12
 Responsabilité plurale
-1 Lorsque plusieurs agents ont causé ensemble un préjudice, ils en
+Lorsque plusieurs agents ont causé ensemble un préjudice, ils en
 répondent envers la collectivité publique solidairement en cas de dol ou
 proportionnellement à leur faute en cas de négligence grave.
 2 Les membres d’un organe collégial sont présumés avoir souscrit à l’acte
 préjudiciable, sauf preuve du contraire.
+1
 
 3
 
@@ -145,29 +163,37 @@ visées aux articles 10 et 11 appartient à l’organe exécutif de la corporati
 lésée.
 2 Toutefois, la décision appartient :
 a) au Grand Conseil, s’agissant de prétentions de l’Etat contre les
-membres du Grand Conseil, du Conseil d’Etat, du Tribunal cantonal et
-du Tribunal administratif ;
+membres du Grand Conseil, du Conseil d’Etat et du Tribunal cantonal ;
 b) à l’assemblée communale ou au conseil général, s’agissant de
 prétentions de la commune contre leurs membres ou les membres du
 conseil communal ;
 c) à l’organe supérieur des autres corporations, s’agissant de prétentions
 contre ses membres ou les membres d’un autre organe.
 Art. 14
+
 b) Etablissements
+
 1 La décision de faire valoir, au besoin par une action, les prétentions d’un
+
 établissement de droit public appartient à l’organe supérieur de
 l’établissement lésé.
 2 Toutefois, la décision appartient :
-a) au Conseil d’Etat, s’agissant de prétentions d’un établissement cantonal
-contre les membres de l’un de ses organes ;
+a) au Conseil d’Etat, s’agissant de prétentions d’un établissement
+cantonal contre les membres de l’un de ses organes ;
 b) au conseil communal, s’agissant de prétentions d’un établissement
 communal contre les membres de l’un de ses organes.
 Art. 15
+
 c) Procédure devant le Grand Conseil
+
 1 Lorsqu’il appartient au Grand Conseil de statuer, une commission entend
+
 l’agent et recueille les renseignements qu’elle estime nécessaires.
+
 2 Le Grand Conseil statue au bulletin secret après avoir entendu le rapport
+
 de la commission.
+
 Art. 16
 Droit complémentaire
 Pour le surplus, les dispositions du code des obligations sont applicables.
@@ -182,20 +208,27 @@ CHAPITRE IV
 Compétence et procédure
 Art. 17
 Compétence
-1 Le Tribunal administratif est compétent pour juger les actions fondées sur
-la présente loi.
+1 Le Tribunal cantonal est compétent pour juger les actions fondées sur la
+présente loi.
 2 Sont toutefois portées devant le Tribunal fédéral les actions de tiers
 contre l’Etat lorsque le préjudice est causé par un membre du Grand
 Conseil, du Conseil d’Etat, du Tribunal cantonal ou du Tribunal
 administratif, ainsi que les actions de l’Etat contre les membres de ces
-autorités.
+autorités. 1)
+1) L’alinéa 2 sera modifié ultérieurement dans le cadre de l’adaptation à la loi
+
+sur le Tribunal fédéral.
+
 Art. 18
 Procédure en général
 1 Sauf prescriptions de la présente loi, la procédure devant le Tribunal
-administratif est régie par le code de procédure et de juridiction
-administrative.
+cantonal est régie par le code de procédure et de juridiction administrative.
 2 La procédure devant le Tribunal fédéral est régie par le droit fédéral. Les
-articles 20 à 26 de la présente loi sont toutefois applicables.
+articles 20 à 26 de la présente loi sont toutefois applicables. 1)
+1) L’alinéa 2 sera modifié ultérieurement dans le cadre de l’adaptation à la loi
+
+sur le Tribunal fédéral.
+
 Art. 19
 ...
 
@@ -212,25 +245,29 @@ b) auprès du conseil communal ou du comité de direction, ses prétentions
 contre la commune ou l’association de communes ;
 c) auprès de l’organe exécutif, ses prétentions contre une autre
 corporation de droit public ;
-d) auprès de l’organe supérieur, ses prétentions contre un établissement de
-droit public.
-2 L’organe saisi doit se déterminer par écrit dans le délai de six mois à
-compter du jour où le lésé a fait valoir sa prétention. Ce délai peut être
-prolongé par accord exprès des parties.
-3 L’organe qui rejette la prétention en tout ou en partie doit indiquer au
-lésé le délai pour ouvrir action et l’autorité compétente.
+d) auprès de l’organe supérieur, ses prétentions contre un établissement
+de droit public.
+
 5
 
 Responsabilité civile des collectivités publiques – L
 
 16.1
 
+2 L’organe saisi doit se déterminer par écrit dans le délai de six mois à
+
+compter du jour où le lésé a fait valoir sa prétention. Ce délai peut être
+prolongé par accord exprès des parties.
+3 L’organe qui rejette la prétention en tout ou en partie doit indiquer au
+lésé le délai pour ouvrir action et l’autorité compétente.
 Art. 21
 b) Ouverture d’action
-1 L’action peut être ouverte devant le tribunal lorsque l’organe saisi a
+L’action peut être ouverte devant le tribunal lorsque l’organe saisi a
 rejeté la prétention ou ne s’est pas déterminé dans le délai prévu à l’article
 20 al. 2.
 2 ...
+1
+
 Art. 22
 c) Examen de la légalité
 La légalité d’une décision et d’un jugement ne peut pas être revue dans une
@@ -259,18 +296,17 @@ collectivité ne s’est pas déterminée.
 Art. 25
 b) Prétention de la collectivité publique
 La prétention de la collectivité publique se périme :
-a) en cas de dommage direct (art. 10), par un an dès le jour où l’organe
-compétent selon les articles 13 et 14 a connu le dommage et son auteur
-et, dans tous les cas, par dix ans dès l’acte dommageable de l’agent ;
-b) en cas de dommage indirect (art. 11), par un an dès le jour où la
-collectivité s’est engagée à réparer ou a été condamnée à le faire par
-
 6
 
 Responsabilité civile des collectivités publiques – L
 
 16.1
 
+a) en cas de dommage direct (art. 10), par un an dès le jour où l’organe
+compétent selon les articles 13 et 14 a connu le dommage et son auteur
+et, dans tous les cas, par dix ans dès l’acte dommageable de l’agent ;
+b) en cas de dommage indirect (art. 11), par un an dès le jour où la
+collectivité s’est engagée à réparer ou a été condamnée à le faire par
 jugement définitif et, dans tous les cas, par dix ans dès l’acte
 dommageable de l’agent.
 Art. 26
@@ -304,16 +340,16 @@ suit :
 Art. 31
 d) Loi d’organisation tutélaire
 La loi du 23 novembre 1949 d’organisation tutélaire est modifiée :
-...
-Art. 32
-e) Loi sur l’assistance judiciaire
-La loi du 28 avril 1950 sur l’assistance judiciaire est modifiée comme suit :
 7
 
 Responsabilité civile des collectivités publiques – L
 
 16.1
 
+...
+Art. 32
+e) Loi sur l’assistance judiciaire
+La loi du 28 avril 1950 sur l’assistance judiciaire est modifiée comme suit :
 ...
 Art. 33
 f) Loi sur les Entreprises Electriques Fribourgeoises
@@ -346,17 +382,18 @@ est modifiée comme suit :
 Art. 39
 l) Loi sur les hôpitaux
 La loi du 23 février 1984 sur les hôpitaux est modifiée comme suit :
-...
-Art. 40
-m) Loi concernant les rapports entre les Eglises et l’Etat
-La loi du 19 novembre 1985 concernant les rapports entre les Eglises et
-l’Etat est modifiée comme suit : 1)
+
 8
 
 Responsabilité civile des collectivités publiques – L
 
 16.1
 
+...
+Art. 40
+m) Loi concernant les rapports entre les Eglises et l’Etat
+La loi du 19 novembre 1985 concernant les rapports entre les Eglises et
+l’Etat est modifiée comme suit : 1)
 ...
 1) Disposition devenue sans objet (cf. votation populaire du 28 septembre 1986).
 
@@ -378,9 +415,12 @@ dans les cas où il est antérieur à ce jour.
 transmises à l’organe compétent au sens de l’article 20 al. 1. Celui-ci
 impartit, le cas échéant, un délai au tiers lésé pour motiver sa prétention.
 Art. 43
+
 Entrée en vigueur
+
 1 Le Conseil d’Etat est chargé de l’exécution de cette loi.
 2 Il fixe la date de son entrée en vigueur. 1) Toutefois, les articles 17 al. 2 et
+
 18 al. 2 ne peuvent entrer en vigueur qu’après leur approbation par
 l’Assemblée fédérale.
 1) Date d'entrée en vigueur : 1er janvier 1987 (ACE 9.1.1987).
@@ -388,5 +428,10 @@ l’Assemblée fédérale.
 Approbation
 Les articles 17 al. 2 et 18 al. 2, dans leur teneur originale, ont été
 approuvés par l’Assemblée fédérale le 3.3.1988.
-
 9
+
+Responsabilité civile des collectivités publiques – L
+
+16.1
+
+10
