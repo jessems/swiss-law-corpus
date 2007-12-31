@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.15"
 title: "Gesetz über das Universitätsspital Zürich"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/131490/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/131498/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23396"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ zur Verfügung gestellten Mittel nicht beeinträchtigt werden.
 jährliche Leistungsvereinbarungen ab, mit denen die Leistungsmengen
 und Preise festgelegt werden.
 
-1. 1. 07 - 55
+1. 7. 08 - 61
 
 1
 
@@ -130,7 +130,7 @@ Aufgaben
 sitätsspitals.
 2 Er ist verantwortlich für die Erfüllung der staatlichen Leistungsaufträge.
 
-1. 1. 07 - 55
+1. 7. 08 - 61
 
 3
 
@@ -168,10 +168,11 @@ Universitätsspitals und vertritt dieses gegen aussen.
 2 Sie besteht aus der Leiterin oder dem Leiter der Verwaltung, des
 Pflegedienstes und des ärztlichen Dienstes. Sie kann mit Vertreterinnen oder Vertretern weiterer Bereiche erweitert werden. Der Spitalrat
 legt den Vorsitz und dessen Kompetenzen fest.
-3 Die Spitaldirektion
+3 Die Spitaldirektion13
 1. stellt die Wirtschaftlichkeit der Betriebsführung sicher,
 2. erstellt die Rechenschaftsberichte und den Antrag zur Gewinnverwendung zuhanden des Spitalrats,
 3. erstellt den Entwicklungs- und Finanzplan zuhanden des Spitalrates,
+4. führt alle weiteren Geschäfte, die keinem anderen Organ übertragen sind.
 
 4
 
@@ -179,8 +180,6 @@ Gesetz über das Universitätsspital Zürich (USZG)
 
 813.15
 
-4. nimmt im Bereich der ärztlichen Zusatzhonorare die Kompetenzen wahr, die durch das Gesundheitsgesetz7 der Gesundheitsdirektion oder der Verwaltungsdirektion zugewiesen sind,
-5. führt alle weiteren Geschäfte, die keinem anderen Organ übertragen sind.
 4 Im Übrigen richtet sich die Führungsorganisation nach dem
 Spitalstatut.
 
@@ -191,9 +190,9 @@ werden.
 2 Für das öffentlichrechtlich angestellte Personal gelten die für das
 Staatspersonal anwendbaren Bestimmungen. Das Personalreglement
 kann von den für das Staatspersonal geltenden Bestimmungen abweichen, soweit dies aus betrieblichen Gründen erforderlich ist.
-§ 14. Die Erwirtschaftung und Verwendung von ärztlichen Zu- Ärztliche
-Zusatzhonorare
-satzhonoraren richten sich nach dem Gesundheitsgesetz7.
+§ 14.13 Die Erwirtschaftung und die Verwendung von ärztlichen Ärztliche
+Zusatzhonoraren richten sich nach dem Gesetz über die ärztlichen Zusatzhonorare
+Zusatzhonorare10.
 § 15. 1 Das Personal untersteht der kantonalen Pensionskassen- Berufliche
 gesetzgebung und wird bei der Versicherungskasse für das Staats- Vorsorge
 personal (BVK)4 versichert.
@@ -207,23 +206,19 @@ ken zu den Selbstkosten zur Verfügung.
 der Verselbstständigung zur Verfügung gestellt. Der Rest kann auf
 Antrag des Spitalrates vom Regierungsrat schrittweise freigegeben
 werden.
+§ 17. 1 Die finanziellen Mittel für die Erfüllung der Leistungs- Betriebsfinanzierung
+aufträge werden in Form eines Globalbudgets bewilligt.
+2 Der Antrag zum Globalbudget beruht auf den zwischen dem 1. Erfüllung
+der LeistungsSpitalrat und den zuständigen Direktionen des Regierungsrates aufträge
+abgeschlossenen Leistungsvereinbarungen.
 
-1. 1. 07 - 55
+1. 7. 08 - 61
 
 5
 
 813.15
 
 Gesetz über das Universitätsspital Zürich (USZG)
-
-Betriebsfinanzierung
-1. Erfüllung
-der Leistungsaufträge
-
-§ 17. 1 Die finanziellen Mittel für die Erfüllung der Leistungsaufträge werden in Form eines Globalbudgets bewilligt.
-2 Der Antrag zum Globalbudget beruht auf den zwischen dem
-Spitalrat und den zuständigen Direktionen des Regierungsrates
-abgeschlossenen Leistungsvereinbarungen.
 
 2. Weitere
 Leistungen
@@ -263,32 +258,41 @@ Verrechnung der Kapitalkosten zur Verfügung.
 2 Er erstellt Neu-, Um- und Erweiterungsbauten und führt wertvermehrende Unterhaltsarbeiten aus. Der Regierungsrat regelt die
 Zuständigkeiten.
 
+Taxen
+
+§ 23. 1 Die Leistungen des Universitätsspitals sind gebührenpflichtig.
+2 Bei Patientinnen und Patienten der privaten und halbprivaten
+Abteilung oder mit Beanspruchung anderer Zusatzleistungen können
+über den Vollkosten liegende Taxen erhoben werden. Ergänzend wird
+ein ärztliches Zusatzhonorar verrechnet. Die Taxen und die ärztlichen
+Zusatzhonorare werden nach marktwirtschaftlichen Grundsätzen festgelegt.
 6
 
 Gesetz über das Universitätsspital Zürich (USZG)
 
 813.15
 
-§ 23. 1 Die Leistungen des Universitätsspitals sind gebühren- Taxen
-pflichtig.
-2 Bei Patientinnen und Patienten der privaten und halbprivaten
-Abteilung oder mit Beanspruchung anderer Zusatzleistungen können
-über den Vollkosten liegende Taxen erhoben werden. Ergänzend wird
-ein ärztliches Zusatzhonorar verrechnet. Die Taxen und die ärztlichen
-Zusatzhonorare werden nach marktwirtschaftlichen Grundsätzen festgelegt.
-3 Neben den Patientinnen und Patienten haften solidarisch
-1. die in rechtlich ungetrennter Ehe lebenden Ehegatten,
+3
+
+Neben den Patientinnen und Patienten haften solidarisch
+die in rechtlich und tatsächlich ungetrennter Ehe lebenden Ehegatten,
 2. die Inhaber der elterlichen Sorge,
-3. die in registrierter oder eingetragener Partnerschaft lebenden Partnerinnen oder Partner,
+3.12 die Partnerinnen oder Partner, die mit den Patientinnen bzw.
+Patienten in tatsächlich ungetrennter eingetragener Partnerschaft
+leben,
 4. Taxgaranten und Auftraggeber für Leistungen, die in ihrem Auftrag erbracht worden sind.
 4 Der Spitalrat erlässt eine Taxordnung.
+12
+
+1.
+
 § 24. Das Universitätsspital darf keine Fremdmittel aufnehmen.
 
 Fremdmittel
 
 E. Finanzhaushalt und Rechnungsführung
 § 25. 1 Für die Haushaltführung gelten die Vorschriften über den Finanzhaushalt
-kantonalen Finanzhaushalt6.
+kantonalen Finanzhaushalt7.
 2 Das Finanzreglement kann Abweichungen vom Finanzhaushaltsrecht vorsehen, soweit die betrieblichen Verhältnisse dies erfordern.
 § 26. 1 Das Universitätsspital erstellt einen Entwicklungs- und EntwicklungsFinanzplan. Dieser umfasst alle Unternehmensbereiche, die in der und Finanzplan
 Jahresrechnung konsolidiert werden.
@@ -297,21 +301,19 @@ Jahresrechnung konsolidiert werden.
 dem Antrag an den Regierungsrat zum Globalbudget zur Kenntnisnahme beigefügt.
 § 27. Für jeden Drittmittelkredit wird eine separate Rechnung Drittmittel
 geführt.
-
-1. 1. 07 - 55
-
-7
-
-813.15
-Jahresrechnung
-
-Gesetz über das Universitätsspital Zürich (USZG)
-
-§ 28. 1 Die Jahresrechnung wird nach den geltenden gesetzlichen
+§ 28. 1 Die Jahresrechnung wird nach den geltenden gesetzlichen Jahresrechnung
 Bestimmungen konsolidiert. Das Finanzreglement bestimmt die Einzelheiten.
 2 Bei der Genehmigung von Beteiligungen, Auslagerungen und
 Gesellschaftsgründungen gemäss § 7 kann der Regierungsrat weitere
 Auflagen betreffend die Jahresrechnung machen.
+
+1. 7. 08 - 61
+
+7
+
+813.15
+
+Gesetz über das Universitätsspital Zürich (USZG)
 
 F. Rechtspflege
 Anordnungen
@@ -336,40 +338,51 @@ Entscheidbefugnis der Organe und Organisationseinheiten des Universitätsspitals
 2 Dem Rekurs in personalrechtlichen Streitigkeiten kommt keine
 aufschiebende Wirkung zu.
 3 Im Übrigen richtet sich das Verfahren nach den Vorschriften des
-Verwaltungsrechtspflegegesetzes3, unter Vorbehalt der Bestimmungen der Patientenrechtsgesetzgebung8.
+Verwaltungsrechtspflegegesetzes3, unter Vorbehalt der Bestimmungen der Patientenrechtsgesetzgebung9.
 
 G. Schluss- und Übergangsbestimmungen
 Betriebsübernahme
 
+1.
+2.
+
+3.
+
+1.
+2.
+Weitergeltendes Recht
+
 § 32. 1 Mit Inkrafttreten dieses Gesetzes
-1. führt die selbstständige öffentlichrechtliche Anstalt den Betrieb
+führt die selbstständige öffentlichrechtliche Anstalt den Betrieb
 des heutigen Universitätsspitals weiter,
-2. gehen die Rechte und Pflichten des heutigen Universitätsspitals,
+gehen die Rechte und Pflichten des heutigen Universitätsspitals,
 insbesondere das Eigentum an den Betriebseinrichtungen, auf die
 selbstständige öffentlichrechtliche Anstalt über, vorbehalten bleibt
 das Eigentum an den Liegenschaften,
-3. gehen die Rechtsverhältnisse des heutigen Universitätsspitals,
+gehen die Rechtsverhältnisse des heutigen Universitätsspitals,
 insbesondere die Anstellungsverhältnisse, auf die selbstständige
 öffentlichrechtliche Anstalt über.
+2 Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes
+legt der Regierungsrat die Eröffnungsbilanz fest,
+wählt der Regierungsrat den Spitalrat, dessen erste Amtsperiode
+am 30. Juni 2011 endet.
+
+§ 33. Bis zum Erlass neuer Regelungen gelten die bisherigen Verordnungen und Reglemente.
+
 8
 
 Gesetz über das Universitätsspital Zürich (USZG)
 
 813.15
 
-2
-
-Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes
-1. legt der Regierungsrat die Eröffnungsbilanz fest,
-2. wählt der Regierungsrat den Spitalrat, dessen erste Amtsperiode
-am 30. Juni 2011 endet.
-§ 33. Bis zum Erlass neuer Regelungen gelten die bisherigen Ver- Weitergeltendes Recht
-ordnungen und Reglemente.
 § 34. Das geltende Recht wird wie folgt geändert:
-a. Das Gesundheitsgesetz vom 4. November 19627: . . .9
-b. Das Universitätsgesetz vom 15. März 19985: . . .9
+a. Das Gesundheitsgesetz vom 4. November 19628: . . .11
+b. Das Universitätsgesetz vom 15. März 19986: . . .11
 
 Änderung bisherigen Rechts
+
+Übergangsbestimmung zur Änderung vom 9. Juli 2007 (OS 62, 429)
+Bis zur Aufhebung des Gesetzes über die Registrierung gleichgeschlechtlicher Paare5 gilt § 23 Abs. 3 Ziff. 3 sinngemäss für eine Person, die mit der Patientin oder dem Patienten in registrierter Partnerschaft lebt.
 
 1
 
@@ -377,13 +390,19 @@ OS 61, 426. Inkrafttreten: 1. Januar 2007.
 ABl 2003, 126.
 3 LS 175.2.
 4 LS 177.201.
-5 LS 415.11.
-6 LS 611.
-7 LS 810.1.
-8 LS 813.13.
-9 Text siehe OS 61, 426.
+5 LS 231.2.
+6 LS 415.11.
+7 LS 611.
+8 LS 810.1.
+9 LS 813.13.
+10 LS 813.14.
+11 Text siehe OS 61, 426.
+12 Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In
+Kraft seit 1. Januar 2008.
+13 Fassung gemäss G vom 14. Januar 2008 (OS 63, 199; ABl 2007, 1609). In Kraft
+seit 1. Januar 2008.
 2
 
-1. 1. 07 - 55
+1. 7. 08 - 61
 
 9
