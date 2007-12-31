@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "842.11"
 title: "Vollziehungsverordnung zum Einführungsgesetz zur Bundesgesetzgebung betreffend die Fischerei"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/63516/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/63517/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12108"
 format: "pdf"
 ---
@@ -249,15 +249,15 @@ Tagespatente.
 3. Uferpatente 14
 
 Zur Ausübung der Sportfischerei vom Ufer aus werden Jahrespatente für das laufende Kalenderjahr abgegeben.
-4. Patent für Krebsfang 10
-
 § 13
+
+4. Patent für Krebsfang 10
 
 Für den Krebsfang kann die zuständige Direktion eine beschränkte Zahl von Jahrespatenten abgeben, sofern der
 Krebsfang durch den Regierungsrat nicht ganz oder teilweise verboten wird.
-Ausstellung des Patentes 11
-
 § 14
+
+Ausstellung des Patentes 11
 
 1 Die Fischereipatente werden unter Vorbehalt von Abs. 6 durch die zuständige Direktion erteilt; an Sportfischer darf
 für den gleichen Patentkreis nur ein Patent abgegeben werden.
@@ -269,7 +269,7 @@ für den gleichen Patentkreis nur ein Patent abgegeben werden.
 zudem jederzeit während den Bürostunden auf den Gemeindekanzleien gelöst werden. 14
 § 15
 
-Patenttaxen 14
+Patenttaxen 16
 1. Tarif
 
 1 Die Patenttaxen betragen:
@@ -283,25 +283,25 @@ Kantonseinwohner
 
 Fr.
 
-1000.–
+1100.–
 
 Nichtkantonseinwohner
 
 Fr.
 
-2000.–
+2200.–
 
 Kantonseinwohner
 
 Fr.
 
-95.–
+105.–
 
 Nichtkantonseinwohner
 
 Fr.
 
-190.–
+210.–
 
 Jahrespatent für Sportfischer
 (innerer oder äusserer See):
@@ -317,13 +317,53 @@ Kantonseinwohner
 
 Fr.
 
-140.–
+155.–
 
 Nichtkantonseinwohner
 
 Fr.
 
-280.–
+310.–
+
+Kantonseinwohner
+
+Fr.
+
+60.–
+
+Nichtkantonseinwohner
+
+Fr.
+
+120.–
+
+Kantonseinwohner
+
+Fr.
+
+44.–
+
+Nichtkantonseinwohner
+
+Fr.
+
+88.–
+
+Fr.
+
+22.–
+
+Kantonseinwohner
+
+Fr.
+
+12.–
+
+Nichtkantonseinwohner
+
+Fr.
+
+24.–
 
 Kantonseinwohner
 
@@ -341,61 +381,21 @@ Kantonseinwohner
 
 Fr.
 
-40.–
+83.–
 
 Nichtkantonseinwohner
 
 Fr.
 
-80.–
+165.–
 
 Fr.
 
-20.–
-
-Kantonseinwohner
+28.–
 
 Fr.
 
-11.–
-
-Nichtkantonseinwohner
-
-Fr.
-
-22.–
-
-Kantonseinwohner
-
-Fr.
-
-50.–
-
-Nichtkantonseinwohner
-
-Fr.
-
-100.–
-
-Kantonseinwohner
-
-Fr.
-
-75.–
-
-Nichtkantonseinwohner
-
-Fr.
-
-150.–
-
-Fr.
-
-25.–
-
-Fr.
-
-38.–
+42.–
 
 Monatspatent für Sportfischer
 (innerer und äusserer See)
@@ -408,7 +408,7 @@ Halbmonatspatent für Sportfischer
 6.
 
 Wochenpatent für Touristen
-(Sportpatent innerer und äusserer See
+(Sportpatent innerer und äusserer See)
 
 7.
 
@@ -421,19 +421,17 @@ je Kalenderjahr
 
 9.
 
-Uferpatent (innerer und äusserer See
+Uferpatent (innerer und äusserer See)
 je Kalenderjahr
 
 10.
 
-Jugend-Sportpatent (innerer oder äusserer
-See),
+Jugend-Sportpatent (innerer oder äusserer See),
 je Kalenderjahr
 
 11.
 
-Jugend-Sportpatent (innerer und äusserer
-See),
+Jugend-Sportpatent (innerer und äusserer See),
 je Kalenderjahr
 
 2 Als Kantonseinwohner gelten Personen mit zivilrechtlichem Wohnsitz im Kanton; als Touristen gelten Personen, für
@@ -447,8 +445,8 @@ gemäss Abs. 1 Ziff. 8 und 9.
 2. Verwendung
 
 1 Die Patenttaxen fallen in die Staatskasse.
-
 2 Die Taxen der auf der Gemeindekanzlei gelösten Tageskarten fallen der Gemeinde zu.
+
 3 Eine Rückvergütung der Patenttaxen kann in begründeten Ausnahmefällen nur dann stattfinden, wenn vor Beginn
 der Patentdauer darum nachgesucht wird.
 
@@ -461,6 +459,7 @@ Gehilfen
 müssen mindestens 15 Jahre alt sein, und im übrigen finden auch auf sie die Bestimmungen der Paragraphen 8 und 10
 Anwendung.
 2 Für jeden Gehilfen ist jährlich bei der zuständigen Direktion gegen die Entrichtung einer Gebühr von Fr. 50.– eine
+
 Gehilfenkarte zu lösen. 12
 3 ... 14
 
@@ -533,8 +532,8 @@ mit einem Aufschlag von 100 Prozent an andere Nichtkantonseinwohner.
 4. Pachtkreisgemeinden
 
 Pachtkreisgemeinden sind Gemeinden, auf deren Gebiet sich mindestens 20 Prozent des Fischereigewässers befinden,
-
 das als Pachtkreis zur Versteigerung gelangt.
+
 § 24
 
 Pächter
@@ -649,9 +648,9 @@ die Fischerei im Vierwaldstättersee erlaubten Gerätschaften.
 die Fischerei im Vierwaldstättersee erlaubten Gerätschaften.
 2 Vom Ufer sowie vom Boot aus darf je Patent nur mit höchstens zwei Ruten gefischt werden.
 
-4. Uferpatent 14
-
 § 34a
+
+4. Uferpatent 14
 
 1 Das Uferpatent berechtigt zum Fischfang mit folgenden Gerätschaften:
 
@@ -669,9 +668,9 @@ dergleichen unter Verwendung von künstlichen Ködern oder von Köderfischen;
 Hegene mit höchstens sechs Seitenschnüren.
 2 Je Patent darf vom Ufer aus nur mit höchstens zwei Ruten gefischt werden; das Fischen vom Boot aus ist untersagt.
 
-5. Jugend-Sportpatent 14
-
 § 34b
+
+5. Jugend-Sportpatent 14
 
 1 Das Jugend-Sportpatent berechtigt zum Fischfang mit allen Gerätschaften gemäss § 34a Abs. 1.
 2 Vom Ufer sowie vom Boot aus darf je Patent nur mit höchstens zwei Ruten gefischt werden.
@@ -689,9 +688,11 @@ Ergänzendes Recht 14
 
 Im weiteren gelten für die Fangausübung die Ausführungsbestimmungen zur Vereinbarung über die Fischerei im
 Vierwaldstättersee.
-§ 37 - 40
+§ 37
 IV.
 § 41
+
+- 40
 
 ... 14
 
@@ -743,15 +744,15 @@ in fliessenden Pachtgewässern gefangene Forelle
 
 3.
 
-in Gewässern unter 800 m Meereshöhe gefangene
-Kanadische Seeforelle (Salvelinus namaycush)
+in Gewässern unter 800 m Meereshöhe gefangene Kanadische
+Seeforelle (Salvelinus namaycush)
 
 35 cm
 
 4.
 
-in Gewässern über 800 m Meereshöhe gefangene
-Kanadische Forelle (Salvelinus namaycush)
+in Gewässern über 800 m Meereshöhe gefangene Kanadische
+Forelle (Salvelinus namaycush)
 
 30 cm
 
@@ -771,8 +772,8 @@ Aesche
 3 Werden Fische oder Krebse gefangen, die diese Mindestmasse nicht aufweisen, sind sie sorgfältig vom Fanggerät zu
 lösen und ins gleiche Gewässer zurückzusetzen.
 4 Für die Fischerei im Vierwaldstättersee gelten die Fangmindestmasse gemäss den Ausführungsbestimmungen zur
-
 Vereinbarung über die Fischerei im Vierwaldstättersee 5 . 14
+
 § 43
 
 Laichfischfang
@@ -798,8 +799,8 @@ Seeforellen überlassen.
 § 44
 
 Fischzucht
-1. allgemein
 
+1. allgemein
 Anlagen, die der Erbrütung oder der Zucht von Fischen dienen, unterstehen der Aufsicht der zuständigen Direktion, sie
 kann verbindliche Weisungen erteilen.
 § 45
@@ -837,7 +838,6 @@ und die gemäss § 27 zugelassenen Inhaber von Fischerkarten und Vereinsausweise
 zu führen.
 2 Das amtliche Formular für die Fangstatistik wird beim Erwerb der Fischereiberechtigung abgegeben. 11
 3 Die Fangstatistik über das abgelaufene Jahr ist spätestens bis zum 10. Januar unaufgefordert bei der zuständigen
-
 Direktion 4 einzureichen.
 4 Wer die Fangstatistik nicht rechtzeitig abliefert und unvollständige oder falsche Angaben macht, hat eine Gebühr von
 Fr. 50.– zu bezahlen. Wird die Fangstatistik nach erfolgter Mahnung nicht binnen der angesetzten Frist eingereicht, wird
@@ -873,8 +873,8 @@ Trockenlegung oder Absenkung erfolgenden Fischereischaden.
 Wasserbau
 
 1 Bei Wasserbauten, Meliorationen, Verleihungen von Wasserrechten usw. müssen die fischereiwirtschaftlichen
-
 Interessen gewahrt werden; die Vorprojekte für solche Anlagen sind dem Regierungsrat vorzulegen, der nach Anhören
+
 der Fischereikommission verbindliche Weisungen erteilen kann.
 2 Die Besitzer von Wassernutzungsanlagen sind verpflichtet, die vom Regierungsrat zum Schutze der Fischerei
 verfügten Massnahmen zu treffen und für den Schaden, welcher der Fischerei aus dem Bau oder dem Betrieb ihrer
@@ -946,11 +946,9 @@ Anzeigepflicht
 Die Aufsichtsorgane sind verpflichtet, Übertretungen der eidgenössischen und kantonalen Vorschriften über die
 Fischerei der zuständigen Direktion und dem Verhöramt anzuzeigen.
 VII.
-
-STRAFBESTIMMUNGEN
-
 § 58
 
+STRAFBESTIMMUNGEN
 Bestrafung
 
 1 Widerhandlungen gegen die kantonale Fischereigesetzgebung und die sich darauf stützenden Vorschriften und
@@ -1036,6 +1034,7 @@ vertragsmässigen Dauer in Kraft; eine stillschweigende Erneuerung ist nicht mö
 Rechtskraft
 
 1 Diese Verordnung untersteht dem Referendum.
+
 2 Sie tritt unter Vorbehalt der Genehmigung durch den Bundesrat gemäss Art. 46 des Organisationsgesetzes 9 auf
 
 den 1. November 1969 in Kraft.
@@ -1120,3 +1119,7 @@ vom Bund genehmigt am 14. März 1995
 15
 
 Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
+
+16
+
+Fassung gemäss Landratsbeschluss vom 19. September 2007, A 2007, 1541, 1971; in Kraft seit 1. Januar 2008
