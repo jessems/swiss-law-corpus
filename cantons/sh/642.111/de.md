@@ -1,99 +1,104 @@
 ---
 jurisdiction: "SH"
 number: "642.111"
-title: "Verordnung über den Vollzug des Bundesratsbeschlusses vom 9. Dezember 1940 über die Erhebung einer direkten Bundessteuer"
+title: "Verordnung zum Bundesgesetz über die direkte Bundessteuer"
 lang: "de"
-version: "1983-05-13"
-source: "https://www.lexfind.ch/tolv/73736/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/73738/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14597"
 format: "pdf"
 ---
 
 Verordnung
-über den Vollzug
-des Bundesratsbeschlusses vom 9. Dezember 1940 über die Erhebung einer direkten Bundessteuer
-vom 12. April 1983
+zum Bundesgesetz über die direkte Bundessteuer
+vom 20. November 2007
 
 Der Regierungsrat des Kantons Schaffhausen,
-in Ausführung von Art. 66 ff. des Bundesratsbeschlusses vom 9. Dezember 1940 über die Erhebung einer direkten Bundessteuer
-(BdBSt) 1),
+gestützt auf das Bundesgesetz über die direkte Bundessteuer vom 14. Dezember 1990 (DBG),
 verordnet:
 §1
-Der Kanton Schaffhausen bildet einen Veranlagungskreis.
+Zeitliche Bemessung bei den natürlichen Personen
+1 Die direkte Bundessteuer wird ab der Steuerperiode 2001 in Anwendung von Art. 41 und 208 ff. DBG erhoben.
+2 Die im Durchschnitt der Jahre 1999 und 2000 angefallenen ausserordentlichen Aufwendungen werden nach Art. 218 Abs. 4 lit. a DBG von
+
+den für die Steuerperiode 1999-2000 zu Grunde gelegten steuerbaren Einkommen abgezogen. Bereits rechtskräftige Veranlagungen werden zu
+Gunsten der steuerpflichtigen Person revidiert.
 §2
-Als zuständige kantonale Verwaltung für die direkte Bundessteuer (Art. 67 BdBSt) wird die kantonale Steuerverwaltung
-bezeichnet.
+Organisation und Verfahren im Allgemeinen
+
+Soweit Organisation und Verfahren nicht durch das Bundesrecht und diese Verordnung geregelt sind, sind die für die kantonalen Steuern
+geltenden Bestimmungen sinngemäss anwendbar.
 §3
-1 Die kantonale Steuerverwaltung besorgt die unmittelbare Leitung und Überwachung des Vollzuges und, in Verbindung mit der
+Kantonale Verwaltungsstelle für die direkte Bundessteuer
 
-kantonalen Finanzverwaltung, den Einzug der direkten Bundessteuer.
-2 Einzahlungsstelle für die direkte Bundessteuer ist die kantonale Finanzverwaltung. Sie nimmt auch sichergestellte Werte
-entgegen.
-3 Die Finanzdirektion übt die Aufsicht über die Erhebung der direkten Bundessteuer aus und erlässt die zum Vollzug notwendigen
-Weisungen und Verfügen.
+Kantonale Verwaltungsstelle für die direkte Bundessteuer ist die kantonale Steuerverwaltung.
 §4
-Die kantonale Steuerverwaltung besorgt die Veranlagung bis zur Eröffnung an die Pflichtigen, sowie den Bezug der direkten
-Bundessteuer.
+Vollzug des Bundesgesetzes über die direkte Bundessteuer
+1 Soweit nichts anderes bestimmt ist, vollzieht die kantonale Steuerverwaltung das Bundesgesetz über die direkte Bundessteuer.
+2 Die Gemeindesteuerverwaltungen wirken nach den Anweisungen der kantonalen Steuerverwaltung beim Vollzug mit.
+
 §5
-Zuständig für die Behandlung von Einsprachen ist die kantonale Steuerkommission.
+Amtshilfe
+
+Die Behörden des Kantons und der Schaffhauser Gemeinden sowie die Organe der Körperschaften und Anstalten im Kanton, die öffentliche
+Aufgaben wahrnehmen, gewähren die Amtshilfe nach Art. 112 DBG kostenlos.
 §6
-1 Kantonale Rekursinstanz ist das Obergericht.
-2 Das Beschwerdeverfahren richtet sich nach den Vorschriften der Art. 106 bis 111 des BdBSt 1) und, soweit diese auf kantonales
+Einspracheverfahren
+1 Einsprachen sind bei der kantonalen Steuerverwaltung einzureichen.
+2 Über die Einsprachen entscheidet unter Vorbehalt von Abs. 3 die kantonale Steuerkommission.
+3 Die Bestimmungen über die Einigung im Einspracheverfahren bei den Kantons- und Gemeindesteuern gelten auch im Verfahren der direkten
 
-Recht abstellen, nach dem Gesetz über die direkten Steuern vom 17. Dezember 1956 2) sowie dem Gesetz über den Rechtsschutz
-in Verwaltungssachen vom 20. September 1971. 3)
+Bundessteuer.
 §7
-Über Erlassgesuche im Sinne von Art. 125 Abs. 2 BdBSt 1) entscheidet die Finanzdirektion.
+Beschwerdeverfahren
+1 Kantonale Rekurskommission ist das Obergericht (Art. 36b VRG).
+2 Die Kosten des Beschwerdeverfahrens vor dem Obergericht richten sich nach den für die kantonalen Steuern massgebenden Bestimmungen.
+
 §8
-1 Die Errichtung des amtlichen Inventars (Art. 97 BdBSt) wird der zuständigen Erbschaftsbehörde übertragen. Das Verfahren
+Verfahren bei den Quellensteuern
 
-richtet nach den kantonalen Vorschriften, ergänzt durch die Bestimmungen des Bundesratsbeschlusses über die direkte
-Bundessteuer und die Verfügung des Eidgenössischen Finanz- und Zolldepartementes über die Errichtung des Nachlassinventars
-für die direkte Bundessteuer vom 7. Dezember 1944. 4)
-2 Zuständig für die Siegelung des Nachlasses einer bundessteuerpflichtigen Person ist die Erbschaftsbehörde des Wohnortes.
+Das Einsprache- und das Beschwerdeverfahren bei den Quellensteuern richtet sich nach den für die kantonalen Steuern massgebenden
+Bestimmungen.
 §9
-1 In bezug auf die Schweigepflicht findet Art. 73 des Gesetzes über die direkten Steuern vom 17. Dezember 1956 2) sinngemäss
+Inventar und Siegelung
+1 Die Erbschaftsbehörde führt die Inventaraufnahme durch und nimmt die Siegelung vor.
 
-Anwendung.
-2 Verletzungen der Schweigepflicht werden nach Art. 320 des schweizerischen Strafgesetzbuches geahndet.
+2 Zuständig ist die Erbschaftsbehörde am Ort, an dem der Erblasser seinen letzten steuerrechtlichen Wohnsitz oder Aufenthalt gehabt oder
 
+steuerbare Werte besessen hat.
 § 10
-Der Ausstand im Veranlagungs- und Beschwerdeverfahren richtet sich nach den Bestimmungen von Art. 72 des Gesetzes über die
-direkten Steuern vom 17. Dezember 1956. 2)
+Steuerbezug
+
+Die Steuern der natürlichen und juristischen Personen werden jährlich bezogen.
 § 11
-1 Alle öffentlichen Verwaltungen haben den Behörden der direkten Bundessteuer aus den öffentlichen Registern und Akten
+Bekanntgabe der Fälligkeits- und Zahlungstermine
 
-kostenlos Auskunft zu erteilen sowie Meldungen und Auszüge auszuhändigen.
-2 Als kantonale Verwaltung im Sinne von Art. 70 Abs. 2 BdBSt 1) werden die Steuerkatasterführer und die kantonale
-Steuerverwaltung bezeichnet.
+Die kantonale Steuerverwaltung gibt die allgemeinen Fälligkeits- und Zahlungstermine durch Publikation im Amtsblatt bekannt.
 § 12
-Den Gemeinden, deren Organe unter Aufsicht der kantonalen Steuerverwaltung bei der Veranlagung und beim Bezug der direkten
-Bundessteuer mitwirken, wird für jeden Steuerpflichtigen, der Bundessteuern zu entrichten hat, eine Entschädigung von Fr. 3.- je
-Steuerperiode ausgerichtet.
+Erlass
+1 Die kantonale Steuerverwaltung bezeichnet den Vertreter oder die Vertreterin des Kantons in der eidgenössischen Erlasskommission von Fall
+
+zu Fall.
+2 Das Finanzdepartement entscheidet über die Erlassgesuche, die durch den Kanton zu beurteilen sind.
+
 § 13
-1 Diese Verordnung tritt nach der Genehmigung durch das Eidgenössische Finanzdepartement 5) mit der Veröffentlichung im
+Löschung im Handelsregister
 
-Amtsblatt in Kraft. 6)
-2 Mit dem Inkrafttreten werden aufgehoben:
-a) die Verordnung vom 24. Januar 1945 über den Vollzug des Bundsratsbeschlusses vom 9. Dezember 1940 über die Erhebung
-einer Wehrsteuer und den Vollzug des Bundesratsbeschlusses über die Erhebung eines neuen Wehropfers vom 20. November
-1942;
-b) der Beschluss des Regierungsrates des Kantons Schaffhausen über die Entschädigung der Gemeinden bei der Veranlagung der
-Wehrsteuer vom 27. September 1977;
-c) der Beschluss des Regierungsrates des Kantons Schaffhausen über Sicherungsmassnahmen für den Bezug der Wehrsteuer und
-des neuen Wehropfers vom 24. Januar 1945.
+Das Handelsregisteramt gibt der kantonalen Steuerverwaltung von jeder Löschungsanmeldung einer juristischen Person Kenntnis.
+§ 14
+Eintrag im Grundbuch
+
+Das Grundbuchamt reicht der kantonalen Steuerverwaltung bei der Veräusserung eines Grundstückes einer in der Schweiz ausschliesslich
+aufgrund von Grundbesitz steuerpflichtigen Person vor dem Eintrag die Ausweise über den Rechtsgrund der Veräusserung ein.
+§ 15
+Inkrafttreten und Aufhebung bisherigen Rechts
+1 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
+2 Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
+3 Die Verordnung vom 12. April 1983 über den Vollzug des Bundesratesbeschlusses vom 9. Dezember 1940 über die Erhebung einer direkten
+
+Bundessteuer (BdBSt) wird aufgehoben; sie bleibt anwendbar, soweit die Bestimmungen des BdBSt anwendbar bleiben.
+
 Fussnoten:
-Amtsblatt 1983, S. 375; Rechtsbuch 1964, Nr. 39
-1)
-2)
-3)
-4)
-5)
-6)
+Amtsblatt 2007, S. 174
 
-SR 642.11.
-SHR 641.100.
-SHR 172.200.
-SR 642.113.
-Vom Eidgenössischen Finanzdepartement genehmigt am 3. Mai 1983.
-In Kraft getreten am 13. Mai 1983 (Amtsblatt 1983, S. 375).
+1) Amtsblatt 2007, S. 1741.
