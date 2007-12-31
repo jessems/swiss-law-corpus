@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/154"
 title: "Verordnung vom 14. Dezember 1998 über das Immobilienmanagement und die Logistik des Bundes (VILB)"
 short: "VILB"
 lang: "de"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/154/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-154-20070701-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/154/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-154-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ die Logistik des Bundes
 172.010.21
 
 (VILB)
-vom 14. Dezember 1998 (Stand am 1. Juli 2007)
+vom 14. Dezember 1998 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absätze 2 und 3 sowie 47 Absatz 2 des Regierungs- und
@@ -175,8 +175,7 @@ Kommissionen nach Artikel 57 Absatz 2 RVOG bestimmt sind.13
 4 Als militärische Immobilien gelten alle Immobilien des Eidgenössischen Departe-
 
 mentes für Verteidigung, Bevölkerungsschutz und Sport (VBS), mit Ausnahme der
-Immobilien in folgenden Bereichen: Verwaltung des VBS in der Region Bern,
-Bevölkerungsschutz sowie Sport.
+Immobilien in folgenden Bereichen: Verwaltung des VBS in der Region Bern, Bevölkerungsschutz sowie Sport.
 5 Als Immobilien des ETH-Bereichs gelten alle Immobilien, die für die Aufgaben-
 
 erfüllung des ETH-Bereichs bestimmt sind.
@@ -184,12 +183,10 @@ Art. 5
 
 Begriffe
 
-1 Das
+1 Das Immobilienmanagement umfasst die Gesamtheit aller Massnahmen zur De-
 
-Immobilienmanagement umfasst die Gesamtheit aller Massnahmen zur
-Deckung des Raumbedarfs der Bundesverwaltung sowie zur Wahrung der Interessen
+ckung des Raumbedarfs der Bundesverwaltung sowie zur Wahrung der Interessen
 des Bundes als Liegenschaftseigentümer und -besitzer sowie als Bauherr, Liegenschaftsbewirtschafter und -betreiber.14
-
 2 Als Benutzerorganisationen werden die organisatorischen Einheiten bezeichnet, die
 
 eine Immobilie nutzen.
@@ -202,22 +199,21 @@ Organisation innerhalb der Bundesverwaltung
 1 Für das Immobilienmanagement sind als Bau- und Liegenschaftsorgane (BLO)
 
 verantwortlich:
-a.
-
-für zivile Immobilien: das BBL;
-
-b.15 für Immobilien des ETH-Bereichs: der Rat der Eidgenössischen Technischen
+a.15 für zivile Immobilien mit Ausnahme der Nationalstrassen: das BBL;
+b.16 für Immobilien des ETH-Bereichs: der Rat der Eidgenössischen Technischen
 Hochschulen (ETH-Rat); der ETH-Rat legt die entsprechenden Verantwortlichkeiten innerhalb des ETH-Bereichs in einem Immobilienhandbuch fest;
 das Immobilienhandbuch beruht auf dem im Anhang 1 aufgeführten Funktionendiagramm, dieser Anhang 1 geht den Artikeln 7 und 8 dieser Verordnung bei Widersprüchen vor;
-
 12
 13
 14
 15
+16
 
 Fassung gemäss Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
 Fassung gemäss Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
 Fassung gemäss Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
+Fassung gemäss Anhang 4 Ziff. II 1 der Nationalstrassenverordnung vom 7. Nov. 2007, in
+Kraft seit 1. Jan. 2008 (SR 725.111).
 Fassung gemäss Anhang Ziff. II 2 der Verordnung ETH-Bereich vom 19. Nov. 2003,
 in Kraft seit 1. Jan. 2004 (SR 414.110.3).
 
@@ -230,7 +226,7 @@ Organisation der Bundesverwaltung
 
 für militärische Immobilien sowie für die Führungsanlagen der Landesregierung: die Untergruppe Planung des Generalstabes zusammen mit dem Bundesamt für Armeematerial und Bauten der Gruppe Rüstung; das VBS legt
 die Verantwortlichkeiten der BLO sowie der Benutzerorganisationen im
-Einzelnen in Weisungen fest.16
+Einzelnen in Weisungen fest.17
 
 2 Für Immobilien mit gemischter Zweckbestimmung bestimmt sich die Verantwort-
 
@@ -239,10 +235,11 @@ lichkeit nach dem überwiegenden Teil der Zweckbestimmung.
 
 Einigung, so ist die Frage zwischen den beteiligten Departementen zu regeln. Kann
 keine Lösung gefunden werden, so entscheidet die Vorsteherin oder der Vorsteher
-des Eidgenössischen Finanzdepartementes (EFD).17
-4 ...18
+des Eidgenössischen Finanzdepartementes (EFD).18
+4 Für Nationalstrassen im Sinne des Bundesgesetzes vom 8. März 196019 über die
 
-Art. 719
+Nationalstrassen ist das Bundesamt für Strassen zuständig.20
+Art. 721
 
 Aufgaben
 
@@ -252,6 +249,16 @@ dispositive und operative Steuerung des Immobilienmanagements.
 2 Im Bereich der strategischen Steuerung erfüllen sie insbesondere folgende Auf-
 
 gaben:
+
+17
+18
+19
+20
+
+21
+
+4
+
 a.
 
 Bedürfnisüberprüfung: Sie überprüfen die angemeldeten Bedürfnisse auf
@@ -277,40 +284,31 @@ e.
 Mehrjahresplanung und Zielsetzung: Im Rahmen einer rollenden Mehrjahresplanung erarbeiten sie strategische Ziele und legen, auf diese abgestimmt,
 jedes Jahr die operativen Ziele fest.
 
-3 Im
+Fassung gemäss Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
+Fassung gemäss Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
+SR 725.11; AS 2007 5788
+Aufgehoben durch Ziff. I der V vom 14. Juni 2002 (AS 2002 2047). Fassung gemäss
+Anhang 4 Ziff. II 1 der Nationalstrassenverordnung vom 7. Nov. 2007, in Kraft seit
+1. Jan. 2008 (SR 725.111).
+Fassung gemäss Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
 
-Bereich der dispositiven Steuerung der Projekte erfüllen sie insbesondere
-folgende Aufgaben:
+Immobilienmanagement und die Logistik des Bundes
+
+172.010.21
+
+3 Im Bereich der dispositiven Steuerung der Projekte erfüllen sie insbesondere fol-
+
+gende Aufgaben:
 a.
-
-16
-17
-18
-19
-
-4
 
 Statusbericht: Sie erstellen in festgelegtem Rhythmus einen Statusbericht
 mit folgendem Inhalt:
 1. Soll/Ist-Vergleich zum aktuellen Zeitpunkt,
 2. Prognose bis zum Projektabschluss,
-Fassung gemäss Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
-Fassung gemäss Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
-Aufgehoben durch Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
-Fassung gemäss Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
-
-Immobilienmanagement und die Logistik des Bundes
-
-3.
-4.
-5.
-
-172.010.21
-
-Beurteilung der Ursachen von Soll-/Ist-Abweichungen sowie Chancen
+3. Beurteilung der Ursachen von Soll-/Ist-Abweichungen sowie Chancen
 und Risiken,
-Vorschläge für Steuerungsmassnahmen zur Zielerreichung,
-evtl. Antrag auf Projektänderung (Zielabweichung/Zielkorrektur).
+4. Vorschläge für Steuerungsmassnahmen zur Zielerreichung,
+5. evtl. Antrag auf Projektänderung (Zielabweichung/Zielkorrektur).
 
 b.
 
@@ -318,9 +316,7 @@ Projektcontrolling: Das Projektcontrolling umfasst den Einsatz von Controllingin
 
 c.
 
-Periodisches Reporting: Sie erstellen in dreimonatlichem Rhythmus ein
-periodisches Reporting mit Kommentar als Kontrolle der Zahlungs- und
-Verpflichtungskredite.
+Periodisches Reporting: Sie erstellen in dreimonatlichem Rhythmus ein periodisches Reporting mit Kommentar als Kontrolle der Zahlungs- und Verpflichtungskredite.
 
 d.
 
@@ -345,25 +341,26 @@ Erbringung, Koordination und Überwachung aller Dienste, die für den täglichen
 
 d.
 
-Vorstudien und Projektierung: Führung der Teilphasen Machbarkeitsstudien, Projektdefinitionen, Auswahlverfahren, Vorprojekte, Bauprojekte,
-Bewilligungsverfahren und Auflageprojekte.
+Vorstudien und Projektierung: Führung der Teilphasen Machbarkeitsstudien, Projektdefinitionen, Auswahlverfahren, Vorprojekte, Bauprojekte, Bewilligungsverfahren und Auflageprojekte.
 
 e.
 
 Ausschreibung und Realisierung: Führung der Teilphasen Ausschreibungen,
 Offertvergleiche, Vergaben, Ausführungsprojekte, Ausführung, Inbetriebnahme und Bauabschluss.
 
+5
+
+172.010.21
 Art. 8
+
+Organisation der Bundesverwaltung
 
 Befugnisse
 
-1 Die
+1 Die BLO und das Bundesamt für Strassen können im Rahmen der von den eidge-
 
-BLO können im Rahmen der von den eidgenössischen Räten bewilligten
-Verpflichtungs- und Zahlungskredite sowie der Vorgaben des zuständigen Departementes in ihrem Zuständigkeitsbereich alle Geschäfte selbständig erledigen. Insbesondere haben sie folgende Befugnisse:20
-
-20
-
+nössischen Räten bewilligten Verpflichtungs- und Zahlungskredite sowie der Vorgaben des zuständigen Departementes in ihrem Zuständigkeitsbereich alle Geschäfte
+selbstständig erledigen.22 Insbesondere haben sie folgende Befugnisse:23
 a.
 
 Kauf und Verkauf von Immobilien sowie Begründung, Änderung, Ausübung
@@ -371,16 +368,7 @@ und Aufhebung von Vorkaufs-, Kaufs- und Rückkaufsrechten an Immobilien;
 
 b.
 
-Begründung, Änderung und Aufhebung von Baurechten und anderen
-beschränkten dinglichen Rechten;
-
-Fassung gemäss Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
-
-5
-
-172.010.21
-
-Organisation der Bundesverwaltung
+Begründung, Änderung und Aufhebung von Baurechten und anderen beschränkten dinglichen Rechten;
 
 c.
 
@@ -395,22 +383,21 @@ e.
 
 Leasinggeschäfte;
 
-f.21
+f.24
 
 verbindliche Definition einheitlicher Standards bezüglich Bau, Flächenzuteilung, Inneneinrichtung, Liegenschaftsbewirtschaftung und -betrieb;
 
-g.22 ökonomische Nutzung und angemessene Verdichtung des verfügbaren
+g.25 ökonomische Nutzung und angemessene Verdichtung des verfügbaren
 Raums;
-h.23 verbindliche Zuteilung von Immobilien und Räumlichkeiten an die Benutzerorganisationen nach Konsultation der betroffenen Departemente;
-i.24 Vergabe von Bau-, Liefer- und Dienstleistungsaufträgen;
-j.25 Beauftragung von Dritten.
+h.26 verbindliche Zuteilung von Immobilien und Räumlichkeiten an die Benutzerorganisationen nach Konsultation der betroffenen Departemente;
+i.27 Vergabe von Bau-, Liefer- und Dienstleistungsaufträgen;
+j.28 Beauftragung von Dritten.
 2 Sie können auf vertraglicher Basis und zu kostendeckenden Preisen auch Leistun-
 
 gen erbringen für:
 a.
 
-Einheiten der dezentralen Bundesverwaltung nach Anhang RVOV26 mit
-eigener Rechtspersönlichkeit und eigener Rechnung;
+Einheiten der dezentralen Bundesverwaltung nach Anhang RVOV29 mit eigener Rechtspersönlichkeit und eigener Rechnung;
 
 b.
 
@@ -419,7 +406,33 @@ weitere öffentliche Verwaltungen und bundesnahe Institutionen mit öffentlicher
 3 Die BLO können Benutzerorganisationen im Rahmen von Vereinbarungen Auf-
 
 gaben übertragen.
-Art. 8a27
+
+22
+23
+24
+25
+26
+27
+28
+29
+
+6
+
+Fassung gemäss Anhang 4 Ziff. II 1 der Nationalstrassenverordnung vom
+7. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 725.111).
+Fassung gemäss Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
+Fassung gemäss Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
+Fassung gemäss Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
+Fassung gemäss Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
+Eingefügt durch Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
+Eingefügt durch Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
+SR 172.010.1
+
+Immobilienmanagement und die Logistik des Bundes
+
+Art. 8a30
+
+172.010.21
 
 Auflage an das BBL
 
@@ -434,42 +447,19 @@ Art. 9
 enmanagement und melden die Bedürfnisse, welche durch die vom zuständigen
 BLO bezeichnete Stelle genehmigt wurden, unter Beilage einer nachvollziehbaren
 Begründung dem BLO.
-21
-22
-23
-24
-25
-26
-27
-
-6
-
-Fassung gemäss Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
-Fassung gemäss Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
-Fassung gemäss Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
-Eingefügt durch Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
-Eingefügt durch Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
-SR 172.010.1
-Eingefügt durch Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
-
-Immobilienmanagement und die Logistik des Bundes
-
-172.010.21
-
 2 Sie wirken im Rahmen der Vorgaben der BLO bei der Erfüllung von Aufgaben
 
 nach dieser Verordnung mit.
 3 Die BLO haben die Bedürfnisse der Benutzerorganisationen im Rahmen der strate-
 
-gischen Vorgaben angemessen zu berücksichtigen.28
+gischen Vorgaben angemessen zu berücksichtigen.31
 4 Benutzerorganisationen, welche zivile oder militärische Immobilien nutzen, sind
 
-nicht befugt, die ihnen von den BLO zugewiesenen Räumlichkeiten Dritten zur
-Verfügung zu stellen.29
+nicht befugt, die ihnen von den BLO zugewiesenen Räumlichkeiten Dritten zur Verfügung zu stellen.32
 
 4. Abschnitt: Koordination und Zusammenarbeit
-Art. 10–1130
-Art. 1231
+Art. 10–1133
+Art. 1234
 
 Koordination der Bau- und Liegenschaftsorgane des Bundes
 
@@ -491,6 +481,25 @@ das Bundesamt für Verkehr.
 2 Die KBOB kann weitere Mitglieder aufnehmen, insbesondere andere Bundesämter
 
 sowie Vertreter kantonaler und kommunaler Bau- und Liegenschaftsorgane.
+
+30
+31
+32
+33
+34
+
+Eingefügt durch Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
+Eingefügt durch Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
+Eingefügt durch Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
+Aufgehoben durch Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
+Fassung gemäss Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
+
+7
+
+172.010.21
+
+Organisation der Bundesverwaltung
+
 3 Sie bildet folgende Organe der KBOB und besetzt sie paritätisch:
 
 a.
@@ -507,7 +516,7 @@ bei Bedarf Mandate mit befristetem Auftrag.
 
 4 Das BBL leitet die KBOB und führt deren Sekretariat.
 
-Art. 1332
+Art. 1335
 
 Ziele, Aufgaben und Befugnisse der KBOB
 
@@ -515,12 +524,6 @@ Ziele, Aufgaben und Befugnisse der KBOB
 
 -besitzer sowie als Bauherren, Liegenschaftsbewirtschafter und -betreiber.
 2 Sie verfolgt insbesondere folgende Ziele:
-
-28
-29
-30
-31
-32
 
 a.
 
@@ -530,18 +533,6 @@ b.
 
 Förderung des Erfahrungsaustausches zwischen den Mitgliedern und den
 Vertretern anderer Institutionen im Bau- und Liegenschaftsbereich;
-
-Eingefügt durch Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
-Eingefügt durch Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
-Aufgehoben durch Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
-Fassung gemäss Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
-Fassung gemäss Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
-
-7
-
-172.010.21
-
-Organisation der Bundesverwaltung
 
 c.
 
@@ -594,36 +585,37 @@ b.
 
 ihre Mitglieder im Inland vertreten.
 
-Art. 13a33
+Art. 13a36
 
 Aufgaben der Organe der KBOB
 
 1 Die Führungskoordination der KBOB hat insbesondere die Aufgabe, die Tätig-
 
 keitsschwerpunkte der KBOB festzulegen.
+
+35
+36
+
+8
+
+Fassung gemäss Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
+Eingefügt durch Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
+
+Immobilienmanagement und die Logistik des Bundes
+
+172.010.21
+
 2 Die Fachgruppen und die Mandate der KBOB haben insbesondere die Aufgabe, im
 
 Rahmen der ihnen zugewiesenen Kompetenzen alle Geschäfte in ihrem Fachbereich
 zu bearbeiten.
-Art. 1434
+Art. 1437
 
 Zuständigkeit des EFD
 
 Das EFD erlässt auf Antrag der KBOB im Bereich des Immobilienmanagements
 Weisungen für die Mitglieder der KBOB, die der Bundesverwaltung angehören,
 sowie für die Benutzerorganisationen.
-
-33
-34
-
-8
-
-Eingefügt durch Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
-Fassung gemäss Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
-
-Immobilienmanagement und die Logistik des Bundes
-
-172.010.21
 
 5. Abschnitt: Kreditordnung
 Art. 15
@@ -632,13 +624,13 @@ Bereitstellen von Krediten im Immobilienmanagement
 
 1 Das Departement, dem das jeweilige BLO angehört, beantragt für alle Investitions-
 
-vorhaben seines BLO im Bereich Immobilienmanagement jährlich in einer Baubotschaft, für den ETH-Bereich im Anhang zur Budgetbotschaft, einen Verpflichtungskredit in der Form eines Sammelkredites mit folgenden Spezifikationsbereichen:35
+vorhaben seines BLO im Bereich Immobilienmanagement jährlich in einer Baubotschaft, für den ETH-Bereich im Anhang zur Budgetbotschaft, einen Verpflichtungskredit in der Form eines Sammelkredites mit folgenden Spezifikationsbereichen:38
 a.
 
 ein Gesamtkredit für alle Vorhaben, die Ausgaben von mehr als 10 Millionen Franken im Einzelfall erfordern, mit Erläuterungen für jedes einzelne
 Vorhaben;
 
-b.36 ein Gesamtkredit mit kommentiertem Objektverzeichnis für alle Vorhaben,
+b.39 ein Gesamtkredit mit kommentiertem Objektverzeichnis für alle Vorhaben,
 die je mehr als 3 Millionen Franken, aber nicht mehr als 10 Millionen Franken erfordern;
 c.
 
@@ -669,14 +661,24 @@ Finanzielle Steuerung
 1 Die BLO erstellen für ihren jeweiligen Zuständigkeitsbereich jährlich rollend eine
 
 vierjährige sowie eine längerfristige Investitionsplanung für das Immobilienmanagement.
+37
+38
+39
+
+Fassung gemäss Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
+Fassung gemäss Anhang Ziff. II 2 der Verordnung ETH-Bereich vom 19. Nov. 2003,
+in Kraft seit 1. Jan. 2004 (SR 414.110.3).
+Fassung gemäss Ziff. I der V vom 19. Jan. 2005 (AS 2005 481).
+
+9
+
+172.010.21
+
+Organisation der Bundesverwaltung
+
 2 Der Eidgenössischen Finanzverwaltung (EFV) sind im Hinblick auf eine finanz-
 
 politische Priorisierung rechtzeitig zur Stellungnahme zu unterbreiten:
-
-35
-36
-37
-
 a.
 
 Planungen mit grossen finanziellen Auswirkungen, insbesondere die vierjährige und die längerfristige Investitionsplanung;
@@ -687,29 +689,17 @@ Gesamtkonzepte;
 
 c.
 
-Ausgaben von mehr als 10 Millionen Franken im Einzelfall.37
+Ausgaben von mehr als 10 Millionen Franken im Einzelfall.40
 
-Fassung gemäss Anhang Ziff. II 2 der Verordnung ETH-Bereich vom 19. Nov. 2003,
-in Kraft seit 1. Jan. 2004 (SR 414.110.3).
-Fassung gemäss Ziff. I der V vom 19. Jan. 2005 (AS 2005 481).
-Fassung gemäss Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
-
-9
-
-172.010.21
-
-Organisation der Bundesverwaltung
-
-Art. 1738
+Art. 1741
 
 3. Kapitel: Logistik
-Art. 1839
-
-Art. 1940
+Art. 1842
+Art. 1943
 
 Aufgaben des BBL
 
-1−5 ...41
+1−5 ...44
 6 Das BBL verlegt, vertreibt und bewirtschaftet zentral Publikationen und Druck-
 
 sachen. Es bestimmt, unter Berücksichtigung ökonomischer und ökologischer
@@ -717,11 +707,20 @@ Grundsätze, deren Ausstattung und Auflagen. Es schafft Kostentransparenz durch
 den Ausweis der effektiven Kosten.
 7 Das BBL:
 
+40
+41
+42
+
+43
+44
+
+10
+
 a.
 
-besorgt die Ausgabe von Bundesdaten (schützenswerte, vertrauliche und
-geheime Daten); zur Sicherstellung einer effizienten Datenübernahme sind
-die Bezüger verpflichtet, bei der Entwicklung von Applikationen die Weisungen des BBL bezüglich Namen- und Nummernkonventionen zu beachten;
+besorgt die Ausgabe von Bundesdaten (schützenswerte, vertrauliche und geheime Daten); zur Sicherstellung einer effizienten Datenübernahme sind die
+Bezüger verpflichtet, bei der Entwicklung von Applikationen die Weisungen
+des BBL bezüglich Namen- und Nummernkonventionen zu beachten;
 
 b.
 
@@ -733,21 +732,9 @@ konfektioniert und personalisiert den Schweizerpass und weitere Identitätsund L
 
 d.
 
-besorgt Massenversände, das Transportwesen sowie den Kurierdienst in
-Bern.
+besorgt Massenversände, das Transportwesen sowie den Kurierdienst in Bern.
 
-Art. 2042
-
-38
-39
-
-40
-41
-
-42
-
-10
-
+Fassung gemäss Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
 Aufgehoben durch Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
 Aufgehoben durch Art. 30 Abs. Ziff. 2 der V vom 22. Nov. 2006 über die Organisation
 des öffentlichen Beschaffungswesens des Bundes, mit Wirkung seit 1. Jan. 2007
@@ -756,20 +743,19 @@ Fassung gemäss Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
 Aufgehoben durch Art. 30 Abs. Ziff. 2 der V vom 22. Nov. 2006 über die Organisation
 des öffentlichen Beschaffungswesens des Bundes, mit Wirkung seit 1. Jan. 2007
 (SR 172.056.15).
-Aufgehoben durch Art. 30 Abs. Ziff. 2 der V vom 22. Nov. 2006 über die Organisation
-des öffentlichen Beschaffungswesens des Bundes, mit Wirkung seit 1. Jan. 2007
-(SR 172.056.15).
 
 Immobilienmanagement und die Logistik des Bundes
 
 172.010.21
 
+Art. 2045
+
 4. Kapitel:
-Besondere Aufgaben des BBL43
+Besondere Aufgaben des BBL46
 Art. 21
 1 Das BBL begutachtet Hochbauten, die vom Bund subventioniert oder mitfinanziert
 
-werden, und bemisst die zugehörigen Anlagekosten.44
+werden, und bemisst die zugehörigen Anlagekosten.47
 2 Es berät im Rahmen der Aufgaben nach Absatz 1 die jeweiligen Subventions-
 
 behörden.
@@ -778,41 +764,38 @@ behörden.
 Koordination der Projekte mit den übrigen Bauvorhaben, die Bewirtschaftung der
 dafür notwendigen Kredite, die Organisation der Wettbewerbe sowie die Direktaufträge wahr. Es begleitet die Realisierung der Projekte in der Lösung bautechnischer
 Fragen und erledigt die administrativen Aufgaben zu deren Verwirklichung. Es
-regelt seine Zusammenarbeit mit dem Bundesamt für Kultur und der eidgenössischen Kunstkommission durch Vereinbarung.45
-4 Es
+regelt seine Zusammenarbeit mit dem Bundesamt für Kultur und der eidgenössischen Kunstkommission durch Vereinbarung.48
+4 Es stellt Mitglieder in den statutarischen Gremien der FIPOI (Fondation des Im-
 
-stellt Mitglieder in den statutarischen Gremien der FIPOI (Fondation des
-Immeubles pour les Organisations Internationales) in Genf.46
+meubles pour les Organisations Internationales) in Genf.49
 
 5. Kapitel: Schlussbestimmungen
 Art. 22
 
-Vollzugsbestimmungen47
+Vollzugsbestimmungen50
 
 1 Die BLO erlassen für ihren jeweiligen Zuständigkeitsbereich die zum Vollzug die-
 
 ser Verordnung im Bereich des Immobilienmanagements notwendigen Weisungen.
 Die Artikel 6 und 14 bleiben vorbehalten.
-2 Das BBL erlässt Weisungen für den Bereich Logistik.48 Vorbehalten bleibt die
-Bundesinformatikverordnung vom 23. Februar 200049 (BInfV).50
-3 Die KBOB legt die Detailorganisation für ihren Zuständigkeitsbereich fest.51
+2 Das BBL erlässt Weisungen für den Bereich Logistik.51 Vorbehalten bleibt die
+Bundesinformatikverordnung vom 23. Februar 200052 (BInfV).53
+3 Die KBOB legt die Detailorganisation für ihren Zuständigkeitsbereich fest.54
 
-Art. 23
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Januar 1999 in Kraft.
-
-43
-44
 45
+
 46
 47
 48
 49
 50
 51
+52
+53
 
+Aufgehoben durch Art. 30 Abs. Ziff. 2 der V vom 22. Nov. 2006 über die Organisation
+des öffentlichen Beschaffungswesens des Bundes, mit Wirkung seit 1. Jan. 2007
+(SR 172.056.15).
 Fassung gemäss Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
 Fassung gemäss Anhang Ziff. II 1 der Berufsbildungsverordnung vom 19. Nov. 2003,
 in Kraft seit 1. Jan. 2004 (SR 412.101).
@@ -823,9 +806,23 @@ Fassung gemäss Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
 [AS 2000 1227. AS 2003 3687 Anhang Ziff. I 1]. Siehe heute: die Bundesinformatikverordnung vom 26. Sept. 2003 (SR 172.010.58).
 Fassung des Satzes gemäss Anhang Ziff. II 3 der Bundesinformatikverordnung vom
 23. Febr. 2000, in Kraft seit 1. April 2000 [AS 2000 1227].
-Fassung gemäss Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
 
 11
+
+172.010.21
+Art. 23
+
+Organisation der Bundesverwaltung
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 1999 in Kraft.
+
+54
+
+12
+
+Fassung gemäss Ziff. I der V vom 14. Juni 2002 (AS 2002 2047).
 
 Abschliessende Genehmigung
 Entscheid, resp. Entscheidungsstufe
@@ -835,9 +832,9 @@ M
 i
 K
 
-12
+13
 
-52
+55
 
 i
 G
@@ -895,7 +892,7 @@ E
 BLO
 ETH-Bereich
 
-Anhang 152
+Anhang 155
 (Art. 6 Abs. 1 Bst. b)
 
 BLO = Bau- und Liegenschaftsorgan
@@ -927,7 +924,7 @@ Legende:
 
 Verantwortlichkeiten im Immobilienmanagement des ETH-Bereiches (Funktionendiagramm)
 
-Organisation der Bundesverwaltung
+Immobilienmanagement und die Logistik des Bundes
 
 E2
 i
@@ -941,7 +938,7 @@ Immobiliengeschäfte
 Kauf/Verkauf
 Entscheid Kauf < 1 Mio Fr
 
-13
+14
 
 E
 E
@@ -990,7 +987,7 @@ Teilkonzepte für:
 – Instandhaltung/Instandsetzung
 
 Bedürfnisformulierung, -überprüfung
-Bedürfnisformulierung, -überpüfung aller Projekte
+Bedürfnisformulierung, -überprüfung aller Projekte
 
 Operatives Projektmanagement
 
@@ -1011,7 +1008,7 @@ Parlament
 
 172.010.21
 
-Immobilienmanagement und die Logistik des Bundes
+Organisation der Bundesverwaltung
 
 i
 i
@@ -1022,7 +1019,7 @@ Kosten/Leistungserfassung, Kennzahlen
 Infrastrukturelles Gebäudemanagement
 Kosten/Leistungserfassung, Kennzahlen
 
-14
+15
 
 i
 
@@ -1090,47 +1087,50 @@ BR
 
 172.010.21
 
-Organisation der Bundesverwaltung
-
 Immobilienmanagement und die Logistik des Bundes
 
 172.010.21
-Anhang 253
+
+Organisation der Bundesverwaltung
+
+Anhang 256
 
 Aufhebung und Änderung bisherigen Rechts
 1. Es werden aufgehoben:
 a.
 
-die Bauverordnung vom 18. Dezember 199154;
+die Bauverordnung vom 18. Dezember 199157;
 
 b.
 
-die Verordnung vom 21. Dezember 199455 über die Eidgenössische Drucksachen- und Materialzentrale.
+die Verordnung vom 21. Dezember 199458 über die Eidgenössische Drucksachen- und Materialzentrale.
 
-2. Die Verordnung vom 11. Dezember 199556 über das öffentliche
+2. Die Verordnung vom 11. Dezember 199559 über das öffentliche
 Beschaffungswesen wird wie folgt geändert:
 Art. 61 Abs. 3
 ...
 Art. 65
 ...
 
-3. Die Verordnung ETH-Bereich vom 13. Januar 199357
+3. Die Verordnung ETH-Bereich vom 13. Januar 199360
 wird wie folgt geändert:
 Art. 1 Abs. 1 Bst. d, e und f und 2
 ...
 Art. 10 Abs. 2
 Aufgehoben
 
-4. Die Militärorganisationsverordnung vom 18. Oktober 199558
+4. Die Militärorganisationsverordnung vom 18. Oktober 199561
 wird wie folgt geändert:
 Art. 13 Bst. b
 ...
-53
-54
-55
 56
 57
 58
+59
+60
+61
+
+16
 
 Ursprünglich Anhang.
 [AS 1992 366, 1997 2779 Ziff. II 6]
@@ -1140,24 +1140,28 @@ SR 172.056.11. Die hiernach aufgeführten Änd. sind eingefügt in der genannten
 Art. 31]
 [AS 1995 5275, 1999 1167 Anhang Ziff. 4. AS 2000 330 Art. 18 Abs. 1 Bst. a]
 
-15
+Immobilienmanagement und die Logistik des Bundes
 
 172.010.21
-
-Organisation der Bundesverwaltung
 
 Art. 43 Bst. b
 ...
 
-5. Die Finanzhaushaltverordnung vom 11. Juni 199059
+5. Die Finanzhaushaltverordnung vom 11. Juni 199062
 wird wie folgt geändert:
 Art. 30 Abs. 1 zweiter Satz
 ...
 
-59
-
-16
+62
 
 [AS 1990 996, 1993 820 Anhang Ziff. 4, 1995 3204, 1996 2243 Ziff. I 42 3043,
 2000 198 Art. 32 Ziff. 1, 2001 267 Art. 33 Ziff. 2, 2003 537, 2004 4471 Art. 15.
 AS 2006 1295 Art. 76]
+
+17
+
+172.010.21
+
+18
+
+Organisation der Bundesverwaltung
