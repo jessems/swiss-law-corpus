@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/50814/rm"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/50819/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
@@ -78,7 +78,7 @@ pretenda quai;
 
 b)
 
-la maioritad da las commemberas u dals commembers da la regenza concluda quai en cas d'in ulteriur basegn da
+la maioritad da las commembras u dals commembers da la regenza concluda quai en cas d'in ulteriur basegn da
 scleriment u per auters motivs impurtants.
 
 2 La regenza po revegnir ad in conclus, sche quel n'è anc betg vegnì consegnà e sche la maioritad da las commembras
@@ -246,8 +246,7 @@ Art.
 Entrada en vigur
 
 Questa ordinaziun entra en vigur 6 ensemen cun lescha davart l'organisaziun da la regenza e da l'administraziun 7 .
-Agiunta 1
-(art.10 ed 11)
+Agiunta 1 (art.10 ed 11)
 Champs d'incumbensa e structuraziun dals departaments
 I.
 
@@ -344,16 +343,14 @@ concepts da svilup
 marketing dal lieu
 
 politica regiunala
-
-g)
-
-B.
-
 –
 
 mesiras da promoziun
 
 –
+g)
+
+B.
 
 statistica
 
@@ -446,6 +443,8 @@ b)
 
 c)
 
+d)
+
 giustia
 –
 
@@ -477,10 +476,9 @@ natiralisaziuns
 
 stadi civil
 
-d)
-B.
-
 fatgs d'advocatas e d'advocats e fatgs da notariat
+
+B.
 
 Segirezza
 a)
@@ -610,7 +608,6 @@ Sanadad
 a)
 
 chasas da persunas attempadas e da tgira
-
 –
 
 contribuziuns
@@ -747,11 +744,11 @@ a)
 
 cultura e promoziun da la lingua
 
-C.
-
 b)
 
 archeologia e tgira da monuments
+
+C.
 
 c)
 
@@ -876,6 +873,9 @@ Construcziun
 a)
 
 construcziun e mantegniment da las vias
+–
+
+projectaziun
 
 B.
 
@@ -886,10 +886,6 @@ D.
 E.
 
 6.
-
-–
-
-projectaziun
 
 –
 
@@ -925,7 +921,7 @@ utilisaziun da la forza idraulica
 
 b)
 
-utilisaziun d'energia e cussegliaziun davart l'energia
+utilisaziun d'energia e cussegliaziun davart l'energia 8
 
 c)
 
@@ -1237,7 +1233,7 @@ uffizi da construcziun auta
 
 d)
 
-uffizi d'energia
+9 uffizi d'energia e da traffic
 
 e)
 
@@ -1248,7 +1244,6 @@ f)
 uffizi da chatscha e pestga
 
 Al departament da construcziun, traffic e selvicultura è attribuì:
-
 –
 
 il center da furmaziun per il guaud a Maiavilla
@@ -1307,3 +1302,11 @@ betg publitgada en il DG; CUL 2006, FUC 4280
 7
 
 DG 170.300
+
+8
+
+nova designaziun "effizienza da l'energia", cf. CR nr. 630 dals 22 da matg 2007
+
+9
+
+versiun tenor CR dals 22 da matg 2007; entrà en vigur il 1. da schaner 2008

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/50814/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/50819/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
@@ -238,8 +238,7 @@ Art.
 Inkrafttreten
 
 Diese Verordnung tritt zusammen mit dem Regierungs- und Verwaltungsorganisationsgesetz 6 in Kraft 7 .
-Anhang 1
-(Art.10 und 11)
+Anhang 1 (Art. 10 und 11)
 Aufgabenbereiche und Gliederung der Departemente
 I.
 
@@ -252,7 +251,6 @@ DEPARTEMENT FÜR VOLKSWIRTSCHAFT UND SOZIALES
 A.
 
 Volkswirtschaft
-
 a)
 
 Handelsregister und Grundbuch
@@ -342,9 +340,12 @@ Regionalpolitik
 Fördermassnahmen
 
 –
-g)
 
 Statistik
+
+g)
+
+B.
 
 Raumentwicklung
 –
@@ -375,16 +376,12 @@ j)
 
 Welthandel
 
-B.
-
 Soziales
-
 a)
-
-Sozialhilfe
 
 b)
 
+Sozialhilfe
 –
 
 Persönliche Hilfe
@@ -433,17 +430,16 @@ DEPARTEMENT FÜR JUSTIZ, SICHERHEIT UND GESUNDHEIT
 A.
 
 Justiz
-
 a)
-
-Justiz
 
 b)
 
 c)
 
 d)
+B.
 
+Justiz
 –
 
 Gerichtswesen
@@ -476,16 +472,13 @@ Zivilstandswesen
 
 Anwalts- und Notariatswesen
 
-B.
-
 Sicherheit
 
 a)
 
-Kantonspolizei
-
 b)
 
+Kantonspolizei
 –
 
 Allgemeine Polizeiaufgaben
@@ -578,6 +571,8 @@ k)
 
 l)
 
+C.
+
 Kreiskommando
 
 Zivilschutz
@@ -602,10 +597,7 @@ Kantonaler Führungsstab
 
 Gemeindeführungsstäbe
 
-C.
-
 Gesundheit
-
 a)
 
 Alters- und Pflegeheime
@@ -701,6 +693,9 @@ Schulzahnpflege
 n)
 
 Spitäler
+
+o)
+
 –
 
 Beiträge
@@ -708,8 +703,6 @@ Beiträge
 –
 
 Planung
-
-o)
 
 Spitex
 
@@ -720,6 +713,8 @@ ERZIEHUNGS-, KULTUR- UND UMWELTSCHUTZDEPARTEMENT
 A.
 
 Erziehung
+
+B.
 
 a)
 
@@ -737,10 +732,7 @@ d)
 
 Sport und Sportförderung
 
-B.
-
 Kultur
-
 a)
 
 Kultur und Sprachförderung
@@ -754,13 +746,11 @@ c)
 Staatsarchiv und Kantonsbibliothek
 
 d)
+C.
 
 Kantonale Museen
 
-C.
-
 Umweltschutz
-
 a)
 
 Natur und Landschaft
@@ -788,7 +778,6 @@ DEPARTEMENT FÜR FINANZEN UND GEMEINDEN
 A.
 
 Finanzen
-
 a)
 
 Finanzpolitik
@@ -802,6 +791,8 @@ c)
 Finanzverwaltung
 
 d)
+
+B.
 
 –
 
@@ -855,10 +846,7 @@ h)
 
 Schätzungen
 
-B.
-
 Gemeinden
-
 a)
 
 Gemeindeaufsicht
@@ -874,7 +862,6 @@ BAU-, VERKEHRS- UND FORSTDEPARTEMENT
 A.
 
 Bau
-
 a)
 
 Strassenbau und -unterhalt
@@ -885,6 +872,16 @@ Projektierung
 –
 
 Strassenerhaltung
+
+B.
+
+C.
+
+D.
+
+E.
+
+6.
 
 –
 
@@ -909,26 +906,20 @@ Bauvorhaben
 
 Bewirtschaftung für Immobilien
 
-B.
-
 Wasser und Energie
-
 a)
 
 Wasserkraftnutzung
 
 b)
 
-Energienutzung und -beratung
+Energienutzung und -beratung 8
 
 c)
 
 Energieversorgung
 
-C.
-
 Verkehr
-
 a)
 
 Koordinierte Verkehrspolitik
@@ -952,10 +943,7 @@ d)
 
 Luftverkehr
 
-D.
-
 Wald
-
 a)
 
 Waldbewirtschaftung
@@ -972,10 +960,7 @@ d)
 
 Schutz vor Naturgefahren
 
-E.
-
 Jagd und Fischerei
-
 a)
 
 Jagdaufsicht
@@ -996,10 +981,7 @@ e)
 
 Fischereibewirtschaftung
 
-6.
-
 STANDESKANZLEI
-
 a)
 
 Allgemeine Stabsdienste für die Regierung
@@ -1243,7 +1225,7 @@ Hochbauamt
 
 d)
 
-Amt für Energie
+9 Amt für Energie und Verkehr
 
 e)
 
@@ -1312,3 +1294,11 @@ BR 170.300
 7
 
 1. Januar 2007
+
+8
+
+Neue Bezeichnung "Energieeffizienz", vgl. RB-Nr. 630 vom 22. Mai 2007
+
+9
+
+Fassung gemäss RB vom 22. Mai 2007; tritt am 1. Januar 2008 in Kraft.

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/50814/it"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/50819/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
@@ -238,8 +238,7 @@ Art.
 Entrata in vigore
 
 La presente ordinanza entra in vigore 6 insieme alla legge sull'organizzazione del Governo e dell'Amministrazione 7 .
-Appendice 1
-(art. 10 e 11)
+Appendice 1 (art. 10 e 11)
 Settori di competenza e articolazione dei Dipartimenti
 I.
 
@@ -347,12 +346,11 @@ misure di promozione
 statistica
 
 Sviluppo del territorio
-
-B.
-
 –
 
 politica cantonale d'assetto del territorio
+
+B.
 
 –
 
@@ -478,12 +476,11 @@ Sicurezza
 a)
 
 Polizia cantonale
-
-b)
-
 –
 
 compiti generali di polizia
+
+b)
 
 –
 
@@ -602,8 +599,6 @@ Stati maggiori comunali di direzione
 Sanità
 a)
 
-b)
-
 Case per anziani e di cura
 –
 
@@ -612,6 +607,8 @@ sussidi
 –
 
 pianificazione
+
+b)
 
 Sepolture
 
@@ -718,6 +715,8 @@ Educazione
 
 B.
 
+C.
+
 a)
 
 Scuola popolare, scuola dell'infanzia e scolarizzazione speciale
@@ -751,9 +750,8 @@ d)
 
 Musei cantonali
 
-C.
-
 Protezione dell'ambiente
+
 a)
 
 Natura e paesaggio
@@ -882,6 +880,8 @@ direzione generale dei lavori
 
 –
 
+acquisto terreni e amministrazione
+
 B.
 
 C.
@@ -891,8 +891,6 @@ D.
 E.
 
 6.
-
-acquisto terreni e amministrazione
 
 b)
 
@@ -916,7 +914,7 @@ Sfruttamento della forza idrica
 
 b)
 
-Sfruttamento dell'energia e consulenza energetica
+Sfruttamento dell'energia e consulenza energetica 8
 
 c)
 
@@ -1130,7 +1128,6 @@ Assicurazione fabbricati
 DIPARTIMENTO DELL'EDUCAZIONE, CULTURA E PROTEZIONE DELL'AMBIENTE
 
 Il Dipartimento dell'educazione, cultura e protezione dell'ambiente si articola come segue:
-
 a)
 
 Servizi dipartimentali (incl. Ufficio di coordinamento per le pari opportunità)
@@ -1229,7 +1226,7 @@ Ufficio edile
 
 d)
 
-Ufficio dell'energia
+9 Ufficio dell'energia e dei trasporti
 
 e)
 
@@ -1249,6 +1246,7 @@ Centro di formazione forestale Maienfeld
 CANCELLERIA DELLO STATO
 
 La Cancelleria dello Stato si articola come segue:
+
 a)
 
 Sostegno alla direzione
@@ -1298,3 +1296,11 @@ Non pubblicata nel CSC; AGS 2006, FUC 4280
 7
 
 CSC 170.300
+
+8
+
+Nuova denominazione "Efficienza energetica", cfr. DG n. 630 del 22 mag. 2007
+
+9
+
+Testo giusta DG del 22 mag. 2007; entra in vigore il 1° gen. 2008.
