@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "317.123"
 title: "Verordnung über die Studiengebühren an der Pädagogischen Hochschule Zentralschweiz"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/66058/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/66059/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12806"
 format: "pdf"
 ---
@@ -38,11 +38,15 @@ Art. 3
 
 Vorbereitungskurs 6
 
-Die Kursgebühren für den Vorbereitungskurs gemäss Art. 9 des PHZ-Aufnahmereglements 3 betragen für
+1 Die Kursgebühren für den Vorbereitungskurs gemäss Art. 9 des PHZ-Aufnahmereglements 3 betragen für
+
 Teilnehmende mit Wohnsitz in einem Konkordatskanton oder in einem Kanton, der Mitglied eines regionalen oder
 bilateralen Abkommens ist, 500 Franken, für Studierende mit Wohnsitz in einem anderen Kanton 8'400 Franken. Für die
 Feststellung des Wohnsitzes gilt die entsprechende Bestimmung der Interkantonalen Fachhochschulvereinbarung (FHV)
 4.
+2 Für Studierende, die infolge Nichtbestehens der Eintrittsprüfung gemäss Art. 10 und 11 des PHZAufnahmereglements den Vorbereitungskurs oder Teile davon wiederholen, beträgt die Kursgebühr unabhängig vom
+Wohnsitz 500 Franken. 7
+
 Art. 4
 
 Gaststudierende
@@ -80,52 +84,54 @@ freiwilliges Instrument oder Gesang
 ab 2. Ausbildungsjahr:
 Einzelunterricht (nur in Ausnahmefällen möglich)
 
-Fr. 900.–
+Fr.
+
+900.–
 
 zwei und mehr Studierende
 
-Fr. 450.–
+Fr.
+
+450.–
 
 2 Die Lektionen bei Instrumental- oder Gesangsunterricht dauern 45 Minuten. Gilt eine andere Lektionsdauer, sind die
 entsprechenden Gebühren im massgebenden Verhältnis zu bezahlen.
+
 3 Eine allfällige Instrumentenmiete geht zu Lasten der Studierenden.
 
-Art. 7
-
 Prüfungsgebühren 6
+
+Art. 7
 
 Die Prüfungsgebühren werden wie folgt festgesetzt:
 a)
 
 Schlussdiplomprüfung
 
-Fr. 400.–
-
 b)
 
-Wiederholungsprüfung bei Nichtbestehen der
-Schlussdiplomprüfung
-
+Wiederholungsprüfung bei Nichtbestehen der Schlussdiplomprüfung
+Müssen nur einzelne Teile der Prüfung wiederholt werden, so wird die
+Prüfungsgebühr angemessen reduziert. Zuständig für den Entscheid ist
+die Direktionskonferenz.
 Fr. 400.–
 
-Müssen nur einzelne Teile der Prüfung wiederholt
-werden, so wird die Prüfungsgebühr angemessen
-reduziert. Zuständig für den Entscheid ist die
-Direktionskonferenz.
 c)
 
-d)
-
-Eintrittsprüfung im Rahmen des erweiterten
-Aufnahmeverfahrens gemäss Art. 7-11 des PHZAufnahmereglements 3
+Eintrittsprüfung im Rahmen des erweiterten Aufnahmeverfahrens
+gemäss Art. 7–11 des PHZ-Aufnahmereglements 3
 
 Fr. 250.–
 
-Wiederholungsprüfung bei nicht Bestehen der
-Eintrittsprüfung im Rahmen des erweiterten
-Aufnahmeverfahrens gemäss Art. 7-11 des PHZAufnahmereglements 3
+Wiederholungsprüfung bei nicht Bestehen der Eintrittsprüfung im
+Rahmen des erweiterten Aufnahmeverfahrens gemäss Art. 7-11 des
+PHZ-Aufnahmereglements 3
 
 Fr. 200.–
+
+d)
+
+Fr. 400.–
 
 Diplom-, Zeugnis-, Zertifikats- und Bescheinigungsgebühren 6
 
@@ -135,18 +141,14 @@ Für das Ausfertigen von Diplomen, Zeugnissen, Zertifikaten und Bescheinigungen 
 a)
 
 Diplome:
-–
-
-Bachelor-Diplom/Lehrdiplom
 
 Fr. 270.–
 
-–
-
-Master-Diplom/Lehrdiplom
+– Bachelor-Diplom/Lehrdiplom
 
 Fr. 135.–
 
+– Master-Diplom/Lehrdiplom
 b)
 
 alle übrigen Diplome und Zertifikate
@@ -163,19 +165,14 @@ d)
 
 Nachträgliche Ausstellung von Duplikaten:
 
-III.
-
-–
-
-Semesterzeugnisse, pro Stück
-
 Fr. 50.–
 
-–
-
-der Diplome und Zertifikate
+– Semesterzeugnisse, pro Stück
 
 Fr. 100.–
+
+– der Diplome und Zertifikate
+III.
 
 SCHLUSSBESTIMMUNGEN
 
@@ -226,3 +223,7 @@ SRL 040
 6
 
 Fassung gemäss Beschluss des Konkordatsrats vom 17. November 2005, A 2005, 1959; in Kraft seit 1. August 2006
+
+7
+
+Fassung gemäss Beschluss des Konkordatsrats vom 7. Dezember 2007, A 2008, 53; in Kraft seit 1. Januar 2008
