@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "614.211"
 title: "Reglement über die kantonalen Spezialdienste der Volksschule"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/83222/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/83223/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16850"
 format: "pdf"
 ---
@@ -17,12 +17,9 @@ Reglement über die kantonalen Spezialdienste der Volksschule
 (Vom 14. Juni 2006)
 
 Der Regierungsrat des Kantons Schwyz,
-2
-
-gestützt auf § 33 der Verordnung über die Volksschule vom 19. Oktober 2005
+gestützt auf § 33 der Verordnung über die Volksschule vom 19. Oktober 20052
 und § 1 der Personal- und Besoldungsverordnung für die Lehrpersonen an der
-3
-Volksschule vom 27. Juni 2002,
+Volksschule vom 27. Juni 2002,3
 
 beschliesst:
 I. Allgemeines
@@ -30,19 +27,17 @@ I. Allgemeines
 
 Unterstellung
 
-1
-
-Der Schulpsychologische Beratungsdienst, der Dienst für Sonderschulung sowie
-der Logopädische Dienst sind dem Erziehungsdepartement zugeordnet und dem
-Amt für Schuldienste unterstellt.
+Der Schulpsychologische Beratungsdienst, der Dienst für Sonderschulung
+sowie der Logopädische Dienst sind dem Erziehungsdepartement zugeordnet
+und dem Amt für Schuldienste unterstellt.
 2
 Der Schulgesundheitsdienst ist dem Departement des Innern zugeordnet. Er ist
 administrativ und fachlich dem Kantonsärztlichen Dienst unterstellt.
+1
+
 §2
 
 Anmeldung
-
-1
 
 Zur Anmeldung beim Schulpsychologischen Beratungsdienst, beim Dienst für
 Sonderschulung oder beim Logopädischen Dienst berechtigt sind:
@@ -51,16 +46,16 @@ Sonderschulung oder beim Logopädischen Dienst berechtigt sind:
 2
 Die Einwilligung der Erziehungsberechtigten ist Voraussetzung für die Anmeldung eines Kindes. Verweigern diese die Zustimmung, kann die Schulbehörde
 eine Begutachtung anordnen.
+1
+
 §3
 
 Kosten
 
-1
-
 Die Dienstleistungen der Spezialdienste sind unentgeltlich.
 Beiträge der Invalidenversicherung an das Sprachheilwesen fallen an den
 Kanton.
-
+1
 2
 
 II. Aufgaben
@@ -73,7 +68,7 @@ und Jugendlichen mit besonderen Bedürfnissen folgende Aufgaben:
 a) Beratung von Schülerinnen und Schülern, Erziehungsberechtigten, Lehrpersonen, Schul- und Vormundschaftsbehörden, sowie weiteren an Entwicklung
 und Förderung beteiligten Fachpersonen und Institutionen;
 b) Diagnostik, Begleitung und Koordination;
-SRSZ 1.2.2007
+SRSZ 1.2.2008
 
 1
 
@@ -97,7 +92,7 @@ g) Antragstellung an das Amt.
 
 Logopädischer Dienst
 
-1 Der Logopädische Dienst erfüllt folgende Aufgaben:
+Der Logopädische Dienst erfüllt folgende Aufgaben:
 a) Durchführung der Abklärung, Diagnose-Stellung und Therapie bei Kindern
 mit Sprach- Sprech- und Stimmstörungen, sowie Störungen der Schriftsprache;
 b) Beratung von Erziehungsberechtigten, weiteren Bezugspersonen, Fachpersonen im Vorschul- und Schulbereich sowie Behörden und Institutionen bei
@@ -108,8 +103,9 @@ in Zusammenarbeit mit Erziehungsberechtigten und Schulbehörden;
 e) Antragstellung an das Amt.
 2
 Für die Durchführung der Therapie werden die Räumlichkeiten und das Mobiliar vom Standortschulträger unentgeltlich zur Verfügung gestellt. Die Beschaffung der Lehrmittel und des Therapiematerials ist Sache des Kantons.
-§7
 1
+
+§7
 
 Schulgesundheitsdienst
 
@@ -118,6 +114,9 @@ a) Erkennung gesundheitlicher Störungen und Risiken von Schulkindern;
 b) Prävention von Infektionskrankheiten insbesondere durch Kontrolle und
 Förderung der Durchimpfung;
 c) Beratung in Gesundheitsfragen;
+
+1
+
 2
 
 614.211
@@ -130,50 +129,49 @@ Kantonsärztlichen Dienstes zu seinem Auftrag.
 Reihenuntersuchung
 
 Schulärztliche Reihenuntersuchungen sind obligatorisch und werden regelmässig durchgeführt.
+
 III. Personalrecht
 §9
 
 Grundsatz
-
-1
 
 Für die Angestellten der Spezialdienste gilt das Personalrecht für das Kantonspersonal mit Ausnahme des Logopädischen Dienstes.
 2
 Für die Angestellten des Logopädischen Dienstes und des Legasthenie- und
 Dyskalkulietherapeutischen Dienstes (Therapiepersonal) gilt das Personalrecht
 für die Lehrpersonen an der Volksschule, soweit dieses Reglement keine abweichenden Bestimmungen enthält.
-§ 10
+1
+
+§ 10 4
 
 Arbeitsverhältnis
 a) Anstellungsbehörde
 
-1
-
 Zwischen dem Kanton und den Therapeutinnen/Therapeuten wird ein öffentlich-rechtliches vertragliches Arbeitsverhältnis begründet. Es ist in der Regel
 unbefristet.
 2
-Anstellungsbehörde ist:
-a) der Regierungsrat, wenn das Arbeitsverhältnis unbefristet ist und das Arbeitspensum mindestens die Hälfte der Normalarbeitszeit beträgt;
-b) das Erziehungsdepartement, wenn das Arbeitsverhältnis befristet ist oder das
-Arbeitspensum weniger als die Hälfte der Normalarbeitszeit beträgt.
+Anstellungsbehörde ist bis 30. Juni 2008 das Amt für Schuldienste, danach
+das Amt für Volksschulen und Sport.
+1
+
 § 11
 
 b) Anforderungen
 
 1
-
 Die Anstellung als Logopäde oder Logopädin, Legasthenietherapeut oder therapeutin, Dyskalkulietherapeut oder –therapeutin setzt eine besondere Ausbildung für Sprachheilbehandlungen, Behandlungen von Lese-/Rechtschreibeschwächen oder Rechenschwächen voraus.
 2
 Der Erziehungsrat entscheidet über die Anerkennung von Ausbildungsgängen
 und Diplomen; er berücksichtigt allfällige Richtlinien des Bundesamtes für
 Sozialversicherung.
+
 § 12
 
 Beruflicher Auftrag
 a) Legasthenietherapeutischer Dienst
 
 Die Tätigkeit beim Legasthenietherapeutischen Dienst umfasst folgende Aufgaben:
-SRSZ 1.2.2007
+SRSZ 1.2.2008
 
 3
 
@@ -207,8 +205,6 @@ dient.
 
 Altersentlastung
 
-1
-
 Die für die Arbeit mit dem Kind bzw. die therapeutische Tätigkeit bestimmte
 Arbeitszeit gemäss § 14 Buchstabe a wird ab erfülltem 55. Altersjahr um eine
 Stunde und ab erfülltem 60. Altersjahr um zwei Stunden pro Woche reduziert.
@@ -218,13 +214,14 @@ wobei die Arbeitszeit anteilmässig reduziert wird.
 3
 Dieser Entlastungsanspruch entsteht mit Beginn des Schuljahres, in welchem
 diese Altersgrenzen erreicht werden.
+1
+
 § 16
 
 Einreihung in die Lohnklassen
 
 Die Therapeutinnen und Therapeuten werden bei der Anstellung in eine Lohnklasse (§ 35 Abs. 1 PBVL) eingereiht. Massgebend für die Einreihung sind die
 Richtpositionen im Anhang dieses Erlasses.
-
 4
 
 614.211
@@ -243,23 +240,21 @@ Arbeitsfrei sind die vom Kanton festgesetzten öffentlichen Ruhetage.
 
 Ferien
 
-1
-
 Die Ferien des Therapiepersonals entsprechen grundsätzlich den Schulferien.
 Die Therapeutinnen und Therapeuten können während eines Teils der Ferien
 zur Weiterbildung und zur Teilnahme an Konferenzen verpflichtet werden.
-
+1
 2
 
 § 20
 
 Weiterbildung
 
-1
-
 Das Therapiepersonal hat bei einem Vollpensum Anspruch auf fünf Tage Weiterbildung pro Schuljahr.
 2
 Weiterbildung kann von der Leitung des Therapiedienstes angeordnet werden.
+1
+
 § 21
 
 Spesen
@@ -278,26 +273,22 @@ und -therapeuten dem Schulpsychologischen Beratungsdienst.
 
 Aufhebung von Erlassen
 
-Mit dem Inkrafttreten dieses Reglements wird das Reglement über die kantona4
-len Therapiedienste an den Volksschulen vom 10. Dezember 2002 aufgehoben.
+Mit dem Inkrafttreten dieses Reglements wird das Reglement über die kantonalen Therapiedienste an den Volksschulen vom 10. Dezember 20025 aufgehoben.
 § 24
-1
 
 Inkrafttreten
-5
 
-Dieses Reglement tritt am 1. August 2006 in Kraft.
+Dieses Reglement tritt am 1. August 2006 in Kraft.6
 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
-
+1
 2
 
-SRSZ 1.2.2007
+SRSZ 1.2.2008
 
 5
 
 614.211
 Anhang: Umschreibung der Richtpositionen
-
 A. Richtpositionen zur Lohnklasse 1
 
 Funktion:
@@ -305,7 +296,6 @@ Erteilung von Legasthenie- oder Dyskalkulietherapie auf der Volksschule
 
 Ausbildung:
 Lehrdiplom für die Volksschule und Ausweis über Legasthenie- oder Dyskalkulietherapieausbildung
-
 B. Richtpositionen zur Lohnklasse 2
 
 Funktion:
@@ -314,7 +304,6 @@ Erteilung von Legasthenie- oder Dyskalkulietherapie an der Volksschule
 Ausbildung:
 Lehrdiplom für die Volksschule und Zusatzausbildung für Spezielle Förderung
 ZSF I-Diplom oder gleichwertige Ausbildung
-
 C. Richtpositionen zur Lohnklasse 3
 
 Funktion:
@@ -343,14 +332,17 @@ Diplom für Logopädie
 Diplom für Psychomotorik-Therapie
 Diplom für Ergotherapie
 
-GS 21-76.
+GS 21-76 mit Änderung vom 4. Dezember 2007 (VVzPBV; GS 21-155c).
 SRSZ 611.210.
+3
 SRSZ 612.110.
 4
-GS 20-348.
+Abs. 2 in der Fassung vom 4. Dezember 2007.
 5
-Abl 2006 1068.
+GS 20-348.
+6
+Abl 2006 1068. Änderung vom 4. Dezember 2007 ist am 1. Januar 2008 in Kraft getreten (Abl
+2007 2387).
 2
-3
 
 6
