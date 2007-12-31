@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.111"
 title: "Verordnung über die Delegation von Kompetenzen des Regierungsrates"
 lang: "de"
-version: "2007-05-01"
-source: "https://www.lexfind.ch/tolv/3739/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/3740/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1110"
 format: "pdf"
 ---
@@ -63,46 +63,50 @@ Wahl von Kreisgeometern,
 Patentierung und Inpflichtnahme von Notarinnen und Notaren,
 Regulierung von Gemeindegrenzen;
 b) 1)an das Amt für Wirtschaft und Arbeit (AWA) 2):
-Bewilligung von öffentlichen Sammlungen,
+… 3)
 Bewilligungen nach Ladenschlussgesetz;
 c)
 
-an das Departement Bildung, Kultur und Sport: 3)
+an das Departement Bildung, Kultur und Sport: 4)
 Entscheid über die Unterschutzstellung eines Kulturdenkmals,
 Entscheid über die Ausrichtung von Kantonsbeiträgen an Heime und
 Einrichtungen sozialer Art;
 
 d)
 
-an das Departement Finanzen und Ressourcen: 4)
+an das Departement Finanzen und Ressourcen: 5)
 Genehmigung der Jahresrechnung von Vereinen, Stiftungen und andern Institutionen,
-Vertretung des Kantons an Eigentümerversammlungen; 5)
-
-e)
-
-an das Departement Gesundheit und Soziales: 1)
+Vertretung des Kantons an Eigentümerversammlungen; 6)
 
 1) Fassung gemäss § 1 Abs. 2 der Verordnung über die Änderung von Erlassen im
 
 Zusammenhang mit der Aufhebung des kantonalen Amtes für Gewerbepolizei
 vom 23. Dezember 1998, in Kraft seit 1. Februar 1999 (AGS 1999 S. 42).
 2) Fassung gemäss Verordnung vom 26. Februar 2003, in Kraft seit 1. April 2003
+
 (AGS 2003 S. 69).
-3) Fassung gemäss Ziff. 10 der Verordnung 1 über die Umsetzung der
+3) Aufgehoben durch Verordnung vom 26. September 2007, in Kraft seit 1. Januar
+
+2008 (AGS 2007 S. 381).
+gemäss Ziff. 10 der Verordnung 1 über die Umsetzung der
 Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 2005 S. 352).
-4) Fassung gemäss Ziffer 1 der Verordnung 2 über die Umsetzung der
+5) Fassung gemäss Ziffer 1 der Verordnung 2 über die Umsetzung der
 Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
 2005 S. 742).
-5) Eingefügt durch Verordnung vom 7. März 2007, in Kraft seit 1. Mai 2007 (AGS
+6) Eingefügt durch Verordnung vom 7. März 2007, in Kraft seit 1. Mai 2007 (AGS
 2007 S. 22).
+4) Fassung
 
 2
 
 Kompetenzdelegationen des Regierungsrates
 
+e)
+
 153.111
 
+an das Departement Gesundheit und Soziales: 1)
 Ernennung von Zivilkommissären,
 Genehmigung der Militärpflichtersatzabrechnung,
 Bewilligung zur Führung einer Privatapotheke,
@@ -113,6 +117,7 @@ Genehmigung von Kassenvorschriften und deren Änderungen,
 Genehmigung der Vereinigung und Auflösung von Familienausgleichskassen,
 Vertretung von 50 % der Stimmen des Kantons an den Generalversammlungen der Kantonsspital Aarau AG, der Kantonsspital Baden
 AG und der Psychiatrischen Dienste Aargau AG; 2)
+
 f)
 
 an das Departement Bau, Verkehr und Umwelt: 3)
@@ -131,8 +136,6 @@ Entscheide gemäss § 8 des Reusstalgesetzes vom 15. Oktober 1969 4),
 Entscheid über Einsprachen und bereinigte Bauprojekte für Kantonsstrassen mit Baukosten bis zu Fr. 100'000.–,
 Beiträge an Dritte gemäss den §§ 16 und 19 des Dekrets über den
 Natur- und Landschaftsschutz vom 26. Februar 1985 5),
-Zusicherung von Beiträgen an Dritte gemäss § 7 des Dekrets zum
-Schutze des Landschaftsbildes der Lägern und des Geissberges (Lä-
 
 1) Fassung
 
@@ -153,7 +156,8 @@ Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
 
 Kompetenzdelegationen des Regierungsrates
 
-gernschutzdekret) vom 13. Dezember 1977 1), § 10 des Dekrets über
+Zusicherung von Beiträgen an Dritte gemäss § 7 des Dekrets zum
+Schutze des Landschaftsbildes der Lägern und des Geissberges (Lägernschutzdekret) vom 13. Dezember 1977 1), § 10 des Dekrets über
 den Schutz der Reuss und ihrer Ufer vom 17. März 1966 2), § 11 des
 Dekrets zum Schutze der Hallwilerseelandschaft (Hallwilerseeschutzdekret) vom 13. Mai 1986 3) und § 13 des Dekrets über den
 Schutz des Mündungsgebietes Aare–Reuss–Limmat (Wasserschlossdekret, WSD) vom 28. Februar 1989 4) bis zu einer Höhe von
@@ -179,8 +183,6 @@ g)
 an das zuständige Departement, unter Vorbehalt der Zustimmung
 der Finanzverwaltung:
 Bewilligung von unbezahltem Urlaub an Beamte und Lehrer, Gewährung einer Entschädigung an Beamte für Überzeitarbeit,
-Besoldungsbezug während Krankheit und Unfall;
-... 1)
 
 1) SAR 787.320
 2) SAR 761.520
@@ -197,6 +199,8 @@ Kompetenzdelegationen des Regierungsrates
 
 153.111
 
+Besoldungsbezug während Krankheit und Unfall;
+... 1)
 h) 2) an das zuständige Departement:
 Wahl von Mitgliedern in bestehende regierungsrätliche Kommissionen mit beratender Funktion,
 Einsetzung von Kommissionen im Sinne von § 34 Abs. 3 des Organisationsgesetzes,
@@ -218,11 +222,6 @@ nachfolgenden Fällen an die Departemente; wo die angefochtenen Verfügungen und
 der Zuständigkeit des Regierungsrates. 6) Soweit die Departemente erstinstanzlich zuständig sind, verzichtet der Regierungsrat auf seine Entscheidkompetenz als Beschwerdeinstanz.
 1
 
-a)
-
-Departement Volkswirtschaft und Inneres: 7)
-Beschwerden gegen Verfügungen der Grundbuchämter,
-
 1) Aufgehoben durch § 17 Abs. 1 der Verordnung über Spesen, Sitzungsgelder
 
 und übrige Entschädigungen vom 31. Januar 2001, in Kraft seit 1. April 2001
@@ -235,9 +234,6 @@ und übrige Entschädigungen vom 31. Januar 2001, in Kraft seit 1. April 2001
 5) SAR 153.100
 6) Fassung von Satz 1 gemäss Verordnung vom 31. März 1999, in Kraft seit 1. Mai
 1999 (AGS 1999 S. 77).
-7) Fassung gemäss Ziff. 10 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 355).
 
 5
 
@@ -245,12 +241,16 @@ Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 
 Kompetenzdelegationen des Regierungsrates
 
+a)
+
+Departement Volkswirtschaft und Inneres: 1)
+Beschwerden gegen Verfügungen der Grundbuchämter,
 Verfügungen betreffend Entlassung und Rückversetzung im Strafund Massnahmenvollzug,
 Verfügungen betreffend Kosten des Straf- und Massnahmenvollzuges,
 Beschwerden gegen Verfügungen des Strassenverkehrsamtes über:
 –
 
-Administrativmassnahmen gemäss Bundesgesetz über den Strassenverkehr vom 19. Dezember 1958 1),
+Administrativmassnahmen gemäss Bundesgesetz über den Strassenverkehr vom 19. Dezember 1958 2),
 – Festsetzung von Verkehrssteuern und Gebühren,
 – Nichterteilung und Entzug von Fahrzeugausweisen und Bewilligungen,
 – Zulassung zu Führerprüfungen,
@@ -261,26 +261,26 @@ das Departement Bau, Verkehr und Umwelt zuständig sind,
 Beschwerden gegen Verfügungen des Gemeinderates betreffend die
 Verlängerung der Öffnungszeiten eines Gastgewerbebetriebes für einen bestimmten Anlass,
 Beschwerden gegen Verfügungen der Zivilstandsämter und der Bezirksämter in Zivilstandssachen;
-b) 2)
+b) 3)
 c)
 
-Departement Gesundheit und Soziales: 3)
+Departement Gesundheit und Soziales: 4)
 Festsetzung von Gebühren auf dem Gebiet des Gesundheitswesens,
 Beschwerden gegen gesundheitspolizeiliche Verfügungen betreffend
 Immissionen,
 Beschwerden gegen Verfügungen des Kantonalen Sozialdienstes
 betreffend Kosten der Sozialhilfe,
-Beschwerden gegen Einspracheentscheide des Amtes für Verbraucherschutz in Anwendung der Lebensmittelgesetzgebung, soweit sie
-ihrem Gegenstand nach unter § 52 VRPG fallen,
-Beschwerden gegen Verfügungen und Entscheide von Kontrollorganen gestützt auf die Verordnung über den Vollzug der Bundesgesetz-
 
-1) SR 741.01
-2) Aufgehoben
+1) Fassung
 
-durch Ziffer 1 der Verordnung 2 über die Umsetzung der
+gemäss Ziff. 10 der Verordnung 1 über die Umsetzung der
+Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
+2005 S. 355).
+2) SR 741.01
+3) Aufgehoben durch Ziffer 1 der Verordnung 2 über die Umsetzung der
 Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
 2005 S. 744).
-3) Fassung gemäss Ziffer 1 der Verordnung 2 über die Umsetzung der
+4) Fassung gemäss Ziffer 1 der Verordnung 2 über die Umsetzung der
 Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
 2005 S. 744).
 
@@ -290,7 +290,9 @@ Kompetenzdelegationen des Regierungsrates
 
 153.111
 
-gebung über Lebensmittel und Gebrauchsgegenstände im Bereich der
+Beschwerden gegen Einspracheentscheide des Amtes für Verbraucherschutz in Anwendung der Lebensmittelgesetzgebung, soweit sie
+ihrem Gegenstand nach unter § 52 VRPG fallen,
+Beschwerden gegen Verfügungen und Entscheide von Kontrollorganen gestützt auf die Verordnung über den Vollzug der Bundesgesetzgebung über Lebensmittel und Gebrauchsgegenstände im Bereich der
 Tierhaltung und Tierschlachtung (Fleischkontrollverordnung, FKV)
 vom 26. Februar 1997 1), soweit sie ihrem Gegenstand nach unter
 § 52 VRPG fallen,
@@ -324,10 +326,6 @@ Erteilung, Verweigerung, Entzug oder Änderung einer Bewilligung.
 Verfügungen und Entscheide der Departemente gemäss Absatz 1 können
 innert 20 Tagen seit Zustellung durch Verwaltungsgerichtsbeschwerde an
 das Verwaltungsgericht weitergezogen werden.
-§ 3
-1
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt
-am 1. Januar 1983 in Kraft.
 1) SAR 363.111
 2) SAR 325.211
 3) Fassung
@@ -343,9 +341,13 @@ Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
 
 Kompetenzdelegationen des Regierungsrates
 
+§ 3
+1
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt
+am 1. Januar 1983 in Kraft.
+2
 Die Verordnung über die Delegation von Kompetenzen des Regierungsrates vom 13. August 1971 1) und die Änderungsverordnungen vom 6. Mai
 1974 2) und vom 5. Juli 1976 3) sind aufgehoben.
-2
 
 1) Sammlung der Amtsblattbeilagen 1968/71 Nr. 69
 2) Sammlung der Amtsblattbeilagen 1972/75 Nr. 53
