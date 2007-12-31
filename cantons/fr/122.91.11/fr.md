@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.91.11"
 title: "Reglement über das öffentliche Beschaffungswesen"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/26195/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/26197/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5733"
 format: "pdf"
 ---
@@ -57,17 +57,22 @@ en divisant le marché.
 2 La valeur du marché englobe toutes les formes d’indemnisation. La taxe
 sur la valeur ajoutée (TVA) n’est pas prise en compte.
 Art. 4a
+
 Marché de construction
+
 1 Par gros œuvre, on entend tous les travaux nécessaires à la structure
+
 porteuse d’une construction ; les autres travaux relèvent du second œuvre.
-2 Par ouvrage, on entend le résultat de l’ensemble des travaux de
+Par ouvrage, on entend le résultat de l’ensemble des travaux de
 construction de bâtiment ou de génie civil, à l’exclusion des marchés de
 fournitures et de services.
 3 Pour les ouvrages non soumis aux traités internationaux, le choix de la
 procédure est fonction de la valeur de chaque marché de construction.
+2
+
 Art. 5
 Fournitures et services
-1 Si plusieurs marchés de fournitures ou de prestations de services
+Si plusieurs marchés de fournitures ou de prestations de services
 identiques sont passés ou si un marché de fournitures ou de prestations de
 services est subdivisé en plusieurs marchés séparés de nature identique
 (lots), la valeur du marché est calculée :
@@ -83,6 +88,7 @@ globale est déterminante.
 forme de crédit-bail (leasing), location ou location-vente, de même que
 pour les marchés qui ne prévoient pas expressément un prix total, la valeur
 du marché est calculée comme il suit :
+1
 
 2
 
@@ -249,7 +255,7 @@ l’indication du lieu où des informations supplémentaires peuvent être
 obtenues.
 Art. 13
 Langue (art. 13 let. a AIMP)
-1 L’appel d’offres doit être rédigé dans une des langues officielles du
+L’appel d’offres doit être rédigé dans une des langues officielles du
 canton. Les appels d’offres de l’Etat sont rédigés dans les deux langues.
 2 S’il n’est pas rédigé dans la langue du lieu de la construction, on lui
 adjoindra un résumé dans cette langue. Ce résumé contient les indications
@@ -259,6 +265,8 @@ b) la prestation demandée ;
 c) le délai pour la demande de participation à la procédure sélective ou
 pour la remise d’offres ;
 d) l’adresse où les documents d’appel d’offres peuvent être demandés.
+1
+
 Art. 14
 Indications (art. 13 let. a AIMP)
 L’appel d’offres contient au minimum les indications suivantes :
@@ -292,24 +300,14 @@ n) …
 o) l’indication que le marché est soumis aux traités internationaux ;
 p) la voie et le délai de recours.
 Art. 15
-
 Documents d’appel d’offres
-
 1 Les documents d’appel d’offres contiennent :
-
-a)
-b)
-c)
-d)
-e)
-f)
-
-le nom et l’adresse de l’adjudicateur ;
-l’objet et l’importance du marché ;
-les informations sur les variantes et la durée du marché ;
-le lieu où des renseignements supplémentaires peuvent être demandés ;
-la langue des offres et documents ;
-le lieu et le délai de remise d’une offre ou d’une demande de
+a) le nom et l’adresse de l’adjudicateur ;
+b) l’objet et l’importance du marché ;
+c) les informations sur les variantes et la durée du marché ;
+d) le lieu où des renseignements supplémentaires peuvent être demandés ;
+e) la langue des offres et documents ;
+f) le lieu et le délai de remise d’une offre ou d’une demande de
 participation à la procédure sélective ;
 g) la durée de validité de l’offre ;
 h) les critères d’aptitude ainsi que les preuves à fournir par le
@@ -339,7 +337,7 @@ Les documents d’appel d’offres sont à la disposition des
 soumissionnaires dès la publication de l’appel d’offres.
 Art. 16
 Spécifications techniques (art. 13 let. b AIMP)
-1 L’adjudicateur précise les spécifications techniques exigées dans les
+L’adjudicateur précise les spécifications techniques exigées dans les
 documents d’appel d’offres. Celles-là :
 a) décrivent plutôt les propriétés d’emploi du produit que sa
 construction ;
@@ -358,6 +356,7 @@ aurait pour effet d’empêcher la concurrence, des avis pouvant être utilisés
 pour l’établissement des spécifications relatives à un marché déterminé, de
 la part d’une société qui pourrait avoir un intérêt commercial dans le
 marché.
+1
 
 8
 
@@ -447,8 +446,11 @@ requis.
 1
 
 Art. 21
+
 Listes permanentes (art. 13 let. e AIMP)
+
 1 Les adjudicateurs peuvent tenir ou faire tenir des listes permanentes de
+
 soumissionnaires qualifiés.
 2 Les adjudicateurs qui tiennent ou font tenir des listes permanentes de
 soumissionnaires qualifiés publient ou font publier chaque année au
@@ -480,8 +482,11 @@ l’article 20.
 SECTION 5
 Offres
 Art. 23
+
 Envoi (art. 13 let. c AIMP)
+
 1 L’offre doit être faite par écrit, remise sous pli fermé directement ou par
+
 poste, et parvenir complète dans le délai imparti au service mentionné dans
 l’appel d’offres. L’enveloppe doit préciser l’objet de l’offre et le nom du
 soumissionnaire.
@@ -520,13 +525,22 @@ personnes présentes, les noms des soumissionnaires, les dates de réception
 et les prix globaux des offres doivent y être au minimum contenus.
 3 Tous les soumissionnaires ont droit, sur demande, à consulter ce procèsverbal qui doit leur être remis au plus tard au moment de l’adjudication.
 Art. 25
+
 Motifs d’exclusion d’une offre
+
 1 Une offre peut être exclue notamment lorsque le soumissionnaire :
-a) ne satisfait pas ou plus aux critères d’aptitude exigés ;
-b) a fourni de faux renseignements ;
-c) n’a pas payé ses impôts ou ses cotisations sociales ;
-d) ne répond pas aux dispositions de l’article 11 let. e, f, g AIMP ;
-e) a conclu des ententes qui contreviennent à une concurrence efficace ou
+
+a)
+b)
+c)
+d)
+e)
+
+ne satisfait pas ou plus aux critères d’aptitude exigés ;
+a fourni de faux renseignements ;
+n’a pas payé ses impôts ou ses cotisations sociales ;
+ne répond pas aux dispositions de l’article 11 let. e, f, g AIMP ;
+a conclu des ententes qui contreviennent à une concurrence efficace ou
 y nuisent considérablement ;
 f) fait l’objet d’une procédure de faillite ;
 g) a été reconnu coupable pénalement, par une décision judiciaire, d’une
@@ -550,29 +564,27 @@ des conventions collectives de travail, les contrats de travail habituels ou,
 en leur absence, les prescriptions usuelles dans la branche applicables en
 Suisse.
 Art. 26
-
 Examen des offres
-
 1 Les offres sont examinées sur les plans technique et arithmétique d’après
-
 des critères uniformes. Des tiers peuvent être nommés comme experts.
-erreurs évidentes, telles les erreurs de calcul et d’écriture, sont
+2 Les erreurs évidentes, telles les erreurs de calcul et d’écriture, sont
 corrigées.
 3 Un tableau comparatif objectif des offres est ensuite établi.
-2 Les
-
 Art. 27
 Explications
-L’adjudicateur peut demander aux soumissionnaires des explications
+1 L’adjudicateur peut demander aux soumissionnaires des explications
 écrites relatives à leur aptitude et à leur offre.
 2 Les explications orales sont transcrites par l’adjudicateur.
-1
-
 Art. 28
+
 Interdiction des négociations (art. 11 let. c AIMP)
+
 1 Les négociations entre l’adjudicateur et les soumissionnaires sur les prix,
+
 les remises de prix et les modifications de prestations sont interdites.
+
 2 Elles sont toutefois autorisées dans la procédure de gré à gré.
+
 Art. 29
 Offres anormalement basses
 Si un adjudicateur reçoit une offre anormalement plus basse que les autres,
@@ -583,10 +595,13 @@ SECTION 6
 Attribution du marché
 Art. 30
 Critères d’adjudication (art. 13 let. f AIMP)
-1 Le marché est adjugé au soumissionnaire ayant présenté l’offre
+Le marché est adjugé au soumissionnaire ayant présenté l’offre
 économiquement la plus avantageuse. Les critères suivants peuvent en
 particulier être pris en considération : la qualité, le prix, les délais, les
 coûts d’exploitation, le service après-vente, le développement durable, la
+
+1
+
 13
 
 Marchés publics – R
@@ -631,7 +646,6 @@ motifs, notamment dans les cas suivants :
 a) aucune offre satisfaisant aux exigences techniques et aux critères
 définis dans les documents d’appel d’offres ou dans l’appel d’offres
 n’a été remise ;
-
 14
 
 Marchés publics – R
@@ -693,11 +707,8 @@ soumissionnaires doivent en démontrer le respect.
 CHAPITRE 2
 Autres marchés publics
 Art. 38
-
 Principes
-
 1 Les marchés publics non soumis aux traités internationaux (art. 7 al. 1bis
-
 AIMP) sont régis par les dispositions :
 a) de l’accord intercantonal ;
 b) du présent règlement, à l’exception toutefois des articles 15 al. 1 let. k,
@@ -716,10 +727,9 @@ Procédure invitant à soumissionner
 
 Art. 41
 Choix du type de procédure
-Le marché peut être adjugé selon la procédure de gré à gré s’il est
+1 Le marché peut être adjugé selon la procédure de gré à gré s’il est
 inférieur à :
 a) 100 000 francs pour les marchés de construction de second œuvre ;
-1
 
 16
 
@@ -776,9 +786,10 @@ Marchés publics – R
 
 Le fichier est tenu par la Direction de l’aménagement, de
 l’environnement et des constructions.
+
 Art. 47
 Communication
-1 Les adjudicateurs communiquent immédiatement à la Direction de
+Les adjudicateurs communiquent immédiatement à la Direction de
 l’aménagement, de l’environnement et des constructions, aux fins
 d’enregistrement, une copie de chaque décision d’adjudication.
 2 La décision d’adjudication de marché de fournitures n’est communiquée
@@ -787,6 +798,8 @@ que si la somme des commandes annuelles à une même entreprise dépasse
 10 000 francs.
 3 Les adjudications effectuées par un pool intercantonal ne sont pas
 enregistrées dans le fichier central des adjudications.
+1
+
 Art. 47a Statistiques (art. 4 al. 2 let. e AIMP)
 Sur demande de l’autorité intercantonale, la Direction de l’aménagement,
 de l’environnement et des constructions lui transmet, à l’intention de la
@@ -831,16 +844,14 @@ applicables.
 CHAPITRE 5
 Sanctions
 Art. 49
-Les violations graves des règles régissant les marchés publics sont
+1 Les violations graves des règles régissant les marchés publics sont
 sanctionnées par l’avertissement, la révocation de l’adjudication, une
 amende allant jusqu’à 10 % du prix final de l’offre ou l’exclusion de tout
 nouveau marché durant cinq ans.
 2 Cette décision est susceptible de recours dans les dix jours au Tribunal
-administratif.
+cantonal.
 3 Ces possibilités de sanctions n’excluent pas d’autres poursuites
 judiciaires à l’encontre du soumissionnaire fautif.
-1
-
 CHAPITRE 6
 Dispositions finales
 Art. 50
