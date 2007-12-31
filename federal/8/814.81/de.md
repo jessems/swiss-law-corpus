@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Verordnung vom 18. Mai 2005 zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)"
 short: "ChemRRV"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20070501-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ Zubereitungen und Gegenständen
 814.81
 
 (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)
-vom 18. Mai 2005 (Stand am 1. Mai 2007)
+vom 18. Mai 2005 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 4, 19, 22 Absatz 2, 24, 38, 39 Absatz 2, 44
@@ -4363,7 +4363,7 @@ vorgesehenen Sammelstelle übergeben.
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 2.6
+Anhang 2.674
 (Art. 3)
 
 Dünger
@@ -4373,7 +4373,7 @@ Begriffe
 
 1 In diesem Anhang gelten die Begriffe der Dünger-Verordnung vom 10. Januar
 
-200174 (DüV).
+200175 (DüV).
 2 Futterflächen sind Wiesen und Weiden sowie bewachsene Ackerflächen, deren
 
 Ertrag ganz oder teilweise zu Futterzwecken verwendet wird. Davon ausgenommen
@@ -4383,111 +4383,153 @@ sind Ackerflächen, von denen nur die Körner oder die Kolben geerntet werden.
 2.1
 
 Besondere Abgabevorschriften
-Kompost, Gärgut, Presswasser, Mineraldünger,
-Erzeugnisse aus tierischen Abfällen und Klärschlamm
+Abgabe von Düngern
 
-1 Folgende Dünger dürfen nur abgegeben werden, wenn neben den Anforderungen
+1 Dünger dürfen nur abgegeben werden, wenn neben den Anforderungen nach der
 
-nach der DüV auch jene nach den Ziffern 2.2 und 2.3 erfüllt sind:
-a.
-
-Kompost, Gärgut, Presswasser oder Erzeugnisse aus tierischen Abfällen;
-
-b.
-
-Mineraldünger.
-
+DüV auch jene nach der Ziffer 2.2 erfüllt sind.
 2 Klärschlamm darf nicht abgegeben werden; vorbehalten bleibt Ziffer 5.
 
 2.2
 2.2.1
 
 Qualitätsanforderungen
-Kompost, Gärgut und Presswasser
+Organische Dünger, Recyclingdünger und Hofdünger
 
-1 Der Schadstoffgehalt von Kompost, Gärgut und Presswasser darf die folgenden
-
-Grenzwerte nicht übersteigen; Ausnahmebewilligungen nach Artikel 30a Absatz 2
-DüV bleiben vorbehalten:
+1 Der Schadstoffgehalt von organischen Düngern, Recycling- und Hofdüngern darf
+die folgenden Grenzwerte nicht übersteigen:
 Schadstoff
 
-Grenzwert in Gramm
-pro Tonne Trockensubstanz
+Grenzwert in Gramm pro Tonne Trockensubstanz
 
 Blei (Pb)
-Cadmium (Cd)
-Kupfer (Cu)
-Nickel (Ni)
-Quecksilber (Hg)
-Zink (Zn)
 
 120
+
+Cadmium (Cd)
+
 1
-100
+
+Kupfer (Cu)
+
+100*
+
+Nickel (Ni)
+
 30
+
+Quecksilber (Hg)
+
 1
-400
+
+Zink (Zn)
+*
+**
 
 74
+75
 
 68
 
+400**
+
+ab einem Anteil von mehr als 50 % Exkrementen von Schweinen
+bezogen auf die Trockensubstanz 150 g/t TS
+ab einem Anteil von mehr als 50 % Exkrementen von Schweinen
+bezogen auf die Trockensubstanz 600 g/t TS
+Bereinigt gemäss Anhang der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6295).
 SR 916.171
 
 814.81
 
 Chemikalien-Risikoreduktions-Verordnung
 
-2 Für Kompost, Gärgut und Presswasser gelten die folgenden Richtwerte:
+2 Für
+
+Kompost und Gärgut gelten zusätzlich folgende Anforderungen für inerte
+Fremdstoffe:
+a.
+
+Fremdstoffe (Metall, Glas, Kunststoff usw.) mit mehr als 2 mm Durchmesser dürfen höchstens 0,5 Prozent des Gewichts der Trockensubstanz betragen;
+
+b.
+
+der Gehalt an flächigen Kunststoffen (Plastikfetzen, Folien, Säcke, Schnüre,
+Styropor usw.) und Alufolie mit mehr als 2 mm Durchmesser darf höchstens
+0,1 Prozent des Gewichts der Trockensubstanz betragen;
+
+c.
+
+der Gehalt an Steinen mit mehr als 5 mm Durchmesser soll möglichst niedrig sein, sodass die Qualität eines Düngers nicht beeinträchtigt wird.
+
+3 Für Kompost und Gärgut gelten die folgenden Richtwerte:
 Schadstoff
 
 Richtwert
 
-Polyzyklische aromatische Kohlenwasserstoffe
-(PAK)
+Polyzyklische aromatische Kohlenwasserstoffe 4 Gramm pro Tonne Trocken(PAK)
+substanz1
 Dioxine (PCDD) und Furane (PCDF)
-
-4 Gramm pro Tonne
-Trockensubstanz1
-20 Nanogramm I-TEQ2 pro
-Kilogramm Trockensubstanz
-
 1
-
-Summe der folgenden 16 PAK-Leitverbindungen der EPA (Priority pollutants list):
-Naphthalin, Acenaphthylen, Acenaphthen, Fluoren, Phenanthren, Anthracen, Fluoranthen,
-Pyren, Benzo(a)anthracen, Chrysen, Benzo(b)fluoranthen, Benzo(k)fluoranthen,
-Benzo(a)pyren, Indeno (1,2,3-cd)pyren, Dibenzo(a,h)anthracen und Benzo(ghi)perylen
-I-TEQ = Internationale Toxizitätsäquivalente
 
 2
 
-3 Kompost, Gärgut und Presswasser darf kein Klärschlamm beigegeben werden.
+20 Nanogramm I-TEQ2 pro Kilogramm Trockensubstanz
+
+Summe der folgenden 16 PAK-Leitverbindungen der EPA (Priority pollutants list):
+Naphthalin, Acenaphthylen, Acenaphthen, Fluoren, Phenanthren, Anthracen,
+Fluoranthen, Pyren, Benzo(a)anthracen, Chrysen, Benzo(b)fluoranthen,
+Benzo(k)-fluoranthen, Benzo(a)pyren, Indeno(1,2,3-c,d)pyren, Dibenzo(a,h)anthracen
+und Benzo(g,h,i)perylen.
+I-TEQ = Internationale Toxizitätsäquivalente
+
+4 Für Hofdünger, die für den eigenen Betrieb bestimmt sind und die von einem
+
+Betrieb mit Nutztierhaltung direkt an die Endverbraucherin oder den Endverbraucher abgegeben werden, gelten die Bestimmungen von Absatz 1 nicht. Vorbehalten
+bleiben auch die Bestimmungen nach Artikel 30a Absatz 2 DüV.
 
 2.2.2
 
-Mineraldünger und Erzeugnisse aus tierischen Abfällen
+Mineraldünger und Erzeugnisse aus tierischen
+Nebenprodukten
 
-Der Schadstoffgehalt von Mineraldüngern und Erzeugnissen aus tierischen Abfällen
-darf die folgenden Grenzwerte nicht übersteigen:
+Der Schadstoffgehalt von Mineraldüngern und Erzeugnissen aus tierischen Nebenprodukten darf die folgenden Grenzwerte nicht übersteigen:
 Schadstoff
 
 Grenzwert in Gramm pro Tonne
 Trockensubstanz
 
-Cadmium (Cd) in Phosphordüngern mit einem
-Phosphorgehalt von mehr als 1 Prozent
+Cadmium (Cd) in Phosphordüngern mit
+einem Phosphorgehalt von mehr als 1 Prozent
+
+Phosphor (P)
+
+50
+
 Chrom (Cr)
+
+2000
+
 Vanadium (V)
+
+4000
+
+69
+
+814.81
+
+2.2.3
+
+Schutz des ökologischen Gleichgewichts
+
+Organisch-mineralische Dünger
+
+Der Schadstoffgehalt von organisch-mineralischen Düngern darf die Grenzwerte der
+Ziffer 2.2.1 nicht übersteigen, wobei bei einem Anteil von mehr als 5 Prozent Phosphor der Cadmiumgrenzwert von Ziffer 2.2.2 zur Anwendung gelangt.
 
 2.3
 2.3.1
-
-Phosphor
-
-50
-2000
-4000
 
 Aufgaben der Inhaberinnen von Kompostierungs- und
 Vergärungsanlagen
@@ -4513,12 +4555,6 @@ d.
 
 Gehalt an Phosphor, Calcium, Magnesium und Kalium sowie elektrische
 Leitfähigkeit (ausgedrückt in Millisiemens pro Zentimeter);
-
-69
-
-814.81
-
-Schutz des ökologischen Gleichgewichts
 
 e.
 
@@ -4564,7 +4600,13 @@ die übrigen Angaben des Lieferscheins.
 bewahren. Sie müssen es dem BLW, der kantonalen Behörde und den vom BLW
 bezeichneten Dritten auf Verlangen zur Verfügung stellen.
 
+70
+
+Chemikalien-Risikoreduktions-Verordnung
+
 2.3.3
+
+814.81
 
 Nachweise bei der Abgabe von Kompost, Gärgut und
 Presswasser
@@ -4587,14 +4629,8 @@ DüV erfüllt werden.
 
 und der kantonalen Behörde zur Verfügung gestellt werden.
 
-70
-
-Chemikalien-Risikoreduktions-Verordnung
-
 3
 3.1
-
-814.81
 
 Verwendung
 Grundsätze
@@ -4623,9 +4659,18 @@ worden sind.
 
 wenn der Hofdünger nicht ausreicht oder sich nicht eignet, um den Nährstoffbedarf
 der Pflanzen zu decken.
+3 Schadstoffeinträge in landwirtschaftlich genutzte Böden sind soweit wie möglich
+
+zu vermeiden.
+
+71
+
+814.81
 
 3.2
 3.2.1
+
+Schutz des ökologischen Gleichgewichts
 
 Einschränkungen
 Stickstoffhaltige und flüssige Dünger
@@ -4643,23 +4688,17 @@ Boden wassergesättigt, gefroren, schneebedeckt oder ausgetrocknet ist.
 
 3.2.2
 
-Kompost, Gärgut und Presswasser
+Kompost und Gärgut
 
-1 Auf einer Hektare dürfen innert drei Jahren bis zu 25 t Kompost und Gärgut (bezo-
+1 Auf einer Hektare dürfen innert drei Jahren bis zu 25 t Kompost und festes Gärgut
 
-gen auf die Trockensubstanz) oder 200 m3 Presswasser zu Düngezwecken verwendet werden, wenn dadurch der Bedarf der Pflanzen an Stickstoff und Phosphor nicht
-überstiegen wird.
-2 Auf einer Hektare dürfen innert zehn Jahren nicht mehr als 100 t Kompost und
+(bezogen auf die Trockensubstanz) oder 200 m3 flüssiges Gärgut zu Düngezwecken
+verwendet werden, wenn dadurch der Bedarf der Pflanzen an Stickstoff und Phosphor nicht überstiegen wird.
+2 Auf einer Hektare dürfen innert zehn Jahren nicht mehr als 100 t organische und
 
-Gärgut (bezogen auf die Trockensubstanz) als Bodenverbesserer, als Substrat, als
-Erosionsschutz, für Rekultivierungen oder für künstliche Kulturerden verwendet
-werden.
-
-71
-
-814.81
-
-Schutz des ökologischen Gleichgewichts
+organisch-mineralische Bodenverbesserungsmittel, Kompost oder festes Gärgut als
+Bodenverbesserer, als Substrat, als Erosionsschutz, für Rekultivierungen oder für
+künstliche Kulturerden verwendet werden.
 
 3.2.3
 
@@ -4675,7 +4714,7 @@ abgelegenen oder verkehrstechnisch schlecht erschlossenen Gebieten verwendet
 werden.
 2 Sie dürfen nicht auf Gemüseflächen verwendet und in Güllengruben eingefüllt
 
-werden; vorbehalten bleiben ausserdem die Vorschriften von Ziffer 3.3.
+werden; vorbehalten bleiben ausserdem die Vorschriften nach Ziffer 3.3.
 
 3.3
 3.3.1
@@ -4687,8 +4726,14 @@ Verbote
 
 a.
 
+72
+
 in Gebieten, die gestützt auf eidgenössisches oder kantonales Recht unter
 Naturschutz stehen, soweit die massgebenden Vorschriften oder Vereinbarungen nichts anderes bestimmen;
+
+Chemikalien-Risikoreduktions-Verordnung
+
+814.81
 
 b.
 
@@ -4707,11 +4752,11 @@ entlang von oberirdischen Gewässern;
 
 e.
 
-in der Zone S1 von Grundwasserschutzzonen (Art. 29 Abs. 2 der Gewässerschutzverordnung vom 28. Okt. 199875; GSchV); ausgenommen ist das Liegenlassen von Mähgut.
+in der Zone S1 von Grundwasserschutzzonen (Art. 29 Abs. 2 der Gewässerschutzverordnung vom 28. Okt. 199876; GSchV); ausgenommen ist das Liegenlassen von Mähgut.
 
-2 Flüssige Hofdünger dürfen in der Zone S2 von Grundwasserschutzzonen (Art. 29
+2 Flüssige Hof- und Recyclingdünger dürfen in der Zone S2 von Grundwasser-
 
-Abs. 2 GSchV) nicht verwendet werden.
+schutzzonen (Art. 29 Abs. 2 GSchV) nicht verwendet werden.
 3 Für die Verwendung von Düngern in den Zuströmbereichen Zu und Zo (Art. 29
 
 Abs. 1 Bst. c und d GSchV) legt die kantonale Behörde über die Absätze 1 und 2
@@ -4722,37 +4767,29 @@ hinausgehende Einschränkungen fest, soweit dies zum Schutz der Gewässer erford
 
 Breite entlang der Bestockung ist verboten.
 
-75
-
-72
-
-SR 814.201
-
-Chemikalien-Risikoreduktions-Verordnung
-
 3.3.2
-
-814.81
 
 Ausnahmen
 
 1 Die
 
 kantonale Behörde kann in Abweichung vom Verbot nach Ziffer 3.3.1
-Absatz 2 gestatten, dass flüssige Hofdünger in der Zone S2 von Grundwasserschutzzonen pro Vegetationsperiode bis dreimal in angemessenen Abständen in einer
-Menge von höchstens 20 m3 pro ha ausgebracht werden dürfen, wenn auf Grund der
-Bodenbeschaffenheit gewährleistet ist, dass keine pathogenen Mikroorganismen in
-die Grundwasserfassung oder -anreicherungsanlage gelangen.
+Absatz 2 gestatten, dass flüssige Hof- und Recyclingdünger in der Zone S2 von
+Grundwasserschutzzonen pro Vegetationsperiode bis dreimal in angemessenen
+Abständen in einer Menge von höchstens 20 m3 pro ha ausgebracht werden dürfen,
+wenn aufgrund der Bodenbeschaffenheit gewährleistet ist, dass keine pathogenen
+Mikroorganismen in die Grundwasserfassung oder -anreicherungsanlage gelangen.
+
 2 In Abweichung vom Verbot nach Ziffer 3.3.1 Absatz 5 und unter Vorbehalt von
 
 Ziffer 3.3.1 Absätze 1–4 kann die Anwendung von Düngern im Wald und in einem
 Streifen von drei Metern Breite entlang der Bestockung ausserhalb von Grundwasserschutzzonen bewilligt werden (Art. 4–6) für:
 
-4
+76
 
 a.
 
-die Verwendung von Kompost und Mineraldüngern:
+die Verwendung von Kompost, festem Gärgut und Mineraldüngern:
 1. in forstlichen Pflanzgärten,
 2. bei Wieder- und Neuanpflanzungen sowie für Ansaaten,
 3. zur Förderung der Begrünung von Waldstrassenböschungen sowie im
@@ -4761,25 +4798,31 @@ Lebendverbau,
 
 b.
 
-das Ausbringen von Hofdüngern, Kompost, Gärgut und nicht stickstoffhaltigen Mineraldüngern auf bestockten Weiden.
+das Ausbringen von Hofdüngern, Kompost, festem Gärgut und nicht stickstoffhaltigen Mineraldüngern auf bestockten Weiden.
 
-Untersuchungen durch die Behörden
-
-1 Das BAFU untersucht in den fachlich gebotenen Zeitabständen Kompost, Gärgut
-
-und Presswasser auf den PAK-, Dioxin- und Furangehalt. Es veröffentlicht eine
-Zusammenfassung der ausgewerteten Ergebnisse und teilt sie vorher der kantonalen
-Behörde, dem BLW und den Inhabern der untersuchten Anlagen mit.
-2 Die kantonalen Behörden ermitteln die Ursachen der Überschreitung von Richt-
-
-werten nach Ziffer 2.2.1 Absatz 2 und sorgen dafür, dass Kompost, Gärgut oder
-Presswasser nicht abgegeben werden, wenn durch deren Verwendung die Fruchtbarkeit des Bodens gefährdet werden kann.
+SR 814.21
 
 73
 
 814.81
 
 Schutz des ökologischen Gleichgewichts
+
+4
+
+Untersuchungen durch die Behörden
+
+1 Das
+
+BAFU untersucht in den fachlich gebotenen Zeitabständen Kompost und
+Gärgut auf den PAK-, Dioxin- und Furangehalt. Es veröffentlicht eine Zusammenfassung der ausgewerteten Ergebnisse und teilt sie vorher der kantonalen Behörde,
+dem BLW und den Inhabern der untersuchten Anlagen mit.
+
+2 Die kantonalen Behörden ermitteln die Ursachen der Überschreitung von Richt-
+
+werten nach Ziffer 2.2.1 Absatz 3 und sorgen dafür, dass Kompost und Gärgut nicht
+abgegeben werden, wenn durch deren Verwendung die Fruchtbarkeit des Bodens
+gefährdet werden kann.
 
 5
 5.1
@@ -4833,6 +4876,13 @@ die Abnehmerinnen nachweisen, dass sie den Klärschlamm vorschriftsgemäss verwe
 
 Gebrauchsanweisung entsprechend. Für Inhaberinnen von zentralen Abwasserreinigungsanlagen, die Klärschlamm abgeben, gelten die Ziffern 2.3.1 und 2.3.2 entsprechend; auf dem Lieferschein ist zusätzlich der Gehalt an Ammonium-Stickstoff
 anzugeben.
+
+74
+
+Chemikalien-Risikoreduktions-Verordnung
+
+814.81
+
 3 Die
 
 Inhaberinnen von zentralen Abwasserreinigungsanlagen müssen nach den
@@ -4852,13 +4902,8 @@ nicht auf Futter- und Gemüseflächen, in Grundwasserschutzzonen und für das Ei
 
 an Stickstoff und Phosphor nicht überstiegen wird, höchstens aber 5 Tonnen pro
 Hektare innert drei Jahren (bezogen auf die Trockensubstanz, ohne Berücksichtigung von Beigaben).
-74
-
-Chemikalien-Risikoreduktions-Verordnung
 
 5.3
-
-814.81
 
 Verlängerung der Übergangsfrist
 
@@ -4895,6 +4940,12 @@ bei Einhaltung der Grenzwerte nach Ziffer 5.1 Absatz 1 Buchstabe a.
 Absatz 1 Buchstabe a überschritten ist, und verlangt von ihr die Abklärung der
 Ursache. Es stellt sicher, dass Klärschlamm nicht als Dünger abgegeben wird, wenn
 dadurch der Boden oder seine Kulturen beeinträchtigt werden können.
+75
+
+814.81
+
+Schutz des ökologischen Gleichgewichts
+
 4 Das BLW und die anerkannten Untersuchungsstellen nach Artikel 30a Absatz 1
 
 Buchstabe c DüV können bei den zentralen Abwasserreinigungsanlagen sowie am
@@ -4903,12 +4954,11 @@ Ort der Klärschlammverwendung jederzeit Proben nehmen.
 
 DüV.
 
-75
+76
+
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
-
 Anhang 2.7
 (Art. 3)
 
@@ -4970,13 +5020,13 @@ Das BAFU kann einzelnen Verwenderinnen erlauben, Auftaumittel, die andere als
 die in Ziffer 2 genannten tauwirksamen Stoffe enthalten, zum Zweck der Eignungsprüfung anzuwenden. Die Bewilligung ist auf höchstens drei Monate zu befristen.
 Sie kann verlängert werden.
 
-76
+77
 
-Chemikalien-Risikoreduktions-Verordnung
+814.81
 
 3.3
 
-814.81
+Schutz des ökologischen Gleichgewichts
 
 Verwendung im öffentlichen Winterdienst
 
@@ -4997,13 +5047,13 @@ nur bei kritischen Wetterlagen und an exponierten Stellen vorbeugend verwendet w
 
 gelegt wird, wann, wo und wie Auftaumittel verwendet werden oder andere Verfahren zur Bekämpfung von Glatteis und Schneeglätte zum Einsatz kommen.
 
-77
+78
 
 814.81
 
-Schutz des ökologischen Gleichgewichts
+Chemikalien-Risikoreduktions-Verordnung
 
-Anhang 2.876
+Anhang 2.877
 (Art. 3)
 
 Anstrichfarben und Lacke
@@ -5058,18 +5108,18 @@ Gegenständen, die mit Anstrichfarben oder Lacken nach Buchstabe a behandelt sin
 
 a.
 
-76
-
-78
+77
 
 die Einfuhr von Anstrichfarben und Lacken zur Behandlung von Gegenständen, die in vollem Umfang ausgeführt werden;
 
 Bereinigt gemäss Ziff. I 3 der V vom 15. Dez. 2006, in Kraft seit 1. März 2007
 (AS 2007 111).
 
-Chemikalien-Risikoreduktions-Verordnung
+79
 
 814.81
+
+Schutz des ökologischen Gleichgewichts
 
 b.
 
@@ -5096,13 +5146,13 @@ davon.
 durch die Herstellerin noch bis zum 31. Juli 2006 in Verkehr gebracht werden.
 2−3 ...
 
-79
+80
 
 814.81
 
-Schutz des ökologischen Gleichgewichts
+Chemikalien-Risikoreduktions-Verordnung
 
-Anhang 2.977
+Anhang 2.978
 (Art. 3)
 
 Kunststoffe und Additive
@@ -5119,9 +5169,7 @@ Verbote
 
 1 Verboten ist:
 
-77
-
-80
+78
 
 a.
 
@@ -5162,15 +5210,17 @@ wenn sie Weichmacheröle enthalten, welche die Grenzwerte nach Buchstabe d über
 Bereinigt gemäss Ziff. I 3 der V vom 15. Dez. 2006, in Kraft seit 1. März 2007
 (AS 2007 111).
 
-Chemikalien-Risikoreduktions-Verordnung
+81
 
 814.81
+
+Schutz des ökologischen Gleichgewichts
 
 1bis Die Prüf- und Analysemethoden für die Bestimmung der Grenzwerte nach
 Absatz 1 Buchstaben d und e richten sich nach der Richtlinie 76/769/EWG des Rates
 zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedsstaaten
 betreffend Beschränkungen des Inverkehrbringens und der Verwendung gewisser
-gefährlicher Stoffe und Zubereitungen78.
+gefährlicher Stoffe und Zubereitungen79.
 2 Für Druckgaspackungen zur Herstellung von Schaumstoffen gilt Anhang 2.12.
 
 3
@@ -5226,16 +5276,16 @@ Besondere Kennzeichnung
 1 Herstellerinnen von Schaumstoffen müssen die Abnehmerinnen in einer Aufschrift
 
 oder in anderer gleichwertiger schriftlicher Form über die im Schaumstoff enthaltenen Schäumungsmittel informieren.
-78
+79
+
+82
 
 ABl. L 262 vom 27.9.1976, S. 201, zuletzt geändert durch die Richtlinie 2005/90/EG
 (ABl. L 33 vom 4.2.2006, S. 28).
 
-81
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
 
 2 Die Information muss in mindestens zwei Amtssprachen abgefasst, gut lesbar und
 
@@ -5295,13 +5345,13 @@ Reifenbestandteilen ab dem 1. Januar 2010.
 von Reifen und Laufflächen für die Runderneuerung, die vor dem 1. Januar 2010
 hergestellt worden sind.
 
-82
+83
 
 814.81
 
-Chemikalien-Risikoreduktions-Verordnung
+Schutz des ökologischen Gleichgewichts
 
-Anhang 2.1079
+Anhang 2.1080
 (Art. 3)
 
 Kältemittel
@@ -5346,7 +5396,9 @@ Geräten und Anlagen, die mit ozonschichtabbauenden Kältemitteln betrieben werd
 Zwecken folgender Geräte und Anlagen, die mit in der Luft stabilen Kältemitteln
 betrieben werden:
 
-79
+80
+
+84
 
 a.
 
@@ -5367,13 +5419,11 @@ Klimaanlagen, die in Motorfahrzeugen verwendet werden.
 Bereinigt gemäss Ziff. I 3 der V vom 15. Dez. 2006, in Kraft seit 1. März 2007
 (AS 2007 111).
 
-83
-
-814.81
+Chemikalien-Risikoreduktions-Verordnung
 
 2.2
 
-Schutz des ökologischen Gleichgewichts
+814.81
 
 Ausnahmen
 
@@ -5433,14 +5483,14 @@ erfüllen.
 
 Kältemitteln dürfen nur in Mehrwegbehältern abgegeben werden.
 
-84
+85
 
-Chemikalien-Risikoreduktions-Verordnung
+814.81
 
 3
 3.1
 
-814.81
+Schutz des ökologischen Gleichgewichts
 
 Verwendung
 Sorgfaltspflicht
@@ -5493,6 +5543,8 @@ von Emissionen getroffen worden sind.
 
 3 Bewilligungsbehörde ist:
 
+86
+
 a.
 
 die zuständige Behörde des Kantons; oder
@@ -5504,13 +5556,11 @@ von Bauten oder Anlagen dienen, für deren Bewilligung der Bund zuständig
 ist; für die Mitwirkung des BAFU und der Kantone gilt Artikel 41 Absätze 2
 und 4 des USG.
 
-85
-
-814.81
+Chemikalien-Risikoreduktions-Verordnung
 
 3.4
 
-Schutz des ökologischen Gleichgewichts
+814.81
 
 Dichtigkeitskontrolle
 
@@ -5578,13 +5628,13 @@ Entsorgung
 
 Wer Geräte oder Anlagen, die Kältemittel enthalten, zur Entsorgung entgegennimmt, muss die darin enthaltenen Kältemittel entnehmen und gesondert und fachgerecht entsorgen.
 
-86
-
-Chemikalien-Risikoreduktions-Verordnung
-
-5
+87
 
 814.81
+
+Schutz des ökologischen Gleichgewichts
+
+5
 
 Meldepflicht
 
@@ -5658,11 +5708,11 @@ sind.
 
 kreislauf bei Wohnbauten tritt die Bewilligungspflicht nach Ziffer 3.3 am 1. Januar
 2009 in Kraft.
-87
+88
 
 814.81
 
-Schutz des ökologischen Gleichgewichts
+Chemikalien-Risikoreduktions-Verordnung
 
 Anhang 2.11
 (Art. 3)
@@ -5696,9 +5746,6 @@ solche Löschmittel enthalten, sind verboten.
 Ausnahmen
 
 Die Verbote nach Ziffer 2.1 gelten nicht:
-
-88
-
 a.
 
 für die Abgabe zum Zwecke der Verwertung;
@@ -5718,11 +5765,13 @@ Armee oder in Atomanlagen nach dem Stand der Technik der Brandverhütung ohne de
 Löschmittel nicht ausreichend gewährleistet ist; das BAFU kann in weiteren,
 vergleichbaren Fällen den Inhaberinnen von Einzelobjekten befristete Ausnahmen gewähren.
 
-Chemikalien-Risikoreduktions-Verordnung
+89
+
+814.81
 
 3
 
-814.81
+Schutz des ökologischen Gleichgewichts
 
 Ausfuhr
 
@@ -5759,6 +5808,9 @@ Information des BAFU
 Die Inhaberinnen von Geräten, die mehr als 8 kg ozonschichtabbauende oder in der
 Luft stabile Löschmittel enthalten, oder von Anlagen mit solchen Löschmitteln
 müssen dem BAFU melden:
+
+90
+
 a.
 
 die Art und den Standort der Geräte und Anlagen;
@@ -5779,13 +5831,11 @@ e.
 
 bei Ausserbetriebnahme der Geräte oder Anlagen: das Datum der Ausserbetriebnahme und die Empfängerin des Löschmittels.
 
-89
-
-814.81
+Chemikalien-Risikoreduktions-Verordnung
 
 6.2
 
-Schutz des ökologischen Gleichgewichts
+814.81
 
 Wartung
 
@@ -5850,13 +5900,13 @@ der Art der Behandlung.
 der Ausfuhr die ausgeführte Menge und die Bestätigung nach Ziffer 3 Absatz 1
 bekannt geben.
 
-90
+91
 
 814.81
 
-Chemikalien-Risikoreduktions-Verordnung
+Schutz des ökologischen Gleichgewichts
 
-Anhang 2.1280
+Anhang 2.1281
 (Art. 3)
 
 Druckgaspackungen
@@ -5875,7 +5925,7 @@ mehreren Kammern bestehen.
 2 Als brennbare Stoffe gelten hochentzündliche, leichtentzündliche und entzündliche
 
 Stoffe im Sinne von Artikel 4 Buchstaben c–e der Chemikalienverordnung vom
-18. Mai 200581 (ChemV).
+18. Mai 200582 (ChemV).
 3 Als Unterhaltungs- oder Dekorationszwecke gelten insbesondere die Erzeugung
 
 von:
@@ -5920,18 +5970,18 @@ stabile Stoffe (Anhang 1.5) enthalten, sind verboten.
 sind die Herstellung, das Inverkehrbringen, die Einfuhr zu privaten
 Zwecken und die Verwendung von Druckgaspackungen, wenn sie:
 
-80
 81
+82
+
+92
 
 Bereinigt gemäss Ziff. I 3 der V vom 15. Dez. 2006, in Kraft seit 1. März 2007
 (AS 2007 111).
 SR 813.11
 
-91
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
 
 a.
 
@@ -5987,7 +6037,7 @@ nur in der Luft stabile Stoffe mit einer möglichst kurzen mittleren Aufenthalts
 
 3 Das Verbot nach Ziffer 2 Absatz 3 gilt nicht für Druckgaspackungen, die in Arti-
 
-kel 9a der Richtlinie 75/324/EWG des Rates vom 20. Mai 197582 zur Angleichung
+kel 9a der Richtlinie 75/324/EWG des Rates vom 20. Mai 197583 zur Angleichung
 der Rechtsvorschriften der Mitgliedstaaten über Aerosolpackungen genannt sind und
 die den dort aufgeführten Anforderungen entsprechen.
 4 Das BAFU kann im Einvernehmen mit dem BAG einer Herstellerin auf begründe-
@@ -5996,9 +6046,7 @@ tes Gesuch eine befristete Ausnahme von den Verboten nach Ziffer 2 Absatz 1 für
 Druckgaspackungen mit in der Luft stabilen Stoffen zu anderen als den in den
 Absätzen 1 und 2 genannten Verwendungszwecken gestatten, wenn:
 a.
-82
-
-92
+83
 
 nach dem Stand der Technik ein Ersatz fehlt;
 ABl. L 147 vom 9.6.1975, S. 40, zuletzt geändert durch die Richtlinie 94/1/EG
@@ -6007,9 +6055,11 @@ der EU können bei der Anmeldestelle für Chemikalien, 3003 Bern, gegen Verrechn
 bezogen, kostenlos eingesehen oder unter der Internetadresse www.cheminfo.ch
 abgerufen werden.
 
-Chemikalien-Risikoreduktions-Verordnung
+93
 
 814.81
+
+Schutz des ökologischen Gleichgewichts
 
 b.
 
@@ -6052,6 +6102,9 @@ nach Einfuhr, Verbrauch im Inland und Ausfuhr sowie nach Verwendungszwecken.
 Empfehlungen
 
 Das BAFU erlässt für die Vollzugsbehörden Empfehlungen zum Stand der Technik:
+
+94
+
 a.
 
 für Arzneimittel und Medizinprodukte nach Ziffer 3 Absatz 1: im Einvernehmen mit dem Schweizerischen Heilmittelinstitut (Swissmedic) und nach
@@ -6061,12 +6114,9 @@ b.
 
 für Druckgaspackungen nach Ziffer 3 Absatz 2: nach Anhörung der betroffenen Kreise.
 
-93
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
-
 Anhang 2.13
 (Art. 3)
 
@@ -6103,17 +6153,17 @@ dauerhaft sein.
 Beigabe zu Brennstoffen
 
 Für die Beigabe von Brennstoffzusätzen zu Brennstoffen gelten die Anforderungen
-nach Anhang 5 der Luftreinhalte-Verordnung vom 16. Dezember 198583.
+nach Anhang 5 der Luftreinhalte-Verordnung vom 16. Dezember 198584.
 
-83
-
-94
+84
 
 SR 814.318.142.1
 
+95
+
 814.81
 
-Chemikalien-Risikoreduktions-Verordnung
+Schutz des ökologischen Gleichgewichts
 
 Anhang 2.14
 (Art. 3)
@@ -6147,6 +6197,8 @@ Verbote
 gebracht noch zu privaten Zwecken eingeführt werden.
 2 Verboten ist zudem die Verwendung von:
 
+96
+
 a.
 
 schadstoffhaltigen Kondensatoren mit mehr als 1 kg Gesamtgewicht;
@@ -6155,13 +6207,11 @@ b.
 
 schadstoffhaltigen Transformatoren.
 
-95
-
 814.81
 
-Schutz des ökologischen Gleichgewichts
+Chemikalien-Risikoreduktions-Verordnung
 
-Anhang 2.1584
+Anhang 2.1585
 (Art. 3)
 
 Batterien und Akkumulatoren
@@ -6219,19 +6269,19 @@ Cadmium
 rin in Verkehr gebracht werden, wenn er einen Massengehalt von mehr als 2 Prozent
 Quecksilber aufweist.
 
-84
-
-96
+85
 
 Bereinigt durch Anhang 3 Ziff. II 8 der V vom 22. Juni 2005 über den Verkehr mit
 Abfällen (SR 814.610) und Ziff. I 3 der V vom 15. Dez. 2006, in Kraft seit 1. März 2007
 (AS 2007 111).
 
-Chemikalien-Risikoreduktions-Verordnung
-
-2.2
+97
 
 814.81
+
+Schutz des ökologischen Gleichgewichts
+
+2.2
 
 Nickel-Cadmium-Akkumulatoren für Elektrofahrzeuge
 
@@ -6239,9 +6289,9 @@ Nickel-Cadmium-Akkumulatoren für Elektrofahrzeuge
 
 ist das Inverkehrbringen von Nickel-Cadmium-Akkumulatoren für
 Elektrofahrzeuge nach der Richtlinie 2000/53/EG des Europäischen Parlaments und
-des Rates vom 18. September 200085 über Altfahrzeuge, die unter die Klassen M1
+des Rates vom 18. September 200086 über Altfahrzeuge, die unter die Klassen M1
 oder N1 von Anhang II Abschnitt A der Richtlinie 70/156/EWG des Rates vom
-6. Februar 197086 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über
+6. Februar 197087 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über
 die Betriebserlaubnis für Kraftfahrzeuge und Kraftfahrzeuganhänger fallen.
 2 Verboten
 
@@ -6268,10 +6318,12 @@ im Inland nur veredelt oder anders verpackt und in vollem Umfang wieder ausgefü
 
 Batterien oder Akkumulatoren, wenn:
 
-85
-
 86
+
 87
+88
+
+98
 
 a.
 
@@ -6281,7 +6333,7 @@ b.
 
 der Schutz der Anwenderin oder ein überwiegendes Interesse an der Funktionstüchtigkeit des Gegenstandes fest eingebaute Batterien oder Akkumulatoren erfordert und diese möglichst wenig Quecksilber, Cadmium oder Blei
 enthalten. Es gelten die Bestimmungen von Anhang II der Richtlinie
-91/157/EWG des Rates vom 18. März 199187 über gefährliche Stoffe enthaltende Batterien und Akkumulatoren.
+91/157/EWG des Rates vom 18. März 199188 über gefährliche Stoffe enthaltende Batterien und Akkumulatoren.
 
 ABl. L 269 vom 21.10.2000, S. 34, zuletzt geändert durch die Entscheidung 2005/673/EG
 des Rates vom 20. September 2005 (ABl. L 254 vom 30.9.2005, S. 69). Die Texte
@@ -6292,27 +6344,25 @@ ABl. L 42 vom 23.2.1970, S. 1, in der Fassung der Richtlinie 2001/56/EG (ABl. L 
 vom 9.11.2001, S. 21).
 ABl. L 78 vom 26.3.1991, S. 38.
 
-97
-
-814.81
+Chemikalien-Risikoreduktions-Verordnung
 
 4
 4.1
 
-Schutz des ökologischen Gleichgewichts
+814.81
 
 Information
 Besondere Kennzeichnung und Gebrauchsanweisung
 
 1 Auf Batterien und Akkumulatoren muss der Name der Herstellerin oder die regist-
 
-rierte Marke nach dem Markenschutzgesetz vom 28. August 199288 oder dem Madrider Abkommen über die internationale Registrierung von Marken, revidiert in
-Stockholm am 14. Juli 196789, angebracht sein.
+rierte Marke nach dem Markenschutzgesetz vom 28. August 199289 oder dem Madrider Abkommen über die internationale Registrierung von Marken, revidiert in
+Stockholm am 14. Juli 196790, angebracht sein.
 2 Auf Batterien und Akkumulatoren, die Massengehalte von mehr als 0,025 Prozent
 
 Cadmium oder 0,4 Prozent Blei oder pro Zelle mehr als 25 Milligramm Quecksilber
 enthalten, müssen zusätzlich Angaben über den Schwermetallgehalt und den Entsorgungsweg dauerhaft angebracht sein. Für diese Angaben gelten die Bestimmungen
-der Richtlinie 93/86/EWG der Kommission vom 4. Oktober 199390 zur Anpassung
+der Richtlinie 93/86/EWG der Kommission vom 4. Oktober 199391 zur Anpassung
 der Richtlinie 91/157/EWG des Rates vom 18. März 1991 über gefährliche Stoffe
 enthaltende Batterien und Akkumulatoren an den technischen Fortschritt.
 3 Die
@@ -6356,22 +6406,22 @@ Gebühr belastet sind.
 2 In der Werbung für Batterien und Akkumulatoren muss die Verbraucherin auf die
 
 Pflicht zur Rückgabe gebrauchter Batterien und Akkumulatoren hingewiesen werden.
-88
 89
 90
-
-98
+91
 
 SR 232.11
 SR 0.232.112.3
 ABl. L 264 vom 23.10.1993, S. 51.
 
-Chemikalien-Risikoreduktions-Verordnung
+99
+
+814.81
 
 5
 5.1
 
-814.81
+Schutz des ökologischen Gleichgewichts
 
 Rückgabe- und Rücknahmepflicht
 Rückgabepflicht
@@ -6411,13 +6461,13 @@ verwerteten und exportierten Nickel-Cadmium-Kleinakkumulatoren, multipliziert
 mit dem Faktor 0.16 (Mass für den mittleren Cadmiumgehalt von Nickel-CadmiumKleinakkumulatoren). Ausgangsbasis sind die nach Ziffer 8 Absätze 1 und 2 mitgeteilten Mengen.
 3 Das BAFU beurteilt jährlich, ob das Ziel nach Absatz 1 erreicht werden kann.
 
-99
+100
 
-814.81
+Chemikalien-Risikoreduktions-Verordnung
 
 6.2
 
-Schutz des ökologischen Gleichgewichts
+814.81
 
 Erlass einer Pfandregelung
 
@@ -6478,14 +6528,14 @@ d.
 Die Kasse muss dem BAFU alle erforderlichen Auskünfte erteilen und
 Akteneinsicht gewähren.
 
-100
+101
 
-Chemikalien-Risikoreduktions-Verordnung
+814.81
 
 7
 7.1
 
-814.81
+Schutz des ökologischen Gleichgewichts
 
 Vorgezogene Entsorgungsgebühr
 Gebührenpflicht
@@ -6541,11 +6591,10 @@ c.
 
 Information, insbesondere zur Förderung des Rücklaufs von Batterien und
 Akkumulatoren, wobei höchstens 15 Prozent der jährlichen Gebühreneinnahmen verwendet werden dürfen;
-101
 
-814.81
+102
 
-Schutz des ökologischen Gleichgewichts
+Chemikalien-Risikoreduktions-Verordnung
 
 d.
 
@@ -6556,6 +6605,8 @@ e.
 Verwaltungsaufwand des BAFU für den Vollzug von Ziffer 7.
 
 7.5
+
+814.81
 
 Zahlungen an Dritte
 
@@ -6598,13 +6649,13 @@ Ausfuhr von Batterien und Akkumulatoren mitteilen.
 
 Gebühr bei der Einfuhr vereinbaren.
 
-102
-
-Chemikalien-Risikoreduktions-Verordnung
-
-7.7
+103
 
 814.81
+
+Schutz des ökologischen Gleichgewichts
+
+7.7
 
 Aufsicht über die Organisation
 
@@ -6664,17 +6715,17 @@ Akkumulatoren (Ziff. 7.1 Abs. 1) melden. Die Meldungen müssen nach den Vorgaben
 Ziffer 7.3 Absatz 1 gemeldet worden sind.
 3 Entsorgungsunternehmen, die auf Grund einer Bewilligung nach Artikel 8 Absatz
 
-1 der Verordnung vom 22. Juni 200591 über den Verkehr mit Abfällen zur Entgegennahme von Batterien und Akkumulatoren berechtigt sind, müssen jährlich bis
+1 der Verordnung vom 22. Juni 200592 über den Verkehr mit Abfällen zur Entgegennahme von Batterien und Akkumulatoren berechtigt sind, müssen jährlich bis
 zum 30. April melden:
-91
+92
+
+104
 
 SR 814.610
 
-103
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
 
 a.
 
@@ -6716,13 +6767,13 @@ b.
 von der vorgezogenen Entsorgungsgebühr gemäss Ziffer 7.1 Absatz 1
 befreit.
 
-104
+105
 
 814.81
 
-Chemikalien-Risikoreduktions-Verordnung
+Schutz des ökologischen Gleichgewichts
 
-Anhang 2.1692
+Anhang 2.1693
 (Art. 3)
 
 Besondere Bestimmungen zu Metallen
@@ -6758,15 +6809,11 @@ Chrom(VI). Kann allergische Reaktionen hervorrufen.».
 2 Die Aufschrift nach Absatz 1 darf nicht verwendet werden, wenn zementhaltige
 
 Zubereitungen aufgrund anderer Bestandteile als sensibilisierend im Sinne von
-Artikel 5 Buchstabe f der Chemikalienverordnung vom 18. Mai 200593 (ChemV)
+Artikel 5 Buchstabe f der Chemikalienverordnung vom 18. Mai 200594 (ChemV)
 eingestuft und gemäss Anhang 1 Ziffer 2.1 ChemV mit dem R-Satz R 43 zu kennzeichnen sind.
 3 Bei Zementen und zementhaltigen Zubereitungen, die Reduktionsmittel enthalten,
 
 ist auf der Verpackung anzugeben:
-
-92
-93
-
 a.
 
 das Abpackdatum;
@@ -6777,15 +6824,18 @@ unter welchen Bedingungen und wie lange sie gelagert werden können, ohne
 dass der Gehalt an löslichem Chrom(VI) 0,0002 Prozent der Trockenmasse
 des Zements überschreitet.
 
+93
+94
+
+106
+
 Bereinigt gemäss Ziff. I 3 der V vom 15. Dez. 2006, in Kraft seit 1. März 2007
 (AS 2007 111).
 SR 813.11
 
-105
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
 
 4 Absatz 3 gilt nicht für das Inverkehrbringen für Verwendungen nach Ziffer 1.2.
 5 Die Aufschriften müssen in mindestens zwei Amtssprachen abgefasst, gut lesbar
@@ -6857,13 +6907,13 @@ b.
 
 die aufgebrachte Menge Cadmium nicht höher ist als für die bestimmungsgemässe Verwendung des Gegenstandes nötig.
 
-106
-
-Chemikalien-Risikoreduktions-Verordnung
-
-3
+107
 
 814.81
+
+Schutz des ökologischen Gleichgewichts
+
+3
 
 Cadmium in verzinkten Gegenständen
 
@@ -6925,12 +6975,13 @@ c.
 
 für Kapseln auf Flaschen, die Wein mit einem älteren Jahrgang als 1996 enthalten;
 
-107
+108
 
-814.81
+Chemikalien-Risikoreduktions-Verordnung
+
 d.
 
-Schutz des ökologischen Gleichgewichts
+814.81
 
 für Verpackungen aus cadmiumhaltigen Kunststoffen nach 2.9 Ziffer 3
 Absatz 1 Buchstabe b.
@@ -6939,7 +6990,7 @@ Absatz 1 Buchstabe b.
 
 nahmen für weitere Verpackungen zulassen. Es berücksichtigt dabei die auf Artikel
 11 Absatz 3 der Richtlinie 94/62/EG des Europäischen Parlaments und des Rates
-vom 20. Dezember 199494 über Verpackungen und Verpackungsabfälle gestützten
+vom 20. Dezember 199495 über Verpackungen und Verpackungsabfälle gestützten
 Entscheidungen der Europäischen Kommission sowie den Stand der Technik.
 
 5
@@ -6949,9 +7000,9 @@ Schwermetalle in Fahrzeugen
 Begriffe
 
 Fahrzeuge sind Personenkraftwagen und leichte Nutzfahrzeuge nach der Richtlinie
-2000/53/EG des Europäischen Parlaments und des Rates vom 18. September 200095
+2000/53/EG des Europäischen Parlaments und des Rates vom 18. September 200096
 über Altfahrzeuge, die unter die Klassen M1 oder N1 von Anhang II Abschnitt A der
-Richtlinie 70/156/EWG des Rates vom 6. Februar 197096 zur Angleichung der
+Richtlinie 70/156/EWG des Rates vom 6. Februar 197097 zur Angleichung der
 Rechtsvorschriften der Mitgliedstaaten über die Betriebserlaubnis für Kraftfahrzeuge
 und Kraftfahrzeuganhänger fallen.
 
@@ -6971,12 +7022,10 @@ oder Bauteile nach Absatz 1 enthalten.
 
 von Anhang 2.15.
 
-94
-
 95
-96
 
-108
+96
+97
 
 ABl. L 365 vom 31.12.1994, S. 10. Die Texte der in diesem Anhang erwähnten
 Rechtsakte der EU können bei der Anmeldestelle für Chemikalien, 3003 Bern,
@@ -6987,11 +7036,13 @@ des Rates vom 20. September 2005 (ABl. L 254 vom 30.9.2005, S. 69).
 ABl. L 42 vom 23.2.1970, S. 1, in der Fassung der Richtlinie 2001/56/EG (ABl. L 292
 vom 9.11.2001, S. 21).
 
-Chemikalien-Risikoreduktions-Verordnung
+109
+
+814.81
 
 5.3
 
-814.81
+Schutz des ökologischen Gleichgewichts
 
 Ausnahmen
 
@@ -7033,31 +7084,30 @@ Schwermetalle in Elektro- und Elektronikgeräten
 Begriffe
 
 Als Elektro- und Elektronikgeräte gelten:
-
-97
-98
-
 a.
 
-Geräte nach Artikel 3 Buchstabe a der Richtlinie 2002/95/EG des Europäischen Parlaments und des Rates vom 27. Januar 200397 zur Beschränkung
-der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, die unter die in Anhang IA der Richtlinie 2002/96/EG des Europäischen Parlaments und des Rates vom 27. Januar 200398 über Elektround Elektronik-Altgeräte (Richtlinie 2002/96/EG) aufgeführten Kategorien
+Geräte nach Artikel 3 Buchstabe a der Richtlinie 2002/95/EG des Europäischen Parlaments und des Rates vom 27. Januar 200398 zur Beschränkung
+der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, die unter die in Anhang IA der Richtlinie 2002/96/EG des Europäischen Parlaments und des Rates vom 27. Januar 200399 über Elektround Elektronik-Altgeräte (Richtlinie 2002/96/EG) aufgeführten Kategorien
 fallen;
 
 b.
 
 elektrische Glühlampen und Leuchten für Haushalte.
 
+98
+99
+
+110
+
 ABl. L 37 vom 13.2.2003, S. 19, zuletzt geändert durch die Entscheidung 2006/310/EG
 der Kommission vom 21. April 2006 (ABl. L 115 vom 28.4.2006, S. 38).
 ABl. L 37 vom 13.2.2003, S. 24.
 
-109
-
-814.81
+Chemikalien-Risikoreduktions-Verordnung
 
 6.2
 
-Schutz des ökologischen Gleichgewichts
+814.81
 
 Verbote
 
@@ -7109,13 +7159,13 @@ Bedingungen enthalten.
 Elektronikgeräte, die nach Absatz 1 oder Ziffer 7 Absatz 5 in Verkehr gebracht
 werden dürfen.
 
-110
+111
 
-Chemikalien-Risikoreduktions-Verordnung
+814.81
 
 7
 
-814.81
+Schutz des ökologischen Gleichgewichts
 
 Übergangsbestimmungen
 
@@ -7144,11 +7194,11 @@ Bauteile enthalten, die nach den Absätzen 2 und 3 in Verkehr gebracht worden si
 sowie deren Ersatzteile, die in der Schweiz oder einem Mitgliedsstaat der Europäischen Union (EU) oder der Europäischen Freihandelsassoziation (EFTA) vor dem
 1. Juli 2006 erstmals in Verkehr gebracht worden sind.
 
-111
+112
 
 814.81
 
-Schutz des ökologischen Gleichgewichts
+Chemikalien-Risikoreduktions-Verordnung
 
 Anhang 2.17
 (Art. 3)
@@ -7204,13 +7254,13 @@ Polychlorierte Biphenyle
 
 5
 
-112
+113
 
-Chemikalien-Risikoreduktions-Verordnung
+814.81
 
 3
 
-814.81
+Schutz des ökologischen Gleichgewichts
 
 Ausnahmen
 
@@ -7220,9 +7270,6 @@ sie im Inland nur veredelt oder anders verpackt und in vollem Umfang wieder ausg
 2 Das BAFU kann im Einvernehmen mit dem BAG auf begründeten Antrag Aus-
 
 nahmen von den Verboten nach Ziffer 2 zulassen, wenn:
-
-4
-
 a.
 
 Grenzwertüberschreitungen nicht auf den Sekundärrohstoff zurückzuführen
@@ -7233,14 +7280,10 @@ b.
 Holzwerkstoffe nicht mehr der aufgeführten Stoffe enthalten, als für die
 Herstellung aus technischen Gründen erforderlich oder für die bestimmungsgemässe Verwendung nötig ist.
 
+4
+
 Übergangsbestimmung
 
 Die Verbote nach Ziffer 2 treten am 1. August 2006 in Kraft.
 
-113
-
-814.81
-
 114
-
-Schutz des ökologischen Gleichgewichts
