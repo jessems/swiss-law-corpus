@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "330.500"
 title: "Regierungsratsbeschluss betreffend gemeinsame Spitalliste für die Kantone Basel-Stadt und Basel-Landschaft (somatische Akutmedizin) Spitalliste für den Kanton Basel-Stadt (Rehabilitation, Geriatrie, Psychiatrie, Spezialangebote)"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/11048/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/11050/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2920"
 format: "pdf"
 ---
@@ -38,13 +38,18 @@ SR 832.10.
 3)
 SG 330.100.
 4)
-SG 834.410.
+Diese Verordnung ist aufgehoben. Massgebend ist die Verordnung über
+die Krankenversicherung im Kanton Basel-Stadt (KVO) vom 25. 11. 2008
+(SG 834.410).
 2)
 
 1
-1. 1. 2006 72
+1. 1. 2009 81
 
-2
+Rechtsträger Status/Finanzierung
+
+Universitätsspital7) öffentlich
+4031 Basel
 
 Kanton Basel-Stadt:
 voll subventioniert
@@ -52,22 +57,15 @@ Kanton Basel-Landschaft:
 subventioniert gemäss
 Spitalabkommen BS/BL
 
-Felix Platter-Spital öffentlich
-4012 Basel
+Kategorie
 
-618
+Leistungsauftrag
+gemäss Art. 39
+Abs. 1 e KVG
 
 Planbetten
 
-Rehabilitation, Geriatrie gemäss
-Spitalliste
-Kanton Basel-Stadt
-
-> Medizin (nur Rheumatologie) 21
-
-Psychiatrie, Geriatrie
-gemäss Spitalliste Kanton
-Basel-Stadt
+HS
 
 > Medizin
 > Chirurgie
@@ -75,26 +73,40 @@ Basel-Stadt
 > Geburtshilfe
 > Ophthalmologie
 
-Leistungsauftrag
-gemäss Art. 39
-Abs. 1 e KVG
+618
 
+330.500
+
+Institution
+
+s2
+
+2
+
+3. Gemeinsame Spitalliste für die Kantone Basel-Stadt und Basel-Landschaft per 1. Januar 20065) – Somatische Akutmedizin:6)
 Bemerkungen
 
-6)
+Psychiatrie, Geriatrie
+gemäss Spitalliste Kanton
+Basel-Stadt
+Felix Platter-Spital öffentlich
+4012 Basel
+
+HS
+
+> Medizin (nur Rheumatologie) 21
+Rehabilitation, Geriatrie gemäss
+Spitalliste
+Kanton Basel-Stadt
 
 Titel: Datum geändert durch RRB vom 3. 1. 2006 (wirksam seit 1. 1. 2006, publiziert am 7. 1. 2006).
 Ziff. 3 geändert durch RRB vom 4. 2. 2003 (wirksam seit 1. 1. 2003, publiziert am 12. 2. 2003), durch RRB vom 27. 1. 2004 (wirksam seit 1. 1. 2004, publiziert am 31. 1. 2004) sowie durch RRB vom 3. 1. 2006 (wirksam seit 1. 1. 2006, publiziert am 7. 1. 2006).
-6a)
+7)
 Umbenennung «Kantonsspital» in «Universitätsspital» durch RRB vom 1. 6. 2004 (wirksam seit 24. 6. 2004).
 
-HS
+6)
 
-HS
-
-Kategorie
-
-s2
+Spitäler / Sanitätsdienst
 
 5)
 
@@ -104,69 +116,73 @@ Kanton Basel-Landschaft:
 subventioniert gemäss
 Spitalabkommen BS/BL
 
-Rechtsträger Status/Finanzierung
-
-Universitätsspital6a) öffentlich
-4031 Basel
-
-Institution
-
-3. Gemeinsame Spitalliste für die Kantone Basel-Stadt und Basel-Landschaft per 1. Januar 20065) – Somatische Akutmedizin:6)
-
-330.500
-Spitäler / Sanitätsdienst
-
-öffentlich
-
-öffentlich
-
-öffentlich
-
-UniversitätsKinderspital
-beider Basel
-4005 Basel
-
 Kantonsspital
 4101 Bruderholz
 
-1. 1. 2006 72
+öffentlich
 
 Kantonsspital
 4410 Liestal
 
-Kanton Basel-Landschaft:
-voll subventioniert
-Kanton Basel-Stadt:
-subventioniert gemäss
-Spitalabkommen BS/BL
-
-Kanton Basel-Landschaft:
-voll subventioniert
-Kanton Basel-Stadt:
-subventioniert gemäss
-Spitalabkommen BS/BL
-
 voll subventioniert
 durch beide Kantone
 
-Rehabilitation, Geriatrie
-gemäss Spitalliste Kanton BaselLandschaft
+HS
+
+Spezialklinik
+> Pädiatrie
+
+123
+
+Rehabilitation, Psychiatrie
+gemäss Spitallisten Kanton
+Basel-Stadt und Basel-Landschaft
+
+öffentlich
+
+Kanton Basel-Landschaft:
+voll subventioniert
+Kanton Basel-Stadt:
+subventioniert gemäss
+Spitalabkommen BS/BL
+
+Kanton Basel-Landschaft:
+voll subventioniert
+Kanton Basel-Stadt:
+subventioniert gemäss
+Spitalabkommen BS/BL
+
+HS/
+(nur
+Med.
+Uniklinik)
+S
 
 > Medizin
 > Chirurgie
 > Gynäkologie
 > Geburtshilfe
 
-Rehabilitation, Psychiatrie
-gemäss Spitallisten Kanton
-Basel-Stadt und Basel-Landschaft
-
-Spezialklinik
-> Pädiatrie
-
 333
 
-123
+Spitalliste BS und BL: RRB
+
+öffentlich
+
+s3
+
+1. 1. 2009 81
+
+UniversitätsKinderspital
+beider Basel
+4005 Basel
+
+Rehabilitation, Geriatrie
+gemäss Spitalliste Kanton BaselLandschaft
+
+330.500
+
+3
 
 HS/
 > Medizin
@@ -180,48 +196,32 @@ sche
 gemäss Spitalliste Kanton BaselUniklinik) Landschaft
 S
 
-HS/
-(nur
-Med.
-Uniklinik)
-S
+Leistungsauftrag
+gemäss Art. 39
+Abs. 1 e KVG
 
-HS
-
-Spitalliste BS und BL: RRB
-
-330.500
-
-s3
-
-3
-
-4
+Planbetten
 
 privat
 
-öffentlich
+Kanton Basel-Stadt:
+S
+subventioniert gem. Vertrag
+Kanton Basel-Landschaft:
+nicht subventioniert
 
-öffentlich
-(Gemeinde
-Riehen)
+> Medizin
+> Chirurgie
+> Gynäkologie
+(nur Grundversorgung)
+> invasive Kardiologie
 
-St. Claraspital
-4016 Basel
+219
 
 Kantonsspital
 4242 Laufen
 
-Gemeindespital
-4125 Riehen
-
-Kategorie
-
-Kanton Basel-Stadt:
-voll subventioniert
-(Gemeinde Riehen)
-Kanton Basel-Landschaft:
-nicht subventioniert
+öffentlich
 
 Kanton Basel-Landschaft:
 voll subventioniert
@@ -231,29 +231,6 @@ Spitalabkommen BS/BL
 
 G
 
-G
-
-Kanton Basel-Stadt:
-S
-subventioniert gem. Vertrag
-Kanton Basel-Landschaft:
-nicht subventioniert
-
-Rechtsträger Status/Finanzierung
-
-Institution
-
-219
-
-Planbetten
-
-> Medizin
-> Chirurgie
-Geriatrie gemäss
-Spitalliste Kanton Basel-Stadt
-
-48
-
 > Medizin
 60
 > Chirurgie
@@ -262,37 +239,77 @@ Spitalliste Kanton Basel-Stadt
 Geriatrie gemäss
 Spitalliste Kanton Basel-Landschaft
 
+Gemeindespital
+4125 Riehen
+
+öffentlich
+(Gemeinde
+Riehen)
+
+Kanton Basel-Stadt:
+voll subventioniert
+(Gemeinde Riehen)
+Kanton Basel-Landschaft:
+nicht subventioniert
+
+G
+
 > Medizin
 > Chirurgie
-> Gynäkologie
-(nur Grundversorgung)
-> invasive Kardiologie
+Geriatrie gemäss
+Spitalliste Kanton Basel-Stadt
 
-Leistungsauftrag
-gemäss Art. 39
-Abs. 1 e KVG
+48
 
 Bemerkungen
 
-330.500
 Spitäler / Sanitätsdienst
+
+St. Claraspital
+4016 Basel
+
+Kategorie
+
+330.500
+
+Rechtsträger Status/Finanzierung
 
 s4
 
-Kanton Basel-Landschaft:
-nicht subventioniert
-Kanton Basel-Stadt:
-nicht subventioniert
+4
+
+Institution
 
 Kanton Basel-Landschaft:
 nicht subventioniert
 Kanton Basel-Stadt:
 nicht subventioniert
+
+G
+
+> Medizin
+> Geburtshilfe
+> Pädiatrie
+
+63
+
+Psychiatrie, Geriatrie
+gemäss Spitalliste Kanton BaselLandschaft
+Lukas-Klinik
+4144 Arlesheim
 
 privat
 
-Lukas-Klinik
-4144 Arlesheim
+Kanton Basel-Landschaft:
+nicht subventioniert
+Kanton Basel-Stadt:
+nicht subventioniert
+
+G
+
+> Medizin
+
+46
 
 Praxis-Klinik
 privat
@@ -304,22 +321,7 @@ nicht subventioniert
 Kanton Basel-Stadt:
 nicht subventioniert
 
-privat
-
-Ita-WegmanKlinik
-4144 Arlesheim
-
-1. 1. 2006 72
-
 G
-
-G
-
-G
-
-63
-
-46
 
 > Chirurgie
 43
@@ -330,112 +332,111 @@ mit einem Patientenfall
 mit einer orthopädischen/
 chirurgischen Hauptdiagnose
 
-> Medizin
-
-Psychiatrie, Geriatrie
-gemäss Spitalliste Kanton BaselLandschaft
-
-> Medizin
-> Geburtshilfe
-> Pädiatrie
-
 Spitalliste BS und BL: RRB
 
-330.500
+privat
 
 s5
 
+1. 1. 2009 81
+
+Ita-WegmanKlinik
+4144 Arlesheim
+
+330.500
+
 5
+
+330.500
 
 6
 
-privat
+Kategorie
 
-privat
+Leistungsauftrag
+gemäss Art. 39
+Abs. 1 e KVG
 
-privat
-
-privat
+Planbetten
 
 Praxisklinik
 Rennbahn
 4132 Muttenz
 
+privat
+
+Kanton Basel-Landschaft:
+nicht subventioniert
+Kanton Basel-Stadt:
+nicht subventioniert
+
+G
+
+> Chirurgie
+
+10
+
 Merian-IselinSpital
 4009 Basel
+
+privat
+
+Kanton Basel-Stadt:
+G
+subventioniert gem. Vertrag
+Kanton Basel-Landschaft:
+nicht subventioniert
+
+> Medizin
+> Chirurgie
+
+120
 
 Bethesda-Spital
 4020 Basel
 
-Schmerzklinik
-Kirschgarten
-4010 Basel
-
-G
-
-Kategorie
-
-Kanton Basel-Stadt:
-nicht subventioniert
-Kanton Basel-Landschaft:
-nicht subventioniert
-
-G
+privat
 
 Kanton Basel-Stadt:
 G
 subventioniert gem. Vertrag
 Kanton Basel-Landschaft:
 nicht subventioniert
-
-Kanton Basel-Stadt:
-G
-subventioniert gem. Vertrag
-Kanton Basel-Landschaft:
-nicht subventioniert
-
-Kanton Basel-Landschaft:
-nicht subventioniert
-Kanton Basel-Stadt:
-nicht subventioniert
-
-Rechtsträger Status/Finanzierung
-
-Institution
-
-Spezialklinik
-> Schmerztherapie
 
 > Medizin
 > Chirurgie
 > Gynäkologie
 > Geburtshilfe
 
-> Medizin
-> Chirurgie
+80
 
-> Chirurgie
+Schmerzklinik
+Kirschgarten
+4010 Basel
 
-Leistungsauftrag
-gemäss Art. 39
-Abs. 1 e KVG
+privat
+
+Kanton Basel-Stadt:
+nicht subventioniert
+Kanton Basel-Landschaft:
+nicht subventioniert
+
+Spezialklinik
+> Schmerztherapie
 
 15
 
-80
-
-120
-
-10
-
-Planbetten
+G
 
 Bemerkungen
 
-330.500
 Spitäler / Sanitätsdienst
 
+Rechtsträger Status/Finanzierung
+
 s6
+
+Institution
 
 Spitalliste BS und BL: RRB
 
@@ -449,51 +450,54 @@ unter Berücksichtigung der Nachfrage nach stationären Leistungen
 anderer Kantone und aus dem Ausland. Sie basiert auf einer bedarfsgerechten Versorgungsplanung, die das Angebot aller Versicherungsklassen umfasst und private Spitalträgerschaften angemessen berücksichtigt.
 3.2 Gesetzliche Grundlagen
 Spitäler und Kliniken, die gemäss Art. 39 des Bundesgesetzes über
-die Krankenversicherung (KVG)7) in der gemeinsamen Spitalliste
-figurieren, sind im Rahmen des erteilten Leistungsauftrags8) sowie
+die Krankenversicherung (KVG)8) in der gemeinsamen Spitalliste
+figurieren, sind im Rahmen des erteilten Leistungsauftrags9) sowie
 der zugeordneten Bettenkapazität zur Erbringung von Leistungen
 aus der Grundversicherung (allgemeine Versicherung) der Krankenkassen zugelassen. Ist ein Leistungserbringer auf der Spitalliste
 aufgeführt, wird damit nur die Leistungspflicht der Krankenversicherer, nicht jedoch diejenige des Kantons begründet.
-Die gemeinsame Spitalliste wird gemäss Verordnung über die Inkraftsetzung und Einführung des KVG9) per 1. Januar 1998 erlassen.
-Es ist vorgesehen, die Liste in regelmässigen Abständen zu überprüfen, gegebenenfalls neu festzulegen und allenfalls Verträge/Abkommen entsprechend zu modifizieren. Die Überprüfung findet
+Die gemeinsame Spitalliste wird gemäss Verordnung über die Inkraftsetzung und Einführung des KVG10) per 1. Januar 1998 erlassen. Es ist vorgesehen, die Liste in regelmässigen Abständen zu
+überprüfen, gegebenenfalls neu festzulegen und allenfalls Verträge/
+Abkommen entsprechend zu modifizieren. Die Überprüfung findet
 auf der Grundlage der rollenden, bedarfsgerechten, gemeinsamen
 Spitalplanung statt.
 Die Zuständigkeiten für die Erstellung der Spitalplanung und für
-den Erlass der Spitalliste im Kanton Basel-Stadt sind im Spitalgesetz10) und in der Verordnung über die Krankenversicherung
-(KVO)11) geregelt. § 2 des Spitalgesetzes erwähnt als Kantonsaufgabe die kantonale Spitalplanung und die allfällige Beteiligung an
-einer regionalen Spitalplanung. In der geltenden KVO ist in § 5 festgehalten, dass das Gesundheitsdepartement11a) die Grundlagen zur
-Festlegung einer bedarfsgerechten Spitalversorgung ermittelt. In
-§ 6 der KVO wird statuiert, dass der Regierungsrat die nach Leistungsaufträgen in Kategorien gegliederte Liste erlässt.
-7)
+den Erlass der Spitalliste im Kanton Basel-Stadt sind im Spitalgesetz11) und in der Verordnung über die Krankenversicherung
+(KVO)12) geregelt. § 2 des Spitalgesetzes erwähnt als Kantonsaufgabe die kantonale Spitalplanung und die allfällige Beteiligung an
+einer regionalen Spitalplanung. In der geltenden KVO ist in § 513)
 
-Bundesgesetz über die Krankenversicherung (KVG) vom 18. März 1994 [SR
-832.10].
+8)
+
+Bundesgesetz über die Krankenversicherung (KVG) vom 18. März 1994 (SR
+832.10).
 Unter dem Begriff Leistungsauftrag ist an dieser Stelle nicht ein Auftrag des
 Kantons an ein bestimmtes Spital zu verstehen, sondern die Zuordnung eines
 bestimmten Leistungsspektrums, das dem Bedarf entspricht.
-9)
-Verordnung über die Inkraftsetzung und Einführung des Bundesgesetzes
-vom 18. März 1994 über die Krankenversicherung vom 12. April 1995 [SR
-832.101].
 10)
-Spitalgesetz des Kantons Basel-Stadt vom 26. März 1981 [SG 330.100].
+Verordnung über die Inkraftsetzung und Einführung des Bundesgesetzes vom
+18. März 1994 über die Krankenversicherung vom 12. April 1995 (SR 832.101).
 11)
-Verordnung über die Krankenversicherung im Kanton Basel-Stadt vom
-7. Nov. 1995 [SG 834.410].
-11a)
-Umbenennung «Sanitätsdepartement des Kantons Basel-Stadt» in «Gesundheitsdepartement des Kantons Basel-Stadt» durch RRB vom 21. 6. 2005
-(wirksam seit 1. 7. 2005).
-8)
+Spitalgesetz des Kantons Basel-Stadt vom 26. März 1981 (SG 330.100).
+12)
+Verordnung über die Krankenversicherung im Kanton Basel-Stadt (KVO)
+vom 25. 11. 2008 (SG 834.410).
+13)
+Die hier zitierte Verordnung ist aufgehoben. Massgebend ist die Verordnung
+über die Krankenversicherung im Kanton Basel-Stadt (KVO) vom 25. 11. 2008
+(SG 834.410).
+9)
 
 7
-1. 1. 2006 72
+1. 1. 2009 81
 
 330.500
 
 Spitäler / Sanitätsdienst
 
-Im Kanton Basel-Landschaft wird die Pflicht zur Erstellung einer
-bedarfsgerechten Spitalplanung und einer Spitalliste im Spitalgesetz12), § 2 Abs. 3 dem Regierungsrat auferlegt.
+festgehalten, dass das Gesundheitsdepartement14) die Grundlagen zur
+Festlegung einer bedarfsgerechten Spitalversorgung ermittelt. In § 615)
+der KVO wird statuiert, dass der Regierungsrat die nach Leistungsaufträgen in Kategorien gegliederte Liste erlässt.
+Im Kanton Basel-Landschaft wird die Pflicht zur Erstellung einer bedarfsgerechten Spitalplanung und einer Spitalliste im Spitalgesetz16),
+§ 2 Abs. 3 dem Regierungsrat auferlegt.
 3.3 Definition des Begriffs «Somatische Akutmedizin»
 Unter dem Begriff «Somatische Akutmedizin» ist die Versorgung
 von Personen, die einer kurzfristigen, intensiven ärztlichen und
@@ -502,7 +506,7 @@ Nicht unter den Begriff «Somatische Akutmedizin» fällt die Behandlung von psy
 medizinische Versorgung kranker Betagter und die Langzeitbehandlung in Spitälern und Kliniken. Institutionen, die ihre Leistungen in den Bereichen Psychiatrie, Geriatrie, Rehabilitation und
 Spezialangebote zulasten der Grundversicherung erbringen, figurieren in den separaten Spitallisten des Kantons Basel-Stadt bzw.
 des Kantons Basel-Landschaft.
-3.4.13) Aufbau der gemeinsamen Spitalliste
+3.4.17) Aufbau der gemeinsamen Spitalliste
 Die Spitalliste der Kantone Basel-Stadt und Basel-Landschaft ist in
 Versorgungskategorien gegliedert. Sie bezeichnet für jede Institution den entsprechenden Rechtsträger, liefert Angaben zu deren
 Status/Finanzierung und ordnet ihr jeweils einen Leistungsauftrag
@@ -519,24 +523,27 @@ Umfasst das Leistungsspektrum der stationären Grundversorgung sowie die Behandl
 – Hochspezialisierte Versorgung (Universitäre Medizin; HS):
 Das Leistungsspektrum der Grundversorgung und der spezialisierten Versorgung ist erweitert um das universitäre Angebot.
 Dazu bedarf es hochspezialisierten Fachpersonals sowie hochdifferenzierter medizinisch-technischer Geräte und Ausrüstungen.
-Bezüglich Trägerschaft wird zwischen öffentlich – von einem der
-beiden Kantone bzw. der Gemeinde Riehen – betriebenen Spitälern/Kliniken und Institutionen, die privatrechtlich organisiert sind,
-unterschieden.
+14)
 
-12)
-13)
+Umbenennung «Sanitätsdepartement des Kantons Basel-Stadt» in «Gesundheitsdepartement des Kantons Basel-Stadt» durch RRB vom 21. 6. 2005 (wirksam seit 1. 7. 2005).
+15)
+Siehe Fussnote 13.
+16)
+Spitalgesetz des Kantons Basel-Landschaft vom 24. Juni 1976 (SGS 930).
+17)
+Ziff. 3.4 in der Fassung des RRB vom 4. 2. 2003 (wirksam seit 1. 1. 2003, publiziert am 12. 2. 2003).
 
 8
-
-Spitalgesetz des Kantons Basel-Landschaft vom 24. Juni 1976 [SGS 930].
-Ziff. 3.4 in der Fassung des RRB vom 4. 2. 2003 (wirksam seit 1. 1. 2003, publiziert am 12. 2. 2003).
 
 Spitalliste BS und BL: RRB
 
 330.500
 
+Bezüglich Trägerschaft wird zwischen öffentlich – von einem der
+beiden Kantone bzw. der Gemeinde Riehen – betriebenen Spitälern/Kliniken und Institutionen, die privatrechtlich organisiert sind,
+unterschieden.
 Unter der Rubrik Status/Finanzierung wird für jede auf der gemeinsamen Liste figurierende Institution – differenziert nach den beiden
-Kantonen – auf den zumeist vertraglich bzw. über das Spitalabkommen der Kantone Basel-Stadt und Basel-Landschaft limitierten Zugang für grundversicherte Patientinnen und Patienten (mit Wohnsitz in einem der beiden Kantone) hingewiesen14).
+Kantonen – auf den zumeist vertraglich bzw. über das Spitalabkommen der Kantone Basel-Stadt und Basel-Landschaft limitierten Zugang für grundversicherte Patientinnen und Patienten (mit Wohnsitz in einem der beiden Kantone) hingewiesen18).
 Bei den öffentlichen (staatlichen) Spitälern wird zwischen voll subventioniert und subventioniert gemäss Spitalabkommen BS/BL, bei
 den Spitälern mit privater Trägerschaft zwischen subventioniert gemäss Vertrag und nicht subventioniert unterschieden.
 Die einweisende Instanz hat demnach zu beachten:
@@ -544,23 +551,23 @@ Die einweisende Instanz hat demnach zu beachten:
 Spital des Wohnortkantons durch die Krankenkasse und die Subventionen gedeckt sind. Aufgrund der eingeschränkten Freizügigkeit zwischen den beiden Kantonen ist eine Hospitalisation in
 einem staatlichen Spital des «anderen» Basler Kantons ohne zusätzliche Kostenfolge für grundversicherte Patientinnen und Patienten nur möglich, wenn es sich um eine Notfallhospitalisation
 (Unfall oder akute Erkrankung) handelt bzw. wenn eine Person
-mit Wohnsitz im Kanton Basel-Landschaft zentrumsmedizinische Leistungen des Universitätsspitals14a) Basel oder des Felix
+mit Wohnsitz im Kanton Basel-Landschaft zentrumsmedizinische Leistungen des Universitätsspitals19) Basel oder des Felix
 Platter-Spitals in Anspruch nehmen muss.
 2. Die Hospitalisation von grundversicherten Einwohnerinnen und
 Einwohnern des Kantons Basel-Stadt im St. Claraspital, MerianIselin-Spital und Bethesda-Spital (private Trägerschaften) ohne
 Kostenfolge für die Patientinnen und Patienten ist im Rahmen
 der vertraglichen Vereinbarungen zwischen den genannten Institutionen und dem Kanton Basel-Stadt gewährleistet.
 
-14)
+18)
 
-Es sind somit diese Verträge bzw. das Spitalabkommen BS/BL [SG 330.710],
+Es sind somit diese Verträge bzw. das Spitalabkommen BS/BL (SG 330.710),
 welche das Ausmass der interkantonalen Freizügigkeit zwischen den beiden
 Basler Kantonen regeln. (Fussnote ist Bestandteil des Erlasses.)
-14a)
-Siehe Fussnote 6a.
+19)
+Siehe Fussnote 7.
 
 9
-1. 1. 2006 72
+1. 1. 2009 81
 
 330.500
 
@@ -636,22 +643,44 @@ zum Zeitpunkt des Erlasses einer neu festgesetzten Spitalliste.
 Die gemeinsame Spitalliste für die Kantone Basel-Stadt und BaselLandschaft tritt per 1. Januar 1998 in Kraft.
 
 11
-1. 1. 2006 72
+1. 1. 2009 81
+
+330.500
+
+s12
 
 12
 
-öffentlich
+4. Spitalliste für den Kanton Basel-Stadt per 1. Januar 200820) – Rehabilitation / Geriatrie / Psychiatrie / Spezialangebote:21)
+A. Rehabilitation
+Institution
+
+Rechtsträger
+
+Finanzierung
 
 Felix Platter-Spital
 4012 Basel
 
-16)
+öffentlich
 
-15)
+voll subventioniert > Rehabilitation Stütz- und Bewegungs- 41
+apparat
 
-Leistungsauftrag
+Universitäts-Kinderspital öffentlich
+beider Basel
+4005 Basel
+
+voll subventioniert > Rehabilitation Stütz- und Bewegungs- 6
+apparat
+> Neurorehabilitation
+> Internistische Rehabilitation
+
+21)
 
 Planbetten
+
+Bemerkungen
 
 Das UniversitätsKinderspital beider Basel betreibt
 insgesamt 6 Rehabilitationsbetten.
@@ -659,64 +688,20 @@ Diese figurieren
 sowohl in der Spitalliste des Kantons Basel-Stadt
 als auch in der Spitalliste des Kantons Basel-Landschaft
 
-Bemerkungen
-
-Titel: Datum geändert durch RRB vom 1. 4. 2003 (wirksam seit 1. 1. 2003, publiziert am 5. 4. 2003).
+Titel: Datum geändert durch RRB vom 22. 1. 2008 (wirksam seit 1. 1. 2008, publiziert am 26. 1. 2008).
 Ziff. 4 geändert durch RRB vom 24. 11. 1998 (wirksam seit 1. 1. 1999), RRB vom 8. 2. 2000 (wirksam seit 1. 1. 2000, publiziert am 12. 2. 2000), RRB vom
-15. 1. 2002 (wirksam seit 1. 1. 2002, publiziert am 19. 1. 2002) und RRB vom 1. 4. 2003 (wirksam seit 1. 1. 2003, publiziert am 5. 4. 2003).
+15. 1. 2002 (wirksam seit 1. 1. 2002, publiziert am 19. 1. 2002), RRB vom 1. 4. 2003 (wirksam seit 1. 1. 2003, publiziert am 5. 4. 2003) und RRB vom
+22. 1. 2008 (wirksam seit 1. 1. 2008, publiziert am 26. 1. 2008).
 
-voll subventioniert > Rehabilitation Stütz- und Bewegungs- 6
-apparat
-> Neurorehabilitation
-> Internistische Rehabilitation
-
-voll subventioniert > Rehabilitation Stütz- und Bewegungs- 49
-apparat
-
-Finanzierung
-
-s12
-
-Universitäts-Kinderspital öffentlich
-beider Basel
-4005 Basel
-
-Rechtsträger
-
-Institution
-
-A. Rehabilitation
-
-4. Spitalliste für den Kanton Basel-Stadt per 1. Januar 200315) – Rehabilitation / Geriatrie / Psychiatrie / Spezialangebote:16)
-
-330.500
 Spitäler / Sanitätsdienst
 
-1. 1. 2006 72
+20)
 
-subventioniert
-gemäss Vertrag
+Leistungsauftrag
 
-privat
-
-privat
-
-Bethesda-Spital
-4020 Basel
-
-Merian-Iselin-Spital
-4009 Basel
-
-subventioniert
-gemäss Vertrag
-
-nicht
-subventioniert
-
-öffentlich
-subventioniert
-(Bürgergegemäss Vertrag
-meinde Basel)
+> Internistische Rehabilitation
+77
+> Rehabilitation Stütz- und Bewegungsapparat
 
 REHAB Basel
 privat
@@ -724,162 +709,165 @@ Zentrum für Querschnittgelähmte und
 Hirnverletzte
 4055 Basel
 
-Bürgerspital Basel
-Chrischonaklinik
-Bettingen
-4126 Bettingen
-
-> Rehabilitation Stütz- und Bewegungs- 15
-apparat
-
-> Rehabilitation Stütz- und Bewegungs- 38
-apparat
+nicht
+subventioniert
 
 > Neurorehabilitation
 92
 (Querschnittgelähmteund Hirnverletzte)
 
-> Internistische Rehabilitation
-77
-> Rehabilitation Stütz- und Bewegungsapparat
+Bethesda-Spital
+4020 Basel
+
+subventioniert
+gemäss Vertrag
+
+> Rehabilitation Stütz- und Bewegungs- 44
+apparat
+
+privat
 
 Spitalliste BS und BL: RRB
 
-330.500
+öffentlich
+subventioniert
+(Bürgergegemäss Vertrag
+meinde Basel)
 
 s13
 
+1. 1. 2009 81
+
+Bürgerspital Basel
+Chrischonaklinik
+Bettingen
+4126 Bettingen
+
+330.500
+
 13
 
-14
+Rechtsträger
+
+Finanzierung
+
+Felix Platter-Spital
+4012 Basel
 
 öffentlich
+
+voll subventioniert > Geriatrie A (Akut)
+> Geriatrie B (Rehabilitation;
+im Bereich Neurorehabilitation
+auch für jüngere Patientinnen
+und Patienten)
+> Geriatrie C (Langzeitpflege mit
+erhöhten Anforderungen)
+
+259
+
+Universitätsspital22)
+4031 Basel
+
+öffentlich
+
+voll subventioniert > Geriatrie A (Akut)
+
+28
+
+Gemeindespital
+4125 Riehen
 
 öffentlich
 (Gemeinde
 Riehen)
 
-privat
+voll subventioniert > Geriatrie B (Rehabilitation)
+(Gemeinde Riehen) > Geriatrie C (Langzeitpflege m.e.A.)
 
-Universitätsspital16a)
-4031 Basel
-
-Gemeindespital
-4125 Riehen
+28
 
 Adullam Geriatriespital
 4003 Basel
 
-Siehe Fussnote 6a.
-
-öffentlich
-
-Felix Platter-Spital
-4012 Basel
-
-16a)
-
-Rechtsträger
-
-Institution
-
-B. Geriatrie
-Leistungsauftrag
-
-Planbetten
+privat
 
 subventioniert
 gemäss Vertrag
+
+85
+
+22)
+
+Siehe Fussnote 7.
+
+Leistungsauftrag
 
 > Geriatrie A (Akut)
 > Geriatrie B (Rehabilitation)
 > Geriatrie C (Langzeitpflege m.e.A.)
 
-voll subventioniert > Geriatrie B (Rehabilitation)
-(Gemeinde Riehen) > Geriatrie C (Langzeitpflege m.e.A.)
-
-voll subventioniert > Geriatrie A (Akut)
-
-100
-
-28
-
-28
-
-voll subventioniert > Geriatrie A (Akut)
-359
-> Geriatrie B (Rehabilitation Stütz- und
-Bewegungsapparat und Neurorehabilitation; auch für jüngere Patientinnen
-und Patienten)
-> Geriatrie C (Langzeitpflege m.e.A.)
-
-Finanzierung
+Planbetten
 
 Bemerkungen
 
-330.500
 Spitäler / Sanitätsdienst
+
+Institution
+
+330.500
 
 s14
 
-1. 1. 2006 72
+14
 
-16b)
+B. Geriatrie
 
-Siehe Fussnote 6a.
+Institution
 
-privat
+Rechtsträger
 
-> Allgemeine Psychiatrie
-> Alterspsychiatrie
-
-subventioniert
-gemäss Vertrag
-
-voll subventioniert > Allgemeine Psychiatrie (Krisenintervention)
-
-Psychiatrische Klinik
-Sonnenhalde
-4125 Riehen
-
-öffentlich
-
-Universitätsspital16b)
-4031 Basel
-(Universitätsklinik)
-
-voll subventioniert > Allgemeine Psychiatrie
-> Alterspsychiatrie
-
-Leistungsauftrag
-
-voll subventioniert > Kinder- und Jugendpsychiatrie
-
-öffentlich
+Finanzierung
 
 Psychiatrische
 Universitätsklinik
 4025 Basel
 
-Finanzierung
+öffentlich
 
-Kinder- und Jugendöffentlich
-psychiatrische Universitätsklinik und Poliklinik
-4005 Basel
+voll subventioniert > Allgemeine Psychiatrie
+> Alterspsychiatrie
+> Kinder- und Jugendpsychiatrie
 
-Rechtsträger
+272
 
-Institution
+Universitätsspital23)
+4031 Basel
+(Universitätsklinik)
 
-C. Psychiatrie
+öffentlich
 
-59
-
-22
+voll subventioniert > Allgemeine Psychiatrie (Krisenintervention)
 
 8
 
-277
+Psychiatrische Klinik
+Sonnenhalde
+4125 Riehen
+
+privat
+
+subventioniert
+gemäss Vertrag
+
+63
+
+23)
+
+Leistungsauftrag
+
+> Allgemeine Psychiatrie
+> Alterspsychiatrie
 
 Planbetten
 
@@ -887,67 +875,61 @@ Bemerkungen
 
 Spitalliste BS und BL: RRB
 
-330.500
-
 s15
+
+1. 1. 2009 81
+
+C. Psychiatrie
+
+Siehe Fussnote 7.
+
+330.500
 
 15
 
+330.500
+
 16
+
+D. Spezialangebote
+Institution
 
 Rechtsträger
 
-privat
+Finanzierung
 
-privat
+Leistungsauftrag
 
-privat
-
-Institution
+Planbetten
 
 Hildegard-Hospiz
 Spital-Stiftung
 4020 Basel
 
-Bethesda-Spital
-4020 Basel
-
-St. Claraspital
-4016 Basel
-
-D. Spezialangebote
-
-subventioniert
-gemäss Vertrag
-
-subventioniert
-gemäss Vertrag
+privat
 
 nicht
 subventioniert
-
-Finanzierung
-
-Planbetten
-
-Spezialklinik
-10
-> Palliative Medizin mit Sterbebegleitung
-
-Spezialklinik
-14
-> Palliative Medizin mit Sterbebegleitung
 
 Spezialklinik
 27
 > Palliative Medizin mit Sterbebegleitung
 > Nachbehandlung von AkutpatientInnen
 
-Leistungsauftrag
+St. Claraspital
+4016 Basel
+
+privat
+
+subventioniert
+gemäss Vertrag
+
+Spezialklinik
+10
+> Palliative Medizin mit Sterbebegleitung
 
 Bemerkungen
 
-330.500
 Spitäler / Sanitätsdienst
 
 Spitalliste BS und BL: RRB
@@ -972,40 +954,40 @@ und eine individuelle Kostengutsprache des Kantons Basel-Stadt
 vorliegt.
 4.2 Gesetzliche Grundlagen
 Spitäler und Kliniken, die gemäss Art. 39 des Bundesgesetzes über
-die Krankenversicherung (KVG)17) in der Basler Spitalliste figurieren, sind im Rahmen des erteilten Leistungsauftrags18) sowie der zugeordneten Bettenkapazität zur Erbringung von Leistungen aus
+die Krankenversicherung (KVG)24) in der Basler Spitalliste figurieren, sind im Rahmen des erteilten Leistungsauftrags25) sowie der zugeordneten Bettenkapazität zur Erbringung von Leistungen aus
 der Grundversicherung (allgemeine Versicherung) der Krankenkassen zugelassen. Ist ein Leistungserbringer auf der Spitalliste aufgeführt, wird damit nur die Leistungspflicht der Krankenversicherer, nicht jedoch diejenige des Kantons begründet.
 Die Spitalliste für den Kanton Basel-Stadt wird gemäss Verordnung
-über die Inkraftsetzung und Einführung des KVG19) per 1. Januar
+über die Inkraftsetzung und Einführung des KVG26) per 1. Januar
 1998 erlassen. Es ist vorgesehen, die Liste in regelmässigen Abständen zu überprüfen, gegebenenfalls neu festzulegen und allenfalls
 Verträge/Abkommen entsprechend zu modifizieren. Die Überprüfung findet auf der Grundlage der rollenden, bedarfsgerechten Spitalplanung statt.
 Die Zuständigkeiten für die Erstellung der Spitalplanung und für
 den Erlass der Spitalliste im Kanton Basel-Stadt sind im Spital-
 
-17)
+24)
 
-Bundesgesetz über die Krankenversicherung (KVG) vom 18. März 1994 [SR
-832.10].
-18)
+Bundesgesetz über die Krankenversicherung (KVG) vom 18. März 1994 (SR
+832.10).
 Unter dem Begriff Leistungsauftrag ist an dieser Stelle nicht ein Auftrag des
 Kantons an ein bestimmtes Spital zu verstehen, sondern die Zuordnung eines
 bestimmten Leistungsspektrums, das dem Bedarf entspricht.
-19)
+26)
 Verordnung über die Inkraftsetzung und Einführung des Bundesgesetzes vom
-18. März 1994 über die Krankenversicherung vom 12. April 1995 [SR 832.101].
+18. März 1994 über die Krankenversicherung vom 12. April 1995 (SR 832.101).
+25)
 
 17
-1. 1. 2006 72
+1. 1. 2009 81
 
 330.500
 
 Spitäler / Sanitätsdienst
 
-gesetz20) und in der Verordnung über die Krankenversicherung
-(KVO)21) geregelt. § 2 des Spitalgesetzes erwähnt als Kantonsaufgabe die kantonale Spitalplanung und die allfällige Beteiligung an
-einer regionalen Spitalplanung. In der geltenden KVO ist in § 5
-festgehalten, dass das Gesundheitsdepartement21a) die Grundlagen
+gesetz27) und in der Verordnung über die Krankenversicherung
+(KVO)28) geregelt. § 2 des Spitalgesetzes erwähnt als Kantonsaufgabe die kantonale Spitalplanung und die allfällige Beteiligung an
+einer regionalen Spitalplanung. In der geltenden KVO ist in § 529)
+festgehalten, dass das Gesundheitsdepartement30) die Grundlagen
 zur Festlegung einer bedarfsgerechten Spitalversorgung ermittelt.
-In § 6 der KVO wird statuiert, dass der Regierungsrat die nach
+In § 631) der KVO wird statuiert, dass der Regierungsrat die nach
 Leistungsaufträgen in Kategorien gegliederte Liste erlässt.
 4.3 Aufbau der Basler Spitalliste
 Die Spitalliste des Kantons Basel-Stadt ist in die Fachbereiche Rehabilitation, Geriatrie, Psychiatrie und Spezialangebote gegliedert.
@@ -1021,30 +1003,32 @@ zugelassen ist.
 – Neurorehabilitation
 – Rehabilitation Stütz- und Bewegungsapparat
 – Internistische Rehabilitation
-– Leistungskatalog Geriatrie22):
+– Leistungskatalog Geriatrie32):
 – Geriatrie A (Akutgeriatrie)
 – Geriatrie B (Geriatrische Rehabilitation)
 – Geriatrie C (Langzeitpflege mit erhöhten Anforderungen)
-– Leistungskatalog Psychiatrie:
-– Allgemeine Psychiatrie
-– Alterspsychiatrie
-– Kinder- und Jugendpsychiatrie
-20)
 
-Spitalgesetz des Kantons Basel-Stadt vom 26. März 1981 [SG 330.100].
-Verordnung über die Krankenversicherung im Kanton Basel-Stadt vom
-7. Nov. 1995 [SG 834.410]. Geriatrie A: Aufnahme, Abklärung, Kurzbehandlung.
-21a)
-Umbenennung «Sanitätsdepartement des Kantons Basel-Stadt» in «Gesundheitsdepartement des Kantons Basel-Stadt» durch RRB vom 21. 6. 2005
-(wirksam seit 1. 7. 2005).
-22)
+27)
+
+Spitalgesetz des Kantons Basel-Stadt vom 26. März 1981 (SG 330.100).
+Verordnung über die Krankenversicherung im Kanton Basel-Stadt (KVO)
+vom 25. 11. 2008 (SG 834.410).
+29)
+Die hier zitierte Verordnung ist aufgehoben. Massgebend ist die Verordnung
+über die Krankenversicherung im Kanton Basel-Stadt (KVO) vom 25. 11. 2008
+(SG 834.410).
+30)
+Umbenennung «Sanitätsdepartement des Kantons Basel-Stadt» in «Gesundheitsdepartement des Kantons Basel-Stadt» durch RRB vom 21. 6. 2005 (wirksam seit 1. 7. 2005).
+31)
+Siehe Fussnote 29.
+32)
 Geriatrie A: Aufnahme, Abklärung, Kurzbehandlung, Kurzrehabilitation,
 Psychogeriatrie.
 Geriatrie B: Reha Stütz- und Bewegungsapparat, Neurorehabilitation, Internistische Rehabilitation.
 Geriatrie C: Behandlung von Patientinnen und Patienten, die auf Strukturen
 und Angebote eines Spitals angewiesen sind (schwerste Pflegebedürftigkeit,
 wechselnde medizinische Symptomatik, Slow-Rehabilitation, terminale Lebensphase u.a.).
-21)
+28)
 
 18
 
@@ -1052,6 +1036,10 @@ Spitalliste BS und BL: RRB
 
 330.500
 
+– Leistungskatalog Psychiatrie:
+– Allgemeine Psychiatrie
+– Alterspsychiatrie
+– Kinder- und Jugendpsychiatrie
 Unter dem Titel Planbetten wird jeder Institution eine bestimmte
 Bettenzahl zugeordnet. Dieser Planbettenbestand entspricht der
 maximalen Anzahl Betten (über alle Versicherungsklassen), die ein
@@ -1070,4 +1058,4 @@ Die Spitalliste für den Kanton Basel-Stadt tritt per 1. Januar 1998 in
 Kraft.
 
 19
-1. 1. 2006 72
+1. 1. 2009 81
