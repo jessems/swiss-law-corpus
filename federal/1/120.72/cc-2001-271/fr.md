@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/271"
 title: "Ordonnance du 27 juin 2001 sur la sécurité relevant de la compétence fédérale (OSF)"
 short: "OSF"
 lang: "fr"
-version: "2007-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/271/20071201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-271-20071201-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/271/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-271-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la sécurité relevant de la compétence fédérale
 120.72
 
 (OSF)
-du 27 juin 2001 (Etat le 1er décembre 2007)
+du 27 juin 2001 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 23, al. 1, 29 et 30 de la loi fédérale du 21 mars 1997 instituant
@@ -149,10 +149,6 @@ c.
 
 les agents de la Confédération particulièrement exposés à des risques;
 
-d.
-
-les personnes jouissant d’une protection spéciale en vertu du droit international.
-
 Abrogé par l’art. 17 de l’O du 31 oct. 2007 sur l’engagement d’entreprises de sécurité,
 avec effet au 1er déc. 2007 (RS 124).
 
@@ -160,6 +156,7 @@ Sécurité relevant de la compétence fédérale
 
 120.72
 
+d.3 les personnes jouissant du statut diplomatique ou consulaire et les autres personnes jouissant d’une protection spéciale en vertu du droit international;
 2 Il évalue la menace et prépare les mesures de sécurité. Il ordonne l’application de
 
 ces mesures et les exécute pour autant que son propre personnel soit en place dans
@@ -181,7 +178,7 @@ frais qui en découlent.
 
 des manifestations auxquelles ils ont invité des personnes exposées à des risques; est
 réservé l’art. 4, al. 1, de l’ordonnance du 1er décembre 1999 concernant les prestations financières allouées aux cantons pour le maintien de la sûreté intérieure
-(ordonnance LMSI sur les prestations financières)3.
+(ordonnance LMSI sur les prestations financières)4.
 Art. 7
 
 Protection des personnes à l’étranger
@@ -198,16 +195,18 @@ le plan du droit régissant les rapports de service. Du point de vue opérationn
 fonctionnaires de police relèvent de l’autorité de la Confédération durant leur engagement.
 3 L’indemnisation des cantons par la Confédération est régie par l’art. 3 de l’ordon-
 
-nance LMSI sur les prestations financières4. Si le plafond prévu à l’art. 3, al. 1, de
+nance LMSI sur les prestations financières5. Si le plafond prévu à l’art. 3, al. 1, de
 l’ordonnance n’est pas atteint, la Confédération dédommage les cantons de leurs
 frais de salaires, y compris les contributions d’employeur et les primes de
 l’assurance obligatoire contre les accidents professionnels, pour la durée de
 l’engagement. Elle prend également en charge les frais et dépenses courants liés à
 l’engagement.
-
 3
 4
+5
 
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 7 déc. 2007 sur l’Etat hôte
+(RS 192.121).
 RS 120.6
 RS 120.6
 
@@ -224,7 +223,7 @@ de la protection des personnes à l’étranger
 
 1 La Confédération répond, conformément à la loi fédérale du 14 mars 1958 sur la
 
-responsabilité de la Confédération, des membres de ses autorités et de ses fonctionnaires (loi sur la responsabilité)5, des dommages causés à des tiers par le personnel
+responsabilité de la Confédération, des membres de ses autorités et de ses fonctionnaires (loi sur la responsabilité)6, des dommages causés à des tiers par le personnel
 cantonal dans le cadre de l’activité exercée pour son compte.
 2 Les risques personnels directement liés au service accompli à l’étranger sont assu-
 
@@ -276,7 +275,7 @@ Conseil fédéral et celui d’autres bâtiments administratifs désignés par c
 Pour ce qui est du Palais du Parlement, il peut se voir confier cette tâche par les
 Chambres fédérales.
 
-5
+6
 
 4
 
@@ -383,7 +382,7 @@ Accord concernant le maintien du secret
 
 Les personnes physiques ou morales qui, à titre de détentrices de secrets ou dans le
 cadre de l’attribution d’un mandat, entrent en contact avec des informations visées à
-l’art. 2, al. 1, de l’ordonnance du 10 décembre 1990 sur la classification et le traitement d’informations de l’administration civile6 peuvent être tenues de signer un
+l’art. 2, al. 1, de l’ordonnance du 10 décembre 1990 sur la classification et le traitement d’informations de l’administration civile7 peuvent être tenues de signer un
 accord concernant le maintien du secret.
 Art. 15
 
@@ -398,11 +397,8 @@ consentent à l’enregistrement de ces données.
 
 la Confédération (art. 23, al. 2, LMSI), utiliser des appareils de prise de vues et
 d’enregistrement d’images dans ces bâtiments, pour autant que la mesure soit nécessaire pour la protection des bâtiments et de ses occupants.
-3 Si des données concernant des personnes figurent dans les enregistrements sur
 
-supports d’images ou de données, ceux-ci ne peuvent être utilisés qu’aux fins précisées aux al. 1 et 2 et doivent être détruits au plus tard après 24 heures. Leur utilisation dans une procédure pénale ou civile est réservée. Les enregistrements doivent
-
-6
+7
 
 6
 
@@ -414,6 +410,9 @@ Sécurité relevant de la compétence fédérale
 
 120.72
 
+3 Si des données concernant des personnes figurent dans les enregistrements sur
+
+supports d’images ou de données, ceux-ci ne peuvent être utilisés qu’aux fins précisées aux al. 1 et 2 et doivent être détruits au plus tard après 24 heures. Leur utilisation dans une procédure pénale ou civile est réservée. Les enregistrements doivent
 être transmis aux autorités compétentes en même temps que la dénonciation ou la
 plainte.
 Art. 16
@@ -422,7 +421,7 @@ Archivage
 
 1 Les données devenues inutiles sont proposées aux Archives fédérales conformé-
 
-ment à la loi fédérale du 26 juin 1998 sur l’archivage7, indépendamment d’autres
+ment à la loi fédérale du 26 juin 1998 sur l’archivage8, indépendamment d’autres
 prescriptions de radiation.
 2 Les documents jugés sans valeur archivistique par les Archives fédérales sont
 
@@ -435,7 +434,7 @@ Entrée en vigueur
 Art. 17
 La présente ordonnance entre en vigueur le 1er août 2001.
 
-7
+8
 
 RS 152.1
 

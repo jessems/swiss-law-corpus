@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/271"
 title: "Ordinanza del 27 giugno 2001 sui Servizi di sicurezza di competenza federale (OSF)"
 short: "OSF"
 lang: "it"
-version: "2007-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/271/20071201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-271-20071201-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/271/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-271-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui Servizi di sicurezza di competenza federale
 120.72
 
 (OSF)
-del 27 giugno 2001 (Stato 1° dicembre 2007)
+del 27 giugno 2001 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 23 capoverso 1, 29 e 30 della legge federale del 21 marzo 19971
@@ -128,10 +128,6 @@ Protezione delle persone in Svizzera
 
 1 Il Servizio provvede alla protezione delle seguenti persone:
 
-2
-
-2
-
 a.
 
 parlamentari federali nell’esercizio del loro mandato;
@@ -144,12 +140,16 @@ c.
 
 agenti della Confederazione particolarmente esposti al pericolo;
 
-d.
-
+d.3 persone che godono dello statuto diplomatico o consolare, nonché le altre
 persone protette in virtù del diritto internazionale.
+2
+3
+
+2
 
 Abrogato dall’art. 17 dell’O del 31 ott. 2007 sull’impiego di società di sicurezza private
 da parte della Confederazione, con effetto dal 1° dic. 2007 (RS 124).
+Nuovo testo giusta il n. 1 dell’all. all’O del 7 dic. 2007 sullo Stato ospite (RS 192.121).
 
 Servizi di sicurezza di competenza federale
 
@@ -168,7 +168,7 @@ persone minacciate. La Confederazione può assumere i costi in parte o completam
 5 I privati devono assumere da soli i costi delle misure di protezione nell’ambito di
 
 manifestazioni alle quali invitano persone minacciate; è fatto salvo l’articolo 4
-capoverso 1 dell’ordinanza del 1° dicembre 19993 sulle prestazioni finanziarie ai
+capoverso 1 dell’ordinanza del 1° dicembre 19994 sulle prestazioni finanziarie ai
 Cantoni per la salvaguardia della sicurezza interna (ordinanza LMSI sulle indennità).
 Art. 7
 
@@ -186,14 +186,14 @@ all’estero rimane sottoposto al diritto disciplinare del proprio Cantone duran
 sottoposti durante il loro impiego all’autorità della Confederazione.
 3 L’indennità ai Cantoni da parte della Confederazione è retta dall’articolo 3 dell’or-
 
-dinanza LMSI sulle indennità4. Se non si raggiunge la soglia secondo l’articolo 3
+dinanza LMSI sulle indennità5. Se non si raggiunge la soglia secondo l’articolo 3
 capoverso 1 dell’ordinanza LMSI sulle indennità, la Confederazione rimborsa ai
 Cantoni per la durata dell’impiego i costi salariali, inclusi i contributi del datore di
 lavoro e i premi dell’assicurazione obbligatoria per gli infortuni professionali. La
 Confederazione assume anche le spese e gli oneri ordinari risultanti dall’impiego.
 
-3
 4
+5
 
 RS 120.6
 RS 120.6
@@ -212,7 +212,7 @@ la protezione di persone all’estero
 1 La Confederazione risponde dei danni cagionati a terzi dal personale dei Cantoni
 
 nell’esercizio di attività a suo favore conformemente alla legge federale del
-14 marzo 19585 sulla responsabilità della Confederazione, dei membri delle autorità
+14 marzo 19586 sulla responsabilità della Confederazione, dei membri delle autorità
 federali e dei funzionari federali (legge sulla responsabilità).
 2 I rischi personali direttamente riconducibili all’attività di servizio all’estero sono
 
@@ -265,7 +265,7 @@ compito al Servizio.
 allarmi pervenuti a un apposito ufficio d’intervento, coordina i primi interventi e
 assicura il contatto con responsabili importanti.
 
-5
+6
 
 4
 
@@ -362,7 +362,7 @@ Convenzione di tutela del segreto
 
 Persone fisiche e giuridiche che, in quanto titolari di segreti o nell’ambito di un
 mandato, vengono a contatto con informazioni ai sensi dell’articolo 2 capoverso 1
-dell’ordinanza del 10 dicembre 19906 sulla classificazione e il trattamento delle
+dell’ordinanza del 10 dicembre 19907 sulla classificazione e il trattamento delle
 informazioni nel settore civile dell’amministrazione, possono essere obbligate a firmare una convenzione di tutela del segreto.
 Art. 15
 
@@ -389,12 +389,12 @@ Archiviazione
 1 Indipendentemente da altre prescrizioni di distruzione, i dati non più necessari
 
 sono proposti per archiviazione all’Archivio federale secondo la legge federale del
-26 giugno 19987 sull’archiviazione.
+26 giugno 19988 sull’archiviazione.
 2 I documenti che l’Archivio federale non reputa degni di archiviazione sono
 distrutti.
 
-6
 7
+8
 
 6
 
