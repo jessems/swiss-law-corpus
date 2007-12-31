@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "832.13"
 title: "Spitalabkommen mit dem Kanton Luzern betreffend die Kostenregelung für Zentrumsleistungen im Kantonsspital Luzern samt Kinderspital"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/66156/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/66158/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12837"
 format: "pdf"
 ---
@@ -77,33 +77,18 @@ Rehabilitations-Abteilung
 Orthopädische Klinik
 Urologische Klinik
 
-2006
+2008
 Fr.
-
-2007
-Fr.
-
-1 741.–
-1 171.–
-1 818.–
-1 648.–
-3 144.–
-1 287.–
-628.–
-989.–
-1 199.–
-1 307.–
-
-1 802.–
-1 212.–
-1 882.–
-1 706.–
-3 254.–
-1 332.–
-650.–
-1 024.–
-1 241.–
-1 353.–
+1 912.–
+1 258.–
+1 924.–
+1 720.–
+2 787.–
+1 378.–
+703.–
+1 061.–
+1 251.–
+1 383.–
 
 Spitalabkommen mit dem Kt. Luzern betreffend die Kostenregelung
 für Zentrumsleistungen im Kantonsspital Luzern samt Kinderspital
@@ -201,8 +186,10 @@ genehmigt am 4. Juni 2002, in Kraft seit 1. Januar 2003 (ABl 2002, 764), Nachtra
 19. Mai/23. September 2003, vom Regierungsrat genehmigt am 9. Dezember 2003, in
 Kraft seit 1. Januar 2004 (ABl 2003, 1491), Nachtrag vom 25. November 2004, vom
 Regierungsrat genehmigt am 14. Dezember 2004, in Kraft seit 1. Januar 2005
-(ABl 2004, 1588), und Nachtrag vom 15. November 2005, vom Regierungsrat
-genehmigt am 13. Dezember 2005, in Kraft seit 1. Januar 2006 (ABl 2005, 1563)
-Fassung von Abs. 2 gemäss Nachtrag vom 15. November 2005
+(ABl 2004, 1588), Nachtrag vom 15. November 2005, vom Regierungsrat genehmigt
+am 13. Dezember 2005, in Kraft seit 1. Januar 2006 (ABl 2005, 1563), und Nachtrag
+vom 20. September 2007, vom Regierungsrat genehmigt am 16. Oktober 2007, in Kraft
+seit 1. Januar 2008 (ABl 2007, 1702)
+Fassung von Abs. 2 gemäss Nachtrag vom 20. September 2007
 Der Regierungsrat hat dem Spitalabkommen am 4. Dezember 2001 zugestimmt
 Fassung gemäss Nachtrag vom 19. Mai/23. September 2003
