@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "150.316"
 title: "Arrêté concernant la phase pilote des prestations en ligne du service cantonal des automobiles et de la navigation (SCAN)"
 lang: "fr"
-version: "2004-05-12"
-source: "https://www.lexfind.ch/tolv/58407/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/58408/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11043"
 format: "pdf"
 ---
@@ -18,6 +18,9 @@ Arrêté
 concernant la phase pilote des prestations en ligne
 du service cantonal des automobiles et de la navigation
 (SCAN)
+
+Etat au
+1er janvier 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le projet de loi cantonale sur le guichet sécurisé unique (GSU);
@@ -135,7 +138,7 @@ enregistré, ou pour toute autre raison donnant lieu à la fin d'une
 immatriculation, les données y relatives ne peuvent plus être recherchées ni
 consultées en ligne.
 
-Gestion de la base Art. 7
+Gestion de la base Art. 78)
 de données
 
 1
@@ -144,17 +147,19 @@ Le SCAN est seul habilité à gérer sa base de données; il est ainsi
 notamment responsable de l'exactitude et de l'actualité des données.
 
 7)
+8)
 
 2
 
 RSN 152.130
+Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
 
 150.316
 2
 
-Le service du traitement de l'information (STI) est responsable de l'entretien
-technique, du respect des exigences en matière de sécurité ainsi que de la
-gestion des autorisations d'accès de la base de données.
+Le service informatique de l'Entité neuchâteloise (SIEN) est responsable de
+l'entretien technique, du respect des exigences en matière de sécurité ainsi
+que de la gestion des autorisations d'accès de la base de données.
 3
 
 Pour sauvegarder leurs données et les protéger contre tout traitement,
