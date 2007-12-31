@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.4.11"
 title: "Ausführungsbeschluss zum Gesetz über die Besteuerung der Motorfahrzeuge und Anhänger"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/22256/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/22257/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5079"
 format: "pdf"
 ---
@@ -67,6 +67,8 @@ du moteur thermique est retenue pour la détermination du montant des
 impôts à payer.
 3 Une réduction spéciale de 30 % sur le tarif est octroyée aux véhicules
 mentionnés aux alinéas 1 et 2 ainsi qu’aux véhicules fonctionnant au gaz.
+4 Les cyclomoteurs à assistance électrique au pédalage sont exemptés
+d’impôt.
 Art. 2
 Les organes de police cantonale et communale ont l’obligation de signaler
 à l’OCN les véhicules non immatriculés dans le canton et qui y stationnent
@@ -78,7 +80,6 @@ Art. 3
 L’arrêté du 22 décembre 1967 d’exécution de la loi du 14 décembre 1967
 sur l’imposition des véhicules automobiles, des remorques et des cycles
 (RSF 635.4.11) est abrogé.
-
 2
 
 635.4.11
