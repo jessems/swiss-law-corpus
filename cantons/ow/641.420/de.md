@@ -1,19 +1,19 @@
 ---
 jurisdiction: "OW"
 number: "641.420"
-title: "Ausführungsbestimmungen über die Steuerveranlagung für die Perioden 2005 und 2006"
+title: "Ausführungsbestimmungen über die Steuerveranlagung für die Perioden 2007 und 2008"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/69310/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/69311/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13561"
 format: "pdf"
 ---
 
 641.420
 Ausführungsbestimmungen
-über die Steuerveranlagung für die Perioden 2005
-und 2006
-vom 14. November 20051
+über die Steuerveranlagung für die Perioden 2007
+und 2008
+vom 20. November 20071
 
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 165 Absatz 2 des Steuergesetzes (StG) vom 30. Oktober
@@ -21,8 +21,8 @@ gestützt auf Artikel 165 Absatz 2 des Steuergesetzes (StG) vom 30. Oktober
 zum StG) vom 18. November 19943,
 beschliesst:
 
-I. Steuerperiode 2005
-A. Steuererklärung 2005
+I. Steuerperiode 2007
+A. Steuererklärung 2007
 Art. 1
 
 Formulare
@@ -31,15 +31,15 @@ Formulare
 
 Das Steuererklärungsformular ist so ausgestaltet, dass die Veranlagungsbehörden die Angaben für die Veranlagung der Staats- und Gemeindesteuern und der direkten Bundessteuer daraus entnehmen können.
 2
-Für die Steuerperiode 2005, die im System der einjährigen Gegenwartsbemessung veranlagt wird, wird die Steuererklärung 2005 einverlangt.
+Für die Steuerperiode 2007, die im System der einjährigen Gegenwartsbemessung veranlagt wird, wird die Steuererklärung 2007 einverlangt.
 
 Art. 2
 
 Zustellung
 
 Die kantonale Steuerverwaltung hat den steuerpflichtigen natürlichen
-Personen bis Ende Februar 2006 die Formulare für die Steuererklärung
-2005 zuzustellen. Wer diese bis dahin nicht erhält, ist verpflichtet, die
+Personen bis Ende Februar 2008 die Formulare für die Steuererklärung
+2007 zuzustellen. Wer diese bis dahin nicht erhält, ist verpflichtet, die
 Unterlagen für die Selbstdeklaration bei der kantonalen Steuerverwaltung zu
 verlangen.
 Art. 3
@@ -48,7 +48,7 @@ Einreichung
 
 1
 
-Die steuerpflichtigen natürlichen Personen haben die Steuererklärung 2005
+Die steuerpflichtigen natürlichen Personen haben die Steuererklärung 2007
 innert 60 Tagen nach deren Empfang vollständig und wahrheitsgetreu
 ausgefüllt, unterzeichnet und mit den erforderlichen Beilagen versehen der
 kantonalen Steuerverwaltung einzureichen. Gesuche um Fristerstreckung
@@ -65,14 +65,12 @@ Wegleitung und Auskünfte
 
 1
 
-Die kantonale Steuerverwaltung erlässt im Einvernehmen mit dem
-Finanzdepartement die Wegleitung über das Ausfüllen der Steuererklärung
-2005.
+Die kantonale Steuerverwaltung erlässt im Einvernehmen mit dem Finanzdepartement die Wegleitung über das Ausfüllen der Steuererklärung 2007.
 2
 
 Auskünfte erteilt die kantonale Steuerverwaltung.
 
-AB über die Steuerveranlagung für die Perioden 2005 und 2006
+AB über die Steuerveranlagung für die Perioden 2007 und 2008
 
 641.420
 
@@ -106,9 +104,9 @@ Mastpoulets
 2 000.–
 1 800.–
 1 300.–
-1 900.–
-1 600.–
-1 000.–
+2 000.–
+1 700.–
+1 100.–
 600.–
 360.–
 200.–
@@ -121,15 +119,15 @@ Mastpoulets
 10.–
 2.50
 
-II. Steuerperiode 2006
+II. Steuerperiode 2008
 A. Hauptveranlagung
 Art. 6
 
 Steuerperiode
 
-Im Jahr 2006 erfolgt für die steuerpflichtigen natürlichen und juristischen
-Personen eine Neuveranlagung für die Staats- und Gemeindesteuer 2006
-und für die direkte Bundessteuer 2006.
+Im Jahr 2008 erfolgt für die steuerpflichtigen natürlichen und juristischen
+Personen eine Neuveranlagung für die Staats- und Gemeindesteuer 2008
+und für die direkte Bundessteuer 2008.
 B. Berechnungsgrundlagen
 Art. 7
 
@@ -137,23 +135,23 @@ Einkommen
 a. Allgemeines
 
 Für die Berechnung des steuerbaren Einkommens der natürlichen Personen
-sind die Einkünfte des Jahres 2006 massgebend. Zum steuerbaren
+sind die Einkünfte des Jahres 2008 massgebend. Zum steuerbaren
 Einkommen gehören sämtliche in Geld oder geldwerten (Naturaleinkünfte)
 bestehenden, wiederkehrenden oder einmaligen Einkünfte aus Erwerbstätigkeit, Vermögensertrag oder anderen Einnahmequellen.
 Art. 8
 
 b. Eigenmietwert landwirtschaftlicher Gebäude
 
-Der massgebliche Faktor zur Ermittlung der (Brutto-)Eigenmietwerte
+Der massgebliche Faktor zur Ermittlung der (Brutto-) Eigenmietwerte
 landwirtschaftlicher Gebäude auf der Grundlage der letzten amtlichen
 Schätzung (Netto-Protokollmietwerte) beträgt 2.1.
 Art. 9
 
 Vermögen
 
-Für das Vermögen ist der Stand am 31. Dezember 2006 massgebend.
+Für das Vermögen ist der Stand am 31. Dezember 2008 massgebend.
 
-AB über die Steuerveranlagung für die Perioden 2005 und 2006
+AB über die Steuerveranlagung für die Perioden 2007 und 2008
 
 641.420
 
@@ -177,13 +175,12 @@ Verzugszins
 
 Für Guthaben der Bezugsbehörden wird für Schlussrechnungen gemäss
 Art. 248 StG und Art. 37 Bst. b VV zum StG nach Ablauf der Zahlungsfrist im
-Kalenderjahr 2006 ein Verzugszins von fünf Prozent in Rechnung gestellt.
+Kalenderjahr 2008 ein Verzugszins von fünf Prozent in Rechnung gestellt.
 Art. 12
 
 Ausgleichszins
 
-Der Ausgleichszins für Zahlungen der Steuerpflichtigen und für die
-Schlussrechnung gemäss Art. 247 StG beträgt zwei Prozent.
+Der Ausgleichszins für Zahlungen der Steuerpflichtigen und für die Schlussrechnung gemäss Art. 247 StG beträgt zwei Prozent.
 D. Rückerstattung der eidgenössischen Verrechnungssteuer
 Art. 13
 
@@ -193,28 +190,27 @@ Natürliche Personen beantragen die Rückerstattung der Verrechnungssteuer
 mit den Formularen, die ihnen durch die kantonale Steuerverwaltung
 zugestellt werden. Wer kein Formular erhält, kann dies bei der kantonalen
 Steuerverwaltung beziehen. Der Antrag ist, sofern Verrechnung mit den
-Staats- und Gemeindesteuern 2006 begehrt wird, zusammen mit der
-Steuererklärung 2005 der kantonalen Steuerverwaltung abzugeben.
+Staats- und Gemeindesteuern 2008 begehrt wird, zusammen mit der
+Steuererklärung 2007 der kantonalen Steuerverwaltung abzugeben.
 Art. 14
 
 Juristische Personen
 
 Juristische Personen sowie Kollektiv- und Kommanditgesellschaften
-beantragen die Rückerstattung der Verrechnungssteuer bei der
-eidgenössischen Steuerverwaltung in Bern, bei welcher Amtsstelle
-besondere Formulare erhältlich sind.
+beantragen die Rückerstattung der Verrechnungssteuer bei der eidgenössischen Steuerverwaltung in Bern, bei welcher Amtsstelle besondere
+Formulare erhältlich sind.
 
 III. Schlussbestimmung
 Art. 15
 
 Inkrafttreten
 
-Diese Ausführungsbestimmungen treten am 1. Januar 2006 in Kraft.
+Diese Ausführungsbestimmungen treten am 1. Januar 2008 in Kraft.
 
 1
 2
 3
 
-ABl 2005, 1444
+ABl 2007, 1908
 GDB 641.4
 GDB 641.41
