@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457"
 title: "Legge federale del 21 giugno 1932 sulle bevande distillate (Legge sull'alcool, LAlc)"
 short: "LAlc"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/48/425_437_457/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-48-425_437_457-20070101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/48/425_437_457/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-48-425_437_457-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle bevande distillate
 680
 
 (Legge sull’alcool)
-del 21 giugno 1932 (Stato 13 giugno 2006)
+del 21 giugno 1932 (Stato 1° gennaio 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 32bis della Costituzione federale1;2
@@ -1531,7 +1531,7 @@ compromette altrimenti le prerogative della Confederazione è
 punito con la multa fino a 10 000 franchi.
 
 A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
-la chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
+la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
 della LF del 13. dic. 2002 (RU 2006 3459).
 Nuovo testo giusta il n. 11 dell’all. al DPA, in vigore dal 1° gen. 1975 (RS 313.0).
 Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
@@ -1983,8 +1983,7 @@ autorità
 1 Il Consiglio federale può delegare l’esercizio di certe funzioni ad
 
 altri servizi dell’Amministrazione federale, nonché alle autorità cantonali e comunali. Esso stabilisce il contributo alle spese che deve essere
-versato dalla Regìa federale degli alcool. Se è richiesta la collaborazione d’autorità cantonali e comunali, i contributi possono essere
-adeguati alla capacità finanziaria dei Cantoni.130
+versato dalla Regìa federale degli alcool. ... 130. 131
 2 Inoltre, gli uffici della Confederazione, dei Cantoni, dei distretti o
 
 circoli e dei Comuni, devono, nel limite delle loro attribuzioni, coadiuvare la Regìa. In particolare, essi devono denunciarle le contravvenzioni di cui avessero ufficialmente conoscenza e aiutarla ad accertare i fatti e a perseguire i colpevoli.
@@ -1995,6 +1994,8 @@ circoli e dei Comuni, devono, nel limite delle loro attribuzioni, coadiuvare la 
 129
 130
 
+131
+
 30
 
 Nuovo testo giusta il n. II 8 dell’all. alla L sul Parlamento del 13 dic. 2002, in vigore dal
@@ -2003,6 +2004,9 @@ Abrogato dal n. III cpv. 2 lett. a della LF del 21 dic. 1966 che modifica quella
 delle poste (RU 1967 1527).
 Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329).
 Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329).
+Per. abrogato dal n. II 13 della LF del 6 ott. 2006 (Nuova impostazione della perequazione
+finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal
+1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
 Nuovo testo giusta il n. I della LF del 19 dic. 1969, in vigore dal 1° apr. 1970
 (RU 1970 529 530; FF 1969 I 711).
 
@@ -2010,7 +2014,7 @@ Legge sull’alcool
 
 680
 
-Art. 74131
+Art. 74132
 II.
 
 Art. 75
@@ -2028,21 +2032,21 @@ transitorie
 
 1 Tutti i diritti e gli obblighi derivanti dalla legislazione sull’alcool
 
-sono retti dalle disposizioni della presente legge. ...132
+sono retti dalle disposizioni della presente legge. ...133
 2 I rapporti di diritto derivanti dall’applicazione dell’articolo 18 della
 
-legge federale del 23 dicembre 1886133 sulle bevande spiritose e
+legge federale del 23 dicembre 1886134 sulle bevande spiritose e
 dall’assegnazione d’indennità globali alle distillerie concessionarie
 continueranno ad avere vigore.
 3 Dal giorno dell’entrata in vigore della presente legge, le autorità
 
 eserciteranno le loro mansioni secondo le disposizioni della legge
-stessa. ...134
+stessa. ...135
 4 Al momento dell’entrata in vigore della presente legge, le riserve
 
 disponibili della Regìa, il cui ammontare sarà fissato mediante decreto
-federale, dovranno essere ripartite fra i Cantoni in conformità dell’articolo 22 della legge federale del 29 giugno 1900135 sulle bevande spiritose. La somma restante servirà come fondo d’esercizio della Regìa.
-Art. 76a136
+federale, dovranno essere ripartite fra i Cantoni in conformità dell’articolo 22 della legge federale del 29 giugno 1900136 sulle bevande spiritose. La somma restante servirà come fondo d’esercizio della Regìa.
+Art. 76a137
 Ia. Disposizioni
 transitorie della
 revisione del
@@ -2055,12 +2059,12 @@ fissare per l’acquavite di frutta a granelli un’aliquota d’imposta superio
 2 Fino all’entrata in vigore di un’aliquota d’imposta unica applicabile
 
 alle bevande distillate indigene ed estere, il Consiglio federale può fissare per l’alcool venduto dalla Regìa federale degli alcool e destinato
-131
 132
 133
 134
 135
 136
+137
 
 Abrogato dal n. II 4 della LF del 24 giu. 1977 (9a revisione dell’AVS)
 (RU 1978 391; FF 1976 III 1).
@@ -2084,7 +2088,7 @@ di disposizioni
 vigenti
 
 A contare dall’entrata in vigore della presente legge, è abrogata la
-legge federale del 29 giugno 1900137 sulle bevande spiritose, nonché
+legge federale del 29 giugno 1900138 sulle bevande spiritose, nonché
 tutte le altre disposizioni contrarie alla presente legge.
 Art. 78
 
@@ -2093,10 +2097,10 @@ vigore ed esecuzione della legge
 
 Il Consiglio federale fissa il giorno dell’entrata in vigore della presente
 legge. Esso emana le disposizioni esecutive necessarie.
-Data dell’entrata in vigore: 1° gennaio 1933138
+Data dell’entrata in vigore: 1° gennaio 1933139
 
-137
 138
+139
 
 32
 
