@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "642.11.6"
 title: "RÈGLEMENT concernant la perception des contributions"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/130024/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/130050/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23120"
 format: "pdf"
 ---
 
-Adopté le 16.03.2005, entrée en vigueur le 01.01.2005 - Etat au 01.01.2007 (en vigueur)
+Adopté le 16.03.2005, entrée en vigueur le 01.01.2005 - Etat au 01.01.2008 (en vigueur)
 
 RÈGLEMENT
 concernant la perception des contributions
@@ -34,46 +34,35 @@ Art. 1
 
 Les dettes fiscales définitives et exécutoires d'un montant inférieur à 20 francs ne sont pas perçues. L'article 2 est réservé.
 
-Art. 2
+Art. 2 3
 1
 
 L'intérêt rémunératoire sur les montants versés avant les échéances fixées par les règlements du Conseil d'Etat relatifs à la
-perception échelonnée des impôts des personnes physiques {A}et des personnes morales {B}(art. 223, al. 2 LI {C}), est
-calculé au taux de :
-–
-–
-–
-–
-
-1 ½ % l'an dès le 1er janvier 2001 ;
-2 % l'an dès le 1er mars 2001 ;
-1 ½ % l'an dès le 1er mars 2002 ;
-1 % l'an dès le 1er janvier 2004.
+perception des impôts des personnes physiques Aet des personnes morales B(art. 223, al. 2 LI C), est calculé au taux de :
+– 1 ½ % l'an dès le 1er janvier 2001 ;
+– 2 % l'an dès le 1er mars 2001 ;
+– 1 ½ % l'an dès le 1er mars 2002 ;
+– 1 % l'an dès le 1er janvier 2004 ;
+– 1 ½ % l'an dès le 1er janvier 2008.
 2
 L'intérêt moratoire sur les tranches qui n'ont pas été acquittées à temps (art. 217, al. 1, 218, al. 2, 220, al. 1, 221,
 al. 2 et 223 LI), est calculé au taux de :
-–
-–
-–
-–
-
-4 % l'an dès le 1er janvier 2001 ;
-4 ½ % l'an dès le 1er mars 2001 ;
-4 % l'an dès le 1er mars 2002 ;
-3 ½ % l'an dès le 1er janvier 2004.
-
+– 4 % l'an dès le 1er janvier 2001 ;
+– 4 ½ % l'an dès le 1er mars 2001 ;
+– 4 % l'an dès le 1er mars 2002 ;
+– 3 ½ % l'an dès le 1er janvier 2004 ;
+– 4 % l'an dès le 1er janvier 2008.
 3
-
 L'intérêt compensatoire (art. 220, al. 4 et 221, al. 2 LI) en faveur du contribuable (personne morale) ou de la collectivité
 créancière est calculé aux taux prévus à l'alinéa 1.
-Art. 3
+Art. 3 3
 1
 
-L'intérêt compensatoire (art. 217a, al. 3 LI {A}) en faveur du contribuable (personne physique) ou de la collectivité
+L'intérêt compensatoire (art. 217a, al. 3 LI A) en faveur du contribuable (personne physique) ou de la collectivité
 créancière est calculé au taux de :
-– 1 % l'an dès le 1er janvier 2004.
+– 1 % l'an dès le 1er janvier 2004 ;
+– 1 ½ % l'an dès le 1er janvier 2008.
 2
-
 Pour chaque période fiscale, l'intérêt compensatoire au sens de l'alinéa 1 court depuis le terme général d'échéance fixé par
 la loi annuelle d'impôt.
 3
@@ -81,14 +70,14 @@ la loi annuelle d'impôt.
 Les montants de l'intérêt compensatoire en faveur de la collectivité créancière égaux ou inférieurs à 20 francs par période
 fiscale ne sont pas perçus. La compensation est réservée entre les intérêts en faveur du contribuable et de la collectivité
 créancière.
-Art. 4
+Art. 4 3
 1
 
 L'intérêt compensatoire en faveur de la collectivité créancière se calcule depuis le 60ème jour suivant l'aliénation d'un
-immeuble ou l'obtention d'une prestation en capital provenant de la prévoyance (art. 218, al. 3 LI {A}) au taux de :
-– 1 % l'an dès le 1er janvier 2004.
+immeuble ou l'obtention d'une prestation en capital provenant de la prévoyance (art. 218, al. 3 LI A) au taux de :
+– 1 % l'an dès le 1er janvier 2004 ;
+– 1 ½ % l'an dès le 1er janvier 2008.
 2
-
 Les montants de l'intérêt compensatoire en faveur de la collectivité créancière égaux ou inférieurs à 20 francs ne sont pas
 perçus.
 
@@ -96,14 +85,14 @@ perçus.
 
 R. perception des contributions
 
-Art. 5
+Art. 5 3
 1
 
 L'intérêt compensatoire en faveur de la collectivité créancière se calcule depuis le 120ème jour suivant la date du décès ou
-de la déclaration d'absence (art. 58b LMSD {A}) au taux de :
-– 1 % l'an dès le 1er janvier 2005.
+de la déclaration d'absence (art. 58b LMSD A) au taux de :
+– 1 % l'an dès le 1er janvier 2005 ;
+– 1 ½ % l'an dès le 1er janvier 2008.
 2
-
 Les montants de l'intérêt compensatoire en faveur de la collectivité créancière égaux ou inférieurs à 20 francs ne sont pas
 perçus.
 Art. 6
@@ -131,7 +120,7 @@ Art. 9
 
 L'escompte en cas de remboursement d'avances (art. 226, al. 1 LI A) est égal à la moitié de l'intérêt rémunératoire versé sur
 les avances remboursées. Il est au minimum de 20 francs.
-Art. 10 1, 2
+Art. 10 1, 2, 3
 1
 
 Pour la période fiscale 2003, le montant des tranches fixé sur la base de l'impôt 2002 est indexé de 8 % pour l'impôt sur le
@@ -151,6 +140,10 @@ et pour l'impôt sur la fortune des personnes physiques.
 5
 
 Pour le calcul des tranches 2007, l'indexation se rapportant à la période fiscale 2007 est de 3 % pour l'impôt sur le revenu
+et de 2 % pour l'impôt sur la fortune des personnes physiques.
+6
+
+Pour le calcul des tranches 2008, l'indexation se rapportant à la période fiscale 2008 est de 3 % pour l'impôt sur le revenu
 et de 2 % pour l'impôt sur la fortune des personnes physiques.
 Art. 11 1
 
@@ -174,20 +167,20 @@ Art. 14
 1
 
 La consignation des parties en cas d'aliénation d'un immeuble (art. 237, al. 1 LI A) doit être opérée :
-a. par versement auprès d'un notaire vaudois qui détiendra la somme pour le compte du canton de Vaud sans frais; à
-première réquisition de l'autorité fiscale, la somme consignée lui sera versée;
-b. soit par versement à l'Administration cantonale des impôts ou à un office d'impôt de district qui la portera au crédit du
-contribuable.
-2
-
-L'obligation de consigner des parties peut également être remplie par la remise à l'autorité fiscale d'une garantie
-irrévocable établie par un établissement soumis à la loi fédérale du 8 novembre 1934 sur les banques et les caisses
-d'épargne B, ayant son siège ou l'une de ses agences dans le canton.
+a. par versement auprès d'un notaire vaudois qui détiendra la somme pour le compte du canton de Vaud sans frais;
+à première réquisition de l'autorité fiscale, la somme consignée lui sera versée;
+b. soit par versement à l'Administration cantonale des impôts ou à un office d'impôt de district qui la portera au
+crédit du contribuable.
 
 Impôts cantonaux sur le revenu et la fortune
 
 642.11.6
 
+2
+
+L'obligation de consigner des parties peut également être remplie par la remise à l'autorité fiscale d'une garantie
+irrévocable établie par un établissement soumis à la loi fédérale du 8 novembre 1934 sur les banques et les caisses
+d'épargne B, ayant son siège ou l'une de ses agences dans le canton.
 3
 
 Lorsque l'impôt définitif et exécutoire relatif à la transaction immobilière est inférieur à la consignation opérée, la
@@ -223,54 +216,26 @@ Art. 19
 
 Le Département des finances est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2005.
 
-Historique des modifications (RPerc)
+Tableau des modifications ( RPerc )
 
 642.11.6
 
 en vigueur
-Etat au 01.01.2007
-
-lien vers arborescence systématique
-actes liés
+Etat au 01.01.2008
 
 Règlement concernant la perception des contributions (RPerc)
-lien vers acte en vigueur
+
+642.11.6-01
 
 du 16.03.2005
 
 (RA/FAO 25.03.2005)
 
+ev le 01.01.2005
+
 (RA/FAO 25.03.2005)
 
-Entrée en vigueur le 01.01.2005
-
-lien vers version 0
-
-642.11.6-01
-lien vers version 1
-
-Art.
-10
-11
-
-Modification
-Abrogation
-
-lien vers version 2
-
-Alinéa(s)
-3-4
-5
-
-642.11.6-03
-lien vers version 3
-
-Art.
-2
-3
-4
-5
-10
+modif. en
 
 (RA/FAO 31.03.2006)
 
@@ -278,52 +243,24 @@ ev le 01.01.2006
 
 (RA/FAO 31.03.2006)
 
+bloc le 22.03.2006
+Art.
+10
+11
+
 Alinéa(s)
 
 642.11.6-02
 
-Art.
-10
-10
+En vigueur le
 
-modif. en bloc le 22.03.2006
+modif. en
 
-Alinéa(s)
-1-2
-1
-1
-1
-6
-
-modif. en bloc le 22.11.2006
-
+Etat
 Modification
-Introduction
-
-modif. en bloc le 28.11.2007
-
-Modification
-Modification
-Modification
-Modification
-Introduction
-
-lien vers article
-lien vers article
+Abrogation
 
 (RA/FAO 08.12.2006)
-
-lien vers article
-lien vers article
-
-(RA/FAO 07.12.2007)
-lien vers texte FAO
-
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
 
 historique article
 historique article
@@ -332,12 +269,57 @@ ev le 01.01.2007
 
 (RA/FAO 08.12.2006)
 
+bloc le 22.11.2006
+Art.
+10
+10
+
+Alinéa(s)
+3-4
+5
+
+642.11.6-03
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+Introduction
+
+(RA/FAO 07.12.2007)
+
 historique article
 historique article
 
 ev le 01.01.2008
 
 (RA/FAO 07.12.2007)
+
+bloc le 28.11.2007
+Art.
+2
+3
+4
+5
+10
+
+Alinéa(s)
+1-2
+1
+1
+1
+6
+
+En vigueur le
+
+Etat
+Modification
+Modification
+Modification
+Modification
+Introduction
 
 historique article
 historique article
@@ -349,59 +331,90 @@ historique article
 
 Tableau des commentaires (RPerc)
 
+en vigueur
+
 lien vers acte en vigueur
 
 Règlement concernant la perception des contributions (RPerc)
 du 16.03.2005
 Préambule
-Comm. A :
-Comm. B :
-Comm. C :
-Comm. D :
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
+Comm. B : Loi du 27.02.1963 concernant le droit de mutation sur les transferts immobiliers et l'impot sur
+les successions et donations ( RSV 648.11)
+Comm. C : Loi du 05.12.1956 sur les impôts communaux ( RSV 650.11)
+Comm. D : Publié au receuil annuel
+
+Art. 2
+
+lien vers article
+
+Comm. A : Règlement du 22.11.2006 relatif à la perception échelonnée des impôts des personnes
+physiques ( RSV 642.11.7)
+Comm. B : Règlement du 12.03.2003 relatif à la perception échelonnée des impôts des personnes
+morales ( RSV 642.11.8)
+Comm. C : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
+
+Art. 3
+
+lien vers article
+
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
+
+Art. 4
+
+lien vers article
+
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
+
+Art. 5
+
+lien vers article
+
+Comm. A : Loi du 27.02.1963 concernant le droit de mutation sur les transferts immobiliers et l'impot sur
+les successions et donations ( RSV 648.11)
 
 Art. 9
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
 
 Art. 10
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
 
 Art. 13
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
 
 Art. 14
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
+Comm. B : Loi fédérale du 08.11.1934 sur les banques et les caisses d’épargne (RS 952.0)
 
 Art. 15
 
 lien vers article
 
-Comm. A :
-Comm. B :
-Comm. C :
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
+Comm. B : Loi du 27.02.1963 concernant le droit de mutation sur les transferts immobiliers et l'impot sur
+les successions et donations ( RSV 648.11)
+Comm. C : Loi du 05.12.1956 sur les impôts communaux ( RSV 650.11)
 
 Art. 16
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
 
 Art. 17
 
 lien vers article
 
-Comm. A :
-
-en vigueur
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
