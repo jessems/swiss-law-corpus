@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/723"
 title: "Loi du 21 mars 2003 sur l'énergie nucléaire (LENu)"
 short: "LENu"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-723-20070501-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-723-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Loi sur l’énergie nucléaire
 732.1
 
 (LENu)
-du 21 mars 2003 (Etat le 1er mai 2007)
+du 21 mars 2003 (Etat le 1er janvier 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 90 de la Constitution1,
@@ -1834,18 +1834,28 @@ Autorités de surveillance
 2 Nul ne peut donner d’instructions techniques aux autorités de surveillance, qui sont
 
 formellement distinctes des autorités compétentes en matière d’autorisation.
-Art. 71
+Art. 7123
 
-Commission de la sécurité des installations nucléaires
+Commission de sécurité nucléaire
 
-1 Le Conseil fédéral nomme une commission de la sécurité des installations nuclé-
+1 Le Conseil fédéral institue la Commission de sécurité nucléaire (CSN), composée
 
-aires.
-2 Cette commission est un organe consultatif du Conseil fédéral et du département.
+de cinq à sept membres. Il fixe les exigences concernant leur indépendance.
+2 La CSN conseille l’IFSN, le département et le Conseil fédéral:
 
-Elle étudie en particulier les questions fondamentales de la sécurité nucléaire,
-observe l’exploitation des installations nucléaires et donne son avis sur les demandes
-d’autorisation d’installations nucléaires.
+a.
+
+elle examine les questions fondamentales relatives à la sécurité;
+
+b.
+
+elle collabore aux travaux législatifs dans le domaine de la sécurité
+nucléaire.
+
+3 La CSN peut rendre au Conseil fédéral et au département des avis sur les rapports
+
+d’expertise de l’IFSN. Elle rend aussi les avis demandés par le Conseil fédéral, le
+département ou l’office fédéral.
 Art. 72
 
 Tâches et compétences des autorités de surveillance
@@ -1859,14 +1869,14 @@ portionnalité qui permettent de maintenir la sécurité nucléaire et la sûret
 3 En cas de danger imminent, elles peuvent ordonner des mesures immédiates qui
 
 s’écartent de l’autorisation ou de la décision accordées.
-4 Au besoin, elles peuvent séquestrer des articles nucléaires et des déchets radioac-
+4 Au besoin, elles peuvent séquestrer des articles nucléaires et des déchets radio-
 
-tifs et éliminer les sources de risques aux frais du détenteur.
-5 Elles peuvent requérir l’appui des polices cantonales et communales et des organes
+actifs et éliminer les sources de risques aux frais du détenteur.
 
-d’enquête de l’administration des douanes. En présence d’indices d’infraction à la
-présente loi, elles peuvent requérir l’appui des organes de police fédéraux concernés.
-Le contrôle aux frontières incombe aux organes douaniers.
+23
+
+Nouvelle teneur selon l'art. 25 ch. 2 de la LF du 22 juin 2007 sur l’Inspection fédérale de
+la sécurité nucléaire, en vigueur depuis le 1er janv. 2008 (RS 732.2)
 
 25
 
@@ -1874,6 +1884,11 @@ Le contrôle aux frontières incombe aux organes douaniers.
 
 Energie
 
+5 Elles peuvent requérir l’appui des polices cantonales et communales et des organes
+
+d’enquête de l’administration des douanes. En présence d’indices d’infraction à la
+présente loi, elles peuvent requérir l’appui des organes de police fédéraux concernés.
+Le contrôle aux frontières incombe aux organes douaniers.
 6 Les autorités de surveillance tiennent une comptabilité des matières nucléaires et
 
 des déchets radioactifs présents dans les installations nucléaires suisses. La comptabilité inclut également les matières nucléaires et les déchets radioactifs qui se trouvent à l’étranger pour autant qu’ils soient en la possession d’un détenteur
@@ -1918,19 +1933,14 @@ traiter les autres données personnelles sensibles que si cela est indispensable
 cas d’espèce.
 3 Le stockage électronique des données est autorisé.
 
-Section 723 ...
-Art. 76
-
-23
-
 26
-
-Abrogée par le ch. 70 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 
 Loi sur l'énergie nucléaire
 
 732.1
+
+Section 724 ...
+Art. 76
 
 Chapitre 7
 Garantie du financement de la désaffectation et de l’évacuation
@@ -1979,6 +1989,18 @@ Prestations des fonds
 1 Si la créance d’un cotisant ne couvre pas les coûts, celui-ci s’acquitte de la somme
 
 manquante.
+
+24
+
+Abrogée par le ch. 70 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+
+27
+
+732.1
+
+Energie
+
 2 Si le cotisant prouve qu’il n’est pas en mesure de verser cette somme, le fonds de
 
 désaffectation ou le fonds d’évacuation des déchets couvre le solde des coûts en y
@@ -1989,13 +2011,6 @@ l’art. 78, al. 4.
 tion des déchets radioactifs que la Confédération doit assumer en vertu de l’art. 33,
 al. 1, let. b. Si les cotisations ne suffisent pas, l’ensemble des moyens disponibles du
 fonds y sont consacrés.
-
-27
-
-732.1
-
-Energie
-
 Art. 80
 
 Versements complémentaires
@@ -2046,26 +2061,22 @@ naux.
 
 les grandes options de la politique de placement de cet argent. Il peut réunir les
 fonds.
+
+28
+
+Loi sur l'énergie nucléaire
+
 Art. 82
+
+732.1
 
 Garantie du financement des autres opérations d’évacuation
 des déchets
 
 1 Pour financer l’évacuation des déchets qui leur incombe avant la mise hors service
 
-des installations nucléaires, les propriétaires de ces installations constituent des provisions en application de l’art. 669 du code des obligations24 et en s’appuyant sur les
+des installations nucléaires, les propriétaires de ces installations constituent des provisions en application de l’art. 669 du code des obligations25 et en s’appuyant sur les
 coûts calculés par le fonds d’évacuation des déchets.
-
-24
-
-28
-
-RS 220
-
-Loi sur l'énergie nucléaire
-
-732.1
-
 2 Ils doivent en outre:
 
 a.
@@ -2125,6 +2136,16 @@ cinq années précédentes; elle est répartie entre les installations nucléair
 des émoluments dus par leurs détenteurs.
 3 Le Conseil fédéral règle les modalités.
 
+25
+
+RS 220
+
+29
+
+732.1
+
+Energie
+
 Art. 84
 
 Emoluments perçus par les cantons
@@ -2139,11 +2160,6 @@ b.
 
 de la protection par la police des installations nucléaires et du transport de
 matières nucléaires et de déchets radioactifs;
-29
-
-732.1
-
-Energie
 
 c.
 
@@ -2164,7 +2180,7 @@ giques visées à l’art. 35, de la construction d’un dépôt en profondeur o
 construction d’une centrale nucléaire entraîne l’utilisation de droits d’eau cantonaux.
 3 En cas de litige, la commission d’estimation fixe le montant du dédommagement
 
-par la procédure réglée aux art. 57 à 75 et 77 à 86 LEx25.
+par la procédure réglée aux art. 57 à 75 et 77 à 86 LEx26.
 Art. 86
 
 Encouragement de la recherche et de la formation de spécialistes
@@ -2187,34 +2203,31 @@ actives dans le domaine de l’utilisation pacifique de l’énergie nucléaire,
 en faveur de la non-prolifération des armements nucléaires, de la sécurité, de la santé
 et de l’environnement et participer à des projets internationaux.
 
+26
+
+30
+
+RS 711
+
+Loi sur l'énergie nucléaire
+
 Chapitre 9
 
-Dispositions pénales26
+Dispositions pénales27
 
 Art. 88
 
 Infractions aux mesures de sécurité et de sûreté
+
+732.1
 
 1 Sera puni de l’emprisonnement ou de l’amende jusqu’à 500 000 francs quiconque,
 
 intentionnellement:
 a.
 
-25
-26
-
-30
-
 fabrique ou livre des composants défectueux qui sont destinés à une centrale
 nucléaire et qui sont déterminants pour la sécurité nucléaire ou la sûreté;
-RS 711
-A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
-selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
-de la LF du 13 déc. 2002 (RO 2006 3459).
-
-Loi sur l'énergie nucléaire
-
-732.1
 
 b.
 
@@ -2254,14 +2267,30 @@ dans une requête, donne des indications fausses ou incomplètes alors
 qu’elles sont essentielles pour l’octroi de l’autorisation, ou utilise une telle
 requête rédigée par un tiers;
 
-c.27 ne déclare pas ou déclare de manière inexacte des articles nucléaires ou des
+c.28 ne déclare pas ou déclare de manière inexacte des articles nucléaires ou des
 déchets radioactifs destinés à l’importation, à l’exportation ou au transit;
 d.
+
+27
+
+28
 
 personnellement ou par personne interposée, livre, transmet ou procure à
 titre d’intermédiaire des articles nucléaires ou des déchets radioactifs à un
 acquéreur final ou à un lieu de destination autre que celui qui est mentionné
 dans l’autorisation;
+
+A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
+selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+de la LF du 13 déc. 2002 (RO 2006 3459).
+Nouvelle teneur selon le ch. 13 de l’annexe à la loi du 18 mars 2005 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.0).
+
+31
+
+732.1
+
+Energie
 
 e.
 
@@ -2281,18 +2310,6 @@ assortie d’une amende de 5 millions de francs au plus.
 3 Si l’auteur de l’infraction agit par négligence, il sera puni de l’emprisonnement de
 
 six mois au plus ou d’une amende de 100 000 francs au plus.
-
-27
-
-Nouvelle teneur selon le ch. 13 de l'annexe à la loi du 18 mars 2005 sur les douanes, en
-vigueur depuis le 1er mai 2007 (RS 631.0).
-
-31
-
-732.1
-
-Energie
-
 Art. 90
 
 Violation des obligations imposées par l’autorisation
@@ -2337,6 +2354,9 @@ Violation du secret
 1 Sera puni de l’emprisonnement ou d’une amende de 500 000 francs au plus qui-
 
 conque, intentionnellement:
+
+32
+
 a.
 
 pour les révéler ou les rendre accessibles à des personnes non autorisées ou
@@ -2349,6 +2369,10 @@ b.
 
 révèle ou rend accessibles de tels faits ou de tels dispositifs à des personnes
 non autorisées.
+
+Loi sur l'énergie nucléaire
+
+732.1
 
 2 Si l’auteur de l’infraction agit par négligence, il sera puni de l’emprisonnement de
 
@@ -2364,14 +2388,7 @@ amende de 100 000 francs au plus.
 2 Si l’auteur de l’infraction agit par négligence, il sera puni de l’emprisonnement de
 
 six mois au plus ou de l’amende.
-
-32
-
-Loi sur l'énergie nucléaire
-
 Art. 93
-
-732.1
 
 Contraventions
 
@@ -2402,7 +2419,7 @@ Art. 94
 
 Infractions commises dans les entreprises
 
-L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif28
+L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif29
 s’applique aux infractions mentionnées dans la présente loi.
 Art. 95
 
@@ -2415,23 +2432,23 @@ et 91 est punissable même si son acte n’est pas réprimé là où il l’a co
 
 punissable commis à l’étranger si l’acte principal est punissable par le droit suisse,
 quelle que soit la législation de l’Etat où il a été commis.
-Art. 96
 
-Prescription des contraventions
-
-Les contraventions à la présente loi se prescrivent par cinq ans. L’action pénale est
-en tout cas prescrite lorsque le délai ordinaire est dépassé de moitié.
-
-28
+29
 
 RS 313.0
 
 33
 
 732.1
-Art. 9729
+Art. 96
 
 Energie
+
+Prescription des contraventions
+
+Les contraventions à la présente loi se prescrivent par cinq ans. L’action pénale est
+en tout cas prescrite lorsque le délai ordinaire est dépassé de moitié.
+Art. 9730
 
 Confiscation d’objets
 
@@ -2439,19 +2456,19 @@ Indépendamment du fait qu’une personne est punissable ou non, le juge prononc
 confiscation des objets concernés si aucune garantie ne peut être donnée quant à leur
 utilisation ultérieure conforme au droit. Les objets ainsi que le produit éventuel de
 leur vente sont dévolus à la Confédération, sous réserve de l’application de la loi
-fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées30.
-Art. 9831
+fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées31.
+Art. 9832
 
 Confiscation de valeurs ou créances compensatrices
 
 Les valeurs confisquées et les créances compensatrices sont dévolues à la Confédération, sous réserve de l’application de la loi fédérale du 19 mars 2004 sur le partage
-des valeurs patrimoniales confisquées32.
+des valeurs patrimoniales confisquées33.
 Art. 99
 
 Rapport avec le code pénal
 
 Au surplus, la confiscation au sens des art. 97 et 98 de la présente loi est régie par
-les art. 58 et 59 du code pénal33.
+les art. 58 et 59 du code pénal34.
 Art. 100
 
 Juridiction, obligation de dénoncer
@@ -2461,7 +2478,7 @@ Juridiction, obligation de dénoncer
 la juridiction pénale fédérale.
 2 Les contraventions visées à l’art. 93 sont poursuivies et jugées par l’office. La pro-
 
-cédure est régie par la loi du 22 mars 1974 sur le droit pénal administratif34.
+cédure est régie par la loi du 22 mars 1974 sur le droit pénal administratif35.
 3 Les autorités chargées d’accorder les autorisations, les autorités de surveillance, les
 
 organes de police des cantons et des communes ainsi que les organes des douanes
@@ -2469,14 +2486,14 @@ sont tenus de dénoncer au Ministère public de la Confédération les infractio
 présente loi qu’ils découvrent ou dont ils ont connaissance dans l’exercice de leurs
 fonctions.
 
-29
-
 30
-31
 
+31
 32
+
 33
 34
+35
 
 34
 
@@ -2654,11 +2671,11 @@ Référendum et entrée en vigueur
 populaires «MoratoirePlus» et «Sortir du nucléaire» sont retirées ou rejetées.
 3 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er février 200535
-Ch. II 6 de l’annexe: 1er janvier 200536
+Date de l’entrée en vigueur: 1er février 200536
+Ch. II 6 de l’annexe: 1er janvier 200537
 
-35
 36
+37
 
 O du 10 déc. 2004 (RO 2004 5391)
 ACF du 10 nov. 2004 (RO 2004 4755)
@@ -2677,24 +2694,24 @@ I
 Sont abrogés:
 1.
 
-la loi du 23 décembre 1959 sur l’énergie atomique37;
+la loi du 23 décembre 1959 sur l’énergie atomique38;
 
 2.
 
-l’arrêté fédéral du 6 octobre 1978 concernant la loi sur l’énergie atomique38.
+l’arrêté fédéral du 6 octobre 1978 concernant la loi sur l’énergie atomique39.
 
 II
 Les actes législatifs ci-après sont modifiés comme suit:
 
-1. Loi fédérale d’organisation judiciaire du 16 décembre 194339
+1. Loi fédérale d’organisation judiciaire du 16 décembre 194340
 Art. 99, al. 1, let. e
 ...
 Art. 100, al. 1, let. u
 ...
 
-37
 38
 39
+40
 
 38
 
@@ -2719,20 +2736,20 @@ Loi sur l'énergie nucléaire
 
 732.1
 
-2. Code pénal40
+2. Code pénal41
 Art. 226bis
 ...
 Art. 226ter
 ...
-Art. 340, ch. 1, al. 441
+Art. 340, ch. 1, al. 442
 ...
 
 3. Loi du 18 mars 1983 sur la responsabilité civile
-en matière nucléaire42
+en matière nucléaire43
 Art. 16, al. 1, let. c à e
 ...
 
-4. Loi du 22 mars 1991 sur la radioprotection43
+4. Loi du 22 mars 1991 sur la radioprotection44
 Art. 2, al. 2 et 3
 ...
 Art. 3, let. a
@@ -2743,10 +2760,10 @@ Art. 26, al. 3
 ...
 Art. 27, titre et al. 2 à 4
 ...
-40
 41
 42
 43
+44
 
 RS 311.0. Les modifications mentionnées ci-dessous sont insérées dans ledit code.
 A l’entrée en vigueur de la modification du CP du 13 déc. 2002, cette disposition
@@ -2773,11 +2790,11 @@ Art. 46, al. 1
 Art. 47, al. 2 et 3
 ...
 
-5. Loi du 2 septembre 1999 régissant la taxe sur la valeur ajoutée44
+5. Loi du 2 septembre 1999 régissant la taxe sur la valeur ajoutée45
 Art. 29bis
 ...
 
-6. Loi du 26 juin 1998 sur l’énergie45
+6. Loi du 26 juin 1998 sur l’énergie46
 Art. 5bis
 ...
 Art. 7, al. 7
@@ -2785,8 +2802,8 @@ Art. 7, al. 7
 Art. 28, al. 1, let. abis
 ...
 
-44
 45
+46
 
 40
 
