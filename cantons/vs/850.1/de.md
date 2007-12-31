@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.1"
 title: "Gesetz über die Eingliederung und die Sozialhilfe"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/96477/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/96480/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19026"
 format: "pdf"
 ---
@@ -15,6 +15,7 @@ format: "pdf"
 Gesetz
 über die Eingliederung und die Sozialhilfe
 vom 29. März 1996
+______________________________________________________________
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 45 und 48 der Bundesverfassung;
@@ -421,14 +422,14 @@ Die Bedingungen und Modalitäten zur Gewährung dieser Beiträge werden
 durch den Staatsrat festgelegt.
 
 C. Kostenaufteilung
-Art. 35
+Art. 352
 Kostenaufteilung
 1
-Die Gesamtausgaben für die anerkannten Betriebskosten und gewährte Hilfen an Institutionen und Vereine werden zu einem Drittel auf die Gemeinden
-und zu zwei Dritteln auf den Staat verteilt.
+Die Gesamtausgaben für die anerkannten Betriebskosten und die an Institutionen und Vereine gewährten Hilfen werden zu 37 Prozent auf die Gemeinden
+und zu 63 Prozent auf den Staat verteilt.
 2
-Der Beitrag der Gemeinden wird im Verhältnis zu ihrer Bevölkerungszahl
-festgelegt.
+Der Beitrag der Gemeinden wird gemäss den Bestimmungen des Gesetzes
+über die Harmonisierung der Finanzierung der Sozialsysteme sowie der Sy steme für die soziale und berufliche Eingliederung festgelegt .
 
 8. Kapitel: Schlussbestimmungen
 Art. 36
@@ -454,9 +455,14 @@ GS/VS 1996, 169
 1
 Änderung vom 8. April 2004: a.: Art. 18; n.W.:
 Art. 17, 19
-Abl. Nr. 19/2004
+GS/VS 2004, 69
+2
+Änderung vom 13. September 2007: n.W.: Art. 35
+(gültig bis 31.12.2010)
+Abl. Nr. 52/2007
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
 In Kraft
 1.1.1997
 1.1.2005
+1.1.2008
