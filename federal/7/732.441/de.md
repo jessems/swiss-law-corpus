@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1898_1898_1898"
 title: "Kernenergiehaftpflichtverordnung vom 5. Dezember 1983 (KHV)"
 short: "KHV"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1898_1898_1898/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1898_1898_1898-20040101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1898_1898_1898/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1898_1898_1898-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Kernenergiehaftpflichtverordnung
 732.441
 
 (KHV)
-vom 5. Dezember 1983 (Stand am 12. August 2003)
+vom 5. Dezember 1983 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 1 Absatz 3, 11 Absätze 2 und 3, 14 Absätze 2 und 3 sowie 35
@@ -65,6 +65,7 @@ Zuständige Behörde
 
 Zuständige Behörde nach Artikel 18 Absätze 1 und 2 sowie nach Artikel 21 des
 Gesetzes ist das Bundesamt für Energie4.
+
 AS 1983 1898
 1
 SR 732.44
@@ -73,9 +74,6 @@ Fassung gemäss Ziff. I der V vom 2. Dez. 1985 (AS 1985 1981).
 3
 Fassung gemäss Ziff. III der V vom 28. Okt. 1987, in Kraft seit 1. Jan. 1988
 (AS 1987 1484).
-4
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
-ganzen Erlass berücksichtigt.
 
 1
 
@@ -92,6 +90,7 @@ Versicherungssummen, Verfahrenskosten
 
 100 Millionen Franken für die Zinsen und Verfahrenskosten.
 2 Die Grundbeträge von 1 Milliarde beziehungsweise 50 Millionen Franken (Art. 11
+
 Abs. 1 und Art. 12 des Gesetzes) decken die Nuklearschäden mit Einschluss der
 Kosten für aussergerichtliche Expertisen, der Vertretungskosten der Geschädigten
 und der Rettungskosten nach Artikel 70 des Bundesgesetzes über den Versicherungsvertrag vom 2. April 19086.
@@ -130,6 +129,14 @@ Nuklearschäden, die durch ausserordentliche Naturvorgänge oder kriegerische Er
 abis7. Nuklearschäden zwischen 500 Millionen und 1 Milliarde Franken, die durch
 terroristische Gewaltakte verursacht werden, gegen die mit zumutbarem
 Aufwand ein Schutz nicht möglich ist;
+
+4
+5
+6
+7
+
+2
+
 b.
 
 Ansprüche, für welche die Klage nicht innert zehn Jahren nach dem schädigenden Ereignis oder nach dem Aufhören einer andauernden Einwirkung
@@ -140,15 +147,8 @@ c.
 Ansprüche, für welche die Klage nicht innert 20 Jahren nach dem Verlust,
 Diebstahl, Überbordwerfen oder nach der Besitzaufgabe von Kernmaterialien erhoben wird.
 
-2 Soweit ein Deckungsausschluss im Sinne von Absatz 1 besteht, ist das unmittelbare
-Forderungsrecht des Geschädigten (Art. 19 des Gesetzes) ausgeschlossen.
-
-5
-6
-7
-
-2
-
+Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
+ganzen Erlass berücksichtigt.
 Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2001 322).
 SR 221.229.1
 Eingefügt durch Ziff. I der V vom 29. Nov. 2002, in Kraft seit 1. Jan. 2003
@@ -157,6 +157,10 @@ Eingefügt durch Ziff. I der V vom 29. Nov. 2002, in Kraft seit 1. Jan. 2003
 732.441
 
 Kernenergiehaftpflichtverordnung
+
+2 Soweit ein Deckungsausschluss im Sinne von Absatz 1 besteht, ist das unmittelbare
+
+Forderungsrecht des Geschädigten (Art. 19 des Gesetzes) ausgeschlossen.
 
 3. Abschnitt: Deckung des Bundes
 Art. 5
@@ -188,7 +192,6 @@ für das Zwischenlager Würenlingen
 241 0008
 
 1bis Die Beträge der Haftpflichtigen für die Beförderung von Kernmaterialien im
-
 Transit betragen 100 Prozent der Prämie für die gesetzlichen Versicherungsleistungen der privaten Haftpflichtversicherung; allfällige Reduktionen, zum Beispiel aufgrund eines intern vereinbarten Selbstbehaltes, werden nicht berücksichtigt.9
 2 Das Bundesamt für Energie ermittelt die Versicherungsprämien für Nuklearschä-
 
@@ -212,15 +215,6 @@ Ansprüche gegen den Bund
 
 Versicherer mit der Behandlung beauftragen.
 
-4. Abschnitt: Nuklearschadenfonds
-Art. 8
-
-Errichtung und Verwaltung
-
-1 Der Bund errichtet einen rechtlich unselbständigen, eigenwirtschaftlichen Nuklear-
-
-schadenfonds (Fonds).
-
 8
 9
 10
@@ -237,7 +231,17 @@ Fassung gemäss Ziff. I der V vom 2. Dez. 1985 (AS 1985 1981).
 
 Energie
 
-2 Das Bundesamt für Energie verwaltet den Fonds. Es veröffentlicht die Jahresrechnung, die Bilanz und den Vermögensausweis.11
+4. Abschnitt: Nuklearschadenfonds
+Art. 8
+
+Errichtung und Verwaltung
+
+1 Der Bund errichtet einen rechtlich unselbständigen, eigenwirtschaftlichen Nuklear-
+
+schadenfonds (Fonds).
+2 Das Bundesamt für Energie verwaltet den Fonds. Es veröffentlicht die Jahresrech-
+
+nung, die Bilanz und den Vermögensausweis.11
 3 Das UVEK beauftragt eine unabhängige Revisionsgesellschaft mit der Prüfung der
 
 Jahresrechnung des Fonds. Deren Bericht wird den Beitragspflichtigen zugestellt.
@@ -272,9 +276,9 @@ c.
 
 die Zinsen nach Artikel 10 Absatz 2.
 
-3 Einnahmen und Ausgaben des Fonds sind nicht Bestandteil der Finanzrechnung
+3 Einnahmen und Ausgaben des Fonds sind nicht Bestandteil der Finanzrechnung des
 
-des Bundes.
+Bundes.
 Art. 10
 
 Verzinsung und Vorschüsse
@@ -283,18 +287,6 @@ Verzinsung und Vorschüsse
 2 Der Bund kann dem Fonds wenn nötig Vorschüsse gewähren; diese werden ver-
 
 zinst und zurückbezahlt.
-
-5. Abschnitt: Kosten für Massnahmen der Behörden
-(Art. 4 des Gesetzes)
-
-Art. 11
-
-Auferlegung von Kosten
-
-1 Die Kosten für Massnahmen der Behörden nach Artikel 4 des Gesetzes werden
-
-dem Kostenpflichtigen durch eine Verfügung auferlegt.
-2 Für Kosten, die Kantonen oder Gemeinden entstanden sind, richten sich Zuständigkeit und Verfahren nach kantonalem Recht. Gegen den letztinstanzlichen kantonalen Entscheid ist Verwaltungsgerichtsbeschwerde an das Bundesgericht möglich.
 
 11
 12
@@ -313,6 +305,19 @@ Kernenergiehaftpflichtverordnung
 
 732.441
 
+5. Abschnitt: Kosten für Massnahmen der Behörden
+(Art. 4 des Gesetzes)
+
+Art. 11
+
+Auferlegung von Kosten
+
+1 Die Kosten für Massnahmen der Behörden nach Artikel 4 des Gesetzes werden
+
+dem Kostenpflichtigen durch eine Verfügung auferlegt.
+2 Für Kosten, die Kantonen oder Gemeinden entstanden sind, richten sich Zustän-
+
+digkeit und Verfahren nach kantonalem Recht. …15
 3 Für Kosten, die dem Bund entstanden sind, erlässt die in der Sache zuständige
 
 Bundesbehörde eine Verfügung. Das Verfahren und die Rechtsmittel richten sich
@@ -333,16 +338,16 @@ Aufhebung bisherigen Rechts
 
 1.
 
-die Verordnung vom 13. Juni 196015 über den Fonds für Atomspätschäden;
+die Verordnung vom 13. Juni 196016 über den Fonds für Atomspätschäden;
 
 2.
 
-der Bundesratsbeschluss vom 19. Dezember 196016 über die an den Fonds
+der Bundesratsbeschluss vom 19. Dezember 196017 über die an den Fonds
 für Atomspätschäden zu leistenden Beiträge;
 
 3.
 
-die Verordnung vom 30. November 198117 über die Deckung der Haftpflicht
+die Verordnung vom 30. November 198118 über die Deckung der Haftpflicht
 aus dem Betrieb von Kernkraftwerken;
 
 2 Das Vermögen des aufgelösten Fonds für Atomspätschäden wird mit dem Inkraft-
@@ -358,7 +363,10 @@ Diese Verordnung tritt am 1. Januar 1984 in Kraft.
 15
 16
 17
+18
 
+Zweiter Satz aufgehoben durch Ziff. IV 21 der V vom 22. Aug. 2007 zur formellen
+Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 [AS 1960 563, 1969 77 Ziff. II Bst. F Ziff. 3]
 [AS 1960 1632]
 [AS 1981 2003]
