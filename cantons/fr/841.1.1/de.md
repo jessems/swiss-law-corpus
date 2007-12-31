@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "841.1.1"
 title: "Ausführungsgesetz zum Bundesgesetz über die Alters- und Hinterlassenenversicherung und zum Bundesgesetz über die Invalidenversicherung"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/18427/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/18434/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4313"
 format: "pdf"
 ---
@@ -16,9 +16,9 @@ vom 9. Februar 1994
 zum Bundesgesetz über die Alters- und
 Hinterlassenenversicherung und zum Bundesgesetz über
 die Invalidenversicherung
-
 Der Grosse Rat des Kantons Freiburg
-gestützt auf das Bundesgesetz vom 20. Dezember 1946 über die Altersund Hinterlassenenversicherung (AHVG);
+gestützt auf das Bundesgesetz vom 20. Dezember 1946 über die Alters- und
+Hinterlassenenversicherung (AHVG);
 gestützt auf die Verordnung vom 31. Oktober 1947 über die Alters- und
 Hinterlassenenversicherung (AHVV);
 gestützt auf das Bundesgesetz vom 19. Juni 1959 über die
@@ -32,12 +32,17 @@ beschliesst:
 1. KAPITEL
 Kantonale Sozialversicherungsanstalt
 Art. 1
+
 Name und rechtliche Stellung
+
 1 Die Kantonale Sozialversicherungsanstalt (die Anstalt) ist eine Institution
+
 des öffentlichen Rechts.
-2 Sie umfasst insbesondere die Kantonale AHV-Ausgleichskasse (die
-AHV-Kasse), die Kantonale Ausgleichskasse für Familienzulagen sowie
-die Kantonale Invalidenversicherungs-Stelle (die IV-Stelle).
+
+2 Sie umfasst insbesondere die Kantonale AHV-Ausgleichskasse (die AHV-
+
+Kasse), die Kantonale Ausgleichskasse für Familienzulagen sowie die
+Kantonale Invalidenversicherungs-Stelle (die IV-Stelle).
 3 Sie steht unter der Oberaufsicht des Staatsrats, der ihre Unabhängigkeit
 gewährleistet.
 
@@ -49,10 +54,10 @@ Alters- und Hinterlassenenversicherung und Invalidenversicherung – G
 
 Art. 2
 Zweck und Aufgaben
-1 Zweck der Anstalt ist, die Anstrengungen des Staates auf dem Gebiete
-der Sozialversicherungen und des sozialen Ausgleichs zu koordinieren und
-eine rationelle Verwaltung der Kassen und Institutionen zu gewährleisten,
-die der Staat aufgrund eidgenössischer und kantonaler Vorschriften
+1 Zweck der Anstalt ist, die Anstrengungen des Staates auf dem Gebiete der
+Sozialversicherungen und des sozialen Ausgleichs zu koordinieren und eine
+rationelle Verwaltung der Kassen und Institutionen zu gewährleisten, die
+der Staat aufgrund eidgenössischer und kantonaler Vorschriften
 einzurichten hat.
 2 Der Anstalt obliegt insbesondere die Verwaltung der in Artikel 1 Abs. 2
 genannten Einrichtungen.
@@ -60,20 +65,37 @@ genannten Einrichtungen.
 zugeteilt werden.
 Art. 3
 Direktion
-1 Der Direktor und der stellvertretende Direktor werden vom Staatsrat
+Der Direktor und der stellvertretende Direktor werden vom Staatsrat
 angestellt.
+1
+
 2 Der Direktor hat insbesondere folgende Befugnisse:
+
 a) Koordination der Sozialversicherungen auf Kantonsebene;
 b) Führung der gemeinsamen Verwaltungsdienste der Anstalt.
-3 Er kann auch die Leitung der AHV-Kasse oder der IV-Stelle
-übernehmen.
+3 Er kann auch die Leitung der AHV-Kasse oder der IV-Stelle übernehmen.
+
 Art. 4
+
 Dienstverhältnis
+
 1 Das Personal der Anstalt ist den gesetzlichen Bestimmungen über das
+
 Staatspersonal unterstellt.
-2
-Im Voranschlag wird das Personal der Anstalt nicht zum
+Im Voranschlag wird das
 Staatspersonalbestand gerechnet.
+2
+
+Personal
+
+der
+
+Anstalt
+
+nicht
+
+zum
+
 Art. 5
 
 Verwaltungskommission
@@ -87,27 +109,25 @@ zuständigen Direktion 1), der von Amtes wegen der Kommission angehört.
 4 Der Anstaltsdirektor und die Leiter der AHV-Kasse oder der IV-Stelle
 nehmen mit beratender Stimme an den Kommissionssitzungen teil, wenn
 die Einrichtung, für die sie zuständig sind, betroffen ist.
-
+5 Die Organisation der Kommission wird im Ausführungsreglement näher
+umschrieben.
 2
 
 Alters- und Hinterlassenenversicherung und Invalidenversicherung – G
 
 841.1.1
 
-5 Die Organisation der Kommission wird im Ausführungsreglement näher
-
-umschrieben.
 1) Heute: Vorsteher der Direktion für Gesundheit und Soziales.
 
 Art. 6
 2. Aufgaben und Kompetenzen
 1 Die Verwaltungskommission regelt, unter Vorbehalt der Genehmigung
-durch den Staatsrat, die Kompetenzen der übrigen Anstaltsorgane. In
-bezug auf die IV-Stelle bleibt die Genehmigung durch das Bundesamt für
+durch den Staatsrat, die Kompetenzen der übrigen Anstaltsorgane. In bezug
+auf die IV-Stelle bleibt die Genehmigung durch das Bundesamt für
 Sozialversicherung vorbehalten.
 2 Sie genehmigt den Voranschlag und die Rechnungen sowie den
-Geschäftsbericht der Einrichtungen, die der Anstalt angeschlossen sind.
-Die IV-Stelle legt ihr lediglich den Geschäftsbericht zur Genehmigung vor.
+Geschäftsbericht der Einrichtungen, die der Anstalt angeschlossen sind. Die
+IV-Stelle legt ihr lediglich den Geschäftsbericht zur Genehmigung vor.
 3 Sie unterbreitet dem Staatsrat und dem Grossen Rat den Tätigkeitsbericht
 der Anstalt zur Genehmigung.
 4
@@ -138,26 +158,39 @@ Rechtspersönlichkeit.
 2 Sie steht unter der Oberaufsicht des Staatsrats, der ihre Organisation im
 Ausführungsreglement regelt.
 3 Sie hat ihren Sitz in Givisiez.
+
 Art. 8
+
 Aufgaben
+
 1 Hauptaufgabe der AHV-Kasse ist der Vollzug des Bundesgesetzes vom
+
 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung
 (AHVG).
 2 In Übereinstimmung mit Artikel 63 Abs. 3 und 4 AHVG werden ihr
 aufgrund verschiedener eidgenössischer und kantonaler Bestimmungen
 weitere Aufgaben übertragen, insbesondere auf den Gebieten:
+a) der Erwerbsausfallentschädigungen;
+b) des Familienschutzes, hier insbesondere:
 3
 
 Alters- und Hinterlassenenversicherung und Invalidenversicherung – G
 
 841.1.1
 
-a) der Erwerbsausfallentschädigungen;
-b) des Familienschutzes, hier insbesondere:
-– die Ausrichtung der eidgenössischen Familienzulagen in der
+–
+
+die Ausrichtung der eidgenössischen Familienzulagen in der
 Landwirtschaft;
-– die Ausrichtung der kantonalen Familienzulagen;
-– die Ausrichtung der kantonalen Mutterschaftsbeiträge;
+
+–
+
+die Ausrichtung der kantonalen Familienzulagen;
+
+–
+
+die Ausrichtung der kantonalen Mutterschaftsbeiträge;
+
 c) der eidgenössischen Invalidenversicherung;
 d) der Ergänzungsleistungen zur AHV und IV;
 e) der
@@ -178,12 +211,12 @@ Art. 9
 
 Organisation
 1. Administrative Angliederung
+
 Die AHV-Kasse ist der Anstalt administrativ zugewiesen.
 Art. 10
 2. Leitung der Kasse
 Die AHV-Kasse wird vom Kassenleiter geführt. Dieser wird vom Staatsrat
 angestellt.
-
 Art. 11
 3. Befugnisse des Kassenleiters
 1 Der Kassenleiter ist für die Geschäftsführung der AHV-Kasse
@@ -201,18 +234,17 @@ und
 unterbreitet
 ihn
 der
-
+Verwaltungskommission der Anstalt, dem Staatsrat, dem Grossen Rat
+sowie dem Bundesamt für Sozialversicherung.
+5 Er hat alle Befugnisse, die keinem anderen eidgenössischen oder
+kantonalen Organ vorbehalten sind. Diese Befugnisse werden im
+Ausführungsreglement näher umschrieben.
 4
 
 Alters- und Hinterlassenenversicherung und Invalidenversicherung – G
 
 841.1.1
 
-Verwaltungskommission der Anstalt, dem Staatsrat, dem Grossen Rat
-sowie dem Bundesamt für Sozialversicherung.
-5 Er hat alle Befugnisse, die keinem anderen eidgenössischen oder
-kantonalen Organ vorbehalten sind. Diese Befugnisse werden im
-Ausführungsreglement näher umschrieben.
 Art. 12
 4. Gemeindeagenturen
 1 Die AHV-Kasse unterhält grundsätzlich in jeder Gemeinde eine Agentur.
@@ -227,14 +259,17 @@ Dieses bestimmt auch die Straf- und Disziplinarmassnahmen im Falle
 ungenügender Führung der Agentur oder schwerer und wiederholter
 Missachtung der gesetzlichen Vorschriften.
 Art. 13
+
 5. Besondere Zweigstelle
+
 1 Für das Personal der Staatsverwaltung und der kantonalen Anstalten, der
+
 Freiburger Kantonalbank, der Freiburgischen Elektrizitätswerke und der
 Freiburgischen Verkehrsbetriebe (TPF) wird eine besondere Zweigstelle
 errichtet, die von der AHV-Kasse geleitet wird.
 2 Das Personal anderer Anstalten und Unternehmen, die mit dem Staat in
-Verbindung stehen, kann durch Entscheid des Staatsrates dieser
-besonderen Zweigstelle angeschlossen werden.
+Verbindung stehen, kann durch Entscheid des Staatsrates dieser besonderen
+Zweigstelle angeschlossen werden.
 Art. 14
 Verwaltungskosten
 Die Verwaltungskosten der AHV-Kasse und ihrer Agenturen werden
@@ -245,13 +280,6 @@ Verwaltungskommission der Anstalt festgesetzt wird;
 b) durch die eidgenössischen Zuschüsse;
 c) durch Entschädigungen der AHV-Kasse für die Ausübung weiterer
 Aufgaben, die ihr übertragen worden sind.
-
-5
-
-Alters- und Hinterlassenenversicherung und Invalidenversicherung – G
-
-841.1.1
-
 Art. 15
 Erlass von Beiträgen
 1 Der Gemeinderat der Wohnsitzgemeinde des Gesuchstellers nimmt
@@ -259,24 +287,40 @@ Stellung zu Gesuchen um Erlass von Beiträgen nach Artikel 11 Abs. 2
 AHVG.
 2 Die Mindestbeiträge bezahlt die Wohnsitzgemeinde des Versicherten, zu
 dessen Gunsten der Beitragserlass verfügt wurde.
+
+5
+
+Alters- und Hinterlassenenversicherung und Invalidenversicherung – G
+
+841.1.1
+
 Art. 16
 Kassenrevision
-1 Die Rechnungsführung und die Geschäftsführung der AHV-Kasse
-werden durch eine externe Revisionsstelle geprüft, die vom Staatsrat
-beauftragt und vom Bundesamt für Sozialversicherung anerkannt ist.
+1 Die Rechnungsführung und die Geschäftsführung der AHV-Kasse werden
+durch eine externe Revisionsstelle geprüft, die vom Staatsrat beauftragt und
+vom Bundesamt für Sozialversicherung anerkannt ist.
 2 Die Aufgaben und die Verantwortlichkeit der Revisionsstelle werden
 durch die einschlägigen eidgenössischen Bestimmungen und Weisungen
 geregelt.
 3. KAPITEL
 Kantonale Invalidenversicherungs-Stelle
 Art. 17
+
 Errichtung, Name, rechtliche Stellung und Sitz
-1 Gemäss Artikel 54 IVG wird eine Kantonale InvalidenversicherungsStelle (die IV-Stelle) errichtet. Sie ist eine selbstständige Anstalt des
+
+1 Gemäss
+
+Artikel 54 IVG wird eine Kantonale InvalidenversicherungsStelle (die IV-Stelle) errichtet. Sie ist eine selbstständige Anstalt des
 öffentlichen Rechts mit eigener Rechtspersönlichkeit.
+
 2 Sie hat ihren Sitz in Givisiez.
+
 Art. 18
+
 Aufgaben
+
 1 Die IV-Stelle erfüllt alle Aufgaben, die ihr vom Bund übertragen werden,
+
 insbesondere die in Artikel 57 IVG genannten Aufgaben.
 2 Der Grosse Rat und der Staatsrat können der IV-Stelle mit Genehmigung
 des Bundes durch Gesetz, Dekret oder Beschluss Aufgaben auf dem Gebiet
@@ -285,29 +329,35 @@ Art. 19
 
 Organisation
 1. Administrative Angliederung
+
 1 Die IV-Stelle ist der Anstalt administrativ zugewiesen.
-2 Die Anstalt ist die übergeordnete kantonale Behörde und gewährleistet
-die allgemeine Aufsicht über die Tätigkeit der IV-Stelle. Ausgenommen
-sind die Bereiche, die dem Bund aufgrund der eidgenössischen
-Gesetzgebung ausdrücklich vorbehalten sind.
-6
+2 Die Anstalt ist die übergeordnete kantonale Behörde und gewährleistet die
 
-Alters- und Hinterlassenenversicherung und Invalidenversicherung – G
-
-841.1.1
-
+allgemeine Aufsicht über die Tätigkeit der IV-Stelle. Ausgenommen sind
+die Bereiche, die dem Bund aufgrund der eidgenössischen Gesetzgebung
+ausdrücklich vorbehalten sind.
 Art. 20
+
 2. Leitung der IV-Stelle
+
 Der Leiter der IV-Stelle wird vom Staatsrat angestellt.
 Art. 21
 3. Befugnisse des Leiters der IV-Stelle
 1 Der Leiter ist für die korrekte Ausführung der Aufgaben verantwortlich,
 die der IV-Stelle durch die eidgenössische und kantonale Gesetzgebung
 zugeteilt sind. Er wacht in erster Linie darüber, dass die Entscheide innert
+
+6
+
+Alters- und Hinterlassenenversicherung und Invalidenversicherung – G
+
+841.1.1
+
 nützlicher Frist getroffen werden, und sorgt für die angemessene
 Information, insbesondere der Versicherten.
 2 Er verpflichtet die IV-Stelle und vertritt sie nach aussen.
 3 Er erstellt den Voranschlag und die Jahresrechnungen der IV-Stelle und
+
 unterbreitet sie dem Bund zur Genehmigung. Er übermittelt der
 Verwaltungskommission und der Anstaltsdirektion eine Kopie dieser
 Unterlagen.
@@ -326,8 +376,8 @@ Interne Organisation
 1 Die interne Organisation der IV-Stelle wird im Ausführungsreglement
 festgelegt.
 2 In den Fällen, wo für die Genehmigung oder Ablehnung von IVLeistungen die Ermessensfrage eine wesentliche Rolle spielt, sieht das
-Reglement eine interne Entscheidungsinstanz von mindestens drei
-Personen vor.
+Reglement eine interne Entscheidungsinstanz von mindestens drei Personen
+vor.
 Art. 23
 Wohlerworbene Rechte des Personals
 Die Mitarbeiter des IV-Sekretariats und der IV-Regionalstelle des Kantons
@@ -342,27 +392,30 @@ b) durch den Kanton
 1 Gemäss den einschlägigen Gesetzesbestimmungen deckt der Bund
 sämtliche Betriebskosten, die aus einer rationellen Ausführung der
 eidgenössischen Aufgaben entstehen.
+2 Die Aufgaben auf dem Gebiet der kantonalen Invalidenhilfe, die der IVStelle vom Kanton übertragen werden, werden vom Kanton finanziert.
+
+Art. 25
+Aufsicht des Bundes
+1 Bei der Durchführung der Aufgaben, die ihr aufgrund der eidgenössischen
+Vorschriften obliegen, untersteht die IV-Stelle der Aufsicht des Bundes. Sie
+unterbreitet ihm die in der Bundesgesetzgebung detailliert aufgeführten
+Dokumente zur Genehmigung.
+
 7
 
 Alters- und Hinterlassenenversicherung und Invalidenversicherung – G
 
 841.1.1
 
-2 Die Aufgaben auf dem Gebiet der kantonalen Invalidenhilfe, die der IV-
-
-Stelle vom Kanton übertragen werden, werden vom Kanton finanziert.
-Art. 25
-Aufsicht des Bundes
-1 Bei der Durchführung der Aufgaben, die ihr aufgrund der
-eidgenössischen Vorschriften obliegen, untersteht die IV-Stelle der
-Aufsicht des Bundes. Sie unterbreitet ihm die in der Bundesgesetzgebung
-detailliert aufgeführten Dokumente zur Genehmigung.
 2 Sämtliche Erlasse des Kantons, die die IV-Stelle betreffen, werden dem
+
 Bund zur Genehmigung unterbreitet.
-3 Die Geschäftsführung der IV-Stelle wird in regelmässigen Abständen
-vom Bund überprüft.
+3 Die Geschäftsführung der IV-Stelle wird in regelmässigen Abständen vom
+Bund überprüft.
 Art. 26
+
 Aufsicht des Kantons
+
 Der Anstalt und ihren Organen obliegt die Oberaufsicht über die
 Verwaltungsangelegenheiten, die weder der Aufsicht des Bundes
 unterstehen noch in die Zuständigkeit des Richters gehören.
@@ -382,11 +435,23 @@ Beschwerde zulässig.
 4. KAPITEL
 Gemeinsame Bestimmungen
 Art. 28
+
 Finanzierung der Kantonsbeiträge an die AHV und IV
-1 Die Beiträge,
-die der Kanton aufgrund der eidgenössischen
+
+Die Beiträge, die der Kanton aufgrund der eidgenössischen
 Bestimmungen über die AHV und IV dem Bund zu entrichten hat, werden
 zur Hälfte von der Gesamtheit der Gemeinden getragen.
+2 Die Aufteilung unter die Gemeinden erfolgt zur einen Hälfte im
+Verhältnis zu ihrer zivilrechtlichen Bevölkerung aufgrund der letzten vom
+Staatsrat beschlossenen Zahlen, zur anderen Hälfte im umgekehrten
+Verhältnis zu ihrer Klassifikation, wobei sich der Koeffizient aus der
+zivilrechtlichen Bevölkerung ergibt.
+1
+
+Art. 29
+Rechtsmittel
+1 Gegen die Entscheide der AHV-Kasse und der IV-Stelle kann beim
+Kantonsgericht des Kantons Freiburg Beschwerde erhoben werden.
 
 8
 
@@ -394,20 +459,10 @@ Alters- und Hinterlassenenversicherung und Invalidenversicherung – G
 
 841.1.1
 
+Das Gesetz über die Verwaltungsrechtspflege (VRG) ist anwendbar,
+soweit das Bundesrecht nichts Gegenteiliges bestimmt.
 2
 
-Die Aufteilung unter die Gemeinden erfolgt zur einen Hälfte im
-Verhältnis zu ihrer zivilrechtlichen Bevölkerung aufgrund der letzten vom
-Staatsrat beschlossenen Zahlen, zur anderen Hälfte im umgekehrten
-Verhältnis zu ihrer Klassifikation, wobei sich der Koeffizient aus der
-zivilrechtlichen Bevölkerung ergibt.
-
-Art. 29
-Rechtsmittel
-1 Gegen die Entscheide der AHV-Kasse und der IV-Stelle kann beim
-Verwaltungsgericht des Kantons Freiburg Beschwerde erhoben werden.
-2 Das Gesetz über die Verwaltungsrechtspflege (VRG) ist anwendbar,
-soweit das Bundesrecht nichts Gegenteiliges bestimmt.
 Art. 30
 Strafbestimmungen
 1 Die Verfolgung und Beurteilung strafbarer Handlungen, die in den
@@ -418,14 +473,17 @@ diesen Instanzen an.
 3 Die Straf- und Gerichtsbehörden teilen ihre Entscheide der betroffenen
 Einrichtung mit.
 4 ...
+
 Art. 31
 Auskunftspflicht
-1
 Die kantonalen und kommunalen Verwaltungsbehörden, die
 Gerichtsbehörden und die kantonalen Anstalten des öffentlichen Rechts
 erteilen der AHV-Kasse und der IV-Stelle alle zur Durchführung der ihnen
 übertragenen Aufgaben erforderlichen Auskünfte.
+1
+
 2 Die Auskünfte werden kostenlos erteilt.
+
 5. KAPITEL
 Schlussbestimmungen
 Art. 32
@@ -435,12 +493,6 @@ aufgehoben:
 a) das Einführungsgesetz vom 2. Dezember 1947 zum Bundesgesetz vom
 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung
 (SGF 841.1.1);
-9
-
-Alters- und Hinterlassenenversicherung und Invalidenversicherung – G
-
-841.1.1
-
 b) das Gesetz vom 5. Dezember 1947 über die Schaffung eines
 Kantonalen Sozialversicherungsamtes (SGF 840.1.1);
 c) das Ausführungsgesetz vom 21. November 1961 zum Bundesgesetz
@@ -448,6 +500,13 @@ vom 19. Juni 1959 über die Invalidenversicherung (SGF 841.2.1) und
 die Organisations- und Verfahrensvorschriften der kantonalen
 Invalidenversicherungs-Kommission vom 27. März 1962 (SGF
 841.2.12).
+
+9
+
+Alters- und Hinterlassenenversicherung und Invalidenversicherung – G
+
+841.1.1
+
 Art. 33
 Inkrafttreten
 Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er
