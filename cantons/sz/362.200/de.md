@@ -3,115 +3,170 @@ jurisdiction: "SZ"
 number: "362.200"
 title: "Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "1987-01-01"
-source: "https://www.lexfind.ch/tolv/81552/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/81554/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16547"
 format: "pdf-layout"
 ---
 
 # Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung[^1]
 
-(Vom 17. September 1965)[^2]
+(Vom 28. März 2007)[^2]
 
 Der Kantonsrat des Kantons Schwyz,
 
-gestützt auf das Bundesgesetz vom 19. März 1965 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung,
+gestützt auf das Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) vom 6. Oktober 2006,[^3]
 
 beschliesst:
 
-###### § 1[^3]
+# I. Allgemeine Bestimmungen
 
-Anspruch auf Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung haben Personen, welche die Voraussetzungen dieses Gesetzes sowie des Bundesgesetzes erfüllen und im Kanton Schwyz Wohnsitz haben.
+###### § 1 1. Zweck und Inhalt
 
-###### § 2[^4]
+<sup>1</sup> Dieses Gesetz gewährt anspruchsberechtigten Personen zur Deckung ihres Existenzbedarfs Ergänzungsleistungen im Rahmen des Bundesgesetzes.
 
-<sup>1</sup> Anspruchsberechtigt sind Personen, deren vom Bundesgesetz anerkannte Ausgaben die anrechenbaren Einnahmen übersteigen (Art. 2 Abs. 1 des Bundesgesetzes).
+<sup>2</sup> Es regelt:
 
-<sup>2</sup> Als anerkannte Ausgaben, insbesondere beim Betrag für den allgemeinen Lebensbedarf und beim Betrag für den Mietzins, gelten jeweils die Höchstansätze des Bundesgesetzes.
+- a) die Ausführungsbestimmungen zum Bundesgesetz;
+- b) die Finanzierung der Aufwendungen;
+- c) die Zuständigkeiten und das Verfahren.
 
-<sup>3</sup> Der Freibetrag für selbstbewohnte Liegenschaften beträgt Fr. 75 000.- (Art. 3c Abs. 1 Bst. c und Art. 5 Abs. 3 Bst. c des Bundesgesetzes).
+###### § 2 2. Mitwirkung und Geheimhaltung
 
-###### § 2a[^5]
+<sup>1</sup> Wer nach diesem Gesetz um Ergänzungsleistungen ersucht, hat über seine Verhältnisse wahrheitsgetreu Auskunft zu geben, Einsicht in seine Unterlagen zu gewähren und Änderungen der massgebenden Verhältnisse umgehend zu melden.
 
-<sup>1</sup> Bei Altersrentnern in Heimen und Spitälern werden zwei Fünfzehntel des den Freibetrag übersteigenden Reinvermögens als Einnahmen angerechnet (Art. 5 Abs. 3 Bst. b des Bundesgesetzes).
+<sup>2</sup> Die Arbeitgeber, die Verwaltungs- und Rechtspflegeorgane, insbesondere die zuständigen Steuerbehörden sind verpflichtet, den zuständigen Organen kostenlos die für den Vollzug dieses Gesetzes erforderlichen Auskünfte zu erteilen und die erforderlichen Unterlagen einzureichen.
 
-<sup>2</sup> Als anerkannte Aufenthaltskosten in einem Altersheim werden höchstens 210% des Betrages für den allgemeinen Lebensbedarf für Alleinstehende berücksichtigt.
+<sup>3</sup> Die im Rahmen dieses Gesetzes tätigen Personen sind zur Verschwiegenheit verpflichtet. Soweit Steuerdaten verarbeitet werden, unterliegen sie dem Steuergeheimnis.
 
-<sup>3</sup> Bei Bewohnern von Invalidenwohnheimen werden Pensionspreise berücksichtigt, die das Bundesamt für Sozialversicherung festlegt, höchstens jedoch die effektiven Kosten.
+# II. Ergänzungsleistungen
 
-<sup>4</sup> Als Betrag für persönliche Auslagen von Personen, die in einem Altersheim oder Invalidenwohnheim leben, werden 27% des auf den Tag umgerechneten Betrages für den allgemeinen Lebensbedarf für Alleinstehende berücksichtigt.
+###### § 3 1. Anspruchsberechtigte Personen
 
-<sup>5</sup> Als Betrag für persönliche Auslagen von Personen, die in einem Pflegeheim oder Spital leben, werden 16% des auf den Tag umgerechneten Betrages für den allgemeinen Lebensbedarf für Alleinstehende berücksichtigt.
+Die Anspruchsberechtigung und -voraussetzungen richten sich nach Bundesrecht, soweit dieses Gesetz nichts anderes bestimmt.
 
-###### § 3
+###### § 4 2. Aufenthalts- und Pflegekosten – a) in Einrichtungen für Menschen mit Behinderungen
 
-<sup>1</sup> Die nach Abzug der Bundesbeiträge verbleibenden jährlichen Aufwendungen werden je zur Hälfte vom Kanton und den Gemeinden finanziert.
+<sup>1</sup> Als anrechenbare Tagestaxe werden in Einrichtungen für Menschen mit Behinderungen (Invalidenwohnheime) oder in einer ähnlichen Institution höchstens 210 % des auf den Tag umgerechneten Betrages für den allgemeinen Lebensbedarf für Alleinstehende berücksichtigt.
 
-<sup>2</sup> Die Beiträge der Gemeinden werden nach der Einwohnerzahl berechnet.
+<sup>2</sup> Als Invalidenwohnheime gelten Einrichtungen, die in der Heimliste der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) aufgeführt sind oder mit denen eine Finanzierungsvereinbarung besteht.
 
-###### § 4[^6]
+<sup>3</sup> Der Regierungsrat bestimmt die Ausnahmen von Abs. 1 und 2.
 
-<sup>1</sup> Mit der Durchführung des Gesetzes wird die kantonale Ausgleichskasse betraut. Sie informiert die möglichen Anspruchsberechtigten in angemessener Weise.
+###### § 5 b) in Alters- und Pflegeheimen oder in heimähnlichen Institutionen
 
-<sup>2</sup> Der Kanton trägt die daraus entstehenden Verwaltungskosten.
+<sup>1</sup> Als anrechenbare Tagestaxen werden bei nicht pflegebedürftigen Personen höchstens 210 % und bei pflegebedürftigen Personen höchstens 600 % des auf den Tag umgerechneten Betrages für den allgemeinen Lebensbedarf für Alleinstehende berücksichtigt.
 
-###### § 5
+<sup>2</sup> Als pflegebedürftig gilt, wer Leistungen nach dem Bundesgesetz über die Krankenversicherung für Pflegemassnahmen in einem Heim oder Spital erhält.
 
-<sup>1</sup> Gesuche um Ergänzungsleistungen sind der Zweigstelle am Wohnsitz des Gesuchstellers einzureichen, von dieser zu begutachten und an die Ausgleichskasse zum Entscheid weiterzuleiten.
+<sup>3</sup> Der Regierungsrat bestimmt die anrechenbaren Tagestaxen bei einem Aufenthalt in einer heimähnlichen Institution.
 
-<sup>2</sup> Die Gemeinden tragen die Verwaltungskosten der Zweigstellen.
+###### § 6 3. Persönliche Auslagen
 
-###### § 6
+<sup>1</sup> Als Betrag für persönliche Auslagen von Personen, die in einem Heim oder einem Spital leben, werden 27 % des Betrages für den allgemeinen Lebensbedarf für Alleinstehende berücksichtigt.
 
-<sup>1</sup> Die Verwaltungs- und Rechtspflegebehörden des Kantons und der Gemeinden, die Arbeitgeber und alle Stellen, die den Anspruchsberechtigten betreuen, sind verpflichtet, der kantonalen Ausgleichskasse und den Zweigstellen kostenlos die zur Durchführung dieses Gesetzes erforderlichen Auskünfte zu erteilen und die erforderlichen Unterlagen einzureichen.
+<sup>2</sup> Der Regierungsrat bestimmt die Höhe des Betrages für persönliche Auslagen für Personen, welche in einer heimähnlichen Institution leben.
 
-<sup>2</sup> Die mit der Durchführung dieses Gesetzes betrauten Organe haben über ihre Wahrnehmungen Dritten gegenüber Verschwiegenheit zu bewahren.
+###### § 7 4. Vermögensverzehr
 
-###### § 7[^7]
+<sup>1</sup> Bei Altersrentnern, die in einem Heim oder Spital leben, werden zwei Fünfzehntel des den Freibetrag übersteigenden Reinvermögens als Einnahmen angerechnet (Art. 11 Abs. 2 ELG).
 
-<sup>1</sup> Gegen Verfügungen der Ausgleichskasse können die Betroffenen innert 30 Tagen seit Zustellung beim Verwaltungsgericht Beschwerde erheben.
+<sup>2</sup> Bei allen übrigen Heimbewohnern wird ein Fünfzehntel des den Freibetrag übersteigenden Reinvermögens als Einnahmen angerechnet.
 
-<sup>2</sup> Das gleiche Recht steht den Blutsverwandten in auf- und absteigender Linie und den Geschwistern des Leistungsansprechers zu.
+###### § 8 5. Krankheits- und Behinderungskosten
 
-###### § 8
+<sup>1</sup> Den Bezügerinnen und Bezügern einer jährlichen Ergänzungsleistung werden ausgewiesene, im laufenden Jahr entstandene Krankheits- und Behinderungskosten im Rahmen des Bundesgesetzes vergütet.
 
-Die Strafbestimmungen des Bundesgesetzes gelten auch für Verstösse gegen dieses Gesetz.
+<sup>2</sup> Die Vergütung von Krankheits- und Behinderungskosten umfasst Ausgaben, die im Rahmen einer wirtschaftlichen und zweckmässigen Leistungserbringung entstanden sind und nicht von Versicherungen oder Dritten gedeckt werden.
 
-###### § 9[^8]
+<sup>3</sup> Die Höchstbeträge der Vergütungen richten sich nach dem Bundesgesetz (Art. 14 ELG).
 
-Der Kantonsrat ist im Sinne von § 31 Abs. 1 der Kantonsverfassung ermächtigt, die Bestimmungen dieses Gesetzes allfälligen Revisionen des Bundesgesetzes anzupassen.
+###### § 9 6. Besondere Bestimmungen
 
-###### § 10[^9]
+<sup>1</sup> Pflichtleistungen, die im Rahmen von obligatorischen Sozialversicherungen erbracht wurden, gelten als wirtschaftlich und zweckmässig.
 
-<sup>1</sup> Der Regierungsrat erlässt im Rahmen des Bundesgesetzes die erforderlichen Vollzugsbestimmungen, insbesondere über
+<sup>2</sup> Die Kosten für Zahnbehandlungen werden übernommen, wenn sie einer notwendigen, zweckmässigen und wirtschaftlichen Behandlung entsprechen. Zahnbehandlungskosten von mehr als Fr. 8 000.-- pro berechtigte Person und zusammenhängende Behandlungen gelten nicht als zweckmässig und wirtschaftlich. Höhere Kosten können ausnahmsweise und wenn dies die Umstände erfordern, übernommen werden.
 
-- a) die Ermittlung des Einkommens und der Einkommensgrenzen bei getrennt lebenden Familiengliedern,
-- b) das anrechenbare und zeitlich massgebende Einkommen und Vermögen,
-- c) die Auszahlung, die Aufrundung und die minimale Höhe der Ergänzungsleistungen,
-- d) den Beginn und das Ende des Anspruchs,
-- e) die Nachzahlung, Verjährung und Rückerstattung von Ergänzungsleistungen.
+<sup>3</sup> Der Regierungsrat erlässt Bestimmungen über die Vergütung von Krankheits- und Behinderungskosten, soweit dies nicht im Bundesgesetz oder in diesem Gesetz geregelt ist.
 
-<sup>2</sup> Zur Milderung von Härtefällen kann er der Stiftung «Pro Juventute» sowie den Vereinen «Pro Senectute» und «Pro Infirmis» Beiträge gewähren und Vereinbarungen über die Gewährung von Zuwendungen abschliessen.
+# III. Finanzierung
 
-###### § 11
+###### § 10 1. Finanzierung
 
-Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz vom 25. April 1963 über eine Alters-, Hinterlassenen- und Invalidenbeihilfe[^10] aufgehoben.
+<sup>1</sup> Die Ergänzungsleistungen werden finanziert durch:
 
-###### § 12
+- a) Bundesbeiträge;
+- b) Kantonsbeiträge.
+
+<sup>2</sup> Die Kantonsbeiträge werden zur Hälfte von den Gemeinden nach ihrer Einwohnerzahl getragen.
+
+###### § 11 2. Durchführungskosten
+
+<sup>1</sup> Die Durchführungskosten trägt der Kanton, soweit sie nicht durch den Bund übernommen werden.
+
+<sup>2</sup> Die Gemeinden tragen die Kosten für die ihnen nach diesem Gesetz übertragenen Aufgaben.
+
+# IV. Organisation und Verfahren
+
+###### § 12 1. Regierungsrat
+
+<sup>1</sup> Der Regierungsrat übt die Aufsicht über die Durchführung dieses Gesetzes aus.
+
+<sup>2</sup> Er regelt:
+
+- a) die anrechenbaren Tagestaxen bei Aufenthalt in Heimen und heimähnlichen Institutionen, soweit dies nicht im Gesetz geregelt ist;
+- b) die Vergütung von Krankheits- und Behinderungskosten sowie die Übernahme der Abklärungskosten bei den Krankheits- und Behinderungskosten;
+- c) den Anspruch in Sonderfällen.
+
+###### § 13 2. Departement
+
+<sup>1</sup> Das vom Regierungsrat bezeichnete Departement nimmt für den Regierungsrat die Aufsicht über die Durchführung dieses Gesetzes wahr.
+
+<sup>2</sup> Es kann im Rahmen von § 12 Weisungen erlassen.
+
+###### § 14 3. Durchführungsstellen
+
+<sup>1</sup> Die Durchführung dieses Gesetzes wird der kantonalen Ausgleichskasse übertragen.
+
+<sup>2</sup> Die AHV-Zweigstellen nehmen die von der Ausgleichskasse übertragenen Aufgaben nach diesem Gesetz wahr.
+
+###### § 15 4. Verfahren und Rechtsschutz
+
+<sup>1</sup> Für das Verfahren gelten die Bestimmungen des Bundesgesetzes und der Verordnung über die Verwaltungsrechtspflege.[^4]
+
+<sup>2</sup> Das Verwaltungsgericht beurteilt Beschwerden gegen Entscheide der kantonalen Ausgleichskasse.
+
+###### § 16 5. Information
+
+Die Durchführungsstelle informiert mögliche Berechtigte regelmässig und in angemessener Weise über die Voraussetzungen zum Bezug von Ergänzungsleistungen.
+
+###### § 17 6. Institutionen
+
+<sup>1</sup> Der Kanton kann mit Institutionen, namentlich mit Pro Senectute, Pro Infirmis oder Pro Juventute, welche für Betagte, Behinderte oder Familien ausserhalb dieses Gesetzes Leistungen erbringen, Vereinbarungen treffen und diese finanziell unterstützen.
+
+<sup>2</sup> Der Regierungsrat regelt die Einzelheiten.
+
+# V. Übergangs- und Schlussbestimmungen
+
+###### § 18 1. Kantonsrat
+
+Der Kantonsrat ist befugt, dieses Gesetz unter Vorbehalt des fakultativen Referendums den jeweiligen Änderungen des Bundesrechts anzupassen.
+
+###### § 19 2. Aufhebung bisherigen Rechts
+
+Das Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 17. September 1965[^5] wird aufgehoben.
+
+###### § 20 3. Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz wird der Volksabstimmung unterbreitet.
 
-<sup>2</sup> Der Regierungsrat bestimmt, nach Genehmigung durch den Bundesrat,[^11] den Zeitpunkt des Inkrafttretens.[^12]
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 15-169 mit Abänderungen vom 6. Juni 1974 (GS 16-479), vom 2. Juli 1974 (GS 16-499), vom 26. November 1986 (GS 17-615), vom 23. September 1992 (GS 18-268) und vom 21. Oktober 1998 (Abl 1998 1499).
-[^2]: Angenommen in der Volksabstimmung vom 31. Oktober 1965 mit 5735 Ja gegen 837 Nein (Abl 1965 1016).
-[^3]: Fassung vom 21. Oktober 1998 (Abs. 2 und 3 aufgehoben), vom Eidg. Departement des Innern am 15. Dezember 1998 genehmigt, in Kraft getreten am 1. Januar 1999.
-[^4]: Abs. 1-3 in der Fassung vom 21. Oktober 1998, Abs. 4-6 aufgehoben.
-[^5]: Neu eingefügt am 21. Oktober 1998.
-[^6]: Abs. 1 in der Fassung vom 21. Oktober 1998.
-[^7]: Fassung vom 6. Juni 1974.
-[^8]: Fassung vom 26. November 1986.
-[^9]: Abs. 2 in der Fassung vom 21. Oktober 1998.
-[^10]: GS 14-809.
-[^11]: Vom Bundesrat am 7. Februar 1966 genehmigt.
-[^12]: Am 1. Januar 1966 in Kraft getreten; die Änderungen vom 6. Juni 1974 und vom 2. Juli 1974 traten am 1. Januar 1975 in Kraft; die Änderung vom 26. November 1986 trat am 1. Januar 1987 in Kraft (GS 17-615).
+<sup>3</sup> Das Gesetz tritt unter Vorbehalt der Genehmigung durch den Bund[^6] am 1. Januar 2008 in Kraft.
+
+[^1]: GS 21-122.
+[^2]: Angenommen in der Volksabstimmung vom 17. Juni 2007 mit 24 327 Ja gegen 5833 Nein (Abl 2007 1086).
+[^3]: SR 831.30.
+[^4]: SRSZ 234.110.
+[^5]: SRSZ 362.200; GS 15-169.
+[^6]: Genehmigt vom Eidg. Departement des Innern am 21. August 2007.
