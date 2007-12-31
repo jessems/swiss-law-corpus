@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.733"
 title: "Verordnung über den Bezug und die Verzinsung von Abgaben und anderen zum Inkasso übertragenen Forderungen, über Zahlungserleichterungen, Erlass sowie Abschreibungen infolge Uneinbringlichkeit"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/109291/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/109329/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20539"
 format: "pdf"
 ---
@@ -66,6 +66,12 @@ Daten ab.
 2 Sofern die steuerpflichtige Person ihre Mitwirkungspflichten nicht erfüllt, kann der mutmasslich
 
 geschuldete Betrag festgelegt und der provisorischen Rechnung zugrunde gelegt werden.
+3 Bei Ehegatten erfolgt die Aufteilung der im Jahr der Scheidung oder Trennung gemeinsam in Rechnung
+
+gestellten und bezahlten Beträge nach Artikel 233 Absatz 3 StG, wenn die Ehegatten nicht innert 30
+Tagen seit Eröffnung der Schlussabrechnung gemeinsam einen anderen Antrag stellen. [Eingefügt am 17.
+10. 2007]
+
 Art. 6
 2. Grundstückgewinnsteuer
 Bei der Grundstückgewinnsteuer bildet die bei der Grundbuchanmeldung abgegebene Selbstdeklaration
@@ -75,12 +81,17 @@ Art. 7
 Rückerstattung
 1 Ein bezahlter, aber gemäss rechtskräftiger Veranlagung nicht geschuldeter Steuerbetrag wird der
 
-steuerpflichtigen Person nebst Zins zurückerstattet
+steuerpflichtigen Person nebst Zins zurückerstattet.
 2 Eine Rückzahlung erfolgt nur bei fehlender Verrechnungsmöglichkeit.
 3 Der Mindestbetrag für eine Rückzahlung wird von der Finanzdirektion bestimmt.
 4 Rückzahlungsbeträge, die den Mindestbetrag nicht erreichen, verfallen, sofern eine offene,
 
 verrechenbare Gegenforderung fehlt.
+5 Leben Ehegatten nicht mehr in tatsächlich und rechtlich ungetrennter Ehe, erfolgt die Rückerstattung
+
+von gemeinsam in Rechnung gestellten und bezahlten Beträgen je zur Hälfte an jeden Ehegatten, wenn
+diese nicht innert 30 Tagen seit Eröffnung der Schlussabrechnung gemeinsameinen anderen Antrag
+stellen. [Eingefügt am 17. 10. 2007]
 Art. 8
 Verrechnung
 1 Rückzahlbare Steuerbeträge und weitere Zahlungsverpflichtungen auch aus steuerfremden, zum Bezug
@@ -94,6 +105,13 @@ Kirchensteuern angerechnet.
 4 Die weiteren Verrechnungen erfolgen vorrangig mit Forderungen aus der direkten Bundessteuer vor den
 
 übrigen der Inkassobehörde zum Bezug übertragenen Gegenforderungen.
+5 Rückzahlbare Steuerbeträge an Ehegatten können mit gemeinsamen Gegenforderungen verrechnet
+
+werden. Als Gegenforderungen gelten Raten, provisorische Rechnungen, Schlussrechnungen und weitere
+zum Bezug übertragene Forderungen. Gegenforderungen, welche nur gegenüber einem der Ehegatten
+bestehen, können nur bis zur Hälfte der rückzahlbaren Steuerbeträge verrechnet werden. [Eingefügt am
+17. 10. 2007]
+
 Art. 9
 Verzugs- und Vergütungszins
 1. Geltungsbereich
@@ -107,6 +125,7 @@ Art. 10
 
 Vermögensertrag dar.
 Art. 11
+
 3. Zinspflicht
 Die Zinspflicht besteht nur für in Rechnung gestellte Steuerbeträge.
 Art. 12
@@ -159,6 +178,7 @@ Verzugszins erhoben.
 Art. 20 [Fassung vom 29. 10. 2003]
 6. Ruhen der Zinspflicht
 Während der Zahlungsfrist der Schlussabrechnung (definitive Abrechnung) und des letzten Entscheides
+
 ruht die Verzugszinspflicht.
 Art. 21
 7. Tilgung der Steuerschuld
@@ -169,7 +189,6 @@ Art. 22
 
 der ersten Rate an, ohne Unterbrechung bis zum Datum des letzten Entscheides berechnet.
 2 Bei einer Verrechnung berechnet sich der Vergütungszins ab deren Vornahme.
-
 3 Erfolgt eine Rückerstattung nicht innert 30 Tagen seit der Eröffnung der Verfügung, so werden
 
 Steuerbeträge vom Zeitpunkt der Verfügungseröffnung bis zur Rückerstattung verzinst.
@@ -208,12 +227,11 @@ Art. 27
 Ziel und Zweck
 Zahlungserleichterungen sollen zeitlich beschränkte, erhebliche Zahlungsschwierigkeiten beheben, die
 das wirtschaftliche Fortkommen gefährden.
-Art. 28
-Anspruch
-Sind die gesetzlichen Voraussetzungen erfüllt, so hat die steuerpflichtige Person Anspruch auf
-Zahlungserleichterungen. Die nach Artikel 30 zuständige Behörde entscheidet dabei nach
-pflichtgemässem Ermessen aufgrund der wirtschaftlichen Verhältnisse im Zeitpunkt der Beurteilung des
-Gesuchs.
+Art. 28 [Fassung vom 20. 2. 2008]
+Massgebliche Verhältnisse
+Die nach Artikel 30 zuständige Behörde entscheidet nach pflichtgemässem Ermessen aufgrund der
+wirtschaftlichen Verhältnisse zum Zeitpunkt der Beurteilung des Gesuchs.
+
 Art. 29
 Gesuch
 1 Das Gesuch um Zahlungserleichterungen ist bei der zuständigen Inkassostelle einzureichen und zu
@@ -228,7 +246,7 @@ Zuständigkeiten
 diese Kompetenz mit den nötigen Weisungen an die Inkassostellen delegieren.
 2 Die Gemeinde wird zur Stellungnahme eingeladen, wenn der Anteil der Gemeinde am Betrag, für den
 
-um eine Zahlungserleichterung ersucht wird, pro Steuerjahr mehr als 20'000 Franken beträgt. Die
+um eine Zahlungserleichterung ersucht wird, pro Steuerjahr mehr als 20 000 Franken beträgt. Die
 Gemeinde kann einen höheren Grenzbetrag bestimmen.
 3 Der Entscheid über Zahlungserleichterungen betreffend die Kantons- und Gemeindesteuern ist
 
@@ -276,6 +294,7 @@ Gläubigern zugute zu kommen.
 
 rechtskräftige Veranlagung nicht auf ihre Gesetzmässigkeit und materielle Richtigkeit überprüft werden.
 Art. 35
+
 Anspruch
 1 Sind die gesetzlichen Voraussetzungen erfüllt, so hat die steuerpflichtige Person Anspruch auf
 
@@ -289,7 +308,6 @@ geraten ist.
 Vertretung ein Steuererlassgesuch einreichen. Der Schuldnerin oder dem Schuldner der steuerbaren
 Leistung steht dieses Recht nicht zu.
 Art. 36
-
 Grundlage
 1 Die Steuererlassbehörde berücksichtigt bei ihrem Entscheid die gesamten wirtschaftlichen Verhältnisse
 
@@ -340,6 +358,7 @@ Grund des Dekrets vom 16. Februar 1971 über Zuschüsse für minderbemittelte Pe
 (Zuschussdekret, ZuD [BSG 866.1]) erhalten, gelten als unter Vorbehalt geleistet. [Fassung vom 10. 11.
 2004]
 3 Mit dem erlassenen Steuerbetrag werden auch die darauf entfallenden Zinsen erlassen.
+
 4 Bussen und damit zusammenhängende Nachsteuern werden nur in besonders begründeten
 
 Ausnahmefällen erlassen.
@@ -389,7 +408,7 @@ wenn die Bezahlung des geschuldeten Steuerbetrages für die steuerpflichtige Per
 darstellen würde, das in einem offenbaren Missverhältnis zu ihrer finanziellen Leistungsfähigkeit
 steht und ihr daher nicht zugemutet werden kann. Ein solches Missverhältnis kann vorliegen,
 wenn die Steuerschuld trotz Einschränkung der Lebenshaltungskosten auf das
-betreibungsrechtliche Existenzminimum (Art. 93 SchKG [SR 281.1]) in absehbarer Zeit nicht
+betreibungsrechtliche Existenzminimum (Art. 93 SchKG [SR 281.1] ) in absehbarer Zeit nicht
 vollumfänglich beglichen werden kann;
 
 d
@@ -402,8 +421,7 @@ anderen gleichrangigen Gläubiger;
 e
 
 bei hohen Krankheits- und Pflegekosten, die nicht von Dritten getragen werden, soweit sie für die
-steuerpflichtige Person eine Notlage herbeiführen und nicht bereits im ordentlichen
-Veranlagungsverfahren berücksichtigt werden;
+steuerpflichtige Person eine Notlage herbeiführen; [Fassung vom 17. 10. 2007]
 
 f
 
@@ -413,6 +431,46 @@ unentbehrlichen Bestandteil der Altersvorsorge handelt. Dabei ist das Vermögen 
 Verkehrswert einzusetzen. Liquidationsgewinnsteuern sind stets aus der Vermögenssubstanz zu
 entrichten.
 
+Art. 42a [Eingefügt am 17. 10. 2007]
+Besonderer Abzug nach Artikel 41 StG
+1 In den folgenden Fällen wird das steuerbare Einkommen auf Null gesetzt:
+
+a
+
+bei rentenberechtigten Personen, die voraussichtlich dauerhaft in einem Pflege- oder
+Krankenheim oder in der Pflegeabteilung eines Altersheims leben, sofern die gesamten Einkünfte
+nach Abzug der Heimkosten weniger als die vom Regierungsrat festgesetzte freie Quote zur
+Bestreitung der persönlichen Auslagen betragen;
+
+b
+
+bei den übrigen Personen, wenn die gesamten Einkünfte das betreibungsrechtliche
+Existenzminimum voraussichtlich dauerhaft nicht übersteigen und keine Sozialhilfeleistungen
+bezogen werden.
+
+2 Zu den Einkünften nach Absatz 1 zählen auch die steuerfreien Einkünfte.
+3 Der besondere Abzug ist ausgeschlossen, wenn
+
+a
+
+das in der Steuererklärung ausgewiesene Vermögen im Steuerjahr, für das der Abzug geltend
+gemacht wird, bei Alleinstehenden mehr als 25 000 Franken und bei Verheirateten mehr als 40
+000 Franken beträgt oder
+
+b
+
+Eigentum oder Nutzniessung an Grundstücken vorliegt.
+
+4 Die zuständige Gemeinde prüft die Berechtigung zum Abzug und stellt bei der kantonalen
+
+Steuerverwaltung Antrag.
+5 Die Gewährung des Abzugs nach Artikel 41 Absatz 1 StG gilt auch für die Folgejahre, sofern die
+
+Einkommens- und Vermögensverhältnisse gemäss der jährlich einzureichenden Steuererklärung
+unverändert bleiben.
+6 Wird der besondere Abzug nicht gewährt, bleibt die Prüfung der Erlassvoraussetzungen im allfälligen
+
+Erlassverfahren vorbehalten. Im Rahmen der Veranlagung ist die Anfechtung ausgeschlossen.
 Art. 43
 Grundstückgewinnsteuer, Erbschafts- und Schenkungssteuer
 1 An einen Erlass von Grundstückgewinn-, Erbschafts- und Schenkungssteuern werden erhöhte
@@ -462,6 +520,7 @@ sind und ein allfälliger Rechtsvorschlag zurückgezogen wird. [Fassung vom 29. 
 
 Art. 47
 Nachlassvertrag, Liquidation und Konkurs
+
 1 Befindet sich die steuerpflichtige Person im Nachlass-, Liquidations- oder Konkursverfahren, wird ihr
 
 Steuererlassgesuch abgewiesen.
@@ -476,14 +535,18 @@ Aussergerichtlicher Nachlassvertrag
 1 Einem aussergerichtlichen Nachlassvertrag kann zugestimmt werden, wenn die Mehrheit der übrigen
 
 gleichrangigen Gläubiger ebenfalls zustimmt und die von ihnen vertretenen Forderungen mindestens die
-Hälfte der gesamten Forderungen der 3. Klasse (Art. 219 SchKG [SR 281.1]) ausmachen. Der nicht
-gedeckte Teil des Steuerbetrags gilt als erlassen. [Fassung vom 29. 10. 2003]
+Hälfte der Forderungen der übrigen gleichrangigen Gläubiger der 3. Klasse [Fassung vom 17. 10. 2007]
+(Art. 219 SchKG [SR 281.1]) ausmachen. Der nicht gedeckte Teil des Steuerbetrags gilt als erlassen.
+[Fassung vom 29. 10. 2003]
 2 Einvernehmlichen privaten Schuldenbereinigungen (Art. 333 SchKG [SR 281.1]) kann wie beim
 
 aussergerichtlichen Nachlassvertrag zugestimmt werden.
 3 Das Ziel einer dauerhaften Sanierung der wirtschaftlichen Lage der steuerpflichtigen Person muss mit
 
 dem aussergerichtlichen Nachlassvertrag erreicht werden können. [Eingefügt am 29. 10. 2003]
+4 In der Regel erfolgt die Zahlung der Nachlassdividende innerhalb von 30 Tagen nach Zustandekommen
+
+des aussergerichtlichen Nachlasses. [Eingefügt am 17. 10. 2007]
 Art. 49
 Rückkauf von Verlustscheinen
 1 Für den Rückkauf von Verlustscheinen ist die Bezugsbehörde zuständig. Die Erlassgrundsätze finden
@@ -501,13 +564,9 @@ Steuerverwaltung erlässt die nötigen Weisungen.
 3 Wird das Steuererlassgesuch nur von der Gemeinde abgewiesen, so kann die steuerpflichtige Person
 
 eine schriftliche Begründung bei der Gemeinde verlangen.
-Art. 51
-Gesuchsentscheid
-1 Der Entscheid über ein Steuererlassgesuch betreffend die Kantons- und Gemeindesteuern ist endgültig
-
-(Art. 240 Abs. 5 StG [BSG 661.11]).
-2 Eine nachträgliche Veränderung der dem Steuererlass zu Grunde liegenden Veranlagung führt zu einer
-
+Art. 51 [Fassung vom 20. 2. 2008]
+Neubeurteilung des Erlassgesuchs [Fassung vom 20. 2. 2008]
+Eine nachträgliche Veränderung der dem Steuererlass zu Grunde liegenden Veranlagung führt zu einer
 Neubeurteilung des Erlassgesuchs.
 7. Abschreibungen infolge Uneinbringlichkeit
 Art. 52
@@ -589,13 +648,12 @@ Art. 56
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2001 in Kraft.
 Bern, 18. Oktober 2000
-
 Im Namen des Regierungsrates
 Die Präsidentin: Andres
 Der Staatsschreiber: Nuspliger
-Anhang I [Fassung vom 29. 11. 2006]
-Für das Steuerjahr 2007 gilt für den Verzugs- und Vergütungszins der Prozentsatz gemäss nachstehender
-Tabelle: [Die Tabelle enthält pro memoria noch immer gültige Zinssätze der früheren Steuerjahre 1996 bis 2006]
+Anhang I [Fassung vom 12. 12. 2007]
+Für das Steuerjahr 2008 gilt für den Verzugs- und Vergütungszins der Prozentsatz gemäss nachstehender
+Tabelle: [Die Tabelle enthält pro memoria noch immer gültige Zinssätze der früheren Steuerjahre 1997 bis 2007]
 Steuerjahr
 
 Verzugs- und
@@ -606,9 +664,26 @@ Steuerjahr
 Verzugs- und
 Vergütungszinssatz
 
-2007
+2008
+
+4,0
+
+2002 [RRB vom
+
+3,75
+
+19.12.2001 für das
+Steuerjahr 2002]
+
+2007 [Änderung des
 
 3,5
+
+Anhangs der
+Bezugsverordnung vom
+29.11.2006]
+
+2006
 
 2001 [RRB vom
 
@@ -616,8 +691,6 @@ Vergütungszinssatz
 
 20.12.2000 für das
 Steuerjahr 2001]
-
-2006
 
 3,25
 
@@ -648,6 +721,8 @@ Bezugsverordnung vom
 
 2003 [Verordnung vom
 
+1998 [RRB vom
+
 4
 
 22.10.1997 für das
@@ -660,22 +735,6 @@ den direkten Steuern
 (BSG 661.738.2) für das
 Steuerjahr 2003]
 
-2002 [RRB vom
-
-1998 [RRB vom
-
-1997 [RRB vom
-
-4,5
-
-13.11.1996 für das
-Steuerjahr 1997]
-
-3,75
-
-19.12.2001 für das
-Steuerjahr 2002]
-
 Anhang II
 18.10.2000 V
 BAG 00–101, in Kraft am 1. 1. 2001
@@ -686,10 +745,15 @@ BAG 03–107, in Kraft am 1. 1. 2004
 BAG 04–99, in Kraft am 1. 1. 2005
 29.11.2006 V
 BAG 07–15, in Kraft am 1. 1. 2007
+17.10.2007 V
+BAG 07–114, in Kraft am 1. 1. 2008
+12.12.2007 V
+BAG 08–5, in Kraft am 1. 1. 2008
+20.2.2008 V
+BAG 08–30, in Kraft am 1. 1. 2008
 
-1996 [RRB vom
-14.12.1994
-unverändert für das
-Steuerjahr 1996]
+1997 [RRB vom
+13.11.1996 für das
+Steuerjahr 1997]
 
-5
+4,5
