@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/791"
 title: "Verordnung vom 26. November 2003 über den Schlachtvieh- und Fleischmarkt (Schlachtviehverordnung, SV)"
 short: "SV"
 lang: "de"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/791/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-791-20070701-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/791/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-791-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.341
 
 (Schlachtviehverordnung, SV)
-vom 26. November 2003 (Stand am 1. Juli 2007)
+vom 26. November 2003 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 21 Absatz 2, 22 Absatz 4, 23 Absatz 1, 48 Absatz 2, 49,
@@ -31,19 +31,19 @@ Verordnung regelt für das Schlachtvieh und Fleisch die Einstufung der
 Qualität, die öffentlichen Märkte, die Marktentlastungsmassnahmen, die Einfuhr im
 Rahmen der Zollkontingente und die Übertragung von Aufgaben.
 
-2 Sie gilt für Schlachttiere der Rinder-, Schweine-, Pferde-, Schaf- und Ziegengat-
-
-tung, deren Fleisch, Geflügelfleisch und Schlachtnebenprodukte der im Anhang
-aufgeführten Zolltarifnummern3.
+2 Sie gilt für Schlachttiere der Rindvieh3-, Schweine-, Pferde-, Schaf- und Ziegengattung, deren Fleisch, Geflügelfleisch und Schlachtnebenprodukte der im Anhang
+aufgeführten Zolltarifnummern4.
 
 2. Kapitel: Einstufung der Qualität
 Art. 2
 
 Qualitätseinstufung
 
-1 Für alle lebenden Tiere der Rinder- und Schafgattung auf überwachten öffentlichen
+1 Für alle lebenden Tiere der Rindvieh- und Schafgattung auf überwachten öffentli-
 
-Märkten und für alle geschlachteten Tiere der Rinder-, Schweine-, Pferde-, Schafund Ziegengattung muss eine Qualitätseinstufung anhand der Kriterien nach Artikel 4 durchgeführt werden.
+chen Märkten und für alle geschlachteten Tiere der Rindvieh-, Schweine-, Pferde-,
+Schaf- und Ziegengattung muss eine Qualitätseinstufung anhand der Kriterien nach
+Artikel 4 durchgeführt werden.
 2 Ausgenommen von Absatz 1 sind:
 
 a.
@@ -54,11 +54,6 @@ b.
 
 Schlachtungen für den privaten Eigenkonsum;
 
-c.
-
-geschlachtete Tiere der Schweinegattung in Schlachtbetrieben mit weniger
-als 1200 Schlachteinheiten pro Jahr; und
-
 AS 2003 5473
 1
 SR 910.1
@@ -66,38 +61,92 @@ SR 910.1
 Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Aug. 2006
 (AS 2006 2539).
 3
+Ausdruck gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6427). Die Anpassung wurde im ganzen Text vorgenommen.
+4
 SR 632.10 Anhang
 
 1
 
 916.341
-d.
-
-Art. 3
 
 Landwirtschaft
 
-geschlachtete Tiere der Rinder-, Pferde-, Schaf- und Ziegengattung in
+c.
+
+geschlachtete Tiere der Schweinegattung in Schlachtbetrieben mit weniger
+als 1200 Schlachteinheiten pro Jahr; und
+
+d.
+
+geschlachtete Tiere der Rindvieh-, Pferde-, Schaf- und Ziegengattung in
 Schlachtbetrieben mit weniger als 1200 Schlachteinheiten pro Jahr, bei
 denen der Lieferant auf eine Qualitätseinstufung verzichtet.
+
+Art. 3
+
 Neutrale Qualitätseinstufung
 
-1 In Schlachtbetrieben, die jährlich mehr als 1200 Schlachteinheiten schlachten, und
+1 In folgenden Schlachtbetrieben muss für geschlachtete Tiere eine neutrale Quali-
 
-für alle lebenden Tiere der Rinder- und Schafgattung auf überwachten öffentlichen
-Märkten muss eine neutrale Qualitätseinstufung durch die beauftragte Organisation
-nach Artikel 26 Absatz 1 Buchstabe a vorgenommen werden.
+tätseinstufung durch die beauftragte Organisation nach Artikel 26 Absatz 1 Buchstabe a vorgenommen werden:
+a.
+
+für geschlachtete Tiere der Rindvieh-, Schweine-, Schaf-, Ziegen- und Pferdegattung in Schlachtbetrieben, die jährlich mehr als 1200 Schlachteinheiten
+schlachten;
+
+b.
+
+für geschlachtete Tiere der Rindvieh-, Schweine-, Schaf-, Ziegen- und Pferdegattung in Schlachtbetrieben, die:
+1. jährlich zwischen 800 und 1200 Schlachteinheiten schlachten, und
+2. einziger Schlachtbetrieb mit einer neutralen Qualitätseinstufung in einem Kanton oder einer grösseren Region sind;
+
+c.
+
+für geschlachtete Gitzi in Schlachtbetrieben, die:
+1. jährlich mehr als 100 Gitzi schlachten, und
+2. für eine zeitlich befristete Dauer mit grossem Inlandangebot eine neutrale Qualitätseinstufung durch die beauftrage Organisation verlangen.5
+
 2 Als Schlachteinheit gelten 1 Kuh, 1 Rind, 2 Kälber, 1 Pferd, 1 Fohlen, 5 Schweine,
 
 10 Schafe, 10 Ziegen, 20 Ferkel, 20 Lämmer und 20 Gitzi.
 3 Die Schlachtbetriebe halten das Ergebnis der neutralen Qualitätseinstufung von
 
-geschlachteten Tieren schriftlich auf dem Waagdokument fest.
+geschlachteten Tieren schriftlich auf dem Waagdokument fest und übermitteln die
+Ergebnisse an die zentrale Datenbank nach Artikel 15a Absatz 1 des Tierseuchengesetzes vom 1. Juli 19666. Nicht übermittelt werden müssen Ergebnisse der Qualitätseinstufung von Tieren der Pferdegattung.7
+4 Der Lieferant und der Abnehmer können das Ergebnis der neutralen Qualitätsein-
+
+stufung von geschlachteten Tieren bei der beauftragten Organisation nach Artikel 26
+Absatz 1 Buchstabe a beanstanden. Die Beanstandung hat bei Tieren der Schweinegattung bis spätestens sechs, bei den übrigen Tiergattungen bis spätestens 24 Stunden nach der Schlachtung zu erfolgen. Die betreffenden Schlachtkörper müssen so
+lange im Schlachtbetrieb unzerlegt blockiert werden, bis das Verfahren der Beanstandung abgeschlossen ist.8
+5
+6
+7
+8
+
+2
+
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6427).
+SR 916.40
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6427).
+Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6427).
+
+Schlachtviehverordnung
+
+916.341
+
+5 Auf überwachten öffentlichen Märkten muss für lebende Tiere der Rindvieh- und
+
+Schafgattung eine neutrale Qualitätseinstufung durch die beauftragte Organisation
+nach Artikel 26 Absatz 1 Buchstabe a vorgenommen werden.9
 Art. 4
 
 Kriterien zur Qualitätseinstufung
 
-1 Kriterien für die Qualitätseinstufung von Tieren der Rinder-, Pferde-, Schaf- und
+1 Kriterien für die Qualitätseinstufung von Tieren der Rindvieh-, Pferde-, Schaf- und
 
 Ziegengattung bilden das Alter, die Fleischigkeit und das Fettgewebe. Es können
 auch wissenschaftlich anerkannte Kriterien der Fett- und Fleischqualität herangezogen werden.
@@ -122,26 +171,14 @@ Tieren der Schweinegattung sowie deren Anwendung und Überwachung fest.
 Schlachtbetriebe getragen.
 
 3. Kapitel: Öffentliche Märkte
-Art. 64
+Art. 610
 
 Bezeichnung
 
 1 Die mit der Aufgabe nach Artikel 26 Absatz 1 Buchstabe b beauftragte Organi-
 
 sation bezeichnet jeweils für ein Kalenderjahr öffentliche Märkte für Tiere der
-Rinder- und Schafgattung. Die Bezeichnung erfolgt im Einvernehmen mit den
-
-4
-
-2
-
-Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Aug. 2006
-(AS 2006 2539).
-
-Schlachtviehverordnung
-
-916.341
-
+Rindvieh- und Schafgattung. Die Bezeichnung erfolgt im Einvernehmen mit den
 Kantonen und bäuerlichen Organisationen und bedarf der Zustimmung durch das
 Bundesamt.
 2 Als öffentliche Märkte können nur Märkte bezeichnet werden, auf denen vom
@@ -154,6 +191,20 @@ wurden.
 ebenfalls bezeichnet werden, wenn sie in derselben Region und am gleichen Halbtag
 stattgefunden haben und von denselben Angestellten der beauftragten Organisation
 überwacht wurden.
+9
+10
+
+Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6427).
+Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Aug. 2006
+(AS 2006 2539).
+
+3
+
+916.341
+
+Landwirtschaft
+
 4 Die Anforderungen nach Absatz 2 gelten für neu veranstaltete Märkte erst ab dem
 
 dritten Kalenderjahr.
@@ -171,7 +222,7 @@ meldeten, aufgeführten, versteigerten und die im Rahmen der Marktabräumung
 zugeteilten Tiere. Sie erfasst zudem die Zahl der versteigerten und zugeteilten Tiere.
 2 Auf den öffentlichen Märkten müssen die aufgeführten Tiere mit öffentlichem
 
-Aufruf versteigert werden.5
+Aufruf versteigert werden.11
 Art. 8
 
 Infrastrukturbeiträge im Berggebiet
@@ -182,17 +233,16 @@ den im Rahmen der bewilligten Kredite Beiträge ausgerichtet, soweit es sich um
 gemeinschaftliche Massnahmen handelt.
 2 Als Berggebiet im Zusammenhang mit öffentlichen Märkten gelten die Bergzonen
 
-I–IV nach der Verordnung vom 7. Dezember 19986 über den landwirtschaftlichen
-Produktionskataster und die Ausscheidung von Zonen.
+I–IV nach der Verordnung vom 7. Dezember 199812 über den landwirtschaftlichen
+Produktionskataster und die Ausscheidung von Zonen. Massgebend für die Zonenzuteilung ist der Standort des Marktplatzes. Befindet sich der Standort des Marktplatzes ausserhalb des Berggebietes, werden Infrastrukturbeiträge ausgerichtet, wenn
+mehr als zwei Drittel der darauf vermarkteten Tiere im vorangehenden Kalenderjahr
+direkt aus dem Berggebiet stammen.13
 3 Der
 
 Beitrag beträgt 50 Prozent der anrechenbaren Kosten, jedoch maximal
 50 000 Franken je Projekt.
 
 4 Anrechenbar sind die folgenden Kosten:
-
-5
-6
 
 a.
 
@@ -203,17 +253,13 @@ b.
 
 Kosten der Projektierung und Bauleitung.
 
-Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Aug. 2006
-(AS 2006 2539).
-SR 912.1
-
-3
-
-916.341
-
-Landwirtschaft
-
 5 Nicht anrechenbare Kosten sind insbesondere:
+
+11
+12
+13
+
+4
 
 a.
 
@@ -227,8 +273,17 @@ Betriebs- und Unterhaltskosten;
 c.
 
 Kosten für einen allfälligen Landerwerb.
+Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Aug. 2006
+(AS 2006 2539).
+SR 912.1
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6427).
+
+Schlachtviehverordnung
 
 Art. 9
+
+916.341
 
 Gesuche um Infrastrukturbeiträge
 
@@ -246,7 +301,7 @@ die rechtskräftige Baubewilligung; und
 c.
 
 der Nachweis der Publikation im kantonalen Amtsblatt nach den Artikeln 12
-und 12a des Bundesgesetzes vom 1. Juli 19667 über den Natur- und Heimatschutz.
+und 12a des Bundesgesetzes vom 1. Juli 196614 über den Natur- und Heimatschutz.
 
 2 Der Kanton prüft das Gesuch und leitet es mit seinem Antrag zum Entscheid an
 
@@ -270,11 +325,6 @@ Durchführung von Marktentlastungsmassnahmen
 1 Die mit den Aufgaben nach Artikel 26 Absatz 1 Buchstabe b und c beauftragte
 
 Organisation kann bei übermässigem saisonalen Angebot oder anderen vorübergehenden Überschüssen:
-
-7
-
-4
-
 a.
 
 Marktabräumung ab überwachten öffentlichen Märkten beschliessen und
@@ -284,12 +334,6 @@ b.
 
 Einlagerungs- und Verbilligungsaktionen beschliessen und organisieren.
 
-SR 451
-
-Schlachtviehverordnung
-
-916.341
-
 2 Sie bestimmt nach Anhörung der interessierten Kreise Zeitpunkt, Art und Umfang
 
 der Marktentlastungsmassnahmen sowie im Rahmen der bewilligten Kredite die
@@ -298,7 +342,17 @@ Höhe der Beiträge für Einlagerungs- und Verbilligungsaktionen.
 
 Marktentlastungsmassnahmen dürfen für jede Tierkategorie während
 maximal 6 Monaten pro Jahr durchgeführt werden.
+
+14
+
+SR 451
+
+5
+
+916.341
 Art. 11
+
+Landwirtschaft
 
 Marktabräumung
 
@@ -333,7 +387,7 @@ Einlagerungs- und Verbilligungsaktionen
 
 1 Bei Einlagerungsaktionen wird das freiwillige Einfrieren von Fleisch von Tieren
 
-der Rinder- und Schweinegattung mit Beiträgen finanziert.
+der Rindvieh- und Schweinegattung mit Beiträgen finanziert.
 2 Die Einlagerungsbeiträge richten sich nach dem Qualitäts- und Gewichtsverlust
 
 sowie den Lagerkosten und dürfen einen Drittel des Marktwertes, den das Fleisch im
@@ -352,12 +406,6 @@ Zeitpunkt der Verbilligung darstellt, nicht übersteigen.
 übermittelt sie ihm.
 6 Das Bundesamt zahlt die Beiträge aus.
 
-5
-
-916.341
-
-Landwirtschaft
-
 5. Kapitel: Einfuhr
 1. Abschnitt: Aufteilung der Zollkontingente
 Art. 14
@@ -368,8 +416,11 @@ Zollkontingent Nr. 5 «rotes Fleisch»
 
 ziert) wird in folgende Teilzollkontingente (T-K) aufgeteilt:
 a.
+6
 
 T-K Nr. 5.1: luftgetrocknetes Trockenfleisch;
+
+Schlachtviehverordnung
 
 b.
 
@@ -377,7 +428,7 @@ T-K Nr. 5.2: Rindfleischkonserven;
 
 c.
 
-T-K Nr. 5.3: Koscherfleisch von Tieren der Rindergattung;
+T-K Nr. 5.3: Koscherfleisch von Tieren der Rindviehgattung15;
 
 d.
 
@@ -385,7 +436,7 @@ T-K Nr. 5.4: Koscherfleisch von Tieren der Schafgattung;
 
 e.
 
-T-K Nr. 5.5: Halalfleisch von Tieren der Rindergattung;
+T-K Nr. 5.5: Halalfleisch von Tieren der Rindviehgattung;
 
 f.
 
@@ -395,10 +446,12 @@ g.
 
 T-K Nr. 5.7: Übriges.
 
+916.341
+
 2 Das Teilzollkontingent «Übriges» enthält folgende Fleisch- und Fleischwarenkate-
 
 gorien (F-K):
-a.8 F-K Nr. 5.71: Fleisch und Schlachtnebenprodukte von Tieren der Rindergattung ohne zugeschnittene Rindsbinden;
+a.16 F-K Nr. 5.71: Fleisch und Schlachtnebenprodukte von Tieren der Rindviehgattung ohne zugeschnittene Rindsbinden;
 b.
 
 F-K Nr. 5.72: zugeschnittene Rindsbinden; als zugeschnittene Rindsbinden
@@ -408,22 +461,23 @@ c.
 
 F-K Nr. 5.73: Fleisch von Tieren der Pferdegattung;
 
-d.9
-
-F-K Nr. 5.74: Fleisch und Schlachtnebenprodukte von Tieren der Schafgattung;
-
+d.17 F-K Nr. 5.74: Fleisch und Schlachtnebenprodukte von Tieren der Schafgattung;
 e.
 
 F-K Nr. 5.75: Fleisch von Tieren der Ziegengattung;
 
-f.10 F-K Nr. 5.76: Schlachtnebenprodukte von Tieren der Schweine-, Pferdeund Ziegengattung;
+f.18
+
+F-K Nr. 5.76: Schlachtnebenprodukte von Tieren der Schweine-, Pferdeund Ziegengattung;
+
 g.
+
+F-K Nr. 5.77: Pâté, Fleischgranulat zur Suppen- und Saucenherstellung
+sowie genusstaugliche Schlachtnebenprodukte von Tieren der Rindvieh-,
+Schweine-, Pferde-, Schaf- und Ziegengattung für die Tiernahrungskonservenindustrie und für die Herstellung von Gelatine.
 
 Art. 15
 
-F-K Nr. 5.77: Pâté, Fleischgranulat zur Suppen- und Saucenherstellung
-sowie genusstaugliche Schlachtnebenprodukte von Tieren der Rinder-,
-Schweine-, Pferde-, Schaf- und Ziegengattung für die Tiernahrungskonservenindustrie und für die Herstellung von Gelatine.
 Zollkontingent Nr. 6 «weisses Fleisch»
 
 1 Das
@@ -431,20 +485,10 @@ Zollkontingent Nr. 6 «weisses Fleisch»
 Zollkontingent Nr. 6 «weisses Fleisch» (vorwiegend auf Kraftfutterbasis
 produziert) wird in folgende Teilzollkontingente (T-K) aufgeteilt:
 
-8
-9
-10
-
-6
-
-Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Aug. 2006
-(AS 2006 2539).
-Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Aug. 2006
-(AS 2006 2539).
-Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Aug. 2006
-(AS 2006 2539).
-
-Schlachtviehverordnung
+15
+16
+17
+18
 
 a.
 
@@ -462,7 +506,20 @@ d.
 
 T-K Nr. 6.4: Übriges.
 
+Ausdruck gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6427). Die Anpassung wurde im ganzen Text vorgenommen.
+Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Aug. 2006
+(AS 2006 2539).
+Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Aug. 2006
+(AS 2006 2539).
+Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Aug. 2006
+(AS 2006 2539).
+
+7
+
 916.341
+
+Landwirtschaft
 
 2 Das Teilzollkontingent «Übriges» enthält folgende Fleisch- und Fleischwarenkate-
 
@@ -494,12 +551,12 @@ Nierstücke ganz oder in gleicher Zahl zerlegt in Filet, Huft und Roastbeef.
 und 6.43.
 3 Als Einfuhrperiode gilt:
 
-a.11 für Fleisch von Tieren der Rindergattung sowie Schweinefleisch in Hälften:
-vier Wochen;
+a.19 für Fleisch von Tieren der Rindviehgattung sowie Schweinefleisch in Hälften: vier Wochen;
 b.
 
 für Fleisch von Tieren der Schaf-, Ziegen- und Pferdegattung, Geflügelfleisch inkl. Geflügelkonserven und Schlachtnebenprodukte von Geflügel
-sowie für Schlachtnebenprodukte von Tieren der Rinder-, Schweine-, Pferde-, Schaf- und Ziegengattung: das Jahresquartal;
+sowie für Schlachtnebenprodukte von Tieren der Rindvieh-, Schweine-,
+Pferde-, Schaf- und Ziegengattung: das Jahresquartal;
 
 c.
 
@@ -516,27 +573,27 @@ b.
 eine zweite Einfuhrmenge für Fleisch und Schlachtnebenprodukte nach
 Absatz 3 Buchstabe b festlegen.
 
-4bis12 Einfuhrperioden nach Absatz 3 und 4 dürfen sich nicht überschneiden und
+4bis20 Einfuhrperioden nach Absatz 3 und 4 dürfen sich nicht überschneiden und
 nicht über das Kalenderjahr hinausgehen.
-11
-12
+5 Begründete
+
+Ausnahmefälle nach Absatz 4 liegen vor, wenn die interessierten
+Kreise Anträge an das Bundesamt mit Zweidrittelmehrheit der Stimmen sowohl auf
+der Stufe Produktion als auch auf der Stufe Verarbeitung und Handel beschliessen.
+
+19
+20
+
+8
 
 Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Aug. 2006
 (AS 2006 2539).
 Eingefügt durch Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Aug. 2006
 (AS 2006 2539).
 
-7
+Schlachtviehverordnung
 
 916.341
-
-Landwirtschaft
-
-5 Begründete
-
-Ausnahmefälle nach Absatz 4 liegen vor, wenn die interessierten
-Kreise Anträge an das Bundesamt mit Zweidrittelmehrheit der Stimmen sowohl auf
-der Stufe Produktion als auch auf der Stufe Verarbeitung und Handel beschliessen.
 
 6 Führt höhere Gewalt zu logistischen Schwierigkeiten, kann das Bundesamt aus-
 
@@ -562,7 +619,7 @@ Fleischwarenkategorien 5.71 und 5.74 werden zu 90 Prozent versteigert.
 und Fleischwarenkategorien 5.71–5.76, 6.41 und 6.42 bei der Zuteilung aufgrund
 der eingegangenen Gebote um maximal 25 Prozent erhöhen oder verkleinern. Die
 weiteren Bestimmungen werden in der Ausschreibungsbekanntmachung publiziert.
-Art. 1813
+Art. 1821
 
 Besondere Voraussetzungen und Bestimmungen für die Zuteilung
 der Zollkontingentsanteile bei Koscherfleisch
@@ -583,10 +640,6 @@ anerkannte Verkaufsstelle von Koscherfleisch selbst zu vermarkten.
 
 2 Das Bundesamt anerkennt eine Verkaufsstelle, wenn sie:
 
-13
-
-8
-
 a.
 
 gewerbsmässig ausschliesslich Koscherfleisch und daraus hergestellte
@@ -600,18 +653,22 @@ dafür sorgt, dass an gut sichtbarer Stelle der Hinweis «Koscher» oder
 ist; der Hinweis muss mindestens in einer Amtssprache abgefasst sein, die
 von der Hauptbevölkerung der Ortschaft verstanden wird.
 
-Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Aug. 2006
-(AS 2006 2539).
-
-Schlachtviehverordnung
-
-916.341
-
 3 Die
 
 Kontingentsperiode wird in vier Einfuhrperioden, die den Jahresquartalen
 entsprechen, aufgeteilt.
-Art. 18a14
+
+21
+
+Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Aug. 2006
+(AS 2006 2539).
+
+9
+
+916.341
+Art. 18a22
+
+Landwirtschaft
 
 Besondere Voraussetzungen und Bestimmungen für die Zuteilung
 der Zollkontingentsanteile bei Halalfleisch
@@ -656,9 +713,15 @@ Zahlungsfrist
 wenn der gesamte Zuschlagspreis bezahlt worden ist.
 2 Ausgenommen von Absatz 1 sind Zollkontingentsanteile, welche für die Dauer
 
-einer Kontingentsperiode (Kalenderjahr) zugeteilt werden, und Zollkontingentsanteile an den Zollkontingenten 101 und 102 nach Anhang 2 der Freihandelsverordnung
-vom 8. März 200215. Die Einfuhr zum KZA oder zum Nullzoll ist in diesen Fällen
-erst zulässig, wenn folgende Zuschlagspreise bezahlt worden sind:
+einer Kontingentsperiode (Kalenderjahr) zugeteilt werden, und Zollkontingentsanteile an den Zollkontingenten 101, 102 und 301 nach Anhang 2 der Freihandelsverordnung vom 8. März 200223.24 Die Einfuhr zum KZA oder zum Nullzoll ist in
+diesen Fällen erst zulässig, wenn folgende Zuschlagspreise bezahlt worden sind:
+
+22
+23
+24
+
+10
+
 a.
 
 der erste Drittel des Zuschlagspreises vor der Einfuhr des ersten Drittels des
@@ -674,19 +737,17 @@ c.
 der dritte Drittel des Zuschlagspreises vor der Einfuhr des dritten Drittels des
 zugeteilten Zollkontingentsanteils.
 
-3 Die Zahlungsfrist beträgt vorbehältlich von Absatz 1 und 2:
-14
-15
-
 Eingefügt durch Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Aug. 2006
 (AS 2006 2539).
 SR 632.421.0
+Fassung gemäss Ziff. III 1 der V vom 27. Juni 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 3417).
 
-9
+Schlachtviehverordnung
 
 916.341
 
-Landwirtschaft
+3 Die Zahlungsfrist beträgt vorbehältlich von Absatz 1 und 2:
 
 a.
 
@@ -699,21 +760,21 @@ den ersten Drittel des Zuschlagspreises 90 Tage, für den zweiten Drittel
 b.
 
 bei den übrigen Zollkontingentsanteilen 30 Tage nach dem Ausstelldatum
-der Verfügung.16
+der Verfügung.25
 
 4 Bei der Beurteilung, ob die Bedingungen nach Absatz 1 oder 2 eingehalten sind,
 
 wird davon ausgegangen, dass der ersteigerte Anteil immer vor dem Anteil auf
-Grund einer Inlandleistung eingeführt wird.17
+Grund einer Inlandleistung eingeführt wird.26
 Art. 20
 
 Sicherstellung
 
 1 Von der Bestimmung in Artikel 19 Absatz 1 und 2 kann sich befreien, wer dem
 
-Bundesamt vor der Einfuhr zum KZA oder zum Nullzoll eine Bank- oder andere,
-nach Artikel 43 der Finanzhaushaltverordnung vom 11. Juni 199018 gestattete
-Garantie zustellt.
+Bundesamt vor der Einfuhr zum KZA oder zum Nullzoll eine Bankgarantie oder
+andere nach Artikel 49 der Finanzhaushaltverordnung vom 5. April 200627 gestattete
+Garantie zustellt.28
 2 Die Sicherstellung für eine Person richtet sich nach dem mittleren monatlichen
 
 Umsatz, den sie aufgrund der Zollkontingentsanteile Schlachtvieh und Fleisch im
@@ -734,24 +795,24 @@ Zuteilung der Zollkontingentsanteile
 
 5.74 werden zu 10 Prozent auf Grund einer Inlandleistung zugeteilt.
 
-16
-17
-18
-
-10
+25
+26
+27
+28
 
 Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Aug. 2006
 (AS 2006 2539).
 Eingefügt durch Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Aug. 2006
 (AS 2006 2539).
-[AS 1990 996, 1993 820 Anhang Ziff. 4, 1995 3204, 1996 2243 Ziff. I 42 3043,
-1999 1167 Anhang Ziff. 5, 2000 198 Art. 32 Ziff. 1, 2001 267 Art. 33 Ziff. 2, 2003 537,
-2004 4471 Art. 15. AS 2006 1295 Art. 76]. Siehe heute die V vom 5. April 2006
-(SR 611.01).
+SR 611.01
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6427).
 
-Schlachtviehverordnung
+11
 
 916.341
+
+Landwirtschaft
 
 2 Die Anteile an den 10 Prozent werden entsprechend dem prozentualen Anteil der
 
@@ -762,7 +823,7 @@ Inlandleistung
 
 1 Als Inlandleistung für die Fleisch- und Fleischwarenkategorie 5.71 gilt die Zahl
 
-der ersteigerten Tiere der Rindergattung ab überwachten öffentlichen Märkten.
+der ersteigerten Tiere der Rindviehgattung ab überwachten öffentlichen Märkten.
 2 Als Inlandleistung für die Fleisch- und Fleischwarenkategorie 5.74 gilt die Zahl
 
 der ersteigerten Tiere der Schafgattung ab überwachten öffentlichen Märkten.
@@ -792,34 +853,34 @@ und -saucen, Mehl, Pulver und dergleichen (ex 0210.1991, ex 0210.2010,
 0210.9911, 0210.9912, ex 0210.9961, ex 0210.9971, ex 0210.9981, 1602.2071,
 ex 1602.3110, ex 1602.3210, ex 1602.3910, ex 1602.4191, ex 1602.4210,
 ex 1602.4910, ex 1602.5091, 1602.9011) der Zollkontingente Nr. 05 und 06 wird
-auf eine Regelung zur Verteilung verzichtet.19
+auf eine Regelung zur Verteilung verzichtet.29
 
-19
+29
+
+12
 
 Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Aug. 2006
 (AS 2006 2539).
 
-11
+Schlachtviehverordnung
 
 916.341
-
-Landwirtschaft
 
 2 Bei
 
 genusstauglichen Schlachtnebenprodukten für die Tiernahrungskonservenindustrie und für die Herstellung von Gelatine (ex 0206.3091, ex 0206.4191 und
 ex 0206.4991) des T-K Nr. 5.7 wird auf eine Regelung zur Verteilung verzichtet.
-Die Einfuhren unterliegen den Reversbestimmungen von Artikel 18 des Zollgesetzes
-vom 1. Oktober 192520.
+Die Einfuhren unterliegen den Bestimmungen von Artikel 14 des Zollgesetzes vom
+18. März 200530.31
 
-5. Abschnitt:21
+5. Abschnitt:32
 Kontrolle von High Quality Beef bei der Einfuhr im Luftverkehr
 Art. 25a
 
 High Quality Beef
 
 Der grenztierärztliche Dienst kontrolliert die Sendungen von High Quality Beef
-nach den Kriterien der Verpflichtung der Schweiz vom 12. April 197922 betreffend
+nach den Kriterien der Verpflichtung der Schweiz vom 12. April 197933 betreffend
 Marktzutritt für Rindfleisch nach den Anweisungen des Bundesamtes für Landwirtschaft.
 
 6. Kapitel: Übertragung von Aufgaben
@@ -832,13 +893,13 @@ Ausschreibung
 sationen:
 a.
 
-die Qualitätseinstufung von geschlachteten Tieren der Rinder-, Schweine-,
+die Qualitätseinstufung von geschlachteten Tieren der Rindvieh-, Schweine-,
 Pferde-, Schaf-, und Ziegengattung sowie von lebenden Tieren der Rinderund Schafgattung auf überwachten öffentlichen Märkten;
 
 b.
 
 die Bezeichnung und Überwachung von öffentlichen Märkten für lebende
-Tiere der Rinder- und Schafgattung sowie die Durchführung der Marktabräumung ab überwachten öffentlichen Märkten; und
+Tiere der Rindvieh- und Schafgattung sowie die Durchführung der Marktabräumung ab überwachten öffentlichen Märkten; und
 
 c.
 
@@ -853,28 +914,26 @@ Leistungsvereinbarungen
 1 Das Bundesamt überträgt die Aufgaben mittels einer oder mehrerer Leistungsver-
 
 einbarungen. Umfang, Verfahren, Bedingungen und Vergütung der verlangten Leistungen sind im Vertrag geregelt.
-20
+2 Die Vertragsdauer beträgt maximal vier Jahre.
 
-21
-22
+30
+31
+32
+33
 
-12
-
-[BS 6 465; AS 1956 587, 1959 1343 Art. 11 Ziff. III, 1973 644, 1974 1857 Anhang
-Ziff. 7, 1980 1793 Ziff. I 1, 1992 1670 Ziff. III, 1994 1634 Ziff. I 3, 1995 1816,
-1996 3371 Anhang 2 Ziff. 2, 1997 2465 Anhang Ziff. 13, 2000 1300 Art. 92 1891
-Ziff. VI 6, 2002 248 Ziff. I 1 Art. 41, 2004 4763 Anhang Ziff. II 1, 2006 2197 Anhang
-Ziff. 50. AS 2007 1411 Art. 131 Abs. 1]. Siehe heute: das Zollgesetz vom 18. März 2005
-(SR 631.0).
+SR 631.0
+Fassung des zweiten Satzes gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit
+1. Jan. 2008 (AS 2007 6427).
 Eingefügt durch Anhang 3 Ziff. 3 der V vom 18. April 2007 über die Ein-, Durch- und
 Ausfuhr von Tieren und Tierprodukten, in Kraft seit 1. Juli 2007 (SR 916.443.10).
 SR 0.632.231.53
 
-Schlachtviehverordnung
+13
 
 916.341
 
-2 Die Vertragsdauer beträgt maximal vier Jahre.
+Landwirtschaft
+
 3 Die
 
 Leistungserbringerinnen müssen rechtlich, organisatorisch und finanziell
@@ -895,127 +954,10 @@ Art. 29
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 7. Dezember 199823 über den Schlachtvieh- und Fleischmarkt
+Die Verordnung vom 7. Dezember 199834 über den Schlachtvieh- und Fleischmarkt
 wird aufgehoben.
-Art. 30
-
-Übergangsbestimmungen für Zollkontingente im Jahr 2004
-
-Die Verteilung der Zollkontingente Nr. 5 und 6 richtet sich bis zum 31. Dezember
-2004 nach bisherigem Recht.
-Art. 31
-
-Übergangsbestimmungen für die Versteigerung in den Jahren 2005
-und 2006
-
-1 Die vom Bundesamt gemäss Artikel 16 festgelegten Einfuhrmengen Fleisch und
-
-Schlachtnebenprodukte von Tieren der Rinder-, Pferde-, Ziegen- und Schafgattung,
-Geflügelfleisch sowie Schweinefleisch in Hälften werden wie folgt versteigert:
-a.
-
-im Jahr 2005 zu 33 Prozent;
-
-b.
-
-im Jahr 2006 zu 66 Prozent.
-
-2 Die Zahlungsfristen richten sich nach Artikel 19. Bei der Beurteilung, ob Arti-
-
-kel 19 Absatz 1 oder 2 erfüllt ist, wird davon ausgegangen, dass in einer Einfuhrperiode der versteigerte Anteil immer vor dem nach Artikel 32 Absatz 5 ausgenützten Anteil eingeführt wird.
-
-23
-
-[AS 1999 111, 2000 401, 2001 314 2091 Anhang Ziff. 18 2880, 2002 3495]
-
-13
-
-916.341
-Art. 32
-
-Landwirtschaft
-
-Übergangsbestimmungen für die Zuteilung
-der Zollkontingentsanteile in den Jahren 2005 und 2006
-
-1 Die
-
-Zollkontingentsanteile Fleisch und Schlachtnebenprodukte von Tieren der
-Rindergattung ohne zugeschnittene Rindsbinden und von Tieren der Schafgattung
-werden wie folgt zugeteilt:
-a.
-
-im Jahr 2005 zu 10 Prozent nach der Zahl der freien Käufe von inländischen
-Tieren der entsprechenden Gattung ab überwachten öffentlichen Märkten;
-
-b.
-
-im Jahr 2006 zu 10 Prozent nach der Zahl der ersteigerten Tiere der entsprechenden Gattung ab überwachten öffentlichen Märkten in der Bemessungsperiode;
-
-c.
-
-im Jahr 2005 zu 57 und im Jahr 2006 zu 24 Prozent nach der Zahl der
-beschauten Schlachtungen von inländischen Tieren der entsprechenden Gattung in der Bemessungsperiode.
-
-2 Für die Zuteilung der Zollkontingentsanteile nach Absatz 1 Buchstabe a und c
-
-richten sich die Bemessungsperiode, die Definitionen und die Begriffe der Inlandleistung sowie die Anforderungen an die Gesuchstellerinnen und Gesuchsteller nach
-dem bisherigen Recht.
-3 Fleisch und Schlachtnebenprodukte von Tieren der Pferde- und Ziegengattung,
-
-zugeschnittene Rindsbinden sowie Schweinefleisch in Hälften werden im Jahr 2005
-zu 67 und im Jahr 2006 zu 34 Prozent nach bisherigem Recht zugeteilt.
-4 Geflügelfleisch wird im Jahr 2005 zu 67 und im Jahr 2006 zu 34 Prozent nach der
-Inlandleistung gemäss Artikel 33 zugeteilt.
-5 Zollkontingentanteilsinhaberinnen und -inhaber können die vom Bundesamt nach
-
-Artikel 16 festgelegten Einfuhrmengen gemäss der ihnen zugeteilten Zollkontingentsanteile ausnützen.
-Art. 33
-
-Übergangsbestimmungen für die Inlandleistung Geflügelfleisch
-in den Jahren 2005 und 2006
-
-1 Als Inlandleistung gilt die Menge der kontrollierten, direkten Zukäufe (Zukäufe)
-von inländischem Geflügelfleisch nach Schlachtgewicht ab inländischen Schlachtbetrieben, einschliesslich Innereien, ausgenommen Suppenhühner. Geflügelfleischteile und -zubereitungen werden beim Zukauf ab Schlachtbetrieb mit dem Faktor
-1,65 in ganzes Geflügel umgerechnet.
-2 Die Bemessungsperiode der Inlandleistung liegt zwischen dem 1. Oktober und dem
-
-30. September vor der betreffenden Kontingentsperiode.
-3 Gesuche
-
-um Zollkontingentsanteile sind dem Bundesamt bis spätestens zum
-1. November vor Beginn der Kontingentsperiode einzureichen.
-
-4 Die Zollkontingentsanteile werden entsprechend der Inlandleistung der einzelnen
-
-zollkontingentanteilsberechtigten Person an der gesamten rechtmässig geltend
-gemachten Inlandleistung zugeteilt.
-5 Die
-
-Schlachtbetriebe müssen auf Verlangen des Bundesamtes ihren Ausstoss
-anhand des Lebendgewichteingangs belegen.
-
-14
-
-Schlachtviehverordnung
-
-916.341
-
-6 Eine Ersatzabgabe kann je Kontingentsperiode bis maximal 1000 Kilogramm für
-im Inland nicht erhältliche Spezialitäten geleistet werden. Die Abgabe beträgt
-3.15 Franken pro Kilogramm netto und fällt in die allgemeine Bundeskasse.
-
-Art. 34
-
-Übergangsbestimmungen für die Marktabräumung
-
-Die Marktabräumung in Schlachtbetrieben und ab überwachten öffentlichen Märkten richtet sich bis zum 31. Dezember 2006 nach bisherigem Recht.
-Art. 35
-
-Übergangsbestimmungen für Leistungsvereinbarungen
-
-Die Leistungsvereinbarung über die Erfassung der Gesuche um Zollkontingentsanteile und die Durchführung der entsprechenden Kontrollen der Fleisch- und Fleischwarenkategorien 5.71–5.76 und 6.41 wird bis zum 31. Dezember 2005 nach bisherigem Recht weitergeführt.
-Art. 35a24
+Art. 30–3535
+Art. 35a36
 
 Übergangsbestimmungen zur Änderung vom 9. Juni 2006
 
@@ -1037,18 +979,23 @@ Kraft.
 2 Artikel 7 Absatz 2 tritt am 1. Juli 2004 in Kraft.
 3 Artikel 8, 9 und 17 Absatz 3 treten am 1. Januar 2007 in Kraft.
 
-24
+34
+35
+36
 
+14
+
+[AS 1999 111, 2000 401, 2001 314 2091 Anhang Ziff. 18 2880, 2002 3495]
+Aufgehoben durch Ziff. IV 72 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 Eingefügt durch Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Aug. 2006
 (AS 2006 2539).
 
-15
-
 916.341
 
-Landwirtschaft
+Schlachtviehverordnung
 
-Anhang25
+Anhang37
 (Art. 1)
 Tarifnummer
 
@@ -1122,16 +1069,16 @@ Zubereitungen und Konserven von Schweinen
 1602.5011/5099
 Zubereitungen und Konserven von Tieren der Rindergattung
 
-25
-
-16
+37
 
 Bereinigt gemäss Ziff. II der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4913).
 
+15
+
 916.341
 
-Schlachtviehverordnung
+Landwirtschaft
 
 Tarifnummer
 
@@ -1171,10 +1118,4 @@ Geflügelwurstwaren
 Geflügelzubereitungen und Konserven
 (ausgenommen Diät- und Kindernährmittel)
 
-17
-
-916.341
-
-18
-
-Landwirtschaft
+16
