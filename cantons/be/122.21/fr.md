@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.21"
 title: "Verordnung über Aufenthalt und Niederlassung der Ausländer"
 lang: "fr"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/129430/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/129435/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23037"
 format: "pdf"
 ---
@@ -15,19 +15,18 @@ format: "pdf"
 Ordonnance
 concernant le séjour et l'établissement des étrangers
 Le Conseil-exécutif du canton de Berne,
-vu l'article 25, 3e alinéa, de la loi fédérale des 26 mars 1931/8 octobre 1948 sur le séjour et l'établissement
-des étrangers [RS 142.20], l'article 69, 1er alinéa, Li CPS du 6 octobre 1940 [RSB 311.1], ainsi que l'arrêté
-du Conseil fédéral du 20 janvier 1971 concernant la déclaration du départ des étrangers [RS 142.212] et
-l'article 12 du décret du 3 février 1971 sur l'organisation de la Direction de la police [Abrogé, actuellement L
-du 20. 6. 1995 sur l'organisation du Conseil-exécutif et de l'administration; RSB 152.01],
+vu l'article 124, alinéa 2 de la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr) [RS 142.20] et
+l'article 69, alinéa 1 de la loi d'introduction du Code pénal suisse du 6 octobre 1940 (LiCPS) [RSB 311.1],
+[Teneur du 24. 10. 2007]
+
 sur proposition de la Direction de la police,
 arrête:
 I. Autorités et compétence
-Article premier [Teneur du 31. 3. 1993]
+Art. 1 [Teneur du 31. 3. 1993]
 Police cantonale des étrangers
 1 L'Office de la population et des migrations [Teneur du 20. 12. 2000] est l'autorité compétente pour toutes
 
-les affaires touchant à la police des étrangers, y compris les expulsions. [Teneur du 29. 10. 1997]
+les affaires touchant à la police des étrangers. [Teneur du 24. 10. 2007]
 2 Il surveille les offices communaux chargés du contrôle des étrangers.
 3 Il édicte les instructions nécessaires.
 
@@ -37,8 +36,7 @@ Art. 2 [Teneur du 10. 6. 1992]
 Délégation de compétences
 1 Les autorités de police des étrangers des villes de Berne, Bienne et Thoune disposent d'une entière
 
-compétence pour délivrer une autorisation de séjour et d'établissement. Les expulsions restent toutefois
-du ressort de l'Office de la population et des migrations [Teneur du 20. 12. 2000] .
+compétence pour délivrer une autorisation de séjour et d'établissement. [Teneur du 24. 10. 2007]
 2 L'Office de la population et des migrations [Teneur du 20. 12. 2000] peut également autoriser les
 
 contrôles communaux des étrangers à délivrer la première autorisation de séjour aux travailleurs pour
@@ -133,41 +131,20 @@ Voie de service
 règlent en général par l'intermédiaire des offices communaux compétents.
 2 ... [Abrogé le 10. 6. 1992]
 
-Art. 8
+Art. 8 [Teneur du 24. 10. 2007]
 Obligation de communiquer
-1 Les autorités communales sont tenues de signaler à l'Office de la population et des migrations [Teneur
-
-du 20. 12. 2000] les faits propres à rendre la présence d'un étranger indésirable ou contraire aux
-
-prescriptions applicables en la matière.
-2 Les tribunaux pénaux annonceront à l'Office de la population et des migrations [Teneur du 20. 12. 2000] :
-
-–
-
-tous les jugements pénaux et mesures encourus par des ressortissants étrangers;
-
-–
-
-les jugements pénaux rendus contre des citoyens suisses pour infractions aux prescriptions et
-décisions relevant de la police des étrangers.
-
-3 Les autorités administratives signaleront à l'Office de la population et des migrations [Teneur du 20. 12.
-
-2000] toutes les mesures prises à l'égard des étrangers en vertu des dispositions régissant la privation de
-liberté à des fins d'assistance ou en vertu d'autres dispositions du Code civil [RS 210] ou du Code pénal
-[RS 311.0]. Il en sera de même des libérations conditionnelles, mises sous patronage, etc. [Teneur du 10.
-
-6. 1992]
-
+Les autorités communales sont tenues de signaler à l'Office de la population et des migrations les faits
+propres à rendre la présence d'un étranger indésirable ou contraire aux prescriptions applicables en la
+matière.
 Art. 9
-Les offices de l'état civil sont tenus d'annoncer dans les huit jours au contrôle des étrangers de la
-commune tous les changements survenus dans l'état civil d'un étranger.
+... [Abrogé le 24. 10. 2007]
 Art. 10
 Fréquentation des écoles
 1 Le contrôle communal des étrangers est autorisé à requérir périodiquement des autorités scolaires
 
 qu'elles établissent une liste des enfants étrangers qui fréquentent leurs écoles et qu'elles la lui présentent
 au moins au début de chaque semestre scolaire. Il signalera immédiatement à l'Office de la population et
+
 des migrations [Teneur du 20. 12. 2000] les enfants dont les conditions de séjour ne sont pas régularisées.
 2 Le contrôle des étrangers annonce aux autorités scolaires la présence de tous les enfants étrangers en
 
@@ -220,6 +197,7 @@ III. Dispositions spéciales
 Art. 15
 ... [Abrogé le 10. 6. 1992]
 Art. 16
+
 Autorisations de police du commerce et de police sanitaire
 1 L'autorisation délivrée par la police des étrangers en vue de l'exercice d'une activité lucrative ne peut
 
@@ -232,10 +210,7 @@ des étrangers. L'approbation des contrats d'apprentissage est également soumis
 2000] fixera la procédure d'entente avec l'Office cantonal du travail et les offices compétents.
 
 Art. 17
-Main-d'œuvre frontalière
-On entend par frontaliers des étrangers qui, conservant leur domicile à l'étranger, y retournent chaque
-jour et exercent une activité lucrative dans la région du canton appartenant à la zone frontalière. L'exercice
-de cette activité exige un permis de travail pour frontaliers.
+... [Abrogé le 24. 10. 2007]
 Art. 18
 Droit de convoquer
 Les autorités de police des étrangers ont la faculté de convoquer les étrangers et, au besoin, les Suisses
@@ -265,7 +240,6 @@ Tribunal administratif du canton de Berne.
 
 la procédure.
 Art. 18d [Teneur du 23. 10. 1996]
-
 3. Perquisition d'un appartement ou d'autres locaux
 L'autorité judiciaire compétente au sens de l'article 14, 4e alinéa LSEE [RS 142.20] est le juge de
 l'arrestation de la région d'instruction dans laquelle se trouvent l'appartement ou les locaux à
@@ -280,6 +254,7 @@ fondées sur la présente ordonnance.
 refoulement (art. 13a et 13b, 1er al. LSEE) [RS 142.20], une arrestation provisoire en vertu de l'article 47,
 alinéa 2bis de la loi du 5 octobre 1979 sur l'asile [RS 142.31] ainsi qu'une prolongation de la détention en
 vue du refoulement (art. 13b, 2e al. LSEE) ne peuvent pas faire l'objet d'un recours administratif.
+
 3 Recours peut être formé contre les décisions sur recours de la Direction de la police et des affaires
 
 militaires conformément aux dispositions de la loi sur la procédure et la juridiction administratives [RSB
@@ -317,7 +292,6 @@ punissables mentionnés à l'article 23, alinéas 1 à 5 de cette loi, ainsi que
 de l'autorité au sens de l'article 292 du CPS [RS 311.0].
 Art. 25
 Dénonciation
-
 Les autorités en matière de police des étrangers dénonceront au juge les étrangers et les Suisses qui se
 rendent coupables de contravention ou de délit en rapport avec les prescriptions de police des étrangers.
 On peut s'abstenir de dénoncer les étrangers qui sont l'objet de mesures spéciales en matière de police
@@ -328,6 +302,7 @@ La présente ordonnance remplace celle du 12 mai 1959. Elle entrera en vigueur, 
 par le Conseil fédéral, le jour de sa publication dans la feuille officielle [6. 9. 1972]. La Direction de la police
 et des affaires militaires [Teneur du 31. 3. 1993] est chargée de son exécution.
 Berne, 19 juillet 1972
+
 Au nom du Conseil-exécutif,
 le président: Kohler
 le chancelier: Josi
@@ -366,7 +341,6 @@ ROB 98–79; en vigueur dès le 1. 1. 1999
 16.12.1998 O
 ROB 99–6; en vigueur dès le 1. 1. 1999
 16.12.1998 O
-
 ROB 99–7 (art. 150); O sur les communes; en vigueur dès le 1. 1. 1999
 27.10.1999 O
 ROB 99–93 (art. 4); Oi de la loi fédérale sur le recensement fédéral de la population; en vigueur dès le 1.
@@ -378,3 +352,6 @@ de la Direction de la police et des affaires militaires; en vigueur dès le 1. 1
 ROB 06–48; en vigueur dès le 1. 1. 2007
 24.1.2006 O
 ROB 07–27; en vigueur dès le 1. 4. 2007
+
+24.10.2007 O
+ROB 07–122; en vigueur dès le 1. 1. 2008
