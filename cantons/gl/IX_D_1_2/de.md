@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX D/1/2"
 title: "Land- und Alpwirtschaftsverordnung"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/34614/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/34615/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6990"
 format: "pdf"
 ---
@@ -28,7 +28,7 @@ Gegenstand
 Die Verordnung regelt die kantonal eigenständige Förderung der landwirtschaftlichen Produktion und der Vermarktung von landwirtschaftlichen
 Erzeugnissen durch Beiträge, die Bewirtschaftung der Alpen sowie die Duldungspflicht zur Bewirtschaftung von Brachland. Sie regelt zudem den Vollzug der eidgenössischen und kantonalen Agrargesetzgebung, soweit dieser
 nicht in Spezialverordnungen geregelt wird.
-Art. 2
+Art. 2 *
 Förderungsbereiche
 1 Der Kanton kann spezielle umweltschonende Bewirtschaftungsmethoden,
 deren Verbreitung im öffentlichen Interesse liegt, mit Beitragsleistungen an
@@ -38,18 +38,19 @@ Organisationen zur Verbesserung der Qualität von landwirtschaftlichen
 Erzeugnissen mit Beiträgen unterstützen.
 3 Er kann Selbsthilfemassnahmen von bäuerlichen Organisationen zur Förderung des Absatzes von landwirtschaftlichen Erzeugnissen mit Beiträgen
 unterstützen.
-4 Er kann Massnahmen zur Tierzuchtförderung durch kantonale Zuchtorganisationen mit Beiträgen unterstützen.
+4 Er kann Massnahmen kantonaler Tierzuchtorganisationen mit Beiträgen
+unterstützen.
 5 Er fördert die nachhaltige Bewirtschaftung der Viehalpen gemäss dieser
 Verordnung durch Beratung sowie durch den Erlass und die Kontrolle von
 Bewirtschaftungsvorschriften. Überdies kann er förderungswürdige Bewirtschaftungsmethoden nach Absatz 1 und Massnahmen zur Qualitätsverbesserung von alpwirtschaftlichen Produkten nach Absatz 2 unterstützen.
 6 Die Förderung mit Beiträgen erfolgt im Rahmen der bewilligten Kredite.
 1)
-2)
 
 GS I A/1/1
-GS IX D/1/1
 
-7. 5. 2006 – 30/31
+2) GS IX D/1/1
+
+1. 7. 2008 – 33
 
 1
 
@@ -415,7 +416,7 @@ Tiere der Pferdegattung
 0,70
 – andere Fohlen unter dreijährig
 0,50
-7. 5. 2006 – 30/31
+1. 7. 2008 – 33
 
 9
 
@@ -450,11 +451,13 @@ Betriebsformen.
 0,17
 0,00
 
-Änderung der Verordnung:
-RR 21. März 2006 (SBE 9. Bd. Heft 6 S. 000)
+Änderungen der Verordnung:
+RR 21. März 2006 (SBE 9. Bd. Heft 7 S. 406)
 Ingress, Art. 1, 3, 3a (n), 8 Abs. 1 und 2, 9 Abs. 1, 3 und 4, 11 Abs. 2
 und 3 (+), 13 Abs. 1 und 2, 14 Abs. 4, 15 Abs. 1 und 2, 17 Abs. 2, 18
 Abs. 2, 19 Abs. 1– 4, 20, 21 Abs. 4 und 6 (+), 23, 24, 25 in Kraft ab
 Landsgemeinde 2006
+RR 11. Dez. 2007 (SBE 10. Bd. Heft 6 S. 428)
+Art. 2 Abs. 4 in Kraft ab 1. Januar 2008
 
 10
