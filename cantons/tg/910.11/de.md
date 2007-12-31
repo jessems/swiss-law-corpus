@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "910.11"
 title: "Verordnung des Regierungsrates zum Landwirtschaftsgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/87779/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/87780/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17801"
 format: "pdf"
 ---
@@ -27,9 +27,9 @@ Soweit nichts anderes bestimmt ist, obliegt der Vollzug dem Landwirtschaftsamt.
 § 4 3)
 1
 Die Zuständigkeit im Bereich Beratung sowie im fachtechnischen
-Vollzug der Produktionstechnik obliegt dem Landwirtschaftlichen Bildungs- und Beratungszentrum Arenenberg (LBBZ Arenenberg).
+Vollzug der Produktionstechnik obliegt dem Bildungs- und Beratungszentrum Arenenberg (BBZ Arenenberg).
 2
-Das LBBZ Arenenberg führt Fachstellen und Betriebe.
+Das BBZ Arenenberg führt Fachstellen und Betriebe.
 § 5
 1
 Jede Politische Gemeinde führt eine Gemeindestelle für Landwirtschaft
@@ -41,19 +41,18 @@ Departement
 
 Landwirtschaftsamt
 
-LBBZ
-Arenenberg
+BBZ Arenenberg
 
 Gemeindestelle
 für Landwirtschaft
 
 1) SR 910.1
 2) 910.1
-3) Fassung gemäss RRV vom 7. März 2006 betreffend die Änderung der RRV über
+3) Fassung gemäss RRV vom 11. Dezember 2007, in Kraft gesetzt auf den 1. Ja-
 
-die Berufsbildung in Gewerbe, Industrie, Handel und Hauswirtschaft (Berufsbildungsverordnung I), in Kraft gesetzt auf den 1. Januar 2007.
+nuar 2008.
 
-1/2007
+1/2008
 
 1
 
@@ -74,30 +73,21 @@ Organisationen
 
 Produkteförderung
 
-Milchwirtschaftlicher Inspektions- und
-Beratungsdienst
+§ 6
+Als Branchen- und Selbsthilfeorganisationen werden namentlich unterstützt:
+1. 1) Agro Marketing Thurgau AG;
+2. Maschinen- und Betriebshelferringe.
+§ 7
+Gesuche um Beiträge im Rahmen der Produkteförderung im Sinne von
+§ 7 des Gesetzes 2) sind beim Landwirtschaftsamt einzureichen.
+2
+Über Beiträge entscheidet das Departement auf Antrag des Landwirtschaftsamtes.
+1
+
+§ 8 1)
 
 Kennzeichnung
 
-§ 6
-Als Branchen- und Selbsthilfeorganisationen werden namentlich unterstützt:
-1. Verein Agromarketing Thurgau;
-2. Maschinen- und Betriebshelferringe.
-§ 7
-1
-Gesuche um Beiträge im Rahmen der Produkteförderung im Sinne von
-§ 7 des Gesetzes 1) sind beim Landwirtschaftsamt einzureichen.
-2
-Über Beiträge entscheidet das Departement auf Antrag des Landwirtschaftsamtes.
-§ 8
-1
-Der Milchwirtschaftliche Inspektions- und Beratungsdienst (MIBD) ist
-eine Abteilung des Landwirtschaftsamtes.
-2
-Das Labor des MIBD steht dem Veterinäramt zur Diagnostik von Tierseuchen zur Verfügung.
-3
-Inspektoren und Inspektorinnen des MIBD arbeiten mit dem Kantonalen
-Laboratorium zusammen.
 § 9
 1
 Das Departement erlässt die notwendigen Vorschriften zum Vollzug der
@@ -105,11 +95,15 @@ Bestimmungen über die Kennzeichnung von landwirtschaftlichen Erzeugnissen und i
 2
 Vorbehalten bleiben die Bestimmungen der Lebensmittelgesetzgebung.
 
-1) 910.1
+1) Fassung gemäss RRV vom 11. Dezember 2007, in Kraft gesetzt auf den 1. Ja-
+
+nuar 2008.
+
+2) 910.1
 
 2
 
-1/2007
+1/2008
 
 Landwirtschaft - RRV zum G
 
@@ -117,13 +111,13 @@ Landwirtschaft - RRV zum G
 
 III. Beratung und Betriebe 1)
 § 10
-Das LBBZ Arenenberg erfüllt seine Aufgaben gemäss Leistungsauftrag.
+Das BBZ Arenenberg 2) erfüllt seine Aufgaben gemäss Leistungsauftrag.
 § 11
-Die Dienstleistungen des LBBZ Arenenberg stehen auch Einzelpersonen
+Die Dienstleistungen des BBZ Arenenberg 2) stehen auch Einzelpersonen
 oder Gruppen von Personen zur Verfügung.
 § 12 1)
 1
-Dem LBBZ Arenenberg sind ein landwirtschaftlicher und ein obstbaulicher Betrieb sowie eine Gärtnerei angegliedert.
+Dem BBZ Arenenberg 2) sind ein landwirtschaftlicher und ein obstbaulicher Betrieb sowie eine Gärtnerei angegliedert.
 2
 Diese dienen insbesondere der Aus- und Weiterbildung, der angewandten
 Forschung, der Beratung sowie als Anschauungsobjekte für die Öffentlichkeit.
@@ -152,9 +146,11 @@ Gesundheitsdienste
 
 1) Fassung gemäss RRV vom 7. März 2006 betreffend die Änderung der RRV über
 
-die Berufsbildung in Gewerbe, Industrie, Handel und Hauswirtschaft (Berufsbildungsverordnung I), in Kraft gesetzt auf den 1. Januar 2007.
+die Berufsbildung in Gewerbe, Industrie, Handel und Hauswirtschaft
+(Berufsbildungsverordnung I), in Kraft gesetzt auf den 1. Januar 2007.
+2) Fassung gemäss RRV vom 11. Dezember 2007, in Kraft gesetzt auf den 1. Januar 2008.
 
-1/2007
+1/2008
 
 3
 
@@ -164,9 +160,8 @@ Landwirtschaft - RRV zum G
 
 V. Pflanzenschutz und Pflanzenschutzfonds
 1. Pflanzenschutz
-LBBZ Arenenberg, Fachstelle
-Pflanzenschutz
-und Ökologie
+Vollzug, Aus- und
+Weiterbildung
 
 Kontrollierende
 Personen
@@ -176,16 +171,12 @@ Flurkommission
 
 Wirtspflanzen
 
-4
-
-§ 15
+§ 15 1)
 1
-Der fachtechnische Vollzug obliegt dem LBBZ Arenenberg.
+Der fachtechnische Vollzug obliegt dem BBZ Arenenberg mit der entsprechenden Fachstelle.
 2
-Es führt dazu die Fachstelle Pflanzenschutz und Ökologie.
-3
-Die Fachstelle sorgt für die Aus- und Weiterbildung der kontrollierenden
-Personen.
+Die Fachstelle sorgt insbesondere auch für die Aus- und Weiterbildung
+der kontrollierenden Personen.
 § 16
 1
 Die kontrollierenden Personen haben im Rahmen ihrer Kontrolltätigkeit
@@ -213,12 +204,23 @@ sind zuständig:
 Staatsstrassen;
 3. die Gemeinde für die Pflanzen in Hausgärten und entlang von
 Gemeindestrassen;
-4. die nebenamtlichen Kontrolleure und Kontrolleurinnen für die landwirtschaftlichen und gartenbaulichen Kulturen sowie für das übrige
-Gebiet.
 
-1/2007
+1) Fassung gemäss RRV vom 11. Dezember 2007, in Kraft gesetzt auf den 1. Ja-
+
+nuar 2008.
+
+4
+
+1/2008
 
 Landwirtschaft - RRV zum G
+
+4.
+
+910.11
+
+die nebenamtlichen Kontrolleure und Kontrolleurinnen für die landwirtschaftlichen und gartenbaulichen Kulturen sowie für das übrige
+Gebiet.
 
 § 18a 1)
 1
@@ -230,8 +232,6 @@ geeignete Bekämpfungsmassnahmen anordnen, insbesondere:
 1. das Vernichten befallener oder befallsverdächtiger Pflanzen;
 2. das Entfernen vorbestehender Wirtspflanzen, die eine konkrete
 Gefährdung für Obstkulturen und Obstgärten darstellen.
-
-910.11
 
 Bekämpfung
 des Feuerbrandes
@@ -252,10 +252,6 @@ betragen je ein Drittel des gesamten Beitrages.
 
 § 21
 Die Beiträge der einzelnen Gemeinden bemessen sich nach der Wohnbevölkerung.
-§ 22
-Beitragspflichtig sind Bewirtschaftende mit einer Nutzfläche von mindestens einer Hektare bei landwirtschaftlich und gartenbaulich genutztem
-Boden sowie 0,5 Hektaren bei Spezialkulturen wie Obst, Reben und
-Beeren.
 
 Zweck
 
@@ -265,28 +261,19 @@ gesamter Beitrag
 Beiträge der
 Gemeinden
 
-Beitragspflicht
-
 1) Fassung gemäss RRV vom 11. Dezember 2001.
 2) 910.1
 
-1/2007
+1/2008
 
 5
 
 910.11
 
-Landwirtschaft - RRV zum G
+Beitragspflicht
 
 Beiträge
 der Bewirtschaftenden
-
-§ 23
-Die Beiträge der einzelnen Bewirtschaftenden bemessen sich nach der
-Nutzfläche.
-2
-Für Spezialkulturen im Sinne des Bundesrechtes werden entsprechend
-der Ertragskraft höhere Beiträge erhoben.
 
 Ausschluss des
 Entschädigungsanspruchs
@@ -298,10 +285,18 @@ Schadenvergütung
 Kürzung oder
 Verweigerung
 
-Zahlungen an
-Vorbeugung
-und Bekämpfung
+Landwirtschaft - RRV zum G
 
+§ 22
+Beitragspflichtig sind Bewirtschaftende mit einer Nutzfläche von mindestens einer Hektare bei landwirtschaftlich und gartenbaulich genutztem
+Boden sowie 0,5 Hektaren bei Spezialkulturen wie Obst, Reben und
+Beeren.
+§ 23
+Die Beiträge der einzelnen Bewirtschaftenden bemessen sich nach der
+Nutzfläche.
+2
+Für Spezialkulturen im Sinne des Bundesrechtes werden entsprechend
+der Ertragskraft höhere Beiträge erhoben.
 1
 
 § 24
@@ -326,21 +321,26 @@ Schäden nach Massgabe von § 15 Absatz 2 des Gesetzes 1).
 2
 Der Regierungsrat bezeichnet die gefährdeten Gebiete und die anfälligen
 Kulturen.
+
+1) 910.1
+
+6
+
+1/2008
+
+Landwirtschaft - RRV zum G
+
 § 28
 1
 Über Zahlungen an Vorbeuge- und Bekämpfungsmassnahmen entscheidet das Landwirtschaftsamt auf Antrag der Fachstelle.
 2
 Massgebend sind die Bestimmungen und Ansätze des Bundes.
 
-1) 910.1
-
-6
-
-1/2007
-
-Landwirtschaft - RRV zum G
-
 910.11
+
+Zahlungen an
+Vorbeugung
+und Bekämpfung
 
 VI. Vollzug von Bundesrecht
 1. Direktzahlungen
@@ -348,7 +348,7 @@ VI. Vollzug von Bundesrecht
 Das Landwirtschaftsamt führt die notwendigen Erhebungen und Berechnungen durch und besorgt die Auszahlungen.
 § 30
 1
-Im Auftrag des Landwirtschaftsamtes führen das LBBZ Arenenberg mit
+Im Auftrag des Landwirtschaftsamtes führen das BBZ Arenenberg 1) mit
 seiner Kontrollstelle für Ökomassnahmen und Labelproduktion (KOL)
 sowie andere akkreditierte Kontroll- oder Inspektionsstellen die vom
 Bund vorgeschriebenen Kontrollen durch.
@@ -362,17 +362,44 @@ Auszahlungen
 Kontrollen
 
 2. Weinwirtschaft
-§ 31
+§ 31 1)
 1
-Der fachtechnische Vollzug obliegt dem LBBZ Arenenberg.
+Der fachtechnische Vollzug sowie der Vollzug der Bestimmungen über
+die kontrollierte Ursprungsbezeichnung (Appellation d’origine contrôlée,
+AOC) obliegt dem BBZ Arenenberg mit der entsprechenden Fachstelle.
+Die Fachstelle erlässt die entsprechenden Weisungen.
 2
-Es führt dazu die Fachstelle Obst- und Rebbau.
-§ 32
-1
-Die Fachstelle führt den Rebbaukataster.
+Dem Kantonalen Laboratorium obliegt die Buch- und Kellerkontrolle
+bei jenen Weinproduktionsbetrieben, die ihre eigenen Produkte
+verarbeiten und verkaufen und jährlich weniger als 20 hl zukaufen.
+
+Vollzug
+
+1) Fassung gemäss RRV vom 11. Dezember 2007, in Kraft gesetzt auf den 1. Ja-
+
+nuar 2008.
+
+1/2008
+
+7
+
+910.11
+
+Landwirtschaft - RRV zum G
+
+Rebbaukataster,
+Rebsortenliste
+
+§ 32 1)
+Die Fachstelle führt den Rebbaukataster und die Rebsortenliste.
 2
 Flächen können aus dem Kataster gelöscht werden, wenn sie überbaut
 oder seit mehr als fünf Jahren nicht mehr bestockt sind.
+
+Neupflanzungen
+
+1
+
 § 33
 1
 Über Bewilligungen für Neupflanzungen entscheidet das Landwirtschaftsamt auf Antrag der Fachstelle und nach Anhörung des Amtes für
@@ -383,90 +410,171 @@ Das Landwirtschaftsamt erlässt die Bewilligungskriterien.
 Die Fachstelle nimmt die Gesuche entgegen und holt Stellungnahmen
 der Berufsorganisationen ein.
 
-1/2007
-
-LBBZ
-Arenenberg,
-Fachstelle Obstund Rebbau
-
-Rebbaukataster
-
-Neupflanzungen
-
-7
-
-910.11
-
-Landwirtschaft - RRV zum G
-
 Erneuerungen
 
 § 34
 Erneuerungen von Rebflächen sind jeweils bis zum 31. Mai der Fachstelle
 zu melden.
 
-Weinlesekontrolle
+Weinlesekontroll
+e
 
-Weinproduktion
+§ 35
+1
+Die Fachstelle organisiert die Weinlesekontrolle, setzt die kontrollierenden Personen ein und sorgt für deren Aus- und Weiterbildung.
+2
+Die Kosten der Weinlesekontrolle trägt das BBZ Arenenberg 1).
+
+Gebietsbezeichnungen
+
+Meldepflicht
+
+§ 36 1)
+In den Anhängen zu dieser Verordnung werden festgelegt:
+1. Weinproduktionsgebiete (Anhang 1);
+2. kontrollierte Ursprungsbezeichnungen nach Gemeinden (Anhang 2);
+3. kontrollierte Ursprungsbezeichnungen nach Reblagen (Anhang 3).
+§ 36a 1)
+Wein erzeugende Betriebe, welche kontrollierte Ursprungsbezeichnungen
+verwenden wollen, haben sich bei der Fachstelle anzumelden.
+
+1) Fassung gemäss RRV vom 11. Dezember 2007, in Kraft gesetzt auf den 1. Ja-
+
+nuar 2008.
+
+8
+
+1/2008
+
+Landwirtschaft - RRV zum G
+
+§ 36b 1)
+Die zugelassenen Methoden des Anbaus und der Weinbereitung richten
+sich nach der guten önologischen Praxis und der Lebensmittelgesetzgebung.
+§ 36c 1)
+1
+Weine mit kontrollierter Ursprungsbezeichnung nach Gemeinde müssen
+mehr als zur Hälfte aus der betreffenden Gemeinde und im restlichen Teil
+aus dem gleichen Produktionsgebiet stammen.
+2
+Weine mit kontrollierter Ursprungsbezeichnung nach Reblage dürfen
+nicht verschnitten werden.
+§ 36d 1)
+1
+Der Wein ist mit der kontrollierten Ursprungsbezeichnung nach Gemeinde oder Reblage zu bezeichnen, ergänzt mit dem Begriff „Kontrollierte Ursprungsbezeichnung“ oder „Appellation d’origine contrôlée“.
+2
+Zusätzlich oder anstelle eines dieser Begriffe kann die Abkürzung
+„AOC“ verwendet werden.
+§ 36e 1)
+1
+Weine, die eine kontrollierte Ursprungsbezeichnung beanspruchen,
+werden einer Analyse und sensorischen Prüfung unterzogen. Analyse und
+Prüfung erfolgen am verkaufsfertigen Wein und gelten für das betreffende
+Los.
+2
+Die Analyse umfasst mindestens den Alkoholgehalt und die gesamte
+schweflige Säure.
+3
+Die sensorische Prüfung umfasst Aussehen, Geruch, Geschmack und Gesamteindruck.
+4
+Die Betriebe sind verpflichtet, ihre Weine kostenlos zur Verfügung zu
+stellen.
+§ 36f 1)
+1
+Die Fachstelle informiert die Betriebe über das Ergebnis der Prüfung.
+2
+Genügt ein Los Wein den Anforderungen nicht, wird es von der Verwendung der kontrollierten Ursprungsbezeichnung ausgeschlossen.
+
+910.11
+
+Anbaumethoden,
+Weinbereitung
 
 Mischverhältnis
 
-Phantasiebezeichnungen
+Wein mit
+kontrollierter
+Ursprungsbezeichnung
+
+Analyse und
+sensorische
+Prüfung
+
+Ergebnis der
+Prüfung,
+Ausschluss
+
+1) Fassung gemäss RRV vom 11. Dezember 2007, in Kraft gesetzt auf den 1. Ja-
+
+nuar 2008.
+
+1/2008
+
+9
+
+910.11
+
+Landwirtschaft - RRV zum G
+
+Der Entscheid der Fachstelle kann mit Einsprache an das Landwirtschaftsamt weitergezogen werden.
+3
+
+Kostenpflicht,
+Gebührentarif
+
+§ 36g 1)
+1
+Das Analyse- und Prüfungsverfahren für Weine mit kontrollierter Ursprungsbezeichnung ist kostenpflichtig.
+2
+Das BBZ Arenenberg erlässt einen Gebührentarif.
+
+Grenzübergreifende
+Rebflächen
+
+§ 36h 1)
+Bei Rebflächen, die sich über die Kantonsgrenze hinaus erstrecken, kann
+das Departement die Verwendung einer Thurgauer Ursprungsbezeichnung
+für die ganze Rebfläche bewilligen, sofern eine entsprechende geographische Einheit gegeben ist.
+
+Wein mit
+Fantasiebezeichnung
 
 Mengenbegrenzung,
 Mindestzuckergehalt
 
-§ 35
-Die Fachstelle organisiert die Weinlesekontrolle, setzt die kontrollierenden Personen ein und sorgt für deren Aus- und Weiterbildung.
-2
-Die Kosten der Weinlesekontrolle trägt das LBBZ Arenenberg.
+§ 36i 1)
 1
-
-§ 36
-In den Anhängen zu dieser Verordnung werden festgelegt:
-1. Weinproduktionsgebiete (Anhang 1);
-2. Ursprungsbezeichnungen nach Gemeinden (Anhang 2);
-3. Ursprungsbezeichnungen nach Reblagen (Anhang 3).
-§ 36a 1)
-1
-Weine mit Ursprungsbezeichnungen nach Gemeinden müssen zu
-mindestens 51 Prozent aus der betreffenden Gemeinde stammen.
+Fantasiebezeichnungen für Wein sind zulässig, sofern sie keine Ursprungs- oder Herkunftsbezeichnungen vortäuschen und die Anforderungen der eidgenössischen Lebensmittelgesetzgebung eingehalten sind.
 2
-Der zugemischte Wein muss unter Vorbehalt der eidgenössischen Lebensmittelverordnung 2) aus dem gleichen Produktionsgebiet stammen.
-§ 36b 1)
-1
-Phantasiebezeichnungen für Weine sind zulässig, sofern sie keine
-Ursprungs- oder Herkunftsbezeichnungen vortäuschen und die Anforderungen der eidgenössischen Lebensmittelverordnung 2) eingehalten sind.
-2
-Verboten sind insbesondere geographische Bezeichnungen, Abbildungen
-oder Begriffe mit Ähnlichkeiten zu Reblagen gemäss Anhang 3.
+Nicht zulässig sind insbesondere geografische Bezeichnungen, Abbildungen oder Begriffe mit Ähnlichkeiten zu kontrollierten Ursprungsbezeichnungen nach Gemeinden oder nach Reblagen.
 § 37
 1
 Das Landwirtschaftsamt legt die Höchstmengen und die Mindestzuckergehalte fest.
 2
 Die Festlegung erfolgt auf Antrag der Fachstelle, welche die Berufsorganisationen anhört.
 
-1) Fassung gemäss RRV vom 11. Dezember 2001.
-2) SR 817.02
-
-8
-
-1/2007
-
-Landwirtschaft - RRV zum G
-
-910.11
-
 3. Investitionskredite und Betriebshilfe
+Vollzugsübertragung
+
 § 38
 1
 Der Vollzug der bundesrechtlichen Bestimmungen über die Gewährung
 von Investitionskrediten und Betriebshilfedarlehen wird der Genossenschaft für landwirtschaftliche Investitionskredite und Betriebshilfe (GLIB)
 übertragen.
-2
-Das Departement beaufsichtigt den Vollzug und kann Weisungen erteilen.
+1) Fassung gemäss RRV vom 11. Dezember 2007, in Kraft gesetzt auf den 1. Ja-
 
-Vollzugsübertragung
+nuar 2008.
+
+10
+
+1/2008
+
+Landwirtschaft - RRV zum G
+
+910.11
+
+Das Departement beaufsichtigt den Vollzug und kann Weisungen erteilen.
+2
 
 § 39
 1
@@ -487,48 +595,40 @@ Kantonsvertretung
 
 § 41
 Die Statuten der GLIB bedürfen der Genehmigung durch den Regierungsrat.
+
+Genehmigungsund Mitteilungspflicht
+
 § 42
 Die Anstellungs- und Besoldungsbedingungen richten sich nach den
 Bestimmungen für das Staatspersonal.
+
+Personelles
+
 § 43 1)
 Die Haftung der GLIB sowie die Verantwortlichkeit ihrer Organe und
 Angestellten richten sich nach dem Gesetz über die Verantwortlichkeit
 (Verantwortlichkeitsgesetz) 2).
 
-Genehmigungsund Mitteilungspflicht
-
-Personelles
-
 Haftung
+
+VII. Schlussbestimmungen
+§ 44 3)
+§ 45
+Das Landwirtschaftsgesetz vom 25. Oktober 2000 und diese Verordnung
+treten auf den 1. Mai 2001 in Kraft.
+
+Inkrafttreten
 
 1) Fassung gemäss RRV über die Rechtsstellung des Staatspersonals vom 9. De-
 
 zember 2003 (177.112), in Kraft gesetzt auf den 1. Juni 2004.
 
 2) 170.3
+3) Aufhebung bisherigen Rechtes, ABl. 2001, Seite 928 f.
 
-1/2007
+1/2008
 
-9
-
-910.11
-
-Landwirtschaft - RRV zum G
-
-VII. Schlussbestimmungen
-§ 44 1)
-
-Inkrafttreten
-
-§ 45
-Das Landwirtschaftsgesetz vom 25. Oktober 2000 und diese Verordnung
-treten auf den 1. Mai 2001 in Kraft.
-
-1) Aufhebung bisherigen Rechtes, ABl. 2001, Seite 928 f.
-
-10
-
-1/2007
+11
 
 910.11
 
@@ -541,82 +641,117 @@ Anhang 1
 Weinproduktionsgebiete gemäss § 36 Ziffer 1
 Produktionsgebiet
 
-Politische oder Einheitsgemeinden
+Politische Gemeinden
 
-Produktionsgebiet I
+Produktionsgebiet
+(Unteres Thurtal)
 
-Aadorf, Basadingen-Schlattingen, Frauenfeld,
-Herdern, Hüttwilen, Lommis, Neunforn, Pfyn,
-Stettfurt, Uesslingen-Buch, Warth-Weiningen.
+I Aadorf, Basadingen-Schlattingen, Diessenhofen,
+Frauenfeld, Herdern, Hüttwilen, Lommis,
+Neunforn, Pfyn, Stettfurt, Uesslingen-Buch,
+Warth-Weiningen
 
-Produktionsgebiet II
+Produktionsgebiet
+(Oberes Thurtal)
 
-Amlikon-Bissegg, Amriswil, Berg, Erlen, Märstetten, Sulgen, Weinfelden.
+II Amlikon-Bissegg, Amriswil, Berg, Erlen, Märstetten, Romanshorn, Sulgen, Weinfelden
 
-Produktionsgebiet III
+Produktionsgebiet III Berlingen, Ermatingen, Eschenz, Kreuzlingen,
+Mammern, Salenstein, Steckborn, Tägerwilen
+(Untersee)
 
-Berlingen, Diessenhofen, Ermatingen, Eschenz,
-Kreuzlingen, Mammern, Salenstein, Steckborn,
-Tägerwilen.
+1) Fassung gemäss RRV vom 11. Dezember 2007, in Kraft gesetzt auf den 1. Ja-
 
-Weine aus dem Produktionsgebiet III können die Bezeichnung Bodenseewein tragen.
+nuar 2008.
 
-1) Fassung gemäss RRV vom 11. Dezember 2001.
+12
 
-1/2007
-
-11
+1/2008
 
 910.11
 
 Landwirtschaft - RRV zum G
 
 Anhang 2
-Ursprungsbezeichnungen nach Gemeinden gemäss § 36
-Ziffer 2
-Weine können den Namen derjenigen Politischen Gemeinde tragen, aus
-der die Trauben stammen.
-Daneben können folgende Namen ehemaliger Gemeinden und Ortsteile
-verwendet werden, wenn die Trauben aus dem betreffenden Gebiet
-stammen:
-Politische oder Einheitsgemeinde
 
-Ehemalige Gemeinde oder Ortsteil
+1)
+
+Kontrollierte Ursprungsbezeichnungen nach Gemeinden
+gemäss § 36 Ziffer 2
+Politische Gemeinde
+
+Zugelassene Bezeichnungen nach
+ehemaligen Gemeinden oder Ortsteilen
 
 Aadorf
+Amlikon-Bissegg
 Amriswil
 Basadingen-Schlattingen
 
 Ettenhausen
+
+Berg
+Berlingen
+Diessenhofen
+Erlen
+Ermatingen
+Eschenz
+Frauenfeld
+Herdern
+Hüttwilen
+Kreuzlingen
+Lommis
+Mammern
+Märstetten
+Neunforn
+Pfyn
+Romanshorn
+Salenstein
+Schlattingen
+
 Hagenwil
 Basadingen
 Schlattingen
 Mauren
+
 Götighofen
 Triboltingen
+
 Nussbaumen
 Weingarten
 Ottoberg
+Niederneunforn
+Oberneunforn
 Dettighofen
+
+1) Fassung gemäss RRV vom 11. Dezember 2007, in Kraft gesetzt auf den 1. Ja-
+
+nuar 2008.
+
+1/2008
+
+13
+
+910.11
+
+Landwirtschaft - RRV zum G
+
+Steckborn
+Stettfurt
+Sulgen
+Tägerwilen
+Uesslingen-Buch
+Warth-Weiningen
+Weinfelden
+
+14
+
 Götighofen
 Iselisberg
 Dietingen
 Ottoberg
 
-Berg
-Erlen
-Ermatingen
-Hüttwilen
-Lommis
-Märstetten
-Pfyn
-Sulgen
-Uesslingen-Buch
-Weinfelden
-
-12
-
-1/2007
+1/2008
 
 910.11
 
@@ -626,20 +761,20 @@ Anhang 3
 
 1)
 
-Ursprungsbezeichnungen nach Reblagen gemäss § 36
-Ziffer 3
-Politische oder
-Einheitsgemeinde
+Kontrollierte Ursprungsbezeichnungen nach Reblagen
+gemäss § 36 Ziffer 3
+Politische
+Gemeinde
 
 Reblage
 
-Rebfläche
+Fläche
 (Aren)
 
 Flurname oder
 geographische Lage
 
-Amriswil 2)
+Amriswil
 
 Egg
 
@@ -652,7 +787,7 @@ BasadingenSchlattingen
 
 Herrenberg
 
-0600 3)
+0600 2)
 
 Herrenberg und
 Rodenberg
@@ -661,9 +796,9 @@ Berlingen
 
 Sändli
 
-0044
+0059
 
-Sändli
+Parzellen 217 und 218
 
 Diessenhofen
 
@@ -671,7 +806,7 @@ St. Katharinental
 
 0040
 
-an der Strasse
+an Strasse
 DiessenhofenFeuerthalen
 
 Ermatingen
@@ -687,12 +822,6 @@ Klingler
 0180
 
 östlich Ermatingen
-
-Eschenz
-
-Frauenfeld
-
-Herdern
 
 Westerfeld
 
@@ -710,7 +839,7 @@ Entenstall
 
 0180
 
-an der Strasse nach
+an Strasse nach
 Eppenberg
 
 Guggenhürli
@@ -735,30 +864,38 @@ Kalchrain
 
 0300
 
-an der Strasse HerdernEschenz
+an Strasse HerdernEschenz
+
+Eschenz
+
+Frauenfeld
+
+Herdern
 
 Schlossgut Herdern 0254
 
 Schlosswiese
 
-1) Fassung gemäss RRV vom 11. Dezember 2001.
-2) Fassung gemäss RRV vom 3. Dezember 2002.
-3) Die Auslese der besten Trauben aus diesen Reblagen ergibt den Lagenwein.
+1) Fassung gemäss RRV vom 11. Dezember 2007, in Kraft gesetzt auf den 1. Ja-
 
-1/2007
+nuar 2008.
 
-13
+2) Die Auslese der besten Trauben aus diesen Reblagen ergibt den Lagenwein.
+
+1/2008
+
+15
 
 910.11
 
 Landwirtschaft - RRV zum G
 
-Politische oder
-Einheitsgemeinde
+Politische
+Gemeinde
 
 Reblage
 
-Rebfläche
+Fläche
 (Aren)
 
 Flurname oder
@@ -770,7 +907,7 @@ Guggenhüsli
 
 0600 1)
 
-Halde, Lussi und Breiti
+Halde, Lussi, Breiti
 
 Stadtschryber
 
@@ -778,7 +915,7 @@ Stadtschryber
 
 östlich Hüttwilen
 
-St. Anna-Ölenberg 0300
+St. Anna-Ölenberg 0140
 
 Ölenberg bei
 Nussbaumen
@@ -804,6 +941,17 @@ Steig
 
 Steig östlich
 Weingarten
+
+Märstetten
+
+Schnellberg
+
+454545
+5
+
+Parzellen 933, 934,
+935, 861, 857 und
+1184
 
 Neunforn
 
@@ -849,8 +997,7 @@ Fröhlichshalde
 
 0110
 
-an der Strasse
-Dettighofen-Pfyn
+an Strasse PfynDettighofen
 
 Salenstein
 
@@ -874,8 +1021,6 @@ Tal
 
 Tal
 
-Stettfurt
-
 Schloss
 Sonnenberg
 
@@ -897,37 +1042,37 @@ Hohenfels
 Hohenfels bei
 Götighofen
 
-Buchenhalde
-
-0350
-
-Buchenberg bei
-Götighofen
+Stettfurt
 
 Sulgen
 
 1) Die Auslese der besten Trauben aus diesen Reblagen ergibt den Lagenwein.
 
-14
+16
 
-1/2007
+1/2008
 
 910.11
 
 Landwirtschaft - RRV zum G
 
-Politische oder
-Einheitsgemeinde
+Politische
+Gemeinde
 
 Reblage
 
-Rebfläche
+Fläche
 (Aren)
 
 Flurname oder
 geographische Lage
 
-Sulgen
+Buchenberg
+
+0350
+
+Buchenberg bei
+Götighofen
 
 Schützenhalde
 
@@ -999,7 +1144,6 @@ Thurberg
 0165
 
 unterhalb Restaurant
-Thurberg
 
 Chlosterwingert
 
@@ -1026,13 +1170,6 @@ Bachtobel
 
 Schlossgut Bachtobel
 
-Bachtobel
-
-0600 1)
-
-entlang
-Bachtobelstrasse
-
 Uesslingen-Buch Steigässli
 
 WarthWeiningen
@@ -1041,9 +1178,47 @@ Weinfelden
 
 1) Die Auslese der besten Trauben aus diesen Reblagen ergibt den Lagenwein.
 
-1/2007
+1/2008
 
-15
+17
+
+910.11
+
+Landwirtschaft - RRV zum G
+
+Politische
+Gemeinde
+
+Reblage
+
+Fläche
+(Aren)
+
+Flurname oder
+geographische Lage
+
+Bachtobel
+
+1000 1)
+
+Bachtobel
+
+Schloss Weinfelden 11600
+
+Schlosshalde
+Weinfelden
+
+Hagholz
+
+Reblagen im Hagholz
+
+3300
+
+1) Die Auslese der besten Trauben aus diesen Reblagen ergibt den Lagenwein.
+
+18
+
+1/2008
 
 910.11
 
@@ -1073,6 +1248,6 @@ eingehalten wird.
 
 1) Fassung gemäss RRV vom 11. Dezember 2001.
 
-16
+1/2008
 
-1/2007
+19
