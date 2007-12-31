@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "178.101"
 title: "Reglement betreffend das Notariatsgesetz"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/95850/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/95853/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18940"
 format: "pdf"
 ---
@@ -15,6 +15,7 @@ format: "pdf"
 Reglement
 betreffend das Notariatsgesetz
 vom 7. September 2005
+______________________________________________________________
 
 Der Staatsrat des Kantons Wallis
 eingesehen die Artikel 57 Absatz 1 der Verfassung des Kantons Wallis und
@@ -70,8 +71,11 @@ Der Praktikumsmeister vergewissert sich, dass der Praktikant den in Artikel
 4
 Er gewährt ihm die für den Besuch von Lehrgängen und Seminaren notwendigen Erleichterungen.
 Art. 4
+
 c) Praktikumsbestätigungen
+
 1
+
 Der Praktikumsmeister hat alle sechs Monate und in eigener Verantwortung
 für das zuständige Departement ein von diesem ausgehändigtes Formular
 betreffend den Fortgang des Praktikums auszufüllen.
@@ -88,8 +92,10 @@ b) die für seine Ausbildung organisierten Lehrgänge und Seminare zu besuchen, 
 c) ein Praktikum bei einem Grundbuchamt oder einem Handelsregister zu
 absolvieren.
 Art. 6
-Ausbildungskurse
 1
+
+Ausbildungskurse
+
 Der Notarenverband legt die Liste der obligatorischen Ausbildungskurse
 fest. Das Departement gewährleistet gegenüber den Praktikanten den verwaltungsgerechten Ablauf.
 2
@@ -124,7 +130,7 @@ Das Departement entscheidet erstinstanzlich über die Zulassung eines Kandidaten
 Zulassungsgesuche sind schriftlich an das Departement zu richten. Für die
 Frühjahrssession bis spätestens am 1. April und für die Herbstsession bis spätestens am 1. Oktober.
 3
-Sie werden nur bewilligt, wenn mittels Überp rüfung festgestellt wurde, dass
+Sie werden nur bewilligt, wenn mittels Überprüfung festgestellt wurde, dass
 die Bedingungen nach Einsicht in die Praktikumsbestätigungen im Sinne von
 Artikel 4 erfüllt sind und eine Gebühr von 1'200 Franken für die Organisation
 der mündlichen und schriftlichen Prüfungen bezahlt ist. Bei Nichtbestehen der
@@ -247,26 +253,21 @@ betreffend die Bewertung der Prüfungen mit.
 Der Kandidat, der die mündliche Prüfung nicht bestanden hat, muss die
 schriftliche Prüfung nicht wiederholen, wenn er in sämtlichen Gebieten der
 schriftlichen Prüfung eine genügende Note erreicht hat.
-Art. 20
+Art. 201
 Beschwerde
 1
 Gegen Entscheide des Departements und der Kommission kann beim Staatsrat Beschwerde geführt werden.
 2
-Die Beschwerdeinstanz:
-a) beschränkt ihre Kontrolle auf die Frage der Willkür in Bezug auf die Beurteilung der Prüfungsarbeiten;
-b) verfügt über eine umfassende Kognition, wenn sich die Beschwerde auf
-die Anwendung oder die Auslegung einer gesetzlichen oder reglementarischen Bestimmung bezieht, oder wenn der Beschwerdeführer einen Verfahrensfehler rügt.
-
-178.101
--63
-
+Aufgehoben
+3
 Unter Vorbehalt besonderer Bestimmungen des Notariatsgesetzes oder dieses Reglements wird das Verfahren durch das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege geregelt.
 4
 Der Kandidat, der sich auf die Verletzung einer gesetzlichen oder reglementarischen Bestimmung berufen will, die sich vor oder während der Prüfung
 ereignet haben soll, hat dies bei Verwirkungsfolge sofort nach deren Kenntnis
 geltend zu machen.
-Art. 21
-Erteilung des Diploms
+
+178.101
+-6Art. 21 Erteilung des Diploms
 Die Erteilung des Diploms berechtigt zur Erhebung einer Gebühr von 100
 Franken.
 
@@ -301,10 +302,7 @@ Vereidigung
 Die Berufsausübungsbewilligung, welche das Statut einer Amtsperson verleiht, wird in einer Staatsratssitzung erteilt. Aufgrund seiner Auswahl leistet
 der Notar folgenden Eid oder feierliches Versprechen, das vom Präsidenten
 des Staatsrates verlesen wird:
-«Ich schöre im Namen Gottes / Ich verspreche bei meiner Ehre den mir anvertrauten Beruf des Notar gewissenhaft auszuüben, die Gesetze genau zu beach-
-
-178.101
--7ten und die mir übertragenen Pflichten mit aller Würde, Genauigkeit und Aufrichtigkeit wahrzunehmen.»
+«Ich schöre im Namen Gottes / Ich verspreche bei meiner Ehre den mir anvertrauten Beruf des Notar gewissenhaft auszuüben, die Gesetze genau zu beachten und die mir übertragenen Pflichten mit aller Würde, Genauigkeit und Aufrichtigkeit wahrzunehmen.»
 Diese Verlesung erwidert der Notar mit erhobener Hand mit den Worten: «Ich
 schwöre» oder «Ich verspreche».
 Art. 25
@@ -312,7 +310,10 @@ Siegel
 1
 Jeder Notar, welcher das Statut einer Amtsperson inne hat, erhält von der
 Staatskanzlei auf seine Kosten ein Siegel, das auf allen Urschriften, die den
-Beteiligten ausgehändigt werden und auf allen Ausfertigungen von Urschriften, sowie auf allen Anmeldungen, die er auf Grund seines Berufes vornehmen muss neben seiner Unterschrift anzubringen ist.
+Beteiligten ausgehändigt werden und auf allen Ausfertigungen von Urschrif-
+
+178.101
+-7ten, sowie auf allen Anmeldungen, die er auf Grund seines Berufes vornehmen muss neben seiner Unterschrift anzubringen ist.
 2
 Das Siegel trägt das Kantonswappen, den Namen und Vornamen des Notars,
 die Bezeichnung „Notar“ und den Wohnort.
@@ -348,10 +349,7 @@ Zweitsitz
 1
 Die Eröffnung eines Zweitsitzes unterliegt der Bewilligung durch das Departement. Dieses hört vorher die Aufsichtskammer über die Notare an, die sich
 insbesondere zum öffentlichen Interesse des Gesuchs äussert.
-
-178.101
--82
-
+2
 Der Zweitsitz muss die Voraussetzungen von Artikel 18 Absatz 1 des Notariatsgesetzes erfüllen.
 3
 Die Bewilligung zur Eröffnung eines Zweitsitzes gibt keinen Anspruch auf
@@ -363,7 +361,10 @@ Notariatsgesetzes sind auch für die Eröffnung eines Zweitsitzes anwendbar.
 5
 Die Adresse des Zweitsitzes kann auf dem Briefkopf des Notars aufgeführt
 werden.
-6
+
+178.101
+-86
+
 Der Inspektor des Bezirks, in welchem sich der Hauptsitz befindet, führt die
 Inspektion des Zweitsitzes durch.
 7
@@ -400,10 +401,7 @@ Ausserordentliche Inspektion
 1
 Die Inspektoren können jederzeit weitere Inspektionen gemäss Artikel 63
 Absatz 2 des Notariatsgesetzes durchführen.
-
-178.101
--92
-
+2
 Der Inspektor stellt dem Departement und dem betroffenen Notar spätestens
 30 Tage nach erfolgter Kontrolle den ausserordentlichen Inspektionsbericht
 zu.
@@ -415,7 +413,9 @@ Art. 32
 Herkunftsbezeichnung des Grundstücks
 Der Notar bestätigt in der Urkunde durch die Belegsnummer die Herkunft
 jeder Liegenschaft.
-Art. 33
+
+178.101
+-9Art. 33
 Gesetzliches Grundpfandrecht
 Der Notar bestätigt in der Urkunde dass er die Parteien über das Bestehen und
 die Auswirkungen möglicher bestehender gesetzlicher Grundpfandrechte
@@ -448,9 +448,7 @@ Art. 37
 Fernbeurkundung
 Die Fernbeurkundung wird in einem besonderen Reglement des Staatsrates
 geregelt und zur Genehmigung dem eidgenössischen Justiz- und Polizeidepartement unterbreitet. In der Zwischenzeit kann der Notar keine Fernbeurkundungen vornehmen.
-
-178.101
-- 10 Art. 38
+Art. 38
 Paginierung der Urkunden
 1
 Jede Urschrift wird paginiert und die Seitenanzahl wird angegeben.
@@ -463,7 +461,10 @@ Art. 39
 Form
 1
 Die Beträge der Gebühren werden unter getrennten Rubriken für jede Gebührenart eingetragen.
-2
+
+178.101
+- 10 2
+
 Im Weiteren legt das Minuteninspektorat der Notare die Form der Verzeichnisse fest. Sie ist obligatorisch.
 Art. 40
 Periodizität
@@ -499,10 +500,7 @@ Die Testamente und die Erbverträge sind gesondert in Archivkästen chronologisc
 Auf jedem Archivkasten werden die darin enthaltenen Nummern der Verzeichnisse und der Urkunden angegeben.
 4
 Die Urkunden, handschriftlichen Testamente oder andere anvertrauten Dokumente müssen aufbewahrt werden. Die Kopien der im Original ausgehändigten Urkunden, alle in diesen Urkunden erwähnten Belege sowie die Verzeichnisse werden vom Notar gegen Beschädigungen, Diebstahl und Indiskretion geschützt.
-
-178.101
-- 11 5
-
+5
 Bei Beendigung der Berufsausübung muss der Notar innert 60 Tagen dem
 Inspektor die Verzeichnisse, die Urkunden und die in Artikel 26 Absatz 2 des
 Notariatsgesetz erwähnten Dokumente aushändigen.
@@ -518,7 +516,9 @@ verantwortlich.
 Er beglaubigt die Kopien.
 3
 Wenn eine im Archiv hinterlegte Urschrift bei Gericht hinterlegt werden
-muss, oder wenn ein Testator sein Testament zurückverlangt, ist gemäss Artikel 105 des Notariatsgesetzes vorzugehen.
+
+178.101
+- 11 muss, oder wenn ein Testator sein Testament zurückverlangt, ist gemäss Artikel 105 des Notariatsgesetzes vorzugehen.
 4
 Im Übrigen ist das Reglement betreffend die Archive der Staatsverwaltung
 vom 17. November 1982 vorbehalten.
@@ -552,9 +552,7 @@ Die kantonale Dienststelle für die Grundbuchämter ist für die Walliser Testam
 Art. 46
 b) Anmeldung
 Die von Notar gemachte Anmeldung enthält:
-
-178.101
-- 12 a) den Namen, Vornamen, Abstammung, Geburtsdatum, Heimatort und Adresse des Testators, und wenn es sich um einen Ausländer handelt den Geburtsort;
+a) den Namen, Vornamen, Abstammung, Geburtsdatum, Heimatort und Adresse des Testators, und wenn es sich um einen Ausländer handelt den Geburtsort;
 b) das Datum der Beurkundung oder der Hinterlegung sowie die Nummer des
 Verzeichnisses;
 c) der Namen und den Wohnsitz des Notars.
@@ -566,7 +564,10 @@ und klassiert die Anmeldungen chronologisch.
 2
 Dieses Register ist nicht öffentlich und der Vorsteher unterliegt der Schweigepflicht
 3
-Wird ein Testament zurückverlangt wird der Eintrag gelöscht und die Anmeldung vernichtet.
+Wird ein Testament zurückverlangt wird der Eintrag gelöscht und die An-
+
+178.101
+- 12 meldung vernichtet.
 Art. 48
 d) Auskunftsgesuch
 Die Gemeinderichter, die Notare und alle Personen, die ein berechtigtes Interesse geltend machen, können unter Vorweisung einer Sterbeurkunde bei der
@@ -600,10 +601,7 @@ Art. 10 Abs. 3
 3
 Sie werden nur bewilligt, wenn mittels Überprüfung festgestellt wurde,
 dass die Bedingungen nach Einsicht in die Praktikumsbestätigungen gemäss
-Artikel 6 erfüllt sind und eine Gebühr von 1'200 Franken für die Organisation der mündlichen und schriftlichen Prüfungen bezahlt ist; bei Nichtbeste-
-
-178.101
-- 13 hen der schriftlichen Prüfung wird dem Kandidaten die Hälfte der Zulassungsgebühr zurückerstattet.
+Artikel 6 erfüllt sind und eine Gebühr von 1'200 Franken für die Organisation der mündlichen und schriftlichen Prüfungen bezahlt ist; bei Nichtbestehen der schriftlichen Prüfung wird dem Kandidaten die Hälfte der Zulassungsgebühr zurückerstattet.
 Art. 12
 1
 Die Mitglieder der Prüfungskommission werden wie folgt entschädigt:
@@ -615,7 +613,9 @@ d) 150 Franken für die Aufsicht anlässlich der schriftlichen Prüfungen.
 Im Übrigen ist der Beschluss über die Kommissionsentschädigungen anwendbar.
 3
 Artikel 2 der Verordnung betreffend die Führung des kantonalen Grundbuches vom 17. April 1920 wird wie folgt geändert:
-Dementsprechend wird der Kanton in sechs Grundbuchkreise eingeteilt,
+
+178.101
+- 13 Dementsprechend wird der Kanton in sechs Grundbuchkreise eingeteilt,
 nämlich:
 1. Kreis: umfasst die Bezirke Goms, Östlich-Raron, Brig und Visp, mit Sitz
 in Brig.
@@ -634,3 +634,18 @@ Der Präsident des Staatsrates: Claude Roch
 Der Staatskanzler: Henri v. Roten
 Genehmigt durch das Eidgenössische Justiz- und Polizeidepartement am
 28. Oktober 2005.
+Titel und Änderungen
+R betreffend das Notariatsgesetz vom 7. September 2005
+1
+Änderung vom 10. Dezember 2007: n.W.: Art. 20
+a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
+
+Publikation
+
+In Kraft
+
+GS/VS 2005, 246
+Abl. Nr. 50/2007
+
+1.1.2006
+1.1.2008
