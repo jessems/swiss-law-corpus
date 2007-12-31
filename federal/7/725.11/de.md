@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1960/525_569_555"
 title: "Bundesgesetz vom 8. März 1960 über die Nationalstrassen (NSG)"
 short: "NSG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/525_569_555/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1960-525_569_555-20070101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/525_569_555/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1960-525_569_555-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,12 @@ Bundesgesetz
 725.11
 
 (NSG)1
-vom 8. März 1960 (Stand am 13. Juni 2006)
+vom 8. März 1960 (Stand am 1. Januar 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 23, 36bis, 36ter und 37 der Bundesverfassung2,
-nach Einsicht in eine Botschaft des Bundesrates vom 3. Juli 19593,
+gestützt auf die Artikel 812, 823, 834, 865 und 197 Ziffer 3 der
+Bundesverfassung6,7
+nach Einsicht in eine Botschaft des Bundesrates vom 3. Juli 19598,
 beschliesst:
 
 Erster Abschnitt: Allgemeine Bestimmungen
@@ -43,15 +44,6 @@ Klasse
 Nationalstrassen erster Klasse sind ausschliesslich für die Benützung
 mit Motorfahrzeugen bestimmt und nur an besonderen Anschlussstellen zugänglich. Sie weisen für beide Richtungen getrennte Fahrbahnen
 auf und werden nicht höhengleich gekreuzt.
-Art. 3
-
-2. Nationalstrassen zweiter
-Klasse
-
-Nationalstrassen zweiter Klasse sind die übrigen, ausschliesslich dem
-Verkehr der Motorfahrzeuge offenen Nationalstrassen, die nur an
-besonderen Anschlussstellen zugänglich sind. Sie werden in der Regel
-nicht höhengleich gekreuzt.
 
 AS 1960 525
 1
@@ -59,9 +51,21 @@ Eingefügt durch Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
 Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
 BBl 1998 2591).
 2
-[BS 1 3; AS 1958 770, 1983 444, 1994 267, 1996 1491]. Den genannten Bestimmungen
-entsprechen heute die Art. 81-83 und 86 der BV vom 18. April 1999 (SR 101).
+Diese Bestimmung entspricht Art. 23 der BV vom 29. Mai 1874 (BS 1 3)
 3
+Diese Bestimmung entspricht Art. 37 der BV vom 29. Mai 1874(AS 1958 770)
+4
+Diese Bestimmung entspricht Art. 36bis der BV vom 29. Mai 1874
+(AS 1958 770, 1983 444)
+5
+Diese Bestimmung entspricht Art. 36ter der BV vom 29. Mai 1874
+(AS 1983 444, 1996 1491)
+6
+SR 101
+7
+Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+8
 BBl 1959 II 105
 
 1
@@ -70,7 +74,16 @@ BBl 1959 II 105
 
 Öffentliche Werke
 
+Art. 3
+2. Nationalstrassen zweiter
+Klasse
+
+Nationalstrassen zweiter Klasse sind die übrigen, ausschliesslich dem
+Verkehr der Motorfahrzeuge offenen Nationalstrassen, die nur an
+besonderen Anschlussstellen zugänglich sind. Sie werden in der Regel
+nicht höhengleich gekreuzt.
 Art. 4
+
 3. Nationalstrassen dritter
 Klasse
 
@@ -108,19 +121,15 @@ nicht zugemutet werden kann.
 
 1 Wo der seitliche Zugang zu den Nationalstrassen verboten ist, kön-
 
-Art. 74
+Art. 79
 nen, entsprechend den Bedürfnissen, auf Strassengebiet Anlagen
 errichtet werden, die der Abgabe von Treib- und Schmierstoffen sowie
 der Versorgung, der Verpflegung und der Beherbergung der Strassenbenützer dienen.
 2 Der Bundesrat stellt die nötigen Grundsätze über die Nebenanlagen
 
 auf.
-3 Unter Vorbehalt der bundesrechtlichen Bestimmungen und der Pro-
 
-jektgenehmigung durch die zuständigen Bundesbehörden ist die Erteilung der erforderlichen Rechte für den Bau, die Erweiterung und den
-Betrieb der Nebenanlagen Sache der Kantone.
-
-4
+9
 
 2
 
@@ -131,19 +140,23 @@ Nationalstrassen – BG
 
 725.11
 
+3 Unter
+
+Vorbehalt der bundesrechtlichen Bestimmungen und der
+Projektgenehmigung durch die zuständigen Bundesbehörden ist die
+Erteilung der erforderlichen Rechte für den Bau, die Erweiterung und
+die Bewirtschaftung der Nebenanlagen Sache der Kantone.10
+
 Art. 8
 IV. Hoheit und
 Eigentum
 
-1 Die
+1 Die Nationalstrassen stehen unter der Strassenhoheit und im Eigen-
 
-Nationalstrassen stehen unter Vorbehalt der Befugnisse des
-Bundes unter der Hoheit der Kantone.
+tum des Bundes.11
+2 Die Nebenanlagen im Sinne von Artikel 7 stehen im Eigentum der
 
-2 Das
-
-kantonale Recht ordnet die Eigentumsverhältnisse an diesen
-Strassen.
+Kantone.12
 
 Zweiter Abschnitt: Bau der Nationalstrassen
 A. Planung und generelle Projektierung
@@ -158,32 +171,36 @@ Art. 10
 
 2. Zuständigkeit
 
-Die Planung wird vom zuständigen Bundesamt (Bundesamt)5 in
+Die Planung wird vom zuständigen Bundesamt (Bundesamt)13 in
 Zusammenarbeit mit den interessierten Bundesstellen und Kantonen
 durchgeführt.
-Art. 11
 
 3. Entscheid
 
 1 Die
 
+Art. 11
 Bundesversammlung entscheidet auf Antrag des Bundesrates
 endgültig über die allgemeine Linienführung und die Art der zu errichtenden Nationalstrassen.
 
 2 Der Bundesrat legt nach Anhören der Kantone das Bauprogramm
 
 fest.
-Art. 12
-II. Generelle
-Projektierung
-1. Aufgabe
 
-5
+10
 
-Die Nationalstrassen sind in generellen Projekten darzustellen. Aus
-den Plänen müssen insbesondere die Linienführung der Strassen, die
-Anschlussstellen und die Kreuzungsbauwerke ersichtlich sein.
+11
 
+12
+
+13
+
+Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
 Ausdruck gemäss Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
 Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
 BBl 1998 2591). Diese Änd. ist im ganzen Erlass berücksichtigt.
@@ -194,14 +211,23 @@ BBl 1998 2591). Diese Änd. ist im ganzen Erlass berücksichtigt.
 
 Öffentliche Werke
 
+Art. 12
+II. Generelle
+Projektierung
+1. Aufgabe
+
+Die Nationalstrassen sind in generellen Projekten darzustellen. Aus
+den Plänen müssen insbesondere die Linienführung der Strassen, die
+Anschlussstellen und die Kreuzungsbauwerke ersichtlich sein.
 Art. 13
+
 2. Zuständigkeit
 
 Die generelle Projektierung wird vom Bundesamt in Zusammenarbeit
 mit den interessierten Bundesstellen und Kantonen durchgeführt.
 Art. 14
 
-1 Das zuständige Departement (Departement)6 kann zur vorsorglichen
+1 Das zuständige Departement (Departement)14 kann zur vorsorglichen
 3. Vorsorgliche
 Freihaltung des
 Freihaltung des Strassenraumes nach Anhören der Kantone ProjektieStrassenraumes
@@ -209,10 +235,10 @@ a. Errichtung von rungszonen festlegen.
 Projektierungs2 Wo die Projektierungszonen nach dem kantonalen Recht gesichert
 zonen
 
-werden können, bleibt dessen Anwendung vorbehalten.
+werden können, bleibt bei der Fertigstellung des beschlossenen Nationalstrassennetzes15 dessen Anwendung vorbehalten.16
 3 Die Festlegung der Projektierungszonen ist in den Gemeinden öffent-
 
-lich bekanntzumachen. Gegen diese Verfügung kann beim Bundesverwaltungsgericht Beschwerde geführt werden.7
+lich bekanntzumachen. Gegen diese Verfügung kann beim Bundesverwaltungsgericht Beschwerde geführt werden.17
 4 Die
 
 bereinigten Zonenpläne sind in den Gemeinden zur Einsicht
@@ -231,6 +257,31 @@ verteuernde Verfügungen über das Grundeigentum der Bewilligungspflicht unterst
 rens können die Kantone auf Kosten des Widerhandelnden die nötigen
 Massnahmen zur Wiederherstellung des rechtmässigen Zustandes
 treffen.
+14
+
+15
+
+16
+
+17
+
+4
+
+Ausdruck gemäss Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+BBl 1998 2591). Diese Änd. ist im ganzen Erlass berücksichtigt.
+Gemäss BB vom 21. Juni 1960 über das Nationalstrassennetz, in den letzten,
+massgebenden Fassungen (AS 1960 872, 1984 1118, 1986 35 2515, 1987 52, 1988 562,
+2001 3090) und Art. 197 Ziff. 3 der BV (SR 101)
+Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+Fassung des Satzes gemäss Anhang Ziff. 68 des Verwaltungsgerichtsgesetzes vom
+17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32).
+
+Nationalstrassen – BG
+
+725.11
+
 Art. 16
 c. Gründe zur
 Erteilung von
@@ -245,28 +296,13 @@ verteuern und die Festlegung der Baulinien nicht beeinträchtigen.
 
 2 Über Baugesuche entscheiden die von den Kantonen bezeichneten
 
-Behörden. Die kantonale Behörde hört vor der Erteilung der Baubewilligung das Departement an. Dieses ist berechtigt, gegen Verfügungen der kantonalen Behörden in Anwendung dieses Gesetzes und
+Behörden. Die kantonale Behörde hört vor der Erteilung der Baubewilligung das Bundesamt an.18 Dieses ist berechtigt, gegen Verfügungen
+der kantonalen Behörden in Anwendung dieses Gesetzes und seiner
+Ausführungsbestimmungen die Rechtsmittel des eidgenössischen und
+des kantonalen Rechts zu ergreifen.19
+3 ...20
 
-6
-
-7
-
-4
-
-Ausdruck gemäss Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591). Diese Änd. ist im ganzen Erlass berücksichtigt.
-Fassung des Satzes gemäss Anhang Ziff. 68 des Verwaltungsgerichtsgesetzes vom
-17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32).
-
-Nationalstrassen – BG
-
-725.11
-
-seiner Ausführungsbestimmungen die Rechtsmittel des eidgenössischen und des kantonalen Rechts zu ergreifen.8
-3 ...9
-
-Art. 1710
+Art. 1721
 d. Aufhebung
 der Projektierungszonen
 
@@ -289,15 +325,41 @@ Art. 18
 
 e. Entschädigung. Festsetzungsverfahren
 
+18
+
+19
+
+20
+21
+
 1 Die Beschränkung des Grundeigentums durch Projektierungszonen
 
 begründet nur dann einen Anspruch auf Entschädigung, wenn sie in
 ihrer Wirkung einer Enteignung gleichkommt.
-2 Der Betroffene hat seine Ansprüche dem Kanton schriftlich anzu-
 
-melden. Werden die Ansprüche ganz oder teilweise bestritten, so ist
-das in den Artikeln 57 ff. des Bundesgesetzes vom 20. Juni 193011
-über die Enteignung (EntG) vorgesehene Verfahren einzuleiten.
+Fassung des zweiten Satzes gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur
+Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und
+Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+Fassung gemäss Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+BBl 1998 2591).
+Aufgehoben durch Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren (AS 1999 3071; BBl 1998 2591).
+Fassung gemäss Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+BBl 1998 2591).
+
+5
+
+725.11
+
+Öffentliche Werke
+
+2 Der Betroffene hat seine Ansprüche der zuständigen Behörde nach
+
+Artikel 21 schriftlich anzumelden.22 Werden die Ansprüche ganz oder
+teilweise bestritten, so ist das in den Artikeln 57 ff. des Bundesgesetzes vom 20. Juni 193023 über die Enteignung (EntG) vorgesehene
+Verfahren einzuleiten.
 Art. 19
 4. Bereinigung
 und Genehmigung der
@@ -315,31 +377,8 @@ ein. Die Kantone übermitteln ihre Vorschläge unter Beilage der Vernehmlassunge
 Grund der Vernehmlassungen bereinigt das Bundesamt in
 Zusammenarbeit mit den interessierten Bundesstellen und Kantonen
 die generellen Projekte.
-
-8
-
-9
-10
-
-11
-
-Fassung gemäss Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-Aufgehoben durch Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren (AS 1999 3071; BBl 1998 2591).
-Fassung gemäss Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-SR 711
-
-5
-
-725.11
-
-Öffentliche Werke
-
 Art. 20
+
 b. Genehmigung
 der generellen
 Projekte
@@ -347,17 +386,50 @@ Projekte
 Der Bundesrat genehmigt die generellen Projekte.
 
 B. Ausführungsprojekte
-Art. 2112
+Art. 2124
 1. Ausarbeitung
 der Ausführungsprojekte
 
-1 Nach der Genehmigung der generellen Projekte arbeiten die Kantone
+1 Die Ausführungsprojekte geben Aufschluss über Art, Umfang und
 
-in Zusammenarbeit mit dem Bundesamt sowie den interessierten Bundesstellen die Ausführungsprojekte aus. Diese geben Aufschluss über
-Art, Umfang und Lage des Werkes samt allen Nebenanlagen, die Einzelheiten seiner bautechnischen Gestaltung und die Baulinien.
-2 Der Bundesrat legt die Anforderungen an die Ausführungsprojekte
+Lage des Werkes samt allen Nebenanlagen, die Einzelheiten seiner
+bautechnischen Gestaltung und die Baulinien.
+2 Zuständig für die Ausarbeitung der Ausführungsprojekte sind:
+
+a.
+
+für die Fertigstellung des beschlossenen Nationalstrassennetzes25: die Kantone in Zusammenarbeit mit dem Bundesamt
+sowie den interessierten Bundesstellen;
+
+b.
+
+für den Bau neuer und den Ausbau bestehender Nationalstrassen: das Bundesamt.
+
+3 Der Bundesrat legt die Anforderungen an die Ausführungsprojekte
 
 und Pläne fest.
+22
+
+23
+24
+
+25
+
+6
+
+Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+SR 711
+Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+Gemäss BB vom 21. Juni 1960 über das Nationalstrassennetz, in den letzten,
+massgebenden Fassungen (AS 1960 872, 1984 1118, 1986 35 2515, 1987 52, 1988 562,
+2001 3090) und Art. 197 Ziff. 3 der BV (SR 101)
+
+Nationalstrassen – BG
+
+725.11
+
 Art. 22
 2. Freihaltung
 des Strassenraumes
@@ -369,12 +441,12 @@ Baulinien festzulegen. Bei ihrer Bemessung ist namentlich auf die
 Anforderungen der Verkehrssicherheit und der Wohnhygiene sowie
 auf die Bedürfnisse eines allfälligen künftigen Ausbaues der Strasse
 Rücksicht zu nehmen.
+Art. 23
 
 b. Wirkungen
 
 1 Zwischen den Baulinien dürfen ohne Bewilligung weder Neubauten
 
-Art. 23
 erstellt noch Umbauten vorgenommen werden, auch wenn diese von
 der Baulinie nur angeschnitten werden. Bauarbeiten, die zum Unterhalt
 eines Gebäudes notwendig sind, gelten nicht als Umbauten im Sinne
@@ -390,45 +462,56 @@ Erteilung von
 Baubewilligungen,
 Zuständigkeit
 
-12
-
-6
-
 1 Bauliche Massnahmen innerhalb der Baulinien sind unter Vorbehalt
 
 strengerer Bestimmungen des kantonalen Rechtes zu bewilligen, wenn
 die gemäss Artikel 22 zu wahrenden öffentlichen Interessen nicht verletzt werden.
-
-Fassung gemäss Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-
-Nationalstrassen – BG
-
-725.11
-
 2 Über Baugesuche entscheiden die von den Kantonen bezeichneten
 
-Behörden. Die kantonale Behörde hört vor der Erteilung der Baubewilligung das Departement an. Dieses ist berechtigt, gegen Verfügungen der kantonalen Behörden in Anwendung dieses Gesetzes und
-seiner Ausführungsbestimmungen die Rechtsmittel des eidgenössischen und des kantonalen Rechts zu ergreifen.13
-3 ...14
+Behörden. Die kantonale Behörde hört vor der Erteilung der Baubewilligung das Bundesamt an.26 Dieses ist berechtigt, gegen Verfügungen
+der kantonalen Behörden in Anwendung dieses Gesetzes und seiner
+Ausführungsbestimmungen die Rechtsmittel des eidgenössischen und
+des kantonalen Rechts zu ergreifen.27
+3 ...28
 
 Art. 25
 d. Entschädigung, Festsetzungsverfahren
 
+26
+
+27
+
+28
+
 1 Die Beschränkung des Grundeigentums durch Baulinien begründet
 
 nur dann einen Anspruch auf Entschädigung, wenn sie in ihrer Wirkung einer Enteignung gleichkommt.
+
+Fassung des zweiten Satzes gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur
+Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und
+Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+Fassung gemäss Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+BBl 1998 2591).
+Aufgehoben durch Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren (AS 1999 3071; BBl 1998 2591).
+
+7
+
+725.11
+
+Öffentliche Werke
+
 2 Für die Entschädigungspflicht und die Bemessung der Entschädigung
 
 sind die Verhältnisse bei Inkrafttreten der Eigentumsbeschränkung
 (Art. 29) massgebend.
-3 Der Betroffene hat seine Ansprüche innert fünf Jahren seit Inkrafttre-
+3 Der Betroffene hat seine Ansprüche innert fünf Jahren nach Inkraft-
 
-ten der Eigentumsbeschränkung dem Kanton schriftlich anzumelden.
-Werden die Ansprüche ganz oder teilweise bestritten, so ist das in den
-Artikeln 57 ff. EntG15 16 vorgesehene Verfahren einzuleiten.
-Art. 2617
+treten der Eigentumsbeschränkung der zuständigen Behörde schriftlich
+anzumelden.29 Werden die Ansprüche ganz oder teilweise bestritten,
+so ist das in den Artikeln 57 ff. EntG30 31 vorgesehene Verfahren einzuleiten.
+Art. 2632
 3. Plangenehmigungsverfahren
 a. Grundsatz
 
@@ -445,20 +528,39 @@ erforderlichen Bewilligungen.
 Bewilligungen und Pläne sind nicht erforderlich. Das
 kantonale Recht ist zu berücksichtigen, soweit es Bau und Betrieb der
 Nationalstrassen nicht unverhältnismässig einschränkt.
+Art. 26a33
 
-13
+b. Anwendbares
+Recht
 
-14
-15
-16
+Das Plangenehmigungsverfahren richtet sich nach diesem Gesetz und
+subsidiär nach dem EntG34.
+Art. 2735
 
-17
+4. Ordentliches
+Plangenehmigungsverfahren
+a. Einleitung
 
-Fassung gemäss Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-Aufgehoben durch Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren (AS 1999 3071; BBl 1998 2591).
+29
+
+30
+31
+
+32
+
+33
+
+34
+35
+
+8
+
+Das Plangenehmigungsgesuch ist mit den erforderlichen Unterlagen
+beim Departement einzureichen. Dieses prüft die Unterlagen auf ihre
+Vollständigkeit und verlangt allenfalls Ergänzungen.
+
+Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
 SR 711
 Ausdruck gemäss Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
 Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
@@ -466,30 +568,19 @@ BBl 1998 2591). Diese Änd. ist im ganzen Erlass berücksichtigt.
 Fassung gemäss Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
 Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
 BBl 1998 2591).
+Eingefügt durch Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+BBl 1998 2591).
+SR 711
+Fassung gemäss Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+BBl 1998 2591).
 
-7
+Nationalstrassen – BG
 
 725.11
 
-Öffentliche Werke
-
-Art. 26a18
-b. Anwendbares
-Recht
-
-Das Plangenehmigungsverfahren richtet sich nach diesem Gesetz und
-subsidiär nach dem EntG19.
-Art. 2720
-
-4. Ordentliches
-Plangenehmigungsverfahren
-a. Einleitung
-
-Das Plangenehmigungsgesuch ist mit den erforderlichen Unterlagen
-beim Departement einzureichen. Dieses prüft die Unterlagen auf ihre
-Vollständigkeit und verlangt allenfalls Ergänzungen.
-Art. 27a21
-
+Art. 27a36
 b. Aussteckung
 
 1 Vor der öffentlichen Auflage des Gesuchs muss der Gesuchsteller die
@@ -499,7 +590,7 @@ machen, indem er sie aussteckt; bei Hochbauten hat er Profile aufzustellen.
 2 Einwände gegen die Aussteckung oder die Aufstellung von Profilen
 
 sind sofort, jedenfalls aber vor Ablauf der Auflagefrist beim Departement vorzubringen.
-Art. 27b22
+Art. 27b37
 c. Anhörung,
 Publikation
 und Auflage
@@ -512,54 +603,59 @@ und fordert sie auf, innerhalb von drei Monaten dazu Stellung zu nehmen. Es kann
 Kantone und Gemeinden zu publizieren und während 30 Tagen öffentlich aufzulegen.
 3 Die öffentliche Auflage hat den Enteignungsbann nach den Artikeln
 
-42–44 EntG23 zur Folge.
-
-18
-
-19
-20
-
-21
-
-22
-
-23
-
-8
-
-Eingefügt durch Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-SR 711
-Fassung gemäss Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-Eingefügt durch Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-Eingefügt durch Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-SR 711
-
-Nationalstrassen – BG
-
-725.11
-
-Art. 27c24
+42–44 EntG38 zur Folge.
+Art. 27c39
 d. Persönliche
 Anzeige
 
-Spätestens mit der öffentlichen Auflage des Gesuchs muss der Kanton
-den Entschädigungsberechtigten nach Artikel 31 EntG25 eine persönliche Anzeige über die zu enteignenden Rechte zustellen.
-Art. 27d26
+Spätestens mit der öffentlichen Auflage des Gesuchs muss der Gesuchsteller den Entschädigungsberechtigten nach Artikel 31 EntG40 eine
+persönliche Anzeige über die zu enteignenden Rechte zustellen.
+Art. 27d41
 
 e. Einsprache
 
 1 Wer nach den Vorschriften des Bundesgesetzes vom 20. Dezember
 
-196827 über das Verwaltungsverfahren oder des EntG28 Partei ist, kann
+196842 über das Verwaltungsverfahren oder des EntG43 Partei ist, kann
 während der Auflagefrist gegen das Ausführungsprojekt oder die darin
+36
+
+37
+
+38
+39
+
+40
+41
+
+42
+43
+
+Eingefügt durch Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+BBl 1998 2591).
+Eingefügt durch Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+BBl 1998 2591).
+SR 711
+Eingefügt durch Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren (AS 1999 3071; BBl 1998 2591). Fassung gemäss
+Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der
+Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008
+(AS 2007 5779 5817; BBl 2005 6029).
+SR 711
+Eingefügt durch Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+BBl 1998 2591).
+SR 172.021
+SR 711
+
+9
+
+725.11
+
+Öffentliche Werke
+
 enthaltenen Baulinien beim Departement Einsprache erheben. Wer
 keine Einsprache erhebt, ist vom weiteren Verfahren ausgeschlossen.
 2 Innerhalb
@@ -570,30 +666,18 @@ Artikeln 39–41 EntG sind beim Departement einzureichen.
 
 3 Die betroffenen Gemeinden wahren ihre Interessen mit Einsprache.
 
-Art. 27e29
+Art. 27e44
 f. Bereinigung
 in der Bundesverwaltung
 
 Das Bereinigungsverfahren in der Bundesverwaltung richtet sich nach
 Artikel 62b des Regierungs- und Verwaltungsorganisationsgesetzes vom
-21. März 199730.
-Art. 2831
+21. März 199745.
+Art. 2846
 
 5. Plangenehmigung;
 Geltungsdauer;
 Beschwerde
-
-24
-
-25
-26
-
-27
-28
-29
-
-30
-31
 
 1 Mit der Plangenehmigung entscheidet das Departement gleichzeitig
 
@@ -602,29 +686,6 @@ auch über die enteignungsrechtlichen Einsprachen.
 
 kann Projekte in Etappen genehmigen, wenn deren getrennte
 Behandlung die Beurteilung des Gesamtprojekts nicht präjudiziert.
-
-Eingefügt durch Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-SR 711
-Eingefügt durch Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-SR 172.021
-SR 711
-Eingefügt durch Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-SR 172.010
-Fassung gemäss Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-
-9
-
-725.11
-
-Öffentliche Werke
 
 3 Die Plangenehmigung erlischt, wenn fünf Jahre nach ihrer rechts-
 
@@ -635,9 +696,32 @@ begonnen worden ist.
 wichtigen Gründen um höchstens drei Jahre verlängern. Die Verlängerung ist ausgeschlossen, wenn sich die massgebenden tatsächlichen
 oder rechtlichen Verhältnisse seit der rechtskräftigen Erteilung der
 Plangenehmigung wesentlich verändert haben.
-5 ...32
+5 ...47
 
-Art. 28a33
+44
+
+45
+46
+
+47
+
+10
+
+Eingefügt durch Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+BBl 1998 2591).
+SR 172.010
+Fassung gemäss Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+BBl 1998 2591).
+Aufgehoben durch Anhang Ziff. 68 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+
+725.11
+
+Nationalstrassen – BG
+
+Art. 28a48
 6. Vereinfachtes
 Plangenehmigungsverfahren
 
@@ -667,32 +751,12 @@ nicht publiziert und nicht öffentlich aufgelegt. Das Departement unterbreitet d
 Im Zweifelsfall wird dieses durchgeführt.
 Art. 29
 7. Öffentlichkeit
-der Baulinienpläne34
-
-32
-33
-
-34
-
-10
+der Baulinienpläne49
 
 Die mit den Ausführungsprojekten genehmigten Baulinien sind in den
 Gemeinden öffentlich bekanntzumachen und die Pläne zur Einsicht
 offen zu halten. Die Baulinien werden mit ihrer Veröffentlichung
 rechtswirksam.
-
-Aufgehoben durch Anhang Ziff. 68 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
-Eingefügt durch Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-Fassung gemäss Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-
-725.11
-
-Nationalstrassen – BG
 
 C. Landerwerb und Massnahmen im Interesse
 der Bodennutzung
@@ -707,6 +771,24 @@ Enteignungsverfahren zu erwerben.
 2 Das Enteignungsverfahren kommt erst zur Anwendung, wenn die
 
 Bemühungen für einen freihändigen Erwerb oder für eine Landumlegung nicht zum Ziele führen.
+
+48
+
+49
+
+Eingefügt durch Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+BBl 1998 2591).
+Fassung gemäss Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+BBl 1998 2591).
+
+11
+
+725.11
+
+Öffentliche Werke
+
 Art. 31
 2. Landerwerb
 im Landumlegungsverfahren
@@ -742,22 +824,11 @@ in andern durch das kantonale Recht vorgesehenen Verfahren.
 Art. 32
 3. Zuständigkeit
 
-1 Die Kantone besorgen den Landerwerb; sie bestimmen die hiefür
+1 Die zuständigen Behörden besorgen den Landerwerb.50
+2 Die Kantone ordnen im Rahmen der nachstehenden Vorschriften das
 
-anwendbare Erwerbsart.
-2 Sie ordnen im Rahmen der nachstehenden Vorschriften das Verfah-
-
-ren für die Landumlegungen. Für Güter- und Waldzusammenlegungen
-bleiben die entsprechenden Bestimmungen der Bundesgesetzgebung
-über die Förderung der Landwirtschaft und die Erhaltung des Bauernstandes sowie der Bundesgesetzgebung betreffend die eidgenössische
-Oberaufsicht über die Forstpolizei vorbehalten.
-
-11
-
-725.11
-
-Öffentliche Werke
-
+Verfahren für die Landumlegungen.51 Für Güter- und Waldzusammenlegungen bleiben die entsprechenden Bestimmungen der Bundesgesetzgebung über die Förderung der Landwirtschaft und die Erhaltung
+des Bauernstandes sowie der Bundesgesetzgebung betreffend die eidgenössische Oberaufsicht über die Forstpolizei vorbehalten.
 Art. 33
 4. Besondere
 Verfahrensvorschriften für
@@ -766,20 +837,36 @@ Waldzusammenlegungen
 a. Aufstellung
 von Vorprojekten
 
+50
+
+51
+
+12
+
 1 Soweit Güter- oder Waldzusammenlegungen in Aussicht genommen
 
 werden, sind wenn möglich gleichzeitig mit den generellen Strassenprojekten Vorprojekte für die Zusammenlegung aufzustellen. Diese
 enthalten insbesondere die voraussichtlichen Grenzen der einzubeziehenden Gebiete, das anzulegende Wegnetz und die wichtigsten wasserbaulichen Anlagen.
+
+Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+
+Nationalstrassen – BG
+
+725.11
+
 2 Die Vorprojekte sind von den Kantonen auszuarbeiten. Das Bundes-
 
-amt übt im Einvernehmen mit dem Eidgenössischen Meliorationsamt35
+amt übt im Einvernehmen mit dem Eidgenössischen Meliorationsamt52
 und den andern interessierten Bundesstellen die Oberaufsicht aus.
 Art. 34
 b. Zusammenlegungen gemäss
 Art. 703 ZGB
 
 Den Grundeigentümern kann eine angemessene Frist angesetzt werden, innerhalb welcher sie über die Durchführung einer Güter- oder
-Waldzusammenlegung gemäss Artikel 703 des Zivilgesetzbuches36 zu
+Waldzusammenlegung gemäss Artikel 703 des Zivilgesetzbuches53 zu
 beschliessen haben. Hierbei ist der Entscheid über die vom Strassenbau zu übernehmenden Kosten der Zusammenlegung bekannt zu
 geben.
 Art. 35
@@ -791,31 +878,31 @@ Die Neuzuteilungsentwürfe sind von den Kantonen dem Bundesamt
 zur Genehmigung einzureichen. Dieses prüft, ob die Interessen des
 Strassenbaues gewahrt sind; die Subventionsbehörden überwachen die
 Einhaltung der Subventionsvorschriften.
-Art. 36
 
 5. Verfügte
 Landumlegungen
 
 1 Die kantonale Regierung kann für den Strassenbau notwendige Land-
 
+Art. 36
 umlegungen verfügen.
 2 Das Departement kann für den Erlass der Verfügung eine angemes-
 
 sene Frist ansetzen. Wird innerhalb der Frist die Landumlegung nicht
-verfügt, so wird das ordentliche Verfahren mit Enteignungen durchgeführt.37
+verfügt, so wird das ordentliche Verfahren mit Enteignungen durchgeführt.54
 Art. 37
 6. Vorzeitige
 Besitzeinweisung
 
-35
-36
-37
-
-12
+52
+53
+54
 
 Die zuständige kantonale Behörde beschliesst über die vorzeitige
 Inbesitznahme des erforderlichen Landes, wenn mit dem Strassenbau
 vor Abschluss des Landumlegungsverfahrens begonnen werden muss.
+Vorher sind die Betroffenen anzuhören und alle für die Bewertung des
+Landes nötigen Vorkehren zu treffen.
 
 Heute: Bundesamt für Raumentwicklung.
 SR 210
@@ -823,12 +910,12 @@ Eingefügt durch Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
 Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
 BBl 1998 2591).
 
-Nationalstrassen – BG
+13
 
 725.11
 
-Vorher sind die Betroffenen anzuhören und alle für die Bewertung des
-Landes nötigen Vorkehren zu treffen.
+Öffentliche Werke
+
 Art. 38
 7. Kostenanrechnung
 
@@ -839,16 +926,16 @@ des Strassenbaues. Werden wegen des Strassenbaues in zusammengelegten Gebieten o
 2 Das Departement entscheidet im Einvernehmen mit den interessier-
 
 ten Departementen des Bundes im Einzelfall über die Kostenanrechnung.
-Art. 3938
+Art. 3955
 8. Enteignung;
 Schätzungsverfahren; vorzeitige Besitzeinweisung
 
-1 Den Kantonen steht das Enteignungsrecht zu. Sie sind befugt, das
+1 Den zuständigen Behörden steht das Enteignungsrecht zu. Die Kan-
 
-Enteignungsrecht den Gemeinden zu übertragen.
+tone sind befugt, ihr Enteignungsrecht den Gemeinden zu übertragen.56
 2 Wird der Landerwerb auf dem Enteignungsweg durchgeführt, so fin-
 
-det nach Abschluss des Plangenehmigungsverfahrens das Schätzungsverfahren vor der Eidgenössischen Schätzungskommission (Schätzungskommission) nach den Bestimmungen des EntG39 statt. Es werden nur angemeldete Forderungen behandelt; Artikel 38 EntG bleibt
+det nach Abschluss des Plangenehmigungsverfahrens das Schätzungsverfahren vor der Eidgenössischen Schätzungskommission (Schätzungskommission) nach den Bestimmungen des EntG57 statt. Es werden nur angemeldete Forderungen behandelt; Artikel 38 EntG bleibt
 vorbehalten.
 3 Das Departement übermittelt dem Präsidenten der Schätzungskom-
 
@@ -858,38 +945,57 @@ mission die genehmigten Pläne, den Enteignungsplan, die Grunderwerbstabelle und
 vollstreckbaren Plangenehmigungsentscheid die vorzeitige Besitzeinweisung bewilligen. Dabei wird vermutet, dass dem Enteigner ohne
 die vorzeitige Besitzeinweisung bedeutende Nachteile entstünden. Im
 Übrigen gilt Artikel 76 EntG.
-Art. 40
+Art. 4058
 II. Massnahmen
 im Interesse der
 Bodennutzung
 
-38
+55
 
-39
+56
 
-Die Kantone haben den infolge Durchschneidung und Trennung von
-Grundstücken entstehenden Nachteilen auch dort durch geeignete
-Massnahmen entgegenzuwirken, wo das für die Strasse erforderliche
-Land freihändig erworben oder enteignet wird.
+57
+58
+
+14
+
+Die zuständigen Behörden haben den infolge Durchschneidung und
+Trennung von Grundstücken entstehenden Nachteilen auch dort durch
+geeignete Massnahmen entgegenzuwirken, wo das für die Strasse
+erforderliche Land freihändig erworben oder enteignet wird.
 
 Fassung gemäss Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
 Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
 BBl 1998 2591).
+Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
 SR 711
-
-13
+Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
 
 725.11
 
-Öffentliche Werke
+Nationalstrassen – BG
 
-D. Bau und künftige bauliche Massnahmen
+D. Bau und Ausbau der Nationalstrassen59
+Art. 40a60
+I. Zuständigkeiten
+
+Zuständig sind:
+a.
+
+für die Fertigstellung des beschlossenen Nationalstrassennetzes61: die Kantone;
+
+b.
+
+für den Bau neuer und den Ausbau bestehender Nationalstrassen: das Bundesamt.
+
 Art. 41
-I. Bau
+II. Bau
 1. Bauverfahren,
-Vergebung und
+Vergabe und
 Überwachung
-der Bauarbeiten
+der Bauarbeiten62
 
 1 Die
 
@@ -897,21 +1003,56 @@ Nationalstrassen sind nach den neuesten Erkenntnissen der
 Strassenbautechnik und nach wirtschaftlichen Gesichtspunkten zu
 erstellen.
 
-2 Die Kantone vergeben und überwachen die Bauarbeiten nach den
+2 Die
 
-vom Bundesrat bestimmten Grundsätzen.
+zuständigen Behörden vergeben und überwachen die Bauarbeiten. Der Bundesrat legt die für die Kantone massgebenden Grundsätze fest.63
+
 Art. 42
 2. Schutzvorkehren während des
 Baues
 
-1 Die Kantone treffen diejenigen Vorkehren, die zur Sicherheit des
+1 Die zuständigen Behörden treffen die notwendigen Vorkehren, um
 
-Baues sowie zur Vermeidung der Gefahr für Personen und Sachen und
-von unzumutbaren Belästigungen der Anwohner notwendig sind.
+die Sicherheit des Baues zu gewährleisten, Gefahren für Personen und
+Sachen zu vermeiden und die Anwohner vor unzumutbaren Belästigungen zu schützen.64
 2 Werden durch die Bauarbeiten öffentliche Einrichtungen, wie Ver-
 
 kehrswege, Leitungen und ähnliche Anlagen betroffen, so ist nach
 Massgabe des öffentlichen Interesses für deren Fortbenützung zu sorgen.
+
+59
+
+60
+
+61
+
+62
+
+63
+
+64
+
+Ursprünglich vor Art. 41. Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur
+Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und
+Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+Eingefügt durch Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+Gemäss BB vom 21. Juni 1960 über das Nationalstrassennetz, in den letzten,
+massgebenden Fassungen (AS 1960 872, 1984 1118, 1986 35 2515, 1987 52, 1988 562,
+2001 3090) und Art. 197 Ziff. 3 der BV (SR 101; AS 2007 5770)
+Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+
+15
+
+725.11
+
+Öffentliche Werke
+
 3 Die wirtschaftliche Nutzung des Grundeigentums während des Stras-
 
 senbaues ist sicherzustellen.
@@ -922,9 +1063,10 @@ den Verkehr
 Die Nationalstrassen dürfen dem Verkehr erst übergeben werden,
 wenn der Stand der Bauarbeiten und die getroffenen Sicherheitsvorkehren einen gefahrlosen Verkehr gestatten und wenn die wirtschaftliche Nutzung des umliegenden Grundeigentums sichergestellt ist.
 
-II. Künftige
-bauliche Massnahmen
-1. Bewilligungspflicht
+III. Bauliche
+Umgestaltung
+im Bereich von
+Nationalstrassen65
 
 1 Bauliche Umgestaltungen im Bereiche von Nationalstrassen, wie die
 
@@ -937,44 +1079,62 @@ Nationalstrassen, sind bewilligungspflichtig. Sie dürfen die Strassenanlage und
 
 zuständigen Instanzen. Die Eigentümer bestehender Verkehrsanlagen
 sind im Bewilligungsverfahren anzuhören. Die Bestimmungen des
-Bundesgesetzes vom 24. Juni 190240 betreffend die elektrischen
+Bundesgesetzes vom 24. Juni 190266 betreffend die elektrischen
 Schwach- und Starkstromanlagen bleiben vorbehalten.
-
-40
-
-14
-
-SR 734.0
-
-Nationalstrassen – BG
-
-725.11
-
 3 Unabhängig von der Einleitung oder dem Ausgang eines Strafverfah-
 
-rens können die Kantone auf Kosten des Widerhandelnden die nötigen
-Massnahmen zur Wiederherstellung des rechtmässigen Zustandes
-treffen.
+rens können die zuständigen Behörden auf Kosten des Widerhandelnden die nötigen Massnahmen zur Wiederherstellung des rechtmässigen
+Zustandes treffen.67
 Art. 45
-2. Verteilung der
-Kosten von VerlegungsKreuzungs- und
+IV. Verteilung
+der Kosten von
+Verlegungs-,
+Kreuzungs- und
 Anschlussbauwerken
-a. Neue Anlagen
+1. Neue
+Anlagen68
+
+65
+
+66
+67
+
+68
+
+69
+
+16
 
 1 Beeinträchtigt eine neue Nationalstrasse bestehende Verkehrswege,
 
 Leitungen und ähnliche Anlagen oder beeinträchtigen neue derartige
 Anlagen eine bestehende Nationalstrasse, so fallen die Kosten aller
 Massnahmen, die zur Behebung der Beeinträchtigung erforderlich
-sind, auf die neue Anlage.
+sind, auf die neue Anlage. Vorbehalten bleiben die Bestimmungen der
+Fernmeldegesetzgebung.69
+
+Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+SR 734.0
+Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+
+Nationalstrassen – BG
+
+725.11
+
 2 Wird eine neue öffentliche Strasse an eine bestehende Nationalstras-
 
 se angeschlossen, so ist die Kostenverteilung durch die Beteiligten zu
 vereinbaren.
 Art. 46
-b. Änderung
+2. Änderung
 bestehender
-Kreuzungen
+Kreuzungen70
 
 1 Sind
 
@@ -985,68 +1145,77 @@ des Verkehrs bedingt ist.
 2 Die Verteilung der Kosten von Änderungen bestehender Kreuzungen
 
 zwischen Nationalstrassen und Eisenbahnen richtet sich nach den
-Bestimmungen des Eisenbahngesetzes vom 20. Dezember 195741.
+Bestimmungen des Eisenbahngesetzes vom 20. Dezember 195771.
 Art. 47
-c. Abweichenden 1 Die Artikel 45 Absatz 1 und 46 Absatz 1 sind nicht anwendbar,
+3. Abweichende
 Kostenregelung,
-soweit zwischen den Beteiligten abweichende Vereinbarungen über
 Entscheid bei
-Streitigkeiten
+Streitigkeiten72
+
+1 Die Artikel 45 Absatz 1 und 46 Absatz 1 sind nicht anwendbar,
+
+soweit zwischen den Beteiligten abweichende Vereinbarungen über
 die Kosten bestehen oder getroffen werden.
-2 Ist die Kostenverteilung streitig, so erlässt das Bundesamt für Stras-
+2 Ist die Kostenverteilung streitig, so erlässt das Bundesamt eine Ver-
 
-senbau eine Verfügung. Vorbehalten bleibt die verwaltungsrechtliche
-Klage nach Art. 116 Buchstabe a oder b des Bundesrechtspflegegeset-
+fügung.73 Vorbehalten bleibt die verwaltungsrechtliche Klage nach
+Art. 116 Buchstabe a oder b des Bundesrechtspflegegesetzes vom 16.
 
-41
+70
 
+71
+72
+
+73
+
+Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
 SR 742.101
+Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
 
-15
+17
 
 725.11
 
 Öffentliche Werke
 
-zes vom 16. Dezember 194342 bei Streitigkeiten über das Verhältnis
-zwischen Bund und Kantonen oder zwischen Kantonen.43
+Dezember 194374 bei Streitigkeiten über das Verhältnis zwischen
+Bund und Kantonen oder zwischen Kantonen.75
 Art. 48
-3. Verteilung der
-Kosten von
+V. Verteilung
+der Kosten von
 Anpassungen an
 militärischen
-Verteidigungsanlagen
+Verteidigungsanlagen76
 
 Der Bundesrat bestimmt die Grundsätze für die Anrechnung der Kosten von Anpassungsarbeiten an bestehenden militärischen Verteidigungsanlagen, welche durch die Erstellung von Nationalstrassen
 bedingt sind.
 
 Dritter Abschnitt:
-Unterhalt der Nationalstrassen und Betrieb
-der technischen Einrichtungen und Nebenanlagen
-Art. 49
-I. Strassenunterhalt, Betrieb der
-technischen Einrichtungen
+Unterhalt und Betrieb der Nationalstrassen77
+Art. 4978
+I. Unterhalt
+und Betrieb
+1. Grundsatz
 
-Die Nationalstrassen und ihre technischen Einrichtungen sind von den
-Kantonen nach wirtschaftlichen Gesichtspunkten derart zu unterhalten
-und zu betreiben, dass ein sicherer und flüssiger Verkehr gewährleistet
-ist.
-Art. 5044
+74
 
-II. Betrieb der
-Nebenanlagen
+75
 
-42
+76
 
-43
+77
 
-44
+78
 
-16
+18
 
-Der Betrieb der Nebenanlagen untersteht insbesondere den Vorschriften über die Gewerbe-, Gesundheits- und Wirtschaftspolizei. Soweit
-die Bedürfnisse des Verkehrs oder allgemeine Interessen es erfordern,
-kann das Departement abweichende Vorschriften aufstellen.
+Die Nationalstrassen und ihre technischen Einrichtungen sind nach
+wirtschaftlichen Gesichtspunkten so zu unterhalten und zu betreiben,
+dass ein sicherer und flüssiger Verkehr gewährleistet ist und die Verfügbarkeit der Strasse möglichst uneingeschränkt bleibt.
 
 [BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
 767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450,
@@ -1066,14 +1235,41 @@ AS 2006 1205 Art. 131 Abs. 1]. Siehe heute das Bundesgerichtsgesetz vom 17. Juni
 Fassung gemäss Anhang Ziff. 8 der V vom 3. Febr. 1993 über Vorinstanzen des
 Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. Jan 1994
 (SR 173.51).
-Fassung gemäss Ziff. I des BG vom 17. Dez. 1971, in Kraft seit 15. Nov. 1972
-(AS 1972 2607 2608; BBl 1971 I 1104).
+Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
 
 Nationalstrassen – BG
 
 725.11
 
+Art. 49a79
+2. Zuständigkeit
+
+1 Der Bund ist zuständig für Unterhalt und Betrieb der Nationalstras-
+
+sen.
+2 Über die Ausführung des betrieblichen und des projektfreien bau-
+
+lichen Unterhalts schliesst er mit den Kantonen oder von diesen gebildeten Trägerschaften Leistungsvereinbarungen ab. Ist für bestimmte
+Gebietseinheiten kein Kanton oder keine Trägerschaft bereit, eine
+Leistungsvereinbarung abzuschliessen, so kann der Bund die Ausführung Dritten übertragen. In begründeten Fällen kann er diesen Unterhalt in einzelnen Gebietseinheiten oder Teilen davon selber ausführen.
+3 Der Bundesrat erlässt insbesondere Bestimmungen über die Abgren-
+
+zung der Gebietseinheiten, den Leistungsumfang und die Leistungsabgeltung. Er bestimmt die Zuteilung der Gebietseinheiten.
+Art. 5080
+II. Bewirtschaftung der
+Nebenanlagen
+
+Die Bewirtschaftung der Nebenanlagen untersteht insbesondere den
+Vorschriften über die Gewerbe-, Gesundheits- und Wirtschaftspolizei.
+Soweit die Bedürfnisse des Verkehrs oder allgemeine Interessen es
+erfordern, kann das Departement abweichende Vorschriften aufstellen.
 Art. 51
+
 III. Massnahmen
 zur Gewährleistung der Verkehrssicherheit
 1. Verbot sichtbehindernder
@@ -1089,179 +1285,29 @@ beseitigen.
 2 Für den hieraus entstehenden Schaden ist angemessener Ersatz zu
 
 leisten. Kann die Entschädigung nicht vereinbart werden, so wird sie
-gemäss Artikel 60 Absatz 2 des EntG45 durch den Präsidenten der
+gemäss Artikel 60 Absatz 2 des EntG81 durch den Präsidenten der
 Schätzungskommission festgelegt.
 Art. 52
 2. Schutzeinrichtungen
+
+79
+
+80
+
+81
 
 1 Vorübergehende Einrichtungen zum Schutze der Strassen vor nach-
 
 teiligen Einwirkungen der Natur, die ausserhalb des Strassengebietes
 angelegt werden müssen, sind von den Grundeigentümern zu dulden.
-2 Für den hieraus entstehenden Schaden ist angemessener Ersatz zu
 
-leisten. Kann die Entschädigung nicht vereinbart werden, so wird sie
-gemäss Artikel 60 Absatz 2 des EntG46 durch den Präsidenten der
-Schätzungskommission festgelegt.
-Art. 53
-3. Reklameverbot
-
-1 Im Bereiche der Nationalstrassen sind Reklamen und Ankündigun-
-
-gen nach Massgabe des Strassenverkehrsgesetzes vom 19. Dezember
-195847 untersagt.
-2 Der
-
-Bundesrat erlässt hinsichtlich der Nationalstrassen besondere
-Ausführungsbestimmungen.
-
-Vierter Abschnitt: Oberaufsicht des Bundes
-Art. 54
-I. Oberaufsicht
-
-1 Die Nationalstrassen unterstehen der Oberaufsicht des Bundesrates;
-
-dieser trifft insbesondere die Anordnungen, die zur Gewährleistung
-einer kunstgerechten Projektierung, eines wirtschaftlichen Bauvorganges, einer genügenden Baukontrolle und eines zweckmässigen Unterhaltes notwendig sind. Wo es die Verhältnisse erfordern, sorgt der
-45
-
-46
-
-47
-
+Eingefügt durch Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
 SR 711. Dem Abs. 2 von Art. 60 entspricht heute Abs. 4 in der Fassung vom
 18. März 1971, wonach der Präsident oder der von ihm bezeichnete Stellvertreter im
 Anschluss an das Einigungsverfahren entscheidet.
-SR 711. Dem Abs. 2 von Art. 60 entspricht heute Abs. 4 in der Fassung vom
-18. März 1971, wonach der Präsident oder der von ihm bezeichnete Stellvertreter im
-Anschluss an das Einigungsverfahren entscheidet.
-SR 741.01
-
-17
-
-725.11
-
-Öffentliche Werke
-
-Bundesrat für eine gemeinsame Ausführung der Projektierungs-, Bauund Unterhaltsarbeiten durch die beteiligten Kantone.
-2 Der Bundesrat lässt die Oberaufsicht durch das Departement aus-
-
-üben.
-Art. 55
-II. Ersatzvornahme
-
-1 Durch Verfügung des Bundesrates kann der Bund die einem Kanton
-
-nach Massgabe dieses Gesetzes obliegenden Aufgaben ganz oder teilweise übernehmen:
-wenn dieser darum nachsucht und nach den tatsächlichen Verhältnissen ausserstande ist, die entsprechenden Aufgaben selbst gehörig zu
-besorgen,
-wenn die Sicherstellung des Werkes es erfordert und sich der Kanton
-weigert, innerhalb einer vom Bundesrat festzusetzenden angemessenen
-Frist die ihm übertragenen Aufgaben auszuführen.
-2 Die Kosten sind auch in diesen Fällen nach den Bestimmungen der
-
-Artikel 56–58 zu verteilen.
-
-Fünfter Abschnitt: Finanzierung der Nationalstrassen
-Art. 56
-I. Kostenverteilung
-1. Erstellungskosten
-
-Die Erstellungskosten der Nationalstrassen gehen zu Lasten des Bundes und der Kantone, auf deren Gebiet die Strassen liegen. Der Anteil
-der Kantone bemisst sich nach ihrer Belastung durch die Nationalstrassen, ihrem Interesse und ihrer Finanzkraft.
-Art. 5748
-
-2. Betriebsund Unterhaltskosten
-
-Nach den gleichen Grundsätzen werden die Kosten des Betriebes und
-des Unterhaltes der Nationalstrassen auf den Bund und die Kantone
-verteilt.
-Art. 58
-
-3. Zuständigkeit
-
-1 Die Einzelheiten der Finanzierung der Nationalstrassen werden durch
-
-allgemein verbindlichen Bundesbeschluss geregelt.
-2 ...49
-
-48
-49
-
-18
-
-Fassung gemäss Art. 40 des Treibstoffzollgesetzes vom 22. März 1985, in Kraft seit
-1. Jan. 1985 (SR 725.116.2).
-Aufgehoben durch Art. 40 des Treibstoffzollgesetzes vom 22. März 1985 (SR 725.116.2).
-
-Nationalstrassen – BG
-
-725.11
-
-Art. 5950
-II. ...
-
-Sechster Abschnitt:
-Ausführungs-, Übergangs- und Schlussbestimmungen
-Art. 60
-I. Vollzug des
-Gesetzes
-1. Durch den
-Bundesrat
-
-Der Bundesrat erlässt die zur Ausführung dieses Gesetzes erforderlichen Vorschriften und überwacht den Vollzug.
-Art. 61
-
-2. Durch die
-Kantone
-
-1 Die Kantone regeln im Rahmen dieses Gesetzes die Zuständigkeiten
-
-zur Erfüllung der ihnen zugewiesenen Aufgaben und das dabei anwendbare Verfahren.
-2 Soweit das Gesetz zu seiner Ausführung der Ergänzung durch kanto-
-
-nale Bestimmungen bedarf, sind die Kantone zu ihrem Erlass verpflichtet. ...51 Sie können auf dem Verordnungswege erlassen werden.
-3 Hat ein Kanton die zur Anwendung dieses Gesetzes notwendigen
-
-Anordnungen nicht rechtzeitig getroffen, so erlässt der Bundesrat vorläufig die erforderlichen Verordnungen an Stelle des Kantons unter
-Anzeige an die Bundesversammlung.
-Art. 6252
-II. Übergangsbestimmungen
-zur Änderung
-vom 18. Juni
-1999
-
-1 Gesuche, die im Zeitpunkt des Inkrafttretens dieser Änderung bereits
-
-aufgelegt worden sind, werden nach altem Verfahrensrecht beurteilt.
-2 Auf hängige Beschwerden ist das alte Verfahrensrecht anwendbar.
-
-Art. 63
-III. Änderung
-von Gesetzen
-1. Bundesgesetz
-über den
-Strassenverkehr
-
-50
-51
-52
-
-53
-54
-
-Artikel 2 Absatz 3 des Strassenverkehrsgesetzes vom 19. Dezember
-195853 wird durch folgende Fassung ersetzt:
-...54
-
-Aufgehoben durch Art. 40 des Treibstoffzollgesetzes vom 22. März 1985 (SR 725.116.2).
-Zweiter Satz aufgehoben durch Ziff. II 32 des BG vom 15. Dez. 1989 über die
-Genehmigung kantonaler Erlasse durch den Bund (AS 1991 362; BBl 1988 II 1333).
-Fassung gemäss Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-SR 741.01
-Text siehe im genannten BG.
 
 19
 
@@ -1269,13 +1315,247 @@ Text siehe im genannten BG.
 
 Öffentliche Werke
 
+2 Für den hieraus entstehenden Schaden ist angemessener Ersatz zu
+
+leisten. Kann die Entschädigung nicht vereinbart werden, so wird sie
+gemäss Artikel 60 Absatz 2 des EntG82 durch den Präsidenten der
+Schätzungskommission festgelegt.
+Art. 53
+3. Reklameverbot
+
+1 Im Bereiche der Nationalstrassen sind Reklamen und Ankündigun-
+
+gen nach Massgabe des Strassenverkehrsgesetzes vom 19. Dezember
+195883 untersagt.
+2 Der
+
+Bundesrat erlässt hinsichtlich der Nationalstrassen besondere
+Ausführungsbestimmungen.
+
+Vierter Abschnitt: Oberaufsicht des Bundes
+Art. 5484
+I. Oberaufsicht
+
+1 Die Fertigstellung des beschlossenen Nationalstrassennetzes85 unter-
+
+steht der Oberaufsicht des Bundes.
+2 Wo es die Verhältnisse erfordern, sorgt der Bundesrat dafür, dass die
+
+beteiligten Kantone die Projektierungs- und Bauarbeiten gemeinsam
+ausführen.
+Art. 5586
+II. Ersatzvornahme
+
+82
+
+83
+84
+
+85
+
+86
+
+20
+
+1 Durch
+
+Verfügung des Bundesrates kann der Bund die Aufgaben
+eines Kantons nach diesem Gesetz ganz oder teilweise übernehmen,
+wenn:
+a.
+
+der Kanton darum ersucht und nach den tatsächlichen Verhältnissen ausserstande ist, die Aufgaben zu übernehmen;
+
+b.
+
+die Sicherstellung des Werks es erfordert und sich der Kanton
+weigert, innerhalb einer vom Bundesrat festzusetzenden
+angemessenen Frist die Aufgaben auszuführen.
+
+SR 711. Dem Abs. 2 von Art. 60 entspricht heute Abs. 4 in der Fassung vom
+18. März 1971, wonach der Präsident oder der von ihm bezeichnete Stellvertreter im
+Anschluss an das Einigungsverfahren entscheidet.
+SR 741.01
+Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+Gemäss BB vom 21. Juni 1960 über das Nationalstrassennetz, in den letzten,
+massgebenden Fassungen (AS 1960 872, 1984 1118, 1986 35 2515, 1987 52, 1988 562,
+2001 3090) und Art. 197 Ziff. 3 der BV (SR 101; AS 2007 5770)
+Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+
+Nationalstrassen – BG
+
+725.11
+
+2 Die Kosten sind auch in diesen Fällen nach den Bestimmungen des
+
+Bundesgesetzes vom 22. März 198587 über die Verwendung der
+zweckgebundenen Mineralölsteuer zu verteilen.
+
+Fünfter Abschnitt: ...
+Art. 56-5888
+Art. 5989
+
+Sechster Abschnitt:
+Ausführungs-, Übergangs- und Schlussbestimmungen
+Art. 6090
+I. Vollzug des
+Gesetzes
+1. Durch den
+Bundesrat
+
+1 Der Bundesrat erlässt die Ausführungsbestimmungen und überwacht
+
+2. Durch die
+Kantone
+
+1 Die Kantone regeln im Rahmen dieses Gesetzes die Zuständigkeiten
+
+den Vollzug.
+2 Er
+
+trifft insbesondere die Anordnungen zur Gewährleistung einer
+kunstgerechten Projektierung, eines wirtschaftlichen Bauvorgangs,
+einer genügenden Baukontrolle sowie eines zweckmässigen Unterhalts
+und Betriebs.
+Art. 61
+zur Erfüllung der ihnen zugewiesenen Aufgaben und das dabei anwendbare Verfahren.
+
+2 Soweit das Gesetz zu seiner Ausführung der Ergänzung durch kanto-
+
+nale Bestimmungen bedarf, sind die Kantone zu ihrem Erlass verpflichtet. ...91 Sie können auf dem Verordnungswege erlassen werden.
+3 Hat ein Kanton die zur Anwendung dieses Gesetzes notwendigen
+
+Anordnungen nicht rechtzeitig getroffen, so erlässt der Bundesrat vorläufig die erforderlichen Verordnungen an Stelle des Kantons unter
+Anzeige an die Bundesversammlung.
+87
+88
+
+89
+90
+
+91
+
+SR 725.116.2
+Aufgehoben durch Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), mit Wirkung
+seit 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+Aufgehoben durch Art. 40 des Treibstoffzollgesetzes vom 22. März 1985 (SR 725.116.2).
+Fassung gemäss Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+Zweiter Satz aufgehoben durch Ziff. II 32 des BG vom 15. Dez. 1989 über die
+Genehmigung kantonaler Erlasse durch den Bund (AS 1991 362; BBl 1988 II 1333).
+
+21
+
+725.11
+
+Öffentliche Werke
+
+Art. 61a92
+Ia. Staatsverträge
+
+Der Bundesrat kann in eigener Zuständigkeit Staatsverträge über
+grenzüberschreitende Bauwerke im Rahmen eines Zusammenschlusses
+von Nationalstrassen mit ausländischen Hochleistungsstrassen abschliessen.
+Art. 6293
+
+II. Übergangsbestimmungen
+zur Änderung
+vom 18. Juni
+1999
+
+1 Gesuche, die im Zeitpunkt des Inkrafttretens dieser Änderung bereits
+
+IIa. Übergangsbestimmungen
+zur Änderung
+vom
+6. Oktober 2006
+
+1 Das
+
+aufgelegt worden sind, werden nach altem Verfahrensrecht beurteilt.
+2 Auf hängige Beschwerden ist das alte Verfahrensrecht anwendbar.
+
+Art. 62a94
+Eigentum an den Nationalstrassen geht bei Inkrafttreten der
+Änderung vom 6. Oktober 200695 entschädigungslos auf den Bund
+über.
+
+2 Der
+
+Bundesrat bezeichnet die Grundstücke und benennt die
+beschränkten dinglichen Rechte, die öffentlich-rechtlichen und obligatorischen Vereinbarungen sowie die Verfügungen, die auf den Zeitpunkt des Inkrafttretens der Änderung vom 6. Oktober 2006 auf den
+Bund übertragen werden. Das Departement kann diese Zuweisung
+innert 15 Jahren nach Inkrafttreten der Änderung vom 6. Oktober 2006
+durch Verfügung bereinigen.
+
+3 Der Bundesrat regelt die Eigentumsverhältnisse und gegenseitigen
+
+Entschädigungsfolgen bei Flächen, Werkhöfen und Polizeistützpunkten, die für die Nationalstrassen nicht mehr oder nur noch teilweise benötigt werden. Die Entschädigungspflicht ist auf 15 Jahre
+beschränkt.
+4 Die Grundstücke und die beschränkten dinglichen Rechte, die auf
+
+den Bund übertragen werden, sind gebührenfrei ins Grundbuch aufzunehmen oder auf den Bund umzuschreiben.
+5 Der Bundesrat bezeichnet die Strecken, die im Rahmen der Fertig-
+
+stellung des beschlossenen Nationalstrassennetzes96 zu bauen sind. Die
+92
+
+93
+
+94
+
+95
+96
+
+22
+
+Eingefügt durch Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+Fassung gemäss Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+BBl 1998 2591).
+Eingefügt durch Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+AS 2007 5788
+Gemäss BB vom 21. Juni 1960 über das Nationalstrassennetz, in den letzten,
+massgebenden Fassungen (AS 1960 872, 1984 1118, 1986 35 2515, 1987 52, 1988 562,
+2001 3090) und Art. 197 Ziff. 3 der BV (SR 101)
+
+Nationalstrassen – BG
+
+725.11
+
+Kantone bleiben Eigentümer dieser Strecken, bis diese dem Verkehr
+übergeben werden.
+6 Auf den Zeitpunkt der Eigentumsübertragung übergeben die Kantone
+
+dem Bund Dokumente, Pläne und Datenbanken entsprechend dem
+aktuellen Ausführungsstand. Die Kantone archivieren die historischen
+Akten unbefristet und die Buchhaltungsbelege entsprechend den
+gesetzlichen Vorschriften.
+7 Der Bundesrat regelt die Zuständigkeit für die Vollendung der im
+
+Zeitpunkt des Inkrafttretens der Änderung vom 6. Oktober 2006 laufenden Ausbau- und Unterhaltsvorhaben.
+Art. 63
+III. Änderung
+von Gesetzen
+1. Bundesgesetz
+über den
+Strassenverkehr
+
+Artikel 2 Absatz 3 des Strassenverkehrsgesetzes vom 19. Dezember
+195897 wird durch folgende Fassung ersetzt:
+...98
 Art. 64
+
 2. Bundesgesetz
 über die
 Organisation der
 Bundesverwaltung
 
-Artikel 30 Ziffer II des Bundesgesetzes vom 26. März 191455 über die
+Artikel 30 Ziffer II des Bundesgesetzes vom 26. März 191499 über die
 Organisation der Bundesverwaltung wird durch folgende Fassung
 ersetzt:
 ...
@@ -1286,25 +1566,18 @@ von Mitgliedern
 oder Ersatzmännern der
 enteignungsrechtlichen
 Schätzungskommissionen
+97
+98
+99
+100
 
 Für den Ausstand und die Ablehnung der Mitglieder und Ersatzmänner
 der Schätzungskommissionen findet Artikel 22 Absatz 1 Buchstabe c
-des Bundesrechtspflegegesetzes vom 16. Dezember 194356 keine
+des Bundesrechtspflegegesetzes vom 16. Dezember 1943100 keine
 Anwendung.
 
-Art. 66
-V. Inkrafttreten
-
-Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
-Datum des Inkrafttretens: 21. Juni 196057
-
-55
-56
-
-57
-
-20
-
+SR 741.01
+Text siehe im genannten BG.
 [BS 1 261. SR 172.010 Art. 72 Bst. a]
 [BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
 767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450,
@@ -1321,4 +1594,21 @@ Art. 11 Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang 
 2004 1985 Anhang Ziff. II 1 4719 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7.
 AS 2006 1205 Art. 131 Abs. 1]. Siehe heute das Bundesgerichtsgesetz vom 17. Juni 2005
 (SR 173.110).
+
+23
+
+725.11
+
+Öffentliche Werke
+
+Art. 66
+V. Inkrafttreten
+
+Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
+Datum des Inkrafttretens: 21. Juni 1960101
+
+101
+
+24
+
 BRB vom 13. Juni 1960 (AS 1960 540)
