@@ -4,8 +4,8 @@ sr: "741.55"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/474"
 title: "Ordinanza del 18 ottobre 2000 concernente il registro automatizzato delle misure amministrative (Ordinanza sul registro ADMAS)"
 lang: "it"
-version: "2007-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/474/20070201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-474-20070201-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/474/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-474-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ amministrative
 741.55
 
 (Ordinanza sul registro ADMAS)
-del 18 ottobre 2000 (Stato 16 gennaio 2007)
+del 18 ottobre 2000 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 104b della legge federale del 19 dicembre 19581
@@ -132,10 +132,8 @@ b.
 le autorità preposte al perseguimento penale e le autorità giudiziarie penali
 svizzere e del Principato del Liechtenstein nell’ambito di procedimenti relativi a infrazioni alla legislazione sulla circolazione stradale;
 
-c.
-
-il Controllo federale dei veicoli per il rilascio e la revoca di licenze di condurre militari.
-
+c.3 l’Ufficio della circolazione e della navigazione dell’esercito per il rilascio e
+la revoca di licenze di condurre militari.
 2 Le autorità abilitate di cui al capoverso 1, che non sono collegate direttamente
 
 (online) ad ADMAS, ricevono dalle autorità competenti per la revoca delle licenze
@@ -143,18 +141,23 @@ le informazioni in esso contenute necessarie per l’adempimento dei propri comp
 legali.
 3 Le autorità con diritto d’accesso designano le persone che hanno diritto a consultare dati.
 
+3
+
+2
+
+Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5043).
+
+O sul registro ADMAS
+
 Art. 6
+
+741.55
 
 Conferimento del diritto d’accesso
 
 L’Ufficio federale garantisce che solo le autorità abilitate ai sensi degli articoli 4 e 5
 abbiano accesso ad ADMAS.
-
-2
-
-O sul registro ADMAS
-
-741.55
 
 Sezione 3: Contenuto del registro e trattamento dei dati
 Art. 7
@@ -166,27 +169,22 @@ misure amministrative:
 a.
 
 rifiuto e revoca di:
-1. licenze per allievo conducente e licenze di condurre (art. 14 cpv. 2 e
-art. 16 LCStr3),
-2. licenze per maestro conducente (art. 61 dell’O del 27 ott. 19764
-sull’ammissione alla circolazione di persone e veicoli, OAC),
-3.5 permessi per formare apprendisti conducenti di autocarri (art. 20 OAC);
+1.4 licenze per allievo conducente e licenze di condurre (art. 14 cpv. 2 e 2bis
+nonché art. 16 LCStr),
+2.5 abilitazioni a maestro conducente (art. 26 e 27 dell’O del 28 set. 20076
+sui maestri conducenti),
+3.7 permessi per formare apprendisti conducenti di autocarri (art. 20 dell’O
+del 27 ott. 19768 sull’ammissione alla circolazione di persone e veicoli,
+OAC);
 
-b.6 revoca a titolo preventivo della licenza per allievo conducente e della licenza
+b.9 revoca a titolo preventivo della licenza per allievo conducente e della licenza
 di condurre (art. 30 OAC);
-c.7 revoca della licenza di condurre in prova con proroga del periodo di prova
+c.10 revoca della licenza di condurre in prova con proroga del periodo di prova
 (art. 15a cpv. 3 LCStr);
-d.8 annullamento della licenza di condurre in prova (art. 15a cpv. 4 LCStr);
-e.9 divieto di circolare (art. 19 cpv. 2–4 e 21 LCStr e art. 36 OAC);
-f.10 divieto di far uso di licenze di condurre straniere (art. 45 OAC);
-g.11 ammonimento (art. 16 cpv. 2 LCStr);
-h.12 prescrizione di un esame medico o psicologico in materia di circolazione
-stradale (art. 7 cpv. 1, 9 cpv. 1, 11a, 11b cpv. 1 lett. a e b nonché 27 cpv. 1
-OAC) nell’ambito di un procedimento amministrativo;
-i.13 imposizione di condizioni (art. 24d OAC) nell’ambito di un procedimento
-amministrativo;
+d.11 annullamento della licenza di condurre in prova (art. 15a cpv. 4 LCStr);
+e.12 divieto di circolare (art. 19 cpv. 2–4 e 21 LCStr e art. 36 OAC);
+f.13 divieto di far uso di licenze di condurre straniere (art. 45 OAC);
 
-3
 4
 5
 6
@@ -198,16 +196,14 @@ amministrativo;
 12
 13
 
-RS 741.01
-RS 741.51
+Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5043).
+Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5043).
+RS 741.522
 Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
 (RU 2002 3320).
-Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° dic. 2005
-(RU 2004 5073).
-Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° dic. 2005
-(RU 2004 5073).
-Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° dic. 2005
-(RU 2004 5073).
+RS 741.51
 Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° dic. 2005
 (RU 2004 5073).
 Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° dic. 2005
@@ -225,21 +221,27 @@ Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° dic. 200
 
 Circolazione stradale
 
-j.14 ordine di sottoporsi ad un nuovo esame di conducente (art. 14 cpv. 3 LCStr
+g.14 ammonimento (art. 16 cpv. 2 LCStr);
+h.15 prescrizione di un esame medico o psicologico in materia di circolazione
+stradale (art. 7 cpv. 1, 9 cpv. 1, 11a, 11b cpv. 1 lett. a e b nonché 27 cpv. 1
+OAC) nell’ambito di un procedimento amministrativo;
+i.16 imposizione di condizioni (art. 24d OAC) nell’ambito di un procedimento
+amministrativo;
+j.17 ordine di sottoporsi ad un nuovo esame di conducente (art. 14 cpv. 3 LCStr
 e art. 28 cpv. 1 e 2 OAC);
-k.15 convocazione a partecipare ad un corso d’educazione stradale come formazione complementare (art. 40 OAC);
-l.16 revoca o modifica delle misure di cui alle lettere a–k.
+k.18 convocazione a partecipare ad un corso d’educazione stradale come formazione complementare (art. 40 OAC);
+l.19 revoca o modifica delle misure di cui alle lettere a–k.
 Art. 8
 
 Dati
 
 In ADMAS sono raccolti i seguenti dati:
-a.17 numero d’identificazione personale del registro delle autorizzazioni a condurre (NIP FABER);
+a.20 numero d’identificazione personale del registro delle autorizzazioni a condurre (NIP FABER);
 b.
 
 numero di riferimento cantonale;
 
-c. e d ...18
+c. e d ...21
 
 14
 15
@@ -249,6 +251,7 @@ c. e d ...18
 19
 20
 21
+22
 
 4
 
@@ -259,7 +262,7 @@ indirizzo;
 e.
 
 dati relativi alla licenza di condurre:
-1. ...19
+1. ...22
 2. tipo di licenza e categoria(e);
 
 f.
@@ -269,13 +272,13 @@ dati relativi alle misure amministrative:
 2. durata (in mesi) nonché inizio e fine della(e) misura(e),
 3. fino a tre motivi all’origine di una misura,
 4. menzione di un’eventuale incidente provocato dall’infrazione,
-5. ...20
-6. menzione del tipo di veicolo con cui è stata commessa l’infrazione,
-7. data dell’infrazione,
-8. autorità cui compete la decisione e data della stessa,
-9.21 menzione se l’infrazione è stata giudicata grave, mediamente grave o
-leggera.
 
+Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° dic. 2005
+(RU 2004 5073).
+Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° dic. 2005
+(RU 2004 5073).
+Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° dic. 2005
+(RU 2004 5073).
 Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° dic. 2005
 (RU 2004 5073).
 Introdotta dal n. I dell’O del 27 ott. 2004, in vigore dal 1° dic. 2005
@@ -285,14 +288,22 @@ Introdotta dal n. I dell’O del 27 ott. 2004, in vigore dal 1° dic. 2005
 Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 107).
 Abrogate dal n. I dell’O del 29 nov. 2006, con effetto dal 1° feb. 2007 (RU 2007 107).
 Abrogato dal n. I dell’O del 29 nov. 2006, con effetto dal 1° feb. 2007 (RU 2007 107).
-Abrogato dal n. I dell’O del 29 nov. 2006, con effetto dal 1° feb. 2007 (RU 2007 107).
-Introdotto dal n. I dell’O del 28 apr. 2004, in vigore dal 1° gen. 2005 (RU 2004 2871).
 
 O sul registro ADMAS
 
-Art. 9
-
 741.55
+
+5. ...23
+6. menzione del tipo di veicolo con cui è stata commessa l’infrazione,
+7. data dell’infrazione,
+8. autorità cui compete la decisione e data della stessa,
+9.24 menzione se l’infrazione è stata giudicata grave, mediamente grave o
+leggera;
+g.25 dati personali concernenti persone domiciliate all’estero e dati relativi alle
+misure amministrative prese nei loro confronti;
+h.26 dati personali concernenti persone che non dispongono ancora di una licenza
+e dati relativi alle misure amministrative prese nei loro confronti.
+Art. 9
 
 Raccolta dei dati e correzione delle registrazioni lacunose
 
@@ -308,7 +319,7 @@ nose, esse correggono, completano o eliminano i dati corrispondenti.
 tenti per la revoca delle licenze di procedere alla correzione, al completamento o
 all’eliminazione oppure, dopo aver consultato tali autorità, effettua esso stesso i
 necessari adeguamenti.
-Art. 1022
+Art. 1027
 
 Rimozione di misure
 
@@ -324,6 +335,27 @@ nuovo rilascio di una licenza di condurre.
 
 registrata; in questo caso, tutte le misure sono rimosse soltanto dopo la scadenza di
 tutti i periodi di attesa calcolati dal sistema.
+
+23
+24
+25
+26
+27
+
+Abrogato dal n. I dell’O del 29 nov. 2006, con effetto dal 1° feb. 2007 (RU 2007 107).
+Introdotto dal n. I dell’O del 28 apr. 2004, in vigore dal 1° gen. 2005 (RU 2004 2871).
+Introdotta dal n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5043).
+Introdotta dal n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5043).
+Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 107).
+
+5
+
+741.55
+
+Circolazione stradale
+
 Art. 11
 
 Rimozione da ADMAS di tutti i dati concernenti una persona
@@ -335,7 +367,7 @@ tutte le misure che la riguardano sono state rimosse;
 
 b.
 
-...23
+...28
 
 c.
 
@@ -347,10 +379,6 @@ Trasferimento di dati da ADMAS in altri registri automatizzati
 
 Le autorità cantonali e del Principato del Liechtenstein competenti per il rilascio e la
 revoca di licenze possono trasferire dati da ADMAS nelle proprie banche dati, purché ne garantiscano la protezione e la sicurezza e li utilizzino esclusivamente per:
-
-22
-23
-
 a.
 
 l’ammissione di persone alla circolazione stradale;
@@ -359,15 +387,6 @@ b.
 
 il rilascio di informazioni alle autorità preposte al perseguimento penale e
 alle autorità giudiziarie penali in merito ai precedenti di un conducente.
-
-Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 107).
-Abrogata dal n. I dell’O del 29 nov. 2006, con effetto dal 1° feb. 2007 (RU 2007 107).
-
-5
-
-741.55
-
-Circolazione stradale
 
 Sezione 4: Diritto all’informazione
 Art. 13
@@ -396,7 +415,18 @@ Art. 14
 Diritti e procedura
 
 La persona interessata può far valere il proprio diritto all’informazione e alla correzione dei dati nei confronti delle autorità cantonali competenti in virtù della legislazione cantonale applicabile.
+
+28
+
+6
+
+Abrogata dal n. I dell’O del 29 nov. 2006, con effetto dal 1° feb. 2007 (RU 2007 107).
+
+O sul registro ADMAS
+
 Art. 15
+
+741.55
 
 Comunicazione di dati ad autorità di polizia
 
@@ -423,13 +453,7 @@ conformemente alle prescrizioni.
 2 Esse garantiscono in particolare che solo dati esatti e completamente aggiornati
 
 siano registrati in ADMAS o notificati all’organo competente.
-6
-
-O sul registro ADMAS
-
 Art. 18
-
-741.55
 
 Misure organizzative e tecniche
 
@@ -440,10 +464,10 @@ protetti contro la perdita, il trattamento, la consultazione o la sottrazione da
 persone non autorizzate. Esse disciplinano in particolare l’accesso alle sedi in cui
 sono trattati i dati e controllano che i locali di lavoro non siano accessibili a persone
 non autorizzate.
-2 Per garantire la sicurezza dei dati si applicano l’ordinanza del 14 giugno 199324
+2 Per garantire la sicurezza dei dati si applicano l’ordinanza del 14 giugno 199329
 
 relativa alla legge federale sulla protezione dei dati e gli articoli 14 e 15
-dell’ordinanza del 23 febbraio 200025 sull’informatica nell’Amministrazione federale.
+dell’ordinanza del 23 febbraio 200030 sull’informatica nell’Amministrazione federale.
 3 L’Ufficio federale dell’informatica e della telecomunicazione è responsabile per la
 
 manutenzione tecnica e per l’osservanza dei requisiti di sicurezza nonché per la
@@ -454,6 +478,17 @@ Aggiornamento automatico
 
 Nell’ambito del trattamento dei dati, sono automaticamente aggiornati i nomi degli
 utenti e la data delle operazioni da essi effettuate.
+29
+30
+
+RS 235.11
+[RU 2000 1227. RU 2003 3687 all. I 1]. Vedi ora l’O del 26 set. 2003 (RS 172.010.58).
+
+7
+
+741.55
+
+Circolazione stradale
 
 Sezione 6: Statistica
 Art. 20
@@ -467,33 +502,15 @@ Art. 21
 Comunicazione di dati a fini statistici o di ricerca
 
 La comunicazione dei dati raccolti nel registro ADMAS a fini statistici o di ricerca
-si basa sulle disposizioni della LPD, dell’ ordinanza del 14 giugno 199326 sulla protezione dei dati e della legge federale del 9 ottobre 199227 sulla statistica federale.
+si basa sulle disposizioni della LPD, dell’ ordinanza del 14 giugno 199331 sulla protezione dei dati e della legge federale del 9 ottobre 199232 sulla statistica federale.
 
 Sezione 7: Disposizioni finali
 Art. 22
 
 Modifica del diritto vigente
 
-L’ordinanza del 27 ottobre 197628 sull’ammissione alla circolazione di persone e
+L’ordinanza del 27 ottobre 197633 sull’ammissione alla circolazione di persone e
 veicoli è modificata come segue:
-24
-25
-26
-27
-28
-
-RS 235.11
-[RU 2000 1227. RU 2003 3687 all. I 1]. Vedi ora l’O del 26 set. 2003 (RS 172.010.58).
-RS 235.11
-RS 431.01
-RS 741.51
-
-7
-
-741.55
-
-Circolazione stradale
-
 Art. 118 e 129
 Abrogati
 Art. 23
@@ -502,4 +519,12 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2001.
 
+31
+32
+33
+
 8
+
+RS 235.11
+RS 431.01
+RS 741.51
