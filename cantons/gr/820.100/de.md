@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "820.100"
 title: "Einführungsgesetz zum Bundesgesetz über den Umweltschutz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/41468/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/41473/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7917"
 format: "pdf"
 ---
@@ -274,6 +274,10 @@ Genehmigung durch die Regierung.
 Fachstelle vorgängig an.
 3 Die Fachstelle ist zuständig für die Kontrolle bei den realisierten Sanierungen.
 
+7 Der Kanton kann den Gemeinden Beiträge an Lärm- und Schallschutzmassnahmen leisten. Die Höhe der Beiträge
+richtet sich nach der Wirksamkeit der Massnahmen und nach der Finanzkraft der Gemeinde.
+4
+
 Art.
 
 22
@@ -304,7 +308,6 @@ Planungswerte nicht eingehalten sind, Ausnahmen vom Verbot zur Erschliessung ges
 
 Quartierplan- oder Baubewilligungsverfahrens gestattet werden, wobei vorgängig die Zustimmung der Fachstelle
 einzuholen ist. Auflagen und Bedingungen der Fachstelle sind in die Bewilligung aufzunehmen.
-
 Art.
 
 25
@@ -406,6 +409,7 @@ Einzugsgebiete
 1 Die Regierung legt im Rahmen der kantonalen Abfallplanung Einzugsgebiete für Siedlungsabfälle, Abfälle aus dem
 
 öffentlichen Strassenunterhalt und der öffentlichen Abwasserreinigung fest.
+
 2 Soweit nötig kann sie für die übrigen Abfälle ebenfalls Einzugsgebiete festlegen.
 
 Art.
@@ -511,6 +515,7 @@ und verursachergerechte Gebühren.
 
 ihren Aufwand, der für eine wirtschaftliche Betriebsführung erforderlich ist, in Rechnung stellen. Die Tarife unterliegen
 der Genehmigung durch das Departement.
+
 Art.
 
 38
@@ -518,7 +523,6 @@ Art.
 Ausführungsbestimmungen
 
 Die Gemeinden regeln die umweltgerechte Entsorgung der Siedlungsabfälle und deren Finanzierung.
-
 Art.
 
 39
@@ -568,7 +572,8 @@ Art.
 
 42
 
-Bewilligung von Abfallanlagen (Errichtungsbewilligung)
+Bewilligung von Abfallanlagen
+(Errichtungsbewilligung)
 
 1 Die Fachstelle ist zuständig für die Erteilung der Errichtungsbewilligung für Deponien nach Massgabe des
 
@@ -625,14 +630,13 @@ Art.
 
 Der Kanton erhebt nach Massgabe des Bundesrechts für Bau, Betrieb und Unterhalt kantonseigener Anlagen
 kostendeckende und verursachergerechte Gebühren.
-
 Art.
 
 46
 
 Kantonsbeiträge an Abfallanlagen
 
-Der Kanton gewährt Beiträge an Abfallanlagen nach Massgabe des kantonalen Gewässerschutzgesetzes 7 .
+Der Kanton gewährt Beiträge an Abfallanlagen nach Massgabe des kantonalen Gewässerschutzgesetzes 8 .
 Art.
 
 47
@@ -698,7 +702,7 @@ Art.
 
 Weitergehende Massnahmen
 
-1 Für die Anordnung von weitergehenden Massnahmen bei belasteten Böden im Sinne des Bundesgesetzes 8 ist der
+1 Für die Anordnung von weitergehenden Massnahmen bei belasteten Böden im Sinne des Bundesgesetzes 9 ist der
 
 Kanton zuständig.
 2 Bewirken diese Massnahmen schwerwiegende Eigentumsbeschränkungen, obliegt deren Anordnung der Regierung.
@@ -718,6 +722,7 @@ wird. Die Regierung bezeichnet eine Meldestelle.
 2 Baubewilligungen für Betriebe, die der Verordnung über den Schutz vor Störfällen unterstehen, bedürfen der
 
 Zustimmung der Fachstelle. Auflagen und Bedingungen der Fachstelle sind in die Baubewilligung aufzunehmen.
+
 VII.
 
 Rechtspflege
@@ -726,19 +731,19 @@ Art.
 
 53
 
-Rechtsmittelverfahren
-
 1
 
-9 Verfügungen der Fachstelle, die im Zusammenhang mit einer Baubewilligung stehen, können innert 30 Tagen mit
+Rechtsmittelverfahren
+
+10 Verfügungen der Fachstelle, die im Zusammenhang mit einer Baubewilligung stehen, können innert 30 Tagen mit
 
 Beschwerde an das Verwaltungsgericht weitergezogen werden.
 2
 
-10 Andere Verfügungen der Fachstelle unterliegen der Verwaltungsbeschwerde gemäss
+11 Andere Verfügungen der Fachstelle unterliegen der Verwaltungsbeschwerde gemäss
 
-Verwaltungsrechtspflegegesetz 11 .
-3 … 12
+Verwaltungsrechtspflegegesetz 12 .
+3 … 13
 
 VIII.
 
@@ -753,7 +758,7 @@ Verletzung von kantonalem Recht
 
 1 Wer vorsätzlich oder fahrlässig dieses Gesetz oder darauf beruhende Erlasse oder Verfügungen verletzt, wird mit Haft
 
-oder mit Busse bis zu 100 000.– Franken bestraft. 13
+oder mit Busse bis zu 100 000.– Franken bestraft. 14
 2 Handelt der Täter aus Gewinnsucht, so ist die Strafbehörde an den Höchstbetrag von 100 000.– Franken nicht
 
 gebunden.
@@ -765,7 +770,7 @@ Art.
 
 2. Anwendung des Verwaltungsstrafrechts des Bundes
 
-Die Artikel 6 und 7 des Bundesgesetzes über das Verwaltungsstrafrecht 14 gelten für strafbare Handlungen nach diesem
+Die Artikel 6 und 7 des Bundesgesetzes über das Verwaltungsstrafrecht 15 gelten für strafbare Handlungen nach diesem
 Gesetz.
 Art.
 
@@ -774,7 +779,7 @@ Art.
 Zuständige Behörden
 
 1 Die Verfolgung und Beurteilung der im Bundesgesetz genannten Vergehen obliegt den ordentlichen Strafbehörden.
-2 Für die Verfolgung und Beurteilung der im Bundesgesetz 15 genannten Übertretungen sowie der Widerhandlungen
+2 Für die Verfolgung und Beurteilung der im Bundesgesetz 16 genannten Übertretungen sowie der Widerhandlungen
 
 gemäss Artikel 54 dieses Gesetzes ist das Departement zuständig.
 IX.
@@ -787,7 +792,7 @@ Art.
 
 Ausführungsbestimmungen
 
-Die Regierung erlässt die erforderlichen Ausführungsbestimmungen 16 zu diesem Gesetz. Sie regelt insbesondere
+Die Regierung erlässt die erforderlichen Ausführungsbestimmungen 17 zu diesem Gesetz. Sie regelt insbesondere
 Zuständigkeit und Verfahren, soweit dieses Gesetz keine Regelungen enthält.
 Art.
 
@@ -795,7 +800,7 @@ Art.
 
 Aufhebung bisherigen Rechts
 
-Mit dem In-Kraft-Treten dieses Gesetzes wird das Gesetz über die Abfallbewirtschaftung vom 24. September 1989 17
+Mit dem In-Kraft-Treten dieses Gesetzes wird das Gesetz über die Abfallbewirtschaftung vom 24. September 1989 18
 aufgehoben.
 Art.
 
@@ -803,10 +808,10 @@ Art.
 
 Änderung bisherigen Rechts
 
-Das Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer vom 8. Juni 1997 18 wird wie folgt geändert:
+Das Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer vom 8. Juni 1997 19 wird wie folgt geändert:
 Art. 31 Abs. 2:
-Für die vom Bund unterstützten Abfallanlagen und Einrichtungen zum Schutz von Gewässern bei Abfalldeponien
-beträgt der Beitragssatz des Kantons höchstens 25 Prozent.
+Für die vom Bund unterstützten Abfallanlagen und Einrichtungen zum Schutz von Gewässern bei Abfalldeponien beträgt
+der Beitragssatz des Kantons höchstens 25 Prozent.
 Art.
 
 60
@@ -820,8 +825,8 @@ Art.
 
 In-Kraft-Treten
 
-Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens dieses Gesetzes 19 nach der Genehmigung der
-Bestimmungen im Sinne von Artikel 37 des Bundesgesetzes 20 durch den Bund.
+Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens dieses Gesetzes 20 nach der Genehmigung der
+Bestimmungen im Sinne von Artikel 37 des Bundesgesetzes 21 durch den Bund.
 Endnoten
 1
 
@@ -849,59 +854,64 @@ SR 814.01
 
 7
 
-BR 815.100
+Einfügung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur Umsetzung des NFA-GR vom 9. Januar 2007,
+1937; AGS 2007, KA 2007,_1628; am 1. Januar 2008 in Kraft getreten.
 
 8
 
-SR 814.01
+BR 815.100
 
 9
 
-Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3326, am 1. Januar 2007
-in Kraft getreten.
+SR 814.01
 
 10
 
-Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3326, am 1. Januar 2007
-in Kraft getreten.
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3326, am 1. Januar
+2007 in Kraft getreten.
 
 11
 
-BR 370.100
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3326, am 1. Januar 2007
+in Kraft getreten.
 
 12
+
+BR 370.100
+
+13
 
 Aufgehoben gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3326, am 1. Januar
 2007 in Kraft getreten.
 
-13
+14
 
 Zulässige Strafe richtet sich nach Art. 4 Abs. 1 StPO, BR 350.000 (nur noch Busse)
 
-14
+15
 
 SR 313.0
 
-15
+16
 
 SR 814.01
 
-16
+17
 
 BR 820.110
 
-17
+18
 
 AGS 1989, 2207; AGS 1995, 3411
 
-18
+19
 
 BR 815.100
 
-19
+20
 
 Mit RB vom 13. August 2002 auf den 1. September 2002 in Kraft gesetzt. Vom UVEK am 5. März 2002 genehmigt.
 
-20
+21
 
 SR 814.01

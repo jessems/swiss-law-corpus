@@ -3,17 +3,17 @@ jurisdiction: "GR"
 number: "820.100"
 title: "Einführungsgesetz zum Bundesgesetz über den Umweltschutz"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/41468/it"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/41473/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7917"
 format: "pdf"
 ---
 
-820.100 Legge d’introduzione alla legge federale sulla protezione dell’ambiente (Legge cantonale sulla
-protezione dell’ambiente, LCPAmb)
+820.100 Legge d'introduzione alla legge federale sulla protezione dell'ambiente (Legge cantonale sulla
+protezione dell'ambiente, LCPAmb)
 accettata dal Popolo il 2 dicembre 2001 1
-sulla base degli art. 36 e 65 cpv. 1 della legge federale sulla protezione dell’ambiente (Legge sulla protezione
-dell’ambiente, LPAmb) del 7 ottobre 1983 2 , nonché dell’art. 41bis della Costituzione del Cantone dei Grigioni 3
+sulla base degli art. 36 e 65 cpv. 1 della legge federale sulla protezione dell'ambiente (Legge sulla protezione
+dell'ambiente, LPAmb) del 7 ottobre 1983 2 , nonché dell'art. 41bis della Costituzione del Cantone dei Grigioni 3
 I.
 Art.
 
@@ -22,10 +22,10 @@ Disposizioni generali
 
 Scopo e campo di validità
 
-1 La presente legge disciplina l’esecuzione della legislazione sulla protezione dell’ambiente della Confederazione,
+1 La presente legge disciplina l'esecuzione della legislazione sulla protezione dell'ambiente della Confederazione,
 
 segnatamente la suddivisione dei compiti tra i comuni e il Cantone.
-2 La legge vale per tutti i settori regolati nella legge federale sulla protezione dell’ambiente 4 (legge federale) e nelle
+2 La legge vale per tutti i settori regolati nella legge federale sulla protezione dell'ambiente 4) (legge federale) e nelle
 
 ordinanze basate su di essa.
 Art.
@@ -35,14 +35,14 @@ Art.
 Competenza
 1. Cantone
 
-1 Il Cantone esegue la legislazione sulla protezione dell’ambiente della Confederazione, nella misura in cui il diritto
+1 Il Cantone esegue la legislazione sulla protezione dell'ambiente della Confederazione, nella misura in cui il diritto
 
 cantonale non designi quali organi competenti i comuni.
-2 Al Governo spetta l’alta vigilanza sull’osservanza delle prescrizioni in materia di protezione dell’ambiente della
+2 Al Governo spetta l'alta vigilanza sull'osservanza delle prescrizioni in materia di protezione dell'ambiente della
 
 Confederazione e del Cantone. Esso designa il competente Dipartimento (Dipartimento) e il Servizio specializzato nella
-protezione dell’ambiente (Servizio).
-3 Il Servizio è l’autorità esecutiva competente, per quanto né il diritto federale né il diritto cantonale ne dichiarino
+protezione dell'ambiente (Servizio).
+3 Il Servizio è l'autorità esecutiva competente, per quanto né il diritto federale né il diritto cantonale ne dichiarino
 
 competente un altro organo.
 Art.
@@ -71,7 +71,7 @@ Art.
 
 Collaborazione del Cantone e dei comuni
 
-1 Il Cantone e i comuni collaborano strettamente nell’esecuzione della legislazione sulla protezione dell’ambiente.
+1 Il Cantone e i comuni collaborano strettamente nell'esecuzione della legislazione sulla protezione dell'ambiente.
 2 Il Cantone sostiene e consiglia i comuni.
 3 I comuni sostengono il Cantone. Essi possono essere consultati dalle autorità cantonali per eseguire accertamenti,
 
@@ -100,12 +100,11 @@ Art.
 Eliminazione di stati di fatto non conformi alle norme
 
 1 Le autorità cantonali e i comuni vigilano sul rispetto delle prescrizioni sulla protezione dell'ambiente.
+2 In caso di contravvenzioni contro tali prescrizioni, essi provvedono a ripristinare lo stato conforme alla legge a spese dei
 
-2 In caso di contravvenzioni contro tali prescrizioni, essi provvedono a ripristinare lo stato conforme alla legge a spese
+responsabili. Se l'esecuzione della legge rientra nella competenza di un'altra autorità, essi notificano la contravvenzione
+a quest'ultima.
 
-dei responsabili. Se l'esecuzione della legge rientra nella competenza di un'altra autorità, essi notificano la
-
-contravvenzione a quest'ultima.
 Art.
 
 9
@@ -176,7 +175,7 @@ Art.
 
 14
 
-c) Procedure d’approvazione di diritto speciale
+c) Procedure d'approvazione di diritto speciale
 Se un progetto sottostà a una procedura di diritto speciale per la concessione o per l'approvazione del progetto o del
 piano, l'autorità di approvazione è competente per la disposizione delle limitazioni delle emissioni. Essa consulta
 precedentemente il Servizio.
@@ -269,6 +268,10 @@ all'approvazione del Governo.
 anticipatamente il Servizio.
 3 Il Servizio è competente per il controllo dei risanamenti realizzati.
 
+7 Il Cantone può versare ai comuni sussidi alle misure di protezione dall'inquinamento fonico e di isolazione acustica.
+L'importo dei sussidi si conforma all'efficacia delle misure e alla capacità finanziaria del comune.
+4
+
 Art.
 
 22
@@ -298,7 +301,6 @@ urbanizzazione per piccole parti di zone edificabili.
 
 concesse dai comuni nel quadro della procedura per il piano di quartiere o per il rilascio della licenza edilizia, previo
 assenso del Servizio. Le condizioni e gli oneri imposti dal Servizio devono essere riportati nell'autorizzazione.
-
 Art.
 
 25
@@ -360,7 +362,7 @@ per impianti vecchi, il risanamento.
 
 III.
 
-Sostanze pericolose per l’ambiente
+Sostanze pericolose per l'ambiente
 
 Art.
 
@@ -411,6 +413,7 @@ Art.
 1 Entro un comprensorio i rifiuti devono essere consegnati nei giorni stabiliti per la raccolta, agli appositi punti di raccolta
 
 o agli impianti appositamente destinati alla gestione dei rifiuti.
+
 2 Il Governo può obbligare i comuni e i consorzi per la gestione dei rifiuti a portare i medesimi a determinati impianti
 
 ubicati fuori dal comprensorio, segnatamente.
@@ -451,11 +454,9 @@ Il trasporto dei rifiuti urbani su distanze relativamente lunghe deve essere eff
 economicamente conveniente e se l'ambiente ne risente meno che con altri mezzi di trasporto.
 
 2.
-
-COMPITI DEI COMUNI
-
 Art.
 
+COMPITI DEI COMUNI
 35
 
 Smaltimento dei rifiuti urbani
@@ -476,7 +477,8 @@ della costruzione e dell'esercizio degli impianti necessari per il trattamento d
 
 c)
 
-dell'installazione di posti di raccolta per piccole quantità di rifiuti speciali provenienti dalle economie domestiche e da piccole industrie.
+dell'installazione di posti di raccolta per piccole quantità di rifiuti speciali provenienti dalle economie domestiche e
+da piccole industrie.
 
 3 I comuni possono affidare questi compiti a enti di diritto pubblico o a imprese private idonee.
 
@@ -620,7 +622,8 @@ Art.
 Sussidi cantonali ad impianti per il trattamento dei rifiuti
 
 Il Cantone concede sussidi ad impianti per il trattamento dei rifiuti a norma della legge cantonale sulla protezione delle
-acque 7 .
+
+acque 8 .
 Art.
 
 47
@@ -665,7 +668,7 @@ base alla capacità finanziaria dei comuni.
 
 costi per il risanamento, dedotto l'indennizzo della Confederazione, vengono assunti dal Cantone e dai comuni
 d'ubicazione del sito.
-3 I comuni d'ubicazione del sito devono partecipare ai costi di risanamento nella misura del 20 - 60 percento, a seconda
+3 I comuni d'ubicazione del sito devono partecipare ai costi di risanamento nella misura del 20–60 percento, a seconda
 
 della loro capacità finanziaria.
 4 Il Governo emana delle norme per tenere in considerazione la capacità finanziaria dei comuni nonché delle norme sulla
@@ -687,7 +690,7 @@ Art.
 
 Ulteriori misure
 
-1 Per disporre ulteriori misure in caso di suoli deteriorati è competente il Cantone, ai sensi della legge federale 8 .
+1 Per disporre ulteriori misure in caso di suoli deteriorati è competente il Cantone, ai sensi della legge federale 9 .
 2 Se queste misure comportano gravi limitazioni della proprietà, la loro disposizione compete al Governo.
 
 VI.
@@ -703,7 +706,6 @@ Competenza
 1 Il Servizio esegue le prescrizioni volte alla protezione della popolazione e dell'ambiente da gravi danni dovuti a guasti,
 
 per quanto il diritto federale o il diritto cantonale non ne dichiarino competente un altro organo. Il Governo designa un
-
 centro di segnalazione.
 2 Le licenze edilizie per aziende che sono soggette all'ordinanza sulla protezione dai guasti devono avere il consenso del
 
@@ -716,19 +718,15 @@ Art.
 
 53
 
-1
-
 Procedura
 
-9 Contro le decisioni del Servizio connesse con una licenza edilizia può essere inoltrato ricorso presso il Tribunale
+1 10 Contro le decisioni del Servizio connesse con una licenza edilizia può essere inoltrato ricorso presso il Tribunale
 
 amministrativo entro 30 giorni.
-2
+2 11 Le altre decisioni del Servizio sottostanno a ricorso amministrativo ai sensi della legge sulla giustizia
 
-10 Le altre decisioni del Servizio sottostanno a ricorso amministrativo ai sensi della legge sulla giustizia
-
-amministrativa 11 .
-3 … 12
+amministrativa 12 .
+3 … 13
 
 VIII.
 
@@ -743,7 +741,7 @@ Violazione del diritto cantonale
 
 1 Chi viola intenzionalmente o per negligenza la presente legge, gli atti o le disposizioni basati su di essa, è punito con la
 
-detenzione o con una multa fino a 100 000 franchi.
+detenzione o con una multa fino a 100 000 franchi. 14
 2 Nei confronti di chi agisce per fini di lucro, l'autorità penale non è vincolata all'importo massimo di 100 000 franchi.
 3 Il tentativo e la complicità sono punibili.
 
@@ -753,7 +751,7 @@ Art.
 
 2. Applicazione del diritto penale amministrativo federale
 
-Gli articoli 6 e 7 della legge federale sul diritto penale amministrativo 13 sono applicabili ai reati secondo la presente
+Gli articoli 6 e 7 della legge federale sul diritto penale amministrativo 15 sono applicabili ai reati secondo la presente
 legge.
 Art.
 
@@ -762,7 +760,7 @@ Art.
 Autorità competenti
 
 1 L'azione penale e il giudizio dei delitti citati nella legge federale competono alle autorità penali ordinarie.
-2 Per l'azione penale e il giudizio delle contravvenzioni citate nella legge federale 14 nonché per le violazioni ai sensi
+2 Per l'azione penale e il giudizio delle contravvenzioni citate nella legge federale 16 nonché per le violazioni ai sensi
 
 dell'articolo 54 della presente legge è competente il Dipartimento.
 IX.
@@ -775,7 +773,7 @@ Art.
 
 Disposizioni esecutive
 
-Il Governo emana le necessarie disposizioni esecutive 15 della presente legge. Esso disciplina in modo particolare la
+Il Governo emana le necessarie disposizioni esecutive 17 della presente legge. Esso disciplina in modo particolare la
 competenza e la procedura, nella misura in cui la presente legge non contenga alcuna regolamentazione.
 Art.
 
@@ -783,14 +781,14 @@ Art.
 
 Abrogazioni
 
-Con l'entrata in vigore della presente legge viene abrogata la legge sulla gestione dei rifiuti del 24 settembre 1989 16 .
+Con l'entrata in vigore della presente legge viene abrogata la legge sulla gestione dei rifiuti del 24 settembre 1989 18 .
 Art.
 
 59
 
 Modifica del diritto vigente
 
-La legge d'introduzione della legge federale sulla protezione delle acque dell'8 giugno 1997 17 viene modificata come
+La legge d'introduzione della legge federale sulla protezione delle acque dell'8 giugno 1997 19 viene modificata come
 segue:
 Art. 31 cpv. 2:
 Per gli impianti di trattamento dei rifiuti sovvenzionati dalla Confederazione e le installazioni destinate alla protezione
@@ -809,8 +807,8 @@ Art.
 
 Entrata in vigore
 
-Il Governo stabilisce la data dell'entrata in vigore della presente legge 18 dopo l'approvazione delle disposizioni giusta
-l'articolo 37 della legge federale 19 da parte della Confederazione.
+Il Governo stabilisce la data dell'entrata in vigore della presente legge 20 dopo l'approvazione delle disposizioni giusta
+l'articolo 37 della legge federale 21 da parte della Confederazione.
 Note finali
 1
 
@@ -822,7 +820,7 @@ RS 814.01
 
 3
 
-CSC 110.100
+Nella nuova Cost. cant. art. 81 cpv. 1; CSC 110.100
 
 4
 
@@ -838,16 +836,16 @@ RS 814.01
 
 7
 
-CSC 815.100
+Introduzione giusta DGC del 18 apr. 2007; PGC 2006/2007, 981; M relativo all'attuazione della NPC-GR del 9 gen. 2007,
+1937; AGS 2007, FUC 2007, 1655; entrata in vigore il 1° gen. 2008
 
 8
 
-RS 814.01
+CSC 815.100
 
 9
 
-Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3418; entrato in vigore il 1° gen.
-2007
+RS 814.01
 
 10
 
@@ -856,37 +854,46 @@ Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 20
 
 11
 
-CSC 370.100
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3418; entrato in vigore il
+1° gen. 2007
 
 12
+
+CSC 370.100
+
+13
 
 Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3418; entrata in vigore
 il 1° gen. 2007
 
-13
-
-RS 313.0
-
 14
 
-RS 814.01
+La pena ammessa si conforma all'art. 4 cpv. 1 LGP, CSC 350.000 (soltanto multa)
 
 15
 
-CSC 820.110
+RS 313.0
 
 16
 
-AGS 1989, 2207; AGS 1995, 3411
+RS 814.01
 
 17
 
-CSC 815.100
+CSC 820.110
 
 18
 
-Posta in vigore il 1° set. 2002 con DG del 13 ago. 2002. Approvata dal DATEC il 5 mar. 2002.
+AGS 1989, 2207; AGS 1995, 3411
 
 19
+
+CSC 815.100
+
+20
+
+Posta in vigore il 1° set. 2002 con DG del 13 ago. 2002. Approvata dal DATEC il 5 mar. 2002.
+
+21
 
 RS 814.01
