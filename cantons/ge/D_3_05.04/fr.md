@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "D 3 05.04"
 title: "Règlement d'application de diverses dispositions de la loi générale sur les contributions publiques"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/177253/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/177255/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31586"
 format: "pdf"
 ---
 
 Règlement d'application de diverses dispositions
 de la loi générale sur les contributions publiques
+(RDLCP)
 
 D 3 05.04
 
@@ -290,359 +291,236 @@ verser à d'autres communes, où ils réalisent un revenu ou ont de la fortune, 
 total des impôts personnes physiques qu'elle a encaissé au cours du dernier exercice connu, et pour autant que le taux de ses centimes additionnels ait été supérieur au taux moyen
 pondéré des centimes de toutes les communes.
 2 Le taux de la part privilégiée est augmenté de 10% si cet excédent a été supérieur à 25% dudit total.
-Art. 11C(209) Taux de la part privilégiée
-La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 5 points d'une année à l'autre, est la suivante pour l'année 2007 :
+Art. 11C(212) Taux de la part privilégiée
+La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 5 points d'une année à l'autre, est la suivante pour l'année 2008 :
 1.
 
-% 24.
+79% 24.
 
-%
-
-74
 2.
 
-59
-% 25.
+54%
 
+20% 25.
 Anières
-
-20
-
-Avully
-
-80
-
-Avusy
-
-80
-
-Bardonnex
-
-72
-
-Bellevue
-
-67
-
-Bernex
-
-78
-
-Carouge
-
-29
-
-Cartigny
-
-64
-
-Céligny
-
-22
-
-Chancy
-
-80
 
 3.
 
-%
+73%
 Hermance
 
-58
+80% 26.
+Avully
 
+68%
 Jussy
-
-60
-
-Laconnex
-
-80
-
-Lancy
-
-63
-
-Meinier
-
-63
-
-Meyrin
-
-37
-
-Onex
-
-80
-
-Perly-Certoux
-
-69
-
-Plan-les-Ouates
-
-29
-
-% 26.
 
 4.
 
-%
+80% 27.
+Avusy
 
-% 27.
+80%
+Laconnex
 
 5.
 
-%
-
-% 28.
+74% 28.
+Bardonnex
 
 6.
 
-%
+66%
+Lancy
 
-% 29.
+65% 29.
+Bellevue
 
 7.
 
-%
+65%
+Meinier
 
-% 30.
+78% 30.
+Bernex
+
+37%
+Meyrin
 
 8.
 
-%
-
-% 31.
+29% 31.
+Carouge
 
 9.
 
-%
+80%
+Onex
 
-% 32.
+59% 32.
+Cartigny
 
 10.
 
-%
+64%
+Perly-Certoux
 
-% 33.
+25% 33.
+Céligny
 
 11.
 
-%
+29%
+Plan-les-Ouates
 
-% 34.
+80% 34.
+Chancy
 
 12.
 
-%
-Pregny-Chambésy 27
+27%
+Pregny-Chambésy
 
-% 35.
-Chêne-Bougeries 27
+27% 35.
+Chêne-Bougeries
 
 13.
 
-%
+28%
 Presinge
 
-28
-
-Puplinge
-
-75
-
-Russin
-
-80
-
-Satigny
-
-20
-
-Soral
-
-74
-
-Thônex
-
-46
-
-Troinex
-
-43
-
-Vandoeuvres
-
-20
-
-Vernier
-
-79
-
-Versoix
-
-80
-
-Veyrier
-
-50
-
-% 36.
+68% 36.
 Chêne-Bourg
-
-66
-
-Choulex
-
-66
-
-Collex-Bossy
-
-80
 
 14.
 
-%
+77%
+Puplinge
 
-% 37.
+61% 37.
+Choulex
 
 15.
 
-%
+80%
+Russin
 
-% 38.
+80% 38.
+Collex-Bossy
 
 16.
 
-%
+25%
+Satigny
 
-% 39.
-Collonge-Bellerive 20
+20% 39.
+Collonge-Bellerive
 
 17.
 
-%
+73%
+Soral
 
-% 40.
+20% 40.
 Cologny
-
-20
-
-Confignon
-
-77
-
-Corsier
-
-29
-
-Dardagny
-
-72
-
-Genève
-
-26
-
-Genthod
-
-20
 
 18.
 
-%
+50%
+Thônex
 
-% 41.
+80% 41.
+Confignon
 
 19.
 
-%
+45%
+Troinex
 
-% 42.
+28% 42.
+Corsier
+
+20%
+Vandoeuvres
 
 20.
 
-%
-
-% 43.
+75% 43.
+Dardagny
 
 21.
 
-%
+80%
+Vernier
 
-% 44.
+26% 44.
+Genève
 
 22.
 
-%
+80%
+Versoix
 
-% 45.
+20% 45.
+Genthod
 
 23.
 
-%
+53%
+Veyrier
 
-%
-Grand-Saconnex 29
+33%
+Grand-Saconnex
 
-Art. 12(209) Péréquation centimes additionnels 2007
-Le nombre de centimes additionnels à percevoir en 2007 au profit du fonds de péréquation financière intercommunale est de 44,5. Une part, égale à 20% de l'impôt cantonal sur le
+Art. 12(212) Péréquation centimes additionnels 2008
+Le nombre de centimes additionnels à percevoir en 2008 au profit du fonds de péréquation financière intercommunale est de 45. Une part, égale à 20% de l'impôt cantonal sur le
 bénéfice et le capital des personnes morales, leur sert de base d'application.
 
 Chapitre II(26) Taxe professionnelle communale
 Art. 12A(26) Coefficients applicables au chiffre des affaires
 1 Les coefficients sur le chiffre des affaires sont les suivants :
-N° Groupes professionnels
+N°
 1.
 
+Groupes professionnels
 a) location de locaux meublés, sous-location et affermage de locaux (meublés et non meublés)
+b) (203)
 
 Chiffre des affaires (‰)
 
 6,0(203)
 
-b) (203)
 c) location, sous-location et affermage d'emplacements publicitaires
 
 6,0(176)
 
-2. Agences matrimoniales
-
-2,5(203)
-
+2. (213)
 3. Agences de voyages
 a) s/commissions
 
-1,5(189)
+1,6(213)
 
 b) s/chiffre d'affaires
 
-0,5(189)
+0,3(213)
 
-4. Agents d'affaires et remises de commerce
-
-1,2(183)
-
+4. (213)
 5. Agences de presse
 
-0,9(183)
+1,8(213)
 
-6. Galeries de tableaux
-
-0,4(183)
-
+6. (213)
 7. Appareils et fournitures médicales
 
-1,0(183)
+0,7(213)
 
-8. Architectes
+8. Architectes et géomètres
 
-2,4(203)
+2,4(213)
 
 9. Armuriers, articles de chasse et de pêche
 
-1,4(183)
+0,7(213)
 
 10. Artistes, journalistes, écrivains
 
@@ -657,14 +535,14 @@ a) s/commissions et remboursements de frais
 compagnies, succursales et agences en régie :
 b) s/primes brutes d'assurance et autres produits
 
-0,8(183)
+0,9(213)
 
 c) s/primes brutes de réassurance
 
 0,2(207)
 
 12. Automobiles
-a) exploitation de garages, stations-service, importateurs et distributeurs, accessoires, équipements électriques et pièces détachées 0,2(207)
+a) exploitation de garages, importateurs et distributeurs, accessoires, équipements électriques et pièces détachées 0,2(213)
 b) parkings
 
 6,0(207)
@@ -673,22 +551,22 @@ b) parkings
 
 0,9(183)
 
-14. Avocats et conseillers juridiques
+14. Avocats, huissiers, notaires et conseillers juridiques
 
-6,0(183)
+6,0(213)
 
 15. Banques, sociétés financières et gérants de fortunes
 a) s/intérêts actifs
 
-1,5(207)
+2,0(213)
 
 b) s/commissions et autres produits
 
-5,3(207)
+6,0(213)
 
 16. Bars, dancings et discothèques
 
-1,1(197)
+1,2(213)
 
 17. Bateaux, matériel lacustre et chantiers navals
 
@@ -708,18 +586,9 @@ b) s/commissions et autres produits
 
 0,2(203)
 
-23. Boucheries, charcuteries
-
-0,6(207)
-
-24. Boulangeries, pâtisseries, confiseries
-
-1,1(207)
-
-25. Bières, boissons sans alcool (gros)
-
-0,8(207)
-
+23. (213)
+24. (213)
+25. (213)
 26. (124)
 27. Bureaux de placement
 a) de personnel fixe et temporaire
@@ -739,18 +608,15 @@ c) gain sur transfert de personnes physiques
 
 1,1(207)
 
-30. Cafés, thés, torréfaction
-
-0,8(183)
-
+30. (213)
 31. Transports locaux
 a) camionnages, déménagements
 
-1,4(189)
+1,2(213)
 
 b) taxis et transports de personnes
 
-2,3(189)
+1,2(213)
 
 c) ambulances
 
@@ -763,7 +629,7 @@ c) ambulances
 33. (107)
 34. Carrosseries
 
-1,6(189)
+1,0(213)
 
 35. (107)
 36. (107)
@@ -786,27 +652,24 @@ c) ambulances
 41. (124)
 42. Cinémas
 
-1,6(189)
+2,4(213)
 
 43. Cliniques
 
 2,7(189)
 
-44. Combustibles solides et liquides (détail)
+44. Combustibles solides et liquides, esssence (détail)
 
-0,2(183)
+0,2(213)
 
-45. Comestibles et traiteurs
-
-0,5(189)
-
+45. (213)
 46. Comptables et fiduciaires
 
 2,0(197)
 
 47. Commissaires-priseurs
 
-2,7(197)
+3,2(213)
 
 48. (107)
 49. Coutelleries, articles de ménage
@@ -860,7 +723,7 @@ a) installation et détail, appareils électroménagers
 
 b) fabrication et gros
 
-2,0(203)
+1,7(213)
 
 c) centrales de production
 
@@ -877,14 +740,14 @@ b) entreprise générale
 
 1,0(203)
 
-66. Epiceries et produits diététiques
-a) commerces de détail, magasins à succursales multiples et « discounts »
+66. Produits alimentaires
+a) vente au détail
 
-0,7(183)
+0,7(213)
 
-b) grossistes, marchés de gros
+b) vente en gros
 
-0,3(207)
+0,3(213)
 
 67. Essayeurs-jurés, dégrossissage d'or
 
@@ -897,7 +760,7 @@ a) détail et installation
 
 b) gros
 
-0,8(197)
+1,6(213)
 
 69. Films (producteurs et distributeurs)
 
@@ -905,16 +768,13 @@ b) gros
 
 70. Fleuristes (fleurs naturelles et artificielles)
 
-0,9(207)
+0,6(213)
 
 71. Fourrures
 
 0,6(207)
 
-72. Géomètres
-
-2,3(197)
-
+72. (213)
 73. Graines, fourrages et engrais
 
 0,2(203)
@@ -944,24 +804,18 @@ b) fabrication et gros
 
 80. Horticulteurs, jardiniers-paysagistes, pépiniéristes
 
-1,1(176)
+0,6(213)
 
 81. Hôtels
 
 1,7(189)
 
-82. Huiles et savons
-
-0,9(176)
-
-83. Huissiers
-
-3,6(203)
-
+82. (213)
+83. (213)
 84. (133)
 85. Imprimerie, arts graphiques et divers
 
-0,9(197)
+1,0(213)
 
 86. Industries métallurgiques
 
@@ -984,14 +838,9 @@ b) fabrication et gros
 
 0,8(186)
 
-92. Laiteries
-a) détail
+92.
 
-0,3(205)
-
-b) fabriques et gros
-
-0,4(147)
+(213)
 
 93. Location mobilière et de matériel de transport
 
@@ -1049,18 +898,12 @@ b) conseil, analyse et programmation
 1,3(201)
 
 106. (107)
-107. Notaires
+107. (213)
+108. Antiquaires, galeries de tableaux et d'objets d'art
 
-6,0(180)
+0,8(213)
 
-108. Antiquaires et objets d'art
-
-0,8(201)
-
-109. Oeufs, volailles en gros et parcs avicoles
-
-0,4(205)
-
+109. (213)
 110. Oiselleries
 
 0,6(205)
@@ -1086,9 +929,9 @@ b) conseil, analyse et programmation
 0,6(210)
 
 116. (114)
-117. Parfums (vente en gros et au détail)
+117. Parfums, produits cosmétiques et d'hygiène corporelle
 
-1,7(210)
+1,7(213)
 
 118. (107)
 119. Peintres en lettres et étalagistes
@@ -1126,32 +969,21 @@ c) (186)
 
 1,0(210)
 
-127. Pneumatiques
-
-2,4(210)
-
+127. (213)
 128. Pompes funèbres
 
 1,8(205)
 
-129. Primeurs, fruits et légumes (vente en gros)
-
-0,2(191)
-
-130. Produits alimentaires (fabriques)
-
-0,9(201)
-
+129. (213)
+130. (213)
 131. Produits chimiques, médicaments, droguerie
 a) importation et grossistes
-
-1,7(210)
-
 b) fabriques
 132. Produits pétroliers
 a) importateurs et grossistes
 b) réseau de distribution, pipelines
 
+1,7(210)
 1,7(186)
 0,5(205)
 4,6(205)
@@ -1296,10 +1128,7 @@ c) transporteurs divers
 
 166. (107)
 167. (114)
-168. Vins et spiritueux (importateurs et grossistes)
-
-0,4(186)
-
+168. (213)
 169. Vitrerie, miroiterie et encadrements
 
 2,5(180)
@@ -1327,9 +1156,9 @@ dans lequel :
 6‰ est le coefficient maximum prévu à l'article 307A, alinéa 1, de la loi,
 a est l'intensité de rendement (en %) la plus élevée des différents groupes professionnels,
 b est l'intensité de rendement (en %) du groupe professionnel dont le coefficient est échelonné.
-Art. 13(119)
+Art. 13(119) Commission permanente (213)
 La commission permanente visée à l'article 307B, alinéa 8, de la loi est composée de 8 membres désignés par le Conseil d'Etat. Elle comprend :
-a) le conseiller administratif chargé des finances de la Ville de Genève qui la préside;
+a) le conseiller administratif chargé des finances de la Ville de Genève qui la préside, lequel peut se faire représenter par une personne de son choix; (213)
 b) le chef du service de la taxe professionnelle communale de la Ville de Genève qui en est le secrétaire;
 c) l'adjoint à la direction du service de la taxe professionnelle communale de la Ville de Genève;
 d) un membre représentant le département des finances; (167)
@@ -1381,19 +1210,19 @@ e) autre rappel recommandé
 2. Emoluments
 a) photocopie :
 1° de la déclaration (année courante ou antérieure) :
-– formule de déclaration principale (A)
+- formule de déclaration principale (A)
 
 10 F
 
-– annexe B
+- annexe B
 
 5F
 
-– annexe C
+- annexe C
 
 5F
 
-– état des titres (D)
+- état des titres (D)
 
 10 F
 
@@ -1406,7 +1235,7 @@ a) photocopie :
 2F
 
 b) photocopie certifiée conforme :
-– en sus des tarifs de base
+- en sus des tarifs de base
 
 5F
 
@@ -1521,17 +1350,25 @@ la taxe personnelle lors du renouvellement du permis.
 accordées par le département des finances.(167)
 
 Chapitre II Impôt sur les chiens
-Art. 28 Duplicata de reçus
-1 Le bureau de la brigade motorisée est autorisé à délivrer des duplicata de reçus d'impôt sur les chiens aux contribuables qui en font la demande pour obtenir le remboursement prévu
-par la LCP pour toute marque rendue dans le courant de l'exercice.
-2 Les duplicata ne sont établis que sur le vu de la marque et d'une pièce de légitimation de la personne au nom de laquelle le reçu original a été établi.
-3 Il est perçu pour cette formalité un émolument de 5 F. (120)
-Art. 29(120) Remplacement des marques disparues
-1 L'émolument relatif aux formalités administratives pour le remplacement des marques de chiens disparues est fixé à 3 F.
-2 Les frais de publication de l'annulation de la marque disparue à faire paraître deux fois dans la Feuille d'avis officielle, à huit jours d'intervalle, sont fixés à 12 F.
+Art. 27A(211) Lieu de paiement de l'impôt
+La marque attestant du paiement de l'impôt est délivrée par la commune de domicile du propriétaire de chien ou par le département des finances.
+Art. 28(211) Date de paiement de l'impôt
+1 L'impôt est payé jusqu'au 1 er avril de l'année en cours.
+2 La marque acquise pour l'année précédente est valable jusqu'à cette date.
+3 Dans le courant de décembre, les possesseurs de chiens sont informés, par un avis publié dans la Feuille d'avis officielle et un avis affiché dans tout le canton, de l'époque de
+paiement de l'impôt, du délai dans lequel il doit être effectué, et du lieu où doit s'opérer le retrait des marques numérotées.
+Art. 28A(211) Remboursement de l'impôt
+1 Le remboursement d'une marque rendue dans le courant de l'exercice peut être obtenu au lieu où la marque a été retirée.
+2 Le requérant doit produire une pièce de légitimation de la personne au nom de laquelle la marque a été établie.
+3 Il est perçu un émolument de 5 F pour chaque marque rendue.
+Art. 29(211) Remplacement des marques disparues
+1 Seul le département des finances remplace les marques disparues.
+2 Les frais d'annulation de la marque, dont la publication dans la Feuille d'avis officielle, sont fixés à 15 F.
+Art. 29A(211) Identification du chien
+Tout chien doit être porteur, pour être identifié, outre de la puce électronique prévue par la loi, d'une médaille avec le nom, l'adresse et le numéro de téléphone de son propriétaire.
 
 Chapitre IIA(95) Impôt sur les cycles et véhicules assimilés
-Art. 29A(95)
+Art. 29B(211)
 Les communes autorisées à délivrer les signes distinctifs avec permis pour cyclomoteurs reçoivent à titre de rétrocession une somme de 3 F prélevée sur l'impôt perçu à l'occasion de
 la délivrance du signe distinctif.
 
@@ -1579,6 +1416,7 @@ a) 50 F pour les motocycles, y compris les motocycles légers;
 b) 25 F pour les motocycles légers seulement;
 c) 50 F pour les tracteurs agricoles et les véhicules agricoles;
 d) 200 F pour les autres véhicules à moteur;
+
 e) 50 F pour les remorques et semi-remorques.
 3 Les articles 413, 423, 424, 425, 429, 430 et 430A LCP sont applicables aux impôts prévus par le présent article.
 Art. 38(46)
@@ -1587,7 +1425,6 @@ Lorsqu'un véhicule peut être taxé selon plusieurs barèmes différents, le ba
 
 Chapitre IIIA(90) Impôt sur les bateaux
 Art. 40(90) Immatriculation
-
 Sont imposables tous les bateaux pourvus des signes distinctifs attribués par le département des institutions, (208) en application de l'article 16 de l'ordonnance sur la navigation dans
 les eaux suisses, du 8 novembre 1978 (ci-après : l'ordonnance).
 Art. 41(90) Taxation, perception et paiement de l'impôt
@@ -2433,6 +2270,7 @@ a. : 34-35, 36A, 45B
 28.02.2006
 29.11.2006
 20.12.2006
+05.09.2007
 
 06.12.2001
 29.12.2001
@@ -2451,5 +2289,18 @@ a. : 34-35, 36A, 45B
 28.02.2006
 01.01.2007
 01.01.2007
+01.01.2008
 
-LÃ©gende: n. (nouveau), n.t. (nouvelle teneur), d. (dÃ©placement), a. (abrogation), d.t. (disposition transitoire).
+21.11.2007
+17.12.2007
+
+01.01.2008
+01.01.2008
+
+211. n. : 27A, 28A, ( d. : 29A
+29B) 29A;
+n.t. : 28, 29
+212. n.t. : 11C, 12
+213. n. : 13 (note);
+n.t. : 12A/1 (n° 3, 5, 7, 8, 9, 11, 12, 14, 15, 16, 31, 34, 42, 44, 47, 63, 66, 68, 70, 80, 85, 108, 117), 13/a;
+a. : 12A/1 (n° 2, 4, 6, 23, 24, 25, 30, 45, 72, 82, 83, 92, 107, 109, 127, 129, 130, 168)
