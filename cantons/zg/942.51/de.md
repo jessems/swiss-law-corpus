@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "942.51"
 title: "Vollziehungsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/102124/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/102128/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19829"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ SR 941.411
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 942.51
 c) Ausnahmebewilligungen zur Verwendung von Schiesspulver für die Feier
@@ -101,11 +101,6 @@ Massnahmen befugt (Art. 35 Sprengstoffgesetz).
 2
 
 § 4bis 3)
-Gemeinderat
-1
-Der Gemeinderat ist zuständig für die Bewilligungserteilung zum Abbrennen von Kleinfeuerwerk, beispielsweise an Hochzeitsanlässen, Geburtstagsfeiern und dergleichen.
-2
-Bewilligungsgesuche sind mindestens drei Wochen im Voraus einzureichen.
 §5
 Amt für Wirtschaft und Arbeit 4)
 Das Amt für Wirtschaft und Arbeit4) besorgt in Zusammenarbeit mit der
@@ -118,22 +113,23 @@ Verfahren
 Sprengmittellager und Verbrauchermagazine
 a) Sprengmittellager und Verbrauchermagazine für die Lagerung von mehr
 als 100 kg Sprengstoff und mehr als 1000 Sprengkapseln oder elektrischen Zündern:
+Bewilligungsgesuche sind der Sicherheitsdirektion1) einzureichen, die vor
+ihrem Entscheid alle Aspekte des Vorhabens zu prüfen und insbesondere
+die Stellungnahmen des Polizeikommandos, der Baudirektion, der kantonalen Gebäudeversicherung sowie der Standortgemeinde einzuholen hat.
 Fassung gemäss Änderung vom 9. Nov. 1992 (GS 24, 128). Abs. 3 und 4 a.F. werden zu Abs. 4 und 5.
 Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 3)
-Eingefügt durch Änderung vom 9. Nov. 1992 (GS 24,128).
+Eingefügt durch Änderung vom 9. Nov. 1992 (GS 24,128); aufgehoben durch Änderung vom 11. Dez. 2007
+(GS 29, 555); in Kraft am 1. Jan. 2008.
 4)
 Fassung gemäss V über die Ämterzuteilung vom 9. Dez. 1998 (GS 26, 251).
 1)
 2)
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 942.51
-Bewilligungsgesuche sind der Sicherheitsdirektion1) einzureichen, die vor
-ihrem Entscheid alle Aspekte des Vorhabens zu prüfen und insbesondere
-die Stellungnahmen des Polizeikommandos, der Baudirektion, der kantonalen Gebäudeversicherung sowie der Standortgemeinde einzuholen hat.
 b) Verbrauchermagazine für die Lagerung von höchstens 100 kg Sprengstoff
 und 1000 Sprengkapseln oder elektrischen Zündern:
 Bewilligungsgesuche sind der Sicherheitsdirektion1) einzureichen, die vor
@@ -206,7 +202,7 @@ BGS 162.1
 2)
 
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 942.51
 Verbot des Freudenschiessens vom 14. Juni 19451), der Regierungsratsbeschluss über explosionsgefährliche Stoffe vom 26. August 19802) sowie die
