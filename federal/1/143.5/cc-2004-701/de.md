@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/701"
 title: "Verordnung vom 27. Oktober 2004 über die Ausstellung von Reisedokumenten für ausländische Personen (RDV)"
 short: "RDV"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/701/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-701-20070101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/701/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-701-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,23 +17,23 @@ für ausländische Personen
 143.5
 
 (RDV)
-vom 27. Oktober 2004 (Stand am 12. Dezember 2006)
+vom 27. Oktober 2004 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 25 Absatz 1 Buchstabe a des Bundesgesetzes vom
-26. März 19311 über Aufenthalt und Niederlassung der Ausländer,
-und auf Artikel 119 des Asylgesetzes vom 26. Juni 19982
-sowie in Ausführung von Artikel 28 des Abkommens über die Rechtsstellung
-der Flüchtlinge vom 28. Juli 19513
-und von Artikel 28 des Übereinkommens vom 28. September 19544
-über die Rechtsstellung der Staatenlosen,
+gestützt auf Artikel 59 Absatz 1 und 111 Absatz 6 des Bundesgesetzes vom
+16. Dezember 20051 über die Ausländerinnen und Ausländer (AuG) und
+auf Artikel 119 des Asylgesetzes vom 26. Juni 19982 sowie
+in Ausführung von Artikel 28 des Abkommens vom 28. Juli 19513 über die
+Rechtsstellung der Flüchtlinge und
+von Artikel 28 des Übereinkommens vom 28. September 19544 über die
+Rechtsstellung der Staatenlosen,5
 verordnet:
 Art. 1
 
 Zuständigkeit
 
 Für die Ausstellung von Reisedokumenten und Rückreisevisa für ausländische
-Personen ist das Bundesamt für Migration5 (BFM) zuständig.
+Personen ist das Bundesamt für Migration6 (BFM) zuständig.
 Art. 2
 
 Reisedokumente
@@ -55,12 +55,6 @@ d.
 
 Reiseersatzdokumente für den Vollzug der Weg- oder Ausweisung von ausländischen Personen.
 
-Art. 3
-
-Reiseausweis für Flüchtlinge
-
-Anspruch auf einen Reiseausweis für Flüchtlinge nach dem Abkommen vom 28. Juli
-1951 über die Rechtsstellung der Flüchtlinge hat:
 AS 2004 4577
 1
 SR 142.20
@@ -71,6 +65,9 @@ SR 0.142.30
 4
 SR 0.142.40
 5
+Fassung gemäss Ziff I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5619).
+6
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
 wurde im ganzen Text vorgenommen.
@@ -78,9 +75,14 @@ wurde im ganzen Text vorgenommen.
 1
 
 143.5
+Art. 3
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
+Reiseausweis für Flüchtlinge
+
+Anspruch auf einen Reiseausweis für Flüchtlinge nach dem Abkommen vom 28. Juli
+1951 über die Rechtsstellung der Flüchtlinge hat:
 a.
 
 eine ausländische Person, die von der Schweiz als Flüchtling anerkannt
@@ -92,7 +94,7 @@ eine ausländische Person, welche von einem andern Staat nach dem
 Abkommen vom 28. Juli 1951 über die Rechtsstellung der Flüchtlinge als
 Flüchtling anerkannt wurde, sofern der Übergang der Verantwortung für
 Flüchtlinge im Sinne von Artikel 2 der Europäischen Vereinbarung vom
-16. Oktober 19806 über den Übergang der Verantwortung für Flüchtlinge
+16. Oktober 19807 über den Übergang der Verantwortung für Flüchtlinge
 stattgefunden hat.
 
 Art. 4
@@ -143,14 +145,10 @@ zum Zweck von grenzüberschreitenden Schulausflügen.
 
 Familienangehörige im Sinne von Absatz 2 Buchstabe a gelten Eltern,
 Geschwister, Ehegatten und Kinder. Den Ehegatten gleichgestellt sind die eingetragenen Partnerinnen und Partner sowie die in dauernder eheähnlicher Gemeinschaft
-zusammenlebenden Personen.7
+zusammenlebenden Personen.8
 
-4 Besitzt eine vorläufig aufgenommene Person ein Reisedokument ihres Heimat-
-
-oder Herkunftsstaates, so wird ihr aus den in Absatz 2 genannten Gründen ein Rück-
-
-6
 7
+8
 
 2
 
@@ -162,7 +160,10 @@ Ausstellung von Reisedokumenten für ausländische Personen
 
 143.5
 
-reisevisum ausgestellt. Artikel 13 der Verordnung vom 14. Januar 19988 über Einreise und Anmeldung von Ausländerinnen und Ausländern findet keine Anwendung.
+4 Besitzt eine vorläufig aufgenommene Person ein Reisedokument ihres Heimat-
+
+oder Herkunftsstaates, so wird ihr aus den in Absatz 2 genannten Gründen ein Rückreisevisum ausgestellt. Artikel 15 der Verordnung vom 24. Oktober 20079 über das
+Einreise- und Visumverfahren findet keine Anwendung.10
 Art. 6
 
 Reiseersatzdokument
@@ -216,13 +217,13 @@ nachgewiesen werden.
 
 Person besitzt, ist während der Gültigkeitsdauer des Reisedokuments zur Rückkehr
 in die Schweiz berechtigt.
-3 Der Reiseausweis für Flüchtlinge berechtigt nicht zur Reise in den Heimat- oder
 
-Herkunftsstaat.
+9
+10
 
-8
-
-SR 142.211
+SR 142.204
+Fassung gemäss Ziff I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5619).
 
 3
 
@@ -230,9 +231,13 @@ SR 142.211
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
-4 Der Identitätsausweis für schutzbedürftige, vorläufig aufgenommene oder asylsuchende Personen berechtigt nur in Verbindung mit einem gültigen Rückreisevisum
-zur Rückkehr in die Schweiz.
+3 Der Reiseausweis für Flüchtlinge berechtigt nicht zur Reise in den Heimat- oder
 
+Herkunftsstaat.
+4 Der Identitätsausweis für schutzbedürftige, vorläufig aufgenommene oder asyl-
+
+suchende Personen berechtigt nur in Verbindung mit einem gültigen Rückreisevisum
+zur Rückkehr in die Schweiz.
 Art. 10
 
 Gültigkeitsdauer
@@ -287,7 +292,14 @@ BFM weiter.
 
 Vertretungen im Ausland ermächtigen, ein Reiseersatzdokument für die Rück- oder
 Einreise in die Schweiz auszustellen.
+
+4
+
+Ausstellung von Reisedokumenten für ausländische Personen
+
 Art. 12
+
+143.5
 
 Archivierung und Vernichtung von Unterlagen
 
@@ -295,13 +307,6 @@ Archivierung und Vernichtung von Unterlagen
 
 holte sowie zurückgegebene Reisedokumente, werden dem Bundesarchiv zur Archivierung angeboten. Die vom Bundesarchiv als nicht archivwürdig bezeichneten
 Unterlagen werden unter Vorbehalt von Absatz 2 durch das BFM vernichtet.
-
-4
-
-Ausstellung von Reisedokumenten für ausländische Personen
-
-143.5
-
 2 Zurückgegebene Reisedokumente können unbrauchbar gemacht und der Inhaberin,
 
 dem Inhaber oder den Angehörigen einer verstorbenen Person auf Wunsch belassen
@@ -357,17 +362,17 @@ durch Diebstahl oder vollständige Zerstörung.
 dokuments sofort nach Feststellung der örtlichen Polizeistelle anzuzeigen. Ist der
 Verlust im Ausland erfolgt, so ist er zusätzlich noch der zuständigen schweizerischen diplomatischen oder konsularischen Vertretung zu melden. Diese leitet die
 Verlustmeldung an das BFM weiter.
-3 Die ausländische Person hat das Reisedokument, dessen Verlust sie gemeldet hat,
-
-unaufgefordert zurückzugeben, sobald sie wieder in dessen Besitz gelangt ist.
-4 Das Reisedokument wird mit der Verlustmeldung ungültig.
-5 Der Verlust des Reisedokuments wird in das RIPOL eingegeben:
-
 5
 
 143.5
 
 Bürgerrecht. Niederlassung. Aufenthalt
+
+3 Die ausländische Person hat das Reisedokument, dessen Verlust sie gemeldet hat,
+
+unaufgefordert zurückzugeben, sobald sie wieder in dessen Besitz gelangt ist.
+4 Das Reisedokument wird mit der Verlustmeldung ungültig.
+5 Der Verlust des Reisedokuments wird in das RIPOL eingegeben:
 
 a.
 
@@ -427,6 +432,13 @@ aus einem Gutachten oder aus einem Gerichtsurteil hervorgeht, dass die ausländi
 
 Ablauf dieser Frist gelten die entzogenen, aber nicht zurückgegebenen Reisedokumente als verloren. Das BFM meldet sie fedpol zur Ausschreibung in das
 RIPOL.
+
+6
+
+143.5
+
+Ausstellung von Reisedokumenten für ausländische Personen
+
 Art. 17
 
 Gebühren
@@ -436,12 +448,6 @@ Gebühren
 pflichtig. Ausgenommen von der Gebührenpflicht ist die Ausstellung eines Reisedokuments für die Vorbereitung der Ausreise oder für die definitive Ausreise in
 einen Drittstaat.
 2 Die Gebühren betragen:
-
-6
-
-143.5
-
-Ausstellung von Reisedokumenten für ausländische Personen
 
 a.
 
@@ -468,46 +474,32 @@ BFM eine Pauschalgebühr von 100 Franken pro Dokument.
 4 Umfangreiche
 
 Abklärungen im Ausland werden vom BFM nach Aufwand in
-Rechnung gestellt. Es gelten die Ansätze der Verordnung vom 28. Januar 20049 über
-die Gebühren der diplomatischen und konsularischen Vertretungen der Schweiz.
+Rechnung gestellt. Es gelten die Ansätze der Verordnung vom 28. Januar 200411
+über die Gebühren der diplomatischen und konsularischen Vertretungen der
+Schweiz.
 
 5 Die kantonalen Ausländerbehörden können für ihre Aufwendungen eine Gebühr
 
 von höchstens 20 Franken verlangen.
-6 ...10
+6 ...12
 
-Art. 1811
+Art. 1813
 Art. 19
 
 Inkasso
 
 Gebühren und Auslagen werden zusammen bei Gutheissung des Antrags erhoben.
-Art. 19a12
+Art. 19a14
 
 Anwendbarkeit der Allgemeinen Gebührenverordnung
 
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 200413.
-Art. 20
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 200415.
 
-Herstellung der Reisedokumente
-
-Das BFM kann die Herstellung von Reisedokumenten ganz oder teilweise dem
-Bundesamt für Bauten und Logistik (BBL) übertragen.
-Art. 21
-
-Informationssystem für Reisedokumente
-
-1 Das
-
-BFM führt ein Informationssystem zur Ausstellung von schweizerischen
-Reisedokumenten und von Rückreisevisa an ausländische Personen (ISR) gemäss
-den Artikeln 2–6.
-
-9
-10
 11
 12
 13
+14
+15
 
 [AS 2004 815. AS 2006 5321 Art. 13]. Siehe heute die V vom 29. Nov. 2006
 (SR 191.11).
@@ -522,67 +514,25 @@ SR 172.041.1
 7
 
 143.5
+Art. 20
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
-2 Das ISR enthält folgende Daten:
+Herstellung der Reisedokumente
 
-a.
+Das BFM kann die Herstellung von Reisedokumenten ganz oder teilweise dem
+Bundesamt für Bauten und Logistik (BBL) übertragen.
+Art. 2116
 
-Personalien der gesuchstellenden Person wie Name, Vorname, Geschlecht,
-Geburtsdatum, Geburtsort, Nationalität, Adresse, Grösse, Fotografie, Name
-und Vorname der Eltern, Ledigname der Eltern, Unterschrift, Dossiernummer sowie Personennummer;
+Informationssystem für Reisepapiere
 
-b.
+1 Die Berechtigungen zur Abfrage und zur Bearbeitung von Daten des Informations-
 
-Angaben zum Gesuch wie Gesuchseingang, Gesuchsentscheid;
+systems zur Ausstellung von schweizerischen Reisedokumenten und von Rückreisevisa an Ausländerinnen und Ausländer (ISR) nach Artikel 111 AuG sind im Anhang
+geregelt.
+2 Nicht mehr ständig benötigte Daten des ISR werden dem Schweizerischen Bun-
 
-c.
-
-Angaben zum Reisedokument wie Ausstellungsdatum und Gültigkeitsdauer;
-
-d.
-
-die Unterschriften und Namen der gesetzlichen Vertretung bei Reisedokumenten für minderjährige oder für entmündigte Personen;
-
-e.
-
-den Allianz-, Ordens- oder Künstlernamen sowie Angaben über besondere
-Kennzeichen wie Behinderungen, Prothesen oder Implantate, falls die
-antragstellende Person verlangt, dass das Reisedokument diese Angaben
-enthalten soll;
-
-f.
-
-Angaben zu den im Sinne von Artikel 14 verlorenen Reisedokumenten.
-
-3 Zur Prüfung, ob die gesuchstellende Person gemäss Artikel 13 Absatz 1 Buchsta-
-
-be e ausgeschrieben ist, erfolgt eine automatische Abfrage im RIPOL.
-4 Die vom BFM nach Absatz 2 erfassten Daten werden von Mitarbeiterinnen und
-
-Mitarbeitern des BFM, die mit der Ausstellung von schweizerischen Reisedokumenten und Rückreisevisa befasst sind, bearbeitet. Die Berechtigung zur Abfrage und
-Bearbeitung ist im Anhang geregelt.
-5 Das BFM kann die von ihm nach Absatz 2 erfassten Daten gemäss Anhang durch
-
-ein Abrufverfahren folgenden Behörden oder Stellen zugänglich machen, soweit
-diese die Daten zur Erfüllung ihrer gesetzlichen Aufgaben benötigen:
-a.
-
-zur Herstellung von Reisedokumenten: dem BBL;
-
-b.
-
-ausschliesslich für die Durchführung der Personenkontrolle: den Grenzposten der Polizeibehörden der Kantone und dem Grenzwachtkorps;
-
-c.
-
-ausschliesslich zur Identitätsabklärung und zur Aufnahme von Meldungen
-verlorener Reisedokumente: den von den Kantonen bezeichneten Polizeistellen.
-
-6 Nicht mehr ständig benötigte Daten werden dem Schweizerischen Bundesarchiv
-
-zur Archivierung angeboten. Die vom Bundesarchiv als nicht archivwürdig bewerteten Daten werden durch das BFM gelöscht.
+desarchiv zur Archivierung angeboten. Die vom Bundesarchiv als nicht archivwürdig bewerteten Daten werden vom BFM gelöscht.
 Art. 22
 
 Datenschutz
@@ -595,16 +545,9 @@ Daten über sie im Informationssystem ISR bearbeitet werden.
 2 Die Auskunft erfolgt schriftlich und ist kostenlos. Sie enthält sämtliche im Infor-
 
 mationssystem ISR gespeicherten Daten über die Auskunft verlangende Person.
-
-8
-
-Ausstellung von Reisedokumenten für ausländische Personen
-
-143.5
-
 3 Für die Verweigerung, die Einschränkung oder das Aufschieben der Auskunft gilt
 
-Artikel 9 des Bundesgesetzes vom 19. Juni 199214 über den Datenschutz (DSG).
+Artikel 9 des Bundesgesetzes vom 19. Juni 199217 über den Datenschutz (DSG).
 4 Jede Person kann verlangen, dass unrichtige Daten über sie berichtigt werden.
 5 Weitere Ansprüche der Betroffenen richten sich nach Artikel 25 DSG.
 
@@ -627,11 +570,25 @@ gegen Rückgabe des Notdokuments ein Reisedokument aus.
 5 Die Bestimmungen über Verweigerung, Verlust, Ersatz sowie Entzug von Reise-
 
 dokumenten gelten sinngemäss auch für das Notdokument.
+
+16
+17
+
+8
+
+Fassung gemäss Ziff I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5619).
+SR 235.1
+
+Ausstellung von Reisedokumenten für ausländische Personen
+
 Art. 24
+
+143.5
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 11. August 199915 über die Abgabe von Reisepapieren an
+Die Verordnung vom 11. August 199918 über die Abgabe von Reisepapieren an
 ausländische Personen wird aufgehoben.
 Art. 25
 
@@ -645,10 +602,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Dezember 2004 in Kraft.
 
-14
-15
+18
 
-SR 235.1
 [AS 1999 2368]
 
 9
@@ -657,8 +612,8 @@ SR 235.1
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
-Anhang
-(Art. 21 Abs. 4 und 5)
+Anhang19
+(Art. 21 Abs. 1)
 
 Berechtigung zur Abfrage und Bearbeitung
 von im ISR gespeicherten Daten
@@ -699,7 +654,7 @@ A
 
 A
 
-Name (Art. 21 Abs. 2 Bst. a RDV)
+Name (Art. 111 Abs. 2 Bst. a AuG)
 
 B
 
@@ -713,7 +668,7 @@ A
 
 A
 
-Vorname(n) (Art. 21 Abs. 2 Bst. a RDV)
+Vorname(n) (Art. 111 Abs. 2 Bst. a AuG)
 
 B
 
@@ -727,7 +682,7 @@ A
 
 A
 
-Geschlecht (Art. 21 Abs. 2 Bst. a RDV)
+Geschlecht (Art. 111 Abs. 2 Bst. a AuG)
 
 B
 
@@ -741,7 +696,7 @@ A
 
 A
 
-Geburtsdatum (Art. 21 Abs. 2 Bst. a RDV)
+Geburtsdatum (Art. 111 Abs. 2 Bst. a AuG)
 
 B
 
@@ -755,7 +710,7 @@ A
 
 A
 
-Geburtsort (Art. 21 Abs. 2 Bst. a RDV)
+Geburtsort (Art. 111 Abs. 2 Bst. a AuG)
 
 B
 
@@ -769,7 +724,7 @@ A
 
 A
 
-Grösse (Art. 21 Abs. 2 Bst. a RDV)
+Grösse (Art. 111 Abs. 2 Bst. a AuG)
 
 B
 
@@ -783,7 +738,7 @@ A
 
 A
 
-Fotografie (Art. 21 Abs. 2 Bst. a RDV)
+Fotografie (Art. 111 Abs. 2 Bst. a AuG)
 
 B
 
@@ -797,7 +752,7 @@ A
 
 A
 
-Personennummer (Art. 21 Abs. 2 Bst. a RDV)
+Personennummer (Art. 111 Abs. 2 Bst. a AuG)
 
 B
 
@@ -811,7 +766,7 @@ A
 
 A
 
-Ausstellungsdatum (Art. 21 Abs. 2 Bst. c RDV)
+Ausstellungsdatum (Art. 111 Abs. 2 Bst. c AuG)
 
 B
 
@@ -825,7 +780,7 @@ A
 
 A
 
-Gültigkeitsdauer (Art. 21 Abs. 2 Bst. c RDV)
+Gültigkeitsdauer (Art. 111 Abs. 2 Bst. c AuG)
 
 B
 
@@ -839,35 +794,7 @@ A
 
 A
 
-Ländercode (Art. 21 Abs. 2 Bst. c RDV)
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-Reisedokumentnummer (Art. 21 Abs. 2 Bst. c)
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-Ausstellende Behörde (Art. 21 Abs. 2 Bst. c RDV)
+Ländercode (Art. 111 Abs. 2 Bst. c AuG)
 
 B
 
@@ -884,7 +811,12 @@ A
 Datensatz Reisedokumente + Datenbank
 I. Reisedokumentdaten
 
+19
+
 10
+
+Fassung gemäss Ziff II der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5619).
 
 143.5
 
@@ -908,8 +840,36 @@ BFM Admin
 
 Datenfeldname
 
+Reisedokumentnummer (Art. 111 Abs. 2 Bst. c AuG)
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+Ausstellende Behörde (Art. 111 Abs. 2 Bst. c AuG)
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
 Gesetzliche Vertretung von minderjährigen oder
-entmündigten Personen (Art. 21 Abs. 2 Bst. d RDV)
+entmündigten Personen (Art. 111 Abs. 2 Bst. d AuG)
 
 B
 
@@ -924,7 +884,7 @@ A
 A
 
 Von der antragstellenden Person verlangte Eintragungen
-(Art. 21 Abs. 2 Bst. e RDV)
+(Art. 111 Abs. 2 Bst. e AuG)
 
 B
 
@@ -939,7 +899,7 @@ A
 A
 
 Angaben zum Verlust eines Reisedokumentes
-(Art. 14 Abs. 1 und Art. 21 Abs. 2 Bst. f RDV)
+(Art. 14 Abs. 1 RDV und Art. 111 Abs. 2 Bst. f AuG)
 
 B
 
@@ -955,7 +915,7 @@ A
 
 Angaben zu einer Ausschreibung oder der Revozierung
 einer Ausschreibung eines Reisedokumentes im RIPOL
-(Art. 14 Abs. 5 RDV und Art. 21 Abs. 2 Bst. f)
+(Art. 14 Abs. 5 RDV und Art. 111 Abs. 2 Bst. f AuG)
 
 B
 
@@ -983,7 +943,7 @@ A
 
 A
 
-Nationalität (Art. 21 Abs. 2 Bst. a RDV)
+Staatsangehörigkeit (Art. 111 Abs. 2 Bst. a AuG)
 
 B
 
@@ -997,7 +957,7 @@ A
 
 A
 
-Adresse (Art. 21 Abs. 2 Bst. a RDV)
+Adresse (Art. 111 Abs. 2 Bst. a AuG)
 
 B
 
@@ -1011,7 +971,7 @@ A
 
 A
 
-Name und Vorname der Eltern (Art. 21 Abs. 2 Bst. a RDV)
+Name und Vorname der Eltern (Art. 111 Abs. 2 Bst. a AuG)
 
 B
 
@@ -1025,7 +985,7 @@ A
 
 A
 
-Ledigname der Eltern (Art. 21 Abs. 2 Bst. a RDV)
+Ledigname der Eltern (Art. 111 Abs. 2 Bst. a AuG)
 
 B
 
@@ -1039,7 +999,7 @@ A
 
 A
 
-Unterschrift (Art. 21 Abs. 2 Bst. a RDV)
+Unterschrift (Art. 111 Abs. 2 Bst. a AuG)
 
 B
 
@@ -1053,7 +1013,7 @@ A
 
 A
 
-Dossiernummer (Art. 21 Abs. 2 Bst. a RDV)
+Dossiernummer (Art. 111 Abs. 2 Bst. a AuG)
 
 B
 
@@ -1067,7 +1027,7 @@ A
 
 A
 
-Gesuchseingang (Art. 21 Abs. 2 Bst. b)
+Gesuchseingang (Art. 111 Abs. 2 Bst. b AuG)
 
 B
 
@@ -1081,7 +1041,7 @@ A
 
 A
 
-Gesuchsentscheid (Art. 21 Abs. 2 Bst. b)
+Gesuchsentscheid (Art. 111 Abs. 2 Bst. b AuG)
 
 B
 
@@ -1096,7 +1056,7 @@ A
 A
 
 Weitere Angaben zum Gesuchsstand
-(Art. 21 Abs. 2 Bst. b)
+(Art. 111 Abs. 2 Bst. b AuG)
 
 B
 
@@ -1111,7 +1071,7 @@ A
 A
 
 Weitere Angaben zum Status eines Reisedokumentes
-(Art. 21 Abs. 2 Bst. c)
+(Art. 111 Abs. 2 Bst. c AuG)
 
 B
 
@@ -1127,7 +1087,7 @@ A
 
 Die Unterschriften der gesetzlichen Vertretung bei
 Reisedokumenten für minderjährige oder für entmündigte
-Personen (Art. 21 Abs. 2 Bst. d)
+Personen (Art. 111 Abs. 2 Bst. d AuG)
 
 B
 
@@ -1152,7 +1112,6 @@ Bürgerrecht. Niederlassung. Aufenthalt
 Abkürzungen:
 BFM Admin
 BFM User
-
 BFM Leser
 BBL
 GWK
@@ -1161,18 +1120,15 @@ Kant. Polizeistellen
 12
 
 Bundesamt für Migration, Sektionsleitung der Sektion Deutsche
-Schweiz 2 der Abteilung Aufenthalt und Rückkehr
-(zuständige Stelle des Bundesamtes für Flüchtlinge, Art. 1 RDV)
+Schweiz 2 der Abteilung Aufenthalt und Rückkehr (Art. 1 RDV)
 Bundesamt für Migration, Mitarbeitende der Sektion Deutsche
-Schweiz 2 der Abteilung Aufenthalt und Rückkehr
-(zuständige Stelle des Bundesamtes für Flüchtlinge, Art. 1 und
-Art. 21 Abs. 4 RDV)
+Schweiz 2 der Abteilung Aufenthalt und Rückkehr (Art. 1 RDV
+und Art. 111 Abs. 4 AuG)
 Bundesamt für Migration, Mitarbeitende der Abteilung
-Aufenthalt und Rückkehr
-(zuständige Stelle des Bundesamtes für Flüchtlinge, Art. 1 RDV)
-Bundesamt für Bauten und Logistik, Hersteller der Reisedokumente (Art. 21 Abs. 5 Bst. a RDV)
+Aufenthalt und Rückkehr (Art. 1 RDV)
+Bundesamt für Bauten und Logistik, Hersteller der Reisedokumente (Art. 111 Abs. 5 Bst. a AuG)
 Grenzwachtkorps sowie Grenzposten der Polizeibehörden der
-Kantone (Art. 21 Abs. 5 Bst. b RDV)
+Kantone (Art. 111 Abs. 5 Bst. b AuG)
 von den Kantonen bezeichnete Polizeistellen zur Aufnahme
-von Verlustmeldungen (Art. 14 Abs. 5 Bst. a und Art. 21 Abs. 5
-Bst. c RDV)
+von Verlustmeldungen (Art. 14 Abs. 5 Bst. a RDV und Art. 111
+Abs. 5 Bst. c AuG)
