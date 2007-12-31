@@ -4,15 +4,15 @@ sr: "818.141.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/145"
 title: "Ordinanza del DFI del 13 gennaio 1999 concernente le dichiarazioni di medici e laboratori"
 lang: "it"
-version: "2006-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/145/20060201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-145-20060201-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/145/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-145-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 818.141.11
 Ordinanza
 del DFI concernente le dichiarazioni di medici e laboratori 1
-del 13 gennaio 1999 (Stato 31 gennaio 2006)
+del 13 gennaio 1999 (Stato 1° gennaio 2008)
 
 Il Dipartimento federale dell’interno,
 visto l’articolo 3 capoverso 3 dell’ordinanza del 13 gennaio 19992 sulla dichiarazione,
@@ -83,7 +83,7 @@ Allegato 14
 (art. 1)
 
 Dichiarazioni che permettono l’identificazione delle persone
-(Stato febbraio 2006)
+(Stato gennaio 2008)
 Elenco delle dichiarazioni che i medici e i laboratori devono sempre effettuare in
 modo da permettere l’identificazione delle persone (con cognome e nome della
 persona interessata).
@@ -97,7 +97,8 @@ Dichiarazione del laboratorio
 
 – Botulismo
 
-– Clostridium botulinum
+– Clostridium botulinum, Clostridium
+botulinum-Toxin
 
 – Difterite
 
@@ -107,15 +108,19 @@ Dichiarazione del laboratorio
 
 – Haemophilus influenzae
 
-– Febbri emorragiche virali/febbre gialla/ – Virus delle febbri emorragiche
-vaiolo
+– Febbri emorragiche virali/
+febbre gialla/vaiolo
+
+– Virus delle febbri emorragiche
+
 – Gonorrea
 
 – Neisseria gonorrhoeae
 
-– Influenza A HxNy (nuovo sottotipo)
+– Influenza A (nuovo subtipo,
+«influenza aviario»)
 
-– Virus Influenza A (nuovo sottotipo,
+– Virus Influenza A – (nuovo subtipo,
 HxNy)
 
 – Malattia di Creuzfeldt-Jakob
@@ -160,30 +165,31 @@ tuberculosis
 
 – Francisella tularensis
 
-– Vaiolo (Variola/Vaccinia)
-
-– Virus del vaiolo (Variola/Vaccinia)
-
 4
 
-Nuovo testo giusta il n. II dell’O del DFI del 16 gen. 2006 (RU 2006 105).
+Nuovo testo giusta il n. I dell’O del DFI del 20 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6025).
 
 3
 
 818.141.11
 
-Prima dichiarazione del medico
-
 Lotta contro le malattie
+
+Prima dichiarazione del medico
 
 Dichiarazione del laboratorio
 
+– Vaiolo (Variola/Vaccinia)
+
+– Virus del vaiolo (Variola/Vaccinia)
+– West-Nile-Virus
 – Legionella
 – Salmonella
 – Virus dell’epatite A
 – Virus dell’epatite B
 – Virus dell’epatite C
-– West-Nile-Virus
+– Virus della rosolia
 
 4
 
@@ -194,94 +200,97 @@ Allegato 25
 (art. 2)
 
 Prime dichiarazioni dei medici
-(Stato febbraio 2006)
+(Stato gennaio 2008)
 Elenco delle osservazioni che i medici che lavorano negli ospedali devono dichiarare
 di propria iniziativa ai medici cantonali competenti.
 Oggetto
 
-Criteri di dichiarazione e indicazioni complementari necessarie
+Criteri di dichiarazione e altre indicazioni necessarie
 
 Dichiarare entro due ore; via telefono
-Antrace
+Antrace (Carbonchio)
 
-sospetto clinico dopo consultazione*, che determina
-un esame di laboratorio specifico all’agente patogeno.
+Sospetto clinico dopo consultazione*, conducendo
+ad un esame di laboratorio specifico al germe.
 
 Botulismo
 
-sospetto clinico che determina un esame di laboratorio
-presso pazienti ospedalizzati.
+Sospetto clinico che determina un esame di laboratorio
+(non si tratta di botulismo da ferita o botulismo
+infantile).
 
 Febbri emorragiche
-virali: Ebola, Marburg,
-Crimea-Congo, Lassae altri Arenavirus
+virali-Ebola, Marburg,
+Crimea-Congo, Lassaed altri virus d’Arena
 
-sospetto clinico dopo consultazione*, che determina
-un esame di laboratorio specifico all’agente patogeno.
+Sospetto clinico dopo consultazione*, conducendo
+ad un esame di laboratorio specifico al germe.
 
 Peste
 
-sospetto clinico dopo consultazione*, che determina
-un esame di laboratorio specifico all’agente patogeno.
+Sospetto clinico dopo consultazione*, conducendo
+ad un esame di laboratorio specifico al germe.
 
 SARS (sindrome
-sospetto clinico dopo consultazione*, che determina
-respiratoria acuta severa) un esame di laboratorio specifico all’agente patogeno;
-legame epidemiologico.
+Sospetto clinico dopo consultazione*, conducendo
+respiratoria acuta severa) ad un esame di laboratorio specifico al germe; legame
+epidemiologico.
 Vaiolo
 
-sospetto clinico dopo consultazione*, che determina
-un esame di laboratorio specifico all’agente patogeno.
+Sospetto clinico dopo consultazione*, conducendo
+ad un esame di laboratorio specifico al germe.
 
-Influenza A HxNy
-(nuovo sottotipo)
+Influenza A
+(nuovo subtipo,
+«influenza aviario»)
 
-sospetto clinico dopo consultazione*, che determina
-un esame di laboratorio specifico all’agente patogeno;
-legame epidemiologico.
+Sospetto clinico dopo consultazione*, conducendo
+ad un esame di laboratorio; specifico al germe legame
+epidemiologico.
 
 *
 
-di un collega con un titolo di specialista FMH in infeziologia (o medicina tropicale e
-medicina di viaggio)
+di un/a collega con un titolo di specialista FMH per le malattie infettive (o medicina
+tropicale e medicina di viaggio)
+
+Elenco delle osservazioni che i medici devono dichiarare di propria iniziativa ai
+medici cantonali competenti.
 
 5
 
-Nuovo testo giusta il n. II dell’O del DFI del 16 gen. 2006 (RU 2006 105).
+Nuovo testo giusta il n. I dell’O del DFI del 20 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6025).
 
 5
 
 818.141.11
 
-Lotta contro le malattie
-
-Elenco delle osservazioni che i medici devono dichiarare di propria iniziativa ai
-medici cantonali competenti.
 Oggetto
 
-Criteri di dichiarazione e indicazioni complementari necessarie
+Lotta contro le malattie
+
+Criteri di dichiarazione e altre indicazioni necessarie
 
 Dichiarare entro un giorno
 Aumento dei casi
 
-≥ 2 casi inattesi (per la stagione, le persone, ecc.) o
-minacciosi provenienti dallo stesso luogo anche quando
+≥ 2 casi inattesi (per la stagione, le persone, ecc.) o minacciosi provenienti dallo stesso luogo anche quando
 provocati da agenti patogeni non soggetti all’obbligo di
 dichiarazione.
 
 Difterite
 
-somministrazione di antitossina.
+Somministrazione di antitossina.
 
-Epiglottite
+Epiglottide
 
 triade: 1. febbre, 2. mal di gola, 3. stridore inspiratorio
 (non dichiarare lo pseudocrup).
 
 Febbre gialla ed altre
 febbri emorragiche
-(differenti da quelle
-elencate sopra)
+(differenti da quelli
+elencati sopra)
 
 triade: 1. soggiorno in regioni endemiche ≤ 3 settimane
 prima o sospetto di attentato bioterroristico, 2. febbre senza
@@ -313,11 +322,6 @@ Tularemia
 sospetto clinico.
 
 Dichiarare entro una settimana
-AIDS
-
-test HIV positivo e prima malattia che definisce l’AIDS
-secondo i criteri europei nonché ogni decesso per AIDS.
-
 Malattia di
 Creutzfeldt-Jakob
 
@@ -325,15 +329,10 @@ dopo indagine neurologica residenziale, secondo i criteri
 europei per CJD sporadica: 1. demenza progressiva,
 2. reperto EEG o 14-3-3 proteine, 3. ≥ 2 di 4 segni clinici.
 
-Paludismo
+Malaria (Paludismo)
 
 febbre e test positivo del paludismo (microscopico o test
 rapido).
-
-Rosolia
-
-infezione confermata in laboratorio su donna incinta o
-neonato.
 
 Tetano
 
@@ -342,7 +341,7 @@ diagnosi clinica.
 Tubercolosi
 
 inizio di terapia con ≥ 3 antitubercolotici diversi o la messa
-in evidenza in coltura di microbatteri del complesso
+in evidenza in coltura di micobatteri del complesso
 m. tubercolosis (escluse la chemioprofilassi e la reazione
 positiva alla tubercolina).
 
@@ -356,96 +355,87 @@ Allegato 36
 (art. 3)
 
 Dichiarazioni dei laboratori
-(Stato febbraio 2006)
+(Stato gennaio 2008)
 Elenco delle osservazioni che i laboratori devono dichiarare di propria iniziativa ai
 medici cantonali competenti e all’UFSP.
 Metodoa
 
-Commento e indicazioni complementari necessarie
+Commento e altri dati necessari
 
 Dichiarare entro due ore; via telefono
 B. anthracis
 
-C G A
+C G A S
 
-S data del prelievo, materiale, PCR.
+Data del prelievo, materiale, PCR.
 
 C. botulinum
 
 C
 
-A
+A S
 
-data del prelievo, materiale, tipo, messa in
-evidenza della tossina.
+Data del prelievo, materiale, metodo
+sierologico, messa in evidenza della tossina; non si tratta di botulismo da ferita o
+botulismo infantile.
 
 Febbri emorragiche
-virali: Ebola,
-Marburg, CrimeaCongo, Lassa- e altri
-Arenavirus
+virali-Ebola, Marburg,
+Crimea-Congo, Lassaed altri virus d’Arena
+
+C G A S
+
+IgM o sieroconversione, agente, data del
+prelievo.
+
+Virus Influenza A
+(nuovo subtipo con
+potenziale pandemico)
 
 C G A
 
-S IgM o sieroconversione, agente patogeno,
-data del prelievo.
+Data del prelievo, materiale, tipo; le prove
+sono da inviare ad uno dei centri di referenza indicati dall’UFSP.
 
 SARS-Coronavirus
 
 C G
 
-S data del prelievo, materiale; devono essere
-dichiarati sia i risultati positivi che
-negativi; le prove sono da inviare a uno dei
-centri di referenza indicati dall’UFSP.
+S
 
-Vaiolo (variola/
-vaccinia)
+Virus del vaiolo
 
 C G
 
-E S data del prelievo, materiale, aumento del
+E S Data del prelievo, materiale, aumento del
 titolo; le prove sono da inviare al centro di
 referenza indicato dall’UFSP.
 
-Virus Influenza A
-(nuovo sottotipo con
-potenziale pandemico,
-HxNy)
-
-C G A
-
 Y. pestis
 
-C G A
+C G A S
 
-data del prelievo, materiale, tipo; le prove
-sono da inviare a uno dei centri di
-referenza indicati dall’UFSP.
-S metodo sierologico, IgM, aumento del
-titolo IgG ≥ 4× o sieroconversione, data
-del prelievo, materiale.
+Data del prelievo, materiale; devono essere
+dichiarati sia i risultati positivi che negativi; le prove sono da inviare ad uno dei
+centri di referenza indicati dall’UFSP.
+
+Data del prelievo, materiale, metodo sierologico, IgM, aumento del titolo IgG ≥ 4× o
+sieroconversione.
 
 Dichiarare entro un giorno
 Aumento dei casib
-
-dettagli: cosa, chi, quanto, da quando.
-
 C. diphtheriae
-
-C
-
-F. tularensis
-
-C G
 
 6
 
-data del prelievo, materiale, metodo, tipo,
-messa in evidenza della tossina.
-S data del prelievo, materiale, metodo
-sierologico, risultato.
+Dettagli: cosa, chi, quanto, da quando.
+C
 
-Nuovo testo giusta il n. II dell’O del DFI del 16 gen. 2006 (RU 2006 105).
+Data del prelievo, materiale, metodo, tipo,
+messa in evidenza della tossina.
+
+Nuovo testo giusta il n. I dell’O del DFI del 20 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6025).
 
 7
 
@@ -455,33 +445,42 @@ Lotta contro le malattie
 
 Metodoa
 
-Commento e indicazioni complementari necessarie
+Commento e altri dati necessari
 
 Febbri emorragiche
 virali (differenti da
-quelle elencate sopra)
+quelli elencati sopra)
 
 C G
 
 S
 
-IgM o sieroconversione, agente patogeno,
-data del prelievo.
+IgM o sieroconversione, agente, data del
+prelievo.
+
+F. tularensis
+
+C G
+
+S
+
+Data del prelievo, materiale, metodo
+sierologico, risultato.
 
 H. influenzae
 
 C
 
-solo da luogo normalmente sterile; data del
-prelievo, materiale, tipo.
+Solo da luogo normalmente sterile; data
+del prelievo, materiale, tipo.
 
 N. meningitidis
 
 C G
 
-solo da luogo normalmente sterile, inviare
-gli isolati al Centro nazionale; data del
-prelievo, materiale, gruppo sierologico.
+M Solo da luogo normalmente sterile,
+Diplococchi Gram negativi nel liquore,
+data del prelievo, materiale, sierogruppo.
 
 V. cholerae
 
@@ -489,49 +488,64 @@ C
 
 Virus del morbillo
 
-C G A
+C G A S
 
-S IgM, aumento del titolo ≥ 4×, sieroconversione, data del prelievo, metodo
-sierologico.
+Data del prelievo, metodo sierologico,
+IgM, aumento del titolo ≥ 4×, sieroconversione.
 
 Virus della
 poliomielite
 
 C G
 
-S aumento del titolo ≥ 4×, sieroconversione,
+S
+
+Aumento del titolo ≥ 4×, sieroconversione,
 data del prelievo.
+
+S
+
+Metodo sierologico (IgM, aumento
+significante del titolo anticorpale,
+sieroconversione, avidità-IgG, persistenza
+di IgG nel nuovo nato), data del prelievo,
+materiale.
 
 Virus della rabbia
 
 C
+
+Virus della rosolia
+
+C G
 
 Dichiarare entro una settimana
 Brucella
 
 C
 
-data del prelievo, specie, materiale, risultato.
+Data del prelievo, specie, materiale, risultato.
 
 Campylobacter
 
 C
 
-data del prelievo, specie.
+Data del prelievo, specie.
 
 Complesso m.
 tuberculosis
 
 C
 
-messa in evidenza dei bacilli acidoresistenti nello sputum, esame della resistenza;
-data del prelievo, materiale, specie
+Data del prelievo, materiale, specie, messa
+in evidenza dei bacilli acidoresistenti nello
+sputum, esame della resistenza.
 
 C. trachomatis
 
 C G A
 
-solo del tratto genitale; data del prelievo,
+Solo del tratto genitale. Data del prelievo,
 materiale, metodo.
 
 EHEC verotossina
@@ -539,15 +553,18 @@ pos.
 
 C G
 
-data del prelievo, metodo, sierotipo, tipo di
-tossina.
+Data del prelievo, metodo, sierotipo, tipo
+di tossina.
 
 Encefalite virale da
 zecche
 
 8
 
-S IgM, aumento del titolo ≥ 4×, sieroconversione; data del prelievo, metodo, risultato.
+S
+
+Data del prelievo, metodo, risultato, IgM,
+aumento del titolo ≥ 4×, sieroconversione.
 
 818.141.11
 
@@ -555,101 +572,91 @@ Dichiarazioni di medici e laboratori
 
 Metodoa
 
-Commento e indicazioni complementari necessarie
+Commento e altri dati necessari
 
 HIV
 
-C G A
+C G A S
 
-S laboratorio di conferma: Secondo il
-concetto di test (Boll. UFSP 1998, n. 18:
-7–11; 1999, n. 48: 893–895 e 2004, n. 10:
-171–173), tipo.
-Laboratorio di screening: Dichiarare
-all’UFSP fino al 31 gennaio dell’anno
-successivo: tutti i test che sono stati effettuati durante l’anno, tra i quali il numero
-dei test reattivi, tra cui il numero dei test
-confermati positivi. Statistica sui test
-diagnostici (senza donazione di sangue) ed
-elencare separatamente i test fatti nel
-quadro della donazione di sangue.
+Secondo il concetto di test (Boll. UFSP
+2006, n. 51: 1022-1034), gruppo, tipo.
+Informazioni supplementari vanno
+richieste al medico curante mediante la
+dichiarazione complementare HIV/Aids
+(allegato 4).
+Dichiarare all’UFSP fino al 31 gennaio
+dell’anno succcessivo: tutti i test che sono
+stati eseguiti durante l’anno, tra i quali il
+numero dei test reattivi, tra cui il numero
+dei test confermati positivi. Statistica sui
+testdiagnostici (senza donazione di sangue)
+ed elencazione separata dei test eseguiti
+nel quadro della donazione di sangue.
 
 Legionella
 
-C G A
+C G A S
 
-S data del prelievo, materiale, metodo sierologico, titolo degli anticorpi, specie, PCR.
-Dichiarare all’UFSP fino al 31 gennaio
-dell’anno successivo: tutti i test che sono
-stati effettuati durante l’anno (secondo il
-metodo e il materiale prelevato), e il
-numero dei test positivi tra essi.
+Data del prelievo, materiale, metodo
+sierologico, titolo degli anticorpi, specie,
+PCR. Dichiarare all’UFSP fino al
+31 gennaio dell’anno succcessivo: tutti i
+testi che sono stati effettuati durante l’anno
+(secondo il metodo ed il materiale prelevato), ed il numero dei tests positivi tra essi.
 
 L. monocytogenes
 
 C
 
-data del prelievo, materiale.
+Data del prelievo, materiale.
 
 N. gonorrhoeae
 
 C G
 
-data del prelievo.
+Data del prelievo.
 
 Plasmodium
 
-data del prelievo, specie, metodo
+Data del prelievo, specie, metodo
 (microscopico, test rapido).
 
 Prioni
 
-data del prelievo, materiale, istologia,
+Data del prelievo, materiale, istologia,
 messa in evidenza di PrPSc, 14-3-3 proteine nel liquor in caso di sospetto di CJD.
 
 Salmonella
 
 C
 
-data del prelievo, materiale, specie, tipo.
-
 Shigella
 
 C
 
-data del prelievo, specie.
+Data del prelievo, specie.
 
 S. pneumoniae
 
 C G
 
-solo da luogo normalmente sterile; data del
-prelievo, materiale, tipo.
+Solo da luogo normalmente sterile; data
+del prelievo, materiale, tipo.
 
 T. pallidum
 
-G
+Data del prelievo, materiale, specie, tipo.
 
-S data del prelievo, materiale, metodo sierologico, titolo degli anticorpi.
+G MS
 
-Virus dell’epatite B
-
-G A
-
-S HBsAg e/o anti-HBc-IgM; data del
-prelievo.
-
-Virus dell’epatite C
-
-G
-
-S anti-HCV con test di conferma positivo e/o
-PCR e/o antigene core; data del prelievo,
-metodo.
-
-Virus dell’epatite A
-
-S anti-HAV-IgM; data del prelievo.
+Data del prelievo, materiale, titolo degli
+anticorpi, metodo sierologico
+(VDRL/RPR, TPHA/TPPA, FTA-Abs);
+non è necessaria una dichiarazione per
+eseguire unicamente un test positivo non
+specifico VDRL/RPR, anche se combinato
+con un test negativo specifico
+[TPHA/TPPA, FTA-Abs].
 
 9
 
@@ -659,11 +666,42 @@ Lotta contro le malattie
 
 Metodoa
 
+Virus della
+chikungunya
+
+C G
+
+Commento e altri dati necessari
+
+S
+
+Data del prelievo, IgM.
+
+Virus
+dell’epatite A
+
+S
+
+Anti-HAV-IgM; data del prelievo.
+
+Virus
+dell’epatite B
+
+A S
+
+HBsAg e/o anti-HBc-IgM; data del
+prelievo.
+
+Virus
+dell’epatite C
+
+G A S
+
 Virus dell’influenza
 (stagionale, tipi e
-sottotipi non pandemici)
+subtipi nonpandemici)
 
-C G A
+C G A S
 
 West-Nile-Virus
 (WNV)
@@ -675,15 +713,18 @@ b
 
 10
 
-Commento e indicazioni complementari necessarie
+S
 
-S data del prelievo, materiale, tipo.
+anti-HCV con test di conferma positivo e/o
+PCR e/o antigene core; data del prelievo,
+metodo.
+Data del prelievo, materiale, tipo.
 
-S PCR; eventualmente: distinzione
+PCR; eventualmente: differenziare
 WNV/Kunjin, indicazione sulla provenienza ( I oppure II ) se WNV.
 
-C=coltura/isolato; G=genoma (DNA/RNA); A=antigene; S=sierologia; E=microscopia
-elettronica.
+C=coltura/isolato; G=genoma (DNA/RNA); A=antigene; E=microscopia elettronica,
+M =microscopia; S=sierologia.
 > 2 inattesi (per stagione, persone, ecc.) o casi minacciosi provenienti dallo stesso luogo
 anche quando provocati da agenti patogeni non soggetti all’obbligo di dichiarazione.
 
@@ -695,27 +736,28 @@ Allegato 47
 (art. 4)
 
 Dichiarazioni complementari dei medici
-(Stato febbraio 2006)
+(Stato gennaio 2008)
 Elenco delle dichiarazioni complementari che i medici cantonali devono richiedere
 ai medici curantia.
 Dopo la prima dichiarazione del medico
 
-Dopo la dichiarazione del laboratorio
+Dopo la dichiarazione di laboratorio
 
 Entro un giorno
 – Antrace
 
 – Bacillus anthracis
 
+– Botulismo
+
+– Clostridium botulinum, Clostridium
+botulinum-Toxin
+
 – Aumento dei casi
 (se necessità di indagini)
 
 – Aumento dei casi (se necessità
 di indagini)
-
-– Botulismo
-
-– Clostridium botulinum
 
 – Difterite
 
@@ -725,19 +767,25 @@ di indagini)
 
 – Haemophilus influenzae
 
-– Febbre emorragica virale/febbre gialla – Virus della febbre emorragica
-– Influenza A HxNy (nuovo sottotipo)
+– Febbre emorragica virale/
+febbre gialla
 
-– Virus Influenza A – (nuovo sottotipo,
+– Virus della febbre emorragica
+
+– Influenza A (nuovo subtipo,
+«influenza aviario»)
+
+– Virus Influenza A – (nuovo subtipo,
 HxNy)
 
-– Malattia invasiva da meningococchi
+– Malattia invasiva da
+meningococchi
 
 – Neisseria meningitidis
 
-– Peste
+– Morbillo
 
-– Yersinia pestis
+– Virus del morbillo
 
 – Poliomielite
 
@@ -759,7 +807,27 @@ severa)
 – Vaiolo (Variola/Vaccinia)
 
 – Virus del vaiolo (Variola/Vaccinia)
+
+– Peste
+
+– Yersinia pestis
 – Vibrio cholerae
+– Virus della rosolia
+
+7
+
+Nuovo testo giusta il n. I dell’O del DFI del 20 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6025).
+
+11
+
+818.141.11
+
+Dopo la prima dichiarazione del medico
+
+Lotta contro le malattie
+
+Dopo la dichiarazione di laboratorio
 
 Entro una settimana
 – AIDS
@@ -770,31 +838,12 @@ Entro una settimana
 
 – Prioni
 
-– Morbillo
-
-– Virus del morbillo
-
 – Paludismo
 
 – Plasmodium
 
-– Rosolia
-7
-
-Nuovo testo giusta il n. II dell’O del DFI del 16 gen. 2006 (RU 2006 105).
-
-11
-
-818.141.11
-
-Dopo la prima dichiarazione del medico
-
-Lotta contro le malattie
-
-Dopo la dichiarazione del laboratorio
-
-– Sindrome neurologica con sospetto di
-tetano
+– Sindrome neurologica con
+sospetto di tetano
 – Tubercolosi
 
 – Complesso mycobacterium
@@ -805,6 +854,7 @@ tuberculosis
 – Salmonella (para)typhi
 – Streptococcus pneumoniae
 – Treponema pallidum
+– Virus della chikungunya
 – Virus dell’encefalite da zecche
 – Virus dell’epatite A
 – Virus dell’epatite B
