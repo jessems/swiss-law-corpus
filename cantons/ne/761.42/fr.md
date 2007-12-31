@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "761.42"
 title: "Arrêté concernant les prestations en ligne du service cantonal des automobiles et de la navigation (SCAN)"
 lang: "fr"
-version: "2005-05-04"
-source: "https://www.lexfind.ch/tolv/58319/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/224820/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11029"
 format: "pdf"
 ---
@@ -18,20 +18,23 @@ Arrêté
 concernant les prestations en ligne du service cantonal
 des automobiles et de la navigation (SCAN)
 
+Etat au
+1er janvier 2008
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi cantonale sur le guichet sécurisé unique, du 28 septembre 2004
 (LGSU)1);
 vu le projet-pilote de prestations en ligne du service cantonal des automobiles
 et de la navigation (SCAN);
-vu l'article 104, alinéa 5, de la loi fédérale sur la circulation routière (LCR)2),
+vu l'article 104, alinéa 5, de la loi fédérale sur la circulation routière (LCR) 2),
 l'article 126 de l'ordonnance fédérale réglant l’admission des personnes et des
-véhicules à la circulation routière (OAC), du 27 octobre 19763), et l'article 3ss
-de l'ordonnance fédérale sur l’assurance des véhicules (OAV), du 20
-novembre 19594);
+véhicules à la circulation routière (OAC), du 27 octobre 19763), et l'article 3ss de
+l'ordonnance fédérale sur l’assurance des véhicules (OAV), du 20 novembre
+19594);
 vu la loi cantonale sur la protection de la personnalité (LCPP), du 14 décembre
 19825), et son règlement d'application, du 20 juin 19886);
-vu pour le surplus les dispositions de la loi fédérale sur la protection des
-données (LPD), du 19 juin 19927);
+vu pour le surplus les dispositions de la loi fédérale sur la protection des données
+(LPD), du 19 juin 19927);
 sur la proposition de la conseillère d'Etat, cheffe du Département de la justice,
 de la santé et de la sécurité,
 arrête:
@@ -39,8 +42,7 @@ arrête:
 Objet
 
 Article premier 1Le présent arrêté règle la mise à disposition en ligne d'une
-partie de la base de données existante du SCAN pour les prestations
-suivantes:
+partie de la base de données existante du SCAN pour les prestations suivantes:
 a) la consultation par les assureurs RC des données relatives aux seuls
 véhicules qu'ils assurent (ci-après: les assureurs RC);
 b) la recherche par toute personne, uniquement par le numéro de plaque, du
@@ -54,20 +56,13 @@ sécurisé conformément à la LGSU.
 Un contrat fixant les conditions sera signé avec chaque compagnie.
 
 FO 2005 No 34
-1)
-RSN 150.40
-2)
-RS 741.01
-3)
-RS 741.51
-4)
-RS 741.31
-5)
-RSN 150.30
-6)
-RSN 150.31
-7)
-RS 235.1
+1) RSN 150.40
+2) RS 741.01
+3) RS 741.51
+4) RS 741.31
+5) RSN 150.30
+6) RSN 150.31
+7) RS 235.1
 
 1
 
@@ -75,8 +70,7 @@ RS 235.1
 Contenu des
 prestations
 
-Art. 3 Les données suivantes peuvent être recherchées et consultées en
-ligne:
+Art. 3 Les données suivantes peuvent être recherchées et consultées en ligne:
 a) Pour la consultation par les assureurs RC de leurs propres véhicules
 automobiles assurés:
 – les caractéristiques techniques ou données figurant dans le permis de
@@ -91,15 +85,15 @@ candidat concernés.
 Droit d'opposition
 
 Art. 4 1Un détenteur de véhicule automobile a le droit de s'opposer à ce que
-ses coordonnées personnelles liées à sa plaque de contrôle soient
-consultables par toute personne s'il rend vraisemblable un intérêt légitime au
-sens de l'alinéa 2. L'opposition dûment motivée doit être adressée par écrit au
-SCAN, lequel rend une décision formelle au sens de l'article 3 de la loi sur la
-procédure et la juridiction administratives (LPJA).
+ses coordonnées personnelles liées à sa plaque de contrôle soient consultables
+par toute personne s'il rend vraisemblable un intérêt légitime au sens de l'alinéa
+2. L'opposition dûment motivée doit être adressée par écrit au SCAN, lequel
+rend une décision formelle au sens de l'article 3 de la loi sur la procédure et la
+juridiction administratives (LPJA).
 2
 
-Un intérêt légitime est donné notamment lorsqu'un intéressé peut démontrer
-de façon convaincante qu'en raison de la publication de son nom ou de son
+Un intérêt légitime est donné notamment lorsqu'un intéressé peut démontrer de
+façon convaincante qu'en raison de la publication de son nom ou de son
 adresse, il risquerait d'être harcelé, de subir des pressions ou même d'être
 persécuté.
 3
@@ -120,8 +114,8 @@ Autres droits de la
 personne
 concernée
 
-Art. 5 Toute personne concernée bénéficie des autres droits garantis par la
-loi cantonale sur la protection de la personnalité et son règlement d'application,
+Art. 5 Toute personne concernée bénéficie des autres droits garantis par la loi
+cantonale sur la protection de la personnalité et son règlement d'application,
 notamment le droit d'accès à son propre dossier et le droit de rectification des
 données.
 
@@ -129,36 +123,33 @@ Elimination de
 données
 
 Art. 6 Lorsqu'une personne renonce à l'immatriculation d'un véhicule
-enregistré, ou pour toute autre raison donnant lieu à la fin d'une
-immatriculation, les données y relatives ne peuvent plus être recherchées ni
-consultées en ligne.
+enregistré, ou pour toute autre raison donnant lieu à la fin d'une immatriculation,
+les données y relatives ne peuvent plus être recherchées ni consultées en ligne.
 
-Gestion de la base Art. 7
+Gestion de la base Art. 78) 1Le SCAN est seul habilité à gérer sa base de données; il est ainsi
 de données
-
-1
-
-Le SCAN est seul habilité à gérer sa base de données; il est ainsi
 notamment responsable de l'exactitude et de l'actualité des données.
+2
+
+Le service informatique de l'Entité neuchâteloise (SIEN) est responsable de
+l'entretien technique, du respect des exigences en matière de sécurité ainsi que
+de la gestion des autorisations d'accès de la base de données.
+
+8)
 
 2
 
-Le service du traitement de l'information (STI) est responsable de l'entretien
-technique, du respect des exigences en matière de sécurité ainsi que de la
-gestion des autorisations d'accès de la base de données.
-
-2
+Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
 
 761.42
 3
 
 Pour sauvegarder leurs données et les protéger contre tout traitement,
-consultation ou soustraction non autorisé, les autorités responsables de la
-base de données prennent les mesures organisationnelles et techniques
-nécessaires.
+consultation ou soustraction non autorisé, les autorités responsables de la base
+de données prennent les mesures organisationnelles et techniques nécessaires.
 Entrée en vigueur
 
-Art. 8 Le présent arrêté entre en vigueur immédiatement. Il sera publié dans
-la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
+Art. 8 Le présent arrêté entre en vigueur immédiatement. Il sera publié dans la
+Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
 3
