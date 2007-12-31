@@ -5,19 +5,17 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/90"
 title: "Ordonnance du 13 janvier 1999 sur l'aide au Service consultatif et sanitaire en matière d'élevage de petits ruminants (OSSPR)"
 short: "OSSPR"
 lang: "fr"
-version: "2003-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/90/20030501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-90-20030501-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/90/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-90-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance
-sur l’aide au Service consultatif et sanitaire
-en matière d’élevage de petits ruminants
-
 916.405.4
-
+Ordonnance
+sur l’aide au Service consultatif et sanitaire en matière
+d’élevage de petits ruminants
 (OSSPR)
-du 13 janvier 1999 (Etat le 6 mai 2003)
+du 13 janvier 1999 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 11a de la loi du 1er juillet 1966 sur les épizooties1;
@@ -33,6 +31,7 @@ Art. 1
 
 ruminants sains. Par petits ruminants, on entend les moutons, les chèvres, les cervidés et les camélidés sud-américains.3
 2 Elle accorde chaque année une aide financière au Service consultatif et sanitaire
+
 suisse en matière d’élevage de petits ruminants (SSPR). Le montant de cette aide est
 fixé sur la base des frais de l’année précédente.
 3 Le SSPR est une organisation d’entraide ayant une personnalité juridique propre.
@@ -55,22 +54,25 @@ Montant de l’aide financière
 
 cantons versent pour couvrir les frais pris en compte, mais au plus à 40 % de ces
 frais. L’aide financière dépend du crédit accordé par les Chambres fédérales.
-2 L’aide financière est calculée à partir des frais de l’année précédente pris en
-compte.
+2 L’aide
 
+financière est calculée à partir des frais de l’année précédente pris en
+
+compte.
 RO 1999 611
 1
 RS 916.40
 2
 RS 910.1
 3
-Nouvelle teneur selon le ch. 2 de l'annexe à l'O du 9 avril 2003 (RO 2003 956).
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 9 avr. 2003, en vigueur depuis le
+1er mai 2003 (RO 2003 956).
 
 1
 
 916.405.4
 
-Agriculture
+Production agricole
 
 3 La part de chaque canton est calculée à parts égales d’après le nombre:
 
@@ -153,16 +155,17 @@ Art. 6
 
 But
 
-Le SSPR favorise le bien-être et la santé des petits ruminants, ainsi que la production de denrées alimentaires irréprochables provenant de leur viande ou de leur lait.
-
+Le SSPR favorise le bien-être et la santé des petits ruminants, ainsi que la production
+de denrées alimentaires irréprochables provenant de leur viande ou de leur lait.
 4
 
 2
 
-Nouvelle teneur selon le ch. 2 de l'annexe à l'O du 9 avril 2003 (RO 2003 956).
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 9 avr. 2003, en vigueur depuis le
+1er mai 2003 (RO 2003 956).
 
-Aide au Service consultatif et sanitaire en matière d'élevage
-de petits ruminants
+Aide au Service consultatif et sanitaire en matière d’élevage
+de petits ruminants. O
 
 Art. 7
 
@@ -183,8 +186,7 @@ membres;
 
 b.
 
-il encourage la détention convenable des petits ruminants et les mesures
-zootechniques visant à améliorer leur santé;
+il encourage la détention convenable des petits ruminants et les mesures zootechniques visant à améliorer leur santé;
 
 c.
 
@@ -215,34 +217,41 @@ Coordination
 
 consultative obéissent aux mêmes critères techniques dans toute la Suisse.
 2 Il désigne les laboratoires chargés du diagnostic de maladies qui font l’objet d’un
+
 programme de lutte ou de surveillance.
 3 Entrent en ligne de compte uniquement les laboratoires agréés au sens de l’art. 312
-de l’ordonnance du 27 juin 1995 sur les épizooties5.
 
+de l’ordonnance du 27 juin 1995 sur les épizooties5.
 Art. 9
 
 Collaboration
 
-Le SSPR collabore avec l’Office vétérinaire fédéral (office fédéral), l’Office fédéral
-de l’agriculture, les vétérinaires cantonaux, les vétérinaires praticiens, les organisations d’éleveurs, les facultés de médecine vétérinaire, l’EPF, ainsi qu’avec les services de vulgarisation agricole et les stations de recherches agricoles.
+Le SSPR collabore avec l’Office fédéral de la sécurité alimentaire et des affaires
+vétérinaires (OSAV)6, l’Office fédéral de l’agriculture, les vétérinaires cantonaux,
+les vétérinaires praticiens, les organisations d’éleveurs, les facultés de médecine
+vétérinaire, l’EPF, ainsi qu’avec les services de vulgarisation agricole et les stations
+de recherches agricoles.
+
+5
+6
+
+RS 916.401
+La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
+été tenu compte de cette mod. dans tout le texte.
+
+3
+
+916.405.4
 Art. 10
+
+Production agricole
 
 Règlement du SSPR
 
 1 Le SSPR fixe dans un règlement les prestations minimales qu’il fournit en matière
 
 de conseils et de mesures.
-
-5
-
-RS 916.401
-
-3
-
-916.405.4
-
-Agriculture
-
 2 En outre, il fixe en particulier dans ce règlement:
 
 a.
@@ -274,9 +283,9 @@ f.
 
 la portée de son activité consultative.
 
-3 Le règlement doit être porté à la connaissance de l’office fédéral. Ce dernier peut
+3 Le règlement doit être porté à la connaissance de l’OSAV. Ce dernier peut exiger
 
-exiger du SSPR qu’il l’adapte à de nouveaux besoins.
+du SSPR qu’il l’adapte à de nouveaux besoins.
 Art. 11
 
 Exploitations reconnues
@@ -286,67 +295,49 @@ Exploitations reconnues
 gistrée par lui et déclarée «exploitation SSPR reconnue». Si des mesures supplémentaires sont prises ou des exigences supplémentaires satisfaites, un statut sanitaire
 plus élevé est conféré à l’exploitation SSPR reconnue.
 2 La reconnaissance ou le statut sanitaire plus élevé est retiré aux exploitations qui
+
 ne satisfont plus à ces exigences.
 
 Section 5
 
-Surveillance et commission du SSPR
+Surveillance7
 
 Art. 12
 
-Surveillance
+…8
 
-1 Le SSPR est soumis à la surveillance de l’office fédéral.
-2 Les organes du SSPR doivent fournir les renseignements nécessaires à l’office fédéral et à l’Office fédéral de l’agriculture (offices fédéraux) de même qu’aux cantons
-qui apportent leur soutien au SSPR. Les renseignements fournis à l’office fédéral
-concernent en particulier des questions techniques relevant de la médecine vétérinaire et de la protection des animaux ainsi que le versement de l’aide financière; les
-renseignements donnés à l’Office fédéral de l’agriculture concernent l’activité consultative sur le plan agricole.
+1 Le SSPR est soumis à la surveillance de l’OSAV.
+2 Les organes du SSPR doivent fournir les renseignements nécessaires à l’OSAV et à
+
+l’Office fédéral de l’agriculture (offices fédéraux) de même qu’aux cantons qui
+apportent leur soutien au SSPR. Les renseignements fournis à l’OSAV concernent
+7
+
+8
+
+4
+
+Nouvelle teneur selon le ch. II 12 de l’O du 12 sept. 2007 concernant l’abrogation et
+l’adaptation d’ordonnances dans le cadre de la réorganisation des commissions extraparlementaires, en vigueur depuis le 1er janv. 2008 (RO 2007 4525).
+Abrogé par le ch. II 12 de l’O du 12 sept. 2007 concernant l’abrogation et l’adaptation
+d’ordonnances dans le cadre de la réorganisation des commissions extraparlementaires,
+avec effet au 1er janv. 2008 (RO 2007 4525).
+
+Aide au Service consultatif et sanitaire en matière d’élevage
+de petits ruminants. O
+
+916.405.4
+
+en particulier des questions techniques relevant de la médecine vétérinaire et de la
+protection des animaux ainsi que le versement de l’aide financière; les renseignements donnés à l’Office fédéral de l’agriculture concernent l’activité consultative sur
+le plan agricole.
 3 Les offices fédéraux sont invités aux séances et aux assemblées des organes du
 
 SSPR où ils ont une voix consultative. Ils reçoivent la documentation et les procèsverbaux des séances.
 4 Le rapport de gestion, les comptes annuels, le budget, le règlement du SSPR et les
+
 tarifs doivent être transmis aux offices fédéraux et aux cantons.
-
-4
-
-Aide au Service consultatif et sanitaire en matière d'élevage
-de petits ruminants
-
-Art. 13
-
-916.405.4
-
-Commission du SSPR
-
-1 Le Département fédéral de l’économie nomme, sur proposition de l’office fédéral,
-
-une commission du SSPR composée de cinq membres. Il désigne le président et le
-secrétaire parmi les membres de la commission.
-2 Les offices fédéraux prennent part aux séances de la commission.
-3 La commission du SSPR:
-
-a.
-
-surveille l’application de la présente ordonnance et du règlement du SSPR;
-
-b.
-
-conseille le SSPR;
-
-c.
-
-propose, le cas échéant, à l’office fédéral de refuser ou de réduire l’aide financière de la Confédération, ou d’en exiger le remboursement, ainsi que de
-prendre des mesures ressortissant de sa tâche de surveillance;
-
-d.
-
-adresse chaque année à l’office fédéral un rapport sur son activité et ses
-constatations.
-
-4 Les membres de la commission sont indemnisés par la Confédération, conformé-
-
-ment au tarif de l’ordonnance du 12 décembre 1996 sur les indemnités journalières
-et sur les autres indemnités versées aux membres des commissions extraparlementaires6.
+Art. 139
 
 Section 6
 
@@ -356,51 +347,38 @@ Art. 14
 
 Exécution
 
-L’office fédéral est chargé de l’exécution, à moins que la présente ordonnance n’en
-dispose autrement.
+L’OSAV est chargé de l’exécution, à moins que la présente ordonnance n’en dispose
+autrement.
 Art. 15
 
 Abrogation et modification du droit en vigueur
 
 1 L’ordonnance du 16 octobre 1991 sur l’aide au Service sanitaire en matière d’éle-
 
-vage caprin7 est abrogée.
-2 L’ordonnance du 27 juin 1984 sur l’aide au service consultatif et sanitaire en matière d’élevage porcin8 est modifiée comme suit:
+vage caprin10 est abrogée.
+2 …11
 
-Préambule, première phrase
-...
-
-6
-7
-8
-
-RS 172.311
-[RO 1991 2299]
-RS 916.314.1. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-5
-
-916.405.4
-
-Agriculture
-
-Art. 6
-Abrogé
-Titre précédant l’art. 15
-...
-Art. 15, al. 1 et 2
-...
-Art. 16, al. 3, let. c et d, et 4
-...
-Art. 17
-Abrogé
-Art. 18
-...
 Art. 16
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er février 1999.
 
+9
+
+10
+11
+
+Abrogé par le ch. II 12 de l’O du 12 sept. 2007 concernant l’abrogation et l’adaptation
+d’ordonnances dans le cadre de la réorganisation des commissions extraparlementaires,
+avec effet au 1er janv. 2008 (RO 2007 4525).
+[RO 1991 2299]
+Les mod. peuvent être consultées au RO 1999 611.
+
+5
+
+916.405.4
+
 6
+
+Production agricole
