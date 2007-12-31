@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "774"
 title: "Energieverordnung"
 lang: "de"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/59450/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/59451/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11253"
 format: "pdf"
 ---
@@ -21,13 +21,11 @@ beschliesst:
 
 I. Zuständigkeit 3
 §14
-Das Bau-, Umwelt- und Wirtschaftsdepartement ist das zuständige Departement nach dem Energiegesetz
+1 Das Bau-, Umwelt- und Wirtschaftsdepartement ist das zuständige Departement nach dem Energiegesetz
+
 vom 7. März 1989 5 .
-1
 
-2
-
-Die Dienststelle Umwelt und Energie
+2 Die Dienststelle Umwelt und Energie
 
 a.
 
@@ -46,35 +44,32 @@ II. Energiesparmassnahmen
 
 Grundsätze
 
-Energieverluste von beheizten, gekühlten oder klimatisierten Gebäuden und Räumen sind, soweit technisch
-möglich, durch eine gute Wärmedämmung und geringe Luftdurchlässigkeit der Gebäudehülle zu vermeiden.
-1
+1 Energieverluste von beheizten, gekühlten oder klimatisierten Gebäuden und Räumen sind, soweit technisch
 
-Bei Heizungs-, Lüftungs-, Klima- und Warmwasserbereitungsanlagen und bei gewerblichen und
+möglich, durch eine gute Wärmedämmung und geringe Luftdurchlässigkeit der Gebäudehülle zu vermeiden.
+
+2 Bei Heizungs-, Lüftungs-, Klima- und Warmwasserbereitungsanlagen und bei gewerblichen und
+
 industriellen Kühlanlagen sind die Erzeugungs-, Speicher- und Verteil-verluste, soweit technisch möglich,
 geringzuhalten. Zudem ist der Verbrauch von elektrischer Energie durch die Wahl sparsamer Apparate und
-Verfahren und durch Anwendung geeigneter Steuer- und Regelkonzepte, soweit technisch möglich,
-2
 
+Verfahren und durch Anwendung geeigneter Steuer- und Regelkonzepte, soweit technisch möglich,
 tiefzuhalten.
 
-3
-
-Haustechnische Anlagen sind fachgerecht zu warten und zu betreiben.
+3 Haustechnische Anlagen sind fachgerecht zu warten und zu betreiben.
 
 §3
 
 Anerkannte Regeln der Technik
 
-Die zur Einhaltung der Vorschriften des § 2 notwendigen Massnahmen sind nach den anerkannten Regeln
-der Technik auszuführen.
-1
+1 Die zur Einhaltung der Vorschriften des § 2 notwendigen Massnahmen sind nach den anerkannten Regeln
 
-Soweit sich aus dieser Verordnung nichts anderes ergibt, gelten als anerkannte Regeln der Technik die
+der Technik auszuführen.
+
+2 Soweit sich aus dieser Verordnung nichts anderes ergibt, gelten als anerkannte Regeln der Technik die
+
 Anforderungen, Grenzwerte und Rechenmethoden folgender Normen und Empfehlungen des
 Schweizerischen Ingenieur- und Architekten-Vereins (SIA):
-2
-
 a.
 
 Anforderungen an lüftungstechnische Anlagen (SIA V 382/1),
@@ -87,32 +82,29 @@ Warmwasserzentralheizungen (SIA 384/1),
 d. Wärmeleistungsbedarf von Gebäuden (SIA 384/2),
 e.
 §4
-1
 
 Wärmeschutz im Hochbau (SIA 180).
 Grobanalysen
 
-Der Gemeinderat ordnet die Erstellung der Grobanalysen gemäss § 10 Absatz 1 des Energiegesetzes an.
+1 Die Gemeinde ordnet die Erstellung der Grobanalysen gemäss § 10 Absatz 1 des Energiegesetzes an. 5a
 
-Die ermittelte Energiekennzahl und die ermittelte installierte spezifische Heizleistung sind auf einem
+2 Die ermittelte Energiekennzahl und die ermittelte installierte spezifische Heizleistung sind auf einem
+
 amtlichen Formular festzuhalten.
-2
 
-Gesuche um Beiträge gemäss § 10 Absatz 3 des Energiegesetzes sind der Dienststelle Umwelt und Energie
+3 Gesuche um Beiträge gemäss § 10 Absatz 3 des Energiegesetzes sind der Dienststelle Umwelt und Energie
+
 einzureichen. 6
-3
-
 §5
-1
 
 Inbetriebsetzung und Abnahme haustechnischer Anlagen
 
-Der Ersteller hat die haustechnischen Anlagen fachgerecht in Betrieb zu setzen und einzuregulieren.
+1 Der Ersteller hat die haustechnischen Anlagen fachgerecht in Betrieb zu setzen und einzuregulieren.
 
-Der Planer hat die haustechnischen Anlagen abzunehmen, die Einhaltung der energierechtlichen
+2 Der Planer hat die haustechnischen Anlagen abzunehmen, die Einhaltung der energierechtlichen
+
 Vorschriften zu überprüfen und in einem Abnahmeprotokoll zu bestätigen. Er hat das Abnahmeprotokoll der
 Baubewilligungsbehörde auf Verlangen einzureichen.
-2
 
 2. Heizungs-, Kühl- und Warmwasserbereitungsanlagen
 
@@ -120,63 +112,61 @@ Baubewilligungsbehörde auf Verlangen einzureichen.
 
 Dimensionierung der Wärmeerzeuger
 
-Für Neubauten ist der Wärmeerzeuger nach dem Wärmeleistungsbedarf des Gebäudes entsprechend den
+1 Für Neubauten ist der Wärmeerzeuger nach dem Wärmeleistungsbedarf des Gebäudes entsprechend den
+
 anerkannten Regeln der Technik zu bestimmen.
-1
 
-Beim Ersatz von Wärmeerzeugern ist die erforderliche Wärmeerzeugerleistung anhand der bisherigen
+2 Beim Ersatz von Wärmeerzeugern ist die erforderliche Wärmeerzeugerleistung anhand der bisherigen
+
 Betriebsdaten neu zu bestimmen. Allfällige wärmetechnische Verbesserungen sind zu berücksichtigen.
-2
 
-Als Leistungsreserven sind höchstens 30 Prozent auf den errechneten Heizenergiebedarf zulässig. Für
+3 Als Leistungsreserven sind höchstens 30 Prozent auf den errechneten Heizenergiebedarf zulässig. Für
+
 höhere Reserven sind separate Wärmeerzeuger vorzusehen.
-3
-
 §7
 
 Anforderungen an Wärmeerzeuger
 
-Neue Wärmeerzeuger sind zugelassen, wenn sie den Richtlinien des Eidgenössischen Departements des
+1 Neue Wärmeerzeuger sind zugelassen, wenn sie den Richtlinien des Eidgenössischen Departements des
+
 Innern über die Typenprüfung von Heizkesseln und Zerstäuberbrennern bezüglich der lufthygienischen
 Anforderungen entsprechen.
-1
 
-Neue Wärmeerzeuger, die keiner Typenprüfung des Bundes unterstellt sind, dürfen die im Anhang 2 dieser
+2 Neue Wärmeerzeuger, die keiner Typenprüfung des Bundes unterstellt sind, dürfen die im Anhang 2 dieser
+
 Verordnung angegebenen Bereitschaftsverluste nicht überschreiten.
-2
 
-Neue Gaswärmeerzeuger mit atmosphärischen Brennern für Heizung und Warmwasser müssen mindestens
+3 Neue Gaswärmeerzeuger mit atmosphärischen Brennern für Heizung und Warmwasser müssen mindestens
+
 den energietechnischen Anforderungen nach Anhang 3 dieser Verordnung genügen.
-3
-
 §8
 
 Abgasverluste, Wirkungsgrad
 
-Für neue und bestehende Anlagen, die mit Gasgebläsebrennern oder mit Brennern für Heizöl «ExtraLeicht» betrieben werden, gelten die Grenzwerte der Abgasverluste der Luftreinhalte-Verordnung 7 , ohne
+1 Für neue und bestehende Anlagen, die mit Gasgebläsebrennern oder mit Brennern für Heizöl «Extra-
+
+Leicht» betrieben werden, gelten die Grenzwerte der Abgasverluste der Luftreinhalte-Verordnung 7 , ohne
 Begrenzung der Feuerungswärmeleistung nach oben. Sie gelten unabhängig von der Absicherungstemperatur
 und vom Wärmeträger. 8
-1
 
-Für Wärmeerzeugungen mit atmosphärischen Gasbrennern gelten die Bestimmungen der LuftreinhalteVerordnung.
-2
+2 Für Wärmeerzeugungen mit atmosphärischen Gasbrennern gelten die Bestimmungen der Luftreinhalte-
 
-Bei Anlagen zur industriellen und gewerblichen Nutzung (Prozess- und Dampferzeugungsanlagen sowie
+Verordnung.
+
+3 Bei Anlagen zur industriellen und gewerblichen Nutzung (Prozess- und Dampferzeugungsanlagen sowie
+
 Anlagen für thermische Nachverbrennungen usw.), die mit Gasgebläsebrennern oder mit Brennern für Heizöl
 «Extra-Leicht» betrieben werden, gelten die Grenzwerte der Abgasverluste gemäss Absatz 1. Auf die
 Einhaltung dieser Grenzwerte kann nur verzichtet werden, wenn der Nachweis erbracht wird, dass es
 technisch nicht möglich oder der Aufwand unverhältnismässig ist. Auf Gesuch hin legt die Dienststelle
 Umwelt und Energie den Grenzwert fest. 9
-3
 
-Für die Abgasverluste der Anlagen mit Gasgebläse- und/oder Öldruckzerstäuberbrennern gelten die
+4 Für die Abgasverluste der Anlagen mit Gasgebläse- und/oder Öldruckzerstäuberbrennern gelten die
+
 Messtoleranzen der Messempfehlungen des Bundesamtes für Umwelt, Wald und Landschaft (BUWAL). Für
 alle übrigen Anlagen gelten ± 0,5 Prozentpunkte. 8
-4
 
-5
-
-Die massgeblichen Grenzwerte gelten nicht für
+5 Die massgeblichen Grenzwerte gelten nicht für
 
 a.
 
@@ -194,13 +184,9 @@ f.
 
 Durchlauferhitzer zur Trinkwassererwärmung mit einer Feuerungswärmeleistung bis 35 kW. 8
 
-6
+6 Für Ölverdampfungsbrenner gelten die Vorschriften der Luftreinhalte-Verordnung. 8
 
-Für Ölverdampfungsbrenner gelten die Vorschriften der Luftreinhalte-Verordnung. 8
-
-7
-
-Direkt befeuerte Speicherwassererwärmer dürfen folgende Abgasverluste nicht überschreiten:
+7 Direkt befeuerte Speicherwassererwärmer dürfen folgende Abgasverluste nicht überschreiten:
 
 Anlagen bis 400 Liter Speicherinhalt:
 –
@@ -238,36 +224,31 @@ oder modulierenden Brennern auszurüsten.
 
 Feststoff-Wärmeerzeuger
 
-Feststoff-Wärmeerzeuger ohne automatische Brennstoffzufuhr dürfen nur mit einem Wärmespeicher
+1 Feststoff-Wärmeerzeuger ohne automatische Brennstoffzufuhr dürfen nur mit einem Wärmespeicher
+
 betrieben werden. Dieser muss mindestens die Energie einer Kesselfüllung aufnehmen können. Dies gilt
 auch beim Ersatz von Heizkesseln, sofern es die Platzverhältnisse zulassen.
-1
 
-2
+2 Die Installation neuer Wechselbrand-Wärmeerzeuger ist untersagt.
 
-Die Installation neuer Wechselbrand-Wärmeerzeuger ist untersagt.
+3 Umstellbrand-Wärmeerzeuger sind zugelassen, wenn sie den Richtlinien des Eidgenössischen
 
-Umstellbrand-Wärmeerzeuger sind zugelassen, wenn sie den Richtlinien des Eidgenössischen Departements
-des Innern über die Typenprüfung von Heizkesseln und Zerstäuberbrennern bezüglich der lufthygienischen
-Anforderungen entsprechen.
-3
+Departements des Innern über die Typenprüfung von Heizkesseln und Zerstäuberbrennern bezüglich der
+lufthygienischen Anforderungen entsprechen.
 
-Doppelbrand-Wärmeerzeuger haben vollständig getrennte Feuerungsräume und Rauchgasabgänge für
+4 Doppelbrand-Wärmeerzeuger haben vollständig getrennte Feuerungsräume und Rauchgasabgänge für
+
 Heizöl/Gas und feste Brennstoffe aufzuweisen.
-4
-
 § 11 10
 
 Messgeräte
 
-Öl- und Gasbrenner sind mit Betriebsstundenzählern auszurüsten. Die Betriebsstundenzähler müssen jede
+1 Öl- und Gasbrenner sind mit Betriebsstundenzählern auszurüsten. Die Betriebsstundenzähler müssen jede
+
 Leistungsstufe getrennt erfassen. Bei modulierenden Öl- und Gasbrennern sind Öl- oder Gaszähler
 einzubauen.
-1
 
-2
-
-Bestehende Anlagen sind innert sieben Jahren auf den Stand gemäss Absatz 1 nachzurüsten.
+2 Bestehende Anlagen sind innert sieben Jahren auf den Stand gemäss Absatz 1 nachzurüsten.
 
 § 12
 
@@ -280,32 +261,30 @@ Raumheizflächen höchstens 60°C beträgt.
 
 Steuerung und Regelung
 
-Die Vorlauftemperaturen sind witterungs- und zeitabhängig oder nach dem Bedarf der einzelnen Räume zu
-steuern und zu regeln.
-1
+1 Die Vorlauftemperaturen sind witterungs- und zeitabhängig oder nach dem Bedarf der einzelnen Räume zu
 
-Ist der Wärmebedarf in den einzelnen Räumen infolge Fremdwärmeanfall, unregel-mässiger
+steuern und zu regeln.
+
+2 Ist der Wärmebedarf in den einzelnen Räumen infolge Fremdwärmeanfall, unregel-mässiger
+
 Benützungszeiten oder aus andern Gründen wesentlich verschieden, ist diesem Umstand durch geeignete
 Massnahmen Rechnung zu tragen.
-2
 
-Die gewünschte Raumtemperatur muss in jedem Raum einzeln eingestellt und selbsttätig reguliert werden
+3 Die gewünschte Raumtemperatur muss in jedem Raum einzeln eingestellt und selbsttätig reguliert werden
+
 können (z.B. mittels Raumthermostaten oder Thermostatventilen). 11
-3
-
 § 14
 
 Wassererwärmer
 
-Bei Neuinstallation oder Ersatz von Wärmeerzeugern mit an- oder aufgebautem Wassererwärmer muss die
+1 Bei Neuinstallation oder Ersatz von Wärmeerzeugern mit an- oder aufgebautem Wassererwärmer muss die
+
 Warmwassertemperatur unabhängig von der Kesseltemperatur geregelt und auf höchstens 60°C begrenzt
 werden.
-1
 
-Höhere Betriebstemperaturen sind zulässig bei Wassererwärmern in industriellen und gewerblichen
+2 Höhere Betriebstemperaturen sind zulässig bei Wassererwärmern in industriellen und gewerblichen
+
 Betrieben, wenn es aus betrieblichen Gründen erforderlich ist. 12
-2
-
 § 15
 
 Warmwasserverteilung
@@ -315,28 +294,28 @@ Umwälzpumpen in Zirkulationssystemen müssen zeitabhängig gesteuert werden.
 
 Wärmedämmung haustechnischer Anlagen
 
-In Neubauten sind Heizleitungen in unbeheizten Räumen, erdverlegte Heizleitungen, Warmwasserverteilund Zirkulationsleitungen und ihre Armaturen gegen Wärmeverluste zu dämmen. Massgebend sind die
+1 In Neubauten sind Heizleitungen in unbeheizten Räumen, erdverlegte Heizleitungen, Warmwasserverteil-
+
+und Zirkulationsleitungen und ihre Armaturen gegen Wärmeverluste zu dämmen. Massgebend sind die
+
 Minimalanforderungen gemäss Anhang 4 dieser Verordnung.
-1
 
-In bestehenden Bauten sind frei zugängliche Leitungen und Armaturen beim Ersatz des Wärmeerzeugers
+2 In bestehenden Bauten sind frei zugängliche Leitungen und Armaturen beim Ersatz des Wärmeerzeugers
+
 den Anforderungen gemäss Absatz 1 anzupassen, soweit es die örtlichen Platzverhältnisse zulassen.
-2
 
-Bei Neuinstallation oder Ersatz von Wärmespeichern oder Wassererwärmern gelten die
+3 Bei Neuinstallation oder Ersatz von Wärmespeichern oder Wassererwärmern gelten die
+
 Mindestanforderungen an die Wärmedämmung gemäss Anhang 5 dieser Verordnung.
-3
-
 § 17
 
 Kühlräume
 
-Bei Kühl- und Tiefkühlräumen mit einem Nutzvolumen von mehr als 5 m 3, die auf weniger als + 8°C
+1 Bei Kühl- und Tiefkühlräumen mit einem Nutzvolumen von mehr als 5 m 3, die auf weniger als + 8°C
+
 gekühlt werden, ist der Wärmeschutz so vorzusehen, dass der mittlere Wärmefluss durch die den Kühlraum
 begrenzenden Bauteile 5 W/m2 nicht übersteigt. Für die Berechnung des Wärmeflusses wird von der
 Auslegungstemperatur des Kühlraums einerseits und den folgenden Temperaturen andererseits ausgegangen:
-1
-
 a.
 
 Beheizte Räume und Hallen:
@@ -355,15 +334,15 @@ Räume und Hallen:
 Bei Kühl- und Tiefkühlräumen mit weniger als 30 m 3 Nutzvolumen entbindet die Einhaltung eines mittleren
 k-Wertes von k < 0,15 W/m 2 K von diesen Wärmefluss-Anforderungen.
 
-Die bei der Kälteerzeugung anfallende Abwärme ist auszunützen, sofern eine Verwendungsmöglichkeit
-vorhanden ist.
-2
+2 Die bei der Kälteerzeugung anfallende Abwärme ist auszunützen, sofern eine Verwendungsmöglichkeit
 
-Bestehende Kühlräume und Kälteerzeugungsanlagen sind gemäss den Vorschriften der Absätze 1 und 2
+vorhanden ist.
+
+3 Bestehende Kühlräume und Kälteerzeugungsanlagen sind gemäss den Vorschriften der Absätze 1 und 2
+
 anzupassen, wenn sie wesentlich geändert oder erneuert werden. Änderungen und Erneuerungen sind vor
-ihrer Ausführung dem Gemeinderat zu melden. Ein Verstoss gegen die Meldepflicht ist strafbar gemäss § 25
-des Energiegesetzes.
-3
+ihrer Ausführung der Gemeinde zu melden. Ein Verstoss gegen die Meldepflicht ist strafbar gemäss § 25 des
+Energiegesetzes. 12a
 
 3. Raumklima
 
@@ -371,10 +350,9 @@ des Energiegesetzes.
 
 Klima- und Lüftungsanlagen
 
-Klima- und Lüftungsanlagen bedürfen einer Bewilligung. Der Bedarfsnachweis ist im Sinn von § 12 Absatz
-2 des Energiegesetzes zu erbringen, wenn beim Bauvorhaben
-1
+1 Klima- und Lüftungsanlagen bedürfen einer Bewilligung. Der Bedarfsnachweis ist im Sinn von § 12
 
+Absatz 2 des Energiegesetzes zu erbringen, wenn beim Bauvorhaben
 a.
 
 die gesamte installierte Lufterhitzerleistung 20 kW übersteigt,
@@ -386,91 +364,81 @@ die gesamte installierte elektrische Heizleistung für die Befeuchtung 10 kW üb
 
 Der Gesuchsteller hat für den Bedarfsnachweis ein amtliches Formular zu verwenden. 13
 
-Es sind optimierte Wärmerückgewinnungsanlagen mit einem minimalen Wirkungsgrad von 50 Prozent
+2 Es sind optimierte Wärmerückgewinnungsanlagen mit einem minimalen Wirkungsgrad von 50 Prozent
+
 einzubauen.
-2
 
-3
-
-Die Raumlufttemperaturen in klimatisierten Räumen mit mechanischer Kühlung sind gemäss Anhang 1
+3 Die Raumlufttemperaturen in klimatisierten Räumen mit mechanischer Kühlung sind gemäss Anhang 1
 
 dieser Verordnung auszulegen.
 
-Die Betriebszeit der Anlage ist durch eine geeignete Steuerung auf das unbedingt Erforderliche zu
+4 Die Betriebszeit der Anlage ist durch eine geeignete Steuerung auf das unbedingt Erforderliche zu
+
 beschränken.
-4
 
-Für Räume mit unterschiedlichen Verwendungszwecken oder Betriebszeiten ist eine Gruppenunterteilung
+5 Für Räume mit unterschiedlichen Verwendungszwecken oder Betriebszeiten ist eine Gruppenunterteilung
+
 vorzunehmen oder jeder Raum benützungsabhängig zu steuern.
-5
 
-Die anfallende Abwärme beim Einsatz von Kälte ist auszunützen, sofern eine Verwendungsmöglichkeit
+6 Die anfallende Abwärme beim Einsatz von Kälte ist auszunützen, sofern eine Verwendungsmöglichkeit
+
 vorhanden ist.
-6
 
-7
+7 Die Möglichkeiten der freien Kühlung sind zu nutzen.
 
-Die Möglichkeiten der freien Kühlung sind zu nutzen.
+8 Die einzelnen Teilanlagen sind mit Betriebsstundenzählern für jede Stufe auszurüsten.
 
-8
+9 Lüftungsanlagen mit einem Gesamtluftvolumen unter 1500 m 3/h bedürfen keiner Bewilligung. Sie sind vor
 
-Die einzelnen Teilanlagen sind mit Betriebsstundenzählern für jede Stufe auszurüsten.
-
-Lüftungsanlagen mit einem Gesamtluftvolumen unter 1500 m 3/h bedürfen keiner Bewilligung. Sie sind vor
 ihrer Ausführung mit einem amtlichen Formular der Gemeinde zu melden. 13
-9
-
 § 19
 
 Entlüftungsanlagen
 
-Entlüftungsanlagen sind so auszulegen, dass der Abluftstrom für jeden angeschlossenen Raum
-benützungsabhängig gesteuert werden kann.
-1
+1 Entlüftungsanlagen sind so auszulegen, dass der Abluftstrom für jeden angeschlossenen Raum
 
-Bei der Dimensionierung zentraler Ventilatoren muss die Gleichzeitigkeit der Benützung berücksichtigt
+benützungsabhängig gesteuert werden kann.
+
+2 Bei der Dimensionierung zentraler Ventilatoren muss die Gleichzeitigkeit der Benützung berücksichtigt
+
 werden. Zur Anpassung des Betriebs zentraler Ventilatoren an den jeweiligen Bedarf ist die Wahl
 mehrstufiger oder stufenloser Antriebe vorzusehen.
-2
 
-Zentrale Dachventilatoren mit Absaugung über ungesteuerte Tellerventile sind bei Neu- und Umbauten
+3 Zentrale Dachventilatoren mit Absaugung über ungesteuerte Tellerventile sind bei Neu- und Umbauten
+
 nicht zulässig.
-3
 
-Bei Dauerabluftströmen über 2000 m 3/h ist eine kontrollierte Zuführung der Ersatzluft mit
+4 Bei Dauerabluftströmen über 2000 m 3/h ist eine kontrollierte Zuführung der Ersatzluft mit
+
 Wärmerückgewinnung vorzusehen.
-4
 
 4. Verbrauchsabhängige Wärmekostenverteilung
 
 § 20 14
-1
 
 Grundsätze
 
-In zentral beheizten Neubauten mit mehr als sechs Wärmebezügern sind die Kosten des Energieverbrauchs
+1 In zentral beheizten Neubauten mit mehr als sechs Wärmebezügern sind die Kosten des Energieverbrauchs
 
 für Heizung und Warmwasser unter Berücksichtigung des tatsächlichen Verbrauchs auf die einzelnen
 Bezüger zu verteilen.
 
-Ist die räumliche Aufteilung von Neubauten noch unklar, ist pro Stockwerk oder pro mögliche Nutzzone
-mindestens eine Wärmemessung einzurichten.
-2
+2 Ist die räumliche Aufteilung von Neubauten noch unklar, ist pro Stockwerk oder pro mögliche Nutzzone
 
+mindestens eine Wärmemessung einzurichten.
 § 21
 
 Ausrüstung
 
-Die abrechnungspflichtigen Bauten sind mit Erfassungsgeräten zur Ermittlung des Wärmeverbrauchs der
+1 Die abrechnungspflichtigen Bauten sind mit Erfassungsgeräten zur Ermittlung des Wärmeverbrauchs der
+
 einzelnen Bezüger auszurüsten. Zudem sind Einrichtungen anzubringen, die es erlauben, in jedem beheizten
 Raum die Temperatur einzeln einzustellen und selbsttätig zu regulieren (z.B. mittels Raumthermostaten oder
 Thermostatventilen). 15
-1
 
-Für die verbrauchsabhängige Wärmekostenverteilung können Systeme nach folgenden Messprinzipien
+2 Für die verbrauchsabhängige Wärmekostenverteilung können Systeme nach folgenden Messprinzipien
+
 eingesetzt werden:
-2
-
 a.
 
 Wärmezähler,
@@ -481,11 +449,10 @@ durchschnittliche Oberflächentemperatur der Heizkörper während der Heizperiod
 Einfluss von Thermostatventilen und der Nachtabsenkung zu berücksichtigen ist,
 d. integrale Wärmeregelungs-, Verteil- und Messsysteme.
 
-Bei Flächenheizungen (Boden- und Deckenheizungen) in Neubauten darf der k-Wert in den
+3 Bei Flächenheizungen (Boden- und Deckenheizungen) in Neubauten darf der k-Wert in den
+
 Zwischendecken höchstens 0,80 W/m2 K, in Decken über unbeheizten Räumen höchstens 0,30 W/m 2 K und
 in Böden und Decken gegen Aussenluft höchstens 0,30 W/m2 K betragen. 15
-3
-
 § 22 16
 
 Ausnahmen
@@ -497,33 +464,27 @@ oder wenn die spezifische Wärmeerzeugerleistung höchstens 20 W/m2 Energiebezug
 
 Erfassungsgeräte
 
-Werden Wärme- und Warmwasserzähler verwendet, müssen sie entweder mit dem eidgenössischen
+1 Werden Wärme- und Warmwasserzähler verwendet, müssen sie entweder mit dem eidgenössischen
+
 Zulassungszeichen oder mit dem Gütezeichen einer vom Bund ermächtigten Prüfstelle versehen sein.
-1
 
-2
+2 Heizkostenverteiler müssen mit dem Gütezeichen einer vom Bund ermächtigten Prüfstelle versehen sein.
 
-Heizkostenverteiler müssen mit dem Gütezeichen einer vom Bund ermächtigten Prüfstelle versehen sein.
+3 Erfassungsgeräte sind nach den anerkannten Regeln der Technik und den Richtlinien der Fachverbände
 
-Erfassungsgeräte sind nach den anerkannten Regeln der Technik und den Richtlinien der Fachverbände
 einzubauen und in Betrieb zu nehmen.
-3
 
-4
-
-Die Erfassungsgeräte müssen nach den Vorschriften des Herstellers ordnungsgemäss gewartet werden.
+4 Die Erfassungsgeräte müssen nach den Vorschriften des Herstellers ordnungsgemäss gewartet werden.
 
 § 24
 
 Abrechnungspflicht
 
-Wo Erfassungsgeräte installiert sind, müssen sie für die Abrechnung benützt werden. Dabei sind die im
+1 Wo Erfassungsgeräte installiert sind, müssen sie für die Abrechnung benützt werden. Dabei sind die im
+
 Abrechnungsmodell des Bundesamtes für Energiewirtschaft formulierten Grundsätze einzuhalten.
-1
 
-2
-
-Die Wärmekostenabrechnung muss für den einzelnen Verbraucher verständlich dargestellt sein.
+2 Die Wärmekostenabrechnung muss für den einzelnen Verbraucher verständlich dargestellt sein.
 
 § 25 17
 
@@ -574,7 +535,6 @@ Umwelt und Energie einzureichen.
 Pflichten des Empfängers
 
 Die Empfänger der Beiträge sind zur Zusammenarbeit mit dem Kanton verpflichtet. Insbesondere haben sie
-
 Einblick in den Stand und die Ergebnisse der Untersuchungen zu gewähren.
 
 IV. Schlussbestimmungen
@@ -596,6 +556,7 @@ Der Staatsschreiber: Baumeler
 3 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 239).
 4 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 239).
 5 SRL Nr. 773. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+5a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 6 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 239).
 7 SR 814.318.142.1. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 8 Gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 489), wurden die Absätze 1, 3 und 4 neu gefasst
@@ -605,6 +566,7 @@ sowie die Absätze 5–7 eingefügt.
 11 Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 489).
 12 Gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 489), wurde Absatz 2 aufgehoben. Der bisherige
 Absatz 3 wurde zu Absatz 2.
+12a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 13 Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 489).
 14 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 239).
 15 Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 489).
@@ -857,15 +819,14 @@ Wirkungsgrad in %
 > 88
 
 –
+
 > 85,5 + 2 log
 QN
 
 QN = Nennleistung des Gerätes in kW
 tWE = Speicher-Wassertemperatur
-1
-Diese Werte werden durch die Typenprüfung des SVGW ermittelt
-2
-Leistung der Zündflamme für Durchfluss-Wassererwärmer max. 100 Watt;
+1 Diese Werte werden durch die Typenprüfung des SVGW ermittelt
+2 Leistung der Zündflamme für Durchfluss-Wassererwärmer max. 100 Watt;
 ausgenommen sind Geräte, die mit Flüssiggas betrieben werden
 
 3. Maximal zulässige Bereitschaftsverluste für direkt befeuerte Gas-SpeicherWasserermärmer mit atmosphärischen Brennern
@@ -1083,6 +1044,7 @@ Minimale Dämmstärke in mm
 Werden Wärmedämmstoffe mit einer Wärmeleitfähigkeit (λ) von über 0,045 W/mK (bei
 50°C Mitteltemperatur) eingesetzt, ist die minimale Dämmstärke auf gleiche Wärmedämmeigenschaften umzurechnen oder sind mindestens folgende Zuschläge auf die
 Dämmstärke vorzunehmen:
+
 λ = 0,046–0,055
 λ = 0,056–0,066
 
@@ -1203,8 +1165,6 @@ geändert
 
 G 1999 232
 
-geändert
-
 —
 
 G 2003 231
@@ -1237,23 +1197,32 @@ aufgehoben
 geändert
 
 5.
+6.
 
+Änderung
 Änderung
 
 —
+—
 
 G 2004 363
+G 2007 445
 
 § 27
 Ingress, Titel vor § 1,
 §§ 1, 4, 8, 20, 22, 25,
 26, 28, 29, 31
 § 22
+§§ 4, 17
 
 3.
 
 6. 7. 04
+11. 12. 07
 
 1
 
+geändert
+
+geändert
 geändert
