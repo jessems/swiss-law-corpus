@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "222.4.3"
 title: "Ausführungsgesetz zum Bundesgesetz über die landwirtschaftliche Pacht"
 lang: "de"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/28466/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/28470/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6050"
 format: "pdf"
 ---
@@ -40,8 +40,11 @@ erbracht hat (LPG Art. 1 Abs. 3).
 3 Des weitern ist Artikel 2 Abs. 1 und 3 des Bundesgesetzes anwendbar.
 Art. 3
 Grundsätze
-1 Die Pachtverträge werden grundsätzlich in freier Übereinkunft
+Die Pachtverträge werden grundsätzlich in freier Übereinkunft
 abgeschlossen.
+
+1
+
 1
 
 Landwirtschaftliche Pacht – G
@@ -74,10 +77,9 @@ Eignung seines Ehegatten oder seines eingetragenen Partners Rechnung zu
 tragen.
 3 Das Vorpachtrecht fällt dahin, wenn das Pachtverhältnis mit dem
 Nachkommen für den Verpächter aus wichtigen Gründen unzumutbar ist.
-
 Art. 5
 b) gegenüber Dritten
-1 Das Vorpachtrecht kann einem Dritten nur dann entgegengehalten
+Das Vorpachtrecht kann einem Dritten nur dann entgegengehalten
 werden, wenn es im Grundbuch angemerkt worden ist.
 2 Die Anmerkung wird vom Grundbuchverwalter auf Gesuch des
 Berechtigten hin, der sich über seine Identität und sein Alter ausgewiesen
@@ -85,6 +87,7 @@ hat, vorgenommen.
 3 Hat der Nachkomme das 18. Altersjahr vollendet, so kann er auch ohne
 Zustimmung seines gesetzlichen Vertreters verlangen, dass sein
 Vorpachtrecht angemerkt wird.
+1
 
 2
 
@@ -167,8 +170,11 @@ Ortes seines landwirtschaftlichen Betriebes, erneuert wird oder wenn die
 Alpen und Weiden zusammen mit Grundstücken, selbst im Flachland
 gelegenen, ein landwirtschaftliches Gewerbe bilden.
 Art. 14
+
 Veröffentlichung
+
 1 Die von den Gemeinden, Pfarreien oder anderen Körperschaften oder
+
 Anstalten des öffentlichen Rechtes zur Pacht angebotenen Alpen und
 Weiden sowie die Pachtbedingungen sind bis zum 31. Juli des Jahres, das
 dem Pachtantritt vorangeht, zu veröffentlichen.
@@ -207,7 +213,6 @@ Kenntnis von diesem Vertragsabschluss erhalten hat, beim Richter sein
 Recht zum Eintritt in den Pachtvertrag feststellen lassen (Art. 19).
 2 In jedem Fall erlischt das Recht zur Klageerhebung mit Ablauf einer
 sechzigtägigen Frist nach Pachtantritt.
-
 Art. 18
 b) Folgen im Falle der Gutheissung
 Wird die Feststellungsklage gutgeheissen, so muss der Dritte, sofern er die
@@ -219,9 +224,11 @@ I. TEIL
 Zivilrechtliche Streitigkeiten
 Art. 19
 Ordentliche Gerichtsbarkeit
-1 Streitigkeiten zivilrechtlicher Natur betreffend Pachtverträge beurteilt
+Streitigkeiten zivilrechtlicher Natur betreffend Pachtverträge beurteilt
 unter Vorbehalt von Artikel 20 der ordentliche Zivilrichter.
 2 ...
+1
+
 5
 
 Landwirtschaftliche Pacht – G
@@ -246,7 +253,7 @@ II. TEIL
 Verwaltungsverfügungen und -entscheide
 Art. 21
 Zuständige Behörde
-1 Die kantonale Behörde für Grundstückverkehr entscheidet über alle
+1 Die Kantonale Behörde für Grundstückverkehr entscheidet über alle
 Fragen, die gemäss Bundesgesetz der Verwaltungsbehörde obliegen.
 2
 Sie
@@ -296,15 +303,17 @@ landwirtschaftliche Grundstücke müssen dem Amt für Landwirtschaft
 unterbreitet werden.
 Art. 25
 Feststellungsverfügung
-1 Jede Partei, die ein schutzwürdiges Interesse hat, kann von der
+Jede Partei, die ein schutzwürdiges Interesse hat, kann von der
 Kantonalen Behörde für Grundstückverkehr durch Verfügung feststellen
 lassen, ob die Verkürzung der Pachtdauer, die parzellenweise
 Verpachtung, die Zupacht oder der Pachtzins genehmigt werden kann.
 2 Der Erlass der Verfügung kann schon vor dem Abschluss des
 Pachtvertrages verlangt werden.
+1
+
 Art. 26
 Verfahren
-1 Genehmigungs- und Bewilligungsgesuche sowie Einsprachen müssen
+Genehmigungs- und Bewilligungsgesuche sowie Einsprachen müssen
 schriftlich an die Kantonale Behörde für Grundstückverkehr gerichtet
 werden und kurz begründet sein.
 2 Einem an die Kantonale Behörde für Grundstückverkehr gerichteten
@@ -312,10 +321,14 @@ Gesuch müssen zwei Exemplare des Vertrages beigelegt werden, wenn
 dieser in schriftlicher Form abgeschlossen wurde.
 3 Die Kantonale Behörde für Grundstückverkehr stellt den Sachverhalt von
 Amtes wegen fest.
+1
+
 Art. 27
 Gebühren
-1 Der Staatsrat setzt den Tarif der von der Kantonalen Behörde für
+Der Staatsrat setzt den Tarif der von der Kantonalen Behörde für
 Grundstückverkehr erhobenen Gebühren fest.
+
+1
 
 7
 
@@ -334,10 +347,15 @@ Entscheides werden zu den Gebühren hinzugezählt.
 4 Es kann ein Kostenvorschuss verlangt werden.
 
 Art. 28
+
 Beschwerde
+
 1 Gegen die Entscheide der Kantonalen Behörde für Grundstückverkehr ist
-die Beschwerde an das Verwaltungsgericht zulässig.
+
+die Beschwerde an das Kantonsgericht zulässig.
+
 2 Verfügungen des Gemeinderats über die Verpachtung von Gemeindeland
+
 können gemäss Artikel 153 des Gesetzes vom 25. September 1980 über die
 Gemeinden mit Beschwerde angefochten werden.
 IV. KAPITEL
@@ -360,7 +378,9 @@ Das Einführungsgesetz vom 21. September 1982 zum Bundesgesetz vom
 21. Dezember 1960 über die Kontrolle der landwirtschaftlichen Pachtzinse
 wird aufgehoben.
 Art. 31
+
 Vollzug und Inkrafttreten
+
 1 Der Staatsrat ist mit dem Vollzug dieses Gesetzes beauftragt.
 2 Er bestimmt das Datum des Inkrafttretens. 1)
 1) Datum des Inkrafttretens: 1. Juli 1987 (StRB 16.6.1987).
