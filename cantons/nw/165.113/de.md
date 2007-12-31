@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "165.113"
 title: "Vollzugsverordnung zum Personalgesetz betreffend das Lohnsystem und die Entlöhnung"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/67817/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/67818/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13218"
 format: "pdf"
 ---
@@ -195,10 +195,10 @@ Sozialzulagen
 Geburtszulage
 
 1 Bei der Geburt eines Kindes wird den Mitarbeiterinnen und Mitarbeitern eine Geburtszulage entrichtet. Sie beträgt Fr.
-300.- und gelangt entsprechend dem Beschäftigungsgrad anteilsmässig zur Auszahlung.
-2 Die öffentlichrechtlichen Arbeitgeberinnen und Arbeitgeber im Kanton entrichten je Geburt eine Geburtszulage.
-Haben beide Eltern Anspruch auf dieselbe Geburtszulage, wird sie von den betreffenden öffentlichrechtlichen
-Arbeitgeberinnen und Arbeitgebern anteilsmässig entrichtet.
+
+500.–. 15
+2 Die Arbeitgeberin oder der Arbeitgeber entrichtet je Geburt eine Geburtszulage. Haben beide Elternteile Anspruch
+auf dieselbe Geburtszulage, wird sie anteilsmässig entrichtet. 15
 3 Die Auszahlung der Geburtszulage erfolgt nach eingegangener Meldung der Geburt eines Kindes mit der
 nächstfolgenden Lohnzahlung.
 
@@ -208,7 +208,7 @@ Familienzulage
 
 1 Die Mitarbeiterinnen und Mitarbeiter, die gemäss Art. 13 oder 14 des Gesetzes über die Familienzulagen
 (Familienzulagengesetz) 4 eine Kinder- oder Ausbildungszulage erhalten, wird eine Familienzulage im Betrage von Fr.
-100.- je Monat entrichtet. 14
+100.– je Monat entrichtet. 14
 2 Die Familienzulage wird entsprechend dem Beschäftigungsgrad anteilsmässig ausbezahlt.
 
 § 16
@@ -324,26 +324,22 @@ Jahreslohnes ohne Sozial- und andere Zulagen entschädigt.
 F.
 
 Zusätzliche Entschädigungen
+Für Sitzungen 15
+1. als Mitarbeiterin oder Mitarbeiter
 
 § 25
 
-Für Sitzungen
-1. als Mitarbeiterin oder Mitarbeiter
+1 Für Mitarbeiterinnen und Mitarbeiter, die in Ausübung ihrer Funktion an Behörden-, Kommissions- oder
+Ausschusssitzungen teilnehmen müssen, gilt die entsprechende Zeit als Arbeitszeit.
+2 Es besteht kein Anspruch auf Sitzungsgelder.
 
-1 Mitarbeiterinnen und Mitarbeiter, die in Ausübung ihrer Funktion an Behörden-, Kommissions- oder
-Ausschusssitzungen teilnehmen müssen, haben innerhalb ihrer ordentlichen Arbeitszeit keinen Anspruch auf
-Sitzungsgelder; die entsprechende Zeit gilt als Arbeitszeit.
-2 Wenn solche Sitzungen über 18.00 Uhr hinaus fortdauern, steht den Mitarbeiterinnen und Mitarbeitern ab 18.00 Uhr
-
-für jede angefangene halbe Stunde eine anteilsmässige Entschädigung gemäss Art. 50 des Entschädigungsgesetzes 6
-zu. Die Zeit nach 18.00 Uhr gilt nicht als Arbeitszeit. 12
 § 26
 
 2. als Behördenmitglied
 
 1 Mitarbeiterinnen und Mitarbeiter, die einer auf Amtsdauer gewählten kantonalen Behörde oder Kommission als
-Mitglieder angehören und als solche während ihrer Arbeitszeit an Sitzungen teilnehmen müssen, haben Anspruch auf
-die Entschädigungen gemäss Behördenverordnung 6 . Die Zeit gilt als Arbeitszeit.
+Mitglieder angehören und als solche an Sitzungen teilnehmen müssen, haben Anspruch auf die Entschädigungen
+gemäss dem Entschädigungsgesetz 6 . Die Zeit gilt als bezahlte Abwesenheit. 15
 2 Die durch die Beanspruchung als Behördenmitglied entstehende Überzeit darf weder durch eine zusätzliche
 Entschädigung noch durch Freizeit ausgeglichen werden.
 
@@ -355,23 +351,24 @@ Mitarbeiterinnen und Mitarbeiter beziehen für berufliche Inanspruchnahme:
 1. 13
 2.
 
-§ 28
-
-innerhalb des Kantons Fr. 22.-, wenn auswärts das Mittagessen eingenommen werden muss;
+innerhalb des Kantons Fr. 22.–, wenn auswärts das Mittagessen eingenommen werden muss;
 
 ausserhalb des Kantons:
+
+§ 28
+
 a)
 
-eine Spesenentschädigung von Fr. 10.- je Halbtag;
+eine Spesenentschädigung von Fr. 10.– je Halbtag;
 
 b)
 
-eine Spesenentschädigung von Fr. 30.- je auswärts eingenommene Hauptmahlzeit, wenn diese nicht von der
+eine Spesenentschädigung von Fr. 30.– je auswärts eingenommene Hauptmahlzeit, wenn diese nicht von der
 Arbeitgeberin beziehungsweise vom Arbeitgeber oder Dritten übernommen wird;
 
 c)
 
-eine Entschädigung von Fr. 100.-, sofern auswärts übernachtet werden muss und die Kosten nicht von der
+eine Entschädigung von Fr. 100.–, sofern auswärts übernachtet werden muss und die Kosten nicht von der
 Arbeitgeberin beziehungsweise vom Arbeitgeber oder Dritten übernommen werden; kostet die Übernachtung
 mit dem Frühstück mehr, können die tatsächlichen Kosten in Rechnung gestellt werden.
 Reiseentschädigung
@@ -387,12 +384,12 @@ bei Benützung der öffentlichen Verkehrsmittel die Fahrkarte zweiter Klasse;
 bei Benützung von Privatfahrzeugen je Fahrkilometer:
 a)
 
-Auto Fr. -.70
+Auto Fr. –.70
 Mit dieser Entschädigung sind auch Parkplatzgebühren abgegolten.
 
 b)
 
-Motorrad Fr. -.25
+Motorrad Fr. –.25
 
 2 Für die Benützung von Privatfahrzeugen ausserhalb des Kantons wird die Entschädigung gemäss Abs. 1 Ziff. 2 bis
 höchstens 20 Fahrkilometer ab Kantonsgrenze entrichtet, mit Ausnahme der Fälle, in denen mehrere Personen sich mit
@@ -403,7 +400,7 @@ Zweckmässigkeitsgründen bewilligt wird.
 3 Der Regierungsrat kann anstelle der Entschädigung je Fahrkilometer eine Pauschalentschädigung ausrichten.
 4 Mitarbeiterinnen und Mitarbeitern ab Lohnband 8 wird die Fahrkarte erster Klasse vergütet.
 5 Die Arbeitgeberin oder der Arbeitgeber vergütet Mitarbeiterinnen und Mitarbeitern das Halbpreis-Abonnement, wenn
-sie je Kalenderjahr durchschnittlich für mehr als die Kosten des Abonnementes aus beruflichen Gründen die öffentlichen
+sie je Kalenderjahr durchschnittlich für mehr als die Kosten des Abonnements aus beruflichen Gründen die öffentlichen
 Verkehrsmittel benützen müssen.
 
 V.
@@ -464,6 +461,7 @@ Beendigung des Dienstes der Arbeitgeberin oder dem Arbeitgeber unterschrieben zu
 
 Freiwillige Militär- oder Bevölkerungsschutzdienste bedürfen der Bewilligung durch den Regierungsrat, sofern hiefür nicht
 Ferien oder Kompensationszeit eingesetzt werden kann. Für bewilligte freiwillige Dienstleistungen wird keine Entlöhnung
+
 entrichtet.
 § 33
 
@@ -500,7 +498,7 @@ beziehungsweise 20. Anstellungsjahr wie folgt:
 Gradzulagen für Polizeigefreite
 
 Bis zur Änderung der Polizeiverordnung wird den Gefreiten des Polizeikorps eine jährliche Gradzulage in der Höhe von
-Fr. 1200.- entrichtet.
+Fr. 1200.– entrichtet.
 § 37
 
 Inkrafttreten
@@ -538,7 +536,7 @@ NG 165.112
 
 6
 
-NG 161.3 (früher Behördenverordnung)
+NG 161.3
 
 7
 
@@ -571,3 +569,7 @@ Fassung gemäss Regierungsratsbeschluss vom 12. November 2002, A 2002, 1858; in 
 14
 
 Fassung gemäss Regierungsratsbeschluss vom 17. Dezember 2002, A 2002, 2061; in Kraft seit 1. Januar 2003
+
+15
+
+Fassung gemäss Regierungsratsbeschluss vom 13. November 2007, A 2007, 1873; in Kraft seit 1. Januar 2008
