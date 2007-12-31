@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.341"
 title: "Gesetz über die amtliche Vermessung"
 lang: "de"
-version: "1996-09-01"
-source: "https://www.lexfind.ch/tolv/120816/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/120831/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21866"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetz
 über die amtliche Vermessung (AVG)
 Der Grosse Rat des Kantons Bern,
 gestützt auf die Verordnung des Bundesrates vom 18. November 1992 über die amtliche Vermessung [SR
-211.432.2] ,
+211.432.2],
 auf Antrag des Regierungsrates,
 beschliesst:
 1. Allgemeines
@@ -42,10 +42,13 @@ Art. 4
 Vermessungsaufsicht
 Die Aufsicht über die amtliche Vermessung wird durch die zuständige Organisationseinheit der Bau-,
 Verkehrs- und Energiedirektion ausgeübt.
-Art. 5
-Vermessungsprogramm
-Die kantonale Vermessungsaufsicht vereinbart mit dem Bund ein jährliches sowie ein langfristiges
-Programm der Vermessungsvorhaben.
+Art. 5 [Fassung vom 28. 11. 2006]
+Programmvereinbarungen
+1 Die kantonale Vermessungsaufsicht erarbeitet zusammen mit den Gemeinden ein Realisierungskonzept
+
+für die amtliche Vermessung.
+2 Das Realisierungskonzept bildet die Grundlage für die Programmvereinbarung mit dem Bund.
+
 Art. 6
 Arbeitsvergabe
 1 Der Regierungsrat regelt durch Verordnung die Vergabe von Vermarkungsarbeiten, von Arbeiten der
@@ -57,9 +60,9 @@ ausführt.
 3 Sie genehmigt die Entschädigungen für Arbeiten, die nicht auf dem Submissionsweg vergeben werden.
 
 Vorbehalten bleibt die Genehmigung des Bundes.
+
 Art. 7
 Ausgabenbewilligungen
-
 1 Ausgaben der Gemeinde für die amtliche Vermessung bewilligt der Gemeinderat.
 2 Ausgaben für weitergehende Genauigkeitsanforderungen (Art. 2) und für Beiträge an die
 
@@ -87,9 +90,9 @@ Polizeiorgane der Gemeinde und des Kantons zur Verfügung.
 Art. 10
 Lage- und Höhenfixpunkte
 1. Duldungspflicht
-1 Die Grundeigentümerinnen und Grundeigentümer haben die Errichtung, die Sicherung und den Unterhalt
+1 Die Grundeigentümerinnen und Grundeigentümer haben die Errichtung, die Sicherung und den
 
-von Lage- und Höhenfixpunkten nach vorheriger Anzeige unentgeltlich zu dulden.
+Unterhalt von Lage- und Höhenfixpunkten nach vorheriger Anzeige unentgeltlich zu dulden.
 2 Kulturschaden ist zu ersetzen.
 3 Lage- und Höhenfixpunkte können im Grundbuch angemerkt werden.
 
@@ -115,10 +118,10 @@ betroffenen Gemeinden und der Genehmigung durch die Bau-, Verkehrs- und Energied
 2 Der Regierungsrat legt den Verlauf der Gemeindegrenzen fest, wenn sich die betroffenen Gemeinden
 
 nicht einigen oder wenn der Grenzverlauf nicht genehmigt werden kann.
-3 Veränderungen von Gemeindegrenzen richten sich nach den Bestimmungen der Kantonsverfassung und
 
-der Gemeindegesetzgebung. Auf Antrag einer Gemeinde kann der Regierungsrat die Korrektur einer
+3 Veränderungen von Gemeindegrenzen richten sich nach den Bestimmungen der Kantonsverfassung
 
+und der Gemeindegesetzgebung. Auf Antrag einer Gemeinde kann der Regierungsrat die Korrektur einer
 unzweckmässigen Gemeindegrenze anordnen.
 Art. 14
 Kantonsgrenzen
@@ -145,11 +148,11 @@ Grundbuches, der früheren Erwerbstitel und der bestehenden Dienstbarkeitsvertr�
 mitzuwirken, nicht nach, haften sie für die daraus entstehenden Mehrkosten.
 Art. 17
 2. In extensiv genutzten Gebieten
-1 In extensiv genutzten Landwirtschafts- und Forstwirtschaftsgebieten im Berggebiet gemäss
+1 In extensiv genutzten Landwirtschafts- und Forstwirtschaftsgebieten im Berg- und Sömmerungsgebiet
 
-Viehwirtschaftskataster, in Alp- und Weidegebieten sowie in unproduktiven Gebieten können die Grenzen
-zusammen mit einem verbalen Beschrieb auf Plänen, Luftbildern oder andern geeigneten Unterlagen
-festgestellt werden.
+gemäss landwirtschaftlichem Produktionskataster (Zone III) [Fassung vom 28. 11. 2006] , in Alp- und
+Weidegebieten sowie in unproduktiven Gebieten können die Grenzen zusammen mit einem verbalen
+Beschrieb auf Plänen, Luftbildern oder andern geeigneten Unterlagen festgestellt werden.
 2 Bei unklaren Verhältnissen findet ausnahmsweise eine Feldbegehung statt.
 
 Art. 18
@@ -180,12 +183,17 @@ a
 in zusammenlegungsbedürftigen Gebieten,
 
 b
-c
-d
 
 in Gebieten, wo die Grenzzeichen dauernd gefährdet sind,
-in Landwirtschafts- und Forstwirtschaftsgebieten im Berggebiet gemäss Viehwirtschaftskataster,
-in Alp- und Weidegebieten sowie in unproduktiven Gebieten,
+
+c
+
+in Landwirtschafts- und Forstwirtschaftsgebieten im Berg- und Sömmerungsgebiet gemäss
+landwirtschaftlichem Produktionskataster (Zone III) [Fassung vom 28. 11. 2006] , in Alp- und
+Weidegebieten sowie in unproduktiven Gebieten,
+
+d
+
 zwischen der Fahrbahn einer Strasse und dem Gehweg oder zwischen zwei Strassen.
 
 Art. 21
@@ -213,10 +221,11 @@ Kosten
 
 Grundeigentümer. Vorbehalten bleiben die Absätze 3 und 4.
 2 Kostenpflichtig ist, wem das Grundstück im Zeitpunkt der Kostenverfügung gehört.
-3 Der Kanton gewährt der Gemeinde für die Vermarkung von Landwirtschafts- und Forstgebieten im
+3 Der Kanton gewährt der Gemeinde für die Vermarkung der Hoheits- und Eigentumsgrenzen von
 
-Berggebiet gemäss Viehwirtschaftskataster, von Alp- und Weidegebieten sowie von unproduktiven
-Gebieten Beiträge von 20 Prozent an die vom Bund als anrechenbar bezeichneten Kosten.
+Landwirtschafts- und Forstgebieten im Berg- und Sömmerungsgebiet gemäss landwirtschaftlichem
+Produktionskataster (Zone III) Beiträge von 30 Prozent an die vom Bund als anrechenbar bezeichneten
+Kosten. [Fassung vom 28. 11. 2006]
 4 Die Gemeinde kann an die Vermarkungskosten Beiträge leisten.
 
 3. Ersterhebung und Erneuerung
@@ -236,6 +245,7 @@ schliesst sie mit einem Dritten einen öffentlichrechtlichen Vermessungsvertrag 
 Vermessungsaufsicht.
 Art. 26
 Zeitpunkt, Ausführung
+
 1 Die kantonale Vermessungsaufsicht bestimmt im Rahmen der Vermessungsprogramme und im
 
 Einvernehmen mit der Gemeinde den Zeitpunkt der einzelnen Vermessungen.
@@ -270,6 +280,40 @@ Art. 29
 Kosten
 1 Der Kanton trägt die Kosten für das Erheben und Erneuern der Lage- und Höhenfixpunkte 2.
 2 Die Gemeinde trägt die übrigen Kosten für Ersterhebung und Erneuerung.
+3 Der Kanton gewährt der Gemeinde folgende Beiträge an die vom Bund als anrechenbar bezeichneten
+
+Kosten: [Absatz 3 eingefügt am 28. 11. 2006]
+a
+
+Ersterhebung und Neuerhebung
+1. für überbaute Gebiete und Bauzonen (Zone I): 35 Prozent,
+2. für Landwirtschafts- und Forstwirtschaftsgebiete im Talgebiet gemäss
+landwirtschaftlichem Produktionskataster (Zone II): 45 Prozent,
+3. für Landwirtschafts- und Forstwirtschaftsgebiete im Berg- und Sömmerungsgebiet
+gemäss landwirtschaftlichem Produktionskataster (Zone III): 45 Prozent.
+
+b
+
+Erneuerung
+1. für überbaute Gebiete und Bauzonen (Zone I): 15 Prozent,
+2. für Landwirtschafts- und Forstwirtschaftsgebiete im Talgebiet gemäss
+landwirtschaftlichem Produktionskataster (Zone II): 20 Prozent,
+3. für Landwirtschafts- und Forstwirtschaftsgebiete im Berg- und Sömmerungsgebiet
+gemäss landwirtschaftlichem Produktionskataster (Zone III): 30 Prozent.
+
+c
+
+Güterzusammenlegungen
+1. für überbaute Gebiete und Bauzonen (Zone I): 20 Prozent,
+2. für Landwirtschafts- und Forstwirtschaftsgebiete im Talgebiet gemäss
+landwirtschaftlichem Produktionskataster (Zone II): 30 Prozent,
+3. für Landwirtschafts- und Forstwirtschaftsgebiete im Berg- und Sömmerungsgebiet
+gemäss landwirtschaftlichem Produktionskataster (Zone III): 30 Prozent.
+
+4 Für Massnahmen, die infolge von Naturereignissen vorgenommen werden und einer Ersterhebung
+
+gleichkommen, werden die Ansätze für die Ersterhebung und Vermarkung sinngemäss angewendet.
+[Eingefügt am 28. 11. 2006]
 
 4. Nachführung
 Art. 30
@@ -318,6 +362,7 @@ ist die damit beauftragte Geometerin beziehungsweise der Geometer verantwortlich
 
 Aktenübergabe.
 Art. 35
+
 Meldewesen
 1 Die Eröffnung der Bauentscheide an die Nachführungsgeometerin oder den Nachführungsgeometer
 
@@ -340,14 +385,12 @@ anzubringen oder zu rekonstruieren.
 
 festgestellt werden, wenn die betroffenen Grundeigentümerinnen oder Grundeigentümer damit
 einverstanden sind.
-Art. 37
+Art. 37 [Fassung vom 28. 11. 2006]
 Kosten
 1. Periodische Nachführung sowie Nachführung der Lage- und Höhenfixpunkte 2
-1 Die Gemeinden und der Kanton tragen die nach Abzug der Bundesbeiträge verbleibenden Kosten der
-
-periodischen Nachführung je zur Hälfte.
-2 Für die Nachführung der Lage- und Höhenfixpunkte 2 trägt der Kanton die Kosten allein.
-
+Der Kanton trägt die nach Abzug der Bundesbeiträge verbleibenden Kosten der periodischen
+Nachführung, der Nachführung der Lage- und Höhenfixpunkte 2 und der besonderen Anpassungen von
+aussergewöhnlich hohem nationalem Interesse.
 Art. 38
 2. Übrige Nachführungsarbeiten
 1 Die Nachführungsgeometerin oder der Nachführungsgeometer sowie die Dienststellen für Vermessung
@@ -356,14 +399,17 @@ setzen die Kosten für ihre Nachführungsarbeiten gemäss Gebührentarif durch V
 2 Gebührenpflichtig sind
 
 a
-b
-
-c
 
 die Auftraggeberin oder der Auftraggeber für Änderungen an Grundstücksgrenzen, das
 Anbringen und die Rekonstruktion von Grenzzeichen,
+
+b
+
 die Bewilligungsnehmerin oder der Bewilligungsnehmer für die Nachführung der Bauten, der
 Anlagen, der Rodungen und der Aufforstungen,
+
+c
+
 die Gemeinde für die Nachführung der Bauten und der Anlagen, die gestützt auf eine
 Plangenehmigung erstellt worden sind oder für die eine Bewilligung fehlt.
 
@@ -421,7 +467,6 @@ und der Gemeinde mit eigener Dienststelle für Vermessung.
 7. Rechtspflege und Vollzug
 Art. 45
 Rechtspflege
-
 Verfügungen, die gestützt auf dieses Gesetz und seine Ausführungsvorschriften erlassen werden, können
 nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege angefochten werden.
 Art. 46
@@ -430,19 +475,28 @@ Verordnungen des Regierungsrates
 2 Er regelt insbesondere
 
 a
-b
-c
-d
-e
 
 die Gebühren für die laufende Nachführung sowie für die Abgabe von Auszügen und
 Auswertungen der amtlichen Vermessung,
+
+b
+
 die Rechte und Pflichten der Nachführungsgeometerin oder des Nachführungsgeometers,
+
+c
+
 den Direktzugriff auf die Daten der amtlichen Vermessung mit Informatikhilfsmitteln,
+
+d
+
 die Bestimmung zusätzlicher Informationsebenen,
+
+e
+
 die Abrechnung der Gebühren für die Bewilligung der gewerblichen Nutzung.
 
 8. Übergangs- und Schlussbestimmungen
+
 Art. 47
 Streitige Grenzen
 1 Die Grundbuchverwalterin oder der Grundbuchverwalter kann Eigentümerinnen und Eigentümern von
@@ -487,7 +541,6 @@ beauftragen.
 2 Die Kosten für die Nachführung und den Unterhalt trägt der Kanton.
 
 Art. 51
-
 Teilung und Vereinigung von Liegenschaften im unvermessenen Gebiet
 Die Grundbuchverwalterin oder der Grundbuchverwalter darf die Teilung oder Vereinigung von
 Liegenschaften innerhalb der Bauzone, die noch nicht vermessen sind, im Grundbuch nur vornehmen,
@@ -504,6 +557,7 @@ sofern die Vermessungsverträge vor Inkrafttreten dieses Gesetzes abgeschlossen 
 Gemeinde dem Kanton innert vier Jahren seit Inkrafttreten dieses Gesetzes in vier gleichen Raten
 zurückzuzahlen.
 Art. 53
+
 Nachführung von Vermessungen alter Ordnung
 Für die Nachführung von Vermessungswerken, die nach alter Ordnung ausgeführt worden sind, gelten die
 bisherigen technischen Vorschriften.
@@ -511,6 +565,7 @@ Art. 54
 Änderungen eines Erlasses
 Das Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches vom 28. Mai 1911 [BSG
 211.1] (EGzZGB) wird wie folgt geändert:
+
 Art. 55
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
@@ -540,11 +595,14 @@ Im Namen des Grossen Rates
 Der Vizepräsident: Kaufmann
 Der Staatsschreiber: Nuspliger
 RRB Nr. 1775 vom 3. Juli 1996:
-
 Inkraftsetzung auf den 1. September 1996.
 Ausgenommen bleiben Artikel 8 Absatz 2, Artikel 32, Artikel 33, Artikel 38, Artikel 52 Absätze 2 und 3,
 Artikel 54 letzter Satzteil («Art. 131 Aufgehoben.») sowie Artikel 55 Ziffer 3 und 5.
 Diese Artikel werden auf den 1. Januar 1998 in Kraft gesetzt.
 Durch das Eidgenössische Justiz- und Polizeidepartement genehmigt am 28. Mai 1996
 Anhang
-15. 1. 1996 G BAG 96-60, in Kraft am 1. 9. 1996
+15.1.1996 G
+BAG 96–60, in Kraft am 1. 9. 1996
+Änderungen
+28.11.2006 G
+BAG 07–89, in Kraft am 1. 1. 2008
