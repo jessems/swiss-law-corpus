@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "162.11"
 title: "Geschäftsordnung des Verwaltungsgerichtes"
 lang: "de"
-version: "2004-04-09"
-source: "https://www.lexfind.ch/tolv/103646/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/103649/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19962"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Fassung gemäss Änderung vom 31. Okt. 1996 (GS 25, 451); in Kraft am 28. Nov. 1
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 10. 4. 2008 – 4
 
 162.11
 §2
@@ -57,7 +57,8 @@ Dem Gesamtgericht obliegen folgende Geschäfte:
 2. Bestellung der Kammern und Wahl je eines Vorsitzenden der einzelnen
 Kammern sowie Bezeichnung der Einzelrichter, wo die Gesetzgebung
 dies vorsieht;2)
-3. Wahl der Gerichtsschreiber, des Kanzleivorstehers und des Kanzleipersonals sowie Wahrnehmung der Aufsicht gemäss Verantwortlichkeitsgesetz;
+3. Wahl der Gerichtsschreiber, des Generalsekretärs und des Kanzleipersonals
+sowie Wahrnehmung der Aufsicht gemäss Verantwortlichkeitsgesetz;3)
 4. Erlass der Geschäftsordnung;
 5. Erlass der Verordnung über die Gebühren;
 6. Verabschiedung des Voranschlages zuhanden des Regierungsrates;
@@ -70,7 +71,7 @@ des Besoldungsgesetzes nach Anhörung des Personalamtes;
 Für die Behandlung von Verwaltungsgeschäften ist das Gesamtgericht
 bei Anwesenheit von mindestens fünf Richtern beschlussfähig.
 Die Wahl der Beamten und Angestellten erfolgt nach den Vorschriften von
-§ 26 des Kantonsratsbeschlusses über die Geschäftsordnung des Regierungsrates3).
+§ 26 des Kantonsratsbeschlusses über die Geschäftsordnung des Regierungsrates4).
 §4
 4. Organisation
 1
@@ -82,6 +83,8 @@ Das Verwaltungsgericht bestimmt aus seiner Mitte folgende Kammern:
 Fassung gemäss Änderung vom 7. Nov. 1991 (GS 24, 21).
 Fassung gemäss Änderung vom 31. Okt. 1996 (GS 25, 451); in Kraft am 28. Nov. 1996.
 3)
+Fassung gemäss Änderung vom 23. Okt. 2007 (GS 29, 681); in Kraft am 1. Jan. 2008.
+4)
 BGS 151.1
 1)
 2)
@@ -130,7 +133,7 @@ Ziff. 3 a.F. aufgehoben durch Änderung vom 31. Okt. 1966 (GS 25, 451); Ziff. 4 
 2)
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 10. 4. 2008 – 4
 
 162.11
 3. als Versicherungsgericht die Klagen aus dem Gebiet der eidgenössischen
@@ -138,7 +141,7 @@ Sozialversicherung, für deren Beurteilung das Bundesrecht eine einzige
 kantonale Gerichtsbehörde vorschreibt (§ 82 des Verwaltungsrechtspflegegesetzes).1)
 § 7bis 2)
 d) Fürsorgerechtliche Kammer
-Die fürsorgerechtliche Kammer beurteilt Beschwerden wegen fürsorgerischer Freiheitsentziehung.
+Die fürsorgerechtliche Kammer beurteilt Beschwerden wegen fürsorgerischer Freiheitsentziehung und Zwangsmassnahmen im Gesundheitswesen.
 §8
 6. Beurteilung
 1
@@ -163,7 +166,7 @@ Rechtsbeistandes gemäss § 27 des Verwaltungsrechtspflegegesetzes;
 7. Die Erledigung der anfallendenVerwaltungsgeschäfte, soweit diese nicht
 in die Zuständigkeit des Gesamtgerichtes fallen.3)
 Fassung gemäss Änderung vom 31. Okt. 1996 (GS 25, 451); in Kraft am 28. Nov. 1996.
-Eingefügt durch Änderung vom 7. Nov. 1991 (GS 24, 21).
+Fassung gemäss Änderung vom 23. Okt. 2007 (GS 29, 681); in Kraft am 1. Jan. 2008.
 3)
 Fassung gemäss Änderung vom 7. Nov. 1991 (GS 24, 21).
 1)
@@ -213,12 +216,12 @@ Fassung gemäss Änderung vom 31. Okt. 1996 (GS 25, 451); in Kraft am 28. Nov. 1
 Fassung gemäss Änderung vom 7. Nov. 1991 (GS 24, 21).
 
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 10. 4. 2008 – 4
 
 162.11
 2
-Der Vorsteher der Verwaltungsgerichtskanzlei und die weiteren Gerichtsschreiber sind dem Präsidenten unterstellt. Der Kanzleivorsteher leitet
-die gesamte Tätigkeit der Kanzlei und ist Gerichtsschreiber des Gesamtgerichtes.
+Der Generalsekretär und die weiteren Gerichtsschreiber sind dem Präsidenten unterstellt. Der Generalsekretär leitet die gesamte Tätigkeit der
+Kanzlei und ist Gerichtsschreiber des Gesamtgerichtes.1)
 
 § 14
 11. Rechnungswesen
@@ -231,7 +234,8 @@ beim Gericht zu arbeiten wünschen.
 2
 Die Auditoren können im Verfahren vor Einzelrichter und im Beweisverfahren zur Protokollführung beigezogen werden.
 3
-Die Vorschriften der Geschäftsordnung des Obergerichtes für die Gerichtskanzlei, die die Auditoren betreffen, sind sinngemäss anwendbar.1)
+Die Vorschriften der Geschäftsordnung des Obergerichtes für die Gerichtskanzlei, die die Auditoren betreffen, sind sinngemäss anwendbar.2)
+
 B. Geschäftsgang
 § 16
 1. Überwachung der Geschäftsführung
@@ -248,9 +252,11 @@ Der Präsident trifft die zur Leitung des Verfahrens notwendigen Verfügungen, i
 Verwaltungsrechtspflegegesetzes;
 2. Auferlegung eines Kostenvorschusses gemäss § 26 des Verwaltungsrechtspflegegesetzes;
 1)
+2)
 
 6
 
+Fassung gemäss Änderung vom 23. Okt. 2007 (GS 29, 681); in Kraft am 1. Jan. 2008.
 BGS 161.113
 
 162.11
@@ -295,7 +301,7 @@ Fehlende Ausfertigungen werden nachverlangt oder auf Kosten der Partei erstellt.
 Fassung gemäss Änderung vom 31. Okt. 1996 (GS 25, 451); in Kraft am 28. Nov. 1996.
 
 7
-2. A. – 1. 1. 2007 – 0
+2. A. – 10. 4. 2008 – 4
 
 162.11
 § 23
@@ -387,7 +393,7 @@ Offenkundige Versehen, wie Schreibfehler, Rechnungsirrtümer und irrige
 Bezeichnung der Parteien, werden vom Gerichtsschreiber im Einverständnis
 mit dem Präsidenten und unter Mitteilung an die Parteien berichtigt.
 9
-2. A. – 1. 1. 2007 – 0
+2. A. – 10. 4. 2008 – 4
 
 162.11
 § 33
