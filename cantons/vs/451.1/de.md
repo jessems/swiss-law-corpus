@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "451.1"
 title: "Gesetz über den Natur- und Heimatschutz"
 lang: "de"
-version: "2000-10-01"
-source: "https://www.lexfind.ch/tolv/94609/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/94612/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18760"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Gesetz
 über den Natur- und Heimatschutz
 vom 13. November 1998
-
+______________________________________________________________
 Der Grosse Rat des Kantons Wallis
 eingesehen die Bundesgesetzgebung über den Natur- und Heimatschutz;
 eingesehen die Artikel 31, Absatz 1, 42 und 69 bis 71 der Kantonsverfassung;
@@ -127,8 +127,7 @@ b) andere wertvolle Objekte häuslicher, landwirtschaftlicher, handwerklicher
 und sozialer Tradition sowie der industriellen und touristischen Entwicklung;
 c) Bauten und Einrichtungen, welche als charakteristische Elemente den Wert
 einer Landschaft ausmachen;
-d) Denkmäler und geschichtliche Stätten, die aufgrund ihrer architektonischen, künstlerischen, historischen oder wissenschaftlichen Bedeutung
-oder wegen ihres Aufbaus, ihrer Ausstattung und Umgebung erhaltenswert
+d) Denkmäler und geschichtliche Stätten, die aufgrund ihrer architektonischen, künstlerischen, historischen oder wissenschaftlichen Bedeutung oder wegen ihres Aufbaus, ihrer Ausstattung und Umgebung erhaltenswert
 sind;
 e) Objekte des archäologischen Erbes sowie dessen Standorte mit bekannten
 oder vermuteten Überresten und Fundgegenständen inklusive ihre nähere
@@ -308,7 +307,7 @@ des Natur- und Heimatschutzes.
 
 Er kann im Rahmen seiner Aufgaben Studien unterstützen, in Auftrag geben
 oder selber durchführen.
-Art. 23
+Art. 231
 Entschädigungen der Eigentumsbeschränkung
 1
 Die öffentlich-rechtlichen Eigentumsbeschränkungen, die sich aus diesem
@@ -318,39 +317,45 @@ b) wenn ein solcher Anspruch im Gesetz ausdrücklich vorgesehen ist.
 2
 Für die Festsetzung des massgebenden Zeitpunkts, der Verzinsung, der Verjährung der Ansprüche und der Rückerstattungspflicht sind die entsprechenden Bestimmungen des Strassengesetzes anwendbar.
 3
-Der Kanton trägt die nach Abzug der Bundesbeiträge für Objekte von nationaler und kantonaler Bedeutung anfallenden Kosten. Er kann die Gemeinden
-zu einer Beteiligung bis 40 Prozent der Restkosten verpflichten unter Berücksichtigung ihrer Finanzkraft, ihrer Gesamtbelastung durch den Natur- und
-Heimatschutz und des konkreten Kostenbetrages.
+Der Kanton trägt die Kosten für Objekte von nationaler und kantonaler Bedeutung. Er kann die Gemeinden zu einer Beteiligung bis 40 Prozent der anerkannten Kosten verpflichten unter Berücksichtigung der Bedeutung und der
+Qualität der Projekte, ihrer Gesamtbelastung durch Massnahmen des Naturund Heimatschutzes, des Denkmalschutzes und der Archäologie sowie des
+konkreten Kostenbetrages.
 4
-Die Gemeinden tragen die nach Abzug der Bundes- und Kantonsbeiträge
-anfallenden Kosten für Objekte kommunaler Bedeutung. Der kantonale Anteil
-kann maximal 40 Prozent der Restkosten gemäss den im Absatz 3 genannten
-Bedingungen betragen.
-Art. 24
+Die Gemeinden tragen die Kosten für Objekte von kommunaler Bedeutung.
+Der Kanton kann sich gemäss den in Absatz 3 genannten Bedingungen an den
+Restkosten bis höchstens 70 Prozent der anerkannten Kosten beteiligen.
+5
+Die kantonale Subvention enthält die Beteiligungen des Bundes und wird auf
+der Grundlage eines Leistungsauftrags oder einer Verfügung gewährt. Sie
+kann als Pauschalsubvention aus gesprochen werden.
+Art. 241
 Subventionen
 1
-Der Kanton gewährt Abgeltungen bis maximal 50 Prozent der anerkannten
+Der Kanton gewährt Abgeltungen bis maximal 100 Prozent der anerkannten
 Kosten:
 a) für den Erwerb von Grundstücken und dinglichen Rechten zur Sicherstellung von Schutzobjekten;
 b) für die Schaffung, Erhaltung, den Unterhalt, die Instandstellung und Wiederherstellung geschützter oder schutzwürdiger Objekte;
 c) für die Aufsichts- und Kontrollkosten in Schutzgebieten;
-d) für die Erarbeitung von Schutzplänen und Studien;
+d) für die Erarbeitung von Studien und Schutzplänen;
 e) für die Erforschung und Dokumentierung der nach diesem Gesetz geschützten oder schutzwürdigen Objekte;
 f) für andere vom Bund mit Abgeltung unterstützte und diesem Gesetz entsprechende Massnahmen.
 2
-Der Kanton kann Finanzhilfen bis maximal 40 Prozent der anerkannten Kosten gewähren:
+Der Kanton kann Finanzhilfen bis maximal 100 Prozent der anerkannten
+Kosten gewähren:
 a) für die Öffentlichkeitsarbeit und für wichtige Publikationen;
 b) für notwendige Einrichtungen und Ausstattungen zur Erhaltung geschützter oder schutzwürdiger Stätten und Bauten;
 c) für andere vom Bund mit Finanzhilfen unterstützte und den Zielen dieses
 Gesetzes entsprechende Massnahmen.
 3
 Die Ausrichtung von Kantonsbeiträgen kann von der Bedingung abhängig
-gemacht werden, dass die Gemeinden bis zu 40 Prozent der anerkannten Kosten und interessierte Dritte bis zu 20 Prozent der anerkannten Kosten übernehmen.
+gemacht werden, dass die Gemeinden bis zu 40 Prozent der anerkannten Kos-
 
 451.1
--84
-
-Die Beteiligung des Kantons kann ausnahmsweise erhöht werden, wenn davon die Höhe der Bundesbeiträge abhängt.
+-8ten und interessierte Dritte bis zu 20 Prozent der anerkannten Kosten übernehmen.
+4
+Die kantonale Subvention enthält die Beteiligungen des Bundes und wird auf
+der Grundlage eines Leistungsauftrags oder einer Verfügung gewährt. Sie
+kann als Pauschalsubvention aus gesprochen werden.
 5
 Die Beiträge können mit der Anmerkung der Schutz- und Unterhaltspflichten
 im Grundbuch oder anderen Garantien verbunden werden.
@@ -394,15 +399,16 @@ Darin einzulegen sind namentlich Ersatzzahlungen, Bussen, Rückerstattungen von 
 3
 Die Fondsmittel und deren Zinsen zu den gängigen Ansätzen sind zweckgebunden.
 
+451.1
+-9-
+
 6. Abschnitt: Pflichten bei der Erfüllung öffentlicher Aufgaben
 Art. 29
 Öffentliche Aufgaben
 1
 Als öffentliche Aufgabe im Sinne dieses Gesetzes gelten Tätigkeiten der
 Gemeinden und des Kantons, namentlich:
-
-451.1
--9a) die Raumplanung;
+a) die Raumplanung;
 b) die Projektierung, Errichtung, Veränderung sowie der Unterhalt und die
 Nutzung von Bauten und Anlagen;
 c) die Erteilung von Bewilligungen und Konzessionen;
@@ -445,12 +451,12 @@ durch die Einleitung der entsprechenden Verfahren zu sichern.
 2
 Das öffentliche Personal, das mit Aufgaben dieses Gesetzes betraut ist, hat
 die Pflicht, Verstösse gegen die Natur- und Heimatzschutzgesetzgebung der
-zuständigen Dienststelle anzuzeigen.
-3
-Der Kanton und die Gemeinden können für die Aufsicht in bestimmten Gebieten Hilfsaufseher ernennen.
 
 451.1
-- 10 Art. 33
+- 10 zuständigen Dienststelle anzuzeigen.
+3
+Der Kanton und die Gemeinden können für die Aufsicht in bestimmten Gebieten Hilfsaufseher ernennen.
+Art. 33
 Vollziehungsmassnahmen
 1
 Die zuständigen Dienststellen sind ermächtigt, Arbeiten einzustellen, die der
@@ -498,12 +504,12 @@ Rechtsmittel
 Verwaltungsentscheide des Departements und der Gemeinden können beim
 Staatsrat angefochten werden. Die Entscheide des Staatsrates können mittels
 Beschwerde an das Kantonsgericht weitergezogen werden. Das Verfahren
-wird durch das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege geregelt.
-2
-Der Staatsrat, bzw. die Gemeinden, haben in den sie betreffenden Angelegenheiten Parteirechte. Die zuständigen Dienststellen sind anzuhören.
 
 451.1
-- 11 Art. 37
+- 11 wird durch das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege geregelt.
+2
+Der Staatsrat, bzw. die Gemeinden, haben in den sie betreffenden Angelegenheiten Parteirechte. Die zuständigen Dienststellen sind anzuhören.
+Art. 37
 Kompetenzendelegation
 Für Entscheide von beschränktem Umfang können die kantonalen Behörden
 die ihnen in diesem Gesetz erteilten Kompetenzen bereich- oder fallweise an
@@ -539,16 +545,34 @@ Art. 40: « 24 NHG» und «24a NHG» sind gestrichen.
 3
 Das Einführungsgesetz zum Zivilgesetzbuch vom 24. März 1998 wird wie
 folgt geändert:
-Art. 215 Abs. 1 litt. a): « und von Artikel 186» sind gestrichen.
+Art. 215 Abs. 1 litt. a): «und von Artikel 186» sind gestrichen.
 Art. 41
 Volksabstimmung und Inkrafttreten
 1
 Das vorliegende Gesetz wird dem fakultativen Referendum unterstellt.
 2
-Der Staatsrat bestimmt den Zeitpunkt des Inkrafttretens1.
-So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 13. November 1998.
+Der Staatsrat bestimmt den Zeitpunkt des Inkrafttretens.
+
+451.1
+- 12 So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 13. November 1998.
 Der Präsident des Grossen Rates: François Gay
 Die Schriftführer: Hans-Peter Constantin, Grégoire Dayer
+Titel und Änderungen
+G über den Natur- und Heimatschutz vom 13.
+November 1998
 1
+Änderung vom 13. September 2007: n.W.: Art.
+23, 24 (gültig bis 31.12.2010)
+a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
-Inkrafttreten am 1. Oktober 2000.
+Publikation
+
+In Kraft
+
+GS/VS 2000, 3
+
+1.10.2000
+
+Abl. Nr. 52/2007
+
+1.1.2008
