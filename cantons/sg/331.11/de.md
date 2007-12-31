@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.11"
 title: "Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung"
 lang: "de"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/74714/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/74715/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14811"
 format: "pdf"
 ---
@@ -126,28 +126,27 @@ Art. 14.9
 1
 Für die Prämienverbilligung werden eingesetzt:
 a) die Beiträge des Bundes;
-b) die vom Bund vorgeschriebenen Mindestleistungen des Kantons.
-2 Der Kantonsrat kann zusätzliche Mittel im Umfang von höchstens 30
-Prozent der vom Bund vorgeschriebenen Mindestleistungen des Kantons
-beschliessen, wenn es die Sicherstellung der Prämienverbilligung erfordert.
+b) ein vom Kantonsrat mit dem Voranschlag festgelegter Kantonsbeitrag.
+2 Bundes- und Kantonsbeitrag einschliesslich der Vergütungen des Kantons
+an die politischen Gemeinden für Prämien und Verzugszinsen nach Art.
+14bis dieses Erlasses betragen im Jahr 2008 zusammen wenigstens 152 und
+höchstens 162 Mio. Franken. Diese Grenzwerte verändern sich in den
+folgenden Jahren im gleichen prozentualen Umfang wie sich der
+Bundesbeitrag gegenüber dem jeweiligen Vorjahr verändert.
 Ersatzleistungen
 Art. 14bis.10
 1
 Schiebt der Versicherer die Übernahme der Kosten für Leistungen auf, weil
 die versicherungspflichtige Person fällige Prämien oder Kostenbeteiligungen
-nicht bezahlt hat,11 übernimmt die politische Gemeinde Prämien und
+nicht bezahlt hat, übernimmt die politische Gemeinde Prämien und
 Kostenbeteiligungen sowie Betreibungskosten und Verzugszinsen, wenn:
 a) die Mittel der versicherungspflichtigen Person für den eigenen
+
 Lebensunterhalt und denjenigen ihrer Familienangehörigen nicht
 ausreichen;
 b) die Zahlungsunfähigkeit der versicherungspflichtigen Person
-
 nachgewiesen ist.
 2 Der Kanton vergütet der politischen Gemeinde die Kosten.
-3
-
-Er trägt die Kosten, soweit der Bund diese nicht als Prämienverbilligung
-anrechnet.
 
 Mitwirkung
 Art. 15.
@@ -157,17 +156,17 @@ Verordnung.
 2
 Sie kann die Versicherer zur Mitwirkung heranziehen.
 Einsprache
-Art. 16.12
+Art. 16.11
 1 Gegen Verfügungen der Sozialversicherungsanstalt kann innert dreissig
 Tagen seit Eröffnung schriftlich Einsprache erhoben werden. Im Übrigen
 werden die Verfahrensbestimmungen der Bundesgesetzgebung über den
-Allgemeinen Teil des Sozialversicherungsrechts13 sachgemäss angewendet.
+Allgemeinen Teil des Sozialversicherungsrechts12 sachgemäss angewendet.
 
 III. Schlussbestimmungen
 Änderung bisherigen Rechts
 a) G über die Verwaltungsrechtspflege
 Art. 17.
-Das Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965 14 wird wie
+Das Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965 13 wird wie
 folgt geändert:
 
 Art. 42 lit. b bis und b ter.
@@ -179,15 +178,14 @@ b ter)Einspracheentscheide der Sozialversicherungsanstalt des
 Kantons St.Gallen über Prämienverbilligungen für
 Versicherte in bescheidenen wirtschaftlichen Verhältnissen;
 Art. 65 lit. a.
-1
-Das Versicherungsgericht beurteilt:
+1 Das Versicherungsgericht beurteilt:
 a)Streitigkeiten nach Art. 57 Abs. 3 sowie Art. 59, 86 und 89
 eidgKVG;
 b) EG zur Bundesgesetzgebung über die Alters-, Hinterlassenen- und
 Invalidenversicherung
 Art. 18.
 Das Einführungsgesetz zur Bundesgesetzgebung über die Alters-,
-Hinterlassenen- und Invalidenversicherung vom 13. Januar 1994 15 wird wie
+Hinterlassenen- und Invalidenversicherung vom 13. Januar 1994 14 wird wie
 folgt geändert:
 Invalidenversicherung
 
@@ -195,25 +193,25 @@ Art. 15.
 1 Die politischen Gemeinden beteiligen sich im Verhältnis ihrer
 Einwohnerzahl zu zwei Fünfteln am kantonalen Beitrag an die
 Leistungen nach der Bundesgesetzgebung über die
-Invalidenversicherung16.
+Invalidenversicherung15.
 Aufhebung bisherigen Rechts
 Art. 19.
 1
 Aufgehoben werden:
-a) das Gesetz über die Krankenversicherung vom 16. Oktober 1966 17;
-b) Art. 36ter Abs. 1 lit. d des Gesundheitsgesetzes vom 28. Juni 1979 18;
+a) das Gesetz über die Krankenversicherung vom 16. Oktober 1966 16;
+b) Art. 36ter Abs. 1 lit. d des Gesundheitsgesetzes vom 28. Juni 1979 17;
 c) Art. 25bis Abs. 2 des Gesetzes über die öffentliche Fürsorge vom 18. Mai
-196419.
+196418.
 Übergangsbestimmungen
 a) Kantonsbeiträge zur Ermässigung der Kinderprämien
-Art. 20.20
+Art. 20.19
 1
 Kantonsbeiträge zur Ermässigung der Kinderprämien werden den nach
 bisherigem Recht beitragsberechtigten Krankenkassen letztmals im Jahr 1995
 ausgerichtet.
 
 b) Kantonsbeiträge für Leistungen an die spitalexterne Krankenpflege
-Art. 21.21
+Art. 21.20
 1 Kantonsbeiträge für Leistungen an die spitalexterne Krankenpflege werden
 den nach bisherigem Recht beitragsberechtigten Krankenkassen letztmals im
 Jahr 1996 ausgerichtet.
@@ -232,11 +230,11 @@ Verena Koller
 Der Staatssekretär:
 Dr. Dieter J. Niedermann
 Landammann und Regierung des Kantons St.Gallen
-erklären:22
+erklären:21
 Das Einführungsgesetz zur Bundesgesetzgebung über die
 Krankenversicherung wurde am 9. November 1995 rechtsgültig, nachdem
 innerhalb der Referendumsfrist vom 9. Oktober 1995 bis 8. November 1995
-kein Begehren um Anordnung einer Volksabstimmung gestellt worden ist.23
+kein Begehren um Anordnung einer Volksabstimmung gestellt worden ist.22
 Das Einführungsgesetz wird ab 1. Januar 1996 angewendet.
 St.Gallen, 21. November 1995
 Der Landammann:
@@ -249,7 +247,9 @@ Dr. Dieter J. Niedermann
 Referendumsfrist rechtsgültig geworden am 9. November 1995; in Vollzug ab
 1. Januar 1996. Geändert durch Abschnitt II Ziff. 9 des V. Nachtrags zur VRP
 vom 23. Januar 2007, nGS 42-55 (sGS 951.1); Nachtrag vom 29. November
-2006, nGS 42-66.
+2006, nGS 42-66; Art. 4 des G über die Umsetzung der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen
+vom 23. September 2007, nGS 43-40 (sGS 813.6).
 2 ABl 1995, 1511.
 3 eidgKVG und eidgenössische Vollzugserlasse dazu.
 4 Art. 39 Abs. 1 lit. d des BG über die Krankenversicherung vom 18. März
@@ -260,23 +260,31 @@ vom 23. Januar 2007, nGS 42-55 (sGS 951.1); Nachtrag vom 29. November
 7 Art. 89 des BG über die Krankenversicherung vom 18. März 1994
 (Referendumsvorlage BBl 1994 II, 236).
 8 Fassung gemäss Nachtrag.
-9 Fassung gemäss Nachtrag.
-10 Eingefügt durch Nachtrag.
-11 Art. 64a KVG, SR 832.10.
-12 Geändert durch V. Nachtrag zur VRP.
-13 Art. 52 des BG über den Allgemeinen Teil des Sozialversicherungsrechts
+9 Geändert durch G über die Umsetzung der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen.
+10 Geändert durch G über die Umsetzung der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen.
+11 Geändert durch V. Nachtrag zur VRP.
+12 Art. 52 des BG über den Allgemeinen Teil des Sozialversicherungsrechts
 vom 6. Oktober 2000, SR 830.1; Art. 10 bis 12 der eidgV über den
 Allgemeinen Teil des Sozialversicherungsrechts vom 11. September 2002, SR
 830.11.
-14 sGS 951.1.
-15 sGS 350.1.
-16 Art. 78 Abs. 2 des BG über die Invalidenversicherung vom 19. Juni
+13 sGS 951.1.
+14 sGS 350.1.
+15 Art. 78 Abs. 2 des BG über die Invalidenversicherung vom 19. Juni
 1959, SR 831.20.
-17 nGS 26-130 (sGS 331.11).
-18 sGS 311.1.
-19 sGS 381.1.
-20 Fassung gemäss Nachtrag.
+16 nGS 26-130 (sGS 331.11).
 
-21 Fassung gemäss Nachtrag.
-22 ABl 1995, 2844.
-23 Referendumsvorlage siehe ABl 1995, 2281.
+17
+18
+19
+20
+21
+22
+
+sGS 311.1.
+sGS 381.1.
+Fassung gemäss Nachtrag.
+Fassung gemäss Nachtrag.
+ABl 1995, 2844.
+Referendumsvorlage siehe ABl 1995, 2281.
