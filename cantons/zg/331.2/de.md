@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "331.2"
 title: "Verordnung über den Straf- und Massnahmenvollzug und die Schutzaufsicht"
 lang: "de"
-version: "2003-06-17"
-source: "https://www.lexfind.ch/tolv/108795/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/108799/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20469"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 331.2
 §3
@@ -120,7 +120,7 @@ BGS 332.32
 BGS 332.33
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 331.2
 § 11
@@ -187,112 +187,24 @@ bestimmt die entsprechende Anstalt.
 Andere Massnahmen
 Bei nicht freiheitsentziehenden Massnahmen überwacht der zuständige
 Beamte deren Vollzug.
-4. Abschnitt
-Massnahmen- und Strafvollzug an Kindern
-§ 18
-Massnahmen
-Die im Strafgesetzbuch gegenüber Kindern vorgesehenen Massnahmen
-(Erziehungshilfe, Unterbringung in einer geeigneten Familie, Unterbringung
-in einem Erziehungsheim) werden vom zuständigen Beamten vollzogen und
-überwacht.
-§ 19
-Schularrest
-1
-Der Vollzug des Schularrestes wird vom zuständigen Beamten angeordnet und überwacht.
-2
-Der Schularrest ist in der Regel in jenem Schulhaus zu vollziehen, in
-dem das Kind die Schule besucht.
-1)
+4. und 5. Abschnitt2)
+§§ 18 – 302)
 
-Terminologie in Angleichung an § 19 GO
-
-5
-2. A. – 1. 1. 2007 – 0
-
-331.2
-§ 20
-Arbeitsleistung
-1. Anordnung
-1
-Zum Vollzug der Arbeitsleistung weist der zuständige Beamte dem Kind
-eine geeignete Arbeit zu, wenn möglich zugunsten öffentlicher Dienste oder
-gemeinnütziger privater Institutionen.
-2
-Der Vollzug der Arbeitsleistung kann wenn nötig mit geeigneten
-Zwangsmitteln durchgesetzt werden.
-§ 21
-2. Art und Umfang der Arbeitsleistung
-1
-Die zugewiesene Arbeit muss sinnvoll und dem Alter, der Leistungsfähigkeit und der Veranlagung des Kindes angepasst sein.
-2
-Der Verpflichtete soll vom Arbeitsplatz in der Regel täglich an seinen
-Wohnort zurückkehren können.
-3
-Die tägliche Arbeitszeit darf für Kinder höchstens sechs Stunden betragen. Es ist eine angemessene Mittagspause einzuräumen. Schicht- und Nachtarbeit dürfen nicht zugewiesen werden.
-§ 22
-3. Entschädigung
-Wird die Arbeitsleistung vom Arbeitgeber entschädigt, wird die Entschädigung dem Schutzaufsichtsfonds überwiesen.
-
-5. Abschnitt
-Massnahmen- und Strafvollzug an Jugendlichen
-§ 23
-Massnahmen
-Die im Strafgesetzbuch gegenüber Jugendlichen vorgesehenen Massnahmen (Erziehungshilfe, Unterbringung in einer geeigneten Familie, Unterbringung in einem Erziehungsheim, evtl. Vollzug in einer Arbeitserziehungsanstalt, evtl. Einweisung in ein Erziehungsheim für besonders schwierige Jugendliche) werden vom zuständigen Beamten vollzogen und überwacht.
-6
-
-331.2
-§ 24
-Arbeitsleistung
-1. Anordnung
-1
-Zum Vollzug der Arbeitsleistung weist der zuständige Beamte dem Jugendlichen eine geeignete Arbeit zu, wenn möglich zugunsten öffentlicher
-Dienste oder gemeinnütziger privater Institutionen.
-2
-Der Vollzug der Arbeitsleistung kann wenn nötig mit geeigneten
-Zwangsmitteln durchgesetzt werden.
-§ 25
-2. Art und Umfang der Arbeitsleistung
-1
-Die zugewiesene Arbeit muss sinnvoll und dem Alter, der Leistungsfähigkeit und der Veranlagung des Jugendlichen angepasst sein.
-2
-Der Verpflichtete soll vom Arbeitsplatz in der Regel täglich an seinen
-Wohnort zurückkehren können.
-3
-Die tägliche Arbeitszeit darf für Jugendliche höchstens acht Stunden betragen. Es ist eine angemessene Mittagspause einzuräumen. Schicht- und
-Nachtarbeit dürfen nicht zugewiesen werden.
-§ 26
-3. Entschädigung
-Wird die Arbeitsleistung vom Arbeitgeber entschädigt, wird die Entschädigung dem Schutzaufsichtsfonds überwiesen.
-§ 27
-Einschliessungsstrafe
-1. Vollzugsort
-Einschliessungsstrafen bis zu einem Monat sind, solange kein für den
-Vollzug dieser Strafe geeignetes Heim zur Verfügung steht, in einer besonderen Abteilung der Strafanstalt Zug zu vollziehen.
-§ 28
-2. Tageweiser Vollzug
-Dauert die Einschliessungsstrafe nicht länger als zwei Wochen, so kann
-der tageweise Vollzug verfügt werden, wenn der Jugendliche durch den ununterbrochenen Vollzug in seiner gesunden Entwicklung gestört und die Ausbildung erheblich beeinträchtigt oder ein Anstellungs- oder Lehrverhältnis
-gefährdet würde.
-7
-2. A. – 1. 1. 2007 – 0
-
-331.2
-§ 29
-3. Halbgefangenschaft
-1
-Dauert die Einschliessungsstrafe nicht länger als einen Monat, so kann
-der Vollzug in der Form der Halbgefangenschaft verfügt werden, wenn der Jugendliche durch den ununterbrochenen Vollzug in seiner gesunden Entwicklung gestört und die Ausbildung erheblich beeinträchtigt oder ein Anstellungsverhältnis oder eine Lehre gefährdet würde.
-2
-Die Sicherheitsdirektion1) kann in besonderen Härtefällen die Halbgefangenschaft auch für Einschliessungsstrafen bis zu drei Monaten verfügen.
-§ 30
-4. Weitere Vorschriften
-Für den tageweisen Vollzug und die Halbgefangenschaft bei Jugendlichen
-finden die §§ 12 bis 16 dieser Verordnung sinngemäss Anwendung.
 6. Abschnitt
 Die Schutzaufsicht
 § 31
 Organisation
 Die Schutzaufsicht wird vom Schutzaufsichtsbeamten organisiert.
+1)
+2)
+
+Terminologie in Angleichung an § 19 GO.
+Aufgehoben durch Änderung vom 13. Nov. 2007 (GS 29, 403); in Kraft am 1. Jan. 2008.
+
+5
+2. A. – 1. 1. 2008 – 3
+
+331.2
 § 32
 Aufgaben
 Der Schutzaufsichtsbeamte hat folgende Aufgaben:
@@ -304,19 +216,11 @@ Durchführung
 1. Betreuer
 1
 In Schutzaufsichtsfällen ist für jeden Schützling ein Betreuer zu bezeichnen. Als solcher kann auch der Schutzaufsichtsbeamte oder der Vormund, bzw. Beistand bezeichnet werden.
-1)
-
-8
-
-Fassung gemäss Änderung vom 22. Dez.1998 (GS 26, 191).
-
-331.2
 2
 Der Betreuer ist vom Schutzaufsichtsbeamten über seine Rechte und
 Pflichten zu orientieren.
 3
 Der Betreuer hat dem Schutzaufsichtsbeamten periodisch Bericht zu erstatten. Er kann von ihm jederzeit einen Bericht über den Schützling einholen.
-
 § 34
 2. Vollzugsgefangene
 1
@@ -325,7 +229,6 @@ Straf- oder Massnahmenvollzugs persönlich Kontakt mit künftigen Schützlingen 
 2
 Der Schutzaufsichtsbeamte hat jederzeit das Recht, einen Gefangenen in
 der Vollzugsanstalt zu besuchen.
-
 § 35
 3. Untersuchungsgefangene
 1
@@ -335,10 +238,12 @@ ihres Aufenthalts im Untersuchungsgefängnis.
 Diese Betreuung bedarf der Zustimmung der zuständigen Untersuchungs- oder Gerichtsbehörde.
 3
 Der Schutzaufsichtsbeamte darf sich in keiner Weise in die Strafuntersuchung einmischen.
+6
+
+331.2
 § 36
 Rechte und Pflichten des Schutzaufsichtsbeamten
 1. Grundsatz
-1
 Der Schutzaufsichtsbeamte und die Betreuer beaufsichtigen ihre Schützlinge unauffällig.
 2
 Sie stehen ihnen mit Rat und Tat bei, namentlich bei der Beschaffung
@@ -348,14 +253,8 @@ Der Schutzaufsichtsbeamte und sein Personal unterstehen bezüglich der
 ihnen von den Schützlingen anvertrauten Geheimnisse und bezüglich der
 Wahrnehmungen bei Ausübung ihrer dienstlichen Tätigkeit der Schweigepflicht gemäss § 7 des Gesetzes über das Dienstverhältnis und die Besoldung
 der hauptamtlichen Beamten und Angestellten1).
-1)
+1
 
-BGS 154.21
-
-9
-2. A. – 1. 1. 2007 – 0
-
-331.2
 § 37
 2. Lohnverwaltung
 1
@@ -374,6 +273,15 @@ Straf-, Vormundschafts- und andere einschlägige Akten einzusehen.
 § 39
 4. Zuführung
 Der Schutzaufsichtsbeamte kann einen Schützling der Schutzaufsicht zuführen lassen, wenn er sich ihr beharrlich entzieht.
+
+1)
+
+BGS 154.21
+
+7
+2. A. – 1. 1. 2008 – 3
+
+331.2
 § 40
 5. Meldepflicht und Antragstellung
 1
@@ -391,29 +299,23 @@ so bemessen sein, dass damit dem Schützling wirksam geholfen werden kann.
 3
 Aus der Schutzaufsicht Entlassenen oder entlassenen Insassen einer
 Strafanstalt kann ausnahmsweise Unterstützung gewährt werden.
-1)
-
-Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
-
-10
-
-331.2
 § 42
 Schlussbestimmungen
 1
 Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die
-Schutzaufsicht vom 29. März 19431) aufgehoben und der zugerische Verein
+Schutzaufsicht vom 29. März 19432) aufgehoben und der zugerische Verein
 für Schutzaufsicht und Entlassenenfürsorge als aufgelöst erklärt. Das Vereinsvermögen wird dem Schutzaufsichtsfonds zugewiesen.
 2
 Diese Verordnung tritt sofort in Kraft und ist in die Gesetzessammlung
 aufzunehmen.
 
 1)
+2)
 
+8
+
+Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 GS 15, 41
-
-11
-2. A. – 1. 1. 2007 – 0
 
 331.2
 Anhang I
@@ -440,14 +342,13 @@ Sondervollzuges gewachsen sein und das entgegengebrachte Vertrauen
 nicht missbrauchen,
 – dass die verurteilte Person einer geregelten Arbeit nachgeht oder sich in
 Ausbildung befindet.
-12
+9
+2. A. – 1. 1. 2008 – 3
 
 331.2
 3. Bewilligungsverfahren
 Die zuständige Behörde kann der verurteilten Person auf Gesuch hin den
-Vollzug einer Strafe in der Form des «Tageweisen Vollzuges» oder der
-«Halbgefangenschaft» bewilligen oder den Sondervollzug von Amtes wegen
-anordnen.
+Vollzug einer Strafe in der Form des «Tageweisen Vollzuges» oder der «Halbgefangenschaft» bewilligen oder den Sondervollzug von Amtes wegen anordnen.
 Sie klärt den Sachverhalt eingehend ab. Steht die Gewährung der «Halbgefangenschaft» zur Diskussion, nimmt sie in der Regel Kontakt mit dem
 Arbeitgeber oder der Ausbildungsstätte auf; sie kann sich auch eine entsprechende Bestätigung vorlegen lassen.
 In der Bewilligung sind der Vollzugsort, die genauen Vollzugsdaten, bei
@@ -469,8 +370,7 @@ erforderlich zu betreuen. Zudem ist einer sinnvollen Verbringung der Freizeit
 die nötige Aufmerksamkeit zu schenken.
 Die Strafverbüssenden haben sich den Anordnungen der Vollzugsbehörde
 und der Leitung der Vollzugsinstitution strikte zu unterziehen. Jeder erhebliche Verstoss gegen die festgelegten Vollzugsbedingungen oder die Hausordnung hat die Aufhebung des Sondervollzuges mit Überführung in den Normalvollzug zur Folge.
-13
-2. A. – 1. 1. 2007 – 0
+10
 
 331.2
 Für die zusätzlichen Umtriebe bei der Durchführung der Vollzugsform des
@@ -501,7 +401,8 @@ Die Richtlinien treten am 1. Juli 1996 in Kraft.
 
 Bern/Aarau, 26. April 1996
 
-14
+11
+2. A. – 1. 1. 2008 – 3
 
 331.2
 Anhang II
@@ -530,8 +431,7 @@ Mit Rücksicht darauf, dass sich die Eingewiesenen im Freiheitsentzug befinden, 
 Überwachung bedürfen, sind sie getrennt von Eingewiesenen ausserhalb des
 Straf- und Massnahmenvollzuges unterzubringen. Eine Trennung von den
 Eingewiesenen in Halbfreiheit ist anzustreben.
-15
-2. A. – 1. 1. 2007 – 0
+12
 
 331.2
 2.3 Personal
@@ -556,7 +456,8 @@ schriftlich über die während des Aufenthaltes zu beachtenden Vorschriften.
 Die private Institution ist für den vorschriftsgemässen Vollzug der Halbgefangenschaft verantwortlich. Ihre Leitung erstattet der zuständigen Vollzugsbehörde über alle erheblichen Vorkommnisse (Nichtrückkehr in die Institution, Nichtbeachtung der Anordnungen in der Halbgefangenschafts-Verfügung, Verstösse gegen die Hausordnung, Stellenaufgabe bzw. -verlust usw.)
 Mitteilung zwecks Prüfung der Frage der Versetzung in den Normalvollzug.
 Bei Einreichung eines Gesuches um bedingte Entlassung durch die eingewiesene Person, jedenfalls aber auf das Datum der frühest möglichen
-16
+13
+2. A. – 1. 1. 2008 – 3
 
 331.2
 bedingten Entlassung, erstattet die Leitung der Institution der zuständigen
@@ -585,8 +486,7 @@ Konkordatskonferenz festgelegt.
 Die Institution versichert die Eingewiesenen soweit erforderlich gegen
 Unfall. Die Prämie kann der Einweisungsbehörde mit dem Kostgeld in Rechnung gestellt werden. Die Leitung der Institution klärt ab, ob die eingewiesene Person krankenversichert ist; wenn nicht, erstattet sie Meldung an die
 zuständige Stelle.
-17
-2. A. – 1. 1. 2007 – 0
+14
 
 331.2
 9. Rechtsmittel
@@ -599,7 +499,8 @@ Die vorliegenden Richtlinien sind von der Konkordatskonferenz am
 26. April 1996 genehmigt worden. Sie treten am 1. Juli 1996 in Kraft.
 Bern/Aarau, 26. April 1996
 
-18
+15
+2. A. – 1. 1. 2008 – 3
 
 331.2
 Anhang III
@@ -629,8 +530,7 @@ oder Ausbildung, d.h. in der Freizeit, aber auch bei Arbeitslosigkeit möglich.
 Die Gewährung der Vollzugsform der «Gemeinnützigen Arbeit» auf Gesuch hin setzt voraus, dass
 – anzunehmen ist, die verurteilte Person werde der Belastung des Sondervollzuges gewachsen sein und das entgegengebrachte Vertrauen nicht
 missbrauchen,
-19
-2. A. – 1. 1. 2007 – 0
+16
 
 331.2
 – eine geeignete Beschäftigung im gemeinnützigen Bereich zur Verfügung
@@ -660,7 +560,8 @@ Arbeit» fallen Arbeitsbereiche in Betracht, die gemeinnützig bzw. nicht gewinn
 – Öffentliche Verwaltungen.
 Die zuständige Behörde schliesst mit der Einrichtung, die die «Gemeinnützige Arbeit» durchführt, einen Vertrag ab. Diese überwacht und kontrolliert die Ausführung der Arbeit und erstattet nach Beendigung der «Gemeinnützigen Arbeit» der zuständigen Behörde Bericht; Unregelmässigkeiten
 meldet sie unverzüglich der zuständigen Behörde.
-Die verurteilte Person hat sich den Anordnungen der zuständigen Behörde und des Arbeitgebers strikte zu unterziehen. Verstösse gegen die festge20
+Die verurteilte Person hat sich den Anordnungen der zuständigen Behörde und des Arbeitgebers strikte zu unterziehen. Verstösse gegen die festge17
+2. A. – 1. 1. 2008 – 3
 
 331.2
 legten Vollzugsbedingungen haben in der Regel die Aufhebung des Sondervollzuges der «Gemeinnützigen Arbeit» und den Vollzug der Reststrafe im
@@ -683,5 +584,4 @@ Die vorliegenden Richtlinien sind von der Konkordatskonferenz am
 26. April 1996 genehmigt worden. Sie ersetzen diejenigen vom 16. November 1990 und treten sofort in Kraft.
 Bern/Aarau, 26. April 1996
 
-21
-2. A. – 1. 1. 2007 – 0
+18
