@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.1"
 title: "Gesetz über den Mittelschulunterricht"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/18790/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/18792/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4380"
 format: "pdf"
 ---
@@ -154,13 +154,15 @@ Art. 11-13
 ...
 Art. 14
 Handelsstudium
-1 Das Handelsstudium hat als besonderes Ziel, eine kaufmännische
+Das Handelsstudium hat als besonderes Ziel, eine kaufmännische
 Berufsausbildung zu vermitteln.
 2
 Es führt zur Erlangung des Handelsdiploms und der
 Handelsberufsmaturität im Sinne des Bundesgesetzes über die
 Berufsbildung.
 3 Der Staatsrat bestimmt die Schulen, die diesen Bildungsgang anbieten.
+1
+
 Art. 15
 Allgemeine Vorbereitungsausbildung
 1 Die allgemeine Vorbereitungsausbildung hat zum Ziel, die Schüler auf
@@ -174,7 +176,6 @@ Art. 16
 Zusätzliche Bildungsgänge
 Bei Bedarf kann der Staatsrat für Inhaber eines Mittelschuldiploms
 zusätzliche Bildungsmöglichkeiten schaffen.
-
 4
 
 Mittelschulunterricht – G
@@ -207,9 +208,11 @@ Feiertagen schulfrei.
 Sonderurlauben zugunsten von Klassen oder Schülern.
 Art. 20
 Lehrpläne
-1 Die Direktion bestimmt die Lehrpläne und setzt die Anzahl der
+Die Direktion bestimmt die Lehrpläne und setzt die Anzahl der
 wöchentlichen Lektionen für jedes Unterrichtsfach fest.
 2 Die Lehrpläne werden veröffentlicht.
+1
+
 Art. 21
 Muttersprache und zweite Sprache
 1 Das Schwergewicht bildet das Studium der Muttersprache des Schülers
@@ -371,9 +374,7 @@ der Gewalt, werden nach Programmen behandelt, die von der Direktion in
 Zusammenarbeit mit der Direktion, die für Gesundheitsförderung und
 Prävention zuständig ist 1), erarbeitet und aktualisiert werden.
 2 Die Direktion ist dafür besorgt, dass die Schulräumlichkeiten hygienisch
-und
-den Bedürfnissen
-angepasst sind und den üblichen
+und den Bedürfnissen angepasst sind und den üblichen
 Sicherheitsvorschriften entsprechen.
 1) Heute: Direktion für Gesundheit und Soziales.
 
@@ -443,11 +444,13 @@ Schulleben teil.
 Propaganda und jeglicher diskriminierenden Handlung.
 Art. 44
 b) Andere Aufgaben
-1 Die Schuldirektion kann den Lehrer, der über die erforderlichen
+Die Schuldirektion kann den Lehrer, der über die erforderlichen
 Fähigkeiten und Berufskenntnisse verfügt, mit der Aufgabe eines
 Klassenlehrers oder, soweit die Ziele oder der Betrieb der Schule es
 rechtfertigen, mit einer anderen Sonderaufgabe betrauen.
 2 Der Lehrer ist um seine ständige Fortbildung besorgt.
+1
+
 Art. 45
 Dienstverhältnis
 1 Die Lehrer unterstehen der Gesetzgebung über das Staatspersonal.
@@ -473,11 +476,13 @@ Die Lehrer können für eine bestimmte oder eine unbestimmte Dauer
 angestellt werden.
 Art. 48
 Rücktritt
-1 Die für eine unbestimmte Dauer angestellten Lehrer können unter
+Die für eine unbestimmte Dauer angestellten Lehrer können unter
 Einhaltung einer sechsmonatigen Frist kündigen.
 2 Der Rücktritt wird auf Ende eines Schuljahres erklärt. Ein Rücktritt auf
 einen anderen Zeitpunkt kann eingereicht werden, wenn wichtige Gründe
 vorliegen oder die Parteien ihn vereinbaren.
+1
+
 Art. 49
 Vernehmlassung vor der Entlassung
 Bevor die Behörde das Dienstverhältnis eines Lehrers auflöst, holt sie die
@@ -493,10 +498,11 @@ Die Lehrer haben Anrecht auf mindestens sieben Wochen Ferien, wovon
 vier aufeinanderfolgende Wochen im Sommer.
 Art. 52
 Fortbildungskurse
-1 Die Direktion kann die Lehrer unter Vorbehalt von Artikel 51 zum
+Direktion kann die Lehrer unter Vorbehalt von Artikel 51 zum
 Besuch von Fortbildungskursen verpflichten.
 2 Der Staat übernimmt die Kosten der obligatorischen Fortbildungskurse
 und ihres Besuches. Er kann die Kosten freiwilliger Fortbildungskurse und
+1 Die
 
 11
 
@@ -511,11 +517,13 @@ Direktion erlässt die Ausführungsbestimmungen für die
 obligatorische und die freiwillige Fortbildung.
 Art. 53
 Anhörung der Lehrer
-1 Die Lehrer sind von den Behörden ihrer Schule in wichtigen
+Die Lehrer sind von den Behörden ihrer Schule in wichtigen
 Angelegenheiten anzuhören.
 2 Sie können den Schulbehörden Vorschläge unterbreiten.
 3 Ein Vertreter der Lehrer nimmt an den Sitzungen der Schulkommission
 mit beratender Stimme teil.
+1
+
 Art. 54
 Berufsverbände
 1 Die vom Staatsrat anerkannten Berufsverbände werden von der Direktion
@@ -540,8 +548,8 @@ Art. 57
 
 Schulkommission
 a) Zusammensetzung
-1 Die Schulkommission setzt sich aus einem Präsidenten und sechs bis zehn
-Mitgliedern zusammen, die vom Staatsrat ernannt werden. Der
+1 Die Schulkommission setzt sich aus einem Präsidenten und sechs bis
+zehn Mitgliedern zusammen, die vom Staatsrat ernannt werden. Der
 12
 
 Mittelschulunterricht – G
@@ -565,17 +573,25 @@ den Sitzungen der Schulkommission mit beratender Stimme teilnehmen.
 Der Staatsrat erlässt Bestimmungen über den Betrieb der
 Schulkommission.
 Art. 58
+
 b) Befugnisse
+
 1 Die Schulkommission ist ein beratendes Organ der Direktion. Sie kann
+
 auch von der Schuldirektion zu Rate gezogen werden.
 2 Die Schulkommission ist um einen guten Schulbetrieb besorgt.
 3 Die Einzelheiten der Befugnisse der Schulkommission werden vom
 Staatsrat festgelegt.
 Art. 59
+
 c) Konferenz der Schulkommissionspräsidenten
+
 1 Der Direktionsvorsteher oder der von ihm bezeichnete Vertreter beruft
+
 die Konferenz der Schulkommissionspräsidenten ein.
+
 2 Die Konferenz ist ein beratendes Organ der Direktion.
+
 Art. 60
 Schuldirektion
 1 Die Schule wird von einem Schuldirektor geleitet.
@@ -641,7 +657,9 @@ Mittelschulunterricht – G
 2 Die Konferenz dient der gegenseitigen Information der Direktoren und
 
 der Koordination ihrer Tätigkeiten.
+
 3 Die Rektoren bilden ausserdem eine eigene Konferenz zur Besprechung
+
 besonderer Fragen des Gymnasialstudiums.
 4 Die Direktion hört die Konferenzen in wichtigen Angelegenheiten an; sie
 kann ihnen ausserdem besondere Aufgaben übertragen. Der Dienstchef des
@@ -653,15 +671,18 @@ Vorsteher
 a) Dienstverhältnis
 Die Vorsteher unterstehen der Gesetzgebung über das Staatspersonal. Sie
 werden auf Antrag der Schuldirektion und der Schulkommission angestellt.
+
 Art. 66
 b) Befugnisse
-1 Die Vorsteher, die in der Ausübung ihrer Befugnisse dem Direktor
+Die Vorsteher, die in der Ausübung ihrer Befugnisse dem Direktor
 unterstehen, wirken unter dessen Verantwortung bei der Leitung der
 Schule mit.
 2 Sie wenden einen Teil ihrer Arbeitszeit für die Lehrtätigkeit auf.
 3 Der Staatsrat setzt die allgemeinen Befugnisse der Vorsteher fest. Die
 jeweiligen besonderen Befugnisse der Vorsteher werden für jede Schule
 von der Direktion festgesetzt.
+1
+
 7. TITEL
 Finanzierung der Schulen
 Art. 67
@@ -670,7 +691,7 @@ Die Investitions- und die Betriebskosten der Mittelschulen werden vom
 Staat getragen.
 Art. 68
 Schulgelder und Gebühren
-1 Für den Besuch einer Mittelschule wird ein Schulgeld erhoben; für
+Für den Besuch einer Mittelschule wird ein Schulgeld erhoben; für
 Schüler, deren Eltern nicht im Kanton wohnhaft sind, bleiben die
 interkantonalen Abkommen vorbehalten.
 2
@@ -678,6 +699,8 @@ Für die besonderen Leistungen der Schule und für die
 Abschlussprüfungen werden Gebühren erhoben.
 3 Die Schulgelder und die Gebühren gehen zu Lasten der Eltern; sie
 werden vom Staatsrat festgesetzt und von der Schule erhoben.
+1
+
 15
 
 412.0.1
@@ -770,7 +793,7 @@ fünf Tagen bei der Instanz, welche über die Ausstellung des Diploms
 entscheidet, Einsprache erhoben werden.
 2 Gegen den Einspracheentscheid kann innert zehn Tagen bei der Direktion
 Beschwerde eingereicht werden.
-3 …
+3…
 17
 
 Mittelschulunterricht – G
@@ -778,7 +801,7 @@ Mittelschulunterricht – G
 412.0.1
 
 Art. 78a Entscheide der Direktion
-1 Gegen die Entscheide der Direktion kann beim Verwaltungsgericht
+1 Gegen die Entscheide der Direktion kann beim Kantonsgericht
 Beschwerde erhoben werden.
 2 ...
 Art. 79
@@ -799,9 +822,7 @@ einreichen.
 2 Die Beschwerdeinstanz beurteilt, ob die Beschwerde begründet ist, und
 teilt dies dem Beschwerdeführer mit.
 3
-Dem Urheber
-einer
-leichtfertigen oder missbräuchlichen
+Dem Urheber einer leichtfertigen oder missbräuchlichen
 Aufsichtsbeschwerde können die Verfahrenskosten auferlegt werden.
 4
 Der Beschwerdeführer kann gegen den Entscheid, der die
@@ -833,12 +854,14 @@ Zuständigkeit zum Erlass von Ausführungsbestimmungen in besonderen
 Bereichen auf die Direktion übertragen.
 Art. 83
 Direktion
-1 Die Direktion 1) ist für den Mittelschulunterricht verantwortlich; sie
+Die Direktion 1) ist für den Mittelschulunterricht verantwortlich; sie
 fördert dessen Entwicklung.
 2 Sie sorgt dafür, dass die Schulen die Aufgaben, die ihnen durch das
 vorliegende Gesetz und die Reglemente übertragen werden, erfüllen.
 3 Sie übt ferner die Befugnisse aus, die das Gesetz oder die Reglemente
 nicht ausdrücklich einer anderen Behörde vorbehalten.
+1
+
 1) Heute: Direktion für Erziehung, Kultur und Sport.
 
 12. TITEL
