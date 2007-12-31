@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "428.4"
 title: "Gesetz über die Fachhochschule Freiburg für Technik und Wirtschaft"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/26537/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/26539/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5789"
 format: "pdf"
 ---
@@ -54,8 +54,11 @@ Elle arrête le statut et les missions de l’établissement, régit son
 organisation et les tâches des autorités responsables, définit le statut du
 personnel ainsi que celui des étudiants et étudiantes et fixe les procédures.
 Art. 2
+
 Statut
+
 1 La HEF-TG comprend les écoles suivantes :
+
 a) l’Ecole d’ingénieurs et d’architectes de Fribourg ;
 b) la Haute Ecole de gestion de Fribourg.
 2 La HEF-TG est membre de la Haute Ecole spécialisée de Suisse
@@ -130,7 +133,6 @@ vue de leur inscription au budget de l’Etat ;
 e) approuver les plans financiers, les budgets, les comptes et le plan de
 développement de la HEF-TG, avant leur transmission au comité
 directeur de la HES-SO ;
-
 3
 
 Haute Ecole fribourgeoise de technique et de gestion – L
@@ -187,8 +189,11 @@ de la HEF-TG.
 consultative. Il en est de même de la personne représentant les étudiants et
 étudiantes.
 Art. 11
+
 b) Compétences
+
 1 Le conseil d’école exerce en premier lieu les compétences attribuées par
+
 le concordat HES-SO. A ce titre, il donne son préavis sur les objets
 suivants :
 a) les plans de développement de l’établissement ;
@@ -333,10 +338,13 @@ et de recherche en Suisse et à l’étranger.
 7 Il ou elle participe aux conférences des directeurs instituées par le
 concordat HES-SO ou par d’autres actes.
 Art. 19
+
 Structure des écoles
+
 1 Les écoles sont divisées en départements, instituts et centres de recherche.
 2 Ces structures sont soumises au Conseil d’Etat pour approbation.
 3 Le Conseil d’Etat peut placer sous la responsabilité des écoles des unités
+
 de formation ayant le statut administratif de département, mais qui ne
 délivrent pas de diplôme HES.
 Art. 20
@@ -381,14 +389,24 @@ conseils.
 CHAPITRE 5
 Personnel
 Art. 23
+
 Généralités
+
 1 Le personnel de la HEF-TG comprend :
-a) les professeur-e-s ;
-b) les chargé-e-s de cours ;
-c) les adjoints et adjointes scientifiques ;
-d) les assistants et assistantes ;
-e) les collaborateurs et collaboratrices techniques ;
-f) les collaborateurs et collaboratrices de l’administration ;
+
+a)
+b)
+c)
+d)
+e)
+f)
+
+les professeur-e-s ;
+les chargé-e-s de cours ;
+les adjoints et adjointes scientifiques ;
+les assistants et assistantes ;
+les collaborateurs et collaboratrices techniques ;
+les collaborateurs et collaboratrices de l’administration ;
 9
 
 Haute Ecole fribourgeoise de technique et de gestion – L
@@ -463,15 +481,21 @@ connaissances.
 2 Ils sont titulaires d’un diplôme d’une haute école. La durée de leur
 engagement peut être limitée.
 Art. 30
+
 b) Assistant-e-s
+
 1 Les assistants et assistantes apportent leur contribution à l’enseignement,
+
 à la recherche appliquée et au développement ainsi qu’au transfert de
 technologie et de connaissances.
 2 Ils sont titulaires d’un diplôme d’une haute école. La durée de leur
 engagement est limitée.
 Art. 31
+
 Collaborateurs/trices techniques
+
 1 Les collaborateurs et collaboratrices techniques sont responsables de la
+
 construction et de l’entretien des appareils et équipements.
 2 Ils peuvent être requis de participer à des projets ou des travaux pratiques
 ainsi qu’à d’autres activités de la HEF-TG.
@@ -593,8 +617,11 @@ pluridisciplinaire ;
 e) faire preuve de responsabilité en matière de respect de l’environnement
 et de gestion des ressources naturelles.
 Art. 46
+
 Forme et durée des études
+
 1 La HEF-TG peut dispenser :
+
 a) une formation à plein temps ;
 b) une formation en cours d’emploi ;
 c) une formation organisée selon un système d’unités capitalisables,
@@ -623,8 +650,11 @@ dans d’autres domaines.
 2 Les participants et participantes à ces formations contribuent
 équitablement aux frais.
 Art. 48
+
 Types de formations postgrades
+
 1 Sont notamment considérés comme des formations postgrades :
+
 a) les études postgrades ;
 b) les cours postgrades ;
 c) les cours de perfectionnement professionnel.
@@ -643,8 +673,11 @@ CHAPITRE 9
 Recherche appliquée et développement, prestations de service et
 soutien à l’économie
 Art. 49
+
 Principes
+
 1 La HEF-TG, par l’intermédiaire de ses départements, instituts et centres
+
 de recherche, exerce des activités dans le domaine de la recherche
 appliquée et du développement, assurant ainsi une coopération avec les
 milieux scientifiques et économiques.
@@ -657,15 +690,20 @@ Haute Ecole fribourgeoise de technique et de gestion – L
 2 Les activités de recherche appliquée et de développement prennent la
 
 forme de prestations à des tiers et de projets internes.
+
 3 Ces activités doivent contribuer à la qualité de l’enseignement et à l’essor
+
 économique du canton.
 4 Elles sont fournies, le cas échéant, en collaboration avec les centres de
 compétences des HES ou d’autres instituts.
 5 Lorsqu’il s’agit de services qui, à qualité égale, sont assurés par
 l’économie privée, le jeu de la concurrence ne doit pas être faussé.
 Art. 50
+
 Inventions
+
 1 Les inventions, brevetables ou non, faites dans le cadre de ses fonctions
+
 par un membre du corps professoral ou du corps intermédiaire, sont
 propriétés de l’Etat qui en confie l’exploitation à la HEF-TG.
 2 Sont réservés les droits de tiers en cas de participation de la HEF-TG à
@@ -709,8 +747,11 @@ consultative.
 3 La gestion du Fonds fait l’objet d’un contrôle de l’Inspection des
 finances.
 Art. 53
+
 Modalités
+
 1 Le règlement d’exécution fixe les modalités de la collaboration de la
+
 HEF-TG avec des tiers, le statut du personnel agissant dans ce cadre ainsi
 que les conditions d’utilisation du Fonds.
 2 La HEF-TG tient à jour un inventaire permanent des projets, du personnel
@@ -767,8 +808,11 @@ b) Directives de l’Etat
 Le budget et les comptes des écoles sont également établis conformément
 au plan comptable de l’Etat.
 Art. 58
+
 Bâtiments
+
 1 L’Etat met à la disposition de la HEF-TG les bâtiments dont elle a besoin
+
 et en assure l’entretien.
 2 Sur décision de la direction générale, les locaux, avec leurs installations
 et appareils, peuvent être mis à la disposition de tiers, moyennant, en
@@ -792,8 +836,8 @@ Haute Ecole fribourgeoise de technique et de gestion – L
 2 Toute
 
 décision relative à l’attribution du diplôme peut, dans les cinq
-jours, faire l’objet d’une réclamation écrite au jury, constitué de l’ensemble
-des examinateurs ou examinatrices et des experts ou expertes.
+jours, faire l’objet d’une réclamation écrite au jury, constitué de
+l’ensemble des examinateurs ou examinatrices et des experts ou expertes.
 3 L’évaluation du travail, du comportement ou des aptitudes d’un étudiant
 ou d’une étudiante ne peut être revue que sous l’angle de l’arbitraire.
 4 L’autorité de réclamation statue à bref délai.
@@ -803,7 +847,7 @@ b) Recours
 1 Toute décision prise sur réclamation peut, dans les dix jours, faire l’objet
 d’un recours à la Direction.
 2 La décision de la Direction peut, dans les trente jours, faire l’objet d’un
-recours au Tribunal administratif.
+recours au Tribunal cantonal.
 Art. 61
 Autres décisions
 Les autres décisions prises en application de la présente loi sont sujettes à
