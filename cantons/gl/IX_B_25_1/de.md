@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX B/25/1"
 title: "Gesetz über die Handelspolizei"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/35244/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/35246/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7084"
 format: "pdf"
 ---
@@ -196,18 +196,19 @@ IX B/25/1
 Art. 11
 Das Mitführen von Kindern unter 14 Jahren beim Hausieren sowie das Umherziehen von Kindern unter 16 Jahren mit Schaugegenständen ist gänzlich
 verboten.
-Art. 12
-Armengenössigen Kantonsbürgern werden Jahrespatente in der III. Klasse
-zur halben Taxe verabfolgt, sofern die Patenttaxen von den zuständigen
-Fürsorgebehörden bezahlt werden und Letztere den Hausierer zum Bezuge
-eines Armenpatentes schriftlich empfehlen.
+Art. 12 *
+Das Departement kann mittellosen Gesuchstellern die Patenttaxen teilweise
+oder vollständig erlassen.
 Art. 13 *
-1 Die für die Patente zu leistenden Taxen sind im Gebührentarif zu diesem
+1
 
+Die für die Patente zu leistenden Taxen sind im Gebührentarif zu diesem
 Gesetze enthalten.
-2 Patenterwerber, welche nicht im Kanton Glarus wohnen, haben für den
+2
+Patenterwerber, welche nicht im Kanton Glarus wohnen, haben für den
 Hausierverkehr immer die doppelte Taxe gemäss Gebührentarif zu bezahlen.
-3 Invaliden Kantonseinwohnern, die sich um ein Hausierpatent bewerben,
+3
+Invaliden Kantonseinwohnern, die sich um ein Hausierpatent bewerben,
 kann das Departement auf schriftliches Gesuch hin die Patenttaxe teilweise
 oder ganz erlassen.
 Art. 14
@@ -215,6 +216,7 @@ Gegenstände oder Gewerbe, die im Gesetz oder Tarif nicht ausdrücklich
 genannt sind, werden nach Weisung des Departements in die Gebührenklassen des Tarifs eingereiht.
 Art. 15
 1
+
 Wer ohne Patent oder mit einem abgelaufenen oder nicht auf seinen
 Namen lautenden Patent betroffen wird, ist strafbar. Die Busse beträgt die
 doppelte Summe des Tarifsatzes, in den der fragliche Betrieb einzureihen
@@ -228,7 +230,12 @@ zum gewerbsmässigen Herumziehen mit Schaugegenständen veranlassen
 Krankenanstalten, Asylen und Schulhäusern ist das Ausrufen verboten.
 4 Personen, die beim Hausieren das Publikum durch Bettel oder Zudringlichkeit belästigen, kann das Patent entzogen werden.
 
-7. 5. 2006 – 30/31
+B. Ausverkäufe
+Art. 16*
+1 Ausverkäufe und ähnliche Veranstaltungen im Sinne dieses Gesetzes sind
+
+Veranstaltungen des Detailverkaufs, bei denen dem Käufer durch öffentliche
+1. 7. 2007– 32
 
 5
 
@@ -236,24 +243,21 @@ IX B/25/1
 
 Handelspolizei – G
 
-B. Ausverkäufe
-Art. 16*
-1 Ausverkäufe und ähnliche Veranstaltungen im Sinne dieses Gesetzes sind
-Veranstaltungen des Detailverkaufs, bei denen dem Käufer durch öffentliche
 Ankündigung in Aussicht gestellt wird, dass ihm vorübergehend besondere,
 vom Verkäufer sonst nicht gewährte Vergünstigungen zukommen.
-2 Als öffentliche Ankündigung gelten Bekanntmachungen durch die Presse,
+2
+Als öffentliche Ankündigung gelten Bekanntmachungen durch die Presse,
 durch Flugblätter, Zirkulare, Massenbriefe oder -karten, Kundenzeitungen,
 Kataloge, Prospekte, Plakate, Schaufensterausstellungen und andere
 zweckdienliche Mittel.
-
 Art. 17*
-1 Für die Durchführung von Ausverkäufen und ähnlichen Veranstaltungen
+1
+
+Für die Durchführung von Ausverkäufen und ähnlichen Veranstaltungen
 gelten die Bestimmungen der bundesrätlichen Verordnung über Ausverkäufe und ähnliche Veranstaltungen (Ausverkaufsordnung) vom 16. April
 1947.
 2 Der Regierungsrat ist befugt, im Rahmen von Artikel 26 der eidgenössischen Verordnung über Ausverkäufe und ähnlichen Veranstaltungen vom
 16. April 1947 abweichende Vorschriften aufzustellen.
-
 Art. 18*
 Die Bewilligung zur Durchführung eines Ausverkaufs oder einer ähnlichen
 Veranstaltung erfolgt aufgrund eines schriftlichen Gesuches, welches mindestens acht Tage vorher beim Departement einzureichen ist. Das Gesuch
@@ -270,8 +274,10 @@ Art. 19 *
 Departement hat das Recht, zur Überprüfung der Angaben des
 Gesuchstellers neutrale Sachverständige beizuziehen und das zum Verkauf
 kommende Warenlager durch Polizeiorgane kontrollieren zu lassen.
-2
-. . . . . .**
+2 . . . . . .**
+Art. 20 *
+Die Ankündigung eines Ausverkaufes oder einer ähnlichen Veranstaltung
+darf erst erfolgen, wenn der Gesuchsteller im Besitze der Bewilligung ist.
 
 ** Aufgehoben LG 3. Mai 1987
 
@@ -281,17 +287,13 @@ Handelspolizei – G
 
 IX B/25/1
 
-Art. 20 *
-Die Ankündigung eines Ausverkaufes oder einer ähnlichen Veranstaltung
-darf erst erfolgen, wenn der Gesuchsteller im Besitze der Bewilligung ist.
 Art. 21*
 Während der Dauer der Schweizerwoche sind Ausverkäufe und ähnliche
 Veranstaltungen, mit Ausnahme von Totalausverkäufen infolge Todesfalls
 oder Aufgabe des Geschäftes, untersagt.
 Art. 22 *
-1
+1 Für Ausverkäufe und ähnliche Veranstaltungen werden folgende Gebühren
 
-Für Ausverkäufe und ähnliche Veranstaltungen werden folgende Gebühren
 erhoben:
 a. für Totalausverkäufe gemäss Artikel 2 Buchstabe a der Verordnung 1 Prozent vom Inventarwert des Warenlagers, mindestens aber 20 Franken;
 b. für Teilausverkäufe im Sinne von Artikel 2 Buchstabe b der Verordnung
@@ -302,10 +304,10 @@ Verordnung 2 Prozent der zu verkaufenden Waren, mindestens aber 50
 Franken;
 d. für Ausnahmeverkäufe gemäss Artikel 2 Absatz 2 der Verordnung 2,5 Prozent vom Inventarwert der zu verkaufenden Waren, mindestens aber 75
 Franken.
-2 Die unter den Buchstaben a – d bestimmten Gebühren gelten für je einen
+2
+Die unter den Buchstaben a – d bestimmten Gebühren gelten für je einen
 Monat oder Bruchteile eines solchen.
-3
-Totalausverkäufe bei Aufgabe des Geschäftes infolge Todesfalls sind
+3 Totalausverkäufe bei Aufgabe des Geschäftes infolge Todesfalls sind
 gebührenfrei. Es muss hierfür beim Departement eine Bewilligung eingeholt
 werden.
 Art. 23 *
@@ -317,11 +319,14 @@ Erteilung der Bewilligung des Ausverkaufes bekanntgegeben.
 
 C. Unlauterer Wettbewerb
 Art. 24*
-1 Es
+1
 
-ist bei der Ausübung des Handels verboten, in der Anpreisung des
+Es ist bei der Ausübung des Handels verboten, in der Anpreisung des
 eigenen Geschäftes oder in der Äusserung über Konkurrenten Mittel anzuwenden, die Treu und Glauben im Verkehr widersprechen oder einen
-schwindelhaften Charakter tragen. Insbesondere ist verboten, in öffent7. 5. 2006 – 30/31
+schwindelhaften Charakter tragen. Insbesondere ist verboten, in öffentlichen Bekanntmachungen über geschäftliche Verhältnisse unrichtige Angaben zu machen, die den Anschein eines besonders günstigen Angebotes
+hervorrufen, oder besondere Vorteile (Prämien, freie Fahrt, aussergewöhnliche Rabatte und dgl.) zuzusichern.
+
+1. 7. 2007– 32
 
 7
 
@@ -329,36 +334,37 @@ IX B/25/1
 
 Handelspolizei – G
 
-lichen Bekanntmachungen über geschäftliche Verhältnisse unrichtige Angaben zu machen, die den Anschein eines besonders günstigen Angebotes
-hervorrufen, oder besondere Vorteile (Prämien, freie Fahrt, aussergewöhnliche Rabatte und dgl.) zuzusichern.
 2 Übertretungen dieses Verbots werden mit einer Geldbusse von 100 – 500
+
 Franken bestraft.1)
 
 D. Versteigerungen, Wanderlager, Automaten2)
 Art. 25*
-1 Die
+1
 
-Versteigerung von Handelswaren aller Art und das vorübergehende
+Die Versteigerung von Handelswaren aller Art und das vorübergehende
 Feilbieten eines Warenlagers sind bewilligungspflichtig.
-2 Gesuche um Durchführung einer solchen Veranstaltung sind unter Angabe
+2
+Gesuche um Durchführung einer solchen Veranstaltung sind unter Angabe
 des Veranstalters, des Zeitpunktes, der Dauer und des Ortes der Veranstaltung sowie des Wertes der zu versteigernden oder zu verkaufenden Waren
 mindestens eine Woche zum Voraus beim Departement einzureichen.
-3 Die Taxe beträgt 5 Prozent des Inventarwertes, mindestens aber 50 Franken je Tag und Ort.
+3
+Die Taxe beträgt 5 Prozent des Inventarwertes, mindestens aber 50 Franken je Tag und Ort.
 Art. 25a *
-1 Veranstaltungen
-
-von Waren- und Modellausstellungen, Vorführungen,
+1
+Veranstaltungen von Waren- und Modellausstellungen, Vorführungen,
 Modeschauen, die ausserhalb der gewohnten Geschäftslokale erfolgen,
 sind bewilligungspflichtig. Die Taxe beträgt 10 – 60 Franken pro Tag und pro
 Ausstellungslokal. Diese Veranstaltungen unterstehen den Bestimmungen
 des Gesetzes über die Sonntagsruhe und den Ladenschluss.
-2
-Diesem Gesetz sind jedoch nicht unterstellt gemeinsame Ausstellungen
+2 Diesem Gesetz sind jedoch nicht unterstellt gemeinsame Ausstellungen
 mehrerer einheimischer Firmen und Gewerbetreibender, wie z. B. Weihnachts- und Gewerbeausstellungen, ebenso Warenverkäufe gemeinnütziger
 und kultureller Institutionen, ebenso Verkauf von Handarbeiten Kranker oder
 Invalider.
+
 Art. 26 *
 1 Patentfrei sind:
+
 a. die betreibungs- und konkursrechtlichen Versteigerungen;
 b. die öffentliche Versteigerung von Hausrätlichkeiten, Feldgerätschaften
 und Werkzeug aus dem Nachlass von Verstorbenen, bei Aufhebung eines
@@ -367,6 +373,7 @@ c. die öffentliche Versteigerung von Handelswaren aus dem Nachlass
 von Verstorbenen, sofern das betreffende Geschäft nicht weitergeführt
 wird.
 2 In allen diesen Fällen muss auch keine Bewilligung eingeholt werden.
+
 1) Vgl. dazu die Strafbestimmungen des Bundesrechtes über den unlauteren Wett-
 
 bewerb.
@@ -517,7 +524,7 @@ Fr.
 
 40.–
 
-7. 5. 2006 – 30/31
+1. 7. 2007– 32
 
 11
 
@@ -527,12 +534,13 @@ Handelspolizei – G
 
 Art. 30 a
 1 Gegen Verfügungen von Gemeindebehörden kann binnen 30 Tagen beim
+
 Departement Beschwerde erhoben werden.
-2 Gegen Verfügungen des Departements kann binnen 30 Tagen beim Regierungsrat Beschwerde erhoben werden.
-3
-Beschwerdeentscheide des Departements sowie des Regierungsrates
+Gegen Verfügungen des Departements kann binnen 30 Tagen beim Regierungsrat Beschwerde erhoben werden.
+3 Beschwerdeentscheide des Departements sowie des Regierungsrates
 unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes1) der
 Beschwerde an das Verwaltungsgericht.
+2
 
 Art. 31*
 Übertretungen dieses Gesetzes werden vom zuständigen Richter mit Geldbussen von 20 – 200 Franken bestraft, sofern für die Übertretungen einzelner
@@ -562,15 +570,30 @@ Art. 13 Abs. 3 (n)
 LG 3. Mai 1987
 (SBE 3. Bd. Heft 3 S. 235)
 Art. 19 Abs. 2 (+), Art. 30a (n) in Kraft ab 1. Oktober 1987
-Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
-(GS II A/3/2): Art. 1 Abs. 2, 7, 13 Abs. 3, 14, 18, 19 Abs. 1, 22 Abs. 3, 25 Abs. 2, 30 a in Kraft
-ab LG 2006
+
 1) GS III G/1
 2)
 
 Vgl. dazu die Strafbestimmungen des Bundesrechtes über den unlauteren Wettbewerb.
-3) Text wurde weggelassen wegen Ungenauigkeit und weil er in Hauptsache das
+3)
+Text wurde weggelassen wegen Ungenauigkeit und weil er in Hauptsache das
 Inkrafttreten der 1948 geänderten Artikel regelte (Inkrafttreten mit Annahme durch die
 LG).
 
 12
+
+Handelspolizei – G
+
+IX B/25/1
+
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+(GS II A/3/2): Art. 1 Abs. 2, 7, 13 Abs. 3, 14, 18, 19 Abs. 1, 22 Abs. 3, 25 Abs. 2, 30 a in Kraft
+ab LG 2006
+LG 6. Mai 2007
+(SBE 10. Bd. Heft 5 S. 321)
+Art. 12 in Kraft ab 1. Januar 2008; s. auch Übergangsbestimmungen
+(Kantonalisierung Sozial- und Vormundschaftswesen)
+
+1. 7. 2007– 32
+
+13
