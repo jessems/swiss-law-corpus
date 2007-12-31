@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "866a"
 title: "Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/58226/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/58230/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11015"
 format: "pdf"
 ---
@@ -14,9 +14,8 @@ zum Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämien
 vom 12. Dezember 1995 *
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die §§ 2 Absatz 2, 6 Absatz 2, 7 Absätze 1 und 4, 13 Absatz 3 und 20 Absatz 2 des Gesetzes
-über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar
-1995 1 , 2
+gestützt auf die §§ 2 Absatz 2, 6 Absatz 2, 7 Absatz 2 und 20 Absatz 2 des Gesetzes über die Verbilligung
+von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 19951 , 2
 auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
@@ -40,15 +39,18 @@ steuerbaren Einkommens zuzüglich 10 Prozent des steuerbaren Vermögens überste
 
 Prämienverbilligung für Kinder und junge Erwachsene
 
-Die Eltern oder Elternteile, unter deren Obhut Kinder bis zum vollendeten 18. Lebensjahr leben, haben
+1 Die Eltern oder Elternteile, unter deren Obhut Kinder bis zum vollendeten 18. Lebensjahr leben, haben
+
 Anspruch auf die Verbilligung der anrechenbaren Prämien der Kinder um die Hälfte, sofern die persönlichen
-Voraussetzungen gemäss § 5 des Prämienverbilligungsgesetzes vom 24. Januar 1995 erfüllt sind.
-1
+Voraussetzungen gemäss§ 5 des Prämienverbilligungsgesetzes vom 24. Januar 1995 erfüllt sind und ihr
+steuerbares Einkommen 100000 Franken nicht übersteigt.
 
-Die Prämien von jungen Erwachsenen bis zum vollendeten 25. Altersjahr werden um die Hälfte verbilligt,
-sofern die persönlichen Voraussetzungen gemäss § 5 des Prämienverbilligungsgesetzes erfüllt sind.
-2
+2 Die Prämien von jungen Erwachsenen bis zum vollendeten 25. Altersjahr werden um die Hälfte verbilligt,
 
+sofern diese die persönlichen Voraussetzungen gemäss § 5 des Prämienverbilligungsgesetzes erfüllen und ihr
+steuerbares Einkommen 100000 Franken nicht übersteigt. Bei jungen Erwachsenen in Ausbildung, die bei
+ihren unterhaltspflichtigen Eltern wohnen, ist das mit dem steuerbaren Einkommen der Eltern
+zusammengerechnete Einkommen massgebend.
 § 2b 7
 
 Leistungen bei mehreren Ansprüchen
@@ -56,7 +58,6 @@ Leistungen bei mehreren Ansprüchen
 Prämienverbilligungen gemäss § 2a sind von den Leistungen, die gemäss § 2 festgesetzt werden, abzuziehen.
 
 III. Berechnungsgrundlagen
-
 §38
 
 Anrechenbare Prämien 9
@@ -68,102 +69,95 @@ Durchschnittsprämien werden auf den nächsten Franken gerundet.
 
 Letzte rechtskräftige Steuerveranlagung 10
 
-Die Ausgleichskasse berücksichtigt in Fällen gemäss § 7 Absatz 3 des Prämienverbilligungsgesetzes auch
+1 Die Ausgleichskasse berücksichtigt in Fällen gemäss § 7 Absatz 3 des Prämienverbilligungsgesetzes auch
+
 rechtskräftige Steuerveranlagungen für vorangehende Veranlagungsperioden mit Auswirkungen auf das Jahr,
 für das Prämienverbilligung beansprucht wird (Anspruchsjahr). 11
-1
 
-Bei mehreren Veranlagungsverfügungen mit gleichem Datum ist diejenige massgebend, die den jüngeren
+2 Bei mehreren Veranlagungsverfügungen mit gleichem Datum ist diejenige massgebend, die den jüngeren
+
 Veranlagungszeitraum vor dem Anspruchsjahr betrifft.
-2
 
-3
-
-Nötigenfalls sistiert die Ausgleichskasse das Verfahren.
+3 Nötigenfalls sistiert die Ausgleichskasse das Verfahren.
 
 § 5 12
 
 Abstellen auf die wirtschaftliche Leistungsfähigkeit
 
-Wird mit dem Abstellen auf die Steuerwerte der letzten rechtskräftigen Steuerveranlagung der Zweck der
+1 Wird mit dem Abstellen auf die Steuerwerte der letzten rechtskräftigen Steuerveranlagung der Zweck der
+
 Prämienverbilligung nicht erreicht, sind beim Entscheid die tatsächlichen Einkommens- und
 Vermögensverhältnisse zu berücksichtigen. Vorbehalten bleibt § 6 dieser Verordnung. 13
-1
 
-Die zuständige Steuerbehörde meldet der Ausgleichskasse Sachverhalte im Sinn von Absatz 1 und macht
+2 Die zuständige Steuerbehörde meldet der Ausgleichskasse Sachverhalte im Sinn von Absatz 1 und macht
+
 die notwendigen Berechnungen. 13
-2
-
 § 6 14
 
 Bezüger von Sozialhilfe
 
-Obligatorisch Versicherte haben insoweit Anspruch auf die volle Vergütung der monatlichen
+1 Obligatorisch Versicherte haben insoweit Anspruch auf die volle Vergütung der monatlichen
+
 Durchschnittsprämien nach § 3 dieser Verordnung, als sie wirtschaftliche Sozialhilfe gemäss den §§ 28
 Absatz 1, 29 Absatz 1 und 61 Absatz 1 des Sozialhilfegesetzes vom 24. Oktober 1989 15 oder
 Mutterschaftsbeihilfe gemäss § 54 des Sozialhilfegesetzes 15 beziehen. 16
-1
 
-Die zuständige Sozialbehörde meldet der Ausgleichskasse Beginn und Ende der wirtschaftlichen Sozialhilfe
-bzw. der Mutterschaftsbeihilfe. Gleichzeitig beantragt sie die Drittauszahlung im Sinn von § 16 Absatz 1a
-des Prämienverbilligungsgesetzes.
-2
+2 Die zuständige Sozialbehörde meldet der Ausgleichskasse Beginn und Ende der wirtschaftlichen
 
-Die Absätze 1 und 2 gelten nicht für unterstützungsbedürftige Asylbewerber (Art. 10a Abs. 1 der
+Sozialhilfe bzw. der Mutterschaftsbeihilfe. Gleichzeitig beantragt sie die Drittauszahlung im Sinn von § 16
+Absatz 1a des Prämienverbilligungsgesetzes.
+
+3 Die Absätze 1 und 2 gelten nicht für unterstützungsbedürftige Asylbewerber (Art. 10a Abs. 1 der
+
 Asylverordnung 2 über Finanzierungsfragen vom 22. Mai 1991 17 ) und vorläufig aufgenommene Ausländer
 ohne Flüchtlingseigenschaft mit Ausländerausweis F. 16
-3
-
 § 6a 18
 
 Obligatorisch Versicherte mit Familienangehörigen in EG-Staaten
 
-Schweizer Staatsangehörige und Angehörige eines EG-Staates, welche die Voraussetzungen von § 5 des
+1 Schweizer Staatsangehörige und Angehörige eines EG-Staates, welche die Voraussetzungen von § 5 des
+
 Prämienverbilligungsgesetzes erfüllen, können mit einem Zusatzblatt zur ordentlichen Anmeldung für sich
 und ihre in einem EG-Staat wohnhaften, nicht erwerbstätigen Familienangehörigen, die beim gleichen
 Krankenversicherer obligatorisch versichert sind, einen Gesamtanspruch auf Prämienverbilligung nach
-1
-
 Artikel 65a des Bundesgesetzes über die Krankenversicherung vom 18. März 1994 19 (KVG) geltend
 machen. Das Verfahren richtet sich nach § 12 des Prämienverbilligungsgesetzes.
 
-Der Gesamtanspruch wird unter Vorbehalt der folgenden Bestimmungen nach den allgemeinen Vorschriften
-des Prämienverbilligungsgesetzes berechnet. Fehlen kantonale Vorschriften, sind die Regeln der
-Prämienverbilligung nach Artikel 66a KVG als subsidiäres Recht anwendbar.
-2
+2 Der Gesamtanspruch wird unter Vorbehalt der folgenden Bestimmungen nach den allgemeinen
 
-Die vom Bund festgelegten Durchschnittsprämien der EG-Staaten gelten als Richtprämien für Personen, die
-in EG-Staaten wohnen. Ausländische Einkommen und Vermögen werden aufgrund der Regeln der
+Vorschriften des Prämienverbilligungsgesetzes berechnet. Fehlen kantonale Vorschriften, sind die Regeln
+der Prämienverbilligung nach Artikel 66a KVG als subsidiäres Recht anwendbar.
+
+3 Die vom Bund festgelegten Durchschnittsprämien der EG-Staaten gelten als Richtprämien für Personen,
+
+die in EG-Staaten wohnen. Ausländische Einkommen und Vermögen werden aufgrund der Regeln der
 Prämienverbilligung nach Artikel 66a KVG angerechnet. Vermögen, das nicht belegt wird, kann aufgrund
 des Kapitalertrags in sinngemässer Anwendung von Artikel 28 Absatz 2 der Verordnung über die Alters- und
 Hinterlassenenversicherung vom 31. Oktober 1947 20 festgelegt werden.
-3
 
-Der Gesamtanspruch wird in der Regel dem zuständigen Krankenversicherer in der Schweiz ausbezahlt.
+4 Der Gesamtanspruch wird in der Regel dem zuständigen Krankenversicherer in der Schweiz ausbezahlt.
+
 Ausnahmsweise kann die Auszahlung an die in der Schweiz wohnhafte Person oder an berechtigte Dritte in
 der Schweiz erfolgen, wenn die zweckmässige Verwendung der Mittel gewährleistet ist.
-4
-
 § 6b 21
 
 Anspruch im Jahr des Inkrafttretens des Freizügigkeitsabkommens 22
 
-Versicherte in EG-Staaten haben für die Monate ab 1. Juni 2002 bis zum Ende des Jahres 2002 anteilmässig
-Anspruch auf Prämienverbilligung.
-1
+1 Versicherte in EG-Staaten haben für die Monate ab 1. Juni 2002 bis zum Ende des Jahres 2002 anteilmässig
 
-Im Kanton Luzern wohnhafte Angehörige von EG-Staaten, die sich im ordentlichen Verfahren angemeldet
+Anspruch auf Prämienverbilligung.
+
+2 Im Kanton Luzern wohnhafte Angehörige von EG-Staaten, die sich im ordentlichen Verfahren angemeldet
+
 haben, erhalten nach dem 1. Juni 2002 ein Zusatzblatt für Familienangehörige. Andere im Kanton Luzern
 wohnhafte Versicherte mit Familienangehörigen in EG-Staaten können den Anspruch für sich und ihre
 Angehörigen bis am 1. Dezember 2002 geltend machen. Ansprüche, die nach Ablauf dieser Frist geltend
 gemacht werden, sind gemäss § 12 Absatz 3 des Prämienverbilligungsgesetzes verwirkt.
-2
 
-Für die Berechnung des Gesamtanspruchs sind die Verhältnisse der Familienangehörigen in EG-Staaten am
+3 Für die Berechnung des Gesamtanspruchs sind die Verhältnisse der Familienangehörigen in EG-Staaten am
+
 1. Juni 2002 massgebend. Es kann auf die wirtschaftlichen Verhältnisse am 1. Januar 2002 abgestellt werden,
 wenn eine unterjährige Abgrenzung nur mit erhöhtem Aufwand möglich ist.
-3
-
 § 6c 23
 
 Angehörige von EFTA-Staaten
@@ -180,10 +174,10 @@ Liegt der gesamte Anspruch auf Prämienverbilligung unter 300 Franken, wird der 
 Dies gilt auch bei einem Gesamtanspruch im Sinn von § 5 Absatz 2 des Prämienverbilligungsgesetzes.
 § 7a 25
 
-Meldung an die Dienststelle Steuern des Kantons 25a
+Meldung an die Dienststelle Steuern des Kantons 26
 
 Zur richtigen Durchführung von Artikel 33 Absatz 1g des Bundesgesetzes über die direkte Bundessteuer
-vom 14. Dezember 1990 26 meldet die Ausgleichskasse der Dienststelle Steuern des Kantons 25a diejenigen
+vom 14. Dezember 1990 27 meldet die Ausgleichskasse der Dienststelle Steuern des Kantons 26 diejenigen
 Prämienverbilligungen, die sie ab 1997 ausgerichtet hat.
 
 V. Schlussbestimmungen
@@ -210,11 +204,11 @@ Der Staatsschreiber: Baumeler
 
 * K 1995 3554 und G 1995 502
 1 SRL Nr. 866. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-2 Fassung des Ingresses gemäss Änderung vom 18. November 1997, in Kraft seit dem 1. Januar 1998 (G 1997 413).
+2 Fassung des Ingresses gemäss Änderung vom 20. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 381).
 3 Fassung gemäss Änderung vom 14. Mai 2002, in Kraft seit dem 1. Juni 2002 (G 2002 142).
 4 Fassung gemäss Änderung vom 28. November 2006, in Kraft seit dem 1. Januar 2007 (G 2006 358).
 5 Fassung gemäss Änderung vom 28. November 2006, in Kraft seit dem 1. Januar 2007 (G 2006 358).
-6 Eingefügt durch Änderung vom 28. November 2006, in Kraft seit dem 1. Januar 2007 (G 2006 358).
+6 Fassung gemäss Änderung vom 20. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 381).
 7 Eingefügt durch Änderung vom 28. November 2006, in Kraft seit dem 1. Januar 2007 (G 2006 358).
 8 Fassung gemäss Änderung vom 18. November 1997, in Kraft seit dem 1. Januar 1998 (G 1997 413).
 9 Fassung gemäss Änderung vom 28. November 2006, in Kraft seit dem 1. Januar 2007 (G 2006 358).
@@ -235,11 +229,11 @@ Der Staatsschreiber: Baumeler
 23 Eingefügt durch Änderung vom 14. Mai 2002, in Kraft seit dem 1. Juni 2002 (G 2002 142).
 24 Fassung gemäss Änderung vom 28. November 2006, in Kraft seit dem 1. Januar 2007 (G 2006 358).
 25 Eingefügt durch Änderung vom 18. November 1997, in Kraft seit dem 1. Januar 1998 (G 1997 413).
-25a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die
-Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «kantonale
-Steuerverwaltung» durch «Dienststelle Steuern des Kantons» ersetzt.
+26 Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung
+der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «kantonale Steuerverwaltung» durch
+«Dienststelle Steuern des Kantons» ersetzt.
 
-26 SR 642.11
+27 SR 642.11
 
 Tabelle der Änderungen der Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsverordnung) vom 12. Dezember 1995 (G 1995 502)
 Nr. der
@@ -332,6 +326,16 @@ G 2004 541
 G 2005 417
 G 2006 358
 
+12.
+
+Änderung
+
+20. 11. 07
+
+K 2007 3424
+
+G 2007 381
+
 §5
 §§ 2, 3, 6
 Ingress, §§ 2–4, 6
@@ -346,6 +350,7 @@ Ingress, §§ 2–4, 6
 §2
 Titel vor § 2, §§ 2, 3, 4, 7
 §§ 2a, 2b
+Ingress, § 2a
 
 geändert
 geändert
@@ -361,5 +366,6 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 
 1
