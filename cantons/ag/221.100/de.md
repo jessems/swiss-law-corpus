@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "221.100"
 title: "Zivilrechtspflegegesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/912/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/916/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/276"
 format: "pdf"
 ---
@@ -51,39 +51,40 @@ I. Ausschliessungsgründe
 § 2
 Der Richter ist von der Ausübung seines Amtes ausgeschlossen in Streitsachen,
 a) 1) in denen Partei sind:
-1. er selbst oder sein Ehegatte bzw. eingetragener Partner, auch
-wenn die Ehe bzw. die eingetragene Partnerschaft aufgelöst
-worden ist,
-2. Personen, die mit ihm oder seinem Ehegatten bzw. eingetragenen Partner in gerader Linie oder in der Seitenlinie bis zum Grad
-der Geschwisterkinder verwandt oder verschwägert sind,
-3. Personen, denen er oder sein Ehegatte bzw. eingetragener Partner Vormund oder Beistand ist oder war,
-4. Personen, mit denen er oder sein Ehegatte bzw. eingetragener
-Partner durch einen Arbeitsvertrag verbunden sind,
+1. er selbst oder sein Ehegatte beziehungsweise eingetragener Partner, auch wenn die Ehe beziehungsweise die eingetragene Partnerschaft aufgelöst worden ist,
+2. Personen, die mit ihm oder seinem Ehegatten beziehungsweise
+eingetragenen Partner in gerader Linie oder in der Seitenlinie bis
+zum Grad der Geschwisterkinder verwandt oder verschwägert
+sind,
+3. Personen, denen er oder sein Ehegatte beziehungsweise eingetragener Partner Vormund oder Beistand ist oder war,
+4. Personen, mit denen er oder sein Ehegatte beziehungsweise
+eingetragener Partner durch einen Arbeitsvertrag verbunden
+sind,
 5. Vereine, Handelsgesellschaften oder Genossenschaften, deren
-geschäftsführendem Organ er oder sein Ehegatte bzw. eingetragener Partner angehört,
-6. Stiftungen, deren Stifter er oder sein Ehegatte bzw. eingetragener Partner ist, sowie solche, in denen er oder sein Ehegatte bzw.
-eingetragener Partner Mitglied eines Organs ist oder dem fest
-umschriebenen Kreis der Begünstigten angehört,
+geschäftsführendem Organ er oder sein Ehegatte beziehungsweise eingetragener Partner angehört,
+6. Stiftungen, deren Stifter er oder sein Ehegatte beziehungsweise
+eingetragener Partner ist, sowie solche, in denen er oder sein
+Ehegatte beziehungsweise eingetragener Partner Mitglied eines
+Organs ist oder dem fest umschriebenen Kreis der Begünstigten
+angehört,
 7. Gemeinden oder andere öffentlich-rechtliche Körperschaften
 oder Anstalten, deren Verwaltungsorganen er oder sein Ehegatte
-bzw. eingetragener Partner angehört,
-8. Behörden, deren Mitglied er oder sein Ehegatte bzw. eingetragener Partner ist,
+beziehungsweise eingetragener Partner angehört,
+8. Behörden, deren Mitglied er oder sein Ehegatte beziehungsweise
+eingetragener Partner ist,
 b) in denen als gesetzlicher Vertreter, Bevollmächtigter oder Anwalt
 eine Person auftritt oder aufgetreten ist, zu der er in einem Verhältnis
 im Sinne von litera a Ziff. 1–3 steht,
-c) 2) in denen er oder sein Ehegatte bzw. eingetragener Partner schon als
-Richter in einer andern Instanz, als Mitglied einer Behörde, als
-Beamter, Rechtsberater, Schiedsrichter, Bevollmächtigter oder
-Anwalt einer Partei gehandelt hat oder als Zeuge oder Sachverständiger angehört worden ist oder noch anzuhören sein wird.
+c) 2) in denen er oder sein Ehegatte beziehungsweise eingetragener Partner
+schon als Richter in einer andern Instanz, als Mitglied einer Behörde,
+als Beamter, Rechtsberater, Schiedsrichter, Bevollmächtigter oder
+1) Fassung gemäss Ziff. I./6. des Gesetzes über die Anpassungen der kantonalen
 
-1) Fassung
-
-gemäss Ziffer 6 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 110).
-2) Fassung gemäss Ziffer 6 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 110).
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 321).
+2) Fassung gemäss Ziff. I./6. des Gesetzes über die Anpassungen der kantonalen
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 321).
 
 2
 
@@ -91,15 +92,18 @@ Zivilprozessordnung
 
 221.100
 
+Anwalt einer Partei gehandelt hat oder als Zeuge oder Sachverständiger angehört worden ist oder noch anzuhören sein wird.
 § 3
 Ausserdem kann ein Richter abgelehnt werden oder selber seinen Aus- II. Ablehnungsgründe
 stand beantragen
-a) 1) in Streitsachen, in denen Partei sind:
+1)
+a) in Streitsachen, in denen Partei sind:
 1. Vereine, Handelsgesellschaften oder Genossenschaften, deren
-Mitglied er oder sein Ehegatte bzw. eingetragener Partner ist,
+Mitglied er oder sein Ehegatte beziehungsweise eingetragener
+Partner ist,
 2. Gemeinden oder andere öffentlich-rechtliche Körperschaften
-oder Anstalten, denen er oder sein Ehegatte bzw. eingetragener
-Partner angehört,
+oder Anstalten, denen er oder sein Ehegatte beziehungsweise
+eingetragener Partner angehört,
 b) wenn zwischen ihm und einer Partei Freundschaft, Feindschaft oder
 ein Pflicht- oder Abhängigkeitsverhältnis besteht,
 c) wenn andere Umstände vorliegen, die ihn als befangen erscheinen
@@ -128,17 +132,11 @@ ein Ablehnungsgrund vorliegt.
 Ist streitig, ob ein Ausschliessungsgrund besteht, oder wird von einer III. Für den Entzuständige
 Partei oder von einem Richter ein Ablehnungsgrund geltend gemacht, scheid
 Instanz
-2)
-entscheiden über den Ausstand
-a) des Friedensrichters der Gerichtspräsident,
-1) Fassung
+entscheiden über den Ausstand 1)
+1) Fassung gemäss Ziff. I./6. des Gesetzes über die Anpassungen der kantonalen
 
-gemäss Ziffer 6 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 111).
-2) Fassung des Einleitungssatzes gemäss Ziff. II des Gesetzes über die
-Strafrechtspflege (Strafprozessordnung, StPO) vom 2. Juli 2002, in Kraft seit
-1. Januar 2003 (AGS 2002 S. 378).
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 322).
 
 3
 
@@ -146,15 +144,17 @@ Strafrechtspflege (Strafprozessordnung, StPO) vom 2. Juli 2002, in Kraft seit
 
 Zivilprozessordnung
 
+a)
 b)
 c)
 
+des Friedensrichters der Gerichtspräsident,
 des Gerichtspräsidenten eine Kommission des Obergerichtes,
 von Bezirksrichtern oder Oberrichtern das Gericht, die Abteilung, die
 Kammer oder die Kommission selbst, wenn nicht die Mehrzahl der
 Richter davon betroffen ist, andernfalls eine Kommission des
 Obergerichtes,
-d) 1) aller oder so vieler Oberrichter, dass keine gültige Verhandlung mehr
+d) 2) aller oder so vieler Oberrichter, dass keine gültige Verhandlung mehr
 stattfinden kann: so viele ausserordentliche Ersatzrichter, wie zur
 Beurteilung der Ausstandsfrage und nötigenfalls der Hauptsache
 selbst erforderlich sind; der Obergerichtspräsident bezeichnet diese
@@ -188,9 +188,12 @@ Ist streitig, ob eine Zivilprozesssache vorliegt, werden die Akten dem
 Obergericht zur Beurteilung übermittelt, das nötigenfalls den Grossen Rat
 zum Entscheid anruft (§ 82 Abs. 1 lit. d Kantonsverfassung).
 
-1) Eingefügt
+1) Fassung
 
-durch Ziff. II des Gesetzes über die Strafrechtspflege
+des Einleitungssatzes gemäss Ziff. II. des Gesetzes über die
+Strafrechtspflege (Strafprozessordnung, StPO) vom 2. Juli 2002, in Kraft seit
+1. Januar 2003 (AGS 2002 S. 378).
+2) Eingefügt durch Ziff. II. des Gesetzes über die Strafrechtspflege
 (Strafprozessordnung, StPO) vom 2. Juli 2002, in Kraft seit 1. Januar 2003
 (AGS 2002 S. 378).
 
@@ -221,13 +224,13 @@ Gerichtspräsidenten überlassen,
 e) 5) in Verfahren betreffend Auflösung der eingetragenen Partnerschaft
 auf gemeinsames Begehren hin, sofern das Urteil in Gutheissung
 eines gemeinsamen Begehrens und durch antragsgemässe Genehmigung einer vollständigen Vereinbarung über die Auflösung gefällt
-werden kann (Art. 29 Abs. 1 des Bundesgesetzes über die eingetragene Partnerschaft gleichgeschlechtlicher Paare [Partnerschaftsgesetz, PartG] vom 18. Juni 20041)) oder wenn sich die eingetragenen
+werden kann (Art. 29 Abs. 1 des Bundesgesetzes über die eingetragene Partnerschaft gleichgeschlechtlicher Paare [Partnerschaftsgesetz, PartG] vom 18. Juni 2004 6)) oder wenn sich die eingetragenen
 Partner im Laufe des Verfahrens umfassend einigen,
 
-1) Fassung gemäss Ziff. 4 des Gesetzes über Massnahmen zur Erneuerung der
+1) Fassung gemäss Ziff. 4. des Gesetzes über Massnahmen zur Erneuerung der
 
 Justiz vom 9. September 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 357).
-2) Fassung gemäss Ziff. 4 des Gesetzes über Massnahmen zur Erneuerung der
+2) Fassung gemäss Ziff. 4. des Gesetzes über Massnahmen zur Erneuerung der
 
 Justiz vom 9. September 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 357).
 3) Fassung gemäss Dekret über die Zivilrechtspflege in Ehescheidungssachen vom
@@ -236,14 +239,11 @@ Justiz vom 9. September 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 357).
 4) Eingefügt durch Dekret über die Zivilrechtspflege in Ehescheidungssachen vom
 
 2. November 1999, in Kraft seit 1. Januar 2000 (AGS 1999 S. 355).
-durch Ziffer 6 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 111).
-SR 211.231
+5) Fassung gemäss Ziff. I./6. des Gesetzes über die Anpassungen der kantonalen
 
-5) Eingefügt
-
-1)
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 322).
+6) SR 211.231
 
 5
 
@@ -261,6 +261,8 @@ C. Bezirksgericht
 D. Obergericht
 
 E. Instruktionsrichter
+
+F. Sachzusammenhang
 
 § 12
 1
@@ -281,13 +283,14 @@ Der Instruktionsrichter leitet den Schriftenwechsel und erfüllt die übrigen ih
 2
 Im Verfahren vor dem Gerichtspräsidenten als Einzelrichter und vor
 Bezirksgericht amtet der Gerichtspräsident als Instruktionsrichter. Im Verfahren vor Obergericht ist eines seiner Mitglieder Instruktionsrichter.
+§ 15
+Beim Gericht der Hauptsache können auch Nebenbegehren gestellt werden, die als selbstständige Klagen nicht in seine Zuständigkeit fallen
+würden, sofern sie mit der Hauptsache in engem Zusammenhang stehen.
+1) Eingefügt durch Ziff. I./6. des Gesetzes über die Anpassungen der kantonalen
 
-1) Eingefügt
-
-durch Ziffer 6 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 111).
-2) Fassung gemäss Ziff. 4 des Gesetzes über Massnahmen zur Erneuerung der
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 322).
+2) Fassung gemäss Ziff. 4. des Gesetzes über Massnahmen zur Erneuerung der
 Justiz vom 9. September 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 357).
 3) Aufgehoben durch Gesetz vom 10. November 1992, in Kraft seit 1. Juli 1993
 (AGS Bd. 14 S. 371).
@@ -298,9 +301,6 @@ Zivilprozessordnung
 
 221.100
 
-§ 15
-Beim Gericht der Hauptsache können auch Nebenbegehren gestellt wer- F. Sachden, die als selbstständige Klagen nicht in seine Zuständigkeit fallen zusammenhang
-würden, sofern sie mit der Hauptsache in engem Zusammenhang stehen.
 § 16
 Der Streitwert wird auf Grund der beim erstinstanzlichen Richter ange- G. Berechnung
 des Streitwertes
@@ -343,22 +343,19 @@ Nutzung, sondern auf die Leistungspflicht oder das Nutzungsrecht überhaupt, gil
 Bei ungewisser oder unbeschränkter Dauer gilt als Kapitalwert der
 zwanzigfache jährliche Betrag der eingeklagten Leistung oder Nutzung,
 bei Leibrenten jedoch der Barwert.
+§ 21
+Beim Streit über Bestand oder Umfang von Dienstbarkeiten und nach- II. Besondere
+barrechtlichen Eigentumsbeschränkungen ist das grössere der beteiligten Fälle
+a) DienstbarkeiInteressen massgebend.
+ten, Eigentumsbeschränkungen
 
 7
 
 221.100
 
-II. Besondere
-Fälle
-a) Dienstbarkeiten, Eigentumsbeschränkungen
-
 Zivilprozessordnung
 
-§ 21
-Beim Streit über Bestand oder Umfang von Dienstbarkeiten und nachbarrechtlichen Eigentumsbeschränkungen ist das grössere der beteiligten
-Interessen massgebend.
 § 22
-
 b) Sicherstellungen und
 Pfandrechte
 
@@ -727,9 +724,9 @@ Handlungen, die sich auf dessen Einleitung, Durchführung und Beendigung durch A
 
 der Anwältinnen und Anwälte (EG BGFA) vom 2. November 2004, in Kraft seit
 1. Juli 2005 (AGS 2005 S. 174).
-2) Fassung gemäss Ziffer 6 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 111).
+2) Fassung gemäss Ziff. I./6. des Gesetzes über die Anpassungen der kantonalen
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 322).
 3) Eingefügt durch § 30 Abs. 2 des Einführungsgesetzes zum Bundesgesetz über
 Schuldbetreibung und Konkurs (EG SchKG) vom 22. Februar 2005, in Kraft
 seit 1. Januar 2006 (AGS 2005 S. 554).
@@ -856,10 +853,12 @@ nicht Ausnahmen vorsieht.
 
 1) Fassung gemäss Ziffer I./4. der Übergangsverordnung über die Umsetzung der
 
-neuen Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 315).
+neuen Bundesgesetzgebung im Strafrecht und Strafprozessrecht
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 315).
 
 16
+
+vom
 
 Zivilprozessordnung
 
@@ -908,11 +907,10 @@ spätestens am letzten Tag der Frist bei der Stelle, für die sie bestimmt der F
 sind, einlangen oder für diese bei der schweizerischen Post aufgegeben
 worden sind.
 
-1) Fassung
+1) Fassung gemäss Ziff. I./6. des Gesetzes über die Anpassungen der kantonalen
 
-gemäss Ziffer 6 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 111).
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 322).
 
 17
 
@@ -1315,37 +1313,39 @@ Treuen
 
 b)
 
+wenn sich die unterliegende Partei in guten Treuen zur Prozessführung veranlasst sehen konnte oder die Höhe der Forderung von der
+Ausmittlung durch Sachverständige oder vom richterlichen Ermessen
+abhängig war,
+
 c) Personen-,
 familien- und
 erbrechtliche
 Streitsachen
 sowie Verfahren
-gemäss PartG
-d) Andere besondere Umstände
+gemäss Partnerschaftsgesetz 1)
 
-c) 1) in personen-, familien- und erbrechtlichen Streitsachen, in Verfahren
+c) 2) in personen-, familien- und erbrechtlichen Streitsachen, in Verfahren
 gemäss Partnerschaftsgesetz sowie in andern Streitsachen zwischen
 Verwandten und Verschwägerten,
-d)
 
-wenn sich die unterliegende Partei in guten Treuen zur Prozessführung veranlasst sehen konnte oder die Höhe der Forderung von der
-Ausmittlung durch Sachverständige oder vom richterlichen Ermessen
-abhängig war,
+1) Fassung gemäss Ziff. I./6. des Gesetzes über die Anpassungen der kantonalen
 
-wenn andere besondere Umstände vorliegen, die eine Abweichung
-von den Regeln des § 112 als billig erscheinen lassen.
-
-1) Fassung
-
-gemäss Ziffer 6 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 112).
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 323).
+2) Fassung gemäss Ziff. I./6. des Gesetzes über die Anpassungen der kantonalen
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 323).
 
 24
 
 Zivilprozessordnung
 
+d)
+
 221.100
+
+wenn andere besondere Umstände vorliegen, die eine Abweichung d) Andere besondere Umstände
+von den Regeln des § 112 als billig erscheinen lassen.
 
 § 114
 1
@@ -1388,13 +1388,18 @@ Anspruch im Streite liegt.
 Kanton und andere öffentlichrechtliche
 Körperschaften
 
-§ 119
-Die Parteien können von den Gerichtskosten befreit werden, wenn b) Aus besondebesondere Gründe es rechtfertigen, insbesondere wenn sie von keiner ren Gründen
-Partei veranlasst worden sind.
-
 25
 
 221.100
+
+Zivilprozessordnung
+
+b) Aus besonderen Gründen
+
+§ 119
+Die Parteien können von den Gerichtskosten befreit werden, wenn
+besondere Gründe es rechtfertigen, insbesondere wenn sie von keiner
+Partei veranlasst worden sind.
 
 II. Ersatz von
 Parteikosten
@@ -1411,8 +1416,6 @@ Entscheiden
 III. Abänderung
 der Gerichtsgebühr durch das
 Obergericht
-
-Zivilprozessordnung
 
 § 120
 Sind durch Verstoss des erstinstanzlichen Richters gegen grundlegende
@@ -1445,6 +1448,8 @@ A. Geltungsbereich
 
 B. Voraussetzungen
 
+26
+
 § 124
 Die Bestimmungen über die unentgeltliche Rechtspflege gelten in allen in
 diesem Gesetz geregelten Verfahren.
@@ -1452,24 +1457,16 @@ diesem Gesetz geregelten Verfahren.
 1
 Natürlichen Personen wird auf Gesuch die unentgeltliche Rechtspflege
 bewilligt, wenn sie ohne erhebliche Beeinträchtigung des für sie und ihre
-Familie bzw. des für ihren eingetragenen Partner notwendigen Unterhaltes
-die Prozesskosten nicht bestreiten können. 1)
-1) Fassung
-
-gemäss Ziffer 6 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 112).
-
-26
 
 Zivilprozessordnung
 
 221.100
 
+Familie beziehungsweise des für ihren eingetragenen Partner notwendigen
+Unterhaltes die Prozesskosten nicht bestreiten können. 1)
 2
 Einem Gesuch ist nur zu entsprechen, wenn der Prozess nicht als
 offenbar aussichtslos oder mutwillig erscheint.
-
 § 126
 C. Wirkungen
 Die Wirkungen der unentgeltlichen Rechtspflege sind
@@ -1500,36 +1497,24 @@ werden.
 3
 Dem Gesuch ist ein Zeugnis des Gemeinderates des Wohnsitzes oder
 einer anderen zuständigen Behörde über die Familien-, Partnerschafts-,
-Vermögens- und Einkommensverhältnisse beizulegen. 1)
+Vermögens- und Einkommensverhältnisse beizulegen. 2)
 1
 
-§ 129
-Der Richter kann weitere Berichte einholen, den Gesuchsteller einver- II. Prüfung des
-Gesuches;
-nehmen und die Gegenpartei zur Stellungnahme einladen.
-Entscheid
-2
-Er entscheidet über das Gesuch nach vorläufiger Prüfung der Prozessaussichten.
-1
+1) Fassung gemäss Ziff. I./6. des Gesetzes über die Anpassungen der kantonalen
 
-1) Fassung
-
-gemäss Ziffer 6 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 112).
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 323).
+2) Fassung gemäss Ziff. I./6. des Gesetzes über die Anpassungen der kantonalen
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 323).
 
 27
 
 221.100
 
-Zivilprozessordnung
-
-Die Bewilligung der unentgeltlichen Rechtspflege wirkt zurück auf den
-Zeitpunkt der Einreichung des Gesuches.
-4
-Im Verfahren um Bewilligung der unentgeltlichen Rechtspflege werden
-in der Regel keine Gerichts- und Parteikosten auferlegt.
-3
+II. Prüfung des
+Gesuches;
+Entscheid
 
 E. Unentgeltlicher
 Rechtsvertreter
@@ -1542,8 +1527,20 @@ der unentgeltlichen
 Rechtspflege
 I. Widerruf der
 Bewilligung
-II. Nachzahlung
 
+Zivilprozessordnung
+
+§ 129
+1
+Der Richter kann weitere Berichte einholen, den Gesuchsteller einvernehmen und die Gegenpartei zur Stellungnahme einladen.
+2
+Er entscheidet über das Gesuch nach vorläufiger Prüfung der Prozessaussichten.
+3
+Die Bewilligung der unentgeltlichen Rechtspflege wirkt zurück auf den
+Zeitpunkt der Einreichung des Gesuches.
+4
+Im Verfahren um Bewilligung der unentgeltlichen Rechtspflege werden
+in der Regel keine Gerichts- und Parteikosten auferlegt.
 § 130
 1
 Bei der Zuweisung eines unentgeltlichen Rechtsvertreters trägt der
@@ -1569,13 +1566,7 @@ Der Grosse Rat erlässt durch Dekret die erforderlichen Ausführungsbestimmungen
 Der Richter widerruft die Bewilligung der unentgeltlichen Rechtspflege,
 wenn sich im Laufe des Prozesses ergibt, dass ihre Voraussetzungen nie
 gegeben waren oder nicht mehr gegeben sind.
-§ 133
-1
-Kommt eine Partei durch den Ausgang des Prozesses oder innerhalb von
-zehn Jahren seit der Rechtskraft des Urteils auf andere Weise in günstige
-wirtschaftliche Verhältnisse, ordnet der Richter die Einforderung der ihr
-auferlegten Gerichtskosten und der dem Rechtsvertreter bezahlten
-Entschädigung an.
+
 1) Aufgehoben durch Einführungsgesetz zum Bundesgesetz über die Freizügigkeit
 
 der Anwältinnen und Anwälte (EG BGFA) vom 2. November 2004, in Kraft seit
@@ -1590,13 +1581,19 @@ Zivilprozessordnung
 
 221.100
 
+§ 133
+1
+Kommt eine Partei durch den Ausgang des Prozesses oder innerhalb von II. Nachzahlung
+zehn Jahren seit der Rechtskraft des Urteils auf andere Weise in günstige
+wirtschaftliche Verhältnisse, ordnet der Richter die Einforderung der ihr
+auferlegten Gerichtskosten und der dem Rechtsvertreter bezahlten
+Entschädigung an.
+2
 Dem Rechtsvertreter kann bewilligt werden, seinen über die staatliche
 Entschädigung hinausgehenden Honoraranspruch geltend zu machen.
 3
 Zuständig ist der Richter, bei dem das Gesuch um Bewilligung der
 unentgeltlichen Rechtspflege zu stellen war (§ 128 Abs. 1).
-2
-
 § 134
 1
 Gegen einen Entscheid des Gerichtspräsidenten, durch welchen die un- G. Rechtsmittel
@@ -1664,11 +1661,10 @@ Gesuch Folge.
 Dem Beklagten bleiben alle Einreden im gerichtlichen Verfahren
 gewahrt (§ 179 Abs. 1 lit. a).
 
-1) Fassung
+1) Fassung gemäss Ziff. I./6. des Gesetzes über die Anpassungen der kantonalen
 
-gemäss Ziffer 6 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 112).
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 323).
 2) SR 210
 3) Fassung gemäss § 30 Abs. 2 des Einführungsgesetzes zum Bundesgesetz über
 Schuldbetreibung und Konkurs (EG SchKG) vom 22. Februar 2005, in Kraft
@@ -1726,11 +1722,10 @@ nachsuchen.
 Der Friedensrichter wirkt auf eine sachgerechte Erledigung der Streit- VI. Vermittlungsverhandlung
 sache hin.
 
-1) Fassung
+1) Fassung gemäss Ziff. I./6. des Gesetzes über die Anpassungen der kantonalen
 
-gemäss Ziffer 6 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 112).
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 323).
 
 31
 
@@ -1798,7 +1793,7 @@ c) einen Augenschein nehmen (§§ 244 Abs. 1, 245).
 Es steht im Ermessen des Friedensrichters, ob er für die Beweiserhebungen eine Verhandlung ansetzen will; den Parteien ist das Erscheinen
 zu einer solchen Verhandlung freigestellt.
 1) Redaktionell bereinigt.
-2) Fassung gemäss Ziff. 4 des Gesetzes über Massnahmen zur Erneuerung der
+2) Fassung gemäss Ziff. 4. des Gesetzes über Massnahmen zur Erneuerung der
 
 Justiz vom 9. September 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 357).
 
@@ -1857,7 +1852,7 @@ a) die Bezeichnung der Parteien,
 b) den Zeitpunkt der Einreichung des Gesuches und der Vermittlungsverhandlung,
 
 1) Redaktionell bereinigt.
-2) Fassung gemäss Ziff. 4 des Gesetzes über Massnahmen zur Erneuerung der
+2) Fassung gemäss Ziff. 4. des Gesetzes über Massnahmen zur Erneuerung der
 
 Justiz vom 9. September 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 357).
 
@@ -1919,7 +1914,7 @@ Rechtspflege
 Der Friedensrichter kann einer mittellosen Partei für das Vermittlungsund Urteilsverfahren die unentgeltliche Rechtspflege bewilligen, jedoch
 ohne Zuweisung eines unentgeltlichen Rechtsvertreters (§§ 125 ff.).
 
-1) Fassung gemäss Ziff. 4 des Gesetzes über Massnahmen zur Erneuerung der
+1) Fassung gemäss Ziff. 4. des Gesetzes über Massnahmen zur Erneuerung der
 
 Justiz vom 9. September 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 357).
 
@@ -2003,13 +1998,14 @@ Bei Verfahren auf Ehescheidung und Ehetrennung sowie bei Verfahren
 auf Auflösung der eingetragenen Partnerschaft kann sich die Klage
 vorerst auf die Bezeichnung der Parteien sowie das Datum und die
 Unterschrift des Klägers oder seines Vertreters beschränken. Werden die
-übrigen formellen Anforderungen an die Klage (Absatz 1–3) oder an das
-gemeinsame Scheidungsbegehren (§ 196a) bzw. an das gemeinsame
+übrigen formellen Anforderungen an die Klage (Abs. 1–3) oder an das
+gemeinsame Scheidungsbegehren (§ 196a) beziehungsweise an das
+gemeinsame Begehren um Auflösung der eingetragenen Partnerschaft (§
 
-1) Aufgehoben durch Ziff. 4 des Gesetzes über Massnahmen zur Erneuerung der
+1) Aufgehoben durch Ziff. 4. des Gesetzes über Massnahmen zur Erneuerung der
 
 Justiz vom 9. September 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 357).
-2) Fassung gemäss Ziff. 4 des Gesetzes über Massnahmen zur Erneuerung der
+2) Fassung gemäss Ziff. 4. des Gesetzes über Massnahmen zur Erneuerung der
 
 Justiz vom 9. September 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 357).
 
@@ -2019,9 +2015,10 @@ Zivilprozessordnung
 
 221.100
 
-Begehren um Auflösung der eingetragenen Partnerschaft innert drei
-Monaten erfüllt, wird die Rechtshängigkeit nicht unterbrochen. 1)
+196h) innert drei Monaten erfüllt, wird die Rechtshängigkeit nicht
+unterbrochen. 1)
 § 168
+1
 Geht die Klage auf eine Geldleistung, ist die Höhe der Forderung zu II. Insbesondere
 a) Klage auf eine
 beziffern.
@@ -2030,8 +2027,6 @@ Geldleistung
 Ist der Kläger hiezu nicht in der Lage, kann er den zuzusprechenden
 Betrag in das richterliche Ermessen stellen. Er hat jedoch einen
 Höchstbetrag anzugeben.
-1
-
 § 169
 Geht die Klage auf ein anderes Tun oder ein Unterlassen, soll angegeben b) Klage auf ein
 anderes Tun oder
@@ -2053,11 +2048,10 @@ tet worden ist (§§ 136, 137, 160), wird der Streitgegenstand mit der Ein- Klag
 reichung der Klage beim Richter rechtshängig, und es treten die in § 140
 aufgeführten Wirkungen ein.
 
-1) Fassung
+1) Fassung gemäss Ziff. I./6. des Gesetzes über die Anpassungen der kantonalen
 
-gemäss Ziffer 6 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 112).
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 324).
 
 37
 
@@ -2190,11 +2184,10 @@ wird, ist zulässig.
 Die Widerklage ist mit der Antwort einzureichen. Vorbehalten bleibt die
 Widerklage im Ehescheidungsverfahren sowie im Verfahren auf Auflösung der eingetragenen Partnerschaft. 1)
 
-1) Fassung
+1) Fassung gemäss Ziff. I./6. des Gesetzes über die Anpassungen der kantonalen
 
-gemäss Ziffer 6 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 113).
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 324).
 
 39
 
@@ -2570,13 +2563,13 @@ Gesetzes über das ordentliche Verfahren sinngemäss.
 2
 Für das Ehetrennungsverfahren kommen die Regeln des Ehescheidungsverfahrens sinngemäss zur Anwendung.
 
-cc) 3) Verfahren auf Auflösung der eingetragenen Partnerschaft
+cc) Verfahren auf Auflösung der eingetragenen Partnerschaft 3)
 
 Auflösung der
 eingetragenen
 Partnerschaft
 gemäss Art. 29
-PartG
+Partnerschaftsgesetz
 
 § 196h 4)
 Die Bestimmungen der Artikel 196a, 196b, 196c und 196g Abs. 1 finden
@@ -2601,13 +2594,13 @@ Abs. 1, 195).
 2) Eingefügt durch Dekret über die Zivilrechtspflege in Ehescheidungssachen vom
 
 2. November 1999, in Kraft seit 1. Januar 2000 (AGS 1999 S. 355).
-durch Ziffer 6 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 113).
-4) Eingefügt durch Ziffer 6 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 113).
-3) Eingefügt
+3) Fassung gemäss Ziff. I./6. des Gesetzes über die Anpassungen der kantonalen
+
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 324).
+4) Eingefügt durch Ziff. I./6. des Gesetzes über die Anpassungen der kantonalen
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 324).
 
 46
 
@@ -2921,13 +2914,14 @@ Das Zeugnis können verweigern:
 a) 1) der Ehegatte, der geschiedene Ehegatte einer Partei, der eingetragene
 Partner einer Partei sowie der ehemals eingetragene Partner einer
 Partei, deren eingetragene Partnerschaft gerichtlich aufgelöst wurde,
-b) 2) Personen, die mit der Partei oder ihrem Ehegatten bzw.
+b) 2) Personen, die mit der Partei oder ihrem Ehegatten beziehungsweise
 eingetragenen Partner in gerader Linie oder in der Seitenlinie bis zum
 Grade der Geschwisterkinder verwandt oder verschwägert sind,
 c) Personen, die mit der Partei durch ein Pflegeverhältnis verbunden
 sind oder waren,
-d) 3) Personen, die selber oder deren Ehegatte bzw. eingetragener Partner
-Vormund oder Beistand einer Partei sind oder waren.
+d) 3) Personen, die selber oder deren Ehegatte beziehungsweise
+eingetragener Partner Vormund oder Beistand einer Partei sind oder
+waren.
 § 223
 1
 Das Zeugnis kann überdies verweigert werden
@@ -2941,18 +2935,16 @@ an der Offenbarung überwiegt,
 c) von Anwälten, Notaren, Ärzten und Geistlichen und ihren Hilfspersonen über Geheimnisse, die ihnen in der Ausübung ihres Berufes
 anvertraut worden sind, auch wenn sie durch den Berechtigten von
 der Wahrung des Berufsgeheimnisses befreit werden.
-Bei andern Berufen, die mit einer Schweigepflicht verbunden sind,
-1) Fassung
+1) Fassung gemäss Ziff. I./6. des Gesetzes über die Anpassungen der kantonalen
 
-gemäss Ziffer 6 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 113).
-2) Fassung gemäss Ziffer 6 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 113).
-3) Fassung gemäss Ziffer 6 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 113).
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 324).
+2) Fassung gemäss Ziff. I./6. des Gesetzes über die Anpassungen der kantonalen
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 324).
+3) Fassung gemäss Ziff. I./6. des Gesetzes über die Anpassungen der kantonalen
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 324).
 
 52
 
@@ -2960,6 +2952,7 @@ Zivilprozessordnung
 
 221.100
 
+Bei andern Berufen, die mit einer Schweigepflicht verbunden sind,
 kann der Richter dem Zeugen die Aussagen erlassen, wenn das Interesse an der Geheimhaltung dasjenige an der Offenbarung überwiegt.
 Der Zeuge ist jedoch in allen Fällen zur Aussage verpflichtet, wenn
 er vom Berechtigten von der Geheimhaltungspflicht befreit wird.
@@ -3006,9 +2999,8 @@ Einvernahme bezeichnet werden.
 2
 Nähere Angaben sind zu machen, wenn der Zeuge voraussichtlich in
 Büchern oder andern Aufzeichnungen nachzuschlagen hat.
-3
-Der ausserhalb des Kantons wohnhafte Zeuge ist darüber zu belehren,
-dass er nicht verpflichtet ist, der Vorladung zu folgen, jedoch bei Nicht1) Aufgehoben durch Dekret über die Zivilrechtspflege in Ehescheidungssachen
+
+1) Aufgehoben durch Dekret über die Zivilrechtspflege in Ehescheidungssachen
 
 vom 2. November 1999, in Kraft seit 1. Januar 2000 (AGS 1999 S. 355).
 
@@ -3018,8 +3010,10 @@ vom 2. November 1999, in Kraft seit 1. Januar 2000 (AGS 1999 S. 355).
 
 Zivilprozessordnung
 
-erscheinen der Rechtshilfeweg beschritten werden müsste. Vorbehalten
+Der ausserhalb des Kantons wohnhafte Zeuge ist darüber zu belehren,
+dass er nicht verpflichtet ist, der Vorladung zu folgen, jedoch bei Nichterscheinen der Rechtshilfeweg beschritten werden müsste. Vorbehalten
 bleiben abweichende Bestimmungen in einem Rechtshilfekonkordat.
+3
 
 II. Einvernahme
 a) Austritt des
@@ -3034,6 +3028,8 @@ c) Gegenstand
 der Einvernahme
 
 III. Protokoll
+
+E. Zeugengeld
 
 § 227
 1
@@ -3064,18 +3060,8 @@ Der Zeuge, der seine gesetzlichen Pflichten erfüllt hat, hat Anspruch auf
 ein Zeugengeld.
 2
 Der Grosse Rat regelt durch Dekret die Bemessung der Zeugengelder.
-
-E. Zeugengeld
-
 1
 
-F. Schriftliche
-Auskünfte
-
-1
-
-§ 232
-Der Richter kann von Amtsstellen und ausnahmsweise auch von Privaten schriftliche Auskünfte einziehen.
 1) SR 311.0
 
 54
@@ -3084,6 +3070,11 @@ Zivilprozessordnung
 
 221.100
 
+§ 232
+1
+Der Richter kann von Amtsstellen und ausnahmsweise auch von Pri- F. Schriftliche
+Auskünfte
+vaten schriftliche Auskünfte einziehen.
 2
 Er befindet nach Ermessen, ob diese zum Beweis tauglich sind oder der
 Bekräftigung durch gerichtliches Zeugnis bedürfen.
@@ -3124,29 +3115,15 @@ im Besitz der
 beweisführenden
 Partei
 
-§ 237
-1
-Beruft sich eine Partei für die Feststellung einer erheblichen Tatsache II. Urkunden
-Besitz der
-auf eine Urkunde, die sich im Besitz der Gegenpartei befindet, hat diese im
-Gegenpartei
-sie vorzulegen.
-
 1) SR 210
 
 55
 
 221.100
 
-Zivilprozessordnung
-
-Erklärt die Gegenpartei, dass sie die Urkunde nicht besitze, kann sie
-darüber, wo sie sich befinde, der Beweisaussage (§ 268) unterstellt werden.
-3
-Weigert sie sich, die Urkunde vorzulegen oder darüber, wo sie sich
-befindet, Auskunft zu geben, oder hat sie die Urkunde beseitigt oder
-untauglich gemacht, würdigt der Richter dieses Verhalten nach Ermessen.
-2
+II. Urkunden
+im Besitz der
+Gegenpartei
 
 III. Urkunden
 im Besitz eines
@@ -3167,6 +3144,20 @@ Verweigerung
 
 56
 
+Zivilprozessordnung
+
+§ 237
+1
+Beruft sich eine Partei für die Feststellung einer erheblichen Tatsache
+auf eine Urkunde, die sich im Besitz der Gegenpartei befindet, hat diese
+sie vorzulegen.
+2
+Erklärt die Gegenpartei, dass sie die Urkunde nicht besitze, kann sie
+darüber, wo sie sich befinde, der Beweisaussage (§ 268) unterstellt werden.
+3
+Weigert sie sich, die Urkunde vorzulegen oder darüber, wo sie sich
+befindet, Auskunft zu geben, oder hat sie die Urkunde beseitigt oder
+untauglich gemacht, würdigt der Richter dieses Verhalten nach Ermessen.
 § 238
 Beruft sich eine Partei für die Feststellung einer erheblichen Tatsache auf
 eine Urkunde, die sich im Besitze eines Dritten befindet, ist ihr Gesuch
@@ -3789,11 +3780,10 @@ a) die Bezeichnung des Richters und der Parteien (§ 276 lit. a und b),
 b) die Begehren der Parteien,
 c) die massgeblichen Parteierklärungen, den Vergleich oder den Grund,
 aus welchem der Prozess gegenstandslos geworden ist,
-1) Fassung
+1) Fassung gemäss Ziff. I./6. des Gesetzes über die Anpassungen der kantonalen
 
-gemäss Ziffer 6 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 113).
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 324).
 
 66
 
@@ -3901,21 +3891,19 @@ Gegen den Entscheid kann Beschwerde geführt werden.
 3
 Der Instruktionsrichter des Obergerichtes kann auf Gesuch hin den Entscheid ganz oder teilweise als vorläufig vollstreckbar erklären.
 4
-Soweit mit dem Entscheid Unterhaltsbeiträge (Art. 137 Abs. 2, 173
-Abs. 1, 176 Abs. 1 Ziff. 1, 281–283 ZGB sowie Art. 34 PartG)
-zugesprochen werden oder die provisorische Wiedereinstellung gemäss
-Art. 10 Abs. 3 des Bundesgesetzes über die Gleichstellung von Frau und
-Mann (Gleichstellungsgesetz, GlG) vom 24. März 1995 1) verfügt wird,
-hemmt die Beschwerde die Rechtskraft und die Vollstreckbarkeit nicht,
-sofern der Instruktionsrichter oder die Instruktionsrichterin des
-Obergerichtes nichts anderes anordnet. 2)
+Soweit mit dem Entscheid Unterhaltsbeiträge (Art. 137 Abs. 2, 173 Abs.
+1, 176 Abs. 1 Ziff. 1, 281–283 ZGB sowie Art. 34 PartG) zugesprochen
+werden oder die provisorische Wiedereinstellung gemäss Art. 10 Abs. 3
+des Bundesgesetzes über die Gleichstellung von Frau und Mann (Gleichstellungsgesetz, GlG) vom 24. März 1995 1) verfügt wird, hemmt die
+Beschwerde die Rechtskraft und die Vollstreckbarkeit nicht, sofern der
+Instruktionsrichter oder die Instruktionsrichterin des Obergerichtes nichts
+anderes anordnet. 2)
 
 1) SR 151.1
-2) Fassung
+2) Fassung gemäss Ziff. I./6. des Gesetzes über die Anpassungen der kantonalen
 
-gemäss Ziffer 6 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 113).
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 325).
 
 68
 
@@ -3935,68 +3923,66 @@ ergibt.
 II. Verfügungen und Entscheide gemäss den Einführungsgesetzen zu den Bundesgesetzen
 § 300
 1
-Der Gerichtspräsident erlässt im summarischen Verfahren die durch das A. Einführungszum
-Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 27. März gesetze
-Zivilgesetzbuch
-1911 1), das Einführungsgesetz zum Schweizerischen Obligationenrecht und zum Obligavom 27. Dezember 1911 2) und die diese ergänzenden oder ersetzenden tionenrecht
-Erlasse in das summarische Verfahren gewiesenen Verfügungen und
-Entscheide sowie die übrigen durch das Zivilrecht vorgesehenen
-Verfügungen, die ihrer Natur nach nicht in das ordentliche Verfahren
-gehören.
+Der Gerichtspräsident erlässt im summarischen Verfahren die durch das A. Einführungsgesetze_ zum
+Einführungsgesetz zum Schweizerischen Zivilgesetzbuch und Partner- Zivilgesetzbuch
+schaftsgesetz (EG ZGB) vom 27. März 1911 2), das Einführungsgesetz und Partnerschaftsgesetz
+zum Schweizerischen Obligationenrecht (EG OR) vom 27. Dezember sowie zum
+3)
+1911 und die diese ergänzenden oder ersetzenden Erlasse in das Obligationenrecht
+1)
+summarische Verfahren gewiesenen Verfügungen und Entscheide sowie
+die übrigen durch das Zivilrecht vorgesehenen Verfügungen, die ihrer
+Natur nach nicht in das ordentliche Verfahren gehören. 4)
 2
-In familien- und partnerschaftsrechtlichen Rechtssachen stellt der Richter den Sachverhalt von Amtes wegen fest. 3)
+In familien- und partnerschaftsrechtlichen Rechtssachen stellt der Richter den Sachverhalt von Amtes wegen fest. 5)
 3
 Vorbehalten bleiben die in die Zuständigkeit des Präsidenten des
 Arbeitsgerichtes (§ 386) und des Instruktionsrichters des Handelsgerichtes
 (§ 417) fallenden Verfügungen und Entscheide.
-§ 301
-1
-Der Gerichtspräsident entscheidet im summarischen Verfahren die durch B. Einführungszum
-§ 20 Abs. 1 und 2 des Einführungsgesetzes zum Bundesgesetz über gesetz
-Bundesgesetz
-5)
-Schuldbetreibung und Konkurs (EG SchKG) vom 22. Februar 2005 in über
-Schuldbetreibung
-dieses Verfahren gewiesenen Rechtssachen. 6)
-und Konkurs 4)
-1) SAR 210.100
-2) SAR 210.200
-3) Fassung
 
-gemäss Ziffer 6 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 114).
-4) Fassung gemäss § 30 Abs. 2 des Einführungsgesetzes zum Bundesgesetz über
-Schuldbetreibung und Konkurs (EG SchKG) vom 22. Februar 2005, in Kraft
-seit 1. Januar 2006 (AGS 2005 S. 563).
-5) SAR 231.200
-6) Fassung gemäss § 30 Abs. 2 des Einführungsgesetzes zum Bundesgesetz über
-Schuldbetreibung und Konkurs (EG SchKG) vom 22. Februar 2005, in Kraft
-seit 1. Januar 2006 (AGS 2005 S. 563).
+1) Fassung gemäss Ziff. I./6. des Gesetzes über die Anpassungen der kantonalen
+
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 325).
+2) SAR 210.100
+3) SAR 210.200
+4) Fassung gemäss Ziff. I./6. des Gesetzes über die Anpassungen der kantonalen
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 325).
+5) Fassung gemäss Ziff. I./6. des Gesetzes über die Anpassungen der kantonalen
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 325).
 
 69
 
 221.100
 
+B. Einführungsgesetz zum
+Bundesgesetz
+über
+Schuldbetreibung
+und Konkurs 1)
+
 Zivilprozessordnung
 
+§ 301
+1
+Der Gerichtspräsident entscheidet im summarischen Verfahren die durch
+§ 20 Abs. 1 und 2 des Einführungsgesetzes zum Bundesgesetz über
+Schuldbetreibung und Konkurs (EG SchKG) vom 22. Februar 2005 2) in
+dieses Verfahren gewiesenen Rechtssachen. 3)
+2
 Hinsichtlich des Verfahrens werden die besonderen Vorschriften des
 Bundesgesetzes und des kantonalen Ausführungsgesetzes vorbehalten.
 3
 Im erstinstanzlichen Verfahren ist die Vertretung und Verbeiständung
 durch jede handlungsfähige Person zulässig.
-2
 
 III. Vorsorgliche Verfügungen
 
 A. Voraussetzungen
 
 B. Zuständigkeit
-
-C. Einwendungen
-gegen das Gesuch
-
-70
 
 § 302
 1
@@ -4023,9 +4009,25 @@ Arbeitsgerichtes (§ 385) und des Instruktionsrichters des Handelsgerichtes
 (§ 416) fallenden Verfügungen.
 1
 
+1) Fassung gemäss § 30 Abs. 2 des Einführungsgesetzes zum Bundesgesetz über
+
+Schuldbetreibung und Konkurs (EG SchKG) vom 22. Februar 2005, in Kraft
+seit 1. Januar 2006 (AGS 2005 S. 563).
+2) SAR 231.200
+3) Fassung gemäss § 30 Abs. 2 des Einführungsgesetzes zum Bundesgesetz über
+Schuldbetreibung und Konkurs (EG SchKG) vom 22. Februar 2005, in Kraft
+seit 1. Januar 2006 (AGS 2005 S. 563).
+
+70
+
+Zivilprozessordnung
+
+221.100
+
 § 304
 1
-Das Gesuch wird der Gegenpartei unter Ansetzung einer kurzen Frist zur
+Das Gesuch wird der Gegenpartei unter Ansetzung einer kurzen Frist zur C. Einwendungen
+gegen das Gesuch
 Erhebung von Einwendungen zugestellt.
 2
 Werden keine Einwendungen erhoben, erlässt der Gerichtspräsident die
@@ -4033,11 +4035,6 @@ ihm als zutreffend scheinende Verfügung.
 3
 Werden Einwendungen erhoben, wird zur mündlichen Verhandlung
 geladen.
-
-Zivilprozessordnung
-
-221.100
-
 § 305
 Wird die vorsorgliche Verfügung vor rechtshängiger Klage erlassen, kann D. Frist für
 dem Gesuchsteller Frist zur Einreichung der Klage angesetzt werden mit Klageerhebung
@@ -4069,7 +4066,16 @@ IV. Allgemeine Verbote
 1
 Verbote, die sich gegen einen unbestimmten Kreis von Personen richten, A. Voraussetzungen
 werden erlassen auf Gesuch
-a) des Eigentümers, Mieters oder Pächters eines Grundstückes sowie
+
+71
+
+221.100
+
+Zivilprozessordnung
+
+a)
+
+des Eigentümers, Mieters oder Pächters eines Grundstückes sowie
 des aus einer persönlichen Dienstbarkeit Berechtigten, wenn damit
 Besitz an einem Grundstück verbunden ist, gegen widerrechtliche
 Störung ihres Besitzes,
@@ -4079,17 +4085,7 @@ widerrechtliche Störung in der Ausübung des Rechtes.
 Der Gesuchsteller hat sein Recht durch Urkunde nachzuweisen und die
 Störung glaubhaft zu machen.
 
-71
-
-221.100
-
-Zivilprozessordnung
-
 B. Zuständigkeit
-
-§ 310
-Das Gesuch ist beim Gerichtspräsidenten am Ort einzureichen, wo das
-Grundstück liegt.
 
 C. Vorläufige
 Prüfung und
@@ -4101,6 +4097,12 @@ D. Einsprache
 E. Erlass des
 Verbotes
 
+F. Bekanntmachung des
+Verbotes
+
+§ 310
+Das Gesuch ist beim Gerichtspräsidenten am Ort einzureichen, wo das
+Grundstück liegt.
 § 311
 Hält der Gerichtspräsident nach vorläufiger Prüfung des Gesuches die
 gesetzlichen Voraussetzungen für erfüllt, wird das Gesuch im Amtsblatt
@@ -4119,34 +4121,14 @@ Gerichtspräsident das Verbot.
 2
 Wer dem Verbot zuwiderhandelt, ohne ein besseres Recht nachweisen
 zu können, wird, auf Antrag, mit Busse bestraft. 1)
-
-F. Bekanntmachung des
-Verbotes
-
 § 314 2)
 Das Verbot samt Strafandrohung ist durch den Gesuchsteller an Ort und
 Stelle öffentlich bekannt zu machen.
-
-G. Aufhebung im
-ordentlichen
-Verfahren
-
-§ 315
-Auf Klage hin kann ein Verbot jederzeit im ordentlichen Verfahren durch
-Urteil aufgehoben werden.
-
-H. Dahinfallen
-des Verbotes
-durch Zeitablauf
-
-§ 316
-Ein Verbot fällt nach Ablauf von zehn Jahren seit seinem Erlass dahin.
-
 1) Fassung gemäss Ziffer I./4. der Übergangsverordnung über die Umsetzung der
 
-neuen Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 315).
-2) Fassung gemäss Ziff. 4 des Gesetzes über Massnahmen zur Erneuerung der
+neuen Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 315).
+2) Fassung gemäss Ziff. 4. des Gesetzes über Massnahmen zur Erneuerung der
 Justiz vom 9. September 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 357).
 
 72
@@ -4154,6 +4136,18 @@ Justiz vom 9. September 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 357).
 Zivilprozessordnung
 
 221.100
+
+§ 315
+Auf Klage hin kann ein Verbot jederzeit im ordentlichen Verfahren durch G. Aufhebung im
+ordentlichen
+Urteil aufgehoben werden.
+Verfahren
+§ 316
+Ein Verbot fällt nach Ablauf von zehn Jahren seit seinem Erlass dahin.
+
+H. Dahinfallen
+des Verbotes
+durch Zeitablauf
 
 F. Die Rechtsmittel
 I. Die Appellation
@@ -4183,6 +4177,13 @@ diese im erstinstanzlichen Verfahren nicht mehr hat vorbringen können.
 2
 Eine Klageänderung ist nur unter den in § 185 Abs. 1 umschriebenen
 Voraussetzungen zulässig. Neue tatsächliche Ausführungen zur
+
+73
+
+221.100
+
+Zivilprozessordnung
+
 Begründung der geänderten Klage unterliegen den Beschränkungen des §
 321 Abs. 1.
 3
@@ -4194,12 +4195,6 @@ In Ehescheidungs- und Ehetrennungssachen sowie in Verfahren auf
 Auflösung einer eingetragenen Partnerschaft können neue Tatsachen und
 Beweismittel uneingeschränkt sowie neue Rechtsbegehren gemäss
 Art. 138 Abs. 1 ZGB in der schriftlichen Begründung von Appellation
-73
-
-221.100
-
-Zivilprozessordnung
-
 und Anschlussappellation sowie in der Antwort auf diese vorgebracht
 werden. 1)
 
@@ -4216,11 +4211,6 @@ Appellation
 II. Appellationsantwort
 
 III. Anschlussappellation
-
-IV. Zustellung
-von Appellationsantwort und
-Anschlussappellation an die
-Gegenpartei
 
 § 322
 Wird eine Appellation zurückgezogen, wird der angefochtene Entscheid
@@ -4249,28 +4239,28 @@ anschliessen und ihrerseits Abänderungsanträge stellen.
 2
 Wird die Appellation zurückgezogen oder wird darauf nicht eingetreten,
 fällt die Anschlussappellation dahin.
-§ 326
-Der Gerichtspräsident stellt die Appellationsantwort der Gegenpartei zu.
-2
-Eine allfällige Anschlussappellation stellt er unter Ansetzung einer Frist
-von 20 Tagen zur Erstattung einer Antwort zu. Er stellt diese Antwort der
-Gegenpartei zu.
-1
 
-1) Fassung
+1) Fassung gemäss Ziff. I./6. des Gesetzes über die Anpassungen der kantonalen
 
-gemäss Ziffer 6 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 114).
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 325).
 
 74
 
 Zivilprozessordnung
 
+221.100
+
+§ 326
+1
+Der Gerichtspräsident stellt die Appellationsantwort der Gegenpartei zu. IV. Zustellung
+von Appellations2
+Eine allfällige Anschlussappellation stellt er unter Ansetzung einer Frist antwort und
+von 20 Tagen zur Erstattung einer Antwort zu. Er stellt diese Antwort der Anschlussappellation an die
+Gegenpartei zu.
+Gegenpartei
 § 327
 Hernach leitet der Gerichtspräsident die Akten an das Obergericht weiter.
-
-221.100
 
 V. Aktenversendung
 
@@ -4318,18 +4308,11 @@ lation gegen den
 Entscheid eines
 Gerichtspräsidenten
 
-§ 332
-1
-Das Obergericht kann das erstinstanzliche Beweisverfahren ergänzen IV. Beweisverfahren
-oder wiederholen.
-2
-Es weicht in der Regel von dem durch die untere Instanz festgestellten
-Sachverhalt in wesentlichen Punkten nicht ab, ohne die diesbezügliche
-Beweiserhebung wiederholt zu haben.
-
 75
 
 221.100
+
+IV. Beweisverfahren
 
 V. Entscheid;
 Rechtskraft
@@ -4347,22 +4330,24 @@ I. Zulässigkeit
 
 II. Frist
 
-B. Einleitung des
-Beschwerdeverfahrens beim
-Gerichtspräsidenten
-I. Einreichung
-und Form der
-Beschwerde
-
 Zivilprozessordnung
 
-§ 333
+§ 332
 1
+Das Obergericht kann das erstinstanzliche Beweisverfahren ergänzen
+oder wiederholen.
+2
+Es weicht in der Regel von dem durch die untere Instanz festgestellten
+Sachverhalt in wesentlichen Punkten nicht ab, ohne die diesbezügliche
+Beweiserhebung wiederholt zu haben.
+§ 333
 Das Obergericht entscheidet in der Regel ohne Rückweisung an die
 Vorinstanz.
 2
 Die Entscheide, die nicht der bundesrechtlichen Berufung unterliegen,
 werden mit der Zustellung der vollständigen Urteilsausfertigung rechtskräftig.
+1
+
 § 334
 Im Übrigen gelten für das Appellationsverfahren sinngemäss die für das
 erstinstanzliche Verfahren aufgestellten Vorschriften.
@@ -4386,10 +4371,6 @@ summarischen Verfahren innert 10 Tagen seit der Zustellung des Entscheides einzu
 Vorbehalten bleiben hievon abweichende gesetzliche Bestimmungen.
 1
 
-§ 337
-Die Beschwerde ist schriftlich mit Antrag und Begründung beim
-Gerichtspräsidenten einzureichen.
-
 1) SAR 155.100
 
 76
@@ -4397,6 +4378,15 @@ Gerichtspräsidenten einzureichen.
 Zivilprozessordnung
 
 221.100
+
+§ 337
+Die Beschwerde ist schriftlich mit Antrag und Begründung beim B. Einleitung des
+BeschwerdeGerichtspräsidenten einzureichen.
+verfahrens beim
+Gerichtspräsidenten
+I. Einreichung
+und Form der
+Beschwerde
 
 § 338
 1
@@ -4438,14 +4428,6 @@ Ein Revisionsgesuch kann sich richten gegen
 Vorschriften
 a) ein im ordentlichen Verfahren ergangenes Urteil des Gerichtsprä- I. Zulässigkeit
 sidenten als Einzelrichter, des Bezirksgerichtes und des Obergerichtes als einzige kantonale Instanz und als Rechtsmittelinstanz,
-b) Abschreibungsbeschlüsse dieser Gerichte, die sich auf eine
-Abstandserklärung einer Partei oder einen Vergleich stützen,
-sofern diese Urteile oder Beschlüsse nicht mehr mit einem kantonalen
-Rechtsmittel angefochten werden können.
-§ 344
-Die Revision kann verlangt werden gegen
-
-II. Revisionsgründe
 
 77
 
@@ -4453,9 +4435,23 @@ II. Revisionsgründe
 
 Zivilprozessordnung
 
-a)
+b)
 
-ein Urteil, wenn der Gesuchsteller nachträglich neue erhebliche Tatsachen erfährt oder entscheidende Beweismittel auffindet, die er im
+Abschreibungsbeschlüsse dieser Gerichte, die sich auf eine
+Abstandserklärung einer Partei oder einen Vergleich stützen,
+sofern diese Urteile oder Beschlüsse nicht mehr mit einem kantonalen
+Rechtsmittel angefochten werden können.
+
+II. Revisionsgründe
+
+III. Frist
+
+IV. Wirkung des
+Revisionsgesuches
+
+§ 344
+Die Revision kann verlangt werden gegen
+a) ein Urteil, wenn der Gesuchsteller nachträglich neue erhebliche Tatsachen erfährt oder entscheidende Beweismittel auffindet, die er im
 früheren Verfahren nicht beibringen konnte, insbesondere wenn auf
 dem Wege des Strafverfahrens erwiesen wird, dass durch eine strafbare Handlung auf den Entscheid eingewirkt worden ist,
 b) einen Abschreibungsbeschluss, wenn nachgewiesen wird, dass die
@@ -4464,9 +4460,6 @@ c) 1) ein Ehescheidungs- oder Ehetrennungsurteil hinsichtlich der vermögensrech
 die Parteierklärung, auf die es sich stützt, zivilrechtlich unwirksam
 ist,
 d) 2) ein Urteil auf Auflösung einer eingetragenen Partnerschaft hinsichtlich der vermögensrechtlichen Folgen dieser Auflösung, wenn nachgewiesen wird, dass die Parteierklärung, auf die es sich stützt, zivilrechtlich unwirksam ist.
-
-III. Frist
-
 § 345
 1
 Das Revisionsgesuch ist innert 3 Monaten seit der Entdeckung des
@@ -4479,29 +4472,15 @@ Rechtskraft dieses Urteiles an.
 Nach Ablauf von 10 Jahren seit dem Eintritt der Rechtskraft des Urteils
 oder Abschreibungsbeschlusses kann die Revision nicht mehr verlangt
 werden.
-
-IV. Wirkung des
-Revisionsgesuches
-
 § 346
 Der Richter kann den Vollzug des angefochtenen Entscheides aufschieben, nötigenfalls gegen Sicherheitsleistung.
-
-B. Verfahren
-I. Einreichung
-des Gesuches
-
-§ 347
-Das Revisionsgesuch ist beim Richter zu stellen, der in der Streitsache
-erstinstanzlich entschieden hat.
-
 1) Eingefügt durch Dekret über die Zivilrechtspflege in Ehescheidungssachen vom
 
 2. November 1999, in Kraft seit 1. Januar 2000 (AGS 1999 S. 355).
-gemäss Ziffer 6 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 114).
+2) Fassung gemäss Ziff. I./6. des Gesetzes über die Anpassungen der kantonalen
 
-2) Fassung
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 326).
 
 78
 
@@ -4509,6 +4488,11 @@ Zivilprozessordnung
 
 221.100
 
+§ 347
+Das Revisionsgesuch ist beim Richter zu stellen, der in der Streitsache B. Verfahren
+I. Einreichung
+erstinstanzlich entschieden hat.
+des Gesuches
 § 348
 Im Gesuch sind der Revisionsgrund und dessen rechtzeitige Geltend- II. Inhalt des
 machung unter Angabe der Beweismittel darzulegen und anzugeben, Gesuches
@@ -4543,17 +4527,17 @@ Zivilgerichte
 Soweit nachstehend für diese Gerichte nicht abweichende Bestimmungen B. Verweisung
 die Bestimaufgestellt werden, gelten für sie sinngemäss die Bestimmungen des auf
 mungen für die
-Gerichtsorganisationsgesetzes vom 11. Dezember 1984 1) sowie des ordentlichen
+ordentlichen
 Gerichte
-Ersten Teils dieses Gesetzes über die ordentliche Zivilgerichtsbarkeit.
-
-1) SAR 155.100
 
 79
 
 221.100
 
 Zivilprozessordnung
+
+Gerichtsorganisationsgesetzes vom 11. Dezember 1984 1) sowie des
+Ersten Teils dieses Gesetzes über die ordentliche Zivilgerichtsbarkeit.
 
 B. Die Arbeitsgerichte
 I. Organisation und Bestellung
@@ -4569,11 +4553,6 @@ Wählbarkeit von
 Präsident und
 Gerichtsschreiber
 
-D. Wahl und
-Wählbarkeit der
-Arbeitsrichter
-I. Wahl
-
 § 354
 Jeder Bezirk hat ein Arbeitsgericht.
 § 355
@@ -4588,10 +4567,10 @@ grosser Geschäftslast die Zahl der Stellvertreter des Präsidenten erhöhen.
 Der Präsident und seine Stellvertreter werden vom Regierungsrat nach
 Einholung von Vorschlägen des Bezirksgerichtes auf vier Jahre gewählt.
 Der Gerichtsschreiber und seine Stellvertreter werden vom Präsidenten
-des Arbeitsgerichts gewählt oder angestellt. 1)
+des Arbeitsgerichts gewählt oder angestellt. 2)
 2
 Für die Wahl des Präsidenten und des Gerichtsschreibers gelten die
-gleichen Voraussetzungen wie für die Wahl des Bezirksgerichtspräsidenten und des Bezirksgerichtsschreibers (§§ 4 Abs. 2, 41 Gerichtsorganisationsgesetz 2)). Als Stellvertreter ist wählbar, wer über genügende
+gleichen Voraussetzungen wie für die Wahl des Bezirksgerichtspräsidenten und des Bezirksgerichtsschreibers (§§ 4 Abs. 2, 41 Gerichtsorganisationsgesetz 3)). Als Stellvertreter ist wählbar, wer über genügende
 Rechtskenntnisse verfügt.
 3
 In der Regel sind der Bezirksgerichtspräsident als Präsident und der
@@ -4600,18 +4579,11 @@ nur ausnahmsweise abgewichen werden, wenn besondere Umstände es
 gebieten.
 1
 
-§ 357
-1
-Für die Wahl der Arbeitsrichter holt das Bezirksamt die Vorschläge der
-für den Bezirk zuständigen Berufs- und Wirtschaftsverbände ein und leitet
-sie an den Regierungsrat weiter.
-2
-Der Regierungsrat wählt die Arbeitsrichter auf vier Jahre.
-
-1) Fassung gemäss Ziff. 4 des Gesetzes über Massnahmen zur Erneuerung der
+1) SAR 155.100
+2) Fassung gemäss Ziff. 4. des Gesetzes über Massnahmen zur Erneuerung der
 
 Justiz vom 9. September 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 357).
-2) SAR 155.100
+3) SAR 155.100
 
 80
 
@@ -4619,6 +4591,16 @@ Zivilprozessordnung
 
 221.100
 
+§ 357
+1
+Für die Wahl der Arbeitsrichter holt das Bezirksamt die Vorschläge der D. Wahl und
+der
+für den Bezirk zuständigen Berufs- und Wirtschaftsverbände ein und leitet Wählbarkeit
+Arbeitsrichter
+sie an den Regierungsrat weiter.
+I. Wahl
+2
+Der Regierungsrat wählt die Arbeitsrichter auf vier Jahre.
 § 358
 1
 II. Wählbarkeit
@@ -4653,10 +4635,6 @@ Arbeitsrichterinnen zusammen, von denen je eine Person von Seiten der
 Arbeitgebenden und Arbeitnehmenden stammt. In Streitsachen aus dem
 Gleichstellungsgesetz müssen beide Geschlechter mit mindestens einer
 Person vertreten sein.
-3
-Die berufliche Zugehörigkeit der Arbeitsrichter und Arbeitsrichterinnen
-und eine angemessene Reihenfolge sind zu berücksichtigen. In
-Streitsachen aus dem Gleichstellungsgesetz hat die Geschlechtervertretung gemäss § 360 Abs. 1 und 2 Vorrang vor der beruflichen Zugehörigkeit.
 
 1) Fassung
 
@@ -4673,11 +4651,19 @@ in Kraft seit 1. April 1997 (AGS 1997 S. 95).
 
 Zivilprozessordnung
 
-§ 361
-G. Entscheid über Es entscheidet über den Ausstand (§§ 5 und 6)
+Die berufliche Zugehörigkeit der Arbeitsrichter und Arbeitsrichterinnen
+und eine angemessene Reihenfolge sind zu berücksichtigen. In
+Streitsachen aus dem Gleichstellungsgesetz hat die Geschlechtervertretung gemäss § 360 Abs. 1 und 2 Vorrang vor der beruflichen Zugehörigkeit.
+3
+
+G. Entscheid über
 den Ausstand
-eines Mitgliedes a) des Präsidenten oder seines Stellvertreters: eine Kommission des
+eines Mitgliedes
 des Gerichtes
+
+§ 361
+Es entscheidet über den Ausstand (§§ 5 und 6)
+a) des Präsidenten oder seines Stellvertreters: eine Kommission des
 Obergerichtes,
 b) eines oder mehrerer Arbeitsrichter, des Gerichtsschreibers oder seines Stellvertreters: der Präsident.
 
@@ -4687,6 +4673,8 @@ A. Sachliche
 Zuständigkeit
 I. Im
 Allgemeinen
+
+II. Widerklage
 
 § 362
 1
@@ -4704,30 +4692,13 @@ Voraus wegbedungen werden.
 Vorbehalten bleiben Schiedsklauseln in Gesamtarbeitsverträgen für die
 Erledigung von Kollektivstreitigkeiten durch staatliche und private
 Schiedsgerichte.
-
-II. Widerklage
-
 § 363
 Eine Widerklage ist nur zulässig, wenn für den Gegenanspruch ebenfalls
 die Zuständigkeit des Arbeitsgerichtes gegeben ist.
 
-III. Anrufung des
-Obergerichtes in
-berufungsfähigen
-Streitsachen
-
-§ 364 2)
-In Streitsachen, in denen die Berufung an das Bundesgericht zulässig ist,
-wird an Stelle des Arbeitsgerichtes das Obergericht zuständig, wenn es
-von beiden Parteien nach erfolglosem Vermittlungsverfahren vor dem
-Präsidenten oder der Präsidentin des Arbeitsgerichtes oder nach dessen
-oder deren Verzicht auf ein Vermittlungsverfahren angerufen wird. Diese
 1) Fassung
 
 gemäss Dekret über die Zivilrechtspflege in Streitigkeiten gemäss
-Bundesgesetz über die Gleichstellung von Frau und Mann vom 25. März 1997,
-in Kraft seit 1. April 1997 (AGS 1997 S. 95).
-2) Fassung gemäss Dekret über die Zivilrechtspflege in Streitigkeiten gemäss
 Bundesgesetz über die Gleichstellung von Frau und Mann vom 25. März 1997,
 in Kraft seit 1. April 1997 (AGS 1997 S. 95).
 
@@ -4737,8 +4708,16 @@ Zivilprozessordnung
 
 221.100
 
+§ 364 1)
+In Streitsachen, in denen die Berufung an das Bundesgericht zulässig ist, III. Anrufung des
+in
+wird an Stelle des Arbeitsgerichtes das Obergericht zuständig, wenn es Obergerichtes
+berufungsfähigen
+von beiden Parteien nach erfolglosem Vermittlungsverfahren vor dem Streitsachen
+Präsidenten oder der Präsidentin des Arbeitsgerichtes oder nach dessen
+oder deren Verzicht auf ein Vermittlungsverfahren angerufen wird. Diese
 Möglichkeit steht den Parteien auch nach erfolglosem Schlichtungsversuch vor der Schlichtungsstelle für Gleichstellungsfragen offen (§ 378).
-§ 365 1)
+§ 365 2)
 
 III. Verbeiständung und Vertretung
 § 366
@@ -4750,7 +4729,7 @@ Erscheinen
 2
 Die Parteien können sich durch eine handlungsfähige Person verbeiständen und, wenn sie am persönlichen Erscheinen durch Krankheit oder
 aus einem anderen zureichenden Grunde verhindert sind, vertreten lassen.
-§ 367 2)
+§ 367 3)
 Im übrigen Verfahren vor Arbeitsgericht ist ausser der Verbeiständung B. Verfahren vor
 auch die Vertretung durch eine handlungsfähige Person uneingeschränkt Arbeitsgericht
 zulässig.
@@ -4758,17 +4737,16 @@ zulässig.
 1
 Die berufsmässige Verbeiständung oder, wo sie zulässig ist, die C. Anwälte, VerVertretung der Parteien ist nur Anwälten und Verbandsfunktionären bandsfunktionäre
 gestattet.
-2
-Ist eine solche Verbeiständung oder Vertretung für eine Verhandlung
-beabsichtigt, ist das dem Präsidenten so früh mitzuteilen, dass der
-Gegenpartei rechtzeitig davon Kenntnis gegeben werden kann.
 
-1) Aufgehoben
+1) Fassung
 
-durch § 161a des Einführungsgesetzes zum Schweizerischen
+gemäss Dekret über die Zivilrechtspflege in Streitigkeiten gemäss
+Bundesgesetz über die Gleichstellung von Frau und Mann vom 25. März 1997,
+in Kraft seit 1. April 1997 (AGS 1997 S. 95).
+2) Aufgehoben durch § 161a des Einführungsgesetzes zum Schweizerischen
 Zivilgesetzbuch (EG ZGB) vom 25. Februar 2003, in Kraft seit 1. September
 2003 (AGS 2003 S. 170).
-2) Fassung gemäss Dekret über die Zivilrechtspflege in Streitigkeiten gemäss
+3) Fassung gemäss Dekret über die Zivilrechtspflege in Streitigkeiten gemäss
 Bundesgesetz über die Gleichstellung von Frau und Mann vom 25. März 1997,
 in Kraft seit 1. April 1997 (AGS 1997 S. 95).
 
@@ -4777,6 +4755,11 @@ in Kraft seit 1. April 1997 (AGS 1997 S. 95).
 221.100
 
 Zivilprozessordnung
+
+Ist eine solche Verbeiständung oder Vertretung für eine Verhandlung
+beabsichtigt, ist das dem Präsidenten so früh mitzuteilen, dass der
+Gegenpartei rechtzeitig davon Kenntnis gegeben werden kann.
+2
 
 IV. Prozesskosten
 
@@ -4818,14 +4801,14 @@ Gegen den abweisenden Entscheid kann Beschwerde geführt werden.
 Im Gebührentarif (§ 100 Abs. 2 lit. a) sind bis zu einer gewissen Höhe des
 Streitwertes ermässigte Gebühren in angemessenem Umfang vorzusehen.
 
-1) Fassung gemäss Ziff. 4 des Gesetzes über Massnahmen zur Erneuerung der
+1) Fassung gemäss Ziff. 4. des Gesetzes über Massnahmen zur Erneuerung der
 
 Justiz vom 9. September 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 357).
 2) SR 151
-3) Fassung gemäss Ziff. 4 des Gesetzes über Massnahmen zur Erneuerung der
+3) Fassung gemäss Ziff. 4. des Gesetzes über Massnahmen zur Erneuerung der
 
 Justiz vom 9. September 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 357).
-4) Fassung gemäss Ziff. 4 des Gesetzes über Massnahmen zur Erneuerung der
+4) Fassung gemäss Ziff. 4. des Gesetzes über Massnahmen zur Erneuerung der
 
 Justiz vom 9. September 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 357).
 
@@ -4883,7 +4866,7 @@ Die Vermittlungsverhandlung ist nicht öffentlich.
 gemäss Dekret über die Zivilrechtspflege in Streitigkeiten gemäss
 Bundesgesetz über die Gleichstellung von Frau und Mann vom 25. März 1997,
 in Kraft seit 1. April 1997 (AGS 1997 S. 95).
-2) Fassung gemäss Ziff. 4 des Gesetzes über Massnahmen zur Erneuerung der
+2) Fassung gemäss Ziff. 4. des Gesetzes über Massnahmen zur Erneuerung der
 Justiz vom 9. September 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 357).
 
 85
@@ -5155,13 +5138,13 @@ können dem Grossen Rat Wahlvorschläge machen.
 § 401
 Die Richter, soweit sie nicht dem Obergericht angehören, geloben vor
 dem Amtsantritt vor dem Grossen Rat getreue Pflichterfüllung.
-1) Fassung gemäss Ziff. 4 des Gesetzes über Massnahmen zur Erneuerung der
+1) Fassung gemäss Ziff. 4. des Gesetzes über Massnahmen zur Erneuerung der
 
 Justiz vom 9. September 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 357).
-2) Fassung gemäss Ziff. 4 des Gesetzes über Massnahmen zur Erneuerung der
+2) Fassung gemäss Ziff. 4. des Gesetzes über Massnahmen zur Erneuerung der
 
 Justiz vom 9. September 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 357).
-3) Fassung gemäss Ziff. 4 des Gesetzes über Massnahmen zur Erneuerung der
+3) Fassung gemäss Ziff. 4. des Gesetzes über Massnahmen zur Erneuerung der
 
 Justiz vom 9. September 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 357).
 
@@ -5519,11 +5502,13 @@ Angehörigen übergeben. Ist niemand anwesend, werden sie hinterlegt.
 
 1) Fassung gemäss Ziffer I./4. der Übergangsverordnung über die Umsetzung der
 
-neuen Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 316).
+neuen Bundesgesetzgebung im Strafrecht und Strafprozessrecht
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 316).
 2) SR 311.0
 
 96
+
+vom
 
 Zivilprozessordnung
 
@@ -5626,7 +5611,7 @@ soweit dies zur Ausführung neuer Vorschriften des Bundesrechts oder
 durch die Rechtsprechung erforderlich ist und dabei keine erhebliche
 Entscheidungsfreiheit besteht.
 
-1) Fassung gemäss Ziff. 4 des Gesetzes über Massnahmen zur Erneuerung der
+1) Fassung gemäss Ziff. 4. des Gesetzes über Massnahmen zur Erneuerung der
 
 Justiz vom 9. September 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 357).
 
@@ -5828,7 +5813,7 @@ Dekret über die Zivilrechtspflege in Ehescheidungssachen vom
 2. November 1999 vom Bund genehmigt am 12. November 1999.
 Inkrafttreten: 1. Januar 1988 2)
 
-1) Eingefügt durch Ziff. 4 des Gesetzes über Massnahmen zur Erneuerung der
+1) Eingefügt durch Ziff. 4. des Gesetzes über Massnahmen zur Erneuerung der
 
 Justiz vom 9. September 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 357).
 2) RRB vom 23. November 1987 (AGS Bd. 12 S. 401).
