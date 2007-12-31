@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "765.1"
 title: "Loi sur les transports publics"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/58970/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/58973/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11166"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur les transports publics (LTP)
 
 Etat au
 er
-1 janvier 2005
+1 janvier 2008
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 14 août 1996,
@@ -422,10 +422,28 @@ Répartition entre
 l'Etat et les
 communes
 
-Art. 2910) La part cantonale de la subvention (indemnité) concernant le trafic
-régional et local est supportée à 50% par l'Etat et à 50% par les communes
-selon la répartition prévue à l'article suivant.
+Art. 2910) 1L’Etat prend en charge 46% de la part cantonale de la subvention
+(indemnité) concernant le trafic régional; le solde est supporté à raison de 50%
+par l’Etat et de 50% par les communes selon la répartition prévue à l’article
+suivant.
+2
 
+La part cantonale de la subvention (indemnité) concernant le trafic local est
+supportée à raison de 50% par l’Etat et de 50% par les communes selon la
+répartition prévue à l’article suivant.
+
+8)
+
+Introduit par L du 22 novembre 2000 (FO 2000 N° 92)
+Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
+10)
+Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005 et L du
+6 novembre 2007 (FO 2007 N° 86)
+9)
+
+6
+
+765.1
 Clé de répartition
 
 Art. 3011)
@@ -437,19 +455,6 @@ La part communale est répartie entre toutes les communes comme
 
 a) 25% en fonction de la population;
 b) 75% en fonction de la qualité de leur desserte.
-8)
-
-Introduit par L du 22 novembre 2000 (FO 2000 N° 92)
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
-10)
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
-11)
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
-9)
-
-6
-
-765.1
 2
 
 La qualité de la desserte est notée en fonction des critères objectifs suivants:
@@ -511,6 +516,22 @@ les communes.
 
 La part de l'Etat est inscrite au budget annuel de fonctionnement.
 
+11)
+
+Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
+Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
+13)
+Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
+14)
+Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
+15)
+Teneur selon L du 26 mars 2001 (FO 2001 N° 26) et L du 31 août 2004 (FO 2004 N° 70)
+avec effet au 1er janvier 2005
+12)
+
+7
+
+765.1
 4
 
 Le montant de l'indemnité correspond au minimum à 2.820.000 francs,
@@ -519,28 +540,7 @@ conformément à la convention.
 Section 4: Nouvelle ligne
 Indemnité
 
-Art. 3716)
-
-1
-
-Lorsqu'une nouvelle ligne de transport public est créée et qu'elle
-
-12)
-
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
-14)
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
-15)
-Teneur selon L du 26 mars 2001 (FO 2001 N° 26) et L du 31 août 2004 (FO 2004 N° 70)
-avec effet au 1er janvier 2005
-16)
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
-13)
-
-7
-
-765.1
+Art. 3716) 1Lorsqu'une nouvelle ligne de transport public est créée et qu'elle
 correspond aux besoins, l'Etat peut accorder une indemnité couvrant les coûts
 non couverts de cette ligne.
 2
@@ -601,6 +601,18 @@ Art. 43 1Sont reconnus d'utilité publique les constructions, ouvrages ou
 installations nécessaires à la réalisation et à l'exploitation des entreprises, ainsi
 qu'à l'accès des voyageurs aux gares ou à l'aménagement de places de parc
 près des gares réservées aux usagers des transports publics.
+
+16)
+
+Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
+Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
+18)
+Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
+17)
+
+8
+
+765.1
 2
 
 Les terrains ou droits qui doivent être acquis à cette fin peuvent l'être par voie
@@ -613,15 +625,6 @@ Recours
 
 Art. 44 Toute décision prise par le département en vertu de la loi ou de ses
 dispositions d'exécution est susceptible de recours au Tribunal administratif,
-17)
-18)
-
-8
-
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
-
-765.1
 conformément à la loi sur la procédure et la juridiction administratives
 (LPJA)19).
 
@@ -674,6 +677,19 @@ février 199221), est abrogée dès le 1er janvier 1997.
 
 Le décret concernant l'introduction d'une communauté tarifaire dans le
 canton, du 27 juin 199022), est abrogé.
+19)
+
+RSN 152.130
+RLN VI 426
+21)
+RLN XVI 426
+22)
+RLN XV 226
+20)
+
+9
+
+765.1
 Promulgation
 
 Art. 50
@@ -690,19 +706,6 @@ Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécuti
 
 Elle entre en vigueur le 1er janvier 1997.
 
-19)
-
-RSN 152.130
-RLN VI 426
-21)
-RLN XVI 426
-22)
-RLN XV 226
-20)
-
-9
-
-765.1
 Loi promulguée par le Conseil d'Etat, le 27 novembre 1996.
 L'entrée en vigueur est fixée avec effet au 1er janvier 1997.
 
