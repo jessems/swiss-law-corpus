@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/298_298_298"
 title: "Verordnung vom 21. Januar 1991 über die Wasser- und Zugvogelreservate von internationaler und nationaler Bedeutung (WZVV)"
 short: "WZVV"
 lang: "de"
-version: "2004-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/298_298_298/20040301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-298_298_298-20040301-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/298_298_298/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-298_298_298-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ von internationaler und nationaler Bedeutung
 922.32
 
 (WZVV)
-vom 21. Januar 1991 (Stand am 9. März 2004)
+vom 21. Januar 1991 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 11 des Bundesgesetzes vom 20. Juni 19861
@@ -78,16 +78,16 @@ Jagd
 
 allenfalls einen Perimeter ausserhalb des Schutzgebietes, in welchem Wildschäden vergütet werden.
 
-3 Das Inventar ist Bestandteil dieser Verordnung, wird aber als Sonderdruck (Anhang
-2) ausserhalb der Amtlichen Sammlung des Bundesrechtes (AS) veröffentlicht (Art.
-4 des BG vom 21. März 19864 über die Gesetzessammlungen und das Bundesblatt).
+3 Das Inventar ist Bestandteil dieser Verordnung, wird aber als Sonderdruck (An-
 
+hang 2) ausserhalb der Amtlichen Sammlung des Bundesrechtes (AS) veröffentlicht
+(Art. 4 des BG vom 21. März 19864 über die Gesetzessammlungen und das Bundesblatt).
 Art. 35
 
 Geringfügige Änderungen
 
-Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (Departement) ist befugt, im Einvernehmen mit den Kantonen die Bezeichnung
-der Objekte geringfügig zu ändern, sofern die Artenvielfalt erhalten bleibt. Geringfügig sind:
+Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (Departement) ist befugt, im Einvernehmen mit den Kantonen die Bezeichnung der Objekte geringfügig zu ändern, sofern die Artenvielfalt erhalten bleibt.
+Geringfügig sind:
 a.
 
 Änderung des Perimeters um höchstens fünf Prozent der Fläche des Objekts;
@@ -135,15 +135,16 @@ d.
 
 Das Tragen und Aufbewahren von Waffen und Fallen ist verboten. Die Kantone können für Personen, die innerhalb des Gebiets wohnen, Ausnahmen
 gestatten. Auf Wegen und Strassen dürfen Jagdberechtigte während der Jagd
-und Militärdienstpflichtige zur Erfüllung ihrer Wehrpflicht (Dienst-, Schiessund Inspektionspflicht) das Gebiet mit ungeladenen Waffen durchqueren.
 
-SR 170.512
+[AS 1987 600. AS 2004 4929 Art. 20]. Siehe heute das Publikationsgesetz vom
+18. Juni 2004 (SR 170.512).
 Fassung gemäss Ziff. II der V vom 18. Febr. 2004 (AS 2004 1265).
 
 Wasser- und Zugvogelreservate
 
 922.32
 
+und Militärdienstpflichtige zur Erfüllung ihrer Wehrpflicht (Dienst-, Schiessund Inspektionspflicht) das Gebiet mit ungeladenen Waffen durchqueren.
 e.
 
 Militärische Übungen mit scharfer oder Übungsmunition sind verboten. Vorbehalten ist die vertraglich geregelte Benützung besonderer Schiessplätze
@@ -157,9 +158,10 @@ der Fischbestände (fischereiliche Hegemassnahmen) bewilligen, sofern dadurch di
 2 Die Durchführung von sportlichen Anlässen und sonstigen gesellschaftlichen Ver-
 
 anstaltungen ist nur zulässig, wenn dadurch das Schutzziel nicht beeinträchtigt werden kann. Die Veranstalter bedürfen einer kantonalen Bewilligung.
-3 Weitergehende oder anderslautende Artenschutzmassnahmen gemäss Artikel 2 Ab-
+3 Weitergehende
 
-satz 2 bleiben vorbehalten.
+oder anders lautende Artenschutzmassnahmen gemäss Artikel 2
+Absatz 2 bleiben vorbehalten.
 Art. 6
 
 Schutz der Lebensräume
@@ -169,13 +171,12 @@ Schutz der Lebensräume
 zielen der Wasser- und Zugvogelreservate Rechnung getragen wird. Liegen im
 Einzelfall andere Interessen vor, ist anhand einer Interessenabwägung zu entscheiden.
 1bis Sind beim Vollzug durch den Bund andere Bundesbehörden als das Bundesamt
-für Umwelt, Wald und Landschaft (Bundesamt) zuständig, so wirkt dieses nach den
-Artikeln 62a und 62b des Regierungs- und Verwaltungsorganisationsgesetzes vom
-21. März 19976 mit.7
+für Umwelt6 (Bundesamt) zuständig, so wirkt dieses nach den Artikeln 62a und 62b
+des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 19977 mit.8
 2 Die Wasser- und Zugvogelreservate sind bei der Richt- und Nutzungsplanung zu
 
 berücksichtigen.
-3 Weitergehende oder anderslautende Biotopschutzmassnahmen nach Artikel 2 Ab-
+3 Weitergehende oder anders lautende Biotopschutzmassnahmen nach Artikel 2 Ab-
 
 satz 2 dieser Verordnung und nach den Artikeln 18 ff. NHG bleiben vorbehalten.
 Art. 7
@@ -193,9 +194,13 @@ Schutzgebiet, zum Schutzziel und zu den wichtigsten Schutzmassnahmen anzubringen
 
 6
 7
+8
 
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 SR 172.010
-Fassung gemäss Ziff. I I 21 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+Fassung gemäss Ziff. II 21 der V vom 2. Febr. 2000 zum Bundesgesetz über die
+Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
 
 3
 
@@ -211,7 +216,7 @@ Verhütung von Wildschaden
 1 Die Reservatsaufseher der Wasser- und Zugvogelreservate können auf Anordnung
 
 der kantonalen Fachstelle jederzeit Massnahmen gegen einzelne jagdbare Tiere ergreifen, welche erheblichen Schaden anrichten.
-2 Im übrigen gelten die kantonalen Bestimmungen über die Verhütung von Wild-
+2 Im Übrigen gelten die kantonalen Bestimmungen über die Verhütung von Wild-
 
 schäden.
 Art. 9
@@ -332,86 +337,122 @@ Ausbildung
 
 vate Weiterbildungskurse durch.
 
-5. Abschnitt: Abgeltungen
-Art. 14
-
-Aufsicht und Ausbildung
-
-1 Der
-
-Bund vergütet den Kantonen je nach ihrer Finanzkraft 30–50 Prozent der
-Kosten für die Aufsicht in den Wasser- und Zugvogelreservaten.
-
 5
 
 922.32
 
 Jagd
 
-2 Anrechenbar sind in der Regel Lohnkosten von pauschal 60 000 Franken (eine
+5. Abschnitt:9 Abgeltungen
+Art. 14
 
-Reservatsaufseherstelle) pro Reservat von internationaler Bedeutung und Lohnkosten
-von pauschal 30 000 Franken (eine halbe Reservatsaufseherstelle) pro Reservat von
-nationaler Bedeutung.
-3 Der Bund kann darüber hinaus im Rahmen der bewilligten Kredite folgende Mass-
+Aufsicht
 
-nahmen je nach Finanzkraft der Kantone mit Beiträgen von 30–50 Prozent unterstützen:
+1 Die Höhe der globalen Abgeltungen an die Kosten für die Aufsicht in den Wasser-
+
+und Zugvogelreservaten wird zwischen dem Bundesamt und dem betroffenen Kanton ausgehandelt. Sie richtet sich nach:
 a.
 
-Grundausbildung und Ausrüstung sowie zeitweilige Verstärkung oder Aushilfe der Reservatsaufseher;
+der internationalen oder nationalen Bedeutung der Reservate;
 
 b.
 
-Infrastruktur für die Aufsicht;
+den Kosten der Grundausbildung und der Ausrüstung sowie der zeitweiligen
+Verstärkung oder Aushilfe für die Reservatsaufseher;
 
 c.
 
-Markierung der Wasser- und Zugvogelreservate im Gelände.
+der notwendigen Infrastruktur für die Aufsicht und Markierung der Reservate
+im Gelände;
+
+d.
+
+den unter Beteiligung des Bundesamtes erarbeiteten Nutzungskonzepten zur
+Vermeidung von erheblicher Störung.
+
+2 Der Grundbeitrag beträgt pro Jahr:
+
+a.
+
+für alle Reservate von internationaler Bedeutung: 28 000 Franken;
+
+b.
+
+für alle Reservate von nationaler Bedeutung: 14 000 Franken.
 
 Art. 15
 
 Wildschäden
 
-1 Der Bund vergütet den Kantonen je nach ihrer Finanzkraft 30–50 Prozent der Ko-
+1 Globale Abgeltungen werden gewährt an die Kosten für:
 
-sten für die Entschädigung von Wildschäden, die in einem Wasservogelreservat oder
-innerhalb eines gemäss Artikel 2 Absatz 2 bezeichneten Wildschadenperimeters entstanden sind.
-2 Der Bund kann sich an Aufwendungen zur Verhütung von Schäden mit 30–50 Pro-
+a.
 
-zent der Kosten beteiligen.
-3 Bei der Vergütung sind die Aufwendungen für Verhütungsmassnahmen zu berück-
+die Entschädigung von Wildschäden, die in einem Wasservogelreservat oder
+innerhalb eines gemäss Artikel 2 Absatz 2 bezeichneten Wildschadenperimeters entstanden sind;
 
-sichtigen.
-4 Wenn keine Massnahmen nach den Artikeln 8 oder 10 getroffen worden sind, wer-
+b.
 
-den keine Vergütungen geleistet.
+die Verhütung solcher Schäden.
+
+2 Die Höhe der Abgeltungen richtet sich:
+
+a.
+
+nach der internationalen oder nationalen Bedeutung der Reservate;
+
+b.
+
+ausnahmsweise nach dem Umfang von überdurchschnittlich hohen Schäden.
+
+3 Sie wird zwischen dem Bundesamt und dem betroffenen Kanton ausgehandelt.
+4 Wurden keine Massnahmen nach Artikel 8 oder 10 getroffen, so werden keine
+
+Abgeltungen gewährt.
 Art. 16
+Aufgehoben
 
-Gemeinsame Bestimmung
+9
 
-Der Bund leistet keine Abgeltungen mehr, wenn das Schutzziel durch andere Nutzungen zu stark beeinträchtigt wird.
-Art. 16a8
+6
 
-Zuständigkeit
+Fassung gemäss Ziff. I 23 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
 
-Verfügungen über Abgeltungen trifft das Bundesamt.
+Wasser- und Zugvogelreservate
+
+Art. 16a
+
+922.32
+
+Zuständigkeit und Verfahren
+
+1 Das Bundesamt schliesst die Programmvereinbarungen mit der zuständigen kanto-
+
+nalen Behörde ab.
+2 Es erlässt Richtlinien über das Vorgehen bei Programmvereinbarungen sowie über
+
+die Angaben und Unterlagen zu den Gegenständen der Programmvereinbarung.
+3 Für die Auszahlung, die Berichterstattung und Kontrolle sowie die mangelhafte
+
+Erfüllung der Pflicht zur Berichterstattung und zur Leistungserbringung gelten die
+Artikel 10–11 der Verordnung vom 16. Januar 199110 über den Natur- und Heimatschutz sinngemäss.
 
 6. Abschnitt: Inkrafttreten
 Art. 17
 Diese Verordnung tritt am 1. Februar 1991 in Kraft.
 
-8
+10
 
-6
+SR 451.1
 
-Eingefügt durch Ziff. I 2.10 der V vom 26. Juni 1996 über die Neuzuordnung von Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996 (AS 1996
-2243).
+7
 
 922.32
 
-Wasser- und Zugvogelreservate
+Jagd
 
-Anhang 19
+Anhang 111
 (Art. 2 Abs. 1)
 
 Reservate von internationaler Bedeutung
@@ -570,16 +611,16 @@ VD
 113
 114
 115
-9
+11
+
+8
 
 Fassung gemäss Ziff. I 1 der V vom 15. Juni 2001, in Kraft seit 1. Aug. 2001
 (AS 2001 1908).
 
-7
-
 922.32
 
-Jagd
+Wasser- und Zugvogelreservate
 
 Nr.
 
@@ -609,30 +650,24 @@ TI
 2001
 2001
 
-8
-
 Revision
-
-922.32
-
-Wasser- und Zugvogelreservate
-
-Anhang 2
-(Art. 2 Abs. 2 und 3)
-
-Bundesinventar der Wasser- und Zugvogelreservate
-von internationaler und nationaler Bedeutung10
-
-10
-
-Dieses Inventar wird als Sonderdruck herausgegeben und daher nicht in der AS veröffentlicht. Dies gilt auch für seine Änderungen (siehe AS 1991 305, 1992 1311, 2001 1908).
-Der Text kann jederzeit bei der Bundeskanzlei, beim Bundesamt für Umwelt, Wald und
-Landschaft und bei den Kantonen eingesehen werden.
 
 9
 
 922.32
 
+Jagd
+
+Anhang 2
+(Art. 2 Abs. 2 und 3)
+
+Bundesinventar der Wasser- und Zugvogelreservate
+von internationaler und nationaler Bedeutung12
+
+12
+
 10
 
-Jagd
+Dieses Inventar wird als Sonderdruck herausgegeben und daher nicht in der AS veröffentlicht. Dies gilt auch für seine Änderungen (siehe AS 1991 305, 1992 1311, 2001 1908).
+Der Text kann jederzeit bei der Bundeskanzlei, beim Bundesamt für Umwelt und bei den
+Kantonen eingesehen werden.
