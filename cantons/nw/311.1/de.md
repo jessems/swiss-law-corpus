@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "311.1"
 title: "Gesetz über das Bildungswesen"
 lang: "de"
-version: "2002-08-01"
-source: "https://www.lexfind.ch/tolv/66694/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/66697/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12969"
 format: "pdf"
 ---
@@ -129,17 +129,7 @@ Volksschulgesetzgebung 3 .
 
 Art. 11
 
-Weiterbildungsschule
-
-1 Der Kanton ist für die Führung der Weiterbildungsschule zuständig; sie kann von Schülerinnen und Schülern
-während der Dauer eines Jahres nach Abschluss der dritten Klasse der Orientierungsschule besucht werden.
-2 Die Weiterbildungsschule vertieft die Ausbildung der Orientierungsschule und bereitet die Schülerinnen und Schüler
-auf die Berufsausbildung und weiterführende Schulen vor. Sie unterstützt die Schülerinnen und Schüler beim Entscheid
-zur Schul- und Berufswahl.
-3 Der Regierungsrat regelt die Aufnahmebedingungen und das Verfahren sowie die Schulführung in einer
-Vollzugsverordnung.
-4 Der Unterricht in den Pflichtfächern und Wahlfächern ist unentgeltlich; Lehrmittel und Schulmaterial werden zu
-Einkaufspreisen abgegeben. Der Kanton leistet keine Beiträge an die Kosten für die Fahrt zur Weiterbildungsschule.
+... 20
 
 Art. 12
 
@@ -166,7 +156,6 @@ Jugendarbeit
 In Zusammenarbeit mit den Jugendorganisationen, den Landeskirchen und den interessierten Fachstellen hilft der
 Kanton mit, die Entwicklung der Jugendlichen in den Gemeinden und im Kanton zu fördern, insbesondere durch die
 Leistung von Beiträgen an die Aus- und Fortbildung von Jugendgruppenleiterinnen und -leitern.
-
 Art. 16
 
 Erwachsenenbildung
@@ -253,7 +242,6 @@ Lehrbeauftragte.
 2 Das Arbeitsverhältnis richtet sich unter dem Vorbehalt abweichender Bestimmungen dieses Gesetzes nach der
 
 kantonalen Personalgesetzgebung 8 .
-
 3 Hauptlehrerinnen und -lehrer sind mit unbefristetem Vertrag angestellte Lehrpersonen mit einem vertraglich
 vereinbarten festen Pensum von mindestens 50 Prozent.
 4 Ständige Lehrbeauftragte erfüllen einen regelmässigen Lehrauftrag in einem Teilpensum. Sie werden mit
@@ -267,14 +255,15 @@ Anstellungsinstanz für Lehrpersonal der Gemeindeschulen
 
 1 Die Anstellungsinstanz für Lehrpersonen der Gemeindeschulen ist der Schulrat.
 2 Die Gemeinden können in der Gemeindeordnung für einzelne oder alle Kategorien von Lehrpersonen die
-Schulleitung oder eine Personalkommission als Anstellungsinstanz bezeichnen.
 
+Schulleitung oder eine Personalkommission als Anstellungsinstanz bezeichnen.
 Art. 21
 
 Anforderungen an Lehrpersonen
 
 1 Zur Erfüllung des Bildungs- und Erziehungsauftrages verfügt jede Lehrperson über die nötige Sach-, Sozial-, Selbstund Methodenkompetenz.
 2 Sie besitzt einen Ausbildungsabschluss, der gestützt auf die Interkantonale Vereinbarung über die Anerkennung von
+
 Ausbildungsabschlüssen 7 anerkannt ist. Der Regierungsrat kann die Ausbildungsabschlüsse weiterer
 Ausbildungsinstitutionen anerkennen.
 3 Die Direktion kann einen Lehrfähigkeitsausweis erteilen auch wenn kein anerkanntes Lehrdiplom vorliegt, jedoch der
@@ -349,6 +338,7 @@ Weiterbildung
 1 Lehrpersonen sind verpflichtet, sich beruflich weiterzubilden.
 2 Der Kanton sorgt für ein ausreichendes Weiterbildungsangebot. Er arbeitet hierfür mit anderen Kantonen, geeigneten
 Institutionen und den Lehrerinnen- und Lehrerorganisationen zusammen.
+
 3 Der Regierungsrat regelt in einer Vollzugsverordnung insbesondere die minimale Weiterbildungsverpflichtung der
 Lehrpersonen, die Organisation des Weiterbildungsangebots, sowie die Aufteilung der Finanzierung zwischen Kanton,
 Arbeitgeber und Lehrpersonen.
@@ -506,8 +496,8 @@ Art. 34
 
 1 Die Weiterbildungsschule wird auf den 1. August 2004 in die Zuständigkeit des Kantons überführt.
 2 Bis zu diesem Zeitpunkt wird die Weiterbildungsschule als regionale Gemeindeschule gemäss Art. 52a des Gesetzes
-
 vom 30. April 1972 über das Bildungswesen 10 geführt.
+
 Art. 35
 
 Änderung bisherigen Rechts
@@ -520,7 +510,6 @@ Art. 36
 2. Mittelschulgesetz
 
 Das Gesetz vom 26. April 1987 über die kantonale Mittelschule 12 wird wie folgt geändert: ...
-
 Art. 37
 
 3. Mittelschulverordnung
@@ -621,15 +610,15 @@ NG 921.1
 
 15
 
-NG 311.1
+A 1972, 731
 
 16
 
-NG 311.3
+A 1996, 545
 
 17
 
-NG 315.1
+A 1980, 755
 
 18
 
@@ -637,4 +626,8 @@ NG 313.1
 
 19
 
-A 2002, 596
+A 2002, 597, 1178
+
+20
+
+Fassung gemäss Landratsbeschluss vom 23. Januar 2008; A 2008, 165, 694; in Kraft seit 1. Januar 2008
