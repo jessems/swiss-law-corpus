@@ -3,13 +3,13 @@ jurisdiction: "NW"
 number: "761.12"
 title: "Vollziehungsverordnung zum Sozialhilfegesetz betreffend die Leistung von Investitionsbeiträgen an Heime"
 lang: "de"
-version: "1992-01-01"
-source: "https://www.lexfind.ch/tolv/63985/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/63986/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12229"
 format: "pdf"
 ---
 
-761.12 Vollziehungsverordnung zum Sozialhilfegesetz betreffend die Leistung von
+761.12 Vollziehungsverordnung zum Sozialhilfegesetz betreffend die Leistungen von
 Investitionsbeiträgen an Heime (Sozialhilfeverordnung 2)
 vom 28. Mai 1991 1
 Der Landrat,
@@ -22,12 +22,12 @@ GELTUNGSBEREICH
 
 § 1
 
-Grundsatz
+Grundsatz 7
 
-1 Diese Verordnung regelt die Leistung von Investitions- beziehungsweise Abschreibungs- und Verzinsungsbeiträgen
-(Art. 90-96 Sozialhilfegesetz) an folgende Heime und Anstalten im Kanton, die dem Vollzug der Sozialhilfegesetzgebung
-dienen:
+1 Diese Verordnung regelt die Leistung von Investitionsbeiträgen beziehungsweise bedingt rückzahlbaren, zinslosen
 
+Darlehen (Art. 58-64 Sozialhilfegesetz) 8 an folgende Heime und Anstalten im Kanton, die dem Vollzug der
+Sozialhilfegesetzgebung dienen:
 1.
 
 Pflegeheime;
@@ -43,9 +43,9 @@ Behindertenwohnheime.
 2 An die Kosten der Errichtung oder der Erweiterung von Pflegeheimen und Behindertenwohnheimen werden
 einmalige Investitionsbeiträge geleistet; an Heime für Betagte, die eine besondere Pflegeabteilung führen, können
 einmalige Investitionsbeiträge geleistet werden; diese Heime erhalten für die Betreuung von pflegebedürftigen
-Heiminsassen in den betreffenden Betten keine Abschreibungs- und Verzinsungsbeiträge.
+Heiminsassen in den betreffenden Betten keine bedingt rückzahlbaren, zinslosen Darlehen.
 3 An Heime für Betagte, die zusätzlich zu den ordentlichen Grundleistungen Hilfeleistungen zugunsten von
-pflegebedürftigen Heiminsassen erbringen, werden Abschreibungs- und Verzinsungsbeiträge ausgerichtet.
+pflegebedürftigen Heiminsassen erbringen, werden bedingt rückzahlbare, zinslose Darlehen ausgerichtet.
 
 II.
 
@@ -56,10 +56,10 @@ INVESTITIONSBEITRÄGE
 Allgemeine Bestimmungen
 
 § 2
-1
 
 Bauvorschriften
-Für den Bau und die Einrichtung von beitragsberechtigten Heimen sind sinngemäss anwendbar:
+
+1 Für den Bau und die Einrichtung von beitragsberechtigten Heimen sind sinngemäss anwendbar:
 
 1.
 
@@ -75,40 +75,39 @@ Sozialversicherung (Ausgabe 1. Juli 1980);
 
 für Behindertenwohnheime: Richtraumprogramm für Invalidenbauten des Bundesamtes für Sozialversicherung
 (Ausgabe 1. Mai 1987).
-2
+2 Die kantonale und kommunale Baugesetzgebung bleibt vorbehalten.
 
 § 3
 
-Die kantonale und kommunale Baugesetzgebung bleibt vorbehalten.
 Beitragsgesuch
 
 Das Gesuch um Bewilligung eines Investitionsbeitrages ist vor dem Beginn der Planungsarbeiten beim Regierungsrat
 einzureichen.
 § 4
 
-Beitragszusicherung
+Beitragszusicherung 7
 
-Investitionsbeiträge gemäss Art. 90-93 des Sozialhilfegesetzes werden durch den Regierungsrat zugesichert.
+Investitionsbeiträge gemäss Art. 58-60 des Sozialhilfegesetzes 8 werden durch den Regierungsrat zugesichert.
 § 5
 
 Baubeginn
 
-1 Mit dem Bau beziehungsweise mit der Erweiterung eines Pflegeheimes oder eines Behindertenwohnheimes darf
-vor erfolgter Zusicherung des Investitionsbeitrages nicht begonnen werden.
-2
+1 Mit dem Bau beziehungsweise mit der Erweiterung eines Pflegeheimes oder eines Behindertenwohnheimes darf vor
+erfolgter Zusicherung des Investitionsbeitrages nicht begonnen werden.
+2 Der Regierungsrat kann ausnahmsweise den vorzeitigen Baubeginn bewilligen.
 
 § 6
 
-Der Regierungsrat kann ausnahmsweise den vorzeitigen Baubeginn bewilligen.
 Auszahlung
 
-1 Der Gesuchsteller hat nach dem Abschluss der Bauarbeiten dem zuständigen Departement eine detaillierte
-Bauabrechnung und die Ausführungspläne einzureichen.
-2 Das zuständige Departement ist berechtigt, vor der Auszahlung des Investitionsbeitrages vom Gesuchsteller
-Auskünfte und Unterlagen, insbesondere Rechnungs- und Zahlungsausweise zu verlangen.
-3 Das zuständige Departement veranlasst die Auszahlung des Investitionsbeitrages; es kann auf Gesuch hin
-entsprechend dem Fortschreiten der Bauarbeiten aufgrund von Zwischenabrechnungen im Rahmen der verfügbaren
-Mittel Teilzahlungen bewilligen.
+1 Der Gesuchsteller hat nach dem Abschluss der Bauarbeiten der Direktion 6 eine detaillierte Bauabrechnung und die
+
+Ausführungspläne einzureichen.
+2 Die Direktion ist berechtigt, vor der Auszahlung des Investitionsbeitrages vom Gesuchsteller Auskünfte und
+Unterlagen, insbesondere Rechnungs- und Zahlungsausweise zu verlangen.
+3 Die Direktion veranlasst die Auszahlung des Investitionsbeitrages; es kann auf Gesuch hin entsprechend dem
+Fortschreiten der Bauarbeiten aufgrund von Zwischenabrechnungen im Rahmen der verfügbaren Mittel Teilzahlungen
+bewilligen.
 
 § 7
 
@@ -124,10 +123,9 @@ Pflegeheime
 
 Kostenpauschale
 
-Die Kostenpauschale je Pflegebett für die im Sinne von Art. 92 des Sozialhilfegesetzes notwendigen
-Investitionskosten (Baukosten inklusive Einrichtung) beträgt Fr. 300 000.-. 3
-1
+1 Die Kostenpauschale je Pflegebett für die im Sinne von Art. 92 des Sozialhilfegesetzes 2 notwendigen
 
+Investitionskosten (Baukosten inklusive Einrichtung) beträgt Fr. 300 000.–. 5
 2 Die Kostenpauschale je Pflegebett beinhaltet anteilmässig die Kosten der erforderlichen Betriebsräume und
 Betriebseinrichtungen.
 3 Die Kostenpauschale je Pflegebett basiert auf dem Stand des Zürcher Baukostenindexes von 113,5 Punkten (Basis
@@ -139,8 +137,9 @@ berücksichtigt.
 
 Beitragsberechnung
 
-1 Der Investitionsbeitrag für Pflegeheime beträgt gemäss Art. 90 Abs. 2 Ziff. 1 des Sozialhilfegesetzes 80 Prozent der
-beitragsberechtigten Kosten.
+1 Der Investitionsbeitrag für Pflegeheime beträgt gemäss Art. 90 Abs. 2 Ziff. 1 des Sozialhilfegesetzes 2 80 Prozent
+
+der beitragsberechtigten Kosten.
 2 Die Kostenpauschale je Pflegebett ist der Teuerung anzupassen; massgebend ist der drittletzte Stand des Zürcher
 Baukostenindexes vor der Betriebseröffnung.
 
@@ -153,8 +152,8 @@ Behindertenwohnheime
 Beitragsberechtigte Kosten
 
 Die beitragsberechtigten Kosten im Zusammenhang mit der Errichtung oder der Erweiterung von
-Behindertenwohnheimen werden gemäss
-Art. 101 der eidgenössischen Verordnung über die Invalidenversicherung 4 festgestellt.
+Behindertenwohnheimen werden gemäss Art. 101 der eidgenössischen Verordnung über die Invalidenversicherung 3
+festgestellt.
 § 11
 
 Kantonsbeitrag
@@ -165,7 +164,8 @@ beitragsberechtigten Kosten.
 
 Kostenbeteiligung der Gemeinden
 
-1 Die politischen Gemeinden haben gestützt auf Art. 87 Abs. 1 Ziff. 6 und Art. 87 Abs. 2 des Sozialhilfegesetzes die
+1 Die politischen Gemeinden haben gestützt auf Art. 87 Abs. 1 Ziff. 6 und Art. 87 Abs. 2 des Sozialhilfegesetzes 2 die
+
 Hälfte der Baubeiträge des Kantons an die Behindertenwohnheime zu tragen.
 2 Mit der Entrichtung von Teilzahlungen des Kantons werden verhältnismässige Teilzahlungen der Gemeinden fällig;
 der Regierungsrat legt die Teilzahlungen der Gemeinden fest.
@@ -174,17 +174,20 @@ III.
 § 13
 
 ABSCHREIBUNGS- UND VERZINSUNGSBEITRÄGE
-Grundsatz
+Grundsatz 7
 
 Heime für Betagte, die zu den ordentlichen Grundleistungen zusätzliche Hilfeleistungen zugunsten von pflegebedürftigen
-Heiminsassen erbringen, erhalten zur Entlastung der Betriebsrechnung Abschreibungs- und Verzinsungsbeiträge.
+Heimbewohnerinnen und Heimbewohnern erbringen, erhalten zur Entlastung der Betriebsrechnung bedingt
+rückzahlbare, zinslose Darlehen.
 § 14
+
+Darlehensvoraussetzungen 7
+
+1 Als zusätzliche Hilfeleistungen zugunsten von pflegebedürftigen Heimbewohnerinnen und Heimbewohnern werden
+
+anerkannt:
 1
 
-1.
-
-Beitragsvoraussetzungen
-Als zusätzliche Hilfeleistungen zugunsten von pflegebedürftigen Heiminsassen werden anerkannt:
 weitgehende oder vollständige Bettlägrigkeit;
 
 2.
@@ -211,58 +214,99 @@ volle Übernahme persönlicher Angelegenheiten;
 
 intensive Einzelbetreuung bezüglich der Alltagsgestaltung.
 
-2 Der Beitrag wird entrichtet, wenn für die Erbringung der Hilfeleistungen gemäss Abs. 1 zusätzlich zu der
-ordentlichen Pensionstaxe eine Rechnungsstellung für die Zusatzleistungen im Betrage von mindestens Fr. 600.- je
-Monat an den Heiminsassen erfolgt.
+2 Darlehen werden gewährt, wenn für die Erbringung der Hilfeleistungen gemäss Abs. 1 zusätzlich zur ordentlichen
+Pensionstaxe für Zusatzleistungen im Betrage von mindestens Fr. 600.– je Monat Rechnung gestellt wird.
 
 § 15
 
 Anpassung an die Teuerung
 
-1 Der monatliche Mindestbetrag gemäss § 14 beruht auf dem Landesindex der Konsumentenpreise von 120,2
-Punkten (Stand Ende Dezember 1982 = 100 Punkte).
+1 Der monatliche Mindestbetrag gemäss § 14 beruht auf dem Landesindex der Konsumentenpreise von 120,2 Punkten
+(Stand Ende Dezember 1982 = 100 Punkte).
 2 Verändert sich dieser Index, erfolgt aufgrund des Indexstandes vom 30. November für das folgende Jahr eine
-Anpassung, wobei ein Indexpunkt 0,83 Prozent Zulage oder Abbau zur Folge hat; der monatliche Mindesbetrag gemäss
-§ 14 wird jeweils auf die nächsten zehn Franken aufgerundet.
+Anpassung, wobei ein Indexpunkt 0,83 Prozent Zulage oder Abbau zur Folge hat; der monatliche Mindesbetrag
+gemäss § 14 wird jeweils auf die nächsten zehn Franken aufgerundet.
 
 § 16
 
-Beitragsberechnung
+Darlehensberechnung 7
 
-1 Die Beitragsleistung je Pflegetag für Heime gemäss § 13 wird gestützt auf Art. 96 des Sozialhilfegesetzes nach
-folgender Formel berechnet:
+1 Das Darlehen wird gestützt auf Art. 62 des Sozialhilfegesetzes 8 nach folgender Formel berechnet:
 
-Kostenpauschale x 0,4 x (Abschreibungs- und Zinssatz)
+Kostenpauschale x 0,4 x Anzahl beanspruchte Betten
+2 Die Anzahl der von pflegebedürftigen Personen beanspruchten Betten richtet sich nach der effektiven Belegung
+jedes Heimes im Vorjahr. Betten, für die der Kanton einen Investitionsbeitrag ausgerichtet hat, werden nicht
+berücksichtigt. Die Zahl der Betten werden nach folgender Formel berechnet:
+
+Anzahl berechtigte Pflegetage des Vorjahres
+––––––––––––––––––––––––––––––––––––
 365 Tage
-2
+3 Bei der sich ergebenden Zahl werden nach dem Komma nur die ersten zwei Stellen berücksichtigt.
+4 Die Kostenpauschale je Pflegebett (§ 8) ist unter Berücksichtigung des Baukostenindexes festzulegen; massgebend
+ist der drittletzte Stand des Zürcher Baukostenindexes vor der Betriebseröffnung des betreffenden Heimes.
+5 Der jährliche Amortisationssatz beträgt bei einer Laufzeit von 50 Jahren zwei Prozent. Bei Heimen, welche bis Ende
+2007 Abschreibungs- und Verzinsungsbeiträge erhalten haben, erhöht sich die jährliche Amortisation. Der
+Amortisationssatz je Jahr wird je Heim individuell nach folgender Formel berechnet:
 
-Der sich ergebende Betrag wird auf den nächsten Franken aufgerundet.
-
-3 Die Kostenpauschale je Pflegebett (§ 8) ist unter Berücksichtigung des Baukostenindexes festzulegen;
-massgebend ist der drittletzte Stand des Zürcher Baukostenindexes vor der Betriebseröffnung des betreffenden Heimes.
-4 Der Abschreibungssatz beträgt zwei Prozent. Der Zinssatz wird jeweils für ein Jahr festgelegt; er entspricht dem am
-1. Januar geltenden Zinssatz der Nidwaldner Kantonalbank für erste Althypotheken.
+100
+––––––––––––––––––––––––––––––––––––––––
+50 Jahre ./. Anzahl berücksichtigte Jahre bis 2007
+6 Sofern die Zahl der von den pflegebedürftigen Personen beanspruchten Betten ändert, erfolgt zu Beginn des
+darauffolgenden Kalenderjahres eine Erhöhung oder eine teilweise Rückzahlung der Darlehen. Die Berechnung erfolgt
+gemäss § 16 Absatz 1-4.
 
 § 17
 
-Verfahren
+Verfahren 7
 
-1 Das Gesuch betreffend Ausrichtung eines Abschreibungs- und Verzinsungsbeitrages ist jährlich durch die
-Heimleitung beim zuständigen Departement einzureichen; dem Gesuch ist eine Liste über die Zahl der Pflegetage je
-Heiminsasse und die in Rechnung gestellte Pflegetaxe beizulegen.
-2 Das zuständige Departement ist berechtigt, für die Prüfung der Beitragsberechtigung von der Heimleitung weitere
-Unterlagen und Auskünfte, insbesondere Einblick in die Buchführung und Belege zu verlangen.
-3
+1 Das Darlehensgesuch ist jeweils per Ende des Jahres durch die Heimleitung bei der Direktion einzureichen; dem
+Gesuch ist eine Liste über die Zahl der Pflegetage je Heiminsasse und die in Rechnung gestellte Pflegetaxe beizulegen.
+2 Die Direktion ist berechtigt, für die Prüfung der Beitragsberechtigung von der Heimleitung weitere Unterlagen und
+Auskünfte, insbesondere Einblick in die Buchführung und Belege z u verlangen.
+3 Die Direktion legt die Darlehen per 1. Januar 2008 fest. Sie kann zu Beginn des Jahres 2008 den geschätzten
+Darlehensbetrag anweisen.
 
 IV.
+
+SCHLUSSBESTIMMUNG
+
 § 18
+
+Rechtskraft
+
+1 Diese Verordnung untersteht dem fakultativen Referendum; sie ist im Amtsblatt zu veröffentlichen.
+2 Sie tritt gemäss Art. 46 des Organisationsgesetzes 4 auf den 1. Januar 1992 in Kraft und ist in die
+
+Gesetzessammlung aufzunehmen.
+Endnoten
 1
 
-Das zuständige Departement kann auf Gesuch hin auf Ende Jahr eine Teilzahlung bewilligen.
-SCHLUSSBESTIMMUNG
-Rechtskraft
-Diese Verordnung untersteht dem fakultativen Referendum; sie ist im Amtsblatt zu veröffentlichen.
+A 1991, 919, 1588
 
-Sie tritt gemäss Art. 46 des Organisationsgesetzes 5 auf den 1. Januar 1992 in Kraft und ist in die
-Gesetzessammlung aufzunehmen.
 2
+
+NG 761.1: altes Sozialhilfegesetz
+
+3
+
+SR 831.201
+
+4
+
+NG 151.1 (aufgehoben)
+
+5
+
+Fassung gemäss Landratsbeschluss vom 8. Juli 1992, A 1992, 1239, 1568; in Kraft seit 1. Januar 1992
+
+6
+
+Fassung gemäss Landsgemeindebeschluss vom 24. April 1994, A 1994, 682
+
+7
+
+Fassung gemäss Landratsbeschluss vom 19. September 2007, A 2007, 1541; in Kraft seit 1. Januar 2008
+
+8
+
+NG 761.1: Sozialhilfegesetz vom 29. Januar 1997
