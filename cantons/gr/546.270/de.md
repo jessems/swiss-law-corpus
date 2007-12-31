@@ -3,352 +3,286 @@ jurisdiction: "GR"
 number: "546.270"
 title: "Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/44430/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/44436/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8252"
 format: "pdf"
 ---
 
-546.270 Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz
-Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung 1 und Art. 18 des kantonalen Unterstützungsgesetzes 2
+546.270
+
+Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz
+Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung 1) und Art. 18 des kantonalen Unterstützungsgesetzes 2)
 von der Regierung erlassen am 8. November 2005
-Art.
-
-1
-
-Grundsatz
-
-Für die Bemessung der Unterstützung durch die zuständige Gemeinde im Sinne von Artikel 2 des Gesetzes sind die
-Richtlinien der Schweizerischen Konferenz für Sozialhilfe für die Ausgestaltung und Bemessung der Sozialhilfe vom April
-2005 einschliesslich des Kapitels "Praxishilfen" mit den nachfolgenden Konkretisierungen und Einschränkungen
-massgebend.
-Art.
-
-2
-
-Unterstützungs-relevanter Lebensbedarf
-
-In die Berechnung des für die Bemessung der Unterstützung massgebenden Lebensbedarfs sind folgende Kosten
-einzubeziehen:
-a)
-
-Grundbedarf;
-
-b)
-
-Wohnkosten;
-
-c)
-
-Kosten für die medizinische Grundversorgung;
-
-d)
-
-allfällige Krankheits- und behinderungsbedingte Spezialauslagen;
-
-e)
-
-Kosten für die Fremdbetreuung von Kindern;
-
-f)
-
-Lohngestehungskosten;
-
-g)
-
-Kosten des Besuchs von durch die zuständige Gemeinde anerkannten Schulen, Kursen, Aus-, Fort- und
-Weiterbildungen zuzüglich Kosten für Unterkunft und Verpflegung bei notwendigem auswärtigem Aufenthalt;
-
-h)
-
-Kosten für die Teilnahme an Integrationsmassnahmen.
-
-Art.
-
-3
-
+Art. 1
+Für die Bemessung der Unterstützung durch die zuständige Gemeinde im Grundsatz
+Sinne von Artikel 2 des Gesetzes sind die Richtlinien der Schweizerischen
+Konferenz für Sozialhilfe für die Ausgestaltung und Bemessung der
+Sozialhilfe vom April 2005 einschliesslich des Kapitels "Praxishilfen" mit
+den nachfolgenden Konkretisierungen und Einschränkungen massgebend.
+Art. 2
+In die Berechnung des für die Bemessung der Unterstützung massgeben- Unterstützungsrelevanter
+den Lebensbedarfs sind folgende Kosten einzubeziehen:
+Lebensbedarf
+a) Grundbedarf;
+b) Wohnkosten;
+c) Kosten für die medizinische Grundversorgung;
+d) allfällige Krankheits- und behinderungsbedingte Spezialauslagen;
+e) Kosten für die Fremdbetreuung von Kindern;
+f) Lohngestehungskosten;
+g) Kosten des Besuchs von durch die zuständige Gemeinde anerkannten
+Schulen, Kursen, Aus-, Fort- und Weiterbildungen zuzüglich Kosten
+für Unterkunft und Verpflegung bei notwendigem auswärtigem Aufenthalt;
+h) Kosten für die Teilnahme an Integrationsmassnahmen.
+Art. 3
 Grundbedarf
-
 Der Grundbedarf für den Lebensunterhalt beträgt bei
 Haushaltsgrösse
-
 Pauschale pro Monat
-
 1 Person
-
-Fr. 960.–
-
+Fr.
+960.–
 2 Personen
-
-Fr. 1 469.–
-
+Fr.
+1 469.–
 3 Personen
-
-Fr. 1 786.–
-
+Fr.
+1 786.–
 pro weitere Person
+Fr.
+269.–
 
-Fr. 269.–
+1) BR 110.100
+2) BR 546.250
 
-Art.
+1.01.2008
+
 1
 
-4
+546.270
 
 Einkommensfreibetrag
 
-3 Wird während der Unterstützung eine bezahlte Erwerbstätigkeit ausgeübt, aufgenommen oder der Umfang der
-
-Erwerbstätigkeit ausgeweitet, ist das durch die Erwerbstätigkeit erzielte Einkommen nicht in folgendem Umfang
-anzurechnen:
-10% - 19%
-
-Arbeitsleistung
-
-Fr. 100.–
-
-20% - 39%
-
-Arbeitsleistung
-
-Fr. 200.–
-
-40% - 59%
-
-Arbeitsleistung
-
-Fr. 300.–
-
-60% - 79%
-
-Arbeitsleistung
-
-Fr. 400.–
-
-80%
-
-und mehr Arbeitsleistung
-
-Fr. 500.–
-
-2 Der Einkommensfreibetrag ist, nachdem die unterstützte Person an sich aus eigenen Mitteln für ihren Lebensunterhalt
-
-und den ihrer Familienangehörigen aufkommen kann, bei der Berechnung der Unterstützungsbedürftigkeit vom
-
-Erwerbseinkommen während sechs Monaten weiterhin in Abzug zu bringen.
-Art.
-
-5
-
 Vermögensfreibetrag
-
-1 Folgende Vermögensbeträge sind bei der Berechnung der Unterstützungsbedürftigkeit und der Bemessung der
-
-Unterstützung nicht anzurechnen:
-Einzelpersonen
-
-Fr. 4 000.–
-
-Ehepaare
-
-Fr. 8 000.–
-
-Minderjährige Kinder
-
-Fr. 2 000.–
-
-Maximal pro Familie
-
-Fr. 10 000.–
-
-2 Hausrat und persönliche Effekten sind nicht in die Berechnung des Vermögens einzubeziehen.
-
-Art.
-
-6
 
 Integrationszulage
 
-1 Nicht erwerbstätigen Personen ist wie folgt eine Integrationszulage auszurichten:
+Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz
 
-a)
-
-wenn sie an einem von der Gemeinde anerkannten Beschäftigungs-, Einsatz- oder Aus-, Fort- und
-Weiterbildungsprogramm teilnehmen
-–
-
-150 Franken monatlich bei einem Umfang von fünf Halbtagen pro Woche;
-
-–
-
-300 Franken monatlich bei einem Umfang von fünf Tagen pro Woche.
-
-4 wenn sie nachweislich eine von der zuständigen Gemeinde zugewiesene oder anerkannte gemeinnützige Arbeit
-
-b)
-
-ausüben
-–
-
-100 Franken bei einer Tätigkeit von 20 bis 40 Stunden pro Monat;
-
-–
-
-200 Franken bei einer Tätigkeit von 41 bis 70 Stunden pro Monat;
-
-–
-
-300 Franken bei einer Tätigkeit von mehr als 70 Stunden pro Monat.
-
-2 Personen, denen trotz ausgewiesener Bereitschaft von der zuständigen Gemeinde kein ihren physischen und
-
-psychischen Fähigkeiten entsprechendes Integrationsangebot unterbreitet werden kann, ist eine Integrationszulage von
-100 Franken pro Monat auszurichten.
-3
-
-5 Allein erziehenden Personen ist bis zum vollendeten dritten Altersjahr des jüngsten Kindes eine Integrationszulage
-
-von 200 Franken pro Monat auszurichten.
-Art.
-
-7
-
-Obergrenze für Einkommensfreibeträge und Integrationszulagen
-
-Die Obergrenze für Einkommensfreibeträge und Integrationszulagen beträgt gesamthaft 650 Franken pro Haushalt und
-Monat.
-Art.
-
-8
-
-Mietzins
-
-In die Berechnung des Lebensbedarfs ist der ortsübliche Mietzins einer preisgünstigen Wohnung für die entsprechende
-Haushaltsgrösse zuzüglich Nebenkosten einzubeziehen. Überhöhte Wohnkosten sind nur bis zum nächsten
-Kündigungstermin, maximal jedoch während sechs Monaten, zu übernehmen.
-Art.
-
-9
-
-Zusatzversicherungen
-
-Prämien von Zusatzversicherungen sind in der Regel nur bis zum nächstmöglichen Kündigungstermin zu
-berücksichtigen. Dabei ist ein Selbstbehalt bis zu 30 Franken pro Monat in Abzug zu bringen.
-Art.
-
-10
-
-Jugendliche und junge Erwachsene
-
-1 Für die Berechnung des Unterstützungsanspruchs von Jugendlichen und jungen Erwachsenen bis zum 25. Altersjahr
-
-sind die finanziellen Verhältnisse der Eltern und der Lebensbedarf des elterlichen Haushaltes massgebend. In die
-Berechnung des Lebensbedarfs der Eltern sind mit Ausnahme der in Artikel 2 Litera g und h aufgeführten Fälle keine
-separaten Wohnkosten für Jugendliche und jugendliche Erwachsene einzubeziehen.
-2 Jugendlichen und jungen Erwachsenen steht ein selbstständiger Unterstützungsanspruch zu, wenn sie verheiratet sind
-
-oder das Wohnen im elterlichen Haushalt unzumutbar ist. Für die Berechnung des Unterstützungsanspruches von
-Jugendlichen und jungen Erwachsenen mit einem selbständigen Unterstützungsanspruch sind die effektiven Kosten,
-maximal aber die Ansätze für den Zweipersonenhaushalt umgerechnet auf die Einzelperson anzuwenden.
-
-3 Die zuständige Gemeinde kann Leistungen der unterhaltspflichtigen Eltern und Verwandten, die sich weigern ihren
-
-Pflichten nachzukommen, bevorschussen.
-Art.
-
-10a 6
-
-Personen des Asylbereichs
-
-Personen im Asylverfahren oder mit abgewiesenem Asylgesuch sowie vorläufig Aufgenommenen werden die
-notwendigen Unterstützungsleistungen durch das Amt für Polizeiwesen und Zivilrecht ausgerichtet. Es wird maximal die
-vom Bund den Kantonen ausbezahlte Sozialhilfepauschale gewährt.
-Art.
-
-10b 7
-
-Personen mit rechtskräftigem Nichteintretensentscheid
-
-1 Personen mit einem rechtskräftigem Nichteintretensentscheid wird vom Amt für Polizeiwesen und Zivilrecht lediglich
-
-minimale Nothilfe gemäss Artikel 12 der Bundesverfassung gewährt.
+Art. 4
+1 1)
+Wird während der Unterstützung eine bezahlte Erwerbstätigkeit ausgeübt, aufgenommen oder der Umfang der Erwerbstätigkeit ausgeweitet, ist
+das durch die Erwerbstätigkeit erzielte Einkommen nicht in folgendem
+Umfang anzurechnen:
+10% - 19%
+Arbeitsleistung
+Fr.
+100.–
+20% - 39%
+Arbeitsleistung
+Fr.
+200.–
+40% - 59%
+Arbeitsleistung
+Fr.
+300.–
+60% - 79%
+Arbeitsleistung
+Fr.
+400.–
+80%
+und mehr Arbeitsleistung
+Fr.
+500.–
 2
-
-Die Nothilfe wird im Rahmen der vom Kanton bereit gestellten Nothilfestruktur ausgerichtet und beinhaltet Obdach,
-Nahrung, bei Bedarf medizinische Notfallversorgung und elementare persönliche Unterstützung.
-3
-
-Darüber hinaus besteht kein Anspruch auf Unterstützungsleistungen gemäss diesen Ausführungsbestimmungen.
-
-Art.
-
-11
-
-Kürzung von Unterstützungsleistungen
-
-Der Grundbedarf für den Lebensunterhalt ist von der zuständigen Gemeinde für die Dauer von maximal zwölf Monaten
-um fünf bis 15 Prozent zu kürzen:
-8 bei ungenügenden Integrationsanstrengungen, insbesondere wenn eine Person nicht bereit ist, eine von der
-
-a)
-
-Gemeinde zugewiesene, ihren physischen und psychischen Fähigkeiten entsprechende Arbeit auszuführen oder
-an einem von der Gemeinde angeordneten Beschäftigungs-, Einsatz- oder Aus-, Fort- und
-Weiterbildungsprogramm teilzunehmen.
-b)
-
-bei grober Pflichtverletzung;
-
-c)
-
-bei Rechtsmissbrauch.
-
-Art.
-
-12
-
-Meldepflicht der Sozialdienste
-
-Die Sozialdienste sind verpflichtet, Informationen, die zu einer Kürzung des Unterstützungsbeitrages von unterstützten
-Personen führen können, der zuständigen Gemeinde umgehend zu melden.
-Art.
-
-13
-
-In-Kraft-Treten
-
-1 Diese Ausführungsbestimmungen treten am 1. Januar 2006 in Kraft.
-2 Laufende Unterstützungsfälle sind ab 1. März 2006 nach diesen Ausführungsbestimmungen abzuwickeln.
-
-Endnoten
+Der Einkommensfreibetrag ist, nachdem die unterstützte Person an sich
+aus eigenen Mitteln für ihren Lebensunterhalt und den ihrer
+Familienangehörigen aufkommen kann, bei der Berechnung der
+Unterstützungsbedürftigkeit vom Erwerbseinkommen während sechs Monaten weiterhin in Abzug zu bringen.
+Art. 5
+1
+Folgende Vermögensbeträge sind bei der Berechnung der Unterstützungsbedürftigkeit und der Bemessung der Unterstützung nicht anzurechnen:
+4 000.–
+Einzelpersonen
+Fr.
+Ehepaare
+Fr.
+8 000.–
+Minderjährige Kinder
+Fr.
+2 000.–
+Maximal pro Familie
+Fr. 10 000.–
+2
+Hausrat und persönliche Effekten sind nicht in die Berechnung des Vermögens einzubeziehen.
+Art. 6
+Nicht erwerbstätigen Personen ist wie folgt eine Integrationszulage auszurichten:
+a) wenn sie an einem von der Gemeinde anerkannten Beschäftigungs-,
+Einsatz- oder Aus-, Fort- und Weiterbildungsprogramm teilnehmen
+– 150 Franken monatlich bei einem Umfang von fünf Halbtagen
+pro Woche;
+– 300 Franken monatlich bei einem Umfang von fünf Tagen pro
+Woche.
+b) 2)wenn sie nachweislich eine von der zuständigen Gemeinde zugewiesene oder anerkannte gemeinnützige Arbeit ausüben
 1
 
-BR 110.100
+1) Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft
+
+getreten.
+2) Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft
+
+getreten.
 
 2
 
-BR 546.250
+1.01.2008
+
+Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz
+–
+–
+–
+
+546.270
+
+100 Franken bei einer Tätigkeit von 20 bis 40 Stunden pro Monat;
+200 Franken bei einer Tätigkeit von 41 bis 70 Stunden pro Monat;
+300 Franken bei einer Tätigkeit von mehr als 70 Stunden pro Monat.
+
+Personen, denen trotz ausgewiesener Bereitschaft von der zuständigen
+Gemeinde kein ihren physischen und psychischen Fähigkeiten entsprechendes Integrationsangebot unterbreitet werden kann, ist eine Integrationszulage von 100 Franken pro Monat auszurichten.
+3 1)
+Allein erziehenden Personen ist bis zum vollendeten dritten Altersjahr
+des jüngsten Kindes eine Integrationszulage von 200 Franken pro Monat
+auszurichten.
+2
+
+Art. 7
+Die Obergrenze für Einkommensfreibeträge und Integrationszulagen be- Obergrenze für
+Einkommensträgt gesamthaft 650 Franken pro Haushalt und Monat.
+freibeträge und
+Integrations-
+
+zulagen
+Art. 8
+In die Berechnung des Lebensbedarfs ist der ortsübliche Mietzins einer Mietzins
+preisgünstigen Wohnung für die entsprechende Haushaltsgrösse zuzüglich
+Nebenkosten einzubeziehen. Überhöhte Wohnkosten sind nur bis zum
+nächsten Kündigungstermin, maximal jedoch während sechs Monaten, zu
+übernehmen.
+
+Art. 9
+Prämien von Zusatzversicherungen sind in der Regel nur bis zum nächst- Zusatzmöglichen Kündigungstermin zu berücksichtigen. Dabei ist ein Selbstbe- versicherungen
+halt bis zu 30 Franken pro Monat in Abzug zu bringen.
+Art. 10
+1
+Für die Berechnung des Unterstützungsanspruchs von Jugendlichen und Jugendliche und
+jungen Erwachsenen bis zum 25. Altersjahr sind die finanziellen Verhält- junge
+Erwachsene
+nisse der Eltern und der Lebensbedarf des elterlichen Haushaltes massgebend. In die Berechnung des Lebensbedarfs der Eltern sind mit Ausnahme
+der in Artikel 2 Litera g und h aufgeführten Fälle keine separaten Wohnkosten für Jugendliche und jugendliche Erwachsene einzubeziehen.
+2
+Jugendlichen und jungen Erwachsenen steht ein selbstständiger Unterstützungsanspruch zu, wenn sie verheiratet sind oder das Wohnen im
+elterlichen Haushalt unzumutbar ist. Für die Berechnung des Unterstützungsanspruches von Jugendlichen und jungen Erwachsenen mit einem
+selbständigen Unterstützungsanspruch sind die effektiven Kosten, maxi1) Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft
+
+getreten.
+1.01.2008
 
 3
 
-Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
+546.270
+
+Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz
+mal aber die Ansätze für den Zweipersonenhaushalt umgerechnet auf die
+Einzelperson anzuwenden.
+3
+Die zuständige Gemeinde kann Leistungen der unterhaltspflichtigen Eltern und Verwandten, die sich weigern ihren Pflichten nachzukommen,
+bevorschussen.
+
+Personen im
+Asylverfahren
+und vorläufig
+Aufgenommene
+
+Personen mit
+abgewiesenem
+Asylgesuch 4)
+
+Kürzung von
+Unterstützungsleistungen
+
+Art. 10a 1)
+Personen im Asylverfahren sowie vorläufig Aufgenommenen werden die
+notwendigen Unterstützungsleistungen durch das Amt für Polizeiwesen
+und Zivilrecht ausgerichtet. Es wird maximal die vom Bund den Kantonen
+ausbezahlte Sozialhilfepauschale gewährt.
+2 2)
+Vorläufig aufgenommene Personen, die sich nach ihrer Einreise länger
+als sieben Jahre in der Schweiz aufhalten, sind von der zuständigen Gemeinde nach den gleichen Grundsätzen zu unterstützen, wie sie der Bund
+für Asylsuchende anwendet.
+1
+
+Art. 10b 3)
+1 5)
+Personen mit einem rechtskräftig abgewiesenen Asylgesuch wird vom
+Amt für Polizeiwesen und Zivilrecht lediglich minimale Nothilfe gemäss
+Artikel 12 der Bundesverfassung gewährt.
+2
+Die Nothilfe wird im Rahmen der vom Kanton bereit gestellten Nothilfestruktur ausgerichtet und beinhaltet Obdach, Nahrung, bei Bedarf medizinische Notfallversorgung und elementare persönliche Unterstützung.
+3
+Darüber hinaus besteht kein Anspruch auf Unterstützungsleistungen gemäss diesen Ausführungsbestimmungen.
+Art. 11
+Der Grundbedarf für den Lebensunterhalt ist von der zuständigen Gemeinde für die Dauer von maximal zwölf Monaten um fünf bis 15 Prozent
+zu kürzen:
+
+1) Fassung gemäss RB vom 11. Dezember 2007; am 1. Januar 2008 in Kraft
+
+getreten.
+2) Einfügung gemäss RB vom 11. Dezember 2007; am 1. Januar 2008 in Kraft
+
+getreten.
+3) Einfügung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft
+
+getreten.
+4) Fassung gemäss RB vom 11. Dezember 2007; am 1. Januar 2008 in Kraft
+
+getreten.
+5) Fassung gemäss RB vom 11. Dezember 2007; am 1. Januar 2008 in Kraft
+getreten.
 
 4
 
-Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
+1.01.2008
+
+Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz
+
+a)
+
+b)
+c)
+
+546.270
+
+1)bei ungenügenden Integrationsanstrengungen, insbesondere wenn
+eine Person nicht bereit ist, eine von der Gemeinde zugewiesene, ihren physischen und psychischen Fähigkeiten entsprechende Arbeit
+auszuführen oder an einem von der Gemeinde angeordneten Beschäftigungs-, Einsatz- oder Aus-, Fort- und Weiterbildungsprogramm teilzunehmen.
+bei grober Pflichtverletzung;
+bei Rechtsmissbrauch.
+
+Art. 12
+Die Sozialdienste sind verpflichtet, Informationen, die zu einer Kürzung Meldepflicht der
+des Unterstützungsbeitrages von unterstützten Personen führen können, Sozialdienste
+der zuständigen Gemeinde umgehend zu melden.
+Art. 13
+1
+In-Kraft-Treten
+Diese Ausführungsbestimmungen treten am 1. Januar 2006 in Kraft.
+2
+Laufende Unterstützungsfälle sind ab 1. März 2006 nach diesen Ausführungsbestimmungen abzuwickeln.
+
+1) Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft
+
+getreten.
+1.01.2008
 
 5
-
-Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
-
-6
-
-Einfügung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
-
-7
-
-Einfügung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
-
-8
-
-Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
