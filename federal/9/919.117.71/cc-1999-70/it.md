@@ -4,8 +4,8 @@ sr: "919.117.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/70"
 title: "Ordinanza del 7 dicembre 1998 concernente la rilevazione e il trattamento di dati agricoli (Ordinanza sui dati agricoli)"
 lang: "it"
-version: "2007-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/70/20070301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-70-20070301-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/70/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-70-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di dati agricoli
 919.117.71
 
 (Ordinanza sui dati agricoli)
-del 7 dicembre 1998 (Stato 23 gennaio 2007)
+del 7 dicembre 1998 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 177 capoverso 1 e 185 capoversi 2 e 3 della legge federale del
@@ -90,7 +90,12 @@ obbligo di collaborare;
 d.5 che servono per i miglioramenti strutturali e gli aiuti per la conduzione
 aziendale come misura sociale collaterale (all. 2, n. XX e XXI);
 e.6 relativi alle aziende detentrici di animali ad unghia fessa ai sensi dell’articolo 6 lettera o dell’ordinanza del 27 giugno 19957 sulle epizoozie, che servono per l’esecuzione della legge del 1° luglio 19668 sulle epizoozie, a condizione che non siano stati già registrati nel quadro del capoverso 1 lettere a
-e b (all. 2, n. I e II).
+e b (all. 2, n. I e II);
+f.9
+
+relativi alle aziende che, conformemente all’ordinanza del 23 novembre
+200510 concernente la produzione primaria, sottostanno all’obbligo di notifica, sempre che non siano state già registrate nel quadro del capoverso 1 lettere a, b oppure e (allegato 2, n. I–V);
+
 2 I dati della struttura aziendale sono rilevati presso i gestori delle aziende.
 3 L’Ufficio federale rileva i dati concernenti:
 
@@ -108,7 +113,7 @@ sull’esecuzione di rilevazioni statistiche federali (all. 2, n. XVIII).
 
 Servizi di amministrazione del contingentamento lattiero (SACL) rilevano e
 gestiscono i dati relativi al contingentamento lattiero dei produttori che sottostanno
-al contingentamento lattiero. I dati sono elencati nell’all. 2 (n. VII).9
+al contingentamento lattiero. I dati sono elencati nell’all. 2 (n. VII).11
 
 5 Il Servizio di amministrazione degli aiuti nel settore lattiero (SAAL) rileva:
 
@@ -120,6 +125,7 @@ al contingentamento lattiero. I dati sono elencati nell’all. 2 (n. VII).9
 8
 9
 10
+11
 
 2
 
@@ -130,7 +136,7 @@ i dati sulla valorizzazione del latte. I dati sono elencati nell’all. 3 (n. I�
 b.
 
 tutti i dati sulla produzione lattiera (all. 2, n. VII) e i dati contrattuali riferiti
-ai produttori che sottostanno all’obbligo di notifica.10
+ai produttori che sottostanno all’obbligo di notifica.12
 
 Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° mag. 2006
 (RU 2006 897).
@@ -139,8 +145,8 @@ Introdotta dal n. I dell’O del 7 nov. 2001, in vigore dal 1° gen. 2002 (RU 20
 Introdotta dal n. I dell’O del 1° mar. 2006, in vigore dal 1° mag. 2006 (RU 2006 897).
 RS 916.401
 RS 916.40
-Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° mag. 2006
-(RU 2006 897).
+Introdotta dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6443).
+RS 916.020
 Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° mag. 2006
 (RU 2006 897).
 
@@ -150,17 +156,17 @@ Dati agricoli
 
 6 Gli enti di certificazione accreditati (ECBIO) secondo l’articolo 28 dell’ordinanza
 
-del 22 settembre 199711 sull’agricoltura biologica rilevano i dati concernenti le
+del 22 settembre 199713 sull’agricoltura biologica rilevano i dati concernenti le
 imprese di produzione, di preparazione e d’importazione controllate. I dati sono
-elencati nell’allegato 3 (n. VII).12
+elencati nell’allegato 3 (n. VII).14
 7 Gli enti di certificazione accreditati (ECIPG) secondo l’articolo 18 dell’ordinanza
 
-del 28 maggio 199713 sulle DOP e le IGP rilevano i dati concernenti le aziende di
+del 28 maggio 199715 sulle DOP e le IGP rilevano i dati concernenti le aziende di
 produzione, preparazione e perfezionamento. Gli articoli 4 e 7 non si applicano agli
 ECIPG.
 8 L’Ufficio federale può permettere ai competenti servizi cantonali preposti alla
 registrazione e alla gestione dei contratti sul concime aziendale, alla visualizzazione
-dei dati aziendali rilevanti correlati, nonché al controllo dei flussi di concime aziendale, di trattare i rispettivi dati nel suo sistema d’informazione (all. 2, n. I–V).14
+dei dati aziendali rilevanti correlati, nonché al controllo dei flussi di concime aziendale, di trattare i rispettivi dati nel suo sistema d’informazione (all. 2, n. I–V).16
 
 Art. 3
 
@@ -178,10 +184,16 @@ interessate, possono anche essere rilevati su supporti elettronici.
 2 I seguenti servizi definiscono i cataloghi dei dati e elaborano i questionari per la
 
 rilevazione:
-a.
+a.17 l’Ufficio federale e gli Uffici federali di statistica e di veterinaria per i dati di
+cui all’articolo 2 capoverso 1 lettere a–f;
 
-l’Ufficio federale e l’Ufficio federale di statistica per i dati di cui all’articolo
-2 capoverso 1;
+12
+13
+14
+15
+16
+17
+18
 
 b.
 
@@ -199,26 +211,23 @@ i SAAL in collaborazione con l’Ufficio federale per i dati di cui all’artico
 
 e.
 
-gli ECBIO per i dati di cui all’articolo 2 capoverso 6.
+gli ECBIO per i dati di cui all’articolo 2 capoverso 6;
 
-3 Se i Cantoni utilizzano questionari propri o raccolgono i dati su supporti elettro-
+f.18
 
-nici, i questionari o i cataloghi di dati devono essere approvati dall’Ufficio federale e
-dall’Ufficio federale di statistica.
-4 Se gli altri organi di rilevazione utilizzano questionari propri o raccolgono i dati su
+l’Ufficio federale e l’Ufficio federale di veterinaria per i dati di cui
+all’articolo 2 capoverso 1 lettera g.
 
-supporti elettronici, i questionari o i cataloghi di dati devono essere approvati
-dall’Ufficio federale.
-11
-12
-13
-14
-
+Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° mag. 2006
+(RU 2006 897).
 RS 910.18
 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4963).
 RS 910.12
 Introdotta dal n. I dell’O del 1° mar. 2006, in vigore dal 1° mag. 2006 (RU 2006 897).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6443).
+Introdotta dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6443).
 
 3
 
@@ -226,6 +235,12 @@ Introdotta dal n. I dell’O del 1° mar. 2006, in vigore dal 1° mag. 2006 (RU 
 
 Agricoltura
 
+3 Se i Cantoni utilizzano questionari propri o raccolgono i dati su supporti elettronici, i questionari o i cataloghi di dati devono essere approvati dall’Ufficio federale e
+dall’Ufficio federale di statistica.
+4 Se gli altri organi di rilevazione utilizzano questionari propri o raccolgono i dati su
+
+supporti elettronici, i questionari o i cataloghi di dati devono essere approvati
+dall’Ufficio federale.
 5 Gli ECBIO possono proporre all’Ufficio federale la forma più adeguata di rileva-
 
 zione; l’Ufficio deve approvarla.
@@ -242,8 +257,10 @@ Data e frequenza delle rilevazioni
 di maggio. L’Ufficio federale fissa il giorno.
 1bis I dati di cui nell’allegato 2 numeri I e II vengono continuamente aggiornati sulla
 
-base delle notifiche in entrata (art. 14 cpv. 1 del 27 giu. 199515 sulle epizoozie)
-segnatamente anche in caso di cambiamento di detentore di animali.16
+base delle notifiche in entrata (art. 14 cpv. 1 dell’ordinanza del 27 giugno 199519
+sulle epizoozie o art. 3 cpv. 1 dell’ordinanza del 23 novembre 200520 concernente la
+produzione primaria), in particolare anche in caso di cambiamento di detentore di
+animali.21
 2 I dati di cui all’articolo 2 capoversi 1 lettera c e 3 sono rilevati:
 
 a.
@@ -266,11 +283,18 @@ necessità; e
 
 e.
 
-per le rilevazioni secondo l’ordinanza del 30 giugno 199317 sull’esecuzione
+per le rilevazioni secondo l’ordinanza del 30 giugno 199322 sull’esecuzione
 di statistiche federali, una volta all’anno.
 
 3 I dati di cui all’articolo 2 capoverso 4 sono rilevati una volta all’anno.
 4 I dati di cui all’articolo 2 capoverso 5 sono rilevati:
+
+19
+20
+21
+22
+
+4
 
 a.
 
@@ -281,10 +305,20 @@ b.
 
 nelle aziende commerciali che esportano latte e latticini, una volta la settimana, ma al più tardi entro 30 giorni dopo l’esportazione.
 
+RS 916.401
+RS 916.020
+Introdotta dal n. I dell’O del 1° mar. 2006 (RU 2006 897). Nuovo testo giusta il n. I
+dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6443).
+RS 431.012.1
+
+919.117.71
+
+Dati agricoli
+
 5 I dati di cui all’articolo 2 capoverso 6 sono rilevati secondo necessità.
 6 I dati di cui all’articolo 2 capoverso 1 lettera d sono rilevati per il trattamento delle
 
-domande di aiuto agli investimenti e di aiuto per la conduzione aziendale.18
+domande di aiuto agli investimenti e di aiuto per la conduzione aziendale.23
 Art. 6
 
 Aziende con più unità di produzione
@@ -292,21 +326,6 @@ Aziende con più unità di produzione
 Le aziende che si compongono di più unità di produzione, separate geograficamente
 e gestite in modo indipendente per quanto concerne la manodopera e l’effettivo del
 bestiame, devono presentare i dati delle singole unità di produzione.
-15
-16
-17
-18
-
-4
-
-RS 916.401
-Introdotta dal n. I dell’O del 1° mar. 2006, in vigore dal 1° mag. 2006 (RU 2006 897).
-RS 431.012.1
-Introdotto dal n. I dell’O del 7 nov. 2001, in vigore dal 1° gen. 2002 (RU 2001 3554).
-
-919.117.71
-
-Dati agricoli
 
 Sezione 2: Registrazione dei dati raccolti
 Art. 7
@@ -317,7 +336,7 @@ Portata e competenza
 
 verifica e la correzione dei dati nonché la loro registrazione su supporto elettronico.
 Su domanda, l’Ufficio federale può autorizzare la rinuncia alla registrazione su
-supporto elettronico per i dati di cui all’articolo 2 capoversi 1 lettere c–d e 6.19
+supporto elettronico per i dati di cui all’articolo 2 capoversi 1 lettere c–d e 6.24
 2 Gli organi di rilevazione registrano i dati che hanno raccolto.
 3 Le modalità di registrazione dei dati di cui all’articolo 2 capoverso 1 lettera c sono
 
@@ -326,7 +345,7 @@ con i Cantoni.
 4 In occasione della registrazione dei dati, l’Ufficio federale di statistica si mette a
 disposizione come consulente.
 
-Art. 820
+Art. 825
 
 Registri delle aziende
 
@@ -334,29 +353,20 @@ Registri delle aziende
 
 interessati, definisce le strutture vincolanti per i registri delle aziende, una raccolta
 minima di dati come pure le norme necessarie a rilevare tutte le forme di azienda e
-di comunità aziendale ai sensi dell’ordinanza del 7 dicembre 199821 sulla terminologia agricola (art. 6–12) nonché tutte le aziende detentrici di animali ai sensi
-dell’ordinanza del 27 giugno 199522 sulle epizoozie (art. 6 lett. o).23
+di comunità aziendale ai sensi dell’ordinanza del 7 dicembre 199826 sulla terminologia agricola (art. 6–12) nonché tutte le aziende detentrici di animali ai sensi
+dell’ordinanza del 27 giugno 199527 sulle epizoozie (art. 6 lett. o).28
 2 I Cantoni aggiornano i registri delle aziende e trasmettono i dati all’Ufficio federa-
 
 le nella forma e con la frequenza concordate.
 
-Sezione 3: Trasmissione e immissione dei dati
-Art. 9
-
-Trasmissione dei dati raccolti
-
-1 I dati vanno trasmessi all’Ufficio federale osservando le seguenti scadenze:
-
-a.
-
-19
-20
-21
-22
 23
+24
+25
+26
+27
+28
 
-dati di cui all’articolo 2 capoverso 1 lettera a: annualmente, entro il 30 settembre;
-
+Introdotto dal n. I dell’O del 7 nov. 2001, in vigore dal 1° gen. 2002 (RU 2001 3554).
 Nuovo testo giusta il n. I dell’O del 7 nov. 2001, in vigore dal 1° gen. 2002
 (RU 2001 3554).
 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
@@ -372,23 +382,34 @@ Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° mag. 20
 
 Agricoltura
 
-b.24 dati di cui all’articolo 8 concernenti le aziende detentrici di animali ad
-unghia fessa e i detentori di animali ai sensi dell’articolo 6 lettera o dell’ordinanza del 27 giugno 199525 sulle epizoozie: entro 7 giorni da nuove registrazioni e modifiche dei dati corrispondenti;
+Sezione 3: Trasmissione e immissione dei dati
+Art. 9
+
+Trasmissione dei dati raccolti
+
+1 I dati vanno trasmessi all’Ufficio federale osservando le seguenti scadenze:
+
+a.
+
+dati di cui all’articolo 2 capoverso 1 lettera a: annualmente, entro il 30 settembre;
+
+b.29 dati di cui all’articolo 8 concernenti le aziende detentrici di animali ad
+unghia fessa e i detentori di animali ai sensi dell’articolo 6 lettera o dell’ordinanza del 27 giugno 199530 sulle epizoozie: entro 7 giorni da nuove registrazioni e modifiche dei dati corrispondenti;
 c.
 
-dati di cui all’articolo 8 concernenti le forme di azienda e di comunità aziendale ai sensi degli articoli 6–12 dell’ordinanza del 7 dicembre 199826 sulla
+dati di cui all’articolo 8 concernenti le forme di azienda e di comunità aziendale ai sensi degli articoli 6–12 dell’ordinanza del 7 dicembre 199831 sulla
 terminologia agricola che mettono in commercio latte e latticini: entro un
-mese da nuove registrazioni e modifiche dei dati corrispondenti.27
+mese da nuove registrazioni e modifiche dei dati corrispondenti.32
 
 1bis L’Ufficio federale di statistica, per lo svolgimento dei propri compiti, ha libero
-accesso ai dati di cui agli articoli 2 capoversi 1 lettera a e 8.28
+accesso ai dati di cui agli articoli 2 capoversi 1 lettera a e 8.33
 2I
 
 dati di cui all’articolo 2 capoversi 1 lettera b e 5 devono essere trasmessi
 all’Ufficio federale. I dati di cui all’articolo 2 capoverso 1 lettera c devono essere
 trasmessi all’Ufficio federale e all’Ufficio federale di statistica. Questi fissano i termini di consegna.
 
-3 ...29
+3 ...34
 4 I dati di cui all’articolo 2 capoverso 6 devono essere trasmessi all’Ufficio federale
 
 al più tardi entro il 31 gennaio dell’anno successivo.
@@ -402,26 +423,13 @@ Conservazione del materiale raccolto
 
 Gli organi di rilevazione conservano in un luogo sicuro per un periodo di cinque
 anni il materiale raccolto.
-Art. 11
 
-Responsabilità dei sistemi d’informazione
-
-1 L’Ufficio federale è responsabile dello sviluppo e dell’esercizio dei suoi sistemi
-
-d’informazione. Coordina le sue attività con gli organi di rilevazione e i destinatari
-dei dati.30
-2 Il SAAL è responsabile dello sviluppo e dell’esercizio dei propri sistemi d’infor-
-
-mazione. Coordina le sue attività con i fornitori e i destinatari dei dati.31
-
-24
-25
-26
-27
-28
 29
 30
 31
+32
+33
+34
 
 6
 
@@ -433,20 +441,27 @@ Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° mag. 20
 Introdotto dal n. I dell’O del 1° mar. 2006, in vigore dal 1° mag. 2006 (RU 2006 897).
 Abrogato dal n. I dell’O del 1° mar. 2006, con effetto dal 1° set. 2006
 (RU 2006 897).
-Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° mag. 2006
-(RU 2006 897).
-Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° mag. 2006
-(RU 2006 897).
 
 919.117.71
 
 Dati agricoli
 
+Art. 11
+
+Responsabilità dei sistemi d’informazione
+
+1 L’Ufficio federale è responsabile dello sviluppo e dell’esercizio dei suoi sistemi
+
+d’informazione. Coordina le sue attività con gli organi di rilevazione e i destinatari
+dei dati.35
+2 Il SAAL è responsabile dello sviluppo e dell’esercizio dei propri sistemi d’infor-
+
+mazione. Coordina le sue attività con i fornitori e i destinatari dei dati.36
 3 Il
 
 fornitore di prestazioni di servizio informatiche del Dipartimento federale
 dell’economia presta all’Ufficio federale assistenza tecnica per lo sviluppo e
-l’esercizio dei sistemi d’informazione.32
+l’esercizio dei sistemi d’informazione.37
 
 Art. 12
 
@@ -474,7 +489,7 @@ Dati dei sistemi d’informazione
 e 3.
 2 I dati del sistema d’informazione relativo alla valorizzazione del latte sono enume-
 
-rati nell’allegato 3 (n. I–VI).33
+rati nell’allegato 3 (n. I–VI).38
 
 Capitolo 3: Utilizzazione, comunicazione e pubblicazione dei dati
 Art. 14
@@ -484,6 +499,12 @@ Utilizzazione dei dati
 1 L’Ufficio federale utilizza i dati dei suoi sistemi d’informazione per adempiere i
 
 seguenti compiti:
+
+35
+36
+37
+38
+
 a.
 
 esecuzione e controllo di provvedimenti di politica agraria;
@@ -496,8 +517,21 @@ aziendali;
 c.
 
 amministrazione del contingentamento lattiero;
+Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° mag. 2006
+(RU 2006 897).
+Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° mag. 2006
+(RU 2006 897).
+Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° mag. 2006
+(RU 2006 897).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4963).
 
+7
+
+919.117.71
 d.
+
+Agricoltura
 
 amministrazione dei provvedimenti di miglioramento strutturale e degli aiuti
 per la conduzione aziendale;
@@ -511,24 +545,10 @@ f.
 valutazione dei provvedimenti esistenti e preparazione di nuovi provvedimenti.
 
 2 Il SAAL utilizza i dati del sistema d’informazione per adempiere i compiti definiti
-nel mandato di prestazioni (art. 18 dell’O del 7 dic. 199834 concernente il prezzo
+nel mandato di prestazioni (art. 18 dell’O del 7 dic. 199839 concernente il prezzo
 d’obiettivo, i supplementi e gli aiuti nel settore lattiero).
-32
-33
-34
 
-Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° mag. 2006
-(RU 2006 897).
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4963).
-RS 916.350.2. Ora: «O concernente i supplementi e gli aiuti nel settore lattiero».
-
-7
-
-919.117.71
 Art. 15
-
-Agricoltura
 
 Comunicazione dei dati
 
@@ -543,83 +563,82 @@ e pere in Svizzera nonché i dati sulla contabilità relativa ai frutti a granel
 (all. 2, n. XVIII e XIX), per l’esecuzione del programma pluriennale delle
 attività statistiche;
 
-b.35 l’Ufficio federale per l’approvvigionamento economico del Paese: i dati
+b.40 l’Ufficio federale per l’approvvigionamento economico del Paese: i dati
 relativi all’identificazione dell’azienda, all’effettivo del bestiame, all’estivazione, alle superfici coltivabili, alla manodopera e al contingentamento lattiero (all. 2, n. I e III–VII) nonché i dati sugli aiuti nel settore lattiero (all. 3,
 n. I–VI) e l’immagazzinamento della frutta e dei suoi derivati (all. 2, n. XIX)
 per la pianificazione del fabbisogno alimentare;
-c.36 la Regìa federale degli alcool: i dati relativi all’identificazione dell’azienda,
+c.41 la Regìa federale degli alcool: i dati relativi all’identificazione dell’azienda,
 all’identificazione delle persone, all’effettivo del bestiame, alle superfici coltivabili compresi i vigneti in zone in forte pendenza e in zone terrazzate, gli
 alberi da frutto ad alto fusto e alla manodopera (all. 2, n. I–III, V, VI e IX)
 per l’attribuzione e la sorveglianza del fabbisogno di acquavite esente da
 imposte;
-d.37 la Direzione generale delle dogane: i dati relativi all’identificazione
+d.42 la Direzione generale delle dogane: i dati relativi all’identificazione
 dell’azienda, all’identificazione delle persone, all’effettivo del bestiame,
 all’estivazione e alle superfici coltivabili (all. 2, n. I–V) per il rimborso
 dell’imposta sugli oli minerali e i dati relativi al latte e ai latticini esportati
 (all. 3, n. I–V) per l’applicazione di provvedimenti di aiuto nel settore lattiero;
-e.38 l’Ufficio federale dell’ambiente: i dati relativi all’identificazione dell’azienda e delle persone, all’effettivo del bestiame, all’estivazione, alle superfici
-coltivabili e ai dati concernenti i versamenti (all. 2 n. I–V, IX, XI, XIII–
-XVII) nonché alle scorte di frutta e di prodotti di frutta per la valutazione di
-provvedimenti esistenti e la preparazione di nuovi provvedimenti come pure
-per il registro delle emissioni di sostanze inquinanti e dei trasferimenti di
-rifiuti e di sostanze inquinanti nelle acque di scarico;
 
-35
-36
-37
-38
+39
+40
+41
+42
 
 8
 
+RS 916.350.2. Ora: «O concernente i supplementi e gli aiuti nel settore lattiero».
 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4963).
 Nuovo testo giusta il n. I dell’O del 7 nov. 2001, in vigore dal 1° gen. 2002
 (RU 2001 3554).
 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4963).
-Nuovo testo giusta l’art. 12 dell’O del 15 dic. 2006 concernente il registro delle emissioni
-di sostanze inquinanti e dei trasferimenti di rifiuti e di sostanze inquinanti nelle acque di
-scarico, in vigore dal 1° mar. 2007 (RS 814.017).
 
 Dati agricoli
 
 919.117.71
 
-f.39 l’Ufficio federale di veterinaria, l’Istituto di virologia e d’immunoprofilassi,
+e.43 l’Ufficio federale dell’ambiente: i dati relativi all’identificazione dell’azienda e delle persone, all’effettivo del bestiame, all’estivazione, alle superfici
+coltivabili e ai dati concernenti i versamenti (all. 2 n. I–V, IX, XI, XIII–
+XVII) nonché alle scorte di frutta e di prodotti di frutta per la valutazione di
+provvedimenti esistenti e la preparazione di nuovi provvedimenti come pure
+per il registro delle emissioni di sostanze inquinanti e dei trasferimenti di
+rifiuti e di sostanze inquinanti nelle acque di scarico;
+f.44 l’Ufficio federale di veterinaria, l’Istituto di virologia e d’immunoprofilassi,
 gli Uffici cantonali di veterinaria, i gestori della BDTA e i Servizi d’ispezione e di consulenza per l’economia lattiera: i dati relativi all’identificazione dell’azienda, all’identificazione delle persone, all’effettivo del bestiame, all’estivazione e i dati relativi alla quantità di latte valorizzato in azienda
 (all. 2, n. I–IV e XVI; all. 3, n. I–IV) per i provvedimenti di natura giuridicoveterinaria, l’aiuto all’esecuzione (BDTA) e l’assicurazione e il controllo
 della qualità (SICL) nonché i dati per l’esecuzione della legge del 9 ottobre
-199240 sulle derrate alimentari e dell’allegato 11 dell’accordo del 21 giugno
-199941 tra la Confederazione Svizzera e la Comunità europea sul commercio
+199245 sulle derrate alimentari e dell’allegato 11 dell’accordo del 21 giugno
+199946 tra la Confederazione Svizzera e la Comunità europea sul commercio
 di prodotti agricoli (all. 2, n. I–V, VII e XVI; all. 3, n. I–VII);
 g.
 
 l’Ufficio federale delle assicurazioni sociali: dati relativi all’identificazione
 dell’azienda e all’identificazione delle persone (all. 2, n. I e II) per
-l’esecuzione della legge federale del 20 giugno 195242 sugli assegni familiari nell’agricoltura;
+l’esecuzione della legge federale del 20 giugno 195247 sugli assegni familiari nell’agricoltura;
 
-h.43 i SAAL: i dati relativi all’identificazione dell’azienda, all’identificazione
+h.48 i SAAL: i dati relativi all’identificazione dell’azienda, all’identificazione
 delle persone, all’effettivo del bestiame, all’estivazione e alle superfici coltivabili (all. 2, n. I–V) per l’esecuzione del contingentamento lattiero;
-i.44 le Stazioni federali di ricerche e le scuole universitarie svizzere nonché
+i.49 le Stazioni federali di ricerche e le scuole universitarie svizzere nonché
 l’Unione svizzera dei contadini: i dati dei sistemi d’informazione ai sensi
 degli allegati 2 e 3 in forma anonima, a scopo di ricerca e di studio;
-j.45 i servizi cantonali dell’agricoltura: i dati relativi all’identificazione dell’azienda e delle persone e relativi al contingentamento lattiero (all. 2, parte 1,
+j.50 i servizi cantonali dell’agricoltura: i dati relativi all’identificazione dell’azienda e delle persone e relativi al contingentamento lattiero (all. 2, parte 1,
 n. I, II e VII) per l’esecuzione dei pagamenti diretti nonché i dati relativi
 all’effettivo delle colture frutticole (all. 2, parte 1, n. XVIII) per l’esecuzione
 dei provvedimenti legati alla frutticoltura;
-k.46 gli ECBIO: i dati relativi all’identificazione dell’azienda, all’identificazione
-delle persone, all’effettivo del bestiame, alle superfici coltivabili, al contingentamento lattiero, alle superfici di compensazione ecologica e al versamento di contributi ecologici e contributi d’estivazione (all. 2, parte 1, n. I–
-V, VII, IX, XI e XVI) per l’esecuzione dei controlli nelle aziende biologiche;
 
-39
-40
-41
-42
 43
+
 44
 45
 46
+47
+48
+49
+50
 
+Nuovo testo giusta l’art. 12 dell’O del 15 dic. 2006 concernente il registro delle emissioni
+di sostanze inquinanti e dei trasferimenti di rifiuti e di sostanze inquinanti nelle acque di
+scarico, in vigore dal 1° mar. 2007 (RS 814.017).
 Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° mag. 2006
 (RU 2006 897).
 RS 817.0
@@ -630,7 +649,6 @@ Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° mag. 20
 Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° mag. 2006
 (RU 2006 897).
 Introdotta dal n. I dell’O del 12 gen. 2000, in vigore dal 1° mar. 2000 (RU 2000 646).
-Introdotta dal n. I dell’O del 31 mag. 2000, in vigore dal 1° lug. 2000 (RU 2000 1492).
 
 9
 
@@ -638,23 +656,26 @@ Introdotta dal n. I dell’O del 31 mag. 2000, in vigore dal 1° lug. 2000 (RU 2
 
 Agricoltura
 
-l.47 le organizzazioni di produttori e di categoria indicate dai gestori: i dati relativi all’azienda, ai gestori, agli animali e alle superfici secondo l’allegato 2,
+k.51 gli ECBIO: i dati relativi all’identificazione dell’azienda, all’identificazione
+delle persone, all’effettivo del bestiame, alle superfici coltivabili, al contingentamento lattiero, alle superfici di compensazione ecologica e al versamento di contributi ecologici e contributi d’estivazione (all. 2, parte 1, n. I–
+V, VII, IX, XI e XVI) per l’esecuzione dei controlli nelle aziende biologiche;
+l.52 le organizzazioni di produttori e di categoria indicate dai gestori: i dati relativi all’azienda, ai gestori, agli animali e alle superfici secondo l’allegato 2,
 numeri I–VI e IX–XVI. L’Ufficio federale stabilisce l’elenco delle organizzazioni di produttori e di categoria alle quali possono essere trasmessi i dati;
-m.48 l’Ufficio federale della sanità pubblica e i servizi cantonali competenti per
+m.53 l’Ufficio federale della sanità pubblica e i servizi cantonali competenti per
 l’esecuzione della legge sulle derrate alimentari: i dati del sistema d’informazione (all. 3, n. I–VI) per l’esecuzione dell’ordinanza del 28 maggio
-199749 DOP/IGP nonché i dati per l’esecuzione della legge del 9 ottobre
+199754 DOP/IGP nonché i dati per l’esecuzione della legge del 9 ottobre
 1992 sulle derrate alimentari e dell’allegato 11 dell’accordo del 21 giugno
 1999 tra la Confederazione Svizzera e la Comunità europea sul commercio
 di prodotti agricoli (all. 2, n. I–V, VII e XVI; all. 3, n. I–VII);
-n.50 i competenti servizi cantonali e le organizzazioni di controllo da essi incaricate della vigilanza dei flussi di concime aziendale: i dati di cui all’allegato 2
+n.55 i competenti servizi cantonali e le organizzazioni di controllo da essi incaricate della vigilanza dei flussi di concime aziendale: i dati di cui all’allegato 2
 numeri I–IV.
 1bis L’Ufficio federale può concedere all’Ufficio federale di statistica e ai competenti
 
 servizi cantonali un accesso online ai dati di cui all’allegato 2 numeri I e II nonché
-IV–VI.51
+IV–VI.56
 2 L’Ufficio federale dell’ambiente come pure le stazioni federali di ricerche agro-
 
-nomiche possono utilizzare i dati soltanto per scopi non inerenti alle persone.52
+nomiche possono utilizzare i dati soltanto per scopi non inerenti alle persone.57
 3 I destinatari dei dati di cui al capoverso 1 sono responsabili della protezione dei
 
 dati nel loro settore di competenze.
@@ -663,22 +684,18 @@ Art. 16
 Pubblicazione dei dati
 
 L’Ufficio federale, gli organi di rilevazione e i destinatari dei dati possono pubblicare i dati dei sistemi d’informazione solo in una forma che non permetta di identificare persone o imprese.
-Art. 17
 
-Archiviazione
-
-I dati dei sistemi d’informazione sono conservati dal servizio incaricato della loro
-elaborazione tecnica durante almeno cinque anni.
-
-47
-48
-49
-50
 51
 52
+53
+54
+55
+56
+57
 
 10
 
+Introdotta dal n. I dell’O del 31 mag. 2000, in vigore dal 1° lug. 2000 (RU 2000 1492).
 Introdotta dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4963).
 Introdotta dal n. I dell’O del 26 nov. 2003 (RU 2003 4963). Nuovo testo giusta il n. I
@@ -693,6 +710,13 @@ Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° mag. 20
 
 Dati agricoli
 
+Art. 17
+
+Archiviazione
+
+I dati dei sistemi d’informazione sono conservati dal servizio incaricato della loro
+elaborazione tecnica durante almeno cinque anni.
+
 Capitolo 4: Protezione e sicurezza dei dati
 Art. 18
 
@@ -700,13 +724,13 @@ Rettifica dei dati inesatti
 
 Gli organi federali competenti o gli organi di rilevazione sono tenuti a rettificare i
 dati errati.
-Art. 1953
+Art. 1958
 
 Sicurezza dei dati
 
 La sicurezza dei dati è garantita dalle disposizioni dell’ordinanza del 14 giugno
-199354 relativa alla legge federale sulla protezione dei dati e dall’ordinanza del
-26 settembre 200355 sull’informatica nell’Amministrazione federale.
+199359 relativa alla legge federale sulla protezione dei dati e dall’ordinanza del
+26 settembre 200360 sull’informatica nell’Amministrazione federale.
 
 Capitolo 5: Disposizioni finali
 Art. 20
@@ -720,17 +744,17 @@ non siano stati incaricati della sua esecuzione.
 3 Le spese causate da provvedimenti presi in seguito a indicazioni false o mancanti
 
 sono a carico del responsabile.
-Art. 20a56
+Art. 20a61
 Art. 21
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
-53
-54
-55
-56
+58
+59
+60
+61
 
 Nuovo testo giusta il n. II 5 dell’all. all’O del 26 set. 2003 sull’informatica
 nell’amministrazione federale (RS 172.010.58).
@@ -745,7 +769,7 @@ Introdotto dal n. I dell’O del 26 nov. 2003 (RU 2003 4963). Abrogato dal n. I 
 
 Agricoltura
 
-Allegato 157
+Allegato 162
 
 1
 
@@ -765,7 +789,7 @@ UST
 Banca dati sul traffico di animali
 Direzione generale delle dogane
 Enti di certificazione accreditati secondo l’articolo 28 dell’ordinanza
-del 22 settembre 199758 sull’agricoltura biologica
+del 22 settembre 199763 sull’agricoltura biologica
 Istituto di virologia e d’immunoprofilassi
 Laboratori cantonali
 Organizzazioni di produttori e di categoria
@@ -812,8 +836,8 @@ UCA
 UCV
 UFAE (SA)
 
-57
-58
+62
+63
 
 12
 
@@ -859,27 +883,23 @@ L
 
 Abbreviazioni diverse
 
+RP
 SAU
 UBG
 ZC
-ZCamp
-ZI
-ZIA
 ZM
 
+Regione di pianura
 Superficie agricola utile
 Unità di bestiame grosso
 Zona collinare
-Zona campicola
-Zona intermedia
-Zona intermedia ampliata
 Zona di montagna
 
 13
 
 14
 
-59
+64
 
 C
 C
@@ -1093,7 +1113,7 @@ SCCA
 UCV
 BDTA
 
-Allegato 259
+Allegato 264
 
 919.117.71
 
@@ -3307,7 +3327,7 @@ BDTA
 
 26
 
-60
+65
 
 ESSA
 
@@ -3523,7 +3543,7 @@ C
 
 UFSPLC UCA SACL SAAL DGD ECBIO SICL
 
-Allegato 360
+Allegato 365
 
 919.117.71
 
