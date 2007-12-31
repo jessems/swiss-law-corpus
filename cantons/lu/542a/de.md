@@ -1,16 +1,16 @@
 ---
 jurisdiction: "LU"
 number: "542a"
-title: "Studien- und Prüfungsordnung der Fakultät II für Geisteswissenschaften der Universität Luzern"
+title: "Studien- und Prüfungsordnung der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern"
 lang: "de"
-version: "2006-10-01"
-source: "https://www.lexfind.ch/tolv/52490/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/52494/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9873"
 format: "pdf"
 ---
 
 Studien- und Prüfungsordnung
-der Fakultät II für Geisteswissenschaften der Universität Luzern
+der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern
 vom 15. März 2006 *
 
 Der Universitätsrat der Universität Luzern,
@@ -24,8 +24,8 @@ I. Allgemeine Bestimmungen
 
 Studienangebot und Studiendauer
 
-Das Studienangebot der Fakultät II für Geisteswissenschaften der Universität Luzern (nachfolgend Fakultät)
-umfasst:
+Das Studienangebot der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern
+(nachfolgend Fakultät) umfasst:
 a.
 
 Bachelorstudienprogramme, die in der Regel sechs Semester dauern,
@@ -57,16 +57,12 @@ Ausrichtung des Studiengangs spezifiziert.
 3 Den verliehenen Graden und Spezifizierungen, die aus englischsprachigen Ausdrücken gebildet werden,
 
 sind entsprechende deutschsprachige Titel und Spezifizierungen beizufügen.
-
-4 In Ergänzung zu den verliehenen Graden wird ein Diplomzusatz ausgestellt, der genauere Auskunft über
-
-den absolvierten Studiengang gibt.
-
 §4
 
 Lehrorganisation und Lehrformen
 
 Die Fakultät achtet darauf, dass
+
 a. die Dozentinnen und Dozenten Lehrformen einsetzen, welche dem jeweiligen Stand der
 Hochschuldidaktik und -pädagogik entsprechen.
 b. die Dozentinnen und Dozenten sich in der Hochschuldidaktik und -pädagogik auf hohem Niveau
@@ -102,27 +98,23 @@ Prüfungsausschuss
 
 in Zulassungsfragen.
 
-2 Der Prüfungsausschuss kann einzelne Aufgaben an die Dekanatsadministration delegieren.
+2 Er legt die Prüfungsmodalitäten der Aufnahmeprüfung für Personen ohne anerkannte Hochschulzulassung
 
-3 Er entscheidet auf Antrag der Prüferinnen und Prüfer sowie der Gutachterinnen und Gutachter über die
+fest.
 
-Gesamtnote der Studienabschlüsse und beantragt bei der Fakultätsversammlung die Gradverleihung.
-
-4 Er legt die Prüfungsmodalitäten der Aufnahmeprüfung für Personen ohne anerkannte Hochschulzulassung
-
-fest und führt die Prüfungen durch.
-
-5 Er entscheidet im Fall von Studierenden, deren Muttersprache nicht Deutsch ist und deren
+3 Er entscheidet im Fall von Studierenden, deren Muttersprache nicht Deutsch ist und deren
 
 Hauptunterrichtssprache für den Abschluss der Sekundarstufe II nicht Deutsch war, über die Anerkennung
 von Sprachkursen.
+
+4 Der Prüfungsausschuss kann einzelne Aufgaben an die Dekanatsadministration delegieren.
 
 III. Zulassungs- und Studienvoraussetzungen
 §9
 
 Allgemeines
 
-1 Studierende können nur ein Hauptfach (Major) belegen. Zu einem Nebenfach (Minor) können sie
+1 Studierende können nur einen Major (Hauptfach) belegen. Zu einem Minor (Nebenfach) können sie
 
 zugelassen werden, sofern sie das entsprechende Programm nicht bereits als Major belegen.
 
@@ -137,9 +129,8 @@ erforderliche Kenntnisse und Fähigkeiten nachzuweisen.
 
 Bachelorstudium
 
-Zu einem Bachelorstudium wird nur zugelassen, wer die Bedingungen gemäss § 31 Absatz 1a–d des Statuts
-der Universität vom 12. Dezember 2001 2 erfüllt oder über einen anerkannten Hochschulabschluss anderer
-Fachrichtungen verfügt.
+Zu einem Bachelorstudium wird nur zugelassen, wer die Bedingungen gemäss Universitätsstatut 2 § 31
+erfüllt oder über einen anerkannten Hochschulabschluss anderer Fachrichtungen verfügt.
 § 11
 
 Masterstudium
@@ -165,7 +156,6 @@ Bewerberinnen und Bewerber identische Bedingungen stellen.
 
 Fähigkeiten abhängig gemacht werden, die im absolvierten Bachelorstudium nicht erworben wurden
 (Zulassung mit Auflagen).
-
 § 12
 
 Deutschkenntnisse
@@ -195,9 +185,9 @@ offen, andere Lehrveranstaltungen in Absprache mit der Dozentin oder dem Dozente
 
 Immatrikulationsfrist erforderlich.
 
-3 Gasthörerinnen und Gasthörer können während höchstens zwei Semestern maximal 12 CP erwerben, die in
+3 Gasthörerinnen und Gasthörer können maximal 12 CP erwerben, die in einem nachfolgenden ordentlichen
 
-einem nachfolgenden ordentlichen Studium angerechnet werden.
+Studium angerechnet werden.
 § 15
 
 Mobilitätsstudierende
@@ -220,7 +210,7 @@ Profil
 Grundlagen wissenschaftlicher Forschungstechniken und ihrer wissenschaftstheoretischen Voraussetzungen
 einführen und wird in der Regel nach zwei Semestern durch ein Orientierungsgespräch abgeschlossen.
 
-3 Das Hauptstudium schliesst an das Grundstudium an und wird in der Regel nach sechs Semestern mit der
+3 Das Hauptstudium schliesst an das Grundstudium an und wird in der Regel nach vier Semestern mit der
 
 Bachelorarbeit und den Bachelorprüfungen abgeschlossen.
 § 17
@@ -233,8 +223,9 @@ erwerben.
 
 Grundstrukturen
 
-Die Bachelorstudiengänge sind als kombinierte Studiengänge, bestehend aus einem Major und einem Minor,
+Die Bachelorstudiengänge sind als Fächerstudienprogramme, bestehend aus einem Major und einem Minor,
 oder als integrierte Studienprogramme angelegt.
+
 § 19
 
 Fächerstudienprogramme
@@ -259,7 +250,11 @@ Judaistik,
 
 f.
 
-Politikwissenschaft.
+Politikwissenschaft,
+
+g.
+
+Kultur- und Sozialanthropologie.
 
 3 Als Minor belegte Fächer können auch an einer anderen Fakultät im In- oder Ausland absolviert werden.
 
@@ -303,8 +298,8 @@ Während eines Masterstudiengangs mit der Regelstudienzeit von vier Semestern si
 
 Grundstrukturen
 
-Die Masterstudiengänge werden als kombinierte, integrierte oder spezialisierte Studienprogramme
-angeboten.
+Die Masterstudiengänge werden als Fächerstudienprogramme, integrierte oder spezialisierte
+Studienprogramme angeboten.
 § 25
 
 Fächerstudienprogramme
@@ -325,7 +320,11 @@ Soziologie,
 d. Religionswissenschaft,
 e.
 
-Judaistik.
+Judaistik,
+
+f.
+
+Kultur- und Sozialanthropologie.
 
 3 Als Minor belegte Fächer können auch an einer anderen Fakultät im In- oder Ausland absolviert werden.
 
@@ -356,99 +355,64 @@ Zulassung zum Promotionsstudium. Die Bedingungen werden in den Wegleitungen gere
 Sozialkompetenz
 
 Jedes Masterstudienprogramm beinhaltet den Bereich «Erweiterung der Sozialkompetenz», in dem 4 CP zu
+
 erwerben sind.
 
-VI. Orientierungsgespräche, Prüfungen und schriftliche Arbeiten
+VI. Studienleistungen
 § 29
 
-Prüferinnen und Prüfer
+Erwerb von Credit-Points
 
-1 Bachelor- und Masterprüfungen werden durch Professorinnen und Professoren oder durch habilitierte
+1 Credit-Points werden durch erfolgreich erbrachte Studienleistungen erworben.
 
-Dozentinnen und Dozenten der Fakultät abgenommen.
+2 Der Prüfungsausschuss entscheidet über die Anrechnung von auswärts erbrachten Studienleistungen.
 
-2 Andere Dozentinnen und Dozenten, die mindestens promoviert sind, können durch die
+3 Es sind nur Studienleistungen für den jeweiligen Abschluss anrechenbar, deren Erwerb nicht mehr als
 
-Fakultätsversammlung zur Abnahme von Bachelor- und Masterprüfungen ermächtigt werden.
-
-3 Die Prüferinnen und Prüfer setzen die Prüfungsnoten fest. Bei mündlichen Prüfungen sprechen sie sich mit
-
-den Beisitzerinnen oder Beisitzern ab.
+zwölf Jahre zurückliegt.
 § 30
 
-Beisitzerinnen und Beisitzer
+Zuteilung von Credit-Points
 
-1 Mündliche Prüfungen finden in Anwesenheit einer Beisitzerin oder eines Beisitzers statt, die oder der
+Den einzelnen Lehrveranstaltungen, Prüfungen und Abschlussarbeiten werden wie folgt Credit-Points
+zugeteilt:
+a. Vorlesung mit unbenoteter Prüfung: 1 Semesterwochenstunde (SWS) ergibt 1 CP, 2 SWS ergeben 2 CP,
+3 SWS ergeben 3 CP.
+b. Der Besuch von Fachtagungen und Vortragsreihen wird einer Vorlesung gleichgesetzt, sofern eine
+entsprechende Bestätigung der Äquivalenz des Aufwands durch eine Dozentin oder einen Dozenten erfolgt.
+c. Proseminar/Hauptseminar/Masterseminar/Kolloquium ohne schriftliche Arbeit: 1 SWS ergibt 3 CP, 2
+SWS ergeben 4 CP, 3 SWS ergeben 6 CP.
+d. Proseminar/Hauptseminar/Masterseminar/Kolloquium mit schriftlicher, benoteter Arbeit: zusätzlich 4 CP
+gegenüber Unterabsatz c.
+e. Die CP-Zuteilung für andere Arten von Lehrveranstaltungen und Studienleistungen (z.B. Sprachkurse,
+Exkursionen) wird im Vorlesungsverzeichnis bekannt gegeben oder (z.B. im Fall von Praktika und des
+Besuchs von Fachtagungen) in Absprache mit dem betreffenden Fachprofessor oder der betreffenden
+Fachprofessorin geklärt.
+f.
 
-mindestens einen geisteswissenschaftlichen Master-, Lizenziats- oder einen vergleichbaren Studienabschluss
-besitzt.
+Bachelorarbeit: 20 CP.
 
-2 Der Verlauf der mündlichen Bachelor- und Masterprüfungen wird von Beisitzerinnen und Beisitzern in
+g.
 
-einem Protokoll festgehalten.
+Masterarbeit: 30 CP.
 
-3 Die Beisitzerinnen und Beisitzer sind vor der Festlegung der Prüfungsnoten anzuhören.
+h. Bachelorprüfung: 10 CP.
+i.
+
+Masterprüfung: 15 CP.
 
 § 31
 
-Gutachterinnen und Gutachter
+Leistungsnachweise
 
-Die Gutachterinnen und Gutachter begutachten die eingereichten Abschlussarbeiten. Sie beantragen beim
-Prüfungsausschuss deren Annahme oder Ablehnung.
+1 Alle Studierenden, Gasthörerinnen und Gasthörer sowie Mobilitätsstudierenden erhalten für jede
+
+erfolgreich erbrachte Studienleistung einen Leistungsnachweis.
+
+2 Leistungsnachweise enthalten den Titel der Lehrveranstaltung oder die Bezeichnung der Studienleistung
+
+sowie die Anzahl der erworbenen CP und das Ergebnis einer allfälligen Prüfung oder schriftlichen Arbeit.
 § 32
-
-Orientierungsgespräche und Prüfungen
-
-1 Orientierungsgespräch:
-
-a. Funktion: Das Orientierungsgespräch bildet den Abschluss des Grundstudiums und soll die Studierenden
-hinsichtlich ihrer Eignung zum Studium orientieren.
-b. Zeitpunkt: Das Orientierungsgespräch ist nach dem zweiten oder spätestens nach dem dritten Semester
-
-zu absolvieren.
-c.
-
-Modalitäten:
-–
-
-Das Orientierungsgespräch findet in den kombinierten Studiengängen im Major statt.
-
-–
-
-Die Modalitäten für die integrierten Studienprogramme werden in den Wegleitungen festgelegt.
-
-– Organisation und Überprüfung der Orientierungsgespräche regeln die einzelnen Seminare bzw.
-Studiengangleitungen.
-
-2 Bachelorverfahren:
-
-a. Funktion: Das Bachelorverfahren bildet den Abschluss des Hauptstudiums. Es gibt Auskunft darüber, ob
-alle für den Bachelorabschluss notwendigen inhaltlichen Kenntnisse und methodischen Fähigkeiten
-erworben worden sind.
-b. Prüfungsmodalitäten: Das Bachelorverfahren besteht aus einer schriftlichen Bachelorarbeit, den
-mündlichen Bachelorprüfungen und den schriftlichen Bachelorprüfungen (Klausuren). Die einzelnen
-Bestandteile des Verfahrens können nicht getrennt, sondern nur innerhalb eines Prüfungszeitraumes
-absolviert werden.
-Die Bachelorarbeit bildet den ersten Teil des Bachelorverfahrens. Eine Zulassung zu den weiteren
-Teilprüfungen des Bachelorverfahrens erfolgt nur, wenn die Bachelorarbeit mit mindestens «genügend (4,0)»
-bewertet wurde.
-Zulassungsbedingungen, Anmeldeverfahren, Abläufe und die detaillierten Prüfungsleistungen werden in
-den Wegleitungen geregelt.
-
-3 Masterverfahren:
-
-a. Funktion: Das Masterverfahren bildet den Abschluss des Masterstudiums. Es gibt Auskunft darüber, ob
-alle für den Masterabschluss notwendigen inhaltlichen Kenntnisse und methodischen Fähigkeiten erworben
-worden sind.
-b. Prüfungsmodalitäten: Das Masterverfahren besteht aus einer schriftlichen Masterarbeit, den mündlichen
-Masterprüfungen und den schriftlichen Masterprüfungen (Klausuren). Die einzelnen Bestandteile des
-Verfahrens können nicht getrennt, sondern nur innerhalb eines Prüfungszeitraumes absolviert werden.
-Die Masterarbeit bildet den ersten Teil des Masterverfahrens. Eine Zulassung zu den weiteren
-Teilprüfungen des Masterverfahrens erfolgt nur, wenn die Masterarbeit mit mindestens «genügend (4,0)»
-bewertet wurde.
-Zulassungsbedingungen, Anmeldeverfahren, Abläufe und die detaillierten Prüfungsleistungen werden in
-den Wegleitungen geregelt.
-§ 33
 
 Bewertungen
 
@@ -476,82 +440,7 @@ f.
 
 3 Unbenotete Prüfungen werden mit den Prädikaten «bestanden» oder «nicht bestanden» bewertet.
 
-§ 34
-
-Zusammensetzung der Gesamtnoten von Bachelor- und Masterabschluss
-
-1 Bachelorabschluss:
-
-a.
-
-Bei den kombinierten Studiengängen errechnet sich die Gesamtnote wie folgt:
-–
-
-zwei benotete Proseminararbeiten des Grundstudiums (jeweils einfach gewichtet): 2/20,
-
-–
-
-zwei benotete Hauptseminararbeiten im Major (jeweils einfach gewichtet): 2⁄20,
-
-–
-
-zwei benotete Hauptseminararbeiten im Minor (jeweils einfach gewichtet): 2⁄20,
-
-–
-
-Bachelorarbeit (achtfach gewichtet): 8⁄20,
-
-–
-
-Bachelorprüfung im Major (dreifach gewichtet): 3⁄20,
-
-–
-
-Bachelorprüfung im Minor (dreifach gewichtet): 3⁄20.
-
-b. Bei den integrierten Studiengängen wird die Zusammensetzung der Gesamtnote in den Wegleitungen
-festgelegt.
-c. Sind extern erbrachte Studienleistungen anzurechnen, legt der Prüfungsausschuss die Zusammensetzung
-der Gesamtnote fest.
-
-2 Masterabschluss:
-
-a.
-
-Bei den kombinierten Studiengängen errechnet sich die Gesamtnote wie folgt:
-–
-
-zwei benotete Masterseminararbeiten im Major (jeweils einfach gewichtet): 2⁄20,
-
-–
-
-zwei benotete Masterseminararbeiten im Minor (jeweils einfach gewichtet): 2⁄20,
-
-–
-
-Masterarbeit (zehnfach gewichtet): 10⁄20,
-
-–
-
-mündlicher Teil der Masterprüfung im Major (zweifach gewichtet): 2⁄20,
-
-–
-
-schriftlicher Teil der Masterprüfung im Major (einfach gewichtet): 1⁄20,
-
-–
-
-mündlicher Teil der Masterprüfung im Minor (zweifach gewichtet): 2⁄20,
-
-–
-
-schriftlicher Teil der Masterprüfung im Minor (einfach gewichtet): 1⁄20.
-
-b. Bei den integrierten und spezialisierten Studiengängen wird die Zusammensetzung der Gesamtnote in
-den Wegleitungen festgelegt.
-c. Sind extern erbrachte Studienleistungen anzurechnen, legt der Prüfungsausschuss die Zusammensetzung
-der Gesamtnote fest.
-§ 35
+§ 33
 
 Prüfungssprache
 
@@ -560,7 +449,7 @@ Prüfungssprache
 2 Auf Antrag kann die Prüferin oder der Prüfer eine andere Prüfungssprache bewilligen. Der Antrag muss
 
 spätestens vier Wochen vor der Prüfung schriftlich gestellt werden.
-§ 36
+§ 34
 
 Unkorrektheiten bei Prüfungen
 
@@ -579,13 +468,13 @@ d. die Ruhe im Raum zu stören.
 
 2 Unkorrektheiten haben das Nichtbestehen der Prüfung zur Folge.
 
-§ 37
+§ 35
 
 Nichtantritt und Abbruch von Prüfungen
 
 Falls die Kandidatin oder der Kandidat die Prüfung ohne triftigen Grund nicht antritt oder abbricht, gilt die
 Prüfung als nicht bestanden.
-§ 38
+§ 36
 
 Unkorrektheiten bei schriftlichen Arbeiten
 
@@ -598,111 +487,218 @@ zu ihrem Vorteil darüber zu täuschen, wird die Arbeit endgültig abgelehnt.
 3 Wird die Täuschung erst nach Beendigung der Studien entdeckt, kann der verliehene Grad entzogen
 
 werden.
-§ 39
+§ 37
 
 Bestehen, Nichtbestehen und Wiederholen
 
-1 Zum Bestehen einer benoteten Prüfung oder zur Wertung einer schriftlichen Arbeit muss mindestens die
+1 Prüfungen
 
-Note 4 erzielt werden.
+a.
 
-2 Zum Bestehen einer unbenoteten Prüfung muss das Prädikat «bestanden» erzielt werden.
+Zum Bestehen einer benoteten Prüfung muss mindestens die Note 4 erzielt werden.
 
-3 Bachelor- und Masterprüfung sind jeweils dann bestanden, wenn in allen Teilprüfungen mindestens die
+b. Zum Bestehen einer unbenoteten Prüfung muss das Prädikat «bestanden» erzielt werden.
+c. Bei Nichtbestehen kann jede einzelne Prüfung einmal wiederholt werden. Wird die
+Wiederholungsprüfung erneut mit einer Note unter 4 oder dem Prädikat «nicht bestanden» bewertet, ist die
+Prüfung endgültig nicht bestanden.
+d. Eine endgültig nicht bestandene Prüfung kann durch die Prüfung über eine andere Lehrveranstaltung
+ersetzt werden.
+e.
 
-Note 4 erzielt wurde.
+Bei zwei endgültig nicht bestandenen Prüfungen ist der angestrebte Abschluss endgültig nicht bestanden.
 
-4 Bei Nichtbestehen kann jede einzelne Prüfung einmal wiederholt werden. Wird die Wiederholungsprüfung
+2 Schriftliche Arbeiten
 
-erneut mit einer Note unter 4 oder dem Prädikat «nicht bestanden» bewertet, ist die Prüfung endgültig nicht
-bestanden.
+a.
 
-5 Eine als ungenügend beurteilte schriftliche Arbeit kann innerhalb von sechs Monaten überarbeitet und
+Zur Wertung einer schriftlichen Arbeit muss mindestens die Note 4 erzielt werden.
 
+b. Eine als ungenügend beurteilte schriftliche Arbeit kann innerhalb von sechs Monaten überarbeitet und
 erneut eingereicht werden. Wird die überarbeitete Fassung erneut als ungenügend bewertet, ist die Arbeit
 endgültig abgelehnt.
+c. Eine endgültig abgelehnte Arbeit muss durch eine gleichwertige Arbeit in einer anderen
+Lehrveranstaltung ersetzt werden.
+d. Bei zwei endgültig abgelehnten Arbeiten ist der angestrebte Abschluss endgültig nicht bestanden.
 
-6 Eine endgültig nicht bestandene Prüfung kann auf Antrag beim Prüfungsausschuss durch die Prüfung über
+3 Studierenden steht das Einsichtsrecht in die Prüfungsakten zu.
 
-eine andere Lehrveranstaltung im selben Fach ersetzt werden.
+§ 38
 
-7 Eine endgültig abgelehnte Arbeit in einem Proseminar, Hauptseminar, Masterseminar oder Kolloquium
+Orientierungsgespräch
 
-muss durch eine gleichwertige Arbeit in einer anderen Lehrveranstaltung ersetzt werden.
+1 Funktion: Das Orientierungsgespräch bildet den Abschluss des Grundstudiums und soll die Studierenden
 
-8 Bei zwei endgültig nicht bestandenen Prüfungen oder endgültig abgelehnten Arbeiten ist der angestrebte
+hinsichtlich ihrer Eignung zum Studium orientieren.
 
-Abschluss endgültig nicht bestanden.
+2 Zeitpunkt: Das Orientierungsgespräch ist nach dem zweiten oder spätestens nach dem dritten Semester zu
 
-9 Wird die überarbeitete Fassung der Bachelor- oder Masterarbeit erneut als ungenügend bewertet, ist der
+absolvieren.
 
-Bachelor- bzw. Masterabschluss endgültig nicht bestanden.
+3 Modalitäten:
 
-10 Studierenden steht das Einsichtsrecht in die Prüfungsakten zu.
+a.
 
+Das Orientierungsgespräch findet in den Fächerstudiengängen im Major statt.
+
+b. Die Modalitäten für die integrierten Studienprogramme werden in den Wegleitungen festgelegt.
+c. Organisation und Überprüfung der Orientierungsgespräche regeln die einzelnen Seminare bzw.
+Studiengangleitungen.
+
+VII. Bachelor-/Masterprüfungsverfahren
+§ 39
+
+Bachelorverfahren
+
+1 Funktion: Das Bachelorverfahren bildet den Abschluss des Bachelorstudiums. Es gibt Auskunft darüber, ob
+
+alle für den Bachelorabschluss notwendigen inhaltlichen Kenntnisse und methodischen Fähigkeiten
+erworben worden sind.
+
+2 Prüfungsmodalitäten: Das Bachelorverfahren besteht aus einer schriftlichen Bachelorarbeit, der mündlichen
+
+Bachelorprüfung und der schriftlichen Bachelorprüfung. Die einzelnen Bestandteile des Verfahrens können
+nicht getrennt, sondern nur innerhalb eines Prüfungszeitraumes absolviert werden.
+Die Bachelorarbeit bildet den ersten Teil des Bachelorverfahrens.
+Zulassungsbedingungen, Anmeldeverfahren, Abläufe und die detaillierten Prüfungsleistungen werden in den
+Wegleitungen geregelt.
 § 40
 
-Leistungsnachweise
+Masterverfahren
 
-1 Alle Studierenden, Gasthörerinnen und Gasthörer sowie Mobilitätsstudierenden erhalten für jede
+1 Funktion: Das Masterverfahren bildet den Abschluss des Masterstudiums. Es gibt Auskunft darüber, ob alle
 
-erfolgreich erbrachte Studienleistung einen Leistungsnachweis.
+für den Masterabschluss notwendigen inhaltlichen Kenntnisse und methodischen Fähigkeiten erworben
+worden sind.
 
-2 Leistungsnachweise enthalten den Titel der Lehrveranstaltung oder die Bezeichnung der Studienleistung
+2 Prüfungsmodalitäten: Das Masterverfahren besteht aus einer schriftlichen Masterarbeit, der mündlichen
 
-sowie die Anzahl der erworbenen CP und das Ergebnis einer allfälligen Prüfung oder schriftlichen Arbeit.
+Masterprüfung und der schriftlichen Masterprüfung. Die einzelnen Bestandteile des Verfahrens können nicht
+getrennt, sondern nur innerhalb eines Prüfungszeitraumes absolviert werden.
+Die Masterarbeit bildet den ersten Teil des Masterverfahrens.
+Zulassungsbedingungen, Anmeldeverfahren, Abläufe und die detaillierten Prüfungsleistungen werden in den
+Wegleitungen geregelt.
 § 41
 
-Zuteilung von Credit-Points
+Prüferinnen und Prüfer
 
-Den einzelnen Lehrveranstaltungen, Prüfungen und Abschlussarbeiten werden wie folgt Credit-Points
-zugeteilt:
-a. Vorlesung mit unbenoteter Prüfung: 1 Semesterwochenstunde (SWS) ergibt 1 CP, 2 SWS ergeben 2 CP,
-3 SWS ergeben 3 CP.
-b. Der Besuch von Fachtagungen und Vortragsreihen wird einer Vorlesung gleichgesetzt, sofern eine
-entsprechende Bestätigung der Äquivalenz des Aufwands durch einen Dozenten erfolgt.
-c. Proseminar/Hauptseminar/Masterseminar/Kolloquium ohne schriftliche Arbeit: 1 SWS ergibt 3 CP, 2
-SWS ergeben 4 CP, 3 SWS ergeben 6 CP.
-d. Proseminar/Hauptseminar/Masterseminar/Kolloquium mit schriftlicher, benoteter Arbeit: zusätzlich 4 CP
-gegenüber Unterabsatz c.
-e. Die CP-Zuteilung für andere Arten von Lehrveranstaltungen und Studienleistungen (z.B. Sprachkurse,
-Exkursionen) wird im Vorlesungsverzeichnis bekannt gegeben oder (z.B. im Fall von Praktika und des
-Besuchs von Fachtagungen) in Absprache mit dem betreffenden Fachprofessor oder der betreffenden
-Fachprofessorin geklärt.
-f.
+1 Bachelor- und Masterprüfungen werden durch Professorinnen und Professoren oder durch habilitierte
 
-Bachelorarbeit: 20 CP.
+Dozentinnen und Dozenten der Fakultät abgenommen.
 
-g.
+2 Andere Dozentinnen und Dozenten, die mindestens promoviert sind, können durch die
 
-Masterarbeit: 30 CP.
+Fakultätsversammlung zur Abnahme von Bachelor- und Masterprüfungen ermächtigt werden.
 
-h. Bachelorprüfung: 10 CP.
-i.
+3 Die Prüferinnen und Prüfer setzen die Prüfungsnoten fest. Bei mündlichen Prüfungen sprechen sie sich mit
 
-Masterprüfung: 15 CP.
-
+den Beisitzerinnen oder Beisitzern ab.
 § 42
 
-Erwerb von Credit-Points
+Beisitzerinnen und Beisitzer
 
-1 Credit-Points werden durch erfolgreich erbrachte Studienleistungen aufgrund eines Leistungsausweises
+1 Mündliche Prüfungen finden in Anwesenheit einer Beisitzerin oder eines Beisitzers statt, die oder der
 
-erworben.
+mindestens einen kultur- oder sozialwissenschaftlichen Master-, Lizenziats- oder einen vergleichbaren
+Studienabschluss besitzt.
 
-2 Der Prüfungsausschuss entscheidet über die Anrechnung von auswärts erbrachten Studienleistungen.
+2 Der Verlauf der mündlichen Bachelor- und Masterprüfungen wird von Beisitzerinnen und Beisitzern in
 
-3 Extern erbrachte Leistungen werden in der Regel analog angerechnet. Näheres bestimmen die
+einem Protokoll festgehalten.
 
-Wegleitungen.
+3 Die Beisitzerinnen und Beisitzer sind vor der Festlegung der Prüfungsnoten anzuhören.
+
 § 43
+
+Gutachterinnen und Gutachter
+
+1 Als Gutachterinnen und Gutachter kommen prüfungsberechtigte Professorinnen und Professoren sowie
+
+habilitierte Dozentinnen und habilitierte Dozenten der Fakultät in Frage.
+
+2 Andere Dozentinnen und Dozenten, die mindestens promoviert sind, können auf begründeten Antrag beim
+
+Prüfungsausschuss zur Übernahme von Gutachten ermächtigt werden.
+
+3 Die Gutachterinnen und Gutachter begutachten die eingereichten Abschlussarbeiten. Sie beantragen beim
+
+Prüfungsausschuss deren Annahme oder Ablehnung.
+
+VIII. Studienabschluss
+§ 44
+
+Zusammensetzung der Gesamtnoten von Bachelor- und Masterabschluss
+
+1 Bachelorabschluss:
+
+a.
+
+Bei den Fächerstudiengängen errechnet sich die Gesamtnote wie folgt:
+–
+
+zwei benotete Proseminararbeiten des Grundstudiums (jeweils einfach gewichtet): 2/20,
+
+–
+
+zwei benotete Hauptseminararbeiten im Major (jeweils einfach gewichtet): 2⁄20,
+
+–
+
+zwei benotete Hauptseminararbeiten im Minor (jeweils einfach gewichtet): 2⁄20,
+
+–
+
+Bachelorarbeit (achtfach gewichtet): 8⁄20,
+
+–
+
+mündliche Bachelorprüfung im Major (dreifach gewichtet): 3⁄20,
+
+–
+
+schriftliche Bachelorprüfung im Minor (dreifach gewichtet): 3⁄20.
+
+b. Bei den integrierten Studiengängen wird die Zusammensetzung der Gesamtnote in den Wegleitungen
+festgelegt.
+c. Sind extern erbrachte Studienleistungen anzurechnen, legt der Prüfungsausschuss die Zusammensetzung
+der Gesamtnote fest.
+
+2 Masterabschluss:
+
+a.
+
+Bei den Fächerstudiengängen errechnet sich die Gesamtnote wie folgt:
+–
+
+zwei benotete Masterseminararbeiten im Major (jeweils einfach gewichtet): 2⁄20,
+
+–
+
+zwei benotete Masterseminararbeiten im Minor (jeweils einfach gewichtet): 2⁄20,
+
+–
+
+Masterarbeit (zehnfach gewichtet): 10⁄20,
+
+–
+
+mündliche Masterprüfung im Major (zweifach gewichtet): 4⁄20,
+
+–
+
+schriftliche Masterprüfung im Minor (einfach gewichtet): 2⁄20.
+
+b. Bei den integrierten und spezialisierten Studiengängen wird die Zusammensetzung der Gesamtnote in
+den Wegleitungen festgelegt.
+c. Sind extern erbrachte Studienleistungen anzurechnen, legt der Prüfungsausschuss die Zusammensetzung
+der Gesamtnote fest.
+§ 45
 
 Diplom und Diplomzusatz
 
-1 Das Diplom bestätigt den erfolgreichen Abschluss eines Bachelor- oder Masterstudienprogramms der
+1 Das Diplom bestätigt den erfolgreichen Abschluss eines Bachelor- oder Masterstudiengangs der Fakultät.
 
-Fakultät. Es enthält die genaue Bezeichnung des Studiengangs sowie den erworbenen Grad, die Gesamtnote
-und das entsprechende Prädikat.
+Es enthält die genaue Bezeichnung des Studiengangs sowie den erworbenen Grad, die Gesamtnote und das
+entsprechende Prädikat.
 
 2 Das Diplom wird von der Dekanin oder dem Dekan unterzeichnet.
 
@@ -710,8 +706,7 @@ und das entsprechende Prädikat.
 
 detaillierte Angaben zum absolvierten Studiengang, zur Fächerkombination und zu den in den Prüfungen und
 Arbeiten erzielten Einzelbewertungen.
-
-§ 44
+§ 46
 
 Abschlusszeugnisse und Zeugniszusatz
 
@@ -727,7 +722,7 @@ oder dem Dekan unterzeichnet.
 
 Dieser enthält detaillierte Angaben zum absolvierten Studiengang sowie zu den in den Prüfungen und den
 schriftlichen Arbeiten erzielten Einzelbewertungen.
-§ 45
+§ 47
 
 Prädikate
 
@@ -737,14 +732,14 @@ Bei einem Durchschnitt von 4,75–5,24: magna cum laude,
 Bei einem Durchschnitt von 4,25–4,74: cum laude,
 Bei einem Durchschnitt von 4,00–4,24: rite.
 
-VII. Schlussbestimmungen
-§ 46
+IX. Schlussbestimmungen
+§ 48
 
 Gebühren
 
 Die Gebühren für Studien, Prüfungen, Diplome, Abschlusszeugnisse und Zertifikate richten sich nach der
 Schulgeldverordnung 3 .
-§ 47
+§ 49
 
 Rechtsmittel
 
@@ -755,13 +750,13 @@ Bildungs- und Kulturdepartement Verwaltungsbeschwerde geführt werden.
 
 2 Die Beschwerdefrist beträgt 20 Tage.
 
-§ 48
+§ 50
 
 Aufhebung bisherigen Rechts
 
 Die Studien- und Prüfungsordnung der Fakultät II für Geisteswissenschaften der Universität Luzern vom 9.
 April 2003 6 wird aufgehoben.
-§ 49
+§ 51
 
 Übergangsbestimmungen
 
@@ -771,7 +766,7 @@ Bestimmungen weitergeführt und beendet.
 
 2 Teilzeitstudierenden können Ausnahmen erlaubt werden.
 
-§ 50
+§ 52
 
 Inkrafttreten
 
@@ -783,7 +778,8 @@ Im Namen des Universitätsrates
 Der Präsident: Dr. Anton Schwingruber
 Der Rektor: Prof. Dr. Markus Ries
 
-* G 2006 77
+* G 2006 77. Fassung gemäss Änderung vom 5. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 641) und gemäss Beschluss des
+Universitätsrates über die bereinigte Fassung vom 5. Dezember 2007.
 1 SRL Nr. 539
 2 SRL Nr. 539c
 3 SRL Nr. 544
