@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.111"
 title: "Vollzugsverordnung zum Personalgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/119794/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/119796/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21707"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ A. Stellenplan
 § 3.
 enthält:
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 1
 
@@ -136,7 +136,7 @@ die Eignung der Stelle für Teilzeitbeschäftigung und für den beruflichen Wied
 a. wenn die Stelle durch Beförderung oder Versetzung innerhalb der
 Verwaltung oder der Rechtspflege oder auf dem Wege der Berufung besetzt wird,
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 3
 
@@ -230,7 +230,7 @@ für das übrige Personal.
 Arbeitsverhältnisses ausbezahlt, sofern nicht an Stelle einer Abfindung
 eine Verlängerung des Anstellungsverhältnisses vereinbart wurde.
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 5
 
@@ -307,7 +307,7 @@ Kosten, wenn diesen keine schuldhafte Pflichtverletzung nachgewiesen wird.
 zur Rückerstattung der Kosten verpflichtet werden.
 4 Diese Bestimmungen sind auch nach der Beendigung des Arbeitsverhältnisses anwendbar.
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 7
 
@@ -388,7 +388,7 @@ sind die zur Beurteilung notwendigen Personalakten, bei Beförderun- von Persone
 zuständige Dienststelle periodisch zu überprüfen. Personalakten, die der Daten
 weder für die Aufgabe der betreffenden Dienststelle noch zur Durchführung des Arbeitsverhältnisses oder zur Erstellung eines Arbeitszeugnisses geeignet und notwendig sind, werden vernichtet. Vorbehalten bleiben die Vorschriften zur Übergabe von Akten an die Archive
 gemäss Archivgesetz6 und Archivverordnung7.
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 9
 
@@ -462,7 +462,7 @@ nur zur Gebührenverrechnung erhoben werden.
 und Kontrolle der Angestellten ist durch organisatorische und technische Massnahmen zu unterbinden.
 4 Bei begründetem Verdacht auf missbräuchliche private Benützungen können Kontrollen durchgeführt werden.
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 11
 
@@ -561,7 +561,7 @@ Richtlinien der Finanzdirektion festgesetzt.
 3 Mit der Auflösung des Arbeitsverhältnisses haben die Angestellten die Dienstwohnung zu verlassen; die vorgesetzte Direktion ist bei
 der Suche nach einer angemessenen Ersatzwohnung behilflich. Vorbehalten bleiben angemessene Übergangslösungen bei Invalidität, Tod
 oder andern besondern Umständen.
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 13
 
@@ -660,7 +660,7 @@ einen Aufschub bis zu einem weiteren Jahr gewähren.
 3 Die Dienstzeit während des Urlaubs wird angerechnet, und der
 Versicherungsschutz bleibt aufrechterhalten.
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 15
 
@@ -758,7 +758,7 @@ die Finanzdirektion und beim Personal der Rechtspflege die obersten
 kantonalen Gerichte.
 15
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 17
 
@@ -859,7 +859,7 @@ Klasse verrechnet werden.
 erhält die Kosten eines Halbtaxabonnements vergütet. In diesen Fällen werden Billette zur halben Taxe entschädigt, in den übrigen Fällen
 zur vollen Taxe.
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 19
 
@@ -949,7 +949,7 @@ f. weitere Auslagen, wie Vergütungen für das Übernachten.
 lungen, die sie zum Vollzug der Vorschriften über den Ersatz von Bar- Regelungen
 auslagen erlassen.
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 21
 
@@ -1048,7 +1048,7 @@ ohne Anstellung von Aushilfen gegenseitig vertreten können. Grund- der Ferien
 sätzlich sind zwei Ferienwochen pro Jahr zusammenhängend und im
 laufenden Kalenderjahr zu beziehen.
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 23
 
@@ -1193,7 +1193,7 @@ Beerdigung, höchstens
 Tod anderer Verwandter
 oder von Dritten
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 25
 
@@ -1306,7 +1306,7 @@ Weiterbildungszahlter Urlaub und Beiträge gewährt werden.
 
 veranstaltungen
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 27
 
@@ -1399,7 +1399,7 @@ im zweiten Dienstjahr
 3 Vom dritten Dienstjahr an besteht Anspruch auf vollen Lohn
 während längstens zwölf Monaten.20
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 29
 
@@ -1488,7 +1488,7 @@ wird der Lohn in der Regel im gleichen Verhältnis gekürzt wie das Taggeld der 
 sicherung während Dienstaussetzungen wegen Krankheit und Unfalls a. Taggelder
 werden grundsätzlich auf den Lohn angerechnet.
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 31
 
@@ -1574,7 +1574,7 @@ auf Ausrichtung eines Dienstaltersgeschenkes.
 die nicht der Versicherungskasse für das Staatspersonal4 angehört haben, sowie in andern Sonderfällen werden im Einzelfall von der Direktion im Einvernehmen mit dem Personalamt und vom zuständigen
 obersten kantonalen Gericht festgesetzt.
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 33
 
@@ -1662,7 +1662,7 @@ festgesetzt.
 Sonntage fallen, werden nicht nachgewährt. Die gleiche Regelung gilt
 sinngemäss für Ämter, in denen am Samstag oder Sonntag voll oder
 teilweise gearbeitet wird.
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 35
 
@@ -1757,7 +1757,7 @@ werden.
 Gründen möglich, gilt Arbeitsleistung gemäss Abs. 1 und 2 nicht als
 Überzeit.
 4 Als Überzeit gilt in jedem Fall die durch die Vorgesetzten angeordnete Beanspruchung an dienstfreien Tagen.
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 37
 
@@ -1849,7 +1849,7 @@ unfreiwilligen Arbeitsverhinderungen zusammen mit dem Lohn weiterausgerichtet.
 § 133. 1 Die Direktionen, die obersten kantonalen Gerichte, die Pikettdienst
 dazu ermächtigten Ämter, Gerichte und das Notariatsinspektorat können bei besondern dienstlichen Verhältnissen für Angestellte Pikettdienst anordnen.
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 39
 
@@ -1936,7 +1936,7 @@ Arbeitszeugnis
 3 Im Übrigen bestimmen die Direktionen oder die von ihnen ermächtigten Ämter die Zuständigkeiten. Mit dem Ausstellen von
 Arbeitszeugnissen können insbesondere die Personaldienste beauftragt werden.
 4 Für das Personal der Rechtspflege bestimmen die obersten kantonalen Gerichte die Zuständigkeiten.
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 41
 
@@ -2017,7 +2017,7 @@ dung im Eigentum des Kantons. Bei Computerprogrammen liegt das rechte
 Computerausschliessliche Verwendungsrecht beim Kanton. Die Direktion kann programmen
 den Angestellten die Auswertung oder das Verwendungsrecht überlassen.
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 43
 
@@ -2097,7 +2097,7 @@ k. erledigt weitere ihm zugewiesene Aufgaben im Personalbereich.
 Direktionen erheben dazu Kennzahlen.
 2 Das Personalamt wertet die Kennzahlen zuhanden des Regierungsrates aus, erstattet diesem regelmässig Bericht und schlägt Massnahmen vor.
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 45
 
@@ -2187,7 +2187,7 @@ des Hochbauamtes unterstellt. Das Hausdienstpersonal für alle Gebäude und Räu
 zuständigen Direktionen beziehungsweise Organen der Rechtspflege
 bezeichneten Vorgesetzten der betreffenden Dienststelle unterstellt.
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 47
 
@@ -2278,7 +2278,7 @@ die Berechnung der Dienstjahre mit berücksichtigt.
 Bestimmungen gemäss § 22 soll innert einer Legislaturperiode nach von Personaldossiers
 Inkrafttreten dieser Verordnung erfolgen.
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 49
 
@@ -2338,10 +2338,10 @@ Kraft seit 1. Januar 2006.
 In Kraft seit 1. Januar 2006.
 22 Fassung gemäss RRB vom 29. November 2006 (OS 61, 483; ABl 2006, 1696).
 In Kraft seit 1. Januar 2007.
-23 Fassung gemäss RRB vom 6. Dezember 2006 (OS 61, 593). In Kraft seit
-1. Januar 2007.
+23 Fassung gemäss RRB vom 5. Dezember 2007 (OS 62, 561). In Kraft seit
+1. Januar 2008.
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 51
 
@@ -2435,7 +2435,7 @@ Verwaltungsangestellte/r
 Waldarbeiter/in
 Weibel/in
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 53
 
@@ -2534,7 +2534,7 @@ Forstwart/in mbA
 Gärtner/in
 Hausmeister/in
 Hauswirtschaftliche/r Equipenchef/in
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 55
 
@@ -2634,7 +2634,7 @@ Polizeisoldat des Polizeikorps
 Programmierer/in
 Rechnungsführer/in
 Revisionsassistent/in
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 57
 
@@ -2734,7 +2734,7 @@ Stationsleiter/in
 Techniker/in
 Therapeut/in mbA
 Unterrichtsassistent/in
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 59
 
@@ -2834,7 +2834,7 @@ Revisor/in
 Sanitätschef/in
 Sektorleiter/in
 Stationsleiter/in
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 61
 
@@ -2931,7 +2931,7 @@ Chef/in des Rechnungswesens
 Controller/in mbA
 Habilitierte/r Oberassistent/in
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 63
 
@@ -3030,7 +3030,7 @@ Leiter/in des Pflegedienstes
 Notar/in
 Staatsanwalt/-anwältin
 Statthalter/in
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 65
 
@@ -3096,31 +3096,31 @@ Präsident/in des Kirchenrates
 Staatsschreiber/in
 Verwaltungsdirektor/in des Universitätsspitals
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 67
 
 68
 
-63 405
-62 135
-60 864
-59 591
-58 321
-57 050
+64 546
+63 253
+61 960
+60 664
+59 371
+58 077
 
-55 778
-54 293
-52 811
-51 325
-49 842
-48 360
-46 876
-45 391
-43 912
+56 782
+55 270
+53 762
+52 249
+50 739
+49 230
+47 720
+46 208
+44 702
 
-42 378
-40 840
+43 141
+41 575
 
 1. Maximum
 Erfahrungsstufe 8
@@ -3148,25 +3148,25 @@ Leistungsstufe 1
 
 Lohnklasse
 
-42 951
-41 394
+43 724
+42 139
 
-56 513
-55 009
-53 505
-52 003
-50 497
-48 993
-47 491
-45 988
-44 485
+57 530
+55 999
+54 468
+52 939
+51 406
+49 875
+48 346
+46 816
+45 286
 
-64 246
-62 955
-61 669
-60 379
-59 090
-57 802
+65 402
+64 088
+62 779
+61 466
+60 154
+58 842
 
 2
 
@@ -3174,316 +3174,316 @@ Beträge der Lohnklassen
 
 Anhang 2:23
 
-43 680
-42 095
+44 466
+42 853
 
-57 446
-55 916
-54 388
-52 859
-51 327
-49 800
-48 270
-46 743
-45 213
+58 480
+56 922
+55 367
+53 810
+52 251
+50 696
+49 139
+47 584
+46 027
 
-65 311
-63 998
-62 687
-61 376
-60 068
-58 756
+66 487
+65 150
+63 815
+62 481
+61 149
+59 814
 
 3
 
-44 551
-42 963
+45 353
+43 736
 
-58 599
-57 038
-55 476
-53 916
-52 353
-50 794
-49 235
-47 673
-46 113
+59 654
+58 065
+56 475
+54 886
+53 295
+51 708
+50 121
+48 531
+46 943
 
-66 622
-65 288
-63 948
-62 612
-61 273
-59 934
+67 821
+66 463
+65 099
+63 739
+62 376
+61 013
 
 4
 
-45 602
-44 004
+46 423
+44 796
 
-59 991
-58 394
-56 794
-55 197
-53 598
-51 998
-50 398
-48 799
-47 200
+61 071
+59 445
+57 816
+56 191
+54 563
+52 934
+51 305
+49 677
+48 050
 
-68 212
-66 843
-65 471
-64 103
-62 733
-61 361
+69 440
+68 046
+66 649
+65 257
+63 862
+62 465
 
 5
 
-46 853
-45 209
+47 696
+46 023
 
-61 650
-60 005
-58 361
-56 716
-55 073
-53 430
-51 786
-50 138
-48 496
+62 760
+61 085
+59 411
+57 737
+56 064
+54 392
+52 718
+51 040
+49 369
 
-70 104
-68 696
-67 286
-65 875
-64 468
-63 059
+71 366
+69 933
+68 497
+67 061
+65 628
+64 194
 
 6
 
-48 320
-46 622
+49 190
+47 461
 
-63 596
-61 898
-60 201
-58 502
-56 807
-55 109
-53 413
-51 714
-50 015
+64 741
+63 012
+61 285
+59 555
+57 830
+56 101
+54 374
+52 645
+50 915
 
-72 324
-70 871
-69 415
-67 961
-66 506
-65 052
+73 626
+72 147
+70 664
+69 184
+67 703
+66 223
 
 7
 
-50 024
-48 262
+50 924
+49 131
 
-65 854
-64 097
-62 337
-60 578
-58 819
-57 059
-55 302
-53 541
-51 785
+67 039
+65 251
+63 459
+61 668
+59 878
+58 086
+56 297
+54 505
+52 717
 
-74 900
-73 394
-71 886
-70 377
-68 871
-67 361
+76 248
+74 715
+73 180
+71 644
+70 111
+68 573
 
 8
 
-51 982
-50 151
+52 918
+51 054
 
-68 452
-66 621
-64 792
-62 962
-61 133
-59 302
-57 473
-55 643
-53 814
+69 684
+67 820
+65 958
+64 095
+62 233
+60 369
+58 508
+56 645
+54 783
 
-77 865
-76 296
-74 729
-73 158
-71 589
-70 022
+79 267
+77 669
+76 074
+74 475
+72 878
+71 282
 
 9
 
-54 216
-52 303
+55 192
+53 244
 
-71 415
-69 504
-67 593
-65 681
-63 771
-61 860
-59 948
-58 036
-56 125
+72 700
+70 755
+68 810
+66 863
+64 919
+62 973
+61 027
+59 081
+57 135
 
-81 243
-79 605
-77 967
-76 330
-74 692
-73 053
+82 705
+81 038
+79 370
+77 704
+76 036
+74 368
 
 10
 
-56 743
-54 739
+57 764
+55 724
 
-74 769
-72 766
-70 762
-68 761
-66 756
-64 756
-62 752
-60 748
-58 746
+76 115
+74 076
+72 036
+69 999
+67 958
+65 922
+63 882
+61 841
+59 803
 
-85 068
-83 351
-81 635
-79 919
-78 202
-76 485
+86 599
+84 851
+83 104
+81 358
+79 610
+77 862
 
 11
 
-59 587
-57 481
+60 660
+58 516
 
-78 540
-76 434
-74 330
-72 222
-70 117
-68 012
-65 905
-63 800
-61 693
+79 954
+77 810
+75 668
+73 522
+71 379
+69 236
+67 091
+64 948
+62 803
 
-89 373
-87 567
-85 762
-83 957
-82 152
-80 346
+90 982
+89 143
+87 306
+85 468
+83 631
+81 792
 
 12
 
-62 767
-60 545
+63 897
+61 635
 
-82 762
-80 540
-78 318
-76 097
-73 874
-71 653
-69 433
-67 211
-64 989
+84 252
+81 990
+79 728
+77 467
+75 204
+72 943
+70 683
+68 421
+66 159
 
-93 423
-92 281
-90 375
-88 471
-86 566
-84 663
+95 105
+93 942
+92 002
+90 063
+88 124
+86 187
 
 13
 
-66 307
-63 957
+67 501
+65 108
 
-87 456
-85 105
-82 756
-80 406
-78 056
-75 707
-73 357
-71 007
-68 658
+89 030
+86 637
+84 246
+81 853
+79 461
+77 070
+74 677
+72 285
+69 894
 
-98 779
-96 765
-94 750
-92 736
-91 482
-89 470
+100 557
+98 507
+96 456
+94 405
+93 129
+91 080
 
 14
 
-70 228
-67 737
+71 492
+68 956
 
-91 894
-90 163
-87 672
-85 179
-82 686
-80 196
-77 705
-75 210
-72 721
+93 548
+91 786
+89 250
+86 712
+84 174
+81 640
+79 104
+76 564
+74 030
 
-104 710
-102 573
-100 440
-98 302
-96 165
-94 032
+106 595
+104 419
+102 248
+100 071
+97 896
+95 725
 
 15
 
 177.111
 Vollzugsverordnung zum Personalgesetz
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
-110 492
-108 221
-106 710
-104 442
-102 171
-99 901
+112 481
+110 169
+108 631
+106 322
+104 010
+101 699
 
-97 630
-94 981
-92 333
-90 445
-87 796
-85 148
-82 497
-79 850
-77 201
+99 387
+96 691
+93 995
+92 073
+89 376
+86 681
+83 982
+81 287
+78 591
 
-74 551
-71 904
+75 893
+73 198
 
 1. Maximum
 Erfahrungsstufe 8
@@ -3511,288 +3511,288 @@ Leistungsstufe 1
 
 Lohnklasse
 
-79 303
-76 479
+80 730
+77 856
 
-103 931
-101 110
-98 289
-95 466
-92 647
-90 586
-87 767
-84 944
-82 125
+105 802
+102 930
+100 058
+97 184
+94 315
+92 217
+89 347
+86 473
+83 603
 
-117 678
-115 259
-112 843
-110 424
-108 006
-106 348
+119 796
+117 334
+114 874
+112 412
+109 950
+108 262
 
 17
 
 Beträge der Lohnklassen
 
-84 501
-81 494
+86 022
+82 961
 
-110 069
-107 820
-104 809
-101 801
-98 789
-95 780
-92 772
-90 522
-87 512
+112 050
+109 761
+106 696
+103 633
+100 567
+97 504
+94 442
+92 151
+89 087
 
-125 547
-122 968
-120 386
-117 808
-115 228
-112 647
+127 807
+125 181
+122 553
+119 929
+117 302
+114 675
 
 18
 
-90 177
-86 962
+91 800
+88 527
 
-117 595
-114 379
-111 163
-107 949
-105 494
-102 279
-99 063
-95 848
-92 633
+119 712
+116 438
+113 164
+109 892
+107 393
+104 120
+100 846
+97 573
+94 300
 
-134 132
-131 377
-128 620
-125 863
-123 107
-120 352
+136 546
+133 742
+130 935
+128 129
+125 323
+122 518
 
 19
 
-95 590
-92 150
+97 311
+93 809
 
-125 785
-122 346
-118 905
-115 464
-112 026
-108 587
-105 909
-102 469
-99 031
+128 049
+124 548
+121 045
+117 542
+114 042
+110 542
+107 815
+104 313
+100 814
 
-143 473
-140 525
-137 575
-134 628
-131 680
-128 733
+146 056
+143 054
+140 051
+137 051
+134 050
+131 050
 
 20
 
-102 289
-98 606
+104 130
+100 381
 
-134 666
-130 985
-127 302
-123 621
-119 938
-116 255
-112 574
-108 893
-105 970
+137 090
+133 343
+129 593
+125 846
+122 097
+118 348
+114 600
+110 853
+107 877
 
-153 604
-150 450
-147 292
-144 137
-140 979
-137 824
+156 369
+153 158
+149 943
+146 731
+143 517
+140 305
 
 21
 
-108 774
-105 589
+110 732
+107 490
 
-144 279
-140 333
-136 387
-132 443
-128 500
-124 554
-120 607
-116 662
-112 718
+146 876
+142 859
+138 842
+134 827
+130 813
+126 796
+122 778
+118 762
+114 747
 
-164 568
-161 187
-157 804
-154 424
-151 042
-147 662
+167 530
+164 088
+160 644
+157 204
+153 761
+150 320
 
 22
 
-116 594
-112 365
+118 693
+114 388
 
-154 653
-150 423
-146 196
-141 967
-137 738
-133 509
-129 281
-125 052
-120 823
+157 437
+153 131
+148 828
+144 522
+140 217
+135 912
+131 608
+127 303
+122 998
 
-176 402
-172 777
-169 151
-165 527
-161 903
-158 277
+179 577
+175 887
+172 196
+168 506
+164 817
+161 126
 
 23
 
-125 016
-120 481
+127 266
+122 650
 
-165 824
-161 290
-156 755
-152 221
-147 688
-143 152
-138 619
-134 084
-129 552
+168 809
+164 193
+159 577
+154 961
+150 346
+145 729
+141 114
+136 498
+131 884
 
-189 143
-185 256
-181 369
-177 483
-173 598
-169 710
+192 548
+188 591
+184 634
+180 678
+176 723
+172 765
 
 24
 
-134 066
-129 203
+136 479
+131 529
 
-177 829
-172 967
-168 102
-163 241
-158 378
-153 517
-148 654
-143 790
-138 929
+181 030
+176 080
+171 128
+166 179
+161 229
+156 280
+151 330
+146 378
+141 430
 
-202 835
-198 668
-194 500
-190 333
-186 164
-181 996
+206 486
+202 244
+198 001
+193 759
+189 515
+185 272
 
 25
 
-143 771
-138 555
+146 359
+141 049
 
-190 702
-185 487
-180 273
-175 059
-169 844
-164 627
-159 413
-154 200
-148 986
+194 135
+188 826
+183 518
+178 210
+172 901
+167 590
+162 282
+156 976
+151 668
 
-217 517
-213 049
-208 581
-204 108
-199 641
-195 170
+221 432
+216 884
+212 335
+207 782
+203 235
+198 683
 
 26
 
-154 158
-148 566
+156 933
+151 240
 
-204 480
-198 886
-193 296
-187 706
-182 114
-176 523
-170 933
-165 341
-159 748
+208 161
+202 466
+196 775
+191 085
+185 392
+179 700
+174 010
+168 317
+162 623
 
-233 233
-228 441
-223 649
-218 856
-214 063
-209 271
+237 431
+232 553
+227 675
+222 795
+217 916
+213 038
 
 27
 
-165 255
-159 263
+168 230
+162 130
 
-219 199
-213 205
-207 212
-201 216
-195 224
-189 231
-183 237
-177 244
-171 250
+223 145
+217 043
+210 942
+204 838
+198 738
+192 637
+186 535
+180 434
+174 333
 
-244 886
-239 749
-234 611
-229 475
-224 337
+249 294
+244 064
+238 834
+233 606
+228 375
 
 28
 
-177 092
-170 669
+180 280
+173 741
 
-234 899
-228 476
-222 052
-215 629
-209 206
-202 783
-196 360
-189 938
-183 514
+239 127
+232 589
+226 049
+219 510
+212 972
+206 433
+199 894
+193 357
+186 817
 
-256 919
-251 415
-245 907
-240 403
+261 544
+255 940
+250 333
+244 730
 
 29
 
