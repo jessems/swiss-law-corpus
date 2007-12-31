@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.41.11"
 title: "Beschluss über die Bekämpfung übertragbarer Krankheiten und weitere gesundheitspolizeiliche Massnahmen"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/20193/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/20194/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4646"
 format: "pdf"
 ---
@@ -44,7 +44,6 @@ Gespräch mit der erkrankten Person schriftlich informieren.
 3 Besteht die Gefahr, dass sich eine übertragbare Krankheit ausbreitet, so
 kann die Kantonsärztin oder der Kantonsarzt Absonderungsmassnahmen
 vorschreiben und die Mitwirkung der Gemeindebehörden verlangen. Im
-
 1
 
 Bekämpfung übertragbarer Krankheiten – B
@@ -65,18 +64,19 @@ Art. 3
 
 Schulverbot
 a) Tabelle der übertragbaren Krankheiten
-1 Die Direktion für Gesundheit und Soziales (die Direktion) erstellt eine
-Tabelle der übertragbaren Krankheiten von Kindern, die in Einrichtungen
-zur Betreuung von Kindern im Vorschulalter (Betreuungseinrichtungen)
-untergebracht oder im schulpflichtigen Alter sind, und bestimmt darin die
-Dauer des Schulverbots je nach ansteckender Krankheit.
-2
-Diese Tabelle wird den verantwortlichen Personen der
-Betreuungseinrichtungen und den Lehrpersonen der Schulen abgegeben;
-diese müssen sich daran halten.
+1 Das Kantonsarztamt erstellt eine Tabelle der übertragbaren Krankheiten,
+die den Schulausschluss eines erkrankten Kindes erfordern, das in einer
+Einrichtung zur Betreuung von Kindern im Vorschulalter untergebracht
+oder im schulpflichtigen Alter ist. Die Tabelle enthält auch die Dauer und
+die übrigen Modalitäten des Ausschlusses je nach Krankheit. Sie trägt den
+einschlägigen interkantonalen Empfehlungen Rechnung.
+2 Das Kantonsarztamt hält die Tabelle den Verantwortlichen der
+Einrichtungen zur Betreuung von Kindern im Vorschulalter sowie den
+Lehrpersonen der Schulen zur Verfügung. Es veröffentlicht sie in
+zweckmässiger Weise, namentlich auf der Website des Amtes.
 3 Bei übertragbaren Krankheiten, die in der Tabelle nach Absatz 1 nicht
 aufgeführt sind, kann die Kantonsärztin oder der Kantonsarzt Weisungen
-für die nötige Behandlung und die Dauer des Schulverbots erlassen.
+für die nötige Behandlung und die Dauer des Schulausschlusses erlassen.
 Art. 4
 
 b) Kinder in Betreuungseinrichtungen oder im schulpflichtigen
@@ -87,12 +87,12 @@ untersagt die behandelnde Ärztin oder der behandelnde Arzt dem
 erkrankten Kind den Besuch der Betreuungseinrichtung, der Schule, der
 Spiel- und Sportplätze und allgemein den Kontakt mit anderen, gesunden
 Kindern so lange, wie es als ansteckend gilt, und richtet sich dabei nach
-der im Anhang dieses Beschlusses festgesetzten Dauer des Schulverbots.
-2 Grundsätzlich erstreckt sich das Schulverbot auch auf die Kinder, die in
-gemeinsamem Haushalt mit dem erkrankten Kind leben. Die Dauer des
-Schulverbots für diese Kinder hängt von den Bedingungen der
+der im Anhang dieses Beschlusses festgesetzten Dauer des
+Schulausschlusses.
+2 Grundsätzlich erstreckt sich der Schulausschluss auch auf die Kinder, die
+in gemeinsamem Haushalt mit dem erkrankten Kind leben. Die Dauer des
+Schulausschlusses für diese Kinder hängt von den Bedingungen der
 Absonderung des erkrankten Kindes ab.
-
 2
 
 Bekämpfung übertragbarer Krankheiten – B
@@ -104,31 +104,37 @@ c) Lehrpersonal und Dritte
 Für Personen, die in Beziehung zu Betreuungseinrichtungen und Schulen
 stehen, wie z.B. Lehr- oder Betreuungspersonal, Personal im Dienst der
 Betreuungseinrichtung oder der Schule, sowie für allfällige Dritte dauert
-das Schulverbot gleich lang wie für die Kinder, die in gemeinsamem
+der Schulausschluss gleich lang wie für die Kinder, die in gemeinsamem
 Haushalt mit der erkrankten Person leben.
 Art. 6
 d) Information des Kantonsarztamtes
 Die behandelnde Ärztin oder der behandelnde Arzt informiert sofort das
-Kantonsarztamt, wenn sie oder er ein Schulverbot ausspricht, und gibt den
-betroffenen Personenkreis an.
+Kantonsarztamt, wenn sie oder er einen Schulausschluss ausspricht, und
+gibt den betroffenen Personenkreis an.
 Art. 7
 e) Kontrolle
-Die Direktion kontrolliert die Einhaltung des Verbots des Besuchs von
-Betreuungseinrichtungen und Schulen. Sie kann die Hilfe der
-Gemeindebehörden und der Direktion von Betreuungseinrichtungen und
-Schulen verlangen.
+Die Direktion für Gesundheit und Soziales kontrolliert die Einhaltung des
+Ausschlusses von Betreuungseinrichtungen und Schulen. Sie kann die
+Hilfe
+der
+Gemeindebehörden
+und
+der
+Direktion
+von
+Betreuungseinrichtungen und Schulen verlangen.
 Art. 8
 f) Wiederaufnahme und Arztzeugnis
 1 Die Wiederaufnahme in die Betreuungseinrichtung oder Schule setzt
 voraus, dass der verantwortlichen Person der Betreuungseinrichtung, der
 Lehrperson der Primarschulklasse oder der Schulleitung ein ärztliches
 Zeugnis vorgelegt wird, wonach das Schulkind und die übrigen Personen,
-die vom Schulverbot betroffen waren, die Krankheit nicht mehr übertragen
-können.
+die vom Schulausschluss betroffen waren, die Krankheit nicht mehr
+übertragen können.
 2 Das Arztzeugnis, aufgrund dessen die genannten Personen die
 Betreuungseinrichtung oder Schule wieder besuchen können, wird unter
 den folgenden Voraussetzungen erteilt:
-a) Die vorgeschriebene Dauer des Schulverbots wurde eingehalten.
+a) Die vorgeschriebene Dauer des Schulausschlusses wurde eingehalten.
 b) Aufgrund
 eines
 Krankenbesuchs
@@ -153,6 +159,7 @@ Bekämpfung übertragbarer Krankheiten – B
 
 nötigen Massnahmen; die Kosten gehen zulasten der Eigentümerinnen und
 Eigentümer.
+
 Art. 10
 Pilzkontrolle
 Wer wild wachsende Pilze, die von Privatpersonen zum Eigengebrauch
@@ -172,119 +179,9 @@ die
 
 Amtliche
 
-Anhang zum Artikel 3
+Anhang zu Artikel 3
 Tabelle der übertragbaren Krankheiten und Dauer des
 Schulverbots je nach ansteckender Krankheit
-Krankheit
-
-Schulverbot für die erkrankte
-Person
-
-Schulverbot für die
-Kinder im gleichen
-Haushalt oder Personen,
-die engen Kontakt mit
-der erkrankten Person
-hatten
-
-Windpocken
-
-Bis zum 6. Tag seit Beginn
-des Ausschlags
-
-Kein Schulverbot.
-Besonders zu achten
-ist auf
-immungeschwächte
-Personen
-
-Scharlach und
-StreptokokkenAngina
-
-2 Tage nach Beginn der
-Behandlung
-
-Bei Epidemien: nach
-den Weisungen der
-Kantonsärztin/des
-Kantonsarztes
-
-Masern
-
-4 Tage nach Erscheinen des
-
-Kein Schulverbot
+…
 
 4
-
-Bekämpfung übertragbarer Krankheiten – B
-
-Krankheit
-
-Schulverbot für die erkrankte
-Person
-
-821.41.11
-Schulverbot für die
-Kinder im gleichen
-Haushalt oder Personen,
-die engen Kontakt mit
-der erkrankten Person
-hatten
-
-Ausschlags
-Röteln
-
-Kein Schulverbot
-
-Besonders zu achten
-ist auf schwangere,
-nicht immunisierte
-Frauen
-
-Diphterie
-
-Nach den Weisungen der
-Kantonsärztin/des
-Kantonsarztes
-
-Nach den Weisungen
-der Kantonsärztin/des
-Kantonsarztes
-
-Keuchhusten
-
-7 Tage nach Beginn der
-Behandlung
-
-7 Tage mit
-Behandlung nicht
-immunisierter Fälle
-
-Mumps
-
-4 Tage nach Beginn der
-entzündlichen Schwellung
-der Ohrspeicheldrüse
-
-Kein Schulverbot
-
-Impetigo
-
-2 Tage nach Beginn der
-Behandlung
-
-Tuberkulose
-
-nach den Weisungen der
-Kantonsärztin/des
-Kantonsarztes
-
-MeningokokkenMeningitis
-
-bis zur Heilung
-
-2 Tage nach der
-Behandlung
-
-5

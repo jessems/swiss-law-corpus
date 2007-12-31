@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.41.11"
 title: "Beschluss über die Bekämpfung übertragbarer Krankheiten und weitere gesundheitspolizeiliche Massnahmen"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/20193/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/20194/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4646"
 format: "pdf"
 ---
@@ -61,14 +61,16 @@ Art. 3
 
 Evictions scolaires
 a) Tableau des maladies transmissibles
-1 Un tableau des maladies transmissibles des enfants placés en structure
-d’accueil de la petite enfance ou soumis à la scolarité obligatoire et de la
-durée des évictions scolaires en fonction des maladies contagieuses est
-établi par la Direction de la santé et des affaires sociales (ci-après : la
-Direction).
-2 Ce document est remis aux personnes responsables des structures
-d’accueil de la petite enfance ainsi qu’aux maîtres et maîtresses d’écoles,
-qui sont tenus de le respecter.
+1 Le Service du médecin cantonal établit un tableau des maladies
+transmissibles qui nécessitent l’éviction d’un enfant placé en structure
+d’accueil de la petite enfance ou soumis à la scolarité obligatoire. Le
+tableau contient également la durée et les autres modalités de l’éviction en
+fonction de la maladie. Il tient compte des recommandations
+intercantonales en la matière.
+2 Le Service du médecin cantonal tient le tableau à la disposition des
+personnes responsables des structures d’accueil de la petite enfance ainsi
+que des enseignants et enseignantes. Il le publie de manière adéquate,
+notamment sur son site Internet.
 3 Pour les maladies transmissibles qui ne sont pas inscrites au tableau
 mentionné à l’alinéa 1, le ou la médecin cantonal-e peut émettre des
 instructions quant au traitement nécessaire et à la durée des évictions
@@ -91,14 +93,14 @@ Art. 5
 c) Personnel enseignant et tiers
 La durée de l’éviction scolaire relative aux enfants vivant en ménage
 commun avec le ou la malade s’étend également aux personnes qui sont en
-relation avec les structures d’accueil de la petite enfance et les
-établissements scolaires, telles que le personnel enseignant ou
 2
 
 Lutte contre les maladies transmissibles – A
 
 821.41.11
 
+relation avec les structures d’accueil de la petite enfance et les
+établissements scolaires, telles que le personnel enseignant ou
 d’encadrement ou le personnel déployant une activité au service de la
 structure d’accueil de la petite enfance ou de l’école, ainsi qu’à d’autres
 tiers éventuels.
@@ -109,10 +111,11 @@ cantonal lorsqu’il ou elle prononce une éviction scolaire, en indiquant le
 cercle des personnes concernées.
 Art. 7
 e) Contrôle
-La Direction contrôle l’observation de l’interdiction de fréquenter les
-structures d’accueil de la petite enfance et les écoles et elle peut solliciter
-l’aide des autorités communales et de la direction des structures d’accueil
-de la petite enfance et des établissements scolaires.
+La Direction de la santé et des affaires sociales contrôle l’observation de
+l’interdiction de fréquenter les structures d’accueil de la petite enfance et
+les écoles et elle peut solliciter l’aide des autorités communales et de la
+direction des structures d’accueil de la petite enfance et des établissements
+scolaires.
 Art. 8
 f) Réadmission et certificat médical
 1 La réadmission dans la structure d’accueil de la petite enfance ou dans
@@ -135,12 +138,11 @@ Hygiène générale
 habitations et propriétés.
 2 Les communes effectuent des contrôles et adoptent au besoin les mesures
 qui s’imposent, les frais étant à la charge des propriétaires.
-
 3
 
-821.41.11
-
 Lutte contre les maladies transmissibles – A
+
+821.41.11
 
 Art. 10
 Contrôle des champignons sauvages
@@ -157,98 +159,6 @@ Entrée en vigueur et publication
 Annexe ad art. 3
 Tableau des maladies transmissibles et durée des évictions
 scolaires en fonction des maladies contagieuses
-Pour les enfants du même
-ménage ou les personnes
-ayant eu des contacts étroits
-avec le ou la malade
-
-Maladie
-
-Pour le ou la malade
-
-Varicelle
-
-Jusqu’au 6e jour depuis le
-début de l’éruption
-
-Pas d’éviction. Prêter
-une attention particulière
-aux immunodéprimés
-
-Scarlatine et
-angine à
-streptocoques
-
-2 jours après le début du
-traitement
-
-En cas d’épidémie selon
-les instructions du/de la
-médecin cantonal-e:
-
-Rougeole
-
-4 jours après l’apparition
-de l’éruption
-
-Pas d’éviction
-
-Rubéole
-
-Pas d’éviction
-
-Prêter une attention
-particulière aux femmes
-enceintes non
-immunisées
-
-Diphtérie
-
-Selon les instructions
-du/de la médecin
-cantonal-e
-
-Selon les instructions
-du/de la médecin
-cantonal-e
-
-Coqueluche
-
-7 jours après le début du
-
-7 jours avec traitement
+…
 
 4
-
-821.41.11
-
-Lutte contre les maladies transmissibles – A
-
-traitement
-
-des cas non immunisés
-
-Oreillons
-
-4 jours après le début de la Pas d’éviction
-parotidite
-
-Impétigo
-
-2 jours après le début du
-traitement
-
-Tuberculose
-
-Selon les instructions
-du/de la médecin
-cantonal-e
-
-Méningite à
-Jusqu’à guérison
-méningocoques
-
-2 jours après le
-traitement
-
-5
