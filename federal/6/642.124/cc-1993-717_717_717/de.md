@@ -4,8 +4,8 @@ sr: "642.124"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/717_717_717"
 title: "Verordnung des EFD vom 10. Dezember 1992 über Fälligkeit und Verzinsung der direkten Bundessteuer"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20070101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ der direkten Bundessteuer
 
 642.124
 
-vom 10. Dezember 1992 (Stand am 28. November 2006)
+vom 10. Dezember 1992 (Stand am 1. Januar 2008)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 161–164 und 168 des Bundesgesetzes
@@ -147,8 +147,8 @@ Diese Verordnung tritt am 1. Januar 1995 in Kraft und findet erstmals auf die St
 Fälligkeit und Verzinsung der direkten Bundessteuer
 
 Anhang4
-(Art. 3 Abs. 2, 4 Abs. 3 und 5 Abs. 2)
-Für das Kalenderjahr 2007 gelten für den Verzugszins (Art. 3 Abs. 2), den Vergütungszins (Art. 4 Abs. 3) und den Rückerstattungszins (Art. 5 Abs. 2) die Prozentsätze gemäss nachstehender Tabelle5.
+Art. 3 Abs. 2, 4 Abs. 3 und 5 Abs. 2)
+Für das Kalenderjahr 2008 gelten für den Verzugszins (Art. 3 Abs. 2), den Vergütungszins (Art. 4 Abs. 3) und den Rückerstattungszins (Art. 5 Abs. 2) die Prozentsätze gemäss nachstehender Tabelle5.
 Gültig für
 
 Verzugs- und
@@ -159,25 +159,22 @@ Vergütungszins
 für Vorauszahlungen
 (in Prozenten)
 
-2007
+2008
+20076
+20067
+20058
+20049
+200310
+200211
+200112
+200013
+199914
+199815
+199716
+199617
 
+4,0
 3,5
-
-1,0
-
-20066
-20057
-20048
-20039
-200210
-200111
-200012
-199913
-199814
-199715
-199616
-199517
-
 3,5
 3,5
 3,5
@@ -189,8 +186,9 @@ für Vorauszahlungen
 5,0
 5,0
 5,0
-5,0
 
+1,5
+1,0
 1,0
 1,0
 1,0
@@ -202,7 +200,6 @@ für Vorauszahlungen
 2,0
 2,0
 2,5
-3,5
 
 4
 
@@ -221,22 +218,22 @@ für Vorauszahlungen
 17
 
 Eingefügt durch Ziff. I der V des EFD vom 29. Nov. 1994 (AS 1994 2786). Fassung
-gemäss Ziff. I der V des EFD vom 9. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4661).
+gemäss Ziff. I der V des EFD vom 17. Sept. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 4701).
 Die Tabelle enthält pro memoria auch früher festgelegte, noch häufig zur Anwendung
 gelangende Zinssätze.
-Änd. vom 21. Okt. 2005 (AS 2005 5027)
-Änd. vom 2. Nov. 2004 (AS 2004 4621)
-Änd. vom 19. Nov. 2003 (AS 2003 4287)
-Änd. vom 19. Nov. 2002 (AS 2002 4055)
-Änd. vom 28. Nov. 2001 (AS 2001 3088)
-Änd. vom 27. Nov. 2000 (AS 2000 2862)
-Änd. vom 26. Nov. 1999 (AS 1999 3136)
-Änd. vom 3. Nov. 1998 (AS 1998 2724)
-Änd. vom 8. Dez. 1997 (AS 1997 3015)
-Änd. vom 4. Dez. 1996 (AS 1996 3430)
-Änd. vom 7. Dez. 1995 (AS 1995 5460)
-Änd. vom 29. Nov. 1994 (AS 1994 2786)
+Änderung vom 9. Nov. 2006, AS 2006 4661
+Änderung vom 21. Okt. 2005, AS 2005 5027
+Änderung vom 2. Nov. 2004, AS 2004 4621
+Änderung vom 19. Nov. 2003, AS 2003 4287
+Änderung vom 19. Nov. 2002, AS 2002 4055
+Änderung vom 28. Nov. 2001, AS 2001 3088
+Änderung vom 27. Nov. 2000, AS 2000 2862
+Änderung vom 26. Nov. 1999, AS 1999 3136
+Änderung vom 3. Nov. 1998, AS 1998 2724
+Änderung vom 8. Dez. 1997, AS 1997 3015
+Änderung vom 4. Dez. 1996, AS 1996 3430
+Änderung vom 7. Dez. 1995, AS 1995 5460
 
 3
 
