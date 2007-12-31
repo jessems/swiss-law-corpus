@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/50/685_709_769"
 title: "Legge federale del 15 giugno 1934 sulla procedura penale"
 short: "PP"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/685_709_769/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-50-685_709_769-20070101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/685_709_769/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-50-685_709_769-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulla procedura penale
 
 312.0
 
-del 15 giugno 1934 (Stato 18 aprile 2005)
+del 15 giugno 1934 (Stato 1° gennaio 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 106, 112 e 114 della Costituzione federale1;2
@@ -212,6 +212,9 @@ dagli altri funzionari ed impiegati della Confederazione e dei Cantoni, nei limi
 loro attribuzioni.
 3 Di regola, la polizia giudiziaria della Confederazione opera di concerto con le autorità di polizia competenti dei Cantoni. In ogni singolo caso dà loro notizia delle sue
 indagini non appena lo scopo e lo stadio dell’inchiesta lo consentano.35
+4 Entro i limiti dei crediti stanziati, la Confederazione indennizza i Cantoni per le
+spese straordinarie loro occasionate dall’attività che i loro organi svolgono in qualità
+di polizia giudiziaria della Confederazione.36
 
 29
 30
@@ -221,6 +224,7 @@ indagini non appena lo scopo e lo stadio dell’inchiesta lo consentano.35
 
 34
 35
+36
 
 4
 
@@ -238,16 +242,38 @@ Nuovo testo giusta il n. I della LF del 22 dic. 2001, in vigore dal 1° gen. 200
 (RU 2001 3308 3314; FF 1998 1095).
 Nuovo testo giusta il n. I della LF del 22 dic. 2001, in vigore dal 1° gen. 2002
 (RU 2001 3308 3314; FF 1998 1095).
+Introdotto dal n. I della LF del 23 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 6087
+6088; FF 2006 3877). Vedi anche le disp. trans. di detta modifica alla fine del presente
+testo.
 
 Organizzazione giudiziaria in materia penale
 
 312.0
 
+5 Il Cantone restituisce alla Confederazione le indennità percepite nella misura in cui
+
+le spese straordinarie siano coperte dal pagamento delle spese processuali o da una
+confisca.37
+6 Il Consiglio federale definisce mediante ordinanza:
+
+a.
+
+le categorie di spese straordinarie che possono essere computate;
+
+b.
+
+l’ammontare delle indennità; può prevedere importi forfettari per i costi del
+personale.38
+
+7 Nei limiti fissati dall’ordinanza del Consiglio federale, il procuratore generale della
+
+Confederazione può convenire con i Cantoni interessati i particolari relativi alla fornitura di prestazioni, alle spese computabili e al loro indennizzo.39
+
 VI. Della delegazione di giurisdizione
-Art. 1836
+Art. 1840
 1 Il procuratore generale della Confederazione può delegare alle autorità cantonali
 
-l’istruzione e il giudizio di una causa di diritto penale federale sottoposta alla giurisdizione federale conformemente all’articolo 340 numeri 1 e 3 del Codice penale37
+l’istruzione e il giudizio di una causa di diritto penale federale sottoposta alla giurisdizione federale conformemente all’articolo 340 numeri 1 e 3 del Codice penale41
 (CP).
 2 Il procuratore generale può ordinare che una causa di diritto penale federale che
 
@@ -256,44 +282,30 @@ federale o alle autorità cantonali.
 3 Dopo la chiusura dell’istruzione preparatoria, il giudizio di una causa di diritto
 
 penale federale ai sensi del capoverso 1 può essere delegato, in via eccezionale, alle
-autorità cantonali. ...38
+autorità cantonali. ...42
 4 La Corte dei reclami penali del Tribunale penale federale decide sulle contestazioni
 
 tra il Ministero pubblico della Confederazione e le autorità cantonali sorte
 nell’applicazione dei capoversi 1–3.
-Art. 18bis 39
-1 Nei
 
-casi semplici, il procuratore generale può delegare alle autorità cantonali
-l’istruzione e il giudizio di una causa di diritto penale federale ai sensi degli articoli 340 numero 2 e 340bis del CP40.
-
-2 L’articolo 18 capoversi 2 e 4 si applica per analogia.
-
-Parte seconda: Procedura penale federale
-Capo primo: Disposizioni generali
-I. Dell’attribuzione di competenza
-Art. 19 a 2141
-Art. 22
-La giurisdizione che giudica l’autore principale è pure competente a giudicare i
-compartecipi al reato.
-36
 37
 38
 39
-
 40
 41
+42
 
+Introdotto dal n. I della LF del 23 mar. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6087 6088; FF 2006 3877).
+Introdotto dal n. I della LF del 23 mar. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6087 6088; FF 2006 3877).
+Introdotto dal n. I della LF del 23 mar. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6087 6088; FF 2006 3877).
 Nuovo testo giusta il n. II della LF del 24 mar. 2000, in vigore dal 1° gen. 2002
 (RU 2000 2725, 2001 3315; FF 1999 4611).
 RS 311.0
 Per. abrogato dal n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale
 (RS 173.71).
-Introdotto dal n. II della LF del 24 mar. 2000 (RU 2000 2725, 2001 3315; FF 1999 4611).
-Nuovo testo giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
-in vigore dal 1° apr. 2004 (RS 173.71).
-RS 311.0
-Abrogati(o) dall’art. 398 cpv. 2 lett. o CP (RS 311.0).
 
 5
 
@@ -301,10 +313,26 @@ Abrogati(o) dall’art. 398 cpv. 2 lett. o CP (RS 311.0).
 
 Procedura penale federale
 
+Art. 18bis 43
+1 Nei
+
+casi semplici, il procuratore generale può delegare alle autorità cantonali
+l’istruzione e il giudizio di una causa di diritto penale federale ai sensi degli articoli 340 numero 2 e 340bis del CP44.
+
+2 L’articolo 18 capoversi 2 e 4 si applica per analogia.
+
+Parte seconda: Procedura penale federale
+Capo primo: Disposizioni generali
+I. Dell’attribuzione di competenza
+Art. 19 a 2145
+Art. 22
+La giurisdizione che giudica l’autore principale è pure competente a giudicare i
+compartecipi al reato.
+
 II. Della sede e della pubblicità dei dibattimenti
 Art. 23
-Il presidente della Corte penale42 designa il luogo del dibattimento.
-Art. 2443
+Il presidente della Corte penale46 designa il luogo del dibattimento.
+Art. 2447
 1 I dibattimenti davanti ai tribunali penali della Confederazione sono pubblici.
 2 Il tribunale può ordinare che il dibattimento si svolga, in tutto o parzialmente a
 
@@ -312,6 +340,30 @@ porte chiuse, se ricorrono ragioni di sicurezza dello Stato, di ordine pubblico 
 buon costume ovvero se ciò è richiesto dall’interesse di una parte o di altra persona
 che ha partecipato alla causa.
 3 Le deliberazioni e le votazioni non sono pubbliche.
+
+43
+
+44
+45
+46
+
+47
+
+6
+
+Introdotto dal n. II della LF del 24 mar. 2000 (RU 2000 2725, 2001 3315; FF 1999 4611).
+Nuovo testo giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
+in vigore dal 1° apr. 2004 (RS 173.71).
+RS 311.0
+Abrogati(o) dall’art. 398 cpv. 2 lett. o CP (RS 311.0).
+Nuova espr. giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
+in vigore dal 1° apr. 2004 (RS 173.71). Di detta modifica é stato tenuto conto in tutto il
+presente testo.
+Nuovo testo giusta l’art. 168 n. I OG, in vigore dal 1° gen. 1945 [CS 3 499].
+
+Organizzazione giudiziaria in materia penale
+
+312.0
 
 III. Delle attribuzioni disciplinari e della polizia delle udienze
 Art. 25
@@ -335,28 +387,12 @@ Art. 26
 dalla sala le persone che non ottemperano alle sue ingiunzioni e, dato il caso, farle
 immediatamente arrestare fino a ventiquattro ore. Può parimente ordinare di procedere temporaneamente a porte chiuse quando ciò sia necessario per il mantenimento
 della tranquillità e dell’ordine.
-
-42
-
-43
-
-6
-
-Nuova espr. giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
-in vigore dal 1° apr. 2004 (RS 173.71). Di detta modifica é stato tenuto conto in tutto il
-presente testo.
-Nuovo testo giusta l’art. 168 n. I OG, in vigore dal 1° gen. 1945 [CS 3 499].
-
-Organizzazione giudiziaria in materia penale
-
-312.0
-
 2 Tanto le parti, i loro rappresentanti e patrocinatori quanto i testimoni e i periti sono
 posti sotto la salvaguardia del presidente.
 3 Il giudice istruttore ha le stesse attribuzioni che il presidente.
 
-IV. Dell’assistenza giudiziaria44
-Art. 2745
+IV. Dell’assistenza giudiziaria48
+Art. 2749
 1 Le autorità della Confederazione, dei Cantoni e dei Comuni assistono nell’adempi-
 
 mento dei loro compiti le autorità incaricate di perseguire e di giudicare le cause di
@@ -367,10 +403,23 @@ perseguimento penale.
 
 a.
 
+48
+49
+
 lo esigono interessi pubblici importanti o interessi manifestamente degni di
 protezione di una persona interessata, o
 
+Nuovo testo giusta il n. I dell’O del 19 giu. 1992, in vigore dal 1° lug. 1993
+(RU 1993 1993 1998; FF 1990 III 1001).
+Introdotto dal n. I dell’O del 19 giu. 1992, in vigore dal 1° lug. 1993
+(RU 1993 1993 1998; FF 1990 III 1001).
+
+7
+
+312.0
 b.
+
+Procedura penale federale
 
 vi si oppone il segreto professionale (art. 77).
 
@@ -386,41 +435,18 @@ posto o il Consiglio federale; sulle contestazioni tra Confederazione e Cantoni,
 Corte dei reclami penali del Tribunale penale federale.
 6 In materia di assistenza giudiziaria, sono del resto applicabili gli articoli 352–358
 
-del CP46.47
-Art. 27bis 48
+del CP50.51
+Art. 27bis 52
 1 I Cantoni sono tenuti a cooperare gratuitamente all’esercizio della giustizia penale
 da parte della Confederazione. La cassa del tribunale rimborsa però le spese necessarie per i periti e i testimoni e per l’allestimento delle aule d’udienza o d’istruzione,
 come pure le spese di mantenimento delle persone detenute in carcere preventivo.
-2 ...49
-
-44
-45
-46
-47
-48
-49
-
-Nuovo testo giusta il n. I dell’O del 19 giu. 1992, in vigore dal 1° lug. 1993
-(RU 1993 1993 1998; FF 1990 III 1001).
-Introdotto dal n. I dell’O del 19 giu. 1992, in vigore dal 1° lug. 1993
-(RU 1993 1993 1998; FF 1990 III 1001).
-RS 311.0
-Nuovo testo giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
-in vigore dal 1° apr. 2004 (RS 173.71).
-Originario art. 27
-Abrogato dall’art. 398 cpv. 2 lett. o CP (RS 311.0).
-
-7
-
-312.0
-
-Procedura penale federale
+2 ...53
 
 Art. 28
-1 Il Cantone nel quale la Corte penale50 è chiamata a sedere mette a sua disposizione
+1 Il Cantone nel quale la Corte penale54 è chiamata a sedere mette a sua disposizione
 
 locali adatti. Esso è pure tenuto a preparare le stanze nelle quali il giudice istruttore
-federale possa sbrigare le sue incombenze.51
+federale possa sbrigare le sue incombenze.55
 2 Guardie, scorte e carcerieri sono forniti, a richiesta del presidente della giurisdi-
 
 zione federale o del giudice istruttore federale, dall’autorità del Cantone dove si
@@ -431,7 +457,32 @@ Art. 29
 
 del presidente della giurisdizione federale o del giudice istruttore federale.
 
-IV.bis 52 Del trattamento di dati personali
+50
+51
+52
+53
+54
+
+55
+
+8
+
+RS 311.0
+Nuovo testo giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
+in vigore dal 1° apr. 2004 (RS 173.71).
+Originario art. 27
+Abrogato dall’art. 398 cpv. 2 lett. o CP (RS 311.0).
+Nuova espr. giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
+in vigore dal 1° apr. 2004 (RS 173.71). Di detta modifica é stato tenuto conto in tutto il
+presente testo.
+Nuovo testo giusta il n. I 3 della LF dell’8 ott. 1999 concernente la soppressione
+delle Assise federali, in vigore dal 1° mar. 2000 (RU 2000 505 511; FF 1999 6784).
+
+Organizzazione giudiziaria in materia penale
+
+312.0
+
+IV.bis 56 Del trattamento di dati personali
 Art. 29bis
 1 I dati personali possono essere trattati soltanto in quanto essi siano necessari ai fini
 
@@ -454,29 +505,9 @@ più tardi alla chiusura delle indagini preliminari o dell’istruzione preparat
 autorità, alle quali sono stati comunicati dati inesatti o contestati, devono essere
 informate immediatamente della rettifica o della menzione circa la contestazione
 (art. 102bis cpv. 3 e 4).
-
-50
-
-51
-52
-
-8
-
-Nuova espr. giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
-in vigore dal 1° apr. 2004 (RS 173.71). Di detta modifica é stato tenuto conto in tutto il
-presente testo.
-Nuovo testo giusta il n. I 3 della LF dell’8 ott. 1999 concernente la soppressione
-delle Assise federali, in vigore dal 1° mar. 2000 (RU 2000 505 511; FF 1999 6784).
-Introdotto dal n. I dell’O del 19 giu. 1992, in vigore dal 1° lug. 1993
-(RU 1993 1993 1998; FF 1990 III 1001).
-
-Organizzazione giudiziaria in materia penale
-
-312.0
-
 6 Per i dati che non sono più necessari, si applica l’articolo 21 della legge federale
 
-del 19 giugno 199253 sulla protezione dei dati.
+del 19 giugno 199257 sulla protezione dei dati.
 
 V. Delle citazioni e dei processi verbali
 Art. 30
@@ -487,10 +518,24 @@ il giorno e l’ora nonché il luogo della comparizione;
 la qualità in cui la persona citata deve comparire (imputato, testimonio o perito);
 la data in cui l’atto è stato steso;
 le conseguenze della mancata comparizione.
+
+56
+57
+
+Introdotto dal n. I dell’O del 19 giu. 1992, in vigore dal 1° lug. 1993
+(RU 1993 1993 1998; FF 1990 III 1001).
+RS 235.1
+
+9
+
+312.0
+
+Procedura penale federale
+
 Art. 31
 1 Di regola, la citazione è intimata per mezzo della Posta svizzera nella forma prescritta per la consegna di atti giudiziari. Essa può anche essere intimata per mezzo di
 un usciere o della polizia, specialmente quando la persona citata non possa essere
-raggiunta dalla Posta svizzera.54
+raggiunta dalla Posta svizzera.58
 2 Il latore consegna alla persona citata una copia della citazione e ne attesta l’avve-
 
 nuta intimazione sul duplicato.
@@ -508,19 +553,6 @@ Art. 33
 
 dell’operazione, i nomi delle persone che vi hanno preso parte, le richieste delle
 parti, le decisioni e le ordinanze emanate; contiene anche una relazione dell’operazione e delle formalità legali compiute.
-53
-54
-
-RS 235.1
-Nuovo testo giusta il n. 7 dell’all. alla LF del 30 apr. 1997 sull’organizzazione delle poste,
-in vigore dal 1° gen. 1998 (RS 783.1).
-
-9
-
-312.0
-
-Procedura penale federale
-
 2 Il processo verbale è firmato dal giudice o funzionario che dirige l’operazione e dal
 
 segretario.
@@ -533,7 +565,22 @@ Art. 35
 1 L’imputato ha, in qualunque stadio della causa, il diritto di provvedersi un difen-
 
 sore. Il procuratore generale e il giudice lo rendono attento su siffatto diritto
-all’inizio del primo interrogatorio.55
+all’inizio del primo interrogatorio.59
+
+58
+59
+
+10
+
+Nuovo testo giusta il n. 7 dell’all. alla LF del 30 apr. 1997 sull’organizzazione delle poste,
+in vigore dal 1° gen. 1998 (RS 783.1).
+Nuovo testo del per. giusta il n. I della LF del 22 dic. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3308 3314; FF 1998 1095).
+
+Organizzazione giudiziaria in materia penale
+
+312.0
+
 2 Il presidente del tribunale può, in via eccezionale, permettere che un imputato sia
 
 assistito al dibattimento da due difensori.
@@ -559,39 +606,42 @@ grado di provvedere alla propria difesa.
 3 La difesa di più imputati può essere affidata ad una sola persona, in quanto ciò sia
 
 compatibile con la missione della difesa.
-4 ...56
-
-55
-56
-
-10
-
-Nuovo testo del per. giusta il n. I della LF del 22 dic. 2001, in vigore dal 1° gen. 2002
-(RU 2001 3308 3314; FF 1998 1095).
-Abrogato dal n. I 3 della LF dell’8 ott. 1999 concernente la soppressione delle
-Assise federali (RU 2000 505; FF 1999 6784).
-
-Organizzazione giudiziaria in materia penale
-
-312.0
+4 ...60
 
 Art. 37
 1 Durante
 
 l’istruzione preparatoria, il difensore d’ufficio è nominato dal giudice
-istruttore; durante la procedura delle indagini, dal procuratore generale.57
+istruttore; durante la procedura delle indagini, dal procuratore generale.61
 
 2 Egli conserva generalmente il proprio incarico per il seguito del procedimento. In
 
 via eccezionale, il presidente del tribunale può designare un altro difensore d’ufficio,
 se ragioni particolari lo giustifichino.
-Art. 3858
+Art. 3862
 1 L’indennità al difensore d’ufficio è stabilita dal tribunale o, nel caso in cui non si
 
 debba procedere, dal procuratore generale.
 2 Se l’imputato è indigente (art. 36 cpv. 2), i costi dell’indennità al difensore d’uffi-
 
 cio sono a carico della cassa federale.
+
+60
+61
+62
+
+Abrogato dal n. I 3 della LF dell’8 ott. 1999 concernente la soppressione delle
+Assise federali (RU 2000 505; FF 1999 6784).
+Nuovo testo giusta il n. I della LF del 22 dic. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3308 3314; FF 1998 1095).
+Nuovo testo giusta il n. I 4 della LF del 19 dic. 2003 sul programma di sgravio 2003,
+in vigore dal 1° apr. 2004 (RU 2004 1633 1647; FF 2003 4857).
+
+11
+
+312.0
+
+Procedura penale federale
 
 VII. Dell’interrogatorio dell’imputato
 Art. 39
@@ -611,21 +661,6 @@ l’imputato a fare delle confessioni.
 
 Art. 42
 Se l’imputato confessa il fatto, il giudice lo invita a spiegarne minutamente le circostanze ed a dire i suoi moventi.
-
-57
-58
-
-Nuovo testo giusta il n. I della LF del 22 dic. 2001, in vigore dal 1° gen. 2002
-(RU 2001 3308 3314; FF 1998 1095).
-Nuovo testo giusta il n. I 4 della LF del 19 dic. 2003 sul programma di sgravio 2003,
-in vigore dal 1° apr. 2004 (RU 2004 1633 1647; FF 2003 4857).
-
-11
-
-312.0
-
-Procedura penale federale
-
 Art. 43
 1 Il processo verbale deve enunciare le circostanze della causa secondo il racconto
 
@@ -642,11 +677,17 @@ L’imputato può essere incarcerato solo quando esistano gravi indizi di colpev
 a suo carico e ricorra inoltre una delle condizioni seguenti:
 1.
 
+12
+
 se esiste presunzione della sua imminente fuga; la fuga è segnatamente presunta come imminente quando all’imputato sia attribuito un reato punibile
 con la reclusione o quando egli non sia in grado di stabilire la propria identità
 o non abbia domicilio in Isvizzera;
 
+Organizzazione giudiziaria in materia penale
+
 2.
+
+312.0
 
 se determinate circostanze fanno presumere ch’egli voglia far scomparire le
 tracce del reato od indurre testimoni o coimputati a fare false dichiarazioni o
@@ -654,7 +695,7 @@ voglia compromettere in qualsiasi altro modo il risultato dell’istruttoria.
 
 Art. 45
 Sono competenti ad emettere l’ordine di arresto:
-1.59 prima dell’istruzione preparatoria, il procuratore generale e le autorità competenti in virtù del diritto cantonale; essi devono conformarsi alle prescrizioni della presente legge;
+1.63 prima dell’istruzione preparatoria, il procuratore generale e le autorità competenti in virtù del diritto cantonale; essi devono conformarsi alle prescrizioni della presente legge;
 2.
 
 durante l’istruzione preparatoria, il giudice istruttore;
@@ -670,19 +711,9 @@ disposizioni penali applicabili, nonché il motivo dell’arresto.
 3 Esso viene intimato all’imputato al momento dell’arresto o immediatamente dopo.
 4 Il processo verbale enuncia i fatti sui quali si fonda l’ordine di arresto.
 
-59
-
-12
-
-Nuovo testo giusta il n. I della LF del 22 dic. 2001, in vigore dal 1° gen. 2002
-(RU 2001 3308 3314; FF 1998 1095).
-
-Organizzazione giudiziaria in materia penale
-
-312.0
-
-Art. 4760
+Art. 4764
 1 L’imputato arrestato è tradotto senza indugio dinanzi all’autorità che ha emesso
+
 l’ordine di arresto; dev’essere interrogato sui fatti entro le 24 ore dopo l’arresto.
 2 Qualora persistesse un motivo dell’arresto, il procuratore generale ordina senza
 
@@ -699,6 +730,21 @@ d’ufficio nella procedura di arresto.
 
 o la fine del carcere preventivo. Essa comunica per scritto la decisione agli interessati e ne indica sommariamente i motivi, anche se la decisione è già stata notificata
 verbalmente.
+
+63
+64
+
+Nuovo testo giusta il n. I della LF del 22 dic. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3308 3314; FF 1998 1095).
+Nuovo testo giusta il n. I della LF del 22 dic. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3308 3314; FF 1998 1095).
+
+13
+
+312.0
+
+Procedura penale federale
+
 5 L’imputato arrestato è senza indugio reso attento al diritto di designare un difensore
 
 (art. 35 segg.), di domandare in ogni tempo di essere messo in libertà (art. 52) e, a
@@ -716,33 +762,43 @@ Art. 50
 L’imputato dev’essere messo in libertà non appena siano cessati i motivi che hanno
 determinato l’arresto. Gli si può far obbligo d’impegnarsi per iscritto di ottemperare
 a ogni citazione che gli fosse notificata nel luogo da lui designato.
-
-60
-
-Nuovo testo giusta il n. I della LF del 22 dic. 2001, in vigore dal 1° gen. 2002
-(RU 2001 3308 3314; FF 1998 1095).
-
-13
-
-312.0
-
-Procedura penale federale
-
 Art. 51
-1 La Corte dei reclami penali61 deve essere informata di ogni arresto o di ogni rilascio in libertà ordinato nel corso dell’istruzione preparatoria.
+1 La Corte dei reclami penali65 deve essere informata di ogni arresto o di ogni rila-
+
+scio in libertà ordinato nel corso dell’istruzione preparatoria.
 2 Se intende mantenere oltre 14 giorni il carcere preventivo ordinato in applicazione
 
 dell’articolo 44 numero 2, il giudice istruttore, prima della scadenza di questo termine, deve presentare alla Corte dei reclami penali la richiesta di proroga
-dell’arresto.62
+dell’arresto.66
 3 Le presenti disposizioni si applicano anche nella procedura delle indagini per ogni
 
 carcere preventivo ordinato esclusivamente a causa di pericolo di collusione (art. 44
-n. 2).63
+n. 2).67
+
+65
+
+66
+67
+
+14
+
+Nuova espr. giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
+in vigore dal 1° apr. 2004 (RS 173.71). Di detta modifica é stato tenuto conto in tutto il
+presente testo.
+Nuovo testo giusta il n. I della LF del 22 dic. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3308 3314; FF 1998 1095).
+Introdotto dal n. I della LF del 22 dic. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3308 3314; FF 1998 1095).
+
+Organizzazione giudiziaria in materia penale
+
+312.0
+
 Art. 52
 1 L’imputato può, in ogni tempo, domandare di essere messo in libertà.
 2 Se il giudice istruttore o il procuratore generale respinge la domanda, l’imputato ha
 
-il diritto di reclamo alla Corte dei reclami penali...64.65
+il diritto di reclamo alla Corte dei reclami penali...68.69
 Art. 53
 L’imputato in arresto o in procinto d’essere incarcerato per sospetto di fuga può
 essere rimesso o lasciato in libertà purché presti una cauzione per garantire che si
@@ -758,30 +814,6 @@ mediante fideiussione dev’essere approvata dalla Corte dei reclami penali.
 Art. 55
 Nonostante la prestata cauzione, l’imputato è ricondotto in carcere se fa preparativi
 di fuga, se citato non compare senza sufficiente giustificazione, oppure se nuove circostanze rendono necessario il suo arresto. In questo caso la cauzione è svincolata.
-
-61
-
-62
-63
-64
-65
-
-14
-
-Nuova espr. giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
-in vigore dal 1° apr. 2004 (RS 173.71). Di detta modifica é stato tenuto conto in tutto il
-presente testo.
-Nuovo testo giusta il n. I della LF del 22 dic. 2001, in vigore dal 1° gen. 2002
-(RU 2001 3308 3314; FF 1998 1095).
-Introdotto dal n. I della LF del 22 dic. 2001, in vigore dal 1° gen. 2002
-(RU 2001 3308 3314; FF 1998 1095).
-Per. 2 abrogato dal n. I dell’O del 19 giu. 1992 (RU 1993 1993; FF 1990 III 1001).
-Nuovo testo giusta il n. 2 dell’all. al DPA, in vigore dal 1° gen. 1975 (RS 313.0).
-
-Organizzazione giudiziaria in materia penale
-
-312.0
-
 Art. 56
 Il fideiussore rimane liberato se ha dato notizia al giudice di un tentativo di fuga
 dell’imputato in tempo utile per renderne ancora possibile l’arresto.
@@ -793,6 +825,19 @@ Art. 58
 La cauzione diventa esigibile allorché l’imputato si sottrae al procedimento penale o
 all’espiazione della condanna a pena privativa della libertà dandosi alla fuga o
 tenendosi nascosto.
+
+68
+69
+
+Per. 2 abrogato dal n. I dell’O del 19 giu. 1992 (RU 1993 1993; FF 1990 III 1001).
+Nuovo testo giusta il n. 2 dell’all. al DPA, in vigore dal 1° gen. 1975 (RS 313.0).
+
+15
+
+312.0
+
+Procedura penale federale
+
 Art. 59
 La decisione circa lo svincolo o l’esigibilità della cauzione spetta all’autorità presso
 cui pende la causa o che ne sia stata investita da ultimo.
@@ -816,13 +861,6 @@ presunto colpevole se vi sia pericolo nel ritardo.
 
 emettere un ordine d’arresto. Questi interroga immediatamente il presunto colpevole
 e decide se debba essere incarcerato o messo in libertà.
-
-15
-
-312.0
-
-Procedura penale federale
-
 Art. 63
 1 Ha parimente il diritto di fermare un presunto colpevole ogni persona che sia
 
@@ -834,33 +872,48 @@ Se non è possibile eseguire l’ordine d’arresto, si ordinerà la ricerca del
 L’ordine d’arresto può essere pubblicato. Nella pubblicazione si dovrà designare
 l’imputato nel modo più esatto possibile, e si indicherà pure a chi debba essere condotto.
 
+16
+
+Organizzazione giudiziaria in materia penale
+
+312.0
+
 IX. Del sequestro, delle perquisizioni, della confisca e della
-sorveglianza66
+sorveglianza70
 Art. 65
 1 Gli oggetti che possono avere importanza come mezzi di prova devono essere
 
 sequestrati e posti in luogo sicuro o contrassegnati. Il loro detentore è tenuto a consegnarli a richiesta dell’autorità competente. Parimenti si possono sequestrare oggetti e
-beni patrimoniali sottostanti presumibilmente a confisca.67
+beni patrimoniali sottostanti presumibilmente a confisca.71
 2 Trattandosi di fondi, alle stesse condizioni può essere ordinato un blocco del regi-
 
-stro fondiario; il blocco è iscritto nel registro fondiario.68
-Art. 6669
+stro fondiario; il blocco è iscritto nel registro fondiario.72
+Art. 6673
 1 Alla sorveglianza della corrispondenza postale e del traffico delle telecomunica-
 
-zioni si applica la legge federale del 6 ottobre 200070 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni.
+zioni si applica la legge federale del 6 ottobre 200074 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni.
 2 Il giudice istruttore e, prima dell’avvio dell’istruzione preliminare, il procuratore
 generale possono ordinare l’impiego di apparecchi tecnici di sorveglianza (art. 179bis
-segg. CP71). Per le condizioni e la procedura si applica per analogia la legge federale
+segg. CP75). Per le condizioni e la procedura si applica per analogia la legge federale
+del 6 ottobre 2000 sulla sorveglianza della corrispondenza postale e del traffico delle
+telecomunicazioni.
 
-66
-67
-68
-69
+Art. 66bis a 66quater 76
+Art. 66quinquies 77
+Art. 67
+1 Se è probabile che in un’abitazione o in altri locali si trovi nascosto l’imputato o
 
+che vi si possano rintracciare elementi di prova o tracce del reato, il giudice dispone
 70
 71
+72
+73
 
-16
+74
+75
+76
+
+77
 
 Nuovo testo giusta il n. I della LF del 23 mar. 1979 sulla protezione della sfera segreta
 personale, in vigore dal 1° ott. 1979 (RU 1979 1170 1179; FF 1976 I 479, II 1545).
@@ -873,20 +926,20 @@ corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1°
 (RS 780.1).
 RS 780.1
 RS 311.0
+Introdotti dal n. I della LF del 23 mar. 1979 sulla protezione della sfera segreta personale,
+(RU 1979 1170; FF 1976 I 479, II 1545). Abrogati dal n. 2 dell’all. alla LF del 6 ott. 2000
+sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni
+(RS 780.1).
+Introdotto dal n. 15 dell’all. alla LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413).
+Abrogato dal n. 2 dell’all. alla LF del 6 ott. 2000 sulla sorveglianza della corrispondenza
+postale e del traffico delle telecomunicazioni (RS 780.1).
 
-Organizzazione giudiziaria in materia penale
+17
 
 312.0
 
-del 6 ottobre 2000 sulla sorveglianza della corrispondenza postale e del traffico delle
-telecomunicazioni.
+Procedura penale federale
 
-Art. 66bis a 66quater 72
-Art. 66quinquies 73
-Art. 67
-1 Se è probabile che in un’abitazione o in altri locali si trovi nascosto l’imputato o
-
-che vi si possano rintracciare elementi di prova o tracce del reato, il giudice dispone
 la perquisizione domiciliare. In caso di necessità, l’imputato può essere sottoposto ad
 una perquisizione personale.
 2 Il giudice può affidare la perquisizione ad un funzionario della polizia giudiziaria
@@ -912,55 +965,39 @@ supporre che contengano scritti importanti per l’istruzione.
 contenuto prima della perquisizione. S’egli si oppone alla perquisizione, le carte
 vengono suggellate e poste in luogo sicuro. In questo caso, la decisione sull’ammissibilità di essa spetta alla Corte dei reclami penali fino al dibattimento e al tribunale
 durante il dibattimento.
-72
-
-73
-
-Introdotti dal n. I della LF del 23 mar. 1979 sulla protezione della sfera segreta personale,
-(RU 1979 1170; FF 1976 I 479, II 1545). Abrogati dal n. 2 dell’all. alla LF del 6 ott. 2000
-sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni
-(RS 780.1).
-Introdotto dal n. 15 dell’all. alla LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413).
-Abrogato dal n. 2 dell’all. alla LF del 6 ott. 2000 sulla sorveglianza della corrispondenza
-postale e del traffico delle telecomunicazioni (RS 780.1).
-
-17
-
-312.0
-
-Procedura penale federale
-
 Art. 70
 Gli oggetti sequestrati o custoditi in luogo sicuro devono venire inventariati esattamente. Copia dell’inventario è consegnata agli interessati. Gli oggetti custoditi in
 luogo sicuro sono contrassegnati da un sigillo ufficiale od in altro modo.
-Art. 7174
+Art. 7178
 Prima che sia aperta l’istruzione preparatoria, il procuratore generale o gli agenti
 della polizia giudiziaria che ne hanno la competenza in virtù della legislazione cantonale possono ordinare un sequestro o una perquisizione.
-Art. 7275
+
+78
+
+18
+
+Abrogato dall’art. 398 cpv. 2 lett. o CP (RS 311.01). Nuovo testo giusta il n. I della LF del
+23 mar. 1979 sulla protezione della sfera segreta personale, in vigore dal 1° ott. 1979
+(RU 1979 1170 1179; FF 1976 I 479, II 1545).
+
+Organizzazione giudiziaria in materia penale
+
+312.0
+
+Art. 7279
 Art. 73
 1 Quando le investigazioni sono sospese, la competenza per la confisca di oggetti e
 
 valori spetta al procuratore generale. Egli comunica all’interessato la decisione per
-scritto, con indicazione sommaria dei motivi.76
+scritto, con indicazione sommaria dei motivi.80
 2 La decisione di confisca è impugnabile, entro 10 giorni, con ricorso alla Corte dei
 
-reclami penali77
+reclami penali81
 
-IXbis.78 Della perquisizione, dell’esame medico e delle misure
+IXbis.82 Della perquisizione, dell’esame medico e delle misure
 d’identificazione delle persone
-Art. 73bis 79
+Art. 73bis 83
 1 La polizia giudiziaria può perquisire una persona, se:
-
-74
-
-75
-76
-77
-
-78
-79
-
-18
 
 a.
 
@@ -974,9 +1011,31 @@ sicuro;
 c.
 
 è indispensabile per l’accertamento dell’identità; o
-Abrogato dall’art. 398 cpv. 2 lett. o CP (RS 311.01). Nuovo testo giusta il n. I della LF del
-23 mar. 1979 sulla protezione della sfera segreta personale, in vigore dal 1° ott. 1979
-(RU 1979 1170 1179; FF 1976 I 479, II 1545).
+
+d.
+
+la persona si trova manifestamente in uno stato che le impedisce di intendere
+e di volere e la perquisizione è indispensabile alla sua protezione.
+
+2 La polizia giudiziaria può perquisire una persona al fine di ricercare armi, utensili
+
+pericolosi o materiale esplosivo se, date le circostanze, lo esige la sicurezza degli
+agenti di polizia o dei terzi.
+3 La perquisizione deve essere attuata da una persona dello stesso sesso o da un
+
+medico, eccetto che tale misura non possa essere differita.
+Art. 73ter 84
+1 Il giudice può ordinare l’esame fisico o psichico dell’imputato, ove sia necessario
+
+per:
+79
+80
+81
+
+82
+83
+84
+
 Abrogato dal n. 2 dell’all. alla LF del 6 ott. 2000 sulla sorveglianza della corrispondenza
 postale e del traffico delle telecomunicazioni (RS 780.1).
 Nuovo testo giusta il n. I della LF del 23 mar. 1979 sulla protezione della sfera segreta
@@ -989,27 +1048,15 @@ Introdotto dal n. I della LF del 19 giu. 1992, in vigore dal 1° lug. 1993
 (RU 1993 1993 1998; FF 1990 III 1001).
 Introdotto dal n. I della LF del 19 giu. 1992, in vigore dal 1° lug. 1993
 (RU 1993 1993 1998; FF 1990 III 1001).
+Introdotto dal n. I della LF del 19 giu. 1992, in vigore dal 1° lug. 1993
+(RU 1993 1993 1998; FF 1990 III 1001).
 
-Organizzazione giudiziaria in materia penale
-
-d.
+19
 
 312.0
 
-la persona si trova manifestamente in uno stato che le impedisce di intendere
-e di volere e la perquisizione è indispensabile alla sua protezione.
+Procedura penale federale
 
-2 La polizia giudiziaria può perquisire una persona al fine di ricercare armi, utensili
-
-pericolosi o materiale esplosivo se, date le circostanze, lo esige la sicurezza degli
-agenti di polizia o dei terzi.
-3 La perquisizione deve essere attuata da una persona dello stesso sesso o da un
-
-medico, eccetto che tale misura non possa essere differita.
-Art. 73ter 80
-1 Il giudice può ordinare l’esame fisico o psichico dell’imputato, ove sia necessario
-
-per:
 a.
 
 accertare i fatti; o
@@ -1019,7 +1066,7 @@ b.
 rilevare la capacità di discernimento, l’idoneità a partecipare a dibattimenti o
 a sopportare una detenzione, oppure la necessità di prendere un provvedimento.
 
-2 Nella procedura delle indagini preliminari della polizia giudiziaria81, compete al
+2 Nella procedura delle indagini preliminari della polizia giudiziaria85, compete al
 procuratore generale della Confederazione ordinare un esame fisico o psichico.
 3 Una persona non imputata può essere esaminata contro il proprio volere soltanto se
 
@@ -1031,13 +1078,8 @@ pregiudizio.
 5 In caso di grave indizio di reato, la polizia giudiziaria può ordinare un prelievo di
 
 sangue o di urina.
-Art. 73quater 82
+Art. 73quater 86
 La polizia giudiziaria può sottoporre a misure d’identificazione:
-
-80
-81
-82
-
 a.
 
 l’imputato, se lo esige l’assunzione delle prove;
@@ -1046,29 +1088,42 @@ b.
 
 altre persone, onde chiarire l’origine di tracce.
 
-Introdotto dal n. I della LF del 19 giu. 1992, in vigore dal 1° lug. 1993
-(RU 1993 1993 1998; FF 1990 III 1001).
+X. Dei testimoni e delle vittime87
+Art. 74
+Di regola, nessuno può sottrarsi all’obbligo di testimoniare.
+Art. 7588
+Possono rifiutare di testimoniare:
+a.89 il coniuge, anche se divorziato, il partner registrato, anche se l’unione domestica registrata è stata sciolta, o la persona che convive di fatto con l’imputato;
+
+85
+86
+87
+88
+
+89
+
+20
+
 Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
 Introdotto dal n. I della LF del 19 giu. 1992, in vigore dal 1° lug. 1993
 (RU 1993 1993 1998; FF 1990 III 1001).
+Nuovo testo giusta il n. 2 dell’all. della LF del 4 ott. 1991 concernente l’aiuto alle vittime
+di reati, in vigore dal 1° gen. 1993 (RS 312.5).
+Nuovo testo giusta il n. I 3 della LF del 23 giu. 2000 concernente l’adeguamento della
+legislazione federale alla garanzia del segreto redazionale, in vigore dal 1° feb. 2001
+(RU 2001 118 120; FF 1999 6784).
+Nuovo testo giusta il n. 19 dell’all. alla L del 18 giu. 2004 sull’unione domestica
+registrata, in vigore dal 1° gen. 2007 (RS 211.231).
 
-19
+Organizzazione giudiziaria in materia penale
 
 312.0
 
-Procedura penale federale
-
-X. Dei testimoni e delle vittime83
-Art. 74
-Di regola, nessuno può sottrarsi all’obbligo di testimoniare.
-Art. 7584
-Possono rifiutare di testimoniare:
-a.85 il coniuge, anche se divorziato, il partner registrato, anche se l’unione domestica registrata è stata sciolta, o la persona che convive di fatto con l’imputato;
-abis.86 i parenti e gli affini dell’imputato in linea retta, i fratelli e le sorelle, i
+abis.90 i parenti e gli affini dell’imputato in linea retta, i fratelli e le sorelle, i
 cognati e le cognate;
 b.
 
-le persone nei confronti delle quali, secondo l’articolo 27bis del Codice penale87, non possono essere inflitte pene né presi provvedimenti processuali qualora rifiutino di testimoniare.
+le persone nei confronti delle quali, secondo l’articolo 27bis del Codice penale91, non possono essere inflitte pene né presi provvedimenti processuali qualora rifiutino di testimoniare.
 
 Art. 76
 1 Il giudice deve avvertire il testimonio della facoltà di rifiutare di deporre, facendo
@@ -1084,30 +1139,6 @@ Art. 78
 Nessun funzionario può, senza il consenso dell’autorità da cui dipende, essere interrogato come testimonio intorno ad un segreto d’ufficio o essere obbligato a produrre
 documenti ufficiali. Sono del resto applicabili a questo proposito le disposizioni del
 diritto amministrativo federale e cantonale.
-83
-84
-
-85
-86
-87
-
-20
-
-Nuovo testo giusta il n. 2 dell’all. della LF del 4 ott. 1991 concernente l’aiuto alle vittime
-di reati, in vigore dal 1° gen. 1993 (RS 312.5).
-Nuovo testo giusta il n. I 3 della LF del 23 giu. 2000 concernente l’adeguamento della
-legislazione federale alla garanzia del segreto redazionale, in vigore dal 1° feb. 2001
-(RU 2001 118 120; FF 1999 6784).
-Nuovo testo giusta il n. 19 dell’all. alla L del 18 giu. 2004 sull’unione domestica
-registrata, in vigore dal 1° gen. 2007 (RS 211.231).
-Introdotta dal n. 19 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata,
-in vigore dal 1° gen. 2007 (RS 211.231).
-RS 311.0
-
-Organizzazione giudiziaria in materia penale
-
-312.0
-
 Art. 79
 Il testimonio può rifiutare di deporre su domande la cui risposta potrebbe esporre lui
 stesso od uno dei suoi prossimi congiunti, nel senso dell’articolo 75, a procedimento
@@ -1119,6 +1150,20 @@ delle conseguenze legali della mancata comparizione.
 Art. 81
 Ciascun testimonio dev’essere sentito fuori della presenza degli altri. Può essere
 messo a confronto con altri testimoni o con l’imputato.
+
+90
+91
+
+Introdotta dal n. 19 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata,
+in vigore dal 1° gen. 2007 (RS 211.231).
+RS 311.0. Ora: secondo art. 28a.
+
+21
+
+312.0
+
+Procedura penale federale
+
 Art. 82
 Il giudice avverte il testimonio dell’obbligo di dire la verità in tutta coscienza e di
 nulla dissimulare; gli rammenta le conseguenze del rifiuto di testimoniare e le pene
@@ -1146,13 +1191,6 @@ rifiutare la sua deposizione.
 afferma che in un caso determinato sia stata pronunciata una pena non radiata dal
 casellario giudiziario, il giudice può interrogare a questo proposito il testimonio, ove
 lo reputi indispensabile per valutare la sua credibilità.
-
-21
-
-312.0
-
-Procedura penale federale
-
 Art. 85
 1 Il testimonio deve fare oralmente un’esposizione continuata distinguendo esatta-
 
@@ -1172,12 +1210,19 @@ Art. 86
 1 Il tribunale, d’ufficio o a domanda di parte, può costringere il testimonio a confer-
 
 mare la sua deposizione con giuramento o, se lo chiede, con affermazione solenne.
+
+22
+
+Organizzazione giudiziaria in materia penale
+
+312.0
+
 2 Per il giuramento la formula che il presidente legge al testimonio è la seguente:
 
-«Giuro d’aver detto in tutta coscienza la pura verità e di non aver nulla dissimulato».88
+«Giuro d’aver detto in tutta coscienza la pura verità e di non aver nulla dissimulato».92
 3 Dopo di ciò il testimonio alzando la mano destra pronuncia le parole:
 
-«Lo giuro, così come è vero che desidero che Dio mi sia propizio».89
+«Lo giuro, così come è vero che desidero che Dio mi sia propizio».93
 4 Per l’affermazione solenne la formula che il presidente legge al testimonio è la
 
 seguente: «Consapevole del mio dovere di dire la verità, affermo che la mia deposizione è sincera e senza reticenze».
@@ -1207,19 +1252,6 @@ Art. 87
 Di regola, i testimoni non sono obbligati a confermare con giuramento o affermazione solenne la loro deposizione se non al dibattimento. Possono essere costretti a
 farlo in precedenza quando sia presumibile che tornerà impossibile o particolarmente
 difficile procedere al loro interrogatorio durante il dibattimento.
-
-88
-89
-
-22
-
-Nei testi tedesco e francese i cpv. 2 e 3 costituiscono un solo capoverso.
-Nei testi tedesco e francese i cpv. 2 e 3 costituiscono un solo capoverso.
-
-Organizzazione giudiziaria in materia penale
-
-312.0
-
 Art. 88
 1 Il giudice può far arrestare fino a ventiquattro ore il testimonio che senza motivo
 
@@ -1230,11 +1262,28 @@ solenne la sua deposizione. L’arresto cessa tosto che lo scopo ne sia consegui
 confermare con giuramento o affermazione solenne la sua deposizione, il giudice lo
 punisce con una multa disciplinare fino a trecento franchi o con l’arresto fino a dieci
 giorni. Il testimonio deve pagare le spese cagionate dal suo rifiuto.
-Art. 88bis 90
+Art. 88bis 94
 La protezione e i diritti della vittima sono disciplinati dalle disposizioni degli articoli
-da 5 a 7, 8 capoverso 2 e 10 della legge federale del 4 ottobre 199191 concernente
+da 5 a 7, 8 capoverso 2 e 10 della legge federale del 4 ottobre 199195 concernente
 l’aiuto alle vittime di reati.
-Art. 88ter 92
+92
+93
+94
+95
+
+Nei testi tedesco e francese i cpv. 2 e 3 costituiscono un solo capoverso.
+Nei testi tedesco e francese i cpv. 2 e 3 costituiscono un solo capoverso.
+Introdotto dal n. 2 dell’all. della LF del 4 ott. 1991 concernente l’aiuto alle vittime di
+reati, in vigore dal 1° gen. 1993 (RS 312.5).
+RS 312.5
+
+23
+
+312.0
+
+Procedura penale federale
+
+Art. 88ter 96
 1 Il procuratore generale può interrogare i testimoni prima dell’apertura dell’istru-
 
 zione preparatoria.
@@ -1257,24 +1306,9 @@ Art. 90
 esatta dell’oggetto ispezionato.
 2 Occorrendo, il processo verbale sarà corredato di disegni, piani e fotografie.
 
-90
-91
-92
-
-Introdotto dal n. 2 dell’all. della LF del 4 ott. 1991 concernente l’aiuto alle vittime di
-reati, in vigore dal 1° gen. 1993 (RS 312.5).
-RS 312.5
-Introdotto dal n. I della LF del 22 dic. 2001, in vigore dal 1° gen. 2002
-(RU 2001 3308 3314; FF 1998 1095).
-
-23
-
-312.0
-
-Procedura penale federale
-
 Art. 91
 1 Ogni qualvolta l’opera di periti possa contribuire a far luce sulle circostanze della
+
 causa, il giudice ordina una perizia.
 2 Si assumeranno dei periti, quando esistano dubbi sulla responsabilità dell’imputato.
 
@@ -1287,6 +1321,18 @@ quando le circostanze lo esigano, il giudice può rendere obbligatorio l’uffic
 perito.
 Art. 93
 I periti promettono di prestare la loro opera secondo scienza e coscienza.
+
+96
+
+24
+
+Introdotto dal n. I della LF del 22 dic. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3308 3314; FF 1998 1095).
+
+Organizzazione giudiziaria in materia penale
+
+312.0
+
 Art. 94
 1 Il giudice designa l’oggetto della perizia.
 2 Egli può permettere ai periti di esaminare gli atti e autorizzarli, per chiarire le cir-
@@ -1304,14 +1350,8 @@ tazioni o nelle loro conclusioni o se le loro constatazioni o le loro relazioni 
 incomplete, ordinare, d’ufficio o a richiesta di parte, nuove indagini o una nuova
 perizia da eseguirsi dai medesimi periti o da altri.
 
-24
-
-Organizzazione giudiziaria in materia penale
-
-312.0
-
 XII. Della lingua da usarsi nel dibattimento
-Art. 9793
+Art. 9797
 1 Il dibattimento davanti alla Corte penale si svolge nella lingua dell’imputato, se
 
 questi parla tedesco, francese o italiano. Se vi sono più imputati o nei casi dubbi
@@ -1327,12 +1367,23 @@ un interprete. Le dichiarazioni o deposizioni importanti sono inserite nel proce
 verbale anche nella lingua in cui sono state fatte.
 2 Per i sordi e per i muti si chiama un interprete se la scrittura non basta.
 
-XIII.94 Della ricusazione, dei termini, della restituzione e degli atti
+97
+
+Nuovo testo giusta il n. I 3 della LF dell’8 ott. 1999 concernente la soppressione delle
+Assise federali, in vigore dal 1° mar. 2000 (RU 2000 505 511; FF 1999 6784).
+
+25
+
+312.0
+
+Procedura penale federale
+
+XIII.98 Della ricusazione, dei termini, della restituzione e degli atti
 scritti
 Art. 99
 1 La ricusazione di giudici e cancellieri, come pure i termini e la restituzione per
 
-inosservanza di termine sono retti dalla legge del 17 giugno 200595 sul Tribunale
+inosservanza di termine sono retti dalla legge del 17 giugno 200599 sul Tribunale
 federale.
 2 Le disposizioni sulla ricusazione di giudici e cancellieri si applicano anche al
 procuratore generale della Confederazione, ai giudici istruttori federali e ai loro
@@ -1342,22 +1393,6 @@ cancellieri, ai periti, ai traduttori e agli interpreti.
 il recapito elettronico di atti scritti al Tribunale penale federale fa stato
 l’articolo 42 capoverso 4 della legge del 17 giugno 2005 sul Tribunale federale. Il
 formato è stabilito dal regolamento del Tribunale federale.
-
-93
-94
-95
-
-Nuovo testo giusta il n. I 3 della LF dell’8 ott. 1999 concernente la soppressione delle
-Assise federali, in vigore dal 1° mar. 2000 (RU 2000 505 511; FF 1999 6784).
-Nuovo testo giusta il n. 10 dell’all. alla LF del 17 giu. 2005 sul Tribunale federale,
-in vigore dal 1° gen. 2007 (RS 173.110).
-RS 173.110
-
-25
-
-312.0
-
-Procedura penale federale
 
 Capo secondo: Procedura
 I. Delle indagini preliminari della polizia giudiziaria
@@ -1371,14 +1406,38 @@ blico della Confederazione o a un agente della polizia giudiziaria. Ne deve esse
 steso processo verbale.
 3 Se non vi è motivo per l’apertura di una procedura delle indagini, il procuratore
 
-generale decide di non dare seguito alla denunzia.96
-4 Ne devono essere informati la persona denunciata, se è nota, e il denunciante.97
+generale decide di non dare seguito alla denunzia.100
+4 Ne devono essere informati la persona denunciata, se è nota, e il denunciante.101
 5 La decisione è notificata alla vittima ai sensi dell’articolo 2 della legge federale del
-4 ottobre 199198 concernente l’aiuto alle vittime di reati. La vittima può impugnare la
+4 ottobre 1991102 concernente l’aiuto alle vittime di reati. La vittima può impugnare la
 decisione, entro dieci giorni, con ricorso alla Corte dei reclami penali del Tribunale
-penale federale.99
+penale federale.103
 
-Art. 101100
+98
+99
+100
+101
+102
+103
+
+26
+
+Nuovo testo giusta il n. 10 dell’all. alla LF del 17 giu. 2005 sul Tribunale federale,
+in vigore dal 1° gen. 2007 (RS 173.110).
+RS 173.110
+Introdotto dal n. I della LF del 22 dic. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3308 3314; FF 1998 1095).
+Introdotto dal n. I della LF del 22 dic. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3308 3314; FF 1998 1095).
+RS 312.5
+Introdotto dal n. I della LF del 22 dic. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3308 3314; FF 1998 1095).
+
+Organizzazione giudiziaria in materia penale
+
+312.0
+
+Art. 101104
 1 In caso di sufficiente sospetto di reati di competenza della giurisdizione federale, il
 
 procuratore generale ordina per scritto l’apertura della procedura delle indagini.
@@ -1389,41 +1448,17 @@ le tracce dei reati e le prove e prendono gli altri provvedimenti indifferibili.
 3 Se il reato è punibile soltanto a querela di parte, dev’esserne attesa la presenta-
 
 zione; sono fatti salvi i provvedimenti conservativi urgenti.
-Art. 101bis 101
+Art. 101bis 105
 La polizia giudiziaria può richiedere informazioni orali o scritte o interrogare persone tenute a dare informazioni. Chi ha il diritto di rifiutare la testimonianza deve
 prima essere avvertito della facoltà di non deporre.
-
-96
-
-Introdotto dal n. I della LF del 22 dic. 2001, in vigore dal 1° gen. 2002
-(RU 2001 3308 3314; FF 1998 1095).
-97
-Introdotto dal n. I della LF del 22 dic. 2001, in vigore dal 1° gen. 2002
-(RU 2001 3308 3314; FF 1998 1095).
-98
-RS 312.5
-99
-Introdotto dal n. I della LF del 22 dic. 2001, in vigore dal 1° gen. 2002
-(RU 2001 3308 3314; FF 1998 1095).
-100 Nuovo testo giusta il n. I della LF del 22 dic. 2001, in vigore dal 1° gen. 2002
-(RU 2001 3308 3314; FF 1998 1095).
-101 Introdotto dal n. I della LF del 19 giu. 1992, in vigore dal 1° lug. 1993
-(RU 1993 1993 1998; FF 1990 III 1001).
-
-26
-
-Organizzazione giudiziaria in materia penale
-
-312.0
-
-Art. 102102
+Art. 102106
 1 L’imputato e la parte lesa possono chiedere al procuratore generale di procedere ad
 
 atti d’indagini.
 2 Il procuratore generale decide circa le richieste. Sono fatti salvi gli articoli 18
 
-capoversi 1 e 2 e 18bis capoverso 1.103
-Art. 102bis 104
+capoversi 1 e 2 e 18bis capoverso 1.107
+Art. 102bis 108
 1 Ogni persona può chiedere al Ministero pubblico della Confederazione quali dati
 
 che la concernono sono trattati dalla polizia giudiziaria.
@@ -1444,25 +1479,19 @@ lo esigono interessi preponderanti di un terzo.
 
 3 Ogni persona interessata può esigere che la polizia giudiziaria rettifichi dati ine-
 
-satti105.
-4 La prova dell’esattezza dei dati dev’essere fornita dalla polizia giudiziaria. Se non
+satti109.
 
-può essere provata né l’esattezza né l’inesattezza, ne vien fatta menzione negli atti.
-Art. 102ter 106
-Se il procuratore generale della Confederazione respinge una domanda d’informazione, rettifica o distruzione, il richiedente può impugnare entro dieci giorni la decisione con ricorso alla Corte dei reclami penali del Tribunale penale federale.
-Art. 102quater 107
-1 Prima che sia aperta l’istruzione preparatoria, i dati risultanti dalla procedura delle
-
-indagini preliminari della polizia giudiziaria possono essere comunicati alle autorità
-e agli organi seguenti:
-
-102
-103
 104
 105
 106
 107
+108
+109
 
+Nuovo testo giusta il n. I della LF del 22 dic. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3308 3314; FF 1998 1095).
+Introdotto dal n. I della LF del 19 giu. 1992, in vigore dal 1° lug. 1993
+(RU 1993 1993 1998; FF 1990 III 1001).
 Nuovo testo giusta il n. I della LF del 22 dic. 2001, in vigore dal 1° gen. 2002
 (RU 2001 3308 3314; FF 1998 1095).
 Nuovo testo giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
@@ -1470,10 +1499,6 @@ in vigore dal 1° apr. 2004 (RS 173.71).
 Introdotto dal n. I della LF del 19 giu. 1992, in vigore dal 1° lug. 1993
 (RU 1993 1993 1998; FF 1990 III 1001).
 Testo rettificato dalla commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
-Introdotto dal n. I della LF del 19 giu. 1992, in vigore dal 1° lug. 1993
-(RU 1993 1993 1998; FF 1990 III 1001).
-Introdotto dal n. I della LF del 19 giu. 1992, in vigore dal 1° lug. 1993
-(RU 1993 1993 1998; FF 1990 III 1001).
 
 27
 
@@ -1481,6 +1506,16 @@ Introdotto dal n. I della LF del 19 giu. 1992, in vigore dal 1° lug. 1993
 
 Procedura penale federale
 
+4 La prova dell’esattezza dei dati dev’essere fornita dalla polizia giudiziaria. Se non
+
+può essere provata né l’esattezza né l’inesattezza, ne vien fatta menzione negli atti.
+Art. 102ter 110
+Se il procuratore generale della Confederazione respinge una domanda d’informazione, rettifica o distruzione, il richiedente può impugnare entro dieci giorni la decisione con ricorso alla Corte dei reclami penali del Tribunale penale federale.
+Art. 102quater 111
+1 Prima che sia aperta l’istruzione preparatoria, i dati risultanti dalla procedura delle
+
+indagini preliminari della polizia giudiziaria possono essere comunicati alle autorità
+e agli organi seguenti:
 a.
 
 al Consiglio federale;
@@ -1488,7 +1523,7 @@ al Consiglio federale;
 b.
 
 agli organi di polizia giudiziaria, alle autorità giudiziarie nonché ad altre
-autorità amministrative federali e cantonali incaricate di compiti di polizia108,
+autorità amministrative federali e cantonali incaricate di compiti di polizia112,
 se essi hanno bisogno dei dati per un procedimento;
 
 c.
@@ -1499,11 +1534,11 @@ d.
 
 agli organi di polizia giudiziaria e ad altri organi amministrativi incaricati di
 compiti di polizia degli Stati esteri, nell’ambito dell’articolo 19 della legge
-federale del 19 giugno 1992109 sulla protezione dei dati;
+federale del 19 giugno 1992113 sulla protezione dei dati;
 
 e.
 
-all’Incaricato federale della protezione dei dati e della trasparenza110;
+all’Incaricato federale della protezione dei dati e della trasparenza114;
 
 f.
 
@@ -1522,10 +1557,32 @@ assistenza giudiziaria (art. 27 cpv. 2 e 3).
 3 Dati possono essere comunicati ad altre autorità o a persone private al fine di pre-
 
 venire un pericolo imminente.
+
+110
+111
+112
+113
+114
+
+28
+
+Introdotto dal n. I della LF del 19 giu. 1992, in vigore dal 1° lug. 1993
+(RU 1993 1993 1998; FF 1990 III 1001).
+Introdotto dal n. I della LF del 19 giu. 1992, in vigore dal 1° lug. 1993
+(RU 1993 1993 1998; FF 1990 III 1001).
+Testo rettificato dalla commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
+RS 235.1
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+
+Organizzazione giudiziaria in materia penale
+
+312.0
+
 4 Sono salve le disposizioni in materia d’assistenza giudiziaria contenute in altre
 
 leggi in senso formale giusta l’articolo 3 lettera k della legge federale del 19 giugno
-1992111 sulla protezione dei dati.
+1992115 sulla protezione dei dati.
 Art. 103
 1 Le operazioni della polizia giudiziaria, particolarmente gli arresti e le perquisizioni,
 sono soggette alle disposizioni della presente legge, anche quando esse siano eseguite dalla polizia cantonale.
@@ -1533,26 +1590,7 @@ sono soggette alle disposizioni della presente legge, anche quando esse siano es
 2 Il diritto dell’imputato arrestato di conferire col proprio difensore e il diritto di
 
 partecipare all’assunzione di prove sono retti dai principi applicabili all’istruzione
-preparatoria (art. 116–118).112
-
-108
-109
-110
-
-Testo rettificato dalla commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
-RS 235.1
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
-111 RS 235.1
-112 Nuovo testo giusta il n. I della LF del 22 dic. 2001, in vigore dal 1° gen. 2002
-(RU 2001 3308 3314; FF 1998 1095).
-
-28
-
-Organizzazione giudiziaria in materia penale
-
-312.0
-
+preparatoria (art. 116–118).116
 Art. 104
 1 Il procuratore generale dirige le indagini preliminari.
 2 Gli agenti della polizia giudiziaria gli fanno immediatamente rapporto, in via di
@@ -1562,56 +1600,32 @@ Art. 105
 Se si tratta di reati politici, la risoluzione per promuovere l’azione giudiziaria spetta
 al Consiglio federale. Fino a questa risoluzione, il procuratore generale prende, in
 unione cogli agenti della polizia giudiziaria, le misure provvisionali necessarie.
-Art. 105bis 113
+Art. 105bis 117
 1 Gli atti della polizia giudiziaria possono essere impugnati con ricorso al procuratore
 
 generale.
 2 Gli atti e le omissioni del procuratore generale possono essere impugnati con
 
 ricorso alla Corte dei reclami penali secondo le prescrizioni procedurali degli articoli
-214–219.114
-3 ...115
+214–219.118
+3 ...119
 
 Art. 106
 1 Se non vi sono ragioni per aprire l’istruzione preparatoria, il procuratore generale
 
 sospende le indagini. L’imputato deve essere informato della sospensione. Si può
 rinunciare alla notifica soltanto se:
-a.
-
-il perseguimento penale o altri importanti interessi pubblici lo esigano, o
-
-b.
-
-terze persone siano altrimenti esposte a grave pericolo.116
-
-1bis Notifica parimenti questa sospensione alla parte lesa e alla vittima di un reato
-secondo l’articolo 2 della legge federale del 4 ottobre 1991117 concernente l’aiuto
-alle vittime di reati. Contro la sospensione delle indagini la parte lesa e la vittima
-possono ricorrere entro dieci giorni alla Corte dei reclami penali del Tribunale penale
-federale.118
-2 Le spese straordinarie cagionate dalle dette indagini vanno a carico della cassa
-
-federale. Il Dipartimento federale di giustizia e polizia decide le contestazioni.
-
-113
-114
 115
 116
-117
-118
 
-Introdotto dal n. I della LF del 19 giu. 1992, in vigore dal 1° lug. 1993
-(RU 1993 1993 1998; FF 1990 III 1001).
+RS 235.1
 Nuovo testo giusta il n. I della LF del 22 dic. 2001, in vigore dal 1° gen. 2002
 (RU 2001 3308 3314; FF 1998 1095).
-Abrogato dal n. I della LF del 22 dic. 2001 (RU 2001 3308; FF 1998 1095).
-Nuovo testo giusta il n. I della LF del 19 giu. 1992, in vigore dal 1° lug. 1993
+117 Introdotto dal n. I della LF del 19 giu. 1992, in vigore dal 1° lug. 1993
 (RU 1993 1993 1998; FF 1990 III 1001).
-RS 312.5
-Introdotto dal n. 2 dell’all. della LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati
-(RS 312.5). Nuovo testo giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale
-federale, in vigore dal 1° apr. 2004 (RS 173.71).
+118 Nuovo testo giusta il n. I della LF del 22 dic. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3308 3314; FF 1998 1095).
+119 Abrogato dal n. I della LF del 22 dic. 2001 (RU 2001 3308; FF 1998 1095).
 
 29
 
@@ -1619,10 +1633,25 @@ federale, in vigore dal 1° apr. 2004 (RS 173.71).
 
 Procedura penale federale
 
-Art. 107119
+a.
+
+il perseguimento penale o altri importanti interessi pubblici lo esigano, o
+
+b.
+
+terze persone siano altrimenti esposte a grave pericolo.120
+
+1bis Notifica parimenti questa sospensione alla parte lesa e alla vittima di un reato
+secondo l’articolo 2 della legge federale del 4 ottobre 1991121 concernente l’aiuto
+alle vittime di reati. Contro la sospensione delle indagini la parte lesa e la vittima
+possono ricorrere entro dieci giorni alla Corte dei reclami penali del Tribunale penale
+federale.122
+2 ...123
+
+Art. 107124
 Se la causa compete alla giurisdizione cantonale o se il procuratore generale deferisce alle autorità cantonali l’istruzione e il giudizio di un caso di competenza della
 Corte penale, il procuratore generale trasmette gli atti all’autorità cantonale competente.
-Art. 107bis 120
+Art. 107bis 125
 1 Al termine della procedura federale o cantonale, il Ministero pubblico della Confederazione distrugge o archivia gli atti, nella misura in cui non debbano essere consegnati all’Archivio federale.
 2 Il Ministero pubblico della Confederazione può utilizzare gli atti archiviati presso i
 
@@ -1634,6 +1663,34 @@ chiarimenti.
 II. Dell’istruzione preparatoria
 Art. 108
 1 Il procuratore generale ordina al giudice istruttore di aprire l’istruzione preparatoria. Nella sua richiesta egli designa la persona dell’imputato e il reato di cui la
+
+120
+121
+122
+
+123
+124
+125
+
+30
+
+Nuovo testo giusta il n. I della LF del 19 giu. 1992, in vigore dal 1° lug. 1993
+(RU 1993 1993 1998; FF 1990 III 1001).
+RS 312.5
+Introdotto dal n. 2 dell’all. della LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati
+(RS 312.5). Nuovo testo giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale
+federale, in vigore dal 1° apr. 2004 (RS 173.71).
+Abrogato dal n. I della LF del 23 mar. 2007, con effetto dal 1° gen. 2008
+(RU 2007 6087 6088; FF 2006 3877).
+Nuovo testo giusta il n. I della LF del 22 dic. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3308 3314; FF 1998 1095).
+Introdotto dal n. I della LF del 19 giu. 1992, in vigore dal 1° lug. 1993
+(RU 1993 1993 1998; FF 1990 III 1001).
+
+Organizzazione giudiziaria in materia penale
+
+312.0
+
 s’incolpa. Comunica al giudice istruttore gli atti delle indagini preliminari e gli elementi di prova.
 2 Il procuratore generale può ordinare che l’istruzione sia aperta anche contro uno
 
@@ -1647,19 +1704,6 @@ Art. 110
 provoca una decisione della Corte dei reclami penali. Questa decide dopo aver udito
 il procuratore generale.
 2 Se si tratta di reati politici, la risoluzione del Consiglio federale ha effetto obbligatorio per il giudice istruttore.
-
-119
-
-Nuovo testo giusta il n. I della LF del 22 dic. 2001, in vigore dal 1° gen. 2002
-(RU 2001 3308 3314; FF 1998 1095).
-120 Introdotto dal n. I della LF del 19 giu. 1992, in vigore dal 1° lug. 1993
-(RU 1993 1993 1998; FF 1990 III 1001).
-
-30
-
-Organizzazione giudiziaria in materia penale
-
-312.0
 
 Art. 111
 Il giudice istruttore può, d’ufficio o a richiesta del procuratore generale, estendere
@@ -1683,28 +1727,22 @@ fossero suggerite dalla lettura.
 2 Se questa lettura fa nascere dubbi sull’esattezza del processo verbale, si deve procedere ad una nuova audizione.
 3 Se qualcuno ricusa di sottoscriversi, ne vien fatta menzione nel verbale con indicazione del motivo.
 
-Art. 115
-1 L’imputato, la parte lesa ed il procuratore generale possono chiedere al giudice
-
-istruttore di procedere a determinati atti d’istruzione.121 Lo stesso diritto spetta alla
-parte lesa nella misura necessaria per la tutela delle sue ragioni civili.
-2 Il giudice istruttore decide sulle richieste delle parti.
-
-Art. 116
-Il procuratore generale ha il diritto di esaminare gli atti. Quando lo scopo dell’istruzione non ne sia pregiudicato, il giudice istruttore può permettere l’esame degli atti
-al difensore ed all’imputato; a quest’ultimo, occorrendo, sotto sorveglianza.
-
-121
-
-Nuovo testo giusta il n. 2 dell’all. della LF del 4 ott. 1991 concernente l’aiuto alle vittime
-di reati, in vigore dal 1° gen. 1993 (RS 312.5).
-
 31
 
 312.0
 
 Procedura penale federale
 
+Art. 115
+1 L’imputato, la parte lesa ed il procuratore generale possono chiedere al giudice
+
+istruttore di procedere a determinati atti d’istruzione.126 Lo stesso diritto spetta alla
+parte lesa nella misura necessaria per la tutela delle sue ragioni civili.
+2 Il giudice istruttore decide sulle richieste delle parti.
+
+Art. 116
+Il procuratore generale ha il diritto di esaminare gli atti. Quando lo scopo dell’istruzione non ne sia pregiudicato, il giudice istruttore può permettere l’esame degli atti
+al difensore ed all’imputato; a quest’ultimo, occorrendo, sotto sorveglianza.
 Art. 117
 L’imputato detenuto è autorizzato a conferire a voce e per iscritto col proprio difensore. Il giudice istruttore può, in via eccezionale, limitare o far cessare per un tempo
 determinato queste comunicazioni quando l’interesse dell’istruzione lo esiga.
@@ -1714,6 +1752,7 @@ all’interrogatorio dell’imputato. Alle stesse condizioni può permettere all
 esser presenti all’assunzione di prove.
 Art. 119
 1 Quando il giudice istruttore reputa raggiunto lo scopo dell’istruzione preparatoria,
+
 fissa alle parti un termine entro il quale possono chiedere un completamento
 d’istruzione. Su queste richieste, decide egli stesso.
 2 Le parti hanno il diritto di prendere conoscenza degli atti completi; l’imputato,
@@ -1723,15 +1762,24 @@ occorrendo, sotto sorveglianza.
 done avviso alla Corte dei reclami penali e trasmettendo al procuratore generale gli
 atti accompagnati dal suo rapporto finale.
 
-III. Della desistenza dal procedimento e della messa in stato d’accusa122
-Art. 120123
+126
+
+32
+
+Nuovo testo giusta il n. 2 dell’all. della LF del 4 ott. 1991 concernente l’aiuto alle vittime
+di reati, in vigore dal 1° gen. 1993 (RS 312.5).
+
+Organizzazione giudiziaria in materia penale
+
+312.0
+
+III. Della desistenza dal procedimento e della messa in stato d’accusa127
+Art. 120128
 1 Il procuratore generale può, nel corso dell’istruzione preparatoria o dopo la chiusu-
 
 ra di essa, desistere dal procedimento.
 2 La decisione di desistenza dal procedimento è motivata brevemente.
 3 Essa è notificata:
-
-122
 
 1.
 
@@ -1744,7 +1792,7 @@ alla parte lesa;
 3.
 
 alla vittima di un reato secondo l’articolo 2 della legge federale del 4 ottobre
-1991124 concernente l’aiuto alle vittime di reati;
+1991129 concernente l’aiuto alle vittime di reati;
 
 4.
 
@@ -1754,22 +1802,10 @@ al giudice istruttore;
 
 alla Corte dei reclami penali.
 
-Avanti art. 125. Nuovo testo giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale
-penale federale, in vigore dal 1° apr. 2004 (RS 173.71).
-123 Nuovo testo giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
-in vigore dal 1° apr. 2004 (RS 173.71).
-124 RS 312.5
-
-32
-
-Organizzazione giudiziaria in materia penale
-
-312.0
-
 4 La parte lesa e la vittima, indipendentemente dal fatto che facciano valere pretese
 
 civili, possono, entro dieci giorni, impugnare la decisione di desistenza dal procedimento dinanzi alla Corte dei reclami penali.
-Art. 120bis 125
+Art. 120bis 130
 1 In caso di decisione di desistenza dal procedimento, il procuratore generale è com-
 
 petente per la confisca di oggetti e beni patrimoniali. Egli notifica per scritto la
@@ -1777,12 +1813,34 @@ decisione all’interessato e ne indica sommariamente i motivi.
 2 La decisione di confisca può essere impugnata entro dieci giorni dinanzi alla Corte
 
 dei reclami penali.
-Art. 121126
+Art. 121131
 Art. 122
 1 All’imputato che è messo al beneficio della dichiarazione di non doversi procedere
 
 è assegnata, se ne fa domanda, un’indennità per pregiudizio risultante dal carcere
 preventivo o da altri atti dell’istruzione. L’indennità può essere negata qualora l’imputato abbia provocato o intralciato le operazioni dell’istruzione col proprio atteggiamento reprensibile o con la propria leggerezza.
+127
+128
+129
+130
+131
+
+Avanti art. 125. Nuovo testo giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale
+penale federale, in vigore dal 1° apr. 2004 (RS 173.71).
+Nuovo testo giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
+in vigore dal 1° apr. 2004 (RS 173.71).
+RS 312.5
+Introdotto dal n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale, in vigore
+dal 1° apr. 2004 (RS 173.71).
+Abrogato dal n. I 4 della LF del 19 dic. 2003 sul programma di sgravio 2003, con effetto
+dal 1° apr. 2004 (RU 2004 1633 1647; FF 2003 4857).
+
+33
+
+312.0
+
+Procedura penale federale
+
 2 Se il procedimento è stato provocato da dolo o da grave negligenza del denunziante
 
 o della parte lesa, questi possono essere condannati a rimborsare, in tutto o in parte,
@@ -1790,7 +1848,7 @@ l’indennità alla Confederazione.
 3 Il procuratore generale sottopone gli atti, per decisione, insieme con la sua propo-
 
 sta, alla Corte dei reclami penali. È dato modo alle persone in causa di presentare le
-loro osservazioni.127
+loro osservazioni.132
 4 Queste disposizioni si applicano altresì alla procedura per le indagini preliminari.
 
 Art. 123
@@ -1801,25 +1859,10 @@ Il procuratore generale deve prendere in custodia gli atti dell’istruzione sos
 Questi atti non possono essere esaminati se non allo scopo di salvaguardare un
 legittimo interesse. Se il procuratore generale ne rifiuta l’esame, la Corte dei reclami
 penali decide.
-125
-
-Introdotto dal n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale, in vigore
-dal 1° apr. 2004 (RS 173.71).
-126 Abrogato dal n. I 4 della LF del 19 dic. 2003 sul programma di sgravio 2003, con effetto
-dal 1° apr. 2004 (RU 2004 1633 1647; FF 2003 4857).
-127 Nuovo testo giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
-in vigore dal 1° apr. 2004 (RS 173.71).
-
-33
-
-312.0
-
-Procedura penale federale
-
 Art. 125
 Se vi sono indizi sufficienti di reità a carico dell’imputato, il procuratore generale
 emette l’atto d’accusa.
-Art. 126128
+Art. 126133
 1 L’atto d’accusa deve indicare:
 
 1.
@@ -1840,12 +1883,26 @@ i mezzi di prova invocati per il dibattimento;
 
 5.
 
-la composizione della Corte penale (art. 27 della LF del 4 ott. 2002129 sul
+la composizione della Corte penale (art. 27 della LF del 4 ott. 2002134 sul
 Tribunale penale federale).
 
 2 Esso non è motivato.
 
-Art. 127130
+132
+
+Nuovo testo giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
+in vigore dal 1° apr. 2004 (RS 173.71).
+133 Nuovo testo giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
+in vigore dal 1° apr. 2004 (RS 173.71).
+134 RS 173.71
+
+34
+
+Organizzazione giudiziaria in materia penale
+
+312.0
+
+Art. 127135
 1 Il procuratore generale notifica l’atto d’accusa:
 
 1.
@@ -1859,7 +1916,7 @@ alla parte lesa;
 3.
 
 alla vittima di un reato secondo l’articolo 2 della legge federale del 4 ottobre
-1991131 concernente l’aiuto alle vittime di reati;
+1991136 concernente l’aiuto alle vittime di reati;
 
 4.
 
@@ -1871,32 +1928,11 @@ al giudice istruttore.
 
 2 L’atto d’accusa non è impugnabile.
 
-Art. 128 a 134132
+Art. 128 a 134137
 
-128
-129
-130
-131
-132
-
-34
-
-Nuovo testo giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
-in vigore dal 1° apr. 2004 (RS 173.71).
-RS 173.71
-Nuovo testo giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
-in vigore dal 1° apr. 2004 (RS 173.71).
-RS 312.5
-Abrogati dal n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale
-(RS 173.71).
-
-Organizzazione giudiziaria in materia penale
-
-312.0
-
-IV. 133 Della preparazione del dibattimento
-Art. 135134
-Art. 136135
+IV. 138 Della preparazione del dibattimento
+Art. 135139
+Art. 136140
 1 Se l’accusato non ha ancora un difensore, il presidente della Corte penale lo avverte
 
 che ha il diritto di designarlo.
@@ -1905,10 +1941,38 @@ che ha il diritto di designarlo.
 gli designa un difensore d’ufficio.
 Art. 137
 1 Il presidente fissa all’accusato e alla parte lesa un termine per indicare i mezzi di
-prova. Sì l’uno che l’altra sono tenuti a precisare nei loro memoriali i fatti che suffragano di prove. ...136
+prova. Sì l’uno che l’altra sono tenuti a precisare nei loro memoriali i fatti che suffragano di prove. ...141
 2 Il presidente porta a conoscenza del procuratore generale i memoriali presentati
 
 dalle altre parti e gli fissa un termine per completare l’esposizione delle prove indicate nell’atto d’accusa.
+135
+136
+137
+138
+139
+140
+141
+
+Nuovo testo giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
+in vigore dal 1° apr. 2004 (RS 173.71).
+RS 312.5
+Abrogati dal n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale
+(RS 173.71).
+Nuovo testo. giusta il n. I 3 della LF dell’8 ott. 1999 concernente la soppressione delle
+Assise federali, in vigore dal 1° mar. 2000 (RU 2000 505 511; FF 1999 6784).
+Abrogato dal n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale
+(RS 173.71).
+Nuovo testo giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
+in vigore dal 1° apr. 2004 (RS 173.71).
+Ultimo per. abrogato dal n. 2 dell’all. della LF del 4 ott. 1991 concernente l’aiuto alle
+vittime di reati (RS 312.5).
+
+35
+
+312.0
+
+Procedura penale federale
+
 3 Le parti hanno il diritto di esaminare gli atti; l’accusato, occorrendo, sotto sorve-
 
 glianza. Il presidente prende le disposizioni necessarie.
@@ -1927,27 +1991,10 @@ Se si prevede che una prova non potrà essere prodotta al dibattimento, per esem
 cagione della malattia di un testimonio, o se è indicato di far eseguire prima del processo un’ispezione dall’autorità giudiziaria, il presidente o la Corte può ordinare che
 questa prova sia raccolta prima del dibattimento dalla Corte o per mezzo di uno o più
 giudici delegati o incaricati. È data facoltà, se possibile, alle parti di assistere
-133
-
-Nuovo testo. giusta il n. I 3 della LF dell’8 ott. 1999 concernente la soppressione delle
-Assise federali, in vigore dal 1° mar. 2000 (RU 2000 505 511; FF 1999 6784).
-134 Abrogato dal n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale
-(RS 173.71).
-135 Nuovo testo giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
-in vigore dal 1° apr. 2004 (RS 173.71).
-136 Ultimo per. abrogato dal n. 2 dell’all. della LF del 4 ott. 1991 concernente l’aiuto alle
-vittime di reati (RS 312.5).
-
-35
-
-312.0
-
-Procedura penale federale
-
 all’operazione. Se non vi assistono, deve essere loro comunicato il processo verbale
 prima del dibattimento.
 Art. 140
-1 Il presidente fa circolare gli atti tra i membri della Corte penale.137
+1 Il presidente fa circolare gli atti tra i membri della Corte penale.142
 2 Egli stabilisce il luogo, il giorno e l’ora d’apertura del dibattimento.
 3 Emette le citazioni; di regola, queste sono notificate al più tardi sette giorni prima
 
@@ -1955,13 +2002,26 @@ del dibattimento.
 4 L’accusato a piede libero è citato sotto comminatoria d’essere tradotto con la forza
 
 pubblica se rimane assente senza una giustificazione sufficiente.
-Art. 141138
+Art. 141143
 La Corte penale può, se lo reputa utile e dopo aver consultato le parti, istituire dibattimenti distinti per singoli accusati.
 
-...139
+142
+
+Nuovo testo giusta il n. I 3 della LF dell’8 ott. 1999 concernente la soppressione
+delle Assise federali, in vigore dal 1° mar. 2000 (RU 2000 505 511; FF 1999 6784).
+143 Nuovo testo giusta il n. I 3 della LF dell’8 ott. 1999 concernente la soppressione
+delle Assise federali, in vigore dal 1° mar. 2000 (RU 2000 505 511; FF 1999 6784).
+
+36
+
+Organizzazione giudiziaria in materia penale
+
+312.0
+
+...144
 Art. 142 a 145
 
-V. Del dibattimento140
+V. Del dibattimento145
 Art. 146
 1 Il presidente dirige il dibattimento e prende le disposizioni che non sono riservate
 alla Corte.
@@ -1974,24 +2034,6 @@ può assentarsi dall’udienza se non col permesso o per ordine del presidente.
 2 La Corte può, in via eccezionale, dispensare l’accusato dall’obbligo di comparire e
 
 permettergli di farsi rappresentare da un difensore.
-
-137
-
-Nuovo testo giusta il n. I 3 della LF dell’8 ott. 1999 concernente la soppressione
-delle Assise federali, in vigore dal 1° mar. 2000 (RU 2000 505 511; FF 1999 6784).
-138 Nuovo testo giusta il n. I 3 della LF dell’8 ott. 1999 concernente la soppressione
-delle Assise federali, in vigore dal 1° mar. 2000 (RU 2000 505 511; FF 1999 6784).
-139 Abrogato dal n. I 3 della LF dell’8 ott. 1999 concernente la soppressione delle Assise
-federali (RU 2000 505; FF 1999 6784).
-140 Nuovo testo giusta il n. I 3 della LF dell’8 ott. 1999 concernente la soppressione
-delle Assise federali, in vigore dal 1° mar. 2000 (RU 2000 505 511; FF 1999 6784).
-
-36
-
-Organizzazione giudiziaria in materia penale
-
-312.0
-
 Art. 148
 1 Il dibattimento avviene anche in assenza dell’accusato. Il difensore deve esservi
 
@@ -2010,6 +2052,20 @@ sidente lo ordini.
 Art. 149
 Se il difensore non si presenta al dibattimento, questo viene dalla Corte rimandato. È
 riservato l’articolo 25.
+
+144
+
+Abrogato dal n. I 3 della LF dell’8 ott. 1999 concernente la soppressione delle Assise
+federali (RU 2000 505; FF 1999 6784).
+145 Nuovo testo giusta il n. I 3 della LF dell’8 ott. 1999 concernente la soppressione
+delle Assise federali, in vigore dal 1° mar. 2000 (RU 2000 505 511; FF 1999 6784).
+
+37
+
+312.0
+
+Procedura penale federale
+
 Art. 150
 Il dibattimento ha luogo senza interruzioni. Il presidente può peraltro ordinare delle
 brevi sospensioni.
@@ -2018,7 +2074,6 @@ Aperto il dibattimento, il presidente invita l’accusato a dichiarare le sue ge
 nome, età, professione, domicilio e luogo d’origine.
 Art. 152
 1 Dopo l’appello dei testimoni e dei periti, il presidente invita i testimoni a ritirarsi
-
 nella sala loro riservata, vietando loro di intrattenersi sulla causa.
 2 I periti assistono al dibattimento.
 3 Fatto l’appello, il presidente può licenziare testimoni o periti per un tempo deter-
@@ -2030,13 +2085,6 @@ Art. 154
 1 Ciò fatto, il presidente chiede alle parti se desiderano proporre eccezioni circa la
 
 competenza o la composizione della Corte ovvero altre questioni pregiudiziali.
-
-37
-
-312.0
-
-Procedura penale federale
-
 2 Resta riservato il diritto delle parti di proporre, sino alle fine del dibattimento,
 
 l’eccezione della cosa giudicata e quella di prescrizione, nonché gli incidenti per vizi
@@ -2053,6 +2101,13 @@ contrapposte.
 Art. 156
 Se l’accusato confessa in modo fededegno il reato imputatogli nell’atto di accusa, la
 Corte può, col consenso del procuratore generale e dell’accusato, rinunciare interamente o in parte all’assunzione delle prove.
+
+38
+
+Organizzazione giudiziaria in materia penale
+
+312.0
+
 Art. 157
 1 Se è necessaria l’assunzione di prove, il presidente avverte anzitutto le parti ch’esse
 
@@ -2078,12 +2133,6 @@ della causa. Il presidente può accordare la facoltà di rivolgere direttamente 
 domande. Nella stessa guisa, possono essere poste domande all’imputato.
 2 La Corte decide le contestazioni circa l’ammissibilità di una domanda.
 
-38
-
-Organizzazione giudiziaria in materia penale
-
-312.0
-
 Art. 160
 Se un testimonio non ricorda esattamente una circostanza a proposito della quale ha
 già precedentemente deposto, o se si mette in contraddizione con la precedente
@@ -2094,9 +2143,20 @@ Art. 161
 
 che dando in presenza di lui un parere sul suo stato fisico o mentale, gliene possa
 derivare pregiudizio nella salute.
-Art. 162141
+Art. 162146
 Art. 163
 Il presidente non può congedare i testimoni e i periti prima della chiusura del dibattimento, senza il consenso delle parti.
+146
+
+Abrogato dal n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale
+(RS 173.71).
+
+39
+
+312.0
+
+Procedura penale federale
+
 Art. 164
 1 Sarà data lettura dei documenti e dei processi verbali relativi alle ispezioni oculari.
 2 Se un testimonio, un perito od un accusato è morto o se, per una ragione perentoria,
@@ -2116,17 +2176,6 @@ Art. 167
 1 Esaurita l’assunzione delle prove, il procuratore generale motiva le proprie conclu-
 
 sioni circa la colpevolezza e la pena.
-141
-
-Abrogato dal n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale
-(RS 173.71).
-
-39
-
-312.0
-
-Procedura penale federale
-
 2 Ha, in seguito, la parola la parte civile. Il procuratore generale è autorizzato, col
 
 consenso di essa, a rappresentarla.
@@ -2147,7 +2196,14 @@ procedura, l’accusato non può essere giudicato, il procedimento è sospeso.
 
 Art. 169
 1 La Corte non si pronuncia che sul fatto indicato nell’accusa.
-2 Tiene conto delle risultanze della procedura preliminare e del dibattimento.142
+
+40
+
+Organizzazione giudiziaria in materia penale
+
+312.0
+
+2 Tiene conto delle risultanze della procedura preliminare e del dibattimento.147
 3 Sull’attendibilità e sul valore delle prove raccolte, la Corte decide secondo il suo
 
 libero convincimento.
@@ -2164,24 +2220,12 @@ equa misura della durata del carcere preventivo.
 2 È considerata come carcere preventivo ogni carcerazione ordinata nel corso di un
 
 procedimento penale per i bisogni dell’istruttoria o per ragioni di sicurezza.
-
-142
-
-40
-
-Nuovo testo giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
-in vigore dal 1° apr. 2004 (RS 173.71).
-
-Organizzazione giudiziaria in materia penale
-
-312.0
-
 Art. 172
 1 Le
 
 spese del procedimento penale, comprese quelle delle indagini preliminari,
 dell’istruzione preparatoria, della messa in stato d’accusa e dell’attività requirente
-vanno a carico del condannato.143 La Corte può peraltro, per ragioni speciali, condonargliele interamente o in parte.
+vanno a carico del condannato.148 La Corte può peraltro, per ragioni speciali, condonargliele interamente o in parte.
 2 La Corte decide se e in quale misura più condannati rispondano solidalmente delle
 
 spese.
@@ -2198,6 +2242,19 @@ s’egli abbia determinato per sua colpa l’apertura dell’istruzione o se abb
 3 Queste disposizioni sono applicabili anche nel caso di sospensione del procedi-
 
 mento, nel senso dell’articolo 168.
+147
+
+Nuovo testo giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
+in vigore dal 1° apr. 2004 (RS 173.71).
+148 Nuovo testo giusta il n. I 4 della LF del 19 dic. 2003 sul programma di sgravio 2003,
+in vigore dal 1° apr. 2004 (RU 2004 1633 1647; FF 2003 4857).
+
+41
+
+312.0
+
+Procedura penale federale
+
 Art. 174
 Se la Corte respinge le pretese della parte civile, essa la può condannare a pagare le
 spese di procedura che sono state causate dall’esame delle pretese stesse.
@@ -2209,25 +2266,11 @@ quest’ultima interamente o in parte le proprie spese.
 2 Se le pretese della parte civile sono respinte, questa deve, a richiesta dell’accusato,
 
 rimborsare una parte adeguata delle spese delle parti.
-3 ...144
+3 ...149
 
 Art. 176
 In caso di assoluzione, la Corte decide, in conformità dell’articolo 122 capoverso 1,
 sull’assegnazione di un’indennità all’accusato assolto.
-
-143
-
-Nuovo testo giusta il n. I 4 della LF del 19 dic. 2003 sul programma di sgravio 2003,
-in vigore dal 1° apr. 2004 (RU 2004 1633 1647; FF 2003 4857).
-144 Abrogato dal n. 2 dell’all. della LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati
-(RS 312.5).
-
-41
-
-312.0
-
-Procedura penale federale
-
 Art. 177
 Se il procedimento è stato provocato con dolo o per negligenza grave del denunciante, la Corte può condannarlo a rimborsare alla Confederazione, in tutto od in
 parte, le spese processuali e le indennità. Essa lo invita in precedenza, se è possibile,
@@ -2235,7 +2278,7 @@ a far valere le sue ragioni.
 Art. 178
 Il presidente pronuncia la sentenza in udienza pubblica. Dà lettura del dispositivo,
 comunica la parte essenziale dei considerandi e avverte le parti del diritto di ricorrere
-in cassazione al Tribunale federale entro 30 giorni dall’intimazione della sentenza.145
+in cassazione al Tribunale federale entro 30 giorni dall’intimazione della sentenza.150
 Art. 179
 1 La sentenza deve indicare:
 
@@ -2258,6 +2301,18 @@ il reato specificato nell’atto di accusa;
 le conclusioni delle parti.
 
 2 La sentenza deve enunciare:
+149
+
+Abrogato dal n. 2 dell’all. della LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati
+(RS 312.5).
+150 Nuovo testo del per. giusta il n. 10 dell’all. alla LF del 17 giu. 2005 sul Tribunale federale,
+in vigore dal 1° gen. 2007 (RS 173.110).
+
+42
+
+Organizzazione giudiziaria in materia penale
+
+312.0
 
 1.
 
@@ -2284,18 +2339,6 @@ b. il dispositivo.
 3 La sentenza deve contenere, in tutti e tre i casi, una decisione motivata concernente
 
 le spese e le conclusioni della parte civile.
-
-145
-
-42
-
-Nuovo testo del per. giusta il n. 10 dell’all. alla LF del 17 giu. 2005 sul Tribunale federale,
-in vigore dal 1° gen. 2007 (RS 173.110).
-
-Organizzazione giudiziaria in materia penale
-
-312.0
-
 Art. 180
 1 La redazione della sentenza con i considerandi deve essere compiuta, di regola,
 
@@ -2304,7 +2347,7 @@ entro i dieci giorni da quando fu pronunciata.
 3 Ove la sentenza non possa essere intimata né all’accusato né al suo difensore, ne
 
 sarà pubblicato il dispositivo nel Foglio federale.
-Art. 181146
+Art. 181151
 1 Il processo verbale del dibattimento contiene:
 
 1.
@@ -2320,34 +2363,19 @@ rappresentante nonché il reato indicato nell’atto d’accusa;
 3.
 
 il riassunto delle dichiarazioni delle persone sentite e le domande importanti
-poste dal presidente, lo svolgimento del dibattimento e la constatazione dell’osservanza delle formalità prescritte, le istanze e le conclusioni delle parti,
-le decisioni prese in proposito e il dispositivo della sentenza.
+poste dal presidente, lo svolgimento del dibattimento e la constatazione
+dell’osservanza delle formalità prescritte, le istanze e le conclusioni delle
+parti, le decisioni prese in proposito e il dispositivo della sentenza.
 
 2 Se il tenore di una dichiarazione è particolarmente importante, il presidente può
 
 ordinare, d’ufficio o su richiesta di una parte, che il processo verbale la riproduca
 integralmente.
 
-VI. ...147
-Art. 182 a 209
-
-VII. Delle pretese di diritto civile
-Art. 210148
-1 Le pretese civili derivanti da un reato possono essere fatte valere nella procedura
-penale federale. Esse sono giudicate dai tribunali penali federali nella misura in cui
-l’imputato non sia stato assolto o il procedimento abbandonato.
-2 Il tribunale penale può dapprima giudicare la fattispecie penale e trattare in seguito
-
-le pretese civili.
-
-146
+151
 
 Nuovo testo giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
 in vigore dal 1° apr. 2004 (RS 173.71).
-147 Abrogato dal n. I 3 della LF dell’8 ott. 1999 concernente la soppressione delle Assise
-federali (RU 2000 505; FF 1999 6784).
-148 Nuovo testo giusta il n. 2 dell’all. della LF del 4 ott. 1991 concernente l’aiuto alle vittime
-di reati, in vigore dal 1° gen. 1993 (RS 312.5).
 
 43
 
@@ -2355,6 +2383,17 @@ di reati, in vigore dal 1° gen. 1993 (RS 312.5).
 
 Procedura penale federale
 
+VI. ...152
+Art. 182 a 209
+
+VII. Delle pretese di diritto civile
+Art. 210153
+1 Le pretese civili derivanti da un reato possono essere fatte valere nella procedura
+penale federale. Esse sono giudicate dai tribunali penali federali nella misura in cui
+l’imputato non sia stato assolto o il procedimento abbandonato.
+2 Il tribunale penale può dapprima giudicare la fattispecie penale e trattare in seguito
+
+le pretese civili.
 3 Se il giudizio completo delle pretese civili esigesse un dispendio sproporzionato, il
 
 tribunale può limitarsi a prendere una decisione di principio sull’azione civile e per il
@@ -2366,13 +2405,35 @@ Art. 212
 1 La nullità della sentenza penale pronunciata in seguito a domanda di revisione o a
 
 ricorso al Tribunale federale comporta la nullità della decisione sulle pretese di
-diritto civile.149
+diritto civile.154
 2 Se la causa penale è ripresa, l’azione civile può essere riproposta.
 
-Art. 213150
+Art. 213155
 Il giudice istruttore e il presidente della Corte penale possono accordare alla parte
 lesa il gratuito patrocinio alle condizioni previste nell’articolo 64 capoversi 1, 2 e 4
-della legge del 17 giugno 2005151 sul Tribunale federale.
+della legge del 17 giugno 2005156 sul Tribunale federale.
+
+152
+153
+154
+155
+156
+
+44
+
+Abrogato dal n. I 3 della LF dell’8 ott. 1999 concernente la soppressione delle Assise
+federali (RU 2000 505; FF 1999 6784).
+Nuovo testo giusta il n. 2 dell’all. della LF del 4 ott. 1991 concernente l’aiuto alle vittime
+di reati, in vigore dal 1° gen. 1993 (RS 312.5).
+Nuovo testo giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
+in vigore dal 1° apr. 2004 (RS 173.71).
+Nuovo testo giusta il n. 10 dell’all. alla LF del 17 giu. 2005 sul Tribunale federale,
+in vigore dal 1° gen. 2007 (RS 173.110).
+RS 173.110
+
+Organizzazione giudiziaria in materia penale
+
+312.0
 
 Capo terzo: Dei mezzi di ricorso
 I. Del reclamo
@@ -2386,25 +2447,10 @@ Art. 215
 2 Se l’imputato è detenuto, dev’esser posto in grado di esercitare il proprio diritto di
 
 reclamo.
-
-149
-
-Nuovo testo giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
-in vigore dal 1° apr. 2004 (RS 173.71).
-150 Nuovo testo giusta il n. 10 dell’all. alla LF del 17 giu. 2005 sul Tribunale federale,
-in vigore dal 1° gen. 2007 (RS 173.110).
-151 RS 173.110
-
-44
-
-Organizzazione giudiziaria in materia penale
-
-312.0
-
-Art. 216152
+Art. 216157
 Il reclamo deve essere presentato per scritto al Tribunale penale federale. Il detenuto
 può consegnarlo alla direzione delle carceri, la quale deve farlo pervenire immediatamente al Tribunale penale federale.
-Art. 217153
+Art. 217158
 Il ricorso contro un atto del giudice istruttore dev’essere presentato entro cinque
 giorni a contare dal giorno in cui il ricorrente ne ha avuto conoscenza.
 Art. 218
@@ -2414,34 +2460,20 @@ Art. 219
 1 Se il reclamo non appare senz’altro irricevibile o infondato, il presidente della
 
 Corte dei reclami penali o il giudice da questi designato lo notifica al giudice istruttore assegnandogli un termine per la risposta. Spirato questo termine, la Corte dei
-reclami penali decide.154
+reclami penali decide.159
 2 Se il reclamo è dichiarato fondato, la Corte dei reclami penali ordina le misure
 
-necessarie.155
-3 ...156
-
-II.157 ...
-Art. 220 a 228
-
-152
-153
-154
-155
-156
+necessarie.160
 157
 
 Nuovo testo giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
 in vigore dal 1° apr. 2004 (RS 173.71).
-Nuovo testo giusta il n. I della LF del 22 dic. 2001, in vigore dal 1° gen. 2002
+158 Nuovo testo giusta il n. I della LF del 22 dic. 2001, in vigore dal 1° gen. 2002
 (RU 2001 3308 3314; FF 1998 1095).
-Nuovo testo giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
+159 Nuovo testo giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
 in vigore dal 1° apr. 2004 (RS 173.71).
-Nuovo testo giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
+160 Nuovo testo giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
 in vigore dal 1° apr. 2004 (RS 173.71).
-Abrogato dal n. I 4 della LF del 19 dic. 2003 sul programma di sgravio 2003, con effetto
-dal 1° apr. 2004 (RU 2004 1633 1647; FF 2003 4857).
-Abrogato dal n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale
-(RS 173.71).
 
 45
 
@@ -2449,10 +2481,15 @@ Abrogato dal n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale feder
 
 Procedura penale federale
 
+3 ...161
+
+II.162 ...
+Art. 220 a 228
+
 III. Della revisione
 Art. 229
 La revisione di una sentenza della Corte penale del Tribunale penale federale passata
-in giudicato può essere domandata:158
+in giudicato può essere domandata:163
 1.
 
 a favore del condannato, in ogni tempo:
@@ -2472,11 +2509,35 @@ degna di fede;
 
 se la sentenza è stata pronunciata in conseguenza di atti punibili;
 
-4.159 se la Corte europea dei diritti dell’uomo ha accertato in una decisione definitiva una violazione della Convenzione del 4 novembre 1950160 per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali o dei suoi protocolli, nella misura in cui un’indennità pecuniaria non sia atta a rimediare alle
+4.164 se la Corte europea dei diritti dell’uomo ha accertato in una decisione definitiva una violazione della Convenzione del 4 novembre 1950165 per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali o dei suoi protocolli, nella misura in cui un’indennità pecuniaria non sia atta a rimediare alle
 conseguenze della violazione e la revisione sia necessaria per rimediare a tali
 conseguenze; la domanda di revisione deve essere presentata entro 90 giorni
 dal momento in cui la decisione della Corte europea dei diritti dell’uomo è
 divenuta definitiva ai sensi dell’articolo 44 di detta Convenzione.
+161
+162
+163
+164
+
+165
+
+46
+
+Abrogato dal n. I 4 della LF del 19 dic. 2003 sul programma di sgravio 2003, con effetto
+dal 1° apr. 2004 (RU 2004 1633 1647; FF 2003 4857).
+Abrogato dal n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale
+(RS 173.71).
+Nuovo testo giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
+in vigore dal 1° apr. 2004 (RS 173.71).
+Introdotto dal n. 15 dell’all. alla LF del 4 ott. 1991 (RU 1992 288 337 art. 2 cpv. 1 lett. h;
+FF 1991 II 413). Nuovo testo giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale
+penale federale, in vigore dal 1° apr. 2004 (RS 173.71).
+RS 0.101
+
+Organizzazione giudiziaria in materia penale
+
+312.0
+
 Art. 230
 1 Per ciò che concerne le pretese di diritto civile, la revisione può essere domandata:
 
@@ -2492,21 +2553,6 @@ diversa delle pretese civili.
 2 La revisione per i motivi indicati al numero 2 dev’essere domandata entro trenta
 
 giorni a contare da quello in cui sono stati scoperti. Essa non può più essere domandata spirati che siano dieci anni dalla intimazione della sentenza.
-158
-
-Nuovo testo giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
-in vigore dal 1° apr. 2004 (RS 173.71).
-159 Introdotto dal n. 15 dell’all. alla LF del 4 ott. 1991 (RU 1992 288 337 art. 2 cpv. 1 lett. h;
-FF 1991 II 413). Nuovo testo giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale
-penale federale, in vigore dal 1° apr. 2004 (RS 173.71).
-160 RS 0.101
-
-46
-
-Organizzazione giudiziaria in materia penale
-
-312.0
-
 Art. 231
 1 La revisione può essere domandata:
 
@@ -2514,46 +2560,36 @@ a.
 
 dal procuratore generale;
 
-b.161 dal condannato o, dopo la sua morte, dai suoi parenti od affini in linea ascendente e discendente, dai fratelli e sorelle e dal coniuge o dal partner registrato;
+b.166 dal condannato o, dopo la sua morte, dai suoi parenti od affini in linea ascendente e discendente, dai fratelli e sorelle e dal coniuge o dal partner registrato;
 c.
 
 dal danneggiato, se era già parte nella procedura e nella misura in cui la sentenza riguardi le sue pretese civili oppure possa influenzare il giudizio in
-merito a quest’ultime.162
+merito a quest’ultime.167
 
 2 È applicabile per analogia l’articolo 215.
 
 Art. 232
 1 La domanda di revisione deve essere presentata per scritto al Tribunale penale
 
-federale.163
+federale.168
 2 Essa deve indicare i motivi e le prove che la giustificano.
 3 La domanda di revisione sospende l’esecuzione della sentenza soltanto se la Corte
-penale lo ordina.164
+penale lo ordina.169
 
-Art. 233165
+Art. 233170
 Se la domanda di revisione è conforme alle norme della legge, la Corte penale la
 notifica alle altre parti e assegna loro un termine per la presentazione delle loro
 osservazioni scritte.
-Art. 234166
-La Corte penale ordina, se è il caso, l’assunzione di prove. Può incaricarne uno dei
-suoi membri o rivolgersi, per rogatoria, all’autorità cantonale. La Corte dà alle parti
-la facoltà di assistere all’assunzione delle prove.
-Art. 235
-1 Esaurita l’assunzione delle prove, il presidente fissa alle parti un termine per la pre-
 
-sentazione delle loro osservazioni scritte.
-161
-162
-163
-164
-165
 166
+167
+168
+169
+170
 
 Nuovo testo giusta il n. 19 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RS 211.231).
 Nuovo testo giusta il n. 2 dell’all. della LF del 4 ott. 1991 concernente l’aiuto alle vittime
 di reati, in vigore dal 1° gen. 1993 (RS 312.5).
-Nuovo testo giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
-in vigore dal 1° apr. 2004 (RS 173.71).
 Nuovo testo giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
 in vigore dal 1° apr. 2004 (RS 173.71).
 Nuovo testo giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
@@ -2567,10 +2603,18 @@ in vigore dal 1° apr. 2004 (RS 173.71).
 
 Procedura penale federale
 
-2 A richiesta di una parte, il presidente ordina una discussione orale. Le parti sono
-libere di comparire personalmente o di presentare per iscritto dei memoriali.
+Art. 234171
+La Corte penale ordina, se è il caso, l’assunzione di prove. Può incaricarne uno dei
+suoi membri o rivolgersi, per rogatoria, all’autorità cantonale. La Corte dà alle parti
+la facoltà di assistere all’assunzione delle prove.
+Art. 235
+1 Esaurita l’assunzione delle prove, il presidente fissa alle parti un termine per la pre-
 
-Art. 236167
+sentazione delle loro osservazioni scritte.
+2 A richiesta di una parte, il presidente ordina una discussione orale. Le parti sono
+
+libere di comparire personalmente o di presentare per iscritto dei memoriali.
+Art. 236172
 Se la domanda di revisione è fondata, la Corte penale annulla la sentenza e ne pronuncia una nuova
 Art. 237
 1 Se, nella procedura di revisione, il condannato è assolto o se il verdetto toglie il
@@ -2586,7 +2630,22 @@ Art. 238
 1 Se la domanda di revisione è respinta, le spese di procedura possono essere messe a
 
 carico del richiedente.
-2 Può essere assegnata un’indennità alla controparte.168
+2 Può essere assegnata un’indennità alla controparte.173
+
+171
+
+Nuovo testo giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
+in vigore dal 1° apr. 2004 (RS 173.71).
+172 Nuovo testo giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
+in vigore dal 1° apr. 2004 (RS 173.71).
+173 Introdotto dal n. 2 dell’all. della LF del 4 ott. 1991 concernente l’aiuto alle vittime di
+reati, in vigore dal 1° gen. 1993 (RS 312.5).
+
+48
+
+Organizzazione giudiziaria in materia penale
+
+312.0
 
 Capo quarto: Dell’esecuzione
 Art. 239
@@ -2603,27 +2662,12 @@ federale;
 
 3.
 
-il Tribunale federale ha respinto il ricorso o lo ha dichiarato irricevibile.169
+il Tribunale federale ha respinto il ricorso o lo ha dichiarato irricevibile.174
 
 2 Quando si tratta di una pena di reclusione o d’un condannato che potrebbe sottrarsi
 
 all’esecuzione della pena o frapporvi ostacoli, il tribunale può ordinare l’immediata
 incarcerazione.
-167
-
-Nuovo testo giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
-in vigore dal 1° apr. 2004 (RS 173.71).
-168 Introdotto dal n. 2 dell’all. della LF del 4 ott. 1991 concernente l’aiuto alle vittime di
-reati, in vigore dal 1° gen. 1993 (RS 312.5).
-169 Nuovo testo giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
-in vigore dal 1° apr. 2004 (RS 173.71).
-
-48
-
-Organizzazione giudiziaria in materia penale
-
-312.0
-
 Art. 240
 1 Il Consiglio federale provvede che le sentenze e le decisioni delle giurisdizioni
 
@@ -2635,7 +2679,7 @@ diritto federale non disponga altrimenti. L’alta vigilanza spetta alla Confede
 Art. 241
 1 Il tribunale giudicante designa il Cantone incaricato d’eseguire una pena privativa
 
-della libertà o una misura.170
+della libertà o una misura.175
 2 La Confederazione rimborsa al Cantone le spese di mantenimento dei detenuti. La
 
 Corte dei reclami penali decide le contestazioni.
@@ -2646,29 +2690,12 @@ Art. 243
 1 Le autorità cantonali riscuotono le multe e ne versano l’importo alla cassa federale.
 2 In caso di morte del condannato, la multa cade.
 
-Art. 244171
-
-Capo quinto:172 Spese del procedimento
-Art. 245173
-1 Alle spese e indennità nella procedura giudiziaria sono applicabili per analogia gli
-articoli 62–68 della legge del 17 giugno 2005174 sul Tribunale federale, in quanto la
-presente legge non contenga disposizioni contrarie.
-
-170
-171
-172
-173
 174
 
-Nuovo testo giusta il n. III 4 della LF del 18 mar. 1971 che modifica il CP, in vigore dal
+Nuovo testo giusta il n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
+in vigore dal 1° apr. 2004 (RS 173.71).
+175 Nuovo testo giusta il n. III 4 della LF del 18 mar. 1971 che modifica il CP, in vigore dal
 1° lug. 1971 (RS 311.0 in fine, disp. fin. mod. 18 mar. 1971).
-Abrogato dal n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale
-(RS 173.71).
-Nuovo testo giusta il n. I 4 della LF del 19 dic. 2003 sul programma di sgravio 2003,
-in vigore dal 1° apr. 2004 (RU 2004 1633 1647; FF 2003 4857).
-Nuovo testo giusta il n. 10 dell’all. alla LF del 17 giu. 2005 sul Tribunale federale,
-in vigore dal 1° gen. 2007 (RS 173.110).
-RS 173.110
 
 49
 
@@ -2676,11 +2703,18 @@ RS 173.110
 
 Procedura penale federale
 
+Art. 244176
+
+Capo quinto:177 Spese del procedimento
+Art. 245178
+1 Alle spese e indennità nella procedura giudiziaria sono applicabili per analogia gli
+articoli 62–68 della legge del 17 giugno 2005179 sul Tribunale federale, in quanto la
+presente legge non contenga disposizioni contrarie.
 2 La tassa di giustizia è di 200 a 250 000 franchi. Se particolari motivi lo giustifica-
 
 no, il Tribunale penale federale può andare oltre il limite massimo, ma al massimo
 raddoppiarlo.
-Art. 246175
+Art. 246180
 1 Sono prelevate spese procedurali per le indagini preliminari, per la procedura di
 
 ricorso secondo l’articolo 105bis capoverso 1, per l’istruzione preparatoria, per
@@ -2689,7 +2723,7 @@ Tali spese comprendono gli emolumenti e gli esborsi causati dal procedimento, da
 messa in stato d’accusa e dall’attività requirente.
 2 Il Consiglio federale disciplina gli emolumenti e gli esborsi.
 
-Art. 246bis 176
+Art. 246bis 181
 1 In caso di rinuncia a procedere all’indagine preliminare, di sospensione dell’inda-
 
 gine preliminare o di sospensione dell’istruzione preparatoria, la cassa federale
@@ -2697,6 +2731,17 @@ assume di regola le spese procedurali.
 2 Le spese di cui al capoverso 1 possono essere messe a carico, interamente o in
 
 parte:
+
+176
+177
+178
+179
+180
+
+181
+
+50
+
 a.
 
 dell’imputato che ha determinato o complicato illecitamente e per sua colpa
@@ -2707,33 +2752,34 @@ b.
 del denunziante o della parte lesa che ha provocato o complicato con dolo o
 negligenza grave il procedimento.
 
+Abrogato dal n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale
+(RS 173.71).
+Nuovo testo giusta il n. I 4 della LF del 19 dic. 2003 sul programma di sgravio 2003,
+in vigore dal 1° apr. 2004 (RU 2004 1633 1647; FF 2003 4857).
+Nuovo testo giusta il n. 10 dell’all. alla LF del 17 giu. 2005 sul Tribunale federale,
+in vigore dal 1° gen. 2007 (RS 173.110).
+RS 173.110
+Abrogato dal n. 15 dell’all. alla LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413). Nuovo
+testo giusta il n. I 4 della LF del 19 dic. 2003 sul programma di sgravio 2003, in vigore dal
+1° apr. 2004 (RU 2004 1633 1647; FF 2003 4857).
+Introdotto dal n. I 4 della LF del 19 dic. 2003 sul programma di sgravio 2003, in vigore
+dal 1° apr. 2004 (RU 2004 1633 1647; FF 2003 4857).
+
+Organizzazione giudiziaria in materia penale
+
+312.0
+
 3 Se il procuratore generale accoglie un ricorso ai sensi dell’articolo 105bis capoverso 1, la cassa federale assume le spese procedurali. Se respinge il ricorso interamente
 o in parte, il procuratore generale può metterle interamente o in parte a carico del
 ricorrente, se il ricorso è stato fatto in modo temerario o se il ricorrente ha intralciato
 notevolmente con raggiri il procedimento.
 
-Art. 246ter 177
+Art. 246ter 182
 1 Se una causa di diritto penale federale è delegata a un’autorità cantonale in virtù
 
 degli articoli 18 o 18bis, le spese del procedimento federale sono esposte e documentate separatamente negli atti.
 2 Il giudice decide secondo il proprio diritto procedurale l’attribuzione di tali spese
 alle parti e ai terzi a favore della cassa federale.
-
-175
-
-Abrogato dal n. 15 dell’all. alla LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413). Nuovo
-testo giusta il n. I 4 della LF del 19 dic. 2003 sul programma di sgravio 2003, in vigore dal
-1° apr. 2004 (RU 2004 1633 1647; FF 2003 4857).
-176 Introdotto dal n. I 4 della LF del 19 dic. 2003 sul programma di sgravio 2003, in vigore
-dal 1° apr. 2004 (RU 2004 1633 1647; FF 2003 4857).
-177 Introdotto dal n. I 4 della LF del 19 dic. 2003 sul programma di sgravio 2003, in vigore
-dal 1° apr. 2004 (RU 2004 1633 1647; FF 2003 4857).
-
-50
-
-Organizzazione giudiziaria in materia penale
-
-312.0
 
 Parte terza:
 Procedura davanti ai tribunali cantonali in materia penale federale
@@ -2741,7 +2787,7 @@ I. Disposizioni generali
 Art. 247
 1 Le autorità cantonali istruiscono e giudicano le cause di diritto penale federale che
 
-sono attribuite loro dalla legislazione federale o deferite loro dal procuratore generale.178
+sono attribuite loro dalla legislazione federale o deferite loro dal procuratore generale.183
 2 Esse applicano in questi casi il diritto penale federale.
 3 Ove il diritto federale non disponga altrimenti, la causa viene istruita e la pena eseguita secondo le norme della legislazione cantonale. La Confederazione esercita
 l’alta vigilanza sull’esecuzione delle pene.
@@ -2753,9 +2799,23 @@ penale federale.
 Art. 249
 L’autorità giudicante valuta liberamente le prove; essa non è vincolata da regole
 concernenti le prove legali.
+
+182
+
+Introdotto dal n. I 4 della LF del 19 dic. 2003 sul programma di sgravio 2003, in vigore
+dal 1° apr. 2004 (RU 2004 1633 1647; FF 2003 4857).
+183 Nuovo testo giusta il n. I della LF del 22 dic. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3308 3314; FF 1998 1095).
+
+51
+
+312.0
+
+Procedura penale federale
+
 Art. 250
 Il tribunale che, in caso di concorso di più reati o di più disposizioni penali, deve
-applicare simultaneamente la legge penale della Confederazione e quella del Cantone, commisurerà la pena a norma dell’articolo 21179.
+applicare simultaneamente la legge penale della Confederazione e quella del Cantone, commisurerà la pena a norma dell’articolo 21184.
 Art. 251
 1 Le decisioni devono essere comunicate alle parti a voce o per iscritto. Se la comu-
 
@@ -2764,24 +2824,12 @@ quando essa è stata fatta.
 2 In tutti i casi devono essere indicati i termini e le autorità di ricorso.
 3 Alla parte che ne fa richiesta sarà rilasciata gratuitamente copia della decisione.
 
-178
-
-Nuovo testo giusta il n. I della LF del 22 dic. 2001, in vigore dal 1° gen. 2002
-(RU 2001 3308 3314; FF 1998 1095).
-179 L’art. 21 è abrogato. Ora: a norma dell’art. 68 n. 1 CP (RS 311.0).
-
-51
-
-312.0
-
-Procedura penale federale
-
-Art. 252180
+Art. 252185
 1 Nelle cause di diritto penale federale le autorità d’un Cantone devono prestare il
 
 loro concorso a quelle degli altri Cantoni, tanto durante il procedimento quanto per
 l’esecuzione della sentenza.
-2 ...181
+2 ...186
 3 La Corte dei reclami penali del Tribunale penale federale decide le contestazioni
 
 circa il rifiuto di assistenza o il rimborso di spese.
@@ -2792,30 +2840,23 @@ Art. 253
 Cantoni.
 
 II. Delle norme speciali per le cause di diritto penale federale
-deferite dal procuratore generale alle autorità cantonali 182
-Art. 254183
+deferite dal procuratore generale alle autorità cantonali 187
+Art. 254188
 1 Se il procuratore generale deferisce una causa di diritto penale federale a un Can-
 
 tone, il procedimento può essere chiuso soltanto con una sentenza o con una dichiarazione di non doversi procedere.
-2 Se il reato è stato commesso in diversi Cantoni o all’estero, ovvero se l’autore
 
-principale, i coautori o i compartecipi hanno il domicilio in diversi Cantoni, il diritto
-e l’obbligo di istruire e giudicare la causa spettano al Cantone al quale il procuratore
-generale o la Corte dei reclami penali del Tribunale penale federale l’ha deferita.
-Art. 255184
-Tutte le sentenze e le dichiarazioni di non doversi procedere devono essere comunicate senza indugio al procuratore generale.
+184
+185
+186
+187
 
-180
-181
-182
-
+L’art. 21 è abrogato. Ora: a norma dell’art. 68 n. 1 CP (RS 311.0).
 Vedi anche gli art. 352 e 357 CP (RS 311.0).
 Abrogato (art. 354 cpv. 1 e 398 cpv. 1 CP - RS 311.0).
 Nuovo testo giusta il n. I della LF del 22 dic. 2001, in vigore dal 1° gen. 2002
 (RU 2001 3308 3314; FF 1998 1095).
-183 Nuovo testo giusta il n. I della LF del 22 dic. 2001, in vigore dal 1° gen. 2002
-(RU 2001 3308 3314; FF 1998 1095).
-184 Nuovo testo giusta il n. I della LF del 22 dic. 2001, in vigore dal 1° gen. 2002
+188 Nuovo testo giusta il n. I della LF del 22 dic. 2001, in vigore dal 1° gen. 2002
 (RU 2001 3308 3314; FF 1998 1095).
 
 52
@@ -2824,10 +2865,18 @@ Organizzazione giudiziaria in materia penale
 
 312.0
 
-Art. 256185
-Art. 257
-La cassa federale può rimborsare interamente o in parte le spese straordinarie che
-fossero cagionate dalla procedura investigatoria o dall’istruzione. In caso di contestazioni, decide il Dipartimento federale di giustizia e polizia.
+2 Se il reato è stato commesso in diversi Cantoni o all’estero, ovvero se l’autore
+
+principale, i coautori o i compartecipi hanno il domicilio in diversi Cantoni, il diritto
+e l’obbligo di istruire e giudicare la causa spettano al Cantone al quale il procuratore
+generale o la Corte dei reclami penali del Tribunale penale federale l’ha deferita.
+Art. 255189
+Tutte le sentenze e le dichiarazioni di non doversi procedere devono essere comunicate senza indugio al procuratore generale.
+Art. 256190
+Art. 257191
+1 Entro i limiti dei crediti stanziati, la Confederazione indennizza i Cantoni per le
+spese straordinarie loro occasionate dalla procedura investigatoria e dall’istruzione.
+2 I particolari relativi all’indennizzo sono retti dall’articolo 17 capoversi 5–7.
 
 III. Delle norme speciali per le cause di diritto penale federale attribuite
 dalla legislazione federale alle autorità cantonali
@@ -2837,25 +2886,15 @@ contro leggi federali che conferiscono alla Confederazione un diritto di alta vi
 Art. 259
 Nei casi di procedimento per reati contro leggi federali che conferiscono alla Confederazione un diritto particolare di alta vigilanza, il procuratore generale può ordinare indagini, se gli atti punibili sono stati totalmente o parzialmente commessi
 all’estero o in più Cantoni.
-Art. 260186
-La Corte dei reclami penali del Tribunale penale federale decide in merito a contestazioni tra procuratore generale della Confederazione e autorità cantonali preposte
-al procedimento penale inerenti alla competenza di indagine nei casi di criminalità
-economica e criminalità organizzata ai sensi dell’articolo 340bis del Codice penale187.
-Art. 259 a 261188
-Art. 262
-1 e 2 ...189
 
-185
-186
+189
 
-Abrogato dal n. I della LF del 22 dic. 2001 (RU 2001 3308; FF 1998 1095).
-Abrogato dall’art. 398 cpv. 2 lett. o CP (RS 311.0). Nuovo testo giusta il n. II 1 della LF
-del 22 dic. 1999 (Nuove competenze procedurali della Confederazione nei settori della
-criminalità organizzata e della criminalità economica), in vigore dal 1° gen. 2002
-(RU 2001 3071 3076; FF 1998 1095).
-187 RS 311.0
-188 Abrogati dall’art. 398 cpv. 2 lett. o CP (RS 311.0).
-189 Abrogati dall’art. 398 cpv. 2 lett. o CP (RS 311.0).
+Nuovo testo giusta il n. I della LF del 22 dic. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3308 3314; FF 1998 1095).
+190 Abrogato dal n. I della LF del 22 dic. 2001 (RU 2001 3308; FF 1998 1095).
+191 Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6087 6088; FF 2006 3877). Vedi anche le disp. trans. di detta modfica
+alla fine del presente testo.
 
 53
 
@@ -2863,59 +2902,75 @@ criminalità organizzata e della criminalità economica), in vigore dal 1° gen.
 
 Procedura penale federale
 
+Art. 260192
+La Corte dei reclami penali del Tribunale penale federale decide in merito a contestazioni tra procuratore generale della Confederazione e autorità cantonali preposte
+al procedimento penale inerenti alla competenza di indagine nei casi di criminalità
+economica e criminalità organizzata ai sensi dell’articolo 340bis del Codice penale193.
+Art. 259 a 261194
+Art. 262
+1 e 2 ...195
 3 Per quanto concerne il foro in caso di reati commessi da più coautori, la Corte dei
 
-reclami penali del Tribunale penale federale può derogare alle norme dell’articolo 349 del Codice penale svizzero.190
+reclami penali del Tribunale penale federale può derogare alle norme dell’articolo 349 del Codice penale svizzero.196
 Art. 263
-1 e 2 ...191
+1 e 2 ...197
 3 Per quanto concerne il foro in caso di concorso di reati, la Corte dei reclami penali
 
 del Tribunale penale federale può derogare alle norme dell’articolo 350 del Codice
 penale
-svizzero.192
-4 ...193
+svizzero.198
+4 ...199
 
-Art. 264194
-Art. 265195
+Art. 264200
+Art. 265201
 1 Il Consiglio federale può disporre, mediante ordinanza, che siano comunicate al
 
 procuratore generale o a un’altra autorità federale, immediatamente e senza spese, le
 sentenze, le decisioni amministrative di carattere penale e le dichiarazioni di non
 doversi procedere emesse in cause di diritto penale federale.
-2 In tutti gli altri casi il procuratore generale può esigere che gli sia comunicata per
-
-informazione, in copia integrale e senza spese, la sentenza o la dichiarazione di non
-doversi procedere.
-
-IIIbis.196 ...
-Art. 265bis a 265quinquies
-
-190
-191
 192
+
 193
 194
+195
+196
+197
+198
+199
+200
+201
 
+54
+
+Abrogato dall’art. 398 cpv. 2 lett. o CP (RS 311.0). Nuovo testo giusta il n. II 1 della LF
+del 22 dic. 1999 (Nuove competenze procedurali della Confederazione nei settori della
+criminalità organizzata e della criminalità economica), in vigore dal 1° gen. 2002
+(RU 2001 3071 3076; FF 1998 1095).
+RS 311.0
+Abrogati dall’art. 398 cpv. 2 lett. o CP (RS 311.0).
+Abrogati dall’art. 398 cpv. 2 lett. o CP (RS 311.0).
 Nuovo testo giusta l’art. 399 lett. d CP, in vigore dal 1° gen. 1942 (RS 311.0).
 Abrogati dall’art. 398 cpv. 2 lett. o CP (RS 311.0).
 Nuovo testo giusta l’art. 399 lett. d CP, in vigore dal 1° gen. 1942 (RS 311.0).
 Abrogato dall’art. 398 cpv. 2 lett. o CP (RS 311.0).
 Abrogato dal n. 9 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale
 (RS 173.71).
-195 Nuovo testo giusta il n. I della LF del 22 dic. 2001, in vigore dal 1° gen. 2002
+Nuovo testo giusta il n. I della LF del 22 dic. 2001, in vigore dal 1° gen. 2002
 (RU 2001 3308 3314; FF 1998 1095).
-196 Introdotto dal n. II 1 della LF del 22 dic. 1999 (Nuove competenze procedurali della
-Confederazione nei settori della criminalità organizzata e della criminalità economica)
-(RU 2001 3071; FF 1998 1095). Abrogato dal n. 9 dell’all. alla LF del 4 ott. 2002 sul
-Tribunale penale federale (RS 173.71).
-
-54
 
 Organizzazione giudiziaria in materia penale
 
 312.0
 
-IV.197 Del diritto di ricorso davanti alle autorità cantonali
+2 In tutti gli altri casi il procuratore generale può esigere che gli sia comunicata per
+
+informazione, in copia integrale e senza spese, la sentenza o la dichiarazione di non
+doversi procedere.
+
+IIIbis.202 ...
+Art. 265bis a 265quinquies
+
+IV.203 Del diritto di ricorso davanti alle autorità cantonali
 Art. 266
 Il procuratore generale può in ogni caso avvalersi dei rimedi giuridici previsti dal
 diritto cantonale contro sentenze, decisioni amministrative di carattere penale nonché
@@ -2945,16 +3000,15 @@ chiedere all’autorità giudicante copia della decisione motivata. Quest’ulti
 3 Se la motivazione scritta è rilasciata d’ufficio successivamente, si applica il termine
 di ricorso di cui al capoverso 1.
 
-V.198 ...
-Art. 268 a 278bis
+202
 
-197
-
-Nuovo testo giusta il n. II 1 della LF del 22 dic. 1999 (Nuove competenze procedurali
+Introdotto dal n. II 1 della LF del 22 dic. 1999 (Nuove competenze procedurali della
+Confederazione nei settori della criminalità organizzata e della criminalità economica)
+(RU 2001 3071; FF 1998 1095). Abrogato dal n. 9 dell’all. alla LF del 4 ott. 2002 sul
+Tribunale penale federale (RS 173.71).
+203 Nuovo testo giusta il n. II 1 della LF del 22 dic. 1999 (Nuove competenze procedurali
 della Confederazione nei settori della criminalità organizzata e della criminalità
 economica), in vigore dal 1° gen. 2002 (RU 2001 3071 3076; FF 1998 1095).
-198 Abrogato dal n. 10 dell’all. alla LF del 17 giu. 2005 sul Tribunale federale, con effetto dal
-1° gen. 2007 (RS 173.110).
 
 55
 
@@ -2962,9 +3016,12 @@ economica), in vigore dal 1° gen. 2002 (RU 2001 3071 3076; FF 1998 1095).
 
 Procedura penale federale
 
+V.204 ...
+Art. 268 a 278bis
+
 Parte quarta:
-Contestazioni sulla competenza e sull’assistenza giudiziaria nazionale199
-Art. 279200
+Contestazioni sulla competenza e sull’assistenza giudiziaria nazionale205
+Art. 279206
 1 In caso di contestazioni sulla competenza tra la Confederazione e un Cantone o tra
 
 Cantoni, l’autorità di perseguimento penale adita per prima sottopone la questione
@@ -2976,43 +3033,41 @@ siffatta decisione. Gli articoli 214–219 si applicano per analogia.
 3 In caso di contestazioni sull’assistenza giudiziaria nazionale, le autorità federali e
 
 cantonali interessate possono adire la Corte dei reclami penali.
-Art. 280 a 320201
+Art. 280 a 320207
 
-Parte quinta:202 ...
+Parte quinta:208 ...
 Art. 321 a 326
 
-Parte sesta: Riabilitazione. Sospensione della pena
-I. Della riabilitazione
-Art. 327 a 330203
-Art. 331
-1 Se la sentenza è stata pronunciata dalla Corte penale, la domanda di riabilitazione
-
-deve essere presentata a tale Corte.204
-2 Il presidente della Corte penale assume le informazioni necessarie.
-3 Egli sottopone, per preavviso, la domanda e gli atti al procuratore generale.
-
-199
-200
-201
-202
-203
 204
+205
+206
+207
+208
 
 56
 
+Abrogato dal n. 10 dell’all. alla LF del 17 giu. 2005 sul Tribunale federale, con effetto dal
+1° gen. 2007 (RS 173.110).
 Abrogata dal n. 2 dell’all. al DPA (RS 313.0). Nuovo testo giusta il n. 9 dell’all. alla LF
 del 4 ott. 2002 sul Tribunale penale federale, in vigore dal 1° apr. 2004 (RS 173.71).
 Abrogato dal n. 2 dell’all. al DPA (RS 313.0). Nuovo testo giusta il n. 9 dell’all. alla LF
 del 4 ott. 2002 sul Tribunale penale federale, in vigore dal 1° apr. 2004 (RS 173.71).
 Abrogati dal n. 2 dell’all. al DPA (RS 313.0).
 Abrogata dal n. 2 dell’all. al DPA (RS 313.0).
-Abrogati(o) dall’art. 398 cpv. 2 lett. o CP (RS 311.0).
-Nuovo testo giusta il n. I 3 della LF dell’8 ott. 1999 concernente la soppressione delle
-Assise federali, in vigore dal 1° mar. 2000 (RU 2000 505 511; FF 1999 6784).
 
 Organizzazione giudiziaria in materia penale
 
 312.0
+
+Parte sesta: Riabilitazione. Sospensione della pena
+I. Della riabilitazione
+Art. 327 a 330209
+Art. 331
+1 Se la sentenza è stata pronunciata dalla Corte penale, la domanda di riabilitazione
+
+deve essere presentata a tale Corte.210
+2 Il presidente della Corte penale assume le informazioni necessarie.
+3 Egli sottopone, per preavviso, la domanda e gli atti al procuratore generale.
 
 Art. 332
 Se la Corte penale pronuncia la riabilitazione, la sua decisione viene comunicata al
@@ -3029,26 +3084,10 @@ Se la sentenza è stata pronunciata dal tribunale di un Cantone, l’autorità c
 competente decide circa la domanda di riabilitazione in conformità delle disposizioni
 della presente legge.
 
-II. Della sospensione della pena
-Art. 335 a 338205
-Art. 339206
-Art. 340
-Se il tribunale deve applicare simultaneamente la legge penale della Confederazione
-e quella di un Cantone, la sospensione dell’esecuzione della pena deve essere regolata dalle disposizioni della legge applicabile al reato più grave.
-Art. 341
-1 Nelle cause giudicate dalla Corte penale, la revoca è pronunciata, a richiesta del
-
-procuratore generale e dopo aver sentito il condannato, da tale Corte.207
-2 I Cantoni designano le autorità competenti e regolano la procedura per la revoca
-
-nelle cause di diritto penale federale giudicate dalle loro autorità.
-
-205
-206
-207
+209
+210
 
 Abrogati(o) dall’art. 398 cpv. 2 lett. o CP (RS 311.0).
-Abrogato dal n. 2 dell’all. al DPA (RS 313.0).
 Nuovo testo giusta il n. I 3 della LF dell’8 ott. 1999 concernente la soppressione delle
 Assise federali, in vigore dal 1° mar. 2000 (RU 2000 505 511; FF 1999 6784).
 
@@ -3058,6 +3097,20 @@ Assise federali, in vigore dal 1° mar. 2000 (RU 2000 505 511; FF 1999 6784).
 
 Procedura penale federale
 
+II. Della sospensione della pena
+Art. 335 a 338211
+Art. 339212
+Art. 340
+Se il tribunale deve applicare simultaneamente la legge penale della Confederazione
+e quella di un Cantone, la sospensione dell’esecuzione della pena deve essere regolata dalle disposizioni della legge applicabile al reato più grave.
+Art. 341
+1 Nelle cause giudicate dalla Corte penale, la revoca è pronunciata, a richiesta del
+
+procuratore generale e dopo aver sentito il condannato, da tale Corte.213
+2 I Cantoni designano le autorità competenti e regolano la procedura per la revoca
+
+nelle cause di diritto penale federale giudicate dalle loro autorità.
+
 Parte settima: Disposizioni finali
 Art. 342
 1 A contare dall’entrata in vigore della presente legge sono abrogate le disposizioni
@@ -3065,44 +3118,77 @@ Art. 342
 contrarie emanate dalla Confederazione e dai Cantoni.
 2 Sono particolarmente abrogati:
 
+211
+212
+213
+214
+215
+216
+217
+
+58
+
 1.
 
-la legge federale del 30 giugno 1849208 sul modo di procedere nei casi di
+la legge federale del 30 giugno 1849214 sul modo di procedere nei casi di
 contravvenzione alle leggi fiscali e di polizia della Confederazione;
 
 2.
 
-la legge federale del 27 agosto 1851209 sulla procedura penale federale;
+la legge federale del 27 agosto 1851215 sulla procedura penale federale;
 
 3.
 
-gli articoli 73 e 76 del Codice penale federale del 4 febbraio 1853210;
+gli articoli 73 e 76 del Codice penale federale del 4 febbraio 1853216;
 
 4.
 
 l’articolo 10 e il capitolo III (art. 105 a 174), nonché l’articolo 220 numero 2
-della legge del 22 marzo 1893211 sull’organizzazione giudiziaria federale.
+della legge del 22 marzo 1893217 sull’organizzazione giudiziaria federale.
+
+Abrogati(o) dall’art. 398 cpv. 2 lett. o CP (RS 311.0).
+Abrogato dal n. 2 dell’all. al DPA (RS 313.0).
+Nuovo testo giusta il n. I 3 della LF dell’8 ott. 1999 concernente la soppressione delle
+Assise federali, in vigore dal 1° mar. 2000 (RU 2000 505 511; FF 1999 6784).
+[RU I 88, 28 127 art. 227 cpv. 2]
+[RU II 734]
+[RU III 335, VI 284 art. 5, 19 250, 28 127 art. 227 cpv. 1 n. 6. RU 54 799 art. 398 cpv. 2
+lett. a]
+[RU 28 127 393, 37 802, 43 453 art. 80 cpv. 2, 44 749; CS 1 148 art. 16 lett. c e in fine,
+disp. fin. mod. 20 giu. 1947. CS 3 499 art. 169]
+
+Organizzazione giudiziaria in materia penale
+
+312.0
 
 Art. 343
-Con l’attuazione del Codice penale svizzero212, le disposizioni della presente legge
+Con l’attuazione del Codice penale svizzero218, le disposizioni della presente legge
 relative alla confisca (art. 71 e 72), alla competenza locale (art. 260 a 263), alla
 riabilitazione (art. 327 a 330) ed alla sospensione dell’esecuzione della pena (art. 335
 a 338) saranno sostituite dalle corrispondenti disposizioni di esso Codice.
 Art. 344
 Il Consiglio federale fissa il giorno in cui la presente legge entrerà in vigore.
-Data dell’entrata in vigore: 1° gennaio 1935213
 
-208
-209
-210
+Disposizione transitoria relativa alla modifica del 23 marzo 2007219
+Se sono state fatte valere prima dell’entrata in vigore della modifica del 23 marzo
+2007 e non hanno potuto essere indennizzate conformemente al diritto previgente, le
+spese straordinarie di cui agli articoli 17 capoverso 4 e 257 capoverso 1 occasionate
+ai Cantoni dopo il 1° gennaio 2002 sono indennizzate in applicazione della modifica
+del 23 marzo 2007.
+Data dell’entrata in vigore: 1° gennaio 1935220
 
-[RU I 88, 28 127 art. 227 cpv. 2]
-[RU II 734]
-[RU III 335, VI 284 art. 5, 19 250, 28 127 art. 227 cpv. 1 n. 6. RU 54 799 art. 398 cpv. 2
-lett. a]
-211 [RU 28 127 393, 37 802, 43 453 art. 80 cpv. 2, 44 749; CS 1 148 art. 16 lett. c e in fine,
-disp. fin. mod. 20 giu. 1947. CS 3 499 art. 169]
-212 RS 311.0
-213 DCF del 2 ott. 1934 (RU 50 842).
+218
+219
+220
 
-58
+RS 311.0
+RU 2007 6087; FF 2006 3877
+DCF del 2 ott. 1934 (RU 50 842).
+
+59
+
+312.0
+
+60
+
+Procedura penale federale
