@@ -3,56 +3,62 @@ jurisdiction: "SG"
 number: "451.22"
 title: "Vollzugsverordnung zur interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit"
 lang: "de"
-version: "1996-03-01"
-source: "https://www.lexfind.ch/tolv/73228/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/73239/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14482"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-451.22
+Vollzugsverordnungzur interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit
 
-Vollzugsverordnung
-zur interkantonalen Vereinbarung über die polizeiliche
-Zusammenarbeit
-vom 18. November 1980 1
+vom 18. November 1980 (Stand 30. Oktober 2007)
+
 Landammann und Regierungsrat des Kantons St.Gallen
+
 erlassen
-in Ausführung der interkantonalen Vereinbarung über die polizeiliche
-Zusammenarbeit vom 21. Januar 19762
-als Verordnung:
 
-Hilfeleistung3
-Art. 1.
-1 Das Justiz- und Polizeidepartement: 4
-a) beschliesst über die polizeiliche Hilfeleistung an andere Kantone;
-b) stellt das Gesuch um polizeiliche Hilfeleistung.
-Ausdehnung einer Polizeiaktion 5
-Art. 2.
-1 Erweist sich die Ausdehnung eines Polizeieinsatzes von einem der
-Vereinbarung angehörenden Nachbarkanton auf das Kantonsgebiet als
-notwendig, so kann das Justiz- und Polizeidepartement Polizeikräften des
-Nachbarkantons die Vornahme von Amtshandlungen auf dem Kantonsgebiet
-gestatten.
-2 In dringenden Fällen beschliesst das Polizeikommando. 6 Es erstattet dem
-Justiz- und Polizeidepartement unverzüglich Bericht.
-Gemeinsame Kontrollen7
-Art. 3.
-1 Das Polizeikommando beschliesst über die polizeiliche Hilfeleistung bei
-gemeinsamen verkehrs- und kriminalpolizeilichen Kontrollen.
-Vollzugsbeginn
-Art. 4.
-1 Diese Verordnung wird ab 1. Januar 1981 angewendet.
+in Ausführung der interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit vom 21. Januar 1976[^1]
 
-1 nGS 15-72. In Vollzug ab 1. Januar 1981. Geändert durch Abschnitt II
-Ziff. 22 des VII. Nachtrags zur EDBO-MS vom 15. Januar 1996, nGS 31-31
-(sGS 143.4).
-2 sGS 451.21.
-3 Art. 2 Abs. 1 der interkantonalen Vereinbarung über die polizeiliche
-Zusammenarbeit, sGS 451.21.
-4 Ingress geändert durch VII. Nachtrag zur EDBO-MS.
-5 Art. 2 Abs. 3 der interkantonalen Vereinbarung über die polizeiliche
-Zusammenarbeit, sGS 451.21.
-6 Art. 2 Abs. 3 letzter Satz der interkantonalen Vereinbarung über die
-polizeiliche Zusammenarbeit, sGS 451.21.
-7 Art. 1 lit. a und Art. 3 der interkantonalen Vereinbarung über die
-polizeiliche Zusammenarbeit, sGS 451.21.
+als Verordnung:[^2]
+
+###### Art. 1\*Hilfeleistung
+
+<sup>1</sup> Das Sicherheits- und Justizdepartement:
+
+a)beschliesst über die polizeiliche Hilfeleistung an andere Kantone;
+
+b)stellt das Gesuch um polizeiliche Hilfeleistung.
+
+###### Art. 2\*Ausdehnung einer Polizeiaktion
+
+<sup>1</sup> Erweist sich die Ausdehnung eines Polizeieinsatzes von einem der Vereinbarung angehörenden Nachbarkanton auf das Kantonsgebiet als notwendig, so kann das Sicherheits- und Justizdepartement Polizeikräften des Nachbarkantons die Vornahme von Amtshandlungen auf dem Kantonsgebiet gestatten.
+
+<sup>2</sup> In dringenden Fällen beschliesst das Polizeikommando. Es erstattet dem Sicherheits- und Justizdepartement unverzüglich Bericht.
+
+###### Art. 3Gemeinsame Kontrollen[^3]
+
+<sup>1</sup> Das Polizeikommando beschliesst über die polizeiliche Hilfeleistung bei gemeinsamen verkehrs- und kriminalpolizeilichen Kontrollen.
+
+###### Art. 4Vollzugsbeginn
+
+<sup>1</sup> Diese Verordnung wird ab 1. Januar 1981 angewendet.
+
+\* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 15-72 | 18.11.1980 | 01.01.1981 |
+| Art. 1 | geändert | 42-101 | 30.10.2007 | keine Angabe |
+| Art. 2 | geändert | 42-101 | 30.10.2007 | keine Angabe |
+
+\* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 18.11.1980 | 01.01.1981 | Erlass | Grunderlass | 15-72 |
+| 30.10.2007 | keine Angabe | Art. 1 | geändert | 42-101 |
+| 30.10.2007 | keine Angabe | Art. 2 | geändert | 42-101 |
+
+[^1]: sGS 451.21.
+[^2]: nGS 15–72; nGS 31–101. In Vollzug ab 1. Januar 1981.
+[^3]: Art. 1 lit. a und Art. 3 der interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit, sGS 451.21.
