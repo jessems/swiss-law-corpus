@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/1662_1662_1662"
 title: "Ordinanza del 22 giugno 1998 sul «Fondo di garanzia LPP» (OFG)"
 short: "OFG"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1662_1662_1662/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1662_1662_1662-20050101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1662_1662_1662/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1662_1662_1662-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul «Fondo di garanzia LPP»
 831.432.1
 
 (OFG)
-del 22 giugno 1998 (Stato 23 novembre 2004)
+del 22 giugno 1998 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 56 capoversi 3 e 4, 59 capoverso 2 e 97 capoverso 1 della legge
@@ -104,10 +104,9 @@ Rapporto
 1 Il fondo di garanzia presenta ogni anno all’UFAS, a destinazione del Consiglio
 
 federale, il rapporto di gestione e il conto annuale.
-2 L’organo
+2 L’organo di controllo del fondo di garanzia presenta ogni anno all’UFAS il rap-
 
-di controllo del fondo di garanzia presenta ogni anno all’UFAS il
-rapporto d’esame.
+porto d’esame.
 Art. 9
 
 Elenco degli istituti di previdenza
@@ -499,23 +498,7 @@ Modifica del diritto vigente
 L’ordinanza del 29 giugno 198320 concernente la vigilanza sugli istituti di previdenza e la loro registrazione è modificata come segue:
 Art. 10 cpv. 2
 Abrogato
-Art. 29
-
-Disposizione transitoria
-
-1 Gli istituti di previdenza che al momento dell’entrata in vigore della presente ordi-
-
-nanza sono sottoposti alla LFLP21 e non sono registrati secondo l’articolo 48 LPP
-sono tenuti ad annunciarsi per scritto, entro il 31 ottobre 1998, all’organo di direzione del fondo di garanzia. Le autorità di vigilanza li informano dell’obbligo di
-notifica.
-2 Gli organi di controllo degli istituti di previdenza che devono annunciarsi all’organo di direzione del fondo di garanzia controllano che l’istituto di previdenza
-rispetti tale obbligo. Se un istituto non si annuncia, lo menzionano nel loro rapporto
-e ne informano senza indugio la direzione del fondo di garanzia.
-3 I contributi al fondo di garanzia secondo l’articolo 12 sono riscossi per la prima
-
-volta nel 2000.
-4 I contributi per il 1998 e il 1999 sono riscossi secondo il diritto previgente.
-
+Art. 2921
 Art. 30
 
 Entrata in vigore
@@ -530,4 +513,5 @@ La presente ordinanza entra in vigore il 1° luglio 1998.
 
 [RU 1986 1703]
 RS 831.435.1
-RS 831.42
+Abrogato dal n. IV 49 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
