@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "451.20"
 title: "Loi sur le Conservatoire de musique neuchâtelois"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/54882/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/54884/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10323"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ juin
 
 Loi
 sur le Conservatoire de musique neuchâtelois
+
+Etat au
+er
+1 janvier 2008
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 10 mai 2006,
@@ -75,12 +79,6 @@ marche du Conservatoire de musique neuchâtelois.
 
 Il prend toute disposition utile qui n’est pas expressément réservée au Conseil
 d’Etat.
-
-FO 2006 No 50
-
-1
-
-451.20
 Commission du
 Conservatoire de
 musique
@@ -88,6 +86,11 @@ musique
 Art. 6 1Une commission du Conservatoire de musique neuchâtelois est
 nommée au début de chaque période administrative par le Conseil d’Etat qui
 en détermine la composition et l’organisation.
+FO 2006 No 50
+
+1
+
+451.20
 2
 
 La commission comprend sept membres.
@@ -157,6 +160,11 @@ administratif
 Art. 10 Le statut du personnel administratif est régi par la loi sur le statut de la
 fonction publique, du 28 juin 1995.
 
+IV. Année scolaire
+Début et durée
+
+Art. 11 L’année scolaire correspond à celle des lycées cantonaux.
+
 1)
 
 2
@@ -164,11 +172,6 @@ fonction publique, du 28 juin 1995.
 RSN 152.510
 
 451.20
-IV. Année scolaire
-Début et durée
-
-Art. 11 L’année scolaire correspond à celle des lycées cantonaux.
-
 V. Dispositions financières
 Investissement et
 fonctionnement
@@ -189,14 +192,13 @@ VI. Procédure et voies de recours
 Procédure et voies
 de recours
 
-Art. 15 1Les dispositions de la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19792), sont applicables aux décisions prises
+Art. 152) 1Les dispositions de la loi sur la procédure et la juridiction
+administratives (LPJA), du 27 juin 19793), sont applicables aux décisions prises
 en application de la présente loi.
 2
 
-Un recours contre les décisions de la direction peut être formé dans les vingt
-jours devant le Département de l'éducation, de la culture et des sports, puis
-contre la décision de ce dernier au Tribunal administratif.
+Les décisions de la direction peuvent faire l'objet d'un recours au
+département, puis au Tribunal administratif.
 
 VII. Dispositions transitoires et finales
 Disposition
@@ -228,7 +230,7 @@ spécialisée de Suisse occidentale (HES-SO).
 Abrogation
 
 Art. 17 La présente loi abroge la loi sur le Conservatoire neuchâtelois, du 27
-juin 19953).
+juin 19954).
 
 Référendum
 
@@ -237,23 +239,22 @@ Art. 18 Elle est soumise au référendum facultatif.
 Entrée en vigueur
 
 Art. 19
-2)
-3)
 
 1
 
 La présente loi entre en vigueur le 1er janvier 2007.
 
-RSN 152.130
-FO 1995 N° 69
-
-3
-
-451.20
 2
 
 Le Conseil d’État pourvoit s’il y a lieu à sa promulgation et à son exécution.
 
 Loi promulguée par le Conseil d’Etat le 23 août 2006.
+2)
+3)
+4)
 
-4
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
+RSN 152.130
+FO 1995 N° 69
+
+3
