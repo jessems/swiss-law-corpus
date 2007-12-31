@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "846a"
 title: "Beschluss über die Bekämpfung der Rinderseuche IBR-IPV (Infektiöse Bovine Rhinotracheitis – Infektiöse Pustulöse Vulvovaginitis)"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/58568/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/58569/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11076"
 format: "pdf"
 ---
@@ -25,91 +25,82 @@ beschliesst:
 
 Überwachung der Seuchenlage
 
-Die Milchviehbestände sind jährlich zweimal durch serologische Untersuchung von Kannenmilchproben auf
-IBR-IPV-Infektionen zu kontrollieren.
-1
+1 Die Milchviehbestände sind jährlich zweimal durch serologische Untersuchung von Kannenmilchproben
 
-Das Kantonale Amt für Lebensmittelkontrolle und Verbraucherschutz 2a untersucht die
-Kannenmilchproben, die durch die Ortsexperten in den Milchannahmestellen erhoben werden, und meldet
-die Befunde dem Kantonstierarzt.
-2
+auf IBR-IPV-Infektionen zu kontrollieren.
 
-Der Kantonstierarzt beauftragt den Kontrolltierarzt, verdächtige und verseuchte Bestände blutserologisch zu
-untersuchen.
-3
+2 Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz 2a untersucht die Kannenmilchproben, die
 
-4
+durch die Ortsexperten in den Milchannahmestellen erhoben werden, und meldet die Befunde dem
+Kantonstierarzt.
 
-Die Viehhandelsbestände sind zusätzlich jährlich mindestens einmal blutserologisch zu untersuchen.
+3 Der Kantonstierarzt beauftragt den Kontrolltierarzt, verdächtige und verseuchte Bestände blutserologisch
 
-Im Einvernehmen mit dem Bundesamt für Veterinärwesen kann der Kantonstierarzt die Zeitabstände für die
-periodischen Untersuchungen angemessen verlängern.
-5
+zu untersuchen.
 
+4 Die Viehhandelsbestände sind zusätzlich jährlich mindestens einmal blutserologisch zu untersuchen.
+
+5 Im Einvernehmen mit dem Bundesamt für Veterinärwesen kann der Kantonstierarzt die Zeitabstände für
+
+die periodischen Untersuchungen angemessen verlängern.
 §2
 
 Kontrolltierarzt
 
-Kontrolltierarzt im Sinne dieser Verordnung ist der mit der Bekämpfung der Tuberkulose und der
+1 Kontrolltierarzt im Sinne dieser Verordnung ist der mit der Bekämpfung der Tuberkulose und der
+
 Brucellose amtlich beauftragte Tierarzt.
-1
 
-Der Kontrolltierarzt stellt auf Verlangen des Tierhalters Zeugnisse aus für Tiere aus IBR-IPV-frei
+2 Der Kontrolltierarzt stellt auf Verlangen des Tierhalters Zeugnisse aus für Tiere aus IBR-IPV-frei
+
 anerkannten Beständen, sofern die Bedingungen gemäss Art. 42a.3 der Tierseuchenverordnung 3 erfüllt sind.
-2
-
 §3
 
 Zeugnisse für neueingestellte Tiere
 
-Tiere der Rindergattung dürfen in Bestände des Kantons Luzern nur verbracht werden, wenn sie mit dem
+1 Tiere der Rindergattung dürfen in Bestände des Kantons Luzern nur verbracht werden, wenn sie mit dem
+
 grünen tierärztlichen Zeugnis begleitet sind, das bestätigt, dass eine blutserologische Untersuchung, die nicht
 länger als sechs Wochen zurückliegt, einen negativen Befund ergeben hat und der Herkunftsbestand
 anerkannt frei ist von IBR-IPV.
-1
 
-2
-
-Der Tierhalter hat das Zeugnis während dreier Jahre aufzubewahren.
+2 Der Tierhalter hat das Zeugnis während dreier Jahre aufzubewahren.
 
 §4
 
 Nachkontrollen
 
-Der Tierhalter hat alle neueingestellten Tiere, die aus andern Kantonen stammen, innert der
+1 Der Tierhalter hat alle neueingestellten Tiere, die aus andern Kantonen stammen, innert der
+
 Währschaftsfrist, spätestens innert drei Wochen, blutserologisch auf IBR-IPV untersuchen zu lassen.
-1
 
-Der Kantonstierarzt kann weitere Nachkontrollen anordnen, sofern dies seuchenpolizeilich notwendig
+2 Der Kantonstierarzt kann weitere Nachkontrollen anordnen, sofern dies seuchenpolizeilich notwendig
+
 erscheint.
-2
-
 §5
 
 Ausnahmen
 
-Der Kantonstierarzt kann im Rahmen der Tierseuchenverordnung unter sichernden Bedingungen
-Ausnahmen von den Vorschriften gemäss den §§ 3 und 4 bewilligen.
-1
+1 Der Kantonstierarzt kann im Rahmen der Tierseuchenverordnung unter sichernden Bedingungen
 
-Im Einvernehmen mit dem Bundesamt für Veterinärwesen kann der Kantonstierarzt für Regionen mit
+Ausnahmen von den Vorschriften gemäss den §§ 3 und 4 bewilligen.
+
+2 Im Einvernehmen mit dem Bundesamt für Veterinärwesen kann der Kantonstierarzt für Regionen mit
+
 günstiger Seuchenlage gestatten, dass Tiere aus IBR-IPV-freien Beständen ohne vorgängige blutserologische
 Untersuchung in andere Bestände verbracht werden.
-2
-
 §6
 
 Kostentragung
 
-Die Kosten für amtlich angeordnete Laboratoriumsuntersuchungen werden von der Tierseuchenkasse
+1 Die Kosten für amtlich angeordnete Laboratoriumsuntersuchungen werden von der Tierseuchenkasse
+
 übernommen.
-1
 
-Die Kosten für die Entnahme und Einsendung von Blutproben sind in der Regel vom Tierhalter zu bezahlen.
-Bei Bestandesuntersuchungen im Zusammenhang mit der Sanierung werden die Tierarztkosten von der
-Tierseuchenkasse übernommen.
-2
+2 Die Kosten für die Entnahme und Einsendung von Blutproben sind in der Regel vom Tierhalter zu
 
+bezahlen. Bei Bestandesuntersuchungen im Zusammenhang mit der Sanierung werden die Tierarztkosten
+von der Tierseuchenkasse übernommen.
 §7
 
 Strafbestimmungen
@@ -131,8 +122,8 @@ Der Staatsschreiber: Schwegler
 * G 1983 44. Vom Bundesrat am 3. Februar 1983 genehmigt.
 1 SR 916.40
 2 SR 916.401
-2a Gemäss Änderung vom 17. Februar 2006 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die
-Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Januar 2006 (G 2006 37), wurde die Bezeichnung «Kantonales
-Laboratorium» durch «Kantonales Amt für Lebensmittelkontrolle und Verbraucherschutz» ersetzt.
+2a Gemäss Änderung vom 5. Juni 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung
+der Departemente in Dienststellen, in Kraft seit dem 1. Januar 2008 (G 2007 177), wurde die Bezeichnung «Kantonales Amt für
+Lebensmittelkontrolle und Verbraucherschutz» durch «Dienststelle Lebensmittelkontrolle und Verbraucherschutz» ersetzt.
 3 SR 916.401
 4 SR 916.40
