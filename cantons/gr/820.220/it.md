@@ -3,347 +3,308 @@ jurisdiction: "GR"
 number: "820.220"
 title: "Ausführungsbestimmungen über die energetischen Anforderungen an kantonseigene und vom Kanton subventionierte Bauten und haustechnische Anlagen"
 lang: "it"
-version: "2001-07-01"
-source: "https://www.lexfind.ch/tolv/41310/it"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/41317/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7902"
 format: "pdf"
 ---
 
-820.220 Disposizioni esecutive sui requisiti energetici per edifici e impianti tecnico-abitativi di proprietà del
+820.220
+
+Disposizioni esecutive sui requisiti energetici per
+edifici e impianti tecnico-abitativi di proprietà del
 Cantone e sovvenzionati dal Cantone (DERC)
 emanate dal Governo il 3 aprile 2001
-ai sensi dell’art. 3 della legge sull’energia del Cantone dei Grigioni (LGE) 1 del 7 marzo 1993 nonché degli art. 2 e 24
-dell’ordinanza sull’energia del Cantone dei Grigioni (OGE) 2 del 1° ottobre 1992
+ai sensi dell'art. 3 della legge sull'energia del Cantone dei Grigioni
+(LGE) 1) del 7 marzo 1993 nonché degli art. 2 e 24 dell'ordinanza
+sull'energia del Cantone dei Grigioni (OGE) 2) del 1° ottobre 1992
+
 I.
-Art.
 
 Disposizioni generali
+
+Art. 1
+Le disposizioni della presente ordinanza trovano applicazione nella co- Campo
+struzione, nel risanamento nonché nell'esercizio di edifici e impianti tec- d'applicazione
+nico-abitativi di proprietà del Cantone e sovvenzionati dal Cantone. Ne
+sono eccettuati gli edifici e gli impianti tecnico-abitativi che sono finanziariamente sostenuti dal Cantone sulla base della legge sulla costruzione
+di abitazioni a scopo sociale e sul miglioramento delle condizioni d'abitazione nella regione di montagna 3).
+Art. 2
+La presente ordinanza si prefigge un'utilizzazione esemplare, parsimonio- Scopo
+sa e razionale dell'energia nella costruzione, nel risanamento e nell'esercizio di edifici e impianti tecnico-abitativi di proprietà del Cantone e sovvenzionati.
+Art. 3
+1
+Nella costruzione e nel risanamento di edifici e impianti di proprietà del Principio
+Cantone e sovvenzionati dal Cantone devono essere accuratamente
+chiariti l'impiego parsimonioso e razionale dell'energia nonché
+l'approvvigionamento energetico adeguato.
+2
+Oltre a ciò occorre:
+a) ridurre il fabbisogno energetico ad un minimo sostenibile dal profilo
+dell'esercizio;
+
+1) CSC 820.200
+2) CSC 820.210
+3) CSC 950.250
+
+1.1.2008
+
 1
 
-Campo d’applicazione
+820.220
 
-Le disposizioni della presente ordinanza trovano applicazione nella costruzione, nel risanamento nonché nell’esercizio di
-edifici e impianti tecnico-abitativi di proprietà del Cantone e sovvenzionati dal Cantone. Ne sono eccettuati gli edifici e gli
-impianti tecnico-abitativi che sono finanziariamente sostenuti dal Cantone sulla base della legge sulla costruzione di
-abitazioni a scopo sociale e sul miglioramento delle condizioni d'abitazione nella regione di montagna 3 .
-Art.
-
-2
-
-Scopo
-
-La presente ordinanza si prefigge un’utilizzazione esemplare, parsimoniosa e razionale dell’energia nella costruzione,
-nel risanamento e nell’esercizio di edifici e impianti tecnico-abitativi di proprietà del Cantone e sovvenzionati.
-Art.
-
-3
-
-Principio
-
-1 Nella costruzione e nel risanamento di edifici e impianti di proprietà del Cantone e sovvenzionati dal Cantone devono
-
-essere accuratamente chiariti l’impiego parsimonioso e razionale dell’energia nonché l’approvvigionamento energetico
-adeguato.
-2 Oltre a ciò occorre:
-
-a)
-
-ridurre il fabbisogno energetico ad un minimo sostenibile dal profilo dell’esercizio;
-
+Requisiti energetici per edifici e impianti sovvenzionati
 b)
-
-perseguire uno sfruttamento il più ampio possibile del guadagno di calore e del calore restituito;
-
 c)
-
-coprire il fabbisogno di energia residua tramite una scelta opportuna delle fonti e dei sistemi energetici, e
-
 d)
-
-al momento di stabilire l’impiego di energia tener conto della valenza energetica.
-
-Art.
-
-4
 
 Termini
 
+Art. 4
 Nella presente ordinanza significa:
-a)
-
-edifici e impianti tecnico-abitativi di proprietà del Cantone: edifici e impianti tecnico-abitativi di proprietà del
-Cantone, di suoi istituti ed esercizi non autonomi, fatta eccezione per la cassa pensioni.
-
-b)
-
-edifici e impianti tecnico-abitativi sovvenzionati dal Cantone: edifici e impianti tecnico-abitativi, alla cui costruzione o
-esercizio il Cantone partecipa sotto forma di sovvenzioni o altri sussidi cantonali.
-
-c)
-
-costruzione: costruzione di nuovi edifici, trasformazione e ampliamento di quelli esistenti.
-
-d)
-
-edifici e impianti tecnico-abitativi esistenti: edifici e impianti tecnico-abitativi che vengono qualitativamente
-modificati, senza che la loro sostanza sia rimpiazzata.
-
-e)
-
-edifici e impianti tecnico-abitativi nuovi: edifici e impianti tecnico-abitativi che finora non esistevano e quelli che
-vengono completamente sostituiti con altri.
-
-f)
-
-risanamento: migliorie qualitative di edifici ed impianti tecnico-abitativi esistenti.
-
-g)
-
-fabbisogno energetico: quantitativo energetico annuo che è necessario per un’utilizzazione standard giusta le
-norme SIA menzionate nell’articolo 1 DER 4 .
-
-h)
-
-utilizzazione dell’energia: il modo in cui una determinata energia viene impiegata.
-
-i)
-
-approvvigionamento energetico: messa a disposizione della corrispondente energia a copertura del fabbisogno
-energetico.
-
-j)
-
-spese esterne: spese delle fonti energetiche con supplemento per ripercussioni sull’ambiente.
+a) edifici e impianti tecnico-abitativi di proprietà del Cantone: edifici e
+impianti tecnico-abitativi di proprietà del Cantone, di suoi istituti ed
+esercizi non autonomi, fatta eccezione per la cassa pensioni.
+b) edifici e impianti tecnico-abitativi sovvenzionati dal Cantone: edifici
+e impianti tecnico-abitativi, alla cui costruzione o esercizio il
+Cantone partecipa sotto forma di sovvenzioni o altri sussidi cantonali.
+c) costruzione: costruzione di nuovi edifici, trasformazione e ampliamento di quelli esistenti.
+d) edifici e impianti tecnico-abitativi esistenti: edifici e impianti tecnicoabitativi che vengono qualitativamente modificati, senza che la loro
+sostanza sia rimpiazzata.
+e) edifici e impianti tecnico-abitativi nuovi: edifici e impianti tecnicoabitativi che finora non esistevano e quelli che vengono completamente sostituiti con altri.
+f) risanamento: migliorie qualitative di edifici ed impianti tecnico-abitativi esistenti.
+g) fabbisogno energetico: quantitativo energetico annuo che è
+necessario per un'utilizzazione standard giusta le norme SIA
+menzionate nell'articolo 1 DER 1).
+h) utilizzazione dell'energia: il modo in cui una determinata energia viene impiegata.
+i) approvvigionamento energetico: messa a disposizione della corrispondente energia a copertura del fabbisogno energetico.
+j) spese esterne: spese delle fonti energetiche con supplemento per ripercussioni sull'ambiente.
 
 II.
+Piano energetico
+per edifici ed
+impianti tecnicoabitativi nuovi
+
+perseguire uno sfruttamento il più ampio possibile del guadagno di
+calore e del calore restituito;
+coprire il fabbisogno di energia residua tramite una scelta opportuna
+delle fonti e dei sistemi energetici, e
+al momento di stabilire l'impiego di energia tener conto della valenza
+energetica.
 
 Requisiti a livello di piano
 
-Art.
+Art. 5
+Per la costruzione di edifici e impianti tecnico-abitativi di proprietà del
+Cantone e sovvenzionati del Cantone si deve allestire per le singole fasi
+della progettazione un piano energetico con il seguente contenuto minimo:
 
-5
+1) CSC 820.215
 
-Piano energetico per edifici ed impianti tecnico-abitativi nuovi
+2
 
-Per la costruzione di edifici e impianti tecnico-abitativi di proprietà del Cantone e sovvenzionati del Cantone si deve
-allestire per le singole fasi della progettazione un piano energetico con il seguente contenuto minimo:
+1.1.2008
+
+Requisiti energetici per edifici e impianti sovvenzionati
 a)
-
-descrizione del piano architettonico relativo agli influssi energetici naturali (sole, ombra, vento, posizione climatica
-ecc.) e dell’ottimizzazione della copertura del fabbisogno tramite il procacciamento di energia di terzi (isolamento
-del rivestimento, locali tampone, fonti di calore interne ecc.);
 
 b)
 
-requisiti rilevanti dal profilo energetico che i locali devono avere per i relativi utenti (occupazione ed utilizzo,
-temperatura, illuminazione, strumenti ed apparecchi, acqua calda, ventilazione, climatizzazione ecc.) e le loro
-conseguenze per l’intero fabbisogno energetico dell’edificio;
-
 c)
-
-composizione del fabbisogno energetico prevedibile per il caldo, il freddo e l’elettricità nonché calcolo dei relativi
-indicatori d’energia;
-
 d)
-
-proposta per l’approvvigionamento energetico dell’edificio con confronto e ponderazione dei risultati di varianti
-verificate, anche in considerazione delle spese esterne;
-
 e)
-
-dichiarazioni circa la protezione dal caldo in estate, e
-
 f)
 
-capitolato degli impegni "energia" per gli esperti partecipanti alla pianificazione e alla progettazione degli edifici
-nonché per il controllo qualità.
+820.220
 
-Art.
+descrizione del piano architettonico relativo agli influssi energetici
+naturali (sole, ombra, vento, posizione climatica ecc.) e dell'ottimizzazione della copertura del fabbisogno tramite il procacciamento di
+energia di terzi (isolamento del rivestimento, locali tampone, fonti di
+calore interne ecc.);
+requisiti rilevanti dal profilo energetico che i locali devono avere per
+i relativi utenti (occupazione ed utilizzo, temperatura, illuminazione,
+strumenti ed apparecchi, acqua calda, ventilazione, climatizzazione
+ecc.) e le loro conseguenze per l'intero fabbisogno energetico dell'edificio;
+composizione del fabbisogno energetico prevedibile per il caldo, il
+freddo e l'elettricità nonché calcolo dei relativi indicatori d'energia;
+proposta per l'approvvigionamento energetico dell'edificio con confronto e ponderazione dei risultati di varianti verificate, anche in considerazione delle spese esterne;
+dichiarazioni circa la protezione dal caldo in estate, e
+capitolato degli impegni „energia“ per gli esperti partecipanti alla
+pianificazione e alla progettazione degli edifici nonché per il
+controllo qualità.
 
-6
+Art. 6
+Per il risanamento di edifici e impianti tecnico-abitativi di proprietà del Piani energetici
+trasformazioCantone e sovvenzionati dal Cantone si deve allestire per le singole fasi per
+ni e risanamenti
+della progettazione un piano energetico con il seguente contenuto minimo: di edifici
+a) stato attuale delle parti esterne dell'edificio, degli impianti tecnici
+dell'edificio inclusi i consumatori di elettricità e del consumo di
+energia totale (se possibile: statistica sull'arco di almeno tre anni);
+b) dati concernenti il potenziale di risparmio energetico e le sue ripercussioni sugli agenti inquinanti dell'aria nonché dati relativi alle misure economiche di risparmio energetico;
+c) dati giusta l'articolo 5 lettere b-f.
+Art. 7
+Prima dell'acquisto di un immobile devono essere soddisfatti i requisiti a Acquisto di
+immobili
+livello di piano di cui all'articolo 6 lettere a e b.
+Art. 8 1)
+I piani giusta gli articoli 5 e 7 devono essere allegati alla domanda di ap- Inoltro e
+di
+provazione del progetto. Essi vengono valutati dall'Ufficio edile dietro valutazione
+piani
+consultazione dell'Ufficio dell'energia e dei trasporti all'attenzione del
+Governo.
 
-Piani energetici per trasformazioni e risanamenti di edifici
+1) Testo giusta DG dell'11 dic. 2007; entra in vigore il 1° gen. 2008
 
-Per il risanamento di edifici e impianti tecnico-abitativi di proprietà del Cantone e sovvenzionati dal Cantone si deve
-allestire per le singole fasi della progettazione un piano energetico con il seguente contenuto minimo:
-a)
+1.1.2008
 
-stato attuale delle parti esterne dell’edificio, degli impianti tecnici dell’edificio inclusi i consumatori di elettricità e del
-consumo di energia totale (se possibile: statistica sull’arco di almeno tre anni);
+3
 
-b)
+820.220
 
-dati concernenti il potenziale di risparmio energetico e le sue ripercussioni sugli agenti inquinanti dell’aria nonché
-dati relativi alle misure economiche di risparmio energetico;
+Requisiti energetici per edifici e impianti sovvenzionati
 
-c)
-
-dati giusta l’articolo 5 lettere b-f.
-
-Art.
-
-7
-
-Acquisto di immobili
-
-Prima dell’acquisto di un immobile devono essere soddisfatti i requisiti a livello di piano di cui all’articolo 6 lettere a e b.
-Art.
-
-8
-
-Inoltro e valutazione di piani
-
-I piani giusta gli articoli 5 e 7 devono essere allegati alla domanda di approvazione del progetto. Essi vengono valutati
-dall’Ufficio edile dietro consultazione dell’Ufficio dell’energia all’attenzione del Governo.
 III.
-Art.
 
-Requisiti energetici richiesti ad edifici ed impianti tecnico-abitativi
-9
+Edifici e impianti
+tecnico-abitativi
+di proprietà del
+Cantone 1)
 
-1 Nuovi edifici devono soddisfare requisiti che sono almeno del 10 percento più severi di quelli della norma SIA 380/1
+Edifici e impianti
+tecnico-abitativi
+sovvenzionati
 
-"Energia termica nell’edilizia", edizione 2001.
-2 Edifici esistenti devono soddisfare i valori soglia di edifici nuovi giusta la norma SIA 380/1 "Energia termica nell’edilizia",
+Manutenzione ed
+esercizio
 
-edizione 2001.
-3 Impianti tecnico-abitativi devono soddisfare almeno i requisiti delle disposizioni esecutive sui requisiti energetici per
+Personale di
+portineria
 
+Requisiti energetici richiesti ad edifici ed impianti
+tecnico-abitativi
+
+Art. 9
+1 2)
+Nuovi edifici devono soddisfare requisiti che sono almeno del 10
+percento più severi di quelli della norma SIA 380/1 "Energia termica negli
+edifici", edizione 2007.
+2 3)
+Edifici esistenti devono soddisfare i valori limite di edifici nuovi giusta
+la norma SIA 380/1 "Energia termica negli edifici", edizione 2007.
+3
+Impianti tecnico-abitativi devono soddisfare almeno i requisiti delle disposizioni esecutive sui requisiti energetici per edifici e impianti tecnicoabitativi (DER).
+Art. 10
+Edifici nonché impianti tecnico-abitativi sovvenzionati devono soddisfare
+almeno i requisiti delle disposizioni esecutive sui requisiti energetici per
 edifici e impianti tecnico-abitativi (DER).
-Art.
+Art. 11
+1
+Va assicurata la manutenzione a regola d'arte degli edifici e degli
+impianti tecnico-abitativi da parte di personale qualificato nonché tramite
+istruzioni di comportamento.
+2
+L'Ufficio edile offre consulenza agli utenti degli edifici per questioni inerenti la manutenzione e l'esercizio. Esso può emanare relative istruzioni.
+3 4)
+L'Ufficio dell'energia e dei trasporti allestisce un regolamento
+energetico interno dei vari edifici.
+Art. 12
+1
+Per il personale di portineria i compiti rilevanti dal profilo energetico
+vengono registrati nel capitolato degli impegni.
+2
+Il personale di portineria va istruito, sorvegliato e regolarmente aggiornato e perfezionato.
+3
+L'istruzione e la sorveglianza del personale di portineria spettano, per
+quanto riguarda gli edifici e gli impianti tecnico-abitativi di proprietà del
+Cantone ed i suoi istituti non autonomi, all'Ufficio edile.
 
-10
+1) Introduzione giusta DG dell'11 dic. 2007; entra in vigore il 1° gen. 2008
+2) Testo giusta DG dell'11 dic. 2007; entra in vigore il 1° gen. 2008
+3) Testo giusta DG dell'11 dic. 2007; entra in vigore il 1° gen. 2008
+4) Testo giusta DG dell'11 dic. 2007; entra in vigore il 1° gen. 2008
 
-Edifici ed impianti tecnico-abitativi sovvenzionati
+4
 
-Edifici nonché impianti tecnico-abitativi sovvenzionati devono soddisfare almeno i requisiti delle disposizioni esecutive
-sui requisiti energetici per edifici e impianti tecnico-abitativi (DER).
-Art.
+1.1.2008
 
-11
+Requisiti energetici per edifici e impianti sovvenzionati
 
-Manutenzione ed esercizio
+820.220
 
-1 Va assicurata la manutenzione ad opera d’arte degli edifici e degli impianti tecnico-abitativi da parte personale
+Art. 13
+1
+Per l'esercizio e la manutenzione degli edifici ed impianti tecnico-abita- Acquisto di
+tivi vanno acquistati ed impiegati apparecchi con un esiguo consumo apparecchi
+energetico (label energia ecc.).
+2 1)
+L'Ufficio dell'energia e dei trasporti allestisce una lista di apparecchi
+opportuni e informa periodicamente gli acquirenti di attrezzi circa lo stato
+dell'offerta.
 
-qualificato nonché tramite istruzioni di comportamento.
-2 L’Ufficio edile offre consulenza agli utenti degli edifici per questioni inerenti la manutenzione e l’esercizio. Esso può
-
-emanare relative istruzioni.
-
-3 L’Ufficio dell’energia allestisce un regolamento energetico interno dei vari edifici.
-
-Art.
-
-12
-
-Personale di portineria
-
-1 Per il personale di portineria i compiti rilevanti dal profilo energetico vengono registrati nel capitolato degli impegni.
-2 Il personale di portineria va istruito, sorvegliato e regolarmente aggiornato e perfezionato.
-3 L’istruzione e la sorveglianza del personale di portineria spettano, per quanto riguarda gli edifici e gli impianti tecnico-
-
-abitativi di proprietà del Cantone ed i suoi istituti non autonomi, all’Ufficio edile.
-Art.
-
-13
-
-Acquisto di apparecchi
-
-1 Per l’esercizio e la manutenzione degli edifici ed impianti tecnico-abitativi vanno acquistati ed impiegati apparecchi con
-
-un esiguo consumo energetico (label energia ecc.).
-2 L’Ufficio dell’energia allestisce una lista di apparecchi opportuni e informa periodicamente gli acquirenti di attrezzi circa
-
-lo stato dell’offerta.
 IV.
 
 Misurazione e valutazione del consumo energetico
 
-Art.
+Art. 14
+Si deve effettuare un controllo sul consumo energetico degli edifici e im- Principio
+pianti tecnico-abitativi di proprietà del Cantone.
+Art. 15
+Per quanto riguarda gli edifici e gli impianti tecnico-abitativi di proprietà
+del Cantone ed i suoi istituti ed esercizi non autonomi i dati statistici vengono rilevati dall'Ufficio edile.
+Art. 16
+Su richiesta i titolari degli edifici e impianti sovvenzionati dal Cantone so- Edifici ed impianti tecnicono tenuti ad informare gli uffici cantonali circa il consumo energetico.
+abitativi sovvenzionati dal
 
-14
+Cantone
+Art. 17
+L'Ufficio edile sottopone al Governo, annualmente nel quadro della piani- Piano di
+ficazione del bilancio e delle finanze, le proposte richieste dall'articolo 2 risanamento
+dell'OGE 2) per il risanamento tecnico-energetico degli edifici ed impianti
+tecnico-abitativi ai sensi di un piano di risanamento che si muove su più
+livelli.
 
-Principio
-
-Si deve effettuare un controllo sul consumo energetico degli edifici e impianti tecnico-abitativi di proprietà del Cantone.
-Art.
-
-15
-
-Edifici ed impianti tecnico-abitativi di proprietà del Cantone
-
-Per quanto riguarda gli edifici e gli impianti tecnico-abitativi di proprietà del Cantone ed i suoi istituti ed esercizi non
-autonomi i dati statistici vengono rilevati dall’Ufficio edile.
-Art.
-
-16
-
-Edifici ed impianti tecnico-abitativi sovvenzionati dal Cantone
-
-Su richiesta i titolari degli edifici e impianti sovvenzionati dal Cantone sono tenuti ad informare gli uffici cantonali circa il
-consumo energetico.
-Art.
-
-17
-
-Piano di risanamento
-
-L’Ufficio edile sottopone al Governo, annualmente nel quadro della pianificazione del bilancio e delle finanze, le proposte
-richieste dall’articolo 2 dell’OGE 5 per il risanamento tecnico-energetico degli edifici ed impianti tecnico-abitativi ai sensi
-di un piano di risanamento che si muove su più livelli.
 V.
 
 Disposizioni finali
 
-Art.
-
-18
-
-Disposizioni transitorie
-
-1 Progetti, che sono stati inoltrati prima dell’entrata in vigore della presente ordinanza, vengono valutati giusta il vecchio
-
-diritto.
-2 Per progetti inoltrati fino alla fine del 2001 il metodo di verifica concernente i requisiti per edifici e impianti tecnico-
-
-abitativi può essere presentato a scelta secondo il diritto precedente o secondo il nuovo diritto.
-Art.
-
-19
-
-Abrogazione del diritto previgente
-
-L’ordinanza sui requisiti energetici per edifici e impianti di proprietà del Cantone e sovvenzionati dal Cantone (OrEK) del
-4 febbraio 1997 6 è abrogata.
-Art.
-
-20
-
-Entrata in vigore
-
-Le presenti disposizioni esecutive entrano in vigore il 1° luglio 2001.
-Note finali
+Art. 18
 1
+Progetti, che sono stati inoltrati prima dell'entrata in vigore della presen- Disposizioni
+transitorie
+te ordinanza, vengono valutati giusta il vecchio diritto.
+2 3)
+Per progetti inoltrati entro la fine del 2007 la procedura di verifica
+concernente i requisiti per edifici e impianti tecnico-abitativi può avvenire
+a scelta secondo il diritto precedente o secondo il nuovo diritto.
+1) Testo giusta DG dell'11 dic. 2007; entra in vigore il 1° gen. 2008
+2) CSC 820.210
+3) Testo giusta DG dell'11 dic. 2007; entra in vigore il 1° gen. 2008
 
-CSC 820.200
-
-2
-
-CSC 820.210
-
-3
-
-CSC 950.250
-
-4
-
-CSC 820.215
+1.1.2008
 
 5
 
-CSC 820.210
+820.220
+
+Requisiti energetici per edifici e impianti sovvenzionati
+
+Abrogazione del
+diritto previgente
+
+Art. 19
+L'ordinanza sui requisiti energetici per edifici e impianti di proprietà del
+Cantone e sovvenzionati dal Cantone (OrEK) del 4 febbraio 1997 1) è
+abrogata.
+
+Entrata in vigore
+
+Art. 20
+Le presenti disposizioni esecutive entrano in vigore il 1° luglio 2001.
+
+1) AGS 1997, 3836
 
 6
 
-AGS 1997, 3836
+1.1.2008
