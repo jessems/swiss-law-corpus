@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "J 4 04.01"
 title: "Règlement d'exécution de la loi sur l'aide sociale individuelle"
 lang: "fr"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/178955/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/178959/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31755"
 format: "pdf"
 ---
 
 Règlement d'exécution de la loi sur l'aide sociale
 individuelle
+(RASI)
 
 J 4 04.01
 
@@ -69,8 +70,8 @@ dont le coût se situe dans les montants maximaux admis. A défaut de telles dé
 5 Le paiement du loyer fait l'objet d'un contrôle mensuel systématique. Sans preuve originale de paiement, les loyers suivants ne seront plus pris en compte.
 Art. 4 Prime d’assurance-maladie obligatoire des soins
 1 Lorsque la prime d’assurance-maladie effective est supérieure à la prime moyenne cantonale fixée par le Département fédéral de l’intérieur, elle est prise en charge, à concurrence
-d’un montant ne dépassant pas le 120% de la prime maximale cantonale, jusqu’à l’échéance contractuelle la plus proche.
-2 Au-delà de l’échéance contractuelle, aucune prime supérieure à la prime moyenne cantonale n'est prise en charge.
+d’un montant ne dépassant pas le 120% de la prime maximale cantonale, jusqu’au terme de résiliation le plus proche.(1)
+2 Au-delà de ce terme, aucune prime supérieure à la prime moyenne cantonale n'est prise en charge. (1)
 3 La part de la prestation financière d’aide sociale qui, après déduction des subsides partiels versés par le service de l'assurance-maladie, est destinée à la couverture de la prime de
 l'assurance obligatoire des soins selon la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 1994 (ci-après : LAMal), est directement payée par l'Hospice général à l'assureur
 LAMal.
@@ -99,13 +100,14 @@ Frais liés à une activité non rémunérée
 indemnité forfaitaire mensuelle, destinée à couvrir les frais supplémentaires liés à l'exercice d'une telle activité. Cette indemnité est fixée selon l'échelle suivante :
 a) 50 F par mois pour une activité égale ou supérieure à 30% (de 52 heures à 103 heures d'activité mensuelles);
 b) 100 F par mois pour une activité égale ou supérieure à 60% (de 104 à 138 heures d'activité mensuelles);
-c) 150 F par mois pour une activité égale ou supérieure à 80% (139 heures d'actitivé et plus par mois).
+c) 150 F par mois pour une activité égale ou supérieure à 80% (139 heures d'activité et plus par mois).
 Frais de garde
 
 6 Les frais de garde effectifs et justifiés par pièces concernant les enfants de moins de 13 ans (crèche, garderie, maman de jour) sont pris en charge à concurrence du montant fixé par
-le service d'évaluation des lieux de placement de l'Office de la jeunesse, lorsque les parents peuvent démontrer qu’ils sont dans l’impossibilité d’assurer la garde de leur(s) enfant(s) et
+le service d'évaluation des lieux de placement de l'office de la jeunesse, lorsque les parents peuvent démontrer qu’ils sont dans l’impossibilité d’assurer la garde de leur(s) enfant(s) et
 si :
 a) les deux parents d'un groupe familial travaillent;
+
 b) le bénéficiaire célibataire, veuf, divorcé, séparé de corps ou de fait, ou dont le partenariat enregistré a été dissous, travaille ou bénéficie d’allocations de chômage et tient
 ménage indépendant avec le/les enfant(s) concerné(s) dont il a la garde.
 
@@ -161,7 +163,7 @@ Autres primes d'assurance
 
 7 La prime d’assurance responsabilité civile et inventaire du ménage est prise en charge, à concurrence de 300 F par année civile pour une personne et de 500 F pour deux personnes
 ou plus, sur présentation du contrat d’assurance et du décompte annuel de prime.
-8 La prime d'assurance-vie à concurrrence de 80 F par mois est prise en charge sur présentation du contrat, s’il est préjudiciable pour le bénéficiaire de résilier ce contrat ou s’il est
+8 La prime d'assurance-vie à concurrence de 80 F par mois est prise en charge sur présentation du contrat, s’il est préjudiciable pour le bénéficiaire de résilier ce contrat ou s’il est
 impossible de suspendre les versements.
 9 La prime de l'assurance perte de gain en cas de maladie est prise en charge, sur présentation du contrat, lorsque le paiement de cette prime permet d'obtenir des prestations
 d'assurance.
@@ -182,7 +184,8 @@ d) les frais de repas ou de cuisine scolaire, à concurrence de 50% du coût fac
 l’incapacité, pour des raisons professionnelles, de s’occuper de l’enfant;
 e) les frais effectifs d’animation parascolaire, après réception de la décision de réduction accordée par l’organisme en charge du parascolaire, si les deux parents sont dans
 l’incapacité, pour des raisons professionnelles, de s’occuper de l’enfant;
-f) 250 F au maximum pour des activités en lien avec le développement et la socialisation de l'enfant.
+f) les frais effectifs de répétitoires, subventionnés par l'association de répétitoires AJETA, à raison de 2 heures par semaine au maximum; (1)
+g) 250 F au maximum pour des activités en lien avec le développement et la socialisation de l'enfant. (1)
 Frais exceptionnels liés à une activité rémunérée
 
 13 Les frais ponctuels, liés à une activité rémunérée, dont le montant constitue une entrave au maintien de l'emploi, peuvent être pris en charge, à titre exceptionnel, à concurrence du
@@ -209,16 +212,16 @@ Arriérés de cotisations AVS
 18 Les arriérés de cotisations AVS, à concurrence du montant de la cotisation minimale, sont pris en charge lorsque la remise des cotisations AVS ne peut être obtenue.
 Frais administratifs
 
-19 Un montant de 200 F au maximum par année civile et par personne est accordé pour des frais administratifs liés à l'obention de documents officiels indispensables.
+19 Un montant de 200 F au maximum par année civile et par personne est accordé pour des frais administratifs liés à l'obtention de documents officiels indispensables.
 Frais pour besoin exceptionnel
 
 20 Un montant de 500 F au maximum par année civile et par dossier peut être accordé pour couvrir des besoins exceptionnels et indispensables.
 
 Section 5 Calcul de la prestation en cas de vie commune ou de cohabitation
+
 Art. 10 Communauté de majeurs
 1 La communauté de majeurs mentionnée à l'article 26, alinéa 1, de la loi est composée du bénéficiaire et de son groupe familial, du parent en ligne directe ascendante ou
 descendante, ainsi que, le cas échéant, du propre groupe familial de ces derniers.
-
 2 Le forfait mensuel pour l’entretien et la participation au loyer du bénéficiaire qui fait ménage commun avec un parent en ligne directe ascendante ou descendante est calculé selon les
 modalités suivantes :
 a) le forfait pour l’entretien correspond au montant du forfait mensuel de base prévu pour le nombre de personnes faisant partie de la communauté, multiplié par le nombre de
@@ -272,9 +275,9 @@ mois.
 Art. 17 Personnes étrangères sans autorisation de séjour
 1 Peut être mise au bénéfice d’une aide financière exceptionnelle, dont les modalités sont définies à l’article 19 du présent règlement, la personne étrangère non titulaire d’une
 autorisation de séjour qui remplit les conditions cumulatives suivantes :
-a) s’annoncer à l’office cantonal de la population (ci-après : l'office);
+a) s’annoncer à l’office cantonal de la population (ci-après : l’office);
 b) obtenir de l’office une attestation l’autorisant à séjourner pendant le temps nécessaire à l’examen de sa demande.
-2 Lorsqu'une personne interjette recours contre une décision négative de l'office auprès de la Commission cantonale de recours de police des étrangers, une aide financière lui est
+2 Lorsqu'une personne interjette recours contre une décision négative de l'office auprès de la commission cantonale de recours de police des étrangers, une aide financière lui est
 accordée si elle est autorisée à séjourner en Suisse jusqu’à droit jugé sur son recours.
 3 Si la personne fait l'objet d'une décision de renvoi, une aide financière peut lui être accordée jusqu’à ce que la décision de renvoi soit exécutoire. Les personnes qui font l'objet d'un
 délai de départ sont invitées à s’adresser au Bureau d’aide au départ de la Croix-Rouge.
@@ -303,12 +306,13 @@ bail et à la convention de chauffage, à concurrence des montants maximaux suiv
 – 400 F en cas de logement chez un tiers,
 – 600 F en cas de logement dans un studio,
 – 1 000 F en cas de logement dans un appartement;
-f) prise en charge de la prime d’assurance-maladie obligatoire des soins LAMal, pour la période d’intervention financière, sur présentation du certificat d’assurance-maladie, ainsi
-que des franchises et quotes-parts à charge de la personne sur présentation du décompte de prestations.
+f) la prise en charge, dans les limites prévues par l'article 21, alinéa 2, lettre c, de la loi, de la prime d’assurance-maladie obligatoire des soins LAMal, pour la période
+d’intervention financière, sur présentation du certificat d’assurance-maladie, ainsi que des franchises et quote-part à charge de la personne sur présentation du décompte de
+
+prestations. (1)
 
 Chapitre III Personnes séjournant dans un établissement
 Art. 20 Personnes majeures
-
 1 En application de l’article 12, alinéa 1, de la loi, les personnes majeures qui séjournent à des fins thérapeutiques ou socio-éducatives dans un établissement reconnu bénéficient d’une
 aide financière lorsque leurs ressources sont insuffisantes pour couvrir le prix de pension et les dépenses prévues à l’alinéa 3, lettres a, b et d.
 2 Le prix de pension fait l’objet d’une convention entre l’établissement de séjour et l’Hospice général. En cas de séjour dans un établissement situé en dehors du canton de Genève et
@@ -334,9 +338,9 @@ fixées par directives.
 4 Les modalités de calcul de la participation des parents non bénéficiaires de prestations d’aide financière aux frais de placement sont également fixées par directives.
 
 Chapitre IV Autres prestations
-Art. 22 Prestations servies par l'office cantonal des personnes âgées (OCPA)
-1 L’office cantonal des personnes âgées reçoit et instruit les demandes de prestations visées par l'article 3, alinéa 2, de la loi, procède aux calculs, rend les décisions et verse les
-prestations. Le versement de ces prestations émarge à son propre budget.
+Art. 22 Prestations servies par le service des prestations complémentaires (2)
+1 Le service des prestations complémentaires (2) reçoit et instruit les demandes de prestations visées par l'article 3, alinéa 2, de la loi, procède aux calculs, rend les décisions et verse
+les prestations. Le versement de ces prestations émarge à son propre budget.
 2 Les prestations d’aide financière couvrent exclusivement les besoins suivants, dans la mesure où ils ne sont pas couverts par les prestations complémentaires fédérales ou
 cantonales à l’AVS et à l’AI :
 a) le prix de pension admis par l’Etat;
@@ -344,7 +348,7 @@ b) un forfait pour dépenses personnelles tel que défini par la législation en
 c) la prime d’assurance-maladie obligatoire des soins, dans les limites prévues par l’article 21, alinéa 2, lettre c, de la loi;
 d) le remboursement des frais de maladie et d'invalidité tel que défini par la législation en matière de prestations complémentaires à l'AVS et à l'AI;
 e) les frais de transport en cas de nécessité.
-3 Les articles 50 à 53 de la loi sont applicables par analogie aux décisions de l’office cantonal des personnes âgées.
+3 Les articles 50 à 53 de la loi sont applicables par analogie aux décisions du service des prestations complémentaires (2).
 Art. 23 Aide à la gestion de revenus périodiques
 1 Peut demander une aide à la gestion de ses revenus périodiques, au sens de l'article 6 de la loi, toute personne majeure qui répond aux conditions cumulatives suivantes :
 a) disposer d’un revenu périodique régulier;
@@ -355,9 +359,9 @@ d) ne pas faire l’objet d’une mesure tutélaire.
 3 L’Hospice général établit mensuellement un décompte des sommes créditées et débitées en faveur de la personne signataire du mandat de gestion.
 4 En cas de non-collaboration avec l’Hospice général, le mandat peut être résilié avec effet immédiat.
 
-Chapitre V Prestations d’aide d’urgence accordées aux personnes dont la demande d’asile a fait l’objet
-d’une décision de non-entrée en matière passée en force
-Section 1 Prestations d'aide d'urgence
+Chapitre V Prestations d’aide d’urgence(1)
+Section 1 Prestations d'aide d'urgence accordées aux personnes dont la demande d'asile a fait l'objet d'une décision de non-entrée
+en matière passée en force(1)
 Art. 24 Principe
 Les prestations d'aide d'urgence sont en principe fournies en nature. Elles consistent en :
 a) l'hébergement dans un foyer désigné par l'Hospice général;
@@ -372,10 +376,16 @@ Art. 25 Prestations en fonction de la situation personnelle
 Centre de santé migrants des Hôpitaux universitaires de Genève, les mineurs non accompagnés ou les personnes âgées sont logées dans des foyers pour requérants d'asile adaptés à
 leur situation.
 2 En dérogation à l'article 24, lettre b, elles peuvent toucher des prestations financières de 10 F par jour destinées à couvrir les frais de nourriture. Les prestations financières sont
-adaptées en fonction de la composition du groupe familial.
-Art. 26 Prestations en fonction de la durée
+adaptées en fonction de la composition du groupe familial, jusqu'à concurrence de :
+a) 17,50 F pour 2 personnes;
+b) 23,00 F pour 3 personnes;
+c) 27,00 F pour 4 personnes;
+d) 30,00 F pour 5 personnes.
+Au-delà de 5 personnes, les prestations sont fixées sur la base de l'ensemble des éléments de la situation. (1)
+Art. 26(1) Prestations en fonction de la durée
 Les personnes au bénéfice de l'aide d'urgence depuis plus de 12 mois peuvent recevoir, en dérogation à l'article 24, lettre b, des prestations financières de 10 F par jour destinées à
-couvrir les frais de nourriture, sous réserve de l'article 27, alinéa 1. Les prestations financières sont adaptées en fonction de la composition du groupe familial.
+couvrir les frais de nourriture, sous réserve de l'article 27, alinéa 1. Les prestations financières sont adaptées en fonction de la composition du groupe familial, en application de l'article
+25, alinéa 2.
 Art. 27 Prestations en fonction du comportement
 1 Les personnes qui adoptent un comportement délictueux ou qui ne respectent pas le règlement du foyer ne peuvent pas accéder aux prestations prévues par l'article 26.
 2 Elles touchent les prestations en nature prévues par l'article 24, tant que leur comportement n'est pas conforme aux règles.
@@ -387,16 +397,42 @@ Art. 29 Assurance-maladie
 Les mineurs, les femmes enceintes et les personnes qui sont sévèrement malades peuvent être mises au bénéfice d'une couverture d'assurance-maladie des soins de base selon la loi
 fédérale sur l'assurance-maladie, du 18 mars 1994.
 
+Section 1A (1) Prestations d'aide d'urgence accordées aux requérants d'asile déboutés faisant l'objet d'une décision de renvoi
+exécutoire avec délai de départ
+Art. 29A(1) Principe
+Les prestations d'aide d'urgence sont en principe fournies en nature. Elles consistent en :
+a) l'hébergement dans un foyer désigné par l'Hospice général;
+b) la mise à disposition par l'Hospice général de bons pour vestiaires et articles d'hygiène de base;
+c) la couverture d'une assurance-maladie des soins selon la LAMal avec prise en charge de la prime, franchise et quote-part, moyennant affiliation auprès d'un assureur faisant
+partie du réseau de soins asile;
+d) d'autres prestations de première nécessité que l'Hospice général peut définir, notamment un titre de transport valable pour les transports publics genevois pour les
+déplacements indispensables;
+e) la mise à disposition par l'Hospice général d'une permanence qui assure un soutien social et ponctuel en vue du retour.
+Art. 29B(1) Prestations d'aide financière
+Un montant de 10 F par jour est versé, destiné à couvrir les frais de nourriture. Ces prestations sont adaptées en fonction de la composition du groupe familial, en application de l'article
+25, alinéa 2.
+Art. 29C(1) Prestations en fonction du comportement
+1 Les personnes qui adoptent un comportement délictueux ou qui ne respectent pas le règlement du foyer ne peuvent pas accéder aux prestations financières prévues par l'article 29B.
+2 Elles touchent les prestations en nature prévues par l'article 24, lettre b, tant que leur comportement n'est pas conforme aux règles.
+3 La situation est revue tous les six mois.
+Art. 29D(1) Travaux d'utilité communautaire
+Les personnes dont le comportement est conforme au règlement du foyer ont la possibilité d'effectuer des travaux d'utilité communautaire ou d'autres activités qui leur sont proposées
+par l'Hospice général. En contrepartie, elles reçoivent à titre d'argent de poche une somme de 50 F par mois au maximum.
+Art. 29E (1) Suspension du renvoi par l'autorité fédérale
+Les articles 29A à 29D s'appliquent également aux personnes déboutées de l'asile dont l'exécution du renvoi a été suspendue par l'autorité fédérale pour la durée d'une procédure
+ouverte par une voie de droit extraordinaire.
+
 Section 2 Procédure, information, aide au départ
 Art. 30 Procédure à l'office cantonal de la population
 1 Le demandeur de prestations d'aide d'urgence se fait identifier préalablement.
-2 Il doit présenter à l'office cantonal de la population (ci-après : office) sa décision de non-entrée en matière passée en force et signer un document attestant qu'il n'a pas d'autres
-moyens de subsistance. Au besoin, le contenu de ce document est expliqué dans une langue comprise par l'intéressé.
-3 L'office établit un document de contrôle valable pour une durée initiale de 5 jours ouvrables. Lors du renouvellement, la durée de validité de ce document est fixée en fonction de la
-situation de l'intéressé.
+2 Il doit présenter à l'office cantonal de la population (ci-après : l’office) sa décision de non-entrée en matière passée en force, respectivement la décision lui refusant l'asile et
+impartissant un délai de départ, et signer un document attestant qu'il n'a pas d'autres moyens de subsistance. Au besoin, le contenu de ce document est expliqué dans une langue
+comprise par l'intéressé.(1)
+3 L'office établit un document de contrôle. Ce document est valable pour une durée initiale de 5 jours ouvrables s'agissant des personnes visées par la section 1 du présent chapitre, et
+de 15 à 30 jours ouvrables s'agissant des personnes visées par la section 1A du présent chapitre. Lors du renouvellement, la durée de validité de ce document est fixée en fonction de
+la situation de l'intéressé. (1)
 4 Dans le cas où le demandeur ne dispose pas de documents permettant son identification par l'office, il lui est demandé de se soumettre à une identification formelle avec prise
 d'empreintes effectuée par la police, en collaboration avec l'office.
-
 5 Si l'office ne peut établir le document de contrôle dans l'immédiat, il établit un document provisoire.
 Art. 31 Procédure à l'Hospice général
 1 Pour obtenir les prestations d'aide d'urgence, le demandeur doit présenter à l'Hospice général le document de contrôle établi par l'office.
@@ -405,11 +441,10 @@ Art. 31 Procédure à l'Hospice général
 Art. 32 Information
 Les organes d'application du présent règlement veillent à ce que les personnes concernées disposent de toutes les informations et adresses nécessaires à l'obtention des prestations
 d'aide d'urgence et sur la manière dont cette aide est fournie.
-Art. 33 Aide au départ cantonale
-1 L'office, en collaboration avec le bureau d'aide au départ de la Croix-Rouge, apporte aide et conseils au départ aux personnes dont la demande d'asile a fait l'objet d'une décision de
-non-entrée en matière passée en force.
-2 Il est accordé, à titre exceptionnel, une aide financière aux personnes dont la décision de non-entrée en matière est passée en force et pour lesquelles le canton de Genève est
-responsable de l'exécution du renvoi lorsqu'elles collaborent activement à leur départ. Cette aide est versée au moment du départ effectif.
+Art. 33(1) Aide au départ cantonale
+1 L'office, en collaboration avec le bureau d'aide au départ de la Croix-Rouge, apporte aide et conseils au départ aux personnes visées par le présent chapitre.
+2 Il est accordé, à titre exceptionnel, une aide financière aux personnes précitées pour lesquelles le canton de Genève est responsable de l'exécution du renvoi lorsqu'elles collaborent
+activement à leur départ. Cette aide est versée au moment du départ effectif.
 Art. 34 Evaluation
 L'évaluation mise en place par l'office fédéral des migrations (monitoring) est placée sous la responsabilité conjointe de l'Hospice général et de l'office cantonal de la population. Elle
 porte notamment sur les données statistiques des personnes ayant demandé des prestations d'aide d'urgence au sens des articles 43 et suivants de la loi.
@@ -442,6 +477,7 @@ Art. 38 Autres bénéficiaires
 (CSIAS).
 Art. 39 Montant de la contribution
 1 La contribution est déterminée en fonction d'une échelle fixée par directives, sur la base d'un accord négocié avec les parents, qui tient compte des éventuelles répercussions sur les
+
 bénéficiaires et le plan d'aide.
 2 En cas de refus ou de non-paiement par les parents et lorsque les conditions légales sont remplies, l'Hospice général intente l'action alimentaire devant le tribunal compétent.
 
@@ -460,10 +496,23 @@ J 4 04.01
 
 R d’exécution de la loi sur l’aide sociale individuelle
 
-Modification : néant
-
-Date d'adoption
 25.07.2007
 
-Entrée en vigueur
+Date d'adoption
+
 01.08.2007
+
+Entrée en vigueur
+
+1. n. : (d. : 9/12f >> 9/12g) 9/12f, section 1A du chap. V, 29A, 29B, 29C, 29D, 29E;
+n.t. : 4/1, 4/2, 19/2f, chap. V, section I du chap. V, 25/2, 26, 30/2, 30/3, 33
+2. n.t. : rectification selon 7C/1, B 2 05
+(22 (note), 22/1, 22/3)
+
+10.12.2007
+
+01.01.2008
+
+Modifications :
+
+11.11.200811.11.2008
