@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "916.812"
 title: "Einführungsverordnung zur eidgenössischen Tierschutzgesetzgebung (befristet)"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/100678/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/100690/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19633"
 format: "pdf"
 ---
@@ -31,7 +31,7 @@ Der Vollzug der eidgenössischen Tierschutzgesetzgebung obliegt
 6. der kantonalen Kommission für Tierschutz, [Fassung vom 28. 6. 1989]
 7. den Regierungsstatthaltern, [Fassung vom 28. 6. 1989]
 8. dem kantonalen Jagdinspektorat, [Ziff. 8–11 entsprechen den bisherigen Ziff. 6–9]
-9. der Kantonspolizei und der Ortspolizei, [Ziff. 8–11 entsprechen den bisherigen Ziff. 6–9]
+9. den Polizeiorganen des Kantons und der Gemeinden, [Fassung vom 17. 10. 2007]
 10. den Kreistierärzten, [Ziff. 8–11 entsprechen den bisherigen Ziff. 6–9]
 11. den Fleischinspektoren, Fleischkontrolleuren und ihren Stellvertretern. [Fassung vom 23. 10. 1996]
 Art. 2
@@ -64,7 +64,7 @@ zugewiesenen Aufgaben.
 
 Tierschutzes, Tierpfleger mit Fähigkeitsausweis, Ärzte, Tierärzte, Apotheker, Zoologen und Tierversuche
 durchführende Wissenschafter aus Hochschule und Industrie an.
-Art. 6 a [Eingefügt am 28. 6. 1989]
+Art. 6a [Eingefügt am 28. 6. 1989]
 6. Kommission für Tierschutz
 6.1 Zusammensetzung, Wahl
 1 Der Regierungsrat wählt eine kantonale Kommission für Tierschutz.
@@ -98,7 +98,7 @@ eine Fachperson mit Hochschulabschluss in Ethologie oder Wildbiologie.
 3 Die Amtsdauer beträgt vier Jahre. Die Wiederwahlen erfolgen auf den gleichen Zeitpunkt wie diejenigen
 
 für das Staatspersonal.
-Art. 6 b [Eingefügt am 28. 6. 1989]
+Art. 6b [Eingefügt am 28. 6. 1989]
 6.2 Aufgaben
 1 Die Kommission begutachtet zuhanden des Veterinärdienstes
 
@@ -120,7 +120,7 @@ unterbreiten.
 5 Auf Verlangen eines Mitglieds ist in Stellungnahmen der Kommission auch die abweichende Meinung
 
 der Kommissionsminderheit wiederzugeben.
-Art. 6 c [Eingefügt am 28. 6. 1989]
+Art. 6c [Eingefügt am 28. 6. 1989]
 6.3 Organisation
 1 Die Kommission wird einberufen
 
@@ -140,7 +140,7 @@ lassen.
 Protokoll geführt, das auch die Minderheitsanträge enthält.
 4 Die Kommission kann zu ihren Sitzungen Fachpersonen beiziehen. Diese haben kein Stimmrecht.
 
-Art. 6 d [Eingefügt am 28. 6. 1989]
+Art. 6d [Eingefügt am 28. 6. 1989]
 6.4 Entschädigung
 1 Die Entschädigung der Kommissionsmitglieder richtet sich nach den für staatliche Kommissionen
 
@@ -148,7 +148,7 @@ geltenden Bestimmungen.
 2 Der Veterinärdienst kann Kommissionsmitgliedern, denen es Abklärungen oder besondere Aufgaben
 
 übertragen hat, den zusätzlichen Aufwand angemessen entschädigen.
-Art. 6 e [Eingefügt am 28. 6. 1989]
+Art. 6e [Eingefügt am 28. 6. 1989]
 7. Regierungsstatthalter
 Die Regierungsstatthalter können vom Veterinärdienst für besondere Vollzugsaufgaben beigezogen
 werden.
@@ -159,9 +159,9 @@ wahrgenommenen Verstösse gegen die Tierschutzgesetzgebung anzuzeigen.
 Art. 8
 Kontrollen
 1. Polizei
-1 Die Organe des Tierschutzes werden von den Gemeinden (Ortspolizei) und von der Kantonspolizei
+1 Die Organe des Tierschutzes werden von den Polizeiorganen des Kantons und der Gemeinden
 
-unterstützt.
+[Fassung vom 17. 10. 2007] unterstützt.
 2 Die Polizeiorgane kontrollieren die Tiertransporte, gegebenenfalls in Zusammenarbeit mit andern
 
 zuständigen Organen (u. a. Bahnpolizei, Fleischschauer).
@@ -181,13 +181,12 @@ sicherzustellen.
 Ia. Gefährliche Hunde [Eingefügt am 23. 5. 2007]
 Art. 9a [Eingefügt am 23. 5. 2007]
 Melde- und Informationspflicht
-1 Die Meldepflicht gemäss Artikel. 34a Absatz. 1 der eidgenössischen Tierschutzverordnung vom 27. Mai
+1 Die Meldepflicht gemäss Artikel 34a Absatz 1 der eidgenössischen Tierschutzverordnung vom 27. Mai
 
-1981 (TSchV [SR 455.1]) gilt auch für die kantonalen und kommunalen Polizeiorgane des Kantons und der
-Gemeinden.
-2 Der Veterinärdienst und die Gemeinden bringeninformieren sich gegenseitig über ihre Verfügungen
+1981 (TSchV [SR 455.1]) gilt auch für die Polizeiorgane des Kantons und der Gemeinden.
+2 Der Veterinärdienst und die Gemeinden informieren sich gegenseitig über ihre Verfügungen betreffend
 
-betreffend gefährliche Hunde gegenseitig zur Kenntnis.
+gefährliche Hunde.
 Art. 9b [Eingefügt am 23. 5. 2007]
 Massnahmen im Einzelfall
 1 Der Veterinärdienst ordnet gestützt auf Artikel 34b TSchV insbesondere folgende Massnahmen an:
@@ -255,7 +254,7 @@ gemeindeübergreifenden Naherholungsgebieten und entlang von Gewässern.
 Art. 9d [Eingefügt am 23. 5. 2007]
 Kosten
 Die Kosten für vom Veterinärdienst angeordnete Abklärungen und Massnahmen trägt die Hundehalterin
-oder bzw. der Hundehalter.
+oder der Hundehalter.
 II. Ausbildung von Jagdhunden
 Art. 10
 Im Einvernehmen mit dem kantonalen Jagdinspektorat bewilligt der Veterinärdienst Kunstbaue (Art. 33
@@ -371,3 +370,5 @@ GS 1993/483, in Kraft am 1. 1. 1993
 Fleischkontrollverordnung, BAG 96–96 (Art. 15), in Kraft am 1. 1. 1997
 23.5.2007 EV
 BAG 07–68, in Kraft am 1. 8. 2007
+17.10.2007 V
+Polizeiverordnung, BAG 07–107 (Art. 17), in Kraft am 1. 1. 2008
