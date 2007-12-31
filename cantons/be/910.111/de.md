@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "910.111"
 title: "Verordnung über Produktion und Vermarktung in der Landwirtschaft"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/101202/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/101211/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19740"
 format: "pdf"
 ---
@@ -185,56 +185,16 @@ nutztierbezogenen Bundesbeiträgen; ausgenommen bleibt der Bereich der Tierzucht
 nutztierbezogenen Kontrollaufwand mit ein.
 3 Die Kontrollen sind soweit als möglich zu koordinieren.
 
-Art. 15a [Eingefügt am 27. 1. 1999]
-Tierzuchtförderung
-1 Der Kanton kann die anerkannten Pferde-, Rindvieh- und Kleinviehzuchtorganisationen mit Beiträgen
-
-von 80 bis 100 Prozent der Bundesbeiträge unterstützen, welche nach der eidgenössischen Verordnung
-vom 7. Dezember 1998 über die Tierzucht [SR 916.310] einen Kantonsbeitrag voraussetzen.
-2 ... [Aufgehoben am 19. 5. 2004]
-3 Der Kanton kann überdies die Zuchtgenossenschaften sowie die regionalen oder kantonalen Sektionen
-
-der anerkannten Zuchtorganisationen für Dienstleistungen, die im besonderen Interesse der bernischen
-Landwirtschaft liegen, bis zu einem Totalbetrag von der Hälfte der nach Absatz 1 insgesamt
-ausgerichteten Kantonsbeiträge unterstützen.
-4 ... [Aufgehoben am 19. 5. 2004]
-
-Art. 15b [Eingefügt am 28. 6. 2000]
-Förderung des Viehabsatzes aus dem Berggebiet [Fassung vom 19. 5. 2004]
-1 Der Kanton kann Produzentinnen und Produzenten ausserhalb des Berggebietes, die für die
-
-Milchproduktion bestimmte weibliche Zucht- und Nutztiere der Rindergattung aus dem Berggebiet des
-Kantons Bern kaufen, auf Gesuch hin Beiträge von höchstens 150 Franken je Tier gewähren. [Fassung
-vom 19. 5. 2004]
-2 Für die Ausrichtung der Beiträge nach Absatz 1 gelten folgende Bedingungen: [Fassung vom 19. 5. 2004]
-
-a
-
-Die Tiere müssen die Bedingungen zur Auslösung eines Zusatzkontingentes nach der
-eidgenössischen Verordnung vom 7. Dezember 1998 über die Kontingentierung der
-Milchproduktion (Milchkontingentierungsverordnung, MKV [SR 916.350.101] ) erfüllen,
-
-b
-
-... [Aufgehoben am 19. 5. 2004]
-
-c
-
-die Gesuchstellerinnen und Gesuchsteller müssen im Kanton Bern einen Betrieb auf eigene
-Rechnung und Gefahr im Sinne von Artikel 6 der eidgenössischen Verordnung vom 7. Dezember
-1998 über landwirtschaftliche Begriffe und die Anerkennung von Betriebsformen
-(Landwirtschaftliche Begriffsverordnung, LBV [SR 910.91]) führen.
-
-3 ... [Aufgehoben am 19. 5. 2004]
-
+Art. 15a
+... [Aufgehoben am 22. 8. 2007]
+Art. 15b
+... [Aufgehoben am 22. 8. 2007]
 Art. 16 [Fassung vom 19. 5. 2004]
-Förderung überwachter öffentlicher Viehmärkte
-1. Vermarktungsbeiträge
+Vermarktungsbeiträge [Fassung vom 22. 8. 2007]
+1 Den Produzentinnen und Produzenten von beitragsberechtigten Schlachttieren der Rinder-, Schaf- und
 
-1 Den Produzentinnen und Produzenten von beitragsberechtigten Schlachttieren der Rinder- und
-
-Schafgattung oder Mastremonten können Beiträge in Form von Grund- und Transportbeiträgen
-ausgerichtet werden.
+Ziegengattung oder Mastremonten können Beiträge in Form von Grund- und Transportbeiträgen
+ausgerichtet werden. [Fassung vom 22. 8. 2007]
 2 Beiträge werden nur gewährt für Tiere, die
 
 a
@@ -246,8 +206,8 @@ aufgeführt, versteigert und mit offiziellem Protokoll abgerechnet worden sind, 
 
 b
 
-in einem vom LANAT bewilligten Schlachthaus in einer Region im Berggebiet gemäss Artikel 8
-Absatz 2 SV, aus welcher sie stammen, geschlachtet worden sind.
+aus der Berg- oder Hügelzone stammen und in einem vom LANAT bewilligten Schlachthaus
+geschlachtet und direkt vermarktet worden sind. [Fassung vom 22. 8. 2007]
 
 3 Die Tiere müssen ausserdem
 
@@ -261,17 +221,20 @@ b
 
 vor der Veräusserung mindestens drei Monate gehalten worden sein.
 
-4 Der Grundbeitrag beträgt höchstens 120 Franken je Tier. Der Transportbeitrag beträgt höchstens 50
+4 Für Schafe und Ziegen werden die Beiträge nach Absatz 1 zudem nur gewährt, wenn je Betrieb jährlich
 
-Franken je Tier.
-5 Das LANAT erlässt nach Anhörung von kantonalen repräsentativen Produzenten- oder
+mindestens vier Tiere vermarktet werden. [Fassung vom 22. 8. 2007]
+5 Der Grundbeitrag beträgt höchstens 120 Franken je Tier. Der Transportbeitrag beträgt höchstens 50
 
-Branchenorganisationen wie der Landwirtschaftlichen Organisation Bern und angrenzende Gebiete
-(LOBAG) Weisungen über
+Franken je Tier. [Entspricht dem bisherigen Absatz 4]
+6 Das LANAT erlässt nach Anhörung von kantonalen repräsentativen Produzenten- oder
+
+Branchenorganisationen verwaltungsinterne Weisungen über [Absatz 6 Fassung vom 22. 8. 2007]
+
 a
 
-die Bemessung des Grundbeitrages nach Tierkategorie, Zone des Produktionskatasters, Alter
-und Qualität der Tiere,
+die Bemessung des Grundbeitrages nach Tierkategorie, Zone des Produktionskatasters,
+Produktionsform, Alter und Qualität der Tiere,
 
 b
 
@@ -280,14 +243,14 @@ Tieres und dem anerkannten Marktort,
 
 c
 
-die Bemessung der Betriebskostenbeiträge gemäss Artikel 17 Absatz 2,
+die Bemessung der Betriebskostenbeiträge nach Artikel 17 Absätze 2 und 4,
 
 d
 
 die offiziellen Annahme- bzw. Abrechnungsprotokolle.
 
 Art. 17 [Fassung vom 19. 5. 2004]
-2. Betriebskostenbeiträge
+Betriebskostenbeiträge
 1 Den Trägerinnen und Trägern von anerkannten Marktorten gemäss Artikel 6 Absatz 2 SV können
 
 Beiträge ausgerichtet werden.
@@ -310,27 +273,56 @@ für Schafmarktorte höchstens drei Franken je Schaf.
 von regionaler oder überregionaler Bedeutung können auf Gesuch der Trägerschaft hin Beiträge bis zu
 höchstens einem Drittel der anrechenbaren Aufwendungen gewährt werden, wenn sie zur Förderung des
 Viehabsatzes beitragen.
-4 Das LANAT kann mit repräsentativen Produzenten- oder Branchenorganisationen wie der LOBAG oder
+4 Anerkannten lokalen Organisationen kann ein Beitrag an die Betriebskosten zur Durchführung von
+
+Tierschauen ausgerichtet werden; der Beitrag beläuft sich auf höchstens fünf Franken je ausgestelltes
+Tier. [Fassung vom 22. 8. 2007]
+5 Das LANAT kann mit repräsentativen Produzenten- oder Branchenorganisationen wie der LOBAG oder
 
 der PROVIANDE bei Bedarf Leistungsverträge zur Durchführung der Marktorganisation an anerkannten
 öffentlichen Marktorten gemäss Artikel 6 Absatz 2 SV sowie zur Übernahme von Dienstleistungen im
 öffentlichen Interesse abschliessen. Leistungsaufwand, welcher bereits anderweitig abgegolten wird, wird
-nicht vergütet.
-Art. 18 [Fassung vom 19. 5. 2004]
+nicht vergütet. [Entspricht dem bisherigen Absatz 4]
+Art. 17a [Eingefügt am 22. 8. 2007]
+Ausbildungsbeiträge
+1 An die Ausbildung junger Schweizer Pferde kann ein Beitrag von höchstens 300 Franken je Tier gewährt
+
+werden.
+2 Die Beiträge werden gestützt auf die Anzahl Ausbildungstage oder eine abgelegte Ausbildungsprüfung
+
+ausgerichtet.
+3 Das LANAT erlässt nach Anhörung des Bernischen Pferdezuchtverbandes verwaltungsinterne
+
+Weisungen über
+a
+
+die Bemessung des Ausbildungsbeitrags,
+
+b
+
+die Anforderungen an die Ausbildung und die Prüfungen,
+
+c
+
+das Gesuchs- und Abrechnungswesen.
+
+Art. 18
 Vollzug
 1 Der Vollzug obliegt dem LANAT, sofern er nicht durch Leistungsvertrag Dritten übertragen wird.
-2 Beitragsgesuche nach den Artikeln 15a und 17 Absatz 3 sind jeweils bis spätestens 30 Tage vor Beginn
 
-des Beitragsjahres bzw. des Anlasses beim LANAT einzureichen. Gesuche gemäss Artikel 17 Absatz 3
-müssen ein Budget sowie eine detaillierte Abrechnung der Aufwendungen enthalten.
+[Fassung vom 19. 5. 2004]
+2 Beitragsgesuche nach Artikel 16 Absatz 2 Buchstabe a sind am Markttag beim Abrechnungsbüro des
 
-3 Beitragsgesuche nach den Artikeln 15b und 16 Absatz 2 Buchstabe b sind bis spätestens 60 Tage nach
+Marktorts einzureichen. [Fassung vom 22. 8. 2007]
+3 Beitragsgesuche nach Artikel 16 Absatz 2 Buchstabe b sind für Tiere der Rindergattung spätestens 30
 
-Ablauf der Haltefrist gemäss Artikel 11 Absatz 1 Buchstabe b MKV bzw. 30 Tage nach dem Schlachttag
-beim LANAT einzureichen.
-4 Beitragsgesuche nach den Artikeln 16 Absatz 2 Buchstabe a und 17 Absätze 1 und 2 sind am Markttag
+Tage und für Tiere der Schaf- und Ziegengattung spätestens ein Jahr nach dem Schlachttag beim LANAT
+einzureichen; dieses kann für bestimmte Tierkategorien die Jahresfrist abkürzen. [Fassung vom 22. 8. 2007]
+4 Beitragsgesuche nach Artikel 17 Absätze 3 und 4 sind spätestens 30 Tage vor Beginn des
 
-beim Abrechnungsbüro des Marktorts einzureichen.
+Beitragsjahres bzw. des Anlasses beim LANAT einzureichen. Gesuche nach Artikel 17 Absatz 3 müssen
+
+ein Budget der Aufwendungen enthalten. [Fassung vom 22. 8. 2007]
 5. Allgemeine Direktzahlungen und Ökobeiträge [Titel Fassung vom 12. 9. 2001]
 Art. 19
 Bundesbeiträge
@@ -384,9 +376,9 @@ Art. 23 [Fassung vom 19. 5. 2004]
 Fachkommission für Obst und Beeren
 Das LANAT wählt eine Fachkommission für Obst und Beeren von höchstens sieben Mitgliedern als
 beratendes Organ.
-
 Art. 23a
 ... [Aufgehoben am 19. 5. 2004]
+
 6. Datenzugriff und Rechtspflege
 Art. 24
 Datenzugriff
@@ -448,10 +440,10 @@ Aufhebung von Erlassen
 
 1. Verordnung vom 17. November 1993 über die Ausrichtung von Direktzahlungen für die
 Landwirtschaft,
-
 2. Reglement vom 23. April 1954 für die Kantonale Zentralstelle für Obstbau,
 3. Verordnung vom 9. November 1965 zum Bundesgesetz vom 2. Oktober 1964 betreffend die
 Änderung des Milchbeschlusses,
+
 4. Verordnung vom 18. Dezember 1974 über den milchwirtschaftlichen Kontroll- und
 Beratungsdienst und den Eutergesundheitsdienst,
 5. Viehversicherungsverordnung vom 21. Dezember 1988,
@@ -502,3 +494,5 @@ Nachfolgeorganisationen übertragen.
 Beratung für Milchproduktion und -verarbeitung an die von der Milchwirtschaft beauftragten
 Nachfolgeorganisationen übertragen. Den Betroffenen ist vor der Übertragung Gelegenheit zu
 geben, die Vernichtung ihrer Daten zu verlangen.
+22.8.2007 V
+BAG 07–83, in Kraft am 1. 1. 2008
