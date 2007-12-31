@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "627"
 title: "Vollziehungsverordnung zum Gesetz über die amtliche Schatzung des unbeweglichen Vermögens"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/51652/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/51654/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9785"
 format: "pdf"
 ---
@@ -28,31 +28,28 @@ I. Katasterschatzung
 
 Bauten und Naturvorteile auf fremdem Boden 3
 
-Dauerbauten sowie Wasserkräfte und Naturvorteile, die auf fremdem Boden gestützt auf selbständige und
+1 Dauerbauten sowie Wasserkräfte und Naturvorteile, die auf fremdem Boden gestützt auf selbständige und
+
 dauernde, als Grundstücke eingetragene Bau- und Quellenrechte errichtet oder genutzt werden, sind als
 selbständige Grundstücke zu schätzen. 4
-1
 
-Beruhen solche Dauerbauten, Wasserkräfte und Naturvorteile auf Grunddienstbarkeiten (Überbau usw.), so
+2 Beruhen solche Dauerbauten, Wasserkräfte und Naturvorteile auf Grunddienstbarkeiten (Überbau usw.), so
+
 sind sie in die Schatzung der berechtigten Grundstücke einzubeziehen.
-2
 
-Als selbständige Gegenstände sind sie zu schätzen, wenn sie sich auf persönliche, nicht als Grundstücke
+3 Als selbständige Gegenstände sind sie zu schätzen, wenn sie sich auf persönliche, nicht als Grundstücke
+
 eingetragene Dienstbarkeiten oder auf obligatorische Vereinbarungen (§ 4 Abs. 2 SchG) abstützen.
 Kleinbauten werden nur auf Antrag als selbständige Gegenstände geschätzt. 4
-3
-
 §2
 
 Rechte und Lasten
 
-Rechte und Lasten aufgrund des zivilen und öffentlichen Rechtes sind unter Vorbehalt von Absatz 2 nur zu
+1 Rechte und Lasten aufgrund des zivilen und öffentlichen Rechtes sind unter Vorbehalt von Absatz 2 nur zu
+
 berücksichtigen, wenn sie für den Wert der Grundstücke von Bedeutung sind.
-1
 
-2
-
-Nicht zu berücksichtigen sind:
+2 Nicht zu berücksichtigen sind:
 
 a.
 
@@ -66,11 +63,10 @@ Grundpfandrechte.
 2. Revisionsschatzung
 
 §3
-1
 
 Voraussetzungen der Revisionsschatzung 6
 
-Revisionsgründe gemäss § 9 Absatz 1 des Schatzungsgesetzes sind insbesondere: 6
+1 Revisionsgründe gemäss § 9 Absatz 1 des Schatzungsgesetzes sind insbesondere: 6
 
 a. Meliorationen, Güterzusammenlegungen, Entwässerungen, Aufforstungen, Rodungen, Verbauungen,
 natürliche Erdbewegungen, 6
@@ -91,32 +87,30 @@ Aufnahme der Ausbeutung von Naturvorteilen, Errichtung von Deponien, Rekultivier
 
 h. Begründung oder Aufhebung von Baurechten, Stockwerkeigentum oder selbständigem Miteigentum. 6
 
-Hat sich der Real- oder der Ertragswert um weniger als 5 Prozent verändert, ist in der Regel keine
-Revisionsschatzung vorzunehmen. 6
-2
+2 Hat sich der Real- oder der Ertragswert um weniger als 5 Prozent verändert, ist in der Regel keine
 
+Revisionsschatzung vorzunehmen. 6
 §4
-1
 
 Umfang der Schatzung
 
-Bei der Revisionsschatzung ist der Katasterwert in der Regel von Grund auf neu zu ermitteln.
+1 Bei der Revisionsschatzung ist der Katasterwert in der Regel von Grund auf neu zu ermitteln.
 
-Bei nichtlandwirtschaftlichen Schatzungsgegenständen sind Wertfaktoren aus früheren Schatzungen soweit
+2 Bei nichtlandwirtschaftlichen Schatzungsgegenständen sind Wertfaktoren aus früheren Schatzungen soweit
+
 als möglich zu übernehmen, wenn sich der Real- oder der Ertragswert um weniger als 30 Prozent verändert
 hat, die bisherige Nutzungsart beibehalten wird und die letzte umfassende Neu- oder Revisionsschatzung
 weniger als acht Jahre zurückliegt. 8
-2
 
-Bei landwirtschaftlichen Schatzungsgegenständen sind Wertfaktoren aus früheren Schatzungen soweit als
+3 Bei landwirtschaftlichen Schatzungsgegenständen sind Wertfaktoren aus früheren Schatzungen soweit als
+
 möglich zu übernehmen, wenn sich der Ertragswert des Betriebs, zu dem sie gehören, durch den
 Revisionsgrund um weniger als 30 Prozent verändert hat, die bisherige Nutzungsart beibehalten wird und die
 letzte umfassende Neu- oder Revisionsschatzung weniger als acht Jahre zurückliegt. 8
-3
 
-Bei Revisionsschatzungen gemäss den Absätzen 2 und 3 beginnt die Frist von § 8 Absatz 2 SchG nicht neu
+4 Bei Revisionsschatzungen gemäss den Absätzen 2 und 3 beginnt die Frist von § 8 Absatz 2 SchG nicht neu
+
 zu laufen. 8
-4
 
 3. Bewertung
 
@@ -131,39 +125,37 @@ neue Katasterwert in Kraft zu setzen ist (§ 8 Abs. 3, § 9 Abs. 3, § 10 Abs. 2
 Nichtlandwirtschaftliche Grundstücke
 a. Schatzungsgrundsätze
 
-Der Katasterwert nichtlandwirtschaftlicher Grundstücke wird nach den anerkannten Regeln der
+1 Der Katasterwert nichtlandwirtschaftlicher Grundstücke wird nach den anerkannten Regeln der
+
 Schatzungstechnik unter Verwendung von pauschalen Bewertungsansätzen aus Real- und Ertragswert
 ermittelt.
-1
 
-Unüberbaute Grundstücke oder Grundstücke mit öffentlichen, gewerblichen oder industriellen Bauten,
+2 Unüberbaute Grundstücke oder Grundstücke mit öffentlichen, gewerblichen oder industriellen Bauten,
+
 deren Ertragswert nicht zuverlässig ermittelt werden kann, sind auf der Grundlage des Realwertes zu
 schätzen.
-2
 
-Dabei sind die Weisungen des Schatzungsamtes, die vom Finanzdepartement zu genehmigen sind, zu
+3 Dabei sind die Weisungen des Schatzungsamtes, die vom Finanzdepartement zu genehmigen sind, zu
+
 beachten.
-3
-
 § 7 10
 
 b. Verkehrswert des Bodens
 
-Der Verkehrswert nichtlandwirtschaftlicher Grundstücke ohne Bauten ist aufgrund von Vergleichspreisen
+1 Der Verkehrswert nichtlandwirtschaftlicher Grundstücke ohne Bauten ist aufgrund von Vergleichspreisen
+
 und -werten der letzten fünf Jahre vor dem Stichtag (§ 5) unter Berücksichtigung der Ortsplanung
 festzulegen. 10a
-1
 
-Der Verkehrswert des Bodens nichtlandwirtschaftlicher Grundstücke mit Bauten wird sinngemäss nach
+2 Der Verkehrswert des Bodens nichtlandwirtschaftlicher Grundstücke mit Bauten wird sinngemäss nach
+
 Absatz 1 geschätzt. Fehlen vergleichbare Preise und Werte, wird der Bodenwert nach der
 Lageklassenmethode ermittelt.
-2
 
-Steht der nach Absatz 2 festgestellte Bodenwert in einem offenbaren Missverhältnis zum Verkehrswert des
+3 Steht der nach Absatz 2 festgestellte Bodenwert in einem offenbaren Missverhältnis zum Verkehrswert des
+
 Bodens, den das Grundstück in unüberbautem Zustand aufweisen würde (z. B. Abbruchobjekt), ist der
 Bodenwert nach Absatz 1 zu ermitteln, wobei die Abbruchkosten von Bauten in Abzug zu bringen sind.
-3
-
 § 8 11
 
 c. Kleinbauten unter Fr. 5000.–
@@ -177,37 +169,33 @@ d. Kleinbauten von Fr. 5000.– bis Fr. 50 000.–
 Nichtlandwirtschaftliche Grundstücke mit Kleinbauten, deren Neubauwert gemäss Gebäudeschatzung
 gesamthaft Fr. 5000.– bis Fr. 50 000.– beträgt, sind in der Regel nach dem Realwert (§ 19 SchG) zu
 schätzen.
-§ 9 bis 13
+§ 9bis 13
 
 § 10 14
-1
 
 Land- und forstwirtschaftliche Grundstücke
 
-Der Ertragswert land- und forstwirtschaftlicher Grundstücke (§§ 15 und 16 SchG) wird gemäss der
+1 Der Ertragswert land- und forstwirtschaftlicher Grundstücke (§§ 15 und 16 SchG) wird gemäss der
 
 Verordnung des Bundesrates über das bäuerliche Bodenrecht vom 4. Oktober 1993 15 und der dazugehörigen
 Schätzungsanleitung des Bundesrates in der jeweils geltenden Fassung ermittelt. 16
 
-Bei der Ermittlung des Ertragswertes forstwirtschaftlicher Grundstücke, die im Eigentum juristischer
+2 Bei der Ermittlung des Ertragswertes forstwirtschaftlicher Grundstücke, die im Eigentum juristischer
+
 Personen stehen, ist zusätzlich deren Verwaltungsaufwand zu berücksichtigen; der Mindestertragswert pro
 Hektare beträgt Fr. 100.–.
-2
-
 § 11 17
 
 Bauten auf fremdem Boden
 
-Dauerbauten auf fremdem Boden (§ 1) sind ohne den Wert des von ihnen beanspruchten Bodens nach der
+1 Dauerbauten auf fremdem Boden (§ 1) sind ohne den Wert des von ihnen beanspruchten Bodens nach der
+
 auf sie anwendbaren Bewertungsvorschrift (§ 15 oder § 17 SchG) zu schätzen.
-1
 
-2
-
-Der Wert des beanspruchten Bodens ist nach § 7 Absatz 1 dieser Verordnung zu schätzen.
+2 Der Wert des beanspruchten Bodens ist nach § 7 Absatz 1 dieser Verordnung zu schätzen.
 
 Zwischentitel 18
-§ 11 bis 19
+§ 11bis 19
 
 II. Organisation
 § 12
@@ -230,71 +218,61 @@ c.
 die Schatzungskommissionen,20
 
 d. das Schatzungsamt 20 .
-§ 14
+§14 20a
 
 Sachverständige der Gemeinden
 
-Für jede Gemeinde ernennt der Gemeinderat für die landwirtschaftlichen und die nichtlandwirtschaftlichen
-Grundstücke mindestens je einen Sachverständigen (§ 30 Abs. 2 SchG).
+Jede Gemeinde ernennt für die landwirtschaftlichen und die nichtlandwirtschaftlichen Grundstücke
+mindestens je einen Sachverständigen (§ 30 Abs. 2 SchG).
 § 15
-1
 
 Schätzer
 a. Ernennung, Zuteilung
 
-Die Schätzer werden vom Regierungsrat für die Amtsdauer der administrativen Behörden ernannt.
+1 Die Schätzer werden vom Regierungsrat für die Amtsdauer der administrativen Behörden ernannt.
 
-Das Schatzungsamt teilt jedem Schatzungskreis (§ 12) die für die Schatzung der landwirtschaftlichen und
+2 Das Schatzungsamt teilt jedem Schatzungskreis (§ 12) die für die Schatzung der landwirtschaftlichen und
+
 nichtlandwirtschaftlichen Grundstücke notwendigen Schätzer zu.
-2
 
-3
-
-Bei der Zuteilung ist eine gleichmässige Belastung und ein rationeller Einsatz der Schätzer anzustreben.
+3 Bei der Zuteilung ist eine gleichmässige Belastung und ein rationeller Einsatz der Schätzer anzustreben.
 
 § 16
 
 b. Zuständigkeit
 
-Der Schätzer ist zuständig für die Ermittlung des Katasterwertes bei Neuschatzungen (§ 1 Ziff. 1, § 8 SchG)
-und Revisionsschatzungen (§ 9 SchG), sofern nicht die Schatzungskommission oder das Schatzungsamt
-zuständig sind. 21
-1
+1 Der Schätzer ist zuständig für die Ermittlung des Katasterwertes bei Neuschatzungen (§ 1 Ziff. 1, § 8
 
-2
+SchG) und Revisionsschatzungen (§ 9 SchG), sofern nicht die Schatzungskommission oder das
+Schatzungsamt zuständig sind. 21
 
-Dem Schätzer steht bei den Schatzungen ein Sachverständiger der Gemeinde (§ 14) beratend zur Seite.
+2 Dem Schätzer steht bei den Schatzungen ein Sachverständiger der Gemeinde (§ 14) beratend zur Seite.
 
-§ 16 bis 22
-1
+§ 16bis 22
 
 Schatzungsobmänner
 
-Das Finanzdepartement ernennt aus dem Kreis der Schätzer die Schatzungsobmänner.
+1 Das Finanzdepartement ernennt aus dem Kreis der Schätzer die Schatzungsobmänner.
 
-Die Schatzungsobmänner koordinieren zusätzlich die Katasterschatzungen in den ihnen zugeteilten Kreisen
+2 Die Schatzungsobmänner koordinieren zusätzlich die Katasterschatzungen in den ihnen zugeteilten Kreisen
+
 und erledigen die ihnen vom Schatzungsamt zugewiesenen Aufgaben.
-2
-
 § 17
-1
 
 Schatzungskommissionen
 a. Zusammensetzung
 
-Die Schatzungskommissionen werden vom Schatzungsamt von Fall zu Fall zusammengesetzt.
+1 Die Schatzungskommissionen werden vom Schatzungsamt von Fall zu Fall zusammengesetzt.
 
-In der Regel bestehen die Schatzungskommissionen aus einem Beamten des Schatzungsamtes oder einem
+2 In der Regel bestehen die Schatzungskommissionen aus einem Beamten des Schatzungsamtes oder einem
+
 Schatzungsobmann als Präsident sowie einem Schätzer und einem Gemeindesachverständigen als
 Mitgliedern. 23
-2
-
 § 18
-1
 
 b. Zuständigkeit
 
-Die Schatzungskommission ist zuständig für die Ermittlung:
+1 Die Schatzungskommission ist zuständig für die Ermittlung:
 
 a.
 
@@ -306,17 +284,16 @@ c. des durchschnittlichen Jahresertrags eines landwirtschaftlichen Gewerbes oder
 einer Ertragsgemeinderschaft (§ 1 Ziff. 3c SchG). 25a
 Unterabsatz d 25b .
 
-Die Schatzungskommission kann ferner im Einzelfall vom Schatzungsamt für die Ermittlung des
+2 Die Schatzungskommission kann ferner im Einzelfall vom Schatzungsamt für die Ermittlung des
+
 Katasterwertes eingesetzt werden, wenn besondere Fachkenntnisse erforderlich oder Gegenstände von
 ausserordentlich hohem Wert zu schätzen sind.
-2
 
 § 19
-1
 
 Schatzungsamt
 
-Das Schatzungsamt ist gemäss § 30 Absatz 3 des Schatzungsgesetzes zuständig für die Ermittlung:
+1 Das Schatzungsamt ist gemäss § 30 Absatz 3 des Schatzungsgesetzes zuständig für die Ermittlung:
 
 a.
 
@@ -331,31 +308,27 @@ des Katasterwertes bei Berichtigungen (§ 10 SchG),
 Unterabsatz d 26a
 e.
 
-2
-
 der Belastungsgrenze für die Errichtung von Gülten (§ 1 Ziff. 3b SchG) 26 , 26a .
 
-Das Schatzungsamt kann auch Katasterwerte im ordentlichen Verfahren ermitteln. 26
+2 Das Schatzungsamt kann auch Katasterwerte im ordentlichen Verfahren ermitteln. 26
 
-Dem Schatzungsamt steht bei der Durchführung eines Augenscheins ein Sachverständiger der Gemeinde
+3 Dem Schatzungsamt steht bei der Durchführung eines Augenscheins ein Sachverständiger der Gemeinde
+
 beratend zur Seite. 26
-3
-
 § 20 27
 § 21 28
 
 Ausstand, Stellvertretung
 
-Schätzer, Schatzungsobmänner, Mitglieder von Schatzungskommissionen, Angestellte des
+1 Schätzer, Schatzungsobmänner, Mitglieder von Schatzungskommissionen, Angestellte des
+
 Schatzungsamtes, Gemeindesachverständige sowie andere zu den Schatzungen beigezogene Sachverständige
 haben nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 29 in
 Ausstand zu treten. 29a
-1
 
-Bei Ausstand oder Verhinderung ordnet das Schatzungsamt oder der Schatzungsobmann die notwendige
+2 Bei Ausstand oder Verhinderung ordnet das Schatzungsamt oder der Schatzungsobmann die notwendige
+
 Stellvertretung an.
-2
-
 § 22
 
 Schweigepflicht
@@ -376,12 +349,12 @@ Schatzungsbehörde und die Parteien.
 Schatzungsauftrag
 
 Im Schatzungsauftrag sind anzugeben:
+
 a.
 
 die Art der vorzunehmenden Schatzung (Neuschatzung, Revisionsschatzung, Berichtigung),
 
 b. der Schatzungsgegenstand,
-
 c. die beauftragte Schatzungsbehörde unter Hinweis auf das Recht, innert fünf Tagen seit Zustellung des
 Schatzungsauftrags dem Schatzungsamt Ausstands- oder Ablehnungsgründe gemäss § 21 Absatz 1 zu
 melden,
@@ -390,101 +363,90 @@ d. der Zeitpunkt, auf den der neue Katasterwert in Kraft tritt (§§ 8–10 SchG
 
 Augenschein 31
 
-Die Schatzungsbehörde, bei Kommissionen deren Präsident, hat den Zeitpunkt eines Augenscheins den
+1 Die Schatzungsbehörde, bei Kommissionen deren Präsident, hat den Zeitpunkt eines Augenscheins den
+
 Parteien rechtzeitig mitzuteilen unter Hinweis auf ihr Recht, daran teilzunehmen.
-1
 
 Absatz 2 31
 § 27
 
 Protokoll
 
-Die Schatzungsbehörde hat über die Schatzung auf amtlichem Formular ein Protokoll aufzunehmen, das die
-Nachprüfung des Schatzungsergebnisses erlaubt.
-1
+1 Die Schatzungsbehörde hat über die Schatzung auf amtlichem Formular ein Protokoll aufzunehmen, das
 
-Das Protokoll ist mit den übrigen Akten unverzüglich dem Schatzungsamt zuzustellen, sofern dieses nicht
+die Nachprüfung des Schatzungsergebnisses erlaubt.
+
+2 Das Protokoll ist mit den übrigen Akten unverzüglich dem Schatzungsamt zuzustellen, sofern dieses nicht
+
 selbst die Schatzung vorgenommen hat.
-2
-
 § 28 32
 
 Schatzungsentscheid
 
-Das Schatzungsamt eröffnet den Parteien und dem Gemeinderat das Ergebnis der Schatzung in einem
-schriftlichen Entscheid.
-1
+1 Das Schatzungsamt eröffnet den Parteien und der Gemeinde das Ergebnis der Schatzung in einem
 
-Der Entscheid enthält den Katasterwert, das Datum seiner Inkraftsetzung, den Grund seiner Änderung, das
+schriftlichen Entscheid. 32a
+
+2 Der Entscheid enthält den Katasterwert, das Datum seiner Inkraftsetzung, den Grund seiner Änderung, das
+
 Datum des Entscheids und seines Versands sowie eine Rechtsmittelbelehrung. Zudem ist auf das Recht zur
 Akteneinsicht gemäss § 32 hinzuweisen.
-2
-
 § 29
-1
 
 Einsprache
 
-Die Einsprache ist schriftlich, begründet und mit einem Antrag versehen beim Schatzungsamt einzureichen.
+1 Die Einsprache ist schriftlich, begründet und mit einem Antrag versehen beim Schatzungsamt einzureichen.
 
-Sofern das Schatzungsamt nicht selbst die Schatzung vorgenommen hat, übermittelt es die Einsprache der
+2 Sofern das Schatzungsamt nicht selbst die Schatzung vorgenommen hat, übermittelt es die Einsprache der
+
 zuständigen Schatzungsbehörde zur Behandlung.
-2
-
 § 30
 
 Einspracheverfahren 33
 
-Bei der Behandlung der Einsprache wirkt ein Angestellter des Schatzungsamtes oder ein Schatzungsobmann
-beratend mit. 33a
-1
+1 Bei der Behandlung der Einsprache wirkt ein Angestellter des Schatzungsamtes oder ein
 
-2
+Schatzungsobmann beratend mit. 33a
 
-Im übrigen gelten die gleichen Bestimmungen wie für das Schatzungsverfahren (§§ 26 und 27).
+2 Im übrigen gelten die gleichen Bestimmungen wie für das Schatzungsverfahren (§§ 26 und 27).
 
 § 31 34
 
 Eröffnung des Einspracheentscheids
 
-Das Schatzungsamt eröffnet den Parteien und dem Gemeinderat den Einspracheentscheid der
-Schatzungsbehörde.
-1
+1 Das Schatzungsamt eröffnet den Parteien und der Gemeinde den Einspracheentscheid der
 
-2
+Schatzungsbehörde. 34a
 
-Im Entscheid ist auf das Recht zur Akteneinsicht (§ 32) und das Beschwerderecht hinzuweisen.
+2 Im Entscheid ist auf das Recht zur Akteneinsicht (§ 32) und das Beschwerderecht hinzuweisen.
 
-Wenn der Einsprecher die angefochtene Schatzung unterschriftlich anerkennt, erklärt das Schatzungsamt die
-Einsprache als erledigt und macht hievon den Parteien und dem Gemeinderat Mitteilung.
-3
+3 Wenn der Einsprecher die angefochtene Schatzung unterschriftlich anerkennt, erklärt das Schatzungsamt
 
+die Einsprache als erledigt und macht hievon den Parteien und der Gemeinde Mitteilung. 34a
 § 32
 
 Akteneinsicht
 
-Die Parteien können auf dem Schatzungsamt die Schatzungsakten jederzeit einsehen oder Kopien derselben
+1 Die Parteien können auf dem Schatzungsamt die Schatzungsakten jederzeit einsehen oder Kopien derselben
+
 verlangen. 35
-1
 
 Absatz 2 35
-§ 33
+§33 35a
 
 Zustellung an die Parteien
 
 Für die Zustellung von Schatzungsaufträgen, Mitteilungen und Entscheiden an die Parteien kann das
-Schatzungsamt die Mithilfe der Gemeindekanzleien in Anspruch nehmen.
+Schatzungsamt die Mithilfe der Gemeinden in Anspruch nehmen.
 § 34
 
 Beschleunigte Revisionsschatzung
 
-Die Parteien können bei der Anzeige eines Revisionsgrunds (§ 36 Abs. 1 SchG) die Revisionsschatzung im
+1 Die Parteien können bei der Anzeige eines Revisionsgrunds (§ 36 Abs. 1 SchG) die Revisionsschatzung im
+
 beschleunigten Verfahren verlangen (§ 47 Abs. 2b SchG).
-1
 
-2
-
-Das Schatzungsamt erledigt solche Schatzungen unter Zuerkennung zeitlicher Priorität. 36
+2 Das Schatzungsamt erledigt solche Schatzungen unter Zuerkennung zeitlicher Priorität. 36
 
 § 35 37
 
@@ -494,17 +456,17 @@ IV. Nachführung der Katasterschatzungsakten
 Meldung
 a. Mutationen
 
-Die Grundbuchämter bzw. Hypothekarkanzleien melden dem Schatzungsamt auf amtlichem Formular alle
+1 Die Grundbuchämter bzw. Hypothekarkanzleien melden dem Schatzungsamt auf amtlichem Formular alle
+
 eingetragenen Handänderungen und Änderungen von Grundstücksgrenzen (Art. 85–97
 Grundbuchverordnung vom 22. Februar 1910 38 ) sowie die Begründung und Aufhebung von Baurechten,
 Stockwerkeigentum und selbständigem Miteigentum. 39
-1
 
-Die Nachführungsgeometer haben dem Schatzungsamt auf Kosten des Auftraggebers ein Doppel der
+2 Die Nachführungsgeometer haben dem Schatzungsamt auf Kosten des Auftraggebers ein Doppel der
+
 Mutationspläne unter Angabe der Kulturarten und ihrer Masse zuzustellen.
-2
-
 § 37 40
+
 § 38 40a
 
 b. Schatzungsentscheide
@@ -512,28 +474,26 @@ b. Schatzungsentscheide
 Das Schatzungsamt meldet den Grundbuchämtern bzw. den Hypothekarkanzleien die rechtskräftigen
 Schatzungsentscheide von Neu- und Revisionsschatzungen, von Berichtigungen sowie von Schatzungen
 nach dem Bundesgesetz über das bäuerliche Bodenrecht 40a , 41 .
-
 § 39 42
 
 c. Schatzungsaufteilungen
 
-Die Gemeinderäte melden den Grundbuchämtern bzw. den Hypothekarkanzleien die gemäss § 45 SchG
-vorgenommenen Schatzungsaufteilungen.
-1
+1 Die Gemeinden melden den Grundbuchämtern die gemäss § 45 SchG vorgenommenen
 
-Soweit diese Aufgabe dem Schatzungsamt übertragen worden ist (§ 45 Abs. 3 SchG), obliegt diesem die
+Schatzungsaufteilungen. 42a
+
+2 Soweit diese Aufgabe dem Schatzungsamt übertragen worden ist (§ 45 Abs. 3 SchG), obliegt diesem die
+
 Meldepflicht.
-2
-
 § 40
-1
 
 Aufbewahren der Schatzungsakten
 
-Das Schatzungsamt bewahrt sämtliche Schatzungsakten auf.
+1 Das Schatzungsamt bewahrt sämtliche Schatzungsakten auf.
 
-Die Gemeindekanzleien haben für ihre Gemeinde die in Kraft stehenden Schatzungsentscheide und verteilungen in übersichtlicher Anordnung aufzubewahren.
-2
+2 Die Gemeinden haben für ihre Gemeinde die in Kraft stehenden Schatzungsentscheide und -verteilungen in
+
+übersichtlicher Anordnung aufzubewahren. 42b
 
 V. Schlussbestimmungen
 § 41
@@ -550,7 +510,7 @@ insbesondere:
 5. Beschluss betreffend die Vornahme der Kataster-Revisionsschatzungen und die Aufteilung der
 Katasterschatzungen bei Handänderungen nach Inkrafttreten der Verordnung über die Neuschatzung der
 Grundstücke vom 16. Juli 1953, vom 30. Oktober 1953 47 ,
-6. Beschluss über die Organisation des Schatzungswesens vom 4. Januar 1962 4 8 ,
+6. Beschluss über die Organisation des Schatzungswesens vom 4. Januar 1962 48 ,
 7. Beschluss über die Schatzung von Fahrnis- und Reversbauten vom 20. Oktober 1958 49 .
 § 42
 
@@ -599,9 +559,10 @@ wurden durch Änderung vom 5. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G
 wurden durch Änderung vom 5. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 517), aufgehoben.
 20 Gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252), wurden der Unterabsatz b eingefügt und die
 Unterabsätze b und c zu den Unterabsätzen c und d.
+20a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 21 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
-22 Eingefügt durch Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 
+22 Eingefügt durch Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 23 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 24 SR 211.412.11
 25 Fassung gemäss Änderung vom 5. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 517).
@@ -619,21 +580,26 @@ der Unterabsatz e neu gefasst.
 31 Gemäss Änderung vom 24. April 1972, in Kraft seit dem 1. Mai 1972 (V XVIII 299), wurden die Marginalien neu gefasst und Absatz 2
 aufgehoben.
 32 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
+32a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 33 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 33a Fassung gemäss Änderung vom 16. Januar 2004, in Kraft seit dem 1. Januar 2004 (G 2004 19).
 34 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
+34a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 35 Gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252), wurden Absatz 1 geändert und Absatz 2
 aufgehoben.
+35a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 36 Fassung gemäss Änderung vom 24. April 1972, in Kraft seit dem 1. Mai 1972 (V XVIII 299).
 37 Aufgehoben durch Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 38 SR 211.432.1
 39 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 40 Aufgehoben durch Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
+
 40a Fassung gemäss Änderung vom 5. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 517).
 41 SR 211.412.11
 42 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
+42a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+42b Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 43 V XIV 849
-
 44 V XV 537
 45 V XIV 65
 46 V XVI 287
@@ -685,8 +651,10 @@ Seite
 
 7.
 8.
+9.
 
 Steuerverordnung
+Änderung
 Änderung
 
 13. 7. 90
@@ -694,6 +662,7 @@ Steuerverordnung
 
 12. 12. 00
 16. 1. 04
+11. 12. 07
 
 Kantonsblatt
 Jahrgang
@@ -762,18 +731,22 @@ Titel vor § 11bis,
 §§ 5, 10, 18, 19, 38
 §3
 §§ 21, 30
+§§ 14, 28, 31, 33, 39, 40
 
+—
 —
 —
 
 G 2000 430
 G 2004 19
+G 2007 445
 
 1
 
 eingefügt
 geändert
 aufgehoben
+geändert
 geändert
 geändert
 geändert
