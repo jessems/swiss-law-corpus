@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304"
 title: "Ordonnance du 30 septembre 1991 concernant les districts francs fédéraux (ODF)"
 short: "ODF"
 lang: "fr"
-version: "2004-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20040301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20040301-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernant les districts francs fédéraux
 922.31
 
 (ODF)
-du 30 septembre 1991 (Etat le 9 mars 2004)
+du 30 septembre 1991 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 11 de la loi fédérale du 20 juin 19861 sur la chasse et la protection des
@@ -65,14 +65,14 @@ dégâts causés par la faune sauvage sont indemnisés.
 3 L’Inventaire, qui fait partie intégrante de la présente ordonnance n’est pas publié
 
 (art. 4 de la loi du 21 mars 19863 sur les publications officielles) dans le Recueil officiel des lois fédérales (RO), mais paraît sous forme de tiré à part (annexe 2).
-
 RO 1991 2304
 1
 RS 922.0
 2
 RS 451
 3
-RS 170.512
+[RO 1987 600. RO 2004 4929 art. 20]. Voir actuellement l’art. 5 de la loi du 18 juin 2004
+(RS 170.512).
 
 1
 
@@ -192,9 +192,11 @@ Protection des biotopes
 ce que les buts visés par la protection des districts francs ne soient pas compromis
 par d’autres exploitations. S’il y a d’autres intérêts en présence, une pondération des
 intérêts permettra de trancher.
-1bis Lorsque des autorités fédérales autres que l’Office fédéral de l’environnement,
-des forêts et du paysage (office fédéral) sont compétentes pour l’exécution, la collaboration de ce dernier est régie par les art. 62a et 62b de la loi fédérale du 21 mars
-1997 sur l’organisation du gouvernement et de l’administration5.6
+1bis Lorsque des autorités fédérales autres que l’Office fédéral de l’environnement5,
+
+(office fédéral) sont compétentes pour l’exécution, la collaboration de ce dernier est
+régie par les art. 62a et 62b de la loi fédérale du 21 mars 1997 sur l’organisation du
+gouvernement et de l’administration6.7
 2 Les districts francs doivent être pris en considération lors de l’élaboration de plans
 directeurs et de plans d’affectation.
 3 Dans les districts francs, une attention particulière sera accordée à la conservation
@@ -205,6 +207,7 @@ notamment à ce que de tels biotopes:
 
 5
 6
+7
 
 a.
 
@@ -214,10 +217,8 @@ b.
 
 ne soient pas fragmentés;
 
-c.
-
-bénéficient d’une offre suffisante en matière de pâture.
-
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 RS 172.010
 Introduit par le ch. II 20 de l’O du 2 fév. 2000 relative à la loi fédérale sur la coordination
 et la simplification des procédures de décision (RO 2000 703).
@@ -225,8 +226,11 @@ et la simplification des procédures de décision (RO 2000 703).
 3
 
 922.31
+c.
 
 Chasse
+
+bénéficient d’une offre suffisante en matière de pâture.
 
 4 D’autres mesures, d’une plus grande portée ou d’une autre teneur, visant la protec-
 
@@ -282,18 +286,18 @@ pyramide naturelle des classes d’âge et de sexe. Ce faisant, ils tiennent com
 intérêts liés à l’agriculture, à la protection de la nature et du paysage et à la conservation des forêts.
 2 A cette fin, on délimite:
 
-a.
-
 4
+
+Districts francs fédéraux
+
+922.31
+
+a.
 
 des zones dans lesquelles des mesures de régulation ne peuvent être prises
 qu’exceptionnellement (zones intégralement protégées);
 
-Districts francs fédéraux
-
 b.
-
-922.31
 
 des zones dans lesquelles les populations de chevreuils, de chamois, de cerfs
 élaphes et de sangliers peuvent être soumises à une régulation ou réduites régulièrement (zones partiellement protégées).
@@ -348,16 +352,16 @@ tâches suivantes:
 a.
 
 police de la chasse, en vertu de la loi sur la chasse;
-
-b.
-
-recensement et surveillance des populations d’animaux sauvages dans les
-districts francs;
 5
 
 922.31
 
 Chasse
+
+b.
+
+recensement et surveillance des populations d’animaux sauvages dans les
+districts francs;
 
 c.
 
@@ -416,94 +420,103 @@ Formation
 
 aux districts francs.
 
-Section 6
+6
+
+Districts francs fédéraux
+
+Section 68
 
 Indemnités
 
 Art. 14
 
-Surveillance et formation
-
-1 La Confédération verse aux cantons, selon leur capacité financière, des indemnités
-
-globales représentant 30 à 50 pour cent des frais de surveillance dans les districts
-francs.
-
-6
-
-Districts francs fédéraux
+Surveillance
 
 922.31
 
-2 L’indemnité est calculée en fonction de la superficie des districts francs et d’une
-durée de surveillance de neuf mois par an. Peuvent être indemnisés en général:
+1 Le montant des indemnités globales allouées pour les frais de surveillance dans les
 
+districts francs est négocié entre l’office fédéral et le canton concerné. Il est fonction:
 a.
 
-pour tous les districts francs d’une superficie allant jusqu’à 20 km2: des
-charges salariales annuelles d’un montant de 45 000 francs;
+de la surface des districts francs;
 
 b.
 
-pour les districts francs de 20 à 100 km2: des charges salariales annuelles
-supplémentaires pouvant aller jusqu’à 45 000 francs, proportionnellement à
-la superficie dépassant 20 km2;
+des coûts de la formation de base et de l’équipement du personnel chargé de
+la garde, ainsi que du renforcement temporaire de celui-ci ou de l’engagement de personnel auxiliaire;
 
 c.
 
-des frais administratifs représentant 10 pour cent des frais indemnisables selon les lettres a et b.
+de l’infrastructure nécessaire pour la surveillance et pour la signalisation des
+districts francs sur le terrain;
 
-3 Dans les limites des crédits alloués, la Confédération peut en outre soutenir les me-
+d.
 
-sures suivantes par des subventions représentant 30 à 50 pour cent des frais, selon la
-capacité financière des cantons:
+des plans de gestion élaborés avec l’office fédéral pour prévenir d’importants
+dérangements.
+
+2 Les contributions de base annuelles s’élèvent à:
+
 a.
 
-formation de base et équipement du personnel chargé de la garde, ainsi que
-renforcement temporaire de celui-ci ou engagement de personnel auxiliaire;
+21 000 francs pour tous les districts francs de moins de 20 km2;
 
 b.
 
-infrastructure pour la surveillance;
-
-c.
-
-signalisation des districts francs sur le terrain.
+21 000 francs en sus au maximum pour les districts francs de 20 à 100 km2,
+proportionnellement à la superficie excédant 20 km2.
 
 Art. 15
 
 Dégâts causés par la faune sauvage
 
-1 La Confédération verse aux cantons, selon leur capacité financière, des indemnités
+1 Des indemnités globales sont allouées pour:
 
-représentant 30 à 50 pour cent des frais d’indemnisation des dégâts causés par la
-faune sauvage dans un district franc ou à l’intérieur d’un périmètre délimité conformément à l’art. 2, al. 2, let. d.
-2 La Confédération peut prendre à sa charge 30 à 50 pour cent des dépenses occa-
+a.
 
-sionnées par les mesures de prévention des dégâts causés par la faune sauvage.
-3 Les dépenses occasionnées par les mesures de prévention doivent être prises en
+la réparation des dégâts causés par la faune sauvage dans un district franc ou
+à l’intérieur d’un périmètre délimité conformément à l’art. 2, al. 2, let. d;
 
-compte lors de l’indemnisation.
-4 Il ne sera pas versé d’indemnités si les mesures prévues aux art. 8 ou 9 n’ont pas été
+b.
 
-prises.
+la prévention de tels dégâts.
+
+2 Le montant des indemnités est fonction de la surface des districts francs.
+3 Il est négocié entre l’office fédéral et le canton concerné.
+4 Il ne sera pas versé d’indemnités si les mesures prévues aux art. 8 ou 9 n’ont pas
+
+été prises.
 Art. 16
-
-Disposition commune
-
-La Confédération ne verse plus d’indemnité lorsque le but visé par la protection est
-trop fortement compromis par d’autres formes d’exploitation.
+Abrogé
 Art. 17
 
-Compétence
+Compétence et procédure
 
-L’office fédéral prend les décisions concernant l’indemnisation.
+1 L’office fédéral conclut la convention-programme avec l’autorité cantonale compé-
+
+tente.
+
+8
+
+Nouvelle teneur selon le ch. I 22 de l’O du 7 nov. 2007 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
+depuis le 1er janv. 2008 (RO 2007 5823).
 
 7
 
 922.31
 
 Chasse
+
+2 Il édicte des directives sur la procédure à suivre dans le cadre des conventions-
+
+programmes et sur les informations et documents relatifs aux objets de celles-ci.
+3 Les art. 10 à 11 de l’ordonnance du 16 janvier 1991 sur la protection de la nature et
+
+du paysage9 s’appliquent par analogie au versement, au compte rendu et au contrôle,
+ainsi qu’aux mesures à prendre en cas d’exécution imparfaite de l’obligation de
+présenter un compte rendu et de fournir une prestation.
 
 Section 7
 
@@ -513,23 +526,25 @@ Art. 18
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 19 août 19817 concernant les districts francs fédéraux est abrogée.
+L’ordonnance du 19 août 1981 concernant les districts francs fédéraux10 est abrogée.
 Art. 19
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1992.
 
-7
+9
+10
 
 8
 
+RS 451.1
 [RO 1981 1452, 1986 1440, 1988 517 art. 20 ch. 3]
 
 Districts francs fédéraux
 
 922.31
-Annexe 18
+Annexe 111
 (art. 2, 1er al.)
 
 Districts francs fédéraux
@@ -645,7 +660,7 @@ Creux-du-Van, canton de Neuchâtel
 
 Grand Muveran, canton de Vaud
 
-8
+11
 
 Mise à jour selon le ch. I de l’O du 18 fév. 2004 (RO 2004 1265).
 
@@ -716,14 +731,14 @@ Annexe 2
 (art. 2, 2e et 3e al.)
 
 Districts francs fédéraux
-Inventaire fédéral des districts francs fédéraux9
+Inventaire fédéral des districts francs fédéraux12
 
-9
+12
 
-N’étant pas publiés au RO, à l'exception de la modification parue au RO 2004 1265, cet
+N’étant pas publiés au RO, à l’exception de la modification parue au RO 2004 1265, cet
 inventaire et ses modifications ne figurent pas dans le présent recueil. Le texte peut être
-obtenu, sous forme de tiré à part, auprès de l’OFCL, Diffusion publications, 3003 Berne
-(voir RO 1994 1902, 2000 2119, 2002 4340 4341, 2003 863).
+obtenu, sous forme de tiré à part, auprès de l’OFCL, Vente des publications fédérales,
+3003 Berne (voir RO 1994 1902, 2000 2119, 2002 4340 4341, 2003 863).
 
 11
 
