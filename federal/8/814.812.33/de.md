@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/500"
 title: "Verordnung des EDI vom 28. Juni 2005 über die Fachbewilligung für die Schädlingsbekämpfung mit Begasungsmitteln (VFB-B)"
 short: "VFB-B"
 lang: "de"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/500/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-500-20050801-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/500/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-500-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Fachbewilligung für die Schädlingsbekämpfung
 mit Begasungsmitteln
 (VFB-B)
-vom 28. Juni 2005 (Stand am 26. Juli 2005)
+vom 28. Juni 2005 (Stand am 1. Januar 2008)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 7 Absatz 3, 8 Absätze 3 und 4, 12 Absätze 3 und 4
@@ -262,16 +262,17 @@ Art. 12
 
 liengebührenverordnung vom 18. Mai 20052.
 
-6. Abschnitt: Beschwerden
+6. Abschnitt:3 ...
 Art. 13
-Gegen Verfügungen nach dieser Verordnung kann bei der Rekurskommission für
-Chemikalien Beschwerde erhoben werden.
 
 2
+3
 
 4
 
 SR 813.153.1
+Aufgehoben durch Ziff. V 13 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
 Fachbewilligung für die Schädlingsbekämpfung mit Begasungsmitteln
 
@@ -384,16 +385,16 @@ die dabei von Bedeutung sind.
 
 Fachbewilligung für die Schädlingsbekämpfung mit Begasungsmitteln
 
-814.812.33
-
 1.9
 
 Umweltverträglichkeit
 
+2
+
+814.812.33
+
 Schädlingsbekämpfungsmittel hinsichtlich Abbaubarkeit und Umweltverhalten anhand von
 Entscheidungshilfen beurteilen können.
-
-2
 
 Gesetzgebung über Umwelt-, Gesundheits- und
 Arbeitnehmerschutz
@@ -430,8 +431,8 @@ Massnahmen zum Schutz der Umwelt und der Gesundheit
 
 3.1
 
-Kennzeichnung gefährli- Das Kennzeichnungssystem, die Gefahrenmerkmale
-cher Eigenschaften
+Kennzeichnung gefähr- Das Kennzeichnungssystem, die Gefahrenmerkmale
+licher Eigenschaften
 und -symbole sowie die Bedeutung der R- und
 von Chemikalien
 S-Sätze erläutern können.
@@ -786,12 +787,12 @@ Hinreichende Berufserfahrung für die Verwendung
 von Kohlenstoffdioxid in Anlagen
 1. Wer eine Bestätigung des BAG, gestützt auf die Berufserfahrung für die Verwendung von Kohlenstoffdioxid in Anlagen in der Schweiz oder in einem EU- oder
 EFTA Mitgliedstaat, beantragt, muss die Anforderungen erfüllen, die festgelegt sind
-in Artikel 3 der Richtlinie 74/556/EWG des Rates vom 4. Juni 19743 über die Einzelheiten der Übergangsmassnahmen auf dem Gebiet der Tätigkeiten des Handels
+in Artikel 3 der Richtlinie 74/556/EWG des Rates vom 4. Juni 19744 über die Einzelheiten der Übergangsmassnahmen auf dem Gebiet der Tätigkeiten des Handels
 mit und der Verteilung von Giftstoffen und der Tätigkeiten, die die berufliche Verwendung dieser Stoffe umfassen, einschliesslich der Vermittlertätigkeiten.
 2. Als hinreichende Berufserfahrung für die Verwendung von Kohlenstoffdioxid in
 Anlagen gilt:
 
-3
+4
 
 a.
 
