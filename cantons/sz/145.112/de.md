@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "145.112"
 title: "Personal- und Besoldungsreglement für die Lehrpersonen an Mittel- und Berufsfachschulen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/82154/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/82156/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16669"
 format: "pdf-layout"
 ---
@@ -37,15 +37,15 @@ Begriffe wie Lehrer, Stellvertreter oder Rektor beziehen sich in gleicher Weise 
 
 # II. Arbeitsverhältnisse
 
-###### § 4 Unbefristete Arbeitsverhältnisse
+###### § 4[^4] Stellenplan
 
-<sup>1</sup> Die auf Dauer benötigten Stellen von Lehrpersonen werden in den Stellenplan aufgenommen. Sie werden vom Regierungsrat mit Lehrpersonen besetzt, die unbefristet angestellt werden und ein Pensum im Umfang von 50 bis 100 Prozent unterrichten.
+In Bezug auf den Stellenplan gelten die Bestimmungen der Personal- und Besoldungsverordnung und der Vollzugsverordnung über die Personal- und Besoldungsverordnung.
 
-<sup>2</sup> Lehrpersonen an der Landwirtschaftlichen Schule sind sowohl im Unterricht als auch in der Beratung tätig.
+###### § 5[^5] Anstellungsbehörde
 
-###### § 5 Befristete Arbeitsverhältnisse
+<sup>1</sup> In den Berufsfachschulen richtet sich die Zuständigkeit zur Anstellung nach der Verordnung über Berufsbildung, Berufsberatung und Weiterbildung.[^6]
 
-Die nach variablem oder vorübergehendem Bedarf benötigten Stellen von Lehrpersonen werden nicht in den Stellenplan aufgenommen. Sie werden von der Schulleitung mit Lehrpersonen besetzt, die befristet für ein Semester oder ein Schuljahr angestellt werden. Befristete Arbeitsverhältnisse können erneuert werden.
+<sup>2</sup> In den Mittelschulen stellt der Regierungsrat den Rektor an. Die übrigen Mitglieder der Schulleitung bestimmt der Regierungsrat auf Vorschlag des Rektors. Der Rektor stellt die Lehrpersonen und die übrigen Mitarbeitenden im Rahmen der kantonalen Vorschriften an.
 
 ###### § 6 Stellvertreter
 
@@ -149,7 +149,7 @@ Arbeitsfrei sind die vom Kanton festgesetzten öffentlichen Ruhetage.
 
 Der Ferienanspruch richtet sich nach den Schulferien.
 
-###### § 22a[^4] Mutterschaftsurlaub
+###### § 22a[^7] Mutterschaftsurlaub
 
 Mutterschaftsurlaub, der in die Schulferien fällt, kann nicht zusätzlich bezogen werden.
 
@@ -173,17 +173,17 @@ Mutterschaftsurlaub, der in die Schulferien fällt, kann nicht zusätzlich bezog
 
 Das Dienstaltersgeschenk kann ganz oder teilweise in einen besoldeten Urlaub umgewandelt werden. Ein entsprechendes Gesuch ist dem Rektor einzureichen.
 
-###### § 26[^5]
+###### § 26[^8]
 
 # V. Übergangs- und Schlussbestimmungen
 
 ###### § 27 Aufhebung bisherigen Rechts
 
-Mit Inkrafttreten dieses Reglementes wird das Personal- und Besoldungsreglement für die Lehrkräfte an Mittel- und Berufsschulen vom 7. Juli 1992[^6] aufgehoben.
+Mit Inkrafttreten dieses Reglementes wird das Personal- und Besoldungsreglement für die Lehrkräfte an Mittel- und Berufsschulen vom 7. Juli 1992[^9] aufgehoben.
 
 ###### § 28 Inkrafttreten, Veröffentlichung
 
-<sup>1</sup> Dieses Reglement tritt am 1. August 2000 in Kraft.[^7]
+<sup>1</sup> Dieses Reglement tritt am 1. August 2000 in Kraft.[^10]
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
@@ -237,7 +237,7 @@ Lohnklasse 21
 - − Turnlehrer II mit der Qualifikation zur Erteilung eines zusätzlichen Faches an der Berufsschule,
 - − Sekundarlehrer mit anerkannter Zusatzausbildung für die Sekundarstufe II (Nachdiplomstudium).
 
-Lohnklasse 20[^8]
+Lohnklasse 20[^11]
 
 - – Lehrer ohne die erforderliche Hochschulausbildung und ohne gleichwertige Ausbildung gemäss eidgenössischer Verordnung über die Berufsbildung (BBV), jedoch mit anerkannter pädagogischer und fachlicher Ausbildung,
 - – Turnlehrer II ohne die Qualifikation zur Erteilung eines zusätzlichen Faches an der Berufsschule,
@@ -263,7 +263,7 @@ Lohnklasse 21
 - − Lehrer mit abgeschlossener Hochschul- oder Fachhochschulausbildung und anerkannter pädagogischer Ausbildung,
 - − Turnlehrer II mit der Qualifikation zur Erteilung eines zusätzlichen Faches an der Berufsschule.
 
-Lohnklasse 20[^9]
+Lohnklasse 20[^12]
 
 - – Lehrer ohne SIBP-Diplom und ohne gleichwertige Ausbildung gemäss Art. 30 der Verordnung über Berufsbildung (BBV), jedoch mit anerkannter pädagogischer und fachlicher Ausbildung,
 - – Berufsleute mit Diplom einer höheren Fachprüfung und mehrjähriger Berufserfahrung sowie anerkannter pädagogischer Ausbildung,
@@ -292,7 +292,7 @@ Lohnklasse 20
 - − Lehrpersonen mit abgeschlossener Ausbildung für die Sekundarstufe I,
 - − Turnlehrer II.
 
-Lohnklasse 19[^10]
+Lohnklasse 19[^13]
 
 - – Reallehrer,
 - – Handarbeitslehrerinnen und Hauswirtschaftslehrerinnen,
@@ -314,13 +314,16 @@ Lohnklasse 15
 
 - − Lehrer für den Praxisunterricht an der Landwirtschaftlichen Schule.
 
-[^1]: GS 19-624 mit Änderungen vom 22. Januar 2002 (GS 20-197), vom 14. Dezember 2004 (GS 20-606) und vom 7. November 2006 (GS 21-94a).
+[^1]: GS 19-624 mit Änderungen vom 22. Januar 2002 (GS 20-197), vom 14. Dezember 2004 (GS 20-606), vom 7. November 2006 (GS 21-94a) und vom 4. Dezember 2007 (VVzPBV, GS 21-155b).
 [^2]: SRSZ 145.110.
 [^3]: SRSZ 622.110.
-[^4]: Neu eingefügt am 7. November 2006.
-[^5]: Aufgehoben am 14. Dezember 2004.
-[^6]: GS 18-249.
-[^7]: Änderungen vom 22. Januar 2002 sind am 1. August 2001 (Abl 2002 212), vom 14. Dezember 2004 am 1. April 2005 (Abl 2004 2103) und vom 7. November 2006 am 1. Januar 2007 (Abl 2006 1995) in Kraft getreten.
-[^8]: Fassung vom 22. Januar 2002.
-[^9]: Fassung vom 22. Januar 2002.
-[^10]: Fassung vom 22. Januar 2002.
+[^4]: Fassung vom 4. Dezember 2007; Abs. 2 aufgehoben.
+[^5]: Fassung vom 4. Dezember 2007; Abs. 2 neu.
+[^6]: SRSZ 622.110.
+[^7]: Neu eingefügt am 7. November 2006.
+[^8]: Aufgehoben am 14. Dezember 2004.
+[^9]: GS 18-249.
+[^10]: Änderungen vom 22. Januar 2002 sind am 1. August 2001 (Abl 2002 212), vom 14. Dezember 2004 am 1. April 2005 (Abl 2004 2103), vom 7. November 2006 am 1. Januar 2007 (Abl 2006 1995) und vom 4. Dezember 2007 am 1. Januar 2008 (Abl 2007 2387) in Kraft getreten.
+[^11]: Fassung vom 22. Januar 2002.
+[^12]: Fassung vom 22. Januar 2002.
+[^13]: Fassung vom 22. Januar 2002.
