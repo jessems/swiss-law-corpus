@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "20.2431"
 title: "VERORDNUNG zum Bundesgesetz über die Invalidenversicherung"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/86359/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/86365/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17567"
 format: "pdf"
 ---
@@ -12,11 +12,10 @@ format: "pdf"
 20.2431
 VERORDNUNG
 zum Bundesgesetz über die Invalidenversicherung
-(vom 13. November 1991; Stand am 1. Januar 2007)
+(vom 13. November 1991 1 ; Stand am 1. Januar 2008)
 
 Der Landrat des Kantons Uri,
-gestützt auf Artikel 54 des Bundesgesetzes über die Invalidenversicherung
-(IVG) 1 und auf Artikel 90 Absatz 2 der Kantonsverfassung 2 ,
+gestützt auf Artikel 54 des Bundesgesetzes vom 19. Juni 1959 über die Invalidenversicherung (IVG) 2 und auf Artikel 90 Absatz 2 der Kantonsverfassung 3 ,
 beschliesst:
 Artikel 1
 
@@ -40,8 +39,10 @@ Aufgaben
 
 1 Die IV-Stelle Uri übernimmt alle Aufgaben, die ihr das Bundesrecht über
 
-die Invalidenversicherung 3 überträgt.
-2 Der Kanton kann ihr weitere sachverwandte Aufgaben gegen volle Entschädigung übertragen.
+die Invalidenversicherung überträgt.
+2 Der Kanton kann ihr weitere sachverwandte Aufgaben gegen volle Ent-
+
+schädigung übertragen.
 Artikel 4
 
 Organe
@@ -49,15 +50,14 @@ Organe
 Organe der IV-Stelle Uri sind:
 a) der Leiter;
 b) die Aufsichtskommission.
-
 ___________
 1
 2
 3
 
+AB vom 29. November 1991
 SR 831.20
 RB 1.1101
-SR 831.20; 831.201
 
 1
 
@@ -96,7 +96,7 @@ Artikel 7
 Aufsichtskommission
 a) Bezeichnung
 
-Im Rahmen von Artikel 64 IVG 4 übt die Aufsichtskommission für die Ausgleichskasse des Kantons Uri auch die Aufsicht über die IV-Stelle Uri aus.
+Im Rahmen von Artikel 64 IVG übt die Aufsichtskommission für die Ausgleichskasse des Kantons Uri auch die Aufsicht über die IV-Stelle Uri aus.
 Artikel 8
 
 b) Aufgaben
@@ -106,14 +106,12 @@ b) Aufgaben
 ministrativer und organisatorischer Hinsicht, soweit nicht die Aufsichtsinstanzen des Bundes zuständig sind.
 2 Insbesondere hat sie:
 a) die Anstellungs- und Arbeitsbedingungen des Personals der IV-Stelle Uri
-nach den Bestimmungen der Personalverordnung 5 zu regeln; 6
+nach den Bestimmungen der Personalverordnung 4 zu regeln; 5
 
 ___________
 4
 
-SR 831.20
 RB 2.4211
-6
 Fassung gemäss LRB vom 15. Dezember 1999, in Kraft gesetzt auf den 1. Januar 2001
 (AB vom 24. Dezember 1999).
 5
@@ -121,14 +119,13 @@ Fassung gemäss LRB vom 15. Dezember 1999, in Kraft gesetzt auf den 1. Januar 20
 2
 
 20.2431
-b) das gestützt auf Artikel 59 IVG 7 mit Zustimmung des Bundesamtes für
+b) das gestützt auf Artikel 59 IVG mit Zustimmung des Bundesamtes für
 Sozialversicherung erstellte Organigramm und den Stellenplan der IVStelle Uri auf Antrag des Leiters zu genehmigen;
 c) den jährlichen Geschäftsbericht für den fachlichen Teil zur Kenntnis zu
-nehmen und für den administrativen und organisatorischen Teil zu
-genehmigen;
+nehmen und für den administrativen und organisatorischen Teil zu genehmigen;
 d) Aufsichtsbeschwerden zu behandeln, soweit sie nicht in die Zuständigkeit der Bundesorgane fallen;
 e) die erforderlichen Reglemente zu erlassen.
-Artikel 9 8
+Artikel 9 6
 
 Rechtsmittel
 
@@ -137,7 +134,7 @@ Rechtsmittel
 kurskommission für die AHV/IV/EO angefochten werden.
 2 Soweit das Bundesrecht nichts anderes bestimmt, richtet sich das Verfah-
 
-ren nach der Verordnung über die Verwaltungsrechtspflege 9 .
+ren nach der Verordnung über die Verwaltungsrechtspflege 7 .
 
 Artikel 10
 
@@ -146,68 +143,57 @@ Haftung
 1 Soweit die IV-Stelle Uri Aufgaben erfüllt, die ihr der Kanton nach Artikel 3
 
 Absatz 2 übertragen hat, haften der Leiter und seine Mitarbeiter nach den
-Bestimmungen der Kantonsverfassung 10 .
-2 Im übrigen richtet sich die Haftung nach den Bestimmungen des Bundesrechts 11 .
-Artikel 11
+Bestimmungen der Kantonsverfassung.
+2 Im übrigen richtet sich die Haftung nach den Bestimmungen des Bundesrechts.
+Artikel 11 8
 
 Finanzierung
 
-1 Die Kosten der IV-Stelle gehen nach Artikel 67 IVG 12 zulasten der Invali-
+1 Die Kosten der IV-Stelle gehen nach Artikel 67 IVG zulasten der Invali-
 
 denversicherung, soweit Bundesaufgaben wahrgenommen werden.
-Beitrag des Kantons an die Invalidenversicherung nach Artikel 78
-IVG 13 ist zu zwei Dritteln vom Kanton und zu einem Drittel von den Gemeinden zu erbringen.
-3 Der auf die Gemeinden entfallende Anteil wird zur einen Hälfte aufgrund
-der Wohnbevölkerung und zur anderen nach der Zahl der Erwerbenden
-gemäss dem Ergebnis der letzten Volkszählung berechnet.
-2 Der
+2 Für Zahlungen, die gemäss Übergangsbestimmung zu Artikel 78 IVG auf-
 
-___________
-7
-
-SR 831.20
-Fassung gemäss LRB vom 23. März 1994, in Kraft seit 1. Juni 1995
-RB 2.2345
-10
-RB 1.1101
-11
-SR 831.20 Art. 66 Abs. 1
-12
-SR 831.20
-13
-SR 831.20
-8
-9
-
-3
-
-20.2431
+grund bisherigen Rechts nachschüssig zu erbringen sind, gilt Artikel 11 Absatz 2 und 3 in seiner bisherigen Fassung.
 Artikel 12
 
 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
-1. die Verordnung vom 11. Dezember 1961 zum Bundesgesetz über die Invalidenversicherung 14 ;
+1. die Verordnung vom 11. Dezember 1961 zum Bundesgesetz über die
+Invalidenversicherung 9 ,
+___________
+6
+
+Fassung gemäss LRB vom 23. März 1994, in Kraft gesetzt auf den 1. Juni 1995
+(AB vom 8. April 1994).
+7
+RB 2.2345
+8
+Fassung gemäss LRB vom 24. September 2007, in Kraft gesetzt auf den 1. Januar 2008
+(AB vom 5. Oktober 2007).
+9
+RB 20.2431
+
+3
+
+20.2431
 2. das Reglement vom 9. November 1959 über die Organisation und das
-Verfahren der Invalidenversicherungskommission 15 .
+Verfahren der Invalidenversicherungskommission.
 Artikel 13
 
 Inkrafttreten
 
 1 Diese Verordnung unterliegt dem fakultativen Referendum.
-2 Sie tritt am 1. Juni 1992 in Kraft und ist vom Bund zu genehmigen 16 .
+2 Sie tritt am 1. Juni 1992 in Kraft und ist vom Bund zu genehmigen 10 .
 
 Im Namen des Landrates
 Der Präsident: Josef Lussi
 Der Kanzleidirektor: Dr. Peter Huber
 
 ___________
-14
-15
-16
+10
 
 4
 
-RB 20.2431
-RB 20.2432
-Vom EDI genehmigt am 24. Januar 1992
+Vom EDI genehmigt am 24. Januar 1992.
