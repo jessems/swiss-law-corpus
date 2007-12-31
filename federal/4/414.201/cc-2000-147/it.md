@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/147"
 title: "Ordinanza del 13 marzo 2000 relativa alla legge sull'aiuto alle università (OAU)"
 short: "OAU"
 lang: "it"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/147/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-147-20050701-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/147/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-147-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relativa alla legge sull’aiuto alle università
 414.201
 
 (OAU)
-del 13 marzo 2000 (Stato 5 luglio 2005)
+del 13 marzo 2000 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 16 capoverso 1, 19 capoversi 1 e 2, 21 capoverso 3 e 23 della legge
@@ -472,18 +472,24 @@ cantonale del Cantone universitario applica alle ipoteche di primo rango.
 costruzione di alloggi, valevole al momento della concessione del sussidio, o un
 indice nazionale riconosciuto dagli organi federali incaricati delle costruzioni. Il
 Dipartimento determina l’indice di riferimento; questo è applicato in modo uniforme.
-Art. 18
+Art. 185
 
 Tassi dei sussidi
 (art. 18 cpv. 4 LAU)
 
 1 Il tasso dei sussidi applicabile a un’università o a un istituto sovvenzionato secondo
 
-l’articolo 10 capoverso 1 lettera a della presente ordinanza è determinato in funzione
-della capacità finanziaria del Cantone al momento dell’assegnazione del sussidio.
-2 Il tasso applicabile agli istituti riconosciuti è determinato in base alla situazione
+l’articolo 10 capoverso 1 lettera a della presente ordinanza ammonta al 30 per cento.
+2 Il tasso applicabile agli altri istituti riconosciuti è determinato in base alla situazione
+
 finanziaria. Esso non deve superare il 45 per cento delle spese che danno diritto al
 sussidio.
+
+5
+
+Nuovo testo giusta il n. I 2 dell'O del 7 nov. 2007 sulla Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in
+vigore dal 1° gen. 2008 (RU 2007 5823).
 
 7
 
@@ -1227,7 +1233,7 @@ riennale nazionale. Questo si fonda sui piani strategici delle università, dei 
 federali e degli istituti riconosciuti.
 2 Il piano pluriennale tiene conto degli obiettivi del Consiglio federale conforme-
 
-mente all’articolo 20 della legge del 7 ottobre 19835 sulla ricerca.
+mente all’articolo 20 della legge del 7 ottobre 19836 sulla ricerca.
 3 Il piano pluriennale presenta gli orientamenti e gli obiettivi cui mirano le scuole
 
 universitarie e gli istituti riconosciuti e calcola i contributi federali necessari.
@@ -1254,7 +1260,7 @@ vedimenti importanti in materia di politica universitaria.
 zera dei rettori e dei presidenti in merito alle decisioni e ai progetti importanti che
 concernono il loro mandato di coordinamento.
 
-5
+6
 
 18
 
@@ -1287,11 +1293,11 @@ secondario (CPS), a Lucerna;
 
 c.
 
-...6
+...7
 
 d.
 
-...7
+...8
 
 e.
 
@@ -1308,7 +1314,7 @@ Losanna.
 
 2 La Scuola di studi superiori di pedagogia di San Gallo è sussidiata conformemente
 
-all’articolo 15 capoversi 1–5 LAU.8
+all’articolo 15 capoversi 1–5 LAU.9
 Art. 54
 
 Sussidi agli investimenti, domande pendenti presentate
@@ -1318,8 +1324,9 @@ conformemente al diritto previgente
 1 Le domande presentate prima del 31 dicembre 1999 per le quali la decisione di
 
 assegnazione dei sussidi interviene soltanto dopo l’entrata in vigore della nuova LAU
-sono trattate conformemente alle disposizioni della legge federale del 22 marzo 19919
-sull’aiuto alle università e della relativa ordinanza d’esecuzione del 29 aprile 199210.
+sono trattate conformemente alle disposizioni della legge federale del 22 marzo
+199110 sull’aiuto alle università e della relativa ordinanza d’esecuzione del 29 aprile
+199211.
 2 Nel caso di investimenti immobiliari che non si fondano su un decreto di un par-
 
 lamento cantonale, il capoverso 1 si applica soltanto se i lavori avanzano in modo tale
@@ -1327,11 +1334,11 @@ che almeno il 20 per cento dei costi previsti giungono a scadenza prima della fi
 2000. Se detta percentuale non è raggiunta, la decisione viene presa in virtù della
 presente ordinanza.
 
-6
 7
 8
 9
 10
+11
 
 Abrogata dal n. I dell’O del 22 giu. 2005 (RU 2005 2599).
 Abrogata dal n. I dell’O del 1° nov. 2000 (RU 2000 2730).
@@ -1386,8 +1393,8 @@ Conferenza universitaria svizzera
 1 Fintanto che la Conferenza universitaria svizzera non può adempiere i suoi compiti,
 
 la Conferenza universitaria svizzera di cui all’articolo 13 della legge federale del
-22 marzo 199111 sull’aiuto alle università e della relativa ordinanza di esecuzione del
-29 aprile 199212 continua ad esercitare le sue funzioni.
+22 marzo 199112 sull’aiuto alle università e della relativa ordinanza di esecuzione del
+29 aprile 199213 continua ad esercitare le sue funzioni.
 2 Il Consiglio della Conferenza universitaria svizzera, ampliato del presidente del
 
 Consiglio dei PF nonché di due direttori dell’istruzione di Cantoni non universitari
@@ -1397,12 +1404,12 @@ Conferenza universitaria svizzera. Il presidente della Conferenza dei rettori e 
 presidenti partecipa alle sedute con voto consultivo.
 3 L’organizzazione e l’esecuzione dei programmi conformemente al decreto federale
 
-del 27 settembre 199913 relativo ai sussidi subordinati a progetti destinati alle università e agli istituti negli anni 2000-2003 spettano al Consiglio ampliato della
+del 27 settembre 199914 relativo ai sussidi subordinati a progetti destinati alle università e agli istituti negli anni 2000-2003 spettano al Consiglio ampliato della
 Conferenza universitaria svizzera.
 
-11
 12
 13
+14
 
 20
 
@@ -1417,7 +1424,7 @@ Aiuto alle università - O
 4 Il Dipartimento decide in merito alla concessione di sussidi subordinati a progetti.
 
 Consulta previamente il Consiglio ampliato della Conferenza universitaria svizzera.
-Può delegare questa decisione alla Segreteria di Stato14.
+Può delegare questa decisione alla Segreteria di Stato15.
 5 Le spese d’esercizio del Segretariato della Conferenza universitaria svizzera sono
 
 sussidiate dalla Confederazione fino al 50 per cento al massimo e conformemente alla
@@ -1430,15 +1437,15 @@ Art. 58
 Abrogazione del diritto previgente
 (art. 24 e 29 LAU)
 
-L’ordinanza del 29 aprile 199215 relativa alla legge sull’aiuto alle università è abrogata.
+L’ordinanza del 29 aprile 199216 relativa alla legge sull’aiuto alle università è abrogata.
 Art. 59
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 2000.
 
-14
 15
+16
 
 La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del
 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
