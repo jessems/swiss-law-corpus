@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Ordinanza del 16 dicembre 1985 contro l'inquinamento atmosferico (OIAt)"
 short: "OIAt"
 lang: "it"
-version: "2007-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20070901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20070901-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ contro l’inquinamento atmosferico
 814.318.142.1
 
 (OIAt)1
-del 16 dicembre 1985 (Stato 1° settembre 2007)
+del 16 dicembre 1985 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 12, 13, 16 e 39 della legge del 7 ottobre 19832 sulla protezione
@@ -957,25 +957,12 @@ incarico dell’Ufficio federale, la Rete nazionale d’osservazione degli inqui
 atmosferici (NABEL).
 
 Sezione 2: Modificazione e abrogazione del diritto vigente
-Art. 40
-
-Modifica del diritto vigente
-
-L’ordinanza del 23 dicembre 197135 sul divieto di sostanze tossiche è modificata
-come segue:
-Art. 2 a cpv. 2 e 3
-2 ...
-3 Abrogato
-
-Art. 4 cpv. 2 lett. a
-...
-Numero II (disposizioni transitorie della modificazione del 10 dicembre 198436)
-Abrogato
+Art. 4035
 Art. 41
 
 Abrogazione del diritto vigente
 
-L’ordinanza del 10 dicembre 198437 sulla lotta contro l’inquinamento atmosferico
+L’ordinanza del 10 dicembre 198436 sulla lotta contro l’inquinamento atmosferico
 dovuto ai riscaldamenti è abrogata.
 
 Sezione 3: Disposizione transitoria
@@ -989,21 +976,6 @@ in merito all’autorizzazione di costruzione o all’approvazione dei piani.
 
 anni dall’entrata in vigore della presente ordinanza, se possibile per tutti gli impianti,
 in ogni caso però per i casi più urgenti.
-35
-36
-37
-
-14
-
-[RU 1972 482 799, 1973 962, 1984 1521, 1986 208 art. 40, 1998 2549 art. 50 n. 1.
-RU 2005 2695 n. I 2].
-[RU 1984 1521]
-[RU 1984 1516]
-
-Inquinamento atmosferico
-
-814.318.142.1
-
 3 I piani dei provvedimenti ai sensi dell’articolo 31 concernenti immissioni eccessive
 
 già in atto devono essere allestiti entro 3 anni dall’entrata in vigore della presente
@@ -1013,62 +985,23 @@ Sezione 4: Entrata in vigore
 Art. 43
 La presente ordinanza entra in vigore il 1° marzo 1986.
 
-Disposizioni finali della modifica del 20 novembre 199138
-1 Gli impianti per i quali è necessaria l’autorizzazione di costruzione o l’approva-
+35
+36
 
-zione dei piani, e per i quali non esiste ancora una decisione in proposito passata in
-giudicato, devono adempire le esigenze del nuovo diritto.
-2 In deroga all’articolo 10, l’autorità accorda un termine di risanamento di cinque a
+14
 
-dieci anni per gli impianti che devono essere risanati in virtù della modificazione del
-20 novembre 1991, ma che già rispettano le limitazioni preventive delle emissioni
-sulla base delle attuali disposizioni dell’ordinanza39. Restano salve le disposizioni
-dell’articolo 10 capoverso 2 lettere a e c.
-3 Gli impianti ai sensi dell’articolo 20, che hanno superato la prova di omologazione
+Abrogato dal n. IV 30 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[RU 1984 1516]
 
-sulla base delle attuali disposizioni dell’ordinanza40, possono essere ancora messi in
-commercio fino al 31 dicembre 1992.
-
-Disposizioni finali della modifica del 15 dicembre 199741
-1 Gli impianti per i quali è necessaria l’autorizzazione di costruzione o l’appro-
-
-vazione dei piani devono adempire le esigenze del nuovo diritto se, al momento
-dell’entrata in vigore delle presente modifica, non esiste già una decisione in proposito passata in giudicato.
-2 Per gli impianti per i quali in virtù della modifica del 15 dicembre 1997 nasce
-
-l’obbligo di risanamento, ma che adempiono già le limitazioni preventive delle
-emissioni secondo le attuali disposizioni dell’ordinanza, l’autorità concede, in deroga all’articolo 10, un termine di risanamento da cinque a dieci anni. Restano salve le
-disposizioni dell’articolo 10 capoverso 2 lettere a e c.
-
-38
-39
-40
-41
-
-RU 1991 124
-RU 1986 208
-RU 1986 208
-RU 1998 223
-
-15
+Inquinamento atmosferico
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
-
-Disposizioni finali della modifica del 25 agosto 199942
-1 La benzina per motori che soddisfa le attuali esigenze dell’ordinanza per quanto
-
-attiene al tenore di benzene può essere prodotta e messa in commercio in Svizzera
-sino al 30 giugno 2000.
-2 L’olio
-
-diesel e la benzina per motori senza piombo che soddisfano le attuali
-esigenze dell’ordinanza, possono essere messi in commercio, a partire dalle scorte
-ammesse, dalle scorte obbligatorie o dalle scorte di proprietà dell’esercito sino al
-31 dicembre 2004.
-
-Disposizioni finali della modifica del 30 aprile 200343
+Disposizioni finali della modifica del 20 novembre 199137
+Disposizioni finali della modifica del 15 dicembre 199738
+Disposizioni finali della modifica del 25 agosto 199939
+Disposizioni finali della modifica del 30 aprile 200340
 1 Gli impianti per i quali è necessario un permesso di costruzione o un’approvazione
 
 dei piani, e per i quali non è stata ancora presa una decisione giuridicamente vincolante al momento dell’entrata in vigore della presente modifica devono adempiere le
@@ -1079,7 +1012,7 @@ già i limiti preventivi delle emissioni ai sensi delle disposizioni vigenti
 dell’ordinanza, Sono fatte salve le disposizioni dell’articolo 10 capoverso 2 lettere a
 e c.
 
-Disposizioni finali della modifica del 23 giugno 200444
+Disposizioni finali della modifica del 23 giugno 200441
 1 Per gli impianti che in virtù della modifica del 23 giugno 2004 devono essere
 
 risanati, ma che adempiono già alle limitazioni preventive delle emissioni previste
@@ -1088,34 +1021,44 @@ di risanamento da sei a dieci anni. Sono fatte salve le disposizioni dell’arti
 capoverso 2 lettere a e c.
 2 Gli impianti ai sensi dell’articolo 20 che hanno superato la prova di omologazione
 
-sulla base delle disposizioni anteriori della presente ordinanza45, possono ancora
+sulla base delle disposizioni anteriori della presente ordinanza42, possono ancora
 essere messi in commercio.
-3 La
 
-benzina per motori e l’olio diesel che soddisfano le esigenze anteriori
-dell’allegato 5 della presente ordinanza46 possono essere messi in commercio a
-partire dalle scorte ammesse, dalle scorte obbligatorie o dalle scorte di proprietà
-dell’esercito sino al 31 dicembre 2008.
+37
 
+38
+
+39
+
+40
+41
 42
-43
-44
-45
-46
 
-16
-
-RU 1999 2498
+RU 1991 124. Abrogate dal n. IV 30 dell’O del 22 ago. 2007 concernente
+l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008
+(RU 2007 4477).
+RU 1998 223. Abrogate dal n. IV 30 dell’O del 22 ago. 2007 concernente
+l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008
+(RU 2007 4477).
+RU 1999 2498. Abrogate dal n. IV 30 dell’O del 22 ago. 2007 concernente
+l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008
+(RU 2007 4477).
 RU 2003 1345
 RU 2004 3561
 RU 1998 223
-RU 1999 2498
 
-Inquinamento atmosferico
+15
 
 814.318.142.1
 
-Disposizioni finali della modifica del 4 luglio 200747
+Protezione dell'equilibrio ecologico
+
+3 La benzina per motori e l’olio diesel che soddisfano le esigenze anteriori
+
+dell’allegato 5 della presente ordinanza43 possono essere messi in commercio a partire
+dalle scorte ammesse, dalle scorte obbligatorie o dalle scorte di proprietà dell’esercito sino al 31 dicembre 2008.
+
+Disposizioni finali della modifica del 4 luglio 200744
 1 Per gli impianti che conformemente alla modifica del 4 luglio 2007 devono essere
 
 risanati, ma che adempiono già le limitazioni preventive delle emissioni previste
@@ -1132,17 +1075,18 @@ le esigenze di cui all’allegato 4. Tali esigenze sono considerate soddisfatte,
 impianti in questione è stato conferito il marchio di qualità di Energia legno Svizzera
 per impianti a combustione alimentati con legna dopo il 31 dicembre 2003.
 
-47
+43
+44
 
+16
+
+RU 1999 2498
 RU 2007 3875
 
-17
+Inquinamento atmosferico
 
 814.318.142.1
-
-Protezione dell'equilibrio ecologico
-
-Allegato 148
+Allegato 145
 (art. 3 cpv. 1)
 
 Limitazione preventiva generale delle emissioni
@@ -1181,9 +1125,7 @@ Emissioni
 
 L’entità delle emissioni è espressa in:
 
-48
-
-18
+45
 
 a.
 
@@ -1208,9 +1150,11 @@ sull’abrogazione e la modifica di ordinanze in relazione con l’entrata in vi
 legge sui prodotti chimici (RU 2005 2695) e dal n. II dell’O del 4 lug. 2007, in vigore
 dal 1° set. 2007 (RU 2007 3875).
 
-Inquinamento atmosferico
+17
 
 814.318.142.1
+
+Protezione dell'equilibrio ecologico
 
 d.
 
@@ -1256,6 +1200,8 @@ Limitazione delle emissioni
 
 1 In materia di emissioni valgono le seguenti limitazioni:
 
+18
+
 a.
 
 per la polvere: secondo la cifra 4;
@@ -1279,11 +1225,9 @@ e.
 
 per le sostanze cancerogene: secondo la cifra 8.
 
-19
+Inquinamento atmosferico
 
 814.318.142.1
-
-Protezione dell'equilibrio ecologico
 
 2 Le sostanze che non figurano nelle cifre 5 a 8 vengono assegnate alla categoria di
 
@@ -1344,13 +1288,13 @@ nella polvere
 Per la limitazione delle singole sostanze contenute nella polvere valgono le esigenze
 secondo le cifre 5, 7 e 8.
 
-20
+19
 
 814.318.142.1
 
-Inquinamento atmosferico
-
 43
+
+Protezione dell'equilibrio ecologico
 
 Misure applicabili a operazioni di trattamento,
 d’immagazzinamento, di trasbordo e di trasporto
@@ -1440,12 +1384,11 @@ CN
 3
 
 Cianuri2
-
-21
+20
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Inquinamento atmosferico
 
 Sostanza
 
@@ -1611,8 +1554,6 @@ b.
 c.
 d.
 
-22
-
 sostanze della classe 1
 con flusso di massa pari o superiore a 10 g/h
 
@@ -1632,12 +1573,13 @@ sostanze della classe 4
 con flusso di massa pari o superiore a 2500 g/h
 
 250 mg/m3
+21
 
 814.318.142.1
 
-Inquinamento atmosferico
-
 62
+
+Protezione dell'equilibrio ecologico
 
 Tabella delle sostanze inorganiche che si presentano
 sotto forma di gas o di vapore
@@ -1732,11 +1674,11 @@ con flusso di massa pari o superiore a 3,0 kg/h 150 mg/m3
 tano sotto forma di particolato, valgono le prescrizioni in materia di limitazione della
 polvere secondo la cifra 41.
 
-23
+22
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Inquinamento atmosferico
 
 3 Se il gas di scarico contiene più sostanze della stessa classe, il valore limite vale
 
@@ -1746,11 +1688,11 @@ per la somma di dette sostanze.
 rispettate le esigenze secondo i capoversi 1 e 2, ma, se il flusso di massa totale è pari
 o superiore a 3,0 kg/h, la somma di dette sostanze non deve superare il valore limite
 di 150 mg/m3.
-5 Per le sostanze per le quali esiste il sospetto fondato di un effetto cancerogeno49,
+5 Per le sostanze per le quali esiste il sospetto fondato di un effetto cancerogeno46,
 
 ma che nella tabella della cifra 72 non figurano come appartenenti alla classe 1, le
 emissioni devono essere limitate secondo il capoverso 1 lettera a.
-6 Per le sostanze che, secondo l’allegato 1.4 dell’ordinanza del 18 maggio 200550
+6 Per le sostanze che, secondo l’allegato 1.4 dell’ordinanza del 18 maggio 200547
 sulla riduzione dei rischi inerenti ai prodotti chimici, riducono lo strato di ozono e
 che nella tabella della cifra 72 non figurano come appartenenti alla classe 1, le
 emissioni devono essere limitate secondo il capoverso 1 lettera a. Restano salve le
@@ -1828,11 +1770,9 @@ C4H8O
 
 Alcooli alchilici
 Aldeide butirrica
-49
+46
 
-50
-
-24
+47
 
 3
 
@@ -1844,9 +1784,11 @@ della lista «MAK- und BAT-Werte-Liste» della «Deutsche Forschungsgemeinschaft
 Fonte: VCH Verlags-AG, Casella postale, 4020 Basilea.
 RS 814.81
 
+23
+
 814.318.142.1
 
-Inquinamento atmosferico
+Protezione dell'equilibrio ecologico
 
 Sostanza
 
@@ -1999,11 +1941,11 @@ C6H4Cl2O
 
 1
 
-25
+24
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Inquinamento atmosferico
 
 Sostanza
 
@@ -2104,11 +2046,11 @@ Etere monobutilico del glicole etilenico (v. 2-butossietanolo)
 Etere monoetilico del glicole etilenico (v. 2-etossietanolo)
 Etere monometilico del glicole etilenico (v. 2-metossietanolo)
 
-26
+25
 
 814.318.142.1
 
-Inquinamento atmosferico
+Protezione dell'equilibrio ecologico
 
 Sostanza
 
@@ -2234,11 +2176,11 @@ Isobutilmetilchetone (v. 4-metil-2-pentanone)
 Mercaptani (v. tioalcooli)
 MetanoIo (v. alcooli alchilici)
 
-27
+26
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Inquinamento atmosferico
 
 Sostanza
 
@@ -2374,11 +2316,11 @@ C8H8
 
 2
 
-28
+27
 
 814.318.142.1
 
-Inquinamento atmosferico
+Protezione dell'equilibrio ecologico
 
 Sostanza
 
@@ -2496,21 +2438,21 @@ Sostanze cancerogene
 Definizione
 
 Sono considerate cancerogene le sostanze designate come tali (K) nell’Elenco dei
-valori limite d’esposizione sui posti di lavoro51 dell’Istituto nazionale svizzero di
+valori limite d’esposizione sui posti di lavoro48 dell’Istituto nazionale svizzero di
 assicurazione contro gli infortuni (INSAI).
 
-51
+48
+
+28
 
 Fonte: Istituto nazionale svizzero di assicurazione contro gli infortuni INSAI, Casella
 postale, 6002 Lucerna.
 
-29
-
 814.318.142.1
 
-82
+Inquinamento atmosferico
 
-Protezione dell'equilibrio ecologico
+82
 
 Limitazione delle emissioni
 
@@ -2623,11 +2565,11 @@ C7H7Cl
 
 3
 
-30
+29
 
 814.318.142.1
 
-Inquinamento atmosferico
+Protezione dell'equilibrio ecologico
 
 Sostanza
 
@@ -2775,11 +2717,11 @@ Polvere di legno di quercia, in forma respirabile
 
 3
 
-31
+30
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Inquinamento atmosferico
 
 Sostanza
 
@@ -2801,13 +2743,13 @@ C6H9NO
 
 3
 
-32
+31
 
 814.318.142.1
 
-Inquinamento atmosferico
+Protezione dell'equilibrio ecologico
 
-Allegato 252
+Allegato 249
 (art. 3 cpv. 2 lett. a)
 
 Limitazioni completive o derogatorie delle emissioni
@@ -2902,7 +2844,9 @@ Impianti per la produzione di alluminio
 
 Impianti per la rifusione di metalli non ferrosi
 
-52
+49
+
+32
 
 Aggiornato giusta il n. II dell’O del 20 nov. 1991 (RU 1992 124), il n. II dell’O
 del 15 dic. 1997 (RU 1998 223), il n. 5 dell’all. dell’O del 23 giu. 1999 [RU 1999 2045],
@@ -2910,11 +2854,9 @@ il n. II dell’O del 30 apr. 2003 (RU 2003 1345), dal n. II 5 dell’all. 3 all
 22 giu. 2005 sul traffico di rifiuti (RS 814.610) e dal n. II dell’O del 4 lug. 2007, in vigore
 dal 1° set. 2007 (RU 2007 3875).
 
-33
+Inquinamento atmosferico
 
 814.318.142.1
-
-Protezione dell'equilibrio ecologico
 
 45
 
@@ -3027,15 +2969,15 @@ Cantieri edili
 
 Strumenti di lavoro con motori a combustione
 
-34
+33
 
-Inquinamento atmosferico
+814.318.142.1
 
 1
 11
 111
 
-814.318.142.1
+Protezione dell'equilibrio ecologico
 
 Pietre e terre
 Forni per cemento e forni per klinker di calcio
@@ -3088,11 +3030,11 @@ Ossidi d’azoto
 
 Le emissioni di ossidi d’azoto (monossido e diossido), indicati come diossido
 d’azoto, devono essere limitate nella maggior misura possibile dal punto di vista tecnico e dell’esercizio e sopportabile sotto il profilo economico; se il flusso di massa è
-35
+34
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Inquinamento atmosferico
 
 pari o superiore a 2000 g/h, dette emissioni non devono comunque superare
 150 mg/m3.
@@ -3148,9 +3090,6 @@ Ossidi d’azoto
 d’azoto, devono essere limitate nella maggior misura possibile dal punto di vista
 tecnico e dell’esercizio e sopportabile sotto il profilo economico; dette emissioni non
 devono superare i valori seguenti:
-
-36
-
 a.
 
 vetro soffiato 2,5 kg per tonnellata di vetro prodotto;
@@ -3161,20 +3100,22 @@ altro vetro
 
 6,5 kg per tonnellata di vetro prodotto.
 
-Inquinamento atmosferico
+35
+
+814.318.142.1
 
 134
 
-814.318.142.1
+Protezione dell'equilibrio ecologico
 
 Polvere
 
 1 La limitazione delle emissioni totali di polvere secondo la cifra 41 dell’allegato
 
 non vale.
-2 Le emissioni totali sotto forma di polvere non devono superare 0,4 kg per tonnella-
+2 Le emissioni totali sotto forma di polvere non devono superare 0,4 kg per tonnel-
 
-ta di vetro prodotto.
+lata di vetro prodotto.
 
 135
 
@@ -3217,14 +3158,14 @@ Triossido di zolfo
 Le emissioni di triossido di zolfo non devono superare, in condizioni di gas costanti,
 60 mg/m3, negli altri casi 120 mg/m3.
 
-37
+36
 
 814.318.142.1
 
+Inquinamento atmosferico
+
 22
 221
-
-Protezione dell'equilibrio ecologico
 
 Impianti di Claus
 Zolfo
@@ -3282,11 +3223,11 @@ di vinile
 
 l’allegato 1 valgono indipendentemente dai flussi di massa ivi fissati.
 
-38
-
-Inquinamento atmosferico
+37
 
 814.318.142.1
+
+Protezione dell'equilibrio ecologico
 
 25
 
@@ -3345,13 +3286,13 @@ devono superare 200 mg/m3.
 Impregnazione
 
 Le emissioni di sostanze organiche nei gas di scarico di impianti per l’impregnazione, nei quali sono usati prodotti impregnanti a base di catrame, non devono superare 50 mg/m3.
-39
+38
 
-814.318.142.1
+Inquinamento atmosferico
 
 285
 
-Protezione dell'equilibrio ecologico
+814.318.142.1
 
 Applicabilità della cifra 81
 
@@ -3416,11 +3357,11 @@ Deposito
 temperatura di 20 °C, una pressione di vapore superiore a 13 mbar, occorre prevedere serbatoi con tetto galleggiante, serbatoi con tetto fisso ma membrana galleggiante,
 serbatoi con tetto fisso ma raccordo alla condotta del gas della raffineria o misure
 
-40
+39
 
 814.318.142.1
 
-Inquinamento atmosferico
+Protezione dell'equilibrio ecologico
 
 analoghe. I serbatoi con tetto galleggiante devono essere muniti di un’impermeabilizzazione efficace del bordo.
 2 I serbatoi con tetto fisso devono essere muniti di un sistema di ricambio forzato dei
@@ -3504,14 +3445,14 @@ Acque di processo e acque di lavaggio reflue
 degassaggio prima della loro immissione in un sistema aperto.
 2 I gas così prodotti devono essere sottoposti a lavaggio o combustione.
 
-41
+40
 
-814.318.142.1
+Inquinamento atmosferico
 
 32
 321
 
-Protezione dell'equilibrio ecologico
+814.318.142.1
 
 Impianti con grandi serbatoi
 Definizione e campo d’applicazione
@@ -3549,7 +3490,7 @@ loro funzionamento normale;
 b.
 
 durante l’operazione di rifornimento degli autoveicoli muniti di bocchettone
-normalizzato53 del serbatoio vengano emesse al massimo il 10 per cento
+normalizzato50 del serbatoio vengano emesse al massimo il 10 per cento
 delle sostanze organiche contenute nell’aria compressa; tale esigenza è considerata adempita quando i risultati delle misurazioni effettuate da un organo
 ufficiale lo attestano e quando il sistema di ricupero dei vapori è stato installato e funziona conformemente alle norme.
 
@@ -3557,21 +3498,21 @@ ufficiale lo attestano e quando il sistema di ricupero dei vapori è stato insta
 
 mediante piccoli apparecchi di distribuzione.
 
-53
-
-42
+50
 
 Norma US SAE 1140
 Fonte: SAE European Office, 27-29 Knowl Piece, Wilbury Way, Hitchin, Herts SG4
 OSX, England.
 
-814.318.142.1
+41
 
-Inquinamento atmosferico
+814.318.142.1
 
 4
 41
 411
+
+Protezione dell'equilibrio ecologico
 
 Metalli
 Fonderie
@@ -3629,14 +3570,14 @@ Applicabilità della cifra 81
 
 Le disposizioni della cifra 81 sono applicabili.
 
-43
+42
 
-814.318.142.1
+Inquinamento atmosferico
 
 43
 431
 
-Protezione dell'equilibrio ecologico
+814.318.142.1
 
 Impianti per la produzione di alluminio
 Composti del fluoro
@@ -3693,11 +3634,11 @@ all’ora per ogni m2 di superficie del bagno di zinco.
 
 cento almeno, mediante campana, cappa, aspirazione sui bordi o mezzi analoghi.
 
-44
-
-Inquinamento atmosferico
+43
 
 814.318.142.1
+
+Protezione dell'equilibrio ecologico
 
 3 Le emissioni si misurano solo durante il periodo d’immersione. Il periodo d’im-
 
@@ -3758,13 +3699,13 @@ Ossidi d’azoto
 Le emissioni di ossidi d’azoto, indicati come diossido d’azoto, non devono superare
 i valori secondo il diagramma seguente:
 
-45
+44
 
-814.318.142.1
+Inquinamento atmosferico
 
 474
 
-Protezione dell'equilibrio ecologico
+814.318.142.1
 
 Misurazioni
 
@@ -3787,20 +3728,20 @@ Campo d’applicazione
 
 Le disposizioni della presente cifra valgono per gli impianti per l’allevamento tradizionale e per quelli per l’allevamento intensivo.
 
-46
+45
 
 814.318.142.1
 
-Inquinamento atmosferico
-
 512
+
+Protezione dell'equilibrio ecologico
 
 Distanze minime
 
 1 Gli impianti devono essere costruiti rispettando le distanze minime dalle zone abi-
 
 tate, conformemente alle regole riconosciute in zootecnia. Come tali valgono in particolare le raccomandazioni della Stazione di ricerche d’economia aziendale e di
-genio rurale54.
+genio rurale51.
 2 Le distanze minime possono essere ridotte, se l’aria di scarico maleodorante viene
 
 purificata.
@@ -3811,7 +3752,7 @@ Impianti di ventilazione
 
 Gli impianti di ventilazione devono essere conformi alle regole tecniche riconosciute
 in materia di ventilazione. Come tali valgono in particolare le raccomandazioni delle
-Norme svizzere sul clima nelle stalle55.
+Norme svizzere sul clima nelle stalle52.
 
 52
 521
@@ -3840,8 +3781,10 @@ a.
 b.
 c.
 
-54
-55
+51
+52
+
+46
 
 per l’affumicatura a caldo:
 con un flusso di massa di 50 g/h o più
@@ -3862,13 +3805,11 @@ Ottenibile presso la Stazione federale di ricerche in economia e tecnologia agri
 8355 Tänikon.
 Ottenibile presso l’Istituto delle scienze degli animali da reddito, Centro PF, 8092 Zurigo.
 
-47
-
-814.318.142.1
+Inquinamento atmosferico
 
 53
 
-Protezione dell'equilibrio ecologico
+814.318.142.1
 
 Impianti per il trattamento di carcasse di animali
 e per l’essicazione di materie fecali
@@ -3935,13 +3876,13 @@ Le emissioni sotto forma di polvere devono essere limitate nella maggior misura
 possibile dal punto di vista tecnico e dell’esercizio e sopportabile sotto il profilo
 economico; non devono comunque superare 150 mg/m3.
 
-48
+47
 
-Inquinamento atmosferico
+814.318.142.1
 
 543
 
-814.318.142.1
+Protezione dell'equilibrio ecologico
 
 Applicabilità della cifra 81
 
@@ -4006,13 +3947,13 @@ gli impianti per l’impregnazione.
 
 zione sia per i relativi impianti d’essiccazione e di cottura.
 
-49
+48
 
 814.318.142.1
 
-612
+Inquinamento atmosferico
 
-Protezione dell'equilibrio ecologico
+612
 
 Polvere
 
@@ -4084,11 +4025,11 @@ Campo d’applicazione e definizioni
 
 ciati o sottoposti a decomposizione termica i rifiuti urbani e quelli speciali. Sono
 esclusi gli impianti d’incenerimento di legno, carta e di rifiuti simili (cifra 72), gli
-50
-
-Inquinamento atmosferico
+49
 
 814.318.142.1
+
+Protezione dell'equilibrio ecologico
 
 impianti d’incenerimento della lisciva solfitica proveniente dalla produzione di
 cellulosa (cifra 73) e i forni per cemento (cifra 11).
@@ -4133,7 +4074,7 @@ rifiuti ai sensi dell’allegato 5 cifra 3 capoverso 2 lettera b.
 
 3 Sono considerati rifiuti speciali quelli designati come tali nell’elenco dei rifiuti
 
-emanato secondo l’articolo 2 dell’ordinanza del 22 giugno 200556 sul traffico di
+emanato secondo l’articolo 2 dell’ordinanza del 22 giugno 200553 sul traffico di
 rifiuti (OTRif).
 
 712
@@ -4170,17 +4111,17 @@ insieme a rifiuti liquidi o gassosi.
 
 un periodo d’esercizio di parecchie ore.
 
-56
+53
+
+50
 
 RS 814.610
 
-51
-
-814.318.142.1
+Inquinamento atmosferico
 
 714
 
-Protezione dell'equilibrio ecologico
+814.318.142.1
 
 Valori limite d’emissione
 
@@ -4246,7 +4187,7 @@ Monossido di carbonio
 l.
 
 Diossine e furani, indicati come totale degli equivalenti
-di tossicità secondo EN 1948-157
+di tossicità secondo EN 1948-154
 
 0,1 ng/m3
 
@@ -4269,9 +4210,7 @@ Sorveglianza
 
 1 Si devono continuamente misurare e registrare:
 
-57
-
-52
+54
 
 a.
 
@@ -4288,9 +4227,11 @@ il tenore di monossido di carbonio nei gas di scarico.
 Tale norma è ottenibile presso l’Associazione svizzera di normalizzazione (SNV),
 Bürglistrasse 29, 8400 Winterthur.
 
-Inquinamento atmosferico
+51
 
 814.318.142.1
+
+Protezione dell'equilibrio ecologico
 
 2 Il funzionamento dell’impianto di depurazione dei gas di scarico deve essere sor-
 
@@ -4353,11 +4294,11 @@ prodotte dai rifiuti secondo le lettere a e b.
 2 Se tali rifiuti sono bruciati insieme ai rifiuti di cui alla cifra 711, valgono le dispo-
 
 sizioni della cifra 71.
-53
+52
+
+Inquinamento atmosferico
 
 814.318.142.1
-
-Protezione dell'equilibrio ecologico
 
 3 Le disposizioni della presente cifra non sono applicabili per i forni per cemento
 
@@ -4422,14 +4363,14 @@ Divieto di bruciare rifiuti nei piccoli impianti
 
 I rifiuti ai sensi della cifra 721 non possono essere bruciati negli impianti con una
 potenza termica inferiore a 350 kW.
-54
+53
 
 814.318.142.1
 
-Inquinamento atmosferico
-
 73
 731
+
+Protezione dell'equilibrio ecologico
 
 Impianti d’incenerimento della lisciva solfitica
 proveniente dalla produzione di cellulosa
@@ -4487,6 +4428,8 @@ ossigeno nei gas di scarico di
 – Particelle solide in totale:
 – Monossido di carbonio (CO)
 
+54
+
 %vol
 mg/m3
 mg/m3
@@ -4509,11 +4452,9 @@ oltre
 10
 150
 
-55
-
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Inquinamento atmosferico
 
 Potenza termica
 fino
@@ -4523,6 +4464,8 @@ a 1 MW
 mg/m3
 d’azoto (NO2)1
 1
+
+743
 
 da 1 MW
 a 10 MW
@@ -4537,8 +4480,6 @@ oltre
 150
 
 Con un flusso di massa pari o superiore a 2500 g/h
-
-743
 
 Divieto di incenerimento in piccoli impianti
 
@@ -4581,13 +4522,13 @@ I motori a combustione stazionari possono essere alimentati soltanto con combust
 Particelle solide
 
 Le emissioni sotto forma di polvere non devono superare 50 mg/m3.
-56
+55
 
 814.318.142.1
 
-Inquinamento atmosferico
-
 824
+
+Protezione dell'equilibrio ecologico
 
 Ossidi d’azoto e monossido di carbonio
 
@@ -4647,6 +4588,9 @@ Indice di fuliggine
 
 Le emissioni di fuliggine non devono superare i seguenti indici di fuliggine (allegato
 1 cifra 22):
+
+56
+
 a.
 
 per una potenza termica fino a 20 MW
@@ -4659,13 +4603,11 @@ per una potenza termica superiore a 20 MW
 
 indice di fuliggine 2
 
-57
-
 814.318.142.1
 
-834
+Inquinamento atmosferico
 
-Protezione dell'equilibrio ecologico
+834
 
 Monossido di carbonio
 
@@ -4738,13 +4680,13 @@ Campo d’applicazione
 
 Le disposizioni della presente cifra valgono per gli impianti nei quali i truciolati
 vengono prodotti con un procedimento a secco.
-58
+57
 
 814.318.142.1
 
-Inquinamento atmosferico
-
 842
+
+Protezione dell'equilibrio ecologico
 
 Polvere
 
@@ -4804,14 +4746,14 @@ ratura di almeno 35 °C.
 la mediante un filtro a carbone attivo o un dispositivo equivalente.
 6 L’aria dei locali d’esercizio va aspirata in modo che in detti locali esista continuamente una depressione.
 
-59
+58
 
-814.318.142.1
+Inquinamento atmosferico
 
 86
 861
 
-Protezione dell'equilibrio ecologico
+814.318.142.1
 
 Forni crematori
 Sostanze organiche
@@ -4870,13 +4812,13 @@ dell’esercizio e sopportabile sotto il profilo economico mediante provvediment
 come l’incapsulamento, la chiusura ermetica, la separazione dall’aria di scarico
 dell’impianto, camere di separazione o l’aspirazione.
 
-60
+59
 
-Inquinamento atmosferico
+814.318.142.1
 
 88
 
-814.318.142.1
+Protezione dell'equilibrio ecologico
 
 Cantieri edili
 
@@ -4902,13 +4844,13 @@ come interventi tecnici sui motori, l’impiego di carburanti adeguati e il trat
 dei gas di scarico. L’Ufficio federale emana direttive.
 2 Le limitazioni delle emissioni ai sensi dell’allegato 1 non sono applicabili.
 
-61
+60
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Inquinamento atmosferico
 
-Allegato 358
+Allegato 355
 (art. 3 cpv. 2 lett. b)
 
 Limitazioni completive o derogatorie delle emissioni
@@ -4956,9 +4898,7 @@ Controllo degli impianti a combustione
 I seguenti impianti a combustione non sottostanno alla misurazione periodica ai
 sensi dell’articolo 13 capoverso 3:
 
-58
-
-62
+55
 
 a.
 
@@ -4987,13 +4927,14 @@ Nuovo testo giusta il n. II dell’O del 20 nov. 1991 (RU 1992 124). Aggiornato 
 n. II delle O del 15 dic. 1997 (RU 1998 223), del 23 giu. 2004 (RU 2004 3561) e del
 4 lug. 2007, in vigore dal 1° set. 2007 (RU 2007 3875).
 
-Inquinamento atmosferico
+61
 
+814.318.142.1
 f.
 
 23
 
-814.318.142.1
+Protezione dell'equilibrio ecologico
 
 gli impianti a combustione alimentati con legna, con una potenza termica
 pari o inferiore a 70 kW, se viene impiegata unicamente legna da ardere allo
@@ -5054,6 +4995,9 @@ di NOx secondo l’allegato 4 cifra 21 in mg/kWh.
 3 Sulla targhetta d’identificazione degli impianti a combustione alimentati con legna
 
 e carbone ai sensi dell’articolo 20 devono inoltre figurare i dati seguenti:
+
+62
+
 a.
 
 la norma europea determinante in base alla quale l’impianto è stato esaminato secondo l’allegato 4 cifra 22;
@@ -5063,13 +5007,11 @@ b.
 i valori limite d’emissione di CO e di polvere in mg/m3 determinanti per
 l’impianto secondo l’allegato 4 cifra 22.
 
-63
-
-814.318.142.1
+Inquinamento atmosferico
 
 3
 
-Protezione dell'equilibrio ecologico
+814.318.142.1
 
 Prescrizioni particolari per gli impianti a combustione
 a più focolari
@@ -5122,8 +5064,6 @@ b. impianti con una potenza termica superiore a 350 kW
 – Ammoniaca e suoi composti, indicati come ammoniaca1
 1
 
-64
-
 3% vol
 1
 2
@@ -5137,9 +5077,11 @@ b. impianti con una potenza termica superiore a 350 kW
 Osservazione: La presente limitazione delle emissioni concerne unicamente gli impianti
 muniti di un dispositivo di denitrificazione.
 
+63
+
 814.318.142.1
 
-Inquinamento atmosferico
+Protezione dell'equilibrio ecologico
 
 2 Per la limitazione delle emissioni di ossidi di zolfo sono applicabili i valori limite
 sul tenore di zolfo secondo l’allegato 5 cifra 11. Le limitazioni delle emissioni
@@ -5192,18 +5134,18 @@ Esigenze energetiche
 valori seguenti:
 a.
 
+64
+
 per i bruciatori ad aria soffiata ad una sola velocità
 e i bruciatori a vaporizzazione d’olio
 
 7 per cento
 
-65
-
 814.318.142.1
 
-b.
+Inquinamento atmosferico
 
-Protezione dell'equilibrio ecologico
+b.
 
 per i bruciatori ad aria soffiata a due velocità
 1. nella prima velocità
@@ -5308,15 +5250,15 @@ Gli oli da riscaldamento «medio» e «pesante» non possono essere impiegati ne
 impianti o nelle unità d’esercizio che sviluppano una potenza termica inferiore a
 5 MW, se alimentati con tali combustibili.
 
-66
+65
 
 814.318.142.1
-
-Inquinamento atmosferico
 
 5
 51
 511
+
+Protezione dell'equilibrio ecologico
 
 Impianti a combustione alimentati con carbone o legna
 Impianti a combustione alimentati con carbone
@@ -5494,11 +5436,11 @@ del cloro e del fluoro secondo l’allegato 1 cifra 6 non sono applicabili.
 Controlli e misurazioni
 
 Negli impianti con una potenza termica pari o inferiore a 70 kW, di regola si considera che il valore limite d’emissione del monossido di carbonio è rispettato se l’impianto, per quanto riguarda il combustibile e le modalità di funzionamento, viene
-67
+66
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Inquinamento atmosferico
 
 fatto funzionare in conformità alle istruzioni del fabbricante. Se esiste il sospetto che
 le immissioni, per quanto concerne il fumo o l’odore, siano eccessive, l’autorità può
@@ -5562,10 +5504,6 @@ mg/m3
 mg/m3
 – per la legna da ardere secondo
 l’allegato 5 cifra 3 cpv. 1 lett. c
-– dal 1° settembre 2007
-mg/m3
-
-68
 
 da
 70 kW
@@ -5630,35 +5568,29 @@ oltre
 150
 150
 
-1000
-
-1000
-
-500
-
-250
-
-150
+67
 
 814.318.142.1
 
-Inquinamento atmosferico
+Protezione dell'equilibrio ecologico
 
 Potenza termica
 fino a
 70 kW
 
+– dal 1° settembre 2007
+mg/m3
 – dal 1° gennaio 2012
 mg/m3
 – Ossidi d’azoto (NOX), indicati come
-mg/m3
 diossido d’azoto (NO2)
+mg/m3
 – Sostanze organiche sotto forma di gas,
 indicate come carbonio totale (C)
 mg/m3
 – Ammoniaca e suoi composti, indicati
-mg/m3
 come ammoniaca4
+mg/m3
 
 da
 70 kW
@@ -5679,13 +5611,18 @@ oltre
 10 MW
 
 1000
+1000
 
+1000
 500
 
+500
 500
 
 250
+250
 
+150
 150
 
 3
@@ -5760,14 +5697,15 @@ Misurazioni e controlli
 regola il valore limite d’emissione del monossido di carbonio è considerato rispettato, se è accertato che l’impianto viene fatto funzionare conformemente alle regole e
 viene alimentato esclusivamente con legna da ardere secondo l’allegato 5 cifra 3
 capoverso 1 lettere a e b. Se è assodato o bisogna attendersi che vi saranno emissioni
-di fumo o immissioni di odore, l’autorità può far procedere a misurazioni delle
-emissioni o ordinare altre indagini.
-69
+
+68
+
+Inquinamento atmosferico
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
-
+di fumo o immissioni di odore, l’autorità può far procedere a misurazioni delle
+emissioni o ordinare altre indagini.
 2 Determinante per la valutazione è la media delle emissioni misurate su un periodo
 
 di trenta minuti. L’Ufficio federale raccomanda procedure di misurazione e di valutazione idonee.
@@ -5790,7 +5728,6 @@ b. negli impianti con una potenza termica superiore a 350 kW:
 a. negli impianti ai sensi dell’articolo 20 capoverso 1 lettere a–d:
 – bruciatori atmosferici con una potenza termica pari o inferiore a 12 kW
 – altri impianti
-
 b. negli impianti con una potenza termica superiore a 350 kW:
 – con temperatura del vettore termico inferiore o pari a 110 °C
 – con temperatura del vettore termico superiore a 110 °C
@@ -5804,7 +5741,6 @@ b. negli impianti con una potenza termica superiore a 350 kW:
 100 mg/m3
 120 mg/m3
 80 mg/m3
-
 80 mg/m3
 110 mg/m3
 30 mg/m3
@@ -5827,11 +5763,12 @@ comunque superare i 200 mg/m3.
 
 gas alimentati con combustibili gassosi ai sensi dell’allegato 5 cifra 41 capoverso 1
 lettere b, d ed e valgono i valori limite ai sensi dell’allegato 3 cifra 411.
-70
 
-Inquinamento atmosferico
+69
 
 814.318.142.1
+
+Protezione dell'equilibrio ecologico
 
 3 Per gli impianti ai sensi dell’articolo 20 capoverso 1 lettere f e g, non valgono le
 
@@ -5897,11 +5834,11 @@ Impianti a combustione alimentati con combustibili misti
 1 Per gli impianti a combustione alimentati contemporaneamente con combustibili
 
 diversi, le concentrazioni d’emissione non devono superare il valore limite di miscela per combustibili misti.
-71
+70
+
+Inquinamento atmosferico
 
 814.318.142.1
-
-Protezione dell'equilibrio ecologico
 
 2 Il valore limite di miscela per combustibili misti è calcolato mediante la formula
 
@@ -5929,7 +5866,7 @@ G1, G2 ... Gn
 
 =
 
-valore limite d’emissione dei diversi combustibili59
+valore limite d’emissione dei diversi combustibili56
 
 E1, E2 ... En
 
@@ -5955,9 +5892,7 @@ combustibili).
 
 analogia secondo il capoverso 2.
 
-59
-
-72
+56
 
 Osservazione:
 Come valori limite d’emissione per gli ossidi di zolfo valgono:
@@ -5968,11 +5903,13 @@ b. per il gas:
 G = 38 mg/m3, riferito ad un tenore di ossigeno dei gas di scarico del 3 per cento
 (% vol).
 
+71
+
 814.318.142.1
 
-Inquinamento atmosferico
+Protezione dell'equilibrio ecologico
 
-Allegato 460
+Allegato 457
 (art. 3 cpv. 2 lett. c)
 
 Esigenze per gli impianti a combustione
@@ -5995,7 +5932,7 @@ come pure i valori limite delle emissioni previsti nella tabella seguente.
 Tipo d’impianto
 
 Norma europea
-determinante61
+determinante58
 
 Bruciatore ad aria soffiata alimentato con EN 267
 olio da riscaldamento «extra leggero»
@@ -6009,13 +5946,11 @@ olio da riscaldamento «extra leggero»
 Caldaia con bruciatori ad aria soffiata per EN 303 e 304
 combustibili gassosi (art. 20 cpv. 1 lett. c)
 
-Caldaia e generatore di calore a circolazio- EN 297, EN 483
-ne per combustibili gassosi con bruciatore EN 625, EN 656
-atmosferico (art. 20 cpv. 1 lett. d)
-EN 677
-60
+57
 
-61
+58
+
+72
 
 Esigenze particolari (valori limite
 d’emissione) per gli ossidi d’azoto
@@ -6040,9 +5975,6 @@ CO: 100 mg/kWh
 Per il gas di test G31:
 NOx: 120 mg/kWh
 CO: 100 mg/kWh
-Per il gas di test G20:
-NOx: 80 mg/kWh
-CO: 100 mg/kWh
 
 Nuovo testo giusta il n. II dell’O del 23 giu. 2004 (RU 2004 3561). Aggiornato dal
 n. II dell’O del 4 lug. 2007, in vigore dal 1° set. 2007 (RU 2007 3875).Vedi anche le
@@ -6050,16 +5982,19 @@ disp. fin. di detta modifica qui avanti.
 Le norme riportate nella tabella sono ottenibili presso l’Associazione svizzera di
 normalizzazione (SNV), Bürglistrasse 29, 8400 Winterthur.
 
-73
-
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Inquinamento atmosferico
 
 Tipo d’impianto
 
 Norma europea
-determinante61
+determinante58
+
+Caldaia e generatore di calore a circolazio- EN 297, EN 483
+ne per combustibili gassosi con bruciatore EN 625, EN 656
+atmosferico (art. 20 cpv. 1 lett. d)
+EN 677
 
 Caldaia e generatore di calore a
 circolazione con bruciatori a
@@ -6084,6 +6019,9 @@ d’emissione) per gli ossidi d’azoto
 (NO2), e per il monossido di carbonio
 (CO)
 
+Per il gas di test G20:
+NOx: 80 mg/kWh
+CO: 100 mg/kWh
 Per il gas di test G31:
 NOx: 120 mg/kWh
 CO: 100 mg/kWh
@@ -6108,7 +6046,7 @@ devono soddisfare le esigenze d’igiene dell’aria previste dalle norme europe
 Tipo di impianto
 
 Norma europea
-determinante62
+determinante59
 
 Caldaia per impianti alimentati con EN 303-5 o
 legna in pezzi e con carbone, con EN 12809
@@ -6123,13 +6061,8 @@ automatica
 EN 12809
 Stufa a combustibile solido
 EN 13240
-Stufa a pellets per il riscaldamento EN 14785
-di locali
-Termocucine individuali a combu- EN 12815
-stibile solido
-62
 
-74
+59
 
 Esigenze particolari (valori limite d’emissione)a
 per il monossido di carbonio (CO) e per le particelle solide (polvere)
@@ -6153,31 +6086,29 @@ CO: 300 mg/m3
 polvere: 60 mg/m3
 CO: 1500 mg/m3
 polvere: 100 mg/m3
-CO: 500 mg/m3
-polvere: 50 mg/m3
-CO: 3000 mg/m3
-polvere: 110 mg/m3
 
 CO: 300 mg/m3
 polvere: 40 mg/m3
 CO: 1500 mg/m3
 polvere: 75 mg/m3
-CO: 500 mg/m3
-polvere: 40 mg/m3
-CO: 3000 mg/m3
-polvere: 90 mg/m3
 
 Le norme riportate nella tabella sono ottenibili presso l’Associazione svizzera di normalizzazione (SNV), Bürglistrasse 29, 8400 Winterthur.
 
+73
+
 814.318.142.1
 
-Inquinamento atmosferico
+Protezione dell'equilibrio ecologico
 
 Tipo di impianto
 
 Norma europea
 determinante
 
+Stufa a pellets per il riscaldamento EN 14785
+di locali
+Termocucine individuali a combu- EN 12815
+stibile solido
 Termocucine a combustibile solido EN 12815
 collegate al riscaldamento centrale
 Inserti per camini e camini aperti
@@ -6186,16 +6117,25 @@ a combustibile solido
 1
 
 Esigenze particolari (valori limite d’emissione)
-per il monossido di carbonio (CO) e per le particelle solide (polvere)
+per il monossido di carbonio (CO) e per le
+particelle solide (polvere)
 dal 1° gennaio 2008
 
 dal 1° gennaio 2011
 
+CO: 500 mg/m3
+polvere: 50 mg/m3
+CO: 3000 mg/m3
+polvere: 110 mg/m3
 CO: 3000 mg/m3
 polvere: 150 mg/m3
 CO: 1500 mg/m3
 polvere: 100 mg/m3
 
+CO: 500 mg/m3
+polvere: 40 mg/m3
+CO: 3000 mg/m3
+polvere: 90 mg/m3
 CO: 3000 mg/m3
 polvere: 120 mg/m3
 CO: 1500 mg/m3
@@ -6215,6 +6155,8 @@ a.
 
 b.
 
+74
+
 con i bruciatori ad aria soffiata a due velocità:
 1. nella prima velocità
 2. nella seconda velocità
@@ -6226,13 +6168,10 @@ altri tipi di caldaie
 
 93 per cento
 
-75
+Inquinamento atmosferico
 
 814.318.142.1
-
-Protezione dell'equilibrio ecologico
-
-Allegato 563
+Allegato 560
 (art. 21 e 24)
 
 Esigenze in materia di combustibili e carburanti
@@ -6270,7 +6209,7 @@ Definizione
 
 Sono considerati altri combustibili liquidi i composti organici liquidi che bruciano
 come l’olio da riscaldamento «extra leggero» e che soddisfano le esigenze della cifra
-15264.
+15261.
 
 132
 
@@ -6280,22 +6219,23 @@ Esigenze
 
 elevate né emissioni di altre sostanze nocive rispetto alle emissioni prodotte dalla
 combustione dell’olio da riscaldamento «extra leggero».
-2 Il tenore di sostanze nocive nel combustibile non deve superare i valori seguenti:
 
-63
+60
 
-64
-
-76
+61
 
 Aggiornato giusta il n. II dell’O del 20 nov. 1991 (RU 1992 124), il n. I dell’O del
 25 ago. 1999 (RU 1999 2498), il n. II delle O del 23 giu. 2004 (RU 2004 3561) e del
 4 lug. 2007, in vigore dal 1° set. 2007 (RU 2007 3875).
 Ora: cifra 132.
 
+75
+
 814.318.142.1
 
-Inquinamento atmosferico
+Protezione dell'equilibrio ecologico
+
+2 Il tenore di sostanze nocive nel combustibile non deve superare i valori seguenti:
 
 Cenere
 Cloro
@@ -6323,7 +6263,7 @@ Idrocarburi aromatici policlorurati
 Applicabilità dell’allegato 2, cifra 71
 
 Gli altri composti organici liquidi che non soddisfano le esigenze secondo la cifra
-15265 sono considerati rifiuti speciali.
+15262 sono considerati rifiuti speciali.
 
 2
 
@@ -6356,37 +6296,32 @@ getto né ricoperti con un rivestimento contenente composti organo-alogenati.
 
 2 Non sono considerati legna da ardere:
 
-65
-
 a.
+
+62
+
+76
 
 il legname di scarto proveniente dalla demolizione, dalla ristrutturazione o
 dal rinnovamento di edifici nonché da cantieri, quello costituito da imballaggi, incluse le palette e i mobili di legno usati, come pure quello frammisto a
 legna da ardere secondo il capoverso 1;
+Ora: cifra 132.
+
+Inquinamento atmosferico
 
 b.
 
-tutti gli altri materiali in legno, come:
-
-Ora: cifra 132.
-
-77
-
-814.318.142.1
-1.
-2.
-3.
-
 32
 
-Protezione dell'equilibrio ecologico
+814.318.142.1
 
-il legname di scarto o i rifiuti di legname impregnato con prodotti per la
+tutti gli altri materiali in legno, come:
+1. il legname di scarto o i rifiuti di legname impregnato con prodotti per la
 protezione del legno mediante un procedimento a getto o ricoperto con
 un rivestimento contenente composti organo-alogenati,
-i rifiuti di legname o il legname di scarto trattati in modo intensivo con
+2. i rifiuti di legname o il legname di scarto trattati in modo intensivo con
 prodotti per la protezione del legno come il pentaclorofenolo,
-i miscugli di tali rifiuti con la legna da ardere secondo il capoverso 1 o
+3. i miscugli di tali rifiuti con la legna da ardere secondo il capoverso 1 o
 il legname di scarto secondo la lettera a.
 
 Esigenze per mattonelle e pellets
@@ -6440,13 +6375,13 @@ Esigenze
 Nei gas secondo la cifra 41 lettere a e b, il tenore in zolfo non deve superare il valore
 di 190 mg/kg.
 
-78
+77
 
 814.318.142.1
 
-Inquinamento atmosferico
-
 5
+
+Protezione dell'equilibrio ecologico
 
 Benzine
 
@@ -6590,11 +6525,11 @@ Vale per le benzine utilizzate dal 1° maggio al 30 settembre.
 Altri monoalcoli, il cui punto di ebollizione non supera il punto finale d’ebollizione giusta
 la norma EN 228.
 
-79
+78
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Inquinamento atmosferico
 
 2 Dal 1° gennaio 2009, la benzina per motori può essere importata a scopi commer-
 
@@ -6673,12 +6608,13 @@ corrispondere almeno alle esigenze giusta le norme EN 590 e SN 181 160-1
 messo in commercio soltanto se il tenore di zolfo ammonta a un massimo di
 10 mg/kg.
 
-80
-
-Inquinamento atmosferico
+79
 
 814.318.142.1
-Allegato 666
+
+Protezione dell'equilibrio ecologico
+
+Allegato 663
 (art. 6 cpv. 3)
 
 Altezza minima dei camini industriali
@@ -6723,7 +6659,9 @@ Determinazione di H0 nei singoli casi
 
 sciute per l’altezza dei camini e la diffusione dei gas di scarico, se:
 
-66
+63
+
+80
 
 a.
 
@@ -6736,11 +6674,9 @@ la temperatura dei gas di scarico è inferiore a 55 °C.
 Aggiornato giusta il n. II dell’O del 15 dic. 1997, in vigore dal 1° mar. 1998
 (RU 1998 223).
 
-81
+Inquinamento atmosferico
 
 814.318.142.1
-
-Protezione dell'equilibrio ecologico
 
 2 Anche se la temperatura dei gas di scarico è inferiore a 55 °C, il parametro H0 non
 
@@ -6787,9 +6723,6 @@ H = H 1 + I1
 Esigenze più severe
 
 In casi giustificati l’autorità esige camini più alti, per esempio quando:
-
-82
-
 a.
 
 l’edificio presenta una forma particolare;
@@ -6798,8 +6731,9 @@ b.
 
 le condizioni meteorologiche di diffusione sono particolarmente sfavorevoli;
 
-Inquinamento atmosferico
+81
 
+814.318.142.1
 c.
 
 la situazione topografica è particolare, come in caso di valle angusta, pendio
@@ -6813,7 +6747,7 @@ I
 I1
 f
 
-814.318.142.1
+Protezione dell'equilibrio ecologico
 
 Simboli
 (m)
@@ -6898,13 +6832,13 @@ Sostanze secondo l’allegato 1 cifra 5:
 
 5
 
-83
+82
+
+Inquinamento atmosferico
 
 814.318.142.1
 
 Sostanza nociva
-
-Protezione dell'equilibrio ecologico
 
 S (µg/m3)
 
@@ -6938,19 +6872,20 @@ Sostanze secondo l’allegato 1 cifra 8:
 
 1
 
+Sostanze finemente disperse in sospensione con un diametro aerodinamico
+inferiore a 10 µm.
+
+83
+
+814.318.142.1
+
 84
 
-Sostanze finemente disperse in sospensione con un diametro aerodinamico inferiore a 10 µm.
+Protezione dell'equilibrio ecologico
 
 Inquinamento atmosferico
 
 814.318.142.1
-
-85
-
-814.318.142.1
-
-Protezione dell'equilibrio ecologico
 
 Diagramma 2:
 Determinazione del fattore di correzione g in zone edificate e boschive
@@ -6961,13 +6896,13 @@ I
 
 H1 = altezza minima del camino in zona piana senza ostacoli (cifra 4)
 
-86
+85
 
 814.318.142.1
 
-Inquinamento atmosferico
+Protezione dell'equilibrio ecologico
 
-Allegato 767
+Allegato 764
 (art. 2 cpv. 5)
 
 Valori limite d’immissione
@@ -7060,7 +6995,9 @@ di polvere
 
 100 µg/m2 × giorno
 
-67
+64
+
+86
 
 Valore medio annuo
 (media aritmetica)
@@ -7068,13 +7005,11 @@ Valore medio annuo
 Aggiornato giusta il n. II dell’O del 15 dic. 1997, in vigore dal 1° mar. 1998
 (RU 1998 223).
 
-87
-
 814.318.142.1
 
-Sostanza nociva
+Inquinamento atmosferico
 
-Protezione dell'equilibrio ecologico
+Sostanza nociva
 
 valore limite d’immissione
 
@@ -7115,4 +7050,10 @@ RU 1988 1404
 2
 Sostanze finemente disperse in sospensione con una velocità di caduta inferiore a 10 cm/s.
 
+87
+
+814.318.142.1
+
 88
+
+Protezione dell'equilibrio ecologico
