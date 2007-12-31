@@ -3,97 +3,145 @@ jurisdiction: "SZ"
 number: "361.100"
 title: "Gesetz über die Prämienverbilligung in der Krankenpflegeversicherung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/85400/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/85401/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17365"
 format: "pdf"
 ---
 
 361.100
 Gesetz über die Prämienverbilligung in der Krankenpflegeversicherung
-(Vom 6. September 1995)
+(Vom 19. September 2007)
 
 1
 
 2
 
 Der Kantonsrat des Kantons Schwyz,
+in Ausführung der Art. 65 ff. des Bundesgesetzes über die Krankenversicherung
 3
-
-gestützt auf Art. 8 der Übergangsbestimmungen der Bundesverfassung und Art.
-4
-97 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994,
-nach Einsicht in Bericht und Vorlage des Regierungsrates,
+vom 18. März 1994, nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
 I. Allgemeine Bestimmungen
 §1
 
-1. Geltungsbereich
+1. Inhalt
 
 Das Gesetz regelt nach Massgabe des Bundesrechts:
-a) die Verbilligung der Prämien für die obligatorische Krankenpflegeversicherung für Versicherte in bescheidenen wirtschaftlichen Verhältnissen;
-b) die Durchführung des Obligatoriums der Krankenpflegeversicherung;
-c) Zuständigkeiten und Verfahren.
+a) die Durchführung des Obligatoriums der Krankenpflegeversicherung;
+b) die Prämienverbilligung für Versicherte in bescheidenen wirtschaftlichen
+Verhältnissen sowie für Kinder und junge Erwachsene in Ausbildung;
+c) die Finanzierung der Aufwendungen;
+d) die Zuständigkeiten und das Verfahren.
 §2
 
-2. Mitwirkung und Geheimhaltung
+2. Mitwirkung und Amtshilfe
 
 1
 
-Wer nach diesem Gesetz um Prämienverbilligung ersucht, hat über seine
-Verhältnisse wahrheitsgetreu Auskunft zu geben, Einsicht in seine Unterlagen
-zu gewähren und Änderungen der massgebenden Verhältnisse umgehend zu
-melden.
+Wer nach diesem Gesetz um Prämienverbilligung ersucht, hat über seine Verhältnisse wahrheitsgetreu Auskunft zu geben, Einsicht in seine Unterlagen zu
+gewähren und Änderungen der massgebenden Verhältnisse umgehend zu melden.
 2
-Die Verwaltungs- und Rechtspflegeorgane, insbesondere die zuständigen Steuerbehörden, sowie die Versicherer im Rahmen von Art. 82 des Bundesgesetzes
-sind verpflichtet, den zuständigen Organen kostenlos die für den Vollzug dieses
-Gesetzes erforderlichen Auskünfte zu erteilen und Akteneinsicht zu gewähren.
+Personen, die nach Bundesrecht versicherungspflichtig sind oder ein Gesuch
+um Befreiung von der Versicherungspflicht einreichen, unterstehen der Mitwirkungspflicht gemäss Bundesgesetz über den Allgemeinen Teil des Sozialversi4
+cherungsrechts.
 3
-Die im Rahmen dieses Gesetzes tätigen Personen sind zur Verschwiegenheit
-verpflichtet. Soweit Steuerdaten verarbeitet werden, unterliegen sie dem Steuergeheimnis.
-Il. Prämienverbilligung
+Die Arbeitgebenden, die Verwaltungs- und Rechtspflegeorgane, insbesondere
+die zuständigen Steuerbehörden, sind verpflichtet, den zuständigen Organen
+kostenlos die für den Vollzug dieses Gesetzes erforderlichen Auskünfte zu erteilen und die erforderlichen Unterlagen einzureichen. Daten können den zuständigen Organen elektronisch zur Verfügung gestellt werden oder von diesen beim
+Dateninhabenden abgerufen werden.
 §3
 
-5
+3. Schweigepflicht
+
+1
+
+Die im Rahmen dieses Gesetzes tätigen Personen sind zur Verschwiegenheit
+verpflichtet. Soweit Steuerdaten verarbeitet werden, unterliegen sie dem Steuergeheimnis.
+2
+Die kantonale Durchführungsstelle ist befugt, den Steuerbehörden Auskunft
+über die ausbezahlten Prämienverbilligungen zu erteilen.
+3
+Der Regierungsrat kann das Verfahren zwischen den Amtsstellen festlegen.
+SRSZ 1.2.2008
+
+1
+
+361.100
+II. Obligatorium der Krankenpflegeversicherung
+§4
+
+Versicherungspflicht
+
+Die Versicherungspflicht richtet sich nach dem Bundesgesetz über die Krankenversicherung.
+
+III. Prämienverbilligung
+§5
 
 1. Berechtigte Personen
 
 1
 
-Anspruch auf Verbilligung der laufenden Prämie haben nach Bundesrecht
-Personen, die einem vom Bund anerkannten Krankenversicherer angeschlossen
-sind und deren Richtprämie einen vom Kantonsrat bestimmten Prozentsatz des
-anrechenbaren Einkommens (Selbstbehalt) übersteigt.
+In den Genuss von Prämienverbilligung können Personen kommen:
+a) die im Kanton Schwyz Wohnsitz haben,
+b) die einem vom Bund anerkannten Krankenversicherer angeschlossen sind,
+und
+c) deren anrechenbares Einkommen kleiner ist als die Summe von Richtprämie
+und den anerkannten Ausgaben gemäss dem Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung für
+5
+6
+den allgemeinen Lebensbedarf und für den Mietzins.
 2
-Gemeinsam besteuerte Personen haben einen Gesamtanspruch auf Prämienverbilligung, der bei getrennter Auszahlung nach berechtigten Personen aufgeteilt wird.
-SRSZ 1.2.2007
+Für den Anspruch auf Verbilligung der Prämien von Kindern bis zum 18. Altersjahr und jungen Erwachsenen in Ausbildung zwischen dem 18. und 25. Altersjahr erhöht sich die Summe gemäss Abs. 1 Bst. c um 25 Prozent des Betrages
+für den allgemeinen Lebensbedarf.
+3
+Der Regierungsrat regelt die Anspruchsberechtigung in Sonderfällen.
+§6
+
+2. Berechnung
+a) Grundsatz
 
 1
+
+Berechtigte Personen erhalten Prämienverbilligung, wenn deren Richtprämie
+einen bestimmten Prozentsatz des anrechenbaren Einkommens (Selbstbehalt)
+übersteigt.
+2
+Für untere und mittlere Einkommen werden die Richtprämien für Kinder bis
+zum 18. Altersjahr und junge Erwachsene in Ausbildung zwischen dem 18. und
+25. Altersjahr um mindestens die Hälfte verbilligt.
+§7
+1
+
+b) Anrechenbares Einkommen
+
+Als Grundlage des anrechenbaren Einkommens gilt das Reineinkommen ge7
+mäss dem Bundesgesetz über die direkte Bundessteuer.
+2
+Dieses wird erhöht um 10 Prozent des Reinvermögens und um die Abzüge für
+den ausserordentlichen Liegenschaftsunterhalt. Beim Reinvermögen werden
+Freibeträge von 25 000 Franken bei allein stehenden Personen, 40 000 Franken bei Ehepaaren und 15 000 Franken je Kind abgezogen.
+3
+Wird die Prämienverbilligung nach § 11 Absatz 2 berechnet, so beträgt der
+Vermögensfreibetrag für junge Erwachsene in Ausbildung je 15 000 Franken.
+2
 
 361.100
-3
+§8
 
-Massgebend sind die persönlichen und familiären Verhältnisse am 1. Januar
-des Jahres, in dem die Prämienverbilligung beansprucht wird.
-4
-Die Sonderfälle gemäss § 8 Abs. 3 Buchst. c bleiben vorbehalten.
-§4
-
-6
-
-2. Prämienverbilligung
-a) Grundlagen
+c) Datengrundlagen
 
 1
 
-Die Höhe der Prämienverbilligung entspricht der Differenz zwischen dem
-Selbstbehalt und der Richtprämie.
+Massgebend sind die Steuerwerte der letzten rechtskräftigen Steuerveranlagung.
 2
-Die Sonderfälle gemäss § 8 Abs. 2 Buchst. d bleiben vorbehalten.
-§5
+Fehlen Steuerwerte, so ist auf die aktuellen wirtschaftlichen Verhältnisse abzustellen.
+3
+Der Regierungsrat regelt die Berücksichtigung des Einkommens und Vermögens nach Absatz 2.
+§9
 
-b) Richtprämien
+d) Richtprämien
 
 1
 
@@ -103,28 +151,44 @@ obligatorische Krankenpflegeversicherung.
 
 2
 
-§6
+§ 10
 
-7
-
-c) Anrechenbares Einkommen
+e) Höhe der Prämienverbilligung
 
 1
 
-Als anrechenbares Einkommen gilt das Reineinkommen gemäss dem Bundesgesetz über die direkte Bundessteuer, erhöht um einen prozentualen Anteil vom
-Reinvermögen und vermindert um variable Beträge auf Grund der Familienform.
-Die variablen Beträge können durch einen Familiendivisor oder betragsmässig
-festgelegt werden.
+Die Höhe der Prämienverbilligung entspricht der Differenz zwischen der Richtprämie und dem Selbstbehalt.
 2
-Massgebend sind die Steuerwerte der letzten rechtskräftigen Steuerveranlagung.
+Deckt der Betrag der Prämienverbilligung gemäss Abs. 1 den Mindestanspruch
+von Kindern und jugendlichen Erwachsenen nach § 6 Abs. 2 nicht, so wird die
+Prämienverbilligung bis zum Mindestanspruch erhöht.
+§ 11
+
+3. Gemeinsamer Anspruch
+
+1
+
+Gemeinsam besteuerte Personen haben einen Gesamtanspruch auf Prämienverbilligung, der bei getrennter Auszahlung nach berechtigten Personen aufgeteilt wird.
+2
+Junge Erwachsene zwischen dem 18. und 25. Altersjahr in Ausbildung haben
+zusammen mit den Eltern oder der unterstützungspflichtigen Person einen Gesamtanspruch.
 3
-Fehlen Steuerwerte nach Abs. 2, ist auf die wirtschaftliche Leistungsfähigkeit
-abzustellen.
-§7
+Der Regierungsrat regelt die Einzelheiten und die Anspruchsberechtigung in
+Sonderfällen.
+§ 12
 
-8
+4. Massgebende Verhältnisse
 
-3. Bundes- und Kantonsbeiträge
+1
+
+Massgebend sind die persönlichen und familiären Verhältnisse am 1. Januar
+des Jahres, in dem die Prämienverbilligung beansprucht wird.
+2
+Der Regierungsrat bestimmt die Ausnahmen.
+IV. Finanzierung
+§ 13
+
+Bundes- und Kantonsbeiträge
 
 1
 
@@ -132,236 +196,206 @@ Die Prämienverbilligung wird finanziert durch:
 a) Bundesbeiträge;
 b) Kantonsbeiträge.
 2
-Die Kantonsbeiträge werden zu einem Drittel von den Gemeinden nach ihrer
+Die Kantonsbeiträge werden zu zwei Fünfteln von den Gemeinden nach ihrer
 Einwohnerzahl getragen.
+SRSZ 1.2.2008
 
-Ill. Organisation und Zuständigkeiten
-§8
-1
+3
 
-9
+361.100
+V. Organisation und Zuständigkeiten
+§ 14
 
 1. Kantons- und Regierungsrat
 
-Der Kantonsrat legt die Höhe des Selbstbehaltes (§ 3 Abs. 1) fest.
-Der Regierungsrat erlässt Vorschriften über Zuständigkeiten und Verfahren,
-soweit dieses Gesetz keine Bestimmungen enthält.
-2
+1
 
-2
-
-361.100
+Der Kantonsrat legt die Höhe des Selbstbehaltes (§ 6 Abs. 1) fest.
+Der Regierungsrat bestimmt die Richtprämien (§ 9) und die Durchführungsstellen (§ 16).
 3
+Er regelt:
+a) die Anspruchsberechtigung in Sonderfällen (§ 5 Abs. 3);
+b) die Berechnung bei fehlenden Steuerwerten (§ 8 Abs. 3);
+c) die Anspruchsberechtigung von jungen Erwachsenen in Ausbildung (§ 11
+Abs. 3);
+d) die zeitlich massgebenden Verhältnisse im Ausnahmefall (§ 12 Abs. 2).
+2
 
-Er bestimmt insbesondere:
-a) die Richtprämien (§ 5);
-b) den prozentualen Anteil für den Zuschlag vom Reinvermögen und die variablen Beträge auf Grund der Familienform (§ 6);
-c) den Anspruch auf Verbilligung der Prämien in Sonderfällen;
-d) die Durchführungsstellen (§ 10).
-§9
+§ 15
 
 2. Departement
 
 1
 
-Das vom Regierungsrat bezeichnete Departement überwacht den Vollzug dieses Gesetzes.
+Das vom Regierungsrat bezeichnete Departement überwacht den Vollzug dieses
+Gesetzes.
 2
 Insbesondere ist es befugt:
 a) die Auszahlung der Prämienverbilligung in besonderen Fällen zu regeln;
 b) mit Krankenversicherern Vereinbarungen über die Versicherung zugewiesener, nicht versicherter Personen abzuschliessen.
-§ 10
+§ 16
 
 3. Durchführungsstellen
 
 1
 
-Der Regierungsrat bezeichnet die Durchführungsstellen für den Vollzug der
-Prämienverbilligung und für die Durchführung des Obligatoriums der Krankenpflegeversicherung.
+Der Regierungsrat bezeichnet die Stellen für die Durchführung des Obligatoriums der Krankenpflegeversicherung und für den Vollzug der Prämienverbilligung.
 2
-Der Kanton erstattet den Durchführungsstellen die entsprechenden Verwaltungskosten, soweit die Aufgaben nicht den Gemeinden übertragen werden.
-§ 11
+Der Kanton erstattet den Durchführungsstellen die vollen Verwaltungskosten,
+soweit die Aufgaben nicht den Gemeinden übertragen werden.
 
-10
+VI. Anmeldung, Auszahlung und Rückforderung
+§ 17
 
-4. Verfahren
+1. Geltendmachung
 
 1
 
 Wer Prämienverbilligung beansprucht, hat bei der Durchführungsstelle innert
 der vom Regierungsrat festgelegten Frist ein Gesuch einzureichen.
 2
-Die Frist kann bei unverschuldeter Verhinderung wiederhergestellt werden.
+Die Frist kann bei unverschuldeter Verhinderung wieder hergestellt werden.
 Ansprüche, die nach Ablauf der Frist geltend gemacht werden, sind verwirkt.
-3
-Die Mitteilung über die Prämienverbilligung ist mit dem Hinweis zu versehen,
-dass innert 30 Tagen seit der Zustellung bei der Durchführungsstelle eine anfechtbare Verfügung verlangt werden kann.
-4
-Die Auszahlung erfolgt in der Regel an die Versicherten.
-5
-Beiträge von gesamthaft weniger als 50 Franken im Jahr werden nicht ausbezahlt und verfallen.
-IV. Rechtspflege
-§ 12
+§ 18
+1
 
-1. Rechtsschutz
+2. Auszahlung
+
+Die Auszahlung erfolgt in der Regel an die Versicherten.
+Beiträge von gesamthaft weniger als 50 Franken im Jahr werden nicht ausbezahlt und verfallen.
+
+2
+
+4
+
+361.100
+§ 19
+
+3. Rückforderung
 
 1
 
-Gegen die auf Grund dieses Gesetzes erlassenen Verfügungen der Durchführungsstellen können die Gesuchsteller innert 30 Tagen beim Verwaltungsgericht
-Beschwerde erheben.
+Leistungen nach diesem Gesetz, die zu Unrecht ausgerichtet wurden, sind
+zurückzufordern.
 2
-Im Übrigen finden die Bestimmungen der kantonalen Verordnung über die
-11
-Verwaltungsrechtspflege Anwendung.
+Der Rückforderungsanspruch verjährt innerhalb eines Jahres nach Rechtskraft
+der Festsetzung der Nachsteuer, in anderen Fällen nach Kenntnisnahme der
+Unrechtmässigkeit, spätestens aber zehn Jahre nach der Auszahlung.
+§ 20
 
-SRSZ 1.2.2007
+4. Erlass der Rückforderung
 
-3
+1
 
-361.100
-§ 13
+Die Rückforderung kann erlassen werden, wenn die rückerstattungspflichtige
+Person gutgläubig gehandelt hat und gleichzeitig eine grosse Härte vorliegt.
+2
+Die Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozial8
+versicherungsrechts sind anwendbar.
+§ 21
+
+5. Zinsen
+
+Für Leistungen nach diesem Gesetz sind in der Regel keine Verzugszinsen und
+für die Rückforderungen keine Vergütungszinsen geschuldet.
+§ 22
+
+6. Mitteilung und Verfügung
+
+Die Mitteilung über die Prämienverbilligung ist mit einem Hinweis zu versehen,
+dass innert 30 Tagen seit der Zustellung bei der Durchführungsstelle eine beschwerdefähige Verfügung verlangt werden kann.
+
+VII. Rechtspflege
+§ 23
+
+1. Rechtspflege
+
+1
+
+Gegen Verfügungen nach diesem Gesetz kann gemäss der Verordnung über die
+9
+Verwaltungsrechtspflege innert 30 Tagen beim Verwaltungsgericht Beschwerde
+erhoben werden.
+2
+Gegen Verfügungen über die Zuweisung oder Befreiung von der KrankenpflegeGrundversicherung muss bei der verfügenden Stelle zuerst Einsprache gemäss
+10
+dem Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts
+erhoben werden.
+§ 24
 
 2. Kantonales Versicherungsgericht
 
 1
 
-Das Verwaltungsgericht ist das kantonale Versicherungsgericht im Sinne von
-Art. 86 des Bundesgesetzes über die Krankenversicherung.
-2
-Es ist auch für die Entscheidung von Streitigkeiten aus Zusatzversicherungen
-zur sozialen Krankenversicherung nach den Bestimmungen über das verwaltungsgerichtliche Klageverfahren zuständig.
-V. Schlussbestimmungen
-§ 14
+Das Verwaltungsgericht ist das kantonale Versicherungsgericht.
+Es ist auch für die Entscheidungen von Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung nach den Bestimmungen über das verwaltungsgerichtliche Klageverfahren zuständig.
 
-12
+2
+
+SRSZ 1.2.2008
+
+5
+
+361.100
+VIII. Schlussbestimmungen
+§ 25
 
 1. Strafbestimmungen
 
 1
 
-Mit Busse wird bestraft, wer vorsätzlich in Verletzung seiner Auskunftspflicht
-gemäss § 2 Abs. 1 dieses Gesetzes unwahre Angaben macht.
+Mit Busse wird bestraft, wer vorsätzlich in Verletzung seiner Mitwirkungspflicht
+gemäss § 2 dieses Gesetzes unwahre Angaben macht oder der Pflicht zur Verschwiegenheit gemäss § 3 dieses Gesetzes nicht nachkommt.
 2
-Vorbehalten bleiben die Straftatbestände des Schweizerischen Strafgesetzbu13
+Vorbehalten bleiben die Straftatbestände des Schweizerischen Strafgesetzbu11
 ches, des Bundesgesetzes über die Krankenversicherung und der Steuergesetzgebung.
-§ 15
+§ 26
 
-14
-
-2. Rückforderung, Zinsen
-
-1
-
-Leistungen nach diesem Gesetz, die zu Unrecht ausgerichtet wurden, sind
-zurückzufordern. Bei gutem Glauben und gleichzeitigem Vorliegen einer grossen
-Härte kann von der Rückforderung abgesehen werden.
-2
-Der Rückforderungsanspruch verjährt innerhalb eines Jahres nach Rechtskraft
-der Festsetzung der Nachsteuer, in andern Fällen nach Kenntnisnahme der
-Unrechtmässigkeit, spätestens aber zehn Jahre nach der Auszahlung.
-3
-Für Leistungen nach diesem Gesetz sind in der Regel keine Verzugszinsen und
-für Rückforderungen keine Vergütungszinsen geschuldet.
-§ 16
-
-3. Aufhebung bisherigen Rechts
-
-1
-
-Mit Inkrafttreten dieses Gesetzes werden folgende Erlasse rückwirkend auf den
-1. Januar 1995 aufgehoben:
-a) das Gesetz über Kantonsbeiträge an die Krankenkassen vom 23. Januar
-15
-1991;
-b) die Verordnung betreffend Verwendung der kantonalen Subvention an das
-16
-Krankenkassenwesen vom 15. Januar 1919;
-c) § 18 des Vollziehungsgesetzes zum Bundesgesetz über die Kranken- und
-17
-Unfallversicherung vom 12. September 1917;
-2
-Mit Inkrafttreten dieses Gesetzes werden das Vollziehungsgesetz zum Bundes18
-gesetz über die Kranken- und Unfallversicherung vom 12. September 1917
-vollumfänglich und die dazugehörende Ausführungsverordnung vom 28. Februar
-19
-1919 aufgehoben.
-§ 17
-
-20
-
-4. Abänderung dieses Gesetzes
+2. Abänderung dieses Gesetzes
 
 Der Kantonsrat ist ermächtigt, dieses Gesetz unter Vorbehalt des fakultativen
 Referendums den jeweiligen Änderungen des Bundesrechts anzupassen.
-4
+§ 27
 
-361.100
-§ 18
+3. Aufhebung bisherigen Rechts
 
-5. Volksabstimmung, Inkrafttreten
+Mit Inkrafttreten dieses Gesetzes wird das Gesetz über die Prämienverbilligung
+in der Krankenpflegeversicherung vom 6. September 1995 aufgehoben.
+§ 28
+
+4. Volksabstimmung, Inkrafttreten
 
 1
 
 Dieses Gesetz wird der Volksabstimmung unterbreitet.
-Es wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+Es wird im Amtsblatt veröffentlich und in die Gesetzsammlung aufgenommen.
 3
-Es tritt mit dem Inkrafttreten des Bundesgesetzes über die Krankenversiche21
-rung vom 18. März 1994 in Kraft.
+Es tritt am 1. Januar 2008 in Kraft.
 2
 
 1
 
-GS 19-51 mit Änderungen vom 9. Februar 2000 (Steuergesetz, GS 19-557), vom 30. Mai 2001
-(GS 20-186) und vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61j).
-2
-Angenommen in der Volksabstimmung vom 17. Dezember 1995 mit 14 987 Ja gegen 6600
-Nein (AbI 1995 1802).
+GS 21-145.
+Angenommen in der Volksabstimmung vom 25. November 2007 mit 23 507 Ja gegen 3987
+Nein (Abl 2007 2187).
 3
-AS 1994 S. 258 ff.
+SR 832.10.
 4
+SR 830.1.
 5
+Art. 10 Abs. 1 Bst. a ELG, gültig ab 1. Januar 2008.
 6
+Art. 10 Abs. 2 Bst. b Ziff. 1 und 2 ELG, gültig ab 1. Januar 2008.
 7
+SR 642.11.
 8
+SR 830.1.
 9
-
-Referendumsvorlage in Bbl 1994 II 236.
-Abs. 1 und 4 in der Fassung vom 30. Mai 2001
-Abs. 1 in der Fassung vom 30. Mai 2001.
-Abs. 1 in der Fassung vom 30. Mai 2001.
-Abs. 1 in der Fassung vom 30. Mai 2001.
-Fassung vom 30. Mai 2001.
-
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-
-Abs. 4 in der Fassung vom und Abs. 5 neu eingefügt am 30. Mai 2001.
 SRSZ 234.110.
-Fassung vom 15. Februar 2006.
+10
+SR 830.1.
+11
 SR 311.0.
-Abs. 1 in der Fassung vom 30. Mai 2001.
-GS 18-124.
-GS 9-486.
-GS 9-174.
-GS 9-174.
-GS 9-493.
-Fassung vom 30. Mai 2001.
+2
 
-21
-
-Referendumsvorlage in Bbl 1994 II 236; in Kraft getreten am 1. Januar 1996 (AbI 1996 31).
-Änderungen vom 9. Februar 2000 sind am 1. Januar 2001 (Abl 2000 1529), vom 30. Mai 2001
-am 1. Januar 2002 (Abl 2002 11) und vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006
-2090) in Kraft getreten.
-
-SRSZ 1.2.2007
-
-5
+6
