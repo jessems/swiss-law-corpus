@@ -3,11 +3,13 @@ jurisdiction: "SH"
 number: "725.101"
 title: "Verordnung betreffend den Vollzug des Strassengesetzes vom 18. Februar 1980"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/74064/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/74067/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14659"
 format: "pdf"
 ---
+
+725.101
 
 Verordnung
 betreffend den Vollzug
@@ -16,7 +18,9 @@ des Strassengesetzes vom 18. Februar 1980
 vom 23. Dezember 1980
 
 Der Regierungsrat des Kantons Schaffhausen,
-gestützt auf Art. 76 des Strassengesetzes (StrG) 1),
+1)
+
+gestützt auf Art. 76 des Strassengesetzes (StrG) ,
 verordnet:
 
 I.
@@ -24,314 +28,437 @@ I.
 Geltungsbereich
 
 § 1
-Art. 3 lit. i und k StrG
-
-Knotenpunkte und Lichtsignalanlagen sind Bestandteile der höher klassierten Strasse.
+Knotenpunkte und Lichtsignalanlagen sind Bestandteile der höher Art. 3 lit. i
+und k StrG
+klassierten Strasse.
 § 2
-Art. 3 lit. p StrG
-
-Unter- und Überführungen sind Bestandteile der neu hinzugekommenen Strasse.
+Unter- und Überführungen sind Bestandteile der neu hinzugekom- Art. 3 lit. p
+StrG
+menen Strasse.
 
 II.
 
 Einteilung, Hoheit
 
 § 3
-Art. 6 Abs. 1 StrG
-
-Die Gemeinden können nur zusammenhängende Strassenzüge übernehmen.
+Die Gemeinden können nur zusammenhängende Strassenzüge Art. 6 Abs. 1
+StrG
+übernehmen.
 § 4
-Art. 10 Abs. 1 StrG
+Aufsicht und Betreuung über die im kantonalen Richtplan enthalte- Art. 10 Abs. 1
+StrG
+nen Wanderwege obliegen dem Leitenden Forstamt.
+Amtsblatt 1981, S. 3; Rechtsbuch 1964, Nr. 277.
+Schaffhauser Rechtsbuch 1997
 
-Aufsicht und Betreuung über die im kantonalen Richtplan enthaltenen Wanderwege obliegen dem Leitenden Forstamt.
+1/2003
+
+1
+
+725.101
+
+Strassenverordnung
+
+Art. 10 Abs. 3
+StrG
+
 § 5
-Art. 10 Abs. 3 StrG
-
-Die Eigentümer von Wanderwegen melden dem Leitenden Forstamt alle vorgesehenen Massnahmen, namentlich Belagsarbeiten, welche die
-Zweckbestimmung als Wanderweg gefährden können.
+Die Eigentümer von Wanderwegen melden dem Leitenden Forstamt alle vorgesehenen Massnahmen, namentlich Belagsarbeiten,
+welche die Zweckbestimmung als Wanderweg gefährden können.
 
 III.
+
+Art. 13 Abs. 1
+und Abs. 2 StrG
+
+Art. 16 Abs. 1
+StrG
+
+Art. 16 Abs. 2
+StrG
+
+2
 
 Benützung
 
 § 6 9)
-Art. 13 Abs. 1 und Abs. 2 StrG
-1 Zuständig zur Anordnung von Einschränkungen auf Kantonsstrassen, Strassen von Güterkorporationen und Privatstrassen von kantonalem
-
-Interesse ist das kantonale Tiefbauamt.
-2 Soweit es das kantonale Interesse gebietet, kann das kantonale Tiefbauamt die Anordnung, Änderung oder Aufhebung von Einschränkungen
-
-auf Gemeindestrassen, Strassen von Güterkorporationen und Privatstrassen von kommunalem Interesse anstelle der zuständigen Instanz der
-Gemeinde nach deren Anhörung verfügen.
+1
+Zuständig zur Anordnung von Einschränkungen auf Kantonsstrassen, Strassen von Güterkorporationen und Privatstrassen von kantonalem Interesse ist das kantonale Tiefbauamt.
+2
+Soweit es das kantonale Interesse gebietet, kann das kantonale
+Tiefbauamt die Anordnung, Änderung oder Aufhebung von Einschränkungen auf Gemeindestrassen, Strassen von Güterkorporationen und Privatstrassen von kommunalem Interesse anstelle der
+zuständigen Instanz der Gemeinde nach deren Anhörung verfügen.
 § 7
-Art. 16 Abs. 1 StrG
-1 Die Erlaubnis kann schriftlich oder mündlich erteilt werden.
-2 Sie kann jederzeit entschädigungslos widerrufen werden, wenn die Voraussetzungen dazu weggefallen sind. Wird eine Erlaubnis ausdrücklich
-
-auf eine bestimmte Dauer befristet, so kann sie vor Ablauf dieser Frist nur aus wichtigen Gründen widerrufen werden, vorab im dringenden
-öffentlichen Interesse und dann, wenn der Erlaubnisnehmer seine Pflichten grob verletzt.
-3 Die Entschädigung für die Erlaubnis ist nach dem Mass der Beanspruchung und dem wirtschaftlichen Vorteil abzustufen. Sie beträgt Fr. 20.--
-
-bis Fr. 1000.--. Die Bewilligungsgebühr richtet sich nach den Ansätzen der Verwaltungsgebührenverordnung. Entschädigung und Gebühr
-
-werden in der Bewilligung festgesetzt.
-4 Die Bewilligungsbehörde kann auf die Erhebung von Entschädigung und Gebühr ganz oder teilweise verzichten, wenn die Inanspruchnahme
-
-auch öffentlichen Interessen dient.
+1
+Die Erlaubnis kann schriftlich oder mündlich erteilt werden.
+2
+Sie kann jederzeit entschädigungslos widerrufen werden, wenn die
+Voraussetzungen dazu weggefallen sind. Wird eine Erlaubnis ausdrücklich auf eine bestimmte Dauer befristet, so kann sie vor Ablauf
+dieser Frist nur aus wichtigen Gründen widerrufen werden, vorab
+im dringenden öffentlichen Interesse und dann, wenn der Erlaubnisnehmer seine Pflichten grob verletzt.
+3
+Die Entschädigung für die Erlaubnis ist nach dem Mass der Beanspruchung und dem wirtschaftlichen Vorteil abzustufen. Sie beträgt
+Fr. 20.-- bis Fr. 1000.--. Die Bewilligungsgebühr richtet sich nach
+den Ansätzen der Verwaltungsgebührenverordnung. Entschädigung und Gebühr werden in der Bewilligung festgesetzt.
+4
+Die Bewilligungsbehörde kann auf die Erhebung von Entschädigung und Gebühr ganz oder teilweise verzichten, wenn die Inanspruchnahme auch öffentlichen Interessen dient.
 § 8
-Art. 16 Abs. 2 StrG
-1 Die Absicht, eine Verleihung vorzunehmen, ist von der Bewilligungsbehörde im Amtsblatt bekanntzugeben. Vom Tage der Bekanntmachung
+1
+Die Absicht, eine Verleihung vorzunehmen, ist von der Bewilligungsbehörde im Amtsblatt bekanntzugeben. Vom Tage der Bekanntmachung an kann während 20 Tagen beim kantonalen Tiefbauamt bzw. beim Gemeinderat Einsprache erhoben werden. Der
+weitere Rechtsweg richtet sich nach den Vorschriften des Gesetzes
+über den Rechtsschutz in Verwaltungssachen. 9)
 
-an kann während 20 Tagen beim kantonalen Tiefbauamt bzw. beim Gemeinderat Einsprache erhoben werden. Der weitere Rechtsweg richtet
-sich nach den Vorschriften des Gesetzes über den Rechtsschutz in Verwaltungssachen. 9)
-2 Gegen Verleihungen der Gemeinden kann das kantonale Tiefbauamt beim Regierungsrat Rekurs erheben. Das gleiche Recht steht den
-Gemeinden gegenüber Verleihungen des kantonalenTiefbauamtes zu. 9)
-3 Bei grober Pflichtverletzung durch den Verleihungsnehmer kann die Verleihung entschädigungslos widerrufen werden. Im übrigen ist ein
+Schaffhauser Rechtsbuch 1997
 
-Widerruf nur auf dem Wege der Enteignung möglich.
-4 Die Entschädigung für die Verleihung ist nach dem Mass der Beanspruchung und dem wirtschaftlichen Vorteil abzustufen. Sie wird in der
+725.101
 
-Regel jährlich erhoben und beträgt 5 ‰ bis 10 ‰ der Investitionskosten und kann dem Landesindex der Konsumentenpreise unterstellt werden.
-Die Bewilligungsgebühr richtet sich nach den Ansätzen der Verwaltungsgebührenverordnung. 4) Entschädigung und Gebühr werden in der
-Bewilligung festgesetzt.
+Strassenverordnung
+Gegen Verleihungen der Gemeinden kann das kantonale Tiefbauamt beim Regierungsrat Rekurs erheben. Das gleiche Recht steht
+den Gemeinden gegenüber Verleihungen des kantonalenTiefbauamtes zu. 9)
+3
+Bei grober Pflichtverletzung durch den Verleihungsnehmer kann
+die Verleihung entschädigungslos widerrufen werden. Im übrigen ist
+ein Widerruf nur auf dem Wege der Enteignung möglich.
+4
+Die Entschädigung für die Verleihung ist nach dem Mass der Beanspruchung und dem wirtschaftlichen Vorteil abzustufen. Sie wird
+in der Regel jährlich erhoben und beträgt 5 ‰ bis 10 ‰ der Investitionskosten und kann dem Landesindex der Konsumentenpreise
+unterstellt werden. Die Bewilligungsgebühr richtet sich nach den
+Ansätzen der Verwaltungsgebührenverordnung. 4) Entschädigung
+und Gebühr werden in der Bewilligung festgesetzt.
+2
+
 § 9 9)
-Art. 16 Abs. 3 StrG
-
-Zur Erteilung der Bewilligungen gemäss Art. 16 Abs. 3 lit. a StrG ist das kantonale Tiefbauamt zuständig.
+Zur Erteilung der Bewilligungen gemäss Art. 16 Abs. 3 lit. a StrG ist Art. 16 Abs. 3
+StrG
+das kantonale Tiefbauamt zuständig.
 § 10
-Art. 18 Abs. 2 StrG
-
-Die Gemeinden überweisen dem Kanton die Gebühren für Fahrzeuge, welche auf Kantonsstrassen parkiert werden.
+Die Gemeinden überweisen dem Kanton die Gebühren für Fahr- Art. 18 Abs. 2
+StrG
+zeuge, welche auf Kantonsstrassen parkiert werden.
 § 11
-Art. 19 Abs. 2 StrG
-
-Bei Kantonsstrassen ist die Benützung der Strasse zum Wenden von Landwirtschaftsmaschinen zur Bewirtschaftung der Anstössergrundstücke
-(sogenanntes "Strecken") verboten.
+Bei Kantonsstrassen ist die Benützung der Strasse zum Wenden Art. 19 Abs. 2
+von Landwirtschaftsmaschinen zur Bewirtschaftung der Anstösser- StrG
+grundstücke (sogenanntes "Strecken") verboten.
 § 12
-Art. 19 Abs. 2 StrG
-
-Treten bei Baustellen- und Kiesgrubenausfahrten sowie bei Ausfahrten von Ablagerungsplätzen und ähnlichen Orten Verschmutzungen auf,
-kann der Strasseneigentümer Abhilfe verlangen, namentlich dass die Fahrzeuge vor dem Befahren der Strasse gereinigt werden.
+Treten bei Baustellen- und Kiesgrubenausfahrten sowie bei Aus- Art. 19 Abs. 2
+fahrten von Ablagerungsplätzen und ähnlichen Orten Verschmut- StrG
+zungen auf, kann der Strasseneigentümer Abhilfe verlangen, namentlich dass die Fahrzeuge vor dem Befahren der Strasse gereinigt werden.
 § 13
-Art. 20 Abs. 2 StrG
+Seitlicher Zutritt bedeutet Betreten und Befahren der Strasse von Art. 20 Abs. 2
+StrG
+den Anstössergrundstücken aus sowie in umgekehrter Richtung.
 
-Seitlicher Zutritt bedeutet Betreten und Befahren der Strasse von den Anstössergrundstücken aus sowie in umgekehrter Richtung.
+Schaffhauser Rechtsbuch 1997
+
+1/2003
+
+3
+
+725.101
+
+Art. 25 Abs. 1
+und Abs. 2
+StrG
+
+Art. 25 Abs. 3
+StrG
+
+4
+
+Strassenverordnung
 § 14
-Art. 25 Abs. 1 und Abs. 2 StrG
-1 Namentlich unterstehen der Bewilligungspflicht:
-
+1
+Namentlich unterstehen der Bewilligungspflicht:
 a) ... 2)
 b) ... 2)
 c) Erstellen und Ändern von Zufahrten und Parkplätzen;
 d) ... 2)
 e) Einleiten von Wasser in die Strassenentwässerungsanlage.
-2 Bei der Bewilligungserteilung sind die Auswirkungen auf die Strasse, insbesondere auf deren Tragfähigkeit, Gleitsicherheit, Stabilität und auf
-
-die Sichtverhältnisse massgebend. Die Bewilligungsbehörde kann entsprechende Bedingungen und Auflagen anordnen.
-3 Zuständig zur Erteilung der Bewilligung ist bei Kantonsstrassen und Privatstrassen von kantonalem Interesse das kantonale Tiefbauamt. 8)
-
+2
+Bei der Bewilligungserteilung sind die Auswirkungen auf die Strasse, insbesondere auf deren Tragfähigkeit, Gleitsicherheit, Stabilität
+und auf die Sichtverhältnisse massgebend. Die Bewilligungsbehörde kann entsprechende Bedingungen und Auflagen anordnen.
+3
+Zuständig zur Erteilung der Bewilligung ist bei Kantonsstrassen
+und Privatstrassen von kantonalem Interesse das kantonale Tiefbauamt. 8)
 § 15
-Art. 25 Abs. 3 StrG
-1 Entlang von Strassen, die vorwiegend dem Motorfahrzeugverkehr dienen, ist bei Sichthindernissen wie Bauteilen, Gegenständen, Böschungen
-
-und Pflanzen ein Abstand (gemessen ab Fahrbahnrand) von mindestens 2 m einzuhalten. Massgebend ist der strassenseitige äusserste Rand des
-Sichthindernisses. Bei Pflanzen ist der Abstand im Verlauf des natürlichen Wachstums jederzeit einzuhalten. Die Sicht muss bis auf eine Höhe
-von 4,5 m gewährleistet sein.
-2 Abweichend davon beträgt der Abstand an der Kurveninnenseite:
-
+1
+Entlang von Strassen, die vorwiegend dem Motorfahrzeugverkehr
+dienen, ist bei Sichthindernissen wie Bauteilen, Gegenständen, Böschungen und Pflanzen ein Abstand (gemessen ab Fahrbahnrand)
+von mindestens 2 m einzuhalten. Massgebend ist der strassenseitige äusserste Rand des Sichthindernisses. Bei Pflanzen ist der
+Abstand im Verlauf des natürlichen Wachstums jederzeit einzuhalten. Die Sicht muss bis auf eine Höhe von 4,5 m gewährleistet sein.
+2
+Abweichend davon beträgt der Abstand an der Kurveninnenseite:
 innerhalb der Bauzonen:
-
 4m
-
 ausserhalb der Bauzonen:
-
 6m
+3
+Die Abstände gemäss Abs. 1 und 2 können unterschritten werden,
+wenn der Nachweis genügender Sichtweite aufgrund der VSSNorm SN Nr. 640 090 (Ausgabe Oktober 1974) i. V. m. Nr. 640 102
+(Ausgabe März 1975) erbracht wird. Massgebend ist die für das
+betreffende Strassenstück gültige Höchstgeschwindigkeit.
+4
+Entlang von Strassen, die vorwiegend dem Motorfahrzeugverkehr
+dienen, ist das Anbringen vom Stacheldrahtzäunen verboten.
+5
+Das kantonale Tiefbauamt kann aus wichtigen Gründen Ausnahmen von einzelnen Abstandsvorschriften bewilligen, wenn ein sachlich begründetes Bedürfnis vorliegt, keine überwiegenden öffentlichen Interessen entgegenstehen und keine wesentlichen Interessen der Nachbarn verletzt werden. 9)
 
-3 Die Abstände gemäss Abs. 1 und 2 können unterschritten werden, wenn der Nachweis genügender Sichtweite aufgrund der VSS-Norm SN
+Schaffhauser Rechtsbuch 1997
 
-Nr. 640 090 (Ausgabe Oktober 1974) i. V. m. Nr. 640 102 (Ausgabe März 1975) erbracht wird. Massgebend ist die für das betreffende
-Strassenstück gültige Höchstgeschwindigkeit.
-4 Entlang von Strassen, die vorwiegend dem Motorfahrzeugverkehr dienen, ist das Anbringen vom Stacheldrahtzäunen verboten.
-5 Das kantonale Tiefbauamt kann aus wichtigen Gründen Ausnahmen von einzelnen Abstandsvorschriften bewilligen, wenn ein sachlich
+725.101
 
-begründetes Bedürfnis vorliegt, keine überwiegenden öffentlichen Interessen entgegenstehen und keine wesentlichen Interessen der Nachbarn
-verletzt werden. 9)
+Strassenverordnung
 
 IV. Bau
 § 16
-Art. 26 Abs. 1 StrG
-1 In der Regel sind die Kantonsstrassen auf die gesamtschweizerisch zulässigen Geschwindigkeiten anzulegen. Massgebend sind die VSS-
-
-Normen SN Nr. 640 081 (Ausgabe Mai 1969), Nr. 640 090 (Ausgabe Oktober 1974) und Nr. 40 133a (Ausgabe August 1958).
-2 Für zweispurige Strassen betragen die Fahrbahnbreiten bei
-
+1
+In der Regel sind die Kantonsstrassen auf die gesamtschweize- Art. 26 Abs. 1
+risch zulässigen Geschwindigkeiten anzulegen. Massgebend sind StrG
+die VSS-Normen SN Nr. 640 081 (Ausgabe Mai 1969), Nr. 640 090
+(Ausgabe Oktober 1974) und Nr. 40 133a (Ausgabe August 1958).
+2
+Für zweispurige Strassen betragen die Fahrbahnbreiten bei
 normal
+minimal
 überregionalen Strassen
-regionalen Strassen
-überlokalen Strassen
-
 7,5 m
 7,0 m
-6,0 m
-
-minimal
+regionalen Strassen
 7,0 m
 6,0 m
+überlokalen Strassen
+6,0 m
 5,5 m
-
-3 Sollen Randlinien markiert werden, erhöhen sich diese Masse um 0,5 m.
-4 Die Verbreiterung der Fahrbahn in Kurven erfolgt gemäss VSS-Norm SN Nr. 640 105 (Ausgabe Oktober 1975).
-5 Bankette sind mindestens 1,0 m breit anzulegen.
-6 Aus wichtigen Gründen, namentlich innerhalb von historischen Stadt- und Ortskernen mit geschlossener Bauweise, kann die Minimalbreite
-
-gemäss Abs. 2 unterschritten werden. In diesen Fällen ist die unter Berücksichtigung der Bedürfnisse der Fussgänger grösstmögliche
-Fahrbahnbreite zu wählen.
+3
+Sollen Randlinien markiert werden, erhöhen sich diese Masse um
+0,5 m.
+4
+Die Verbreiterung der Fahrbahn in Kurven erfolgt gemäss VSSNorm SN Nr. 640 105 (Ausgabe Oktober 1975).
+5
+Bankette sind mindestens 1,0 m breit anzulegen.
+6
+Aus wichtigen Gründen, namentlich innerhalb von historischen
+Stadt- und Ortskernen mit geschlossener Bauweise, kann die Minimalbreite gemäss Abs. 2 unterschritten werden. In diesen Fällen
+ist die unter Berücksichtigung der Bedürfnisse der Fussgänger
+grösstmögliche Fahrbahnbreite zu wählen.
 § 17
-Art. 31 StrG
-1 Die Gemeinden stellen ihre Strasssenrichtpläne im Massstab 1 : 5000 auf.
-2 Die Strassenrichtpläne sind zur Genehmigung durch den Regierungsrat in vier Exemplaren beim kantonalen Tiefbauamt einzureichen. Dabei
-
-sind die Kantonsstrassen ohne Berücksichtigung der Einteilung schwarz, die kantonalen Radwege blau, die kantonalen Wanderwege gelb und
-die Gemeindestrassen mit folgenden Farben einzutragen:
+Die Gemeinden stellen ihre Strasssenrichtpläne im Massstab 1 : Art. 31 StrG
+5000 auf.
+2
+Die Strassenrichtpläne sind zur Genehmigung durch den Regierungsrat in vier Exemplaren beim kantonalen Tiefbauamt einzureichen. Dabei sind die Kantonsstrassen ohne Berücksichtigung der
+Einteilung schwarz, die kantonalen Radwege blau, die kantonalen
+Wanderwege gelb und die Gemeindestrassen mit folgenden Farben
+einzutragen:
 a) Hauptstrassen:
-b) Sammelstrassen:
-c) Erschliessungsstrassen:
-d) Güter- und Waldstrassen:
-e) Rad-, Geh-, Reit-, und Wanderwege:
-
 rot
+b) Sammelstrassen:
 orange
+c) Erschliessungsstrassen:
 grün
+d) Güter- und Waldstrassen:
 braun
+e) Rad-, Geh-, Reit-, und Wanderwege:
 gelb
+1
 
 Art. 18
-Art. 32 StrG
-1 Übernehmen der Kanton oder die Gemeinden eine bestehende Strasse in ihr Strassennetz gemäss Richtplan, so geschieht dies in bestehendem
+Übernehmen der Kanton oder die Gemeinden eine bestehende Art. 32 StrG
+Strasse in ihr Strassennetz gemäss Richtplan, so geschieht dies in
+bestehendem Zustand und in der Regel ohne Entschädigung.
+1
 
-Zustand und in der Regel ohne Entschädigung.
-2 Bisherige Kantonsstrassen, die im kantonalen Richtplan nicht mehr als Kantonsstrassen eingeteilt sind, gehen ins Eigentum der Gemeinde
+Schaffhauser Rechtsbuch 1997
 
-über.
+1/2003
+
+5
+
+725.101
+
+Strassenverordnung
+2
+Bisherige Kantonsstrassen, die im kantonalen Richtplan nicht
+mehr als Kantonsstrassen eingeteilt sind, gehen ins Eigentum der
+Gemeinde über.
+
+Art. 31 Abs. 2
+StrG
+
+Art. 40 Abs. 1
+und Abs. 3 StrG
+
+Art. 47 Abs. 2
+StrG
+
+6
+
 § 19
-Art. 31 Abs. 2 StrG
-1 Die Ausführungsprojekte sind im Massstab der Grundbuchpläne zu erstellen und in vier Exemplaren dem kantonalen Tiefbauamt einzureichen.
-2 Genehmigungspflichtig sind auch Projekte, welche die Kantonsstrassen lediglich tangieren, wie Parkspuren, Busnischen, Trottoirs,
-
+1
+Die Ausführungsprojekte sind im Massstab der Grundbuchpläne
+zu erstellen und in vier Exemplaren dem kantonalen Tiefbauamt
+einzureichen.
+2
+Genehmigungspflichtig sind auch Projekte, welche die Kantonsstrassen lediglich tangieren, wie Parkspuren, Busnischen, Trottoirs,
 Einmündungen.
 § 19a 8)
-Art. 40 Abs. 1 und Abs. 3 StrG
-1 Das kantonale Tiefbauamt stellt die Ausführungsprojekte für die Kantonsstrassen mit Ausnahme der Kantonsstrassen im Eigentum der
-
-Gemeinden auf; die Projekte für Neubauten, grössere Ausbauten und Korrektionen sowie für Strassenlinien bedürfen der Genehmigung des
-Regierungsrates. Die betroffenen Gemeinden haben ein Mitspracherecht.
-2 Können sich das kantonale Tiefbauamt und eine Gemeinde nicht einigen, entscheidet der Regierungsrat bei der Genehmigung des Projekts.
+1
+Das kantonale Tiefbauamt stellt die Ausführungsprojekte für die
+Kantonsstrassen mit Ausnahme der Kantonsstrassen im Eigentum
+der Gemeinden auf; die Projekte für Neubauten, grössere Ausbauten und Korrektionen sowie für Strassenlinien bedürfen der Genehmigung des Regierungsrates. Die betroffenen Gemeinden haben ein Mitspracherecht.
+2
+Können sich das kantonale Tiefbauamt und eine Gemeinde nicht
+einigen, entscheidet der Regierungsrat bei der Genehmigung des
+Projekts.
 § 20
-Art. 47 Abs. 2 StrG
+Der Regierungsrat bzw. der Gemeinderat legt fest, welche
+Grundstücke in eine Landumlegung einzubeziehen sind, und entscheidet, nach welchem Verfahren die Landumlegung durchzuführen ist.
+2
+Grundeigentümer können die Ausdehnung der Landumlegung beantragen, auch wenn die Verwendung und Bewirtschaftung der
+Grundstücke durch den Strassenbau nicht direkt berührt wird. Der
+Regierungsrat bzw. der Gemeinderat entscheidet über die Begehren unter Berücksichtigung der Belange des Strassenbaus, wobei
+die Grundeigentümer die Kosten für die Ausdehnung der Landumlegung zu tragen haben.
+3
+Kanton und Gemeinden haben im Landumlegungsverfahren die
+Stellung von Beteiligten, auch wenn sie nur Land anzutreten haben.
+Sie können Restparzellen in die Umlegung einwerfen.
+4
+Der Regierungsrat bzw. der Gemeinderat kann im Zusammenhang mit Strassenprojekten einzelne Grenzbereinigungen, den Abtausch von Parzellen und andere Massnahmen zur Verbesserung
+1
 
-1 Der Regierungsrat bzw. der Gemeinderat legt fest, welche Grundstücke in eine Landumlegung einzubeziehen sind, und entscheidet, nach
+Schaffhauser Rechtsbuch 1997
 
-welchem Verfahren die Landumlegung durchzuführen ist.
-2 Grundeigentümer können die Ausdehnung der Landumlegung beantragen, auch wenn die Verwendung und Bewirtschaftung der Grundstücke
+Strassenverordnung
 
-durch den Strassenbau nicht direkt berührt wird. Der Regierungsrat bzw. der Gemeinderat entscheidet über die Begehren unter Berücksichtigung
-der Belange des Strassenbaus, wobei die Grundeigentümer die Kosten für die Ausdehnung der Landumlegung zu tragen haben.
-3 Kanton und Gemeinden haben im Landumlegungsverfahren die Stellung von Beteiligten, auch wenn sie nur Land anzutreten haben. Sie
+725.101
 
-können Restparzellen in die Umlegung einwerfen.
-4 Der Regierungsrat bzw. der Gemeinderat kann im Zusammenhang mit Strassenprojekten einzelne Grenzbereinigungen, den Abtausch von
-
-Parzellen und andere Massnahmen zur Verbesserung der Grundstücksverhältnisse anordnen, sofern damit kein Flächen- oder Wertverlust für die
-Betroffenen verbunden ist.
+der Grundstücksverhältnisse anordnen, sofern damit kein Flächenoder Wertverlust für die Betroffenen verbunden ist.
 § 20a 8)
-Art. 54 Abs. 2 StrG
+Zuständig zur Erteilung der Bewilligung ist bei Kantonsstrassen das
+kantonale Tiefbauamt.
 
-Zuständig zur Erteilung der Bewilligung ist bei Kantonsstrassen das kantonale Tiefbauamt.
+Art. 54 Abs. 2
+StrG
 
 V. Finanzierung
 § 21
-Art. 65 Abs. 2 StrG
-1 Das Baudepartement 3) bestimmt die für den privaten Überlandverkehr notwendigen Anlagen.
-2 Die auf den Kanton und auf die Gemeinden entfallenden Kostenanteile entsprechen in der Regel den Verhältnissen der für die beteiligten
-
-Gemeinwesen notwendigen Strassenflächen.
-3 Abweichend davon erreichen sich die Kostenanteile bei:
-
-a) Inkonvenienzentschädigung:
+1
+Das Baudepartement 3) bestimmt die für den privaten Überland- Art. 65 Abs. 2
+StrG
+verkehr notwendigen Anlagen.
+2
+Die auf den Kanton und auf die Gemeinden entfallenden Kostenanteile entsprechen in der Regel den Verhältnissen der für die beteiligten Gemeinwesen notwendigen Strassenflächen.
+3
+Abweichend davon erreichen sich die Kostenanteile bei:
+a) Inkonvenienzentschädigung: nach dem Verursacherprinzip;
 b) Brücken, Stützmauern,
+aufgrund von VergleichsSchutzanlagen für die Strasse: projekten;
 c) Lichtsignalanlagen:
-tenzufahrten;
+nach der Anzahl der Knotenzufahrten;
 d) Lärmschutzeinrichtungen:
-belastung (Fahrzeuge pro
-
-nach dem Verursacherprinzip;
-aufgrund von Vergleichs-Schutzanlagen für die Strasse:
-nach der Anzahl der Kno-
-
-projekten;
-
-im Verhältnis der VerkehrsArbeitstag im Jahresmittel).
-
-4 Ausgenommen bei Autobahnen und Autostrassen übernimmt der Kanton für Beleuchtung und Bepflanzung keine Kosten.
-
+im Verhältnis der Verkehrsbelastung
+(Fahrzeuge
+pro
+Arbeitstag im Jahresmittel).
+4
+Ausgenommen bei Autobahnen und Autostrassen übernimmt der
+Kanton für Beleuchtung und Bepflanzung keine Kosten.
 § 22
-Art. 71 Abs. 2 StrG
-
-Die Gemeinden führen eine Statistik über die Verwendung der zweckgebundenen Beiträge gemäss Art. 73 StrG. Das Baudepartement 3) und der
-kantonalen Finanzkontrolle ist Einsicht zu gewähren.
+Die Gemeinden führen eine Statistik über die Verwendung der Art. 71 Abs. 2
+zweckgebundenen Beiträge gemäss Art. 73 StrG. Das Baudepar- StrG
+tement 3) und der kantonalen Finanzkontrolle ist Einsicht zu gewähren.
 § 23
-Art. 73 Abs. 1 StrG
-1 Für die Berechnung wird die Bauzone mit 4/ , das übrige Gemeindegebiet ohne Wald mit 1/ , die Einwohnerzahl mit 5/ und der
-20
-20
-20
-Motorfahrzeugbestand mit 10/ berücksichtigt. Die so berechneten Anteile werden mit dem Quadrat der Steuerlast gewichtet und schliesslich
-20
+Für die Berechnung wird die Bauzone mit 4/20, das übrige Ge- Art. 73 Abs. 1
+meindegebiet ohne Wald mit 1/20, die Einwohnerzahl mit 5/20 und StrG
+der Motorfahrzeugbestand mit 10/20 berücksichtigt. Der verfügbare
+Gesamtbetrag wird aufgrund der so berechneten Anteile auf die
+Gemeinden verteilt. 10)
+1
 
-der verfügbare Gesamtbetrag anteilmässig aufgeteilt.
-2 Massgebend sind die kantonalen Statistiken des Vorjahres und die auf den genehmigten Zonenplänen im Massstab 1 : 5000 planimetrierten
+Schaffhauser Rechtsbuch 1997
 
-Flächen der Bauzonen.
-3 Gewässer, Verkehrsanlagen und Bauverbotszonen innerhalb der Bauzone werden dieser zugerechnet. Stossen sie an die Bauzone lediglich an
+7
 
-oder liegen sie ausserhalb, werden sie dem übrigen Gemeindegebiet zugeschlagen.
+725.101
+
+Strassenverordnung
+2
+Massgebend sind die kantonalen Statistiken des Vorjahres und die
+auf den genehmigten Zonenplänen im Massstab 1 : 5000 planimetrierten Flächen der Bauzonen.
+3
+Gewässer, Verkehrsanlagen und Bauverbotszonen innerhalb der
+Bauzone werden dieser zugerechnet. Stossen sie an die Bauzone
+lediglich an oder liegen sie ausserhalb, werden sie dem übrigen
+Gemeindegebiet zugeschlagen.
+
+Art. 73 Abs. 2
+StrG
+
 § 24
-Art. 73 Abs. 2 StrG
+Gemeinden, die Anspruch auf einen Beitrag erheben, haben bis
+zum 30. Juni ein entsprechendes Gesuch beim Baudepartement 3)
+einzureichen.
 
-Gemeinden, die Anspruch auf einen Beitrag erheben, haben bis zum 30. Juni ein entsprechendes Gesuch beim Baudepartement 3) einzureichen.
+Art. 74 Abs. 1
+StrG
+
 § 25
-Art. 74 Abs. 1 StrG
-
-Die Gemeinden erheben die Beiträge aufgrund ihrer Verordnungen und überweisen dem Kanton den ihm entsprechend der Kosten zustehenden
-Anteil.
+Die Gemeinden erheben die Beiträge aufgrund ihrer Verordnungen
+und überweisen dem Kanton den ihm entsprechend der Kosten zustehenden Anteil.
 
 VI. Schlussbestimmungen
 § 26
-1 Diese Verordnung tritt am 1. Januar 1981 in Kraft. Sie ist im Amtsblatt zu veröffentlichen 7) und in die kantonale Gesetzessammlung
-
-aufzunehmen.
-
-2 Mit ihrem Inkrafttreten werden sämtliche ihr widersprechenden Erlasse aufgehoben, namentlich:
-
-a) Verordnung des Regierungsrates des Kantons Schaffhausen betreffend Erstellung von Einfriedigungen längs öffentlichen Strassen und
-Fusswegen vom 26. September 1891;
-b) Verordnung des Regierungsrates des Kantons Schaffhausen betreffend das Legen von Leitungen in kantonalen Land- und Vizinalstrassen
-und die Erhebung von Rekognitionsgebühren vom 9. Mai 1928;
+1
+Diese Verordnung tritt am 1. Januar 1981 in Kraft. Sie ist im
+Amtsblatt zu veröffentlichen 7) und in die kantonale Gesetzessammlung aufzunehmen.
+2
+Mit ihrem Inkrafttreten werden sämtliche ihr widersprechenden Erlasse aufgehoben, namentlich:
+a) Verordnung des Regierungsrates des Kantons Schaffhausen
+betreffend Erstellung von Einfriedigungen längs öffentlichen
+Strassen und Fusswegen vom 26. September 1891;
+b) Verordnung des Regierungsrates des Kantons Schaffhausen
+betreffend das Legen von Leitungen in kantonalen Land- und
+Vizinalstrassen und die Erhebung von Rekognitionsgebühren
+vom 9. Mai 1928;
 c) die Verordnung des Regierungsrates des Kantons Schaffhausen über die Strassensignalisation vom 12. April 1933;
-d) der Beschluss des Regierungsrates des Kantons Schaffhausen betreffend Staatsbeiträge an Pfadschlitten vom 25. Februar 1942.
+d) der Beschluss des Regierungsrates des Kantons Schaffhausen
+betreffend Staatsbeiträge an Pfadschlitten vom 25. Februar
+1942.
 
 Fussnoten:
-Amtsblatt 1981, S. 3; Rechtsbuch 1964, Nr. 277
+8
+
+Schaffhauser Rechtsbuch 1997
+1/2008
+
+725.101
+
+Strassenverordnung
 1) SHR 725.100.
-2) Aufgehoben durch RRB vom 3. Januar 1995, in Kraft getreten am 1. März
-1995 (Amtsblatt 1995, S. 127).
-3) Fassung gemäss V vom 9. Dezember 1986, in Kraft getreten am 1. Januar
-1987 (Amtsblatt 1986, S. 1043).
+2) Aufgehoben durch RRB vom 3. Januar 1995, in Kraft getreten am 1.
+März 1995 (Amtsblatt 1995, S. 127).
+3) Fassung gemäss V vom 9. Dezember 1986, in Kraft getreten am 1.
+Januar 1987 (Amtsblatt 1986, S. 1043).
 4) SHR 172.201.
-6) Aufgehoben durch V vom 7. Juli 1992, in Kraft getreten am 1. August 1992
-(Amtsblatt 1992, S. 804).
+6) Aufgehoben durch V vom 7. Juli 1992, in Kraft getreten am 1. August
+1992 (Amtsblatt 1992, S. 804).
 7) Amtsblatt 1981, S. 3.
-8) Eingefügt durch RRB vom 17. Dezember 2002, in Kraft getreten am 1. Januar
-2003 (Amtsblatt 2002, S. 2007).
-9) Fassung gemäss RRB vom 17. Dezember 2002, in Kraft getreten am 1. Januar
-2003 (Amtsblatt 2002, S. 2007).
+8) Eingefügt durch RRB vom 17. Dezember 2002, in Kraft getreten am
+1. Januar 2003 (Amtsblatt 2002, S. 2007).
+9) Fassung gemäss RRB vom 17. Dezember 2002, in Kraft getreten am
+1. Januar 2003 (Amtsblatt 2002, S. 2007).
+10) Fassung gemäss RRB vom 27. November 2007, in Kraft getreten am
+1. Januar 2008 (Amtsblatt 2007, S. 1812).
+
+Schaffhauser Rechtsbuch 1997
+
+1/2008
+
+9
+
+725.101
+
+10
+
+Strassenverordnung
+
+Schaffhauser Rechtsbuch 1997
