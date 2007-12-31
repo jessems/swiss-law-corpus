@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.210"
 title: "Volksschulgesetz"
 lang: "fr"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/115704/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/115724/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21173"
 format: "pdf"
 ---
@@ -343,12 +343,28 @@ Art. 17
 Intégration et mesures particulières
 1 En règle générale, il convient d'offrir aux élèves qui présentent des troubles ou des handicaps de nature
 
-à perturber leur formation scolaire la possibilité d'être scolarisés dans des classes régulières.
+à perturber leur formation scolaire, aux élèves qui sont aux prises avec des difficultés d'intégration
+linguistique et culturelle ainsi qu'aux élèves qui ont des dons extraordinaires la possibilité de suivre
+l'enseignement dans des classes régulières. [Teneur du 5. 9. 2001]
 2 Au besoin, des mesures particulières comme l'enseignement spécialisé, l'appui pédagogique ou la
 
 scolarisation de l'élève dans une classe spéciale généralement intégrée à une école régulière seront
 adoptées si les objectifs de formation ne peuvent être atteints d'une autre manière.
-3 Le Grand Conseil fixe les dispositions de détail par décret.
+3 Le Conseil–exécutif fixe les modalités de détail par voie d'ordonnance, en particulier [Alinéa 3 selon
+
+teneur du 5. 9. 2001]
+
+a
+
+l'organisation de l'enseignement spécialisé et des classes spéciales,
+
+b
+
+les mesures compensatoires et les mesures destinées à favoriser le développement d'aptitudes,
+
+c
+
+les procédures concernant la scolarisation dans une classe spéciale.
 
 Art. 17a [Introduit le 5. 9. 2001]
 Classes de préparation au retour
@@ -356,6 +372,7 @@ Classes de préparation au retour
 
 communes à ouvrir des classes supplémentaires (classes de préparation au retour) à l'intention des
 enfants en âge de scolarité séjournant provisoirement en Suisse ou prendre d'autres mesures destinées à
+
 préparer le retour de ces élèves dans leur pays.
 2 L'autorisation est accordée pour une durée limitée.
 
@@ -364,7 +381,6 @@ Autres formes de scolarisation
 1 L'enfant qui ne peut être scolarisé ni dans une classe régulière ni dans une classe spéciale doit soit être
 
 envoyé dans un foyer ou une école spécialisée, soit recevoir sous une autre forme les soins, l'éducation et
-
 l'assistance nécessaires ainsi qu'une formation appropriée.
 2 L'inspection scolaire autorise une autre forme de scolarisation ou d'appui après avoir consulté les
 
@@ -412,6 +428,7 @@ d'un service psychologique cantonal pour enfants. Le corps enseignant [Teneur du
 préalablement consulté.
 Art. 24
 Libération de l'obligation scolaire avant la fin de la scolarité obligatoire, année scolaire supplémentaire
+
 1 Si des raisons impérieuses l'exigent, l'inspection scolaire peut libérer l'élève de l'obligation scolaire dès
 
 la fin de la huitième année scolaire à la demande des parents ou sur proposition de la commission
@@ -422,7 +439,6 @@ psychologique pour enfants seront préalablement consultés.
 fait neuf années de scolarité et qui souhaite aller jusqu'au bout de la formation dispensée dans la scolarité
 obligatoire peut être autorisé à suivre gratuitement l'enseignement de la neuvième année à l'école qu'il
 fréquentait jusqu'alors. S'il n'est pas apte à suivre cet enseignement ou si son comportement pose des
-
 problèmes particuliers, la commission scolaire peut le renvoyer ou lui refuser l'autorisation de faire une
 année supplémentaire.
 3 Exceptionnellement, l'inspection scolaire peut autoriser l'élève qui le demande à redoubler sa neuvième
@@ -496,7 +512,6 @@ disciplinaires qu'exige la bonne marche de l'école.
 
 des mesures telles que le transfert de l'élève dans une autre classe, dans une autre école ou dans une
 école d'une autre commune sont ordonnées. [Teneur du 5. 9. 2001]
-
 4 Si les manquements à la discipline sont graves ou répétés, la commission scolaire peut adresser par
 
 écrit à l'élève une réprimande ou une menace d'exclusion au sens du 5e alinéa. [Teneur du 5. 9. 2001]
@@ -551,6 +566,7 @@ Fréquentation de l'école: responsabilité
 2 Toute personne qui contrevient par sa faute à l'obligation qui lui est faite d'envoyer l'enfant à l'école
 
 s'expose à des sanctions pénales. En pareil cas, la commission scolaire dénoncera ladite personne au
+
 juge après avoir entendu les intéressés.
 Art. 33
 Peine encourue en cas d'absence de l'élève, mesures
@@ -558,7 +574,6 @@ Peine encourue en cas d'absence de l'élève, mesures
 
 principes généraux de la mesure de la peine en tenant compte, notamment, des heures d’enseignement
 manquées. [Teneur du 14. 12. 2004]
-
 2 Le jugement passé en force de chose jugée est communiqué sans délai à l'inspection et à la
 
 commission scolaires. Les amendes perçues sont versées à la commune.
@@ -610,6 +625,7 @@ dispositions applicables en la matière.
 
 Art. 44
 Conférence des enseignants
+
 1 La conférence des enseignants réunit l'ensemble des enseignants et enseignantes d'une école.
 2 La conférence des enseignants examine les questions que posent l'éducation et l'enseignement et tout
 
@@ -618,7 +634,6 @@ problème intéressant l'école dans son ensemble.
 
 vote des membres de la conférence et leur droit d'émettre une proposition.
 VIII. Organisation
-
 Art. 45 [Teneur du 23. 6. 2004]
 Actes législatifs communaux, examen préalable [Teneur du 23. 6. 2004]
 1 Les communes organisent le fonctionnement de l'école dans les limites fixées par la loi et désignent en
@@ -683,6 +698,7 @@ l'enseignement secondaire du premier degré.
 
 Art. 48
 Installations scolaires
+
 1 Les communes pourvoient à la construction, à l'entretien, au fonctionnement et à l'équipement des
 
 installations scolaires. Les écoles disposeront d'équipements appropriés pour l'éducation physique.
@@ -753,7 +769,6 @@ canton est équitablement représentée. [Teneur du 16. 6. 1997]
 3 Le Conseil-exécutif nomme les inspecteurs et les inspectrices et fixe toutes les dispositions de détail
 
 dans une ordonnance qui définit en particulier
-
 a
 
 les régions d'inspection, [Teneur du 5. 9. 2001]
@@ -833,7 +848,6 @@ pour la partie francophone du canton des dérogations aux dispositions de la pr�
 2001]
 
 2. Conclusion de conventions administratives avec d'autres cantons
-
 Art. 58
 1 Le canton peut conclure avec d'autres cantons des conventions administratives régissant la
 
@@ -892,6 +906,7 @@ visant à améliorer les conditions d'éducation, de scolarisation et de dévelo
 3 Le service de pédopsychiatrie fournit ses prestations en complément à celles des services de
 
 pédopsychiatrie privés.
+
 4 Les services psychologiques pour enfants et le service de pédopsychiatrie épaulent, par des conseils et
 
 des instructions, les parents, les familles, le corps enseignant [Teneur du 25. 9. 2005] , d'autres personnes
@@ -900,7 +915,6 @@ assumant des tâches éducatives, les autorités et les institutions.
 
 service de pédopsychiatrie sont gratuits pour les parents. Les franchises usuelles ou celles éventuellement
 convenues entre les parents et les caisses maladie sont exceptées.
-
 6 Le Conseil-exécutif institue, dans chaque région linguistique, une commission en tant qu'organe
 
 consultatif des services psychologiques pour enfants.
@@ -960,13 +974,13 @@ placées sous la surveillance du canton au même titre que les écoles publiques
 
 jouisse d'une réputation irréprochable, que le corps enseignant [Teneur du 25. 9. 2005] justifie des
 qualifications requises, que l'établissement scolaire soit doté d'équipements suffisants et soit en mesure
+
 de transmettre les contenus et d'atteindre les objectifs d'enseignement assignés aux classes primaires ou
 aux classes générales publiques dans les niveaux d'enseignement appropriés.
 3 Si ces conditions ne sont plus remplies et que la mise en demeure adressée à l'école privée reste sans
 
 effet, l'autorisation est retirée.
 Art. 66
-
 Langue d'enseignement
 1 Le choix de la langue d'enseignement des écoles privées qui offrent un enseignement relevant de la
 
@@ -1022,11 +1036,11 @@ donne l'enseignement. L'enseignement doit être dispensé dans l'une des deux la
 enseignant ou une enseignante. Si, en dépit d'une mise en demeure, l'instruction s'avère insuffisante,
 même après l'envoi d'un avertissement, les parents sont passibles des peines fixées aux articles 32 et 33.
 Le juge signale ces cas à l'autorité tutélaire.
+
 XIII. Procédure
 Art. 72
 Recours administratif
 1 Un recours peut être formé à l'inspection scolaire contre une décision de la commission scolaire.
-
 2 Un recours peut être formé à la Direction de l'instruction publique contre une décision émanant de
 
 l'inspection scolaire ou d'un service de la Direction de l'instruction publique.
@@ -1100,7 +1114,6 @@ dans une école secondaire puissent continuer à enseigner dans une autre école
 la Direction de l'instruction publique prend les mesures de nature à assurer une activité professionnelle
 aux enseignants et enseignantes qui ne peuvent plus enseigner.
 Art. 76
-
 Modification de textes législatifs
 Les textes législatifs ci-après sont modifiés comme il suit:
 1. Loi du 3 mars 1957 sur les écoles moyennes [Abrogée par L du 12. 9. 1995 sur les écoles de
@@ -1174,7 +1187,6 @@ c
 le 1er août 1996: les articles 1, 10, 14c, 14d, 20, 21, 23 à 26, 33 à 36, 68, 69, 71 à 74.
 
 Appendice
-
 19.3.1992 L
 BL 1992/82; en vigueur dès le 1. 8. 1993
 Modifications
@@ -1205,7 +1217,7 @@ ROB 98–57 (art. 140); L sur les communes; en vigueur dès le 1. 1. 1999
 7.6.2000 L
 ROB 00–137 (III.); L sur la formation et l'orientation professionnelles (LFOP); en vigueur dès le 1. 8. 2001
 5.9.2001 L
-ROB 02–22; en vigueur dès le 1. 1. 2002 et le 1. 8. 2002
+ROB 02–22; en vigueur dès le 1. 1. 2002, le 1. 8. 2002 et le 1. 1. 2008 (art. 17)
 Disposition transitoire
 Pour les demandes de subventions qui ont été déposées avant l'abrogation du décret sur les constructions
 scolaires, le montant de la subvention est calculé selon les dispositions légales qui ont été abrogées.
@@ -1217,9 +1229,10 @@ articles 48, 49, 60, 61, 74, section II (abrogation de l'article 15 de la loi su
 section III, chiffres 1 à 3 (abrogation du décret sur l'octroi de subventions à la construction
 d'installations scolaires, du décret sur le service dentaire scolaire et du décret concernant
 l'orientation en matière d'éducation) et section IV (disposition transitoire),
+
 2. le 1er août 2002:
 articles 2, 8a, 12, 17a, 18, 22, 23, 28, 35, 43, 47, 52, 57, 62 et 72 et abrogation du titre III,
-3. à une date ultérieure et par ACE séparé:
+3. à une date ultérieure et par ACE séparé: [ACE no 1620 du 19. 9. 2007 (ROB 07–104)]
 article 17 et section III, chiffre 4 (abrogation du décret régissant les classes spéciales et
 l'enseignement spécialisé dans des classes de la scolarité obligatoire).
 6.6.2002 L
@@ -1227,11 +1240,10 @@ ROB 02–70 (art. 14); L sur la société anonyme Editions scolaires bernoises (
 7. 2002 (art. 14b) et le 1. 1. 2003
 23.6.2004 L
 ROB 05–14 (II.); L sur les communes (LCo); en vigueur dès le 1. 5. 2005
-
 8.9.2004 L
 ROB 05–65 (art. 81); L sur la Haute école pédagogique germanophone (LHEP); en vigueur dès le 1. 9.
 2005
 14.12.2004 L
 ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
 25.9.2005 L
-ROB 07–53 (II.); L sur le statut du personnel enseignant (LSE); en vigueur dès le 1. 8. 2007
+ROB 07–53 (II.); L sur le statut du corps enseignant (LSE); en vigueur dès le 1. 8. 2007
