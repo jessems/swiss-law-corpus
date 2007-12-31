@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "810.100"
 title: "Wasserrechtsgesetz des Kantons Graubünden"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/41689/it"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/41691/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7936"
 format: "pdf"
 ---
@@ -902,13 +902,12 @@ di un esame delle premesse legali come pure di una ponderazione dell'insieme deg
 quanto ciò sia possibile sulla base dello stato dell'elaborazione del progetto. Ciò vale in particolare anche per la licenza
 edilizia e la licenza d'eccezione secondo il diritto sulla pianificazione territoriale.
 Art.
-1
 
 56
 
 e) Pubblica esposizione della decisione di approvazione, mezzi di impugnazione
 
-11 La decisione di approvazione di una concessione, il rapporto sull'impatto ambientale nonché la valutazione
+1 11 La decisione di approvazione di una concessione, il rapporto sull'impatto ambientale nonché la valutazione
 
 dell'Ufficio cantonale per la protezione dell'ambiente sono esposti pubblicamente durante 30 giorni presso il Dipartimento
 competente. Rimangono riservati gli obblighi legali di segretezza nonché il diritto delle persone legittimate a ricorrere di
@@ -916,9 +915,7 @@ prendere visione degli atti.
 2 Un’esposizione deve essere pubblicata sul Foglio Ufficiale Cantonale con l'indicazione delle ulteriori autorizzazioni
 
 eventualmente rilasciate.
-3
-
-12 La decisione di approvazione della concessione può essere impugnata entro 30 giorni con ricorso al Tribunale
+3 12 La decisione di approvazione della concessione può essere impugnata entro 30 giorni con ricorso al Tribunale
 
 amministrativo. Anche i comuni sono legittimati a ricorrere.
 
@@ -1174,14 +1171,13 @@ congodimento e l'esercizio del diritto di riversione nel quadro della legislazio
 Art. 10 lett. d:
 d)
 
-il rilascio e la modifica sostanziale di concessioni di sfruttamento idrico, la costituzione di altri speciali diritti di
-congodimento con una durata di oltre 30 anni nonché l'esercizio del diritto di riversione nel quadro della
-legislazione sul diritto delle acque.
-
 Art.
 
 81
 
+il rilascio e la modifica sostanziale di concessioni di sfruttamento idrico, la costituzione di altri speciali diritti di
+congodimento con una durata di oltre 30 anni nonché l'esercizio del diritto di riversione nel quadro della
+legislazione sul diritto delle acque.
 4. Disposizioni transitorie
 a) Concessioni non ancora rilasciate
 
@@ -1250,7 +1246,10 @@ Abrogazione giusta decreto popolare del 7 feb. 1999; vedi nota art. 11 cpv. 1
 
 5
 
-Testo giusta art. 46 della legge sulla gestione finanziaria, CSC 710.100, entra in vigore il 1° gen. 2005
+Testo giusta art. 46 della legge sulla gestione finanziaria del Cantone dei Grigioni, AGS 2004, FUC 3359 e 4371. La
+legge è stata abrogata il 1° gennaio 2008 con l'entrata in vigore della legge sulla gestione e sulla vigilanza finanziaria
+del Cantone dei Grigioni; CSC 710.100. Riguardo alle competenze cfr. le spiegazioni contenute nel messaggio del
+Governo del 2 marzo 2004, 144.
 
 6
 
