@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.6"
 title: "Gesetz über die Eingliederung behinderter Menschen"
 lang: "fr"
-version: "1996-05-01"
-source: "https://www.lexfind.ch/tolv/93562/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/93564/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18602"
 format: "pdf"
 ---
@@ -15,6 +15,7 @@ format: "pdf"
 Loi
 sur l'intégration des personnes handicapées
 du 31 janvier 1991
+______________________________________________________________
 
 Le Grand Conseil du canton du Valais
 vu les articles 18 et 20 de la Constitution cantonale;
@@ -296,7 +297,7 @@ conseils, par des activités sociales, culturelles, sportives, par l'organisatio
 loisirs et de vacances.
 
 Chapitre 5: Subventionnement des institutions spécialisées
-Art. 25
+Art. 252
 Conditions
 Pour obtenir, en vertu de la présente loi, une subvention d'investissement ou
 d'exploitation, une institution spécialisée publique ou privée doit remplir les
@@ -305,11 +306,10 @@ a) être reconnue d'utilité publique par le Conseil d'Etat;
 b) être liée à l'Etat par une convention en force;
 c) ne pas disposer de ressources suffisantes;
 d) garantir une exploitation rationnelle et économique;
-e) utiliser la totalité de ses droits aux subventions de l'assurance invalidité et
-de la Confédération;
+e) abrogé
 f) percevoir auprès des personnes handicapées ou de leurs représentants une
 contribution adéquate dont le Conseil d'Etat fixe le montant.
-Art. 26
+Art. 262
 Reconnaissance d'utilité publique
 1
 Pour être reconnue d'utilité publique, une institution spécialisée doit:
@@ -317,12 +317,9 @@ a) justifier son existence par le but recherché et par l'effectif des personnes
 handicapées à prendre en charge;
 b) respecter les exigences du département concernant la répartition
 fonctionnelle et géographique des activités;
-c) remplir les conditions prescrites par l'assurance invalidité en vue d'obtenir
-le droit aux subventions.
+c) abrogé.
 2
-Le Conseil d'Etat peut, en cas de nécessité, reconnaître des institutions
-spécialisées qui ne remplissent pas les conditions prévues sous lettre c) du
-présent article.
+Abrogé
 
 1. Subventions aux investissements
 Art. 27
@@ -334,23 +331,22 @@ la rénovation, l'adaptation, la transformation et l'équipement des
 2
 La loi du 24 juin 1980 sur la gestion et le contrôle administratifs et financiers
 du canton est applicable.
-Art. 28
+Art. 282
 Taux
 1
-Le taux de subventionnement varie de 10 à 40 pour cent selon la capacité
-financière de l'institution spécialisée et la nature de l'investissement.
+Le taux de subventionnement varie de 45 à 75 pour cent, le solde étant
+amorti par le compte d’exploitation des institutions.
 2
-Si la Confédération modifie son mode de participation, le Grand Conseil peut
-adapter le taux de subventionnement.
-
-850.6
--7Art. 29
+Abrogé
+Art. 29
 Remboursement
 L'obtention d'une subvention oblige à assurer durant 30 ans le but recherché.
 Une cessation d'activité ou un changement d'affectation antérieurs entraînent
 un remboursement pro rata temporis de la subvention. L'obligation de
 rembourser fait l'objet d'une décision du Conseil d'Etat.
-Art. 30
+
+850.6
+-7Art. 30
 Etablissements hors canton
 Une subvention ne peut être versée hors canton qu'en échange de droits de
 placement correspondant à des besoins cantonaux permanents.
@@ -361,7 +357,7 @@ Principe
 L'Etat et les communes participent aux frais d'exploitation des établissements
 et des structures des institutions spécialisées au prorata des personnes
 handicapées accueillies, domiciliées en Valais.
-Art. 32
+Art. 322
 Montant de la subvention
 1
 Le département fixe la contribution aux frais d'exploitation en tenant compte
@@ -372,13 +368,13 @@ l'exploitation.
 Lors du calcul du déficit, il est fait abstraction des recettes propres: revenus
 des biens, produits des collectes et autres apports de même nature.
 3
-La subvention n'excède pas en principe 80 pour cent du déficit. Si les
-recettes propres de l'exercice ne couvrent pas entièrement le solde du déficit
-restant, le Conseil d'Etat peut, pour de justes motifs, prendre en charge la
-différence.
+Pour les institutions sans mandat de prestations, la subvention n’excède pas
+en principe 80 pour cent du déficit. Si les recettes propres de l’exercice ne
+couvrent pas entièrement le solde du déficit restant, le Conseil d’Etat peut,
+pour de justes motifs, décider la prise en charge de la différence par l'Etat.
 4
-Si la Confédération modifie son mode de participation ou en cas de
-nécessité, le Grand Conseil peut adapter le taux du subventionnement.
+Pour les institutions au bénéfice d’un mandat de prestations, la limite de 80
+pour cent n’est pas applicable.
 Art. 33
 Placement hors canton
 1
@@ -392,14 +388,15 @@ Art. 34
 Etablissements privés
 En cas de nécessité, le département peut autoriser le placement de personnes
 handicapées dans des établissements privés et contribuer aux frais y relatifs.
-Art. 35
+Art. 352
 Répartition des dépenses de subventionnement à l'exploitation
 1
 La dépense globale des frais d'exploitation découlant des articles 31 à 34 de
 la présente loi est répartie entre l'Etat et les communes, à raison d'un tiers pour
 les communes et de deux tiers pour l'Etat.
 2
-La contribution des communes est fixée au prorata de leur population.
+La contribution des communes est répartie selon les critères de la loi sur
+l’harmonisation du financement des régimes sociaux et d’insertion socioprofessionnelle.
 
 850.6
 -8-
@@ -479,9 +476,14 @@ RO/VS 1992,9
 L sur les subventions du 13 novembre 1995: n.: art.
 3bis
 RO/VS 1996, 54
+2
+Modification du 13 septembre 2007: n.t.: art. 25,
+26, 28, 32, 35 (valable jusqu’au 31.12.2010)
+BO No 52/2007
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
 Entrée
 en vigueur
 1.3.1993
 1.5.1996
+1.1.2008
