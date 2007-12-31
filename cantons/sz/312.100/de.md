@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "312.100"
 title: "Gesetz über die Landwirtschaft"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/85200/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/85201/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17281"
 format: "pdf-layout"
 ---
@@ -27,11 +27,11 @@ beschliesst:
 
 <sup>2</sup> Es ergänzt die Bundesgesetzgebung über die Landwirtschaft und regelt den Vollzug.
 
-###### § 2 2. Zuständigkeiten – a) Regierungsrat
+###### § 2[^6] 2. Zuständigkeiten – a) Regierungsrat
 
 <sup>1</sup> Der Regierungsrat übt die Oberaufsicht über den Vollzug der Landwirtschaftsgesetzgebung aus und erlässt Ausführungsbestimmungen.
 
-<sup>2</sup> Er ist ermächtigt, mit Dritten Verträge abzuschliessen und finanzielle Verpflichtungen einzugehen, die dem Vollzug dienen.
+<sup>2</sup> Er ist ermächtigt, mit Dritten Verträge, insbesondere Programmvereinbarungen mit dem Bund, abzuschliessen und finanzielle Verpflichtungen einzugehen, die dem Vollzug dienen.
 
 <sup>3</sup> Vorbehalten bleibt die Zuständigkeit des Kantonsrates für Verträge, die Investitionsbeiträge oder die Beteiligung an interkantonalen Trägerschaften vorsehen.
 
@@ -73,13 +73,11 @@ Der Kanton unterhält im Auftrag des Bundes zusammen mit den Organisationen der 
 
 Zum Schutz und zur Pflege der Kulturlandschaft richtet der Kanton Beiträge aus für die standortgerechte Bewirtschaftung von Mäh- und Streuwiesen in Steillagen von mehr als 50 Prozent Neigung.
 
-###### § 9 5. Tierzucht
+###### § 9[^7] 5. Tierzucht
 
-<sup>1</sup> Der Kanton gewährt ergänzende Beiträge an anerkannte Zuchtorganisationen (Art. 142 LwG). Sie werden höchstens so bemessen, dass maximale Bundesleistungen ausgelöst werden können.
+<sup>1</sup> Er unterstützt die Durchführung von Ausstellungen und Wettbewerben der Gattungen Rindvieh, Ziege und Schaf, die der Verbesserung der Zuchtqualität dienen.
 
-<sup>2</sup> Er unterstützt die Durchführung von Ausstellungen und Wettbewerben der Gattungen Rindvieh, Ziege und Schaf, die der Verbesserung der Zuchtqualität dienen.
-
-<sup>3</sup> Die Bezirke führen regelmässig im Herbst Ausstellungen durch. Sie können hierüber Vereinbarungen abschliessen.
+<sup>2</sup> Die Bezirke führen regelmässig im Herbst Ausstellungen durch. Sie können hierüber Vereinbarungen abschliessen.
 
 ###### § 10 6. Alpwirtschaft
 
@@ -97,7 +95,7 @@ Der Kanton leistet ergänzende Beiträge an Massnahmen zur Förderung der ökolo
 
 ###### § 13 9. Förderung der Wasserqualität
 
-<sup>1</sup> Der Kanton leistet ergänzende Beiträge an Massnahmen der Landwirtschaft zur Verhinderung der Abschwemmung und Auswaschung von Stoffen, sofern der Bund Leistungen erbringt (Art. 62a Gewässerschutzgesetz; GSchG[^6]).
+<sup>1</sup> Der Kanton leistet ergänzende Beiträge an Massnahmen der Landwirtschaft zur Verhinderung der Abschwemmung und Auswaschung von Stoffen, sofern der Bund Leistungen erbringt (Art. 62a Gewässerschutzgesetz; GSchG[^8]).
 
 <sup>2</sup> Die Beiträge werden an Einzelmassnahmen oder Massnahmenkonzepte geleistet, die auf einer zweckmässigen Planung beruhen, einen sachgemässen Gewässerschutz gewährleisten, dem Stand der Technik entsprechen und wirtschaftlich nicht tragbar sind.
 
@@ -170,7 +168,7 @@ Das Bundesgesetz über das bäuerliche Bodenrecht (BGBB) gelangt nicht zur Anwen
 
 ###### § 23 2. Kantonale Steuerkommission
 
-Gegen die Schätzung des Ertragswertes durch die kantonale Steuerverwaltung kann bei der kantonalen Steuerkommission Einsprache erhoben werden. Die Bestimmungen des Steuergesetzes[^7] über das Einspracheverfahren gelten sinngemäss.
+Gegen die Schätzung des Ertragswertes durch die kantonale Steuerverwaltung kann bei der kantonalen Steuerkommission Einsprache erhoben werden. Die Bestimmungen des Steuergesetzes[^9] über das Einspracheverfahren gelten sinngemäss.
 
 ###### § 24 3. Verwaltungsgericht
 
@@ -222,7 +220,7 @@ Der Einzelrichter entscheidet im beschleunigten Verfahren zivilrechtliche Streit
 
 ###### § 32 1. Verwaltungsverfahren
 
-<sup>1</sup> Das Verfahren für den Erlass und die Anfechtung von Verfügungen und Entscheiden richtet sich nach der Verordnung über die Verwaltungsrechtspflege[^8] sowie nach der Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz.[^9]
+<sup>1</sup> Das Verfahren für den Erlass und die Anfechtung von Verfügungen und Entscheiden richtet sich nach der Verordnung über die Verwaltungsrechtspflege[^10] sowie nach der Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz.[^11]
 
 <sup>2</sup> Abweichende Bestimmungen dieses Gesetzes und des Bundesrechtes bleiben vorbehalten.
 
@@ -267,16 +265,16 @@ Der Elementarschadenfonds und der Landwirtschaftsfonds werden mit Inkrafttreten 
 
 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 
-- a) Gesetz über die Landwirtschaft vom 5. Februar 1976;[^10]
-- b) Allgemeine Landwirtschaftsverordnung vom 27. April 1977;[^11]
-- c) Verordnung über die Bewirtschaftungsbeiträge für landwirtschaftlich genutzte Steillagen vom 8. Februar 1990;[^12]
-- d) Verordnung über die Förderung der Tierzucht und des Viehabsatzes vom 17. Mai 1978.[^13]
+- a) Gesetz über die Landwirtschaft vom 5. Februar 1976;[^12]
+- b) Allgemeine Landwirtschaftsverordnung vom 27. April 1977;[^13]
+- c) Verordnung über die Bewirtschaftungsbeiträge für landwirtschaftlich genutzte Steillagen vom 8. Februar 1990;[^14]
+- d) Verordnung über die Förderung der Tierzucht und des Viehabsatzes vom 17. Mai 1978.[^15]
 
 ###### § 40 5. Änderung bisherigen Rechts
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-- a) Verordnung über land- und forstwirtschaftliche Flurgenossenschaften sowie Einzelmassnahmen zur Bodenverbesserung vom 28. Juni 1979:[^14]
+- a) Verordnung über land- und forstwirtschaftliche Flurgenossenschaften sowie Einzelmassnahmen zur Bodenverbesserung vom 28. Juni 1979:[^16]
 
 § 2 Abs. 1
 
@@ -284,7 +282,7 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 
 § 17 Abs. 3 wird aufgehoben
 
-- b) Verordnung zur Öko-Qualitätsverordnung vom 17. April 2002:[^15]
+- b) Verordnung zur Öko-Qualitätsverordnung vom 17. April 2002:[^17]
 
 §§ 1 – 4 werden aufgehoben
 
@@ -298,21 +296,23 @@ Der Kantonsrat ist befugt, dieses Gesetz unter Vorbehalt des fakultativen Refere
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat holt die Genehmigung des Bundes ein und bestimmt den Zeitpunkt des Inkrafttretens.[^16]
+<sup>3</sup> Der Regierungsrat holt die Genehmigung des Bundes ein und bestimmt den Zeitpunkt des Inkrafttretens.[^18]
 
-[^1]: Abl 2003 1916.
+[^1]: GS 20-452 mit Änderung vom 28. März 2007 (Umsetzung NFA, GS 21-115c).
 [^2]: Angenommen in der Volksabstimmung vom 8. Februar 2004 mit 27 608 Ja gegen 10 805 Nein (Abl 2004 237).
 [^3]: SR 910.1.
 [^4]: SR 211.412.11.
 [^5]: SR 221.213.2.
-[^6]: SR 814.2.
-[^7]: SRSZ 172.200.
-[^8]: SRSZ 234.110.
-[^9]: SRSZ 173.111.
-[^10]: GS 16-740.
-[^11]: GS 16-829.
-[^12]: GS 18-30.
-[^13]: GS 17-31.
-[^14]: SRSZ 312.310.
-[^15]: SRSZ 312.220.
-[^16]: 1. Januar 2005 (Abl 2004 1834).
+[^6]: Abs. 2 in der Fassung vom 28. März 2007.
+[^7]: Abs. 1 in der Fassung vom 28. März 2007 aufgehoben. Bisherige Abs. 2 und 3 werden zu Abs. 1 und 2.
+[^8]: SR 814.2.
+[^9]: SRSZ 172.200.
+[^10]: SRSZ 234.110.
+[^11]: SRSZ 173.111.
+[^12]: GS 16-740.
+[^13]: GS 16-829.
+[^14]: GS 18-30.
+[^15]: GS 17-31.
+[^16]: SRSZ 312.310.
+[^17]: SRSZ 312.220.
+[^18]: 1. Januar 2005 (Abl 2004 1834). Änderung vom 28. März 2007 ist am 1. Januar 2008 (Abl 2007 2398) in Kraft getreten.
