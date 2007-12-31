@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "834.420"
 title: "Beschluss des Regierungsrates betreffend Liste der Pflegeheime für den Kanton Basel-Stadt"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/10522/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/10524/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2837"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ SG 834.410.
 Umbenennung «Sanitätsdepartement des Kantons Basel-Stadt» in «Gesundheitsdepartement des Kantons Basel-Stadt» durch RRB vom 21. 6. 2005 (wirksam seit 1. 7. 2005).
 
 1
-1. 1. 2007 75
+1. 1. 2008 78
 
 834.420
 
@@ -64,7 +64,6 @@ Mittlere Strasse 15
 4003 Basel
 
 Plätze
-
 200
 
 Adullam Stiftung Basel
@@ -78,7 +77,7 @@ Mittlere Strasse 15
 Alterszentrum Alban-Breite Zürcherstrasse 143
 4052 Basel
 
-86
+83
 
 Blindenheim Basel
 Pflegeabteilung
@@ -86,7 +85,7 @@ Pflegeabteilung
 Kohlenberggasse 20
 4051 Basel
 
-30
+50
 
 Bürgerspital Basel
 Pflegewohnheim am
@@ -95,7 +94,7 @@ Bruderholz
 Bruderholzweg 21
 4053 Basel
 
-61
+58
 
 Bürgerspital Basel
 Falkensteinerstrasse 30
@@ -173,21 +172,6 @@ Fischerweg 2
 
 45
 
-4)
-
-2
-
-Anhang in der Fassung des RRB vom 19. 12. 2006 (wirksam seit 1. 1. 2007).
-
-834.420
-
-Pflegeheimliste: RRB
-Heim
-
-Adresse
-
-Plätze
-
 Dandelion
 
 Sperrstrasse 100
@@ -203,11 +187,26 @@ Schützengasse 37
 
 40
 
+4)
+
+2
+
+Anhang in der Fassung des RRB vom 8. 1. 2008 (wirksam seit 1. 1. 2008; publiziert am 12. 1. 2008).
+
+834.420
+
+Pflegeheimliste: RRB
+
+Heim
+
+Adresse
+
 APH Dominikushaus
 
 Albert Oeri-Strasse 7
 4125 Riehen
 
+Plätze
 77
 
 Feierabend- und Pflegeheim Chrischonarain 135
@@ -243,15 +242,17 @@ APH Gustav Benz-Haus
 Brantgasse 5
 4057 Basel
 
-67
+71
 
 APH Gustav Benz-Haus
-PWG Hammerstrasse
+PWG5) Hammerstrasse
 
 Hammerstrasse 161
 4057 Basel
 
 10
+
+5)
 
 APH Haus zum Wendelin
 
@@ -300,16 +301,16 @@ APH Marienhaus
 Horburgstrasse 54
 4057 Basel
 
-87
+83
 
 APH Marienhaus
-PWG Markgräflerstrasse 47/49
+PWG5) Markgräflerstrasse 47/49
 
 c/o Marienhaus
 Horburgstrasse 54
 4057 Basel
 
-20
+24
 
 APH Marthastift
 
@@ -317,17 +318,6 @@ Peterskirchplatz 1
 4051 Basel
 
 39
-
-3
-1. 1. 2007 75
-
-834.420
-
-Kranken- und Unfallversicherung
-
-Heim
-
-Adresse
 
 Murtengasse Pflegehotel
 
@@ -350,6 +340,21 @@ Allmendstrasse 40
 
 70
 
+5)
+
+PWG: Pflegewohngruppe.
+
+3
+1. 1. 2008 78
+
+834.420
+
+Kranken- und Unfallversicherung
+
+Heim
+
+Adresse
+
 APH St. Johann
 
 St. Johanns-Ring 122
@@ -365,7 +370,7 @@ Sternengasse 27
 58
 
 Sternenhof
-PWG Hirschgässlein
+PWG1) Hirschgässlein
 
 c/o Sternenhof
 4010 Basel
@@ -373,7 +378,7 @@ c/o Sternenhof
 15
 
 Sternenhof
-PWG Laufenstrasse
+PWG1) Laufenstrasse
 
 Laufenstrasse 46
 4053 Basel
@@ -381,20 +386,20 @@ Laufenstrasse 46
 28
 
 Sternenhof
-PWG Vogesenstrasse
+PWG1) Vogesenstrasse
 
 Vogesenstrasse 111
 4056 Basel
 
-28
+30
 
 Sternenhof
-PWG Glögglihof
+PWG1) Glögglihof
 
-Im Glögglihof 14
+Bahnhofstrasse 26
 4125 Riehen
 
-10
+24
 
 Tertianum St. Jakob-Park
 
@@ -411,15 +416,15 @@ Hammerstrasse 88
 66
 
 Alterszentrum Wesley-Haus Gellertstrasse 144
-PWG Bethesda
 4020 Basel
+PWG1) Bethesda
 
 5
 
 Alterszentrum Wiesendamm Wiesendamm 20
 4057 Basel
 
-58
+59
 
 Betagtenzentrum zum
 Wasserturm
@@ -431,14 +436,7 @@ Giornicostrasse 144
 
 Plätze
 
-Total 2'728
-
-4
-
-834.420
-
-Pflegeheimliste: RRB
-
+Total 2'763
 2. Spezielle Institutionen
 Heim
 
@@ -452,10 +450,16 @@ Gustav Wenk-Strasse 40
 4056 Basel
 
 Plätze
-
 11
 
 Total 11
+
+4
+
+834.420
+
+Pflegeheimliste: RRB
+
 3. Tagespflegeheime
 Heim
 
@@ -468,7 +472,6 @@ Zürcherstrasse 143
 4052 Basel
 
 Plätze
-
 20
 
 Atrium
@@ -481,6 +484,7 @@ Hammerstrasse 156
 
 Dandelion
 
+Tagespflegeheim
 Sperrstrasse 100
 4057 Basel
 
@@ -488,6 +492,7 @@ Sperrstrasse 100
 
 Egliseeholz
 
+Tagespflegeheim
 Fasanenstrasse 221
 4058 Basel
 
@@ -500,6 +505,14 @@ Burgfelderstrasse 101
 4012 Basel
 
 38
+
+Sternenhof
+
+Demenz-Tagespflegeheim
+Kapellenstrasse 10
+4052 Basel
+
+13
 
 Weiherweg
 
@@ -517,7 +530,22 @@ Inzlingerstrasse 50
 
 21
 
-Total 163
+Total 176
+4. Nachtheim
+Heim
+
+Adresse
+
+Egliseeholz
+
+Nachtheim
+Fasanenstrasse 221
+4058 Basel
+
+Plätze
+12
+
+Total 12
 
 5
-1. 1. 2007 75
+1. 1. 2008 78
