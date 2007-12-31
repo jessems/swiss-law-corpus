@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.01"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/128334/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/128347/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22883"
 format: "pdf"
 ---
@@ -277,13 +277,19 @@ sont assimilées.
 2 Il peut confier le détail de l'attribution des tâches au sein des offices et des unités administratives qui
 
 leur sont assimilées au membre compétent du Conseil-exécutif (directeur, directrice).
+Art. 21a [Introduit le 28. 11. 2006]
+Conclusion de conventions-programmes avec la Confédération
+1 Le Conseil-exécutif est compétent pour conclure des conventions-programmes avec la Confédération.
+2 Le Conseil-exécutif procède à l'audition des communes ou de leurs groupements d'intérêts avant de
+
+conclure une convention-programme, si celle-ci touche les intérêts communaux.
+
 Art. 22 [Teneur du 26. 3. 2002]
 Contrats de prestations
 1 Les Directions et la Chancellerie d’Etat pilotent en principe les offices qui leur sont subordonnés et les
 
 unités administratives assimilées au moyen de contrats de prestations qui en particulier précisent la
 définition des produits et fixent le solde des produits.
-
 2 Le Conseil-exécutif règle le contenu et la périodicité des contrats de prestations par voie d'ordonnance.
 
 Art. 23
@@ -359,6 +365,7 @@ assimilées.
 
 leur sont assimilées au membre compétent du Conseil-exécutif (directeur, directrice).
 Art. 26
+
 Secrétaire général ou secrétaire générale
 1 Le secrétaire général ou la secrétaire générale participe à la conduite de la Direction en qualité de chef
 
@@ -367,7 +374,6 @@ d'état-major.
 
 secrétaire général ou la secrétaire générale ou par une autre personne qui lui est directement
 subordonnée si la commission donne son accord.
-
 2.2 Directions et Chancellerie d'Etat
 Art. 27
 Direction de l'économie publique
@@ -411,6 +417,7 @@ protection des eaux, de l'énergie, des déchets et d'autres secteurs relevant d
 l'environnement; elle coordonne les activités déployées dans le domaine de la protection de
 l'environnement.
 Art. 34
+
 Chancellerie d'Etat
 1 La Chancellerie d'Etat remplit les fonctions d'état-major qui sont les siennes et accomplit les tâches qui
 
@@ -470,6 +477,7 @@ commune.
 Art. 39
 Tâches de l'administration de district
 Les tâches de l'administration de district sont définies dans la législation spéciale.
+
 Art. 40
 Langue officielle dans le district de Bienne
 1 Dans le district bilingue de Bienne, la langue utilisée dans une procédure est celle de la personne qui y
@@ -635,6 +643,7 @@ Représentation devant les tribunaux
 
 organes ou les mandataires de la Chancellerie d'Etat ou de la Direction dont le champ d'activité est
 concerné par l'objet du litige, sauf si le Conseil-exécutif en dispose autrement dans un cas particulier.
+
 2 L'acceptation d'une transaction et le désistement ou l'acquiescement nécessitent l'approbation de la
 
 Direction compétente ou de la Chancellerie d'Etat, dans les limites de leur compétence en matière
@@ -644,7 +653,6 @@ Représentants et représentantes du canton
 1 Au sein d'organes de personnes morales et de commissions de surveillance, les intérêts du canton sont
 
 sauvegardés par des représentants ou représentantes spécialement désignés, dans la mesure où la
-
 législation le prévoit ou que le Conseil-exécutif en décide ainsi dans les cas dûment motivés. En règle
 générale, il n'y a pas de représentation particulière au sein des institutions subventionnées.
 2 Les représentants et représentantes du canton s'emploient à faire prévaloir l'efficacité dans
@@ -718,7 +726,6 @@ h
 l’assurance-qualité des activités de l’administration. [Introduite le 26. 3. 2002]
 
 Art. 51
-
 Rapport avec la législation antérieure
 1 Les dispositions de la présente loi et ses dispositions d'exécution dans lesquelles des tâches sont
 
@@ -763,6 +770,7 @@ communales et des affaires ecclésiastiques,
 11. décret du 17 mars 1992 concernant l'organisation de la Direction de la police et des affaires
 militaires,
 12. décret du 17 septembre 1992 concernant l'organisation de la Direction des finances,
+
 13. décret du 30 juin 1992 concernant l'organisation de la Direction de l'instruction publique,
 14. décret du 17 septembre 1992 concernant l'organisation de la Direction des travaux publics, des
 transports et de l'énergie,
@@ -770,7 +778,6 @@ transports et de l'énergie,
 Art. 54
 Entrée en vigueur
 1 Le Conseil-exécutif fixe la date de l'entrée en vigueur de la présente loi.
-
 2 L'entrée en vigueur peut avoir lieu de manière échelonnée.
 
 Berne, 20 juin 1995
@@ -822,7 +829,6 @@ Les districts énumérés à l'article 38 de la loi d'organisation se composent 
 23. Commune municipale d'Untersteckholz,
 24. Commune municipale d'Ursenbach,
 25. Commune municipale de Wynau.
-
 3. District germanophone de Berne, ayant pour chef-lieu Bern:
 1. Commune municipale de Bern,
 2. Commune municipale de Bolligen,
@@ -1206,7 +1212,6 @@ Commune municipale de Kaufdorf,
 25a Commune municipale de Wald (BE), [Introduit le 26. 11. 2003]
 26. Commune municipale de Wattenwil,
 27. ... [Abrogé le 26. 11. 2003]
-
 23. District germanophone de Signau, ayant pour chef-lieu Langnau:
 1. Commune municipale d'Eggiwil,
 2. Commune municipale de Langnau im Emmental,
@@ -1247,7 +1252,6 @@ Commune municipale de Kaufdorf,
 26. Commune municipale de Wachseldorn,
 27. Commune municipale de Zwieselberg.
 Il comprend en outre les eaux du lac de Thoune touchant aux communes riveraines.
-
 25. District germanophone de Trachselwald, ayant pour chef-lieu Trachselwald:
 1. Commune municipale d'Affoltern im Emmental,
 2. Commune municipale de Dürrenroth,
@@ -1274,7 +1278,7 @@ Il comprend en outre les eaux du lac de Thoune touchant aux communes riveraines.
 11. Commune municipale de Niederbipp,
 12. Commune municipale d'Oberbipp,
 13. Commune municipale de Niederönz,
-14. Commune municipale d'Oberönz,
+14. ... [Abrogé le 16. 10. 2007]
 15. Commune municipale d'Ochlenberg,
 16. Commune mixte de Röthenbach bei Herzogenbuchsee,
 17. Commune municipale de Rumisberg,
@@ -1352,3 +1356,9 @@ commune municipale du nom de Madiswil; en vigueur dès le 1. 1. 2007
 8.8.2006 AGC
 ROB 06–99; AGC concernant la fusion des communes municipales de Forst et de Längenbühl en une
 commune municipale du nom de Forst-Längenbühl; en vigueur dès le 1. 1. 2007
+28.11.2006 L
+ROB 07–88; en vigueur dès le 1. 1. 2008
+16.10.2007 AGC
+ROB 07–139 (ch. 2); AGC concernant la fusion des communes municipales d'Oberönz et de
+Herzogenbuchsee en une commune municipale du nom de Herzogenbuchsee; en vigueur dès le 1. 1.
+2008
