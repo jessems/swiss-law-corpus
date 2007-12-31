@@ -4,8 +4,8 @@ sr: "916.151.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/417"
 title: "Ordinanza del DEFR dell' 11 giugno 1999 concernente la produzione e la commercializzazione del materiale di moltiplicazione e delle piante di specie da frutto certificati (s.l.) (Ordinanza del DEFR sulle piante da frutto)"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/417/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-417-20070101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/417/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-417-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ concernente la produzione e la commercializzazione
 del materiale di moltiplicazione e delle piante di specie da
 frutto certificati (s.l.)
 (Ordinanza del DFE sulle piante da frutto)1
-dell’11 giugno 1999 (Stato 12 dicembre 2006)
+dell’11 giugno 1999 (Stato 1° gennaio 2008)
 
 Il Dipartimento federale dell’economia,
 visto l’articolo 21 capoverso 1 dell’ordinanza del 7 dicembre 19982 sulle sementi,
@@ -632,11 +632,8 @@ Etichetta
 1 Gli imballaggi devono essere muniti, all’esterno, di un’etichetta ufficiale conforme
 
 alle disposizioni previste nell’allegato 5.
-2 La denominazione utilizzata per una varietà deve rispondere alle esigenze fissate
+2 ...13
 
-nell’articolo 6 della legge federale del 20 marzo 197513 sulla protezione delle novità
-vegetali. Le varietà non protette devono essere designate con la denominazione
-comunemente utilizzata.
 Art. 24
 
 Materiale di moltiplicazione e piante di origine straniera
@@ -647,25 +644,26 @@ e alla commercializzazione di materiale certificato sono riconosciute equivalent
 2 Il materiale di moltiplicazione e le piante delle categorie materiale iniziale e mate-
 
 riale di base prodotti all’estero possono essere importati in Svizzera solo con l’autorizzazione dell’Ufficio federale.
+3 Sono salve le disposizioni dell’ordinanza del 28 febbraio 200114 sulla protezione
 
+dei vegetali.15
 11
 12
 13
+14
 
 RS 916.20
 Nuovo testo giusta il n. I dell’O del DFE del 2 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5189).
-RS 232.16
+Abrogato dal n. V 18 dell'O del 22 ago. 2007 concernente l'aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+RS 916.20
 
 9
 
 916.151.2
 
 Agricoltura
-
-3 Sono salve le disposizioni dell’ordinanza del 28 febbraio 200114 sulla protezione
-
-dei vegetali.15
 
 Capitolo 2: Disposizioni speciali
 ...
@@ -683,68 +681,33 @@ Art. 28
 Esecuzione
 
 L’Ufficio federale è incaricato dell’esecuzione della presente ordinanza.
-Art. 29
-
-Disposizioni transitorie
-
-1 Una varietà di piante da frutto commercializzata in Svizzera prima dell’entrata in
-
-vigore della presente ordinanza può essere ammessa provvisoriamente nell’elenco
-delle varietà fino al 30 giugno 2005 alle seguenti condizioni:
-a.
-
-essa soddisfa la condizione richiesta dall’articolo 9 capoverso 1 lettera b; e
-
-b.
-
-una descrizione dettagliata è depositata presso l’Ufficio federale prima del
-30 giugno 2000.
-
-2 L’Ufficio federale conferma l’ammissione della varietà nell’elenco se la descrizio-
-
-ne è riconosciuta come ufficiale.
-3 L’Ufficio federale può ammettere particelle di produzione di materiale di moltipli-
-
-cazione di base impiantate dopo il 1° gennaio 1993 e prima dell’entrata in vigore
-
-14
-15
-16
-17
-
-10
-
-RS 916.20
-Nuovo testo giusta il n. I dell’O del DFE del 2 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5189).
-Abrogati dal n. I dell’O del DFE del 2 nov. 2006, con effetto dal 1° gen. 2007
-(RU 2006 5189).
-Abrogata dal n. I dell’O del DFE del 2 nov. 2006, con effetto dal 1° gen. 2007
-(RU 2006 5189).
-
-Piante da frutto e di vite
-
-916.151.2
-
-della presente ordinanza se tali particelle soddisfano le esigenze relative all’ammissione.
-4 La
-
-commercializzazione di materiale di moltiplicazione e di piante muniti di
-un’etichetta non conforme alle disposizioni dell’articolo 23 è autorizzata fino al
-30 giugno 2000.
+Art. 2918
 Art. 30
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1999.
 
-11
+15
+16
+17
+18
+
+10
+
+Nuovo testo giusta il n. I dell’O del DFE del 2 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5189).
+Abrogati dal n. I dell’O del DFE del 2 nov. 2006, con effetto dal 1° gen. 2007
+(RU 2006 5189).
+Abrogata dal n. I dell’O del DFE del 2 nov. 2006, con effetto dal 1° gen. 2007
+(RU 2006 5189).
+Abrogato dal n. V 18 dell'O del 22 ago. 2007 concernente l'aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+
+Piante da frutto e di vite
 
 916.151.2
-
-Agricoltura
-
-Allegato 118
+Allegato 119
 (art. 6, 7, 17)
 
 Esigenze relative alle particelle di moltiplicazione destinate
@@ -782,9 +745,7 @@ esente da nematodi vettori di virus (Longidorus, Xiphinema).
 
 1.2
 
-18
-
-12
+19
 
 Esigenze relative all’impianto delle particelle di
 moltiplicazione
@@ -810,11 +771,12 @@ gli elementi summenzionati.
 Aggiornato dal n. II dell’O del DFE del 2 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5189).
 
+11
+
 916.151.2
-
-Piante da frutto e di vite
-
 c.
+
+Agricoltura
 
 Nel caso delle particelle di moltiplicazione di Prunus, le piante non devono
 fiorire.
@@ -905,6 +867,8 @@ strada, …) che esclude ogni contatto tra le diverse categorie di materiale.
 1.4
 a.
 
+12
+
 Durata della registrazione della particella
 Fatte salve le disposizioni dell’articolo 17 capoverso 5, le particelle sono
 registrate per una durata di:
@@ -913,12 +877,14 @@ registrate per una durata di:
 – 12 anni se si tratta di particelle di moltiplicazione destinate alla produzione di marze per l’innesto di base;
 – 20 anni se si tratta di particelle di moltiplicazione destinate alla produzione di margotti certificati;
 – otto anni se si tratta di particelle di moltiplicazione destinate alla produzione di marze per l’innesto certificate.
-13
 
-916.151.2
+Piante da frutto e di vite
+
 b.
 
 1.5
+
+916.151.2
 
 Le particelle devono essere nuovamente sottoposte a un controllo secondo le
 istruzioni dell’Ufficio federale:
@@ -964,10 +930,6 @@ Il suolo deve essere esente da nematodi vettori di virus (Longidorus, Xiphinema)
 
 2.2
 
-14
-
-Agricoltura
-
 Esigenze relative all’impianto di particelle di
 moltiplicazione
 
@@ -987,11 +949,13 @@ Il suolo deve essere ricoperto da una protezione di plastica nera se il risultat
 del controllo eseguito nel mese di maggio per accertare la presenza del
 nematode galligeno delle radici è positivo.
 
-Piante da frutto e di vite
+13
+
+916.151.2
 
 2.3
 
-916.151.2
+Agricoltura
 
 Esigenze relative all’isolamento delle particelle
 
@@ -1000,6 +964,8 @@ dalle particelle di moltiplicazione di materiale non certificato mantenendo una
 distanza di almeno 50 m.
 
 2.4
+
+14
 
 Esigenze relative all’identità varietale
 
@@ -1020,13 +986,11 @@ c.
 Le piante utilizzate per il controllo dell’identità varietale vengono impiantate
 in un blocco distinto dalla particella di moltiplicazione.
 
-15
-
 916.151.2
 
-Agricoltura
+Piante da frutto e di vite
 
-Allegato 219
+Allegato 220
 (art. 6, 7, 9, 13, 15, 19)
 
 Esigenze relative all’ammissione delle particelle
@@ -1035,7 +999,7 @@ per la produzione di materiale certificato (s.l.)
 
 Esigenze generali
 
-Le particelle di moltiplicazione devono essere indenni dagli organismi nocivi menzionati nell’allegato 1 dell’ordinanza del 5 marzo 196220 sulla protezione dei vegetali e nell’ordinanza del DFE del 25 gennaio 198221 concernente l’obbligo di segnalare i fitofagi e le malattie di pericolo generale.
+Le particelle di moltiplicazione devono essere indenni dagli organismi nocivi menzionati nell’allegato 1 dell’ordinanza del 5 marzo 196221 sulla protezione dei vegetali e nell’ordinanza del DFE del 25 gennaio 198222 concernente l’obbligo di segnalare i fitofagi e le malattie di pericolo generale.
 
 2
 
@@ -1064,12 +1028,10 @@ Operophthera brumata
 Capnodis tenebrionis
 Aculus schlechtendali
 Phyllocoptes spp.
-19
 20
-
 21
 
-16
+22
 
 Anarsia dei fruttiferi
 Afide lanigero
@@ -1109,9 +1071,11 @@ Aggiornato dal n. II dell’O del DFE del 2 nov. 2006, in vigore dal 1° gen. 20
 (RS 916.20).
 [RU 1982 151, 1983 1333, 1989 346, 1996 101, 1999 407. RU 2001 1191 art. 50].
 
+15
+
 916.151.2
 
-Piante da frutto e di vite
+Agricoltura
 
 Numero di piante
 contaminate in %
@@ -1202,6 +1166,8 @@ Phoma spp.
 Phomopsis spp.
 Fusarium spp.
 
+16
+
 Marciume radicale
 Mal del piombo
 Cancro del pero e del melo
@@ -1233,11 +1199,9 @@ Fusariosi
 0
 0
 
-17
-
 916.151.2
 
-Agricoltura
+Piante da frutto e di vite
 
 Numero di piante
 contaminate in %
@@ -1284,6 +1248,13 @@ Ragnetto giallo
 3
 3
 3
+
+Tumore batterico
+Batteriosi
+
+0,2
+3
+
 0
 1
 5
@@ -1292,12 +1263,6 @@ Ragnetto giallo
 3
 5
 5
-
-Tumore batterico
-Batteriosi
-
-0,2
-3
 
 Batteri:
 Agrobacterium tumefaciens
@@ -1345,7 +1310,6 @@ Funghi:
 Armillariella mellea
 Stereum purpureum
 Nectria galligena
-18
 
 Marciume radicale
 Mal del piombo
@@ -1354,10 +1318,11 @@ Cancro del pero e del melo
 0
 0
 0
+17
 
 916.151.2
 
-Piante da frutto e di vite
+Agricoltura
 
 Numero di piante
 contaminate in %
@@ -1463,6 +1428,8 @@ trichovirus
 Apple mosaic ilarvirus
 Arabis mosaic nepovirus
 
+18
+
 Maculatura clorotica fogliare del
 melo
 Mosaico del melo
@@ -1472,11 +1439,9 @@ Mosaico dell’Arabis
 0
 0
 
-19
-
 916.151.2
 
-Agricoltura
+Piante da frutto e di vite
 
 Numero di piante
 contaminate in %
@@ -1578,7 +1543,6 @@ Operophthera brumata
 Capnodis tenebrionis
 Aculus spp.
 Phyllocoptes spp.
-20
 
 Anarsia dei fruttiferi
 Cocciniglia grigia
@@ -1604,10 +1568,11 @@ Eriofidi
 1
 3
 3
+19
 
 916.151.2
 
-Piante da frutto e di vite
+Agricoltura
 
 Numero di piante
 contaminate in %
@@ -1702,6 +1667,7 @@ Eulecanium spp.
 Lepidosaphes ulmi
 Quadraspidiotus spp.
 Synanthedon myopaeformis
+20
 
 Anarsia dei fruttiferi
 Afide lanigero
@@ -1723,11 +1689,10 @@ Sesia del melo
 3
 0
 1
-21
 
 916.151.2
 
-Agricoltura
+Piante da frutto e di vite
 
 Numero di piante
 contaminate in %
@@ -1824,7 +1789,6 @@ Taphrina deformans
 Verticillium spp.
 Eutypa spp.
 Monilia spp.
-22
 
 Marciume radicale
 Mal del piombo
@@ -1843,10 +1807,11 @@ Moniliosi
 0
 0
 3
+21
 
 916.151.2
 
-Piante da frutto e di vite
+Agricoltura
 
 Numero di piante
 contaminate in %
@@ -1919,13 +1884,13 @@ Rhizoctonia fragariae
 Mycosphaerelle fragariae
 Diplocarpon earliana
 
-23
+22
 
 916.151.2
 
-Agricoltura
+Piante da frutto e di vite
 
-Allegato 322
+Allegato 323
 (art. 5–7, 17, 22)
 
 Esigenze richieste per la commercializzazione del materiale
@@ -1935,8 +1900,8 @@ di moltiplicazione e delle piante certificati (s.l.)
 Esigenze fitosanitarie
 a.
 
-Il materiale di moltiplicazione e le piante devono essere indenni dagli organismi nocivi menzionati nell’allegato 1 dell’ordinanza del 5 marzo 196223
-sulla protezione dei vegetali e nell’ordinanza del DFE del 25 gennaio 198224
+Il materiale di moltiplicazione e le piante devono essere indenni dagli organismi nocivi menzionati nell’allegato 1 dell’ordinanza del 5 marzo 196224
+sulla protezione dei vegetali e nell’ordinanza del DFE del 25 gennaio 198225
 concernente l’obbligo di segnalare i fitofagi e le malattie di pericolo generale.
 
 b.
@@ -1971,12 +1936,10 @@ punto di innesto devono raggiungere almeno le dimensioni seguenti:
 
 Pianta di 1 anno innestata a tavolino
 
-22
 23
-
 24
 
-24
+25
 
 altezza
 
@@ -1996,9 +1959,11 @@ Aggiornato dal n. II dell’O del DFE del 2 nov. 2006, in vigore dal 1° gen. 20
 (RS 916.20).
 [RU 1982 151, 1983 1333, 1989 346, 1996 101, 1999 407. RU 2001 1191 art. 50].
 
+23
+
 916.151.2
 
-Piante da frutto e di vite
+Agricoltura
 
 Pianta di 2 anni innestata a tavolino
 Pianta di 1 anno innestata a gemma
@@ -2097,18 +2062,16 @@ Nel caso di piante innestate di 1 anno, il numero minimo di rami anticipati è
 di 3 ad eccezione delle varietà per le quali la formazione di germogli precoci
 non è possibile come nel caso della varietà Fellenberg.
 
-25
+24
+
+Piante da frutto e di vite
 
 916.151.2
-
-Agricoltura
 
 Nel caso di albicocchi di 1 anno, non è posta alcuna esigenza per quanto
 riguarda i rami anticipati.
 
 3
-
-26
 
 Altre esigenze
 a.
@@ -2124,10 +2087,13 @@ c.
 
 All’atto della commercializzazione di materiale di moltiplicazione o di piante con radici nude, le radici devono essere esenti da resti di terra.
 
-Piante da frutto e di vite
+25
 
 916.151.2
-Allegato 425
+
+Agricoltura
+
+Allegato 426
 (art. 21)
 
 Esigenze relative all’imballaggio di materiale di moltiplicazione
@@ -2141,7 +2107,9 @@ Portainnesti
 Marze per innesti certificati
 Piante
 
-25
+26
+
+26
 
 Numero di pezzi
 per imballaggio
@@ -2153,13 +2121,10 @@ per imballaggio
 Aggiornato dal n. II dell’O del DFE del 2 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5189).
 
-27
+Piante da frutto e di vite
 
 916.151.2
-
-Agricoltura
-
-Allegato 526
+Allegato 527
 (art. 23)
 
 Esigenze relative all’etichettatura
@@ -2216,11 +2181,17 @@ quantità;
 m. categoria;
 n.
 
-26
-
-28
+27
 
 menzione «v.f.».
 
 Aggiornato dal n. II dell’O del DFE del 2 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5189).
+
+27
+
+916.151.2
+
+28
+
+Agricoltura
