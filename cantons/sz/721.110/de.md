@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "721.110"
 title: "Verordnung über den Biotopschutz und den ökologischen Ausgleich"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/83459/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/83460/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16900"
 format: "pdf-layout"
 ---
@@ -13,9 +13,9 @@ format: "pdf-layout"
 
 (Vom 24. September 1992)
 
-Der Kantonsrat des Kantons Schwyz,
+Der Kantonsrat des Kantons Schwyz,[^2]
 
-gestützt auf § 67 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 14. September 1978,[^2] in Ausführung der Art. 18, 18a Abs. 2, 18b, 22 und 25 Abs. 2 des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli 1966,[^3] der Art. 24, 27 Abs. 2 und 29 der Verordnung über Bewirtschaftungsbeiträge an die Landwirtschaft für erschwerte Produktionsbedingungen und ökologische Leistungen (Verordnung Bewirtschaftungsbeiträge) vom 20. Dezember 1989,[^4] nach Einsicht in Bericht und Vorlage des Regierungsrates,
+gestützt auf § 67 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 14. September 1978, in Ausführung der Art. 18, 18a Abs. 2, 18b, 22 und 25 Abs. 2 des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli 1966, nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
 
@@ -111,7 +111,7 @@ Die Abgeltung bildet Gegenstand von verwaltungsrechtlichen Verträgen zwischen d
 
 <sup>3</sup> Beitragsberechtigt ist diejenige natürliche oder juristische Person oder Personengesamtheit, die das Land auf eigene Rechnung und Gefahr bewirtschaftet.
 
-###### § 14[^5] b) Beitragshöhe und -festsetzung für Streue- und Trockenstandorte
+###### § 14[^3] b) Beitragshöhe und -festsetzung für Streue- und Trockenstandorte
 
 <sup>1</sup> Der maximale Bewirtschaftungsbeitrag für Streue- und Trockenstandorte wird vom Regierungsrat festgelegt und ist periodisch der Teuerung anzupassen.
 
@@ -123,9 +123,9 @@ Die Abgeltung bildet Gegenstand von verwaltungsrechtlichen Verträgen zwischen d
 
 <sup>1</sup> Die Bewirtschaftungsbeiträge für die übrigen Objekte des Biotopschutzes und des ökologischen Ausgleichs werden in der Vollzugsverordnung des Regierungsrates festgesetzt.
 
-<sup>2</sup> Im übrigen gilt § 14 sinngemäss.
+<sup>2</sup> Im Übrigen gilt § 14 sinngemäss.
 
-###### § 16[^6] d) Fälligkeit, Kürzung
+###### § 16[^4] d) Fälligkeit, Kürzung
 
 <sup>1</sup> Die Beiträge werden den beitragsberechtigten Bewirtschaftern jährlich Ende Dezember ausbezahlt.
 
@@ -137,15 +137,13 @@ Die Abgeltung bildet Gegenstand von verwaltungsrechtlichen Verträgen zwischen d
 
 <sup>2</sup> Umfang der Pflegemassnahmen sowie Beitragshöhe bilden Gegenstand von verwaltungsrechtlichen Verträgen zwischen dem zuständigen Departement und den für die Durchführung der Pflegemassnahmen Verantwortlichen.
 
-###### § 18[^7] 4. Anrechnung anderer Beiträge
+###### § 18[^5] 4. Anrechnung anderer Beiträge
 
 Bewirtschaftungsbeiträge und Abgeltungen werden zusätzlich zu den Beiträgen nach der Landwirtschaftsgesetzgebung ausgerichtet.
 
-###### § 19 5. Kommunale Abgeltungen und Bewirtschaftungsbeiträge
+###### § 19[^6] 5. Kommunale Abgeltungen und Bewirtschaftungsbeiträge
 
-<sup>1</sup> Die Gemeinden richten nach den Grundsätzen der §§ 10-18 dieser Verordnung für kommunal geschützte Biotope und Planungszonen gemäss § 14 des Planungs- und Baugesetzes Abgeltungen und Bewirtschaftungsbeiträge aus. Vorhandene Ansätze und Richtlinien des Kantons sind für die Festsetzung der Höhe verbindlich.
-
-<sup>2</sup> Soweit eine Gemeinde Bundesbeiträge gemäss Art. 22 der «Verordnung Bewirtschaftungsbeiträge» geltend macht oder sie Leistungen des direkten Finanzausgleichs beansprucht, sind die kommunalen Ansätze vom zuständigen Departement zu genehmigen.
+Die Gemeinden richten nach den Grundsätzen der §§ 10-18 dieser Verordnung für kommunal geschützte Biotope und Planungszonen gemäss § 14 des Planungs- und Baugesetzes Abgeltungen und Bewirtschaftungsbeiträge aus. Vorhandene Ansätze und Richtlinien des Kantons sind für die Festsetzung der Höhe verbindlich.
 
 # IV. Finanzierung
 
@@ -156,6 +154,12 @@ Bewirtschaftungsbeiträge und Abgeltungen werden zusätzlich zu den Beiträgen n
 <sup>2</sup> Die Gemeinde trägt die Kosten für die kommunalen Schutz- und Unterhaltsmassnahmen.
 
 <sup>3</sup> Die Gemeinde trägt die Kosten des ökologischen Ausgleichs und kann sie Dritten übertragen.
+
+###### § 20a[^7] Programmvereinbarungen
+
+<sup>1</sup> Für die Massnahmen im Natur- und Landschaftsschutz kann der Regierungsrat Programmvereinbarungen mit dem Bund abschliessen.
+
+<sup>2</sup> Die Beiträge für die kommunalen Schutz- und Pflegemassnahmen richten sich nach den Programmvereinbarungen zwischen Bund und Kanton. Die Zuteilung der Beiträge an die Gemeinden wird in der Vollzugsverordnung des Regierungsrates festgelegt.
 
 # V. Schluss- und Übergangsbestimmungen
 
@@ -214,12 +218,12 @@ Verordnung betreffend den Natur- und Heimatschutz und die Erhaltung von Altertü
 
 <sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^9]
 
-[^1]: GS 18-257 mit Änderung vom 17. April 2002 (Verordnung zur Öko-Qualitätsverordnung, Abl 2002 706).
-[^2]: SRSZ 210.100.
-[^3]: SR 451.
-[^4]: SR 910.21.
-[^5]: Abs. 1 und 2 in der Fassung vom 17. April 2002.
-[^6]: Abs. 1 in der Fassung vom 17. April 2002.
-[^7]: Fassung vom 17. April 2002; bisheriger Abs. 2 aufgehoben.
+[^1]: GS 18-257 mit Änderungen vom 17. April 2002 (Verordnung zur Öko-Qualitätsverordnung, GS 20-212) und vom 28. März 2007 (Umsetzung NFA, GS 21-115i).
+[^2]: Ingress in der Fassung vom 28. März 2007.
+[^3]: Abs. 1 und 2 in der Fassung vom 17. April 2002.
+[^4]: Abs. 1 in der Fassung vom 17. April 2002.
+[^5]: Fassung vom 17. April 2002; bisheriger Abs. 2 aufgehoben.
+[^6]: Abs. 2 am 28. März 2007 aufgehoben.
+[^7]: Neu eingefügt am 28. März 2007.
 [^8]: SRSZ 720.110.
-[^9]: 15. Dezember 1992 (Abl 1992 1527); Änderung vom 17. April 2002 am 1. Januar 2002 (Abl 2002 956).
+[^9]: 15. Dezember 1992 (Abl 1992 1527). Inkrafttreten der Änderungen: vom 17. April 2002 am 1. Januar 2002 (Abl 2002 956) und vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398).
