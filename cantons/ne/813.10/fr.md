@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "813.10"
 title: "Loi sur l'emploi et l'assurance-chômage"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/62121/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/62123/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11742"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur l'emploi et l'assurance-chômage (LEmpl)
 
 Etat au
 er
-1 janvier 2007
+1 janvier 2008
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 5, 8, 13, 26, 27 et 34 de la Constitution de la République et
@@ -286,7 +286,6 @@ de l'observation du
 marché du travail les mesures appropriées pour lutter contre les situations de sous-enchère dans
 
 les conditions de travail.
-
 2
 
 La commission peut également être saisie de questions relevant de la lutte
@@ -714,6 +713,7 @@ demandeurs d'emploi;
 b) le subventionnement de programmes de premier emploi, de stages en
 entreprises et de semestres de motivation à l'attention des jeunes
 demandeurs d'emploi;
+
 9
 
 813.10
@@ -1171,31 +1171,38 @@ Voies de droit en
 matière
 d'assurancechômage
 
-Art. 73 1Sous réserve des dérogations prévues par la LACI, les décisions en
-matière d'assurance-chômage rendues par le service de l'emploi, la CCNAC et
-les autres caisses de chômage peuvent faire l'objet d'une opposition écrite
-dans les 30 jours dès leur notification.
-2
+Art. 7317) 1Sous réserve des dérogations prévues par la LACI, les décisions
+en matière d'assurance-chômage rendues par le service de l'emploi, la
+CCNAC et les autres caisses de chômage peuvent faire l'objet d'une
+opposition écrite dans les 30 jours dès leur notification.
+17)
 
-Les décisions sur opposition et celles contre lesquelles la voie de l'opposition
-n'est pas ouverte peuvent faire l'objet d'un recours dans les 30 jours dès leur
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
+
 15
 
 813.10
-notification auprès du département, puis, dans le même délai, auprès du
-Tribunal administratif.
+2
+
+Les décisions sur opposition peuvent faire l'objet d'un recours dans les 30
+jours dès leur notification auprès du Tribunal administratif.
 3
 
+Les décisions contre lesquelles la voie de l'opposition n'est pas ouverte
+peuvent faire l'objet d'un recours dans les 30 jours dès leur notification auprès
+du Tribunal administratif; s'il s'agit de décisions incidentes, le délai de recours
+est de 10 jours.
+4
+
 La LPGA et la loi sur la procédure et la juridiction administratives (LPJA), du
-27 juin 197917), s'appliquent pour le surplus.
+27 juin 197918), s'appliquent pour le surplus.
 Voies de droit
 dans les autres
 domaines
 
-Art. 74 1Les autres décisions du service de l'emploi et de la CCNAC, ainsi
-que les décisions du service des étrangers, peuvent faire l'objet d'un recours
-dans les 30 jours auprès du département, puis, dans le même délai, auprès du
-Tribunal administratif.
+Art. 7419) 1Les autres décisions du service de l'emploi et de la CCNAC, ainsi
+que les décisions du service des migrations, peuvent faire l'objet d'un recours
+auprès du département, puis auprès du Tribunal administratif.
 2
 
 La procédure en matière de mesures cantonales d'intégration professionnelle
@@ -1210,7 +1217,7 @@ Dispositions pénales
 Dispositions
 pénales
 
-Art. 7518) 1Sous réserve de dispositions de la législation fédérale, celui qui, en
+Art. 7520) 1Sous réserve de dispositions de la législation fédérale, celui qui, en
 violation des dispositions de la présente loi,
 a) étant astreint à donner des renseignements ou à produire des documents,
 en fournit sciemment de faux ou d'incomplets, ou refuse d'en fournir;
@@ -1241,13 +1248,15 @@ représentant de ses obligations envers les personnes chargées du contrôle du
 marché de l'emploi ou pour faire cesser l'empêchement répond
 personnellement de cette infraction.
 
-17)
 18)
 
-16
-
 RSN 152.130
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
+20)
 Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+19)
+
+16
 
 813.10
 CHAPITRE 8
@@ -1260,13 +1269,13 @@ juridiction
 administratives
 
 Art. 76 La loi sur la procédure et la juridiction administratives (LPJA), du 27
-juin 197919), est modifiée comme suit:
+juin 197921), est modifiée comme suit:
 Art. 31, let. c
 Abrogé
 
 b) loi d'introduction Art. 77 La loi d'introduction de la loi fédérale sur le travail dans l'industrie,
 de la loi
-l'artisanat et le commerce, du 22 février 196620), est modifiée comme suit:
+l'artisanat et le commerce, du 22 février 196622), est modifiée comme suit:
 fédérale sur le
 travail dans
 Art. 4
@@ -1277,16 +1286,16 @@ commerce
 Abrogation
 
 Art. 78 Sont abrogés:
-a) la loi concernant le marché du travail, le service de l'emploi, l'assurancechômage et les mesures de crise, du 30 septembre 199621);
+a) la loi concernant le marché du travail, le service de l'emploi, l'assurancechômage et les mesures de crise, du 30 septembre 199623);
 b) le décret concernant le contrôle du marché cantonal de l'emploi, du
-24 octobre 200022);
-c) la loi concernant les contrats collectifs de travail, du 17 mai 193923);
+24 octobre 200024);
+c) la loi concernant les contrats collectifs de travail, du 17 mai 193925);
 d) le décret concernant le financement des mesures de crise destinées à lutter
 contre le chômage et à apporter un soutien aux personnes physiques
-victimes du chômage, du 25 mars 199224);
+victimes du chômage, du 25 mars 199226);
 e) le décret chargeant le Conseil d'Etat d'exécuter les dispositions de la loi
 fédérale permettant d'étendre le champ d'application de la convention
-collective de travail du 28 septembre 1956, du 15 avril 196925).
+collective de travail du 28 septembre 1956, du 15 avril 196927).
 
 Référendum et
 entrée en vigueur
@@ -1308,21 +1317,21 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 30 août 2004.
 L'entrée en vigueur est fixée avec effet au 1er septembre 2004.
 
-19)
+21)
 
 RSN 152.130
 RSN 811.10
-21)
-FO 1996 N° 75
-22)
-FO 2000 N° 84
 23)
-RLN I 734
+FO 1996 N° 75
 24)
-RLN XVI 394
+FO 2000 N° 84
 25)
+RLN I 734
+26)
+RLN XVI 394
+27)
 RLN IV 251
-20)
+22)
 
 17
 
@@ -1536,7 +1545,9 @@ a) répartition entre l'Etat et les communes ..........
 60
 61
 62
+
 63
+
 19
 
 813.10
