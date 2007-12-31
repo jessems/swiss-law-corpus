@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "211.2.1"
 title: "Zivilstandsgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/18648/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/18650/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4354"
 format: "pdf"
 ---
@@ -118,7 +118,7 @@ den Amtssitz des Zivilstandsamtes.
 
 Art. 9
 Ernennung von Zivilstandsbeamtinnen und Zivilstandsbeamten
-1 Der Staatsrat ernennt für jeden Zivilstandskreis eine oder mehrere
+Der Staatsrat ernennt für jeden Zivilstandskreis eine oder mehrere
 Personen als Zivilstandsbeamtinnen oder -beamte sowie eine oder mehrere
 Personen für deren Stellvertretung.
 2 Sobald sie vereidigt sind, können die Zivilstandsbeamtinnen und
@@ -127,12 +127,17 @@ Personen für deren Stellvertretung.
 sowie ihre Stellvertreterinnen und Stellvertreter in der Amtsführung
 verhindert sind, bezeichnet das Amt eine ausserordentliche Stellvertreterin
 oder einen ausserordentlichen Stellvertreter.
+1
+
 Art. 10
 Voraussetzungen für die Ernennung
-1 Zur Zivilstandsbeamtin oder zum Zivilstandsbeamten kann ernannt
+Zur Zivilstandsbeamtin oder zum Zivilstandsbeamten kann ernannt
 werden, wer die im Bundesrecht festgelegten Voraussetzungen erfüllt und
 über ein eidgenössisches Fähigkeitszeugnis für kaufmännische Angestellte
 oder eine als gleichwertig anerkannte Ausbildung verfügt.
+
+1
+
 3
 
 Zivilstandsgesetz
@@ -143,7 +148,6 @@ Zivilstandsgesetz
 
 Prüfung für den eidgenössischen Fachausweis für Zivilstandsbeamtinnen
 und -beamte abzulegen.
-
 3. Zivilstandsämter
 Art. 11
 Leitung
@@ -151,10 +155,13 @@ Eine Zivilstandsbeamtin oder ein Zivilstandsbeamter des Amtskreises, für
 den sie oder er ernannt wurde, wird mit der administrativen Leitung des
 Zivilstandsamtes beauftragt.
 Art. 12
+
 Lokale für Trauungen und die Eintragung von Partnerschaften
+
 1 Trauungen und Eintragungen von Partnerschaften finden grundsätzlich
+
 im Lokal des gewählten Zivilstandsamtes statt.
-2 Trauungen und Eintragungen von Partnerschaften können auch in
+Trauungen und Eintragungen von Partnerschaften können auch in
 anderen offiziellen Lokalen, die auf den Vorschlag einer Gemeinde hin
 vom Amt zuvor gutgeheissen worden sind, stattfinden. Für die Kosten
 dieser Lokale kommen deren Eigentümer auf. Diese können von den
@@ -163,6 +170,8 @@ Benutzungsgebühr erheben.
 3 Trauungen und Eintragungen von Partnerschaften können unter den im
 Ausführungsreglement festgelegten Bedingungen an einem anderen Ort als
 in einem offiziellen Lokal stattfinden.
+2
+
 3. KAPITEL
 Personal
 1. Im Allgemeinen
@@ -204,14 +213,16 @@ Disziplinarmassnahmen können nur nach einer Untersuchung
 ausgesprochen werden, die innerhalb von 6 Monaten nach Entdeckung des
 Vergehens eröffnet worden sein muss.
 2 Die Untersuchung wird von der Direktion eröffnet und geführt.
-
 Art. 17
 b) Eröffnung der Untersuchung
 Die Eröffnung der Disziplinaruntersuchung wird der betroffenen Person
 schriftlich unter Angabe des ihr vorgeworfenen Vergehens mitgeteilt.
 Art. 18
+
 c) Untersuchung
+
 1 Die Direktion hört die betroffene Person an, gibt ihr Gelegenheit, zu den
+
 Vorwürfen Stellung zu nehmen, und nimmt die rechtserheblichen Beweise
 auf.
 2 Lässt sich der Tatbestand nicht anders aufklären, so kann die Direktion
@@ -248,8 +259,11 @@ verweigert, so darf dieses zu ihrem Nachteil nur benützt werden, wenn die
 zuständige Behörde ihr den wesentlichen Inhalt mitgeteilt und ihr
 Gelegenheit gegeben hat, sich dazu zu äussern.
 Art. 20
+
 b) Rechtfertigungsschrift und zusätzliche Untersuchung
+
 1 Die betroffene Person kann innert 30 Tagen nach Erhalt der Mitteilung
+
 über den Abschluss der Untersuchung eine Rechtfertigungsschrift an die
 Disziplinarbehörde richten oder eine zusätzliche Untersuchung verlangen.
 2 Wenn die Disziplinarbehörde dem Antrag auf eine zusätzliche
@@ -261,7 +275,7 @@ Die Disziplinarverfügung ist schriftlich unter Angabe der Gründe zu
 eröffnen.
 Art. 22
 Verjährung
-1 Das Recht, eine Disziplinarmassnahme zu verfügen, verjährt nach 18
+Das Recht, eine Disziplinarmassnahme zu verfügen, verjährt nach 18
 Monaten seit der Eröffnung der Untersuchung.
 2 Diese Frist steht still während der Dauer eines Strafverfahrens sowie
 während eines Beschwerdeverfahrens gegen die Disziplinarverfügung.
@@ -270,6 +284,7 @@ nach 5 Jahren seit der Begehung der vorgeworfenen Verfehlung.
 4
 Ist vor Ablauf der Verjährungsfrist eine erstinstanzliche
 Disziplinarverfügung ergangen, so tritt die Verjährung nicht mehr ein.
+1
 
 6
 
@@ -294,8 +309,11 @@ verursachten Auslagen, namentlich die Honorare für Drittpersonen, die
 Übersetzungs- und Veröffentlichungskosten sowie die Fahrkosten und
 Mahlzeitenvergütungen.
 Art. 25
+
 Parteientschädigung
+
 1 Ergibt die Untersuchung keine Verfehlung von Dienstpflichten und gab
+
 die betroffene Person weder durch ihr Verschulden noch durch ihre
 Leichtfertigkeit Anlass zur Untersuchung, so hat sie Anspruch auf eine
 Entschädigung der Kosten, die für die Wahrung ihrer Interessen nötig
@@ -333,12 +351,17 @@ Der Staatsrat kann vorsehen, dass Fälle mit Auslandbezug der Direktion
 oder dem Amt zur Prüfung unterbreitet werden.
 Art. 30
 Findelkind
-1 Wer ein Kind unbekannter Abstammung findet, muss die Direktion
+Wer ein Kind unbekannter Abstammung findet, muss die Direktion
 benachrichtigen.
 2 Diese Behörde geht nach den Bestimmungen des Bundesrechts vor.
+1
+
 Art. 31
+
 Bestattung, Kremation oder Leichentransport
+
 1 Der Oberamtmann kann ausnahmsweise bewilligen, dass eine Leiche vor
+
 der Anzeige des Todes oder des Leichenfundes bestattet, kremiert oder
 transportiert wird.
 2 Die Untersuchungsrichterin oder der Untersuchungsrichter verfügt über
@@ -352,9 +375,12 @@ Aufbewahrung von Belegen.
 Haftpflicht
 Art. 33
 Zuständige Behörde und Verfahren
-1 Das Verwaltungsgericht ist zuständig für die Beurteilung von
+Das Kantonsgericht ist zuständig für die Beurteilung
 Haftpflichtansprüchen nach Artikel 46 ZGB.
 2 Bei diesen Forderungen wird das Klageverfahren angewendet.
+1
+
+von
 
 8
 
@@ -380,9 +406,8 @@ Rechtsmittel
 1 Gegen die Entscheide von Zivilstandsbeamtinnen und -beamten,
 kantonalen Zivilstandsbeamtinnen und -beamten sowie des Amts kann bei
 der Direktion Beschwerde geführt werden.
-2
-Die von der Direktion gefällten Entscheide können beim
-Verwaltungsgericht mit Beschwerde angefochten werden.
+2 Die von der Direktion gefällten Entscheide können beim Kantonsgericht
+mit Beschwerde angefochten werden.
 Art. 37
 
 Zusammenarbeit mit anderen Behörden
@@ -433,6 +458,7 @@ Art. 39
 Übertretungen
 Die im Bundesrecht genannten Übertretungen
 Strafprozessordnung verfolgt und beurteilt.
+Art. 40
 
 werden
 
@@ -440,9 +466,10 @@ nach
 
 der
 
-Art. 40
 Anzeigepflicht
+
 1 Die Zivilstandsbeamtinnen und -beamten teilen der Direktion mit, wenn
+
 ihnen in Ausübung ihrer Tätigkeit Übertretungen bekannt werden oder
 wenn sie konkrete Verdachtsgründe dafür haben, dass eine solche
 Übertretung begangen wurde.
