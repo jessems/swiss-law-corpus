@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.130"
 title: "Loi sur la procédure et la juridiction administratives"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/58437/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/58439/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11050"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur la procédure et la juridiction administratives (LPJA)
 
 Etat au
 er
-1 janvier 2007
+1 janvier 2008
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat et de la commission législative,
@@ -152,7 +152,6 @@ L'autorité examine d'office sa compétence.
 
 La compétence ne peut pas être créée par accord entre l'autorité et les
 parties.
-
 II. Transmission
 de l'affaire et
 échange de
@@ -295,6 +294,7 @@ Art. 197) Le refus de témoigner ou de produire des documents est passible de
 l'amende.
 5)
 6)
+
 7)
 
 4
@@ -538,11 +538,11 @@ RSN 152.510
 e) le refus de statuer ou le retard important pris par une autorité.
 E. Délais
 
-Art. 34
+Art. 3417)
 
 1
 
-Le délai de recours est de vingt jours.
+Le délai de recours est de trente jours.
 
 2
 
@@ -556,8 +556,8 @@ F. Procédure
 I. Mémoire de
 recours
 
-Art. 35 1Le mémoire de recours est adressé en deux exemplaires à l'autorité
-compétente. Il porte la signature du recourant ou de son mandataire.
+Art. 3518) 1Le mémoire de recours est adressé en deux exemplaires à
+l'autorité compétente. Il porte la signature du recourant ou de son mandataire.
 2
 
 Il indique:
@@ -566,6 +566,10 @@ a) la décision attaquée;
 b) les motifs;
 c) les conclusions;
 d) les moyens de preuves éventuels.
+³Si le mémoire de recours n’est pas conforme à l’alinéa 2, l’autorité
+compétente impartit un délai convenable au recourant pour combler les
+lacunes, en l’avertissant qu’en cas d’inobservation le recours sera déclaré
+irrecevable.
 II. Déclaration de
 recours
 
@@ -585,10 +589,10 @@ est attaquée et, le cas échéant, aux autres parties et intéressés.
 IV. Observations
 sur recours
 
-Art. 38 1Les observations sur le recours doivent être communiquées dans un
-délai de vingt jours. Passé ce délai, l'autorité dont la décision est attaquée, les
-autres parties et intéressés, sont réputés avoir renoncé à faire des
-observations.
+Art. 3819) 1Les observations sur le recours doivent être communiquées dans
+le délai fixé par l'autorité. Passé ce délai, l'autorité dont la décision est
+attaquée, les autres parties et intéressés, sont réputés avoir renoncé à faire
+des observations.
 2
 
 L'autorité de recours peut, en tout temps, ordonner un nouvel échange
@@ -618,6 +622,17 @@ Le recours a un effet suspensif.
 
 Il en est toutefois dépourvu:
 
+17)
+
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
+19)
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
+18)
+
+8
+
+152.130
 a) si la décision attaquée le prévoit en raison d'un intérêt public important;
 b) si l'autorité de recours le décide, d'office ou sur requête, en raison de
 l'intérêt public.
@@ -629,10 +644,6 @@ La décision supprimant ou retirant l'effet suspensif doit être motivée.
 
 L'effet suspensif ne peut pas être retiré aux recours dirigés contre une
 décision portant sur une prestation en argent.
-
-8
-
-152.130
 III. Mesures
 provisionnelles
 
@@ -657,17 +668,16 @@ de celui-ci.
 H. Pouvoir
 d'examen
 
-Art. 43 1L'autorité de recours n'est pas liée par les motifs invoqués à l'appui
+Art. 4320) 1L'autorité de recours n'est pas liée par les motifs invoqués à l'appui
 du recours.
 2
 
 Les constatations de l'état de fait ne lient pas l'autorité de recours.
 
-3
-
-L'autorité de recours peut, si un intérêt public important l'exige, s'écarter des
-conclusions des parties après les en avoir informées et leur avoir fixé un délai
-pour se déterminer.
+³L’autorité de recours n’est pas liée par les conclusions des parties; elle peut
+réformer au détriment du recourant, la décision attaquée ou accorder plus que
+le recourant n’avait demandé; elle doit cependant donner aux parties
+l’occasion de se prononcer ou de retirer le recours.
 I. Décision sur le
 recours
 
@@ -684,8 +694,9 @@ de recours.
 J. Demande en
 interprétation
 
-Art. 45 1A la demande d'une partie, l'autorité de recours interprète sa décision
-lorsqu'elle contient des obscurités ou des contradictions dans le dispositif.
+Art. 4521) 1A la demande d'une partie, l'autorité de recours interprète sa
+décision lorsqu'elle contient des obscurités ou des contradictions dans le
+dispositif ou entre le dispositif et les motifs.
 2
 
 Un nouveau délai de recours commence à courir dès l'interprétation.
@@ -695,22 +706,24 @@ Un nouveau délai de recours commence à courir dès l'interprétation.
 L'autorité de recours peut rectifier en tout temps les erreurs de rédaction,
 fautes de calculs ou autres inadvertances qui n'ont pas d'influence sur le
 dispositif ni sur le contenu essentiel des considérants.
-K. Assistance
+20)
+21)
 
-Art. 4617) Les administrés ont droit à l'assistance administrative aux
-conditions prévues par la législation cantonale.
-
-17)
-
-Teneur selon L du 27 juin 2006 (FO 2006 N° 50) avec effet au 1er janvier 2007
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
 
 9
 
 152.130
+K. Assistance
+
+Art. 4622) Les administrés ont droit à l'assistance administrative aux
+conditions prévues par la législation cantonale.
+
 L. Frais et dépens
 I. Frais
 
-Art. 4718) 1En principe et sous réserve des dispositions contraires du droit
+Art. 4723) 1En principe et sous réserve des dispositions contraires du droit
 fédéral, la partie qui succombe est condamnée au paiement des frais de
 procédure.
 2
@@ -759,7 +772,7 @@ recours
 B. Représentation
 et assistance
 
-Art. 5119) 1Lorsqu'une partie se fait assister ou représenter devant le Tribunal
+Art. 5124) 1Lorsqu'une partie se fait assister ou représenter devant le Tribunal
 administratif, le mandataire doit être choisi parmi les avocats autorisés à
 plaider dans le canton.
 2
@@ -775,25 +788,25 @@ d'écritures ni débats, un recours manifestement irrecevable.
 
 Il peut en faire de même si le recourant, dûment averti, ne verse pas dans le
 délai imparti l'avance de frais qui lui est demandée.
-D. Admininistration des
-preuves
 
-Art. 5320) 1Les règles générales de la présente loi sont applicables à
-l'administration des preuves devant le Tribunal administratif. Les dispositions
-du code de procédure civile sont en outre applicables à titre supplétif.
+22)
 
-18)
-
+Teneur selon L du 27 juin 2006 (FO 2006 N° 50) avec effet au 1er janvier 2007
 Teneur selon L du 2 février 1999 (RSN 161.3) avec effet au 1er janvier 2000 et L du 2
 décembre 2003 (FO 2003 N° 95)
-19)
+24)
 Teneur selon L du 30 septembre 1991 (RLN XVI 72) avec effet au 1er avril 1992
-20)
-Teneur selon L du 30 septembre 1991 (RLN XVI 72) avec effet au 1er avril 1992
+23)
 
 10
 
 152.130
+D. Admininistration des
+preuves
+
+Art. 5325) 1Les règles générales de la présente loi sont applicables à
+l'administration des preuves devant le Tribunal administratif. Les dispositions
+du code de procédure civile sont en outre applicables à titre supplétif.
 2
 
 Le Tribunal administratif peut déléguer l'administration des preuves à l'un de
@@ -820,8 +833,8 @@ Le huis clos peut être prononcé si des intérêts privés ou publics important
 l'exigent.
 F. Jugement
 
-Art. 56 1Le Tribunal administratif rend un jugement motivé et le notifie aux
-parties.
+Art. 5626) ¹Le Tribunal administratif statue sur la cause sans délibérations ni
+prononcé publics. Il rend un jugement motivé et le notifie aux parties.
 2
 
 S'il annule la décision attaquée, il peut, soit statuer au fond, soit renvoyer la
@@ -857,19 +870,24 @@ L'action de droit administratif
 A. Principe
 I. Recevabilité
 
-Art. 5821) Le Tribunal administratif connaît en instance unique des actions
+Art. 5827) Le Tribunal administratif connaît en instance unique des actions
 fondées sur le droit administratif et portant sur:
-a) des prestations pécuniaires découlant des rapports de service des agents
-de l'Etat et des communes, y compris les prestations d'assurances;
-b) des prestations découlant de contrats de droit public;
-c) des cas d'enrichissement sans cause;
-21)
 
+25)
+
+Teneur selon L du 30 septembre 1991 (RLN XVI 72) avec effet au 1er avril 1992
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
+27)
 Teneur selon L du 19 mars 1990 (RLN XV 193) avec effet au 1er janvier 1991
+26)
 
 11
 
 152.130
+a) des prestations pécuniaires découlant des rapports de service des agents
+de l'Etat et des communes, y compris les prestations d'assurances;
+b) des prestations découlant de contrats de droit public;
+c) des cas d'enrichissement sans cause;
 d) des contestations d'ordre pécuniaire entre communes;
 e) des prestations d'assurances sociales;
 f) des contestations opposant les institutions de prévoyance, employeurs et
@@ -883,7 +901,7 @@ lorsque le demandeur peut faire valoir ses droits par la voie du recours.
 
 B. Procédure
 
-Art. 6022) 1L'action est introduite par une requête indiquant les motifs, les
+Art. 6028) 1L'action est introduite par une requête indiquant les motifs, les
 conclusions et les moyens de preuve éventuels.
 2
 
@@ -893,17 +911,18 @@ CHAPITRE 7
 Le Tribunal administratif
 A. Composition
 
-Art. 61 Le Tribunal administratif est composé de trois juges cantonaux
-désignés par le Grand Conseil au début de chaque période judiciaire.
+Art. 6129) ¹Le Tribunal administratif est composé de 4,5 postes de juge et
+comporte la Cour de droit public et la Cour des assurances sociales.
+²La Cour de droit public et la Cour des assurances sociales du Tribunal
+administratif statuent chacune dans la composition de 3 juges.
 
 B. Organisation
 
-Art. 6223) 1Le Tribunal administratif s'organise lui-même dans le cadre du
+Art. 6230) 1Le Tribunal administratif s'organise lui-même dans le cadre du
 Tribunal cantonal, conformément à la loi d'organisation judiciaire
 neuchâteloise.
-2
-
-Il dispose d'un suppléant désigné par le Grand Conseil.
+²Il édicte un règlement d’organisation qui fixe notamment la répartition des
+attributions entre la Cour de droit public et la Cour des assurances sociales.
 
 CHAPITRE 8
 Dispositions finales et transitoires
@@ -920,6 +939,19 @@ par la présente loi.
 
 Le Tribunal administratif est autorité supérieure ordinaire de recours dès ce
 moment.
+
+28)
+
+Teneur selon L du 19 mars 1990 (RLN XV 193) avec effet au 1er janvier 1991
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
+30)
+Teneur selon L du 20 juin 1994 avec effet au 1er janvier 1995 (FO 1994 No 50) et L du 7
+novembre 2007 (FO 2007 N° 86)
+29)
+
+12
+
+152.130
 B. Substitution du
 Tribunal
 administratif
@@ -939,15 +971,6 @@ Art. 65 Les compétences des autorités inférieures en matière de recours
 administratif subsistent dans la mesure où elles ne tranchent pas comme
 dernière instance cantonale.
 
-22)
-23)
-
-12
-
-Teneur selon L du 19 mars 1990 (RLN XV 193) avec effet au 1er janvier 1991
-Teneur selon L du 20 juin 1994 avec effet au 1er janvier 1995 (FO 1994 No 50)
-
-152.130
 D. Désaisissement Art. 66 1Les autorités anciennement compétentes ont un délai de six mois à
 des autorités
 compter de l'entrée en vigueur de la présente loi pour statuer sur les affaires
@@ -955,7 +978,6 @@ devenues
 incompétentes en cours. Passé ce délai, elles doivent les transmettre en l'état au Tribunal
 
 administratif.
-
 2
 
 Si l'administration des preuves n'a pas encore commencé, les affaires en
@@ -997,21 +1019,33 @@ administratives entrent simultanément en vigueur.
 Loi promulguée par le Conseil d'Etat le 16 novembre 1979, avec effet au 1er
 juillet 1980. L'article 67 de cette loi a été approuvé par le Conseil fédéral le 6
 juin 1980.
-Disposition transitoire à la modification du 2 décembre 200324)
+Disposition transitoire à la modification du 2 décembre 200331)
 Le nouveau droit s'applique à tous les recours adressés à l'autorité de recours
 après l'entrée en vigueur de la modification du 2 décembre 2003.
 
-Disposition transitoire à la modification du 30 août 200525)
+Disposition transitoire à la modification du 30 août 200532)
 Les recours pendants devant le Tribunal administratif au moment de l'entrée
 en vigueur de la nouvelle loi sont traités selon l'ancien droit.
 
-24)
-25)
+31)
+32)
 
 FO 2003 N° 95
 FO 2005 N° 70
 
 13
+
+152.130
+Disposition transitoire à la modification du 7 novembre 200733)
+Le nouveau délai de recours de trente jours est applicable aux recours dirigés
+contre des décisions rendues avant l'entrée en vigueur du nouveau droit si le
+délai de recours selon l'ancien droit n'est pas encore échu à cette date.
+
+33)
+
+14
+
+FO 2007 N° 86
 
 152.130
 TABLE DES MATIERES
@@ -1103,13 +1137,13 @@ I. Principe ....................................................................
 II. Recours contre les décisions incidentes .............................................
 III. Exception ............................................................................................
 IV. Irrecevabilité .......................................................................................
-14
 
 26
 26
 27
 28
 29
+15
 
 152.130
 B. Autorités de recours ............................................................................
@@ -1211,9 +1245,10 @@ Dispositions finales et transitoires
 A. Substitution du Tribunal administratif au Conseil d'Etat ......................
 B. Substitution du Tribunal administratif aux autres autorités .................
 
+16
+
 63
 64
-15
 
 152.130
 C. Compétences des autorités inférieures ..............................................
@@ -1222,10 +1257,10 @@ E. Suppression des autorités devenues incompétentes .........................
 F. Abrogation du droit antérieur ..............................................................
 G. Référendum, exécution et entrée en vigueur ......................................
 
-16
-
 65
 66
 67
 68
 69
+
+17
