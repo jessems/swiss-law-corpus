@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "110.200"
 title: "Gesetz über Einteilung des Kantons Graubünden in Bezirke und Kreise"
 lang: "rm"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/50578/rm"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/50584/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9558"
 format: "pdf"
 ---
@@ -66,8 +66,7 @@ il circul d'Avras cun la vischnanca d'Avras (Avers);
 
 il circul da la Tumleastga cun las vischnancas d'Almen (Almens), Farschno (Fürstenau), Giuvaulta
 (Rothenbrunnen), Pasqual (Paspels), Pratval, Roten (Rodels), Scharàns (Scharans), Sched (Scheid), Seglias
-(Sils i.D.), Tràn (Trans), Tumegl (Tumegl/Tomils) e Veulden (Feldis/
-Veulden);
+(Sils i.D.), Tràn (Trans), Tumegl (Tumegl/Tomils) e Veulden (Feldis/Veulden);
 
 3.
 
@@ -76,8 +75,9 @@ Valragn (Hinterrhein);
 
 4.
 
-il circul da Schons cun las vischnancas d'Andeer, Calantgil (Innerferrera), Casti-Vargistagn (Casti-Wergenstein),
-Clugén (Clugin), Donat (Donath) 5 , Farera (Ausserferrera), Lon (Lohn), Maton (Mathon), Pazen-Farden (PatzenFardün) 6 , Pignieu (Pignia), Runtgaglia (Rongellen) e Ziràn-Reschen (Zillis-Reischen);
+il circul da Schons cun las vischnancas d'Andeer, Calantgil (Innerferrera) 5 , Casti-Vargistagn (Casti-Wergenstein),
+Clugén (Clugin), Donat (Donath) 6 , Farera (Ausserferrera) 7 , Lon (Lohn), Maton (Mathon), Pazen-Farden
+(Patzen-Fardün) 8 , Pignieu (Pignia), Runtgaglia (Rongellen) e Ziràn-Reschen (Zillis-Reischen);
 
 5.
 
@@ -122,8 +122,8 @@ District da Landquart cumpigliond:
 
 1.
 
-il circul dals Tschintg Vitgs cun las vischnancas da Haldenstein, Igis, Mastrils, Says, Trimmis, Vaz sut (Untervaz) e
-Zizers;
+il circul dals Tschintg Vitgs cun las vischnancas da Haldenstein, Igis, Mastrils, Says 9 , Trimmis 10 , Vaz sut
+(Untervaz) e Zizers;
 
 2.
 
@@ -174,8 +174,8 @@ il circul da Churwalden cun las vischnancas da Churwalden, Malix, Parpan, Praden
 
 3.
 
-il circul dal Scanvetg cun las vischnancas d'Arosa, Calfreisen, Castiel, Langwies, Lüen, Maladers, Molinis, Pagig,
-Peist e St. Peter.
+il circul dal Scanvetg cun las vischnancas d'Arosa, Calfreisen, Castiel, Langwies, Lüen, Maladers, Molinis, Pagig 11 ,
+Peist e St. Peter 12 .
 
 X.
 
@@ -199,7 +199,7 @@ il circul da Küblis cun las vischnancas da Cunter en il Partenz (Conters i.P.),
 
 5.
 
-il circul da Luzein cun las vischnancas da Luzein, St. Antönien 7 e St. Antönien-Ascharina 8 ;
+il circul da Luzein cun las vischnancas da Luzein, St. Antönien 13 e St. Antönien-Ascharina 14 ;
 
 6.
 
@@ -207,7 +207,7 @@ il circul da Schiers cun las vischnancas da Grüsch e Schiers;
 
 7.
 
-il circul da Seewis cun las vischnancas da Fanas, Seewis 9 e Valzeina.
+il circul da Seewis cun las vischnancas da Fanas, Seewis 15 e Valzeina.
 
 XI.
 
@@ -225,8 +225,8 @@ Riein, Ruschein, Sagogn, Schluein, Schnaus, Sevgein, Valendau (Valendas) e Verso
 
 3.
 
-il circul da la Lumnezia cun las vischnancas da Camuns 10 , Cumbel, Degen, Duin (Duvin), Lumbrein, Morissen,
-S. Martin, Surcasti 11 , Surcuolm, Tersnaus 12 , Uors-Peiden 13 , Val S. Pieder (Vals), Vella, Vignogn e Vrin;
+il circul da la Lumnezia cun las vischnancas da Camuns 16 , Cumbel, Degen, Duin (Duvin), Lumbrein, Morissen,
+S. Martin, Surcasti 17 , Surcuolm, Tersnaus 18 , Uors-Peiden 19 , Val S. Pieder (Vals), Vella, Vignogn e Vrin;
 
 4.
 
@@ -243,7 +243,7 @@ Art.
 
 Midadas
 
-1 Las prescripziuns da la lescha da vischnancas dal chantun Grischun14 davart l'incorporaziun sco er davart la fixaziun e
+1 Las prescripziuns da la lescha da vischnancas dal chantun Grischun20 davart l'incorporaziun sco er davart la fixaziun e
 
 davart la midada da cunfins communals vegnan applitgadas confurm al senn per ils circuls che appartegnan al medem
 district.
@@ -269,7 +269,7 @@ Art.
 
 Aboliziun dal dretg vertent
 
-Cun l'entrada en vigur da questa lescha vegn abolida la lescha cun il medem num dal 1. d'avrigl 1851 15 .
+Cun l'entrada en vigur da questa lescha vegn abolida la lescha cun il medem num dal 1. d'avrigl 1851 21 .
 annotaziun finala
 1
 
@@ -291,9 +291,8 @@ Medel (Valragn) e Spleia han fusiunà a la vischnanca da Spleia; CCG dals 7 da d
 
 5
 
-Donat e Pazen-Farden han fusiunà a la vischnanca da Donat; CCG dals 26 da november 2002; M dals 17 da settember
-2002, 177; PCG 2002/2003, 700; ils nums locals tudestgs èn vegnids midads sco suonda: Patzen en Pazen e Fardün en
-Farden
+Farera e Calantgil han fusiunà a la vischnanca da Farera; CCG dals 3 da december 2007; M dals 14 d'avust 2007, 418;
+PCG 2007/2008, 349; entrà en vigur il 1. da schaner 2008
 
 6
 
@@ -303,39 +302,70 @@ Farden
 
 7
 
-St. Antönien e St. Antönien-Ascharina han fusiunà a la vischnanca da St. Antönien; CCG dal 1. da settember 2006; M
-dals 30 da matg 2006, 331; PCG 2006/2007, 272
+Farera e Calantgil han fusiunà a la vischnanca da Farera; CCG dals 3 da december 2007; M dals 14 d'avust 2007, 418;
+PCG 2007/2008, 349; entrà en vigur il 1. da schaner 2008
 
 8
 
-St. Antönien e St. Antönien-Ascharina han fusiunà a la vischnanca da St. Antönien; CCG dal 1. da settember 2006; M
-dals 30 da matg 2006, 331; PCG 2006/2007, 272
+Donat e Pazen-Farden han fusiunà a la vischnanca da Donat; CCG dals 26 da november 2002; M dals 17 da settember
+2002, 177; PCG 2002/2003, 700; ils nums locals tudestgs èn vegnids midads sco suonda: Patzen en Pazen e Fardün en
+Farden
 
 9
 
-Seewis en il Partenz (Seewis i.P.)
+Says e Trimmis han fusiunà a la vischnanca da Trimmis; CCG dals 3 da december 2007; M dals 14 d'avust 2007, 383;
+PCG 2007/2008, 344; entrà en vigur il 1. da schaner 2008
 
 10
+
+Says e Trimmis han fusiunà a la vischnanca da Trimmis; CCG dals 3 da december 2007; M dals 14 d'avust 2007, 383;
+PCG 2007/2008, 344; entrà en vigur il 1. da schaner 2008
+
+11
+
+Pagig e St. Peter han fusiunà a la vischnanca da St. Peter-Pagig; CCG dals 3 da december 2007; M dals 14 d'avust
+2007, 400; PCG 2007/2008, 348; entrà en vigur il 1. da schaner 2008
+
+12
+
+Pagig e St. Peter han fusiunà a la vischnanca da St. Peter-Pagig; CCG dals 3 da december 2007; M dals 14 d'avust
+2007, 400; PCG 2007/2008, 348; entrà en vigur il 1. da schaner 2008
+
+13
+
+St. Antönien e St. Antönien-Ascharina han fusiunà a la vischnanca da St. Antönien; CCG dal 1. da settember 2006; M
+dals 30 da matg 2006, 331; PCG 2006/2007, 272
+
+14
+
+St. Antönien e St. Antönien-Ascharina han fusiunà a la vischnanca da St. Antönien; CCG dal 1. da settember 2006; M
+dals 30 da matg 2006, 331; PCG 2006/2007, 272
+
+15
+
+Seewis en il Partenz (Seewis i.P.)
+
+16
 
 Camuns, Surcasti, Tersnaus ed Uors-Peiden han fusiunà a la vischnanca da Suraua; CCG dals 27 da november 2001;
 M dals 11 da settember 2001, 407; PCG 2001/2002, 434
 
-11
+17
 
 Camuns, Surcasti, Tersnaus ed Uors-Peiden han fusiunà a la vischnanca da Suraua; vesair A davart Camuns
 
-12
+18
 
 Camuns, Surcasti, Tersnaus ed Uors-Peiden han fusiunà a la vischnanca da Suraua; vesair A davart Camuns
 
-13
+19
 
 Camuns, Surcasti, Tersnaus ed Uors-Peiden han fusiunà a la vischnanca da Suraua; vesair A davart Camuns
 
-14
+20
 
 DG 175.050
 
-15
+21
 
 vDG 17 e midadas tenor il register da materias dal DG
