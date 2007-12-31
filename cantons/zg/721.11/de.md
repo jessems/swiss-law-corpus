@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "721.11"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/105440/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/105445/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20144"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ Fassung gemäss Änderung vom 27. März 2003 (GS 27, 759); in Kraft am 7. Juli 2
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 10. 4. 2008 – 4
 
 721.11
 §3
@@ -60,6 +60,9 @@ b) das Nähere zum Baubewilligungs- und Einspracheverfahren;
 c) das übrige Ausführungsrecht zu diesem Gesetz.
 3
 Der Regierungsrat genehmigt die gemeindlichen Bauvorschriften, Zonen- und Bebauungspläne, die Baudirektion3) Baulinien- und Strassenpläne.
+4
+Der Regierungsrat kann Trägerschaften für die Erstellung und Umsetzung von Agglomerationsprogrammen im Sinne des Bundesgesetzes über die
+Verwendung der zweckgebundenen Mineralölsteuer vom 22. März 19854) bilden oder sich an solchen beteiligen.5)
 §4
 3. Beratende Kommissionen
 Der Regierungsrat kann beratende Kommissionen bestellen, wie:
@@ -70,22 +73,27 @@ und Gemeinden sowie der Besitzer und Eigentümer öffentlicher oder privater Lie
 4. Baudirektion
 1
 Die Baudirektion fördert und überwacht den Vollzug des Gesetzes.
-2
-Die Baudirektion
-a) beschliesst kleine Änderungen von kantonalen Zonen- und Sondernutzungsplänen;
 Fassung gemäss Änderung vom 27. März 2003 (GS 27, 759); in Kraft am 7. Juni 2003.
 Bundesgesetz über den Schutz der Gewässer vom 24. Jan. 1991 (SR 814.20), Art. 19 ff.
 3)
 Fassung gemäss § 7 Bst. a DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. Jan. 2000.
+4)
+SR 721.100
+5)
+Fassung gemäss Änderung vom 5. Juli 2007 (GS 29, 333); in Kraft am 1. Jan. 2008.
 1)
 2)
 
 2
 
 721.11
+Die Baudirektion
+a) beschliesst kleine Änderungen von kantonalen Zonen- und Sondernutzungsplänen;
 b) trifft für den Kanton die planungs- und baurechtlichen Entscheide, sofern
 dieses Gesetz oder die Spezialgesetzgebung keine andere zuständige Behörde bezeichnet;
 c) genehmigt gemeindliche Richtpläne.
+2
+
 §6
 5. Direktion des Innern
 1
@@ -120,7 +128,7 @@ Genehmigt vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kom
 8. März 1999 (Art. 52 Bundesgesetz über den Wald vom 4. Okt. 1991; SR 921.0).
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 10. 4. 2008 – 4
 
 721.11
 2. Abschnitt
@@ -129,7 +137,7 @@ Kantonale Pläne und Bauvorschriften
 Kantonaler Richtplan
 1
 Der kantonale Richtplan gibt darüber Aufschluss, wie sich das Kantonsgebiet räumlich entwickeln soll. Er legt behördenverbindlich Ziele fest, insbesondere
-a) für die vielfältige und nachhaltige Funktion der Landschaft;
+a) für die vielfältige und nachhaltige Funktion der Landschaft, einschliesslich des Waldes;1)
 b) für die haushälterische Nutzung des Bodens;
 c) für eine ausgewogene Entwicklung der Besiedlungen;
 d) für die Erschliessung, Ver- und Entsorgung des ganzen Raums.
@@ -141,11 +149,11 @@ Als Gesamtrichtplan koordiniert er die Planungen und umfasst die
 Teilrichtpläne gemäss der Spezialgesetzgebung, namentlich jene über den
 Verkehr, die kantonalen Naturschutzgebiete und die Abfallanlagen, über die
 Abbau- und Rekultivierungsgebiete, sowie den Teilrichtplan Naturgefahren
-und den Teilrichtplan Gewässer.1)
+und den Teilrichtplan Gewässer.2)
 §9
 Kantonale Nutzungspläne (Zonen)
 Kantonale Zonen sind
-a) die kantonalen Schutzzonen gemäss der Spezialgesetzgebung für den Natur- und Landschaftsschutz und für den planerischen Schutz von Gewässern2). Sie können andere Zonen überlagern;
+a) die kantonalen Schutzzonen gemäss der Spezialgesetzgebung für den Natur- und Landschaftsschutz und für den planerischen Schutz von Gewässern3). Sie können andere Zonen überlagern;
 b) die Zonen für den Abbau und die Rekultivierung sowie für Abfallanlagen.
 § 10
 Kantonale Bauvorschriften
@@ -154,15 +162,16 @@ Kantonale Bauvorschriften
 Die Erstellung und die Veränderung von Bauten und Anlagen ausserhalb
 der Bauzone bedürfen der Zustimmung des Kantons und der anschliessenden
 Bewilligung des Gemeinderates.
-
-1)
+Fassung gemäss Änderung des EG Waldgesetz (§ 35) vom 27. Sept. 2007 (GS 29, 635); in Kraft am
+1. Jan. 2008.
 2)
-
-4
-
 Fassung gemäss § 97 Bst. g GewG vom 25. Nov. 1999 (GS 26, 591); in Kraft am 1. Mai 2000.
+3)
 Gesetz über den Natur- und Landschaftsschutz vom 1. Juli 1993 (BGS 432.1) und Bundesgesetz über den
 Schutz der Gewässer vom 24. Jan. 1991, §§ 20 und 21 (SR 814.20).
+1)
+
+4
 
 721.11
 2
@@ -210,7 +219,7 @@ Genehmigt vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kom
 2)
 
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 10. 4. 2008 – 4
 
 721.11
 § 14
@@ -291,7 +300,7 @@ Die Reserve-Bauzonen sind den Bauzonen gleichgestellt. Sie umfassen
 Land, dessen künftige Nutzung bestimmt und dessen Erschliessung etappiert
 ist.
 7
-2. A. – 1. 1. 2007 – 0
+2. A. – 10. 4. 2008 – 4
 
 721.11
 2
@@ -375,7 +384,7 @@ Gesetz über Denkmalpflege, Archäologie und Kulturgüterschutz vom 26. April 19
 über den Natur- und Landschaftsschutz vom 1. Juli 1993 (BGS 423.1).
 
 9
-2. A. – 1. 1. 2007 – 0
+2. A. – 10. 4. 2008 – 4
 
 721.11
 § 311)
@@ -449,7 +458,7 @@ Die Baudirektion fasst die Eingaben in einem Bericht zusammen und
 nimmt gesamthaft Stellung. Sie unterbreitet ihren Bericht der Behörde, die
 den Richtplan beschliesst, und orientiert die Absender der Eingaben.
 § 37
-Erlass von 12 gemeindlichen Richtplänen
+Erlass von gemeindlichen Richtplänen
 1
 Die gemeindlichen Richtpläne sind gemäss dem Verfahren der Zonenplanung, jedoch durch den Gemeinderat, zu erlassen.
 2
@@ -459,7 +468,7 @@ Die Beschwerdemöglichkeit gemäss § 41 entfällt.
 SR 700
 
 11
-2. A. – 1. 1. 2007 – 0
+2. A. – 10. 4. 2008 – 4
 
 721.11
 § 38
@@ -536,7 +545,7 @@ Art. 26 RPG; § 36 Abs. 1 Ziff. 2 Gemeindegesetz vom 4. Sept. 1980 (BGS 171.1).
 SR 700
 
 13
-2. A. – 1. 1. 2007 – 0
+2. A. – 10. 4. 2008 – 4
 
 721.11
 2
@@ -612,7 +621,7 @@ Das bäuerliche Bodenrecht1) bleibt insbesondere für Grenzverbesserungen bei la
 Bundesgesetz über das bäuerliche Bodenrecht (BGBB) vom 4. Okt. 1991 (SR 211.412.11); Bodenverbesserungs-Verordnung vom 14. Juni 1971 (SR 913.1); Meliorationsgesetz vom 27. Okt. 1960 (BGS 923.1).
 
 15
-2. A. – 1. 1. 2007 – 0
+2. A. – 10. 4. 2008 – 4
 
 721.11
 § 49
@@ -697,7 +706,7 @@ a) auf das ganze Recht, wenn die angestrebte flächenmässige oder inhaltliche T
 Fassung gemäss Änderung durch § 97 Bst. g GewG vom 25. Nov. 1999 (GS 26, 591); in Kraft am 1. Mai 2000.
 
 17
-2. A. – 1. 1. 2007 – 0
+2. A. – 10. 4. 2008 – 4
 
 721.11
 b) auf unbeschränkte Dauer, wenn das Recht durch die angestrebte vorübergehende Enteignung seinen Hauptwert verliert.
@@ -766,7 +775,7 @@ Mit der Leistung der Entschädigung erwirbt der Enteigner das formell
 enteignete Recht, und zwar in unbelastetem Zustand, sofern er bisherige
 Dienstbarkeiten, Grundlasten und vorgemerkte persönliche Rechte nicht ausdrücklich übernommen hat.
 4
-Der Enteigner muss bei formeller Enteignung den Eintrag des Rechtserwerbs im Grundbuch veranlassen.
+Der Enteigner muss bei formeller Enteignung den Eintrag des Rechts-erwerbs im Grundbuch veranlassen.
 
 D. Organisation und Verfahren
 § 61
@@ -775,7 +784,7 @@ Schätzungskommission
 Der Regierungsrat wählt auf die Dauer seiner Amtsperiode eine Schätzungskommission, bestehend aus der Präsidentin oder dem Präsidenten, der
 Stellvertreterin oder dem Stellvertreter, drei Mitgliedern und zwei Ersatzmitgliedern.
 19
-2. A. – 1. 1. 2007 – 0
+2. A. – 10. 4. 2008 – 4
 
 721.11
 2
@@ -853,7 +862,7 @@ BGS 211.1
 BGS 162.1
 
 21
-2. A. – 1. 1. 2007 – 0
+2. A. – 10. 4. 2008 – 4
 
 721.11
 c) die Beschwerdefrist gegen Beschlüsse über den Erlass, die Änderung und
@@ -931,7 +940,7 @@ SR 311.0
 2)
 
 23
-2. A. – 1. 1. 2007 – 0
+2. A. – 10. 4. 2008 – 4
 
 721.11
 10. Abschnitt
@@ -1011,4 +1020,4 @@ Inkrafttreten am 1. Januar 2000
 2)
 
 25
-2. A. – 1. 1. 2007 – 0
+2. A. – 10. 4. 2008 – 4
