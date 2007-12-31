@@ -5,19 +5,17 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/163"
 title: "Ordinanza del 7 dicembre 1998 concernente il contingentamento della produzione lattiera (Ordinanza sul contingentamento lattiero, OCL)"
 short: "OCL"
 lang: "it"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/163/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-163-20060401-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/163/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-163-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
+916.350.1
 Ordinanza
 concernente il contingentamento
 della produzione lattiera
-
-916.350.1
-
 (Ordinanza sul contingentamento lattiero, OCL)
-del 7 dicembre 1998 (Stato 21 marzo 2006)
+del 7 dicembre 1998 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 30 capoverso 1, 32 capoversi 1 e 2, 36 capoverso 2 e
@@ -385,28 +383,24 @@ almeno 4 mesi oppure aver partorito meno di 2 mesi prima.
 2 Le
 
 domande vanno presentate, unitamente all’annuncio dell’effettivo giusta
-l’articolo 14 capoverso 1 lettera b dell’ordinanza del 27 giugno 199526 sulle epizoozie ed entro il termine ivi stabilito, al gestore della banca dati centrale (banca dati sul
-traffico di animali, BDTA). L’Ufficio federale verifica se le condizioni sono adempiute e trasmette il risultato al competente Servizio d’amministrazione. A tal fine
-sono determinanti i dati contenuti nella BDTA al momento dell’inoltro della domanda.27
+l’articolo 14 capoverso 1 lettera b dell’ordinanza del 27 giugno 199526 sulle epizoozie ed entro il termine ivi stabilito, al più tardi però entro il 31 maggio 2008, al
+gestore della banca dati centrale (banca dati sul traffico di animali, BDTA).
+L’Ufficio federale verifica se le condizioni sono adempiute e trasmette il risultato al
+competente Servizio d’amministrazione. A tal fine sono determinanti i dati contenuti
+nella BDTA al momento dell’inoltro della domanda.27
 2bis Se il termine di cui al capoverso 2 scade inutilizzato, la domanda può essere
-presentata entro i 60 giorni successivi. Per il dispendio supplementare il gestore
-della BDTA riscuote una tassa per lavori amministrativi.28
+presentata entro i 60 giorni successivi, al più tardi però entro il 31 maggio 2008. Per
+il dispendio supplementare il gestore della BDTA riscuote una tassa per lavori
+amministrativi.28
 3 Il contingente supplementare ammonta a 2000 kg per animale acquistato.29
 4 Il Servizio d’amministrazione assegna il contingente supplementare per l’anno
-lattiero successivo alla data della presentazione della domanda.30
+lattiero successivo alla data della presentazione della domanda. Se la domanda è
+presentata tra il 1° e il 31 maggio 2008 il Servizio d’amministrazione assegna il
+contingente supplementare per l’anno lattiero 2008/09.30
 5 I produttori che ottengono un contingente supplementare devono custodire nella
 
 propria azienda gli animali provenienti dalla regione di montagna durante almeno sei
 mesi dopo l’acquisto.31
-
-Sezione 4: Notifica di dati
-Art. 12
-
-Obbligo di notifica per i valorizzatori di latte
-
-1 I valorizzatori di latte registrano giornalmente in chilogrammi le quantità di latte
-
-fornite loro dai produttori.
 
 24
 25
@@ -423,12 +417,13 @@ Abrogata dal n. I dell’O del 10 gen. 2001 (RU 2001 841).
 Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° mag. 2005
 (RU 2004 5479).
 RS 916.401
-Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006
-(RU 2006 891).
-Introdotto dal n. I dell’O del 18 dic. 2002 (RU 2003 152).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6431).
+Introdotto dal n. I dell’O del 18 dic. 2002 (RU 2003 152). Nuovo testo giusta il n. I dell’O
+del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6431).
 Nuovo testo giusta il n. I dell’O del 16 mag. 2001 (RU 2001 1410).
-Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° mag. 2005
-(RU 2004 5479).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6431).
 Nuovo testo giusta il n. I dell’O del 10 gen. 2001, in vigore dal 1° mag. 2001
 (RU 2001 841).
 
@@ -436,6 +431,14 @@ Contingentamento lattiero
 
 916.350.1
 
+Sezione 4: Notifica di dati
+Art. 12
+
+Obbligo di notifica per i valorizzatori di latte
+
+1 I valorizzatori di latte registrano giornalmente in chilogrammi le quantità di latte
+
+fornite loro dai produttori.
 2 Comunicano ogni mese entro il 10 del mese successivo al servizio incaricato
 
 dall’Ufficio federale le quantità totali fornite da ogni produttore.32
@@ -484,7 +487,6 @@ regione di pianura.
 
 rilevati il giorno di riferimento dell’anno lattiero in questione ai sensi dell’articolo 5
 dell’ordinanza del 7 dicembre 199838 sui dati agricoli.
-
 32
 33
 34
