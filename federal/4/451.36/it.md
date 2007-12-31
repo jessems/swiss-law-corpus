@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/743"
 title: "Ordinanza del 7 novembre 2007 sui parchi d'importanza nazionale (Ordinanza sui parchi, OPar)"
 short: "OPar"
 lang: "it"
-version: "2007-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/743/20071201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-743-20071201-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/743/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-743-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui parchi d’importanza nazionale
 451.36
 
 (Ordinanza sui parchi, OPar)
-del 7 novembre 2007 (Stato 1° dicembre 2007)
+del 7 novembre 2007 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 23l e 26 della legge federale del 1º luglio 19661 sulla protezione
@@ -130,12 +130,28 @@ programmatico è concluso per una durata massima di quattro anni
 
 periodi programmatici nel caso dei parchi nazionali e per un periodo programmatico
 nel caso dei parchi naturali regionali e dei parchi naturali periurbani.
-Art. 6
+Art. 62
 
-Rendicontazione
+Ulteriori disposizioni procedurali
 
-Il Cantone redige ogni anno un rapporto all’attenzione dell’UFAM sull’impiego
-degli aiuti finanziari globali.
+Per il pagamento del sussidio, la rendicontazione e il controllo, nonché per
+l’adempimento parziale dell’obbligo di rendicontazione e di fornitura delle prestazioni si applicano per analogia gli articoli 10–11 dell’ordinanza del 16 gennaio
+19913 sulla protezione della natura e del paesaggio.
+
+2
+
+3
+
+2
+
+Nuovo testo giusta il n. I 25 dell’O del 7 nov. 2007 sulla Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5823).
+RS 451.1
+
+451.36
+
+O sui parchi
 
 Sezione 2: Marchio Parco
 Art. 7
@@ -143,13 +159,6 @@ Art. 7
 Condizione
 
 Il marchio Parco è conferito se sono soddisfatti i requisiti stabiliti per il parco.
-
-2
-
-451.36
-
-O sui parchi
-
 Art. 8
 
 Domanda
@@ -201,17 +210,16 @@ a.
 il bene o il servizio è prodotto o fornito essenzialmente nel parco stesso
 impiegando risorse locali e secondo i principi dello sviluppo sostenibile;
 
+3
+
+451.36
 b.
+
+Protezione della natura e del paesaggio
 
 per il bene o il servizio è disponibile un capitolato d’oneri approvato
 dall’ente responsabile del parco previa consultazione dell’UFAM e comprendente le indicazioni relative all’adempimento delle condizioni per il
 conferimento.
-
-3
-
-451.36
-
-Protezione della natura e del paesaggio
 
 Art. 12
 
@@ -231,7 +239,7 @@ Conferimento
 1 L’ente responsabile del parco conferisce il marchio Prodotto se un organismo di
 
 certificazione accreditato per il campo d’applicazione della presente ordinanza
-secondo l’articolo 14 dell’ordinanza del 17 giugno 19962 sull’accreditamento e sulla
+secondo l’articolo 14 dell’ordinanza del 17 giugno 19964 sull’accreditamento e sulla
 designazione ha certificato l’adempimento delle condizioni stabilite per il conferimento.
 2 L’ente responsabile del parco conferisce il marchio Prodotto per la durata della
 
@@ -252,6 +260,11 @@ Art. 15
 1 Il territorio di un parco d’importanza nazionale è caratterizzato dai suoi elevati
 
 valori naturali e paesaggistici, segnatamente:
+
+4
+
+4
+
 a.
 
 dalla varietà e dalla rarità delle specie animali e vegetali indigene nonché dei
@@ -260,6 +273,12 @@ loro spazi vitali;
 b.
 
 dalla particolare bellezza e dalla specificità del paesaggio;
+
+RS 946.512
+
+451.36
+
+O sui parchi
 
 c.
 
@@ -270,16 +289,6 @@ agli spazi vitali di specie animali e vegetali indigene nonché alle caratterist
 
 nali si distingue inoltre per l’unicità e la particolare qualità del paesaggio rurale
 nonché per i luoghi e i monumenti d’importanza storico-culturale.
-
-2
-
-4
-
-RS 946.512
-
-451.36
-
-O sui parchi
 
 Sezione 2: Parco nazionale
 Art. 16
@@ -355,21 +364,20 @@ raccogliere pietre, minerali, fossili, piante e funghi e catturare animali.
 2 Sono consentite deroghe alle prescrizioni di cui al capoverso 1 qualora siano di
 
 lieve entità e giustificate da motivi importanti.
-3 L’effettivo esistente delle costruzioni e degli impianti è garantito. Qualora una
-
-costruzione o un impianto esistente non sia di pubblico interesse, va rimosso quando
-se ne presenta l’occasione. Le costruzioni e gli impianti esistenti sono di pubblico
-interesse in particolare quando sono stati messi sotto tutela dall’autorità competente.
-
 5
 
 451.36
 
 Protezione della natura e del paesaggio
 
+3 L’effettivo esistente delle costruzioni e degli impianti è garantito. Qualora una
+
+costruzione o un impianto esistente non sia di pubblico interesse, va rimosso quando
+se ne presenta l’occasione. Le costruzioni e gli impianti esistenti sono di pubblico
+interesse in particolare quando sono stati messi sotto tutela dall’autorità competente.
 4 La zona centrale è inserita nella carta aeronautica secondo l’articolo 61 lettera a
 
-dell’ordinanza del 23 novembre 19943 sull’infrastruttura aeronautica con un richiamo alla necessaria attenzione in caso di sorvolo.
+dell’ordinanza del 23 novembre 19945 sull’infrastruttura aeronautica con un richiamo alla necessaria attenzione in caso di sorvolo.
 Art. 18
 
 Zona periferica
@@ -416,6 +424,11 @@ Superficie
 2 Comprende interi territori comunali. Deroghe a questo principio possono essere
 
 previste quando:
+
+5
+
+6
+
 a.
 
 un territorio più vasto, delimitato naturalmente, viene incluso per intero nella
@@ -427,22 +440,17 @@ la parte rurale di un vasto Comune a carattere urbano che fa parte di un
 agglomerato contribuisce a completare la superficie di un parco naturale
 regionale.
 
-Art. 20
-
-Conservazione e valorizzazione della natura e del paesaggio
-
-Per conservare e valorizzare la qualità della natura e del paesaggio, nel parco naturale regionale occorre:
-
-3
-
-6
-
 RS 748.131.1
 
 451.36
 
 O sui parchi
 
+Art. 20
+
+Conservazione e valorizzazione della natura e del paesaggio
+
+Per conservare e valorizzare la qualità della natura e del paesaggio, nel parco naturale regionale occorre:
 a.
 
 conservare e migliorare nella misura del possibile la diversità delle specie
@@ -512,16 +520,17 @@ sia garantito il libero sviluppo della natura.
 3 La zona di transizione circonda, per quanto possibile, tutta la zona centrale e pre-
 
 senta una superficie proporzionalmente adeguata a quella della zona centrale.
-4 Un parco naturale periurbano è situato in un raggio di al massimo 20 chilometri dal
-
-centro di un agglomerato urbano e a un’altitudine simile dal punto di vista topografico.
-5 È facilmente raggiungibile con i mezzi di trasporto pubblici.
 
 7
 
 451.36
 
 Protezione della natura e del paesaggio
+
+4 Un parco naturale periurbano è situato in un raggio di al massimo 20 chilometri dal
+
+centro di un agglomerato urbano e a un’altitudine simile dal punto di vista topografico.
+5 È facilmente raggiungibile con i mezzi di trasporto pubblici.
 
 Art. 23
 
@@ -537,7 +546,7 @@ al guinzaglio;
 
 b.
 
-accedere con veicoli di qualsiasi tipo, ad eccezione dei veicoli non motorizzati su percorsi segnalati secondo l’articolo 54a dell’ordinanza del 5 settembre 19794 sulla segnaletica stradale;
+accedere con veicoli di qualsiasi tipo, ad eccezione dei veicoli non motorizzati su percorsi segnalati secondo l’articolo 54a dell’ordinanza del 5 settembre 19796 sulla segnaletica stradale;
 
 c.
 
@@ -571,7 +580,7 @@ Zona di transizione
 Al fine di rendere possibili le esperienze nella natura e di garantire la funzione di
 cuscinetto a favore della zona centrale, nella zona di transizione:
 
-4
+6
 
 8
 
@@ -584,6 +593,12 @@ b.
 non è ammesso né utilizzare il terreno a scopi agricoli e forestali né realizzare costruzioni e impianti nuovi che pregiudichino lo sviluppo di spazi
 vitali incontaminati delle specie animali e vegetali indigene;
 
+RS 741.21
+
+451.36
+
+O sui parchi
+
 c.
 
 occorre valorizzare e collegare tra loro gli spazi vitali degni di protezione di
@@ -594,12 +609,6 @@ d.
 occorre limitare il libero accesso e la raccolta di pietre, minerali, fossili,
 piante e funghi nonché la cattura di animali, qualora ciò sia necessario per
 proteggere le specie animali e vegetali indigene.
-
-RS 741.21
-
-451.36
-
-O sui parchi
 
 Sezione 5: Garanzia a lungo termine
 Art. 25
@@ -662,13 +671,20 @@ territoriale
 
 1 Il parco deve essere indicato nel piano direttore approvato secondo l’articolo 11
 
-capoverso 1 della legge del 22 giugno 19795 sulla pianificazione del territorio.
+capoverso 1 della legge del 22 giugno 19797 sulla pianificazione del territorio.
+7
+
+RS 700
+
+9
+
+451.36
+
+Protezione della natura e del paesaggio
+
 2 Le autorità incaricate di compiti pianificatori secondo la legge sulla pianificazione
 
 del territorio devono:
-
-5
-
 a.
 
 adattare i piani di utilizzazione secondo la legge del 22 giugno 1979 sulla
@@ -678,14 +694,6 @@ b.
 
 far conoscere con misure adeguate le prescrizioni volte alla protezione delle
 zone centrali dei parchi nazionali e dei parchi naturali periurbani.
-
-RS 700
-
-9
-
-451.36
-
-Protezione della natura e del paesaggio
 
 Capitolo 4: Ricerca e collaborazione tra parchi
 Art. 28
@@ -717,21 +725,14 @@ protezione del paesaggio e della conservazione dei monumenti storici nonché con
 Cantoni.
 4 Nell’ambito del diritto dei marchi, assicura la protezione dei marchi Parco e Pro-
 
-dotto ai sensi della legge del 28 agosto 19926 sulla protezione dei marchi, il controllo del loro impiego e la loro divulgazione.
+dotto ai sensi della legge del 28 agosto 19928 sulla protezione dei marchi, il controllo del loro impiego e la loro divulgazione.
 5 Previa consultazione dei Cantoni, emana direttive per il conferimento e l’impiego
 
 dei marchi Parco e Prodotto nonché per la concessione di aiuti finanziari globali.
 Emana le direttive per il conferimento e l’impiego del marchio Prodotto d’intesa con
 l’Ufficio federale dell’agricoltura e con la Segreteria di Stato dell’economia.
-Art. 30
 
-Disposizione transitoria
-
-Il requisito di cui all’articolo 27 capoverso 1 è considerato soddisfatto se il Cantone
-inoltra all’Ufficio federale competente, per approvazione, la modifica del piano
-direttore cantonale entro il 31 dicembre 2009.
-
-6
+8
 
 10
 
@@ -741,6 +742,13 @@ RS 232.11
 
 O sui parchi
 
+Art. 30
+
+Disposizione transitoria
+
+Il requisito di cui all’articolo 27 capoverso 1 è considerato soddisfatto se il Cantone
+inoltra all’Ufficio federale competente, per approvazione, la modifica del piano
+direttore cantonale entro il 31 dicembre 2009.
 Art. 31
 
 Entrata in vigore

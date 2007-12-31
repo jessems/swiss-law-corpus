@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/743"
 title: "Verordnung vom 7. November 2007 über die Pärke von nationaler Bedeutung (Pärkeverordnung, PäV)"
 short: "PäV"
 lang: "de"
-version: "2007-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/743/20071201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-743-20071201-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/743/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-743-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 451.36
 
 (Pärkeverordnung, PäV)
-vom 7. November 2007 (Stand am 1. Dezember 2007)
+vom 7. November 2007 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 23l und 26 des Bundesgesetzes vom 1. Juli 19661
@@ -117,12 +117,27 @@ grammperiode) abgeschlossen.
 3 Finanzhilfen an die Errichtung eines Parks werden bei Nationalpärken für höchs-
 
 tens zwei Programmperioden sowie bei Regionalen Naturpärken und Naturerlebnispärken für eine Programmperiode gewährt.
-Art. 6
+Art. 62
 
-Berichterstattung
+Weitere Verfahrensbestimmungen
 
-Der Kanton erstattet dem BAFU jährlich Bericht über die Verwendung der globalen
-Finanzhilfen.
+Für die Auszahlung, die Berichterstattung und Kontrolle sowie die mangelhafte
+Erfüllung der Pflicht zur Berichterstattung und zur Leistungserbringung gelten die
+Artikel 10–11 der Verordnung vom 16. Januar 19913 über den Natur- und Heimatschutz sinngemäss.
+
+2
+
+3
+
+2
+
+Fassung gemäss Ziff. I 25 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
+SR 451.1
+
+451.36
+
+Pärkeverordnung
 
 2. Abschnitt: Parklabel
 Art. 7
@@ -130,13 +145,6 @@ Art. 7
 Voraussetzung
 
 Das Parklabel wird verliehen, wenn die Anforderungen an den Park erfüllt sind.
-
-2
-
-451.36
-
-Pärkeverordnung
-
 Art. 8
 
 Gesuch
@@ -191,7 +199,6 @@ b.
 
 ein von der Parkträgerschaft nach Anhörung des BAFU genehmigtes Pflichtenheft für die Ware oder Dienstleistung vorliegt, das die Angaben über die
 Erfüllung der Voraussetzungen für die Verleihung enthält.
-
 3
 
 451.36
@@ -215,7 +222,7 @@ Verleihung
 
 1 Die Parkträgerschaft verleiht das Produktelabel, wenn eine für den Anwendungs-
 
-bereich dieser Verordnung nach Artikel 14 der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 19962 akkreditierte Zertifizierungsstelle die Einhaltung der
+bereich dieser Verordnung nach Artikel 14 der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 19964 akkreditierte Zertifizierungsstelle die Einhaltung der
 Voraussetzungen der Verleihung zertifiziert hat.
 2 Sie verleiht das Produktelabel für die Dauer der Zertifizierung.
 3 Wird während dieser Dauer die Zertifizierung widerrufen, so entzieht die Parkträger-
@@ -253,7 +260,7 @@ Tier- und Pflanzenarten sowie des Landschafts- und Ortsbildes durch Bauten, Anla
 pärken zeichnet sich zudem aus durch die Einzigartigkeit und besondere Qualität der
 Kulturlandschaft sowie durch kulturhistorisch bedeutungsvolle Stätten und Denkmäler.
 
-2
+4
 
 4
 
@@ -351,7 +358,7 @@ Natur- und Heimatschutz
 
 4 Die Kernzone wird in der Luftfahrtkarte nach Artikel 61 Buchstabe a der Verord-
 
-nung vom 23. November 19943 über die Infrastruktur der Luftfahrt eingetragen,
+nung vom 23. November 19945 über die Infrastruktur der Luftfahrt eingetragen,
 versehen mit einem Hinweis auf die beim Überflug erforderliche Rücksichtnahme.
 Art. 18
 
@@ -400,7 +407,7 @@ Flächen
 
 werden, wenn:
 
-3
+5
 
 6
 
@@ -510,7 +517,7 @@ b.
 
 das Befahren mit Fahrzeugen jeglicher Art ausgenommen mit Fahrzeugen
 ohne Motor auf Routen, die nach Artikel 54a der Signalisationsverordnung
-vom 5. September 19794 signalisiert sind;
+vom 5. September 19796 signalisiert sind;
 
 c.
 
@@ -545,7 +552,7 @@ Art. 24
 Zur Ermöglichung von Naturerlebnissen und zur Gewährleistung der Pufferfunktion
 zugunsten der Kernzone sind in der Übergangszone:
 
-4
+6
 
 8
 
@@ -634,13 +641,13 @@ Räumliche Sicherung und Abstimmung raumwirksamer Tätigkeiten
 
 1 Der Park muss im gemäss Artikel 11 Absatz 1 des Raumplanungsgesetzes vom
 
-22. Juni 19795 genehmigten Richtplan bezeichnet sein.
+22. Juni 19797 genehmigten Richtplan bezeichnet sein.
 2 Die
 
 nach dem Raumplanungsgesetz vom 22. Juni 1979 mit Planungsaufgaben
 betrauten Behörden müssen:
 
-5
+7
 
 a.
 
@@ -683,7 +690,7 @@ schaft, Raumentwicklung, Regionalpolitik, Infrastrukturanlagen, Landesverteidigu
 den Kantonen eng zusammen.
 4 Es sorgt für den markenrechtlichen Schutz der Park- und Produktelabel im Sinne
 
-des Markenschutzgesetzes vom 28. August 19926, für die Kontrolle von deren Verwendung sowie für deren Bekanntmachung.
+des Markenschutzgesetzes vom 28. August 19928, für die Kontrolle von deren Verwendung sowie für deren Bekanntmachung.
 5 Es erlässt nach Anhörung der Kantone Richtlinien zur Verleihung und Verwen-
 
 dung der Park- und Produktelabel sowie zur Gewährung von globalen Finanzhilfen.
@@ -703,7 +710,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Dezember 2007 in Kraft.
 
-6
+8
 
 10
 
