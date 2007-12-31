@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "134.15"
 title: "Gebührenordnung für die Rechtspflege"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/67992/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/67994/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13255"
 format: "pdf"
 ---
@@ -62,10 +62,10 @@ der aufgewendeten Arbeit festzusetzen.5
 Bei sehr geringem Aufwand kann auf die Erhebung einer Gebühr verzichtet
 werden.6
 3
-Die Gerichtsgebühr wird um einen Viertel herabgesetzt, wenn gemäss
-Art. 128 Abs. 2 der Strafprozessordnung (StPO) auf die Urteilsbegründung
-verzichtet wird. Vorbehalten bleiben die Fälle, welche gemäss Art. 128
-Abs. 3 und 4 StPO zwingend zu begründen sind.7
+Die Gerichtsgebühr wird um einen Drittel herabgesetzt, wenn gemäss
+Art. 128 Abs. 2 der Strafprozessordnung (StPO) oder gemäss Art. 195 der
+Zivilprozessordnung (ZPO) auf die Urteilsbegründung verzichtet wird.
+Vorbehalten bleiben die Fälle, welche zwingend zu begründen sind.7
 
 Gebührenordnung für die Rechtspflege
 
@@ -597,23 +597,22 @@ Art. 31
 Anwaltskosten
 
 1
+
 Die Anwaltskosten in den Rechtsstreitigkeiten vor den staatlichen
 Gerichten umfassen das Honorar (ordentliche Gebühr und Zuschläge) und
 die Auslagen.
 2
-
 Diese bemessen sich gegenüber der kostenpflichtigen Gegenpartei nach
 den Vorschriften dieser Verordnung.
 3
-
 Gegenüber der eigenen Partei gelten die Gebühren dieser Verordnung als
 übliche Vergütung nach Art. 394 des Obligationenrechtes.
 4
-
 Das Honorar entschädigt den Anwalt für die Verrichtungen, die unmittelbar
 mit der Vertretung oder Verbeiständung der Partei im gerichtlichen
 Verfahren zusammenhängen, namentlich für die Instruktion, die Prozesseingaben, die Teilnahme an den Gerichtsverhandlungen und die Abschriften
 von Prozesseingaben oder Belegen für den eigenen Bedarf.
+
 Art. 32
 
 Massgebende Gesichtspunkte
@@ -657,10 +656,10 @@ Anwaltsgebühr und allfälliger Zuschläge berechnet.
 Dasselbe gilt bei Entzug oder Niederlegung des Mandates vor Schluss des
 Verfahrens.
 Art. 3563
-1
 
 Im Zivilprozess, erste Instanz
 
+1
 Im Zivilprozess vor erster oder einziger Instanz beträgt die ordentliche
 Anwaltsgebühr bei einem Streitwert von
 Fr.
@@ -679,17 +678,13 @@ bis
 5 000.– bis 13 500.–
 über 200 000.– bis 500 000.–
 6 000.– bis 17 500.–
+über 500 000.–
+10 000.– bis 3,5 %
+des Streitwerts64
 
 Gebührenordnung für die Rechtspflege
 
-über
-
-500 000.–
-
 134.15
-
-10 000.– bis 3,5 %
-des Streitwerts64
 
 2
 
@@ -762,7 +757,6 @@ Art. 39
 Verwaltungsgerichtliche Streitigkeiten
 
 1
-
 Bei Vertretung verwaltungsgerichtlicher Klagen berechnet sich die
 Anwaltsgebühr nach den Artikeln 32 und 35.71
 2
@@ -913,8 +907,6 @@ Gebührenordnung für die Rechtspflege
 51
 52
 53
-54
-55
 
 134.15
 
@@ -930,20 +922,22 @@ seit 1. Juli 2002 (ABl 2002, 655), den Nachtrag zum Gesetz über die öffentlich
 Beurkundung (Beurkundungsgesetz) vom 24. Mai 2002, in Kraft seit 1. Juli 2002
 (ABl 2002, 663), das Gesetz über das Entlastungsprogramm (GAP) für den
 Staatshaushalt vom 2. Dezember 2004, in Kraft seit 1. März 2005 (ABl 2004, 1486),
-Nachtrag vom 30. November 2006, in Kraft seit 15. Januar 2007 (ABl 2006, 1769), und
-das Gesetz über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (ABl 2007, 420)
+Nachtrag vom 30. November 2006, in Kraft seit 15. Januar 2007 (ABl 2006, 1769), das
+Gesetz über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (ABl 2007, 420), und
+Nachtrag zur Verordnung über den Zivilprozess (Zivilprozessordnung) vom
+14. September 2007, in Kraft seit 1. Januar 2008 (ABl 2007, 1522)
 GDB 101
 LB XIII, 61 (heute: GOG vom 22. September 1996, GDB 134.1)
 Fassung gemäss Nachtrag vom 30. November 2006
 Geändert durch Nachtrag vom 25. März 1993
 Geändert durch Nachtrag vom 25. März 1993
-Eingefügt durch Nachtrag vom 22. November 1996
+Geändert durch Nachtrag zur Zivilprozessordnung vom 14. September 2007 (Ziff. II)
 Eingefügt durch Nachtrag vom 25. März 1993
 Fassung gemäss Nachtrag vom 30. November 2006
 Fassung gemäss Nachtrag vom 22. November 1996
 Fassung gemäss Nachtrag vom 25. März 1993
 Geändert durch Nachtrag vom 22. November 1996
-Ingress geändert durch Nachtrag vom 22. November 1996
+Einleitungssatz geändert durch Nachtrag vom 22. November 1996
 Geändert durch Nachtrag vom 30. November 2006
 Fassung gemäss Nachtrag vom 22. November 1996
 Geändert durch Nachtrag vom 30. November 2006
@@ -989,11 +983,11 @@ vom 24. Mai 2002
 Eingefügt durch das Gesetz über das Entlastungsprogramm (GAP) für den
 Staatshaushalt (Ziff. II. 1.)
 Eingefügt durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 4.)
-Geändert durch Nachtrag vom 25. März 1993
-Geändert durch Nachtrag vom 25. März 1993
 
 Gebührenordnung für die Rechtspflege
 
+54
+55
 56
 57
 58
@@ -1019,6 +1013,8 @@ Gebührenordnung für die Rechtspflege
 78
 79
 
+Geändert durch Nachtrag vom 25. März 1993
+Geändert durch Nachtrag vom 25. März 1993
 Geändert durch Nachtrag vom 25. März 1993
 Geändert durch Nachtrag vom 25. März 1993
 Geändert durch Nachtrag vom 18. Oktober 1985
