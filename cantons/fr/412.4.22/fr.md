@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.4.22"
 title: "Reglement über das Mittelschuldiplom der Kantonalen Diplommittelschule"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/25238/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/25239/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5605"
 format: "pdf"
 ---
@@ -53,7 +53,7 @@ rapport sur le déroulement des examens.
 
 Art. 3
 Membres du jury, bureau
-1 Pour la constitution du jury d’examen, on tient compte des règles
+Pour la constitution du jury d’examen, on tient compte des règles
 suivantes :
 a) le directeur, les personnes responsables des sections et le secrétaire
 font partie de droit du jury ;
@@ -68,9 +68,14 @@ les deux cas, il appartient au président du jury, en accord avec le
 directeur, de procéder au choix des experts.
 2 Le président du jury, le directeur, les personnes responsables des sections
 et le secrétaire constituent le bureau des examens.
+1
+
 Art. 4
+
 Récusation d’un membre du jury
+
 1 Lorsqu’un examinateur ou un expert est parent ou allié du candidat en
+
 ligne directe à tous les degrés et en ligne collatérale jusqu’au sixième degré
 inclusivement, il doit se récuser ; lorsque des motifs sérieux rendent
 douteuse l’impartialité d’un examinateur ou d’un expert, le président du
@@ -144,11 +149,16 @@ demander au président du jury, jusqu’au 31 juillet, d’organiser une session
 extraordinaire.
 IV. Epreuves du diplôme
 Art. 11
+
 Types d’épreuves
+
 1 Les examens comprennent des épreuves écrites et des épreuves orales.
 2 Ils portent essentiellement sur le programme des deux dernières années
+
 d’études.
+
 3 Dans les branches à choix (art. 13 let. d et art. 17 let. d et e), l’examen
+
 porte :
 – pour une branche à deux heures hebdomadaires : sur la matière de la
 troisième année ou sur un nombre de chapitres équivalent,
@@ -157,6 +167,7 @@ dernières années ou sur un nombre de chapitres équivalent.
 4 Après consultation des professeurs de branches, le bureau d’examen
 détermine quels sont les ouvrages auxiliaires et les instruments de travail
 autorisés pour les épreuves.
+
 Art. 12
 Organisation
 Le président du jury prend, en accord avec la direction de l’ECDD, les
@@ -187,24 +198,31 @@ d) deux branches à choisir entre l’histoire, la géographie, la sociologie, l
 psychologie et l’histoire de l’art (examens d’une heure et demie).
 Art. 14
 Sujets
-1 Les sujets et les questions des épreuves écrites sont choisis par les
+Les sujets et les questions des épreuves écrites sont choisis par les
 examinateurs et soumis aux experts des branches respectives.
 2 Les candidats appartenant à des classes parallèles de même option
 doivent recevoir les mêmes questions.
 3 Les sujets et les questions sont soumis au président du jury, qui en vérifie
 la qualité au besoin en faisant appel à des avis de tiers.
+1
+
 Art. 15
 Fraude
 En cas de fraude à une épreuve écrite, le candidat est exclu de la session
 par le président du jury.
 Art. 16
+
 Correction
+
 1 Chaque travail est corrigé par deux membres du jury (l’examinateur et
+
 l’expert) qui établissent la note méritée par le candidat.
-2 Il est tenu compte de la présentation et de la rédaction des travaux
+Il est tenu compte de la présentation et de la rédaction des travaux
 d’examen remis par les élèves.
 3 Les notes des épreuves écrites sont remises au secrétaire du bureau
 d’examen.
+2
+
 B. Epreuves orales
 Art. 17
 Branches
@@ -245,10 +263,15 @@ et de la fin de l’examen, les questions posées et une appréciation général
 des réponses du candidat.
 C. Epreuves orales avancées
 Art. 22
+
 Epreuves avancées
+
 1 Les épreuves orales d’un candidat peuvent être avancées si d’impérieux
+
 motifs le justifient.
+
 2 Le candidat en fera la demande écrite au président du jury le plus tôt
+
 possible.
 
 6
@@ -353,13 +376,10 @@ Les notes sont données selon l’échelle suivante :
 2 = faible
 1 = très faible
 Art. 28
-
 Notes, moyennes, fractionnement
-
 1 La note moyenne annuelle doit représenter la moyenne de toutes les notes
-
 de l’année considérée, quel que soit le système de pondération.
-Toutefois, la note d’éducation physique et le travail de diplôme font
+2 Toutefois, la note d’éducation physique et le travail de diplôme font
 l’objet d’une appréciation ne comptant pas dans la moyenne.
 3 Les notes d’année et les notes des examens oraux et écrits de diplôme
 peuvent être fractionnées en dixièmes.
@@ -369,8 +389,6 @@ arrondit au dixième supérieur.
 5 Le jury des examens reçoit, contrôle et prend acte des résultats. Il
 entérine la réussite ou l’échec de toutes les personnes candidates.
 6 ...
-2
-
 Art. 29
 Mode de calcul des notes
 1 L’obtention du diplôme de culture générale dépend des résultats du
@@ -403,15 +421,21 @@ diplôme :
 – ou une somme des écarts à 4,0 des notes insuffisantes dépassant
 trois points.
 Art. 31
+
 Communication des résultats
+
 1 A la fin de chaque session, le président du jury établit et signe pour
+
 chaque candidat un tableau des résultats obtenus. La remise de ce procèsverbal au candidat constitue la communication des résultats.
 2 Les notes des épreuves d’examen ne doivent pas être communiquées au
 candidat en cours de session.
 VI. Répétition des épreuves de diplôme
 Art. 32
+
 Conditions particulières
+
 1 Le candidat qui a échoué selon l’article 30 ne peut être admis à un second
+
 examen que lorsqu’il a répété la dernière année scolaire dans toutes les
 branches.
 2 Le candidat ne peut se présenter plus de deux fois à l’examen.
@@ -440,7 +464,7 @@ Art. 34
 Recours
 La décision sur réclamation du bureau des examens peut, dans les dix jours
 dès sa communication, faire l’objet d’un recours à la Direction, laquelle
-statue sous réserve de recours au Tribunal administratif.
+statue sous réserve de recours au Tribunal cantonal.
 VIII. Dispositions finales
 Art. 35
 
