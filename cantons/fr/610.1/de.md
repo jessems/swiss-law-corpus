@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "610.1"
 title: "Gesetz über den Finanzhaushalt des Staates"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/25531/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/25533/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5643"
 format: "pdf"
 ---
@@ -65,13 +65,16 @@ Art. 6
 c) Prioritäten
 Die Ausgaben werden nach einer im Finanzplan
 Prioritätenordnung in den Voranschlag eingestellt.
+Art. 7
 
 festgelegten
 
-Art. 7
 d) Sparsamkeit und Wirtschaftlichkeit
+
 1 Ausgaben sind auf ihre Notwendigkeit und Tragbarkeit zu prüfen.
-2 Jede Ausgabe ist nach der Variante vorzunehmen, die bei gegebener
+2
+
+Jede Ausgabe ist nach der Variante vorzunehmen, die bei gegebener
 Zielsetzung die wirtschaftlich günstigste Lösung gewährleistet.
 3 Jede Ausgabe, deren Betrag im freien Wettbewerb festgelegt werden
 kann, muss grundsätzlich ausgeschrieben werden. Das Ausschreibungsund Vergebungsverfahren wird in der Spezialgesetzgebung geregelt.
@@ -100,7 +103,7 @@ Grundsätze und Aufbau des Rechnungswesens
 1. Allgemeine Bestimmungen
 Art. 11
 Grundsätze der Rechnungsführung
-1 Die Rechnungsführung vermittelt eine klare, vollständige und
+Die Rechnungsführung vermittelt eine klare, vollständige und
 wahrheitsgetreue Übersicht über den Haushalt, das Vermögen und die
 Schulden. Zu diesem Zweck werden die Finanzplanung, der Voranschlag,
 die Staatsrechnung, die Verpflichtungskreditkontrolle und die
@@ -108,6 +111,8 @@ Finanzstatistik erstellt.
 2
 Das Ausführungsreglement nennt die für die Rechnungsführung
 geltenden allgemeinen Grundsätze.
+1
+
 Art. 12
 Staatsrechnung
 Die Staatsrechnung setzt sich aus der Bestandesrechnung und der
@@ -115,26 +120,27 @@ Verwaltungsrechnung zusammen.
 2. Bestandesrechnung
 Art. 13
 Begriff
-1 Die Bestandesrechnung gibt Auskunft über das Vermögen und die
+Die Bestandesrechnung gibt Auskunft über das Vermögen und die
 Verpflichtungen sowie das Eigenkapital oder den Bilanzfehlbetrag.
 2 Sie umfasst die Aktiven und die Passiven zum Zeitpunkt des
 Jahresabschlusses.
+1
+
 Art. 14
 Aktiven
-1
 Die Aktiven setzen sich aus dem Finanz- und dem
 Verwaltungsvermögen, den Vorschüssen an Spezialfonds sowie dem
 allfälligen Bilanzfehlbetrag zusammen.
 2 Das Finanzvermögen besteht aus jenen Vermögenswerten, die ohne
 Beeinträchtigung der Erfüllung öffentlicher Aufgaben veräussert werden
 können.
+1
 
 3
 
-Finanzhaushalt des Staates – G
-
 610.1
 
+Finanzhaushalt des Staates – G
 3
 
 Das Verwaltungsvermögen umfasst jene Vermögenswerte, die
@@ -142,22 +148,44 @@ unmittelbar der Erfüllung öffentlicher Aufgaben dienen.
 4 Der Bilanzfehlbetrag ist die Summe der Verbindlichkeiten, die das
 Vermögen übersteigt.
 Art. 15
+
 Passiven
+
 1 Die Passiven setzen sich aus dem Fremdkapital, den Verpflichtungen für
+
 Spezialfonds und dem allfälligen Eigenkapital zusammen.
+
 2 Das Fremdkapital umfasst die Staatsschulden, die Rückstellungen und die
+
 transitorischen Passiven.
-3
-Das Eigenkapital ist das Vermögen, das die Summe der
+Das Eigenkapital ist das
 Verbindlichkeiten übersteigt.
+
+3
+
 Art. 16
+
+Vermögen,
+
+das
+
+die
+
+Summe
+
+der
+
 Spezialfonds
+
 1 Spezialfonds sind Mittel, die durch Gesetz oder Dekret an die Erfüllung
+
 einer bestimmten öffentlichen Aufgabe gebunden sind.
-2 Verpflichtungen für Spezialfonds sind zu verzinsen, wenn ein Gesetz
+Verpflichtungen für Spezialfonds sind zu verzinsen, wenn ein Gesetz
 oder ein Dekret dies bestimmt.
 3 Spezialfonds, deren Verwendungszweck erreicht ist oder nicht mehr
 sachgemäss verfolgt werden kann, werden aufgelöst.
+2
+
 Art. 17
 Eventualverpflichtungen
 Bürgschaften und sonstige Garantien sowie Pfandbestellungen zugunsten
@@ -194,7 +222,7 @@ Verkehrswert, ausser wenn dem ein öffentliches Interesse entgegensteht.
 
 Art. 19
 Begriff
-1 Die Verwaltungsrechnung enthält die der Erfüllung öffentlicher
+Die Verwaltungsrechnung enthält die der Erfüllung öffentlicher
 Aufgaben dienenden Ausgaben und Einnahmen.
 2 Die Verwaltungsrechnung wird in eine Laufende Rechnung und eine
 Investitionsrechnung unterteilt.
@@ -204,6 +232,8 @@ Investitionsrechnung unterteilt.
 Bilanzfehlbetrag vermindern. Sie stammen auch aus dem Ertrag der
 Verwertung von Finanzvermögen und aus Leistungen Dritter an die
 Schaffung von Verwaltungsvermögen.
+1
+
 Art. 20
 Laufende Rechnung
 Die Laufende Rechnung enthält den Aufwand und den Ertrag eines
@@ -211,7 +241,7 @@ Rechnungsjahres, die das Eigenkapital oder den Bilanzfehlbetrag
 verändern.
 Art. 21
 Investitionsrechnung
-1 Die Investitionsrechnung enthält die Ausgaben und Einnahmen eines
+Die Investitionsrechnung enthält die Ausgaben und Einnahmen eines
 Rechnungsjahres,
 die
 dauerhafte
@@ -221,6 +251,8 @@ Verwaltungsvermögens schaffen.
 2 Die Investitionsrechnung weist die Brutto- und Nettoinvestitionen, die
 Selbstfinanzierung sowie den Finanzierungsfehlbetrag oder -überschuss
 aus.
+1
+
 Art. 22
 
 Ausgaben
@@ -265,11 +297,16 @@ d) Einmalige oder wiederkehrende Ausgaben
 Gesamtbetrag der für die ersten fünf Jahre der Geltungsdauer des Dekrets
 oder Gesetzes veranschlagten Kosten.
 Art. 26
+
 Interne Verrechnungen
+
 1 Interne Verrechnungen sind Gutschriften und Belastungen für erbrachte
+
 Leistungen zwischen Verwaltungseinheiten.
-2 Der Staatsrat kann die Tätigkeiten und die Verwaltungseinheiten
+Der Staatsrat kann die Tätigkeiten und die Verwaltungseinheiten
 bestimmen, für die solche Verrechnungen zur Anwendung kommen.
+
+2
 
 6
 
@@ -298,17 +335,22 @@ zusätzliche Abschreibungen in den Voranschlag eingestellt werden.
 kaufmännischen Grundsätzen abzuschreiben.
 Art. 28
 Rückstellungen
-1 Eine Rückstellung ist ein Passivposten der Staatsrechnung zur
+Eine Rückstellung ist ein Passivposten der Staatsrechnung zur
 Finanzierung einer bereits beschlossenen Ausgabe, deren Einzelheiten
 noch nicht festgelegt sind.
 2 Die Bildung einer Rückstellung rechtfertigt sich nur für bedeutende
 Ausgaben.
+1
+
 4. KAPITEL
 Kreditarten
 1. Verpflichtungskredit
 Art. 29
+
 Grundsätze
+
 1 Der Verpflichtungskredit gibt die Ermächtigung, gemäss Artikel 30 bis
+
 zu einer bestimmten Summe finanzielle Verpflichtungen für
 Investitionsvorhaben oder Beitragsgewährungen einzugehen, die sich über
 ein oder mehrere Jahre erstrecken.
@@ -329,10 +371,12 @@ Finanzhaushalt des Staates – G
 4 Verpflichtungskredite werden mit einem Dekret als Objekt-, Rahmen-
 
 oder Zusatzkredit bewilligt.
-
 Art. 30
+
 Gegenstand
+
 1 Verpflichtungskredite sind einzuholen insbesondere für:
+
 a) Bruttoinvestitionsausgaben, die wertmässig 1/8 % der Gesamtausgaben
 der letzten vom Grossen Rat genehmigten Jahresrechnung übersteigen;
 b) Bruttoausgaben für den Umbau und die Renovierung von
@@ -340,7 +384,7 @@ Liegenschaften, die je Einzelobjekt wertmässig 1/8 % der
 Gesamtausgaben der letzten vom Grossen Rat genehmigten
 Jahresrechnung übersteigen;
 c) Ausgaben für Investitionsbeiträge, deren Kosten zu Lasten des Staates
-über einen Zeitraum von mindestens drei Jahren 1/8 % der
+über einen Zeitraum von mindestens drei Jahren 1/8 %der
 Gesamtausgaben der letzten vom Grossen Rat genehmigten
 Jahresrechnung übersteigen;
 d) Bruttoausgaben von über 500 000 Franken für Studien zur Schätzung
@@ -355,13 +399,15 @@ a) Objektkredit
 Der Objektkredit ist ein Verpflichtungskredit für ein Einzelvorhaben.
 Art. 32
 b) Rahmenkredit
-1 Der Rahmenkredit gibt die Ermächtigung, für die Ausführung eines
+Der Rahmenkredit gibt die Ermächtigung, für die Ausführung eines
 bestimmten Programms finanzielle Verpflichtungen einzugehen.
 2 Rahmenkredite werden für die Dauer von mindestens zwei Jahren
 gesprochen.
 3 Im Beschluss über die Bewilligung eines Rahmenkredits wird das
 zuständige Organ für die Aufteilung des Kredits auf die einzelnen
 Vorhaben des Programms bezeichnet.
+1
+
 Art. 33
 c) Zusatzkredit
 1 Erweist sich ein Verpflichtungskredit als nicht ausreichend, so muss ein
@@ -385,19 +431,24 @@ Stellungnahme
 der
 Finanzund
 Geschäftsprüfungskommission ein.
-
 2. Voranschlagskredit
 Art. 34
+
 Begriff
+
 1 Mit dem Voranschlagskredit ermächtigt der Gross Rat den Staatsrat für
+
 ein Jahr, eine Budgetposition für den bezeichneten Zweck bis zum
 festgelegten Betrag zu belasten.
 2 Ausgaben, für die bei der Genehmigung des Voranschlages keine
 Rechtsgrundlage besteht, bleiben bis zum Inkrafttreten der
 Rechtsgrundlage gesperrt.
 Art. 35
+
 Nachtragskredit
+
 1 Der Nachtragskredit dient zur Ergänzung eines Voranschlagskredits. Der
+
 Staatsrat gewährt ihn, bevor die Verpflichtung eingegangen wird, sofern es
 sich um eine unvorhersehbare, dringliche und unerlässliche Ausgabe
 handelt.
@@ -412,12 +463,13 @@ Kontenplans werden im Ausführungsreglement festgelegt.
 3 Die Nachtragskredite sind periodisch dem Grossen Rat zu unterbreiten.
 Art. 36
 Kreditüberschreitung
-1 Kreditüberschreitungen sind zulässig, sofern die Mehrausgabe im
+Kreditüberschreitungen sind zulässig, sofern die Mehrausgabe im
 gleichen Rechnungsjahr durch entsprechende sachbezogene Einnahmen
 gedeckt ist.
 2
 Der Grosse Rat ist bei der Rechnungsablage über diese
 Kreditüberschreitungen zu informieren.
+1
 
 9
 
@@ -441,6 +493,13 @@ Finanzplanung periodisch aktualisiert.
 2 Der Finanzplan enthält namentlich eine Schätzung:
 a) des Aufwandes und des Ertrags der Laufenden Rechnung;
 b) der Ausgaben und der Einnahmen der Investitionsrechnung;
+bbis)der
+voraussichtlichen
+Ergebnisse
+nach
+Leistungen
+der
+Verwaltungseinheiten mit leistungsorientierter Führung;
 c) des Finanzbedarfs und der entsprechenden Deckungsmöglichkeiten;
 d) der Entwicklung des Vermögens und der Schulden.
 3 Der Staatsrat stellt den Finanzplan dem Grossen Rat zur Kenntnisnahme
@@ -454,28 +513,34 @@ a) Begriff
 Einnahmen für ein Rechnungsjahr auf.
 2 Er ist gemäss dem organisatorischen Aufbau der Verwaltung und nach
 dem Kontenrahmen für die Verwaltungsrechnung gegliedert.
-
 Art. 40
 b) Genehmigung
-1 Der Staatsrat genehmigt den Voranschlagsentwurf jeweils bis zum 15.
-September, wobei er sich auf den Finanzplan stützt. Er überweist ihn dem
-Grossen Rat für die Novembersession.
+Der Staatsrat genehmigt den Voranschlagsentwurf jeweils bis zum
+15. September, wobei er sich auf den Finanzplan stützt. Er überweist ihn
+dem Grossen Rat für die Novembersession.
 2 Der Voranschlag wird durch eine Botschaft und einen Dekretsentwurf
 ergänzt.
-3 Genehmigt der Grosse Rat den Voranschlag nicht bis zum 31. Dezember,
-so ist der Staatsrat nur dazu ermächtigt, die für die Verwaltungstätigkeit
+1
+
 10
 
 Finanzhaushalt des Staates – G
 
 610.1
 
+3 Genehmigt der Grosse Rat den Voranschlag nicht bis zum 31. Dezember,
+
+so ist der Staatsrat nur dazu ermächtigt, die für die Verwaltungstätigkeit
 und die Realisierung der laufenden Investitionen unerlässlichen Ausgaben
 zu tätigen.
-Art. 40a c) Grundsatz des ausgeglichenen Haushalts
+Art. 40a
+
+c) Grundsatz des ausgeglichenen Haushalts
+
 1 Der Voranschlag der Laufenden Rechnung des Staates ist ausgeglichen
+
 (Art. 83 Abs. 1 KV).
-2 In einer schwierigen konjunkturellen Lage und bei allfälligen
+In einer schwierigen konjunkturellen Lage und bei allfälligen
 ausserordentlichen Finanzbedürfnissen sind Voranschlagsdefizite jedoch
 zulässig.
 3 Die infolge dieser Situationen entstandenen Verluste sind in den
@@ -483,8 +548,10 @@ folgenden Jahren auszugleichen (Art. 83 Abs. 3 KV). Gelingt dies nicht, so
 muss der Grosse Rat die Erhöhung des Steuerfusses der direkten
 Kantonssteuern oder die vorübergehende Erhebung von Zusatzabgaben
 beschliessen.
+2
+
 Art. 40b d) Schwierige konjunkturelle Lage
-1 In einer schwierigen konjunkturellen Lage darf das Defizit des
+In einer schwierigen konjunkturellen Lage darf das Defizit des
 Voranschlags der Laufenden Rechnung höchstens 2 % des Gesamtertrags
 vor internen Verrechnungen betragen.
 2 Die konjunkturelle Lage kann insbesondere im Fall einer Rezession, die
@@ -497,23 +564,33 @@ kann.
 4 Im Ausführungsreglement werden die Eckdaten festgelegt, die dazu
 dienen, die konjunkturelle Lage zu beurteilen und zu bestimmen, wann von
 der Regel des ausgeglichenen Haushalts abgewichen werden kann.
-Art. 40c e) Ausserordentliche Finanzbedürfnisse
+1
+
+Art. 40c
+
+e) Ausserordentliche Finanzbedürfnisse
+
 1 Der Grosse Rat kann mit der Mehrheit seiner Mitglieder das Defizit des
+
 Voranschlags der Laufenden Rechnung bei ausserordentlichen
 Finanzbedürfnissen über der Grenze nach Artikel 40b Abs. 1 festsetzen.
 2 Als ausserordentlich gelten Finanzbedürfnisse:
 a) die durch Katastrophen oder andere aussergewöhnliche Ereignisse und
 Situationen verursacht werden;
-b) die insgesamt mehr als 1 % des Gesamtertrags vor internen
-Verrechnungen ausmachen.
 11
 
 Finanzhaushalt des Staates – G
 
 610.1
 
-Art. 40d f) Ausgleich
+b) die insgesamt mehr als 1 % des Gesamtertrags vor internen
+Verrechnungen ausmachen.
+Art. 40d
+
+f) Ausgleich
+
 1 Das Defizit der Laufenden Rechnung, nach Abzug der ausserordentlichen
+
 Einnahmen, wird in den künftigen Voranschlägen über einen Zeitraum von
 längstens fünf Jahren ausgeglichen. Der Ausgleich beginnt mit dem
 Voranschlag des übernächsten Rechnungsjahres.
@@ -523,8 +600,11 @@ Ausgleich um höchstens zwei Jahre verlängern.
 3 Die ausserordentlichen Einnahmen nach Absatz 1 werden im
 Ausführungsreglement umschrieben.
 Art. 41
+
 g) Auswirkungen auf die Kantonssteuern
+
 1 Die Steuerfüsse der Einkommens- und Vermögenssteuer der natürlichen
+
 Personen, der Gewinn- und Kapitalsteuer der juristischen Personen sowie
 der Minimalsteuer werden jedes Jahr vom Grossen Rat nach Massgabe des
 Voranschlagsergebnisses festgesetzt.
@@ -553,7 +633,6 @@ sehr hohen ausserordentlichen Ausgaben durch eine vorübergehende
 Erhebung eines Steuerzuschlages auf den Kantonssteuern beschliessen.
 Dieser Beschluss gilt weder für die Gemeindesteuer noch für die
 Kirchensteuer .
-
 12
 
 Finanzhaushalt des Staates – G
@@ -577,6 +656,92 @@ verabschieden und dem Grossen Rat für die Maisession zu überweisen.
 4 Der Staatsrat legt fest, bis zu welchem Zeitpunkt die Ausgaben und
 Einnahmen auf Rechnung des Vorjahres verbucht werden können.
 5…
+KAPITEL 5a
+Leistungsorientierte Führung
+Art. 42a
+
+Budget nach Leistungen
+a) Inhalt
+1 Das Budget der Verwaltungseinheit mit leistungsorientierter Führung
+weist für jede Leistung und jede Leistungsgruppe den Gesamtaufwand und
+den Gesamtertrag sowie den daraus resultierenden Saldo aus.
+2 In den Budgetnachweisen sind ausserdem nach Leistung und
+Leistungsgruppe die jährlichen Ziele und die betreffenden Indikatoren
+anzugeben.
+3 Die für die Finanzen zuständige Direktion regelt die Darstellung des
+Budgets im Einzelnen.
+Art. 42b
+
+b) Beschluss
+
+1 Gegenstand des Budgetbeschlusses des Grossen Rates ist der Saldo von
+
+Aufwand und Ertrag jeder Leistungsgruppe.
+
+2 Für die Aufwand- und Ertragsarten der Laufenden Rechnung, die in den
+
+Leistungsgruppen nicht eingerechnet sind, sowie die Ausgaben und
+13
+
+Finanzhaushalt des Staates – G
+
+610.1
+
+Einnahmen der Investitionsrechnung gilt die ordentliche Beschlussfassung
+nach Artikel 34 dieses Gesetzes.
+Art. 42c Rechnung nach Leistungen
+Die Rechnung wird in derselben Form und nach denselben Regeln
+dargestellt und genehmigt wie das Budget.
+Art. 42d Mehrjahreskredite nach Leistungen
+1 Der Staatsrat kann den Verwaltungseinheiten mit leistungsorientierter
+Führung einen Mehrjahreskredit nach Leistungen oder Leistungsgruppen
+gewähren.
+2 Der Mehrjahreskredit muss den Finanzplan einhalten.
+3 Der Mehrjahreskredit ist für den Grossen Rat nicht verbindlich.
+4 Der Staatsrat führt auf dem Reglementsweg die Bedingungen und
+Rechtswirkungen aus, mit denen die Gewährung eines Mehrjahreskredits
+für die Verwaltungseinheit verbunden ist.
+Art. 42e Kosten- und Leistungsrechnung
+Die Verwaltungseinheiten mit leistungsorientierter Führung führen
+parallel zur Finanzbuchhaltung eine Kosten- und Leistungsrechnung.
+2 Mit dieser Buchhaltung müssen für jede Leistung Aufwand und Ertrag,
+die vollständigen Kosten und der Kostendeckungsgrad bestimmt werden
+können. Als Grundlage dienen die pro Leistung erbrachten Arbeitsstunden.
+1
+
+Art. 42f
+
+Controlling
+
+1 Der Staatsrat richtet ein Controlling-System ein, das der Steuerung und
+
+Kontrolle der Verwendung der leistungs- und leistungsgruppenbezogenen
+Kredite dient und die Einhaltung der Zielvorgaben gewährleisten soll.
+2 Das Controlling umfasst insbesondere die Leistungen, das Personal und
+die Finanzen sowie gegebenenfalls die Erfüllung des Leistungsauftrags.
+3 Es wird mit Hilfe von Kennzahlensystemen und von periodischen
+Berichten auf der Stufe der Verwaltungseinheit, der Direktion, der sie
+untersteht, und des Staatsrates ausgeübt.
+Art. 42g
+
+Abweichung von gesetzlichen Bestimmungen
+
+1 Der Staatsrat kann beim Vollzug des Budgets nach Leistungen von den
+
+Bestimmungen der Artikel 34–37 dieses Gesetzes abweichen.
+
+14
+
+Finanzhaushalt des Staates – G
+
+610.1
+
+2
+
+Er kann insbesondere von den Rechnungslegungsgrundsätzen der
+qualitativen, quantitativen und zeitlichen Bindung abweichen. Die Kredite
+können aber nicht von einer Leistungsgruppe auf eine andere übertragen
+werden.
 6. KAPITEL
 Organe, Aufgaben und Zuständigkeit
 Art. 43
@@ -594,25 +759,36 @@ die Bürgschafts- und andere Garantieleistungen sowie die Beteiligung
 an Wirtschaftsunternehmen, wenn die Beträge höher sind als 0,2 ‰ des
 Aufwands der letzten vom Grossen Rat genehmigten Laufenden
 Rechnung.
-
-13
-
-Finanzhaushalt des Staates – G
-
-610.1
-
 h) Er bewilligt den Erwerb und die Veräusserung von Vermögenswerten
 des Finanzvermögens, die wertmässig mehr als ½ % des Aufwands der
 letzten vom Grossen Rat genehmigten Laufenden Rechnung
 ausmachen.
 Art. 44
+
 Staatsrat
+
 1 Dem Staatsrat obliegt die Führung des Staatshaushaltes.
 2 Er ist insbesondere zuständig für:
-a) die Genehmigung des Finanzplans;
-b) die Verabschiedung des Voranschlagsentwurfs;
-c) die Verabschiedung der Jahresrechnung;
-d) die Unterbreitung von Verpflichtungskrediten an den Grossen Rat;
+
+a)
+b)
+c)
+d)
+
+die Genehmigung des Finanzplans;
+die Verabschiedung des Voranschlagsentwurfs;
+die Verabschiedung der Jahresrechnung;
+die Unterbreitung von Verpflichtungskrediten an den Grossen Rat;
+
+15
+
+Finanzhaushalt des Staates – G
+
+610.1
+
+dbis)die Gewährung der Mehrjahreskredite für die Verwaltungseinheiten
+mit leistungsorientierter Führung; die Artikel 29 und 30 über die
+Verpflichtungskredite bleiben vorbehalten;
 e) die Gewährung von Nachtragskrediten;
 f) den Erwerb von Immobilien des Verwaltungsvermögens, die
 Bürgschafts- und andere Garantieleistungen sowie die Beteiligung an
@@ -634,19 +810,27 @@ k) die Zweckänderung von Verwaltungsvermögen;
 l) die Umwandlung von nicht mehr benötigtem Verwaltungsvermögen in
 Finanzvermögen;
 m) die Annahme im Namen des Staates von Erbschaften, Legaten und
-Schenkungen, unter Vorbehalt gegenteiliger Gesetzesbestimmungen.
+Schenkungen, unter Vorbehalt gegenteiliger Gesetzesbestimmungen;
+n) den Abschluss der Programmvereinbarungen mit dem Bund, unter
+Vorbehalt der Bestimmungen der Artikel 29 und 30 über die
+Verpflichtungskredite.
 3 Der Staatsrat kann seinen Direktionen und den ihnen angegliederten
 Anstalten mit eigener Rechtspersönlichkeit die Befugnis übertragen,
 Verpflichtungen für im Voranschlag vorgesehene Ausgaben einzugehen
-14
+und entsprechende Zahlungsanweisungen zu zeichnen. Die Einzelheiten
+dieser Kompetenzdelegation werden in einem Reglement des Staatsrates
+festgelegt.
+4
+Der Staatsrat kann die Kompetenz zum Abschluss von
+Programmvereinbarungen auf dem Verordnungsweg und für einen
+bestimmten Bereich einer Direktion übertragen.
+
+16
 
 Finanzhaushalt des Staates – G
 
 610.1
 
-und entsprechende Zahlungsanweisungen zu zeichnen. Die Einzelheiten
-dieser Kompetenzdelegation werden in einem Reglement des Staatsrates
-festgelegt.
 Art. 45
 Direktionen
 1 Die Direktionen wirken bei der Führung des Staatshaushalts mit.
@@ -655,6 +839,8 @@ a) die Vorbereitung ihres Entwurfs für den Finanzplan und ihres
 Vorentwurfs zum Voranschlag sowie die Erstellung der Nachweise
 ihrer Jahresrechnung;
 b) die Ausarbeitung der Verpflichtungskreditbegehren;
+bbis)die Beantragung der Mehrjahreskredite für die Verwaltungseinheiten
+mit leistungsorientierter Führung beim Staatsrat;
 c) die Verwendung von Voranschlagskrediten, die im Rahmen der
 besonderen gesetzlichen Bestimmungen oder der vom Staatsrat
 erlassenen reglementarischen Bestimmungen gewährt worden sind;
@@ -684,7 +870,7 @@ d) die Stellungnahme zu Nachtragskreditbegehren zuhanden des
 Staatsrates;
 1
 
-15
+17
 
 Finanzhaushalt des Staates – G
 
@@ -704,7 +890,22 @@ der Staatsrat keine andere Direktion damit beauftragt hat;
 j) die Erstellung der Finanzstatistik;
 k) die Bewilligung der Schaffung einer separaten Kassen- und
 Buchhaltungsstelle sowie der Eröffnung von Postcheck- oder
-Bankkonten.
+Bankkonten;
+l) die Ausarbeitung der in den Verwaltungseinheiten anwendbaren
+Konzepte für die Kosten- und Leistungsrechnung und für das
+Controlling;
+m) die Festlegung von Regeln für die Berechnung und die Kontierung der
+Kosten und den Entscheid bei diesbezüglichen Differenzen;
+n) die Beurteilung in Zusammenarbeit mit der betroffenen Direktion, ob
+eine
+Verwaltungseinheit
+die
+Voraussetzungen
+für
+die
+leistungsorientierte Führung erfüllt;
+o) die Unterstützung des Staatsrates bei der Durchführung des
+Controllings.
 2 Die für die Finanzen zuständige Direktion verfügt bei der Erfüllung
 dieser Aufgaben insbesondere über die Finanzverwaltung.
 1) Heute: Finanzdirektion.
@@ -717,6 +918,13 @@ a) Sie verwenden die Kredite und die ihnen anvertrauten Vermögenswerte
 effizient und wirtschaftlich.
 b) Sie erstellen die zur Ausarbeitung des Finanzplans, des Voranschlages
 und der Staatsrechnung erforderlichen Unterlagen.
+
+18
+
+Finanzhaushalt des Staates – G
+
+610.1
+
 c) Sie kontrollieren die Verpflichtungen und die Kreditbeanspruchung
 und führen die Buchhaltung und die Inventare.
 d) Sie besorgen das Inkasso der Einnahmen und machen die finanziellen
@@ -725,19 +933,15 @@ e) Sie führen eine interne Kontrolle ein.
 2 Sie können nur im Rahmen der verfügbaren Kredite und der ihnen
 übertragenen Befugnisse Verpflichtungen für im Voranschlag vorgesehene
 Ausgaben eingehen oder Zahlungen anordnen.
-
-16
-
-Finanzhaushalt des Staates – G
-
-610.1
-
 7. KAPITEL
 Finanzkontrolle
 Art. 48
+
 Organisation
+
 1 Die Finanzkontrolle wird durch das Finanzinspektorat vorgenommen.
 2 Das Finanzinspektorat ist eine fachlich selbständige Dienststelle, die der
+
 für die Finanzen zuständigen Direktion administrativ zugewiesen ist. Es ist
 in der Erfüllung seiner Aufgaben unabhängig.
 3 Das Finanzinspektorat kann seine Kontrollen unangemeldet und jederzeit
@@ -762,29 +966,43 @@ Das Finanzinspektorat prüft bei seiner Tätigkeit insbesondere die richtige
 Rechtsanwendung, die Sparsamkeit, die Wirtschaftlichkeit sowie die
 rechnerische Richtigkeit und die wahrheitsgemässe Verbuchung.
 Art. 50
+
 Tätigkeitsbereich
+
 1 Die Kontrolltätigkeit des Finanzinspektorates erstreckt sich auf:
+
 a) die Kantonsverwaltung und ihre Anstalten;
 b) die vom Grossen Rat oder vom Staatsrat bezeichneten Organe, in
 Ausführung von Sonderaufträgen.
-2 Das Finanzinspektorat kann mit der Rechnungsprüfung bei Institutionen
-und Unternehmen beauftragt werden, denen der Staat eine öffentliche
-Aufgabe übertragen hat oder finanzielle Beiträge gewährt.
-Art. 51
-Aufgaben
-1 Dem Finanzinspektorat obliegt die Überprüfung:
-a) der Phasen des Voranschlagsvollzugs;
-b) der Buchhaltung und der Kassenbestände;
-c) der von den Dienststellen und Anstalten geführten Bücher;
-17
+19
 
 Finanzhaushalt des Staates – G
 
 610.1
 
-d) des Vorhandenseins von Vermögenswerten und Inventaren;
-e) der Bauabrechnungen;
-f) der
+2 Das Finanzinspektorat kann mit der Rechnungsprüfung bei Institutionen
+
+und Unternehmen beauftragt werden, denen der Staat eine öffentliche
+Aufgabe übertragen hat oder finanzielle Beiträge gewährt.
+Art. 51
+
+Aufgaben
+
+1 Dem Finanzinspektorat obliegt die Überprüfung:
+
+a)
+b)
+c)
+d)
+e)
+f)
+
+der Phasen des Voranschlagsvollzugs;
+der Buchhaltung und der Kassenbestände;
+der von den Dienststellen und Anstalten geführten Bücher;
+des Vorhandenseins von Vermögenswerten und Inventaren;
+der Bauabrechnungen;
+der
 Arbeitsvergebungen
 und
 bedeutender
@@ -792,6 +1010,8 @@ Materialund
 Ausrüstungskäufe;
 g) der Rechnungsstellung und des Inkassos;
 h) der Führung der Verpflichtungskontrolle;
+hbis)der Kosten- und Leistungsrechnung der Verwaltungseinheiten mit
+leistungsorientierter Führung;
 i) der Arbeitsorganisation und der Wirksamkeit der vorbeugenden
 Massnahmen im Bereich der finanziellen Sicherheit;
 j) der
@@ -821,6 +1041,13 @@ oder
 Treuhandgesellschaften
 vorgenommenen
 Revisionen zu.
+
+20
+
+Finanzhaushalt des Staates – G
+
+610.1
+
 Art. 53
 Kontrollberichte
 1 Das Finanzinspektorat hält in einem Bericht die Art und den Umfang
@@ -828,18 +1055,15 @@ seiner Prüfungen sowie das Ergebnis seiner Kontrollen fest.
 2 Der Staatsrat und die Finanz- und Geschäftsprüfungskommission erhalten
 die Kontrollberichte des Finanzinspektorats.
 Art. 54
+
 Revisionsbemerkungen
+
 1 Stellt das Finanzinspektorat Mängel oder Fehler fest, so setzt es dem
+
 überprüften Organ in seinem Bericht eine Frist zur Behebung derselben; es
 kann in seinem Bericht Anträge stellen.
 2 Wenn das Finanzinspektorat nichts anderes bestimmt, hat das überprüfte
 Organ zu jeder Bemerkung und zu jedem Antrag im Kontrollbericht innert
-18
-
-Finanzhaushalt des Staates – G
-
-610.1
-
 dreissig Tagen schriftlich Stellung zu nehmen. Es richtet seine
 Stellungnahme an das Finanzinspektorat und an die Adressaten des
 Kontrollberichts.
@@ -865,6 +1089,12 @@ Es werden aufgehoben:
 a) das Finanzgesetz vom 15. November 1960 (SGF 610.1);
 b) das Dekret vom 25. September 1992 über die Tilgungsdauer der
 Verpflichtungskredite (SGF 610.1a).
+21
+
+Finanzhaushalt des Staates – G
+
+610.1
+
 Art. 58
 Änderung bisherigen Rechts
 Das Gesetz vom 7. Juli 1972 über die Kantonssteuern (SGF 631.1) wird
@@ -878,10 +1108,4 @@ bestimmt den Zeitpunkt des Inkrafttretens. 1)
 Anwendung der Bestimmungen dieses Gesetzes aufgestellt.
 1) Datum des Inkrafttretens: 1. Januar 1996 (StRB 14.3.1995).
 
-19
-
-Finanzhaushalt des Staates – G
-
-610.1
-
-20
+22
