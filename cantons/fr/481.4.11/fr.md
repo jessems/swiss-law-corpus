@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "481.4.11"
 title: "Verordnung über das Konservatorium"
 lang: "fr"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/27339/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/27340/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5894"
 format: "pdf"
 ---
@@ -39,9 +39,11 @@ b) la Haute Ecole de musique (HEM), qui groupe les classes
 professionnelles et propose des filières de formation.
 Art. 3
 Directeur ou directrice
-1 Le directeur ou la directrice du Conservatoire assume la direction
+Le directeur ou la directrice du Conservatoire assume la direction
 artistique et administrative de l’école, organise et surveille l’enseignement.
 2 Il ou elle prépare les affaires à traiter par la commission.
+1
+
 1
 
 Conservatoire – O
@@ -67,10 +69,9 @@ concernant l’engagement, le statut ou l’activité du directeur ou de la
 directrice, la désignation des doyens et des doyennes et l’activité d’un
 doyen ou d’une doyenne déterminé-e.
 4 La commission désigne un ou une secrétaire.
-
 Art. 5
 b) Attributions
-1 La commission veille au bon fonctionnement du Conservatoire et
+La commission veille au bon fonctionnement du Conservatoire et
 contribue à son rayonnement. Elle est un organe de liaison entre celui-ci et
 les milieux intéressés par les buts qu’elle poursuit. Elle peut faire toute
 proposition de nature à favoriser la gestion et le développement du
@@ -88,6 +89,7 @@ e) l’engagement du directeur ou de la directrice ;
 f) la désignation des doyens ou des doyennes ;
 g) le projet de budget, les comptes et le rapport de gestion du
 Conservatoire.
+1
 
 2
 
@@ -107,8 +109,11 @@ président ou la présidente peut voter ; en cas d’égalité des voix, il ou e
 départage. Si un membre le demande, le vote a lieu au bulletin secret.
 4 Les délibérations de la commission font l’objet d’un procès-verbal.
 Art. 7
+
 d) Bureau
+
 1 Le bureau de la commission est formé du président ou de la présidente,
+
 du vice-président ou de la vice-présidente et de trois autres membres de la
 commission désignés par celle-ci. Le directeur ou la directrice et la
 personne représentant la Direction peuvent assister aux séances avec voix
@@ -124,8 +129,11 @@ Le directeur ou la directrice est appuyé-e, dans ses tâches de direction de
 l’Ecole de musique (ci-après : l’EM), par la conférence des doyens et des
 doyennes, le conseil de direction et le bureau administratif.
 Art. 9
+
 Doyens et doyennes
+
 1 La Direction désigne, en principe pour chaque branche enseignée à l’EM,
+
 un doyen ou une doyenne. Un même doyen ou une même doyenne peut
 être choisi-e pour plusieurs branches. Les doyens et les doyennes sont
 désignés sur la base d’une mise au concours interne, pour une période de
@@ -150,7 +158,7 @@ doyennes exercent leur activité.
 charges arrêté par la Direction.
 Art. 10
 Conférence des doyens et des doyennes
-1 La conférence des doyens et des doyennes réunit les doyens et les
+La conférence des doyens et des doyennes réunit les doyens et les
 doyennes de chacune des branches enseignées à l’EM. Elle est présidée par
 le directeur ou la directrice.
 2 La conférence des doyens et des doyennes assume la responsabilité
@@ -169,6 +177,8 @@ ou de trois de ses membres.
 présente.
 6 Les délibérations de la conférence des doyens et des doyennes font
 l’objet d’un procès-verbal.
+1
+
 Art. 11
 Conférence de branche
 1 Chaque doyen ou chaque doyenne réunit au moins deux fois par année en
@@ -176,7 +186,6 @@ une conférence de branche les professeur-e-s qui enseignent la ou les
 branches dont il ou elle a la responsabilité.
 2 La conférence de branche assure la coordination des objectifs
 pédagogiques, des contenus et des méthodes de l’enseignement dans
-
 4
 
 Conservatoire – O
@@ -187,8 +196,11 @@ chaque branche. Elle peut être consultée sur la répartition des élèves et l
 choix du doyen ou de la doyenne.
 3 Les délibérations de la conférence de branche font l’objet d’un procèsverbal.
 Art. 12
+
 Conseil de direction
+
 1 Le conseil de direction se compose du directeur ou de la directrice, de
+
 l’adjoint administratif ou de l’adjointe administrative et d’une personne
 représentant les doyens et les doyennes. Il est présidé par le directeur ou la
 directrice.
@@ -257,8 +269,10 @@ L’admission des élèves aux examens et la délivrance des certificats et des
 diplômes sont fixées par un règlement séparé.
 Art. 19
 Année scolaire
-1 L’année scolaire administrative se compose de deux semestres. Elle
+L’année scolaire administrative se compose de deux semestres. Elle
 commence le 1er septembre et finit le 31 août.
+
+1
 
 6
 
@@ -269,6 +283,7 @@ Conservatoire – O
 2 L’année scolaire comprend au moins 37 semaines. La rentrée des classes
 
 a lieu entre le 15 août et le 15 septembre.
+
 3 Le calendrier scolaire et les dispositions sur le nombre et la durée des
 
 leçons sont établis par la Direction.
@@ -280,22 +295,32 @@ a) Principes
 directrice, compte tenu dans la mesure du possible du choix de l’élève.
 2 Le directeur ou la directrice attribue les leçons en priorité aux
 professeur-e-s au bénéfice de la reconnaissance officielle.
-
 Art. 21
+
 b) Degrés d’enseignement
+
 1 Le directeur ou la directrice fixe dans quels degrés chaque professeur-e
+
 est autorisé-e à exercer son enseignement.
+
 2 Pour prendre sa décision, le directeur ou la directrice s’appuie sur des
+
 critères et une procédure soumis préalablement à l’approbation de la
 Direction.
 3 Le directeur ou la directrice fixe le nombre et la durée des leçons par
 degré d’enseignement.
 Art. 22
+
 c) Lieux d’enseignement
+
 1 Le directeur ou la directrice fixe, au début de chaque année scolaire, le ou
+
 les lieux d’enseignement de chaque professeur-e.
+
 2 Chaque professeur-e est tenu-e d’accepter, à la demande du directeur ou
+
 de la directrice, des leçons dans un point d’enseignement décentralisé.
+
 Art. 23
 Siège de l’institution
 L’EM dispense des cours au siège du Conservatoire, à Granges-Paccot, à
@@ -329,17 +354,11 @@ conditions précitées n’est plus remplie.
 coût, l’achat d’instruments collectifs acquis par un tiers dans un point
 d’enseignement.
 Art. 25
-
 b) Responsable local-e
-
 1 Le ou la responsable local-e est chargé-e de l’organisation administrative
-
 d’un point d’enseignement décentralisé, en collaboration avec l’EM.
-Il ou elle participe aux séances d’information et de coordination
+2 Il ou elle participe aux séances d’information et de coordination
 convoquées par le directeur ou la directrice.
-
-2
-
 3. Elèves
 Art. 26
 Inscription
@@ -347,9 +366,13 @@ Tout nouveau ou toute nouvelle élève s’inscrit pour une année scolaire
 dans les délais fixés par l’EM. Sauf avis écrit de sa part, l’élève est
 automatiquement réinscrit-e l’année scolaire suivante.
 Art. 27
+
 Admission
+
 1 Le directeur ou la directrice détermine le degré où les élèves sont admis.
-2 Il ou elle peut fixer des dispositions particulières concernant les
+2
+
+Il ou elle peut fixer des dispositions particulières concernant les
 conditions d’admission d’un ou d’une élève dans un degré d’enseignement.
 Ces dispositions sont soumises à l’approbation de la Direction.
 Art. 28
@@ -370,6 +393,7 @@ Conservatoire – O
 2 Il ou elle entend le ou la professeur-e, l’élève ou, si ce dernier ou cette
 
 dernière est mineur-e, ses parents avant de prendre sa décision.
+
 Art. 29
 Sanctions disciplinaires
 En cas d’atteinte à l’ordre de l’EM, le directeur ou la directrice, après avoir
@@ -381,9 +405,12 @@ c) la suspension ;
 d) l’exclusion.
 4. Professeur-e-s
 Art. 30
+
 Statut
+
 1 Les professeur-e-s sont engagés par la Direction.
 2 Ils sont soumis à la législation sur le personnel de l’Etat ainsi qu’aux
+
 prescriptions réglementaires relatives au personnel enseignant de la
 Direction de l’instruction publique, de la culture et du sport, sous réserve
 des dispositions particulières de la présente ordonnance.
@@ -425,9 +452,10 @@ l’enseignant ou de l’enseignante et son lieu d’engagement.
 CHAPITRE 3
 Haute Ecole de musique (HEM)
 1. Organisation
+
 Art. 34
 Professeur-e titulaire
-1 La Direction désigne un ou une professeur-e titulaire pour chaque
+La Direction désigne un ou une professeur-e titulaire pour chaque
 domaine d’enseignement en classe professionnelle. La Direction peut
 renoncer à désigner un ou une professeur-e titulaire pour un domaine dont
 l’enseignement est peu développé.
@@ -437,6 +465,8 @@ la branche qu’il ou elle enseigne ; il ou elle remplit des tâches artistiques
 pédagogiques et de recherches.
 3 Ses tâches sont précisées dans un cahier des charges arrêté par la
 Direction.
+1
+
 Art. 35
 Conférence des professeur-e-s titulaires
 1 La conférence des professeur-e-s titulaires réunit les professeur-e-s
@@ -462,7 +492,6 @@ Conservatoire – O
 
 Les délibérations de la conférence des professeur-e-s titulaires font
 l’objet d’un procès-verbal.
-
 2. Etudes et enseignement
 Art. 36
 Plan d’études
@@ -475,10 +504,15 @@ Examens, promotions et délivrance de diplômes
 L’admission des élèves aux examens et la délivrance des certificats et des
 diplômes de la HEM sont fixées dans un règlement séparé.
 Art. 38
+
 Conditions d’admission
+
 1 L’accès à la HEM est subordonné à la réussite des examens d’admission.
+
 Ceux-ci se déroulent entre le mois de mai et celui de septembre.
+
 2 En outre, l’élève doit :
+
 a) être en possession d’une maturité gymnasiale ou professionnelle ou
 d’un diplôme reconnu, décerné par une école de culture générale de
 degré secondaire II ou
@@ -488,8 +522,11 @@ mesure où la personne candidate fait montre d’un talent hors du commun.
 4 Lorsqu’un ou une élève est admis-e en cours d’études, la Direction fixe la
 durée maximale de ses études au sein de la HEM.
 Art. 39
+
 Equivalences
+
 1 Sous réserve d’accords intercantonaux ou internationaux, le directeur ou
+
 la directrice décide quels sont les titres délivrés par d’autres établissements
 d’enseignement musical qu’il ou elle juge équivalents.
 2 Il ou elle peut subordonner la reconnaissance d’un titre à la réussite d’un
@@ -640,8 +677,11 @@ Congés
 Le directeur ou la directrice peut accorder des congés pour de justes
 motifs.
 Art. 52
+
 Renvoi
+
 1 Le directeur ou la directrice peut renvoyer un ou une élève si ce dernier
+
 ou cette dernière ne présente pas les aptitudes ou l’assiduité indispensables
 pour suivre normalement le programme.
 2 Il ou elle entend le ou la professeur-e concerné-e, l’élève ou, si ce dernier
@@ -675,9 +715,13 @@ d) les co-répétiteurs ou co-répétitrices.
 chaque catégorie de professeur-e-s sont précisées dans un cahier des
 charges arrêté par la Direction.
 Art. 55
+
 Statut
+
 1 Les professeur-e-s sont engagés par la Direction.
-2 Les professeur-e-s de la HEM sont soumis à la législation sur le
+2
+
+Les professeur-e-s de la HEM sont soumis à la législation sur le
 personnel de l’Etat, sous réserve des prescriptions réglementaires
 particulières.
 Art. 56
@@ -727,15 +771,20 @@ moins de 18 ans révolus, domiciliée sur son territoire et inscrite comme
 élève à l’EM.
 Art. 61
 d) Unité de calcul
-1 L’unité de calcul servant à déterminer la part annuelle de chaque
+L’unité de calcul servant à déterminer la part annuelle de chaque
 commune est la demi-heure de cours suivie par chaque jeune élève
 domicilié-e sur son territoire.
 2 Lorsqu’un ou une jeune élève change de domicile durant l’année scolaire,
 le calcul se fait au prorata du nombre de mois durant lesquels l’élève a été
 domicilié-e dans chacune des communes concernées.
+1
+
 Art. 62
+
 e) Justificatif
+
 1 Le Conservatoire adresse à chaque commune ayant des jeunes élèves
+
 inscrits aux cours de l’EM une liste justificative des leçons prises par
 chacun ou chacune durant une année scolaire.
 
@@ -748,6 +797,7 @@ Conservatoire – O
 2 Toute réclamation relative à la liste justificative peut être adressée au
 
 Conservatoire, dans un délai de trente jours dès réception de celle-ci.
+
 Art. 63
 Taxes de cours et d’examens
 1 Les taxes de cours et d’examens sont fixées par voie d’ordonnance.
@@ -762,7 +812,7 @@ d’enseignement, les taxes de cours sont majorées de 30 % pendant la durée
 du dépassement.
 Art. 64
 Remboursement de la taxe de cours
-1 L’élève quittant le Conservatoire en cours d’année scolaire pour des
+L’élève quittant le Conservatoire en cours d’année scolaire pour des
 raisons de force majeure peut bénéficier d’un remboursement de la taxe de
 cours, dès le moment de son départ.
 2 L’élève absent-e pour cause de maladie attestée par certificat médical,
@@ -773,6 +823,8 @@ remboursement de la taxe de cours.
 3 Le remboursement de la taxe est accordé par le Conservatoire à la
 demande de l’élève concerné-e, présentée dès que ce dernier ou cette
 dernière a connaissance d’une cause de remboursement.
+1
+
 Art. 65
 
 Taxes complémentaires
@@ -782,16 +834,18 @@ semestrielle fixée par voie d’ordonnance.
 2 Les apprenti-e-s et les étudiants ou étudiantes jusqu’à 25 ans révolus, sur
 présentation d’une carte de légitimation, sont exemptés de cette taxe
 complémentaire.
-
 Art. 66
 b) Elèves domiciliés à l’extérieur du canton
-1 Les élèves domiciliés à l’extérieur du canton paient une taxe
+Les élèves domiciliés à l’extérieur du canton paient une taxe
 complémentaire
 semestrielle
 fixée
 par
 voie
 d’ordonnance,
+
+1
+
 17
 
 Conservatoire – O
@@ -803,8 +857,11 @@ ordonnance.
 2 Sont exemptés de cette taxe complémentaire les élèves inscrits
 régulièrement dans une école relevant du canton.
 Art. 67
+
 Réductions de taxes
+
 1 Lorsque, dans une famille, plus d’un ou une enfant mineur-e, étudiant ou
+
 étudiante ou apprenti-e est inscrit-e à l’EM, les taxes de cours sont
 réduites, pour l’ensemble des enfants, de 10 % dès le deuxième enfant et
 de 20 % dès le troisième enfant.
@@ -836,7 +893,6 @@ ou doyennes de se déterminer sans délai sur la réclamation.
 5 Le directeur ou la directrice mène la procédure avec célérité et statue à
 bref délai. Il ou elle établit les faits sans être limité-e par le contenu de la
 réclamation ; il ou elle entend l’élève concerné-e et ses parents s’il ou si
-
 18
 
 Conservatoire – O
@@ -860,7 +916,7 @@ recourir lui-même ou elle-même qu’avec l’accord de ses parents.
 Art. 70
 c) Décisions de la Direction
 Les décisions de la Direction peuvent faire l’objet d’un recours, dans les
-trente jours, au Tribunal administratif.
+trente jours, au Tribunal cantonal.
 Art. 71
 
 Plaintes des parents et des élèves
@@ -876,11 +932,8 @@ plaignant ou la plaignante.
 décision qui déclare la plainte irrecevable ou mal fondée ou qui met des
 frais de procédure à sa charge.
 Art. 72
-
 b) Procédure de plainte
-
 1 La plainte est déposée par écrit auprès de l’autorité compétente, qui est le
-
 directeur ou la directrice lorsque la plainte est portée contre les actes ou les
 omissions d’un ou d’une professeur-e ou d’un doyen ou d’une doyenne, et
 qui est la Direction lorsque la plainte est portée contre les actes ou les
@@ -907,6 +960,7 @@ Indication des voies de droit
 Les décisions écrites qui affectent le statut de l’élève, notamment les
 décisions de renvoi et les sanctions disciplinaires, doivent indiquer la voie
 et le délai de réclamation ou de recours.
+
 Art. 74
 Requêtes, plaintes et recours des professeur-e-s
 Les requêtes, plaintes et recours des professeur-e-s sont réglés par la
@@ -914,8 +968,11 @@ législation sur le statut du personnel de l’Etat.
 CHAPITRE 6
 Dispositions finales
 Art. 75
+
 Dispositions transitoires
+
 1 Les élèves inscrits en classe professionnelle avant la date d’entrée en
+
 vigueur de la présente ordonnance poursuivent leurs études selon le
 règlement du 23 décembre 1991 concernant les examens pour les divers
 degrés d’enseignement de la musique au Conservatoire jusqu’à l’obtention
