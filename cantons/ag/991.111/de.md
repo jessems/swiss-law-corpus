@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "991.111"
 title: "Verordnung über den Vollzug des Strassenverkehrsrechtes"
 lang: "de"
-version: "2007-05-01"
-source: "https://www.lexfind.ch/tolv/3149/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/3152/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/978"
 format: "pdf"
 ---
@@ -207,17 +207,15 @@ Departement Bau,
 Das Departement Bau, Verkehr und Umwelt ist zuständig für 5)
 Verkehr und
 a) die in die kantonale Zuständigkeit fallenden Verkehrsanordnungen, Umwelt 4)
-Signalisationen, inklusive sämtlicher Wegweisungen und Markierungen auf National- und Kantonsstrassen gemäss § 1 GVS 6);
+Signalisationen, inklusive sämtlicher Wegweisungen und Markierungen auf Kantonsstrassen gemäss § 1 des Gesetzes über den Vollzug
+des Strassenverkehrsrechtes 6); 7)
 b) die Zustimmung zu Strassenreklamen im Sinne von § 3 Abs. 3 GVS;
 c) die Aufsicht über Verkehrsanordnungen, Signalisationen, Markierungen und Strassenreklamen auf Gemeindestrassen und privaten
 Strassen;
 d) die Anschaffung, das Aufstellen, den Unterhalt und die Erneuerung
-der Signale und Markierungen auf National- und Kantonsstrassen;
+der Signale und Markierungen auf Kantonsstrassen; 8)
 e) die Bewilligung zum Aufbruch von Kantonsstrassen und zur Ablage
 von Materialien.
-
-IIbis. Departement Gesundheit und Soziales 7)
-§ 6a 8)
 
 1) Aufgehoben durch Verordnung vom 18. November 1998, in Kraft seit 1. Januar
 
@@ -234,11 +232,10 @@ Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 Umsetzung der Regierungsreform vom 10. August 2005, in Kraft seit 1.
 September 2005 (AGS 2005 S. 462).
 6) SAR 991.100
-7) Fassung gemäss Ziff. 123 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 462).
-8) Eingefügt durch Verordnung vom 20. Februar 2002, in Kraft seit 1. April 2002
-(AGS 2002 S. 69).
+7) Fassung gemäss Verordnung vom 7. November 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 483).
+8) Fassung gemäss Verordnung vom 7. November 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 483).
 2) Fassung
 
 5
@@ -247,14 +244,16 @@ Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 
 Strassenverkehrsverordnung (SVV)
 
+IIbis. Departement Gesundheit und Soziales 1)
+§ 6a 2)
 Kantonales
-Laboratorium 1)
+Laboratorium 3)
 
-Das Kantonale Laboratorium 2) ist zuständig für den Vollzug der GGBV
+Das Kantonale Laboratorium 4) ist zuständig für den Vollzug der GGBV
 im Sinne von Art. 25 Abs. 1 GGBV sowie für die Kontrollen im Sinne
 quinquies
 von Art. 34 Abs. 2
-SDR 3).
+SDR 5).
 
 III. Gemeinden
 
@@ -269,30 +268,28 @@ b) die Bewilligung von Strassenreklamen gemäss § 3 GVS;
 c) die Bewilligung für die Verwendung von Motorfahrzeugen und
 Motorfahrrädern abseits öffentlicher Strassen zu Sport- und Vergnügungszwecken gemäss § 6 GVS;
 d) die Bewilligung für das Abstellen von Fahrzeugen ohne Kontrollschilder auf Gemeindestrassen gemäss Art. 20 Abs. 2 VRV;
-e) ... 4)
-f) 5) den Vollzug von ARV 1 und ARV 2 wie folgt:
+e) ... 6)
+f) 7) den Vollzug von ARV 1 und ARV 2 wie folgt:
 – Führung eines Verzeichnisses der unterstellten Betriebe;
 – Überprüfung, ob die verlangten Kontrollmittel geführt werden;
 – Abgabe der vorgeschriebenen Arbeitsbücher an die Unternehmer; Führen einer Liste über die jedem Unternehmer abgegebenen Arbeitsbücher, deren Nummern zu notieren sind;
 – Berichterstattung am Ende jedes zweiten Jahres zuhanden des
 Polizeikommandos;
-g) 6) die Bewilligung für radsportliche Veranstaltungen auf Gemeindestrassen sowie auf öffentlichen Strassen privater Eigentümer.
-2
-Das Departement Volkswirtschaft und Inneres kann, sofern die personellen und fachlichen Voraussetzungen gegeben sind, den Gemeinderat
-ermächtigen, 1)
 
-1) Heute: Amt für Verbraucherschutz
-2) Heute: Amt für Verbraucherschutz
-3) Heute: Art. 27 Abs. 4–6
-4) Aufgehoben durch Verordnung vom 22. Januar 1990, in Kraft seit 1. März 1990
+1) Fassung
 
+gemäss Ziff. 123 der Verordnung 1 über die Umsetzung der
+Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
+2005 S. 462).
+2) Eingefügt durch Verordnung vom 20. Februar 2002, in Kraft seit 1. April 2002
+(AGS 2002 S. 69).
+3) Heute: Amt für Verbraucherschutz
+4) Heute: Amt für Verbraucherschutz
+5) Heute: Art. 27 Abs. 4–6
+6) Aufgehoben durch Verordnung vom 22. Januar 1990, in Kraft seit 1. März 1990
 (AGS Bd. 13 S. 215).
-5) Fassung gemäss Verordnung vom 18. November 1998, in Kraft seit 1. Januar
-
+7) Fassung gemäss Verordnung vom 18. November 1998, in Kraft seit 1. Januar
 1999 (AGS 1998 S. 327).
-6) Eingefügt durch Verordnung vom 18. Dezember 1989, in Kraft seit 1. Januar
-
-1990 (AGS Bd. 13 S. 167).
 
 6
 
@@ -300,11 +297,15 @@ Strassenverkehrsverordnung (SVV)
 
 991.111
 
-a) 2) die Arbeits-, Lenk- und Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen nach ARV 1 und ARV 2 selber zu kontrollieren. Werden Mängel festgestellt, so hat die Gemeindebehörde
+g) 1) die Bewilligung für radsportliche Veranstaltungen auf Gemeindestrassen sowie auf öffentlichen Strassen privater Eigentümer.
+2
+Das Departement Volkswirtschaft und Inneres kann, sofern die personellen und fachlichen Voraussetzungen gegeben sind, den Gemeinderat
+ermächtigen, 2)
+a) 3) die Arbeits-, Lenk- und Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen nach ARV 1 und ARV 2 selber zu kontrollieren. Werden Mängel festgestellt, so hat die Gemeindebehörde
 Strafanzeige an das Bezirksamt zu erstatten;
-b) 3) im Innerortsbereich die Kontrollen nach Art. 130 ff. VZV vorzunehmen und Anzeigen zu erstatten. In Ausnahmefällen kann für einzelne Strecken die Kontrollermächtigung auch für den Ausserortsbereich erteilt werden. Die Gemeinden melden periodisch die vorgesehenen Kontrollen. Die Kantonspolizei überwacht und koordiniert
+b) 4) im Innerortsbereich die Kontrollen nach Art. 130 ff. VZV vorzunehmen und Anzeigen zu erstatten. In Ausnahmefällen kann für einzelne Strecken die Kontrollermächtigung auch für den Ausserortsbereich erteilt werden. Die Gemeinden melden periodisch die vorgesehenen Kontrollen. Die Kantonspolizei überwacht und koordiniert
 den Vollzug.
-§ 7bis 4)
+§ 7bis 5)
 1
 Die Einwohnerkontrollen prüfen die Identität der Gesuchstellerinnen und EinwohnerGesuchsteller für einen Lernfahr- oder Führerausweis im Sinne von Art. kontrolle
 11 Abs. 1 und 3 VZV, kleben deren Passfoto auf die Gesuchsunterlagen
@@ -318,33 +319,33 @@ und frankierte Antwortcouverts unentgeltlich zur Verfügung.
 Für die Auflage der Gesuchsformulare auf den Gemeinden kann das
 Strassenverkehrsamt eine angemessene Entschädigung ausrichten.
 
-IV. Private 5)
-§ 7a 6)
-Der Regierungsrat kann die Begleitung von Ausnahmetransporten Priva- Begleitung von
-Ausnahmeten übertragen.
-transporten
+1) Eingefügt durch Verordnung vom 18. Dezember 1989, in Kraft seit 1. Januar
 
-1) Fassung
-
+1990 (AGS Bd. 13 S. 167).
 gemäss Ziff. 123 der Verordnung 1 über die Umsetzung der
 Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 2005 S. 462).
-2) Fassung gemäss Verordnung vom 18. November 1998, in Kraft seit 1. Januar
+3) Fassung gemäss Verordnung vom 18. November 1998, in Kraft seit 1. Januar
 1999 (AGS 1998 S. 327).
-3) Fassung gemäss Verordnung vom 6. November 1996, in Kraft seit 1. Januar
+4) Fassung gemäss Verordnung vom 6. November 1996, in Kraft seit 1. Januar
 1997 (AGS 1996 S. 353).
-4) Eingefügt durch Verordnung vom 18. Februar 2003, in Kraft seit 1. April 2003
+5) Eingefügt durch Verordnung vom 18. Februar 2003, in Kraft seit 1. April 2003
 (AGS 2003 S. 67).
-5) Eingefügt durch Verordnung vom 19. April 2000, in Kraft seit 1. Juli 2000
-(AGS 2000 S. 76).
-6) Eingefügt durch Verordnung vom 19. April 2000, in Kraft seit 1. Juli 2000
-(AGS 2000 S. 76).
+2) Fassung
 
 7
 
 991.111
 
 Strassenverkehrsverordnung (SVV)
+
+IV. Private 1)
+
+Begleitung von
+Ausnahmetransporten
+
+§ 7a 2)
+Der Regierungsrat kann die Begleitung von Ausnahmetransporten Privaten übertragen.
 
 C. Verkehrsanordnungen, Signalisationen und
 Markierungen
@@ -358,9 +359,6 @@ n
 
 Zentrale Kartei
 
-Meldungen der
-Gemeinden
-
 § 8
 1
 Verzweigungen im Sinne von § 1 Abs. 1 GVS sind Kreuzungen, Gabelungen oder Einmündungen von Fahrbahnen. Ihnen gleichgestellt sind
@@ -368,35 +366,29 @@ Ausfahrten aus Parkplätzen, Tankstellen, Garagen, Fabriken, Höfen und
 dergleichen.
 2
 Verkehrsanordnungen, Signalisationen und Markierungen auf Gemeindestrassen und privaten Strassen fallen in die Zuständigkeit des Departements Bau, Verkehr und Umwelt, soweit sie sich auf Verzweigungen mit
-Kantonsstrassen beziehen oder die Verkehrssicherheit auf solchen Verzweigungen beeinträchtigen können. 1)
+Kantonsstrassen beziehen oder die Verkehrssicherheit auf solchen Verzweigungen beeinträchtigen können. 3)
 3
 Verkehrsanordnungen, die wesentliche Auswirkungen auf Kantonsstrassen haben können, bedürfen der Zustimmung des Departements Bau,
-Verkehr und Umwelt. 2)
-§ 9 3)
-Das Departement Bau, Verkehr und Umwelt führt über Verkehrsanordnungen im Kanton eine zentrale Kartei.
-§ 10
-Die Gemeinden melden Verkehrsanordnungen, die gemäss Art. 107 SSV
-veröffentlicht werden müssen, vor der Publikation dem Departement Bau,
 Verkehr und Umwelt. 4)
-2
-Bewilligungen für motorsportliche Veranstaltungen abseits öffentlicher
-Strassen sind jeweils auch dem Polizeikommando zuzustellen.
-1
+§ 9 5)
+Das Departement Bau, Verkehr und Umwelt führt über Verkehrsanordnungen im Kanton eine zentrale Kartei.
 
-1) Fassung
+1) Eingefügt durch Verordnung vom 19. April 2000, in Kraft seit 1. Juli 2000
 
+(AGS 2000 S. 76).
+2) Eingefügt durch Verordnung vom 19. April 2000, in Kraft seit 1. Juli 2000
+
+(AGS 2000 S. 76).
 gemäss Ziff. 123 der Verordnung 1 über die Umsetzung der
 Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 2005 S. 462).
-2) Fassung gemäss Ziff. 123 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 462).
-3) Fassung gemäss Ziff. 123 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 463).
 4) Fassung gemäss Ziff. 123 der Verordnung 1 über die Umsetzung der
 Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
+2005 S. 462).
+5) Fassung gemäss Ziff. 123 der Verordnung 1 über die Umsetzung der
+Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 2005 S. 463).
+3) Fassung
 
 8
 
@@ -404,15 +396,23 @@ Strassenverkehrsverordnung (SVV)
 
 991.111
 
+§ 10
+1
+Die Gemeinden melden Verkehrsanordnungen, die gemäss Art. 107 SSV Meldungen der
+veröffentlicht werden müssen, vor der Publikation dem Departement Bau, Gemeinden
+Verkehr und Umwelt. 1)
+2
+Bewilligungen für motorsportliche Veranstaltungen abseits öffentlicher
+Strassen sind jeweils auch dem Polizeikommando zuzustellen.
 § 11
 1
 Die Behörde, die eine Verkehrsanordnung erlassen hat, ist zuständig für Veröffentlichung
 die Veröffentlichung. Sie trägt die Kosten mit Ausnahme der Kosten bei
 Verkehrsanordnungen für private Ein- und Ausfahrten, die nach dem
-Verursacherprinzip zu verrechnen sind. 1)
+Verursacherprinzip zu verrechnen sind. 2)
 2
 Die Gemeinden melden dem Departement Bau, Verkehr und Umwelt ihr
-kommunales Publikationsorgan für Verkehrsanordnungen. 2)
+kommunales Publikationsorgan für Verkehrsanordnungen. 3)
 3
 Die Einsprachefrist richtet sich nach dem Datum der Publikation im
 kantonalen Amtsblatt.
@@ -425,32 +425,23 @@ Den von einem Fahr- oder Parkierungsverbot direkt betroffenen Grundeigentümern 
 § 12
 Die Behörde, die eine Verkehrsanordnung erlassen hat, ist zuständig für Ausnahmen
 die Bewilligung von Ausnahmen im Sinne von Art. 17 Abs. 1 SSV.
-§ 13 3)
+§ 13 4)
 1
 Dem Departement Bau, Verkehr und Umwelt obliegt die Beratung der Beratung
-Gemeinden und Privaten. 4)
-2
-Für die Kosten eines Verkehrsgutachtens gemäss Art. 108 Abs. 4 SSV
-und für die Beratung stellt das Departement Bau, Verkehr und Umwelt
-Gemeinden und Privaten Rechnung nach Aufwand. 5)
-3
-Der Kostenansatz liegt nach Massgabe der Tätigkeit pro Stunde zwischen Fr. 75.– und Fr. 190.–. Die Auslagen richten sich nach der Verord-
+Gemeinden und Privaten. 1)
 
-1) Fassung gemäss Verordnung vom 12. Juli 2000, in Kraft seit 1. September 2000
+1) Fassung
 
-(AGS 2000 S. 146).
 gemäss Ziff. 123 der Verordnung 1 über die Umsetzung der
 Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 2005 S. 463).
-3) Fassung gemäss Verordnung vom 12. Juli 2000, in Kraft seit 1. September 2000
+2) Fassung gemäss Verordnung vom 12. Juli 2000, in Kraft seit 1. September 2000
 (AGS 2000 S. 146).
-4) Fassung gemäss Ziff. 123 der Verordnung 1 über die Umsetzung der
+3) Fassung gemäss Ziff. 123 der Verordnung 1 über die Umsetzung der
 Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 2005 S. 463).
-5) Fassung gemäss Ziff. 123 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 463).
-2) Fassung
+4) Fassung gemäss Verordnung vom 12. Juli 2000, in Kraft seit 1. September 2000
+(AGS 2000 S. 146).
 
 9
 
@@ -458,32 +449,63 @@ Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 
 Strassenverkehrsverordnung (SVV)
 
-nung über Spesen, Sitzungsgelder und übrige Entschädigungen vom
-31. Januar 2001 1). 2)
+Für die Kosten eines Verkehrsgutachtens gemäss Art. 108 Abs. 4 SSV
+und für die Beratung stellt das Departement Bau, Verkehr und Umwelt
+Gemeinden und Privaten Rechnung nach Aufwand. 2)
+3
+Der Kostenansatz liegt nach Massgabe der Tätigkeit pro Stunde zwischen Fr. 75.– und Fr. 190.–. Die Auslagen richten sich nach der Verordnung über Spesen, Sitzungsgelder und übrige Entschädigungen vom
+31. Januar 2001 3). 4)
+2
 
 D. Strassenreklamen
 
 Zustimmung
 des Departements
 Bau, Verkehr und
-Umwelt 3)
+Umwelt 6)
 
-§ 14
+§ 14 5)
 1
-Gesuche für Strassenreklamen im Bereiche von Nationalstrassen, Kantonsstrassen und Gemeindestrassen im Verzweigungsbereich mit Kantonsstrassen gemäss § 3 GVS sind vom Gemeinderat samt den erforderlichen
-Unterlagen dem Departement Bau, Verkehr und Umwelt zur Zustimmung
-weiterzuleiten. 4)
+Gesuche für Strassenreklamen im Bereiche von Kantonsstrassen und
+Gemeindestrassen im Verzweigungsbereich mit Kantonsstrassen gemäss
+§ 3 des Gesetzes über den Vollzug des Strassenverkehrsrechtes sind vom
+Gemeinderat samt den erforderlichen Unterlagen dem Departement Bau,
+Verkehr und Umwelt zur Zustimmung weiterzuleiten.
 2
 Im Bereiche der Strassen nach Absatz 1 befinden sich Strassenreklamen,
-die der Fahrzeugführer auf National- oder Kantonsstrassen wahrnehmen
-kann.
-§§ 15–18 5)
+die der Fahrzeugführer auf Kantonsstrassen wahrnehmen kann.
+§§ 15–18 7)
 
-E. Zulassung von Veteranenfahrzeugen 6), 7)
+E. Zulassung von Veteranenfahrzeugen 8)
 
-Wechselkontrollschilder für Veteranenfahrzeuge
+1) Fassung
 
-§ 15 8)
+gemäss Ziff. 123 der Verordnung 1 über die Umsetzung der
+Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
+2005 S. 463).
+2) Fassung gemäss Ziff. 123 der Verordnung 1 über die Umsetzung der
+Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
+2005 S. 463).
+3) SAR 165.171
+4) Eingefügt durch Verordnung vom 10. September 2003, in Kraft seit 1. Januar
+2004 (AGS 2003 S. 309).
+5) Fassung gemäss Verordnung vom 7. November 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 483).
+6) Fassung gemäss Ziff. 123 der Verordnung 1 über die Umsetzung der
+Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
+2005 S. 463).
+7) Aufgehoben durch Verordnung vom 22. Januar 1990, in Kraft seit 1. März 1990
+(AGS Bd. 13 S. 215).
+8) Eingefügt durch Verordnung vom 28. September 1994, in Kraft seit 1. Oktober
+1994 (AGS Bd. 14 S. 658).
+
+10
+
+991.111
+
+Strassenverkehrsverordnung (SVV)
+
+§ 15 1)
 Ein Wechselschild oder Wechselschilderpaar
 20 Veteranenfahrzeuge erteilt.
 
@@ -491,33 +513,7 @@ wird
 
 für
 
-maximal
-
-1) SAR 165.171
-2) Eingefügt durch Verordnung vom 10. September 2003, in Kraft seit 1. Januar
-
-2004 (AGS 2003 S. 309).
-gemäss Ziff. 123 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 463).
-4) Fassung gemäss Ziff. 123 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 463).
-5) Aufgehoben durch Verordnung vom 22. Januar 1990, in Kraft seit 1. März 1990
-(AGS Bd. 13 S. 215).
-6) Aufgehoben durch Verordnung vom 22. Januar 1990, in Kraft seit 1. März 1990
-(AGS Bd. 13 S. 215).
-7) Eingefügt durch Verordnung vom 28. September 1994, in Kraft seit 1. Oktober
-1994 (AGS Bd. 14 S. 658).
-8) Fassung gemäss Verordnung vom 24. Oktober 2001, in Kraft seit 1. Januar 2002
-(AGS 2001 S. 244).
-3) Fassung
-
-10
-
-Strassenverkehrsverordnung (SVV)
-
-991.111
+maximal Wechselkontrollschilder für Veteranenfahrzeuge
 
 F. Verkehrsmedizinische Untersuchungen und
 Spezialuntersuchungen
@@ -543,21 +539,9 @@ Verkehrsunterricht anordnen, insbesondere wegen Nichtbeherrschens des
 Fahrzeuges und wegen Fahrens in angetrunkenem Zustand (Art. 40 und
 41 VZV).
 
-Gbis. Weitergabe von Daten 1)
-§ 20a 2)
-1
-Die Gemeindepolizeistellen mit verkehrspolizeilichen Funktionen erhal- Zugriff auf Daten
-Strassenten für die Kontrolle der Fahrberechtigung der Lenker und der Verkehrs- des
-verkehrsamtes
-berechtigung von Fahrzeugen sowie für die Identifikation der Halter im
-elektronischen Abrufverfahren Lesezugriff auf die Daten des Strassenverkehrsamtes gemäss Anhang.
+1) Fassung gemäss Verordnung vom 24. Oktober 2001, in Kraft seit 1. Januar 2002
 
-1) Eingefügt durch Verordnung vom 18. November 1998, in Kraft seit 1. Januar
-
-1999 (AGS 1998 S. 327).
-2) Eingefügt durch Verordnung vom 18. November 1998, in Kraft seit 1. Januar
-
-1999 (AGS 1998 S. 327).
+(AGS 2001 S. 244).
 
 11
 
@@ -565,6 +549,16 @@ elektronischen Abrufverfahren Lesezugriff auf die Daten des Strassenverkehrsamte
 
 Strassenverkehrsverordnung (SVV)
 
+Gbis. Weitergabe von Daten 1)
+
+Zugriff auf Daten
+des Strassenverkehrsamtes
+
+§ 20a 2)
+1
+Die Gemeindepolizeistellen mit verkehrspolizeilichen Funktionen erhalten für die Kontrolle der Fahrberechtigung der Lenker und der Verkehrsberechtigung von Fahrzeugen sowie für die Identifikation der Halter im
+elektronischen Abrufverfahren Lesezugriff auf die Daten des Strassenverkehrsamtes gemäss Anhang.
+2
 Das Strassenverkehrsamt kann zur Verminderung des Aufwandes für die
 Auskunftserteilung benachbarten kantonalen und kommunalen Polizeistellen sowie den Zollämtern im Kanton den Lesezugriff gemäss Absatz 1
 gewähren.
@@ -577,41 +571,25 @@ machen.
 Es kann zudem den Versicherungsunternehmen, die in der Schweiz als
 Anbieter der Motorfahrzeughaftpflichtversicherung zugelassen sind, für
 deren eigene Versicherte zur Kontrolle der Angaben in hinterlegten Versicherungsnachweisen sowie zur Kontrolle der In- und Ausserverkehrsetzungen von Fahrzeugen im elektronischen Abrufverfahren Lesezugriff
-auf die Daten gemäss den Ziffern 1, 2 und 4 des Anhangs gewähren. 1)
-2
+auf die Daten gemäss den Ziffern 1, 2 und 4 des Anhangs gewähren. 3)
 
 H. Übergangs- und Schlussbestimmungen
 
 Übergangsbestimmung
 
-Weisungen
-
-Änderung
-geltenden
-Rechts 3)
-
 § 21
 Die beim Inkrafttreten dieser Verordnung hängigen Verfahren werden
 nach altem Recht durchgeführt.
-§ 22 2)
-Das Departement Volkswirtschaft und Inneres und das Departement Bau,
-Verkehr und Umwelt können für den Vollzug der Strassenverkehrsvorschriften interne Weisungen erlassen, insbesondere für die Ausnahmen
-von der Bewilligungspflicht gemäss § 3 Abs. 1 GVS, die Verkehrsanordnungen, Signalisationen und Markierungen.
-§ 23
-Die Verordnung über die Delegation von Kompetenzen des Regierungsrates vom 8. November 1982 4) wird wie folgt ergänzt:
 
-1
+1) Eingefügt durch Verordnung vom 18. November 1998, in Kraft seit 1. Januar
 
-1) Eingefügt durch Verordnung vom 24. Oktober 2001, in Kraft seit 1. Januar 2002
+1999 (AGS 1998 S. 327).
+2) Eingefügt durch Verordnung vom 18. November 1998, in Kraft seit 1. Januar
+
+1999 (AGS 1998 S. 327).
+3) Eingefügt durch Verordnung vom 24. Oktober 2001, in Kraft seit 1. Januar 2002
 
 (AGS 2001 S. 244).
-gemäss Ziff. 123 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 463).
-3) Fassung gemäss Verordnung vom 18. November 1998, in Kraft seit 1. Januar
-1999 (AGS 1998 S. 327).
-4) SAR 153.111
-2) Fassung
 
 12
 
@@ -619,13 +597,23 @@ Strassenverkehrsverordnung (SVV)
 
 991.111
 
+§ 22 1)
+Das Departement Volkswirtschaft und Inneres und das Departement Bau, Weisungen
+Verkehr und Umwelt können für den Vollzug der Strassenverkehrsvorschriften interne Weisungen erlassen, insbesondere für die Ausnahmen
+von der Bewilligungspflicht gemäss § 3 Abs. 1 GVS, die Verkehrsanordnungen, Signalisationen und Markierungen.
+§ 23
+1
+Die Verordnung über die Delegation von Kompetenzen des Regierungs- Änderung
+geltenden
+rates vom 8. November 1982 3) wird wie folgt ergänzt:
+Rechts 2)
 Text im betreffenden Erlass eingefügt.
 2
 Die Verordnung über die von der Kantonspolizei zu beziehenden
-Gebühren vom 24. April 1996 1) wird wie folgt geändert: 2)
+Gebühren vom 24. April 1996 4) wird wie folgt geändert: 5)
 
 Text im betreffenden Erlass eingefügt.
-Die Verordnung über die Gebühren auf dem Gebiete des Gesundheitsund Zivilschutzwesens vom 10. Juni 1991 3) wird wie folgt geändert: 4)
+Die Verordnung über die Gebühren auf dem Gebiete des Gesundheitsund Zivilschutzwesens vom 10. Juni 1991 6) wird wie folgt geändert: 7)
 3
 
 Text im betreffenden Erlass eingefügt.
@@ -634,41 +622,55 @@ Text im betreffenden Erlass eingefügt.
 Aufhebung
 Es sind aufgehoben:
 bisherigen Rechts
-a) die Vollziehungsverordnung zum Bundesgesetz über den Motorfahr5), ausgenommen
+a) die Vollziehungsverordnung zum Bundesgesetz über den Motorfahr8), ausgenommen
 zeug- und Fahrradverkehr vom 12. Dezember 1932
 § 29 Abs. 2;
 b) die Verordnung über die Einführung des Verkehrsunterrichtes für
-Fahrzeugführer vom 13. März 1978 6);
-7)
-c) die Vollziehungsverordnung zur bundesrätlichen Verordnung über
-die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer
-vom 17. August 1981 8).
-§ 25
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt Inkrafttreten
-am 1. Januar 1985 in Kraft.
+Fahrzeugführer vom 13. März 1978 1);
+1) Fassung
 
-1) AGS 1996 S. 114; 1998 S. 317 (SAR 661.135)
-2) Eingefügt durch Verordnung vom 18. November 1998, in Kraft seit 1. Januar
-
+gemäss Ziff. 123 der Verordnung 1 über die Umsetzung der
+Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
+2005 S. 463).
+2) Fassung gemäss Verordnung vom 18. November 1998, in Kraft seit 1. Januar
 1999 (AGS 1998 S. 327).
-3) AGS Bd. 13 S. 514; 1995 S. 34; 1996 S. 381; 1997 S. 70; 1998 S. 147; 1999
-
+3) SAR 153.111
+4) AGS 1996 S. 114; 1998 S. 317 (SAR 661.135)
+5) Eingefügt durch Verordnung vom 18. November 1998, in Kraft seit 1. Januar
+1999 (AGS 1998 S. 327).
+6) AGS Bd. 13 S. 514; 1995 S. 34; 1996 S. 381; 1997 S. 70; 1998 S. 147; 1999
 S. 381 (SAR 301.151)
-4) Eingefügt durch Verordnung vom 20. Februar 2002, in Kraft seit 1. April 2002
-
+7) Eingefügt durch Verordnung vom 20. Februar 2002, in Kraft seit 1. April 2002
 (AGS 2002 S. 69).
-5) SAR 991.513; aufgehoben (AGS 1996 S. 356)
-6) AGS Bd. 9 S. 554
-7) Eingefügt durch Verordnung vom 7. August 1989, in Kraft seit 1. Oktober 1989
-
-(AGS Bd. 13 S. 89).
-8) AGS Bd. 10 S. 413
+8) SAR 991.513; aufgehoben (AGS 1996 S. 356)
 
 13
 
 991.111
 
 Strassenverkehrsverordnung (SVV)
+
+c) 2) die Vollziehungsverordnung zur bundesrätlichen Verordnung über
+die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer
+vom 17. August 1981 3).
+
+Inkrafttreten
+
+§ 25
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt
+am 1. Januar 1985 in Kraft.
+
+1) AGS Bd. 9 S. 554
+2) Eingefügt durch Verordnung vom 7. August 1989, in Kraft seit 1. Oktober 1989
+
+(AGS Bd. 13 S. 89).
+3) AGS Bd. 10 S. 413
+
+14
+
+Strassenverkehrsverordnung (SVV)
+
+991.111
 
 Anhang 1)
 Datenkatalog gemäss § 20a
@@ -748,7 +750,9 @@ Kontrollschildnummer
 
 1999 (AGS 1998 S. 327).
 
-14
+15
+
+991.111
 
 Strassenverkehrsverordnung (SVV)
 
@@ -767,7 +771,7 @@ Strassenverkehrsverordnung (SVV)
 –
 –
 
-991.111
+16
 
 Leistung KW
 Marke und Typ
@@ -783,5 +787,3 @@ Treibstoff und Getriebeart
 Versicherung gültig ab / bis
 Versicherungspolice-Nummer
 Wechselschild-Bezeichnung
-
-15
