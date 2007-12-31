@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "321.130"
 title: "Kantonale Verordnung über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen"
 lang: "fr"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/119777/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/119786/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21704"
 format: "pdf"
 ---
@@ -39,8 +39,9 @@ ordonnés par la police en dehors d’une procédure pénale, conformément à l
 d’ADN.
 Art. 3
 Contestation du prélèvement
-La décision de la police d’ordonner le prélèvement d’un échantillon peut être contestée auprès de
-l’autorité d'instruction compétente (art. 7, al. 2 de la loi sur les profils d’ADN [RS 363]).
+La décision de la Police cantonale [Teneur du 17. 10. 2007] d’ordonner le prélèvement d’un échantillon
+peut être contestée auprès de l’autorité d'instruction compétente (art. 7, al. 2 de la loi sur les profils d’ADN
+[RS 363]).
 Art. 4
 Exécution d’enquêtes de grande envergure
 L’autorité d’instruction ordonne l’exécution d’une enquête de grande envergure au sens de l’article 7,
@@ -55,17 +56,17 @@ Art. 6
 Indication
 L’autorité indique à celle qui se charge de la même affaire à sa suite l’existence d’un profil d’ADN qu’elle a
 saisi dans le système d’information ou qui y figurait préalablement.
+
 Art. 7
-
 Communication des effacements
-1 Conformément à l’article 12 de l’ordonnance fédérale sur les profils d’ADN [RS 363.1], la police,
+1 Conformément à l’article 12 de l’ordonnance fédérale sur les profils d’ADN [RS 363.1], la Police
 
-l’autorité d’instruction, l’autorité de jugement et les autorités compétentes en matière d’exécution des
-peines et des mesures avertissent le service cantonal de coordination chargé du casier judiciaire, rattaché
-à l’Office de gestion et de surveillance, lorsque les conditions légales sont remplies pour l’effacement de
-profils au sens des articles 16 à 19 de la loi sur les profils d’ADN [RS 363]. Elles veillent à ce que la
-communication soit effectuée dans les 20 jours suivant la date à laquelle les conditions légales sont
-remplies.
+cantonale [Teneur du 17. 10. 2007] , l’autorité d’instruction, l’autorité de jugement et les autorités
+compétentes en matière d’exécution des peines et des mesures avertissent le service cantonal de
+coordination chargé du casier judiciaire, rattaché à l’Office de gestion et de surveillance, lorsque les
+conditions légales sont remplies pour l’effacement de profils au sens des articles 16 à 19 de la loi sur les
+profils d’ADN [RS 363]. Elles veillent à ce que la communication soit effectuée dans les 20 jours suivant la
+date à laquelle les conditions légales sont remplies.
 2 L’autorité responsable de la communication est celle qui a traité l’affaire en dernier lieu. Elle demande
 
 également l’autorisation du juge, le cas échéant, conformément à l’article 15 de l’ordonnance fédérale sur
@@ -89,6 +90,10 @@ saisi dans le système d’information.
 
 prévue à l’alinéa 1 ou, si elle ne peut déterminer la date de l’effacement, elle informe, comme le prévoit
 l’alinéa 2, l’autorité qui s’est chargée de la même affaire à sa suite.
+4 Les actes qui ont été ordonnés après le 1er janvier 2005 mais avant l'entrée en vigueur de la présente
+
+ordonnance doivent être communiqués, conformément aux articles 5, 6 et 7, au plus tard jusqu'au 28
+février 2006.
 Art. 10
 Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er septembre 2005 et reste valable jusqu’au 31 mai 2010.
@@ -99,3 +104,6 @@ le chancelier: Nuspliger
 Appendice
 29.6.2005 OC
 ROB 05–67; en vigueur dès le 1. 9. 2005
+Modification
+17.10.2007 O
+ROB 07–107 (art. 17); O sur la police (OPol); en vigueur dès le 1. 1. 2008
