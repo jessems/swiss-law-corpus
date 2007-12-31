@@ -1,10 +1,10 @@
 ---
 jurisdiction: "TG"
 number: "210"
-title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
+title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch --> 210.1"
 lang: "de"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/88515/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/88516/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17917"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ Vormundschaftsbehörde
 
 Kraft gesetzt auf den 1. Januar 2000.
 
-2/2005
+1/2008
 
 1
 
@@ -105,7 +105,7 @@ Kraft gesetzt auf den 1. Oktober 2003.
 
 2
 
-2/2005
+1/2008
 
 EG ZGB
 
@@ -155,7 +155,7 @@ Kraft gesetzt auf den 1. Januar 2000.
 
 Kraft gesetzt auf den 1. Oktober 2003.
 
-2/2005
+1/2008
 
 3
 
@@ -208,7 +208,7 @@ und 3 ZGB 2));
 
 4
 
-2/2005
+1/2008
 
 EG ZGB
 
@@ -261,7 +261,7 @@ durch G vom 15. Dezember 1993, vom Bund genehmigt am
 4) Fassung gemäss G vom 9. April 2003, vom Bund genehmigt am 2. Juli 2003, in
 Kraft gesetzt auf den 1. Oktober 2003.
 
-2/2005
+1/2008
 
 5
 
@@ -315,7 +315,7 @@ Kraft gesetzt auf den 1. Januar 2000.
 
 6
 
-2/2005
+1/2008
 
 EG ZGB
 
@@ -372,7 +372,7 @@ Sicherheit zuständig.
 6) SR 291
 5) Gemäss
 
-2/2005
+1/2008
 
 7
 
@@ -428,7 +428,7 @@ Kraft gesetzt auf den 1. Oktober 2003.
 
 8
 
-2/2005
+1/2008
 
 EG ZGB
 
@@ -482,7 +482,7 @@ Substituten
 
 2000, in Kraft gesetzt auf den 1. Januar 2001.
 
-2/2005
+1/2008
 
 9
 
@@ -537,7 +537,7 @@ Kraft gesetzt auf den 1. Juni 2005.
 
 10
 
-2/2005
+1/2008
 
 EG ZGB
 
@@ -577,7 +577,7 @@ mitzuteilen. Ist der Beizug von Hilfspersonen oder Sachverständigen
 nötig, haben diese die Urkunde mitzuunterzeichnen und zu bestätigen,
 dass die Übermittlung des Inhaltes der Urkunde an den Behinderten sorgfältig und vollständig erfolgt ist.
 
-2/2005
+1/2008
 
 Vorverfahren
 
@@ -642,7 +642,7 @@ Durch die amtliche Beglaubigung wird mit einem entsprechenden Vermerk die Echthe
 Übereinstimmung einer Kopie, eines Auszuges oder einer Abschrift mit
 dem Original bescheinigt.
 
-2/2005
+1/2008
 
 EG ZGB
 
@@ -695,7 +695,7 @@ gemäss G über das Elektrizitätswerk des Kantons Thurgau vom
 3) SR 210
 2) Fassung
 
-2/2005
+1/2008
 
 13
 
@@ -748,7 +748,7 @@ Absatz 3 ZGB 1). Die Bestimmungen des Obligationenrechtes 2) sind sinngemäss an
 
 14
 
-2/2005
+1/2008
 
 210
 
@@ -792,7 +792,7 @@ Abfindungsvertrag
 
 1) SR 210
 
-2/2005
+1/2008
 
 15
 
@@ -845,7 +845,7 @@ Kraft gesetzt auf den 1. Januar 2000.
 
 16
 
-2/2005
+1/2008
 
 EG ZGB
 
@@ -899,7 +899,7 @@ Ablehnungsgründe
 
 Kraft gesetzt auf den 1. Oktober 2003.
 
-2/2005
+1/2008
 
 17
 
@@ -957,7 +957,7 @@ zugelassene Arzt zuständig.
 
 18
 
-2/2005
+1/2008
 
 EG ZGB
 
@@ -1014,7 +1014,7 @@ durch G betreffend die Änderung des Gesundheitsgesetzes vom
 3) SR 210
 4) 271
 
-2/2005
+1/2008
 
 19
 
@@ -1076,7 +1076,7 @@ Erben gestellt wird.
 
 20
 
-2/2005
+1/2008
 
 EG ZGB
 
@@ -1124,7 +1124,7 @@ durch G vom 15. Dezember 1993, vom Bund genehmigt am
 Kraft gesetzt auf den 1. Oktober 2003.
 2) Aufgehoben
 
-2/2005
+1/2008
 
 21
 
@@ -1133,9 +1133,8 @@ Kraft gesetzt auf den 1. Oktober 2003.
 EG ZGB
 
 5. 1) für Ansprüche auf Rückerstattung von Kantonsbeiträgen an landwirtschaftliche Hochbauten;
-6. 2) für die Kosten des Kantons bei der Sanierung von Altlasten, soweit
-sie dem Eigentümer des betroffenen Grundstückes überbunden
-werden können;
+6. 2) für die Kosten des Kantons bei der Sanierung von mit Schadstoffen
+oder Abfällen belasteten Standorten, soweit die Kosten dem Eigentümer des betroffenen Grundstückes überbunden werden können;
 7. 3) für Forderungen des Kantons aus Konzessionen oder Bewilligungen
 zur Nutzung öffentlichen Wassers, wenn die Nutzung mit dem betreffenden Grundstück einen engen Zusammenhang aufweist.
 4)2 Das Grundpfandrecht gemäss Absatz 1 Ziffern 1 bis 4 umfasst die fälligen Betreffnisse des laufenden sowie der beiden vorangegangenen Jahre.
@@ -1170,8 +1169,8 @@ werden.
 
 durch G vom 15. Dezember 1993, vom Bund genehmigt am
 27. Januar 1994.
-2) Eingefügt durch G über die Abfallbewirtschaftung (Abfallgesetz) vom
-10. Februar 1993 (814.04), in Kraft gesetzt auf den 1. September 1994.
+2) Fassung gemäss G über die Abfallbewirtschaftung vom 4. Juli 2007, in Kraft
+gesetzt auf den 1. Januar 2008.
 3) Fassung gemäss Wassernutzungsgesetz vom 25. August 1999 (721.8), in Kraft
 gesetzt auf den 1. Januar 2000.
 4) Fassung gemäss G vom 15. Dezember 1993, vom Bund genehmigt am
@@ -1180,7 +1179,7 @@ gesetzt auf den 1. Januar 2000.
 
 22
 
-2/2005
+1/2008
 
 EG ZGB
 
@@ -1244,7 +1243,7 @@ durch G vom 15. Dezember 1993, vom Bund genehmigt am
 2) SR 210
 3) SR 211.432.1
 
-2/2005
+1/2008
 
 23
 
@@ -1300,7 +1299,7 @@ ihrer Durchführung öffentlich bekanntgemacht werden.
 
 24
 
-2/2005
+1/2008
 
 210
 
@@ -1358,7 +1357,7 @@ und Notariate
 Seiten 2510-2513; RRB vom 4. Mai 2004, ABl. 2004, Seiten 1094-1097.
 5) 161.1
 
-2/2005
+1/2008
 
 25
 
@@ -1393,7 +1392,7 @@ Kraft gesetzt auf den 1. Juni 2005.
 
 26
 
-2/2005
+1/2008
 
 210
 
@@ -1461,7 +1460,7 @@ Diessenhofen
 
 2000.
 
-2/2005
+1/2008
 
 27
 
@@ -1538,7 +1537,7 @@ Münchwilen
 
 28
 
-2/2005
+1/2008
 
 210
 
@@ -1550,7 +1549,7 @@ Steckborn
 
 Weinfelden
 
-2/2005
+1/2008
 
 Kreise
 
