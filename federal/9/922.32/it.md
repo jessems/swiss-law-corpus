@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/298_298_298"
 title: "Ordinanza del 21 gennaio 1991 sulle riserve d'importanza internazionale e nazionale d'uccelli acquatici e migratori (ORUAM)"
 short: "ORUAM"
 lang: "it"
-version: "2004-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/298_298_298/20040301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-298_298_298-20040301-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/298_298_298/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-298_298_298-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e nazionale d’uccelli acquatici e migratori
 922.32
 
 (ORUAM)
-del 21 gennaio 1991 (Stato 9 marzo 2004)
+del 21 gennaio 1991 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 11 della legge federale del 20 giugno 19861 su la caccia e la protezione dei mammiferi e degli uccelli selvatici (Legge sulla caccia) e l’articolo 26 della
@@ -145,8 +145,9 @@ autorizzate a cacciare o obbligate al servizio militare hanno il diritto, rispet
 tiro e ispezione obbligatori), di attraversare la zona lungo sentieri o strade
 muniti di armi scariche;
 
-RS 170.512
-Nuovo testo giusta il n. II dell'O del 18 feb. 2004 (RU 2004 1265).
+[RU 1987 600. RU 2004 4929 art. 20]. Vedi ora la LF del 18 giu. 2004 sulle raccolte del
+diritto federale e sul Foglio federale (RS 170.512).
+Nuovo testo giusta il n. II dell’O del 18 feb. 2004 (RU 2004 1265).
 
 Riserve d'importanza internazionale e nazionale d'uccelli acquatici e migratori
 
@@ -183,9 +184,9 @@ Protezione dei biotopi
 affinché sia tenuto conto degli obiettivi della protezione delle riserve di uccelli
 acquatici e migratori. Se, nel caso concreto, vi sono altri interessi, la decisione è
 presa ponderando i diversi interessi in causa.
-1bis Se sono competenti per l’esecuzione autorità federali diverse dall’Ufficio federale dell’ambiente, delle foreste e del paesaggio (Ufficio federale), la collaborazione
-di quest’ultimo è retta dagli articoli 62a e 62b della legge federale del 21 marzo
-19976 sull’organizzazione del Governo e dell’Amministrazione.7
+1bis Se sono competenti per l’esecuzione autorità federali diverse dall’Ufficio federale dell’ambiente6 (Ufficio federale), la collaborazione di quest’ultimo è retta dagli
+articoli 62a e 62b della legge federale del 21 marzo 19977 sull’organizzazione del
+Governo e dell’Amministrazione.8
 2 Le riserve di uccelli acquatici e migratori devono essere prese in considerazione
 
 durante l’elaborazione dei piani direttori e dei piani di utilizzazione.
@@ -205,10 +206,14 @@ informati sulle riserve di uccelli acquatici e migratori.
 3 Alle entrate principali delle riserve come pure, nel caso di biotopi particolarmente
 
 degni di protezione all’interno di queste zone, vanno collocati pannelli con indicazioni sulla zona protetta, sullo scopo della protezione e sui principali provvedimenti.
-
 6
-7
 
+7
+8
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
+modifica è stato tenuto conto in tutto il presente testo.
 RS 172.010
 Introdotto dal II 21 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e
 la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
@@ -238,7 +243,7 @@ Provvedimenti particolari
 
 dimenti particolari per la regolazione delle popolazioni di mammiferi appartenenti a
 specie cacciabili, sempreché necessario per la prevenzione di danni intollerabili e
-non pregiudizievole per gli scopi della protezione. Questi provvedimenti devono essere previamente autorizzati dall’Ufficio federale8.
+non pregiudizievole per gli scopi della protezione. Questi provvedimenti devono essere previamente autorizzati dall’Ufficio federale9.
 2 Il servizio cantonale competente provvede a coordinare siffatti provvedimenti con
 
 il servizio della protezione della natura e il servizio forestale.
@@ -269,7 +274,7 @@ legge sulla caccia.
 4 Sono nominati dal Cantone. La documentazione in vista delle nomine deve essere
 
 sottoposta per parere all’Ufficio cantonale.
-8
+9
 
 4
 
@@ -368,81 +373,115 @@ relativi alle riserve degli uccelli acquatici e migratori.
 
 Caccia
 
-Sezione 5: Indennità
+Sezione 5:10 Indennità
 Art. 14
 
-Sorveglianza e formazione
+Sorveglianza
 
-1 La Confederazione concede ai Cantoni, secondo la loro capacità finanziaria, inden-
+1 L’ammontare delle indennità globali per la sorveglianza nelle riserve d’uccelli
 
-nità del 30 al 50 per cento delle spese causate dalla sorveglianza delle riserve.
-2 Sono
-
-computabili, di massima, oneri salariali di un ammontare globale di
-60 000 franchi (1 posto di sorvegliante di riserva) per riserva d’importanza internazionale e oneri salariali di un ammontare globale di 30 000 franchi (½ posto di
-sorvegliante di riserva) per riserva d’importanza nazionale.
-
-3 Nei limiti dei crediti autorizzati, la Confederazione può inoltre sostenere i provve-
-
-dimenti seguenti, con sussidi del 30 al 50 per cento, secondo la capacità finanziaria
-dei Cantoni:
+acquatici e migratori è negoziato tra l’Ufficio federale e il Cantone interessato. È
+stabilito in base:
 a.
 
-formazione di base ed equipaggiamento dei sorveglianti delle riserve, come
-pure rafforzamento temporaneo o personale ausiliario;
+all’importanza internazionale o nazionale delle riserve;
 
 b.
 
-infrastruttura per la sorveglianza;
+ai costi della formazione di base e dell’equipaggiamento, nonché del rinforzo
+temporaneo oppure del personale ausiliario per gli addetti alla sorveglianza
+delle riserve;
 
 c.
 
-segnaletica in loco delle riserve d’uccelli acquatici e migratori.
+all’infrastruttura necessaria per la sorveglianza e per la segnaletica in loco
+delle riserve;
+
+d.
+
+ai piani di utilizzazione allestiti con la partecipazione dell’Ufficio federale e
+volti a prevenire disturbi rilevanti.
+
+2 Il sussidio di base annuo è fissato come segue:
+
+a.
+
+per tutte le riserve d’importanza internazionale: 28 000 franchi;
+
+b.
+
+per tutte le riserve d’importanza nazionale: 14 000 franchi.
 
 Art. 15
 
-Danni causati dalla selvaggina
+Danni arrecati dalla selvaggina
 
-1 La Confederazione rimborsa ai Cantoni, secondo la loro capacità finanziaria, dal 30
+1 Indennità globali sono accordate per coprire i costi:
 
-al 50 per cento dei costi d’indennizzo dei danni causati dalla selvaggina nelle riserve
-di uccelli acquatici e migratori o all’interno di un perimetro designato giusta
-l’articolo 2 capoverso 2.
-2 La Confederazione può prendere a carico dal 30 al 50 per cento delle spese per
+a.
 
-provvedimenti di prevenzione contro i danni causati dalla selvaggina.
-3 All’atto del rimborso sono prese in considerazione le spese per provvedimenti di
+del risarcimento di danni arrecati dalla selvaggina in una riserva d’uccelli acquatici o all’interno di un perimetro designato secondo l’articolo 2 capoverso
+2 nel quale sono indennizzati i danni causati dalla selvaggina;
 
-prevenzione.
-4 Non è versato alcun rimborso se non sono stati presi provvedimenti conformemente
+b.
 
-agli articoli 8 o 10.
+della prevenzione di tali danni.
+
+2 L’ammontare delle indennità è stabilito in base:
+
+a.
+
+all’importanza internazionale o nazionale delle riserve;
+
+b.
+
+in via eccezionale, all’entità dei danni superiori alla media.
+
+3 L’ammontare delle indennità è negoziato tra l’Ufficio federale e il Cantone interes-
+
+sato.
+4 Non è versata alcuna indennità se non sono stati presi provvedimenti conforme-
+
+mente all’articolo 8 o 10.
 Art. 16
+Abrogato
 
-Disposizione comune
-
-La Confederazione non effettua più alcuna indennità se lo scopo della protezione è
-troppo fortemente compromesso da altre forme di utilizzazione.
-Art. 16a9
-
-Competenza
-
-L’Ufficio federale dispone in merito alle indennità.
-
-9
+10
 
 6
 
-Introdotto dal n. I 2.10 dell’O del 26 giu. 1996 sulla nuova attribuzione delle competenze
-decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996 (RU 1996 2243).
+Nuovo testo giusta il n. I 23 dell’O del 7 nov. 2007 sulla Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5823).
 
 Riserve d'importanza internazionale e nazionale d'uccelli acquatici e migratori
 
+Art. 16a
+
 922.32
+
+Competenza e procedura
+
+1 L’Ufficio federale stipula gli accordi programmatici con l’autorità cantonale com-
+
+petente.
+2 L’Ufficio federale emana direttive relative alla procedura in materia di accordi
+
+programmatici, nonché alle informazioni e ai documenti riguardanti l’oggetto
+dell’accordo programmatico.
+3 Per
+
+il pagamento del sussidio, la rendicontazione e il controllo, nonché per
+l’adempimento parziale dell’obbligo di rendicontazione e di fornitura delle prestazioni si applicano per analogia gli articoli 10–11 dell’ordinanza del 16 gennaio
+199111 sulla protezione della natura e del paesaggio.
 
 Sezione 6: Entrata in vigore
 Art. 17
 La presente ordinanza entra in vigore il 1° febbraio 1991.
+
+11
+
+RS 451.1
 
 7
 
@@ -450,7 +489,7 @@ La presente ordinanza entra in vigore il 1° febbraio 1991.
 
 Caccia
 
-Allegato 110
+Allegato 112
 (art. 2 cpv. 1)
 
 Riserve d’importanza internazionale
@@ -623,7 +662,7 @@ TI
 118
 119
 
-10
+12
 
 8
 
@@ -634,17 +673,17 @@ Riserve d'importanza internazionale e nazionale d'uccelli acquatici e migratori
 
 922.32
 
-Allegato 211
+Allegato 213
 (art. 2 cpv. 2 e 3)
 
 Inventario federale delle riserve d’importanza internazionale e
 nazionale d’uccelli acquatici e migratori
 
-11
+13
 
 Il testo del presente all. e delle sue modifiche non viene pubblicato nella RU (vedi RU
 1991 305, 1992 1311, 2001 1908). Il testo può essere consultato in ogni momento presso
-la Cancelleria federale, presso l’Ufficio federale dell’ambiente, delle foreste e del paesaggio e presso i Cantoni.
+la Cancelleria federale, presso l’Ufficio federale dell’ambiente e presso i Cantoni.
 
 9
 
