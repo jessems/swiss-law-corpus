@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "817.11"
 title: "Spitalgesetz"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/77109/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/77110/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15460"
 format: "pdf"
 ---
 
 817.11
 Spitalgesetz (SpiG)
-KRB Nr. RG 112/2003 vom 12. Mai 2004
+KRB Nr. RG 112/2003 vom 12. Mai 2004 (Stand 1. Januar 2008)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 40 Absatz 2, 76 Absatz 2, 100 und 101 der Kantonsver1
@@ -19,6 +19,7 @@ fassung vom 8. Juni 1986 )
 nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom
 1. Juli 2003 (RRB Nr. 2003/1275)
 beschliesst:
+
 1. Abschnitt
 
 Allgemeines
@@ -84,10 +85,32 @@ Für Patienten und Patientinnen mit Wohnsitz in einem anderen Kanton
 besteht eine Aufnahmepflicht gestützt auf entsprechende Abkommen.
 3
 Als Notfall muss jede Person aufgenommen werden.
+bis 1
+
+§ 5 . ) Ausserkantonale Hospitalisation
+1
+Das Departement entscheidet über Gutsprache- und Beitragsgesuche
+zugunsten versicherter Personen, die aus medizinischen Gründen in einem
+ausserkantonalen Spital hospitalisiert werden müssen.
+2
+Ohne medizinische Gründe leistet der Kanton Kostenbeiträge nur soweit
+in Spitalabkommen volle oder eingeschränkte Freizügigkeit vereinbart ist.
+
+________________
+1
+
+)
+
+2
+
+bis
+
+§ 5 eingefügt am 31. Januar 2007 Sozialgesetz.
+
+817.11
 B. Führungsgrundsätze für das kantonale Spital
 § 6.
 Selbständigkeit des kantonalen Spitals
-1
 Das kantonale Spital erfüllt die ihm übertragenen Aufgaben im Rahmen
 der Leistungsvereinbarung selbständig.
 2
@@ -95,14 +118,14 @@ Der Kanton überträgt dem Spital die dazu nötigen Kompetenzen und
 Ressourcen. Er finanziert das Spital leistungsorientiert.
 3
 Das Spital übernimmt die Ergebnisverantwortung für die ihm übertragenen Aufgaben. Es führt seinen Betrieb unter Berücksichtigung der Grundsätze der Wirtschaftlichkeit, der Koordination der Leistungsangebote, der
-2
-
-817.11
 Transparenz und der Vergleichbarkeit mit anderen Leistungserbringern
 und der Qualitätssicherung.
+1
+
 § 7.
 Rechtsform
 Der Kanton betreibt das kantonale Spital in der Form einer Aktiengesellschaft nach Artikel 620 Absatz 3 des Obligationenrechts mit einem gemeinnützigen Zweck im Sinne der Steuergesetzgebung des Bundes (gemeinnützige Aktiengesellschaft).
+
 3. Abschnitt
 
 Beiträge an die Spitäler
@@ -122,14 +145,6 @@ leistungsbezogen auf der Basis einer Kosten- und Leistungsrechnung und
 unter Berücksichtigung der übrigen Einnahmen des Spitals, insbesondere
 der Vergütungen durch die Sozialversicherungen. Gemeinwirtschaftliche
 Leistungen können leistungsbezogen oder pauschal abgegolten werden.
-§ 10. Inhalt der Leistungsvereinbarung
-Die Leistungsvereinbarung regelt insbesondere:
-a) die allgemeinen Rahmenbedingungen der Leistungserbringung
-b) die Investitionsplanung und das Investitionsprogramm des Spitals
-c) die vom Spital zu erbringenden Leistungen einschliesslich der gemeinwirtschaftlichen Leistungen
-d) die Annahmen über die Menge der Leistungen
-e) die Qualität und die Verfügbarkeit der Leistungen
-f) die Beiträge des Kantons
 ________________
 1
 
@@ -140,14 +155,17 @@ BGS 115.1.
 3
 
 817.11
-g)
-h)
-i)
-
-die Honorare der Mitglieder des Verwaltungsrates
-das Controlling
-die Zahlungsmodalitäten und die Vertragsdauer
-
+§ 10. Inhalt der Leistungsvereinbarung
+Die Leistungsvereinbarung regelt insbesondere:
+a) die allgemeinen Rahmenbedingungen der Leistungserbringung
+b) die Investitionsplanung und das Investitionsprogramm des Spitals
+c) die vom Spital zu erbringenden Leistungen einschliesslich der gemeinwirtschaftlichen Leistungen
+d) die Annahmen über die Menge der Leistungen
+e) die Qualität und die Verfügbarkeit der Leistungen
+f) die Beiträge des Kantons
+g) die Honorare der Mitglieder des Verwaltungsrates
+h) das Controlling
+i) die Zahlungsmodalitäten und die Vertragsdauer
 § 11. Auskunftspflicht
 Das Spital ist verpflichtet, dem Departement die für den Abschluss und die
 Überprüfung der Leistungsvereinbarung nötigen Daten und Auskünfte zur
@@ -171,11 +189,6 @@ Schliesst der Regierungsrat mit anderen Spitälern Leistungsvereinbarungen ab, s
 Ein Anspruch auf Beitragsleistungen des Kantons an diese Spitäler besteht nur, soweit er in der Leistungsvereinbarung ausdrücklich vorgesehen
 ist oder er sich aus der Gesetzgebung des Bundes zur Krankenversicherung
 ergibt.
-D. Finanzierung der Beiträge
-§ 15. Finanzierung aus den allgemeinen Staatsmitteln
-Der Kanton beschafft die zur Finanzierung seiner Beiträge an die Spitäler
-notwendigen Mittel aus allgemeinen Staatsmitteln, insbesondere aus den
-Erträgen der Staatssteuer.
 
 ________________
 1
@@ -187,6 +200,11 @@ ________________
 BGS 115.1.
 
 817.11
+D. Finanzierung der Beiträge
+§ 15. Finanzierung aus den allgemeinen Staatsmitteln
+Der Kanton beschafft die zur Finanzierung seiner Beiträge an die Spitäler
+notwendigen Mittel aus allgemeinen Staatsmitteln, insbesondere aus den
+Erträgen der Staatssteuer.
 4. Abschnitt
 
 Organisation des kantonalen Spitals
@@ -225,16 +243,15 @@ Spitalbetrieben mit Ausnahme der Betriebsstätten der psychiatrischen
 Dienste.
 2
 Jeder Spitalbetrieb muss mindestens eine medizinische Disziplin der stationären oder ambulanten Behandlung akuter Krankheiten oder der
+5
+
+817.11
 Durchführung von Massnahmen der medizinischen Rehabilitation anbieten.
 § 19. Rechtsbeziehungen zu Dritten
 1
 Die Leistungsvereinbarung zwischen der Aktiengesellschaft und dem
 Kanton ist ein Vertrag nach dem öffentlichen Recht. Die Haftung der Aktiengesellschaft und ihres Personals richtet sich nach dem Verantwortlichkeitsgesetz. Für die Vergütung von Leistungen, die durch die Sozialversicherungen nicht gedeckt sind, gilt öffentliches Recht.
-5
-
-817.11
 2
-
 Die Rechtsbeziehungen zum Personal richten sich nach dem Gesetz über
 das Staatspersonal. Die Verbände des im Spital tätigen Personals können
 mit der Aktiengesellschaft einen Gesamtarbeitsvertrag auf der Grundlage
@@ -266,12 +283,11 @@ dem Eintritt der Rechtskraft eines entsprechenden Entscheides der Anspruch auf d
 2
 Fallen die Immobilien öffentlicher Spitäler, welche nicht in die Aktiengesellschaft überführt werden können, nicht in das Eigentum des Kantons,
 schulden die Eigentümer dem Kanton den Restwert der vom Kanton finanzierten Investitionen im Zeitpunkt des Wegfalles des Anspruchs auf
-Beiträge nach diesem Gesetz. In der Höhe dieser Schuld besteht ein gesetzliches Grundpfandrecht nach Artikel 836 des Zivilgesetzbuches. Der
-Regierungsrat legt die Einzelheiten der Bewertung fest.
-
 6
 
 817.11
+Beiträge nach diesem Gesetz. In der Höhe dieser Schuld besteht ein gesetzliches Grundpfandrecht nach Artikel 836 des Zivilgesetzbuches. Der
+Regierungsrat legt die Einzelheiten der Bewertung fest.
 § 23. Aufhebung bisherigen Rechts
 1
 Die Spitalvorlage IV vom 26. Mai 1963 ) und die Spitalvorlage VI vom
@@ -311,14 +327,7 @@ genannt).
 1
 Das kantonale Spital kann mit den Chefärzten oder den Chefärztinnen
 sowie den leitenden Ärzten oder den leitenden Ärztinnen zusätzlich vertragliche Regelungen treffen.
-5
 
-c) Gesetz über die Staats- und Gemeindesteuern vom 1. Dezember 1985 )
-§ 5 Absatz 3 lautet neu:
-3
-Der Kantonsrat bestimmt alljährlich bei Feststellung des Voranschlages
-den Steuerfuss für das folgende Jahr; er kann Zuschläge bis zu 20% der
-ganzen Steuer beschliessen. Weitere Zuschläge unterliegen der Volksabstimmung. Vorausbezüge sind unstatthaft.
 ________________
 1
 
@@ -327,8 +336,6 @@ ________________
 )
 4
 )
-5
-)
 2
 3
 
@@ -336,12 +343,19 @@ GS 82, 406 (BGS 817.12).
 GS 86, 398 (BGS 817.11).
 GS 94, 739 (BGS 811.11).
 GS 92, 594 (BGS 126.1).
-GS 90, 185 (BGS 614.11).
 
 7
 
 817.11
 1
+
+c) Gesetz über die Staats- und Gemeindesteuern vom 1. Dezember 1985 )
+§ 5 Absatz 3 lautet neu:
+3
+Der Kantonsrat bestimmt alljährlich bei Feststellung des Voranschlages
+den Steuerfuss für das folgende Jahr; er kann Zuschläge bis zu 20% der
+ganzen Steuer beschliessen. Weitere Zuschläge unterliegen der Volksabstimmung. Vorausbezüge sind unstatthaft.
+2
 
 d) Verantwortlichkeitsgesetz vom 26. Juni 1966 )
 § 1 Absatz 3 lautet neu:
@@ -350,7 +364,8 @@ Die Bestimmungen für den Staat gelten auch für die in Absatz 1 genannten Gemei
 Spital.
 § 25. Inkrafttreten
 1
-Dieses Gesetz tritt am 1. Januar 2006 in Kraft.
+3
+Dieses Gesetz tritt am 1. Januar 2006 in Kraft. )
 2
 Der Regierungsrat wählt die Organe der Aktiengesellschaft bereits vor
 Inkrafttreten des Gesetzes und er hört diese bei seinen Entscheiden über
@@ -366,7 +381,15 @@ ________________
 1
 
 )
+)
+)
+
+2
+3
 
 8
 
+GS 90, 185 (BGS 614.11).
 GS 83, 299 (BGS 124.21).
+Inkrafttreten der Änderungen vom:
+- 31. Januar 2007 am 1. Januar 2008.
