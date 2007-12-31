@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "836.3"
 title: "Gesetz über die Mutterschaftsbeiträge"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/24055/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/24057/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5414"
 format: "pdf"
 ---
@@ -71,13 +71,18 @@ Monats, in dem das Kind gestorben ist.
 Kanton oder im Ausland Wohnsitz, so erlischt der Beitragsanspruch am
 Ende des Monats des Wohnsitzwechsels.
 Art. 6
+
 Höhe des Beitrags
+
 1 Die Höhe des Mutterschaftsbeitrags entspricht der Differenz zwischen der
+
 anwendbaren Einkommensgrenze und dem anrechenbaren Einkommen.
 2 Das Ausführungsreglement setzt einen Mindest- und einen Höchstbetrag
 fest.
+
 Art. 7
 Geltendmachen des Anspruchs
+1
 Der Anspruch auf den Mutterschaftsbeitrag kann von der
 Anspruchsberechtigten oder ihrem gesetzlichen Vertreter, ihrem Ehegatten
 oder ihrer eingetragenen Partnerin sowie von der in Artikel 10
@@ -85,7 +90,6 @@ bezeichneten Drittperson oder Behörde geltend gemacht werden.
 2 Um diesen Anspruch geltend zu machen, muss der Gesuchsteller dem in
 Artikel 13 bezeichneten Durchführungsorgan ein vollständig ausgefülltes
 Antragsformular zustellen.
-1
 
 2
 
@@ -115,12 +119,9 @@ Verjährung
 Der Anspruch auf Auszahlung des Mutterschaftsbeitrags erlischt nach
 sechs Monaten seit Ende des Monats, für den er geschuldet war.
 Art. 12
-
 Rückerstattung unrechtmässig bezogener Beiträge
-
-1 Unrechtmässig bezogene Beiträge sind vom Begünstigten oder von seinen
-
-Erben zurückzuerstatten.
+Unrechtmässig bezogene Beiträge sind vom Begünstigten oder von
+seinen Erben zurückzuerstatten.
 2 Der Anspruch auf Rückerstattung erlischt ein Jahr, nachdem das
 Durchführungsorgan davon Kenntnis erhalten hat, spätestens aber fünf
 Jahre nach der Auszahlung der Beiträge. Entsteht der Anspruch auf
@@ -129,12 +130,13 @@ längere Verjährungsfrist festsetzt, so ist diese Frist massgebend.
 3 Verursacht die Rückerstattung harte finanzielle Folgen für den
 Begünstigten und war dieser in gutem Glauben, so kann auf die
 Rückforderung verzichtet werden.
+1
+
 3. Organisation
 Art. 13
 Durchführungsorgan / Zuständigkeiten / Ersetzung der Kosten
 1 Die Anwendung der Regelung über die Mutterschaftsbeiträge ist Sache
 der kantonalen AHV-Ausgleichskasse.
-
 3
 
 Mutterschaftsbeiträge – G
@@ -173,7 +175,7 @@ im Protokoll eines persönlichen Gesprächs, das vom Einsprecher
 unterzeichnet werden muss, festgehalten werden.
 2
 Gegen die Einspracheentscheide ist die Beschwerde an das
-Verwaltungsgericht zulässig.
+Kantonsgericht zulässig.
 1
 
 4
