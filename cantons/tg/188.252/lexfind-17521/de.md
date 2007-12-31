@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "188.252"
 title: "Verordnung der Katholischen Synode über die Zentralsteuer und den Finanzausgleich"
 lang: "de"
-version: "2007-06-25"
-source: "https://www.lexfind.ch/tolv/86137/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/86138/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17521"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ Berechnung
 
 1) 188.21
 
-2/2007
+1/2008
 
 1
 
@@ -91,7 +91,7 @@ Baureserve sowie weitere Rückstellungen.
 
 2
 
-2/2007
+1/2008
 
 Zentralsteuer und Finanzausgleich - V der Katholischen Synode
 
@@ -116,8 +116,8 @@ Kirchensteuerfuss mindestens 27 % beträgt, sofern der Gesamtsteuerfuss
 2
 Für Finanzausgleichsbeiträge gemäss § 8 litera c sind die Leistungskraft
 der Gemeinde und die Grösse der Aufgabe massgebend.
-§ 10 2)
-Höhere Steuerfüsse als 33 % des einfachen Steuerfusses sind unzulässig.
+§ 10 5)
+Höhere Steuerfüsse als 31 % des einfachen Steuerfusses sind unzulässig.
 § 11
 Die Ausrichtung von Finanzausgleichsbeiträgen kann mit Auflagen verbunden werden, insbesondere in bezug auf die Ausrichtung einer
 minimalen Pfarrbesoldung.
@@ -137,8 +137,9 @@ Auflagen
 1991.
 
 4) Fassung gemäss V vom 25. Juni 2007.
+5) Fassung gemäss V vom 25. Juni 2007, in Kraft gesetzt auf den 1. Januar 2008.
 
-2/2007
+1/2008
 
 3
 
@@ -169,4 +170,4 @@ Inkrafttreten
 § 14
 Diese Verordnung tritt sofort in Kraft.
 
-2/2007
+1/2008
