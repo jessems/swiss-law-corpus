@@ -4,8 +4,8 @@ sr: "431.09"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/326"
 title: "Ordinanza del 25 giugno 2003 sugli emolumenti e le indennità per le prestazioni di servizi statistici delle unità amministrative della Confederazione"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/326/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-326-20070101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/326/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-326-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 sugli emolumenti e le indennità per le prestazioni di servizi
 statistici delle unità amministrative della Confederazione
-del 25 giugno 2003 (Stato 5 dicembre 2006)
+del 25 giugno 2003 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoverso 2 e 21 della legge federale del 9 ottobre 19921
@@ -54,8 +54,10 @@ compiti di ricerca, analisi e consulenza (art. 19 cpv. 3 LStat);
 f.
 
 autorizzazioni per l’utilizzazione di risultati statistici a scopo di lucro (art. 20
-cpv. 2 LStat).
+cpv. 2 LStat);
 
+g.2 utilizzazione della piattaforma d’informazione e comunicazione Sedex per
+servizi al di fuori dell’armonizzazione dei registri (art. 4 cpv. 2 LStat).
 Art. 2
 
 Obbligo di pagare gli emolumenti e le indennità
@@ -63,20 +65,23 @@ Obbligo di pagare gli emolumenti e le indennità
 1 Chi chiede una delle prestazioni indicate nell’articolo 1 è tenuto a pagare un emo-
 
 lumento e le spese. Chi chiede una tale prestazione a scopo commerciale deve versare un’indennità.
-2 Se l’emolumento per una prestazione è dovuto da più persone, queste rispondono
-
-solidalmente.
-
 RU 2003 2197
 1
 RS 431.01
+2
+Introdotta dal n. 6 dell'all. all'O del 21 nov. 2007 sull'armonizzazione dei registri, in
+vigore dal 1° gen. 2008 (RS 431.021).
 
 1
 
 431.09
-Art. 3
 
 Statistica
+
+2 Se l’emolumento per una prestazione è dovuto da più persone, queste rispondono
+
+solidalmente.
+Art. 3
 
 Fatturazione e preventivo
 
@@ -90,7 +95,7 @@ Art. 4
 Pagamento anticipato
 
 In casi giustificati (ad es. domicilio all’estero, morosità, ecc.), le unità amministrative possono esigere il pagamento anticipato.
-Art. 52
+Art. 53
 
 Decisione
 
@@ -122,11 +127,11 @@ Prescrizione
 
 nei confronti del debitore.
 
-2
+3
 
 2
 
-Nuovo testo giusta il n. II 29 dell'O dell'8 nov. 2006 concernente l’adeguamento di
+Nuovo testo giusta il n. II 29 dell’O dell’8 nov. 2006 concernente l’adeguamento di
 ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
 federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
 
@@ -265,10 +270,10 @@ la parte dei dati ricevuti supera il 50 per cento del prodotto messo in commerci
 
 guono uno scopo di lucro, l’unità amministrativa che ha preso la decisione può
 rinunciare all’indennità.
-6 La procedura è retta dalla legge federale del 20 dicembre 19683 sulla procedura
+6 La procedura è retta dalla legge federale del 20 dicembre 19684 sulla procedura
 amministrativa.
 
-3
+4
 
 4
 
@@ -415,15 +420,15 @@ alle organizzazioni di utilità pubblica, ai partiti e alle organizzazioni polit
 e gratuitamente fino a dieci ore di tempo impiegato e con una riduzione del 20 per
 cento per il tempo supplementare ai seguenti utenti:
 
-4
 5
+6
 
 6
 
 a.
 
 alle unità amministrative della Confederazione secondo l’articolo 6
-dell’ordinanza del 25 novembre 19985 sull’organizzazione del Governo e
+dell’ordinanza del 25 novembre 19986 sull’organizzazione del Governo e
 dell’Amministrazione;
 
 b.
@@ -497,7 +502,7 @@ Art. 23
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 30 giugno 19936 sugli emolumenti per le prestazioni di servizi
+L’ordinanza del 30 giugno 19937 sugli emolumenti per le prestazioni di servizi
 statistici delle unità amministrative della Confederazione è abrogata.
 Art. 24
 
@@ -505,7 +510,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 2003
 
-6
+7
 
 [RU 1993 2243, 1995 153 all. 1 n. 3, 2000 667 1555 art. 18]
 
@@ -526,7 +531,6 @@ Posizione
 
 2
 3
-4
 
 Emolumenti per unità d’informazione
 Sono considerate unità
@@ -550,11 +554,21 @@ Personale scientifico
 fr. 90.– all’ora
 fr. 130.– all’ora
 
+4
+
 Tariffa al minuto della telefonia a pagamento
 (numeri business)
 
+Tariffe secondo i fornitori
+di telecomunicazioni,
+al massimo fr. 1.50
+
 5
 6
+
+fr. –.30 per indirizzo
+fr. –.50 per indirizzo
+
 7
 
 Emolumenti per indirizzi (estratti da registri)
@@ -580,17 +594,8 @@ Tariffa per utilizzazione ripetuta di offerte digitali
 
 11–20 utenti
 
-12
-
-21–50 utenti
-
 8
 
-Tariffe secondo i fornitori
-di telecomunicazioni,
-al massimo fr. 1.50
-fr. –.30 per indirizzo
-fr. –.50 per indirizzo
 fr. 1.– per indirizzo
 almeno fr. 2.–
 al massimo fr. 5.–
@@ -606,9 +611,6 @@ sconto.
 Fattore 5 della tassa per
 un’utilizzazione senza
 sconto.
-Fattore 7 della tassa per
-un’utilizzazione senza
-sconto.
 
 Prestazioni di servizi statistici delle unità amministrative della Confederazione.
 Emolumenti e indennità
@@ -616,6 +618,10 @@ Emolumenti e indennità
 431.09
 
 Posizione
+
+12
+
+21–50 utenti
 
 13
 
@@ -625,6 +631,9 @@ Posizione
 
 Oltre 100 utenti
 
+Fattore 7 della tassa per
+un’utilizzazione senza
+sconto.
 Fattore 8 della tassa per
 un’utilizzazione senza
 sconto.
