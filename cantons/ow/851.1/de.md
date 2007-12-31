@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "851.1"
 title: "Einführungsgesetz zum Krankenversicherungsgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/65230/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/65232/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12621"
 format: "pdf"
 ---
@@ -48,13 +48,18 @@ Anspruch auf Prämienverbilligung und Finanzierung
 
 Ein Anspruch auf Prämienverbilligung besteht, soweit die kantonalen
 Durchschnittsprämien der obligatorischen Krankenpflegegrundversicherung
-7,25 Prozent des anrechenbaren Einkommens übersteigen.
+den Selbstbehalt gemäss Absatz 2 übersteigen.
 2
+Bis Fr. 37 000.– gilt ein Selbstbehalt von 8,5 Prozent des anrechenbaren
+Einkommens, danach steigt der Selbstbehalt für jede weiteren Fr. 100.– um
+0,01 Prozent.
+3
+
 Bei Kindern und jungen Erwachsenen in Ausbildung mit einem
 anrechenbaren Einkommen bis Fr. 50 000.– darf die Prämienverbilligung
 50 Prozent der kantonalen Durchschnittsprämie nicht unterschreiten
 (Mindestanspruch).
-3
+4
 
 Die Leistung nach Art. 66 Abs. 4 KVG5 wird vom Kanton getragen.
 
@@ -64,6 +69,7 @@ Art. 3
 Auskunftspflicht der Versicherungspflichtigen
 
 1
+
 Versicherungspflichtige Personen haben der Einwohnergemeinde ihres
 Wohnortes jederzeit Auskunft zu geben, bei welchem Versicherer sie
 versichert sind.
@@ -138,7 +144,6 @@ dem fakultativen Referendum.
 2
 3
 4
-5
 
 LB XXV, 182; geändert durch Nachtrag vom 16. Dezember 1999, in Kraft seit 1. Januar
 2000 (LB XXV, 406), Nachtrag vom 26. Januar 2001, in Kraft seit 1. Januar 2001
@@ -149,15 +154,16 @@ vom 21. Februar 2003, in Kraft rückwirkend seit 1. Januar 2003 (ABl 2003, 219),
 Nachtrag vom 18. Dezember 2003, in Kraft seit 1. Januar 2004 (ABl 2003, 1523),
 Nachtrag vom 28. Januar 2005, in Kraft rückwirkend seit 1. Januar 2005 (ABl 2005,
 162), das Einführungsgesetz zur Änderung des Strafgesetzbuches und des Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom 14. Oktober 2005, in Kraft seit
-1. Januar 2007 (ABl 2005, 1249; ABl 2006, 1896), und Nachtrag vom 26. Januar 2007,
-in Kraft rückwirkend seit 1. Januar 2007 (ABl 2007, 137)
+1. Januar 2007 (ABl 2005, 1249; ABl 2006, 1896), Nachtrag vom 26. Januar 2007, in
+Kraft rückwirkend seit 1. Januar 2007 (ABl 2007, 137), und Nachtrag vom 25. Januar
+2008, in Kraft rückwirkend seit 1. Januar 2008 (ABl 2008, 144)
 SR 832.10
 GDB 101
-Fassung gemäss Nachtrag vom 26. Januar 2007
-SR 832.10
+Fassung gemäss Nachtrag vom 25. Januar 2008
 
 Einführungsgesetz zum Krankenversicherungsgesetz
 
+5
 6
 7
 8
@@ -166,6 +172,7 @@ Einführungsgesetz zum Krankenversicherungsgesetz
 
 851.1
 
+SR 832.10
 SR 832.10
 GDB 134.1
 SR 832.10
