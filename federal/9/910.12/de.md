@@ -4,8 +4,8 @@ sr: "910.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198"
 title: "Verordnung vom 28. Mai 1997 über den Schutz von Ursprungsbezeichnungen und geografischen Angaben für landwirtschaftliche Erzeugnisse, verarbeitete landwirtschaftliche Erzeugnisse, waldwirtschaftliche Erzeugnisse und verarbeitete waldwirtschaftliche Erzeugnisse (GUB/GGA-Verordnung)"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20040101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Verordnung
 und geographischen Angaben für landwirtschaftliche Erzeugnisse
 und verarbeitete landwirtschaftliche Erzeugnisse
 (GUB/GGA-Verordnung)
-vom 28. Mai 1997 (Stand am 22. Dezember 2003)
+vom 28. Mai 1997 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 14 Absatz 1 Buchstabe d, 16 und 177 des
@@ -35,72 +35,84 @@ zeugnisse und verarbeitete landwirtschaftliche Erzeugnisse, die im eidgenössisc
 Register eingetragen sind, sind geschützt.
 2 Sie können nur nach den in dieser Verordnung festgehaltenen Bedingungen ver-
 
-wendet werden.
-3 Für die Weinbezeichnungen gilt die Weinverordnung vom 7. Dezember 19983.4
-
-Art. 2
-
-Ursprungsbezeichnung
-
-1 Als Ursprungsbezeichnung kann der Name einer Gegend oder eines Ortes eingetra-
-
-gen werden, der dazu dient, ein landwirtschaftliches Erzeugnis oder ein verarbeitetes
-landwirtschaftliches Erzeugnis zu bezeichnen, das:
-a.
-
-aus der entsprechenden Gegend oder dem entsprechenden Ort stammt;
-
-b.
-
-seine Qualität oder seine Eigenschaften überwiegend oder ausschliesslich
-den geographischen Verhältnissen einschliesslich der natürlichen und
-menschlichen Einflüsse verdankt;
-
-c.
-
-in einem begrenzten geographischen Gebiet erzeugt, verarbeitet und veredelt
-wurde.
+wendet werden. Sie können von jedem Akteur verwendet werden, der landwirtschaftliche Erzeugnisse oder verarbeitete landwirtschaftliche Erzeugnisse vermarktet, die dem betreffenden Pflichtenheft entsprechen.3
+2bis Aus landwirtschaftlichen Erzeugnissen hergestellte Lebensmittel sind in allen
+Stufen der Verarbeitung verarbeiteten landwirtschaftlichen Erzeugnissen gleichgestellt.4
+3 Für die Weinbezeichnungen gilt die Weinverordnung vom 14. November 20075.6
 
 AS 1997 1198
 SR 910.1
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4867).
 3
-SR 916.140
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6109).
 4
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4867).
+Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6109).
+5
+SR 916.140
+6
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6109).
 1
 2
 
 1
 
 910.12
+Art. 27
 
 Landwirtschaft
 
-2 Traditionelle Bezeichnungen für landwirtschaftliche Erzeugnisse, welche die Vor-
+Ursprungsbezeichnung
 
-aussetzungen nach Absatz 1 erfüllen, können als Ursprungsbezeichnungen eingetragen werden.
-Art. 3
+1 Als
 
-Geographische Angabe
-
-Als geographische Angabe kann der Name einer Gegend oder eines Ortes eingetragen werden, der dazu dient, ein landwirtschaftliches Erzeugnis oder ein verarbeitetes
-landwirtschaftliches Erzeugnis zu bezeichnen:
+Ursprungsbezeichnung kann der Name einer Gegend, eines Ortes oder in
+Ausnahmefällen eines Landes eingetragen werden, der dazu dient, ein landwirtschaftliches Erzeugnis oder ein verarbeitetes landwirtschaftliches Erzeugnis zu
+bezeichnen, das:
 a.
 
-das aus der betreffenden Gegend oder dem betreffenden Ort stammt;
+aus der entsprechenden Gegend, dem entsprechenden Ort oder dem entsprechenden Land stammt;
+
+b.
+
+seine Qualität oder seine Eigenschaften überwiegend oder ausschliesslich
+den geografischen Verhältnissen einschliesslich der natürlichen und menschlichen Einflüsse verdankt; und
+
+c.
+
+in einem begrenzten geografischen Gebiet erzeugt, verarbeitet und veredelt
+wurde.
+
+2 Traditionelle Bezeichnungen für landwirtschaftliche Erzeugnisse oder verarbeitete
+
+landwirtschaftliche Erzeugnisse, welche die Voraussetzungen nach Absatz 1 erfüllen, können als Ursprungsbezeichnungen eingetragen werden.
+Art. 38
+
+Geografische Angabe
+
+1 Als geografische Angabe kann der Name einer Gegend, eines Ortes oder in Ausnah-
+
+mefällen eines Landes eingetragen werden, der dazu dient, ein landwirtschaftliches
+Erzeugnis oder ein verarbeitetes landwirtschaftliches Erzeugnis zu bezeichnen:
+a.
+
+das aus der entsprechenden Gegend, dem entsprechenden Ort oder dem entsprechenden Land stammt;
 
 b.
 
 dessen besondere Qualität, Ansehen oder eine andere Eigenschaft auf diesen
-geographischen Ursprung zurückgeführt werden kann;
+geografischen Ursprung zurückgeführt werden kann; und
 
 c.
 
-das in einem begrenzten geographischen Gebiet erzeugt, verarbeitet oder veredelt wurde.
+das in einem begrenzten geografischen Gebiet erzeugt, verarbeitet oder veredelt wurde.
 
+2 Traditionelle Bezeichnungen für landwirtschaftliche Erzeugnisse oder verarbeitete
+
+landwirtschaftliche Erzeugnisse, welche die Voraussetzungen nach Absatz 1 erfüllen, können als geografische Angaben eingetragen werden.
 Art. 4
 
 Gattungsbezeichnung
@@ -112,19 +124,25 @@ sche Angabe eingetragen werden.
 
 Ort oder die Gegend bezieht, wo das betreffende Erzeugnis ursprünglich hergestellt
 oder vermarktet wurde, der jedoch zur allgemein üblichen Bezeichnung für das Erzeugnis geworden ist.
-3 Bei der Entscheidung, ob ein Name zur Gattungsbezeichnung geworden ist, werden
+7
+8
 
-berücksichtigt:
-a.
+2
 
-die Meinung von Produzenten und Konsumenten, insbesondere der Region,
-aus welcher der Name stammt;
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6109).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6109).
 
-b.
+GUB/GGA-Verordnung
 
-die kantonalen Bestimmungen.
+910.12
 
-Art. 4a5
+3 Bei der Entscheidung, ob ein Name zur Gattungsbezeichnung geworden ist, sind
+
+alle massgeblichen Faktoren zu berücksichtigen, namentlich die Meinung von Produzenten und Konsumenten, insbesondere jener Region, aus welcher der Name
+stammt.9
+Art. 4a10
 
 Gleich lautende Bezeichnungen
 
@@ -138,17 +156,22 @@ um die richtige Bezeichnung des Ursprungsgebiets bzw. -orts der landwirtschaftli
 
 Verwendung der nachträglich eingetragenen gleich lautenden Bezeichnung
 muss sich von der Verwendung der bereits registrierten Bezeichnung klar unterscheiden, damit die angemessene Behandlung der betroffenen Produzenten gewährleistet ist und die Konsumenten nicht getäuscht werden.
+Art. 4b11
 
-5
+Name einer Pflanzensorte oder einer Tierrasse
 
-2
+1 Ein
 
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4867).
+Name darf nicht als Ursprungsbezeichnung oder als geografische Angabe
+eingetragen werden, wenn er dem Namen einer Pflanzensorte oder einer Tierrasse
+entspricht und die Konsumenten in Bezug auf den tatsächlichen Ursprung des
+Erzeugnisses irreführen kann.
 
-GUB/GGA-Verordnung
+2 Die
 
-910.12
+Täuschungsgefahr ist insbesondere ausgeschlossen, wenn die Bezeichnung
+gleich lautet wie eine örtliche Pflanzensorte oder Tierrasse, die ihr Ursprungsgebiet
+nicht verlassen hat, oder wenn der Name der Pflanzensorte oder der Tierrasse geändert werden kann.
 
 2. Abschnitt: Eintragungsverfahren
 Art. 5
@@ -158,6 +181,38 @@ Berechtigung zur Einreichung eines Eintragungsgesuchs
 1 Jede Gruppierung von Produzenten, die für ein Erzeugnis repräsentativ ist, kann
 
 beim Bundesamt für Landwirtschaft (Bundesamt) ein Gesuch um Eintragung einreichen.
+1bis Eine Gruppierung gilt als repräsentativ, wenn:
+
+a.
+
+9
+10
+11
+
+ihre Mitglieder mindestens die Hälfte der Menge des Erzeugnisses herstellen,
+verarbeiten oder veredeln;
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6109).
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4867).
+Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6109).
+
+3
+
+910.12
+
+Landwirtschaft
+
+b.
+
+mindestens 60 % der Produzenten, 60 % der Verarbeiter und 60 % der Veredler des Erzeugnisses Mitglied sind; und
+
+c.
+
+sie den Nachweis erbringt, dass die Gruppierung nach demokratischen
+Grundsätzen organisiert ist.12
+
 2 Bei Ursprungsbezeichnungen muss eine Gruppierung die Produzenten aller Pro-
 
 duktionsschritte umfassen, und zwar je nach Erzeugnis:
@@ -207,7 +262,42 @@ Angaben, aus denen sich der Zusammenhang mit den geographischen Verhältnissen o
 
 f.
 
-die Beschreibung allfälliger lokaler, redlicher und gleichbleibender Verfahren.
+die Beschreibung allfälliger lokaler, redlicher und gleichbleibender Verfahren;
+
+g.13 eine Zusammenfassung mit folgenden Angaben:
+– Name, Anschrift und Zusammensetzung der gesuchstellenden Gruppierung,
+– Name des Erzeugnisses,
+– verlangter Schutz,
+– Art des betreffenden Erzeugnisses,
+12
+13
+
+4
+
+Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6109).
+Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6109).
+
+GUB/GGA-Verordnung
+
+–
+–
+–
+–
+–
+–
+
+910.12
+
+Nachweis der Repräsentativität der gesuchstellenden Gruppierung,
+Nachweis, dass es sich um keine Gattungsbezeichnung handelt,
+Darstellung der geschichtlichen Entwicklung des Erzeugnisses,
+die aus dem Terroir hergeleiteten typischen Eigenschaften des Erzeugnisses,
+Beschreibung der lokalen, redlichen und gleich bleibenden Verfahren,
+die wichtigsten Elemente des Pflichtenhefts (geografisches Gebiet,
+Beschreibung des Erzeugnisses und seiner Haupteigenschaften,
+Beschreibung der Herstellungsmethode, Zertifizierungsstelle, Kennzeichnung und Rückverfolgbarkeit).
 
 3 Dem Gesuch ist ein Pflichtenheft beizulegen.
 
@@ -222,30 +312,41 @@ a.
 den Namen des Erzeugnisses einschliesslich der Ursprungsbezeichnung oder
 der geographischen Angabe;
 
-3
-
-910.12
 b.
-
-Landwirtschaft
 
 die Abgrenzung des geographischen Gebiets;
 
-c.6 die Beschreibung des Erzeugnisses, insbesondere seine Rohstoffe und seine
+c.14
+
+die Beschreibung des Erzeugnisses, insbesondere seine Rohstoffe und seine
 physischen, chemischen, mikrobiologischen und organoleptischen Haupteigenschaften;
+
 d.
 
 die Beschreibung der Herstellungsmethode;
 
-e.7 die Bezeichnung einer oder mehrerer Zertifizierungsstellen;
+e.15
+
+die Bezeichnung einer oder mehrerer Zertifizierungsstellen;
+
 f.
 
-die spezifischen Elemente der Kennzeichnung.
+...16
 
-2 Es kann auch die Elemente der Aufmachung enthalten, wenn die gesuchstellende
+2 Es kann auch folgende Angaben enthalten:
 
-Gruppierung begründen kann, dass die Aufmachung zur Wahrung der Produktequalität sowie zur Gewährleistung der Rückverfolgbarkeit oder der Kontrolle im
-abgegrenzten geografischen Gebiet erfolgen muss.8
+a.
+
+die spezifischen Elemente der Kennzeichnung;
+
+b.
+
+die Beschreibung einer allfälligen besonderen Form des Erzeugnisses;
+
+c.
+
+die Elemente der Aufmachung, wenn die gesuchstellende Gruppierung begründen kann, dass die Aufmachung zur Wahrung der Produktequalität sowie zur Gewährleistung der Rückverfolgbarkeit oder der Kontrolle im abgegrenzten geografischen Gebiet erfolgen muss.17
+
 Art. 8
 
 Stellungnahmen
@@ -253,9 +354,56 @@ Stellungnahmen
 1 Das Bundesamt holt die Stellungnahme der Kommission für Ursprungsbezeich-
 
 nungen und geographische Angaben (Kommission, Art. 22) ein.
+14
+15
+16
+17
+
+Fassung gemäss Ziff. I 10 der V vom 7. Dez. 1998 (AS 1999 303).
+Fassung gemäss Ziff. I 10 der V vom 7. Dez. 1998 (AS 1999 303).
+Aufgehoben durch Ziff. I der V vom 14. Nov. 2007, mit Wirkung seit 1. Jan. 2008
+(AS 2007 6109).
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 4867). Fassung gemäss Ziff. I
+der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6109).
+
+5
+
+910.12
+
+Landwirtschaft
+
 2 Es fordert auch die betreffenden kantonalen Behörden und Bundesbehörden zur
 
 Stellungnahme auf.
+Art. 8a18
+
+Verfahren zur Eintragung ausländischer Bezeichnungen
+
+1 Wird das Eintragungsgesuch von einer Gruppierung eines Drittlandes gestellt, so
+
+hat es den Anforderungen nach den Artikeln 5 bis 7 zu entsprechen und den Nachweis zu enthalten, dass die betreffende Bezeichnung in ihrem Ursprungsland
+geschützt ist.
+2 Bei
+
+Bezeichnungen, die sich auf ein grenzübergreifendes geografisches Gebiet
+beziehen, oder bei traditionellen Bezeichnungen, die mit einem grenzübergreifenden
+geografischen Gebiet zusammenhängen, können mehrere Gruppierungen ein
+gemeinsames Gesuch einreichen.
+
+3 Das Gesuch ist in einer der drei Amtssprachen oder zusammen mit einer beglaubig-
+
+ten Übersetzung in eine dieser Sprachen entweder direkt von der gesuchstellenden
+Gruppierung oder über die Behörden des betreffenden Drittlandes an das Bundesamt
+zu richten. Ist das Gesuch in einer anderen Sprache verfasst, kann das Bundesamt
+eine Übersetzung anordnen.
+4 Besteht die Originalschrift der Bezeichnung nicht aus lateinischen Buchstaben, so
+
+muss die Bezeichnung zusätzlich in einer Transkription in lateinischen Buchstaben
+wiedergegeben werden.
+5 Das
+
+Bundesamt holt die Stellungnahme der Kommission und der betroffenen
+Bundesbehörden ein.
 Art. 9
 
 Entscheid und Veröffentlichung
@@ -283,13 +431,19 @@ die Kantone.
 2 Die Einsprache ist innerhalb von drei Monaten nach der Veröffentlichung des Ein-
 
 tragungsgesuchs schriftlich beim Bundesamt einzureichen.
-3 Es können insbesondere folgende Einsprachegründe geltend gemacht werden:
+
+18
 
 6
-7
-8
 
-4
+Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6109).
+
+GUB/GGA-Verordnung
+
+910.12
+
+3 Es können insbesondere folgende Einsprachegründe geltend gemacht werden:
 
 a.
 
@@ -299,22 +453,16 @@ b.
 
 Die Bezeichnung ist eine Gattungsbezeichnung.
 
-Fassung gemäss Ziff. I 10 der V vom 7. Dez. 1998 (AS 1999 303).
-Fassung gemäss Ziff. I 10 der V vom 7. Dez. 1998 (AS 1999 303).
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4867).
-
-GUB/GGA-Verordnung
-
 c.
-
-910.12
 
 Die Gruppierung ist nicht repräsentativ.
 
-d.9 Die beabsichtigte Eintragung wirkt sich nachteilig auf eine Marke oder eine
+d.19
+
+Die beabsichtigte Eintragung wirkt sich nachteilig auf eine Marke oder eine
 ganz oder teilweise gleich lautende und schon lange gebrauchte Bezeichnung
 aus.
+
 Art. 11
 
 Entscheid über die Einsprache
@@ -334,10 +482,7 @@ a.
 
 keine Einsprache fristgerecht erfolgt ist;
 
-b.
-
-allfällige Einsprachen abgelehnt worden sind.
-
+b.20 allfällige Einsprachen und Beschwerden abgelehnt worden sind.
 2 Die Eintragung wird im Schweizerischen Handelsamtsblatt veröffentlicht.
 
 Art. 13
@@ -372,6 +517,20 @@ das Datum der Veröffentlichung der Eintragung.
 
 3 Jede Person kann das Register einsehen und Auszüge verlangen.
 
+19
+20
+
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4867).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6109).
+
+7
+
+910.12
+
+Landwirtschaft
+
 Art. 14
 
 Gesuche um Änderung des Pflichtenheftes
@@ -384,19 +543,8 @@ gen.
 zierungsstellen beantragt, entscheidet das Bundesamt ohne das Eintragungsverfahren
 anzuwenden.
 
-9
-
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4867).
-
-5
-
-910.12
-
-Landwirtschaft
-
-Abschnitt 2a: Löschungsverfahren10
-Art. 1511
+Abschnitt 2a: Löschungsverfahren21
+Art. 1522
 1 Das Bundesamt löscht die Eintragung einer geschützten Bezeichnung:
 
 a.
@@ -410,23 +558,71 @@ wenn festgestellt wird, dass die Einhaltung des Pflichtenhefts der geschützten 
 
 2 Das Bundesamt konsultiert vorgängig die kantonalen Behörden und die Bundes-
 
-behörden sowie die Kommission und hört die Parteien nach Artikel 30a des Bundesgesetzes vom 20. Dezember 196812 über das Verwaltungsverfahren an.
+behörden sowie die Kommission und hört die Parteien nach Artikel 30a des Bundesgesetzes vom 20. Dezember 196823 über das Verwaltungsverfahren an.
 3 Die Löschung der Eintragung wird im schweizerischen Handelsamtsblatt veröffent-
 
 licht.
 
 3. Abschnitt: Schutz
-Art. 16
+Art. 1624
 
-Verwendung des Vermerks GUB oder GGA
+Unzulässige Verwendung der Vermerke KUB, GUB bzw. GGA
+oder ähnlicher Vermerke
 
-1 Nur
+1 Die
 
-eine eingetragene Ursprungsbezeichnung darf den Vermerk Ursprungsbezeichnung (UB), geschützte Ursprungsbezeichnung (GUB) oder kontrollierte Ursprungsbezeichnung (KUB) tragen.
+Vermerke «kontrollierte Ursprungsbezeichnung», «geschützte Ursprungsbezeichnung» bzw. «geschützte geografische Angabe» sowie die entsprechenden
+Abkürzungen (KUB, GUB, GGA) dürfen nicht für landwirtschaftliche Erzeugnisse
+und verarbeitete landwirtschaftliche Erzeugnisse verwendet werden, deren
+Bezeichnung nicht nach der vorliegenden Verordnung eingetragen wurde.
 
-2 Nur eine eingetragene geographische Angabe darf den Vermerk geographische An-
+2 Die
 
-gabe (GA) oder geschützte geographische Angabe (GGA) tragen.
+Verwendung von Vermerken, die denjenigen nach Absatz 1 ähnlich oder
+irreführend sind, ist ebenfalls verboten.
+
+21
+22
+23
+24
+
+8
+
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4867).
+Aufgehoben durch Ziff. I 10 der V vom 7. Dez. 1998 (AS 1999 303). Fassung gemäss
+Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4867).
+SR 172.021
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6109).
+
+GUB/GGA-Verordnung
+
+910.12
+
+3 Die Absätze 1 und 2 gelten auch für landwirtschaftliche Erzeugnisse und verarbei-
+
+tete landwirtschaftliche Erzeugnisse, deren Bezeichnung zwar eingetragen, aber
+nicht nach Artikel 18 dieser Verordnung zertifiziert wurde.
+4 Vorbehalten
+
+bleiben ausländische Bezeichnungen, die in ihrem Ursprungsland
+eingetragen sind.
+Art. 16a25
+
+Vermerke KUB, GUB bzw. GGA
+
+1 Die
+
+Vermerke «kontrollierte Ursprungsbezeichnung», «geschützte Ursprungsbezeichnung» bzw. «geschützte geografische Angabe» oder die entsprechenden
+Abkürzungen (KUB, GUB, GGA) müssen auf der Etikettierung der landwirtschaftlichen Erzeugnisse oder der verarbeiteten landwirtschaftlichen Erzeugnisse, deren
+Bezeichnung nach dieser Verordnung eingetragen wurde, in einer Amtsprache aufgeführt sein.
+
+2 Die
+
+Vermerke und Abkürzungen nach Absatz 1 sind für landwirtschaftliche
+Erzeugnisse und verarbeitete landwirtschaftliche Erzeugnisse, deren Bezeichnung
+gemäss Artikel 8a dieser Verordnung eingetragen wurde, fakultativ.
 Art. 17
 
 Schutzumfang
@@ -444,12 +640,6 @@ für nicht vergleichbare Erzeugnisse, falls diese Verwendung den Ruf der geschü
 
 2 Absatz 1 gilt insbesondere:
 
-10
-11
-12
-
-6
-
 a.
 
 wenn die geschützte Bezeichnung nachgeahmt wird oder angespielt wird;
@@ -457,16 +647,6 @@ wenn die geschützte Bezeichnung nachgeahmt wird oder angespielt wird;
 b.
 
 wenn sie übersetzt wird;
-
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4867).
-Aufgehoben durch Ziff. I 10 der V vom 7. Dez. 1998 (AS 1999 303). Fassung gemäss
-Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4867).
-SR 172.021
-
-GUB/GGA-Verordnung
-
-910.12
 
 c.
 
@@ -478,29 +658,44 @@ wenn die Herkunft des Erzeugnisses angegeben wird.
 
 3 Verboten ist ausserdem:
 
+25
+
 a.
 
 jede falsche oder irreführende Angabe in der Aufmachung, auf der Verpackung, in der Werbung oder in den Unterlagen des Erzeugnisses über den
-wirklichen Ursprung, die Herkunft, das Herstellungsverfahren, die Natur
-oder die wesentlichen Eigenschaften.
+wirklichen Ursprung, die Herkunft, das Herstellungsverfahren, die Natur oder die wesentlichen Eigenschaften.
 
 b.
 
 jede Verwendung eines Behältnisses oder einer Verpackung, die einen irreführenden Eindruck über den Ursprung des Erzeugnisses machen kann;
 
-c.
+Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6109).
 
-jeder Rückgriff auf die besondere Form des Erzeugnisses.
+9
 
-Art. 17a13
+910.12
+
+Landwirtschaft
+
+c.26 jeder Rückgriff auf die besondere Form des Erzeugnisses nach Artikel 7
+Absatz 2 Buchstabe b.
+Art. 17a27
 
 Erzeugnisse, welche das Pflichtenheft nicht erfüllen
 
-Landwirtschaftliche Erzeugnisse und verarbeitete landwirtschaftliche Erzeugnisse,
-für welche die Voraussetzungen zur Verwendung einer eingetragenen Ursprungsbezeichnung oder geographischen Angabe nicht erfüllt sind, die jedoch vor der Veröffentlichung des Eintragungsgesuches während mindestens fünf Jahren rechtmässig
-unter dieser Bezeichnung in Verkehr gebracht worden sind, dürfen noch bis zu fünf
-Jahre nach der Veröffentlichung der Eintragung produziert, verpackt und in Verkehr
-gebracht werden.
+1 Landwirtschaftliche Erzeugnisse und verarbeitete landwirtschaftliche Erzeugnisse,
+
+für welche die Voraussetzungen zur Verwendung einer eingetragenen Ursprungsbezeichnung oder geographischen Angabe nicht erfüllt sind, die jedoch vor der
+Veröffentlichung des Eintragungsgesuches während mindestens fünf Jahren rechtmässig unter dieser Bezeichnung in Verkehr gebracht worden sind, dürfen noch bis
+zu zwei Jahre nach der Veröffentlichung der Eintragung nach bisherigem Recht
+produziert, verpackt und etikettiert werden. Sie können noch bis zu drei Jahre nach
+der genannten Veröffentlichung in Verkehr gebracht werden.
+2 Wird das Pflichtenheft gemäss Artikel 14 Absatz 1 geändert, können die betreffen-
+
+den landwirtschaftlichen Erzeugnisse und verarbeiteten landwirtschaftlichen
+Erzeugnisse noch bis zu zwei Jahre nach der Veröffentlichung der Änderungen nach
+bisherigem Recht produziert, verpackt, etikettiert und in Verkehr gebracht werden.
 
 4. Abschnitt: Kontrolle
 Art. 18
@@ -512,47 +707,53 @@ Bezeichnung der Zertifizierungsstelle
 det, muss eine der im Pflichtenheft aufgeführten Zertifizierungsstellen mit der Kontrolle der Erzeugung, Verarbeitung oder Veredelung des entsprechenden Erzeugnisses betreuen.
 2 Das Eidgenössische Volkswirtschaftsdepartement legt die Mindestanforderungen
 
-an die Kontrolle fest.14
+an die Kontrolle fest.28
 Art. 19
 
 Zertifizierungsstellen
 
-1 Die Zertifizierungsstelle muss gemäss der Akkreditierungs- und Bezeichnungsver-
+1 Die Zertifizierungsstellen müssen gemäss der Akkreditierungs- und Bezeichnungs-
 
-ordnung vom 17. Juni 199615 akkreditiert sein.
-
-13
-14
-15
-
-Eingefügt durch Ziff. I der V vom 12. Jan. 2000 (AS 2000 379). Fassung gemäss Ziff. I
-der V vom 10. Jan. 2001 (AS 2001 143).
-Eingefügt durch Ziff. I 10 der V vom 7. Dez. 1998 (AS 1999 303).
-SR 946.512
-
-7
-
-910.12
-
-Landwirtschaft
-
+verordnung vom 17. Juni 199629 für das jeweilige Erzeugnis akkreditiert sein. Ihr
+Akkreditierungsbereich muss für jede Bezeichnung, für welche die Zertifizierungsstellen die Kontrolle durchführen, auf das betreffende Erzeugnis ausgedehnt sein.30
 2 Das Bundesamt anerkennt nach Rücksprache mit der Schweizerischen Akkreditie-
 
 rungsstelle ausländische Zertifizierungsstellen zur Tätigkeit auf schweizerischem
 Territorium, wenn diese über eine gleichwertige Qualifikation wie die in der
+26
+27
+28
+29
+30
+
+10
+
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6109).
+Eingefügt durch Ziff. I der V vom 12. Jan. 2000 (AS 2000 379). Fassung gemäss Ziff. I
+der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6109).
+Eingefügt durch Ziff. I 10 der V vom 7. Dez. 1998 (AS 1999 303).
+SR 946.512
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6109).
+
+GUB/GGA-Verordnung
+
+910.12
+
 Schweiz geforderte nachweisen können. Insbesondere müssen sie nachweisen, dass
 sie die betreffende schweizerische Gesetzgebung kennen.
 3 Vorbehalten
 
 bleibt Artikel 18 Absatz 3 des Bundesgesetzes vom 6. Oktober
-199516 über die technischen Handelshemmnisse.
+199531 über die technischen Handelshemmnisse.
 
-Art. 20
+Art. 2032
 
 Meldung von Unregelmässigkeiten
 
-Die Zertifizierungsstellen melden dem Bundesamt und dem zuständigen Kantonschemiker die bei Kontrollen festgestellten Unregelmässigkeiten.
-Art. 2117
+Die Zertifizierungsstellen melden dem Bundesamt, dem zuständigen Kantonschemiker und den Gruppierungen die bei Kontrollen festgestellten Unregelmässigkeiten.
+Art. 2133
 
 Vollzug
 
@@ -563,13 +764,13 @@ an.
 2 Die Organe der kantonalen Lebensmittelkontrolle vollziehen Abschnitt 3 dieser
 
 Verordnung gemäss der Lebensmittelgesetzgebung.
-3 Die Organe der kantonalen Lebensmittelkontrolle melden dem Bundesamt und den
+3 Die Organe der kantonalen Lebensmittelkontrolle melden dem Bundesamt, den
 
-Zertifizierungsstellen die festgestellten Unregelmässigkeiten.
+Zertifizierungsstellen und den Gruppierungen die festgestellten Unregelmässigkeiten.34
 4 Das Bundesamt überwacht die Zertifizierungsstellen unter Vorbehalt der Über-
 
 wachung gemäss der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni
-199618. Es kann Weisungen erlassen.
+199635. Es kann Weisungen erlassen.
 
 5. Abschnitt: Schlussbestimmungen
 Art. 22
@@ -581,31 +782,53 @@ Angaben
 
 sprungsbezeichnungen und geographische Angaben ein.
 2 Die Kommission berät das Bundesamt beim Vollzug dieser Verordnung.
-3 Sie berät die zuständige Behörde über Schutzmassnahmen der eingetragenen Be-
+3 ...36
 
-zeichnungen.
-
-16
-17
-18
-
-8
+31
+32
+33
+34
+35
+36
 
 SR 946.51
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6109).
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4867).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6109).
 SR 946.512
+Aufgehoben durch Ziff. I der V vom 14. Nov. 2007, mit Wirkung seit 1. Jan. 2008
+(AS 2007 6109).
 
-GUB/GGA-Verordnung
+11
 
 910.12
+Art. 2337
 
-Art. 2319
+Landwirtschaft
+
+Übergangsbestimmungen zur Änderung vom 14. November 2007
+
+1 Eintragungsgesuche,
+
+die zum Zeitpunkt des Inkrafttretens der Änderung vom
+14. November 2007 hängig sind, werden nach dem neuen Recht behandelt.
+
+2 Landwirtschaftliche Erzeugnisse und verarbeitete landwirtschaftliche Erzeugnisse,
+
+die eine eingetragene Bezeichnung führen, können in Abweichung von Artikel 16a
+bis zum 1. Juni 2008 nach bisherigem Recht etikettiert und bis zum Ablauf des
+Mindesthaltbarkeitsdatums in Verkehr gebracht werden.
+3 Der bisherige Artikel 17a gilt für alle eingetragenen Bezeichnungen, für welche die
+Übergangsfrist nicht abgelaufen ist.
+
 Art. 24
 
 Änderung bisherigen Rechts
 
-Die Lebensmittelverordnung vom 1. März 199520 wird wie folgt geändert:
+Die Lebensmittelverordnung vom 1. März 199538 wird wie folgt geändert:
 Art. 75 Abs. 1 und 2
 1 Aufgehoben
 2 ...
@@ -618,35 +841,46 @@ Art. 204 Abs. 4 Bst. b
 ...
 Art. 428 Abs. 2 zweiter Satz
 ...
-Art. 2521
-...
-Art. 2622
+
+37
+38
+
+12
+
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6109).
+[AS 1995 1491, 1996 1211, 1997 292 1145, 1998 108, 1999 303 Ziff. I 8 1848, 2002 573,
+2003 4915 Ziff. II, 2004 457 3035 3065 Ziff. II 1, 2005 1057 1063 2695 Ziff. II 15. AS
+2005 5451 Anhang 2 Ziff. I 1]
+
+GUB/GGA-Verordnung
+
+910.12
+
+Art. 2539
+Art. 2640
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1997 in Kraft.
 
-19
-20
-21
-22
+39
+40
 
-Aufgehoben durch Ziff. III Abs. 2 Ziff. 2 der V vom 27. März 2002 (AS 2002 573).
-SR 817.02. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 Aufgehoben durch Ziff. I der V vom 12. Jan. 2000 (AS 2000 379).
 Fassung gemäss Ziff. III Abs. 2 Ziff. 2 der V vom 27. März 2002, in Kraft seit 1. Mai
 2002 (AS 2002 573).
 
-9
+13
 
 910.12
 
 Landwirtschaft
 
-Anhang23
+Anhang41
 
-23
+41
 
-10
+14
 
 Aufgehoben durch Ziff. I 10 der V vom 7. Dez. 1998 (AS 1999 303).
