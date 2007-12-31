@@ -1,119 +1,149 @@
 ---
 jurisdiction: "VS"
 number: "930.100"
-title: "Vollziehungsverordnung zum Gesetz über die Handelspolizei"
+title: "Verordnung betreffend das Gesetz über die Gewerbepolizei"
 lang: "de"
-version: "1986-01-01"
-source: "https://www.lexfind.ch/tolv/94119/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/94121/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18687"
 format: "pdf"
 ---
 
 930.100
--3-
+-1-
 
-Vollziehungsverordnung
-zum Gesetz über die Handelspolizei
-vom 18. September 1985
-
+Verordnung
+betreffend das Gesetz über die Gewerbepolizei
+vom 16. August 2007
 Der Staatsrat des Kantons Wallis
-eingesehen die Bestimmungen der Artikel 1 und 65 des Gesetzes vom
-20. Januar 1969 über die Handelspolizei;
-auf Antrag des Volkswirtschaftsdepartementes,
-beschliesst:
-
-1. Kapitel: Allgemeine Bestimmungen
+eingesehen den Artikel 33 des Gesetzes über die Gewerbepolizei vom 8.
+Februar 2007;
+auf Antrag des Departements für Volkswirtschaft und Raumentwicklung,
+verordnet:
 Art. 1
-Mit Ausnahme der Fälle, für welche die Zuständigkeit nicht ausdrücklich einer anderen Behörde übertragen ist, ist die Dienststelle Industrie, Handel und
-Arbeit die zuständige, kantonale Behörde für die Anwendung des Gesetzes
-vom 20. Januar 1969 über die Handelspolizei, nachstehend Gesetz genannt
-(Art. 23, 24, 33, 34, 41, 49, 55, 56 und 58).
-Das zuständige Departement im Sinne der Artikel 56 und 59 des Gesetzes ist
-das Volkswirtschaftsdepartement, welches auch die zuständige Behörde für
-die Ausstellung der Bewilligung, vorgesehen im Artikel 53 und die Verfügung
-der Busse gemäss Artikel 57 des Gesetzes ist.
-
-2. Kapitel: Ausverkäufe und ähnliche Veranstaltungen
+Zuständige Dienststelle
+Zuständige Dienststelle ist die Dienststelle für Industrie, Handel und Arbeit
+(nachfolgend Dienststelle genannt).
 Art. 2
-Der Geschäftsmann, welcher einen der Bundesratsverordnung vom 16. April
-1947 über Ausverkäufe und ähnliche Veranstaltungen, nachstehend Verordnung genannt, unterstellten Verkauf durchführen will, muss vorerst eine durch
-die Dienststelle Industrie, Handel und Arbeit erteilte Bewilligung erhalten.
-Zu diesem Zwecke hat er dieser Dienststelle mindestens fünf Tage vor Beginn
-des Sonderverkaufes und zehn Tage vor Beginn des Ausverkaufes ein hiefür
-bestimmtes Gesuchsformular mit folgenden Angaben einzureichen:
-1 seinen Namen, seine Firmabezeichnung und seinen Wohnort;
-2. die Verkaufsart (Totalausverkauf, Teilausverkauf oder Sonderverkauf);
-3. Beginn und Dauer des Verkaufes;
-4. ein ausführliches Inventar der zu liquidierenden Waren, mit Angabe des
-Ortes wo sie sich befinden und der Gründe für die Veranstaltung;
-5. den Gestehungspreis der in den Sonderverkauf einbezogenen Ware.
-Sämtliche, vorgelegte Belege sind vom Gesuchsteller zu unterzeichnen.
-
+Kontrolle und ständige Beaufsichtigung
+Das Erfordernis der Kontrolle oder ständigen Beaufsichtigung im Sinne des
+Gesetzes ist insbesondere sichergestellt:
+a) wenn der Standort oder der Automat für die verantwortliche Person
+einsehbar ist und ein unmittelbares Einschreiten dieser Letzteren
+ermöglicht;
+b) wenn der Standort oder der Automat nur durch das Dienstpersonal mittels
+Jetons oder Sendern zugänglich gemacht wird.
 Art. 3
-Die Werbung muss die Vorschriften der Artikel 14 und 14bis der Verordnung
-befolgen und darf nicht vor Erhalt der Bewilligung beginnen.
-Die Ankündigung eines Ausverkaufes muss zudem deutlich den Namen der
-Firma sowie die Gründe der vorgesehenen Veranstaltung enthalten.
+Bewilligung für die Apparate und Warenautomaten
+1
+Das Gesuch um Erteilung einer Bewilligung für einen Apparat oder einen
+Warenautomaten ist bei der Dienststelle mittels offiziellem Formular
+einzureichen.
+2
+Die erteilte Bewilligung ist für das laufende Kalenderjahr gültig und wird
+durch die Dienststelle jedes Jahr erneuert.
 Art. 4
-Die Teilausverkäufe oder Sonderverkäufe haben in denjenigen Lokalen zu
-erfolgen, in welchen der Geschäftsinhaber den Verkauf gewöhnlich betreibt.
-Art. 5
-Nebst den in Artikel 9, Absatz 1, der Verordnung angeführten Ausverkaufszeiten sind Total- oder Teilausverkäufe vom 1. bis 14. November, sowie während der Schweizerwoche untersagt.
-Von diesem Verbot kann jedoch in gehörig nachgewiesenen Fällen höherer
-Gewalt, wie Tod, Ablauf des Mietvertrages usw., abgewichen werden.
-In den Bergkurorten können die Zeiten, in denen Sonderverkäufe bewilligt
-sind, gemäss den Bestimmungen des Artikels 26, Ziffer 3, der Verordnung
-verschoben werden.
-Art. 6
-Die im Artikel 11 der Verordnung vorgesehene Wartefrist wird für Totalausverkäufe auf drei Jahre und auf zwei Jahre für Teilausverkäufe festgesetzt.
-Art. 7
-Die Bestimmungen der Artikel 55 und 56 des Gesetzes sind auf die Ausverkäufe und ähnliche Veranstaltungen sinngemäss anwendbar.
-Art. 8
-Die Dienststelle Industrie, Handel und Arbeit kann eine Versteigerungsbewilligung, im Sinne von Artikel 13 des Gesetzes nur während der für die Sonderverkäufe vorgesehenen Zeitspanne bewilligen.
-Der Gesuchsteller muss den Anforderungen der Artikel 2 und 3 der vorliegenden Verordnung nachkommen und kann jederzeit aufgefordert werden, die
-rechtmässige Herkunft der zu versteigernden Ware zu bestätigen.
-
-3. Kapitel: Zeitweilige oder wandernde Tätigkeit
-Art. 9
-Sonderfälle im Sinne von Artikel 24, Absatz 2, des Gesetzes sind namentlich:
-1. die individuelle oder kollektive Ausübung einer der im Artikel 21 des Gesetzes bezeichneten Tätigkeit;
-2. die Gebrechlichkeit oder Unterstützung eines Gebrechlichen;
-3. der wandernde oder zeitweilige Verkauf von Lotterie- und Tombolalosen.
+Bewilligung für die Spielsalons und ähnlichen Installationen
+1
+Das Gesuch um Erteilung einer Bewilligung für einen Spielsalon oder eine
+ähnliche Einrichtung ist bei der Dienststelle mittels offiziellem Formular
+einzureichen.
+2
+Das Bewilligungsgesuch enthält:
+a) das vom Gesuchsteller vollständig ausgefüllte und unterzeichnete offizielle
+Formular;
+b) ein Strafregisterauszug, ausgestellt innerhalb des der Gesuchseinreichung
+vorangehenden Monats;
+c) ein Handelsregisterauszug, ausgestellt innerhalb der letzten drei der
+Gesuchseinreichung vorangehenden Monate, sofern der Gesuchsteller im
+Handelsregister eingetragen oder für eine ins Handelsregister
+eintragungspflichtige Gesellschaft tätig ist;
+d) ein Plan oder Beschrieb der Räumlichkeiten.
 
 930.100
--3Art. 10
-Der Preis des Patentes für Unbemittelte beträgt wenigstens ein Fünftel von
-demjenigen des normalen Patentes für Walliser Bürger und wenigstens ein
-Drittel für die übrigen Personen.
-Die zu erhebende Gebühr im Falle einer totalen Patentbefreiung kann variieren zwischen Fr. 10.- und Fr. 50.- je nach der Wichtigkeit der ausgeübten Tätigkeit.
-Art. 11
-Abweichungen von den im Artikel 34 des Gesetzes vorgesehenen Verboten,
-können anlässlich von Veranstaltungen von der Art wie diejenigen im Artikel
-49, Absatz 2, des Gesetzes bezeichneten, gestattet werden.
-Diese gelten namentlich für das Wanderlager, den Standverkauf und den zeitweiligen Verkauf von gebrannten und gegorenen Getränken.
-Art. 12
-Von dem im Artikel 35, Buchstabe a, des Gesetzes vorgesehenen Verbot kann
-unter den gleichen Bedingungen, wie sie im Artikel 11 der vorliegenden Vollziehungsverordnung vorgesehen sind, abgewichen werden.
-Art. 13
-Wer auch immer einen Verkauf mittels fahrender Verkaufsläden tätigt ist
-gehalten, der Dienststelle Industrie, Handel und Arbeit, spätestens bis Ende
-Januar des folgenden Jahres alle notwendigen Angaben über den erzielten
-Jahresumsatz, sowie die Verkaufshalte in den verschiedenen Gemeinden des
-Kantons, bekanntzugeben.
+3
 
-4. Kapitel: Verwaltungsmassnahmen und Strafbestimmungen
-Art. 14
-Die Beschlagnahme, vorgesehen im Artikel 62 des Gesetzes, wird von der
-Kantons- oder Gemeindepolizei, auf spezielles Verlangen der Dienststelle
-Industrie, Handel und Arbeit unter Anbringung des gerichtlichen Siegels, verfügt.
-Die Wegnahme der Siegel erfolgt nur auf Weisung der genannten Dienststelle,
-nachdem die Angelegenheit in Ordnung gebracht wurde und alle Kosten, inbegriffen der Busse, bezahlt sind.
+-2Die Dienststelle holt bei der Standortgemeinde die Vormeinung ein.
 
-5. Kapitel: Inkraftsetzung
-Art. 15
-Die vorliegende Verordnung tritt am 1. Januar 1986 in Kraft.
-Auf dieses Datum wird die Vollziehungsverordnung vom 1. Oktober 1969
-zum Gesetz vom 20. Januar 1969 über die Handelspolizei aufgehoben.
-So beschlossen im Staatsrat zu Sitten, den 18. September 1985
-Der Präsident des Staatsrates: Dr. Bernard Bornet
-Der Staatskanzler: Gaston Moulin
+Art. 5
+Veröffentlichung im Amtsblatt
+Die in Artikel 24 Absatz 2 des Gesetzes vorgesehene Veröffentlichung
+umfasst mindestens:
+a) die Bezeichnung des Gesuchstellers;
+b) die Bezeichnung des allfälligen Arbeitgebers, für den der Gesuchsteller die
+Betriebsführung sicherstellt;
+c) die Umschreibung der Räumlichkeiten;
+d) die Bezeichnung des Schildes;
+e) die Art und die Anzahl der in den Räumlichkeiten betriebenen Apparate;
+f) die nachgesuchten Öffnungs- und Schliessungszeiten.
+Art. 6
+Gebührenbetrag für die Apparate und Warenautomaten
+1
+Die folgenden jährlichen Gebühren werden für die Apparate und die
+Warenautomaten erhoben:
+a) automatische Unterhaltungsspielapparate
+300 Franken
+(Flipper, Videospiele, amerikanische Spiele, usw.)
+b) nicht automatische Unterhaltungsspielapparate
+60 Franken
+c) andere automatische Apparate
+- Staubsauger, Waschanlagen, Solariums, usw.
+60 Franken
+- Fotoapparate, Jukeboxes, usw.
+150 Franken
+d) andere nicht automatische Apparate
+20 Franken
+(Fernrohre, usw.)
+e) Warenautomaten
+150 Franken
+(Treibstoff, Zigaretten, alkoholfreie Getränke, Schokolade, Bonbons,
+Kaugummi, usw.)
+2
+Der Gebührenbetrag wird für das laufende Jahr um die Hälfte reduziert, falls
+der Apparat oder der Warenautomat nach dem 30. September in Betrieb
+genommen wird.
+Art. 7
+Inkasso der Gebühr für die Apparate und Warenautomaten
+1
+Die Gebühr betreffend die Apparate und Warenautomaten wird durch die
+Dienststelle beim Bewilligungsinhaber einkassiert.
+2
+Das Versetzen oder die Betriebsaufgabe des Apparates oder des
+Warenautomaten im Verlaufe des Jahres gibt keinen Anspruch auf
+Rückvergütung der einkassierten Jahresgebühr.
+Art. 8
+Rückvergütung der Gebühren an die Gemeinden
+1
+Einmal pro Jahr vergütet die Dienststelle die Hälfte der effektiv per 15.
+Dezember einkassierten Gebühren für die Apparate und Warenautomaten an
+die Gemeinden zurück. Die für die Rückvergütung zu berücksichtigende
+Gemeinde bestimmt sich nach dem Stand am 30. Juni.
+2
+Bei der Erteilung einer Bewilligung für einen Spielsalon oder eine ähnliche
+Einrichtung vergütet die Dienststelle die Hälfte der einkassierten Gebühr an
+die Standortgemeinde zurück.
+
+930.100
+-3Art. 9
+Übergangsbestimmung
+1
+Die in Anwendung von Artikel 4 und 10 des Gesetzes notwendigen
+Anpassungen sind innerhalb von sechs Monaten seit Inkrafttreten des
+Gesetzes vorzunehmen.
+2
+Die Dienststelle ersetzt die Jahresbewilligung für den Spielsalon bei
+Inkrafttreten des vorliegenden Gesetzes durch eine Bewilligung im Sinne des
+neuen Rechts, ohne öffentliches Publikationsverfahren, sofern sich die in der
+geltenden Bewilligung festgelegten Voraussetzungen nicht verändert haben.
+3
+Die bis am 31. Dezember 2007 geschuldeten Gebühren werden gemäss den
+Bestimmungen des alten Rechts einkassiert.
+Art. 10
+Veröffentlichung und Inkrafttreten
+Die vorliegende Verordnung wird im Amtsblatt veröffentlicht, um am 1.
+Januar 2008 in Kraft zu treten.
+So angenommen im Staatsrat, zu Sitten, den 16. August 2007.
+Der Präsident des Staatsrates: Jean-Jacques Rey-Bellet
+Der Staatskanzler: Henri v. Roten
+
+Powered by TCPDF (www.tcpdf.org)
