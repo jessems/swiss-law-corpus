@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2080_2080_2080"
 title: "Bundesstatistikgesetz vom 9. Oktober 1992 (BStatG)"
 short: "BStatG"
 lang: "de"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2080_2080_2080/20070401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2080_2080_2080-20070401-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2080_2080_2080/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2080_2080_2080-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bundesstatistikgesetz
 431.01
 
 (BStatG)
-vom 9. Oktober 1992 (Stand am 1. April 2007)
+vom 9. Oktober 1992 (Stand am 1. Januar 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 27sexies, 31quinquies Absatz 5 und 85 Ziffer 1
@@ -170,6 +170,10 @@ beschränken.
 4 Bei Erhebungen im Rahmen dieses Gesetzes gibt der Bund den Zweck und die
 
 Rechtsgrundlage für die Bearbeitung sowie die Kategorien der an der Datensammlung Beteiligten und die Datenempfänger bekannt.
+5 Die Organisationen, Stellen und anderen juristischen Personen des öffentlichen
+
+Rechts nach den Absätzen 1 und 2 haben die Daten dem Bundesamt für Statistik
+unentgeltlich zur Verfügung zu stellen.6
 
 2. Abschnitt: Anordnungsbefugnisse und Mitwirkung
 Art. 5
@@ -202,6 +206,9 @@ ohne Auskunftspflicht anordnen.
 4 Andere dem Gesetz nach Artikel 2 Absatz 2 oder 3 unterstellte Organisationen sind
 
 befugt zur selbständigen Anordnung von:
+
+6
+
 a.
 
 Erhebungen, bei denen keine Personendaten erhoben werden;
@@ -214,18 +221,20 @@ des privaten und öffentlichen Rechts, mit denen die Organisation zur Erfüllung
 c.
 
 Erhebungen mit Auskunftspflicht, wenn ein anderes Gesetz dies vorsieht.
+Eingefügt gemäss Art. 17 Ziff. 2 des Volkszählungsgesetzes vom 22. Juni 2007, in Kraft
+seit 1. Jan. 2008 (SR 431.112).
+
+3
+
+431.01
+
+Statistik
 
 5 Erhebungen
 
 zur Erprobung von Methoden können ohne besondere Anordnung
 durchgeführt werden, sofern damit keine Auskunftspflicht verbunden ist.
-
-3
-
-431.01
 Art. 6
-
-Statistik
 
 Pflichten der Befragten
 
@@ -253,7 +262,7 @@ die Kantone und Gemeinden bei der Durchführung mitwirken.
 sofern die Rechtsgrundlage der Datensammlung die Verwendung für statistische
 Zwecke nicht ausdrücklich ausschliesst. Unterliegen diese Daten einer gesetzlich
 verankerten Geheimhaltungspflicht, dürfen sie gemäss Artikel 19 des vorliegenden
-Gesetzes sowie Artikel 226 des Datenschutzgesetzes vom 19. Juni 19927 nicht weitergegeben werden.
+Gesetzes sowie Artikel 227 des Datenschutzgesetzes vom 19. Juni 19928 nicht weitergegeben werden.
 3 Kantone und Gemeinden tragen je die aus ihrer Mitwirkung entstehenden Kosten.
 
 Das kantonale Recht kann die Kostenverteilung zwischen Kantonen und Gemeinden
@@ -268,16 +277,9 @@ Mitwirkung übriger Stellen
 
 Forschungsstellen und andere geeignete Organisationen können mit ihrer Zustimmung zur Mitwirkung an Erhebungen oder anderen statistischen Arbeiten herangezogen werden, sofern der Datenschutz gewährleistet ist. Es kann eine Entschädigung
 ausgerichtet werden.
-Art. 9
 
-Mehrjahresprogramm
-
-1 Für jede Legislaturperiode wird im Rahmen der Legislaturplanung ein Mehrjahres-
-
-programm erstellt.
-
-6
 7
+8
 
 4
 
@@ -288,6 +290,13 @@ SR 235.1
 
 Bundesgesetz
 
+Art. 9
+
+Mehrjahresprogramm
+
+1 Für jede Legislaturperiode wird im Rahmen der Legislaturplanung ein Mehrjahres-
+
+programm erstellt.
 2 Das Mehrjahresprogramm gibt Auskunft über:
 
 a.
@@ -328,26 +337,21 @@ bestimmte Angaben auch für personenbezogene Zwecke im öffentlichen Interesse
 verwendet werden.
 3bis Das Bundesamt führt in enger Zusammenarbeit mit den Kantonen ein eidgenössisches Gebäude- und Wohnungsregister (GWR). Zugriff auf das Register haben der
 Bund für Zwecke der Statistik, Forschung und Planung sowie jeder Kanton für die
-Erfüllung seiner gesetzlichen Aufgaben auf diejenigen Daten, die sein Gebiet betreffen. Der Bundesrat regelt die Führung des Registers und erlässt nähere Bestimmungen über den Datenschutz.8
+Erfüllung seiner gesetzlichen Aufgaben auf diejenigen Daten, die sein Gebiet betreffen. Der Bundesrat regelt die Führung des Registers und erlässt nähere Bestimmungen über den Datenschutz.9
 3ter Das
 
 Bundesamt führt in enger Zusammenarbeit mit den Hochschulen ein
 Schweizerisches Register der Studierenden als Hilfsmittel für die Erstellung von
 Statistiken. Die Kantone und die Hochschulen dürfen Angaben aus diesem Register
 für Überprüfungen verwenden, die der Wahrnehmung ihrer finanzwirtschaftlichen,
-verwaltungstechnischen und rechtlichen Interessen nach Massgabe der Interkantonalen Universitätsvereinbarung vom 20. Februar 19979 dienen. Der Bundesrat
-bestimmt die für diesen Zweck bekannt zu gebenden Merkmale und die Modalitäten
-der Weitergabe.10
+verwaltungstechnischen und rechtlichen Interessen nach Massgabe der Interkantonalen Universitätsvereinbarung vom 20. Februar 199710 dienen. Der Bundesrat
 
-8
 9
 10
 
 Eingefügt durch Art. 10 des BG vom 26. Juni 1998 über die eidgenössische Volkszählung,
 in Kraft seit 1. März 1999 (SR 431.112).
 AS 1999 1503
-Eingefügt durch Art. 25 des Universitätsförderungsgesetz vom 8. Okt. 1999, in Kraft seit
-1. April 2000 gültig bis 31. Dez. 2007 (SR 414.20).
 
 5
 
@@ -355,12 +359,14 @@ Eingefügt durch Art. 25 des Universitätsförderungsgesetz vom 8. Okt. 1999, in
 
 Statistik
 
+bestimmt die für diesen Zweck bekannt zu gebenden Merkmale und die Modalitäten
+der Weitergabe.11
 3quater Das Bundesamt führt ein Stichprobenregister als Hilfsinstrument für Erhebungen bei Haushalten und Personen. Die Anbieterinnen von öffentlichen Telefondiensten sind verpflichtet, die dafür notwendigen Kundendaten dem Bundesamt zu liefern,
 soweit diese vorhanden sind. Sie können für ihren Aufwand teilweise oder ganz
 entschädigt werden. Die zur Mitwirkung an Erhebungen beigezogenen Stellen dürfen
 die Daten nicht für eigene Zwecke gebrauchen. Die Daten des Stichprobenregisters
-dürfen nur für Erhebungen gemäss diesem Gesetz verwendet werden.11
-3quinquies Der Bundesrat regelt die Einzelheiten.12
+dürfen nur für Erhebungen gemäss diesem Gesetz verwendet werden.12
+3quinquies Der Bundesrat regelt die Einzelheiten.13
 4 Die Verwaltungseinheiten sowie, nach Massgabe ihrer Unterstellung nach Artikel 2
 
 Absatz 3, die übrigen Organisationen liefern dem Bundesamt zur Erfüllung seiner
@@ -369,7 +375,7 @@ Aufgaben die Ergebnisse und Grundlagen ihrer Statistiktätigkeit und, falls erfo
 
 an das Bundesamt nur entgegengehalten werden, wenn ein Bundesgesetz die Weitergabe oder Verwendung der Daten für statistische Zwecke ausdrücklich ausschliesst.
 Das Bundesamt darf diese Daten gemäss Artikel 19 des vorliegenden Gesetzes sowie
-Artikel 2213 des Datenschutzgesetzes vom 19. Juni 199214 nicht weitergeben.
+Artikel 2214 des Datenschutzgesetzes vom 19. Juni 199215 nicht weitergeben.
 Art. 11
 
 Übrige Statistikproduzenten des Bundes
@@ -387,21 +393,17 @@ kann das Bundesamt mit der Bearbeitung betraut werden.
 4 Das Bundesamt berät die übrigen Statistikproduzenten des Bundes und stellt ihnen
 
 im Rahmen der Datenschutzbestimmungen die erforderlichen Daten zur Verfügung.
-Art. 12
-
-Koordination
-
-1 Bei der Ausgestaltung der Erhebungen, Gesamtdarstellungen sowie der übrigen
-
-Datenquellen der Bundesstatistik ist das Bundesamt zu konsultieren.
 
 11
 12
 13
 14
+15
 
 6
 
+Eingefügt durch Art. 25 des Universitätsförderungsgesetz vom 8. Okt. 1999, in Kraft seit
+1. April 2000 gültig bis 31. Dez. 2007 (SR 414.20).
 Eingefügt durch Anhang Ziff. 2 des BG vom 24. März 2006, in Kraft seit 1. April 2007
 (AS 2007 921 939; BBl 2003 7951).
 Eingefügt durch Anhang Ziff. 2 des BG vom 24. März 2006, in Kraft seit 1. April 2007
@@ -413,6 +415,13 @@ SR 235.1
 
 Bundesgesetz
 
+Art. 12
+
+Koordination
+
+1 Bei der Ausgestaltung der Erhebungen, Gesamtdarstellungen sowie der übrigen
+
+Datenquellen der Bundesstatistik ist das Bundesamt zu konsultieren.
 2 Das Bundesamt wirkt auf eine Koordination mit den kantonalen Statistiken hin,
 
 insbesondere um die Erhebungsprogramme aufeinander abzustimmen und Register
@@ -447,7 +456,7 @@ zustimmt.
 
 natürliche und juristische Personen geheim halten, die sie bei ihrer Arbeit wahrgenommen haben. Diese Pflicht gilt insbesondere auch für die Personen, die in den
 Kantonen, Gemeinden und bei übrigen Stellen zur Mitwirkung an Erhebungen beigezogen werden oder die Daten nach Artikel 19 erhalten.
-Art. 14a15
+Art. 14a16
 
 Datenverknüpfungen
 
@@ -461,8 +470,7 @@ löschen. Der Bundesrat regelt die Einzelheiten.
 
 Aufgaben Daten des Bundesamtes nur mit dessen schriftlicher Zustimmung und
 unter Berücksichtigung seiner Auflagen mit weiteren Daten verknüpfen.
-
-15
+16
 
 Eingefügt durch Anhang Ziff. 4 des Registerharmonisierungsgesetzes vom 23. Juni 2006,
 in Kraft seit 1. Nov. 2006 (SR 431.02).
@@ -492,7 +500,7 @@ Identifikationsnummern der Betroffenen enthält, darf nur von den zuständigen E
 4 Daten können bei der zuständigen Statistikstelle des Bundes, beim Bundesamt
 
 oder, mit dessen schriftlicher Zustimmung und unter Berücksichtigung seiner Auflagen, bei der kantonalen Statistikstelle aufbewahrt und archiviert werden, sofern sie
-keine Namen oder persönlichen Identifikationsnummern der Betroffenen enthalten.16
+keine Namen oder persönlichen Identifikationsnummern der Betroffenen enthalten.17
 Art. 16
 
 Anwendung anderer Datenschutzbestimmungen
@@ -500,7 +508,7 @@ Anwendung anderer Datenschutzbestimmungen
 1 Für den Datenschutz bei allen statistischen Arbeiten gelten neben den Bestimmun-
 
 gen dieses Gesetzes die Bestimmungen des Datenschutzgesetzes vom 19. Juni
-199217 über die Bearbeitung für Forschung, Planung und Statistik.
+199218 über die Bearbeitung für Forschung, Planung und Statistik.
 2 Der Bundesrat erlässt für die Erhebung der Daten sowie für die Bearbeitung durch
 
 Bundesorgane die ergänzenden Bestimmungen über den Datenschutz und die Datensicherheit.
@@ -517,8 +525,8 @@ Fehlen solche Vorschriften, so gilt das Bundesrecht.
 bestimmen die Kantone eine Stelle, welche für die Einhaltung des Datenschutzes
 sorgt.
 
-16
 17
+18
 
 8
 
@@ -604,7 +612,7 @@ Gebühren
 Der Bundesrat regelt die Gebühren für die Veröffentlichungen, Dienstleistungen und
 Bewilligungen.
 
-6. Abschnitt: Strafbestimmungen18
+6. Abschnitt: Strafbestimmungen19
 Art. 22
 
 Verletzung der Auskunftspflicht
@@ -628,27 +636,14 @@ kantonale Organe eine Erhebung durchführen, und Verletzungen des Statistikgehei
 2 Das zuständige Departement verfolgt und beurteilt die übrigen Widerhandlungen
 
 nach den Verfahrensvorschriften des Verwaltungsstrafrechtsgesetzes vom 22. März
-197419.
-3 Es gelten im Übrigen die allgemeinen Bestimmungen des Strafgesetzbuches20 und
+197420.
+3 Es gelten im Übrigen die allgemeinen Bestimmungen des Strafgesetzbuches21 und
 die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974.
 
-7. Abschnitt: Schlussbestimmungen
-Art. 25
-
-Vollzug
-
-1 Der
-
-Bundesrat wird mit dem Vollzug beauftragt und erlässt die Ausführungsbestimmungen.
-
-2 Er kann in eigener Zuständigkeit Abkommen über die internationale Zusammen-
-
-arbeit abschliessen.
-
-18
-
 19
+
 20
+21
 
 10
 
@@ -662,6 +657,18 @@ SR 311.0
 
 Bundesgesetz
 
+7. Abschnitt: Schlussbestimmungen
+Art. 25
+
+Vollzug
+
+1 Der
+
+Bundesrat wird mit dem Vollzug beauftragt und erlässt die Ausführungsbestimmungen.
+
+2 Er kann in eigener Zuständigkeit Abkommen über die internationale Zusammen-
+
+arbeit abschliessen.
 Art. 26
 
 Anhörung
@@ -675,9 +682,9 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. August 199321
+Datum des Inkrafttretens: 1. August 199322
 
-21
+22
 
 BRB vom 30. Juni 1993 (AS 1993 2089).
 
@@ -690,35 +697,35 @@ Statistik
 Anhang
 
 Aufhebung und Änderung von anderen Erlassen
-1. Bundesgesetz vom 23. Juli 187022 betreffend die amtlichen
+1. Bundesgesetz vom 23. Juli 187023 betreffend die amtlichen
 statistischen Aufnahmen in der Schweiz
 Aufgehoben
 
-2. Bundesbeschluss vom 17. September 187523 betreffend die statistische
+2. Bundesbeschluss vom 17. September 187524 betreffend die statistische
 Zusammenstellung der in der Schweiz vorkommenden Geburten,
 Sterbefälle, Trauungen, Scheidungen und Nichtigerklärung von Ehen
 Aufgehoben
 
-3. Bundesgesetz vom 27. Juni 197324 über schulstatistische Erhebungen
+3. Bundesgesetz vom 27. Juni 197325 über schulstatistische Erhebungen
 Aufgehoben
 
-4. Bundesbeschluss vom 30. November 196425 über die periodische
+4. Bundesbeschluss vom 30. November 196426 über die periodische
 Durchführung von Strassenverkehrszählungen
 Aufgehoben
-5. Beschluss der Bundesversammlung vom 14. Juni 195426 über die periodische
+5. Beschluss der Bundesversammlung vom 14. Juni 195427 über die periodische
 Durchführung von Betriebszählungen
 Aufgehoben
 
-6. Beschluss der Bundesversammlung vom 12. April 193327
+6. Beschluss der Bundesversammlung vom 12. April 193328
 über die Einführung einer eidgenössischen Fremdenverkehrsstatistik
 Aufgehoben
 
-22
 23
 24
 25
 26
 27
+28
 
 12
 
@@ -733,34 +740,34 @@ Bundesgesetz
 
 431.01
 
-7. Bundesgesetz vom 3. Februar 186028 über die eidgenössische
+7. Bundesgesetz vom 3. Februar 186029 über die eidgenössische
 Volkszählung
 Art. 5
 ...
 
-8. Hochschulförderungsgesetz vom 22. März 199129
+8. Hochschulförderungsgesetz vom 22. März 199130
 über die Hochschulförderung
 Art. 17
 Aufgehoben
 
-9. Forschungsgesetz vom 7. Oktober 198330 (FG)
+9. Forschungsgesetz vom 7. Oktober 198331 (FG)
 Art. 30 Abs. 3
 Aufgehoben
 
-10. Bundesgesetz vom 25. Juni 198231 über die berufliche
+10. Bundesgesetz vom 25. Juni 198232 über die berufliche
 Alters- und Hinterlassenen- und Invalidenvorsorge (BVG)
 Art. 89
 Aufgehoben
 
-11. Landwirtschaftsgesetz32
+11. Landwirtschaftsgesetz33
 Art. 32 Randtitel
 ...
 
-28
 29
 30
 31
 32
+33
 
 [BS 4 283; AS 1988 1912. AS 1999 917 Art. 9]
 [AS 1992 1027, 1993 2080 Anhang Ziff. 8, 1994 1634 Ziff. I 2, 1996 565,
@@ -787,11 +794,11 @@ Aufgehoben
 Art. 111 zweitletzter Absatz
 ...
 
-12. Bundesgesetz vom 21. Juni 199133 über die Fischerei
+12. Bundesgesetz vom 21. Juni 199134 über die Fischerei
 Art. 11
 ...
 
-13. Bundesgesetz vom 20. Juni 198034 über Konjunkturbeobachtung
+13. Bundesgesetz vom 20. Juni 198035 über Konjunkturbeobachtung
 und Konjunkturerhebungen
 Titel
 ...
@@ -802,8 +809,8 @@ Art. 3
 Art. 5–13
 Aufgehoben
 
-33
 34
+35
 
 14
 
@@ -814,12 +821,12 @@ Bundesgesetz
 
 431.01
 
-14. Bundesgesetz vom 6. Oktober 198935 über die Arbeitsvermittlung
+14. Bundesgesetz vom 6. Oktober 198936 über die Arbeitsvermittlung
 und den Personalverleih
 Art. 36 Abs. 1 und 3
 ...
 
-35
+36
 
 SR 823.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 
