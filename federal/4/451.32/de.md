@@ -4,8 +4,8 @@ sr: "451.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/270_270_270"
 title: "Verordnung vom 21. Januar 1991 über den Schutz der Hoch- und Übergangsmoore von nationaler Bedeutung (Hochmoorverordnung)"
 lang: "de"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/270_270_270/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-270_270_270-20070701-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/270_270_270/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-270_270_270-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von nationaler Bedeutung
 451.32
 
 (Hochmoorverordnung)
-vom 21. Januar 1991 (Stand am 1. Juli 2007)
+vom 21. Januar 1991 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 18a Absätze 1 und 3 des Bundesgesetzes vom 1. Juli 19661
@@ -217,8 +217,8 @@ Leistungen des Bundes
 dieser Verordnung.
 2 Die Abgeltungen des Bundes für die Massnahmen nach den Artikeln 3, 5 und 8
 
-dieser Verordnung richten sich nach den Artikeln 17 und 19 der Verordnung vom
-16. Januar 199111 über den Natur- und Heimatschutz.
+dieser Verordnung richten sich nach den Artikeln 18 und 19 der Verordnung vom
+16. Januar 199111 über den Natur- und Heimatschutz.12
 Art. 12
 
 Inkrafttreten
@@ -226,16 +226,20 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Februar 1991 in Kraft.
 
 11
+12
 
 4
 
 SR 451.1
+Fassung gemäss Ziff. I 6 der V vom 7. Nov. 2007 über die Neugestaltung des
+Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
 
 451.32
 
 Hochmoorverordnung
 
-Anhang 112
+Anhang 113
 (Art. 1)
 
 Liste der Hoch- und Übergangsmoore von nationaler Bedeutung
@@ -243,7 +247,7 @@ Nr.
 
 Lokalität
 
-Gemeinde(n)13
+Gemeinde(n)14
 
 Aufnahme Revision
 
@@ -275,9 +279,9 @@ Kanton Zürich
 122
 123
 
-12
 13
 14
+15
 
 Räubrichseen
 Gurisee
@@ -347,7 +351,7 @@ Rifferswil
 Rifferswil
 Kappel am Albis,
 Rifferswil
-Kappel am Albis, Knonau14
+Kappel am Albis, Knonau15
 Knonau, Maschwanden
 Schönenberg
 
@@ -417,8 +421,8 @@ Saicourt
 
 1991
 
-Tramelan15
-Mont Tramelan, Tramelan16
+Tramelan16
+Mont Tramelan, Tramelan17
 
 1991
 1991
@@ -449,7 +453,7 @@ Reutigen
 1991
 1991
 
-Niederönz, Oberönz17
+Niederönz, Oberönz18
 Eggiwil
 Eggiwil
 Eggiwil
@@ -511,9 +515,9 @@ Kanton Bern
 193
 194
 195
-15
 16
 17
+18
 
 6
 
@@ -979,15 +983,15 @@ St. Stephan
 
 Schlierbach
 Lieli
-Entlebuch18
-
-1991
-1991
-1991
-
-Entlebuch
-Entlebuch
 Entlebuch19
+
+1991
+1991
+1991
+
+Entlebuch
+Entlebuch
+Entlebuch20
 Hasle
 Entlebuch
 Hasle
@@ -1078,8 +1082,8 @@ Kanton Luzern
 403
 404
 405
-18
 19
+20
 
 Hochmoor bei Etzelwil
 Ballmoos Lieli
@@ -1359,7 +1363,7 @@ Platten
 Inner und Usser Schnabel
 Teufböni
 
-Einsiedeln, Rothenthurm20
+Einsiedeln, Rothenthurm21
 Einsiedeln
 Einsiedeln, Unteriberg
 Einsiedeln
@@ -1402,7 +1406,7 @@ Morschach
 Alpnach
 Sarnen
 Sarnen
-Sarnen21
+Sarnen22
 
 2003
 1991
@@ -1457,8 +1461,8 @@ Kanton Obwalden
 269
 270
 271
-20
 21
+22
 
 Aelggäu
 Rischi
@@ -1580,7 +1584,7 @@ Engelberg
 Engelberg
 Giswil
 Giswil
-Alpnach22
+Alpnach23
 Giswil
 Giswil
 Sarnen
@@ -1662,7 +1666,7 @@ Giswil
 936
 937
 
-22
+23
 
 12
 
@@ -1727,7 +1731,7 @@ Engi, Matt
 1991
 2003
 
-Steinhausen23
+Steinhausen24
 Walchwil, Zug
 
 1991
@@ -1760,7 +1764,7 @@ Menzingen, Oberägeri
 1991
 
 Oberägeri
-Oberägeri24
+Oberägeri25
 Oberägeri
 Menzingen
 
@@ -1808,8 +1812,8 @@ Kanton Zug
 369
 530
 
-23
 24
+25
 
 Häglimoos
 Eigenried/Birchried/Kellersforen/Früebüelmoos
@@ -1873,7 +1877,7 @@ Marsens, Sâles
 1991
 
 Sâles (Gruyère), Vaulruz
-Saint-Martin25
+Saint-Martin26
 Fiaugères, Porsel
 Les Ecasseys
 Le Crêt
@@ -1977,7 +1981,7 @@ Kanton Freiburg
 548
 555
 556
-25
+26
 
 14
 
@@ -2052,11 +2056,11 @@ Kanton Solothurn
 
 Chlepfimoos/Burgmoos
 
-Aeschi26
+Aeschi27
 
 1991
 
-Hundwil27
+Hundwil28
 
 1991
 
@@ -2068,10 +2072,10 @@ Urnäsch
 
 Urnäsch
 Urnäsch
-Hundwil28
+Hundwil29
 Trogen
 Gais
-Gais29
+Gais30
 Gais
 Urnäsch
 Schwellbrunn
@@ -2127,10 +2131,10 @@ Kanton Appenzell Ausserrhoden
 592
 596
 
-26
 27
 28
 29
+30
 
 Moore auf dem Chräzerenpass
 Cholwald Schwägalp
@@ -2203,10 +2207,10 @@ Hütten
 Vordere Wartegg
 Löchli
 
-Schwende30
+Schwende31
 Gonten
 Appenzell, Schwende
-Rüte31
+Rüte32
 Appenzell, Rüte
 Gonten
 Schwende
@@ -2222,10 +2226,10 @@ Gonten
 1991
 
 Oberbüren
-Muolen32
+Muolen33
 Ernetschwil
 Ebnat-Kappel, Wattwil
-Krummenau33
+Krummenau34
 
 1991
 1991
@@ -2298,10 +2302,10 @@ Kanton St. Gallen
 156
 157
 158
-30
 31
 32
 33
+34
 
 16
 
@@ -2751,7 +2755,7 @@ Fischbach-Göslikon
 
 Oberneunforn
 Amriswil, Sitterdorf,
-Zihlschlacht34
+Zihlschlacht35
 
 1991
 1991
@@ -2878,7 +2882,7 @@ Kanton Waadt
 30
 31
 
-34
+35
 
 Mouille de la Vraconne
 Mouille au Sayet
@@ -2979,7 +2983,7 @@ Gingins, Saint-Cergue
 Saint-Cergue
 Arzier
 Arzier
-La Rogivue35
+La Rogivue36
 Blonay,
 Saint-Légier-La Chiésaz
 Château-d’Oex
@@ -3070,7 +3074,7 @@ Vers le Maix Rochat
 
 Les Sagnes-Rouges
 
-35
+36
 
 20
 
@@ -3206,13 +3210,13 @@ de Prédame
 21
 43
 
-36
 37
+38
 
 Le Bémont, Montfaucon,
-Saignelégier36
-La Chaux-des-Breuleux,
 Saignelégier37
+La Chaux-des-Breuleux,
+Saignelégier38
 Les Genevez
 
 1991
@@ -3294,9 +3298,9 @@ Anhang 2
 (Art. 2)
 
 Umschreibung der Hoch- und Übergangsmoore
-von nationaler Bedeutung38
+von nationaler Bedeutung39
 
-38
+39
 
 Der Text dieses Anhangs und seiner Änd. wird in der AS nicht veröffentlicht
 (siehe AS 1991 270, 2003 709, 2007 2565). Nach Art. 2 Abs. 2 kann er jederzeit beim

@@ -4,8 +4,8 @@ sr: "451.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/270_270_270"
 title: "Ordonnance du 21 janvier 1991 sur la protection des hauts-marais et des marais de transition d'importance nationale (Ordonnance sur les hauts-marais)"
 lang: "fr"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/270_270_270/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-270_270_270-20070701-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/270_270_270/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-270_270_270-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ de transition d’importance nationale
 451.32
 
 (Ordonnance sur les hauts-marais)
-du 21 janvier 1991 (Etat le 1er juillet 2007)
+du 21 janvier 1991 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 18a, al. 1 et 3, de la loi fédérale du 1er juillet 1966 sur la protection
@@ -110,13 +110,12 @@ que lorsqu’elles n’entrent pas en contradiction avec le but visé par la pro
 d.8 soit démantelée toute installation ou construction entreprise après le 1er juin
 1983 et remis dans son état d’origine tout terrain modifié après cette date,
 aux frais du responsable, lorsque ces ouvrages ou modifications sont en contradiction avec le but visé par la protection et n’ont pas été autorisés par
-décision ayant force de chose jugée sur la base de zones d’affectation conformes à la loi fédérale du 22 juin 1979 sur l’aménagement du territoire9. S’il
+
 5
 
 6
 7
 8
-9
 
 2
 
@@ -127,12 +126,12 @@ RS 813.11
 RS 813.12
 Nouvelle teneur selon le ch. II 3 de l’O du 18 déc. 1995, en vigueur depuis le
 1er fév. 1996 (RO 1996 225).
-RS 700
 
 Ordonnance sur les hauts-marais
 
 451.32
 
+décision ayant force de chose jugée sur la base de zones d’affectation conformes à la loi fédérale du 22 juin 1979 sur l’aménagement du territoire9. S’il
 n’est pas possible de rétablir l’état du 1er juin 1983, il y a lieu de prévoir un
 remplacement ou une compensation adéquats.
 e.
@@ -190,28 +189,29 @@ Réparation des dommages
 
 Les cantons veillent, chaque fois que l’occasion s’en présente, à la meilleure remise
 en état possible des objets déjà atteints.
-Art. 9
 
-Devoirs de la Confédération
-
-1 Dans leur activité, les autorités, services, instituts et établissements fédéraux sont
-
-tenus de conserver intacts les objets.
-
+9
 10
 
+RS 700
 La désignation de l’unité administrative a été adaptée en application l’art. 16 al. 3 de l’O
 du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
 3
 
 451.32
+Art. 9
 
 Protection de la nature et du paysage
 
-2 Ils prennent les mesures prévues aux art. 5, 7 et 8 dans les domaines relevant de
-leur compétence en vertu de la législation fédérale spéciale y relative.
+Devoirs de la Confédération
 
+1 Dans leur activité, les autorités, services, instituts et établissements fédéraux sont
+
+tenus de conserver intacts les objets.
+2 Ils prennent les mesures prévues aux art. 5, 7 et 8 dans les domaines relevant de
+
+leur compétence en vertu de la législation fédérale spéciale y relative.
 Art. 10
 
 Compte rendu
@@ -228,8 +228,8 @@ Prestations de la Confédération
 tâches prévues par la présente ordonnance.
 2 Les indemnités de la Confédération pour les mesures prévues aux art. 3, 5 et 8 de la
 
-présente ordonnance sont régies par les art. 17 et 19 de l’ordonnance du 16 janvier
-199111 sur la protection de la nature et du paysage.
+présente ordonnance sont régies par les art. 18 et 19 de l’ordonnance du 16 janvier
+1991 sur la protection de la nature et du paysage11.12
 Art. 12
 
 Entrée en vigueur
@@ -237,16 +237,20 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er février 1991.
 
 11
+12
 
 4
 
 RS 451.1
+Nouvelle teneur selon le ch. I 6 de l’O du 7 nov. 2007 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
+depuis le 1er janv. 2008 (RO 2007 5823).
 
 451.32
 
 Ordonnance sur les hauts-marais
 
-Annexe 112
+Annexe 113
 (art. 1)
 
 Liste des hauts-marais et des marais de transition d’importance
@@ -255,7 +259,7 @@ N°
 
 Localité
 
-Commune(s)13
+Commune(s)14
 
 Inscription Révision
 
@@ -286,9 +290,9 @@ Canton de Zurich
 121
 122
 123
-12
 13
 14
+15
 
 Räubrichseen
 Gurisee
@@ -358,7 +362,7 @@ Rifferswil
 Rifferswil
 Kappel am Albis,
 Rifferswil
-Kappel am Albis, Knonau14
+Kappel am Albis, Knonau15
 Knonau, Maschwanden
 Schönenberg
 
@@ -428,8 +432,8 @@ Saicourt
 
 1991
 
-Tramelan15
-Mont Tramelan, Tramelan16
+Tramelan16
+Mont Tramelan, Tramelan17
 
 1991
 1991
@@ -460,7 +464,7 @@ Reutigen
 1991
 1991
 
-Niederönz, Oberönz17
+Niederönz, Oberönz18
 Eggiwil
 Eggiwil
 Eggiwil
@@ -522,9 +526,9 @@ Canton de Berne
 193
 194
 195
-15
 16
 17
+18
 
 6
 
@@ -989,15 +993,15 @@ St. Stephan
 
 Schlierbach
 Lieli
-Entlebuch18
-
-1991
-1991
-1991
-
-Entlebuch
-Entlebuch
 Entlebuch19
+
+1991
+1991
+1991
+
+Entlebuch
+Entlebuch
+Entlebuch20
 Hasle
 Entlebuch
 Hasle
@@ -1088,8 +1092,8 @@ Canton de Lucerne
 403
 404
 405
-18
 19
+20
 
 Hochmoor bei Etzelwil
 Ballmoos Lieli
@@ -1369,7 +1373,7 @@ Platten
 Inner und Usser Schnabel
 Teufböni
 
-Einsiedeln, Rothenthurm20
+Einsiedeln, Rothenthurm21
 Einsiedeln
 Einsiedeln, Unteriberg
 Einsiedeln
@@ -1412,7 +1416,7 @@ Morschach
 Alpnach
 Sarnen
 Sarnen
-Sarnen21
+Sarnen22
 
 2003
 1991
@@ -1467,8 +1471,8 @@ Canton d’Obwald
 269
 270
 271
-20
 21
+22
 
 Aelggäu
 Rischi
@@ -1590,7 +1594,7 @@ Engelberg
 Engelberg
 Giswil
 Giswil
-Alpnach22
+Alpnach23
 Giswil
 Giswil
 Sarnen
@@ -1672,7 +1676,7 @@ Giswil
 936
 937
 
-22
+23
 
 12
 
@@ -1737,7 +1741,7 @@ Engi, Matt
 1991
 2003
 
-Steinhausen23
+Steinhausen24
 Walchwil, Zoug
 
 1991
@@ -1770,7 +1774,7 @@ Menzingen, Oberägeri
 1991
 
 Oberägeri
-Oberägeri24
+Oberägeri25
 Oberägeri
 Menzingen
 
@@ -1818,8 +1822,8 @@ Canton de Zoug
 369
 530
 
-23
 24
+25
 
 Häglimoos
 Eigenried/Birchried/
@@ -1885,7 +1889,7 @@ Marsens, Sâles
 1991
 
 Sâles (Gruyère), Vaulruz
-Saint-Martin25
+Saint-Martin26
 Fiaugères, Porsel
 Les Ecasseys
 Le Crêt
@@ -1989,7 +1993,7 @@ Canton de Fribourg
 548
 555
 556
-25
+26
 
 14
 
@@ -2064,7 +2068,7 @@ Canton de Soleure
 
 Chlepfimoos/Burgmoos
 
-Aeschi26
+Aeschi27
 
 1991
 
@@ -2093,10 +2097,10 @@ Canton d’Appenzell Rhodes-Extérieures
 592
 596
 
-26
 27
 28
 29
+30
 
 Moore auf dem Chräzerenpass
 Cholwald Schwägalp
@@ -2119,7 +2123,7 @@ Breitmoos
 Moore zwischen Alp Stöck
 und Gschwend
 
-Hundwil27
+Hundwil28
 
 1991
 
@@ -2131,10 +2135,10 @@ Urnäsch
 
 Urnäsch
 Urnäsch
-Hundwil28
+Hundwil29
 Trogen
 Gais
-Gais29
+Gais30
 Gais
 Urnäsch
 Schwellbrunn
@@ -2214,10 +2218,10 @@ Hütten
 Vordere Wartegg
 Löchli
 
-Schwende30
+Schwende31
 Gonten
 Appenzell, Schwende
-Rüte31
+Rüte32
 Appenzell, Rüte
 Gonten
 Schwende
@@ -2233,10 +2237,10 @@ Gonten
 1991
 
 Oberbüren
-Muolen32
+Muolen33
 Ernetschwil
 Ebnat-Kappel, Wattwil
-Krummenau33
+Krummenau34
 
 1991
 1991
@@ -2309,10 +2313,10 @@ Canton de Saint-Gall
 156
 157
 158
-30
 31
 32
 33
+34
 
 16
 
@@ -2764,7 +2768,7 @@ Fischbach-Göslikon
 
 Oberneunforn
 Amriswil, Sitterdorf,
-Zihlschlacht34
+Zihlschlacht35
 
 1991
 1991
@@ -2893,7 +2897,7 @@ Canton de Vaud
 30
 31
 32
-34
+35
 
 Mouille de la Vraconne
 Mouille au Sayet
@@ -2991,7 +2995,7 @@ Gingins, Saint-Cergue
 Saint-Cergue
 Arzier
 Arzier
-La Rogivue35
+La Rogivue36
 Blonay, Saint-LégierLa Chiésaz
 Château-d’Oex
 Ormont-Dessous
@@ -3081,7 +3085,7 @@ Vers le Maix Rochat
 
 Les Sagnes-Rouges
 
-35
+36
 
 20
 
@@ -3217,13 +3221,13 @@ Prédame
 21
 43
 
-36
 37
+38
 
 Le Bémont, Montfaucon,
-Saignelégier36
-La Chaux-des-Breuleux,
 Saignelégier37
+La Chaux-des-Breuleux,
+Saignelégier38
 Les Genevez
 
 1991
@@ -3301,13 +3305,13 @@ Inscription Révision
 Ordonnance sur les hauts-marais
 
 451.32
-Annexe 238
+Annexe 239
 (art. 2)
 
 Description des hauts-marais et marais de transition
 d’importance nationale
 
-38
+39
 
 Non publié au RO, le texte de cette annexe et de ses modifications ne figure pas dans le
 présent recueil (voir RO 1991 270, 2003 709, 2007 2565). Conformément à l’art. 2, al. 2,
