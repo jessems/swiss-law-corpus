@@ -3,343 +3,293 @@ jurisdiction: "GR"
 number: "820.215"
 title: "Ausführungsbestimmungen über die energetischen Anforderungen an Bauten und haustechnische Anlagen"
 lang: "de"
-version: "2001-07-01"
-source: "https://www.lexfind.ch/tolv/41267/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/41276/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7898"
 format: "pdf"
 ---
 
-820.215 Ausführungsbestimmungen über die energetischen Anforderungen an Bauten und haustechnische
-Anlagen (ABA)
+820.215
+
+Ausführungsbestimmungen über die energetischen
+Anforderungen an Bauten und haustechnische Anlagen (ABA)
 Gestützt auf Art. 15, 16 und 18 Energieverordnung des Kantons Graubünden vom 1. Oktober 1992
 von der Regierung erlassen am 3. April 2001
+
 I.
-Art.
 
 Neuster Stand der Technik
+
+Art. 1
+1
+Die nachfolgenden Fachnormen umschreiben den neusten Stand der Fachnormen
+Technik:
+a) 1)Norm SIA 2) 180 "Wärme- und Feuchteschutz im Hochbau", Ausgabe 1999,
+b) 3)Norm SIA 382/1 "Lüftungs- und Klimaanlagen – Allgemeine
+Grundlagen und Anforderungen", Ausgabe 2007,
+c) 4)Empfehlung SIA V382/3 "Bedarfsermittlung für lüftungstechnische
+Anlagen", Ausgabe 1992,
+d) 5)Norm SIA 384/1 "Zentralheizungen", Ausgabe 1991,
+e) 6)Norm SIA 384.201 "Heizungsanlagen in Gebäuden – Verfahren zur
+Berechnung der Norm-Heizlast (SN EN 12831:2003)", Ausgabe
+2005,
+f) 7)SIA Merkblatt 2024 "Standard-Nutzungsbedingungen für Energieund Gebäudetechnik", Ausgabe 2007,
+g) 8)Norm SIA 380/1 "Thermische Energie im Hochbau", Ausgabe
+2007,
+h) 9)Norm SIA 416/1 "Kennzahlen für die Gebäudetechnik", Ausgabe
+2007
+1) Fassung gemäss RB vom 11. Dezember 2007; tritt am 1. Januar 2008 in Kraft
+2) Schweizerischer Ingenieur- und Architekten-Verein
+3) Fassung gemäss RB vom 11. Dezember 2007; tritt am 1. Januar 2008 in Kraft
+4) Fassung gemäss RB vom 11. Dezember 2007; tritt am 1. Januar 2008 in Kraft
+5) Fassung gemäss RB vom 11. Dezember 2007; tritt am 1. Januar 2008 in Kraft
+6) Fassung gemäss RB vom 11. Dezember 2007; tritt am 1. Januar 2008 in Kraft
+7) Fassung gemäss RB vom 11. Dezember 2007; tritt am 1. Januar 2008 in Kraft
+8) Fassung gemäss RB vom 11. Dezember 2007; tritt am 1. Januar 2008 in Kraft
+9) Einfügung gemäss RB vom 11. Dezember 2007; tritt am 1. Januar 2008 in Kraft
+
+1.01.2008
+
 1
 
-Fachnormen
+820.215
 
-1 Die nachfolgenden Fachnormen umschreiben den neusten Stand der Technik:
-
-a)
-
-Norm SIA 1 180 "Wärme- und Feuchteschutz im Hochbau", Ausgabe 1999,
-
-b)
-
-Empfehlung SIA V382/1 "Technische Anforderungen an lüftungstechnische Anlagen", Ausgabe 1992,
-
-c)
-
-Empfehlung SIA V382/3 "Bedarfsermittlung für lüftungstechnische Anlagen", Ausgabe 1992,
-
-d)
-
-Norm SIA 384/1 "Zentralheizungen", Ausgabe 1991,
-
-e)
-
-Empfehlung SIA 384/2 "Wärmeleistungsbedarf von Gebäuden", Ausgabe 1982,
-
-f)
-
-Richtlinie SWKI 2 95-3 "Jährlicher Energiebedarf von lüftungstechnischen Anlagen", Ausgabe 1998,
-
-g)
-
-Norm SIA 380/1 "Thermische Energie im Hochbau", Ausgabe 2001
-
-2 Soweit die nachfolgenden Bestimmungen von diesen Fachnormen abweichen, gehen diese den Fachnormen vor.
-
-II.
-Art.
-
-Nachweisverfahren
+Energetische Anforderungen an Bauten und haustechnische Anlagen
+Soweit die nachfolgenden Bestimmungen von diesen Fachnormen abweichen, gehen diese den Fachnormen vor.
 2
 
+II.
 Nachweisverfahren
 
-1 Das Nachweisverfahren für Anforderungen an Gebäude richtet sich nach der Norm SIA 380/1 "Thermische Energie im
-
-Hochbau", Ausgabe 2001.
-2 Die für den Nachweis zu verwendenden Klimastationen für die einzelnen Gemeinden sind im Anhang 1 definiert.
-
-Gemeinden mit grossen klimatischen Unterschieden auf ihrem Territorium können für die entsprechenden Gebiete
-diejenige Klimastation für anwendbar erklären, welche den Verhältnissen gerecht wird.
-3 Die übrigen Nachweisverfahren richten sich nach den entsprechenden Fachnormen gemäss Artikel 1.
+Art. 2
+1 1)
+Das Nachweisverfahren für Anforderungen an Gebäude richtet sich
+nach der Norm SIA 380/1 "Thermische Energie im Hochbau", Ausgabe
+2007.
+2
+Die für den Nachweis zu verwendenden Klimastationen für die einzelnen Gemeinden sind im Anhang 1 definiert. Gemeinden mit grossen klimatischen Unterschieden auf ihrem Territorium können für die entsprechenden Gebiete diejenige Klimastation für anwendbar erklären, welche
+den Verhältnissen gerecht wird.
+3
+Die übrigen Nachweisverfahren richten sich nach den entsprechenden
+Fachnormen gemäss Artikel 1.
 
 III.
-Art.
-
-Anforderungen an den Wärmeschutz von Gebäuden
-3
-
 Grundsatz
-
-1 Die Anforderungen an den Wärmeschutz von Gebäuden richten sich nach den Grenzwerten der Norm SIA 380/1
-
-"Thermische Energie in Hochbauten", Ausgabe 2001.
-2 Vorbehalten bleiben Artikel 6 (Kühlräume) und Artikel 7 (Gewächshäuser).
-3 Umnutzungen sind wie wesentliche Umbauten zu behandeln.
-4 Anbauten und neubauartige Umbauten, wie Auskernungen und dergleichen, gelten als Neubauten und haben die
-
-Anforderungen für Neubauten zu erfüllen.
-Art.
-
-4
 
 Verfahren
 
-Das Bau-, Verkehrs- und Forstdepartement kann einzelne Nachweise vereinfachen, wenn die Mindestanforderungen der
-einschlägigen Fachnormen trotzdem erfüllt sind.
-Art.
-
-5
-
 Befreiung
 
-1 Von der Einhaltung der Anforderungen an den Wärmeschutz von Gebäuden sind befreit:
+Nachweisverfahren
 
-a)
+Anforderungen an den Wärmeschutz von Gebäuden
 
-Bauten, die auf weniger als 10 C aktiv beheizt werden;
+Art. 3
+1 2)
+Die Anforderungen an den Wärmeschutz von Gebäuden richten sich
+nach den Grenzwerten der Norm SIA 380/1 "Thermische Energie im
+Hochbau", Ausgabe 2007.
+2
+Vorbehalten bleiben Artikel 6 (Kühlräume) und Artikel 7 (Gewächshäuser).
+3
+Umnutzungen sind wie wesentliche Umbauten zu behandeln.
+4
+Anbauten und neubauartige Umbauten, wie Auskernungen und dergleichen, gelten als Neubauten und haben die Anforderungen für Neubauten
+zu erfüllen.
+Art. 4
+Das Bau-, Verkehrs- und Forstdepartement kann einzelne Nachweise vereinfachen, wenn die Mindestanforderungen der einschlägigen Fachnormen trotzdem erfüllt sind.
+Art. 5
+1
+Von der Einhaltung der Anforderungen an den Wärmeschutz von Gebäuden sind befreit:
+a) Bauten, die auf weniger als 10 C aktiv beheizt werden;
+1) Fassung gemäss RB vom 11. Dezember 2007; tritt am 1. Januar 2008 in Kraft
+2) Fassung gemäss RB vom 11. Dezember 2007; tritt am 1. Januar 2008 in Kraft
 
+2
+
+1.01.2008
+
+Energetische Anforderungen an Bauten und haustechnische Anlagen
 b)
+c)
+
+820.215
 
 Bauten, deren Baubewilligung auf maximal 3 Jahre befristet ist (provisorische Bauten)
-
-c)
-
 Umnutzungen, wenn damit keine Erhöhung der Raumlufttemperaturen verbunden ist.
 
-Art.
-
-6
-
-Kühlräume
-
-1 Bei Kühl- und Tiefkühlräumen, die auf weniger als 8 °C gekühlt werden, darf der mittlere Wärmezufluss durch die
-
-umschliessenden Bauteile 5 W/m2 nicht überschreiten. Für die entsprechende Berechnung ist von der
+Art. 6
+1
+Bei Kühl- und Tiefkühlräumen, die auf weniger als 8 °C gekühlt werden, Kühlräume
+darf der mittlere Wärmezufluss durch die umschliessenden Bauteile 5
+W/m2 nicht überschreiten. Für die entsprechende Berechnung ist von der
 Auslegungstemperatur des Kühlraums einerseits und den folgenden Umgebungstemperaturen andererseits auszugehen:
-a)
-
-in beheizten Räumen:
-
+a) in beheizten Räumen:
 Auslegungstemperatur für die Beheizung
-
-b)
-
-gegen Aussenklima:
-
-c)
-
-gegen Erdreich oder unbeheizte Räume:
-
+b) gegen Aussenklima:
 20 °C
+c) gegen Erdreich oder unbeheizte Räume:
 10 °C
+2
+Für Kühl- und Tiefkühlräume mit weniger als 30 m3 Nutzvolumen sind
+die Anforderungen auch erfüllt, wenn die umschliessenden Bauteile einen
+mittleren U-Wert von U < 0, 15 W/m2K einhalten.
+Art. 7
+Gewerbliche und landwirtschaftliche Gewächshäuser, in denen für die Gewächshäuser
+Aufzucht, Produktion oder Vermarktung von Pflanzen vorgegebene
+Wachstumsbedingungen aufrecht erhalten werden müssen, gelten die Anforderungen der Konferenz kantonaler Energiefachstellen.
 
-2 Für Kühl- und Tiefkühlräume mit weniger als 30 m3 Nutzvolumen sind die Anforderungen auch erfüllt, wenn die
-
-umschliessenden Bauteile einen mittleren U-Wert von U < 0, 15 W/m2K einhalten.
-Art.
-
-7
-
-Gewächshäuser
-
-Gewerbliche und landwirtschaftliche Gewächshäuser, in denen für die Aufzucht, Produktion oder Vermarktung von
-Pflanzen vorgegebene Wachstumsbedingungen aufrecht erhalten werden müssen, gelten die Anforderungen der
-Konferenz kantonaler Energiefachstellen.
 IV.
-Art.
 
 Anforderungen an haustechnische Anlagen
-8
 
-Wassererwärmer und Wärmespeicher
-
-1 Wassererwärmer sowie Warmwasser- und Wärmespeicher, für die nach Bundesrecht keine energetischen
-
-Anforderungen bestehen, dürfen bezüglich allseitiger Wärmedämmung die Dämmstärken gemäss Anhang 2 nicht
+Art. 8
+1
+Wassererwärmer sowie Warmwasser- und Wärmespeicher, für die nach Wassererwärmer
+Bundesrecht keine energetischen Anforderungen bestehen, dürfen bezüg- und
+Wärmespeicher
+lich allseitiger Wärmedämmung die Dämmstärken gemäss Anhang 2 nicht
 unterschreiten.
-2 Wassererwärmer sind für eine Betriebstemperatur von maximal 60 °C auszulegen. Ausgenommen sind
+2
+Wassererwärmer sind für eine Betriebstemperatur von maximal 60 °C
+auszulegen. Ausgenommen sind Wassererwärmer, deren Temperatur aus
+betrieblichen oder aus hygienischen Gründen höher sein muss.
+Art. 9
+1
+Die Vorlauftemperaturen für neue oder ersetzte Wärmeabgabesysteme Wärmeverteilung
+dürfen bei der massgebenden Auslegetemperatur höchstens 50 °C betra- und -abgabe
+gen. Ausgenommen sind Hallenheizungen mittels Bandstrahler sowie
+Heizungssysteme für Gewächshäuser und ähnliches, sofern diese nachgewiesenermassen eine höhere Vorlauftemperatur benötigen.
 
-Wassererwärmer, deren Temperatur aus betrieblichen oder aus hygienischen Gründen höher sein muss.
-Art.
+1.01.2008
 
-9
+3
 
-Wärmeverteilung und -abgabe
+820.215
 
-1 Die Vorlauftemperaturen für neue oder ersetzte Wärmeabgabesysteme dürfen bei der massgebenden
-
-Auslegetemperatur höchstens 50 °C betragen. Ausgenommen sind Hallenheizungen mittels Bandstrahler sowie
-Heizungssysteme für Gewächshäuser und ähnliches, sofern diese nachgewiesenermassen eine höhere
-Vorlauftemperatur benötigen.
-2 Folgende neue oder im Rahmen eines Umbaus neu erstellte Installationen inklusive Armaturen und Pumpen sind
-
-durchgehend mindestens mit den Dämmstärken gemäss Anhang 3 gegen Wärmeverluste zu dämmen:
-a)
-
-Verteilleitungen der Heizung in unbeheizten Räumen,
-
-b)
-
-Warmwasserleitungen in unbeheizten Räumen, ausgenommen Stichleitungen ohne Begleitheizungen zu einzelnen
-Zapfstellen,
-
-c)
-
-Warmwasserleitungen von Zirkulationssystemen oder Warmwasserleitungen mit Begleitheizungen in beheizten
-Räumen,
-
-d)
-
-Warmwasserleitungen vom Speicher bis zum Verteiler (inkl. Verteiler).
-
-3 In begründeten Fällen wie bei Kreuzungen, Wand- und Deckendurchbrüchen, bei maximalen Vorlauftemperaturen von
-
-30 °C und bei Armaturen, Pumpen etc. können die Dämmstärken reduziert werden. Die angegebenen Dämmstärken
-gelten für Betriebstemperaturen bis 90 °C, bei höheren Betriebstemperaturen sind die Dämmstärken angemessen zu
-erhöhen.
-4 Bei erdverlegten Leitungen dürfen die U -Werte gemäss Anhang 4 nicht überschritten werden.
-R
-5 Beim Ersatz des Wärmeerzeugers sind frei zugängliche Leitungen den Anforderungen gemäss Absatz 2 anzupassen,
-
-soweit es die örtlichen Platzverhältnisse zulassen.
-Art.
-
-10
+Energetische Anforderungen an Bauten und haustechnische Anlagen
+Folgende neue oder im Rahmen eines Umbaus neu erstellte Installationen inklusive Armaturen und Pumpen sind durchgehend mindestens mit
+den Dämmstärken gemäss Anhang 3 gegen Wärmeverluste zu dämmen:
+a) Verteilleitungen der Heizung in unbeheizten Räumen,
+b) Warmwasserleitungen in unbeheizten Räumen, ausgenommen Stichleitungen ohne Begleitheizungen zu einzelnen Zapfstellen,
+c) Warmwasserleitungen von Zirkulationssystemen oder Warmwasserleitungen mit Begleitheizungen in beheizten Räumen,
+d) Warmwasserleitungen vom Speicher bis zum Verteiler (inkl. Verteiler).
+3
+In begründeten Fällen wie bei Kreuzungen, Wand- und Deckendurchbrüchen, bei maximalen Vorlauftemperaturen von 30 °C und bei Armaturen,
+Pumpen etc. können die Dämmstärken reduziert werden. Die angegebenen Dämmstärken gelten für Betriebstemperaturen bis 90 °C, bei höheren
+Betriebstemperaturen sind die Dämmstärken angemessen zu erhöhen.
+4
+Bei erdverlegten Leitungen dürfen die U R -Werte gemäss Anhang 4 nicht
+überschritten werden.
+5
+Beim Ersatz des Wärmeerzeugers sind frei zugängliche Leitungen den
+Anforderungen gemäss Absatz 2 anzupassen, soweit es die örtlichen
+Platzverhältnisse zulassen.
+2
 
 Lüftungstechnische Anlagen
 
-1 Lüftungstechnische Anlagen mit Aussenluft und Fortluft sind mit einer Wärmerückgewinnung auszurüsten.
-2 Mechanische Abluftanlagen von beheizten Räumen sind entweder mit einer kontrollierten Zuführung der Ersatzluft und
+4
 
-einer Wärmerückgewinnung oder einer Nutzung der Wärme der Abluft auszurüsten, sofern der Abluftvolumenstrom mehr
-als 2'500 m3/h beträgt und die Betriebsdauer mehr als 500 h/a beträgt.
-
-3 Die Luftgeschwindigkeiten dürfen in Apparaten, bezogen auf die Nettofläche, 2 m/s und im massgebenden Strang der
-
-Kanäle folgende Werte nicht überschreiten:
+Art. 10
+Lüftungstechnische Anlagen mit Aussenluft und Fortluft sind mit einer
+Wärmerückgewinnung auszurüsten.
+2
+Mechanische Abluftanlagen von beheizten Räumen sind entweder mit
+einer kontrollierten Zuführung der Ersatzluft und einer Wärmerückgewinnung oder einer Nutzung der Wärme der Abluft auszurüsten, sofern der
+Abluftvolumenstrom mehr als 2'500 m3/h beträgt und die Betriebsdauer
+mehr als 500 h/a beträgt.
+3
+Die Luftgeschwindigkeiten dürfen in Apparaten, bezogen auf die Nettofläche, 2 m/s und im massgebenden Strang der Kanäle folgende Werte
+nicht überschreiten:
 bis
-
 1'000 m3/h
-
 3 m/s,
-
-bis
-
-2'000 m3/h
-
 4 m/s,
-
 bis
-
+2'000 m3/h
+bis
 4'000 m3/h
-
 5 m/s,
-
 bis
-
 10'000 m3/h
-
 6 m/s,
-
 bis
-
 10'000 m3/h
-
 6 m/s,
-
 über
-
 10'000 m3/h
-
 7 m/s.
+Grössere Luftgeschwindigkeiten sind zulässig, wenn mit einer fachgerechten Energieverbrauchsrechnung nachgewiesen wird, dass kein erhöhter Energieverbrauch auftritt, ebenso bei weniger als 1'000 Jahresbetriebsstunden und wenn sie wegen einzelner räumlicher Hindernisse nicht vermeidbar sind.
+1
 
-Grössere Luftgeschwindigkeiten sind zulässig, wenn mit einer fachgerechten Energieverbrauchsrechnung nachgewiesen
-wird, dass kein erhöhter Energieverbrauch auftritt, ebenso bei weniger als 1'000 Jahresbetriebsstunden und wenn sie
-wegen einzelner räumlicher Hindernisse nicht vermeidbar sind.
-4 In lufttechnischen Anlagen für Räume oder Raumgruppen mit wesentlich abweichenden Nutzungen oder Betriebszeiten
+1.01.2008
 
-sind Einrichtungen zu installieren, die einen individuellen Betrieb ermöglichen.
+Energetische Anforderungen an Bauten und haustechnische Anlagen
+
+820.215
+
+In lufttechnischen Anlagen für Räume oder Raumgruppen mit wesentlich
+abweichenden Nutzungen oder Betriebszeiten sind Einrichtungen zu installieren, die einen individuellen Betrieb ermöglichen.
+4
+
 V.
-Art.
 
-Verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung
-11
+Verbrauchsabhängige Heiz- und
+Warmwasserkostenabrechnung
 
-Abrechnung
-
-1 Für die Abrechnungen der verbrauchsabhängigen Heiz- und Warmwasserkosten dürfen nur Geräte verwendet werden,
-
-die vom Eidgenössischen Amt für Messwesen zugelassen sind.
-2 Die im Abrechnungsmodell des Bundesamtes für Energie formulierten Grundsätze sind einzuhalten.
-
-Art.
-
-12
-
-Befreiung
-
-Von der Ausrüstungs- und Abrechnungspflicht befreit sind Bauten und Gebäudegruppen:
-a)
-
-deren installierte Wärmeerzeugerleistung (inkl. Warmwasser) weniger als 30 W/m2 Energiebezugsfläche beträgt;
-
-b)
-
-mit einem Anteil von mindestens 50% erneuerbarer Energie am Energiebedarf für Heizung und Warmwasser;
-
-c)
-
-die den MINERGIE-Standard einhalten;
-
-d)
-
-die zum überwiegenden Teil nicht dauernd bewohnt sind (Zweit- und Ferienwohnungen).
+Art. 11
+1
+Für die Abrechnungen der verbrauchsabhängigen Heiz- und Warmwas- Abrechnung
+serkosten dürfen nur Geräte verwendet werden, die vom Eidgenössischen
+Amt für Messwesen zugelassen sind.
+2
+Die im Abrechnungsmodell des Bundesamtes für Energie formulierten
+Grundsätze sind einzuhalten.
+Art. 12
+Von der Ausrüstungs- und Abrechnungspflicht befreit sind Bauten und Befreiung
+Gebäudegruppen:
+a) deren installierte Wärmeerzeugerleistung (inkl. Warmwasser) weniger als 30 W/m2 Energiebezugsfläche beträgt;
+b) mit einem Anteil von mindestens 50% erneuerbarer Energie am
+Energiebedarf für Heizung und Warmwasser;
+c) die den MINERGIE-Standard einhalten;
+d) die zum überwiegenden Teil nicht dauernd bewohnt sind (Zweit- und
+Ferienwohnungen).
 
 VI.
 
 Übergangs- und Schlussbestimmungen
 
-Art.
+Art. 13 1)
+1
+Für bis Ende 2007 eingereichte Projekte kann das Nachweisverfahren
+betreffend die Anforderungen an Bauten und haustechnische Anlagen
+wahlweise nach bisherigem oder neuem Recht erfolgen.
+2
+Das Berechnungsverfahren gemäss Norm SIA 380/1 "Thermische Energie im Hochbau", Ausgabe 2001, findet noch bis Ende 2007 Anwendung.
+Art. 14
+Die Verordnung über die energetischen Anforderungen an Bauten und Anlagen (VeA) vom 14. September 1993 2) wird aufgehoben.
+Art. 15
+Diese Ausführungsbestimmungen treten auf den 1. Juli 2001 in Kraft. Inkrafttreten
+1) Fassung gemäss RB vom 11. Dezember 2007; tritt am 1. Januar 2008 in Kraft
+2) AGS 1993, 2830
 
-13
+1.01.2008
 
-Übergangsbestimmung
+5
 
-1 Für bis Ende 2001 eingereichte Projekte kann das Nachweisverfahren betreffend die Anforderungen an Bauten und
+820.215
 
-haustechnische Anlagen wahlweise nach bisherigem oder neuem Recht eingereicht werden.
-2 Das Berechnungsverfahren gemäss Empfehlung SIA 380/1 "Energie im Hochbau", Ausgabe 1988, findet noch bis Ende
+Energetische Anforderungen an Bauten und haustechnische Anlagen
 
-2001 Anwendung.
-Art.
-
-14
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung über die energetischen Anforderungen an Bauten und Anlagen (VeA) vom 14. September 1993 3 wird
-aufgehoben.
-Art.
-
-15
-
-Inkrafttreten
-
-Diese Ausführungsbestimmungen treten auf den 1. Juli 2001 in Kraft.
 Anhang 1
-Die für den Systemnachweis zu verwendenden Klimastationen der einzelnen Gemeinden (Grundlage:
-Empfehlung SIA 381/2, Ausgabe 1988)
+Die für den Systemnachweis zu verwendenden Klimastationen der
+einzelnen Gemeinden (Grundlage: Empfehlung SIA 381/2, Ausgabe
+1988)
 Klimastation Chur
 
 Höhe: 582 m ü. M.
+
 Jan
 
 Feb
@@ -370,7 +320,9 @@ ta
 
 GH
 
-MJ/m2
+2
+
+MJ/m
 
 146
 
@@ -386,7 +338,9 @@ MJ/m2
 
 GS
 
-MJ/m2
+2
+
+MJ/m
 
 232
 
@@ -416,9 +370,7 @@ MJ/m2
 
 309
 
-GW
-
-MJ/m2
+2
 
 104
 
@@ -432,9 +384,16 @@ MJ/m2
 
 298
 
+GW MJ/m
 GN
 
-MJ/m2
+2
+
+MJ/m
+
+ta
+
+°C
 
 51
 
@@ -461,10 +420,6 @@ Nov
 Dez
 
 Jahr
-
-ta
-
-°C
 
 18.0
 
@@ -518,7 +473,9 @@ MJ/m2
 
 GE
 
-MJ/m2
+2
+
+MJ/m
 
 317
 
@@ -534,9 +491,7 @@ MJ/m2
 
 2459
 
-GW
-
-MJ/m2
+GW MJ/m2
 
 317
 
@@ -552,9 +507,7 @@ MJ/m2
 
 2536
 
-GN
-
-MJ/m2
+2
 
 161
 
@@ -570,13 +523,27 @@ MJ/m2
 
 1196
 
+GN
+
+MJ/m
+
 Gemeinden:
-Almens, Bonaduz, Cazis, Chur, Domat/Ems, Felsberg, Fläsch, Fürstenau, Haldenstein, Igis, Jenins, Maienfeld,
-Maladers, Malans, Mastrils, Paspels, Pratval, Rhäzüns, Rodels, Rothenbrunnen, Scharans, Sils i.D., Tamins, Thusis,
-Trimmis, Tumegl/Tomils, Untervaz, Zizers
+Almens, Bonaduz, Cazis, Chur, Domat/Ems, Felsberg, Fläsch, Fürstenau,
+Haldenstein, Igis, Jenins, Maienfeld, Maladers, Malans, Mastrils, Paspels,
+Pratval, Rhäzüns, Rodels, Rothenbrunnen, Scharans, Sils i.D., Tamins,
+Thusis, Trimmis, Tumegl/Tomils, Untervaz, Zizers
+
+6
+
+1.01.2008
+
+820.215
+
+Energetische Anforderungen an Bauten und haustechnische Anlagen
+
 Klimastation Disentis
 
-Höhe: 1173 m ü. M.
+ta
 
 Jan
 
@@ -589,10 +556,6 @@ Apr
 Mai
 
 Jun
-
-ta
-
-°C
 
 -1.9
 
@@ -624,7 +587,9 @@ MJ/m2
 
 GS
 
-MJ/m2
+2
+
+MJ/m
 
 243
 
@@ -640,7 +605,9 @@ MJ/m2
 
 GE
 
-MJ/m2
+2
+
+MJ/m
 
 93
 
@@ -654,9 +621,7 @@ MJ/m2
 
 316
 
-GW
-
-MJ/m2
+GW MJ/m2
 
 109
 
@@ -672,7 +637,13 @@ MJ/m2
 
 GN
 
-MJ/m2
+°C
+
+Höhe: 1173 m ü. M.
+
+2
+
+MJ/m
 
 54
 
@@ -720,7 +691,9 @@ ta
 
 GH
 
-MJ/m2
+2
+
+MJ/m
 
 646
 
@@ -756,7 +729,9 @@ MJ/m2
 
 GE
 
-MJ/m2
+2
+
+MJ/m
 
 329
 
@@ -772,9 +747,7 @@ MJ/m2
 
 2543
 
-GW
-
-MJ/m2
+GW MJ/m2
 
 329
 
@@ -790,9 +763,7 @@ MJ/m2
 
 2624
 
-GN
-
-MJ/m2
+2
 
 168
 
@@ -808,15 +779,30 @@ MJ/m2
 
 1239
 
-Gemeinden:
-Alvaneu, Alvaschein, Andeer, Andiast, Breil/Brigels, Brienz/Brinzauls, Calfreisen, Camuns, Casti-Wergenstein, Castiel,
-Castrisch, Clugin, Conters i.Pr., Cumbel, Degen, Disentis/Mustér, Donath, Duvin, Falera, Fanas, Feldis/Veulden, Fideris,
-Filisur, Flerden, Flims, Flond, Furna, Grüsch, Ilanz, Jenaz, Küblis, Laax, Ladir, Lohn, Lüen, Lumbrein, Luven, Luzein,
-Malix, Masein, Mathon, Medel/Lucmagn, Molinis, Morissen, Obersaxen, Pagig, Patzen-Fardün, Peist, Pignia, Pigniu,
-Pitasch, Portein, Praden, Präz, Riein, Rongellen, Rueun, Ruschein, St. Martin, St. Peter, Saas i.Pr., Safien, Sagogn,
-Sarn, Says, Scheid, Schiers, Schlans, Schluein, Schmitten, Schnaus, Seewis i.Pr., Sevgein, Siat, Sumvitg, Surava,
-Surcasti, Surcuolm, Tartar, Tenna, Tersnaus, Tiefencastel, Trans, Trin, Trun, Tschappina, Tujetsch, Uors-Peiden,
-Urmein, Valendas, Vals, Valzeina, Vella, Versam, Vignogn, Vrin, Waltensburg/Vuorz, Zillis-Reischen
+GN
+
+MJ/m
+
+Gemeinden 1):
+Alvaneu, Alvaschein, Andeer, Andiast, Breil/Brigels, Brienz/Brinzauls,
+Calfreisen, Casti-Wergenstein, Castiel, Castrisch, Clugin, Conters i.Pr.,
+Cumbel, Degen, Disentis/Mustér, Donath, Duvin, Falera, Fanas, Feldis/Veulden, Fideris, Filisur, Flerden, Flims, Flond, Furna, Grüsch, Ilanz,
+Jenaz, Küblis, Laax, Ladir, Lohn, Lüen, Lumbrein, Luven, Luzein, Malix,
+Masein, Mathon, Medel/Lucmagn, Molinis, Morissen, Obersaxen, Pagig,
+Patzen-Fardün, Peist, Pignia, Pigniu, Pitasch, Portein, Praden, Präz, Riein,
+Rongellen, Rueun, Ruschein, St. Martin, St. Peter, Saas i.Pr., Safien, Sagogn, Sarn, Says, Scheid, Schiers, Schlans, Schluein, Schmitten, Schnaus,
+Seewis i.Pr., Sevgein, Siat, Sumvitg, Suraua, Surava, Surcasti, Surcuolm,
+Tartar, Tenna, Tiefencastel, Trans, Trin, Trun, Tschappina, Tujetsch, Urmein, Valendas, Vals, Valzeina, Vella, Versam, Vignogn, Vrin, Waltensburg/Vuorz, Zillis-Reischen
+
+1) Fassung gemäss RB vom 11. Dezember 2007; tritt am 1. Januar 2008 in Kraft
+
+1.01.2008
+
+7
+
+820.215
+
+Energetische Anforderungen an Bauten und haustechnische Anlagen
 
 Klimastation Davos
 
@@ -852,7 +838,9 @@ ta
 
 GH
 
-MJ/m2
+2
+
+MJ/m
 
 174
 
@@ -868,7 +856,9 @@ MJ/m2
 
 GS
 
-MJ/m2
+2
+
+MJ/m
 
 277
 
@@ -884,7 +874,9 @@ MJ/m2
 
 GE
 
-MJ/m2
+2
+
+MJ/m
 
 106
 
@@ -898,9 +890,7 @@ MJ/m2
 
 310
 
-GW
-
-MJ/m2
+GW MJ/m2
 
 124
 
@@ -916,7 +906,13 @@ MJ/m2
 
 GN
 
-MJ/m2
+2
+
+MJ/m
+
+ta
+
+°C
 
 61
 
@@ -943,10 +939,6 @@ Nov
 Dez
 
 Jahr
-
-ta
-
-°C
 
 12.3
 
@@ -1000,7 +992,9 @@ MJ/m2
 
 GE
 
-MJ/m2
+2
+
+MJ/m
 
 323
 
@@ -1016,9 +1010,7 @@ MJ/m2
 
 2686
 
-GW
-
-MJ/m2
+GW MJ/m2
 
 323
 
@@ -1034,9 +1026,7 @@ MJ/m2
 
 2776
 
-GN
-
-MJ/m2
+2
 
 165
 
@@ -1052,13 +1042,28 @@ MJ/m2
 
 1307
 
-Gemeinden:
-Ausserferrera, Avers, Bergün/Bravuogn, Bivio, Cunter, Davos, Hinterrhein, Innerferrera, Klosters-Serneus, Marmorera,
-Medels i.Rh., Mon, Mulegns, Mutten, Nufenen, Riom-Parsonz, St. Antönien, St. Antönien-Ascharina, Salouf, Savognin,
-Splügen, Stierva, Sufers, Sur, Tinizong-Rona, Wiesen,
+GN
+
+MJ/m
+
+Gemeinden 1):
+Ausserferrera, Avers, Bergün/Bravuogn, Bivio, Cunter, Davos, Hinterrhein, Innerferrera, Klosters-Serneus, Marmorera, Mon, Mulegns, Mutten,
+Nufenen, Riom-Parsonz, St. Antönien, Salouf, Savognin, Splügen, Stierva, Sufers, Sur, Tinizong-Rona, Wiesen,
+
+1) Fassung gemäss RB vom 11. Dezember 2007; tritt am 1. Januar 2008 in Kraft
+
+8
+
+1.01.2008
+
+820.215
+
+Energetische Anforderungen an Bauten und haustechnische Anlagen
+
 Klimastation Arosa
 
 Höhe: 1865 m ü. M.
+
 Jan
 
 Feb
@@ -1089,7 +1094,9 @@ ta
 
 GH
 
-MJ/m2
+2
+
+MJ/m
 
 177
 
@@ -1105,7 +1112,9 @@ MJ/m2
 
 GS
 
-MJ/m2
+2
+
+MJ/m
 
 281
 
@@ -1121,7 +1130,9 @@ MJ/m2
 
 GE
 
-MJ/m2
+2
+
+MJ/m
 
 108
 
@@ -1135,9 +1146,7 @@ MJ/m2
 
 316
 
-GW
-
-MJ/m2
+GW MJ/m2
 
 126
 
@@ -1153,7 +1162,13 @@ MJ/m2
 
 GN
 
-MJ/m2
+2
+
+MJ/m
+
+ta
+
+°C
 
 62
 
@@ -1180,10 +1195,6 @@ Nov
 Dez
 
 Jahr
-
-ta
-
-°C
 
 10.3
 
@@ -1237,7 +1248,9 @@ MJ/m2
 
 GE
 
-MJ/m2
+2
+
+MJ/m
 
 329
 
@@ -1253,9 +1266,7 @@ MJ/m2
 
 2710
 
-GW
-
-MJ/m2
+GW MJ/m2
 
 329
 
@@ -1271,9 +1282,7 @@ MJ/m2
 
 2800
 
-GN
-
-MJ/m2
+2
 
 168
 
@@ -1289,8 +1298,22 @@ MJ/m2
 
 1320
 
+GN
+
+MJ/m
+
 Gemeinden:
-Arosa, Churwalden, Langwies, Lantsch/Lenz, Parpan, Tschiertschen, Vaz/Obervaz
+Arosa, Churwalden, Langwies, Lantsch/Lenz, Parpan, Tschiertschen,
+Vaz/Obervaz
+
+1.01.2008
+
+9
+
+820.215
+
+Energetische Anforderungen an Bauten und haustechnische Anlagen
+
 Klimastation Scuol
 
 Höhe: 1253 m ü. M.
@@ -1325,7 +1348,9 @@ ta
 
 GH
 
-MJ/m2
+2
+
+MJ/m
 
 165
 
@@ -1341,7 +1366,9 @@ MJ/m2
 
 GS
 
-MJ/m2
+2
+
+MJ/m
 
 262
 
@@ -1357,7 +1384,9 @@ MJ/m2
 
 GE
 
-MJ/m2
+2
+
+MJ/m
 
 101
 
@@ -1371,9 +1400,7 @@ MJ/m2
 
 330
 
-GW
-
-MJ/m2
+GW MJ/m2
 
 117
 
@@ -1389,7 +1416,13 @@ MJ/m2
 
 GN
 
-MJ/m2
+2
+
+MJ/m
+
+ta
+
+°C
 
 58
 
@@ -1416,10 +1449,6 @@ Nov
 Dez
 
 Jahr
-
-ta
-
-°C
 
 14.8
 
@@ -1473,7 +1502,9 @@ MJ/m2
 
 GE
 
-MJ/m2
+2
+
+MJ/m
 
 342
 
@@ -1489,9 +1520,7 @@ MJ/m2
 
 2692
 
-GW
-
-MJ/m2
+GW MJ/m2
 
 342
 
@@ -1507,9 +1536,7 @@ MJ/m2
 
 2778
 
-GN
-
-MJ/m2
+2
 
 174
 
@@ -1525,9 +1552,22 @@ MJ/m2
 
 1312
 
+GN
+
+MJ/m
+
 Gemeinden:
-Ardez, Ftan, Fuldera, Guarda, Lavin, Lü, Müstair, Ramosch, Sta. Maria V. M., Scuol, Sent, Susch, Tarasp, Tschierv,
-Tschlin, Valchava, Zernez
+Ardez, Ftan, Fuldera, Guarda, Lavin, Lü, Müstair, Ramosch, Sta. Maria V.
+M., Scuol, Sent, Susch, Tarasp, Tschierv, Tschlin, Valchava, Zernez
+
+10
+
+1.01.2008
+
+820.215
+
+Energetische Anforderungen an Bauten und haustechnische Anlagen
+
 Klimastation St. Moritz
 
 Höhe: 1833 m ü. M.
@@ -1562,7 +1602,9 @@ ta
 
 GH
 
-MJ/m2
+2
+
+MJ/m
 
 151
 
@@ -1578,7 +1620,9 @@ MJ/m2
 
 GS
 
-MJ/m2
+2
+
+MJ/m
 
 240
 
@@ -1594,7 +1638,9 @@ MJ/m2
 
 GE
 
-MJ/m2
+2
+
+MJ/m
 
 92
 
@@ -1608,9 +1654,7 @@ MJ/m2
 
 330
 
-GW
-
-MJ/m2
+GW MJ/m2
 
 107
 
@@ -1626,7 +1670,13 @@ MJ/m2
 
 GN
 
-MJ/m2
+2
+
+MJ/m
+
+ta
+
+°C
 
 53
 
@@ -1653,10 +1703,6 @@ Nov
 Dez
 
 Jahr
-
-ta
-
-°C
 
 11.0
 
@@ -1710,7 +1756,9 @@ MJ/m2
 
 GE
 
-MJ/m2
+2
+
+MJ/m
 
 343
 
@@ -1726,9 +1774,7 @@ MJ/m2
 
 2706
 
-GW
-
-MJ/m2
+GW MJ/m2
 
 343
 
@@ -1744,9 +1790,7 @@ MJ/m2
 
 2789
 
-GN
-
-MJ/m2
+2
 
 175
 
@@ -1762,14 +1806,23 @@ MJ/m2
 
 1316
 
+GN
+
+MJ/m
+
 Gemeinden:
-Bever, Celerina/Schlarigna, La Punt Chamues-ch, Madulain, Pontresina, St. Moritz, Samedan, Samnaun, S-chanf, Sils
-i.E./Segl, Silvaplana, Zuoz
+Bever, Celerina/Schlarigna, La Punt Chamues-ch, Madulain, Pontresina,
+St. Moritz, Samedan, Samnaun, S-chanf, Sils i.E./Segl, Silvaplana, Zuoz
+
+1.01.2008
+
+11
+
+820.215
+
+Energetische Anforderungen an Bauten und haustechnische Anlagen
+
 Klimastation Robbia
-
-ta
-
-°C
 
 Höhe: 1078 m ü. M.
 
@@ -1785,6 +1838,10 @@ Mai
 
 Jun
 
+ta
+
+°C
+
 -2.5
 
 -1.1
@@ -1799,7 +1856,9 @@ Jun
 
 GH
 
-MJ/m2
+2
+
+MJ/m
 
 170
 
@@ -1815,7 +1874,9 @@ MJ/m2
 
 GS
 
-MJ/m2
+2
+
+MJ/m
 
 270
 
@@ -1831,7 +1892,9 @@ MJ/m2
 
 GE
 
-MJ/m2
+2
+
+MJ/m
 
 104
 
@@ -1845,9 +1908,7 @@ MJ/m2
 
 342
 
-GW
-
-MJ/m2
+GW MJ/m2
 
 121
 
@@ -1863,7 +1924,13 @@ MJ/m2
 
 GN
 
-MJ/m2
+2
+
+MJ/m
+
+ta
+
+°C
 
 59
 
@@ -1890,10 +1957,6 @@ Nov
 Dez
 
 Jahr
-
-ta
-
-°C
 
 15.3
 
@@ -1947,7 +2010,9 @@ MJ/m2
 
 GE
 
-MJ/m2
+2
+
+MJ/m
 
 354
 
@@ -1963,9 +2028,7 @@ MJ/m2
 
 2701
 
-GW
-
-MJ/m2
+GW MJ/m2
 
 354
 
@@ -1981,9 +2044,7 @@ MJ/m2
 
 2786
 
-GN
-
-MJ/m2
+2
 
 181
 
@@ -1999,9 +2060,22 @@ MJ/m2
 
 1316
 
+GN
+
+MJ/m
+
 Gemeinden:
 Bondo, Brusio, Castasegna, Poschiavo, Soglio, Stampa
 (Maloja => St. Moritz) , Vicosoprano
+
+12
+
+1.01.2008
+
+820.215
+
+Energetische Anforderungen an Bauten und haustechnische Anlagen
+
 Klimastation Comprovasco
 
 Höhe: 544 m ü. M.
@@ -2036,7 +2110,9 @@ ta
 
 GH
 
-MJ/m2
+2
+
+MJ/m
 
 166
 
@@ -2052,7 +2128,9 @@ MJ/m2
 
 GS
 
-MJ/m2
+2
+
+MJ/m
 
 264
 
@@ -2068,7 +2146,9 @@ MJ/m2
 
 GE
 
-MJ/m2
+2
+
+MJ/m
 
 101
 
@@ -2082,9 +2162,7 @@ MJ/m2
 
 356
 
-GW
-
-MJ/m2
+GW MJ/m2
 
 118
 
@@ -2100,7 +2178,13 @@ MJ/m2
 
 GN
 
-MJ/m2
+2
+
+MJ/m
+
+ta
+
+°C
 
 58
 
@@ -2127,10 +2211,6 @@ Nov
 Dez
 
 Jahr
-
-ta
-
-°C
 
 18.2
 
@@ -2184,7 +2264,9 @@ MJ/m2
 
 GE
 
-MJ/m2
+2
+
+MJ/m
 
 362
 
@@ -2200,9 +2282,7 @@ MJ/m2
 
 2681
 
-GW
-
-MJ/m2
+GW MJ/m2
 
 362
 
@@ -2218,9 +2298,7 @@ MJ/m2
 
 2765
 
-GN
-
-MJ/m2
+2
 
 185
 
@@ -2236,102 +2314,92 @@ MJ/m2
 
 1309
 
+GN
+
+MJ/m
+
 Gemeinden:
-Arvigo, Braggio, Buseno, Cama, Castaneda, Cauco, Grono, Leggia, Lostallo, Mesocco (San Bernardino => Davos),
-Rossa, Roveredo, Sta. Maria i.C., San Vitore, Selma, Soazza, Verdabbio
+Arvigo, Braggio, Buseno, Cama, Castaneda, Cauco, Grono, Leggia,
+Lostallo, Mesocco (San Bernardino => Davos), Rossa, Roveredo, Sta.
+Maria i.C., San Vitore, Selma, Soazza, Verdabbio
+
+1.01.2008
+
+13
+
+820.215
+
+Energetische Anforderungen an Bauten und haustechnische Anlagen
+
 Anhang 2
-Minimale Dämmstärke bei Wassererwärmern sowie Warmwasser- und Wärmespeicher
-
-Speicherinhalt in Dämmstärke
-Dämmstärke
+Minimale Dämmstärke bei Wassererwärmern sowie Warmwasserund Wärmespeicher
+Speicherinhalt in
 Litern
-bei ? > 0,03 W/mK bei ? = 0,03 W/mK
-bis ? = 0,05 W/mK
 bis 400
-
-110 mm
-
-90 mm
-
 > 400 bis 2000
-
-130 mm
-
-100 mm
-
 > 2000
 
+Dämmstärke
+bei λ > 0,03 W/mK
+bis λ ≤ 0,05 W/mK
+110 mm
+130 mm
 160 mm
 
+Dämmstärke
+bei λ ≤ 0,03 W/mK
+90 mm
+100 mm
 120 mm
 
 Anhang 3
-Minimale Dämmstärken bei Verteilleitungen der Heizung sowie bei Warmwasserleitungen
-Rohrnennweite Zoll
-
-bei ? > 0,03
-W/mK bis ? =
-0,05 W/mK
-
-bei ? = 0,03
-W/mK
-
+Minimale Dämmstärken bei Verteilleitungen der Heizung sowie bei
+Warmwasserleitungen
+Rohrnennweite
 10 – 15
-
-3/ "-1/ "
-8
-2
-
-40 mm
-
-30 mm
-
 20 – 32
-
-3/ "-11/ "
-4
-4
-
-50 mm
-
-40 mm
-
 40 – 50
-
-11/2"-2"
-
-60 mm
-
-50 mm
-
 65 – 80
-
-21/2"-3"
-
-80 mm
-
-60 mm
-
 100 – 150
-
-4"-6"
-
-100 mm
-
-80 mm
-
 175 – 200
 
+14
+
+Zoll
+3
+
+/ 8 "-1/ 2 "
+3
+/ 4 "11/ 4 "
+11/ 2 "-2"
+21/ 2 "-3"
+4"-6"
 7"-8"
 
+bei λ > 0,03 W/mK bei λ ≤ 0,03 W/mK
+bis λ ≤ 0,05 W/mK
+40 mm
+30 mm
+50 mm
+40 mm
+60 mm
+80 mm
+100 mm
 120 mm
 
+50 mm
+60 mm
+80 mm
 80 mm
 
-Anhang 4
-Minimale UR-Werte für erdverlegte Leitungen
-DN
+1.01.2008
 
+Energetische Anforderungen an Bauten und haustechnische Anlagen
+
+820.215
+
+Anhang 4
+Minimale U R -Werte für erdverlegte Leitungen
 DN
 
 20
@@ -2340,46 +2408,43 @@ DN
 
 32
 
-40
+3
 
-50
+/4"
 
-65
-
-3/ "
-4
-
-1"
-
-5/ "
-4
-
-11/2"
-
-2"
-
-21/2"
+DN
 
 80
 
 100
 
+40
+5
+
+1"
 125
-
-150
-
-175
-
-200
 
 3"
 
 4"
 
+50
+11/ 2 "
+
+/4"
+
+150
 5"
+
+65
+21/ 2 "
+
+2"
+175
 
 6"
 
+200
 7"
 
 8"
@@ -2387,51 +2452,41 @@ DN
 Für starre Rohre [W/mK]
 DN
 
-DN
-
 20
 
 25
-
-32
-
-40
-
-50
-
-65
-
 0,14
 
-0,17
-
-0,18
-
-0,21
-
-0,22
-
-0,25
+DN
 
 80
 
+32
+0,17
+
 100
-
-125
-
-150
-
-175
-
-200
-
 0,27
 
+40
+0,18
+
+125
 0,28
 
+50
+0,21
+
+150
 0,31
 
+65
+0,22
+
+175
 0,34
+
+0,25
+200
 
 0,36
 
@@ -2440,65 +2495,47 @@ DN
 Für flexible Rohre sowie Doppelrohre [W/mK]
 DN
 
-DN
-
 20
 
 25
+0,16
+
+DN
+
+80
+
+0,18
+100
+
+0,28
+
+1.01.2008
 
 32
 
 40
-
-50
-
-65
-
-0,16
-
 0,18
-
-0,18
-
-0,24
-
-0,27
-
-0,27
-
-80
-
-100
 
 125
-
-150
-
-175
-
-200
-
-0,28
-
 0,31
 
+50
+0,24
+
+150
 0,34
 
+65
+0,27
+
+175
 0,36
+
+0,27
+200
 
 0,38
 
 0,40
 
-Endnoten
-1
-
-Schweizerischer Ingenieur- und Architekten-Verein
-
-2
-
-Schweizerischer Verein von Wärme- und Klima-Ingenieuren
-
-3
-
-AGS 1993, 2830
+15
