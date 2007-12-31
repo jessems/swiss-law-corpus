@@ -4,8 +4,8 @@ sr: "921.211.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2085_2085_2085"
 title: "Regolamento del 2 agosto 1994 concernente la formazione pratica dei diplomati universitari in ambito forestale"
 lang: "it"
-version: "2006-12-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2085_2085_2085/20061212/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2085_2085_2085-20061212-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2085_2085_2085/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2085_2085_2085-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dei diplomati universitari in ambito forestale1
 
 921.211.1
 
-del 2 agosto 1994 (Stato 12 dicembre 2006)
+del 2 agosto 1994 (Stato 1° gennaio 2008)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
 delle comunicazioni, 2
@@ -61,15 +61,15 @@ imparare a trattare con le autorità, con i proprietari di boschi e con la popol
 forestale e come eseguirli personalmente.
 RU 1994 2085
 1
-Nuovo testo giusta il n. I dell'O del DATEC del 30 nov. 2006 (RU 2006 5241).
+Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2006 (RU 2006 5241).
 2
-Nuovo testo giusta il n. I dell'O del DATEC del 30 nov. 2006 (RU 2006 5241).
+Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2006 (RU 2006 5241).
 3
 RS 921.01
 4
-Nuovo testo giusta il n. I dell'O del DATEC del 30 nov. 2006 (RU 2006 5241).
+Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2006 (RU 2006 5241).
 5
-Introdotta dal n. I dell'O del DATEC del 30 nov. 2006 (RU 2006 5241).
+Introdotta dal n. I dell’O del DATEC del 30 nov. 2006 (RU 2006 5241).
 
 1
 
@@ -83,7 +83,7 @@ Durata e svolgimento della pratica
 1 La pratica dura almeno 12 mesi e si divide in una parte obbligatoria e in una parte
 
 opzionale.
-2 La parte obbligatoria dura almento tre mesi.
+2 La parte obbligatoria dura almeno tre mesi.
 3 La parte opzionale può essere suddivisa in blocchi, ognuno dei quali deve durare
 
 almeno tre mesi.
@@ -148,8 +148,8 @@ settore universitario.
 
 2
 
-Nuovo testo giusta il n. I dell'O del DATEC del 30 nov. 2006 (RU 2006 5241).
-Nuovo testo giusta il n. I dell'O del DATEC del 30 nov. 2006 (RU 2006 5241).
+Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2006 (RU 2006 5241).
+Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2006 (RU 2006 5241).
 RS 414.711
 
 Formazione pratica dei diplomati universitari in ambito forestale
@@ -210,11 +210,11 @@ lavori eseguiti.
 12
 13
 
-Nuovo testo giusta il n. I dell'O del DATEC del 30 nov. 2006 (RU 2006 5241).
-Nuovo testo giusta il n. I dell'O del DATEC del 30 nov. 2006 (RU 2006 5241).
-Nuovo testo giusta il n. I dell'O del DATEC del 30 nov. 2006 (RU 2006 5241).
-Nuovo testo giusta il n. I dell'O del DATEC del 30 nov. 2006 (RU 2006 5241).
-Nuovo testo giusta il n. I dell'O del DATEC del 30 nov. 2006 (RU 2006 5241).
+Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2006 (RU 2006 5241).
+Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2006 (RU 2006 5241).
+Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2006 (RU 2006 5241).
+Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2006 (RU 2006 5241).
+Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2006 (RU 2006 5241).
 
 3
 
@@ -288,9 +288,9 @@ della stessa; su disposizione del presidente, possono essere prese mediante circ
 
 4
 
-Nuovo testo giusta il n. I dell'O del DATEC del 30 nov. 2006 (RU 2006 5241).
-Nuovo testo giusta il n. I dell'O del DATEC del 30 nov. 2006 (RU 2006 5241).
-Abrogato dal n. I dell'O del DATEC del 30 nov. 2006 (RU 2006 5241).
+Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2006 (RU 2006 5241).
+Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2006 (RU 2006 5241).
+Abrogato dal n. I dell’O del DATEC del 30 nov. 2006 (RU 2006 5241).
 
 Formazione pratica dei diplomati universitari in ambito forestale
 
@@ -362,7 +362,7 @@ frequentato un corso di formazione per insegnanti e offre garanzia per il raggiu
 
 17
 
-Nuovo testo giusta il n. I dell'O del DATEC del 30 nov. 2006 (RU 2006 5241).
+Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2006 (RU 2006 5241).
 
 5
 
@@ -405,46 +405,37 @@ Art. 16
 Diritto previgente: abrogazione
 
 Il regolamento del 23 maggio 197320 concernente la pratica forestale è abrogato.
-Art. 17
-
-Disposizioni transitorie
-
-1 Le persone che hanno iniziato la pratica prima dell’entrata in vigore del presente
-
-regolamento la portano a termine secondo il diritto previgente.
-2 Gli insegnanti che hanno istruito praticanti secondo il diritto previgente devono
-
-frequentare un corso di formazione entro due anni dall’entrata in vigore del presente
-regolamento.
-
-18
-19
-20
-
-6
-
-Nuovo testo giusta il n. I dell'O del DATEC del 30 nov. 2006 (RU 2006 5241).
-Nuovo testo giusta il n. I dell'O del DATEC del 30 nov. 2006 (RU 2006 5241).
-[RU 1973 968]
-
-Formazione pratica dei diplomati universitari in ambito forestale
-
-Art. 17a21
-
-921.211.1
+Art. 1721
+Art. 17a22
 
 Disposizione transitoria della modifica del 30 novembre 2006
 
 Per i titolari di un diploma di ingegnere forestale del PFZ si applica il diritto previgente.
+
+18
+19
+20
+21
+22
+
+6
+
+Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2006 (RU 2006 5241).
+Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2006 (RU 2006 5241).
+[RU 1973 968]
+Abrogato dal n. V 22 dell'O del 22 ago. 2007 concernente l'aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+Introdotto dal n. I dell’O del DATEC del 30 nov. 2006 (RU 2006 5241).
+
+Formazione pratica dei diplomati universitari in ambito forestale
+
 Art. 18
+
+921.211.1
 
 Entrata in vigore
 
 Il presente regolamento entra in vigore il 1° luglio 1995.
-
-21
-
-Introdotto dal n. I dell'O del DATEC del 30 nov. 2006 (RU 2006 5241).
 
 7
 
