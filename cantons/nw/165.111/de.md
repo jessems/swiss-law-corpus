@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "165.111"
 title: "Vollzugsverordnung zum Personalgesetz"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/67868/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/67869/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13228"
 format: "pdf"
 ---
@@ -137,19 +137,17 @@ Urlaub
 1. allgemein
 
 1 Mitarbeiterinnen und Mitarbeiter können nach der Meldung an die vorgesetzte Person und soweit begründet
-höchstens folgende bezahlte Urlaubstage beziehen, sofern diese in die Arbeitszeit fallen und dafür bezogen werden
-müssen:
+höchstens folgende bezahlte Urlaubstage beziehen, sofern diese in die Arbeitszeit fallen:
 
 1.
 
-für die Vermählung
+für die Trauung oder die Begründung einer eingetragenen
+Partnerschaft
 
 2 Tage
 
-2.
-
-bei der Vermählung von Kindern, Geschwistern oder
-eines Elternteils
+bei der Trauung oder der Begründung einer eingetragenen
+Partnerschaft von Kindern, Geschwistern oder eines Elternteils
 
 1 Tag
 
@@ -157,15 +155,19 @@ eines Elternteils
 
 bei der Geburt eines Kindes (Taufe eingeschlossen)
 
-2 Tage
+5 Tage
 
 4.
 
 bei Todesfall:
+
+2.
+
 a)
 
-des Ehegatten, der Lebenspartnerin
-beziehungsweise des Lebenspartners oder
+der Ehegattin, des Ehegatten, der Partnerin oder des
+Partners einer eingetragenen Partnerschaft, der
+Lebenspartnerin beziehungsweise des Lebenspartners oder
 eines Kindes
 
 4 Tage
@@ -178,23 +180,27 @@ von Eltern
 
 c)
 
-von Geschwistern, Grosseltern,
-Schwiegereltern, Onkeln, Tanten, Enkeln oder
-Schwägern
+von Geschwistern, Grosseltern, Schwiegereltern, Eltern der
+Partnerin oder des Partners einer eingetragenen
+Partnerschaft, Onkeln, Tanten, Enkeln oder Schwägern
+
 1 Tag
 
 5.
 
 bei Wohnungswechsel
 
-2 Tage
-
 6.
 
-für die militärische Rekrutierung sowie die Entlassung
-aus der Wehrpflicht
+für die militärische Rekrutierung die Anzahl Tage gemäss Aufgebot
 
-1 Tag
+7.
+
+für die Entlassung aus der Militärdienstpflicht
+
+2 Tage
+
+1 Tag 12
 
 2 Unbezahlter Urlaub kann nur unter Berücksichtigung betrieblicher oder anderer wichtiger Gründe bewilligt werden.
 
@@ -203,9 +209,9 @@ aus der Wehrpflicht
 2. ausserschulische Jugendarbeit
 
 1 Die Anstellungsinstanz kann nach Rücksprache mit dem Personalamt für unentgeltliche leitende, betreuende oder
-
 beratende Tätigkeit im Rahmen ausserschulischer Jugendarbeit in einer kulturellen oder sozialen Organisation sowie die
 dazu notwendige Aus- oder Weiterbildung höchstens fünf Urlaubstage je Kalenderjahr bewilligen.
+
 1.
 
 Lehrlingen sowie Mitarbeiterinnen und Mitarbeitern bis zum vollendeten 30. Altersjahr;
@@ -252,10 +258,15 @@ Krankentaggeld
 Für die folgende Zeit vermindert sich der Entlöhnungsanspruch auf den Betrag der Leistung der
 Krankentaggeldversicherung. Beträgt die Anstellungszeit bei der gleichen Arbeitgeberin oder beim gleichen Arbeitgeber
 sechs oder mehr Jahre, erhöht sich der Anspruch auf volle Entlöhnung auf sechs Monate.
-2 Das Krankentaggeld richtet sich nach dem jeweiligen Versicherungsvertrag; es beträgt grundsätzlich während 720
-Tagen 80 % des im Durchschnitt der letzten zwölf Monate erzielten Lohnes. Bei einer vorbestandenen Krankheit kann
-sich die Auszahlungsdauer verkürzen.
-3 Die Versicherungsleistung fällt an die Arbeitgeberin oder den Arbeitgeber.
+2 Anschliessend richtet sich das Krankentaggeld nach dem jeweiligen Versicherungsvertrag; es wird bis zum 730. Tag
+
+zu 80 % des im Durchschnitt der letzten zwölf Monate erzielten Lohnes ausbezahlt. 12
+3 Mitarbeiterinnen und Mitarbeiter, die das ordentliche AHV-Rentenalter erfüllt haben, erhalten während den ersten drei
+beziehungsweise sechs Monaten ebenfalls den vollen Lohn. Anschliessend richtet sich das Krankentaggeld nach dem
+jeweiligen Versicherungsvertrag; es wird für alle Krankheitsfälle zusammen während höchstens 180 Tagen, längstens
+bis zur Erfüllung des 70. Altersjahres, zu 80 % des im Durchschnitt der letzten zwölf Monate erzielten Lohnes
+ausbezahlt. 12
+4 Die Versicherungsleistung fällt an die Arbeitgeberin oder den Arbeitgeber. 12
 
 § 17
 
@@ -270,6 +281,7 @@ auf die Bezahlung der Heilungskosten sowie auf die volle Entlöhnung für die Da
 folgende Zeit vermindert sich der Entlöhnungsanspruch auf den Betrag der Versicherungsleistung. Beträgt die
 Anstellungszeit bei der gleichen Arbeitgeberin oder beim gleichen Arbeitgeber sechs oder mehr Jahre, erhöht sich der
 Anspruch auf volle Entlöhnung auf sechs Monate. 10
+
 3 Die Versicherungsleistung fällt an die Arbeitgeberin oder den Arbeitgeber.
 
 § 18
@@ -325,7 +337,6 @@ Inkrafttreten
 1 Diese Verordnung tritt auf den 1. Januar 1999 in Kraft; sie ist im Amtsblatt zu veröffentlichen und in die
 Gesetzessammlung aufzunehmen.
 2 Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Reglement vom 28. Januar
-
 1991 über das Arbeitsverhältnis der Beamten und Angestellten (Beamtenreglement) 4 , der Landratsbeschluss vom 24.
 März 1993 über die Liste der geschaffenen Stellen, die durch den Regierungsrat zu besetzen sind 5 , der
 Regierungsratsbeschluss vom 28. April 1998 über die Liste der geschaffenen Stellen an der kantonalen Berufsschule,
@@ -333,6 +344,7 @@ die mit Lehrbeauftragten zu besetzen sind 6 , der Landratsbeschluss vom 4. Dezem
 geschaffenen Verwaltungsstellen an der kantonalen Mittelschule, die durch die Mittelschulkommission zu besetzen sind
 7 sowie der Regierungsratsbeschluss vom 28. April 1998 über die Liste der geschaffenen Stellen an der kantonalen
 Mittelschule, die durch Hauptlehrer und Lehrbeauftragte zu besetzen sind 8 .
+
 Endnoten
 1
 
@@ -377,3 +389,7 @@ Fassung gemäss Regierungsratsbeschluss vom 20. Juni 2006, A 2006, 1077; in Kraf
 11
 
 SR 834.1
+
+12
+
+Fassung gemäss Regierungsratsbeschluss vom 13. November 2007, A 2007, 1866; in Kraft seit 1. Januar 2008
