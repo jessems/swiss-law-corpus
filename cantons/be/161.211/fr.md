@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "161.211"
 title: "Verordnung über die Aus- und Weiterbildung der Gerichtspersonen"
 lang: "fr"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/123928/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/123933/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22283"
 format: "pdf"
 ---
@@ -88,9 +88,9 @@ Déroulement
 Commandement de la police du canton de Berne, l'Institut de médecine légale et d'autres institutions, et
 est responsable de son exécution.
 2 Il est possible de faire appel à des intervenants et des intervenantes extérieurs.
-3 Les cours peuvent être coordonnés avec ceux offerts dans le cadre de la formation des agents et des
+3 Les cours peuvent être coordonnés avec ceux offerts dans le cadre de la formation des collaborateurs et
 
-agentes de la Police cantonale.
+des collaboratrices de la police [Teneur du 17. 10. 2007] .
 4 La langue française est prise en considération au moyen de cours spéciaux ou par l'intégration des
 
 francophones dans les autres cours.
@@ -250,3 +250,6 @@ le chancelier: Nuspliger
 Appendice
 9.10.1996 O
 ROB 96–86; en vigueur dès le 1. 1. 1996
+Modification
+17.10.2007 O
+ROB 07–107 (art. 17); O sur la police (OPol); en vigueur dès le 1. 1. 2008
