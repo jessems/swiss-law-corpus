@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "951.100"
 title: "Legge sull’avvocatura"
 lang: "it"
-version: "2007-03-23"
-source: "https://www.lexfind.ch/tolv/102340/it"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/102343/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19843"
 format: "pdf"
 ---
@@ -167,7 +167,7 @@ dimostrarsi degno della considerazione che questa esige, tanto nell’esercizio 
 riservato il monopolio, quanto nell’ulteriore sua attività professionale e in genere nel suo comportamento.
 2
 Egli ossequia segnatamente la LLCA, la presente legge e il relativo regolamento, rispetta le norme
-deontologiche, lo statuto e la tariffa dell’Ordine degli avvocati.
+deontologiche e lo statuto dell’Ordine degli avvocati.3)
 Lingua
 Art. 12
 Nella corrispondenza, negli allegati e nelle esposizioni orali davanti ad autorità ticinesi l’avvocato
@@ -180,7 +180,7 @@ d’ufficio e accettare i mandati di gratuito patrocinio nel Cantone.
 2
 Il regolamento stabilisce le condizioni dell’affidamento di difese e patrocini d’ufficio a praticanti.
 3
-La rimunerazione è stabilita dalla Legge sul patrocinio d’ufficio e sull’assistenza giudiziaria. 3)
+La rimunerazione è stabilita dalla Legge sul patrocinio d’ufficio e sull’assistenza giudiziaria. 4)
 Valori e atti
 1
 Art. 14
@@ -203,21 +203,31 @@ prestazioni nonché degli impegni e dei crediti che ne derivano.
 A richiesta egli presenta in ogni momento al mandante la distinta delle spese, degli incassi e degli onorari.
 3
 I giustificativi sono conservati per almeno dieci anni.
+Onorario
+1
+Art. 15a5) L’onorario dell’avvocato è retto dall’accordo tra l’avvocato e il cliente, con la riserva del rispetto
+delle regole professionali e deontologiche.
+2
+Per la determinazione dell’onorario l’avvocato ha riguardo alla complessità e all’importanza del caso, a
+valore e all’estensione della pratica, alla sua competenza professionale e alla sua responsabilità, al tempo e
+alla diligenza impiegati, alla situazione personale e patrimoniale delle parti, all’esito conseguito e alla sua
+prevedibilità.
 Obbligo del segreto professionale
 Art. 16
 L’avvocato è tenuto al segreto professionale ai sensi dell’art. 13 LLCA.
 Capitolo IV
 Organizzazione
 In generale
-Art. 17
-L’Ordine degli avvocati, con i suoi organi, il Tribunale di appello con la Camera per l’avvocatura e
-il notariato e il Consiglio di moderazione garantiscono un corretto esercizio della professione, secondo le
-rispettive competenze fissate dalla presente legge.
+Art. 176)
+L’Ordine degli avvocati, con i suoi organi, e il Tribunale di appello con la Camera per
+l’avvocatura e per il notariato garantiscono un corretto esercizio della professione, secondo le rispettive
+competenze fissate dalla presente legge.
 Autorità cantonale di sorveglianza
 Art. 18
 La sorveglianza ai sensi dell’art. 14 LLCA è esercitata dalla Camera per l’avvocatura e il
 notariato e dalla Commissione di disciplina dell’Ordine degli avvocati.
 I. Ordine degli avvocati
+
 Art. 19
 Gli avvocati iscritti al registro cantonale degli avvocati e che hanno domicilio o studio nel
 Cantone formano l’Ordine degli avvocati. Questo è riconosciuto quale corporazione di diritto pubblico del
@@ -229,33 +239,28 @@ L’Ordine degli avvocati promuove la dignità della professione e l’esercizio
 parte dei suoi membri, tutela gli interessi della corporazione e dei suoi membri, veglia all’osservanza della
 collegialità fra gli avvocati e presta concorso all’autorità circa i problemi della legislazione.
 2
-
-2
-
 L’Ordine degli avvocati esercita il potere disciplinare non espressamente assegnato dalla presente legge
 ad altra autorità.
-3
-L’Ordine degli avvocati veriﬁca in prima istanza la conformità delle rimunerazioni richieste da parte dei suoi
-membri.
+3 7)
+…
 Organi: in generale
-Art. 21
-Gli organi dell’Ordine degli avvocati sono l’Assemblea dell’Ordine, il Consiglio dell’Ordine, la
-Commissione di disciplina e la Commissione di verifica.
+Art. 218)
+Gli organi dell’Ordine degli avvocati sono l’Assemblea dell’Ordine, il Consiglio dell’Ordine e la
+Commissione di disciplina.
 A. Assemblea
 1
-Art. 22
+Art. 229)
 L’Assemblea dell’Ordine è l’organo superiore dell’Ordine.
 2
 Essa si riunisce ordinariamente almeno una volta all’anno.
 3
-Essa adotta gli statuti, ﬁssa i contributi annui, emana le norme deontologiche, stabilisce la Tariﬀa
-dell’Ordine degli avvocati e nomina il Consiglio dell’Ordine, la Commissione di disciplina e la Commissione
-di veriﬁca al primo scrutinio a maggioranza assoluta e al secondo scrutinio a maggioranza relativa dei
-presenti.
+Essa adotta gli statuti, ﬁssa i contributi annui, emana le norme deontologiche e nomina il Consiglio
+dell’Ordine e la Commissione di disciplina al primo scrutinio a maggioranza assoluta e al secondo scrutinio
+a maggioranza relativa dei presenti.
 4
-Gli statuti, le norme deontologiche e la Tariﬀa dell’Ordine degli avvocati soggiacciono all’approvazione del
-Tribunale di appello. In casi di inadempienza o di insanabile disaccordo, il Tribunale di appello svolge
-funzioni sostitutive dell’assemblea nell’emanazione di tutte o di parte delle predette norme.
+Gli statuti e le norme deontologiche soggiacciono all’approvazione del Tribunale di appello. In casi di
+inadempienza o di insanabile disaccordo, il Tribunale di appello svolge funzioni sostitutive dell’assemblea
+nell’emanazione di tutte o di parte delle predette norme.
 B. Consiglio dell’Ordine
 1
 Art. 23
@@ -281,43 +286,30 @@ Art. 25
 Alla Commissione di disciplina vanno trasmessi tutti i reclami e le segnalazioni riguardanti le
 infrazioni commesse da avvocati.
 2
-Essa esercita quale istanza inferiore il potere disciplinare sugli avvocati e sui praticanti per tutte le
+Essa esercita quale istanza inferiore il potere disciplinare sugli avvocati e sui prati canti per tutte le
 violazioni da essi commesse alla LLCA, alla presente legge, e ad altre leggi cantonali e federali, al
-regolamento, alla tariffa dell’Ordine degli avvocati, alle norme deontologiche e allo statuto.
+regolamento, alle norme deontologiche e allo statuto.10)
 3
 Le decisioni della Commissione di disciplina cresciute in giudicato sono equiparate a sentenze esecutive.
-D. Commissione di verifica
-a. Composizione
-1
+D.
 Art. 26
-La Commissione di veriﬁca esercita quale istanza inferiore il controllo della conformità delle
-remunerazioni richieste da parte dei membri dell’Ordine degli avvocati; essa è composta di un presidente, di
-due membri e di tre supplenti ed è sempre rieleggibile.
-2
-Il presidente, i membri e i supplenti sono nominati dall’Assemblea dell’Ordine all’infuori dei membri facenti
-parte di altri organi.
-b. Compiti
-1
 Art. 27
-La Commissione di veriﬁca giudica quale prima istanza le controversie tra avvocati e clienti in
-materia di applicazione della Tariffa dell’Ordine degli avvocati, per tutte le remunerazioni richieste.
-2
-Le decisioni della Commissione di veriﬁca cresciute in giudicato sono equiparate a sentenze esecutive
-solo per quanto riguarda le spese di giudizio, le tasse di giustizia e le ripetibili; per quanto riguarda
-l’applicazione della tariffa esse vincolano comunque il giudice civile.
+
+…11)
+…12)
+
 E. Diritto suppletorio
 Art. 28
 Per tutto quanto non previsto dalla presente legge, l’Ordine degli avvocati si organizza
 liberamente e attribuisce liberamente le competenze nel proprio interno.
-
 II. Tribunale di appello
 Competenze
 1
 Art. 29
 Il Tribunale di appello emana il regolamento di cui all’art. 50 e rilascia i certificati di capacità.
 2
-Esso approva gli statuti, le norme deontologiche, la tariﬀa promulgata dall’Ordine degli avvocati e
-determina la copertura assicurativa minima.
+Esso approva gli statuti e le norme deontologiche e determina la copertura assicurativa minima. 13)
+
 III. Camera per l’avvocatura e il notariato
 Competenze
 1
@@ -345,17 +337,12 @@ La Camera per l’avvocatura e il notariato è l’autorità superiore in materi
 2
 Essa decide, quale ultima istanza cantonale, i ricorsi presentati contro le decisioni della Commissione di
 disciplina.
-IV. Consiglio di moderazione
-1
 Art. 32
-Il Consiglio di moderazione è composto di tre giudici designati dal Tribunale di appello, che non
-siano membri della Camera per l’avvocatura e per il notariato; esso designa al suo interno un presidente e
-un vice-presidente.
-2
-Il Consiglio di moderazione giudica quale seconda e ultima istanza cantonale le controversie tra avvocati e
-clienti in materia di applicazione della Tariffa dell’Ordine degli avvocati.
+
+…14)
 Capitolo V
 Procedimento disciplinare
+
 Misure disciplinari
 1
 Art. 33
@@ -385,12 +372,9 @@ Art. 35
 L’avvocato oggetto del procedimento deve essere sentito sugli addebiti che gli vengono mossi e
 deve essergli offerta la possibilità di prendere conoscenza degli atti.
 Prove e verbali
-Art. 36
-
 1
-
+Art. 36
 La Commissione di disciplina su richiesta o d’uﬃcio può ordinare la produzione d’incarti o di
-
 documenti e sentire testimoni.
 2
 Di tutti gli atti di procedura deve essere tenuto verbale.
@@ -407,10 +391,14 @@ Art. 38
 Contro le decisioni della Commissione di disciplina è dato ricorso nel termine di 15 giorni
 dall’intimazione alla Camera per l’avvocatura e il notariato.
 2
+
+2
+
 Il ricorso, debitamente motivato, va presentato in forma scritta.
-3
 Per il resto sono applicabili, per analogia, le disposizioni della legge di procedura per le cause
 amministrative.
+3
+
 Trasmissione d’ufficio
 1
 Art. 39
@@ -420,7 +408,7 @@ il notariato.
 Questa riesamina d’uﬃcio le decisioni della Commissione di disciplina, indipendentemente dal diritto di
 ricorso di cui all’art. 38.
 3
-Accertati fondati motivi di modiﬁca della decisione, la Camera per l’avvocatura e il notariato riapre il
+Accertati fondati motivi di modiﬁca della decisione, l a Camera per l’avvocatura e il notariato riapre il
 procedimento disciplinare entro due mesi dal ricevimento della decisione; entro lo stesso termine ne dà
 comunicazione all’interessato e alla Commissione di disciplina. Quest’ultima deve essere sentita.
 4
@@ -451,8 +439,7 @@ Obbligo di notifica
 Art. 41
 Le autorità e i funzionari sono obbligati a notiﬁcare senza indugio alla Commissione di disciplina
 le violazioni della LLCA, delle disposizioni della presente legge, del relativo regolamento, delle norme
-deontologiche, dello statuto e della Tariﬀa dell’Ordine degli avvocati di cui hanno avuto conoscenza
-nell’esercizio delle loro funzioni.
+deontologiche e dello statuto di cui hanno avuto conoscenza nell’esercizio delle loro funzioni.15)
 2
 Le sentenze penali contro avvocati vanno trasmesse dal magistrato che le ha prolate alla Commissione di
 disciplina e alla Camera per l’avvocatura e il notariato.
@@ -473,40 +460,25 @@ La Camera per l’avvocatura e il notariato avoca a sé le competenze della Comm
 disciplina in caso di inazione di quest’ultima.
 2
 L’inazione è presunta se la Commissione di disciplina non procede ad atti istruttori entro sei mesi dalla
-
 denuncia.
 3
 Se la Camera per l’avvocatura e il notariato avoca a sé la competenza della Commissione di disciplina,
 quest’ultima è tenuta a trasmetterle immediatamente l’incarto.
 Capitolo VI
 Procedimento di verifica delle note professionali
-Procedura
-1
 Art. 44
-La procedura è aperta davanti alla Commissione di veriﬁca su istanza scritta dell’avvocato o del
-cliente.
-2
-Entrambe le parti debbono potersi suﬃcientemente esprimere con uno scambio di allegati scritti; un
-ulteriore scambio di allegati è ordinato solo eccezionalmente.
-3
-La Commissione di veriﬁca può ordinare la produzione degli incarti o di documenti e procedere
-all’audizione di testimoni.
-4
-Per il resto sono applicabili per analogia le disposizioni della Legge di procedura per le cause
-amministrative.
-5
-Le tasse di giustizia e le spese sono devolute all’Ordine degli avvocati.
-Ricorso
 Art. 45
-Contro le decisioni della Commissione di veriﬁca è dato ricorso nel termine di 15 giorni
-dall’intimazione al Consiglio di moderazione.
+
+…16)
+…17)
 Capitolo VII
 Disposizioni penali
+
 Violazione del monopolio dell’avvocato
 1
 Art. 46
 Chi senza adempiere i requisiti della LLCA esercita la professione di avvocato nel Cantone
-Ticino è punito con la multa sino a fr. 20'000.--; in caso di recidiva la pena è la multa ﬁno a franchi 100'000.-.4)
+Ticino è punito con la multa sino a fr. 20'000.--; in caso di recidiva la pena è la multa ﬁno a franchi 100'000.-.18)
 2
 Allegati scritti che recano la ﬁrma di un rappresentante non autorizzato a svolgere la professione di
 avvocato secondo i dettami della LLCA o di un praticante non iscritto all’elenco dei praticanti sono stralciati
@@ -516,12 +488,9 @@ Disposizioni varie
 Assenze, ricuse ed esclusione
 1
 Art. 47
-In mancanza di uno o più membri la Commissione di disciplina, la Commissione di veriﬁca, la
-Camera per l’avvocatura e il notariato e il Consiglio di moderazione si completano a cura del presidente
-rispettivamente del vicepresidente in primo luogo con i supplenti e in caso di mancanza con altri membri del
-Tribunale di appello, rispettivamente con i membri dell’Ordine degli avvocati, che non sono membri della
-Commissione di disciplina, della Commissione di veriﬁca, della Camera per l’avvocatura e per il notariato o
-del Consiglio di moderazione.
+In mancanza di uno o più membri, l a Commissione di disciplina si completa a cura del
+presidente rispettivamente del vicepresidente in primo luogo con i supplenti e in caso di mancanza con altri
+membri dell’Ordine degli avvocati.19)
 2
 I membri sono esclusi o possono essere ricusati per le cause previste dagli art. 26 e seguenti del Codice di
 procedura civile. La cognizione dei motivi di ricusazione spetta all’organo stesso, composto dei membri non
@@ -540,15 +509,18 @@ L’iscrizione al registro cantonale o all’albo pubblico, la rinuncia all’is
 sono pubblicate sul Foglio uﬃciale. La sospensione temporanea dell’esercizio della professione vi può
 essere pubblicata se le circostanze lo esigono.
 Regolamento
-Art. 50
+1
+Art. 5020)
 Il Tribunale di appello emana il regolamento di applicazione della presente legge, che
 comprenderà segnatamente le disposizioni concernenti gli esami e l’autorità esaminatrice (art. 9 cpv. 4), le
 condizioni dell’aﬃdamento di difese e patrocini d’uﬃcio ai praticanti (art. 13 cpv. 2), ulteriori norme
-
-procedurali relative ai procedimenti disciplinari (art. 33 e seg.), di veriﬁca delle note professionali (art. 44 e
-seg.) e di iscrizione e radiazione dal registro cantonale e dall’albo degli avvocati e dall’elenco dei praticanti
-(art. 3 e seg.), le prestazioni minime dell’assicurazione per la responsabilità civile (art. 3 cpv. 1 lett. c), come
-pure la tariffa per gli atti e le prestazioni previste dalla presente legge (art. 48).
+procedurali relative ai procedimenti disciplinari (art. 33 e segg.) e di iscrizione e radiazione dal registro
+cantonale e dall’albo degli avvocati e dall’elenco dei praticanti (art. 3 e segg.), le prestazioni minime
+dell’assicurazione per la responsabilità civile (art. 3 cpv. 1 lett. c), come pure la tariﬀa per gli atti e le
+prestazioni previste dalla presente legge (art. 48).
+2
+Il Consiglio di Stato, sentiti il Tribunale di appello e l’Ordine degli avvocati, emana la tariﬀa per i casi di
+assistenza giudiziaria e di difesa d’ufficio e per la fissazione delle ripetibili.
 Capitolo IX
 Disposizioni intertemporali e finali
 Diritto intertemporale
@@ -571,28 +543,91 @@ Entrata in vigore
 Art. 52
 Trascorsi i termini per l’esercizio del diritto di referendum la presente legge, unitamente al suo
 allegato, è pubblicata nel Bollettino uﬃciale delle leggi e degli atti esecutivi ed entra immediatamente in
-vigore.5)
+vigore.21)
+
 Pubblicata nel BU 2002, 365.
+
 Note:
 1)
 
 Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 18.
 
 2)
+
 Lett. modificata dalla L 30.1.2007; in vigore dal 23.3.2007 - BU 2007, 111.
-La Camera per l’avvocatura e il notariato ammette alla pratica legale o all’alunnato giudiziario o
-amministrativo chi, nell’anno precedente l’entrata in vigore della presente modiﬁca di legge, ha svolto un
-periodo di pratica computabile ai sensi del nuovo testo dell’articolo 8 lettera b) della legge sull’avvocatura
-del 16 settembre 2002. L’istanza deve essere presentata entro tre mesi dall’entrata in vigore della modiﬁca
-di legge.
+
 3)
 
-Cpv. modificato dalla L 3.11.2003; in vigore dal 30.12.2003 - BU 2003, 440.
+Cpv. modificato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
 
 4)
 
-Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 18.
+Cpv. modificato dalla L 3.11.2003; in vigore dal 30.12.2003 - BU 2003, 440.
 
 5)
+
+Art. introdotto dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
+
+6)
+
+Art. modificato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
+
+7)
+
+Cpv. abrogato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
+
+8)
+
+Art. modificato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
+
+9)
+
+Art. modificato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
+
+10)
+
+Cpv. modificato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
+
+11)
+
+Art. abrogato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
+
+12)
+
+Art. abrogato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
+
+13)
+
+Cpv. modificato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
+
+14)
+
+Art. abrogato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
+
+15)
+
+Cpv. modificato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
+
+16)
+
+Art. abrogato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
+
+17)
+
+Art. abrogato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
+
+18)
+
+Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 18.
+
+19)
+
+Cpv. modificato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
+
+20)
+
+Art. modificato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
+
+21)
 
 Entrata in vigore: 8 novembre 2002 - BU 2002, 315.
