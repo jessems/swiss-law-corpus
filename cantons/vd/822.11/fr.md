@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "822.11"
 title: "LOI sur l'emploi"
 lang: "fr"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/107056/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/107108/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20296"
 format: "pdf"
 ---
 
-Adopté le 05.07.2005, entrée en vigueur le 01.01.2006 - Etat au 01.09.2007 (en vigueur)
+Adopté le 05.07.2005, entrée en vigueur le 01.01.2006 - Etat au 01.11.2008 (en vigueur)
 
 LOI
 sur l'emploi
@@ -37,7 +37,7 @@ vu la loi fédérale du 28 septembre 1956 permettant d'étendre le champ d'appli
 (LECCT) K
 vu l'ordonnance du 6 octobre 1986 limitant le nombre des étrangers (OLE) Let l'ordonnance du 22 mai 2002 sur
 l'introduction progressive de la libre circulation des personnes (OLCP) M
-vu la loi f¿dérale du 8 octobre 1999 sur les conditions minimales de travail et de salaire applicables aux travailleurs
+vu la loi fédérale du 8 octobre 1999 sur les conditions minimales de travail et de salaire applicables aux travailleurs
 détachés en Suisse et sur les mesures d'accompagnement (loi sur les travailleurs détachés, LDET) N
 vu l'accord du 21 juin 1999 entre la Communauté européenne et ses Etats membres, d'une part, et la Confédération suisse,
 d'autre part, sur la libre circulation des personnes (accord sur la libre circulation des personnes, ALCP) Oet l'accord
@@ -56,48 +56,71 @@ Chapitre I
 But et champ d'application de la loi
 
 Art. 1
-But
+But 5, 6
 1
 La présente loi s'inscrit dans une politique globale visant à créer des conditions-cadres favorisant l'emploi et un marché du
 travail équilibré.
 2
 
 Elle a pour but de :
-a. renforcer la collaboration entre l'Etat et les partenaires sociaux;
-b. prévenir et combattre le chômage;
-c. encourager l'insertion professionnelle des demandeurs d'emploi;
-d. contribuer à la protection des travailleurs;
-e. mettre en oeuvre des mesures d'accompagnement à la libre circulation des personnes;
-f. lutter contre le travail illicite.
+a.
+b.
+c.
+d.
+e.
+f.
+
+renforcer la collaboration entre l'Etat et les partenaires sociaux ;
+prévenir et combattre le chômage ;
+encourager l'insertion professionnelle des demandeurs d'emploi ;
+contribuer à la protection des travailleurs ;
+mettre en oeuvre des mesures d'accompagnement à la libre circulation des personnes ;
+mettre en oeuvre les mesures de lutte contre le travail au noir.
+
+Art. 2
+Champ d'application matériel 6
+1
+La présente loi règle et assure l'exécution dans le canton des législations et dispositions fédérales relatives :
+a.
+b.
+c.
+d.
+e.
+f.
+
+au service de l'emploi et à la location de services ;
+à l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité ;
+à la procédure en matière de licenciements collectifs ;
+à la protection des travailleurs ;
+à l'examen de l'admission à une activité lucrative des personnes étrangères en provenance d'Etats qui ne
+sont pas partie à un accord bilatéral de libre circulation des personnes ;
+aux conditions minimales de travail et de salaire applicables aux travailleurs et travailleuses détachés en
+Suisse et aux mesures d'accompagnement à la libre circulation des personnes ;
 
 822.11
+2
 
 L.emploi
 
-Art. 2
-Champ d'application matériel
-1
-La présente loi règle et assure l'exécution dans le canton des législations et dispositions fédérales relatives :
-– au service de l'emploi et à la location de services;
-– à l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité;
-– à la procédure en matière de licenciements collectifs;
-– à la protection des travailleurs;
-– à l'examen de l'admission à une activité lucrative des personnes étrangères en provenance d'Etats qui ne sont pas partie à
-un accord bilatéral de libre circulation des personnes;
-– aux conditions minimales de travail et de salaire applicables aux travailleurs et travailleuses détachés en Suisse et aux
-mesures d'accompagnement à la libre circulation des personnes.
-2
-
+g. à la lutte contre le travail au noir.
 Elle institue des mesures cantonales relatives :
-– à l'insertion professionnelle, conformément au revenu d'insertion (ci-après : RI) prévu par la loi du 2 décembre 2003 sur
-l'action sociale vaudoise (ci-après : LASV) A;
-– à la lutte contre le travail illicite.
+–
+–
+
+à l'insertion professionnelle, conformément au revenu d'insertion (ci-après : RI) prévu par la loi
+du 2 décembre 2003 sur l'action sociale vaudoise (ci-après : LASV) A;
+...
+
+3
+
+Elle prévoit la possibilité pour le Conseil d'Etat de signer des conventions avec des tiers, en particulier avec les partenaires
+sociaux.
 Art. 3
 Champ d'application personnel
 1
 La présente loi s'applique :
-a. aux demandeurs d'emploi et aux chômeurs qui résident dans le canton, ainsi qu'aux travailleurs exerçant une activité,
-régulière ou temporaire, dans le canton;
+a. aux demandeurs d'emploi et aux chômeurs qui résident dans le canton, ainsi qu'aux travailleurs exerçant une
+activité, régulière ou temporaire, dans le canton;
 b. aux entreprises ou aux employeurs :
 – exerçant une activité régulière ou temporaire dans le canton et/ou
 – ayant leur domicile, leur siège, une succursale ou un établissement dans le canton.
@@ -137,17 +160,41 @@ son Président.
 Un règlement du Conseil d'Etat fixe l'organisation et le fonctionnement de la Commission.
 
 Art. 7
-Compétences de la Commission cantonale tripartite pour l'emploi
+Compétences de la Commission cantonale tripartite pour l'emploi 6
 1
 La Commission cantonale tripartite pour l'emploi fait des propositions au Conseil d'Etat sur toutes les questions liées au
 marché du travail et à la politique de l'emploi, notamment :
-a. les mesures visant à la création d'emplois;
-b. la gestion du chômage, ainsi que la prise en charge et la réinsertion des chômeurs en fin de droit;
-c. la protection des travailleurs;
-d. la gestion de la main-d'oeuvre étrangère;
-e. les mesures d'accompagnement à la libre circulation des personnes;
-f. la politique de lutte contre le travail illicite;
-g. la lutte contre toute forme de discriminations dans le domaine de l'emploi.
+a.
+b.
+c.
+d.
+e.
+f.
+g.
+
+les mesures visant à la création d'emplois ;
+la gestion du chômage, ainsi que la prise en charge et la réinsertion des chômeurs en fin de droit ;
+la protection des travailleurs ;
+la gestion de la main-d'oeuvre étrangère ;
+les mesures d'accompagnement à la libre circulation des personnes ;
+la lutte contre le travail au noir ;
+la lutte contre toute forme de discriminations dans le domaine de l'emploi.
+
+Chapitre III
+
+Base de données informatique 6
+
+Art. 7a
+Base de données informatique 6
+1
+Le Service gère une base de données unique pour tout le canton lui permettant d'assurer de manière efficace les tâches qui
+lui incombent en vertu de la présente loi.
+2
+
+La législation en matière de protection des données Aest réservée. Le règlement d'application Bfixe des règles relatives à la
+constitution, au contenu et aux conditions d'utilisation de la base de données.
+
+Protection des travailleurs
 
 TITRE II
 
@@ -157,15 +204,12 @@ Chapitre I
 
 Placement privé et location de services
 
+822.11
+
 Art. 8
 Compétences du Service en matière de placement privé et location de services
 1
 Le Service est l'autorité compétente en matière de placement privé et de location de services au sens de la LSE A.
-
-Protection des travailleurs
-
-822.11
-
 Art. 9
 Sûretés
 1
@@ -203,56 +247,78 @@ relatives au marché du travail et des caisses de chômage.
 
 Il assure en outre les tâches suivantes :
 a. gérer et surveiller les ORP;
-b. coordonner et approuver les actions des ORP et établir les directives nécessaires. A cet effet, il peut en tout temps
-demander tout document ou information nécessaire;
+b. coordonner et approuver les actions des ORP et établir les directives nécessaires. A cet effet, il peut en tout
+temps demander tout document ou information nécessaire;
 c. veiller à la sélection, à la formation et au perfectionnement des collaborateurs des ORP;
 d. veiller à instaurer une collaboration efficace notamment :
 – entre les organes compétents en matière de placement et d'assurance-chômage;
-– avec les associations d'employeurs et de travailleurs ainsi qu'avec d'autres organisations professionnelles et
-spécialisées s'occupant de formation, d'insertion professionnelle et de placement;
+– avec les associations d'employeurs et de travailleurs ainsi qu'avec d'autres organisations professionnelles
+et spécialisées s'occupant de formation, d'insertion professionnelle et de placement;
 – avec les entreprises pratiquant le placement privé;
 e. encourager et développer la collaboration inter-institutionnelle avec les services, offices, institutions privées ou
-publiques, dans le but de favoriser, par la mise en réseau des compétences, l'intégration professionnelle des demandeurs
-d'emploi;
-f. réunir et analyser des informations permettant d'identifier, de définir et d'évaluer les besoins actuels et futurs des
-demandeurs d'emploi et des entreprises, aux fins d'adapter la politique cantonale de l'emploi à la situation structurelle et
-conjoncturelle du marché de l'emploi.
+publiques, dans le but de favoriser, par la mise en réseau des compétences, l'intégration professionnelle des
+demandeurs d'emploi;
+f. réunir et analyser des informations permettant d'identifier, de définir et d'évaluer les besoins actuels et futurs
+des demandeurs d'emploi et des entreprises, aux fins d'adapter la politique cantonale de l'emploi à la situation
+structurelle et conjoncturelle du marché de l'emploi.
+
 Art. 13
-ORP
+ORP 6
 1
 Les ORP sont à la disposition des personnes qui recherchent un emploi et des entreprises qui souhaitent engager des
 collaborateurs.
 2
 
 Ils exercent les compétences suivantes conformément à la LACI A:
-a. conseiller et placer les chômeurs;
-b. déterminer le caractère convenable des emplois proposés;
-c. décider de l'octroi de mesures relatives au marché du travail;
-d. vérifier l'aptitude des chômeurs à être placés;
-e. exécuter les prescriptions de contrôle édictées par le Conseil fédéral;
-f. suspendre l'exercice du droit à l'indemnité dans les cas prévus à l'article 30, alinéas 2 et 4 LACI.
+a.
+b.
+c.
+d.
+e.
+f.
+
 3
 
+conseiller et placer les chômeurs ;
+déterminer le caractère convenable des emplois proposés ;
+décider de l'octroi de mesures relatives au marché du travail ;
+vérifier l'aptitude des chômeurs à être placés et transmettre au Service, pour examen et décision, les cas dans
+lesquels l'aptitude au placement n'est pas clairement établie ;
+exécuter les prescriptions de contrôle édictées par le Conseil fédéral ;
+suspendre l'exercice du droit à l'indemnité dans les cas prévus à l'article 30, alinéas 2 et 4 LACI.
+
 Les ORP assurent en outre les tâches suivantes :
-a. gérer, dans le canton, les inscriptions, mutations et radiations des demandeurs d'emploi et des places vacantes dans le
-système électronique d'information de la Confédération;
-b. exécuter les mesures cantonales d'insertion professionnelle au sens du chapitre 3 du présent titre;
-c. collaborer, dans le cadre de l'application du revenu d'insertion, avec les organes compétents définis à l'article 5 de la
-LASV B;
-d. entretenir des contacts réguliers avec les entreprises de la région;
-e. enregistrer et s'efforcer de pourvoir les places vacantes qui leur sont annoncées;
-f. travailler en étroite collaboration avec les instances régionales poursuivant des buts parallèles, notamment avec les
-entreprises pratiquant le placement privé liées par convention avec le Service.
-Art. 14
-Organisation des ORP
-1
-Le Conseil d'Etat fixe le nombre et la situation des ORP après consultation des associations reconnues de communes
-vaudoises et des commissions tripartites concernées.
+a.
+b.
+
+gérer, dans le canton, les inscriptions, mutations et radiations des demandeurs d'emploi et des places vacantes
+dans le système électronique d'information de la Confédération ;
+assurer la prise en charge des demandeurs d'emploi au bénéfice du RI et, dans ce cadre, rendre les décisions
+sanctionnant les bénéficiaires qui ne respectent pas leurs devoirs octroyer les mesures cantonales d'insertion
+professionnelle au sens du chapitre III du présent titre ;
 
 822.11
 
 L.emploi
 
+c.
+
+collaborer, dans le cadre de l'application du revenu d'insertion, avec les organes compétents définis à
+l'article 5 de la LASV B;
+entretenir des contacts réguliers avec les entreprises de la région ;
+enregistrer et s'efforcer de pourvoir les places vacantes qui leur sont annoncées ;
+travailler en étroite collaboration avec les instances régionales poursuivant des buts parallèles, notamment avec
+les entreprises pratiquant le placement privé liées par convention avec le Service.
+
+d.
+e.
+f.
+
+Art. 14
+Organisation des ORP
+1
+Le Conseil d'Etat fixe le nombre et la situation des ORP après consultation des associations reconnues de communes
+vaudoises et des commissions tripartites concernées.
 2
 
 Les collaborateurs des ORP sont administrativement rattachés au Service. Ils sont soumis à la loi sur le personnel
@@ -302,12 +368,14 @@ L'Etat de Vaud gère un fonds de lutte contre le chômage.
 2
 
 Le capital et les revenus de celui-ci sont affectés, sur décision du Conseil d'Etat, au financement et au cofinancement :
-a. de projets de recherche relatifs au marché de l'emploi ou aux mesures de réinsertion professionnelle organisées par le
-canton;
-b. de mesures spécifiques en faveur de certaines catégories de chômeurs, notamment celle des chômeurs en fin de droit;
+a. de projets de recherche relatifs au marché de l'emploi ou aux mesures de réinsertion professionnelle organisées
+par le canton;
+b. de mesures spécifiques en faveur de certaines catégories de chômeurs, notamment celle des chômeurs en fin de
+droit;
 c. de projets de collaboration interinstitutionnelle pour favoriser la réinsertion des demandeurs d'emploi;
 d. de dommages causés par les autorités d'exécution de la LACI Aet mis à charge du canton;
 e. de tout projet ou objet lié au marché du travail.
+
 Art. 19
 Alimentation du fonds
 1
@@ -318,8 +386,7 @@ c. par les dons et les legs.
 
 Chapitre III
 
-CHAPITRE III Revenu d'insertion (ci-après : RI) - Mesures cantonales d'insertion
-professionnelle
+Revenu d'insertion (ci-après : RI) - Insertion professionnelle 6
 
 SECTION I
 
@@ -330,6 +397,11 @@ Autorités compétentes
 1
 Le département en charge de l'aide sociale et le Service sont respectivement compétents pour l'insertion sociale et
 professionnelle des bénéficiaires du RI.
+
+Protection des travailleurs
+
+822.11
+
 Art. 21
 Attributions du Service
 1
@@ -337,9 +409,10 @@ Le Service est compétent en matière d'insertion professionnelle des bénéfici
 2
 
 Il organise :
-a. la prise en charge des demandeurs d'emploi aptes au placement et au bénéfice du RI, pour toutes les questions liées à
-l'emploi conformément aux chapitres 1 et 2 du présent titre;
+a. la prise en charge des demandeurs d'emploi aptes au placement et au bénéfice du RI, pour toutes les questions
+liées à l'emploi conformément aux chapitres 1 et 2 du présent titre;
 b. les mesures cantonales d'insertion professionnelle.
+
 Art. 22
 Collaboration des services
 1
@@ -348,10 +421,6 @@ professionnelle dans leur domaine respectif.
 2
 
 Ils organisent la collaboration entre les organes d'application.
-
-Protection des travailleurs
-
-822.11
 
 Art. 23
 Communication et renseignements
@@ -363,16 +432,44 @@ b. les données relatives au RI;
 c. les conclusions du bilan professionnel, du bilan social et de la stratégie d'insertion;
 d. les données relatives aux mesures d'insertion professionnelle et sociale;
 e. les données relatives aux sanctions.
+Art. 23a
+Devoirs des bénéficiaires RI 6
+1
+Les demandeurs d'emploi au bénéfice du RI doivent, avec l'assistance de leur ORP, tout mettre en oeuvre pour favoriser
+leur retour à l'emploi. En leur qualité de demandeurs d'emploi, ils sont soumis aux mêmes devoirs que les demandeurs
+d'emploi pris en charge par la LACI A.
+2
+
+En particulier, il leur incombe d'effectuer des recherches d'emploi et d'en apporter la preuve. Ils sont tenus d'accepter tout
+emploi convenable qui leur est proposé et, lorsque l'ORP le leur enjoint, ils ont l'obligation de :
+a.
+b.
+c.
+
+participer aux mesures d'insertion professionnelle qui leur sont octroyées ;
+participer aux entretiens de conseil et de contrôle, ainsi qu'aux réunions d'information ;
+fournir les renseignements et documents permettant de juger s'ils sont aptes au placement ou si le travail
+proposé est convenable.
+
+Art. 23b
+Sanctions 6
+1
+Le non-respect par les bénéficiaires de leurs devoirs dans le cadre de leur prise en charge par l'ORP est sanctionné par une
+réduction des prestations financières au sens de la LASV A.
 
 SECTION II
 
 MESURES CANTONALES D'INSERTION PROFESSIONNELLE
 
 Art. 24
-Buts
+Buts 6
 1
 Les mesures cantonales d'insertion professionnelle visent à améliorer l'aptitude au placement des demandeurs d'emploi et
 à favoriser le retour en emploi par des activités qualifiantes servant la concrétisation d'un projet professionnel réaliste.
+2
+
+Elles sont octroyées selon les mêmes critères que les mesures du marché du travail prévues par la LACI A.
+
 Art. 25
 Ayants droit
 1
@@ -387,13 +484,17 @@ f. ne peuvent pas être assignés à un emploi convenable;
 g. sont aptes au placement;
 h. se conforment aux prescriptions de contrôle des offices régionaux de placement.
 2
+3
 
 Les conditions spécifiques liées à chaque mesure demeurent réservées.
 
-3
-
 Le règlement Cpeut prévoir l'octroi de mesures d'insertion professionnelle à des personnes qui ne bénéficient pas de la
 prestation financière du RI, lorsque l'intérêt de ces personnes et leur insertion rapide l'exigent.
+
+822.11
+
+L.emploi
+
 Art. 26
 Mesures cantonales d'insertion professionnelle
 1
@@ -451,10 +552,6 @@ travailleur peut prétendre au terme de sa mise au courant. Le règlement Afixe 
 
 Les allocations sont versées pour six mois au plus.
 
-822.11
-
-L.emploi
-
 3
 
 Les allocations sont versées par l'intermédiaire de l'employeur, en complément du salaire convenu. L'employeur doit
@@ -485,33 +582,20 @@ Soutien à la prise d'activité indépendante 1
 1
 Les demandeurs d'emploi, qui souhaitent créer une entreprise, peuvent bénéficier d'un soutien à la prise d'activité
 indépendante par le biais :
-a. d'une formation adéquate;
-b. d'une allocation unique;
-c. d'une allocation unique;
-d. d'un suivi par l'ORP.
-Art. 32 1
+a.
+b.
+c.
 
-…
+d'une formation adéquate ;
+... ;
+d'un suivi par l'ORP.
 
 Sous-section V
+Art. 33 6
 
-Allocations cantonales à l'engagement
+... 6
 
-Art. 33
-Allocations cantonales à l'engagement
-1
-Les allocations cantonales à l'engagement visent à subventionner partiellement la part patronale des charges sociales
-lorsque le demandeur d'emploi remplit les conditions cumulatives suivantes :
-a. avoir 50 ans révolus;
-b. conclure un contrat de travail de durée indéterminée avec un employeur ayant son siège ou sa succursale dans le canton.
-2
-
-Le bénéficiaire présente la demande d'allocation à l'autorité compétente avant la prise d'emploi.
-
-3
-
-La subvention est dégressive et accordée sur une durée maximale de 3 ans. Le règlement Afixe les montants de la
-subvention.
+…
 
 Sous-section VI
 
@@ -522,6 +606,11 @@ Emplois d'insertion
 1
 Un emploi d'insertion peut être octroyé aux demandeurs d'emploi difficiles à placer afin de favoriser leur insertion
 professionnelle.
+
+Protection des travailleurs
+
+822.11
+
 2
 
 L'emploi d'insertion remplit les caractéristiques suivantes :
@@ -530,7 +619,9 @@ b. il ne doit pas faire concurrence à l'économie privée;
 c. il fait l'objet d'un contrat de travail de durée déterminée;
 d. il consiste en un emploi r¿munéré à plein temps; le règlement Apeut prévoir des exceptions;
 e. il peut inclure de la formation;
-f. il ne peut pas être suivi en parallèle à une autre mesure cantonale d'insertion professionnelle prévue par la présente loi.
+f. il ne peut pas être suivi en parallèle à une autre mesure cantonale d'insertion professionnelle prévue par la
+présente loi.
+
 3
 
 Le règlement détermine le salaire et la durée de l'emploi d'insertion.
@@ -539,7 +630,8 @@ Art. 35
 Ayants droit
 1
 L'emploi d'insertion est accordé au demandeur d'emploi :
-a. si aucune autre mesure cantonale visée aux articles 26 et ss n'apparaît indiquée en vue de favoriser le retour en emploi et
+a. si aucune autre mesure cantonale visée aux articles 26 et ss n'apparaît indiquée en vue de favoriser le retour en
+emploi et
 b. s'il n'en a pas bénéficié au cours des 5 années précédentes.
 2
 
@@ -550,11 +642,7 @@ participer à un nouvel emploi d'insertion.
 En cas de détérioration conjoncturelle ou pénurie de mesures, le Conseil d'Etat peut restreindre l'accès à un emploi
 d'insertion à certaines catégories de bénéficiaires.
 
-Protection des travailleurs
-
 SECTION III
-
-822.11
 
 SUPPRESSION DES MESURES CANTONALES D'INSERTION PROFESSIONNELLE
 
@@ -614,7 +702,10 @@ Contrôles
 Le Service peut effectuer les contrôles nécessaires pour vérifier la qualité des mesures organisées et le respect des
 prescriptions légales et contractuelles.
 
+822.11
 Chapitre V
+
+L.emploi
 
 Procédure en cas de licenciements
 
@@ -651,11 +742,6 @@ Service en charge de la protection des travailleurs
 1
 Le Service est l'autorité cantonale compétente en matière de protection des travailleurs. Il exerce les compétences
 mentionnées ci-après.
-
-822.11
-
-L.emploi
-
 Art. 45
 Inspection du travail de la commune de Lausanne
 1
@@ -694,15 +780,15 @@ domaines suivants :
 – protection de la santé;
 – approbation de plans et autorisation d'exploiter;
 – durée du travail et du repos;
-– dispositions de protection relatives notamment aux jeunes travailleurs, aux femmes enceintes et aux mères qui allaitent,
-ainsi qu'aux travailleurs ayant des responsabilités familiales;
+– dispositions de protection relatives notamment aux jeunes travailleurs, aux femmes enceintes et aux mères qui
+allaitent, ainsi qu'aux travailleurs ayant des responsabilités familiales;
 – règlement d'entreprise.
 3
 
 Il peut prescrire toutes les mesures de protection de la santé dont l'expérience a démontré la nécessité, que l'état de la
 technique permet d'appliquer et qui sont adaptées aux conditions d'exploitation de l'entreprise.
 Art. 47
-Jours fériés 2
+Jours fériés 4
 1
 Les jours fériés assimilés aux dimanches au sens de la LTr Asont : le Nouvel-An, le 2 janvier, le Vendredi-Saint, le lundi
 de Pâques, l'Ascension, le lundi de Pentecôte, le 1er août, le lundi du Jeûne fédéral et Noël.
@@ -710,16 +796,15 @@ de Pâques, l'Ascension, le lundi de Pentecôte, le 1er août, le lundi du Jeûn
 
 Les conventions collectives de travail et les contrats-types de travail peuvent introduire des jours de congé
 supplémentaires aux jours fériés susmentionnés."
-Art. 48
-Protection des jeunes travailleurs
-1
-L'occupation des jeunes gens de moins de 15 ans est en principe interdite. Le Service est compétent pour délivrer une
-autorisation si une des exceptions prévues par le droit fédéral est réalisée.
-2
 
-Dans la mesure où les exigences du droit fédéral sont respectées, les courses et travaux légers ainsi que les stages de
-préparation au choix d'une profession, au sens des articles 52 à 54 OLT1 A, sont licites et ne sont pas soumis au régime de
-l'autorisation.
+Protection des travailleurs
+
+Art. 48 6
+
+822.11
+
+…
+
 Art. 49
 Approbation des plans et examen des plans
 1
@@ -742,11 +827,7 @@ demande d'autorisation d'exploiter lui est adressée par l'intermédiaire de l'e
 Il peut, à la demande d'une commune ou s'il l'estime nécessaire en vertu des circonstances, délivrer une attestation de
 conformité des locaux aux autres entreprises occupant au moins un travailleur.
 
-Protection des travailleurs
-
 SECTION III
-
-822.11
 
 LOI FÉDÉRALE SUR L'ASSURANCE-ACCIDENTS (LAA) - SÉCURITÉ AU TRAVAIL
 
@@ -823,6 +904,10 @@ légales et réglementaires notamment en matière d'hygiène, de salubrité, de 
 
 Le règlement Aprécise différentes normes à respecter en la matière.
 
+822.11
+
+L.emploi
+
 Art. 56
 Autorisation
 1
@@ -852,10 +937,7 @@ Le Service est l'autorité cantonale d'exécution de la LTrD Aet de son ordonnan
 Il est en outre l'autorité compétente chargée d'exécuter les activités qui lui sont dévolues en vertu de l'arrêté fédéral
 tendant à encourager le travail à domicile Cet de son ordonnance d'exécution D.
 
-822.11
 SECTION IX
-
-L.emploi
 
 DURÉE DU TRAVAIL ET DU REPOS DES CONDUCTEURS PROFESSIONNELS DE VÉHICULES
 AUTOMOBILES
@@ -869,19 +951,9 @@ du repos des conducteurs professionnels de véhicules automobiles (OTR1 Aet OTR2
 
 La loi vaudoise sur la circulation routière (LVCR) Cet son règlement d'application (RLVCR) Dsont réservés.
 
-SECTION X
+SECTION X 6
 
-BASE DE DONNÉES INFORMATIQUE
-
-Art. 60
-Base de données informatique
-1
-Le Service gère une base de données unique pour tout le canton lui permettant d'assurer de manière efficace les tâches qui
-lui incombent en vertu des dispositions sur la protection des travailleurs.
-2
-
-La législation en matière de protection des données est réservée. Le règlement d'application Afixe des règles relatives à la
-constitution, au contenu et aux conditions d'utilisation de la base de données.
+…
 
 SECTION XI
 
@@ -903,8 +975,8 @@ Extension des conventions collectives de travail
 1
 Le Conseil d'Etat, sous réserve de l'approbation fédérale, est l'autorité compétente pour :
 a. prononcer l'extension du champ d'application de la convention collective de travail;
-b. fixer le champ d'application quant au territoire, à la profession et aux entreprises, ainsi que la date d'entrée en vigueur et
-la durée de validité;
+b. fixer le champ d'application quant au territoire, à la profession et aux entreprises, ainsi que la date d'entrée en
+vigueur et la durée de validité;
 c. prononcer les modifications des clauses étendues et l'extension de nouvelles clauses;
 d. proroger, remettre en vigueur ou abroger les décisions d'extension;
 e. publier la décision dans la feuille officielle du canton.
@@ -931,23 +1003,29 @@ MAIN-D'OEUVRE ÉTRANGÈRE
 
 Chapitre I
 
-Exécution de l'OLE et de l'OLCP
+Exécution de la LEtr et de l'OLCP 6
 
 Art. 64
-Compétences du Service en matière d'OLE
+Compétences du Service en matière de LEtr 6
 1
-Le Service participe à l'exécution de l'ordonnance limitant le nombre des étrangers (OLE) A. A ce titre, il est compétent
-pour :
-a. préaviser ou décider, après examen des demandes déposées par les entreprises ou les travailleurs étrangers, de l'octroi
-d'une autorisation d'exercer une activité lucrative salariée ou indépendante, des changements de place, d'emploi ou de
-canton, ainsi que de la délivrance d'assentiments;
-b. contrôler la conformité des conditions d'emploi prévues dans les contrats de travail présentés à l'appui des demandes, au
-regard des normes des conventions collectives de travail, des contrats-types de travail et des usages professionnels et
-locaux, ainsi que du principe de la priorité de la main-d'oeuvre résidente.
+Le Service est l'autorité du marché du travail au sens de la LEtr A. A ce titre, il est notamment compétent pour :
+a.
+
+préaviser ou décider, après examen des demandes déposées par les entreprises ou les travailleurs étrangers,
 
 Protection des travailleurs
 
+b.
+c.
+
 822.11
+
+de l'octroi d'une autorisation d'exercer une activité lucrative salariée ou indépendante, ainsi que des
+changements d'emploi ou de canton ;
+contrôler la conformité des conditions d'emploi prévues dans les contrats de travail présentés à l'appui des
+demandes, au regard des normes des conventions collectives de travail, des contrats-types de travail et des
+usages professionnels et locaux, ainsi que du principe de la priorité de la main-d'oeuvre résidente ;
+décider si une activité doit être considérée comme lucrative.
 
 Art. 65
 Compétences du Service en matière d'OLCP
@@ -955,11 +1033,11 @@ Compétences du Service en matière d'OLCP
 Le Service participe à l'exécution de l'ordonnance sur l'introduction progressive de la libre circulation des personnes entre
 la Confédération suisse et la Communauté européenne et ses Etats membres, ainsi que les Etats membres de l'Association
 européenne de libre-échange (OLCP) A. A ce titre, il est compétent pour :
-a. examiner les demandes d'autorisation de plus de 90 jours formées par les prestataires de services. A cet effet, il vérifie
-leur conformité au regard des principes de priorité indigène et de respect des usages professionnels et locaux et rend les
-décisions nécessaires;
-b. appliquer les mesures transitoires prévues aux citoyens de l'Union européenne qui souhaitent l'autorisation d'exercer une
-activité lucrative dans le canton;
+a. examiner les demandes d'autorisation de plus de 90 jours formées par les prestataires de services. A cet effet, il
+vérifie leur conformité au regard des principes de priorité indigène et de respect des usages professionnels et
+locaux et rend les décisions nécessaires;
+b. appliquer les mesures transitoires prévues aux citoyens de l'Union européenne qui souhaitent l'autorisation
+d'exercer une activité lucrative dans le canton;
 c. recevoir et traiter les annonces de prise d'une activité limitée à trois mois par année civile.
 Art. 66
 Base de données informatique
@@ -1005,145 +1083,109 @@ commissions paritaires instituées ou aux partenaires sociaux parties à une con
 
 TITRE V
 
-TRAVAIL ILLICITE
+LUTTE CONTRE LE TRAVAIL AU NOIR 6
 
 Chapitre I
 
-Dispositions générales
+... 6
 
 Art. 72
-But
 1
-Le Conseil d'Etat instaure des mesures visant à lutter contre le travail illicite dans le but d'améliorer la prévention, de
-renforcer les mécanismes de contrôles et de sanctions.
+…
 2
 
-Le Service met en oeuvre ces mesures. Pour ce faire, il coordonne ses activités avec les différentes instances de contrôle,
-notamment les services de l'Etat, les commissions paritaires et les assurances sociales.
-3
+Organe de contrôle 6
 
-L'article 60, relatif à la base de données informatique gérée par le Service, est également applicable à la lutte contre le
-travail illicite.
-Art. 73
-Définition du travail illicite
-1
-Est considérée comme illicite toute activité salariée ou indépendante exercée en violation des prescriptions légales.
+Le Service est l'organe de contrôle cantonal compétent au sens de la LTN A.
 
 822.11
 
 L.emploi
 
-2
+3
 
-On entend notamment par travail illicite :
-a. l'emploi de travailleurs étrangers en violation des dispositions du droit des étrangers;
-b. l'emploi de travailleurs non déclarés aux assurances sociales obligatoires;
-c. l'activité non déclarée déployée par des travailleurs qui bénéficient de prestations de l'assurance-chômage, d'une autre
-assurance sociale ou d'une assurance privée et l'occupation de tels travailleurs par un employeur qui connaît ou aurait dû
-connaître ce fait;
-d. les travaux exécutés par des travailleurs en violation d'une convention collective, notamment durant leur temps libre;
-e. les travaux exécutés dans le cadre d'un rapport de travail dont la dénomination impropre a pour effet d'éluder les
-dispositions légales pertinentes (faux indépendants);
-f. l'emploi de travailleurs non déclarés aux autorités fiscales en violation d'une obligation de déclarer;
-g. les travaux exécutés par des travailleurs qui ne déclarent pas le salaire qui en résulte aux autorités fiscales;
-h. les travaux exécutés à titre onéreux et dont la contre-prestation pécuniaire n'apparaît pas dans la comptabilité.
-Art. 74
-Plan de lutte contre le travail illicite
-1
-Sur préavis de la Commission cantonale tripartite pour l'emploi, le Conseil d'Etat adopte périodiquement un plan de lutte
-contre le travail illicite.
-2
+…
 
-Ce plan fixe les actions de prévention, d'information et de contrôle, ainsi que, pour chacun de ces thèmes, les priorités, les
-moyens et les objectifs.
+Art. 73 6
+
+…
+
+Art. 74 6
+
+…
+
+... 6
 
 Chapitre II
 
-Exécution
-
 Art. 75
-Compétences des personnes chargées des contrôles
+Exécution des contrôles 6
 1
-Les personnes chargées des contrôles peuvent en particulier :
-a. pénétrer à tout moment dans une entreprise ou dans tout autre lieu de travail;
-b. exiger les renseignements nécessaires des employeurs et des travailleurs;
-c. consulter ou copier les documents nécessaires, et, exceptionnellement, les emporter, à condition que les personnes
-concernées en aient reçu une copie ou aient donné leur accord;
-d. contrôler l'identité des travailleurs;
-e. contrôler les permis de séjour et de travail.
+Les contrôles sont exécutés conformément à la LTN A.
 2
 
-Les contrôles peuvent être effectués d'office ou sur dénonciation.
+…
 
 3
 
-Si l'exécution des contrôles prévus l'exige, les personnes chargées des contrôles peuvent se faire assister par la police.
+…
 
 4
 
 Si les spécificités du cas le requièrent, il peut être fait appel aux services d'experts extérieurs.
 
-Art. 76
-Obligations des personnes contrôlées
-1
-Les personnes contrôlées sont tenues de fournir aux personnes chargées du contrôle les documents et renseignements
-nécessaires. Au surplus, elles doivent leur permettre de pénétrer librement et à tout moment dans l'entreprise ou dans tout
-autre lieu de travail.
-Art. 77
-Rapport
-1
-Les personnes chargées des contrôles consignent les constatations relatives au travail illicite dans un rapport.
+Art. 76 6
+
+…
+
+Art. 77 6
+
+…
 
 Chapitre III
+Art. 78 6
 
-Mesures et poursuite des infractions
+... 6
 
-Art. 78
-Compétences du Service en matière de mesures et de poursuite des infractions
-1
-Suite au contrôle, le Service prend notamment les mesures suivantes :
-a. transmettre le rapport aux autorités administratives et judiciaires compétentes et, le cas échéant, aux commissions
-paritaires compétentes pour instruire et statuer sur les infractions constatées lors du contrôle;
-b. transmettre une copie du rapport aux employeurs et entreprises contrôlés.
+…
+
 Art. 79
-Recouvrement des frais de contrôle
+Emoluments 6
 1
-En cas de constatation de travail illicite au sens de la présente loi, le Service peut, par voie de décision, mettre les frais
-occasionnés, y compris les honoraires d'experts extérieurs, à la charge des employeurs, travailleurs et entreprises contrôlés.
+Les émoluments prévus par la LTN A et son ordonnance d'application B, y compris les honoraires d'experts extérieurs, sont
+mis à la charge des personnes physiques ou morales contrevenantes par voie de décision.
 2
 
-La décision entrée en force est assimilée à un jugement exécutoire au sens de l'article 80 de la loi sur la poursuite pour
-dettes et la faillite (LP) A.
+…
+
 Art. 80
-Poursuite des infractions par les autorités administratives ou judiciaires
 1
-Les autorités administratives ou judiciaires prononcent les sanctions ou mesures administratives selon les dispositions
-applicables au domaine concerné.
+…
+
+Obligation des autorités administratives et judiciaires 6
+
 2
 
-Elles informent le Service de leurs décisions et jugements entrés en force.
+Les autorités administratives ou judiciaires, qui prononcent les sanctions ou mesures administratives selon les dispositions
+applicables au domaine concerné, informent le Service de leurs décisions et jugements entrés en force.
 
-Protection des travailleurs
+TITRE VBIS
 
-Chapitre IV
-
-822.11
-
-Collaboration
+COLLABORATION AVEC DES TIERS 6
 
 Art. 81
-Principe
+Collaboration 6
 1
-Le Conseil d'Etat collabore avec les partenaires sociaux ou d'autres organismes ayant un intérêt à lutter contre le travail
-illicite, notamment en concluant avec eux des conventions en la matière.
+Le Conseil d'Etat collabore avec les partenaires sociaux ou d'autres organismes souhaitant contribuer à un meilleur
+équilibre et un meilleur contrôle du marché du travail. Il peut conclure des conventions avec eux.
 2
 
 La convention détermine notamment le champ d'application des contrôles et les compétences des parties signataires, ainsi
-que le mode de financement. Elle prévoit la création d'une commission de surveillance.
+que le mode de financement. Elle prévoit la création d'une commission de surveillance, ainsi que les tâches qui lui sont
+attribuées.
 3
 
-Dans ce cadre, le Conseil d'Etat peut déléguer à la commission de surveillance la compétence de désigner les personnes
-chargées des contrôles, ainsi que l'exécution des articles 78 et 79 de la présente loi.
+…
 
 TITRE VI
 
@@ -1155,7 +1197,7 @@ Forme des décisions
 Les décisions des autorités chargées de l'application de la présente loi sont communiquées par écrit aux personnes et
 entreprises concernées. Elles sont motivées et indiquent les voies de droit.
 Art. 83
-Oppositions
+Procédure en matière d'assurances sociales 2, 5
 1
 Les décisions rendues par les ORP en application de la LACI Apeuvent faire l'objet d'une opposition auprès du Service
 dans les 30 jours dès notification.
@@ -1163,11 +1205,20 @@ dans les 30 jours dès notification.
 
 Les décisions rendues par le Service en application de la LAA Bpeuvent faire l'objet d'une opposition auprès du Service
 dans les 30 jours dès notification.
+3
+
+Les décisions sur opposition peuvent faire l'objet d'un recours au Tribunal des assurances.
+
 Art. 84
 Recours internes
 1
 Les décisions rendues en application du titre II, chapitre 3, de la présente loi peuvent faire l'objet d'un recours auprès du
 Service dans les 30 jours dès notification.
+
+Protection des travailleurs
+
+822.11
+
 2
 
 Les décisions rendues en application du titre III, chapitre 1, article 46 de la loi peuvent faire l'objet d'un recours auprès du
@@ -1177,26 +1228,28 @@ Département dans les 30 jours dès notification.
 La loi vaudoise sur la juridiction et la procédure administratives (LJPA) Aest applicable pour le surplus.
 
 Art. 85
-Recours externes
+Recours externes 3, 6
 1
-Les décisions rendues en application de la LSE {A}, de la LTr {B}, de la LTrD {C}, de la LSEE {D}et des dispositions
+Les décisions rendues en application de la LSE A, de la LTr B, de la LTrD C, de la LTN D, de la LEtr E et des dispositions
 fédérales applicables en matière de mesures d'accompagnement (art. 67), ainsi que les décisions rendues sur recours par le
-Service en application du titre II, chapitre 3, de la présente loi, peuvent faire l'objet d'un recours auprès du Tribunal
-administratif du canton dans les 30 jours dès notification.
+Service en application du titre II, chapitre 3, de la présente loi, peuvent faire l'objet d'un recours auprès de la Cour de droit
+administratif et public du canton dans les 30 jours dès notification.
 2
 
-La loi vaudoise sur la juridiction et la procédure administratives (LJPA) Eest applicable pour le surplus.
+La loi vaudoise sur la juridiction et la procédure administratives (LJPA) G est applicable pour le surplus. Sont en outre
+réservées les législations spéciales applicables au domaine considéré, lorsqu'elles contiennent des dispositions spécifiques
+de procédure de recours devant l'autorité judiciaire.
 
 TITRE VII
 
 DISPOSITION PÉNALE
 
 Art. 86
-Disposition pénale
+Disposition pénale 6
 1
-Les infractions aux dispositions de la présente loi relatives au RI (mesures cantonales d'insertion professionnelle), au
-logement et au travail illicite sont passibles d'une amende de vingt mille francs au plus. Elles sont réprimées conformément
-à la loi cantonale sur les contraventions (LContr) A.
+Les infractions aux dispositions de la présente loi relatives au RI (Revenu d'insertion - Insertion professionnelle) et au
+logement sont passibles d'une amende de vingt mille francs au plus. Elles sont réprimées conformément à la loi cantonale
+sur les contraventions (LContr) A.
 2
 
 Demeurent réservées les sanctions prévues par les législations spécifiques.
@@ -1218,69 +1271,80 @@ Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publier
 lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 Entrée en vigeur : 01.01.2006
 
-Historique des modifications (LEmp)
+Tableau des modifications ( LEmp )
 
 822.11
 
 en vigueur
-Etat au 01.09.2007
-
-lien vers arborescence systématique
-actes liés
+Etat au 01.11.2008
 
 Loi sur l'emploi (LEmp)
-lien vers acte en vigueur
-
 du 05.07.2005
+EMPL :
+31.05.2005 am 812
+
+822.11-01
 
 (RA/FAO 05.08.2005)
 
-(RA/FAO 23.12.2005)
-
-Entrée en vigueur le 01.01.2006
-
-lien vers version 0
-
-EMPL :
+ev le 01.01.2006
 
 1er débat :
-
 2ème débat :
-
-3ème débat :
-
-31.05.2005 am 812 31.05.2005 am 906 pm 1049 14.06.2005 am 1386 pm 1424 28.06.2005 am 1765,
+31.05.2005 am 906 pm 1049 14.06.2005 am 1386 pm 1424 28.06.2005 am 1765,
 pm 1776
 
-(RA/FAO )
+modif. en
 
-822.11-
+(RA/FAO 10.11.2006)
 
+ev le 01.01.2007
+
+(RA/FAO 23.12.2005)
+3ème débat :
 05.07.2005 am 2046
 
-(RA/FAO )
+(RA/FAO 16.01.2007)
 
-lien vers version
+bloc le 03.10.2006
+EMPL :
+27.09.2006 am 4185
 
-Art.
-85
+1er débat :
+27.09.2006 am 4302,
+pm 4355
 
-Alinéa(s)
-1
-
-822.11-01
-lien vers version 1
+2ème débat :
+03.10.2006 am 4424
 
 Art.
 31
 32
 
+En vigueur le
+
+Etat
+Abrogation
+Abrogation
+
 Alinéa(s)
 1b
 
 822.11-02
-lien vers version 2
 
+modif. en
+
+(RA/FAO 29.06.2007)
+
+historique article
+historique article
+
+ev le 01.01.2008
+
+(RA/FAO 21.08.2007)
+
+bloc le 12.06.2007
+Actes liés
 Art.
 83
 83
@@ -1290,421 +1354,730 @@ t
 3
 
 822.11-03
-lien vers version 3
 
-Modification
+En vigueur le
 
-modif. en bloc le 03.10.2006
+modif. en
 
-Abrogation
-Abrogation
-
-modif. en bloc le 12.06.2007
-
+Etat
 Modification
 Introduction
 
-modif. en bloc le 17.06.2007
-
-lien vers article
-
-(RA/FAO 10.11.2006)
-
-historique article
-
-ev le 01.01.2007
-
-lien vers article
-lien vers article
-
 (RA/FAO 29.06.2007)
-lien vers texte FAO
 
 historique article
 historique article
 
 ev le 01.01.2008
 
-lien vers article
-lien vers article
+(RA/FAO 21.08.2007)
+
+bloc le 12.06.2007
+Actes liés
+Art.
+85
+
+Alinéa(s)
+1
+
+822.11-04
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
 
 (RA/FAO 09.03.2007)
-lien vers texte FAO
 
-(RA/FAO 16.01.2007)
-lien vers texte FAO
-
-(RA/FAO 21.08.2007)
-lien vers texte FAO
-
-historique article
 historique article
 
 ev le 01.09.2007
 
 (RA/FAO 21.08.2007)
-lien vers texte FAO
 
+bloc le 17.06.2007
+Actes liés
 Cette modification résulte d' une initiative législative acceptée en votation le 17 juin 2007.
-
 Art.
+Alinéa(s)
+En vigueur le
+Etat
+Modification
 47
 
-Alinéa(s)
-Modification
+822.11-05
 
-lien vers article
+modif. en
+
+(RA/FAO 20.05.2008)
 
 historique article
 
-822.11
+ev le 01.01.2009
+
+(RA/FAO 12.09.2008)
+
+bloc le 06.05.2008
+Actes liés
+Art.
+83
+
+Alinéa(s)
+3
+
+822.11-06
+
+En vigueur le
+
+modif. en
+
+Etat
+Abrogation
+
+(RA/FAO 15.07.2008)
+
+historique article
+
+ev le 01.11.2008
+
+(RA/FAO 31.10.2008)
+
+bloc le 01.07.2008
+Art.
+T1, C3
+T2, C3
+T2, C3, S2,
+Ss5
+T3, C1, S10
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+Introduction
+Modification
+Abrogation
+
+historique article
+historique article
+historique article
+
+Abrogation
+
+historique article
+
+T4, C1
+T5
+T5, C1
+T5, C2
+T5, C3
+T5bis
+1
+2
+2
+2
+7
+7a
+13
+23a
+23b
+24
+33
+48
+60
+64
+72
+72
+73
+74
+75
+75
+76
+77
+78
+79
+79
+80
+80
+81
+81
+85
+86
+
+2f
+1
+2b
+3
+1f
+2 d,3 b
+
+2
+
+1 a,c
+t,2
+1,3
+
+1
+2-3
+
+1
+2
+1
+2
+1-2
+3
+1
+
+Modification
+Modification
+Abrogation
+Abrogation
+Abrogation
+Introduction
+Modification
+Modification
+Abrogation
+Introduction
+Modification
+Introduction
+Modification
+Introduction
+Introduction
+Introduction
+Abrogation
+Abrogation
+Abrogation
+Modification
+Modification
+Abrogation
+Abrogation
+Abrogation
+Modification
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Modification
+Abrogation
+Abrogation
+Modification
+Modification
+Abrogation
+Modification
+Modification
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
 
 Tableau des commentaires (LEmp)
+
+822.11
+
+en vigueur
 
 lien vers acte en vigueur
 
 Loi sur l'emploi (LEmp)
 du 05.07.2005
 Préambule
-Comm. A :
-Comm. B :
-Comm. C :
-Comm. D :
-Comm. E :
-Comm. F :
-Comm. G :
-Comm. H :
-Comm. I :
-Comm. J :
-Comm. K :
-Comm. L :
-Comm. M :
-Comm. N :
-Comm. O :
-Comm. P :
-Comm. Q :
+Comm. A : Loi fédérale du 06.10.1989 sur le service de l’emploi et la location de services (RS 823.11)
+Comm. B : Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas
+d’insolvabilité (RS 837.0)
+Comm. C : Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+Comm. D : Loi fédérale du 13.03.1964 sur le travail dans l’industrie, l’artisanat et le commerce (RS 822.11)
+Comm. E : Loi fédérale du 20.03.1981 sur l'assurance-accidents (RS 832.20)
+Comm. F : Loi fédérale du 19.03.1976 sur la sécurité d’installations et d’appareils techniques (RS 819.1)
+Comm. G : Ordonnance du 19.06.1995 sur la durée du travail et du repos des conducteurs professionnels
+de véhicules automobiles (RS 822.221)
+Comm. H : Ordonnance du 06.05.1981 sur la durée du travail et du repos des conducteurs professionnels
+de véhicules légers aﬀectés au transport de personnes et de voitures de tourisme lourdes (RS
+822.222)
+Comm. I : Loi fédérale du 20.03.1981 sur le travail à domicile (RS 822.31)
+Comm. J : Arrêté fédéral du 12.02.1949 tendant à encourager le travail à domicile (RS 822.32)
+Comm. K : Loi fédérale du 28.09.1956 permettant d’étendre le champ d’application de la convention
+collective de travail (RS 221.215.311)
+Comm. L : Ordonnance du 06.10.1986 limitant le nombre des étrangers (RS 823.21)
+Comm. M : Ordonnance du 22.05.2002 sur l’introduction progressive de la libre circulation des personnes
+entre, d’une part, la Confédération suisse et, d’autre part, la Communauté européenne et ses
+Etats membres, ainsi qu’entre les Etats membres de l’Association européenne de libreéchange (RS 142.203)
+Comm. N : Loi fédérale du 08.10.1999 sur les conditions minimales de travail et de salaire applicables aux
+travailleurs détachés en Suisse et sur les mesures d’accompagnement (RS 823.20)
+Comm. O : Accord du 21.06.1999 entre la Confédération suisse, d’une part, et la Communauté
+européenne et ses Etats membres, d’autre part, sur la libre circulation des personnes (RS
+0.142.112.681)
+Comm. P : Convention du 04.01.1960 instituant l’Association européenne de Libre-Echange (RS 0.632.31)
+Comm. Q : Constitution du Canton de Vaud du 14.04.2003 ( RSV 101.01)
 
 Art. 2
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 02.12.2003 sur l'action sociale vaudoise ( RSV 850.051)
+
+Art. 7a
+
+lien vers article
+
+Comm. A : Loi du 11.09.2007 sur la protection des données personnelles (RSV 172.65)
+Comm. B : Règlement du 07.12.2005 d'application de la loi du 05.07.2005 sur l'emploi ( RSV 822.11.1)
 
 Art. 8
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 06.10.1989 sur le service de l’emploi et la location de services (RS 823.11)
 
 Art. 9
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Loi fédérale du 06.10.1989 sur le service de l’emploi et la location de services (RS 823.11)
+Comm. B : Loi fédérale du 08.11.1934 sur les banques et les caisses d’épargne (RS 952.0)
 
 Art. 10
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 06.10.1989 sur le service de l’emploi et la location de services (RS 823.11)
 
 Art. 11
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas
+d’insolvabilité (RS 837.0)
 
 Art. 12
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas
+d’insolvabilité (RS 837.0)
 
 Art. 13
 
 lien vers article
 
-Comm. A :
-Comm. B :
-
-en vigueur
+Comm. A : Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas
+d’insolvabilité (RS 837.0)
+Comm. B : Loi du 02.12.2003 sur l'action sociale vaudoise ( RSV 850.051)
 
 Art. 14
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
+Comm. B : Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
 
 Art. 15
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas
+d’insolvabilité (RS 837.0)
 
 Art. 16
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas
+d’insolvabilité (RS 837.0)
+Comm. B : Loi du 20.09.2005 sur les finances ( RSV 610.11)
 
 Art. 17
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Règlement du 07.12.2005 d'application de la loi du 05.07.2005 sur l'emploi ( RSV 822.11.1)
+Comm. B : Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas
+d’insolvabilité (RS 837.0)
 
 Art. 18
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas
+d’insolvabilité (RS 837.0)
+
+Art. 23a
+
+lien vers article
+
+Comm. A : Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas
+d’insolvabilité (RS 837.0)
+
+Art. 23b
+
+lien vers article
+
+Comm. A : Loi du 02.12.2003 sur l'action sociale vaudoise ( RSV 850.051)
+
+Art. 24
+
+lien vers article
+
+Comm. A : Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas
+d’insolvabilité (RS 837.0)
 
 Art. 25
 
 lien vers article
 
-Comm. A :
-Comm. B :
-Comm. C :
+Comm. A : Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas
+d’insolvabilité (RS 837.0)
+Comm. B : Loi du 02.12.2003 sur l'action sociale vaudoise ( RSV 850.051)
+Comm. C : Règlement du 07.12.2005 d'application de la loi du 05.07.2005 sur l'emploi ( RSV 822.11.1)
+
+Art. 25
+
+lien vers article
+
+Comm. A : Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas
+d’insolvabilité (RS 837.0)
+Comm. B : Loi du 02.12.2003 sur l'action sociale vaudoise ( RSV 850.051)
+Comm. C : Règlement du 07.12.2005 d'application de la loi du 05.07.2005 sur l'emploi ( RSV 822.11.1)
 
 Art. 27
 
 lien vers article
 
-Comm. A :
+Comm. A : Règlement du 07.12.2005 d'application de la loi du 05.07.2005 sur l'emploi ( RSV 822.11.1)
+
+Art. 27
+
+lien vers article
+
+Comm. A : Règlement du 07.12.2005 d'application de la loi du 05.07.2005 sur l'emploi ( RSV 822.11.1)
 
 Art. 29
 
 lien vers article
 
-Comm. A :
+Comm. A : Règlement du 07.12.2005 d'application de la loi du 05.07.2005 sur l'emploi ( RSV 822.11.1)
+
+Art. 29
+
+lien vers article
+
+Comm. A : Règlement du 07.12.2005 d'application de la loi du 05.07.2005 sur l'emploi ( RSV 822.11.1)
 
 Art. 33
 
 lien vers article
 
-Comm. A :
+Comm. A : Règlement du 07.12.2005 d'application de la loi du 05.07.2005 sur l'emploi ( RSV 822.11.1)
+
+Art. 33
+
+lien vers article
+
+Comm. A : Règlement du 07.12.2005 d'application de la loi du 05.07.2005 sur l'emploi ( RSV 822.11.1)
 
 Art. 34
 
 lien vers article
 
-Comm. A :
+Comm. A : Règlement du 07.12.2005 d'application de la loi du 05.07.2005 sur l'emploi ( RSV 822.11.1)
+
+Art. 34
+
+lien vers article
+
+Comm. A : Règlement du 07.12.2005 d'application de la loi du 05.07.2005 sur l'emploi ( RSV 822.11.1)
 
 Art. 36
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Loi du 02.12.2003 sur l'action sociale vaudoise ( RSV 850.051)
+Comm. B : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+
+Art. 36
+
+lien vers article
+
+Comm. A : Loi du 02.12.2003 sur l'action sociale vaudoise ( RSV 850.051)
+Comm. B : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
 
 Art. 40
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas
+d’insolvabilité (RS 837.0)
+Comm. B : Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale ( RSV 850.01)
 
 Art. 42
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Loi fédérale du 06.10.1989 sur le service de l’emploi et la location de services (RS 823.11)
+Comm. B : Ordonnance du 16.01.1991 sur le service de l’emploi et la location de services (RS 823.111)
 
 Art. 43
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
 
 Art. 45
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 13.03.1964 sur le travail dans l’industrie, l’artisanat et le commerce (RS 822.11)
 
 Art. 46
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 13.03.1964 sur le travail dans l’industrie, l’artisanat et le commerce (RS 822.11)
 
 Art. 47
 
 lien vers article
 
-Comm. A :
-
-Art. 48
-
-lien vers article
-
-Comm. A :
+Comm. A : Loi fédérale du 13.03.1964 sur le travail dans l’industrie, l’artisanat et le commerce (RS 822.11)
 
 Art. 49
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Loi fédérale du 13.03.1964 sur le travail dans l’industrie, l’artisanat et le commerce (RS 822.11)
+Comm. B : Ordonnance du 10.05.2000 relative à la loi sur le travail (RS 822.111)
 
 Art. 50
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 13.03.1964 sur le travail dans l’industrie, l’artisanat et le commerce (RS 822.11)
 
 Art. 51
 
 lien vers article
 
-Comm. A :
-Comm. B :
-Comm. C :
+Comm. A : Loi fédérale du 20.03.1981 sur l'assurance-accidents (RS 832.20)
+Comm. B : Ordonnance du 20.12.1982 sur l’assurance-accidents (RS 832.202)
+Comm. C : Ordonnance du 19.12.1983 sur la prévention des accidents et des maladies professionnelles
+(RS 832.30)
 
 Art. 52
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Loi fédérale du 19.03.1976 sur la sécurité d’installations et d’appareils techniques (RS 819.1)
+Comm. B : Ordonnance du 12.06.1995 sur la sécurité d’installations et d’appareils techniques (RS 819.11)
 
 Art. 53
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Loi fédérale du 13.03.1964 sur le travail dans l’industrie, l’artisanat et le commerce (RS 822.11)
+Comm. B : Loi fédérale du 20.03.1981 sur l'assurance-accidents (RS 832.20)
 
 Art. 54
 
 lien vers article
 
-Comm. A :
-Comm. B :
-Comm. C :
-Comm. D :
+Comm. A : Loi fédérale du 13.03.1964 sur le travail dans l’industrie, l’artisanat et le commerce (RS 822.11)
+Comm. B : Ordonnance du 19.12.1983 sur la prévention des accidents et des maladies professionnelles
+(RS 832.30)
+Comm. C : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV 700.11)
+Comm. D : Règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire
+et les constructions ( RSV 700.11.1)
 
 Art. 55
 
 lien vers article
 
-Comm. A :
+Comm. A : Règlement du 07.12.2005 d'application de la loi du 05.07.2005 sur l'emploi ( RSV 822.11.1)
 
 Art. 58
 
 lien vers article
 
-Comm. A :
-Comm. B :
-Comm. C :
-Comm. D :
+Comm. A : Loi fédérale du 20.03.1981 sur le travail à domicile (RS 822.31)
+Comm. B : Ordonnance du 20.12.1982 concernant le travail à domicile (RS 822.311)
+Comm. C : Arrêté fédéral du 12.02.1949 tendant à encourager le travail à domicile (RS 822.32)
+Comm. D : Ordonnance du 28.06.1949 sur l’encouragement du travail à domicile (RS 822.321)
 
 Art. 59
 
 lien vers article
 
-Comm. A :
-Comm. B :
-Comm. C :
-Comm. D :
-
-Art. 60
-
-lien vers article
-
-Comm. A :
+Comm. A : Ordonnance du 19.06.1995 sur la durée du travail et du repos des conducteurs professionnels
+de véhicules automobiles (RS 822.221)
+Comm. B : Ordonnance du 06.05.1981 sur la durée du travail et du repos des conducteurs professionnels
+de véhicules légers aﬀectés au transport de personnes et de voitures de tourisme lourdes (RS
+822.222)
+Comm. C : Loi du 25.11.1974 sur la circulation routière ( RSV 741.01)
+Comm. D : Règlement du 02.11.1977 d'application de la loi vaudoise sur la circulation routière ( RSV
+741.01.1)
 
 Art. 62
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 28.09.1956 permettant d’étendre le champ d’application de la convention
+collective de travail (RS 221.215.311)
 
 Art. 63
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
 
 Art. 64
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 16.12.2005 sur les étrangers (RS 142.20)
 
 Art. 65
 
 lien vers article
 
-Comm. A :
+Comm. A : Ordonnance du 22.05.2002 sur l’introduction progressive de la libre circulation des personnes
+entre, d’une part, la Confédération suisse et, d’autre part, la Communauté européenne et ses
+Etats membres, ainsi qu’entre les Etats membres de l’Association européenne de libreéchange (RS 142.203)
+
+Art. 65
+
+lien vers article
+
+Comm. A : Ordonnance du 22.05.2002 sur l’introduction progressive de la libre circulation des personnes
+entre, d’une part, la Confédération suisse et, d’autre part, la Communauté européenne et ses
+Etats membres, ainsi qu’entre les Etats membres de l’Association européenne de libreéchange (RS 142.203)
 
 Art. 67
 
 lien vers article
 
-Comm. A :
-Comm. B :
-Comm. C :
+Comm. A : Loi fédérale du 08.10.1999 sur les conditions minimales de travail et de salaire applicables aux
+travailleurs détachés en Suisse et sur les mesures d’accompagnement (RS 823.20)
+Comm. B : Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+Comm. C : Loi fédérale du 28.09.1956 permettant d’étendre le champ d’application de la convention
+collective de travail (RS 221.215.311)
 
 Art. 68
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+Comm. B : Règlement du 07.12.2005 d'application de la loi du 05.07.2005 sur l'emploi ( RSV 822.11.1)
 
 Art. 69
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Loi fédérale du 28.09.1956 permettant d’étendre le champ d’application de la convention
+collective de travail (RS 221.215.311)
+Comm. B : Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
 
 Art. 70
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
 
 Art. 71
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 08.10.1999 sur les conditions minimales de travail et de salaire applicables aux
+travailleurs détachés en Suisse et sur les mesures d’accompagnement (RS 823.20)
+
+Art. 72
+
+lien vers article
+
+Comm. A : Loi fédérale du 17.06.2005 concernant des mesures en matière de lutte contre le travail au
+noir (RS 822.41)
+
+Art. 75
+
+lien vers article
+
+Comm. A : Loi fédérale du 17.06.2005 concernant des mesures en matière de lutte contre le travail au
+noir (RS 822.41)
 
 Art. 79
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 17.06.2005 concernant des mesures en matière de lutte contre le travail au
+noir (RS 822.41)
+Comm. B : Ordonnance du 06.09.2006 concernant des mesures en matière de lutte contre le travail au
+noir (RS 822.411)
 
 Art. 83
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas
+d’insolvabilité (RS 837.0)
+Comm. B : Loi fédérale du 20.03.1981 sur l'assurance-accidents (RS 832.20)
 
 Art. 84
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 18.12.1989 sur la juridiction et la procédure administratives ( RSV 173.36)
 
 Art. 85
 
 lien vers article
 
-Comm. E :
+Comm. A : Loi fédérale du 06.10.1989 sur le service de l’emploi et la location de services (RS 823.11)
+Comm. A : Loi fédérale du 06.10.1989 sur le service de l'emploi et la location de services (RS 823.11)
+Comm. B : Loi fédérale du 13.03.1964 sur le travail dans l’industrie, l’artisanat et le commerce (RS 822.11)
+Comm. B : Loi fédérale du 13.03.1964 sur le travail dans l'industrie, l'artisanat et le commerce (RS 822.11)
+Comm. C : Loi fédérale du 20.03.1981 sur le travail à domicile (RS 822.31)
+Comm. D : Loi fédérale du 26.03.1931 sur le séjour et l’établissement des étrangers (RS 142.20)
+Comm. D : Loi fédérale du 17.06.2005 concernant des mesures en matière de lutte contre le travail au
+noir (RS 822.41)
+Comm. E : Loi fédérale du 16.12.2005 sur les étrangers (RS 142.20)
+Comm. G : Loi du 18.12.1989 sur la juridiction et la procédure administratives ( RSV 172.36)
 
 Art. 86
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
