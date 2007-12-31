@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "807.110"
 title: "Strassenverordnung des Kantons Graubünden"
 lang: "it"
-version: "2006-03-01"
-source: "https://www.lexfind.ch/tolv/41747/it"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/41755/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7940"
 format: "pdf"
 ---
@@ -12,19 +12,24 @@ format: "pdf"
 807.110 Ordinanza stradale del Cantone dei Grigioni (OStra)
 emanata dal Governo il 20 dicembre 2005
 I.
-Art.
 
 Disposizioni generali
+
+Art.
+
 1
 
 Strade nazionali
 
-1 Fatte salve regolamentazioni di diritto federale diverse, le strade nazionali sul territorio cantonale sono di proprietà del
+1
 
-Cantone.
-2 L'esecuzione dei compiti cantonali secondo il diritto sulle strade nazionali compete al Dipartimento. Quest'ultimo può
+1 Le strade nazionali sul territorio cantonale sono di proprietà della Confederazione.
 
-delegare singoli compiti all'Ufficio tecnico.
+2
+
+2 L'esecuzione dei compiti secondo il diritto sulle strade nazionali compete al Dipartimento. Quest'ultimo può delegare
+
+singoli compiti all'Ufficio tecnico.
 3 In caso di progetti di costruzione di strade nazionali, il Governo è competente per la presa di posizione del Cantone
 
 all'indirizzo della Confederazione. Il Dipartimento svolge precedentemente una procedura di corapporto presso gli uffici
@@ -165,7 +170,7 @@ Traffico non motorizzato
 specializzato per esame e presa di posizione. Sono considerati interventi importanti la soppressione e lo spostamento di
 tratti di strade o sentieri, nonché costruzioni, impianti e provvedimenti che pregiudicano l'utilizzo in modo duraturo.
 5 Per interventi importanti il servizio specializzato può proporre oneri e condizioni all'autorità decidente.
-6 Qualora un intervento importante alla rete di percorsi pedonali e sentieri determini un obbligo di sostituzione 1 , chi
+6 Qualora un intervento importante alla rete di percorsi pedonali e sentieri determini un obbligo di sostituzione 3 , chi
 
 procede all'intervento è di regola tenuto alla sostituzione.
 Art.
@@ -234,8 +239,8 @@ sagoma limite della strada in modo da garantire la sicurezza della circolazione 
 
 nel marciapiede. Essi devono sopportare il traffico e non devono compromettere la sicurezza della circolazione. Laddove
 le condotte attraversano la strada sottoterra, queste devono essere fatte passare per quanto possibile nella struttura del
-
 corpo stradale.
+
 4 Costruzioni ed impianti ai sensi dei capoversi da 1 a 3 necessitano di un'autorizzazione dell'Ufficio tecnico.
 
 III.
@@ -334,6 +339,7 @@ Deposito di neve e di ghiaietto
 1 I proprietari dei fondi confinanti devono tollerare senza diritto ad un indennizzo il deposito di neve ai lati della strada
 
 cantonale in seguito al servizio invernale.
+
 2 Depositi di ghiaietto ai lati della strada cantonale devono essere tollerati dietro indennizzo del danno causato.
 3 La neve ed il ghiaccio dei fondi confinanti e delle rispettive costruzioni ed impianti non possono essere gettati o
 
@@ -426,10 +432,10 @@ Distanza di recinzioni
 1 Per recinzioni come recinti, muri senza funzione di sostegno e simili fino ad un'altezza di 90 cm deve essere rispettata
 
 all'interno dell'abitato una distanza di 50 cm dal bordo della carreggiata e fuori dall'abitato di 1 m.
-
 2 Per recinzioni con un'altezza tra i 90 cm ed i 2 m deve essere rispettata una distanza di 1 m dal bordo della carreggiata.
 
 Per recinzioni più alte fanno stato le distanze di costruzioni ed impianti secondo l'articolo 19.
+
 3 In presenza di piste ciclabili e marciapiedi lungo le strade cantonali, nonché di aree di fermata dei mezzi pubblici fanno
 
 stato le distanze secondo i capoversi 1 e 2 dal bordo di questi impianti.
@@ -468,7 +474,7 @@ manifestazioni.
 3 L'Ufficio tecnico dispone la rimozione e l'adeguamento soggetti a spese di pubblicità stradale collocata abusivamente.
 4 L'autorizzazione di indicatori di direzione per aziende e alberghi, nonché di segnali turistici rientra nella sfera di
 
-competenza della Polizia cantonale 2 .
+competenza della Polizia cantonale 4 .
 Art.
 
 25
@@ -487,7 +493,7 @@ Motivi di rifiuto
 1 Non è ammessa la pubblicità stradale che compromette la sicurezza della circolazione, che potrebbe essere scambiata
 
 con segnali o demarcazioni o il cui aspetto potrebbe ridurre l'effetto di questi ultimi.
-2 A complemento del diritto federale 3 non sono ammesse in particolare:
+2 A complemento del diritto federale 5 non sono ammesse in particolare:
 
 a)
 
@@ -573,8 +579,16 @@ a) per marciapiedi
 
 pedonali e cavalcavia pedonali, nonché di isole pedonali, realizzati dai comuni lungo strade cantonali in base ad un
 progetto approvato dal Dipartimento, il Cantone può versare i seguenti sussidi:
-Gruppo di capacità 1
-finanziaria
+Gruppo di capacità finanziaria
+–
+
+strade principali
+
+–
+
+strade di collegamento
+
+1
 
 2
 
@@ -583,8 +597,6 @@ finanziaria
 4
 
 5
-
-- strade principali
 
 40 %
 
@@ -595,9 +607,6 @@ finanziaria
 55 %
 
 60 %
-
-- strade di
-collegamento
 
 20 %
 
@@ -627,8 +636,7 @@ b) per piste ciclabili
 1 Alle spese computabili per la progettazione, l'acquisto dei terreni e la costruzione di piste ciclabili che corrispondono
 
 alle direttive e alle reti stradali cantonali, il Cantone può versare i seguenti sussidi:
-Gruppo di capacità
-finanziaria
+Gruppo di capacità finanziaria
 
 1
 
@@ -672,10 +680,10 @@ alle reti stradali cantonali, il Cantone può versare sussidi pari al 50 percent
 2 Se prevale l'interesse del Cantone al potenziamento di un singolo tratto, il Governo può anche versare sussidi per le
 
 spese di progettazione, di acquisto dei terreni e di costruzione.
-
 3 Il servizio specializzato privato per sentieri escursionistici è l'Ente grigionese pro sentieri. I suoi compiti e l'indennizzo
 
 vengono regolati dal Governo tramite un accordo di prestazione.
+
 Art.
 
 33
@@ -686,8 +694,16 @@ d) per aree di fermata
 
 realizzate dai comuni lungo strade cantonali in base ad un progetto approvato dal Dipartimento, il Cantone può versare i
 seguenti sussidi:
-Gruppo di capacità 1
-finanziaria
+Gruppo di capacità finanziaria
+–
+
+strade principali
+
+–
+
+strade di collegamento
+
+1
 
 2
 
@@ -696,8 +712,6 @@ finanziaria
 4
 
 5
-
-- strade principali
 
 40 %
 
@@ -708,9 +722,6 @@ finanziaria
 55 %
 
 60 %
-
-- strade di
-collegamento
 
 20 %
 
@@ -743,8 +754,16 @@ Contributi dei comuni alla pavimentazione all'interno dell'abitato
 1 Alle spese per la realizzazione e la manutenzione della pavimentazione delle strade cantonali all'interno dell'abitato i
 
 comuni devono versare i seguenti contributi:
-Gruppo di capacità 1
-finanziaria
+Gruppo di capacità finanziaria
+–
+
+strade principali
+
+–
+
+strade di collegamento
+
+1
 
 2
 
@@ -753,8 +772,6 @@ finanziaria
 4
 
 5
-
-- strade principali
 
 60 %
 
@@ -765,9 +782,6 @@ finanziaria
 45 %
 
 40 %
-
-- strade di
-collegamento
 
 70 %
 
@@ -782,9 +796,8 @@ collegamento
 2 Nel calcolo dei contributi vengono considerate le spese per il livellamento, la pavimentazione e la bordatura, nonché le
 
 spese per la progettazione e la direzione dei lavori.
-3 Per le strade principali sovvenzionate i comuni devono assumersi le spese rimanenti dopo deduzione dei sussidi
+3 ... 6
 
-federali o di altre elargizioni, al massimo tuttavia nella misura della loro aliquota stabilita nel capoverso 1.
 Art.
 
 36
@@ -796,12 +809,9 @@ a) per l'utilizzo della strada
 
 a)
 
-tassa base
+tassa base al m'
 
-al m'
-
-al
-pezzo
+al pezzo
 
 fr.
 
@@ -844,55 +854,52 @@ blocco cavi
 500.–
 
 condutture sotterranee
--
+–
 
--
+–
 
--
+–
 
-condutture con scavo
-nella strada
+condutture con scavo nella strada
 
-condutture fatte
-passare nel corpo
-stradale
+condutture fatte passare nel corpo stradale
 
 - fino a 4 tubi
 - oltre 4 tubi
 
 b)
 
-5.–
-800.–
-
--
+–
 
 pozzi e simili
 
--
+–
 
-ancoraggi e chiodature 500.–
-armate
+ancoraggi e chiodature armate
+
+condutture elettriche in superficie
+
+5.–
+800.–
 
 10.–
 100.–
+
+500.–
+
 10.–
 
-condutture elettriche in
-superficie
--
+–
 
-condutture su pali in
-legno
+condutture su pali in legno
 
 300.–
 
 3.–
 
--
+–
 
-condutture su piloni in
-cemento armato, in
+condutture su piloni in cemento armato, in
 metallo e su tralicci
 - fino a 25 kV
 
@@ -900,14 +907,13 @@ metallo e su tralicci
 
 5.–
 
-- da 25 kV fino a 132
-kV
+- da 25 kV fino a 132 kV
 
 500.–
 
 10.–
 
--
+–
 
 tralicci, oltre 132 kV
 
@@ -915,20 +921,19 @@ tralicci, oltre 132 kV
 
 15.–
 
--
+–
 
 pali in legno
 
 100.–
 
--
+–
 
-piloni in cemento e
-metallo
+piloni in cemento e metallo
 
 500.–
 
--
+–
 
 piloni a traliccio
 
@@ -952,8 +957,7 @@ binari
 
 e)
 
-recinzioni sulla sede
-stradale
+recinzioni sulla sede stradale
 
 300.–
 
@@ -965,15 +969,17 @@ impalcature
 
 100.–
 
+–
 g)
 
 montanti o traversine
 
-sottopassaggi e cavalcavia 500.–
-(strade, binari, piste da sci
-e simili)
+sottopassaggi e cavalcavia (strade, binari, piste da
+sci e simili)
 
 10.–
+500.–
+
 100.–
 
 2 Per tutti gli altri casi di utilizzo delle sedi stradali devono essere riscosse tasse a copertura delle spese.
@@ -990,61 +996,57 @@ seguenti tasse:
 fr.
 a)
 
+accessi carrabili e pedonali
+
 b)
 
-accessi carrabili e pedonali
--
+–
 
 nuovi impianti
 
 da 300.– a
+
 400.–
 
--
+–
 
-adeguamento di impianti
-esistenti
+adeguamento di impianti esistenti
 
 da 200.– a
+
 300.–
 
 stazioni di benzina
--
-
-nuovi impianti
-
-da 800.– a
-1'000.–
-
--
 
 c)
 
-adeguamento di impianti
-esistenti
+–
+
+nuovi impianti
+
+da 800.– a 1'000.–
+
+–
+
+adeguamento di impianti esistenti
 
 da 300.– a
+
 500.–
 
-costruzioni all'interno delle linee di
-arretramento o delle distanze
-dalla strada (costruzioni a
-distanza ridotta)
--
+costruzioni all'interno delle linee di arretramento o delle distanze
+dalla strada (costruzioni a distanza ridotta)
+–
 
-nuove costruzioni ed
-impianti
+nuove costruzioni ed impianti
 
-da 300.– a
-1'500.–
+da 300.– a 1'500.–
 
--
+–
 
-adeguamento di costruzioni
-ed impianti esistenti
+adeguamento di costruzioni ed impianti esistenti
 
-da 200.– a
-1'000.–
+da 200.– a 1'000.–
 
 2 Per tutte le altre costruzioni e impianti lungo strade cantonali devono essere riscosse tasse a copertura delle spese.
 3 Per l'autorizzazione di pubblicità stradale lungo le strade cantonali viene riscossa per ogni pubblicità una tassa da 50
@@ -1062,44 +1064,36 @@ c) per uso pubblico accresciuto
 fr.
 a)
 
-utilizzo di strade dei passi durante la
-chiusura invernale
--
+utilizzo di strade dei passi durante la chiusura invernale
+–
 
 tassa base al giorno
 
 200.–
 
--
+–
 
-quota per km e giorno
-durante l'effettivo
-utilizzo
+quota per km e giorno durante l'effettivo utilizzo
 
-da 100.– a
-200.–
+da 100.– a 200.–
 
 b)
 
 mercati e manifestazioni sportive
 
-da 100.– a
-1'000.–
+da 100.– a 1'000.–
 
 c)
 
-allacciamenti alla rete di drenaggio
-stradale
+allacciamenti alla rete di drenaggio stradale
 
 300.–
 
 d)
 
-condotti per cavi senza
-attraversamento della strada
+condotti per cavi senza attraversamento della strada
 
-da 300.– a
-500.–
+da 300.– a 500.–
 
 2 Per tutti gli altri utilizzi di strade cantonali che eccedono l'uso pubblico devono essere riscosse tasse a copertura delle
 
@@ -1188,28 +1182,40 @@ Art.
 
 Entrata in vigore
 
-1 La presente ordinanza entra in vigore contemporaneamente alla legge stradale del Cantone dei Grigioni 4 .
-2 Fanno eccezione gli articoli 26, 28 e 29, che entrano in vigore 5 il 1° marzo 2006.
+1 La presente ordinanza entra in vigore contemporaneamente alla legge stradale del Cantone dei Grigioni 7 .
+2 Fanno eccezione gli articoli 26, 28 e 29, che entrano in vigore 8 il 1° marzo 2006.
 
 Note finali
 1
 
-Art. 7 Legge federale sui percorsi pedonali ed i sentieri, RS 704
+Testo giusta DG del 27 nov. 2007; entra in vigore il 1° gen. 2008
 
 2
+
+Testo giusta DG del 27 nov. 2007; entra in vigore il 1° gen. 2008
+
+3
+
+Art. 7 Legge federale sui percorsi pedonali ed i sentieri, RS 704
+
+4
 
 Art. 6 cpv. 1 del regolamento esecutivo dell'ordinanza del Gran Consiglio di attuazione della legge federale sulla
 circolazione stradale, CSC 870.110
 
-3
+5
 
 RS 741.21
 
-4
+6
+
+Abrogazione giusta DG del 27 nov. 2007; entra in vigore il 1° gen. 2008
+
+7
 
 1° gennaio 2006
 
-5
+8
 
 Queste disposizioni entrano in vigore contemporaneamente alle prescrizioni dell'ordinanza sulla segnaletica stradale
-(RS 741.21) modificate il 17 agosto 2005.
+(RS 741.21) modificate il 17 agosto 2005
