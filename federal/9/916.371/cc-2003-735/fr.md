@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/735"
 title: "Ordonnance du 26 novembre 2003 sur le marché des ufs (Ordonnance sur les ufs, OO)"
 short: "OO"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/735/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-735-20070501-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/735/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-735-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le marché des œufs
 916.371
 
 (Ordonnance sur les œufs, OO)
-du 26 novembre 2003 (Etat le 1er mai 2007)
+du 26 novembre 2003 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture (LAgr)1,
@@ -223,22 +223,12 @@ Exécution
 
 L’office est chargé de l’exécution de la présente ordonnance, dans la mesure où
 celle-ci n’en dispose pas autrement.
-Art. 10
-
-Dispositions transitoires
-
-1 Les essais sur la volaille axés sur la pratique et la diffusion des résultats par le biais
-
-de la formation, de la vulgarisation et de l’information peuvent faire l’objet d’une
-participation financière jusqu’au 31 décembre 2004, à condition que les contrats correspondants aient été conclus avec l’office avant le 1er janvier 2004.
-2 Les œufs de poules «Gallus domesticus» peuvent être estampillés selon le droit en
-
-vigueur jusqu’au 30 juin 2004.
+Art. 1016
 Art. 11
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 7 décembre 1998 sur le marché des œufs16 est abrogée.
+L’ordonnance du 7 décembre 1998 sur le marché des œufs17 est abrogée.
 Art. 12
 
 Entrée en vigueur
@@ -246,9 +236,12 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
 16
+17
 
 4
 
+Abrogés par le ch. IV 73 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 [RO 1999 126, 2001 2513, 2002 2841]
 
 916.371
