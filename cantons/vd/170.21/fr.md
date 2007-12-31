@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "170.21"
 title: "LOI sur l'information"
 lang: "fr"
-version: "2003-09-01"
-source: "https://www.lexfind.ch/tolv/110939/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/110973/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20678"
 format: "pdf"
 ---
 
-Adopté le 24.09.2002, entrée en vigueur le 01.09.2003 - Etat au 01.04.2004 (en vigueur)
+Adopté le 24.09.2002, entrée en vigueur le 01.09.2003 - Etat au 01.01.2008 (en vigueur)
 
 LOI
 sur l'information
@@ -327,17 +327,17 @@ Pour toute demande du public portant sur des renseignements, la consultation de 
 l'administration cantonale, l'entité administrative compétente doit indiquer par écrit les motifs l'ayant conduite à ne pas
 donner son autorisation, à la donner partiellement ou à différer sa transmission.
 Art. 21
-Médiation et recours
+Médiation et recours 1
 1
-L'entité transmet sa détermination à l'intéressé qui peut saisir une commission restreinte ou recourir directement au
-Tribunal administratif dans un délai de vingt jours dès la notification de la détermination. Passé ce délai, la détermination
-devient définitive.
+L'entité transmet sa détermination à l'intéressé qui peut saisir une commission restreinte ou recourir directement à la Cour
+de droit administratif et public dans un délai de vingt jours dès la notification de la détermination. Passé ce délai, la
+détermination devient définitive.
 2
 
 Si une procédure de médiation est ouverte, mais qu'elle n'aboutit pas à un accord qui satisfait les deux parties, la
 commission restreinte prend position sur l'affaire et donne ses recommandations écrites à l'entité et à l'intéressé. Ce dernier
-dispose alors d'un délai de vingt jours dès sa notification des recommandations de la commission pour recourir au Tribunal
-administratif.
+dispose alors d'un délai de vingt jours dès sa notification des recommandations de la commission pour recourir à la Cour de
+droit administratif et public.
 3
 
 Cette procédure est également applicable aux personnes morales et autres organismes privés de droit public prévus à
@@ -371,17 +371,17 @@ Grand Conseil
 Sous réserve des dispositions de la loi sur le Grand Conseil A, le bureau du Grand Conseil statue définitivement sur les
 demandes concernant l'activité du Grand Conseil.
 Art. 26
-Autorités communales
+Autorités communales 1
 1
 Les autorités communales statuent sur les demandes concernant leurs activités.
 2
 
-Elles rendent une décision susceptible de recours au Tribunal administratif dans les vingt jours à compter de sa
-notification.
+Elles rendent une décision susceptible de recours à la Cour de droit administratif et public dans les vingt jours à compter
+de sa notification.
 Art. 27
-Procédure
+Procédure 1
 1
-La procédure de recours devant le Tribunal administratif est rapide, simple et gratuite.
+La procédure de recours devant la Cour de droit administratif et public est rapide, simple et gratuite.
 2
 
 Les frais de la cause peuvent être mis cependant à la charge du plaideur téméraire.
@@ -394,7 +394,7 @@ Art. 28
 Arrêté sur la médiation
 1
 Jusqu'à l'entrée en vigueur d'une loi cantonale sur la médiation administrative, l'arrêté du 21 octobre 1998 concernant la
-mise en activité à titre expérimental du bureau cantonal de médiation administrative Aest applicable par analogie à la
+mise en activité à titre expérimental du bureau cantonal de médiation administrative A est applicable par analogie à la
 commission restreinte prévue à l'article 21 de la présente loi.
 Art. 29
 Réglementation détaillée
@@ -413,15 +413,20 @@ Entrée en vigueur : 01.09.2003
 
 170.21
 
-Historique des modifications (LInfo)
+Retour
+
+Table des matières > Aucun résultat
+
+Aucun résultat
+
+Tableau des modifications (LInfo)
 
 170.21
 
 en vigueur
-Etat au 01.04.2004
+Etat au 01.01.2008
 
-lien vers arborescence systématique
-actes liés
+lien vers actes liés
 
 Loi sur l'information (LInfo)
 lien vers acte en vigueur
@@ -451,6 +456,9 @@ EMPL :
 24.09.2002 am 3416
 
 170.21-01
+
+modif. en bloc le 12.06.2007
+
 lien vers version 1
 
 Art.
@@ -458,36 +466,24 @@ Art.
 26
 27
 
-modif. en bloc le 12.06.2007
-
 Alinéa(s)
 1-2
 2
 1
 
 170.21-02
-lien vers version 2
 
-Modification
-Modification
-Modification
-
-modif. en bloc le 11.09.2007
-
-Délai référendaire : 07.11.2007
-
-Art.
+En vigueur le
 
 (RA/FAO 29.06.2007)
 lien vers texte FAO
 
-Alinéa(s)
-
-lien vers article
-lien vers article
-lien vers article
-
 ev le 01.01.2008
+
+Etat
+Modification
+Modification
+Modification
 
 (RA/FAO 21.08.2007)
 lien vers texte FAO
@@ -498,38 +494,121 @@ historique article
 
 (RA/FAO 28.09.2007)
 
+modif. en bloc le 11.09.2007
+
 (RA/FAO )
+
+lien vers version 2
+
+Délai référendaire : 07.11.2007. L'entrée en vigueur est liée à la loi du 11 septembre 2007 sur la protection des données
+personnelles (RSV 172.65) qui n'a pas encore été ﬁxée.Tant que la date d'entrée en vigueur n'est pas connue, la version future est
+la version actuelle.
+
+Art.
+2
+2
+16
+16
+20
+20
+21
+21
+21a
+27a
+27b
+
+Alinéa(s)
+1
+2
+1, 4
+5
+1
+2
+1-3
+4, 5
+
+170.21-03
+
+En vigueur le
+Inconnue
+Inconnue
+Inconnue
+Inconnue
+Inconnue
+Inconnue
+Inconnue
+Inconnue
+Inconnue
+Inconnue
+Inconnue
+
+modif. en bloc le 06.05.2008
+
+lien vers version 3
+
+Art.
+24
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+Modification
+Abrogation
+Modification
+Introduction
+Modification
+Introduction
+Modification
+Introduction
+Introduction
+Introduction
+Introduction
+
+(RA/FAO 20.05.2008)
+lien vers texte FAO
+
+Etat
+Modification
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+
+ev le 01.01.2009
+
+(RA/FAO 12.09.2008)
+lien vers texte FAO
+
+historique article
 
 170.21
 
 Tableau des commentaires (LInfo)
 
+en vigueur
+
 lien vers acte en vigueur
 
 Loi sur l'information (LInfo)
 du 24.09.2002
-Art. 18
+Art. 18 lien vers article
+Comm. A : Code pénal suisse du 21.12.1937 (RS 311.0)
 
-lien vers article
+Art. 25 lien vers article
+Comm. A : Loi du 03.02.1998 sur le Grand Conseil ( RSV 171.01)
 
-Comm. A :
+Art. 28 lien vers article
+Comm. A : Arrêté du 16.08.2008 concernant le bureau cantonal de médiation administrative (RSV 170.31.1)
 
-Art. 25
-
-lien vers article
-
-Comm. A :
-
-Art. 28
-
-lien vers article
-
-Comm. A :
-
-Art. 29
-
-lien vers article
-
-Comm. A :
-
-en vigueur
+Art. 29 lien vers article
+Comm. A : Règlement du 25.09.2003 d’application de la loi du 24.09.2002 sur l’information ( RSV 170.21.1)
