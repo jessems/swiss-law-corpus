@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "782.310"
 title: "Verordnung über die Motorfahrzeugabgaben"
 lang: "de"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/85578/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/85580/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17401"
 format: "pdf-layout"
 ---
@@ -21,35 +21,36 @@ beschliesst:
 
 # I. Allgemeine Bestimmungen
 
-###### § 1 Grundsatz und Geltungsbereich
+###### § 1[^3] Grundsatz und Geltungsbereich
 
-<sup>1</sup> Diese Verordnung bezieht sich auf alle Motorfahrzeuge, die der Bundesgesetzgebung über den Strassenverkehr unterstehen, mit Ausnahme der Motorfahrräder.
+<sup>1</sup> Diese Verordnung bezieht sich auf alle Motorfahrzeuge, die der Bundesgesetzgebung über den Strassenverkehr unterstehen.
 
 <sup>2</sup> Der Kanton erhebt für alle diese Motorfahrzeuge, die ihren Standort auf Kantonsgebiet haben, Steuern und Gebühren.
 
-<sup>3</sup> Ausgenommen sind Motorfahrzeuge, die im öffentlichen Dienst des Bundes, des Kantons, der Bezirke und der Gemeinden stehen.
+<sup>3</sup> Von der Besteuerung ausgenommen sind Motorfahrzeuge
+
+- a) des Bundes und seiner Anstalten, soweit das Bundesrecht sie von den Abgaben befreit;
+- b) des Kantons;
+- c) der Bezirke und Gemeinden, soweit sie unmittelbar zur Erfüllung öffentlicher Aufgaben eingesetzt werden.
 
 # II. Steuersubjekt
 
-###### § 2 Steuerpflicht
+###### § 2[^4] Steuerpflicht
 
-Steuerpflichtig ist der Motorfahrzeughalter.
+<sup>1</sup> Steuerpflichtig ist der Motorfahrzeughalter.
 
-###### § 3 Steuerbefreiung
+<sup>2</sup> Für Motorfahrzeuge, die nach den Bestimmungen der Strassenverkehrsgesetzgebung weder Ausweis noch Kontrollschilder benötigen, sowie für Motorfahrräder werden keine Steuern erhoben.
 
-<sup>1</sup> Für Motorfahrzeuge, die nach den Bestimmungen der Strassenverkehrsgesetzgebung weder Ausweise noch Kontrollschilder benötigen, werden keine Steuern erhoben.
+###### § 3[^5] Steuererlass
 
-<sup>2</sup> Das zuständige Departement kann die Steuern ganz oder teilweise erlassen für Motorfahrzeuge,
+Das zuständige Departement kann die Steuern ganz oder teilweise erlassen für Motorfahrzeuge, die
 
-- a) des Bundes, die ausserdienstlich verwendet werden;
-- b) die zur Ausführung konzessionierter Automobilkurse eingesetzt werden;
-- c) die ausschliesslich oder vorwiegend für den Transport von Behinderten verwendet werden;
-- d) von anerkannten Verkehrsverbänden, die ausschliesslich im Dienste der Unfall- und Pannenhilfe eingesetzt werden;
-- e) von anerkannten Krankenpflege- und Fürsorgestationen, die ausschliesslich im Dienste der Krankenhilfe stehen.
+- a) für den fahrplanmässigen öffentlichen Linienverkehr eingesetzt werden;
+- b) ausschliesslich oder vorwiegend für den Transport von Behinderten verwendet werden.
 
-###### § 4 Steuerperiode
+###### § 4[^6] Steuerperiode
 
-<sup>1</sup> Die Motorfahrzeugsteuer wird für das laufende Kalenderjahr zum voraus erhoben. Auf Verlangen des Steuerpflichtigen kann sie unter Erhebung eines Zuschlages von je Fr. 10.- in zwei Raten entrichtet werden.
+<sup>1</sup> Die Motorfahrzeugsteuer wird für das laufende Kalenderjahr zum Voraus erhoben. Auf Verlangen des Steuerpflichtigen kann sie unter Erhebung eines Zuschlages in zwei Raten entrichtet werden. Der Regierungsrat legt die Höhe des Zuschlages fest.
 
 <sup>2</sup> Die Steuerpflicht beginnt an dem Tag, an dem der Fahrzeughalter gemäss Strassenverkehrsgesetzgebung zur Einholung des Kontrollschildes verpflichtet ist.
 
@@ -57,77 +58,88 @@ Steuerpflichtig ist der Motorfahrzeughalter.
 
 # III. Steuerbemessung
 
-###### § 5 Grundsatz
+###### § 5[^7] Grundsatz
 
-<sup>1</sup> Für Personenwagen, leichte Motorwagen, Lieferwagen, Kleinbusse, leichte Sattelschlepper, gewerbliche Traktoren, Motorräder und Kleinmotorräder bildet der Hubraum die Bemessungsgrundlage.
+<sup>1</sup> Die Steuern für leichte und schwere Personenwagen, leichte Motorwagen und Kleinbusse werden nach dem Gesamtgewicht und dem Hubraum gemäss Fahrzeugausweis bemessen.
 
-<sup>2</sup> Für die übrigen Fahrzeugarten sowie für Elektromobile ist das Gesamtgewicht gemäss Fahrzeugausweis massgebend.
+<sup>2</sup> Für Leicht-, Klein- und dreirädrige Motorfahrzeuge, Motorräder und Kleinmotorräder bildet der Hubraum die Bemessungsgrundlage.
 
-###### § 6[^3] Besteuerung nach Hubbraum
+<sup>3</sup> Für die übrigen Fahrzeugarten sowie für Fahrzeuge mit Elektro-, Gas-, Hybrid- oder anderem Alternativantrieb ist das Gesamtgewicht gemäss Fahrzeugausweis für die Besteuerung massgebend.
+
+###### § 6[^8] Besteuerung nach Gesamtgewicht und Hubraum
+
+Die jährlichen Steuern für Motorfahrzeuge, die nach Gesamtgewicht und Hubraum besteuert werden, betragen:
+
+| a) Grundsteuer je Kilogramm | Fr. 0.07 |
+|---|---|
+
+| b) Zuschlag je volle oder angebrochene 100 ccm Hubraum |  |
+|---|---|
+| – bis 2 500 ccm Hubraum | Fr. 14.-- |
+| – über 2 500 ccm Hubraum | Fr. 21.-- |
+| – über 4 000 ccm Hubraum | Fr. 28.-- |
+
+###### § 6a[^9] Besteuerung nach Hubraum
 
 Die jährlichen Steuern für Motorfahrzeuge, die nach Hubraum besteuert werden, betragen:
 
-| a) für mehrspurige Motorfahrzeuge |  |
-|---|---|
-| - Grundsteuer bis 800 ccm Hubraum | Fr. 215.- |
-| - Zuschlag je volle oder angebrochene 200 ccm Hubraum |  |
-| - bis 2000 ccm Hubraum | Fr. 28.- |
-| - über 2000 ccm Hubraum | Fr. 33.- |
-| b) für Motorräder |  |
-| - Grundsteuer bis 200 ccm Hubraum | Fr. 80.- |
-| - Zuschlag je volle oder angebrochene 200 ccm Hubraum | Fr. 19.- |
-| - Seitenwagen | Fr. 39.- |
-| c) für Kleinmotorräder bis 50 ccm Hubraum | Fr. 32.- |
+- 1. für Motorräder, Klein- und dreirädrige Motorfahrzeuge:
 
-###### § 7[^4] Besteuerung nach Gesamtgewicht
+| a) Grundsteuer bis 200 ccm Hubraum | Fr. 83.-- |
+|---|---|
+| b) Zuschlag je volle oder angebrochene 200 ccm Hubraum | Fr. 20.-- |
+| c) Zuschlag für Seitenwagen | Fr. 40.-- |
+| 2. für Kleinmotorräder bis 50 ccm Hubraum und für Leichtmotorfahrzeuge: | Fr. 33.— |
+
+###### § 7[^10] Besteuerung nach Gesamtgewicht
 
 Die jährlichen Steuern für Motorfahrzeuge, die nach Gesamtgewicht besteuert werden, betragen:
 
-| - | Grundsteuer bis 1000 kg Gesamtgewicht | Fr. 154.- |
-|---|---|---|
-| - | Zuschlag je weitere 250 kg Gesamtgewicht bis 4000 kg Gesamtgewicht | Fr. 34.- |
-| - | Zuschlag je weitere 500 kg Gesamtgewicht bis 8000 kg Gesamtgewicht | Fr. 42.- |
-|  | bis 12 000 kg Gesamtgewicht | Fr. 47.- |
-|  | bis 16 000 kg Gesamtgewicht | Fr. 53.- |
-|  | bis 20 000 kg Gesamtgewicht | Fr. 66.- |
-|  | bis 24 000 kg Gesamtgewicht | Fr. 59.- |
-|  | über 24 000 kg Gesamtgewicht | Fr. 50.- |
+| a) Grundsteuer bis 1 000 kg Gesamtgewicht | Fr. 160.-- |
+|---|---|
+| b) Zuschlag je weitere 250 kg Gesamtgewicht bis 4 000 kg Gesamtgewicht | Fr. 40.-- |
+| c) Zuschlag je weitere 500 kg Gesamtgewicht |  |
+| – bis 8 000 kg Gesamtgewicht | Fr. 45.-- |
+| – bis 18 000 kg Gesamtgewicht | Fr. 50.-- |
+| – über 18 000 kg Gesamtgewicht | Fr. 40.-- |
 
-###### § 8[^5] Steuerermässigung
+###### § 8[^11] Besteuerung der Sonderkategorien
 
-<sup>1</sup> Die in den §§ 6 und 7 erwähnten Steueransätze reduzieren sich auf
+<sup>1</sup> Die in den §§ 6, 6a und 7 erwähnten Steueransätze werden reduziert auf:
 
-- - 60 Prozent für Sattelschlepper und Traktoren mit einer Geschwindigkeit über 30 km/h;
-- - 50 Prozent für Sachen- und Personentransport-, Wohn- und Sportgeräte, Motorrad- und Kleinmotorradanhänger, sowie Anhänger, deren Aufbau als Nutzraum dient;
-- - 25 Prozent für gewerbliche Motoreinachser, Motorkarren und Traktoren mit einer Geschwindigkeit unter 30 km/h, sowie für Arbeitsmaschinen;
-- - 20 Prozent für landwirtschaftliche Traktoren;
-- - 10 Prozent für die übrigen landwirtschaftlichen Motorfahrzeuge, für Arbeitskarren und Arbeitsanhänger.
+- a) 60 % für Sattelschlepper und gewerbliche Traktoren;
+- b) 50 % für Motorräder und Kleinmotorfahrzeuge mit Elektro-, Gas-, Hybrid- oder anderem Alternativantrieb;
+- c) 40 % für Sachen- und Personentransport-, Wohn- und Sportgeräte-, Motorrad- und Kleinmotorradanhänger sowie Anhänger, deren Aufbau als Nutzraum dient;
+- d) 25 % für gewerbliche Motoreinachser und Motorkarren sowie für Arbeitsmaschinen;
+- e) 20 % für landwirtschaftliche Traktoren sowie für Kleinmotorräder und Leichtmotorfahrzeuge mit Elektro-, Gas-, Hybrid- oder anderem Alternativantrieb;
+- f) 10 % für die übrigen landwirtschaftlichen Motorfahrzeuge, Arbeitskarren und Arbeitsanhänger.
 
-<sup>2</sup> Die Mindeststeuer für Motorfahrzeuge mit reduziertem Ansatz beträgt Fr. 28.-.
+<sup>2</sup> Die Mindeststeuer für Motorfahrzeuge mit reduziertem Ansatz beträgt Fr. 30.--.
 
 <sup>3</sup> Sattelanhänger sind den Normalanhängern gleichgestellt.
 
-###### § 9[^6] Kollektivschilder
+###### § 9[^12] Kollektivschilder
 
-|  | Die jährlichen Steuern für Kollektivschilder betragen für |  |
-|---|---|---|
-| - | Motorwagen | Fr. 605.- |
-| - | Motorräder | Fr. 143.- |
-| - | Kleinmotorräder | Fr. 50.- |
-| - | Anhänger | Fr. 187.- |
-| - | landwirtschaftliche Fahrzeuge | Fr. 149.- |
-| - | Arbeitsmaschinen | Fr. 303.- |
+Die jährlichen Steuern für Kollektivschilder betragen für:
 
-###### § 10[^7] Wechselschilder
+| a) Motorwagen | Fr. 630.-- |
+|---|---|
+| b) Motorräder | Fr. 150.-- |
+| c) Kleinmotorräder | Fr. 55.-- |
+| d) landwirtschaftliche Motorfahrzeuge | Fr. 155.-- |
+| e) Arbeitsmotorfahrzeuge | Fr. 315.-- |
+| f) Anhänger | Fr. 195.-- |
 
-<sup>1</sup> Für Motorfahrzeuge mit Wechselschild wird die jährliche Steuer für das Motorfahrzeug mit dem höchsten Ansatz erhoben.
+###### § 10[^13] Wechselschilder
 
-<sup>2</sup> Die jährlichen Steuern für Wechselschilder betragen für
+<sup>1</sup> Für Motorfahrzeuge mit Wechselschild wird die jährliche Steuer für das Motorfahrzeug bzw. den Anhänger mit dem höchsten Ansatz erhoben.
 
-| - | Motorwagen | Fr. 64.- |
-|---|---|---|
-| - | gewerbliche und landwirtschaftliche Motorfahrzeuge, Arbeitsmotorfahrzeuge und Anhänger | Fr. 25.- |
-| - | Motorräder und Kleinmotorräder | Fr. 19.- |
+<sup>2</sup> Die zusätzlich zu entrichtenden jährlichen Steuern für Wechselschilder betragen für:
+
+| a) Motorwagen | Fr. 66.-- |
+|---|---|
+| b) gewerbliche und landwirtschaftliche Motorfahrzeuge, Arbeitsmotorfahrzeuge und Anhänger | Fr. 26.-- |
+| c) Motorräder und Kleinmotorräder sowie für Leicht-, Klein- und dreirädrige Motorfahrzeuge | Fr. 20.-- |
 
 # IV. Gebühren
 
@@ -143,7 +155,7 @@ Die jährlichen Steuern für Motorfahrzeuge, die nach Gesamtgewicht besteuert we
 
 Der Nettoertrag aus den Steuern und Gebühren der Motorfahrzeuge wird für den Bau und Unterhalt der Strassen verwendet.
 
-# IV. Zuständigkeit und Rechtsschutz
+# VI. Zuständigkeit und Rechtsschutz[^14]
 
 ###### § 13 Departement
 
@@ -157,21 +169,29 @@ Gegen Verfügungen nach dieser Verordnung kann gemäss den Bestimmungen der Verw
 
 ###### § 15 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieser Verordnung werden alle ihr widersprechenden Erlasse, namentlich die Verordnung über die Motorfahrzeugabgaben vom 30. November 1972[^8] aufgehoben.
+Mit dem Inkrafttreten dieser Verordnung werden alle ihr widersprechenden Erlasse, namentlich die Verordnung über die Motorfahrzeugabgaben vom 30. November 1972[^15] aufgehoben.
 
 ###### § 16 Inkrafttreten, Veröffentlichung
 
-<sup>1</sup> Diese Verordnung tritt auf den 1. Januar 1993 in Kraft.
+<sup>1</sup> Diese Verordnung tritt auf den 1. Januar 1993 in Kraft.[^16]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
 <sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt.
 
-[^1]: GS 18-227 mit Änderungen vom 24. April 1997 (Abl 1997 647) und vom 10. Dezember 1997 (Abl 1997 1863.)
+[^1]: GS 18-227 mit Änderungen vom 24. April 1997 (GS 19-186), vom 10. Dezember 1997 (GS 19-270) und vom 25. Oktober 2006 (GS 21-91).
 [^2]: SRSZ 172.100.
-[^3]: Fassung vom 24. April 1997; in Kraft getreten am 1. Januar 1998.
-[^4]: Fassung vom 10. Dezember 1997; in Kraft getreten am 1. Januar 1998.
-[^5]: Abs. 2 in der Fassung vom 24. April 1997.
-[^6]: Fassung vom 24. April 1997.
-[^7]: Fassung vom 24. April 1997.
-[^8]: GS 16-202.
+[^3]: Abs. 1 und 3 in der Fassung vom 25. Oktober 2006.
+[^4]: Abs. 2 neu eingefügt am 25. Oktober 2006.
+[^5]: Fassung vom 25. Oktober 2006; Abs. 2 aufgehoben.
+[^6]: Abs. 1 in der Fassung vom 25. Oktober 2006.
+[^7]: Abs. 1, 2 und 3 (neu) in der Fassung vom 25. Oktober 2006.
+[^8]: Fassung vom 25. Oktober 2006.
+[^9]: Neu eingefügt am 25. Oktober 2006.
+[^10]: Fassung vom 25. Oktober 2006.
+[^11]: Überschrift sowie Abs. 1 und 2 in der Fassung vom 25. Oktober 2006.
+[^12]: Fassung vom 25. Oktober 2006.
+[^13]: Fassung vom 25. Oktober 2006.
+[^14]: Fassung vom 25. Oktober 2006.
+[^15]: GS 16-202.
+[^16]: Änderungen vom 24. April 1997 sowie vom 10. Dezember 1997 sind am 1. Januar 1998 und vom 25. Oktober 2006 am 1. Januar 2008 (Abl 2007 1834) in Kraft getreten.
