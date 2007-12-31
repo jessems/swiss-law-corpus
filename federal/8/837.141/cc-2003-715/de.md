@@ -5,223 +5,114 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/715"
 title: "Verordnung vom 19. November 2003 über die Finanzierung der Arbeitslosenversicherung (AVFV)"
 short: "AVFV"
 lang: "de"
-version: "2003-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/715/20030701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-715-20030701-de-pdf-a.pdf"
-format: "pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/715/20080101/de/xml/fedlex-data-admin-ch-eli-cc-2003-715-20080101-de-xml-6.xml"
+format: "akn"
 ---
 
 837.141
-Verordnung
-über die Finanzierung der Arbeitslosenversicherung
+
+Verordnung<br>über die Finanzierung der Arbeitslosenversicherung
+
 (AVFV)
-vom 19. November 2003 (Stand am 22. Dezember 2003)
+
+vom 19. November 2003 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 92 Absatz 7bis und 109 des
-Arbeitslosenversicherungsgesetzes vom 25. Juni 19821 (AVIG),
+
+gestützt auf die Artikel 92 Absatz 7<sup>bis</sup> und 109 <br>des Arbeitslosenversicherungsgesetzes vom 25. Juni 1982[^1] (AVIG),
+
 verordnet:
 
-1. Abschnitt: Gegenstand und Rechnungsnachweis
-Art. 1
+# 1. Abschnitt: Gegenstand und Rechnungsnachweis
 
-Gegenstand
+###### Art. 1 Gegenstand
 
 Diese Verordnung regelt:
-a.
 
-die Beteiligung des Bundes an den Kosten für Vermittlung und arbeitsmarktliche Massnahmen (Art. 90a AVIG);
+- a. die Beteiligung des Bundes an den Kosten für Vermittlung und arbeitsmarktliche Massnahmen (Art. 90*a* AVIG);
+- b. die Tresoreriedarlehen des Bundes im Hinblick auf den jährlichen Rechnungsausgleich (Art. 90*b* AVIG);
+- c. die Beteiligung der Kantone an den Kosten für die Durchführung der öffentlichen Arbeitsvermittlung und der arbeitsmarktlichen Massnahmen (Art. 92 Abs. 7<sup>bis</sup> AVIG).
 
-b.
-
-die Tresoreriedarlehen des Bundes im Hinblick auf den jährlichen Rechnungsausgleich (Art. 90b AVIG);
-
-c.
-
-die Beteiligung der Kantone an den Kosten für die Durchführung der öffentlichen Arbeitsvermittlung und der arbeitsmarktlichen Massnahmen (Art. 92
-Abs. 7bis AVIG).
-
-Art. 2
-
-Rechnungsnachweis
+###### Art. 2 Rechnungsnachweis
 
 Sämtliche finanziellen Transaktionen nach Artikel 1 sind in der Rechnung des Ausgleichsfonds der Arbeitslosenversicherung (Ausgleichsfonds) einzeln auszuweisen.
 
-2. Abschnitt:
-Beteiligung des Bundes an den Kosten für Vermittlung und
-arbeitsmarktliche Massnahmen
-Art. 3
+# 2. Abschnitt: Beteiligung des Bundes an den Kosten für Vermittlung und arbeitsmarktliche Massnahmen
 
-Teilzahlungen
+###### Art. 3 Teilzahlungen
 
-Das Staatssekretariat für Wirtschaft (seco) überweist die Beteiligung des Bundes an
-den Ausgleichsfonds quartalsweise jeweils am Ende des Quartals. Die Höhe der
-Teilzahlungen richtet sich nach dem Voranschlag des Bundes.
+Das Staatssekretariat für Wirtschaft (SECO) überweist die Beteiligung des Bundes an den Ausgleichsfonds quartalsweise jeweils am Ende des Quartals. Die Höhe der Teilzahlungen richtet sich nach dem Voranschlag des Bundes.
 
-AS 2003 4863
-1
-SR 837.0
+###### Art. 4 Abrechnung
 
-1
+Die Ausgleichsstelle der Arbeitslosenversicherung (Ausgleichsstelle) rechnet die jährliche Beteiligung des Bundes jeweils auf den 31. März des folgenden Jahres ab.
 
-837.141
-Art. 4
+# 3. Abschnitt: Tresoreriedarlehen des Bundes und Kontokorrentkredit
 
-Arbeitslosenversicherung
+###### Art. 5 Gewährung der Tresoreriedarlehen
 
-Abrechnung
+<sup>1</sup> Tresoreriedarlehen des Bundes werden gewährt, wenn die Dreimonatsplanung des SECO zeigt, dass die Guthaben des Ausgleichsfonds für die Erfüllung der Zahlungsverpflichtungen nicht ausreichen.
 
-Die Ausgleichsstelle der Arbeitslosenversicherung (Ausgleichsstelle) rechnet die
-jährliche Beteiligung des Bundes jeweils auf den 31. März des folgenden Jahres ab.
+<sup>2</sup> Das SECO informiert die Eidgenössische Finanzverwaltung über den Darlehensbedarf.
 
-3. Abschnitt: Tresoreriedarlehen des Bundes und Kontokorrentkredit
-Art. 5
+###### Art. 6 Abruf, Verzinsung und Laufzeit der Darlehen
 
-Gewährung der Tresoreriedarlehen
+<sup>1</sup> Das SECO kann die einzelnen Darlehen in Beträgen von mindestens 100 Millionen Franken bei der Bundestresorerie abrufen. Der Abruf ist zehn Tage vorher mitzuteilen.
 
-1 Tresoreriedarlehen des Bundes werden gewährt, wenn die Dreimonatsplanung des
+<sup>2</sup> Der Ausgleichsfonds verzinst die Darlehen zu Marktbedingungen. Die Eidgenössische Finanzverwaltung legt den Satz fest.
 
-seco zeigt, dass die Guthaben des Ausgleichsfonds für die Erfüllung der Zahlungsverpflichtungen nicht ausreichen.
-2 Das seco informiert die Eidgenössische Finanzverwaltung über den Darlehensbe-
+<sup>3</sup> Das SECO und die Eidgenössische Finanzverwaltung legen bei der Gewährung der Darlehen deren Laufzeit einvernehmlich fest.
 
-darf.
-Art. 6
+###### Art. 7 Rückzahlung der Darlehen
 
-Abruf, Verzinsung und Laufzeit der Darlehen
+<sup>1</sup> Kann der Ausgleichsfonds das Darlehen nicht fristgerecht zurückzahlen, so leistet er die Rückzahlung, sobald seine finanzielle Lage und die Entwicklung auf dem Arbeitsmarkt es gestatten.
 
-1 Das seco kann die einzelnen Darlehen in Beträgen von mindestens 100 Millionen
+<sup>2</sup> Teilrückzahlungen werden nur geleistet, wenn der dafür verfügbare Betrag mindestens 100 Millionen Franken erreicht.
 
-Franken bei der Bundestresorerie abrufen. Der Abruf ist zehn Tage vorher mitzuteilen.
-2 Der Ausgleichsfonds verzinst die Darlehen zu Marktbedingungen. Die Eidgenössi-
+###### Art. 8 Kontokorrentkredit
 
-sche Finanzverwaltung legt den Satz fest.
-3 Das seco und die Eidgenössische Finanzverwaltung legen bei der Gewährung der
+Zur Deckung eines kurzfristigen Liquiditätsbedarfs kann die Eidgenössische Finanzverwaltung dem Ausgleichsfonds einen Kontokorrentkredit gewähren. Sie setzt die Limite fest.
 
-Darlehen deren Laufzeit einvernehmlich fest.
-Art. 7
+# 4. Abschnitt: Beteiligung der Kantone an den Kosten für die Durchführung der öffentlichen Arbeitsvermittlung und der arbeitsmarktlichen Massnahmen
 
-Rückzahlung der Darlehen
+###### Art. 9[^2] Aufteilung zwischen den Kantonen
 
-1 Kann der Ausgleichsfonds das Darlehen nicht fristgerecht zurückzahlen, so leistet
+<sup>1</sup> Der Anteil eines Kantons an der jährlichen Beteiligung aller Kantone berechnet sich wie folgt:
 
-er die Rückzahlung, sobald seine finanzielle Lage und die Entwicklung auf dem
-Arbeitsmarkt es gestatten.
-2 Teilrückzahlungen werden nur geleistet, wenn der dafür verfügbare Betrag mindes-
+[Bild]
 
-tens 100 Millionen Franken erreicht.
-Art. 8
+- TkAL-Kanton = Anzahl Tage kontrollierter Arbeitslosigkeit im Kanton im betreffenden Jahr
+- TkAL-Total = Anzahl Tage kontrollierter Arbeitslosigkeit aller Kantone im betreffenden Jahr
+- Bet. = Beteiligung aller Kantone im betreffenden Jahr in Millionen Franken
 
-Kontokorrentkredit
+<sup>2</sup> Die Anteile der Kantone werden auf 1000 Franken gerundet.
 
-Zur Deckung eines kurzfristigen Liquiditätsbedarfs kann die Eidgenössische
-Finanzverwaltung dem Ausgleichsfonds einen Kontokorrentkredit gewähren. Sie
-setzt die Limite fest.
+###### Art. 10 Abrechnung
 
-2
+<sup>1</sup> Die Ausgleichsstelle rechnet die jährliche Beteiligung der Kantone jeweils auf den 31. März des folgenden Jahres ab.
 
-837.141
+<sup>2</sup> Die Anteile der einzelnen Kantone werden mit den nächstfolgenden Vergütungen nach Artikel 92 Absatz 7 AVIG verrechnet. Die Verrechnung findet über das Kontokorrent des Kantons bei der Eidgenossenschaft statt.
 
-Finanzierung
+# 5. Abschnitt: Schlussbestimmungen
 
-4. Abschnitt:
-Beteiligung der Kantone an den Kosten für die Durchführung
-der öffentlichen Arbeitsvermittlung und der arbeitsmarktlichen
-Massnahmen
-Art. 9
+###### Art. 11 Vollzug
 
-Aufteilung zwischen den Kantonen
+Das SECO und die Eidgenössische Finanzverwaltung vollziehen diese Verordnung gemeinsam.
 
-1 Die gesamte jährliche Beteiligung der Kantone wird mittels folgender Regressions-
+###### Art. 12 Aufhebung bisherigen Rechts
 
-formel auf die einzelnen Kantone aufgeteilt:
-Anteil je Kanton in Franken = e (IFK × 0,0045) × TkAL × Bet. × K
-e
+Die Verordnung vom 31. Januar 1996[^3] über die Finanzierung der Arbeitslosenver-sicherung wird aufgehoben.
 
-=
+###### Art. 13 Änderung bisherigen Rechts
 
-Basis der natürlichen Logarithmen (Wert = 2,71828)
+…[^4]
 
-IFK
-
-=
-
-Indexzahl zur Finanzkraft des Kantons im betreffenden Jahr
-
-TkAL =
-
-Anzahl Tage kontrollierter Arbeitslosigkeit im Kanton im betreffenden
-Jahr
-
-Bet.
-
-=
-
-von den Kantonen im betreffenden Jahr insgesamt zu leistende Beteiligung in Millionen Franken
-
-K
-
-=
-
-Konstante, die jeweils so festgelegt wird, dass die Summe der Anteile
-aller Kantone ihrer gesamten jährlichen Beteiligung entspricht.
-
-2 Die mittels der Regressionsformel errechneten Beträge werden auf 1000 Franken
-
-gerundet.
-3 Die Finanzkraft der Kantone bemisst sich nach Artikel 2 Absatz 2 des Bundesge-
-
-setzes vom 19. Juni 19592 über den Finanzausgleich unter den Kantonen.
-Art. 10
-
-Abrechnung
-
-1 Die Ausgleichsstelle rechnet die jährliche Beteiligung der Kantone jeweils auf den
-
-31. März des folgenden Jahres ab.
-2 Die Anteile der einzelnen Kantone werden mit den nächstfolgenden Vergütungen
-
-nach Artikel 92 Absatz 7 AVIG verrechnet. Die Verrechnung findet über das Kontokorrent des Kantons bei der Eidgenossenschaft statt.
-
-5. Abschnitt: Schlussbestimmungen
-Art. 11
-
-Vollzug
-
-Das seco und die Eidgenössische Finanzverwaltung vollziehen diese Verordnung
-gemeinsam.
-
-2
-
-SR 613.1
-
-3
-
-837.141
-Art. 12
-
-Arbeitslosenversicherung
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 31. Januar 19963 über die Finanzierung der Arbeitslosenversicherung wird aufgehoben.
-Art. 13
-
-Änderung bisherigen Rechts
-
-Die Arbeitslosenversicherungsverordnung vom 31. August 19834 wird wie folgt
-geändert:
-Art. 98b
-Aufgehoben
-Art. 14
-
-Inkrafttreten
+###### Art. 14 Inkrafttreten
 
 Diese Verordnung tritt rückwirkend auf den 1. Juli 2003 in Kraft.
 
-3
-4
-
-4
-
-[AS 1996 811, 1997 2446 Ziff. II, 1999 2387 Ziff. I 7, 2000 187 Art. 22 Abs. 1 Ziff. 18,
-2002 4059]
-SR 837.02
+[^1]: SR 837.0
+[^2]: Fassung gemäss Ziff. I 19 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
+[^3]: [AS 1996 811, 1997 2446 Ziff. II, 1999 2387 Ziff. I 7, 2000 187 Art. 22 Abs. 1 Ziff. 18, 2002 4059]
+[^4]: Die Änd. kann unter AS 2003 4863 konsultiert werden.
