@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "725.100"
 title: "Legge sulle strade"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/116453/it"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/116457/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21252"
 format: "pdf"
 ---
@@ -177,9 +177,10 @@ Dipartimento, è vietata la costruzione e la trasformazione di ediﬁci e impian
 sono considerati trasformazione giusta la presente norma.
 Finanziamento
 a) principio
-Art. 12
+Art. 122)
 Il Cantone provvede al ﬁnanziamento della costruzione e della sistemazione delle strade
-cantonali con mezzi propri, sussidi federali, contributi dei Comuni e contributi di miglioria.
+cantonali con mezzi propri, contributi singoli e globali della Confederazione, contributi dei Comuni e
+contributi di miglioria.
 b) contributo dei Comuni
 1
 Art. 13
@@ -234,18 +235,18 @@ a) esame preliminare
 Art. 17
 Il Dipartimento presenta al Consiglio di Stato il progetto stradale, accompagnato da:
 a) una relazione sull’opera;
-b) un piano dal quale risultino la situazione dei fondi toccati dall’espropriazione e l’eventuale rettiﬁca dei
 
+b)
+
+un piano dal quale risultino la situazione dei fondi toccati dall’espropriazione e l’eventuale rettiﬁca dei
 confini;
-una tabella d’espropriazione nella quale siano indicati i singoli fondi interessati e per ciascuno di essi i
+c) una tabella d’espropriazione nella quale siano indicati i singoli fondi interessati e per ciascuno di essi i
 titolari dei diritti espropriandi, la natura di tali diritti, la qualità degli immobili e la superﬁcie oggetto
 dell’espropriazione;
 d) le offerte d’indennità;
 e) il programma di realizzazione.
 2
 Il Consiglio di Stato esamina se la documentazione è completa e se è allestita secondo le prescrizioni.
-c)
-
 b) pubblicazione
 1
 Art. 18
@@ -315,10 +316,8 @@ Art. 24
 La procedura semplificata di approvazione del progetto stradale è applicata a:
 a)
 progetti di costruzioni e impianti limitati localmente e che concernono pochi interessati chiaramente
+
 individuabili;
-
-b)
-
 costruzioni e impianti la cui modiﬁca non altera in maniera sostanziale l’aspetto esterno, non lede
 interessi degni di protezione di terzi e ha soltanto ripercussioni insigniﬁcanti sulla pianiﬁcazione del
 territorio e sull’ambiente;
@@ -337,6 +336,8 @@ Ai Comuni e agli interessati è data facoltà di opposizione entro 30 giorni.
 Per il rimanente si applicano le disposizioni della procedura ordinaria.
 5
 In caso di dubbio è eseguita la procedura ordinaria.
+b)
+
 3. Ricorso
 Art. 25
 La decisione di approvazione del progetto stradale e le altre decisioni del Consiglio di Stato
@@ -392,9 +393,11 @@ L’ammontare del credito disponibile per tali sussidi è stabilito dal Gran Con
 B. Strade comunali
 Progetto stradale comunale
 1
+
+1
+
 Art. 30
 Approvati i crediti necessari ed i relativi piani di ﬁnanziamento, il Municipio dà avvio alla
-
 procedura d’approvazione del progetto stradale comunale.
 2
 Il progetto stradale comunale indica quanto previsto all’art. 10 cpv. 2 lett. a e b.
@@ -470,11 +473,9 @@ spese di pulizia.
 I Comuni possono, in via eccezionale, obbligare i privati a contribuire alla manutenzione di strade e sentieri
 comunali che non adempiono a scopi d’interesse generale; questi oneri possono in particolare essere
 stabiliti dai piani regolatori.
+
 c) Oneri speciali dei Comuni
 1
-
-1
-
 Art. 39
 Delle strade cantonali situate nelle zone edificabili i Comuni devono provvedere:
 alla manutenzione dei marciapiedi, dei sopra e sottopassi, compreso il servizio invernale;
@@ -550,8 +551,10 @@ l’ampliamento o la modiﬁcazione, anche soltanto dell’uso, degli accessi ai
 diramazioni stradali; l’immissione di acque nelle canalizzazioni della strada; l’attraversamento con condotte
 aeree o sotterranee; l’occupazione con costruzioni, ecc.
 3
-Il permesso è subordinato all’obbligo dell’avente diritto di provvedere alle necessarie misure di sicurezza,
 
+3
+
+Il permesso è subordinato all’obbligo dell’avente diritto di provvedere alle necessarie misure di sicurezza,
 di riparare i danni causati alla strada, di rifondere le spese fatte nel suo interesse e a ogni altra condizione
 confacente al caso particolare.
 4
@@ -678,7 +681,7 @@ Nell’ambito del progetto stradale non sono ammesse opposizioni al principio de
 oggetti già decisi con l’approvazione di piani generali pubblicati dopo la modiﬁca legislativa in vigore dal 15
 marzo 1995.
 Progetti definitivi pubblicati
-Art. 572)
+Art. 573)
 I progetti deﬁnitivi pubblicati prima dell’entrata in vigore della modiﬁca legislativa del 12 aprile
 2006 sono retti dal diritto anteriore.
 Entrata in vigore
@@ -687,7 +690,7 @@ Art. 58
 Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel
 Bollettino ufficiale delle leggi e degli atti esecutivi.
 2
-Il Consiglio di Stato ne fissa l’entrata in vigore. 3)
+Il Consiglio di Stato ne fissa l’entrata in vigore. 4)
 
 Pubblicato nel BU 1983, 133.
 
@@ -698,9 +701,13 @@ inoltre il messaggio 11 febbraio 2003 n. 5361 e il rapporto 25 agosto 2005 n. 53
 vedi note in calce alla legge.
 2)
 
-Art. modificato dalla L 6.11.2006; in vigore dal 1.1.2007 - BU 2006, 575.
+Art. modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 715.
 
 3)
+
+Art. modificato dalla L 6.11.2006; in vigore dal 1.1.2007 - BU 2006, 575.
+
+4)
 Entrata in vigore: 1° luglio 1983 - BU 1983, 133. Entrata in vigore e riordino del 12 aprile 2006:
 1° gennaio 2007 - BU 2006, 446. Precedenti modiﬁche: BU 1989, 41; 1990, 365; 1994, 95; 1994, 317;
 1995, 159; 1997, 185; 2003, 156.
