@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "870.100"
 title: "Ausführungsverordnung zum Bundesgesetz über den Strassenverkehr"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/40993/rm"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/40999/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7867"
 format: "pdf"
 ---
@@ -150,14 +150,14 @@ Access, restricziuns
 
 1 Sin las vias dal chantun e da las vischnancas ch'èn serradas per il traffic motorisà ha la possessura u il possessur d'in
 
-vehichel a motor il dretg a l’access liber tar ses domicil u tar sia fatschenta per ses agens basegns, uschenavant che la
+vehichel a motor il dretg a l'access liber tar ses domicil u tar sia fatschenta per ses agens basegns, uschenavant che la
 construcziun tecnica da la via permetta quai.
 2 L'utilisaziun da la via po vegnir restrenschida a vehichels a motor levs ed a motos sco er a tscherts temps, ed
 
 uschenavant che vehichels a motor grevs vegnan en dumonda po ella vegnir fatga dependenta da contribuziuns al
 mantegniment supplementar da las vias en proporziun da la capacitad da chargia da la via.
 3 Per dar talas permissiuns excepziunalas po la possessura u il possessur da la via pretender ina taxa.
-4 Las vischnancas pon decider ulteriuras mesiras. Ellas ston reglar quai en general en in relasch communal cun
+4 Las vischnancas pon concluder ulteriuras excepziuns Ellas ston reglar quai en general en in relasch communal cun
 
 mantegnair il princip dal tractament giuridicamain egual.
 5 Las restricziuns da traffic da mintga gener dastgan mo vegnir signalisadas ed – en cas da surpassament – punidas mo
@@ -168,7 +168,7 @@ Art.
 
 11
 
-Allontanar da vehichels
+Allontanar vehichels
 
 La polizia po laschar remortgar vehichels ch'èn plazzads uschia ch'els impedeschan il traffic sin custs da la possessura
 u dal possessur u da l'utilisadra u da l'utilisader responsabel, sche quel na po betg vegnir cuntanschì entaifer in temp util
@@ -200,9 +200,9 @@ privel sco er marcaziuns dal terren basegnan l'approvaziun da la polizia chantun
 construcziun da reglar e da signalisar a moda independenta il traffic entaifer ils cunfins da la vischnanca a norma da las
 disposiziuns correspundentas da la confederaziun e dal chantun. Resalvada resta la signalisaziun da las vias
 chantunalas entaifer il vitg tras l'instanza chantunala cumpetenta.
-14 8
-
 Art.
+
+14 8
 
 Tavlas dal lieu
 
@@ -216,28 +216,25 @@ Occurrenzas sportivas
 1 Permissiuns per occurrenzas dal sport a motor e dal ciclissem a norma da l'artitgel 52 LTV 9 dat en il rom da las
 
 prescripziuns cuntegnidas en ils artitgels 94 e 95 da l'ordinaziun davart las reglas dal traffic sin via 10 la regenza, per
-occurenzas da muntada locala il departament da giustia e polizia, il qual sa autorisar la polizia chantunala per quai.
+occurrenzas da muntada locala il departament da giustia e polizia, il qual sa autorisar la polizia chantunala per quai.
 2 Ils custs d'ina eventuala acziun da polizia van a donn e cust da las organisaturas e dals organisaturs. Per la permissiun
 
 vegn incassada ina taxa.
 III.
+Art.
+1
 
 Taglia da traffic e taxas
-
-Art.
-
 16
 
 Taglia da traffic, taxas
 
 11 Per ils vehichels a motor ed ils chars annexs ch'èn staziunads e mess en circulaziun en il chantun, cun excepziun
-da motos, sto la possessura u il possessur pajar la taglia da traffic che vegn fixada dal cussegl grond tras ina ordinaziun
-speziala 12 .
-1
 
-2 Per metter en circulaziun velos e motos vegn incassada ina taxa annuala. Ella vegn agiuntada a la premia da
+da motos, sto il possessur pajar la taglia da traffic che vegn fixada dal cussegl grond tras ina ordinaziun speziala 12 .
+2 Per metter en circulaziun velos e motos vegn incassada ina taxa annuala. Ella vegn attribuida a la premia da
 
-l'assicuranza da responsabladad che sto vegnir fatga obligatoricamain dal chantun u ad ina assicuranza da
+l'assicuranza obligatorica da responsabladad che sto vegnir fatga dal chantun u a la premia d'ina assicuranza da
 responsabladad privata.
 3 La regenza fixescha las taxas per legitimaziuns, examens, permissiuns spezialas, disposiziuns e las ulteriuras
 
@@ -252,28 +249,24 @@ Relasch da taglia, reducziun
 
 a)
 
-a) per vehichels a motor dal servetsch public ch'èn adattads spezialmain per quai, che na pon betg vegnir
-utilisads per auters intents e che na vegnan betg utilisads professiunalmain,
+per vehichels a motor dal servetsch public ch'èn adattads spezialmain per quai, che na pon betg vegnir utilisads per
+auters intents e che na vegnan betg utilisads professiunalmain,
 
 b)
 
-b)
+per vehichels a motor che servan exclusivamain al mantegniment da vias ed a la rumida da la naiv, sco er
 
 c)
 
 en auters cas spezials.
 
-per vehichels a motor che servan exclusivamain al mantegniment da vias ed a la rumida da la naiv, sco er
-
 2 La regenza regla ils detagls e fixescha las tariffas maximalas da reducziun. En il singul cas po ella delegar la fixaziun al
 
 departament da giustia e polizia.
 IV.
-
-Mesiras administrativas
-
 Art.
 
+Mesiras administrativas
 18 14
 
 Cumpetenza
@@ -296,24 +289,26 @@ Recurs en la procedura administrativa
 1 Cunter las disposiziuns da l'uffizi per il traffic sin via po la pertutgada u il pertutgà far recurs administrativ tar il
 
 departament da giustia, polizia e sanitad.
-2 Cunter decisiuns dal departament po il pertutgà appellar tar la giunta da la dretgira chantunala tenor ils artitgels 141 ss.
+2
 
-PP 17 .
+17 Cunter decisiuns dal departament po il pertutgà appellar tar la dretgira chantunala tenor ils artitgels 141 ss. PP 18 .
 
 V.
-Art.
 
 Disposiziuns penalas e procedura
+
+Art.
+
 20
 
-Disposiziun penala
+Chastis
 
 1 Surpassaments da disposiziuns da questa ordinaziun u sin basa da prescripziuns relaschadas sin quella vegnan
 
-chastiads cun ina multa u cun in arrest fin in mais. 18
-2 Surpassaments da las disposiziuns da traffic permessas da las vischnancas vegnan chastiads cun ina multa fin 200.–
+chastiads cun ina multa u cun in arrest fin in mais. 19
+2 Surpassaments da las disposiziuns da traffic permessas da las vischnancas vegnan chastiads cun ina multa fin 200
 
-francs, en cas da recidiva fin 1000.– francs.
+francs, en cas da recidiva fin 1 000 francs.
 3 Tar surpassaments dals vehichels parcads entaifer il vitg ston las tariffas da la glista da multas tar la procedura da
 
 multas disciplinaras da la confederaziun vegnir resguardadas confurm al senn, er sche questa procedura na po betg
@@ -329,12 +324,12 @@ a) instanza giudiziala
 
 Cuntravenziuns cunter las prescripziuns da la lescha federala davart il traffic sin via e da las disposiziuns relaschadas
 sin basa da quella vegnan giuditgadas tras il derschader ordinari a norma da las prescripziuns respectivas da la lescha
-davart la procedura penala 19 , uschenavant ch'i n'è betg cumpetenta in'autoritad chantunala tenor l'artitgel 22.
+davart la procedura penala 20 , uschenavant ch'i n'è betg cumpetenta in'autoritad chantunala tenor l'artitgel 22.
 Art.
 
 22
 
-b) autoritads chantunalas administrativas
+b) autoritad administrativa chantunala
 
 1 Ils surpassaments da las prescripziuns chantunalas fixadas per il traffic sin via vegnan chastiads tras il departament da
 
@@ -342,11 +337,11 @@ giustia e polizia cun la cumpetenza da delegar a la controlla chantunala da vehi
 2 En cas da surpassaments ch'èn registrads da la lescha federala davart las multas disciplinaras en il traffic sin via e da
 
 la glista da multas relaschada tar quella sco er en cas da surpassaments levs da las prescripziuns dals artitgels 90 cifra
-1, 92 alinea 1, 93 cifra 2, 95 cifra 1, 96 cifra 1, 98 e 99 cifras 1 fin 7 da la LTV 20 e da las ordinaziuns e da las
+1, 92 alinea 1, 93 cifra 2, 95 cifra 1, 96 cifra 1, 98 e 99 cifras 1 fin 7 da la LTV 21 e da las ordinaziuns e da las
 disposiziuns relaschadas tar quella giascha la cumpetenza penala tar il departament da giustia e polizia, premess che
 mo ina multa vegn considerada e ch'i n'è betg da giuditgar a medem temp in accident da traffic u in auter causal penal
 grev.
-3 La sterzada da quests surpassaments a norma da l'artitgel 50 da la lescha davart la procedura penala 21 po vegnir
+3 La sterzada da quests surpassaments a norma da l'artitgel 50 da la lescha davart la procedura penala 22 po vegnir
 
 delegada dal departament da giustia e polizia a la procura publica.
 Art.
@@ -362,9 +357,9 @@ u chantunalas da traffic, da las qualas il giudicament tutga la cumpetenza dal d
 chantunala administrativa, relascha la suprastanza communala u l'uffizi cumpetent tenor la legislaziun communala ina
 disposiziun da multa.
 2 Quella sto cuntegnair ina indicaziun dals meds legals.
-3 Per la procedura da multa valan ils artitgels 177 fin 179 da la lescha davart la procedura penala 22 cun resalva da las
+3 Per la procedura da multa valan ils artitgels 177 fin 179 da la lescha davart la procedura penala 23 cun resalva da las
 
-disposiziuns spezialas da la confederaziun davart las multas disciplinaras en il traffic sin via. 23
+disposiziuns spezialas da la confederaziun davart las multas disciplinaras en il traffic sin via. 24
 Art.
 
 24
@@ -377,32 +372,32 @@ autorisads per quai, da quels da la vischnanca.
 2 Il departament da giustia e polizia fixescha tge vischnancas, resp. tge funcziunaris da quellas vischnancas che pon
 
 vegnir autorisads per quai a norma da l'artitgel 4 da la lescha federala davart las multas disciplinaras en il traffic sin
-via 24 .
+via 25 .
 3 Tenor basegn maina il commando da polizia tras curs d'instrucziun gratuits davart l'applicaziun da la procedura da
 
-multas disciplinaras per ils organs da polizia da las vischnancas. Ils detagls regla la regenza. 25
+multas disciplinaras per ils organs da polizia da las vischnancas. Ils detagls regla la regenza. 26
 Art.
 
 25
 
-meds legals
+Meds legals
 
 1 Cunter decisiuns dal derschader penal vegnan applitgads ils meds legals previs en la lescha davart la procedura
 
-penala 26 .
-
+penala 27 .
 2
 
-77 ) Il recurs da las disposiziuns da multa da l'autoritad chantunala administrativa cumpetenta sa drizza tenor las
+28 Il recurs da las disposiziuns da multa da l'autoritad chantunala administrativa cumpetenta sa drizza tenor las
 
 disposiziuns da la procedura penala avant las autoritads administrativas.
-3 27 Cunter las disposiziuns da multa da l'ultima instanza dad autoritads communalas po vegnir fatg recurs tar la dretgira
+
+3 29 Cunter las disposiziuns da multa da l'ultima instanza dad autoritads communalas po vegnir fatg recurs tar la dretgira
 
 administrativa. Quella examinescha libramain la decisiun en reguard effectiv e giuridic.
 4 Cunter las decisiuns d'administraziun davart las regulaziuns dal traffic da la polizia chantunala po vegnir fatg recurs tar
 
 il departament.
-5 28 Decisiuns d'administraziun davart las regulaziuns dal traffic da las vischnancas basegnan – suenter avair fatg ina
+5 30 Decisiuns d'administraziun davart las regulaziuns dal traffic da las vischnancas basegnan – suenter avair fatg ina
 
 procedura da protesta en la vischnanca – l'approvaziun dal departament.
 Art.
@@ -413,14 +408,14 @@ Communicaziun, registratura da las decisiuns penalas
 
 La controlla chantunala da vehichels a motor vegn designada sco autoritad cumpetenta dal chantun per retschaiver las
 communicaziuns en il senn da l'artitgel 123 da l'ordinaziun dal cussegl federal davart l'admissiun da persunas e
-vehichels al traffic sin via 29 . Quella maina il register correspundent tenor las directivas da la confederaziun.
+vehichels al traffic sin via 31 . Quella maina il register correspundent tenor las directivas da la confederaziun.
 Art.
 
 27
 
 Ordinaziun executiva
 
-La regenza regla ils detagls en ina ordinaziun. 30
+La regenza regla ils detagls en ina ordinaziun. 32
 VI.
 
 Disposiziuns finalas
@@ -432,7 +427,7 @@ Art.
 Entrada en vigur
 
 Questa ordinaziun entra en vigur il 1. da schaner 1978. Cun quai vegn abolida l'ordinaziun executiva dal cussegl grond
-tar la lescha federala davart il traffic da vehichels a motor e da velos dals 30 da matg 1963 31 .
+tar la lescha federala davart il traffic da vehichels a motor e da velos dals 30 da matg 1963 33 .
 annotaziun finala
 1
 
@@ -502,23 +497,24 @@ CEDU ed a l'art. 98a OG; CUL 1995, 3423
 
 17
 
-DG 350.000
+versiun tenor l'ordinaziun davart l'aboliziun e l'adattaziun d'ordinaziuns dal cussegl grond en connex cun il relasch da
+la lescha davart l'organisaziun giudiziala artitgel 2, cifra 7, CUL 2007, FUC 1045; entrà en vigur il 1. da schaner 2008
 
 18
 
-il chasti admissibel sa drizza tenor l'art. 4 al. 1 PP, DG 350.000, (mo pli multa)
+DG 350.000
 
 19
 
-DG 350.000
+il chasti admissibel sa drizza tenor l'art. 4 al. 1 PP, DG 350.000 (mo pli multa)
 
 20
 
-CS 741.01
+DG 350.000
 
 21
 
-DG 350.000
+CS 741.01
 
 22
 
@@ -526,7 +522,7 @@ DG 350.000
 
 23
 
-CS 741.03
+DG 350.000
 
 24
 
@@ -534,30 +530,39 @@ CS 741.03
 
 25
 
-OR davart l'incassament da multas disciplinaras sin il lieu dals 11 da november 1974, DG 350.100
+CS 741.03
 
 26
 
-DG 350.000
+OR davart l'incassament da multas disciplinaras sin il lieu dals 11 da november 1974, DG 350.100
 
 27
+
+DG 350.000
+
+28
+
+versiun resp agiunta tenor la revisiun tras l'art. 1 cifra 25 OCG davart l'adattaziun da decrets dal cussegl grond a l'art.
+6 cifra 1 CEDU ed a l'art. 98a OG; CUL 1995, 3423
+
+29
 
 versiun tenor l'ordinaziun davart l'aboliziun e la midada d'ordinaziuns dal cussegl grond en connex cun il relasch da la
 lescha davart la giurisdicziun administrativa; CUL 2006, FUC 2006_5022; entrà en vigur il 1. da schaner 2007
 
-28
+30
 
 integraziun tenor l'ordinaziun davart l'aboliziun e la midada d'ordinaziuns dal cussegl grond en connex cun il relasch
 da la lescha davart la giurisdicziun administrativa; CUL 2006, FUC 2006_5022; entrà en vigur il 1. da schaner 2007
 
-29
+31
 
 CS 741.51
 
-30
+32
 
 DG 870.120
 
-31
+33
 
 CUL 1963, 343
