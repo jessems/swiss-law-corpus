@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "321.211"
 title: "Verordnung über die Ausnahmen von der Pflicht zur Vernichtung polizeilicher Daten"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/119748/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/119754/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21698"
 format: "pdf"
 ---
@@ -36,9 +36,10 @@ conservées.
 lorsqu'il y a prescription de l'action pénale pour l'acte punissable en question.
 Art. 3
 Personnes disparues
-1 Les données de la police concernant des personnes disparues sont conservées jusqu'au 31 décembre
+1 Les données des organes de police du canton et des communes [Teneur du 17. 10. 2007] concernant
 
-de l'année du centième anniversaire de ces dernières.
+des personnes disparues sont conservées jusqu'au 31 décembre de l'année du centième anniversaire de
+ces dernières.
 2 Les données doivent être détruites au plus tard cinq ans après qu'une personne disparue a été
 
 retrouvée. S'il y a eu crime, le délai selon l'article 2, 2e alinéa est applicable.
@@ -64,7 +65,6 @@ données ne soient pas détruites conformément à l'article 218, 1er alinéa CP
 2 L'article 4 s'applique aux personnes dangereuses.
 
 Art. 6
-
 Crimes imprescriptibles
 Les données de la police concernant des crimes imprescriptibles (art. 101 CPS [RS 311.0]) [Teneur du 26.
 4. 2006] ne sont pas détruites.
@@ -79,6 +79,8 @@ le chancelier: Nuspliger
 Appendice
 5.8.1998 O
 ROB 98–53; en vigueur dès le 1. 11. 1998
-Modification
+Modifications
 26.4.2006 O
 ROB 06–52; en vigueur dès le 1. 1. 2007
+17.10.2007 O
+ROB 07–107 (art. 17); O sur la police (OPol); en vigueur dès le 1. 1. 2008
