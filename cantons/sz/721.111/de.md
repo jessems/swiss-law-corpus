@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "721.111"
 title: "Verordnung über Abgeltungen und Bewirtschaftungsbeiträge"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/84996/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/84998/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17228"
 format: "pdf-layout"
 ---
@@ -51,23 +51,27 @@ beschliesst:
 
 <sup>1</sup> Für Streue- und Trockenstandorte wird der Bewirtschaftungsbeitrag zusätzlich zu den Beiträgen nach der Landwirtschaftsgesetzgebung ausgerichtet. Gestützt auf die Bonitierung, die Nutzungsart und die Zonen nach Landwirtschaftsrecht berechnet er sich wie folgt (Fr./Are/Jahr):
 
-| Erschwernis | Ansätze bei ordentlicher Nutzung |  |  |  |
-|---|---|---|---|---|
-| Bonitierung | Ackerbauzone; | Hügelzone | Bergzonen | Bergzonen 3 und 4; |
-| Punkte | Übergangszonen |  | 1 und 2 | Sömmerungsgebiet |
-| 0 - 5 | -.-- | -.-- | -.-- | -.-- |
-| 6 - 7 | -.50 | -.50 | 1.-- | 1.-- |
-| 8 | 1.-- | 1.-- | 2.-- | 2.-- |
-| 9 | 1.-- | 1.-- | 3.-- | 4.-- |
-| 10 | 1.-- | 1.50 | 4.-- | 5.-- |
-| 11 | 1.50 | 1.50 | 5.-- | 6.-- |
-| 12 | 1.50 | 2.-- | 6.-- | 8.-- |
+| Erschwernis | Ansätze bei ordentlicher Nutzung |
+|---|---|
+
+Bonitierung Ackerbauzone; Hügelzone Bergzonen Bergzonen 3 und 4;
+
+| Punkte Übergangszonen | 1 und 2 Sömmerungsgebiet |
+|---|---|
+| 0 - 5 -.-- -.-- | -.-- -.-- |
+| 6 - 7 -.50 -.50 | 1.-- 1.-- |
+| 8 1.-- 1.-- | 2.-- 2.-- |
+| 9 1.-- 1.-- | 3.-- 4.-- |
+
+10 1.-- 1.50 4.-- 5.-- 11 1.50 1.50 5.-- 6.-- 12 1.50 2.-- 6.-- 8.--
+
 | 13 - 14 | 2.-- | 2.50 | 7.-- | 9.-- |
+|---|---|---|---|---|
 | 15 - 17 | 2.-- | 3.-- | 8.-- | 10.-- |
 | 18 - 19 | 2.50 | 4.50 | 9.-- | 11.-- |
 | 20 - 25 | 3.-- | 5.-- | 9.-- | 12.-- |
 | Zuschläge: a) | 15.-- | 13.-- | 9.-- | 7.-- |
-| b) | 9.-- | 6.-- | 4.-- | 2.-- |
+|  | b) 9.-- 6.-- 4.-- 2.-- |  |  |  |
 
 <sup>2</sup> Zuschläge gemäss Absatz 1 werden für Flächen ausbezahlt, bei denen kein Anspruch auf Ökobeiträge nach der Verordnung über Direktzahlungen an die Landwirtschaft (DZV) vom 7. Dezember 1998 besteht:
 
@@ -111,13 +115,19 @@ Zu Unrecht bezogene Abgeltungen und Beiträge sind zurückzuerstatten.
 
 <sup>1</sup> Die Regelungen dieser Verordnung gelten nach § 19 der Verordnung über den Biotopschutz und den ökologischen Ausgleich auch für Abgeltungen und Bewirtschaftungsbeiträge der Gemeinden.
 
-<sup>2</sup> Die Gemeinden haben ihre Gesuche für Bundessubventionen unter Beilage der Vereinbarungen mit den Grundeigentümern und Bewirtschaftern (Abgeltungen) oder der ausgefüllten Beitragslisten des Bundes (Bewirtschaftungsbeiträge) an die kantonale Fachstelle für den Naturschutz zu richten.
+<sup>2</sup> Die kantonale Fachstelle für den Naturschutz kann auf Antrag der Gemeinde die jährlichen Auszahlungen durchführen. Sie veranlasst gestützt auf die Vereinbarungen der Gemeinde die Auszahlungen an die Bewirtschafter, rechnet die Bundessubventionen ab und stellt der Gemeinde die Nettobeiträge gesamthaft in Rechnung.
 
-<sup>3</sup> Die kantonale Fachstelle für den Naturschutz kann auf Antrag der Gemeinde die jährlichen Auszahlungen durchführen. Sie veranlasst gestützt auf die Vereinbarungen der Gemeinde die Auszahlungen an die Bewirtschafter, rechnet die Bundessubventionen ab und stellt der Gemeinde die Nettobeiträge gesamthaft in Rechnung.
+###### § 11a[^10] Bundesbeiträge an Gemeinden und Dritte
+
+<sup>1</sup> Gemeinden sowie Organisationen und Privatpersonen haben ihre Gesuche für Bundesbeiträge an die kantonale Fachstelle Naturschutz zu richten.
+
+<sup>2</sup> Die jährlich wiederkehrenden Bundesbeiträge an die Pflege und Bewirtschaftung der kommunalen Schutzobjekte werden in der Programmvereinbarung zwischen Bund und Kanton festgelegt. Sie werden nach Massgabe der beitragspflichtigen Vertragsflächen anteilsmässig an die Gemeinden weitergeleitet.
+
+<sup>3</sup> Die Bundesbeiträge für ausserordentliche, durch Gemeinden oder Dritte ausgeführte Schutz- und Pflegemassnahmen nach § 17 Verordnung über den Biotopschutz und den ökologischen Ausgleich werden in der Programmvereinbarung zwischen Bund und Kanton festgelegt. Sie werden vollumfänglich an die betreffende Gemeinde oder an die betreffende Organisation oder Privatperson weitergeleitet.
 
 # IV. Übergangs- und Schlussbestimmungen
 
-###### § 12[^10] Erstmalige Anwendung
+###### § 12[^11] Erstmalige Anwendung
 
 <sup>1</sup> Die neuen Ansätze nach § 4 gelten erstmals ab dem Bewirtschaftungsjahr 2002.
 
@@ -135,19 +145,20 @@ Für den Vollzug dieser Verordnung wird das Justizdepartement als zuständig erk
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt mit der Veröffentlichung in Kraft.[^11]
+<sup>2</sup> Sie tritt mit der Veröffentlichung in Kraft.[^12]
 
-<sup>3</sup> Mit ihrem Inkrafttreten wird die Verordnung über Bewirtschaftungsbeiträge und Abgeltungen in Naturschutzgebieten vom 2. Juli 1985[^12] aufgehoben.
+<sup>3</sup> Mit ihrem Inkrafttreten wird die Verordnung über Bewirtschaftungsbeiträge und Abgeltungen in Naturschutzgebieten vom 2. Juli 1985[^13] aufgehoben.
 
-[^1]: GS 18-294 mit Änderungen vom 22. Februar 2000 (Abl 2000 302) und vom 4. Juni 2002 (Abl 2002 954).
+[^1]: GS 18-294 mit Änderungen vom 22. Februar 2000 (GS 19-557), vom 4. Juni 2002 (GS 20-226) und vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159d).
 [^2]: Erlasstitel in der Fassung vom 4. Juni 2002.
 [^3]: SRSZ 721.110.
-[^4]: Abs. 1 Fassung vom 4. Juni 2002.
-[^5]: Abs. 1 und 3 Fassung vom 4. Juni 2002.
+[^4]: Abs. 1 in der Fassung vom 4. Juni 2002.
+[^5]: Abs. 1 und 3 in der Fassung vom 4. Juni 2002.
 [^6]: Fassung vom 4. Juni 2002.
 [^7]: Fassung vom 4. Juni 2002.
 [^8]: Fassung vom 4. Juni 2002.
-[^9]: Abs. 3 neu eingefügt am 4. Juni 2002.
-[^10]: Fassung vom 4. Juni 2002.
-[^11]: In Kraft getreten am 18. Dezember 1992; Änderung vom 22. Februar 2000 am 3. März 2000 (Abl 2000 303) und Änderung vom 4. Juni 2002 am 1. Januar 2002 (Abl 2002 956).
-[^12]: GS 17-550.
+[^9]: Abs. 2 aufgehoben am 11. Dezember 2007; bisheriger Abs. 3 wird zu Abs. 2.
+[^10]: Neu eingefügt am 11. Dezember 2007.
+[^11]: Fassung vom 4. Juni 2002.
+[^12]: In Kraft getreten am 18. Dezember 1992; Änderungen vom 22. Februar 2000 am 3. März 2000 (Abl 2000 303), vom 4. Juni 2002 am 1. Januar 2002 (Abl 2002 956) und vom 11. Dezember 2007 am 1. Januar 2008 (Abl 2007 2402).
+[^13]: GS 17-550.
