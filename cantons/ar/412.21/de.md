@@ -3,13 +3,13 @@ jurisdiction: "AR"
 number: "412.21"
 title: "Verordnung über die Anstellung der Lehrenden an den Volksschulen"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/186965/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/186966/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2166"
 format: "pdf"
 ---
 
-871
+1036
 
 Ausserrhodische Gesetzessammlung
 
@@ -19,26 +19,24 @@ Verordnung
 über die Anstellung der Lehrenden
 an den Volksschulen
 (Anstellungsverordnung Volksschule)
-Änderung vom 14. Juni 2004
-Der Kantonsrat des Kantons Appenzell A.Rh.
+Änderung vom 24. Oktober 20051)
+Der Kantonsrat von Appenzell Ausserrhoden
 beschliesst:
 I.
 Die Verordnung vom 26. März 2001 über die Anstellung der Lehrenden an den
 Volksschulen (Anstellungsverordnung Volksschule) wird wie folgt geändert:
 
-Art. 15
-Nach langjähriger Anstellung an einer öffentlichen Schule im Kanton, davon
-die letzten fünf Jahre in der gleichen Gemeinde, mit einem durchschnittlichen
-Beschäftigungsgrad von mindestens 50% haben Lehrende Anspruch auf eine Intensivweiterbildung. Diese kann wie folgt bezogen werden:
-a) Einmal 4 Monate zu 75% besoldet nach mindestens fünfzehnjähriger Anstellung, oder
-b) einmal 3 Monate zu 90% besoldet nach mindestens fünfzehnjähriger Anstellung.
-lit. c, aufgehoben.
-1
+Art. 1
+(Abs. 1 unverändert)
+2
 
-(Abs. 2 bis 4 unverändert)
+Unterrichten Lehrende an Volksschulabteilungen kantonaler Schulen nach
+Art. 5 Abs. 1 Satz 2 des Schulgesetzes, richten sich die Anstellungsbedingungen mit Ausnahme der Besoldung nach dem Personalgesetz und dessen
+Ausführungsvorschriften.
 
 II.
-Der Regierungsrat bestimmt das Inkrafttreten.1)
+Diese Änderung tritt am 1. Januar 2008 in Kraft.
+
 1)
 
-1. August 2005
+Vgl. Art. 74 Personalgesetz (bGS 142.21)
