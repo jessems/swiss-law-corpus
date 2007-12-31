@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/50/685_709_769"
 title: "Loi fédérale du 15 juin 1934 sur la procédure pénale"
 short: "PPF"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/685_709_769/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-50-685_709_769-20070101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/685_709_769/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-50-685_709_769-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur la procédure pénale
 
 312.0
 
-du 15 juin 1934 (Etat le 18 avril 2006)
+du 15 juin 1934 (Etat le 1er janvier 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 106, 112 et 114 de la constitution1,2
@@ -239,50 +239,66 @@ Procédure pénale fédérale
 3 La police judiciaire de la Confédération collabore, en règle générale, avec les auto-
 
 rités de police compétentes des cantons. Dans chaque cas, elle les informe de ses
-recherches, dès que le but et l’avancement de la procédure le permettent.36
+recherches, dès que le but et l’avancement de la procédure le permettent.
+4 Dans le cadre des crédits approuvés, la Confédération indemnise les cantons pour
+
+les frais extraordinaires qui découlent de leur activité en tant que police judiciaire de
+la Confédération.36
+5 Si les frais extraordinaires sont couverts par le paiement de frais de procédure ou
+
+par une confiscation, le canton est tenu de restituer à la Confédération les indemnités
+reçues.37
+6 Le Conseil fédéral règle dans une ordonnance:
+
+a.
+
+les catégories des frais qui peuvent être qualifiés d’extraordinaires;
+
+b.
+
+le montant des indemnités; il peut prévoir des montants forfaitaires pour les
+frais en personnel.38
+
+7 Par voie de convention avec les cantons concernés, le procureur général peut régler
+
+les détails relatifs à la fourniture de prestations, aux frais qui peuvent être pris en
+compte et à leur remboursement dans les limites fixées par l’ordonnance du Conseil
+fédéral.39 40
 
 VI. De la délégation de juridiction
-Art. 1837
+Art. 1841
 1 Le procureur général peut déléguer aux autorités cantonales l’instruction et le
 
 jugement d’une affaire de droit pénal fédéral relevant de la juridiction fédérale en
-vertu de l’art. 340, ch. 1 et 3, du code pénal (CP)38.
+vertu de l’art. 340, ch. 1 et 3, du code pénal (CP)42.
 2 Lorsqu’une affaire de droit pénal fédéral est soumise aussi bien à la juridiction
 
 fédérale qu’à la juridiction cantonale, le procureur général peut ordonner la jonction
 des causes en main de l’autorité fédérale ou des autorités cantonales.
-3 Exceptionnellement, une affaire de droit pénal fédéral au sens de l’al. 1 peut être
-
-déléguée aux autorités cantonales après la clôture de l’instruction préparatoire. ...39
-4 La cour des plaintes du Tribunal pénal fédéral connaît des litiges entre le ministère
-
-public de la Confédération et les autorités cantonales dans l’application des al. 1 à 3.
-Art. 18bis 40
-1 Dans les cas simples, le procureur général peut déléguer aux autorités cantonales
-
-l’instruction et le jugement d’une affaire de droit pénal fédéral au sens des art. 340,
-ch. 2, et 340bis du code pénal41.
-2 L’art. 18, al. 2 et 4, est applicable par analogie.
 
 36
+
 37
 38
 39
 40
-
 41
+42
 
+Introduit par le ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6087 6088; FF 2006 4043). Voir aussi la disp. trans. mod. 23 mars 2007 à la fin
+du présent texte.
+Introduit par le ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6087 6088; FF 2006 4043).
+Introduit par le ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6087 6088; FF 2006 4043).
+Introduit par le ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6087 6088; FF 2006 4043).
 Nouvelle teneur selon le ch. I de la LF du 22 déc. 1999, en vigueur depuis le
 1er janv. 2002 (RO 2001 3308 3314; FF 1998 1253).
 Nouvelle teneur selon le ch. II de la LF du 24 mars 2000, en vigueur depuis le
 1er janv. 2002 (RO 2000 2725, 2001 3315; FF 1999 4911).
-RS 311.0. Actuellement "l'art. 336 al. 1 et 3".
-Phrase abrogée par le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
-fédéral (RS 173.71).
-Introduit par le ch. II de la LF du 24 mars 2000 (RO 2000 2725, 2001 3315;
-FF 1999 4911). Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le
-Tribunal pénal fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
-RS 311.0. Actuellement "les art. 336 al. 2 et 337".
+RS 311.0. Actuellement "l’art. 336 al. 1 et 3".
 
 5
 
@@ -290,18 +306,62 @@ RS 311.0. Actuellement "les art. 336 al. 2 et 337".
 
 Procédure pénale fédérale
 
+3 Exceptionnellement, une affaire de droit pénal fédéral au sens de l’al. 1 peut être
+
+déléguée aux autorités cantonales après la clôture de l’instruction préparatoire. ...43
+4 La cour des plaintes du Tribunal pénal fédéral connaît des litiges entre le ministère
+
+public de la Confédération et les autorités cantonales dans l’application des al. 1 à 3.
+Art. 18bis 44
+1 Dans les cas simples, le procureur général peut déléguer aux autorités cantonales
+
+l’instruction et le jugement d’une affaire de droit pénal fédéral au sens des art. 340,
+ch. 2, et 340bis du code pénal45.
+2 L’art. 18, al. 2 et 4, est applicable par analogie.
+
 Deuxième partie: Procédure pénale fédérale
 Chapitre premier: Dispositions générales
 I. De l’attribution de compétence
-Art. 19 à 2142
+Art. 19 à 2146
 Art. 22
 La juridiction appelée à juger l’auteur principal est aussi compétente pour juger quiconque a participé à l’infraction.
 
 II. Du lieu et de la publicité des débats
-Art. 2343
-La cour des affaires pénales44 siège à l’endroit désigné par le président.
-Art. 2445
+Art. 2347
+La cour des affaires pénales48 siège à l’endroit désigné par le président.
+Art. 2449
 1 Les débats des juridictions pénales de la Confédération sont publics.
+
+43
+44
+
+45
+46
+47
+48
+
+49
+
+6
+
+Phrase abrogée par le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
+fédéral (RS 173.71).
+Introduit par le ch. II de la LF du 24 mars 2000 (RO 2000 2725, 2001 3315;
+FF 1999 4911). Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le
+Tribunal pénal fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
+RS 311.0. Actuellement "les art. 336 al. 2 et 337".
+Abrogés par l’art. 398 al. 2 let. o CP (RS 3 193).
+Nouvelle teneur selon le ch. I 3 de la LF du 8 oct. 1999 sur l’abolition des Assises
+fédérales, en vigueur depuis le 1er mars 2000 (RO 2000 505 511; FF 1999 7145).
+Nouvelle expression selon le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal
+pénal fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71). Il a été tenu compte de ette
+modification dans tout le présent texte.
+Nouvelle teneur selon l’art. 168 ch. I OJ, en vigueur depuis le 1er janv. 1945 [RS 3 521].
+
+Procédure pénale fédérale
+
+312.0
+
 2 Le tribunal peut ordonner le huis clos total ou partiel, dans l’intérêt de l’ordre
 
 public, des bonnes moeurs ou de la sûreté de l’Etat ou lorsque l’intérêt d’une partie
@@ -316,27 +376,6 @@ rale, viole ses devoirs légaux ou se conduit d’une façon inconvenante peut �
 condamné par le tribunal ou par le juge d’instruction à une amende disciplinaire de
 300 francs au plus ou à des arrêts pour vingt-quatre heures au plus. La peine des
 arrêts peut être déclarée immédiatement exécutoire.
-
-42
-43
-44
-
-45
-
-6
-
-Abrogés par l’art. 398 al. 2 let. o CP (RS 3 193).
-Nouvelle teneur selon le ch. I 3 de la LF du 8 oct. 1999 sur l’abolition des Assises
-fédérales, en vigueur depuis le 1er mars 2000 (RO 2000 505 511; FF 1999 7145).
-Nouvelle expression selon le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal
-pénal fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71). Il a été tenu compte de ette
-modification dans tout le présent texte.
-Nouvelle teneur selon l’art. 168 ch. I OJ, en vigueur depuis le 1er janv. 1945 [RS 3 521].
-
-Procédure pénale fédérale
-
-312.0
-
 2 En outre, les témoins et experts qui, sans motif suffisant, ne se présentent pas sur
 
 mandat de comparution peuvent être amenés et les experts qui ne s’acquittent pas de
@@ -358,8 +397,14 @@ l’ordre.
 placés sous la sauvegarde du président.
 3 Le juge d’instruction a les mêmes attributions que le président.
 
-IV. Entraide judiciaire46
-Art. 2747
+7
+
+312.0
+
+Procédure pénale fédérale
+
+IV. Entraide judiciaire50
+Art. 2751
 1 Les autorités fédérales, cantonales et communales assistent dans l’accomplisse-
 
 ment de leur tâche les autorités chargées de poursuivre et de juger les affaires de
@@ -383,43 +428,56 @@ sous réserve d’une base légale spécifique.
 4 Les organisations chargées de tâches de droit public sont, dans les limites de ces
 
 tâches, tenues de prêter assistance de la même manière que les autorités.
-
-46
-47
-
-Nouvelle teneur selon le ch. I de la LF du 19 juin 1992, en vigueur depuis le
-1er juillet 1993 (RO 1993 1993 1998; FF 1990 III 1161).
-Introduit par le ch. I de la LF du 19 Juin 1992, en vigueur depuis le 1er juillet 1993
-(RO 1993 1993 1998; FF 1990 III 1161).
-
-7
-
-312.0
-
-Procédure pénale fédérale
-
 5 Les contestations entre autorités administratives fédérales sont tranchées par le
 
-département dont relèvent les autorités concernées ou par le Conseil fédéral; les contestations entre Confédération et cantons le sont par la cour des plaintes48.
+département dont relèvent les autorités concernées ou par le Conseil fédéral; les contestations entre Confédération et cantons le sont par la cour des plaintes52.
 6 Au
 
-surplus, les art. 352 à 358 du code pénal49 sont applicables en matière
-d’entraide judiciaire.50
+surplus, les art. 352 à 358 du code pénal53 sont applicables en matière
+d’entraide judiciaire.54
 
-Art. 27bis 51
+Art. 27bis 55
 1 Les cantons sont tenus de prêter gratuitement leur concours à l’exercice de la jus-
 
 tice pénale par la Confédération. La caisse du tribunal rembourse toutefois les
 dépenses nécessaires pour les experts et les témoins et pour l’aménagement des
 locaux d’audience ou d’instruction, de même que les frais d’entretien des personnes
 en détention préventive.
-2 ...52
+2 ...56
+
+50
+51
+52
+
+53
+54
+55
+56
+
+8
+
+Nouvelle teneur selon le ch. I de la LF du 19 juin 1992, en vigueur depuis le
+1er juillet 1993 (RO 1993 1993 1998; FF 1990 III 1161).
+Introduit par le ch. I de la LF du 19 Juin 1992, en vigueur depuis le 1er juillet 1993
+(RO 1993 1993 1998; FF 1990 III 1161).
+Nouvelle expression selon le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal
+pénal fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71). Il a été tenu compte de ette
+modification dans tout le présent texte.
+RS 311.0. Actuellement "les art. 356 à 362".
+Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
+fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
+Anciennement art. 27.
+Abrogé par l’art. 398 al. 2 let. o CP (RS 3 193).
+
+Procédure pénale fédérale
+
+312.0
 
 Art. 28
 1 L’autorité du canton dans lequel la cour des affaires pénales est appelée à siéger
 
 met à sa disposition des locaux appropriés. Elle est tenue en outre de préparer des
-locaux où le juge d’instruction fédéral puisse procéder à son office.53
+locaux où le juge d’instruction fédéral puisse procéder à son office.57
 2 Les gardes, escortes et geôliers sont fournis, à réquisition du président de la juri-
 
 diction fédérale ou du juge d’instruction fédéral, par l’autorité du canton où s’exerce
@@ -432,32 +490,7 @@ venus.
 
 ordres du président de la juridiction fédérale ou du juge d’instruction fédéral.
 
-48
-
-49
-50
-51
-52
-53
-
-8
-
-Nouvelle expression selon le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal
-pénal fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71). Il a été tenu compte de ette
-modification dans tout le présent texte.
-RS 311.0. Actuellement "les art. 356 à 362".
-Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
-fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
-Anciennement art. 27.
-Abrogé par l’art. 398 al. 2 let. o CP (RS 3 193).
-Nouvelle teneur selon le ch. I 3 de la LF du 8 oct. 1999 sur l’abolition des Assises
-fédérales, en vigueur depuis le 1er mars 2000 (RO 2000 505 511; FF 1999 7145).
-
-Procédure pénale fédérale
-
-312.0
-
-IVbis.54 Traitement de données personnelles
+IVbis.58 Traitement de données personnelles
 Art. 29bis
 1 Les données personnelles ne peuvent être traitées que dans la mesure où elles sont
 
@@ -482,22 +515,15 @@ l’instruction préparatoire. Les autorités, auxquelles des données inexactes
 un caractère litigieux ont été communiquées, doivent être informées sans délai de la
 rectification ou de la mention du caractère litigieux (art. 102bis, al. 3 et 4).
 
-6 L’art. 21 de la loi fédérale du 19 juin 199255 sur la protection des données est
+6 L’art. 21 de la loi fédérale du 19 juin 199259 sur la protection des données est
 applicable aux données qui ne sont plus utiles.
 
-V. Des mandats de comparution et des procès-verbaux
-Art. 30
-Le mandat de comparution est signé de l’autorité dont il émane. Il indique:
-la personne citée, désignée aussi exactement que possible par son nom, sa profession
-et son domicile;
-le jour et l’heure, ainsi que le lieu de comparution;
-la qualité en laquelle la personne citée doit comparaître (inculpé, témoin ou expert);
-la date à laquelle l’acte a été dressé;
-les conséquences du défaut de comparution.
+57
+58
+59
 
-54
-55
-
+Nouvelle teneur selon le ch. I 3 de la LF du 8 oct. 1999 sur l’abolition des Assises
+fédérales, en vigueur depuis le 1er mars 2000 (RO 2000 505 511; FF 1999 7145).
 Introduit par le ch. I de la LF du 19 Juin 1992, en vigueur depuis le 1er juillet 1993
 (RO 1993 1993 1998; FF 1990 III 1161).
 RS 235.1
@@ -508,12 +534,21 @@ RS 235.1
 
 Procédure pénale fédérale
 
+V. Des mandats de comparution et des procès-verbaux
+Art. 30
+Le mandat de comparution est signé de l’autorité dont il émane. Il indique:
+la personne citée, désignée aussi exactement que possible par son nom, sa profession
+et son domicile;
+le jour et l’heure, ainsi que le lieu de comparution;
+la qualité en laquelle la personne citée doit comparaître (inculpé, témoin ou expert);
+la date à laquelle l’acte a été dressé;
+les conséquences du défaut de comparution.
 Art. 31
 1 En règle générale, le mandat de comparution est notifié par La Poste Suisse en la
 
 forme prescrite pour la remise d’actes judiciaires. La notification peut aussi être faite
 par un huissier ou par la police, en particulier lorsque la personne citée ne peut pas
-être atteinte par La Poste Suisse.56
+être atteinte par La Poste Suisse.60
 2 Le porteur remet à la personne citée un exemplaire du mandat de comparution et en
 
 atteste la notification sur le double.
@@ -537,6 +572,17 @@ formalités légales accomplies.
 
 le greffier.
 
+60
+
+10
+
+Nouvelle teneur selon le ch. 7 de l’appendice à la loi du 30 avril 1997 sur l’organisation
+de la Poste, en vigueur depuis le 1er janv. 1998 (RS 783.1).
+
+Procédure pénale fédérale
+
+312.0
+
 VI. Des parties et de la défense
 Art. 34
 Aux termes de la présente loi, sont considérés comme parties l’inculpé, le procureur
@@ -545,22 +591,7 @@ Art. 35
 1 L’inculpé a, en tout état de la cause, le droit de se pourvoir d’un défenseur. Le juge
 
 doit l’en informer au premier interrogatoire. Le procureur général et le juge doivent
-l’en informer au début du premier interrogatoire.57
-
-56
-57
-
-10
-
-Nouvelle teneur selon le ch. 7 de l’appendice à la loi du 30 avril 1997 sur l’organisation
-de la Poste, en vigueur depuis le 1er janv. 1998 (RS 783.1).
-Nouvelle teneur de la phrase selon le ch. I de la LF du 22 déc. 1999, en vigueur depuis le
-1er janv. 2002 (RO 2001 3308 3314; FF 1998 1253).
-
-Procédure pénale fédérale
-
-312.0
-
+l’en informer au début du premier interrogatoire.61
 2 Exceptionnellement,
 
 le président du tribunal peut autoriser deux défenseurs à
@@ -587,42 +618,41 @@ indigence.
 3 La défense de plusieurs inculpés peut être confiée à une seule personne, en tant que
 
 cela est compatible avec la mission de la défense.
-4 ...58
+4 ...62
 
 Art. 37
 1 Le
 
 défenseur désigné d’office est nommé par le juge d’instruction durant
-l’instruction préparatoire, par le procureur général durant l’enquête.59
+l’instruction préparatoire, par le procureur général durant l’enquête.63
 
-2 Il conserve généralement son mandat pour la suite de la procédure. Le président du
+61
+62
+63
 
-tribunal peut désigner à titre exceptionnel un autre défenseur, si des raisons particulières le justifient.
-Art. 3860
-1 L’indemnité du défenseur désigné d’office est fixée par le tribunal, en cas de non-
-
-lieu, par le procureur général.
-2 Si l’inculpé est indigent (art. 36, al. 2), la Caisse fédérale prend en charge l’indem-
-
-nité du défenseur désigné d’office.
-
-58
-59
-60
-
+Nouvelle teneur de la phrase selon le ch. I de la LF du 22 déc. 1999, en vigueur depuis le
+1er janv. 2002 (RO 2001 3308 3314; FF 1998 1253).
 Abrogé par le ch. I 3 de la LF du 8 oct. 1999 sur l’abolition des Assises fédérales
 (RO 2000 505; FF 1999 7145).
 Nouvelle teneur selon le ch. I de la LF du 22 déc. 1999, en vigueur depuis le
 1er janv. 2002 (RO 2001 3308 3314; FF 1998 1253).
-Nouvelle teneur selon le ch. I 4 de la LF du 19 déc. 2003 sur le programme d’allégement
-budgétaire 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1633 1647;
-FF 2003 5091).
 
 11
 
 312.0
 
 Procédure pénale fédérale
+
+2 Il conserve généralement son mandat pour la suite de la procédure. Le président du
+
+tribunal peut désigner à titre exceptionnel un autre défenseur, si des raisons particulières le justifient.
+Art. 3864
+1 L’indemnité du défenseur désigné d’office est fixée par le tribunal, en cas de non-
+
+lieu, par le procureur général.
+2 Si l’inculpé est indigent (art. 36, al. 2), la Caisse fédérale prend en charge l’indem-
+
+nité du défenseur désigné d’office.
 
 VII. De l’interrogatoire de l’inculpé
 Art. 39
@@ -643,6 +673,19 @@ cation contraire à la vérité, ni aucune question captieuse. Il lui est notamm
 
 Art. 42
 Si l’inculpé avoue le fait, le juge l’invite à en faire le récit détaillé et à dire ses mobiles.
+
+64
+
+12
+
+Nouvelle teneur selon le ch. I 4 de la LF du 19 déc. 2003 sur le programme d’allégement
+budgétaire 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1633 1647;
+FF 2003 5091).
+
+Procédure pénale fédérale
+
+312.0
+
 Art. 43
 1 Le procès-verbal énonce les circonstances de la cause d’après l’exposé de l’in-
 
@@ -657,16 +700,10 @@ L’inculpé ne peut être l’objet d’un mandat d’arrêt que s’il existe 
 remplie:
 1.
 
-12
-
 si sa fuite est présumée imminente. La fuite est notamment présumée imminente lorsque l’inculpé est prévenu d’une infraction punie de réclusion ou
-
-Procédure pénale fédérale
-
-312.0
-
 qu’il n’est pas en mesure d’établir son identité ou n’a pas de domicile en
 Suisse;
+
 2.
 
 si des circonstances déterminées font présumer qu’il veut détruire les traces
@@ -674,7 +711,7 @@ de l’infraction ou induire des témoins ou coïnculpés à faire de fausses d�
 
 Art. 45
 Sont compétents pour décerner le mandat d’arrêt:
-1.61 avant l’ouverture de l’instruction préparatoire, le procureur général et les
+1.65 avant l’ouverture de l’instruction préparatoire, le procureur général et les
 autorités cantonales compétentes, conformément à la présente loi;
 2.
 
@@ -694,9 +731,19 @@ tions pénales applicables, ainsi que la cause de l’arrestation.
 après.
 4 Le procès-verbal énonce les faits sur lesquels se fonde le mandat d’arrêt.
 
-Art. 4762
-1 L’inculpé détenu est conduit sans délai devant l’autorité qui a décerné le mandat
+65
 
+Nouvelle teneur selon le ch. I de la LF du 22 déc. 1999, en vigueur depuis le
+1er janv. 2002 (RO 2001 3308 3314; FF 1998 1253).
+
+13
+
+312.0
+
+Procédure pénale fédérale
+
+Art. 4766
+1 L’inculpé détenu est conduit sans délai devant l’autorité qui a décerné le mandat
 d’arrêt et est interrogé par celle-ci sur les faits de la cause dans les 24 heures.
 2 S’il subsiste un motif d’arrestation, le procureur général fait conduire l’inculpé
 
@@ -711,20 +758,6 @@ d’office pour la procédure d’arrestation.
 4 L’autorité judiciaire décide, dans les 48 heures, du maintien ou de la levée de la
 détention préventive. Elle notifie aux parties une décision écrite, accompagnée d’une
 brève motivation, même si la décision a déjà été signifiée verbalement.
-61
-62
-
-Nouvelle teneur selon le ch. I de la LF du 22 déc. 1999, en vigueur depuis le
-1er janv. 2002 (RO 2001 3308 3314; FF 1998 1253).
-Nouvelle teneur selon le ch. I de la LF du 22 déc. 1999, en vigueur depuis le
-1er janv. 2002 (RO 2001 3308 3314; FF 1998 1253).
-
-13
-
-312.0
-
-Procédure pénale fédérale
-
 5 L’inculpé détenu doit être sans délai informé de son droit de se pourvoir d’un
 
 défenseur (art. 35 ss), de présenter en tout temps une requête de mise en liberté
@@ -744,6 +777,18 @@ Art. 50
 L’inculpé est mis en liberté dès que la détention ne se justifie plus. Il peut être tenu
 de prendre par écrit l’engagement d’obtempérer à tout mandat de comparution qui
 lui serait notifié au domicile élu.
+
+66
+
+14
+
+Nouvelle teneur selon le ch. I de la LF du 22 déc. 1999, en vigueur depuis le
+1er janv. 2002 (RO 2001 3308 3314; FF 1998 1253).
+
+Procédure pénale fédérale
+
+312.0
+
 Art. 51
 1 La cour des plaintes est informée de toute arrestation ou mise en liberté ordonnée
 
@@ -751,37 +796,17 @@ au cours de l’instruction préparatoire.
 2 Si le juge d’instruction entend maintenir au-delà de quatorze jours la détention pré-
 
 ventive ordonnée en vertu de l’art. 44, ch. 2, il doit présenter à la cour des plaintes
-avant l’expiration de ce délai une requête de prolongation de la détention.63
+avant l’expiration de ce délai une requête de prolongation de la détention.67
 3 Ces
 
 dispositions s’appliquent également lors de l’enquête à toute arrestation
-ordonnée exclusivement en raison d’un danger de collusion (art. 44, ch. 2).64
+ordonnée exclusivement en raison d’un danger de collusion (art. 44, ch. 2).68
 
 Art. 52
 1 L’inculpé peut demander en tout temps d’être mis en liberté.
 2 En cas de refus du juge d’instruction ou du procureur général, la décision peut être
 
-l’objet d’un recours à la cour des plaintes. ...65.66
-
-63
-64
-65
-66
-
-14
-
-Nouvelle teneur selon le ch. I de la LF du 22 déc. 1999, en vigueur depuis le
-1er janv. 2002 (RO 2001 3308 3314; FF 1998 1253).
-Introduit par selon le ch. I de la LF du 22 déc. 1999, en vigueur depuis le 1er janv. 2002
-(RO 2001 3308 3314; FF 1998 1253).
-2e phrase abrogée le ch. I de la LF du 19 juin 1992 (RO 1993 1993; FF 1990 III 1161).
-Nouvelle teneur selon le ch. 2 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
-(RS 313.0).
-
-Procédure pénale fédérale
-
-312.0
-
+l’objet d’un recours à la cour des plaintes. ...69.70
 Art. 53
 L’inculpé détenu ou sur le point d’être incarcéré pour présomption de fuite peut être
 mis ou laissé en liberté sous la condition de fournir des sûretés garantissant qu’en
@@ -801,6 +826,25 @@ il est incarcéré nonobstant les sûretés fournies. Celles-ci sont dégagées.
 Art. 56
 La caution est libérée si elle a prévenu le juge des préparatifs de fuite de l’inculpé
 assez tôt pour que celui-ci eût pu être arrêté.
+67
+68
+69
+70
+
+Nouvelle teneur selon le ch. I de la LF du 22 déc. 1999, en vigueur depuis le
+1er janv. 2002 (RO 2001 3308 3314; FF 1998 1253).
+Introduit par selon le ch. I de la LF du 22 déc. 1999, en vigueur depuis le 1er janv. 2002
+(RO 2001 3308 3314; FF 1998 1253).
+2e phrase abrogée le ch. I de la LF du 19 juin 1992 (RO 1993 1993; FF 1990 III 1161).
+Nouvelle teneur selon le ch. 2 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
+(RS 313.0).
+
+15
+
+312.0
+
+Procédure pénale fédérale
+
 Art. 57
 Les sûretés sont dégagées lorsque la détention ne se justifie plus, que l’instruction
 aboutit à un non-lieu, que l’accusé est acquitté ou qu’il se présente pour subir sa
@@ -813,13 +857,6 @@ La décision relative au dégagement ou à l’échéance des sûretés appartie
 Art. 60
 Les sûretés échues sont employées d’abord à payer les frais, puis à réparer le dommage et enfin à acquitter l’amende. L’excédent tombe dans la caisse du Tribunal
 fédéral, mais il est restitué immédiatement si le condamné se présente avant l’expiration du délai de prescription.
-
-15
-
-312.0
-
-Procédure pénale fédérale
-
 Art. 61
 1 Le juge a le droit d’accorder, sur requête, un sauf-conduit à l’inculpé absent du
 pays, le cas échéant, sous conditions.
@@ -842,25 +879,46 @@ arrestation. Il en est de même de celui qui est témoin d’un crime ou d’un 
 survient immédiatement après cette infraction.
 2 L’auteur appréhendé doit être livré immédiatement à la police.
 
+16
+
+Procédure pénale fédérale
+
+312.0
+
 Art. 64
 S’il est impossible d’exécuter le mandat, des recherches sont ordonnées. Le mandat
 peut être publié. La publication désignera l’inculpé aussi exactement que possible et
 indiquera à qui il doit être amené.
 
 IX. Du séquestre, de la perquisition, de la confiscation
-et de la surveillance67
+et de la surveillance71
 Art. 65
 1 Les objets pouvant servir de pièces à conviction sont séquestrés et placés en lieu
 
 sûr ou marqués. Leur détenteur est tenu de les délivrer sur sommation de l’autorité
-compétente. Les objets et les valeurs qui feront probablement l’objet d’une confiscation peuvent également être séquestrés.68
+compétente. Les objets et les valeurs qui feront probablement l’objet d’une confiscation peuvent également être séquestrés.72
 2 Aux mêmes conditions, une restriction au droit d’aliéner des immeubles peut être
-ordonnée et mentionnée au registre foncier.69
-67
-68
-69
+ordonnée et mentionnée au registre foncier.73
 
-16
+Art. 6674
+1 La surveillance de la correspondance par poste et télécommunication est régie par
+
+loi fédérale du 6 octobre 2000 sur la surveillance de la correspondance par poste et
+télécommunication75.
+2 Le juge d’instruction ou, avant l’ouverture de l’instruction préparatoire, le procu-
+
+reur général peut ordonner l’utilisation d’appareils techniques de surveillance
+(art. 179bis ss CP76). Pour les conditions et la procédure, la loi fédérale du 6 octobre
+2000 sur la surveillance de la correspondance par poste et télécommunication
+s’applique par analogie.
+
+71
+72
+73
+74
+
+75
+76
 
 Nouvelle teneur selon le ch. I de la LF du 23 mars 1979 sur la protection de la vie privée,
 en vigueur depuis le 1er oct. 1979 (RO 1979 1170 1179; FF 1976 I 521 II 1529).
@@ -868,24 +926,20 @@ Phrase introduite le ch. I de la LF du 22 déc. 1999, en vigueur depuis le 1er j
 (RO 2001 3308 3314; FF 1998 1253).
 Introduit par le ch. I de la LF du 22 déc. 1999, en vigueur depuis le 1er janv. 2002
 (RO 2001 3308 3314; FF 1998 1253).
+Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 6 oct. 2000 sur la surveillance de la
+correspondance par poste et télécommunication, en vigueur depuis le 1er janv. 2002
+(RS 780.1).
+RS 780.1
+RS 311.0
 
-Procédure pénale fédérale
+17
 
 312.0
 
-Art. 6670
-1 La surveillance de la correspondance par poste et télécommunication est régie par
+Procédure pénale fédérale
 
-loi fédérale du 6 octobre 2000 sur la surveillance de la correspondance par poste et
-télécommunication71.
-2 Le juge d’instruction ou, avant l’ouverture de l’instruction préparatoire, le procu-
-
-reur général peut ordonner l’utilisation d’appareils techniques de surveillance
-(art. 179bis ss CP72). Pour les conditions et la procédure, la loi fédérale du 6 octobre
-2000 sur la surveillance de la correspondance par poste et télécommunication
-s’applique par analogie.
-Art. 66bis à 66quater 73
-Art. 66quinquies 74
+Art. 66bis à 66quater 77
+Art. 66quinquies 78
 Art. 67
 1 S’il est probable que l’inculpé se dissimule dans un logement ou d’autres locaux ou
 
@@ -905,33 +959,6 @@ Art. 69
 
 privé soient respectés dans toute la mesure possible et que le secret professionnel
 visé par l’art. 77 soit sauvegardé.
-70
-
-71
-72
-73
-
-74
-
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 6 oct. 2000 sur la surveillance de la
-correspondance par poste et télécommunication, en vigueur depuis le 1er janv. 2002
-(RS 780.1).
-RS 780.1
-RS 311.0
-Introduits par le ch. I de la LF du 23 mars 1979 sur la protection de la vie privée
-(RO 1979 1170; FF 1976 I 521 II 1529). Abrogés par le ch. 2 de l’annexe à la LF
-du 6 oct. 2000 sur la surveillance de la correspondance par poste et télécommunication
-(RS 780.1).
-Introduit par le ch. 15 de l’annexe à la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461).
-Abrogé par le ch. 2 de l’annexe à la LF du 6 oct. 2000 sur la surveillance de
-la correspondance par poste et télécommunication (RS 780.1).
-
-17
-
-312.0
-
-Procédure pénale fédérale
-
 2 En particulier, les papiers ne sont examinés que s’ils contiennent apparemment des
 
 écrits importants pour l’instruction.
@@ -944,45 +971,40 @@ Art. 70
 Les objets séquestrés ou placés en lieu sûr sont inventoriés en détail. Les intéressés
 en reçoivent copie. Les objets placés en lieu sûr sont marqués d’un sceau officiel ou
 d’une autre façon.
-Art. 7175
-Avant l’ouverture de l’instruction préparatoire, le procureur général ou les agents de
-la police judiciaire qui en ont pouvoir en vertu de la législation cantonale peuvent
-ordonner un séquestre ou une perquisition.
-Art. 7276
-Art. 73
-1 Lorsque les recherches sont suspendues, le procureur général est compétent pour
 
-faire procéder à la confiscation des objets et valeurs. Il communique sa décision par
-écrit, accompagnée d’un bref exposé des motifs, à la personne touchée.77
-2 La décision de confiscation peut faire l’objet d’un recours devant la cour des
-
-plaintes dans les dix jours.78
-
-75
-
-76
 77
+
 78
 
 18
 
-Abrogé par l’art. 398 al. 2 let. o CP (RS 3 193). Nouvelle teneur selon le ch. I de la LF du
-23 mars 1979 sur la protection de la vie privée, en vigueur depuis le 1er oct. 1979
-(RO 1979 1170 1179; FF 1976 I 521 II 1529).
-Abrogé par le ch. 2 de l’annexe à la LF du 6 oct. 2000 sur la surveillance de la
-correspondance par poste et télécommunication (RS 780.1).
-Nouvelle teneur selon le ch. I de la LF du 23 mars 1979 sur la protection de la vie privée,
-en vigueur depuis le 1er oct. 1979 (RO 1979 1170 1179; FF 1976 I 521 II 1529).
-Abrogé par le ch. I de la LF du 23 mars 1979 sur la protection de la vie privée
-(RO 1979 1170; FF 1976 I 521 II 1529). Nouvelle teneur selon le ch. 15 de l’annexe à la
-LF du 4 oct. 1991, en vigueur depuis le 15 fév. 1992 (RO 1992 288 337 art. 2 al. 1 let. h;
-FF 1991 II 461).
+Introduits par le ch. I de la LF du 23 mars 1979 sur la protection de la vie privée
+(RO 1979 1170; FF 1976 I 521 II 1529). Abrogés par le ch. 2 de l’annexe à la LF
+du 6 oct. 2000 sur la surveillance de la correspondance par poste et télécommunication
+(RS 780.1).
+Introduit par le ch. 15 de l’annexe à la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461).
+Abrogé par le ch. 2 de l’annexe à la LF du 6 oct. 2000 sur la surveillance de
+la correspondance par poste et télécommunication (RS 780.1).
 
 Procédure pénale fédérale
 
 312.0
 
-IXbis.79 De la fouille, de l’examen médical et des mesures d’identification
+Art. 7179
+Avant l’ouverture de l’instruction préparatoire, le procureur général ou les agents de
+la police judiciaire qui en ont pouvoir en vertu de la législation cantonale peuvent
+ordonner un séquestre ou une perquisition.
+Art. 7280
+Art. 73
+1 Lorsque les recherches sont suspendues, le procureur général est compétent pour
+
+faire procéder à la confiscation des objets et valeurs. Il communique sa décision par
+écrit, accompagnée d’un bref exposé des motifs, à la personne touchée.81
+2 La décision de confiscation peut faire l’objet d’un recours devant la cour des
+
+plaintes dans les dix jours.82
+
+IXbis.83 De la fouille, de l’examen médical et des mesures d’identification
 Art. 73bis
 1 La police judiciaire peut fouiller une personne si:
 
@@ -1010,6 +1032,35 @@ de police ou de tiers l’exige.
 3 Sauf cas d’urgence, seule une personne du même sexe ou un médecin peut procé-
 
 der à la fouille.
+
+79
+
+80
+81
+82
+
+83
+
+Abrogé par l’art. 398 al. 2 let. o CP (RS 3 193). Nouvelle teneur selon le ch. I de la LF du
+23 mars 1979 sur la protection de la vie privée, en vigueur depuis le 1er oct. 1979
+(RO 1979 1170 1179; FF 1976 I 521 II 1529).
+Abrogé par le ch. 2 de l’annexe à la LF du 6 oct. 2000 sur la surveillance de la
+correspondance par poste et télécommunication (RS 780.1).
+Nouvelle teneur selon le ch. I de la LF du 23 mars 1979 sur la protection de la vie privée,
+en vigueur depuis le 1er oct. 1979 (RO 1979 1170 1179; FF 1976 I 521 II 1529).
+Abrogé par le ch. I de la LF du 23 mars 1979 sur la protection de la vie privée
+(RO 1979 1170; FF 1976 I 521 II 1529). Nouvelle teneur selon le ch. 15 de l’annexe à la
+LF du 4 oct. 1991, en vigueur depuis le 15 fév. 1992 (RO 1992 288 337 art. 2 al. 1 let. h;
+FF 1991 II 461).
+Introduit par le ch. I de la LF du 19 Juin 1992, en vigueur depuis le 1er juillet 1993
+(RO 1993 1993 1998; FF 1990 III 1161).
+
+19
+
+312.0
+
+Procédure pénale fédérale
+
 Art. 73ter
 1 Si nécessaire, le juge peut ordonner l’examen physique ou psychique de l’inculpé
 
@@ -1038,9 +1089,6 @@ atteinte à l’intégrité corporelle n’est licite que si tout risque de pré
 d’urine.
 Art. 73quater
 La police judiciaire peut soumettre à des mesures d’identification:
-
-79
-
 a.
 
 un inculpé, si l’administration des preuves l’exige;
@@ -1049,27 +1097,38 @@ b.
 
 d’autres personnes, aux fins de déterminer l’origine de traces.
 
-Introduit par le ch. I de la LF du 19 Juin 1992, en vigueur depuis le 1er juillet 1993
-(RO 1993 1993 1998; FF 1990 III 1161).
+X. Des témoins et les victimes84
+Art. 74
+En règle générale, chacun est tenu de témoigner.
+Art. 7585
+Ont le droit de refuser leur témoignage:
+a.86 le conjoint, même divorcé, le partenaire enregistré, même si le partenariat est
+dissous, ou la personne menant de fait une vie de couple avec l’inculpé;
 
-19
+84
+85
 
-312.0
+86
+
+20
+
+Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 4 oct. 1991 sur l’aide aux victimes
+d’infractions, en vigueur depuis le 1er janv. 1993 (RS 312.5).
+Nouvelle teneur selon le ch. I 3 de la LF du 23 juin 2000 sur l’adaptation de la législation
+fédérale à la garantie du secret de rédaction, en vigueur depuis le 1er fév. 2001
+(RO 2001 118 120; FF 1999 7145).
+Nouvelle teneur selon le ch. 19 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
+en vigueur depuis le 1er janv. 2007 (RS 211.231).
 
 Procédure pénale fédérale
 
-X. Des témoins et les victimes80
-Art. 74
-En règle générale, chacun est tenu de témoigner.
-Art. 7581
-Ont le droit de refuser leur témoignage:
-a.82 le conjoint, même divorcé, le partenaire enregistré, même si le partenariat est
-dissous, ou la personne menant de fait une vie de couple avec l’inculpé;
-abis.83 les parents et alliés en ligne directe de l’inculpé, ses frères et sœurs ainsi
+312.0
+
+abis.87 les parents et alliés en ligne directe de l’inculpé, ses frères et sœurs ainsi
 que ses beaux-frères et belles-sœurs;
 b.
 
-les personnes qui, en vertu de l’art. 27bis du code pénal84, n’encourront
+les personnes qui, en vertu de l’art. 27bis du code pénal88, n’encourront
 aucune peine et ne feront l’objet d’aucune mesure de coercition fondée sur le
 droit de procédure si elles refusent de témoigner.
 
@@ -1089,31 +1148,6 @@ Aucun fonctionnaire ne peut, sans le consentement de l’autorité supérieure, 
 entendu comme témoin sur un secret qu’il détient en vertu de sa charge ni astreint à
 produire des documents officiels. Au surplus, les dispositions du droit administratif
 fédéral et cantonal sont applicables à cet égard.
-
-80
-81
-
-82
-83
-84
-
-20
-
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 4 oct. 1991 sur l’aide aux victimes
-d’infractions, en vigueur depuis le 1er janv. 1993 (RS 312.5).
-Nouvelle teneur selon le ch. I 3 de la LF du 23 juin 2000 sur l’adaptation de la législation
-fédérale à la garantie du secret de rédaction, en vigueur depuis le 1er fév. 2001
-(RO 2001 118 120; FF 1999 7145).
-Nouvelle teneur selon le ch. 19 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
-en vigueur depuis le 1er janv. 2007 (RS 211.231).
-Introduite par le ch. 19 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur
-depuis le 1er janv. 2007 (RS 211.231).
-RS 311.0. Actuellement "l'art. 28a".
-
-Procédure pénale fédérale
-
-312.0
-
 Art. 79
 Le témoin peut refuser de donner les réponses qui l’exposeraient personnellement ou
 exposeraient l’un de ses proches, au sens de l’art. 75, à des poursuites pénales ou à
@@ -1123,6 +1157,20 @@ En règle générale, les témoins sont cités par un mandat de comparution. Ils
 être informés des conséquences légales du défaut.
 Art. 81
 Chaque témoin est entendu hors de la présence des autres témoins. Il peut être confronté avec d’autres témoins ou avec l’inculpé.
+
+87
+88
+
+Introduite par le ch. 19 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur
+depuis le 1er janv. 2007 (RS 211.231).
+RS 311.0. Actuellement "l’art. 28a".
+
+21
+
+312.0
+
+Procédure pénale fédérale
+
 Art. 82
 Le juge informe le témoin qu’il est tenu de dire la vérité en toute conscience et de ne
 rien dissimuler. Il attire son attention sur les conséquences d’un refus de témoigner
@@ -1152,13 +1200,6 @@ ser son témoignage.
 allégué qu’une peine non rayée au casier judiciaire a été prononcée dans un cas
 déterminé, le juge peut interroger à ce sujet le témoin, s’il l’estime indispensable
 pour apprécier sa sincérité.
-
-21
-
-312.0
-
-Procédure pénale fédérale
-
 Art. 85
 1 Le témoin doit faire oralement une relation suivie en distinguant exactement ce
 
@@ -1178,9 +1219,15 @@ Art. 86
 à confirmer sa déposition sous serment ou par attestation solennelle, à son choix.
 2 Pour le serment, le président lit au témoin la formule que voici:
 
+22
+
+Procédure pénale fédérale
+
+312.0
+
 «Je jure avoir dit en toute conscience la pure vérité et n’avoir rien dissimulé»,
 après quoi le témoin élève la main droite et prononce les mots:
-«Je le jure, aussi vrai que je désire que Dieu m’assiste».85
+«Je le jure, aussi vrai que je désire que Dieu m’assiste».89
 3 Pour l’attestation solennelle, le président lit au témoin la formule que voici:
 
 «Conscient de mon devoir de dire la vérité, je déclare que ma déposition est sincère
@@ -1209,18 +1256,6 @@ Art. 87
 En règle générale, les témoins ne sont tenus de prêter serment ou de donner
 l’attestation solennelle qu’aux débats. Ils peuvent y être astreints auparavant s’il est
 à prévoir qu’aux débats leur audition serait impossible ou particulièrement difficile.
-
-85
-
-22
-
-Dans le texte italien, cet alinéa est fractionné en deux alinéas. Chacune des deux parties
-de la phrase constitue un alinéa.
-
-Procédure pénale fédérale
-
-312.0
-
 Art. 88
 1 Le juge peut faire mettre aux arrêts pour vingt-quatre heures au plus le témoin qui
 
@@ -1230,11 +1265,28 @@ attestation solennelle. Les arrêts prennent fin dès que le but en est atteint.
 
 disciplinaire de 300 francs au plus ou des arrêts n’excédant pas dix jours. Le témoin
 est tenu de payer les frais qu’entraîne son refus.
-Art. 88bis 86
+Art. 88bis 90
 La protection et les droits de la victime sont régis par les dispositions des art. 5 à 7,
-8, al. 2, et 10, de la loi fédérale du 4 octobre 199187 sur l’aide aux victimes
+8, al. 2, et 10, de la loi fédérale du 4 octobre 199191 sur l’aide aux victimes
 d’infractions.
-Art. 88ter 88
+
+89
+90
+91
+
+Dans le texte italien, cet alinéa est fractionné en deux alinéas. Chacune des deux parties
+de la phrase constitue un alinéa.
+Introduit par le ch. 2 de l’annexe à la LF du 4. oct. 1991 sur l’aide aux victimes
+d’infractions, en vigueur depuis le 1er janv. 1993 (RS 312.5).
+RS 312.5
+
+23
+
+312.0
+
+Procédure pénale fédérale
+
+Art. 88ter 92
 1 Avant l’ouverture de l’instruction préparatoire, le procureur général peut procéder
 
 à l’audition de témoins.
@@ -1259,22 +1311,6 @@ Art. 90
 sible de l’objet inspecté.
 2 Il est accompagné au besoin de dessins, de plans et de photographies.
 
-86
-87
-88
-
-Introduit par le ch. 2 de l’annexe à la LF du 4. oct. 1991 sur l’aide aux victimes
-d’infractions, en vigueur depuis le 1er janv. 1993 (RS 312.5).
-RS 312.5
-Introduit par le ch. I de la LF du 22 déc. 1999, en vigueur depuis le 1er janv. 2002
-(RO 2001 3308 3314; FF 1998 1253).
-
-23
-
-312.0
-
-Procédure pénale fédérale
-
 Art. 91
 1 Lorsque des experts peuvent, par leurs constatations ou par un rapport, contribuer à
 
@@ -1291,6 +1327,18 @@ ment, si des circonstances particulières l’exigent, le juge peut astreindre u
 accepter son mandat.
 Art. 93
 Les experts promettent d’accomplir leur tâche au plus près de leur conscience.
+
+92
+
+24
+
+Introduit par le ch. I de la LF du 22 déc. 1999, en vigueur depuis le 1er janv. 2002
+(RO 2001 3308 3314; FF 1998 1253).
+
+Procédure pénale fédérale
+
+312.0
+
 Art. 94
 1 Le juge délimite le domaine de l’expertise.
 2 Il peut permettre aux experts de consulter le dossier et les autoriser, pour éclaircir
@@ -1307,14 +1355,8 @@ Art. 96
 tatations ou leurs conclusions ou que leurs constatations ou leurs rapports sont
 incomplets, ordonner de son chef ou sur réquisition d’une des parties un nouvel examen soit par les mêmes experts, soit par d’autres.
 
-24
-
-Procédure pénale fédérale
-
-312.0
-
 XII. De la langue des débats
-Art. 9789
+Art. 9793
 1 Devant la cour des affaires pénales, les débats ont lieu dans la langue de l’accusé,
 
 si celui-ci parle français, allemand ou italien. S’il y a plusieurs accusés ou dans les
@@ -1330,12 +1372,23 @@ dépositions importantes sont consignées au procès-verbal également dans la l
 de l’auteur.
 2 Pour les sourds et les muets, un interprète est appelé si l’écriture ne suffit pas.
 
-XIII.90 De la récusation, des délais, de leur restitution et des mémoires
+93
+
+Nouvelle teneur selon le ch. I 3 de la LF du 8 oct. 1999 sur l’abolition des Assises
+fédérales, en vigueur depuis le 1er mars 2000 (RO 2000 505 511; FF 1999 7145).
+
+25
+
+312.0
+
+Procédure pénale fédérale
+
+XIII.94 De la récusation, des délais, de leur restitution et des mémoires
 Art. 99
 1 La récusation des magistrats et fonctionnaires judiciaires, de même que les délais
 
 et la restitution pour inobservation de ceux-ci, sont régies par la loi du 17 juin 2005
-sur le Tribunal fédéral91.
+sur le Tribunal fédéral95.
 2 Les dispositions sur la récusation s’appliquent aussi au procureur fédéral, aux juges
 
 d’instruction fédéraux et à leurs greffiers, aux experts, aux traducteurs et aux interprètes.
@@ -1349,33 +1402,41 @@ Art. 100
 1 Chacun a qualité pour dénoncer les infractions poursuivies d’office en vertu de la
 
 législation fédérale.
-89
-90
-91
-
-Nouvelle teneur selon le ch. I 3 de la LF du 8 oct. 1999 sur l’abolition des Assises
-fédérales, en vigueur depuis le 1er mars 2000 (RO 2000 505 511; FF 1999 7145).
-Nouvelle teneur selon le ch. 10 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.110).
-RS 173.110
-
-25
-
-312.0
-
-Procédure pénale fédérale
-
 2 Les dénonciations sont adressées par écrit ou oralement au Ministère public de la
 
 Confédération ou à un agent de la police judiciaire. Il en est dressé procès-verbal.
 3 S’il n’existe pas de motif d’ouvrir une enquête, le procureur général décide de ne
 
-donner aucune suite à la dénonciation.92
-4 Il informe le dénonciateur et le prévenu, pour autant que celui-ci soit connu.93
+donner aucune suite à la dénonciation.96
+4 Il informe le dénonciateur et le prévenu, pour autant que celui-ci soit connu.97
 5 Il notifie la décision à la victime au sens de l’art. 2 de la loi fédérale du 4 octobre
-1991 sur l’aide aux victimes d’infractions94. La victime peut recourir contre la décision dans les dix jours auprès de la cour des plaintes du Tribunal pénal fédéral.95
+1991 sur l’aide aux victimes d’infractions98. La victime peut recourir contre la décision dans les dix jours auprès de la cour des plaintes du Tribunal pénal fédéral.99
 
-Art. 10196
+94
+95
+96
+97
+98
+99
+
+26
+
+Nouvelle teneur selon le ch. 10 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.110).
+RS 173.110
+Introduit par le ch. I de la LF du 22 déc. 1999, en vigueur depuis le 1er janv. 2002
+(RO 2001 3308 3314; FF 1998 1253).
+Introduit par le ch. I de la LF du 22 déc. 1999, en vigueur depuis le 1er janv. 2002
+(RO 2001 3308 3314; FF 1998 1253).
+RS 312.5
+Introduit par le ch. I de la LF du 22 déc. 1999, en vigueur depuis le 1er janv. 2002
+(RO 2001 3308 3314; FF 1998 1253).
+
+Procédure pénale fédérale
+
+312.0
+
+Art. 101100
 1 Lorsque des soupçons suffisants laissent présumer que des infractions relevant de
 
 la juridiction fédérale ont été commises, le procureur général ordonne par écrit
@@ -1387,47 +1448,18 @@ conservation des traces et des preuves; ils prennent les autres mesures qui ne s
 3 Si l’infraction ne peut être poursuivie que sur plainte, ils attendent le dépôt de la
 
 plainte, sauf si des mesures conservatoires urgentes doivent être prises.
-Art. 101bis 97
+Art. 101bis 101
 La police judiciaire peut requérir des informations orales ou écrites ou entendre des
 personnes à titre de renseignement; celui qui est en droit de refuser son témoignage
 doit être préalablement avisé qu’il n’est pas obligé de répondre.
-Art. 10298
+Art. 102102
 1 L’inculpé et le lésé peuvent proposer au procureur général de prendre des mesures
 
 d’investigation.
 2 Le procureur général statue sur les propositions. Les art. 18, al. 1 et 2, et 18bis,
 
-al. 1, sont réservés.99
-
-92
-93
-94
-95
-96
-97
-98
-
-26
-
-Introduit par le ch. I de la LF du 22 déc. 1999, en vigueur depuis le 1er janv. 2002
-(RO 2001 3308 3314; FF 1998 1253).
-Introduit par le ch. I de la LF du 22 déc. 1999, en vigueur depuis le 1er janv. 2002
-(RO 2001 3308 3314; FF 1998 1253).
-RS 312.5
-Introduit par le ch. I de la LF du 22 déc. 1999, en vigueur depuis le 1er janv. 2002
-(RO 2001 3308 3314; FF 1998 1253).
-Nouvelle teneur selon le ch. I de la LF du 22 déc. 1999, en vigueur depuis le
-1er janv. 2002 (RO 2001 3308 3314; FF 1998 1253).
-Introduit par le ch. I de la LF du 19 Juin 1992, en vigueur depuis le 1er juillet 1993
-(RO 1993 1993 1998; FF 1990 III 1161).
-Nouvelle teneur selon le ch. I de la LF du 22 déc. 1999, en vigueur depuis le
-1er janv. 2002 (RO 2001 3308 3314; FF 1998 1253).
-
-Procédure pénale fédérale
-
-312.0
-
-Art. 102bis 100
+al. 1, sont réservés.103
+Art. 102bis 104
 1 Toute personne peut demander au Ministère public de la Confédération, quelles
 
 données la concernant sont traitées par la police judiciaire.
@@ -1446,26 +1478,42 @@ c.
 les intérêts prépondérants d’un tiers l’exigent.
 
 3 Chaque personne concernée peut requérir la rectification des données inexactes.
-4 La preuve de l’exactitude d’une donnée doit être apportée par la police judiciaire.
 
-Si ni l’exactitude, ni l’inexactitude ne peut être prouvée, mention en est faite au dossier.
-Art. 102ter 101
-Si le procureur général rejette une demande de renseignements, de rectification ou
-de destruction, le requérant peut interjeter recours dans les dix jours auprès de la
-cour des plaintes.
-Art. 102quater 102
-1 Tant que l’instruction préparatoire n’a pas été ouverte, les données afférentes aux
-
-recherches de la police judiciaire ne peuvent être communiquées qu’aux autorités et
-organes suivants:
-
-99
 100
 101
 102
 103
 104
 
+Nouvelle teneur selon le ch. I de la LF du 22 déc. 1999, en vigueur depuis le
+1er janv. 2002 (RO 2001 3308 3314; FF 1998 1253).
+Introduit par le ch. I de la LF du 19 Juin 1992, en vigueur depuis le 1er juillet 1993
+(RO 1993 1993 1998; FF 1990 III 1161).
+Nouvelle teneur selon le ch. I de la LF du 22 déc. 1999, en vigueur depuis le
+1er janv. 2002 (RO 2001 3308 3314; FF 1998 1253).
+Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
+fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
+Introduit par le ch. I de la LF du 19 Juin 1992, en vigueur depuis le 1er juillet 1993
+(RO 1993 1993 1998; FF 1990 III 1161).
+
+27
+
+312.0
+
+Procédure pénale fédérale
+
+4 La preuve de l’exactitude d’une donnée doit être apportée par la police judiciaire.
+
+Si ni l’exactitude, ni l’inexactitude ne peut être prouvée, mention en est faite au dossier.
+Art. 102ter 105
+Si le procureur général rejette une demande de renseignements, de rectification ou
+de destruction, le requérant peut interjeter recours dans les dix jours auprès de la
+cour des plaintes.
+Art. 102quater 106
+1 Tant que l’instruction préparatoire n’a pas été ouverte, les données afférentes aux
+
+recherches de la police judiciaire ne peuvent être communiquées qu’aux autorités et
+organes suivants:
 a.
 
 le Conseil fédéral;
@@ -1483,28 +1531,11 @@ les organes chargés de la protection de l’Etat et de la sécurité militaire;
 d.
 
 les organes de la police judiciaire d’Etats étrangers ou autres organes administratifs étrangers chargés de tâches policières, dans les limites de l’art. 19
-de la loi fédérale du 19 juin 1992103 sur la protection des données;
+de la loi fédérale du 19 juin 1992107 sur la protection des données;
 
 e.
 
-le Préposé fédéral à la protection des données et à la transparence104;
-Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
-fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
-Introduit par le ch. I de la LF du 19 Juin 1992, en vigueur depuis le 1er juillet 1993
-(RO 1993 1993 1998; FF 1990 III 1161).
-Introduit par le ch. I de la LF du 19 Juin 1992, en vigueur depuis le 1er juillet 1993
-(RO 1993 1993 1998; FF 1990 III 1161).
-Introduit par le ch. I de la LF du 19 Juin 1992, en vigueur depuis le 1er juillet 1993
-(RO 1993 1993 1998; FF 1990 III 1161).
-RS 235.1
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-
-27
-
-312.0
-
-Procédure pénale fédérale
+le Préposé fédéral à la protection des données et à la transparence108;
 
 f.
 
@@ -1524,10 +1555,27 @@ peut être refusée, restreinte ou assortie de charges.
 3 Des données peuvent aussi être communiquées à d’autres autorités ou à des parti-
 
 culiers afin de prévenir un danger imminent.
-4 Les dispositions en matière judiciaire contenues dans d’autres lois au sens formel
 
+105
+
+Introduit par le ch. I de la LF du 19 Juin 1992, en vigueur depuis le 1er juillet 1993
+(RO 1993 1993 1998; FF 1990 III 1161).
+106 Introduit par le ch. I de la LF du 19 Juin 1992, en vigueur depuis le 1er juillet 1993
+(RO 1993 1993 1998; FF 1990 III 1161).
+107 RS 235.1
+108 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+
+28
+
+Procédure pénale fédérale
+
+312.0
+
+4 Les dispositions en matière judiciaire contenues dans d’autres lois au sens formel
 selon l’art. 3, let. k, de la loi fédérale du 19 juin 1992 sur la protection des données
 sont réservées.
+
 Art. 103
 1 Les opérations de la police judiciaire, en particulier les arrestations et les perquisi-
 
@@ -1535,7 +1583,7 @@ tions, ont lieu conformément aux dispositions de la présente loi, même si ell
 faites par la police cantonale.
 2 Le droit de l’inculpé détenu de communiquer avec son défenseur et sa participation
 à l’administration des preuves sont régis par les principes applicables à l’instruction
-préparatoire (art. 116 à 118).105
+préparatoire (art. 116 à 118).109
 
 Art. 104
 1 Le procureur général dirige les recherches.
@@ -1545,27 +1593,14 @@ la voie du service et prennent ses instructions.
 Art. 105
 Le Conseil fédéral décide de la poursuite judiciaire des délits politiques. Sans attendre la décision du Conseil fédéral, le procureur général prend conjointement avec les
 agents de la police judiciaire les mesures conservatoires qui sont nécessaires.
-Art. 105bis 106
+Art. 105bis 110
 1 Les actes de la police judiciaire peuvent faire l’objet d’un recours auprès du procu-
 
 reur général.
-105
-
-Nouvelle teneur selon le ch. I de la LF du 22 déc. 1999, en vigueur depuis le
-1er janv. 2002 (RO 2001 3308 3314; FF 1998 1253).
-106 Introduit par le ch. I de la LF du 19 Juin 1992, en vigueur depuis le 1er juillet 1993
-(RO 1993 1993 1998; FF 1990 III 1161).
-
-28
-
-Procédure pénale fédérale
-
-312.0
-
 2 Les opérations et les omissions du procureur général peuvent faire l’objet d’une
 
-plainte devant la cour des plaintes en vertu des art. 214 à 219.107
-3 ...108
+plainte devant la cour des plaintes en vertu des art. 214 à 219.111
+3 ...112
 
 Art. 106
 1 Lorsqu’il n’y a pas de motif d’ouvrir l’instruction préparatoire, le procureur géné-
@@ -1577,54 +1612,38 @@ a.
 des intérêts publics importants, en particulier ceux touchant la poursuite
 pénale, l’exigent ou
 
-b.
-
-des tiers devaient être exposés à un sérieux danger.109
-
-1bis Il notifie également cette suspension au lésé ainsi qu’à la victime d’une infraction au sens de l’art. 2 de la loi fédérale du 4 octobre 1991 sur l’aide aux victimes
-d’infractions110. Ces personnes peuvent porter plainte contre la suspension des
-recherches dans les dix jours, auprès de la cour des plaintes du Tribunal pénal fédéral.111
-2 Les frais extraordinaires de recherches sont mis à la charge de la Caisse fédérale.
-
-Le Département fédéral de justice et police statue sur les contestations.
-Art. 107112
-Si l’affaire paraît ressortir à la juridiction cantonale ou si le procureur général défère
-aux autorités cantonales la poursuite et le jugement d’un cas qui est de la compétence de la cour des affaires pénales, il communique le dossier à l’autorité cantonale
-compétente.
-Art. 107bis 113
-1 Au terme de la procédure fédérale ou cantonale, le Ministère public de la Confédé-
-
-ration détruit les pièces ou les archives, à l’exclusion de celles qui doivent être versées aux Archives fédérales.
-
-107
-108
 109
-110
-111
-
-112
-113
 
 Nouvelle teneur selon le ch. I de la LF du 22 déc. 1999, en vigueur depuis le
 1er janv. 2002 (RO 2001 3308 3314; FF 1998 1253).
-Abrogé par le ch. I de la LF du 22 déc. 1999 (RO 2001 3308; FF 1998 1253).
-Nouvelle teneur selon le ch. I de la LF du 19 juin 1992, en vigueur depuis le
-1er juillet 1993 (RO 1993 1993 1998; FF 1990 III 1161).
-RS 312.5
-Introduit par le ch. 2 de l’annexe à la LF du 4. oct. 1991 sur l’aide aux victimes
-d’infractions (RS 312.5). Nouvelle teneur selon le ch. 9 de l’annexe à la LF du
-4 oct. 2002 sur le Tribunal pénal fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
-Nouvelle teneur selon le ch. I de la LF du 22 déc. 1999, en vigueur depuis le
-1er janv. 2002 (RO 2001 3308 3314; FF 1998 1253).
-Introduit par le ch. I de la LF du 19 juin 1992, en vigueur depuis le 1er juillet 1993
+110 Introduit par le ch. I de la LF du 19 Juin 1992, en vigueur depuis le 1er juillet 1993
 (RO 1993 1993 1998; FF 1990 III 1161).
+111 Nouvelle teneur selon le ch. I de la LF du 22 déc. 1999, en vigueur depuis le
+1er janv. 2002 (RO 2001 3308 3314; FF 1998 1253).
+112 Abrogé par le ch. I de la LF du 22 déc. 1999 (RO 2001 3308; FF 1998 1253).
 
 29
 
 312.0
+b.
 
 Procédure pénale fédérale
 
+des tiers devaient être exposés à un sérieux danger.113
+
+1bis Il notifie également cette suspension au lésé ainsi qu’à la victime d’une infraction au sens de l’art. 2 de la loi fédérale du 4 octobre 1991 sur l’aide aux victimes
+d’infractions114. Ces personnes peuvent porter plainte contre la suspension des
+recherches dans les dix jours, auprès de la cour des plaintes du Tribunal pénal fédéral.115
+2 ...116
+
+Art. 107117
+Si l’affaire paraît ressortir à la juridiction cantonale ou si le procureur général défère
+aux autorités cantonales la poursuite et le jugement d’un cas qui est de la compétence de la cour des affaires pénales, il communique le dossier à l’autorité cantonale
+compétente.
+Art. 107bis 118
+1 Au terme de la procédure fédérale ou cantonale, le Ministère public de la Confédé-
+
+ration détruit les pièces ou les archive, à l’exclusion de celles qui doivent être versées aux Archives fédérales.
 2 Le Ministère public peut utiliser les pièces archivées chez lui ou aux Archives
 
 fédérales pour des traitements ne se rapportant pas à des personnes ou dans le cadre
@@ -1640,6 +1659,33 @@ procureur général requiert le juge d’instruction fédéral compétent d’ou
 l’instruction préparatoire. Il désigne dans sa réquisition la personne de l’inculpé et le
 fait qui lui est imputé. Il remet au juge d’instruction le dossier des recherches et les
 pièces à conviction.
+
+113
+114
+115
+
+116
+117
+118
+
+30
+
+Nouvelle teneur selon le ch. I de la LF du 19 juin 1992, en vigueur depuis le
+1er juillet 1993 (RO 1993 1993 1998; FF 1990 III 1161).
+RS 312.5
+Introduit par le ch. 2 de l’annexe à la LF du 4. oct. 1991 sur l’aide aux victimes
+d’infractions (RS 312.5). Nouvelle teneur selon le ch. 9 de l’annexe à la LF du
+4 oct. 2002 sur le Tribunal pénal fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
+Abrogé par le ch. I de la LF du 23 mars 2007, avec effet au 1er janv. 2008 (RO 2007 6087
+6088; FF 2006 4043).
+Nouvelle teneur selon le ch. I de la LF du 22 déc. 1999, en vigueur depuis le
+1er janv. 2002 (RO 2001 3308 3314; FF 1998 1253).
+Introduit par le ch. I de la LF du 19 juin 1992, en vigueur depuis le 1er juillet 1993
+(RO 1993 1993 1998; FF 1990 III 1161).
+
+Procédure pénale fédérale
+
+312.0
 
 2 Le
 
@@ -1664,13 +1710,6 @@ Art. 112
 Lorsque l’inculpé ne peut être atteint par le juge d’instruction, celui-ci a le droit,
 avec l’assentiment du procureur général, de suspendre provisoirement l’instruction
 préparatoire. Si les avis sont divergents, la cour des plaintes statue.
-
-30
-
-Procédure pénale fédérale
-
-312.0
-
 Art. 113
 1 Le juge d’instruction pousse ses constatations assez loin pour que le procureur
 
@@ -1688,10 +1727,17 @@ cédé à une nouvelle audition.
 3 Lorsqu’une personne refuse de signer le procès-verbal, celui-ci en fait mention et
 
 indique les motifs du refus.
+
+31
+
+312.0
+
+Procédure pénale fédérale
+
 Art. 115
 1 L’inculpé, le lésé et le procureur général peuvent requérir le juge d’instruction de
 
-procéder à des opérations d’enquête.114
+procéder à des opérations d’enquête.119
 2 Le juge d’instruction statue sur les réquisitions des parties.
 
 Art. 116
@@ -1704,18 +1750,6 @@ Art. 118
 Le juge d’instruction peut, dans la mesure compatible avec la bonne marche de
 l’enquête, permettre au procureur général, au défenseur et au lésé d’assister à l’interrogatoire de l’inculpé. Il peut permettre aux parties, sous cette même condition,
 d’être présentes à l’administration de preuves.
-
-114
-
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 4 oct. 1991 sur l’aide aux victimes
-d’infractions, en vigueur depuis le 1er janv. 1993 (RS 312.5).
-
-31
-
-312.0
-
-Procédure pénale fédérale
-
 Art. 119
 1 Lorsque le juge d’instruction estime avoir atteint le but de l’instruction prépara-
 
@@ -1729,8 +1763,19 @@ besoin sous surveillance.
 préparatoire. Il en avise la cour des plaintes et communique au procureur général le
 dossier accompagné de son rapport de clôture.
 
-III. Du non-lieu et de la mise en accusation115
-Art. 120116
+119
+
+32
+
+Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 4 oct. 1991 sur l’aide aux victimes
+d’infractions, en vigueur depuis le 1er janv. 1993 (RS 312.5).
+
+Procédure pénale fédérale
+
+312.0
+
+III. Du non-lieu et de la mise en accusation120
+Art. 120121
 1 Au cours ou après l’issue de l’instruction préparatoire, le procureur général peut
 
 renoncer à la poursuite et rendre une ordonnance de non-lieu.
@@ -1748,7 +1793,7 @@ au lésé;
 3.
 
 à la victime d’une infraction au sens de l’art. 2 de la loi fédérale du 4 octobre
-1991 sur l’aide aux victimes d’infractions117;
+1991 sur l’aide aux victimes d’infractions122;
 
 4.
 
@@ -1761,7 +1806,7 @@ au juge d’instruction;
 4 Le lésé et la victime, qu’elle fasse ou non valoir des prétentions civiles, peuvent
 
 recourir contre la décision de non-lieu dans les dix jours devant la cour des plaintes.
-Art. 120bis118
+Art. 120bis123
 1 En cas d’ordonnance de non-lieu, le procureur général est compétent pour faire
 
 procéder à la confiscation des objets et valeurs. Il notifie sa décision par écrit,
@@ -1769,30 +1814,36 @@ accompagnée d’un bref exposé des motifs, à la personne concernée.
 2 La décision de confiscation peut faire l’objet d’un recours devant la cour des
 
 plaintes dans les dix jours.
-
-115
-
-Anciennement avant l’art. 125. Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 4
-oct. 2002 sur le Tribunal pénal fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
-116 Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
-fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
-117 RS 312.5
-118 Introduit par le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
-fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
-
-32
-
-Procédure pénale fédérale
-
-312.0
-
-Art. 121119
+Art. 121124
 Art. 122
 1 Une indemnité est attribuée sur demande, pour préjudice résultant de la détention
 
 préventive ou d’autres actes de l’instruction, à l’inculpé qui est mis au bénéfice
 d’une ordonnance de non-lieu. L’indemnité peut être refusée lorsque l’inculpé a provoqué ou entravé les opérations de l’instruction par son attitude répréhensible ou par
 sa légèreté.
+
+120
+121
+122
+123
+124
+
+Anciennement avant l’art. 125. Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 4
+oct. 2002 sur le Tribunal pénal fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
+Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
+fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
+RS 312.5
+Introduit par le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
+fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
+Abrogé par le ch. I 4 de la LF du 19 déc. 2003 sur le programme d’allégement budgétaire
+2003, avec effet au 1er avril 2004 (RO 2004 1633 1647; FF 2003 5091).
+
+33
+
+312.0
+
+Procédure pénale fédérale
+
 2 Si la poursuite a été provoquée par dol ou négligence grave du dénonciateur ou du
 
 lésé, ceux-ci peuvent être condamnés à rembourser, en tout ou en partie, l’indemnité
@@ -1800,7 +1851,7 @@ lésé, ceux-ci peuvent être condamnés à rembourser, en tout ou en partie, l�
 3 Le procureur général soumet le dossier, accompagné de sa proposition, à la cour
 
 des plaintes, qui statue. L’occasion est donnée aux personnes en cause de présenter
-leurs observations.120
+leurs observations.125
 4 Ces dispositions s’appliquent aussi à la procédure de recherches.
 
 Art. 123
@@ -1812,7 +1863,7 @@ le procureur général refuse de le laisser consulter, la cour des plaintes stat
 Art. 125
 S’il existe des présomptions de culpabilité suffisantes, le procureur général dresse
 l’acte d’accusation.
-Art. 126121
+Art. 126126
 1 L’acte d’accusation désigne:
 
 1.
@@ -1831,30 +1882,31 @@ les dispositions applicables de la loi pénale;
 
 les preuves invoquées pour les débats;
 
-119
-
-Abrogé par le ch. I 4 de la LF du 19 déc. 2003 sur le programme d’allégement budgétaire
-2003, avec effet au 1er avril 2004 (RO 2004 1633 1647; FF 2003 5091).
-120 Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
-fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
-121 Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
-fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
-
-33
-
-312.0
-
-Procédure pénale fédérale
-
 5.
 
 la composition de la cour des affaires pénales (art. 27 de la LF du 4 oct. 2002
-sur le Tribunal pénal fédéral122).
+sur le Tribunal pénal fédéral127).
 
 2 Il n’est pas motivé.
 
-Art. 127123
+Art. 127128
 1 Le procureur général communique l’acte d’accusation:
+
+125
+
+Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
+fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
+126 Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
+fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
+127 RS 173.71
+128 Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
+fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
+
+34
+
+Procédure pénale fédérale
+
+312.0
 
 1.
 
@@ -1867,7 +1919,7 @@ au lésé;
 3.
 
 à la victime d’une infraction au sens de l’art. 2 de la loi fédérale du 4 octobre
-1991 sur l’aide aux victimes d’infractions124;
+1991 sur l’aide aux victimes d’infractions129;
 
 4.
 
@@ -1879,31 +1931,35 @@ au juge d’instruction.
 
 2 Il n’y a pas de recours contre l’acte d’accusation.
 
-Art. 128 à 134125
+Art. 128 à 134130
 
-IV. De la préparation des débats126
-Art. 135127
-Art. 136128
+IV. De la préparation des débats131
+Art. 135132
+Art. 136133
 1 Si l’accusé n’a pas de défenseur, le président de la cour des affaires pénales
 
 l’informe qu’il a le droit de s’en pourvoir.
 2 Si l’accusé ne fait pas usage de ce droit dans le délai qui lui est imparti, le président
 
 lui désigne un défenseur.
+Art. 137
+1 Le président impartit à l’accusé et au lésé un délai pour indiquer leurs preuves. Ils
 
-122
-123
-124
-125
-126
-127
-128
+sont tenus de préciser dans leurs mémoires les faits dont ils offrent la preuve. ...134
+2 Le président porte à la connaissance du procureur général les mémoires présentés
 
-34
+par les autres parties et lui fixe un délai pour compléter l’énoncé des preuves désignées dans l’acte d’accusation.
+3 Les parties ont le droit de consulter le dossier, l’accusé au besoin sous surveillance.
 
-RS 173.71
-Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
-fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
+Le président prend les dispositions nécessaires.
+
+129
+130
+131
+132
+133
+134
+
 RS 312.5
 Abrogés par le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal fédéral
 (RS 173.71).
@@ -1913,21 +1969,15 @@ Abrogé par le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal péna
 (RS 173.71).
 Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
 fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
+3e phrase abrogée par le ch. 2 de l’annexe à la LF du 4 oct. 1991 sur l’aide aux victimes
+d’infractions (RS 312.5).
 
-Procédure pénale fédérale
+35
 
 312.0
 
-Art. 137
-1 Le président impartit à l’accusé et au lésé un délai pour indiquer leurs preuves. Ils
+Procédure pénale fédérale
 
-sont tenus de préciser dans leurs mémoires les faits dont ils offrent la preuve. ...129
-2 Le président porte à la connaissance du procureur général les mémoires présentés
-
-par les autres parties et lui fixe un délai pour compléter l’énoncé des preuves désignées dans l’acte d’accusation.
-3 Les parties ont le droit de consulter le dossier, l’accusé au besoin sous surveillance.
-
-Le président prend les dispositions nécessaires.
 Art. 138
 1 Le président peut ordonner d’office la citation de témoins ou d’experts ou l’admi-
 
@@ -1949,7 +1999,7 @@ parties d’assister à l’opération. Si elles n’y assistent pas, le procès
 Art. 140
 1 Le président fait circuler le dossier parmi les membres de la cour des affaires
 
-pénales.130
+pénales.135
 2 Il fixe le lieu des débats, ainsi que le jour et l’heure d’ouverture.
 3 Il décerne les citations. En règle générale, celles-ci sont notifiées au plus tard sept
 
@@ -1957,28 +2007,28 @@ jours avant les débats.
 4 L’accusé non détenu est cité sous menace de mandat d’amener s’il fait défaut sans
 
 motif suffisant.
+Art. 141136
+La cour des affaires pénales peut, si elle le juge utile et après avoir consulté les parties, organiser des débats distincts pour certains des accusés.
 
-129
+...137
+Art. 142 à 145
+Abrogés
+135
 
-3e phrase abrogée par le ch. 2 de l’annexe à la LF du 4 oct. 1991 sur l’aide aux victimes
-d’infractions (RS 312.5).
-130 Nouvelle teneur selon le ch. I 3 de la LF du 8 oct. 1999 sur l’abolition des Assises
+Nouvelle teneur selon le ch. I 3 de la LF du 8 oct. 1999 sur l’abolition des Assises
 fédérales, en vigueur depuis le 1er mars 2000 (RO 2000 505 511; FF 1999 7145).
+136 Nouvelle teneur selon le ch. I 3 de la LF du 8 oct. 1999 sur l’abolition des Assises
+fédérales, en vigueur depuis le 1er mars 2000 (RO 2000 505 511; FF 1999 7145).
+137 Abrogé par le ch. I 3 de la LF du 8 oct. 1999 sur l’abolition des Assises fédérales
+(RO 2000 505; FF 1999 7145).
 
-35
-
-312.0
+36
 
 Procédure pénale fédérale
 
-Art. 141131
-La cour des affaires pénales peut, si elle le juge utile et après avoir consulté les parties, organiser des débats distincts pour certains des accusés.
+312.0
 
-...132
-Art. 142 à 145
-Abrogés
-
-V. Des débats133
+V. Des débats138
 Art. 146
 1 Le président dirige les débats et prend les dispositions qui ne sont pas réservées à
 
@@ -2006,22 +2056,6 @@ délai.
 débats, demander par écrit à la cour des affaires pénales, dans les dix jours à compter
 de celui où il a eu connaissance du jugement, que ce dernier soit annulé. Si cette
 requête est admise, il est procédé à de nouveaux débats.
-
-131
-
-Nouvelle teneur selon le ch. I 3 de la LF du 8 oct. 1999 sur l’abolition des Assises
-fédérales, en vigueur depuis le 1er mars 2000 (RO 2000 505 511; FF 1999 7145).
-132 Abrogé par le ch. I 3 de la LF du 8 oct. 1999 sur l’abolition des Assises fédérales
-(RO 2000 505; FF 1999 7145).
-133 Nouvelle teneur du titre selon le ch. I 3 de la LF du 8 oct. 1999 sur l’abolition des Assises
-fédérales, en vigueur depuis le 1er mars 2000 (RO 2000 505 511; FF 1999 7145).
-
-36
-
-Procédure pénale fédérale
-
-312.0
-
 4 La requête ne suspend l’exécution du jugement que si la Cour ou son président le
 
 décide.
@@ -2033,6 +2067,17 @@ Les débats ont lieu sans interruption. Le président peut toutefois ordonner de
 suspensions.
 Art. 151
 A l’ouverture des débats, le président invite l’accusé à indiquer ses noms, âge, profession, domicile et lieu d’origine.
+138
+
+Nouvelle teneur du titre selon le ch. I 3 de la LF du 8 oct. 1999 sur l’abolition des Assises
+fédérales, en vigueur depuis le 1er mars 2000 (RO 2000 505 511; FF 1999 7145).
+
+37
+
+312.0
+
+Procédure pénale fédérale
+
 Art. 152
 1 Après l’appel des témoins et des experts, le président invite les premiers à se retirer
 
@@ -2061,12 +2106,6 @@ l’objet de l’accusation.
 sées.
 3 Si l’accusé ne comparaît pas, lecture peut être faite de ses déclarations antérieures.
 
-37
-
-312.0
-
-Procédure pénale fédérale
-
 Art. 156
 Lorsque l’accusé avoue, d’une façon digne de foi, le fait retenu par l’accusation, la
 Cour peut, avec l’assentiment du procureur général et de l’accusé, renoncer totalement ou partiellement à l’administration des preuves.
@@ -2076,6 +2115,12 @@ Art. 157
 
 Cour veille toutefois que les débats ne soient pas prolongés sans nécessité.
 3 La Cour peut, jusqu’à la fin des débats, ordonner d’office de nouvelles preuves.
+
+38
+
+Procédure pénale fédérale
+
+312.0
 
 Art. 158
 1 Le président fixe l’ordre dans lequel les preuves seront administrées. Il interroge
@@ -2102,14 +2147,7 @@ Art. 161
 
 physique ou mental, l’expert ne porte préjudice à sa santé, la Cour peut éloigner
 l’accusé de la salle d’audience.
-
-38
-
-Procédure pénale fédérale
-
-312.0
-
-Art. 162134
+Art. 162139
 Art. 163
 Le président ne peut licencier des témoins et des experts avant la fin des débats que
 si les parties y consentent.
@@ -2121,6 +2159,18 @@ les.
 
 entendu aux débats, pour une raison péremptoire, il peut être fait lecture de ses
 déclarations.
+
+139
+
+Abrogé par le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal fédéral
+(RS 173.71).
+
+39
+
+312.0
+
+Procédure pénale fédérale
+
 Art. 165
 Lorsque, au cours des débats, le procureur général dresse un nouvel acte d’accusation motivé par une autre infraction de l’accusé, la cour des affaires pénales peut,
 avec l’assentiment de ce dernier, juger en même temps cette infraction, si elle est
@@ -2145,17 +2195,6 @@ pour différents accusés, le président peut leur donner la parole une seconde 
 même si le procureur général renonce à la réplique.
 5 L’accusé a la parole en dernier lieu.
 
-134
-
-Abrogé par le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal fédéral
-(RS 173.71).
-
-39
-
-312.0
-
-Procédure pénale fédérale
-
 Art. 168
 1 S’il n’y a pas lieu à d’autres opérations, le président prononce la clôture des débats
 
@@ -2170,11 +2209,23 @@ Art. 169
 2 Elle
 
 prend en considération les constatations faites pendant l’enquête et aux
-débats.135
+débats.140
 
 3 Les juges apprécient librement la crédibilité des témoins et la force probante de
 
 toutes les preuves produites.
+
+140
+
+40
+
+Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
+fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
+
+Procédure pénale fédérale
+
+312.0
+
 Art. 170
 Lorsque la Cour estime que le fait constitue une autre infraction ou est passible
 d’une peine plus grave que ne l’admettait l’accusation, le président en avertit l’accusé et l’informe qu’il peut se défendre de ce chef. Si l’accusation ou la défense
@@ -2192,25 +2243,11 @@ Art. 172
 1 Les frais de la procédure pénale, y compris ceux de la procédure de recherches, de
 
 l’instruction préparatoire, de l’acte d’accusation et de la réquisition du Ministère
-public, sont en règle générale à la charge du condamné.136 La Cour peut, pour des
+public, sont en règle générale à la charge du condamné.141 La Cour peut, pour des
 motifs spéciaux, les lui remettre totalement ou partiellement.
 2 La Cour décide si et dans quelle mesure plusieurs condamnés répondent solidai-
 
 rement des frais.
-
-135
-
-Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
-fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
-136 Nouvelle teneur selon le ch. I 4 de la LF du 19 déc. 2003 sur le programme d’allégement
-budgétaire 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1633 1647; FF 2003 5091).
-
-40
-
-Procédure pénale fédérale
-
-312.0
-
 3 Si la poursuite est suspendue conformément à l’art. 168, la Confédération prend, en
 
 règle générale, les frais à sa charge.
@@ -2228,6 +2265,18 @@ l’art. 168.
 Art. 174
 Lorsque la Cour rejette les conclusions civiles du lésé, elle peut condamner celui-ci à
 payer les frais de procédure qu’a entraîné l’examen de ces conclusions.
+
+141
+
+Nouvelle teneur selon le ch. I 4 de la LF du 19 déc. 2003 sur le programme d’allégement
+budgétaire 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1633 1647; FF 2003 5091).
+
+41
+
+312.0
+
+Procédure pénale fédérale
+
 Art. 175
 1 Lorsque la Cour alloue les conclusions civiles, soit en totalité ou en partie, soit en
 
@@ -2236,7 +2285,7 @@ frais, en tout ou en partie.
 2 Si elle rejette les conclusions civiles, le lésé est tenu, à la demande de l’accusé, de
 
 rembourser une part convenable des frais des parties.
-3 ...137
+3 ...142
 
 Art. 176
 En cas d’acquittement, la Cour statue conformément aux principes de l’art. 122,
@@ -2248,20 +2297,8 @@ frais de procédure et les indemnités. Elle l’invitera préalablement, si pos
 Art. 178
 Le président prononce le jugement en audience publique. Il fait lecture du dispositif,
 communique l’essentiel des considérants et informe les parties qu’elles peuvent,
-
-137
-
-Abrogé par le ch. 2 de l’annexe à la LF du 4 oct. 1991 sur l’aide aux victimes
-d’infractions (RS 312.5).
-
-41
-
-312.0
-
-Procédure pénale fédérale
-
 dans les 30 jours à compter de la réception de l’expédition du jugement, recourir
-auprès du Tribunal fédéral.138
+auprès du Tribunal fédéral.143
 Art. 179
 1 Le jugement indique:
 
@@ -2274,12 +2311,29 @@ les conclusions des parties.
 
 1.
 
+142
+
 en cas de condamnation:
 a. les faits reconnus constants;
 b. ceux de ces faits qui constituent les éléments de l’infraction;
 c. les circonstances qui déterminent la mesure de la peine;
-d. les dispositions de la loi qui sont appliquées;
-e. le dispositif;
+
+Abrogé par le ch. 2 de l’annexe à la LF du 4 oct. 1991 sur l’aide aux victimes
+d’infractions (RS 312.5).
+143 Nouvelle teneur de la phrase selon le ch. 10 de l’annexe à la loi du 17 juin 2005 sur le
+Tribunal fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.110).
+
+42
+
+Procédure pénale fédérale
+
+d.
+e.
+
+312.0
+
+les dispositions de la loi qui sont appliquées;
+le dispositif;
 
 2.
 
@@ -2304,18 +2358,7 @@ jours dès le prononcé.
 2 Une expédition est adressée sans frais à chacune des parties.
 3 Si le jugement ne peut être communiqué ni à l’accusé ni à son défenseur, le dispositif en est publié dans la Feuille fédérale.
 
-138
-
-42
-
-Nouvelle teneur de la phrase selon le ch. 10 de l’annexe à la loi du 17 juin 2005 sur le
-Tribunal fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.110).
-
-Procédure pénale fédérale
-
-312.0
-
-Art. 181139
+Art. 181144
 1 Sont consignés au procès-verbal des débats:
 
 1.
@@ -2339,12 +2382,23 @@ décisions intervenues et le dispositif du jugement.
 
 tion soit consignée intégralement, lorsque sa teneur présente une importance particulière.
 
-VI.140 ...
+144
+
+Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
+fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
+
+43
+
+312.0
+
+Procédure pénale fédérale
+
+VI.145 ...
 Art. 182 à 209
 Abrogés
 
 VII. De l’action civile
-Art. 210141
+Art. 210146
 1 L’action civile dérivant d’une infraction peut être exercée en la procédure pénale
 
 fédérale. Elle est jugée par la juridiction fédérale de répression dans la mesure où le
@@ -2358,32 +2412,39 @@ renvoyer le lésé pour le reste devant les tribunaux civils. Dans la mesure du 
 il doit cependant juger complètement les prétentions de faible importance.
 Art. 211
 Le lésé doit se constituer partie civile au plus tard à l’ouverture des débats.
-139
-
-Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
-fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
-140 Abrogé par le ch. I 3 de la LF du 8 oct. 1999 sur l’abolition des Assises fédérales
-(RO 2000 505; FF 1999 7145).
-141 Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 4 oct. 1991 sur l’aide aux victimes
-d’infractions, en vigueur depuis le 1er janv. 1993 (RS 312.5).
-
-43
-
-312.0
-
-Procédure pénale fédérale
-
 Art. 212
 1 La nullité du jugement pénal prononcé par suite d’une demande en révision ou
 
 d’un recours au Tribunal fédéral entraîne celle de la décision sur les conclusions
-civiles.142
+civiles.147
 2 Si la cause pénale est reprise, l’action civile peut être exercée à nouveau.
 
-Art. 213143
+Art. 213148
 Le juge d’instruction ou le président de la Cour des affaires pénales peut accorder au
 lésé l’assistance judiciaire aux conditions prévues à l’art. 64, al. 1, 2 et 4 de la loi du
-17 juin 2005 sur le Tribunal fédéral144.
+17 juin 2005 sur le Tribunal fédéral149.
+
+145
+146
+147
+148
+149
+
+44
+
+Abrogé par le ch. I 3 de la LF du 8 oct. 1999 sur l’abolition des Assises fédérales
+(RO 2000 505; FF 1999 7145).
+Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 4 oct. 1991 sur l’aide aux victimes
+d’infractions, en vigueur depuis le 1er janv. 1993 (RS 312.5).
+Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
+fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
+Nouvelle teneur selon le ch. 10 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.110).
+RS 173.110
+
+Procédure pénale fédérale
+
+312.0
 
 Chapitre III. Voies de recours
 I. De la plainte
@@ -2398,28 +2459,11 @@ Art. 215
 1 Le représentant légal de l’inculpé peut porter plainte de son propre chef.
 2 Si l’inculpé est détenu, il doit être mis en mesure d’exercer son droit de plainte.
 
-Art. 216145
+Art. 216150
 La plainte doit être déposée par écrit auprès du Tribunal pénal fédéral. Le détenu
 peut la remettre à son geôlier, qui doit la faire parvenir immédiatement au Tribunal
 pénal fédéral.
-
-142
-
-Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
-fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
-143 Nouvelle teneur selon le ch. 10 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.110).
-144 RS 173.110
-145 Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
-fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
-
-44
-
-Procédure pénale fédérale
-
-312.0
-
-Art. 217146
+Art. 217151
 Lorsque la plainte concerne une opération du juge d’instruction, le dépôt doit en être
 fait dans les cinq jours à compter de celui où le plaignant a eu connaissance de cette
 opération.
@@ -2429,38 +2473,15 @@ ou son président l’ordonne.
 Art. 219
 1 Si la plainte ne paraît pas de prime abord irrecevable ou mal fondée, le président de
 la cour des plaintes ou le juge qu’il a désigné la communique au juge d’instruction et
-lui impartit un délai pour répondre. Après l’expiration de ce délai, la cour des plaintes statue.147
-2 Si la plainte est déclarée fondée, la cour des plaintes ordonne les mesures nécessaires.148
-3 ...149
+lui impartit un délai pour répondre. Après l’expiration de ce délai, la cour des plaintes statue.152
 
-II.150 ...
-Art. 220 à 228
-Abrogés
-
-III. De la revision
-Art. 229
-La révision d’un jugement exécutoire rendu par la cour des affaires pénales du Tribunal pénal fédéral peut être demandée:151
-1.
-146
-147
-148
-149
 150
-151
 
-dans l’intérêt du condamné, en tout temps:
-
-Nouvelle teneur selon le ch. I de la LF du 22 déc. 1999, en vigueur depuis le
+Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
+fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
+151 Nouvelle teneur selon le ch. I de la LF du 22 déc. 1999, en vigueur depuis le
 1er janv. 2002 (RO 2001 3308 3314; FF 1998 1253).
-Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
-fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
-Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
-fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
-Abrogé par le ch. I 4 de la LF du 19 déc. 2003 sur le programme d’allégement budgétaire
-2003, avec effet au 1er avril 2004 (RO 2004 1633 1647; FF 2003 5091).
-Abrogé par le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal fédéral
-(RS 173.71).
-Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
+152 Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
 fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
 
 45
@@ -2469,14 +2490,23 @@ fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
 
 Procédure pénale fédérale
 
-a.
+2 Si la plainte est déclarée fondée, la cour des plaintes ordonne les mesures nécessaires.153
+3 ...154
 
-b.
+II.155 ...
+Art. 220 à 228
+Abrogés
 
-si des preuves ou faits décisifs, qui n’ont pas été soumis au tribunal,
+III. De la revision
+Art. 229
+La révision d’un jugement exécutoire rendu par la cour des affaires pénales du Tribunal pénal fédéral peut être demandée:156
+1.
+
+dans l’intérêt du condamné, en tout temps:
+a. si des preuves ou faits décisifs, qui n’ont pas été soumis au tribunal,
 font douter de la culpabilité de l’accusé ou démontrent que l’infraction
 commise était moins grave que celle pour laquelle l’accusé a été condamné;
-si, depuis le jugement, il a été prononcé un second jugement pénal qui
+b. si, depuis le jugement, il a été prononcé un second jugement pénal qui
 est inconciliable avec le premier;
 
 2.
@@ -2490,9 +2520,36 @@ s’il a fait après le jugement un aveu digne de foi;
 
 si le jugement a été influencé par un acte punissable;
 
-4.152 lorsque la Cour européenne des droits de l’homme a constaté, dans un arrêt
+4.157 lorsque la Cour européenne des droits de l’homme a constaté, dans un arrêt
 définitif, une violation de la Convention de sauvegarde des droits de
-l’homme et des libertés fondamentales du 4 novembre 1950153, ou de ses
+l’homme et des libertés fondamentales du 4 novembre 1950158, ou de ses
+153
+154
+155
+156
+157
+
+158
+
+46
+
+Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
+fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
+Abrogé par le ch. I 4 de la LF du 19 déc. 2003 sur le programme d’allégement budgétaire
+2003, avec effet au 1er avril 2004 (RO 2004 1633 1647; FF 2003 5091).
+Abrogé par le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal fédéral
+(RS 173.71).
+Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
+fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
+Introduit par le ch. 15 de l’annexe à la LF du 4 oct. 1991 (RO 1992 288 337 art. 2 al. 1
+let. h; FF 1991 II 461). Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 4 oct. 2002
+sur le Tribunal pénal fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
+RS 0.101
+
+Procédure pénale fédérale
+
+312.0
+
 protocoles, qu’une indemnité est inapte à remédier aux effets de la violation
 et que la révision est nécessaire pour remédier à cette violation; dans ce cas,
 la demande en révision doit être introduite au plus tard nonante jours après
@@ -2521,44 +2578,46 @@ a.
 
 le procureur général;
 
-b.154 le condamné ou, s’il est décédé, ses parents et alliés en ligne ascendante ou
+b.159 le condamné ou, s’il est décédé, ses parents et alliés en ligne ascendante ou
 descendante, ses frères et soeurs, son conjoint ou son partenaire enregistré;
-
-152
-
-Introduit par le ch. 15 de l’annexe à la LF du 4 oct. 1991 (RO 1992 288 337 art. 2 al. 1
-let. h; FF 1991 II 461). Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 4 oct. 2002
-sur le Tribunal pénal fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
-153 RS 0.101
-154 Nouvelle teneur selon le ch. 19 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
-en vigueur depuis le 1er janv. 2007 (RS 211.231).
-
-46
-
-Procédure pénale fédérale
-
 c.
 
-312.0
-
 le lésé s’il était déjà partie à la procédure auparavant et dans la mesure où la
-sentence touche ses prétentions civiles ou peut avoir des effets sur le jugement de ces dernières.155
+sentence touche ses prétentions civiles ou peut avoir des effets sur le jugement de ces dernières.160
 
 2 L’art. 215 est applicable par analogie.
 
 Art. 232
 1 La demande en révision doit être déposée par écrit auprès du Tribunal pénal fédé-
 
-ral.156
+ral.161
 2 Elle indique les motifs de la revision et les preuves à l’appui.
 3 La demande en révision ne suspend l’exécution du jugement que si la cour des
 
-affaires pénales l’ordonne.157
-Art. 233158
+affaires pénales l’ordonne.162
+
+159
+
+Nouvelle teneur selon le ch. 19 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
+en vigueur depuis le 1er janv. 2007 (RS 211.231).
+160 Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 4 oct. 1991 sur l’aide aux victimes
+d’infractions, en vigueur depuis le 1er janv. 1993 (RS 312.5).
+161 Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
+fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
+162 Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
+fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
+
+47
+
+312.0
+
+Procédure pénale fédérale
+
+Art. 233163
 Si la demande en révision répond aux prescriptions de la loi, la cour des affaires
 pénales du Tribunal pénal fédéral la communique aux autres parties et leur fixe un
 délai pour présenter leurs observations écrites.
-Art. 234159
+Art. 234164
 Si la cause n’est pas en état, la cour des affaires pénales du Tribunal pénal fédéral
 ordonne l’administration de preuves. Elle peut charger de cette opération l’un de ses
 membres ou adresser une commission rogatoire à l’autorité cantonale. Elle donne
@@ -2570,31 +2629,7 @@ présenter leurs observations écrites.
 2 A la requête d’une partie, le président ordonne des débats oraux. Les parties peu-
 
 vent à leur choix comparaître ou déposer leurs mémoires.
-
-155
-156
-157
-158
-159
-
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 4 oct. 1991 sur l’aide aux victimes
-d’infractions, en vigueur depuis le 1er janv. 1993 (RS 312.5).
-Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
-fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
-Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
-fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
-Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
-fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
-Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
-fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
-
-47
-
-312.0
-
-Procédure pénale fédérale
-
-Art. 236160
+Art. 236165
 Si la demande en révision est fondée, la cour des affaires pénales du Tribunal pénal
 fédéral annule le jugement et en rend un nouveau.
 Art. 237
@@ -2610,7 +2645,22 @@ Art. 238
 1 Si la demande en revision est rejetée, les frais de la procédure peuvent être mis à la
 
 charge du demandeur.
-2 Une indemnité peut être allouée à la partie adverse.161
+2 Une indemnité peut être allouée à la partie adverse.166
+
+163
+
+Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
+fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
+164 Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
+fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
+165 Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
+fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
+
+48
+
+Procédure pénale fédérale
+
+312.0
 
 Chapitre IV. De l’exécution
 Art. 239
@@ -2627,27 +2677,11 @@ si le recours n’a pas d’effet suspensif de par la loi ou sur prononcé du Tr
 
 3.
 
-si le Tribunal fédéral a rejeté le recours ou l’a déclaré irrecevable.162
+si le Tribunal fédéral a rejeté le recours ou l’a déclaré irrecevable.167
 
 2 Lorsqu’il s’agit d’une peine de réclusion ou qu’un condamné pourrait se soustraire
 
 à l’exécution ou chercher à y mettre obstacle, le tribunal peut ordonner l’incarcération immédiate.
-
-160
-
-Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
-fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
-161 Introduit par le ch. 2 de l’annexe à la LF du 4. oct. 1991 sur l’aide aux victimes
-d’infractions, en vigueur depuis le 1er janv. 1993 (RS 312.5).
-162 Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
-fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
-
-48
-
-Procédure pénale fédérale
-
-312.0
-
 Art. 240
 1 Le Conseil fédéral pourvoit à l’exécution des jugements et arrêts des juridictions
 
@@ -2659,7 +2693,7 @@ législation cantonale. La haute surveillance est du ressort de la Confédérati
 Art. 241
 1 Le tribunal désigne le canton qui est chargé d’exécuter une peine privative de
 
-liberté ou une mesure.163
+liberté ou une mesure.168
 2 La Confédération rembourse au canton les frais d’entretien des détenus. La cour
 
 des plaintes règle les différends.
@@ -2672,31 +2706,14 @@ Art. 243
 Caisse fédérale.
 2 Si le condamné vient à décéder, l’amende est caduque.
 
-Art. 244164
-
-Chapitre V.165 Frais de procédure
-Art. 245166
-1 Sauf dispositions contraires de la présente loi, les art. 62 à 68 de la loi fédérale du
-17 juin 2005 sur le Tribunal fédéral167 s’appliquent par analogie aux frais et dépens
-pour la procédure juridictionnelle.
-
-163
-164
-165
-
 166
-167
 
-Nouvelle teneur selon le ch. III 4 de la LF du 18 mars 1971 modifiant le code pénal
+Introduit par le ch. 2 de l’annexe à la LF du 4. oct. 1991 sur l’aide aux victimes
+d’infractions, en vigueur depuis le 1er janv. 1993 (RS 312.5).
+167 Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
+fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
+168 Nouvelle teneur selon le ch. III 4 de la LF du 18 mars 1971 modifiant le code pénal
 suisse, en vigueur depuis le 1er juillet 1971 (RO 1971 777 807; FF 1965 I 569).
-Abrogé par le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal fédéral
-(RS 173.71).
-Nouvelle teneur selon le ch. I 4 de la LF du 19 déc. 2003 sur le programme d’allégement
-budgétaire 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1633 1647;
-FF 2003 5091).
-Nouvelle teneur selon le ch. 10 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.110).
-RS 173.110
 
 49
 
@@ -2704,6 +2721,13 @@ RS 173.110
 
 Procédure pénale fédérale
 
+Art. 244169
+
+Chapitre V.170 Frais de procédure
+Art. 245171
+1 Sauf dispositions contraires de la présente loi, les art. 62 à 68 de la loi fédérale du
+17 juin 2005 sur le Tribunal fédéral172 s’appliquent par analogie aux frais et dépens
+pour la procédure juridictionnelle.
 2 Le montant des frais judiciaires est de 200 francs au moins et de 250 000 francs au
 plus. Si des motifs particuliers le justifient, le Tribunal pénal fédéral peut au plus
 doubler ces montants.
@@ -2724,6 +2748,9 @@ prend en charge, en règle générale, les frais de procédure.
 2 Les coûts visés à l’al. 1 peuvent être complètement ou partiellement mis à la
 
 charge:
+
+169
+
 a.
 
 de l’inculpé qui a provoqué ou compliqué la procédure de manière illicite et
@@ -2733,6 +2760,21 @@ b.
 
 du dénonciateur ou du lésé s’ils ont provoqué ou compliqué la procédure par
 dol ou par négligence grave.
+
+Abrogé par le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal fédéral
+(RS 173.71).
+170 Nouvelle teneur selon le ch. I 4 de la LF du 19 déc. 2003 sur le programme d’allégement
+budgétaire 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1633 1647;
+FF 2003 5091).
+171 Nouvelle teneur selon le ch. 10 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.110).
+172 RS 173.110
+
+50
+
+Procédure pénale fédérale
+
+312.0
 
 3 Si
 
@@ -2749,19 +2791,13 @@ figurent séparément dans les actes.
 
 de ces frais aux parties à la procédure et aux tiers, en faveur de la Caisse fédérale.
 
-50
-
-Procédure pénale fédérale
-
-312.0
-
 Troisième partie:
 Procédure devant les tribunaux cantonaux en matière pénale fédérale
 I. Dispositions générales
 Art. 247
 1 Les autorités cantonales poursuivent et jugent les infractions de droit pénal fédéral
 
-qui relèvent de leur compétence en vertu de la législation fédérale ou leur sont déférées par le procureur général.168
+qui relèvent de leur compétence en vertu de la législation fédérale ou leur sont déférées par le procureur général.173
 2 Elles appliquent dans ces cas le droit pénal fédéral.
 3 Sauf disposition contraire du droit fédéral, la procédure s’instruit et la peine s’exé-
 
@@ -2773,9 +2809,21 @@ pour y déposer des conclusions civiles, la même faculté lui appartient dans l
 Art. 249
 L’autorité appelée à juger apprécie librement les preuves. Elle n’est pas liée par des
 règles concernant les preuves légales.
+
+173
+
+Nouvelle teneur selon le ch. I de la LF du 22 déc. 1999, en vigueur depuis le
+1er janv. 2002 (RO 2001 3308 3314; FF 1998 1253).
+
+51
+
+312.0
+
+Procédure pénale fédérale
+
 Art. 250
 Le tribunal qui, en cas de concours d’infractions ou de dispositions pénales, doit
-appliquer simultanément la loi pénale de la Confédération et celle du canton, prononce la peine conformément à l’art. 21169
+appliquer simultanément la loi pénale de la Confédération et celle du canton, prononce la peine conformément à l’art. 21174
 Art. 251
 1 Les décisions sont communiquées aux parties verbalement ou par écrit. Si la com-
 
@@ -2784,24 +2832,12 @@ elle a eu lieu.
 2 Les délais et les autorités de recours sont indiqués dans tous les cas.
 3 Chaque partie peut réclamer une expédition gratuite de la décision.
 
-168
-
-Nouvelle teneur selon le ch. I de la LF du 22 déc. 1999, en vigueur depuis le
-1er janv. 2002 (RO 2001 3308 3314; FF 1998 1253).
-169 L’art. 21 est abrogé. Actuellement «conformément à l’art. 49 al. 1 CP» (RS 311.0).
-
-51
-
-312.0
-
-Procédure pénale fédérale
-
-Art. 252170
+Art. 252175
 1 Dans les causes de droit pénal fédéral, les autorités d’un canton sont tenues de
 
 prêter leur concours à celles des autres cantons aussi bien pendant la procédure que
 pour l’exécution du jugement.
-2 ...171
+2 ...176
 3 La cour des plaintes du Tribunal pénal fédéral statue sur les différends relatifs au
 refus de concours ou de remboursement.
 
@@ -2812,30 +2848,23 @@ Art. 253
 cantons.
 
 II. Règles spéciales pour les causes de droit pénal fédéral
-que le procureur général défère aux autorités cantonales172
-Art. 254173
+que le procureur général défère aux autorités cantonales177
+Art. 254178
 1 Lorsque le procureur général défère une infraction de droit pénal fédéral à un can-
 
 ton, la procédure doit se clore par un jugement ou une ordonnance de non-lieu.
-2 Si l’infraction a été commise dans différents cantons ou à l’étranger, ou si l’auteur
 
-principal, les coauteurs ou les participants ont leur domicile dans différents cantons,
-le canton auquel le procureur général ou la cour des plaintes du Tribunal pénal fédéral a déféré la cause a seul le droit et l’obligation de la poursuivre et de la juger.
-Art. 255174
-Tous les jugements et ordonnances de non-lieu doivent être communiqués sans délai
-au procureur général.
+174
+175
+176
+177
 
-170
-171
-172
-
+L’art. 21 est abrogé. Actuellement «conformément à l’art. 49 al. 1 CP» (RS 311.0).
 Voir aussi les art. 356 et 361 CP (RS 311.0).
 Abrogé (art. 398 al. 1 CP – RS 3 193).
 Nouvelle teneur selon le ch. I de la LF du 22 déc. 1999, en vigueur depuis le
 1er janv. 2002 (RO 2001 3308 3314; FF 1998 1253).
-173 Nouvelle teneur selon le ch. I de la LF du 22 déc. 1999, en vigueur depuis le
-1er janv. 2002 (RO 2001 3308 3314; FF 1998 1253).
-174 Nouvelle teneur selon le ch. I de la LF du 22 déc. 1999, en vigueur depuis le
+178 Nouvelle teneur selon le ch. I de la LF du 22 déc. 1999, en vigueur depuis le
 1er janv. 2002 (RO 2001 3308 3314; FF 1998 1253).
 
 52
@@ -2844,10 +2873,20 @@ Procédure pénale fédérale
 
 312.0
 
-Art. 256175
-Art. 257
-Lorsque des frais extraordinaires sont occasionnés par la procédure d’investigations
-ou l’instruction, la Caisse fédérale peut les rembourser en tout ou en partie aux cantons. Le Département fédéral de justice et police statue sur les contestations.
+2 Si l’infraction a été commise dans différents cantons ou à l’étranger, ou si l’auteur
+principal, les coauteurs ou les participants ont leur domicile dans différents cantons,
+le canton auquel le procureur général ou la cour des plaintes du Tribunal pénal fédéral a déféré la cause a seul le droit et l’obligation de la poursuivre et de la juger.
+
+Art. 255179
+Tous les jugements et ordonnances de non-lieu doivent être communiqués sans délai
+au procureur général.
+Art. 256180
+Art. 257181
+1 Dans le cadre des crédits approuvés, la Confédération indemnise les cantons des
+
+frais extraordinaires qu’ils ont dû supporter pendant la procédure d’investigation et
+l’instruction.
+2 Les modalités de l’indemnisation sont régies par l’art. 17, al. 5 à 7.
 
 III. Des règles spéciales aux causes de droit pénal fédéral
 attribuées par la législation fédérale aux autorités cantonales
@@ -2858,26 +2897,15 @@ Art. 259
 Lors de la poursuite d’infraction à des lois fédérales qui attribuent à la Confédération
 un droit spécial de haute surveillance, le procureur général de la Confédération peut
 ordonner des recherches, si les actes punissables ont été commis totalement ou partiellement à l’étranger ou dans plus d’un canton.
-Art. 260176
-La cour des plaintes du Tribunal pénal fédéral tranche les litiges entre le procureur
-général de la Confédération et les autorités cantonales de poursuite pénale portant
-sur la compétence d’enquêter en matière de criminalité économique et de crime
-organisé au sens de l’art. 340bis du code pénal177.
-Art. 261178
-Art. 262
-1 et 2 ...179
 
-175
-176
+179
 
-Abrogé par le ch. I de la LF du 22 déc. 1999 (RO 2001 3308; FF 1998 1253).
-Abrogé par l’art. 398 al. 2 let. o CP (RS 3 193). Nouvelle teneur selon le ch. II 1de la LF
-du 22 déc. 1999 (Nouvelles compétences de procédure en faveur de la Confédération dans
-les domaines du crime organisé et de la criminalité économique), en vigueur depuis le
-1er janv. 2002 (RO 2001 3071 3076; FF 1998 1253).
-177 RS 311.0. Actuellement "l'art. 337".
-178 Abrogé par l’art. 398 al. 2 let. o CP (RS 3 193).
-179 Abrogés par l’art. 398 al. 2 let. o CP (RS 3 193).
+Nouvelle teneur selon le ch. I de la LF du 22 déc. 1999, en vigueur depuis le
+1er janv. 2002 (RO 2001 3308 3314; FF 1998 1253).
+180 Abrogé par le ch. I de la LF du 22 déc. 1999 (RO 2001 3308; FF 1998 1253).
+181 Nouvelle teneur selon le ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er janv.
+2008 (RO 2007 6087 6088; FF 2006 4043). Voir aussi la disp. trans. mod. 23 mars 2007 à
+la fin du présent texte.
 
 53
 
@@ -2885,62 +2913,80 @@ les domaines du crime organisé et de la criminalité économique), en vigueur d
 
 Procédure pénale fédérale
 
+Art. 260182
+La cour des plaintes du Tribunal pénal fédéral tranche les litiges entre le procureur
+général de la Confédération et les autorités cantonales de poursuite pénale portant
+sur la compétence d’enquêter en matière de criminalité économique et de crime
+organisé au sens de l’art. 340bis du code pénal183.
+Art. 261184
+Art. 262
+1 et 2 ...185
 3 La cour des plaintes du Tribunal pénal fédéral peut, en ce qui concerne le for en
 
 cas d’infraction commise par plusieurs coauteurs, déroger aux règles de l’art. 349 du
-code pénal180.181
+code pénal186.187
 Art. 263
-1 et 2 ...182
+1 et 2 ...188
 3 La cour des plaintes du Tribunal pénal fédéral peut, en ce qui concerne le for en
 
-cas de concours d’infractions, déroger aux règles de l’art. 350 du code pénal183.184
-4 ...185
+cas de concours d’infractions, déroger aux règles de l’art. 350 du code pénal189.190
+4 ...191
 
-Art. 264186
-Art. 265187
+Art. 264192
+Art. 265193
 1 Le Conseil fédéral peut prescrire par une ordonnance que les jugements, prononcés
 
 administratifs et ordonnances de non-lieu rendus dans des affaires de droit pénal
 fédéral soient transmis, sans frais et immédiatement après qu’ils ont été rendus, au
 procureur général ou à une autre autorité fédérale.
-2 Dans tous les autres cas, le procureur général peut exiger que lui soit communiqué
 
-gratuitement pour information une expédition intégrale du jugement ou de l’ordonnance de non-lieu.
-
-IIIbis.188 ...
-Art. 265bis à 265quinquies
-Abrogés
-
-180
-181
 182
+
 183
 184
 185
 186
+187
+188
+189
+190
+191
+192
+193
 
-RS 311.0. Actuellement "l'art. 343".
+54
+
+Abrogé par l’art. 398 al. 2 let. o CP (RS 3 193). Nouvelle teneur selon le ch. II 1de la LF
+du 22 déc. 1999 (Nouvelles compétences de procédure en faveur de la Confédération dans
+les domaines du crime organisé et de la criminalité économique), en vigueur depuis le
+1er janv. 2002 (RO 2001 3071 3076; FF 1998 1253).
+RS 311.0. Actuellement "l’art. 337".
+Abrogé par l’art. 398 al. 2 let. o CP (RS 3 193).
+Abrogés par l’art. 398 al. 2 let. o CP (RS 3 193).
+RS 311.0. Actuellement "l’art. 343".
 Nouvelle teneur selon l’art. 399 let. d CP, en vigueur depuis le 1er janv. 1942 (RS 3 193).
 Abrogés par l’art. 398 al. 2 let. o CP (RS 3 193).
-RS 311.0. Actuellement "l'art. 344".
+RS 311.0. Actuellement "l’art. 344".
 Nouvelle teneur selon l’art. 399 let. e CP, en vigueur depuis le 1er janv. 1942 (RS 3 193).
 Abrogés par l’art. 398 al. 2 let. o CP (RS 3 193).
 Abrogé par le ch. 9 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal fédéral
 (RS 173.71).
-187 Nouvelle teneur selon le ch. I de la LF du 22 déc. 1999, en vigueur depuis le
+Nouvelle teneur selon le ch. I de la LF du 22 déc. 1999, en vigueur depuis le
 1er janv. 2002 (RO 2001 3308 3314; FF 1998 1253).
-188 Introduit par le ch. II de la LF du 22 déc. 1999 (Nouvelles compétences de procédure en
-faveur de la Confédération dans les domaines du crime organisé et de la criminalité
-économique (RO 2001 3071; FF 1998 1253). Abrogé par le ch. 9 de l’annexe à la LF du
-4 oct. 2002 sur le Tribunal pénal fédéral (RS 173.71).
-
-54
 
 Procédure pénale fédérale
 
 312.0
 
-IV.189 Du droit de recours devant les autorités cantonales
+2 Dans tous les autres cas, le procureur général peut exiger que lui soit communiqué
+
+gratuitement pour information une expédition intégrale du jugement ou de l’ordonnance de non-lieu.
+
+IIIbis.194 ...
+Art. 265bis à 265quinquies
+Abrogés
+
+IV.195 Du droit de recours devant les autorités cantonales
 Art. 266
 Le procureur général de la Confédération peut dans chaque cas interjeter les recours
 prévus par le droit cantonal contre le jugement, le prononcé administratif ou
@@ -2970,18 +3016,16 @@ motivée, contre laquelle il peut recourir conformément à l’al. 1.
 
 prévu à l’al. 1 est applicable.
 
-V.190 ...
-Art. 268 à 278bis
-Abrogés
+194
 
-189
-
-Nouvelle teneur selon le ch. II de la LF du 22 déc. 1999 (Nouvelles compétences de
+Introduit par le ch. II de la LF du 22 déc. 1999 (Nouvelles compétences de procédure en
+faveur de la Confédération dans les domaines du crime organisé et de la criminalité
+économique (RO 2001 3071; FF 1998 1253). Abrogé par le ch. 9 de l’annexe à la LF du
+4 oct. 2002 sur le Tribunal pénal fédéral (RS 173.71).
+195 Nouvelle teneur selon le ch. II de la LF du 22 déc. 1999 (Nouvelles compétences de
 procédure en faveur de la Confédération dans les domaines du crime organisé et de la
 criminalité économique), en vigueur depuis le 1er janv. 2002 (RO 2001 3071 3076;
 FF 1998 1253).
-190 Abrogé par le ch. 10 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral, avec effet
-au 1er janv. 2007 (RS 173.110).
 
 55
 
@@ -2989,9 +3033,13 @@ au 1er janv. 2007 (RS 173.110).
 
 Procédure pénale fédérale
 
+V.196 ...
+Art. 268 à 278bis
+Abrogés
+
 Quatrième partie:
-Contestations sur la compétence et l’entraide judiciaire nationale191
-Art. 279192
+Contestations sur la compétence et l’entraide judiciaire nationale197
+Art. 279198
 1 En cas de contestation entre la Confédération et un canton ou entre cantons sur la
 
 compétence, les autorités de poursuite pénale qui ont été saisies en premier lieu
@@ -3004,32 +3052,24 @@ prise d’une telle décision. Les art. 214 à 219 sont applicables par analogie
 3 En cas de contestations sur l’entraide pénale nationale, les autorités concernées de
 
 la Confédération et des cantons peuvent saisir la cour des plaintes.
-Art. 280 à 320193
+Art. 280 à 320199
 
-Cinquième partie: 194 ...
+Cinquième partie: 200 ...
 Art. 321 à 326
 Abrogés
 
-Sixième partie: Réhabilitation et sursis à l’exécution de la peine
-I. De la réhabilitation
-Art. 327 à 330195
-Art. 331
-1 Si le jugement a été rendu par la cour des affaires pénales, la requête en réhabilita-
-
-tion doit être déposée auprès de celle-ci.196
-2 Le président de la cour des affaires pénales recueille les informations nécessaires.
-
-191
-
-192
-
-193
-194
-195
 196
+197
+
+198
+
+199
+200
 
 56
 
+Abrogé par le ch. 10 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral, avec effet
+au 1er janv. 2007 (RS 173.110).
 Abrogé par le ch. 2 de l’annexe au DPA (RS 313.0). Nouvelle teneur selon le ch. 9
 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal fédéral, en vigueur depuis le
 1er avril 2004 (RS 173.71).
@@ -3038,14 +3078,19 @@ de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal fédéral, en vigue
 1er avril 2004 (RS 173.71).
 Abrogés par le ch. 2 de l’annexe au DPA (RS 313.0).
 Abrogée par le ch. 2 de l’annexe au DPA (RS 313.0).
-Abrogés par l’art. 398 al. 2 let. o CP (RS 3 193).
-Nouvelle teneur selon le ch. I 3 de la LF du 8 oct. 1999 sur l’abolition des Assises
-fédérales, en vigueur depuis le 1er mars 2000 (RO 2000 505 511; FF 1999 7145).
 
 Procédure pénale fédérale
 
 312.0
 
+Sixième partie: Réhabilitation et sursis à l’exécution de la peine
+I. De la réhabilitation
+Art. 327 à 330201
+Art. 331
+1 Si le jugement a été rendu par la cour des affaires pénales, la requête en réhabilita-
+
+tion doit être déposée auprès de celle-ci.202
+2 Le président de la cour des affaires pénales recueille les informations nécessaires.
 3 Il soumet, pour préavis, la requête et le dossier au procureur général de la Confédé-
 
 ration.
@@ -3062,27 +3107,10 @@ peut lui en être faite, s’il prouve son état d’indigence.
 Art. 334
 Si le jugement a été rendu par le tribunal d’un canton, l’autorité cantonale compétente statue sur la requête en réhabilitation conformément aux dispositions de la présente loi.
 
-II. Du sursis à l’exécution de la peine
-Art. 335 à 338197
-Art. 339198
-Art. 340
-Lorsque le tribunal doit appliquer simultanément la loi pénale de la Confédération et
-celle d’un canton, le sursis à l’exécution de la peine est réglé par les dispositions de
-la loi applicable à l’infraction la plus grave.
-Art. 341
-1 Dans les causes qui relèvent de la cour des affaires pénales, celle-ci prononce la
-
-révocation à la réquisition du procureur général après avoir entendu le condamné.199
-2 Les cantons désignent les autorités compétentes et règlent la procédure applicable
-
-dans les causes de droit pénal fédéral jugées par leurs autorités.
-
-197
-198
-199
+201
+202
 
 Abrogés par l’art. 398 al. 2 let. o CP (RS 3 193).
-Abrogé par le ch. 2 de l’annexe au DPA (RS 313.0).
 Nouvelle teneur selon le ch. I 3 de la LF du 8 oct. 1999 sur l’abolition des Assises
 fédérales, en vigueur depuis le 1er mars 2000 (RO 2000 505 511; FF 1999 7145).
 
@@ -3092,6 +3120,21 @@ fédérales, en vigueur depuis le 1er mars 2000 (RO 2000 505 511; FF 1999 7145).
 
 Procédure pénale fédérale
 
+II. Du sursis à l’exécution de la peine
+Art. 335 à 338203
+Art. 339204
+Art. 340
+Lorsque le tribunal doit appliquer simultanément la loi pénale de la Confédération et
+celle d’un canton, le sursis à l’exécution de la peine est réglé par les dispositions de
+la loi applicable à l’infraction la plus grave.
+Art. 341
+1 Dans les causes qui relèvent de la cour des affaires pénales, celle-ci prononce la
+
+révocation à la réquisition du procureur général après avoir entendu le condamné.205
+2 Les cantons désignent les autorités compétentes et règlent la procédure applicable
+
+dans les causes de droit pénal fédéral jugées par leurs autorités.
+
 Septième partie: Dispositions finales
 Art. 342
 1 Sont abrogées dès l’entrée en vigueur de la présente loi les dispositions contraires
@@ -3099,43 +3142,76 @@ Art. 342
 édictées par la Confédération et par les cantons.
 2 Sont abrogés en particulier:
 
+203
+204
+205
+206
+207
+208
+209
+
+58
+
 1.
 
-la loi fédérale du 30 juin 1849200 sur le mode de procéder à la poursuite des
+la loi fédérale du 30 juin 1849206 sur le mode de procéder à la poursuite des
 contraventions aux lois fiscales et de police de la Confédération;
 
 2.
 
-la loi fédérale du 27 août 1851201 sur la procédure pénale fédérale;
+la loi fédérale du 27 août 1851207 sur la procédure pénale fédérale;
 
 3.
 
-les art. 73 et 76 du code pénal fédéral du 4 février 1853202;
+les art. 73 et 76 du code pénal fédéral du 4 février 1853208;
 
 4.
 
 l’art. 10 et le chap. III (art. 105 à 174), ainsi que l’art. 220, ch. 2, de la loi
-fédérale du 22 mars 1893203 sur l’organisation judiciaire.
+fédérale du 22 mars 1893209 sur l’organisation judiciaire.
 
-Art. 343
-Lorsque le code pénal204 entrera en vigueur, les dispositions de la présente loi relatives à la confiscation (art. 71 et 72), à la compétence locale (art. 260 à 263), à la
-réhabilitation (art. 327 à 330) et au sursis à l’exécution de la peine (art. 335 à 338)
-seront remplacées par les prescriptions correspondantes de ce code.
-Art. 344
-Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
-Date de l’entrée en vigueur: 1er janvier 1935205
-
-200
-201
-202
-
+Abrogés par l’art. 398 al. 2 let. o CP (RS 3 193).
+Abrogé par le ch. 2 de l’annexe au DPA (RS 313.0).
+Nouvelle teneur selon le ch. I 3 de la LF du 8 oct. 1999 sur l’abolition des Assises
+fédérales, en vigueur depuis le 1er mars 2000 (RO 2000 505 511; FF 1999 7145).
 [RO I 87, 28 113 art. 227 al. 2]
 [RO II 735]
 [RO III 335, VI 300 art. 5, 19 244, 28 113 art. 227 al. 1 ch. 6. RO 54 781 art. 398
 al. 2 let. a]
-203 [RO 28 113 402, 37 718, 43 459 art. 80 al. 2, 44 765; RS 1 141 art. 16 let. c et in fine,
+[RO 28 113 402, 37 718, 43 459 art. 80 al. 2, 44 765; RS 1 141 art. 16 let. c et in fine,
 disp. fin. mod. 20 juin 1947. RS 3 521 art. 169]
-204 RS 311.0
-205 ACF du 2 oct. 1934 (RO 50 778)
 
-58
+Procédure pénale fédérale
+
+312.0
+
+Art. 343
+Lorsque le code pénal210 entrera en vigueur, les dispositions de la présente loi relatives à la confiscation (art. 71 et 72), à la compétence locale (art. 260 à 263), à la
+réhabilitation (art. 327 à 330) et au sursis à l’exécution de la peine (art. 335 à 338)
+seront remplacées par les prescriptions correspondantes de ce code.
+Art. 344
+Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
+Date de l’entrée en vigueur: 1er janvier 1935211
+
+Disposition transitoire relative à la modification du 23 mars 2007212
+Les frais extraordinaires visés aux art. 17, al. 4, et 257, al. 1, que les cantons ont dû
+supporter depuis le 1er janvier 2002, qu’ils ont fait valoir avant l’entrée en vigueur
+de la modification du 23 mars 2007 et qui n’ont pas pu être remboursés sur la base
+du droit antérieur sont remboursés en application de la modification du 23 mars
+2007.
+
+210
+211
+212
+
+RS 311.0
+ACF du 2 oct. 1934 (RO 50 778)
+RO 2007 6087; FF 2006 4043
+
+59
+
+312.0
+
+60
+
+Procédure pénale fédérale
