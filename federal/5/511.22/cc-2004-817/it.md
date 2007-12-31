@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/817"
 title: "Ordinanza del 10 dicembre 2004 sui controlli militari (OCoM)"
 short: "OCoM"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/817/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-817-20050101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/817/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-817-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui controlli militari
 511.22
 
 (OCoM)
-del 10 dicembre 2004 (Stato 28 dicembre 2004)
+del 10 dicembre 2004 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 4 capoverso 5, 27 capoverso 2, 146 capoverso 4, 147 capoverso 4,
@@ -142,35 +142,37 @@ c.
 
 hanno il diritto di visitare i servizi d’istruzione.
 
-Art. 4
+Art. 45
 
 Tenitori del controllo di corpo
 
-1 L’unità amministrativa della Confederazione alla quale, secondo l’organizzazione
-
+L’unità amministrativa della Confederazione alla quale, secondo l’organizzazione
 dell’esercito, sono attribuiti per la tenuta dei controlli una formazione o uno stato
 maggiore del Consiglio federale:
+a.
+
+5
 
 2
 
-a.
-
 tiene il controllo di corpo;
 
-b.
-
-è competente per procedere a nuove incorporazioni di militari con gradi di
-truppa e di sottufficiali nell’ambito della stessa Arma, dello stesso servizio
-ausiliario e della riserva.
+Nuovo testo giusta il n. 2 dell'appendice 2 all'O del 21 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6751).
 
 511.22
 
 Controlli militari
 
-2 Il
+b.
 
-tenitore del controllo di corpo ricevente provvede all’esecuzione di nuove
-incorporazioni e di trasferimenti di militari con gradi di truppa e di sottufficiali.
+è competente per procedere a nuove incorporazioni di militari con gradi di
+truppa e di sottufficiali nell’ambito della stessa Arma, dello stesso servizio
+ausiliario e della riserva;
+
+c.
+può trasferire compiti concernenti la tenuta dei controlli relativi a distaccamenti d’esercizio agli organi federali a cui tali distaccamenti sono attribuiti o
+subordinati per il servizio.
 Art. 5
 
 Comandanti
@@ -206,7 +208,7 @@ militari interessati;
 
 e.
 
-i militari non incorporati in una formazione ai sensi dell’articolo 3 capoverso 1 dell’ordinanza del 26 novembre 20035 sull’organizzazione dell’esercito (OOE);
+i militari non incorporati in una formazione ai sensi dell’articolo 3 capoverso 1 dell’ordinanza del 26 novembre 20036 sull’organizzazione dell’esercito (OOE);
 
 f.
 
@@ -231,21 +233,21 @@ Scopo
 libretto di servizio contiene i dati più importanti per il titolare relativi
 all’adempimento dell’obbligo militare e dell’obbligo di prestare servizio militare.
 
-2 Esso può essere consegnato o utilizzato unicamente per scopi di servizio; anche la
-
-consultazione e la comunicazione dei dati sono autorizzate unicamente per scopi di
-servizio.
-
-5
+6
 
 RS 513.11
 
 3
 
 511.22
-Art. 8
 
 Obbligo militare
+
+2 Esso può essere consegnato o utilizzato unicamente per scopi di servizio; anche la
+
+consultazione e la comunicazione dei dati sono autorizzate unicamente per scopi di
+servizio.
+Art. 8
 
 Forza probatoria delle iscrizioni
 
@@ -541,46 +543,24 @@ Art. 26
 
 Durata della tenuta dei dati concernenti pene e misure
 
-1 Fatto salvo l’articolo 25 capoverso 1, i dati concernenti pene e misure sono con-
+1 Fatto salvo l’articolo 25 capoverso 1, i dati concernenti le pene detentive, le pene
 
-servati come segue:
+pecuniarie, i lavori di pubblica utilità o le misure privative della libertà sono conservati come segue:
+a.
 
 8
 
-a.
-
-se la pena è stata pronunciata con la sospensione condizionale, fino alla scadenza del periodo di prova; se la sospensione condizionale è revocata, i dati
-sono conservati conformemente alla lettera b;
-
-b.
-
-se la pena o la misura è stata pronunciata senza la sospensione condizionale,
-fino a quando, dalla sentenza del giudice in merito alla durata della pena, sono
-trascorsi:
+se la pena è stata pronunciata con la sospensione condizionale o la sospensione condizionale parziale, fino alla scadenza del periodo di prova;
 
 511.22
 
 Controlli militari
 
-1.
-2.
-3.
+b.
 
-20 anni in caso di condanna alla reclusione o all’internamento conformemente all’articolo 42 del Codice penale svizzero6 (CP),
-15 anni in caso di condanna alla detenzione o a un’altra misura,
-10 anni in caso di condanna alla detenzione eseguita conformemente alle
-disposizioni sull’arresto, in applicazione dell’articolo 37bis numero 1 CP;
-
-c.
-
-in caso di misure prese nei confronti di adolescenti, fino a quando dalla sentenza sono trascorsi:
-1. 10 anni in caso di collocamento in una casa d’educazione conformemente all’articolo 91 numero 2 CP,
-2. 5 anni negli altri casi;
-
-d.
-
-fino a quando l’Ufficio federale di giustizia comunica la cancellazione della
-pena o della misura.
+se la sospensione condizionale o la sospensione condizionale parziale è stata
+revocata nonché in tutti gli altri casi, fino alla scadenza dei termini di cui
+all’articolo 369 del Codice penale svizzero (CP)7.8
 
 2 I dati concernenti le pene disciplinari pronunciate dalle autorità militari o dalle
 
@@ -604,9 +584,6 @@ Controlli degli abitanti
 
 all’obbligo di notificazione secondo l’articolo 12, i controlli degli abitanti notificano
 al comandante di circondario competente:
-
-6
-
 a.
 
 alla fine dell’anno civile, i cittadini svizzeri uomini che durante l’anno in
@@ -624,14 +601,6 @@ d.
 
 l’acquisizione della nazionalità svizzera da parte di uomini in età di essere
 assoggettati all’obbligo militare;
-
-RS 311.0
-
-9
-
-511.22
-
-Obbligo militare
 
 e.
 
@@ -652,7 +621,20 @@ i sottufficiali, gli ufficiali e gli ufficiali specialisti posti sotto tutela.
 2 Il comandante di circondario trasmette allo Stato maggiore di condotta dell’esercito
 
 le notificazioni di cui al capoverso 1 lettera h.
+
+7
+8
+
+RS 311.0
+Nuovo testo giusta il n. 2 dell'appendice 2 all'O del 21 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6751).
+
+9
+
+511.22
 Art. 29
+
+Obbligo militare
 
 Rappresentanze svizzere
 
@@ -694,9 +676,6 @@ militari.
 
 all’obbligo di prestare servizio militare, l’Ufficio dell’uditore in capo notifica allo
 Stato maggiore di condotta dell’esercito:
-
-10
-
 a.
 
 le istruzioni preparatorie della giustizia militare e le assunzioni preliminari
@@ -718,23 +697,26 @@ e.
 
 le pene disciplinari inflitte dalla giustizia militare.
 
-511.22
-
-Controlli militari
-
 3 Relativamente ai cittadini svizzeri uomini di età tra i 18 e i 50 anni e alle donne
 
 soggette all’obbligo di prestare servizio militare, l’Ufficio federale di giustizia
 notifica senza indugio allo Stato maggiore di condotta dell’esercito:
-a.
+a.9 le pene detentive, le pene pecuniarie e i lavori di pubblica utilità passati in
+giudicato per un crimine o un delitto e le misure privative della libertà;
 
-le pene privative della libertà passate in giudicato e le misure privative della
-libertà;
+9
 
-b.
+10
 
-la revoca della sospensione condizionale di una pena;
+Nuovo testo giusta il n. 2 dell'appendice 2 all'O del 21 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6751).
 
+511.22
+
+Controlli militari
+
+b.10 la revoca della sospensione condizionale o della sospensione condizionale
+parziale di una pena
 c.
 
 la revoca di una misura privativa della libertà, la sostituzione di una misura
@@ -788,6 +770,12 @@ tecnici d’istruzione da essi gestiti.
 2 I consulenti per la protezione dei dati del sistema PISA hanno per detti sistemi gli
 
 stessi diritti di controllo che hanno per il PISA.
+
+10
+
+Nuovo testo giusta il n. 2 dell'appendice 2 all'O del 21 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6751).
+
 11
 
 511.22
@@ -882,8 +870,7 @@ Art. 37
 
 Rapporto con il Codice penale militare (CPM) e il Codice penale (CP)
 
-Se un reato contro la presente ordinanza o contro le sue disposizioni esecutive costituisce contemporaneamente un reato ai sensi del CPM o del CP7, la persona colpevole
-è punita esclusivamente secondo queste leggi.
+Se un reato contro la presente ordinanza o contro le sue disposizioni esecutive costituisce contemporaneamente un reato ai sensi del CPM o del CP11, la persona colpevole è punita esclusivamente secondo queste leggi.
 Art. 38
 
 Reati
@@ -928,8 +915,8 @@ Tasse e spese
 
 Le decisioni penali, le decisioni che commutano una multa disciplinare in arresti e le
 decisioni su ricorso sono esenti da tasse e da spese. Sono fatte salve le disposizioni
-della procedura penale militare del 23 marzo 19798 concernenti i ricorsi disciplinari.
-7
+della procedura penale militare del 23 marzo 197912 concernenti i ricorsi disciplinari.
+11
 
 RS 311.0
 
@@ -969,12 +956,12 @@ Art. 43
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 7 dicembre 19989 sui controlli militari è abrogata.
+L’ordinanza del 7 dicembre 199813 sui controlli militari è abrogata.
 Art. 44
 
 Modifica del diritto vigente
 
-L’ordinanza del 10 aprile 200210 sul reclutamento (OREC) è modificata
+L’ordinanza del 10 aprile 200214 sul reclutamento (OREC) è modificata
 come segue:
 Art. 6 cpv. 2 frase introduttiva
 Concerne soltanto il testo francese.
@@ -984,25 +971,24 @@ Art. 10 cpv. 4 e 5
 ...
 Art. 16 cpv. 4
 ...
+Art. 22 cpv. 2 e 4
+2 Concerne soltanto i testi tedesco e francese.
 
-8
-9
-10
+...
+12
+13
+14
 
 14
 
 RS 322.1
 [RU 1999 941 2903 art. 121 n. 1, 2001 190 n. I art. 121 n. 1]
-RS 511.11. Le modificazioni qui appresso sono state inserite nell’O menzionata.
+RS 511.11. Le modifiche qui appresso sono inserite nell’O menzionata.
 
 511.22
 
 Controlli militari
 
-Art. 22 cpv. 2 e 4
-2 Concerne soltanto i testi tedesco e francese.
-
-...
 Art. 45
 
 Entrata in vigore
@@ -1015,14 +1001,15 @@ La presente ordinanza entra in vigore il 1° gennaio 2005.
 
 Obbligo militare
 
-Allegato
+Allegato15
 (art. 22 cpv. 1)
 
 Dati dei controlli militari
 Dati personali
 1.
 
-Numero AVS
+Numero d’assicurato dell’assicurazione per la vecchiaia e per i superstiti
+(Numero d’assicurato AVS)
 
 2.
 
@@ -1036,6 +1023,7 @@ Cognome
 
 Nome
 
+4bis. Sesso
 5.
 
 Professione esercitata
@@ -1072,15 +1060,19 @@ Dati del reclutamento
 19. Dati per la stesura dell’ordine di marcia per la giornata informativa e per il
 reclutamento
 20. Data del reclutamento e centro di reclutamento
-21. Idoneità, con data e indicazione sull’idoneità alla marcia, a portare e a sollevare pesi
-22. Esame della vista superato
+15
 
 16
+
+Aggiornato dal n. 2 dell'appendice 2 all'O del 21 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6751).
 
 Controlli militari
 
 511.22
 
+21. Idoneità, con data e indicazione sull’idoneità alla marcia, a portare e a sollevare pesi
+22. Esame della vista superato
 23. Potenziale di livello I per quanto concerne l’idoneità ad assumere la funzione
 di quadro
 24. Arma, servizio ausiliario o servizio nonché funzione
@@ -1090,7 +1082,7 @@ di quadro
 28. Idoneità al servizio di protezione civile, con data e indicazione della funzione
 di base nella protezione civile
 29. Ammissione al servizio civile conformemente all’articolo 10 della legge del
-6 ottobre 199511 sul servizio civile (LSC), con data
+6 ottobre 199516 sul servizio civile (LSC), con data
 Incorporazione, grado, funzione e istruzione
 30. Appartenenza a un’Arma, a un servizio o a un servizio ausiliario nonché allo
 stato maggiore generale, con la data
@@ -1113,10 +1105,7 @@ funzione di quadro
 dell’esame/del controllo
 42. Dati destinati all’allestimento della licenza di condurre militare nonché
 esclusione dall’ottenimento o dal possesso di una licenza di condurre militare
-43. Designazione particolare dei militari che prestano impieghi nel servizio di
-promovimento della pace
-
-11
+16
 
 RS 824.0
 
@@ -1126,6 +1115,8 @@ RS 824.0
 
 Obbligo militare
 
+43. Designazione particolare dei militari che prestano impieghi nel servizio di
+promovimento della pace
 44. Appartenenza alla categoria dei militari non incorporati in una formazione
 conformemente all’articolo 3 OOE
 45. Adempimento del tiro obbligatorio fuori del servizio
@@ -1159,8 +1150,6 @@ dell’avanzamento, scuola prevista o corso di formazione previsto nonché
 funzione e incorporazione nel grado superiore
 60. Nota complessiva delle qualificazioni di militari con gradi di truppa nonché di
 sottufficiali e di ufficiali
-61. Numero dei giorni di servizio che la persona soggetta all’obbligo di prestare
-servizio militare ha già prestato e deve ancora prestare
 
 18
 
@@ -1168,6 +1157,8 @@ Controlli militari
 
 511.22
 
+61. Numero dei giorni di servizio che la persona soggetta all’obbligo di prestare
+servizio militare ha già prestato e deve ancora prestare
 Statuto secondo la legge militare
 62. Esenzione dall’obbligo di prestare servizio militare conformemente agli
 articoli 4, 18, 19 e 49 LM; nel caso dell’articolo 18 LM, con l’indicazione del
@@ -1207,9 +1198,10 @@ l’indicazione del genere della pena disciplinare e della misura della pena
 
 Obbligo militare
 
-80. Condanne a pene detentive o a pene di reclusione nonché a misure privative
-della libertà passate in giudicato, con l’indicazione della legge violata, del
-genere della pena, della misura della pena e del Cantone incaricato dell’esecuzione
+80. Condanne a pene detentive, pene pecuniarie e lavori di pubblica utilità per un
+crimine o un delitto nonché misure privative della libertà passate in giudicato,
+con l’indicazione della legge violata, del genere della pena, della misura della
+pena, del genere d’esecuzione e del Cantone incaricato dell’esecuzione
 81. Esclusione dall’esercito conformemente al Codice penale militare
 82. Degradazione
 83. Inizio e fine dell’esecuzione di una pena
