@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.91.11"
 title: "Reglement über das öffentliche Beschaffungswesen"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/26195/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/26197/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5733"
 format: "pdf"
 ---
@@ -54,14 +54,20 @@ Werden Dienstleistungen nach Annex 4 IVöB im Rahmen eines
 Bauauftrages im Sinne von Anhang 1 dieses Reglements erbracht, so sind
 sie nicht in diesem Auftrag eingeschlossen.
 Art. 4
+
 Auftragswert (Art. 7 IVöB)
+
 1 Die Bestimmungen über das öffentliche Beschaffungswesen dürfen nicht
+
 durch Aufteilung des Auftrages umgangen werden.
-2 Der Auftragswert umfasst alle Formen von Entschädigungen. Die
+Der Auftragswert umfasst alle Formen von Entschädigungen. Die
 Mehrwertsteuer (MWST) wird nicht berücksichtigt.
+
+2
+
 Art. 4a
 Bauauftrag
-1 Als Rohbau gelten alle Arbeiten für die tragenden Elemente eines
+Als Rohbau gelten alle Arbeiten für die tragenden Elemente eines
 Bauwerks. Die übrigen Arbeiten gehören zum Ausbau.
 2 Unter Bauwerk versteht man das Ergebnis aller Bauarbeiten an Gebäuden
 und
@@ -74,6 +80,8 @@ Dienstleistungsaufträge.
 3 Für Bauwerke ausserhalb des Staatsvertragsbereichs wird das
 anzuwendende Verfahren gemäss dem Wert des einzelnen Bauauftrags
 festgelegt.
+1
+
 Art. 5
 Liefer- und Dienstleistungsaufträge
 Werden mehrere gleichartige Liefer- oder Dienstleistungsaufträge
@@ -112,6 +120,7 @@ oder der Gesamtwert einschliesslich des geschätzten Restwerts, wenn
 die Laufzeit länger als zwölf Monate dauert;
 b) bei Verträgen mit unbestimmter Laufzeit: die monatliche Rate
 multipliziert mit 48.
+
 Art. 6
 Beteiligte Unternehmen
 Der Auftraggeber kann vom Anbieter genauere Angaben verlangen über:
@@ -190,7 +199,6 @@ f) Leistungen zur Ersetzung, Ergänzung oder Erweiterung bereits
 erbrachter Leistungen müssen dem ursprünglichen Anbieter vergeben
 werden, weil nur dadurch die Austauschbarkeit mit bereits
 vorhandenem Material oder Dienstleistungen gewährleistet ist.
-
 4
 
 Öffentliches Beschaffungswesen – R
@@ -206,8 +214,7 @@ auf einen Grundauftrag bezieht, der im offenen oder selektiven
 Verfahren vergeben wurde. Er hat in der Ausschreibung für den
 Grundauftrag darauf hingewiesen, dass für solche Aufträge das
 freihändige Vergabeverfahren angewendet werden kann.
-bis
-h ) Der Auftraggeber hat im Voraus die Absicht bekannt gegeben, den
+hbis) Der Auftraggeber hat im Voraus die Absicht bekannt gegeben, den
 Vertrag
 mit
 dem
@@ -331,8 +338,11 @@ n) …
 o) Hinweis, dass der Auftrag im Staatsvertragsbereich liegt;
 p) Beschwerdeweg und -frist.
 Art. 15
+
 Ausschreibungsunterlagen
+
 1 Die Ausschreibungsunterlagen enthalten folgende Angaben:
+
 a) Name und Adresse des Auftraggebers;
 b) Art und Umfang des Auftrags;
 7
@@ -373,7 +383,7 @@ stattfindet (Art. 8 Abs. 4 IVöB);
 Veröffentlichung des Auftrages zur Verfügung.
 Art. 16
 Technische Spezifikationen (Art. 13 Bst. b IVöB)
-1 Der Auftraggeber bezeichnet in den Ausschreibungsunterlagen die
+Der Auftraggeber bezeichnet in den Ausschreibungsunterlagen die
 erforderlichen technischen Spezifikationen. Diese:
 a) umschreiben eher den Nutzen des Produkts als seine Konstruktion;
 b) sind auf der Grundlage von internationalen Normen und, wenn solche
@@ -382,6 +392,8 @@ Normen definiert.
 2 Anforderungen oder Hinweise in Bezug auf besondere Handelsmarken
 oder Handelsnamen, Patente, Muster oder Typen sowie auf einen
 bestimmten Ursprung oder Produzenten sind nicht zulässig, es sei denn,
+1
+
 8
 
 Öffentliches Beschaffungswesen – R
@@ -415,8 +427,11 @@ behandelt werden.
 2 Diese Unterlagen dürfen ohne das Einverständnis des Anbieters weder
 genutzt noch an Dritte weitergeleitet werden.
 Art. 18
+
 Fristen: Grundsatz (Art. 13 Bst. c IVöB)
+
 1 Jede Frist ist einheitlich und so festzulegen, dass niemand benachteiligt
+
 wird. Bei der Festlegung der Fristen werden namentlich die Komplexität
 des Auftrages, der Umfang der Unteraufträge sowie die erforderliche Zeit
 zur Übermittlung der Gesuche oder Angebote berücksichtigt.
@@ -464,12 +479,13 @@ zur Ausarbeitung eines entsprechenden Angebots bleibt.
 Eignung der Anbieter
 Art. 20
 Eignungskriterien (Art. 13 Bst. d IVöB)
-1 Der Auftraggeber kann von den Anbietern verlangen, dass sie ihre
+Der Auftraggeber kann von den Anbietern verlangen, dass sie ihre
 Leistungsfähigkeit im fachlichen, finanziellen, wirtschaftlichen,
 technischen und organisatorischen Bereich nachweisen. Zu diesem Zweck
 legt er Eignungskriterien fest.
 2 Er veröffentlicht die Eignungskriterien und die Liste der zu erbringenden
 Nachweise in der Ausschreibung oder in den entsprechenden Unterlagen.
+1
 
 10
 
@@ -488,7 +504,7 @@ des Anbieters auszuhändigen. Im Allgemeinen werden nur die Unterlagen
 der nach der Prüfung der Angebote bestplatzierten Anbieter eingefordert.
 Art. 21
 Ständige Listen (Art. 13 Bst. e IVöB)
-1 Die Auftraggeber können ständige Listen über qualifizierte Anbieter
+Die Auftraggeber können ständige Listen über qualifizierte Anbieter
 führen oder führen lassen.
 2 Die Auftraggeber, die ständige Listen qualifizierter Anbieter führen oder
 führen lassen, lassen alljährlich mindestens eine Mitteilung im Amtsblatt
@@ -506,17 +522,16 @@ Entscheid dem Bewerber schriftlich zu begründen.
 5 Die eingetragenen Anbieter werden über die Streichung aus einer Liste
 informiert. Die Streichung aus der Liste erfolgt aufgrund von Artikel 25
 und ist schriftlich zu begründen.
+1
+
 Art. 22
 Prüfung der Eignung von Anbietern
 Der Auftraggeber überprüft die Eignung der Anbieter nach Artikel 20.
 5. ABSCHNITT
 Angebote
 Art. 23
-
 Einreichung (Art. 13 Bst. c IVöB)
-
 1 Das Angebot muss schriftlich, in geschlossenem Briefumschlag, direkt
-
 oder per Post eingereicht werden und innerhalb der Frist bei der in der
 11
 
@@ -546,8 +561,11 @@ Art. 23b Entschädigung
 Die Ausarbeitung des Antrags auf Teilnahme im selektiven Verfahren oder
 des Angebots gibt grundsätzlich kein Anrecht auf Vergütung.
 Art. 24
+
 Öffnung der Angebote
+
 1 Die in einem offenen oder selektiven Verfahren fristgemäss eingereichten
+
 Angebote müssen nach dem in den Ausschreibungsunterlagen festgelegten
 Zeitpunkt und am angegebenen Ort von mindestens zwei Vertretern des
 Auftraggebers geöffnet werden.
@@ -597,12 +615,14 @@ Arbeitsverträge oder, wenn solche fehlen, die in der Schweiz geltenden
 branchenüblichen Vorschriften einhalten.
 Art. 26
 Prüfung der Angebote
-1 Die Angebote werden nach einheitlichen Kriterien technisch und
+Die Angebote werden nach einheitlichen Kriterien technisch und
 rechnerisch geprüft. Es können Dritte als Sachverständige eingesetzt
 werden.
 2 Offensichtliche Fehler, wie Rechnungs- und Schreibfehler, werden
 korrigiert.
 3 Danach wird eine objektive Vergleichstabelle über die Angebote erstellt.
+1
+
 Art. 27
 Erläuterungen
 1 Der Auftraggeber kann von den Anbietern schriftliche Erläuterungen
@@ -639,7 +659,7 @@ kann.
 Zuschlag des Auftrages
 Art. 30
 Zuschlagskriterien (Art. 13 Bst. f IVöB)
-1 Der Auftrag wird dem Anbieter mit dem wirtschaftlich günstigsten
+Der Auftrag wird dem Anbieter mit dem wirtschaftlich günstigsten
 Angebot vergeben. Es können insbesondere folgende Kriterien
 berücksichtigt werden: Qualität, Preis, Fristen, Betriebskosten,
 Kundendienst, nachhaltige Entwicklung, Zweckmässigkeit, technischer
@@ -647,6 +667,8 @@ Wert, Ausbildung von Lehrlingen, Ästhetik, Qualitätssicherung,
 Kreativität und Infrastruktur.
 2 Ein Auftrag für weitgehend standardisierte Güter kann auch
 ausschliesslich nach dem Kriterium des tiefsten Preises vergeben werden.
+1
+
 Art. 31
 Aufteilung des Auftrags
 Der Auftraggeber kann einen Auftrag nur dann und in dem Masse aufteilen
@@ -711,10 +733,12 @@ Entschädigung.
 sofort schriftlich und begründet mitgeteilt. Sie geben den Anbietern
 keinerlei Anrecht auf Entschädigung.
 Art. 34a Eröffnung von Verfügungen (Art. 13 Bst. g und h IVöB)
-1 Der Auftraggeber eröffnet Verfügungen durch persönliche Zustellung
+Der Auftraggeber eröffnet Verfügungen durch persönliche Zustellung
 oder durch Veröffentlichung im Amtsblatt.
 2 Die Verfügungen des Auftraggebers werden summarisch begründet und
 mit einer Rechtsmittelbelehrung versehen.
+1
+
 15
 
 Öffentliches Beschaffungswesen – R
@@ -755,9 +779,13 @@ müssen die Anbieter die Einhaltung nachweisen.
 2. KAPITEL
 Übrige öffentliche Beschaffungen
 Art. 38
+
 Grundsätze
+
 1 Für die öffentlichen Aufträge ausserhalb des Staatsvertragsbereichs (Art.
+
 7 Abs. 1bis IVöB) gelten die Bestimmungen:
+
 16
 
 Öffentliches Beschaffungswesen – R
@@ -765,19 +793,15 @@ Grundsätze
 122.91.11
 
 a) der Interkantonalen Vereinbarung;
-b) dieses Reglements, mit Ausnahme der Artikel 15 Abs. 1 Bst. k, 18 Abs.
-3, 19 und 32.
+b) dieses Reglements, mit Ausnahme der Artikel 15 Abs. 1 Bst. k, 18
+Abs. 3, 19 und 32.
 2 Die Bestimmungen des Bundes über die Nationalstrassen bleiben
 vorbehalten.
 Art. 39
-
 Gegenrecht
-
 1 Die Anbieter aus andern Kantonen werden unter Vorbehalt der in Artikel
-
 3 des Binnenmarktgesetzes vorgesehenen Ausnahmen zugelassen.
 2 Die ausländischen Anbieter werden nur unter Vorbehalt des Gegenrechts
-
 gegenüber schweizerischen Anbietern zugelassen.
 Art. 40
 ...
@@ -838,7 +862,7 @@ werden, werden in einem zentralen Vergaberegister vermerkt.
 geführt.
 Art. 47
 Mitteilung
-1 Die Auftraggeber übermitteln der Raumplanungs-, Umwelt- und
+Die Auftraggeber übermitteln der Raumplanungs-, Umwelt- und
 Baudirektion unverzüglich eine Kopie jedes Vergabeentscheides zur
 Eintragung in das Register.
 2 Der Vergabeentscheid von Lieferaufträgen ist der Raumplanungs-,
@@ -846,6 +870,8 @@ Umwelt- und Baudirektion nur mitzuteilen, wenn die Aufträge an ein und
 dasselbe Unternehmen im Jahr 10 000 Franken übersteigen.
 3 Aufträge, die durch einen interkantonalen Pool vergeben werden, werden
 nicht im zentralen Vergaberegister aufgeführt.
+1
+
 Art. 47a Statistik (Art. 4 Abs. 2 Bst. e IVöB)
 Die Raumplanungs-, Umwelt- und Baudirektion übermittelt dem
 Interkantonalen Organ auf dessen Aufforderung die jährliche Statistik über
@@ -873,7 +899,7 @@ Aufträge (Art. 9 Abs. 2).
 4. KAPITEL
 Wettbewerb
 Art. 48
-1 Für den Bau eines Gebäudes oder eines Kunstbauwerkes findet
+Für den Bau eines Gebäudes oder eines Kunstbauwerkes findet
 grundsätzlich ein Wettbewerb statt.
 2 Der Auftraggeber kann jedoch auf den Wettbewerb verzichten, wenn der
 Wert tiefer liegt als:
@@ -888,6 +914,7 @@ des
 Schweizerischen
 Ingenieurund
 Architektenvereins.
+1
 
 19
 
@@ -902,8 +929,9 @@ Art. 49
 werden durch Verwarnung, Entzug des erteilten Auftrags, Auferlegung
 einer Busse von bis zu 10 % der bereinigten Angebotssumme oder
 Ausschluss von künftigen Vergaben für die Dauer bis zu fünf Jahren
-geahndet.2 Dieser Entscheid kann innert 10 Tagen beim
-Verwaltungsgericht angefochten werden.
+geahndet.
+2 Dieser Entscheid kann innert 10 Tagen beim Kantonsgericht angefochten
+werden.
 3 Diese Sanktionsmöglichkeiten gelten unbeschadet weiterer rechtlicher
 Schritte gegen den fehlbaren Anbieter.
 6. KAPITEL
@@ -998,7 +1026,6 @@ wichtigsten Leistungen
 8. Referenzen, bei denen der Auftraggeber die ordnungsgemässe
 Erbringung dieser Leistungen überprüfen und insbesondere folgende
 Auskünfte einholen kann: Wert der Leistung; Zeit und Ort der
-
 21
 
 Öffentliches Beschaffungswesen – R
