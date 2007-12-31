@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "416.211"
 title: "Verordnung zum Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/102050/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/102052/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19824"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Aufgehoben durch Änderung vom 12. Dez. 2006.
 3)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 416.211
 2. Abschnitt
@@ -82,12 +82,11 @@ Beitragsgewährung
 Beitragsbegrenzung
 1
 Ein Stipendium beträgt pro Jahr minimal Fr. 300.– und maximal
-Fr. 14 000.– für Ledige bzw. Fr. 20 000.– für Verheiratete und Alleinstehende
-mit Kindern.3)
+Fr. 14 000.– für Ledige bzw. Fr. 20 000.– für Verheiratete, Personen in eingetragener Partnerschaft sowie Alleinstehende mit Kindern.3)
 Fassung gemäss Änderung vom 12. Dez. 2006 (GS 28, 937); in Kraft am 1. Jan. 2007.
 Fassung gemäss Änderung vom 24. Sept. 2002 (GS 27, 511); in Kraft am 1. Aug. 2002.
 3)
-Fassung gemäss Änderung vom 25. Jan. 2005 (GS 28, 271); in Kraft am 1. Aug. 2005.
+Fassung gemäss Änderung vom 2. Okt. 2007 (GS 29, 349); in Kraft am 1. Jan. 2008.
 1)
 2)
 
@@ -140,7 +139,7 @@ Fassung gemäss Änderung vom 24. Sept. 2002 (GS 27, 511); in Kraft am 1. Aug. 2
 Fassung gemäss Änderung vom 12. Dez. 2006 (GS 28, 937); in Kraft am 1. Jan. 2007.
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 416.211
 5
@@ -207,8 +206,8 @@ Berechnungsgrundsätze
 Grundlagen
 Für die Berechnung des Ausbildungsbeitrages wird von folgenden Grundlagen ausgegangen:
 1. Bei ledigen Bewerbern in Erstausbildung oder Weiterbildung bis zum erfüllten 25. Altersjahr und bei Verheirateten bis zum erfüllten 25. Altersjahr
-– Elterneinkommen
 100 %
+– Elterneinkommen
 – Bewerbereinkommen
 während der Ausbildungszeit
 100 %
@@ -217,7 +216,7 @@ während der Ausbildungszeit
 Fassung gemäss Änderung vom 12. Dez. 2006 (GS 28, 937); in Kraft am 1. Jan. 2007.
 
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 416.211
 – Einkommen des
@@ -318,15 +317,17 @@ finanziell elternunabhängig war.1)
 7.2 Lebenshaltungskosten (Verpflegung und Wohnen ausserhalb des
 Elternhauses, Reisekosten)
 8. Besondere persönliche Verhältnisse des Bewerbers können ausnahmsweise berücksichtigt werden, sofern sie wesentliche, unabwendbare finanzielle Belastungen darstellen.2)
-
+9. Die Bestimmungen betreffend Einkommen und Vermögen der Ehegatten
+finden sinngemäss Anwendung auf eingetragene Partnerinnen und Partner.3)
+Fassung gemäss Änderung vom 24. Sept. 2002 (GS 27, 511); in Kraft am 1. Aug. 2002.
+Fassung der Ziffernummer gemäss Änderung vom 27. Aug. 1991 (GS 23, 777).
+3)
+Fassung gemäss Änderung vom 2. Okt. 2007 (GS 29, 349); in Kraft am 1. Jan. 2008.
 1)
 2)
 
-Fassung gemäss Änderung vom 24. Sept. 2002 (GS 27, 511); in Kraft am 1. Aug. 2002.
-Fassung der Ziffernummer gemäss Änderung vom 27. Aug. 1991 (GS 23, 777).
-
 7
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 416.211
 § 13
@@ -389,10 +390,10 @@ Kategorie A 138 Punkte
 Kategorie B 80 Punkte
 Kategorie C 51 Punkte
 Kategorie D 45 Punkte
-Verheiratete Bewerber mit Kindern oder alleinstehende Bewerber mit
-Kindern erhalten einen Zuschlag von 10 Punkten.
+Verheiratete Bewerber oder in eingetragener Partnerschaft lebende
+Bewerber mit Kindern oder alleinstehende Bewerber mit Kindern erhalten einen Zuschlag von 10 Punkten.3)
 Die Punkte für auswärtiges Wohnen werden nur gewährt, wenn sie
-nachgewiesen sind. Bei verheirateten Bewerbern werden sie nur einmal berücksichtigt.3)
+nachgewiesen sind. Bei verheirateten oder in eingetragener Partnerschaft lebenden Bewerbern werden sie nur einmal berücksichtigt.3)
 
 1)
 2)
@@ -400,10 +401,10 @@ nachgewiesen sind. Bei verheirateten Bewerbern werden sie nur einmal berücksich
 
 Fassung gemäss Änderung vom 27. Aug. 1991 (GS 23, 777)
 Fassung gemäss Änderung vom 23. April 2002 (GS 27, 369); in Kraft am 1. Aug. 2002.
-Fassung gemäss Änderung vom 12. Dez. 2006 (GS 28, 937); in Kraft am 1. Jan. 2007.
+Fassung gemäss Änderung vom 2. Okt. 2007 (GS 29, 349); in Kraft am 1. Jan. 2008.
 
 9
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 416.211
 § 141)
