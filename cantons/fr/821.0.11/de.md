@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.11"
 title: "Reglement über Gesundheitsförderung und Prävention"
 lang: "de"
-version: "2004-09-01"
-source: "https://www.lexfind.ch/tolv/28036/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/28039/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5992"
 format: "pdf"
 ---
@@ -47,8 +47,8 @@ subventioniert werden;
 c) die Organisation der Gesundheitsförderung und Prävention bei Kindern
 und Jugendlichen, insbesondere die schulärztliche Betreuung, und
 d) die übrigen vom Gesetz vorgesehenen Aufgaben auf dem Gebiet der
-Gesundheitsförderung und Prävention, namentlich die Organisation der
-Programme für obligatorische und freiwillige Impfungen.
+Gesundheitsförderung und Prävention, namentlich die Organisation
+von Impfprogrammen.
 
 1
 
@@ -94,7 +94,7 @@ dem Amt für Gesundheit und den übrigen betroffenen eidgenössischen,
 kantonalen und kommunalen Diensten und Organismen zusammen.
 Art. 3
 Zusammensetzung
-1 Die Kommission besteht aus zwölf Mitgliedern, die vom Staatsrat
+Die Kommission besteht aus zwölf Mitgliedern, die vom Staatsrat
 ernannt werden. Fünf davon sind Personen, die wegen ihrer
 wissenschaftlichen Kompetenzen oder ihrer Erfahrung auf den Gebieten
 Gesundheitsförderung und Prävention, Pädagogik und Kommunikation
@@ -104,6 +104,9 @@ Direktionen:
 a) Zwei Personen vertreten die Direktion für Gesundheit und Soziales.
 b) Zwei Personen vertreten die Direktion für Erziehung, Kultur und Sport.
 c) Eine Person vertritt die Volkswirtschaftsdirektion.
+
+1
+
 2
 
 Gesundheitsförderung und Prävention – R
@@ -119,20 +122,29 @@ Vertreterinnen und Vertreter der betroffenen Kreise zuziehen.
 Kommissionsmitgliedern bezeichnet.
 4 Das Sekretariat der Kommission wird vom Kantonsarztamt geführt.
 Art. 4
+
 Sitzungen
+
 1 Die Präsidentin oder der Präsident beruft die Mitglieder jedes Mal ein,
+
 wenn die Geschäfte es erfordern, mindestens jedoch zweimal jährlich.
-2 Ausserdem treten die Mitglieder auf schriftliches Verlangen von drei
+Ausserdem treten die Mitglieder auf schriftliches Verlangen von drei
 Mitgliedern zusammen.
+
+2
+
 Art. 5
 Arbeitsweise
-1 Kommt keine Einigung zustande, so fällt die Kommission ihre Entscheide
-mit der Mehrheit der anwesenden Mitglieder. Die Entscheide müssen eine
-Zusammenfassung der Auffassungen der Minderheiten enthalten.
+Kommt keine Einigung zustande, so fällt die Kommission ihre
+Entscheide mit der Mehrheit der anwesenden Mitglieder. Die Entscheide
+müssen eine Zusammenfassung der Auffassungen der Minderheiten
+enthalten.
 2 Bei Stimmengleichheit entscheidet die Präsidentin oder der Präsident.
 3 Ausnahmsweise können die Mitglieder ausserhalb der ordentlichen
 Sitzungen mit Rundschreiben befragt werden.
 4 Die Kommissionsmitglieder sind an das Amtsgeheimnis gebunden.
+1
+
 Art. 6
 Entschädigungen
 Die Kommissionsmitglieder werden nach den Bestimmungen des
@@ -145,13 +157,13 @@ Art. 7
 Grundsatz
 Die Direktion fördert die Massnahmen der Gesundheitsförderung und
 Prävention in den Grenzen der Voranschlagskredite mit dem Ziel, die
-Umsetzung des Gesundheitsförderungsplans sicherzustellen. Sie regt
 3
 
 Gesundheitsförderung und Prävention – R
 
 821.0.11
 
+Umsetzung des Gesundheitsförderungsplans sicherzustellen. Sie regt
 insbesondere Studien auf diesem Gebiet an; sie kann spezifische Projekte
 unterstützen.
 Art. 8
@@ -172,7 +184,7 @@ Inhalt, die pädagogischen Mittel und die Kompetenzen der eingesetzten
 Personen.
 Art. 9
 Subventionierung von Projekten
-1 Jedes Beitragsgesuch für ein Projekt muss an die Direktion gerichtet
+Jedes Beitragsgesuch für ein Projekt muss an die Direktion gerichtet
 werden. Die mitgelieferte Dokumentation muss den Weisungen der
 Direktion entsprechen und insbesondere die folgenden Einzelheiten
 angeben:
@@ -190,6 +202,7 @@ im Sinne des Gesundheitsgesetzes betrifft oder
 b) den im Gesundheitsförderungsplan festgesetzten Prioritäten entspricht.
 Gegebenenfalls muss es nach Artikel 8 dieses Reglements genehmigt
 werden.
+1
 
 4
 
@@ -224,8 +237,11 @@ ermöglichen,
 sämtliche Hauptgebiete der Gesundheitsförderung und Prävention
 abzudecken.
 Art. 10
+
 Subventionierung der Leistungen von Institutionen
+
 1 Leistungen von Institutionen für Suchtbekämpfung und anderer von der
+
 Direktion beauftragter Institutionen, die sich spezifisch mit
 Gesundheitsförderung und Prävention befassen, können subventioniert
 werden. Der Leistungsauftrag bestimmt die Aufträge dieser Institutionen,
@@ -277,7 +293,7 @@ zur sozialen Eingliederung der Kinder und Jugendlichen sowie zur
 Erhaltung und Verbesserung ihrer Gesundheit beitragen.
 Art. 13
 Organisation und Kompetenzen
-1 Die Gesundheitsförderung und die Prävention erfordern die Mitarbeit
+Die Gesundheitsförderung und die Prävention erfordern die Mitarbeit
 aller Partner der Schule: Gemeindebehörden, Schulkommissionen,
 Schulkomitees und Schulleitungen, Lehrkörper und Schulpersonal, Eltern,
 Schulärztinnen und Schulärzte, in den Schulen tätiges und mit der
@@ -291,6 +307,7 @@ und Primarschulen, die Direktionen der Orientierungsschulen sowie die
 Direktionen der Schulen auf Sekundarstufe II und der Berufsschulen
 organisieren regelmässig Aktionen der Gesundheitsförderung und
 Prävention im Rahmen des Gesundheitsförderungsplans.
+1
 
 6
 
@@ -315,8 +332,11 @@ Gesundheitsförderungsplan entsprechen und können nach den Artikeln 9
 und 10 dieses Reglements subventioniert werden. Eine Subventionierung
 durch die Gemeinden bleibt vorbehalten.
 Art. 15
+
 Schulärztliche Betreuung
+
 1 Die Schulbehörden der verschiedenen Stufen der obligatorischen Schule
+
 müssen eine Schulärztin oder einen Schularzt beiziehen. Sie können eine
 Schulkrankenschwester oder einen Schulkrankenpfleger beiziehen. Sie
 können auch mit externen Personen zusammenarbeiten, die von den
@@ -328,7 +348,7 @@ Schulbehörden Schulärztinnen und Schulärzte vor. Die Schulbehörden
 informieren die Direktion unverzüglich über ihre Wahl.
 Art. 16
 Aufgaben
-1 Die Schulärztinnen und Schulärzte haben insbesondere die folgenden
+Die Schulärztinnen und Schulärzte haben insbesondere die folgenden
 Aufgaben:
 a) Sie befassen sich mit der Erkennung von Störungen der physischen und
 psychischen Gesundheit und vergewissern sich in Zusammenarbeit mit
@@ -338,6 +358,9 @@ den zuständigen Diensten betreut werden.
 b) In Fällen, die sie selbst festgestellt haben oder die von
 Schulmediatorinnen und -mediatoren, Lehrpersonen oder Mitgliedern
 der Schulleitungen erkannt worden sind, stehen sie für Hilfe- und
+
+1
+
 7
 
 Gesundheitsförderung und Prävention – R
@@ -355,8 +378,7 @@ des
 Kantonsarztamtes
 die
 Schutzmassnahmen im Fall übertragbarer Krankheiten an.
-d) Sie führen die obligatorischen und freiwilligen Impfungen nach dem
-Programm der Direktion durch.
+d) Sie führen die Impfungen nach dem Programm der Direktion durch.
 e) Sie beurteilen von Amtes wegen oder auf Verlangen der
 Schulbehörden der verschiedenen Stufen die Hygiene und die
 Ergonomie der Räumlichkeiten und des Materials.
@@ -367,14 +389,16 @@ jede Schulstufe festgesetzt.
 Primarschulen ist eine Arztvisite obligatorisch.
 Art. 17
 Finanzierung
-1 Unter Vorbehalt der von der obligatorischen Krankenversicherung
+Unter Vorbehalt der von der obligatorischen Krankenversicherung
 gedeckten Leistungen geht die Finanzierung der Aufgaben nach Artikel 16
 dieses Reglements zu Lasten der Gemeinden.
 2 Die Bezahlung der Schulärztinnen und Schulärzte wird vertraglich
 zwischen der Direktion und den Schulärztinnen und Schulärzten
 festgesetzt. Die administrative Arbeit wird nach den Weisungen der
 Direktion verrechnet.
-5. Obligatorische und freiwillige Impfungen
+1
+
+5. Impfungen
 Art. 18
 Allgemeines
 Beim Auftreten von Epidemien kann der Staatsrat die obligatorische
@@ -394,60 +418,18 @@ Gesundheitsförderung und Prävention – R
 
 821.0.11
 
-Art. 19
-
-Obligatorische Impfung
-a) Grundsatz
-1 Die Impfung gegen Diphterie ist obligatorisch für alle Kinder im Alter
-von 2, 4, 6 Monaten, zwischen 15 und 24 Monaten, zwischen 4 und 7
-Jahren und zwischen 11 und 15 Jahren. Im Rahmen der schulärztlichen
-Betreuung organisiert das Kantonsarztamt in den Schulen die
-Auffrischimpfungen gegen Diphterie.
-2 Kein Kind darf ohne einen Ausweis über die erfolgte Impfung gegen
-Diphterie oder eine Impfdispens in eine Einrichtung für die Betreuung von
-Kindern im Vorschulalter oder eine öffentliche oder private Schule
-aufgenommen werden.
-Art. 20
-b) Kontrolle
-1 Auf Verlangen des Kantonsarztamtes oder des Oberamtmanns hat das
-Gemeindebüro die Impfausweise aller Kinder zwischen 2 und 24 Monaten
-zu überprüfen. Die Gemeinde fordert die Eltern von nicht gegen Diphterie
-geimpften Kindern auf, ihre Kinder innert drei Monaten von einer Ärztin
-oder einem Arzt ihrer Wahl impfen zu lassen. Sie meldet dem
-Kantonsarztamt die Eltern, die der Aufforderung nicht nachgekommen
-sind.
-2 Bei den eingeschulten Kindern melden die Schulärztin oder der
-Schularzt, die Schulkrankenschwester oder der Schulkrankenpfleger oder
-die Gemeindebehörden dem Kantonsarztamt oder dem Oberamtmann die
-nicht geimpften Kinder, die keine Impfdispens haben.
-Art. 21
-c) Impfdispens
-1 Eltern, die eine obligatorische Impfung für ihre Kinder ablehnen, müssen
-das Kantonsarztamt um eine Dispens ersuchen.
-2 Die Dispens wird in folgenden Fällen erteilt:
-a) Es liegen ärztlich bescheinigte Gegenindikationen vor.
-b) Es wird ärztlich nachgewiesen, dass das Kind bei guter Gesundheit ist
-und durch geeignete Präventionsmassnahmen geschützt wird.
-3 Der Entscheid des Kantonsarztamtes kann mit Beschwerde bei der
-Direktion angefochten werden.
+Art. 19–21
+…
 Art. 22
 
-Freiwillige Impfung
+Freiwillige und unentgeltliche Impfungen
 a) Grundsatz
 1 Das Kantonsarztamt organisiert in den Kindergärten und Primarschulen
-die freiwilligen und unentgeltlichen Impfungen gegen Tetanus,
-9
-
-Gesundheitsförderung und Prävention – R
-
-821.0.11
-
-Keuchhusten und Kinderlähmung sowie gegen Masern, Mumps und Röteln
-(MMR).
+die freiwilligen und unentgeltlichen Impfungen gegen Diphtherie, Tetanus,
+Keuchhusten, Kinderlähmung sowie gegen Masern, Mumps und Röteln.
 2 Das Kantonsarztamt organisiert auch auf der Orientierungsstufe die
-freiwilligen und unentgeltlichen Impfungen gegen Masern, Mumps und
-Röteln (MMR), gegen Hepatitis B sowie die Auffrischimpfung gegen
-Dyphterie und Tetanus.
+freiwilligen und unentgeltlichen Impfungen gegen Diphtherie, Tetanus,
+Masern, Mumps, Röteln sowie gegen Hepatitis B.
 Art. 23
 b) Organisation
 1 Das Kantonsarztamt beauftragt die Schulärztinnen und -ärzte mit der
@@ -466,25 +448,27 @@ und Jugendlichen auf der Primarschul- und Orientierungsstufe, um die
 Impfschutzrate in der Bevölkerung zu bestimmen.
 Art. 24
 Finanzierung
-1 Unter Vorbehalt der von der obligatorischen Krankenversicherung
+Unter Vorbehalt der von der obligatorischen Krankenversicherung
 gedeckten Leistungen werden die in den Primar- und Orientierungsschulen
 organisierten Impfprogramme vom Kanton finanziert.
 2 Die Bezahlung der Schulärztinnen und Schulärzte wird vertraglich
 zwischen der Direktion und den Schulärztinnen und Schulärzten geregelt.
 Die administrative Arbeit wird nach den Weisungen der Direktion
 verrechnet.
+1
+
+9
+
+Gesundheitsförderung und Prävention – R
+
+821.0.11
+
 6. Schlussbestimmungen
 Art. 25
 Aufhebung bisherigen Rechts
 Beim Inkrafttreten dieses Reglements werden aufgehoben:
 a) der Beschluss vom 3. Januar 1948 betreffend die sanitarische
 Inspektion der Primarschulen (SGF 411.22.71);
-10
-
-Gesundheitsförderung und Prävention – R
-
-821.0.11
-
 b) die Verordnung vom 3. Januar 1948 betreffend die sanitarische
 Inspektion der Primarschulen (SGF 411.22.72);
 c) der Beschluss vom 17. November 1997 über die kantonale
@@ -495,9 +479,12 @@ die freiwilligen Impfungen (SGF 821.41.21);
 e) der Beschluss vom 31. August 1999 über die Impfung gegen Hepatitis
 B (SGF 821.41.22).
 Art. 26
+
 Inkrafttreten
+
 1 Dieses Reglement tritt am 1. September 2004 in Kraft.
 2 Die Artikel 2–6 jedoch werden rückwirkend auf den 1. Juni 2004 in Kraft
+
 gesetzt.
 
-11
+10
