@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "807.110"
 title: "Strassenverordnung des Kantons Graubünden"
 lang: "rm"
-version: "2006-03-01"
-source: "https://www.lexfind.ch/tolv/41747/rm"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/41755/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7940"
 format: "pdf"
 ---
@@ -12,17 +12,24 @@ format: "pdf"
 807.110 Ordinaziun davart las vias dal chantun Grischun (OVias)
 relaschada da la regenza ils 20 da december 2005
 I.
-Art.
 
 Disposiziuns generalas
+
+Art.
+
 1
 
 Vias naziunalas
 
-1 Las vias naziunalas sin territori chantunal èn proprietad dal chantun cun resalva d'autras regulaziuns dal dretg federal.
-2 L'execuziun da las incumbensas chantunalas tenor il dretg da las vias naziunalas è chaussa dal departament. Quel po
+1
 
-delegar singulas incumbensas a l'uffizi da construcziun bassa.
+1 Las vias naziunalas sin territori chantunal èn proprietad da la confederaziun.
+
+2
+
+2 L'execuziun da las incumbensas tenor il dretg da las vias naziunalas è chaussa dal departament. Quel po delegar
+
+singulas incumbensas a l'uffizi da construcziun bassa.
 3 Tar projects da vias naziunalas è la regenza cumpetenta per la posiziun chantunala visavi la confederaziun. Il
 
 departament fa ordavant ina procedura da cunrapport tar ils uffizis chantunals pertutgads.
@@ -63,7 +70,7 @@ la via dal Fuorn da Zernez fin al cunfin Svizra/Italia a Müstair;
 
 8.
 
-la via sursilvana da l'access A13 Vial/La Punt fin al cunfin dal chantun Uri;
+la via sursilvana da la colliaziun A13 Vial/La Punt fin al cunfin dal chantun Uri;
 
 9.
 
@@ -71,7 +78,7 @@ la via dal Lucmagn da Mustér fin al cunfin dal chantun Tessin;
 
 10.
 
-la via dal Schin da l'access A 13 Tusaun fin Casti;
+la via dal Meir da l'access A 13 Tusaun fin Casti;
 
 11.
 
@@ -114,7 +121,7 @@ l'Alpsur da Tschamut fin al cunfin cun il chantun Uri;
 
 6.
 
-il Lucmagn da Fuorns fin al cunfin cun il chantun Tessin;
+il Lucmagn da Fuorns fin al cunfin dal chantun Tessin;
 
 7.
 
@@ -146,7 +153,7 @@ Art.
 
 Register da las vias
 
-L'uffizi da construcziun bassa maina in register da las vias chantunalas.
+L'uffizi da construcziun bassa maina in register da las vias chantunalas
 Art.
 
 5
@@ -159,9 +166,9 @@ Traffic betg motorisà
 4 Avant che far intervenziuns considerablas en las raits da vias dal traffic betg motorisà sto il project vegnir preschentà al
 
 post spezialisà per laschar prender posiziun. Intervenziuns considerablas èn: serrar u dischlocar trajects da vias sco er
-consturir edifizis, stabiliments e mesiras che disturban permanentamain l'utilisaziun da las vias.
+construir edifizis, stabiliments e mesiras che disturban permanentamain l'utilisaziun da las vias.
 5 En connex cun intervenziuns considerablas po il post spezialisà da l'autoritad decisiva far pretensiuns e cundiziuns.
-6 Sch'ina intervenziun considerabla en la rait da vias e sendas pretenda in'obligaziun da remplazzament 1 , è per regla la
+6 Sch'ina intervenziun considerabla en la rait da vias e sendas pretenda in'obligaziun da remplazzament 3 , è per regla la
 
 chaschunadra u il chaschunader obligà da remplazzar il traject.
 Art.
@@ -183,7 +190,7 @@ Obligaziuns d'annunzia
 
 1 Las vischnancas ston annunziar mintga onn a l'uffizi da construcziun bassa ils sutpassaments dal dumber minimal da
 
-30 abitantas ed abitants en las fracziuns da lur vischnancas.
+30 persunas en las fracziuns da lur vischnancas.
 2 Ultra da quai ston ellas communitgar a l'uffizi da construcziun bassa projects da construcziun entaifer la zona da la via,
 
 entaifer las lingias da construcziun u entaifer zonas da projectaziun u territoris da projects da vias.
@@ -195,9 +202,9 @@ Utilisaziun da las vias
 
 Utilisaziun scumandada, malnettezzas
 
-1 Per deponer material e per laschar vehichels ed apparats entaifer la zona da la via, spezialmain sut punts ed en
+1 Deponer material e laschar vehichels ed apparats entaifer la zona da la via, spezialmain sut punts ed en sutpassadis, è
 
-sutpassadis, è necessaira ina permissiun da l'uffizi da construcziun bassa.
+suttamess ad ina permissiun da l'uffizi da construcziun bassa.
 2 Vehichels che n'èn betg deponids correctamain e che impedeschan il mantegniment da la via pon – sin ordinaziun da
 
 l'uffizi da construcziun bassa – vegnir transportads davent, e quai sin ils custs da la possessura u dal possessur.
@@ -216,15 +223,14 @@ Art.
 
 10
 
-Edifizis e stabiliments
+edifizis e stabiliments
 
-1 Edifizis e stabiliments sur las vias chantunalas ston vegnir construids auts avunda ed ordaifer il profil da spazi liber. Per
+1 Edifizis e stabiliments sur las vias chantunalas ston vegnir construids aut avunda ed ordaifer il profil da spazi liber. Per
 
 ch'els na crodian betg giu, ston els ultra da quai esser segirads en moda suffizienta.
 2 Stangas, pitgas ed auters indrizs colliads cun il terren per tals stabiliments ston vegnir construids ordaifer il profil da
 
-spazi liber da la via, e quai uschia che la segirezza dal traffic è garantida e che la deflussiun da l'aua na vegn betg
-impedida.
+spazi liber, e quai uschia che la segirezza dal traffic è garantida e che la deflussiun da l'aua na vegn betg impedida.
 3 Conducts, binaris e.u.v. ston vegnir mess, sche pussaivel, ordaifer il territori dals vials en la chinetta u en il passape.
 
 Els ston resister al diever tras il traffic e na dastgan betg periclitar la segirezza dal traffic. Nua che conducts sutterrans
@@ -232,9 +238,11 @@ traversan la via, duai il corpus da la via, sche pussaivel, vegnir perfurà.
 4 Edifizis e stabiliments tenor ils alineas 1 fin 3 ston avair ina permissiun da l'uffizi da construcziun bassa.
 
 III.
-Art.
 
 Projectaziun, construcziun e mantegniment
+
+Art.
+
 11
 
 Project d'exposiziun
@@ -244,8 +252,8 @@ Project d'exposiziun
 terren e da la tabella davart l'acquist dals dretgs.
 2 Ils plans dal project ed il rapport tecnic defineschan la moda, la dimensiun, la situaziun e la construcziun tecnica da la
 
-via inclusiv da tut ils ulteriurs edifizis e stabiliments e fixeschan eventualas lingias da construcziun.
-3 Il plan per l'acquist dal terren fixescha tgenins bains immobigliars che vegnan duvrads per la via.
+via inclusiv tut ils ulteriurs edifizis e stabiliments e fixeschan eventualas lingias da construcziun.
+3 Il plan per l'acquist dal terren fixescha, tgenins bains immobigliars che vegnan duvrads per la via.
 4 La tabella davart l'acquist dals dretgs cuntegna in register da las persunas pertutgadas cun l'indicaziun dals dretgs che
 
 duain vegnir acquistads.
@@ -269,10 +277,10 @@ Art.
 
 Vias da velo e passapes, dretg d'utilisaziun
 
-1 Il chantun po conceder a las vischnancas in dretg d'utilisaziun gratuit, destinà per la publicitad, per vials da velo u per
+1 Il chantun po conceder a las vischnancas in dretg d'utilisaziun gratuit, destinà per la publicitad, per vials da velo u
 
 passapes che passan sin sia zona da la via.
-2 Il dretg d'utilisaziun vegn concedì sco servitut dal persunal e vegn inscrit en il register funsil.
+2 Il dretg d'utilisaziun vegn concedì sco servitut dal persunal e vegn purtà en il register funsil.
 
 Art.
 
@@ -283,9 +291,9 @@ Tegnair avert durant l'enviern
 1 Ils suandants pass na vegnan betg tegnids averts dal chantun durant l'enviern: il San Bernardin, il Spleia, l'Alpsur,
 
 l'Alvra, il Flüela, il Lucmagn, l'Umbrail e la Furcla da Livign.
-2 Quests trajects da vias ston vegnir tegnids averts l'atun mo uschè ditg che l'aura e che la segirezza dal traffic permettan
+2 Ils trajects da vias pon vegnir tegnids averts l'atun mo uschè ditg che l'aura e che la segirezza dal traffic permetta e che
 
-e che la rumida da la via è pussaivla cun paucs custs. Las medemas premissas valan per avrir la via la primavaira.
+la rumida da la via è pussaivla cun pauc sforz. Las medemas premissas valan per avrir la via la primavaira.
 3 Il departament decida davart la moda da rumir la naiv da las vias chantunalas che vegnan tegnidas avertas durant
 
 l'enviern.
@@ -299,7 +307,7 @@ Signalisaziun e marcaziun
 2 Entaifer il vitg vegnan quests custs mo surpigliads dal chantun, sche las signalisaziuns e las marcaziuns èn
 
 necessarias per diriger il traffic. Uschiglio ston ils custs da construcziun e da mantegniment vegnir surpigliads da las
-vischnancas, en spezial per signalisar e per marcar plazzas da parcar, indrizs da pedunas e da peduns fermadas per il
+vischnancas, en spezial per signalisar e per marcar plazzas da parcar, indrizs da pedunas e peduns fermadas per il
 traffic public e zonas da tempo 30.
 3 En connex cun las amplas da traffic vegnan ils custs repartids tranter il chantun e las vischnancas sin basa da la
 
@@ -312,7 +320,7 @@ Via e territori cunfinant
 
 Deflussiun da l'aua, conducts
 
-1 Las proprietarias ed ils proprietaris da bains immobiliars situads ordaifer la zona da la via ston permetter – cunter ina
+1 Las proprietarias ed ils proprietaris da bains immobigliars situads ordaifer la zona da la via ston permetter – cunter ina
 
 indemnisaziun – ils indrizs per la deviaziun ed il conduct da l'aua che vegn allontanada da la via chantunala.
 2 L'aua persa smerdada sco er l'aua persa betg smerdada na dastga betg vegnir deviada da bains immobigliars e da
@@ -330,10 +338,11 @@ las varts da la via chantunala, e quai senza indemnisaziun.
 2 Deposits da sternim dir da las varts da la via chantunala ston vegnir tolerads cunter ina indemnisaziun dals donns che
 
 vegnan chaschunads qua tras.
+
 3 Naiv e glatsch na dastgan betg vegnir bittads davent dals bains immobigliars cunfinants e da lur edifizis e stabiliments
 
 sin la via chantunala u vegnir deponids sin quella.
-4 Nua ch'i na sa lascha betg evitar in tal deposit, sto la chaschunadra u il chanschunader procurar che la via vegnia
+4 Nua ch'i na sa lascha betg evitar in tal deposit, sto la chaschunadra u il chaschunader procurar che la via vegnia
 
 rumida immediatamain.
 5 Surfatschas da tetgs che pendan ora vers la via ston vegnir equipadas cun indrizs adattads per impedir che la naiv ed il
@@ -362,14 +371,14 @@ Distanzas per edifizis e stabiliments
 davent da l'ur dal vial. Tar vias da velo, tar passapes sco er tar plazzas da fermada per il traffic public sto vegnir
 resguardada ina distanza da 3 m davent da l'ur da quests stabiliments, minimalmain dentant da 5 m davent da l'ur dal
 vial.
-2 Sche l'intent dals edifizis e dals stabiliments basegna ina plazza davantvart vers la via, sto vegnir resguardada ina
+2 Sche l'intent dals edifizis e stabiliments basegnan ina plazza davantvart vers la via, sto vegnir resguardada ina distanza
 
-distanza da 7 m davent da l'ur dal vial. Tar vias da velo, tar passapes sco er tar plazzas da fermada per il traffic public
-sto vegnir resguardada ina distanza da 5 m davent da l'ur da quests stabiliments, minimalmain dentant da 7 m davent da
-l'ur dal vial.
+da 7 m davent da l'ur dal vial. Tar vias da velo, tar passapes sco er tar plazzas da fermada per il traffic public sto vegnir
+resguardada ina distanza da 5 m davent da l'ur da quests stabiliments, minimalmain dentant da 7 m davent da l'ur dal
+vial.
 3 Parts d'edifizis che guardan ora, sco tetgs, penslas da tetg, stgalas davant chasa, balcuns torts, lautgas avertas e
 
-construcziuns sumegliantas dastgan sutpassar las distanzas per edifizis e stabiliments per maximalamain 1,50 m.
+construcziuns sumegliantas dastgan sutpassar las distanzas per edifizis e stabiliments per maximalmain 1,50 m.
 4 Davent dal cunfin da la zona da la via sto mesirar la distanza en mintga cas 2,50 m.
 
 Art.
@@ -379,13 +388,13 @@ Art.
 Distanza da las lingias da construcziun
 
 1 La distanza da las lingias da construcziun davent da la mesadad dal vial mesira ordaifer il vitg 15 m.
-2 Entaifer il vitg vegn la distanza da las lingias da construcziun fixada resguardond las cundiziuns localas. Ella mesira
+2 Entaifer il vitg vegn la distanza da las lingias da construcziun fixà resguardond las cundiziuns localas. El mesira
 
 maximalmain 15 m.
-3 Parts d'edifizis che guardan ora, sco tetgs, penslas da tetg, stgalas davant chasa, balcuns torts, lautgas avertas e
+3 Parts da stabiliments che guardan ora, sco tetgs, penslas da tetg, stgalas avant chasa, balcuns torts, lautgas avertas e
 
 construcziuns sumegliantas dastgan tanscher enfin 1,5 m suror la lingia da construcziun, sch'ellas èn almain 3,0 m sur il
-passape respectivamain 4,5 m sur il nivel da la via.
+trottuar respectivamain 4,5 m sur il nivel da la via.
 Art.
 
 21
@@ -404,28 +413,29 @@ pumers cun mutagl aut 4 m davent dal center dal mutagl;
 
 c)
 
-plantas bassas, saivs vivas, chaglias decorativas e chaglias da puma sco er vits 1 m davent da l'ur da la planta.
+plantas bassas, saivs vivas, chaglias decorativas e chaglias da puma sco er vits 1 m da vent da l'ur da la planta.
 
 2 Tar vias da velo, tar passapes sco er tar plazzas da fermada per il traffic public valan las distanzas tenor l'alinea 1,
 
 mesiradas davent da l'ur da quests stabiliments.
 3 Il spazi sur il vial sto vegnir tegnì liber da roma che penda or, e quai fin ad in'autezza da 5 m. Tar vias da velo e tar
 
-stabiliments per pedunas e per peduns sto quel vegnir tegnì liber fin ad in'autezza da 3,50 m.
+stabiliments per pedunas e peduns sto quel vegnir tegnì liber fin ad in'autezza da 3,50 m.
 4 Emplantaziuns che pericliteschan la segirezza dal traffic èn scumandadas.
 
 Art.
 
 22
 
-Distanza da clasiras
+Distanza da las clasiras
 
 1 Tar clasiras sco saivs, mirs senza funcziun da sustegn e.u.v. che han ina autezza fin 90 cm sto vegnir resguardada
 
 entaifer il vitg ina distanza da 50 cm ed ordaifer il vitg ina distanza dad 1 m davent da l'ur dal vial.
 2 Tar clasiras cun autezzas tranter 90 cm e 2 m sto vegnir resguardada ina distanza dad 1 m davent da l'ur dal vial. Tar
 
-clasiras pli autas valan las distanzas d'edifizis e da stabiliments tenor l'artitgel 19.
+clasiras pli autas valan las distanzas d'edifizis e stabiliments tenor l'artitgel 19.
+
 3 Tar vias da velo e tar passapes per lung da las vias chantunalas sco er tar plazzas da fermada per il traffic public valan
 
 las distanzas tenor ils alineas 1 e 2, mesiradas davent da l'ur da quests stabiliments.
@@ -435,7 +445,7 @@ Art.
 
 23
 
-Permissiuns excepziunalas, clausula
+Permissiuns excepziunalas, revers
 
 1 Permissiuns excepziunalas per edifizis e stabiliments entaifer la lingia da construcziun u entaifer la distanza da la via
 
@@ -466,7 +476,7 @@ indemnisaziun, a las vischnancas.
 e quai cunter ina indemnisaziun.
 4 Per la permissiun da mussavias da manaschis e d'hotels sco er da signalisaziuns turisticas è cumpetenta la polizia
 
-chantunala 2 .
+chantunala 4 .
 Art.
 
 25
@@ -484,8 +494,9 @@ Motivs da refusa
 
 1 Betg permessas èn reclamas sper e sur las vias che pericliteschan la segirezza dal traffic, che pudessan vegnir
 
-cunfundidas cun la signalisaziun u cun la marcaziun da las vias u che pudessan tras lur furma sminuir l'effect da quella.
-2 En cumplettaziun dal dretg federal 3 n'èn betg lubidas spezialmain:
+confundidas u cun la signalisaziun u cun la marcaziun da las vias u che pudessan tras lur furma sminuir l'effect da
+quella.
+2 En cumplettaziun dal dretg federal 5 n'èn betg lubidas spezialmain:
 
 a)
 
@@ -502,7 +513,7 @@ reclamas che retro-reflecteschan, che fluoresceschan u che lumineschan;
 
 d)
 
-reclamas che tschorventan, che traglischan u che midan ils effects da la glisch;
+reclamas che tschorventan, che traglischan u che midan effects da la glisch;
 
 e)
 
@@ -512,7 +523,7 @@ Art.
 
 27
 
-Transaprents da reclama entaifer il vitg
+Transparents da reclama entaifer il vitg
 
 Entaifer il vitg pon vegnir permess transparents da reclama sur la via chantunala, sche la reclama concerna occurrenzas
 d'utilitad publica, occurrenzas culturalas u sportivas u occurrenzas che han almain ina impurtanza regiunala, sco
@@ -527,12 +538,12 @@ Reclamas sper u sur las vias ordaifer il vitg
 
 a)
 
-ellas vegnan montadas en ina zona da construcziun u liadas al lieu ordaifer la zona da construcziun u en in abitadi
-
+ellas vegnan fermadas en ina zona da construcziun u liadas al lieu ordaifer la zona da construcziun u en in abitadi
 lartg e
+
 b)
 
-ellas èn cumpatiblas cun la cuntrada e cun ils conturns.
+ellas èn cumpatiblas cun la cuntrada e cun l'ambient.
 
 2 Generalmain scumandadas en reclamas sper e sur las vias entaifer aspects da cuntradas ed entaifer cuntradas degnas
 
@@ -543,7 +554,7 @@ Art.
 
 Distanzas per reclamas
 
-1 Per reclamas sper e sur las vias ston vegnir observadas visavi l'ur dal vial respectivamain l'ur dal passape las
+1 Per reclamas sper e sur las vias ston vegnir observadas visavi l'ur dal vial respectivamain l'ur dal trottuar las
 
 suandantas distanzas:
 a)
@@ -554,7 +565,7 @@ b)
 
 ordaifer il vitg 2,5 m.
 
-2 Tar relaziuns localas spezialas po l'autoritad da permissiun fixar distanzas pli grondas u pli pitschnas.
+2 En cas locals spezials po l'autoritad da permissiun fixar distanzas pli grondas u pli pitschnas.
 
 VI.
 Art.
@@ -570,7 +581,8 @@ a) per stabiliments per pedunas e peduns
 construcziun da passapes, sutpassadis e surpassadis per pedunas e peduns sco er d'inslas da segirezza per pedunas e
 peduns che las vischnancas, ch'èn situadas a las vias chantunalas, construeschan tenor in project approvà dal
 departament:
-gruppa da forza finanziala
+gruppa da forza
+finanziala
 
 1
 
@@ -582,7 +594,9 @@ gruppa da forza finanziala
 
 5
 
-– vias principalas
+–
+
+vias principalas
 
 40 %
 
@@ -594,7 +608,9 @@ gruppa da forza finanziala
 
 60 %
 
-– vias da colliaziun
+–
+
+vias da colliaziun
 
 20 %
 
@@ -606,10 +622,10 @@ gruppa da forza finanziala
 
 40 %
 
-2 Per fixar la contribuziun per stabiliments per pedunas e peduns vegn resguardada ina ladezza da maximalmain fin 2 m.
+2 Per fixar la contribuziun per stabiliments per pedunas e peduns vegn resguardada ina ladezza fin 2 m. In dretg da
 
-In dretg da contribuziun exista mo per ina vart da la via. Ils stabiliments ston servir a distgargiar la via chantunala ed
-esser situads directamain en sia vischinanza.
+contribuziun exista mo per ina vart da la via. Ils stabiliments ston servir a distgargiar la via chantunala ed esser situads
+directamain en sia vischinanza.
 3 Sche l'interess dal chantun vi da la realisaziun dal stabiliment per pedunas e peduns predominescha, po la regenza –
 
 en il cas singul – augmentar adequatamain las contribuziuns.
@@ -625,7 +641,8 @@ b) stabiliments da vias da velo
 
 che correspundan a las prescripziuns ed a las raits da vias chantunalas, po pajar il chantun las suandantas
 contribuziuns:
-gruppa da forza finanziala
+gruppa da forza
+finanziala
 
 1
 
@@ -666,13 +683,12 @@ c) per sendas da viandar
 1 Als custs da construcziun e dal mantegniment da la valur da la signalisaziun da sendas da viandar che correspundan a
 
 las directivas chantunalas ed a las raits da vias, po il chantun pajar contribuziuns da 50 pertschient.
-2 Sche l'interess dal chantun vi da l'engrondiment d'in singul traject predominescha, po la regenza er pajar contribuziuns
+2 Sche l'interess dal chantun predominescha tar l'engrondiment d'in singul traject, po la regenza er pajar contribuziuns
 
 als custs da projectaziun, da l'acquist dal terren e da la construcziun.
+3 L'organisaziun professiunala privata per vias da viandar è la cuminanza grischuna per sendas CGS. Sia incumbensa e
 
-3 L'organisaziun professiunala privata per sendas da viandar è la cuminanza grischuna per sendas CGS. Sia
-
-incumbensa e l'indemnisaziun vegnan regladas da la regenza tras in cunvegna da prestaziun.
+l'indemnisaziun vegnan regladas da la regenza tras in cunvegna da prestaziun.
 Art.
 
 33
@@ -683,7 +699,8 @@ d) per plazzas da fermada
 
 construcziun da plazzas da fermada per il traffic public che las vischnancas, ch'èn situadas a las vias chantunalas,
 construeschan tenor in project approvà dal departament:
-gruppa da forza finanziala
+gruppa da forza
+finanziala
 
 1
 
@@ -695,7 +712,9 @@ gruppa da forza finanziala
 
 5
 
-– vias principalas
+–
+
+vias principalas
 
 40 %
 
@@ -707,7 +726,9 @@ gruppa da forza finanziala
 
 60 %
 
-– vias da colliaziun
+–
+
+vias da colliaziun
 
 20 %
 
@@ -719,7 +740,7 @@ gruppa da forza finanziala
 
 40 %
 
-2 Sche las plazzas da fermada subvenziunadas perdan lur funcziun entaifer 20 onns, ston las contribuziuns chantunalas
+2 Sche las plazzas da fermada subvenziunadas perdan lur funcziun entaifer 20 onns, ston las subvenziuns chantunalas
 
 vegnir restituidas.
 Art.
@@ -740,7 +761,8 @@ Contribuziuns da las vischnancas per las cuvridas entaifer il vitg
 1 Als custs per construir e mantegnair las cuvridas da las vias chantunalas entaifer il vitg ston las vischnancas pajar las
 
 suandantas contribuziuns:
-gruppa da forza finanziala
+gruppa da forza
+finanziala
 
 1
 
@@ -752,7 +774,9 @@ gruppa da forza finanziala
 
 5
 
-– vias principalas
+–
+
+vias principalas
 
 60 %
 
@@ -764,7 +788,9 @@ gruppa da forza finanziala
 
 40 %
 
-– vias da colliaziun
+–
+
+vias da colliaziun
 
 70 %
 
@@ -779,23 +805,21 @@ gruppa da forza finanziala
 2 Per calcular las contribuziuns vegnan resguardads ils custs da construcziun per la planaziun, per la cuvrida e per far ils
 
 urs sco er las expensas per la projectaziun e per la direcziun da construcziun.
-3 En connex cun vias principalas subvenziunadas ston las vischnancas surpigliar ils custs che restan suenter la
+3 ... 6
 
-deducziun da las contribuziuns federalas u d'auters pajaments, maximalmain dentant ils custs en la dimensiun da lur
-part tenor l'alinea 1.
 Art.
+1
 
 36
 
 Taxas per a)l'utilisaziun da la via
 
-1 Per l'utilisaziun da la via chantunala tras edifizis e stabiliments vegnan incassadas las suandantas taxas:
+Per l'utilisaziun da la via chantunala tras edifizis e stabiliments vegnan incassadas las suandantas taxas:
 
 a)
 
-taxa
-per m'
-fundamentala
+Taxa
+fundamentala per m'
 
 per toc
 
@@ -805,47 +829,35 @@ fr.
 
 fr.
 
-– fin 30 cm Ø
+- fin 30 cm Ø
 
 300.–
 
 3.–
 
-– fin 50 cm Ø
+- fin 50 cm Ø
 
 500.–
 
 5.–
 
-– da passa 50 cm Ø
+- da passa 50 cm Ø
 
 800.–
 
 10.–
 
-– fin 50 cm Ø
+- fin 50 cm Ø
 
 250.–
 
 2.50
 
-– da passa 50 cm Ø
+- da passa 50 cm Ø
 
 400.–
 
 5.–
-
-– fin 4 bischens
-
-500.–
-
-5.–
-
-– da passa 4 bischens
-
-800.–
-
-10.–
 
 conducts sutterrans
 –
@@ -854,25 +866,36 @@ conducts sutterrans
 
 –
 
-–
-
-conducts cun stgavament da
-vias
+conducts cun stgavament da vias
 
 conducts sut la via
 
-bloc da cabel
-
-tumbins e.u.v.
-
-100.–
-
-–
+- bloc da cabel
 
 b)
 
-ancras en il terren ed
-enguttaments da betun
+- fin 4 bischens
+
+500.–
+
+5.–
+
+- da passa 4 bischens
+
+800.–
+
+10.–
+
+–
+
+tumbins e.u.v.
+
+–
+
+ancras en il terren ed enguttaziuns da
+betun
+
+100.–
 500.–
 
 10.–
@@ -881,36 +904,26 @@ enguttaments da betun
 
 3.–
 
-– fin 25 kV
+- fin 25 kV
 
 400.–
 
 5.–
 
-– da 25 kV fin 132 kV
+- da 25 kV fin 132 kV
 
 500.–
 
 10.–
 
-lingias cun pitgas a giatter,
-passa 132 kV
+–
+
+lingias cun pitgas a giatter, passa 132 kV
 
 600.–
 
 15.–
 
-conducts electrics sur terra
-–
-
-lingias cun pitgas da lain
-
-–
-
-lingias cun pitgas da betun, da
-metal e da giatter
-
-–
 –
 
 pitgas da lain
@@ -929,9 +942,19 @@ pitgas a giatter
 
 800.–
 
+conducts electrics sur terra
+–
+
+lingias cun pitgas da lain
+
+–
+
+lingias cun pitgas da betun, da metal e da
+giatter
+
 c)
 
-pendicularas
+telefericas
 
 300.–
 
@@ -964,14 +987,15 @@ g)
 
 posas u savas
 
-surpassadis e sutpassadis (vias, binaris,
-pistas da skis e.u.v.)
-500.–
+surpassadis e sutpassadis (vias, binaris, pistas da
+skis e.u.v.)
 
 10.–
+500.–
+
 100.–
 
-2 Per tut ils ulteriurs cas d'utilisaziun da la zona da la via ston vegnir incassadas taxas che cuvran ils custs.
+2 Per tut ils auters cas d'utilisaziun da la zona da la via ston vegnir incassadas taxas che cuvran ils custs.
 
 Art.
 
@@ -1006,7 +1030,7 @@ adattar stabiliments existents
 
 stabiliments novs
 
-800.– fin 1000.–
+800.– fin 1.000.–
 
 –
 
@@ -1016,19 +1040,19 @@ adattar stabiliments existents
 
 tancadis
 
-spazi surbajegià entaifer las lingias da construcziun u
-las distanzas da la via (edifizis cun distanza reducida)
+spazi surbajegià entaifer las lingias da construcziun u las distanzas
+da la via (edifizis cun distanza reducida)
 –
 
 edifizis e stabiliments novs
 
-300.– fin 1500.–
+300.– fin 1.500.–
 
 –
 
 adattaziun d'edifizis e stabiliments existents
 
-200.– fin 1000.–
+200.– fin 1.000.–
 
 2 Per tut ils ulteriurs edifizis e stabiliments per lung da las vias chantunalas ston vegnir incassadas taxas che cuvran ils
 
@@ -1045,7 +1069,6 @@ c) per taxas per il diever general augmentà
 1 Per utilisaziuns che surpassan il diever general da las vias chantunalas vegnan incassadas las suandantas taxas:
 
 fr.
-
 a)
 
 utilisaziun da vias da pass ch'èn serrads l'enviern
@@ -1065,21 +1088,20 @@ b)
 
 martgads ed occurrenzas sportivas
 
-100.– fin 1000.–
+100.– fin 1.000.–
 
 c)
 
-colliaziuns da conducts cun l'allontanament da l'aua da
-la via
+colliaziuns da conducts cun l'allontanament da l'aua da la via
 
 300.–
 
-per stabiliments da bischens da cabels senza
-traversadas da la via
+d)
+
+per stabiliments da bischen da cabels senza surpassaments da la
+via
 
 300.– fin 500.–
-
-d)
 
 2 Per tut ils ulteriurs cas d'utilisaziun da la via chantunala che surpassan il diever general ston vegnir incassadas taxas
 
@@ -1093,7 +1115,7 @@ Refusa da la dumonda, liberaziun da taxas
 1 Sch'ina dumonda da permissiun vegn refusada po vegnir pretendida ina taxa d'elavuraziun da 50 fin 200 francs.
 2 L'autoritad da permissiun cumpetenta po relaschar u reducir las taxas en il cas singul tenor ils artitgels 36 fin 38, sch'i
 
-sa mussa che l'incassament da l'entira taxa u da la taxa parziala è nuncommensurà.
+sa mussa che l'incassament da l'entira taxa u la taxa parziala è incommensurà.
 Art.
 
 40
@@ -1141,25 +1163,25 @@ Aboliziun dal dretg vertent
 Cun il relasch da questa ordinaziun vegnan abolids:
 a)
 
-las disposiziuns executivas tar la lescha davart las vias dals 16 da december 1985 4 ;
+las disposiziuns executivas tar la lescha davart las vias dals 16 da december 1985 7 ;
 
 b)
 
-l'urden da taxas tar la lescha davart las vias dals 23 da december 1985 5 ;
+l'urden da taxas tar la lescha davart las vias dals 16 da december 1985 8 ;
 
 c)
 
 il conclus da la regenza dals 29 da november 1999 davart tegnair avert las vias chantunalas per il traffic da
-vehichels a motor durant l'enviern 6 ;
+vehichels a motor durant l'enviern 9 ;
 
 d)
 
-l'ordinaziun davart la reclama sper e sur vias dals 5 da matg 1980 7 ;
+l'ordinaziun davart la reclama sper e sur vias dals 5 da matg 1980 10 ;
 
 e)
 
-las directivas da la regenza dals 24 da settember 1990 per reglar provisoriamain l'introducziun da la lescha federala
-davart las vias e sendas da viandar en il chantun Grischun 8 .
+las directivas da la regenza dals 24 da settember 1990 per reglar provisoricamain l'introducziun da la lescha
+federala davart las vias e sendas da viandar en il chantun Grischun 11 .
 
 Art.
 
@@ -1167,49 +1189,60 @@ Art.
 
 Entrada en vigur
 
-1 Questa ordinaziun entra en vigur cun la lescha davart las vias dal chantun Grischun 9 .
-2 Exceptads èn ils artitgels 26, 28 e 29 che entran en vigur il 1. da mars 2006 10 .
+1 Questa ordinaziun entra en vigur cun la lescha davart las vias dal chantun Grischun 12 .
+2 Exceptads èn ils artitgels 26, 28 e 29 che entran en vigur il 1. da mars 2006 13 .
 
 annotaziun finala
-
 1
+
+versiun tenor CR dals 27 da november 2007; entrà en vigur il 1. da schaner 2008
+
+2
+
+versiun tenor CR dals 27 da november 2007; entrà en vigur il 1. da schaner 2008
+
+3
 
 art. 7 lescha federala davart vias e sendas da viandar, CS 704
 
-2
+4
 
 art. 6 al. 1 da l'ordinaziun executiva tar l'ordinaziun dal cussegl grond tar la lescha federala davart il traffic sin via, DG
 870.110
 
-3
+5
 
 CS 741.21
 
-4
-
-CUL 1985, 1465 e midadas tenor il register da la collecziun uffiziala da leschas
-
-5
-
-CUL 1985, 1470 e CUL 1998, 4294
-
 6
 
-CUL 1999, 4552
+abolì tenor CR dals 27 da november 2007; entra en vigur il 1. da schaner 2008
 
 7
 
-CUL 1980, 669, CUL 1996, 3750 e CUL 1998, 4295
+CUL 1985, 1465 e midadas tenor il register da la collecziun uffiziala da leschas
 
 8
 
-CUL 1990, 2386
+CUL 1985, 1470 e CUL 1998, 4294
 
 9
 
-1. da schaner 2006
+CUL 1999, 4552
 
 10
 
+CUL 1980, 669, CUL 1996, 3750 e CUL 1998, 4295
+
+11
+
+CUL 1990, 2386
+
+12
+
+1. schaner 2006
+
+13
+
 Questas disposiziuns entran en vigur il medem mument sco las prescripziuns da l'ordinaziun davart la signalisaziun
-da las vias (CS 741.21), midadas ils 17 d'avust 2005.
+da las vias ( CS 741.21), midadas ils 17 d'avust 2005.
