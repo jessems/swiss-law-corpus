@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "121.1"
 title: "Kantonsratsgesetz"
 lang: "de"
-version: "2007-03-02"
-source: "https://www.lexfind.ch/tolv/75573/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/75578/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15058"
 format: "pdf"
 ---
 
 121.1
 Kantonsratsgesetz
-Vom 24. September 1989 (Stand 2. März 2007)
+Vom 24. September 1989 (Stand 1. Januar 2008)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 69 der Kantonsverfassung vom 8. Juni 1986 nach
@@ -284,7 +284,7 @@ ________________
 121.1
 § 21. d) Spezialkommissionen
 1
-Die Ratsleitung ) kann nach Bedarf Spezialkommissionen einsetzen. Es
+Die Ratsleitung ) kann nach Bedarf Spezialkommissionen einsetzen. Sie
 bestimmt ihre Mitgliederzahl und ihre Aufgaben. Wahlbehörde ist der
 Kantonsrat.
 
@@ -367,8 +367,9 @@ Im Streitfall entscheidet der Kantonsrat bzw. die vorberatende Kommission unter 
 
 § 28. 6. Entschädigungen
 1
-Für die Teilnahme an den Sitzungen des Kantonsrates und seiner Organe
-erhalten die Ratsmitglieder ein Taggeld sowie Spesenvergütungen. Der
+Die Ratsmitglieder erhalten eine jährliche Grundentschädigung. Für die
+Teilnahme an den Sitzungen des Kantonsrates und seiner Organe erhalten
+die Ratsmitglieder überdies ein Taggeld sowie Spesenvergütungen. Der
 Kantonsratspräsident, die Kommissionspräsidenten
 und die Fraktionspräsi5
 denten erhalten eine Zulage. )
@@ -410,7 +411,7 @@ Fassung vom 3. September 2003 WoV-Kommission.
 Fassung vom 3. September 2003 WoV-Kommission.
 § 26 Absatz 2 Fassung vom 21. Februar 2001 Informations- und Datenschutzgesetz.
 § 27 Fassung vom 7. November 2006.
-§ 28 Absatz 1 Fassung vom 19. Juni 2002 Parlamentsreform.
+§ 28 Absatz 1 Fassung vom 4. Dezember 2007.
 § 28 Absatz 2 Fassung vom 19. Juni 2002 Parlamentsreform.
 § 28 Absatz 3 Fassung vom 19. Juni 2002 Parlamentsreform.
 
@@ -655,7 +656,7 @@ g) die Folgekosten für die Gemeinden.
 Ist ein Volksauftrag zustande gekommen, prüft die Ratsleitung ), ob er
 4
 einen zulässigen Inhalt hat. Erachtet die Ratsleitung ) den Volksauftrag
-nicht als offensichtlich unzulässig, überweist es ihn in der Regel dem Regierungsrat zur Stellungnahme. Offensichtlich unzulässige Volksaufträge
+nicht als offensichtlich unzulässig, überweist sie ihn in der Regel dem Regierungsrat zur Stellungnahme. Offensichtlich unzulässige Volksaufträge
 5
 unterbreitet die Ratsleitung ) direkt dem Kantonsrat mit dem Antrag, sie
 ungültig zu erklären.
@@ -1222,6 +1223,7 @@ Inkrafttreten der Änderungen vom:
 - 3. September 2003 am 1. Januar 2005;
 - 23. Juni 2004 am 1. August 2005;
 - 2. Februar 2005 am 1. Mai 2005;
-- 7. November 2006 am 2. März 2007.
+- 7. November 2006 am 2. März 2007;
+- 4. Dezember 2007 am 1. Januar 2008.
 
 19
