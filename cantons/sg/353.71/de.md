@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "353.71"
 title: "Vollzugsverordnung zum Gesetz über die Staatsbeiträge an die Invalidenhilfe"
 lang: "de"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/71340/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/71341/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14122"
 format: "pdf"
 ---
@@ -22,97 +22,74 @@ als Verordnung:
 
 I. Allgemeine Bestimmungen
 Beitragsempfänger
-(Art. 1, 3 und 10 G3)
-a) im allgemeinen
-Art. 1.4
-1
-
+(Art. 1, 3, 5 und 10 G)
+a) im Allgemeinen
+Art. 1.3
+1 Beiträge werden an öffentlich-rechtliche und gemeinnützige private Träger
+ausgerichtet.
+2 Wohnheime müssen wenigstens zwölf Plätze aufweisen und überwiegend
+invalide Personen beherbergen.
+3 Werkstätten für die Dauerbeschäftigung invalider Personen und
+Tagesstätten müssen wenigstens sechs Plätze aufweisen und überwiegend
+invalide Personen beschäftigen und betreuen.
 b) Voraussetzungen
-Art. 2.
-1 Die Beitragsempfänger müssen ihren Sitz im Kanton haben und invalide
-Kantonseinwohner beschäftigen, beherbergen oder betreuen.
-2 Die Höhe des Beitrages richtet sich nach der Anzahl Plätze, die für
-Kantonseinwohner zur Verfügung gehalten und nach der Anzahl
-Kantonseinwohner, die tatsächlich betreut werden.
-c) Ausnahmen
-Art. 3.
-1 Regionale Institutionen sowie spezialisierte Werkstätten und Heime mit Sitz
-ausserhalb des Kantons können vom Regierungsrat als beitragsberechtigt
-anerkannt werden, wenn sie einem Bedürfnis entsprechen und die Beiträge
-Insassen mit Wohnsitz im Kanton St.Gallen zugute kommen.
-2 Die Beitragsgewährung an Stätten und Heime wird mit der Auflage
-verbunden, dass eine angemessene Anzahl Plätze für Insassen aus dem
-Kanton St.Gallen reserviert bleiben.
+Art. 2.4
+1 Die Beitragsanerkennung richtet sich nach dem Bundesgesetz über die
+Institutionen zur Förderung der Eingliederung von invaliden Personen vom
+6. Oktober 20065 und nach der Interkantonalen Vereinbarung für soziale
+Einrichtungen IVSE vom 20. September 20026.
+2 Die Höhe des Beitrags richtet sich nach der Anzahl Plätze, die für
+Kantonseinwohnende zur Verfügung gehalten und nach der Anzahl
+Kantonseinwohnende, die tatsächlich betreut werden.
+c) Ausserkantonale Einrichtungen
+Art. 3.7
+1 Einrichtungen nach Art. 1 und 2 dieses Erlasses mit Sitz ausserhalb des
+Kantons sind beitragsberechtigt, wenn die Beiträge Personen mit Wohnsitz
+im Kanton St.Gallen zugute kommen.
 Ausstattung
-(Art. 1 G 5)
-Art. 4.
-1 Als Ausstattung eines Werkes der Invalidenhilfe gelten jene Einrichtungen,
-die für die Arbeit und den Aufenthalt der Invaliden notwendig und für eine
-wohnliche Atmosphäre im Heim unerlässlich sind.
-Art. 5.6
+(Art. 1 G)
+Art. 4.8
+1 Die Einrichtungen müssen über eine Ausstattung verfügen, die den
+Bedürfnissen der invaliden Personen entspricht und die für die Arbeit und den
+Aufenthalt notwendig und für eine wohnliche Atmosphäre unerlässlich ist.
+Art. 5.9
 1
 
 II. Organisation
 Zuständiges Departement
-Art. 6.
-1 Zuständiges Departement ist das Departement des Innern. 7
-Kommission für die Invalidenhilfe
-(Art. 14 G 8)
-a) Zusammensetzung
-Art. 7.
+Art. 6.10
 1
-In der Kommission für Invalidenhilfe sind das Departement des Innern und
-das Finanzdepartement vertreten. Ferner gehören ihr mindestens eine Frau
-und wenn möglich ein Arzt an.
-b) Aufgaben und Kompetenzen
-Art. 8.
-1 Die Kommission berät das Departement des Innern:
-a) in allen wichtigen Fragen der Invalidenhilfe;
-b) in Fragen der Planung und Projektierung von Werkstätten für
+Zuständiges Departement ist das Departement des Innern. Es regelt die
+Verfahren nach Massgabe von Art. 73 und 75 IVG11 sowie Art. 100 bis
+104bis und Art. 106 bis 107bis IVV12. Es erlässt dazu Richtlinien.
+Art. 7.13
+Art. 8.14
+Art. 9.15
 
-Dauerbeschäftigung, Wohnheimen, Stätten für Beschäftigungstherapie und
-der heilpädagogischen Früherfassung;
-c) hinsichtlich Koordinierung der verschiedenen Hilfsbestrebungen, soweit
-dafür staatliche Unterstützung beansprucht wird.
-2 Die Kommission überwacht im Einvernehmen mit der kantonalen Stelle für
-Heimaufsicht die Wohnheime sowie die Stätten für Beschäftigungstherapie
-und heilpädagogische Früherfassung.
-
-c) Sekretariat
-Art. 9.
-1 Das Sekretariat der Kommission wird von der kantonalen Ausgleichskasse
-geführt.
-2
-Der Regierungsrat setzt die jährliche Entschädigung an die Ausgleichskasse
-fest.
-Art. 10. 9
+Art. 10. 16
 1
 
-Art. 11. 10
+Art. 11. 17
 1
 
 III. Verfahren
 Bauprojekte
-(Art. 4 G 11)
 a) Raumprogramm
-Art. 12.
-1
-Nach Abklärung der Bedürfnisfrage ist dem Departement des Innern ein
+Art. 12.18
+1 Nach Abklärung der Bedürfnisfrage ist dem Departement des Innern ein
 Raumprogramm zur Genehmigung zu unterbreiten. Das Departement des
-Innern hört vor der Genehmigung die Kommission für die Invalidenhilfe und
-das Baudepartement an.
-2 Die Genehmigung des Raumprogrammes ist Voraussetzung für ein Gesuch
+Innern hört das Baudepartement an.
+2 Die Genehmigung des Raumprogramms ist Voraussetzung für ein Gesuch
 um einen Baubeitrag.
 b) Vorprojekt
-Art. 13.
+Art. 13.19
 1
 Mit dem Beitragsgesuch ist ein Vorprojekt mit annähernder
 Kostenschätzung und Finanzierungsplan einzureichen.
 2
-Das Departement des Innern prüft unter Beizug der Kommission für die
-Invalidenhilfe und im Einvernehmen mit dem Baudepartement das Gesuch,
-ermittelt die Höhe des mutmasslichen Baubeitrages und erteilt die
-Bewilligung zur Detailprojektierung.
+Das Departement des Innern prüft im Einvernehmen mit dem
+Baudepartement das Gesuch, ermittelt die Höhe des mutmasslichen
+Baubeitrags und erteilt die Bewilligung zur Detailprojektierung.
 c) Detailprojekt
 Art. 14.
 1 Das Detailprojekt ist mit Baubeschrieb und detailliertem Kostenvoranschlag
@@ -121,28 +98,22 @@ Bauherrschaft über die Finanzierung vorliegen.
 2
 Das Departement des Innern unterbreitet die Pläne dem Baudepartement zur
 Prüfung und spricht darnach den Baubeitrag zu.
-d) Bauaufsicht
-Art. 15.
-1
-Das Baudepartement übt die Bauaufsicht aus, insbesondere durch
-Genehmigung der Arbeitsvergebungen.
+Art. 15.20
 Grundsätze für die Beitragsausrichtung
 a) Baubeiträge
-(Art. 4 G 12)
+(Art. 4 G 21)
 Art. 16.
-1 Bauzinsen gelten als anrechenbare Kosten. 13
-2
-Baubeiträge werden nach Massgabe des Baufortschrittes ausgerichtet.
+1 Bauzinsen gelten als anrechenbare Kosten. 22
+2 Baubeiträge werden nach Massgabe des Baufortschrittes ausgerichtet.
 3
 Unterhalt und laufende Reparaturen an Bauten gehören in die
 Betriebsrechnung.
 b) Beratungsbeiträge
-(Art. 9 Abs. 1 lit. a und b G 14)
-Art. 17. 15
+(Art. 9 Abs. 1 lit. a und b G 23)
+Art. 17. 24
 1 Gesuchen um Beiträge für die allgemeine Beratungs- und
 Betreuungstätigkeit sowie für die heilpädagogische Früherfassung und
 Behandlung nicht eingeschulter Kinder sind beizulegen:
-
 a) Voranschlag und Jahresrechnung;
 b) Kontrollstellenbericht;
 c) Stellenplan und Übersicht über Besoldungsansätze;
@@ -153,101 +124,156 @@ Für die Ermittlung der Beiträge werden die Aufwendungen angerechnet, die
 zur Erfüllung der Aufgaben der Institution notwendig und durch eine
 wirtschaftliche Betriebsführung gerechtfertigt sind. Beiträge Dritter und
 Eigenleistungen sind angemessen zu berücksichtigen.
-
 c) Unterbringungsbeiträge
-(Art. 9 Abs. 1 lit. c G 16)
-Art. 17bis.17
-1 Ermittlung und Ausrichtung von Beiträgen für die Unterbringung
-schwerstbehinderter Invalider richten sich nach den Bestimmungen des
-Grossratsbeschlusses über die Übergangsregelung zur Heimvereinbarung und
-der Verordnung dazu.18
-Beihilfen
-a) Voraussetzungen
-(Art. 6 G 19)
-Art. 18.
+(Art. 9 Abs. 1 Bst. c G)
+Art. 17bis.25
 1
-Beihilfen sind auszurichten:
-a) wenn der Bezüger einer Invalidenversicherungsrente aufgrund
-verbesserter Erwerbsfähigkeit ganz oder teilweise seinen Rentenanspruch
-verliert und deshalb eine Notlage besteht;
-b) wenn ein Bedürftiger bis zur Feststellung einer voraussichtlichen
-Rentenberechtigung in eine Notlage gerät; bei Auszahlung der Rente sind
-die Bezüge zurückzuerstatten;
-c) in andern Fällen einer Notlage, zu denen die kantonale Kommission für
-ausserordentliche Ergänzungsleistungen an Invalide Stellung genommen
-hat.
+Ermittlung und Ausrichtung von Beiträgen für die Unterbringung
+schwerstbehinderter invalider Personen richten sich nach den Bestimmungen
+der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE26.
+Betriebsbeiträge (Art. 5 G)
+Voraussetzungen
+Art. 18.27
+
+1 Betriebsbeiträge sind auszurichten:
+
+a) soweit den Werkstätten aus der Beschäftigung invalider Personen
+zusätzliche Betriebskosten entstehen;
+b) soweit den Wohnheimen, anderen kollektiven Wohnformen oder
+Tagesstätten aus der Beherbergung oder Betreuung invalider Personen
+zusätzliche Betriebskosten entstehen und diese nicht durch individuelle
+Leistungen der Versicherung sowie durch zweckgebundene Leistungen
+der öffentlichen Hand gedeckt werden können.
+
+Festsetzung
+Art.19.28
+1
+Der Betriebsbeitrag entspricht den anrechenbaren zusätzlichen
+Betriebskosten nach Art. 18 dieses Erlasses, darf jedoch den anrechenbaren
+Ausgabenüberschuss nicht übersteigen. Er entspricht höchstens dem für das
+Betriebsjahr zwischen dem Departement des Innern und der Einrichtung
+vereinbarten maximalen Betriebsbeitrag zuzüglich eines Teuerungszuschlags.
+Die Beitragslimite nach Art. 20 dieses Erlasses darf nicht überschritten
+werden.
 2
-Keine Beihilfe erhält, wer durch sie voraussichtlich nicht vor dauernder
-Unterstützung durch die öffentliche Fürsorge 20 bewahrt werden kann.
-b) Festsetzung, Auszahlung
-(Art. 7 G 21)
-Art. 19.
+Das Departement des Innern kann einen Platzzuschlag oder einen
+Betreuungszuschlag gewähren. Der Platzzuschlag wird für neue Plätze
+ausgerichtet, sofern deren Bedarf aufgrund der Bedarfsplanung nachgewiesen
+ist. Der Betreuungszuschlag wird an Einrichtungen ausgerichtet, die ihre
+Leistung zweckmässig und wirtschaftlich erbringen und invalide Personen
+betreuen, deren Gesundheitszustand sich nachweislich so verändert hat, dass
+diese eine erheblich intensivere Betreuung benötigen.
+3 Können sich das Departement des Innern und die Einrichtung über die
+Festsetzung des maximalen Betriebsbeitrags nicht einigen, erlässt das
+Departement des Innern eine Verfügung.
+c) Beitragslimiten
+Art. 20.29
 1
-Die Höhe der Beihilfe wird durch die Institution der Invalidenfürsorge
-festgesetzt. Beihilfen, die den Betrag von Fr. 600.- je Fall und Jahr
-übersteigen, bedürfen der Genehmigung des Departementes des Innern.
-2
-Die Beihilfen können bis zu drei Jahren gewährt werden. Verlängerungen
-bedürfen der Genehmigung des Departementes des Innern.
-3
-Die Auszahlung der einzelnen Beihilfebeträge kann der kantonalen
-Ausgleichskasse übertragen werden.
-c) Rechtsschutz
-(Art. 7 Abs. 3 G 22)
-Art. 20.
-1
-Entscheide über Beihilfen können beim Departement des Innern mit
-Aufsichtsbeschwerde angefochten werden.
+Das Departement des Innern erlässt die Beitragslimiten:
+a) für Werkstätten je bezahlte Arbeitsstunde;
+b) für Wohnheime je Tag, an dem eine invalide Person im Wohnheim
+untergebracht ist;
+c) für Wohnheime, die neben der Unterbringung eine Tagesstruktur mit
+wenigstens fünf Stunden Betreuung anbieten, je Tag, an dem eine invalide
+Person im Wohnheim untergebracht ist und dort tagsüber betreut wird;
+d) für Tagesstätten je Tag, an dem eine invalide Person sich wenigstens fünf
+Stunden nachweislich in der Tagesstätte aufhält.
 d) Gesuche für Staatsbeiträge
-Art. 21.
-1 Gesuche um einen Staatsbeitrag an Beihilfen sind auf einem vom
-Departement des Innern bezogenen Formular zu stellen.
-2
-Institutionen, die Staatsbeiträge an Beihilfen beanspruchen, haben dem
-Departement des Innern die nötigen Unterlagen zu unterbreiten sowie über die
-Verwendung der Bundes- und Kantonsbeiträge zu berichten.
+Art. 21.30
+1 Die Betriebsbeiträge werden nach Vorliegen der revidierten Jahresrechnung
+ausgerichtet.
+2 Gesuche um Betriebsbeiträge sind dem Amt für Soziales innert sechs
+Monaten nach Ablauf des Rechnungsjahres einzureichen. Das Departement
+des Innern legt die anrechenbaren Kosten sowie die Höhe der Beiträge fest.
+Die Ausrichtung der Beiträge kann an Bedingungen und Auflagen gebunden
+werden.
+3
+Bei Vorliegen zureichender Gründe kann die Frist vor ihrem Ablauf auf
+schriftliches Gesuch hin erstreckt werden. Wird die ordentliche oder
+erstreckte Frist ohne triftigen Grund nicht eingehalten, so wird der
+auszurichtende Beitrag bei einer Verspätung bis zu einem Monat um einen
+Fünftel und für jeden weiteren Monat um einen weiteren Fünftel gekürzt.
 e) Abrechnung
-(Art. 8 G 23)
-Art. 22.
+Art. 22.31
+1 Die Abrechnung über die Kantonsanteile erfolgt gemäss der Interkantonalen
+Vereinbarung für Soziale Einrichtungen IVSE vom 20. September 200232.
+f) Auszahlung
+Art. 22bis.33
 1
-Die Abrechnung über die Gemeindeanteile erfolgt durch Vermittlung der
-kantonalen Ausgleichskasse24. Diese stellt den Gemeinden zusammen mit
-dem Anteil an den Ergänzungsleistungen Rechnung.
+Auf Gesuch hin können Akontozahlungen ausgerichtet werden, die
+höchstens 80 Prozent des festgesetzten maximalen Betriebsbeitrags betragen.
 2
-Die Anteile der Gemeinden gelten als Aufwendungen für die öffentliche
-Fürsorge.
+Akontozahlungen an Einrichtungen, die auch ausserkantonale Personen
+betreuen, werden dem Wohnkanton anteilig in Rechnung gestellt, sofern
+dieser als Standortkanton bei betreuten Personen mit Wohnsitz im Kanton
+St.Gallen gleich verfährt.
+3
+Ist absehbar, dass der Betriebsbeitrag für das entsprechende Betriebsjahr
+unter demjenigen des festgesetzten maximalen Betriebsbeitrags liegt, kann
+
+der Prozentsatz gekürzt werden.
+
+g) Angaben
+Art. 22ter.34
+1
+Wer um Beiträge ersucht oder Beiträge erhält, ist verpflichtet, den
+zuständigen Behörden:
+a) Auskünfte über die Verwendung der Beiträge zu erteilen;
+b) Auskünfte zu erteilen, die für die Erfüllung der behördlichen Aufgaben
+erforderlich sind;
+c) Einsicht in den Betrieb und die Buchhaltung zu gewähren.
+2
+Wer Beiträge erhält, ist verpflichtet, dem Amt für Soziales unaufgefordert
+Änderungen zu melden, die für die Beitragsberechtigung und
+Beitragsausrichtung massgebend sind.
 
 IV. Schlussbestimmung
-
 Vollzugsbeginn
 Art. 23.
 1
 Diese Verordnung wird rückwirkend ab 1. Januar 1972 angewendet.
 
-1 nGS 8, 70. Im Amtsblatt veröffentlicht am 21. Januar 1972, ABl 1972,
-100; in Vollzug ab 1. Januar 1972. Geändert durch Nachtrag vom 7.
-Dezember 1993, nGS 29-14.
+1 nGS 8, 70; nGS 19-64. Im Amtsblatt veröffentlicht am 21. Januar 1972,
+ABl 1972, 100; in Vollzug ab 1. Januar 1972. Geändert durch Nachtrag vom
+7. Dezember 1993, nGS 29-14; II. Nachtrag vom 11. Dezember 2007, nGS
+43-15.
 2 sGS 353.7.
-3 G über die Staatsbeiträge an die Invalidenhilfe, sGS 353.7.
-4 Aufgehoben durch Nachtrag.
-5 G über die Staatsbeiträge an die Invalidenhilfe, sGS 353.7.
-6 Aufgehoben durch Nachtrag.
-7 Siehe Art. 22 lit. g GeschR, sGS 141.3.
-8 G über die Staatsbeiträge an die Invalidenhilfe, sGS 353.7.
+3 Fassung gemäss II. Nachtrag.
+4 Fassung gemäss II. Nachtrag.
+5 SR 831.26.
+6 sGS 381.31.
+7 Fassung gemäss II. Nachtrag.
+8 Fassung gemäss II. Nachtrag.
 9 Aufgehoben durch Nachtrag.
-10 Aufgehoben durch Nachtrag.
-11 G über die Staatsbeiträge an die Invalidenhilfe, sGS 353.7.
-12 G über die Staatsbeiträge an die Invalidenhilfe, sGS 353.7.
-13 Vgl. Art. 2 des G über die Staatsbeiträge an die Invalidenhilfe, sGS
-353.7.
-14 G über die Staatsbeiträge an die Invalidenhilfe, sGS 353.7.
-15 Fassung gemäss Nachtrag.
-16 G über die Staatsbeiträge an die Invalidenhilfe, sGS 353.7.
-17 Eingefügt durch Nachtrag.
-18 sGS 387.2 (aufgehoben), sGS 387.21.
-19 G über die Staatsbeiträge an die Invalidenhilfe, sGS 353.7.
-20 Vgl. SHG, sGS 381.1.
+10 Fassung gemäss II. Nachtrag.
+11 BG über die Invalidenversicherung vom 19. Juni 1959 in der Fassung vor
+dem BG über die Schaffung und die Änderung von Erlassen zur
+Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund
+und Kantonen (NFA) vom 6. Oktober 2006, BBl 2006, 8341 ff. (SR 831.20).
+12 Eidg V über die Invalidenversicherung vom 17. Januar 1961 in der
+Fassung vor dem BG über die Schaffung und die Änderung von Erlassen zur
+Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund
+und Kantonen (NFA) vom 6. Oktober 2006, BBl 2006, 8341 ff. (SR 831.201).
+13 Aufgehoben durch II. Nachtrag.
+14 Aufgehoben durch II. Nachtrag.
+15 Aufgehoben durch II. Nachtrag.
+16 Aufgehoben durch Nachtrag.
+17 Aufgehoben durch Nachtrag.
+18 Fassung gemäss II. Nachtrag.
+19 Fassung gemäss II. Nachtrag.
+20 Aufgehoben durch II. Nachtrag.
 21 G über die Staatsbeiträge an die Invalidenhilfe, sGS 353.7.
-22 G über die Staatsbeiträge an die Invalidenhilfe, sGS 353.7.
+22 Vgl. Art. 2 des G über die Staatsbeiträge an die Invalidenhilfe, sGS
+353.7.
 23 G über die Staatsbeiträge an die Invalidenhilfe, sGS 353.7.
-24 Vgl. Art. 54 FüG, nGS 28-48 (sGS 381.1; aufgehoben).
+24 Fassung gemäss Nachtrag.
+25 Fassung gemäss II. Nachtrag.
+26 sGS 381.31.
+27 Fassung gemäss II. Nachtrag.
+28 Fassung gemäss II. Nachtrag.
+29 Fassung gemäss II. Nachtrag.
+30 Fassung gemäss II. Nachtrag.
+31 Fassung gemäss II. Nachtrag.
+32 sGS 381.31..
+33 Eingefügt durch II. Nachtrag.
+34 Eingefügt durch II. Nachtrag.
