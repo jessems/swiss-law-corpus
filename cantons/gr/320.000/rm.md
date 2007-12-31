@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "320.000"
 title: "Zivilprozessordnung des Kantons Graubünden"
 lang: "rm"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/48504/rm"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/48516/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9145"
 format: "pdf"
 ---
@@ -45,13 +45,34 @@ Art.
 Autoritads giudizialas
 
 La giurisdicziun tenor questa lescha è chaussa:
+–
+
 dals presidents cirquitals;
-dals presidents da la dretgira districtuala;
+
+–
+
+dals presidents da las dretgiras districtualas;
+
+–
+
 da las giuntas da las dretgiras districtualas;
+
+–
+
 da las dretgiras districtualas;
-dal president da la dretgira chantunala;
-da la giunta da la dretgira chantunala;
+
+–
+
+4 dal derschader singul a la dretgira chantunala;
+
+–
+
+... 5
+
+–
+
 da la dretgira chantunala.
+
 Art.
 
 3
@@ -101,7 +122,7 @@ Cumpetenza territoriala generala
 
 Domicil, lieu da dimora
 
-1 Per plants civils è cumpetent il derschader al domicil da l'accusà (art. 23 ss. ed art. 56 CCS 4 ).
+1 Per plants civils è cumpetent il derschader al domicil da l'accusà (art. 23 ss. ed art. 56 CCS 6 ).
 2 Il plant po vegnir purtà al lieu da dimora usità da l'accusà, sche l'accusà ha bandunà ses domicil senza stabilir in nov
 
 domicil u sch'el n'ha nagin domicil en Svizra. Sch'el na cumprova betg in lieu da dimora usità, po il plant vegnir purtà al
@@ -216,7 +237,7 @@ vegnida designada expressivamain sco exclusiva.
 Art.
 
 CUMPETENZA MATERIALA
-16 5
+16 7
 
 President cirquital sco derschader singul
 
@@ -254,46 +275,20 @@ dispitas extrapatrimonialas.
 
 Art.
 
-20
+20 8
 
-Giunta da la dretgira chantunala, dretgira chantunala
+Dretgira chantunala
 
-1 La giunta da la dretgira chantunala giuditgescha:
+1 Sco instanza da meds legals giuditgescha la dretgira chantunala appellaziuns (art. 218 ss.) e recurs (art. 232 ss.) en il
 
-1.
+senn da questa lescha.
+2 Ella giuditgescha en emprima instanza e senza procedura da mediaziun quels cas, per ils quals il dretg federal prevesa
 
-recurs tenor ils artitgels 232 ss. da questa lescha;
-
-2.
-
-senza procedura da mediaziun tut ils plants civils fin ad ina valur en dispita dad 8 000 francs or da la protecziun
-giuridica commerziala da la confederaziun ed or da la lescha federala davart ils dretgs d'autur tar ovras da la
-litteratura e da l'art, cun resalva da lur colliaziun cun il plant penal.
-
-2 La dretgira chantunala giuditgescha:
-
-1.
-
-appellaziuns tenor ils artitgels 218 ss. da questa lescha;
-
-2.
-
-senza procedura da mediaziun ils plants numnads en l'alinea 1 cifra 2 en cas d'ina valur en dispita da passa 8 000
-francs.
-
+ina unica instanza chantunala.
 Art.
 
-21
+21 9
 
-Prorogaziun
-
-1 Cun il consentiment dad omaduas partidas po – surpassond l'emprima instanza – vegnir prorogà a la dretgira
-
-chantunala mintga cas da dretg patrimonial ch'è suttamess a l'appellaziun tar la dretgira chantunala.
-2 La dretgira chantunala po refusar da prender per mauns il cas, sch'i na po betg vegnir fatg valair in interess giustifitgà vi
-
-da la prorogaziun. In tal exista spezialmain, sche l'impurtanza da la chaussa dispitaivla u sia difficultad giuridica u
-effectiva giustifitgescha la prorogaziun.
 Art.
 
 22
@@ -305,16 +300,14 @@ Constataziun da la valur en dispita
 pretensiuns dals accusaders, cun exclusiun dals tschains e dals custs e cun exclusiun da las pretensiuns or d'in eventual
 cuntraplant.
 2 Utilisaziuns u prestaziuns che sa repetan periodicamain vegnan chapitalisadas cun 5 pertschient.
-
 3 En cas d'objects da dispita d'ina valur indefinida fixescha la dretgira appellada la valur en dispita tenor liber appreziar u
 
 sin basa d'ina stimaziun. Sch'i resulta sin basa da questa stimaziun ch'il derschader appellà na saja betg cumpetent,
 vegnan las actas tramessas al derschader cumpetent per l'ulteriur tractament.
+10 Tut tenor il resultat da la stimaziun fa il president cirquital la procedura da mediaziun u la procedura sco derschader
+singul.
 4
 
-6 Tut tenor il resultat da la stimaziun fa il president cirquital la procedura da mediaziun u la procedura sco derschader
-
-singul.
 5 Davart la repartiziun dals custs decida il derschader cumpetent.
 
 II.
@@ -327,7 +320,7 @@ SUBSTITUZIUN
 
 Art.
 
-23 7
+23 11
 
 Art.
 
@@ -343,7 +336,7 @@ excepziuns legalas restan resalvadas;
 
 2.
 
-8 uffants vers terzas persunas tras il titular da la tgira genituriala;
+12 uffants vers terzas persunas tras il titular da la tgira genituriala;
 
 3.
 
@@ -420,14 +413,13 @@ adequat per preschentar posteriuramain il plainpudair.
 persunas.
 Art.
 
-27
+27 13
 
 Quint dal represchentant legal
 
 Il derschader singul u il president da l'ultima instanza giuditganta examinescha sin dumonda d'ina partida u da ses
-
 represchentant legal ses quint e fixescha il dabun. Per quai sto vegnir pajada la cauziun ch'el ha fixà. Cunter talas
-decisiuns po vegnir fatg recurs entaifer 10 dis tar il president da la dretgira chantunala.
+decisiuns po vegnir recurrì entaifer 10 dis tar il derschader singul a la dretgira chantunala.
 
 2.
 Art.
@@ -444,6 +436,7 @@ dispita material) las pertutga communablamain.
 2 La medema pussaivladad exista, sch'i sa tracta da pretensiuns giuridicas da medem gener che sa basan
 
 essenzialmain sin ils medems motivs factics u giuridics (consorzi da dispita formal).
+
 3 Sch'in consort da dispita fa la dumonda correspundenta en l'emprima scrittira giuridica, po la dretgira decider da
 
 reparter la pretensiun u l'obligaziun tranter ils consorts da dispita.
@@ -523,10 +516,9 @@ pretender ch'il process vegnia sistì, fin ch'il termin per refusar l'ierta è s
 
 sistì fin a la decisiun davart l'avugadaziun. Process per dretgs subjectivs persunals na vegnan betg pertutgads da questa
 regulaziun.
-
 3 Sch'ina partida fa concurs en il decurs d'in process, vala l'artitgel 207 da la lescha federala davart scussiun e
 
-concurs 9 .
+concurs 14 .
 Art.
 
 36
@@ -562,12 +554,12 @@ Art.
 Cauziun
 
 1 Per regla ston las partidas pajar la medema cauziun.
-2
 
-10 Uschè ditg che la partida petenta na paja betg la cauziun che vegn fixada dal derschader u dal president cirquital
-
+15 Uschè ditg che la partida petenta na paja betg la cauziun che vegn fixada dal derschader u dal president cirquital
 sco mediatur ubain na preschenta betg ina permissiun per la giurisdicziun gratuita, n'èn las autoritads giudizialas betg
 obligadas d'agir.
+2
+
 3 Disposiziuns spezialas che libereschan las partidas da pajar cauziuns, restan resalvadas.
 
 Art.
@@ -603,7 +595,7 @@ attest da perdita;
 
 3.
 
-en cas da plants tenor ils artitgels 83 alinea 2, 86 alinea 2 e 187 da la lescha federala davart scussiun e concurs 11 .
+en cas da plants tenor ils artitgels 83 alinea 2, 86 alinea 2 e 187 da la lescha federala davart scussiun e concurs 16 .
 
 2 En dispitas da collocaziun e da sequestraziun na dastga betg vegnir pretendida ina garanzia.
 
@@ -617,29 +609,30 @@ Il president da la dretgira fixescha il gener da la garanzia ed in termin adequa
 betg pajada entaifer il termin, sto vegnir fixada ina prolungaziun adequata dal termin tenor l'artitgel 39 cun smanatschar
 las consequenzas da negligientscha.
 
+GIURISDICZIUN GRATUITA 17
+
 4.
 Art.
 
-GIURISDICZIUN GRATUITA 12
-42 13
+42 18
 
 Premissas
 
 1 Ad ina partida che retira agid social public u che n'è autramain – ultra da la subsistenza necessaria per ella e per ses
 
 confamigliars – betg en cas da pajar ils custs da process indispensabels, sto vegnir permessa la giurisdicziun gratuita.
-
 2 En cas da process evidentamain da levsenn u invans sto la dumonda vegnir refusada.
 
 Art.
+1
 
-43 14
+43 19
 
 Cumpetenza e procedura
 
-1 La dumonda sto vegnir inoltrada tar il derschader singul cumpetent, tar il president da la dretgira appellada en emprima
+20 La dumonda sto vegnir inoltrada al derschader singul cumpetent, al president da la dretgira appellada en emprima
 
-instanza e per la procedura da meds legals tar il president da l'instanza da recurs appellada. La dumonda sto vegnir
+instanza e per la procedura da meds legals al parsura da l'instanza da recurs appellada. La dumonda sto vegnir
 motivada curtamain. Ils documents necessaris ston vegnir agiuntads.
 2 Il derschader cumpetent fa ils scleriments necessaris per il giudicament. El po pretender da la vischnanca cumpetenta
 
@@ -654,7 +647,7 @@ tadlà avant che relaschar la disposiziun.
 
 Art.
 
-44 15
+44 21
 
 Persunas autorisadas
 
@@ -667,7 +660,7 @@ territoriala impegnativa.
 ereditaras na vegn la giurisdicziun gratuita betg permessa.
 Art.
 
-45 16
+45 22
 
 Effect
 
@@ -682,7 +675,7 @@ surpiglià prestaziuns pretender enavos totalmain u parzialmain ils custs giudiz
 relaschads per la represchentanza.
 Art.
 
-46 17
+46 23
 
 Represchentanza legala
 
@@ -690,7 +683,7 @@ Sche la partida che ha il dretg da processar gratuitamain basegna in represchent
 la concessiun – sin dumonda e resguardond ils giavischs giustifitgads dal petent – designar in represchentant legal.
 Art.
 
-47 18
+47 24
 
 Custs
 
@@ -705,21 +698,22 @@ incassada tras l'indemnisaziun da process da la cuntrapartida.
 3 Il dretg da l'indemnisaziun da process va a la vischnanca respectivamain al chantun en la dimensiun da lur prestaziun
 
 al represchentant legal.
-4 Il derschader singul cumpetent u il president da la dretgira appellada en emprima instanza u da l'instanza da meds
+4
+
+25 Il derschader singul cumpetent u il parsura da la dretgira appellada en emprima instanza u da l'instanza da meds
 
 legals fixescha – suenter che la procedura è terminada e suenter avair tadlà il purtader dals custs – l'indemnisaziun per
 ils custs dal represchentant legal ch'èn resultads en sia part da la procedura. En ils custs da la procedura d'emprima
 instanza èn cuntegnids ils custs per la procedura davant il president cirquital sco mediatur.
 Art.
 
-47a 19
+47a 26
 
 Meds legals
 
 Decisiuns davart la giurisdicziun gratuita, davart la nominaziun d'in represchentant legal e davart la fixaziun da sia
 indemnisaziun ston vegnir communitgadas als pertutgads e pon vegnir contestadas cun in recurs da dretg civil tenor
 l'artitgel 232.
-
 III.
 
 La procedura giudiziala
@@ -747,6 +741,13 @@ Interess vi dal process
 
 Art.
 
+48a 27
+
+Linguas da dretgira
+
+Las linguas da dretgira sa drizzan tenor la lescha da linguas dal chantun Grischun.
+Art.
+
 49
 
 Inoltraziuns irregularas
@@ -769,11 +770,11 @@ Litispendenza
 
 Cumenzament da la litispendenza
 
-20 La litispendenza cumenza cun l'annunzia dal plant tar il president cirquital sco mediatur.
+28 La litispendenza cumenza cun l'annunzia dal plant tar il president cirquital sco mediatur.
 
 2 Sch'i n'è betg previsa ina procedura da mediaziun, cumenza la litispendenza cun l'inoltraziun dal plant en scrit u en
 
-moda protocollara tar il derschader.
+moda protocollarica tar il derschader.
 Art.
 
 51
@@ -796,15 +797,15 @@ far objecziun da litispendenza;
 l'object da dispita na dastga betg vegnir alienà u midà senza la permissiun dal president da la dretgira.
 
 Art.
+1
 
 52
 
 Mesiras preventivas
 
-1 Sche la dretgira chantunala u la giunta da la dretgira chantunala è – tenor il dretg federal u chantunal – previsa sco
+29 Sche la dretgira chantunala è previsa sco unica instanza chantunala, è cumpetent il parsura per ordinar mesiras
 
-unica instanza chantunala, è cumpetent il president da la dretgira chantunala per ordinar mesiras preventivas avant che
-cumenzar cun il plant.
+preventivas avant che cumenzar cun il plant.
 2 Suenter il cumenzament da la litispendenza relascha il derschader singul u il president da la dretgira cumpetenta en
 
 chaussa – sin dumonda d'ina partida – las mesiras adattadas necessarias per reglar preventivamain las relaziuns u per
@@ -816,7 +817,7 @@ la consegna po vegnir relaschada ina disposiziun preventiva provisorica che rest
 decidida.
 4 Disposiziuns preventivas pon vegnir colliadas cun smanatschar expressivamain las consequenzas penalas da l'artitgel
 
-292 dal cudesch penal 21 . En cas da basegn po vegnir clamada la polizia.
+292 dal cudesch penal 30 . En cas da basegn po vegnir clamada la polizia.
 5 Sche las relaziuns sa midan u sche la mesira preventiva sa mussa pli tard sco betg giustifitgada, po ella vegnir abolida
 
 u midada.
@@ -843,23 +844,30 @@ a) en il chantun
 2 Las partidas pon vegnir citadas valaivlamain en il medem circul u district saja quai tras il salter da dretgira cun ina
 
 citaziun che sto vegnir suttascritta da las partidas u da lur autorisads u saja quai tras ina brev recumandada. Sche quel
+
 che sto vegnir cità sa chatta en in auter circul u district, po la citaziun succeder ubain directamain cun ina brev
 recumandada ubain tras la mediaziun da l'uffizi cirquital respectiv.
 Art.
+1
 
 55
 
 b) ordaifer il chantun
 
-1 Persunas che n'abitan betg en il chantun, bain dentant en Svizra, vegnan citadas ubain cun ina brev recumandada
+31 Persunas che n'abitan betg en il chantun, bain dentant en Svizra, vegnan citadas ubain cun ina brev recumandada
 
-ubain tras ina requisiziun a l'autoritad giudiziala cumpetenta. Persunas ch'abitan a l'exteriur vegnan per regla citadas tras
-la mediaziun da la regenza. Persunas cun dimora nunenconuschenta ston vegnir citadas cun ina citaziun edictala en il
-fegl uffizial dal chantun ed en cas da basegn en auters fegls uffizials adattads.
+ubain tras ina requisiziun a l'autoritad giudiziala cumpetenta. Persunas che abitan a l'exteriur vegnan per regla citadas
+tras la mediaziun da la dretgira chantunala, uschenavant ch'il traffic direct d'ina autoritad a l'autra n'è betg previs tras il
+dretg federal u tras in contract internaziunal. Persunas cun dimora nunenconuschenta ston vegnir citadas cun ina
+citaziun edictala en il fegl uffizial dal chantun ed en cas da basegn en auters fegls uffizials adattads.
 2 Ina partida che abita a l'exteriur è – suenter ch'ella ha survegnì l'emprima communicaziun – obligada da prender
 
 domicil da consegna en il chantun cun nominar in represchentant. Cas cuntrari pon las citaziuns vegnir relaschadas sin
 via edictala. Da questa prescripziun e da las consequenzas giuridicas sto ella vegnir infurmada tras la communicaziun.
+32 La dretgira chantunala è l'autoritad centrala per dumondas d'assistenza giudiziala or da l'exteriur en il senn dals
+contracts internaziunals.
+3
+
 Art.
 
 56
@@ -990,11 +998,11 @@ proceduras da la giurisdicziun voluntara.
 
 B.
 
-Proceduras davant il president cirquital sco mediatur22 )
+Proceduras davant il president cirquital sco mediatur33 )
 
 Art.
 
-63 23
+63 34
 
 Mediaziun obligatorica
 
@@ -1003,7 +1011,7 @@ giunta da la dretgira districtuala u da la dretgira districtuala, ston quellas d
 da mediaziun davant il president cirquital sco mediatur.
 Art.
 
-64 24
+64 35
 
 Dumonda da mediaziun
 
@@ -1017,7 +1025,7 @@ Art.
 
 Citaziun
 
-25 Il president cirquital fixescha il termin da la tractativa entaifer 20 dis dapi che la dumonda da mediaziun è entrada.
+36 Il president cirquital fixescha il termin da la tractativa entaifer 20 dis dapi che la dumonda da mediaziun è entrada.
 
 Las partidas vegnan citadas a temp a la tractativa ed intimadas da prender cun sai lur documents da cumprova.
 2 Sche la dumonda da mediaziun è vegnida colliada cun la dumonda da fixar la tractativa pir pli tard, sto quai vegnir
@@ -1027,17 +1035,16 @@ tras.
 Art.
 1
 
-66 26
+66 37
 
 Cumparsa persunala, represchentanza
 
-27 Partidas che abitan en il circul duain per regla cumparair persunalmain a la tractativa da mediaziun, medemamain
+38 Partidas che abitan en il circul duain per regla cumparair persunalmain a la tractativa da mediaziun, medemamain
 
 las partidas en il process da divorzi u en il process concernent il partenadi registrà.
-
 2 Partidas che na cumparan betg sezzas davant l'uffizi cirquital pon vegnir represchentadas mo tras in represchentant
 
-legal u tras in advocat patentà. L'artitgel 23 alinea 3 resta resalvà 28 .
+legal u tras in advocat patentà. L'artitgel 23 alinea 3 resta resalvà 39 .
 Art.
 
 67
@@ -1047,15 +1054,16 @@ Pretensiun da dretg
 1 L'accusader sto motivar sia pretensiun a bucca e sto inoltrar en scrit u dar a protocol sia pretensiun da dretg formulada
 
 u en cas da plants per pretensiuns la valur en dispita da sia pretensiun da dretg.
+
 2
 
-29 Sch'in eventual cuntraplant na vegn betg fatg valair en medema moda, scada el. Resalvada resta l'inoltraziun
+40 Sch'in eventual cuntraplant na vegn betg fatg valair en medema moda, scada el. Resalvada resta l'inoltraziun
 
 posteriura d'in cuntraplant en la procedura da divorzi e da separaziun sco er en la procedura per schliar il partenadi
 registrà sin basa da prescripziuns federalas.
 Art.
 
-68 30
+68 41
 
 Tractativa
 
@@ -1067,7 +1075,7 @@ exclus. En cas motivads po el ordinar ina segunda tractativa.
 
 Art.
 
-69 31
+69 42
 
 Emprova da mediaziun
 
@@ -1081,7 +1089,7 @@ Art.
 
 Protocollaziun e disposiziun da stritgada
 
-32 Sch'il plant vegn retratg, renconuschì u liquidà tras enclegientscha, decida il president cirquital suenter avair tadlà
+43 Sch'il plant vegn retratg, renconuschì u liquidà tras enclegientscha, decida il president cirquital suenter avair tadlà
 
 las partidas davart la repartiziun dals custs uffizials ed extrauffizials, uschenavant che las partidas na vegnan betg
 d'accord en questa chaussa.
@@ -1099,7 +1107,7 @@ Art.
 
 Protocollaziun
 
-33 Il president cirquital maina in protocol, en il qual ils suandants puncts ston vegnir integrads:
+44 Il president cirquital maina in protocol, en il qual ils suandants puncts ston vegnir integrads:
 
 1.
 
@@ -1136,18 +1144,17 @@ data da l'emissiun e da la communicaziun da l'enviament.
 en il protocol ed en l'enviament.
 3
 
-34 En cas d'enclegientschas vegn in exemplar cun la suttascripziun da las partidas e dal president cirquital mess a las
+45 En cas d'enclegientschas vegn in exemplar cun la suttascripziun da las partidas e dal president cirquital mess a las
 
 actas uffizialas.
 Art.
 
-72 35
+72 46
 
 Tegnair avert il protocol
 
 Sin dumonda motivada d'ina partida po il protocol vegnir laschà avert fin a 3 mais, e quai senza quintar las vacanzas da
 dretgira. Suenter la scadenza da quest termin po mintga partida pretender che l'enviament vegnia emess. Sche la
-
 consegna da l'enviament na vegn betg pretendida entaifer in termin posteriur che sto vegnir fixà dal president cirquital,
 po quel stritgar la procedura cun adossar ils custs.
 Art.
@@ -1158,9 +1165,10 @@ Enviament
 
 En cas che la mediaziun n'ha betg success, vegn l'enviament tramess a las partidas, e quai cun las indicaziuns tenor
 l'artitgel 71.
+
 Art.
 
-74 36
+74 47
 
 Enviament incorrect
 
@@ -1168,7 +1176,7 @@ In enviament ch'è emess en reguard formal en moda evidentamain faussa u incumpl
 da la dretgira, tar il qual quel vegn deponì, al president cirquital per al rectifitgar.
 Art.
 
-75 37
+75 48
 
 Nagina obligaziun da concessiuns en cas d'ina emprova da mediaziun senza success
 
@@ -1197,15 +1205,16 @@ represchentant en Svizra;
 sche l'accusà contesta la cumpetenza da las dretgiras grischunas cun la motivaziun che ses domicil sa chattia en in
 auter chantun.
 
-38 La partida absenta sto per regla surpigliar ils custs uffizials ed extrauffizials ch'èn vegnids chaschunads tras lur
-negligientscha. Ultra da quai po ella vegnir chastiada dal president cirquital cun ina multa fin a 200 francs.
 3
 
+49 La partida absenta sto per regla surpigliar ils custs uffizials ed extrauffizials ch'èn vegnids chaschunads tras lur
+
+negligientscha. Ultra da quai po ella vegnir chastiada dal president cirquital cun ina multa fin a 200 francs.
 4 Sch'i n'ha betg lieu ina segunda tractativa u sche l'accusà na cumpara betg duas giadas, vegn emess l'enviament.
 
 Art.
 
-77 39
+77 50
 
 Decisiun da custs
 
@@ -1214,19 +1223,19 @@ dumonda da l'accusà e suenter avair tadlà la cuntrapartida – davart ils cust
 l'indemnisaziun da la partida.
 C.
 Art.
+1
 
 Proceduras davant il derschader singul
 78
 
 Introducziun dal plant
 
-40 En la procedura davant il president cirquital sto il plant vegnir inoltrà en scrit. En cas motivads po quel er vegnir
+51 En la procedura davant il president cirquital sto il plant vegnir inoltrà en scrit. En cas motivads po quel er vegnir
+
 mess al protocol. El sto cuntegnair l'indicaziun exacta da las partidas cun num u firma e l'adressa, il num e l'adressa
 d'eventuals represchentants, la pretensiun da dretg cun inditgar la valur en dispita en cas da plants per pretensiuns, sco
 er ils fatgs ed ils mussaments essenzials. Documents da cumprova ston vegnir agiuntads al plant u surdads al
 derschader.
-1
-
 2 Entaifer il termin peremtoric da 20 dis dapi la communicaziun sto l'accusader inoltrar l'enviament ed in plant tenor
 
 l'artitgel 82 al president da la dretgira districtuala sco derschader singul.
@@ -1235,7 +1244,7 @@ l'artitgel 82 al president da la dretgira districtuala sco derschader singul.
 l'accusader possia curreger la mancanza, quai cun smanatschar ch'i na vegnia uschiglio betg entrà en l'appellaziun.
 Art.
 
-79 41
+79 52
 
 Liquidaziun en la procedura d'examinaziun preliminara
 
@@ -1251,7 +1260,6 @@ Procedura
 1 Il plant sto vegnir tramess a l'accusà per che quel possia inoltrar ina resposta processuala en scrit. Per la resposta
 
 valan las medemas prescripziuns sco per il plant.
-
 2 Suenter che la correspundenza è finida, retschertga il derschader – d'uffizi u sin dumonda da las partidas – las
 
 cumprovas necessarias, fa ina tractativa principala, uschenavant che las partidas na renunzian betg a quella, e relascha
@@ -1263,6 +1271,7 @@ Art.
 Disposiziuns subsidiaras
 
 Per la procedura davant il derschader singul valan dal rest las prescripziuns da la procedura ordinaria.
+
 D.
 
 Procedura davant la giunta da la dretgira districtuala e davant la dretgira districtuala
@@ -1384,6 +1393,7 @@ Art.
 Ulteriuras scrittiras giuridicas
 
 1 En cas d'in cuntraplant sto vegnir fixà in termin per l'accusader per inoltrar ina resposta.
+
 2 La replica e la duplica vegnan ordinadas cun fixar in termin da 20 dis, sch'il president da la dretgira considerescha quai
 
 sco necessari.
@@ -1464,15 +1474,16 @@ Decisiun davart las premissas da process
 1 En mintga stadi da la procedura, en cas da basegn suenter avair retschertgà las cumprovas necessarias, po il
 
 president da la dretgira fixar ina tractativa giudiziala, a la quala vegn decidì davart las premissas da process.
-2 Decisiuns davart la cumpetenza pon en mintga cas vegnir contestadas cun in recurs tar la giunta da la dretgira
+53 Decisiuns davart la cumpetenza pon en mintga cas vegnir contestadas cun in recurs tar la dretgira chantunala. En
+tut ils ulteriurs cas è il recurs admissibel mo, sche la dretgira n'è betg entrada en il plant.
+2
 
-chantunala. En tut ils ulteriurs cas è il recurs admissibel mo, sche la dretgira n'è betg entrada en il plant.
 3 Sche la cumpetenza vegn affirmada e sche questa decisiun na vegn betg contestada u vegn confermada en la
 
 procedura da recurs, è ella fixada en moda lianta per tut las instanzas chantunalas.
 4
 
-42 Sch'ina autra partiziun da la dretgira appellada, sche ses president u sch'il president cirquital vegn declerà sco
+54 Sch'ina autra partiziun da la dretgira appellada, sche ses president u sch'il president cirquital vegn declerà sco
 
 cumpetent, vegnan las actas tramessas a quella instanza per l'ulteriur tractament. Il derschader declerà sco cumpetent
 decida er davart la repartiziun dals custs.
@@ -1560,7 +1571,7 @@ las expertisas sajan prontas il mument da la tractativa principala;
 obligar las partidas tenor bainappreziar d'inoltrar entaifer in termin adequat in rendaquint cler cun las explicaziuns
 necessarias u envidar las partidas ad ina tractativa davant il president per sclerir e per liquidar differenzas en
 process da quints sco er en cas da dispitas davart liquidaziuns da bains matrimonials u davart partiziuns d'ierta.
-Ils artitgels 104 ss. da la lescha introductiva tar il cudesch civil svizzer 43 restan resalvads;
+Ils artitgels 104 ss. da la lescha introductiva tar il cudesch civil svizzer 55 restan resalvads;
 
 8.
 
@@ -1579,8 +1590,8 @@ pretensiuns da gener effectiv fatgas en las scrittiras giuridicas e mo sut las s
 
 Novs documents pon anc vegnir inoltrads entaifer in termin che vegn fixà dal president da la dretgira ensemen cun
 la citaziun a la tractativa principala, e quai cun trametter a medem temp copias a la cuntrapartida. Quella è
-
 autorisada da dumandar tant la suspensiun da la tractativa principala sco er cuntracumprovas.
+
 2.
 
 L'interrogaziun da perditgas e l'ordinaziun d'ediziuns pon vegnir dumandadas, sche quests meds da cumprova èn
@@ -1601,23 +1612,16 @@ Derschader d'instrucziun
 Sche necessari po il president da la dretgira incumbensar auters commembers da la dretgira cun la preparaziun dal
 process.
 Art.
-
-100
-
-Procedura en cas da la prorogaziun
-
-Questas prescripziuns valan er per la procedura davant la dretgira prorogada, uschenavant che la chaussa dispitaivla
-prorogada n'è betg gia vegnida instruida da l'emprima instanza.
 c)
 
+100 56
 Convocaziun da la dretgira
 
 Art.
 
 101
 
-Fixaziun da
-la tractativa principala
+Fixaziun da la tractativa principala
 
 La tractativa principala duai per regla vegnir fixada entaifer in mais suenter la fin da la preparaziun dal process.
 Art.
@@ -1629,7 +1633,7 @@ Citaziun
 1 Las citaziuns a las partidas vegnan relaschadas almain 20 dis avant la tractativa principala cun communitgar la
 
 cumposiziun da la dretgira.
-44 Il president da la dretgira po obligar las partidas da cumparair persunalmain. En cas da plants sin separaziun, sin
+57 Il president da la dretgira po obligar las partidas da cumparair persunalmain. En cas da plants sin separaziun, sin
 divorzi u sin nunvalaivladad d'ina lètg sco er en cas da plants sin schliaziun u sin nunvalaivladad d'in partenadi registrà
 ston las partidas cumparair persunalmain davant dretgira. Davart excepziuns decida il president da la dretgira. Partidas
 absentas pon vegnir chastiadas da la dretgira cun ina multa fin a l'import da 500 francs.
@@ -1670,10 +1674,9 @@ Art.
 Tractativa principala
 105
 
-Tractativa orala
-e publica
+Tractativa orala e publica
 
-45 Las tractativas davant la dretgira vegnan manadas a bucca ed èn da princip publicas. Betg publicas èn las
+58 Las tractativas davant la dretgira vegnan manadas a bucca ed èn da princip publicas. Betg publicas èn las
 
 tractativas en chaussas da lètg, dal partenadi registrà, da parentella e da status.
 2 Tras ina decisiun giudiziala po la publicitad vegnir exclusa er en auters cas, sche interess publics e privats impurtants
@@ -1922,21 +1925,20 @@ la data da la communicaziun.
 
 2
 
-46 La dretgira po communitgar ina sentenzia en il dispositiv senza motivaziun u cun ina motivaziun curta. Uschenavant
+59 La dretgira po communitgar ina sentenzia en il dispositiv senza motivaziun u cun ina motivaziun curta. Uschenavant
 
 ch'il dretg federal na prescriva betg in auter termin, po mintga partida pretender en scrit entaifer 10 dis dapi la
 communicaziun ina sentenzia ch'è motivada cumplettamain. Sche ni l'ina ni l'autra partida na pretenda ina motivaziun
 entaifer quest termin, entra la sentenzia en vigur legala.
 3
 
-47 Las partidas ston vegnir fatgas attentas a la pussaivladad da laschar motivar la sentenzia ed a las consequenzas
+60 Las partidas ston vegnir fatgas attentas a la pussaivladad da laschar motivar la sentenzia ed a las consequenzas
 
 giuridicas.
+61 Sch'ina partida pretenda ina motivaziun, vegn la decisiun motivada en scrit e communitgada a las partidas en
+emissiun cumpletta. Ils termins per ils meds legals cumenzan cun questa consegna.
 4
 
-48 Sch'ina partida pretenda ina motivaziun, vegn la decisiun motivada en scrit e communitgada a las partidas en
-
-emissiun cumpletta. Ils termins per ils meds legals cumenzan cun questa consegna.
 Art.
 
 122
@@ -1987,16 +1989,16 @@ Vigur legala formala
 pronunziadas. Sche l'appellaziun u sch'il recurs èn admissibels, cumenza la vigur legala il mument ch'il termin per meds
 legals è scadì senza esser vegnì duvrà u ch'il med legal è vegnì retratg. L'appellaziun ed il recurs impedeschan la vigur
 legala e l'executabilitad da la decisiun contestada en il rom da las propostas dals meds legals.
-2 Sin dumonda d'ina partida attesta il president da la dretgira la vigur legala da la sentenzia suenter ch'il termin per meds
+2
 
-legals è scadì senza esser vegnì duvrà. Sch'igl è vegnì fatg valair in med legal, vegn attestada la vigur legala en mintga
-cas dal president da l'instanza da meds legals.
+62 Sin dumonda d'ina partida attesta il president da la dretgira la vigur legala da la sentenzia, suenter ch'il termin per
+
+meds legals è scadì senza esser vegnì duvrà. Sch'igl è vegnì fatg valair in med legal, vegn attestada la vigur legala en
+mintga cas dal parsura da l'instanza da meds legals.
 f)
-
-Procedura en cas da contumazia
-
 Art.
 
+Procedura en cas da contumazia
 125
 
 Absenza d'ina partida
@@ -2005,7 +2007,7 @@ Absenza d'ina partida
 
 legala respectivamain n'apporta betg ina permissiun per la giurisdicziun gratuita, vegn l'autra partida tuttina admessa da
 preschentar sias pretensiuns, ed alura vegn fatga la procedura en contumazia.
-2 L'artitgel 15 da la lescha introductiva tar il cudesch civil svizzer 49 resta resalvà.
+2 L'artitgel 15 da la lescha introductiva tar il cudesch civil svizzer 63 resta resalvà.
 
 Art.
 
@@ -2017,8 +2019,9 @@ Renunzia als referats da partida
 
 preliminara, n'ha betg lieu ina procedura en contumazia cunter ella. La dretgira giuditgescha sin basa da las actas
 suenter avair tadlà la partida preschenta.
+
 2 En il medem senn vegn tractada ina partida che s'absenta durant la tractativa principala.
-3 L'artitgel 11 da la lescha introductiva tar il cudesch civil svizzer 50 resta resalvà.
+3 L'artitgel 11 da la lescha introductiva tar il cudesch civil svizzer 64 resta resalvà.
 
 Art.
 
@@ -2064,7 +2067,9 @@ en cas da cumparair a la tractativa principala u d'inoltrar a temp ina dumonda p
 
 retschertgar las cumprovas necessarias. El po far depender la revisiun da la procedura da la garanzia dals custs
 giudizials ed extragiudizials. Sch'el accepta la dumonda, vegn fixada ina nova tractativa principala.
-3 Sche la dumonda vegn refusada, po vegnir fatg recurs tar la giunta da la dretgira chantunala.
+3
+
+65 Sche la dumonda vegn refusada, po vegnir fatg recurs tar la dretgira chantunala.
 
 Art.
 
@@ -2083,25 +2088,25 @@ Absenza tar la segunda tractativa
 Sche la partida absenta na suonda danovamain betg la citaziun a la segunda tractativa principala, scada la procedura da
 revisiun e la sentenzia en contumazia va en vigur legala.
 Art.
+1
 
 133
 
 Meds legals
 
-1 Cunter l'execuziun da la procedura en contumazia po vegnir fatg recurs tar la giunta da la dretgira chantunala. Dal rest
+66 Cunter l'execuziun da la procedura en contumazia po vegnir fatg recurs tar la dretgira chantunala. Dal rest valan las
 
-valan las disposiziuns ordinarias davart ils meds legals.
+disposiziuns ordinarias davart ils meds legals.
 2 La partida negligenta po mo contestar l'execuziun da la procedura en contumazia. Sche la cuntrapartida ha contestà la
 
 sentenzia en contumazia, vegn sistida la procedura davant l'instanza da meds legals, fin ch'igl è segir, sche la chaussa
 vegn giuditgada danovamain davant l'emprima instanza. Sche l'emprima instanza accepta ina dumonda da revisiun da la
 procedura, vegn il med legal stritgà; cas cuntrari vegn la chaussa giuditgada en il rom da las propostas dals meds legals
 da la cuntrapartida.
-
-E. Procedura davant la dretgira chantunala
-sco unica instanza
+E.
 Art.
 
+Procedura davant la dretgira chantunala sco unica instanza
 134
 
 Princip general
@@ -2121,7 +2126,7 @@ La procedura accelerada vegn applitgada tar las dispitas, per las qualas il dret
 ina procedura accelerada respectivamain speditiva, spezialmain:
 1.
 
-51 tar ils suandants plants tenor la LSC 52 : aboliziun e sistida da la scussiun tras in plant da constataziun negativ
+67 tar ils suandants plants tenor la LSC 68 : aboliziun e sistida da la scussiun tras in plant da constataziun negativ
 
 (art. 85a), plants d'opposiziun e rectificaziun da las grevezzas (art. 107, 109 e 140), admissiun a la participaziun a
 la sequestraziun (art. 111), collocaziun en cas da scussiun sin sequestraziun ed en cas da realisaziun dal pegn
@@ -2129,7 +2134,7 @@ sco er en il concurs (art. 148, 157 e 250), contestaziun e constataziun da nova 
 prosecuziun da la sequestraziun (art. 279), restituziun d'objects da retenziun (art. 284);
 2.
 
-en cas da plants da garanzia tenor ils artitgels 198, 202 e 237 DO 53 ;
+en cas da plants da garanzia tenor ils artitgels 198, 202 e 237 DO 69 ;
 
 3.
 
@@ -2144,8 +2149,13 @@ il diever;
 5.
 
 en cas da dispitas pervia da contracts tranter consuments finals ed offerents, uschenavant ch'il dretg federal
-prescriva ina procedura speditiva.
+prescriva ina procedura speditiva;
 
+6.
+
+70 en cas da dispitas pervia da concurrenza illoiala, uschenavant ch'il dretg federal prescriva ina procedura
+
+speditiva.
 Art.
 
 136
@@ -2188,11 +2198,11 @@ Cas d'applicaziun
 La procedura summarica po vegnir applitgada, sche la lescha prescriva quai, spezialmain en ils suandants cas:
 1.
 
-admissiun d'ina opposiziun posteriura (art. 77 LSC 54 );
+admissiun d'ina opposiziun posteriura (art. 77 LSC 71 );
 
 2.
 
-55 avertura da dretg (art. 80 – 84, 279 al. 2, 153a LSC);
+72 avertura da dretg (art. 80–84, 279 al. 2, 153a LSC);
 
 3.
 
@@ -2204,7 +2214,7 @@ registraziun d'in index dals bains ed ordinaziun da mesiras preventivas (art. 83
 
 5.
 
-56 decleraziun dal concurs (art. 166 – 169, 171 – 173, 188 – 189, 190 – 192 e 309 LSC)
+73 decleraziun dal concurs (art. 166–169, 171–173, 188–189, 190–192 e 309 LSC)
 
 6.
 
@@ -2220,30 +2230,30 @@ revocaziun dal concurs (art. 195 e 317 LSC);
 
 9.
 
-57 sistida da la procedura da concurs per mancanza d'activas ed ordinaziun da la procedura summarica da concurs
+74 sistida da la procedura da concurs per mancanza d'activas ed ordinaziun da la procedura summarica da concurs
 
 (art. 230 e 231 LSC);
 10.
 
-58 constataziun da nova facultad (art. 265a al. 1 – 3 LSC);
+75 constataziun da nova facultad (art. 265a al. 1–3 LSC);
 
 11.
 
-59 fin da la procedura da concurs (art. 268 LSC);
+76 fin da la procedura da concurs (art. 268 LSC);
 
 12.
 
-60 permissiun d'in arrest (art. 272 LSC), opposiziun al cumond d'arrest (art. 278 al. 1 e 2 LSC), imposiziun e
+77 permissiun d'in arrest (art. 272 LSC), opposiziun al cumond d'arrest (art. 278 al. 1 e 2 LSC), imposiziun e
 
 midada d'ina cauziun d'arrest (art. 273 LSC);
-61 moratori (art. 293 ss. LSC), concordat (art. 305 ss. LSC), rectificaziun dals debits en enclegientscha tras
+78 moratori (art. 293 ss. LSC), concordat (art. 305 ss. LSC), rectificaziun dals debits en enclegientscha tras
 
 13.
 
 tractativas privatas (art. 333 ss. LSC), moratori extraordinari (art. 337 ss. LSC);
 14.
 
-62 procedura da cumond tenor ils artitgels 145 ss. PC 63 .
+79 procedura da cumond tenor ils artitgels 145 ss. PC 80 .
 
 Art.
 
@@ -2289,15 +2299,15 @@ L'interpretaziun e la revisiun èn exclusas.
 
 4.
 
-PROCEDURA TAR LA GIURISDICZIUN VOLUNTARA 64
+PROCEDURA TAR LA GIURISDICZIUN VOLUNTARA 81
 
 Art.
 
-139 65
+139 82
 
 Cumpetenza e procedura
 
-La cumpetenza e la procedura sa drizzan tenor la lescha introductiva tar il cudesch civil svizzer 66 .
+La cumpetenza e la procedura sa drizzan tenor la lescha introductiva tar il cudesch civil svizzer 83 .
 
 5.
 Art.
@@ -2309,18 +2319,16 @@ Concordat
 
 1 Per las dretgiras da cumpromiss contractualas ston vegnir applitgadas las disposiziuns dal concordat davart la
 
-giurisdicziun da cumpromiss dals 27 da mars 1969 67 .
+giurisdicziun da cumpromiss dals 27 da mars 1969 84 .
 2 Las dretgiras da cumpromiss contractualas giuditgeschan ils objects che las vegnan surdads tenor l'artitgel 5 dal
 
 concordat.
 Art.
 
-141
+141 85 Cumpetenza
+a) dretgira chantunala
 
-Cumpetenza
-a) giunta da la dretgira chantunala
-
-La giunta da la dretgira chantunala:
+La dretgira chantunala:
 1.
 
 numna ils derschaders da cumpromiss, sche quels n'èn betg vegnids designads da las partidas u d'in organ ch'ellas
@@ -2337,14 +2345,13 @@ decida davart recurs pervia da retardada da dretg e pervia da snegaziun da dretg
 4.
 
 decida davart recurs da cassaziun e davart dumondas da revisiun en il senn da la settavla part dal concordat.
+142 86
 
 Art.
 
-142
+b) derschader singul a la dretgira chantunala
 
-b) president da la dretgira chantunala
-
-1 Il president da la dretgira chantunala:
+1 Il derschader singul a la dretgira chantunala:
 
 1.
 
@@ -2371,7 +2378,7 @@ retschaiva la sentenzia da cumpromiss per la deponer e la trametta a las partida
 
 attesta l'executabilitad da la sentenzia da cumpromiss.
 
-2 En il cas singul po il president da la dretgira chantunala delegar questas cumpetenzas ad in derschader chantunal.
+2 ... 87
 
 Art.
 
@@ -2382,15 +2389,16 @@ c) president da la dretgira districtuala
 Il president da la dretgira districtuala, en il district dal qual sa chatta la sedia da la dretgira da cumpromiss, è cumpetent
 per ordinar mesiras preventivas tenor l'artitgel 26 dal concordat.
 Art.
+1
 
 144
 
 Procedura
 
-1 Per la procedura davant la giunta da la dretgira chantunala e davant il president da la dretgira chantunala vegn
+88 Per la procedura davant la dretgira chantunala e davant il derschader singul a la dretgira chantunala vegn applitgada
 
-applitgada la procedura summarica tenor ils artitgels 137 ss. PC confurm al senn, cun excepziun dals cas menziunads
-en l'artitgel 141 cifra 4 ed en l'artitgel 142 cifra 3. Ad ina tractativa a bucca po vegnir renunzià.
+la procedura summarica tenor ils artitgels 137 ss. PC confurm al senn, cun excepziun dals cas menziunads en l'artitgel
+141 cifra 4 ed en l'artitgel 142 cifra 3. Ad ina tractativa a bucca po vegnir renunzià.
 2 Per la procedura tar recurs da cassaziun e tar dumondas da revisiun tenor l'artitgel 141 cifra 4 valan las disposiziuns
 
 davart il recurs respectivamain davart la revisiun tenor ils artitgels 232 ss. respectivamain 243 ss. PC, uschenavant ch'il
@@ -2417,16 +2425,16 @@ a) pretensiuns da dretg material
 
 1.
 
-per proteger in possess actual periclità (art. 928 CCS 68 );
+per proteger in possess actual periclità (art. 928 CCS 89 );
 
 2.
 
 per reacquistar in possess privà u retegnì tras forza arbitraria scumandada, spezialmain en ils cas dals artitgels 716
-e 927 CCS 69 ;
+e 927 CCS 90 ;
 
 3.
 
-70 per l'expulsiun en cas da locaziun e da fittanza;
+91 per l'expulsiun en cas da locaziun e da fittanza;
 
 4.
 
@@ -2499,7 +2507,7 @@ publics;
 
 3.
 
-nudar restricziuns dal dretg da disponer e dretgs reals tenor ils artitgels 960 e 961 CCS 71 ;
+nudar restricziuns dal dretg da disponer e dretgs reals tenor ils artitgels 960 e 961 CCS 92 ;
 
 4.
 
@@ -2538,26 +2546,23 @@ cuntrapartida. Il cumond uffizial provisoric scada il pli tard cun relaschar il 
 4.
 
 sche la dumonda para dad esser motivada suffizientamain, relascha il president cirquital in cumond uffizial cun
-smanatschar expressivamain las consequenzas penalas da l'artitgel 292 dal cudesch penal 72 , eventualmain
+smanatschar expressivamain las consequenzas penalas da l'artitgel 292 dal cudesch penal 93 , eventualmain
 l'execuziun d'uffizi.
 
 Art.
 
-152 73
+152 94
 
 Meds legals
 
 1 Cunter decisiuns en la procedura da cumond uffizial po vegnir fatg recurs entaifer 10 dis dapi la communicaziun tar il
 
-president da la dretgira chantunala.
-2 Il president da la dretgira chantunala trametta il recurs a la cuntrapartida per laschar prender posiziun entaifer in curt
+derschader singul a la dretgira chantunala.
+2 Il derschader singul trametta il recurs a la cuntrapartida per laschar prender posiziun entaifer in curt termin. Il recurs
 
-termin. Il recurs n'ha betg in effect suspensiv; il president da la dretgira chantunala po dentant ordinar in tal tras ina
+n'ha nagin effect suspensiv; il derschader singul po dentant ordinar in tal tras ina disposiziun preventiva.
+3 Il derschader singul po retschertgar d'uffizi novas cumprovas. El decida, sch'i vegn fatga ina tractativa a bucca.
 
-disposiziun preventiva.
-3 Il president da la dretgira chantunala po retschertgar d'uffizi novas cumprovas. El decida, sch'i vegn fatga ina tractativa
-
-a bucca.
 Art.
 
 153
@@ -2566,7 +2571,8 @@ Cuntravenziun
 
 1 Tgi che n'observa betg in cumond uffizial legalmain valaivel, sto vegnir surdà al derschader penal tenor l'artitgel 292 dal
 
-cudesch penal 74 .
+cudesch penal 95 .
+
 2 Per exequir in cumond uffizial po il president cirquital engaschar la polizia u ordinar l'execuziun d'uffizi sin custs dal
 
 responsabel.
@@ -2587,14 +2593,13 @@ president cirquital en la procedura summarica. Tut tenor las circumstanzas po el
 protestader per purtar plant. Sch'i vegn purtà plant entaifer il termin fixà, vegn sistida la procedura da scumond uffizial
 per la durada dal process. Sch'il petent n'observa betg il termin per purtar plant, vegn refusada la dumonda; sch'il
 protestader n'observa betg il termin, vegn relaschà il scumond uffizial.
+96 Cunter la decisiun po vegnir fatg recurs tar il derschader singul a la dretgira chantunala en il senn da l'artitgel 152 da
+questa lescha.
 4
 
-75 Cunter la decisiun po vegnir fatg recurs tar il president da la dretgira chantunala en il senn da l'artitgel 152 da questa
-
-lescha.
 Art.
 
-155 76
+155 97
 
 Execuziun dal scumond uffizial
 
@@ -2605,7 +2610,7 @@ francs, en cas da repetiziun fin a 1 000 francs.
 2 Surpassaments vegnan giuditgads dal president cirquital.
 3 Sch'i vegn pronunziada ina multa, sa drizza la procedura tenor las prescripziuns da la procedura da mandat penal
 
-confurm als artitgels 170 ss. da la lescha davart la procedura penala (PP) 77 .
+confurm als artitgels 170 ss. da la lescha davart la procedura penala (PP) 98 .
 IV.
 
 Las cumprovas ed ils meds da cumprova
@@ -2629,9 +2634,9 @@ d'uffizi – mo davart fatgs contestads. Quai che na vegn betg laschà valair, v
 cumportament da la partida en il process.
 4
 
-78 En chaussas da lètg, dal partenadi registrà, da parentella, da status e da partiziun d'ierta vala la maxima uffiziala
+99 En chaussas da lètg, dal partenadi registrà, da parentella, da status e da partiziun d'ierta vala la maxima uffiziala
 
-tenor las disposiziuns respectivas da la lescha introductiva tar il cudesch civil svizzer 79 .
+tenor las disposiziuns respectivas da la lescha introductiva tar il cudesch civil svizzer 100 .
 Art.
 
 157
@@ -2650,7 +2655,6 @@ Art.
 Valitaziun da las cumprovas
 
 La dretgira valitescha las cumprovas tenor libra persvasiun. Ella resguarda en quest connex il cumportament da las
-
 partidas en il process, spezialmain la refusa da cooperar a la retschertga da cumprovas.
 Art.
 
@@ -2688,23 +2692,29 @@ Secretezza
 1 Sch'i vegnan periclitads interess u secrets da fatschenta degns da vegnir protegids cun retschertgar meds da
 
 cumprova, ordinescha il president da la dretgira las mesiras da protecziun necessarias.
-2 Cunter quai po vegnir fatg recurs entaifer 20 dis tar il president da la dretgira chantunala.
+2
+
+101 Cunter quai po vegnir fatg recurs entaifer 20 dis tar il derschader singul a la dretgira chantunala.
 
 Art.
+1
 
 161
 
 Assistenza giudiziala
 
-1 Mintga instanza giudiziala chantunala è autorisada d'interprender – en il rom da sia cumpetenza – funcziuns uffizialas
+102 Mintga instanza giudiziala chantunala è autorisada d'interprender – en il rom da sia cumpetenza – funcziuns
 
-sin tut il territori dal chantun. Per funcziuns uffizialas d'autoritads d'auters chantuns sin il territori dal chantun Grischun
-basegni ina permissiun dal president da la dretgira chantunala.
+uffizialas sin tut il territori dal chantun. Per funcziuns uffizialas d'autoritads d'auters chantuns sin il territori dal chantun
+Grischun basegni ina permissiun il derschader singul a la dretgira chantunala.
 2 L'obligaziun a l'assistenza giudiziala envers auters uffizis giudizials per interrogar perditgas e per far valair disposiziuns
 
 d'ediziun è – en il chantun – chaussa dal president da la dretgira districtuala dal lieu da domicil u da dimora da la
 persuna che sto vegnir interrogada respectivamain dal titular dal document.
-3 Dumondas dispitaivlas concernent l'assistenza giudiziala decida il president da la dretgira chantunala.
+3
+
+103 Dumondas dispitaivlas concernent l'assistenza giudiziala decida il derschader singul a la dretgira chantunala.
+
 4 L'assistenza giudiziala è gratuita.
 
 2.
@@ -2737,7 +2747,7 @@ Art.
 Forza da cumprova
 a) documents publics
 
-1 Documents publics èn documents emess d'ina autoritad, d'in uffiziant en virtid da ses uffizi u d'ina persuna da fai
+1 Documents publics èn documents emess d'ina autoritad, d'in funcziunari en virtid da ses uffizi u d'ina persuna da fai
 
 publica en questa funcziun.
 2 Scrittiras che vegnan emessas d'administraziuns da las interpresas economicas u dals manaschis da monopol dal stadi
@@ -2766,6 +2776,7 @@ Moda e maniera da la preschentaziun
 
 Documents pon vegnir inoltrads sco original u sco fotocopia. La cuntrapartida po pretender durant la correspundenza, il
 president da la dretgira da tut temp ch'i vegnia preschentà l'original u ina copia ch'è legalisada uffizialmain.
+
 Art.
 
 166
@@ -2790,7 +2801,7 @@ chaussa, spezialmain tras emprovas da scrittira u tras cumparegliaziuns da scrit
 incumbensar experts.
 2 Sch'ina partida refusa l'emprova da scrittira, valitescha il derschader quest cumportament tenor liber appreziar; sch'ina
 
-terza persuna refusa l'emprova da scrittira sto vegnir applitgà l'artitgel 292 dal cudesch penal 80 .
+terza persuna refusa l'emprova da scrittira sto vegnir applitgà l'artitgel 292 dal cudesch penal 104 .
 Art.
 
 168
@@ -2808,13 +2819,16 @@ Excepziuns
 1 Documents d'administraziuns publicas davart fatschentas da dretg privat ch'ellas han fatg sezzas èn suttamess a
 
 l'obligaziun d'ediziun.
-2
-
-81 L'ediziun d'auters documents d'administraziuns publicas po vegnir refusada mo, sch'in interess superiur pretenda
-
+105 L'ediziun d'auters documents d'administraziuns publicas po vegnir refusada mo, sch'in interess superiur pretenda
 quai. En cas da dispita decida la regenza definitivamain cun resalva da disposiziuns divergentas da la confederaziun u
 dal chantun.
-3 Davart l'ediziun d'actas processualas da tut gener decida – en cas da dispita – il president da la dretgira chantunala.
+2
+
+3
+
+106 Davart l'ediziun d'actas processualas da tut gener decida – en cas da dispita – il derschader singul a la dretgira
+
+chantunala.
 4 Terzas persunas n'èn betg obligadas a l'ediziun, sch'ellas han il dretg da refusar quella applitgond ils artitgels 174 e
 
 175 confurm al senn.
@@ -2830,7 +2844,7 @@ correspundent, valitescha la dretgira quest cumportament tenor libra persvasiun 
 cumprovas. La pretensiun da la partida che sto vegnir cumprovada tras l'ediziun po ella considerar sco cumprovada.
 2 Terzas persunas vegnan intimadas a l'ediziun cun renviar a las consequenzas penalas da l'artitgel 292 dal cudesch
 
-penal 82 e pon vegnir surdadas al derschader penal, sch'ellas refusan l'ediziun.
+penal 107 e pon vegnir surdadas al derschader penal, sch'ellas refusan l'ediziun.
 3 En cas da basegn pon disposiziuns d'ediziun cunter partidas e cunter terzas persunas vegnir exequidas tras la polizia.
 4 Sche la persuna ch'è obligada a l'ediziun snega da posseder il document, po ella vegnir interrogada sco perditga u
 
@@ -2846,14 +2860,15 @@ Restricziun a passaschas utilas
 possessur – betg pudair vegnir prendì invista, sch'il president da la dretgira è sa persvadì ch'il document na cuntegna
 nagut areguard la chaussa. En cas da documents pli gronds ston las passaschas da cumprova vegnir designadas
 exactamain.
-2 Sch'i vegnissan violads interess en il senn da l'artitgel 160 da questa lescha tras l'ediziun da documents a la dretgira,
+2
 
-po il president da la dretgira sez u in expert designà dal president prender invista dal document tar il possessur dal
-document. Davart las constataziuns vegn fatg in rapport, dal qual la persuna ch'è obligada a l'ediziun survegn
-enconuschientscha. Entaifer 20 dis po ella far recurs cunter il rapport tar il president da la dretgira chantunala. Las
-partidas han il dretg da prender invista dal rapport pir suenter ch'il termin da recurs è scadì senza esser vegnì duvrà u pir
+108 Sch'i vegnissan violads interess en il senn da l'artitgel 160 da questa lescha tras l'ediziun da documents a la
 
-suenter la decisiun definitiva dal president da la dretgira chantunala.
+dretgira, po il president da la dretgira sez u in expert designà dal president prender invista dal document tar il possessur
+dal document. Davart las constataziuns vegn fatg in rapport, dal qual la persuna ch'è obligada a l'ediziun survegn
+enconuschientscha. Entaifer 20 dis po ella far recurs cunter il rapport tar il derschader singul a la dretgira chantunala.
+Las partidas han il dretg da prender invista dal rapport pir suenter ch'il termin da recurs è scadì senza esser vegnì duvrà
+u pir suenter la decisiun definitiva dal derschader singul a la dretgira chantunala.
 Art.
 
 172
@@ -2862,6 +2877,7 @@ Retardada da l'ediziun
 
 Sche l'ediziun n'entra betg entaifer 6 mais quintà a partir da l'emprima intimaziun uffiziala da preschentar quella, po la
 tractativa principala tuttina vegnir fatga.
+
 B.
 
 Perditgas
@@ -2907,7 +2923,7 @@ relaziun da tgira sumeglianta a questas;
 
 2.
 
-83 il conjugal, il partenari registrà u il partenari che viva facticamain en ina communitad da vita;
+109 il conjugal, il partenari registrà u il partenari che viva facticamain en ina communitad da vita;
 
 3.
 
@@ -2937,8 +2953,8 @@ la secretezza envers l'interess da chattar la vardad en il process;
 3.
 
 deposiziuns davart fatgs ch'èn vegnids confidads a la perditga en ina posiziun numnada en l'artitgel 321 dal
-cudesch penal 84 u ch'ella ha percepì exequind questa posiziun. Sche la perditga vegn liberada da l'obligaziun da
-la secretezza, è ella obligada da far la deposiziun, nun ch'in interess superiur pretenda – tenor sia decleraziun
+cudesch penal 110 u ch'ella ha percepì exequind questa posiziun. Sche la perditga vegn liberada da l'obligaziun
+da la secretezza, è ella obligada da far la deposiziun, nun ch'in interess superiur pretenda – tenor sia decleraziun
 conscienziusa – la secretezza malgrà la liberaziun. La decleraziun sto vegnir fatga a bucca davant il derschader
 interrogant, suenter ch'il tema da cumprova è vegnì communitgà a las perditgas.
 
@@ -2961,7 +2977,6 @@ Perditgas communablas
 Ina perditga che vegn appellada d'ina partida daventa perditga communabla dad omaduas partidas, quai vul dir ch'il
 cuntracumprovader la po er laschar interrogar independentamain. Sch'il cumprovader primar lascha crudar la perditga,
 sto quella l'emprim vegnir interrogada davart il tema da cumprova fixà da la cuntrapartida.
-
 Art.
 
 178
@@ -2970,9 +2985,10 @@ Citaziun da las perditgas
 
 1 La citaziun da las perditgas succeda cun smanatschar expressivamain las consequenzas penalas da l'artitgel 292 dal
 
-cudesch penal 85 . L'absenza d'ina perditga per negligientscha po vegnir chastiada cun ina multa disciplinara fin a
+cudesch penal 111 . L'absenza d'ina perditga per negligientscha po vegnir chastiada cun ina multa disciplinara fin a
 l'import da 500 francs.
 2 Perditgas che na cumparan repetidamain betg pon vegnir manadas avant tras la polizia.
+
 3 La perditga absenta è obligada da surpigliar tut ils custs uffizials ed extrauffizials chaschunads tras sia culpa tenor
 
 appreziar dal derschader, sch'ella na po betg cumprovar ch'ella n'haja betg survegnì a temp la citaziun per anc pudair
@@ -2994,14 +3010,14 @@ Art.
 
 Admoniziun da far la deposiziun confurm a la vardad
 
-1 Renviond a l'artitgel 307 dal cudesch penal 86 vegnan las perditgas l'emprim fatgas attentas a las consequenzas
+1 Renviond a l'artitgel 307 dal cudesch penal 112 vegnan las perditgas l'emprim fatgas attentas a las consequenzas
 
 penalas da la faussa perditga ed eventualmain al dretg da refusar da dar perditga tenor ils artitgels 174 ss. da questa
 lescha. Avant lur interrogaziun vegnan ellas intimadas da far la deposiziun confurm a la vardad ed alura admessas a
 l'empermischun solenna.
 2 Sch'ina perditga refusa – senza in motiv legal – da far la deposiziun, vegn ella fatga attenta a las consequenzas
 
-penalas tenor l'artitgel 292 dal cudesch penal 87 e vegn surdada al derschader penal en cas d'ina ulteriura refusa.
+penalas tenor l'artitgel 292 dal cudesch penal 113 e vegn surdada al derschader penal en cas d'ina ulteriura refusa.
 Art.
 
 181
@@ -3020,7 +3036,7 @@ tge che la perditga sa da la chaussa tras atgna percepziun. Dumondas maliziusas 
 confruntadas.
 4
 
-88 En cas d'impurtanza pli pitschna po il president da la dretgira delegar l'interrogaziun da perditgas a l'actuar.
+114 En cas d'impurtanza pli pitschna po il president da la dretgira delegar l'interrogaziun da perditgas a l'actuar.
 
 Art.
 
@@ -3059,7 +3075,6 @@ Interrogaziun da perditgas malsaunas
 
 Sch'ina perditga na po betg cumparair davant dretgira pervia da malsogna u pervia da mendusadad, vegn ella
 interrogada a ses lieu da dimora, sche ses stadi da sanadad permetta quai.
-
 Art.
 
 185
@@ -3114,14 +3129,15 @@ Designaziun ed instrucziun
 Sch'ina expertisa vegn ordinada d'uffizi u sin dumonda d'ina partida, ha il president da la dretgira – suenter avair tadlà
 las partidas – da fixar il dumber dals experts, da designar ils experts e d'als dar las instrucziuns.
 Art.
+1
 
 190
 
 Qualitads ed obligaziuns dals experts
 
-1 Ultra da las enconuschientschas spezialas necessarias ston experts posseder las qualitads ch'èn previsas per ils
+115 Experts ston posseder las enconuschientschas spezialas necessarias. L'exclusiun e la recusaziun sa drizzan tenor
 
-derschaders tenor ils artitgels 17 e 18 da la lescha constituziunala da las dretgiras 89 .
+las disposiziuns da la lescha davart l'organisaziun giudiziala 116 .
 2 Cun excepziun d'ina funcziun uffiziala speziala n'è nagin obligà da surpigliar ina incumbensa sco expert. Tgi che ha
 
 dentant acceptà ina tala incumbensa, è obligà da l'ademplir.
@@ -3130,7 +3146,7 @@ dentant acceptà ina tala incumbensa, è obligà da l'ademplir.
 attent a l'obligaziun da consegnar sia expertisa tenor meglier savair e pudair.
 4 Per consegnar l'expertisa po vegnir fixà in tschert termin cun smanatschar expressivamain las consequenzas penalas
 
-da l'artitgel 292 dal cudesch penal 90 .
+da l'artitgel 292 dal cudesch penal 117 .
 Art.
 
 191
@@ -3178,6 +3194,7 @@ Explicaziuns da l'expertisa, expertisa superiura
 D'uffizi u sin dumonda da las partidas po la dretgira ordinar in'expertisa superiura, sch'ella è da l'avis che l'expertisa na
 saja betg suffizienta. Medemamain po la dretgira – tant dad ella anor sco er sin dumonda d'ina partida – pretender
 explicaziuns davart puncts d'ina expertisa che n'èn betg vegnids sclerids.
+
 D.
 Art.
 
@@ -3213,7 +3230,7 @@ valitescha il derschader tenor l'artitgel 158.
 
 da refusar da dar perditga applitgond quel confurm al senn. En cas d'ina refusa nunautorisada pon ellas vegnir surdadas
 al derschader penal, suenter ch'ellas èn vegnidas fatgas attentas a las consequenzas penalas da l'artitgel 292 dal
-cudesch penal 91 . Per far inspecziuns po l'access en immobiglias ultra da quai vegnir cuntanschì cun forza tras la
+cudesch penal 118 . Per far inspecziuns po l'access en immobiglias ultra da quai vegnir cuntanschì cun forza tras la
 polizia.
 3 A chaschun da l'inspecziun al lieu èsi permess a las partidas da sulettamain far attent il derschader als puncts che ston
 
@@ -3251,7 +3268,7 @@ deposiziun da cumprova, sche quai para dad esser necessari tenor il resultat da 
 l'ulteriura procedura da cumprova e sche la persuna che sto vegnir interrogada na para betg suspectusa.
 2 Avant la deposiziun da cumprova vegn la partida admonida a la vardad e fatga attenta a las consequenzas penalas da
 
-l'artitgel 306 dal cudesch penal 92 .
+l'artitgel 306 dal cudesch penal 119 .
 Art.
 
 202
@@ -3317,9 +3334,11 @@ Las dumondas fatgas e lur respostas ston vegnir protocolladas exactamain, suttas
 ha constatà la correctadad e redigidas uffizialmain.
 
 3.
-Art.
 
 SEGIRAR INA CUMPROVA PERICLITADA
+
+Art.
+
 209
 
 Premissas
@@ -3361,10 +3380,11 @@ Recurs
 1 Disposiziuns davart l'ordinaziun e davart l'execuziun da segiradas da cumprovas èn suttamessas – en cas pendents –
 
 al recurs tenor l'artitgel 237.
-93 En cas betg pendents po vegnir fatg recurs entaifer 20 dis tar il president da la dretgira chantunala. Il recurs ha mo
-in effect suspensiv sin ordinaziun dal derschader cumpetent.
 2
 
+120 En cas betg pendents po vegnir fatg recurs entaifer 20 dis tar il derschader singul a la dretgira chantunala. Il recurs
+
+ha mo in effect suspensiv sin ordinaziun dal derschader cumpetent.
 Art.
 
 213
@@ -3386,6 +3406,7 @@ Resalva d'objecziuns posteriuras
 
 A la cuntrapartida restan resalvadas sias objecziuns cunter la procedura instradada, cunter la relevanza e cunter la forza
 da cumprova dals meds da cumprova.
+
 Art.
 
 215
@@ -3449,20 +3470,22 @@ l'artitgel 19 da questa lescha.
 
 sentenzia possia vegnir appellada.
 Art.
-1
 
 219
 
 Termin e furma
 
-94 L'appellaziun sto vegnir declerada en trais exemplars al president da l'emprima instanza entaifer il termin peremtoric
+121 L'appellaziun sto vegnir declerada en trais exemplars al president da l'emprima instanza entaifer il termin
+peremtoric da 20 dis a partir dal mument che la sentenzia motivada è vegnida communitgada en scrit. Ella sto
+cuntegnair las propostas formuladas per midar la sentenzia da l'emprima instanza e las sentenzias accessoricas sco er
+novas objecziuns, uschenavant che talas èn anc admissiblas.
+1
 
-da 20 dis a partir dal mument che la sentenzia motivada è vegnida communitgada en scrit. Ella sto cuntegnair las
-propostas formuladas per midar la sentenzia da l'emprima instanza e las sentenzias accessoricas sco er novas
-objecziuns, uschenavant che talas èn anc admissiblas.
-2 La decleraziun d'appellaziun sto vegnir communitgada immediatamain dal president da l'emprima instanza a la
+2
 
-cuntrapartida ed al president da la dretgira chantunala.
+122 La decleraziun d'appellaziun sto vegnir communitgada immediatamain dal president da l'emprima instanza a la
+
+cuntrapartida ed al parsura da l'instanza d'appellaziun.
 Art.
 
 220
@@ -3472,7 +3495,6 @@ Appellaziun adesiva
 1 L'accusà d'appellaziun po, sch'el n'ha betg er sez declerà l'appellaziun, inoltrar sia appellaziun adesiva cun propostas
 
 formuladas medemamain al president da l'emprima instanza, e quai entaifer il termin peremtoric da 10 dis dapi la
-
 communicaziun da la decleraziun d'appellaziun.
 2 L'appellaziun adesiva scada, sche l'appellaziun vegn retratga u sch'i na vegn betg entrà en questa.
 
@@ -3486,6 +3508,7 @@ Entaifer 10 dis, quintà a partir da l'appellaziun, vegn tramessa a las duas par
 qual sto vegnir statuì per mauns da la segunda instanza. Entaifer il termin peremtoric da 10 dis han las partidas il dretg
 da far objecziuns cunter quest register tar il president da l'emprima instanza. Davart talas differenzas decida la segunda
 instanza.
+
 Art.
 
 222
@@ -3509,22 +3532,26 @@ Art.
 
 Liquidaziun senza tractativa d'appellaziun
 
-1 Sche l'appellaziun è evidentamain retardada u inadmissibla, la po il president da la dretgira chantunala stritgar senza
+1
 
-ulteriura procedura.
-2 Il president da la dretgira chantunala po fixar in termin per l'appellant ed en cas da basegn per la cuntrapartida per
+123 Sche l'appellaziun è evidentamain retardada u inadmissibla, la po il parsura stritgar senza ulteriura procedura.
 
-motivar en scrit las propostas d'appellaziun, sche l'appellaziun sa mussa sco evidentamain inadmissibla, sch'i vegnan
-contestads mo puncts d'impurtanza subordinada u sch'i po vegnir desistì d'ina tractativa a bucca per auters motivs.
+2
+
+124 Il parsura po fixar in termin per l'appellant ed en cas da basegn per la cuntrapartida per motivar en scrit las
+
+propostas d'appellaziun, sche l'appellaziun sa mussa sco evidentamain inadmissibla, sch'i vegnan contestads mo puncts
+d'impurtanza subordinada u sch'i po vegnir desistì d'ina tractativa a bucca per auters motivs.
 3 En quests cas n'ha betg lieu ina tractativa d'appellaziun.
 
 Art.
+1
 
 225
 
 Tractativa d'appellaziun
 
-1 Sch'il president ordinescha ina tractativa d'appellaziun, prenda la dretgira enconuschientscha da la sentenzia
+125 Sch'il parsura ordinescha ina tractativa d'appellaziun, prenda la dretgira enconuschientscha da la sentenzia
 
 contestada avant il cumenzament da la tractativa.
 2 La tractativa cumenza cun la prelecziun da la decleraziun d'appellaziun. Alura suonda la legitimaziun da la dretgira e da
@@ -3618,8 +3645,9 @@ Art.
 
 Cas d'applicaziun
 
-Tar la giunta da la dretgira chantunala po vegnir fatg recurs pervia da violaziun da la lescha cunter sentenzias betg
-appellablas sco er cunter decisiuns per liquidar il process pronunziadas dals derschaders singuls, da la giunta da la
+126 Tar la dretgira chantunala po vegnir fatg recurs pervia da violaziun da la lescha cunter sentenzias betg appellablas
+
+sco er cunter decisiuns per liquidar il process ch'èn vegnidas pronunziadas dals derschaders singuls, da la giunta da la
 dretgira districtuala e da la dretgira districtuala, plinavant cunter las suandantas decisiuns da questas instanzas:
 1.
 
@@ -3643,7 +3671,7 @@ decisiuns da betg entrar en dumondas da revisiun (art. 249);
 
 6.
 
-disposiziuns concernent l'executabilitad e l'execuziun d'ina sentenzia (art. 263);
+... 127
 
 7.
 
@@ -3651,7 +3679,7 @@ decisiuns da custs independentas, spezialmain tenor ils artitgels 76, 77, 83, 17
 
 8.
 
-95 decisiuns concernent la giurisdicziun gratuita (art. 47a).
+128 decisiuns concernent la giurisdicziun gratuita (art. 47a).
 
 Art.
 
@@ -3659,10 +3687,11 @@ Art.
 
 Pretensiuns formalas
 
-1 Il recurs sto vegnir inoltrà en scrit al president da la dretgira chantunala entaifer il termin peremtoric da 20 dis dapi la
-
+129 Il recurs sto vegnir inoltrà en scrit al parsura da l'instanza da recurs entaifer il termin peremtoric da 20 dis dapi la
 communicaziun da la decisiun contestada, e quai cun agiuntar la decisiun contestada ed ils documents da cumprova
 ch'èn gia vegnids restituids al recurrent.
+1
+
 2 En il recurs sto vegnir inditgà cun ina curta motivaziun, tge puncts da la decisiun che vegnan contestads e tge midadas
 
 che vegnan proponidas; novas pretensiuns da dretg e novs meds da cumprova èn exclus.
@@ -3672,33 +3701,40 @@ Art.
 
 Procedura
 
-1 Il president da la dretgira chantunala n'entra betg en recurs retardads u evidentamain nunmotivads u als refusa
+130 Il parsura n'entra betg en recurs retardads u evidentamain nunmotivads u als refusa senza auter; cas cuntrari vegn
+il recurs tramess a l'instanza precedenta ed a la cuntrapartida per laschar prender posiziun entaifer in curt termin.
+1
 
-senz'auter; cas cuntrari vegn il recurs tramess a l'instanza precedenta ed a la cuntrapartida per laschar prender posiziun
-entaifer in curt termin.
-2 En cas da basegn po il president da la dretgira chantunala ordinar ina segunda correspundenza.
+2
+
+131 En cas da basegn po il parsura da la dretgira chantunala ordinar ina segunda correspundenza.
+
 3 Il recurs ha in effect suspensiv.
 4 Ina tractativa a bucca n'ha betg lieu.
 
 Art.
+1
 
 235
 
 Sentenzia
 
-1 La giunta da la dretgira chantunala examinescha en il rom da las dumondas da recurs, sche la decisiun contestada u
+132 La dretgira chantunala examinescha en il rom da las dumondas da recurs, sche la decisiun contestada u sche la
 
-sche la procedura precedenta violescha disposiziuns legalas ch'èn essenzialas per giuditgar la dumonda dispitaivla.
+procedura precedenta violescha disposiziuns legalas ch'èn impurtantas per giuditgar la dumonda dispitaivla.
 2 Las constataziuns da l'instanza precedenta davart las relaziuns effectivas èn liantas per l'instanza da recurs, nun che
 
 quellas sajan vegnidas fatgas cun violar prescripziuns da cumprova u sa mussian sco arbitraras. Constataziuns che sa
 basan sin in sbagl evident ston vegnir rectifitgadas d'uffizi.
-3 Sche la chaussa è madira per la sentenzia, prenda la giunta da la dretgira chantunala senz'auter la decisiun; cas
+3
 
-cuntrari refusa ella la chaussa a l'instanza precedenta.
+133 Sche la chaussa è madira per la sentenzia, prenda la dretgira chantunala senza auter la decisiun; cas cuntrari
+
+refusa ella la chaussa a l'instanza precedenta.
+
 Art.
 
-235a 96
+235a 134
 
 Obligaziun da motivaziun
 
@@ -3706,37 +3742,52 @@ La motivaziun da la sentenzia sa drizza tenor las disposiziuns che valan per la 
 districtuala.
 B.
 Art.
+1
 
 Recurs d'avertura da dretg
 236
 
 Procedura
 
-97 Cunter decisiuns dal president da la dretgira districtuala en chaussas d'avertura da dretg po vegnir fatg recurs tar la
-giunta da la dretgira chantunala entaifer 10 dis dapi la communicaziun en scrit.
-1
+135 Cunter decisiuns dal president da la dretgira districtuala en chaussas d'avertura da dretg po vegnir fatg recurs tar la
 
-2 Il president da la dretgira chantunala n'entra betg en recurs retardads u evidentamain nunmotivads u als refusa senza
+dretgira chantunala entaifer 10 dis dapi la communicaziun en scrit.
+2
 
-ulteriura procedura.
+136 Il parsura n'entra betg en recurs retardads u evidentamain nunmotivads u als refusa senza ulteriura procedura.
+
 3 Per la procedura valan dal rest las disposiziuns dals artitgels 232 ss. da questa lescha confurm al senn.
 4 Ils custs giudizials vegnan calculads tenor la tariffa da taxas tar la lescha federala davart scussiun e concurs.
 
 C.
 Art.
+1
 
 Recurs cunter disposiziuns presidialas
 237
 
 Premissas e procedura
 
-1 Cunter disposiziuns presidialas processualdirectivas e preventivas po vegnir fatg recurs entaifer 20 dis tar la giunta da
+137 Cunter disposiziuns presidialas processualdirectivas e preventivas po vegnir fatg recurs entaifer 20 dis tar la
 
-la dretgira respectiva, uschenavant che questa lescha na fixescha nagut auter. Il substitut dal president da la dretgira po
-conceder in effect suspensiv al recurs.
+chombra respectiva, uschenavant che questa lescha na fixescha nagut auter. Il substitut dal parsura po conceder in
+effect suspensiv al recurs.
 2 La cuntrapartida survegn la pussaivladad da prender posiziun.
-3 Cur ch'il recurs vegn tractà, prenda il president da la dretgira recusaziun.
+3
+
+138 Cur ch'il recurs vegn tractà, prenda il parsura recusaziun.
+
 4 Il recurs vegn liquidà tras ina sentenzia accessorica.
+
+D.
+Art.
+
+Recurs pervia da snegaziun da dretg e pervia da retardada da dretg 139)
+237a 140
+
+Cumpetenza
+
+Cunter la snegaziun da dretg u cunter la retardada da dretg po vegnir fatg recurs tar la dretgira chantunala.
 
 3.
 Art.
@@ -3782,6 +3833,7 @@ Cumposiziun da la dretgira, inadmissibladad da novs meds da cumprova
 
 fatg part da l'emprim giudicament, er sch'els n'èn betg pli en uffizi. Presidiar presidiescha dentant il president da la
 dretgira en uffizi u ses substitut.
+
 2 Novs meds da cumprova n'èn betg admissibels.
 
 Art.
@@ -3791,9 +3843,11 @@ Art.
 Preschientscha da las partidas, decisiun, meds legals
 
 1 Excepziunalmain po la dretgira citar las partidas per laschar motivar a bucca lur dumondas.
-2 La dretgira decida l'emprim, sche l'interpretaziun po vegnir admessa. Cunter ina decisiun refusanta da l'emprima
+2
 
-instanza po vegnir fatg recurs tar la giunta da la dretgira chantunala.
+141 La dretgira decida l'emprim, sche l'interpretaziun po vegnir admessa. Cunter ina decisiun refusanta da l'emprima
+
+instanza po vegnir fatg recurs tar la dretgira chantunala.
 3 Sche la dumonda d'admissiun vegn affirmada, decida la dretgira, en tge senn che la dumonda d'interpretaziun duai
 
 vegnir acceptada.
@@ -3861,19 +3915,19 @@ diever da quel.
 
 fatga dependenta entaifer 6 mais suenter ch'il crim u ch'il delict è vegnì enconuschent a l'accusader da revisiun.
 Art.
+1
 
 247
 
 Cumpetenza, pretensiuns formalas
 
-1 La dumonda sto vegnir inoltrada en scrit al president da quella dretgira che ha pronunzià la sentenzia. En cas
+142 La dumonda sto vegnir inoltrada en scrit al president da quella dretgira che ha pronunzià la sentenzia. En cas
 
-recurribels sto la dumonda – sche quella è vegnida giuditgada dad omaduas instanzas – vegnir inoltrada al president da
-la segunda instanza; en tut ils ulteriurs cas sto quella vegnir inoltrada al president da l'emprima instanza. Ella sto
+recurribels sto la dumonda – sche quella è vegnida giuditgada dad omaduas instanzas – vegnir inoltrada al parsura da la
+segunda instanza; en tut ils ulteriurs cas sto quella vegnir inoltrada al president da l'emprima instanza. Ella sto
 cuntegnair las propostas da midada sco er ina indicaziun speziala dals motivs da revisiun che vegnan fatgs valair.
 2 Documents ston sche pussaivel vegnir agiuntads, autras cumprovas ston vegnir inditgadas spezialmain.
 3 Sch'i vegnan appelladas perditgas, sto vegnir inditgà il tema d'interrogaziun sco en la procedura ordinaria.
-
 4 La dumonda da revisiun n'ha betg in effect suspensiv. Per quel basegni ina disposiziun presidiala.
 
 Art.
@@ -3886,28 +3940,29 @@ Il president trametta la dumonda a la cuntrapartida per laschar prender posiziun
 correspundenza è finida, retschertga el – sco en la procedura ordinaria – las cumprovas appelladas e fixescha alura ina
 tractativa giudiziala.
 Art.
+2
 
 249
 
 Decisiun davart l'entrada, meds legals
 
-1 La dretgira decida l'emprim, sch'i duai vegnir entrà en la dumonda da revisiun. Cunter ina decisiun refusanta da
+143 La dretgira decida l'emprim, sch'i duai vegnir entrà en la dumonda da revisiun. Cunter ina decisiun refusanta da
 
-l'emprima instanza po vegnir fatg recurs tar la giunta da la dretgira chantunala.
+l'emprima instanza po vegnir fatg recurs tar la dretgira chantunala.
 2 Sche la dretgira entra en la dumonda da revisiun, decida ella sin basa da las novas e da las veglias cumprovas, sche la
 
 sentenzia anteriura possia vegnir confermada ubain sche e co ch'ella stoppia vegnir midada. En cas da basegn po la
 dretgira fixar ina segunda tractativa.
 Art.
 
-250
+250 144
 
 Revisiun durant in'appellaziun pendenta respectivamain durant in recurs pendent
 
-Durant in'appellaziun pendenta respectivamain durant in recurs pendent sto la dumonda da revisiun vegnir fatga tar il
-president da la segunda instanza. La segunda instanza liquidescha questa dumonda da revisiun avant che tractar
-l'appellaziun u il recurs, e quai senza refusar la chaussa dispitaivla a l'emprima instanza. Er per quest cas valan dal rest
-las disposiziuns dals artitgels 247 e 248 da questa lescha.
+Durant in'appellaziun pendenta u durant in recurs pendent sto la dumonda da revisiun vegnir fatga tar il parsura da la
+segunda instanza. La segunda instanza liquidescha questa dumonda da revisiun avant che tractar l'appellaziun u il
+recurs, e quai senza refusar la chaussa dispitaivla a l'emprima instanza. Er per quest cas valan dal rest las disposiziuns
+dals artitgels 247 e 248 da questa lescha.
 Art.
 
 251
@@ -3930,7 +3985,7 @@ Executabilitad
 immediatamain a partir da l'entrada en vigur legala.
 2
 
-98 Il medem vala concernent enclegientschas giudizialas, concernent la renconuschientscha dal plant sco er
+145 Il medem vala concernent enclegientschas giudizialas, concernent la renconuschientscha dal plant sco er
 
 concernent sentenzias da cumpromiss executablas tenor il concordat davart la giurisdicziun da cumpromiss.
 Art.
@@ -3940,7 +3995,7 @@ Art.
 Sentenzias sin prestaziuns finanzialas
 
 Sche la sentenzia prevesa in pajament u ina prestaziun da garanzia, po ella vegnir exequida tenor la lescha federala
-davart scussiun e concurs 99 .
+davart scussiun e concurs 146 .
 Art.
 
 254
@@ -3966,7 +4021,7 @@ Intimaziun a l'execuziun
 
 Uschenavant che la sentenzia na fixescha betg in termin posteriur per l'execuziun, intimescha l'uffizi cirquital appellà il
 sentenzià – relaschond in cumond uffizial e smanatschond l'execuziun tras la polizia e las consequenzas penalas da
-l'artitgel 292 dal cudesch penal 100 – d'ademplir las pretensiuns da la sentenzia entaifer in termin peremtoric che sto
+l'artitgel 292 dal cudesch penal 147 – d'ademplir las pretensiuns da la sentenzia entaifer in termin peremtoric che sto
 vegnir fixà uschè curt sco pussaivel.
 Art.
 
@@ -3983,8 +4038,8 @@ Art.
 Execuziun
 
 Sch'il cumond uffizial na vegn betg suandà entaifer il termin fixà, procura l'uffizi cirquital immediatamain per l'execuziun,
-
 e quai:
+
 1.
 
 tras l'installaziun uffiziala sfurzada en il possess en cas da bains immobigliars, da bains movibels e da dretgs reals;
@@ -4032,7 +4087,7 @@ Art.
 Adossament dals custs, consequenzas da la renitenza
 
 En tut ils cas numnads en ils artitgels 258 e 259 da questa lescha adossescha l'autoritad executiva ils custs giudizials ed
-extragiudizials al renitent e surdat quel al derschader penal sin basa da l'artitgel 292 dal cudesch penal 101 .
+extragiudizials al renitent e surdat quel al derschader penal sin basa da l'artitgel 292 dal cudesch penal 148 .
 Art.
 
 261
@@ -4047,7 +4102,7 @@ extrachantunala cumpetenta attesta la vigur legala e l'executabilitad da la sent
 saja betg vegnida citada correctamain u ch'ella n'haja betg gì ina represchentanza legala.
 Art.
 
-262 102
+262 149
 
 Sentenzias da l'exteriur
 
@@ -4057,13 +4112,13 @@ Sentenzias da l'exteriur
 procedura da cumond.
 Art.
 
-263 103
+263 150
 
 Meds legals
 
-Cunter decisiuns davart l'executabilitad u davart l'execuziun d'ina sentenzia po vegnir fatg recurs tar il president da la
-dretgira chantunala entaifer 10 dis dapi la communicaziun, uschenavant che disposiziuns da contracts internaziunals u
-dal dretg federal n'han betg la precedenza.
+Cunter decisiuns davart l'executabilitad u davart l'execuziun d'ina sentenzia po vegnir fatg recurs tar il derschader singul
+a la dretgira chantunala entaifer 10 dis dapi la communicaziun, uschenavant che disposiziuns da contracts internaziunals
+u dal dretg federal n'han betg la precedenza.
 VII.
 
 Tariffa da custs, contabilitad e disposiziuns transitoricas
@@ -4076,15 +4131,15 @@ Tariffa da custs e disposiziuns davart la contabilitad
 
 1 Il cussegl grond è cumpetent per relaschar ina tariffa da custs tar questa lescha e disposiziuns davart la
 
-contabilitad 104 .
+contabilitad 151 .
 2
 
-105 Sch'i vegn desistì d'ina sentenzia ch'è motivada cumplettamain (art. 121 al. 2 fin 4), vegn la taxa reducida
+152 Sch'i vegn desistì d'ina sentenzia ch'è motivada cumplettamain (art. 121 al. 2 fin 4), vegn la taxa reducida
 
 adequatamain.
 Art.
 
-265 106
+265 153
 
 Art.
 
@@ -4092,10 +4147,11 @@ Art.
 
 Entrada en vigur, aboliziun dal dretg vertent
 
-1 Suenter ch'il pievel ha acceptà questa lescha, fixescha la regenza la data da l'entrada en vigur 107 .
+1 Suenter ch'il pievel ha acceptà questa lescha, fixescha la regenza la data da l'entrada en vigur 154 .
+
 2 Cun questa data vegnan abolids ils relaschs che cuntradin a questa lescha, spezialmain la procedura civila dals 20 da
 
-zercladur 1954 108 .
+zercladur 1954 155 .
 3 Sche relaschs vertents renvieschan a disposiziuns che vegnan abolidas tras questa lescha u tras ses relaschs
 
 d'adattaziun e tras ses relaschs executivs, vegnan applitgadas las disposiziuns correspundentas da questa lescha u da
@@ -4131,12 +4187,15 @@ Las novas disposiziuns davart la giurisdicziun gratuita vegnan applitgadas mo pe
 pendentas suenter che questa lescha è entrada en vigur.
 
 Art.
+1
 
-267a 109
+267a 156
 
 Disposiziuns transitoricas tar la revisiun parziala dals 31 d'avust 2006
 
-1 ...
+157 Las disposiziuns da la revisiun parziala dals 31 d'avust 2006 davart la cumpetenza da la dretgira chantunala
+
+vegnan applitgadas er per proceduras ch'èn pendentas il mument da l'entrada en vigur.
 2 Las disposiziuns davart la renunzia a la motivaziun vegnan applitgadas mo per las proceduras che vegnan decididas
 
 suenter l'entrada en vigur da questa revisiun parziala.
@@ -4149,7 +4208,7 @@ Midada da relaschs
 Cun l'entrada en vigur da questa lescha vegnan ils suandants relaschs midads sco suonda:
 1.
 
-Lescha davart la giurisdicziun administrativa en il chantun Grischun (LDA) dals 9 d'avrigl 1967 110
+Lescha davart la giurisdicziun administrativa en il chantun Grischun (LDA) dals 9 d'avrigl 1967 158
 Art. 19 al. 1: Dal settavel di avant Pasca fin e cun il settavel di suenter Pasca, dals 15 da fanadur fin e cun ils 15
 d'avust e dals 18 da december fin e cun ils 2 da schaner èn vacanzas da dretgira. Durant quest temp èn ils
 termins suspendids ed i na dastgan vegnir fatgs nagins acts processuals giudizials.
@@ -4158,1640 +4217,301 @@ Art. 49: cun multa fin a 5 000 francs.
 
 2.
 
-Lescha davart la procedura penala (PP) dals 8 da zercladur 1958 111
+Lescha davart la procedura penala (PP) dals 8 da zercladur 1958 159
 Art. 167 al. 4, ultima frasa: Per persunas basegnusas vegnan applitgadas las disposiziuns da la procedura civila
 davart la giurisdicziun gratuita.
 
 3.
 
-Lescha introductiva tar il cudesch civil svizzer dals 5 da mars 1944 112
+Lescha introductiva tar il cudesch civil svizzer dals 5 da mars 1944 160
 Art. 4 al. 3: Dal rest valan las prescripziuns da la procedura civila davart la procedura summarica confurm al senn.
-Art. 7: Per il plant davart il possess (art. 927, 928 113 ) e per las dumondas da relaschar scumonds concernent
-guauds e pastgiras che n'appartegnan betg al territori communal (art. 699 114 ) valan las prescripziuns da la
+Art. 7: Per il plant davart il possess (art. 927, 928 161 ) e per las dumondas da relaschar scumonds concernent
+guauds e pastgiras che n'appartegnan betg al territori communal (art. 699 162 ) valan las prescripziuns da la
 procedura civila davart la procedura da cumond.
 Art. 13: abolì
 Art. 103 al. 3: Cunter l'ordinaziun da la stimaziun e cunter la nominaziun dals experts po vegnir fatg recurs tenor
 l'artitgel 5 da questa lescha.
 Art. 137 al. 4: Il recurs tenor l'artitgel 5 da questa lescha è pussaivel.
 
-Agiunta
-
-Tabella da concordanza
-versiun nova/versiun veglia
-
-1
-
-=
-
-1
-
-2
-
-=
-
-2
-
-3
-
-=
-
-3
-
-4
-
-=
-
-8
-
-5
-
-=
-
-9
-
-6
-
-=
-
-18
-
-7
-
-=
-
-19
-
-8
-
-=
-
-20
-
-9
-
-=
-
-22
-
-10
-
-=
-
-23
-
-11
-
-=
-
-23
-
-12
-
-=
-
-24
-
-13
-
-=
-
-26
-
-14
-
-=
-
-27
-
-15
-
-=
-
-28
-
-16
-
-=
-
-31
-
-17
-
-=
-
-32
-
-18
-
-=
-
-33
-
-19
-
-=
-
-34
-
-20
-
-=
-
-35
-
-21
-
-=
-
-36
-
-22
-
-=
-
-37
-
-23
-
-=
-
-39
-
-24
-
-=
-
-40
-
-25
-
-=
-
-42
-
-26
-
-=
-
-41
-
-27
-
-=
-
-43
-
-28
-
-=
-
-44
-
-29
-
-=
-
-45
-
-30
-
-=
-
-46
-
-31
-
-=
-
-47
-
-32
-
-=
-
-48
-
-33
-
-=
-
-49
-
-34
-
-=
-
-50
+Agiunta: Tabella da concordanza
 
 versiun nova/versiun veglia
-
-versiun nova/versiun veglia
-
-35
-
-=
-
-66
-
-36
-
-=
-
-—
-
-37
-
-=
-
-51
-
-38
-
-=
-
-52
-
-39
-
-=
-
-53
-
-40
-
-=
-
-54
-
-41
-
-=
-
-55
-
-42
-
-=
-
-56/61
-
-43
-
-=
-
-56/61
-
-44
-
-=
-
-57
-
-45
-
-=
-
-58
-
-46
-
-=
-
-59
-
-47
-
-=
-
-60
-
-48
-
-=
-
-62
-
-49
-
-=
-
-63
-
-50
-
-=
-
-64
-
-51
-
-=
-
-65
-
-52
-
-=
-
-67
-
-53
-
-=
-
-67
-
-54
-
-=
-
-68
-
-55
-
-=
-
-69
-
-56
-
-=
-
-70
-
-57
-
-=
-
-72
-
-58
-
-=
-
-71/73
-
-59
-
-=
-
-74
-
-60
-
-=
-
-75
-
-61
-
-=
-
-76
-
-62
-
-=
-
-77
-
-63
-
-=
-
-78
-
-64
-
-=
-
-79
-
-65
-
-=
-
-79
-
-66
-
-=
-
-80
-
-67
-
-=
-
-81
-
-68
-
-=
-
-81
-
-69
-
-=
-
-82
-
-70
-
-=
-
-83
-
-71
-
-=
-
-84
-
-72
-
-=
-
-85
-
-73
-
-=
-
-86
-
-74
-
-=
-
-87
-
-75
-
-=
-
-88
-
-76
-
-=
-
-89
-
-77
-
-=
-
-90
-
-78
-
-=
-
-91/92
-
-79
-
-=
-
-—
-
-80
-
-=
-
-93/94
-
-81
-
-=
-
-95
-
-82
-
-=
-
-96
-
-83
-
-=
-
-97
-
-84
-
-=
-
-98
-
-85
-
-=
-
-105
-
-86
-
-=
-
-99
-
-87
-
-=
-
-99/100
-
-88
-
-=
-
-101
-
-89
-
-=
-
-102
-
-90
-
-=
-
-103
-
-91
-
-=
-
-—
-
-92
-
-=
-
-104
-
-93
-
-=
-
-105
-
-94
-
-=
-
-—
-
-95
-
-=
-
-106
-
-96
-
-=
-
-107
-
-97
-
-=
-
-108
-
-98
-
-=
-
-122
-
-99
-
-=
-
-110
-
-100
-
-=
-
-111
-
-101
-
-=
-
-112
-
-102
-
-=
-
-113
-
-103
-
-=
-
-114
-
-104
-
-=
-
-115
-
-105
-
-=
-
-117
-
-106
-
-=
-
-118
-
-107
-
-=
-
-119/120
-
-108
-
-=
-
-122/123
-
-109
-
-=
-
-124
-
-110
-
-=
-
-125
-
-111
-
-=
-
-126
-
-112
-
-=
-
-127
-
-113
-
-=
-
-128
-
-114
-
-=
-
-129
-
-115
-
-=
-
-130
-
-116
-
-=
-
-131
-
-117
-
-=
-
-65
-
-118
-
-=
-
-132
-
-119
-
-=
-
-134
-
-120
-
-=
-
-135
-
-121
-
-=
-
-136
-
-122
-
-=
-
-137
-
-123
-
-=
-
-138
-
-124
-
-=
-
-139
-
-125
-
-=
-
-140
-
-126
-
-=
-
-141
-
-127
-
-=
-
-142
-
-128
-
-=
-
-143
-
-129
-
-=
-
-144
-
-130
-
-=
-
-145
-
-131
-
-=
-
-146
-
-132
-
-=
-
-147
-
-133
-
-=
-
-148
-
-134
-
-=
-
-149
-
-135
-
-=
-
-150
-
-136
-
-=
-
-151
-
-137
-
-=
-
-152
-
-138
-
-=
-
-153
-
-139
-
-=
-
-154
-
-140
-
-=
-
-155
-
-141
-
-=
-
-156
-
-142
-
-=
-
-157
-
-143
-
-=
-
-—
-
-144
-
-=
-
-158
-
-145
-
-=
-
-166
-
-146
-
-=
-
-167
-
-147
-
-=
-
-167
-
-148
-
-=
-
-170/171
-
-149
-
-=
-
-176
-
-150
-
-=
-
-168
-
-151
-
-=
-
-169
-
-152
-
-=
-
-172
-
-153
-
-=
-
-174
-
-154
-
-=
-
-175
-
-155
-
-=
-
-175
-
-156
-
-=
-
-178/180
-
-157
-
-=
-
-179
-
-158
-
-=
-
-132/178
-
-159
-
-=
-
-182
-
-160
-
-=
-
-183
-
-161
-
-=
-
-184
-
-162
-
-=
-
-185
-
-163
-
-=
-
-186
-
-164
-
-=
-
-187
-
-165
-
-=
-
-188
-
-166
-
-=
-
-189
-
-167
-
-=
-
-190
-
-168
-
-=
-
-191
-
-169
-
-=
-
-192
-
-170
-
-=
-
-193
-
-171
-
-=
-
-194
-
-172
-
-=
-
-195
-
-173
-
-=
-
-196/197
-
-174
-
-=
-
-196
-
-175
-
-=
-
-196
-
-176
-
-=
-
-—
-
-177
-
-=
-
-200
-
-178
-
-=
-
-201
-
-179
-
-=
-
-202
-
-180
-
-=
-
-203
-
-181
-
-=
-
-205
-
-182
-
-=
-
-205
-
-183
-
-=
-
-207
-
-184
-
-=
-
-208
-
-185
-
-=
-
-209/210
-
-186
-
-=
-
-211
-
-187
-
-=
-
-—
-
-188
-
-=
-
-212
-
-189
-
-=
-
-213
-
-190
-
-=
-
-214
-
-191
-
-=
-
-215
-
-192
-
-=
-
-216
-
-193
-
-=
-
-217
-
-194
-
-=
-
-218
-
-195
-
-=
-
-219
-
-196
-
-=
-
-220
-
-197
-
-=
-
-221
-
-198
-
-=
-
-222
-
-199
-
-=
-
-223
-
-200
-
-=
-
-224
-
-201
-
-=
-
-225/233
-
-202
-
-=
-
-226
-
-203
-
-=
-
-227
-
-204
-
-=
-
-228
-
-205
-
-=
-
-229
-
-206
-
-=
-
-230
-
-207
-
-=
-
-231/232
-
+1=1
+2=2
+3=3
+4=8
+5=9
+6 = 18
+7 = 19
+8 = 20
+9 = 22
+10 = 23
+11 = 23
+12 = 24
+13 = 26
+14 = 27
+15 = 28
+16 = 31
+17 = 32
+18 = 33
+19 = 34
+20 = 35
+21 = 36
+22 = 37
+23 = 39
+24 = 40
+25 = 42
+26 = 41
+27 = 43
+28 = 44
+29 = 45
+30 = 46
+31 = 47
+32 = 48
+33 = 49
+34 = 50
+35 = 66
+36 = –
+
+37 = 51
+38 = 52
+39 = 53
+40 = 54
+41 = 55
+42 = 56/61
+43 = 56/61
+44 = 57
+45 = 58
+46 = 59
+47 = 60
+48 = 62
+49 = 63
+50 = 64
+51 = 65
+52 = 67
+53 = 67
+54 = 68
+55 = 69
+56 = 70
+57 = 72
+58 = 71/73
+59 = 74
+60 = 75
+61 = 76
+62 = 77
+63 = 78
+64 = 79
+65 = 79
+66 = 80
+67 = 81
+68 = 81
+69 = 82
+70 = 83
+71 = 84
+72 = 85
+73 = 86
+
+74 = 87
+75 = 88
+76 = 89
+77 = 90
+78 = 91/92
+79 = –
+80 = 93/94
+81 = 95
+82 = 96
+83 = 97
+84 = 98
+85 = 105
+86 = 99
+87 = 99/100
+88 = 101
+89 = 102
+90 = 103
+91 = –
+92 = 104
+93 = 105
+94 = –
+95 = 106
+96 = 107
+97 = 108
+98 = 122
+99 = 110
+100 = 111
+101 = 112
+102 = 113
+103 = 114
+104 = 115
+105 = 117
+106 = 118
+107 = 119/120
+108 = 122/123
+109 = 124
+110 = 125
+
+111 = 126
+112 = 127
+113 = 128
+114 = 129
+115 = 130
+116 = 131
+117 = 65
+118 = 132
+119 = 134
+120 = 135
+121 = 136
+122 = 137
+123 = 138
+124 = 139
+125 = 140
+126 = 141
+127 = 142
+128 = 143
+129 = 144
+130 = 145
+131 = 146
+132 = 147
+133 = 148
+134 = 149
+135 = 150
+136 = 151
+137 = 152
+138 = 153
+139 = 154
+140 = 155
+141 = 156
+142 = 157
+143 = –
+144 = 158
+145 = 166
+146 = 167
+147 = 167
+
+148 = 170/171
+149 = 176
+150 = 168
+151 = 169
+152 = 172
+153 = 174
+154 = 175
+155 = 175
+156 = 178/180
+157 = 179
+158 = 132/178
+159 = 182
+160 = 183
+161 = 184
+162 = 185
+163 = 186
+164 = 187
+165 = 188
+166 = 189
+167 = 190
+168 = 191
+169 = 192
+170 = 193
+171 = 194
+172 = 195
+173 = 196/197
+174 = 196
+175 = 196
+176 = –
+177 = 200
+178 = 201
+179 = 202
+180 = 203
+181 = 205
+182 = 205
+183 = 207
+184 = 208
+
+185 = 209/210
+186 = 211
+187 = –
+188 = 212
+189 = 213
+190 = 214
+191 = 215
+192 = 216
+193 = 217
+194 = 218
+195 = 219
+196 = 220
+197 = 221
+198 = 222
+199 = 223
+200 = 224
+201 = 225/233
+202 = 226
+203 = 227
+204 = 228
+205 = 229
+206 = 230
+207 = 231/232
 /234
-208
-
-=
-
-235
-
-209
-
-=
-
-237
-
-210
-
-=
-
-238
-
-211
-
-=
-
-239
-
-212
-
-=
-
-240
-
-213
-
-=
-
-241
-
-214
-
-=
-
-242
-
-215
-
-=
-
-243
-
-216
-
-=
-
-244
-
-217
-
-=
-
-245
-
-218
-
-=
-
-246
-
-219
-
-=
-
-247/248
-
-220
-
-=
-
-249
-
-221
-
-=
-
-250
-
-222
-
-=
-
-251
-
-223
-
-=
-
-253
-
-224
-
-=
-
-—
-
-225
-
-=
-
-254
-
-226
-
-=
-
-255
-
-227
-
-=
-
-256
-
-228
-
-=
-
-257
-
-229
-
-=
-
-258
-
-230
-
-=
-
-259
-
-231
-
-=
-
-260
-
-232
-
-=
-
-261
-
-233
-
-=
-
-262
-
-234
-
-=
-
-263
-
-235
-
-=
-
-264
-
-236
-
-=
-
-265
-
-237
-
-=
-
-267
-
-238
-
-=
-
-268
-
-239
-
-=
-
-269
-
-240
-
-=
-
-270
-
-241
-
-=
-
-271
-
-242
-
-=
-
-272
-
-243
-
-=
-
-273
-
-244
-
-=
-
-274
-
-245
-
-=
-
-275
-
-246
-
-=
-
-276
-
-247
-
-=
-
-277
-
-248
-
-=
-
-278
-
-249
-
-=
-
-279
-
-250
-
-=
-
-280
-
-251
-
-=
-
-281
-
-252
-
-=
-
-282
-
-253
-
-=
-
-283
-
-254
-
-=
-
-284
-
-255
-
-=
-
-285
-
-256
-
-=
-
-286
-
-257
-
-=
-
-—
-
-258
-
-=
-
-287
-
-259
-
-=
-
-288
-
-260
-
-=
-
-289
-
-261
-
-=
-
-290
-
-262
-
-=
-
-291
-
-263
-
-=
-
-292
-
-264
-
-=
-
-293
-
-265
-
-=
-
-294
-
-266
-
-=
-
-296
-
-267
-
-=
-
-297
-
-268
-
-=
-
-—
-
+208 = 235
+209 = 237
+210 = 238
+211 = 239
+212 = 240
+213 = 241
+214 = 242
+215 = 243
+216 = 244
+217 = 245
+218 = 246
+219 = 247/248
+220 = 249
+
+221 = 250
+222 = 251
+223 = 253
+224 = –
+225 = 254
+226 = 255
+227 = 256
+228 = 257
+229 = 258
+230 = 259
+231 = 260
+232 = 261
+233 = 262
+234 = 263
+235 = 264
+236 = 265
+237 = 267
+238 = 268
+239 = 269
+240 = 270
+241 = 271
+242 = 272
+243 = 273
+244 = 274
+245 = 275
+246 = 276
+247 = 277
+248 = 278
+249 = 279
+250 = 280
+251 = 281
+252 = 282
+253 = 283
+254 = 284
+255 = 285
+256 = 286
+257 = –
+
+258 = 287
+259 = 288
+260 = 289
+261 = 290
+262 = 291
+263 = 292
+264 = 293
+265 = 294
+266 = 296
+267 = 297
+268 = –
 annotaziun finala
 1
 
@@ -5808,27 +4528,31 @@ versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
 
 4
 
-CS 210
+versiun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4604; entrà en vigur il
+1. da schaner 2008
 
 5
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
+abolì tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4604; entrà en vigur il
+1. da schaner 2008
 
 6
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
+CS 210
 
 7
 
-abolì tenor l'art. 20 da la lescha davart las advocatas ed ils advocats, DG 310.100; entrà en vigur il 1. da fanadur 2006
+versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
 
 8
 
-versiun tenor l'art. 163 cifra 9 lit. c LI tar il CCS, DG 210.100
+versiun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4604; entrà en vigur il
+1. da schaner 2008
 
 9
 
-CS 281.1
+abolì tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4604; entrà en vigur il
+1. da schaner 2008
 
 10
 
@@ -5836,19 +4560,20 @@ versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
 
 11
 
-CS 281.1
+abolì tenor l'art. 20 da la lescha davart las advocatas ed ils advocats, DG 310.100; entrà en vigur il 1. da fanadur 2006
 
 12
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
+versiun tenor l'art. 163 cifra 9 lit. c LItCCS, DG 210.100
 
 13
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
+versiun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4605; entrà en vigur il
+1. da schaner 2008
 
 14
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
+CS 281.1
 
 15
 
@@ -5856,7 +4581,7 @@ versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
 
 16
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
+CS 281.1
 
 17
 
@@ -5872,11 +4597,12 @@ versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
 
 20
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
+versiun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4605; entrà en vigur il
+1. da schaner 2008
 
 21
 
-CS 311.0
+versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
 
 22
 
@@ -5892,37 +4618,39 @@ versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
 
 25
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
+versiun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4605; entrà en vigur il
 
+1. da schaner 2008
 26
 
 versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
 
 27
 
-versiun tenor l'art. 1 cifra 7 da la lescha davart l'adattaziun da leschas a la lescha federala davart il partenadi registrà
-da pèrs da la medema schlattaina, CUL 2006, FUC 4892; entrà en vigur il 1. d'avrigl 2007
+integraziun tenor l'art. 26 cifra 2 da la lescha da linguas, DG 492.100; entrà en vigur il 1. da schaner 2008
 
 28
 
-ussa art. 4 da la lescha davart las advocatas ed ils advocats, DG 310.100
+versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
 
 29
 
-versiun tenor l'art. 1 cifra 7 da la lescha davart l'adattaziun da leschas a la lescha federala davart il partenadi registrà
-da pèrs da la medema schlattaina, CUL 2006, FUC 4892; entrà en vigur il 1. d'avrigl 2007
+versiun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4605; entrà en vigur il
+1. da schaner 2008
 
 30
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
+CS 311.0
 
 31
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
+versiun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4605; entrà en vigur il
+1. da schaner 2008
 
 32
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
+integraziun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4605; entrà en
+vigur il 1. da schaner 2008
 
 33
 
@@ -5946,15 +4674,17 @@ versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
 
 38
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
+versiun tenor l'art. 1 cifra 7 da la lescha davart l'adattaziun da leschas a la lescha federala davart il partenadi registrà
+da pèrs da la medema schlattaina, CUL 2006, FUC 4892; entrà en vigur il 1. d'avrigl 2007
 
 39
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
+ussa art. 4 da la lescha davart las advocatas ed ils advocats, DG 310.100
 
 40
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
+versiun tenor l'art. 1 cifra 7 da la lescha davart l'adattaziun da leschas a la lescha federala davart il partenadi registrà
+da pèrs da la medema schlattaina, CUL 2006, FUC 4892; entrà en vigur il 1. d'avrigl 2007
 
 41
 
@@ -5966,40 +4696,35 @@ versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
 
 43
 
-DG 210.100
+versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
 
 44
 
-versiun tenor l'art. 1 cifra 7 da la lescha davart l'adattaziun da leschas a la lescha federala davart il partenadi registrà
-da pèrs da la medema schlattaina, CUL 2006, FUC 4892; entrà en vigur il 1. d'avrigl 2007
+versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
 
 45
 
-versiun tenor l'art. 1 cifra 7 da la lescha davart l'adattaziun da leschas a la lescha federala davart il partenadi registrà
-da pèrs da la medema schlattaina, CUL 2006, FUC 4893; entrà en vigur il 1. d'avrigl 2007
+versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
 
 46
 
-integraziun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4606; entrà en
-vigur il 1. d'avrigl 2007
+versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
 
 47
 
-integraziun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4606; entrà en
-vigur il 1. d'avrigl 2007
+versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
 
 48
 
-integraziun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4606; entrà en
-vigur il 1. d'avrigl 2007
+versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
 
 49
 
-DG 210.100
+versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
 
 50
 
-DG 210.100
+versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
 
 51
 
@@ -6007,87 +4732,98 @@ versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
 
 52
 
-CS 281.1
+versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
 
 53
 
-CS 220
+versiun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4605; entrà en vigur il
+1. da schaner 2008
 
 54
 
-CS 281.1
+versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
 
 55
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
+DG 210.100
 
 56
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
+abolì tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4606; entrà en vigur il
+1. da schaner 2008
 
 57
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
+versiun tenor l'art. 1 cifra 7 da la lescha davart l'adattaziun da leschas a la lescha federala davart il partenadi registrà
+da pèrs da la medema schlattaina, CUL 2006, FUC 4892; entrà en vigur il 1. d'avrigl 2007
 
 58
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
+versiun tenor l'art. 1 cifra 7 da la lescha davart l'adattaziun da leschas a la lescha federala davart il partenadi registrà
+da pèrs da la medema schlattaina, CUL 2006, FUC 4893; entrà en vigur il 1. d'avrigl 2007
 
 59
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
+integraziun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4606; entrà en
+vigur il 1. d'avrigl 2007
 
 60
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
+integraziun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4606; entrà en
+vigur il 1. d'avrigl 2007
 
 61
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
+integraziun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4606; entrà en
 
+vigur il 1. d'avrigl 2007
 62
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
+versiun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4606; entrà en vigur il
+1. da schaner 2008
 
 63
 
-DG 320.000
+DG 210.100
 
 64
 
-midà il titel e l'art. 139 tras l'art. 163 cifra 2 LItCCS; DG 210.100
+DG 210.100
 
 65
 
-midà il titel e l'art. 139 tras l'art. 163 cifra 2 LItCCS; DG 210.100
+versiun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4606; entrà en vigur il
+1. da schaner 2008
 
 66
 
-DG 210.100
+versiun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4606; entrà en vigur il
+1. da schaner 2008
 
 67
 
-CS 279
+versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
 
 68
 
-CS 210
+CS 281.1
 
 69
 
-CS 210
+CS 220
 
 70
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
+integraziun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4606; entrà en
+vigur il 1. da schaner 2008
 
 71
 
-CS 210
+CS 281.1
 
 72
 
-CS 311.0
+versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
 
 73
 
@@ -6095,7 +4831,7 @@ versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
 
 74
 
-CS 311.0
+versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
 
 75
 
@@ -6103,164 +4839,392 @@ versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
 
 76
 
-versiun tenor la revisiun tras l'art. 1 cifra 2 da la lescha davart l'adattaziun da leschas a l'art. 6 cifra 1 CEDU ed a l'art.
-98a OG; CUL 1995, 3405
+versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
 
 77
 
-DG 350.000
+versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
 
 78
 
-versiun tenor l'art. 1 cifra 7 da la lescha davart l'adattaziun da leschas a la lescha federala davart il partenadi registrà
-da pèrs da la medema schlattaina, CUL 2006, FUC 4893; entrà en vigur il 1. d'avrigl 2007
+versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
 
 79
 
-DG 210.100
+versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
 
 80
 
-CS 311.0
+DG 320.000
 
 81
 
-versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3313; entrà en vigur il
-1. da schaner 2007
+midà il titel e l'art. 139 tras l'art. 163 cifra 2 LItCCS; DG 210.100
 
 82
 
-CS 311.0
+midà il titel e l'art. 139 tras l'art. 163 cifra 2 LItCCS; DG 210.100
 
 83
+
+DG 210.100
+
+84
+
+CS 279
+
+85
+
+versiun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4606; entrà en vigur il
+1. da schaner 2008
+
+86
+
+versiun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4606; entrà en vigur il
+1. da schaner 2008
+
+87
+
+abolì tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4606; entrà en vigur il
+1. da schaner 2008
+
+88
+
+versiun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4607; entrà en vigur il
+1. da schaner 2008
+
+89
+
+CS 210
+
+90
+
+CS 210
+
+91
+
+versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
+
+92
+
+CS 210
+
+93
+
+CS 311.0
+
+94
+
+versiun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4607; entrà en vigur il
+1. da schaner 2008
+
+95
+
+CS 311.0
+
+96
+
+versiun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4607; entrà en vigur il
+1. da schaner 2008
+
+97
+
+versiun tenor la revisiun tras l'art. 1 cifra 2 da la lescha davart l'adattaziun da leschas a l'art. 6 cifra 1 CEDU ed a l'art.
+98a OG; CUL 1995, 3405
+
+98
+
+DG 350.000
+
+99
 
 versiun tenor l'art. 1 cifra 7 da la lescha davart l'adattaziun da leschas a la lescha federala davart il partenadi registrà
 da pèrs da la medema schlattaina, CUL 2006, FUC 4893; entrà en vigur il 1. d'avrigl 2007
 
-84
+100
+
+DG 210.100
+
+101
+
+versiun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4607; entrà en vigur
+il 1. da schaner 2008
+
+102
+
+versiun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4607; entrà en vigur
+il 1. da schaner 2008
+
+103
+
+versiun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4607; entrà en vigur
+il 1. da schaner 2008
+
+104
 
 CS 311.0
 
-85
+105
+
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3313; entrà en vigur
+il 1. da schaner 2007
+
+106
+
+versiun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4607; entrà en vigur
+il 1. da schaner 2008
+
+107
 
 CS 311.0
 
-86
+108
+
+versiun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4607; entrà en vigur
+il 1. da schaner 2008
+
+109
+
+versiun tenor l'art. 1 cifra 7 da la lescha davart l'adattaziun da leschas a la lescha federala davart il partenadi registrà
+da pèrs da la medema schlattaina, CUL 2006, FUC 4893; entrà en vigur il 1. d'avrigl 2007
+
+110
 
 CS 311.0
 
-87
+111
 
 CS 311.0
 
-88
+112
+
+CS 311.0
+
+113
+
+CS 311.0
+
+114
 
 integraziun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
 
-89
+115
 
-DG 310.000
+versiun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4608; entrà en vigur
+il 1. da schaner 2008
 
-90
+116
 
-CS 311.0
+DG 173.000
 
-91
-
-CS 311.0
-
-92
+117
 
 CS 311.0
 
-93
+118
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
+CS 311.0
 
-94
+119
 
-versiun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4608; entrà en vigur il
-1. d'avrigl 2007
+CS 311.0
 
-95
+120
+
+versiun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4608; entrà en vigur
+il 1. da schaner 2008
+
+121
+
+versiun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4608; entrà en vigur
+il 1. d'avrigl 2007
+
+122
+
+versiun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4608; entrà en vigur
+il 1. da schaner 2008
+
+123
+
+versiun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4608; entrà en vigur
+il 1. da schaner 2008
+
+124
+
+versiun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4608; entrà en vigur
+il 1. da schaner 2008
+
+125
+
+versiun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4608; entrà en vigur
+il 1. da schaner 2008
+
+126
+
+versiun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4608; entrà en vigur
+il 1. da schaner 2008
+
+127
+
+abolì tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4609; entrà en vigur il
+1. da schaner 2008
+
+128
 
 integraziun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
 
-96
+129
+
+versiun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4609; entrà en vigur
+il 1. da schaner 2008
+
+130
+
+versiun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4609; entrà en vigur
+
+il 1. da schaner 2008
+131
+
+versiun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4609; entrà en vigur
+il 1. da schaner 2008
+
+132
+
+versiun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4609; entrà en vigur
+il 1. da schaner 2008
+
+133
+
+versiun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4609; entrà en vigur
+il 1. da schaner 2008
+
+134
 
 integraziun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4609; entrà en
 vigur il 1. d'avrigl 2007
 
-97
+135
+
+versiun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4609; entrà en vigur
+il 1. da schaner 2008
+
+136
+
+versiun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4609; entrà en vigur
+il 1. da schaner 2008
+
+137
+
+versiun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4609; entrà en vigur
+il 1. da schaner 2008
+
+138
+
+versiun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4610; entrà en vigur
+il 1. da schaner 2008
+
+139
+
+integraziun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4610; entrà en
+vigur il 1. da schaner 2008
+
+140
+
+integraziun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4610; entrà en
+vigur il 1. da schaner 2008
+
+141
+
+versiun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4610; entrà en vigur
+il 1. da schaner 2008
+
+142
+
+versiun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4610; entrà en vigur
+il 1. da schaner 2008
+
+143
+
+versiun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4610; entrà en vigur
+il 1. da schaner 2008
+
+144
+
+versiun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4610; entrà en vigur
+il 1. da schaner 2008
+
+145
 
 versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
 
-98
-
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
-
-99
+146
 
 CS 281.1
 
-100
+147
 
 CS 311.0
 
-101
+148
 
 CS 311.0
 
-102
+149
 
 versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
 
-103
+150
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
+versiun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4610; entrà en vigur
+il 1. da schaner 2008
 
-104
+151
 
 DG 320.070
 
-105
+152
 
 integraziun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4611; entrà en
 vigur il 1. d'avrigl 2007
 
-106
+153
 
 abolì tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 1a
 
-107
+154
 
 messa en vigur cun CR dals 9 da december 1985 per il 1. da schaner 1986
 
-108
+155
 
 vDG 505
 
-109
+156
 
 integraziun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4611; entrà en
-vigur il 1. d'avrigl 2007 (l'al. 1 entra en vigur pir il 1. da schaner 2008)
+vigur il 1. d'avrigl 2007
 
-110
+157
+
+versiun tenor la cifra 6 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4611; entrà en vigur
+il 1. da schaner 2008
+
+158
 
 DG 370.100
 
-111
+159
 
 DG 350.000
 
-112
+160
 
 DG 210.100
 
-113
+161
 
 CS 210
 
-114
+162
 
 CS 210
