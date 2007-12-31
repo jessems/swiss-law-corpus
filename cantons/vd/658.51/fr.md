@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "658.51"
 title: "LOI d'application de la législation fédérale sur la taxe d'exemption de l'obligation de servir"
 lang: "fr"
-version: "1999-01-15"
-source: "https://www.lexfind.ch/tolv/92678/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/92692/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18498"
 format: "pdf"
 ---
 
-Adopté le 10.11.1998, entrée en vigueur le 15.01.1999 - Etat au 01.04.2004 (en vigueur)
+Adopté le 10.11.1998, entrée en vigueur le 15.01.1999 - Etat au 01.01.2008 (en vigueur)
 
 LOI
 658.51
@@ -106,10 +106,10 @@ Réclamation
 Une réclamation contre une décision de taxation est à adresser au Service de la sécurité civile et militaire, bureau de la
 taxe d'exemption de l'obligation de servir dans les 30 jours suivant sa notification.
 Art. 10
-Recours
+Recours 1
 1
 Les décisions sur réclamation rendues par le Service de la sécurité civile et militaire, bureau de la taxe d'exemption de
-l'obligation de servir, peuvent faire l'objet d'un recours au Tribunal administratif.
+l'obligation de servir, peuvent faire l'objet d'un recours à la Cour de droit administratif et public.
 2
 
 Le recours s'exerce par acte écrit et motivé, adressé à l'autorité de recours ou à l'autorité qui a pris la décision attaquée
@@ -120,8 +120,8 @@ Dans la procédure de recours, l'autorité de recours a les mêmes compétences 
 de taxation.
 4
 
-Dans son arrêt, le Tribunal administratif peut aller au-delà des conclusions des parties, à l'avantage ou au détriment de
-celles-ci.
+Dans son arrêt, la Cour de droit administratif et public peut aller au-delà des conclusions des parties, à l'avantage ou au
+détriment de celles-ci.
 Art. 11
 Rappels et infractions
 1
@@ -159,70 +159,96 @@ Art. 14
 
 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2,
 de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
-Entrée en vigueur: 15.01.1999.
+Entrée en vigueur : 15.01.1999.
+
+Tableau des modifications ( LVLTEO )
 
 658.51
 
-Historique des modifications (LVLTEO)
-
 en vigueur
-Etat au 01.04.2004
-
-lien vers arborescence systématique
-actes liés
+Etat au 01.01.2008
 
 Loi d'application de la législation fédérale sur la taxe d'exemption de
 l'obligation de servir (LVLTEO)
-lien vers acte en vigueur
-
 du 10.11.1998
 
 (RA/FAO 1998 426)
 
-(RA/FAO 1998 426)
-
-Entrée en vigueur le 15.01.1999
-
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 26.10.1998 pm 3095
 
+1er débat :
 26.10.1998 pm 3105, 3106
 
+2ème débat :
 10.11.1998 am 4023
 
 658.51-01
-lien vers version 1
 
+modif. en
+
+(RA/FAO 29.06.2007)
+
+ev le 15.01.1999
+
+(RA/FAO 1998 426)
+
+ev le 01.01.2008
+
+(RA/FAO 21.08.2007)
+
+bloc le 12.06.2007
+Actes liés
 Art.
 10
 
 Alinéa(s)
 1,4
 
-modif. en bloc le 12.06.2007
+658.51-02
 
+En vigueur le
+
+modif. en
+
+Etat
 Modification
-
-(RA/FAO 29.06.2007)
-lien vers texte FAO
-
-lien vers article
-
-ev le 01.01.2008
-
-(RA/FAO 21.08.2007)
-lien vers texte FAO
 
 historique article
 
-658.51
+(RA/FAO 11.11.2008)
+
+bloc le 28.10.2008
+Actes liés
+Art.
+9
+10
+10
+
+Alinéa(s)
+1
+1
+2-4
+
+En vigueur le
+Inconnue
+Inconnue
+Inconnue
+
+Etat
+Modification
+Modification
+Abrogation
+
+historique article
+historique article
+historique article
 
 Tableau des commentaires (LVLTEO)
+
+658.51
+
+en vigueur
 
 lien vers acte en vigueur
 
@@ -230,37 +256,35 @@ Loi d'application de la législation fédérale sur la taxe d'exemption de
 l'obligation de servir (LVLTEO)
 du 10.11.1998
 Préambule
-Comm. A :
-Comm. B :
+Comm. A : Loi fédérale du 12.06.1959 sur la taxe d'exemption de l'obligation de servir (RS 661)
+Comm. B : Loi fédérale du 06.10.1995 sur le service civil (RS 824.0)
 
 Art. 5
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 12.06.1959 sur la taxe d'exemption de l'obligation de servir (RS 661)
 
 Art. 7
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 12.06.1959 sur la taxe d'exemption de l'obligation de servir (RS 661)
 
 Art. 8
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 12.06.1959 sur la taxe d'exemption de l'obligation de servir (RS 661)
 
 Art. 11
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 12.06.1959 sur la taxe d'exemption de l'obligation de servir (RS 661)
 
 Art. 12
 
 lien vers article
 
-Comm. A :
-
-en vigueur
+Comm. A : Loi fédérale du 12.06.1959 sur la taxe d'exemption de l'obligation de servir (RS 661)
