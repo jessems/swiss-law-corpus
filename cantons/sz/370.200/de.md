@@ -1,66 +1,75 @@
 ---
 jurisdiction: "SZ"
 number: "370.200"
-title: "Gesetz betreffend die Einführung des Bundesgesetzes über die Familienzulagen für landwirtschaftliche Arbeitnehmer und Bergbauern"
+title: "Einführungsgesetz zum Bundesgesetz über die Familienzulagen in der Landwirtschaft"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/84763/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/84765/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17187"
 format: "pdf"
 ---
 
 370.200
-Gesetz betreffend die Einführung des Bundesgesetzes über die Familienzulagen
-1
-für landwirtschaftliche Arbeitnehmer und Bergbauern
-(Vom 8. April 1953)
-
-2
+Einführungsgesetz zum Bundesgesetz über die Familienzulagen in der Landwirtschaft 1
+(Vom 28. März 2007) 2
 
 Der Kantonsrat des Kantons Schwyz,
-in Ausführung des Bundesgesetzes über die Familienzulagen für landwirtschaftliche Arbeitnehmer und Bergbauern vom 20. Juni 1952,
+gestützt auf das Bundesgesetz über die Familienzulagen in der Landwirtschaft
+(FLG) vom 20. Juni 1952,3 nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
 §1
-Der Vollzug des Bundesgesetzes vom 20. Juni 1952 über die Familienzulagen
-für landwirtschaftliche Arbeitnehmer und Bergbauern wird der Ausgleichskasse
-für die Alters- und Hinterlassenenversicherung übertragen.
+Der Vollzug des Bundesgesetzes vom 20. Juni 1952 über die Familienzulagen in
+der Landwirtschaft wird der Ausgleichskasse übertragen.
 §2
-Die Vorschriften des kantonalen Einführungsgesetzes vom 16. September 1947
-über die Alters- und Hinterlassenenversicherung und der dazu gehörenden Vollziehungsverordnung sind sinngemäss anzuwenden.
+Die Vorschriften des kantonalen Einführungsgesetzes zu den Bundesgesetzen
+über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung vom 24. März 19944 sind sinngemäss anzuwenden.
 §3
-
-3
-
 Die Beitragsleistung an den Bund für die Familienzulagen trägt der Kanton.
 §4
-
-4
-
-Gegen Verfügungen der Ausgleichskasse kann innert 30 Tagen seit Zustellung
+Gegen die Verfügungen der Ausgleichskasse kann innert 30 Tagen seit der
+Zustellung Einsprache erhoben werden.
+2
+Gegen den Einspracheentscheid kann innert 30 Tagen seit der Zustellung
 Beschwerde beim Verwaltungsgericht erhoben werden.
-§5
-1
-
-Dieses Gesetz wird der Volksabstimmung unterbreitet. Nach Annahme durch
-5
-das Volk tritt es rückwirkend auf den 1. Januar 1953 in Kraft.
-2
-Der Regierungsrat ist mit dem Vollzug beauftragt.
-
-1
-
-GS 13-462 mit Änderungen vom 6. Juni 1974 (GS 16-479) und vom 7. Februar 2001 (Finanzausgleichsgesetz, Abl 2001 281).
-2
-Angenommen in der Volksabstimmung vom 31. Mai 1953 mit 4903 Ja gegen 3092 Nein (Abl
-1953 412).
 3
-Fassung vom 7. Februar 2001.
-4
-Fassung vom 6. Juni 1974.
-5
-Änderung vom 7. Februar 2001 am 1. Januar 2002 in Kraft getreten (Abl 2001 970).
+Im Übrigen gelten die Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) vom 6. Oktober 2000.5
+1
 
-SRSZ 31.1.2002
+§5
+Der Kantonsrat ist befugt, dieses Gesetz unter Vorbehalt des fakultativen Referendums den jeweiligen Änderungen des Bundesrechts anzupassen.
+§6
+Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz betreffend die Einführung
+des Bundesgesetzes über die Familienzulagen für landwirtschaftliche Arbeitnehmer und Bergbauern vom 8. April 19536 aufgehoben.
+SRSSZ 1.2.2008
 
 1
+
+370.200
+§7
+Dieses Gesetz wird der Volksabstimmung unterbreitet.
+Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+3
+Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
+des Inkrafttretens.7
+1
+2
+
+1
+
+GS 21-123.
+Angenommen in der Volksabstimmung vom 17. Juni 2007 mit 21636 Ja gegen 8124 Nein (Abl
+2007 1087).
+3
+SR 836.1.
+4
+SRSZ 362.100.
+5
+SR 830.1.
+6
+GS 13-462.
+7
+1. Januar 2008 (Abl 2007 2190).
+2
+
+2
