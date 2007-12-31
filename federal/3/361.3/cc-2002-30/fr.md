@@ -4,8 +4,8 @@ sr: "361.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/30"
 title: "Ordonnance du 21 novembre 2001 sur le traitement des données signalétiques biométriques"
 lang: "fr"
-version: "2006-05-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/30/20060529/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-30-20060529-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/30/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-30-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,12 +14,11 @@ sur le traitement des données signalétiques
 
 361.3
 
-du 21 novembre 2001 (Etat le 23 mai 2006)
+du 21 novembre 2001 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
-vu l’art. 351septies, al. 3, du code pénal1,
-vu l’art. 22c, al. 3, de la loi fédérale du 26 mars 1931 sur le séjour et l’établissement
-des étrangers2,
+vu l’art. 351septies, al. 3, du code pénal (CP)1,
+vu l’art. 102 de la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)2,3
 arrête:
 
 Section 1
@@ -75,6 +74,9 @@ RO 2002 171
 RS 311.0
 2
 RS 142.20
+3
+Nouvelle teneur selon le ch. I 3 de l’O du 24 oct. 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 5627).
 
 1
 
@@ -113,20 +115,20 @@ Autorités concernées
 Les autorités suivantes peuvent faire comparer par le service chargé de la gestion
 d’AFIS des empreintes digitales, des empreintes palmaires et des traces relevées sur
 les lieux de délits:
-a. 3 les services de l’office compétents pour la Police judicaire fédérale et la correspondance Interpol, et pour la coopération avec l’Office européen de police (Europol);
-b.4 les services de l’Office fédéral des migrations (ODM) compétents pour
+a. 4 les services de l’office compétents pour la Police judicaire fédérale et la correspondance Interpol, et pour la coopération avec l’Office européen de police (Europol);
+b.5 les services de l’Office fédéral des migrations (ODM) compétents pour
 l’identification des requérants d’asile et des personnes à protéger, et pour
 l’examen des conditions d’entrée et pour les procédures de police des étrangers;
 
-3
 4
 5
+6
 
 2
 
 c.
 
-...5
+...6
 
 d.
 
@@ -161,7 +163,7 @@ Art. 5
 Droit d’être renseigné
 
 Le droit d’être renseigné est régi par les art. 8 et 9 de la loi fédérale du 19 juin 1992
-sur la protection des données6. Les demandes de renseignements doivent être adressées par écrit à l’office; la personne requérante doit justifier de son identité.
+sur la protection des données7. Les demandes de renseignements doivent être adressées par écrit à l’office; la personne requérante doit justifier de son identité.
 Art. 6
 
 Obligation de proposer les dossiers aux Archives fédérales
@@ -228,7 +230,7 @@ Personnes concernées
 Sont enregistrées dans AFIS:
 a.
 
-6
+7
 
 les empreintes digitales et palmaires de personnes dont les empreintes ont
 été relevées par des services d’identification suisses ou étrangers, aux fins
@@ -267,11 +269,11 @@ voyage qu’elles présentent;
 3. refusent de justifier de leur identité lors du passage de la frontière ou ne
 sont pas en mesure de le faire;
 4. présentent des pièces justificatives fausses ou falsifiées;
-5.7 entrent en Suisse illégalement.
+5.8 entrent en Suisse illégalement.
 
 Art. 9
 
-Accès de l’ODM8
+Accès de l’ODM9
 
 Les collaborateurs du service de l’ODM compétent en matière d’identification peuvent utiliser AFIS pour imprimer les fiches d’empreintes digitales de requérants
 d’asile.
@@ -284,13 +286,13 @@ Art. 11
 
 Sécurité des données
 
-La sécurité des données est régie par l’art. 20 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données9 et par les recommandations de
+La sécurité des données est régie par l’art. 20 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données10 et par les recommandations de
 l’Unité de stratégie informatique de la Confédération.
 
-7
 8
-
 9
+
+10
 
 4
 
@@ -306,7 +308,7 @@ Traitement des données signalétiques
 
 Section 3
 Traitement des données dans d’autres systèmes d’information
-Art. 1210
+Art. 1211
 1 Le numéro de contrôle du processus, ainsi que les données personnelles correspon-
 
 dantes ou les informations sur le lieux de délits, sont traités dans le système informatisé de gestion et d’indexation de dossiers et de personnes (IPAS) de l’office ou dans
@@ -329,8 +331,8 @@ Communication des données
 l’office fournit les données suivantes:
 a.
 
-10
 11
+12
 
 issues de IPAS:
 1. noms,
@@ -348,9 +350,9 @@ issues de IPAS:
 13. informations sur les photographies et les profils d’ADN disponibles,
 14. informations sur les documents d’identité,
 15. mesures,
-16.11 comparaisons d’empreintes, de traces ou de profils d’ADN avec identification positive déjà effectuées («hits»).
+16.12 comparaisons d’empreintes, de traces ou de profils d’ADN avec identification positive déjà effectuées («hits»).
 
-Nouvelle teneur selon le ch. 7 de l'annexe 3 à l’O du 12 avril 2006 sur le système
+Nouvelle teneur selon le ch. 7 de l’annexe 3 à l’O du 12 avril 2006 sur le système
 d’information central sur la migration, en vigueur depuis le 29 mai 2006 (RS 142.513).
 Introduit par le ch. I de l’O du 10 mars 2006 (RO 2006 957).
 
@@ -360,7 +362,7 @@ Introduit par le ch. I de l’O du 10 mars 2006 (RO 2006 957).
 
 Coordination et prestation de service de la police
 
-b.12 issues du SYMIC:
+b.13 issues du SYMIC:
 1. numéro personnel,
 2. noms,
 3. prénoms,
@@ -374,7 +376,7 @@ b.12 issues du SYMIC:
 étrangers).
 c.
 
-...13
+...14
 
 2 Lorsque des empreintes digitales relevées par des services de police étrangers con-
 
@@ -405,7 +407,7 @@ b.
 
 après le décès de la personne concernée;
 
-c.14
+c.15
 
 au plus tard après 30 ans; si un profil d’ADN a été prélevé sur la personne en
 même temps que les empreintes digitales et si le profil d’ADN est conservé
@@ -413,15 +415,15 @@ plus de 30 ans, les empreintes et le profil d’ADN sont effacés simultanément
 
 2 L’office efface des traces relevées sur les lieux de délits:
 
-12
 13
 14
+15
 
 6
 
-Nouvelle teneur selon le ch. 7 de l'annexe 3 à l’O du 12 avril 2006 sur le système
+Nouvelle teneur selon le ch. 7 de l’annexe 3 à l’O du 12 avril 2006 sur le système
 d’information central sur la migration, en vigueur depuis le 29 mai 2006 (RS 142.513).
-Abrogée par le ch. 7 de l'annexe 3 à l’O du 12 avril 2006 sur le système
+Abrogée par le ch. 7 de l’annexe 3 à l’O du 12 avril 2006 sur le système
 d’information central sur la migration, avec effet au 29 mai 2006 (RS 142.513).
 Nouvelle teneur selon le ch. I de l’O du 10 mars 2006 (RO 2006 957).
 
@@ -491,10 +493,10 @@ Effacement des données dans le domaine de l’asile et des étrangers
 
 1 L’effacement de données de personnes du domaine de l’asile est régi par l’art. 99
 
-de la loi du 26 juin 1998 sur l’asile15.
+de la loi du 26 juin 1998 sur l’asile16.
 2 Les empreintes des deux doigts visées à l’art. 8, let. e, sont effacées après deux ans.
 
-15
+16
 
 RS 142.31
 
@@ -512,14 +514,14 @@ Art. 18
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 1er décembre 1986 concernant le Service d’identification16 est
+L’ordonnance du 1er décembre 1986 concernant le Service d’identification17 est
 abrogée.
 Art. 19
 
 Modification du droit en vigueur
 
 L’ordonnance du 14 janvier 1998 concernant l’entrée et la déclaration d’arrivée des
-étrangers17 est modifiée comme suit:
+étrangers18 est modifiée comme suit:
 Art. 9a
 ...
 Art. 20
@@ -528,11 +530,12 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2002.
 
-16
 17
+18
 
 8
 
 [RO 1986 2346, 1990 1591 ch. I 5 1879, 1992 1618 annexe ch. 6, 1993 1962 art. 36
 ch. 8, 1996 3099, 1998 1562 2337 annexe 3 ch. 3, 2000 1369 art. 30 ch. 1 2949]
-RS 142.211. La modification mentionnée ci-dessous est insérée dans ladite ordonnance
+[RO 1998 194 2613, 1999 467, 2000 187 art. 22 al. 3 1293 1835, 2001 2325, 2002 2045,
+2004 1569 ch. II 2 2575 4813 annexe ch. 3, 2006 923 ch. II 2. RO 2007 5537 art. 39]

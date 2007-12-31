@@ -4,8 +4,8 @@ sr: "361.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/30"
 title: "Ordinanza del 21 novembre 2001 sul trattamento dei dati segnaletici di natura biometrica"
 lang: "it"
-version: "2006-05-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/30/20060529/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-30-20060529-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/30/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-30-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,12 +14,11 @@ sul trattamento dei dati segnaletici
 
 361.3
 
-del 21 novembre 2001 (Stato 23 maggio 2006)
+del 21 novembre 2001 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 351septies capoverso 3 del Codice penale1;
-visto l’articolo 22c capoverso 3 della legge federale del 26 marzo 19312
-concernente la dimora e il domicilio degli stranieri,
+visto l’articolo 102 della legge federale del 16 dicembre 20052 sugli stranieri,3
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -77,6 +76,9 @@ RU 2002 171
 RS 311.0
 2
 RS 142.20
+3
+Nuovo testo giusta il n. I 3 dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5627).
 
 1
 
@@ -110,14 +112,14 @@ Autorità interessate
 
 Possono far confrontare dal servizio incaricato della gestione di AFIS le impronte
 digitali, le impronte palmari e gli indizi rilevati sui luoghi dei reati, le seguenti autorità:
-a.3 i servizi dell’Ufficio competenti per la Polizia giudiziaria federale, per la
+a.4 i servizi dell’Ufficio competenti per la Polizia giudiziaria federale, per la
 corrispondenza Interpol e per la cooperazione con l’Ufficio europeo di polizia (Europol);
-b.4 i servizi dell’Ufficio federale della migrazione (UFM) competenti per
+b.5 i servizi dell’Ufficio federale della migrazione (UFM) competenti per
 l’identificazione dei richiedenti l’asilo e delle persone bisognose di protezione, per l’esame delle condizioni d’entrata e per le procedure di polizia
 degli stranieri;
 c.
 
-...5
+...6
 
 d.
 
@@ -142,13 +144,13 @@ Art. 5
 Diritto d’informazione
 
 Il diritto d’informazione è retto dagli articoli 8 e 9 della legge federale del 19 giugno
-19926 sulla protezione dei dati. La domanda d’informazione è indirizzata per scritto
+19927 sulla protezione dei dati. La domanda d’informazione è indirizzata per scritto
 all’Ufficio; il richiedente deve dimostrare la propria identità.
 
-3
 4
 5
 6
+7
 
 2
 
@@ -260,7 +262,7 @@ Coordinamento e prestazioni di servizio della polizia
 2.
 3.
 4.
-5.7
+5.8
 Art. 9
 
 certifica la sua identità con un documento d’identità o di viaggio falsificato o falso,
@@ -271,7 +273,7 @@ presenta documenti giustificativi falsi o falsificati,
 entra illegalmente in Svizzera.
 Accesso dell’UFM
 
-I collaboratori del servizio dell’UFM8 competenti per l’identificazione possono
+I collaboratori del servizio dell’UFM9 competenti per l’identificazione possono
 utilizzare l’AFIS per stampare le schede delle impronte digitali dei richiedenti
 l’asilo.
 Art. 10
@@ -283,12 +285,12 @@ Art. 11
 
 Sicurezza dei dati
 
-La sicurezza dei dati è retta dall’articolo 20 dell’ordinanza del 14 giugno 19939
+La sicurezza dei dati è retta dall’articolo 20 dell’ordinanza del 14 giugno 199310
 relativa alla legge federale sulla protezione dei dati e dalle raccomandazioni
 dall’Organo di strategia informatica della Confederazione.
 
 Sezione 3: Trattamento dei dati in altri sistemi d’informazione
-Art. 1210
+Art. 1211
 1 Il numero di controllo e i dati personali corrispondenti oppure le informazioni sul
 
 luogo del reato sono trattati nel sistema informatizzato di gestione e indice informatizzato delle persone e dei fascicoli (IPAS) dell’Ufficio e nel Sistema d’informazione centrale sulla migrazione (SIMIC) dell’UFM.
@@ -297,11 +299,11 @@ luogo del reato sono trattati nel sistema informatizzato di gestione e indice in
 agli altri dati personali o relativi agli indizi rilevati sul luogo del reato contenuti
 nell’IPAS o nel SIMIC.
 
-7
 8
-
 9
+
 10
+11
 
 4
 
@@ -310,7 +312,7 @@ La designazione dell’unità amministrativa è stata adattata in applicazione d
 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta
 modificazione è stato tenuto conto in tutto il presente testo.
 RS 235.11
-Nuovo testo giusta il n. 7 dell'all. 3 all'O del 12 apr. 2006 concernente il sistema
+Nuovo testo giusta il n. 7 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema
 d’informazione centrale sulla migrazione, in vigore dal 29 mag. 2006 (RS 142.513).
 
 Trattamento dei dati segnaletici
@@ -343,9 +345,9 @@ dall’IPAS:
 13. informazioni su fotografie e profili DNA disponibili,
 14. informazioni su documenti d’identità,
 15. misure,
-16.11confronti d’impronte, di tracce o di profili del DNA con le identificazioni positive già effettuate («hit»);
+16.12confronti d’impronte, di tracce o di profili del DNA con le identificazioni positive già effettuate («hit»);
 
-b.12 dal SIMIC:
+b.13 dal SIMIC:
 1. numero personale,
 2. cognomi,
 3. nomi,
@@ -358,11 +360,11 @@ b.12 dal SIMIC:
 10. autorità, luogo e data del rilevamento delle impronte digitali (settore
 degli stranieri).
 
-11
 12
+13
 
 Introdotto dal n. I dell’O del 10 mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 957).
-Nuovo testo giusta il n. 7 dell'all. 3 all'O del 12 apr. 2006 concernente il sistema
+Nuovo testo giusta il n. 7 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema
 d’informazione centrale sulla migrazione, in vigore dal 29 mag. 2006 (RS 142.513).
 
 5
@@ -372,7 +374,7 @@ c.
 
 Coordinamento e prestazioni di servizio della polizia
 
-...13
+...14
 
 2 Se le impronte digitali rilevate da servizi di polizia stranieri coincidono con quelle
 
@@ -399,7 +401,7 @@ b.
 
 dopo la morte della persona in oggetto;
 
-c.14 al più tardi dopo 30 anni; se, contemporaneamente al rilevamento delle
+c.15 al più tardi dopo 30 anni; se, contemporaneamente al rilevamento delle
 impronte digitali, per una persona è stato allestito un profilo del DNA e
 quest’ultimo è conservato per più di 30 anni, le impronte digitali e il profilo
 del DNA sono cancellati simultaneamente.
@@ -426,8 +428,8 @@ Domanda di cancellazione dei dati nell’ambito della polizia
 
 persona implicata:
 
-13
 14
+15
 
 6
 
@@ -439,7 +441,7 @@ b.
 
 un anno dopo la sospensione del procedimento;
 
-Abrogata dal n. 7 dell'all. 3 all'O del 12 apr. 2006 concernente il sistema d’informazione
+Abrogata dal n. 7 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema d’informazione
 centrale sulla migrazione, con effetto dal 29 mag. 2006 (RS 142.513).
 Nuovo testo giusta il n. I dell’O del 10 mar. 2006, in vigore dal 1° apr. 2006
 (RU 2006 957).
@@ -482,7 +484,7 @@ Cancellazione dei dati nell’ambito dell’asilo e degli stranieri
 1 La
 
 cancellazione dei dati di persone nell’ambito dell’asilo avviene secondo
-l’articolo 99 della legge del 26 giugno 199815 sull’asilo.
+l’articolo 99 della legge del 26 giugno 199816 sull’asilo.
 
 2 Le impronte di due dita secondo l’articolo 8 lettera e sono cancellate dopo due
 
@@ -493,33 +495,35 @@ Art. 18
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 1° dicembre 198616 sul sevizio d’identificazione è abrogata.
+L’ordinanza del 1° dicembre 198617 sul sevizio d’identificazione è abrogata.
 Art. 19
 
 Modifica del diritto in vigore
 
-L’ordinanza del 14 gennaio 199817 concernente l’entrata e la notificazione degli
+L’ordinanza del 14 gennaio 199818 concernente l’entrata e la notificazione degli
 stranieri è modificata come segue:
 Art. 9a
 ...
-Art. 20
 
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° gennaio 2002.
-15
 16
 17
+18
 
 RS 142.31
 [RU 1986 2346, 1990 1591 I n. 5 1879, 1992 1618 all. n. 6, 1993 1962 art. 36 n. 8,
 1996 3099, 1998 1562 2337 all. 3 n. 3, 2000 1369 art. 30 n. 1 2949]
-RS 142.211. La modificazione qui appresso è inserita nell’O menzionata.
+[RU 1998 194 2613, 1999 465, 2000 187 art. 22 cpv. 3 1293 1835, 2001 2325, 2002
+2045, 2004 1569 II 2 4813 all. n. 3, 2006 923 II 2. RU 2007 5537 art. 39].
 
 7
 
 361.3
-
-8
+Art. 20
 
 Coordinamento e prestazioni di servizio della polizia
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° gennaio 2002.
+
+8
