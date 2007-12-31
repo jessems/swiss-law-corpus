@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.261.1"
 title: "Verordnung für die Wahl der Delegierten der Bernischen Lehrerversicherungskasse"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/116233/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/116248/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21230"
 format: "pdf"
 ---
@@ -414,9 +414,8 @@ Die Amtsdauer der erstmals nach dieser Verordnung gewählten Delegierten und Vor
 beginnt am 1. Februar 2006 und endet am 31. Juli 2010.
 Art. 35
 Änderung eines Erlasses
-Die Verordnung vom 21. Dezember 1994 über die Anstellung der Lehrkräfte (LAV) wird wie folgt geändert:
-[BSG 430.251.0]
-
+Die Verordnung vom 21. Dezember 1994 über die Anstellung der Lehrkräfte (LAV [Aufgehoben durch V
+vom 28. 3. 2007 über die Anstellung der Lehrkräfte, BSG 430.251.0]) wird wie folgt geändert:
 Art. 36
 Inkrafttreten
 Diese Verordnung tritt rückwirkend am 1. Juni 2005 in Kraft.
@@ -425,7 +424,7 @@ Bern, 24. August 2005
 Im Namen des Regierungsrates
 Der Präsident: Annoni
 Der Staatsschreiber: Nuspliger
-Anhang 1 [Fassung vom 1. 11. 2006]
+Anhang 1 [Fassung vom 24. 10. 2007]
 Gemeinde
 
 Wahlkreis
@@ -1298,10 +1297,6 @@ Oberbipp
 
 Oberaargau
 
-Oberönz
-
-Oberaargau
-
 Oberösch
 
 Oberaargau
@@ -2017,7 +2012,10 @@ Seeland
 Anhang 2
 24.8.2005 V
 BAG 05–105, in Kraft am 1. 6. 2005
-Änderung
+Änderungen
 1.11.2006 V
-über die Einteilung der Schuldbetreibungs– und Konkursregionen in Weibelkreise, BAG 06–127 (II.), in
+über die Einteilung der Schuldbetreibungs- und Konkursregionen in Weibelkreise, BAG 06–127 (II.), in
 Kraft am 1. 1. 2007
+24.10.2007 V
+über die Einteilung der Schuldbetreibungs- und Konkursregionen in Weibelkreise, BAG 07–131 (II.), in
+Kraft am 1. 1. 2008
