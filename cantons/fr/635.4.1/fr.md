@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.4.1"
 title: "Gesetz über die Besteuerung der Motorfahrzeuge und Anhänger"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/26566/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/26568/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5797"
 format: "pdf"
 ---
@@ -30,8 +30,11 @@ le canton et empruntant la voie publique.
 faite au lieu de stationnement pour les véhicules utilitaires et de domicile
 pour les autres véhicules.
 Art. 1a
+
 Adaptation du tarif
+
 1 Le Grand Conseil peut adapter le tarif à l’indice moyen annuel des prix à
+
 la consommation, pour autant que cet indice varie d’au moins 5 %.
 2 L’adaptation entre en vigueur au plus tôt le 1er janvier qui suit l’année au
 cours de laquelle l’indice a atteint un niveau suffisant pour justifier une
@@ -63,11 +66,13 @@ véhicule.
 de plaques, l’impôt afférent au second véhicule est de 20 %.
 Art. 5
 Exonération
-1 Les véhicules des entreprises concessionnaires effectuant le transport
+Les véhicules des entreprises concessionnaires effectuant le transport
 public des personnes selon un horaire, de même que les véhicules du
 service du feu sont exonérés de l’impôt.
 2 La Direction dont relève l’impôt sur les véhicules 1) peut exonérer de
 l’impôt, partiellement ou en totalité, les véhicules d’infirmes indigents.
+1
+
 1) Actuellement : Direction de la sécurité et de la justice.
 
 Art. 6
@@ -79,8 +84,11 @@ prorata des jours pendant lesquels les plaques sont en possession du
 détenteur, mais pour trente jours au moins.
 3 L’impôt est prélevé chaque année pour toute la durée de l’année.
 Art. 7
+
 Base d’imposition
+
 1 Les cyclomoteurs, tracteurs agricoles, tracteurs à sellette, machines de
+
 travail et autres machines analogues sont soumis à un impôt uniforme par
 catégorie de véhicules.
 2 Les voitures automobiles, les motocycles et autres engins assimilables,
@@ -107,8 +115,11 @@ le Conseil d’Etat par voie d’ordonnance.
 2 L’Etat facture aux communes une quote-part aux frais de perception
 équivalente à celle de la rétrocession des impôts.
 Art. 9
+
 Mode de paiement
+
 1 L’impôt dû pour les véhicules des catégories 1 à 6 du tarif annexe se paie
+
 en une fois, au début de la période d’imposition ou lors de la délivrance de
 la plaque de contrôle ou du signe distinctif.
 2 L’impôt dû pour les véhicules des catégories 7 à 15 du tarif peut se payer
@@ -161,11 +172,18 @@ Modification du véhicule
 Tout changement apporté à un véhicule imposable, de nature à entraîner
 une modification de la base d’imposition, doit être signalé immédiatement
 au service cantonal compétent.
-Art. 14a Voies de droit
+Art. 14a
+
+Voies de droit
+
 1 Les décisions fixant l’impôt peuvent, dans les trente jours, faire l’objet
+
 d’une réclamation auprès de l’autorité qui a pris la décision attaquée.
-2 Les décisions sur réclamation sont sujettes à recours au Tribunal
-administratif.
+Les décisions sur réclamation sont sujettes à recours au Tribunal
+cantonal.
+
+2
+
 Art. 15
 Disposition pénale
 Celui qui contrevient aux dispositions des articles 13 et 14 de la présente
@@ -315,9 +333,9 @@ charge utile :
 – de
 4201 à
 4400 cm3 862.–
+4600 cm3 888.–
 – de
 4401 à
-4600 cm3 888.–
 – de
 4601 à
 4800 cm3 917.–
