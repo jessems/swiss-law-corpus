@@ -4,8 +4,8 @@ sr: "916.112.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234"
 title: "Verordnung des WBF vom 7. Dezember 1998 über Zollbegünstigungen, Ausbeuteziffern und Standardrezepturen"
 lang: "de"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20070701-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,21 +15,21 @@ Futtermittel und Ölsaaten
 
 916.112.231
 
-vom 7. Dezember 1998 (Stand am 1. Juli 2007)
+vom 7. Dezember 1998 (Stand am 1. Januar 2008)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf Artikel 20 Absatz 6 des Landwirtschaftsgesetzes vom 29. April 19981
-und Artikel 1 Absätze 3 und 4 der Einfuhrverordnung Getreide und Futtermittel vom
-7. Dezember 19982,3
+und Artikel 22b Absätze 3 und 4 der Agrareinfuhrverordnung vom 7. Dezember
+19982,3
 verordnet:
 Art. 1
 
 Zollbegünstigungen
 
-1 Für Waren nach dem Anhang der Einfuhrverordnung Saatgetreide und Futtermittel
+1 Für Waren nach dem Anhang 4a Ziffer 2 der Agrareinfuhrverordnung vom 7. De-
 
-vom 7. Dezember 19984 mit Ursprung in den Freizonen von Hochsavoyen und der
-Landschaft Gex beträgt der Zollansatz 94 Prozent des Normalansatzes.
+zember 1998 mit Ursprung in den Freizonen von Hochsavoyen und der Landschaft
+Gex beträgt der Zollansatz 94 Prozent des Normalzollansatzes.4
 2 Für die Ölsaaten im Anhang 1, die zur Speise-, Futter- oder anderen Ölherstellung
 
 verwendet werden, liegt der Zollansatz der für die anteilsmässige Berechnung massgebenden Ölschrote oder -kuchen 13 Franken je 100 kg unter dem Normalansatz.
@@ -51,11 +51,13 @@ AS 1998 3234
 1
 SR 910.1
 2
-SR 916.112.211
+SR 916.01
 3
-Fassung gemäss Ziff. I der V des EVD vom 9. Juni 2006 (AS 2006 2523).
+Fassung gemäss Ziff. I der V des EVD vom 16. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6261).
 4
-SR 916.112.211
+Fassung gemäss Ziff. I der V des EVD vom 16. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6261).
 5
 Eingefügt durch Ziff. I der V des EVD vom 9. Juni 2006 (AS 2006 2523).
 6
@@ -895,12 +897,11 @@ Bereinigt durch Ziff. II der V des EVD vom 18. Dez. 2002 (AS 2003 131) und I der
 EVD vom 17. März 2006 (AS 2006 1137).
 Bei einem Mindestabsatz unter 15 Prozent ist für die fehlende Menge gemäss Art. 4
 Abs. 1bis der Einfuhrverordnung Getreide und Futtermittel vom 7. Dez. 1998
-(SR 916.112.211) der Ausserkontingentszollansatz für Gerste der Tarif-Nr. 1003.0069
+[AS 2002 4060] der Ausserkontingentszollansatz für Gerste der Tarif-Nr. 1003.0069
 nachzuzahlen.
 Bei einem Mindestabsatz unter 15 Prozent ist für die fehlende Menge gemäss Art. 4
 Abs. 1bis der Einfuhrverordnung Getreide und Futtermittel vom 7. Dez. 1998
-(SR 916.112.211) der Ausserkontingentszollansatz für Hafer der Tarif-Nr. 1004.0039
-nachzuzahlen.
+[AS 2002 4060] der Ausserkontingentszollansatz für Hafer der Tarif-Nr. 1004.0039 nachzuzahlen.
 
 916.112.231
 
@@ -1087,8 +1088,7 @@ zwecken (AusFutterzwecken beuteziffer)
 
 Bei einem Mindestabsatz unter 45 Prozent ist für die fehlende Menge gemäss Art. 4
 Abs. 1bis der Einfuhrverordnung Getreide und Futtermittel vom 7. Dez. 1998
-(SR 916.112.211) der Ausserkontingentszollansatz für Mais der Tarif-Nr. 1005.9029
-nachzuzahlen.
+[AS 2002 4060] der Ausserkontingentszollansatz für Mais der Tarif-Nr. 1005.9029 nachzuzahlen.
 
 9
 
@@ -1175,7 +1175,7 @@ Kleie
 Kartoffelprotein
 Maisgluten
 Sojaschrot
-Rapsschrot oder-kuchen
+Rapsschrot oder -kuchen
 Vormischungen
 Stärke
 
