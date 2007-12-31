@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "20.2512"
 title: "VERORDNUNG über die Familienzulagen"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/87333/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/87335/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17720"
 format: "pdf"
 ---
@@ -12,10 +12,10 @@ format: "pdf"
 20.2512
 VERORDNUNG
 über die Familienzulagen
-(vom 27. September 1989; Stand am 1. Januar 2007)
+(vom 27. September 19891; Stand am 1. Januar 2008)
 
 Der Landrat des Kantons Uri,
-gestützt auf Artikel 37 des Gesetzes vom 4. Juni 1989 über die Familienzulagen 1 ,
+gestützt auf Artikel 37 des Gesetzes vom 4. Juni 1989 über die Familienzulagen2,
 beschliesst:
 1. Abschnitt:
 
@@ -33,7 +33,7 @@ Praxen freier Berufe und Haushalte, in denen Familienangehörige oder Dritte geg
 eine ausserkantonale Kasse anschliessen, wenn:
 a) der Hauptbetrieb der gleichen Familienausgleichskasse angeschlossen
 ist;
-b) die betreffende Kasse Gegenrecht hält und
+b) die betreffende Kasse Gegenrecht hält, und
 c) die Leistungen der Kasse den im Kanton Uri geltenden Mindestansätzen
 entsprechen.
 Artikel 2
@@ -42,6 +42,17 @@ Selbständigerwerbende (Artikel 22 FZG)
 
 Als selbständigerwerbend gilt, wer vorwiegend auf eigene Rechnung arbeitet und überwiegend aus dem Ertrag dieser Tätigkeit den Lebensunterhalt
 für sich und seine Familie bestreitet.
+
+___________
+1
+2
+
+AB vom 6. Oktober 1989
+RB 20.2511
+
+1
+
+20.2512
 Artikel 3
 
 Einkommensgrenze für Selbständigerwerbende
@@ -49,19 +60,8 @@ Einkommensgrenze für Selbständigerwerbende
 
 1 Dem Gesetz unterstehen Selbständigerwerbende, deren AHV-pflichtiges
 
-Einkommen 45 000 Franken im Jahr, zuzüglich 4 000 Franken für jedes zulageberechtigte Kind, nicht übersteigt. 2
-___________
-1
-2
-
-RB 20.2511
-Fassung gemäss LRB vom 13. November 1996, in Kraft seit 1. Januar 1997
-
-1
-
-20.2512
+Einkommen 45 000 Franken im Jahr, zuzüglich 4 000 Franken für jedes zulageberechtigte Kind, nicht übersteigt.3
 2 Das Einkommen selbständigerwerbender, ungetrennt lebender Ehegatten
-
 wird zusammengezählt. Diese Regelung gilt auch, wenn zwischen Ehegatten ein Lohnverhältnis besteht.
 3 Als Grundlage für die Bemessung des AHV-pflichtigen Einkommens gilt
 die rechtskräftige AHV-Beitragsverfügung für das Bezugsjahr. Ist die Veranlagung noch nicht definitiv, gilt provisorisch die letztbekannte rechtskräftige
@@ -74,6 +74,7 @@ Ausnahmen von der Unterstellung
 1 Die Befreiung eines Arbeitgebers von der Unterstellung erfolgt auf Beginn
 
 eines Kalenderjahres.
+
 2 Arbeitgeber, welche die Befreiung begehren, haben der Kasse spätestens
 
 bis Ende April für das folgende Jahr ein Gesuch einzureichen und nachzuweisen, dass sie die gesetzlichen Voraussetzungen erfüllen.
@@ -84,9 +85,11 @@ Lohnanspruch (Artikel 81 FZG)
 1 Lohn ist, was der Arbeitgeber selbst dem Arbeitnehmer für dessen Arbeit
 
 bezahlt, nicht aber ein zulasten eines Dritten gehender Lohnersatz.
+
 2 Freizeitarbeit, auch wenn sie entlöhnt ist, gibt keinen Anspruch auf Kinder-
 
 zulagen.
+
 2. Abschnitt:
 
 Familienzulagen
@@ -95,29 +98,34 @@ Artikel 6
 
 Geburtszulage (Artikel 5 FZG)
 
-1 Die Geburtszulage beträgt 1 000 Franken. 3
+1 Die Geburtszulage beträgt 1 000 Franken.4
 2 Arbeitnehmer und Selbständigerwerbende haben Anspruch auf eine Ge-
 
 burtszulage, wenn sie im Zeitpunkt der Geburt des Kindes dem Gesetz unterstellt sind.
-Artikel 7
-
-Kinderzulage (Artikel 6 FZG)
-
-1 Die Kinderzulage beträgt 190 Franken je Monat. 4
-2 Die Erwerbsunfähigkeit nach Artikel 6 Absatz 4 Buchstabe a des Gesetzes
-
-ist durch ein ärztliches Zeugnis nachzuweisen.
 
 ___________
 3
-4
 
-Fassung gemäss LRB vom 13. November 1996, in Kraft seit 1. Januar 1997
-Fassung gemäss LRB vom 13. November 1996, in Kraft seit 1. Januar 1997
+Fassung gemäss LRB vom 13. November 1996, in Kraft gesetzt auf den 1. Januar 1997
+(AB vom 29. November 1996).
+4
+Fassung gemäss LRB vom 13. November 1996, in Kraft gesetzt auf den 1. Januar 1997
+(AB vom 29. November 1996).
 
 2
 
 20.2512
+Artikel 7
+
+Kinderzulage (Artikel 6 FZG)
+
+1 Die Kinderzulage beträgt 200 Franken je Monat für Kinder bis zum vollen-
+
+deten 16. Altersjahr. Ist das Kind in Ausbildung, beträgt die Kinderzulage ab
+dem vollendeten 16. Altersjahr bis Ende des Monats, in dem es das
+25. Altersjahr vollendet, 250 Franken.5
+2 Die Erwerbsunfähigkeit nach Artikel 6 Absatz 4 Buchstabe a des Gesetzes
+ist durch ein ärztliches Zeugnis nachzuweisen.
 Artikel 8
 
 Kinder in Ausbildung (Artikel 64b FZG)
@@ -147,28 +155,40 @@ der ausländischen Gesetzgebung auch einen Kinderzulagen-Anspruch, entfällt die
 2 Der Arbeitnehmer ist beweispflichtig für die Tatsachen, aus denen er seinen Anspruch ableitet. Können keine von einer amtlichen Stelle beglaubigten Dokumente vorgelegt werden oder bestehen begründete Zweifel an deren Echtheit, dürfen die Zulagen nicht ausgerichtet werden.
 Artikel 10
 
-Berechnung der Kinderzulagen (Artikel 7/161FZG)
+Berechnung der Kinderzulagen (Artikel 7/161 FZG)
 
 1 Für Arbeitnehmer mit betriebsüblicher Arbeitszeit sind die Kinderzulagen
 
 in der Regel nach dem Monatsansatz, für die übrigen Arbeitnehmer nach
 dem Tages- oder Stundenansatz zu berechnen.
-2 Der Monatsansatz gilt für 30 Tage und der Tagesansatz für acht Arbeitsstunden.
-3 Für Heimarbeiter, Akkordanten und Bezüger von Pauschalentschädigungen ist die Arbeitszeit aufgrund der Lohnsumme und der branchenüblichen
+___________
+
+5
+
+Fassung gemäss LRB vom 26. September 2007, in Kraft gesetzt auf den 1. Januar 2008
+(AB vom 5. Oktober 2007).
+
+3
+
+20.2512
+2 Der Monatsansatz gilt für 30 Tage und der Tagesansatz für acht Arbeits-
+
+stunden.
+
+3 Für Heimarbeiter, Akkordanten und Bezüger von Pauschalentschädigun-
+
+gen ist die Arbeitszeit aufgrund der Lohnsumme und der branchenüblichen
 Lohnansätze zu ermitteln. Beträgt diese weniger, mindestens jedoch 40
 Stunden je Monat, so wird eine im Verhältnis zur Normalarbeitszeit herabgesetzte Kinderzulage ausgerichtet.
 4 Alleinerziehende, die einer regelmässigen Erwerbstätigkeit nachgehen, erhalten für das in deren Obhut stehende Kind die vollen Kinderzulagen, sofern ihnen anderweitig keine Kinderzulagen zustehen. Die Erwerbstätigkeit
 gilt als regelmässig, wenn sie mindestens einen Viertel der branchenüblichen Arbeitszeit beansprucht, gleichgültig, ob diese tageweise oder stundenweise geleistet wird.
-3
-
-20.2512
 3. Abschnitt:
 
 Organisation
 
 Artikel 11
 
-Geltendmachung des Anspruches (Artikel 131FZG)
+Geltendmachung des Anspruches (Artikel 131 FZG)
 
 1 Der Anspruch auf Familienzulagen ist geltend zu machen:
 
@@ -182,7 +202,7 @@ kann die Anmeldung vom andern Elternteil oder von derjenigen Person oder
 Institution gemacht werden, welche für das Kind sorgt.
 Artikel 12
 
-Rückvergütung an Arbeitgeber (Artikel 132FZG)
+Rückvergütung an Arbeitgeber (Artikel 132 FZG)
 
 Der Anspruch auf Rückvergütung nach Artikel 13 des Gesetzes besteht
 auch zugunsten der Arbeitgeber für die von ihnen ausbezahlten Familienzulagen.
@@ -195,18 +215,25 @@ Auszahlung und Abrechnung (Artikel 16 FZG)
 nats fällig. Sie sind durch den Arbeitgeber auszurichten und auf der Lohnabrechnung separat aufzuführen.
 2 Der Arbeitgeber hat periodisch mit der Familienausgleichskasse über die
 ausbezahlten Zulagen abzurechnen. Artikel 13 des Gesetzes ist sinngemäss anwendbar.
-3 Die Familienzulagen für Selbständigerwerbende werden durch die zuständige Familienausgleichskasse in der Regel vierteljährlich ausgerichtet.
-4 Die der kantonalen Kasse angeschlossenen Arbeitgeber dürfen die Familienzulagen nur aufgrund einer Kassenverfügung auszahlen.
-5 Der Arbeitgeber ist verpflichtet, seinen Arbeitnehmern über die Familienausgleichskasse, der er angehört, sowie über deren Familienzulagenregelung und das Bezugsverfahren Auskunft zu geben.
-6 Er hat der zuständigen Familienausgleichskasse alle für die ordnungsgemässe Durchführung des Gesetzes notwendigen Angaben zu machen
-und die erforderlichen Bescheinigungen über das Dienstverhältnis des Arbeitnehmers, der Kinderzulagen beansprucht, auszustellen.
-
 4
 
 20.2512
+3 Die Familienzulagen für Selbständigerwerbende werden durch die zustän-
+
+dige Familienausgleichskasse in der Regel vierteljährlich ausgerichtet.
+
+4 Die der kantonalen Kasse angeschlossenen Arbeitgeber dürfen die Famili-
+
+enzulagen nur aufgrund einer Kassenverfügung auszahlen.
+
+5 Der Arbeitgeber ist verpflichtet, seinen Arbeitnehmern über die Familien-
+
+ausgleichskasse, der er angehört, sowie über deren Familienzulagenregelung und das Bezugsverfahren Auskunft zu geben.
+6 Er hat der zuständigen Familienausgleichskasse alle für die ordnungsgemässe Durchführung des Gesetzes notwendigen Angaben zu machen
+und die erforderlichen Bescheinigungen über das Dienstverhältnis des Arbeitnehmers, der Kinderzulagen beansprucht, auszustellen.
 Artikel 14
 
-Kantonale Kasse (Artikel 172FZG)
+Kantonale Kasse (Artikel 172 FZG)
 
 1 Die Bestimmungen der Bundesgesetzgebung über die Alters- und Hinter-
 
@@ -222,10 +249,10 @@ Artikel 15
 
 Private Kassen (Artikel 18 FZG)
 
-1 Die privaten Kassen haben der kantonalen Kasse
+1 Die privaten Kassen haben der kantonalen Kasse:
 
 a) alle ihnen im Kanton Uri angeschlossenen Arbeitgeber und Selbständigerwerbenden zu melden;
-b) die Änderungen im Mitgliederbestand laufend mitzuteilen und
+b) die Änderungen im Mitgliederbestand laufend mitzuteilen, und
 c) auf Verlangen weitere statistische Unterlagen zu liefern.
 2 Die Familienausgleichskasse des Kantons Uri übernimmt keine Garantie,
 wenn private Kassen ihre Verpflichtungen nicht erfüllen.
@@ -235,6 +262,10 @@ Abrechnungsstellen (Artikel 19 FZG)
 
 Die Vergütung für die Mitarbeit der Abrechnungsstellen wird von der für die
 kantonale Kasse zuständigen AHV-Aufsichtskommission festgelegt.
+
+5
+
+20.2512
 Artikel 17
 
 Kontrollen (Artikel 21 FZG)
@@ -252,16 +283,13 @@ Artikel 18
 Mitwirkung der Gemeinden
 
 Die Gemeinden haben beim Vollzug des Gesetzes unentgeltlich mitzuwirken.
-5
-
-20.2512
 Artikel 19
 
 Beitrag der Arbeitgeber (Artikel 23 FZG)
 
 1 Für die der kantonalen Familienausgleichskasse angeschlossenen Arbeit-
 
-geber beträgt der Beitrag 2,0 Prozent der AHV-beitragspflichtigen Lohnsumme. 5
+geber beträgt der Beitrag 2,0 Prozent der AHV-beitragspflichtigen Lohnsumme.6
 2 Es wird kein separater Verwaltungskosten-Beitrag erhoben.
 4. Abschnitt:
 
@@ -269,18 +297,18 @@ Referendum, Inkrafttreten
 
 Artikel 20
 1 Diese Verordnung unterliegt dem fakultativen Referendum.
-2 Der Regierungsrat bestimmt, wann sie in Kraft tritt 6 .
+2 Der Regierungsrat bestimmt, wann sie in Kraft tritt7.
 
 Im Namen des Landrates
 Der Präsident: Peter Baumann
 Der Kanzleidirektor: Dr. Peter Huber
 
 ___________
-5
+6
 
 Fassung gemäss LRB vom 13. November 2002, in Kraft gesetzt auf den 1. Januar 2003
 (AB vom 22. November 2002).
-6
-Vom Regierungsrat in Kraft gesetzt am 1. Januar 1990, AB vom 12. Januar 1990
+7
+Vom Regierungsrat in Kraft gesetzt auf den 1. Januar 1990 (AB vom 12. Januar 1990).
 
 6
