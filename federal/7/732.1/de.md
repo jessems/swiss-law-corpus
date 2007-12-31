@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/723"
 title: "Kernenergiegesetz vom 21. März 2003 (KEG)"
 short: "KEG"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-723-20070501-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-723-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Kernenergiegesetz
 732.1
 
 (KEG)
-vom 21. März 2003 (Stand am 1. Mai 2007)
+vom 21. März 2003 (Stand am 1. Januar 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 90 der Bundesverfassung1,
@@ -98,13 +98,15 @@ Entsorgung: Konditionierung, Zwischenlagerung und Lagerung der radioaktiven Abf�
 
 c.
 
-geologisches Tiefenlager: Anlage im geologischen Untergrund, die verschlossen werden kann, sofern der dauernde Schutz von Mensch und Umwelt durch passive Barrieren sichergestellt wird;
+geologisches Tiefenlager: Anlage im geologischen Untergrund, die verschlossen werden kann, sofern der dauernde Schutz von Mensch und
+Umwelt durch passive Barrieren sichergestellt wird;
 
 d.
 
 Kernanlagen: Einrichtungen zur Nutzung von Kernenergie, zur Gewinnung,
 Herstellung, Verwendung, Bearbeitung oder Lagerung von Kernmaterialien
-sowie zur Entsorgung von radioaktiven Abfällen im Sinne von Artikel 2 Absatz 1 Buchstabe c;
+sowie zur Entsorgung von radioaktiven Abfällen im Sinne von Artikel 2
+Absatz 1 Buchstabe c;
 
 e.
 
@@ -116,14 +118,16 @@ Kernmaterialien: Stoffe, die zur Energiegewinnung mittels Kernspaltungsprozessen
 
 g.
 
-Konditionierung: Gesamtheit der Operationen, mit welchen radioaktive Abfälle für die Zwischenlagerung oder für die Lagerung in einem geologischen
-Tiefenlager vorbereitet werden; insbesondere die mechanische Verkleinerung, die Dekontamination, die Verpressung, die Verbrennung, die Einbettung in Abfallmatrizen und die Verpackung;
+Konditionierung: Gesamtheit der Operationen, mit welchen radioaktive
+Abfälle für die Zwischenlagerung oder für die Lagerung in einem geologischen Tiefenlager vorbereitet werden; insbesondere die mechanische Verkleinerung, die Dekontamination, die Verpressung, die Verbrennung, die
+Einbettung in Abfallmatrizen und die Verpackung;
 
 h.
 
 Nukleare Güter:
 1. Kernmaterialien,
-2. Materialien und Ausrüstungen, die zur Nutzung der Kernenergie bestimmt sind oder benötigt werden,
+2. Materialien und Ausrüstungen, die zur Nutzung der Kernenergie
+bestimmt sind oder benötigt werden,
 3. Technologie, die zur Entwicklung, Herstellung und Anwendung von
 Gütern nach den Ziffern 1 und 2 erforderlich ist;
 
@@ -143,7 +147,8 @@ Vermittlung:
 von Verträgen betreffend das Anbieten, Erwerben oder Weitergeben
 von nuklearen Gütern und radioaktiven Abfällen, ungeachtet des Ortes,
 wo sich nukleare Güter und radioaktive Abfälle befinden,
-2. der Abschluss solcher Verträge, wenn die Leistung durch Dritte erbracht werden soll,
+2. der Abschluss solcher Verträge, wenn die Leistung durch Dritte
+erbracht werden soll,
 
 Kernenergie
 
@@ -156,9 +161,11 @@ und radioaktiven Abfällen im Ausland;
 
 l.
 
-Verschluss: Verfüllen und Versiegeln aller untertägigen Teile und des Zugangsstollens des geologischen Tiefenlagers nach Abschluss der Beobachtungsphase;
+Verschluss: Verfüllen und Versiegeln aller untertägigen Teile und des
+Zugangsstollens des geologischen Tiefenlagers nach Abschluss der Beobachtungsphase;
 
-m. Wiederaufarbeitung: mechanische Zerlegung der abgebrannten Brennelemente, chemische Auflösung des Oxid-Brennstoffes und Trennung in Uran, Plutonium und Spaltprodukte.
+m. Wiederaufarbeitung: mechanische Zerlegung der abgebrannten Brennelemente, chemische Auflösung des Oxid-Brennstoffes und Trennung in
+Uran, Plutonium und Spaltprodukte.
 
 2. Kapitel: Grundsätze der nuklearen Sicherheit
 Art. 4
@@ -255,7 +262,8 @@ der vorgeschriebene Versicherungsschutz nach dem Kernenergiehaftpflichtgesetz vo
 
 e.
 
-keine völkerrechtlichen Verpflichtungen entgegenstehen und die äussere Sicherheit der Schweiz nicht berührt wird;
+keine völkerrechtlichen Verpflichtungen entgegenstehen und die äussere
+Sicherheit der Schweiz nicht berührt wird;
 
 f.
 
@@ -313,9 +321,10 @@ die Durchfuhrstaaten der Durchfuhr zugestimmt haben;
 
 d.
 
-der Absender mit dem Empfänger der abgebrannten Brennelemente mit Zustimmung der vom Bundesrat bezeichneten Behörde verbindlich vereinbart
-hat, dass der Absender die bei der Wiederaufarbeitung entstehenden Abfälle
-oder allenfalls die noch nicht wiederaufgearbeiteten abgebrannten Brennelemente zurücknimmt;
+der Absender mit dem Empfänger der abgebrannten Brennelemente mit
+Zustimmung der vom Bundesrat bezeichneten Behörde verbindlich vereinbart hat, dass der Absender die bei der Wiederaufarbeitung entstehenden
+Abfälle oder allenfalls die noch nicht wiederaufgearbeiteten abgebrannten
+Brennelemente zurücknimmt;
 
 e.
 
@@ -328,7 +337,8 @@ die Wiederaufarbeitung durch eine internationale Organisation kontrolliert wird;
 
 g.
 
-Verträge über den vollständigen Einsatz des bei der Wiederaufarbeitung abgetrennten Plutoniums in Mischoxid-Brennelementen vorliegen.
+Verträge über den vollständigen Einsatz des bei der Wiederaufarbeitung
+abgetrennten Plutoniums in Mischoxid-Brennelementen vorliegen.
 
 Art. 10
 
@@ -341,7 +351,8 @@ Melde- und Buchführungspflichten
 
 1 Besondere Tätigkeiten und Ereignisse im Umgang mit nuklearen Gütern, welche
 
-die nukleare Sicherheit oder die Sicherung beeinträchtigen können, muss der Bewilligungsinhaber unverzüglich den Aufsichtsbehörden melden. Der Bundesrat bezeichnet diese Tätigkeiten und Ereignisse.
+die nukleare Sicherheit oder die Sicherung beeinträchtigen können, muss der Bewilligungsinhaber unverzüglich den Aufsichtsbehörden melden. Der Bundesrat
+bezeichnet diese Tätigkeiten und Ereignisse.
 2 Der Bundesrat kann eine Meldepflicht für den Besitz von nuklearen Gütern einführen.
 
 5
@@ -389,7 +400,8 @@ Verschluss der Anlage vorliegt;
 
 d.
 
-der Nachweis für die Entsorgung der anfallenden radioaktiven Abfälle erbracht ist;
+der Nachweis für die Entsorgung der anfallenden radioaktiven Abfälle
+erbracht ist;
 
 e.
 
@@ -445,7 +457,8 @@ Anlage;
 f.
 
 für geologische Tiefenlager zudem:
-1. Kriterien, bei deren Nichterfüllung ein vorgesehener Lagerbereich wegen fehlender Eignung ausgeschlossen wird,
+1. Kriterien, bei deren Nichterfüllung ein vorgesehener Lagerbereich
+wegen fehlender Eignung ausgeschlossen wird,
 2. einen vorläufigen Schutzbereich.
 
 2 Als Grundzüge des Projektes gelten die ungefähre Grösse und Lage der wichtigs-
@@ -694,7 +707,8 @@ vornehmen;
 
 f.
 
-den Aufsichtsbehörden periodisch über den Zustand und den Betrieb der Anlage berichten und ihr Ereignisse unverzüglich melden;
+den Aufsichtsbehörden periodisch über den Zustand und den Betrieb der
+Anlage berichten und ihr Ereignisse unverzüglich melden;
 
 g.
 
@@ -1032,7 +1046,8 @@ d.
 
 der Absender mit dem Empfänger der radioaktiven Abfälle mit Zustimmung
 der vom Bundesrat bezeichneten Behörde verbindlich vereinbart hat, dass
-der Absender die konditionierten und die bei der Konditionierung entstehenden oder allenfalls die noch nicht konditionierten radioaktiven Abfälle zurücknimmt.
+der Absender die konditionierten und die bei der Konditionierung entstehenden oder allenfalls die noch nicht konditionierten radioaktiven Abfälle
+zurücknimmt.
 
 4 Für die Ausfuhr von radioaktiven Abfällen zur Lagerung kann ausnahmsweise
 
@@ -1190,7 +1205,8 @@ ligung den vorläufigen, nach Erteilung der Betriebsbewilligung den definitiven
 Schutzbereich beim Grundbuchamt zur Anmerkung im Grundbuch an. Die Kantone
 nehmen die vom Schutzbereich betroffenen Grundstücke, die nicht im Grundbuch
 aufgenommen sind, in das Grundbuch auf. Grundstücke, über die keine anerkannte
-Vermessung besteht, müssen hierfür vermessen werden (Erstvermessung oder Erneuerung der Vermessung). Der Bundesrat regelt die Einzelheiten.
+Vermessung besteht, müssen hierfür vermessen werden (Erstvermessung oder
+Erneuerung der Vermessung). Der Bundesrat regelt die Einzelheiten.
 4 Die Kantone sorgen dafür, dass der Schutzbereich im Richt- und im Nutzungsplan
 
 eingetragen wird.
@@ -1297,10 +1313,11 @@ Energie
 
 Verwaltungsverfahren (VwVG) Partei ist, kann innert dreier Monate seit der Publikation beim Bundesamt Einsprache erheben. Die Gemeinden wahren ihre Interessen
 mit Einsprache. Im Übrigen finden die Bestimmungen des VwVG Anwendung.
-3 Parteien, die im Ausland wohnen, müssen in der Schweiz ein Zustelldomizil be-
+3 Parteien,
 
-zeichnen. Unterlässt dies eine Partei, so können Zustellungen unterbleiben oder im
-Bundesblatt publiziert werden.
+die im Ausland wohnen, müssen in der Schweiz ein Zustelldomizil
+bezeichnen. Unterlässt dies eine Partei, so können Zustellungen unterbleiben oder
+im Bundesblatt publiziert werden.
 Art. 47
 
 Stellungnahmen zu Einwendungen und Einsprachen
@@ -1500,7 +1517,11 @@ SR 711
 
 Kernenergie
 
-2 Das Bundesamt übermittelt dem Präsidenten der Schätzungskommission die genehmigten Pläne, den Enteignungsplan, die Grunderwerbstabelle und die angemeldeten Forderungen.
+2 Das
+
+Bundesamt übermittelt dem Präsidenten der Schätzungskommission die
+genehmigten Pläne, den Enteignungsplan, die Grunderwerbstabelle und die angemeldeten Forderungen.
+
 3 Der Präsident der Schätzungskommission kann gestützt auf einen vollstreckbaren
 
 Bewilligungsentscheid die vorzeitige Besitzeinweisung bewilligen. Dabei wird
@@ -1654,10 +1675,12 @@ vorher die Stellungnahme des Standortkantons ein.
 
 übertragen. Die Bau- und die Betriebsbewilligung können nicht allein übertragen
 werden.
-5 Im Verfahren für die Übertragung der Rahmenbewilligung haben nur der Ge-
+5 Im
 
-suchsteller und der bisherige Bewilligungsinhaber Parteistellung. Es finden die
+Verfahren für die Übertragung der Rahmenbewilligung haben nur der
+Gesuchsteller und der bisherige Bewilligungsinhaber Parteistellung. Es finden die
 Bestimmungen des VwVG21 Anwendung.
+
 6 Die Bewilligungen für den Umgang mit nuklearen Gütern und radioaktiven Abfäl-
 
 len sind nicht übertragbar.
@@ -1759,15 +1782,30 @@ SR 172.021
 
 Kernenergie
 
-Art. 71
+Art. 7123
 
-Kommission für die Sicherheit von Kernanlagen
+Kommission für nukleare Sicherheit
 
-1 Der Bundesrat bestellt eine Kommission für die Sicherheit von Kernanlagen.
-2 Diese Kommission ist beratendes Organ des Bundesrates und des Departements.
+1 Der
 
-Sie prüft insbesondere grundsätzliche Fragen der Sicherheit, verfolgt den Betrieb der
-Kernanlagen und nimmt Stellung zu Bewilligungsgesuchen für Kernanlagen.
+Bundesrat bestellt die Kommission für nukleare Sicherheit (KNS); diese
+besteht aus fünf bis sieben Mitgliedern. Der Bundesrat bestimmt die Anforderungen
+an die Unabhängigkeit der Mitglieder.
+2 Die KNS nimmt zuhanden des ENSI, des Departements und des Bundesrats fol-
+
+gende Beratungsaufgaben wahr:
+a.
+
+Sie prüft grundsätzliche Fragen der Sicherheit.
+
+b.
+
+Sie wirkt bei Gesetzgebungsarbeiten im Bereich der nuklearen Sicherheit
+mit.
+
+3 Sie kann zuhanden des Bundesrats und des Departements Stellung zu Gutachten
+
+des ENSI nehmen. Sie verfasst auch die Stellungnahmen, die Bundesrat, Departement oder das Bundesamt von ihr verlangen.
 Art. 72
 
 Aufgaben und Befugnisse der Aufsichtsbehörden
@@ -1805,17 +1843,22 @@ gestützt darauf erlassenen Verfügungen erfordert, sind den Aufsichtsbehörden
 sämtliche Auskünfte zu geben und Unterlagen einzureichen oder auf Verlangen
 herauszugeben, die für eine umfassende Beurteilung oder Kontrolle erforderlich
 sind.
-2 Die Aufsichtsbehörden sind befugt, Grundstücke, Gebäude und Anlagen der aus-
+23
 
-kunftspflichtigen Personen und die Orte, an denen erdwissenschaftliche Untersuchungen nach Artikel 35 vorgenommen werden, ohne Voranmeldung zu betreten,
-Überwachungsgeräte und Siegel anzubringen, Material- und Bodenproben zu nehmen sowie die einschlägigen Unterlagen einzusehen. Sie beschlagnahmen belastendes Material.
+Fassung gemäss Art. 25 Ziff. 2 des BG vom 22. Juni 2007 über das Eidgenössische
+Nuklear-Sicherheitsinspektorat, in Kraft seit 1. Jan. 2008 (SR 732.2).
 
 25
 
 732.1
-Art. 74
 
 Energie
+
+2 Die Aufsichtsbehörden sind befugt, Grundstücke, Gebäude und Anlagen der aus-
+
+kunftspflichtigen Personen und die Orte, an denen erdwissenschaftliche Untersuchungen nach Artikel 35 vorgenommen werden, ohne Voranmeldung zu betreten,
+Überwachungsgeräte und Siegel anzubringen, Material- und Bodenproben zu nehmen sowie die einschlägigen Unterlagen einzusehen. Sie beschlagnahmen belastendes Material.
+Art. 74
 
 Information der Öffentlichkeit
 
@@ -1840,7 +1883,7 @@ Weitere besonders schützenswerte Personendaten dürfen bearbeitet werden, wenn
 dies zur Behandlung des Einzelfalls unentbehrlich ist.
 3 Die Daten können elektronisch aufbewahrt werden.
 
-7. Abschnitt:23 ...
+7. Abschnitt:24 ...
 Art. 76
 
 7. Kapitel:
@@ -1859,12 +1902,7 @@ Entsorgungsfonds stellt die Finanzierung der Entsorgung der radioaktiven
 Betriebsabfälle und abgebrannten Brennelemente nach Ausserbetriebnahme der
 Kernanlagen (Entsorgungskosten) sicher.
 
-3 Die Eigentümer von Kernanlagen leisten Beiträge an den Stilllegungs- und an den
-
-Entsorgungsfonds. Der Bundesrat kann Eigentümer von Anlagen mit geringen
-Stilllegungs- und Entsorgungskosten von der Beitragspflicht befreien.
-
-23
+24
 
 26
 
@@ -1875,6 +1913,10 @@ mit Wirkung seit 1. Jan. 2007 (SR 173.32).
 
 Kernenergie
 
+3 Die Eigentümer von Kernanlagen leisten Beiträge an den Stilllegungs- und an den
+
+Entsorgungsfonds. Der Bundesrat kann Eigentümer von Anlagen mit geringen
+Stilllegungs- und Entsorgungskosten von der Beitragspflicht befreien.
 Art. 78
 
 Ansprüche
@@ -1928,6 +1970,13 @@ Zins zurückbezahlen.
 
 den Frist nicht leisten, so müssen die übrigen Beitragspflichtigen und Anspruchsberechtigten des entsprechenden Fonds den Differenzbetrag im Verhältnis ihrer
 Beiträge durch Nachschüsse decken.
+
+27
+
+732.1
+
+Energie
+
 3 Die Nachschusspflicht besteht auch:
 
 a.
@@ -1938,11 +1987,6 @@ zur Deckung der Stilllegungs- oder Entsorgungskosten nicht ausreichen;
 b.
 
 im Fall von Artikel 79 Absatz 3, wenn der Entsorgungspflichtige den Differenzbetrag nicht dem Fonds zurückerstattet.
-27
-
-732.1
-
-Energie
 
 4 Ist die Deckung des Differenzbetrages für die Nachschusspflichtigen wirtschaftlich
 
@@ -1975,12 +2019,17 @@ Sicherstellung der Finanzierung der übrigen Entsorgungstätigkeiten
 
 1 Für die vor der Ausserbetriebnahme der Kernanlagen anfallenden Entsorgungs-
 
-kosten müssen die Eigentümer Rückstellungen entsprechend Artikel 669 des Obligationenrechts24 und gestützt auf die Berechnung der Entsorgungskosten des Entsorgungsfonds vornehmen.
+kosten müssen die Eigentümer Rückstellungen entsprechend Artikel 669 des Obligationenrechts25 und gestützt auf die Berechnung der Entsorgungskosten des Entsorgungsfonds vornehmen.
 2 Die Eigentümer müssen ferner:
+
+25
+
+28
 
 a.
 
-den Rückstellungsplan der vom Bundesrat bezeichneten Behörde zur Genehmigung unterbreiten;
+den Rückstellungsplan der vom Bundesrat bezeichneten Behörde zur
+Genehmigung unterbreiten;
 
 b.
 
@@ -1991,19 +2040,15 @@ c.
 der vom Bundesrat bezeichneten Behörde den Prüfbericht der Revisionsstelle über die Einhaltung des Rückstellungsplanes und die zweckgebundene
 Verwendung von Rückstellungen vorlegen.
 
-3 Die Revisionsstelle nimmt Einsicht in die langfristigen Finanz- und Investitions-
-
-pläne und prüft, ob für die vor der Ausserbetriebnahme der Kernanlagen entstehenden Entsorgungskosten die finanziellen Mittel zur Verfügung stehen beziehungsweise die Rückstellungen gemäss Rückstellungsplan getätigt wurden.
-
-24
-
-28
-
 SR 220
 
 732.1
 
 Kernenergie
+
+3 Die Revisionsstelle nimmt Einsicht in die langfristigen Finanz- und Investitions-
+
+pläne und prüft, ob für die vor der Ausserbetriebnahme der Kernanlagen entstehenden Entsorgungskosten die finanziellen Mittel zur Verfügung stehen beziehungsweise die Rückstellungen gemäss Rückstellungsplan getätigt wurden.
 
 8. Kapitel: Abgaben, Entschädigungen, Fördermassnahmen
 Art. 83
@@ -2071,19 +2116,18 @@ Entschädigung für kantonale Hoheitsrechte
 
 gische Tiefenlager oder durch Schutzbereiche kantonale Regalrechte in Anspruch
 genommen, so hat der Inhaber der Bewilligung den Kanton voll zu entschädigen.
-2 Volle Entschädigung nach Absatz 1 ist auch zu bezahlen, wenn durch den Bau
-
-eines Kernkraftwerks kantonale Wasserrechte in Anspruch genommen werden.
-
 29
 
 732.1
 
 Energie
 
+2 Volle Entschädigung nach Absatz 1 ist auch zu bezahlen, wenn durch den Bau
+
+eines Kernkraftwerks kantonale Wasserrechte in Anspruch genommen werden.
 3 Im Streitfall bestimmt die Schätzungskommission die Entschädigung im Verfahren
 
-nach den Artikeln 57–75 und 77–86 EntG25.
+nach den Artikeln 57–75 und 77–86 EntG26.
 Art. 86
 
 Förderung der Forschung und der Ausbildung von Fachleuten
@@ -2103,7 +2147,7 @@ an internationalen Projekten
 Der Bund kann auf dem Gebiet der friedlichen Nutzung der Kernenergie, insbesondere in den Bereichen Nichtverbreitung von Kernwaffen, Sicherheit, Gesundheit und
 Umwelt, Beiträge an internationale Organisationen ausrichten und sich an internationalen Projekten beteiligen.
 
-9. Kapitel: Strafbestimmungen26
+9. Kapitel: Strafbestimmungen27
 Art. 88
 
 Missachtung von Sicherheits- und Sicherungsmassnahmen
@@ -2117,7 +2161,8 @@ Bestandteile einer Kernanlage, die für die nukleare Sicherheit oder Sicherung w
 b.
 
 in einer Kernanlage eine Vorrichtung, die für die nukleare Sicherheit oder
-Sicherung wesentlich ist, beschädigt, beseitigt, unbrauchbar macht, vorschriftswidrig betätigt oder ausser Betrieb setzt, nicht anbringt oder nicht betriebsbereit macht;
+Sicherung wesentlich ist, beschädigt, beseitigt, unbrauchbar macht, vorschriftswidrig betätigt oder ausser Betrieb setzt, nicht anbringt oder nicht
+betriebsbereit macht;
 
 c.
 
@@ -2128,13 +2173,8 @@ beim Umgang mit Kernmaterialien oder radioaktiven Abfällen Schutzmassnahmen, di
 Menschen oder für fremdes Eigentum von erheblichem Wert verursacht, wird mit
 Zuchthaus bestraft. Damit kann eine Busse bis zu 500 000 Franken verbunden
 werden.
-3 Handelt
-
-der Täter fahrlässig, so ist die Strafe Gefängnis oder Busse bis zu
-100 000 Franken.
-
-25
 26
+27
 
 30
 
@@ -2147,6 +2187,10 @@ von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
 
 Kernenergie
 
+3 Handelt
+
+der Täter fahrlässig, so ist die Strafe Gefängnis oder Busse bis zu
+100 000 Franken.
 Art. 89
 
 Widerhandlungen bei nuklearen Gütern und radioaktiven Abfällen
@@ -2164,7 +2208,7 @@ b.
 
 in einem Gesuch Angaben, die für die Erteilung einer Bewilligung wesentlich sind, unrichtig oder unvollständig macht oder ein von einem Dritten verfasstes Gesuch dieser Art verwendet;
 
-c.27 nukleare Güter oder radioaktive Abfälle nicht oder nicht richtig zur Ein-,
+c.28 nukleare Güter oder radioaktive Abfälle nicht oder nicht richtig zur Ein-,
 Aus- oder Durchfuhr anmeldet;
 d.
 
@@ -2180,7 +2224,8 @@ Enderwerber weiterleitet, an den dies nicht zulässig wäre;
 
 f.
 
-bei der finanziellen Abwicklung eines illegalen Geschäfts mit nuklearen Gütern oder radioaktiven Abfällen mitwirkt oder dessen Finanzierung vermittelt.
+bei der finanziellen Abwicklung eines illegalen Geschäfts mit nuklearen
+Gütern oder radioaktiven Abfällen mitwirkt oder dessen Finanzierung vermittelt.
 
 2 In schweren Fällen ist die Strafe Zuchthaus bis zu zehn Jahren. Damit kann eine
 
@@ -2193,6 +2238,8 @@ Art. 90
 Missachtung der Bewilligungspflichten bei Kernanlagen
 
 1 Mit Gefängnis oder mit Busse bis 500 000 Franken wird bestraft, wer vorsätzlich:
+
+28
 
 a.
 
@@ -2213,12 +2260,6 @@ d.
 
 eine freigabepflichtige Handlung ohne Freigabe vornimmt.
 
-2 Handelt der Täter fahrlässig, so ist die Strafe Gefängnis bis zu sechs Monaten oder
-
-Busse bis zu 100 000 Franken.
-
-27
-
 Fassung gemäss Anhang Ziff. 13 des Zollgesetzes vom 18. März 2005, in Kraft seit
 1. Mai 2007 (SR 631.0).
 
@@ -2228,6 +2269,9 @@ Fassung gemäss Anhang Ziff. 13 des Zollgesetzes vom 18. März 2005, in Kraft se
 
 Energie
 
+2 Handelt der Täter fahrlässig, so ist die Strafe Gefängnis bis zu sechs Monaten oder
+
+Busse bis zu 100 000 Franken.
 3 Wer vorsätzlich oder fahrlässig andere Handlungen ohne Bewilligung vornimmt,
 
 die nach diesem Gesetz oder einer Ausführungsverordnung bewilligungspflichtig
@@ -2277,8 +2321,8 @@ diesem Zusammenhang falsche Angaben macht;
 
 b.
 
-eine Meldepflicht, eine Pflicht zu Kontrolle und Buchführung oder eine Dokumentationspflicht nach diesem Gesetz oder einer Ausführungsverordnung
-verletzt;
+eine Meldepflicht, eine Pflicht zu Kontrolle und Buchführung oder eine
+Dokumentationspflicht nach diesem Gesetz oder einer Ausführungsverordnung verletzt;
 
 c.
 
@@ -2299,7 +2343,7 @@ Art. 94
 Widerhandlungen in Geschäftsbetrieben
 
 Auf Widerhandlungen nach diesem Gesetz ist Artikel 6 des Bundesgesetzes vom
-22. März 197428 über das Verwaltungsstrafrecht anwendbar.
+22. März 197429 über das Verwaltungsstrafrecht anwendbar.
 Art. 95
 
 Auslandtat, Teilnahme an einer Auslandtat
@@ -2318,36 +2362,36 @@ Verjährung von Übertretungen
 
 Die Verfolgung von Übertretungen verjährt nach fünf Jahren. Die Verjährung kann
 durch Unterbrechung nicht um mehr als die Hälfte hinausgeschoben werden.
-Art. 9729
+Art. 9730
 
 Einziehung von Gegenständen
 
 Der Richter verfügt ohne Rücksicht auf die Strafbarkeit einer bestimmten Person die
 Einziehung der betreffenden Gegenstände, wenn keine Gewähr für eine rechtmässige weitere Verwendung geboten wird. Die eingezogenen Gegenstände sowie ein
 allfälliger Verwertungserlös verfallen unter Vorbehalt des Bundesgesetzes vom
-19. März 200430 über die Teilung eingezogener Vermögenswerte dem Bund.
-Art. 9831
+19. März 200431 über die Teilung eingezogener Vermögenswerte dem Bund.
+Art. 9832
 
 Einziehung von Vermögenswerten oder Ersatzforderungen
 
 Die eingezogenen Vermögenswerte oder die Ersatzforderungen verfallen unter
-Vorbehalt des Bundesgesetzes vom 19. März 200432 über die Teilung eingezogener
+Vorbehalt des Bundesgesetzes vom 19. März 200433 über die Teilung eingezogener
 Vermögenswerte dem Bund.
 Art. 99
 
 Verhältnis zum Strafgesetzbuch
 
 Im Übrigen sind für die Einziehung nach den Artikeln 97 und 98 die Artikel 58 und
-59 des Strafgesetzbuches33 anwendbar.
+59 des Strafgesetzbuches34 anwendbar.
 
-28
 29
-
 30
-31
 
+31
 32
+
 33
+34
 
 SR 313.0
 Fassung gemäss Anhang Ziff. 4 des BG vom 19. März 2004 über die Teilung
@@ -2374,7 +2418,7 @@ Gerichtsbarkeit, Anzeigepflicht
 keln 88–92 unterstehen der Bundesstrafgerichtsbarkeit.
 2 Übertretungen nach Artikel 93 werden vom Bundesamt verfolgt und beurteilt. Für
 
-das Verfahren gilt das Bundesgesetz vom 22. März 197434 über das Verwaltungsstrafrecht.
+das Verfahren gilt das Bundesgesetz vom 22. März 197435 über das Verwaltungsstrafrecht.
 3 Die
 
 Bewilligungs- und Aufsichtsbehörden, die Polizeiorgane der Kantone und
@@ -2419,7 +2463,7 @@ Amtshilfe mit ausländischen Behörden
 Behörden des Bundes können mit den zuständigen ausländischen Behörden sowie
 internationalen Organisationen und Gremien zusammenarbeiten und die Erhebungen
 koordinieren, soweit dies zum Vollzug dieses Gesetzes oder diesem Gesetz entsprechender ausländischer Vorschriften erforderlich ist und die ausländischen Behörden
-34
+35
 
 34
 
@@ -2463,11 +2507,13 @@ nur für Zwecke bearbeitet werden, die diesem Gesetz entsprechen; und
 b.
 
 nur dann in einem gerichtlichen Strafverfahren verwendet werden, wenn sie
-nachträglich nach den Bestimmungen über die internationale Rechtshilfe beschafft worden sind.
+nachträglich nach den Bestimmungen über die internationale Rechtshilfe
+beschafft worden sind.
 
 4 Sie können die Daten auch internationalen Organisationen oder Gremien unter den
 
-Voraussetzungen von Absatz 3 bekannt geben, wobei auf das Erfordernis des Gegenrechts verzichtet werden kann.
+Voraussetzungen von Absatz 3 bekannt geben, wobei auf das Erfordernis des
+Gegenrechts verzichtet werden kann.
 5 Die
 
 Bestimmungen über die internationale Rechtshilfe in Strafsachen bleiben
@@ -2540,11 +2586,11 @@ Referendum und Inkrafttreten
 «Moratorium Plus» und «Strom ohne Atom» zurückgezogen oder verworfen werden.
 3 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Februar 200535
-mit Ausnahme von Ziffer II/6 des Anhangs: 1. Januar 200536.
+Datum des Inkrafttretens: 1. Februar 200536
+mit Ausnahme von Ziffer II/6 des Anhangs: 1. Januar 200537.
 
-35
 36
+37
 
 36
 
@@ -2562,24 +2608,24 @@ I
 Folgende Erlasse werden aufgehoben:
 1.
 
-Atomgesetz vom 23. Dezember 195937
+Atomgesetz vom 23. Dezember 195938
 
 2.
 
-Bundesbeschluss zum Atomgesetz vom 6. Oktober 197838
+Bundesbeschluss zum Atomgesetz vom 6. Oktober 197839
 
 II
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-1. Bundesrechtspflegegesetz vom 16. Dezember 194339
+1. Bundesrechtspflegegesetz vom 16. Dezember 194340
 Art. 99 Abs. 1 Bst. e
 ...
 Art. 100 Abs. 1 Bst. u
 ...
 
-37
 38
 39
+40
 
 [AS 1960 541, 1983 1886 Art. 36 Ziff. 2, 1987 544, 1993 901 Anhang Ziff. 9, 1994 1933
 Art. 48 Ziff. 1, 1995 4954, 2002 3673 Art. 17 Ziff. 3, 2004 3503 Anhang Ziff. 4]
@@ -2602,19 +2648,19 @@ Art. 11 Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang 
 
 732.1
 
-2. Strafgesetzbuch40
+2. Strafgesetzbuch41
 Art. 226bis
 ...
 Art. 226ter
 ...
-Art. 340 Ziff. 1 viertes Lemma41
+Art. 340 Ziff. 1 viertes Lemma42
 ...
 
-3. Kernenergiehaftpflichtgesetz vom 18. März 198342
+3. Kernenergiehaftpflichtgesetz vom 18. März 198343
 Art. 16 Abs. 1 Bst. c–e
 ...
 
-4. Strahlenschutzgesetz vom 22. März 199143
+4. Strahlenschutzgesetz vom 22. März 199144
 Art. 2 Abs. 2 und 3
 ...
 Art. 3 Bst. a
@@ -2625,10 +2671,10 @@ Art. 26 Abs. 3
 ...
 Art. 27 Sachüberschrift und Abs. 2–4
 ...
-40
 41
 42
 43
+44
 
 38
 
@@ -2657,11 +2703,11 @@ Art. 46 Abs. 1
 Art. 47 Abs. 2 und 3
 ...
 
-5. Mehrwertsteuergesetz vom 2. September 199944
+5. Mehrwertsteuergesetz vom 2. September 199945
 Art. 29bis
 ...
 
-6. Energiegesetz vom 26. Juni 199845
+6. Energiegesetz vom 26. Juni 199846
 Art. 5bis
 ...
 Art. 7 Abs. 7
@@ -2669,8 +2715,8 @@ Art. 7 Abs. 7
 Art. 28 Abs. 1 Bst. abis
 ...
 
-44
 45
+46
 
 SR 641.20. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 730.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
