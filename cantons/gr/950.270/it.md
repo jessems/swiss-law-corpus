@@ -3,290 +3,499 @@ jurisdiction: "GR"
 number: "950.270"
 title: "Ausführungsbestimmungen zum Gesetz über den sozialen Wohnungsbau und die Verbesserung der Wohnverhältnisse im Berggebiet"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/39266/it"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/39287/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7706"
 format: "pdf"
 ---
 
-950.270 Disposizioni di attuazione della legge sulla costruzione di abitazioni a scopo sociale e sul
-miglioramento delle condizioni d'abitazione nella regione di montagna
+950.270
+
+Disposizioni di attuazione della legge sulla costruzione di
+abitazioni a scopo sociale e sul miglioramento delle
+condizioni d'abitazione nella regione di montagna
+del 2 dicembre 1985 (stato 1 gennaio 2008)
+
 emanate dal Governo il 2 dicembre 1985
-in base all'art. 35 dell'ordinanza d'esecuzione del Gran Consiglio del 5 ottobre 1984 1 della legge sulla costruzione di
-abitazioni a scopo sociale e sul miglioramento delle condizioni d'abitazione nella regione di montagna
-I.
+in base all'art. 35 dell'ordinanza d'esecuzione del Gran Consiglio del 5 ottobre 1984 1)
+della legge sulla costruzione di abitazioni a scopo sociale e sul miglioramento delle
+condizioni d'abitazione nella regione di montagna
 
-Generalità
-
-Art.
-
-1 2
-
+1. Generalità
+Art. 1 *
 Ufficio cantonale competente
-
-Il competente ufficio cantonale è l'Ufficio per l'agricoltura e la geoinformazione (Ufficio) e all'interno dello stesso l'Ufficio
-per le abitazioni.
-Art.
-
-2
-
+1
+L'ufficio cantonale competente è l'Ufficio per l'agricoltura e la geoinformazione
+(Ufficio).
+Art. 2
 Comprova dell'esigenza
-
+1
 Il comune deve comprovare l'esigenza di abitazioni economiche.
-Art.
-
-3
-
+Art. 3
 Polizia edilizia
-
-1 Le norme della polizia edilizia devono essere rispettate.
-2 Restano riservate le presenti disposizioni di attuazione, ove esse contengano richieste più severe.
-
-Art.
 1
-
-4
-
+Le norme della polizia edilizia devono essere rispettate.
+2
+Restano riservate le presenti disposizioni di attuazione, ove esse contengano richieste più severe.
+Art. 4
 Modifiche
-
-3 Le modifiche di progetti nonché le trasformazioni e gli ampliamenti successivi presuppongono il consenso dell'Ufficio.
-
-2 Il consenso viene dato, se gli oneri e le condizioni vengono rispettati.
-
-Art.
-
-5
-
-Sottrazione alla destinazione
-
-Sussiste una sottrazione alla destinazione, se:
-a)
-
-i locali vengono usati del tutto o in parte per scopi diversi da quelli di abitazione;
-
-b)
-
-un'abitazione viene usata quale residenza secondaria o di vacanza;
-
-c)
-
-vengono superati i limiti determinanti di reddito o di sostanza;
-
-d)
-
-gli affitti stabiliti vengono superati.
-
-Art.
 1
-
-6
-
-Sospensione
-
-4 In casi di rigore di cui il debitore non ha colpa, su domanda motivata l'ammortamento di mutui può essere sospeso
-
-dal Dipartimento dell'economia pubblica e socialità.
-2 Il periodo di ammortamento può essere prorogato al massimo di 20 anni.
-
-Art.
-
-7
-
-Limite di reddito e di sostanza
-
-L'adeguamento del limite di reddito e di sostanza ai sensi dell'articolo 8 dell'ordinanza d'esecuzione della legge sulla
-costruzione di abitazioni a scopo sociale e sul miglioramento delle condizioni d'abitazione nella regione di montagna
-avviene di volta in volta sulla scorta dell'adeguamento di queste quote a livello federale in caso di variazione del 10
-percento dell'indice nazionale dei prezzi al consumo.
-Art.
-
-8
-
-Contributi di terzi
-
-Eccezionalmente terzi possono assumersi i contributi del comune fissati nell'articolo 22 dell'ordinanza d'esecuzione della
-legge sulla costruzione di abitazioni a scopo sociale e sul miglioramento delle condizioni d'abitazione nella regione di
-montagna.
-II.
-Art.
-
-Requisiti edilizi minimi e costi di costruzione consentiti
-9
-
-Requisiti edilizi, superficie abitabile netta, superfici dei locali
-
-1 I requisiti edilizi, le superfici abitabili nette minime nonché le superfici minime dei locali si conformano alle norme del
-
-diritto federale.
-2 L'«Appendice tecnica» pubblicata periodicamente dall'Ufficio federale per l'abitazione è vincolante.
-
-Art.
-
-10
-
-Limite dei costi
-
-1 I limiti dei costi di costruzione consentiti qui di seguito elencati non possono essere superati:
-
-Numero dei locali
-
-Superficie abitabile netta
-
-Costi di costruzione
-
-4 locali
-
-89 m2
-
-fr. 226 000.–
-
-5 locali
-
-100 m2
-
-fr. 246 000.–
-
-6 locali
-
-107 m2
-
-fr. 266 000.–
-
-2 I costi di costruzione massimi di cui al capoverso 1 aumentano del 10 percento per le abitazioni in condominio e del 35
-
-percento per le case unifamiliari.
-3 Per ogni mezza unità di locale i limiti dei costi di cui al capoverso 1 aumentano di 10 000 franchi.
-4 In situazioni particolari il Governo può nel caso singolo aumentare fino al 10 percento questi limiti dei costi.
-
-Art.
-
-11
-
-Superficie dei locali
-
-Sono considerati mezzi locali:
-a)
-
-le cucine-tinello con una superficie netta di almeno 11 m2;
-
-b)
-
-i soggiorni vestibolo o le zone pranzo con finestre che danno verso l'esterno e una superficie di disimpegno di
-almeno 6 m2;
-
-c)
-
-i locali situati fuori dall'accesso all'abitazione con più di 6 e meno di 10 m2 di superficie netta.
-
-Art.
-
-12
-
-Deroghe
-
-Per i rinnovi di abitazioni possono essere consentite deroghe ai requisiti edilizi minimi ai sensi dell'articolo 9.
-Art.
-
-13
-
-Eccedenza dei costi
-
-Il competente ufficio cantonale può consentire eccezionalmente il superamento dei limiti dei costi per:
-a)
-
-condizioni edilizie difficili;
-
-b)
-
-abitazioni per anziani e invalidi.
-
-Art.
-
-14
-
-Adeguamento del limite dei costi
-
-1 I costi di costruzione consentiti si basano sull'Indice zurighese dei costi di costruzione, situazione al 1o aprile 1982.
-2 L'adeguamento alle variazioni dell'Indice avviene ad opera del Governo.
-
-III.
-Art.
-
-Genere dei costi
-15
-
-Costi dell'impianto
-
-I costi sussidiabili si compongono dei costi del fondo e di quelli di costruzione.
-Art.
-
-16
-
-Costi del fondo, interessi del diritto di superficie
-
-1 I costi del fondo corrispondono alla posizione 0 del Codice dei costi di costruzione del Centro svizzero di studio per la
-
-razionalizzazione dell'edilizia (CCC).
-2 I costi del fondo oppure l'interesse del diritto di superficie capitalizzato al tasso d'interesse della la ipoteca di regola non
-
-può superare il 25 percento dei costi dell'impianto.
-Art.
-
-17
-
-Costi di costruzione
-
-I costi di costruzione si compongono dei lavori preliminari (CCC posizione 1), dell'edificio (CCC posizione 2), dei lavori
-esterni (CCC posizione 4) e dei costi secondari (CCC posizione 5).
-IV.
-Art.
-1
-
-Procedura
-18
-
-Domande
-
-5 Le domande devono essere presentate all'Ufficio per l'inoltro all'Ufficio per le abitazioni.
-
-2 Per il resto la procedura si conforma alle norme del diritto federale.
-3
-
-6 L'Ufficio per le abitazioni può emanare delle istruzioni e pubblicare dei fogli d'istruzione. Questi sono subordinati
-
-all'approvazione del Dipartimento dell'economia pubblica e socialità.
-V.
-
-Entrata in vigore
-
-Art.
-
-19
-
-Entrata in vigore
-
-Le presenti disposizioni di attuazione entrano in vigore il 1° gennaio 1986.
-Note finali
-1
+Le modifiche di progetti nonché le trasformazioni e gli ampliamenti successivi presuppongono il consenso dell'Ufficio. *
+2
+Il consenso viene dato, se gli oneri e le condizioni vengono rispettati.
+
+1)
 
 CSC 950.260
 
+* Tabelle con le modifiche in fondo all'atto normativo
+
+1
+
+950.270
+Art. 5
+Sottrazione alla destinazione
+1
+Sussiste una sottrazione alla destinazione, se:
+a)
+i locali vengono usati del tutto o in parte per scopi diversi da quelli di abitazione;
+b)
+un'abitazione viene usata quale residenza secondaria o di vacanza;
+c)
+vengono superati i limiti determinanti di reddito o di sostanza;
+d)
+gli affitti stabiliti vengono superati.
+Art. 6
+Sospensione
+1
+In casi di rigore di cui il debitore non ha colpa, su domanda motivata l'ammortamento di mutui può essere sospeso dal Dipartimento dell'economia pubblica e socialità. *
+2
+Il periodo di ammortamento può essere prorogato al massimo di 20 anni.
+Art. 6a *
+Limite di reddito e di sostanza
+1
+I limiti di reddito e di sostanza conformemente all'articolo 12 dell'ordinanza d'ese cuzione della legge sulla costruzione di abitazioni a scopo sociale e sul migliora mento delle condizioni d'abitazione nella regione di montagna valgono anche per i
+progetti volti al miglioramento delle condizioni d'abitazione nella regione di montagna.
+Art. 7 *
+Adeguamento del limite di reddito e di sostanza
+1
+L'adeguamento del limite di reddito e di sostanza conformemente agli articoli 8 e
+12 dell'ordinanza d'esecuzione della legge sulla costruzione di abitazioni a scopo sociale e sul miglioramento delle condizioni d'abitazione nella regione di montagna
+avviene di volta in volta sulla scorta dell'adeguamento di queste quote a livello federale in caso di variazione del 10 per cento dell'indice nazionale dei prezzi al consumo.
+Art. 8
+Contributi di terzi
+1
+Eccezionalmente terzi possono assumersi i contributi del comune fissati nell'articolo 22 dell'ordinanza d'esecuzione della legge sulla costruzione di abitazioni a scopo
+sociale e sul miglioramento delle condizioni d'abitazione nella regione di montagna.
+
+2. Requisiti edilizi minimi e costi di costruzione consentiti
+Art. 9
+Requisiti edilizi, superficie abitabile netta, superfici dei locali
+1
+I requisiti edilizi, le superfici abitabili nette minime nonché le superfici minime dei
+locali si conformano alle norme del diritto federale.
+
 2
 
-Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4307; entrato in vigore il 1° gen. 2007
+950.270
+2
 
+L'«Appendice tecnica» pubblicata periodicamente dall'Ufficio federale per l'abitazione è vincolante.
+3
+I requisiti, la superficie abitabile netta e le superfici dei locali per progetti volti al
+miglioramento delle condizioni d'abitazione nella regione montana sono fissati
+nell'appendice. *
+Art. 10
+Limite dei costi
+1
+I limiti dei costi di costruzione consentiti qui di seguito elencati non possono essere
+superati: *
+Numero dei locali
+
+Superficie abitabile netta Costi di costruzione
+
+4 locali
+
+89 m²
+
+fr. 360 000.–
+
+5 locali
+
+100 m²
+
+fr. 435 000.–
+
+6 locali
+
+107 m²
+
+fr. 480 000.–
+
+2
+
+I costi di costruzione massimi di cui al capoverso 1 aumentano del 10 per cento per
+le abitazioni in condominio e del 35 per cento per le case unifamiliari.
+3
+Per ogni mezza unità di locale i limiti dei costi di cui al capoverso 1 aumentano di
+10 000 franchi.
+4
+I limiti dei costi per progetti volti al miglioramento delle condizioni d'abitazione
+nella regione montana sono fissati nell'appendice. *
+5
+In situazioni particolari il Governo può nel caso singolo aumentare fino al 10 per
+cento questi limiti dei costi. *
+Art. 11
+Mezzi locali *
+1
+Sono considerati mezzi locali:
+a)
+le cucine-tinello con una superficie netta di almeno 11 m²;
+b)
+i soggiorni vestibolo o le zone pranzo con finestre che danno verso l'esterno e
+una superficie di disimpegno di almeno 6 m²;
+c)
+i locali situati fuori dall'accesso all'abitazione con più di 6 e meno di 10 m² di
+superficie netta.
+Art. 12
+Deroghe
+1
+Per i rinnovi di abitazioni possono essere consentite deroghe ai requisiti edilizi mi nimi ai sensi dell'articolo 9.
+Art. 13 *
+Eccedenza dei costi
+1
+L'Ufficio può consentire eccezionalmente il superamento dei limiti dei costi per:
+a)
+condizioni edilizie difficili;
+b)
+abitazioni per anziani e invalidi.
 3
 
-Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4307; entrato in vigore il 1° gen. 2007
+950.270
+Art. 14 *
+
+…
+
+3. Genere dei costi
+Art. 15
+Costi dell'impianto
+1
+I costi sussidiabili si compongono dei costi del fondo e di quelli di costruzione.
+Art. 16
+Costi del fondo, interessi del diritto di superficie
+1
+I costi del fondo corrispondono alla posizione 0 del Codice dei costi di costruzione
+del Centro svizzero di studio per la razionalizzazione dell'edilizia (CCC).
+2
+I costi del fondo oppure l'interesse del diritto di superficie capitalizzato al tasso
+d'interesse della la ipoteca di regola non può superare il 25 per cento dei costi
+dell'impianto.
+Art. 17
+Costi di costruzione
+1
+I costi di costruzione si compongono dei lavori preliminari (CCC posizione 1),
+dell'edificio (CCC posizione 2), dei lavori esterni (CCC posizione 4) e dei costi se condari (CCC posizione 5).
+
+4. Procedura
+Art. 18 *
+Domande
+1
+Le domande devono essere presentate all'Ufficio.
+2
+Se non trova applicazione il diritto cantonale, la procedura si conforma alle norme
+del diritto federale.
+3
+L'Ufficio può emanare delle istruzioni e pubblicare dei promemoria. Questi sono
+subordinati all'approvazione del Dipartimento dell'economia pubblica e socialità.
+
+5. Entrata in vigore
+Art. 19
+Entrata in vigore
+1
+Le presenti disposizioni di attuazione entrano in vigore il 1° gennaio 1986.
 
 4
 
-Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4307; entrato in vigore il 1° gen. 2007
+950.270
+
+Tabella modifiche - Secondo decisione
+Decisione
+02.12.1985
+24.10.2006
+24.10.2006
+27.11.2007
+27.11.2007
+27.11.2007
+27.11.2007
+27.11.2007
+27.11.2007
+27.11.2007
+27.11.2007
+27.11.2007
+27.11.2007
+27.11.2007
+
+Entrata in vigore
+01.01.1986
+01.01.2007
+01.01.2007
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+
+Elemento
+atto normativo
+Art. 4 cpv. 1
+Art. 6 cpv. 1
+Art. 1
+Art. 6a
+Art. 7
+Art. 9 cpv. 3
+Art. 10 cpv. 1
+Art. 10 cpv. 4
+Art. 10 cpv. 5
+Art. 11
+Art. 13
+Art. 14
+Art. 18
+
+Cambiamento
+prima versione
+modifica
+modifica
+revisione totale
+introduzione
+revisione totale
+modifica
+modifica
+modifica
+modifica
+modifica titolo
+revisione totale
+abrogazione
+revisione totale
+
+Rimando AGS
+2007, 4307
+2007, 4307
+-
 
 5
 
-Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4307; entrato in vigore il 1° gen. 2007
+950.270
+
+Tabella modifiche - Secondo articolo
+Elemento
+atto normativo
+Art. 1
+Art. 4 cpv. 1
+Art. 6 cpv. 1
+Art. 6a
+Art. 7
+Art. 9 cpv. 3
+Art. 10 cpv. 1
+Art. 10 cpv. 4
+Art. 10 cpv. 5
+Art. 11
+Art. 13
+Art. 14
+Art. 18
 
 6
 
-Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4307; entrato in vigore il 1° gen. 2007
+Decisione
+02.12.1985
+27.11.2007
+24.10.2006
+24.10.2006
+27.11.2007
+27.11.2007
+27.11.2007
+27.11.2007
+27.11.2007
+27.11.2007
+27.11.2007
+27.11.2007
+27.11.2007
+27.11.2007
+
+Entrata in vigore
+01.01.1986
+01.01.2008
+01.01.2007
+01.01.2007
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+
+Cambiamento
+prima versione
+revisione totale
+modifica
+modifica
+introduzione
+revisione totale
+modifica
+modifica
+modifica
+modifica
+modifica titolo
+revisione totale
+abrogazione
+revisione totale
+
+Rimando AGS
+2007, 4307
+2007, 4307
+-
+
+950.270-A1
+
+Appendice 1: Art. 9 cpv. 3 e art. 10 cpv. 4
+(Stato 1° gennaio 2008)
+
+Sulla base dell'appendice tecnica del febbraio 1998 per gli appartamenti in proprietà
+e le case unifamiliari dell'Ufficio federale delle abitazioni (UFAB), vengono emanati
+i seguenti requisiti edilizi per progetti volti al miglioramento delle condizioni d'abitazione nella regione montana:
+
+1. Dimensioni dei locali e programma minimo degli spazi
+Numero di
+locali senza
+cucina,
+bagno e WC
+
+Superficie
+Soggiorno
+abitabile netta in m2
+minima
+in m2
+
+2
+3
+4
+5
+6
+
+50
+65
+85
+105
+125
+
+18
+20
+22
+24
+26
+
+Camere da
+letto e
+locali di
+lavoro in
+m2
+
+14
+26
+38
+50
+62
+
+Cucina in Bagno,
+m2
+WC in m2
+
+5
+5.5
+6.0
+6.5
+7.0
+
+4
+4.5
+5.5
+6.0
+6.5
+
+WC separato in m2
+
+Superficie
+rimanente
+in m2
+
+1.5
+1.5
+1.5
+
+9
+9
+12
+17
+22
+
+2. Garage
+Per ogni appartamento in proprietà o casa unifamiliare viene considerato solo un
+garage o un posteggio in un'autorimessa.
+
+3. Edificazione adatta ai disabili
+Devono essere soddisfatti i requisiti dell'edificazione adatta ai disabili. La larghezza
+della porta deve essere di almeno 80 cm, quella del corridoio di almeno 1,2 m e le
+scale devono avere una larghezza di almeno 1,0 m.
+Per appartamenti e case unifamiliari già esistenti, in caso di rinnovamenti o nel caso
+in cui le misure da adottare provocano costi aggiuntivi sproporzionati, in casi eccezionali sono possibili delle divergenze.
+
+1
+
+950.270-A1
+4. Limiti dei costi
+Sulla base dell'ordinanza dell'UFAB concernente i limiti dei costi e gli importi dei
+mutui per gli oggetti in locazione o in proprietà (stato 1° marzo 2007) i progetti volti
+al miglioramento delle condizioni d'abitazione nella regione montana per abitazioni
+in proprietà per piani, nonché per case a schiera e case unifamiliari vengono riconosciuti al massimo i seguenti costi di costruzione:
+Numero di locali senza
+cucina, bagno e WC
+2
+3
+4
+5
+6
+
+Proprietà per piani
+fr.
+265 000.─
+325 000. ─
+395 000. ─
+460 000. ─
+
+Casa a schiera e casa
+unifamiliare fr.
+430 000. ─
+495 000. ─
+585 000. ─
+645 000. ─
+
+Per garage, posteggi in un'autorimessa o posteggi, di regola vengono concessi i seguenti supplementi:
+per garage o posteggio in un'autorimessa
+fr. 27 000.–
+per posteggio coperto
+fr. 17 000.–
+per posteggio scoperto
+fr. 7000.–
+La finanziabilità e la sopportabilità viene giudicata sulla base dei costi d'impianto. I
+limiti dei costi possono essere superiori o inferiori a seconda delle differenze regionali (ubicazione, tipo di costruzione).
+
+2
