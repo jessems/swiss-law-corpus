@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "618.112.1"
 title: "Anhang zur Vollzugsverordnung vom 13. Januar 1987 zum Gesetz über die Gebäudeversicherung, Brandverhütung, Feuerwehr und Elementarschadenhilfe"
 lang: "de"
-version: "1999-03-01"
-source: "https://www.lexfind.ch/tolv/75255/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/75256/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14966"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Anhang zur Vollzugsverordnung vom
 13. Januar 1987 zum Gesetz über die
 Gebäudeversicherung, Brandverhütung,
 Feuerwehr und Elementarschadenhilfe
-RRB vom 7. Juli 1987
+RRB vom 7. Juli 1987 (Stand 1. Januar 2008)
 
 Abgrenzung Gebäude/Mobiliar
 Beispiele gemäss § 13 der Vollzugsverordnung
@@ -39,7 +39,9 @@ I. Allgemeine Beispiele
 
 Behälter aller Art, wie Bottiche, Tanks, Fässer, Wannen,
 Gefässe, Silos, Tröge
-Schwimmbassins im Freien
+Schwimmbassins im Freien und Bassinabdeckungen und
+1
+-überdeckungen )
 Behälter, die betriebsbedingte Teile einer Maschine bilden, wie zu Rührwerken, Holländern, Färberei- und Appreturmaschinen und andere mehr
 Elektrische Leitungen von der Hauseinführung bis zum
 Verbraucher , soweit sie unter oder auf Putz, in oder
@@ -71,6 +73,14 @@ G
 M
 
 G
+
+________________
+1
+
+)
+
+Fassung vom 25. September 2007.
+
 1
 
 618.112.1
@@ -83,11 +93,22 @@ G
 6.1.
 
 6.2.
+6.3.
 7.
 
 8.
 
 - zu betrieblichen Einrichtungen
+Für Schwachstromanlagen gelten Ziffer 2 und 3 sinngemäss
+Gebäudeleitsysteme
+- dem Gebäude dienend
+G
+- dem Betrieb dienend
+M
+Telefonzentralen und -apparate (exkl. Leitungen)
+EDV- und Telefoneinrichtungen
+M
+Zutrittskontrollanlagen, Zeiterfassungsgeräte M
 Für Schwachstromanlagen gelten Ziffer 2 und 3 sinngemäss
 Telefonzentralen und -apparate (exkl. Leitungen)
 Alarm- und Überwachungsanlagen (inkl. Leitungen)
@@ -96,7 +117,10 @@ Brand- und Gasmeldeanlagen, Sprinkler- und Gaslöschanlagen, Wasserleitungen, L�
 Feuerlöscher
 Heiz-, Klima-, Ventilations- und Wärmerückgewinnungsanlagen und Einrichtungen, die der Raumheizung
 oder -belüftung dienen
+Betriebsbedingte Klima- und Lüftungsanlagen
 Cheminées und Cheminéeöfen
+1
+Heizstrahler )
 Transportable Öfen und Lufterhitzer
 Sanitäre Installationen:
 Sämtliche sanitären Apparate und Armaturen inkl. Zuund Ableitungen
@@ -105,6 +129,8 @@ Sanitäre Einrichtungen in Gewerbe- und Industriebetrieben:
 - ausschliesslich andern Zwecken dienend
 Pumpen und Motoren zu Hauswasserversorgungen und
 Abwasseranlagen
+2
+Wasserenthärtungsanlagen dem Gebäude dienend )
 Transportanlagen:
 Aufzugsanlagen inkl. deren Einrichtungen, Anpassrampen, Rolltreppen und -teppiche
 Transportanlagen wie Krane, Hängebahnen, pneumatische Förderanlagen, Rohrpostanlagen und dgl. inkl. deren Einrichtungen
@@ -112,6 +138,25 @@ Zivilschutzanlagen:
 Lüftungs- und Notstromanlagen
 sonstige Einrichtungen
 
+________________
+1
+
+)
+)
+
+2
+
+2
+
+Fassung vom 25. September 2007.
+Ziffer 6.3. eingefügt am 25. September 2007.
+
+M
+
+G
+M
+M
+M
 M
 
 M
@@ -120,6 +165,8 @@ M
 G
 M
 G
+M
+G
 G
 M
 
@@ -128,51 +175,59 @@ G
 G
 M
 G
+G
 
 G
 M
 G
 M
 
+618.112.1
 II. Gebäudetypen
 1. Wohnhaus
 Im Wohnhaus, das der Eigentümer selbst benützt oder dem
 Mieter oder Pächter zur Verfügung stellt, sind alle Einrichtungen mit dem Gebäude versichert wie
 - Küchenkombinationen, alle eingebauten und nicht eingebauten Kochherde (exkl. Tischherde und Wärmeplatten),
-Kühlschränke und Geschirrwaschmaschinen, Boiler, eingebaute Backöfen und Mikrowellenherde
-
+Kühlschränke, Tiefkühlschränke und -truhen, Geschirrwaschmaschinen, Boiler, eingebaute Backöfen, Mikrowellen1
+herde, Kaffeemaschinen und Eisautomaten )
 2
-
-G
-
-618.112.1
-- Waschherde, Waschmaschinen und Tumbler und andere
-Wäschetrockner
+- Waschmaschinen, Tumbler und andere Wäschetrockner )
 - selbständige gebäudeähnliche Erzeugnisse der Bautätigkeit
 (Silos, Behälter, Reservoirs, Tanks für Heizungen usw.)
 - Antennen und Kabelanlagen für Radio- und Fernsehempfang
 (exkl. Radio- und Fernsehapparate)
 - Beleuchtungskörper, die üblicherweise bei Erstellen des
-Baues installiert werden, wie Keller-, Treppenhaus-, Küchen-,
-Badezimmer- Abort- und Garagebeleuchtung und dergleichen (ohne Glühbirnen und dergleichen)
+Baues installiert werden, wie Keller- Treppenhaus-, Küchen-,
+Badezimmer- und Garagenbeleuchtung und dergleichen
+3
+(ohne Leuchtmittel) )
 - eingebaute Schränke und Bänke
 - Sauna privat
 - Bassinfilter- und -pumpenanlagen im Gebäude
-1
+4
 - Schutzraum-Liegestellen )
-2
+5
 - Sonnenkollektoren bei genügender Festigkeit )
-3
+6
 - Solarzellenanlagen (Fotovoltaik) )
+7
+- Zentrale Staubsaugeranlagen )
 Nicht mit dem Gebäude versichert sind:
 - die eigentliche Möblierung
 - andere Haushaltapparate und -maschinen
 - Funkantennenanlage
 - Beleuchtungskörper, die bei Erstellen des Baues üblicherweise nicht installiert werden
+8
+- Innenbeschattung )
+9
+- Mietereinbauten )
+10
+- Mobile Sauna, Wärmekabinen )
 
 G
 G
 G
+G
 
 G
 G
@@ -181,18 +236,63 @@ G
 G
 G
 G
+G
+M
+M
+M
 M
 M
 M
 M
 
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+6
+)
+7
+)
+8
+)
+9
+)
+10
+)
+2
+3
+
+Ziffer 1 Lemma 1 Fassung vom 25. September 2007.
+Ziffer 1 Lemma 2 Fassung vom 25. September 2007.
+Ziffer 1 Lemma 5 Fassung vom 25. September 2007.
+eingefügt am 25. Januar 1999.
+eingefügt am 25. Januar 1999.
+eingefügt am 25. Januar 1999.
+Ziffer 1 Lemma 12 eingefügt am 25. September 2007.
+Ziffer 1 Lemma 17 angefügt am 25. September 2007.
+Ziffer 1 Lemma 18 angefügt am 25. September 2007.
+Ziffer 1 Lemma 19 angefügt am 25. September 2007.
+
+3
+
+618.112.1
 2. Gewerbe und Industrie, einschliesslich kollektive
 Haushaltungen wie Hotels, Kantinen, Spitäler usw.:
 Antennen und Kabelanlagen für Radio- und Fernsehempfang
 (exkl. Radio- und Fernsehapparate)
 Apparate aller Art
+1
+Archivierungsanlage )
 Aufzüge vergleiche Transportanlagen (I/7)
 Ausstellungskasten
+2
+Autoabgas-Beseitigungsanlagen )
 Autoheber
 - baulicher Teil (Grube)
 - maschineller Teil
@@ -204,36 +304,6 @@ Brennräume
 - baulicher Teil
 - mechanischer Teil
 Brennöfen
-
-G
-M
-GM
-G
-M
-M
-M
-G
-G
-M
-M
-
-________________
-1
-
-)
-)
-)
-
-2
-3
-
-eingefügt am 25. Januar 1999.
-eingefügt am 25. Januar 1999.
-eingefügt am 25. Januar 1999.
-
-3
-
-618.112.1
 Brückenwaagen
 im Gebäude oder mit dem Gebäude verbunden:
 - baulicher Teil (Grube)
@@ -257,30 +327,32 @@ Gestelle
 Glühöfen
 Härteöfen
 Hebebühnen nur baulicher Teil
-Kassenschränke (vergleiche Tresor)
-Kegelbahnen :
-- baulicher Teil (inkl. Bodenbelag)
-- mechanischer Teil und Automatik
-Kinobestuhlung
-Klima-Anlagen betriebsbedingt, geschlossene Systeme
-Kollergänge samt Bett, Läufer, Walzen und Gestellen
-Kompaktusanlagen
-Kompressoren samt Druckleitungen:
-nur für Fabrikationszwecke
-Krane und Kranbahngeleise vergleiche Transportanlagen (I/7)
-Küchen-Einrichtungen wie Kochherde, stationäre Kippkessel
-und Bratpfannen, Back- und Tröckneöfen, Geschirrspülautomaten, Friteusen, Kaffeemaschinen usw.
-Kühlräume :
-- baulicher Teil
-- mechanischer Teil
-Kühlschränke einschliesslich Tiefkühlschränke und -truhen: nur
-für Fabrikationszwecke
-Labortische
-Ladeneinrichtungen
-Lagergestelle
-Lautsprecheranlagen inkl. deren Leitungen
+________________
+1
+
+)
+)
+
+2
 
 4
+
+Fassung vom 25. September 2007.
+Fassung vom 25. September 2007.
+
+G
+M
+M
+GM
+M
+G
+M
+M
+M
+G
+G
+M
+M
 
 G
 M
@@ -299,28 +371,34 @@ M
 M
 G
 
-G
-M
-M
-M
-M
-M
-M
-
-M
-G
-M
-M
-M
-M
-M
-M
-
 618.112.1
-Mahlgänge
+Kassenschränke (vergleiche Tresor)
+Kegelbahnen :
+- baulicher Teil (inkl. Bodenbelag)
+- mechanischer Teil und Automatik
+1
+Kino- und Saalbestuhlung )
+Klima-Anlagen betriebsbedingt, geschlossene Systeme
+Kompressoren samt Druckleitungen:
+2
+nur für Fabrikationszwecke )
+Krane und Kranbahngeleise vergleiche Transportanlagen (I/7)
+Küchen-Einrichtungen wie Kochherde, stationäre Kippkessel
+und Bratpfannen, Back- und Tröckneöfen, Geschirrspülautomaten, Friteusen, Kaffeemaschinen usw.
+Kühlräume :
+- baulicher Teil
+- mechanischer Teil
+Kühlschränke einschliesslich Tiefkühlschränke und -truhen: nur
+für Fabrikationszwecke
+Labortische
+Ladeneinrichtungen
+Lagergestelle
+Lautsprecheranlagen inkl. deren Leitungen
 Maschinen vergleiche allgemeine Beispiele (I/3)
 Motoren vergleiche allgemeine Beispiele (I/3)
 Notstromanlagen vergleiche allgemeine Beispiele (I/3)
+3
+Praxiseinrichtungen )
 Pulte in Schützenhäuser (fest montiert)
 Pumpen vergleiche Sanitäre Installationen (I/6.2)
 Rampen
@@ -335,18 +413,65 @@ Schalteranlagen
 Sirenen
 Signalanlagen in Schützenhäuser
 Schmelzöfen
-1
+4
 Solarzellenanlagen (Fotovoltaik) )
 - dem Gebäude dienend
 - betrieblichen oder kommerziellen Zwecken dienend
-2
+
+G
+M
+M
+M
+M
+
+M
+G
+M
+M
+M
+M
+M
+M
+
+M
+G
+G
+GM
+G
+M
+M
+M
+M
+M
+M
+M
+G
+M
+
+________________
+
+1)
+2)
+3)
+4
+)
+
+Fassung vom 25. September 2007.
+Fassung vom 25. September 2007.
+Fassung vom 25. September 2007.
+eingefügt am 25. Januar 1999.
+
+5
+
+618.112.1
+1
+
 Sonnenkollektoren )
 - dem Gebäude dienend und bei genügender Festigkeit
 - betrieblichen Zwecken dienend
-3
+2
 Sonnenstoren, gewerblich genutzt )
 Späne-Transportanlagen
-- mit Leuchtröhren und elektrischen Teilen
 Spritzräume:
 - baulicher Teil
 - mechanischer Teil
@@ -355,6 +480,8 @@ Tankstellen-Überdachung
 Telefon-Anlagen vergleiche allgemeine Beispiele (I/2 und 3)
 Telefon-Kabinen
 Transport-Anlagen vergleiche allgemeine Beispiele (I/7)
+3
+Trefferanzeige )
 Treibhäuser
 Tresor
 Tresoranlagen:
@@ -362,37 +489,18 @@ Tresoranlagen:
 - betrieblicher Teil
 Trockenräume :
 - baulicher Teil
-
-M
-
-G
-G
-GM
-G
-M
-M
-M
-M
-M
-M
-M
-G
-M
-G
-M
-M
-M
-
-G
-M
-M
-G
-GM
-G
-M
-G
-M
-G
+- mechanischer Teil
+Trockenöfen
+Uhren-Anlagen inkl. deren Leitungen
+Ventilations-Anlagen nur für Fabrikationszwecke
+4
+Wärmekraft-Koppelungsanlagen )
+- dem Gebäude dienend
+- betrieblichen oder kommerziellen Zwecken dienend
+Wascheinrichtungen wie Waschkessel und -maschinen, Wä5
+schetrockner, Ausschwing- und Glättemaschinen )
+Werkbänke
+Zivilschutz-Lüftungsanlagen
 
 ________________
 1
@@ -400,40 +508,47 @@ ________________
 )
 )
 )
-
+4
+)
+5
+)
 2
 3
 
-eingefügt am 25. Januar 1999.
-eingefügt am 25. Januar 1999.
-eingefügt am 25. Januar 1999.
+6
 
-5
+eingefügt am 25. Januar 1999.
+eingefügt am 25. Januar 1999.
+Fassung vom 25. September 2007.
+eingefügt am 25. Januar 1999.
+Fassung vom 25. September 2007.
+
+G
+M
+M
+M
+G
+M
+M
+G
+GM
+M
+G
+M
+G
+M
+G
+M
+M
+M
+M
+G
+M
+M
+M
+G
 
 618.112.1
-- mechanischer Teil
-Trockenöfen
-Uhren-Anlagen inkl. deren Leitungen
-Ventilations-Anlagen nur für Fabrikationszwecke
-1
-Wärmekraft-Koppelungsanlagen )
-- dem Gebäude dienend
-- betrieblichen oder kommerziellen Zwecken dienend
-Wascheinrichtungen wie Waschherde, -kessel, -maschinen,
-Wäschetrockner, Ausschwing- und Glättemaschinen
-Werkbänke
-Zivilschutz-Lüftungsanlagen
-
-M
-M
-M
-M
-G
-M
-M
-M
-G
-
 3. Landwirtschaftliche Gebäude
 Grundsatz: In landwirtschaftlichen Gebäuden gilt für den
 Wohnteil Ziffer II/l (Wohnhaus), für den Landwirtschaftsteil
@@ -443,6 +558,8 @@ Boiler und Durchlauferhitzer
 Dämpfer
 Dörranlagen
 Entmistungs-Anlagen
+1
+Fütterungsanlagen )
 Futter-Aufzüge und -Förderanlagen, inbegriffen stationäre
 Antriebsmotoren
 Futterkocher in Käsereien und Landwirtschaft
@@ -464,17 +581,9 @@ Stall-Belüftung
 Vieh-Anbindevorrichtungen, permanente
 Vieh-Tränkeanlagen samt Wasserleitungen
 
-________________
-1
-
-)
-
-6
-
-eingefügt am 25. Januar 1999.
-
 M
 G
+M
 M
 M
 M
@@ -496,22 +605,54 @@ G
 G
 G
 
-618.112.1
 4. Öffentliche Gebäude
 Grundsatz: In öffentlichen Gebäuden, die nicht unter II/2 (Gewerbe und Industrie) fallen, gilt II/l (Wohnhaus) sinngemäss
 4.1.
 Bahn-Anlagen
 Allgemein:
-Fahrleitungen samt Trägern im Gebäudeinnern
+2
+Fahrleitungen samt Trägern auch im Gebäudeinnern )
 Geleise samt Weichen im Gebäudeinnern
 Stellwerk-Einrichtungen
 Laderampen
 Perron-Vordächer
+
+M
+M
+M
+G
+G
+
+________________
+1
+
+)
+)
+
+2
+
+Fassung vom 25. September 2007.
+Fassung vom 25. September 2007.
+
+7
+
+618.112.1
+
+4.2.
+
+4.3.
+
+4.4.
+
+4.5.
+
+4.6.
+4.7.
+
 Putzgruben
 Telefon-Kabinen
 Bei Stand- und Luftseilbahnen, Sessel- und Skiliften:
 - bahnbetriebliche Anlagen
-4.2.
 Kirchen:
 Altäre
 Beichtstühle
@@ -520,7 +661,6 @@ Glocken mit oder ohne Läutwerk
 Kanzeln
 Orgeln
 Turmuhren
-4.3.
 Kraftwerke (Ausnahmen zu II/2, Gewerbe und Industrie)
 elektrische Zentralen, Unterwerke, Transformatorenstationen:
 - baulicher Teil, wie Kanäle, Gruben, Schächte (exkl.
@@ -530,55 +670,52 @@ Schützen, Rechen (exkl. Reinigungsmaschinen)
 alle elektrischen Leitungen in, am und unter dem Gebäude, elektrische Sonnerie- und Telefonleitungen
 Raumheizung, -belüftung und -klimatisierung exkl.
 elektrische Leitungen
-4.4.
 Wasserversorgungen und Abwasseranlagen:
 - baulicher Teil einschliesslich Leitungen, Schieber,
 Pumpen und deren Steuerungen sowie Filter, Faulturm usw.
 - alle anderen mechanischen und maschinellen Einrichtungen
-4.5.
 Schulhäuser und Turnhallen:
 - alle Einrichtungen wie Wandtafeln, Pulte, Turngeräteund Schulkücheneinrichtungen usw.
-4.6.
 Spitäler vergleiche II/2 (Gewerbe und Industrie)
-
-M
-M
-M
-G
-G
-G
-GM
-M
-GM
-G
-GM
-G
-GM
-GM
-G
-
-G
-
-M
-G
-
-G
-M
-
-M
-
-7
-
-618.112.1
-4.7.
-
 Kultur- und Sportbauten:
-betriebliche Einrichtungen wie Schwimmbad-Wasseraufbereitungsanlagen, Kälteanlagen, Bühneneinrichtungen usw.
+betriebliche Einrichtungen wie Pumpen, SchwimmbadWasseraufbereitungsanlagen, Kälteanlagen, Bühnen1
+einrichtungen usw. )
 Schützenhaus-Scheibenstandeinrichtungen (exkl. Pulte)
 
+________________
+1
+
+)
+
+8
+
+Fassung vom 25. September 2007.
+
+G
+GM
+M
+GM
+G
+GM
+G
+GM
+GM
+G
+
+G
+
+M
+G
+
+G
+M
+
+M
+
 M
 M
 
+618.112.1
 II.
 Diese Änderungen treten mit der Publikation der Änderung der Verordnung zum Gebäudeversicherungsgesetz im Amtsblatt in Kraft.
 1
@@ -590,7 +727,8 @@ ________________
 
 )
 
-8
-
 Inkrafttreten der Änderungen vom:
-- 25. Januar 1999 am 1. März 1999.
+- 25. Januar 1999 am 1. März 1999;
+- 25. September 2007 am 1. Januar 2008.
+
+9
