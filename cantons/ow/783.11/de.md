@@ -3,226 +3,151 @@ jurisdiction: "OW"
 number: "783.11"
 title: "Vollziehungsverordnung zum Bundesgesetz über den Schutz der Gewässer"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/66848/de"
+version: "2008-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/783.11/versions/1700/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12999"
-format: "pdf"
+format: "lexwork"
 ---
 
 783.11
-Vollziehungsverordnung
-zum Bundesgesetz über den Schutz der Gewässer
-(kantonale Gewässerschutzverordnung)
-vom 16. März 20061
+
+Vollziehungsverordnung<br>zum Bundesgesetz über den Schutz der Gewässer
+
+(kantonale Gewässerschutzverordnung, VV GSchG)
+
+vom 16.03.2006 (Stand 01.01.2008)
 
 Der Kantonsrat des Kantons Obwalden,
-in Ausführung des Bundesgesetzes über den Schutz der Gewässer
-(GSchG) vom 24. Januar 19912, der Gewässerschutzverordnung (GSchV)
-vom 28. Oktober 19983 und der Verordnung über die Sicherstellung der
-Trinkwasserversorgung in Notlagen (VTN) vom 20. November 19914,
-gestützt auf Artikel 44 und 72 Ziffer 2 der Kantonsverfassung vom 19. Mai
-19685,
+
+in Ausführung des Bundesgesetzes über den Schutz der Gewässer (GSchG) vom 24. Januar 1991[^1], der Gewässerschutzverordnung (GSchV) vom 28. Oktober 1998[^2] und der Verordnung über die Sicherstellung der Trinkwasserversorgung in Notlagen (VTN) vom 20. November 1991[^3],
+
+gestützt auf Artikel 44 und 72 Ziffer 2 der Kantonsverfassung vom 19. Mai 1968[^4],
+
 beschliesst:
 
-I. Allgemeines
-Art. 1
+# 1. Allgemeines
 
-Zweck
+###### Art. 1 Zweck
 
-1
+<sup>1</sup> Diese Verordnung regelt den Vollzug der Bundesgesetzgebung über den Schutz der Gewässer sowie die Sicherstellung der Trinkwasserversorgung in Notlagen, mit Ausnahme des Schadendienstes.
 
-Diese Verordnung regelt den Vollzug der Bundesgesetzgebung über den
-Schutz der Gewässer sowie die Sicherstellung der Trinkwasserversorgung
-in Notlagen, mit Ausnahme des Schadendienstes.
-2
-Sie regelt insbesondere die Aufgabenteilung und die Finanzierung der
-Massnahmen zum Schutz der Gewässer und der Trinkwasserversorgung in
-Notlagen zwischen dem Kanton und den Einwohnergemeinden.
+<sup>2</sup> Sie regelt insbesondere die Aufgabenteilung und die Finanzierung der Massnahmen zum Schutz der Gewässer und der Trinkwasserversorgung in Notlagen zwischen dem Kanton und den Einwohnergemeinden.
 
-II. Organisation
-Art. 2
-1
+# 2. Organisation
 
-Regierungsrat
+###### Art. 2 Regierungsrat
 
-Der Regierungsrat:
-a. legt in Ausführungsbestimmungen die Lagerkapazität für Hofdünger und
-die zulässigen Düngergrossvieheinheiten je Hektare sowie allfällige
-Sanierungsfristen fest (Art. 14, 77 und 78 GSchG);
-b. bezeichnet die Gewässerschutzbereiche in der Gewässerschutzkarte
-(Art. 19 GSchG, Art. 30 GSchV);
-c. erlässt die Grundwasserschutzareale und die Grundwasserschutzzonen
-(Art. 20 und 21 GSchG) und legt in Ausführungsführungsbestimmungen
-das Verfahren fest;
-d. legt in Ausführungsbestimmungen die Anforderungen zur Wärmegewinnung mittels Erdsonden fest (Art. 22 GSchG);
-e. ordnet weitergehende Massnahmen zum Schutz der Gewässer an
-(Art. 28 GSchG, Art. 47 GSchV);
-f. bewilligt die Wasserentnahmen und setzt die Restwassermengen sowie
-die Dotierwassermengen im Rahmen von Konzessionen fest (Art. 29 bis
-Art. 35 GSchG, Art. 33 GSchV);
-g. kann nach Anhörung der Gemeinden Normen und Richtlinien von
-Behörden und Fachinstanzen verbindlich erklären;
-h. legt nach Anhörung der Gemeinden ersatzweise kostendeckende und
-verursachergerechte Abgaben fest, wenn die Einwohnergemeinden dem
-Grundsatz nicht nachkommen (Art. 60a GSchG);
+<sup>1</sup> Der Regierungsrat:
 
-Kantonale Gewässerschutzverordnung
+- a. legt in Ausführungsbestimmungen die Lagerkapazität für Hofdünger und die zulässigen Düngergrossvieheinheiten je Hektare sowie allfällige Sanierungsfristen fest (Art. 14, 77 und 78 GSchG);
+- b. bezeichnet die Gewässerschutzbereiche in der Gewässerschutzkarte (Art. 19 GSchG, Art. 30 GSchV);
+- c. erlässt die Grundwasserschutzareale und die Grundwasserschutzzonen (Art. 20 und 21 GSchG) und legt in Ausführungsführungsbestimmungen das Verfahren fest;
+- d. legt in Ausführungsbestimmungen die Anforderungen zur Wärmegewinnung mittels Erdsonden fest (Art. 22 GSchG);
+- e. ordnet weitergehende Massnahmen zum Schutz der Gewässer an (Art. 28 GSchG, Art. 47 GSchV);
+- f. bewilligt die Wasserentnahmen und setzt die Restwassermengen sowie die Dotierwassermengen im Rahmen von Konzessionen fest (Art. 29 bis Art. 35 GSchG, Art. 33 GSchV);
+- g. kann nach Anhörung der Gemeinden Normen und Richtlinien von Behörden und Fachinstanzen verbindlich erklären;
+- h. legt nach Anhörung der Gemeinden ersatzweise kostendeckende und verursachergerechte Abgaben fest, wenn die Einwohnergemeinden dem Grundsatz nicht nachkommen (Art. 60a GSchG);
+- i. scheidet die Gebiete aus, in welchen Massnahmen zur Verhinderung der Abschwemmung und Auswaschung von Stoffen aus der Landwirtschaft notwendig sind und legt die Massnahmen sowie das Verfahren in Ausführungsbestimmungen fest (Art. 62a GSchG);
+- k. genehmigt die Sanierung der Wasserentnahmen aus Fliessgewässern und legt die Sanierungsfristen fest (Art. 80 und 81 GSchG, Art. 38 GSchV);
+- l. genehmigt den Klärschlamm-Entsorgungsplan (Art. 18 GSchV);
+- m. legt in Ausführungsbestimmungen das Verfahren zur Sicherstellung der Trinkwasserversorgung in Notlagen fest (Art. 18 VTN).
 
-783.11
+<sup>2</sup> Der Regierungsrat kann Vollzugsaufgaben dieser Verordnung durch Vereinbarung an Dritte übertragen.
 
-i.
+###### Art. 3 Zuständiges Departement
 
-scheidet die Gebiete aus, in welchen Massnahmen zur Verhinderung der
-Abschwemmung und Auswaschung von Stoffen aus der Landwirtschaft
-notwendig sind und legt die Massnahmen sowie das Verfahren in
-Ausführungsbestimmungen fest (Art. 62a GSchG);
-k. genehmigt die Sanierung der Wasserentnahmen aus Fliessgewässern
-und legt die Sanierungsfristen fest (Art. 80 und 81 GSchG, Art. 38
-GSchV);
-l. genehmigt den Klärschlamm-Entsorgungsplan (Art. 18 GSchV);
-m. legt in Ausführungsbestimmungen das Verfahren zur Sicherstellung der
-Trinkwasserversorgung in Notlagen fest (Art. 18 VTN).
-2
+<sup>1</sup> Das zuständige Departement überwacht den Vollzug der Bundesgesetzgebung sowie dieser Verordnung.
 
-Der Regierungsrat kann Vollzugsaufgaben dieser Verordnung durch
-Vereinbarung an Dritte übertragen.
-Art. 3
+<sup>2</sup> Das zuständige Departement:
 
-Zuständiges Departement
+- a. genehmigt die regionalen und kommunalen Entwässerungsplanungen (Art. 7 GSchG, Art. 4 und 5 GSchV);
+- b. bewilligt die Wasserentnahmen und setzt die Restwassermengen sowie die Dotierwassermengen fest (Art. 29 und 35 GSchG, Art. 33 GSchV), soweit hiefür nicht der Regierungsrat gemäss Art. 2 Abs. 1 Bst. f dieser Verordnung zuständig ist;
+- c. bewilligt die Verbauung und Korrektion von Gewässern (Art. 37 GSchG);
+- d. bewilligt das Überdecken und das Eindolen von Fliessgewässern (Art. 38 GSchG);
+- e. bewilligt das Einbringen von festen Stoffen in die Seen (Art. 39 GSchG);
+- f. bewilligt die Spülung und Entleerung von Stauräumen (Art. 40 GSchG, Art. 42 GSchV);
+- g. bewilligt Ausnahmen bei der Beseitigung des Treibguts (Art. 41 GSchG);
+- h. bewilligt die Entnahme von Kies, Sand und anderen Materialien aus Gewässern (Art. 44 GSchG, Art. 43 GSchV);
+- i. ordnet zusätzliche Massnahmen bei erhöhtem Risiko von Gewässerverunreinigungen durch Abwasser an (Art. 16 GSchV);
+- k. \* bezeichnet Einwohnergemeinden, die einzeln oder zusammen regionale Werkhöfe für die Trinkwasserversorgung in Notlagen führen müssen (Art. 5 VTN).
 
-1
+<sup>3</sup> Das zuständige Departement kann im Rahmen des Staatsvoranschlagskredits Dritte zur Mitwirkung beim Vollzug dieser Verordnung beiziehen.
 
-Das zuständige Departement überwacht den Vollzug der Bundesgesetzgebung sowie dieser Verordnung.
-2
+###### Art. 4 Zuständiges Amt
 
-Das zuständige Departement:
-a. genehmigt die regionalen und kommunalen Entwässerungsplanungen
-(Art. 7 GSchG, Art. 4 und 5 GSchV);
-b. bewilligt die Wasserentnahmen und setzt die Restwassermengen sowie
-die Dotierwassermengen fest (Art. 29 und 35 GSchG, Art. 33 GSchV),
-soweit hiefür nicht der Regierungsrat gemäss Art. 2 Abs. 1 Bst. f dieser
-Verordnung zuständig ist;
-c. bewilligt die Verbauung und Korrektion von Gewässern (Art. 37 GSchG);
-d. bewilligt das Überdecken und das Eindolen von Fliessgewässern (Art. 38
-GSchG);
-e. bewilligt das Einbringen von festen Stoffen in die Seen (Art. 39 GSchG);
-f. bewilligt die Spülung und Entleerung von Stauräumen (Art. 40 GSchG,
-Art. 42 GSchV);
-g. bewilligt Ausnahmen bei der Beseitigung des Treibguts (Art. 41 GSchG);
-h. bewilligt die Entnahme von Kies, Sand und anderen Materialien aus
-Gewässern (Art. 44 GSchG, Art. 43 GSchV);
-i. ordnet zusätzliche Massnahmen bei erhöhtem Risiko von
-Gewässerverunreinigungen durch Abwasser an (Art. 16 GSchV);
-k. bezeichnet Einwohnergemeinden, die einzeln oder zusammen regionale
-Werkhöfe für die Trinkwasserversorgung in Notlagen führen müssen
-(Art. 5 VTN).6
-3
+<sup>1</sup> Das zuständige Amt vollzieht die Gewässerschutzgesetzgebung und die Massnahmen zur Sicherstellung der Trinkwasserversorgung in Notlagen auf Grund der Gesetzgebung des Bundes sowie dieser Verordnung, soweit durch kantonales Recht keine andere Vollzugsbehörde oder Amtsstelle bezeichnet ist oder Dritte damit beauftragt sind.
 
-Das zuständige Departement kann im Rahmen des Staatsvoranschlagskredits Dritte zur Mitwirkung beim Vollzug dieser Verordnung beiziehen.
-Art. 4
+###### Art. 5 Einwohnergemeinden
 
-Zuständiges Amt
+<sup>1</sup> Die Einwohnergemeinden vollziehen die ihnen aus der Gesetzgebung des Bundes und dieser Verordnung zugewiesenen Aufgaben und stellen die Trinkwasserversorgung in Notlagen auf ihrem Gebiet sicher.
 
-Das zuständige Amt vollzieht die Gewässerschutzgesetzgebung und die
-Massnahmen zur Sicherstellung der Trinkwasserversorgung in Notlagen auf
-Grund der Gesetzgebung des Bundes sowie dieser Verordnung, soweit
-durch kantonales Recht keine andere Vollzugsbehörde oder Amtsstelle
-bezeichnet ist oder Dritte damit beauftragt sind.
-Art. 5
-1
+<sup>2</sup> Die Einwohnergemeinden:
 
-Einwohnergemeinden
+- a. erstellen die Entwässerungsplanungen, halten diese auf dem aktuellen Stand und setzen die entsprechenden Massnahmen um (Art. 7 GSchG, Art. 4 und 5 GSchV);
+- b. erstellen und unterhalten die öffentlichen Abwasseranlagen und sorgen für einen wirtschaftlichen, fachgerechten Betrieb und Unterhalt der Anlagen (Art. 10 GSchG);
+- c. betreiben Sammelstellen für wassergefährdende Flüssigkeiten (Art. 22 GSchG);
+- d. erlassen ein Reglement für die Siedlungsentwässerung mit kostendeckenden und verursachergerechten Abgaben (Art. 60a GSchG);
+- e. melden Verunreinigungen von Gewässern dem zuständigen kantonalen Amt, wirken mit bei Abklärungen der Ursachen und ordnen in ihrem Zuständigkeitsbereich Massnahmen an (Art. 47 GSchV);
+- f. stellen die Trinkwasserversorgung in Notlagen sicher und dokumentieren diese (Art. 11 und 12 VTN).
 
-Die Einwohnergemeinden vollziehen die ihnen aus der Gesetzgebung des
-Bundes und dieser Verordnung zugewiesenen Aufgaben und stellen die
-Trinkwasserversorgung in Notlagen auf ihrem Gebiet sicher.
+<sup>3</sup> Die Einwohnergemeinden können zur Erbringung der Leistungen mit anderen Gemeinden Vereinbarungen abschliessen, Zweckverbände oder andere Organisationen gründen oder Private beiziehen.
 
-Kantonale Gewässerschutzverordnung
+# 3. Förderbeiträge
 
-783.11
+###### Art. 6 Kantonsbeiträge
 
-2
+<sup>1</sup> An die beitragsberechtigten Kosten können im Rahmen des Staatsvoranschlagskredits Kantonsbeiträge ausgerichtet werden für: \*
 
-Die Einwohnergemeinden:
-a. erstellen die Entwässerungsplanungen, halten diese auf dem aktuellen
-Stand und setzen die entsprechenden Massnahmen um (Art. 7 GSchG,
-Art. 4 und 5 GSchV);
-b. erstellen und unterhalten die öffentlichen Abwasseranlagen und sorgen
-für einen wirtschaftlichen, fachgerechten Betrieb und Unterhalt der
-Anlagen (Art. 10 GSchG);
-c. betreiben Sammelstellen für wassergefährdende Flüssigkeiten (Art. 22
-GSchG);
-d. erlassen ein Reglement für die Siedlungsentwässerung mit kostendeckenden und verursachergerechten Abgaben (Art. 60a GSchG);
-e. melden Verunreinigungen von Gewässern dem zuständigen kantonalen
-Amt, wirken mit bei Abklärungen der Ursachen und ordnen in ihrem
-Zuständigkeitsbereich Massnahmen an (Art. 47 GSchV);
-f. stellen die Trinkwasserversorgung in Notlagen sicher und dokumentieren
-diese (Art. 11 und 12 VTN).
-3
+- a. die Erstellung neuer Anlagen und Einrichtungen zur Stickstoffelimination bei Abwasserreinigungsanlagen (Art. 61 GSchG);
+- b. die Erstellung neuer Kanalisationen anstelle von Anlagen und Einrichtungen zur Stickstoffelimination bei Abwasserreinigungsanlagen (Art. 61 GSchG);
+- c. die Erstellung und Beschaffung neuer Anlagen und Einrichtungen zur Entsorgung von Sonderabfällen (Art. 62 GSchG);
+- d. Massnahmen in der Landwirtschaft zur Verhinderung der Abschwemmung und Auswaschung von Stoffen (Art. 62a GSchG).
 
-Die Einwohnergemeinden können zur Erbringung der Leistungen mit
-anderen Gemeinden Vereinbarungen abschliessen, Zweckverbände oder
-andere Organisationen gründen oder Private beiziehen.
+<sup>2</sup> Der Kanton kann im Rahmen des Staatsvoranschlagskredits Dritten für den Erhalt, die Aufwertung und ähnliche Massnahmen an Gewässern Beiträge ausrichten.
 
-III. Förderbeiträge
-Art. 6
+# 4. Schlussbestimmungen
 
-Kantonsbeiträge
+###### Art. 7 Aufhebung bisherigen Rechts
 
-1
+<sup>1</sup> Es werden aufgehoben:
 
-Leistet der Bund Abgeltungen, so können an die beitragsberechtigten
-Summen im Rahmen des Staatsvoranschlagskredits Kantonsbeiträge
-ausgerichtet werden für:
-a. die Erstellung neuer Anlagen und Einrichtungen zur Stickstoffelimination
-bei Abwasserreinigungsanlagen (Art. 61 GSchG);
-b. die Erstellung neuer Kanalisationen anstelle von Anlagen und
-Einrichtungen zur Stickstoffelimination bei Abwasserreinigungsanlagen
-(Art. 61 GSchG);
-c. die Erstellung und Beschaffung neuer Anlagen und Einrichtungen zur
-Entsorgung von Sonderabfällen (Art. 62 GSchG);
-d. Massnahmen in der Landwirtschaft zur Verhinderung der Abschwemmung und Auswaschung von Stoffen (Art. 62a GSchG).
-2
+- a. die Vollziehungsverordnung zum eidgenössischen Gewässerschutzgesetz vom 27. Februar 1976[^5];
+- b. ...[^6]
 
-Der Kanton kann im Rahmen des Staatsvoranschlagskredits Dritten für den
-Erhalt, die Aufwertung und ähnliche Massnahmen an Gewässern Beiträge
-ausrichten.
+###### Art. 8 Inkrafttreten
 
-IV. Schlussbestimmungen
-Art. 7
+<sup>1</sup> Diese Verordnung tritt am 1. Mai 2006 in Kraft.
 
-Aufhebung bisherigen Rechts
+**Informationen zum Erlass**
 
-Es werden aufgehoben:
-a. die Vollziehungsverordnung zum eidgenössischen Gewässerschutzgesetz vom 27. Februar 19767;
-b. Art. 9 Abs. 2 und 5 der Feuerpolizeiverordnung vom 30. Oktober 19708.
-Art. 8
+Ursprüngliche Fundstelle: OGS 2006, 23
 
-Inkrafttreten
+geändert durch
 
-Diese Verordnung tritt am 1. Mai 2006 in Kraft.
+- das Gesetz über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (OGS 2007, 13 und 25),
+- das Gesetz über die Umsetzung der Neuverteilung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) vom 29. Juni 2007, in Kraft seit 1. Januar 2008 (OGS 2007, 38)
 
-Kantonale Gewässerschutzverordnung
+OGS 2006, 23
 
-1
+# Änderungstabelle - Nach Beschluss
 
-2
-3
-4
-5
-6
-7
-8
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 16.03.2006 | 01.05.2006 | Erlass | Erstfassung | OGS 2006, 23 |
+| 15.03.2007 | 01.08.2007 | Art. 3 Abs. 2, k. | geändert | OGS 2007, 13 |
+| 29.06.2007 | 01.01.2008 | Art. 6 Abs. 1 | geändert | OGS 2007, 38 |
 
-783.11
+# Änderungstabelle - Nach Artikel
 
-ABl 2006, 446; geändert durch das Gesetz über die Bereinigung der amtlichen
-Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August
-2007 (ABl 2007, 420)
-SR 814.20
-SR 814.201
-SR 531.32
-GDB 101
-Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 34.)
-LB XV, 328, XVII, 8, XVIII, 125, und ABl 2001, 109
-GDB 546.21
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 16.03.2006 | 01.05.2006 | Erstfassung | OGS 2006, 23 |
+| Art. 3 Abs. 2, k. | 15.03.2007 | 01.08.2007 | geändert | OGS 2007, 13 |
+| Art. 6 Abs. 1 | 29.06.2007 | 01.01.2008 | geändert | OGS 2007, 38 |
+
+[^1]: SR 814.20
+[^2]: SR 814.201
+[^3]: SR 531.32
+[^4]: GDB 101.0
+[^5]: OGS 1976, 77, OGS 1980, 5, OGS 1983, 52, OGS 2001, 6
+[^6]: Die Änderungen bisherigen Rechts sind im entsprechenden Erlass nachgeführt und können unter OGS 2006, 23 konsultiert werden
