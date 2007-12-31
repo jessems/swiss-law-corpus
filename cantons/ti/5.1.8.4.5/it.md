@@ -3,11 +3,14 @@ jurisdiction: "TI"
 number: "5.1.8.4.5"
 title: "Regolamento concernente il riconoscimento dei diplomi delle scuole universitarie per i docenti e le docenti del livello secondario I"
 lang: "it"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/127638/it"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/127648/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22781"
 format: "pdf"
 ---
+
+5.1.8.4.5: R concernente il riconoscimento dei diplomi delle scuole universitarie per i docenti e le docenti del
+livello secondario I - 26 agosto 1999
 
 5.1.8.4.5
 Regolamento
@@ -25,7 +28,8 @@ Art. 1
 I diplomi delle scuole universitarie per i docenti e le docenti del livello secondario I, rilasciati o
 riconosciuti da uno o più Cantoni, vengono riconosciuti dalla CDPE, se soddisfano le esigenze minime
 previste dal presente regolamento.
-Campo di applicazione1)
+[1]
+Campo di applicazione
 Art. 2
 Il presente regolamento si applica ai diplomi d’insegnamento che:
 a. attestano che la formazione è stata compiuta in una scuola universitaria; e
@@ -37,7 +41,8 @@ Scopo
 Art. 3
 La formazione permette di acquisire le competenze cognitive e pratiche per l’educazione e la
 formazione delle allieve e degli allievi del livello secondario I nelle materie d’insegnamento menzionate
-nell’allegato al presente regolamento.2)
+[2]
+nell’allegato al presente regolamento.
 2
 La formazione prepara, in particolare, le diplomate e i diplomati ad essere in grado di:
 a.
@@ -52,13 +57,15 @@ e. collaborare all’elaborazione e alla realizzazione di progetti pedagogici; e
 f.
 procedere ad una valutazione del proprio lavoro e di pianiﬁcare il proprio perfezionamento
 professionale e la propria formazione complementare.
-Condizioni d’ammissione3)
+[3]
+Condizioni d’ammissione
 1
 Art. 4
 L’ammissione alla formazione richiede un certiﬁcato di maturità liceale, un diploma
 d’insegnamento per il livello elementare riconosciuto dalla CDPE o un diploma di una scuola universitaria
 professionale. Le persone titolari di una maturità professionale che hanno superato l’esame complementare
-definito nel Regolamento Passerella4)sono ammesse come le persone con una maturità liceale.
+[4]
+definito nel Regolamento Passerella sono ammesse come le persone con una maturità liceale.
 2
 Le persone titolari di una maturità specializzata, di un certiﬁcato rilasciato da una Scuola specializzata per
 le professioni sanitarie e sociali (SSPSS) riconosciuta, di una maturità professionale, o di un diploma
@@ -68,23 +75,26 @@ dell’inizio della formazione devono provare, mediante un esame complementare, 
 conoscenze generali è equivalente a quello acquisito nell’ambito della maturità liceale. La lista delle materie
 e il livello di questo esame corrispondono a quello della passerella tra la maturità professionale e
 l’università.
-Caratteristiche della formazione5)
+
+[5]
+Caratteristiche della formazione
 1
 Art. 5
 La formazione mette in relazione teoria e pratica, insegnamento e ricerca.
 2
 La formazione si basa su un piano di studi approvato o emanato dal Cantone o da più Cantoni. Essa
-
 comprende in particolare una formazione scientiﬁca o speciﬁca e una formazione in didattica delle
 discipline, una formazione nel settore delle scienze dell’educazione (compresi gli aspetti della pedagogia
 specializzata e della pedagogia interculturale), così come una formazione professionale pratica.
 3
 La formazione può essere proposta in modo integrato o consecutivo.
-Volume della formazione 6)
+[6]
+Volume della formazione
 1
 Art. 6
 La formazione comprende 270-300 crediti secondo il sistema europeo di accumulazione e
-trasferimento dei crediti (ECTS).7)
+[7]
+trasferimento dei crediti (ECTS).
 2
 Il volume della formazione nelle singole materie è di:
 a. almeno 120 crediti per la formazione scientifica o specifica e la formazione in didattica delle discipline;
@@ -102,7 +112,8 @@ riconoscimento dei diplomi d’insegnamento per le scuole di maturità del 4 giu
 5
 La formazione eﬀettuata precedentemente, rilevante per l’ottenimento del diploma, in particolare una
 formazione di docente, è presa in considerazione in modo adeguato.
-Qualifiche dei docenti e delle docenti 8)
+[8]
+Qualifiche dei docenti e delle docenti
 1
 Art. 7
 I docenti e le docenti possiedono un titolo di una scuola universitaria nella o nelle discipline
@@ -139,23 +150,26 @@ la menzione «Diploma d’insegnamento per il livello secondario I», rispettiva
 d’insegnamento per il livello secondario I e le scuole di maturità»;
 d. l’indicazione delle discipline che la diplomata o il diplomato sono abilitati ad insegnare;
 e. la firma dell’istanza competente; nonché
-f. il luogo e la data. 9)
+[9]
+f. il luogo e la data.
 2
+
+2
+
 Il diploma riconosciuto è contrassegnato dalla menzione aggiuntiva «Il diploma è riconosciuto a livello
 svizzero (decisione della Conferenza svizzera dei direttori cantonali della pubblica educazione del ...)».
-Titolo10)
-Art. 12
-
+[10]
+Titolo
 1
-
+Art. 12
 Il titolare e la titolare di un diploma riconosciuto sono legittimati a portare il titolo di «docente
-
 diplomata per il livello secondario I (CDPE)» o di «docente diplomato per il livello secondario I (CDPE)»,
 rispettivamente di «docente diplomata per il livello secondario I e le scuole di maturità (CDPE)» o di
 «docente diplomato per il livello secondario I e le scuole di maturità (CDPE)».
 2
 La denominazione dei titoli nell’ambito della riforma di Bologna segue il Regolamento concernente i titoli
-della CDPE.11)
+[11]
+della CDPE.
 III. Procedura di riconoscimento
 Commissione di riconoscimento
 1
@@ -194,7 +208,8 @@ Registro
 Art. 16
 
 La CDPE tiene un registro dei diplomi riconosciuti.
-IV./Art. 1712)
+[12]
+IV./Art. 17
 V. Rimedi di diritto
 
 Art. 18
@@ -210,25 +225,32 @@ I diplomi cantonali o riconosciuti da uno o più Cantoni, che sono stati rilasci
 riconoscimento ai sensi del presente regolamento, sono pure riconosciuti dopo il riconoscimento dei primi
 diplomi secondo il presente regolamento, quando:
 a. soddisfano le condizioni all’art. 2 lett. b; e
-b. attestano una formazione a tempo pieno di una durata di almeno sei semestri. 13)
+[13]
+b. attestano una formazione a tempo pieno di una durata di almeno sei semestri.
 2
 I diplomi riconosciuti da uno o più Cantoni, che sono stati rilasciati prima dell’attribuzione del
 riconoscimento ai sensi del presente regolamento, ma che non soddisfano le esigenze postulate al
 capoverso 1, sono riconosciuti se i loro titolari comprovano che hanno esercitato un’attività di insegnamento
-al livello secondario I per cinque anni.14)
+
+[14]
+al livello secondario I per cinque anni.
 3
 I titolari e le titolari di un diploma riconosciuto ai sensi del cpv. 1 o del cpv. 2 sono abilitati a portare il titolo
-corrispondente menzionato all’art. 12 cpv. 1.15)
+[15]
+corrispondente menzionato all’art. 12 cpv. 1.
 4
 Il segretariato della commissione di riconoscimento rilascia, su richiesta, un attestato di riconoscimento.
 Qualifiche dei docenti e delle docenti
 Art. 20
 L’art. 7 cpv. 1 si applica unicamente ai docenti e alle docenti assunti dopo un periodo di cinque
-
 anni a decorrere dall’entrata in vigore del presente regolamento.
-2. Disposizioni transitorie circa le modifiche del 28 ottobre 2005 16)
+2. Disposizioni transitorie circa le modifiche del 28 ottobre 2005
+
+[16]
+
 Formazione di diploma secondo il precedente
-regime giuridico17)
+[17]
+regime giuridico
 1
 Art. 21
 Le scuole universitarie possono autorizzare studentesse e studenti a cominciare la formazione
@@ -241,7 +263,8 @@ regime. Le scuole universitarie possono prevedere una mutazione verso i cicli co
 disposizioni, ma questo cambio non deve comportare svantaggi per le studentesse e gli studenti che hanno
 già cominciato.
 Procedure di riconoscimento secondo il
-precedente regime giuridico18)
+[18]
+precedente regime giuridico
 1
 Art. 22
 Le richieste di riconoscimento inoltrate oltre sotto il precedente regime giuridico sono valutate in
@@ -256,7 +279,8 @@ soddisfare le nuove disposizioni.
 Tutte le richieste di riconoscimento inoltrate oltre due anni dopo l’entrata in vigore delle modiﬁche del 28
 ottobre 2005 sono valutate secondo il nuovo regime giuridico.
 Revisione delle decisioni
-di riconoscimento19)
+[19]
+di riconoscimento
 1
 Art. 23
 I cicli di studio, i cui diplomi sono stati riconosciuti dal Comitato della CDPE in base al
@@ -269,19 +293,24 @@ commissione di riconoscimento propone al Comitato della CDPE di confermare la de
 riconoscimento. Se l’esame mostra al contrario che gli adeguamenti attuati sono insuﬃcienti, la decisione di
 conferma del riconoscimento è legata a delle condizioni.
 3. Entrata in vigore
+Art. 24
+
 1
 
-Art. 24
 Il presente regolamento entra in vigore il 1° gennaio 2000.
-2
-Le modifiche del 28 ottobre 2005 entrano in vigore il 1° gennaio 2006. 20)
+
+[20]
+Le modifiche del 28 ottobre 2005 entrano in vigore il 1° gennaio 2006.
 3
 Il regolamento è applicabile a tutti i Cantoni che hanno aderito all’Accordo sul riconoscimento dei diplomi.
+2
+
 Nota: nel testo il termine «scuola universitaria» è da intendersi quale termine generale con cui vengono
 designate le università, i politecnici federali e le scuole universitarie professionali, ivi incluse le alte scuole
 pedagogiche.
 ALLEGATO
 Lista delle discipline d’insegnamento autorizzate
+
 -
 
 Tedesco
@@ -294,9 +323,6 @@ Latino
 Matematica
 Informatica
 Biologia
-
--
-
 Chimica
 Fisica
 Storia
@@ -316,84 +342,54 @@ cantonali.
 
 Pubblicato nel BU 2008, 169.
 
-Note:
-1)
+[1]
+[2]
+[3]
+[4]
 
 Modifica del 28 ottobre 2005.
-
-2)
-
+Modifica del 28 ottobre 2005.
 Modifica del 28 ottobre 2005.
 
-3)
-
+Regolamento concernente il riconoscimento dell’attestato di maturità professionale per l’ammissione alle
+scuole universitarie (Regolamento Passerella), del 4 marzo 2004.
+[5]
 Modifica del 28 ottobre 2005.
-
-4)
-Regolamento concernente il riconoscimento dell’attestato di maturità professionale per
-l’ammissione alle scuole universitarie (Regolamento Passerella), del 4 marzo 2004.
-5)
-
+[6]
 Modifica del 28 ottobre 2005.
-
-6)
-
+[7]
+Determinanti sono le Direttive per l’applicazione della dichiarazione di Bologna nelle scuole universitarie
+professionali e nelle alte scuole pedagogiche, promulgate dal Consiglio delle scuole universitarie professionali il 5
+dicembre 2002, come pure le Direttive per il rinnovamento coordinato dell’insegnamento nelle università svizzere
+nell’ambito del processo di Bologna (Direttive Bologna) emanate dalla Conferenza universitaria svizzera il 4
+dicembre 2003.
+[8]
 Modifica del 28 ottobre 2005.
-
-7)
-Determinanti sono le Direttive per l’applicazione della dichiarazione di Bologna nelle scuole
-universitarie professionali e nelle alte scuole pedagogiche, promulgate dal Consiglio delle scuole
-universitarie professionali il 5 dicembre 2002, come pure le Direttive per il rinnovamento coordinato
-dell’insegnamento nelle università svizzere nell’ambito del processo di Bologna (Direttive Bologna) emanate
-dalla Conferenza universitaria svizzera il 4 dicembre 2003.
-8)
-
+[9]
 Modifica del 28 ottobre 2005.
-
-9)
-
+[10]
 Modifica del 28 ottobre 2005.
-
-10)
-
-Modifica del 28 ottobre 2005.
-
-11)
-Regolamento concernente la denominazione, nell’ambito della riforma di Bologna, dei diplomi e
-dei master di perfezionamento nel campo della formazione delle insegnanti e degli insegnanti (Regolamento
-concernente i titoli) del 28 ottobre 2005.
-12)
-
+[11]
+Regolamento concernente la denominazione, nell’ambito della riforma di Bologna, dei diplomi e dei master di
+perfezionamento nel campo della formazione delle insegnanti e degli insegnanti (Regolamento concernente i titoli)
+del 28 ottobre 2005.
+[12]
 Abrogato; modifica del 27 ottobre 2006 entrata in vigore il 1° gennaio 2008.
-
-13)
-
+[13]
 Modifica del 23/24 ottobre 2003.
-
-14)
-
+[14]
+Modifica del 28 ottobre 2005.
+[15]
 Modifica del 28 ottobre 2005.
 
-15)
+[16]
+[17]
+[18]
+[19]
+[20]
 
 Modifica del 28 ottobre 2005.
-
-16)
-
 Modifica del 28 ottobre 2005.
-
-17)
-
 Modifica del 28 ottobre 2005.
-
-18)
-
 Modifica del 28 ottobre 2005.
-
-19)
-
-Modifica del 28 ottobre 2005.
-
-20)
-
 Modifica del 28 ottobre 2005.
