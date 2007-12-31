@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.140"
 title: "Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2007-05-01"
-source: "https://www.lexfind.ch/tolv/50117/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/50131/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9467"
 format: "pdf"
 ---
@@ -289,7 +289,7 @@ die Durchführung besonderer Anlässe des Grossen Rates;
 
 u)
 
-die Vorbereitung der Wahlen gemäss Artikel 57 des Gesetzes 5 ;
+5 die Vorbereitung der Wahlen gemäss Artikel 57 des Gesetzes 6 , soweit nicht eine Kommission zuständig ist;
 
 v)
 
@@ -517,7 +517,7 @@ Arbeiten;
 
 c)
 
-6 berät weitere Berichte zuhanden des Grossen Rates vor;
+7 berät weitere Berichte zuhanden des Grossen Rates vor;
 
 d)
 
@@ -530,7 +530,7 @@ e)
 
 f)
 
-instruiert im Sinne von Artikel 56 des Grossratsgesetzes 7 an den Grossen Rat gerichtete Aufsichtsbeschwerden
+instruiert im Sinne von Artikel 56 des Grossratsgesetzes 8 an den Grossen Rat gerichtete Aufsichtsbeschwerden
 gegen die Regierung.
 
 3 Die Geschäftsprüfungskommission als Finanzprüfungsinstanz:
@@ -541,7 +541,7 @@ a)
 
 b)
 
-8 prüft das Budget, die Nachtragskreditgesuche und den Geschäftsbericht;
+9 prüft das Budget, die Nachtragskreditgesuche und den Geschäftsbericht;
 
 c)
 
@@ -560,7 +560,7 @@ vorlegen will.
 
 a)
 
-…9
+… 10
 
 b)
 
@@ -600,7 +600,7 @@ Art.
 
 24
 
-3. Sekretariat
+3. Kantonale Finanzkontrolle 11
 
 Die kantonale Finanzkontrolle verkehrt mit der Geschäftsprüfungskommission direkt. Sie erteilt ihr jede Auskunft, die für
 die Ausübung der Oberaufsicht dienlich ist.
@@ -644,7 +644,7 @@ Erwahrung der Regierungsratswahlen;
 
 c)
 
-Beschwerden an den Grossen Rat im Sinne von Artikel 52 Grossratsgesetz 10 ;
+Beschwerden an den Grossen Rat im Sinne von Artikel 52 Grossratsgesetz 12 ;
 
 d)
 
@@ -661,6 +661,11 @@ Gerichte sowie die Aufsichtskommissionen über die Notare und Rechtsanwälte bet
 Geschäftsprüfungskommission Stellung.
 5 Sie entscheidet Beschwerden gegen die Regierungsratswahlen.
 
+6
+
+13 Sie bereitet die Wahlen in das Kantons- und das Verwaltungsgericht im Sinne des Gerichtsorganisationsgesetzes
+
+vor.
 Art.
 
 27
@@ -756,8 +761,7 @@ Vorbereitung der Sessionen;
 
 b)
 
-Führung des Sekretariates der Leitungsorgane und der Kommissionen mit Ausnahme der
-Geschäftsprüfungskommission;
+14 Führung des Sekretariates der Leitungsorgane und der Kommissionen;
 
 c)
 
@@ -771,10 +775,16 @@ e)
 
 Information der Öffentlichkeit im Auftrag des Grossen Rates.
 
-2 Als Abteilung der Standeskanzlei ist das Ratssekretariat fachlich den Organen des Grossen Rates unterstellt. Die
+2
 
-Leiterin oder der Leiter und weitere Angehörige werden auf Antrag der Kanzleidirektorin oder des Kanzleidirektors von
-der Präsidentenkonferenz angestellt.
+15 Als Abteilung der Standeskanzlei ist das Ratssekretariat fachlich den Organen des Grossen Rates unterstellt.
+
+3
+
+16 Die Präsidentenkonferenz stellt die Leiterin oder den Leiter des Ratssekretariates und weitere Mitarbeitende an, die
+
+Geschäftsprüfungskommission ihre Sekretärin oder ihren Sekretär. Der Kanzleidirektorin oder dem Kanzleidirektor steht
+ein Antragsrecht zu.
 Art.
 
 33
@@ -874,6 +884,7 @@ Taggeld
 2 Die Standespräsidentin oder der Standespräsident erhält ausserdem eine einmalige Präsidial- und
 
 Repräsentationszulage von 12 000 Franken, die Standesvizepräsidentin oder der Standesvizepräsident eine einmalige
+
 Repräsentationszulage von 4 000 Franken.
 Art.
 
@@ -884,7 +895,6 @@ Mahlzeiten- und Übernachtungsentschädigung
 1 Die Mitglieder des Grossen Rates erhalten für jede Sitzung in Chur eine Mahlzeitenentschädigung von 60 Franken und
 
 im Falle der Übernachtung eine zusätzliche Entschädigung von 150 Franken.
-
 2 Die Übernachtungsentschädigung entfällt für Mitglieder, die in einem Umkreis von 25 Kilometer Fahrstrecke wohnen.
 3 Bei Sitzungen ausserhalb von Chur erhalten alle Mitglieder des Grossen Rates eine Spesenentschädigung von 130
 
@@ -974,7 +984,6 @@ Fraktionspräsidentin oder der Fraktionspräsident stellt dem Finanz- und Milit�
 2 Überdies erhalten die Fraktionen jährlich eine Grundentschädigung von 4 000 Franken und eine Entschädigung für
 
 jedes Fraktionsmitglied von 300 Franken. Anspruch auf die Entschädigung von 300 Franken haben auch jene Mitglieder
-
 des Rates, die keiner Fraktion angehören.
 III.
 
@@ -1063,18 +1072,15 @@ nächsten Sitzung mitzuteilen.
 BERATUNG
 
 A.
-
-Verfahrensablauf
-
 Art.
 
+Verfahrensablauf
 49
 
 Eintreten
 
 Bei Sachvorlagen behandelt der Rat zunächst die Eintretensfrage. Liegt kein begründeter Antrag der Regierung oder bei
 Vorlagen über Anträge auf Direktbeschluss und parlamentarische Initiativen der zuständigen Vorberatungskommission
-
 vor, kann Eintreten nur mit Zweidrittelmehrheit beschlossen werden.
 Art.
 
@@ -1260,7 +1266,6 @@ Stichentscheid
 
 Die Präsidentin oder der Präsident stimmt mit. Stehen die Stimmen ein, so entscheidet sie oder er, und zwar ohne
 Rücksicht auf die schon abgegebene Stimme.
-
 4.
 Art.
 
@@ -1458,7 +1463,6 @@ der Gegenstand von der Regierung als Vorlage vorbereitet und innerhalb eines hal
 vorgelegt wird.
 
 4 Wenn die Rückweisung nicht akzeptiert wird, entscheidet der Grosse Rat endgültig.
-
 5 Die Standespräsidentin oder der Standespräsident stellt nach der Beratung durch Abstimmung fest, ob die
 
 parlamentarische Initiative von der Mehrheit der anwesenden Ratsmitglieder vorläufig unterstützt wird. Trifft dies zu, wird
@@ -1507,7 +1511,7 @@ Wahlvorbereitung
 
 1 Die Präsidentenkonferenz nimmt die notwendigen Abklärungen zur Besetzung der Ämter gemäss Artikel 36 Ziffern 3
 
-und 4 der Kantonsverfassung 11 vor.
+und 4 der Kantonsverfassung 17 vor.
 2 Vorschläge müssen der Konferenz in der Regel bis zwei Monate vor der Wahl schriftlich eingereicht werden. Als
 
 Unterlagen sind ein Lebenslauf der kandidierenden Person sowie Angaben zu Ausbildung, Beruf und spezifischer
@@ -1558,7 +1562,7 @@ Art.
 Anwendbares Recht
 
 Fragen, die in der Geschäftsordnung des Grossen Rates nicht geregelt sind, beurteilen sich sinngemäss nach den
-Bestimmungen des Gesetzes über die Ausübung der politischen Rechte im Kanton Graubünden 12 .
+Bestimmungen des Gesetzes über die Ausübung der politischen Rechte im Kanton Graubünden 18 .
 Art.
 
 81
@@ -1621,19 +1625,19 @@ Aufhebung bisherigen Rechts
 Mit dem In-Kraft-Treten dieser Geschäftsordnung werden nachfolgende Erlasse aufgehoben:
 1.
 
-Geschäftsordnung des Grossen Rates vom 29. Mai 1956 13 ;
+Geschäftsordnung des Grossen Rates vom 29. Mai 1956 19 ;
 
 2.
 
-Verordnung über die Entschädigung der Mitglieder und der Fraktionen des Grossen Rates vom 31. Mai 1972 14 ;
+Verordnung über die Entschädigung der Mitglieder und der Fraktionen des Grossen Rates vom 31. Mai 1972 20 ;
 
 3.
 
-Reglement für die Geschäftsprüfungskommission des Grossen Rates vom 26. September 1994 15 ;
+Reglement für die Geschäftsprüfungskommission des Grossen Rates vom 26. September 1994 21 ;
 
 4.
 
-Reglement für die Justizkommission des Grossen Rates vom 5. Oktober 1998 16 .
+Reglement für die Justizkommission des Grossen Rates vom 5. Oktober 1998 22 .
 
 Art.
 
@@ -1661,50 +1665,76 @@ BR 170.100
 
 5
 
-BR 170.100
+Fassung gemäss VO über die Aufhebung und Anpassung grossrätlicher Verordnungen im Zusammenhang mit dem
+Erlass des GOG, Art 2, Ziff. 1, AGS 2007, KA 1043; am 1. Januar 2008 in Kraft getreten.
 
 6
 
-Fassung gemäss GRB vom 17. Oktober 2006; B vom 12. Juni 2006, 995; GRP 2006/2007, 459; am 1. Mai 2007 in Kraft
-getreten.
+BR 170.100
 
 7
 
-BR 170.100
+Fassung gemäss GRB vom 17. Oktober 2006; B vom 12. Juni 2006, 995; GRP 2006/2007, 459; am 1. Mai 2007 in Kraft
+getreten.
 
 8
+
+BR 170.100
+
+9
 
 Fassung gemäss GRB vom 17. Oktober 2006; B vom 12. Juni 2006, 995; GRP 2006/2007, 459; am 1. Mai 2007 in Kraft
 getreten.
 
-9
+10
 
 Aufgehoben gemäss GRP 2005/2006, 1299; B vom 7. März 2006; 1200; am 1. Januar 2007 in Kraft getreten.
 
-10
-
-BR 170.100
-
 11
 
-BR 110.100
+Fassung gemäss GRP 2007/2008, 118; B vom 29. Mai 2007, 209; am 1. Januar 2008 in Kraft getreten.
 
 12
 
-BR 150.100
+BR 170.100
 
 13
 
-aRB 67; AGS 1967, 358, AGS 1971, 12, AGS 1972, 6 und 116 sowie weitere Änderungen gemäss Register AGS
+Einfügung gemäss VO über die Aufhebung und Anpassung grossrätlicher Verordnungen im Zusammenhang mit dem
+Erlass des GOG, Art 2, Ziff. 1, AGS 2007, KA 1043; am 1. Januar 2008 in Kraft getreten.
 
 14
 
-AGS 1972, 136, AGS 1974, 658 und weitere Änderungen gemäss Register AGS
+Fassung gemäss GRP 2007/2008, 118; B vom 29. Mai 2007, 209; am 1. Januar 2008 in Kraft getreten.
 
 15
 
-AGS 1994, 3205
+Fassung gemäss GRP 2007/2008, 118; B vom 29. Mai 2007, 209; am 1. Januar 2008 in Kraft getreten.
 
 16
+
+Einfügung gemäss GRP 2007/2008, 118; B vom 29. Mai 2007, 209; am 1. Januar 2008 in Kraft getreten.
+
+17
+
+BR 110.100
+
+18
+
+BR 150.100
+
+19
+
+aRB 67; AGS 1967, 358, AGS 1971, 12, AGS 1972, 6 und 116 sowie weitere Änderungen gemäss Register AGS
+
+20
+
+AGS 1972, 136, AGS 1974, 658 und weitere Änderungen gemäss Register AGS
+
+21
+
+AGS 1994, 3205
+
+22
 
 KA 2000, 658 und AGS 2003, 1490

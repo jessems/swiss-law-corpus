@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.140"
 title: "Geschäftsordnung des Grossen Rates"
 lang: "it"
-version: "2007-05-01"
-source: "https://www.lexfind.ch/tolv/50117/it"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/50131/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9467"
 format: "pdf"
 ---
@@ -285,8 +285,9 @@ l'organizzazione di particolari eventi del Gran Consiglio;
 
 u)
 
-la preparazione delle elezioni conformemente all'articolo 57 della legge 5 ;
+5 la preparazione delle elezioni conformemente all'articolo 57 della legge 6 , se la competenza non spetta a una
 
+commissione;
 v)
 
 altri affari affidatile dal Gran Consiglio.
@@ -333,7 +334,6 @@ Art.
 Numero legale e votazioni
 
 1 Le commissioni sono in numero legale se sono presenti due terzi dei membri.
-
 2 La votazione è a scrutinio aperto. In caso di parità di voti decide il presidente.
 3 I membri delle commissioni sono tenuti ad esprimere il loro voto nelle deliberazioni della commissione.
 
@@ -449,7 +449,6 @@ h)
 Commissione per l'economia e le tasse.
 
 2 Esso può istituire altre commissioni permanenti e sciogliere commissioni esistenti.
-
 3 Qualora un membro di una commissione permanente sia costantemente assente, il Gran Consiglio procede ad una
 
 nomina sostitutiva per il periodo di carica rimanente.
@@ -508,7 +507,7 @@ si informa a posteriori circa l'attività amministrativa e l'andamento degli aff
 
 c)
 
-6 esamina in via preliminare altri rapporti a destinazione del Gran Consiglio;
+7 esamina in via preliminare altri rapporti a destinazione del Gran Consiglio;
 
 d)
 
@@ -521,7 +520,7 @@ controlla se si è tenuto conto delle osservazioni da essa fatte in precedenti r
 
 f)
 
-istruisce ai sensi dell'articolo 56 della legge sul Gran Consiglio 7 i ricorsi di vigilanza contro il Governo indirizzati al
+istruisce ai sensi dell'articolo 56 della legge sul Gran Consiglio 8 i ricorsi di vigilanza contro il Governo indirizzati al
 Gran Consiglio.
 
 3 La Commissione della gestione in qualità di istanza di verifica delle finanze:
@@ -532,7 +531,7 @@ controlla l'intera gestione finanziaria e si occupa del suo sviluppo a lungo ter
 
 b)
 
-8 esamina il preventivo, le domande di credito aggiuntivo e il rapporto di gestione;
+9 esamina il preventivo, le domande di credito aggiuntivo e il rapporto di gestione;
 
 c)
 
@@ -552,7 +551,7 @@ ultime al Gran Consiglio per la decisione.
 
 a)
 
-…9
+… 10
 
 b)
 
@@ -560,6 +559,7 @@ verificare progetti e affari con conseguenze finanziarie esaminati in via prelim
 anche formulare proposte all'indirizzo del Gran Consiglio.
 
 Il Gran Consiglio può attribuire alla Commissione della gestione ulteriori compiti.
+
 5 Decreti e decisioni del Governo, dei Dipartimenti e degli uffici non possono essere né abrogati né modificati dalla
 
 Commissione della gestione.
@@ -592,7 +592,7 @@ Art.
 
 24
 
-3. Segretariato
+3. Controllo cantonale delle finanze 11
 
 Il Controllo cantonale delle finanze opera direttamente con la Commissione della gestione. Esso le comunica qualsiasi
 informazione utile all'esercizio della supervisione.
@@ -637,7 +637,7 @@ convalida delle elezioni del Governo;
 
 c)
 
-riscorsi al Gran Consiglio ai sensi dell'articolo 52 della legge sul Gran Consiglio 10 ;
+riscorsi al Gran Consiglio ai sensi dell'articolo 52 della legge sul Gran Consiglio 12 ;
 
 d)
 
@@ -655,7 +655,11 @@ Gran Consiglio.
 trasformazione di impieghi e di crediti aggiuntivi, nella misura in cui tali domande riguardino i tribunali cantonali, nonché
 le commissioni di vigilanza sui notai e sugli avvocati.
 5 Essa decide in merito a ricorsi contro le elezioni dei Consiglieri di Stato.
+6
 
+13 Essa prepara le elezioni nel Tribunale cantonale e nel Tribunale amministrativo conformemente alla legge
+
+sull'organizzazione giudiziaria.
 Art.
 
 27
@@ -668,7 +672,6 @@ del Gran Consiglio.
 2 In merito ad affari importanti la Commissione di giustizia e sicurezza informa il Gran Consiglio durante l'anno e se
 
 necessario formula proposte.
-
 3 La Commissione di giustizia e sicurezza può informare, tramite estratti dei protocolli, gli uffici competenti in merito ad
 
 importanti affari trattati.
@@ -726,9 +729,11 @@ Commissione d'inchiesta e l'esecuzione dell'inchiesta. Esso disciplina in partic
 la funzione del Governo rispettivamente della massima autorità giudiziaria nel procedimento.
 
 5.
-Art.
 
 SERVIZI DEL GRAN CONSIGLIO E TENUTA DEL PROTOCOLLO
+
+Art.
+
 31
 
 Direzione della Cancelleria
@@ -749,8 +754,7 @@ la preparazione delle sessioni;
 
 b)
 
-la gestione della segreteria degli organi direttivi e delle commissioni, ad eccezione della Commissione della
-gestione;
+14 la gestione della segreteria degli organi direttivi e delle commissioni;
 
 c)
 
@@ -764,10 +768,16 @@ e)
 
 l'informazione del pubblico su incarico del Gran Consiglio.
 
-2 Quale sezione della Cancelleria dello Stato la Segreteria del Gran Consiglio è subordinata, dal profilo specialistico, agli
+2
 
-organi del Gran Consiglio. Il capo e altri membri vengono nominati dalla Conferenza dei presidenti su proposta del
-Cancelliere.
+15 Quale sezione della Cancelleria dello Stato, la Segreteria del Gran Consiglio è subordinata, dal profilo specialistico,
+
+agli organi del Gran Consiglio.
+3
+
+16 La Conferenza dei presidenti nomina il capo della Segreteria del Gran Consiglio e altri collaboratori, la Commissione
+
+della gestione nomina il segretario. Il Cancelliere ha un diritto di proposta.
 Art.
 
 33
@@ -873,6 +883,7 @@ pernottamento un'indennità supplementare di 150 franchi.
 
 seduta.
 4 È considerato domicilio il comune in cui sono depositati i documenti di legittimazione.
+
 5 Il presidente e il vicepresidente del Gran Consiglio hanno diritto al rimborso delle spese effettivamente sostenute in
 
 adempienza dei loro doveri di rappresentanza.
@@ -885,7 +896,6 @@ Casi speciali
 1 Durante la sessione le indennità e i rimborsi di cui all'articolo 37 capoverso 1 e all'articolo 38 vengono versati anche per
 
 le domeniche ed i giorni festivi.
-
 2 Se durante la sessione un deputato viene convocato a sedute che danno diritto ad una diaria del Cantone, ma che non
 
 fanno parte della sfera delle attività del Gran Consiglio, la diaria viene versata solo una volta; se le diarie sono differenti,
@@ -1073,6 +1083,7 @@ Nuovo esame
 
 Terminata la deliberazione di dettaglio ogni deputato può proporre di ritornare su singoli articoli o sezioni. La proposta di
 ritornare su una deliberazione e la controproposta possono essere brevemente motivate; il Gran Consiglio decide senza
+
 ulteriori discussioni. Se accoglie la proposta, l'articolo o la sezione in questione è sottoposto ad una nuova deliberazione.
 Art.
 
@@ -1084,7 +1095,6 @@ Prima della votazione finale su un progetto di legge il presidente deve chiedere
 seconda lettura. Se richiesta, una seconda lettura può essere decisa anche per le ordinanze. Nel caso di progetti
 importanti la commissione preparatoria esamina d'ufficio la questione di una seconda lettura e formula proposte
 all'indirizzo del Gran Consiglio.
-
 B.
 
 Proposte
@@ -1106,11 +1116,9 @@ della sua proposta.
 
 richiedere che le vengano trasmesse per l'esame preliminare.
 C.
-
-Interventi
-
 Art.
 
+Interventi
 54
 
 Discussione
@@ -1356,11 +1364,9 @@ Nell'ambito di un rapporto sui lavori finanziari e di vigilanza la Commissione d
 di incarichi. Quando il Governo formula un progetto basato su un incarico, propone lo stralcio dello stesso già nel
 messaggio.
 C.
-
-Interpellanza
-
 Art.
 
+Interpellanza
 70
 
 Procedura
@@ -1369,6 +1375,7 @@ Procedura
 2 L'interpellante può dichiararsi soddisfatto, parzialmente soddisfatto o insoddisfatto della risposta. Tale dichiarazione
 
 può essere esposta in una presa di posizione della durata massima di quattro minuti.
+
 3 Una discussione ha luogo soltanto se decisa dal Gran Consiglio. In questo caso fanno stato per analogia le regole
 
 generali circa la durata degli interventi.
@@ -1478,8 +1485,7 @@ Preparazione delle elezioni
 
 1 La Conferenza dei presidenti procede ai chiarimenti necessari per l'occupazione delle cariche di cui all'articolo 36
 
-numeri 3 e 4 della Costituzione cantonale 11 .
-
+numeri 3 e 4 della Costituzione cantonale 17 .
 2 Di regola le proposte devono essere presentate alla Conferenza in forma scritta, al più tardi due mesi prima
 
 dell'elezione. Quale documentazione devono essere allegati un curriculum vitae del candidato, nonché indicazioni circa
@@ -1529,7 +1535,7 @@ Art.
 Diritto applicabile
 
 Le questioni che non sono disciplinate nel regolamento organico del Gran Consiglio, si giudicano per analogia secondo
-le disposizioni della legge sull'esercizio dei diritti politici nel Cantone dei Grigioni.
+le disposizioni della legge sull'esercizio dei diritti politici nel Cantone dei Grigioni 18 .
 Art.
 
 81
@@ -1566,6 +1572,7 @@ Presidenti dei tribunali
 
 I presidenti del Tribunale cantonale e del Tribunale amministrativo prestano il giuramento prescritto o la promessa
 prescritta al cospetto del Gran Consiglio.
+
 Art.
 
 84
@@ -1588,19 +1595,19 @@ Abrogazione del diritto previgente
 Con l'entrata in vigore del presente regolamento organico vengono abrogati i seguenti atti normativi:
 1.
 
-Regolamento organico del Gran Consiglio del 29 maggio 1956 12 ;
+Regolamento organico del Gran Consiglio del 29 maggio 1956 19 ;
 
 2.
 
-Ordinanza sulle indennità dei deputati e delle frazioni del Gran Consiglio del 31 maggio 1972 13 ;
+Ordinanza sulle indennità dei deputati e delle frazioni del Gran Consiglio del 31 maggio 1972 20 ;
 
 3.
 
-Regolamento per la Commissione di gestione del Gran Consiglio del 26 settembre 1994 14 ;
+Regolamento per la Commissione di gestione del Gran Consiglio del 26 settembre 1994 21 ;
 
 4.
 
-Regolamento per la Commissione di giustizia del Gran Consiglio del 5 ottobre 1998 15 .
+Regolamento per la Commissione di giustizia del Gran Consiglio del 5 ottobre 1998 22 .
 
 Art.
 
@@ -1628,44 +1635,74 @@ CSC 170.100
 
 5
 
-CSC 170.100
+Testo giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
+all'emanazione della LOG, art. 2 n. 1, AGS 2007, FUC 1043; entrato in vigore il 1° gen. 2008.
 
 6
 
-Testo giusta DGC del 17 ott. 2006; M del 12 giu. 2006, 995; PGC 2006/2007, 459; entrato in vigore il 1° mag. 2007
+CSC 170.100
 
 7
 
-CSC 170.100
+Testo giusta DGC del 17 ott. 2006; M del 12 giu. 2006, 995; PGC 2006/2007, 459; entrato in vigore il 1° mag. 2007
 
 8
 
-Testo giusta DGC del 17 ott. 2006; M del 12 giu. 2006, 995; PGC 2006/2007, 459; entrato in vigore il 1° mag. 2007
+CSC 170.100
 
 9
 
-Abrogazione giusta PGC 2005/2006, 1299; M del 7 mar. 2006; 1200; entrata in vigore il 1° gen. 2007
+Testo giusta DGC del 17 ott. 2006; M del 12 giu. 2006, 995; PGC 2006/2007, 459; entrato in vigore il 1° mag. 2007
 
 10
 
-CSC 170.100
+Abrogazione giusta PGC 2005/2006, 1299; M del 7 mar. 2006; 1200; entrata in vigore il 1° gen. 2007
 
 11
 
-CSC 110.100
+Testo giusta PGC 2007/2008, 118; M del 29 mag. 2007; 209; entrato in vigore il 1° gen. 2008
 
 12
 
-aRB 67; AGS 1967, 358, AGS 1971, 12, AGS 1972, 6 e 116, nonché altre modifiche secondo indice AGS
+CSC 170.100
 
 13
 
-AGS 1972, 136, AGS 1974, 658 e altre modifiche secondo indice AGS
+Introduzione giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
+all'emanazione della LOG, art. 2 n. 1, AGS 2007, FUC 1043; entrata in vigore il 1° gen. 2008.
 
 14
 
-AGS 1994, 3205
+Testo giusta PGC 2007/2008, 118; M del 29 mag. 2007; 209; entrato in vigore il 1° gen. 2008
 
 15
+
+Testo giusta PGC 2007/2008, 118; M del 29 mag. 2007; 209; entrato in vigore il 1° gen. 2008
+
+16
+
+Introduzione giusta PGC 2007/2008, 118; M del 29 mag. 2007; 209; entrata in vigore il 1° gen. 2008
+
+17
+
+CSC 110.100
+
+18
+
+CSC 150.100
+
+19
+
+aRB 67; AGS 1967, 358, AGS 1971, 12, AGS 1972, 6 e 116, nonché altre modifiche secondo indice AGS
+
+20
+
+AGS 1972, 136, AGS 1974, 658 e altre modifiche secondo indice AGS
+
+21
+
+AGS 1994, 3205
+
+22
 
 FUC 2000, 658 e AGS 2003, 1490
