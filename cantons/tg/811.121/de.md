@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "811.121"
 title: "Verordnung des Regierungsrates über Berufe des Gesundheitswesens"
 lang: "de"
-version: "2005-06-25"
-source: "https://www.lexfind.ch/tolv/90128/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/90130/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18164"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ der Nägel und des Unterhautzellgewebes;
 6. psychologische Beratung und psychotechnische Beurteilung gesunder Personen;
 7. Ernährungsberatung von Gesunden.
 
-2/2005
+1/2008
 
 Geltungsbereich
 
@@ -65,13 +65,10 @@ Ausweise
 Gesuchsunterlagen
 1. Im Allgemeinen
 
-2. Ausländische
-Diplome und
-Ausweise
-
 Berufe des Gesundheitswesens - RRV
 
 § 4
+1
 Die Bewilligung zur selbständigen Berufausübung erhält, wer die
 allgemeinen Voraussetzung der Berufsausübung gemäss § 16 des Gesetzes
 über das Gesundheitswesen (Gesundheitsgesetz) 1) und die in dieser Verordnung geregelten speziellen Voraussetzungen erfüllt.
@@ -79,8 +76,6 @@ allgemeinen Voraussetzung der Berufsausübung gemäss § 16 des Gesetzes
 Personen, die über ein ausländisches Diplom oder einen ausländischen
 Ausweis verfügen, haben das Vorhandensein der genügenden Fachkenntnisse durch den Nachweis der Gleichwertigkeit ihrer Ausbildung zu
 belegen.
-1
-
 § 5
 1
 Der Nachweis der Gleichwertigkeit der Ausbildung wird durch die
@@ -102,24 +97,21 @@ gab;
 4. Bestätigung, dass keine schwerwiegenden gesundheitlichen Störungen vorliegen, welche eine einwandfreie Berufsausübung verunmöglichen;
 5. Ausweis über das Vorhandensein der zur Berufsausübung nötigen
 Räumlichkeiten und Einrichtungen.
+
+1) 810.1
+
+2
+
+1/2008
+
+Berufe des Gesundheitswesens - RRV
+
 § 7
 1
 Personen, die über ein ausländisches Diplom oder einen ausländischen
 Ausweis verfügen, haben dem Gesuch um Erteilung einer Bewilligung zur
 Berufsausübung beizulegen:
-1) 810.1
-
-2
-
-2/2005
-
-Berufe des Gesundheitswesens - RRV
-
-811.121
-
-1.
-
-das Original oder eine beglaubigte Abschrift des ausländischen Diploms oder Ausweises;
+1. das Original oder eine beglaubigte Abschrift des ausländischen Diploms oder Ausweises;
 2. Nachweis der Gleichwertigkeit der Ausbildung;
 3. Auszug aus dem Zentralstrafregister oder gleichwertiges Dokument
 des Herkunftsstaates;
@@ -145,11 +137,16 @@ Diese Personen dürfen nur jene Tätigkeiten verrichten, für die dem
 Bewilligungsinhaber oder der Bewilligungsinhaberin eine Bewilligung
 zur selbständigen Berufsausübung erteilt worden ist.
 § 10
-Der Bewilligungsinhaber oder die Bewilligungsinhaberin hat dem
-zuständigen Departement jede Tatsache, die für die Berufsausübungsbewilligung von Belang ist, namentlich die Verlegung, Wiedereröffnung,
+Der Bewilligungsinhaber oder die Bewilligungsinhaberin hat dem zuständigen Departement jede Tatsache, die für die Berufsausübungsbewilligung von Belang ist, namentlich die Verlegung, Wiedereröffnung,
 Schliessung der Praxis oder des Betriebes, zu melden.
 
-2/2005
+1/2008
+
+811.121
+
+2. Ausländische
+Diplome und
+Ausweise
 
 Tätigkeitsbereich
 
@@ -177,6 +174,7 @@ Fällen
 Berufe des Gesundheitswesens - RRV
 
 § 11
+1
 Der Bewilligungsinhaber oder die Bewilligungsinhaberin ist dafür
 verantwortlich, dass über die in seiner oder ihrer Praxis oder dem Betrieb
 behandelten Personen Aufzeichnungen gemacht werden (Datum und Art
@@ -189,8 +187,6 @@ Die Übergabe der Aufzeichnungen an Drittpersonen ist nur nach ausdrücklicher Z
 Bei Aufgabe der selbständigen Berufsausübung sind die Aufzeichnungen
 dem Kantonsarzt oder der Kantonsärztin zur Aufbewahrung zu übergeben.
 Wird die Praxis oder der Betrieb übernommen, können die Aufzeichnungen an den Nachfolger oder die Nachfolgerin übergeben werden.
-1
-
 § 12
 1
 Der Bewilligungsinhaber oder die Bewilligungsinhaberin darf die
@@ -213,7 +209,7 @@ oder Tierärztinnen mit besonderer Spezialisierung, die über eine Berufsausübu
 
 4
 
-2/2005
+1/2008
 
 Berufe des Gesundheitswesens - RRV
 
@@ -254,7 +250,7 @@ Berufsausübungsbestimmungen
 
 1) Fassung gemäss RRV vom 21. Juni 2005.
 
-2/2005
+1/2008
 
 5
 
@@ -298,31 +294,22 @@ Röntgenbildern der Wirbelsäule und des Beckens befugt.
 3. Dentalhygieniker, Dentalhygienikerin
 Tätigkeitsbereich
 
-Fachkenntnisse
-
 6
 
 § 22
 Der Dentalhygieniker oder die Dentalhygienikerin betreibt dentalhygienische Diagnostik, berät Patienten und Patientinnen bezüglich Mundhygiene und Prophylaxe und weiterem Behandlungsbedarf.
-§ 23
-Eine Bewilligung als Dentalhygieniker oder Dentalhygienikerin erhält,
-wer:
 
-2/2005
+1/2008
 
 Berufe des Gesundheitswesens - RRV
 
-1.
-2.
-3.
-
-811.121
-
-einen Prüfungsausweis des Schweizerischen Roten Kreuzes erworben
+§ 23
+Eine Bewilligung als Dentalhygieniker oder Dentalhygienikerin erhält,
+wer:
+1. einen Prüfungsausweis des Schweizerischen Roten Kreuzes erworben
 hat, oder
-im Besitze eines Prüfungsausweises der Schweizerischen Zahnärztegesellschaft ist,
-und eine zweijährige unselbständige praktische Tätigkeit als Dentalhygieniker oder Dentalhygienikerin nachweisen kann.
-
+2. im Besitze eines Prüfungsausweises der Schweizerischen Zahnärztegesellschaft ist,
+3. und eine zweijährige unselbständige praktische Tätigkeit als Dentalhygieniker oder Dentalhygienikerin nachweisen kann.
 § 24
 1
 Dentalhygienische Leistungen, welche über den in § 22 dieser Verordnung bestimmten Tätigkeitsbereich hinausgehen, insbesondere parodontalherapeutische Leistungen, dürfen vom Dentalhygieniker oder von
@@ -333,6 +320,10 @@ voraussetzen.
 2
 Die Behandlung von medizinischen Risikopatienten und Risikopatientinnen sowie die Durchführung von Leitungs-, Lokal- oder Oberflächenanästhesie ist dem Dentalhygieniker oder der Dentalhygienikerin
 untersagt.
+
+811.121
+
+Fachkenntnisse
 
 Besondere Berufsausübungsbestimmungen
 
@@ -346,7 +337,7 @@ eidgenössische Fachdiplom als Drogist oder Drogistin erbracht.
 § 27
 Das Drogistensortiment umfasst die Heilmittel der Kategorien D und E.
 
-2/2005
+1/2008
 
 Tätigkeitsbereich
 
@@ -388,38 +379,36 @@ welche die Voraussetzungen von § 29 dieser Verordnung erfüllen.
 6. Ernährungsberater, Ernährungsberaterin
 Tätigkeitsbereich
 
-Fachkenntnisse
-
 § 31
 Der Ernährungsberater oder die Ernährungsberaterin berät aufgrund
 ärztlicher Verordnung Patienten und Patientinnen mit in Artikel 9b der
 Verordnung über Leistungen in der obligatorischen Krankenpflegeversicherung 1) genannten Krankheiten.
+
+1) SR 832.112.31
+
+8
+
+1/2008
+
+Berufe des Gesundheitswesens - RRV
+
 § 32
 Eine Bewilligung als Ernährungsberater oder Ernährungsberaterin erhält,
 wer:
 1. ein Diplom einer vom Schweizerischen Roten Kreuz anerkannten
 Schule für Ernährungsberatung oder ein von dieser Stelle als gleichwertig anerkanntes Diplom erworben hat und
-1) SR 832.112.31
-
-8
-
-2/2005
-
-Berufe des Gesundheitswesens - RRV
-
-2.
-
-811.121
-
-eine zweijährige praktische Tätigkeit bei einem Ernährungsberater
+2. eine zweijährige praktische Tätigkeit bei einem Ernährungsberater
 oder Ernährungsberaterin mit Praxisbewilligung, in einer Arztpraxis,
 in einem Spital oder einer Organisation der Ernährungsberatung unter
 der Leitung eines Ernährungsberaters oder einer Ernährungsberaterin
 mit Praxisbewilligung nachweist.
-
 § 33
 Organisationen der Ernährungsberatung erhalten eine Bewilligung, wenn
 sie von einem Ernährungsberater oder Ernährungsberaterin geleitet werden, welche die Voraussetzungen von § 32 dieser Verordnung erfüllen.
+
+811.121
+
+Fachkenntnisse
 
 Ernährungsberatungsorganisationen
 
@@ -432,31 +421,32 @@ Eine Bewilligung als Hebamme erhält, wer:
 1. das Hebammendiplom einer vom Schweizerischen Roten Kreuz anerkannten Schule oder ein von dieser Stelle als gleichwertig anerkanntes Diplom erworben hat und
 2. über eine zweijährige praktische Tätigkeit bei einer nach der Verordnung über die Krankenversicherung 1) zugelassenen Hebamme oder
 in der geburtshilflichen Abteilung eines Spitals oder in einer fachärztlichen Praxis unter der Leitung einer Hebamme verfügt.
+
+Tätigkeitsbereich
+
+Fachkenntnisse
+
+1) SR 832.102
+
+1/2008
+
+9
+
+811.121
+
+Besondere Berufsausübungsbestimmungen
+
+Berufe des Gesundheitswesens - RRV
+
 § 36
+1
 Die Hebamme ist berechtigt, mit Heilmitteln nach ärztlicher Anordnung
 auf Schwangerschaft und Geburt einzuwirken, soweit die Heilmittel in der
 dafür notwendigen Bewilligung aufgeführt sind. Im Weiteren muss das
 Dispensarium von einem Konsiliarapotheker oder einer Konsiliarapothekerin beaufsichtigt werden.
 2
 Sie ist verpflichtet, bei Komplikationen einen Arzt oder eine Ärztin beizuziehen. In Notfällen kann sie die Schwangere in ein Spital einweisen.
-1
-
-Tätigkeitsbereich
-
-Fachkenntnisse
-
-Besondere Berufsausübungsbestimmungen
-
-1) SR 832.102
-
-2/2005
-
-9
-
-811.121
-
-Berufe des Gesundheitswesens - RRV
-
+3
 Sie meldet aussergewöhnliche Befunde bei Mutter oder Kind unverzüglich dem Arzt oder der Ärztin. Bei Totgeburten ist der Amtsarzt oder
 die Amtsärztin zu benachrichtigen.
 4
@@ -464,7 +454,6 @@ Sie führt Entbindungstabellen.
 5
 Andere Tätigkeiten, insbesondere Untersuchungen bei gynäkologischen
 Krankheiten, sind ihr untersagt.
-3
 
 8. Leiter oder Leiterin eines medizinischen Labors
 Tätigkeitsbereich
@@ -484,26 +473,26 @@ Artikel 53 und 54 der Verordnung des Bundesrates über die Krankenversicherung 1
 § 39
 Auskündigungen, die sich an das Publikum wenden, sind verboten.
 
+1) SR 832.102
+
+10
+
+1/2008
+
+Berufe des Gesundheitswesens - RRV
+
+811.121
+
 9. Klinischer Logopäde, klinische Logopädin
-Tätigkeitsbereich
-
-Fachkenntnisse
-
 § 40
 Der klinische Logopäde oder die klinische Logopädin behandelt Störungen der Sprache, der Artikulation, der Stimme oder des Redeflusses.
 § 41
 Eine Bewilligung als klinischer Logopäde oder klinische Logopädin
 erhält, wer die in Artikel 50 der Verordnung über die Krankenversicherung 1) genannten Voraussetzungen erfüllt.
 
-1) SR 832.102
+Tätigkeitsbereich
 
-10
-
-2/2005
-
-Berufe des Gesundheitswesens - RRV
-
-811.121
+Fachkenntnisse
 
 10. Medizinischer Masseur, medizinische Masseurin
 § 42
@@ -524,6 +513,23 @@ einer fachärztlichen Praxis unter Leitung eines Physiotherapeuten
 oder einer Physiotherapeutin mit Praxisbewilligung oder bei einem
 medizinischen Masseur oder einer medizinischen Masseurin mit
 Praxisbewilligung nachweist.
+
+Tätigkeitsbereich
+
+Fachkenntnisse
+
+1) SR 832.102
+
+1/2008
+
+11
+
+811.121
+
+Besondere Berufsausübungsbestimmungen
+
+Berufe des Gesundheitswesens - RRV
+
 § 44
 1
 Der medizinische Masseur oder die medizinische Masseurin darf nur
@@ -534,82 +540,92 @@ Für die physikalische Therapie an Kranken, Schwangeren und Verunfallten bedarf 
 3
 Die Krankheitsdiagnostik ist dem medizinischen Masseur oder der medizinischen Masseurin untersagt.
 
-Tätigkeitsbereich
-
-Fachkenntnisse
-
-Besondere Berufsausübungsbestimmungen
-
 11. Naturheilpraktiker, Naturheilpraktikerin
-§ 45
-1
-Der Naturheilpraktiker oder die Naturheilpraktikerin berät und behandelt
-Personen mit Gesundheitsstörungen auf der Basis insbesondere folgender
-Verfahren:
-1. Phytotherapie;
-
-2/2005
-
 Tätigkeitsbereich
-
-11
-
-811.121
-
-Berufe des Gesundheitswesens - RRV
-
-2.
-
-Naturheilverfahren sowie physikalische Anwendungen (Licht, Wasser, Luft, Erde, Wärme, Kälte, Bewegung und Ruhe);
-3. Diäten;
-4. homöopathische Beratung und Behandlung.
-2
-Die Ausübung der Akupunktur ist zulässig, wenn der Naturheilpraktiker
-oder die Naturheilpraktikerin über die nötigen Kenntnisse verfügt.
 
 Fachkenntnisse
 
-Besondere Berufsausübungsbestimmungen
-
-§ 46
+§ 45 1)
 1
-Als Naturheilpraktiker oder Naturheilpraktikerin wird zugelassen, wer
-die kantonale Eignungsprüfung gemäss Verordnung des Regierungsrates
-über die Prüfung der Naturheilpraktiker und Naturheilpraktikerinnen 1)
-oder eine andere anerkannte kantonale Prüfung bestanden hat.
-2
-Wer die kantonale Eignungsprüfung oder eine andere anerkannte kantonale Prüfung mit Einschränkung auf bestimmte Therapieformen bestanden
-hat, erhält die Zulassung als Naturheilpraktiker oder Naturheilpraktikerin
-nur für diese Therapieformen.
-3
-Das Departement entscheidet über die Anerkennung von Prüfungen anderer Kantone.
-§ 47
+Einer Bewilligung als Naturheilpraktiker oder -praktikerin bedarf, wer
+1. sich im Bereich der Homöopathie, der Traditionellen Chinesischen
+Medizin oder der Traditionellen Europäischen Naturheilkunde betätigt oder
+2. unter einem eidgenössisch anerkannten Diplom der Komplementärmedizin tätig wird.
+§ 46 1)
 1
-Der Naturheilpraktiker oder die Naturheilpraktikerin darf nur Heilmittel
-der Kategorien D und E verwenden.
+Die Bewilligung für die Berufsausübung wird Personen erteilt, die über
+ein eidgenössisch anerkanntes Diplom der Komplementärmedizin verfügen.
 2
-Wenn der Zustand des Patienten oder der Patientin eine ärztliche Abklärung erfordert, ist ein Arzt oder eine Ärztin beizuziehen.
-3
-In allen Fällen, in denen Anzeichen einer anzeigepflichtigen übertragbaren Krankheit bestehen, ist sofort der zuständige Amtsarzt oder die
-zuständige Amtsärztin zu benachrichtigen.
-4
-Verboten sind chirurgische oder geburtshilfliche Verrichtungen, Injektionen, Blutentnahmen, Manipulationen an der Wirbelsäule, Elektrotherapien sowie die Behandlung von Geschlechtskrankheiten und anderer
-übertragbarer Krankheiten.
+Bis zur Schaffung eidgenössisch anerkannter Diplome der Komplementärmedizin wird die Bewilligung für die Berufsausübung Personen
+erteilt, die sich wie folgt ausweisen:
+1. im Fachbereich Homöopathie: über eine Registrierung beim Erfahrungsmedizinischen Register (EMR) oder die erfolgreiche Absolvierung der Prüfung beim Verein Schweizerische Homöopathie Prüfung (shp);
+2. im Fachbereich Traditionelle Chinesische Medizin: über eine Registrierung beim EMR oder die erfolgreiche Absolvierung der Prüfung
+bei der Schweizerischen Berufsorganisation für Traditionelle Chinesische Medizin (SBO-TCM);
 
-1) 811.191
+1) Fassung gemäss RRV vom 30. Oktober 2007, in Kraft gesetzt auf den 1. Januar
+
+2008.
 
 12
 
-2/2005
+1/2008
 
 Berufe des Gesundheitswesens - RRV
 
 811.121
+
+3.
+
+im Fachbereich Traditionelle Europäische Naturheilkunde: über eine
+Registrierung beim EMR oder die erfolgreiche Absolvierung der Prüfung bei der Schulprüfungs- und Anerkennungskommission der Naturärztevereinigung der Schweiz (SPAK).
+3
+Das Departement bezeichnet die in den einzelnen Fachbereichen für die
+Registrierung beim EMR erforderlichen Methoden und Methodengruppen. Das Departement kann weitere Qualitätslabel oder Prüfungen,
+welche von gesamtschweizerisch tätigen Institutionen oder Verbänden
+vergeben oder angeboten werden, anerkennen.
+§ 47 1)
+1
+Dem Naturheilpraktiker oder der Naturheilpraktikerin ist die Anwendung
+von nicht verschreibungspflichtigen oder nicht zulassungspflichtigen Arzneimitteln gestattet, die zur Anwendung in ihrem Fachbereich bestimmt
+sind.
+2
+Es ist ihm oder ihr untersagt, Patienten und Patientinnen die Verwendung
+von verschreibungs- und apothekenpflichtigen Arzneimitteln zu
+empfehlen. Eine schriftliche Empfehlung von Arzneimitteln der Abgabekategorie D bis E ist als „Arzneimittelempfehlung“ zu kennzeichnen.
+3
+Wenn der Zustand des Patienten oder der Patientin eine ärztliche Abklärung erfordert, ist ein Arzt oder eine Ärztin beizuziehen.
+4
+In allen Fällen, in denen Anzeichen einer anzeigepflichtigen übertragbaren Krankheit bestehen, ist unverzüglich der Kantonsarzt zu benachrichtigen.
+5
+Verboten sind chirurgische oder geburtshilfliche Verrichtungen, Injektionen, Blutentnahmen, Manipulationen an der Wirbelsäule, Elektrotherapien sowie die Behandlung von Geschlechtskrankheiten und anderer übertragbarer Krankheiten.
+
+Besondere Berufsausübungsbestimmungen
 
 12. Pflegefachmann, Pflegefachfrau
 § 48
 Der Pflegefachmann oder die Pflegefachfrau sorgt für die Gesundheitsund Krankenpflege. Sie beraten Eltern bei der Pflege, Ernährung und
 Erziehung von Säuglingen und Kleinkindern.
+
+Tätigkeitsbereich
+
+1) Fassung gemäss RRV vom 30. Oktober 2007, in Kraft gesetzt auf den 1. Januar
+
+2008.
+
+1/2008
+
+13
+
+811.121
+
+Fachkenntnisse
+
+Besondere Berufsausübungsbestimmungen
+
+Spitexorganisationen
+
+Berufe des Gesundheitswesens - RRV
+
 § 49
 1
 Eine Bewilligung als Pflegefachmann oder Pflegefachfrau erhält, wer:
@@ -626,49 +642,44 @@ Die Bewilligung wird entsprechend der nachgewiesenen Aus- und
 Weiterbildung für einen bestimmten Tätigkeitsbereich ausgestellt.
 § 50
 Diagnostische und therapeutische Verrichtungen dürfen nur nach Anordnung eines Arztes oder einer Ärztin ausgeführt werden.
-§ 51
-Spitexorganisationen erhalten eine Bewilligung, wenn sie von einer
-Pflegefachperson geleitet werden, welche die Voraussetzungen von § 49
-erfüllt.
+§ 51 1)
+Der Betrieb einer Spitexorganisation ist bewilligungspflichtig. Das Departement erlässt die für die Zulassung und die Aufsicht notwendigen Richtlinien.
 
+15. Physiotherapeut, Physiotherapeutin
 Tätigkeitsbereich
 
 Fachkenntnisse
 
-Besondere Berufsausübungsbestimmungen
-
-Spitexorganisationen
-
-15. Physiotherapeut, Physiotherapeutin
 § 52
 Der Physiotherapeut oder die Physiotherapeutin führt passive und aktive
 physikalische Heilanwendungen durch, soweit die Behandlungsmethode
 keine ärztlichen oder chiropraktorischen Fachkenntnisse voraussetzt.
-
-2/2005
-
-Tätigkeitsbereich
-
-13
-
-811.121
-
-Fachkenntnisse
-
-Besondere Berufsausübungsbestimmungen
-
-Berufe des Gesundheitswesens - RRV
-
 § 53
 Eine Bewilligung als Physiotherapeut oder Physiotherapeutin erhält, wer:
 1. ein Diplom einer vom Schweizerischen Roten Kreuz anerkannten
 Schule für Physiotherapie oder ein von dieser Stelle als gleichwertig
 anerkanntes Diplom erworben hat und
-2. eine zweijährige praktische Tätigkeit bei einem Physiotherapeuten
+
+1) Fassung gemäss RRV vom 11. Dezember 2007, in Kraft gesetzt auf den 1. Ja-
+
+nuar 2008.
+
+14
+
+1/2008
+
+Berufe des Gesundheitswesens - RRV
+
+2.
+
+811.121
+
+eine zweijährige praktische Tätigkeit bei einem Physiotherapeuten
 oder einer Physiotherapeutin mit Praxisbewilligung, in einer
 physikalisch-therapeutischen Spezialabteilung eines Spitals oder in
 einer fachärztlichen Praxis unter Leitung eines Physiotherapeuten
 oder einer Physiotherapeutin mit Praxisbewilligung nachweist.
+
 § 54
 Der Physiotherapeut oder die Physiotherapeutin darf nur Heilmittel der
 Kategorien D und E verwenden, soweit sie für die äussere Anwendung auf
@@ -679,13 +690,9 @@ Für die physikalische Therapie an Kranken, Schwangeren und Verunfallten bedarf 
 Die Krankheitsdiagnostik ist dem Physiotherapeuten oder der Physiotherapeutin untersagt.
 1
 
+Besondere Berufsausübungsbestimmungen
+
 14. Podologe, Podologin
-Tätigkeitsbereich
-
-Fachkenntnisse
-
-14
-
 § 55
 Der Podologe oder die Podologin behandelt Hühneraugen, Schwielen,
 Verhornungen und Warzen an den Füssen sowie verformte oder eingewachsene Zehennägel unblutig und gibt Fussstützen und Einlagen ab.
@@ -695,11 +702,9 @@ und theoretische Ausbildung bei einem anerkannten Fachlehrer oder einer
 anerkannten Fachlehrerin oder an einer anerkannten Ausbildungsstätte
 auszuweisen.
 
-2/2005
+Tätigkeitsbereich
 
-Berufe des Gesundheitswesens - RRV
-
-811.121
+Fachkenntnisse
 
 15. Psychotherapeut, Psychotherapeutin
 § 57
@@ -707,6 +712,25 @@ Der Psychotherapeut oder die Psychotherapeutin beurteilt und behandelt
 Gesundheitsstörungen, deren Ursachen ausschliesslich in der Psyche
 liegen und die sich nach anerkannter wissenschaftlicher Lehre mit
 psychologischen Methoden behandeln lassen.
+
+1/2008
+
+Tätigkeitsbereich
+
+15
+
+811.121
+
+Fachkenntnisse
+
+Besondere Berufsausübungsbestimmungen
+
+Fachkommission
+
+16
+
+Berufe des Gesundheitswesens - RRV
+
 § 58
 Der Psychotherapeut oder die Psychotherapeutin hat sich auszuweisen
 über:
@@ -732,45 +756,24 @@ Zustand des Patienten oder der Patientin ärztliche Abklärung und Behandlung er
 Der Psychotherapeut oder die Psychotherapeutin ist nicht berechtigt,
 Heilmittel zu verordnen oder abzugeben.
 § 60
+1
 Gesuche um Erteilung einer Berufsausübungsbewilligung werden einer
 Fachkommission zur Begutachtung unterbreitet.
-1
-
-2/2005
-
-Tätigkeitsbereich
-
-Fachkenntnisse
-
-Besondere Berufsausübungsbestimmungen
-
-Fachkommission
-
-15
-
-811.121
-
-Berufe des Gesundheitswesens - RRV
-
+2
 Die Fachkommission besteht aus mindestens drei Mitgliedern und wird
 vom Departement ernannt. Es gehören ihr mindestens ein Vertreter oder
 eine Vertreterin des Departements und je ein Spezialarzt oder eine
 Spezialärztin für Psychiatrie und Psychotherapie sowie ein Psychotherapeut oder eine Psychotherapeutin an.
 3
 Die Fachkommission nimmt zu Fragen der Berufsausübung der Psychotherapeuten und Psychotherapeutinnen Stellung.
-2
+
+1/2008
+
+Berufe des Gesundheitswesens - RRV
+
+811.121
 
 16. Rettungssanitäter, Rettungssanitäterin
-Tätigkeitsbereich
-
-Fachkenntnisse
-
-Besondere Berufsausübungsbestimmungen
-
-Rettungsorganisationen
-
-16
-
 § 61
 Der Rettungssanitäter oder die Rettungssanitäterin führt die präklinischen
 nichtärztlichen und ärztlich delegierten Rettungsmassnahmen (Erste Hilfe
@@ -790,11 +793,13 @@ Arzt oder einer Ärztin geleitet werden und über Rettungssanitäter oder
 Rettungssanitäterinnen mit Berufsausübungsbewilligung gemäss § 62
 dieser Verordnung verfügen.
 
-2/2005
+Tätigkeitsbereich
 
-Berufe des Gesundheitswesens - RRV
+Fachkenntnisse
 
-811.121
+Besondere Berufsausübungsbestimmungen
+
+Rettungsorganisationen
 
 17. Zahntechniker, Zahntechnikerin
 § 65
@@ -806,20 +811,72 @@ Epithesen her.
 Der Zahntechniker oder die Zahntechnikerin bedarf eines eidgenössischen Fähigkeitsausweises als Zahntechniker oder Zahntechnikerin.
 2
 Zusätzlich ist eine mindestens zweijährige praktische Tätigkeit als angestellter Zahntechniker oder als angestellte Zahntechnikerin erforderlich.
+
+1/2008
+
+Tätigkeitsbereich
+
+Fachkenntnisse
+
+17
+
+811.121
+
+Besondere Berufsausübungsbestimmungen
+
+Berufe des Gesundheitswesens - RRV
+
 § 67
+1
 Zahntechnische Arbeiten mit Ausnahme der Reparatur gebrochener
 Gebisse und Ersatz von herausgefallenen oder zerbrochenen Zähnen
 dürfen nur auf Grund einer zahnärztlichen Ordination am Modell ausgeführt werden.
 2
 Die Betätigung am Patienten oder an der Patientin, insbesondere das Abdrucknehmen für ein künstliches Gebiss oder für eine Reparatur sowie
 Bissnahmen, Unterfütterung und Einproben, ist untersagt.
-1
 
+18. Osteopath, Osteopathin 1)
 Tätigkeitsbereich
 
 Fachkenntnisse
 
 Besondere Berufsausübungsbestimmungen
+
+§ 67a 1)
+Der Osteopath oder die Osteopathin behandelt Einschränkungen der
+Beweglichkeit und funktionelle Störungen des Organismus mit Hilfe
+osteopathischer Techniken und Manipulationen.
+§ 67b 1)
+Eine Bewilligung als Osteopath oder Osteopathin erhält, wer die Prüfung
+gemäss Reglement der Schweizerischen Konferenz der kantonalen
+Gesundheitsdirektorinnen und -direktoren (GDK) für die interkantonale
+Prüfung von Osteopathen und Osteopathinnen in der Schweiz erfolgreich
+absolviert hat.
+§ 67c 1)
+Der Osteopath oder die Osteopathin darf auf dem Fachgebiet der
+Osteopathie Patientinnen und Patienten selbständig oder auf ärztliche
+Überweisung hin behandeln. Er oder sie ist befugt, osteopathische Diagnosen zu stellen.
+2
+Wenn der Zustand des Patienten oder der Patientin eine ärztliche Abklärung erfordert, ist ein Arzt oder eine Ärztin beizuziehen.
+3
+In allen Fällen, in denen Anzeichen einer anzeigepflichtigen übertragbaren Krankheit bestehen, ist unverzüglich der Kantonsarzt zu benachrichtigen.
+1
+
+1) Fassung gemäss RRV vom 30. Oktober 2007, in Kraft gesetzt auf den 1. Januar
+
+2008.
+
+18
+
+1/2008
+
+Berufe des Gesundheitswesens - RRV
+
+811.121
+
+Verboten sind chirurgische, radiologische oder geburtshilfliche Verrichtungen, Injektionen, Blutentnahmen, Manipulationen an der Wirbelsäule, Elektrotherapien sowie die Behandlung von Geschlechtskrankheiten und anderer übertragbarer Krankheiten.
+
+4
 
 III. Übergangs- und Schlussbestimmungen
 § 68
@@ -832,32 +889,24 @@ neu unter die Bewilligungspflicht fällt, können ihre Tätigkeit weiterhin
 ausüben, wenn sie Gewähr für eine fachgerechte Ausübung ihres Berufes
 bieten, auch wenn sie die formalen Ausbildungserfordernisse nicht erfüllen. Sie bedürfen dazu einer Bewilligung des Departements, die innert
 sechs Monaten nach Inkrafttreten dieser Verordnung anzubegehren ist.
-
-2/2005
+2
+Bestehende Organisationen, für die bisher keine Bewilligungspflicht bestand, können weiterhin tätig sein, wenn sie die Voraussetzung dieser Verordnung erfüllen. Sie haben innert sechs Monaten nach Inkrafttreten
+dieser Verordnung um eine Bewilligung nachzusuchen.
 
 Bisherige Berufsausübungsbewilligungen
 
 Neu der Bewilligungspflicht unterstellte Berufe
 
-17
-
-811.121
-
-Berufe des Gesundheitswesens - RRV
-
-2
-Bestehende Organisationen, für die bisher keine Bewilligungspflicht bestand, können weiterhin tätig sein, wenn sie die Voraussetzung dieser Verordnung erfüllen. Sie haben innert sechs Monaten nach Inkrafttreten
-dieser Verordnung um eine Bewilligung nachzusuchen.
-
 § 70 1)
-
-Inkrafttreten
-
 § 71
 Diese Verordnung tritt am 1. September 2004 in Kraft.
 
-1) Aufhebung bisherigen Rechtes, ABl. 2004, S. 1972.
+Inkrafttreten
 
-18
+1) Aufhebung bisherigen Rechtes, ABl. 2004, Seite 1972 und ABl. 2007, Seite
 
-2/2005
+2395.
+
+1/2008
+
+19
