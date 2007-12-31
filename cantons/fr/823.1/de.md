@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "823.1"
 title: "Gesetz über die Hilfe und Pflege zu Hause"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/18947/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/18948/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4410"
 format: "pdf"
 ---
@@ -50,8 +50,8 @@ Hilfe und Pflege zu Hause – G
 
 b) subsidiär eine gute Hilfe und Pflege zu Hause auf sowohl somatischem
 als auch psychischem Gebiet anbieten, einschliesslich bei Bedarf nach
-palliativer Pflege und Pflege am Lebensende, indem es diesen Personen
-Dienste für Hilfe und Pflege zu Hause zur Verfügung stellt;
+palliativer Pflege und Pflege am Lebensende, indem es diesen
+Personen Dienste für Hilfe und Pflege zu Hause zur Verfügung stellt;
 c) weitere Massnahmen fördern und unterstützen, die den Verbleib zu
 Hause ermöglichen;
 d) zu einer eigenverantwortlichen und selbstbestimmten Lebensführung
@@ -214,8 +214,11 @@ der Dienste für Hilfe und Pflege zu Hause.
 3. KAPITEL
 Subventionen und Finanzierung
 Art. 13
+
 Pauschalentschädigung
+
 1 Die Gemeinden zahlen die Pauschalentschädigung nach Artikel 4. Die
+
 daraus entstehende Finanzlast wird unter den Gemeinden gemäss den
 Statuten des Verbands verteilt.
 2 Die Voraussetzungen für die Gewährung werden im Reglement über die
@@ -321,21 +324,17 @@ dass deren Beteiligung wirtschaftlich tragbar ist.
 4. KAPITEL
 Rechtsmittel
 Art. 21
-1 Die Entscheide der Bezirkskommissionen müssen begründet und der
+Die Entscheide der Bezirkskommissionen müssen begründet und der
 betroffenen Person innerhalb von 90 Tagen seit der Einreichung des
 Gesuchs schriftlich und unter Angabe der ordentlichen Rechtsmittel und
 der Frist für deren Ergreifung mitgeteilt werden. Sie können innert 30
 Tagen seit Mitteilung mit Einsprache bei der Kommission angefochten
 werden.
-2
-Die
-Einspracheentscheide
-können
-mit
-Beschwerde beim
-Verwaltungsgericht angefochten werden.
+2 Die Einspracheentscheide können mit Beschwerde beim Kantonsgericht
+angefochten werden.
 3 Die Entscheide der übrigen Vollzugsbehörden können mit Beschwerde
 nach dem Gesetz über die Verwaltungsrechtspflege angefochten werden.
+1
 
 7
 

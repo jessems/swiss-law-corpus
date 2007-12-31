@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "823.1"
 title: "Gesetz über die Hilfe und Pflege zu Hause"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/18947/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/18948/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4410"
 format: "pdf"
 ---
@@ -68,8 +68,12 @@ L’indemnité forfaitaire est une aide financière accordée aux parents et aux
 proches qui apportent une aide régulière, importante et durable à une
 personne impotente pour lui permettre de vivre à domicile.
 Art. 5
+
 c) Aide et soins à domicile
-1 L’aide et les soins à domicile sont des prestations de nature médicosociale qui ne nécessitent pas d’infrastructure institutionnelle et qui
+
+1 L’aide et les soins à domicile sont des prestations de nature médico-
+
+sociale qui ne nécessitent pas d’infrastructure institutionnelle et qui
 permettent de maintenir une personne dans son environnement habituel. En
 particulier :
 a) les soins à domicile comprennent les examens, les traitements et les
@@ -200,7 +204,7 @@ CHAPITRE 3
 Subventions et financement
 Art. 13
 Indemnité forfaitaire
-1 Les communes paient l’indemnité forfaitaire prévue à l’article 4. La
+Les communes paient l’indemnité forfaitaire prévue à l’article 4. La
 répartition de la charge financière de l’indemnité forfaitaire entre les
 communes se fait conformément aux statuts de l’association.
 2 Les conditions d’octroi sont fixées dans le règlement concernant l’octroi
@@ -212,6 +216,8 @@ compte de la lourdeur des situations prises en charge.
 4 Pour une personne qui s’occupe d’un enfant handicapé, le droit à
 l’indemnité forfaitaire débute dès la naissance, pour autant que les autres
 critères d’octroi sont remplis.
+1
+
 Art. 14
 
 Aide et soins à domicile et autres mesures
@@ -292,7 +298,7 @@ dès le dépôt de la demande, en indiquant la voie ordinaire de recours et le
 délai pour l’utiliser. Elles sont sujettes à réclamation auprès de la
 commission, dans les trente jours dès leur communication.
 2 Les décisions sur réclamation sont sujettes à recours au Tribunal
-administratif.
+cantonal.
 3 Les décisions prises par les autres autorités d’application peuvent faire
 l’objet d’un recours, conformément au code de procédure et de juridiction
 administrative.
