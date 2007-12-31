@@ -1,705 +1,469 @@
 ---
 jurisdiction: "UR"
 number: "40.1211"
-title: "WASSERBAUGESETZ"
+title: "Wasserbaugesetz"
 lang: "de"
-version: "1995-06-01"
-source: "https://www.lexfind.ch/tolv/86506/de"
+version: "2008-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/40.1211/versions/472/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17591"
-format: "pdf"
+format: "lexwork"
 ---
 
 40.1211
-WASSERBAUGESETZ (WBG)
-(Volksabstimmung vom 30. November 1980; Stand am 1. Januar 2007)
+
+Wasserbaugesetz
+
+(WBG)
+
+Vom 30.11.1980 (Stand 01.01.2008)
 
 Das Volk des Kantons Uri,
-gestützt auf Artikel 11, Artikel 35 Absatz 2 und Artikel 48 Absatz 3 Buchstabe a der Kantonsverfassung, auf das Bundesgesetz vom 22. Juni 1877 über
-die Wasserbaupolizei sowie auf das eidgenössische und kantonale Forstpolizeirecht,
+
+gestützt auf Artikel 11, Artikel 35 Absatz 2 und Artikel 48 Absatz 3 Buchstabe a der Kantonsverfassung (RB 1.1101), auf das Bundesgesetz vom 22. Juni 1877 über die Wasserbaupolizei (SR 721.10) sowie auf das eidgenössische und kantonale Forstpolizeirecht,
+
 beschliesst:
-ALLGEMEINE BESTIMMUNGEN
-Artikel 1
 
-Geltungsbereich
+# 1 Allgemeine Bestimmungen
 
-1 Dieses Gesetz regelt den Wasserbau und den Unterhalt an den öffentli-
+###### Artikel 1 Geltungsbereich
 
-chen Oberflächengewässern sowie die Wasserbaupolizei.
-2 Für private Oberflächengewässer gilt das vorliegende Gesetz nur, soweit
+<sup>1</sup> Dieses Gesetz regelt den Wasserbau und den Unterhalt an den öffentlichen Oberflächengewässern sowie die Wasserbaupolizei.
 
-sich dies aus seinem Wortlaut oder Sinn ergibt.
-3 Die besonderen Vorschriften von Bund und Kanton, wie jene über die Nut-
+<sup>2</sup> Für private Oberflächengewässer gilt das vorliegende Gesetz nur, soweit sich dies aus seinem Wortlaut oder Sinn ergibt.
 
-zung und den Schutz der Gewässer, über die Fischerei sowie den Naturund Heimatschutz, bleiben vorbehalten.
-Artikel 2
+<sup>3</sup> Die besonderen Vorschriften von Bund und Kanton, wie jene über die Nutzung und den Schutz der Gewässer, über die Fischerei sowie den Natur- und Heimatschutz, bleiben vorbehalten.
 
-Rechtsnatur der Gewässer
+###### Artikel 2 Rechtsnatur der Gewässer
 
-1 Öffentliche Gewässer im Sinne dieses Gesetzes sind:
+<sup>1</sup> Öffentliche Gewässer im Sinne dieses Gesetzes sind:
 
-1. die zu Staatseigentum erklärten Seen und Flüsse;
-2. alle weiteren oberirdischen, dauernd oder zeitweilig Wasser führenden,
-fliessenden oder stehenden Gewässer, die als Wildwasser bzw. als
-deren Quellgebiete im Sinne des Bundesgesetzes über die Wasserbaupolizei gelten.
-2 Alle übrigen Gewässer gelten für dieses Gesetz als private Gewässer. Die
-zuständige Direktion erstellt einen Kataster aller privaten Gewässer, dem
-hinweisender Charakter zukommt.
-3 Natürliche oder künstliche Veränderungen des Laufes oder die streckenweise unterirdische Führung beeinflussen die Rechtsnatur der Gewässer
-nicht.
+- a) die zu Staatseigentum erklärten Seen und Flüsse
+- b) alle weiteren oberirdischen, dauernd oder zeitweilig Wasser führenden, fliessenden oder stehenden Gewässer, die als Wildwasser bzw. als deren Quellgebiete im Sinne des Bundesgesetzes über die Wasserbaupolizei gelten
 
-1
+<sup>2</sup> Alle übrigen Gewässer gelten für dieses Gesetz als private Gewässer. Die zuständige Direktion erstellt einen Kataster aller privaten Gewässer, dem hinweisender Charakter zukommt.
 
-40.1211
-4 Ist streitig, ob ein Gewässer öffentlicher oder privater Natur sei, entschei-
+<sup>3</sup> Natürliche oder künstliche Veränderungen des Laufes oder die streckenweise unterirdische Führung beeinflussen die Rechtsnatur der Gewässer nicht.
 
-det das Obergericht im Verfahren der verwaltungsrechtlichen Klage nach
-der Verordnung über die Verwaltungsrechtspflege 1 . 2
-ZUSTAND DER GEWÄSSER
-Artikel 3
+<sup>4</sup> Ist streitig, ob ein Gewässer öffentlicher oder privater Natur sei, entscheidet das Obergericht im Verfahren der verwaltungsrechtlichen Klage nach der Verordnung über die Verwaltungsrechtspflege (RB 2.2345). \*
 
-Grundsatz, Berücksichtigung anderer öffentlicher Interessen
+# 2 Zustand der Gewässer
 
-1 Die Gewässer sind so auszubauen und zu unterhalten, dass Wasser, Ge-
+###### Artikel 3 Grundsatz, Berücksichtigung anderer öffentlicher Interessen
 
-schiebe und Schnee abfliessen können und eine Gefährdung von Bauwerken und genutztem Boden möglichst vermieden werden kann. Dabei sind
-der erforderliche Aufwand und der zu erwartende Nutzen abzuwägen.
-2 Alle Massnahmen des Wasserbaues und des Gewässerunterhaltes sind
-auf die Verhältnisse im Einzugsgebiet und dessen Sanierungsmöglichkeit
-abzustimmen.
-3 Wasserbau und Gewässerunterhalt haben auf andere öffentliche Interessen möglichst Rücksicht zu nehmen.
-Artikel 4
+<sup>1</sup> Die Gewässer sind so auszubauen und zu unterhalten, dass Wasser, Geschiebe und Schnee abfliessen können und eine Gefährdung von Bauwerken und genutztem Boden möglichst vermieden werden kann. Dabei sind der erforderliche Aufwand und der zu erwartende Nutzen abzuwägen.
 
-Uferwege
+<sup>2</sup> Alle Massnahmen des Wasserbaues und des Gewässerunterhaltes sind auf die Verhältnisse im Einzugsgebiet und dessen Sanierungsmöglichkeit abzustimmen.
 
-1 An öffentlichen Gewässern sind, soweit tunlich und mit zumutbaren Auf-
+<sup>3</sup> Wasserbau und Gewässerunterhalt haben auf andere öffentliche Interessen möglichst Rücksicht zu nehmen.
 
-wendungen möglich, durchgehende Uferwege anzulegen und zu erhalten.
-Die erforderlichen Rechte sind zu erwerben.
-2 Die Uferwege dienen dem Ausbau, dem Unterhalt und der Gefahrenabwehr. Sie können von der zuständigen Direktion als Wanderwege freigegeben werden.
-Artikel 5
+###### Artikel 4 Uferwege
 
-Uferbewuchs
+<sup>1</sup> An öffentlichen Gewässern sind, soweit tunlich und mit zumutbaren Aufwendungen möglich, durchgehende Uferwege anzulegen und zu erhalten. Die erforderlichen Rechte sind zu erwerben.
 
-1 An den Gewässern bestehender Bewuchs ist beim Gewässerausbau mög-
+<sup>2</sup> Die Uferwege dienen dem Ausbau, dem Unterhalt und der Gefahrenabwehr. Sie können von der zuständigen Direktion als Wanderwege freigegeben werden.
 
-lichst zu schonen. Nach den Bauarbeiten sind die Ufer in der Regel zweckmässig zu bepflanzen.
-2 An den Gewässern bestehender Bewuchs darf, abgesehen von der ordentlichen Pflege und Nutzung nach wasserbautechnischer Praxis, weder
-beseitigt noch geschädigt werden. Die zuständige Direktion kann Ausnahmen bewilligen.
+###### Artikel 5 Uferbewuchs
 
-___________
-1
-2
+<sup>1</sup> An den Gewässern bestehender Bewuchs ist beim Gewässerausbau möglichst zu schonen. Nach den Bauarbeiten sind die Ufer in der Regel zweckmässig zu bepflanzen.
 
-RB 2.2345
-Fassung gemäss VA vom 17. Mai 1992, in Kraft seit 1. Juni 1995
+<sup>2</sup> An den Gewässern bestehender Bewuchs darf, abgesehen von der ordentlichen Pflege und Nutzung nach wasserbautechnischer Praxis, weder beseitigt noch geschädigt werden. Die zuständige Direktion kann Ausnahmen bewilligen.
 
-2
+# 3 Organisation
 
-40.1211
-ORGANISATION
-Artikel 6
+###### Artikel 6 Aufsicht, Kontrolle
 
-Aufsicht, Kontrolle
+<sup>1</sup> Die Gewässer und, im Rahmen des Bundesrechtes, die Stauwerke unterstehen der Oberaufsicht des Regierungsrates. Dieser ist zuständig für alle Verfügungen und Entscheidungen, die weder das Gesetz noch die Verordnung oder er selbst ausdrücklich einer andern Verwaltungsinstanz oder einem Gericht zuweisen.
 
-1 Die Gewässer und, im Rahmen des Bundesrechtes, die Stauwerke unter-
+<sup>2</sup> Die unmittelbare Aufsicht obliegt der zuständigen Direktion. Sie sorgt für die Koordination mit anderen, in der Sache mitbetroffenen Direktionen.
 
-stehen der Oberaufsicht des Regierungsrates. Dieser ist zuständig für alle
-Verfügungen und Entscheidungen, die weder das Gesetz noch die Verordnung oder er selbst ausdrücklich einer andern Verwaltungsinstanz oder einem Gericht zuweisen.
-2 Die unmittelbare Aufsicht obliegt der zuständigen Direktion. Sie sorgt für
-die Koordination mit anderen, in der Sache mitbetroffenen Direktionen.
-3 Die Gemeinden kontrollieren den Zustand der Gewässer.
-Artikel 7
+<sup>3</sup> Die Gemeinden kontrollieren den Zustand der Gewässer.
 
-Aufgabe
+###### Artikel 7 Aufgabe
 
-1 Die Aufsichtsorgane haben darüber zu wachen, dass alle Gewässer so
+<sup>1</sup> Die Aufsichtsorgane haben darüber zu wachen, dass alle Gewässer so ausgebaut und unterhalten werden, wie dieses Gesetz es verlangt. Nötigenfalls greifen sie zur Ersatzvornahme.
 
-ausgebaut und unterhalten werden, wie dieses Gesetz es verlangt. Nötigenfalls greifen sie zur Ersatzvornahme.
-2 Die Wuhren sind periodisch zu kontrollieren. Die Ausbau- und Unterhaltspflichtigen sind zur Besichtigung einzuladen. Über das Ergebnis ist dem Regierungsrat und den Gemeinden, gegebenenfalls auch den privaten Ausbau- und Unterhaltspflichtigen, ausführlich zu berichten.
-3 Der Gemeinderat bzw. eine von der Gemeinde bezeichnete Behörde hat
-Gefahrenherde der zuständigen Direktion zu melden, sofern die Gemeinde
-nicht verpflichtet ist, diese selbst zu beheben.
-Artikel 8
+<sup>2</sup> Die Wuhren sind periodisch zu kontrollieren. Die Ausbau- und Unterhaltspflichtigen sind zur Besichtigung einzuladen. Über das Ergebnis ist dem Regierungsrat und den Gemeinden, gegebenenfalls auch den privaten Ausbau- und Unterhaltspflichtigen, ausführlich zu berichten.
 
-Wassergefahr und Überschwemmungen
+<sup>3</sup> Der Gemeinderat bzw. eine von der Gemeinde bezeichnete Behörde hat Gefahrenherde der zuständigen Direktion[^1] zu melden. \*
 
-Bei Wassergefahr und Überschwemmungen haben die Gemeinden,
-unbesehen der gesetzlich festgelegten Aufgabenteilung, bis zum Eintreffen
-der sonst zuständigen Organe oder Personen die sichernden Massnahmen
-zu treffen. Sofern und soweit das Gesetz sie nicht kostenpflichtig erklärt,
-ersetzt der Kanton ihnen die dadurch entstandenen Aufwendungen. Er kann
-auf die Kostenpflichtigen zurückgreifen.
-WASSERBAU UND GEWÄSSERUNTERHALT
-1. Kapitel:
+###### Artikel 8 \* Wassergefahr und Überschwemmungen
 
-BEGRIFFE
+<sup>1</sup> Bei Wassergefahr und Überschwemmungen haben die Gemeinden, bis zum Eintreffen der zuständigen Organe oder Personen, die sichernden Massnahmen zu treffen. Die Gemeinden haben dafür die nötigen Ressourcen ständig bereitzuhalten (GEFUR)[^2]. Der Kanton ersetzt ihnen die dadurch entstandenen Aufwendungen. Er kann auf die Kostenpflichtigen zurückgreifen.
 
-Artikel 9
+# 4 Wasserbau und Gewässerunterhalt
 
-Wasserbau
+## 4.1 Begriffe
 
-1 Der Wasserbau umfasst den Bau und den Ausbau der Gewässer.
-2 Ein Gewässerausbau liegt vor:
+###### Artikel 9 Wasserbau
 
-3
+<sup>1</sup> Der Wasserbau umfasst den Bau und den Ausbau der Gewässer.
 
-40.1211
-1. wenn das bisherige Bett ganz oder zum Teil verlassen oder wesentlich
-verändert wird,
-2. wenn grössere Verbauungen bzw. Sicherungen der Ufer oder des Bettes
-vorgenommen oder andere Schutzanlagen erstellt werden,
-3. wenn grössere Wiederherstellungsarbeiten vorgenommen werden.
-Artikel 10
+<sup>2</sup> Ein Gewässerausbau liegt vor:
 
-Gewässerunterhalt
+- a) wenn das bisherige Bett ganz oder zum Teil verlassen oder wesentlich verändert wird
+- b) wenn grössere Verbauungen bzw. Sicherungen der Ufer oder des Bettes vorgenommen oder andere Schutzanlagen erstellt werden
+- c) wenn grössere Wiederherstellungsarbeiten vorgenommen werden
 
-Zum Gewässerunterhalt gehören die zur Erhaltung des Bettes, der Ufer und
-der Schutzanlagen nötigen Arbeiten, insbesondere das Reinigen, Ausräumen oder Ausbaggern des Bettes und der Mündungen, das Schneiden des
-Uferbewuchses sowie kleinere Wiederherstellungsarbeiten und Ausbesserungen.
-2. Kapitel:
-1. Abschnitt
-Artikel 11
+###### Artikel 10 Gewässerunterhalt
 
-WASSERBAU
-öffentliche Gewässer
-Zuständigkeit
+<sup>1</sup> Zum Gewässerunterhalt gehören die zur Erhaltung des Bettes, der Ufer und der Schutzanlagen nötigen Arbeiten, insbesondere das Reinigen, Ausräumen oder Ausbaggern des Bettes und der Mündungen, das Schneiden des Uferbewuchses sowie kleinere Wiederherstellungsarbeiten und Ausbesserungen.
 
-1 Bau und Ausbau öffentlicher Gewässer sind Sache des Kantons.
-2 Sofern die Umstände es rechtfertigen, kann der Regierungsrat diese Auf-
+## 4.2 Wasserbau
 
-gabe ganz oder teilweise der ersuchenden Gemeinde oder anderen Bewerbern übertragen. Dabei verbindet er seinen Entscheid mit Auflagen bezüglich der Ausführung und der Kostentragung.
-Artikel 12
+### 4.2.1 Öffentliche Gewässer
 
-Auflage- und Einspracheverfahren
+###### Artikel 11 Zuständigkeit
 
-1 Wasserbauprojekte
+<sup>1</sup> Bau und Ausbau öffentlicher Gewässer sind Sache des Kantons.
 
-sind im Amtsblatt öffentlich bekanntzumachen und
-während 30 Tagen in den betreffenden Gemeinden aufzulegen. Vorgesehene Veränderungen des Geländes sind, soweit tunlich und möglich, zu profilieren.
-2 Während der Auflagefrist kann beim Regierungsrat Einsprache erhoben
-und sofern nicht Bundesrecht anwendbar ist, Entschädigung gefordert werden. Neben den Betroffenen sind die Gemeinden einspracheberechtigt.
-3 Der Regierungsrat entscheidet über die Einsprachen und genehmigt die
-Wasserbauprojekte.
-Artikel 13
+<sup>2</sup> Sofern die Umstände es rechtfertigen, kann der Regierungsrat diese Aufgabe ganz oder teilweise der ersuchenden Gemeinde oder anderen Bewerbern übertragen. Dabei verbindet er seinen Entscheid mit Auflagen bezüglich der Ausführung und der Kostentragung.
 
-Änderung von Wasserbauprojekten
+###### Artikel 12 Auflage- und Einspracheverfahren
 
-1 Die Vorschriften über das Auflage- und Einspracheverfahren gelten sinn-
+<sup>1</sup> Wasserbauprojekte sind im Amtsblatt öffentlich bekanntzumachen und während 30 Tagen in den betreffenden Gemeinden aufzulegen. Vorgesehene Veränderungen des Geländes sind, soweit tunlich und möglich, zu profilieren.
 
-gemäss auch für die Abänderungen oder Ergänzungen von Wasserbauprojekten.
+<sup>2</sup> Während der Auflagefrist kann beim Regierungsrat Einsprache erhoben und sofern nicht Bundesrecht anwendbar ist, Entschädigung gefordert werden. Neben den Betroffenen sind die Gemeinden einspracheberechtigt.
 
-4
+<sup>3</sup> Der Regierungsrat entscheidet über die Einsprachen und genehmigt die Wasserbauprojekte.
 
-40.1211
-2 Auf die nochmalige öffentliche Auflage und Veröffentlichung kann verzich-
+###### Artikel 13 Änderung von Wasserbauprojekten
 
-tet werden, wenn den Betroffenen Gelegenheit gegeben wird, in die neuen
-Pläne Einsicht zu nehmen und Einsprache zu erheben.
-Artikel 14
+<sup>1</sup> Die Vorschriften über das Auflage- und Einspracheverfahren gelten sinngemäss auch für die Abänderungen oder Ergänzungen von Wasserbauprojekten.
 
-Vereinfachtes Verfahren
+<sup>2</sup> Auf die nochmalige öffentliche Auflage und Veröffentlichung kann verzichtet werden, wenn den Betroffenen Gelegenheit gegeben wird, in die neuen Pläne Einsicht zu nehmen und Einsprache zu erheben.
 
-1 Wenn die Verhältnisse es rechtfertigen und wenn entweder mit Sicherheit
+###### Artikel 14 Vereinfachtes Verfahren
 
-keine Interessen einspracheberechtigter Dritter verletzt werden oder nur wenige bekannte Dritte betroffen sein können, kann das vereinfachte Verfahren durchgeführt werden.
-2 In diesen Fällen ist den Betroffenen die wasserbauliche Massnahme
-schriftlich anzukündigen und Gelegenheit zu geben, die Pläne einzusehen,
-dagegen Einsprache zu erheben und, sofern nicht Bundesrecht anwendbar
-ist, Entschädigung zu fordern.
-Artikel 15
+<sup>1</sup> Wenn die Verhältnisse es rechtfertigen und wenn entweder mit Sicherheit keine Interessen einspracheberechtigter Dritter verletzt werden oder nur wenige bekannte Dritte betroffen sein können, kann das vereinfachte Verfahren durchgeführt werden.
 
-Enteignung
+<sup>2</sup> In diesen Fällen ist den Betroffenen die wasserbauliche Massnahme schriftlich anzukündigen und Gelegenheit zu geben, die Pläne einzusehen, dagegen Einsprache zu erheben und, sofern nicht Bundesrecht anwendbar ist, Entschädigung zu fordern.
 
-1 Bei
+###### Artikel 15 Enteignung
 
-wasserbaulichen Massnahmen, auf die das Bundesgesetz über die
-Wasserbaupolizei Anwendung findet, richtet sich die Enteignung nach dem
-Bundesgesetz über die Enteignung.
-2 In den übrigen Fällen findet das kantonale Enteignungsrecht Anwendung,
-soweit dieses Gesetz nichts anderes bestimmt.
-Artikel 16
+<sup>1</sup> Bei wasserbaulichen Massnahmen, auf die das Bundesgesetz über die Wasserbaupolizei Anwendung findet, richtet sich die Enteignung nach dem Bundesgesetz über die Enteignung.
 
-Kreditbeschluss des Landrates
+<sup>2</sup> In den übrigen Fällen findet das kantonale Enteignungsrecht Anwendung, soweit dieses Gesetz nichts anderes bestimmt.
 
-Der Regierungsrat beantragt dem Landrat gestützt auf den vom Volk beschlossenen Rahmenkredit nach Artikel 28 Absatz 1 die für die vorgesehenen Wasserbaumassnahmen erforderlichen Kredite auf dem Budgetweg zu
-beschliessen. Der entsprechende Beschluss des Landrates ist endgültig.
-Artikel 17
+###### Artikel 16 Kreditbeschluss des Landrates
 
-Durchführung
+<sup>1</sup> Der Regierungsrat beantragt dem Landrat gestützt auf den vom Volk beschlossenen Rahmenkredit nach Artikel 28 Absatz 1 die für die vorgesehenen Wasserbaumassnahmen erforderlichen Kredite auf dem Budgetweg zu beschliessen. Der entsprechende Beschluss des Landrates ist endgültig.
 
-Wasserbauprojekte an öffentlichen Gewässern, für die die erforderlichen
-Zahlungskredite zur Verfügung stehen und die vom Regierungsrat genehmigt sind, werden durch die zuständige Direktion oder mit Bewilligung des
-Regierungsrates durch die Gemeinde bzw. durch die anderen Bewerber
-ausgeführt.
-2. Abschnitt:
-Artikel 18
+###### Artikel 17 Durchführung
 
-private Gewässer
-Zuständigkeit
+<sup>1</sup> Wasserbauprojekte an öffentlichen Gewässern, für die die erforderlichen Zahlungskredite zur Verfügung stehen und die vom Regierungsrat genehmigt sind, werden durch die zuständige Direktion oder mit Bewilligung des Regierungsrates durch die Gemeinde bzw. durch die anderen Bewerber ausgeführt.
 
-Der Ausbau bestehender und der Bau neuer privater Gewässer sind Sache
-des jeweiligen Verfügungsberechtigten.
+### 4.2.2 Private Gewässer
 
-5
+###### Artikel 18 Zuständigkeit
 
-40.1211
-Artikel 19
+<sup>1</sup> Der Ausbau bestehender und der Bau neuer privater Gewässer sind Sache des jeweiligen Verfügungsberechtigten.
 
-Melde- und Bewilligungspflicht
+###### Artikel 19 Melde- und Bewilligungspflicht
 
-1 Jede wasserbauliche Massnahme an privaten Gewässern ist der zuständi-
+<sup>1</sup> Jede wasserbauliche Massnahme an privaten Gewässern ist der zuständigen Direktion rechtzeitig im voraus zu melden. Diese entscheidet, ob die Massnahme bewilligungspflichtig sei oder nicht.
 
-gen Direktion rechtzeitig im voraus zu melden. Diese entscheidet, ob die
-Massnahme bewilligungspflichtig sei oder nicht.
-2 Sind die vorgesehenen Arbeiten geeignet, das Einzugsgebiet oder das Abflussregime öffentlicher Gewässer oder des Grundwassers zu beeinträchtigen, dürfen sie nur mit Bewilligung des Regierungsrates ausgeführt werden.
-Dabei sind die Weisungen der zuständigen Direktion zu beachten und die
-Projekte vom Regierungsrat zu genehmigen.
-3. Kapitel:
+<sup>2</sup> Sind die vorgesehenen Arbeiten geeignet, das Einzugsgebiet oder das Abflussregime öffentlicher Gewässer oder des Grundwassers zu beeinträchtigen, dürfen sie nur mit Bewilligung des Regierungsrates ausgeführt werden. Dabei sind die Weisungen der zuständigen Direktion zu beachten und die Projekte vom Regierungsrat zu genehmigen.
 
-GEWÄSSERUNTERHALT
+## 4.3 Gewässerunterhalt
 
-1. Abschnitt:
+### 4.3.1 Öffentliche Gewässer
 
-öffentliche Gewässer
+###### Artikel 20 \* Unterhaltspflicht des Kantons
 
-Artikel 20
+<sup>1</sup> Der Kanton ist verpflichtet, alle öffentlichen Gewässer zu unterhalten.
 
-Unterhaltspflicht des Kantons
+###### Artikel 21 \* …
 
-1 Der Kanton ist verpflichtet, die Reuss und den Schächenbach ohne deren
+###### Artikel 22 \* Beschlussfassung
 
-Nebenflüsse zu unterhalten.
-2 Dabei erstrecken sich
+<sup>1</sup> Über Unterhaltsarbeiten an öffentlichen Gewässern beschliesst die zuständige Direktion[^3] im Rahmen der bewilligten Kredite.
 
-1. die Reuss vom Zusammenfluss der Wittenwassern- und der Furkareuss
-bis zur Mündung;
-2. der Schächenbach vom Zusammenfluss des Hinter- und des Vorderschächens bis zur Mündung.
-Artikel 21
+###### Artikel 23 Unterhaltspflicht des Verursachers
 
-Unterhaltspflicht der Gemeinden
+<sup>1</sup> Wasserbauliche Schutzanlagen, die im überwiegenden Interesse eines Dritten erstellt worden sind, hat der Verursacher zu unterhalten.
 
-1 Die Einwohnergemeinden sind verpflichtet, alle übrigen öffentlichen Ge-
+<sup>2</sup> Bei mehreren Verursachern verteilt die zuständige Direktion die Unterhaltspflicht anteilmässig. Sie berücksichtigt dabei insbesondere die Grösse des geschützten Werkes, die Grösse der abgewendeten Gefahr und den zu erwartenden Nutzen.
 
-wässer zu unterhalten, soweit sie sich auf ihrem Gebiet befinden. Unter
-ihrer Verantwortung können sie diese Aufgabe Dritten übertragen.
-2 Befindet sich ein öffentliches Gewässer auf der Grenze zwischen zwei
-Einwohnergemeinden, verteilt der Regierungsrat die Unterhaltspflicht auf die
-beteiligten Gemeinden. Dabei berücksichtigt er Verursachung und Interesse
-der beteiligten Einwohnergemeinden.
-3 Für interkantonale Grenzgewässer trifft der Regierungsrat sachgerechte
-Lösungen im Einzelfall. Er hat Verwaltungsvereinbarungen mit den
-Nachbarkantonen anzustreben.
-Artikel 22
+### 4.3.2 Private Gewässer
 
-Beschlussfassung
+###### Artikel 24 Unterhaltspflicht
 
-Über Unterhaltsarbeiten an öffentlichen Gewässern beschliessen im Rahmen der auf dem Budgetweg bewilligten Kredite:
-1. die zuständige Direktion bei Unterhaltsarbeiten, die dem Kanton obliegen;
-6
+<sup>1</sup> Private Gewässer sind von den jeweiligen Verfügungsberechtigten zu unterhalten.
 
-40.1211
-2. der Gemeinderat bzw. die von der Gemeinde bezeichnete Behörde bei
-Unterhaltsarbeiten, die der Gemeinde obliegen.
-Artikel 23
+# 5 Finanzielle Bestimmungen
 
-Unterhaltspflicht des Verursachers
+## 5.1 Begriffe
 
-1 Wasserbauliche
+###### Artikel 25 Wasserbaukosten
 
-Schutzanlagen, die im überwiegenden Interesse eines
-Dritten erstellt worden sind, hat der Verursacher zu unterhalten.
-2 Bei mehreren Verursachern verteilt die zuständige Direktion die Unterhaltspflicht anteilmässig. Sie berücksichtigt dabei insbesondere die Grösse
-des geschützten Werkes, die Grösse der abgewendeten Gefahr und den zu
-erwartenden Nutzen.
-2. Abschnitt:
-Artikel 24
+<sup>1</sup> Als Wasserbaukosten (Artikel 9) gelten die Kosten für die Projektierung, den Landerwerb, die Bauleitung, die Bauausführung und die Anpassungsarbeiten, die notwendig sind, um das Gewässer in den gesetzmässigen Zustand (Artikel 3) zu bringen.
 
-private Gewässer
-Unterhaltspflicht
+###### Artikel 26 Gewässerunterhaltskosten
 
-Private Gewässer sind von den jeweiligen Verfügungsberechtigten zu unterhalten.
-FINANZIELLE BESTIMMUNGEN
-1. Kapitel:
+<sup>1</sup> Als Kosten des Gewässerunterhalts (Artikel 10) gelten die Kosten für jene Aufwendungen, die erforderlich sind, um den gesetzmässigen Zustand eines Gewässers zu erhalten.
 
-BEGRIFFE
+## 5.2 Kosten des Wasserbaus
 
-Artikel 25
+### 5.2.1 Öffentliche Gewässer
 
-Wasserbaukosten
+###### Artikel 27 Grundsatz
 
-Als Wasserbaukosten (Artikel 9) gelten die Kosten für die Projektierung, den
-Landerwerb, die Bauleitung, die Bauausführung und die Anpassungsarbeiten, die notwendig sind, um das Gewässer in den gesetzmässigen Zustand
-(Artikel 3) zu bringen.
-Artikel 26
+<sup>1</sup> Die Kosten der Wasserbauarbeiten an öffentlichen Gewässern werden getragen:
 
-Gewässerunterhaltskosten
+- a) vom Kanton
+- b) mit Beiträgen des Bundes
+- c) mit Beiträgen allfälliger Nutzungsberechtigter
+- d) mit Beiträgen besonders bevorteilter Dritter
+- e) mit Beiträgen des Verursachers
 
-Als Kosten des Gewässerunterhalts (Artikel 10) gelten die Kosten für jene
-Aufwendungen, die erforderlich sind, um den gesetzmässigen Zustand eines Gewässers zu erhalten.
+###### Artikel 28 Bereitstellung des Kantonsanteils
 
-7
+<sup>1</sup> Für Wasserbauarbeiten an öffentlichen Gewässern ist dem Volk ein Rahmenkredit vorzulegen, der die Kosten aller Wasserbaumassnahmen erfasst, die während eines bestimmten Zeitabschnittes verwirklicht werden sollen. In diesem Rahmen ist der Landrat befugt, Ausgaben zu beschliessen.
 
-40.1211
-2. Kapitel:
-1. Abschnitt:
-Artikel 27
+<sup>2</sup> Soweit Wasserbaumassnahmen nicht Bestandteil des bewilligten Rahmenkredites sind, gelten für diese die Finanzkompetenzen der Kantonsverfassung.
 
-KOSTEN DES WASSERBAUS
-öffentliche Gewässer
-Grundsatz
+###### Artikel 29 Beiträge der Nutzungsberechtigten
 
-Die Kosten der Wasserbauarbeiten an öffentlichen Gewässern werden getragen:
-1. vom Kanton;
-2. mit Beiträgen des Bundes;
-3. mit Beiträgen allfälliger Nutzungsberechtigter;
-4. mit Beiträgen besonders bevorteilter Dritter;
-5. mit Beiträgen des Verursachers.
-Artikel 28
+<sup>1</sup> Wer die Wasserkraft öffentlicher Gewässer als Hoheitsträger bzw. Eigentümer tatsächlich nutzt oder nutzen lässt, hat dem Kanton zehn Prozent der Wasserzinseinnahmen bzw. bei Eigenbenutzung eine entsprechende Summe als Entgelt für dessen Wasserbaupflichten abzuliefern. Wartegebühren werden den Wasserzinseinnahmen gleichgestellt.
 
-Bereitstellung des Kantonsanteils
+###### Artikel 30 Beiträge besonders bevorteilter Dritter
 
-1 Für Wasserbauarbeiten an öffentlichen Gewässern ist dem Volk ein Rah-
+<sup>1</sup> Besonders bevorteilte Dritte sollen zu angemessenen Leistungen an die Kosten des Wasserbaues verpflichtet werden. Diese Leistungen werden bemessen nach dem Ausmass des besonderen Vorteils, insbesondere nach der Grösse des geschützten Werkes, nach der Grösse der abgewendeten Gefahr und nach dem zu erwartenden Nutzen.
 
-menkredit vorzulegen, der die Kosten aller Wasserbaumassnahmen erfasst,
-die während eines bestimmten Zeitabschnittes verwirklicht werden sollen. In
-diesem Rahmen ist der Landrat befugt, Ausgaben zu beschliessen.
-2 Soweit Wasserbaumassnahmen nicht Bestandteil des bewilligten Rahmenkredites sind, gelten für diese die Finanzkompetenzen der Kantonsverfassung.
-Artikel 29
+<sup>2</sup> Der Landrat kann in einer besonderen, referendumsfähigen Verordnung vorsehen, dass der Kanton von Dritten, die durch wasserbauliche Massnahmen an öffentlichen Gewässern besonders bevorteilt werden, Perimeterbeiträge zu erheben hat.
 
-Beiträge der Nutzungsberechtigten
+###### Artikel 31 Beiträge des Verursachers
 
-Wer die Wasserkraft öffentlicher Gewässer als Hoheitsträger bzw. Eigentümer tatsächlich nutzt oder nutzen lässt, hat dem Kanton zehn Prozent der
-Wasserzinseinnahmen bzw. bei Eigenbenutzung eine entsprechende Summe als Entgelt für dessen Wasserbaupflichten abzuliefern. Wartegebühren
-werden den Wasserzinseinnahmen gleichgestellt.
-Artikel 30
+<sup>1</sup> Die Kosten wasserbaulicher Massnahmen, die im überwiegenden Interesse eines Dritten getroffen werden, hat dieser zu tragen.
 
-Beiträge besonders bevorteilter Dritter
+<sup>2</sup> Bei mehreren Verursachern verteilt die zuständige Direktion die Kostenpflicht anteilmässig. Sie berücksichtigt dabei insbesondere die Grösse des geschützten Werkes, die Grösse der abgewendeten Gefahr und den zu erwartenden Nutzen.
 
-1 Besonders bevorteilte Dritte sollen zu angemessenen Leistungen an die
+### 5.2.2 Private Gewässer
 
-Kosten des Wasserbaues verpflichtet werden. Diese Leistungen werden bemessen nach dem Ausmass des besonderen Vorteils, insbesondere nach
-der Grösse des geschützten Werkes, nach der Grösse der abgewendeten
-Gefahr und nach dem zu erwartenden Nutzen.
-2 Der Landrat kann in einer besonderen, referendumsfähigen Verordnung
-vorsehen, dass der Kanton von Dritten, die durch wasserbauliche Massnahmen an öffentlichen Gewässern besonders bevorteilt werden, Perimeterbeiträge zu erheben hat.
+###### Artikel 32 Grundsatz
 
-8
+<sup>1</sup> Die Kosten wasserbaulicher Massnahmen an privaten Gewässern gehen zu Lasten des jeweiligen Verfügungsberechtigten.
 
-40.1211
-Artikel 31
+###### Artikel 33 Beiträge
 
-Beiträge des Verursachers
+<sup>1</sup> Dienen Wasserbaumassnahmen an privaten Gewässern auch öffentlichen Interessen, kann der Kanton Beiträge gewähren, höchstens jedoch 40 Prozent der massgeblichen Kosten.
 
-1 Die Kosten wasserbaulicher Massnahmen, die im überwiegenden Interes-
+<sup>2</sup> In diesem und im Rahmen der bewilligten Kredite bestimmt der Regierungsrat, ob und in welcher Höhe Beiträge zugesprochen werden. Er kann mit den jeweiligen Verfügungsberechtigten Programmvereinbarungen abschliessen. \*
 
-se eines Dritten getroffen werden, hat dieser zu tragen.
-2 Bei mehreren Verursachern verteilt die zuständige Direktion die Kosten-
+<sup>3</sup> Allfällige Beiträge der Gemeinden richten sich nach der Gemeindesatzung.
 
-pflicht anteilmässig. Sie berücksichtigt dabei insbesondere die Grösse des
-geschützten Werkes, die Grösse der abgewendeten Gefahr und den zu erwartenden Nutzen.
-2. Abschnitt:
-Artikel 32
+## 5.3 Kosten des Gewässerunterhalts
 
-private Gewässer
-Grundsatz
+### 5.3.1 Öffentliche Gewässer
 
-Die Kosten wasserbaulicher Massnahmen an privaten Gewässern gehen zu
-Lasten des jeweiligen Verfügungsberechtigten.
-Artikel 33
+###### Artikel 34 \* Grundsatz
 
-Beiträge
+<sup>1</sup> Die Kosten für den Unterhalt öffentlicher Gewässer werden getragen:
 
-1 Dienen Wasserbaumassnahmen an privaten Gewässern auch öffentlichen
+- a) vom Bund (Programmvereinbarungen)
+- b) vom Kanton
+- c) mit Beiträgen allfälliger Nutzungsberechtigter
+- d) mit Beiträgen besonders bevorteilter Dritter
+- e) mit Beiträgen des Verursachers
 
-Interessen, kann der Kanton Beiträge gewähren, höchstens jedoch 40 Prozent der massgeblichen Kosten.
-2 In diesem und im Rahmen der auf dem Budgetweg bewilligten Kredite bestimmt der Regierungsrat, ob und in welcher Höhe Beiträge zugesprochen
-werden.
-3 Allfällige Beiträge der Gemeinden richten sich nach der Gemeindesatzung.
-3. Kapitel:
-1. Abschnitt:
-Artikel 34
+###### Artikel 35 \* …
 
-KOSTEN DES GEWÄSSERUNTERHALTS
-öffentliche Gewässer
-Grundsatz
+###### Artikel 36 \* Beiträge besonders bevorteilter Dritter
 
-1 Die Kosten für den Unterhalt öffentlicher Gewässer werden getragen:
+<sup>1</sup> Besonders bevorteilte Dritte sollen zu angemessenen Leistungen an die Kosten des Gewässerunterhalts verpflichtet werden. Artikel 30 Absatz 1 ist sinngemäss anzuwenden. Der Kanton fordert diese Beiträge ein.
 
-1. vorbehältlich des Artikels 20 von der unterhaltspflichtigen Gemeinde;
-2. mit Beiträgen des Kantons;
-3. mit Beiträgen besonders bevorteilter Dritter;
-4. mit Beiträgen des Verursachers.
-2 Die Beiträge des Kantons werden entsprechend gekürzt, sofern sie zusammen mit jenen nach Ziffer 3 und 4 90 Prozent der gesamten Gewässerunterhaltskosten übersteigen würden.
+<sup>2</sup> Der Landrat kann in einer besonderen Verordnung vorsehen, dass der Kanton von Dritten, die durch den Unterhalt öffentlicher Gewässer besonders bevorteilt werden, Perimeterbeiträge zu erheben hat.
 
-9
+###### Artikel 37 Beiträge des Verursachers
 
-40.1211
-Artikel 35
+<sup>1</sup> Unterhaltskosten für Schutzanlagen, die im überwiegenden Interesse eines Dritten liegen, hat der Verursacher zu tragen.
 
-Kantonsbeiträge
+<sup>2</sup> Artikel 31 Absatz 2 ist anzuwenden.
 
-1 An die von der Gemeinde getragenen massgeblichen Kosten für den Un-
+###### Artikel 38 \* …
 
-terhalt öffentlicher Gewässer leistet der Kanton einen Grundbeitrag und einen Zuschlag gemäss dem Gesetz über den Finanzausgleich.
-2 Der Grundbeitrag beträgt 40 Prozent. Die Zuschlagsbeiträge richten sich
-nach der Gesetzgebung über den Finanzausgleich. 3
-Artikel 36
+### 5.3.2 Private Gewässer
 
-Beiträge besonders bevorteilter Dritter
+###### Artikel 39 Grundsatz
 
-1 Besonders bevorteilte Dritte sollen zu angemessenen Leistungen an die
+<sup>1</sup> Die Unterhaltskosten für private Gewässer gehen zu Lasten des jeweiligen Verfügungsberechtigten.
 
-Kosten des Gewässerunterhalts verpflichtet werden. Artikel 30 Absatz 1 ist
-sinngemäss anzuwenden. Der Kanton fordert diese Beiträge ein und verteilt
-sie den Unterhaltspflichtigen entsprechend ihren Aufwendungen.
-2 Der Landrat kann in einer besonderen, referendumsfähigen Verordnung
-vorsehen, dass die Gemeinden und der Kanton im Verhältnis ihrer Aufwendungen von Dritten, die durch den Unterhalt öffentlicher Gewässer besonders bevorteilt werden, Perimeterbeiträge zu erheben haben.
-Artikel 37
+# 6 Wasserbaupolizei
 
-Beiträge des Verursachers
+###### Artikel 40 Duldungspflicht der Grundeigentümer
 
-1 Unterhaltskosten für Schutzanlagen, die im überwiegenden Interesse ei-
+<sup>1</sup> Die Grundeigentümer sind verpflichtet, den Durchfluss bestehender Gewässer sowie die notwendige Ablagerung des aus dem Gewässer entnommenen Materials zu dulden.
 
-nes Dritten liegen, hat der Verursacher zu tragen.
-2 Artikel 31 Absatz 2 ist anzuwenden.
+<sup>2</sup> Sie haben, regelmässig nach erfolgter Anzeige, die vorübergehende Beanspruchung ihrer Grundstücke für Arbeiten im Zusammenhang mit der Planung und Durchführung von Wasserbau- und Gewässerunterhaltsmassnahmen zu dulden.
 
-Artikel 38
+<sup>3</sup> Für den hieraus entstandenen Schaden ist voller Ersatz zu leisten, wenn es sich nicht um den unmittelbaren Schutz des Grundstücks handelt. Über die Entschädigungspflicht und die Höhe der Entschädigung entscheidet im Streitfall die Schätzungskommission im Enteignungsverfahren.
 
-Ausserordentliche Beiträge
+###### Artikel 41 Allgemeine Benutzungsregel
 
-Bei Naturkatastrophen kann der Regierungsrat ausserordentliche Beiträge
-gewähren, um die sofortige Einleitung sichernder Massnahmen und den unverzüglichen Beginn der Wiederinstandstellungsarbeiten zu erleichtern.
-2. Abschnitt:
-Artikel 39
+<sup>1</sup> Öffentliche Gewässer sind schonend zu benützen.
 
-private Gewässer
-Grundsatz
+<sup>2</sup> Verboten sind alle Verrichtungen und Vorkehrungen, welche die Benützung der öffentlichen Gewässer oder den Verkehr auf den Uferwegen gefährden oder beeinträchtigen können.
 
-Die Unterhaltskosten für private Gewässer gehen zu Lasten des jeweiligen
-Verfügungsberechtigten.
+<sup>3</sup> Jede unrechtmässige Beschädigung der Ufer, des Uferbewuchses, der Betten oder der übrigen Gewässerbestandteile ist verboten.
 
-___________
-3
+###### Artikel 42 Verbot der Störung des freien Abflusses
 
-Abs. 2 in der Fassung gemäss Art. 21 Abs. 2 des Finanzausgleichsgesetzes vom
-27.9.1981 (No. 3.2131)
+<sup>1</sup> Es ist untersagt, den freien Abfluss eines öffentlichen Gewässers durch Bauten, Anlagen, Ablagerungen von Material oder sonstwie zu behindern oder zu gefährden.
 
-10
+###### Artikel 43 Ausnahmen
 
-40.1211
-WASSERBAUPOLIZEI
-Artikel 40
+<sup>1</sup> Bauwerke, Anlagen und andere Vorrichtungen oder Massnahmen am, im oder senkrecht über oder unter dem Hochwasserprofil eines öffentlichen Gewässers, die nicht als Wasserbaumassnahmen im Sinne von Artikel 9 und 3 gelten können, dürfen nur mit Bewilligung der zuständigen Direktion erstellt, geändert oder beseitigt werden.
 
-Duldungspflicht der Grundeigentümer
+<sup>2</sup> Solche Bauwerke, Anlagen oder andere Vorrichtungen sind von den Eigentümern ordnungsgemäss zu unterhalten. Diese haben Treibgut im Bereich der Bauten und Anlagen aus dem Gewässer zu entfernen.
 
-1 Die Grundeigentümer sind verpflichtet, den Durchfluss bestehender Ge-
+<sup>3</sup> Das Holzflössen ist nur mit besonderer Bewilligung der zuständigen Direktion erlaubt.
 
-wässer sowie die notwendige Ablagerung des aus dem Gewässer entnommenen Materials zu dulden.
-2 Sie haben, regelmässig nach erfolgter Anzeige, die vorübergehende Beanspruchung ihrer Grundstücke für Arbeiten im Zusammenhang mit der Planung und Durchführung von Wasserbau- und Gewässerunterhaltsmassnahmen zu dulden.
-3 Für den hieraus entstandenen Schaden ist voller Ersatz zu leisten, wenn
-es sich nicht um den unmittelbaren Schutz des Grundstücks handelt. Über
-die Entschädigungspflicht und die Höhe der Entschädigung entscheidet im
-Streitfall die Schätzungskommission im Enteignungsverfahren.
-Artikel 41
+<sup>4</sup> Die Bewilligung kann mit sachgerechten Bedingungen und Auflagen versehen werden.
 
-Allgemeine Benutzungsregel
+###### Artikel 44 Eindecken öffentlicher Gewässer
 
-1 Öffentliche Gewässer sind schonend zu benützen.
-2 Verboten sind alle Verrichtungen und Vorkehrungen, welche die
+<sup>1</sup> Das Eindecken öffentlicher Gewässer ist grundsätzlich verboten.
 
-Benützung der öffentlichen Gewässer oder den Verkehr auf den Uferwegen gefährden oder beeinträchtigen können.
-3 Jede unrechtmässige Beschädigung der Ufer, des Uferbewuchses, der
-Betten oder der übrigen Gewässerbestandteile ist verboten.
-Artikel 42
+<sup>2</sup> Die zuständige Direktion kann unter Wahrnehmung der öffentlichen Interessen Ausnahmen bewilligen.
 
-Verbot der Störung des freien Abflusses
+# 7 Verwaltungszwang, Verwaltungsstrafe und Rechtsmittel
 
-Es ist untersagt, den freien Abfluss eines öffentlichen Gewässers durch
-Bauten, Anlagen, Ablagerungen von Material oder sonstwie zu behindern
-oder zu gefährden.
-Artikel 43
+###### Artikel 45 Verwaltungszwang
 
-Ausnahmen
+<sup>1</sup> Wird in irgend einer Weise ein unrechtmässiger Zustand geschaffen oder belassen, namentlich durch bauliche Arbeiten ohne Bewilligung oder in Verletzung einer solchen, so kann die zuständige Direktion die Einstellung der Arbeiten sowie die Entfernung oder Abänderung rechtswidriger Zustände auf Kosten des Fehlbaren anordnen.
 
-1 Bauwerke, Anlagen und andere Vorrichtungen oder Massnahmen am, im
+###### Artikel 46 \* Ersatzvornahme
 
-oder senkrecht über oder unter dem Hochwasserprofil eines öffentlichen
-Gewässers, die nicht als Wasserbaumassnahmen im Sinne von Artikel 9
-und 3 gelten können, dürfen nur mit Bewilligung der zuständigen Direktion
-erstellt, geändert oder beseitigt werden.
-2 Solche Bauwerke, Anlagen oder andere Vorrichtungen sind von den Eigentümern ordnungsgemäss zu unterhalten. Diese haben Treibgut im Bereich der Bauten und Anlagen aus dem Gewässer zu entfernen.
-3 Das Holzflössen ist nur mit besonderer Bewilligung der zuständigen Direktion erlaubt.
-4 Die Bewilligung kann mit sachgerechten Bedingungen und Auflagen
-versehen werden.
-11
+<sup>1</sup> Durch Verfügung der zuständigen Direktion[^4] kann der Kanton die einem Privaten nach Massgabe dieses Gesetzes obliegenden Aufgaben auf Kosten des Privaten ganz oder teilweise übernehmen:
 
-40.1211
-Artikel 44
+- a) wenn der Private darum ersucht und nach den tatsächlichen Verhältnissen ausserstande ist, die entsprechenden Aufgaben zu erfüllen
+- b) wenn es die Sicherstellung des Werks erfordert und der Private sich weigert, binnen einer vom Regierungsrat festgesetzten Frist die ihm übertragenen Arbeiten auszuführen
 
-Eindecken öffentlicher Gewässer
+<sup>2</sup> In besonders dringenden Fällen können die versäumten Arbeiten sofort angeordnet werden.
 
-1 Das Eindecken öffentlicher Gewässer ist grundsätzlich verboten.
-2 Die zuständige Direktion kann unter Wahrnehmung der öffentlichen Inter-
+###### Artikel 47 Rückgriffsrecht
 
-essen Ausnahmen bewilligen.
-VERWALTUNGSZWANG, VERWALTUNGSSTRAFE UND
-RECHTSMITTEL
-Artikel 45
+<sup>1</sup> Der Kanton kann für Kosten, die er zu tragen hatte und die auf mangelnden Unterhalt zurückzuführen sind, auf den Unterhaltspflichtigen zurückgreifen.
 
-Verwaltungszwang
+###### Artikel 48 Verwaltungsstrafe
 
-Wird in irgend einer Weise ein unrechtmässiger Zustand geschaffen oder
-belassen, namentlich durch bauliche Arbeiten ohne Bewilligung oder in Verletzung einer solchen, so kann die zuständige Direktion die Einstellung der
-Arbeiten sowie die Entfernung oder Abänderung rechtswidriger Zustände
-auf Kosten des Fehlbaren anordnen.
-Artikel 46
+<sup>1</sup> Sofern nicht abweichende eidgenössische Strafnormen Anwendung finden, wird mit Haft oder Busse bestraft, wer vorsätzlich oder fahrlässig:
 
-Ersatzvornahme
+- a) den an Gewässern bestehenden Bewuchs widerrechtlich beseitigt oder beschädigt (Artikel 5)[^5]
+- b) sich der Duldungspflicht nach Artikel 40 widerrechtlich entzieht
+- c) die allgemeine Benutzungsregel nach Artikel 41 verletzt
+- d) den freien Abfluss eines Gewässers widerrechtlich stört (Artikel 42)
+- e) die Melde- und Bewilligungspflicht nach Artikel 19, 43 und 44 verletzt
+- f) seine Unterhaltspflicht trotz vorgängiger Mahnung nicht erfüllt
 
-1 Durch Verfügung der zuständigen Direktion kann der Kanton die einer Ge-
+<sup>2</sup> In leichten Fällen kann eine Verwarnung ausgesprochen werden.
 
-meinde nach Massgabe dieses Gesetzes obliegenden Aufgaben auf Kosten
-der Gemeinde ganz oder teilweise übernehmen:
-1. wenn die Gemeinde darum ersucht und nach den tatsächlichen Verhältnissen ausserstande ist, die entsprechenden Aufgaben zu erfüllen;
-2. wenn es die Sicherstellung des Werkes erfordert und die Gemeinde sich
-weigert, binnen einer vom Regierungsrat festgesetzten Frist die ihr übertragenen Arbeiten auszuführen.
-2 Die gleichen Befugnisse stehen der zuständigen Direktion zu in bezug auf
-die Verpflichtungen Privater.
-3 In besonders dringenden Fällen können die versäumten Arbeiten sofort
-angeordnet werden.
-Artikel 47
+<sup>3</sup> Wurde die Widerhandlung von einer juristischen Person, einer Kollektiv- oder einer Kommanditgesellschaft begangen, so sind die Strafmassnahmen auf die Personen anwendbar, die in deren Namen gehandelt haben oder hätten handeln sollen. Für Geldbussen haftet die juristische Person beziehungsweise die Gesellschaft solidarisch.
 
-Rückgriffsrecht
+<sup>4</sup> Das Strafverfahren richtet sich nach den Bestimmungen der ordentlichen Strafrechtspflege.
 
-Der Kanton kann für Kosten, die er zu tragen hatte und die auf mangelnden
-Unterhalt zurückzuführen sind, auf den Unterhaltspflichtigen zurückgreifen.
-Artikel 48
+###### Artikel 49 Rechtsmittel
 
-Verwaltungsstrafe
+<sup>1</sup> Das Rechtsmittelverfahren richtet sich nach den Bestimmungen der Verordnung über die Verwaltungsrechtspflege (RB 2.2345). \*
 
-1 Sofern
+<sup>2</sup> … \*
 
-nicht abweichende eidgenössische Strafnormen Anwendung finden, wird mit Haft oder Busse bestraft, wer vorsätzlich oder fahrlässig
-1. den an Gewässern bestehenden Bewuchs widerrechtlich beseitigt oder
-beschädigt (Artikel 5); 4
+<sup>3</sup> Die Bestimmungen über das Auflage- und Enteignungsverfahren bleiben vorbehalten.
 
-___________
-4
+###### Artikel 50 Vollzug
 
-) Im Amtsblattext ist durch Versehen der Artikel 4 zitiert.
+<sup>1</sup> Der Regierungsrat vollzieht dieses Gesetz.
 
-12
+<sup>2</sup> Der Landrat kann Bestimmungen erlassen, welche dieses Gesetz näher ausführen ergänzen.
 
-40.1211
-2. sich der Duldungspflicht nach Artikel 40 widerrechtlich entzieht;
-3. die allgemeine Benutzungsregel nach Artikel 41 verletzt;
-4. den freien Abfluss eines Gewässers widerrechtlich stört (Artikel 42);
-5. die Melde- und Bewilligungspflicht nach Artikel 19, 43 und 44 verletzt;
-6. seine Unterhaltspflicht trotz vorgängiger Mahnung nicht erfüllt.
-2 In leichten Fällen kann eine Verwarnung ausgesprochen werden.
-3 Wurde die Widerhandlung von einer juristischen Person, einer Kollektivoder einer Kommanditgesellschaft begangen, so sind die Strafmassnahmen
-auf die Personen anwendbar, die in deren Namen gehandelt haben oder
-hätten handeln sollen. Für Geldbussen haftet die juristische Person beziehungsweise die Gesellschaft solidarisch.
-4 Das Strafverfahren richtet sich nach den Bestimmungen der ordentlichen
-Strafrechtspflege.
-Artikel 49
+###### Artikel 51 Vollstreckbarkeit
 
-Rechtsmittel
+<sup>1</sup> Rechtskräftig verfügte Bussen, Kosten, Gebühren und andere Geldleistungen, die sich auf dieses Gesetz oder auf dessen Ausführungserlasse stützen, sind vollstreckbaren Urteilen im Sinne von Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs gleichgestellt.
 
-1 Das Rechtsmittelverfahren richtet sich nach den Bestimmungen der Ver-
+###### Artikel 52 Genehmigung durch den Bundesrat
 
-ordnung über die Verwaltungsrechtspflege 5 . 6
-2 …7
-3 Die Bestimmungen über das Auflage- und Enteignungsverfahren bleiben
-vorbehalten.
-SCHLUSS- UND ÜBERGANGSBESTIMMUNGEN
-Artikel 50
+<sup>1</sup> Dieses Gesetz gilt zugleich als Einführungsgesetz zum Bundesgesetz über die Wasserbaupolizei.
 
-Vollzug
+<sup>2</sup> Insofern unterliegt es der Genehmigung durch den Bundesrat.
 
-1 Der Regierungsrat vollzieht dieses Gesetz.
-2 Der Landrat kann Bestimmungen erlassen, welche dieses Gesetz näher
+###### Artikel 53 Aufhebung der Wuhrgenossenschaften
 
-ausführen ergänzen.
-Artikel 51
+<sup>1</sup> Bestehende Wuhrgenossenschaften sind innert fünf Jahren aufzulösen.
 
-Vollstreckbarkeit
+<sup>2</sup> Das Genossenschaftsvermögen ist dem unterhaltspflichtigen Gemeinwesen zu übergeben. Werden die Genossenschafter verpflichtet, Perimeterbeiträge zu leisten, ist ihnen das abgelieferte Genossenschaftsvermögen entsprechend ihrer bisherigen Belastung anzurechnen.
 
-Rechtskräftig verfügte Bussen, Kosten, Gebühren und andere Geldleistungen, die sich auf dieses Gesetz oder auf dessen Ausführungserlasse stützen, sind vollstreckbaren Urteilen im Sinne von Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs gleichgestellt.
+<sup>3</sup> Die Gemeinde bzw. der Kanton hat diese Mittel separat zu verwalten und ausschliesslich für Massnahmen des Gewässerunterhalts zu verwenden. Streitigkeiten entscheidet das Obergericht.
 
-___________
-5
-6
-7
+<sup>4</sup> Mit dem Inkrafttreten dieses Gesetzes gelten die Wuhrpflichten gemäss der Wuhrverordnung vom 24. Januar 1955 und die daraus fliessenden Nutzungsrechte als aufgehoben. Entsprechende Eintragungen oder Anmerkungen im Grundbuch sind von Amtes wegen zu löschen.
 
-RB 2.2345
-Fassung gemäss LRB vom 23. März 1994, in Kraft seit 1. Juni 1995
-Aufgehoben durch LRB vom 23. März 1994, in Kraft seit 1. Juni 1995
+###### Artikel 54 Übergangsregelung
 
-13
+<sup>1</sup> Die Kosten bereits ausgeführter Wasserbaumassnahmen verteilen sich nach diesem Gesetz, sofern der Landrat oder der Regierungsrat einen entsprechenden Vorbehalt verfügte.
 
-40.1211
-Artikel 52
+<sup>2</sup> Für die Kosten jener Wasserbaumassnahmen, die beim Inkrafttreten dieses Gesetzes noch nicht abgeschlossen sind, trifft der Regierungsrat eine Übergangsregelung.
 
-Genehmigung durch den Bundesrat
+###### Artikel 55 Vorbehalt bestehender Rechtsverhältnisse
 
-1 Dieses
+<sup>1</sup> Bestehende Vertrags-, Konzessions- und Reversverhältnisse sowie gemeindeinterne Regelungen werden durch dieses Gesetz nicht berührt.
 
-Gesetz gilt zugleich als Einführungsgesetz zum Bundesgesetz
-über die Wasserbaupolizei.
-2 Insofern unterliegt es der Genehmigung durch den Bundesrat.
-Artikel 53
+###### Artikel 56 Aufhebung bisherigen Rechts
 
-Aufhebung der Wuhrgenossenschaften
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 
-1 Bestehende Wuhrgenossenschaften sind innert fünf Jahren aufzulösen.
-2 Das Genossenschaftsvermögen ist dem unterhaltspflichtigen Gemeinwe-
+- a) die kantonale Vollziehungsverordnung vom 18. April 1883 zum Bundesgesetz über die Wasserbaupolizei
+- b) die Verordnung vom 24. Januar 1955 über das Wuhrwesen
+- c) die Vollziehungsverordnung vom 17. Juli 1961 zur Verordnung über das Wuhrwesen
+- d) das Landrats-Erkanntnis betreffend Erstellung von Stegen über Flüsse, Bäche oder Abgründe
 
-sen zu übergeben. Werden die Genossenschafter verpflichtet, Perimeterbeiträge zu leisten, ist ihnen das abgelieferte Genossenschaftsvermögen entsprechend ihrer bisherigen Belastung anzurechnen.
-3 Die Gemeinde bzw. der Kanton hat diese Mittel separat zu verwalten und
-ausschliesslich für Massnahmen des Gewässerunterhalts zu verwenden.
-Streitigkeiten entscheidet das Obergericht.
-4 Mit dem Inkrafttreten dieses Gesetzes gelten die Wuhrpflichten gemäss
-der Wuhrverordnung vom 24. Januar 1955 und die daraus fliessenden Nutzungsrechte als aufgehoben. Entsprechende Eintragungen oder Anmerkungen im Grundbuch sind von Amtes wegen zu löschen.
-Artikel 54
+###### Artikel 57 Inkrafttreten
 
-Übergangsregelung
+<sup>1</sup> Der Regierungsrat bestimmt nach der Annahme durch das Volk und der Genehmigung durch den Bundesrat das Inkrafttreten dieses Gesetzes[^6].
 
-1 Die
+AB 24.10.1980
 
-Kosten bereits ausgeführter Wasserbaumassnahmen verteilen sich
-nach diesem Gesetz, sofern der Landrat oder der Regierungsrat einen entsprechenden Vorbehalt verfügte.
-2 Für die Kosten jener Wasserbaumassnahmen, die beim Inkrafttreten dieses Gesetzes noch nicht abgeschlossen sind, trifft der Regierungsrat eine
-Übergangsregelung.
-Artikel 55
+# Änderungstabelle - Nach Beschluss
 
-Vorbehalt bestehender Rechtsverhältnisse
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 30.11.1980 | 01.07.1981 | Erlass | Erstfassung | AB 24.10.1980 |
+| 17.05.1992 | 01.06.1995 | Artikel 2 Abs. 4 | geändert | AB 12.05.1995 |
+| 23.03.1994 | 01.06.1995 | Artikel 49 Abs. 1 | geändert | AB 08.04.1994 |
+| 23.03.1994 | 01.06.1995 | Artikel 49 Abs. 2 | aufgehoben | AB 08.04.1994 |
+| 25.11.2007 | 01.01.2008 | Artikel 7 Abs. 3 | geändert | AB 19.10.2007 |
+| 25.11.2007 | 01.01.2008 | Artikel 8 | totalrevidiert | AB 19.10.2007 |
+| 25.11.2007 | 01.01.2008 | Artikel 20 | totalrevidiert | AB 19.10.2007 |
+| 25.11.2007 | 01.01.2008 | Artikel 21 | aufgehoben | AB 19.10.2007 |
+| 25.11.2007 | 01.01.2008 | Artikel 22 | totalrevidiert | AB 19.10.2007 |
+| 25.11.2007 | 01.01.2008 | Artikel 33 Abs. 2 | geändert | AB 19.10.2007 |
+| 25.11.2007 | 01.01.2008 | Artikel 34 | totalrevidiert | AB 19.10.2007 |
+| 25.11.2007 | 01.01.2008 | Artikel 35 | aufgehoben | AB 19.10.2007 |
+| 25.11.2007 | 01.01.2008 | Artikel 36 | totalrevidiert | AB 19.10.2007 |
+| 25.11.2007 | 01.01.2008 | Artikel 38 | aufgehoben | AB 19.10.2007 |
+| 25.11.2007 | 01.01.2008 | Artikel 46 | totalrevidiert | AB 19.10.2007 |
 
-Bestehende Vertrags-, Konzessions- und Reversverhältnisse sowie gemeindeinterne Regelungen werden durch dieses Gesetz nicht berührt.
-Artikel 56
+# Änderungstabelle - Nach Artikel
 
-Aufhebung bisherigen Rechts
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 30.11.1980 | 01.07.1981 | Erstfassung | AB 24.10.1980 |
+| Artikel 2 Abs. 4 | 17.05.1992 | 01.06.1995 | geändert | AB 12.05.1995 |
+| Artikel 7 Abs. 3 | 25.11.2007 | 01.01.2008 | geändert | AB 19.10.2007 |
+| Artikel 8 | 25.11.2007 | 01.01.2008 | totalrevidiert | AB 19.10.2007 |
+| Artikel 20 | 25.11.2007 | 01.01.2008 | totalrevidiert | AB 19.10.2007 |
+| Artikel 21 | 25.11.2007 | 01.01.2008 | aufgehoben | AB 19.10.2007 |
+| Artikel 22 | 25.11.2007 | 01.01.2008 | totalrevidiert | AB 19.10.2007 |
+| Artikel 33 Abs. 2 | 25.11.2007 | 01.01.2008 | geändert | AB 19.10.2007 |
+| Artikel 34 | 25.11.2007 | 01.01.2008 | totalrevidiert | AB 19.10.2007 |
+| Artikel 35 | 25.11.2007 | 01.01.2008 | aufgehoben | AB 19.10.2007 |
+| Artikel 36 | 25.11.2007 | 01.01.2008 | totalrevidiert | AB 19.10.2007 |
+| Artikel 38 | 25.11.2007 | 01.01.2008 | aufgehoben | AB 19.10.2007 |
+| Artikel 46 | 25.11.2007 | 01.01.2008 | totalrevidiert | AB 19.10.2007 |
+| Artikel 49 Abs. 1 | 23.03.1994 | 01.06.1995 | geändert | AB 08.04.1994 |
+| Artikel 49 Abs. 2 | 23.03.1994 | 01.06.1995 | aufgehoben | AB 08.04.1994 |
 
-Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
-1. die kantonale Vollziehungsverordnung vom 18. April 1883 zum Bundesgesetz über die Wasserbaupolizei;
-2. die Verordnung vom 24. Januar 1955 über das Wuhrwesen;
-3. die Vollziehungsverordnung vom 17. Juli 1961 zur Verordnung über das
-Wuhrwesen;
-4. das Landrats-Erkanntnis betreffend Erstellung von Stegen über Flüsse,
-Bäche oder Abgründe.
-14
-
-40.1211
-Artikel 57
-
-Inkrafttreten
-
-Der Regierungsrat bestimmt nach der Annahme durch das Volk und der Genehmigung durch den Bundesrat das Inkrafttreten dieses Gesetzes. 8
-
-___________
-8
-
-Vom Bundesrat genehmigt am 30.4.1981 und mit RRB vom 3.7.1981 in Kraft gesetzt auf
-den 1.7.1981
-
-15
+[^1]: Baudirektion; siehe Organisationsreglement (RB 2.3322).
+[^2]: Gemeindeführungsstab.
+[^3]: Baudirektion; siehe Organisationsreglement (RB 2.3322).
+[^4]: Baudirektion; siehe Organisationsreglement (RB 2.3322).
+[^5]: Im Amtsblatttext ist durch Versehen der Artikel 4 zitiert.
+[^6]: Vom Bundesrat genehmigt am 30. April 1981 und mit RRB vom 3. Juli 1981 rückwirkend in Kraft gesetzt auf den 1. Juli 1981 (AB vom 3. Juli 1981).
