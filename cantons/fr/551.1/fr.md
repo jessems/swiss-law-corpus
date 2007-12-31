@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "551.1"
 title: "Gesetz über die Kantonspolizei"
 lang: "fr"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/29344/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/29346/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6180"
 format: "pdf"
 ---
@@ -28,8 +28,11 @@ Mission générale
 publique, le maintien de l’ordre et l’observation des lois.
 2 Elle est au service de la population et des autorités.
 Art. 2
+
 Tâches
+
 1 La Police cantonale a pour tâches :
+
 a) de prévenir les atteintes à la sécurité et à l’ordre publics et d’intervenir
 en cas de besoin ;
 b) de constater les infractions, d’en rassembler les preuves et d’en
@@ -76,8 +79,11 @@ e) les autorités qui le sont par d’autres lois.
 3 Les autres autorités requièrent la Police cantonale par l’intermédiaire du
 préfet.
 Art. 5
+
 Unité de la force publique
+
 1 La Police cantonale exerce l’ensemble de ses tâches sur tout le territoire
+
 cantonal.
 2 Ses agents sont seuls habilités à opérer des actes de police et à recourir à
 la force, sous réserve des pouvoirs expressément attribués par la loi à
@@ -158,7 +164,6 @@ a) Tâches
 complexité ou la nature particulière exigent son intervention.
 3 Elle assure le service d’identification judiciaire et la gestion des dossiers
 de police.
-
 Art. 13
 b) Stationnement
 La police de sûreté est stationnée à Fribourg.
@@ -200,11 +205,17 @@ avec succès une école de police.
 pour des fonctions exigeant une formation particulière, l’engagement de
 personnes n’ayant pas suivi d’école de police.
 Art. 18
+
 Engagement
+
 1 Le commandant et les officiers de la Police cantonale sont engagés par le
+
 Conseil d’Etat, les autres agents par la Direction.
+
 2 Dès leur entrée en fonction, les agents font l’objet d’une reconnaissance
+
 officielle.
+
 Art. 19
 Prestation de serment
 Les agents de police prêtent serment ou font la promesse solennelle devant
@@ -228,22 +239,32 @@ commandant tient compte, dans la mesure du possible, de la situation
 familiale des agents.
 Art. 21
 Domicile
-1 Les agents de police doivent prendre domicile à leur lieu de
+Les agents de police doivent prendre domicile à leur lieu de
 stationnement ou dans un rayon fixé selon les besoins du service.
 2 Ils sont tenus, le cas échéant, d’occuper le logement de service qui leur
 est attribué.
+1
+
 Art. 22
 Devoirs de service
-1 L’agent de police accomplit ses tâches avec conscience, courage et
+L’agent de police accomplit ses tâches avec conscience, courage et
 discipline.
 2 Dans ses relations avec le public, il fait preuve de politesse et
 d’impartialité.
+1
+
 Art. 23
+
 Disponibilité hors service
+
 1 L’agent de police est tenu d’intervenir en cas de nécessité, même s’il
+
 n’est pas en service.
+
 2 Il peut être rappelé pendant un congé ou, exceptionnellement, pendant ses
+
 vacances.
+
 Art. 24
 Secret de fonction
 L’agent de police doit garder le secret sur les affaires de service.
@@ -310,10 +331,15 @@ législation spéciale.
 3 Dans tous les cas, les mesures doivent obéir au principe de la
 proportionnalité et être appliquées sans rigueur inutile.
 Art. 32
+
 Contrôle d’identité
+
 1 La police peut, lorsque l’accomplissement de ses tâches l’exige, inviter
+
 une personne à justifier de son identité.
+
 2 Toutefois, un contrôle d’identité ne peut être effectué qu’en présence de
+
 circonstances objectives minimales, en particulier :
 a) pour prévenir, en un lieu déterminé, un risque concret d’atteinte à la
 sécurité de personnes ou de biens ;
@@ -433,7 +459,7 @@ Plainte
 ou d’un acte qui s’y rapporte peut, dans un délai de dix jours, s’adresser au
 conseiller d’Etat-Directeur.
 2 Celui-ci se prononce sur le bien-fondé de la plainte.
-3 Sa décision peut faire l’objet d’un recours au Tribunal administratif.
+3 Sa décision peut faire l’objet d’un recours au Tribunal cantonal.
 4 Demeure réservée la réclamation prévue par le code de procédure pénale
 lorsque les mesures prises par la police ou les actes qui s’y rapportent
 affectent la procédure pénale.
@@ -458,7 +484,6 @@ recueillir des données de façon non reconnaissable, notamment en
 observant une personne ou en la prenant en filature.
 2 Toutefois, des mesures portant atteinte à la sphère privée des personnes
 ne peuvent être prises que dans les cas prévus par la loi.
-
 Art. 38c b) Données sensibles
 La Police cantonale ne peut recueillir des données sensibles que dans la
 mesure où les besoins d’une enquête en cours l’exigent.
@@ -486,7 +511,6 @@ de police et constitue les fichiers nécessaires à cet effet.
 fichiers de police.
 3 Elle distingue, dans les fichiers tenus à des fins de recherche criminelle,
 les personnes avec antécédents des autres personnes.
-
 Art. 38f
 
 b) Règlement de traitement pour les fichiers de recherche
@@ -532,11 +556,16 @@ consentement.
 CHAPITRE 5
 Dispositions diverses
 Art. 39
+
 Légitimation
+
 1 Les agents de la Police cantonale se légitiment lors de leurs interventions.
 2 Ils sont munis à cet effet d’une carte de légitimation qu’ils présentent
+
 d’office s’ils sont en tenue civile et sur demande s’ils sont en uniforme.
+
 3 La personne qui a fait l’objet d’une intervention peut demander à l’agent
+
 qu’il lui indique son nom.
 Art. 40
 
@@ -568,8 +597,11 @@ arrêté par le Conseil d’Etat :
 a) les services fournis principalement dans l’intérêt des particuliers ;
 b) certains frais liés à des opérations de police judiciaire.
 Art. 43
+
 Assistance prêtée par des tiers
+
 1 L’Etat indemnise le tiers qui subit un dommage en prêtant assistance,
+
 spontanément ou sur demande, à un agent de la Police cantonale agissant
 dans l’exercice de ses fonctions. La procédure est réglée par la loi sur la
 responsabilité civile des collectivités publiques et de leurs agents,
@@ -580,8 +612,11 @@ l’auteur.
 CHAPITRE 6
 Dispositions finales
 Art. 44
+
 Abrogations
+
 1 Sont abrogées :
+
 a) la loi du 16 mars 1852 sur l’organisation du corps de la gendarmerie ;
 b) la loi du 12 mai 1920 instituant un corps d’agents de la sûreté ;
 c) la loi du 28 septembre 1988 concernant la suppression de la justice

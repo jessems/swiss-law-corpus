@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "551.1"
 title: "Gesetz über die Kantonspolizei"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/29344/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/29346/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6180"
 format: "pdf"
 ---
@@ -29,8 +29,11 @@ Sicherheit, die Aufrechterhaltung der Ordnung und die Einhaltung der
 Gesetze zu sorgen.
 2 Sie steht im Dienste der Bevölkerung und der Behörden.
 Art. 2
+
 Aufgaben
+
 1 Die Kantonspolizei hat die Aufgabe:
+
 a) der Störung der öffentlichen Sicherheit und Ordnung vorzubeugen und,
 wenn nötig, einzugreifen;
 b) gemäss den Bestimmungen der Strafprozessordnung die strafbaren
@@ -50,6 +53,7 @@ Kantonspolizei – G
 
 Im Übrigen erfüllt sie die Aufgaben,
 Spezialgesetzgebung übertragen werden.
+Art. 3
 
 die
 
@@ -59,9 +63,10 @@ durch
 
 die
 
-Art. 3
 Unterstellung
+
 1 Die Kantonspolizei ist ein der für die öffentliche Sicherheit und Ordnung
+
 zuständigen Direktion 1) (die Direktion) unterstellter Dienst.
 2 Die Gerichtspolizei untersteht bei der Ausführung ihrer Aufgaben der mit
 der Sache befassten Behörde der Strafrechtspflege. Solange keine
@@ -90,12 +95,21 @@ e) die durch andere Gesetze dazu ermächtigten Behörden.
 3 Die übrigen Behörden fordern die Kantonspolizei über den Oberamtmann
 an.
 Art. 5
+
 Einheit der Polizeigewalt
+
 1 Die Kantonspolizei übt die Gesamtheit ihrer Aufgaben auf dem ganzen
+
 Kantonsgebiet aus.
+
 2 Ihre Beamten allein sind befugt, polizeiliche Handlungen vorzunehmen
-und Zwang anzuwenden. Vorbehalten bleiben die vom Gesetz
+
+und Zwang anzuwenden. Vorbehalten bleiben die
 ausdrücklich anderen Beamten zugewiesenen Befugnisse.
+
+vom
+
+Gesetz
 
 2
 
@@ -113,13 +127,18 @@ aus der Gendarmerie (uniformierte Polizei) und der Sicherheitspolizei.
 Aufgaben erfüllen.
 Art. 7
 Kommando
-1 Die Kantonspolizei wird von einem Kommandanten geleitet, dem ein
+Die Kantonspolizei wird von einem Kommandanten geleitet, dem ein
 Stab beratend zur Seite steht.
 2 Der Stab besteht aus dem Chef der Gendarmerie, dem Chef der
 Sicherheitspolizei und dem Chef der Stabsdienste.
+1
+
 Art. 8
+
 Personal
+
 1 Die Kantonspolizei besteht aus:
+
 a) Polizeibeamten, das heisst Gendarmen und Inspektoren;
 b) Hilfspolizisten;
 c) zivilen Mitarbeitern.
@@ -175,7 +194,6 @@ a) Aufgaben
 Komplexität oder besonderen Natur den Einsatz der Sicherheitspolizei
 erfordern.
 3 Sie besorgt den Erkennungsdienst und führt die Polizeidossiers.
-
 Art. 13
 b) Standort
 Die Sicherheitspolizei ist in Freiburg stationiert.
@@ -212,8 +230,11 @@ Gesetzgebung über das Staatspersonal; die folgenden Bestimmungen
 bleiben vorbehalten.
 1. Polizeibeamte
 Art. 17
+
 Anstellungsbedingungen
+
 1 Als Polizeibeamter kann angestellt werden, wer Schweizer Bürger ist,
+
 einen guten Leumund hat, die notwendigen Fähigkeiten besitzt und mit
 Erfolg eine Polizeischule besucht hat.
 2 Der Staatsrat legt die Anstellungsbedingungen fest. Für Aufgaben, die
@@ -221,9 +242,10 @@ eine besondere Ausbildung erfordern, kann er die Anstellung von Personen
 gestatten, die keine Polizeischule besucht haben.
 Art. 18
 Anstellung
-1 Der Kommandant und die Polizeioffiziere werden vom Staatsrat
+Der Kommandant und die Polizeioffiziere werden vom Staatsrat
 angestellt, die übrigen Polizeibeamten von der Direktion.
 2 Mit dem Dienstantritt werden die Polizeibeamten offiziell anerkannt.
+1
 
 5
 
@@ -247,22 +269,39 @@ angeordnet.
 trägt der Polizeikommandant soweit möglich der familiären Situation der
 Beamten Rechnung.
 Art. 21
+
 Wohnsitz
+
 1 Die Polizeibeamten haben am Dienstort oder in einem Umkreis Wohnsitz
+
 zu nehmen, der nach den Bedürfnissen des Dienstes bestimmt wird.
-2 Gegebenenfalls sind sie verpflichtet, die ihnen zugewiesenen
+Gegebenenfalls sind sie verpflichtet, die ihnen zugewiesenen
 Dienstwohnungen zu beziehen.
+
+2
+
 Art. 22
+
 Dienstpflichten
+
 1 Der Polizeibeamte erfüllt seine Aufgaben mit Gewissenhaftigkeit, Mut
+
 und Disziplin.
+
 2 In seinen Beziehungen zur Bevölkerung ist er höflich und unparteiisch.
+
 Art. 23
+
 Verfügbarkeit ausser Dienst
+
 1 Der Polizeibeamte hat wenn nötig einzugreifen, auch wenn er nicht im
+
 Dienst ist.
-2 Er kann von einem Urlaub oder ausnahmsweise aus den Ferien
+Er kann von einem Urlaub oder ausnahmsweise aus den Ferien
 zurückgerufen werden.
+
+2
+
 Art. 24
 Amtsgeheimnis
 Der Polizeibeamte hat über
@@ -288,13 +327,18 @@ Der Kommandant der Kantonspolizei ist zuständig, gegen Polizeioffiziere
 und übrige Polizeibeamte die Disziplinarstrafen des Verweises und der
 Busse auszusprechen.
 Art. 26
+
 b) Verfahren
+
 1 In den Fällen nach Artikel 25 ist das Verfahren mündlich. Es gibt weder
+
 eine Rechtfertigungsschrift noch eine zusätzliche Untersuchung.
-2 Der Disziplinarentscheid wird unter Angabe der Gründe schriftlich
+Der Disziplinarentscheid wird unter Angabe der Gründe schriftlich
 bestätigt.
 3 Gegen den Entscheid des Kommandanten kann innert dreissig Tagen bei
 der Direktion Beschwerde erhoben werden.
+2
+
 Art. 27
 ...
 
@@ -326,12 +370,12 @@ Kantonspolizei – G
 2 Sie haben in bezug auf das Amtsgeheimnis dieselben Verpflichtungen
 
 wie die Polizeibeamten.
-
 4. KAPITEL
 Befugnisse der Polizei
+
 Art. 31
 Grundsätze
-1 Die Bestimmungen dieses Kapitels legen die Fälle fest, in denen die
+Die Bestimmungen dieses Kapitels legen die Fälle fest, in denen die
 Kantonspolizei ermächtigt ist, von sich aus Zwangsmassnahmen zu
 ergreifen.
 2 In den übrigen Fällen darf die Polizei diese Massnahmen nur auf
@@ -340,11 +384,18 @@ Bestimmungen der Spezialgesetzgebung.
 3 In allen Fällen müssen die getroffenen Massnahmen dem Grundsatz der
 Verhältnismässigkeit entsprechen und ohne unnötige Härte angewendet
 werden.
+1
+
 Art. 32
+
 Feststellung der Personalien
+
 1 Die Polizei kann, wenn es die Erfüllung ihrer Aufgaben verlangt, eine
+
 Person auffordern, sich über ihre Personalien auszuweisen.
+
 2 Die Personalien können jedoch nur überprüft werden, wenn minimale
+
 objektive Bedingungen erfüllt sind, namentlich:
 a) um, an einem bestimmten Ort, der konkreten Gefährdung der
 Sicherheit von Personen oder Sachen vorzubeugen;
@@ -393,7 +444,7 @@ Die Identifizierung mittels DNA-Profilen wird durch die
 Spezialgesetzgebung geregelt.
 Art. 34
 Durchsuchung von Personen
-1 Die Polizei kann eine Person sowie deren Kleider und Gepäck
+Die Polizei kann eine Person sowie deren Kleider und Gepäck
 durchsuchen:
 a) um die eigene Sicherheit zu gewährleisten, insbesondere bei der
 Verhaftung der Person;
@@ -407,6 +458,8 @@ d) um die Identität einer Person festzustellen, wenn diese bewusstlos,
 hilflos oder verstorben ist.
 2 Die Durchsuchung ist den Umständen angemessen und so schonend als
 möglich durchzuführen. Ausser wenn es die unmittelbare Sicherheit
+1
+
 9
 
 Kantonspolizei – G
@@ -432,8 +485,11 @@ sich in der Wohnung und in deren Nähe befinden;
 c) wenn ernsthafte Anzeichen für Gewalt, Drohungen oder
 Nachstellungen bestehen.
 Art. 37
+
 Körperlicher Zwang und Waffengebrauch
+
 1 Steht kein anderes Mittel zur Verfügung, so kann die Polizei in einer den
+
 Umständen angemessenen, verhältnismässigen Weise körperlichen Zwang
 anwenden oder, wenn die Situation es erfordert, von der Schusswaffe
 Gebrauch machen.
@@ -467,14 +523,17 @@ nötige Hilfe.
 5 Der Polizeibeamte, der von seiner Schusswaffe Gebrauch machte, hat
 dies sobald als möglich seinen Vorgesetzten zu melden.
 Art. 38
+
 Aufsichtsbeschwerde
+
 1 Wer Grund hat, sich über eine Massnahme der Polizei oder über eine
+
 Handlung im Zusammenhang damit zu beschweren, kann sich innert 10
 Tagen an den Direktionsvorsteher wenden.
 2 Der Direktionsvorsteher entscheidet über die Begründetheit der
 Aufsichtsbeschwerde.
-3 Sein Entscheid kann mit Beschwerde beim Verwaltungsgericht
-angefochten werden.
+3 Sein Entscheid kann mit Beschwerde beim Kantonsgericht angefochten
+werden.
 4 Vorbehalten bleibt die Einsprache gemäss der Strafprozessordnung gegen
 Massnahmen der Polizei oder damit zusammenhängende Handlungen, die
 sich auf das Strafverfahren auswirken.
@@ -510,12 +569,14 @@ Art. 38c b) Besonders schützenswerte Personendaten
 Die Kantonspolizei darf besonders schützenswerte Personendaten nur
 beschaffen, soweit ein laufendes Ermittlungsverfahren es erfordert.
 Art. 38d Aufbewahren von Daten
-1 Die Kantonspolizei kann die Daten, die sie bei der Erfüllung ihrer
+Die Kantonspolizei kann die Daten, die sie bei der Erfüllung ihrer
 Aufgaben beschafft hat, zu den im Gesetz über den Datenschutz
 vorgesehenen Bedingungen im Hinblick auf eine Wiederverwendung zu
 polizeilichen Zwecken aufbewahren.
 2 Die Direktion erlässt Richtlinien über die Dauer der Aufbewahrung der
 verschiedenen Kategorien von Polizeidaten.
+1
+
 Art. 38e
 
 Datensammlungen der Polizei
@@ -527,7 +588,6 @@ Datensammlungen.
 den anderen Polizeidatensammlungen.
 3 Sie trennt in den Datensammlungen für Verbrechensermittlung die
 Personen mit Vorgängen von den anderen Personen.
-
 Art. 38f
 
 b) Reglement für die Bearbeitung der Datensammlungen für
@@ -573,13 +633,21 @@ kann.
 5. KAPITEL
 Verschiedene Bestimmungen
 Art. 39
+
 Ausweis
+
 1 Die Beamten der Kantonspolizei weisen sich bei ihren Amtshandlungen
+
 aus.
+
 2 Sie haben zu diesem Zweck einen Dienstausweis, den sie in Zivilkleidern
+
 unaufgefordert und in Uniform auf Verlangen vorweisen.
-3 Wer von einer Amtshandlung betroffen wurde, kann vom Beamten
+Wer von einer Amtshandlung betroffen wurde, kann vom Beamten
 verlangen, dass er ihm seinen Namen bekanntgibt.
+
+3
+
 13
 
 Kantonspolizei – G
@@ -603,17 +671,23 @@ Verfolgung von anlässlich der Versammlung begangenen strafbaren
 Handlungen nicht benötigt werden, spätestens jedoch drei Monate nach der
 Versammlung, wenn keine Untersuchung eröffnet wurde.
 Art. 42
+
 Kosten
+
 1 Die Einsätze der Kantonspolizei erfolgen in der Regel unentgeltlich.
 2 Gebühren können aber gemäss einem vom Staatsrat festgesetzten Tarif
+
 erhoben werden:
 a) für Dienstleistungen, die hauptsächlich im Interesse von
 Privatpersonen erbracht werden;
 b) für bestimmte Auslagen im Zusammenhang mit Verrichtungen der
 Gerichtspolizei.
 Art. 43
+
 Hilfeleistung Dritter
+
 1 Erleidet ein Dritter, der von sich aus oder auf Ersuchen einem Beamten
+
 der Kantonspolizei in der Ausübung seiner dienstlichen Aufgaben Hilfe
 leistet, einen Schaden, so leistet ihm der Staat Schadenersatz. Das
 Verfahren richtet sich nach dem Gesetz über die Haftung der
@@ -624,8 +698,11 @@ Handlung zu ermitteln, eine Belohnung zusprechen.
 6. KAPITEL
 Schlussbestimmungen
 Art. 44
+
 Aufhebung bisherigen Rechts
+
 1 Es werden aufgehoben:
+
 14
 
 Kantonspolizei – G
