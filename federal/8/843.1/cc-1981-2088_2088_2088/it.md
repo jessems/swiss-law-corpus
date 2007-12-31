@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1981/2088_2088_2088"
 title: "Ordinanza del 30 novembre 1981 relativa alla legge federale che promuove la costruzione di abitazioni e l'accesso alla loro proprietà (OLCAP)"
 short: "OLCAP"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/2088_2088_2088/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-2088_2088_2088-20070101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/2088_2088_2088/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-2088_2088_2088-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ alla loro proprietà
 843.1
 
 (OLCAP)1
-del 30 novembre 1981 (Stato 5 dicembre 2006)
+del 30 novembre 1981 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 67 della legge federale del 4 ottobre 19742 che promuove
@@ -138,11 +138,11 @@ cento, la partecipazione è del 12,5 per cento dell’ammontare registrato nel r
 2
 
 Introdotto dal n. I dell’O del 22 dic. 1986 (RU 1987 88).
-Cap. 1 originario.
-Art. 1 originario.
-Art. 2 originario.
-Art. 3 originario.
-Art. 4 originario.
+Originario Cap. 1
+Originario art. 1.
+Originario art. 2.
+Originario art. 3.
+Originario art. 4.
 
 Costruzione d'abitazioni e accesso alla loro proprietà – O 1981
 
@@ -199,7 +199,7 @@ di compera.
 
 12
 
-Cap. 2 originario.
+Originario Cap. 2.
 
 3
 
@@ -266,7 +266,7 @@ mandatari e dei beneficiari di contributi, in quanto la contabilità sia in rela
 
 4
 
-Cap. 3 originario.
+Originario Cap. 3.
 Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2924).
 Abrogato dal n. I dell’O del 22 nov. 2000 (RU 2000 2924).
@@ -800,6 +800,9 @@ Condizioni personali
 
 bre 194654 su l’assicurazione per la vecchiaia e per i superstiti, hanno diritto ad una
 rendita di vecchiaia.
+2 Per invalidi s’intendono le persone che, a norma della legge federale del 19 giugno
+
+195955 sull’assicurazione per l’invalidità, di quella sull’assicurazione contro le
 
 46
 47
@@ -811,6 +814,7 @@ rendita di vecchiaia.
 
 53
 54
+55
 
 12
 
@@ -828,14 +832,12 @@ Nuovo testo giusta il n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 199
 testo.
 Nuovo testo giusta il n. I dell’O del 12 mar. 2004 (RU 2004 1597).
 RS 831.10
+RS 831.20
 
 Costruzione d'abitazioni e accesso alla loro proprietà – O 1981
 
 843.1
 
-2 Per invalidi s’intendono le persone che, a norma della legge federale del 19 giugno
-
-195955 sull’assicurazione per l’invalidità, di quella sull’assicurazione contro le
 malattie e gli infortuni56 o di quella sull’assicurazione militare57 hanno diritto ad una
 rendita d’invalidità d’almeno 50 per cento.
 3 Per bisognosi di cure s’intendono le persone che, per la loro cura, devono ricorrere
@@ -872,8 +874,11 @@ Versamento delle riduzioni suppletive
 
 zione, ma comunque non prima dell’inizio del semestre durante il quale è stata
 richiesta.
+2 Di regola, il primo versamento della riduzione suppletiva avviene con effetto retro-
 
-55
+attivo sull’arco di due anni al massimo a contare dal conteggio finale dei costi di
+costruzione.
+
 56
 
 57
@@ -885,7 +890,6 @@ richiesta.
 62
 63
 
-RS 831.20
 [CS 8 273; RU 1959 876, 1964 981, 1968 65, 1971 1461 II art. 6 n. 2, 1977 2249 n. I 611,
 1978 1836 all. n. 4, 1982 196 1676 all. n. 1 2184 art. 114, 1990 1091,
 1991 362 n. II 412,1992 288 all. n. 37, 1995 511. RU 1995 1328 all. n. 1]. Ora: della LF
@@ -907,10 +911,6 @@ Introdotto dal n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998 (RU 1
 
 Condizioni d'abitazione
 
-2 Di regola, il primo versamento della riduzione suppletiva avviene con effetto retro-
-
-attivo sull’arco di due anni al massimo a contare dal conteggio finale dei costi di
-costruzione.
 Art. 32
 
 Soppressione della riduzione suppletiva
@@ -964,6 +964,7 @@ oppure agli imprenditori come aiuto indiretto.
 
 l’aiuto federale. Esso dev’essere sostituito con quello diretto non appena l’abitazione
 viene assunta da un acquirente che chiede l’aiuto.
+
 64
 65
 
@@ -1350,14 +1351,7 @@ credito di costruzione.
 3 I mutui devono essere rimborsati entro 30 anni al più tardi e rimunerati al saggio
 
 d’interesse delle ipoteche di secondo grado.
-Art. 60
 
-Garanzia della destinazione
-
-1 Il rapporto di gestione, il conto annuale e il rapporto di revisione delle organizza-
-
-zioni mantello o degli imprenditori e organizzazioni della costruzione di abitazioni
-di pubblica utilità d’importanza interregionale devono essere presentati all’Ufficio.
 83
 84
 
@@ -1368,8 +1362,34 @@ Introdotto dal n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998 (RU 1
 
 Costruzione d'abitazioni e accesso alla loro proprietà – O 1981
 
+Art. 59a85
+
 843.1
 
+Obbligo di revisione
+
+1 L’obbligo di revisione è disciplinato dal Codice delle obbligazioni (CO)86.
+2 Le organizzazioni mantello e le centrali di emissione sono tenute a far eseguire in
+
+ogni caso una revisione ordinaria ai sensi dell’articolo 727 CO.
+3 L’Ufficio federale esige una revisione limitata di organizzazioni di utilità pubblica
+
+attive nella costruzione di abitazioni che nell’ambito dell’articolo 727a CO hanno
+rinunciato a una revisione. La revisione deve essere effettuata da una persona indipendente munita di un’omologazione dell’Autorità federale di sorveglianza dei
+revisori.
+4 Se un’organizzazione ai sensi del capoverso 3 dispone al massimo di 30 alloggi
+
+che beneficiano dell’aiuto federale, l’Ufficio federale può autorizzare un controllo
+sommario del conto annuale conformemente alle disposizioni dell’Ufficio stesso, se
+la persona esaminante dispone delle conoscenze necessarie.
+Art. 60
+
+Garanzia della destinazione
+
+1 Il rapporto di gestione, il conto annuale e il rapporto di revisione delle organizza-
+
+zioni mantello o degli imprenditori e organizzazioni della costruzione di abitazioni
+di pubblica utilità d’importanza interregionale devono essere presentati all’Ufficio.
 2 Le organizzazioni mantello o gli imprenditori e le organizzazioni della costruzione
 
 di abitazioni di pubblica utilità d’importanza interregionale, beneficianti dell’aiuto
@@ -1379,7 +1399,7 @@ loro affiliati siano conformi alle prescrizioni della presente ordinanza.
 
 colare, nei singoli casi, la concessione di mutui e di fideiussioni a condizioni ed
 oneri particolari.
-Art. 60a85
+Art. 60a87
 
 Compensazione di pigioni in caso di acquisto o di riattazione
 
@@ -1394,6 +1414,20 @@ Bisogno
 1 L’aiuto federale presuppone un bisogno d’abitazioni e locazioni delle categorie
 
 previste; esso presuppone parimente che l’autorizzazione di costruire sarà rilasciata.
+85
+86
+87
+
+Introdotto dal n. I dell’O del 28 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 7129).
+RS 220
+Introdotto dal n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998 (RU 1998 1420).
+
+21
+
+843.1
+
+Condizioni d'abitazione
+
 Per accedere alla proprietà di un’abitazione occorre fornire la prova che se ne ha
 personalmente bisogno.
 2 L’Ufficio esamina, col Cantone e il Comune, se il bisogno sussista; può chiedere
@@ -1401,19 +1435,14 @@ personalmente bisogno.
 che il richiedente ne fornisca le prove.
 3 In regione montana si terrà conto dei programmi di sviluppo giusta la pertinente legge
 
-federale del 28 giugno 197486 sull’aiuto agli investimenti nelle regioni montane.
-Art. 6287
+federale del 28 giugno 197488 sull’aiuto agli investimenti nelle regioni montane.
+Art. 6289
 
 Priorità
 
 1 Qualora i mezzi finanziari non bastassero, al promovimento hanno diritto in uguale
 
 misura:
-
-85
-86
-87
-
 a.
 
 i committenti e le organizzazioni mantello per la costruzione d’abitazioni
@@ -1431,17 +1460,6 @@ d.
 
 la riattazione di abitazioni;
 
-Introdotto dal n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998 (RU 1998 1420).
-[RU 1975 392 654, 1980 1798, 1985 387, 1991 857 all. n. 24, 1992 288 all. n. 43.
-RU 1997 2995 art. 25]. Ora: LF del 21 mar. 1997 (RS 901.1).
-Nuovo testo giusta il n. I dell’O del 22 dic. 1986 (RU 1987 88).
-
-21
-
-843.1
-
-Condizioni d'abitazione
-
 e.
 
 i progetti di costruzione per i quali la Confederazione ha concesso prestazioni anteriori nel quadro della legge.
@@ -1455,14 +1473,14 @@ Genere della fideiussione federale
 
 1 La Confederazione presta la fideiussione sotto forma di fideiussione semplice a
 
-norma dell’articolo 495 del Codice delle obbligazioni88.
+norma dell’articolo 495 del Codice delle obbligazioni90.
 2 La fideiussione federale può assumere la forma d’una fideiussione al regresso.
 
 Art. 64
 
 Mutuanti
 
-Sono mutuanti gli istituti sottoposti alla legge federale dell’8 novembre 193489 sulle
+Sono mutuanti gli istituti sottoposti alla legge federale dell’8 novembre 193491 sulle
 banche e le casse di risparmio come anche, se del caso, altri enti rispondenti alle
 debite condizioni, quali le società di assicurazione e le casse pensioni.
 Art. 65
@@ -1473,6 +1491,23 @@ Calcolo dei costi
 
 prezzi praticati al momento della presentazione della domanda costituiscono
 normalmente la base di calcolo per preventivi, che devono essere compilati da specialisti.
+
+88
+89
+90
+91
+
+22
+
+[RU 1975 392 654, 1980 1798, 1985 387, 1991 857 all. n. 24, 1992 288 all. n. 43.
+RU 1997 2995 art. 25]. Ora: LF del 21 mar. 1997 (RS 901.1).
+Nuovo testo giusta il n. I dell’O del 22 dic. 1986 (RU 1987 88).
+RS 220
+RS 952.0
+
+Costruzione d'abitazioni e accesso alla loro proprietà – O 1981
+
+843.1
 
 2 Si deve tener conto del rincaro comprovato, intervenuto tra il momento del pre-
 
@@ -1499,19 +1534,7 @@ Plusvalore del capitale proprio
 
 Il plusvalore del capitale proprio (art. 24 cpv. 3, 41 e 50 cpv. 2 della legge) si compone dei valori indicizzati del capitale proprio investito e delle spese di miglioria. È
 determinante l’indice nazionale dei prezzi al consumo.
-88
-89
-
-22
-
-RS 220
-RS 952.0
-
-Costruzione d'abitazioni e accesso alla loro proprietà – O 1981
-
 Art. 68
-
-843.1
 
 Controlli
 
@@ -1524,8 +1547,14 @@ Art. 69
 I fondi suppletivi, a norma dell’articolo 64 capoverso 2 della legge, vanno versati su
 un conto barrato, del quale si può disporre soltanto con il consenso dell’Ufficio.
 
+23
+
+843.1
+
+Condizioni d'abitazione
+
 Titolo 6: Procedura
-Art. 7090
+Art. 7092
 
 Esame preliminare di progetti d’urbanizzazione e costruzione
 
@@ -1534,7 +1563,7 @@ esame preliminare per stabilire se, in linea di massima, si possa accordare l’
 federale.
 Art. 71
 
-Rifiuto e promessa d’aiuto91
+Rifiuto e promessa d’aiuto93
 
 1 L’Ufficio notifica al richiedente, per scritto, la promessa d’aiuto della Confedera-
 
@@ -1547,7 +1576,7 @@ accetta le condizioni vincolate alla promessa. Nel rimanente si applicano gli ar
 4 Le domande d’aiuto federale che a motivo delle priorità non possono essere prese
 
 in considerazione in un termine ragionevole sono respinte mediante decisione
-dall’Ufficio.92
+dall’Ufficio.94
 Art. 72
 
 Inizio e continuazione dei lavori
@@ -1556,21 +1585,6 @@ Inizio e continuazione dei lavori
 
 Confederazione, a meno che sia stata rilasciata un’autorizzazione scritta per il loro
 inizio anticipato. È fatto salvo l’acquisto di un’abitazione in costruzione (art. 35).
-
-90
-91
-92
-
-Nuovo testo giusta il n. I dell’O del 22 dic. 1986 (RU 1987 88).
-Nuovo testo giusta il n. I dell’O del 22 dic. 1986 (RU 1987 88).
-Introdotto dal n. I dell’O del 22 dic. 1986 (RU 1987 88).
-
-23
-
-843.1
-
-Condizioni d'abitazione
-
 2 Nelle domande relative a studi o ricerche, i lavori preparatori necessari per la pre-
 
 cisazione del mandato o del programma di lavoro non vengono considerati come
@@ -1582,14 +1596,31 @@ bilmente continuati senza interruzione, entro 6 mesi dalla promessa di aiuto.
 
 danti l’inizio e la continuazione ininterrotta dei lavori. Soltanto eccezionalmente
 sono concesse proroghe.
-Art. 72a93
+Art. 72a95
 
 Iscrizione nel registro fondiario
 
 Se è stato chiesto l’aiuto federale per l’acquisto di un’abitazione, l’iscrizione nel
 registro fondiario può avvenire solo quando l’Ufficio ha promesso l’aiuto federale o
 ha rilasciato un’autorizzazione scritta per l’iscrizione anticipata nel suddetto registro.
+
+92
+93
+94
+95
+
+24
+
+Nuovo testo giusta il n. I dell’O del 22 dic. 1986 (RU 1987 88).
+Nuovo testo giusta il n. I dell’O del 22 dic. 1986 (RU 1987 88).
+Introdotto dal n. I dell’O del 22 dic. 1986 (RU 1987 88).
+Introdotto dal n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998 (RU 1998 1420).
+
+Costruzione d'abitazioni e accesso alla loro proprietà – O 1981
+
 Art. 73
+
+843.1
 
 Modificazione di progetti e di costruzioni eseguite
 
@@ -1616,25 +1647,14 @@ Ove l’aiuto federale riguardi diversi edifici indipendenti, si può fare un re
 separato per ogni casa di abitazione, anche se la stessa non è iscritta nel registro
 fondiario come bene immobile indipendente. In caso di conteggio globale, il rendiconto dev’essere corredato di un elenco dal quale emergano separatamente i risultati
 dei conteggi per le singole case d’abitazione.
-
-93
-
-24
-
-Introdotto dal n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998 (RU 1998 1420).
-
-Costruzione d'abitazioni e accesso alla loro proprietà – O 1981
-
-Art. 75a94
-
-843.1
+Art. 75a96
 
 Rimedi di diritto
 
 I rimedi di diritto presentati nel caso di contestazioni relative ai contratti di diritto
 pubblico ai sensi degli articoli 56 capoverso 2 e 57 capoverso 3 della legge sono retti
 dalle disposizioni generali concernenti l’organizzazione giudiziaria.
-Art. 75b95
+Art. 75b97
 
 Protezione dei dati
 
@@ -1644,30 +1664,9 @@ Protezione dei dati
 siano necessarie all’esecuzione della legge o servano a rilevamenti statistici. Non
 possono essere divulgati dati personali.
 
-Titolo 7: Disposizioni finali
-Art. 76
-
-Abrogazione
-
-L’ordinanza del 20 agosto 197596 relativa alla legge federale del 4 ottobre 1974 che
-promuove la costruzione d’abitazioni e l’accesso alla loro proprietà è abrogata.
-Art. 7797
-Art. 78
-
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° gennaio 1982.
-
-Disposizione finale della modificazione del 25 marzo 199898
-I nuovi articoli 27b e 29 capoverso 3 si applicano alle promesse di aiuto federale che
-sono decise dopo l’entrata in vigore della presente modifica.
-
-94
-
-95
 96
+
 97
-98
 
 Introdotto dal n. 22 dell’all. dell ’O del 3 feb. 1993 sulle autorità le cui decisioni possono
 essere deferite al Tribunale federale e al Tribunale federale delle assicurazioni
@@ -1675,14 +1674,37 @@ essere deferite al Tribunale federale e al Tribunale federale delle assicurazion
 l’adeguamento di ordinanze del Consiglio federale alla revisione totale
 dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
 Introdotto dal n. I dell’O del 25 mar. 1998, in vigore dal 1° lug. 1998 (RU 1998 1420).
-[RU 1975 1507, 1978 181]
-Abrogato dal n. I dell’O del 21 nov. 1990 (RU 1990 1851).
-RU 1998 1420
 
 25
 
 843.1
 
+Condizioni d'abitazione
+
+Titolo 7: Disposizioni finali
+Art. 76
+
+Abrogazione
+
+L’ordinanza del 20 agosto 197598 relativa alla legge federale del 4 ottobre 1974 che
+promuove la costruzione d’abitazioni e l’accesso alla loro proprietà è abrogata.
+Art. 7799
+Art. 78
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° gennaio 1982.
+
+Disposizione finale della modifica del 25 marzo 1998100
+I nuovi articoli 27b e 29 capoverso 3 si applicano alle promesse di aiuto federale che
+sono decise dopo l’entrata in vigore della presente modifica.
+
+98
+99
+100
+
 26
 
-Condizioni d'abitazione
+[RU 1975 1507, 1978 181]
+Abrogato dal n. I dell’O del 21 nov. 1990 (RU 1990 1851).
+RU 1998 1420

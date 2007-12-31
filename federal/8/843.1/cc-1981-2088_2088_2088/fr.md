@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1981/2088_2088_2088"
 title: "Ordonnance du 30 novembre 1981 relative à la loi fédérale encourageant la construction et l'accession à la propriété de logements (OLCAP)"
 short: "OLCAP"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/2088_2088_2088/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1981-2088_2088_2088-20070101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/2088_2088_2088/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1981-2088_2088_2088-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et l’accession à la propriété de logements
 843.1
 
 (OLCAP)1
-du 30 novembre 1981 (Etat le 5 décembre 2006)
+du 30 novembre 1981 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 67 de la loi fédérale du 4 octobre 1974 encourageant la construction
@@ -1427,6 +1427,23 @@ Habitat
 3 Les prêts doivent être remboursés au plus tard dans un délai de trente ans au taux
 
 des hypothèques de deuxième rang.
+Art. 59a85
+
+Obligation de révision
+
+1 L’obligation de révision est régie par le Code des obligations (CO)86.
+2 Les organisations faîtières et les centrales d’émission doivent dans tous les cas
+
+faire procéder à un contrôle ordinaire au sens de l’art. 727 CO.
+3 L’office exige un contrôle restreint de la part des organisations d’utilité publique
+
+qui ont décidé de ne pas se soumettre à une révision en application de
+l’art. 727a CO. Le contrôle doit être fait par une personne indépendante agréée par
+l’Autorité fédérale de surveillance en matière de révision.
+4 Pour les organisations visées à l’al. 3 qui disposent d’un parc maximal de 30 appar-
+
+tements bénéficiant de l’aide fédérale, l’office peut autoriser un contrôle des comptes annuels selon ses directives, pour autant que la personne chargée du contrôle
+possède les capacités requises.
 Art. 60
 
 Garanties touchant l’affectation
@@ -1444,7 +1461,7 @@ aux prescriptions de la présente ordonnance.
 
 subordonner l’octroi de prêts et de cautionnement à des conditions et à des charges
 spéciales.
-Art. 60a85
+Art. 60a87
 
 Compensation de loyer en cas d’acquisition ou de rénovation
 
@@ -1453,6 +1470,20 @@ propriétaires à compenser les loyers entre les logements après l’acquisitio
 rénovation. Il ne doit en résulter aucun rendement supplémentaire pour l’ensemble
 de l’immeuble.
 
+85
+86
+87
+
+22
+
+Introduit par le ch. I de l'O du 28 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 7129).
+RS 220
+Introduit par le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet 1998
+(RO 1998 1420).
+
+Construction et accession à la propriété de logements – O 1981
+
 Titre 4
 
 Dispositions communes
@@ -1460,6 +1491,8 @@ Dispositions communes
 Art. 61
 
 Besoin
+
+843.1
 
 1 L’aide fédérale suppose qu’un besoin existe dans les catégories de logements et de
 
@@ -1470,24 +1503,8 @@ propriété de logements ou de maisons familiales, il faut prouver qu’on en a 
 besoin. Il peut exiger les preuves nécessaires du requérant.
 3 Dans les régions de montagne, on tiendra compte des programmes de développe-
 
-ment au sens de la loi fédérale du 28 juin 197486 sur l’aide en matière d’investissements dans les régions de montagne.
-
-85
-86
-
-22
-
-Introduit par le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet 1998
-(RO 1998 1420).
-[RO 1975 392, 1980 1798, 1985 387, 1991 857 appendice ch. 24, 1992 288 annexe
-ch. 43. RO 1997 2995 art. 25]. Voir actuellement la LF du 21 mars 1997 sur l’aide aux
-investissements dans les régions de montagne (RS 901.1).
-
-Construction et accession à la propriété de logements – O 1981
-
-Art. 6287
-
-843.1
+ment au sens de la loi fédérale du 28 juin 197488 sur l’aide en matière d’investissements dans les régions de montagne.
+Art. 6289
 
 Priorités
 
@@ -1523,14 +1540,30 @@ Forme des cautionnements accordés par la Confédération
 
 1 La Confédération accorde sa caution sous forme de cautionnement simple selon
 
-l’art. 495 du code des obligations88.
+l’art. 495 du code des obligations90.
 2 Le cautionnement de la Confédération peut être un arrière-cautionnement.
 
+88
+
+89
+90
+
+[RO 1975 392, 1980 1798, 1985 387, 1991 857 appendice ch. 24, 1992 288 annexe
+ch. 43. RO 1997 2995 art. 25]. Voir actuellement la LF du 6 oct. 2006 sur la politique
+régionale (RS 901.0).
+Nouvelle teneur selon le ch. I de l’O du 22 déc. 1986 (RO 1987 88).
+RS 220
+
+23
+
+843.1
 Art. 64
+
+Habitat
 
 Bailleurs de fonds
 
-Sont réputés bailleurs de fonds les établissements soumis à la loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne89 ainsi que, le cas échéant,
+Sont réputés bailleurs de fonds les établissements soumis à la loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne91 ainsi que, le cas échéant,
 d’autres prêteurs remplissant les conditions voulues, telles que les sociétés
 d’assurance et les caisses de retraite.
 Art. 65
@@ -1546,21 +1579,7 @@ sur les prix en vigueur au moment où les demandes sont présentées.
 3 Les frais supplémentaires résultant des modifications indispensables apportées au
 
 projet durant la construction ou de travaux imprévus seront également pris en considération.
-
-87
-88
-89
-
-Nouvelle teneur selon le ch. I de l’O du 22 déc. 1986 (RO 1987 88).
-RS 220
-RS 952.0
-
-23
-
-843.1
 Art. 66
-
-Habitat
 
 Adjudication des travaux
 
@@ -1586,6 +1605,16 @@ Contrôles
 
 L’office, si possible avec l’aide des cantons, charge des experts d’examiner les projets, les devis et les décomptes, ainsi que les bâtiments et les installations construits.
 
+91
+
+24
+
+RS 952.0
+
+Construction et accession à la propriété de logements – O 1981
+
+843.1
+
 Titre 5
 Fonds supplémentaires provenant de logements dont les prix
 ont été précédemment abaissés
@@ -1597,26 +1626,15 @@ Titre 6
 
 Procédure
 
-Art. 7090
+Art. 7092
 
 Examen préliminaire de projets d’équipement et de construction
 
 Sur demande, l’office peut procéder à un examen préliminaire des projets d’équipement et de construction, afin d’établir si l’aide de la Confédération peut en principe
 être accordée.
-
-90
-
-24
-
-Nouvelle teneur selon le ch. I de l’O du 22 déc. 1986 (RO 1987 88).
-
-Construction et accession à la propriété de logements – O 1981
-
 Art. 71
 
-843.1
-
-Refus et octroi de l’aide91
+Refus et octroi de l’aide93
 
 1 L’office notifie par écrit au requérant la décision lui assurant l’aide de la Confédé-
 
@@ -1628,7 +1646,7 @@ outre applicables.
 3 Les autorités cantonales compétentes doivent être renseignées sur l’aide
 allouée.
 4 L’office rejette par décision les demandes d’aide fédérale qui, du fait des priorités,
-ne peuvent être retenues dans un délai raisonnable.92
+ne peuvent être retenues dans un délai raisonnable.94
 
 Art. 72
 
@@ -1646,11 +1664,26 @@ comme travaux exécutés de façon anticipée.
 
 dans un délai de six mois à compter de l’octroi de l’aide, et qu’ils soient exécutés si
 possible sans interruption.
+
+92
+93
+94
+
+Nouvelle teneur selon le ch. I de l’O du 22 déc. 1986 (RO 1987 88).
+Nouvelle teneur selon le ch. I de l’O du 22 déc. 1986 (RO 1987 88).
+Introduit par le ch. I de l’O du 22 déc. 1986 (RO 1987 88).
+
+25
+
+843.1
+
+Habitat
+
 4 Lorsque les conditions concernant le début et la poursuite ininterrompue des tra-
 
 vaux ne sont pas remplies, l’octroi de l’aide devient caduc. Les prolongations de
 délais ne doivent être autorisées qu’exceptionnellement.
-Art. 72a93
+Art. 72a95
 
 Inscription au registre foncier
 
@@ -1663,22 +1696,7 @@ Modification des projets et des constructions terminées
 
 Pour apporter ultérieurement des modifications aux projets et aux constructions terminées pour lesquels l’aide fédérale a été accordée, il est nécessaire d’avoir l’approbation écrite de l’office. Celle-ci ne peut être accordée que si les conditions liées à
 l’octroi de l’aide fédérale sont encore remplies.
-
-91
-92
-93
-
-Nouvelle teneur selon le ch. I de l’O du 22 déc. 1986 (RO 1987 88).
-Introduit par le ch. I de l’O du 22 déc. 1986 (RO 1987 88).
-Introduit par le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet 1998
-(RO 1998 1420).
-
-25
-
-843.1
 Art. 74
-
-Habitat
 
 Décompte
 
@@ -1698,14 +1716,30 @@ décompte final distinct peut être établi pour chaque maison d’habitation, m
 elle n’est pas inscrite au registre foncier comme immeuble indépendant. Si le
 décompte final est établi globalement, il y sera joint un relevé indiquant séparément
 le décompte de chaque maison d’habitation.
-Art. 75a94
+Art. 75a96
 
 Voies de droit
 
 En cas de contestation relative à un contrat de droit public au sens des art. 56, al. 2,
 et 57, al. 3, de la loi, les voies de droit sont régies par les dispositions générales de la
 procédure fédérale.
-Art. 75b95
+
+95
+96
+
+26
+
+Introduit par le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet 1998
+(RO 1998 1420).
+Introduit par le ch. 22 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les décisions
+peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances
+[RO 1993 901]. Nouvelle teneur selon le ch. II 101 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+
+Construction et accession à la propriété de logements – O 1981
+
+Art. 75b97
+
+843.1
 
 Protection des données
 
@@ -1724,44 +1758,28 @@ Art. 76
 Abrogation de dispositions antérieures
 
 L’ordonnance du 20 août 1975 relative à la loi fédérale encourageant la construction
-et l’accession à la propriété de logements96 est abrogée.
-
-94
-
-95
-96
-
-26
-
-Introduit par le ch. 22 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les décisions
-peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances
-[RO 1993 901]. Nouvelle teneur selon le ch. II 101 de l'O du 8 nov. 2006 portant adaptation d'ordonnances du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
-Introduit par le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet 1998
-(RO 1998 1420).
-[RO 1975 1507, 1978 181]
-
-Construction et accession à la propriété de logements – O 1981
-
-843.1
-
-Art. 7797
+et l’accession à la propriété de logements98 est abrogée.
+Art. 7799
 Art. 78
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1982.
 
-Dispositions finales de la modification du 25 mars 199898
-Les nouveaux art. 27b99 et 29, al. 3, s’appliquent aux promesses d’aide fédérale dont
-la décision est ultérieure à l’entrée en vigueur à la présente modification.
+Dispositions finales de la modification du 25 mars 1998100
+Les nouveaux art. 27b101 et 29, al. 3, s’appliquent aux promesses d’aide fédérale
+dont la décision est ultérieure à l’entrée en vigueur à la présente modification.
 
 97
-98
-99
 
+Introduit par le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet 1998
+(RO 1998 1420).
+98
+[RO 1975 1507, 1978 181]
+99
 Abrogé par le ch. I de l’O du 21 nov. 1990 (RO 1990 1851).
-RO 1998 1420
-Cette disposition a actuellement une nouvelle teneur.
+100 RO 1998 1420
+101 Cette disposition a actuellement une nouvelle teneur.
 
 27
 
