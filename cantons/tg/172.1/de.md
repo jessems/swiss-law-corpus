@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "172.1"
 title: "Reglement des Regierungsrates"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/87304/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/87306/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17717"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ rechtzeitig an.
 
 Abwesenheiten
 
-1/2007
+1/2008
 
 1
 
@@ -113,7 +113,7 @@ oder Gegenstandslosigkeit, wird das Geschäft am Protokoll abgeschrieben.
 
 2
 
-1/2007
+1/2008
 
 Geschäftsreglement des Regierungsrates
 
@@ -173,7 +173,7 @@ zember 2003 (177.112), in Kraft gesetzt auf den 1. Juni 2004.
 
 3) Fassung gemäss R des Regierungsrates vom 21. Dezember 1993.
 
-1/2007
+1/2008
 
 3
 
@@ -237,7 +237,7 @@ Der Regierungsrat kann der Staatskanzlei weitere Aufgaben übertragen.
 
 4
 
-1/2007
+1/2008
 
 Geschäftsreglement des Regierungsrates
 
@@ -277,7 +277,7 @@ Inkrafttreten
 2) Jetzt Generalsekretäre.
 3) Aufhebung bisherigen Rechtes, ABl. 1990, Seite 6.
 
-1/2007
+1/2008
 
 5
 
@@ -329,7 +329,7 @@ Claudius Graf-Schelling, Dr. iur.
 
 6
 
-1/2007
+1/2008
 
 172.1
 
@@ -345,28 +345,29 @@ Rechtsdienst; Dienststelle für Aussenbeziehungen; Informationsdienst;
 Parlamentsdienste; Regierungskanzlei; Dienststelle für Statistik; Büromaterial-, Lehrmittel- und Drucksachenzentrale.
 Die Staatskanzlei amtet auch als kantonales Wahl- und Abstimmungsbüro,
 führt das Protokoll des Grossen Rates, koordiniert und überwacht
-innerhalb der Verwaltung die Rechtsetzung und instruiert im
-Beschwerdeverfahren des Regierungsrates.
+innerhalb der Verwaltung die Rechtsetzung und instruiert im Beschwerdeverfahren des Regierungsrates.
 
 Departement für Inneres und Volkswirtschaft (DIV)
 Generalsekretariat;
 Inneres: Staatsarchiv; Amt für Geoinformation; Amt für AHV und IV;
 Volkswirtschaft: Amt für Wirtschaft und Arbeit; Landwirtschaftsamt;
-Landwirtschaftliches Bildungs- und Beratungszentrum Arenenberg; Veterinäramt.
+Bildungs- und Beratungszentrum Arenenberg; Veterinäramt.
 Das Departement verkehrt auch mit den Landeskirchen, übt die allgemeine Aufsicht über die Gemeinden aus, ist zuständig für die Rechtsetzung in Wahl- und Abstimmungsangelegenheiten, die Wirtschaftsförderung, den Öffentlichen Verkehr und den Tourismus, das Flurwesen,
 Energiefragen sowie für die Medienpolitik.
 
 Departement für Erziehung und Kultur (DEK)
 Generalsekretariat;
-Erziehung: Amt für Volksschule und Kindergarten; Amt für Mittel- und
-Hochschulen; Amt für Berufsbildung und Berufsberatung; Sportamt;
+Erziehung: Amt für Volksschule; Amt für Mittel- und Hochschulen; Amt
+für Berufsbildung und Berufsberatung; Sportamt;
 Kultur: Kantonsbibliothek; Kulturamt; Amt für Archäologie.
 Das Departement ist auch für die Verwaltung des Lotterie- und des SportToto-Fonds zuständig und verkehrt mit der Pädagogischen Hochschule
 Thurgau.
 
-1) Fassung gemäss RRB vom 19. Dezember 2006.
+1) Fassung gemäss RRB vom 11. Dezember 2007, in Kraft gesetzt auf den 1. Ja-
 
-1/2007
+nuar 2008.
+
+1/2008
 
 7
 
@@ -398,11 +399,10 @@ Departement für Finanzen und Soziales (DFS)
 Generalsekretariat;
 Finanzen: Personalamt; Amt für Informatik; Finanzkontrolle/Datenschutz;
 Finanzverwaltung; Steuerverwaltung;
-Soziales: Fürsorgeamt; Gesundheitsamt; Kantonsarzt; Kantonsapotheker;
-Kantonales Laboratorium.
+Soziales: Fürsorgeamt; Gesundheitsamt; Kantonsärztlicher Dienst; Kantonsapotheker; Kantonales Laboratorium.
 Das Departement verkehrt mit der Thurgauer Kantonalbank und der Spital
 Thurgau AG. Es ist auch zuständig für das Salzregal.
 
 8
 
-1/2007
+1/2008
