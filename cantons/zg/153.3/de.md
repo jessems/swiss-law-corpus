@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.3"
 title: "Delegationsverordnung"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/102224/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/102228/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19835"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ BGS 154.211
 2)
 
 1
-2. A. – 1. 8. 2007 – 2
+2. A. – 1. 1. 2008 – 3
 
 153.3
 3
@@ -117,7 +117,7 @@ Fassung gemäss Änderung vom 6. Jan. 2004 (GS 28, 7); in Kraft am 1. Jan. 2004.
 2)
 
 3
-2. A. – 1. 8. 2007 – 2
+2. A. – 1. 1. 2008 – 3
 
 153.3
 d) Genehmigung von freihändigen Verkäufen von Grundstücken Bevormundeter gemäss Art. 404 Abs. 3 ZGB1) sowie Zustimmung zu den Geschäften gemäss Art. 422 ZGB, sofern diese vorbehaltlos erfolgen kann. Erwägt die Direktion, ein Geschäft ganz oder teilweise nicht zu genehmigen
@@ -193,7 +193,7 @@ Aufgehoben durch § 21 Bst. c Sport-Toto-Verordnung vom 4. Okt. 2005 (GS 28, 497
 2)
 
 5
-2. A. – 1. 8. 2007 – 2
+2. A. – 1. 1. 2008 – 3
 
 153.3
 §6
@@ -282,7 +282,7 @@ Fassung gemäss Änderung vom 18. Dez. 2001 (GS 27, 293); in Kraft am 1. Jan. 20
 2)
 
 7
-2. A. – 1. 8. 2007 – 2
+2. A. – 1. 1. 2008 – 3
 
 153.3
 schulen und Fachhochschulinstitute (§ 2 Abs. 1 Bst. f EG Berufsbildung,
@@ -357,7 +357,7 @@ Fassung gemäss Änderung vom 6. Jan. 2004 (GS 28, 7); in Kraft am 1. Jan. 2004.
 2)
 
 9
-2. A. – 1. 8. 2007 – 2
+2. A. – 1. 1. 2008 – 3
 
 153.3
 i) Vollzug des Konkordates über die nichteidgenössisch konzessionierten
@@ -370,6 +370,7 @@ baulichen Massnahmen für Hochbauten den Betrag von Fr. 500000.–
 nicht übersteigen (§ 36 Bst. e des Finanzhaushaltsgesetzes vom 28. Februar 1985; BGS 611.1).2)
 m) Festlegung der Einzugsgebiete von Abfallanlagen (§ 17 Abs. 2 EG zum
 Bundesgesetz über den Umweltschutz vom 29. Jan. 1998, BGS 811.1).3)
+
 §8
 Sicherheitsdirektion
 Die Sicherheitsdirektion entscheidet erstinstanzlich über folgende Geschäfte:
@@ -377,13 +378,10 @@ a) …4)
 b) Unterstellung nicht öffentlicher Vorführungen in Vereinen, Klubs und
 anderen geschlossenen Gesellschaften unter die Vorschriften über die Vorführung von Filmen (§ 13 Abs. 3 des Filmgesetzes vom 6. Juli 1972, BGS
 422.1);
-c) Beizug von anderen Personen und Organisationen als Hilfskräfte der
-Kantonspolizei (§ 3 Abs. 3 des Gesetzes über die Kantonspolizei vom
-31. Oktober 1966, BGS 512.1);
-d) …5)
-e) …6)
-f) im Einzelfall, ob die Voraussetzungen für die Gewährung des Rechtsschutzes erfüllt sind (§ 8 Abs. 3 des Gesetzes über die Kantonspolizei vom
-31. Oktober 1966, BGS 512.1);3)
+c) …5)
+d) …6)
+e) …7)
+f) …5)
 g) Aufsicht über den zugerischen Winkelriedfonds (§ 8 der Verordnung über
 den zugerischen Winkelriedfonds vom 6. Dezember 1993, BGS 521.811);
 
@@ -394,8 +392,10 @@ Fassung gemäss Änderung vom 6. Jan. 2004 (GS 28, 7); in Kraft am 1. Jan. 2004.
 4)
 Fassung gemäss Änderung vom 3. Okt. 2000 (GS 26, 731); in Kraft am 14. Okt. 2000.
 5)
-Aufgehoben durch Änderung vom 31. Mai 2005 (GS 28, 359); in Kraft am 11. Juni 2005.
+Aufgehoben durch Änderung vom 11. Dez. 2007 (GS 29, 557); in Kraft am 1. Jan. 2008.
 6)
+Aufgehoben durch Änderung vom 31. Mai 2005 (GS 28, 359); in Kraft am 11. Juni 2005.
+7)
 Diese Bestimmung ist im Fachreglement aufgenommen.
 1)
 2)
@@ -438,7 +438,7 @@ Fassung gemäss Änderung vom 3. Okt. 2000 (GS 26, 731); in Kraft am 14. Okt. 20
 Fassung gemäss Änderung vom 6. Jan. 2004 (GS 28, 7); in Kraft am 1. Jan. 2004.
 
 11
-2. A. – 1. 8. 2007 – 2
+2. A. – 1. 1. 2008 – 3
 
 153.3
 § 11
@@ -522,7 +522,7 @@ GS 14, 345
 1)
 
 13
-2. A. – 1. 8. 2007 – 2
+2. A. – 1. 1. 2008 – 3
 
 153.3
 § 18
