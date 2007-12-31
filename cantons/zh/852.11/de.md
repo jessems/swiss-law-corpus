@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.11"
 title: "Verordnung zum Jugendhilfegesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/126895/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/126899/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22679"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ kann einen Vorstand sowie Arbeitsausschüsse bestellen.
 den Sitzungen der Bezirksjugendkommission und des Vorstands mit
 beratender Stimme teil.
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 1
 
@@ -118,7 +118,7 @@ Vernehmlassung vorgelegt.
 Amt für Jugend und Berufsberatung, das die Meldungen den Jugend- von Geburten
 sekretariaten weiterleitet.
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 3
 
@@ -129,9 +129,12 @@ Verordnung zum Jugendhilfegesetz
 V. Verwaltungskosten der Bezirksjugendsekretariate
 Begriff
 
-§ 16. 1 Verwaltungskosten gemäss § 14 des Gesetzes4 sind Besoldungen und Sozialleistungen, Spesenvergütungen gemäss kantonalem
-Personalrecht, Fortbildungskosten, Kosten von Veranstaltungen, Ausgaben für Büroräumlichkeiten und ihre Einrichtungen, allgemeine
-Büroauslagen und Ausgaben für Fachmaterial, Prämien für Betriebsund Vermögensschadenhaftpflichtversicherung, Taggelder und Entschädigungen für Barauslagen der Mitglieder der Bezirksjugendkommissionen und ihrer Ausschüsse sowie an freiwillige Helfer.
+§ 16. 1 Verwaltungskosten gemäss § 14 des Gesetzes4 sind Löhne
+und Sozialleistungen, Spesenvergütungen gemäss kantonalem Personalrecht, Fortbildungskosten, Kosten von Veranstaltungen, Ausgaben
+für Räumlichkeiten und ihre Einrichtungen, allgemeine Büroauslagen
+und Ausgaben für Fachmaterial, Prämien für Betriebs- und Vermögensschadenhaftpflichtversicherung, Taggelder und Entschädigungen für
+Barauslagen der Mitglieder der Bezirksjugendkommissionen und ihrer Ausschüsse sowie an freiwillige Helfende, ferner die Kosten der
+Abklärung und Durchführung der Massnahmen sowie der dazu nötigen Transporte für die Heilpädagogische Früherziehung und die pädagogisch-therapeutischen Massnahmen im Vor- und Nachschulalter.20
 2 Bei der Berechnung der Verwaltungskosten kommen Bundesbeiträge und Einnahmen von dritter Seite in Abzug.
 
 Berechnung
@@ -156,6 +159,8 @@ bis 114
 3 Die Bildungsdirektion16 legt die Staatsanteile an den Verwaltungskosten der Bezirksjugendsekretariate so fest, dass der gesetzliche Staatsanteil insgesamt eingehalten wird. Betragen die auf Grund der Beitragsklassen berechneten Kostenanteile zusammen mehr oder weniger als
 60% der zur Aufteilung gelangenden Verwaltungskosten, so werden die
 Kostenanteilssätze verhältnismässig herabgesetzt oder erhöht.
+4 Die Kosten der Heilpädagogischen Früherziehung und der pädagogisch-therapeutischen Massnahmen im Vor- und Nachschulalter für
+Einwohnerinnen und Einwohner der Stadt Zürich werden vom Kanton zu 60% und von der Stadt Zürich zu 40% getragen.19
 Voranschläge
 
 § 18. 1 Die Bezirksjugendkommission unterbreitet dem Amt für
@@ -164,20 +169,18 @@ Jugend und Berufsberatung16 den Voranschlag des Bezirksjugendsekretariats zur Pr
 Ende September die voraussichtlichen Kostenanteile für das folgende
 Jahr zu melden.
 
-Kantonale
-Finanzkontrolle
-
-§ 19. Die Kassen- und Rechnungsführung des Bezirksjugendsekretariats steht unter der Aufsicht der kantonalen Finanzkontrolle.
-Diese kontrolliert mindestens einmal jährlich das Vorhandensein
-sämtlicher Bestände an Bargeld, Post- und Bankguthaben und Wertschriften sowie die Ordnungsmässigkeit der Buchhaltung und deren
-Übereinstimmung mit der Jahresrechnung. Ihre materielle Prüfung
-des Zahlungsverkehrs beschränkt sich auf die Verwaltungskosten.
 4
 
 Verordnung zum Jugendhilfegesetz
 
 852.11
 
+§ 19. Die Kassen- und Rechnungsführung des Bezirksjugend- Kantonale
+sekretariats steht unter der Aufsicht der kantonalen Finanzkontrolle. Finanzkontrolle
+Diese kontrolliert mindestens einmal jährlich das Vorhandensein
+sämtlicher Bestände an Bargeld, Post- und Bankguthaben und Wertschriften sowie die Ordnungsmässigkeit der Buchhaltung und deren
+Übereinstimmung mit der Jahresrechnung. Ihre materielle Prüfung
+des Zahlungsverkehrs beschränkt sich auf die Verwaltungskosten.
 § 20. 1 Die Revisoren der Bezirksjugendkommission kontrollie- Revisoren der
 ren unter Vorbehalt der folgenden Bestimmungen sowie der Tätigkeit Bezirksjugendder kantonalen Finanzkontrolle die Verwendung der vom Jugend- kommissionen
 sekretariat verwalteten oder sonst bei ihm eingehenden Mittel. Sie
@@ -200,19 +203,22 @@ ist jene Gemeinde, in welcher das Kind seinen zivilrechtlichen Wohnsitz hat.
 titel bevorschusst:12
 a. gerichtliche Entscheide über den Unterhalt von Kindern;
 b. aussergerichtliche, durch die zuständige vormundschaftliche Behörde genehmigte Unterhaltsverpflichtungen;
-c. ausländische Rechtstitel nach Massgabe der internationalen Vereinbarungen über den Unterhalt von Kindern.
-Kinderzulagen werden nicht bevorschusst.
-§ 26.8 Die Unterhaltsbeiträge werden höchstens bis zu Fr. 650 je Höhe
-Kind und Monat bevorschusst und nur soweit, als die Grenzen der
-Anspruchsberechtigung gemäss § 29 nicht überschritten werden.
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 5
 
 852.11
 
 Verordnung zum Jugendhilfegesetz
+
+c. ausländische Rechtstitel nach Massgabe der internationalen Vereinbarungen über den Unterhalt von Kindern.
+Kinderzulagen werden nicht bevorschusst.
+Höhe
+
+§ 26.8 Die Unterhaltsbeiträge werden höchstens bis zu Fr. 650 je
+Kind und Monat bevorschusst und nur soweit, als die Grenzen der
+Anspruchsberechtigung gemäss § 29 nicht überschritten werden.
 
 Dauer
 der Anspruchsberechtigung
@@ -250,6 +256,13 @@ b. beim nicht verpflichteten alleinstehenden Elternteil:
 1. Fr. 41 600 anrechenbares Einkommen pro Jahr zuzüglich
 Fr. 3 900 für jedes von ihm unterhaltene Kind,
 2. Fr. 130 000 anrechenbares Vermögen.
+
+6
+
+Verordnung zum Jugendhilfegesetz
+
+852.11
+
 c. beim nicht verpflichteten verheirateten oder in eingetragener
 Partnerschaft lebenden Elternteil:
 1. Fr. 54 600 anrechenbares Einkommen pro Jahr zuzüglich
@@ -258,15 +271,7 @@ Fr. 3 900 für jedes von ihm unterhaltene Kind,
 2 Vom Teil des anrechenbaren Vermögens, der den Betrag von
 Fr. 39 000 (Abs. 1 lit. b) bzw. Fr. 52 000 (Abs. 1 lit. c) übersteigt, wird 1/15
 dem anrechenbaren Einkommen zugerechnet.
-
-6
-
-Verordnung zum Jugendhilfegesetz
-
-852.11
-
 3 Ergeben die einer Familie monatlich insgesamt zu bevorschussenden Unterhaltsbeiträge weniger als Fr. 65, entfällt eine Bevorschussung.
-
 § 30.13
 § 31.16 1 Als anrechenbares Einkommen des Kindes gemäss § 29 Anrechenbares
 gelten alle Einkünfte wie Erwerbseinkommen, Leistungen von priva- Einkommen
@@ -288,22 +293,26 @@ zwölf Monate liegen.
 4 Erhöht sich das anrechenbare Einkommen zwischen den ordentlichen Überprüfungsterminen um mehr als 10 Prozent, erfolgt eine
 Anpassung des Anspruchs ab dem Zeitpunkt der Erhöhung. Vermindert sich das anrechenbare Einkommen zwischen den ordentlichen
 Überprüfungsterminen, erfolgt eine Anpassung auf Antrag des Gesuchstellers ab dem Zeitpunkt der Antragstellung. Im Übrigen gilt § 36
-Abs. 1 lit. c).
-§ 32. 1 Als anrechenbares Vermögen des nicht verpflichteten Anrechenbares
-Elternteils im Sinne von § 29 gilt sein nach den Grundsätzen des Vermögen
-Steuerrechts errechnetes Reinvermögen, bei verheirateten oder in
-eingetragener Partnerschaft lebenden Elternteilen unter Anrechnung
-des steuerrechtlichen Reinvermögens der Ehepartnerin oder eingetragenen Partnerin bzw. des Ehepartners oder eingetragenen Partners.18
-2 Vermögenswerte aus der gebundenen Selbstvorsorge werden als
-Vermögen angerechnet, wenn eine berufliche Vorsorge vorhanden ist.
+Abs. 1 lit. c.
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 7
 
 852.11
 
 Verordnung zum Jugendhilfegesetz
+
+Anrechenbares
+Vermögen
+
+§ 32. 1 Als anrechenbares Vermögen des nicht verpflichteten
+Elternteils im Sinne von § 29 gilt sein nach den Grundsätzen des
+Steuerrechts errechnetes Reinvermögen, bei verheirateten oder in
+eingetragener Partnerschaft lebenden Elternteilen unter Anrechnung
+des steuerrechtlichen Reinvermögens der Ehepartnerin oder eingetragenen Partnerin bzw. des Ehepartners oder eingetragenen Partners.18
+2 Vermögenswerte aus der gebundenen Selbstvorsorge werden als
+Vermögen angerechnet, wenn eine berufliche Vorsorge vorhanden ist.
 
 Geltendmachung des
 Anspruchs
@@ -334,50 +343,40 @@ des Antragstellers
 a.12 die rückständigen und die während der Dauer der Bevorschussung fällig werdenden Unterhaltsbeiträge abzutreten, soweit sie
 nicht von Gesetzes wegen auf das Gemeinwesen übergehen
 (Art. 289 Abs. 2 ZGB5);
-b. eine Vollmacht auszustellen, um die rückständigen und weiteren
-Ansprüche des Kindes unter Einschluss von Sozialleistungen
-durch Betreibung oder Klage geltend zu machen und das Begehren um Anweisungen an die Schuldner des Pflichtigen (Art. 291
-ZGB5) und um Sicherstellung der künftigen Unterhaltsbeiträge
-(Art. 292 ZGB5) zu erheben;
-10
-c.
 
-Aufgaben der
-Durchführungsstelle
-
-§ 36. Das Bezirksjugendsekretariat bzw. die von der Gemeinde
-für Abklärung und Vollzug der Bevorschussung als zuständig bezeichnete Stelle
-a. klärt die Voraussetzungen für eine Bevorschussung ab und stellt
-der zuständigen Behörde Antrag;
 8
 
 Verordnung zum Jugendhilfegesetz
 
 b.
 
-c.16
-d.12
-e.
-f.
-g.
-
-h.
-i.
-
 852.11
 
-stellt Antrag auf Auszahlung an die zuständige Behörde oder
+eine Vollmacht auszustellen, um die rückständigen und weiteren
+Ansprüche des Kindes unter Einschluss von Sozialleistungen
+durch Betreibung oder Klage geltend zu machen und das Begehren um Anweisungen an die Schuldner des Pflichtigen (Art. 291
+ZGB5) und um Sicherstellung der künftigen Unterhaltsbeiträge
+(Art. 292 ZGB5) zu erheben;
+
+c.10
+§ 36. Das Bezirksjugendsekretariat bzw. die von der Gemeinde Aufgaben der
+für Abklärung und Vollzug der Bevorschussung als zuständig bezeich- Durchführungsstelle
+nete Stelle
+a. klärt die Voraussetzungen für eine Bevorschussung ab und stellt
+der zuständigen Behörde Antrag;
+b. stellt Antrag auf Auszahlung an die zuständige Behörde oder
 zahlt die zu bevorschussenden Unterhaltsbeiträge nach Beschluss
 der zuständigen Behörde aus;
-überprüft die Voraussetzungen für eine Bevorschussung bei Veränderung der Verhältnisse, mindestens aber jährlich;
-sistiert bei Veränderung der Verhältnisse die Auszahlung voll
+c.16 überprüft die Voraussetzungen für eine Bevorschussung bei Veränderung der Verhältnisse, mindestens aber jährlich;
+d.12 sistiert bei Veränderung der Verhältnisse die Auszahlung voll
 oder teilweise;
-führt das Inkasso der bevorschussten Unterhaltsbeiträge;
+e. führt das Inkasso der bevorschussten Unterhaltsbeiträge;
+f.
 stellt Strafantrag wegen Vernachlässigung von Unterstützungspflichten (Art. 217 StGB6 und § 24 a StPO3);
-verrechnet die bevorschussten Unterhaltsbeiträge der kostentragenden Gemeinde und überweist die eingegangenen Unterhaltsbeiträge bis zur Höhe der Bevorschussung an diese Gemeinde;
-erstellt jährlich einen Rechenschaftsbericht zuhanden der kostentragenden Gemeinde;
+g. verrechnet die bevorschussten Unterhaltsbeiträge der kostentragenden Gemeinde und überweist die eingegangenen Unterhaltsbeiträge bis zur Höhe der Bevorschussung an diese Gemeinde;
+h. erstellt jährlich einen Rechenschaftsbericht zuhanden der kostentragenden Gemeinde;
+i.
 vollzieht die Beschlüsse der zuständigen Behörde über die Rückforderung unrechtmässig bezogener Unterhaltsbeiträge.
-
 § 37. Die zu bevorschussenden Unterhaltsbeiträge werden monat- Auszahlung
 lich im Voraus an den gesetzlichen Vertreter des Kindes ausbezahlt.
 Zur Verhinderung der Zweckentfremdung und bei Platzierung des
@@ -385,23 +384,8 @@ Kindes ausserhalb der eigenen Familie können die Zahlungen direkt
 an Dritte geleistet werden.
 § 38. Uneinbringbare Inkassokosten werden von der zuständigen Verfahrenskosten
 Gemeinde übernommen.
-§ 39.16 1 Zahlungen des Schuldners werden prozentual den einzel- Verwendung
-nen monatlichen Verpflichtungen angerechnet. Anschliessend werden der Zahlungen
-sie in folgender Reihenfolge verwendet:
-a. für die Bevorschussung des laufenden Monats;
-b. für den nicht bevorschussten Anteil des laufenden Monats;
-c. für die rückständigen bevorschussten Unterhaltsbeiträge;
-d. für die nicht bevorschussten Rückstände.
-2 Gehen aus einer Betreibung Zahlungen ein, werden sie unter
-Abzug der Kosten dem Unterhaltsanspruch angerechnet.
-§ 40. 1 Ein von der zuständigen Behörde bezeichnetes Mitglied Entscheide
-entscheidet über die Gewährung der Bevorschussung. Die Gesamt- der zuständigen
-Behörde
-behörde kann sich ein Genehmigungsrecht vorbehalten.12
-2 Die zuständige Behörde entscheidet als Gesamtbehörde über:
-a. die Ablehnung eines Gesuches;
-b. Sonderfälle im Sinne von § 28 dieser Verordnung;
-1. 1. 07 - 55
+
+1. 1. 08 - 59
 
 9
 
@@ -409,10 +393,32 @@ b. Sonderfälle im Sinne von § 28 dieser Verordnung;
 
 Verordnung zum Jugendhilfegesetz
 
+Verwendung
+der Zahlungen
+
+§ 39.16 1 Zahlungen des Schuldners werden prozentual den einzelnen monatlichen Verpflichtungen angerechnet. Anschliessend werden
+sie in folgender Reihenfolge verwendet:
+a. für die Bevorschussung des laufenden Monats;
+b. für den nicht bevorschussten Anteil des laufenden Monats;
+c. für die rückständigen bevorschussten Unterhaltsbeiträge;
+d. für die nicht bevorschussten Rückstände.
+2 Gehen aus einer Betreibung Zahlungen ein, werden sie unter
+Abzug der Kosten dem Unterhaltsanspruch angerechnet.
+
+Entscheide
+der zuständigen
+Behörde
+
+§ 40. 1 Ein von der zuständigen Behörde bezeichnetes Mitglied
+entscheidet über die Gewährung der Bevorschussung. Die Gesamtbehörde kann sich ein Genehmigungsrecht vorbehalten.12
+2 Die zuständige Behörde entscheidet als Gesamtbehörde über:
+a. die Ablehnung eines Gesuches;
+b. Sonderfälle im Sinne von § 28 dieser Verordnung;
 c. den Verzicht auf Rückforderung geleisteter Unterhaltsbeiträge;
 d. die Verpflichtung zur Rückzahlung unrechtmässig bezogener Unterhaltsbeiträge.
 3 Die zuständige Behörde genehmigt den Rechenschaftsbericht der
 Durchführungsstelle.
+
 Rechtsmittel
 
 § 41.12 Gegen den Entscheid der zuständigen Behörde oder eines
@@ -431,37 +437,27 @@ Kind ab Geburt oder seit mindestens einem Jahr in einer zürcherischen
 Gemeinde zivilrechtlichen Wohnsitz hat.
 3 Für die Zuständigkeit gilt § 24 sinngemäss.
 
-Beginn
-und Ende
-
-§ 44.12 Die Überbrückungshilfen werden von der Geburt bis zur
-rechtskräftigen Regelung des Unterhalts bzw. bis zur gerichtlichen Anordnung der vorläufigen Zahlung von Unterhaltsbeiträgen durch den
-Vater, in der Regel jedoch längstens während vier Jahren ab Geburt
-des Kindes, ausgerichtet.
-
-Bemessung
-
-§ 45.8 1 Die Höhe der Überbrückungshilfen bemisst sich nach der
-Höhe des Unterhaltsbeitrages, welcher auf Grund der Verhältnisse
-voraussichtlich festgesetzt wird; die Überbrückungshilfe beträgt aber
-höchstens Fr. 520 je Kind und Monat.
-2 Die Berücksichtigung von Einkommen und Vermögen des Kindes und der Mutter erfolgt nach den §§ 29, 31 und 32.
-
-Geltendmachung
-
-§ 46. 1 Die Überbrückungshilfen sind vom Beistand des Kindes,
-der für die Feststellung der Vaterschaft sorgt, zu beantragen.
-
 10
 
 Verordnung zum Jugendhilfegesetz
 
 852.11
 
+§ 44.12 Die Überbrückungshilfen werden von der Geburt bis zur Beginn
+rechtskräftigen Regelung des Unterhalts bzw. bis zur gerichtlichen An- und Ende
+ordnung der vorläufigen Zahlung von Unterhaltsbeiträgen durch den
+Vater, in der Regel jedoch längstens während vier Jahren ab Geburt
+des Kindes, ausgerichtet.
+§ 45.8 1 Die Höhe der Überbrückungshilfen bemisst sich nach der Bemessung
+Höhe des Unterhaltsbeitrages, welcher auf Grund der Verhältnisse
+voraussichtlich festgesetzt wird; die Überbrückungshilfe beträgt aber
+höchstens Fr. 520 je Kind und Monat.
+2 Die Berücksichtigung von Einkommen und Vermögen des Kindes und der Mutter erfolgt nach den §§ 29, 31 und 32.
+§ 46. 1 Die Überbrückungshilfen sind vom Beistand des Kindes, Geltendmachung
+der für die Feststellung der Vaterschaft sorgt, zu beantragen.
 2 Der Beistand hat die für den Entscheid notwendigen Abklärungen zu treffen, insbesondere hinsichtlich des Wohnsitzes des Kindes,
 der Wahrscheinlichkeit der Vaterschaft, der voraussichtlichen Höhe
 der Unterhaltsbeiträge sowie der Einkommens- und Vermögensverhältnisse von Mutter und Kind.
-
 § 47. Der Entscheid über Ausrichtung und Rückerstattung von Entscheid;
 Überbrückungshilfen erfolgt durch die gemäss § 40 zuständige Be- Rechtsmittel
 hörde. Für das Rechtsmittel ist § 41 anwendbar.
@@ -479,34 +475,36 @@ Kleinkindern besteht erstmals in dem Monat, in welchem das Gesuch
 eingereicht wird und die Voraussetzungen erfüllt sind. Er erlischt am
 Ende des Monats, in dem eine der Voraussetzungen dahinfällt. Erfolgt
 die Anmeldung bei der Durchführungsstelle innerhalb von drei Monaten seit der Geburt, werden die Beiträge rückwirkend ab dem Zeitpunkt der Geburt ausgerichtet.
-2 Bei Wohnsitzwechsel innerhalb des Kantons werden die Beiträge
-rückwirkend ab Beginn des auf die Wohnsitznahme folgenden Monats
-ausgerichtet, sofern das Gesuch der neu zuständigen Durchführungsstelle innerhalb von drei Monaten seit dem Wegzug eingereicht wird.
-3 Die Höhe der monatlichen Beiträge legt § 26 c des Jugendhilfegesetzes fest.
-4 Bei erheblicher Veränderung der Voraussetzungen werden die
-Beiträge neu festgesetzt.
-§ 49 b.11 1 Der Lebensbedarf wird wie folgt ermittelt:
-a. Grundbetrag pro Jahr für alleinerziehende Eltern
-mit einem Kind
-b. Grundbetrag pro Jahr für zusammenlebende Eltern
-mit einem Kind
-1. 1. 07 - 55
+1. 1. 08 - 59
 
-Lebensbedarf
-
-Fr. 18 600
-Fr. 25 600
 11
 
 852.11
 
 Verordnung zum Jugendhilfegesetz
 
+2 Bei Wohnsitzwechsel innerhalb des Kantons werden die Beiträge
+rückwirkend ab Beginn des auf die Wohnsitznahme folgenden Monats
+ausgerichtet, sofern das Gesuch der neu zuständigen Durchführungsstelle innerhalb von drei Monaten seit dem Wegzug eingereicht wird.
+3 Die Höhe der monatlichen Beiträge legt § 26 c des Jugendhilfegesetzes fest.
+4 Bei erheblicher Veränderung der Voraussetzungen werden die
+Beiträge neu festgesetzt.
+
+Lebensbedarf
+
+§ 49 b.11 1 Der Lebensbedarf wird wie folgt ermittelt:
+a. Grundbetrag pro Jahr für alleinerziehende Eltern
+mit einem Kind
+Fr. 18 600
+b. Grundbetrag pro Jahr für zusammenlebende Eltern
+mit einem Kind
+Fr. 25 600
 c. Zuschlag für jedes weitere eigene,
 im gleichen Haushalt lebende Kind
 Fr. 3 900
 2 Der Mietzins einschliesslich Nebenkosten, höchstens aber Fr. 13 100
 pro Jahr, wird dazugerechnet; leben mehrere Mieter in einer Wohnung, wird der Mietzins anteilmässig berücksichtigt.
+
 Anrechenbares
 Einkommen;
 Freibetrag
@@ -536,24 +534,23 @@ Geltendmachung
 
 § 49 g.11 1 Die Beiträge sind von der Mutter oder vom Vater bei
 der Durchführungsstelle zu beantragen.
-2 Der Antragsteller ist verpflichtet, die für die Abklärung des
-Anspruchs notwendigen Angaben zu machen.
-3 Änderungen der Voraussetzungen und der Grundlagen der
-Beitragsberechtigung sind der Durchführungsstelle innert Monatsfrist
-zu melden.
-
-Unterlagen
-
-§ 49 h.11 Bei der Anmeldung sind folgende Unterlagen beizubringen:
-a. Schriftenempfangsschein oder Ausländerausweis;
-b. Unterlagen zur Berechnung der Einkommens- und Vermögensverhältnisse gemäss § 49 c und 49 d (Lohnbescheinigung, Steuererklärung, Steuerrechnung usw.);
-c. Mietvertrag mit Belegen über die Nebenkosten und allfällige Mietzinsanpassungen.
 12
 
 Verordnung zum Jugendhilfegesetz
 
 852.11
 
+2 Der Antragsteller ist verpflichtet, die für die Abklärung des
+Anspruchs notwendigen Angaben zu machen.
+3 Änderungen der Voraussetzungen und der Grundlagen der
+Beitragsberechtigung sind der Durchführungsstelle innert Monatsfrist
+zu melden.
+
+§ 49 h.11 Bei der Anmeldung sind folgende Unterlagen beizubrin- Unterlagen
+gen:
+a. Schriftenempfangsschein oder Ausländerausweis;
+b. Unterlagen zur Berechnung der Einkommens- und Vermögensverhältnisse gemäss § 49 c und 49 d (Lohnbescheinigung, Steuererklärung, Steuerrechnung usw.);
+c. Mietvertrag mit Belegen über die Nebenkosten und allfällige Mietzinsanpassungen.
 § 49 i.11 Das Bezirksjugendsekretariat bzw. die von der Gemeinde Aufgaben der
 Durchführungsals zuständig bezeichnete Stelle
 stelle
@@ -576,25 +573,28 @@ a. die Ablehnung eines Gesuches;
 b. Sonderfälle im Sinne von § 49 e;
 c. die Verpflichtung zur Rückzahlung unrechtmässig bezogener Beiträge für die Betreuung von Kleinkindern;
 d. die Ausfällung einer Busse oder die Einreichung einer Strafanzeige.
-§ 49 l.11 Gegen den Entscheid der zuständigen Behörde oder Rechtsmittel
-eines ihrer Mitglieder kann Rekurs beim Bezirksrat erhoben werden.
-§ 49 m.17
-
-IX. Jugendhäuser und Freizeitanlagen
-§ 50. 1 Als beitragsberechtigte Kosten der Jugendhäuser und Beitragsberechtigte
-Freizeitanlagen gelten
-Kosten
-a. die Personalkosten;
-b. die Kosten des allgemeinen Betriebsaufwandes, nämlich die Kosten für Reinigung und Wartung der Räumlichkeiten sowie für
-Wasser, Strom und Heizung.
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 13
 
 852.11
+Rechtsmittel
 
 Verordnung zum Jugendhilfegesetz
 
+§ 49 l.11 Gegen den Entscheid der zuständigen Behörde oder
+eines ihrer Mitglieder kann Rekurs beim Bezirksrat erhoben werden.
+§ 49 m.17
+
+IX. Jugendhäuser und Freizeitanlagen
+Beitragsberechtigte
+Kosten
+
+§ 50. 1 Als beitragsberechtigte Kosten der Jugendhäuser und
+Freizeitanlagen gelten
+a. die Personalkosten;
+b. die Kosten des allgemeinen Betriebsaufwandes, nämlich die Kosten für Reinigung und Wartung der Räumlichkeiten sowie für
+Wasser, Strom und Heizung.
 2 Die Bildungsdirektion16 kann Höchstbeiträge oder Pauschalen
 für die beitragsberechtigten Kosten festlegen.
 3 Nicht beitragsberechtigt sind insbesondere Baukosten, Mietkosten sowie Auslagen für Anschaffungen, Reparaturen und Unterhalt.
@@ -626,29 +626,22 @@ bis 103
 20%
 5%
 
-Gemeindebeiträge
-
-§ 53. Als Gemeindebeitrag gelten Beiträge der politischen und
-der Schulgemeinde. Der Beitrag einer Nachbargemeinde an die Trägerschaft kann mitberücksichtigt werden.
-
-Festsetzung
-der Subventionen9
-
-§ 54. 1 Übersteigt der errechnete Gesamtbedarf die mit dem Voranschlag bewilligten Mittel, werden die einzelnen Subventionen9 prozentual gekürzt. Über die Festsetzung der Subventionen9 entscheidet
-die Bildungsdirektion16.
-2 Subventionen9 unter Fr. 200 werden nicht ausgerichtet.
-
-Gesuche
-
-§ 55. 1 Gesuche um Subventionen9 an den Betrieb von Jugendhäusern und Freizeitanlagen sind bis zum 31. Juli dem Amt für Jugend
-und Berufsberatung16 einzureichen. Später eingehende Gesuche werden nicht berücksichtigt.
-
 14
 
 Verordnung zum Jugendhilfegesetz
 
 852.11
 
+§ 53. Als Gemeindebeitrag gelten Beiträge der politischen und Gemeindeder Schulgemeinde. Der Beitrag einer Nachbargemeinde an die Trä- beiträge
+gerschaft kann mitberücksichtigt werden.
+§ 54. 1 Übersteigt der errechnete Gesamtbedarf die mit dem Vor- Festsetzung
+anschlag bewilligten Mittel, werden die einzelnen Subventionen9 pro- der Subven9
+zentual gekürzt. Über die Festsetzung der Subventionen9 entscheidet tionen
+die Bildungsdirektion16.
+2 Subventionen9 unter Fr. 200 werden nicht ausgerichtet.
+§ 55. 1 Gesuche um Subventionen9 an den Betrieb von Jugend- Gesuche
+häusern und Freizeitanlagen sind bis zum 31. Juli dem Amt für Jugend
+und Berufsberatung16 einzureichen. Später eingehende Gesuche werden nicht berücksichtigt.
 2 Jahresbericht, Jahresrechnung und Bilanz des Vorjahres, Budget
 und Programme des laufenden Jahres sowie eine Bestätigung über die
 Höhe des im laufenden Jahr ausbezahlten oder zugesicherten Gemeindebeitrages sind beizulegen. Bei erstmaligen Gesuchen einer privaten Trägerschaft sind ferner Unterlagen, die über die Organisationsform Aufschluss geben, einzureichen. Das Jugendamt kann weitere
@@ -667,18 +660,7 @@ sowie in der Jugendarbeit ausgerichtet werden.
 dungsdirektion16 einzureichen. Später eingehende Gesuche werden
 nicht berücksichtigt. Über die Festsetzung der Subventionen9 entscheidet die Bildungsdirektion16.
 
-XI. Förderung gemeinnütziger privater und öffentlicher
-Organisationen
-§ 58. 1 Über Subventionen9 an gemeinnützige private und öffent- Gemeinnützige
-liche Organisationen gemäss § 28 des Gesetzes4 entscheidet die Bil- private und
-öffentliche
-dungsdirektion16 im Rahmen der Voranschlagskredite.
-Organisationen
-2 Eine Förderung gemeinnütziger privater Organisationen kommt
-in Betracht, wenn die Organisation eine Aufgabe anstelle eines Organs
-der öffentlichen Jugend- und Familienhilfe erfüllt oder einen Wirkungskreis besitzt, dem eine private Organisationsform besser entspricht als eine öffentliche Einrichtung.
-
-1. 1. 07 - 55
+1. 1. 08 - 59
 
 15
 
@@ -686,16 +668,85 @@ der öffentlichen Jugend- und Familienhilfe erfüllt oder einen Wirkungskreis be
 
 Verordnung zum Jugendhilfegesetz
 
-XII. Schlussbestimmungen
-Bezirksjugendkommissionen
+XI. Förderung gemeinnütziger privater und öffentlicher
+Organisationen
+Gemeinnützige
+private und
+öffentliche
+Organisationen
 
-§ 59. Auf Amtsdauer gewählte Mitglieder der Bezirksjugendkommissionen bleiben für den Rest der Amtsdauer 1979/83 im Amt.
+§ 58. 1 Über Subventionen9 an gemeinnützige private und öffentliche Organisationen gemäss § 28 des Gesetzes4 entscheidet die Bildungsdirektion16 im Rahmen der Voranschlagskredite.
+2 Eine Förderung gemeinnütziger privater Organisationen kommt
+in Betracht, wenn die Organisation eine Aufgabe anstelle eines Organs
+der öffentlichen Jugend- und Familienhilfe erfüllt oder einen Wirkungskreis besitzt, dem eine private Organisationsform besser entspricht als eine öffentliche Einrichtung.
 
-Anstellungsverhältnisse
+XII. Heilpädagogische Früherziehung und pädagogisch-therapeutische
+Massnahmen im Vor- und Nachschulalter19
+Anspruch
 
-§ 60. 1 Die Anstellungsverhältnisse des Personals der Bezirksjugendsekretariate werden auf den 1. Juli 1985 in vertragliche Anstellungsverhältnisse überführt.
+§ 58 a.19 1 Anspruch auf Massnahmen gemäss dieser Verordnung
+haben Kinder und Jugendliche im vor- und nachschulpflichtigen Alter
+bis zum vollendeten 20. Altersjahr, sofern sie im Kanton Wohnsitz
+haben und eine Abklärungsstelle im Sinne von § 58 c die Notwendigkeit einer Massnahme gemäss dieser Verordnung bestätigt.
+2 Die Kosten werden übernommen für:
+a. Kinder und Jugendliche mit einer geistigen Behinderung mit einem
+Intelligenzquotienten von höchstens 75,
+b. blinde und sehbehinderte Kinder und Jugendliche mit einer korrigierten Sehschärfe von weniger als 0,3 bei beidäugigem Sehen,
+c. gehörlose und hörbehinderte Kinder und Jugendliche mit einem
+mittleren Hörverlust des besseren Ohres im Reintonaudiogramm
+von mindestens 30 dB oder einem diesem gleichwertigen Hörverlust im Sprachaudiogramm,
+d. Kinder und Jugendliche mit schwerer körperlicher Behinderung,
+e. sprachbehinderte Kinder und Jugendliche mit schweren Sprachstörungen,
+f. schwer verhaltensgestörte Kinder und Jugendliche,
+g. Kinder und Jugendliche, bei denen die für die einzelnen Gesundheitsschäden erforderlichen Voraussetzungen nach den Buchstaben a–f nicht vollumfänglich erfüllt sind, die aber infolge der
+Kumulation von Gesundheitsschäden dem Unterricht in der Volksschule nicht folgen könnten.
+
+16
+
+Verordnung zum Jugendhilfegesetz
+
+852.11
+
+§ 58 b.19 1 Therapien im Sinne dieser Verordnung sind die logo- Therapiearten
+pädische Therapie und die psychomotorische Therapie.
+2 Als Therapien gelten auch die Heilpädagogische Früherziehung
+und die audiopädagogischen Angebote.
+§ 58 c.19 1 Die Bildungsdirektion bezeichnet die Abklärungsstellen. Abklärungs2 Das Amt für Jugend und Berufsberatung schliesst mit den be- stellen
+zeichneten Abklärungsstellen Tarif- oder Leistungsvereinbarungen ab.
+§ 58 d.19 1 Institutionen und Einzelpersonen, die auf Grund dieser Zulassung
+Verordnung sonderpädagogische Leistungen erbringen, bedürfen einer und Aufsicht
+Zulassung durch das Amt für Jugend und Berufsberatung und unterstehen dessen Aufsicht.
+2 Die Zulassung kann mit Auflagen und Bedingungen verbunden
+und befristet werden.
+§ 58 e.19 1 Das Amt für Jugend und Berufsberatung vereinbart mit Tarife
+den Abklärungsstellen, den zugelassenen Institutionen und den Berufsverbänden der Therapeutinnen und Therapeuten die Tarife für die
+Abklärungen und Massnahmen. Kommt keine Einigung zustande, legt
+die Bildungsdirektion die Tarife fest.
+2 Nichtverbandsmitglieder, die über eine Zulassung verfügen, können höchstens zu diesen Tarifen abrechnen.
+§ 58 f.19 1 Eltern und Erziehungsberechtigte können die Trans- Transportkosten
+portkosten zwischen Wohn- und Therapieort beim Amt für Jugend
+und Berufsberatung geltend machen.
+2 Vergütet werden die notwendigen Auslagen für den öffentlichen
+Verkehr 2. Klasse. In begründeten Fällen werden auf vorgängiges
+Gesuch hin die Kosten für die Benützung eines Taxis vergütet.
+§ 58 g.19
+
+Die Bildungsdirektion regelt das Nähere mit Richtlinien. Richtlinien
+
+XIII. Schlussbestimmungen20
+§ 59. Auf Amtsdauer gewählte Mitglieder der Bezirksjugend- Bezirksjugendkommissionen bleiben für den Rest der Amtsdauer 1979/83 im Amt. kommissionen
+§ 60. 1 Die Anstellungsverhältnisse des Personals der Bezirks- Anstellungsjugendsekretariate werden auf den 1. Juli 1985 in vertragliche An- verhältnisse
+stellungsverhältnisse überführt.
 2 Auf Begehren des Angestellten kann die Überführung auf einen
 früheren Zeitpunkt hin erfolgen.
+
+1. 1. 08 - 59
+
+17
+
+852.11
+
+Verordnung zum Jugendhilfegesetz
 
 Subventionierung der Gemeindejugendsekretariate
 
@@ -724,6 +775,18 @@ c. Das Reglement über die Verwendung des Kredits zur Förderung
 des Betriebs von Jugendhäusern und Freizeitanlagen vom 13. Juni
 1973/1. Oktober 1975.
 
+Übergangsbestimmung zur Änderung vom 5. Dezember 2007
+(OS 62, 544)
+Bisherige
+Zulassungen
+für sonderpädagogische
+Massnahmen
+
+Rechtskräftige Zulassungen für die Durchführung von sonderpädagogischen Massnahmen gemäss dieser Verordnung, die auf der
+bisherigen Gesetzgebung über die Invalidenversicherung beruhen,
+gelten bis zum Entscheid über eine kantonale Zulassung gemäss § 58 d
+weiter.
+
 1
 
 OS 48, 370.
@@ -734,7 +797,7 @@ LS 171.12.
 6 SR 311.
 2
 
-16
+18
 
 Verordnung zum Jugendhilfegesetz
 
@@ -762,7 +825,11 @@ Kraft seit 1. Januar 1982 (OS 48, 384).
 1. Januar 2005.
 18 Fassung gemäss RRB vom 29. November 2006 (OS 61, 501; ABl 2006, 1696).
 In Kraft seit 1. Januar 2007.
+19 Eingefügt durch RRB vom 5. Dezember 2007 (OS 62, 544; ABl 2007, 2272).
+In Kraft seit 1. Januar 2008.
+20 Fassung gemäss RRB vom 5. Dezember 2007 (OS 62, 544; ABl 2007, 2272). In
+Kraft seit 1. Januar 2008.
 
-1. 1. 07 - 55
+1. 1. 08 - 59
 
-17
+19
