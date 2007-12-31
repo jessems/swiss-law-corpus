@@ -1,10 +1,10 @@
 ---
 jurisdiction: "OW"
 number: "415.334"
-title: "Verordnung über die Gebühren an der Pädagogischen Hochschule Zentralschweiz"
+title: "Verordnung über die Studiengebühren an der Pädagogischen Hochschule Zentralschweiz"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/66996/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/66998/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13028"
 format: "pdf"
 ---
@@ -38,16 +38,25 @@ Diplomstudium
 Die allgemeinen Studiengebühren für die immatrikulierten Studierenden der
 Pädagogischen Hochschule Zentralschweiz betragen pro Semester 550
 Franken.
-Art. 36
+Art. 3
 
 Vorbereitungskurs
+
+1
 
 Die Kursgebühren für den Vorbereitungskurs gemäss Art. 9 des PHZAufnahmereglements betragen für Teilnehmende mit Wohnsitz in einem
 Konkordatskanton oder in einem Kanton, der Mitglied eines regionalen
 oder bilateralen Abkommens ist, 500 Franken, für Studierende mit
 Wohnsitz in einem anderen Kanton 8 400 Franken. Für die Feststellung
 des Wohnsitzes gilt die entsprechende Bestimmung der Interkantonalen
-Fachhochschulvereinbarung (FHV).
+Fachhochschulvereinbarung (FHV).6
+2
+
+Für Studierende, die infolge Nichtbestehens der Eintrittsprüfung
+gemäss Art. 10 und 11 des PHZ-Aufnahmereglements den
+Vorbereitungskurs oder Teile davon wiederholen, beträgt die Kursgebühr
+unabhängig vom Wohnsitz 500 Franken.7
+
 Art. 4
 
 Gaststudierende
@@ -59,18 +68,19 @@ Art. 5
 Hörerinnen und Hörer
 
 Die Studiengebühren für Hörerinnen und Hörer betragen pro Semesterwochenstunde 150 Franken.
+
+PHZ-Gebührenverordnung
+
 Art. 6
+
+415.334
 
 Instrumental- oder Gesangsunterricht
 
 1
+
 Die Gebühr für den Instrumental- oder Sologesangsunterricht pro Lektion
 von 45 Minuten während eines Semesters beträgt:
-
-PHZ-Gebührenverordnung
-
-415.334
-
 a. obligatorischer Instrumentalunterricht
 
 unentgeltlich
@@ -102,7 +112,7 @@ Studienjahr:
 – Gruppenunterricht
 
 Fr. 900.–
-Fr. 450.–7
+Fr. 450.–8
 
 2
 
@@ -112,7 +122,7 @@ massgebenden Verhältnis zu bezahlen.
 
 Eine allfällige Instrumentenmiete geht zu Lasten der Studierenden.
 
-Art. 78
+Art. 79
 
 Prüfungsgebühren
 
@@ -144,7 +154,7 @@ gemäss Art. 7 bis 11 des PHZ-Aufnahmereglements
 
 Fr. 200.–
 
-Art. 7bis9
+Art. 7bis10
 
 Diplom-, Zeugnis-, Zertifikats- und Bescheinigungsgebühren
 
@@ -240,15 +250,18 @@ veröffentlichen.
 7
 8
 9
+10
 
 ABl 2003, 523; geändert durch Nachtrag vom 19. September 2003, in Kraft
-rückwirkend seit 1. Mai 2003 (ABl 2003, 1183), und Nachtrag vom 17. November 2005,
-in Kraft seit 1. August 2006 (ABl 2005, 1475)
+rückwirkend seit 1. Mai 2003 (ABl 2003, 1183), Nachtrag vom 17. November 2005, in
+Kraft seit 1. August 2006 (ABl 2005, 1475), und Nachtrag vom 7. Dezember 2007, in
+Kraft seit 1. Januar 2008 (ABl 2007, 2111)
 GDB 415.33
 GDB 415.333
 Aufgehoben durch Nachtrag vom 17. November 2005
 Fassung gemäss Nachtrag vom 17. November 2005
 Fassung gemäss Nachtrag vom 17. November 2005
+Eingefügt durch Nachtrag vom 7. Dezember 2007
 Fassung von Abs. 1 gemäss Nachtrag vom 19. September 2003
 Fassung gemäss Nachtrag vom 17. November 2005
 Eingefügt durch Nachtrag vom 17. November 2005
