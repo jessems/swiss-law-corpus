@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.411.101"
 title: "Reglement Nr. 1, Mitgliedschaft und Leistungen"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/125532/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/125541/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22488"
 format: "pdf"
 ---
@@ -166,10 +166,37 @@ attestation de santé. Le transfert à l’assurance-rente intervient au plus ta
 anniversaire. [Teneur du 3. 5. 2005]
 5 La CPB offre en outre une caisse de secours.
 
-Art. 7
+Art. 7 [Teneur du 12. 12. 2007]
 
-Obligation de renseigner
-1 Les affiliés et les bénéficiaires des prestations de la CPB sont tenus
+Types de cotisations [Teneur du 12. 12. 2007]
+1 La CPB perçoit les types suivants de cotisations selon les dispositions de la loi du 30 juin 1993 sur la
+
+Caisse de pension bernoise (LCPB):
+a
+
+cotisation périodique selon l’article 6 LCPB,
+
+b
+
+cotisations pour augmentation du gain assuré selon l’article 7 LCPB,
+
+c
+
+cotisation supplémentaire des membres de la Police selon l’article 8 LCPB,
+
+d
+
+cotisation des membres de l’assurance-risque selon l’article 8 LCPB,
+
+e
+
+contributions d’assainissement éventuelles selon l’article 11 LCPB.
+
+2 Le montant des différentes cotisations est fixé à l’annexe I du présent règlement.
+
+Art. 8
+Obligation de renseigner et devoir de discrétion [Teneur du 12. 12. 2007]
+1 Les affiliés et les bénéficiaires des prestations de la CPB sont tenus [Teneur du 12. 12. 2007]
 
 a
 
@@ -183,18 +210,16 @@ servir à estimer leur état de santé ou à anticiper une invalidité ultérieu
 sont insuffisants, de libérer leur médecin traitant du secret professionnel et leurs assureurs du devoir
 de discrétion envers les médecins de confiance et la CPB elle-même.
 
-2 Les frais qu'entraîne pour la CPB l'inobservation intentionnelle ou par négligence grave de ces règles sont
+2 Les frais qu’entraîne pour la CPB l’inobservation intentionnelle ou par négligence grave de ces règles sont
 
-remboursés à la CPB par la personne fautive.
-Art. 8
-Devoir de discrétion
-1 Tous les membres des organes de la CPB et tous les employés de la CPB sont tenus de garder le secret
+remboursés à la CPB par la personne fautive. [Teneur du 12. 12. 2007]
+3 Tous les membres des organes de la CPB et tous les employés de la CPB sont tenus de garder le secret
 
 sur les dossiers de la Caisse de nature personnelle et sur les données et indications personnelles concernant
-les affiliés de la CPB qui sont portées à leur connaissance.
-2 Le devoir de discrétion est maintenu après le départ d'un organe de la CPB ou de la CPB elle-même. La
+les affiliés de la CPB qui sont portées à leur connaissance. [Anciens alinéas 1 et 2]
+4 Le devoir de discrétion est maintenu après le départ d'un organe de la CPB ou de la CPB elle-même. La
 
-violation de ce devoir est punissable conformément aux articles 76 ss LPP [RS 831.40].
+violation de ce devoir est punissable conformément aux articles 76 ss LPP [RS 831.40]. [Anciens alinéas 1 et 2]
 Art. 9
 Exigibilité des cotisations
 1 Les cotisations des affiliés sont déduites de leur traitement mensuel. Les cotisations pour augmentation du
@@ -223,6 +248,7 @@ compte au maximum une occupation à plein temps correspondant à un degré d’o
 
 décident s'il y a lieu d'inclure des allocations spéciales ou des gains accessoires. Elles prendront à cet égard
 en considération les décisions fondamentales prises par le Conseil-exécutif en tenant compte des normes de
+
 la LPP [RS 831.40].
 3 Le traitement annuel déterminant des salariés des organisations affiliées est défini de façon analogue.
 
@@ -300,6 +326,7 @@ Années d'assurance, années de cotisation et âge d'entrée déterminant pour l
 1 Sont considérées comme années d'assurance les années pour lesquelles l'affilié verse des cotisations, les
 
 années imputées d'après une ancienne convention de libre passage et les années rachetées.
+
 2 Sont considérées comme années de cotisation les années pendant lesquelles l'affilié a adhéré à la CPB et
 
 a versé des cotisations; les années imputées d'après une ancienne convention de libre passage sont réputées
@@ -365,6 +392,7 @@ Art. 19
 ... [Abrogé le 3. 5. 2005]
 Art. 20
 Dispositions générales concernant le rachat
+
 1 Pour les paiements postérieurs ou échelonnés, le montant de la prestation d'entrée non payé à la date de
 
 valeur doit porter intérêt simple et intérêt composé. La commission administrative fixe le taux d'intérêt.
@@ -375,7 +403,6 @@ cas spéciaux, notamment pour le rachat en cas d'augmentation du degré d'occupa
 4 Les restrictions prévues par la législation en matière de prévoyance professionnelle et le droit fiscal sont
 
 réservées. [Introduit le 3. 5. 2005]
-
 IV. Prestations
 1. Dispositions communes
 Art. 21
@@ -428,6 +455,7 @@ Cession et mise en gage
 1 Le droit aux prestations ne peut ni être mis en gage, ni être cédé, ni donner lieu à un versement anticipé
 
 avant son échéance. Le versement anticipé et la mise en gage visés au 2e alinéa ainsi que le transfert visé au
+
 3e alinéa sont réservés.
 2 Dès lors qu'il s'agit de financer la propriété d'un logement pour ses propres besoins, une mise en gage ou
 
@@ -439,7 +467,6 @@ conjoints pendant la durée du mariage sera transférée à l'institution de pr�
 4 Les modalités sont régies par les dispositions du droit fédéral et les dispositions complémentaires arrêtées
 
 par la direction, qui sont fixées dans un règlement particulier (Règlement CPB no 4). [Teneur du 3. 5. 2005]
-
 Art. 26
 Compensation
 1 Peuvent être compensées avec le droit de la personne affiliée ou des survivants aux prestations de la CPB
@@ -498,6 +525,7 @@ entrant en ligne de compte, excèdent 90 pour cent du gain présumé perdu. Est 
 traitement annuel déterminant au sens de l’article 11, auquel s’ajoutent l’allocation d’entretien, l’allocation pour
 enfant ainsi que les allocations de même nature et de même affectation. Les composantes du traitement
 perçues uniquement de manière occasionnelle ne sont pas prises en compte.
+
 2 Sont considérés comme revenus entrant en ligne de compte, les prestations de même nature et de même
 
 affectation qui sont versées à l'ayant droit en cas de survenance de l’événement dommageable, telles que les
@@ -508,7 +536,6 @@ revenus qu’ils continuent de réaliser ou qu'ils pourraient raisonnablement r�
 lucrative ou à titre de compensation. La décision d’imputer les revenus qui pourraient être raisonnablement
 réalisés relève de la commission administrative.
 3 Les revenus du conjoint survivant ou de la conjointe survivante et des orphelins sont additionnés.
-
 4 L'ayant droit indique à la CPB tous les revenus entrant en ligne de compte. S'il omet ou refuse de fournir
 
 ces renseignements, la commission administrative peut réduire le montant des prestations. La CPB peut à
@@ -564,6 +591,7 @@ d’assurance est réduit en conséquence. [Teneur du 3. 5. 2005]
 
 été allouée après une réduction du degré d'occupation.
 Rentes exprimées en pourcentage du gain assuré
+
 Age d'entrée
 
 Nombre
@@ -1375,6 +1403,7 @@ réduite en conséquence.
 7 La rente de raccordement est réduite d’un vingtième pour chaque année d’assurance manquant à la
 
 personne affiliée pour atteindre 20 années d’assurance à l’âge de 65 ans. [Introduit le 3. 5. 2005]
+
 Art. 35
 Droit à une rente pour enfant
 1 Les bénéficiaires d'une rente de vieillesse ont droit, pour leurs enfants entrant en ligne de compte, à une
@@ -1384,7 +1413,6 @@ décès du ou de la bénéficiaire de la rente, auraient droit à une rente d'or
 2 Le droit à la rente pour enfant prend effet en même temps que le droit à la rente de vieillesse. Il s'éteint
 
 lorsque la rente de vieillesse est supprimée ou lorsque les conditions énoncées à l'article 49 ne sont plus
-
 remplies.
 3 Le montant de la rente pour enfant équivaut à 10/65 de la rente de vieillesse.
 
@@ -1444,13 +1472,13 @@ Art. 39
 Art. 40
 ... [Abrogé le 3. 5. 2005]
 Art. 41 [Teneur du 3. 5. 2005]
+
 Réduction des prestations pour faute grave [Teneur du 3. 5. 2005]
 Lorsque l’AVS/AI réduit, retire ou refuse ses prestations parce que la personne assurée a provoqué son
 décès ou son invalidité en commettant une faute grave ou parce qu’elle s’oppose à une mesure de
 réadaptation de l’AI, la CPB peut réduire ses prestations dans la même proportion.
 Art. 42
 Réintégration [Teneur du 3. 5. 2005]
-
 1 Lorsque le ou la bénéficiaire d’une rente d’invalidité établit à nouveau un rapport de service qui lui confère la
 
 qualité d’affilié(e) à la CPB, l’assurance est maintenue sans interruption. Les années durant lesquelles il ou
@@ -1509,13 +1537,13 @@ dernière rente d’invalidité déjà servie avant le 1er janvier 1995 était r
 intégral de la rente d’invalidité est pris comme base de calcul.
 Art. 46
 Réduction de la rente de viduité
+
 Si le conjoint survivant ou la conjointe survivante est plus jeune que la personne défunte et que la différence
 d'âge est supérieure à 15 ans, la rente de viduité est réduite de deux pour cent pour chaque année qui excède
 cette différence d'âge. Cette réduction diminue d'un dixième pour chaque année entière au-delà de cinq ans
 qu'a duré le mariage.
 Art. 47
 Remariage
-
 1 Le conjoint survivant ou la conjointe survivante qui se remarie conserve son droit à la rente, celui-ci étant
 
 cependant suspendu pendant la durée du nouveau mariage. Le conjoint remarié ou la conjointe remariée
@@ -1584,7 +1612,6 @@ spéciale lui est versée jusqu’à son 65e anniversaire. Quiconque a droit à 
 à une rente de raccordement conformément à l’article 34. La rente spéciale ne peut pas être convertie en
 capital. Il est possible de percevoir une indemnité en capital conformément à l’article 21, alinéa 3 au moment
 de la transition de la rente spéciale à la rente de vieillesse.
-
 2 Les dispositions du présent article s’appliquent à tous les agents et à toutes les agentes qui sont au service
 
 du canton, pour autant que leurs rapports de travail ne soient pas limités dans le temps, que ce soit
@@ -1714,6 +1741,7 @@ Art. 56
 Montant des prestations
 L'assurance-risque alloue uniquement des prestations de survivants ou d'invalidité qui sont calculées en
 fonction des prestations minimales prévues dans la LPP [RS 831.40].
+
 9. Caisse de secours
 Art. 57
 Ressources
@@ -1793,7 +1821,6 @@ Congé non payé
 
 Elle verse pour ce faire une prime de risque équivalant à trois pour cent du dernier gain assuré. Durant le
 congé, le niveau d'assurance est celui qui précède le début du congé non payé.
-
 2 La durée du congé n'est pas considérée comme période d'affiliation et n'est pas prise en compte dans le
 
 calcul de la rente. La personne affiliée peut toutefois racheter cette période dans l'année qui suit son congé en
@@ -2038,6 +2065,8 @@ K
 
 43,0
 
+jusqu'à
+
 42
 
 K
@@ -2271,8 +2300,6 @@ K
 65,0
 
 65,0
-
-jusqu'à
 
 51
 
@@ -2693,6 +2720,7 @@ l'affilié selon l'article 7 LCPB jusqu'à la fin du mois durant lequel le membr
 
 la rente, excède son ancien revenu global converti au moment de son départ, la rente est réduite au montant
 correspondant aux cotisations versées par la personne affiliée. [Introduit le 10. 2. 2000]
+
 3. Réglementation spéciale pour la Police cantonale
 Art. 64
 Police cantonale
@@ -2976,10 +3004,10 @@ Age d'entrée
 déterminant
 
 6 ... [Abrogé le 3. 5. 2005 ]
-7 Les membres de la Police cantonale versent, conformément à l'article 8, 1er alinéa LCPB [RSB 153.41] , une
+7 Les membres de la Police cantonale versent au titre de leur réglementation spéciale, conformément à
 
-cotisation ordinaire supplémentaire équivalant à 1,5 pour cent du gain assuré. Le canton verse une cotisation
-supplémentaire du même montant.
+l’article 8, alinéa 1 LCPB, une cotisation ordinaire supplémentaire dont le montant est fixé dans l’annexe I du
+présent règlement. Le canton verse une cotisation supplémentaire du même montant. [Teneur du 12. 12. 2007]
 8 Si un membre de la Police cantonale change d’affectation pour travailler dans l’administration cantonale ou
 
 au service d’une organisation affiliée, il perd son droit à la réglementation spéciale conformément au présent
@@ -2988,6 +3016,7 @@ VI. Disposition transitoires et dispositions finales
 Art. 65
 Droits acquis
 Les droits acquis par les ayants droit de la Caisse d'assurance de l'administration de l'Etat de Berne leur sont
+
 consentis dans leur totalité.
 Art. 66
 Anciennes dispositions transitoires
@@ -3008,7 +3037,90 @@ Berne, 27 septembre 1993
 Pour la commission administrative,
 le président: Niklaus
 le directeur: Wieland
-Annexe
+Annexe I [Introduite le 12. 12. 2007]
+Montant des cotisations
+Applicable à compter du 1er janvier 2008
+Le montant des cotisations prévues à l’article 7 du présent règlement est fixé comme suit:
+Cotisation périodique
+La cotisation périodique ou cotisation ordinaire représente, en pourcentage du gain assuré:
+
+Cotisation périodique
+
+Affilié(e)
+
+Employeur
+
+8,4
+
+10,4
+
+Cotisation pour augmentation du gain assuré
+En cas d’augmentation du gain assuré intervenant à degré d’occupation égal, les cotisations suivantes sont
+perçues:
+Age*) au moment de
+l’augmentation du gain assuré
+
+Affilié(e)
+
+Employeur
+
+25 – 44
+
+40
+
+180
+
+45 – 49
+
+80
+
+180
+
+50 – 59
+
+100
+
+180
+
+60 – 65
+
+250
+
+250
+
+Cotisation en % de l’augmentation
+du gain assuré
+
+*) L’âge déterminant au moment de l’augmentation du gain assuré est établi comme suit:
+année civile ./. année de naissance.
+Cotisation supplémentaire des membres de la Police
+Les affiliés et affiliées de la Police cantonale versent au titre de leur réglementation spéciale une cotisation
+ordinaire supplémentaire qui représente, en pourcentage du gain assuré:
+
+Cotisation supplémentaire Police
+
+Affilié(e)
+
+Employeur
+
+1,5
+
+1,5
+
+Cotisation des membres de l’assurance-risque
+La cotisation des membres de l’assurance-risque représente, en pourcentage du salaire coordonné au sens
+de la LPP:
+Affilié(e)
+
+Employeur
+
+Cotisation assurance-risque
+
+1,0
+
+1,0
+
+Annexe II
 1. Sortie (art. 54)
 La prestation de sortie correspond au plus élevé des trois montants qui suivent:
 a
@@ -3038,8 +3150,8 @@ La prestation d'entrée figure dans le tableau D. Pour les membres de la Police 
 elle figure dans le tableau E.
 Valeur actuelle des prestations acquises:
 règles de calcul utilisées dans les tableaux A et B
-1. Les prestations acquises sont calculées comme suit:rente de vieillesse assurée à l'âge normal de la
-retraite ×période d'assurance imputablepériode d'assurance possible
+1. Les prestations acquises sont calculées comme suit:
+
 2. Est réputé âge normal de la retraite l'âge de 63 ans révolus. Les chiffres du tableau A tiennent
 compte pour toute personne affiliée de plus de 45 ans dont l'âge d'entrée déterminant est de moins
 de 25 ans de la possibilité de prendre sa retraite avant l'âge de 63 ans. Dans le cas des membres de
@@ -15568,3 +15680,15 @@ Pour les rentes qui doivent être fixées à partir du 1er janvier 2006, le prin
 de travail ayant entraîné l’invalidité est intervenue avant le 1er janvier 2006, les dispositions en vigueur à ce
 moment-là demeurent applicables, y compris dans le cas d’une révision des rentes.
 Dans tous les autres cas, les nouvelles dispositions s’appliquent à compter du 1er janvier 2006.
+12.12.2007 R
+ROB 08–4; en vigueur dès le 1. 1. 2008
+Dispositions transitoires et dispositions finales
+Dispositions transitoires à partir du 1er janvier 2008
+Les dispositions spéciales de l’article 64 ne s’appliquent pas aux agents et agentes communaux intégrés à la
+Police cantonale dans le cadre de la formation d’une police cantonale unique qui étaient âgés de 58 ans ou
+plus au moment de leur intégration.
+Entrée en vigueur
+Le présent règlement est entré en vigueur le 1er janvier 1994. Il a été révisé le 1er janvier 1995, le 1er janvier
+1997, le 1er janvier 2000, le 1er décembre 2000, le 1er juillet 2001, le 1er janvier 2003, le 1er juillet 2003, le 14
+décembre 2004, le 1er juillet 2005, le 1er janvier 2006, le 1er janvier 2007, le 1er janvier 2008 et le 1er janvier
+2009.
