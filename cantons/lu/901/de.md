@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "901"
 title: "Einführungsgesetz zum Bundesbeschluss zugunsten wirtschaftlicher Erneuerungsgebiete vom 6. Oktober 1995"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/57526/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/57530/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10889"
 format: "pdf"
 ---
@@ -46,9 +46,9 @@ Bundesbeschlusses zugunsten wirtschaftlicher Erneuerungsgebiete vom 6. Oktober 1
 Zinskostenbeiträge oder Steuererleichterungen gewährt.
 1
 
-Steuererleichterungen können nur im Einvernehmen mit dem Gemeinderat der Gemeinde, in der das
-Vorhaben ausgeführt wird, gewährt werden.
-2
+2 Steuererleichterungen können nur im Einvernehmen mit der Gemeinde, in der das Vorhaben ausgeführt
+
+wird, gewährt werden. 2a
 
 3
 
@@ -76,10 +76,10 @@ den nach den Bundesvorschriften erforderlichen Unterlagen der vom Regierungsrat 
 bezeichneten Dienststelle einzureichen.
 1
 
-Die zuständige Dienststelle unterbreitet das Gesuch dem Finanzdepartement zur Vernehmlassung und holt
-bei Gesuchen um Gewährung von Steuererleichterungen die Stellungnahme des Gemeinderates der
-Gemeinde ein, in der das Vorhaben ausgeführt wird.
-2
+2 Die zuständige Dienststelle unterbreitet das Gesuch dem Finanzdepartement zur Vernehmlassung und holt
+
+bei Gesuchen um Gewährung von Steuererleichterungen die Stellungnahme der Gemeinde ein, in der das
+Vorhaben ausgeführt wird. 4a
 
 Die zuständige Dienststelle leitet das Gesuch mit dem Entscheid des Regierungsrates der zuständigen
 Bundesstelle weiter.
@@ -89,7 +89,7 @@ Bundesstelle weiter.
 
 Vollzug
 
-Die Dienststelle Steuern des Kantons 4a verfügt nach dem Entscheid des Eidgenössischen
+Die Dienststelle Steuern des Kantons 4b verfügt nach dem Entscheid des Eidgenössischen
 Volkswirtschaftsdepartementes die Steuererleichterungen bei der direkten Bundessteuer.
 1
 
@@ -124,9 +124,11 @@ Der Staatsschreiber: Viktor Baumeler
 * K 1998 1687 und G 1998 299
 1 GR 1998 64
 2 SR 951.93
+2a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 3 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 148).
 4 SR 951.93
-4a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung
+4a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+4b Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung
 der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «kantonale Steuerverwaltung» durch
 «Dienststelle Steuern des Kantons» ersetzt.
 5 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 148).
@@ -155,17 +157,24 @@ Art der
 Änderung
 
 1.
+2.
 
+Änderung
 Änderung
 
 19. 1. 04
+19. 3. 07
 
 K 2004 219
+K 2007 740
 
 G 2004 148
+G 2007 108
 
 §§ 5, 6
+§§ 3, 5
 
+geändert
 geändert
 
 1
