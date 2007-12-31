@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.000"
 title: "Gesetz über das Gesundheitswesen des Kantons Graubünden"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/45888/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/45893/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8571"
 format: "pdf"
 ---
@@ -1001,7 +1001,7 @@ Rechtsmittel
 
 70 Gegen Entscheide des Departementes steht dem Betroffenen bei Verwaltungssachen die Beschwerde an das
 
-Verwaltungsgericht und bei Strafsachen die Berufung an den Kantonsgerichtsausschuss offen.
+Verwaltungsgericht und bei Strafsachen die Berufung an das Kantonsgericht offen.
 3
 
 71 Bei Beschlagnahmungen und Betriebsschliessungen gemäss Artikel 50 beträgt die Rechtsmittelfrist zehn Tage.
@@ -1387,8 +1387,8 @@ Fassung gemäss GRB vom 19. Oktober 2005, GRP 2005/2006, 551; B vom 28. Juni 200
 
 70
 
-Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3317, am 1. Januar
-2007 in Kraft getreten.
+Fassung gemäss Anhang zum Gerichtsorganisationsgesetz Ziffer 9, AGS 2006, KA_4584; am 1. Januar 2008 in Kraft
+getreten.
 
 71
 
