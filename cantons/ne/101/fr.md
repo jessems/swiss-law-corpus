@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "101"
 title: "Constitution de la République et Canton de Neuchâtel"
 lang: "fr"
-version: "2007-08-15"
-source: "https://www.lexfind.ch/tolv/53052/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/53054/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9978"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Constitution
 de la République et Canton de Neuchâtel (Cst. NE)
 
 Etat au
-15 août 2007
+er
+1 janvier 2008
 
 Le peuple du canton de Neuchâtel,
 conscient de ses responsabilités à l’égard de la personne humaine, de la
@@ -59,13 +60,12 @@ Armoiries du
 canton
 
 Art. 3 Les armoiries du canton sont:
+Tiercé en pal de sinople, d’argent et de gueules,
+une croisette du second au canton senestre du chef.
 
 Langue officielle
 
 Art. 4 La langue officielle du canton est le français.
-
-Tiercé en pal de sinople, d’argent et de gueules,
-une croisette du second au canton senestre du chef.
 
 Tâches de l'Etat et Art. 5
 des communes
@@ -190,7 +190,6 @@ La liberté personnelle est garantie.
 
 Sont en particulier garantis le droit à la vie, le droit à l'intégrité physique,
 mentale et psychique, ainsi que la liberté de mouvement.
-
 Droit au respect de Art. 11 1Toute personne a droit au respect de sa vie privée et familiale, de
 la vie privée et
 son domicile, de sa correspondance et de ses télécommunications.
@@ -336,19 +335,12 @@ La propriété est garantie.
 
 En cas d'expropriation ou de restriction de la propriété équivalant à une
 expropriation, une pleine indemnité est due.
-1
-
 Liberté
 économique
 
 Art. 26
 
-Liberté syndicale
-
-Art. 27 1Les travailleuses et les travailleurs, les employeuses et les
-employeurs, ainsi que leurs organisations, ont le droit de se syndiquer pour
-défendre leurs intérêts, de créer des associations et d'y adhérer. Ils ne peuvent
-pas y être contraints.
+1
 
 La liberté économique est garantie.
 
@@ -356,7 +348,12 @@ La liberté économique est garantie.
 
 Sont en particulier garantis le libre choix de la profession et de l'emploi ainsi
 que le libre exercice de l'activité économique.
+Liberté syndicale
 
+Art. 27 1Les travailleuses et les travailleurs, les employeuses et les
+employeurs, ainsi que leurs organisations, ont le droit de se syndiquer pour
+défendre leurs intérêts, de créer des associations et d'y adhérer. Ils ne peuvent
+pas y être contraints.
 2
 
 Les conflits collectifs de travail sont, autant que possible, réglés par la
@@ -604,9 +601,10 @@ présent alinéa;
 f) les décrets d’approbation des concordats conclus avec les Eglises et les
 autres communautés religieuses reconnues;
 1)
+
 2)
 
-Modifié par D accepté en votation popuiaire le 17 juin 2007, promulgué le 15 août 2007 (FO
+Modifié par D accepté en votation populaire le 17 juin 2007, promulgué le 15 août 2007 (FO
 2007 N° 60)
 Modifié par D accepté en votation populaire le 17 juin 2007, promulgué le 15 août 2007 (FO
 2007 N° 60)
@@ -809,10 +807,12 @@ lui attribue.
 
 Haute surveillance
 
-Art. 59 Le Grand Conseil exerce la haute surveillance sur l’activité du Conseil
-d’Etat et de l’administration. Il exerce également la haute surveillance sur la
-gestion du Tribunal cantonal.
+Art. 594) 1Le Grand Conseil exerce la haute surveillance sur l’activité du
+Conseil d’Etat et de l’administration.
+2
 
+Il exerce également la haute surveillance sur la gestion des autorités
+judiciaires.
 Elections
 
 Art. 60 Le Grand Conseil élit les magistrats de l’ordre judiciaire, sauf les
@@ -838,16 +838,19 @@ communautés religieuses reconnues;
 f) décrète l’amnistie et accorde la grâce;
 g) tranche les conflits de compétence qui surgissent entre les autorités
 cantonales;
-h) exerce les autres compétences que lui attribuent les lois.
-
 3)
+
+4)
 
 10
 
 Modifié par D accepté en votation populaire le 5 juin 2005; promulgué le 1er juillet 2005 (FO
-2005 N°34)
+2005 N° 34)
+Modifié par D accepté en votation populaire le 17 juin 2007; promulgué le 14 novembre 2007
+(FO 2007 N° 86)
 
 101
+h) exerce les autres compétences que lui attribuent les lois.
 2
 
 Il assume en outre les tâches qui incombent à l'Etat et qui ne sont pas
@@ -921,6 +924,9 @@ Gouvernement
 Art. 68 Le Conseil d’Etat conduit la politique du canton, sous la réserve des
 compétences du Grand Conseil et du peuple.
 
+11
+
+101
 Législation
 
 Art. 69
@@ -928,9 +934,7 @@ Art. 69
 1
 
 Le Conseil d’Etat prépare, en règle générale, les projets de lois.
-11
 
-101
 2
 
 Il édicte des ordonnances dans le cadre de la Constitution et des lois.
@@ -1000,8 +1004,6 @@ C. Organisation
 Autonomie du
 Conseil d’Etat
 
-12
-
 Art. 76
 2
 
@@ -1010,6 +1012,8 @@ Art. 76
 Le Conseil d’Etat s’organise de manière autonome.
 
 Il élit chaque année sa présidente ou son président.
+
+12
 
 101
 Administration
@@ -1089,7 +1093,7 @@ Organisation
 judiciaire et
 tribunaux
 
-Art. 83
+Art. 835)
 
 1
 
@@ -1101,16 +1105,21 @@ Les litiges civils, pénaux et administratifs sont tranchés par des tribunaux.
 
 3
 
-Le Tribunal cantonal exerce la surveillance sur les autorités judiciaires.
+La loi règle la surveillance sur les autorités judiciaires.
 
+5)
+
+Modifié par D accepté en votation populaire le 17 juin 2007; promulgué le 14 novembre 2007
+(FO 2007 N° 86)
+
+13
+
+101
 Magistrats de
 l’ordre judiciaire
 
 Art. 84 1Les magistrats de l’ordre judiciaire sont élus pour une période de six
 ans. Ils sont rééligibles.
-13
-
-101
 2
 
 Dans l’exercice de leur charge, les juges doivent se comporter de manière
@@ -1172,12 +1181,6 @@ territoire
 
 Art. 90
 
-Garantie de
-l’existence des
-communes
-
-Art. 91
-
 1
 
 La loi fixe le nombre des communes et les énumère.
@@ -1186,6 +1189,12 @@ La loi fixe le nombre des communes et les énumère.
 
 Le territoire de chaque commune est défini conformément aux actes
 cadastraux.
+Garantie de
+l’existence des
+communes
+
+Art. 91
+
 1
 
 L’existence des communes et leur territoire sont garantis.
@@ -1202,16 +1211,16 @@ consentement des communes touchées.
 Collaboration
 intercommunale
 
+14
+
 Art. 92 1L'Etat encourage la collaboration intercommunale, sous forme de
 syndicats ou d’autres types de regroupements.
+
+101
 2
 
 La collaboration peut être imposée dans certains domaines, lorsqu’elle est
 nécessaire à l'accomplissement des tâches des communes.
-
-14
-
-101
 3
 
 Dans son fonctionnement, la collaboration intercommunale doit ménager les
@@ -1305,13 +1314,13 @@ institutions d'intérêt public représentant les traditions chrétiennes du pay
 
 L'Etat perçoit gratuitement la contribution ecclésiastique volontaire que les
 Eglises reconnues demandent à leurs membres.
+15
+
+101
 3
 
 Les services que les Eglises reconnues rendent à la collectivité donnent lieu à
 une participation financière de l'Etat ou des communes.
-15
-
-101
 4
 
 Les Eglises reconnues sont exemptes d'impôts sur les biens affectés à leurs
@@ -1378,20 +1387,19 @@ Conseil élabore la révision demandée.
 Double
 délibération
 
+16
+
 Art. 103 Toute révision, totale ou partielle, de la Constitution fait l’objet de
 deux délibérations suivies chacune d'un vote du Grand Conseil. Le second
 débat ne peut avoir lieu qu’un mois après le premier.
 
+101
 Référendum final
 
 Art. 104 Dans tous les cas, la nouvelle Constitution ou la partie révisée de la
 Constitution ne peut entrer en vigueur que si elle a été acceptée, en vote
 populaire, par la majorité des électrices et des électeurs qui se sont
 prononcés.
-
-16
-
-101
 TITRE VIII
 
 Dispositions finales
@@ -1399,11 +1407,11 @@ Abrogations
 
 Art. 105 Sont abrogés:
 a) la Constitution de la République et Canton de Neuchâtel, du 21 novembre
-18584);
-b) le décret concernant les couleurs cantonales, du 11 avril 18485);
+18586);
+b) le décret concernant les couleurs cantonales, du 11 avril 18487);
 c) le décret constitutionnel concernant l'application de la loi fédérale sur
 l'utilisation pacifique de l'énergie atomique et la protection contre les
-radiations, du 29 janvier 19796).
+radiations, du 29 janvier 19798).
 
 Adaptations
 formelles
@@ -1437,9 +1445,9 @@ Constitution adoptée par le Grand Conseil le 25 avril 2000 et par le peuple les
 Selon décret du Grand Conseil, du 19 juin 2001 (FO 2001 No 47), l'entrée en
 vigueur est fixée au 1er janvier 2002.
 
-4)
-5)
 6)
+7)
+8)
 
 RLN I 6
 RLN I 28
