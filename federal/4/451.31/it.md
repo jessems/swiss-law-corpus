@@ -4,8 +4,8 @@ sr: "451.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2080_2080_2080"
 title: "Ordinanza del 28 ottobre 1992 concernente la protezione delle zone golenali d'importanza nazionale (Ordinanza sulle zone golenali)"
 lang: "it"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2080_2080_2080/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2080_2080_2080-20070701-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2080_2080_2080/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2080_2080_2080-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’importanza nazionale
 451.31
 
 (Ordinanza sulle zone golenali)
-del 28 ottobre 1992 (Stato 1° luglio 2007)
+del 28 ottobre 1992 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 18a capoversi 1 e 3 della legge federale del 1° luglio 19661
@@ -220,8 +220,8 @@ Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore del 1° dic. 200
 Protezione della natura e del paesaggio
 
 2 Le indennità della Confederazione per i provvedimenti previsti agli articoli 3, 5 e 8
+della presente ordinanza sono rette dagli articoli 18 e 19 dell’ordinanza del 16 gennaio 19918 sulla protezione della natura e del paesaggio.9
 
-della presente ordinanza sono rette dagli articoli 17 e 19 dell’ordinanza del 16 gennaio 19918 sulla protezione della natura e del paesaggio.
 Art. 12
 
 Entrata in vigore
@@ -229,16 +229,19 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 15 novembre 1992.
 
 8
+9
 
 4
 
 RS 451.1
+Nuovo testo giusta il n. I 5 dell'O del 7 nov. 2007 ( Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore
+dal 1° gen. 2008 (RU 2007 5823).
 
 451.31
 
 Protezione delle zone golenali d'importanza nazionale
 
-Allegato 19
+Allegato 110
 (art. 1)
 
 Elenco delle zone golenali d’importanza nazionale
@@ -258,9 +261,9 @@ Cantone di Zurigo
 
 Andelfingen, Flaach,
 Kleinandelfingen,
-Marthalen10
-Obfelden, Ottenbach11
-Obfelden12
+Marthalen11
+Obfelden, Ottenbach12
+Obfelden13
 Eglisau, Freienstein-Teufen,
 Rorbas
 Dättlikon, Embrach,
@@ -289,10 +292,10 @@ der Zihl
 53 Niederried–Oltigenmatt
 55 Senseauen
 
-9
 10
 11
 12
+13
 
 Burgdorf, Hasle bei Burgdorf, Heimiswil, Rüegsau
 Utzenstorf
@@ -309,7 +312,7 @@ Golaten, Mühleberg,
 Niederried bei Kallnach,
 Radelfingen, Wileroltigen
 Albligen, Guggisberg, Köniz,
-Neuenegg, Wahlern13
+Neuenegg, Wahlern14
 
 1992
 
@@ -396,10 +399,10 @@ Bim Stei–Oybedly
 322 Rezliberg
 323 Hornbrügg
 324 Lochweid
-13
 14
 15
 16
+17
 
 6
 
@@ -411,13 +414,13 @@ Grindelwald
 Brienz
 Meiringen
 Innertkirchen
-Gampelen, Ins14
-Arch, Leuzigen15
+Gampelen, Ins15
+Arch, Leuzigen16
 Erlach, Twann
 Hagneck, Lüscherz,
 Täuffelen
 Lauenen
-Guggisberg16
+Guggisberg17
 Guggisberg, Rüschegg
 Eggiwil, Schangnau
 Habkern, Oberried am
@@ -506,7 +509,7 @@ Guttannen
 Schattenhalb
 Guttannen
 Adelboden
-Kandersteg17
+Kandersteg18
 Reichenbach im Kandertal
 
 2003
@@ -538,7 +541,7 @@ Silenen
 Hospental, Realp
 Isenthal
 Spiringen, Unterschächen
-Attinghausen18
+Attinghausen19
 Wassen
 Gurtnellen
 Silenen
@@ -602,8 +605,8 @@ Cantone di Uri
 1228 Kartigelfirn
 1229 Wallenburfirn
 
-17
 18
+19
 
 2003
 2003
@@ -632,7 +635,7 @@ Cantone di Svitto
 225 Aahorn
 
 Muotathal
-Einsiedeln, Rothenthurm19
+Einsiedeln, Rothenthurm20
 Lachen
 
 1992
@@ -643,7 +646,7 @@ Alpnach
 Alpnach
 Giswil
 Giswil, Sarnen
-Engelberg20
+Engelberg21
 
 1992
 1992
@@ -659,18 +662,18 @@ Linthal
 1992
 2001
 
-Hünenberg21
+Hünenberg22
 Cham
-Oberägeri22
+Oberägeri23
 
 1992
 1992
 1992
 
-Villeneuve23
+Villeneuve24
 Alterswil, Heitenried,
 Plaffeien, St. Antoni,
-Ueberstorf, Zumholz24
+Ueberstorf, Zumholz25
 Hauterive, Marly
 Giffers, Marly,
 Pierrafortscha, Plasselb,
@@ -712,12 +715,12 @@ Cantone di Friburgo
 60 Bois du Dévin
 61 Ärgera: Plasselb–Marly
 
-19
 20
 21
 22
 23
 24
+25
 
 8
 
@@ -756,7 +759,7 @@ Enney, Estavannens,
 Grandvillard, Gruyères
 Grandvillard, Haut-Intyamon,
 Villars-sous-Mont
-Cheyres25
+Cheyres26
 
 1992
 
@@ -766,15 +769,15 @@ Cheyres25
 
 Châbles, Cheyres, Font
 Autavaux, Estavayer-le-Lac,
-Forel26
-Gletterens, Portalban27
+Forel27
+Gletterens, Portalban28
 
 1992
 1992
 
 2001
 
-Delley28
+Delley29
 
 1992
 
@@ -788,7 +791,7 @@ Bas-Vully, Galmiz,
 Muntelier
 Charmey
 Plaffeien
-Plaffeien29
+Plaffeien30
 
 1992
 
@@ -799,7 +802,7 @@ Plaffeien29
 2003
 
 Luterbach, Zuchwil
-Bettlach, Selzach30
+Bettlach, Selzach31
 
 1992
 1992
@@ -839,12 +842,12 @@ Cantone di Soletta
 Cantone di Basilea Città
 Nessun oggetto
 
-25
 26
 27
 28
 29
 30
+31
 
 L’oggetto è situato nei Comuni di Cheyres FR/Yvonand VD.
 L’oggetto è situato nei Comuni di Autavaux, Estavayer-le-Lac, Forel FR/Chevroux VD.
@@ -873,7 +876,7 @@ Cantone di Sciaffusa
 342 Bibermüli
 
 Schleitheim
-Buchberg, Rüdlingen31
+Buchberg, Rüdlingen32
 Hemishofen, Ramsen
 
 1992
@@ -885,7 +888,7 @@ Hemishofen, Ramsen
 Cantone di Appenzello Esterno
 371 Ampferenboden
 
-Urnäsch32
+Urnäsch33
 
 2003
 
@@ -905,7 +908,7 @@ Lütisburg
 374 Rheinau/Cholau
 376 Sarelli–Rosenbergli
 
-Niederbüren33
+Niederbüren34
 Flawil, Oberbüren,
 Oberuzwil
 Niederhelfenschwil,
@@ -916,7 +919,7 @@ Lütisburg, Mogelsberg
 Thal
 Goldach, Mörschwil,
 St. Gallen, Untereggen
-Krummenau34
+Krummenau35
 Flums
 Sevelen, Wartau
 Bad Ragaz
@@ -944,10 +947,10 @@ Cantone dei Grigioni
 28 Cumparduns
 29 Cauma
 30 Plaun da Foppas
-31
 32
 33
 34
+35
 
 10
 
@@ -998,7 +1001,7 @@ Disentis/Mustér
 Tujetsch
 Breil/Brigels, Rueun,
 Waltensburg/Vuorz
-San Vittore35
+San Vittore36
 Roveredo, San Vittore
 Grono, Leggia
 Lostallo
@@ -1073,7 +1076,7 @@ Seglias
 1231 Vadrec da Fedoz
 1235 Vadret da Roseg
 1238 Vadret da Morteratsch
-35
+36
 
 Iscrizione Revisione
 
@@ -1235,12 +1238,12 @@ Unterlunkhofen
 92 Still Rüss–Rickenbach
 Aristau, Jonen, Merenschwand, Oberlunkhofen,
 Rottenschwil,
-Unterlunkhofen36
+Unterlunkhofen37
 95 Ober Schachen–Rüssspitz
-Merenschwand, Mühlau37
+Merenschwand, Mühlau38
 
-36
 37
+38
 
 12
 
@@ -1303,7 +1306,7 @@ Frauenfeld, WarthWeiningen
 Felben-Wellhausen,
 Hüttlingen, Pfyn
 Bischofszell
-Bischofszell38
+Bischofszell39
 
 1992 2003
 1992 2003/07
@@ -1320,7 +1323,7 @@ Ponto Valentino, Prugiasco,
 Torre
 Olivone
 Lumino
-Lumino39
+Lumino40
 Gudo, Sementina
 Cadenazzo, Cugnasco, Gudo,
 Locarno
@@ -1383,8 +1386,8 @@ Cantone Ticino
 172 Somprei–Lovalt
 227 Sonlèrt–Sabbione
 228 Foce della Maggia
-38
 39
+40
 
 2003
 
@@ -1466,7 +1469,7 @@ Bignasco
 2001
 
 Le Chenit
-Granges-près-Marnand40
+Granges-près-Marnand41
 Château-d’Oex
 
 1992
@@ -1493,7 +1496,7 @@ Bonvillars, Grandson,
 Onnens
 Grandson, Montagny-prèsYverdon, Yverdon-les-Bains
 Cheseaux-Noréaz, Yverdonles-Bains, Yvonand
-Yvonand41
+Yvonand42
 
 1992
 
@@ -1556,8 +1559,8 @@ Les Tuileries
 Yvonand
 203 Les Grèves d’Yvonand–
 Cheyres
-40
 41
+42
 
 14
 
@@ -1588,19 +1591,19 @@ Comune(i)
 
 Iscrizione Revisione
 
-Chevroux42
-
-1992
-
-2001
-
 Chevroux43
 
 1992
 
 2001
 
-Chabrey, Cudrefin44
+Chevroux44
+
+1992
+
+2001
+
+Chabrey, Cudrefin45
 
 1992
 
@@ -1706,9 +1709,9 @@ Cantone del Vallese
 1148 Hohlichtgletscher
 1154 Feegletscher N
 
-42
 43
 44
+45
 
 2003
 
@@ -1751,7 +1754,7 @@ Bagnes
 Hérémence
 Nendaz
 Oberwald
-Leukerbad45
+Leukerbad46
 
 2001
 2001
@@ -1764,7 +1767,7 @@ Leukerbad45
 1992
 2001
 
-Marin-Epagnier46
+Marin-Epagnier47
 
 1992
 
@@ -1801,8 +1804,8 @@ Cantone del Giura
 145 La Lomenne
 399 Clairbief
 
-45
 46
+47
 
 16
 
@@ -1816,12 +1819,12 @@ L’oggetto è situato nei Comuni di Gampelen, Ins BE/Marin-Epagnier NE.
 Protezione delle zone golenali d'importanza nazionale
 
 451.31
-Allegato 247
+Allegato 248
 (art. 2)
 
 Descrizione delle zone golenali d’importanza nazionale
 
-47
+48
 
 Il testo del presente allegato e le sue modifiche, non è pubblicato nè nella RU, nè nella RS
 (vedi RU 2003 4131, 2007 2551). Conformemente all’art. 2 cpv. 2, può essere consultato
