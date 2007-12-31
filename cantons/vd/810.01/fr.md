@@ -1,20 +1,19 @@
 ---
 jurisdiction: "VD"
 number: "810.01"
-title: "LOI sur la planification et le financement des établissements sanitaires d'intérêt public et des réseaux de soins"
+title: "LOI sur la planification et le financement des établissements sanitaires d'intérêt public"
 lang: "fr"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/111492/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/111552/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20738"
 format: "pdf"
 ---
 
-Adopté le 05.12.1978, entrée en vigueur le 06.02.1979 - Etat au 01.04.2007 (en vigueur)
+Adopté le 05.12.1978, entrée en vigueur le 06.02.1979 - Etat au 01.01.2008 (en vigueur)
 
 LOI
 810.01
-sur la planification et le financement des établissements sanitaires d'intérêt public et des
-réseaux de soins
+sur la planification et le financement des établissements sanitaires d'intérêt public
 (LPFES)
 du 5 décembre 1978
 
@@ -45,12 +44,10 @@ d'autorisation pour construire, transformer et exploiter un tel établissement.
 
 …
 
-Art. 2a
-Réseaux de soins 6
-1
-Au sens de la présente loi, un réseau de soins est un regroupement volontaire d'établissements sanitaires et d'autres
-fournisseurs de prestations. Ses membres poursuivent des objectifs partagés en matière de gestion des ressources et de prise
-en charge. Le réseau de soins a la personnalité juridique.
+Art. 2a 6, 14
+
+…
+
 Art. 3
 Catégories d'établissements sanitaires 6, 13
 1
@@ -71,74 +68,91 @@ Art. 3a
 Types d'établissements 4, 6, 13
 1
 En regard de leurs missions, les types d'établissements sanitaires sont les suivants :
-– Hôpitaux
-– Les hôpitaux sont des établissements sanitaires qui exploitent des lits des types A, B et C, avec ou sans caractère
-universitaire. Les règlements relevant de la planification cantonale des établissements sanitaires (ci-après : la
-planification cantonale, art. 18ss) précisent leurs missions.
-– Etablissements médico-sociaux (EMS)
-– Les établissements médico-sociaux sont des établissements sanitaires qui exploitent des lits de type C. Ils sont
-également des lieux de vie où les résidents peuvent maintenir ou développer une vie sociale satisfaisante.
+–
+
+–
+
+Hôpitaux
+– Les hôpitaux sont des établissements sanitaires qui exploitent des lits des types A, B et C, avec ou sans
+caractère universitaire. Les règlements relevant de la planification cantonale des établissements sanitaires
+(ci-après : la planification cantonale, art. 18ss) précisent leurs missions.
+Etablissements médico-sociaux (EMS)
+– Les établissements médico-sociaux sont des établissements sanitaires qui exploitent des lits de type C. Ils
+sont également des lieux de vie où les résidents peuvent maintenir ou développer une vie sociale
+satisfaisante.
 – Ils peuvent également fournir leurs prestations à des personnes non hébergées.
-– Dans la mesure où ils exploitent des divisions de lits de type C (divisions C), les hôpitaux sont, pour ces divisions,
-assimilés à des EMS au sens de la présente loi.
+– Dans la mesure où ils exploitent des divisions de lits de type C (divisions C), les hôpitaux sont, pour ces
+divisions, assimilés à des EMS au sens de la présente loi.
+
 Art. 3b
 Types de lits 4
 1
 Les types de lits sont les suivants :
-– Type A
-– Lits destinés à des personnes atteintes d'affections aiguës nécessitant la mise en oeuvre de mesures médicales
+–
+
+Type A
+– Lits destinés à des personnes atteintes d'affections aiguës nécessitant la mise en oeuvre de mesures
+médicales continues et intensives. Les moyens d'investigation, d'intervention et de traitement qui en
+découlent sont importants en termes d'équipement et de personnel.
+– Le séjour est en règle générale de courte durée.
 
 810.01
 
 L. établissements sanitaires d'intérêt public
 
-continues et intensives. Les moyens d'investigation, d'intervention et de traitement qui en découlent sont importants
-en termes d'équipement et de personnel.
-– Le séjour est en règle générale de courte durée.
-– Type B
-– Lits destinés à des personnes atteintes d'affections aiguës ou non stabilisées, nécessitant la mise en oeuvre de
-traitements médicaux, de mesures de réadaptation ou de soins palliatifs. Les moyens d'investigation et de traitement
-qui en découlent sont moins importants en termes d'équipement et de personnel que pour les lits A.
+–
+
+Type B
+– Lits destinés à des personnes atteintes d'affections aiguës ou non stabilisées, nécessitant la mise en oeuvre
+de traitements médicaux, de mesures de réadaptation ou de soins palliatifs. Les moyens d'investigation et
+de traitement qui en découlent sont moins importants en termes d'équipement et de personnel que pour les
+lits A.
 – Le séjour est en règle générale de moyenne durée.
-– Type C
-– Lits destinés à des personnes atteintes d'affections chroniques nécessitant des soins ainsi que des prestations
-destinées à pallier la perte de leur autonomie et, dans la mesure du possible, à la maintenir, voire à la récupérer.
+Type C
+– Lits destinés à des personnes atteintes d'affections chroniques nécessitant des soins ainsi que des
+prestations destinées à pallier la perte de leur autonomie et, dans la mesure du possible, à la maintenir,
+voire à la récupérer.
 – Le séjour peut être de courte ou de longue durée.
-– Les établissements médico-sociaux doivent assurer la qualité de la vie quotidienne aux pensionnaires hébergés pour
-une longue durée.
+– Les établissements médico-sociaux doivent assurer la qualité de la vie quotidienne aux pensionnaires
+hébergés pour une longue durée.
+
+–
 
 Art. 4
-Reconnaissance du caractère d'intérêt public 4, 6, 9, 13
+Reconnaissance du caractère d'intérêt public 4, 6, 9, 13, 14
 1
 Pour être reconnu d'intérêt public, un établissement sanitaire privé doit remplir cumulativement les conditions suivantes :
-a. être reconnu indispensable à la couverture des besoins de santé pour l'hébergement ou pour l'hospitalisation en division
-commune au sens de la loi fédérale sur l'assurance-maladie {A} ;
-b. accepter, pour l'hébergement ou pour l'hospitalisation en division commune, tout malade que son équipement et sa
-mission lui permettent de soigner ;
-c. se soumettre à la présente loi et à ses dispositions d'application, ainsi qu'aux autres dispositions légales qui lui sont
-applicables ;
-d. recourir à un prestataire de services informatiques agréé par le Département de la santé et de l'action sociale (ci-après :
-le département) pour la gestion de son système d'information;
-e. appliquer les dispositions d'une convention collective de travail de force obligatoire existante ou à défaut les exigences
-posées par le Conseil d'Etat en matière de conditions d'engagement et de travail selon l'article 4b ;
-f. appliquer les règles relatives à l'achat de biens et de services conformément à l'article 4c ;
-g. se soumettre aux limites fixées par le Conseil d'Etat pour la distribution du bénéfice selon l'article 4d.
-1bis
+a.
 
+être reconnu indispensable à la couverture des besoins de santé pour l'hébergement ou pour l'hospitalisation en
+division commune au sens de la loi fédérale sur l'assurance-maladie A ;
+b. accepter, pour l'hébergement ou pour l'hospitalisation en division commune, tout malade que son équipement et
+sa mission lui permettent de soigner ;
+c. se soumettre à la présente loi et aux règlements relevant de la planification cantonale et du financement,
+notamment à leurs exigences en matière de restructuration de l'offre hospitalière et d'hébergement, et de
+qualité ;
+d. recourir à un prestataire de services informatiques agréé par le Département de la santé et de l'action sociale
+(ci-après : le département) pour la gestion de son système d'information;
+e. appliquer les dispositions d'une convention collective de travail de force obligatoire existante ou à défaut les
+exigences posées par le Conseil d'Etat en matière de conditions d'engagement et de travail selon l'article 4b ;
+f. appliquer les règles relatives à l'achat de biens et de services conformément à l'article 4c ;
+g. se soumettre aux limites fixées par le Conseil d'Etat pour la distribution du bénéfice selon l'article 4d ;
+h. adhérer au réseau de soins régional conformément à la législation y relative.
+1bis
 S'il s'agit d'un EMS, il doit en outre remplir les conditions suivantes :
-a. se soumettre aux conventions tarifaires applicables aux prestations de soins et socio-hôtelières ou, à défaut, aux tarifs
-arrêtés par le Conseil d'Etat; les prestations socio-hôtelières sont fixées dans le standard officiel établi par le Conseil
-d'Etat, après consultation des associations faîtières, et qui constitue la base du tarif journalier;
-b. appliquer un contrat d'hébergement établi conformément à l'article 4e;
-c. respecter les dispositions édictées par le Conseil d'Etat B, après consultation des associations faîtières, sur les catégories
-et les prix maximaux de prestations supplémentaires à usage personnel non comprises dans le standard des prestations
-socio-hôtelières;
+a.
+
+se soumettre aux conventions tarifaires applicables aux prestations de soins et socio-hôtelières ou, à défaut, aux
+tarifs arrêtés par le Conseil d'Etat ; les prestations socio-hôtelières sont fixées dans le standard officiel établi par
+le Conseil d'Etat, après consultation des associations faîtières, et qui constitue la base du tarif journalier ;
+b. appliquer un contrat d'hébergement établi conformément à l'article 4e ;
+c. respecter les dispositions édictées par le Conseil d'Etat B, après consultation des associations faîtières, sur les
+catégories et les prix maximaux de prestations supplémentaires à usage personnel non comprises dans le
+standard des prestations socio-hôtelières ;
 d. créer une structure juridique indépendante pour la fourniture de prestations non couvertes par la présente loi
 conformément à l'article 4f.
 2
-
 La reconnaissance d'intérêt public fonde le droit de l'établissement à la contribution financière de l'Etat.
-
 3
 
 Le département décide du caractère d'intérêt public d'un établissement sanitaire.
@@ -149,7 +163,7 @@ La reconnaissance peut être accordée pour une durée limitée et assortie de c
 établissements sanitaires reconnus d'intérêt public est à disposition des tiers intéressés.
 5
 
-La procédure de reconnaissance d'intérêt public des établissements sanitaires s'applique par analogie aux réseaux de soins.
+…
 
 6
 
@@ -248,40 +262,49 @@ On entend par partenaires de l'Etat au sens de la présente loi (ci-après: «le
 
 Le Conseil d'Etat peut compléter la liste ci-dessus.
 
-Répartition des compétences : 6, 12
+Répartition des compétences : 6, 12, 14
 a) Etat
 1
 Pour atteindre le but défini à l'article premier, l'Etat exerce les compétences suivantes :
 Art. 6
 
-1. il finance les investissements des établissements sanitaires d'intérêt public dans les limites fixées aux articles 26 et
-suivants ;
-2. il finance la part des dépenses d'exploitation en division commune des hôpitaux d'intérêt public qui lui incombe en vertu
-de la LAMal {A}. Conformément à cette même loi, il prend en charge les dépenses de formation et de recherche ;
-3. il finance les dépenses d'investissement et d'exploitation des réseaux de soins, dans les limites des chiffres 1 et 2 ;
-4. il définit les modalités de sa participation financière aux établissements sanitaires d'intérêt public et aux réseaux de
-soins ;
-5. il passe des contrats de prestations avec les établissements sanitaires d'intérêt public et avec les réseaux de soins, qui
-définissent les objectifs à atteindre par ceux-ci et qui servent de base au calcul de sa participation financière ;
-6. il garantit la fourniture d'une information suffisante à la population ;
-7. il établit la planification cantonale sous la forme de règlements d'application de la présente loi et promulgue les listes
-des hôpitaux et des EMS, conformément à l'article 39 LAMal.
-2
+1.
+2.
+3.
+4.
+5.
+6.
+7.
 
-Dans l'exercice des compétences décrites ci-dessus, l'Etat accorde la priorité aux réseaux de soins.
+il finance les investissements des établissements sanitaires d'intérêt public dans les limites fixées aux
+articles 26 et suivants ;
+il finance la part des dépenses d'exploitation en division commune des hôpitaux d'intérêt public qui lui incombe
+en vertu de la LAMal A. Conformément à cette même loi, il prend en charge les dépenses de formation et de
+recherche ;
+...
+il définit les modalités de sa participation financière aux établissements sanitaires d'intérêt public ;
+il passe des contrats de prestations avec les établissements sanitaires d'intérêt public, qui définissent les
+objectifs à atteindre par ceux-ci et qui servent de base au calcul de sa participation financière ;
+il garantit la fourniture d'une information suffisante à la population ;
+il établit la planification cantonale sous la forme de règlements d'application de la présente loi et promulgue les
+listes des hôpitaux et des EMS, conformément à l'article 39 LAMal.
 
 810.01
 
 L. établissements sanitaires d'intérêt public
 
+2
+
+…
+
 3
 
 Il veille à ce que les structures de financement, en particulier la répartition entre sa participation et celle des assureurs,
 incitent à une prise en charge économique de la population.
-b) Etablissements sanitaires d'intérêt public et réseaux de soins 6
+b) Etablissements sanitaires d'intérêt public 6, 14
 Art. 6a
 1
-Les établissements sanitaires d'intérêt public et les réseaux de soins sont responsables de leur gestion.
+Les établissements sanitaires d'intérêt public sont responsables de leur gestion.
 2
 
 Ils doivent se conformer à la présente loi et aux règlements relevant de la planification cantonale et du financement.
@@ -290,21 +313,57 @@ Ils doivent se conformer à la présente loi et aux règlements relevant de la p
 
 La loi sur les Hospices cantonaux Aest réservée.
 
-Art. 6b 6, 13
+Art. 6b
+Informations statistiques 6, 13, 14
+1
+Tous les établissements sanitaires définis à l’article 3 doivent fournir au département les informations statistiques
+nécessaires à la définition de la politique sanitaire du canton, à l’information de la population et à la négociation et au
+contrôle des contrats de prestations.
 
 Chapitre II
-
-…
 
 Autorités et commissions: compétences
 
 Art. 7
-Le Grand Conseil 5, 6, 7, 9, 12
+Le Grand Conseil 5, 6, 7, 9, 12, 14
+1
+Le Grand Conseil se prononce sur la planification et le financement du réseau des établissements sanitaires d'intérêt
+public :
+1.
+en accordant, par voie de décret, les crédits d'ouvrage aux établissements sanitaires
+constituant une institution de droit public et aux établissements sanitaires
+cantonaux ;
+2.
+en décidant, par voie de décret, d'octroyer la garantie de l'Etat et les moyens
+nécessaires au financement des investissements des établissements sanitaires privés
+reconnus d'intérêt public, dans les limites que les articles 31, 34 et 35 de la loi sur
+les finances Aprévoient pour les crédits d'investissement, les crédits d'étude et les
+crédits additionnels ;
+2bis. en accordant, par voie de décret, les moyens nécessaires à la prise en charge des
+investissements périodiques et des investissements informatiques des hôpitaux
+privés reconnus d'intérêt public, conformément à l'article 26e ;
+3.
+en accordant, par la voie du budget ordinaire, les moyens destinés à financer les
+intérêts et amortissements des emprunts contractés par les établissements sanitaires
+privés reconnus d'intérêt public avant l'entrée en vigueur de la présente loi, sous
+réserve de conventions contraires ;
+4.
+en accordant, par la voie du budget ordinaire, les moyens destinés à financer la
+participation de l'Etat aux dépenses d'exploitation résultant de l'hospitalisation en
+division commune dans les hôpitaux d'intérêt public, ainsi qu'aux dépenses de
+formation et de recherche ;
+5.
+...
+6.
+...
+7.
+en accordant les moyens destinés au financement de programmes particuliers.
 2
-Les contrats de prestations passés avec les établissements sanitaires d'intérêt public et avec les réseaux de soins ainsi que
-les plans stratégiques de développement sont présentés au Grand Conseil à l'appui des demandes de subventions.
+
+Les contrats de prestations passés avec les établissements sanitaires d’intérêt public ainsi que les plans stratégiques de
+développement sont présentés au Grand Conseil à l’appui des demandes de subventions.
 Art. 8
-Le Conseil d'Etat 5, 6, 12
+Le Conseil d'Etat 5, 6, 12, 14
 1
 Le Conseil d'Etat, sur préavis du département :
 1.
@@ -318,25 +377,36 @@ public dans les autres cas que ceux prévus à l'article 7, alinéa 1, chiffre 2
 Il peut déléguer cette compétence en fonction de limites financières ou de
 la nature des investissements ;
 3.
-décide de l'octroi des moyens destinés au financement des réseaux de
-soins dans les autres cas que ceux prévus à l'article 7 chiffre 6 ;
+...
 4.
 promulgue les listes des hôpitaux et des EMS, conformément à
-l'article 39 LAMal {A} ;
+l'article 39 LAMal A ;
 5.
 fixe le budget global, au sens de l'article 27a.
 Art. 9
-Le département 6
+Le département 6, 14
 1
 Le département ou le département chargé de l'action sociale lorsqu'il s'agit d'établissements sanitaires relevant de sa
 compétence, si ces départements sont distincts :
-1. assure l'exécution de la présente loi et des règlements d'application qui en découlent et veille au respect de ces derniers,
-en particulier de ceux relevant de la planification cantonale et du financement ; il peut, à cet effet, ordonner des
-expertises financières des établissements sanitaires privés reconnus d'intérêt public ;
-2. exploite les établissements sanitaires cantonaux ;
-3. répartit le budget global entre les hôpitaux d'intérêt public et les réseaux de soins ;
-4. passe les contrats de prestations avec les établissements sanitaires d'intérêt public et les réseaux de soins ;
-5. prend les dispositions nécessaires pour assurer l'information de la population.
+1.
+
+assure l'exécution de la présente loi et des règlements d'application qui en découlent et veille au respect de ces
+derniers, en particulier de ceux relevant de la planification cantonale et du financement ; il peut, à cet effet,
+
+Établissements sanitaires en général
+
+2.
+3.
+4.
+5.
+
+810.01
+
+ordonner des expertises financières des établissements sanitaires privés reconnus d'intérêt public ;
+exploite les établissements sanitaires cantonaux ;
+répartit le budget global entre les hôpitaux d'intérêt public ;
+passe les contrats de prestations avec les établissements sanitaires d'intérêt public ;
+prend les dispositions nécessaires pour assurer l'information de la population.
 
 Art. 10
 Commission cantonale de politique sanitaire 6
@@ -349,9 +419,21 @@ Procédure de nomination 6, 11
 Les membres de la Commission de politique sanitaire sont nommés pour cinq ans par le Conseil d'Etat sur proposition du
 département qui consulte les partenaires de l'Etat pour la désignation de leurs représentants.
 Art. 12
-Composition 6
+Composition 6, 14
 1
 La Commission de politique sanitaire comprend :
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 –
 –
 –
@@ -363,36 +445,24 @@ le chef du département, président ;
 le secrétaire général du département, vice-président ;
 le médecin cantonal ;
 le chef du Service de la santé publique ;
-le chef du Service des assurances sociales et de l'hospitalisation ;
-un représentant supplémentaire de l'Etat, issu du département chargé de l'action sociale si celui-ci est distinct du
-département de la santé ;
-– un représentant du Service des hospices cantonaux ;
-– un représentant et un suppléant de la SVM ;
-– un représentant et un suppléant de la FVAM ;
-
-Établissements sanitaires en général
-
-810.01
-
-–
-–
-–
-–
-–
-–
-–
-–
-
-un représentant et un suppléant du GHRV ;
-un représentant et un suppléant de l'AVDEMS ;
-un représentant et un suppléant de l'OMSV ;
-un représentant et un suppléant de l'AVCP ;
-un représentant et un suppléant de l'ASI-VD ;
-un représentant de la Commission cantonale de mesures sanitaires d'urgence (CMSU) ;
+le chef du Service des assurances sociales et de l’hospitalisation ;
+un représentant supplémentaire de l’Etat, issu du département chargé de l’action sociale si celui-ci est
+distinct du département de la santé ;
+un représentant du Service des hospices cantonaux ;
+un représentant et un suppléant de la SVM ;
+un représentant et un suppléant de la FVAM ;
+un représentant et un suppléant de la GHRV ;
+un représentant et un suppléant de l’AVDEMS ;
+un représentant et un suppléant de l’OMSV ;
+un représentant et un suppléant de l’AVCP ;
+un représentant et un suppléant de l’ASI-VD ;
+un représentant de la Commission cantonale de mesures sanitaires d’urgence (CMSU) ;
 un représentant et un suppléant des associations de travailleurs ;
-un ou plusieurs représentants d'associations de consommateurs ou de patients désignés par le département au titre de
-l'article 5 ;
-– un ou deux membres choisis en dehors des milieux de la santé publique.
+un ou plusieurs représentants d’associations de consommateurs ou de patients désignés par le département
+au titre de l’article 5 ;
+un ou deux membres choisis en dehors des milieux de la santé publique ;
+un représentant et un suppléant de l’instance de coordination des réseaux de soins.
+
 2
 
 …
@@ -413,13 +483,13 @@ Art. 13
 Rôle de la commission de politique sanitaire 6
 1
 La Commission de politique sanitaire:
-1. collabore à l'élaboration de la politique de l'Etat en ce qui concerne les établissements sanitaires d'intérêt public et les
-réseaux de soins et, à la demande du département, à l'organisation sanitaire cantonale, sous réserve des attributions du
-Conseil de santé;
-2. préavise sur les projets de lois et règlements qui concernent la planification et le financement des investissements des
-établissements sanitaires d'intérêt public et des réseaux de soins;
-3. propose au département et, le cas échéant, au département dont relève l'action sociale, des directives concernant la
-construction et l'exploitation des établissements sanitaires d'intérêt public et des réseaux de soins.
+1. collabore à l'élaboration de la politique de l'Etat en ce qui concerne les établissements sanitaires d'intérêt public
+et les réseaux de soins et, à la demande du département, à l'organisation sanitaire cantonale, sous réserve des
+attributions du Conseil de santé;
+2. préavise sur les projets de lois et règlements qui concernent la planification et le financement des
+investissements des établissements sanitaires d'intérêt public et des réseaux de soins;
+3. propose au département et, le cas échéant, au département dont relève l'action sociale, des directives concernant
+la construction et l'exploitation des établissements sanitaires d'intérêt public et des réseaux de soins.
 2
 
 …
@@ -430,6 +500,11 @@ La Commission de politique sanitaire, ou les partenaires qui y sont représenté
 particulières liées à l'application de la présente loi, notamment en ce qui concerne la répartition des ressources consacrées à
 l'exploitation et à l'investissement des hôpitaux d'intérêt public et des réseaux de soins, ainsi que la préparation et la
 diffusion de l'information à la population.
+
+810.01
+
+L. établissements sanitaires d'intérêt public
+
 Art. 14 1
 
 …
@@ -463,10 +538,6 @@ possibilités de collaborations, notamment intercantonales et entre réseaux de 
 
 Elle est élaborée sous la forme de règlements d'application de la présente loi, conformément à l'article 22.
 
-810.01
-
-L. établissements sanitaires d'intérêt public
-
 Art. 19 6
 
 …
@@ -482,18 +553,21 @@ Art. 21 2, 6
 Art. 22
 Portée 6
 1
-Les règlements constituant la planification cantonale portent notamment sur:
-1. la carte des zones et des secteurs sanitaires et l'implantation des établissements sanitaires d'intérêt public;
-2. les différentes missions des établissements sanitaires d'intérêt public, compte tenu notamment de leur appartenance à un
-réseau de soins;
+Les règlements constituant la planification cantonale portent notamment sur :
+1.
+2.
+
+la carte des zones et des secteurs sanitaires et l'implantation des établissements sanitaires d'intérêt public ;
+les différentes missions des établissements sanitaires d'intérêt public, compte tenu notamment de leur
+appartenance à un réseau de soins ;
 3. ...
-4. les instructions relatives à l'information statistique nécessaire à la définition de la politique sanitaire du canton et à
-l'information de la population;
-5. la procédure de construction;
-6. les programmes d'économie et de restructuration du réseau des établissements sanitaires d'intérêt public;
-7. les modalités types des plans stratégiques de développement;
-8. les dispositions d'application relatives à l'admission sur les listes au sens de l'article 39 LAMal A;
-9. les exigences en matière de promotion et de contrôle de la qualité;
+4. les instructions relatives à l'information statistique nécessaire à la définition de la politique sanitaire du canton
+et à l'information de la population ;
+5. la procédure de construction ;
+6. les programmes d'économie et de restructuration du réseau des établissements sanitaires d'intérêt public ;
+7. les modalités types des plans stratégiques de développement ;
+8. les dispositions d'application relatives à l'admission sur les listes au sens de l'article 39 LAMal A ;
+9. les exigences en matière de promotion et de contrôle de la qualité ;
 10. les modalités d'encadrement de l'offre et des dépenses du secteur d'intérêt public.
 Art. 23
 Missions des hôpitaux d'intérêt public 6
@@ -520,21 +594,24 @@ SECTION I
 DISPOSITIONS GÉNÉRALES
 
 Art. 25
-Principes 6, 12, 13
+Principes 6, 12, 13, 14
 1
-L'Etat prend en charge les investissements des établissements sanitaires d'intérêt public et participe au financement des
-dépenses d'exploitation des hôpitaux d'intérêt public conformément aux dispositions de la LAMAL {A}et aux articles
-ci-après.
+L’Etat prend en charge les investissements des établissements sanitaires d’intérêt public et participe au financement des
+dépenses d’exploitation des hôpitaux d’intérêt public conformément aux dispositions de la LAMal A.
 1bis
 
-Il participe au financement des réseaux de soins en fonction des mêmes principes.
+…
 
 1ter
 
-Sa participation s'étend au financement des prestations dont un établissement sanitaire d'intérêt public ou un réseau de
-soins délègue la fourniture, avec l'accord du département, à un établissement sanitaire privé qui ne bénéficie pas de la
-reconnaissance d'intérêt public ; cette participation s'inscrit dans le cadre de l'exécution du contrat de prestations passé avec
-l'Etat.
+Sa participation s’étend au financement des prestations dont un établissement sanitaire d’intérêt public délègue la
+fourniture, avec l’accord du département, à un établissement sanitaire privé qui ne bénéficie pas de la reconnaissance
+d’intérêt public ; cette participation s’inscrit dans le cadre de l’exécution du contrat de prestations passé avec l’Etat.
+
+Établissements sanitaires en général
+
+810.01
+
 2
 
 L'Etat subordonne sa participation financière à l'application des dispositions de la présente loi et des règlements relevant
@@ -548,57 +625,35 @@ bâtiment et des conditions d'exploitation.
 La participation financière versée par l'Etat est en principe acquise aux établissements sanitaires d'intérêt public et aux
 réseaux de soins. L'article 32f est réservé.
 Art. 25a
-Modalités 6
+Modalités 6, 14
 1
-Les modalités de la participation financière de l'Etat sont définies par des règlements d'application de la présente loi. Elles
-sont précisées par un contrat de prestations.
+Les modalités de la participation financière de l’Etat sont définies par des règlements d’application de la présente loi.
+Elles sont précisées par un contrat de prestations.
 2
 
-Les règlements mentionnés à l'alinéa 1er portent sur :
+Les règlements mentionnés à l'alinéa 1 portent sur :
+1.
+2.
 
-1. les règles de financement, y compris les mesures incitatives visant à encourager la constitution de réseaux de soins ;
-2. les règles de comptabilité, y compris celles relatives à la production des pièces comptables nécessaires à la
-compréhension de la gestion et à la justification de l'utilisation des subventions et des aides individuelles de l'Etat, ainsi
-que les règles relatives au contrôle de l'utilisation de ces subventions, en particulier les modalités des expertises
-financières ordonnées par l'Etat ;
+3.
+4.
 
-Établissements sanitaires en général
+Art. 25b 14
 
-810.01
-
-3. les modalités types des contrats de prestations ;
-4. les instructions relatives à l'information statistique nécessaire à la négociation et au contrôle des contrats de prestations.
-
-Art. 25b
+les règles de financement ;
+les règles de comptabilité, y compris celles relatives à la production des pièces comptables nécessaires à la
+compréhension de la gestion et à la justification de l'utilisation des subventions et des aides individuelles de
+l'Etat, ainsi que les règles relatives au contrôle de l'utilisation de ces subventions, en particulier les modalités
+des expertises financières ordonnées par l'Etat ;
+les modalités types des contrats de prestations ;
+les instructions relatives à l'information statistique nécessaire à la négociation et au contrôle des contrats de
+prestations.
 
 …
 
-Art. 25c
-Fonds d'innovation et d'appui à la constitution des réseaux de soins 6
-1
-Il est créé un Fonds d'innovation et d'appui à la constitution des réseaux de soins (ci-après: le Fonds).
-2
-
-Ce Fonds a pour but de soutenir:
-– la constitution de réseaux de soins;
-– la rationalisation des équipements au niveau d'une région;
-– le développement de nouvelles formes de prise en charge mieux adaptées aux besoins de la population et plus
-économiques;
-– l'expérimentation de nouveaux mécanismes de financement;
-– la préparation et la diffusion de l'information à la population;
-– l'information et la formation des professionnels de la santé et des responsables d'établissements sanitaires.
-Art. 25d
-Alimentation du Fonds 6
-1
-Le Fonds est alimenté par les ressources accordées par le Grand Conseil au titre de l'article 7 chiffre 5.
-2
-
-Les montants nécessaires à cet effet sont en principe compensés par une diminution des montants des subventions
-destinées aux établissements sanitaires reconnus d'intérêt public.
-Art. 25e
-Modalités particulières 6
-1
-Les modalités d'alimentation, d'accès et de fonctionnement du Fonds sont définies par le Conseil d'Etat.
+Art. 25c 6, 14 …
+Art. 25d 6, 14 …
+Art. 25e 6, 14 …
 
 SECTION II
 
@@ -641,22 +696,22 @@ Art. 26e
 Investissements périodiques des hôpitaux privés reconnus d'intérêt public 7, 9
 1
 Les dépenses supportées par l'Etat au titre de la prise en charge des investissements périodiques et des investissements
-informatiques des hôpitaux priv¿s reconnus d'intérêt public sont considérées comme des dépenses d'investissement au sens
+informatiques des hôpitaux privés reconnus d'intérêt public sont considérées comme des dépenses d'investissement au sens
 de l'article 24 de la loi sur les finances A. Elles sont inscrites au budget d'investissement.
 2
 
 Constituent des investissements périodiques les investissements annuels d'un montant par objet compris entre Fr. 15'000.et Fr. 1'000'000.- et qui portent sur des objets techniques (non médicaux) et médico-techniques nécessaires pour assurer la
 continuité et la sécurité des soins et la poursuite des activités des hôpitaux dans le cadre de leur mission.
-3
-
-Le Conseil d'Etat peut prévoir des exceptions au régime qui précède pour les investissements périodiques et des
-investissements informatiques des hôpitaux privés reconnus d'intérêt public au bénéfice d'une convention avec les Hospices
-cantonaux.
 
 810.01
 
 L. établissements sanitaires d'intérêt public
 
+3
+
+Le Conseil d'Etat peut prévoir des exceptions au régime qui précède pour les investissements périodiques et des
+investissements informatiques des hôpitaux privés reconnus d'intérêt public au bénéfice d'une convention avec les Hospices
+cantonaux.
 Art. 26f
 Charges d'entretien et mobilières des EMS 12
 1
@@ -685,8 +740,8 @@ subordonnée aux conditions suivantes:
 1. les caisses-maladie doivent participer financièrement aux dépenses d'exploitation conjointement avec l'Etat; la
 participation respective des deux partenaires est réglée entre eux;
 2. le budget résultant de la convention est fixé, d'une part, sur la base des possibilités financières de l'Etat, des
-caisses-maladie, de la participation financière éventuelle des patients et, d'autre part, sur l'évaluation des besoins des
-établissements sanitaires d'intérêt public.
+caisses-maladie, de la participation financière éventuelle des patients et, d'autre part, sur l'évaluation des
+besoins des établissements sanitaires d'intérêt public.
 Art. 29
 Règles budgétaires
 1
@@ -715,37 +770,38 @@ b. couvrir des charges exceptionnelles d'exploitation non comprises dans les tar
 2
 Ces montants sont inscrits au budget de fonctionnement du département.
 Art. 30
-Responsabilité 6
+Responsabilité 6, 14
 1
-Les hôpitaux d'intérêt public sont responsables de leur gestion et doivent s'en tenir aux ressources attribuées pour
-l'hospitalisation en division commune et les tâches particulières. Un bénéfice d'exploitation est acquis à l'établissement ; un
-déficit engage sa seule responsabilité.
+Les hôpitaux d’intérêt public sont responsables de leur gestion et doivent s’en tenir aux ressources attribuées pour
+l’hospitalisation en division commune et les tâches particulières. Un bénéfice d’exploitation est acquis à l’établissement ;
+un déficit engage sa seule responsabilité.
 2
 
-L'alinéa 1er s'applique par analogie aux réseaux de soins.
+…
 
 3
 
 L'article 25b et la loi sur les Hospices cantonaux Asont réservés.
 
 Art. 31
-Dons, legs, autres recettes 6
+Dons, legs, autres recettes 6, 14
 1
 Les dons, legs et autres recettes (ventes, collectes, tombolas, loteries, etc.) sont acquis aux établissements sanitaires privés
-reconnus d'intérêt public. La direction de l'établissement en dispose librement.
+reconnus d’intérêt public. La direction de l’établissement en dispose librement.
 2
 
 L'utilisation des bénéfices et des recettes mentionnés ci-dessus ne doit cependant pas modifier les missions de
 l'établissement ni provoquer une augmentation des coûts d'exploitation et d'investissement.
-3
-
-Les alinéas 1er et 2 s'appliquent par analogie aux réseaux de soins.
 
 Établissements sanitaires en général
 
-Art. 32 6
-
 810.01
+
+3
+
+…
+
+Art. 32 6
 
 …
 
@@ -802,12 +858,18 @@ Mise sous administration provisoire 13
 Le département peut désigner une administration provisoire chargée de gérer l'établissement sanitaire d'intérêt public ou le
 réseau de soins en lieu et place des organes dirigeants statutaires lorsque les manquements à la présente loi ou à ses
 dispositions d'application ou encore à d'autres dispositions légales auxquelles il est soumis :
-– mettent en péril la sécurité et la santé des patients, des r¿sidents ou du personnel,
-– menacent la qualité des prestations fournies,
-– mettent en danger la situation financière de l'établissement ou du réseau de soins,
-– conduisent à ce que tout ou partie des montants encaissés, cas échéant auprès des résidents, soient détournés de leur
-affectation conforme.
+–
+–
+–
+–
+
 2
+
+mettent en péril la sécurité et la santé des patients, des résidents ou du personnel,
+menacent la qualité des prestations fournies,
+mettent en danger la situation financière de l'établissement ou du réseau de soins,
+conduisent à ce que tout ou partie des montants encaissés, cas échéant auprès des résidents, soient détournés de
+leur affectation conforme.
 
 Le Conseil d'Etat fixe la procédure applicable.
 
@@ -826,14 +888,19 @@ Sanction financière et obligation de restitution 13
 1
 Le département peut exiger la restitution de tout ou partie de la participation financière accordée à un établissement
 sanitaire d'intérêt public ou à un réseau de soins dans les cas suivants :
-1. inobservation de la présente loi ou de ses dispositions d'application ou encore d'autres dispositions légales auxquelles il
-est soumis;
+1. inobservation de la présente loi ou de ses dispositions d'application ou encore d'autres dispositions légales
+auxquelles il est soumis;
 2. retrait de la reconnaissance d'intérêt public ou renonciation à celle-ci.
 2
 
 Dans les cas particulièrement graves de violation de la loi, de ses dispositions d'application ou d'autres dispositions légales
 auxquelles l'établissement sanitaire d'intérêt public ou le réseau de soins est soumis, le département peut suspendre tout ou
 partie du versement de sa participation financière.
+
+810.01
+
+L. établissements sanitaires d'intérêt public
+
 3
 
 Le montant et les modalités de la suspension ou de la restitution font l'objet d'une décision prise par le département. La
@@ -843,21 +910,19 @@ dettes et la faillite A.
 
 La loi sur les Hospices cantonaux Best réservée.
 
-810.01
-
-L. établissements sanitaires d'intérêt public
-
 Chapitre V
 
 Dispositions finales
 
-Art. 33 6
+6
 
 …
 
 Art. 34 3
 
 …
+
+Art. 33
 
 Art. 35
 Rétribution 1, 6
@@ -884,62 +949,45 @@ Exécution et entrée en vigueur
 1
 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2,
 de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
-Entrée en vigueur: 06.02.1979.
+Entrée en vigueur : 06.02.1979.
 
-Historique des modifications (LPFES)
+Tableau des modifications ( LPFES )
 
 810.01
 
 en vigueur
-Etat au 01.04.2007
+Etat au 01.01.2008
 
-lien vers arborescence systématique
-actes liés
-
-Loi sur la planification et le financement des établissements sanitaires d'intérêt
-public et des réseaux de soins (LPFES)
-lien vers acte en vigueur
-
+Loi sur la planification et le financement des établissements
+sanitaires d'intérêt public (LPFES)
 du 05.12.1978
 
 (RA/FAO 1978 371)
 
-(RA/FAO 1978 371)
-
-Entrée en vigueur le 06.02.1979
-
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 28.11.1978 am 607
 
-28.11.1978 pm 687, 29.11.1978 am 729, 755
+1er débat :
+28.11.1978 pm 687,
+29.11.1978 am 729, 755
 
-05.12.1978 am 1198, pm 1210, 1216, 1218
+2ème débat :
+05.12.1978 am 1198, pm
+1210, 1216, 1218
 
 810.01-01
 
-modif. en bloc le 17.11.1986
-
-(RA/FAO 1986 406)
-
-ev le 20.01.1987
+modif. en
 
 (RA/FAO 1986 406)
 
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 11.11.1986 pm 109
 
+1er débat :
 11.11.1986 pm 133
 
+2ème débat :
 17.11.1986 pm 327
 
 Art.
@@ -949,40 +997,40 @@ Art.
 17
 35
 
+En vigueur le
+
+Etat
 Abrogation
 Abrogation
 Abrogation
 Abrogation
 Modification
 
-810.01-02
+ev le 06.02.1979
+
+(RA/FAO 1978 371)
+
+ev le 20.01.1987
+
+(RA/FAO 1986 406)
+
+bloc le 17.11.1986
 
 Alinéa(s)
 
-modif. en bloc le 11.09.1989
-
-historique article
-historique article
-historique article
-historique article
-historique article
-
 (RA/FAO 1989 337)
 
-ev le 01.12.1989
+810.01-02
 
-(RA/FAO 1989 337)
+modif. en
 
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 06.09.1989 pm 1431
 
+1er débat :
 06.09.1989 pm 1475, 1485
 
+2ème débat :
 11.09.1989 pm 1525, 1530
 
 Art.
@@ -993,272 +1041,203 @@ Art.
 26b
 26a
 
-810.01-03
+En vigueur le
+
+Etat
+Modification
+Modification
+Introduction
+Introduction
+Introduction
+Introduction
+
+historique
+historique
+historique
+historique
+historique
+
+ev le 01.12.1989
+
+(RA/FAO 1989 337)
+
+bloc le 11.09.1989
 
 Alinéa(s)
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-Modification
-Modification
-Introduction
-Introduction
-Introduction
-Introduction
 
 (RA/FAO 1991 93)
 
-modif. en bloc le 27.02.1991
+810.01-03
 
-ev le 01.07.1991
-
-(RA/FAO 1991 93)
+modif. en
 
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 20.02.1991 am 1898, 1927
 
+1er débat :
 20.02.1991 am 1944
 
+2ème débat :
 27.02.1991 pm 2311
 
 Art.
 34
 
-810.01-04
+En vigueur le
 
-Alinéa(s)
+Etat
 Abrogation
 
-modif. en bloc le 11.12.1991
+historique
+historique
+historique
+historique
+historique
+historique
+
+ev le 01.07.1991
+
+(RA/FAO 1991 93)
+
+bloc le 27.02.1991
+
+Alinéa(s)
 
 (RA/FAO 1991 688)
 
-historique article
+810.01-04
 
-ev le 01.01.1992
-
-(RA/FAO 1991 688)
+modif. en
 
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 18.11.1991 pm 320
 
+1er débat :
 18.11.1991 pm 467, 477
 
-11.12.1991 am 1714, 1723, 1724
+2ème débat :
+11.12.1991 am 1714, 1723,
+1724
 
 Art.
 2
-
-Alinéa(s)
-2
-
-Abrogation
-
-historique article
-
 3a
 3b
 4
 26
 27
 
+En vigueur le
+
+Etat
+Abrogation
 Introduction
 Introduction
 Modification
 Modification
 Abrogation
 
-2
+historique
+
+ev le 01.01.1992
+
+(RA/FAO 1991 688)
+
+bloc le 11.12.1991
 
 810.01-05
 
-modif. en bloc le 23.09.1997
+Alinéa(s)
+2
+
+2
+
+modif. en
+bloc le 23.09.1997
 
 (RA/FAO 1997 466)
 
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
 
 ev le 21.11.1997
 
 (RA/FAO 1997 466)
 
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 09.09.1997 pm 2100
 
+1er débat :
 09.09.1997 pm 2233
 
+2ème débat :
 23.09.1997 pm 3425, 3426
-
-Modification
-Modification
-Modification
-
-historique article
-historique article
-historique article
 
 Art.
 7
 8
 26
 
+En vigueur le
+
+Etat
+Modification
+Modification
+Modification
+
 Alinéa(s)
 1 ch.2
 1 ch.2bis
 
+(RA/FAO 1997 635)
+
+historique
+historique
+historique
+
 810.01-06
 
-modif. en bloc le 10.11.1997
-
-(RA/FAO 1997 635)
+modif. en
 
 ev le 01.04.1998
 
-(RA/FAO 1997 635)
-
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 27.10.1997 pm 3833
 
-28.10.1997 am 3979, pm 3990, 3997
+1er débat :
+28.10.1997 am 3979,
+pm 3990, 3997
 
+2ème débat :
 10.11.1997 pm 4890, 4892, 4901
 
-Art. Alinéa(s)
+Art.
 1
 2a
 3
-3a 1,2
-1,2
+3a
 4
 4a
-3-5
 4
-1
 5
-2
 5
-1 ch.1-3
 6
 6a
 6b
-1 ch.4-7,2,3
 6
-1 ch.3
 7
-1 ch.4-7,2
 7
-1 ch.1, ch. 3
 8
-1 ch.4, ch.5
 8
-1 ch.1
 9
-1 ch.3-5
 9
 10
 11
-12 2, 3
-
-Modification
-Introduction
-Modification
-Modification
-Modification
-Introduction
-Introduction
-Modification
-Introduction
-Modification
-Introduction
-Introduction
-Introduction
-Modification
-Introduction
-Modification
-Introduction
-Modification
-Introduction
-Modification
-Modification
-Abrogation
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-Modification
-Modification
-Abrogation
-Introduction
-Modification
-Introduction
-Abrogation
-Abrogation
-Abrogation
-Modification
-Abrogation
-Introduction
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
+12
 12
 13
 13
@@ -1269,9 +1248,84 @@ historique article
 20
 21
 22
-22
-22
 
+En vigueur le
+
+Etat
+Modification
+Introduction
+Modification
+Modification
+Modification
+Introduction
+Introduction
+Modification
+Introduction
+Modification
+Introduction
+Introduction
+Introduction
+Modification
+Introduction
+Modification
+Introduction
+Modification
+Introduction
+Modification
+Modification
+Abrogation
+Modification
+Modification
+Abrogation
+Introduction
+Modification
+Introduction
+Abrogation
+Abrogation
+Abrogation
+Modification
+
+(RA/FAO 1997 635)
+
+bloc le 10.11.1997
+
+22
+22
+23
+24
+25
+25a
+25b
+25c
+25d
+25e
+25
+26
+26a
+26b
+26c
+26d
+26
+27
+
+Alinéa(s)
+
+1,2
+1,2
+3-5
+1
+2
+1 ch.1-3
+
+1 ch.4-7,2,3
+1 ch.3
+1 ch.4-7,2
+1 ch.1, ch. 3
+1 ch.4, ch.5
+1 ch.1
+1 ch.3-5
+
+2, 3
 1
 1
 2
@@ -1279,10 +1333,22 @@ historique article
 1,2
 3
 
-1, ch.1,ch.2,ch.4-6
+1,
+ch.1,ch.2,ch.46
 1, ch.3
 1 ch.7-10
 
+1,2
+
+3
+2,4
+1
+
+5
+Inconnue
+
+Abrogation
+Introduction
 Modification
 Abrogation
 Modification
@@ -1298,140 +1364,176 @@ Modification
 Modification
 Modification
 Introduction
-Modification
-Introduction
-Abrogation
-Modification
-Introduction
-Modification
-Introduction
-Modification
-Introduction
-Abrogation
-Abrogation
 Modification
 
-23
-24
-25 1,2
-25a
-25b
-25c
-25d
-25e
-25 3
-26 2,4
-26a 1
-26b
-26c
-26d
-26 5
-27
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+Cet article n'a pas fait l'objet historique
+d'entrée en vigueur
+
 27a
+
+Inconnue
+
+Introduction
+
 28
+
+Inconnue
+
+Abrogation
+
 29
+
+Inconnue
+
+Modification
+
 29a
-30 1
-30 2,3
-31 1,2
-31 3
+
+Inconnue
+
+Introduction
+
+30
+30
+31
+31
 32
 33
 35
 
+1
+2,3
+1,2
+3
+
 810.01-07
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+Cet article n'a pas fait l'objet
+d'entrée en vigueur
+Cet article n'a pas fait l'objet
+d'entrée en vigueur
+Cet article n'a pas fait l'objet
+d'entrée en vigueur
+Cet article n'a pas fait l'objet
+d'entrée en vigueur
 
-Cet article n'a pas fait l'objet d'entrée en vigueur
-Cet article n'a pas fait l'objet d'entrée en vigueur
-Cet article n'a pas fait l'objet d'entrée en vigueur
-Cet article n'a pas fait l'objet d'entrée en vigueur
-Cet article n'a pas fait l'objet d'entrée en vigueur
+Modification
+Introduction
+Modification
+Introduction
+Abrogation
+Abrogation
+Modification
 
-modif. en bloc le 17.12.2002
+modif. en
 
 (RA/FAO 2002 699)
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 ev le 01.01.2003
 
 (RA/FAO 2002 699)
 
+bloc le 17.12.2002
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 03.10.2002 pm 4875
 
+1er débat :
 03.12.2002 pm 4892
 
+2ème débat :
 17.12.2002 pm 5661, 5662
-
-Introduction
-Introduction
-Introduction
-
-historique article
-historique article
-historique article
 
 Art.
 7
 26
 26e
 
+En vigueur le
+
+Etat
+Introduction
+Introduction
+Introduction
+
 Alinéa(s)
 1 ch.2bis
 2
 
+(RA/FAO 2003 97)
+
 810.01-08
 
-modif. en bloc le 11.02.2003
-
-(RA/FAO 2003 97)
-
-ev le 01.01.2004
-
-(RA/FAO 2003 97)
+modif. en
 
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 04.02.2003 pm 6535
 
+1er débat :
 04.02.2003 pm 7002
 
+2ème débat :
 11.02.2003 am 7060
 
 Art.
@@ -1442,10 +1544,9 @@ Art.
 26d
 35a
 
-Alinéa(s)
+En vigueur le
 
-810.01-09
-
+Etat
 Modification
 Abrogation
 Abrogation
@@ -1453,38 +1554,43 @@ Abrogation
 Abrogation
 Introduction
 
-modif. en bloc le 16.12.2003
+historique
+historique
+historique
 
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
+ev le 01.01.2004
+
+(RA/FAO 2003 97)
+
+bloc le 11.02.2003
+
+Alinéa(s)
+
+810.01-09
+
+modif. en
 
 (RA/FAO 2003 869)
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
 
 ev le 01.01.2004
 
 (RA/FAO 2003 869)
 
+bloc le 16.12.2003
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 02.12.2003 pm 5294
 
+1er débat :
 02.12.2003 pm 5356, 5367
 
+2ème débat :
 16.12.2003 pm 6098, 6106
 
 Art.
@@ -1492,6 +1598,14 @@ Art.
 4
 7
 26e
+
+En vigueur le
+
+Etat
+Modification
+Introduction
+Modification
+Modification
 
 Alinéa(s)
 1,3
@@ -1501,72 +1615,79 @@ Alinéa(s)
 
 810.01-10
 
-lien vers article
-lien vers article
-lien vers article
-lien vers article
+le 07.12.2004
 
-Modification
-Introduction
-Modification
-Modification
-
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
 
 (RA/FAO 2004 916)
 
-caduc le 07.12.2004
-
-(RA/FAO )
-
-En raison du rejet en votation populaire de la loi du 7.12.2004 sur les établissements médico-sociaux reconnus d'intérêt public
-(810.31.0) le 17.04.2005, cette modification est caduque.
-
+En raison du rejet en votation populaire de la loi du 7.12.2004 sur les établissements médico-sociaux reconnus d'intérêt public (810.31.0) le
+17.04.2005, cette modification est caduque.
 Art.
+Alinéa(s)
+En vigueur le
+Etat
+3
+30.11.0002
+Introduction
+Modification caduque
+historique
 1
 
-Alinéa(s)
-3
-
 810.01-11
-lien vers version 11
 
-Introduction
-
-historique article
-
-Modification caduque
+modif. en
 
 (RA/FAO 21.04.2006)
-
-modif. en bloc le 21.03.2006
 
 ev le 01.07.2006
 
 (RA/FAO 01.07.2006)
 
+bloc le 21.03.2006
 EMPL :
+07.03.2006 pm 8432
 
 1er débat :
+07.03.2006 pm 8432
 
 2ème débat :
-
-07.03.2006 pm 8432
-
-07.03.2006 pm 8432
-
 21.03.2006 pm 9271
 
 Art.
 11
 
+En vigueur le
+
+Etat
+Modification
+
 Alinéa(s)
 
+historique
+
 810.01-12
-lien vers version 12
+
+modif. en
+
+(RA/FAO 24.11.2006)
+
+ev le 01.01.2007
+
+(RA/FAO 24.04.2007)
+
+bloc le 14.11.2006
+EMPL :
+07.11.2006 pm 4997
+
+1er débat :
+07.11.2006 pm 4997, 5073
+
+2ème débat :
+14.11.2006 pm 5392
 
 Art.
 6
@@ -1577,12 +1698,9 @@ Art.
 26
 26f
 
-lien vers article
+En vigueur le
 
-modif. en bloc le 14.11.2006
-
-(RA/FAO 24.11.2006)
-
+Etat
 Modification
 Modification
 Introduction
@@ -1590,14 +1708,6 @@ Modification
 Introduction
 Modification
 Introduction
-
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
 
 Alinéa(s)
 1 ch.1
@@ -1608,7 +1718,20 @@ Alinéa(s)
 1
 
 810.01-13
-lien vers version 13
+
+intr. diff. le 21.11.2006
+
+(RA/FAO 08.12.2006)
+
+EMPL :
+07.11.2006 pm 5094
+
+1er débat :
+07.11.2006 pm 5094, 5137,
+14.11.2006 pm 5374
+
+2ème débat :
+21.11.2006 pm 5522
 
 Art.
 C4BIS
@@ -1627,95 +1750,6 @@ C4BIS, S2
 6b
 25
 25b
-
-Modification
-
-intr. diff. le 21.11.2006
-
-(RA/FAO 08.12.2006)
-
-historique article
-
-ev le 01.01.2007
-
-(RA/FAO 24.04.2007)
-lien vers texte FAO
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-ev le 01.04.2007
-
-(RA/FAO 24.04.2007)
-lien vers texte FAO
-
-Alinéa(s)
-
-3
-1
-1,6
-
-1bis
-1-3
-
-Introduction
-Introduction
-Introduction
-Modification
-Introduction
-Modification
-Abrogation
-Introduction
-
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-
-historique article
-historique article
-historique article
-historique article
-historique article
-
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Abrogation
-Modification
-Abrogation
-
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-4
-
 25
 29b
 32a
@@ -1725,8 +1759,59 @@ historique article
 32e
 32f
 
+En vigueur le
+
+Etat
+Introduction
+Introduction
+Introduction
+Modification
+Introduction
+Modification
+Abrogation
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Abrogation
+Modification
+Abrogation
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+
+Alinéa(s)
+
+3
+1
+1,6
+
+1bis
+1-3
+4
+
+(RA/FAO 09.02.2007)
+
 810.01-14
-lien vers version 14
+
+modif. en
+
+EMPL :
+16.01 2007 pm 7615
+
+1er débat :
+16.01 2007 pm 7615,
+23.01.2007 am 7776
+
+2ème débat :
+30.01.2007 pm 8052
 
 Art.
 Titre
@@ -1744,56 +1829,71 @@ Titre
 9
 12
 25
-25a
-25b
-25c
-25d
-25e
-25
-30
-30
-31
-31
 
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
+En vigueur le
 
-modif. en bloc le 30.01.2007
+Etat
+Modification
+Abrogation
+Modification
+Introduction
+Abrogation
+Abrogation
+Modification
+Modification
+Modification
+Abrogation
+Modification
+Abrogation
+Modification
+Modification
+Modification
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
+ev le 01.04.2007
 
 FAO 26.10.2007
 FAO 26.10.2007
-
-(RA/FAO 09.02.2007)
-lien vers texte FAO
-
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
 
 ev le 01.01.2008
 
+(RA/FAO 24.04.2007)
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
 (RA/FAO 12.06.2007)
-lien vers texte FAO
+
+bloc le 30.01.2007
 
 Alinéa(s)
 
@@ -1810,8 +1910,49 @@ t,1
 1 ch.3-4
 1
 1,1ter
+
+Actes liés
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
+25a
+25b
+25c
+25d
+25e
+25
+30
+30
+31
+31
+
 1, 2 ch.1
 3
+
+Modification
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Modification
+Abrogation
+Modification
+Abrogation
 
 1bis
 1
@@ -1819,85 +1960,89 @@ t,1
 1
 3
 
+810.01-15
+
+modif. en
+
+(RA/FAO 14/17.06.2011)
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
+ev le 01.10.2011
+
+(RA/FAO 27.09.2011)
+
+bloc le 17.05.2011
+Actes liés
+Art.
+3
+3a
+3a
+4
+4g
+7
+8
+8
+23a
+26g
+26h
+26i
+26j
+29b
+
+Alinéa(s)
+3
+1
+2
+1bis e
+1 ch.2,ch.3
+1 ch.2bis
+1
+ch.2ter,ch.6,2
+
+En vigueur le
+
+Etat
 Modification
-Abrogation
 Modification
 Introduction
-Abrogation
-Abrogation
+Introduction
+Introduction
 Modification
 Modification
-Modification
-Abrogation
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Abrogation
+Introduction
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
 Abrogation
 
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-Abrogation
-Abrogation
-Modification
-Abrogation
-Modification
-Abrogation
-
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
 
 810.01
 
@@ -1908,96 +2053,70 @@ en vigueur
 lien vers acte en vigueur
 
 Loi sur la planification et le financement des établissements sanitaires d'intérêt
-public et des réseaux de soins (LPFES)
+public (LPFES)
 du 05.12.1978
 Art. 2
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
 
 Art. 4
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+Comm. B : Règlement du 08.10.2008 précisant les conditions à remplir par les établissements sanitaires
+privés pour être reconnus d'intérêt public au sens de la loi du 05.12.1978 sur la planiﬁcation et le
+finacement des établissements sanitaires d'intérêt public ( RSV 810.01.3)
 
-Art. 4c
-
-lien vers article
-
-Comm. A :
+Art. 4c lien vers article
+Comm. A : Voir la section RSV 726
 
 Art. 6
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 
-Art. 6a
-
-lien vers article
-
-Comm. A :
+Art. 6a lien vers article
+Comm. A : Loi du 16.11.1993 sur les Hospices cantonaux ( RSV 810.11)
 
 Art. 7
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 20.09.2005 sur les finances ( RSV 610.11)
 
 Art. 8
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 
-Art. 10
+Art. 10 lien vers article
+Comm. A : Loi du 11.02.1970 sur l'organisation du Conseil d’Etat ( RSV 172.115)
 
-lien vers article
+Art. 22 lien vers article
+Comm. A : Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 
-Comm. A :
+Art. 25 lien vers article
+Comm. A : Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 
-Art. 22
+Art. 26e lien vers article
 
-lien vers article
+Comm. A : Loi du 20.09.2005 sur les finances ( RSV 610.11)
 
-Comm. A :
+Art. 30 lien vers article
+Comm. A : Loi du 16.11.1993 sur les Hospices cantonaux ( RSV 810.11)
 
-Art. 25
+Art. 32a lien vers article
+Comm. A : Règlement du 07.10.1998 sur le Fonds d'innovation et d'appui à la constitution des réseaux de
+soins ( RSV 810.01.5). Abrogé le 01.01.2008
 
-lien vers article
+Art. 32f lien vers article
+Comm. A : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+Comm. B : Loi du 16.11.1993 sur les Hospices cantonaux ( RSV 810.11)
 
-Comm. A :
-
-Art. 26e
-
-lien vers article
-
-Comm. A :
-
-Art. 30
-
-lien vers article
-
-Comm. A :
-
-Art. 32a
-
-lien vers article
-
-Comm. A :
-
-Art. 32f
-
-lien vers article
-
-Comm. A :
-Comm. B :
-
-Art. 35
-
-lien vers article
-
-Comm. A :
+Art. 35 lien vers article
+Comm. A : Loi du 11.02.1970 sur l'organisation du Conseil d’Etat ( RSV 172.115)
