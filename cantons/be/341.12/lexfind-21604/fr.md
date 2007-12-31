@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "341.12"
 title: "Verordnung über den Vollzug von Freiheitsstrafen in der Form des Electronic Monitoring"
 lang: "fr"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/119201/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/119208/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21604"
 format: "pdf"
 ---
@@ -17,20 +17,16 @@ concernant l'exécution de peines privatives de liberté sous forme des
 arrêts domiciliaires sous surveillance électronique
 (Ordonnance sur les arrêts domiciliaires, OAD)
 Le Conseil-exécutif du canton de Berne,
-vu l'article 397bis, alinéa 4 du Code pénal suisse du 21 décembre 1937 [RS 311.0] et l'article 68 de la loi
-du 6 octobre 1940 sur l'introduction du Code pénal suisse [RSB 311.1],
-sur proposition de la Direction de la police et des affaires militaires, [Préambule selon teneur du 18. 12. 2002]
+vu l’article 387, alinéa 4, lettre a du Code pénal suisse du 21 décembre 1937 (CP) [RS 311.0] et l’article 91
+de la loi du 25 juin 2003 sur l’exécution des peines et mesures (LEPM) [RSB 341.1], [Teneur du 16. 4. 2008]
 arrête:
-Art. 1 [Teneur du 30. 11. 2005]
+Art. 1 [Teneur du 16. 4. 2008]
 Base [Teneur du 18. 12. 2002]
-Il est possible d'exécuter des peines privatives de liberté selon le régime particulier des arrêts
-domiciliaires sous surveillance électronique dans le cadre de l'autorisation donnée le 31 août 2005 [FF
-2005, pp. 5435 s.] par le Conseil fédéral.
+Les peines privatives de liberté peuvent être exécutées sous forme d’arrêts domiciliaires sous surveillance
+électronique dans le cadre de l’autorisation donnée le 14 décembre 2007 par le Conseil fédéral.
 Art. 2
 Champ d'application
-1 Les arrêts domiciliaires sous surveillance électronique peuvent être adoptés au lieu [Teneur du 30. 11.
-
-2005]
+1 Les arrêts domiciliaires peuvent être adoptés au lieu [Teneur du 16. 4. 2008]
 
 a
 
@@ -39,41 +35,59 @@ d'un à douze mois;
 
 b
 
-de la semi-liberté lors de l'exécution des peines privatives de liberté d'une durée de dix-huit mois
-au moins, pour une durée en général de trois à neuf mois. [Teneur du 30. 11. 2005]
+du travail et logement externes [Teneur du 16. 4. 2008] lors de l'exécution des peines privatives de
+liberté d'une durée de dix-huit mois au moins, pour une durée en général de trois à neuf mois.
+[Teneur du 30. 11. 2005]
 
-2 Dans les cas où s'applique l'alinéa 1, lettre a, il est possible de purger un maximum de 360 heures sous
-
-la forme d'un travail d'intérêt général. [Teneur du 18. 12. 2002]
+2 ... [Abrogé le 16. 4. 2008]
 3 Dans les cas d'exécution de peines privatives de liberté allant jusqu'à douze mois en régime normal ou
 
 en semi-détention, un passage aux arrêts domiciliaires n'est pas possible en cours d'exécution. [Teneur du
 18. 12. 2002]
 4 ... [Abrogé le 18. 12. 2002]
 
-Art. 3
+Art. 3 [Teneur du 16. 4. 2008]
 Evaluation de la durée de la peine
-La durée de la peine est évaluée en fonction de la sentence du juge, sans déduction de la détention
-préventive ou de la durée de la peine déjà exécutée. Si plusieurs peines sont concernées, l'évaluation
-porte sur la durée totale.
+1 Pour l’admission des arrêts domiciliaires, la durée de la peine est évaluée,
+
+a
+
+pour les peines privatives de liberté fermes, en fonction de la peine prononcée,
+
+b
+
+pour les peines privatives de liberté avec sursis partiel, en fonction de la partie de la peine qui
+doit être exécutée.
+
+2 La durée de la détention avant jugement ou des peines partielles accomplies ne sont, sous réserve de
+
+l’alinéa 3, pas déduites.
+3 Si le juge a prononcé une peine au sens de l’alinéa 1 de plus de douze mois, et si la durée de la peine
+
+est de moins de six mois une fois déduits les jours de détention avant jugement, l’exécution est possible
+sous forme d’arrêts domiciliaires.
+4 Si plusieurs peines sont concernées, l’évaluation porte sur la durée totale.
+
 Art. 4
 Conditions
-L'autorisation d'exécuter une peine sous forme des arrêts domiciliaires sous surveillance électronique est
-accordée aux conditions suivantes: [Teneur du 18. 12. 2002]
+L’autorisation d’exécuter une peine sous forme des arrêts domiciliaires est accordée aux conditions
+suivantes: [Teneur du 16. 4. 2008]
+
 a
 
 la personne condamnée a donné son accord à cette forme d'exécution des peines;
 
 b
 
-la personne condamnée dispose d'un logement et accepte, dans le cadre de ce programme,
-d'autoriser en tout temps son accès, sans annonce préalable, aux collaborateurs et
-collaboratrices de l'Office de la privation de liberté et des mesures d'encadrement;
+la personne condamnée dispose d'un hébergement durable [Teneur du 16. 4. 2008] et accepte,
+dans le cadre de ce programme, d'autoriser en tout temps son accès, sans annonce préalable,
+aux collaborateurs et collaboratrices de l'Office de la privation de liberté et des mesures
+d'encadrement;
 
 c
 
-le logement de la personne condamnée est équipé d'un appareil téléphonique raccordé au
-réseau public;
+l’hébergement durable de la personne condamnée est équipé d’un appareil téléphonique branché
+à un raccordement activé; [Teneur du 16. 4. 2008]
 
 d
 
@@ -139,17 +153,13 @@ participation obligatoire à des thérapies individuelles ou de groupe ainsi qu'
 d'éducation et d'instruction.
 3 La personne condamnée approuve le programme d'exécution par une signature.
 
-Art. 7
+Art. 7 [Teneur du 16. 4. 2008]
 Mise en application
-1 La mise en application des arrêts domiciliaires fait l'objet d'un suivi par l'Office de la privation de liberté
+La mise en application des arrêts domiciliaires fait l’objet d’un suivi par l’Office de la privation de liberté et
+des mesures d’encadrement. A cet égard, l’Office est tout particulièrement chargé d’une mission de
 
-et des mesures d'encadrement. A cet égard, l'Office est tout particulièrement chargé d'une mission de
-conseil et d'encadrement psychosociaux de la personne condamnée, dans son environnement social.
-2 Si les arrêts domiciliaires sont associés au travail d'intérêt général, l'exécution de la peine de travail
-
-d'intérêt général se conforme aux dispositions de l'ordonnance s'y rapportant.
+conseil et d’encadrement psychosociaux de la personne condamnée, dans son environnement social.
 Art. 8
-
 Temps libre
 1 Le temps libre accordé à la personne condamnée hors de son domicile dépend de la durée de la peine
 
@@ -191,11 +201,11 @@ d'encadrement.
 
 mesures d'encadrement de toute perte d'emploi, de possibilité de formation ou d'une autre occupation
 intervenant lors de l'exécution de sa peine sous forme d'arrêts domiciliaires.
-Art. 10
+Art. 10 [Teneur du 16. 4. 2008]
 Libération conditionnelle
-L'Office de la privation de liberté et des mesures d'encadrement peut accorder la libération conditionnelle
-à la personne condamnée si les deux tiers de la peine, mais une durée d'au moins trois mois, ont été
-exécutés. La procédure se conforme aux dispositions du Code pénal [RS 311.0].
+L’autorité compétente peut accorder la libération conditionnelle à la personne condamnée si les deux tiers
+de la peine ferme, mais une durée d’au moins trois mois, ont été exécutés. La procédure se conforme aux
+dispositions du Code pénal [RS 311.0].
 Art. 11
 Avertissement, fin anticipée
 1 Si la personne condamnée commet une légère infraction contre une règle d'exécution, elle reçoit un
@@ -222,11 +232,11 @@ Communications
 1 L'Office de la privation de liberté et des mesures d'encadrement informe immédiatement la préfecture
 
 des événements susceptibles d'entraîner l'interruption du programme d'arrêts domiciliaires sous
+
 surveillance électronique.
 2 La préfecture avise l'Office de la privation de liberté et des mesures d'encadrement de l'interruption de
 
 cette forme spéciale d'exécution des peines.
-
 Art. 13
 Interruption de l'exécution
 1 Le préfet ou la préfète ainsi que l'Office de la privation de liberté et des mesures d'encadrement ne
@@ -262,9 +272,10 @@ la Direction de la police et des affaires militaires. La procédure est régie p
 procédure et la juridiction administratives [RSB 155.21].
 Art. 17
 Entrée en vigueur, durée de validité
-1 La présente ordonnance entre en vigueur le 1er septembre 1999 et reste valable jusqu'à échéance du
+1 La présente ordonnance entre en vigueur le 1er septembre 1999 et reste valable jusqu’à échéance du
 
-projet pilote approuvé par le Département fédéral de justice et police.
+projet pilote approuvé par le Département fédéral de justice et police et de la phase d’essai autorisée par
+le Conseil fédéral. [Teneur du 16. 4. 2008]
 2 Elle est également applicable aux peines privatives de liberté au sens de l'article premier ayant été
 
 prononcées avant son entrée en vigueur et dont l'exécution n'a pas encore commencé ou n'a été que
@@ -278,12 +289,12 @@ Appendice
 ROB 99–55; en vigueur dès le 1. 9. 1999
 Modifications
 18.12.2002 O
+
 ROB 03–13; en vigueur dès le 1. 9. 2002
 Disposition transitoire
 La présente modification s'applique également aux peines privatives de liberté au sens de l'article 2, alinéa
 1, qui ont été prononcées avant son entrée en vigueur et dont l'exécution n'a pas commencé ou n'est pas
 terminée.
-
 30.11.2005 O
 ROB 06–11; en vigueur dès le 1. 9. 2005
 Dispositions transitoires
@@ -295,3 +306,12 @@ Entrée en vigueur
 2. Elle est valable jusqu’à l’entrée en vigueur de la nouvelle partie générale du code pénal
 (modification du code pénal du 13 décembre 2002), au plus tard cependant jusqu’au 31 août
 2008.
+16.4.2008 O
+ROB 08–53; en vigueur dès le 1. 1 . 2008
+Dispositions transitoires
+1. La présente modification s’applique également aux peines privatives de liberté au sens de
+l’article 2, alinéa 1 qui ont été prononcées avant son entrée en vigueur et dont l’exécution n’a pas
+commencé ou n’est pas terminée.
+2. Si l’exécution de peines privatives de liberté sous forme d’arrêts domiciliaires se fonde sur
+l’article 2, alinéa 1, lettre a et que la peine a été prononcée avant le 31 décembre 2006, il est
+possible de purger un maximum de 360 heures sous la forme d’un travail d’intérêt général.
