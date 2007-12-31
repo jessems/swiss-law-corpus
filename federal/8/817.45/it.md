@@ -4,8 +4,8 @@ sr: "817.45"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/236_236_236"
 title: "Ordinanza dell'8 dicembre 1997 sul controllo delle derrate alimentari nell'esercito (OCDAE)"
 lang: "it"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/236_236_236/20070401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-236_236_236-20070401-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/236_236_236/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-236_236_236-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul controllo delle derrate alimentari nell’esercito
 817.45
 
 (OCDAE)
-dell’8 dicembre 1997 (Stato 1° aprile 2007)
+dell’8 dicembre 1997 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 35 e 37 della legge sulle derrate alimentari del 9 ottobre 19921
@@ -67,7 +67,7 @@ controllo delle carni, con effetto dal 1° gen. 2006 (RS 817.190).
 817.45
 Art. 3
 
-Alimenti e oggetti d'uso e consumo
+Alimenti e oggetti d’uso e consumo
 
 Controllo autonomo
 
@@ -155,18 +155,7 @@ caso di ammonimenti secondo l’articolo 31 capoverso 2 LDerr.
 
 l’ufficio federale competente, nonché il S vet Es, sul risultato del controllo delle
 derrate alimentari e sui provvedimenti ordinati secondo gli articoli 28–31 LDerr.
-Art. 8
-
-Protezione giuridica
-
-1 Se la Confederazione Svizzera è la destinataria di decisioni concernenti provvedi-
-
-menti secondo gli articoli 28–30 LDerr può, rappresentata dal S vet Es, presentare
-un ricorso amministrativo contro la decisione dell’ultima istanza cantonale
-all’ufficio federale competente secondo l’articolo 5 capoversi 1 e 2. L’ufficio federale decide in modo definitivo. Sono applicabili i termini previsti dall’articolo 55
-LDerr.
-2 Negli altri casi sono applicabili gli articoli 52–57 LDerr.
-
+Art. 88
 Art. 9
 
 Esecuzione
@@ -179,10 +168,15 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1998.
 
+8
+
+Abrogato dal n. IV 36 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+
 3
 
 817.45
 
 4
 
-Alimenti e oggetti d'uso e consumo
+Alimenti e oggetti d’uso e consumo

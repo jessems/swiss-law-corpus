@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/236_236_236"
 title: "Ordonnance du 8 décembre 1997 concernant le contrôle des denrées alimentaires à l'armée (OCDA)"
 short: "OCDA"
 lang: "fr"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/236_236_236/20070401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-236_236_236-20070401-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/236_236_236/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-236_236_236-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 concernant le contrôle des denrées alimentaires à l’armée
 (OCDA)
-du 8 décembre 1997 (Etat le 1er avril 2007)
+du 8 décembre 1997 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 35 et 37 de la loi du 9 octobre 1992 sur les denrées alimentaires (LDAl)1,
@@ -152,18 +152,7 @@ dans le cas d’avertissements fondés sur l’art. 31, al. 2, LDAl.
 3 Selon l’art. 5, al. 1 et 2, les autorités d’exécution cantonales informent l’office
 
 fédéral compétent, ainsi que le S vét A, du résultat du contrôle des denrées alimentaires et des mesures prescrites selon les art. 28 à 31 LDAl.
-Art. 8
-
-Voies de droit
-
-1 Si, dans le cas de mesures prises au sens des art. 28 à 30 LDAl, la décision est
-
-adressée à la Confédération suisse, représentée par le S vét A, cette dernière peut
-déposer un recours administratif contre la décision de dernière instance cantonale.
-L’office fédéral statue en dernier ressort. Les délais applicables sont ceux de l’art. 55
-LDAl.
-2 Les art. 52 à 57 LDAl sont applicables dans les autres cas.
-
+Art. 88
 Art. 9
 
 Exécution
@@ -175,6 +164,11 @@ Art. 10
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1998.
+
+8
+
+Abrogé par le ch. IV 36 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
 3
 
