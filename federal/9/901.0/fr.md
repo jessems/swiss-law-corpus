@@ -4,8 +4,8 @@ sr: "901.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/136"
 title: "Loi fédérale du 6 octobre 2006 sur la politique régionale"
 lang: "fr"
-version: "2007-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/136/20070315/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-136-20070315-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/136/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-136-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur la politique régionale
 
 901.0
 
-du 6 octobre 2006 (Etat le 15 mars 2007)
+du 6 octobre 2006 (Etat le 1er janvier 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 103 de la Constitution1,
@@ -457,8 +457,8 @@ du possible, la valeur du fonds doit être maintenue à long terme.
 
 6
 
-RO 1997 2995, 2000 179 187 art. 9, 2002 290 2504, 2003 267, 2004 3439 art. 1,
-2006 2197 annexe ch. 122 2359 art. 1
+[RO 1997 2995, 2000 179 187 art. 9, 2002 290 2504, 2003 267, 2004 3439 art. 1,
+2006 2197 annexe ch. 122 2359 art. 1]
 
 Politique régionale
 
@@ -516,11 +516,11 @@ de la présente loi.
 7
 8
 
-RO 1997 2995, 2000 179 187 art. 9, 2002 290 2504, 2003 267, 2004 3439 art. 1,
-2006 2197 annexe ch. 122 2359 art. 1
-RO 2000 609, 2006 4275
-RO 1997 1610, 2000 187 art. 11, 2006 2197 annexe ch. 124 4297
-RO 1996 1918, 2001 1911, 2006 2197 annexe ch. 144 4301
+[RO 1997 2995, 2000 179 187 art. 9, 2002 290 2504, 2003 267, 2004 3439 art. 1,
+2006 2197 annexe ch. 122 2359 art. 1]
+[RO 2000 609, 2006 4275]
+[RO 1997 1610, 2000 187 art. 11, 2006 2197 annexe ch. 124 4297]
+[RO 1996 1918, 2001 1911, 2006 2197 annexe ch. 144 4301]
 
 7
 
@@ -534,19 +534,21 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l'entrée en vigueur9
-Art. 14 et 22: 15 mars 2007
-Les autres dispositions: à une date ultérieure
+Date de l’entrée en vigueur: 1er janvier 20089
+Art. 14 et 22: 15 mars 200710
 
 9
+10
 
 8
 
+O du 28 nov. 2007 (RO 2007 6861)
 ACF du 28 fév. 2007 (RO 2007 688)
+
+901.0
 
 Politique régionale
 
-901.0
 Annexe
 (art. 24)
 
@@ -556,82 +558,57 @@ Les actes législatifs suivants sont abrogés:
 1.
 
 loi fédérale du 8 octobre 1999 relative à la promotion de la participation
-suisse à l’initiative communautaire de coopération transfrontalière, transnationale et interrégionale (INTERREG III), pour la période 2000 à 200610;
+suisse à l’initiative communautaire de coopération transfrontalière, transnationale et interrégionale (INTERREG III), pour la période 2000 à 200611;
 
 2.
 
 loi fédérale du 21 mars 1997 sur l’aide aux investissements dans les régions
-de montagne (LIM)11;
+de montagne (LIM)12;
 
 3.
 
 arrêté fédéral du 21 mars 1997 instituant une aide à l’évolution structurelle
-en milieu rural12;
+en milieu rural13;
 
 4.
 
-arrêté fédéral du 6 octobre 1995 en faveur des zones économiques en redéploiement13.
+arrêté fédéral du 6 octobre 1995 en faveur des zones économiques en redéploiement14.
 
 II
 La loi fédérale du 25 juin 1976 encourageant l’octroi de cautionnements et de
-contributions au service de l’intérêt dans les régions de montagne14 est modifiée
+contributions au service de l’intérêt dans les régions de montagne15 est modifiée
 comme suit:
 Titre
-
-Loi fédérale
-sur l’octroi de cautionnements et de contributions au service
-de l’intérêt dans les régions de montagne et le milieu rural en général
+...
 Art. 1, al. 1
-1 La présente loi vise à faciliter les prêts de capitaux à long et moyen terme en
-
-faveur de petits et moyens établissements situés dans les régions de montagne et le
-milieu rural en général.
-
-10
+...
+Art. 2
+...
+Art. 3
+...
 11
 12
 13
 14
+15
 
-RO 2000 609, 2006 4275
-RO 1997 2995, 2000 179 187 art. 9, 2002 290 2504, 2003 267, 2004 3439 art. 1,
-2006 2197 annexe ch. 122 2359 art. 1
-RO 1997 1610, 2000 187 art. 11, 2006 2197 annexe ch. 124 4297
-RO 1996 1918, 2001 1911, 2006 2197 annexe ch. 144 4301
-RS 901.2
+[RO 2000 609, 2006 4275]
+[RO 1997 2995, 2000 179 187 art. 9, 2002 290 2504, 2003 267, 2004 3439 art. 1,
+2006 2197 annexe ch. 122 2359 art. 1]
+[RO 1997 1610, 2000 187 art. 11, 2006 2197 annexe ch. 124 4297]
+[RO 1996 1918, 2001 1911, 2006 2197 annexe ch. 144 4301]
+RS 901.2. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
 9
 
 901.0
-Art. 2
-
-Développement économique
-
-A raison du lieu
-
-La présente loi s’applique aux zones définies par le Conseil fédéral en vertu de
-l’art. 10 de la loi fédérale du 6 octobre 2006 sur la politique régionale15.
-Art. 3
-
-A raison de la matière
-
-1 La présente loi s’applique aux cautionnements et aux contributions au service de
-
-l’intérêt en faveur de petits et moyens établissements rentables ou susceptibles de se
-développer, existants ou à créer.
-2 Les prestations prévues par la présente loi ne sont allouées qu’aux établissements
-
-qui ne sont pas soutenus d’une autre manière par la Confédération.
 Art. 9, al. 3
 Abrogé
-Art. 10, al. 1 et 4
-1 La Coopérative suisse de cautionnement statue définitivement sur les demandes de
-
-cautionnement. Elle conclut les contrats de cautionnement avec les requérants.
-4 Abrogé
-
-15
+Art. 10, al. 1
+...
+Art. 10, al. 4
+Abrogé
 
 10
 
-RS 901.0
+Développement économique
