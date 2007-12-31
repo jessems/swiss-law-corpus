@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.711.1"
 title: "Quellensteuerverordnung"
 lang: "fr"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/109194/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/109210/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20532"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Ordonnance
 sur les impôts à la source (OImS)
 Le Conseil-exécutif du canton de Berne,
 vu les articles 125 et 246, alinéa 2, lettre c de la loi du 21 mai 2000 sur les impôts (LI) [RSB 661.11] et vu
-l'article 25 de la loi du 16 mars 1994 sur les impôts paroissiaux (LIP) [RSB 415.0] ,
+l'article 25 de la loi du 16 mars 1994 sur les impôts paroissiaux (LIP) [RSB 415.0],
 sur proposition de la Direction des finances,
 arrête:
 1. Introduction
@@ -26,19 +26,19 @@ La présente ordonnance règle le calcul et la perception à la source des impô
 paroissial.
 Art. 2
 Champ d'application
-1 La présente ordonnance s'applique aux personnes contribuables dans le canton de Berne dont le revenu
+1 La présente ordonnance s'applique aux personnes contribuables dans le canton de Berne dont le
 
-est imposé à la source conformément aux articles 112 à 123 LI [RSB 661.11] .
-2 Elle s'applique également aux personnes qui sont contribuables dans un autre canton lorsque le débiteur
+revenu est imposé à la source conformément aux articles 112 à 123 LI [RSB 661.11].
+2 Elle s'applique également aux personnes qui sont contribuables dans un autre canton lorsque le
 
-ou la débitrice de la prestation devant être imposée à la source est bernois ou bernoise.
+débiteur ou la débitrice de la prestation devant être imposée à la source est bernois ou bernoise.
 2. Calcul de l'impôt
 Art. 3
 Barèmes fiscaux
 1. Applicabilité
-1 Des barèmes fiscaux s'appliquent aux travailleurs et travailleuses imposés à la source (art. 112, 116, 122
+1 Des barèmes fiscaux s'appliquent aux travailleurs et travailleuses imposés à la source (art. 112, 116,
 
-et 185, al. 2 LI [RSB 661.11] ).
+122 et 185, al. 2 LI [RSB 661.11]).
 2 Un taux d'imposition fixe de neuf pour cent s'applique aux revenus provenant d'une activité lucrative
 
 accessoire ainsi qu'aux revenus acquis en compensation qui sont versés directement, tels que les
@@ -47,13 +47,17 @@ Art. 4
 2. Calcul
 1 Les barèmes fiscaux tiennent compte de montants forfaitaires pour les frais professionnels et les
 
-déductions légales conformément à l'article 114, alinéa 2 LI [RSB 661.11] pour
+déductions légales conformément à l'article 114, alinéa 2 LI [RSB 661.11]pour
 a
-b
-c
 
 les personnes seules,
+
+b
+
 les époux vivant en ménage commun en cas d'activité lucrative d'un seul conjoint et
+
+c
+
 les époux vivant en ménage commun en cas d'activité lucrative des deux conjoints.
 
 2 Le Conseil-exécutif fixe les forfaits.
@@ -64,8 +68,8 @@ Pour calculer le revenu qui détermine le taux d'imposition des travailleurs et 
 à la source, il est tenu compte du revenu du conjoint ou de la conjointe en cas d'activité lucrative des deux
 conjoints, à raison d'un rapport de 3 pour 2 entre respectivement le salaire brut de l'époux et celui de
 l'épouse. Le Conseil-exécutif fixe les montants minimaux et maximaux.
-Art. 6
 
+Art. 6
 4. Impôt communal
 La quotité de l'impôt communal applicable est la moyenne des quotités des communes comptant des
 travailleurs et travailleuses imposés à la source, pondérée par la part de chaque commune à la population
@@ -73,9 +77,9 @@ cantonale totale imposée selon les barèmes fiscaux. La date déterminante est 
 précédant l'année fiscale.
 Art. 7
 5. Impôt paroissial
-La quotité de l'impôt paroissial (art. 24 LIP [RSB 415.0] ) applicable aux travailleurs et travailleuses imposés
-à la source appartenant à une communauté religieuse reconnue comme Eglise nationale dans le canton
-de Berne se calcule par analogie à l'article 6.
+La quotité de l'impôt paroissial (art. 24 LIP [RSB 415.0]) applicable aux travailleurs et travailleuses
+imposés à la source appartenant à une communauté religieuse reconnue comme Eglise nationale dans le
+canton de Berne se calcule par analogie à l'article 6.
 Art. 8
 6. Taxation ordinaire ultérieure
 1 Lorsque les revenus bruts d'une personne imposée à la source sur lesquels l'impôt est retenu excèdent
@@ -97,10 +101,8 @@ représentation, jours de répétition ou d'entraînement compris.
 2 La déduction des frais professionnels se monte à 20 pour cent du revenu brut à moins d'établir la preuve
 
 de frais plus élevés.
-3 Lorsque le revenu respectif des membres d'un groupe important est difficile à déterminer, c'est la
+3 ... [Abrogé le 17. 10. 2007]
 
-moyenne des recettes journalières par membre qui détermine le taux d'imposition des membres du
-groupe.
 3. Procédure
 Art. 10
 Registre
@@ -111,7 +113,7 @@ nécessaire, les barèmes fiscaux applicables ainsi que les formulaires d'annonc
 Art. 11
 Obligation de coopérer
 1. Recherches
-Tout débiteur et toute débitrice de prestations imposables (art. 185 s. LI [RSB 661.11] ) sont tenus de
+Tout débiteur et toute débitrice de prestations imposables (art. 185 s. LI [RSB 661.11]) sont tenus de
 procéder à toutes les recherches nécessaires à la retenue exacte de l'impôt. Avant tout versement d'une
 prestation imposable, ils sont en particulier tenus d'établir si celle-ci est assujettie à l'impôt à la source et
 quel barème fiscal s'applique.
@@ -122,25 +124,32 @@ Art. 12
 droit
 a
 
-les travailleurs et travailleuses étrangers (art. 112, 116, 122 et 185, al. 2 LI [RSB 661.11] ), dans
+les travailleurs et travailleuses étrangers (art. 112, 116, 122 et 185, al. 2 LI [RSB 661.11]), dans
 les cinq jours à compter de leur prise de fonction,
 
 b
-c
-d
-e
-
-f
 
 les artistes, les sportifs et sportives et les conférenciers et conférencières (art. 117 LI), au plus
 tard cinq jours avant la première représentation,
+
+c
+
 les membres de l'administration ou de la direction d'une personne morale (art. 118 LI), dans les
 cinq jours suivant le début de l'activité,
+
+d
+
 les créanciers et créancières hypothécaires (art. 119 LI), dans les cinq jours suivant la
 constitution du droit de gage,
+
+e
+
 les bénéficiaires de prestations de prévoyance (art. 120 et 121 LI), au plus tard cinq jours avant
 le premier versement de la rente; les prestations en capital seront signalées avec le relevé, au
 plus tard cinq jours avant le versement de la prestation imposable,
+
+f
+
 les revenus acquis en compensation (art. 3, al. 2) qui sont versés directement, cinq jours avant le
 premier versement de la prestation imposable.
 
@@ -173,12 +182,12 @@ Art. 15
 5. Délai de dépôt du relevé
 1 Tout débiteur et toute débitrice de prestations imposables sont tenus d'établir un relevé mensuel des
 
-impôts des travailleurs et travailleuses imposés à la source (art. 112, 116, 122, et 185, al. 2 LI [RSB 661.11]
-).
-2 Le relevé peut être trimestriel lorsque le total mensuel des impôts retenus à la source est inférieur à 3000
+impôts des travailleurs et travailleuses imposés à la source (art. 112, 116, 122, et 185, al. 2 LI [RSB
+661.11]).
+2 Le relevé peut être trimestriel lorsque le total mensuel des impôts retenus à la source est inférieur à
 
-francs. Dès que ce total atteint le montant de 3000 francs, le relevé est mensualisé à partir du trimestre
-suivant.
+3000 francs. Dès que ce total atteint le montant de 3000 francs, le relevé est mensualisé à partir du
+trimestre suivant.
 3 Lorsque ce total cesse d'atteindre le montant de 3000 francs ou ne l'atteint pas régulièrement,
 
 l'Intendance cantonale des impôts peut autoriser le débiteur ou la débitrice de la prestation imposable à
@@ -193,38 +202,42 @@ Art. 16
 1 Dans tous les autres cas (art. 117, 118, 119, 120, et 121 LI [RSB 661.11] ), le relevé est déposé dans les
 
 dix jours suivant l'échéance de la prestation imposable.
-2 Lorsque les revenus bruts imposables sont inférieurs au seuil de perception (art. 18), la mention «néant»
+2 Lorsque les revenus bruts imposables sont inférieurs au seuil de perception (art. 18), la mention
 
-est portée sur le relevé.
-
+«néant» est portée sur le relevé.
 Art. 17
 Facturation
 1 L'impôt à la source dû par le débiteur ou la débitrice de la prestation imposable lui est facturé. En cas de
 
-règlement dans les 15 jours, le montant de la facture est réduit de la commission de perception (art. 186,
-al. 3 LI [RSB 661.11] ).
+règlement dans les 15 jours, le montant de la facture est réduit d’une commission de perception de quatre
+pour cent [Teneur du 17. 10. 2007] .
 2 En cas de retard de paiement, le remboursement de la commission de perception est demandé au
 
 débiteur ou à la débitrice de la prestation imposable.
 3 L'Intendance cantonale des impôts désigne l'office d'encaissement compétent.
 4 Les alinéas 1 et 2 s'appliquent même si la décision a fait l'objet d'une réclamation conformément à
 
-l'article 189, alinéa 2 LI.
+l'article 189, alinéa 2 LI [RSB 661.11].
 Art. 18
 Seuils de perception
 L'impôt à la source n'est pas perçu lorsque les revenus bruts imposables sont inférieurs à
 a
-b
-
-c
-d
 
 300 francs par engagement pour les artistes, les sportifs et sportives et les conférenciers et
-conférencières (art. 117 LI [RSB 661.11] ),
+conférencières (art. 117 LI [RSB 661.11]),
+
+b
+
 300 francs par année civile pour les membres de l'administration ou de la direction d'une
 personne morale (art. 118 LI), ainsi que pour les créanciers et créancières hypothécaires (art.
 119 LI),
+
+c
+
 1000 francs par année civile pour les rentes (art. 120 et 121 LI),
+
+d
+
 10 francs par jour pour les revenus acquis en compensation imposés à la source (art. 3, al. 2).
 
 Art. 19
@@ -239,16 +252,66 @@ Indemnité
 Celle-ci est calculée en fonction du volume des prestations de services fournies par la commune.
 2 Le Conseil-exécutif fixe cette indemnité après consultation des communes.
 
+3a. Procédure simplifiée de décompte [Introduit le 17. 10. 2007]
+Art. 20a [Introduit le 17. 10. 2007]
+Droit applicable
+La procédure simplifiée de décompte est réglée par analogie par les dispositions de la LI relatives à
+l’imposition à la source et les dispositions de la présente ordonnance, à moins que l’article 186a LI [RSB
+661.11] et les dispositions de la présente ordonnance n’en disposent autrement.
+Art. 20b [Introduit le 17. 10. 2007]
+Petite rémunération tirée d’une activité salariée
+1 Tout salaire inférieur ou égal au montant minimum visé à l’article 7 de la loi fédérale du 25 juin 1982 sur
+
+la prévoyance professionnelle vieillesse, survivants et invalidité (LPP) [RS 831.40] est considéré comme
+une petite rémunération tirée d’une activité salariée.
+2 L’impôt est perçu sur la base du salaire brut que l’employeur communique à la caisse de compensation
+
+AVS.
+Art. 20c [Introduit le 17. 10. 2007]
+Procédure de décompte
+
+1 La procédure de décompte est réglée par l’ordonnance du 6 septembre 2006 concernant des mesures
+
+en matière de lutte contre le travail au noir (ordonnance sur le travail au noir, OTN) [RS 822.411].
+2 Les dispositions du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants (RAVS) [RS
+
+831.101] relatives à la procédure simplifiée de décompte s’appliquent par analogie au décompte et au
+
+versement de l’impôt retenu à la source auprès de la caisse de compensation AVS compétente.
+3 Lorsqu’un employeur dont le siège est basé dans le canton de Berne ne verse pas l’impôt malgré
+
+sommation de la caisse de compensation AVS, celle-ci en avise l’Intendance cantonale des impôts.
+L’Intendance cantonale des impôts procède au recouvrement de l’impôt conformément aux dispositions de
+la législation fiscale.
+Art. 20d [Introduit le 17. 10. 2007]
+Versement de l’impôt retenu à la source à l’Intendance cantonale des impôts
+1 La caisse de compensation AVS reverse les impôts qu’elle a encaissés auprès des employeurs dont le
+
+siège est basé dans le canton de Berne à l’Intendance cantonale des impôts après déduction de la
+commission de perception
+2 Le montant de la commission de perception est fixé à l’article 1, alinéa 5 OTN.
+
+Art. 20e [Introduit le 17. 10. 2007]
+Répartition du produit de l’impôt
+1 Les impôts perçus en procédure simplifiée sont répartis entre le canton, les communes et les paroisses.
+2 Ils sont répartis entre ces collectivités en fonction du rapport qui existait l’année précédente entre leurs
+
+quotités d’impôt, les quotités moyennes pondérées prévues aux articles 6 et 7 étant déterminantes pour
+les impôts communaux et paroissiaux.
 4. Dispositions finales
 Art. 21
 Abrogation d'un acte législatif
 L'ordonnance du 19 octobre 1994 sur les impôts à la source (OImS) (RSB 661.711.1) est abrogée.
 Art. 22
 Entrée en vigueur
-La présente ordonnance entre en vigueur le 1 er janvier 2001.
+La présente ordonnance entre en vigueur le 1er janvier 2001.
 Berne, le 18 octobre 2000
 Au nom du Conseil-exécutif,
 la présidente: Andres
 le chancelier: Nuspliger
 Appendice
-18. 10. 2000 O ROB 00–100; en vigueur dès le 1. 1. 2001
+18.10.2000 O
+ROB 00–100; en vigueur dès le 1. 1. 2001
+Modification
+17.10.2007 O
+ROB 07–113; en vigueur dès le 1. 1. 2008
