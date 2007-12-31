@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "333.110"
 title: "Dekret über die Rechte und Pflichten der Krankenhauspatienten"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/2063/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/2065/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/745"
 format: "pdf"
 ---
@@ -25,7 +25,7 @@ I. Allgemeines
 § 1
 1
 Die Bestimmungen dieses Dekrets gelten unter Vorbehalt von Absatz 2 Geltungsbereich
-für alle Spitäler und Krankenheime im Kanton Aargau. 2)
+für alle Spitäler und stationären Pflegeeinrichtungen im Kanton Aargau. 2)
 2
 Für Privatspitäler gilt § 8 Abs. 1 nicht. 3)
 3
@@ -40,9 +40,9 @@ Angehörige
 Dekrets sind die vom urteilsfähigen Patienten bezeichneten Personen.
 
 1) SAR 301.100
-2) Fassung gemäss § 27 Abs. 3 des Spitalgesetzes (SpiG) vom 25. Februar 2003, in
+2) Fassung gemäss Ziff. II./3. des Pflegegesetzes (PflG) vom 26. Juni 2007, in
 
-Kraft seit 1. Januar 2004 (AGS 2003 S. 285).
+Kraft seit 1. Januar 2008 (AGS 2007 S. 356).
 3) Fassung gemäss § 27 Abs. 3 des Spitalgesetzes (SpiG) vom 25. Februar 2003, in
 
 Kraft seit 1. Januar 2004 (AGS 2003 S. 285).
