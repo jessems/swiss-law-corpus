@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "841.11"
 title: "Verordnung über das öffentliche Beschaffungswesen"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/77629/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/77632/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15584"
 format: "pdf"
 ---
@@ -137,13 +137,14 @@ verletzt;
 i) sich beruflich fehlverhalten hat und dies in einem gerichtlichen Verfahren
 festgestellt wurde.
 2
-Bei schweren Verstössen kann der Anbieter für die Dauer von bis zu fünf Jahren
-von künftigen Vergabeverfahren ausgeschlossen werden.
+Bei schweren Verstössen kann die Regierung den Anbieter auf Antrag des
+Auftraggebers oder der zuständigen Dienststelle für die Dauer von bis zu fünf Jahren
+von künftigen Vergabeverfahren ausschliessen.
 
 II. Vergabeverfahren
 1. Allgemeines
-Verfahrensarten
 
+Verfahrensarten
 Art. 13.
 1 Der Auftraggeber vergibt einen Auftrag im:
 a) offenen Verfahren;
@@ -207,23 +208,23 @@ Art. 17.16
 Im offenen und im selektiven Verfahren wird der Auftrag im kantonalen
 Amtsblatt17 und im Internet 18 ausgeschrieben. Massgeblich ist die Ausschreibung im
 kantonalen Amtsblatt19.
-2 Aufträge, die für einen bestimmten Zeitraum geplant sind, können gesamthaft
+2
+Aufträge, die für einen bestimmten Zeitraum geplant sind, können gesamthaft
 ausgeschrieben werden.
 3
 Führt der Auftraggeber ein Verzeichnis über geeignete Anbieter, kann er Aufträge
 auch im Rahmen der Veröffentlichung des Prüfsystems ausschreiben.
 b) Einladungsverfahren und freihändiges Verfahren
+
 Art. 18.
-
 1
-
 Im Einladungsverfahren und im freihändigen Verfahren wird direkt zur
 Angebotsabgabe eingeladen.
-
 Inhalt
 a) im offenen und im selektiven Verfahren
 Art. 19.20
-1 Im offenen und im selektiven Verfahren enthält die Ausschreibung wenigstens:
+1
+Im offenen und im selektiven Verfahren enthält die Ausschreibung wenigstens:
 a) Bezeichnung und Adresse des Auftraggebers;
 b) Gegenstand und Umfang des Auftrags;
 c) Verfahrensart;
@@ -276,8 +277,7 @@ Im freihändigen Verfahren kann die Einladung formlos erfolgen.
 Ausschreibungsunterlagen
 a) Inhalt
 Art. 20.24
-1
-Die Ausschreibungsunterlagen enthalten wenigstens:
+1 Die Ausschreibungsunterlagen enthalten wenigstens:
 a) Bezeichnung und Adresse des Auftraggebers;
 b) Gegenstand und Umfang des Auftrags;
 c) Adresse für zusätzliche Auskünfte;
@@ -289,11 +289,13 @@ g) Eignungskriterien und zu erbringende Nachweise;
 h) Zuschlagskriterien;
 i) besondere Bedingungen, insbesondere über Varianten, gemeinsame Angebote,
 Teilangebote und Aufteilung des Auftrags;
+
 k) Zahlungsbedingungen.
 
 b) Auskünfte
 Art. 21.
-1 Der Auftraggeber beantwortet dem Anbieter Anfragen zu den
+1
+Der Auftraggeber beantwortet dem Anbieter Anfragen zu den
 Ausschreibungsunterlagen, soweit dieser nicht bevorzugt wird.
 2
 Wichtige Auskünfte müssen allen Anbietern gleichzeitig mitgeteilt werden.
@@ -304,7 +306,8 @@ Der Auftraggeber setzt die Fristen für das Einreichen des Antrags auf Teilnahme
 und des Angebots so fest, dass allen Anbietern genügend Zeit zur Prüfung der
 Unterlagen sowie zur Ausarbeitung des Antrags auf Teilnahme und des Angebots
 bleibt.
-2 Ohne besonderen Grund dürfen die Fristen nicht kürzer als 14 Tage sein.
+2
+Ohne besonderen Grund dürfen die Fristen nicht kürzer als 14 Tage sein.
 3
 Bei Aufträgen, die internationalen Vereinbarungen 26 unterstehen, gelten die darin
 festgelegten Fristen.
@@ -334,7 +337,8 @@ Art. 25.27
 1
 Im Einladungsverfahren und im freihändigen Verfahren können die vom
 Auftraggeber ausgewählten Anbieter ein Angebot einreichen.
-2 Der Auftraggeber wählt nach Möglichkeit Anbieter aus, die Lehrstellen in einem für
+2
+Der Auftraggeber wählt nach Möglichkeit Anbieter aus, die Lehrstellen in einem für
 die Branche und die Betriebsgrösse angemessenen Umfang anbieten.
 3
 Soweit es genügend geeignete Anbieter gibt, lädt der Auftraggeber im
@@ -357,7 +361,8 @@ berücksichtigen.
 Vorbehalten bleiben abweichende Bestimmungen in den Ausschreibungsunterlagen.
 Einreichung
 Art. 28. 29
-1 Der Anbieter reicht den Antrag auf Teilnahme und das Angebot der in der
+1
+Der Anbieter reicht den Antrag auf Teilnahme und das Angebot der in der
 Ausschreibung bezeichneten Stelle innert der bekannt gegebenen Frist schriftlich,
 unterzeichnet und vollständig ein.
 2
@@ -369,12 +374,11 @@ a) der Auftraggeber die elektronische Einreichung im Rahmen der Ausschreibung
 zulässt;
 b) Gewähr für die Identität des Anbieters und die Vertraulichkeit des Angebots
 besteht;
+
 c) die Unabänderlichkeit des Angebots gewährleistet ist.
-
-4
-
 Antrag auf Teilnahme und Angebot sind vollständig, wenn alle vom Auftraggeber
 verlangten Unterlagen vollständig ausgefüllt eingereicht werden.
+4
 
 Vergütung
 Art. 29.30
@@ -385,24 +389,25 @@ Vorbehalten bleiben abweichende Bestimmungen im Rahmen der Ausschreibung.
 4. Öffnung, Prüfung und Zuschlag
 Öffnung der Angebote
 Art. 30.31
-1 Die Angebote bleiben bis zum Zeitpunkt der Öffnung verschlossen.
-2 Der Auftraggeber lässt die Angebote durch wenigstens zwei Beauftragte öffnen.
-3
-Über die Öffnung wird ein Protokoll erstellt, das wenigstens folgende Angaben
+1
+Die Angebote bleiben bis zum Zeitpunkt der Öffnung verschlossen.
+2
+Der Auftraggeber lässt die Angebote durch wenigstens zwei Beauftragte öffnen.
+3 Über die Öffnung wird ein Protokoll erstellt, das wenigstens folgende Angaben
 enthält:
 a) Name und Unterschrift der anwesenden Personen;
 b) Bezeichnung der Anbieter;
 c) Einreichungs- und Eingangsdaten der Angebote;
 d) Nettopreise der Angebote.
-4
-Der Auftraggeber gewährt den Anbietern nach dem Zuschlag auf Gesuch Einsicht
+4 Der Auftraggeber gewährt den Anbietern nach dem Zuschlag auf Gesuch Einsicht
 in das Protokoll.
 Prüfung der Angebote
 Art. 31.
-1 Der Auftraggeber prüft die Angebote nach einheitlichen Kriterien.
-2
-Er korrigiert offensichtliche Schreib- und Rechnungsfehler.
-3 Sind Angaben eines Angebots unklar, kann er vom Anbieter Erläuterungen
+1
+Der Auftraggeber prüft die Angebote nach einheitlichen Kriterien.
+2 Er korrigiert offensichtliche Schreib- und Rechnungsfehler.
+3
+Sind Angaben eines Angebots unklar, kann er vom Anbieter Erläuterungen
 verlangen, die schriftlich festgehalten werden.
 Ungewöhnlich niedrige Angebote
 Art. 32.
@@ -421,9 +426,9 @@ festgehalten.
 Zuschlag
 a) Kriterien
 Art. 34.33
-1
-Das wirtschaftlich günstigste Angebot erhält den Zuschlag.
-2 Kriterien für die Ermittlung des wirtschaftlich günstigsten Angebots sind
+1 Das wirtschaftlich günstigste Angebot erhält den Zuschlag.
+2
+Kriterien für die Ermittlung des wirtschaftlich günstigsten Angebots sind
 insbesondere:
 a) Preis;
 b) Qualität;
@@ -440,16 +445,16 @@ Lehrlingsausbildung;
 m) Vereinbarkeit mit technischen Systemen von Bund, anderen Kantonen und
 Gemeinden;
 n) Arbeitssicherheit.
-3 Die Kriterien werden mit allfälligen Unterkriterien im Rahmen der Ausschreibung
+3
+Die Kriterien werden mit allfälligen Unterkriterien im Rahmen der Ausschreibung
 in der Reihenfolge ihrer Bedeutung oder mit ihrer Gewichtung bekannt gegeben.
-b) Eröffnung
 
+b) Eröffnung
 Art. 35.34
 1 Der Auftraggeber eröffnet den Anbietern den Zuschlag durch Verfügung.
 c) Bekanntmachung
 Art. 36.35
-1
-Bei Aufträgen, die internationalen Vereinbarungen 36 unterstehen, veröffentlicht der
+1 Bei Aufträgen, die internationalen Vereinbarungen 36 unterstehen, veröffentlicht der
 Auftraggeber den Zuschlag innert 72 Tagen im kantonalen Amtsblatt37 und im
 Internet38 mit folgenden Angaben:
 a) Art des Vergabeverfahrens;
@@ -470,7 +475,8 @@ Ist eine Beschwerde ohne aufschiebende Wirkung hängig, teilt der Auftraggeber
 den Vertragsschluss umgehend dem Verwaltungsgericht mit.
 Abbruch und Wiederholung des Verfahrens
 Art. 38.39
-1 Der Auftraggeber kann das Verfahren aus wichtigen Gründen abbrechen und
+1
+Der Auftraggeber kann das Verfahren aus wichtigen Gründen abbrechen und
 wiederholen.
 2 Abbruch und Wiederholung des Verfahrens werden den Anbietern durch Verfügung
 mitgeteilt sowie im offenen und im selektiven Verfahren nach Art. 17 dieses Erlasses
@@ -484,32 +490,37 @@ Lösungsvorschlägen:
 a) als Ideenwettbewerb zu allgemein umschriebenen und abgegrenzten Aufgaben;
 b) als Projektwettbewerb zu konkret umschriebenen Aufgaben und zur Vergabe der
 teilweisen oder umfassenden Realisierung der Lösung.
-2 Gesamtleistungswettbewerbe werden zur Erarbeitung von Lösungsvorschlägen zu
+2
+Gesamtleistungswettbewerbe werden zur Erarbeitung von Lösungsvorschlägen zu
 konkret umschriebenen Aufgaben und zur Vergabe der Realisierung dieser Lösung
 durchgeführt.
 Verfahren
 Art. 40.40
-1 Der Auftraggeber regelt das Verfahren im Einzelfall. Er kann auf Bestimmungen
+1
+Der Auftraggeber regelt das Verfahren im Einzelfall. Er kann auf Bestimmungen
 und Empfehlungen von Fachverbänden verweisen, soweit solche diesem Erlass nicht
 widersprechen.
-2 Er schreibt den Wettbewerb im offenen oder selektiven Verfahren aus, wenn der
+2
+Er schreibt den Wettbewerb im offenen oder selektiven Verfahren aus, wenn der
 Wert des Auftrags die Beträge für diese Verfahren nach dem Anhang zu diesem
 Erlass erreicht.
 
 IV. Rechtsschutz
 Begründung von Verfügungen
 Art. 41.41
-1 Verfügungen des Auftraggebers werden kurz begründet.
-2
-Die Ausschreibung des Auftrags und der Zuschlag im freihändigen Verfahren
+1
+Verfügungen des Auftraggebers werden kurz begründet.
+2 Die Ausschreibung des Auftrags und der Zuschlag im freihändigen Verfahren
 werden nicht begründet.
-3 In der Zuschlagsverfügung wird kurz begründet, weshalb das berücksichtigte
+3
+In der Zuschlagsverfügung wird kurz begründet, weshalb das berücksichtigte
 Angebot mit Bezug auf die Zuschlagskriterien das wirtschaftlich günstigste ist. Die
 Begründung enthält insbesondere den Preis des berücksichtigten Angebots oder die
 tiefsten und höchsten Preise der in das Vergabeverfahren einbezogenen Angebote.
 Bei Aufträgen, die internationalen Vereinbarungen42 unterstehen, gibt der
 Auftraggeber den Anbietern auf Gesuch hin die wesentlichen Gründe für die
 Nichtberücksichtigung bekannt.
+
 4 Nicht bekannt gegeben werden Angaben, soweit:
 
 a) öffentliche Interessen verletzt werden;
@@ -517,8 +528,7 @@ b) berechtigte Interessen der Anbieter oder der lautere Wettbewerb verletzt werd
 
 Aufschiebende Wirkung
 Art. 42.
-1
-Der Präsident des Verwaltungsgerichtes entscheidet über die aufschiebende
+1 Der Präsident des Verwaltungsgerichtes entscheidet über die aufschiebende
 Wirkung innert zehn Tagen nach Eingang der Beschwerde.
 Art. 43.43
 
@@ -540,13 +550,11 @@ internationalen Vereinbarungen46 nicht nach deren Bestimmungen vergeben
 wurden;
 e) soweit möglich die Ursprungsländer der bei den Vergaben berücksichtigten
 Anbieter.
-2
-Die Statistik wird der Fachstelle für Statistik eingereicht. Diese veröffentlicht eine
+2 Die Statistik wird der Fachstelle für Statistik eingereicht. Diese veröffentlicht eine
 Gesamtauswertung, erstellt die Auswertungen nach den internationalen
 Vereinbarungen und leitet diese dem Interkantonalen Organ zuhanden der
 zuständigen Stellen des Bundes weiter.
-3
-Für jeden Auftrag, der internationalen Vereinbarungen 47 untersteht und der nach
+3 Für jeden Auftrag, der internationalen Vereinbarungen 47 untersteht und der nach
 deren Bestimmungen freihändig vergeben wurde, erstellt der Auftraggeber einen
 Bericht mit folgenden Angaben:
 1. Bezeichnung des Auftraggebers;
@@ -556,7 +564,8 @@ Bericht mit folgenden Angaben:
 freihändig vergeben wurde.
 Archivierung
 Art. 44bis.48
-1 Soweit nicht weitergehende Bestimmungen bestehen, werden die Vergabeakten
+1
+Soweit nicht weitergehende Bestimmungen bestehen, werden die Vergabeakten
 während wenigstens drei Jahren nach dem rechtsgültigen Abschluss des Verfahrens
 aufbewahrt.
 2 Zu den Vergabeakten gehören:
@@ -569,7 +578,8 @@ e) Verfügungen im Rahmen des Vergabeverfahrens;
 f) das berücksichtigte Angebot.
 Richtlinien
 Art. 44ter.49
-1 Baudepartement und Staatskanzlei erlassen gemeinsam Richtlinien über:
+1
+Baudepartement und Staatskanzlei erlassen gemeinsam Richtlinien über:
 a) die Ausschreibung des Auftrags und die Veröffentlichung des Zuschlags im
 Internet50;
 b) die elektronische Einreichung von Angeboten.
@@ -580,7 +590,6 @@ Die Vollzugsverordnung zum Einführungsgesetz zum eidgenössischen
 Gewässerschutzgesetz vom 13. Mai 1975 51 wird wie folgt geändert:
 
 Art. 69 wird aufgehoben.
-
 b) VV zum Finanzausgleichsgesetz
 Art. 46.
 Die Vollzugsverordnung zum Finanzausgleichsgesetz vom 8. Oktober 1985 52 wird
@@ -600,15 +609,15 @@ Art. 48.
 wird aufgehoben.
 Übergangsbestimmung
 Art. 49.
-1 Diese Verordnung wird angewendet auf:
+1
+Diese Verordnung wird angewendet auf:
 a) Aufträge, die nach dieser Verordnung auszuschreiben sind, wenn die
 Ausschreibung nach dem Vollzugsbeginn erfolgt;
 b) Aufträge, die nach dieser Verordnung nicht auszuschreiben sind, wenn vor dem
 Vollzugsbeginn noch kein Vertrag geschlossen wurde.
 Vollzugsbeginn
 Art. 50.
-1
-Diese Verordnung wird ab 1. Juli 1998 angewendet.
+1 Diese Verordnung wird ab 1. Juli 1998 angewendet.
 
 Schlussbestimmungen des Nachtrags vom 8. Oktober 200255
 III.
@@ -652,17 +661,20 @@ Bauwerk fest verbundene Ausstattung und Ausrüstung des Bauwerks sowie die
 technischen Installationen.
 
 1 nGS 33-50. In Vollzug ab 1. Juli 1998. Geändert durch Nachtrag vom 8. Oktober
-2002, nGS 37-99; II. Nachtrag vom 3. April 2007, nGS 42-78.
+2002, nGS 37-99; II. Nachtrag vom 3. April 2007, nGS 42-78; Art. 6 der Verordnung
+
+zur Bundesgesetzgebung über Massnahmen zur Bekämpfung der Schwarzarbeit vom
+4. Dezember 2007, nGS 43-23 (sGS 517.11).
 2 sGS 841.1.
 3 SR 943.02.
-
 4 Eingefügt durch Nachtrag.
 5 Fassung gemäss Nachtrag.
 6 sGS 951.1.
 7 Art. 7 Abs. 1 GGA, sGS 0.1.
 8 Art. 4 Abs. 2 der Bundesverfassung der Schweizerischen Eidgenossenschaft vom
 29. Mai 1874, SR 101.
-9 Fassung gemäss Nachtrag.
+9 Geändert durch V zur Bundesgesetzgebung über Massnahmen zur Bekämpfung
+der Schwarzarbeit.
 10 Fassung gemäss Nachtrag.
 11 Übereinkommen über das öffentliche Beschaffungswesen vom 8. Dezember
 1994, SR 0.632.231.422; Abkommen zwischen der Europäischen Gemeinschaft und
@@ -723,12 +735,12 @@ Beschaffungswesens vom 21. Juni 1999, SR 0.172.052.68.
 der Schweizerischen Eidgenossenschaft über bestimmte Aspekte des öffentlichen
 Beschaffungswesens vom 21. Juni 1999, SR 0.172.052.68.
 46 Übereinkommen über das öffentliche Beschaffungswesen vom 8. Dezember
+
 1994, SR 0.632.231.422; Abkommen zwischen der Europäischen Gemeinschaft und
 der Schweizerischen Eidgenossenschaft über bestimmte Aspekte des öffentlichen
 Beschaffungswesens vom 21. Juni 1999, SR 0.172.052.68.
 47 Übereinkommen über das öffentliche Beschaffungswesen vom 8. Dezember
 1994, SR 0.632.231.422; Abkommen zwischen der Europäischen Gemeinschaft und
-
 der Schweizerischen Eidgenossenschaft über bestimmte Aspekte des öffentlichen
 Beschaffungswesens vom 21. Juni 1999, SR 0.172.052.68.
 48 Eingefügt durch Nachtrag.
