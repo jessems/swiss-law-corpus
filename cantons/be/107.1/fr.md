@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "107.1"
 title: "Gesetz über die Information der Bevölkerung"
 lang: "fr"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/129803/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/129806/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23090"
 format: "pdf"
 ---
@@ -29,12 +29,16 @@ Art. 2
 2 Sont réputés autorités
 
 a
-b
-c
 
 les organes de l'Etat, de ses établissements et de ses collectivités,
+
+b
+
 les organes des communes, de leurs établissements et des collectivités soumises à la loi sur les
 communes, ainsi que
+
+c
+
 les personnes privées, lorsqu'elles agissent dans l'accomplissement de tâches de droit public à
 elles confiées.
 
@@ -66,7 +70,7 @@ Grand Conseil.
 des dossiers de l'administration.
 Art. 6
 4. Protection de la personnalité
-1 Le caractère public des séances des commissions visées à l'article 4, 2 e alinéa ainsi que le droit de
+1 Le caractère public des séances des commissions visées à l'article 4, 2e alinéa ainsi que le droit de
 
 consulter les documents faisant l'objet des délibérations en vertu de l'article 5 peuvent être limités ou
 suspendus si la protection de la personnalité de tiers l'exige. Des mesures sont prises lors des débats du
@@ -83,9 +87,11 @@ Art. 8
 2 Sont publiques
 
 a
-b
 
 les séances de commissions d'experts en relation avec des révisions de la Constitution et
+
+b
+
 les séances d'autres commissions dont le Conseil-exécutif arrête le caractère public.
 
 3 Il appartient aux commissions de veiller à la protection de la personnalité et au maintien du secret de
@@ -105,19 +111,22 @@ communale. Toute personne ayant le droit de vote peut exiger que ses interventio
 pas enregistrés.
 Art. 11
 2. Séances
-1 Les séances du conseil général ou du conseil de ville sont publiques.
+1 Les séances du conseil général ou du conseil de ville ainsi que celles de l'assemblée régionale d'une
+
+conférence régionale sont publiques. [Teneur du 17. 6. 2007]
 2 Les prises de vues et de sons ou leurs retransmissions par les journalistes accrédités sont autorisées.
 
 Elles ne doivent pas perturber le déroulement des débats du conseil.
-3 Les séances du conseil communal et des commissions ainsi que les procès-verbaux des délibérations
+3 Les séances du conseil communal, du directoire et du secrétariat d'une conférence régionale ainsi que
 
-ne sont pas publics, sauf dispositions contraires d'un acte législatif communal ou décision de l'autorité
-d'institution. [Teneur du 16. 3. 1998]
-Art. 12
+des commissions, tout comme les procès-verbaux des délibérations, ne sont pas publics, sauf dispositions
+contraires d'un acte législatif communal ou décision de l'autorité d'institution. [Teneur du 17. 6. 2007]
+Art. 12 [Teneur du 17. 6. 2007]
 3. Documents
 Les communes garantissent l'accès aux documents servant de base de décision des assemblées
 
-communales, du conseil général ou du conseil de ville. L'article 5 est applicable par analogie.
+communales, du conseil général, du conseil de ville ou de l'assemblée régionale d'une conférence
+régionale. L'article 5 est applicable par analogie.
 5. Groupements de communes
 Art. 13
 Les organes des groupements de communes sont assujettis aux mêmes principes de publicité que les
@@ -146,16 +155,16 @@ Art. 16
 1 Les autorités du canton informent sur toutes les activités d'intérêt général dans la mesure où aucun
 
 intérêt public ou privé prépondérant ne s'y oppose.
-2 L'information est donnée en fonction des circonstances, rapidement, de manière complète, en conformité
+2 L'information est donnée en fonction des circonstances, rapidement, de manière complète, en
 
-aux faits et de façon claire.
+conformité aux faits et de façon claire.
 3 Les médias sont traités de manière égale.
 4 Lorsque les circonstances l'exigent, le public peut être informé directement.
 
 Art. 17
 2. Alertes
 Le Conseil-exécutif désigne les autorités et les services qui, en application de l'article 6 de la loi fédérale
-sur la radio et la télévision [RS 784.40] , sont habilités à faire diffuser des alertes émanant des autorités et
+sur la radio et la télévision [RS 784.40], sont habilités à faire diffuser des alertes émanant des autorités et
 des communiqués urgents de la police.
 Art. 18
 3. Grand Conseil
@@ -168,7 +177,6 @@ Art. 19
 1 Les entreprises publiques et les personnes privées accomplissant une tâche publique informent sur ce
 
 champ de leurs activités selon les mêmes critères que les autorités.
-
 2 Avant des votations populaires les concernant directement, elles informent de manière objective et
 
 adaptée.
@@ -201,26 +209,36 @@ Art. 23
 Les procédures en cours font l'objet d'une information si cela répond à un intérêt public particulier,
 notamment
 a
-b
-c
-d
 
 lorsque la collaboration du public s'impose pour éclaircir une affaire délictueuse;
+
+b
+
 lorsque, en présence d'affaires particulièrement graves ou ayant un caractère sensationnel, une
 information immédiate est indiquée;
+
+c
+
 s'il est indiqué d'éviter la diffusion d'informations erronées ou de corriger de telles informations ou
 pour tranquilliser le public;
+
+d
+
 si la protection ou la mise en garde du public l'exigent.
 
 Art. 24
 9. Procédures closes
 Après la clôture d'une procédure, le public est informé des décisions lorsque
 a
-b
-c
 
 l'information présente un intérêt public;
+
+b
+
 les décisions rendues revêtent un intérêt jurisprudentiel;
+
+c
+
 l'information est diffusée à des fins scientifiques.
 
 Art. 25
@@ -228,14 +246,15 @@ Art. 25
 1 Le Commandement de la police informe le public des incidents dont l'intérêt public commande qu'ils
 
 soient rendus publics sans délai.
-2 Les prérogatives des autorités judiciaires dans les procédures d'enquête préliminaire et d'instruction sont
+2 Les prérogatives des autorités judiciaires dans les procédures d'enquête préliminaire et d'instruction
 
-réservées.
+sont réservées.
 Art. 26
 11. Autorités communales
-1 Les autorités communales informent sur les affaires communales dans la mesure où aucun intérêt public
 
-ou privé prépondérant ne s'y oppose.
+1 Les autorités communales informent sur les affaires communales dans la mesure où aucun intérêt
+
+public ou privé prépondérant ne s'y oppose.
 2 Les communes s'organisent en fonction de leurs possibilités pour garantir l'information.
 
 3. Information sur demande
@@ -260,26 +279,33 @@ Art. 29
 1 Des intérêts publics prépondérants sont en cause en particulier lorsque
 
 a
-b
-c
 
 la publication prématurée de documents de travail internes, de propositions, de projets et de
 documents semblables est susceptible de perturber considérablement le processus de décision;
+
+b
+
 l'information nuirait d'autre manière au public, notamment en compromettant la sécurité publique;
+
+c
+
 le travail occasionné à l'autorité serait disproportionné.
 
 2 Sont réputés intérêts privés prépondérants en particulier
 
 a
-b
-
-c
 
 la protection de la sphère privée;
+
+b
+
 la protection de la personnalité dans des procédures administratives ou judiciaires non closes par
 une décision entrée en force, sauf si la consultation de dossiers se justifie en vertu des
 dispositions de l'article 24 ou découle des dispositions des lois ou codes de procédure
 applicables;
+
+c
+
 le secret commercial ou le secret professionnel.
 
 3 Ces exceptions se rapportent uniquement à la partie digne de protection d'un document ou d'un
@@ -300,8 +326,8 @@ auprès des autorités du canton et des communes.
 3 Il n'est pas perçu d'émolument pour ce type de demande.
 
 IV. Organisation
-1. Accréditation des journalistes
 
+1. Accréditation des journalistes
 Art. 32
 1. Canton
 1 Les journalistes qui suivent régulièrement les affaires bernoises peuvent prétendre à être accrédités par
@@ -330,10 +356,12 @@ procédure et la juridiction administratives.
 2 Dans le cadre de la présente loi
 
 a
-b
 
 la Cour d'appel de la Cour suprême connaît des recours contre les décisions des autorités de la
 juridiction civile et
+
+b
+
 la Chambre d'accusion connaît des recours contre les décisions des autorités de la juridiction
 pénale.
 
@@ -356,11 +384,16 @@ Berne, 2 novembre 1993
 Au nom du Grand Conseil,
 le président: Bieri
 le chancelier: Nuspliger
-ACE n o 1147 du 13 avril 1994: entrée en vigueur le 1 er janvier 1995
-Appendice
 
-2. 11. 1993 L ROB 94-36; en vigueur dès le 1. 1. 1995
+ACE no 1147 du 13 avril 1994: entrée en vigueur le 1er janvier 1995
+Appendice
+2.11.1993 L
+ROB 94–36; en vigueur dès le 1. 1. 1995
 Modifications
-18. 10. 1995 O ROB 95-83 (art. 19); O sur l'organisation et les tâches de la Chancellerie d'Etat; en vigueur
-dès le 1. 1. 1996
-16. 3. 1998 L ROB 98-57 (art. 140); L sur les communes; en vigueur dès le 1. 1. 1999
+18.10.1995 O
+ROB 95–83 (art. 19); O sur l'organisation et les tâches de la Chancellerie d'Etat; en vigueur dès le 1. 1.
+1996
+16.3.1998 L
+ROB 98–57 (art. 140); L sur les communes; en vigueur dès le 1. 1. 1999
+17.6.2007 L
+ROB 07–103 (II.); L sur les communes (LCo); en vigueur dès le 1. 1. 2008
