@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/569"
 title: "Ordonnance du 11 septembre 2002 sur la partie générale du droit des assurances sociales (OPGA)"
 short: "OPGA"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/569/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-569-20070501-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/569/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-569-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des assurances sociales
 830.11
 
 (OPGA)
-du 11 septembre 2002 (Etat le 1er mai 2007)
+du 11 septembre 2002 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -128,9 +128,9 @@ en force de la décision de restitution.
 
 2
 
-Partie générale du droit des assurances sociales - O
+Partie générale du droit des assurances sociales – O
 
-Art. 5
+Art. 52
 
 830.11
 
@@ -138,37 +138,35 @@ Situation difficile
 
 1 Il y a situation difficile, au sens de l’art. 25, al. 1, LPGA, lorsque les dépenses
 
-reconnues par la loi fédérale du 19 mars 1965 sur les prestations complémentaires à
-l’assurance-vieillesse, survivants et invalidité (LPC)2 et les dépenses supplémentaires au sens de l’al. 4 sont supérieures aux revenus déterminants selon la LPC.
+reconnues par la loi du 6 octobre 2006 sur les prestations complémentaires (LPC)3 et
+les dépenses supplémentaires au sens de l’al. 4 sont supérieures aux revenus déterminants selon la LPC.
 2 Sont pris en considération pour effectuer le calcul des dépenses reconnues prescrit
 
 à l’al. 1:
 a.
 
-pour les personnes vivant à domicile:
-1. comme montant destiné à la couverture des besoins vitaux: les montants
-maximaux indiqués à l’art. 3b, al. 1, let. a, LPC,
-2. comme loyer: le montant maximal au sens de l’art. 5, al. 1, let. b, LPC;
+pour les personnes vivant à domicile: comme loyer, le montant maximal respectif au sens de l’art. 10, al. 1, let. b, LPC;
 
 b.
 
-pour les personnes vivant dans un home: un montant de 4800 francs par an
-pour les dépenses personnelles;
+pour les personnes vivant dans un home ou dans un hôpital: un montant de
+4800 francs par an pour les dépenses personnelles;
 
 c.
 
 pour toutes les personnes, comme montant forfaitaire pour l’assurance obligatoire des soins: la prime la plus élevée pour la catégorie de personnes en
-cause, conformément à la version en vigueur de l’ordonnance du DFI relative aux primes moyennes cantonales de l’assurance obligatoire des soins
-pour le calcul des prestations complémentaires3.4
+cause, conformément à la version en vigueur de l’ordonnance du DFI relative aux primes moyennes cantonales et régionales de l’assurance obligatoire
+des soins pour le calcul des prestations complémentaires4.
 
-3 La franchise pour les immeubles au sens de l’art. 3c, al. 1, let. c, LPC s’élève à
-75 000 francs. L’imputation de la fortune des bénéficiaires de rente de vieillesse
-vivant dans un home ou un hôpital (art. 3c, al. 1, let. c, LPC) équivaut à un dixième.
-Pour un invalide partiel, seul le revenu effectivement réalisé est pris en considération. Une éventuelle limite cantonale pour les frais de home ou d’hôpital n’est pas
-prise en considération.
+3 L’imputation de la fortune des personnes vivant dans un home ou dans un hôpital
+
+s’élève à un quinzième; pour les bénéficiaires de rente de vieillesse vivant dans un
+home ou dans un hôpital, elle équivaut à un dixième. Pour un invalide partiel, seul le
+revenu effectivement réalisé est pris en considération. Une éventuelle limite cantonale pour les frais de home n’est pas prise en considération.
 4 Sont prises en considération les dépenses supplémentaires suivantes:
 
 2
+
 3
 4
 
@@ -182,13 +180,14 @@ b.
 
 c.
 
-4000 francs pour chaque orphelin ou chaque enfant donnant droit à une rente
-pour enfant de l’AVS ou de l’AI.
+4000 francs pour les enfants ayant droit à une rente d’orphelin ou donnant
+droit à une rente pour enfant de l’AVS ou de l’AI.
 
+Nouvelle teneur selon le ch. I 15 de l’O du 7 nov. 2007 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
+depuis le 1er janv. 2008 (RO 2007 5823).
 RS 831.30
 RS 831.309.1
-Nouvelle teneur selon le ch. I de l’O du 22 sept. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4139).
 
 3
 
@@ -201,20 +200,7 @@ Section 3
 Intérêts moratoires sur les prestations
 (art. 26, al. 2, LPGA)
 
-Art. 6
-
-Droit
-
-N’ont pas droit à des intérêts moratoires, au sens de l’art. 26, al. 2, LPGA:
-a.
-
-l’ayant droit ou ses héritiers, lorsque des prestations accordées rétroactivement sont versées à un tiers;
-
-b.
-
-les tiers qui ont consenti des avances ou qui ont avancé des prestations, ou
-qui peuvent prétendre à des versements rétroactifs au sens de l’art. 2, al. 3.
-
+Art. 65
 Art. 7
 
 Taux de l’intérêt et calcul
@@ -247,13 +233,14 @@ Forme
 
 nes d’exécution. Sur demande du requérant, l’assureur peut lui fournir les copies des
 pièces du dossier. Sont réservés les art. 47, al. 2, LPGA et 8, al. 5, de la loi fédérale
-du 19 juin 1992 sur la protection des données5.
+du 19 juin 1992 sur la protection des données6.
 3 L’assureur doit remettre pour consultation les pièces du dossier ou des copies de
 
 celles-ci:
 
 5
 6
+7
 
 4
 
@@ -264,12 +251,14 @@ aux autorités;
 b.
 
 aux autres assureurs, ainsi qu’aux personnes habilitées à représenter les parties devant les tribunaux au sens de l’art. 2 de la loi du 23 juin 2000 sur la
-libre circulation des avocats6.
+libre circulation des avocats7.
 
+Abrogé par le ch. II 1 de l’O du 28 sept. 2007, avec effet au 1er janv. 2008
+(RO 2007 5155).
 RS 235.1
 RS 935.61
 
-Partie générale du droit des assurances sociales - O
+Partie générale du droit des assurances sociales – O
 
 Art. 9
 
@@ -280,10 +269,10 @@ Coûts
 1 La consultation du dossier est en principe gratuite.
 2 Un émolument calculé conformément à l’ordonnance du 10 septembre 1969 sur les
 
-frais et indemnités en procédure administrative7 peut être perçu si la consultation du
+frais et indemnités en procédure administrative8 peut être perçu si la consultation du
 dossier occasionne un volume de travail particulièrement important. Est réservé
 l’art. 2 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des
-données8.
+données9.
 
 Section 2
 
@@ -301,13 +290,13 @@ a.
 
 sujette à opposition, conformément à l’art. 52 LPGA, et qui a pour objet une
 prestation ou la restitution d’une prestation fondées sur la loi fédérale du
-25 juin 1982 sur l’assurance-chômage9;
+25 juin 1982 sur l’assurance-chômage10;
 
 b.
 
 prise par un organe d’exécution en matière de sécurité au travail au sens des
 art. 47 à 51 de l’ordonnance du 19 décembre 1983 sur la prévention des
-accidents10.
+accidents11.
 
 3 Dans les autres cas, l’opposition peut être formée au choix par écrit ou par oral,
 
@@ -326,10 +315,10 @@ Effet suspensif
 
 1 L’opposition a un effet suspensif, sauf:
 
-7
 8
 9
 10
+11
 
 a.
 
@@ -369,13 +358,13 @@ sion à l’avantage ou au détriment de l’opposant.
 
 à ce dernier l’occasion de retirer son opposition.
 
-Section 311
+Section 312
 
 Frais d’assistance gratuite d’un conseil juridique
 
 Art. 12a
 Les art. 8 à 13 du règlement du 11 décembre 2006 concernant les frais, dépens et
-indemnités fixés par le Tribunal administratif fédéral12 sont applicables par analogie
+indemnités fixés par le Tribunal administratif fédéral13 sont applicables par analogie
 aux frais d’avocat d’une partie au bénéfice de l’assistance gratuite d’un conseil
 juridique.
 
@@ -404,8 +393,8 @@ surance en cas d’accidents ou l’assurance militaire font également valoir l
 de l’assurance-vieillesse et survivants et celui de l’assurance-invalidité. L’office
 fédéral passe à cet effet des conventions avec elles.
 
-11
 12
+13
 
 6
 
@@ -413,7 +402,7 @@ Introduite par le ch. II de l’O du 21 fév. 2007, en vigueur depuis le 1er mai
 (RO 2007 1075).
 RS 173.320.2
 
-Partie générale du droit des assurances sociales - O
+Partie générale du droit des assurances sociales – O
 
 Art. 15
 
@@ -421,7 +410,7 @@ Art. 15
 
 Exercice du recours de l’assurance-chômage
 
-Les organes d’exécution de l’assurance-chômage compétents en vertu de la loi fédérale du 25 juin 1982 sur l’assurance-chômage13 exercent les prétentions récursoires
+Les organes d’exécution de l’assurance-chômage compétents en vertu de la loi fédérale du 25 juin 1982 sur l’assurance-chômage14 exercent les prétentions récursoires
 de l’assurance-chômage. Celles-ci peuvent également être exercées par le Secrétariat
 d’Etat à l’économie.
 Art. 16
@@ -481,7 +470,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2003.
 
-13
+14
 
 RS 837.0
 
