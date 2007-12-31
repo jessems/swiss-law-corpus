@@ -1,106 +1,99 @@
 ---
 jurisdiction: "SH"
 number: "823.201"
-title: "Vollziehungsverordnung zum Bundesgesetz über die minimalen Arbeits- und Lohnbedingungen für in die Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer und flankierende Massnahmen"
+title: "Vollziehungsverordnung zu den Bundesgesetzen über die minimalen Arbeits- und Lohnbedingungen für in die Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer und flankierende Massnahmen sowie über Massnahmen zur Bekämpfung der Schwarzarbeit"
 lang: "de"
-version: "2004-06-01"
-source: "https://www.lexfind.ch/tolv/72280/de"
+version: "2008-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/823.201/versions/1381/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14305"
-format: "pdf"
+format: "lexwork"
 ---
 
-Vollziehungsverordnung
-zum Bundesgesetz über die minimalen Arbeits- und Lohnbedingungen für in die Schweiz entsandte
-Arbeitnehmerinnen und Arbeitnehmer und flankierende Massnahmen
-vom 13. April 2004
+823.201
+
+Vollziehungsverordnung zu den Bundesgesetzen über die minimalen Arbeits- und Lohnbedingungen für in die Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer und flankierende Massnahmen sowie über Massnahmen zur Bekämpfung der Schwarzarbeit \*
+
+Vom 13.04.2004 (Stand 01.01.2008)
 
 Der Regierungsrat des Kantons Schaffhausen,
-gestützt auf Art. 7 Abs. 1 lit. b und d, Art. 7 Abs. 5 und Art. 13 des Bundesgesetzes über die minimalen Arbeits- und Lohnbedingungen für in die
-Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer und flankierende Massnahmen (Bundesgesetz über die in die Schweiz entsandte
-Arbeitnehmerinnen und Arbeitnehmer [EntsG]) vom 8. Oktober 1999 und Art. 9 Abs. 3, Art. 10, und Art. 14 Abs. 1 der Verordnung über die in
-die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer [EntsV] vom 21. Mai 2003,
-verordnet:
 
-I.
+gestützt auf Art. 7 Abs. 1 lit. b und d, Art. 7 Abs. 5 und Art. 13 des Bundesgesetzes über die minimalen Arbeits- und Lohnbedingungen für in die Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer und flankierende Massnahmen (Bundesgesetz über die in die Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer [EntsG]) vom 8. Oktober 1999 und Art. 9 Abs. 3, Art. 10 und Art. 14 Abs. 1 der Verordnung über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer [EntsV] vom 21. Mai 2003 sowie Art. 4 Abs. 1 und Art. 13 Abs. 1 des Bundesgesetzes über Massnahmen zur Bekämpfung der Schwarzarbeit (Bundesgesetz gegen die Schwarzarbeit [BGSA]) vom 17. Juni 2005 und Art. 2 Abs. 4 der Verordnung über Massnahmen zur Bekämpfung der Schwarzarbeit (Verordnung gegen die Schwarzarbeit [VOSA]) vom 6. September 2006, \*
 
-Zuständigkeiten
+beschliesst:
 
-§ 1
-Kantonales Arbeitsamt
+# 1 Zuständigkeiten
 
-Der Vollzug obliegt dem kantonalen Arbeitsamt, soweit nachfolgend oder in der übrigen kantonalen Gesetzgebung nichts anderes bestimmt ist.
-Es ist insbesondere die zuständige Behörde gemäss Art. 7 Abs. 1 lit. d des Bundesgesetzes über die minimalen Arbeits- und Lohnbedingungen
-für in die Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer und flankierende Massnahmen.
-§ 2
-Departement
+###### § 1 Kantonales Arbeitsamt
 
-Das Volkswirtschaftsdepartement entscheidet über Streitigkeiten nach Art. 360b Abs. 5 des Obligationenrechts.
+<sup>1</sup> Der Vollzug obliegt dem kantonalen Arbeitsamt, soweit nachfolgend oder in der übrigen kantonalen Gesetzgebung nichts anderes bestimmt ist. Es ist insbesondere die zuständige Behörde gemäss Art. 7 Abs. 1 lit. d EntsG und Art. 13 Abs. 1 BGSA sowie das kantonale Kontrollorgan im Sinne von Art. 4 Abs. 1 BGSA. \*
 
-II.
+###### § 2 Departement
 
-Tripartite Kommission
+<sup>1</sup> Das Volkswirtschaftsdepartement entscheidet über Streitigkeiten nach Art. 360b Abs. 5 des Obligationenrechts.
 
-§ 3
-Tripartite Kommission
+# 2 Behörden, Organisationen und Kontrollorgane \*
 
-Wahl, Zusammensetzung und Organisation der tripartiten Kommission richten sich nach den §§ 6 und 8 der Arbeitsvermittlungsverordnung. Die
-tripartite Kommission nimmt die Umsetzung der ihr von der Bundesgesetzgebung auferlegten Aufgaben wahr.
-§ 4
-Reglement
+###### § 3 Tripartite Kommission
 
-Das Volkswirtschaftsdepartement erlässt ein Reglement, welches insbesondere die Arbeitsweise der tripartiten Kommission regelt sowie die
-Modalitäten der Entschädigungen nach Art. 9 der Verordnung über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer
-bestimmt.
+<sup>1</sup> Wahl, Zusammensetzung und Organisation der tripartiten Kommission richten sich nach den §§ 6 und 8 der Arbeitsvermittlungsverordnung. \*
 
-III.
+###### § 4 \* Aufgaben und Reglemente
 
-Rechtsschutz
+<sup>1</sup> Die tripartite Kommission nimmt die Umsetzung der ihr von der Bundesgesetzgebung auferlegten Aufgaben wahr. Die tripartite Kommission nach Art. 360b OR und die durch Gesamtarbeitsverträge eingesetzten paritätischen Organe informieren das kantonale Arbeitsamt auch über Feststellungen, die sie im Rahmen ihrer Tätigkeit machen und die Anhaltspunkte für das Vorliegen von Schwarzarbeit sind.
 
-§ 5
-Rechtsschutz
+<sup>2</sup> Das kantonale Arbeitsamt und die tripartite Kommission tauschen die für den Vollzug des BGSA notwendigen Informationen und Unterlagen aus.
 
-Gegen Entscheide des kantonalen Arbeitsamtes kann innert 20 Tagen seit Eröffnung beim Regierungsrat Rekurs erhoben werden.
+<sup>3</sup> Die tripartite Kommission hat bei der Definition der zu kontrollierenden Branchen beratende Funktion.
 
-IV.
+<sup>4</sup> Die Behörden und Organisationen nach Art. 11 Abs. 1 BGSA melden dem kantonalen Arbeitsamt die erhobenen Gebühren und Bussenverfügungen.
 
-Änderung bisherigen Rechts
+<sup>5</sup> Die Verantwortung für den Inhalt übermittelter Daten sowie die Einhaltung des damit verbundenen Datenschutzes und der Schweigepflicht liegt bei den ursprünglichen Datenlieferanten.
 
-§ 6
-Änderung bisherigen Rechts
+<sup>6</sup> Das Volkswirtschaftsdepartement erlässt Reglemente, welche insbesondere die Arbeitsweise des Kontrollorgans nach Art. 4 Abs. 1 BGSA und der tripartiten Kommission regeln sowie die Modalitäten der Entschädigungen nach Art. 9 EntsV bestimmen.
 
-Die Arbeitsvermittlungsverordnung vom 16. Januar 1996 wird wie folgt geändert:
-§
+# 3 Rechtsschutz
 
-6 Abs. 1 und 2
+###### § 5 Rechtsschutz
 
-1 Der Regierungsrat wählt auf die ordentliche Amtsdauer eine aus elf Mitgliedern bestehende tripartite Kommission sowie je eine
+<sup>1</sup> Gegen Entscheide des kantonalen Arbeitsamtes kann innert 20 Tagen seit Eröffnung beim Regierungsrat Rekurs erhoben werden.
 
-Stellvertretung.
-2 Der Kommission gehören je drei Vertreterinnen oder Vertreter von Arbeitgeber- und Arbeitnehmerorganisationen und des kantonalen
+# 4 Änderung bisherigen Rechts
 
-Arbeitsamtes an. Je eine Vertreterin oder ein Vertreter der kantonalen Arbeitslosenkasse sowie des kantonalen Berufsbildungsamtes ist
-Mitglied mit beratender Stimme.
-§
+###### § 6 Änderung bisherigen Rechts[^1]
 
-8 Abs. 5 und 6
+# 5 Schlussbestimmungen
 
-5 Die Kommission ist beschlussfähig, wenn mindestens je zwei stimmberechtigte Mitglieder bzw. Stellvertreter der Arbeitgeber- und
+###### § 7 In-Kraft-Treten
 
-Arbeitnehmerorganisationen sowie des kantonalen Arbeitsamtes anwesend sind.
-6 Beschlüsse können in dringenden Fällen auf schriftlichem Weg gefasst werden. Solche Beschlüsse erfordern die Zustimmung von zwei
+<sup>1</sup> Diese Verordnung tritt am 1. Juni 2004 in Kraft.
 
-Dritteln aller stimmberechtigter Mitglieder.
-7 (bisheriger Abs. 5).
+<sup>2</sup> Sie ist im Amtsblatt zu veröffentlichen[^2] und in die kantonale Gesetzessammlung aufzunehmen.
 
-V.
+Abl. 2004, S. 519
 
-Schlussbestimmungen
+# Änderungstabelle - Nach Beschluss
 
-§ 7
-In-Kraft-Treten
-1 Diese Verordnung tritt am 1. Juni 2004 in Kraft.
-2 Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 13.04.2004 | 01.06.2004 | Erlass | Erstfassung | Abl. 2004, S. 519 |
+| 21.08.2007 | 01.01.2008 | Erlasstitel | geändert | Abl. 2007, S. 1249 |
+| 21.08.2007 | 01.01.2008 | Ingress | geändert | Abl. 2007, S. 1249 |
+| 21.08.2007 | 01.01.2008 | § 1 Abs. 1 | geändert | Abl. 2007, S. 1249 |
+| 21.08.2007 | 01.01.2008 | Titel 2 | geändert | Abl. 2007, S. 1249 |
+| 21.08.2007 | 01.01.2008 | § 3 Abs. 1 | geändert | Abl. 2007, S. 1249 |
+| 21.08.2007 | 01.01.2008 | § 4 | totalrevidiert | Abl. 2007, S. 1249 |
 
-Fussnoten:
-Amtsblatt 2004, S. 519
-1) Amtsblatt 2004, S. 519.
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 13.04.2004 | 01.06.2004 | Erstfassung | Abl. 2004, S. 519 |
+| Erlasstitel | 21.08.2007 | 01.01.2008 | geändert | Abl. 2007, S. 1249 |
+| Ingress | 21.08.2007 | 01.01.2008 | geändert | Abl. 2007, S. 1249 |
+| § 1 Abs. 1 | 21.08.2007 | 01.01.2008 | geändert | Abl. 2007, S. 1249 |
+| Titel 2 | 21.08.2007 | 01.01.2008 | geändert | Abl. 2007, S. 1249 |
+| § 3 Abs. 1 | 21.08.2007 | 01.01.2008 | geändert | Abl. 2007, S. 1249 |
+| § 4 | 21.08.2007 | 01.01.2008 | totalrevidiert | Abl. 2007, S. 1249 |
+
+[^1]: Gegenstandslos.
+[^2]: Amtsblatt 2004, S. 519.
