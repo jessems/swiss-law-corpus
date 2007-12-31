@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "495.100"
 title: "Gesetz über die Förderung des kulturellen Lebens"
 lang: "de"
-version: "1969-04-01"
-source: "https://www.lexfind.ch/tolv/2123/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/2127/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/760"
 format: "pdf"
 ---
@@ -35,21 +35,34 @@ sche Sammlung und eine ur- und frühgeschichtliche Sammlung.
 Diese Institutionen führen periodisch in allen Kantonsteilen Ausstellungen von kulturellen, künstlerischen und wissenschaftlichen Werken
 durch.
 § 3
-Der Kanton unterstützt in Zusammenarbeit mit den zuständigen Gemein- Denkmalpflege
-debehörden die Untersuchung, die Erhaltung und die Pflege schutzwürdiger historischer Denkmäler. Er kann auch selbst wissenschaftliche
-Ausgrabungen und Restaurationen durchführen.
+1
+Der Kanton unterstützt in Zusammenarbeit mit den zuständigen Gemein- Denkmalpflege;
+Programmvereindebehörden die Untersuchung, die Erhaltung und die Pflege schutzwür- barungen mit dem
+Bund 2)
 
 1) AGS
 
 Bd. 1 S. 1; den genannten Bestimmungen entspricht heute § 36 der
 Verfassung des Kantons Aargau vom 25. Juni 1980, in Kraft seit 1. Januar 1982
 (SAR 110.000).
+2) Fassung gemäss Ziff. I./5. des Gesetzes zur Umsetzung der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen im
+Kanton Aargau (NFA-Gesetz Aargau, NFAG) vom 26. Juni 2007, in Kraft seit
+1. Januar 2008 (AGS 2007 S. 334).
 
 1
 
 495.100
 
-Erwachsenenbildung
+Förderung des kulturellen Lebens
+
+diger historischer Denkmäler. Er kann auch selbst wissenschaftliche
+Ausgrabungen und Restaurationen durchführen.
+2
+Der Regierungsrat ist im Rahmen der bewilligten Globalkredite und
+beschlossenen Ziele endgültig zuständig für den Abschluss von Programmvereinbarungen gemäss Art. 13 des Bundesgesetzes über den
+Natur- und Heimatschutz (NHG) vom 1. Juli 1966 1). 2)
+§ 4 3)
 
 Kulturelles
 Gemeinschaftsleben
@@ -60,17 +73,6 @@ und Künstlern
 
 Kuratorium
 
-Subsidiarität
-
-2
-
-Förderung des kulturellen Lebens
-
-§ 4
-Der Kanton fördert die geistige Entfaltung des Einzelnen und die Anteilnahme der Bevölkerung an Zeitproblemen durch:
-a) Unterstützung privater Organisationen, die sich die allgemeine Weiterbildung der Erwachsenen zum Ziele setzen,
-b) Beiträge an Bildungsinstitutionen der Einwohner- und Ortsbürgergemeinden,
-c) Beiträge an Errichtung und Betrieb von Stätten der geistigen Auseinandersetzung und der Begegnung zwischen verschiedenen Bevölkerungsgruppen.
 § 5
 Der Kanton fördert die kulturellen Bestrebungen in Dorf und Stadt durch:
 a) Beiträge an die ausserberufliche Ausbildung von Trägern des lokalen
@@ -94,15 +96,25 @@ und Kantonsteile angemessen vertreten sein sollen.
 Der Grosse Rat wählt sechs Mitglieder des Kuratoriums. Der Regierungsrat ergänzt auf elf und bestimmt den Präsidenten.
 3
 Ein Mitglied kann dem Kuratorium während höchstens drei Amtsperioden angehören.
-§ 8
-Wenn Bund, Kanton oder Gemeinde rechtlich verpflichtet oder tatsächlich
-in der Lage sind, eine kulturelle Aufgabe zu erfüllen, werden durch das
-Kuratorium in der Regel keine Beiträge gewährt.
+1) SR 451
+2) Eingefügt durch Ziff. I./5. des Gesetzes zur Umsetzung der Neugestaltung des
+
+Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen im
+Kanton Aargau (NFA-Gesetz Aargau, NFAG) vom 26. Juni 2007, in Kraft seit
+1. Januar 2008 (AGS 2007 S. 334).
+3) Aufgehoben durch Ziff. II./2. des Gesetzes über die Berufs- und Weiterbildung
+(GBW) vom 6. März 2007, in Kraft seit 1. Januar 2008 (AGS 2007 S. 310).
+
+2
 
 Förderung des kulturellen Lebens
 
 495.100
 
+§ 8
+Wenn Bund, Kanton oder Gemeinde rechtlich verpflichtet oder tatsächlich Subsidiarität
+in der Lage sind, eine kulturelle Aufgabe zu erfüllen, werden durch das
+Kuratorium in der Regel keine Beiträge gewährt.
 § 9
 Das Kuratorium legt dem Regierungsrat zuhanden des Grossen Rates Aufsicht
 alljährlich den Voranschlag, den Geschäftsbericht und die Rechnung vor.
