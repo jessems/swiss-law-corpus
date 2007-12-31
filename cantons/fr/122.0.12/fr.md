@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/18736/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/18738/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "pdf"
 ---
@@ -106,7 +106,8 @@ j) l’agriculture et la viticulture ;
 k) l’enseignement professionnel agricole, agro-alimentaire, forestier et en
 économie familiale ;
 l) les améliorations foncières ;
-m) les affaires vétérinaires ;
+m) les affaires vétérinaires, le contrôle des denrées alimentaires et le
+contrôle des substances et préparations dangereuses ;
 n) l’assurance des animaux de rente ;
 o) la protection des animaux ;
 p) les forêts, les mesures de protection contre les catastrophes naturelles
@@ -117,19 +118,20 @@ Art. 5
 Direction de l’économie et de l’emploi
 La Direction de l’économie et de l’emploi a dans ses attributions :
 a) le développement économique ;
-b) la politique de l’emploi et la lutte contre le chômage ;
 3
 
 Attributions des Directions et de la Chancellerie – O
 
 122.0.12
 
+b)
 c)
 d)
 e)
 f)
 g)
 
+la politique de l’emploi et la lutte contre le chômage ;
 les relations du travail ;
 la protection des travailleurs ;
 le registre du commerce ;
@@ -156,8 +158,7 @@ d) les professions de la santé ;
 e) la police sanitaire ;
 f) les soins dentaires scolaires ;
 g) la consultation en matière de grossesse et l’information sexuelle ;
-h) le contrôle des denrées alimentaires, des toxiques et des agents
-thérapeutiques ;
+h) le contrôle des agents thérapeutiques non vétérinaires ;
 i) l’aide sociale ;
 j) les assurances sociales ;
 k) le bien-être des personnes âgées ;
