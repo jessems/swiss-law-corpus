@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "481.4.12"
 title: "Verordnung über die Prüfungen am Konservatorium"
 lang: "de"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/22046/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/22047/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5030"
 format: "pdf"
 ---
@@ -66,8 +66,11 @@ Stellvertreterin oder einen Stellvertreter.
 müssen ein Gesuch einreichen, sobald sie den Namen der Examinatorin
 oder des Examinators erfahren.
 Art. 4
+
 b) Ausstand eines anderen Mitglieds der Prüfungskommission
+
 1 Ist ein Mitglied der Prüfungskommission mit der Kandidatin oder dem
+
 Kandidaten in direkter Linie oder in der Seitenlinie bis und mit dem
 vierten Grad verwandt oder verschwägert oder ist es Vormundin oder
 Vormund der Kandidatin oder des Kandidaten, so muss es in den Ausstand
@@ -146,13 +149,15 @@ Kandidaten beauftragen.
 
 Art. 12
 Prüfungsverlauf
-1 Die Prüfungen finden unter Ausschluss der Öffentlichkeit statt. Die
+Die Prüfungen finden unter Ausschluss der Öffentlichkeit statt. Die
 Lehrerin oder der Lehrer der Kandidatin oder des Kandidaten ist
 anwesend.
 2 Geprüft wird das für jede Stufe festgelegte Ausbildungsprogramm; die
 Prüfung dauert 15 Minuten für den Übertritt in die Mittelstufe, 20 Minuten
 für den Übertritt in die Sekundarstufe und 25 Minuten für den Übertritt in
 die Amateurzertifikats- oder Vorstudienzertifikatsstufe.
+1
+
 Art. 13
 
 Ergebnis
@@ -166,15 +171,18 @@ getroffen.
 mitgeteilt und begründet. Ein negativer Entscheid wird innert zehn Tagen
 nach der mündlichen Mitteilung schriftlich und mit kurzer Begründung
 bestätigt.
-
 Art. 14
 b) Erfolg
 Wer die Übertrittsprüfung bestanden hat, wird zur nächst höheren Stufe
 zugelassen und erhält eine Bestätigung der Direktion.
 Art. 15
+
 c) Misserfolg
+
 1 Wer die Übertrittsprüfung nicht bestanden hat, kann im darauf folgenden
+
 Jahr ein zweites Mal zur Prüfung zugelassen werden.
+
 2 Ein zweiter Misserfolg ist endgültig.
 
 4
@@ -240,14 +248,21 @@ finden die Prüfungen unter Ausschluss der Öffentlichkeit statt.
 3. Abschlussprüfung
 Art. 21
 Begriff
-1 Die Abschlussprüfung besteht aus einem instrumentalen oder vokalen
+Die Abschlussprüfung besteht aus einem instrumentalen oder vokalen
 Vortrag vor der Prüfungskommission.
 2 Der Vortrag dauert 30–45 Minuten.
+1
+
 Art. 22
+
 Gegenstand der Prüfung
+
 1 Der Vortrag umfasst Werke aller Epochen und Stile, soweit ein solches
+
 Repertoire vorhanden ist.
+
 2 Die von den Kandidatinnen oder Kandidaten und ihren Dozentinnen oder
+
 Dozenten ausgewählten Stücke werden der Direktion etwa vier Monate vor
 der Prüfung vorgeschlagen. Die Direktion kann von den Kandidatinnen
 und Kandidaten verlangen, dass sie das Programm ändern.
@@ -267,7 +282,6 @@ Konservatorium, Prüfungen – V
 
 Studienzertifikats muss demjenigen der Prüfungen für die Erlangung des
 MHS-Diploms (Art. 36) entsprechen.
-
 Art. 23
 
 Ergebnis
@@ -387,14 +401,13 @@ Höheres
 Studienzertifikat für Blasorchesterleitung (Studiengang IV).
 Art. 37
 Zusammensetzung der Prüfungskommission
-Der Prüfungskommission gehören mindestens drei Mitglieder an: die
+1 Der Prüfungskommission gehören mindestens drei Mitglieder an: die
 Direktorin oder der Direktor und zwei Expertinnen oder Experten.
 2 Die Prüfungskommission wird von der Direktorin oder vom Direktor
 präsidiert. Sie oder er ist für die Zusammenstellung der
 Prüfungskommission und die Prüfungsorganisation verantwortlich.
 3 Die Dozentin oder der Dozent der Kandidatin oder des Kandidaten kann
 bei der Prüfung anwesend sein.
-1
 
 9
 
@@ -414,9 +427,12 @@ Prüfungskommission und findet in der Regel acht Wochen vor der
 Abschlussprüfung statt.
 2 Die Ausscheidungsprüfung dauert 30–45 Minuten.
 Art. 40
+
 Allgemeine Zulassungsbedingungen für die Abschlussprüfung
+
 1 Die Direktion entscheidet über die Zulassung zur Abschlussprüfung.
 2 Um zur Abschlussprüfung zugelassen zu werden, muss die Kandidatin
+
 oder der Kandidat:
 a) den Unterricht in einer MHS-Klasse während mindestens acht
 Semestern regelmässig besucht haben;
@@ -427,10 +443,15 @@ bestanden haben;
 e) sich mindestens vier Monate vor Beginn der Prüfungen für die
 Ausscheidungsprüfung angemeldet haben.
 Art. 41
+
 Allgemeiner Gegenstand der Prüfung
+
 1 Die Prüfung dauert 30–45 Minuten und besteht im Vortrag von Werken
+
 aus allen Epochen und Stilen, sofern ein solches Repertoire vorhanden ist.
+
 2 Die von den Kandidatinnen und Kandidaten und ihren Dozentinnen und
+
 Dozenten ausgewählten Werke werden der Direktion etwa vier Monate vor
 dem Prüfungstermin vorgelegt. Die Direktion kann von der Kandidatin
 oder vom Kandidaten eine Änderung des Programms verlangen.
@@ -543,9 +564,9 @@ innert dreissig Tagen ab Mitteilung bei der EKSD Beschwerde erhoben
 werden.
 2 Die EKSD prüft den Entscheid der Examinatorin oder des Examinators
 auf Einhaltung der Organisations- und Verfahrensregeln und auf Willkür.
-Art. 54 bb) beim Verwaltungsgericht
-Gegen den Entscheid der EKSD kann beim Verwaltungsgericht
-Beschwerde erhoben werden. Die Bestimmungen des Gesetzes über die
+Art. 54 bb) beim Kantonsgericht
+Gegen den Entscheid der EKSD kann beim Kantonsgericht Beschwerde
+erhoben werden. Die Bestimmungen des Gesetzes über die
 Verwaltungsrechtspflege sind anwendbar.
 Art. 55
 
@@ -571,9 +592,9 @@ Konservatorium, Prüfungen – V
 481.4.12
 
 Art. 57
-bb) beim Verwaltungsgericht
-Gegen den Entscheid der EKSD kann beim Verwaltungsgericht
-Beschwerde erhoben werden. Die Bestimmungen des Gesetzes über die
+bb) beim Kantonsgericht
+Gegen den Entscheid der EKSD kann beim Kantonsgericht Beschwerde
+erhoben werden. Die Bestimmungen des Gesetzes über die
 Verwaltungsrechtspflege sind anwendbar.
 Art. 58
 Aufhebung bisherigen Rechts
