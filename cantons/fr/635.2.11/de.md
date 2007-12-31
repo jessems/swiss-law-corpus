@@ -1,55 +1,83 @@
 ---
 jurisdiction: "FR"
 number: "635.2.11"
-title: "Beschluss betreffend die Anwendung des Gesetzes vom 4. Mai 1934 über die Einregistrierungsgebühren"
+title: "Verordnung über die Erbschafts- und Schenkungssteuer"
 lang: "de"
-version: "1997-02-01"
-source: "https://www.lexfind.ch/tolv/29074/de"
+version: "2008-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/635.2.11/versions/8684/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6134"
-format: "pdf"
+format: "lexwork"
 ---
 
 635.2.11
-Beschluss
-vom 26. Juni 1979
 
-betreffend die Anwendung des Gesetzes vom 4. Mai 1934
-über die Einregistrierungsgebühren
+Verordnung über die Erbschafts- und Schenkungssteuer
+
+(ESchV)
+
+vom 14.10.2008 (Fassung in Kraft getreten am 01.01.2008)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf die Artikel 14 Bst. e Abs. 1, 36 und 74 Abs. 2 des Gesetzes
-vom 4. Mai 1934 über die Einregistrierungsgebühren;
-auf Antrag der Finanzdirektion,
+
+gestützt auf das Gesetz vom 14. September 2007 über die Erbschafts- und Schenkungssteuer (ESchG);
+
+in Erwägung:
+
+Die Artikel 18 Abs. 3 und 19 ESchG delegieren die Zuständigkeit zur Festsetzung der für die Kapitalisierung von Nutzniessung, Wohnrecht und periodischen Leistungen (Zeitrenten oder Leibrenten) sowie Baurecht notwendigen Sätze (Faktoren) an den Staatsrat.
+
+Für die Nutzniessung und das Wohnrecht muss vor der Bestimmung des Kapitalisierungssatzes dieser Rechte der je nach belastetem Gut unterschiedliche durchschnittliche jährliche Ertrag bestimmt werden.
+
+Nach Artikel 31 Abs. 2 ESchG legt der Staatsrat den Satz der auf den Gemeinde-Zusatzabgaben geschuldeten Inkassoprovision fest. Der in Artikel 2 Abs. 2 des Beschlusses vom 18. Dezember 1990 über die Erhebung einer Zusatzgebühr zugunsten der Gemeinden im Bereich der Einregistrierungsgebühren festgesetzte Satz von 2 % soll beibehalten werden.
+
+Auf Antrag der Finanzdirektion,
 
 beschliesst:
-Art. 1
-Die im Artikel 14 Bst. e Abs. 1 des Gesetzes vom 4. Mai 1934 über die
-Einregistrierungsgebühren (GEG) erwähnten Durchschnittssätze werden
-wie folgt festgesetzt:
-– für Kapitalien
-4%
-– für landwirtschaftl. Grundstücke
-2%
-– für nichtlandwirtschaftl. Grundstücke 4½ %
-– für Mobiliar
-1 %, berechnet auf den vom
-Friedensrichter
-festgesetzten
-Inventarwert
-Art. 2
-Der Zinssatz für die Rückerstattung nicht geschuldeter Gebühren ist gleich
-dem in Ausführung von Artikel 149 Abs. 4 des Gesetzes vom 7. Juli 1972
-über die Kantonssteuern festgesetzten Zinssatz.
-Art. 3
-1 Die Finanzdirektion ist mit dem Vollzug dieses Beschlusses beauftragt,
-welcher am 1. Juli 1979 in Kraft tritt.
 
-1
+###### Art. 1
 
-635.2.11
-2
+<sup>1</sup> Bei Vermögenswerten, die mit einer Nutzniessung belastet sind, wird der für die Kapitalisierung dieses Rechts massgebende jährliche Ertrag nach folgenden Durchschnittssätzen festgelegt:
 
-Der Beschluss ist im Amtsblatt zu veröffentlichen, in die Amtliche
-Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
+- a) für Kapitalien:
+- b) für nichtlandwirtschaftliche Grundstücke:
+- c) für landwirtschaftliche Grundstücke:
+- d) für bewegliche Vermögenswerte:
 
-2
+<sup>2</sup> Der jährliche Ertrag des Wohnrechts entspricht dem in Anwendung des Beschlusses vom 9. April 1992 über die Besteuerung der nichtlandwirtschaftlichen Liegenschaften[^1] oder in Anwendung des Beschlusses vom 25. Oktober 1994 über die Besteuerung der Mietwerte von landwirtschaftlichen Wohnungen[^2] bestimmten Jahresmietwert des Grundstücks oder des Teils des Grundstücks, auf dem ein Recht besteht.
+
+###### Art. 2
+
+<sup>1</sup> Der Kapitalisierungssatz für Nutzniessung, Wohnrecht und periodische Leistungen beträgt 4 %.
+
+<sup>2</sup> Der Satz zur Verminderung des Steuerwertes beträgt für das Baurecht 4 %.
+
+###### Art. 3
+
+<sup>1</sup> Die Inkassoprovision auf der Gemeinde-Zusatzabgabe beträgt 2 %.
+
+###### Art. 4
+
+<sup>1</sup> Es werden aufgehoben:
+
+- a) der Beschluss vom 26. Juni 1979 betreffend die Anwendung des Gesetzes vom 4. Mai 1934 über die Einregistrierungsgebühren (SGF 635.2.11);
+- b) der Beschluss vom 18. Dezember 1990 über die Erhebung einer Zusatzgebühr zugunsten der Gemeinden im Bereich der Einregistrierungsgebühren (SGF 635.2.12).
+
+###### Art. 5
+
+<sup>1</sup> Diese Verordnung wird rückwirkend auf den 1. Januar 2008 in Kraft gesetzt.
+
+2008_110
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 14.10.2008 | Erlass | Grunderlass | 01.01.2008 | 2008_110 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 14.10.2008 | 01.01.2008 | 2008_110 |
+
+[^1]: SGF 631.33
+[^2]: SGF 631.36
