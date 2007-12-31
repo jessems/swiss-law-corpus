@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.3.11"
 title: "Reglement über das Handelsdiplom"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/19942/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/19944/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4603"
 format: "pdf"
 ---
@@ -55,6 +55,7 @@ l’organisation des examens.
 rapport sur le déroulement des examens.
 Art. 3
 1 Pour la constitution du jury des examens, on tient compte des règles
+
 suivantes :
 1. le recteur ou le directeur, le proviseur ou le responsable de la section et
 le secrétaire font partie de droit du jury de l’école ;
@@ -74,6 +75,7 @@ professeur responsable de la section et le secrétaire constituent le bureau
 des examens.
 Art. 4
 1 Lorsqu’un examinateur ou un expert est parent ou allié du candidat en
+
 ligne directe à tous les degrés et en ligne collatérale jusqu’au sixième degré
 inclusivement, il doit se récuser ; lorsque des motifs sérieux rendent
 
@@ -134,9 +136,9 @@ Art. 10
 2 Pour être admis aux examens, un candidat doit :
 a) avoir 18 ans révolus à la fin de l’année des examens ;
 b) avoir accompli neuf degrés de scolarité obligatoire ;
-c) avoir suivi au moins trois années d’études commerciales dans une école
-de commerce reconnue au sens de l’article 47 de la loi fédérale sur la
-formation professionnelle ;
+c) avoir suivi au moins trois années d’études commerciales dans une
+école de commerce reconnue au sens de l’article 47 de la loi fédérale
+sur la formation professionnelle ;
 d) avoir suivi, en principe, la deuxième et la troisième classes de la
 section du diplôme d’études commerciales d’une des écoles indiquées à
 l’article premier ;
@@ -180,7 +182,9 @@ extraordinaire.
 Art. 13
 1 Les examens comprennent des épreuves écrites et des épreuves orales.
 2 Ils portent essentiellement sur le programme des deux dernières années
+
 de la section du diplôme d’études commerciales de l’école concernée.
+
 Art. 14
 Les notes acquises dans d’autres établissements que les écoles indiquées à
 l’article premier ne peuvent être validées que s’il s’agit de notes finales
@@ -190,6 +194,7 @@ doit suivre un cours et s’il doit passer un examen.
 A. Epreuves écrites
 Art. 15
 1 Les épreuves écrites comprennent :
+
 5
 
 Diplôme d'études commerciales – R
@@ -213,24 +218,31 @@ le groupe des branches à option, le contenu de l’exercice pratique de
 technique quantitative de gestion (art. 15 let. d ci-dessus) tient compte du
 plan d’études relatif à cette option.
 Art. 16
-1 Les sujets et les questions des épreuves écrites sont choisis par les
+Les sujets et les questions des épreuves écrites sont choisis par les
 examinateurs et par les experts.
 2 Dans une même école, les candidats appartenant à des classes parallèles
 de même langue maternelle et de même option doivent recevoir les mêmes
 questions.
 3 Les sujets et les questions sont soumis au président du jury qui vérifie
 leur qualité, au besoin en faisant appel à des avis de tiers.
+1
+
 Art. 17
 1 Le président du jury prend, en accord avec la direction de l’école, les
+
 mesures d’organisation nécessaires pour assurer le bon déroulement des
 examens et pour éviter toute fraude.
 2 La fraude à une épreuve écrite entraîne l’exclusion de la session par le
 président du jury.
 Art. 18
+
 1 Chaque travail est corrigé par deux membres du jury, l’examinateur et
+
 l’expert, qui établissent la note méritée par le candidat.
-2 Les candidats doivent livrer des copies propres, exemptes de fautes
+Les candidats doivent livrer des copies propres, exemptes de fautes
 d’orthographe et rédigées dans un style digne du niveau des examens. Il est
+2
+
 6
 
 Diplôme d'études commerciales – R
@@ -260,9 +272,13 @@ note de l’année dans la branche concernée.
 trois semaines avant le début des épreuves orales.
 Art. 21
 1 Les questions sont préparées par l’examinateur chargé de l’interrogation
+
 et inscrites à l’avance sur des billets tirés au sort par le candidat.
+
 2 L’examinateur garde toutefois la possibilité d’interroger durant l’épreuve
+
 sur toute la matière d’examen.
+
 Art. 22
 La durée de chaque épreuve orale est de quinze minutes. Le candidat
 dispose de quinze minutes immédiatement avant l’épreuve pour sa
@@ -294,15 +310,26 @@ Art. 26
 Le diplôme est délivré par la Direction, sur rapport du président du jury.
 Art. 27
 1 Les branches suivantes doivent figurer sur le diplôme :
-a) la langue maternelle, soit le français ou l’allemand ;
-b) une deuxième langue nationale, soit le français, l’allemand ou l’italien ;
-c) une troisième langue, soit en principe l’italien ou l’anglais ;
-d) la technique quantitative de gestion ;
-e) l’économie d’entreprise et le droit ;
-f) l’économie politique ;
-g) la géographie ;
-h) l’histoire ;
-i) l’éducation physique.
+
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+h)
+i)
+
+la langue maternelle, soit le français ou l’allemand ;
+une deuxième langue nationale, soit le français, l’allemand ou l’italien ;
+une troisième langue, soit en principe l’italien ou l’anglais ;
+la technique quantitative de gestion ;
+l’économie d’entreprise et le droit ;
+l’économie politique ;
+la géographie ;
+l’histoire ;
+l’éducation physique.
 
 8
 
@@ -334,6 +361,7 @@ la loi fédérale du 19 avril 1978 sur la formation professionnelle» ;
 e) la signature du conseiller d’Etat-Directeur.
 Art. 29
 1 Le diplôme porte la mention :
+
 a) «très bien», lorsque la note moyenne atteint 5 ;
 b) «bien», lorsque la note moyenne atteint 4,5 ;
 c) «satisfaisant», lorsque la note moyenne atteint 4.
@@ -360,9 +388,9 @@ l’année considérée, quel que soit le système de pondération ; elle est
 exprimée en dixièmes.
 2 Les notes des examens oraux et écrits sont exprimées en entiers ou en
 demis.
-3 La note finale de chaque branche ne peut comprendre d’autre fraction que
-la demie. A partir de 0,25 on arrondit au demi-point supérieur et à partir de
-0,75 on arrondit au point supérieur.
+3 La note finale de chaque branche ne peut comprendre d’autre fraction
+que la demie. A partir de 0,25 on arrondit au demi-point supérieur et à
+partir de 0,75 on arrondit au point supérieur.
 4 Le jury des examens reçoit, contrôle et prend acte des résultats. Il
 entérine la réussite ou l’échec de toutes les personnes candidates.
 5 ...
@@ -415,10 +443,15 @@ fraude équivaut à un échec.
 7. Voies de droit
 Art. 36
 1 Le refus du diplôme et l’exclusion de la session peuvent faire l’objet
+
 d’une réclamation écrite et motivée au bureau des examens.
+
 2 La réclamation est adressée au président du jury, dans les cinq jours dès
+
 la communication des résultats selon l’article 34.
+
 3 A moins de circonstances spéciales, dont le réclamant doit être avisé, le
+
 bureau des examens rend sa nouvelle décision dans un délai de vingt jours.
 
 11
@@ -436,15 +469,19 @@ Art. 37
 1 La décision sur réclamation du bureau des examens peut, dans les dix
 
 jours dès sa communication, faire l’objet d’un recours à la Direction.
+
 2 La décision de la Direction peut faire l’objet d’un recours au Tribunal
-administratif, dans les trente jours dès sa communication.
+
+cantonal, dans les trente jours dès sa communication.
 8. Dispositions finales
+
 Art. 38
 Le règlement du 10 juillet 1987 concernant le diplôme d’études
 commerciales est abrogé.
 Art. 39
 1 Le présent règlement entre en vigueur le 1er septembre 1992.
 2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
+
 imprimé en livrets.
 
 Approbation
