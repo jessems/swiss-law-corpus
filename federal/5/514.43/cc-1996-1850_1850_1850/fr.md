@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1850_1850_1850"
 title: "Ordonnance 10 juin 1996 concernant les chevaux loués pour les services d'instruction (OCLSI)"
 short: "OCLSI"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1850_1850_1850/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1850_1850_1850-20070101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1850_1850_1850/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1850_1850_1850-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’instruction
 514.43
 
 (OCLSI)
-du 10 juin 1996 (Etat le 5 décembre 2006)
+du 10 juin 1996 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 150 de la loi fédérale du 3 février 1995 sur l’armée et l’administration
@@ -699,9 +699,7 @@ Art. 42
 Décisions
 
 1 L’OFARSL arrête les dommages-intérêts et les indemnités de louage.
-2 Les décisions de l’OFARSL peuvent être déférées à la Commission de recours du
-
-DMF.
+2 ...5
 
 Section 10
 
@@ -716,13 +714,13 @@ Art. 44
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 14 janvier 19665 sur les chevaux loués pour le service d’instruction
+L’ordonnance du 14 janvier 19666 sur les chevaux loués pour le service d’instruction
 est abrogée.
 Art. 45
 
 Modification du droit en vigueur
 
-L’ordonnance du 29 novembre 19956 sur l’administration de l’armée (OAA) est
+L’ordonnance du 29 novembre 19957 sur l’administration de l’armée (OAA) est
 modifiée comme suit:
 Art. 168, al. 1, let. cbis
 ...
@@ -731,9 +729,12 @@ Abrogés
 
 5
 6
+7
 
 10
 
+Abrogé par le ch. IV 13 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 [RO 1966 29, 1974 69, 1985 2 28, 1987 1614, 1988 2199, 1990 3 art. 9]
 RS 510.301. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
