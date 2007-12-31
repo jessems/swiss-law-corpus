@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.300"
 title: "Legge sugli stipendi degli impiegati dello Stato e dei docenti"
 lang: "it"
-version: "2005-02-11"
-source: "https://www.lexfind.ch/tolv/114490/it"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/114493/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21059"
 format: "pdf"
 ---
@@ -276,8 +276,8 @@ Indennità per i figli
 1Il dipendente ha diritto agli assegni di famiglia previsti dalla legge sugli assegni di famiglia
 Art. 14
 dell'11 giugno 1996.29)
-2In deroga alla LAF, il diritto all’indennità può essere fatto valere ﬁno al compimento del venticinquesimo
-anno d’età per i figli all’apprendistato o agli studi.30)
+2 30)
+…
 3...31)
 4...32)
 5...33)
@@ -288,8 +288,8 @@ Gratificazioni per anzianità di servizio
 Art. 15
 accordata una gratiﬁcazione pari a 4 settimane di congedo pagato; tale gratiﬁcazione può essere
 corrisposta anche se gli anni di servizio non sono stati prestati ininterrottamente.36)
-
 2…37)
+
 3…38)
 4Per stabilire l’anzianità di servizio i congedi non pagati concessi secondo gli art. 49 e 50 della Legge
 
@@ -407,9 +407,11 @@ Surrogazione
 1Le indennità giornaliere o le rendite dell’assicurazione federale per l’invalidità spettano allo
 Art. 2456)
 Stato rispettivamente al Comune o all’Amministrazione della Casa dei bambini ritenuto che lo stipendio
-
 previsto dall’art. 23 cpv. 1 sia pagato integralmente.
-2Le indennità versate dall’assicurazione obbligatoria contro gli infortuni e dall’assicurazione militare
+
+2Le
+
+indennità versate dall’assicurazione obbligatoria contro gli infortuni e dall’assicurazione militare
 spettano allo Stato rispettivamente al Comune o all’Amministrazione della Casa dei bambini sino alla
 copertura dello stipendio corrisposto. Se essi sono superiori l’eccedenza spetta al dipendente.
 3Le rendite (indennità uniche) versate dall’assicurazione obbligatoria contro gli infortuni o dall’assicurazione
@@ -473,8 +475,8 @@ sulla protezione civile.
 Per servizio civile si intende quello previsto dalla legge federale sul servizio civile sostitutivo. 71)
 7. Servizio attivo
 Art. 31a72) Le norme circa lo stipendio in caso di servizio attivo sono stabilite da uno speciale decreto
-
 legislativo.
+
 CAPITOLO III
 Pianta e classificazione
 Art. 32
@@ -539,8 +541,10 @@ Entrata in vigore
 Art. 41
 Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel
 Bollettino ufficiale delle leggi e degli atti esecutivi ed entra in vigore il 1° gennaio 1955.
-
 N.B. Norme transitorie
+
+-
+
 BU 1971, 63 (21 dicembre 1970)
 1Il datore di lavoro assume l’onere totale, ﬁssato con il 100%, del ﬁnanziamento a Cassa pensioni degli
 aumenti di guadagni assicurati determinati dall’entrata in vigore delle modiﬁche precedenti. Il
@@ -554,6 +558,7 @@ retroattività.
 5La percentuale d’aumento straordinario di stipendio attualmente concessa a norma dell’art. 7 bis LS
 decade con l’entrata in vigore della nuova scala stipendi, ritenuto che l’importo complessivo dello
 stipendio sin qui acquisito non deve subire decurtazioni.
+
 -
 
 BU 1973, 21 (19 dicembre 1972)
@@ -698,8 +703,8 @@ Cpv. modiﬁcato dalla L 11.6.1996; in vigore dal 1.1.1998 - BU 1997, 13; preced
 BU 1965, 79; BU 1969, 49; BU 1971, 63; BU 1973, 21; BU 1976, 19; BU 1977, 15; BU 1981, 178; BU 1982,
 317; BU 1987, 376.
 30)
-Cpv. modiﬁcato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376; precedenti
-modifiche: BU 1965, 79; BU 1976, 19.
+Cpv. abrogato dal DL 19.12.2007; in vigore dal 1.1.2008 - BU 2008, 113; precedenti modiﬁche:
+BU 1965, 79; BU 1976, 19; BU 1987, 376.
 31)
 
 Cpv. abrogato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
@@ -780,7 +785,7 @@ Cpv. introdotto dalla L 30.6.1981; in vigore dal 1.1.1981 - BU 1981, 177.
 Cpv. introdotto dalla L 30.6.1981; in vigore dal 1.1.1981 - BU 1981, 177.
 
 54)
-Art. modiﬁcato dalla L 15.3.1995; in vigore dal 1.9.1995 (docenti) e 1°.1.1996 (impiegati) - BU
+Art. modiﬁcato dalla L 15.3.1995; in vigore dal 1.9.1995 (docenti) e 1.1.1996 (impiegati) - BU
 1995, 237 e 297; precedenti modiﬁche: BU 1958, 46; BU 1971, 63; BU 1972, 217; BU 1976, 19; BU 1987,
 376.
 55)
