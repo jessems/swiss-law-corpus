@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "235.1"
 title: "Gesetz über den Schutz von Personendaten"
 lang: "de"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/94491/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/94493/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18744"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Gesetz
 über den Schutz von Personendaten
 vom 28. Juni 1984
-
+______________________________________________________________
 Der Grosse Rat des Kantons Wallis
 eingesehen Artikel 4, Absatz 1, der Kantonsverfassung;
 eingesehen die Notwendigkeit, die Persönlichkeitsrechte bei der Bearbeitung
@@ -27,7 +27,7 @@ beschliesst:
 Art. 1
 Zweck
 Dieses Gesetz bezweckt, jedermann den Schutz seiner Rechte und Freiheitsrechte, insbesondere den Schutz des Rechts auf ein Privatleben, bei der Bearbeitung seiner Personendaten durch öffentliche Organe zu gewährleisten.
-Art. 2
+Art. 23
 Begriffe
 1
 Personendaten (Daten) sind alle Angaben über eine natürliche oder juristische Person oder eine Gruppe von Personen (betroffene Person), soweit diese
@@ -41,14 +41,24 @@ Datensammlung ist die Sammlung von Daten, die Gegenstand einer manuellen oder au
 Inhaber der Datensammlung ist die öffentliche Behörde, der Abteilungsvorsteher oder jeder andere Verantwortliche eines öffentlichen oder privaten Organes, der in Erfüllung seiner gesetzlichen Aufgaben zuständig ist für den
 Entscheid über die Errichtung und die Zielsetzung der Datensammlung, für
 die dort eingetragenen Daten und deren Bearbeitung.
+5
+Besonders schützenswerte Daten sind personenbezogene Daten über:
+a) religiöse, philosophische, politische oder gewerkschaftliche Meinungen
+oder Tätigkeiten;
+b) die Gesundheit, die Intimsphäre oder die rassische Zugehörigkeit;
+c) Sozialhilfemassnahmen;
+d) straf- und verwaltungsrechtliche Verfolgungen oder Sanktionen.
+
+235.1
+-26
+
+Das Persönlichkeitsprofil setzt sich aus Daten zusammen, welche es erlauben, die wesentlichen Charakteristiken über die Persönlichkeit einer natürlichen Person abzuschätzen.
 Art. 3
 Geltungsbereich
 1
 Dieses Gesetz gilt für alle Datensammlungen, die der Staat, die Gemeinden,
 die öffentlich-rechtlichen Körperschaften und Anstalten führen sowie für private Personen und Organisationen, die mit der Erfüllung von Aufgaben im
-
-235.1
--2öffentlichen Interesse beauftragt sind, für sämtliches Bearbeiten der in diesen
+öffentlichen Interesse beauftragt sind, für sämtliches Bearbeiten der in diesen
 Datensammlungen gespeicherten Daten und für alle Ergebnisse dieses Bearbeitens.
 2
 Davon ausgenommen sind die Datensammlungen der Spitäler, der gerichtlichen Polizei, der Gerichte und der Kantonalbank, soweit diese durch ein Sondergesetz geregelt werden.
@@ -71,7 +81,7 @@ Die Verfügung, die das Anlegen einer automatisierten Datensammlung bewilligt, m
 unverzüglich im Amtsblatt zu veröffentlichen hat.
 
 2. Kapitel: Grundsätze für das Bearbeiten von Daten
-Art. 51
+Art. 51,3
 Zulässigkeit
 1
 Daten dürfen bearbeitet werden, wenn eine gesetzliche Grundlage besteht
@@ -81,9 +91,13 @@ Daten, die Gegenstand einer Bearbeitung sind, müssen geeignet, treffend,
 richtig, vollständig sein und dürfen in bezug auf den Zweck, für den sie eingetragen wurden, nicht unverhältnismässig sein; überdies dürfen sie nicht in
 einer Art verwendet werden, die mit dem gesetzlichen Zweck, für den sie erhoben wurden, unvereinbar ist.
 3
-Daten über rassische Herkunft, politische Ansichten, religiöse und andere
-Überzeugungen sowie über die Intimsphäre dürfen nicht Gegenstand einer
-Bearbeitung werden. Vorbehalten bleiben die Bestimmungen der Spezialgesetzgebung über das Verhältnis zwischen Kirchen und Staat im Kanton Wallis.
+Besonders schützenswerte Daten dürfen nur bearbeitet werden, wenn ein
+Gesetz im formellen Sinn die Bearbeitung ausdrücklich vorsieht oder wenn
+ausnahmsweise die Ausführung einer Aufgabe, welche in einem Gesetz im
+formellen Sinn klar definiert ist, die Bearbeitung unbedingt erfordert. Vorbe-
+
+235.1
+-3halten bleibt ausserdem die Bewilligung der kantonalen Datenschutzkommission im Sinne von Artikel 22bis Buchstabe d.
 Art. 6
 Erhebung
 1
@@ -92,9 +106,38 @@ Die Daten sind nach Möglichkeit bei der betroffenen Person selbst zu erheben.
 Werden Daten systematisch, namentlich mittels Fragebogen erhoben, müssen Rechtsgrundlage, Zweck, Art des Bearbeitens sowie die vorgesehenen
 Empfänger klarverständlich bekanntgegeben werden. In den anderen Fällen
 erfolgt diese Bekanntgabe auf Gesuch hin.
-
-235.1
--3Art. 7
+Art. 6bis3 Informationspflicht
+beim
+Beschaffen
+von
+besonders
+schützenswerten Personendaten oder von Persönlichkeitsprofilen
+1
+Der Inhaber der Datensammlung ist verpflichtet, die betroffene Person über
+die Beschaffung von besonders schützenswerten Personendaten oder Persönlichkeitsprofilen zu informieren; diese Informationspflicht gilt auch dann,
+wenn die Daten bei Dritten beschafft werden.
+2
+Der betroffenen Person sind mindestens mitzuteilen:
+a) die Identität des Inhabers der Datensammlung;
+b) der Verwendungszweck der gesammelten Daten;
+c) die Kategorien der Datenempfänger, wenn eine Datenbekanntgabe vorgesehen ist.
+3
+Die Informationspflicht des Inhabers der Datensammlung entfällt, wenn die
+betroffene Person bereits informiert wurde. Sie entfällt auch, wenn die Daten
+durch eine Drittperson beschafft wurden, sofern:
+a) die Speicherung oder die Bekanntgabe der Daten ausdrücklich durch das
+Gesetz vorgesehen ist;
+b) die Information nicht oder nur mit unverhältnismässigem Aufwand möglich ist.
+Art. 6ter3
+Informationspflicht bei automatisierten Einzelentscheiden
+1
+Die betroffene Person muss ausdrücklich informiert werden, wenn ein Entscheid auf der ausschliesslichen Basis einer automatisierten Datenbearbeitung,
+welche darauf abzielt, gewisse Aspekte ihres Persönlichkeitsprofils zu evaluieren, Rechtswirkungen für die betroffene Person nach sich zieht oder sie in
+signifikanter Weise berührt.
+2
+Die betroffene Person muss angehört werden, wenn diese innerhalb von zehn
+Tagen nach Bekanntgabe der Information den Antrag stellt.
+Art. 7
 Aufbewahrung, Bereinigung und Archivierung
 1
 Daten dürfen nur solange aufbewahrt werden, wie es für die Erreichung des
@@ -105,7 +148,9 @@ Zweck nicht mehr sachdienlich sind, periodisch bereinigt werden.
 3
 Die Bestimmungen über die Archive sind auf die derart bereinigten Daten
 anzuwenden.
-Art. 8
+
+235.1
+-4Art. 8
 Sicherung der Daten
 Zum Schutz der eingetragenen Daten gegen die Risiken von Fälschungen,
 Vernichtung, Diebstahl, Verlust, Kopierung und anderen widerrechtlichen
@@ -126,7 +171,7 @@ das Gesetz erlaubt.
 Der Gemeinderat kann die Einwohnerkontrolle ermächtigen, einer privaten
 Person oder Organisation auf Gesuch, Namen, Geschlecht, Adresse, Beruf
 und Jahrgang einer Einzelperson bekanntzugeben, wenn der Gesuchsteller ein
-berechtigt es Interesse glaubhaft macht. Diese Daten können systematisch geordnet bekanntgegeben werden, wenn überdies feststeht, dass sie ausschliesslich für schützenswerte ideelle Zwecke verwendet werden.
+berechtigtes Interesse glaubhaft macht. Diese Daten können systematisch geordnet bekanntgegeben werden, wenn überdies feststeht, dass sie ausschliesslich für schützenswerte ideelle Zwecke verwendet werden.
 5
 Ausser diesen Fällen und mit Ermächtigung der Kommission kann die für
 das Anlegen von Datensammlungen zuständige Behörde die Bekanntgabe von
@@ -137,7 +182,7 @@ verletzt wird.
 Der Staatsrat regelt die Bekanntgabe von Daten für Adressbücher und ähnliche Werke von allgemeinem Interesse.
 7
 Daten, welche aus Vereinigen oder Verketten verschiedener Datensammlungen hervorgehen, dürfen nicht Gegenstand einer Bekanntgabe oder Verbreitung werden.
-Art. 9bis2 Dienstleistungsbetriebe
+Art. 9bis2 Bekanntgabe der Daten an Dienstleistungsbetriebe
 1
 Durch Vereinbarung kann der Gemeinderat die Mitteilung von Daten aus der
 Einwohnerkontrolle wie Namen, Vornamen, Geschlecht, Adresse, Beruf und
@@ -146,15 +191,15 @@ bekannt gegeben werden.
 2
 Der Dienstleistungsbetrieb übernimmt die gleichen Verpflichtungen und die
 gleiche Verantwortung wie sie aufgrund des vorliegenden Gesetzes für den
-
-235.1
--4Inhaber der Datensammlung gelten. Er muss zudem:
+Inhaber der Datensammlung gilt. Er muss zudem:
 a) seinen Sitz in der Schweiz haben;
 b) nachweisen, durch Hinterlegung der Statuten oder auf andere Weise, dass
 eines seiner Ziele die Arbeitsbeschaffung für Benachteiligte ist;
 c) nicht Gegenstand eines Konkurses oder eines definitiven Verlustscheines
 gewesen sein;
-d) eine ausreichende Haftpflichtversicherung besitzen;
+
+235.1
+-5d) eine ausreichende Haftpflichtversicherung besitzen;
 e) einen guten Ruf haben.
 Jedes Organmitglied, welches den Dienstleistungsbetrieb vertritt, muss die
 Anforderungen in bezug auf die Zahlungsfähigkeit und den guten Ruf erfüllen.
@@ -188,6 +233,27 @@ Eine Mitteilung, die mindestens einmal im Jahr im Amtsblatt veröffentlicht
 wird, gibt dem einzelnen Auskunft über das Bestehen der Vereinbarung, seine
 Zweckbestimmung, die Art der bearbeiteten Daten, ihre Herkunft und die
 Modalitäten des Zugangsrechts.
+Art. 9ter3
+Grenzüberschreitende Bekanntgabe
+1
+Es dürfen keinerlei Daten einem Empfänger mitgeteilt werden, der der
+Rechtshoheit eines Staates beziehungsweise einer Organisation unterliegt,
+wenn diese keinen angemessenen Schutz für die beabsichtigte Datenübermittlung gewährleisten.
+2
+Bei fehlendem angemessenem Schutz können personenbezogene Daten ausschliesslich unter einer der folgenden Bedingungen ins Ausland mitgeteilt
+werden:
+a) die betroffene Person hat für die vorgesehene Datenübermittlung ihre vorgängige und ausdrückliche Einwilligung gegeben;
+b) die Bekanntgabe ist zur Wahrung eines wichtigen öffentlichen Interesses
+
+235.1
+-6erforderlich;
+c) die Bekanntgabe ist für die Feststellung, die Ausübung oder die Verteidigung eines Rechtes vor Gericht erforderlich;
+d) die Bekanntgabe ist notwendig, um das Leben oder die körperliche Integrität der betroffenen Person oder einer Drittperson zu schützen;
+e) die Bekanntgabe ist für den Abschluss oder die Ausführung eines Vertrages erforderlich und die bearbeiteten Daten betreffen den Vertragspartner;
+f) hinreichende, insbesondere vertragl iche Garantien gewährleisten ein angemessenes Schutzniveau fürs Ausland.
+3
+Die kantonale Datenschutzkommission muss die in Absatz 2 Buchstabe f
+vorgesehenen Garantien genehmigen.
 Art. 10
 Sperrung
 1
@@ -195,9 +261,7 @@ Jede betroffene Person kann, indem sie sich an den Inhaber der Datensammlung ric
 2
 Im Falle von Sperrung ist die Bekanntgabe nur zulässig, wenn der Inhaber
 der Datensammlung gesetzlich verpflichtet ist.
-
-235.1
--5Art. 11
+Art. 11
 Weitere Einschränkungen der Bekanntgabe der Daten
 1
 Zur Wahrung eines überwiegenden öffentlichen oder eines schutzwürdigen
@@ -227,7 +291,9 @@ des Bearbeitungsergebnisses gemäss den obengenannten Bestimmungen gewährleiste
 2
 Der Vertrag hat den Beauftragten aufmerksam zu machen, dass er diesem
 Gesetz untersteht. Überdies soll er deutlich bestimmen, dass die Daten nur im
-Interesse des Auftraggebers verwendet werden dürfen und dass die Bearbeitungsergebnisse nur diesem letzteren bekanntgegeben werden dürfen.
+
+235.1
+-7Interesse des Auftraggebers verwendet werden dürfen und dass die Bearbeitungsergebnisse nur diesem letzteren bekanntgegeben werden dürfen.
 Art. 14
 Verwaltungskontrolle
 1
@@ -241,13 +307,25 @@ so bestimmt die Behörde, die für deren Anlegung zuständig ist, wer von ihnen
 Inhaber dieser Datensammlung ist.
 
 3. Kapitel: Rechte der betroffenen Person
-Art. 15
+Art. 153
 Zentrales Register
-Ein zentrales Register, das mindestens einmal pro Jahr im Amtsblatt veröffentlicht wird, gibt dem Bürger Auskunft über das Bestehen einer Datensammlung, ihre gesetzliche Grundlage, ihre Zielsetzung, ihr mögliches Vereinigen oder Verketten mit einer oder mehreren anderen Datensammlungen, die
-
-235.1
--6Art der bearbeiteten Daten und deren Ursprung, den Inhaber der Datensammlung, die beteiligten Organe, die Empfänger der Bearbeitungsergebnisse und
-die Modalitäten des Zugangsrechts.
+1
+Die kantonale Datenschutzkommission führt ein Register der Datensammlungen, welches über Internet zugänglich ist. Jede Person kann dieses Register
+konsultieren.
+2
+Das Register gibt dem Einzelnen Auskunft über:
+a) die gesetzliche Grundlage der Datensammlung;
+b) ihren Zweck;
+c) die Art der bearbeiteten Daten;
+d) den Inhaber der Datensammlung;
+e) die Empfänger der Bearbeitungsergebnisse;
+f) eine allgemeine Beschreibung der Sicherheitsmassnahmen.
+3
+Der Inhaber der Datensammlung ist verpflichtet, seine Dateien der Kommission zwecks Eintrags zu melden. Dazu benutzt er ein zu diesem Zweck vorgesehenes Formular.
+4
+In Abweichung zu Absatz 3 ist der Inhaber der Datensammlung nicht verpflichtet, eine Datensammlung anzumelden, wenn deren Bearbeitung die
+Rechte der betroffenen Personen gemäss Staatsratsentscheid beziehungsweise
+Gemeinderatsentscheid nicht gefährdet.
 Art. 16
 Gesuch um Auskunft
 1
@@ -261,7 +339,9 @@ Arzt, den der Beteiligte hierfür bezeichnet, bekanntgegeben werden.
 3
 Hat die Bekanntgabe der Daten die Feststellung von Fehlern ermöglicht, so
 ist die erhobene Gebühr zurückzuerstatten.
-Art. 17
+
+235.1
+-8Art. 17
 Einschränkungen des Zugangsrechts
 Die Bekanntgabe von Auskünften kann begrenzt oder verweigert werden:
 a) wenn sie, mit oder ohne Einschränkung, zu einem unverhältnismässigen
@@ -291,22 +371,18 @@ geliefert oder erhalten haben, werden auf Gesuch des Beteiligten darüber inform
 Jedermann kann vom Inhaber der Datensammlung verlangen, dass die Daten, die in Verletzung der unter 2. Kapitel angeführter Grundsätze bearbeitet
 wurden, vernichtet werden. Das auf das Berichtigungsgesuch anwendbare
 Verfahren gilt analog auch für das Gesuch um Vernichtung.
-Art. 19
+Art. 193
 Beschwerde, Aufsichtsbeschwerde und Verfahren
 1
 Jedermann kann Beschwerde einreichen gegen die Verfügung des Inhabers
 der Datensammlung, die aufgrund eines Gesuches um Auskunfterteilung, Berichtigung oder Vernichtung erlassen wurde.
-
-235.1
--72
-
+2
 Jedermann kann eine Aufsichtsbeschwerde im Hinblick auf Einstellung der
 Störung einreichen, wenn er auf irgendeine Art und Weise durch das Bearbeiten der ihn betreffenden Daten einen Schaden erleidet. Die ordentlichen Wege
 bleiben vorbehalten.
 3
-Die kantonale Datenschutzkommission entscheidet gemäss Artikel 72 des
-Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege als
-letzte Instanz.
+Gegen den Entscheid der kantonalen Datenschutzkommission kann beim
+Kantonsgericht eine Verwaltungsgerichtsbeschwerde eingereicht werden.
 
 4. Kapitel: Aufsicht
 Art. 20
@@ -315,7 +391,10 @@ Kantonale Datenschutzkommission
 Eine kantonale Datenschutzkommission (Kommission) wird beauftragt, eine
 Aufsicht über das Bearbeiten der Daten gemäss den Bestimmungen dieses
 Gesetzes auszuüben.
-2
+
+235.1
+-92
+
 Sie übt ihre Aufgaben gegenüber allen Datensammlungen aus, die diesem
 Gesetz unterstehen.
 Art. 21
@@ -325,29 +404,43 @@ Die Kommission besteht aus drei Mitgliedern und zwei Stellvertretern, die
 vom Grossen Rat für die Dauer von vier Jahren ernannt werden. Sie konstituiert sich selbst.
 2
 Der Staatsrat stellt der Kommission das erforderliche Sekretariat zur Verfügung.
-Art. 22
-Aufgaben der Kommission
-Die Kommission
-a) überwacht von Amtes wegen die Anwendung der gesetzlichen oder reglementarischen Vorschriften über den Datenschutz;
-b) klärt die betroffenen Personen über ihre Rechte auf;
-c) vermittelt zwischen den betroffenen Personen und dem Inhaber der Datensammlung;
-d) berät den Inhaber der Datensammlung in Sachen Datenschutz und Datensicherung;
-e) bewilligt das Vereinigen von verschiedenen automatisierten Datensammlungen oder ihr Verketten, wenn die Bedürfnisse des Bearbeitens oder der
-Statistik es erfordern; vorbehalten bleibt das Beschwerderecht des Staatsrates bzw. des Gemeinderates an das kantonale Verwaltungsgericht;
-f) beurteilt die gemäss Artikel 19 eingereichten Beschwerden und Aufsichtsbeschwerden;
-g) prüft jede ihr zugehende Anzeige betreffend Verletzung des Gesetzes und
-seines Ausführungsreglementes;
-h) sorgt für die Führung des zentralen Registers und ordnet dessen Veröffentlichung an;
-i) erfüllt weitere Aufgaben, die ihr durch das Gesetz oder das Ausführungsreglement übertragen werden;
-k) legt dem Grossen Rat alljährlich einen Bericht vor.
-Art. 23
+Art. 223
+Aufgaben der Kommission: a) Kontrolle
+1
+Die Kommission überwacht von Amtes wegen die Anwendung der gesetzlichen oder reglementarischen Vorschriften über den Datenschutz.
+2
+Zu diesem Zweck kann sie Akten herausverlangen, Auskünfte einholen und
+sich Datenbearbeitungen vorführen lassen. Die betroffenen Organe sind verpflichtet, bei der Ermittlung des Sachverhalts mitzuarbeiten.
+3
+Sollte ein Verstoss gegen die Vorschriften über den Datenschutz festgestellt
+werden, so empfiehlt die Kommission dem zuständigen Organ, die Bearbeitung abzuändern oder zu stoppen.
+4
+Wird eine Empfehlung zurückgewiesen oder wird ihr nicht Folge geleistet,
+so kann die Kommission den Fall zum Entscheid dem Staatsrat vorlegen. Der
+Entscheid wird den betroffenen Personen mitgeteilt.
+5
+Die Kommission ist befugt, gegen den im vorgängigen Absatz besagten Entscheid beim Kantonsgericht Beschwerde einzureichen.
+Art. 22bis3 b) Andere Aufgaben
+Die Kommission:
+a) klärt ausserdem die betroffenen Personen über ihre Rechte auf;
+b) vermittelt zwischen den betroffenen Personen und dem Inhaber der Datensammlung;
+c) berät den Inhaber der Datensammlung in Sachen Datenschutz und Datensicherung;
+d) bewilligt das Bearbeiten besonders schützenswerter Daten sowie von Daten, welche aufgrund von Vereinigen oder Verketten von Datensammlungen erhoben wurden. Der Staatsrat beziehungsweise der Gemeinderat sind
+befugt, gegen diesen Entscheid beim Kantonsgericht Beschwerde einzureichen;
+e) beurteilt die gemäss Artikel 19 eingereichten Beschwerden und Aufsichtsbeschwerden;
+f) prüft jede ihr zugehende Anzeige betreffend Verletzung des Gesetzes und
+seines Ausführungsreglements;
+g) sorgt für die Führung des zentralen Registers und ordnet dessen Veröffentlichung an;
+h) erfüllt weitere Aufgaben, die ihr durch das Gesetz oder das Ausführungsreglement übertragen werden;
+i) legt dem Grossen Rat alljährlich einen Bericht vor.
+
+235.1
+- 10 Art. 23
 Rechte und Pflichten der Mitglieder
 1
 Die Kommissionsmitglieder haben im Rahmen ihres Aufgabenkreises und in
 dem für die Ausübung ihres Amtes erforderlichen Umfang Zugang zu den
-
-235.1
--8Datensammlungen sowie zu den Bearbeitungsergebnissen dieser Datensammlungen.
+Datensammlungen sowie zu den Bearbeitungsergebnissen dieser Datensammlungen.
 2
 Die Kommissionsmitglieder können die Mitarbeit des Inhabers der Datensammlung sowie des Arztes gemäss Artikel 16, Absatz 2, anfordern.
 3
@@ -385,24 +478,35 @@ So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 28. Juni
 1984.
 Der Präsident des Grossen Rates: R. Gertschen
 Die Schriftführer: A. Burrin, P. Amherd
-Titel und Änderungen
+
+235.1
+- 11 Titel und Änderungen
+G über den Schutz von Personendaten vom 28.
+Juni 1984
+1
+G über das Verhältnis zwischen Kirchen und
+Staat vom 13. November 1991; n.W. Art. 5 Abs. 3
+2
+Änderung vom 1. Oktober 1996; n. Art. 9bis
+3
+Änderung vom 14. Juni 2007: n.: Art. 6bis, 6ter,
+9ter, 22bis; n.W.: Art. 2, 5, 15, 19, 22
+a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
 Publikation
 
-G über den Schutz von Personendaten vom 28.
-Juni 1984
+In Kraft
+
 GS/VS 1984, 49
 
-In Kraft
 1.1.1987
 
-1
-
-G über das Verhältnis zwischen Kirchen und
-Staat vom 13. November 1991; n.W. Art. 5 Abs. 3 GS/VS 1993, 2
-2
-Änderung vom 1. Oktober 1996; n. Art. 9bis GS/VS 1999, 1
-a.: aufgehoben; n.: neu; n.W .: neuer Wortlaut
+GS/VS 1993, 2
+GS/VS 1999, 1
 
 1.8.1993
 1.1.1998
+
+Abl. Nr. 27/2007
+
+1.1.2008
