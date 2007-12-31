@@ -1,243 +1,464 @@
 ---
 jurisdiction: "LU"
 number: "325"
-title: "Konkordat über den Vollzug von Strafen und Massnahmen nach dem schweizerischen Strafgesetzbuch und dem Recht der Kantone der Nordwest- und Innerschweiz"
+title: "Konkordat der Kantone der Nordwest- und Innerschweiz über den Vollzug von Strafen und Massnahmen"
 lang: "de"
-version: "1960-01-01"
-source: "https://www.lexfind.ch/tolv/54616/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/54621/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10268"
 format: "pdf"
 ---
 
+Nr. 325
 Konkordat
-über den Vollzug von Strafen und Massnahmen nach dem schweizerischen Strafgesetzbuch und dem Recht
 der Kantone der Nordwest- und Innerschweiz
-vom 4. März 1959 *
-Die Kantone Uri, Schwyz, Obwalden, Nidwalden, Luzern, Zug, Bern, Solothurn, Basel-Stadt, Basel-Landschaft und Aargau schliessen sich zur
-Region Nordwest- und Innerschweiz (genannt Region) zusammen und vereinbaren zur Verwirklichung der Landesplanung betreffend den
-Straf- und Massnahmenvollzug an Erwachsenen im Sinne von Art. 382 ff. StGB 1 folgende Verteilung der Aufgaben:
+über den Vollzug von Strafen und Massnahmen
+vom 5. Mai 2006* (Stand 1. Januar 2008)
 
-I. Geltungsbereich
+Die Kantone Uri, Schwyz, Obwalden, Nidwalden, Luzern, Zug, Bern, Solothurn, BaselStadt, Basel-Landschaft und Aargau
+schliessen sich,
+gestützt auf Art. 48 der Schweizerischen Bundesverfassung1 (BV) und Art. 372 und 377
+bis 380 des Schweizerischen Strafgesetzbuches 2 (StGB) sowie Art. 1 des Bundesgesetzes über das Jugendstrafrecht 3 (JStG),
+mit dem Ziel,
+– Strafurteile verfassungs- und gesetzeskonform, einheitlich und kostengünstig zu
+vollziehen,
+– die bedarfsgerechte Anzahl Vollzugsplätze gemeinsam zu planen und die Aufgaben
+beim Bau und beim Betrieb der Vollzugseinrichtungen zu verteilen und zu koordinieren,
+zum Strafvollzugskonkordat der Nordwest- und Innerschweiz (im Folgenden Konkordat
+genannt) zusammen.
+
+* K 2007 1843 und G 2007 333. Die Konkordatskonferenz, bestehend aus je einer Regierungsrätin
+oder einem Regierungsrat der elf Mitgliedskantone, beschloss den revidierten Konkordatsvertrag am
+5. Mai 2006. Der Grosse Rat des Kantons Luzern beschloss den Beitritt zum Konkordat mit Dekret vom
+25. Juni 2007 (K 2007 1841). Die Referendumsfrist lief am 29. August 2007 unbenützt ab
+(K 2007 2349). Die Konkordatskonferenz beschloss am 2. November 2007, das Konkordat auf den
+1. Januar 2008 in Kraft zu setzen.
+1
+SR 101
+2
+SR 311.0
+3
+SR 311.1
+
+2
+
+Nr. 325
+
+I. Einleitung
 Art. 1
-Das Konkordat findet Anwendung auf den Vollzug der in den Kantonen der Region ausgesprochenen Strafen und Massnahmen an erwachsenen
-Personen, soweit dieser in Anstalten durchgeführt wird, welche dem gemeinsamen Vollzug dienen (genannt Konkordatsanstalten).
 
-II. Konkordatsanstalten
+Geltungsbereich
+Das Konkordat nimmt im Erwachsenenstrafrecht folgende Aufgaben wahr:
+a. Es ist Planungsbehörde für Vollzugseinrichtungen, die dem Vollzug von Straf- urteilen in der Form von Freiheitsstrafen oder Massnahmen dienen.
+b. Es koordiniert die Planung von Hafteinrichtungen, die dem Vollzug der Untersuchungshaft dienen.
+c. Es erlässt Richtlinien für den Vollzug strafrechtlicher Sanktionen.
+1
 
-A. Die vorhandenen Konkordatsanstalten
+2
+
+Das Konkordat findet Anwendung auf den Vollzug von Sanktionen gegenüber Jugendlichen, soweit er in konkordatlichen Einrichtungen durchgeführt wird.
+
 Art. 2
-Die Kantone der Region stellen dem gemeinsamen Vollzug folgende Anstalten zur Verfügung:
-1. Für «erstmals» bestrafte männliche Zuchthaus- und Gefängnisgefangene: Kanton Bern: die Anstalten in Witzwil (400 Plätze)
-Kanton Solothurn: Anstalt Oberschöngrün (70 Plätze)
-Kanton Zug: Strafanstalt Zug (30 Plätze)
-In die Anstalten für «erstmals» Bestrafte werden eingewiesen:
-a. die Zuchthaus- und Gefängnisgefangenen, welche in den letzten 5 Jahren keine Zuchthaus- oder Gefängnisstrafen über 6 Monate
-verbüssten und weder gemein- noch fluchtgefährlich sind;
-b. in Ausnahmefällen «Vorbestrafte».
-2. Für «vorbestrafte» männliche Zuchthaus- und Gefängnisgefangene:
-Kanton Aargau: Strafanstalt Lenzburg (140 Plätze)
-Kanton Basel-Stadt: Strafanstalt Basel (120 Plätze)
-Kanton Bern: Strafanstalt Thorberg (150 Plätze)
-Kanton Luzern: Anstalt Wauwilermoos (80 Plätze) 2 und Anstalt Sedel (100 Plätze) 3
-In die Anstalten für «Vorbestrafte» werden eingewiesen:
-a.
 
-die Zuchthaus- und Gefängnisgefangenen, welche in den letzten 5 Jahren eine Zuchthaus- oder Gefängnisstrafe über 6 Monate verbüssten;
+Information, Zusammenarbeit
+Die Kantone teilen dem Konkordat im Voraus mit:
+a. Gesetzgebungsvorhaben im Bereich des Straf- und Massnahmenvollzugs;
+b. Projekte für Neu-, Aus-, Um- und Rückbauten im gesamten Bereich des Freiheitsentzugs;
+c. Änderungen im organisatorischen oder konzeptionellen Bereich, die auf die Planung, Koordination oder Vollzugsregeln Auswirkungen haben können.
+1
 
-b. ausnahmsweise «erstmals» Bestrafte, die gemein- oder fluchtgefährlich sind.
-3. Für männliche Verwahrte gemäss Art. 42 StGB:
-Kanton Aargau: Verwahrungsanstalt Lenzburg (100 Plätze)
+2
 
-Kanton Bern: Verwahrungsanstalt Thorberg (150 Plätze)
-4. Für administrativ Eingewiesene (Vormundschaftsrecht oder kantonales Versorgungsrecht):
-Kanton Bern: Arbeitsanstalt St. Johannsen (180 Plätze)
-Kanton Schwyz: Arbeitsanstalt Kaltbach (50 Plätze)
-Kanton Solothurn: Anstalt Schachen (65 Plätze).
+Die Kantone wirken darauf hin, dass die Beschlüsse und Richtlinien der Konferenz beachtet und umgesetzt werden.
+3
 
-B. Die vorgesehenen Konkordatsanstalten
+Das Konkordat arbeitet mit den anderen Strafvollzugskonkordaten sowie den zuständigen Gremien der KKJPD und des Bundes zusammen.
+
+II. Organisation, Aufgaben, Befugnisse
 Art. 3
 
-Die Kantone Bern und Basel-Landschaft erklären sich bereit, folgende Konkordatsanstalten zu bauen und zu
-betreiben, vorausgesetzt, dass die erforderlichen Kredite nach dem kantonalen Recht bewilligt und die
-Bundesbeiträge nach Art. 386 und 388 StGB zugesichert werden.
+Konkordatskonferenz
+Oberstes Organ ist die Konkordatskonferenz (im Folgenden Konferenz genannt). Sie
+besteht aus je einem Regierungsmitglied der beteiligten Kantone.
 1
 
-Kanton Bern: Strafanstalten für Frauen in Hindelbank. «Erstmals» Bestrafte und «Vorbestrafte» sind
-vollständig zu trennen. Für jede dieser beiden Kategorien sind je 80 Plätze vorgesehen. Als Übergangsheim
-steht der «Steinhof» in Burgdorf zur Verfügung.
 2
+Der Konferenz obliegen namentlich:
+a. die Aufsicht über die Anwendung und Auslegung konkordatlicher Erlasse;
+b. der Erlass von Reglementen;
+c. die Planung des notwendigen Angebots an Vollzugsplätzen;
+d. unter Vorbehalt der Zustimmung des Standortkantons, der Entscheid, welche Vollzugseinrichtungen als Konkordatsinstitutionen gemeinsame Vollzugsaufgaben erfüllen;
+e. die Festlegung von Standards für die konkordatlichen Vollzugseinrichtungen;
+
+Nr. 325
 
 3
 
-Kanton Basel-Landschaft: Arbeitserziehungsanstalt für Männer (Art. 43 StGB), für ca. 100 Zöglinge.
+f. der Erlass von Richtlinien zur Zusammenarbeit im Vollzugsbereich und zur Ausgestaltung des Vollzugs, die mit Zustimmung aller Kantone als verbindlich erklärt werden können;
+g. die Festlegung der Kostgelder und Kostgeldzuschläge;
+h. die Festlegung der Bemessungsgrundlagen und des mittleren Ansatzes des Verdienstanteils;
+i. die Zustimmung zu Projekten und Modellversuchen, soweit sie den Geltungsbereich
+des Konkordats betreffen;
+j. die Erteilung der Bewilligung an privat geführte Institutionen für den Vollzug von
+– Strafen in Form der Halbgefangenschaft, des Arbeitsexternats sowie des Wohnund Arbeitsexternats;
+– Massnahmen für junge Erwachsene;
+k. die Stellungnahme zu Vorlagen oder Berichten des Bundes sowie zu internationalen
+Verträgen oder Berichten internationaler Organisationen;
+l. die Regelung der Zusammenarbeit mit den anderen Strafvollzugskonkordaten;
+m. die Bewilligung des Voranschlags und die Abnahme der Rechnung;
+n. die Wahl des Konkordatssekretärs oder der Konkordatssekretärin (im Folgenden
+Sekretär oder Sekretärin genannt);
+o. die Wahl der Kontrollstelle;
+p. die Wahl der Fachkommission gemäss Art. 62d Abs. 2 StGB4.
+3
 
-C. Weitere Konkordatsanstalten
+Die Konferenz tagt zweimal jährlich. Bei Bedarf kann der Präsident oder die Präsidentin zusätzliche Tagungen einberufen. Vier Kantone können die Einberufung einer ausserordentlichen Konferenz verlangen.
+4
+
+Die Konferenz ist beschlussfähig, wenn die Regierungsmitglieder von mindestens
+sechs Kantonen anwesend sind. Entscheide werden mit einfachem Mehr getroffen. Jeder
+Kanton hat eine Stimme. Bei Stimmengleichheit steht der Präsidentin oder dem Präsidenten der Stichentscheid zu.
+
+5
+Die Konferenz wählt aus ihrer Mitte die Präsidentin oder den Präsidenten sowie eine
+Vizepräsidentin oder einen Vizepräsidenten.
+
 Art. 4
-1
 
-Die Kantone der Region sehen je nach Bedarf weitere Konkordatsanstalten vor.
+Präsidium
 
-Der Kanton Basel-Stadt verpflichtet sich, im Falle des Abbruches seiner gegenwärtigen Strafanstalt unter
-den im Art. 3 Abs. 1 erwähnten Voraussetzungen eine neue Konkordatsanstalt zu bauen, wobei er den
-Bedürfnissen der Region Rechnung tragen wird.
-2
+Der Präsident oder die Präsidentin ist das operative Leitungsorgan des Konkordats und
+vertritt dieses nach aussen.
 
-3
-
-Für diese weiteren Konkordatsanstalten gelten die Bestimmungen dieses Konkordates.
-
-III. Einweisung und Aufnahme der Verurteilten
 Art. 5
 
-Die Konkordatskantone verpflichten sich, ihre Verurteilten in die vorhandenen Konkordatsanstalten
-einzuweisen. Kurze Gefängnisstrafen bis zu 3 Monaten können von den Kantonen weiterhin in ihren
-Gefängnissen (Bezirksgefängnissen) vollzogen werden.
+Sekretariat
+Der Präsidentin oder dem Präsidenten der Konferenz steht ein Sekretariat zur Verfügung. Dieses wird vom Sekretär oder der Sekretärin geführt.
+
 1
 
-Die nachträgliche Versetzung eines Verurteilten in eine andere Konkordatsanstalt oder in eine weitere
-Anstalt bleibt unter besonderen Umständen vorbehalten.
 2
+
+Das Sekretariat
+
+4
+
+SR 311.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+4
+
+Nr. 325
+
+a. bereitet die Sitzungen der Konferenz vor und vollzieht deren Beschlüsse;
+b. leitet die Arbeitsgruppe Koordination und Planung und nimmt nach Möglichkeit an
+den Sitzungen der Fachkonferenzen teil;
+c. führt alle Aufgaben aus, die nicht einem anderen Organ zugewiesen sind.
+3
+
+Die Kosten des Sekretariats tragen die Kantone im Verhältnis der Einwohnerzahl gemäss der aktuellen Bevölkerungsstatistik des Bundes. Die Konferenz kann einen Grundbeitrag festlegen.
 
 Art. 6
-Die Kantone, welche über Konkordatsanstalten verfügen, verpflichten sich, die Verurteilten der Region aufzunehmen. Sofern
-nachgewiesenermassen genügend Platz vorhanden ist, können sie auch Verurteilte der entsprechenden Kategorie aus Kantonen aufnehmen, die
-nicht zur Region gehören.
-
-IV. Einweisungsverfahren
+Kontrollstelle
+Die Finanzkontrolle eines Kantons prüft jährlich die im Konkordat geführten Rechnungen.
 Art. 7
 
-Der Kanton, der eine Strafe oder Massnahme zu vollziehen hat (genannt Vollzugskanton), weist den
-Verurteilten in eine der vorhandenen Konkordatsanstalten ein.
+Fachkonferenzen
+Es bestehen folgende Fachkonferenzen:
+– Fachkonferenz der Einweisungs- und Vollzugsbehörden (FKE)
+– Fachkonferenz der Vollzugsinstitutionen (FKI)
+– Fachkonferenz der Bewährungshilfe (FKB)
+
 1
 
-Der Vollzugskanton nimmt die Einweisung in die geeignete Anstalt auf Grund der Angaben vor, die er vom
-urteilenden Gericht erhält. Diese Angaben sowie das motivierte Urteil sind der Konkordatsanstalt zu
-übermitteln, welcher der Verurteilte zugewiesen wird.
 2
+Die Fachkonferenzen dienen dem interkantonalen fachspezifischen Erfahrungs- und Informationsaustausch. Sie wirken bei der Meinungsbildung der Konferenz mit.
+3
 
-V. Der Vollzug in den Konkordatsanstalten
+Soweit nicht das Reglement Anordnungen trifft, regeln die Fachkonferenzen ihr Verfahren selbst.
+
 Art. 8
 
-Vollzugskompetenzen, Fürsorge
-
-Der Vollzugskanton übt sämtliche Vollzugskompetenzen aus (wie endgültige oder bedingte Entlassung,
-Strafunterbruch, Urlaub, Aufhebung von Massnahmen, Rückversetzung, Schutzaufsicht, nachträglicher
-Vollzug der Strafe) und trifft die für die Verurteilten und ihre Angehörigen erforderliche Fürsorge, auch
-wenn der Vollzug in der Konkordatsanstalt eines anderen Kantons durchgeführt wird.
+Arbeitsgruppe Koordination und Planung (AKP)
+Die AKP besteht aus Vertreterinnen und Vertretern der drei Fachkonferenzen sowie
+dem Sekretär oder der Sekretärin.
 1
 
 2
 
-Die Bestimmungen des Konkordates über die Kosten des Strafvollzuges 4 bleiben vorbehalten.
+Die AKP
+a. erkennt und analysiert kantonsübergreifende Entwicklungen im Bereich des Strafund Massnahmenvollzugs, stellt dem Präsidium Antrag und vollzieht dessen Aufträge;
+b. nimmt Anträge der Fachkonferenzen auf und bearbeitet sie;
+c. stellt die Vernetzung unter den Konkordatsgremien sicher;
+d. fördert die Zusammenarbeit zwischen den Konkordaten;
+e. stellt den Kantonen Angaben zu, die diese zur Erfüllung ihrer Aufgaben benötigen,
+und gibt Empfehlungen über die Anwendung und Auslegung konkordatlicher Erlasse ab.
+3
+
+Im Übrigen regelt die Konferenz Organisation und Aufgaben der AKP mit Reglement.
+
+Nr. 325
+
+5
 
 Art. 9
+Unentgeltlichkeit
+Die Kantone verpflichten sich, die notwendigen Vertretungen in den Gremien des Konkordats, mit Ausnahme der Fachkommission gemäss Art. 10, unentgeltlich zur Verfügung zu stellen.
+Art. 10
 
-Anstaltsreglement
-
-Alle in eine Konkordatsanstalt eingewiesenen Verurteilten unterstehen den gesetzlichen Vorschriften des
-Kantons, in dem die Anstalt liegt.
+Fachkommission
+Die Konferenz bestellt die Fachkommission gemäss Art. 62d Abs. 2 StGB und bezeichnet den Vorsitz.
 1
 
-In wichtigen Angelegenheiten können sich die Verurteilten an die zuständigen Behörden des
-Vollzugskantons wenden, auch wenn sie in einer Konkordatsanstalt ausserhalb des Vollzugskantons
-untergebracht sind.
 2
 
-Art. 10 Recht zur Anstaltsbesichtigung und zum Besuch der Verurteilten
-Die zuständigen Behörden der Vollzugskantone können jederzeit die Konkordatsanstalten besichtigen und mit den von ihnen eingewiesenen
-Verurteilten frei Rücksprache nehmen.
-
-Art. 11 Meldungen über die Verurteilten
-
-Die Konkordatsanstalten haben dem Vollzugskanton auf Wunsch hin über die Führung der Verurteilten zu
-berichten.
-1
-
-Bei besonderen Vorkommnissen, wie Flucht, Krankheit, Unfall, Tod eines Verurteilten, haben die
-Konkordatsanstalten dem Vollzugskanton sofort Meldung zu erstatten.
-2
-
-Art. 12 Seelsorge
-In den Konkordatsanstalten ist die Seelsorge nach Konfessionen vorzusehen.
-
-Art. 13 Krankheit und Unfall
-Bei Krankheit eines Verurteilten gehen die Behandlungskosten, welche die normale ärztliche Betreuung in der Anstalt überschreiten, zu Lasten
-des Vollzugskantons. Die Konkordatsanstalten haben ihre Insassen in genügendem Umfang gegen Unfall und Invalidität zu versichern.
-
-Art. 14 Kostgeld
-
-Die Kantone der Region, welche die in Art. 2 aufgezählten Konkordatsanstalten führen, erklären sich damit
-einverstanden, ein einheitliches Kostgeld zu verlangen. Dieses Kostgeld ist nach den Empfehlungen der
-Konkordatskonferenz festzusetzen.
-1
-
-Bei Konkordatsanstalten, die gemäss Art. 4 neu erstellt werden oder im Hinblick auf dieses Konkordat
-wesentlich ausgebaut werden müssen und deren Betrieb entweder besonders qualifiziertes Personal oder
-besondere Einrichtungen erforderlich macht oder deren Insassen besonderer Behandlung bedürfen, können
-die erhöhten Betriebskosten bei der Festsetzung der Kostgelder gebührend berücksichtigt werden.
-2
-
-Konkordatsanstalten, welche ihre Insassen gegen Heilungskosten gemäss Art. 13 dieses Konkordates ganz
-oder teilweise versichert haben, können einen entsprechenden Zuschlag zum Kostgeld verlangen.
+Die Fachkommission beurteilt auf Antrag der einweisenden Behörde die Gefährlichkeit
+von Straftätern und Straftäterinnen und gibt Empfehlungen ab:
+a. in den vom Bundesrecht vorgeschriebenen Fällen;
+b. falls die Gemeingefährlichkeit eines Straftäters oder einer Straftäterin von der Vollzugsbehörde nicht eindeutig beantwortet werden kann, bei Gemeingefährlichkeit
+Zweifel hinsichtlich der zu treffenden Massnahme bestehen oder eine Vollzugslockerung erwogen wird.
 3
 
-Art. 15 Pekulium
-Den Verurteilten der Konkordatsanstalten wird nach Art. 376 StGB ein Pekulium ausgerichtet. Die Kantone der Region erklären sich bereit,
-dieses nach einheitlichen Grundsätzen zu bemessen, wobei das Minimum nach den Empfehlungen der Konkordatskonferenz festzulegen ist.
+Die Kosten der Beurteilung trägt der für den Vollzug zuständige Kanton.
 
-Art. 16 Berufs- und Fortbildungskurse
-Die Kantone der Region verpflichten sich, in den Konkordatsanstalten nach Möglichkeit Berufs- und Fortbildungskurse durchzuführen. Diese
-sollen den Verurteilten das Fortkommen nach der Entlassung erleichtern.
+4
 
-VI. Konferenz der Kantone der Region
-Art. 17 Zusammensetzung und Aufgaben
+Im Übrigen regelt die Konferenz Aufgaben und die Organisation der Fachkommission
+mit Reglement.
 
-Die Konferenz über die Planung im Strafvollzugswesen der Nordwest- und Innerschweiz (genannt
-Konkordatskonferenz) besteht aus den Regierungsvertretern der Konkordatskantone.
+III. Konkordatliche Vollzugseinrichtungen
+Art. 11
+
+Verpflichtung, Anerkennung, Zweckänderung, Entbindung
+Die Kantone verpflichten sich, unter dem Vorbehalt der Bewilligung der erforderlichen
+Kredite durch die nach kantonalem Recht zuständigen Instanzen, folgende Vollzugseinrichtungen bereit zu stellen und zu betreiben oder deren Aufgaben durch Leistungsverträge mit Dritten sicherzustellen:
+– Einrichtungen für die Verwahrung (Art. 64 Abs. 4 StGB)
+– geschlossene und offene Strafanstalten (Art. 76 Abs. 1 StGB)
+– Einrichtungen für stationäre therapeutische Massnahmen (Art. 59 Abs. 2 und 3
+StGB)
+– Einrichtungen für Suchtbehandlung (Art. 60 Abs. 3 StGB)
+– Einrichtungen für das Arbeits- und Wohnexternat (Art. 77a StGB)
+– Einrichtungen für Massnahmen für junge Erwachsene (Art. 61 StGB)
+– Einrichtungen für Jugendliche gemäss Art. 1 Abs. 2 dieser Vereinbarung
 1
 
-Der Konkordatskonferenz obliegen die Aufsicht über die Anwendung und Auslegung dieses Konkordates
-sowie die Entscheidung in Streitfällen. Sie entscheidet auch über die Errichtung weiterer
-Konkordatsanstalten. Ferner kann sie Empfehlungen an die Kantone der Region über Verbesserungen des
-Strafvollzuges im Sinne des Strafgesetzbuches abgeben. Über das Verfahren erlässt die Konferenz ein
-Reglement.
 2
 
-VII. Weitere Bestimmungen
-Art. 18 Inkrafttreten des Konkordates
+Die Konferenz anerkennt auf Antrag des Standortkantons eine Vollzugseinrichtung
+oder Teile davon als konkordatliche Institution, sofern der Bedarf nachgewiesen ist und
+die Vollzugseinrichtung die entsprechenden Standards erfüllt.
 
-Das Konkordat tritt nach Genehmigung durch die zuständigen Instanzen der Konkordatskantone und des
-Bundesrates frühestens am 1. Januar 1960 in Kraft.
-1
+6
 
-Solange die gegenwärtige Strafanstalt Liestal noch in Betrieb ist, wird sie in die vorhandenen
-Konkordatsanstalten einbezogen.
-2
+Nr. 325
 
-In den nach Art. 3 und 4 vorgesehenen Konkordatsanstalten wird der Vollzug nach Konkordat
-aufgenommen, sobald sie betriebsbereit sind.
 3
+Über die Änderung der Zweckbestimmung einer konkordatlichen Einrichtung oder deren Entbindung von gemeinsamen Vollzugsaufgaben entscheidet die Konferenz auf Antrag oder nach Anhörung des Standortkantons. Gegen den Willen des Standortkantons
+kann eine Änderung der Zweckbestimmung oder die Entbindung von gemeinsamen
+Vollzugsaufgaben nur unter Einhaltung der Kündigungsfrist gemäss Art. 22 Abs. 1 erfolgen.
+
+IV. Personal
+Art. 12
+
+Anstellung, Aus- und Weiterbildung
+Damit der gesetzliche Vollzugsauftrag erfüllt und die Vollzugsgrundsätze eingehalten
+werden können, sorgen die Kantone für eine ausreichende Zahl geeigneter Mitarbeiterinnen und Mitarbeiter und für deren, soweit zweckmässig, gemeinsame Aus-, Fort- und
+Weiterbildung.
+
+V. Vollzugsbestimmungen
+Art. 13
+
+Allgemeines
+Die Kantone verpflichten sich, die von ihnen zu vollziehenden Freiheitsstrafen und
+freiheitsentziehenden Massnahmen in den konkordatlichen Einrichtungen durchzuführen.
+
+1
+
+2
+
+Vorbehalten bleiben:
+a. der Vollzug von Freiheitsstrafen in einem Gefängnis des für den Vollzug zuständigen Kantons, wenn die betroffene Person aus zeitlichen oder persönlichen Gründen
+nicht in eine konkordatliche Einrichtung eingewiesen werden kann;
+b. der Vollzug in Form der Halbgefangenschaft;
+c. der Vollzug des Wohn- und Arbeitsexternats, soweit in den konkordatlich anerkannten Einrichtungen keine Plätze vorhanden sind;
+d. die Abtretung des Vollzugs an einen Kanton, der dem Konkordat nicht angehört;
+e. die Einweisung in eine Vollzugseinrichtung ausserhalb des Konkordats im Einzelfall
+aus Sicherheitsgründen, zur Optimierung der Insassenzusammensetzung oder wenn
+die Wiedereingliederung auf Grund der Beschäftigungs- oder Ausbildungssituation
+oder mit Rücksicht auf das familiäre Umfeld dadurch erleichtert wird.
+
+Art. 14
+
+Einweisung, Versetzung
+Die Vollzugsbehörde bestimmt die geeignete Vollzugseinrichtung und stellt ihr die
+sachdienlichen Informationen und Unterlagen zur Verfügung.
+1
+
+Nr. 325
+
+7
+
+2
+Eine Versetzung in eine andere Vollzugseinrichtung kann unter Angabe der Gründe
+von der Vollzugsbehörde selbst oder auf Antrag der Vollzugseinrichtung veranlasst
+werden. Bei hoher Dringlichkeit kann die Vollzugseinrichtung die Versetzung selber
+vornehmen. Die Vollzugsbehörde ist hierüber umgehend zu informieren.
+
+Art. 15
+
+Aufnahmepflicht, Vollzugsvorschriften
+Die Kantone, welche Konkordatsinstitutionen führen, verpflichten sich, die Verurteilten bzw. die zum vorzeitigen Straf- oder Massnahmenantritt Eingewiesenen aus den anderen Kantonen nach den gleichen Grundsätzen aufzunehmen wie die Gefangenen aus
+dem eigenen Kanton.
+1
+
+2
+
+Der Vollzug richtet sich nach den Vorschriften für die einzelnen Vollzugseinrichtungen. Die Hausordnungen werden vom Standortkanton erlassen. Sie richten sich nach der
+Konkordatsvereinbarung und den konkordatlichen Richtlinien und sind der Konferenz
+zur Kenntnis zu bringen.
+
+Art. 16
+
+Vollzugskompetenzen, Vollzugsplanung, Vollzugsplan, Besichtigungen
+Der einweisende Kanton übt alle Vollzugskompetenzen aus. Er kann Vollzugskompetenzen an die Vollzugseinrichtung delegieren.
+1
+
+2
+
+Die Vollzugsbehörde ist für die Vollzugsplanung zuständig. Die Kantone sorgen dafür,
+dass ihre Behörden, namentlich die Ausländerbehörden, die vollzugsrelevanten Entscheide so früh als möglich treffen.
+3
+
+Die Vollzugseinrichtung erstellt zusammen mit der eingewiesenen Person den Vollzugsplan gemäss Art. 75 Abs. 3 StGB. In die Erarbeitung des Vollzugsplans werden
+einbezogen:
+a. die Vollzugsbehörde, wenn sie es verlangt;
+b. die Bewährungshilfe oder Fachstellen bei Bedarf, insbesondere bei der Vorbereitung
+der Entlassung.
+4
+
+Die zuständigen Behörden der Kantone können jederzeit die konkordatlichen Einrichtungen besichtigen und mit den von ihnen eingewiesenen Personen frei Rücksprache
+nehmen.
+
+Art. 17
+
+Vollzugskosten, Standards, Baufonds
+Der einweisende Kanton vergütet dem vollziehenden Kanton die Vollzugskosten. Der
+Rückgriff auf andere Zahlungspflichtige bleibt vorbehalten.
+
+1
+
+2
+
+Das Kostgeld wird unter Berücksichtigung der Aufgaben der einzelnen Vollzugseinrichtungen festgelegt. Die Konferenz bestimmt, welche Leistungen mit dem Kostgeld
+abgegolten werden und welche Standards erfüllt sein müssen, damit das entsprechende
+Kostgeld verlangt werden kann.
+
+8
+
+Nr. 325
+
+3
+Die Ermittlung der Vollzugskosten sowie die Kostenabgeltung richten sich nach Art.
+27 f. der Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich 5 (IRV). Es ist ein Standortvorteil anzurechnen. Dieser ist durch die Konferenz
+nach einem anerkannten Rechnungsmodell festzulegen. Sie bestimmt die für die einzelnen Vollzugskategorien massgebenden Soll-Auslastungen.
+4
+
+Für Vollzugseinrichtungen der gleichen Kategorie sind einheitliche Kostgelder festzulegen. Um dieses Ziel zu fördern, kann die Konferenz über Kostgeldzuschläge einen
+Fonds äufnen, welcher Beiträge an bauliche Investitionen ausrichtet (Baufonds). Die
+Ausstattung des Fonds erfolgt über einen vom einweisenden Kanton zu bezahlenden
+Kostgeldzuschlag von höchstens Fr. 5.– pro Tag. Der Höchstbetrag wird nach dem Zürcher Index der Wohnbaukosten indexiert (Stand bei Inkraftsetzung dieser Vereinbarung;
+Basis 100 Punkte 1.4.1998).
+
+Art. 18
+
+Versicherungen
+
+1
+
+Die Vollzugseinrichtung versichert die Insassen im Rahmen des Kostgeldzuschlags gegen Unfall.
+2
+
+Die Vollzugseinrichtung sorgt für den Abschluss und die Aufrechterhaltung einer
+Krankenversicherung der Insassen im Rahmen und im Umfang des KVGObligatoriums.
+3
+
+Kann im Unfall- oder Krankheitsfall kein anderer Kostenträger gefunden werden, gehen die Kosten zu Lasten der Vollzugseinrichtung.
+
+4
+Die Vollzugseinrichtung sorgt für die Aufrechterhaltung des Versicherungsschutzes bei
+der AHV/IV.
 
 Art. 19
-Falls die Verhältnisse es erfordern sollten, kann die Konkordatskonferenz im Einverständnis mit den interessierten Kantonen die
-Zweckbestimmung einer Anstalt abändern.
 
-Art. 20 Aus- und Weiterbildung des Anstaltspersonals
-Die Konkordatskonferenz fördert die Aus- und Weiterbildung des Anstaltspersonals.
+Kostenbeteiligung
+Soweit dies möglich und zumutbar ist, gehen zu Lasten der eingewiesenen Person namentlich:
+a. persönliche Anschaffungen;
+b. die Urlaubskosten;
+c. die Gebühren für die Benützung von Radio, Fernsehen und Kommunikationsmitteln;
+d. die Sozialversicherungsbeiträge;
+e. durch die Krankenkasse nicht gedeckte Gesundheitskosten;
+f. die Kosten besonderer Weiterbildungsmassnahmen;
+g. die Kosten der Rückkehr ins Heimatland.
+1
 
-Art. 21 Widersprechende Abmachungen
-Kantone der Region, welche früher mit anderen Kantonen Vereinbarungen über den Strafvollzug getroffen hatten, welche diesem Konkordat
-widersprechen, verpflichten sich, diese auf den nächstmöglichen Termin anzupassen oder aufzulösen.
+2
 
-Art. 22 Kündigung
-Jeder Kanton der Region kann das Konkordat unter Beobachtung einer sechsjährigen Frist auf Ende eines Kalenderjahres durch schriftliche
-Erklärung beim Präsidenten der Konkordatskonferenz kündigen.
+Die verurteilte Person beteiligt sich, bis zu einem Höchstbetrag von Fr. 100.– pro Tag,
+angemessen an den Kosten des Electronic Monitorings, der Halbgefangenschaft, des tageweisen Vollzugs, des Arbeitsexternats sowie des Wohn- und Arbeitsexternats.
 
-* G XV 503. Die kantonalen Justiz- und Polizeidirektoren der beteiligten Kantone haben am 4. März 1959 dem Konkordatsentwurf
-zugestimmt. Vom Bundesrat am 26. März 1959 genehmigt.
-Der Grosse Rat des Kantons Luzern genehmigte den Beitritt zu diesem Konkordat am 26. Oktober 1959 (G XV 502). Die
-Referendumsfrist lief am 10. Dezember 1959 unbenützt ab (K 1959 1213).
-1 SR 311.0
-2 Die Anstalt Wauwilermoos verfügte am 1. Januar 1986 über 65 Plätze.
-3 Die Anstalt Sedel wurde am 31. Dezember 1971 aufgehoben.
-4 SRL Nr. 335
+5
+
+G 2007 85 (SRL Nr. 15). Auf diese Vereinbarung wird im Folgenden nicht mehr hingewiesen.
+
+Nr. 325
+
+9
+
+VI. Verschiedene Bestimmungen
+Art. 20
+
+Vereinbarungen mit anderen Konkordaten und Kantonen
+Die Konferenz kann mit andern Konkordaten oder Kantonen Vereinbarungen abschliessen.
+1
+
+2
+Vereinbarungen einzelner Kantone mit andern Kantonen oder Konkordaten bedürfen
+der Genehmigung durch die Konferenz, soweit solche Vereinbarungen den Geltungsbereich des Konkordats berühren.
+
+Art. 21
+
+Streitbeilegung
+Es gelangt das Streitbeilegungsverfahren gemäss Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich (IRV) zur Anwendung.
+
+1
+
+2
+
+Bis zum Inkrafttreten der IRV bzw. gegenüber Kantonen, die der IRV nicht angehören,
+liegt der Entscheid in Streitfällen bei der Konferenz.
+
+Art. 22
+
+Kündigung, Ausschluss
+Ein Kanton kann unter Beachtung einer sechsjährigen Frist auf Ende eines Kalenderjahres durch schriftliche Erklärung an die Konferenz aus dem Konkordat austreten.
+1
+
+2
+
+Ein Kanton kann mit Zweidrittelsmehrheit der Mitglieder aus dem Konkordat ausgeschlossen werden, wenn er sich fortgesetzt und in gravierender Weise konkordatswidrig
+verhält.
+3
+
+Die verbleibenden Kantone teilen die Vollzugsaufgaben soweit nötig neu auf.
+
+Art. 23 Inkrafttreten
+Nach erfolgter Zustimmung aller Kantone bestimmt die Konferenz den Zeitpunkt des
+Inkrafttretens dieses Konkordats. 6
+Art. 24 Aufhebung der bisherigen Vereinbarung
+Mit dem Inkrafttreten dieses Konkordats wird die Vereinbarung vom 4. März 1959 7
+aufgehoben.
+
+6
+Die Konkordatskonferenz beschloss am 2. November 2007, das Konkordat auf den 1. Januar 2008 in
+Kraft zu setzen.
+7
+G XV 503 (SRL Nr. 325)
