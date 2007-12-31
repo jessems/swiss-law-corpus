@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.18"
 title: "Verordnung über die Lohngarantie des Staatspersonals bei Krankheit und Unfall"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/19903/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/19907/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4594"
 format: "pdf"
 ---
@@ -32,11 +32,17 @@ umschriebenen Lohngarantie bei Krankheit oder Unfall.
 2. KAPITEL
 Lohngarantie während 730 Tagen
 Art. 2
+
 Anspruchsberechtigte
+
 In den Genuss der Lohngarantie während 730 Tagen (vollständige
 Lohngarantie) kommen Mitarbeiterinnen und Mitarbeiter mit einem
 unbefristeten Arbeitsvertrag oder mit einem befristeten Arbeitsvertrag für
 mindestens zwei Jahre.
+Art. 3
+Beginn und Ende der vollständigen Lohngarantie
+1 Die vollständige Lohngarantie beginnt am ersten Tag des vertraglich
+festgelegten Stellenantritts, spätestens jedoch am ersten tatsächlichen
 
 1
 
@@ -44,10 +50,6 @@ Staatspersonal, Lohngarantie bei Krankheit und Unfall – V
 
 122.72.18
 
-Art. 3
-Beginn und Ende der vollständigen Lohngarantie
-1 Die vollständige Lohngarantie beginnt am ersten Tag des vertraglich
-festgelegten Stellenantritts, spätestens jedoch am ersten tatsächlichen
 Arbeitstag. Vorbehalten bleibt die Hinfälligkeit des Anstellungsvertrags in
 Anwendung von Artikel 28 Abs. 2 StPG.
 2 Die Lohngarantie endet bei Beendigung des Dienstverhältnisses.
@@ -71,8 +73,12 @@ Die Artikel 6 und 7 bleiben vorbehalten.
 3 Die Taggeldzahlungen werden nur ausgerichtet, wenn bei der IV-Stelle
 ein Antrag auf IV-Leistungen gestellt wurde.
 Art. 5
+
 b) Massgebendes Gehalt
-1 Massgebend ist das bei Eintritt der Arbeitsunfähigkeit vertraglich
+
+1
+
+Massgebend ist das bei Eintritt der Arbeitsunfähigkeit vertraglich
 geschuldete Gehalt. Für das Lehrpersonal ist das Gehalt entsprechend der
 vereinbarten Lektionenzahl bei Eintritt der Arbeitsunfähigkeit massgebend.
 2 Das massgebende Gehalt umfasst:
@@ -84,30 +90,31 @@ d) ab Beginn des auf den vierten Monat der Arbeitsunfähigkeit folgenden
 Monats die punktuellen Entschädigungen für unregelmässige
 Arbeitszeit, Pikett- und Präsenzdienst oder sonstige besondere
 Dienstzeiten, sofern ein regelmässiger Anspruch auf diese
+Entschädigungen besteht. Der massgebende Betrag entspricht dem
+Durchschnitt der in den letzten sechs Monaten vor Eintritt der
+Arbeitsunfähigkeit geschuldeten Beträge;
+
 2
 
 Staatspersonal, Lohngarantie bei Krankheit und Unfall – V
 
 122.72.18
 
-Entschädigungen besteht. Der massgebende Betrag entspricht dem
-Durchschnitt der in den letzten sechs Monaten vor Eintritt der
-Arbeitsunfähigkeit geschuldeten Beträge;
 e) die Familienzulagen und die Arbeitgeberzulagen für Kinder.
 3 Der Teil der Honorare, der den Ärztinnen und Ärzten abgetreten wird,
 sowie gegebenenfalls die entsprechende Entschädigung gehören nicht zum
 massgebenden garantierten Gehalt.
 Art. 6
+
 c) Berechnung der Leistungsdauer
-1 Zur Bestimmung des Zeitpunkts, an dem der Anspruch auf
-Gehaltsfortzahlung
-erlischt,
-werden
-die
-Ganztagesoder
-Teilabwesenheiten bis zu 365 Tagen während einer Dauer von 547
-aufeinander folgenden Tagen zusammengezählt, rückwirkend berechnet ab
-jedem neuen Tag der Abwesenheit. Artikel 7 bleibt vorbehalten.
+
+1
+
+Zur Bestimmung des Zeitpunkts, an dem der Anspruch auf
+Gehaltsfortzahlung erlischt, werden die Ganztages- oder Teilabwesenheiten
+bis zu 365 Tagen während einer Dauer von 547 aufeinander folgenden
+Tagen zusammengezählt, rückwirkend berechnet ab jedem neuen Tag der
+Abwesenheit. Artikel 7 bleibt vorbehalten.
 2 Zur Bestimmung des Zeitpunkts, an dem der Taggeldanspruch erlischt,
 werden die Ganztages- oder Teilabwesenheiten bis zu 730 Tagen
 zusammengezählt,
@@ -122,15 +129,17 @@ erfolgt über einen Zeitraum von 912 aufeinander folgenden Tagen,
 rückwirkend berechnet ab jedem neuen Tag der Abwesenheit.
 Art. 7
 
-d) Leistungen bei Auflösung des Dienstverhältnisses vor
-Ablauf der ersten 365 Arbeitsunfähigkeitstage
+d) Leistungen bei Auflösung des Dienstverhältnisses vor Ablauf
+der ersten 365 Arbeitsunfähigkeitstage
 Löst die Mitarbeiterin resp. der Mitarbeiter oder der Arbeitgeber das
 Dienstverhältnis vor Ablauf der ersten 365 nach Artikel 6 Abs. 1
 berechneten Arbeitsunfähigkeitstage auf, so stellt die Pensionskasse die
 Auszahlung der Taggelder bis nach Ablauf der 730 Tage über einen
 Zeitraum von 912 aufeinander folgenden Tagen sicher.
 Art. 8
+
 e) Vorzeitiges Leistungsende
+
 In jedem Fall enden die Leistungen vor Ablauf der 730
 Arbeitsunfähigkeitstage:
 a) am Ende des auf den Tod einer Mitarbeiterin oder eines Mitarbeiters
@@ -138,13 +147,6 @@ folgenden Monats;
 b) bei Wiedererlangung der Erwerbsfähigkeit;
 c) zum effektiven Zeitpunkt der Pensionierung;
 d) nach Ablauf eines befristeten Arbeitsvertrags.
-
-3
-
-Staatspersonal, Lohngarantie bei Krankheit und Unfall – V
-
-122.72.18
-
 Art. 9
 
 Finanzierung der vollständigen Lohngarantie
@@ -153,13 +155,23 @@ a) Grundsatz
 und Mitarbeitern finanziert.
 2 Der Staat übernimmt die Finanzierung der Gehaltsfortzahlung.
 3
-Die Mitarbeiterinnen und Mitarbeiter übernehmen mittels
-Lohnrückbehalt die Kosten der Taggeldleistungen, nach Abzug aller IVLeistungen der Pensionskasse und der Leistungen, die sich aus Artikel 83
-StPR ergeben.
+
+Staatspersonal, Lohngarantie bei Krankheit und Unfall – V
+
+122.72.18
+
+3 Die Mitarbeiterinnen und Mitarbeiter übernehmen mittels Lohnrückbehalt
+
+die Kosten der Taggeldleistungen, nach Abzug aller IV-Leistungen der
+Pensionskasse und der Leistungen, die sich aus Artikel 83 StPR ergeben.
 Art. 10
+
 b) Lohnrückbehalt
-1 Der Lohnrückbehalt beträgt 1,6 ‰ des Bruttogehalts.
-2 Der Lohnrückbehalt wird auf dem Gehalt der Mitarbeiterinnen und
+
+1 Der Lohnrückbehalt beträgt 2 ‰ des Bruttogehalts.
+2
+
+Der Lohnrückbehalt wird auf dem Gehalt der Mitarbeiterinnen und
 Mitarbeiter
 vorgenommen,
 auch
@@ -170,8 +182,12 @@ einer
 Arbeitsunfähigkeit. Der Lohnrückbehalt wird jedoch nicht von den
 Taggeldern der Pensionskasse abgezogen.
 Art. 11
+
 c) Fonds für die Lohngarantie während 730 Tagen
-1 Der Lohnrückbehalt wird bei der Pensionskasse in einen Fonds
+
+1
+
+Der Lohnrückbehalt wird bei der Pensionskasse in einen Fonds
 eingezahlt, der als Fonds für die Lohngarantie während 730 Tagen (der
 Fonds) bezeichnet wird.
 2 Die Pensionskasse belastet dem Fonds jedes Jahr:
@@ -183,13 +199,27 @@ ständigen beratenden Kommission für Personalfragen (die
 Kommission) und der nach Artikel 128 StPG anerkannten Partner im
 Voraus mit der Finanzdirektion vereinbart wird.
 Art. 12
+
 d) Fondsverwaltung
-1 Der Fonds wird von der Pensionskasse verwaltet. Die Zinsen des
+
+1
+
+Der Fonds wird von der Pensionskasse verwaltet. Die Zinsen des
 Bankkontokorrents und gegebenenfalls der Kapitalanlagen werden dem
 Fonds gutgeschrieben.
 2 Die Pensionskasse informiert die Finanzdirektion, die Kommission sowie
 die nach Artikel 128 StPG anerkannten Partner jedes Jahr über den
 Vermögensstand des Fonds.
+3 Das Finanzinspektorat kontrolliert jährlich die Rechnung des Fonds und
+teilt der Kommission seinen Bericht mit.
+Art. 13
+
+e) Anpassung des Lohnrückbehalts
+
+Die Finanzdirektion beantragt dem Staatsrat alle drei Jahre anhand des
+Vermögensstandes des Fonds nach Stellungnahme der Kommission und der
+anerkannten Partner die Beibehaltung oder die Änderung des Satzes für den
+Lohnrückbehalt.
 
 4
 
@@ -197,43 +227,29 @@ Staatspersonal, Lohngarantie bei Krankheit und Unfall – V
 
 122.72.18
 
-3 Das Finanzinspektorat kontrolliert jährlich die Rechnung des Fonds und
-
-teilt der Kommission seinen Bericht mit.
-Art. 13
-e) Anpassung des Lohnrückbehalts
-Die Finanzdirektion beantragt dem Staatsrat alle drei Jahre anhand des
-Vermögensstandes des Fonds nach Stellungnahme der Kommission und
-der anerkannten Partner die Beibehaltung oder die Änderung des Satzes für
-den Lohnrückbehalt.
 3. KAPITEL
 Teil-Lohngarantie
 Art. 14
-
 Anspruchsberechtigte und Leistungen
-
 1 Das für eine Dauer von weniger als zwei Jahren angestellte Personal
-
 kommt in den Genuss einer Teil-Lohngarantie.
 2 Diese besteht in der Auszahlung des Gehalts während einer begrenzten
-
 Dauer.
 3 Dieses Gehalt umfasst:
-
-a) das der AHV unterstellte Grundgehalt, einschliesslich
+a) das der AHV unterstellte Grundgehalt, einschliesslich 13.
 Monatsgehalt;
 b) die Familienzulagen und die Arbeitgeberzulagen für Kinder.
-
-13.
-
 Art. 15
+
 Dauer des Gehaltsanspruchs
+
 1 Die Dauer der Gehaltsfortzahlung beträgt:
+
 a) einen Monat, wenn die Mitarbeiterin oder der Mitarbeiter für eine
 Dauer von einem Jahr oder weniger angestellt ist;
-b) drei Monate, wenn die Mitarbeiterin oder der Mitarbeiter für eine
-Dauer von über einem Jahr angestellt ist und die Arbeitsunfähigkeit im
-ersten Dienstjahr eintritt;
+b) drei Monate, wenn die Mitarbeiterin oder der Mitarbeiter für eine Dauer
+von über einem Jahr angestellt ist und die Arbeitsunfähigkeit im ersten
+Dienstjahr eintritt;
 c) sechs Monate, wenn die Arbeitsunfähigkeit im zweiten Dienstjahr
 eintritt.
 2 Bei ausserordentlicher Vertragsverlängerung über zwei Jahre hinaus wird
@@ -241,38 +257,39 @@ das Gehalt im Verhältnis zur Verlängerung bis zu zwölf Monate ab dem
 vierten Dienstjahr weiter ausbezahlt.
 3 Bei Berufskrankheit oder Berufsunfall beträgt die Gehaltsfortzahlung
 zwölf Monate.
+4 Für Mitarbeiterinnen und Mitarbeiter, die ihre Stelle wegen Krankheit
+oder Unfall nicht antreten können, beträgt die Gehaltsfortzahlung höchstens
+einen Monat.
+5 Ausnahmsweise und in Härtefällen kann die Gehaltsfortzahlung um
+höchstens drei Monate verlängert werden.
+Art. 16
 
+Berechnung der Dauer des Gehaltsanspruchs
+
+1
+
+Zur Bestimmung des Zeitpunkts, an dem der Anspruch auf
+Gehaltsfortzahlung erlischt, werden die Ganztages- oder Teilabwesenheiten
+während einer Dauer von 547 Tagen zusammengezählt, rückwirkend
+berechnet ab jedem neuen Tag der Arbeitsunfähigkeit.
 5
 
 Staatspersonal, Lohngarantie bei Krankheit und Unfall – V
 
 122.72.18
 
-4 Für Mitarbeiterinnen und Mitarbeiter, die ihre Stelle wegen Krankheit
+2
 
-oder Unfall nicht antreten können, beträgt die Gehaltsfortzahlung
-höchstens einen Monat.
-5 Ausnahmsweise und in Härtefällen kann die Gehaltsfortzahlung um
-höchstens drei Monate verlängert werden.
-Art. 16
-Berechnung der Dauer des Gehaltsanspruchs
-1 Zur Bestimmung des Zeitpunkts, an dem der Anspruch auf
-Gehaltsfortzahlung
-erlischt,
-werden
-die
-Ganztagesoder
-Teilabwesenheiten während einer Dauer von 547 Tagen zusammengezählt,
-rückwirkend berechnet ab jedem neuen Tag der Arbeitsunfähigkeit.
-2 Mit dem Erlöschen des Dienstverhältnisses aufgrund eines befristeten
+Mit dem Erlöschen des Dienstverhältnisses aufgrund eines befristeten
 Arbeitsvertrags oder aus Gründen, die in keinem Zusammenhang mit der
 Krankheit oder dem Unfall stehen, erlischt der Anspruch auf
 Gehaltsfortzahlung.
 4. KAPITEL
 Gemeinsame Bestimmungen
+
 Art. 17
 Kontrolle und Leistungskürzung
-1 Die Anstellungsbehörde beziehungsweise die Pensionskasse kann die
+Die Anstellungsbehörde beziehungsweise die Pensionskasse kann die
 Gehaltsfortzahlung oder die Taggeldzahlung davon abhängig machen, dass
 das Arztzeugnis, das die Arbeitsunfähigkeit bescheinigt, von der
 Vertrauensärztin oder vom Vertrauensarzt des Staates kontrolliert wird.
@@ -280,55 +297,58 @@ Gegebenenfalls kann die Anstellungsbehörde oder die Pensionskasse
 verlangen, dass die versicherte Person direkt von der Vertrauensärztin oder
 vom Vertrauensarzt des Staates untersucht wird.
 2 Nach Anhören der Vertrauensärztin oder des Vertrauensarztes des Staates
-und nach Stellungnahme des Amtes für Personal und Organisation kann
-die Anstellungsbehörde die Leistungen der Lohngarantie im selben
-Verhältnis kürzen wie die obligatorische Unfallversicherung, wenn der
-Unfall auf ein grobes Selbstverschulden der Mitarbeiterin oder des
-Mitarbeiters zurückzuführen ist. Die Leistungen können auch bei
-Krankheit infolge Nichteinhaltung einer Weisung des Arbeitgebers Staat
-bis zu 50 % gekürzt werden.
-Art. 18
-Leistungen bei unbezahltem Urlaub
-1 Während der ganzen Dauer eines unbezahlten Urlaubs werden die bei
-Arbeitsunfähigkeit geschuldeten Leistungen nicht ausgezahlt.
+und nach Stellungnahme des Amtes für Personal und Organisation kann die
+Anstellungsbehörde die Leistungen der Lohngarantie im selben Verhältnis
+kürzen wie die obligatorische Unfallversicherung, wenn der Unfall auf ein
+grobes Selbstverschulden der Mitarbeiterin oder des Mitarbeiters
+zurückzuführen ist. Die Leistungen können auch bei Krankheit infolge
+Nichteinhaltung einer Weisung des Arbeitgebers Staat bis zu 50 % gekürzt
+werden.
+1
 
+Art. 18
+
+Leistungen bei unbezahltem Urlaub
+
+1 Während der ganzen Dauer eines unbezahlten Urlaubs werden die bei
+
+Arbeitsunfähigkeit geschuldeten Leistungen nicht ausgezahlt.
+2 Wird die Mitarbeiterin oder der Mitarbeiter vor Beginn eines unbezahlten
+
+Urlaubs arbeitsunfähig, so werden die Leistungen der Lohngarantie bis zum
+letzten Tag vor dem Urlaubsbeginn ausbezahlt, sofern nicht der Urlaub
+verschoben oder annulliert wird.
+3 Ist die Mitarbeiterin oder der Mitarbeiter nach einem unbezahlten Urlaub
+arbeitsunfähig, so entsteht der Anspruch auf die Leistungen der
+Lohngarantie am ersten Tag nach dem Ende des unbezahlten Urlaubs.
+Art. 19
+
+Leistungen während Eingliederungsmassnamen
+
+1
+
+Den Mitarbeiterinnen und Mitarbeitern, die während der Dauer der
+Gehaltsfortzahlung oder nach deren Ablauf während der Dauer der
+Taggeldzahlung Eingliederungsmassnahmen der Invalidenversicherung
+unterstellt sind, wird der Anspruch auf Gehaltsfortzahlung bis zum
 6
 
 Staatspersonal, Lohngarantie bei Krankheit und Unfall – V
 
 122.72.18
 
-2 Wird die Mitarbeiterin oder der Mitarbeiter vor Beginn eines unbezahlten
-
-Urlaubs arbeitsunfähig, so werden die Leistungen der Lohngarantie bis
-zum letzten Tag vor dem Urlaubsbeginn ausbezahlt, sofern nicht der
-Urlaub verschoben oder annulliert wird.
-3 Ist die Mitarbeiterin oder der Mitarbeiter nach einem unbezahlten Urlaub
-arbeitsunfähig, so entsteht der Anspruch auf die Leistungen der
-Lohngarantie am ersten Tag nach dem Ende des unbezahlten Urlaubs.
-Art. 19
-Leistungen während Eingliederungsmassnamen
-Den Mitarbeiterinnen und Mitarbeitern, die während der Dauer der
-Gehaltsfortzahlung oder nach deren Ablauf während der Dauer der
-Taggeldzahlung Eingliederungsmassnahmen der Invalidenversicherung
-unterstellt sind, wird der Anspruch auf Gehaltsfortzahlung bis zum
 Abschluss der Eingliederungsmassnahmen verlängert, höchstens aber bis
 zum Ablauf von 912 Tagen seit Eintritt der Arbeitsunfähigkeit.
-2 Der Anspruch auf Gehaltsfortzahlung wird jedoch während der Dauer
-von
-Eingliederungsmassnahmen
-nicht
-verlängert,
-wenn
-das
-Dienstverhältnis vor Ablauf eines Jahres der Gehaltfortzahlung aufgelöst
-wird.
-1
-
+2 Der Anspruch auf Gehaltsfortzahlung wird jedoch während der Dauer von
+Eingliederungsmassnahmen nicht verlängert, wenn das Dienstverhältnis vor
+Ablauf eines Jahres der Gehaltfortzahlung aufgelöst wird.
 Art. 20
+
 Subrogation
-1 Die Leistungen des Staates bei Arbeitsunfähigkeit einer Mitarbeiterin
-oder eines Mitarbeiters werden um denjenigen Taggeld- oder Rentenbetrag
+
+1 Die Leistungen des Staates bei Arbeitsunfähigkeit einer Mitarbeiterin oder
+
+eines Mitarbeiters werden um denjenigen Taggeld- oder Rentenbetrag
 gekürzt, den die Unfall-, Invaliden- oder Militärversicherung der
 Mitarbeiterin oder dem Mitarbeiter schuldet und der durch die Leistungen
 des Arbeitgebers für den gleichen Zeitraum bereits abgedeckt ist. Leisten
@@ -344,27 +364,21 @@ der betreffenden Mitarbeiterinnen und Mitarbeiter ein, die ihre Ansprüche
 nur mit Einwilligung des Staates oder der Pensionskasse geltend machen
 können. Bei Zuwiderhandlung kann der Staat oder die Pensionskasse das
 Gehalt im Umfang des erlittenen Schadens kürzen.
-
-7
-
-Staatspersonal, Lohngarantie bei Krankheit und Unfall – V
-
-122.72.18
-
 Art. 21
 
-Verwaltung der krankheits- und unfallbedingten
-Abwesenheiten
+Verwaltung der krankheits- und unfallbedingten Abwesenheiten
+
 1 Die Abwesenheitstage wegen Arbeitsunfähigkeit werden entweder vom
+
 Amt für Personal und Organisation oder nach der in Artikel 6 Abs. 2 StPR
 vorgesehenen Vereinbarung von der Fachstelle abgerechnet, die das
 Dossier der abwesenden Mitarbeiterin oder des abwesenden Mitarbeiters
 verwaltet. Das Amt für Personal und Organisation oder die Fachstelle
 übermittelt diese Abrechnung jeden Monat den Verwaltungseinheiten. Bei
 lang dauernder Abwesenheit gibt das Amt für Personal oder die Fachstelle
-ausserdem gemäss Artikel 36 StPR das Datum an, an dem der Anspruch
-auf Gehaltsfortzahlung erlischt, wenn dieser voraussichtlich in den
-folgenden drei Monaten endet.
+ausserdem gemäss Artikel 36 StPR das Datum an, an dem der Anspruch auf
+Gehaltsfortzahlung erlischt, wenn dieser voraussichtlich in den folgenden
+drei Monaten endet.
 2 Bei einer Abwesenheit von mehr als zwei Monaten erkundigt sich die
 Dienstchefin
 oder
@@ -377,6 +391,12 @@ Gesundheitszustand der Mitarbeiterin oder des Mitarbeiters. Sie oder er
 nimmt dazu direkt mit der betreffenden Mitarbeiterin oder dem
 betreffenden Mitarbeiter Kontakt auf oder, wenn es durch die Umstände
 geboten ist, mit den Angehörigen. Die Dienstchefin oder der Dienstchef
+7
+
+Staatspersonal, Lohngarantie bei Krankheit und Unfall – V
+
+122.72.18
+
 kann mit der Zustimmung der abwesenden Person mit der behandelnden
 Ärztin oder mit dem behandelnden Arzt Kontakt aufnehmen.
 3 Das Amt für Personal und Organisation erlässt Richtlinien für das
@@ -397,34 +417,17 @@ werden kann, übernimmt der Staat oder eine von ihm abgeschlossene
 Versicherung die vom UVG nicht gedeckten Kosten bis zum Betrag, der
 üblicherweise von der Versicherungen für die halbprivate Abteilung
 übernommen wird.
-2 Im Todesfall oder bei Invalidität, die auf den Eintritt eines in der
-Funktion liegenden Risikos zurückzuführen sind, ohne dass dabei der
-Mitarbeiterin oder dem Mitarbeiter ein Verschulden oder grobe
-Fahrlässigkeit angelastet werden kann, zahlt der Staat oder eine von ihm
-8
-
-122.72.18
-
-Staatspersonal, Lohngarantie bei Krankheit und Unfall – V
-
-abgeschlossene
-Jahresgehalts.
-
-Versicherung
-
-eine
-
-Entschädigung
-
-in
-
-Höhe
-
-eines
-
+2 Im Todesfall oder bei Invalidität, die auf den Eintritt eines in der Funktion
+liegenden Risikos zurückzuführen sind, ohne dass dabei der Mitarbeiterin
+oder dem Mitarbeiter ein Verschulden oder grobe Fahrlässigkeit angelastet
+werden kann, zahlt der Staat oder eine von ihm abgeschlossene
+Versicherung eine Entschädigung in Höhe eines Jahresgehalts.
 Art. 23
+
 Auskunftserteilung
+
 1
+
 Die Empfängerin oder der Empfänger von Leistungen bei
 Arbeitsunfähigkeit übermittelt der Dienststelle, der sie oder er angehört,
 beziehungsweise der Pensionskasse regelmässig die Arztzeugnisse, die die
@@ -436,8 +439,16 @@ Auskünfte mit.
 5. KAPITEL
 Übergangsbestimmung
 Art. 24
-1 Die Mitarbeiterinnen und Mitarbeiter mit unbefristetem Arbeitsvertrag
+1
+
+Die Mitarbeiterinnen und Mitarbeiter mit unbefristetem Arbeitsvertrag
 oder befristetem Arbeitsvertrag für mindestens zwei Jahre, die bei
+8
+
+Staatspersonal, Lohngarantie bei Krankheit und Unfall – V
+
+122.72.18
+
 Inkrafttreten dieser Verordnung arbeitsunfähig sind, kommen in den
 Genuss der Leistungen der Lohngarantie während 730 Tagen, wenn die
 folgenden Bedingungen kumulativ erfüllt sind:
@@ -456,16 +467,9 @@ Absatz 3 erst ab dem 1. Januar 2005 Anwendung, und zwar unter der
 Voraussetzung, dass die betreffende Mitarbeiterin oder der betreffende
 Mitarbeiter an diesem Datum seit mindestens sechs Monaten wieder
 erwerbsfähig ist.
-
-9
-
-Staatspersonal, Lohngarantie bei Krankheit und Unfall – V
-
-122.72.18
-
 5. KAPITEL
 Schlussbestimmung
 Art. 25
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-10
+9

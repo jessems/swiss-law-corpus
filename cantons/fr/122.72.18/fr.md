@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.18"
 title: "Verordnung über die Lohngarantie des Staatspersonals bei Krankheit und Unfall"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/19903/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/19907/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4594"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ d’accident du personnel de l’Etat
 Le Conseil d’Etat du canton de Fribourg
 Vu l’article 110 de la loi du 17 octobre 2001 sur le personnel de l’Etat
 (LPers) ;
-Vu l’ordonnance du 25 juin 2002 relative à l’entrée en vigueur de la
-LPers ;
+Vu l’ordonnance du 25 juin 2002 relative à l’entrée en vigueur de la LPers ;
 Sur la proposition de la Direction des finances,
 
 Arrête :
@@ -33,10 +32,17 @@ l’article 110 LPers.
 CHAPITRE II
 Garantie de la rémunération sur 730 jours
 Art. 2
+
 Personnel bénéficiaire
-Sont bénéficiaires de la garantie de la rémunération sur 730 jours (ciaprès : garantie complète) les collaborateurs et collaboratrices sous contrat
-de travail d’une durée indéterminée ou d’une durée déterminée d’au moins
+
+Sont bénéficiaires de la garantie de la rémunération sur 730 jours (ci-après :
+garantie complète) les collaborateurs et collaboratrices sous contrat de
+travail d’une durée indéterminée ou d’une durée déterminée d’au moins
 deux ans.
+Art. 3
+Début et fin de la garantie complète
+1 La garantie complète entre en vigueur dès le premier jour de l’entrée en
+fonction fixée par le contrat, mais au plus tard le premier jour de travail
 
 1
 
@@ -44,14 +50,9 @@ Personnel de l'Etat, garantie en cas de maladie et d'accident – O
 
 122.72.18
 
-Art. 3
-Début et fin de la garantie complète
-1 La garantie complète entre en vigueur dès le premier jour de l’entrée en
-fonction fixée par le contrat, mais au plus tard le premier jour de travail
 effectif. Reste réservé le cas de caducité du contrat d’engagement en
 application de l’article 28 al. 2 LPers.
-2 La garantie complète prend fin lors de l’extinction des rapports de
-service.
+2 La garantie complète prend fin lors de l’extinction des rapports de service.
 Art. 4
 
 Prestations
@@ -86,6 +87,11 @@ la survenance de l’incapacité de travail.
 a) le traitement de base soumis AVS, y compris le treizième salaire ;
 b) la prime de fidélité ;
 c) les indemnités forfaitaires mensuelles soumises AVS ;
+d) dès le début du mois suivant la fin du quatrième mois consécutif
+d’incapacité, les indemnités ponctuelles dues pour l’accomplissement
+de l’horaire irrégulier, d’un service de piquet, de garde ou d’un service
+équivalent, dans la mesure où ces indemnités sont dues régulièrement.
+Le montant déterminant correspond à la moyenne des montants dus
 
 2
 
@@ -93,11 +99,6 @@ Personnel de l'Etat, garantie en cas de maladie et d'accident – O
 
 122.72.18
 
-d) dès le début du mois suivant la fin du quatrième mois consécutif
-d’incapacité, les indemnités ponctuelles dues pour l’accomplissement
-de l’horaire irrégulier, d’un service de piquet, de garde ou d’un service
-équivalent, dans la mesure où ces indemnités sont dues régulièrement.
-Le montant déterminant correspond à la moyenne des montants dus
 durant les six derniers mois avant la survenance de l’incapacité de
 travail ;
 e) les allocations familiales et les allocations d’employeur pour enfant.
@@ -105,18 +106,20 @@ e) les allocations familiales et les allocations d’employeur pour enfant.
 l’indemnité compensatoire y relative ne sont pas comprises dans le
 traitement déterminant garanti.
 Art. 6
+
 c) Calcul de la durée des prestations
+
 1 L’épuisement du droit au traitement se détermine par l’addition des jours
-d’incapacité de travail totale ou partielle, jusqu’à concurrence de 365
-jours, compris dans une période de 547 jours consécutifs calculée
-rétroactivement à partir de chaque nouveau jour d’incapacité. L’article 7
-est réservé.
+
+d’incapacité de travail totale ou partielle, jusqu’à concurrence de 365 jours,
+compris dans une période de 547 jours consécutifs calculée rétroactivement
+à partir de chaque nouveau jour d’incapacité. L’article 7 est réservé.
 2 L’épuisement du droit aux indemnités journalières se détermine par
 l’addition des jours d’incapacité de travail totale ou partielle, jusqu’à
 concurrence de 730 jours, déduction faite des jours ayant donné droit au
-traitement selon l’alinéa 1. Le décompte s’effectue dans une période de
-912 jours consécutifs calculée rétroactivement à partir de chaque nouveau
-jour d’incapacité.
+traitement selon l’alinéa 1. Le décompte s’effectue dans une période de 912
+jours consécutifs calculée rétroactivement à partir de chaque nouveau jour
+d’incapacité.
 Art. 7
 
 d) Prestations en cas de résiliation des rapports de service avant
@@ -127,19 +130,14 @@ d’incapacité de travail calculés conformément à l’article 6 al. 1, la Ca
 de prévoyance assure le versement des indemnités journalières jusqu’à
 l’expiration des 730 jours dans une période de 912 jours consécutifs.
 Art. 8
+
 e) Fin anticipée des prestations
+
 Dans tous les cas, les prestations prennent fin avant l’échéance des 730
 jours d’incapacité :
 a) à la fin du mois suivant le décès du collaborateur ou de la
 collaboratrice ;
 b) en cas de récupération de la capacité de gain ;
-
-3
-
-Personnel de l'Etat, garantie en cas de maladie et d'accident – O
-
-122.72.18
-
 c) à la date effective de la retraite ;
 d) à l’expiration d’un contrat de durée limitée.
 Art. 9
@@ -148,19 +146,33 @@ Financement de la garantie complète
 a) Principe
 1 La garantie complète est financée par l’Etat et par les collaborateurs et
 collaboratrices.
+3
+
+Personnel de l'Etat, garantie en cas de maladie et d'accident – O
+
+122.72.18
+
 2 L’Etat prend à sa charge le financement du droit au traitement.
 3 Les collaborateurs et collaboratrices supportent la charge des indemnités
+
 journalières par une retenue salariale, sous déduction des prestations AI de
 la Caisse de prévoyance et de celles qui découlent de l’article 83 RPers.
 Art. 10
+
 b) Retenue salariale
-1 La retenue salariale est de 1,6 ‰ du traitement brut.
+
+1 La retenue salariale est de 2 ‰ du traitement brut.
 2 La retenue salariale est effectuée sur le traitement du collaborateur ou de
+
 la collaboratrice, y compris pendant les périodes d’incapacité de travail. La
 retenue salariale n’est en revanche pas effectuée sur les indemnités
 journalières versées par la Caisse de prévoyance.
 Art. 11
+
 c) Fonds de la garantie de la rémunération sur 730 jours
+
+1
+
 Le montant des retenues salariales est versé auprès de la Caisse de
 prévoyance sur un fonds dénommé fonds de la garantie de la rémunération
 sur 730 jours (ci-après : le fonds).
@@ -168,24 +180,18 @@ sur 730 jours (ci-après : le fonds).
 a) le montant correspondant aux indemnités journalières qu’elle verse,
 déduction faite de ses propres prestations ainsi que de celles qui
 découlent de l’article 83 RPers ;
-b) un montant correspondant à ses frais de gestion, convenu
-préalablement avec la Direction des finances après consultation de la
-Commission consultative permanente pour les questions de personnel
-(ci-après : la Commission) ainsi que des partenaires reconnus selon
-l’article 128 LPers.
-1
-
+b) un montant correspondant à ses frais de gestion, convenu préalablement
+avec la Direction des finances après consultation de la Commission
+consultative permanente pour les questions de personnel (ci-après : la
+Commission) ainsi que des partenaires reconnus selon l’article 128
+LPers.
 Art. 12
+
 d) Gestion du fonds
+
 1 Le fonds est géré par la Caisse de prévoyance. Les intérêts du compte
+
 courant bancaire et, le cas échéant, des placements sont bonifiés au fonds.
-
-4
-
-Personnel de l'Etat, garantie en cas de maladie et d'accident – O
-
-122.72.18
-
 2 La Caisse de prévoyance communique annuellement l’état du fonds à la
 
 Direction des finances, à la Commission ainsi qu’aux partenaires reconnus
@@ -193,11 +199,19 @@ selon l’article 128 LPers.
 3 L’Inspection des finances contrôle annuellement les comptes du fonds et
 communique son rapport à la Commission.
 Art. 13
+
 e) Ajustement des retenues salariales
+
 Tous les trois ans, sur la base de l’état du fonds, la Direction des finances
 propose au Conseil d’Etat, après consultation de la Commission et des
 partenaires reconnus, le maintien ou la modification du taux des retenues
 salariales.
+4
+
+Personnel de l'Etat, garantie en cas de maladie et d'accident – O
+
+122.72.18
+
 CHAPITRE III
 Garantie partielle de la rémunération
 Art. 14
@@ -210,8 +224,11 @@ limitée.
 a) le traitement de base soumis AVS, y compris le treizième salaire ;
 b) les allocations familiales et les allocations d’employeur pour enfant.
 Art. 15
+
 Durée du droit au traitement
+
 1 La durée du droit au traitement est de :
+
 a) un mois, lorsque le collaborateur ou la collaboratrice est engagé-e pour
 une durée égale ou inférieure à un an ;
 b) trois mois, lorsque le collaborateur ou la collaboratrice est engagé-e
@@ -223,28 +240,28 @@ droit au traitement est prolongé proportionnellement, jusqu’à concurrence
 de douze mois dès la quatrième année de service.
 3 En cas de maladie professionnelle ou d’accident professionnel, le droit au
 traitement est de douze mois.
+4 Le collaborateur ou la collaboratrice qu’une maladie ou un accident
+empêche d’entrer en fonction a droit à son traitement durant un mois au
+plus.
+5 Exceptionnellement et dans des cas particulièrement pénibles, la durée de
+versement du traitement peut être prolongée de trois mois au maximum.
+Art. 16
+
+Calcul de la durée du droit au traitement
+
+1 L’épuisement du droit au traitement se détermine par l’addition des jours
+
+d’incapacité de travail totale ou partielle, compris dans une période de 547
+jours calculée rétroactivement à partir de chaque nouveau jour d’incapacité.
+2 L’extinction des rapports de service au terme du contrat de durée limitée,
+ou pour des motifs qui ne sont pas inhérents à la maladie ou à l’accident du
+collaborateur ou de la collaboratrice, met fin au droit au traitement.
 5
 
 Personnel de l'Etat, garantie en cas de maladie et d'accident – O
 
 122.72.18
 
-4
-
-Le collaborateur ou la collaboratrice qu’une maladie ou un accident
-empêche d’entrer en fonction a droit à son traitement durant un mois au
-plus.
-5 Exceptionnellement et dans des cas particulièrement pénibles, la durée de
-versement du traitement peut être prolongée de trois mois au maximum.
-Art. 16
-Calcul de la durée du droit au traitement
-1 L’épuisement du droit au traitement se détermine par l’addition des jours
-d’incapacité de travail totale ou partielle, compris dans une période de 547
-jours calculée rétroactivement à partir de chaque nouveau jour
-d’incapacité.
-2 L’extinction des rapports de service au terme du contrat de durée limitée,
-ou pour des motifs qui ne sont pas inhérents à la maladie ou à l’accident du
-collaborateur ou de la collaboratrice, met fin au droit au traitement.
 CHAPITRE IV
 Dispositions communes
 Art. 17
@@ -258,23 +275,19 @@ assurée soit examinée directement par le ou la médecin-conseil de l’Etat.
 2 Après consultation du ou de la médecin-conseil de l’Etat et sur le préavis
 du Service du personnel et d’organisation, l’autorité d’engagement peut
 réduire les prestations de la garantie de la rémunération dans la même
-proportion que l’assurance-accidents obligatoire, lorsque l’accident est dû
-à une faute grave du collaborateur ou de la collaboratrice. Il en est de
-même, jusqu’à concurrence de 50 %, en cas de maladie consécutive à une
-non-observation d’une directive de l’Etat-employeur.
+proportion que l’assurance-accidents obligatoire, lorsque l’accident est dû à
+une faute grave du collaborateur ou de la collaboratrice. Il en est de même,
+jusqu’à concurrence de 50 %, en cas de maladie consécutive à une nonobservation d’une directive de l’Etat-employeur.
 Art. 18
+
 Prestations en cas de congé non payé
+
 1 Pendant toute la durée d’un congé non payé, les prestations dues en cas
+
 d’incapacité de travail ne sont pas versées.
 2 Lorsque le collaborateur ou la collaboratrice est en incapacité de travail
+
 avant le début d’un congé non payé, les prestations de la garantie de la
-
-6
-
-Personnel de l'Etat, garantie en cas de maladie et d'accident – O
-
-122.72.18
-
 rémunération sont versées jusqu’au dernier jour précédant le congé, sous
 réserve d’un report ou d’une annulation du congé.
 3 Lorsque, au terme d’un congé non payé, le collaborateur ou la
@@ -283,7 +296,7 @@ garantie de la rémunération prend naissance le premier jour suivant la fin
 du congé non payé.
 Art. 19
 Prestations durant les mesures de réadaptation
-1 Lorsque le collaborateur ou la collaboratrice est soumis-e pendant la
+Lorsque le collaborateur ou la collaboratrice est soumis-e pendant la
 durée du droit au traitement ou après son terme pendant la durée de
 versement des indemnités journalières à des mesures de réadaptation au
 sens de l’AI fédérale, le droit au traitement est prolongé jusqu’à la fin des
@@ -292,13 +305,24 @@ l’incapacité de travail.
 2 Le droit au traitement n’est pas prolongé pendant la durée des mesures de
 réadaptation en cas de résiliation des rapports de service avant le terme
 d’une année de droit au traitement.
+1
+
+6
+
+Personnel de l'Etat, garantie en cas de maladie et d'accident – O
+
 Art. 20
+
+122.72.18
+
 Subrogation
-Les prestations de l’employeur en cas d’incapacité de travail du
-personnel sont réduites du montant des indemnités journalières ou des
-rentes dues au collaborateur ou à la collaboratrice par l’assuranceaccidents, l’assurance-invalidité et l’assurance militaire, pour la période
-déjà couverte par les prestations de l’employeur. L’Etat ou, le cas échéant,
-la Caisse de prévoyance sont subrogés aux droits du collaborateur ou de la
+
+1 Les prestations de l’employeur en cas d’incapacité de travail du personnel
+
+sont réduites du montant des indemnités journalières ou des rentes dues au
+collaborateur ou à la collaboratrice par l’assurance-accidents, l’assuranceinvalidité et l’assurance militaire, pour la période déjà couverte par les
+prestations de l’employeur. L’Etat ou, le cas échéant, la Caisse de
+prévoyance sont subrogés aux droits du collaborateur ou de la
 collaboratrice en cas de versement rétroactif par les assureurs sociaux
 d’indemnités journalières ou de rentes pour la période d’incapacité de
 travail déjà couverte par l’employeur.
@@ -310,25 +334,20 @@ collaboratrice qui ne peut traiter au sujet de sa prétention sans le
 consentement de l’Etat ou de la Caisse de prévoyance ; à ce défaut, celui-ci
 ou celle-ci peuvent réduire le traitement en proportion du dommage qu’ils
 ont subi.
-1
-
 Art. 21
+
 Gestion des absences en cas de maladie ou d’accident
+
 1 Le décompte des jours d’incapacité est effectué soit par le Service du
+
 personnel et d’organisation, soit, en vertu de la convention prévue à
 l’article 6 al. 2 RPers, par l’entité de gestion qui gère le dossier du
-7
-
-Personnel de l'Etat, garantie en cas de maladie et d'accident – O
-
-122.72.18
-
 collaborateur absent ou de la collaboratrice absente. Le Service du
-personnel et d’organisation ou l’entité de gestion communique chaque
-mois ce décompte aux unités administratives. Pour les incapacités de
-longue durée, il ou elle indique en outre la date de fin du droit au
-traitement conformément à l’article 36 RPers, lorsque celle-ci est à prévoir
-dans un délai de trois mois.
+personnel et d’organisation ou l’entité de gestion communique chaque mois
+ce décompte aux unités administratives. Pour les incapacités de longue
+durée, il ou elle indique en outre la date de fin du droit au traitement
+conformément à l’article 36 RPers, lorsque celle-ci est à prévoir dans un
+délai de trois mois.
 2 En cas d’absence de plus de deux mois, le ou la chef-fe de service
 s’enquiert périodiquement de l’état de santé du collaborateur ou de la
 collaboratrice. Le contact est établi directement avec la personne absente
@@ -341,41 +360,43 @@ d'accident. Il collabore avec le ou la chef-fe de service pour conseiller et
 appuyer le collaborateur ou la collaboratrice dans les diverses démarches à
 accomplir auprès des instances compétentes, notamment auprès des
 assurances sociales.
+
+7
+
+Personnel de l'Etat, garantie en cas de maladie et d'accident – O
+
+122.72.18
+
 Art. 22
 
 Prestations complémentaires en cas de réalisation d’un risque
 inhérent à la fonction
 1 En cas de maladie ou d’accident résultant de la réalisation d’un risque
 inhérent à la fonction, sans qu’il y ait faute ou négligence grave de la part
-du collaborateur ou de la collaboratrice, l’Etat ou une assurance conclue
-par lui prend en charge les frais non couverts par la LAA, jusqu’à
-concurrence des frais généralement couverts par les assurances en division
-mi-privée.
-2 L’Etat ou une assurance conclue par lui verse une indemnité égale à un
-an de traitement en cas de décès ou d’invalidité résultant de la réalisation
-d’un risque inhérent à la fonction, sans qu’il y ait eu faute ou négligence
-grave de la part du collaborateur ou de la collaboratrice.
-
+du collaborateur ou de la collaboratrice, l’Etat ou une assurance conclue par
+lui prend en charge les frais non couverts par la LAA, jusqu’à concurrence
+des frais généralement couverts par les assurances en division mi-privée.
+2 L’Etat ou une assurance conclue par lui verse une indemnité égale à un an
+de traitement en cas de décès ou d’invalidité résultant de la réalisation d’un
+risque inhérent à la fonction, sans qu’il y ait eu faute ou négligence grave
+de la part du collaborateur ou de la collaboratrice.
 Art. 23
+
 Communications de renseignements
-1 La personne bénéficiaire de prestations en cas d’incapacité de travail
+
+1
+
+La personne bénéficiaire de prestations en cas d’incapacité de travail
 transmet régulièrement au service auquel elle est rattachée, le cas échéant à
 la Caisse de prévoyance, les certificats médicaux attestant son incapacité.
 2 Le Service du personnel et d’organisation, les entités de gestion en
 matière de personnel ainsi que la Caisse de prévoyance se communiquent
 les renseignements nécessaires pour assurer la bonne gestion de la garantie
 de la rémunération.
-
-8
-
-Personnel de l'Etat, garantie en cas de maladie et d'accident – O
-
-122.72.18
-
 CHAPITRE V
 Disposition transitoire
 Art. 24
-1 Le collaborateur ou la collaboratrice soumis-e à un contrat de travail
+Le collaborateur ou la collaboratrice soumis-e à un contrat de travail
 d’une durée indéterminée ou d’une durée déterminée d’au moins deux ans
 et qui est en incapacité de travail lors de l’entrée en vigueur de la présente
 ordonnance bénéficie des prestations de la garantie de la rémunération sur
@@ -388,6 +409,14 @@ décembre 2003.
 d’absence préalables à l’entrée en vigueur de la présente ordonnance.
 3 Lorsque les conditions fixées à l’alinéa 1 ne sont pas remplies, le
 collaborateur ou la collaboratrice en incapacité de travail au 1er janvier
+1
+
+8
+
+Personnel de l'Etat, garantie en cas de maladie et d'accident – O
+
+122.72.18
+
 2004 reste soumis-e aux règles applicables avant l’entrée en vigueur de la
 présente ordonnance.
 4 Cette ordonnance n’est applicable au collaborateur ou à la collaboratrice
