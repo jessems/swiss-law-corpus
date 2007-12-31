@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "154.200"
 title: "Gesetz über das Sozialversicherungsgericht des Kantons Basel-Stadt und über das Schiedsgericht in Sozialversicherungssachen"
 lang: "de"
-version: "2002-04-01"
-source: "https://www.lexfind.ch/tolv/12206/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/12209/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3071"
 format: "pdf"
 ---
@@ -72,7 +72,7 @@ SR 836.1.
 1a)
 
 1
-1. 1. 2007 75
+1. 1. 2009 81
 
 154.200
 
@@ -113,11 +113,13 @@ vom 17. 12. 2004, Art. 85 Abs. 2 und 3 (SR 961.01).
 13)
 SG 165.100.
 14)
-SG 166.100.
+Dieses Gesetz ist aufgehoben. Massgebend ist jetzt das Gesetz betreffend die
+Pensionskasse Basel-Stadt (Pensionskassengesetz) vom 28. 6. 2007 (wirksam
+seit 1. 1. 2008, SG 166.100).
 15)
-SG 166.110. Titel jetzt: Übergangsordnung zum Gesetz betreffend die Pensionskasse Basel-Stadt (Übergangsordnung Pensionskassengesetz, UePKG).
+Diese Ordnung ist aufgehoben.
 16)
-SG 820.100.
+Dieses Gesetz wurde aufgehoben und ersetzt durch das Familienzulagengesetz vom 4. 6. 2008 (SG 820.100).
 17)
 SG 832.100.
 18)
@@ -166,7 +168,7 @@ SG 154.100.
 Siehe Übergangsbestimmung in § 24.
 
 3
-1. 1. 2007 75
+1. 1. 2009 81
 
 154.200
 
@@ -245,7 +247,7 @@ ATSG23).
 Siehe Übergangsbestimmung in § 24.
 
 5
-1. 1. 2007 75
+1. 1. 2009 81
 
 154.200
 
@@ -332,7 +334,7 @@ Kosten und Entschädigungen
 § 23. Für Prozesskosten und Entschädigungen gelten die Bestimmungen der Zivilprozessordnung.
 
 7
-1. 1. 2007 75
+1. 1. 2009 81
 
 154.200
 
@@ -367,7 +369,6 @@ vom 29. April 199228) wird wie folgt geändert:
 geändert:
 4. Das Gesetz über Kinderzulagen für Arbeitnehmer vom 12. April
 196230) wird wie folgt geändert:
-
 26)
 
 Abschn. II.: Die unter diesem Abschnitt zu findenden Änderungen anderer
@@ -376,7 +377,9 @@ SG 154.100.
 28)
 SG 165.100.
 29)
-SG 166.100.
+Dieses Gesetz ist aufgehoben. Massgebend ist jetzt das Gesetz betreffend die
+Pensionskasse Basel-Stadt (Pensionskassengesetz) vom 28. 6. 2007 (wirksam
+seit 1. 1. 2008, SG 166.100).
 30)
 SG 820.100.
 27)
@@ -421,4 +424,4 @@ Wirksam seit 1. 4. 2002.
 33)
 
 9
-1. 1. 2007 75
+1. 1. 2009 81
