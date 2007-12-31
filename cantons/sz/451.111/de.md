@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "451.111"
 title: "Vollzugsverordnung zum Wasserrechtsgesetz"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/83611/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/83613/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16930"
 format: "pdf-layout"
 ---
@@ -91,17 +91,17 @@ Die in den Pflichtenkreis einzubeziehenden Objekte werden zur Belastung mit den 
 
 <sup>2</sup> Die Einschätzung von privaten und öffentlichen Werken und Anlagen erfolgt aufgrund des Realwertes. Dabei gelten folgende Ansätze:
 
-| Autobahnen (Gesamtfläche inklusive Nebenanlagen) | Fr. | 100.-/m<sup>2</sup> |
-|---|---|---|
-| Hauptstrassen und Verbindungsstrassen (Gesamtfläche inklusive Nebenanlagen) | Fr. | 70.-/m<sup>2</sup> |
-| Nebenstrassen, Parkplätze, Abstellflächen und dergleichen | Fr. | 50.-/m<sup>2</sup> |
-| Wald- und Erschliessungsstrassen | Fr. | 20.-/m<sup>2</sup> |
-| Bahngeleiseanlagen inklusive Leitungen Nebenanlagen, ausser Bahnhofgebäude | Fr. | 2000. /m[^1] - |
-| Bahnanlagen Einspur | Fr. | 1200. /m[^1] - |
-| Hochspannungsanlagen über 380 kV inklusive Masten | Fr. | 250.-/m[^1] |
-| Hochspannungsanlagen 130-380 kV inklusive Masten | Fr. | 150.-/m[^1] |
-| El. Leitungen 50-130 kV und Koaxialkabel PTT | Fr. | 100.-/m[^1] |
-| El. Leitungen, Telefon-, Wasser- und Gasleitungen | Fr. | 50.-/m[^1] |
+| Autobahnen (Gesamtfläche inklusive Nebenanlagen) | Fr. 100.-/m<sup>2</sup> |
+|---|---|
+| Hauptstrassen und Verbindungsstrassen (Gesamtfläche inklusive Nebenanlagen) | Fr. 70.-/m<sup>2</sup> |
+| Nebenstrassen, Parkplätze, Abstellflächen und dergleichen | Fr. 50.-/m<sup>2</sup> |
+| Wald- und Erschliessungsstrassen | Fr. 20.-/m<sup>2</sup> |
+| Bahngeleiseanlagen inklusive Leitungen Nebenanlagen, ausser Bahnhofgebäude | Fr. 2000.-/m[^1] |
+| Bahnanlagen Einspur | Fr. 1200.-/m[^1] |
+| Hochspannungsanlagen über 380 kV inklusive Masten | Fr. 250.-/m[^1] |
+| Hochspannungsanlagen 130-380 kV inklusive Masten | Fr. 150.-/m[^1] |
+| El. Leitungen 50-130 kV und Koaxialkabel PTT | Fr. 100.-/m[^1] |
+| El. Leitungen, Telefon-, Wasser- und Gasleitungen | Fr. 50.-/m[^1] |
 
 Militärische Bauten und Anlagen: Gemäss separater Vereinbarung mit dem EMD.
 
@@ -125,42 +125,79 @@ Militärische Bauten und Anlagen: Gemäss separater Vereinbarung mit dem EMD.
 
 <sup>4</sup> In der Regel sollen nicht mehr als drei Zonen gebildet werden.
 
-###### § 13a[^6] 6a. Beiträge an Gewässerverbauungen und Renaturierungen
+###### § 13a[^6] 7. Beiträge an Gewässerverbauungen und Renaturierungen – a) Beitragssätze und Stellungnahmen
 
-<sup>1</sup> Die Kantons- und Bezirksbeiträge an Gewässerverbauungen gemäss § 57 des Gesetzes werden wie folgt abgestuft:
+<sup>1</sup> Die Kantons- respektive Bezirksbeiträge an Gewässerverbauungen gemäss § 57 des Gesetzes werden wie folgt abgestuft:
 
-20 % im Normalfall bis 23 % bei finanzschwachen Körperschaften oder bei Ausführungen grosser Gewässerverbauungen über eine Zeitdauer von mehreren Jahren bis 25 % bei dringenden Hochwasserschutzmassnahmen und unverhältnismässig hoher Restkostenbelastung der Wuhrkorporation 26 % bei Katastrophenfällen und unverhältnismässig hoher Restkostenbelastung der Wuhrkorporation.
+- a) 50 % respektive 20 % im Normalfall,
+- b) bis 53 % respektive 23 % bei finanzschwachen Körperschaften oder bei Ausführungen grosser Gewässerverbauungen über eine Zeitdauer von mehreren Jahren,
+- c) bis 55 % respektive 25 % bei dringenden Hochwasserschutzmassnahmen und unverhältnismässig hoher Restbelastung der Wuhrkorporation,
+- d) 56 % respektive 26 % bei Katastrophenfällen und unverhältnismässig hoher Restkostenbelastung der Wuhrkorporation.
 
 <sup>2</sup> Die Kantons- und Bezirksbeiträge an Renaturierungen gemäss § 58 des Gesetzes werden wie folgt abgestuft:
 
-20 % im Normalfall bis 26 % bei finanzschwachen Bauherrschaften oder bei Revitalisierungen mit besonderem ökologischem Wert wie Vernetzung intakter Lebensräume, Beseitigung fischereilicher Hindernisse, Umsetzung von Gesamtkonzepten oder Projekten mit Initialwirkung.
+- a) 20 % im Normalfall,
+- b) bis 26 % bei finanzschwachen Bauherrschaften oder bei Revitalisierungen mit besonderem ökologischem Wert wie Vernetzung intakter Lebensräume, Beseitigung fischereilicher Hindernisse, Umsetzung von Gesamtkonzepten oder Projekten mit Initialwirkung.
 
-<sup>3</sup> Die Dienststelle Wasserbau klärt die Beitragsvoraussetzungen ab und holt dazu die Stellungnahmen des Amtes für Umweltschutz und bei Bedarf weiterer interessierter Amtsstellen ein.
+<sup>3</sup> Zusätzliche Beiträge des Bundes für besonders wirksame Projekte werden an die Beitragsempfänger weitergeleitet, soweit die besonderen Leistungen durch den Beitragsempfänger erbracht wurden und der Maximalansatz von 56 % nicht überschritten wird.
 
-###### § 13b[^7] 6b. Grundlagenbeschaffung
+<sup>4</sup> Die Dienststelle Wasserbau klärt die Beitragsvoraussetzungen ab und holt dazu die Stellungnahmen des Amtes für Umweltschutz und bei Bedarf weiterer interessierter Amtsstellen ein.
 
-<sup>1</sup> Die Dienststelle Wasserbau zusammen mit den Bezirken erhebt die Grundlagen für den Hochwasserschutz gemäss Art. 27 der Verordnung über den Wasserbau vom 2. November 1994.[^8]
+###### § 13b[^7] b) Koordination im Beitragsverfahren
+
+Die Dienststelle Wasserbau koordiniert die Aufgaben im Zusammenhang mit den Programmvereinbarungen und den Einzelprojekten in den Bereichen Schutzbauten und Renaturierungen von Gewässern im Sinne des Bundesgesetzes über den Wasserbau vom 21. Juni 1991.[^8]
+
+###### § 13c[^9] c) Aufgaben der Dienststelle Wasserbau
+
+<sup>1</sup> Die Dienststelle Wasserbau stellt dem Bundesamt Antrag für Verhandlungen über den Inhalt der Programmvereinbarung.
+
+<sup>2</sup> Sie führt die Verhandlungen mit dem Bund durch.
+
+###### § 13d[^10] d) Aufgaben der Beitragsempfänger
+
+<sup>1</sup> Die Wuhrkorporationen und die Bauherren sind verpflichtet, der Dienststelle Wasserbau auf deren Aufforderung hin die erforderlichen und vollständigen Grundlagen für Einzelprojekte sowie für Projekte, welche in das Grundangebot aufgenommen werden sollen, einzureichen.
+
+<sup>2</sup> Sie haben der Dienststelle Wasserbau ein Beitragsgesuch einzureichen.
+
+<sup>3</sup> Dieses hat neben dem vollständigen Projektdossier in der Regel auch die rechtskräftige Baubewilligung zu enthalten.
+
+<sup>4</sup> Die Beitragsempfänger haben die Dienststelle Wasserbau laufend über den Stand der Arbeiten zu informieren und die für den Controllingbericht des Kantons zuhanden des Bundes erforderlichen Angaben bereit zu stellen.
+
+###### § 13e[^11] e) Mindestanforderungen Hochwasserschutzprojekte
+
+Für die Gewährung von Beiträgen haben die Hochwasserschutzprojekte die Mindestanforderungen des Bundes zu erfüllen.
+
+###### § 13f[^12] 8. Grundlagenbeschaffung
+
+<sup>1</sup> Die Dienststelle Wasserbau zusammen mit den Bezirken erhebt die Grundlagen für den Hochwasserschutz gemäss Art. 27 der Verordnung über den Wasserbau vom 2. November 1994.[^13]
 
 <sup>2</sup> Es beantragt den für die Richt- und Nutzungsplanung zuständigen Behörden die Berücksichtigung der Gefahrengebiete und des Raumbedarfs der Gewässer.
 
-###### § 14 7. Sanktionen
+###### § 14[^14] 9. Sanktionen
 
 <sup>1</sup> Wer Bestimmungen des Wasserrechtsgesetzes oder dieser Verordnung zuwiderhandelt, wird, soweit nicht andere Strafbestimmungen anwendbar sind, mit Haft oder Busse bestraft.
 
 <sup>2</sup> Der Fehlbare kann verhalten werden, Schäden, die durch pflichtwidriges Handeln oder Unterlassen entstanden sind, auf seine Kosten zu beheben. Die zuständige Behörde ist nötigenfalls zur Ersatzvornahme berechtigt.
 
-###### § 15 8. Schlussbestimmungen
+###### § 15[^15] 10. Schlussbestimmungen
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt mit der Veröffentlichung in Kraft.[^9]
+<sup>2</sup> Sie tritt mit der Veröffentlichung in Kraft.[^16]
 
-[^1]: GS 16-799 mit Änderungen vom 11. Februar 1980 (GS 17-217), 26. Januar 1993 (GS 18-323), vom 3. Juli 2001 (GschG-VV, Abl 2001 1173) und vom 7. Januar 2002 (mit VV über Aufgaben und Gliederung der Departemente, Abl 2002 54).
+[^1]: GS 16-799 mit Änderungen vom 11. Februar 1980 (GS 17-217), 26. Januar 1993 (GS 18-323), vom 3. Juli 2001 (GschG-VV, GS 20-132), vom 7. Januar 2002 (mit VV über Aufgaben und Gliederung der Departemente, GS 20-197) und vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159b).
 [^2]: SRSZ 451.100.
 [^3]: Abs. 2 in der Fassung vom 7. Januar 2002 und Abs. 3 in der Fassung vom 11. Februar 1980.
 [^4]: Fassung vom 26. Januar 1993.
 [^5]: Abs. 2 in der Fassung vom 26. Januar 1993.
-[^6]: Fassung vom 3. Juli 2001 (Abs. 2 und 3 neu).
-[^7]: Neu eingefügt am 3. Juli 2001.
-[^8]: SR 721.100.1.
-[^9]: 24. September 1976; Änderungen vom 26. Januar 1993 sind am 1. Januar 1993, vom 3. Juli 2001 am 1. Juli 2001 (Abl 2001 1174) und vom 7. Januar 2002 am 1. Januar 2002 (Abl 2002 54) in Kraft getreten.
+[^6]: Fassung vom 11. Dezember 200, Abs. 4 neu.
+[^7]: Fassung vom 11. Dezember 2007, Abs. 2 aufgehoben.
+[^8]: SR 721.100.
+[^9]: Neu eingefügt am 11. Dezember 2007.
+[^10]: Neu eingefügt am 11. Dezember 2007.
+[^11]: Neu eingefügt am 11. Dezember 2007.
+[^12]: Neu eingefügt am 11. Dezember 2007.
+[^13]: SR 721.100.1.
+[^14]: Überschrift in der Fassung vom 11. Dezember 2007.
+[^15]: Überschrift in der Fassung vom 11. Dezember 2007.
+[^16]: 24. September 1976; Änderungen vom 26. Januar 1993 sind am 1. Januar 1993, vom 3. Juli 2001 am 1. Juli 2001 (Abl 2001 1174), vom 7. Januar 2002 am 1. Januar 2002 (Abl 2002 54) und vom 11. Dezember 2007 am 1. Januar 2008 (Abl 2007 2402) in Kraft getreten.
