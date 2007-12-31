@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "172.101"
 title: "Verordnung über die Organisation der kantonalen Verwaltung"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/71459/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/71460/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14143"
 format: "pdf"
 ---
@@ -67,61 +67,105 @@ Sozialversicherungsamt
 3 Ausserdem werden dem Departement des Innern die selbständigen Anstalten der Sozialversicherungen und die Spitäler Schaffhausen
 zugeordnet. 18)
 
-§ 2 11)
+§ 2 23)
+Erziehungsdepartement
 1 Der Aufgabenbereich des Erziehungsdepartementes umfasst:
 
-a)
+a) Kindergarten / Vorschule
 b)
+
+Primarschule, Schulen der Sekundarstufe I
+
 c)
+
+Sonderpädagogik
+
 d)
-e)
+
+Sonderschulen
+
+e) Schulische Abklärungen und Beratungen
 f)
+
+Schulen der Sekundarstufe II
+
 g)
+
+Höhere Berufsbildung und Weiterbildung
+
 h)
+
+Fachhochschulen und Hochschulen
+
 i)
+
+Berufsbildung
+
 j)
 
-Kindergarten
-Volksschule
-Sonderschulen
-Kantonsschule
-Hochschulen
-Fachhochschulen und höhere Fachschulen
-Berufsberatung
-Berufliches Bildungswesen
-Ausbildungen für Berufe im Gesundheitswesen
+Berufs-, Studien- und Laufbahnberatung
+
+k)
+
+Stipendien und Studiendarlehen
+
+l)
+
 Schulärztliche und schulzahnärztliche Aufgaben
 
-k) Schulpsychologie / Erziehungsberatung
-l) Jugendhilfe
-m) Jugend und Sport
-n) Sport-Toto
-o) Eltern- und Erwachsenenbildung
-p) Stipendien
-q) Kultur
-r) Kirchenwesen
-s) Informatik und Datenverarbeitung
-2 Zur Erfüllung dieser Aufgaben werden folgende Dienststellen gebildet:
-a) Sekretariat
-aa) Rechtsdienst
-bb) Stipendienstelle
-cc) Schulpsychologischer Dienst / Erziehungsberatungsstelle
-dd) Schulischer Sozialdienst
-ee) Schulzahnklinik
-ff)
-Fachstelle Sonderpädagogik 19)
-gg) Kulturförderung
-b) Schulamt (mit Sprachheildienst)
-c) Sportamt
-d) Berufsbildungsamt (mit Berufs- und Studienberatung)
-e) Berufsbidlungszentrum (mit Schule für Pflegeberufe) 16)
-f) Physiotherapieschule 16)
-g) Kantonsschule
-h) Pädagogische Hochschule
-i) Informatik-Strategiestelle
-3 Ausserdem werden dem Erziehungsdepartement die KSD (Kanton und Stadt Schaffhausen Datenverarbeitung) und die Schaffhauser
+m) Sport
+n)
 
-Sonderschulen zugeordnet.
+Kultur
+
+o)
+
+Jugendhilfe
+
+p)
+
+Kirchenwesen
+
+q)
+
+Informatik
+
+2 Zur Erfüllung dieser Aufgaben werden folgende Dienststellen gebildet:
+
+a) Departementssekretariat und Hochschulbildung
+aa) Stabsdienste
+bb) Recht
+cc) Pädagogische Hochschule
+b)
+
+Primar- und Sekundarstufe I
+aa) Schulentwicklung, Steuerung und Aufsicht (mit Schulinspektorat)
+bb) externe Evaluation
+cc) Sonderpädagogik (mit Fachstelle Sonderpädagogik, Sozialdienst und Sprachheildienst)
+dd) schulische Abklärung und Beratung (mit Schulpsychologischem Dienst und Erziehungsberatung)
+ee) Finanz- und Personalwesen
+ff)
+
+c)
+
+Schulzahnklinik
+
+Mittelschul- und Berufsbildung
+aa) Berufsbildung (mit Stipendien und Studiendarlehen und Fachstelle Erwachsenenbildung)
+bb) Berufs-, Studien- und Laufbahnberatung
+cc) Kantonsschule
+dd) Berufsbildungszentrum BBZ mit höheren Fachschulen
+ee) Physiotherapieschule
+
+d)
+
+Sport (mit Inspektorat für den Sport)
+
+e) Informatik-Strategie
+3 Ausserdem werden dem Erziehungsdepartement die Fachstelle für Kulturfragen, die KSD (Kanton und Stadt Schaffhausen Datenverarbeitung)
+
+und die Schaffhauser Sonderschulen sowie mit privater Trägerschaft und Leistungsvereinbarung die Handelsschule des Kaufmännischen
+Verbandes zugeordnet.
 § 3 3)
 Baudepartement
 1 Der Aufgabenbereich des Baudepartementes umfasst:
@@ -149,7 +193,6 @@ e)
 f)
 g)
 h)
-i)
 
 Sekretariat
 Rechtsdienst
@@ -159,6 +202,9 @@ Tiefbauamt
 Strassenverkehrs- und Schifffahrtsamt
 Hochbauamt (mit Energiefachstelle und Kantonsarchäologie)
 Kantonsforstamt
+
+i)
+
 Koordinationsstelle öffentlicher Verkehr 7)
 
 3 Dem Baudepartement werden zugeordnet: 7)
@@ -171,7 +217,6 @@ Volkswirtschaftsdepartement
 
 a) Industrie, Gewerbe und Arbeit
 b) Wirtschaftsförderung
-
 c) Landwirtschaft
 d) Tourismus
 e) Rechtssetzung und Rechtsfragen, soweit nicht andere Departemente zuständig sind
@@ -260,6 +305,7 @@ Gebäudeversicherung und Feuerwehr
 2 Zur Erfüllung dieser Aufgaben werden folgende Dienststellen und Anstalten gebildet:
 
 a) Sekretariat
+
 b) Personalamt
 c) ... 9)
 d) Finanzverwaltung
@@ -271,7 +317,6 @@ i) Feuerpolizei 14)
 3 Dem Finanzdepartement werden zugeordnet:
 a) Kantonale Pensionskasse Schaffhausen
 b) Gebäudeversicherung
-
 c) Finanzkontrolle 10)
 
 II.
@@ -292,7 +337,7 @@ Zuteilung neuer Sachgebiete
 Vorstehend nicht genannte Sachgebiete teilt der Regierungsrat einem Departement zu.
 § 8
 Unterteilung der Dienststellen
-1 Die Departemente können ihre Dienststellen weiter unterteilen.
+1 Die Departemente können ihre Dienststellen weiter unterteilen in Abteilungen. 23)
 2 Mit der Unterteilung ist auch die Unterschriftenberechtigung zu regeln.
 
 § 9
@@ -328,6 +373,7 @@ Amtsblatt 1986, S. 435
 2005 (Amtsblatt 2005, S. 115).
 12) Aufgehoben durch RRB vom 18. Januar 2005, in Kraft getreten am 1. Januar
 2005 (Amtsblatt 2005, S. 115).
+
 13) Fassung gemäss RRB vom 14. Dezember 2004, in Kraft getreten am 1. Januar
 2005 (Amtsblatt 2004, S. 1919).
 14) Eingefügt durch RRB vom 14. Dezember 2004, in Kraft getreten am 1. Januar
@@ -339,13 +385,14 @@ Amtsblatt 1986, S. 435
 17) Aufgehoben durch RRB vom 20. Dezember 2005, in Kraft getreten am 1.
 Januar 2006 (Amtsblatt 2005, S. 1785).
 18) Fassung gemäss RRB vom 20. Dezember 2005, in Kraft getreten am 1. Januar
-
 2006 (Amtsblatt 2005, S. 1785).
 19) Fassung gemäss RRB vom 17. Januar 2006, in Kraft getreten am 1. Februar
 2006 (Amtsblatt 2006, S. 86).
-20) Fassung gemäss V vom 19. Dezember 2006, in Kraft getreten am 1. Januar
+20) Fassung gemäss RRB vom 19. Dezember 2006, in Kraft getreten am 1. Januar
 2007 (Amtsblatt 2006, S. 1851).
 21) Eingefügt durch RRB vom 19. Juni 2007, in Kraft getreten am 1. Juli 2007
 (Amtsblatt 2007, S. 901).
 22) Fassung gemäss RRB vom 19. Juni 2007, in Kraft getreten am 1. Juli 2007
 (Amtsblatt 2007, S. 901).
+23) Fassung gemäss RRB vom 10. Juli 2007, in Kraft getreten am 1. Januar 2008
+(Amtsblatt 2007, S.1031).
