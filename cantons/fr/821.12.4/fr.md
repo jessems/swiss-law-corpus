@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.12.4"
 title: "Gesetz über die Krankenpflegeschule"
 lang: "fr"
-version: "2003-06-01"
-source: "https://www.lexfind.ch/tolv/20914/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/20918/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4783"
 format: "pdf"
 ---
@@ -31,27 +31,36 @@ c) le statut du personnel, des étudiants et des personnes en formation de
 l’Ecole ;
 d) les voies de droit.
 Art. 2
+
 Statut de l’Ecole
+
 1 L’Ecole est un établissement d’Etat sans personnalité morale.
 2 Elle est placée sous la haute surveillance du Conseil d’Etat et rattachée
+
 administrativement à la Direction compétente en matière d’enseignement
 professionnel dans le domaine santé-social 1).
 1) Actuellement : Direction de l’instruction publique, de la culture et du sport.
+
+Art. 3
+
+But de l’Ecole
+
+L’Ecole a pour but d’offrir des formations de niveau tertiaire HES et de
+niveau professionnel initial et supérieur, fondées sur les connaissances
+scientifiques, les aptitudes techniques et le respect de la personne.
 
 1
 
 Ecole du personnel soignant – L
 
+Art. 4
+
 821.12.4
 
-Art. 3
-But de l’Ecole
-L’Ecole a pour but d’offrir des formations de niveau tertiaire HES et de
-niveau professionnel initial et supérieur, fondées sur les connaissances
-scientifiques, les aptitudes techniques et le respect de la personne.
-Art. 4
 Formation
+
 1 Le Conseil d’Etat fixe les missions de l’Ecole ainsi que les prestations et
+
 services qu’elle offre. Il favorise la collaboration entre les différentes
 écoles du canton et veille, en fonction des besoins, à ce que les diverses
 formations soient dispensées dans les deux langues officielles du canton.
@@ -78,26 +87,27 @@ relève l’Ecole, en qualité de président, ainsi qu’un représentant de
 l’instance cantonale HES-S2 et le directeur de l'Ecole qui ont voix
 consultative.
 2 La Direction compétente en matière de santé 1), les organisations groupant
-des médecins, des infirmiers et infirmières, des techniciens et
-techniciennes de salle d'opération, le personnel enseignant, le personnel
-soignant, les étudiants et les personnes en formation ainsi que les
-employeurs sont représentés au conseil de direction.
+des médecins, des infirmiers et infirmières, des techniciens et techniciennes
+de salle d'opération, le personnel enseignant, le personnel soignant, les
+étudiants et les personnes en formation ainsi que les employeurs sont
+représentés au conseil de direction.
+3 Le secrétariat du conseil de direction est assuré par l’Ecole.
 1) Actuellement : Direction de la santé et des affaires sociales.
 
+Art. 7
+
+b) Attributions
+
+Le conseil de direction a les attributions suivantes :
+a) il fixe l’activité générale de l’Ecole ;
 2
 
 Ecole du personnel soignant – L
 
 821.12.4
 
-3 Le secrétariat du conseil de direction est assuré par l’Ecole.
-
-Art. 7
-b) Attributions
-Le conseil de direction a les attributions suivantes :
-a) il fixe l’activité générale de l’Ecole ;
-b) il arrête, à l’intention du Conseil d’Etat, le projet de budget, les
-comptes et le rapport de gestion de l’Ecole ;
+b) il arrête, à l’intention du Conseil d’Etat, le projet de budget, les comptes
+et le rapport de gestion de l’Ecole ;
 c) il adopte les règlements internes de l’Ecole ;
 d) il propose l’engagement du directeur de l’Ecole ;
 e) il nomme les membres de la commission d’admission et éventuellement
@@ -126,17 +136,14 @@ a) Formation
 Le directeur doit être au bénéfice d’une formation scientifique,
 pédagogique et en gestion adéquate.
 Art. 10
+
 b) Attributions
+
 1 Le directeur assume la direction de l’Ecole sur les plans pédagogique et
+
 administratif. Il est assisté par un adjoint.
 2 Il peut consacrer une partie de son temps à l’enseignement.
 3 Il a en particulier les attributions suivantes :
-
-3
-
-Ecole du personnel soignant – L
-
-821.12.4
 
 a) il organise et surveille l’enseignement et veille à la valeur de formation
 des stages ;
@@ -144,10 +151,22 @@ b) il dirige le personnel de l’Ecole ;
 c) il propose l’engagement des doyens, des responsables, de l’adjoint du
 directeur, des professeurs et des collaborateurs scientifiques,
 administratifs et techniques ;
-d) il engage le personnel enseignant auxiliaire ;
-e) il propose au conseil de direction l’adoption des règlements internes ;
-f) il préside la commission d’admission ;
-g) il représente l’Ecole vis-à-vis des tiers.
+
+3
+
+Ecole du personnel soignant – L
+
+821.12.4
+
+d)
+e)
+f)
+g)
+
+il engage le personnel enseignant auxiliaire ;
+il propose au conseil de direction l’adoption des règlements internes ;
+il préside la commission d’admission ;
+il représente l’Ecole vis-à-vis des tiers.
 4 Il exerce en outre les compétences que la loi ou les règlements ne
 réservent pas expressément à un autre organe.
 Art. 11
@@ -157,24 +176,41 @@ a) Organisation
 1 La commission d’admission se compose de onze à quinze membres
 désignés par le conseil de direction. Les doyens et responsables sont
 membres de plein droit.
-2 La commission d’admission peut être subdivisée en sous-commissions
-qui sont présidées par un doyen ou responsable.
+2 La commission d’admission peut être subdivisée en sous-commissions qui
+sont présidées par un doyen ou responsable.
 3 Au surplus, le conseil de direction règle l’organisation de la commission
 et des sous-commissions d’admission.
 Art. 12
+
 b) Attributions
+
 La commission d’admission a les attributions suivantes :
 a) elle propose au conseil de direction l’adoption du règlement
 d’admission ;
 b) elle décide des admissions.
 Art. 13
+
 Structure de l’Ecole
+
 1 L’Ecole est divisée en sections et filières de formation.
 2 Elle dispose de services spécifiques et d’un secteur de soutien.
 3 Le Conseil d’Etat décide la création ou la suppression de sections et de
+
 filières.
 4 Chaque section est dirigée par un doyen, chaque filière et service par un
+
 responsable et le secteur de soutien par l’adjoint du directeur.
+Art. 14
+
+Doyens et responsables
+
+1 Les doyens et responsables doivent disposer d’une formation scientifique,
+
+pédagogique et en gestion adéquate.
+2 Ils assurent le bon fonctionnement de leur section, filière ou service.
+3 Ils veillent en particulier à ce que la formation dispensée corresponde aux
+
+exigences de la profession.
 
 4
 
@@ -182,27 +218,22 @@ Ecole du personnel soignant – L
 
 821.12.4
 
-Art. 14
-Doyens et responsables
-1 Les doyens et responsables doivent disposer d’une formation scientifique,
-pédagogique et en gestion adéquate.
-2 Ils assurent le bon fonctionnement de leur section, filière ou service.
-3 Ils veillent en particulier à ce que la formation dispensée corresponde aux
-exigences de la profession.
 4 Les doyens et responsables de filières consacrent une partie de leur temps
+
 à l’enseignement.
 Art. 15
+
 Collaborateurs scientifiques, administratifs et techniques
-L’Ecole dispose de collaborateurs scientifiques, administratifs
-techniques qui sont subordonnés au directeur.
 
-et
-
+L’Ecole dispose de collaborateurs scientifiques, administratifs et techniques
+qui sont subordonnés au directeur.
 Art. 16
+
 Financement
-L’Etat supporte les frais d’investissements et les frais de fonctionnement
-de l’Ecole, sous réserve des ressources provenant de la Confédération, de
-la HES-S2, d’autres cantons, des écolages et d’autres participations des
+
+L’Etat supporte les frais d’investissements et les frais de fonctionnement de
+l’Ecole, sous réserve des ressources provenant de la Confédération, de la
+HES-S2, d’autres cantons, des écolages et d’autres participations des
 personnes en formation.
 CHAPITRE TROISIÈME
 Professeurs
@@ -214,62 +245,81 @@ Fonction et subordination
 
 avec celui-ci.
 2 Ils sont subordonnés au directeur de l’Ecole.
+
 Art. 18
+
 Formation
+
 1 Les professeurs doivent être au bénéfice d’une formation scientifique et
+
 pédagogique adéquate.
 2 La formation peut être acquise avec la participation financière de l’Ecole.
+
 Le règlement fixe les modalités de cette participation.
+CHAPITRE QUATRIÈME
+Etudiants et personnes en formation
+Art. 19
+
+Admission
+
+1 Peuvent être admis à l’Ecole les candidats qui répondent aux critères
+
+prévus par le règlement.
+2 L’admission des candidats peut être limitée dans la mesure où la capacité
+
+d’accueil de l’Ecole et des places de stages l’exige.
+Art. 20
+
+Obligations
+
+Les étudiants et les personnes en formation sont tenus de fréquenter les
+cours et d’effectuer les stages organisés par l’Ecole, quel qu’en soit le lieu.
 
 5
 
 Ecole du personnel soignant – L
 
+Art. 21
+
 821.12.4
 
-CHAPITRE QUATRIÈME
-Etudiants et personnes en formation
-Art. 19
-Admission
-1 Peuvent être admis à l’Ecole les candidats qui répondent aux critères
-prévus par le règlement.
-2 L’admission des candidats peut être limitée dans la mesure où la capacité
-d’accueil de l’Ecole et des places de stages l’exige.
-Art. 20
-Obligations
-Les étudiants et les personnes en formation sont tenus de fréquenter les
-cours et d’effectuer les stages organisés par l’Ecole, quel qu’en soit le lieu.
-Art. 21
 Ecolage et taxes
+
 1 La fréquentation de l’Ecole est soumise à un écolage.
 2 Les prestations particulières de l’Ecole peuvent faire l’objet de taxes.
 3 L’écolage et les taxes sont fixés par le Conseil d’Etat.
-4 Le Conseil d’Etat fixe un écolage différent pour les étudiants et les
+4
+
+Le Conseil d’Etat fixe un écolage différent pour les étudiants et les
 personnes en formation domiciliés à l’extérieur du canton. Les conventions
 intercantonales demeurent réservées.
 Art. 22
+
 Indemnité de stage
-1 L’Ecole peut verser à l’étudiant et à la personne en formation une
+
+1
+
+L’Ecole peut verser à l’étudiant et à la personne en formation une
 indemnité de stage.
 2 Le Conseil d’Etat en fixe le montant. Les conventions intercantonales
 demeurent réservées.
 Art. 23
+
 Examens
+
 1 Les étudiants et les personnes en formation sont soumis à des examens
+
 intermédiaires et à un examen final.
 2 Les critères de promotion et l’organisation des examens sont fixés par un
+
 règlement.
 Art. 24
+
 Sanctions disciplinaires
+
 1 L’étudiant ou la personne en formation qui, de manière fautive, viole des
+
 dispositions légales ou réglementaires, notamment qui ne se conforme pas
-
-6
-
-Ecole du personnel soignant – L
-
-821.12.4
-
 aux ordres des professeurs ou qui perturbe l’enseignement, est passible de
 sanctions disciplinaires.
 2 La sanction la plus grave est l’exclusion. Elle est prononcée par le
@@ -284,7 +334,15 @@ des personnes en formation
 a) Réclamation
 1 Toute décision rendue par la commission d’admission peut, dans les dix
 jours, faire l’objet d’une réclamation.
+
+6
+
+821.12.4
+
+Ecole du personnel soignant – L
+
 2 Toute décision affectant ou pouvant affecter le statut d’un étudiant ou
+
 d’une personne en formation peut, dans les dix jours, faire l’objet d’une
 réclamation écrite de l’étudiant, de la personne en formation ou de leur
 représentant légal au directeur de l’Ecole.
@@ -295,15 +353,60 @@ ou du certificat.
 4 L’autorité de réclamation statue à bref délai.
 5 Le Conseil d’Etat règle la procédure de réclamation.
 Art. 26
+
 b) Recours
+
 1 Toute décision sur réclamation peut, dans les dix jours, faire l’objet d’un
+
 recours de l’étudiant, de la personne en formation ou de leur représentant
 légal à la Direction compétente en matière d’enseignement professionnel
 dans le domaine santé-social 1).
 2 La décision de la Direction peut faire l’objet d’un recours au Tribunal
-administratif.
+cantonal.
 3 Les conventions intercantonales demeurent réservées.
 1) Actuellement : Direction de l’instruction publique, de la culture et du sport.
+
+Art. 27
+
+c) Indication des voies de droit
+
+Toute décision écrite affectant ou pouvant affecter le statut d’un étudiant ou
+d’une personne en formation doit indiquer la voie et le délai de réclamation
+ou de recours.
+Art. 28
+
+Autres décisions
+
+1 Les autres décisions prises en application de la présente loi sont sujettes à
+
+recours, conformément
+administrative.
+2 ...
+
+au
+
+code
+
+de
+
+procédure
+
+et
+
+de
+
+juridiction
+
+Art. 29
+Plainte
+Lorsque la voie de la réclamation ou du recours n’est pas ouverte,
+l'étudiant ou la personne en formation peut déposer une plainte contre les
+actes ou les omissions d’un professeur, d’un doyen, d’un responsable ou du
+directeur de l’Ecole qui l’atteignent personnellement et gravement et qui
+violent des dispositions de la présente loi ou des règlements.
+2 L’autorité de plainte statue sur le bien-fondé de la plainte et en informe le
+plaignant.
+1
 
 7
 
@@ -311,29 +414,10 @@ Ecole du personnel soignant – L
 
 821.12.4
 
-Art. 27
-c) Indication des voies de droit
-Toute décision écrite affectant ou pouvant affecter le statut d’un étudiant
-ou d’une personne en formation doit indiquer la voie et le délai de
-réclamation ou de recours.
-Art. 28
-Autres décisions
-1 Les autres décisions prises en application de la présente loi sont sujettes à
-recours, conformément au code de procédure et de juridiction
-administrative.
-2 ...
-Art. 29
-Plainte
-1 Lorsque la voie de la réclamation ou du recours n’est pas ouverte,
-l'étudiant ou la personne en formation peut déposer une plainte contre les
-actes ou les omissions d’un professeur, d’un doyen, d’un responsable ou
-du directeur de l’Ecole qui l’atteignent personnellement et gravement et
-qui violent des dispositions de la présente loi ou des règlements.
-2 L’autorité de plainte statue sur le bien-fondé de la plainte et en informe le
-plaignant.
-3 Le plaignant peut recourir dans les dix jours contre la décision qui
-déclare la plainte irrecevable ou mal fondée ou qui met des frais de
-procédure à sa charge.
+3 Le plaignant peut recourir dans les dix jours contre la décision qui déclare
+
+la plainte irrecevable ou mal fondée ou qui met des frais de procédure à sa
+charge.
 4 Le Conseil d’Etat désigne les autorités de plainte et règle la procédure.
 CHAPITRE SIXIÈME
 Dispositions transitoires et finales
@@ -346,17 +430,10 @@ Art. 31
 Abrogation
 La loi du 24 novembre 1978 sur les écoles du personnel soignant (RSF
 821.12.4) est abrogée.
-
-8
-
-Ecole du personnel soignant – L
-
-821.12.4
-
 Art. 32
 Exécution et entrée en vigueur
 Le Conseil d’Etat est chargé de l’exécution de la présente loi dont il fixe la
 date d’entrée en vigueur. 1)
 1) Date d’entrée en vigueur : 1er octobre 1994 (ACE 11.10.1994).
 
-9
+8
