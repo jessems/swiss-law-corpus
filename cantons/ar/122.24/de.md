@@ -1,325 +1,255 @@
 ---
 jurisdiction: "AR"
 number: "122.24"
-title: "Asylverordnung"
+title: "Verordnung des Kantonsrates zum Asylwesen"
 lang: "de"
-version: "1992-11-16"
-source: "https://www.lexfind.ch/tolv/186868/de"
+version: "2008-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/122.24/versions/457/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2505"
-format: "pdf"
+format: "lexwork"
 ---
 
-413
-
-Ausserrhodische Gesetzessammlung
-
 122.24
 
-Asylverordnung
-vom 16. November 1992
+Verordnung<br>des Kantonsrates zum Asylwesen
 
-Der Kantonsrat des Kantons Appenzell A.Rh.,
-gestützt auf Art. 48 Ziff. 4 der Kantonsverfassung1) und auf die Asylgesetzgebung des Bundes2),
+(KR AsylVo)
+
+vom 24.09.2007 (Stand 01.01.2008)
+
+Der Kantonsrat von Appenzell Ausserrhoden,
+
+gestützt auf die Asylgesetzgebung des Bundes und auf das Gesetz vom 24. September 2006 über die öffentliche Sozialhilfe[^1],
+
 verordnet:
 
-I. Allgemeine Bestimmungen
-Art. 1
+# (1.) I. Zweck, Geltungsbereich
 
-Zweck
+###### Art. 1
 
-1
+<sup>1</sup> Diese Verordnung regelt den Aufenthalt von Asylpersonen[^2] sowie vorläufig Aufgenommenen[^3] im Kanton Appenzell Ausserrhoden bis zum Vollzug des Entscheides der Bundesbehörden über Gewährung oder Verweigerung des Asyls.
 
-Diese Verordnung regelt den Aufenthalt von Asylsuchenden im Kanton
-Appenzell A.Rh. bis zum Vollzug des Entscheides der Bundesbehörden über
-Gewährung oder Verweigerung des Asyls.
+<sup>2</sup> Sie ordnet namentlich die Zuständigkeiten, die Aufgabenteilung zwischen dem Kanton und den Gemeinden, die Sozialhilfe und Betreuung, die Integration und Rückkehrberatung sowie die Kostentragung und Finanzierung.
 
-2
+# (2.) II. Zuständigkeiten und Aufgaben
 
-Sie ordnet insbesondere die Aufgabenteilung zwischen dem Kanton und
-den Gemeinden.
-Art. 2
+###### Art. 2 Regierungsrat
 
-Kantonale Behörden
-a) Polizeidirektion
+<sup>1</sup> Der Regierungsrat übt die Oberaufsicht über den Vollzug der Vorschriften über das Asylwesen aus. Er
 
-1
+- a) erlässt nach Anhörung der Gemeinden in einer Verordnung Einzelheiten zu den Bereichen Sozialhilfe und Betreuung, Nothilfe, materielle Rückkehrhilfe, Integrationsleistungen an vorläufig Aufgenommene,
+- b) legt nach Anhörung der Gemeinden die Obergrenze der zahlenmässigen Zuweisung von Asylpersonen an die Gemeinden fest, und zwar als Verhältniszahl zur Gemeindebevölkerung. In dringenden Fällen kann er die Anhörung auf eine Konsultation der Gemeindepräsidentinnen und Gemeindepräsidenten beschränken,
+- c) entscheidet über die Führung von kantonalen Zentren. Vorgängig hört er die Standortgemeinde an.
 
-Der Vollzug der Vorschriften über Asylsuchende steht unter Aufsicht der
-Polizeidirektion.
+<sup>2</sup> Er kann mit anderen Kantonen die gemeinsame Erfüllung oder die Übertragung von Vollzugsaufgaben vereinbaren, insbesondere für die Führung von kantonalen Zentren.
 
-2
+###### Art. 3 Departemente
 
-Sie:
+<sup>1</sup> Das Departement Inneres und Kultur sowie das Departement Sicherheit und Justiz beaufsichtigen in ihren Bereichen den Vollzug.
 
-a) erlässt Richtlinien über Fragen des Asylverfahrens und der Fürsorge
-zugunsten Asylsuchender,
-b) sorgt für die Bereitstellung von Durchgangs- und Aufnahmezentren und
-kann zu diesem Zweck Verträge mit Hilfswerken und anderen Institutionen abschliessen,
-c) entscheidet über die zahlenmässige Verteilung der Asylsuchenden auf
-die Gemeinden3),
+<sup>2</sup> Das Departement Inneres und Kultur
 
-1)
+- a) sorgt im Kanton für die Bereitstellung von Zentren oder Unterkünften des Kantons für Asylpersonen und kann zu diesem Zweck Verträge mit öffentlichrechtlichen oder privatrechtlichen Institutionen abschliessen,
+- b) sorgt für die Koordination zwischen dem Kanton und den Gemeinden, namentlich im Bereich der Sozialhilfe und Betreuung,
+- c) unterstützt die Gemeinden bei der Betreuung von Asylpersonen und vorläufig Aufgenommenen,
+- d) erlässt Weisungen über das Abrechnungswesen,
+- e) sorgt für eine angemessene Öffentlichkeitsarbeit.
 
-bGS 111.1
-vgl. Asylgesetz (SR 142.31) und Asylverordnungen 1 und 2 (SR 142.311 und 142.312)
-3)
-vgl. Art. 8 dieser Verordnung
-2)
+<sup>3</sup> Das Departement Sicherheit und Justiz kann Weisungen über das Asylverfahren und über den Vollzug von Asylentscheiden erlassen.
 
-1
+###### Art. 4 Betreuungsdienst und Amt für Ausländerfragen a) Allgemein
 
-122.24
+<sup>1</sup> Der Betreuungsdienst des Departements Inneres und Kultur sowie das Amt für Ausländerfragen des Departements Sicherheit und Justiz
 
-Asylverordnung
+- a) sorgen in ihren Bereichen für den Verkehr mit den zuständigen Bundesämtern,
+- b) orientieren die betroffenen kantonalen Stellen und die Gemeinden über die Weisungen, Entscheide und Verfügungen der Bundesbehörden, und
+- c) arbeiten zusammen und unterstützen sich gegenseitig.
 
-413
+###### Art. 5 b) Betreuungsdienst
 
-d) sorgt für die Koordination zwischen Kanton und Gemeinden, namentlich
-auch im Bereich der öffentlichen Fürsorge,
-e) sorgt für eine angemessene Öffentlichkeitsarbeit,
-f) unterstützt die Gemeinden bei der Betreuung von Asylsuchenden.
-3
+<sup>1</sup> Der Betreuungsdienst
 
-Die Polizeidirektion arbeitet in Fragen der Fürsorge zugunsten Asylsuchender mit der Gemeindedirektion zusammen.
-4
+- a) vollzieht die Vorschriften im Asylwesen, soweit nichts anderes bestimmt ist,
+- b) betreibt die Zentren und Unterkünfte des Kantons und räumt dabei den betroffenen Gemeinden ein angemessenes Mitspracherecht ein,
+- c) nimmt die Zuweisungen nach Art. 11 vor und entscheidet über die Aufhebung und Änderung einer Zuweisung,
+- d) unterstützt die Gemeindebehörden im Einzelfall bei Schwierigkeiten mit zugewiesenen Asylpersonen und vorläufig Aufgenommenen und vertritt dabei gegenüber den Bundesbehörden die Interessen der Gemeinden,
+- e) ist zuständig für die kantonale Koordination im Bereich der Rückkehrhilfe und -beratung,
+- f) bestimmt für unbegleitete minderjährige Asylsuchende nach deren Zuweisung in den Kanton unverzüglich eine Vertrauensperson, welche deren Interessen im Asylverfahren bis zum Vollzug des Asylentscheides übernimmt.
 
-Der Regierungsrat kann einzelne Bereiche des Asylwesens unter die Aufsicht einer anderen Direktion stellen.
-Art. 3
+###### Art. 6 c) Amt für Ausländerfragen
 
-b) Fachstelle Asylwesen
+<sup>1</sup> Das Amt für Ausländerfragen
 
-1
+- a) ist Meldestelle für neu zugewiesene Asylpersonen,
+- b) sorgt soweit nötig für die Anhörung von Asylsuchenden,
+- c) ist zuständig für die Ausstellung der Ausländerausweise und Erteilung von Arbeitsbewilligungen,
+- d) ist zuständig für den Vollzug der Asylentscheide.
 
-Die Fachstelle Asylwesen vollzieht die Vorschriften über Asylsuchende,
-soweit die Verordnung diese Aufgaben nicht einer andern Behörde zuweist.
-2
+###### Art. 7 Gemeinden
 
-Sie:
+<sup>1</sup> Die Gemeinden leisten ihren Beitrag vor allem durch die Gewährung von Sozialhilfe und Betreuung zugunsten der ihnen zugewiesenen Asylpersonen sowie der vorläufig Aufgenommenen.
 
-a) sorgt für den Verkehr mit den zuständigen Bundesämtern,
-b) orientiert die betroffenen kantonalen Stellen und die Gemeinden über die
-Weisungen, Entscheide und Verfügungen der Bundesbehörden,
-c) ist Meldestelle für neu zugewiesene Asylsuchende1),
-d) sorgt für ihre Anhörung2),
-e) führt Durchgangs- und Aufnahmezentren,
-f) verteilt die einzelnen Asylsuchenden auf die kantonalen Zentren und auf
-die Gemeinden,
-g) entscheidet auf Antrag der Aufenthaltsgemeinde über die Bewilligung
-des Stellenantritts und -wechsels von Asylsuchenden,
-h) unterstützt die Gemeindebehörden im Einzelfall bei Schwierigkeiten mit
-zugewiesenen Asylsuchenden und vertritt dabei gegenüber den Bundesbehörden die Interessen der Gemeinden,
-i) vollzieht Wegweisungsentscheide3).
-Art. 4
+<sup>2</sup> Vorbehalten bleiben weitere Leistungen aufgrund anderer gesetzlicher Vorschriften[^4].
 
-Gemeindebehörden
+# (3.) III. Sozialhilfe und Betreuung
 
-1
+###### Art. 8 Erstaufnahme
 
-Die Gemeinden leisten ihren Beitrag im Bereich des Asylwesens in erster
-Linie durch die Unterbringung und Betreuung der ihnen zugewiesenen Asylsuchenden.
-2
+<sup>1</sup> Dem Kanton neu zugewiesene Asylpersonen und vorläufig Aufgenommene werden in der Regel vorerst durch den Kanton untergebracht.
 
-Vor Entscheiden über Grundsatzfragen betreffend Zuweisung, Unterbringung und Betreuung von Asylsuchenden hören die kantonalen Behörden
-die Gemeindehauptleutekonferenz an.
+<sup>2</sup> Aus wichtigen, namentlich medizinischen oder familiären, Gründen kann davon abgesehen werden und eine Zuweisung direkt an eine Gemeinde erfolgen.
 
-1)
+###### Art. 9 Unterbringung a) Zuweisungen – weiterer Aufenthalt im Kanton
 
-Art. 10 der Asylverordnung 1 (SR 142.311)
-Art. 15 des Asylgesetzes (SR 142.31)
-3)
-Art. 18 Abs. 2 des Asylgesetzes (SR 142.31)
-2)
+<sup>1</sup> Der Betreuungsdienst weist jeder Asylperson einen Aufenthaltsort zu.
 
-2
+<sup>2</sup> Die Zuweisung erfolgt:
 
-413
+- a) An eine Gemeinde unter Beachtung von Art. 11. In besonderen Fällen kann zudem eine bestimmte Unterkunft zugewiesen werden;
+- b) an ein Zentrum oder eine Unterkunft des Kantons.
 
-Asylverordnung
+<sup>3</sup> Die Zuweisung an eine Gemeinde kann nur aus wichtigen Gründen geändert werden.
 
-122.24
+<sup>4</sup> Bei der Zuweisung wird primär der Grundsatz der Einheit der Familie berücksichtigt. Im Weiteren ist der Gefahr ethnischer, kultureller, politischer oder religiöser Konflikte soweit möglich vorzubeugen.
 
-3
+###### Art. 10 b) Unterkunft
 
-Soweit einzelne Gemeinden durch den Betrieb kantonaler Einrichtungen
-belastet werden, wird ihnen ein angemessenes Mitspracherecht eingeräumt.
+<sup>1</sup> Die Gemeinden sorgen für die Bereitstellung von Unterkünften für Asylpersonen und vorläufig Aufgenommene.
 
-II. Aufenthaltsort
-Art. 5
+<sup>2</sup> Der Kanton kann zur Entlastung der Gemeinden eigene Zentren oder Unterkünfte betreiben. Die Gemeinden unterstützen ihn angemessen bei der Bereitstellung und beim Betrieb.
 
-Grundsatz
+<sup>3</sup> Den Standortgemeinden von Zentren und Unterkünften des Kantons oder des Bundes wird die entsprechende Belegung angerechnet.
 
-1
+###### Art. 11 c) Verteilschlüssel für Asylpersonen
 
-Jedem und jeder Asylsuchenden wird ein Aufenthaltsort zugewiesen.
+<sup>1</sup> Die Gemeinden verständigen sich über die zahlenmässige Verteilung von Asylpersonen aufgrund der Angaben des Betreuungsdienstes.
 
-2
+<sup>2</sup> Können sich die Gemeinden nicht einigen oder übersteigt die Zahl der Asylpersonen diejenige der bereitgestellten Unterkünfte, setzt das Departement Inneres und Kultur die Anzahl der Zuweisungen pro Gemeinde nach Massgabe der Bevölkerungszahl fest.
 
-Die Zuweisung erfolgt an:
+###### Art. 12 Unterstützung a) Aufgabenteilung
 
-a) ein kantonales Durchgangszentrum,
-b) eine Gemeinde oder
-c) ein kantonales Aufnahmezentrum.
-Art. 6
+<sup>1</sup> Die Gemeinden sind verantwortlich für die Unterstützungsleistungen zugunsten der ihnen zugewiesenen Asylpersonen und der vorläufig Aufgenommenen.
 
-Durchgangszentren
+<sup>2</sup> Einzelne Unterstützungsleistungen können in begründeten Fällen, insbesondere der Wirtschaftlichkeit oder einer einheitlichen Praxis wegen, zentral durch den Kanton wahrgenommen werden. Das Departement Inneres und Kultur hört vor seinem Entscheid die Gemeinden an.
 
-1
+<sup>3</sup> Der Kanton ist verantwortlich für die Unterstützungsleistungen in seinen Zentren und Unterkünften.
 
-Dem Kanton neu zugewiesene Asylsuchende werden vorerst in einem
-kanntonalen Durchgangszentrum untergebracht.
+###### Art. 13 b) Bemessung
 
-2
+<sup>1</sup> Die Unterstützung erfolgt in erster Linie durch Sachleistungen.
 
-Aus wichtigen, namentlich medizinischen oder familiären, Gründen kann
-davon abgesehen werden.
-Art. 7
+<sup>2</sup> Ist die Auszahlung von Geldleistungen unumgänglich, ist damit nur der Bedarf für eine kurze Zeitspanne abzudecken. Die zur Anwendung gelangenden Ansätze können tiefer sein als in der ordentlichen Sozialhilfe.
 
-Verteilung auf die Gemeinden und Aufnahmezentren
-a) Grundsatz
+<sup>3</sup> Erwerbseinkommen jeder Art oder andere Erträge, insbesondere aus Leistungen der Sozialversicherungen, wie auch ein Vermögen sind dabei zu berücksichtigen.
 
-1
+<sup>4</sup> Bei Fehlverhalten der hilfebedürftigen Personen können die Leistungen angemessen reduziert oder die Sozialhilfe eingestellt werden.
 
-Die Gemeinden sorgen für die Bereitstellung von Unterkünften für Asylsuchende.
+###### Art. 14 c) Rückgriff auf Sozialversicherungsleistungen
 
-2
+<sup>1</sup> Hat eine Behörde Asylsuchende oder vorläufig Aufgenommene in einem Zeitraum zu unterstützen, für welchen Leistungen einer Sozialversicherung in Betracht kommen, kann die Behörde die Unterstützung von der Abtretung der Ansprüche aus dieser Sozialversicherung abhängig machen.
 
-Der Kanton kann zur Entlastung der Gemeinden eigene Aufnahmezentren
-betreiben; die Gemeinden unterstützen ihn bei der Bereitstellung und beim
-Betrieb.
+<sup>2</sup> Die Behörde kann ihre Ansprüche bei der entsprechenden Sozialversicherungseinrichtung vormerken lassen.
 
-3
+###### Art. 15 Betreuung
 
-Nach ihrem Aufenthalt im Durchgangszentrum werden die Asylsuchenden
-entweder einer Gemeinde oder einem kantonalen Aufnahmezentrum zugeteilt.
-Art. 8
-b) Verteilschlüssel
-Übersteigt die Zahl der Asylsuchenden diejenige der bereitgestellten
-Unterkünfte, so setzt die Polizeidirektion die Anzahl der Zuweisungen pro
-Gemeinde nach Massgabe ihrer Bevölkerungszahl fest.
+<sup>1</sup> Asylpersonen und vorläufig Aufgenommene erhalten im Rahmen der betrieblichen Möglichkeiten der Zentren und Unterkünfte eine angemessene Betreuung.
 
-1
+<sup>2</sup> Zuständig ist die jeweilige Gemeinde oder, bei Zentren und Unterkünften des Kantons, der Betreuungsdienst.
 
-2
+<sup>3</sup> Solange sich kein dauernder Aufenthalt in der Schweiz abzeichnet, insbesondere während eines laufenden Asylverfahrens, ist die soziale und medizinische Betreuung zurückhaltend und rückkehrorientiert zu gewähren. Zu achten ist auf die Förderung der Selbständigkeit und Eigenverantwortlichkeit.
 
-Die Zahl der zugewiesenen Asylsuchenden soll ein Prozent der Gemeindebevölkerung nicht übersteigen.
+# (4.) IV. Ergänzende Leistungen
 
-3
+###### Art. 16 Integrationsleistungen
 
-Erweist sich dies als unumgänglich, so kann der Regierungsrat nach
-Rücksprache mit der Gemeindehauptleutekonferenz eine Erhöhung der Verhältniszahl beschliessen.
+<sup>1</sup> Integrationsleistungen sollen vorläufig Aufgenommene bei ihrer sozialen und arbeitsmarktlichen Eingliederung unterstützen.
 
-3
+<sup>2</sup> Das Departement Inneres und Kultur kann für den Vollzug Dritte beiziehen oder diese Aufgabe an Dritte übertragen.
 
-122.24
-Art. 9
+###### Art. 17 Bildungs- und Beschäftigungsprogramme
 
-Asylverordnung
+<sup>1</sup> Der Kanton und die Gemeinden können Bildungs- und Beschäftigungsprogramme anbieten.
 
-413
+<sup>2</sup> Beschäftigungsprogramme haben einen gemeinnützigen Inhalt und sind mit den bestehenden Angeboten des sozialen sowie arbeitsmarktlichen Bereiches zu koordinieren.
 
-Zuweisungskriterien
+<sup>3</sup> Bei denjenigen Personen, bei denen sich kein dauernder Aufenthalt in der Schweiz abzeichnet, insbesondere während eines laufenden Asylverfahrens, sind Bildungs- und Beschäftigungsprogramme rückkehrorientiert auszugestalten.
 
-1
+###### Art. 18 Rückkehrberatung und Rückkehrhilfe
 
-Die Fachstelle Asylwesen berücksichtigt bei der Zuweisung von Asylsuchenden1) den Grundsatz der Einheit der Familie.
-2
+<sup>1</sup> Während der Dauer des Asylverfahrens sowie nach einem rechtskräftigen Asylentscheid kann eine Rückkehrberatung erfolgen.
 
-Sie wirkt der Gefahr ethnischer, kultureller, politischer und religiöser Konflikte entgegen.
-3
+<sup>2</sup> Die Gemeinden unterstützen den Betreuungsdienst bei der Rückkehrberatung.
 
-Die Zuteilung an eine Gemeinde kann nur aus wichtigen Gründen geändert werden.
+<sup>3</sup> Ergänzend zu Rückkehrhilfen oder -programmen des Bundes kann eine materielle Rückkehrhilfe gewährt werden.
 
-III. Fürsorge
-Art. 10
+# (5.) V. Nothilfe
 
-Grundsatz
+###### Art. 19
 
-Die Fürsorge zugunsten Asylsuchender richtet sich nach dem Gesetz über
-die öffentliche Fürsorge2), soweit das Bundesrecht und diese Verordnung
-nichts anderes vorsehen.
-Art. 11
+<sup>1</sup> Ist ein fristgerechter Vollzug eines Wegweisungsentscheides nicht möglich, kann auf Ersuchen für eine befristete Zeit Nothilfe gewährt werden.
 
-Aufgabenteilung
+<sup>2</sup> Die Nothilfe wird in der Regel in Form von Sachleistungen ausgerichtet. Ist die Auszahlung von Geldleistungen unumgänglich, ist damit nur der Bedarf für eine kurze Zeitspanne abzudecken.
 
-1
+<sup>3</sup> Der Vollzug obliegt den Gemeinden. Vorbehalten bleibt Art. 9 und Art. 12 Abs. 2.
 
-Der Kanton ist verantwortlich für die Fürsorge in Durchgangszentren; er
-trägt die Kosten, soweit diese nicht vom Bund übernommen werden.
-2
+<sup>4</sup> Wenn alle Gemeinden zustimmen, kann der Kanton mittels einer Leistungsvereinbarung den Vollzug übernehmen.
 
-Die Gemeinden sind verantwortlich für die Fürsorge zugunsten ihnen zugewiesener Asylsuchender3); sie tragen die Kosten, soweit diese nicht vom
-Bund übernommen werden. Der Kanton vergütet den Gemeinden einen
-Drittel der Verwaltungskostenpauschale4) pro Zuweisung.
-3
+# (6.) VI. Kostentragung und Finanzierung
 
-Die Gemeinden tragen die Fehlbeträge der Aufnahmezentren nach Massgabe der Bevölkerungszahl und der bereits erbrachten Leistungen.
+###### Art. 20 Grundsatz
 
-Art. 12
+<sup>1</sup> Der Betreuungsdienst erfasst unter Vorbehalt von Art. 21 sämtliche Aufwendungen von Kanton und Gemeinden nach den Abschnitten III. und V. sowie Art. 16 und 18. Der Regierungsrat bestimmt,
 
-Vorrang von Sachleistungen
+- a) welche Aufwendungen mittels einer Pauschale erfasst werden,
+- b) bei welchen Aufwendungen der Gemeinden für eine Anrechnung eine vorgängige Kostengutsprache des Betreuungsdienstes erforderlich ist.
 
-1
+<sup>2</sup> Zusätzlich kann der Regierungsrat weitere Aufwendungen als ganz oder teilweise anrechenbar erklären, namentlich
 
-Der Kanton und die Gemeinden unterstützen Asylsuchende in erster Linie
-durch Sachleistungen5).
-2
+- a) die ergänzenden Leistungen nach Art. 17 dieser Verordnung,
+- b) Leistungen aufgrund anderer gesetzlicher Vorschriften, insbesondere Schulbeiträge und Kostenanteile betreffend Nachzahlung von AHV-/IV-Beiträgen für die Dauer einer Sozialhilfeabhängigkeit.
 
-Ist die Auszahlung von Geldbeträgen angezeigt, so erfolgt sie in kurzen
-zeitlichen Abständen.
+<sup>3</sup> Die für den Bereich der Asylfürsorge zweckbestimmten Bundesbeiträge werden gesamthaft zur Deckung der Aufwendungen nach Abs. 1 und 2 eingesetzt.
 
-1)
+<sup>4</sup> Für Mehraufwendungen oder Mehrerträge gilt folgender Verteilschlüssel: Kanton 10 % und die Gemeinden 90 %. Der Anteil einer Gemeinde richtet sich nach ihrer durchschnittlichen Einwohnerzahl im Verhältnis zum Durchschnitt der Gesamtbevölkerung. Massgebend für die Berechnung des Durchschnittes sind das Rechnungsjahr sowie die beiden Vorjahre (Stand: Wohnbevölkerung mit zivilrechtlichem Wohnsitz jeweils am 31. Dezember).
 
-vgl. Art. 5 dieser Verordnung
-bGS 851.1
-vgl. Art. 2 des Gesetzes über die öffentliche Fürsorge (bGS 851.1)
-4)
-Art. 32 Abs. 2 der Asylverordnung 2 (SR 142.312)
-5)
-Art. 20a Abs. 3 des Asylgesetzes (SR 142.31)
-2)
-3)
+###### Art. 21 Verwaltungskosten
 
-4
+<sup>1</sup> Der Kanton vergütet den Gemeinden einen Viertel der Verwaltungskostenpauschale des Bundes pro Zuweisung nach Art. 9 Abs. 2.
 
-413
-Art. 13
+# (7.) VII. Anerkannte Flüchtlinge, Schutzbedürftige mit Aufenthalts- oder Niederlassungsbewilligung
 
-Asylverordnung
+###### Art. 22
 
-122.24
+<sup>1</sup> Wird eine Leistungsvereinbarung nach Art. 40 des Sozialhilfegesetzes abgeschlossen, beträgt die Beteiligung des Kantons 10 %.
 
-Rückgriff auf Sozialversicherungsleistungen
+<sup>2</sup> Die Kosten weiterer Leistungen, insbesondere die Möglichkeit des Schulbesuchs oder Massnahmen von Vormundschaftsbehörden, welche durch die Gemeinden ganz oder teilweise solidarisch getragen werden sollen, können Teil der Leistungsvereinbarung sein.
 
-1
+# (8.) VIII. Schlussbestimmung
 
-Muss eine Fürsorgebehörde Asylsuchende in einem Zeitraum unterstützen, für welchen Leistungen einer Sozialversicherung in Betracht kommen,
-so kann sie dies von der Abtretung der Ansprüche aus Sozialversicherung
-abhängig machen.
+###### Art. 23
 
-2
+<sup>1</sup> Der Regierungsrat kann Ausführungsbestimmungen erlassen.
 
-Sie kann ihre Ansprüche bei der Sozialversicherung vormerken lassen.
+<sup>2</sup> Die Asylverordnung vom 16. November 1992 wird aufgehoben[^5].
 
-IV. Schlussbestimmungen
-Art. 14
+<sup>3</sup> Die Verordnung tritt am 1. Januar 2008 in Kraft.
 
-Regierungsrat
+Lf. Nr. / Abl. 996
 
-1
+# Änderungstabelle - Nach Beschluss
 
-Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 24.09.2007 | 01.01.2008 | Erlass | Erstfassung | 996 |
 
-2
+# Änderungstabelle - Nach Artikel
 
-Er kann diese Verordnung an geändertes Bundesrecht anpassen.
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 24.09.2007 | 01.01.2008 | Erstfassung | 996 |
 
-3
-
-Er hört vor dem Erlass solcher Bestimmungen die Gemeindehauptleutekonferenz an.
-Art. 15
-
-Inkrafttreten
-
-Diese Verordnung tritt sofort in Kraft.
-
-5
+[^1]: bGS 851.1
+[^2]: Asylsuchende mit Ausweis N und Schutzbedürftige ohne Aufenthaltsbewilligung mit Ausweis S
+[^3]: Ausweis F
+[^4]: Gesetz über Schule und Bildung (bGS 411.0); Vormundschaftsrecht
+[^5]: bGS 122.24 (lf. Nr. 413)
