@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "761.43"
 title: "Arrêté concernant les émoluments perçus par le service cantonal des automobiles et de la navigation"
 lang: "fr"
-version: "2003-04-02"
-source: "https://www.lexfind.ch/tolv/56508/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/56509/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10648"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ avril
 Arrêté
 concernant les émoluments perçus
 par le service cantonal des automobiles et de la navigation
+
+Etat au
+1er janvier 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la législation fédérale sur la circulation routière, du 19 décembre 19581);
@@ -925,15 +928,52 @@ francs.
 L'émolument est dû dès que l'ordre de séquestre a été remis à la police,
 même s'il peut être révoqué avant son exécution, l'intéressé ayant entre-temps
 satisfait à ses obligations.
-Art. 3 Les plaques de contrôle déposées restent à la disposition du détenteur
-durant une période limitée à une année.
+Mise aux enchères Art. 35) 1Le SCAN édicte des directives d'application, en accord avec la
+et vente des
+législation fédérale, de l'article 16a de la loi sur la taxe des véhicules
+plaques de
+automobiles, des remorques et des bateaux concernant la mise aux enchères
+contrôle
+
+et la vente des plaques de contrôle. Ces directives sont publiques.
+2
+
+Les directives doivent notamment respecter le principe de l'incessibilité de
+plaques de contrôle sauf entre époux ou partenaires enregistrés, ou alors en
+cas de reprise des actifs et passifs d'une personne morale par une autre.
+3
+
+Les plaques de contrôle déposées restent à la disposition du détenteur durant
+une période limitée à une année. La prolongation de la durée de dépôt avant
+remise en vente est possible, moyennant émolument, jusqu'à trois ans à
+compter du dépôt.
+4
+
+Tout procédé visant à éluder les principes de la mise aux enchères des
+plaques de contrôle dont les numéros ne sont pas utilisés (par exemple
+immatriculation fictive d'un véhicule avec un numéro particulier pour une très
+courte période avec dépôt subséquent) est nul. Après avertissement au
+détenteur recourant à un tel procédé, la plaque de contrôle est retirée et mise
+aux enchères.
+5
+
+Les ventes effectuées font l'objet d'une rubrique détaillée dans la comptabilité
+du service.
 Art. 4 L'usager qui est dûment convoqué à une opération et qui y fait défaut
 sans excuse parvenue à l'autorité 72 heures à l'avance au moins, ou qui se
 présente sans les documents prescrits, ou encore qui se présente à l'examen
 pratique avec un véhicule ou un bateau non conforme, est astreint au
 paiement de l'émolument de la prestation.
+
+5)
+
+8
+
+Teneur selon A du 3 décembre 2007 (FO 2007 N° 92)
+
+761.43
 Art. 5 L'arrêté concernant les émoluments perçus par le service cantonal des
-automobiles et de la navigation, du 7 décembre 19985), est abrogé.
+automobiles et de la navigation, du 7 décembre 19986), est abrogé.
 Art. 6
 
 1
@@ -945,8 +985,8 @@ Le présent arrêté entre immédiatement en vigueur.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-5)
-
-8
+6)
 
 FO 1998 N° 95
+
+9
