@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "324.111"
 title: "Verordnung über die Ordnungsbussen"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/119511/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/119518/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21670"
 format: "pdf"
 ---
@@ -27,19 +27,19 @@ Zuständige Polizeiorgane
 
 dieser Verordnung aufgeführten Übertretungen (Bussenliste) sowie Ordnungsbussen im Strassenverkehr
 gemäss OBG [SR 741.03] zu erheben.
-2 Den uniformierten Polizeiorganen der Gemeinden stehen diese Befugnisse nur insoweit zu, als sie mit
+2 Den Polizeiorganen der Gemeinden steht die Befugnis zur Erhebung von Ordnungsbussen gemäss
 
-der Polizei- und Militärdirektion einen Vertrag gemäss Artikel 8 des Polizeigesetzes vom 8. Juni 1997
-(PolG) [BSG 551.1]abgeschlossen haben.
-3 Die Gemeinden können in den Verträgen gemäss Absatz 2 ermächtigt werden, für die Erhebung von
+Anhang zu dieser Verordnung nur insoweit zu, als sie mit der Polizei- und Militärdirektion einen Vertrag
+gemäss Artikel 8 des Polizeigesetzes vom 8. Juni 1997 (PolG [BSG 551.1]) abgeschlossen haben.
+[Fassung vom 17. 10. 2007]
+3 Bei der Erhebung von Ordnungsbussen im Strassenverkehr durch die Gemeinden kommen auch die
 
-Ordnungsbussen im ruhenden Verkehr nebst Polizeiangehörigen auch andere entsprechend ausgebildete
-und sichtbar gekennzeichnete Personen einzusetzen. Über deren Zulassung entscheidet jeweils die
-Kantonspolizei.
+Bestimmungen der Polizeiverordnung vom 17. Oktober 2007 (PolV [BSG 551.111]) zur Anwendung.
+[Fassung vom 17. 10. 2007]
 4 Soweit in den Bereichen Jagd und Wildtierschutz, Fischerei und Naturschutz gemäss Gesetz vom 25.
 
-März 2002 über Jagd und Wildtierschutz (JWG) [BSG 922.11], Fischereigesetz vom 21. Juni 1995 (FiG)
-[BSG 923.11] und Naturschutzgesetz vom 15. September 1992 [BSG 426.11]Ordnungsbussen erhoben
+März 2002 über Jagd und Wildtierschutz (JWG [BSG 922.11]), Fischereigesetz vom 21. Juni 1995 (FiG
+[BSG 923.11]) und Naturschutzgesetz vom 15. September 1992 [BSG 426.11]Ordnungsbussen erhoben
 werden, sind dazu auch die mit den Aufgaben der Jagd- und Wildtieraufsicht, der Fischereiaufsicht sowie
 der Naturschutzaufsicht betrauten Personen ermächtigt. Dies gilt jedoch nicht für die freiwilligen
 Jagdaufseherinnen und Jagdaufseher. Die ermächtigten Personen handeln dabei als Polizeiorgane.
@@ -534,6 +534,7 @@ vorgesehen sind (Art. 58a StrVV)
 Anhang
 18.9.2002 V
 BAG 02–63, in Kraft am 1. 1. 2003
+Änderungen
 11.2.2004 V
 Abfallverordnung, BAG 04–21 (Art. 40), in Kraft am 1. 6. 2004
 19.5.2004 V
@@ -542,3 +543,5 @@ BAG 04–42, in Kraft am 1. 8. 2004
 BAG 06–64, in Kraft am 1. 8. 2006
 17.5.2006 V
 Strassenverkehrsverordnung, BAG 06–66 (II.), in Kraft am 1. 8. 2006
+17.10.2007 V
+Polizeiverordnung, BAG 07–107 (Art. 17), in Kraft am 1. 1. 2008

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "324.111"
 title: "Verordnung über die Ordnungsbussen"
 lang: "fr"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/119511/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/119518/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21670"
 format: "pdf"
 ---
@@ -26,15 +26,15 @@ Organes de police compétents
 
 amendes d'ordre pour les infractions mentionnées dans l'annexe à la présente ordonnance, ainsi que des
 amendes d'ordre relevant de la police de la circulation selon la LAO [RS 741.03].
-2 Les organes de police des communes ont la compétence prévue à l'alinéa 1 s'ils ont conclu avec la
+2 Les organes de police des communes n’ont la compétence d’infliger des amendes d’ordre pour les
 
-Direction de la police et des affaires militaires un contrat au sens de l'article 8 de la loi du 8 juin 1997 sur la
-police (LPol) [RSB 551.1] et si les agents portent l'uniforme de service.
-3 Le contrat au sens de l'alinéa 2 peut habiliter la commune à engager en plus des membres du corps de
+infractions mentionnées dans l’annexe à la présente ordonnance que s’ils ont conclu avec la Direction de
+la police et des affaires militaires un contrat au sens de l’article 8 de la loi du 8 juin 1997 sur la police
+(LPol) [RSB 551.1]. [Teneur du 17. 10. 2007]
+3 Les dispositions de l’ordonnance du 17 octobre 2007 sur la police (OPol) [RSB 551.111] sont également
 
-police, pour infliger des amendes d'ordre concernant des véhicules en stationnement, d'autres personnes
-qui seront identifiables comme telles et formées de manière adéquate. Les autorités de police cantonale
-décident de leur admission.
+applicables à la perception d’amendes d’ordre par les communes dans le domaine de la circulation
+routière. [Teneur du 17. 10. 2007]
 4 Dans la mesure où l'on inflige des amendes d'ordre en matière de chasse, de protection du gibier, de
 
 pêche et de protection de la nature en vertu de la loi du 25 mars 2002 sur la chasse et la protection de la
@@ -530,3 +530,5 @@ ROB 04–42; en vigueur dès le 1. 8. 2004
 ROB 06–64; en vigueur dès le 1. 8. 2006
 17.5.2006 O
 ROB 06–66 (II.); O cantonale sur la circulation routière (OCCR); en vigueur dès le 1. 8. 2006
+17.10.2007 O
+ROB 07–107 (art. 17); O sur la police (OPol); en vigueur dès le 1. 1. 2008
