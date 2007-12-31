@@ -3,71 +3,71 @@ jurisdiction: "GR"
 number: "506.060"
 title: "Verordnung zum Gesetz über die Förderung der Krankenpflege und der Betreuung von betagten und pflegebedürftigen Personen"
 lang: "rm"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/45318/rm"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/45330/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8449"
 format: "pdf"
 ---
 
 506.060 Ordinaziun tar la lescha per promover la tgira da persunas malsaunas e l'assistenza da persunas
 attempadas e da persunas che basegnan tgira (ordinaziun tar la lescha per promover la tgira da persunas
-malsaunas) 1
-sa basond sin l'art. 52 da la lescha dals 2 da december 1979 2 e sin ils art. 3 e 14 da l'ordinaziun executiva dal cussegl
-grond dals 30 da matg 1979 3
-relaschada da la regenza ils 14 da december 2004
+malsaunas)
+sa basond sin l'art. 52 da la lescha dals 2 da december 1979 1
+relaschada da la regenza ils 11 da december 2007
 I.
-
-Contribuziuns al manaschi d'ospitals
-
 Art.
 
+Contribuziuns als ospitals
 1
 
 Definiziuns
 
-1 In cas en il senn da questas disposiziuns executivas è in cas staziunar u parzialmain staziunar tenor las directivas da
+1 In cas en il senn da questa ordinaziun è in cas staziunar u parzialmain staziunar tenor las directivas da l'uffizi federal
 
-l'uffizi federal da statistica per far la statistica medicinala.
-2
+da statistica per far la statistica medicinala.
+2 Per eruir la media da la grevezza pro cas dals cas staziunars u dals cas parzialmain staziunars che vegnan tractads en
 
-4 Per eruir la media da la grevezza pro cas dals cas staziunars e parzialmain staziunars che vegnan tractads en in
-
-ospital è decisiv il case mix index (CMI) dals cas normals. En quest connex vegnan resguardads mo quels cas, tar ils
+in ospital è decisiv il case mix index (CMI) dals cas normals. En quest connex vegnan resguardads mo quels cas, tar ils
 quals l'ospital dispona da l'entira infrastructura ch'è necessaria per tractar la diagnosa principala.
-3 Sco sistem per classifitgar pazients vegn applitgà il sistem APDRG (all patients diagnosis related groups). La valitaziun
+3 Sco sistem per classifitgar pazientas e pazients vegn applitgà il sistem APDRG (all patients diagnosis related groups).
 
-da la grevezza pro cas succeda cun ils custs ch'èn vegnids adattads a las relaziuns svizras.
-4 Il departement communitgescha ad ura als ospitals, tge versiuns da groupers e da grevezzas da custs che vegnan
-
-duvrads.
+La grevezza pro cas vegn valitada cun ils custs ch'èn vegnids adattads a las relaziuns svizras.
 Art.
 
 2
 
-Prestaziuns medicinalas
-1. custs pro cas
+Publicaziun da datas da gestiun
 
-1 Ils custs pro cas standardisads vegnan calculads cun divider ils custs da manaschi da la partiziun staziunara reducids
-
-per las contribuziuns a perscrutaziun ed instrucziun (senza l'utilisaziun da l'implant e senza ils custs calculatorics) tenor
-la calculaziun dals custs tras il dumber dals cas e tras il CMI da l'ospital.
-2 Ils salaris dal persunal da l'ospital che vegnan adossads als custs da manaschi staziunars na dastgan betg surpassar
-
-las tariffas da la legislaziun chantunala dal persunal.
-3 Sco ospitals economics valan ils ospitals cun ils custs pro cas standardisads ils pli bass che han tractà ensemen l'onn
-
-che preceda la decisiun almain la mesadad dals cas cumprovads en il chantun.
-4 La media dals custs pro cas standardisads è la media dals custs pro cas standardisads dals ospitals somatics
-
-economics ch'è vegnida valitada cun ils cas.
+Contribuziuns da gestiun e d'investiziun vegnan pajadas, sche l'uffizi da sanadad vegn autorisà da l'ospital da publitgar
+las datas da gestiun da quest ospital. Datas che sa refereschan a persunas dastgan vegnir publitgadas mo en furma
+anonimisada.
 Art.
-1
 
 3
 
+Contribuziuns da gestiun
+1. custs pro cas
+
+1 Ils custs pro cas standardisads vegnan calculads cun divider ils custs da gestiun da la partiziun staziunara minus las
+
+contribuziuns a la perscrutaziun ed a l'instrucziun tenor la calculaziun dals custs (senza l'utilisaziun da l'implant e senza
+ils custs calculatorics) tras il dumber dals cas e tras il CMI da l'ospital.
+2 Ils salaris dal persunal da l'ospital dastgan vegnir adossads als custs da gestiun staziunars mo uschenavant ch'els na
+
+surpassan betg las tariffas da la legislaziun chantunala dal persunal.
+3 Sco ospitals economics valan ils ospitals cun ils custs pro cas standardisads ils pli bass che han tractà ensemen l'onn
+
+che preceda la decisiun almain la mesadad dals cas cumprovads en il chantun.
+4 La media dals custs pro cas standardisads correspunda a la media dals custs pro cas standardisads dals ospitals
+
+economics ch'è vegnida valitada cun ils cas.
+Art.
+
+4
+
 2. contribuziuns da prestaziun
 
-5 I vegnan pajadas contribuziuns da cas per il tractament staziunar da:
+1 I vegnan pajadas contribuziuns pro cas al tractament staziunar da:
 
 a)
 
@@ -77,32 +77,43 @@ b)
 
 persunas cun in'assicuranza generala tenor la LAA/AI/AMil cun domicil en Svizra.
 
-2 Ils grads da garanzia da las contribuziuns dal chantun e da las vischnancas vegnan calculads sin la basa dals grads da
+2 Il grad da garanzia da las contribuziuns dal chantun e da las vischnancas vegn calculà sin la basa dal grad da garanzia
 
-garanzia da l'onn precedent ch'èn vegnids cuntanschids maximalmain d'auters ospitals en Svizra che vegnan
-subvenziunads dal maun public.
+da l'onn precedent ch'è vegnì cuntanschì maximalmain d'auters ospitals en Svizra che vegnan subvenziunads dal maun
+public.
 3 Las contribuziuns dal chantun pro cas vegnan calculadas cun multiplitgar ils custs pro cas renconuschids cun il grad da
 
 garanzia respectiv e cun la tariffa da contribuziun chantunala respectiva tenor l'artitgel 18 alinea 2 da la lescha per
 promover la tgira da persunas malsaunas.
-4 Reentradas sin basa da la medema diagnosa entaifer set dis suenter la sortida e retransferiments d'in auter ospital na
+4 Ina reentrada sin basa da la medema diagnosa entaifer set dis suenter la sortida u in retransferiment d'in auter ospital
 
-vegnan betg quintads sco novs cas tar la calculaziun da las contribuziuns.
+na vegn betg quintà sco nov cas tar la calculaziun da las contribuziuns.
+5 A cas che vegnan tractads en moda staziunara e che avessan pudì vegnir tractads en moda ambulanta, na vegnan
+
+pajadas naginas contribuziuns pro cas.
+6 Sch'i resulta – sin basa d'ina revisiun da la codaziun – ina correctura da la media da la grevezza pro cas d'in ospital
+
+vers engiu, vegnan ils custs pro cas renconuschids adattads correspundentamain.
+7 La contribuziun pro cas dal chantun che vegn calculada tenor ils custs pro cas renconuschids ed adattads vegn
+
+reducida supplementarmain per las suandantas tariffas:
+a partir d'ina correctura dal CMI da 2 fin 4 pertschient vers engiu, reducziun per 2 pertschient;
+a partir d'ina correctura dal CMI da 4 fin 6 pertschient vers engiu, reducziun per 4 pertschient;
+a partir d'ina correctura dal CMI da 6 pertschient vers engiu, reducziun per 6 pertschient.
 Art.
 
-4
+5
 
 3. quotas d'ospitalisaziun
 
-1 Per calcular la quota d'ospitalisaziun èn decisivs ils cas da la statistica medicinala.
-2 Calculadas vegnan las quotas d'ospitalisaziun da las duas gruppas da vegliadetgna 0 fin 64 onns e 65 onns e dapli.
-3 Sche las quotas d'ospitalisaziun fixadas vegnan surpassadas, vegnan las reducziuns da las contribuziuns fatgas
+1 Per calcular las quotas d'ospitalisaziun èn decisivs ils cas da la statistica medicinala. Persunas cun domicil en la regiun
 
-confurm a la perioda ed en moda separada tenor gruppa da vegliadetgna en l'ospital da la regiun d'ospital. Persunas cun
+d'ospital che vegnan tractadas en in ospital dal chantun, vegnan quintadas tar la regiun d'ospital correspundenta.
+2 Calculadas vegnan las quotas d'ospitalisaziun da las duas gruppas da vegliadetgna 0 fin 65 onns e 65 onns e dapli.
+3 Sche las quotas d'ospitalisaziun fixadas dal cussegl grond vegnan surpassadas, vegnan reducidas las contribuziuns
 
-domicil en la regiun d'ospital che vegnan tractadas en in ospital dal chantun, vegnan quintadas tar la regiun d'ospital
-correspundenta.
-4 Transferiments e/u retransferiments vegnan resguardads mo sco in cas tar la calculaziun da la quota d'ospitalisaziun.
+als cas da la gruppa da vegliadetgna correspundenta.
+4 Transferiments u retransferiments vegnan resguardads mo sco in cas tar la calculaziun da la quota d'ospitalisaziun.
 5 Las contribuziuns a cas che sa chattan sur la quota d'ospitalisaziun fixada dal cussegl grond vegnan reducidas per las
 
 suandantas tariffas:
@@ -124,249 +135,206 @@ tar in surpassament sur 15 pertschient
 
 Art.
 
-5
+6
 
 4. deducziuns
 
-Las deducziuns pro cas tenor l'artitgel 18 alinea 3 da la lescha per promover la tgira da persunas malsaunas 6 vegnan
+Las deducziuns pro cas tenor l'artitgel 18 alinea 3 da la lescha per promover la tgira da persunas malsaunas 2 vegnan
 calculadas cun multiplitgar ils custs pro cas renconuschids cun las tariffas da la taxa fixadas dal cussegl grond tenor
 l'artitgel 18a alinea 1 litera d da la lescha per promover la tgira da persunas malsaunas.
 Art.
 
-6
+7
 
-Pajament da las contribuziuns da gestiun
-1. contribuziuns da prestaziun
+5. documents che ston vegnir inoltrads
 
-1 Ospitals che han il dretg da la contribuziun da gestiun èn obligads:
-
+Ospitals che fan valair il dretg da survegnir contribuziuns da gestiun èn obligads d'inoltrar ils suandants documents a
+l'uffizi da sanadad:
 a)
 
-d'inoltrar la statistica d'ospitals e la statistica medicinala en moda cumpletta ed a temp al post designà da l'uffizi da
-sanadad, e quai tenor las directivas da l'uffizi federal da statistica;
+la statistica da l'ospital e la statistica medicinala tenor las directivas da l'uffizi federal da statistica;
 
 b)
 
-da furnir mintgamai entaifer 10 dis suenter la fin d'in quartal a l'uffizi da sanadad dumbers provisorics da cas cun
-inditgar la provegnientscha, la vegliadetgna, il purtader dals custs ed il tip d'assicuranza dals singuls cas;
+dumbers provisorics da cas cun inditgar la provegnientscha, la vegliadetgna, ils purtaders dals custs ed il tip
+d'assicuranza dals singuls cas. Quests dumbers ston vegnir furnids mintgamai entaifer 10 dis suenter la fin d'in
+quartal;
 
 c)
 
-d'inoltrar al post designà da l'uffizi da sanadad mintgamai entaifer 30 dis suenter la fin d'in quartal las datas da la
-statistica medicinala inclusiv las datas facultativas en las unitads da datas minimalas;
+las datas da la statistica medicinala inclusiv las datas facultativas en las unitads da datas minimalas, e quai
+mintgamai entaifer 30 dis suenter la fin d'in quartal;
 
 d)
 
-d'eruir las datas da finanzas relevantas ch'èn decisivas per la contribuziun chantunala a maun d'in formular che
-vegn mess a disposiziun da l'uffizi da sanadad;
+las datas da finanzas ch'èn decisivas per la contribuziun chantunala, e quai a maun d'in formular che vegn mess a
+disposiziun da l'uffizi da sanadad;
 
 e)
 
-d'inoltrar a l'uffizi da sanadad il quint annual cun la contabilitad d'investiziun e cun ils ulteriurs documents pretendids
-da l'uffizi da sanadad fin il pli tard ils 31 da mars da l'onn suandant;
+il quint annual cun la contabilitad d'investiziun, la calculaziun dals custs sco er ils ulteriurs documents che vegnan
+pretendids da l'uffizi da sanadad, e quai fin il pli tard ils 31 da mars da l'onn suandant;
 
 f)
 
-d'inoltrar a l'uffizi da sanadad ils contracts d'engaschament cun ils schefmedis e cun ils medis directurs per prender
-enconuschientscha.
-
-2 Sin basa dals dumbers da cas provisorics vegnan pajadas contribuziuns da prestaziun provisoricas, e quai mintgamai
-
-fin la fin dal mais che suonda il quartal.
-3 La determinaziun definitiva da las contribuziuns da prestaziun succeda suenter la controlla dals quints annuals.
+ils contracts d'engaschament per las schefmedias e per ils schefmedis sco er per las medias directuras e per ils
+medis directurs.
 
 Art.
 
-7
+8
 
-2. ulteriuras contribuziuns da gestiun
+Pajament da las contribuziuns da gestiun e d'investiziun
 
-Las ulteriuras contribuziuns dal chantun vegnan pajadas mintgamai per in quart a la fin da mintga quartal.
+1 Sin basa dals dumbers da cas provisorics vegnan pajadas contribuziuns da prestaziun provisoricas, e quai mintgamai
+
+fin la fin dal mais che suonda il quartal.
+2 La determinaziun definitiva da las contribuziuns da prestaziun vegn fatga da l'uffizi da sanadad suenter la controlla da
+
+las datas statisticas e da las datas da finanzas.
+3 Las ulteriuras contribuziuns da gestiun e las contribuziuns d'investiziun dal chantun vegnan pajadas mintgamai per in
+
+quart a la fin da mintga quartal.
+
 II.
 Art.
 
-Contribuziuns a las investiziuns dals ospitals
-8
-
-Calculaziun
-1. princip
-
-1 La part da la contribuziun dal chantun a las investiziuns vegn determinada per il singul ospital a maun d'ina clav da
-
-repartiziun.
-2 Contribuziuns als vehichels da transport en cas d'urgenza e d'ambulanza dals ospitals cun dretg da contribuziun tenor
-
-l'artitgel 39 alinea 1 da la lescha per promover la tgira da persunas malsaunas 7 èn cumprais en las contribuziuns
-d'investiziun als ospitals.
-3 Il product calculà cun multiplitgar il CMI mesaun dals trais onns precedents e da la tariffa da contribuziun tenor l'artitgel
-
-12 alinea 1 da la lescha per promover la tgira da persunas malsaunas per l'ospital respectiv cun la media dals dumbers
-da cas dals trais onns precedents da l'ospital furma la basa per calcular la clav da repartiziun.
-
-4 La clav da repartiziun resulta da la part dal product d'in singul ospital vi da la summa dals products da tut ils ospitals.
-
-Art.
-
+Rendaquint dals ospitals
 9
 
-2. contribuziun minimala
+Pretensiuns
 
-1 La contribuziun d'investiziun minimala dal chantun ad in ospital importa 50 000 francs.
-2 Sch'i dat per ils ospitals – cun utilisar la clav da repartiziun – ina contribuziun d'investiziun pli pitschna che la
+1 Ospitals che fan valair il dretg da survegnir la contribuziun chantunala èn obligads d'eruir e da registrar ils custs e las
 
-contribuziun minimala, vegn la clav da repartiziun per ils ulteriurs ospitals calculada da nov cun in credit global ch'è vegnì
-reducì per la summa da differenza.
+prestaziuns tenor l'ordinaziun davart il calcul dals custs e la registraziun da las prestaziuns tras ils ospitals e las chasas
+da tgira en l'assicuranza da malsauns (OCPre) 3 .
+2 L'onn da gestiun sto correspunder a l'onn chalendar.
+3 Ospitals cun ina partiziun da tgira ston manar in quint separà per questa partiziun.
+
+III. Contribuziuns a las purschidas per la tgira ed assistenza staziunara da pazientas stablas e da pazients
+stabels sco er da persunas attempadas
 Art.
 
 10
 
-Procedura d'approvaziun per apparats medicinals
+Contribuziuns d'investiziun
 
-La dumonda d'approvaziun per l'acquisiziun d'apparats medicinals tenor la posiziun dals custs da construcziun d'ospitals
-da la gruppa principala 7 sto vegnir inoltrada al departament, e quai ensemen cun ils documents tenor las directivas da
-l'uffizi da sanadad.
+1 Suenter avair giuditgà las infurmaziuns da basa davart l'intent, davart il basegn, davart la tscherna dal lieu, davart il
+
+concept da gestiun, davart il program da spazi, davart la stimaziun dals custs, davart il plan da termins e davart la
+finanziaziun, relascha il departament las directivas ch'èn necessarias per cuntinuar cun l'elavuraziun dal project.
+2 Sin basa dal project ch'è vegnì elavurà tenor las directivas dal departament decida la regenza, sch'ina contribuziun
+
+chantunala è giustifitgada e quant gronda ch'ella duai esser.
+3 Contribuziuns d'investiziun vegnan concedidas mo, sch'il basegn è cumprovà e sch'igl exista ina posiziun positiva da la
+
+regiun da planisaziun.
 Art.
 
 11
 
-Pajament da las contribuziuns d'investiziun
+Fixaziun da las tariffas maximalas
 
-Las contribuziuns d'investiziun dal chantun vegnan pajadas mintgamai per in quart a la fin da mintga quartal.
-III.
+1 Sco chasas da persunas attempadas e da tgira sco er sco gruppas da tgira economicas valan las instituziuns che han
+
+la media la pli bassa dals custs per di da tgira e che:
+a)
+
+ina permissiun da manaschi senza cundiziuns; e
+
+b)
+
+han realisà l'onn che preceda l'onn, il qual è vegnì prendì il conclus, tut en tut almain 75 pertschient da tut ils dis da
+tgira ch'èn vegnids cumprovads da las instituziuns cun dretg da survegnir contribuziuns che han ina permissiun
+da manaschi senza cundiziuns.
+
+2 Tenor la calculaziun dals custs resulta la media dals custs per di da tgira dals custs da pensiun, d'assistenza e da tgira
+
+d'ina persuna che ha ina dependenza media da tgira. Per utilisar l'implant vegnan renconuschids custs fin 10 francs per
+di da tgira.
+3 La quota d'investiziun da la tariffa che vegn incassada da las chasas da persunas attempadas e da tgira sco er da las
+
+gruppas da tgira sto vegnir cumprovada separadamain en il quint da gestiun e sto vegnir cudeschada en la bilantscha
+sco reserva che sto vegnir duvrada per novas investiziuns.
+4 Las chasas da persunas attempadas e da tgira sco er las gruppas da tgira èn obligadas d'inoltrar ils documents che
+
+vegnan pretendids da l'uffizi da sanadad fin ils 31 da mars da l'onn suandant.
+5 Las tariffas maximalas da las chasas da persunas attempadas e da tgira sco er da las gruppas da tgira che
+
+n'inoltreschan betg ils documents che vegnan pretendids da l'uffizi da sanadad, vegnan fixadas maximalmain en
+l'autezza da l'onn precedent.
+6 L'artitgel 2 e l'artitgel 9 alineas 1 e 2 valan confurm al senn.
+
+IV.
 Art.
 
-Rendaquint dals ospitals
+Contribuziuns a las instituziuns per la psichiatria d'uffants e da giuvenils
 12
 
-Rendaquint
+Contribuziuns da gestiun
 
-1 Il rendaquint dals ospitals sto dar scleriment davart la situaziun finanziala, dal retgav e da la facultad.
-2 Per il rendaquint dals ospitals èn decisivas las normas, il rom dals contos ed ils formulars dals "ospitals da la Svizra
+1 Sin fundament dals rapports davart la controlla da las instituziuns cun dretg da survegnir contribuziuns fixescha l'uffizi
 
-H +".
-3 Il quint da manaschi sto vegnir preschentà cun las excepziuns previsas en il rom dals contos da H + tenor il princip dal
+da sanadad las contribuziuns da gestiun.
+2 I pon vegnir pajads pajaments anticipads fin maximalmain 70 pertschient dal deficit da l'onn precedent.
+3 L'artitgel 2 e l'artitgel 9 alineas 1 e 2 valan confurm al senn.
 
-quint brut.
-4 Ils cudeschs da fatschenta (contabilitad, quint) dals ospitals ston vegnir serrads la fin da mintga onn confurm a la
-
-perioda.
-5
-
-8 Ospitals cun ina partiziun da tgira ston manar per mintga partiziun in quint separat per eruir il resultat dal quint da
-
-manaschi decisiv.
 Art.
 
 13
 
-Calcul dals custs e registraziun da las prestaziuns
+Resultat da gestiun pli stretg
 
-Ospitals che han il dretg da la contribuziun chantunala èn obligads d'eruir e da registrar ils custs e las prestaziuns tenor
-l'ordinaziun davart il calcul dals custs e la registraziun da las prestaziuns tras ils ospitals e las chasas da tgira en
-l'assicuranza da malsauns (OCPre).
+Per eruir il resultat da gestiun pli stretg na vegnan betg renconuschids ils suandants custs ed ils suandants retgavs:
+
+a)
+
+tar ils custs: amortisaziuns sin immobiglias, sin mobiglias e sin dabuns da pazientas e da pazients; tschains
+ipotecars, tschains d'emprests ed ulteriurs tschains da chapital; custs per midadas architectonicas e custs d'indriz,
+sch'els surpassan 20 000 francs per object; custs da construcziun e custs d'indriz betg imputabels tenor l'artitgel
+15 da questa ordinaziun; perditas da manaschis accessorics; donaziuns, pajaments e retenziuns; augmentaziuns
+da fonds ed expensas sproporziunadas da tut gener;
+
+b)
+
+tar ils retgavs: tschains ipotecars, tschains d'emprests ed ulteriurs tschains da chapital; renditas da manaschis
+accessorics; subvenziuns, donaziuns e pajaments.
+
 Art.
 
 14
 
-Amortisaziuns
+Contribuziuns d'investiziun
+1. custs da construcziun e d'indriz imputabels
 
-Las amortisaziuns da la valur cudeschada dals implants d'ospital (immobiglias e mobiglias) ston vegnir calculadas tenor
-la svalitaziun tecnica e tenor la svalitaziun tras il diever. Ellas ston importar almain:
-edifizis d'ospital, d'administraziun e d'economia
+1 Sco custs da construcziun imputabels valan:
 
-2 pertschient
+a)
 
-vehichels a motor
+ils custs per construcziuns novas permessas, per engrondiments permess, per midadas totalas permessas e per
+renovaziuns permessas, inclusiv ils onuraris da las architectas e dals architects sco er da las spezialistas e dals
+spezialists per la planisaziun, per la projectaziun e per la realisaziun da la construcziun;
 
-20 pertschient
+b)
 
-ulteriuras mobiglias
+ils custs per l'acquist da bains immobigliars e da stabiliments ch'èn necessaris per il manaschi, e quai a cundiziuns
+d'usit local.
 
-10 pertschient
+c)
 
+taxas e contribuziuns da colliaziun per stabiliments d'avertura sco provediment d'aua, chanalisaziun e sereneras,
+electricitad e.u.v., uschenavant ch'ellas èn fixadas tras relaschs communals liants ed uschenavant che las
+vischnancas da domicil u regiunalas pajan lur parts dals custs.
+
+2 Sco custs d'indriz imputabels valan ils custs da l'inventari ch'è necessari per il manaschi.
+3 Contribuziuns als custs da planisaziuns e da concurrenzas che han lieu avant l'approvaziun da la basa tenor la fasa I
+
+vegnan pajadas mo, sch'il departament ha approvà la surdada da l'incumbensa.
 Art.
 
 15
 
-Valurs da facultad
-
-1 Las valurs da facultad ston vegnir activadas tenor ils princips usitads, numnadamain:
-
-a)
-
-ils meds disponibels a la valur nominala;
-
-b)
-
-las vaglias al pretsch da cumpra u a la valur da bursa, sche quella sa chatta sut il pretsch da cumpra u sut la valur
-nominala;
-
-c)
-
-las provisiuns da rauba al pretsch d'acquist u a la valur sin il martgà, sche quella è pli bassa;
-
-d)
-
-ils bains immobigliars e las mobiglias a la valur da construcziun respectivamain da cumpra.
-
-2 Amortisaziuns da bains immobigliars, da subvenziuns da construcziun, da donaziuns da construcziun e d'autras
-
-contribuziuns als custs da construcziun ston vegnir bunifitgadas al conto "revalitaziun d'immobiglias".
-
-Art.
-
-16
-
-Controlla dal rendaquint
-
-Il rendaquint dals ospitals sto vegnir controllà da l'uffizi da sanadad, uschenavant che quai è necessari per calcular la
-contribuziun da gestiun.
-IV. Contribuziuns da construcziun e d'indriz a las purschidas per la tgira ed assistenza staziunara da pazients
-stabels e da persunas attempadas
-Art.
-
-17 9
-
-Princip
-
-1 Contribuziuns da construcziun e d'indriz vegnan mo concedidas ad investiziuns che correspundan a las relaziuns, ch'èn
-
-irreproschablas e ch'èn necessarias per il manaschi.
-2 Custs da midadas da construcziun e d'indrizs fin a 20 000 francs per object ston vegnir adossads al quint da manaschi.
-
-Art.
-
-18 10
-
-Dumonda da contribuziun
-
-1 Dumondas per conceder contribuziuns da construcziun e d'indriz ston vegnir inoltradas cun ils documents tenor las
-
-directivas dals posts da servetsch cumpetents.
-2 Il departament examinescha las dumondas cun consultar l'uffizi da construcziun auta.
-
-Art.
-
-18a 11
-
-Custs da construcziun imputabels
-
-Sco custs da construcziun imputabels valan:
-a)
-
-ils custs per construcziuns novas permessas e per engrondiments permess sco er per midadas totalas permessas
-e per renovaziuns permessas, inclusiv ils onuraris dals architects e dals spezialists per la planisaziun, per la
-projectaziun e per la realisaziun da la construcziun;
-
-b)
-
-ils custs per l'acquist da bains immobigliars e da stabiliments necessaris per il manaschi a cundiziuns d'usit local.
-
-Art.
-
-18b 12
-
-Custs da construcziun betg imputabels
+2. custs da construcziun e d'indriz betg imputabels
 
 I na vegnan pajadas naginas contribuziuns a:
 a)
@@ -375,7 +343,7 @@ taglias sin midada da maun e sin il gudogn tras la vendita da bains immobigliars
 
 b)
 
-occurrenzas che n'èn betg vegnidas permessas da l'autoritad da subvenziun;
+concurrenzas che n'èn betg vegnidas permessas dal departament;
 
 c)
 
@@ -383,387 +351,480 @@ taxas per permissiuns da construcziun che surpassan la dimensiun usitada;
 
 d)
 
-taxas e contribuziuns da colliaziun per stabiliments d'avertura sco provediment d'aua, chanalisaziun e sereneras,
-electricitad e.u.v., uschenavant ch'ellas n'èn betg fixadas da relaschs communals liants ed uschenavant che las
-vischnancas da domicil u regiunalas na pajan betg lur parts dals custs;
+custs d'avertura ordaifer il sulom sco tal sco er contribuziuns da perimeter;
 
 e)
 
-custs d'avertura ordaifer il sulom sco tal sco er contribuziuns da perimeter;
+assicuranzas da responsabladad da las patrunas e dals patruns da construcziun e resalvas persunalas en cas da
+donns sco er assicuranzas da construcziun;
 
 f)
 
-assicuranzas da responsabladad dals patruns da construcziun e resalvas persunalas en cas da donn sco er
-assicuranzas da construcziun;
+custs da reparaziun en cas da donns betg assicurads;
 
 g)
 
-custs da reparaziun en cas da donns betg assicurads;
+expensas per expertisas betg permessas dal departament en connex cun la projectaziun e cun la construcziun;
 
-h)
-
-expensas per expertisas betg permessas da l'autoritad da subvenziun en connex cun la projectaziun e la
-construcziun;
-
-i)
+g)
 
 schurnadas, spesas da viadi ed ulteriuras spesas da la cumissiun da construcziun, uschenavant ch'ellas surpassan
 las tariffas da cumissiuns per edifizis dal chantun;
 
-k)
+i)
 
 expensas per metter il crap da fundament, per festas da ventschidas e d'avertura, per decoraziuns artisticas, per
 fotografias per la documentaziun da construcziun e per la publicaziun festiva e.u.v.;
 
+k)
+
+custs d'advocata u d'advocat e custs da dretgira;
+
 l)
-
-custs d'advocat e da dretgira;
-
-m)
 
 custs da finanziaziun.
 
 Art.
 
-18c 13
+16
 
-Custs d'indriz imputabels
+3. procedura da contribuziun
 
-Sco custs d'indriz imputabels valan:
+1 Suenter avair giuditgà las infurmaziuns da basa davart l'intent, davart il basegn, davart la tscherna dal lieu, davart il
 
+concept da gestiun, davart il program da spazi, davart la stimaziun dals custs, davart il plan da termins e davart la
+finanziaziun, relascha il departament las directivas ch'èn necessarias per cuntinuar cun l'elavuraziun dal project.
+2 Sin basa dal project ch'è vegnì elavurà tenor las directivas dal departament decida la regenza, sch'ina contribuziun
+
+chantunala è giustifitgada e quant gronda ch'ella duai esser.
+3 Preventivs e rendaquints da construcziun ston vegnir fatgs tenor la posiziun dals custs da construcziun dal CRB (centre
+
+suisse pour la rationalisation des bâtiments).
+
+4 Suenter la controlla dal rendaquint e suenter la collaudaziun vegn la contribuziun pajada da l'uffizi da sanadad.
+
+V.
+Art.
+
+Contribuziuns als servetschs renconuschids da la tgira ed assistenza a chasa
+17
+
+Premissas da la renconuschientscha
+
+In servetsch da la tgira ed assistenza a chasa vegn renconuschì sco servetsch cun dretg da survegnir contribuziuns,
+sch'el:
 a)
 
-ils custs da l'inventari fix e movibel ch'è necessari per il manaschi;
+posseda ina incarica da prestaziun d'ina vischnanca respectivamain d'ina corporaziun da vischnancas;
 
 b)
 
-ils custs posteriurs da las acquisiziuns cumplementaras e cumpensatoricas ch'èn necessarias per il manaschi.
+furnescha tut las prestaziuns cun dretg da survegnir contribuziuns en tut ses champ d'activitad.
+
+Art.
+
+18
+
+Dretg da survegnir prestaziuns
+
+1 Persunas che basegnan tgira u assistenza tenor l'artitgel 31d alinea 1 da la lescha èn:
+
+a)
+
+umans malsauns, disgraziads, reconvalescents, impedids, attempads e muribunds;
+
+b)
+
+dunnas avant e/u suenter la pagliola;
+
+c)
+
+confamigliaras e confamigliars che tgiran en il senn d'ina distgargia temporara.
+
+2 L'uffizi da sanadad po – sin dumonda motivada – deliberar il servetsch da sia obligaziun da prestaziun:
+
+a)
+
+en cas da terapias charas che pretendan l'utilisaziun d'apparats da la tecnica medicinala che ston vegnir
+survegliads permanentamain;
+
+b)
+
+en cas d'ina periclitaziun fisica u psichica cumprovada da las collavuraturas e dals collavuraturs u en cas ch'i n'è
+autramain betg supportabel da furnir la prestaziun.
 
 Art.
 
 19
 
-Procedura da permissiun
-1. basa
-fasa I
+Prestaziuns cun dretg da survegnir contribuziuns
 
-1 Suenter avair giuditgà la basa davart l'intent, il basegn, la tscherna dal lieu, il concept da gestiun, il program da spazi, la
+1 Prestaziuns da tgira tenor l'artitgel 31a alinea 2 litera a da la lescha 4 èn las prestaziuns che ston – tenor la legislaziun
 
-stimaziun dals custs, il plan da termin e la finanziaziun decida il departament sin fundament da la planisaziun chantunala
-da basa per las purschidas per la tgira ed assistenza da persunas attempadas davart la cuntinuaziun da l'elavuraziun dal
-project e relascha eventualmain las directivas necessarias per quai.
-2 Als custs da planisaziuns e concurrenzas avant l'approvaziun da la basa tenor la fasa I vegnan mo pajadas
+davart l'assicuranza da persunas malsaunas – vegnir surpigliadas da l'assicuranza obligatorica per la tgira da persunas
+malsaunas.
+2 Prestaziuns da tegnairchasa e prestaziuns d'assistenza tenor l'artitgel 31a alinea 2 litera b da la lescha èn:
 
-contribuziuns, sch'il departament ha approvà da dar l'incumbensa.
+a)
+
+sustegn tar il tegnairchasa u tegnairchasa fatg sez durant in tschert temp transitoric;
+
+b)
+
+agid tar l'assistenza dals uffants, sch'il genitur che tgira è incapabel d'exequir tala pervia da malsogna, pervia
+d'accident, pervia da pagliola u pervia da reconvalescenza;
+
+c)
+
+activaziun, instrucziun ed accumpagnament per concepir il mintgadi;
+
+d)
+
+mesiras per la promoziun da la sanadad e per la prevenziun.
+
+3 Il servetsch da pasts tenor l'artitgel 31a alinea 2 litera c da la lescha cumpiglia la furniziun da pasts a chasa.
+
 Art.
 
 20
 
-2. project preliminar
-fasa II
+Preventiv da temp
 
-Il project preliminar che vegn fatg sin fundament da la basa repassada sto vegnir preschentà a la regenza per
-l'approvaziun. La regenza decida da princip, sch'ina contribuziun chantunala è giustifitgada e quant auta ch'ella duai
-esser, e dat sche necessari directivas per la cuntinuaziun da l'elavuraziun.
+1 La dimensiun maximala da las prestaziuns cun dretg da survegnir contribuziuns cumpiglia:
+
+a)
+
+tar las prestaziuns da tgira: la dimensiun da las prestaziuns ch'èn renconuschidas da las assicuranzas da persunas
+malsaunas;
+
+b)
+
+tar las prestaziuns da tegnairchasa e tar las prestaziuns d'assistenza: 20 uras per emna;
+
+c)
+
+tar il servetsch da pasts: in past per di.
+
+2 La dimensiun da las prestaziuns cun dretg da survegnir contribuziuns tenor l'alinea 1 litera b po vegnir extendida da la
+
+direcziun da l'acziun durant maximalmain 60 dis:
+a)
+
+sin maximalmain 48 uras per emna per distgargiar confamigliaras e confamigliars che tgiran;
+
+b)
+
+sin maximalmain 168 uras per emna tar persunas, per las qualas i n'è betg pussaivel d'entrar en ina instituziun
+staziunara, sco er en cas da persunas grevamain malsaunas u en cas da persunas muribundas;
+
+c)
+
+sin maximalmain 168 uras per emna, sche la persuna – che fa il tegnairchasa en ina chasada cun uffants e cun
+giuvenils che ston vegnir sustegnids – è malsauna u ha in accident.
+
 Art.
 
 21
 
-3. project
-fasa III
+Scleriment dal basegn
 
-Suenter l'examinaziun dal project da construcziun repassà e da tut ils documents determinescha la regenza
-definitivamain la contribuziun maximala dal chantun e regla la modalitad da pajament.
+1 Il basegn sto vegnir sclerì avant l'emprima acziun tar la clienta respectivamain tar il client a chasa. I sto vegnir
+
+formulada en scrit ina incarica davart las prestaziuns che ston vegnir furnidas.
+2 Tar cas che pretendan in'acziun immediata, sto il basegn vegnir sclerì entaifer ils proxims 5 dis da lavur.
+3 Las prestaziuns che ston vegnir furnidas, ston vegnir adattadas regularmain al basegn.
+
 Art.
 
 22
 
-Posiziun dals custs da construcziun
+Fixaziun dals custs renconuschids
 
-Preventivs e rendaquints da construcziun ston vegnir fatgs tenor la posiziun dals custs da construcziun dal CRB (centre
-suisse pour la rationalisation des bâtiments). Ensemen cun il project definitiv tenor fasa III sto vegnir inoltrà in preventiv
-dals custs detaglià.
+1 Sco servetschs economics valan quels servetschs che han – tenor il quint da gestiun pli stretg – ils custs ils pli bass per
+
+ura imputabla e che han:
+a)
+
+ina permissiun da manaschi senza cundiziuns; e
+
+b)
+
+realisà l'onn che preceda l'onn, il qual è vegnì prendì il conclus, tut en tut almain 75 pertschient da tut las uras
+imputablas ch'èn vegnidas cumprovadas dals servetschs cun dretg da survegnir contribuziuns che han ina
+permissiun da manaschi senza cundiziuns.
+
+2 Per fixar ils custs ch'èn renconuschids per categoria da prestaziun e per unitad da prestaziun vegnan resguardadas las
+
+midadas dals custs e dals retgavs che vegnan chaschunads da la chareschia e da facturs exogens l'onn che preceda
+l'onn, il qual è vegnì prendì il conclus.
 Art.
 
 23
 
-Cussegliaziun, accumpagnament da project ed infurmaziun
+Contribuziuns da prestaziun documents che ston vegnir inoltrads
 
-1 Ils posts da servetsch cumpetents èn autorisads da collavurar cun vusch consultativa tar la planisaziun e tar la
-
-projectaziun e d'accumpagnar e da survegliar la realisaziun dal project.
-2 En cas da projects da construcziun pli gronds èn las instituziuns purtadras obligads durant la fasa da realisaziun
-
-d'infurmar regularmain il departament e l'uffizi chantunal da construcziun auta davart il stadi da las lavurs e dal progress
-da las lavurs da construcziun. Eveniments extraordinaris ston vegnir communitgads immediatamain ed alura confermads
-en scrit.
-Art.
-
-24 14
-
-Documents che ston vegnir inoltrads
-
-1 Per far valair las contribuziuns da construcziun chantunalas sto vegnir inoltrà al departament il rendaquint da
-
-construcziun suttascrit dal patrun da construcziun e da la direcziun da construcziun.
-2 ... 15
-
-Art.
-
-24a 16
-
-Lavurs ed acquisiziuns cun dretg da contribuziun
-
-1 Enchariments respectivamain reducziuns dals custs da construcziun na vegnan betg resguardadas tar il quint final.
-2 I vegnan mo subvenziunadas lavurs ed acquisiziuns approvadas e realisadas tenor las cundiziuns.
-
-Art.
-
-24b 17
-
-Pajament
-
-1 En cas che la construcziun è vegnida realisada en moda confurma al project ed en moda irreproschabla, vegn la
-
-contribuziun pajada tenor il credit fixà en il preventiv e tenor ils meds finanzials che stattan a disposiziun, e quai suenter
-la controlla dal rendaquint e suenter la collaudaziun tras il chantun.
-2 En cas da projects da construcziun pli gronds vegnan ils pajaments fatgs en ratas a norma dal progress da
-
-construcziun ed en il rom dals meds che stattan a disposiziun.
-V. Gestiun da las purschidas per la tgira ed assistenza staziunara da pazients stabels e da persunas
-attempadas
-
-Art.
-VI.
-Art.
-
-25 18
-Instituziuns per la psichiatria d'uffants e giuvenils 19
-26
-
-Rendaquint
-
-1 Per il rendaquint da las instituziuns per la psichiatria d'uffants e giuvenils valan ils artitgels 12, 14 e 15 confurm al senn.
-2 Midadas da construcziun sco er acquisiziuns cumplementaras e cumpensatoricas cun custs per object fin a 20 000
-
-francs ston vegnir adossadas al quint da manaschi.
-Art.
-
-26a 20
-
-Contribuziuns d'investiziun
-
-Per las contribuziuns d'investiziun a las instituziuns per la psichiatria d'uffants e giuvenils valan ils artitgels 17 fin 24b
-confurm al senn.
-Art.
-
-26b 21
-
-Contribuziuns da gestiun
-
-1 Dumondas per conceder contribuziuns chantunalas da gestiun ston vegnir inoltradas ensemen cun ils documents tenor
-
-las directivas a l'uffizi.
-2 Sin fundament dals rapports davart la controlla da las instituziuns cun dretg da contribuziun fixescha il departament las
-
-contribuziuns da gestiun.
-Art.
-
-26c 22
-
-Resultat da gestiun pli stretg
-
-Per eruir il resultat dal quint da manaschi pli stretg vegnan zavrads dal resultat total dal quint da manaschi ils suandants
-custs e retgavs:
+Servetschs che fan valair in dretg sin contribuziuns da prestaziun han:
 a)
 
-tar ils custs: amortisaziuns sin immobiglias, sin mobiglias e sin dabuns da pazients; tschains ipotecars, tschains
-d'emprest ed ulteriurs tschains da chapital; custs d'acquisiziun per l'inventari fix e movibel sco er per acquisiziuns
-cumplementaras e cumpensatoricas e per midadas da construcziun, sch'els surpassan 20 000 francs per object;
-custs da construcziun betg imputabels tenor l'artitgel 18b da questas disposiziuns executivas; perditas da
-manaschis accessorics; donaziuns, pajaments e retenziuns; augmentaziuns da fonds ed expensas
-sproporziunadas da tut gener;
+d'inoltrar las datas statisticas, il quint annual cun la contabilitad d'investiziun e la calculaziun dals custs tenor las
+directivas da l'uffizi da sanadad sco er ils ulteriurs documents che vegnan pretendids da l'uffizi da sanadad fin ils
+31 da mars da l'onn suandant;
 
 b)
 
-tar ils retgavs: tschains ipotecars, tschains d'emprest ed ulteriurs tschains da chapital; renditas da manaschis
-accessorics; subvenziuns, donaziuns e pajaments.
+d'annunziar – mintgamai entaifer 10 dis suenter la fin dal semester – il dumber da las unitads da prestaziun ch'els
+han furnì en las categorias da prestaziun che han in dretg da survegnir contribuziuns;
+
+c)
+
+d'inoltrar fin ils 31 da mars da l'onn suandant ils documents ch'èn necessaris per controllar las pretensiuns a la
+qualitad da structura da l'onn da contribuziun.
+
+Art.
+
+24
+
+2. pajament
+
+1 Sin basa da las unitads da prestaziun ch'èn vegnidas annunziadas per categoria da prestaziun e che han in dretg da
+
+survegnir contribuziuns, paja l'uffizi da sanadad contribuziuns da prestaziun provisoricas mintgamai fin la fin da schaner
+respectivamain fin la fin da fanadur.
+2 La determinaziun definitiva da las contribuziuns da prestaziun tras l'uffizi da sanadad vegn fatga suenter la controlla da
+
+las datas statisticas e da las datas da finanzas.
+3 L'artitgel 2 vala confurm al senn.
+
+Art.
+
+25
+
+3. rendaquint
+
+1 Per eruir il resultat dal quint da gestiun pli stretg ston vegnir zavrads ils suandants custs ed ils suandants retgavs:
+
+a)
+
+tar ils custs: tut ils custs per furnir prestaziuns che n'han nagin dretg da survegnir contribuziuns; donaziuns e
+pajaments; augmentaziuns da fonds; expensas sproporziunadas da tut gener;
+
+b)
+
+tar ils retgavs: tut ils retgavs da prestaziuns che n'han nagin dretg da survegnir contribuziuns; subvenziuns;
+donaziuns e pajaments.
+
+2 Retgavs che resultan da barats da persunas da tgira e d'assistenza sco er da prestaziuns d'assicuranza ston vegnir
+
+cudeschads sco retgavs che reduceschan ils custs.
+3 Investiziuns che han ina valur d'acquisiziun da passa 3 000 francs per object ston vegnir cudeschads en la contabilitad
+
+d'investiziun e ston vegnir amortisads en moda lineara durant la durada d'utilisaziun. La durada d'utilisaziun sa drizza
+tenor il manual da la federaziun svizra da spitex.
+4 La calculaziun dals custs sto vegnir fatga tenor il manual da la federaziun svizra da spitex.
+5 L'artitgel 9 alineas 1 e 2 vala confurm al senn.
+
+Art.
+
+26
+
+Engaschament da confamigliaras e da confamigliars che tgiran
+
+Confamigliaras e confamigliars che tgiran pon vegnir engaschads dals servetschs da la tgira ed assistenza a chasa,
+sche:
+a)
+
+ellas ed els preschentan in conferma d'avair absolvì cun success il curs da gidantras respectivamain da gidanters
+da tgira da la crusch cotschna svizra;
+
+b)
+
+l'acziun correspunda ad ina situaziun da lunga durada e l'engaschament è concepì per la durada d'almain dus
+mais;
+
+c)
+
+ellas ed els n'han betg anc cuntanschì la vegliadetgna da la AVS.
+
+VII.
+
+Contribuziuns als servetschs da la cussegliaziun per mammas e per babs
 
 Art.
 
 27
 
-Tariffas da salari
+Premissas da la renconuschientscha
 
-Ils salaris dal persunal duain esser adattads al nivel da salari dal lieu, na dastgan dentant betg surpassar las tariffas
-vertentas da l'ordinaziun chantunala dal persunal 23 .
+L'artitgel 17 vala confurm al senn.
 Art.
 
 28
 
-Pajament da las contribuziuns da gestiun
+Purschida da prestaziuns da servetsch
 
-1 Ils pajaments succedan tras il departament suenter avair examinà il quint annual.
-2 I pon vegnir pajads pajaments anticipads fin maximalmain 70 pertschient dal deficit da l'onn precedent.
-
-VII.
-
-Purschidas per la tgira ed assistenza a chasa sco er da la cussegliaziun per mammas e babs 24
-
-Art.
-
-28a 25
-
-Premissas da la renconuschientscha
-
-1 In'organisaziun da la tgira ed assistenza a chasa activa en il chantun vegn renconuschida sco organisaziun cun dretg
-
-da contribuziun, sch'ella:
+La cussegliaziun per la tgira ed assistenza da poppins e d'uffants pitschens ha da cuntegnair almain las suandantas
+purschidas:
 a)
 
-ademplescha incumbensas da la tgira ed assistenza a chasa en ina regiun, en la quala n'è betg gia activa
-in'organisaziun existenta cun la medema finamira e cun ina purschida suffizienta;
+in'emprima cussegliaziun che vegn fatga a chasa;
 
 b)
 
-ademplescha l'incarica generala chantunala da prestaziuns;
+ina cussegliaziun per mais en in post da cussegliaziun da la regiun u sco visita a chasa;
 
 c)
 
-coordinescha tut las acziuns sur ina centrala operativa regiunala ch'è cumpetenta per tut ils servetschs.
+cussegliaziun per telefon a tschintg lavurdis per emna durant mintgamai in'ura.
 
-2 In'organisaziun da la cussegliaziun per mammas e babs activa en il chantun vegn renconuschida sco organisaziun cun
-
-dretg da contribuziun, sche:
-a)
-
-ella ademplescha incumbensas da la cussegliaziun per mammas e babs en ina regiun, en la quala n'è betg gia
-activa in'organisaziun existenta cun la medema finamira e cun ina purschida suffizienta;
-
-b)
-
-la direcziun dal post da cussegliaziun posseda – ultra da la scolaziun da tgirunza diplomada/da tgirunz diplomà –
-ina scolaziun supplementara en il sectur spezial da la cussegliaziun per mammas;
-
-c)
-
-ademplescha l'incarica generala chantunala da prestaziuns.
-
-Art.
-
-28b 26
-
-Procedura da renconuschientscha
-
-1 La dumonda da renconuscher il dretg da contribuziun sto vegnir inoltrada a l'uffizi da sanadad avant il cumenzament da
-
-l'activitad. Cas cuntrari na vegnan pajadas naginas contribuziuns per l'onn da gestiun current.
-2 Da la dumonda ston resultar spezialmain l'intent, il basegn, la zona d'acziun sco er la scolaziun dal persunal.
-
-Organisaziuns da la tgira ed assistenza a chasa han ultra da quai da cumprovar l'access ad ina centrala operativa
-regiunala u locala.
-3 A la dumonda sto vegnir agiuntada la cunvegna individuala da prestaziun cun la vischnanca respectivamain cun la
-
-corporaziun da vischnancas.
-Art.
-
-28c 27
-
-Contribuziuns da gestiun
-
-1 Per eruir las contribuziuns annualas da gestiun valan confurm al senn ils artitgels 13a, 16, 26b, 26c, 27 e 28.
-2 Per eruir il resultat da gestiun pli stretg vegnan las contribuziuns federalas quintadas sco retgavs. Quai vala er per il
-
-cas ch'ina organisaziun renunzia a las contribuziuns federalas.
-Art.
-
-28d 28
-
-Contribuziuns d'indriz
-
-1 Contribuziuns d'indriz vegnan mo concedidas ad investiziuns ch'èn necessarias per il manaschi. Per eruir las
-
-contribuziuns d'indriz valan ils artitgels 18c e 24 confurm al senn.
-2 Ils custs per indrizs ch'èn necessaris per il manaschi fin a 20 000 francs per object pon vegnir adossads al quint da
-
-gestiun.
-Art.
-
-28e 29
-
-Rendaquint
-
-Per il rendaquint valan ils artitgels 12, 14 e 15 confurm al senn.
 Art.
 
 29
 
-Disposiziuns transitoricas
-1. graduaziun da las contribuziuns d'investiziun retratgas
+Contribuziuns
+1. documents che ston vegnir inoltrads
 
-Per calcular las contribuziuns d'investiziun retratgas vegnan valitadas las contribuziuns d'investiziun ch'il chantun ha pajà
-als ospitals sco suonda:
-onn da contribuziun
+Fin ils 31 da mars da l'onn suandant han servetschs che fan valair in dretg da survegnir contribuziuns:
+a)
 
-valitaziun
+d'inoltrar las datas statisticas ed il quint annual tenor las directivas da l'uffizi da sanadad sco er ils ulteriurs
+documents che vegnan pretendids da l'uffizi da sanadad;
 
-1990-1994
+b)
 
-25 pertschient
+d'annunziar il dumber d'uffants en l'emprim onn da lur vita che han vivì ils 31 da december da l'onn precedent en il
+territori d'activitad dal servetsch, e quai agiuntond las confermas da las vischnancas;
 
-1995-1999
+c)
 
-50 pertschient
-
-2000-2004
-
-75 pertschient
+d'inoltrar ils documents ch'èn necessaris per controllar che las pretensiuns a la qualitad da structura da l'onn da
+contribuziun sajan ademplidas.
 
 Art.
 
 30
 
-2. gulivaziun cun contribuziuns d'investiziun tenor la clav da repartiziun
+2. pajament
 
-1 Las summas da las contribuziuns d'investiziun retratgas valitadas als singuls ospitals vegnan dumbradas ensemen e
+1 Sin basa dals uffants annunziads tenor l'artitgel 30 alinea 1 litera b 5 paja l'uffizi da sanadad contribuziuns provisoricas
 
-repartidas tenor la clav da repartiziun per contribuziuns d'investiziun che vala per l'onn 2005. Da las contribuziuns ch'èn
-vegnidas calculadas uschia vegnan deducidas las contribuziuns d'investiziun retratgas valitadas.
-2 La differenza vegn gulivada linearmain en ils diesch onns che suondan l'entrada en vigur da questas disposiziuns
+mintgamai fin la fin da fanadur.
+2 L'artitgel 24 alineas 2 e 3 vala confurm al senn.
 
-executivas cun la imputar a las contribuziuns d'investiziun calculadas tenor la clav da repartiziun.
 Art.
 
 31
 
-3. contribuziuns d'investiziun garantidas
+3. qualitad da la structura
 
-Il pajament da las contribuziuns d'investiziun garantidas als ospitals tenor il dretg vertent succeda senza controlla dal
-rendaquint.
+Ils servetschs da la tgira ed assistenza a chasa han d'ademplir las suandantas pretensiuns a la qualitad da la structura:
+a)
+
+las collavuraturas ed ils collavuraturs han da posseder in diplom ch'è renconuschì en tut la Svizra sco tgirunza
+respectivamain sco tgirunz u ina scolaziun equivalenta sco er ina furmaziun supplementara en cussegliaziun.
+Questa furmaziun supplementara sto esser renconuschida da l'uffizi da sanadad;
+
+b)
+
+almain 80 pertschient dals geniturs respectivamain d'autras persunas da referiment dals uffants en l'emprim onn da
+lur vita che vivan en il territori, nua ch'ils servetschs èn activs, ston vegnir cussegliads en furma d'ina visita a
+chasa u en il post da cussegliaziun;
+
+c)
+
+per onn ston vegnir organisads almain dus curs da furmaziun per geniturs davart ils temas da la promoziun da la
+sanadad e da la prevenziun da poppins e d'uffants pitschens.
+
 VIII.
 
-Disposiziuns finalas 30
+Disposiziuns finalas
 
 Art.
 
 32
 
-Aboliziun dal dretg vertent, entrada en vigur
+Disposiziuns transitoricas
+1. ospitals
+a) graduaziun da las contribuziuns d'investiziun retratgas
 
-1 Questas disposiziuns executivas remplazzan quellas dals 10 da december 1979 31 .
+Per calcular las contribuziuns d'investiziun retratgas vegnan valitadas las contribuziuns d'investiziun ch'il chantun ha pajà
 
-2 Ellas entran en vigur ensemen cun la revisiun parziala da la lescha per promover la tgira da persunas malsaunas dals
+als ospitals sco suonda:
+onn da contribuziun
 
-26 d'avust 2004 32 .
-3
+valitaziun
 
-33 Las disposiziuns executivas per renconuscher organisaziuns da la tgira ed assistenza a chasa sco er da la
+1990–1994
 
-cussegliaziun per mammas e babs dals 23 da december 1997 34 vegnan abolidas.
+25 pertschient
+
+1995–1999
+
+50 pertschient
+
+2000–2004
+
+75 pertschient
+
+Art.
+
+33
+
+b) gulivaziun cun contribuziuns d'investiziun tenor la clav da repartiziun
+
+1 Las summas da las contribuziuns d'investiziun retratgas valitadas ch'èn vegnidas pajadas als singuls ospitals vegnan
+
+dumbradas ensemen e repartidas tenor la clav da repartiziun per contribuziuns d'investiziun che vala per l'onn 2005. Da
+las contribuziuns ch'èn vegnidas calculadas uschia vegnan deducidas las contribuziuns d'investiziun retratgas valitadas.
+2 La differenza vegn gulivada linearmain en ils diesch onns che suondan l'entrada en vigur da questa ordinaziun cun
+
+l'imputar a las contribuziuns d'investiziun ch'èn vegnidas calculadas tenor la clav da repartiziun.
+Art.
+
+34
+
+c) contribuziuns d'investiziun garantidas
+
+Las contribuziuns d'investiziun garantidas tenor il dretg vertent vegnan pajadas senza controlla dal rendaquint.
+Art.
+
+35
+
+2. chasas da persunas attempadas e da tgira sco er gruppas da tgira
+
+Rendaquints parzials da projects da construcziun vegnan renconuschids sco rendaquints tenor l'artitgel 49c da la
+lescha 6 .
+Art.
+
+36
+
+Entrada en vigur, aboliziun dal dretg vertent
+
+1 Questa ordinaziun entra en vigur ensemen cun la revisiun parziala da la lescha da sanadad dals 13 da zercladur
+
+2007 7 .
+2 Per quest termin vegnan abolids:
+
+a)
+
+l'ordinaziun tar la lescha per promover la tgira da persunas malsaunas dals 14 da december 2004 8 ;
+
+b)
+
+il reglament da tariffas per organisaziuns da la tgira e da l'assistenza a chasa dals 26 da settember 1994 9 ;
+
+c)
+
+il reglament per il barat da persunas da tgira ed assistenza e per l'engaschament d'organisaziuns surregiunalas
+dals 7 da fanadur 1998 10 ;
+
+d)
+
+il reglament per distgargiar ed engaschar confamigliaras e confamigliars che tgiran dals 7 da fanadur 1998 11 .
+
 annotaziun finala
 1
 
-versiun tenor CR dals 13 da december 2005; entra en vigur il 1. da schaner 2006
+DG 506.000
 
 2
 
@@ -771,16 +832,15 @@ DG 506.000
 
 3
 
-la OECG dals 30 da matg 1979 (DG 506.050) è vegnida abolida cun CCG dals 29 d'avust 2005; entrada en vigur il 1. da
-schaner 2006
+CS 832.104
 
 4
 
-versiun tenor CR dals 13 da december 2005; entra en vigur il 1. da schaner 2006
+DG 506.000
 
 5
 
-versiun tenor CR dals 13 da december 2005; entra en vigur il 1. da schaner 2006
+recte: artitgel 29 litera b
 
 6
 
@@ -788,112 +848,20 @@ DG 506.000
 
 7
 
-DG 506.000
+1. da schaner 2008
 
 8
 
-versiun tenor CR dals 13 da december 2005; entra en vigur il 1. da schaner 2006
+CUL 2004, FUC 2004_4396; DG 506.060
 
 9
 
-versiun ed integraziun da l'al. 2 tenor CR dals 13 da december 2005; entra en vigur il 1. da schaner 2006
+CUL 1994, 3109 e midadas tenor il register da la CUL; DG 506.095
 
 10
 
-versiun tenor CR dals 13 da december 2005; entra en vigur il 1. da schaner 2006
+CUL 1998, 4125; DG 506.100
 
 11
 
-integraziun tenor CR dals 13 da december 2005; entra en vigur il 1. da schaner 2006
-
-12
-
-integraziun tenor CR dals 13 da december 2005; entra en vigur il 1. da schaner 2006
-
-13
-
-integraziun tenor CR dals 13 da december 2005; entra en vigur il 1. da schaner 2006
-
-14
-
-versiun tenor CR dals 13 da december 2005; entra en vigur il 1. da schaner 2006
-
-15
-
-abolì tenor CR dals 13 da december 2005; entra en vigur il 1. da schaner 2006
-
-16
-
-integraziun tenor CR dals 13 da december 2005; entra en vigur il 1. da schaner 2006
-
-17
-
-integraziun tenor CR dals 13 da december 2005; entra en vigur il 1. da schaner 2006
-
-18
-
-abolì tenor CR dals 13 da december 2005; entra en vigur il 1. da schaner 2006
-
-19
-
-versiun tenor CR dals 13 da december 2005; entra en vigur il 1. da schaner 2006
-
-20
-
-integraziun tenor CR dals 13 da december 2005; entra en vigur il 1. da schaner 2006
-
-21
-
-integraziun tenor CR dals 13 da december 2005; entra en vigur il 1. da schaner 2006
-
-22
-
-integraziun tenor CR dals 13 da december 2005; entra en vigur il 1. da schaner 2006
-
-23
-
-DG 170.400
-
-24
-
-versiun tenor CR dals 13 da december 2005; entra en vigur il 1. da schaner 2006
-
-25
-
-integraziun tenor CR dals 13 da december 2005; entra en vigur il 1. da schaner 2006
-
-26
-
-integraziun tenor CR dals 13 da december 2005; entra en vigur il 1. da schaner 2006
-
-27
-
-integraziun tenor CR dals 13 da december 2005; entra en vigur il 1. da schaner 2006
-
-28
-
-integraziun tenor CR dals 13 da december 2005; entra en vigur il 1. da schaner 2006
-
-29
-
-integraziun tenor CR dals 13 da december 2005; entra en vigur il 1. da schaner 2006
-
-30
-
-integraziun tenor CR dals 13 da december 2005; entra en vigur il 1. da schaner 2006
-
-31
-
-CUL 1979, 573 e midadas tenor il register da la CUL
-
-32
-
-il 1. da schaner 2005
-
-33
-
-integraziun tenor CR dals 13 da december 2005; entra en vigur il 1. da schaner 2006
-
-34
-
-CUL 1997, 4010, CUL 2002, FUC 3953 e CUL 2004, FUC 4404
+CUL 1998, 4130; DG 506.110
