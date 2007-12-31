@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "164.340"
 title: "Verordnung über die Ausrichtung von Unterhaltszulagen an die Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/11691/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/11692/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3005"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ Zulage jeweils für den vollen Monat ausgerichtet.
 publiziert am 24. 3. 2001).
 
 1
-1. 5. 2007 76
+1. 1. 2008 78
 
 164.340
 
@@ -121,7 +121,7 @@ wirksam.
 Verordnung betreffend die Ausrichtung von Kinderzulagen an die Mitarbeiter des Kantons Basel-Stadt vom 8. März 1971 aufgehoben.
 
 3
-1. 5. 2007 76
+1. 1. 2008 78
 
 164.340
 
@@ -150,7 +150,7 @@ bei drei Kinderzulagen . . . . . . . . . . . . . . . . .
 Unterhaltszulage
 bei vier und mehr Kinderzulagen . . . . . . . .
 
-CHF 544.75 CHF 6'537
+CHF 554.50 CHF 6'654
 
 Einkommenlimite
 (gemäss § 9 VO)
@@ -163,11 +163,11 @@ CHF 20'400
 
 4
 
-CHF 395.50 CHF 4'746
-CHF 483.50 CHF 5'802
-CHF 517.50 CHF 6'210
+CHF 402.50 CHF 4'830
+CHF 492.25 CHF 5'907
+CHF 526.75 CHF 6'321
 
 Anhang in der Fassung des RRB vom 13. 11. 2001 (wirksam seit 1. 1. 2002) und
 geändert (betr. Kinderzulage) durch RRB vom 21. 11. 2006 (wirksam seit 1. 1.
-2007) sowie (betr. Unterhaltszulage) durch RRB vom 19. 12. 2006 (wirksam
-seit 1. 1. 2007).
+2007) sowie (betr. Unterhaltszulage) durch RRB vom 8. 1. 2008 (wirksam seit
+1. 1. 2008; publiziert am 12. 1. 2008).
