@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "917.1"
 title: "Gesetz über die Bodenverbesserungen"
 lang: "de"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/27299/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/27301/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5893"
 format: "pdf"
 ---
@@ -54,7 +54,6 @@ dieses Gesetzes, nach dem Raumplanungs- und Baugesetz.
 
 Art. 2
 Begriff der Bodenverbesserungen
-1
 Als Bodenverbesserungen gelten Massnahmen und Werke,
 einschliesslich der landwirtschaftlichen Hochbauten, die zum Zweck
 haben, die rationelle Nutzung des Bodens zu sichern, seine
@@ -63,6 +62,8 @@ erleichtern und ihn vor Verwüstungen oder Zerstörungen durch
 Naturereignisse zu schützen.
 2 Im Bestreitungsfalle entscheidet der Staatsrat, ob es sich um eine
 Bodenverbesserung handelt.
+1
+
 Art. 3
 
 Zuständigkeit
@@ -73,8 +74,11 @@ b) erlässt das Ausführungsreglement;
 c) …
 d) übt die andern ihm durch dieses Gesetz zugewiesenen Befugnisse aus.
 Art. 4
+
 2. Direktion
+
 1 Die für die Bodenverbesserungen zuständige Direktion 1) (die Direktion)
+
 übt die ihr durch dieses Gesetz oder durch das Ausführungsreglement
 übertragenen Befugnisse und alle übrigen Kompetenzen aus, die nicht
 ausdrücklich einer andern Behörde zugewiesen wurden.
@@ -114,10 +118,9 @@ Landwirtschaft und Sachverständige
 1 Artikel 12 des Landwirtschaftsgesetzes vom 3. Oktober 2006 ist für
 umfangreiche Gesuche um Bodenverbesserungsbeiträge anwendbar.
 2 Der Staatsrat kann Sachverständige beiziehen.
-
 Art. 7
 Technische Leitung des Unternehmens
-1 Die technische Leitung wird einem Ingenieur übertragen, der Inhaber
+Die technische Leitung wird einem Ingenieur übertragen, der Inhaber
 eines Diploms einer Eidgenössischen Technischen Hochschule oder einer
 Höheren Technischen Schule ist oder eine gleichwertige Ausbildung
 abgeschlossen hat. Für geringfügige Unternehmen kann das zuständige
@@ -128,6 +131,8 @@ Baugesetzes anwendbar.
 Privatrecht aus.
 4 Er führt die ihm übertragenen Arbeiten gemäss den Weisungen der
 zuständigen Ämter aus.
+1
+
 Art. 8
 Rechtsform des Unternehmens
 Die Bodenverbesserungen können ausgeführt werden durch:
@@ -170,27 +175,37 @@ anordnen.
 Wenn nötig entscheidet der Staatsrat über deren Organisation.
 Art. 11
 Abgrenzung des Unternehmens
-1 Das Bodenverbesserungsunternehmen soll sich in der Regel auf ein
+Das Bodenverbesserungsunternehmen soll sich in der Regel auf ein
 natürlich abgegrenztes Gebiet oder auf eine wirtschaftliche Einheit
 erstrecken.
 2 Bezieht sich das Unternehmen nur auf ein beschränktes Gebiet oder auf
 eine einzige Bodenverbesserungsart, so darf es die spätere Verwirklichung
 eines Gesamtplanes nicht beeinträchtigen.
+1
+
 Art. 12
+
 Interkantonale Unternehmen
+
 1 Erstreckt sich ein Unternehmen über das Kantonsgebiet hinaus, so strebt
+
 der Staatsrat eine Einigung mit dem Nachbarkanton an.
-2 Bei Bodenverbesserungsunternehmen eines Nachbarkantons, die sich
+Bei Bodenverbesserungsunternehmen eines Nachbarkantons, die sich
 auch auf Teile des freiburgischen Kantonsgebietes erstrecken, kann der
 Staatsrat die volle oder die teilweise Anwendbarkeit der Gesetzgebung
 dieses Kantons beschliessen.
+
+2
+
 Art. 13
 Anschluss an ein anderes Unternehmen
-1 Die Direktion beschliesst, nach Anhören der übrigen betroffenen
+Die Direktion beschliesst, nach Anhören der übrigen betroffenen
 Direktionen, den Anschluss eines Bodenverbesserungsunternehmens an ein
 anderes Unternehmen gleicher Art.
 2 Sie entscheidet über eine allfällige Entschädigung und setzt deren Betrag
 fest.
+1
+
 4
 
 Bodenverbesserungen – G
@@ -223,16 +238,21 @@ Auflage sowie das Einspracheverfahren. Sie gibt ferner an, wo die
 Auflageakten zur Einsichtnahme aufliegen.
 Art. 17
 Beschränkte Auflage
-1 Projekte von geringer Bedeutung, die nur eine beschränkte Anzahl
+Projekte von geringer Bedeutung, die nur eine beschränkte Anzahl
 Personen betreffen, werden während 30 Tagen nur bei diesen Personen
 aufgelegt, sofern die Spezialgesetzgebung nicht eine öffentliche Auflage
 vorschreibt.
 2 Die Auflage wird durch eingeschriebenen Brief bekanntgemacht. Darin
 wird der Gegenstand und die Dauer der Auflage sowie das
 Einspracheverfahren bezeichnet.
+1
+
 Art. 18
+
 Änderung des Projektes nach der Auflage
+
 1 Nach der Auflage kann der Bauherr sein Projekt ändern oder auf dessen
+
 Ausführung ganz oder teilweise verzichten, wenn neue Tatsachen dies
 rechtfertigen.
 2 Eine solche Änderung oder ein solcher Verzicht erfordert jedoch eine
@@ -263,7 +283,7 @@ Raumplanungsund
 Baugesetzgebung
 erforderlich.
 Art. 18b b) Genehmigungsverfahren
-Die Direktion entscheidet über die Beschwerden gegen einen
+1 Die Direktion entscheidet über die Beschwerden gegen einen
 Einspracheentscheid (Art. 209 Abs. 3); sie entscheidet über die
 Genehmigung des Projekts.
 2 Sie wägt die Interessen unter Berücksichtigung aller Vorschriften des
@@ -271,11 +291,12 @@ Bundesrechts und des kantonalen Rechts ab, denen das Projekt untersteht.
 3 Die während des Verfahrens getroffenen Vorentscheide werden den
 Beteiligten gleichzeitig mit dem Entscheid der Direktion über die
 Genehmigung des Projekts eröffnet.
-1
-
 Art. 19
+
 Befreiung von Abgaben und Gebühren
+
 1 Handänderungen von Grundstücken, die sich durch die Operationen der
+
 Bodenverbesserungen ergeben und durch das zuständige Amt visiert
 wurden, sind von Handänderungsabgaben und -gebühren befreit.
 2 Übertragungen von Grundpfandrechten, die sich durch die Operationen
@@ -286,10 +307,11 @@ angeordneten gesetzlichen Grundpfandrechte.
 ergeben, sind von sämtlichen Gebühren befreit.
 Art. 20
 Forschung und Ausbildung
-1 Der Staat fördert die Forschung auf dem Gebiet der Kultur- und
+Der Staat fördert die Forschung auf dem Gebiet der Kultur- und
 Forsttechnik, der Bodennutzung und der Ausbildung von Fachleuten.
 2 Zu diesem Zweck kann er die Tätigkeit natürlicher und juristischer
 Personen unterstützen, indem er insbesondere Beiträge gewährt.
+1
 
 6
 
@@ -310,15 +332,17 @@ ersuchen um die Mitwirkung der öffentlichen Hand.
 Konsultativkommission und von Sachverständigen.
 Art. 22
 Vorarbeiten
-1 Ist die Mitwirkung der öffentlichen Hand gesichert, so lassen die
+Ist die Mitwirkung der öffentlichen Hand gesichert, so lassen die
 Initianten im Einvernehmen mit dem zuständigen Amt ein Vorprojekt
 erstellen, das namentlich die Liste der vorgesehenen Operationen, die
 Kostenschätzung, den vorgeschlagenen Perimeter und die vorgesehenen
 Unterperimeter umfasst.
 2 Das Vorprojekt ist der Direktion zur Genehmigung zu unterbreiten.
+1
+
 Art. 23
 Vernehmlassungsverfahren
-1 Wurde die Genehmigung erteilt, so berufen die Initianten eine
+Wurde die Genehmigung erteilt, so berufen die Initianten eine
 Konsultativversammlung der Eigentümer der zu verbessernden
 Grundstücke ein und informieren unter Mitwirkung der interessierten
 Ämter über die vorgesehenen Arbeiten und deren Finanzierung.
@@ -329,6 +353,7 @@ mindestens 30 Tagen zur Einsichtnahme hinterlegt wurde.
 3 Während dieser Zeitspanne können bei der Gemeindeschreiberei oder
 beim Oberamt schriftliche Bemerkungen zuhanden der Initianten hinterlegt
 werden.
+1
 
 7
 
@@ -371,8 +396,11 @@ mehr als zwei Vollmachten haben.
 1
 
 Art. 28
+
 4. Gründungs- und Ausführungsbeschluss
+
 1 Die Versammlung entscheidet über die Körperschaftsgründung und über
+
 die Ausführung des Projekts mit der Mehrheit der Eigentümer oder der
 Bodenflächen.
 2 Die Ausführung des Projekts kann auch an einer späteren
@@ -389,10 +417,12 @@ Bodenverbesserungen – G
 Die Stimmen der Grundeigentümer, die an der Versammlung nicht
 teilnehmen oder nicht stimmen oder leer stimmen, sowie die ungültigen
 Stimmen werden zu den befürwortenden Stimmen gezählt.
-
 Art. 29
+
 5. Übrige Befugnisse
+
 1 Im Übrigen stehen der Versammlung folgende Befugnisse zu:
+
 a) sie beschliesst die Körperschaftsstatuten;
 b) sie wählt den Präsidenten, die übrigen Mitglieder des Vorstandes, die
 Rechnungsrevisoren und ihre Stellvertreter;
@@ -412,7 +442,7 @@ Die Statuten und ihre Änderungen sind dem Staatsrat zur Genehmigung zu
 unterbreiten.
 Art. 31
 Wirkungen der Genehmigung
-1 Die Genehmigung der Statuten durch den Staatsrat verleiht der
+Die Genehmigung der Statuten durch den Staatsrat verleiht der
 Körperschaft die öffentlich-rechtliche Rechtspersönlichkeit.
 2 Mit der Genehmigung erlangt das Unternehmen verbindlichen Charakter
 für die Inhaber dinglicher oder persönlicher Rechte an den im
@@ -421,6 +451,8 @@ Gründungsperimeter befindlichen Grundstücken.
 Pflichten des früheren Eigentümers ein. Die notarielle Urkunde muss die
 Bestätigung enthalten, dass der Erwerber von der Körperschaft über den
 Stand seiner Rechte und Pflichten unterrichtet worden ist.
+1
+
 Art. 32
 
 Anmerkung
@@ -442,8 +474,11 @@ Eidgenössischen Grundbuches angemerkt wird.
 einen Plan des Gründungsperimeters vor.
 C. Organisation der Körperschaft
 Art. 33
+
 Statuten
+
 1 Die Statuten bestimmen:
+
 a) den Zweck und den Sitz der Körperschaft;
 b) die
 Mandatsdauer
@@ -490,9 +525,12 @@ anwendbar.
 2 Unter Vorbehalt von Artikel 28 entscheidet die Generalversammlung
 gemäss Artikel 29 Abs. 2.
 Art. 37
+
 2. Befugnisse
+
 1 Die Generalversammlung bildet das oberste Organ der Körperschaft.
 2 Unter Vorbehalt der Artikel 28 Abs. 2 und 29 Abs. 3 hat sie namentlich
+
 folgende Befugnisse:
 a) sie beschliesst die Statutenänderung;
 b) sie wählt den Präsidenten, die übrigen Vorstandsmitglieder, die
@@ -502,15 +540,18 @@ c) sie setzt die Kostenvorschüsse und die Zahlungsbedingungen fest;
 d) sie entscheidet über die bedeutenden Projektänderungen;
 e) sie entscheidet über die Schaffung von Unterperimetern;
 f) sie entscheidet über die Auflösung der Körperschaft.
+
 Art. 38
 3. Einberufung
-1 Bis zur Schlussabrechnung versammelt sich die Generalversammlung
+Bis zur Schlussabrechnung versammelt sich die Generalversammlung
 alljährlich und ausserdem auf Einberufung durch den Vorstand hin oder
 auf schriftliches und begründetes Gesuch eines Fünftels der
 Körperschaftsmitglieder.
 2 Die Einladung, auf der die Traktandenliste aufgeführt ist, wird
 mindestens zwanzig Tage vor der Generalversammlung jedem
 Körperschaftsmitglied persönlich zugestellt.
+1
+
 Art. 39
 
 Vorstand
@@ -530,10 +571,12 @@ Bodenverbesserungen – G
 
 Im Bedarfsfall regeln die Statuten die Vertretung der Gemeinden im
 Vorstand.
-
 Art. 40
+
 2. Befugnisse
+
 1 Der Vorstand hat folgende Befugnisse:
+
 a) er leitet das Unternehmen unter Aufsicht des zuständigen Amtes;
 b) er führt die Auflagen durch;
 c) er ordnet die Ausführung der Arbeiten an und überwacht diese in
@@ -582,12 +625,17 @@ Sachverständige beiziehen. Der Artikel 54 Abs. 4 bleibt vorbehalten.
 Bestätigung durch die Direktion.
 Art. 44
 2. Befugnisse
-1 Die Kommission übt alle Befugnisse aus, die ihr das Gesetz, das
+Die Kommission übt alle Befugnisse aus, die ihr das Gesetz, das
 Ausführungsreglement und die Statuten übertragen.
 2 Die Körperschaft kann sie mit anderen Aufgaben betrauen.
+1
+
 Art. 45
+
 Aufsichtsmassnahmen
+
 1 Kommen die Mitglieder der Organe, der Sekretär, der Kassier oder die
+
 technische Leitung ihren Aufgaben fahrlässig oder vorsätzlich nicht nach,
 so ergreift die Körperschaft oder, wenn ein entsprechender
 Körperschaftsbeschluss fehlt, der Staatsrat die erforderlichen Massnahmen.
@@ -636,13 +684,15 @@ anordnen.
 
 Art. 50
 Obligatorischer Perimeter
-1 Ordnet der Staatsrat gestützt auf Artikel 10 dieses Gesetzes eine
+Ordnet der Staatsrat gestützt auf Artikel 10 dieses Gesetzes eine
 Landumlegung oder eine andere Bodenverbesserung an, so bestimmt die
 Direktion den Perimeter und seine allfälligen Änderungen.
 2 Der Perimeter kann ebenfalls durch die Direktion erweitert werden, wenn
 die von der Erweiterung betroffenen Eigentümer dies gemäss Artikel 28
 beschlossen haben. Die Direktion veröffentlicht ihren Entscheid im
 Amtsblatt.
+1
+
 Art. 51
 Katasteranpassung
 Befindet sich nur ein Teil eines Grundstückes innerhalb des endgültigen
@@ -677,7 +727,7 @@ aufgelegt.
 
 Art. 54
 2. Ausführung der Operationen
-1 Die Bodenverbesserungsoperationen, die nur einen Unterperimeter
+Die Bodenverbesserungsoperationen, die nur einen Unterperimeter
 betreffen, werden durch die Körperschaftsmitglieder beschlossen, deren
 Grundstücke sich in diesem Unterperimeter befinden.
 2 Die Versammlung dieser Mitglieder kann im Bedarfsfall eine
@@ -691,6 +741,8 @@ Vorbehalt der Bestätigung durch die Generalversammlung.
 Schätzungskommission im Einvernehmen mit dem Amt für Wald, Wild
 und Fischerei wenigstens einen forstwirtschaftlichen Sachverständigen bei,
 sofern nicht nach Absatz 2 vorgegangen wurde.
+1
+
 E. Rechte und Pflichten der Nachbarn
 Art. 55
 Notwendige Arbeiten
@@ -739,8 +791,11 @@ Amt bedarf.
 durchgeführt und die Einsprachen und Beschwerden erledigt sind und das
 zuständige Amt seine Ermächtigung dazu erteilt hat.
 Art. 61
+
 Werkabnahme
+
 1 Sobald die Arbeiten beendet sind, nimmt der Vorstand in Gegenwart des
+
 Unternehmers, des Projektverfassers, der Vertreter des Staates und,
 gegebenenfalls, der Vertreter der Gemeinde, deren Interessen davon
 betroffen sind, das Werk ab.
@@ -749,8 +804,9 @@ Arbeiten.
 G. Verteilung und Bezahlung der Kosten
 Art. 62
 Anzahlungen
-1 Sobald die Körperschaft gegründet ist, kann die Generalversammlung
+Sobald die Körperschaft gegründet ist, kann die Generalversammlung
 den Mitgliedern eine jährliche Überweisung von Anzahlungen
+1
 
 16
 
@@ -774,7 +830,6 @@ erzielten Vorteile an den Ausführungskosten, wobei von diesen die
 öffentlichen Beiträge und die Beteiligungen Dritter abzuziehen sind.
 2 Der Kostenverteiler wird von der Schätzungskommission erstellt, die
 wenn nötig verlangen kann, dass die Steuerwerte vorgelegt werden.
-
 Art. 64
 2. Schlussabrechnung
 Nach Erledigung der Einsprachen und Beschwerden gegen den
@@ -783,7 +838,7 @@ unter Angabe der Einsprachefrist jedem Körperschaftsmitglied persönlich
 mit eingeschriebenem Brief zugestellt.
 Art. 65
 3. Anzeige zuhanden der Pfandgläubiger
-1 Schuldet die Körperschaft Ausgleichszahlungen, so werden die
+Schuldet die Körperschaft Ausgleichszahlungen, so werden die
 Pfandgläubiger mit einer Bekanntmachung im Amtsblatt davon
 unterrichtet, dass die Schlussabrechnung erstellt ist und bei der
 Körperschaft eingesehen werden kann.
@@ -791,6 +846,8 @@ Körperschaft eingesehen werden kann.
 sechzig Tagen, um ihre Rechte beim ordentlichen Richter geltend zu
 machen und um die Körperschaft über ihre unternommenen Schritte zu
 unterrichten.
+1
+
 Art. 66
 4. Endgültiger Einzug
 1 Die in der Schlussabrechnung festgehaltenen Beiträge sind in Jahresraten
@@ -809,10 +866,12 @@ Bodenverbesserungen – G
 Der allfällige durch die vorgeschriebenen Anzahlungen entstandene
 Überschuss wird innerhalb der von der Generalversammlung bestimmten
 Frist an die Berechtigten zurückerstattet.
-
 Art. 67
+
 5. Gesetzliches Grundpfandrecht
+
 1 Die in der Schlussabrechnung festgehaltenen Beiträge sind durch ein im
+
 Grundbuch eingetragenes gesetzliches Grundpfandrecht gesichert. Dieses
 geht allen übrigen eingetragenen Grundpfandrechten vor.
 2 Der Vorstand ersucht um deren Eintragung in den drei Monaten, die der
@@ -876,17 +935,21 @@ ZWEITES KAPITEL
 Privatrechtliche Unternehmen
 Art. 74
 Begriff
-1 Bodenverbesserungen, die von einem einzigen oder von mehreren
+Bodenverbesserungen, die von einem einzigen oder von mehreren
 Eigentümern einstimmig durchgeführt werden, gelten als privatrechtliche
 Unternehmen.
 2 Sie werden durch das Privatrecht geregelt; die Artikel 75 bis 78 bleiben
 vorbehalten.
+1
+
 Art. 75
 Vereinbarung
-1 Die Eigentümer gehen eine Vereinbarung ein und organisieren sich
+Die Eigentümer gehen eine Vereinbarung ein und organisieren sich
 gemäss dem Privatrecht.
 2 Kann die Bodenverbesserung mit Beiträgen unterstützt werden, so ist die
 Vereinbarung dem zuständigen Amt zur Genehmigung zu unterbreiten.
+1
+
 Art. 76
 Öffentliche Auflage
 Die Auflagen zuhanden Dritter werden in Anwendung von Artikel 16
@@ -906,8 +969,11 @@ notwendigen Arbeiten zu dulden.
 Zusammenhang mit der Entschädigung fallen in die Zuständigkeit des
 ordentlichen Richters.
 Art. 78
+
 Teilweise anwendbares Recht
+
 1 Bei privatrechtlichen Unternehmen kann der dritte Titel dieses Gesetzes
+
 nur nach Massgabe der jeder Verbesserungsart eigenen Anforderungen und
 Grundsätze angewendet werden; der sechste Titel ist nur in den Fällen
 nach den Artikeln 197 Abs. 2 und 203anwendbar.
@@ -917,6 +983,7 @@ solchen Unternehmen sinngemäss angewendet werden.
 werden.
 DRITTES KAPITEL
 Kommunale und interkommunale Unternehmen
+
 Art. 79
 Begriff
 Bodenverbesserungen, die von einer oder von mehreren nach dem Gesetz
@@ -968,14 +1035,13 @@ Verbesserung und die Beiträge betreffen.
 2 Der Artikel 32 betreffend die Anmerkung «Bodenverbesserung» ist
 ebenfalls anwendbar, wobei die Anmerkung durch die Garantieerklärung
 des Bauherrn ersetzt werden kann.
-
 DRITTER TITEL
 Die verschiedenen Bodenverbesserungsarten
 ERSTES KAPITEL
 Landwirtschaftliche Güterzusammenlegungen
 Art. 82
 Begriff
-1 Bei der landwirtschaftlichen Güterzusammenlegung werden alle
+Bei der landwirtschaftlichen Güterzusammenlegung werden alle
 innerhalb eines bestimmten Perimeters gelegenen Grundstücke vereinigt
 und gemäss einem Wegnetz neu verteilt, um eine bessere Bodennutzung zu
 ermöglichen.
@@ -988,6 +1054,8 @@ eine vereinfachte Güterzusammenlegung vorgenommen werden, die die
 Neugruppierung der im bestimmten Perimeter gelegenen Parzellen
 bezweckt und deren Form verbessern soll. Ausnahmsweise können auch
 ergänzende Werke errichtet oder ausgebaut werden.
+1
+
 21
 
 Bodenverbesserungen – G
@@ -1001,12 +1069,14 @@ die im Perimeter vorgesehen sind, Rechnung zu tragen.
 2 Vorbehalten bleiben die Artikel 121–128.
 Art. 84
 Technische Leitung
-1 Die technische Leitung wird durch einen patentierten Geometer
+Die technische Leitung wird durch einen patentierten Geometer
 wahrgenommen. Seine Wahl bedarf der Bestätigung durch die Direktion.
 2 Der Geometer versieht das Sekretariat der Schätzungskommission.
 3 Missbraucht er direkt oder indirekt seine Funktion zugunsten seiner
 persönlichen Interessen oder jener ihm nahestehender Personen, so kann
 ihm die technische Leitung entzogen werden.
+1
+
 Art. 85
 Perimeter
 1 Das Projekt hält den allgemeinen Perimeter fest.
@@ -1034,8 +1104,11 @@ Zusammenlegung nur dann erfasst werden, wenn sie zur Verwirklichung
 des Projektes unentbehrlich sind oder wenn ihre Eigentümer darum
 ersuchen.
 Art. 86
+
 Änderung der Grundstücke
+
 1 Vom Eintrag der Anmerkung «Bodenverbesserung» im Grundbuch an bis
+
 zum Inkrafttreten des neuen Zustandes des Eigentums kann eine Änderung
 der im Perimeter eingeschlossenen Grundstücke ohne Bewilligung des
 zuständigen Amtes weder in tatsächlicher noch in rechtlicher Hinsicht
@@ -1081,8 +1154,11 @@ Von der Eintragung der Anmerkung «Bodenverbesserung» an bis zur
 Eintragung des neuen Zustandes im Grundbuch ist das gesetzliche
 Vorkaufsrecht der Nachbarn aufgehoben.
 Art. 90
+
 Einschränkungen der Mutationen
+
 1 Die Schätzungskommission ist nicht verpflichtet, Mutationen Rechnung
+
 zu tragen, die in der zur genauen Festlegung des neuen Zustandes
 notwendigen Zeitspanne und während der Auflage des neuen Zustandes
 des Eigentums erfolgt sind.
@@ -1090,10 +1166,14 @@ des Eigentums erfolgt sind.
 Der Vorstand unterrichtet die Körperschaftsmitglieder mittels
 Veröffentlichung im Amtsblatt.
 Art. 91
+
 Alter Zustand
+
 1 Der Geometer erstellt auf der Grundlage der in Kraft stehenden Pläne und
+
 Kataster das den alten Zustand des Eigentums betreffende Dokument.
 Dieses Dokument führt die Grundpfandrechte nicht auf.
+
 23
 
 Bodenverbesserungen – G
@@ -1160,15 +1240,19 @@ getroffen.
 
 Art. 95
 2. Übernahme von Wegen
-1
 Unter Vorbehalt der Genehmigung durch die zuständige
 Gemeindebehörde werden die Wege in der Regel durch die Gemeinde
 übernommen.
 2 Die Schätzungskommission kann nicht übernommene Wege zu
 öffentlichen Flurwegen erklären.
+1
+
 Art. 96
+
 3. Nicht übernommene Wege
+
 1 Wege, die nicht zu den öffentlichen Sachen der Gemeinde übergegangen
+
 sind (Art. 95), gelten als Privatstrassen, die gemäss Entscheid der
 Schätzungskommission dem Gemeingebrauch zugewiesen wurden oder
 nicht.
@@ -1181,7 +1265,7 @@ Unterhaltskörperschaft gegründet, so ist sie dafür zuständig.
 während dreissig Tagen öffentlich aufzulegen.
 Art. 97
 Übernahme anderer Werke
-1 Offene Entwässerungskanäle und Windschutzstreifen, die von einer
+Offene Entwässerungskanäle und Windschutzstreifen, die von einer
 Körperschaft erstellt wurden, sind zu vermarken; sie werden Eigentum der
 Gemeinde.
 2 Die übrigen gemeinschaftlichen Anlagen, die durch die Körperschaft
@@ -1195,11 +1279,15 @@ Artikel
 gegründeten
 Unterhaltskörperschaft. Über diese Zuweisung entscheidet die
 Schätzungskommission.
+1
+
 Art. 98
 Vorzeitige Inbesitznahme
-1 Für Wege und Werke des allgemeinen Interesses, die vor der
+Für Wege und Werke des allgemeinen Interesses, die vor der
 Inkulturnahme erstellt werden, sind die Eigentümer verpflichtet, der
 Körperschaft das notwendige Land zu überlassen.
+
+1
 
 25
 
@@ -1211,7 +1299,6 @@ Bodenverbesserungen – G
 
 Schätzungskommission bestimmt und trägt den Vorteilen Rechnung, die
 daraus gezogen werden.
-
 Art. 99
 
 Bonitierung
@@ -1220,7 +1307,6 @@ Bonitierung
 Tauschwert; sie setzt vorher die anzuwendenden Grundsätze fest.
 2 In jedem Falle bestimmen diese Grundsätze genau den Austauschwert
 von Böden mit verschiedenen Zweckbestimmungen.
-
 Art. 100 2. Bonitierungsmuster
 Die Schätzungskommission bonitiert den Bodenwert anhand einer
 beschränkten Anzahl von örtlich genau bestimmten und repräsentativen
@@ -1270,7 +1356,7 @@ nicht auf andere Weise erworben werden, so ordnet der Staatsrat dessen
 2 Der Abzug wird durch die Schätzungskommission festgesetzt, die auch
 die vollumfängliche Entschädigung bestimmt, zu der er berechtigt.
 Art. 105 Vorübergehende Werte
-1 Die vorübergehenden Werte sind mit dem Grundstück verbundene
+Die vorübergehenden Werte sind mit dem Grundstück verbundene
 Bestandteile, die bei der Detailbonitierung nicht erfasst wurden.
 2 Sie bilden nur dann Gegenstand einer Schätzung, wenn der Eigentümer
 wechselt.
@@ -1278,8 +1364,14 @@ wechselt.
 diesen massgebend beeinflussen.
 4 In der Regel werden sie in Geld ausgeglichen. Es wird kein Zins
 berechnet.
-Art. 106 Mehr- und Minderwerte
+1
+
+Art. 106
+
+Mehr- und Minderwerte
+
 1 Mehr- und Minderwerte sind Wertverbesserungen oder -minderungen des
+
 Landes, die durch Arbeiten bewirkt wurden, die nach der Detailbonitierung
 ausgeführt wurden.
 2 Sie bilden Gegenstand einer besonderen Schätzung und werden wenn
@@ -1296,8 +1388,12 @@ Körperschaftsmitglieder sowie die Inhaber von Kaufs- und
 Rückkaufsrechten ihre Wünsche bei der Schätzungskommission von sich
 aus oder auf Einladung hin anmelden. Die Schätzungskommission kann
 andere Personen anhören.
-Art. 108 Austausch von Ansprüchen
+Art. 108
+
+Austausch von Ansprüchen
+
 1 Der Austausch von Ansprüchen zwischen Körperschaften ist zulässig,
+
 wenn die interessierten Eigentümer ihre Zustimmung zum Grundsatz eines
 Austausches gegeben haben.
 2 Die Bestimmungen des Bundes über die Kündigung des Pachtvertrages
@@ -1314,8 +1410,12 @@ Art. 109 Siedlungen
 Siedlers geändert werden.
 2 Leichte Bereinigungen sind jedoch möglich, wenn die Auflage vor der
 des neuen Zustandes erfolgte.
-Art. 110 Neuzuteilung
+Art. 110
+
+Neuzuteilung
+
 1 Jeder Eigentümer hat das Recht, als Ersatz für die Grundstücke, die er
+
 abtritt, Land zu erhalten, das dem Wert seines alten Besitzstandes
 entspricht, wobei die notwendigen Landabtretungen für die Werke von
 allgemeinem Interesse abzuziehen sind (Nettoanspruch).
@@ -1371,8 +1471,12 @@ davon beschlossen werden.
 3 Die Eigentümer werden von der Inkulturnahme durch den Vorstand
 mittels eingeschriebenem Brief unterrichtet, wobei sie verpflichtet sind,
 ihre Pächter davon zu informieren.
-Art. 115 2. Vollstreckung
+Art. 115
+
+2. Vollstreckung
+
 1 Der Beschluss des Vorstandes ist für alle Körperschaftsmitglieder und für
+
 jeden Empfänger von ausgetauschten Parzellen vollstreckbar. Einsprachen
 und Beschwerden haben keine aufschiebende Wirkung, sofern die
 angerufene Behörde es nicht anders bestimmt.
@@ -1380,8 +1484,9 @@ angerufene Behörde es nicht anders bestimmt.
 Massnahmen; nötigenfalls kann er das Einschreiten der Polizei anfordern.
 3 Der Vorstand kann dem sich Widersetzenden auch die Vollzugskosten
 auferlegen und von ihm Schadenersatz fordern.
+
 Art. 116 Übergangskataster
-1 Der Übergangskataster ist die Gesamtheit der Dokumente, die die
+Der Übergangskataster ist die Gesamtheit der Dokumente, die die
 Grundstücke und ihre rechtliche Stellung in der Folge der
 Güterzusammenlegung beschreiben.
 2 Der Übergangskataster wird vom Geometer erstellt und umfasst:
@@ -1389,6 +1494,7 @@ a) die Pläne und die Grundstückbeschreibung;
 b) das Verzeichnis der Eigentumsrechte, der Vormerkungen, der
 Anmerkungen und der beschränkten dinglichen Rechte, unter
 Ausschluss der Grundpfandrechte;
+1
 
 29
 
@@ -1405,12 +1511,21 @@ Die auf den Plänen aufgeführten Grenzen enthalten nicht
 notwendigerweise die Grenzpunkte.
 5 Die übertragenen, jedoch nicht behandelten Rechte bilden nicht
 Gegenstand einer Auflage.
-Art. 117 Übertrag der Grundpfandrechte
+Art. 117
+
+Übertrag der Grundpfandrechte
+
 1 Der Übergangskataster wird dem Grundbuchverwalter übergeben.
-2 Der Grundbuchverwalter überträgt die Grundpfandrechte und legt sie
+2
+
+Der Grundbuchverwalter überträgt die Grundpfandrechte und legt sie
 gemäss der Gesetzgebung über das Grundbuch auf.
-Art. 118 Genehmigung und Inkrafttreten
+Art. 118
+
+Genehmigung und Inkrafttreten
+
 1 Sind die Entscheide über die Einsprachen, die aufgrund der Auflage des
+
 Übergangskatasters und der Grundpfandrechte erhoben wurden, ergangen,
 so kann der Staatsrat den Übergangskataster und damit auch den neuen
 Zustand genehmigen; er bestimmt den Zeitpunkt des Inkrafttretens.
@@ -1422,10 +1537,13 @@ Vermarkung und Katastererstellung eintreten.
 3 Für die Zeitspanne zwischen dem Beginn der Arbeiten und der
 Inkraftsetzung des Übergangskatasters verbleiben die Dokumente des
 Grundbuches in Kraft. Dabei ist Artikel 31 Abs. 3 anwendbar.
-Art. 119 Vermarkung
+Art. 119
+
+Vermarkung
+
 1 Nach dem Bau der Strassen, Wege und anderen Werke wird der neue
+
 Zustand des Eigentums vermarkt.
-2
 Wurden die Grenzen spürbar geändert, so ersucht die
 Schätzungskommission die betroffenen Eigentümer um ihre Zustimmung
 oder trifft einen Entscheid. Die Änderungen müssen auf dem
@@ -1433,6 +1551,7 @@ Vermarkungsplan und in den Zusammenlegungsdokumenten aufgeführt
 werden.
 3 Eine Kopie der Vermarkungspläne ist beim Grundbuch zu hinterlegen
 und ersetzt jene des Übergangskatasters.
+2
 
 30
 
@@ -1518,7 +1637,6 @@ ob die Neuzuteilung des Bodens den Bedürfnissen des zu erstellenden
 Werkes und den allfälligen besonderen Bedingungen entspricht, die im
 Vorprojekt der Zusammenlegung festgehalten wurden.
 Art. 126 Kosten
-1
 Die
 Verwaltungsund
 Studienkosten,
@@ -1533,6 +1651,7 @@ Zusammenlegung bedarf oder bei dem schon eine Zusammenlegung
 durchgeführt wurde.
 3 Handelt es sich um ein Gebiet, wo eine Güterzusammenlegung
 notwendig ist, so werden die Kosten gemeinschaftlicher Arbeiten von der
+1
 
 32
 
@@ -1548,11 +1667,12 @@ Nach Beendigung der Zusammenlegungsarbeiten erstellt der Vorstand die
 Schlussabrechnung und unterbreitet diese dem Bauherrn des Werkes von
 öffentlichem Interesse zur Genehmigung.
 Art. 128 Entschädigung für Nachteile
-1
 Können Nachteile nicht durch Bodenverbesserungsoperationen
 wiedergutgemacht werden, so bestimmt die Schätzungskommission die
 Entschädigungen, die der Bauherr dem Geschädigten schuldet.
 2 Im Streitfalle ist die Gesetzgebung über die Enteignung anwendbar.
+1
+
 DRITTES KAPITEL
 Rebbauliche Güterzusammenlegungen
 Art. 129 Begriff
@@ -1568,7 +1688,6 @@ Art. 131 Vorübergehende Werte
 Die Rebstöcke, die Stickel und andern Stützvorrichtungen, die leichten
 Bauten und die Sprühanlagen gelten als vorübergehende Werte.
 Art. 132 Orientierung der Rebstockreihen
-1
 Die
 Orientierung
 der
@@ -1578,6 +1697,8 @@ durch
 die
 Schätzungskommission bestimmt, nachdem sie die rebbaulichen
 Organisationen der Region und das zuständige Amt angehört hat.
+
+1
 
 33
 
@@ -1589,11 +1710,14 @@ Bodenverbesserungen – G
 
 Sie wird spätestens mit dem generellen Wegnetz und den übrigen
 gemeinschaftlichen Werken öffentlich aufgelegt.
-
 VIERTES KAPITEL
 Forstwirtschaftliche Güterzusammenlegungen
-Art. 133 Begriff
+Art. 133
+
+Begriff
+
 1 Bei der forstwirtschaftlichen Güterzusammenlegung werden die in einem
+
 bestimmten Perimeter gelegenen Waldgrundstücke vereinigt und nach
 Massgabe eines Wegnetzes neu verteilt, um ihre Bewirtschaftung zu
 erleichtern und um ihre Schutz- und sozialen Aufgaben zu erhalten oder zu
@@ -1605,13 +1729,21 @@ Unter Vorbehalt der Artikel 135 bis 138 und der Forstgesetzgebung finden
 die Bestimmungen über die landwirtschaftlichen Güterzusammenlegungen
 Anwendung auf die forstwirtschaftlichen Güterzusammenlegungen und
 Unterperimeter.
-Art. 135 Technische Arbeiten und Leitung
+Art. 135
+
+Technische Arbeiten und Leitung
+
 1 Die technischen Arbeiten sind einem patentierten Geometer und einem
+
 Forstingenieur anzuvertrauen. Sie werden, unter Vorbehalt der Bestätigung
 durch die Direktion, von der Generalversammlung ernannt.
 2 In der Regel übernimmt der Geometer die technische Leitung.
-Art. 136 Bonitierung
+Art. 136
+
+Bonitierung
+
 1 Die Bonitierung des Bodens und die Bewertung des stehenden Holzes
+
 wird durch die Schätzungskommission vorgenommen.
 2 Der Wert des Bodens und des stehenden Holzes bilden den
 Bruttoanspruch.
@@ -1633,29 +1765,43 @@ Fischerei und den Eigentümern mit.
 die Schatzungskommission muss vorgängig angehört werden.
 FÜNFTES KAPITEL
 Forstwirtschaftliche Güterarrondierungen
-Art. 139 Begriff
+Art. 139
+
+Begriff
+
 1 Bei der forstwirtschaftlichen Güterarrondierung werden die Grundstücke
+
 mehrerer Eigentümer zusammengelegt mit dem Ziel, sie im Sinne der
 eidgenössischen Forstgesetzgebung zu erschliessen und gemeinschaftlich
 zu bewirtschaften.
 2 Sie kann in Verbindung mit einer Güterzusammenlegung durchgeführt
 werden.
-Art. 140 Projekt
+Art. 140
+
+Projekt
+
 1 Die Eigentümer unterbreiten ihr Projekt dem Staatsrat zur Genehmigung,
+
 nachdem es vom Amt für Wald, Wild und Fischerei geprüft wurde.
-2 Der Staatsrat kann seine Genehmigung von der Bedingung abhängig
+Der Staatsrat kann seine Genehmigung von der Bedingung abhängig
 machen, dass die Güterarrondierung eine gewisse Mindestfläche umfasst.
 3 Die Genehmigung durch die eidgenössische Behörde bleibt vorbehalten.
+2
+
 Art. 141 Organisation
-1 Um eine Güterarrondierung durchführen zu können, begründen die
+Um eine Güterarrondierung durchführen zu können, begründen die
 Eigentümer ein Miteigentum gemäss den Artikeln 646 ff. des
 Zivilgesetzbuches.
 2 Die Miteigentümer vereinbaren, unter Vorbehalt von Artikel 145, ein
 Bewirtschaftungs- und Verwaltungsreglement.
+1
+
 Art. 142 Begründungsvertrag
-1 Der Vertrag zur Begründung des Miteigentums bestimmt namentlich
+Der Vertrag zur Begründung des Miteigentums bestimmt namentlich
 dessen Gegenstand und die Anteile eines jeden Miteigentümers,
 insbesondere was den Wert des Bodens und des Baumbestandes betrifft.
+
+1
 
 35
 
@@ -1669,8 +1815,12 @@ und die Pflege des Waldes gemäss dem Prinzip des nachhaltigen Ertrags zu
 gewährleisten.
 3 Der Begründungsvertrag und seine Änderungen sind der Direktion zur
 Genehmigung zu unterbreiten.
-Art. 143 Angeordnete Arrondierung
+Art. 143
+
+Angeordnete Arrondierung
+
 1 Der Staatsrat kann die Arrondierung von Waldgrundstücken anordnen,
+
 wenn diese Massnahme erforderlich ist, um die Schutzwälder zu erhalten
 und um ihrer Funktion gerecht zu werden.
 2 Die Eigentümer organisieren sich gemäss den Artikeln 141 und 142.
@@ -1679,12 +1829,14 @@ Art. 144 Auflösung
 Die vollständige oder teilweise Auflösung der Güterarrondierung ist ohne
 die Zustimmung des Staatsrates verboten.
 Art. 145 Wirtschaftsplan
-1 Das Amt für Wald, Wild und Fischerei erstellt für die arrondierten
+Das Amt für Wald, Wild und Fischerei erstellt für die arrondierten
 Wälder einen Wirtschaftsplan.
 2 Die forstwirtschaftliche Pflege wird durch das kantonale Forstpersonal
 geleitet.
+1
+
 Art. 146 Eintragung im Grundbuch
-1 Die Eintragung im Grundbuch erfolgt auf der Grundlage des
+Die Eintragung im Grundbuch erfolgt auf der Grundlage des
 Begründungsvertrages
 und
 des
@@ -1697,6 +1849,7 @@ den Staatsrat.
 Staatsrates als Begründungsvertrag.
 3 Der Grundbuchverwalter überträgt gegebenenfalls die Grundpfandrechte
 gemäss Artikel 802 des Zivilgesetzbuches.
+1
 
 36
 
@@ -1759,26 +1912,29 @@ bessere Bewirtschaftung der Alpweiden und der Bergwälder gestatten.
 2 Die Alpwege werden unter der Aufsicht des Amts für Landwirtschaft
 oder des Amtes für Wald, Wild und Fischerei angelegt, je nachdem, ob sie
 vorwiegend die Alpweiden oder die Bergwälder erschliessen.
-Art. 153 Projekt
+Art. 153
+
+Projekt
+
 1 Der Bauherr erstellt das Projekt im Einvernehmen mit dem zuständigen
+
 Amt.
-2 Das generelle Wegnetz und seine Hauptmerkmale sind öffentlich
+Das generelle Wegnetz und seine Hauptmerkmale sind öffentlich
 aufzulegen.
-Art. 154
-
-Landabtretung zugunsten eines Alpweges
-
-1 Wird ein Weg durch eine Körperschaft erstellt, so sind die Eigentümer
-
-verpflichtet, das dazu notwendige Land abzutreten.
-Erleidet ein Eigentümer im Gegensatz zu den andern dadurch
-offensichtlichen Schaden, so hat er Anspruch auf eine von der
-Schätzungskommission bestimmte Entschädigung.
-
 2
 
-Art. 155 Anpassung der Dienstbarkeiten und der Grenzen
+Art. 154 Landabtretung zugunsten eines Alpweges
+1 Wird ein Weg durch eine Körperschaft erstellt, so sind die Eigentümer
+verpflichtet, das dazu notwendige Land abzutreten.
+2 Erleidet ein Eigentümer im Gegensatz zu den andern dadurch
+offensichtlichen Schaden, so hat er Anspruch auf eine von der
+Schätzungskommission bestimmte Entschädigung.
+Art. 155
+
+Anpassung der Dienstbarkeiten und der Grenzen
+
 1 Die Erstellung der Alpwege schliesst die Aufhebung, die Änderung oder
+
 die Errichtung von Wegrechten ein, die jedem Eigentum einen geeigneten
 Zugang gewährleisten, sowie die Verbesserung der Grundstücksgrenzen,
 wenn es der Verlauf des Weges erfordert.
@@ -1805,15 +1961,22 @@ Bodenverbesserungen – G
 
 Die Anpassung der Dienstbarkeiten ist vor der Auflage durch den
 Grundbuchverwalter zu kontrollieren und nötigenfalls zu ergänzen.
+Art. 156
 
-Art. 156 Änderung der Grundstücke
+Änderung der Grundstücke
+
 1 Vom Eintrag der Anmerkung «Bodenverbesserung» im Grundbuch an
+
 kann eine Änderung der Grundstücke im Perimeter ohne Bewilligung des
 zuständigen Amtes weder in tatsächlicher noch in rechtlicher Hinsicht
 erfolgen.
 2 Anwendbar ist der Artikel 86 Abs. 4 und 5.
-Art. 157 Rechtsstellung der Wege
+Art. 157
+
+Rechtsstellung der Wege
+
 1 Durch eine Körperschaft erstellte Alpwege, die nicht von den Gemeinden
+
 übernommen wurden, auf deren Gebiet sie liegen, gelten als Privatstrassen,
 die, gemäss Entscheid der Körperschaft und nach Anhören der Gemeinden,
 dem Gemeingebrauch zugewiesen wurden oder nicht.
@@ -1839,8 +2002,12 @@ einen
 von
 der
 Schätzungskommission festgesetzten Beitrag verlangen.
-Art. 159 2. Besondere Fälle
+Art. 159
+
+2. Besondere Fälle
+
 1 Dienen die Körperschaftswege in bedeutendem Masse weder land- noch
+
 forstwirtschaftlichen, sondern namentlich touristischen Interessen
 (Chaletzone, Hotel, Skilift usw.), weist die Schätzungskommission diese
 den Gemeinden zum Unterhalt zu, auf deren Gebiet sie liegen.
@@ -1890,7 +2057,7 @@ unternehmenden Arbeiten, wobei namentlich den Zielen der Raumplanung,
 den Erfordernissen des Natur- und Landschaftsschutzes sowie den
 Bedürfnissen der regionalen Wirtschaft Rechnung getragen wird.
 Art. 163 Projekt
-1 Die Initianten fordern die Mitwirkung der Gemeinden und aller
+Die Initianten fordern die Mitwirkung der Gemeinden und aller
 interessierten Ämter an.
 2 Auf ihr Gesuch hin entscheidet der Staatsrat über die Berechtigung des
 Unternehmens und die Ausarbeitung eines Projekts.
@@ -1899,6 +2066,8 @@ Staatsrat einen Vorstand mit dem Auftrag, ein Projekt auszuarbeiten, und
 entscheidet über die Finanzierungsart der Studien sowie über die
 Beteiligung des Staates.
 4 Die Waldgesetzgebung bleibt vorbehalten.
+1
+
 Art. 164 Ausführung
 Sind die Studien abgeschlossen, wird die gesamte oder teilweise
 Ausführung des Projekts in der Regel von einer oder mehreren
@@ -1963,8 +2132,12 @@ Bodenverbesserungen – G
 Art. 170 Änderung des Werkgebrauchs
 Eine Änderung im Gebrauch der Werke kann nur mit Zustimmung der
 Direktion erfolgen.
-Art. 171 Zweckentfremdung
+Art. 171
+
+Zweckentfremdung
+
 1 Für die Anwendung der in bezug auf das Zweckentfremdungsverbot der
+
 Grundstücke und Werke geltenden Vorschriften (Art. 85 ff. LwG) ist die
 Direktion zuständig.
 2 Im Falle einer Zweckentfremdung kann sie die gesamte oder die teilweise
@@ -1988,9 +2161,8 @@ einem von der Schätzungskommission erstellten Verteiler aufgeteilt.
 versehen den Unterhalt der Gemeinschaftswerke und erheben die Beiträge
 der Interessierten. Sie können diese Kosten ganz oder teilweise selbst
 übernehmen.
-
 Art. 174 b) Ausnahme
-1 Ausnahmsweise und mit der Bewilligung der Direktion kann der
+Ausnahmsweise und mit der Bewilligung der Direktion kann der
 Unterhalt eines oder mehrerer Werke durch einen oder mehrere
 Eigentümer übernommen werden, die hiezu eine Unterhaltskörperschaft
 oder ein privatrechtliches Unternehmen gründen.
@@ -1998,6 +2170,7 @@ oder ein privatrechtliches Unternehmen gründen.
 und Benützung des Werkes interessierten Eigentümer der Grundstücke.
 Ihre Errichtung und Organisation erfolgt gemäss den Artikeln 25 ff. oder
 74 ff.
+1
 
 42
 
@@ -2020,7 +2193,7 @@ Errichtung
 einer
 
 Art. 175 c) Änderungen der Kostenverteilung
-1 Erweist sich die Erstellung eines neuen Unterhaltskostenverteilers als
+Erweist sich die Erstellung eines neuen Unterhaltskostenverteilers als
 notwendig und wurde weder eine Unterhaltskörperschaft noch ein
 privatrechtliches Unternehmen errichtet, so wird er durch den Gemeinderat
 erstellt, und zwar von Amtes wegen oder auf Ersuchen eines oder mehrerer
@@ -2028,6 +2201,8 @@ der interessierten Eigentümer.
 2 Der neue Kostenverteiler ist aufzulegen. Sobald er rechtskräftig ist, gilt
 er als vollstreckbares Urteil im Sinne von Artikel 80 des Bundesgesetzes
 über Schuldbetreibung und Konkurs.
+1
+
 Art. 176 3. Werke anderer Unternehmen
 Für den Unterhalt der durch privatrechtliche oder durch kommunale oder
 durch interkommunale Unternehmen erstellten Werke hat der Bauherr
@@ -2082,19 +2257,23 @@ c) die Unternehmenslasten, den zu erwartenden Vorteil und die
 finanzielle Lage des Gesuchstellers, ob er nun allein handle oder
 zusammen mit anderen.
 Art. 181 b) Grundsatzentscheid
-1 Der Staatsrat fällt einen Grundsatzentscheid, wenn die entsprechende
+Der Staatsrat fällt einen Grundsatzentscheid, wenn die entsprechende
 Zusicherung des Bundesbeitrags Gegenstand eines Grundsatzentscheids
 des Bundes ist.
 2 Im Entscheid wird ein Beitrag unter Vorbehalt gewährt.
 3 Der Grundsatzentscheid stützt sich auf den Vorentwurf, die
 Kostenschätzung und das Ausführungsprogramm, in dem die
 voraussichtlich notwendigen jährlichen Kredite angegeben sind.
+1
+
 Art. 182 Entzug und Kürzung
-1 Die Beiträge können entzogen oder gekürzt werden, wenn die
+Die Beiträge können entzogen oder gekürzt werden, wenn die
 Gewährungsbedingungen nicht mehr erfüllt sind oder wenn das Projekt
 innerhalb einer angemessenen Frist nicht ausgeführt wurde.
 2 Unter den gleichen Bedingungen kann auch die Rückerstattung von
 schon entrichteten Anzahlungen gefordert werden.
+1
+
 44
 
 Bodenverbesserungen – G
@@ -2127,10 +2306,12 @@ Art. 188 Zweck
 Der Fonds für Bodenverbesserungen (der Fonds) dient der Gewährung von
 Beiträgen an Unternehmen, wie sie in Artikel 191 bestimmt sind.
 Art. 189 Besondere Verwendung
-1 Übersteigt das Fondskapital zwei Millionen Franken, so wird der
+Übersteigt das Fondskapital zwei Millionen Franken, so wird der
 Überschuss gegebenenfalls zur Deckung jener Staatsbeiträge
 herangezogen, die sich aus zusätzlichen im Verlauf des Jahres von der
 Eidgenossenschaft an Bodenverbesserungen gewährten Beiträgen ergeben.
+
+1
 
 45
 
@@ -2184,10 +2365,11 @@ Erstellung nicht subventioniert werden konnten.
 landwirtschaftlichen und rebbaulichen Bodenverbesserungen stehende
 Unternehmen gewährt werden.
 Art. 192 Bedingungen und Satz
-1 Die im Artikel 191 genannten Unternehmen, denen schon ein
+Die im Artikel 191 genannten Unternehmen, denen schon ein
 ordentlicher Beitrag gewährt wurde, können keine Fondshilfe erhalten.
 2 Der Staatsrat bestimmt die übrigen Gewährungsbedingungen und die
 Höchstsätze der Beiträge.
+1
 
 46
 
@@ -2204,10 +2386,12 @@ weniger bedeutende Hilfen kann sie diese Aufgabe delegieren.
 können nur dann Beiträge gewährt werden, wenn dazu vom zuständigen
 Amt eine Ermächtigung vorlag.
 Art. 194 Überweisung
-1 Der Beitrag wird nach der Werkabnahme und nach der Prüfung der
+Der Beitrag wird nach der Werkabnahme und nach der Prüfung der
 Schlussabrechnung durch das Amt für Landwirtschaft überwiesen.
 2 Anzahlungen können gemäss dem jeweiligen Stand der Arbeiten
 überwiesen werden.
+1
+
 Art. 195 Anmerkung
 1 In der Regel verlangt das Amt für Landwirtschaft eine Anmerkung im
 Grundbuch oder die Änderung einer bestehenden Anmerkung.
@@ -2243,10 +2427,16 @@ c) die Entscheide des Gemeinderates, was den Unterhalt der Werke nach
 der Auflösung der Körperschaft betrifft.
 2 Die Entscheide eines privatrechtlichen Unternehmens können von Dritten
 mit einer Einsprache beim zuständigen Amt angefochten werden.
-Art. 198 Einspracheberechtigung
+Art. 198
+
+Einspracheberechtigung
+
 1 Wer durch einen Entscheid berührt ist und ein schutzwürdiges Interesse
+
 an dessen Aufhebung oder Änderung hat, ist zur Einsprache berechtigt.
+
 2 Einspracheberechtigt sind zudem:
+
 a) die Kommission für Natur- und Landschaftsschutz und die
 Kulturgüterkommission;
 b) die Vereinigungen von nationaler Bedeutung und ihre kantonalen
@@ -2257,9 +2447,14 @@ diese Vereinigungen jedoch nicht einspracheberechtigt.
 3 Als Vereinigungen von nationaler Bedeutung gelten diejenigen, die nach
 Artikel 12 des Bundesgesetzes über den Natur- und Heimatschutz
 beschwerdeberechtigt sind.
-Art. 199 Frist
+Art. 199
+
+Frist
+
 1 Die Einsprachen müssen vor Ablauf der Auflagefrist eingereicht werden.
-2 Wurde der angefochtene Entscheid nicht aufgelegt, so muss die
+2
+
+Wurde der angefochtene Entscheid nicht aufgelegt, so muss die
 Einsprache innert dreissig Tagen, seit der Einsprechende davon Kenntnis
 erhalten hat, jedoch spätestens innerhalb von zwölf Monaten nach dem
 Erlass des Entscheides eingereicht werden.
@@ -2300,11 +2495,10 @@ anderer Gesetze zuständig ist, insbesondere solche aus dem Gebiet der
 Baulandumlegungen.
 3 Sie entscheidet als letzte kantonale Instanz.
 Art. 204 Zusammensetzung der Kommission
-1 Die Rekurskommission besteht aus einem Präsidenten, einem
-Vizepräsidenten und neun Beisitzern, die vom Staatsrat einzeln auf fünf
-Jahre ernannt werden. Die Artikel 7 und 9 des Gesetzes über die
-Organisation des Verwaltungsgerichts gelten sinngemäss für die
-Kommissionsmitglieder.
+1 Die Kommission besteht aus einem Präsidenten, einem Vizepräsidenten
+und neun Beisitzern; ihre Wahl wird in einem Spezialgesetz geregelt.
+2 Der Sekretär und sein Stellvertreter werden vom Staatsrat für fünf Jahre
+ernannt.
 
 49
 
@@ -2312,39 +2506,51 @@ Bodenverbesserungen – G
 
 917.1
 
-2
+3
 
-Der Sekretär und sein Stellvertreter werden ebenfalls vom Staatsrat
-ernannt.
-3 Der Präsident und der Vizepräsident müssen Juristen sein.
+Der Präsident und der Vizepräsident müssen ein Lizentiat oder einen
+Master der Rechte haben.
 4 Die Kommission tagt mit dem Präsidenten oder dem Vizepräsidenten und
 mit zwei von ihm bestimmten Beisitzern.
 
 Art. 205 Organisation der Kommission
-1 Die Kommission ist der Direktion administrativ zugewiesen. Sie ist in der
-Ausübung ihrer Befugnisse unabhängig.
-2 Sie steht unter der Aufsicht des Verwaltungsgerichts. Sie unterbreitet ihm
-alljährlich einen Bericht über ihre Tätigkeit.
+1 Die Kommission ist in der Ausübung ihrer Befugnisse unabhängig.
+2 Sie ist der Direktion administrativ zugewiesen. Für die Aufsicht über die
+Organisation und die Tätigkeit ist gemäss der Spezialgesetzgebung jedoch
+der Justizrat zuständig.
 Art. 206 Beschwerdebefugnis
 Beschwerdeberechtigt sind dieselben Personen, Behörden und
 Organisationen wie diejenigen, die zur Einsprache berechtigt sind (Art.
 198).
-Art. 207 Verfahren
+Art. 207
+
+Verfahren
+
 1 Das Verfahren vor der Kommission richtet sich nach dem Gesetz über die
+
 Verwaltungsrechtspflege.
-2 In der Regel ordnet die Kommission eine Verhandlung an. Sie
+In der Regel ordnet die Kommission eine Verhandlung an. Sie
 entscheidet auch, wenn die Parteien der Verhandlung fernbleiben. Eine
 Wiedereinsetzung ist unzulässig.
+
+2
+
 Art. 207a Öffentlichkeit der Urteile
-Der Artikel 22 des Gesetzes über die Organisation des
-Verwaltungsgerichts gilt sinngemäss für die Öffentlichkeit der Urteile der
-Kommission.
+Der Artikel 20 des Gesetzes vom 14. November 2007 über die
+Organisation des Kantonsgerichts gilt sinngemäss.
 DRITTES KAPITEL
 Andere Rechtsmittel
-Art. 208 Grundsatz
+Art. 208
+
+Grundsatz
+
 1 Entscheide, gegen die nicht Einsprache (Art. 197) oder Beschwerde an
+
 die Kommission (Art. 203) erhoben werden kann, sind mit Beschwerde
 gemäss dem Gesetz über die Verwaltungsrechtspflege anfechtbar.
+2 Insbesondere kann gegen Beschlüsse der Gründungsversammlung und
+der Generalversammlung einer Körperschaft innert dreissig Tagen seit der
+Versammlung beim Kantonsgericht Beschwerde geführt werden.
 
 50
 
@@ -2352,25 +2558,14 @@ Bodenverbesserungen – G
 
 917.1
 
-2 Insbesondere kann gegen Beschlüsse der Gründungsversammlung und
-
-der Generalversammlung einer Körperschaft innert dreissig Tagen seit der
-Versammlung beim Verwaltungsgericht Beschwerde geführt werden.
-Art. 209
-
-Sonderfälle
-
+Art. 209 Sonderfälle
 1…
 2 Die gestützt auf die Artikel 50 und 174 Abs. 1 getroffenen Entscheide
-
 sind mit einer vorgängigen Beschwerde an den Staatsrat anfechtbar.
-
 3 Einspracheentscheide, die Bauprojekte betreffen (Art. 202a), können mit
-
 Beschwerde an die Direktion angefochten werden. Der Entscheid der
-Direktion kann mit Beschwerde an das Verwaltungsgericht angefochten
+Direktion kann mit Beschwerde an das Kantonsgericht angefochten
 werden.
-
 Art. 210 Entscheide der Grundbuchverwalter
 Die Entscheide der Grundbuchverwalter können bei der Aufsichtsbehörde
 über das Grundbuch angefochten werden, soweit die Spezialgesetzgebung
@@ -2390,19 +2585,18 @@ VIERTES KAPITEL
 Verfahren vor der Rekurskommission
 Art. 212–222
 ...
-
-51
-
-Bodenverbesserungen – G
-
-917.1
-
 SIEBTER TITEL
 Übergangs- und Schlussbestimmungen
 Art. 223
 ...
 
 Übergangsrecht
+
+51
+
+Bodenverbesserungen – G
+
+917.1
 
 Art. 226
 
@@ -2433,6 +2627,10 @@ Art. 231 6. Gesetz über den Wasserbau
 Das Gesetz vom 26. November 1975 über den Wasserbau wird wie folgt
 geändert:
 …
+Art. 232 7. Gesetz über das Grundbuch
+Das Gesetz vom 28. Februar 1986 über das Grundbuch wird wie folgt
+geändert:
+…
 
 52
 
@@ -2440,10 +2638,6 @@ Bodenverbesserungen – G
 
 917.1
 
-Art. 232 7. Gesetz über das Grundbuch
-Das Gesetz vom 28. Februar 1986 über das Grundbuch wird wie folgt
-geändert:
-…
 Art. 233 Aufhebung
 Das Gesetz vom 28. Juni 1960 über die Bodenverbesserungen wird
 aufgehoben.
