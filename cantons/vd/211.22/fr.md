@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "211.22"
 title: "LOI sur l'accueil de jour des enfants"
 lang: "fr"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/133840/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/133862/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23890"
 format: "pdf"
 ---
 
-Adopté le 20.06.2006, entrée en vigueur le 01.09.2006 - Etat au 01.01.2007 (en vigueur)
+Adopté le 20.06.2006, entrée en vigueur le 01.09.2006 - Etat au 01.01.2008 (en vigueur)
 
 LOI
 sur l'accueil de jour des enfants
@@ -39,32 +39,33 @@ La présente loi a pour objets :
 a. d'assurer la qualité de l'ensemble des milieux d'accueil de jour des enfants;
 b. de tendre, sur tout le territoire du canton, à une offre suffisante en places d'accueil, accessibles financièrement;
 c. d'organiser le financement de l'accueil de jour des enfants;
-d. d'instituer la Fondation pour l'accueil de jour des enfants, ci-après : la Fondation, sous forme d'une fondation de droit
-public.
+d. d'instituer la Fondation pour l'accueil de jour des enfants, ci-après : la Fondation, sous forme d'une fondation de
+droit public.
 Art. 2
 Définitions
 1
 Dans la présente loi, on entend par :
 – enfant : tout être humain jusqu'à la fin de l'année scolaire où il atteint l'âge de 12 ans;
-– accueil collectif préscolaire : accueil régulier dans la journée, dans une institution, de plusieurs enfants n'ayant pas
-atteint l'âge de la scolarité obligatoire;
-– accueil collectif parascolaire : accueil régulier dans la journée, dans une institution, de plusieurs enfants ayant atteint
-l'âge de la scolarité obligatoire pour deux au moins des trois types d'accueil suivants : accueil du matin avant l'école,
-accueil de midi, accueil de l'après-midi après l'école. Cet accueil peut être étendu à des périodes de vacances scolaires;
-– accueil familial de jour : prise en charge d'enfants par toute personne qui accueille dans son foyer, à la journée (à temps
-partiel ou à temps plein) et contre rémunération, régulièrement et de manière durable, des enfants;
-– référentiel de compétences : directive relative aux titres et qualifications demandés aux personnes travaillant dans le
-cadre de l'accueil de jour des enfants;
-– cadre de référence : directive concernant notamment les taux d'encadrement des enfants, les infrastructures et le projet
-pédagogique;
-– structure de coordination d'accueil familial de jour : toute structure chargée de coordonner, de gérer, de développer et
-d'animer des activités dans le cadre de l'accueil familial de jour;
+– accueil collectif préscolaire : accueil régulier dans la journée, dans une institution, de plusieurs enfants n'ayant
+pas atteint l'âge de la scolarité obligatoire;
+– accueil collectif parascolaire : accueil régulier dans la journée, dans une institution, de plusieurs enfants ayant
+atteint l'âge de la scolarité obligatoire pour deux au moins des trois types d'accueil suivants : accueil du matin
+avant l'école, accueil de midi, accueil de l'après-midi après l'école. Cet accueil peut être étendu à des périodes
+de vacances scolaires;
+– accueil familial de jour : prise en charge d'enfants par toute personne qui accueille dans son foyer, à la journée
+(à temps partiel ou à temps plein) et contre rémunération, régulièrement et de manière durable, des enfants;
+– référentiel de compétences : directive relative aux titres et qualifications demandés aux personnes travaillant
+dans le cadre de l'accueil de jour des enfants;
+– cadre de référence : directive concernant notamment les taux d'encadrement des enfants, les infrastructures et le
+projet pédagogique;
+– structure de coordination d'accueil familial de jour : toute structure chargée de coordonner, de gérer, de
+développer et d'animer des activités dans le cadre de l'accueil familial de jour;
 – réseau d'accueil de jour : toute structure, reconnue par la Fondation, regroupant des collectivités publiques, des
 partenaires privés, des structures d'accueil collectif préscolaire ou parascolaire et des structures de coordination
 d'accueil familial de jour s'occupant de l'accueil de jour;
-– accueil d'urgence : prise en charge particulière, notamment sous forme d'accueil de jour collectif ou familial, d'enfants
-malades ou d'enfants en cas d'empêchement imprévisible des parents; cette prise en charge peut aussi se faire au
-domicile de l'enfant par du personnel d'une institution ou d'un organisme reconnus.
+– accueil d'urgence : prise en charge particulière, notamment sous forme d'accueil de jour collectif ou familial,
+d'enfants malades ou d'enfants en cas d'empêchement imprévisible des parents; cette prise en charge peut aussi
+se faire au domicile de l'enfant par du personnel d'une institution ou d'un organisme reconnus.
 Art. 3
 Champ d'application
 1
@@ -408,16 +409,16 @@ Art. 31
 Reconnaissance du réseau
 1
 Pour être reconnu par la Fondation, un réseau d'accueil de jour doit remplir les conditions minimales suivantes :
-a. offrir des places d'accueil pour les enfants, satisfaisant aux conditions du régime d'autorisation et de surveillance au sens
-de l'Ordonnance et de la présente loi, dans deux au moins des trois types d'accueil suivants : accueil collectif
-préscolaire, accueil collectif parascolaire, accueil familial de jour;
-b. présenter un plan de développement de l'offre en places d'accueil tendant à une taille optimale tenant compte des
-objectifs fixés par la Fondation conformément à l'article 41 de la présente loi; ce plan de développement devra être
-actualisé tous les 5 ans;
-c. fournir au Service cantonal chargé de la recherche et de l'information statistiques les informations demandées par la
-Fondation;
-d. fournir à la Fondation leurs comptes annuels, ainsi que ceux des structures d'accueil et de coordination qui en sont
-membres;
+a. offrir des places d'accueil pour les enfants, satisfaisant aux conditions du régime d'autorisation et de
+surveillance au sens de l'Ordonnance et de la présente loi, dans deux au moins des trois types d'accueil suivants
+: accueil collectif préscolaire, accueil collectif parascolaire, accueil familial de jour;
+b. présenter un plan de développement de l'offre en places d'accueil tendant à une taille optimale tenant compte
+des objectifs fixés par la Fondation conformément à l'article 41 de la présente loi; ce plan de développement
+devra être actualisé tous les 5 ans;
+c. fournir au Service cantonal chargé de la recherche et de l'information statistiques les informations demandées
+par la Fondation;
+d. fournir à la Fondation leurs comptes annuels, ainsi que ceux des structures d'accueil et de coordination qui en
+sont membres;
 e. établir une politique tarifaire conformément à l'article 29 de la présente loi;
 f. définir en cas d'insuffisance de places des critères de priorité tenant compte notamment du taux d'activité
 professionnelle des parents, de la situation sociale des familles, des besoins en accueil d'urgence;
@@ -459,9 +460,11 @@ Conseil de Fondation
 Le Conseil de fondation est l'organe faîtier de la Fondation. Il est composé de 12 membres et d'une présidente, soit
 a. trois membres représentant l'Etat;
 b. trois membres proposés par les communes;
-c. trois membres proposés par les organisations économiques représentatives, reconnues à cet effet par le Conseil d'Etat;
+c. trois membres proposés par les organisations économiques représentatives, reconnues à cet effet par le Conseil
+d'Etat;
 d. trois membres proposés par la Chambre consultative;
-e. une présidente, proposée au Conseil d'Etat par les 9 membres mentionnés aux lettres a), b) et c) du présent article.
+e. une présidente, proposée au Conseil d'Etat par les 9 membres mentionnés aux lettres a), b) et c) du présent
+article.
 2
 
 Le Conseil d'Etat nomme les membres et la présidente du Conseil de fondation pour un mandat de 5 ans, renouvelable.
@@ -475,19 +478,21 @@ de l'accueil de jour.
 
 Le Conseil d'Etat nomme les membres de la Chambre consultative, sur proposition du Département, pour un mandat de 5
 ans, renouvelable.
+
+211.22
+
+L.accueil de jour des enfants
+
 3
 
 La Chambre consultative
 a. propose trois membres du Conseil de fondation notamment issus du milieu professionnel et du milieu parental;
 b. donne son avis sur les objets qui lui sont présentés par le Conseil de fondation;
 c. propose des objets au Conseil de fondation par l'intermédiaire de ses représentants.
+
 4
 
 La Chambre consultative adopte un règlement ratifié par le Conseil de fondation.
-
-211.22
-
-L.accueil de jour des enfants
 
 Art. 37
 Organe administratif
@@ -519,11 +524,11 @@ La Fondation a notamment pour missions :
 a. d'évaluer les besoins en matière d'accueil de jour;
 b. d'évaluer l'adéquation entre l'offre et la demande en matière d'accueil de jour;
 c. de coordonner et de favoriser le développement de l'offre en matière d'accueil de jour, notamment en fixant des
-objectifs; ceux-ci visent à l'extension des réseaux d'accueil de jour à une taille optimale et la pleine couverture du
-territoire cantonal;
+objectifs; ceux-ci visent à l'extension des réseaux d'accueil de jour à une taille optimale et la pleine couverture
+du territoire cantonal;
 d. de reconnaître les réseaux d'accueil de jour, au sens de l'article 31 de la présente loi;
-e. de subventionner l'accueil de jour, par l'intermédiaire des réseaux d'accueil de jour, aux conditions fixées par l'article 50
-de la présente loi et par le r¿glement Aprévu à l'article 40 de la présente loi;
+e. de subventionner l'accueil de jour, par l'intermédiaire des réseaux d'accueil de jour, aux conditions fixées par
+l'article 50 de la présente loi et par le r¿glement Aprévu à l'article 40 de la présente loi;
 f. de développer l'accueil d'urgence.
 2
 
@@ -546,11 +551,17 @@ Art. 44
 Ressources de la Fondation
 1
 Les ressources de la Fondation proviennent :
-a. d'une contribution annuelle de l'Etat;
-b. d'une contribution annuelle des communes;
-c. des contributions au fond de surcompensation, perçues auprès des employeurs, conformément à la loi vaudoise sur les
-allocations familiales (LAlloc) A;
-d. des dons, legs et autres contributions et, le cas échéant, de subventions fédérales.
+a.
+b.
+c.
+d.
+
+d'une contribution annuelle de l'Etat ;
+d'une contribution annuelle des communes ;
+des contributions au fond de surcompensation, perçues auprès des employeurs, conformément à la loi vaudoise
+sur les allocations familiales (LAlloc) A ;
+des dons, legs et autres contributions et, le cas échéant, de subventions fédérales.
+
 Art. 45
 Contribution de l'Etat
 1
@@ -569,6 +580,10 @@ Conseil, après consultation des communes.
 
 Au surplus, les communes contribuent au financement de la Fondation en leur qualité d'employeur.
 
+211.22
+
+Droit de la famille
+
 Art. 47
 Contribution des employeurs
 1
@@ -578,9 +593,6 @@ versées par les employeurs au fonds de surcompensation.
 
 Elles consultent le Conseil d'Etat.
 
-211.22
-
-Droit de la famille
 3
 
 Le taux de contribution ne peut être inférieur à 0,08%.
@@ -666,10 +678,10 @@ TITRE VIII
 
 RECOURS ET SANCTIONS PÉNALES
 
-Art. 54
+Art. 54 1
 1
 
-Un recours est ouvert au tribunal administratif contre les décisions prises en vertu de la présente loi.
+Un recours est ouvert à la Cour de droit administratif et public contre les décisions prises en vertu de la présente loi.
 
 Art. 55
 1
@@ -684,15 +696,17 @@ La poursuite a lieu conformément à la loi sur les contraventions A.
 
 Demeurent réservés les cas où les faits incriminés tombent sous le coup du droit pénal ordinaire ou de la loi sur la
 protection des mineurs Bou de la loi sur les communes C.
+
+211.22
+
+L.accueil de jour des enfants
+
 Art. 56
 1
 
 Le Service est compétent pour prononcer les sanctions prévues à l'article 26 de l'Ordonnance A.
 
-211.22
 TITRE IX
-
-L.accueil de jour des enfants
 
 DISPOSITIONS TRANSITOIRES ET FINALES
 
@@ -760,40 +774,21 @@ Entrée en vigueur
 1
 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1,
 lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
-Entrée en vigueur : 01.09.2006, à l¿exception des articles 44 à 52 qui entrent en vigueur le 01.01.2007
+Entrée en vigueur : 01.09.2006, à l'exception des articles 44 à 52 qui entrent en vigueur le 01.01.2007
 
-Historique des modifications (LAJE)
+Tableau des modifications ( LAJE )
 
 211.22
 
 en vigueur
-Etat au 01.01.2007
-
-lien vers arborescence systématique
-actes liés
+Etat au 01.01.2008
 
 Loi sur l'accueil de jour des enfants (LAJE)
-lien vers acte en vigueur
-
 du 20.06.2006
-
-(RA/FAO 11.07.2006)
-
-Entrée en vigueur le 01.09.2006
-
-(RA/FAO 05.09.2006)
-
-intr. diff. le 20.06.2006
-
-(RA/FAO 11.07.2006)
-
-(RA/FAO 05.09.2006)
-
-lien vers version 0
+EMPL :
+23.05.2006 pm 529
 
 211.22-00
-lien vers version 0
-
 Art.
 44
 45
@@ -805,46 +800,43 @@ Art.
 51
 52
 
-Alinéa(s)
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-
-211.22-01
-lien vers version 1
-
-Art.
-54
+(RA/FAO 11.07.2006)
 
 ev le 01.09.2006
 
+1er débat :
+2ème débat :
+23.05.2006 pm 696, 30.05.2006 pm 864, 06.06.2006 pm 926. 987 13.06.2006 am 1117,
+pm 1220
+
 Alinéa(s)
-1
 
-modif. en bloc le 12.06.2007
+211.22-01
 
-Modification
+intr. diff. le 20.06.2006
 
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
+(RA/FAO 11.07.2006)
 
-(RA/FAO )
-lien vers texte FAO
+En vigueur le
 
-lien vers article
+Etat
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+
+ev le 01.01.2007
+
+(RA/FAO 05.09.2006)
+3ème débat :
+20.06.2006 pm 1649
+
+(RA/FAO 05.09.2006)
 
 historique article
 historique article
@@ -858,121 +850,147 @@ historique article
 
 ev le 01.01.2008
 
-(RA/FAO )
-lien vers texte FAO
+modif. en
+bloc le 12.06.2007
+
+Art.
+54
+
+Alinéa(s)
+1
+
+En vigueur le
+
+Etat
+Modification
 
 historique article
 
+Tableau des commentaires (LAJE)
+
 211.22
 
-Tableau des commentaires (LAJE)
+en vigueur
 
 lien vers acte en vigueur
 
 Loi sur l'accueil de jour des enfants (LAJE)
 du 20.06.2006
 Préambule
-Comm. A :
-Comm. B :
+Comm. A : Constitution du canton de Vaud du 14.03.2003 ( RSV 101.01)
+Comm. B : Ordonnance fédérale du 19.10.1977 réglant le placement d'enfants à des ﬁns d'entretien et en
+vue d'adoption (RS 211.222.338)
 
 Art. 5
 
 lien vers article
 
-Comm. A :
+Comm. A : Ordonnance fédérale du 19.10.1977 réglant le placement d'enfants à des ﬁns d'entretien et en
+vue d'adoption (RS 211.222.338)
 
 Art. 6
 
 lien vers article
 
-Comm. A :
-Comm. B :
-Comm. C :
+Comm. A : Département de la formation et de la jeunesse
+Comm. B : Service de la protection de la jeunesse
+Comm. C : Ordonnance fédérale du 19.10.1977 réglant le placement d'enfants à des ﬁns d'entretien et en
+vue d'adoption (RS 211.222.338)
 
 Art. 10
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Ordonnance fédérale du 19.10.1977 réglant le placement d'enfants à des ﬁns d'entretien et en
+vue d'adoption (RS 211.222.338)
+Comm. B : Règlement d'application du 13.12.2006 de la loi du 20.06.2006 sur l'accueil de jour des enfants
+( RSV 211.22.1)
 
 Art. 11
 
 lien vers article
 
-Comm. A :
+Comm. A : Ordonnance fédérale du 19.10.1977 réglant le placement d'enfants à des ﬁns d'entretien et en
+vue d'adoption (RS 211.222.338)
 
 Art. 16
 
 lien vers article
 
-Comm. A :
+Comm. A : Ordonnance fédérale du 19.10.1977 réglant le placement d'enfants à des ﬁns d'entretien et en
+vue d'adoption (RS 211.222.338)
 
 Art. 17
 
 lien vers article
 
-Comm. A :
+Comm. A : Règlement d'application du 13.12.2006 de la loi du 20.06.2006 sur l'accueil de jour des enfants
+( RSV 211.22.1)
 
 Art. 18
 
 lien vers article
 
-Comm. A :
+Comm. A : Ordonnance fédérale du 19.10.1977 réglant le placement d'enfants à des ﬁns d'entretien et en
+vue d'adoption (RS 211.222.338)
 
 Art. 19
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 28.02.1956 sur les communes ( RSV 175.11)
 
 Art. 41
 
 lien vers article
 
-Comm. A :
+Comm. A : Règlement d'application du 13.12.2006 de la loi du 20.06.2006 sur l'accueil de jour des enfants
+( RSV 211.22.1)
+
 Art. 44
 
 lien vers article
 
-Comm. A :
-
-en vigueur
+Comm. A : Loi du 23.09.2008 d'application de la loi fédérale sur les allocations familiales et sur des
+prestations cantonales en faveur de la famille (RSV 836.01)
 
 Art. 48
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 23.09.2008 d'application de la loi fédérale sur les allocations familiales et sur des
+prestations cantonales en faveur de la famille (RSV 836.01)
 
 Art. 51
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 22.02.2005 sur les subventions ( RSV 610.15)
 
 Art. 55
 
 lien vers article
 
-Comm. A :
-Comm. B :
-Comm. C :
+Comm. A : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
+Comm. B : Loi du 04.05.2004 sur la protection des mineurs ( RSV 850.41)
+Comm. C : Loi du 28.02.1956 sur les communes ( RSV 175.11)
 
 Art. 56
 
 lien vers article
 
-Comm. A :
+Comm. A : Ordonnance fédérale du 19.10.1977 réglant le placement d'enfants à des ﬁns d'entretien et en
+vue d'adoption (RS 211.222.338)
 
 Art. 59
 
 lien vers article
 
-Comm. A :
+Comm. A : Cet arrêté n'a pas encore été adopté par le Conseil d'Etat
 
 Art. 62
 
 lien vers article
 
-Comm. A :
+Comm. A : Règlement d'application du 13.12.2006 de la loi du 20.06.2006 sur l'accueil de jour des enfants
+( RSV 211.22.1)
