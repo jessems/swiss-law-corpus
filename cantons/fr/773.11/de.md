@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "773.11"
 title: "Vollzugsverordnung zum Bundesgesetz über die Nutzbarmachung der Wasserkräfte"
 lang: "de"
-version: "2005-04-01"
-source: "https://www.lexfind.ch/tolv/22731/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/22733/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5177"
 format: "pdf"
 ---
@@ -56,8 +56,11 @@ Widerspruch steht.
 3 Diese Rechte können ohne Erlaubnis des Staatsrates nicht abgetreten
 werden.
 Art. 4
+
 15 BG
+
 1 Sollte der Bund die Regulierung des Wasserstandes und des Abflusses
+
 der Saane sowie die Schaffung künstlicher Sammelbecken anordnen, kann
 der Staatsrat die beteiligten Gemeinden, Körperschaften und Privaten im
 Verhältnis zu den Vorteilen, welche ihnen aus der Ausführung dieser
@@ -85,12 +88,13 @@ persönlichen
 Verantwortlichkeit freien Zutritt zu den Wasserwerken.
 Art. 7
 32 BG
-1 Die Nutzbarmachung der Wasserläufe wird einlässlich durch das
+Die Nutzbarmachung der Wasserläufe wird einlässlich durch das
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (Art. 302 bis
 310) geregelt.
 2 Schwierigkeiten, die in diesem Gesetz nicht vorgesehen sind und in den
 Rahmen des Artikels 32 Abs. 2 des Bundesgesetzes einschlagen,
 namentlich Uneinigkeiten, die sich ergeben können aus der Stauung des
+1
 
 2
 
@@ -130,13 +134,15 @@ Die Verleihung von Wasserrechten auf dem Gebiete des Kantons erfolgt
 durch den Staatsrat.
 Art. 11
 60 BG
-1 Das Konzessionsgesuch wird dem Oberamtmann eingereicht mit
+Das Konzessionsgesuch wird dem Oberamtmann eingereicht mit
 folgenden Angaben:
 a) Name und Wohnort des Gesuchstellers;
 b) Name des Gewässers und Bezeichnung der Gemeinde, auf deren
 Gebiet das Wasserwerk erstellt werden soll;
 c) eine bei niedrigem Wasserstand vorgenommene Messung der von dem
 zu benützenden Wasserlauf gelieferten Wassermenge;
+
+1
 
 3
 
@@ -219,15 +225,15 @@ Art. 15
 Die Rechte und Pflichten des Konzessionärs werden vom Staatsrat innert
 den vom Bundesgesetz zu diesem Zwecke gesetzten Grenzen bezeichnet.
 Art. 16
-1
 Uneinigkeiten zwischen den Nutzungsberechtigten desselben
 Wasserlaufes bezüglich des Umfanges ihrer Rechte werden von den
 Gerichten entschieden.
 2 Enthält das Bundesgesetz oder die Konzessionsurkunde nicht eine
 gegenteilige Bestimmung, so werden Streitigkeiten zwischen dem
 Konzessionär und der Konzessionsbehörde bezüglich der Rechte und
-Pflichten, die aus der Konzession hervorgehen, vor das Verwaltungsgericht
+Pflichten, die aus der Konzession hervorgehen, vor das Kantonsgericht
 gebracht.
+1
 
 5
 
@@ -244,9 +250,11 @@ bestehenden Benützungsrechte fest.
 solche betrachtet werden.
 Art. 18
 1 Vorliegender Beschluss tritt gleichzeitig mit dem Bundesgesetz, also am
+
 1. Januar 1918 in Kraft. Er wird im Amtsblatt veröffentlicht, in Heften
 gedruckt und der Gesetzessammlung einverleibt.
-2 Die Raumplanungs-, Umwelt- und Baudirektion sorgt für dessen Vollzug.
+2 Die Raumplanungs-, Umwelt- und Baudirektion sorgt für dessen
+Vollzug.
 ———————
 
 Genehmigung

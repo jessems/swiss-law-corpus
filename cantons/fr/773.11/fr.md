@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "773.11"
 title: "Vollzugsverordnung zum Bundesgesetz über die Nutzbarmachung der Wasserkräfte"
 lang: "fr"
-version: "2005-04-01"
-source: "https://www.lexfind.ch/tolv/22731/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/22733/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5177"
 format: "pdf"
 ---
@@ -41,14 +41,12 @@ Conseil d’Etat.
 2 Sont réservés toutefois les droits en exercice au moment de l’entrée en
 vigueur du présent arrêté, pour autant que cet exercice n’est pas contraire
 aux prescriptions fédérales et cantonales sur la police des eaux.
-
+3 Ces droits ne peuvent être cédés sans l’autorisation du Conseil d’Etat.
 1
 
 Utilisation des forces hydrauliques – A
 
 773.11
-
-3 Ces droits ne peuvent être cédés sans l’autorisation du Conseil d’Etat.
 
 Art. 4
 15 LF
@@ -75,7 +73,7 @@ leur responsabilité personnelle, libre accès dans les installations
 hydrauliques.
 Art. 7
 32 LF
-1 L’utilisation des cours d’eau est réglementée en détail par la loi
+L’utilisation des cours d’eau est réglementée en détail par la loi
 d’application du code civil suisse (art. 302 à 310).
 2 Les difficultés non prévues par cette loi et rentrant dans le cadre de
 l’article 32, alinéa 2 de la loi fédérale, spécialement les contestations qui
@@ -85,6 +83,9 @@ Conseil d’Etat.
 3 Pour concilier les intérêts des usagers, le Conseil d’Etat peut, sur
 demande des intéressés et s’il le juge nécessaire, restreindre l’exercice de
 droits acquis. Il fixe, dans ce cas, l’indemnité à payer de ce chef par les
+usagers. La décision fixant cette indemnité peut être attaquée dans les vingt
+jours devant le juge civil.
+1
 
 2
 
@@ -92,8 +93,6 @@ Utilisation des forces hydrauliques – A
 
 773.11
 
-usagers. La décision fixant cette indemnité peut être attaquée dans les vingt
-jours devant le juge civil.
 Art. 8
 33 LF
 1 Le Conseil d’Etat détermine, sous réserve de recours au Tribunal fédéral,
@@ -112,8 +111,11 @@ Art. 10
 Les concessions de droits d’eau sur le territoire du canton sont accordées
 par le Conseil d’Etat.
 Art. 11
+
 60 LF
+
 1 La demande de concession est adressée au préfet, avec les indications
+
 suivantes :
 a) le nom et le domicile du requérant ;
 b) le nom du cours d’eau et la désignation de la commune sur le territoire
@@ -129,15 +131,15 @@ l’échelle de 1 :1000, indiquant les limites des propriétés voisines
 jusqu’à la distance de 50 mètres des futures installations, les noms des
 propriétaires et les articles du cadastre, les routes, chemins et sentiers
 publics, les bâtiments et, enfin, les diverses installations hydrauliques
+projetées ; l’endroit où atteindront, en amont, les hautes eaux, par suite
+de leur refoulement, ainsi que la place précise où s’effectuera la rentrée
+des eaux déviées dans le lit naturel, en aval ;
 3
 
 Utilisation des forces hydrauliques – A
 
 773.11
 
-projetées ; l’endroit où atteindront, en amont, les hautes eaux, par suite
-de leur refoulement, ainsi que la place précise où s’effectuera la rentrée
-des eaux déviées dans le lit naturel, en aval ;
 f) un profil en long, à l’échelle de 1 :1000, du cours d’eau, du barrage,
 des canaux d’amenée et de décharge et des diverses chutes, indiquant
 la ligne du courant et ses différents niveaux, rattachés au point le plus
@@ -173,6 +175,11 @@ préfecture, par écrit et dans le délai péremptoire de 30 jours, à partir de
 seconde publication.
 2 Le préfet transmet la demande, avec le résultat des publications
 intervenues, au Conseil d’Etat, qui accorde ou refuse la concession.
+Art. 13
+60 LF
+La prise d’eau ne peut être concédée qu’au propriétaire du fonds riverain
+ou qu’avec son consentement, sauf le cas d’expropriation pour cause
+d’utilité publique.
 
 4
 
@@ -180,11 +187,6 @@ Utilisation des forces hydrauliques – A
 
 773.11
 
-Art. 13
-60 LF
-La prise d’eau ne peut être concédée qu’au propriétaire du fonds riverain
-ou qu’avec son consentement, sauf le cas d’expropriation pour cause
-d’utilité publique.
 Art. 14
 60 LF
 En cas d’octroi de la concession demandée, toutes les pièces et
@@ -203,20 +205,27 @@ l’étendue de leurs droits sont du ressort des tribunaux.
 2 Sauf disposition contraire de la loi fédérale ou de l’acte de concession,
 les contestations entre le concessionnaire et l’autorité concédante au sujet
 des droits et des obligations découlant de la concession sont portées devant
-le Tribunal administratif.
+le Tribunal cantonal.
 CHAPITRE IV
 Dispositions finales
 Art. 17
+
 75 LF
+
 1 Une enquête publique, faite par le moyen de la Feuille officielle, établira
+
 les droits d’utilisation existants.
+
 2 Les droits non produits pourront être déclarés nuls ou présumés tels.
+
 Art. 18
 1 Le présent arrêté entre en vigueur en même temps que la loi fédérale, soit
+
 le 1er janvier 1918. Il sera publié par la voie de la Feuille officielle,
 imprimé en livrets et inséré au Bulletin des lois.
 2 La Direction de l’aménagement, de l’environnement et des constructions
 pourvoit à son exécution.
+
 5
 
 Utilisation des forces hydrauliques – A
