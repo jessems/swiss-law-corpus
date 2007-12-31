@@ -3,120 +3,86 @@ jurisdiction: "LU"
 number: "853"
 title: "Vollziehungsverordnung zum Bundesgesetz über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen vom 28. September 1956"
 lang: "de"
-version: "1957-04-01"
-source: "https://www.lexfind.ch/tolv/58465/de"
+version: "2008-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/853/versions/2388/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11053"
-format: "pdf"
+format: "lexwork"
 ---
 
-Vollziehungsverordnung
-zum Bundesgesetz über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen vom 28. September
-1956
-vom 18. März 1957 *
+853
+
+Vollziehungsverordnung<br>zum Bundesgesetz über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen vom 28. September 1956
+
+vom 18.03.1957 (Stand 01.01.2008)
+
 Der Regierungsrat des Kantons Luzern,
-in Ausführung des Bundesgesetzes über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen vom 28. September 1956 1,
+
+in Ausführung des Bundesgesetzes über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen vom 28. September 1956[^1],
+
 auf Antrag des Justizdepartementes,
 
 beschliesst:
 
-§1
+###### § 1 Zuständige Behörden
 
-Zuständige Behörden 2
+<sup>1</sup> Für den Vollzug des Bundesgesetzes über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen sind zuständig:
 
-Für den Vollzug des Bundesgesetzes über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen sind zuständig:
-1. der Regierungsrat;
-2. das Justizdepartement;
-3. das Einigungsamt.
+- 1. der Regierungsrat;
+- 2. das Gesundheits- und Sozialdepartement[^2];
+- 3. das Einigungsamt.
 
-§2
+###### § 2 1. Regierungsrat
 
-1. Regierungsrat
+<sup>1</sup> Der Regierungsrat beschliesst über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen, deren Geltungsbereich sich auf das Gebiet des Kantons Luzern oder auf einen Teil desselben beschränkt (Art. 7 Abs. 2, Art. 12 BG).
 
-Der Regierungsrat beschliesst über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen, deren
-Geltungsbereich sich auf das Gebiet des Kantons Luzern oder auf einen Teil desselben beschränkt (Art. 7
-Abs. 2, Art. 12 BG).
-1
+<sup>2</sup> Dem Regierungsrat liegen ausserdem ob:
 
-2
+- a. der Entscheid über eine Änderung der Allgemeinverbindlicherklärung (Art. 16 Abs. 1 BG);
+- b. der Entscheid über die Ausserkraftsetzung der Allgemeinverbindlicherklärung (Art. 17 Abs. 1 und 18 BG);
+- c. die Einsetzung eines besondern Kontrollorgans und die Bezeichnung von Gegenstand und Umfang der Kontrolle (Art. 6 Abs. 1 und 2 BG);
+- d. die Auflage der Kontrollkosten zu Lasten der Vertragsparteien (Art. 6 Abs. 3 BG);
+- e. die Aufsicht über allgemeinverbindlicherklärte Ausgleichskassen oder andere Einrichtungen im Sinn von Art. 323<sup>ter</sup> Abs. 1 lit. b des Obligationenrechts (Art. 5 Abs. 2 BG);
+- f. der Erlass der Kostenverfügungen (Art. 15 Abs. 2 BG).
 
-Dem Regierungsrat liegen ausserdem ob:
+###### § 3 2. Gesundheits- und Sozialdepartement
 
-a.
+<sup>1</sup> Das Gesundheits- und Sozialdepartement leitet das vorbereitende Verfahren und stellt dem Regierungsrat über Gesuche um Allgemeinverbindlicherklärung Antrag.
 
-der Entscheid über eine Änderung der Allgemeinverbindlicherklärung (Art. 16 Abs. 1 BG);
+<sup>2</sup> Dem Gesundheits- und Sozialdepartement stehen insbesondere zu:
 
-b. der Entscheid über die Ausserkraftsetzung der Allgemeinverbindlicherklärung (Art. 17 Abs. 1 und 18 BG);
-c.
+- a. die Entgegennahme und Prüfung der Anträge auf Allgemeinverbindlicherklärung (Art. 8 Abs. 1 BG);
+- b. die Erteilung von Weisungen für die Ergänzung der Anträge (Art. 8 Abs. 3 BG);
+- c. die Vornahme von Veröffentlichungen (Art. 9 und 14 BG);
+- d. die Entgegennahme und Begutachtung von Einsprachen (Art. 10 Abs. 1 und 2 BG);
+- e. die Ernennung unabhängiger Sachverständiger (Art. 11 BG);
+- f. die Entgegennahme der Mitteilungen über die Abänderung oder Aufhebung von allgemeinverbindlicherklärten Bestimmungen von Gesamtarbeitsverträgen (Art. 16 Abs. 2, Art. 17 Abs. 2 BG).
 
-die Einsetzung eines besondern Kontrollorgans und die Bezeichnung von Gegenstand und Umfang der Kontrolle (Art. 6 Abs. 1 und 2 BG);
+###### § 4 3. Einigungsamt
 
-d. die Auflage der Kontrollkosten zu Lasten der Vertragsparteien (Art. 6 Abs. 3 BG);
-e.
+<sup>1</sup> Das kantonale Einigungsamt ist endgültig für den Entscheid von Streitigkeiten über den räumlichen, beruflichen, betrieblichen oder zeitlichen Geltungsbereich der Allgemeinverbindlicherklärung zuständig (Art. 12 Abs. 4 BG).
 
-die Aufsicht über allgemeinverbindlicherklärte Ausgleichskassen oder andere Einrichtungen im Sinne von Art. 323 ter Abs. 1 lit. b des
+###### § 5 Kosten
 
-Obligationenrechts (Art. 5 Abs. 2 BG);
-f.
+<sup>1</sup> Beschlüsse über Allgemeinverbindlicherklärungen sind kostenfrei. Die Auslagen für die Veröffentlichung von Anträgen und Beschlüssen, für Sachverständigengutachten und allfällige weitere Kosten sind von den Vertragsparteien zu tragen (Art. 15 Abs. 1 BG).
 
-§3
+###### § 6 Inkrafttreten
 
-der Erlass der Kostenverfügungen (Art. 15 Abs. 2 BG).
+<sup>1</sup> Die Verordnung tritt am 1. April 1957 in Kraft. Die Verordnung vom 31. Januar 1944[^3] wird aufgehoben.
 
-2. Justizdepartement
+V XV 435
 
-Das Justizdepartement leitet das vorbereitende Verfahren und stellt dem Regierungsrat über Gesuche um
-Allgemeinverbindlicherklärung Antrag.
-1
+# Änderungstabelle - nach Paragraf
 
-2
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 18.03.1957 | 01.04.1957 | Erstfassung | V XV 435 |
 
-Dem Justizdepartement stehen insbesondere zu:
+# Änderungstabelle - nach Beschlussdatum
 
-a.
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 18.03.1957 | 01.04.1957 | Erlass | Erstfassung | V XV 435 |
 
-die Entgegennahme und Prüfung der Anträge auf Allgemeinverbindlicherklärung (Art. 8 Abs. 1 BG);
-
-b. die Erteilung von Weisungen für die Ergänzung der Anträge (Art. 8 Abs. 3 BG);
-
-c.
-
-die Vornahme von Veröffentlichungen (Art. 9 und 14 BG);
-
-d. die Entgegennahme und Begutachtung von Einsprachen (Art. 10 Abs. 1 und 2 BG);
-e.
-
-die Ernennung unabhängiger Sachverständiger (Art. 11 BG);
-
-f. die Entgegennahme der Mitteilungen über die Abänderung oder Aufhebung von allgemeinverbindlicherklärten Bestimmungen von
-Gesamtarbeitsverträgen (Art. 16 Abs. 2, Art. 17 Abs. 2 BG).
-
-§4
-
-3. Einigungsamt
-
-Das kantonale Einigungsamt ist endgültig für den Entscheid von Streitigkeiten über den räumlichen, beruflichen, betrieblichen oder zeitlichen
-Geltungsbereich der Allgemeinverbindlicherklärung zuständig (Art. 12 Abs. 4 BG).
-
-§5
-
-Kosten
-
-Beschlüsse über Allgemeinverbindlicherklärungen sind kostenfrei. Die Auslagen für die Veröffentlichung von Anträgen und Beschlüssen, für
-Sachverständigengutachten und allfällige weitere Kosten sind von den Vertragsparteien zu tragen (Art. 15 Abs. 1 BG).
-
-§6
-
-Inkrafttreten
-
-Die Verordnung tritt am 1. April 1957 in Kraft. Die Verordnung vom 31. Januar 1944 3 wird aufgehoben.
-
-Luzern, 18. März 1957
-
-Im Namen des Regierungsrates
-Der Schultheiss: Kurzmeyer
-Der Staatsschreiber: Düring
-
-* V XV 435
-1 SR 221.215.311
-2 Die Randtitel (Marginalien) wurden aus drucktechnischen Gründen als Sachüberschriften gesetzt.
-3 V XIII 308
+[^1]: SR 221.215.311
+[^2]: Gemäss Änderung vom 5. Juni 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Januar 2008 (G 2007 177), wurde in den §§ 1 und 3 die Bezeichnung «Justiz- und Sicherheitsdepartement» durch «Gesundheits- und Sozialdepartement» ersetzt.
+[^3]: V XIII 308
