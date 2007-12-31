@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/236_236_236"
 title: "Verordnung vom 8. Dezember 1997 über die Lebensmittelkontrolle in der Armee (VLKA)"
 short: "VLKA"
 lang: "de"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/236_236_236/20070401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-236_236_236-20070401-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/236_236_236/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-236_236_236-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 817.45
 
 (VLKA)
-vom 8. Dezember 1997 (Stand am 1. April 2007)
+vom 8. Dezember 1997 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 35 und 37 des Lebensmittelgesetzes vom 9. Oktober 19921
@@ -153,17 +153,7 @@ nach Artikel 31 Absatz 2 LMG.
 
 nach den Artikeln 28–31 LMG informieren die kantonalen Vollzugsbehörden das
 zuständige Bundesamt nach Artikel 5 Absätze 1 und 2 sowie den Vet D A.
-Art. 8
-
-Rechtsschutz
-
-1 Ist die Schweizerische Eidgenossenschaft Verfügungsadressatin über Massnahmen
-
-nach den Artikeln 28–30 LMG, kann sie, vertreten durch den Vet D A, gegen den
-letztinstanzlichen kantonalen Beschwerdeentscheid Verwaltungsbeschwerde an das
-zuständige Bundesamt nach Artikel 5 Absätze 1 und 2 erheben. Das Bundesamt entscheidet endgültig. Es gelten die Fristen von Artikel 55 LMG.
-2 In den übrigen Fällen gelten die Artikel 52–57 LMG.
-
+Art. 88
 Art. 9
 
 Vollzug
@@ -174,6 +164,11 @@ Art. 10
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1998 in Kraft.
+
+8
+
+Aufgehoben durch Ziff. IV 36 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
 3
 
