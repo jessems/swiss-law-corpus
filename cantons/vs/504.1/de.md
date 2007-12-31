@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "504.1"
 title: "Ausführungsgesetz zum Bundesgesetz über die Armee und die Militärverwaltung"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/96291/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/96295/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18995"
 format: "pdf"
 ---
@@ -13,10 +13,9 @@ format: "pdf"
 -1-
 
 Ausführungsgesetz
-zum Bundesgesetz über die Armee
-und die Militärverwaltung (AGMG)
+zum Bundesgesetz über die Armee und die Militärverwaltung (AGMG)
 vom 11. Februar 1998
-
+______________________________________________________________
 Der Grosse Rat des Kantons Wallis
 eingesehen das Bundesgesetz vom 3. Februar 1995 über die Armee und die
 Militärverwaltung MG;
@@ -49,16 +48,14 @@ und der andere für das Unterwallis.
 2
 Die Kreise sind in Sektionen aufgeteilt. Ihre Anzahl sowie ihre Aufteilung
 zwischen den sprachlichen Regionen wird durch einen Beschluss des Staatsrates festgelegt.
-
-504.1
--21
-
-Art. 4
+Art. 41
 Kompetenzen des Staatsrates
 1
 Der Staatsrat übt die allgemeine Aufsicht über alle dem Kanton obliegenden
 Militärbelange aus. Er erlässt die sich aus seiner Regierungsverantwortung
-ergebenden Verordnungen, Reglemente und Weisungen.
+
+504.1
+-2ergebenden Verordnungen, Reglemente und Weisungen.
 2
 Wenn die Mittel der zivilen Behörden zur Bewältigung schwerwiegender
 Bedrohungen der inneren Sicherheit des Kantons nicht mehr ausreichen, ist der
@@ -73,6 +70,25 @@ Kompetenz des Departements
 Das Departement organisiert, verwaltet und koordiniert alle durch das MG
 vorgeschriebenen Aufgaben, welche nicht in die Zuständigkeit des Staatsrates
 fallen.
+Art. 5bis2 Leistungsverträge und Zurverfügungstellung von Infrastrukturen
+1
+Der Kanton kann mit dem Bund Leistungsverträge über die Beauftragung mit
+der Bewirtschaftung und dem Unterhalt des Armeematerials im Sinne von Artikel 106a Absatz 2 des Bundesgesetzes vom 3. Februar 1995 über die Armee
+und die Militärverwaltung abschliessen.
+2
+Er kann mit dem Bund im Rahmen der Ausführung des vorerwähnten Bundesgesetzes andere Leistungsverträge, insbesondere über Leistungen bei der
+Bewirtschaftung, sowie Verträge über die Zurverfügungstellung oder die Vermietung von Infrastrukturen abschliessen.
+3
+Diese Verträge müssen für den Kanton den Grundsatz der Deckung der jeweiligen Kosten respektieren.
+4
+Die Kompetenz zum Abschluss solcher Verträge liegt beim Staatsrat, unter
+Vorbehalt der Genehmigung durch den Grossen Rat für jene Verträge, deren
+Bruttoausgaben zu Lasten des Kantons zehn Millionen Franken übersteigen.
+5
+Der Staatsrat kann seine Kompetenz weder an das Departement noch an die
+Dienststellen delegieren.
+6
+Die Verträge müssen die integrierte Mehrjahresplanung einhalten.
 Art. 6
 Anwendungs- und Ausführungsbestimmungen
 1
@@ -84,7 +100,12 @@ a) die Anerkennung der militärischen Schiessvereine, die den durch die Bundesge
 b) die Ernennung der kantonalen Schiesskommissionen;
 c) die Aufsicht über das Schiesswesen und die Sicherheitsmassnahmen;
 d) die für die Anordnung von disziplinarischen Sanktionen zuständigen Behörden.
-Art. 7
+
+504.1
+-3-
+
+504.1
+-4Art. 7
 Verfahren
 Unter Vorbehalt des Bundesrechts und der Sondergesetzgebung wird das Verfahren durch das Gesetz vom 6. Oktober 1976 über das Verwaltungsverfahren
 und die Verwaltungsrechtspflege (VVRG) geregelt.
@@ -98,19 +119,20 @@ So angenommen in zweiter Lesung im Grossen Rat zu Sitten, den 11. Februar
 1998.
 Der Präsident des Grossen Rates: Daniel Perruchoud
 Die Sekretäre: Hans-Peter Constantin, Grégoire Dayer
-
-504.1
--3Titel und Änderungen
+Titel und Änderungen
 
 Publikation
 
-AG zum BG über die Armee und die Mili tärve rwaltung vom 11. Fe bruar 1998
-GS/VS 1998, 190
-1
-Änderung vom 4. Dezember 2003: n.W.: Art. Abl. Nr. 52/2003
-2, 4
-a.: aufgehoben; n.: neu; n.W .: neuer Wortlaut
-
 In Kraft
-1.1.1999
-1.1.2004
+
+AG zum BG über die Armee und die Mili tärve rwaltung vo m 11. Fe bruar 1998
+GS/VS 1998, 190 1.1.1999
+1
+Änderung vom 4. Dezember 2003: n.W.: Art.
+GS/VS 2003, 37 1.1.2004
+2, 4
+2
+Änderung vom 13. September 2007: n.: Art.
+5bis (gültig bis 31.12.2010)
+Abl. Nr. 52/2007 1.1.2008
+a.: aufgehoben; n.: neu; n.W .: neuer Wortlaut
