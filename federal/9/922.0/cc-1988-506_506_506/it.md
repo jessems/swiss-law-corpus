@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/506_506_506"
 title: "Legge federale del 20 giugno 1986 su la caccia e la protezione dei mammiferi e degli uccelli selvatici (Legge sulla caccia, LCP)"
 short: "LCP"
 lang: "it"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/506_506_506/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-506_506_506-20070501-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/506_506_506/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-506_506_506-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e degli uccelli selvatici
 922.0
 
 (Legge sulla caccia, LCP)
-del 20 giugno 1986 (Stato 1° maggio 2007)
+del 20 giugno 1986 (Stato 1° gennaio 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 24sexies capoverso 4, 24septies, 25 e 25bis della Costituzione federale1;2
@@ -359,7 +359,13 @@ provocati.
 6 Il Consiglio federale emana disposizioni per la protezione delle bandite federali di
 
 caccia e delle riserve per gli uccelli acquatici e di passo, d’importanza internazionale
-e nazionale. La Confederazione sopporta il 30–50 per cento delle spese di sorveglianza.
+e nazionale. Sulla base di accordi di programma la Confederazione accorda ai Cantoni indennità globali per le spese di vigilanza di tali riserve e aeree.6
+
+6
+
+Nuovo testo del per. giusta il n. II 31 della LF del 6 ott. 2006 (Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in
+vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
 
 5
 
@@ -375,9 +381,9 @@ Prevenzione dei danni causati dalla selvaggina
 1 I Cantoni prendono misure preventive contro i danni causati dalla selvaggina.
 2 Essi possono ognora ordinare o permettere misure contro singoli animali protetti o
 
-cacciabili che causano danni rilevanti. Possono affidare l’esecuzione di queste misure unicamente a persone titolari di un’autorizzazione di caccia o a organi di sorveglianza.6
+cacciabili che causano danni rilevanti. Possono affidare l’esecuzione di queste misure unicamente a persone titolari di un’autorizzazione di caccia o a organi di sorveglianza.7
 2bis Il Consiglio federale può designare le specie animali protette contro le quali
-l’Ufficio federale ordina le misure di cui al capoverso 2.7
+l’Ufficio federale ordina le misure di cui al capoverso 2.8
 3 I Cantoni stabiliscono le misure ammesse di autodifesa contro la selvaggina per la
 
 protezione di animali domestici, beni immobili e colture agricole. Il Consiglio federale designa le specie protette contro le quali possono essere prese queste misure di
@@ -398,17 +404,20 @@ contro i quali sono ammesse misure di autodifesa a tenore dell’articolo 12 cap
 per quanto non si tratti di danni insignificanti e siano state prese le misure che si
 potevano ragionevolmente pretendere per prevenire il danno. Le spese per siffatte
 misure possono essere computate nel calcolo dell’indennità.
-3 Per i danni causati dalla selvaggina di una bandita federale, la Confederazione sop-
+3 La Confederazione accorda ai Cantoni sulla base di accordi di programma inden-
 
-porta il 30–50 per cento del risarcimento.
+nità globali per le spese di risarcimento dei danni causati dalla selvaggina di una
+bandita federale.9
 4 Confederazione e Cantoni partecipano al risarcimento dei danni causati da certi
 
 animali protetti. Il Consiglio federale, sentiti i Cantoni, designa queste specie protette
 e determina le condizioni dell’obbligo di risarcimento.
 
-6
-
 7
+
+8
+
+9
 
 6
 
@@ -418,6 +427,8 @@ di disposizioni organizzative del diritto federale, in vigore dal 1° feb. 2003
 Introdotto dal n. II 11 dell’all. alla LF del 22 mar. 2002 concernente l’adeguamento di
 disposizioni organizzative del diritto federale, in vigore dal 1° feb. 2003
 (RU 2003 187 188; FF 2001 3431).
+Nuovo testo giusta il n. II 31 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore
+dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
 
 922.0
 
@@ -449,7 +460,7 @@ uccelli selvatici.
 Capitolo 6: Responsabilità civile e assicurazione
 Art. 15 Responsabilità civile
 1 Chi provoca danni nell’esercizio della caccia ne è responsabile.
-2 Per il rimanente valgono le disposizioni del Codice delle obbligazioni8 concernenti
+2 Per il rimanente valgono le disposizioni del Codice delle obbligazioni10 concernenti
 
 gli atti illeciti.
 Art. 16 Assicurazione
@@ -462,14 +473,14 @@ montare della somma assicurata.
 3 Le
 
 eccezioni derivanti dal contratto d’assicurazione o dalla legge federale del
-2 aprile 19089 sul contratto d’assicurazione non sono opponibili al danneggiato.
+2 aprile 190811 sul contratto d’assicurazione non sono opponibili al danneggiato.
 
 4 L’assicuratore ha un diritto di regresso contro lo stipulante o l’assicurato nella
 
 misura in cui egli potrebbe negare o ridurre la sua prestazione secondo il contratto
 d’assicurazione o la legge federale sul contratto d’assicurazione.
-8
-9
+10
+11
 
 RS 220
 RS 221.229.1
@@ -480,7 +491,7 @@ RS 221.229.1
 
 Caccia
 
-Capitolo 7: Disposizioni penali10
+Capitolo 7: Disposizioni penali12
 Art. 17
 
 Delitti
@@ -540,7 +551,7 @@ Contravvenzioni
 
 mente e senza autorizzazione:
 
-10
+12
 
 8
 
@@ -571,7 +582,7 @@ f.
 toglie dai nidi uova o piccoli di uccelli delle specie cacciabili;
 
 A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
-la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
+la chiave di conversione dell’art. 333 cpv. 2 – 6 del Codice penale (RS 311.0), nel testo
 della LF del 13. dic. 2002 (RU 2006 3459).
 
 922.0
@@ -599,7 +610,7 @@ Art. 19
 
 Applicazione alle persone giuridiche e alle società commerciali
 
-È applicabile l’articolo 6 della legge federale del 22 marzo 197411 sul diritto penale
+È applicabile l’articolo 6 della legge federale del 22 marzo 197413 sul diritto penale
 amministrativo.
 Art. 20
 
@@ -633,12 +644,12 @@ Perseguimento
 2 L’Ufficio federale di veterinaria persegue e giudica le infrazioni in rapporto con
 
 l’importazione, il transito o l’esportazione. Se vi è simultaneamente violazione della
-legge del 18 marzo 200512 sulle dogane, l’inchiesta è condotta dall’Amministrazione
-federale delle dogane che emana anche il decreto penale.13
+legge del 18 marzo 200514 sulle dogane, l’inchiesta è condotta dall’Amministrazione
+federale delle dogane che emana anche il decreto penale.15
 
-11
-12
 13
+14
+15
 
 RS 313.0
 RS 631.0
@@ -653,12 +664,12 @@ Caccia
 
 3 Se un atto costituisce contemporaneamente un’infrazione giusta il capoverso 2 e
 
-un’infrazione alla legge federale del 9 marzo 197814 sulla protezione degli animali,
-alla legge federale sulle dogane alla legge federale dell’8 dicembre 190515 sul commercio delle derrate alimentari e degli oggetti d’uso e consumo o alla legge federale
-del 1° luglio 196616 sulle epizoozie, che devono essere perseguite dalle medesime
+un’infrazione alla legge federale del 9 marzo 197816 sulla protezione degli animali,
+alla legge federale sulle dogane alla legge federale dell’8 dicembre 190517 sul commercio delle derrate alimentari e degli oggetti d’uso e consumo o alla legge federale
+del 1° luglio 196618 sulle epizoozie, che devono essere perseguite dalle medesime
 autorità amministrative federali, la pena inflitta sarà quella prevista per l’infrazione
 più grave; tale pena può essere aumentata adeguatamente.
-Art. 2217
+Art. 2219
 
 Obbligo di comunicazione
 
@@ -679,23 +690,23 @@ Risarcimento di danni
 L’affittuario, in zone con regime di riserva, e il Cantone o il Comune, nelle altre
 zone, hanno diritto di esigere il risarcimento del danno causato da un delitto di caccia
 o da una contravvenzione. Per il resto sono applicabili le disposizioni del Codice
-delle obbligazioni18.
+delle obbligazioni20.
 
-Capitolo 9: Esecuzione e procedura19
+Capitolo 9: Esecuzione e procedura21
 Art. 24
 
-Esecuzione da parte della Confederazione20
+Esecuzione da parte della Confederazione22
 
 Il Consiglio federale emana le disposizioni esecutive.
 
-14
-15
 16
 17
-
 18
 19
+
 20
+21
+22
 
 10
 
@@ -718,7 +729,7 @@ LF
 
 Art. 25
 
-Esecuzione da parte dei Cantoni21
+Esecuzione da parte dei Cantoni23
 
 1 L’esecuzione della presente legge incombe ai Cantoni sotto la sorveglianza della
 
@@ -728,11 +739,11 @@ Confederazione: Essi rilasciano tutte le autorizzazioni che non competono a un�
 tezione, la restrizione della lista delle specie cacciabili (art. 5 cpv. 4), la protezione
 degli animali contro i disturbi (art. 7 cpv. 4), la protezione dei giovani animali, delle
 loro madri e degli uccelli adulti (art. 7 cpv. 5), come anche le misure di autodifesa
-(art. 12 cpv. 3) devono essere approvate dalla Confederazione22.
+(art. 12 cpv. 3) devono essere approvate dalla Confederazione24.
 3 Tutti gli atti normativi cantonali concernenti la caccia devono essere comunicati
 all’Ufficio federale prima della loro entrata in vigore.
 
-Art. 25a23
+Art. 25a25
 Art. 26
 
 Diritto di perquisizione e di sequestro
@@ -746,20 +757,20 @@ Art. 27
 
 Abrogazione e modificazione di leggi federali
 
-1. La legge federale del 10 giugno 192524 sulla caccia e la protezione degli uccelli è
+1. La legge federale del 10 giugno 192526 sulla caccia e la protezione degli uccelli è
 abrogata.
-2. La legge federale del 1° luglio 196625 sulla protezione della natura e
+2. La legge federale del 1° luglio 196627 sulla protezione della natura e
 del paesaggio è modificata come segue:
 Art. 23
 ...
 
-21
-22
-
 23
-
 24
+
 25
+
+26
+27
 
 Nuovo testo giusta in n. 10 dell’all. alla LF del 21 mar. 2003 sull’ingegneria genetica,
 in vigore dal 1° gen. 2004 (RS 814.91).
@@ -771,7 +782,7 @@ Introdotto dal n. 10 dell’all. alla LF del 21 mar. 2003 sull’ingegneria gene
 amministrativo federale, con effetto dal 1° gen. 2007 (RS 173.32).
 [CS 9 552; RU 1954 455 n. I n. 7, 1959 953 art. 11 lett. c, 1962 852, 1971 855, 1977 1907
 art. 1, 2, 1981 497 art. 1]
-RS 451. Il testo qui appresso è inserito nella L menzionata.
+RS 451. La modifica qui appresso é inserita nella L menzionata.
 
 11
 
@@ -779,7 +790,7 @@ RS 451. Il testo qui appresso è inserito nella L menzionata.
 
 Caccia
 
-3. Il Codice delle obbligazioni26 è modificato come segue:
+3. Il Codice delle obbligazioni28 è modificato come segue:
 Art. 56 cpv. 3
 Abrogato
 Art. 28
@@ -799,10 +810,10 @@ Referendum e entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore 1° aprile 198827
+Data dell’entrata in vigore 1° aprile 198829
 
-26
-27
+28
+29
 
 12
 
