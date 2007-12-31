@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII E/1/3"
 title: "Vollzugsverordnung zur Energiegesetzgebung"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/36409/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/36410/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7262"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ die Nutzung erneuerbarer Energien. Das Departement kann diese Aufgabe
 durch Leistungsvereinbarung auf Dritte übertragen.
 
 2. Allgemeine Bestimmungen
-Art. 1
+Art. 1 *
 Begriffe
 1 Die Begriffsdefinitionen in Artikel 1 der Energieverordnung des Bundes
 (EnV) sowie in Ziffer 1 («Verständigung») der SIA Norm 380/1 (Ausgabe
@@ -59,7 +59,7 @@ Begriffe
 
 GS I A/1/1; VII E/1/1; VII E/1/2
 
-7. 5. 2006 – 30/31
+1. 7. 2008 – 33
 
 1
 
@@ -67,7 +67,7 @@ VII E/1/3
 
 Energiegesetzgebung – VV
 
-2001), gelten, soweit sie in der vorliegenden Verordnung vorkommen, analog.
+2007), gelten, soweit sie in der vorliegenden Verordnung vorkommen, analog.
 2 Darüber hinaus bedeuten in dieser Verordnung:
 a. Baute/Gebäude: im Erdboden eingelassene oder darauf stehende, künstlich geschaffene, auf Dauer angelegte bauliche Einrichtung, die einen
 Raum zum Schutze von Menschen und Sachen gegen äussere, namentlich atmosphärische Einflüsse mehr oder weniger vollständig abschliesst;
@@ -89,23 +89,26 @@ Empfehlung der Energiefachstellenkonferenz fest.
 2 Die nachfolgenden Fachnormen umschreiben den neusten Stand der
 Technik:
 a. Norm SIA 180 «Wärme- und Feuchteschutz im Hochbau», Ausgabe 1999;
-b. Empfehlung SIA V382/1 «Technische Anforderungen an lüftungstechnischen Anlagen», Ausgabe 1992;
-c. Empfehlung SIA V382/3 «Bedarfsermittlung für lüftungstechnische Anlagen», Ausgabe 1992;
+b. Empfehlung SIA V382/1 «Technische Anforderungen an lüftungstechnischen Anlagen», Ausgabe 2007;
+c. Norm SIA 382/1 «Lüftungstechnische Klimaanlagen – Allgemeine Grundlagen und Anforderungen», Ausgabe 2007;
 d. Norm SIA 384/1 «Zentralheizungen», Ausgabe 1991;
 e. Empfehlung SIA 384/2 «Wärmeleistungsbedarf von Gebäuden», Ausgabe
-1982;
-f. Richtlinie SWKI 395-3 «Jährlicher Energiebedarf von lüftungstechnischen
-Anlagen», Ausgabe 1998;
-g. Norm SIA 380/1 «Thermische Energie im Hochbau», Ausgabe 2001;
-h. Empfehlung SIA 380/4 «Elektrische Energie im Hochbau».
-3
-Soweit die nachfolgenden Bestimmungen von diesen Fachnormen abweichen, gehen diese den Fachnormen vor.
+2003;
+f. Norm SIA 380/1 «Thermische Energie im Hochbau», Ausgabe 2007;
+g. Empfehlung SIA 380/4 «Elektrische Energie im Hochbau», Ausgabe 2007;
+h. . . . . . .**
+
+** Aufgehoben RR 11. Dezember 2007 per 1. Januar 2008
 
 2
 
 Energiegesetzgebung – VV
 
 VII E/1/3
+
+3 Soweit die nachfolgenden Bestimmungen von diesen Fachnormen abwei-
+
+chen, gehen diese den Fachnormen vor.
 
 3. Energieversorgung
 Art. 2a
@@ -114,20 +117,20 @@ Erweiterung einer Anlage zur Gewinnung von Energie mit einer elektrischen
 Leistung von mehr als 200 kW bis 1 MW (Art. 3 Abs. 1 Energiegesetz).
 
 4. Wärmeschutz von Gebäuden
-Art. 3
+Art. 3 *
 Anforderungen und Nachweis
-1
-Die Anforderungen an den Wärmeschutz von Gebäuden richten sich – ausser bei Kühlräumen und Gewächshäusern – nach der Norm SIA 380/1 «Thermische Energie im Hochbau», Ausgabe 2001.
-2 Für den Nachweis sind für den Kanton Glarus die Daten der Klimastation
+1 Die Anforderungen an den Wärmeschutz von Gebäuden richten sich – ausser bei Kühlräumen und Gewächshäusern – nach der Norm SIA 380/1 «Thermische Energie im Hochbau», Ausgabe 2007.
+2
+Für den Nachweis sind für den Kanton Glarus die Daten der Klimastation
 Glarus zu verwenden (Anhang 1).
-3
-Der Systemnachweis für Umbauten und Umnutzungen hat alle Räume zu
+3 Der Systemnachweis für Umbauten und Umnutzungen hat alle Räume zu
 umfassen, die Bauteile aufweisen, die vom Umbau oder von der Umnutzung
 betroffen werden. Die vom Umbau oder der Umnutzung nicht betroffenen
 Räume können ebenfalls in den Systemnachweis einbezogen werden. Der
 Heizwärmebedarf darf den in früher erteilten Baubewilligungen direkt oder
 indirekt über Einzelanforderungen geforderten Grenzwert nicht überschreiten.
-4 Bei Umbauten und Umnutzungen gelten die Einzelanforderungen für alle
+4
+Bei Umbauten und Umnutzungen gelten die Einzelanforderungen für alle
 vom Umbau oder von der Umnutzung betroffenen Bauteile. Für neue Bauteile gelten die Einzelanforderungen für Neubauten.
 
 Art. 4
@@ -143,9 +146,7 @@ c. gegen Erdreich oder ungeheizte Räume: 10°C.
 Für Kühl- und Tiefkühlräume mit weniger als 30 m3 Nutzvolumen sind die
 Anforderungen auch erfüllt, wenn die umschliessenden Bauteile einen mittleren U-Wert von U ≤ 0,15 W/m2 K einhalten.
 
-Art. 5
-Gewächshäuser
-Gewerbliche und landwirtschaftliche Gewächshäuser, in denen für die Aufzucht, Produktion oder Vermarktung von Pflanzen vorgegebene Wachs7. 5. 2006 – 30/31
+1. 7. 2008 – 33
 
 3
 
@@ -153,26 +154,28 @@ VII E/1/3
 
 Energiegesetzgebung – VV
 
-tumsbedingungen aufrecht erhalten werden müssen, gelten die Anforderungen gemäss der Empfehlung der Energiefachstellenkonferenz Nr. 5
+Art. 5
+Gewächshäuser
+Gewerbliche und landwirtschaftliche Gewächshäuser, in denen für die Aufzucht, Produktion oder Vermarktung von Pflanzen vorgegebene Wachstumsbedingungen aufrecht erhalten werden müssen, gelten die Anforderungen gemäss der Empfehlung der Energiefachstellenkonferenz Nr. 5
 «Gewächshäuser».
 
 5. Anforderung an haustechnische Anlagen
 Art. 6
 Wassererwärmer und Wärmespeicher
-1
-
-Wassererwärmer sowie Warmwasser- und Wärmespeicher, für die nach
+1 Wassererwärmer sowie Warmwasser- und Wärmespeicher, für die nach
 Bundesrecht keine energetischen Anforderungen bestehen, dürfen bezüglich allseitiger Wärmedämmung die Dämmstärken gemäss Anhang 2 nicht
 unterschreiten.
-2 Wassererwärmer sind für eine Betriebstemperatur von max. 60° C auszulegen. Ausgenommen sind Wassererwärmer, deren Temperatur aus betrieblichen oder aus hygienischen Gründen höher sein muss.
+2
+Wassererwärmer sind für eine Betriebstemperatur von max. 60° C auszulegen. Ausgenommen sind Wassererwärmer, deren Temperatur aus betrieblichen oder aus hygienischen Gründen höher sein muss.
+
 Art. 7
 Wärmeverteilung und -abgabe
 1 Die Vorlauftemperaturen für neue oder ersetzte Wärmeabgabesysteme
 dürfen bei der massgebenden Auslegetemperatur höchstens 50° C betragen.
 Ausgenommen sind Hallenheizungen mittels Bandstrahler sowie Heizungssysteme für Gewächshäuser und ähnliches, sofern diese nachgewiesenermassen eine höhere Vorlauftemperatur benötigen.
-2
-Für Umbauten, in denen infolge Auslegung der Heizflächen die Vorlauftemperatur erhöht werden muss, ist ein Nachweis zu erbringen.
-3 Folgende neue oder im Rahmen eines Umbaus neu erstellte Installationen
+2 Für Umbauten, in denen infolge Auslegung der Heizflächen die Vorlauftemperatur erhöht werden muss, ist ein Nachweis zu erbringen.
+3
+Folgende neue oder im Rahmen eines Umbaus neu erstellte Installationen
 inklusive Armaturen und Pumpen sind durchgehend mindestens mit den
 Dämmstärken gemäss Anhang 3 gegen Wärmeverluste zu dämmen:
 a. Verteilleitungen der Heizung in unbeheizten Räumen;
@@ -182,11 +185,6 @@ d. Warmwasserleitungen vom Speicher bis zum Verteiler (inkl. Verteiler).
 4 In begründeten Fällen wie z. B. bei Kreuzungen, Wand- und Deckendurchbrüchen, bei maximalen Vorlauftemperaturen von 30° C und bei Armaturen,
 Pumpen usw. können die Dämmstärken reduziert werden. Die angegebenen
 Dämmstärken gelten für Betriebstemperaturen bis 90° C, bei höheren Betriebstemperaturen sind die Dämmstärken angemessen zu erhöhen.
-5
-Bei erdverlegten Leitungen dürfen die UR-Werte gemäss Anhang 4 nicht
-überschritten werden.
-6 Beim Ersatz des Wärmeerzeugers sind frei zugängliche Leitungen den
-Anforderungen gemäss Absatz 3 anzupassen, soweit es die örtlichen Platzverhältnisse zulassen.
 
 4
 
@@ -194,17 +192,25 @@ Energiegesetzgebung – VV
 
 VII E/1/3
 
-7 In beheizten Räumen sind Einrichtungen zu installieren, die es ermögli-
+5 Bei erdverlegten Leitungen dürfen die U -Werte gemäss Anhang 4 nicht
+R
 
-chen, die Raumlufttemperatur einzeln einzustellen und selbsttätig zu regeln.
+überschritten werden.
+Beim Ersatz des Wärmeerzeugers sind frei zugängliche Leitungen den
+Anforderungen gemäss Absatz 3 anzupassen, soweit es die örtlichen Platzverhältnisse zulassen.
+7
+In beheizten Räumen sind Einrichtungen zu installieren, die es ermöglichen, die Raumlufttemperatur einzeln einzustellen und selbsttätig zu regeln.
 Ausgenommen sind Räume, die überwiegend mittels träger Flächenheizungen mit einer Vorlauftemperatur von höchstens 30° C beheizt werden.
+6
+
 Art. 8
 Lüftungstechnische Anlagen
 1 Lüftungstechnische
 
 Anlagen mit Aussenluft und Fortluft sind mit einer
 Wärmerückgewinnung auszurüsten.
-2 Mechanische Abluftanlagen von beheizten Räumen sind entweder mit
+2
+Mechanische Abluftanlagen von beheizten Räumen sind entweder mit
 einer kontrollierten Zuführung der Ersatzluft und einer Wärmerückgewinnung oder einer Nutzung der Wärme der Abluft auszurüsten, sofern der
 Abluftvolumenstrom mehr als 2500 m3/h beträgt und die Betriebsdauer
 mehr als 500 h/a beträgt.
@@ -224,23 +230,22 @@ sind.
 4 Für Räume oder Raumgruppen mit wesentlich abweichenden Nutzungen
 oder Betriebszeiten sind lufttechnische Anlagen zu installieren, die einen
 individuellen Betrieb ermöglichen.
-Art. 9
+Art. 9 *
 Elektrische Energie in öffentlichen Hochbauten
 In öffentlichen Gebäuden, welche wesentlich durch den Kanton mitfinanziert
-werden, sind bei Neu- und Umbauten die Anforderungen der SIA Empfehlung 380/4 (Ausgabe 1995) einzuhalten.
-Art. 10
-Minergie-Standard in kantonalen Hochbauten
-1 Neubauten des Kantons sind nach dem Minergie-Standard auszuführen.
-2
-Bei Umbauten ist der Minergie-Standard anzustreben, sofern dies technisch und betrieblich möglich und der Aufwand verhältnismässig ist.
-
-7. 5. 2006 – 30/31
+werden, sind bei Neu- und Umbauten die Anforderungen der SIA Empfehlung 380/4 (Ausgabe 2006) einzuhalten.
+1. 7. 2008 – 33
 
 5
 
 VII E/1/3
 
 Energiegesetzgebung – VV
+
+Art. 10
+Minergie-Standard in kantonalen Hochbauten
+1 Neubauten des Kantons sind nach dem Minergie-Standard auszuführen.
+2 Bei Umbauten ist der Minergie-Standard anzustreben, sofern dies technisch und betrieblich möglich und der Aufwand verhältnismässig ist.
 
 6. Weitere Bestimmungen
 Art. 11*
@@ -259,11 +264,14 @@ eine sparsame und rationelle Energienutzung;
 Art. 13 *
 Inkrafttreten
 Diese Verordnung tritt auf den 1. Oktober 2001 in Kraft.
-Änderung der Verordnung:
-RR 21. März 2006 (SBE 9. Bd. Heft 6 S. 000)
+Änderungen der Verordnung:
+RR 21. März 2006 (SBE 9. Bd. Heft 7 S. 380)
 Titel, Ingress (n), Titel 1. (n), Art. 1a (n), 1b (n), 1c (n), Titel 1. bisher zu 2.,
 Art. 2 Abs. 1, Titel 3. (n), Art. 2a (n), Titel 2. bis 5. bisher zu 4. bis 7.,
 Art. 11, 13 in Kraft ab Landsgemeinde 2006
+RR 11. Dez. 2007 (SBE 10. Bd. Heft 6 S. 429)
+Art. 1 Abs. 1, 2 Abs. 2 Bst. b, c, e, f, g, h (+), 3 Abs. 1, 9 in Kraft ab
+1. Januar 2008
 
 1)
 
