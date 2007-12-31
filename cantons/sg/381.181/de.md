@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.181"
 title: "Regierungsbeschluss über die Pflegeheimliste"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/181061/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/181065/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32122"
 format: "pdf"
 ---
@@ -38,10 +38,9 @@ die Krankenversicherung vom 18. März 19945 Beschwerde an den Bundesrat
 erhoben werden.
 2 Das Beschwerdeverfahren richtet sich nach dem Bundesgesetz über das
 Verwaltungsverfahren vom 20. Dezember 19686.
-Der Präsident der Regierung:
-Willi Haag
-Der Staatssekretär:
-lic. iur. Martin Gehrer
+
+Anhang
+Pflegeheimliste für den Kanton St.Gallen
 Pflegeheim-Versorgungsgebiet
 Name des Heims
 
@@ -105,9 +104,17 @@ St.Gallen
 
 105
 
-Alters- und Pflegeheim Marienheim St.Gallen
+GHG Marthaheim
 
-108
+St.Gallen
+
+39
+
+Altersheim Rotmonten
+
+St.Gallen
+
+55
 
 1
 Wahlkreis St.Gallen
@@ -131,27 +138,17 @@ alle
 Pflegestufen
 alle
 Pflegestufen
-
-GHG Marthaheim
-
-St.Gallen
-
-39
-
 alle
 Pflegestufen
-
-Altersheim Rotmonten
-
-St.Gallen
-
-55
 
 Verein Altersheime Sömmerli
 
 St.Gallen
 
 130
+
+alle
+Pflegestufen
 
 Kursana Residenz
 
@@ -199,7 +196,7 @@ Alters- und Pflegeheim Hof Riedern St.Gallen
 
 Alterszentrum Kappelhof
 
-Kronbühl
+Wittenbach
 
 65
 
@@ -239,16 +236,12 @@ Bernhardzell
 
 46
 
-Tagesheim Notker-Stübli
+Alterszentrum am Schäflisberg
 
 St.Gallen
 
-5
+108
 
-alle
-Pflegestufen
-alle
-Pflegestufen
 alle
 Pflegestufen
 alle
@@ -304,7 +297,7 @@ Pflegeheim Helios Goldach
 
 Rorschach
 
-22
+50
 
 Pflegewohnheim Thal-Rheineck
 
@@ -328,27 +321,12 @@ Regionales Pflegeheim Sonnhalden Arbon TG
 
 8
 
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
+Betreutes Wohnen Gartenhof
 
-3
-Wahlkreis Rheintal
+Steinach
+
+27
+
 Alterszentrum Altensteig
 
 Rheineck
@@ -361,31 +339,56 @@ St.Margrethen
 
 70
 
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+Alle
+Pflegestufen
+
+3
+Wahlkreis Rheintal
+
 Alters- und Pflegeheim Hof Haslach Au
 
 60
 
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-
 Alters- und Pflegeheim Städtli
-
-Berneck
 
 42
 
+Berneck
+
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+
 Alterswohn- und Pflegeheim
 Verahus
+Alters- und Pflegeheim Rheinauen
 
 Balgach
 
 52
-
-Alters- und Pflegeheim Rheinauen
 
 Diepoldsau
 
@@ -541,8 +544,10 @@ Knoblisbühl
 
 15
 
-alle
-Pflegestufen
+Amden
+
+22
+
 alle
 Pflegestufen
 alle
@@ -583,36 +588,33 @@ Pflegestufen
 
 5
 Wahlkreis Sarganserland
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
 
 6
 Wahlkreis See-Gaster
-
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-
 Alters- und Pflegeheim Aeschen
 
-Amden
-
-22
+alle
+Pflegestufen
 
 Alters- und Pflegeheim Pelikan
 
@@ -774,8 +776,6 @@ alle
 Pflegestufen
 alle
 Pflegestufen
-alle
-Pflegestufen
 
 7
 Wahlkreis Toggenburg
@@ -844,51 +844,50 @@ Mosnang
 
 26
 
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-
 Sonnegrund, Haus für Betagte
 
 Kirchberg
 
 80
 
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+
 Residenz Rosenau
 
 Kirchberg
 
-71
-
 Alters- und Pflegeheim Mogelsberg Mogelsberg
 
+71
 38
 
-alle
-Pflegestufen
 alle
 Pflegestufen
 alle
@@ -926,12 +925,6 @@ Niederuzwil
 
 55
 
-Alters- und Pflegeheim Feld
-
-Flawil
-
-74
-
 Alterspflegeheim Steinegg
 
 Degersheim
@@ -962,10 +955,7 @@ Wil
 
 8
 
-Pflegewohnung Bergholzstrasse
-16a12
-
-Wil
+Pflegewohnung Bergholzstrasse 16a Wil
 
 15
 
@@ -987,6 +977,28 @@ Oberbüren
 
 7
 
+Wohn- und Pflegeheim Flawil
+
+Flawil
+
+120
+
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen10
+alle
+Pflegestufen
+alle
+Pflegestufen
 alle
 Pflegestufen
 alle
@@ -1001,37 +1013,22 @@ alle
 Pflegestufen
 alle
 Pflegestufen11
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
 
-1 Im Amtsblatt veröffentlicht am 29. August 2005, ABl 2005, 1695; in
-Vollzug ab 1. September 2005. Geändert durch Nachtrag vom 3. Oktober
-2006, nGS 42-15; II. Nachtrag vom 19. Dezember 2006, nGS 42-49; III.
-Nachtrag vom 30. Mai 2007, nGS 42-97.
+1 nGS 40-75. Im Amtsblatt veröffentlicht am 29. August 2005, ABl 2005,
+1695; in Vollzug ab 1. September2005. Geändert durch Nachtrag vom
+3. Oktober 2006, nGS 42-15; II. Nachtrag vom 19. Dezember 2006, nGS 4249; III. Nachtrag vom 30. Mai 2007, nGS 42-97; IV. Nachtrag vom
+18. Dezember 2007, nGS 43-64; V. Nachtrag vom 10. Juni 2008, nGS 43136.
 2 SR 832.10.
 3 sGS 331.11.
 4 nGS 33-26 (sGS 381.181).
 5 SR 832.10.
 6 SR 172.021.
-7 Fassung gemäss III. Nachtrag
-8 Fassung gemäss Nachtrag
-9 Fassung gemäss Nachtrag.
-10 Fassung gemäss Nachtrag.
-11 Die in Anhang 4 des Vertrages zwischen dem Verband St.Gallischer
+7 Fassung gemäss V. Nachtrag
+8 Fassung gemäss IV. Nachtrag
+9 Fassung gemäss IV. Nachtrag
+10 Die in Anhang 4 des Vertrages zwischen dem Verband St.Gallischer
 Betagten- und Pflegeheime VBP und santésuisse St.Gallen-Thurgau-Glarus
 festgelegten Zulassungsbedingungen für Institutionen sind einzuhalten.
-12 Eingefügt durch II. Nachtrag.
+11 Die im Tarifvertrag zwischen santésuisse Ostschweiz und dem Verband
+der Betagten- und Pflegeheime St.Gallen festgelegten
+Zulassungsbedingungen sind einzuhalten.
