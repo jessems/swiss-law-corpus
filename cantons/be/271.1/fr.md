@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "271.1"
 title: "Gesetz über die Zivilprozessordnung"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/120248/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/120261/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21761"
 format: "pdf"
 ---
@@ -874,7 +874,8 @@ Art. 103
 Autres formes de signification
 1 S'il n'est pas possible ou qu'il ne paraisse pas judicieux, pour une raison quelconque, de procéder par
 
-voie postale, la signification est faite par un agent de poursuites ou par la police. [Teneur du 22. 11. 1989]
+voie postale, la signification est faite par un agent de poursuites ou par les organes de police du canton et
+des communes [Teneur du 11. 3. 2007] .
 2 La signification peut aussi valablement se faire d'une autre manière, pourvu que le destinataire accuse
 
 réception de l'acte par écrit.
@@ -883,16 +884,17 @@ Délai d'assignation
 A moins que la loi n'en dispose autrement, la signification des citations doit se faire au moins 48 heures
 avant le moment fixé pour la comparution.
 Art. 105 [Teneur du 22. 11. 1989]
-Forme de la signification par un agent de poursuites ou par la police [Titre marginal selon teneur du 22. 11.
 
+Forme de la signification par un agent de poursuites ou par la police [Titre marginal selon teneur du 22. 11.
 1989]
 
-L'agent de poursuites ou le fonctionnaire de police chargé d'une signification doit y procéder entre sept
-heures du matin et huit heures du soir, au domicile ou au lieu de résidence de la personne qui en est
-l'objet. Si celle-ci est absente, le double de l'acte sera remis à un membre de sa famille ou à une personne
-habitant la maison. S'il n'y a personne dans la maison et si le fonctionnaire, malgré tous ses efforts et les
-recherches faites auprès du secrétariat communal ou de l'autorité de police locale, n'arrive pas à procéder
-à la notification, il renverra l'acte au tribunal requérant en attestant les motifs de la non-remise.
+L’agent de poursuites, l’agent de la Police cantonale ou l’employé de la commune [Teneur du 11. 3. 2007]
+chargé d'une signification doit y procéder entre sept heures du matin et huit heures du soir, au domicile ou
+au lieu de résidence de la personne qui en est l'objet. Si celle-ci est absente, le double de l'acte sera remis
+à un membre de sa famille ou à une personne habitant la maison. S'il n'y a personne dans la maison et si
+l’agent ou l’employé [Teneur du 11. 3. 2007] , malgré tous ses efforts et les recherches faites auprès du
+secrétariat communal ou des organes de police de la commune [Teneur du 11. 3. 2007] , n'arrive pas à
+procéder à la notification, il renverra l'acte au tribunal requérant en attestant les motifs de la non-remise.
 Art. 106
 Signification à des autorités et à des corporations
 Les significations s'adressant à des autorités, à des corporations ou à des sociétés sont faites à leur
@@ -900,9 +902,10 @@ président ou en son absence à un autre préposé. Celles qui s'adressent à l'
 où le procès est engagé.
 Art. 107 [Teneur du 22. 11. 1989]
 Procès-verbal de la signification [Titre marginal selon teneur du 22. 11. 1989]
-L'agent de poursuites ou le fonctionnaire de police dressera procès-verbal de la signification sur l'original
-de l'acte. Le procès-verbal indiquera avec précision quand, où et à qui la signification a été faite, ainsi que
-la réponse qui peut avoir été donnée. Il a le caractère d'un acte authentique.
+L’agent de poursuites, l’agent de la Police cantonale ou l’employé de la commune [Teneur du 11. 3. 2007]
+dressera procès-verbal de la signification sur l'original de l'acte. Le procès-verbal indiquera avec précision
+quand, où et à qui la signification a été faite, ainsi que la réponse qui peut avoir été donnée. Il a le
+caractère d'un acte authentique.
 Art. 108
 Signification au mandataire
 Durant le procès, la signification peut être faite à l'avocat occupant, si une procuration écrite ne contenant
@@ -919,7 +922,8 @@ Art. 110 [Teneur du 22. 11. 1989]
 Preuve de la signification
 La preuve d'une signification effectuée par voie postale est apportée par la déclaration de remise en vertu
 de l'actuelle réglementation postale [RS 783.01], et celle d'une signification faite par un agent de
-poursuites ou un fonctionnaire de police par le procès-verbal de celui-ci.
+poursuites, un agent de la Police cantonale ou un employé de la commune [Teneur du 11. 3. 2007] par le
+procès-verbal de celui-ci.
 Art. 111
 Citations et autres significations par voie de publication
 Une citation ou autre signification ne peut être faite par voie de publication que dans les cas prévus par la
@@ -933,9 +937,9 @@ parviendront le plus sûrement à la connaissance de l'intéressé.
 Art. 113
 Le délai qu'elles doivent comporter
 Les jours de comparution et les termes des délais sont fixés par voie de publication à un mois de distance
+
 au moins du jour où ils ont été publiés dans la Feuille officielle, sauf disposition contraire de la loi.
 Art. 114
-
 Fixation par le juge des jour et heure de comparution et des délais
 Le juge fixe les jour et heure de comparution et les délais et les communique aux parties. Si les parties
 sont présentes, la communication leur en est faite verbalement.
@@ -957,9 +961,10 @@ deux parties si elles l'ont requise toutes deux.
 
 Art. 117 [Teneur du 22. 11. 1989]
 Dimanches et jours fériés officiels
-Les dimanches et jours fériés officiels, aucun fonctionnaire de l'ordre judiciaire, agent de poursuites ou
-fonctionnaire de police ne peut exercer en matière civile, sauf dans les cas particulièrement urgents pour
-permettre et exécuter des défenses ou des mesures provisoires ainsi qu'autoriser des séquestres.
+Les dimanches et jours fériés officiels, aucun fonctionnaire de l'ordre judiciaire, agent de poursuites, agent
+de la Police cantonale ou employé de la commune [Teneur du 11. 3. 2007] ne peut exercer en matière
+civile, sauf dans les cas particulièrement urgents pour permettre et exécuter des défenses ou des mesures
+provisoires ainsi qu'autoriser des séquestres.
 Art. 118
 Vacances judiciaires
 Les tribunaux vaquent
@@ -971,8 +976,9 @@ Effets d'icelles
 
 s'instruisent d'après la procédure ordinaire et qui ne demandent pas à être traitées d'urgence comme le
 prescrit l'article 299. Les actes judiciaires qui ne se déroulent pas devant le juge tels que les significations
-de pièces de procédure, les opérations des agents de poursuites ou des fonctionnaires de police, etc.
-peuvent en revanche avoir lieu en tout temps. [Teneur du 22. 11. 1989]
+de pièces de procédure, les opérations des agents de poursuites, des agents de la Police cantonale ou
+des employés de la commune [Teneur du 11. 3. 2007] , etc. peuvent en revanche avoir lieu en tout temps.
+[Teneur du 22. 11. 1989]
 2 ... [Abrogé le 22. 11. 1989]
 3 ... [Abrogé le 22. 11. 1989]
 
@@ -986,10 +992,10 @@ du 22. 11. 1989]
 2 Une audience ne peut être fixée que du consentement des deux parties à un jour où elle ne saurait
 
 régulièrement avoir lieu selon les dispositions qui précèdent. Autrement, l'assignation sera réputée non
+
 avenue et le juge fixera d'office une nouvelle audience, ce dont il avisera les parties.
 Titre X: De la forme des actes et débats judiciaires
 Art. 121 [Teneur du 22. 11. 1989]
-
 Langue
 1 Les débats devant les autorités judiciaires inférieures doivent se dérouler dans la langue officielle de
 
@@ -1040,6 +1046,7 @@ toutefois exiger que certaines de leurs déclarations soient consignées littér
 22. 11. 1989]
 
 Art. 129
+
 d Complément des mémoires [Titre marginal selon teneur du 22. 11. 1989]
 1 On y consignera en outre, sous la surveillance du président du tribunal, tous les allégués essentiels qui
 
@@ -1096,11 +1103,11 @@ les pièces produites comme moyens de preuve et s'assure à cette occasion la pr
 2 Pendant le procès, la remise des pièces n'aura lieu qu'avec l'autorisation du juge.
 
 Art. 136 [Teneur du 14. 3. 1995]
+
 Déclaration de force exécutoire
 La force exécutoire d'un jugement est certifiée par le greffier ou le secrétaire du juge qui a statué.
 Titre XI: De la valeur litigieuse
 Art. 137
-
 Indication de la valeur litigieuse par le demandeur
 Lorsque l'objet litigieux est appréciable en argent, sa valeur se détermine, sous réserve des dispositions
 ci-après, selon l'indication du demandeur.
@@ -1152,11 +1159,11 @@ que la valeur litigieuse requise n'était incontestablement et visiblement pas a
 ou au plus tard, quand le juge est entré en matière sur le fond (art. 195).
 Art. 143
 Diminution de la valeur litigieuse
+
 La compétence à raison de la matière des juridictions de première instance ne change pas du fait qu'en
 cours d'instance la valeur litigieuse vient à baisser par déclaration des parties ou de toute autre manière.
 Partie spéciale
 Première section: De la procédure ordinaire
-
 Titre premier: De la conciliation
 Art. 144
 Nécessité de la tentative de conciliation
@@ -1222,12 +1229,12 @@ ont en mains. Il peut aussi procéder à une inspection.
 entente amiable paraît probable. [Teneur du 19. 2. 2004]
 Art. 149
 Acquiescement
+
 Si, lors de la conciliation, le défendeur ne conteste pas la réclamation formulée contre lui et si le
 demandeur ne peut établir qu'auparavant le défendeur a contesté cette réclamation, le demandeur sera
 condamné aux frais de la procédure.
 Art. 150
 Défaut du demandeur
-
 Lorsque le demandeur fait défaut, il doit être condamné aux frais et une nouvelle audience doit être fixée.
 S'il fait défaut une seconde fois, la procédure est périmée et le demandeur doit être condamné aux frais.
 Art. 151
@@ -1277,12 +1284,12 @@ De la demande
 2 Toutefois les causes qui doivent être jugées selon la procédure prévue aus articles 294 ss. sont
 
 débattues sans échange préalable de mémoires. [Teneur du 19. 2. 1986]
+
 3 ... [Abrogé le 10. 2. 1952]
 
 Art. 157
 Son contenu
 La demande contiendra
-
 1. les noms, domicile et la désignation exacte des parties;
 2. les conclusions du demandeur;
 3. l'évaluation de l'objet du litige, quand cela est nécessaire pour déterminer la compétence à raison
@@ -1338,7 +1345,6 @@ sa demande ou d'en exiger la signification malgré les vices qu'elle renferme.
 2 Le retrait de la demande après sa signification au défendeur est réputé désistement, sauf si les parties
 
 conviennent du contraire ou que le demandeur se réserve la possibilité de réintroduire la demande après
-
 que le défendeur a invoqué l'absence d'une condition de recevabilité du procès ou contesté l'exigibilité de
 la prétention.
 Art. 163
@@ -1386,11 +1392,11 @@ Art. 168
 Limitation de la défense à des questions préjudicielles:
 a D'office
 Lorsque, dans le cas de l'article 162, le demandeur exige la signification de la demande, le juge
+
 instructeur peut permettre au défendeur de borner sa défense aux vices de forme de la demande. S'il
 estime qu'une instruction préparatoire (art. 175 ss) est nécessaire, il peut la restreindre à ces vices et le
 renvoi au tribunal a lieu conformément à l'article 182.
 Art. 169
-
 b A la demande du défendeur
 Pendant le cours du délai qui lui est imparti pour fournir sa défense, le défendeur peut rendre par écrit le
 juge instructeur attentif à des vices de forme de la demande. Si le juge instructeur estime que les
@@ -1438,12 +1444,12 @@ jour des débats, il cite les parties à comparaître devant lui pour la discute
 son office (art. 89) comme il convient; il élucide notamment les faits contestés en interpellant
 personnellement les parties et en les engageant à apporter les compléments nécessaires à leurs
 allégations.
+
 2 En règle générale, l'instruction préparatoire doit avoir lieu en une seule audience.
 3 Si le défendeur n'a pas produit de mémoire pendant le délai, il n'y a pas d'instruction préparatoire et le
 
 juge fixe sans autres formalités audience pour les débats.
 Art. 177
-
 Défaut d'une partie
 Lorsqu'une des parties fait défaut à l'audience préparatoire, le juge instructeur discute l'affaire avec la
 partie comparante. Le renvoi au tribunal a lieu d'après le résultat de cette audience.
@@ -1484,6 +1490,7 @@ Il n'y a pas d'instruction préparatoire dans le cas où le président du tribun
 président rend pour l'audience des débats toutes les ordonnances qui lui paraissent nécessaires afin
 d'accélérer la marche du procès. Il peut aussi restreindre la procédure à des vices de forme de la
 demande, par application analogique des articles 168 et 169.
+
 Titre IV: Des débats
 Art. 187
 Ouverture des débats
@@ -1532,13 +1539,13 @@ Débats sur le fond de la réclamation
 1 Si le tribunal estime que les conditions de recevabilité sont remplies, il entre en matière sur le fond de la
 
 réclamation. [Teneur du 22. 11. 1989]
+
 2 Lorsqu'un échange de mémoires sur le fond n'a pas eu lieu, en raison de la restriction de la défense à
 
 des questions préjudicielles, le tribunal renvoie l'affaire au juge instructeur quand un échange de
 mémoires paraît nécessaire, sinon il ordonne que les parties lui présentent leur demande et leur défense
 oralement.
 Art. 196
-
 Restriction des débats
 1 Le tribunal peut décider à tout stade de la procédure qu'une ou plusieurs questions du litige soient
 
@@ -1595,7 +1602,6 @@ ou établis au cours des débats.
 Art. 203
 Litige devenu sans objet
 ... [Abrogé le 22. 11. 1989]
-
 Art. 204 [Teneur du 22. 11. 1989]
 Exposé des motifs, délibération du tribunal et prononcé du jugement [Titre marginal selon teneur du 22. 11.
 1989]
@@ -1647,11 +1653,11 @@ montant. Dans les autres cas, les dépens seront taxés selon l'article 68. [Int
 Art. 208 à 211
 ... [Abrogés le 22. 11. 1989]
 Titre VI: De la preuve
+
 Art. 212
 Moyens de preuve
 La vérité d'un fait s'établit judiciairement
 1. par titres;
-
 2. par témoins;
 3. par experts;
 4. par inspection;
@@ -1696,11 +1702,11 @@ Le juge décide de la vérité d'un fait en toute liberté de conviction, après
 moyens et en tenant compte de tous les éléments se dégageant du débat de la cause.
 Art. 220
 Présomption
+
 Quand il y a présomption légale de l'existence d'un fait, la preuve du contraire est admise, à moins qu'elle
 ne soit exclue par la loi.
 Art. 221 [Teneur du 22. 11. 1989]
 Exceptions contre les moyens de preuve
-
 Les exceptions soulevées contre l'admissibilité d'un moyen de preuve sont vidées au moment où la
 preuve est ordonnée ou quand il en est fait usage.
 Titre VII: De la preuve à futur
@@ -1748,10 +1754,10 @@ prévue à l'article précédent. [Teneur du 22. 11. 1989]
 Art. 228
 Administration ordinaire de la preuve
 Le fait d'administrer la preuve à futur n'exclut pas la faculté de l'administrer selon le mode ordinaire.
+
 Titre VIII: De la preuve littérale
 Art. 229
 Administration de la preuve
-
 1 La preuve littérale s'administre par la production des titres originaux, ou de copies, vidimées ou non. Le
 
 juge et, au cours de l'instruction préparatoire, le juge instructeur peuvent ordonner à tout stade de la
@@ -1802,10 +1808,10 @@ Les tiers sont tenus de représenter les titres qui se trouvent en leurs mains. 
 contenu des titres concerne des faits sur lesquels ils pourraient refuser de déposer comme témoins aux
 termes des articles 246 et 247.
 Art. 237
+
 Refus de produire:
 d'une partie
 Si une partie refuse de produire un titre qui est en sa possession, le juge pourra considérer comme avéré
-
 le fait dont la preuve devait être établie par ce titre.
 Art. 238
 d'un tiers
@@ -1852,10 +1858,10 @@ Dispense:
 a Parenté ou alliance
 Le conjoint, le partenaire enregistré ou la partenaire enregistrée d’une partie, la personne menant de fait
 une vie de couple avec elle, le fiancé, les parents adoptifs ou l'enfant adoptif, les parents et alliés d'une
+
 partie en ligne directe ou au deuxième degré de la ligne collatérale peuvent refuser de témoigner au sujet
 des faits sur lesquels les parties elles-mêmes ne sont pas tenues de témoigner (art. 275). Le droit de
 refuser témoignage selon les articles 246 et 247 est en outre réservé. [Teneur du 8. 9. 2005]
-
 Art. 246
 b Secret professionnel
 1 Un témoin peut refuser de déposer sur des secrets à lui confiés en raison de ses fonctions, de sa
@@ -1909,6 +1915,7 @@ qui refuseraient de témoigner.
 Art. 251 [Teneur du 22. 11. 1989]
 Citation
 La citation énoncera l'affaire à propos de laquelle le témoin doit être entendu.
+
 Art. 252
 Audition
 1 Le juge procède à l'audition des témoins chacun séparément, les autres témoins s'étant préalablement
@@ -1958,11 +1965,11 @@ Art. 260
 But de l'inspection
 L'inspection sert au juge à constater un fait par la propre perception de ses sens.
 Art. 261
+
 Mode d'y procéder
 1 L'inspection se fait soit par le tribunal in corpore, soit par une délégation de ses membres, en présence
 
 des parties. [Teneur du 22. 11. 1989]
-
 2 S'il s'agit de secrets d'affaires, le tribunal peut prononcer l'exclusion de la partie qui n'a pas à les
 
 connaître.
@@ -2014,10 +2021,10 @@ Art. 267
 Récusation
 Le juge ne doit pas nommer comme expert une personne qui pourrait être récusée comme juge.
 Art. 268
+
 Notification de la nomination
 Les experts recevront communication par écrit de leur nomination et il leur sera indiqué en même temps
 s'ils doivent donner leur avis par écrit ou verbalement.
-
 Art. 269
 Délai pour le dépôt du rapport d'expertise [Titre marginal selon teneur du 22. 11. 1989]
 1 Si leur rapport doit être fait par écrit, le juge leur impartira pour le déposer un délai qu'il pourra prolonger
@@ -2065,6 +2072,7 @@ Représentant des parties
 
 elle est capable de discernement et que le fait sur lequel doit porter l'interrogatoire consiste en une de ses
 propres actions ou constatations, c'est elle-même qui sera interrogée.
+
 2 Lorsqu'il s'agira d'une personne morale ou d'une société en nom collectif, le juge désignera les
 
 personnes à interroger.
@@ -2120,10 +2128,10 @@ Déclarations de la partie non défaillante [Titre marginal selon teneur du 22. 
 Le juge apprécie librement si les faits allégués par la partie non défaillante sont avérés. S'il a des raisons
 de douter de l'exactitude des faits allégués unilatéralement, il ordonne l'administration de leur preuve.
 Art. 283b [Introduit le 22. 11. 1989]
+
 Restriction des conséquences du défaut [Titre marginal selon teneur du 22. 11. 1989]
 Lorsque le juge instructeur a restreint les débats dans les limites de l'article 182, cette restriction reste
 obligatoire pour la procédure non contradictoire.
-
 Art. 284 [Teneur du 22. 11. 1989]
 Position de la partie défaillante [Titre marginal selon teneur du 22. 11. 1989]
 1 Si l'une des parties est défaillante faute de comparaître le jour dit, le juge lui communiquera d'office dans
@@ -2177,6 +2185,7 @@ Juridiction compétente pour le prononcer
 Le juge devant lequel le défaut s'est produit, statue définitivement sur la demande en relevé du défaut.
 Art. 290
 Demande en relevé du défaut
+
 1 La demande en relevé du défaut sera présentée au juge, avec motifs à l'appui, dans les dix jours suivant
 
 la communication d'office ou la suppression de l'empêchement. [Teneur du 22. 11. 1989]
@@ -2240,11 +2249,11 @@ collègue. [Introduit le 22. 11. 1989]
 5 Dans les litiges découlant de baux à loyer ou de baux à ferme non agricoles portant sur des immeubles,
 
 le bailleur peut, en cas d'empêchement, se faire représenter par le gérant de l'immeuble. [Introduit le 14. 3.
+
 1995]
 
 Art. 297
 f Mode de procéder à l'audience
-
 1 Le débat de la cause a lieu oralement. Le juge entend les exposés des parties et cherche à arranger le
 
 différend. S'il n'y parvient pas, il ordonne au besoin la preuve des faits contestés. Si l'administration des
@@ -2302,12 +2311,12 @@ le droit fédéral.
 Art. 301 [Teneur du 16. 11. 1998]
 4. Egalité entre femmes et hommes [Teneur du 16. 11. 1998]
 La procédure simple et rapide au sens de l'article 299 est applicable aux actions intentées en vertu de la
+
 loi fédérale sur l'égalité entre femmes et hommes (loi sur l'égalité, LEg) [RS 151].
 Titre XIV: Dispositions particulières concernant le divorce et la séparation de corps [Introduit le 19. 2.
 2004]
 
 1. Divorce sur requête commune [Introduit le 19. 2. 2004]
-
 Art. 302 [Teneur du 19. 2. 2004]
 Accord complet
 1. Introduction de la procédure
@@ -2363,12 +2372,12 @@ Art. 302e [Introduit le 19. 2. 2004]
 6. Passage à un accord partiel
 S'il s'avère au cours de l'audition que les époux ne sont que partiellement d'accord sur les effets du
 divorce ou si le président du tribunal estime que la convention sur les effets du divorce ne peut être
+
 approuvée que partiellement, ou encore que les parties ne confirment que leur volonté de divorcer et non
 les termes de la convention sur les effets du divorce, la procédure prévue aux articles 302k et 302l est
 applicable.
 Art. 302f [Introduit le 19. 2. 2004]
 7. Rejet
-
 1 Si les conditions d'un divorce sur requête commune ne sont pas remplies ou si l'un des époux ne
 
 confirme pas sa volonté de divorcer malgré un délai qui lui aurait été imparti à deux reprises à cet effet, le
@@ -2480,12 +2489,12 @@ jusqu'à la clôture de l'administration des preuves.
 2 En instance supérieure, des faits ou moyens de preuve nouveaux peuvent être invoqués sans restriction
 
 jusqu'à la fin des premières plaidoiries.
+
 Art. 304d [Introduit le 19. 2. 2004]
 Enfants
 1. Demande de renseignements
 Si les époux ont des enfants mineurs communs, il y a lieu de demander à l'autorité tutélaire compétente
 un bref rapport écrit indiquant si et pour quelle raison elle s'est déjà occupée de cette famille pour des
-
 questions ayant trait aux enfants.
 Art. 304e [Introduit le 19. 2. 2004]
 2. Audition
@@ -2542,6 +2551,7 @@ en charge des frais objectivement injustifiée par la partie bénéficiant d'une
 requête commune, sont en règle générale mis à parts égales à la charge des parties, chacune supportant
 par ailleurs ses propres dépens. Pour le reste, les dispositions des articles 58 ss sont applicables.
 Art. 304i [Introduit le 19. 2. 2004]
+
 2. Autorités tutélaires
 1 Les autorités tutélaires qui participent à la procédure de divorce n'ont en principe pas à fournir d'avance
 
@@ -2549,7 +2559,6 @@ de frais ni à supporter de frais de procédure. Il ne leur est pas alloué de d
 2 Si le curateur a augmenté les frais de procédure par des longueurs inutiles, une part proportionnée de
 
 ceux-ci peut être mise à sa charge.
-
 Art. 304k [Introduit le 19. 2. 2004]
 3. Représentation de l'enfant
 Les frais découlant des demandes de renseignements selon l’article 304d et de la représentation de
@@ -2597,12 +2606,12 @@ qu'il estime nécessaires pour sauvegarder les droits du requérant jusqu'au jug
 Art. 309 [Teneur du 14. 3. 1995]
 Débat contradictoire et oral [Titre marginal selon teneur du 22. 11. 1989]
 Le juge a la faculté mais non l'obligation d'ordonner un débat contradictoire et oral des parties; l'article
+
 322a est réservé.
 Art. 310
 Décision
 Le juge prononce après avoir procédé aux constatations de fait voulues en ou hors la présence des
 parties; il communique verbalement son ordonnance ou sa décision aux intéressés, s'ils sont présents;
-
 sinon il leur en fait signifier une copie.
 Art. 311
 Forme des citations et significations
@@ -2640,11 +2649,11 @@ extinction de la dette (art. 85 LP);
 190, 191, 192 et 309 LP) ou dans le cas prévu à l'article 173a LP;
 10. de déclaration de faillite après poursuite pour effets de change (art. 188 et 189 LP);
 11. de liquidation sommaire de la faillite (art. 231 LP);
+
 12. de liquidation, par l'office des faillites, d'une succession répudiée (art. 193 LP) ou de suspension
 de liquidation (art. 196 LP);
 13. de révocation de faillite (art. 195 et 332 LP);
 14. de suspension de la liquidation d'une faillite (art. 230 LP);
-
 15. de décision constatant la recevabilité de l'opposition lorsque le retour à meilleure fortune est
 contesté (art. 265a LP);
 16. de clôture des opérations d'une faillite (art. 268 LP);
@@ -2690,6 +2699,7 @@ Objet
 1 Les requêtes à fin de mesures ou ordonnances à prendre ou à rendre en vertu de l'article 2 de la loi du
 
 28 mai 1911 sur l'introduction du Code civil suisse seront vidées selon la procédure sommaire.
+
 2 Il en est de même pour [Alinéa 2 selon teneur du 19. 2. 2004]
 
 a
@@ -2751,8 +2761,8 @@ ressortit au président du tribunal de l'arrondissement concerné.
 titres se trouvant en mains du requérant.
 Art. 328
 ... [Abrogé le 22. 11. 1989]
-Art. 329 [Teneur du 22. 11. 1989]
 
+Art. 329 [Teneur du 22. 11. 1989]
 Sûreté à fournir par le requérant
 Si la partie contre laquelle la mesure provisoire est demandée risque d'en subir un préjudice, le juge
 imposera au requérant l'obligation de fournir convenable sûreté avant d'ordonner les mesures
@@ -2806,9 +2816,9 @@ parvient au tribunal. [Teneur du 22. 11. 1989]
 
 seront corrigées d'office.
 Art. 335
+
 Recevabilité:
 a En procédure ordinaire
-
 1 L'appel est recevable contre tout jugement définitif du président de tribunal, pour les contestations dans
 
 lesquelles la valeur litigieuse est de 8000 francs au moins ou ne peut être évaluée, ainsi que pour celles
@@ -2863,10 +2873,10 @@ Le délai d'appel est de dix jours dès la notification écrite du jugement. L'a
 prescription fédérale y dérogeant sont réservés.
 Art. 339
 Déclaration d'appel
+
 1 L'appel sera interjeté par écrit devant le président du tribunal ou, à son intention, au greffe. La réception
 
 de la déclaration sera consignée dans le dossier. Si l'appel est interjeté immédiatement après la
-
 prononciation du jugement, il suffira d'une déclaration verbale, laquelle sera consignée au plumitif.
 2 La déclaration d'appel indiquera en quoi l'appelant réclame la réformation du jugement de première
 
@@ -2924,7 +2934,6 @@ circonstances.
 2 Les parties peuvent préjudiciellement conclure à l'irrecevabilité de l'appel pour cause de tardiveté ou
 
 d'incompétence à raison de la matière.
-
 Art. 347
 Nouvelle administration de preuves
 La Cour pourra, en vertu des articles 89 et 214 ci-dessus, faire administrer de nouvelles preuves ou
@@ -2978,6 +2987,7 @@ les moyens de l'intimé qui ressortent des pièces.
 
 Art. 355
 Procédure sommaire et contestations relatives à des fins de non-recevoir [Teneur du 19. 3. 1996]
+
 1 En procédure sommaire, il n'y aura généralement pas de débat contradictoire et oral devant la Cour
 
 d'appel. L'appel incident n'est pas recevable. [Teneur du 19. 3. 1996]
@@ -3509,3 +3519,5 @@ ROB 06–39; L concernant l'adaptation de lois à la législation fédérale sur
 personnes du même sexe; en vigueur dès le 1. 1. 2007
 28.3.2006 L
 ROB 06–94 (art. 47); L sur les avocats et les avocates (LA); en vigueur dès le 1. 1. 2007
+11.3.2007 L
+ROB 07–91 (II.); L sur la police (LPol); en vigueur dès le 1. 1. 2008
