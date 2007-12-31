@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/679"
 title: "Ordinanza del DDPS del 28 novembre 2003 concernente l'istruzione premilitare (OISP-DDPS)"
 short: "OISP-DDPS"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/679/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-679-20040101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/679/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-679-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’istruzione premilitare
 512.151
 
 (OISP-DDPS)
-del 28 novembre 2003 (Stato 22 dicembre 2003)
+del 28 novembre 2003 (Stato 1° gennaio 2008)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e
 dello sport,
@@ -210,30 +210,7 @@ Organo di revisione
 L’Istruzione delle Forze terrestri è l’organo di revisione per l’istruzione premilitare.
 
 Sezione 4: Disposizioni finali
-Art. 12
-
-Protezione giuridica
-
-1 Contro le decisioni di natura non patrimoniale delle Forze terrestri fondate sulla
-
-presente ordinanza può essere interposto ricorso al capo dell’esercito entro 30 giorni.
-Contro la decisione di quest’ultimo è ammesso il ricorso al DDPS. Del rimanente,
-sono applicabili le disposizioni della legge federale del 20 dicembre 19682 sulla
-procedura amministrativa.
-2
-
-RS 172.021
-
-3
-
-512.151
-
-Istruzione
-
-2 Contro le decisioni di natura patrimoniale delle Forze terrestri fondate sulla presen-
-
-te ordinanza può essere interposto ricorso alla Commissione di ricorso del DDPS
-entro 30 giorni. Contro la decisione sul ricorso è ammesso il ricorso di diritto amministrativo al Tribunale federale.
+Art. 122
 Art. 13
 
 Istruzioni tecniche
@@ -241,6 +218,17 @@ Istruzioni tecniche
 1 Le unità organizzative dirigenti emanano le istruzioni tecniche d’intesa con le
 
 Forze terrestri.
+2
+
+Abrogato dal n. V 4 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+
+3
+
+512.151
+
+Istruzione
+
 2 In tali istruzioni, esse stabiliscono segnatamente i monitori dell’istruzione premili-
 
 tare, le classi d’età con diritto di partecipazione e le ulteriori condizioni per la partecipazione.
@@ -322,13 +310,14 @@ relatori
 
 c.
 
-capi dei corsi d’istruzione per monitori dell’istruzione premi- 60 franchi
-litare
+capi dei corsi d’istruzione per monitori dell’istruzione premilitare 60 franchi
 
 d.
 
-partecipanti ai corsi d’istruzione per monitori dell’istruzione 40 franchi
+partecipanti ai corsi d’istruzione per monitori dell’istruzione
 premilitare
+
+40 franchi
 
 2 Per il calcolo della durata dell’attività di servizio è considerato il tempo compreso
 
@@ -349,15 +338,13 @@ Indennità di trasporto per i funzionari e i partecipanti
 
 l’istruzione dei monitori dell’istruzione premilitare ricevono una tessera di legittimazione per il ritiro di un biglietto di seconda classe a metà prezzo per il viaggio di
 andata e ritorno dal luogo di domicilio al luogo in cui si tiene il corso.
+2 Gli ufficiali e i sottufficiali superiori che viaggiano in uniforme ricevono un’inden-
 
+nità pari alla metà della spesa comprovata per il biglietto di prima classe.
 5
 
 512.151
-2 Gli
-
-Istruzione
-
-ufficiali e i sottufficiali superiori che viaggiano in uniforme ricevono
-un’indennità pari alla metà della spesa comprovata per il biglietto di prima classe.
 
 6
+
+Istruzione
