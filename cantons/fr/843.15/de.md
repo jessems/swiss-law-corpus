@@ -3,43 +3,62 @@ jurisdiction: "FR"
 number: "843.15"
 title: "Beschluss betreffend die Streitigkeiten bezüglich der Militärversicherung"
 lang: "de"
-version: "1996-07-01"
-source: "https://www.lexfind.ch/tolv/25753/de"
+version: "2008-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/843.15/versions/6348/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5680"
-format: "pdf"
+format: "lexwork"
 ---
 
 843.15
-Beschluss
-vom 29. April 1950
 
-betreffend die Streitigkeiten bezüglich der
-Militärversicherung
+Beschluss betreffend die Streitigkeiten bezüglich der Militärversicherung
+
+vom 29.04.1950 (Fassung in Kraft getreten am 01.01.2008)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf die Artikel 55 und 56 des Bundesgesetzes vom 20. September
-1949 über die Militärversicherung;
+
+gestützt auf die Artikel 55 und 56 des Bundesgesetzes vom 20. September 1949 über die Militärversicherung;
+
 auf Antrag der Justizdirektion,
 
 beschliesst:
-Art. 1
-Zuständigkeit
-Das Verwaltungsgericht beurteilt als einzige kantonale
-Streitigkeiten auf dem Gebiet der Militärversicherung.
 
-Instanz
+###### Art. 1 Zuständigkeit
 
-Art. 2
-Verfahren
-Unter Vorbehalt der Bestimmungen des Bundesrechts bestimmt sich das
-Verfahren nach dem Gesetz über die Verwaltungsrechtspflege.
-Art. 3–22
-...
-Art. 23
-Dieser Beschluss tritt unverzüglich in Kraft. Er ist im Amtsblatt zu
-veröffentlichen, in die Amtliche Gesetzessammlung aufzunehmen und im
-Sonderdruck herauszugeben.
+<sup>1</sup> Das Kantonsgericht beurteilt als einzige kantonale Instanz Streitigkeiten auf dem Gebiet der Militärversicherung.
 
-Genehmigung
-Dieser Beschluss ist vom Bundesrat am 30.5.1950 genehmigt worden.
-1
+###### Art. 2 Verfahren
+
+<sup>1</sup> Unter Vorbehalt der Bestimmungen des Bundesrechts bestimmt sich das Verfahren nach dem Gesetz über die Verwaltungsrechtspflege.
+
+###### Art. 3-22 ...
+
+###### Art. 23
+
+<sup>1</sup> Dieser Beschluss tritt unverzüglich in Kraft. Er ist im Amtsblatt zu veröffentlichen, in die Amtliche Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
+
+**Genehmigung**
+
+Dieser Beschluss ist vom Bundesrat am 30.05.1950 genehmigt worden.
+
+BL/AGS 1950 f 23 / d 24
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 29.04.1950 | Erlass | Grunderlass | 29.04.1950 | BL/AGS 1950 f 23 / d 24 |
+| 03.12.1991 | Art. 1 | geändert | 01.01.1992 | BL/AGS 1991 f 753 / d 767 |
+| 03.12.1991 | Art. 2 | geändert | 01.01.1992 | BL/AGS 1991 f 753 / d 767 |
+| 03.12.1991 | Art. 3-22 | aufgehoben | 01.01.1992 | BL/AGS 1991 f 753 / d 767 |
+| 08.01.2008 | Art. 1 | geändert | 01.01.2008 | 2008_001 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 29.04.1950 | 29.04.1950 | BL/AGS 1950 f 23 / d 24 |
+| Art. 1 | geändert | 03.12.1991 | 01.01.1992 | BL/AGS 1991 f 753 / d 767 |
+| Art. 1 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
+| Art. 2 | geändert | 03.12.1991 | 01.01.1992 | BL/AGS 1991 f 753 / d 767 |
+| Art. 3-22 | aufgehoben | 03.12.1991 | 01.01.1992 | BL/AGS 1991 f 753 / d 767 |
