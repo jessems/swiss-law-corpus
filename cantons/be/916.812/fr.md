@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "916.812"
 title: "Einführungsverordnung zur eidgenössischen Tierschutzgesetzgebung (befristet)"
 lang: "fr"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/100678/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/100690/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19633"
 format: "pdf"
 ---
@@ -31,7 +31,7 @@ L'exécution de la législation fédérale sur la protection des animaux incombe
 6. à la Commission cantonale pour la protection des animaux; [Teneur du 28. 6. 1989]
 7. aux préfets; [Teneur du 28. 6. 1989]
 8. à l'Inspection cantonale de la chasse; [Anciens alinéas 6 à 9]
-9. à la police cantonale et à la police communale; [Anciens alinéas 6 à 9]
+9. aux organes de police du canton et des communes; [Teneur du 17. 10. 2007]
 10. aux vétérinaires d'arrondissement; [Anciens alinéas 6 à 9]
 11. aux inspecteurs des viandes, aux contrôleurs et aux contrôleuses des viandes et à leurs
 suppléants et suppléantes. [Teneur du 23. 10. 1996]
@@ -175,9 +175,9 @@ dans l'exercice de leurs fonctions.
 Art. 8
 Contrôles
 1. Police
-1 Les organes de la protection des animaux sont assistés par les communes (police communale) et par la
+1 Les organes de la protection des animaux sont assistés par les organes de police du canton et des
 
-police cantonale.
+communes [Teneur du 17. 10. 2007] .
 2 La police cantonale contrôle les transports d'animaux en collaborant, le cas échéant, avec d'autres
 
 organes compétents (police des chemins de fer, inspecteurs des viandes p. ex.).
@@ -396,3 +396,5 @@ dès le 1. 1. 1996
 ROB 96–96 (art. 15); O sur le contrôle des viandes; en vigueur dès le 1. 1. 1997
 23.5.2007 Oi
 ROB 07–68; en vigueur dès le 1. 8. 2007
+17.10.2007 O
+ROB 07–107 (art. 17); O sur la police (OPol); en vigueur dès le 1. 1. 2008
