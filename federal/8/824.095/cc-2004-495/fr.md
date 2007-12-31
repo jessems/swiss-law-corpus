@@ -4,8 +4,8 @@ sr: "824.095"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/495"
 title: "Ordonnance du 30 juin 2004 sur le système d'information du service civil"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/495/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-495-20070101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/495/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-495-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur le système d’information du service civil
 
 824.095
 
-du 30 juin 2004 (Etat le 5 décembre 2006)
+du 30 juin 2004 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 80, al. 4, et 80a, al. 4, de la loi fédérale du 6 octobre 1995 sur le service
@@ -100,11 +100,9 @@ i.
 
 la participation à la procédure de recours;
 
-j.
+j.2
 
-la gestion des membres des commissions d’admission et de reconnaissance,
-ainsi que la planification des auditions et le soutien administratif aux travaux
-des commissions;
+la gestion des membres de la commission d’admission, ainsi que la planification des auditions et le soutien administratif aux travaux de la commission;
 
 k.
 
@@ -148,6 +146,8 @@ Les données traitées dans le cadre de l’exécution du service civil provienn
 
 2
 
+2
+
 a.
 
 des auteurs des demandes d’admission au service civil, ainsi que des personnes astreintes au service civil ou au travail;
@@ -161,19 +161,19 @@ c.
 
 des établissements de formation;
 
-d.
+Nouvelle teneur selon le ch. II 9 de l’O du 12 sept. 2007 concernant l’abrogation et
+l’adaptation d’ordonnances dans le cadre de la réorganisation des commissions extraparlementaires, en vigueur depuis le 1er janv. 2008 (RO 2007 4525).
 
-des membres des commissions d’admission et de reconnaissance;
+Système d'information du service civil
 
+824.095
+
+d.3 des membres de la commission d’admission;
 e.
 
 des destinataires des données au sens des art. 7 et 8.
 
-Système d'information du service civil
-
 Art. 6
-
-824.095
 
 Contenu du système ZIVI+
 
@@ -204,14 +204,8 @@ f.
 
 les procédures disciplinaires et les procédures de recours;
 
-g.
-
-les membres des commissions d’admission et de reconnaissance;
-
-h.
-
-les séances des commissions d’admission et de reconnaissance;
-
+g.4 les membres de la commission d’admission;
+h.5 les séances de la commission d’admission;
 i.
 
 les résultats des inspections et des contrôles d’efficacité.
@@ -224,6 +218,13 @@ Art. 7
 Communication des données personnelles
 
 L’organe d’exécution communique, dans le but mentionné ci-après, les données personnelles aux organes suivants:
+
+3
+
+4
+
+5
+
 a.
 
 aux établissements d’affectation, en vue d’occuper des personnes astreintes
@@ -243,6 +244,19 @@ d.
 
 aux médecins-conseil, en vue de l’examen de la capacité de travail;
 
+Nouvelle teneur selon le ch. II 9 de l’O du 12 sept. 2007 concernant l’abrogation et
+l’adaptation d’ordonnances dans le cadre de la réorganisation des commissions extraparlementaires, en vigueur depuis le 1er janv. 2008 (RO 2007 4525).
+Nouvelle teneur selon le ch. II 9 de l’O du 12 sept. 2007 concernant l’abrogation et
+l’adaptation d’ordonnances dans le cadre de la réorganisation des commissions extraparlementaires, en vigueur depuis le 1er janv. 2008 (RO 2007 4525).
+Nouvelle teneur selon le ch. II 9 de l’O du 12 sept. 2007 concernant l’abrogation et
+l’adaptation d’ordonnances dans le cadre de la réorganisation des commissions extraparlementaires, en vigueur depuis le 1er janv. 2008 (RO 2007 4525).
+
+3
+
+824.095
+
+Travail d'intérêt général
+
 e.
 
 aux affaires sanitaires JMéd, en vue d’examiner l’aptitude au service militaire des personnes ayant déposé une demande d’admission au service civil;
@@ -260,12 +274,6 @@ h.
 
 à la justice militaire, en égard à la procédure militaire pendante pour cause
 de refus de servir et en vue du contrôle de l’achèvement de l’astreinte au travail;
-
-3
-
-824.095
-
-Travail d'intérêt général
 
 i.
 
@@ -324,6 +332,10 @@ aux offices de protection civile des communes de domicile, en vue de la synchron
 en vue de l’incorporation des personnes qui ont été libérées de l’astreinte au
 travail;
 
+Système d'information du service civil
+
+824.095
+
 s.
 
 aux autorités cantonales chargées de la taxe d’exemption, en vue de la fixation et du remboursement de cette taxe;
@@ -349,20 +361,15 @@ w.
 aux centres de conseil en matière de service civil, en vue du soutien lors de
 la recherche de possibilités d’affectation;
 
-Système d'information du service civil
-
-824.095
-
 x.
 
 aux employeurs des personnes en service, en vue de constater l’impossibilité
 de résilier le contrat de travail pendant les délais d’attente prévus à
-l’art. 336c, al. 1, let. a, du code des obligations2;
+l’art. 336c, al. 1, let. a, du code des obligations6;
 
 y.
 
-aux membres de la commission de reconnaissance, en vue de l’accomplissement des tâches qui leur sont déléguées en vertu de l’ordonnance du
-5 décembre 2003 sur les commissions du service civil3.
+...7
 
 Art. 8
 
@@ -376,7 +383,7 @@ l’assurance militaire, en vue du traitement des cas d’assurance;
 b.
 
 les chargés d’exécution dans les limites des contrats prévus dans l’ordonnance du 22 mai 1996 sur la délégation de tâches d’exécution du service
-civil à des tiers4;
+civil à des tiers8;
 
 c.
 
@@ -387,7 +394,7 @@ d.
 
 les membres de la commission d’admission, en vue de l’accomplissement
 des tâches qui leur sont déléguées en vertu de l’ordonnance du 5 décembre
-2003 sur les commissions du service civil5.
+2003 sur les commissions du service civil9.
 
 Art. 9
 
@@ -396,7 +403,26 @@ Communication de données personnelles au cas par cas
 L’organe d’exécution ne communique aux autres organes que les données dont ils
 ont absolument besoin pour accomplir leurs tâches légales; il ne communique ces
 données qu’au cas par cas et sur présentation d’une demande.
+
+6
+7
+
+8
+9
+
+RS 220
+Abrogée par le ch. II 9 de l’O du 12 sept. 2007 concernant l’abrogation et l’adaptation
+d’ordonnances dans le cadre de la réorganisation des commissions extraparlementaires,
+avec effet au 1er janv. 2008 (RO 2007 4525).
+RS 824.091
+RS 824.013
+
+5
+
+824.095
 Art. 10
+
+Travail d'intérêt général
 
 Surveillance et coordination
 
@@ -419,22 +445,6 @@ ZIVI+, ainsi qu’avec les personnes et les institutions privées.
 3 Il octroie les droits individuels d’accès pour le traitement des données pour le sys-
 
 tème ZIVI+.
-
-2
-3
-4
-5
-
-RS 220
-RS 824.013
-RS 824.091
-RS 824.013
-
-5
-
-824.095
-
-Travail d'intérêt général
 
 Section 3
 
@@ -461,10 +471,9 @@ Sécurité des données
 
 1 La sécurité des données est régie par les art. 8 à 12 de l’ordonnance du 14 juin
 
-1993 relative à la loi fédérale sur la protection des données6, par les art. 8 et 9 de
+1993 relative à la loi fédérale sur la protection des données10, par les art. 8 et 9 de
 l’ordonnance du 26 septembre 2003 sur l’informatique et la télécommunication dans
-l’administration fédérale (OIAF)7 et par les recommandations de l’Unité de stratégie
-informatique de la Confédération.
+l’administration fédérale (OIAF)11 et par les recommandations de l’Unité de stratégie informatique de la Confédération.
 2 Les autorités, les personnes et les institutions privées autorisées prennent les mesu-
 
 res organisationnelles et techniques requises par les dispositions du droit de la protection des données, afin que leurs données personnelles soient protégées contre
@@ -473,6 +482,19 @@ toute perte, tout traitement ou communication non autorisés et tout vol.
 
 comporte la réglementation requise sur les mesures d’organisation et de sécurité,
 ainsi que les dispositions nécessaires sur le contrôle du traitement des données.
+
+10
+11
+
+6
+
+RS 235.11
+RS 172.010.58
+
+Système d'information du service civil
+
+824.095
+
 4 Concernant le traitement des données, l’organe d’exécution veille à ce qu’il soit
 établi automatiquement un procès-verbal indiquant quel utilisateur ou quelle utilisatrice a été à l’origine de l’état des données à un moment déterminé et quand il ou elle
 est intervenu(e).
@@ -483,22 +505,8 @@ Droit à l’information et à la rectification des données
 
 Les intéressés peuvent faire valoir leurs droits auprès de l’organe d’exécution, en
 particulier celui d’obtenir des renseignements, de faire rectifier des données et de les
-faire effacer en vertu des art. 5 et 8 de la loi fédérale du 19 juin 1992 sur la protection des données (LPD)8, et de la loi fédérale du 20 décembre 1968 sur la procédure
-administrative9.
-
-6
-7
-8
-9
-
-6
-
-RS 235.11
-RS 172.010.58
-RS 235.1
-RS 172.021
-
-Système d'information du service civil
+faire effacer en vertu des art. 5 et 8 de la loi fédérale du 19 juin 1992 sur la protection des données (LPD)12, et de la loi fédérale du 20 décembre 1968 sur la procédure
+administrative13.
 
 Section 4
 
@@ -507,8 +515,6 @@ Conservation, archivage et statistiques
 Art. 14
 
 Durée de conservation et archivage
-
-824.095
 
 1 Sont conservées pendant cinq ans:
 
@@ -537,7 +543,7 @@ reconnaissance, à compter du jour où leur mandat prend fin.
 
 l’échéance de la durée de conservation, l’organe d’exécution transmet aux
 Archives fédérales, rend anonymes ou détruit toutes les données conformément à
-l’art. 21 LPD10.
+l’art. 21 LPD14.
 
 3 Les données transmises aux Archives fédérales sont détruites dans le système
 
@@ -549,7 +555,21 @@ Statistiques
 L’organe d’exécution communique à l’Office fédéral de la statistique les données
 dont il a besoin pour accomplir ses tâches.
 
+12
+13
+14
+
+RS 235.1
+RS 172.021
+RS 235.1
+
+7
+
+824.095
+
 Section 5
+
+Travail d'intérêt général
 
 Financement
 
@@ -566,46 +586,24 @@ charge les frais d’acquisition et d’exploitation de leurs appareils, ainsi q
 des logiciels dont ils ont besoin. L’organe d’exécution fixe les conditions auxquelles
 ces appareils et logiciels devront répondre.
 
-10
-
-RS 235.1
-
-7
-
-824.095
-
 Section 6
-
-Travail d'intérêt général
 
 Dispositions finales
 
 Art. 17
-1 L’ordonnance du 14 août 199611 sur le système d’information du service civil est
+1 L’ordonnance du 14 août 199615 sur le système d’information du service civil est
 abrogée.
 2 La présente ordonnance entre en vigueur le 1er septembre 2004.
 
-11
+15
 
 8
 
 [RO 1996 2461, 1997 2779 ch. II 57, 1998 2530]
 
-1
+9
 
-2
-
-3
-
-4
-
-Organes concernés
-
-5
-
-6
-
-7
+16
 
 1 = Collaborateurs/collaboratrices des admissions
 2 = Collaborateurs/collaboratrices des affectations
@@ -616,63 +614,7 @@ Organes concernés
 7 = Administration spécialisée des admissions
 8 = Directeur/directrice du centre régional
 9 = Direction de l’organe d’exécution
-
-8
-
-9
-
-12
-
-1
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-9
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-10 11 12 13 14 15 16
-
 16 = Assurance militaire
-
-Mise à jour selon selon le ch. II 90 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du Conseil fédéral à la révision totale de la procédure fédérale, en
-vigueur depuis le 1er janv. 2007 (RO 2006 4705).
-
-Numéro de système du requérant/ de la personne astreinte au
-service civil
-
-Annexe12
-(art. 6, al. 2)
-
-824.095
 
 10 = Service juridique de l’organe d’exécution
 11 = Planification des auditions
@@ -682,9 +624,14 @@ Annexe12
 15 = Autorité cantonale chargée de la taxe d’exemption/
 Administration fédérale des contributions
 
-1. Données personnelles concernant le requérant/la personne astreinte au service civil
+Annexe16
+(art. 6, al. 2)
 
-Données
+824.095
+
+Mise à jour selon selon le ch. II 90 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du Conseil fédéral à la révision totale de la procédure fédérale
+(RO 2006 4705) et le ch. II 9 de l’O du 12 sept. 2007 concernant l’abrogation et l’adaptation d’ordonnances dans le cadre de la réorganisation des commissions
+extraparlementaires, en vigueur depuis le 1er janv. 2008 (RO 2007 4525).
 
 Organes intéressés:
 
@@ -695,19 +642,25 @@ Données personnelles figurant dans le système ZIVI+: utilisateurs et droit de 
 
 Système d'information du service civil
 
-Titre
+1
 
-Etat civil
+2
 
-Canton d’origine
+3
 
-Numéro AVS
+4
+
+Organes concernés
+
+5
 
 6
 
 7
 
 8
+
+Numéro AVS
 
 9
 
@@ -716,96 +669,16 @@ B
 B
 
 B
-
 B
-
-B
-
-B
-
-18 Remarques relatives à la suspension
-
-19 Statut lors de l’admission: astreint au service militaire, conscrit, B
-membre d’une communauté religieuse
-
-10
-
-B
-B
-
-B
-
-17 Documents complets lors de l’entrée de la demande
-
-B
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-A
-
-A
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-3
-B
-
-16 Membres d’une communauté religieuse
 
 14 Dernier grade militaire obtenu par la personne astreinte
 au service civil
 
-2
-B
-
 15 Inscription au casier judiciaire oui/non, date de l’inscription
+
+16 Membres d’une communauté religieuse
+
+10
 
 B
 B
@@ -815,103 +688,29 @@ B
 B
 
 12 Compétence du centre régional, ou de l’organe central pour
-le requérant / la personne astreinte au service civil
+le requérant/la personne astreinte au service civil
 
-2.Procédure d’admission
-
-B
-
-Date de naissance
-
-5
+2. Procédure d’admission
 
 B
 
-B
+Canton d’origine
 
-Adresse
-
-4
+8
 
 B
+
+B
+
+B
+
+Etat civil
+
+7
 
 11 Informations utiles pour tout contact
 
-Prénom
-
-3
-
-B
-
-1
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-4
-
-Organes concernés
-
-10 Activités professionnelles
-
-Nom
-
-2
-
-Données
-
-Travail d'intérêt général
-
-5
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
+Titre
 
 6
 
@@ -923,67 +722,244 @@ B
 
 B
 
-B
+A
 
-B
+10 Activités professionnelles
 
-B
+Adresse
 
-B
+Date de naissance
 
-B
+Prénom
 
-B
+3
 
-B
+5
 
-B
+Nom
 
-B
+2
 
-7
+4
 
-B
+Numéro de système du requérant/de la personne astreinte au
+service civil
 
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-8
+1
 
 A
 
 A
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+A
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+A
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+A
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+1. Données personnelles concernant le requérant/la personne astreinte au service civil
+
+Données
+
+Travail d’intérêt général
 
 A
 
@@ -1079,42 +1055,6 @@ A
 
 A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
 B
 
 B
@@ -1136,10 +1076,6 @@ B
 B
 
 B
-
-A
-
-A
 
 A
 
@@ -1260,7 +1196,6 @@ A
 A
 
 10 11 12 13 14 15 16
-A
 
 824.095
 
@@ -1271,31 +1206,14 @@ d’admission
 
 B
 
-11
-
-B
-
-34 Libération du service au sens de l’art. 13 LSC
-
-B
-
-33 Nombre de jours de service supplémentaires volontaires
-
-31 Collaborateur responsable des enregistrements
-
-B
-A
-
-B
-
-B
-
 30 Type de service de la personne astreinte: personne astreinte
 au service civil, personne astreinte au service civil provenant
 de l’astreinte au travail, astreinte au travail ou personne ayant
 refusé le service d’avancement de sous-officier
 
-32 Statut militaire en service long
+31 Collaborateur responsable des enregistrements
+
+11
 
 B
 B
@@ -1307,19 +1225,63 @@ B
 B
 A
 
-25 Remarques sur la suspension de la demande, y compris
-la période de suspension
-
 27 Décision concernant les absences aux auditions
 
 B
 
-24 Remarques concernant la demande d’admission
+25 Remarques sur la suspension de la demande, y compris
+la période de suspension
 
 26 Décision concernant la demande d’admission
 
 B
+
 B
+
+B
+
+A
+
+B
+
+B
+
+B
+
+B
+
+A
+
+B
+
+B
+
+B
+
+B
+
+B
+B
+
+B
+B
+
+21 Questionnaire relatif à la procédure d’admission
+22 Date du dépôt de la demande d’admission et des documents
+complémentaires
+B
+
+B
+
+20 Reconsidération d’une demande de non-entrée en matière ou de B
+rejet de la demande
+
+24 Remarques concernant la demande d’admission
+
+B
+
+19 Statut lors de l’admission: astreint au service militaire, conscrit, B
+membre d’une communauté religieuse
 
 23 Implication de la justice militaire
 
@@ -1329,49 +1291,15 @@ B
 
 B
 
-B
-
-B
-
-B
-
-B
-
-B
-
-A
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-22 Date du dépôt de la demande d’admission et des documents
-complémentaires
-
 3
 
-21 Questionnaire relatif à la procédure d’admission
+18 Remarques relatives à la suspension
 
 2
+
 B
 
 1
-
-A
-
-A
-
-A
 
 A
 
@@ -1383,8 +1311,7 @@ A
 
 Organes concernés
 
-20 Reconsidération d’une demande de non-entrée en matière ou de B
-rejet de la demande
+17 Documents complets lors de l’entrée de la demande
 
 Données
 
@@ -1404,15 +1331,7 @@ B
 
 B
 
-B
-
-B
-
-B
-
 6
-
-7
 
 B
 
@@ -1433,10 +1352,46 @@ B
 B
 
 B
+B
+
+B
 
 B
 
 B
+
+B
+
+7
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+A
+
+A
 
 8
 
@@ -1459,7 +1414,6 @@ A
 A
 
 A
-
 A
 
 A
@@ -1480,42 +1434,6 @@ A
 
 A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
 B
 
 A
@@ -1527,16 +1445,17 @@ A
 A
 
 A
+A
+
+A
 
 A
 
 A
 
-B
+A
 
-B
-
-B
+A
 
 B
 
@@ -1563,7 +1482,6 @@ A
 A
 
 A
-
 A
 
 A
@@ -1584,6 +1502,7 @@ A
 
 A
 
+A
 A
 
 A
@@ -1609,11 +1528,14 @@ A
 A
 
 10 11 12 13 14 15 16
-A
 
 824.095
 
+A
 B
+B
+
+42 Procédure disciplinaire avec décision
 
 43 Motif pour la libération de l’astreinte au service civil
 
@@ -1623,8 +1545,6 @@ au service civil, sans les documents d’admission
 B
 B
 A
-B
-B
 B
 
 46 Adresse
@@ -1636,12 +1556,6 @@ B
 49 Domaine d’activité de l’établissement d’affectation selon
 l’art. 4 LSC
 
-50 Répertoire des cahiers des charges avec leurs activités
-
-51 Données internes: forme juridique, évaluation financière,
-aide financière, réexamen, statuts, description, destinataire
-de la décision
-
 12
 
 B
@@ -1650,33 +1564,38 @@ B
 
 4. Institutions requérantes/établissements d’affectation
 
-A
 B
-
-42 Procédure disciplinaire avec décision
-
 B
-
-B
-
-39 Examen médical effectué par le médecin-conseil
-B
-
-B
-
-38 Remarques sur l’aptitude au service militaire
 
 41 Motif du congé
 
-B
-
-37 Nouvel examen de l’aptitude au service militaire
+39 Examen médical effectué par le médecin-conseil
 
 40 Convocation d’office
 
 B
+B
+
+38 Remarques sur l’aptitude au service militaire
+
+B
+B
+
+37 Nouvel examen de l’aptitude au service militaire
+
+35 Photo passeport pour carte d’identité et billets CFF
+de la personne astreinte au service civil
 
 36 Remarques au sujet de la personne astreinte au service civil
+
+B
+B
+
+34 Libération du service au sens de l’art. 13 LSC
+
+B
+
+33 Nombre de jours de service supplémentaires volontaires
 
 2
 B
@@ -1685,10 +1604,6 @@ B
 
 B
 
-B
-
-B
-
 A
 
 B
@@ -1702,6 +1617,12 @@ B
 B
 
 A
+
+B
+
+B
+
+B
 
 B
 
@@ -1753,62 +1674,103 @@ A
 
 A
 
+A
+
 4
 
 Organes concernés
 
-35 Photo passeport pour carte d’identité et billets CFF
-de la personne astreinte au service civil
+32 Statut militaire en service long
 
 Données
 
-Travail d'intérêt général
+Travail d’intérêt général
+
+A
+
+A
 
 5
 
-A
+B
 
 A
+
+B
+
+B
+
+B
+
+B
+
+B
+
+A
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
 
 6
 
-B
-
-B
-
-B
-
-A
-
-B
-
-B
-
-B
-
-B
-
-B
-
-A
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
 7
 
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 8
+
+A
 
 A
 
@@ -1860,44 +1822,6 @@ A
 
 A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
 B
 
 A
@@ -1912,9 +1836,13 @@ A
 
 A
 
-B
+A
 
-B
+A
+
+A
+
+A
 
 B
 
@@ -1945,6 +1873,42 @@ B
 B
 
 B
+
+B
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
 
 A
 
@@ -1953,12 +1917,30 @@ A
 A
 
 10 11 12 13 14 15 16
-A
 
 824.095
 
 B
 B
+B
+B
+B
+B
+
+56 Données pour la demande d’aide financière
+
+57 Dossier de l’établissement d’affectation avec tous les documents
+
+58 Compétence du centre régional ou de l’organe central pour
+l’établissement d’affectation
+
+59 Données concernant les inspections
+
+60 Contenu du questionnaire de satisfaction de la clientèle
+
+61 Dossier avec tous les documents concernant l’établissement
+d’affectation
+
 B
 B
 B
@@ -1969,15 +1951,8 @@ B
 
 65 Institution qui a pris la décision attaquée
 
-66 Prise de position de l’organe d’exécution
-
-67 Prise de position de la commission d’admission
-
-68 Décision du Tribunal administratif fédéral
-
 13
 
-B
 B
 
 62 Recourant (PASC ou service juridique du DFE)
@@ -1987,47 +1962,29 @@ B
 5. Procédure de recours
 
 B
-
-61 Dossier avec tous les documents concernant l’établissement
-d’affectation
-
-58 Compétence du centre régional ou de l’organe central pour
-l’établissement d’affectation
-B
-
-B
-
-57 Dossier de l’établissement d’affectation avec tous les documents
-
-B
-
-B
-
-56 Données pour la demande d’aide financière
-
-60 Contenu du questionnaire de satisfaction de la clientèle
-
 B
 
 55 Décision de reconnaissance
 
-59 Données concernant les inspections
-
-B
-B
+53 Questionnaire
 
 54 Assujetissement à la contribution
 
 B
+B
 
-53 Questionnaire
+52 Données pour le traitement de la demande
+
+B
+
+51 Données internes: forme juridique, évaluation financière,
+aide financière, réexamen, statuts, description, destinataire
+de la décision
 
 2
 B
 
 1
-
-B
 
 B
 
@@ -2083,17 +2040,45 @@ A
 
 A
 
+A
+
+A
+
 4
 
 Organes concernés
 
-52 Données pour le traitement de la demande
+50 Répertoire des cahiers des charges avec leurs activités
 
 Données
 
 Système d'information du service civil
 
 5
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
 
 6
 
@@ -2105,37 +2090,41 @@ B
 
 B
 
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-A
-
-B
-
-B
-
-B
-
-B
-
-B
-
 7
 
-8
+A
 
 A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+8
 
 A
 
@@ -2203,39 +2192,7 @@ A
 
 A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
+B
 
 B
 
@@ -2257,17 +2214,7 @@ B
 
 B
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
+B
 
 A
 
@@ -2286,15 +2233,27 @@ A
 A
 
 10 11 12 13 14 15 16
-A
 
 824.095
 
-1
+B
+B
+
+67 Prise de position de la commission d’admission
+
+68 Décision du Tribunal administratif fédéral
 
 2
 
+B
+
+B
+
+B
+
 3
+
+4
 
 B
 B
@@ -2309,55 +2268,28 @@ B
 74 Décision du Tribunal administratif fédéral
 
 B
-
 B
+B
+
+77 Qualité de membre de la commission (admission)
+
+78 Séance de la commission d’admission
+
+79 Décision de la commission
 
 80 Remarques sur le report de l’audition
 
 14
 
-81 Séance de la commission de reconnaissance
-
 B
-
-79 Décision de la commission
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-77 Qualité de membre de la commission (admission/reconnaissance) B
-B
-
-B
-
 B
 
 76 Adresses des membres des commissions
 
-78 Séance de la commission d’admission
-
 B
 
-B
-
-B
-
-B
-
-B
-
-B
-
-75 Compétence du centre régional pour les membres de la commis- B
-sion d’admission
+75 Compétence du centre régional pour les membres de la
+commission d’admission
 B
 
 B
@@ -2371,21 +2303,45 @@ B
 
 69 Recourant (PASC ou EA)
 
-A
+B
 
-4
+B
 
-Organes concernés
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
 
 5.2 Procédure de recours en matière d’affectation et de reconnaissance
 
+B
+
+1
+
+Organes concernés
+
+66 Prise de position de l’organe d’exécution
+
 Données
 
-Travail d'intérêt général
+Travail d’intérêt général
 
 5
-
-B
 
 B
 
@@ -2415,7 +2371,17 @@ B
 
 B
 
+B
+
+A
+
+B
+
 7
+
+A
+
+A
 
 A
 
@@ -2471,6 +2437,10 @@ A
 
 A
 
+A
+
+A
+
 9
 
 A
@@ -2499,7 +2469,9 @@ A
 
 A
 
-B
+A
+
+A
 
 B
 
@@ -2527,9 +2499,19 @@ A
 
 A
 
+B
+
 A
 
-B
+A
+
+A
+
+A
+
+A
+
+A
 
 A
 
