@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/797_797_797"
 title: "Loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)"
 short: "LPP"
 lang: "fr"
-version: "2007-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20071201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20071201-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ survivants et invalidité
 831.40
 
 (LPP)
-du 25 juin 1982 (Etat le 1er décembre 2007)
+du 25 juin 1982 (Etat le 1er janvier 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 34quater de la constitution et l’art. 11 des dispositions transitoires
@@ -292,7 +292,8 @@ affilié à une institution de prévoyance inscrite dans le registre de la prév
 des travailleurs.25
 3 L’affiliation a lieu avec effet rétroactif.
 3bis La résiliation de l’affiliation et la réaffiliation à une nouvelle institution de prévoyance par l’employeur s’effectuent après entente avec son personnel, ou, si elle
-existe, avec la représentation des travailleurs. L’institution de prévoyance doit annoncer la résiliation du contrat d’affiliation à l’institution supplétive (art. 60).26 27
+existe, avec la représentation des travailleurs. L’institution de prévoyance doit
+annoncer la résiliation du contrat d’affiliation à l’institution supplétive (art. 60).26 27
 3ter Faute d’entente dans les cas cités aux al. 2 et 3bis, la décision sera prise par un
 arbitre neutre désigné soit d’un commun accord, soit, à défaut, par l’autorité de surveillance.28
 4 La caisse de compensation de l’AVS s’assure que les employeurs qui dépendent
@@ -1151,10 +1152,6 @@ Coordination et prise en charge provisoire des prestations
 1 Le Conseil fédéral édicte des dispositions afin d’empêcher que le cumul de presta-
 
 tions ne procure un avantage injustifié à l’assuré ou à ses survivants.
-2 En cas de concours de prestations prévues par la présente loi avec des prestations
-
-prévues par d’autres assurances sociales, l’art. 66, al. 2, LPGA78 est applicable. Les
-prestations prévues par la présente loi ne peuvent pas être réduites lorsque
 
 72
 73
@@ -1162,7 +1159,6 @@ prestations prévues par la présente loi ne peuvent pas être réduites lorsque
 75
 76
 77
-78
 
 [RS 1 3]. A la disposition mentionnée correspond actuellement le ch. 11 de l’art. 196 de la
 cst. du 18 avril 1999 (RS 101).
@@ -1175,7 +1171,6 @@ Abrogé par le ch. 10 de l’annexe à la LF du 6 oct. 2000 sur la partie géné
 assurances sociales (RS 830.1).
 Introduit par le ch. 10 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit
 des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-RS 830.1
 
 17
 
@@ -1183,6 +1178,10 @@ RS 830.1
 
 Prévoyance professionnelle vieillesse, survivants et invalidité
 
+2 En cas de concours de prestations prévues par la présente loi avec des prestations
+
+prévues par d’autres assurances sociales, l’art. 66, al. 2, LPGA78 est applicable. Les
+prestations prévues par la présente loi ne peuvent pas être réduites lorsque
 l’assurance militaire verse des rentes au conjoint et aux orphelins et que leurs prestations de prévoyance sont insuffisantes au sens de l’art. 54 de la loi fédérale du
 19 juin 1992 sur l’assurance militaire79.
 3 Les art. 70 et 71 LPGA s’appliquent à la prise en charge provisoire des prestations.
@@ -1221,11 +1220,8 @@ Adaptation à l’évolution des prix
 1 Les rentes de survivants et les rentes d’invalidité en cours depuis plus de trois ans
 
 sont adaptées à l’évolution des prix, jusqu’à l’âge ordinaire de la retraite, conformément aux prescriptions du Conseil fédéral.
-2 Les rentes de survivants et les rentes d’invalidité qui ne doivent pas être adaptées à
 
-l’évolution des prix selon l’al. 1, ainsi que les rentes de vieillesse, sont adaptées à
-l’évolution des prix dans les limites des possibilités financières des institutions de
-
+78
 79
 80
 81
@@ -1233,6 +1229,7 @@ l’évolution des prix dans les limites des possibilités financières des inst
 
 18
 
+RS 830.1
 RS 833.1
 Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
@@ -1246,6 +1243,10 @@ de cette modification, à la fin du présent texte.
 
 Loi fédérale
 
+2 Les rentes de survivants et les rentes d’invalidité qui ne doivent pas être adaptées à
+
+l’évolution des prix selon l’al. 1, ainsi que les rentes de vieillesse, sont adaptées à
+l’évolution des prix dans les limites des possibilités financières des institutions de
 prévoyance. L’organe paritaire ou l’organe suprême de l’institution de prévoyance
 décide chaque année si et dans quelle mesure les rentes doivent être adaptées.
 3 L’institution de prévoyance commente dans ses comptes annuels ou dans son rap-
@@ -1463,8 +1464,7 @@ Interruption de l’assurance obligatoire
 voyance professionnelle ou sa seule prévoyance vieillesse, dans la même mesure que
 précédemment, soit auprès de la même institution de prévoyance, si les dispositions
 réglementaires le permettent, soit auprès de l’institution supplétive.
-2 L’assuré qui n’est plus soumis à l’assurance obligatoire selon l’art. 2, al. 1bis95,
-
+2 L’assuré qui n’est plus soumis à l’assurance obligatoire selon l’art. 2, al. 1bis 95,
 peut maintenir la prévoyance contre les risques de décès et d’invalidité dans la
 même mesure que précédemment auprès de l’institution supplétive.
 
@@ -1537,23 +1537,23 @@ le revenu assuré (art. 1),
 
 96
 
-Nouvelle teneur selon le ch. 9 de l'annexe à la LF du 23 juin 2006 (Nouveau numéro
-d'assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259 5263; FF 2006 515).
+Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 23 juin 2006 Nouveau numéro
+d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259 5263; FF 2006 515).
 97
 Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
 98
 RS 831.10
 99
-Introduit par le ch. 9 de l'annexe à la LF du 23 juin 2006 (Nouveau numéro d'assuré
+Introduit par le ch. 9 de l’annexe à la LF du 23 juin 2006 (Nouveau numéro d’assuré
 AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259 5263; FF 2006 515).
 100 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
 depuis le 1er avril 2004 pour l’al. 2 ch. 7 à 9, 12 à 14, 16 (à l’exception de l’art. 66, al. 4),
 17, 19 à 23 et 26, depuis le 1er janv. 2005 pour les al. 1 et 2 ch. 3 à 6, 10, 11, 15, 16
 (art. 66 al. 4), 18, depuis le 1er janv. 2006 pour l’al. 2 ch. 1, 24 et 25
 (RO 2004 1677 1700; FF 2000 2495).
-101 Nouvelle teneur selon le ch. 9 de l'annexe à la LF du 23 juin 2006 (Nouveau numéro
-d'assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259 5263; FF 2006 515).
+101 Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 23 juin 2006 (Nouveau numéro
+d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259 5263; FF 2006 515).
 
 23
 
@@ -1597,8 +1597,8 @@ le contrôle (art. 53),
 13. le fonds de garantie (art. 56, al. 1, let. c, al. 2 à 5, art. 56a, 57 et 59),
 14. la surveillance (art. 61, 62 et 64),
 15. les émoluments (art. 63a),
-16.106 la sécurité financière (art. 65, 65c, 65d, al. 1, 2 et 3, let. a, 2e phrase, et let.
-b, art. 65e, 66, al. 4, 67 et 69),
+16.106 la sécurité financière (art. 65, 65c, 65d, al. 1, 2 et 3, let. a, 2e phrase, et
+let. b, art. 65e, 66, al. 4, 67 et 69),
 17. la transparence (art. 65a),
 18. les réserves (art. 65b),
 19. les contrats d’assurance entre institutions de prévoyance et institutions
@@ -1623,7 +1623,7 @@ L’art. 13a entre en vigueur en même temps que la modification de la LAVS du
 3 oct. 2003 (11e révision de l’AVS – FF 2003 6073).
 Nouvelle teneur selon le ch. I de la LF du 18 juin 2004, en vigueur depuis le
 1er janv. 2005 (RO 2004 4635 4638; FF 2003 5835).
-Introduit par le ch. 9 de l'annexe à la LF du 23 juin 2006 (Nouveau numéro d'assuré
+Introduit par le ch. 9 de l’annexe à la LF du 23 juin 2006 (Nouveau numéro d’assuré
 AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259 5263; FF 2006 515).
 Nouvelle teneur selon le ch. I de la LF du 20 déc. 2006 (Changement d’institution de
 prévoyance), en vigueur depuis le 1er mai 2007 (RO 2007 1803 1805;
@@ -1706,9 +1706,9 @@ la procédure à suivre en cas d’égalité des voix.
 délégués. Si tel ne peut être le cas en raison de la structure de l’institution de prévoyance, notamment dans les institutions collectives, l’autorité de surveillance peut
 107
 
-Introduit par le ch. 9 de l'annexe à la LF du 23 juin 2006 (Nouveau numéro d'assuré
+Introduit par le ch. 9 de l’annexe à la LF du 23 juin 2006 (Nouveau numéro d’assuré
 AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259 5263; FF 2006 515).
-108 Introduit par le ch. 9 de l'annexe à la LF du 23 juin 2006 (Nouveau numéro d'assuré
+108 Introduit par le ch. 9 de l’annexe à la LF du 23 juin 2006 (Nouveau numéro d’assuré
 AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259 5263; FF 2006 515).
 109 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
 depuis le 1er avril 2004 (RO 2004 1677 1700; FF 2000 2495).
@@ -1998,13 +1998,13 @@ ou d’un contrat d’assurance au moins 6 mois avant que la modification prenne
 2 L’autre partie contractante peut résilier le contrat par écrit au jour où la modifica-
 
 tion doit prendre effet, en respectant un délai de 30 jours.
-3 Elle
+3 Elle peut exiger par écrit que l’institution de prévoyance ou l’institution d’assu-
 
-peut exiger par écrit que l’institution de prévoyance ou l’institution
-d’assurance lui mette à disposition les données nécessaires à un appel d’offres. Si
-ces conditions ne lui sont pas communiquées dans les 30 jours après avoir été exigées, le délai de résiliation de 30 jours et le moment où les modifications substantielles prennent effet sont différés en fonction du retard. S’il n’est pas fait usage du droit
-de résiliation légal, les modifications substantielles prennent effet à la date annoncée.
-
+rance lui mette à disposition les données nécessaires à un appel d’offres. Si ces
+conditions ne lui sont pas communiquées dans les 30 jours après avoir été exigées, le
+délai de résiliation de 30 jours et le moment où les modifications substantielles
+prennent effet sont différés en fonction du retard. S’il n’est pas fait usage du droit de
+résiliation légal, les modifications substantielles prennent effet à la date annoncée.
 4 Sont considérées comme des modifications substantielles du contrat d’affiliation
 
 ou du contrat d’assurance au sens de l’al. 1 les modifications suivantes:
@@ -2050,7 +2050,9 @@ b.
 l’autre d’assumer les attributions de l’institution supplétive.
 
 3 Si les organisations faîtières des salariés et des employeurs ne parviennent pas à
+
 instituer ensemble une fondation, le Conseil fédéral en provoquera lui-même la création.
+
 124
 
 30
@@ -2120,8 +2122,8 @@ de cette modification, à la fin du présent texte.
 1er mai 1999 (RO 1999 1384 1387; FF 1998 4873).
 128 RS 831.42
 129 Nouvelle teneur selon le ch. I de la LF du 20 déc. 2006 (Changement d’institution de
-prévoyance), en vigueur depuis le 1er mai 2007 (RO 2007 1803 1805; FF 2005 5571
-5583).
+prévoyance), en vigueur depuis le 1er mai 2007 (RO 2007 1803 1805;
+FF 2005 5571 5583).
 
 31
 
@@ -2137,8 +2139,8 @@ couverture qui résulte de l’application de cette loi;
 
 f.130 il fait office de Centrale du 2e pilier pour la coordination, la transmission et
 le stockage d’informations relatives aux avoirs de prévoyance, conformément aux art. 24a à 24f LFLP;
-g.131 il est, pour l’application de l’art. 89a, l’organisme de liaison dans les relations avec les Etats membres de la Communauté européenne et de
-l’Association européenne de libre-échange; le Conseil fédéral édicte les dispositions d’exécution;
+g.131 il est, pour l’application de l’art. 89a, l’organisme de liaison dans les relations avec les Etats membres de la Communauté européenne et de l’Association européenne de libre-échange; le Conseil fédéral édicte les dispositions
+d’exécution;
 h.132 il dédommage la caisse de compensation de l’AVS des frais dus aux activités
 exercées en vertu de l’art. 11 et qui ne peuvent être répercutés sur l’employeur responsable.
 2 La garantie visée à l’al. 1, let. c, couvre au plus les prestations calculées sur la base
@@ -2828,17 +2830,6 @@ Contestations et prétentions en matière de responsabilité173
 
 contestations opposant institutions de prévoyance, employeurs et ayants droit. Ce
 tribunal est également compétent:
-
-170
-171
-172
-
-173
-174
-175
-
-42
-
 a.
 
 pour les contestations avec des institutions assurant le maintien de la prévoyance au sens des art. 4, al. 1, et 26, al. 1, LFLP174;
@@ -2854,6 +2845,19 @@ pour les prétentions en matière de responsabilité selon l’art. 52;
 d.
 
 pour le droit de recours selon l’art. 56a, al. 1.175
+
+2 Les cantons doivent prévoir une procédure simple, rapide et, en principe, gratuite;
+le juge constatera les faits d’office.
+
+170
+171
+172
+
+173
+174
+175
+
+42
 
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
 depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
@@ -2871,8 +2875,6 @@ depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
 
 Loi fédérale
 
-2 Les cantons doivent prévoir une procédure simple, rapide et, en principe, gratuite;
-le juge constatera les faits d’office.
 3 Le for est au siège ou domicile suisse du défendeur ou au lieu de l’exploitation
 
 dans laquelle l’assuré a été engagé.
@@ -2908,7 +2910,9 @@ Délits
 Celui qui, par des indications fausses ou incomplètes, ou de toute autre manière, aura
 obtenu de l’institution de prévoyance ou du fonds de garantie, pour lui-même ou
 pour autrui, une prestation qui ne lui revient pas,
-
+celui qui, par des indications fausses ou incomplètes, ou de toute autre manière, aura
+éludé l’obligation de payer des cotisations ou des contributions à une institution de
+prévoyance ou au fonds de garantie,
 176
 177
 
@@ -2935,9 +2939,6 @@ en vigueur depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
 
 Prévoyance professionnelle vieillesse, survivants et invalidité
 
-celui qui, par des indications fausses ou incomplètes, ou de toute autre manière, aura
-éludé l’obligation de payer des cotisations ou des contributions à une institution de
-prévoyance ou au fonds de garantie,
 celui qui, en sa qualité d’employeur, aura déduit des cotisations du salaire d’un travailleur sans les affecter au but auquel elles étaient destinées,181
 celui qui n’aura pas observé l’obligation de garder le secret ou aura, dans l’application de la présente loi, abusé de sa fonction en tant qu’organe, fonctionnaire ou
 employé, au détriment de tiers ou à son propre profit,
@@ -3228,8 +3229,8 @@ pour accomplir les tâches que leur assigne la présente loi, notamment pour:201
 Anciennement titre deuxième.
 Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2689; FF 2000 219).
-201 Nouvelle teneur selon le ch. 9 de l'annexe à la LF du 23 juin 2006 (Nouveau numéro
-d'assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259 5263; FF 2006 515).
+201 Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 23 juin 2006 (Nouveau numéro
+d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259 5263; FF 2006 515).
 
 48
 
@@ -3305,7 +3306,7 @@ tiers.
 
 202
 
-Introduite par le ch. 9 de l'annexe à la LF du 23 juin 2006 (Nouveau numéro d'assuré
+Introduite par le ch. 9 de l’annexe à la LF du 23 juin 2006 (Nouveau numéro d’assuré
 AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259 5263; FF 2006 515).
 203 Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2689; FF 2000 219).
@@ -3366,10 +3367,20 @@ b.
 aux organes d’une autre assurance sociale, lorsque l’obligation de les communiquer résulte d’une loi fédérale;
 
 bbis.207 aux organes d’une autre assurance sociale, en vue d’attribuer ou de vérifier le numéro d’assuré AVS;
+
+205
+206
+207
+208
+209
+
+50
+
 c.
 
 aux autorités compétentes en matière d’impôt à la source, conformément aux
-art. 88 et 100 de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct208 et aux dispositions cantonales correspondantes;
+art. 88 et 100 de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral
+direct208 et aux dispositions cantonales correspondantes;
 
 d.
 
@@ -3379,34 +3390,28 @@ aux organes de la statistique fédérale, conformément à la loi du 9 octobre
 e.
 
 aux autorités d’instruction pénale lorsqu’il s’agit de dénoncer ou de prévenir
-un crime.
-
-3 Des données peuvent également être communiquées à l’autorité fiscale compétente
-
-dans le cadre de la procédure de déclaration prévue à l’art. 19 de la loi fédérale du
-13 octobre 1965 sur l’impôt anticipé210.
-205
-206
-207
-208
-209
-210
-
-50
+un crime;
 
 Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2689; FF 2000 219).
 RS 281.1
-Introduite par le ch. 9 de l'annexe à la LF du 23 juin 2006 (Nouveau numéro d'assuré
+Introduite par le ch. 9 de l’annexe à la LF du 23 juin 2006 (Nouveau numéro d’assuré
 AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259 5263; FF 2006 515).
 RS 642.11
 RS 431.01
-RS 642.21
 
 831.40
 
 Loi fédérale
 
+f.210 à l’office AI en vue de la détection précoce au sens de l’art. 3b LAI211 ou
+dans le cadre de la collaboration interinstitutionnelle au sens de l’art. 68bis
+LAI et aux institutions d’assurance privées visées à l’art. 68bis, al. 1, let. b,
+LAI.
+3 Des données peuvent également être communiquées à l’autorité fiscale compétente
+
+dans le cadre de la procédure de déclaration prévue à l’art. 19 de la loi fédérale du
+13 octobre 1965 sur l’impôt anticipé212.
 4 Les données d’intérêt général qui se rapportent à l’application de la présente loi
 
 peuvent être publiées. L’anonymat des assurés doit être garanti.
@@ -3433,7 +3438,7 @@ personne concernée.
 
 fédéral peut prévoir la perception d’émoluments pour les cas nécessitant des travaux
 particulièrement importants.
-Art. 86b211
+Art. 86b213
 
 Information des assurés
 
@@ -3453,6 +3458,22 @@ c.
 
 les membres de l’organe paritaire selon l’art. 51.
 
+210
+
+Introduit par le ch. 5 de l’annexe à la LF du 6 oct. 2006 (5e révision AI), en vigueur
+depuis le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+211 RS 831.20
+212 RS 642.21
+213 Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
+1er janv. 2005 et depuis le 1er avril 2004 pour l’al. 2 (RO 2004 1677 1700;
+FF 2000 2495).
+
+51
+
+831.40
+
+Prévoyance professionnelle vieillesse, survivants et invalidité
+
 2 Les assurés peuvent demander la remise des comptes annuels et du rapport annuel.
 
 L’institution de prévoyance doit en outre informer les assurés qui le demandent sur
@@ -3465,19 +3486,7 @@ de prévoyance doit informer d’office l’organe paritaire lorsque les cotisat
 convenu.
 4 L’art. 75 est applicable.
 
-211
-
-Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
-1er janv. 2005 et depuis le 1er avril 2004 pour l’al. 2 (RO 2004 1677 1700;
-FF 2000 2495).
-
-51
-
-831.40
-
-Prévoyance professionnelle vieillesse, survivants et invalidité
-
-Art. 87212
+Art. 87214
 
 Entraide administrative
 
@@ -3510,9 +3519,22 @@ Prévoyance professionnelle dans l’agriculture
 
 Le Conseil fédéral peut charger les caisses cantonales de compensation de l’AVS de
 percevoir des cotisations et d’assumer d’autres tâches concernant la prévoyance professionnelle dans l’agriculture, moyennant rétribution.
-Art. 89213
+Art. 89215
 
-Septième partie:214 Relations avec le droit européen
+214
+
+Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le
+1er janv. 2001 (RO 2000 2689; FF 2000 219).
+215 Abrogé par le ch. 10 de l’annexe à la loi du 9 oct. 1992 sur la statistique fédérale,
+en vigueur depuis le 1er août 1993 (RS 431.01).
+
+52
+
+831.40
+
+Loi fédérale
+
+Septième partie:216 Relations avec le droit européen
 Art. 89a
 
 Champ d’application
@@ -3525,31 +3547,10 @@ de l’un des Etats de la Communauté européenne, de même que pour les réfugi
 les apatrides qui résident en Suisse ou dans un Etat de la Communauté européenne,
 ainsi que pour les membres de la famille de ces personnes, les dispositions de
 l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et, d’autre part,
-la Communauté européenne et ses Etats membres sur la libre circulation des personnes (accord sur la libre circulation des personnes)215 dans la version du protocole du
-26 octobre 2004 relatif à l’extension de l’accord sur la libre circulation des person-
-
-212
-
-Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le
-1er janv. 2001 (RO 2000 2689; FF 2000 219).
-213 Abrogé par le ch. 10 de l’annexe à la loi du 9 oct. 1992 sur la statistique fédérale,
-en vigueur depuis le 1er août 1993 (RS 431.01).
-214 Introduite par le ch. I 7 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part,
-la Confédération suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation
-des personnes (RO 2002 701; FF 1999 5440). Nouvelle teneur selon le ch. I de la LF du
-3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677 1700;
-FF 2000 2495).
-215 RS 0.142.112.681
-
-52
-
-831.40
-
-Loi fédérale
-
-nes aux nouveaux Etats membres de la CE216 relatives à la coordination des régimes
+la Communauté européenne et ses Etats membres sur la libre circulation des personnes (accord sur la libre circulation des personnes)217 dans la version du protocole du
+26 octobre 2004 relatif à l’extension de l’accord sur la libre circulation des personnes aux nouveaux Etats membres de la CE218 relatives à la coordination des régimes
 de sécurité sociale sont applicables aux prestations comprises dans le champ
-d’application de la présente loi.217
+d’application de la présente loi.219
 2 Pour les travailleurs salariés et les indépendants qui sont ou qui ont été soumis à la
 
 législation sur la sécurité sociale de la Suisse, de l’Islande, de la Norvège ou du
@@ -3558,39 +3559,27 @@ de la Norvège ou du Liechtenstein, ou qui résident en tant que réfugiés ou a
 en Suisse ou sur le territoire de l’Islande, de la Norvège ou du Liechtenstein, ainsi
 que pour les membres de la famille des ces personnes, les dispositions de l’accord du
 21 juin 2001 amendant la Convention du 4 janvier 1960 instituant l’Association
-européenne de libre-échange218 (ci-après: la convention AELE révisée) relatives à la
+européenne de libre-échange220 (ci-après: la convention AELE révisée) relatives à la
 coordination des régimes de sécurité sociale sont applicables aux prestations comprises dans le champ d’application de la présente loi.
 3 Lorsque les expressions «Etats membres de la Communauté européenne» et «Etats
 
 de la Communauté européenne» figurent dans la présente loi, elles désignent les
-Etats auxquels s’applique l’accord cité à l’al. 1.219
-Art. 89b
-
-Egalité de traitement
-
-1 Les personnes qui résident en Suisse ou dans l’un des Etats membres de la Com-
-
-munauté européenne et qui sont visées par l’art. 89a, al. 1, ont, pour autant que
-l’accord sur la libre circulation des personnes220 n’en dispose pas autrement, les
-mêmes droits et obligations prévus par la présente loi que les ressortissants suisses.
-2 Les personnes qui résident en Suisse, en Islande, en Norvège ou au Liechtenstein et
-
-qui sont visées par l’art. 89a, al. 2, ont, pour autant que la convention AELE révisée221 n’en dispose pas autrement, les mêmes droits et obligations prévus par la présente loi que les ressortissants suisses.
-Art. 89c
-
-Interdiction des clauses de résidence
-
-Le droit aux prestations en espèces fondé sur la présente loi ne peut:
-
+Etats auxquels s’applique l’accord cité à l’al. 1.221
 216
-217
 
+217
 218
 219
 
 220
 221
 
+Introduite par le ch. I 7 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part,
+la Confédération suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation
+des personnes (RO 2002 701; FF 1999 5440). Nouvelle teneur selon le ch. I de la LF du
+3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677 1700;
+FF 2000 2495).
+RS 0.142.112.681
 RO 2006 995
 Nouvelle teneur selon l’art. 2 ch. 9 de l’AF du 17 déc. 2004 portant approbation et mise
 en œuvre du prot. relatif à l’extension de l’ac. entre la Confédération suisse, d’une part, et
@@ -3605,8 +3594,6 @@ ses Etats membres, d’autre part, sur la libre circulation des personnes aux no
 membres de la CE et portant approbation de la révision des mesures d’accompagnement
 concernant la libre circulation des personnes, en vigueur depuis le 1er avril 2006
 (RO 2006 979 994; FF 2004 5523 6187).
-RS 0.142.112.681
-RS 0.632.31
 
 53
 
@@ -3614,14 +3601,31 @@ RS 0.632.31
 
 Prévoyance professionnelle vieillesse, survivants et invalidité
 
+Art. 89b
+
+Egalité de traitement
+
+1 Les personnes qui résident en Suisse ou dans l’un des Etats membres de la Com-
+
+munauté européenne et qui sont visées par l’art. 89a, al. 1, ont, pour autant que
+l’accord sur la libre circulation des personnes222 n’en dispose pas autrement, les
+mêmes droits et obligations prévus par la présente loi que les ressortissants suisses.
+2 Les personnes qui résident en Suisse, en Islande, en Norvège ou au Liechtenstein et
+
+qui sont visées par l’art. 89a, al. 2, ont, pour autant que la convention AELE révisée223 n’en dispose pas autrement, les mêmes droits et obligations prévus par la présente loi que les ressortissants suisses.
+Art. 89c
+
+Interdiction des clauses de résidence
+
+Le droit aux prestations en espèces fondé sur la présente loi ne peut:
 a.
 
-dans la mesure où l’accord sur la libre circulation des personnes222 n’en dispose pas autrement, être réduit, modifié, suspendu, supprimé ou retiré au
+dans la mesure où l’accord sur la libre circulation des personnes224 n’en dispose pas autrement, être réduit, modifié, suspendu, supprimé ou retiré au
 motif que l’ayant droit réside dans un Etat membre de la Communauté européenne;
 
 b.
 
-dans la mesure où la convention AELE révisée223 n’en dispose pas autrement, être réduit, modifié, suspendu, supprimé ou retiré au motif que l’ayant
+dans la mesure où la convention AELE révisée225 n’en dispose pas autrement, être réduit, modifié, suspendu, supprimé ou retiré au motif que l’ayant
 droit réside sur le territoire de l’Islande, de la Norvège ou du Liechtenstein.
 
 Art. 89d
@@ -3631,11 +3635,29 @@ Calcul des prestations
 Les prestations dues en application de la présente loi sont calculées exclusivement
 selon les dispositions de celle-ci.
 
-Huitième partie:224 Dispositions finales
+Huitième partie:226 Dispositions finales
 Titre premier: Modification de lois fédérales
 Art. 90
 Le droit fédéral en vigueur est modifié selon les dispositions reproduites en annexe;
 celle-ci fait partie intégrante de la présente loi.
+
+222
+223
+224
+225
+226
+
+54
+
+RS 0.142.112.681
+RS 0.632.31
+RS 0.142.112.681
+RS 0.632.31
+Anciennement Septième partie.
+
+831.40
+
+Loi fédérale
 
 Titre deuxième: Dispositions transitoires
 Art. 91
@@ -3658,20 +3680,6 @@ Enregistrement provisoire des institutions de prévoyance
 1 Durant une période initiale, les institutions de prévoyance qui entendent participer
 
 à l’application du régime de l’assurance obligatoire peuvent se faire inscrire provisoirement dans le registre de la prévoyance professionnelle.
-222
-223
-224
-
-54
-
-RS 0.142.112.681
-RS 0.632.31
-Anciennement Septième partie.
-
-831.40
-
-Loi fédérale
-
 2 Elles doivent établir qu’elles seront à même de satisfaire aux exigences légales
 
 dans le délai fixé par le Conseil fédéral.
@@ -3716,7 +3724,13 @@ Assurance facultative des indépendants
 Une réserve pour raison de santé selon l’art. 45, al. 1, n’est pas admissible s’il s’agit
 d’un indépendant qui se fait assurer à titre facultatif moins d’une année après
 l’entrée en vigueur de la loi.
-Art. 96a225
+55
+
+831.40
+
+Prévoyance professionnelle vieillesse, survivants et invalidité
+
+Art. 96a227
 
 Rentes fondées sur l’ancien droit
 
@@ -3735,26 +3749,14 @@ propres à assurer la mise en oeuvre de la prévoyance professionnelle.
 
 la publication des informations servant au contrôle de l’application et à l’analyse des
 effets de cette loi. Ces relevés et informations portent notamment sur l’organisation
-
-225
-
-Introduit par le ch. I 10 de la LF du 19 mars 1999 sur le programme de stabilisation 1998,
-en vigueur depuis le 1er janv. 2001 (RO 1999 2374 2385; FF 1999 3).
-
-55
-
-831.40
-
-Prévoyance professionnelle vieillesse, survivants et invalidité
-
 et le financement des institutions de prévoyance, sur les prestations et leurs bénéficiaires ainsi que sur la contribution de la prévoyance professionnelle au maintien du
-niveau de vie antérieur.226
+niveau de vie antérieur.228
 2 Les cantons édicteront les dispositions d’exécution. Jusqu’à l’adoption de ces dis-
 
 positions, les gouvernements cantonaux peuvent établir une réglementation provisoire.
 3 Les dispositions cantonales d’exécution sont communiquées au Département fédé-
 
-ral de l’intérieur.227
+ral de l’intérieur.229
 Art. 98
 
 Entrée en vigueur
@@ -3772,42 +3774,43 @@ institutions de prévoyance ou résultant d’autres formes de prévoyance, au s
 art. 80 et 82, lorsque ces prestations:
 a.
 
+227
+
 commencent à courir ou deviennent exigibles avant l’entrée en vigueur de
 l’art. 83 ou
 
-b.
-
-commencent à courir ou deviennent exigibles dans un délai de quinze ans à
-compter de l’entrée en vigueur de l’art. 83 et résultent de mesures de prévoyance prises antérieurement à l’entrée en vigueur.
-
-Date de l’entrée en vigueur:228 1er janvier 1985
-Art. 54, 55, 61, 63, 64 et 97: 1er juillet 1983
-Art. 48 et 93: 1er janvier 1984
-Art. 60: 1er juillet 1984
-Art. 81, al. 2 et 3, 82 et 83: 1er janvier 1987
-
-226
-
-Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
+Introduit par le ch. I 10 de la LF du 19 mars 1999 sur le programme de stabilisation 1998,
+en vigueur depuis le 1er janv. 2001 (RO 1999 2374 2385; FF 1999 3).
+228 Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
-227 Nouvelle teneur selon le ch. II 411 de la LF du 15 déc. 1989 relative à l’approbation
+229 Nouvelle teneur selon le ch. II 411 de la LF du 15 déc. 1989 relative à l’approbation
 d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991
 (RO 1991 362 369; FF 1988 II 1293).
-228 Art. 1 de l’O du 29 juin 1983 (RS 831.401)
 
 56
 
 Loi fédérale
 
+b.
+
 831.40
 
-Dispositions transitoires de la modification du 21 juin 1996229
+commencent à courir ou deviennent exigibles dans un délai de quinze ans à
+compter de l’entrée en vigueur de l’art. 83 et résultent de mesures de prévoyance prises antérieurement à l’entrée en vigueur.
+
+Date de l’entrée en vigueur:230 1er janvier 1985
+Art. 54, 55, 61, 63, 64 et 97: 1er juillet 1983
+Art. 48 et 93: 1er janvier 1984
+Art. 60: 1er juillet 1984
+Art. 81, al. 2 et 3, 82 et 83: 1er janvier 1987
+
+Dispositions transitoires de la modification du 21 juin 1996231
 1 Le fonds de garantie verse les prestations prévues à l’art. 56, al. 1, let. c, dues par
 
 des institutions de prévoyance devenues insolvables, pour autant que la procédure de
 liquidation ne soit pas encore exécutoire au moment de l’entrée en vigueur de la
 modification de la loi. Il verse en outre les prestations selon l’art. 56, al. 1, let. c, en
-corrélation avec l’art. 56, al. 3230, lorsque l’insolvabilité résulte d’une procédure de
+corrélation avec l’art. 56, al. 3232, lorsque l’insolvabilité résulte d’une procédure de
 faillite ou d’une procédure analogue introduite contre l’employeur après l’entrée en
 vigueur de la modification de la loi.
 2 Le fonds de garantie dédommage l’institution supplétive des coûts qu’il lui revient
@@ -3817,7 +3820,7 @@ vertu de l’art. 60, al. 2, lorsqu’un tel dédommagement n’est pas effectu�
 sources.
 
 Dispositions transitoires de la modification du 3 octobre 2003
-(1re révision LPP)231
+(1re révision LPP)233
 a. Rentes de vieillesse, de survivants et d’invalidité en cours
 1 Le
 
@@ -3833,6 +3836,23 @@ l’art. 36.
 
 rentes d’orphelin versées au décès d’un assuré qui, lors de l’entrée en vigueur de la
 présente modification, touchait déjà une rente de vieillesse ou d’invalidité.
+
+230
+231
+232
+233
+
+Art. 1 de l’O du 29 juin 1983 (RS 831.401)
+RO 1996 3067; FF 1996 I 516 533
+Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC – RO 1974 1051].
+RO 2004 1677; FF 2000 2495
+
+57
+
+831.40
+
+Prévoyance professionnelle vieillesse, survivants et invalidité
+
 b. Taux de conversion minimal
 1 Le Conseil fédéral fixe le taux de conversion minimal pour les assurés des classes
 
@@ -3844,10 +3864,6 @@ jusqu’à 6,8 % dans ce même laps de temps.
 mes, le taux de conversion minimal pourra être également différent par classe d’âge.
 3 S’agissant de la rente d’invalidité, le Conseil fédéral fixe:
 
-229
-230
-231
-
 a.
 
 le calcul des bonifications de vieillesse et du salaire coordonné afférents aux
@@ -3857,19 +3873,9 @@ b.
 
 le taux de conversion minimal applicable.
 
-RO 1996 3067; FF 1996 I 516 533
-Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC – RO 1974 1051].
-RO 2004 1677; FF 2000 2495
-
-57
-
-831.40
-
-Prévoyance professionnelle vieillesse, survivants et invalidité
-
 c. Bonifications de vieillesse
 Pour le calcul des bonifications de vieillesse, le taux de 18 % est applicable aux âges
-suivants de la retraite des femmes232:
+suivants de la retraite des femmes234:
 Années dès l’entrée en vigueur
 
 Age de la retraite des femmes
@@ -3884,7 +3890,7 @@ moins de 2 ans
 
 d. Défaut de couverture
 Le fonds de garantie couvre, dans les cinq ans suivant l’entrée en vigueur de la présente modification, le défaut de couverture des institutions de prévoyance selon
-l’art. 1, al. 2, LFLP233 dû à l’application de la présente modification et qui ne peut
+l’art. 1, al. 2, LFLP235 dû à l’application de la présente modification et qui ne peut
 être couvert d’une autre manière en raison de la structure financière particulière de
 l’institution de prévoyance.
 e. Coordination avec la 11e révision de l’AVS
@@ -3892,28 +3898,13 @@ Le Conseil fédéral adaptera le relèvement de l’âge ordinaire de la retrait
 sont rendues nécessaires par l’entrée en vigueur de la 11e révision de l’AVS à un
 moment postérieur au 1er janvier 2003 et pour le cas où le droit des femmes aux
 prestations de vieillesse à 65 ans ne naît pas en 2009.
-f. Rentes d’invalidité
-1 Les rentes d’invalidité en cours avant l’entrée en vigueur de la présente modifica-
 
-tion sont régies par l’ancien droit.
-2 Pendant une période de deux ans dès l’entrée en vigueur de la présente modifica-
-
-tion les rentes d’invalidité seront fondées sur le droit en vigueur selon l’art. 24 dans
-sa version du 25 juin 1982234.
-3 Si le degré d’invalidité diminue lors de la révision d’une rente en cours, celle-ci est
-
-prise en considération selon l’ancien droit.
-4 Les trois quarts de rente d’invalidité seront introduits seulement après l’entrée en
-
-vigueur de la 4e révision du 21 mars 2003 de la LAI235.
-
-232
+234
 
 Actuellement «64 ans» (art. 62a al. 2 let. b de l’O du 18 avril 1984 sur la prévoyance
-professionnelle vieillesse, survivants et invalidité, dans la teneur du 18 août 2004 RS 831.441.1).
-233 RS 831.42
-234 RO 1983 797
-235 RS 831.20
+professionnelle vieillesse, survivants et invalidité, dans la teneur du 18 août 2004 –
+RS 831.441.1).
+235 RS 831.42
 
 58
 
@@ -3921,11 +3912,31 @@ Loi fédérale
 
 831.40
 
+f. Rentes d’invalidité
+1 Les rentes d’invalidité en cours avant l’entrée en vigueur de la présente modifica-
+
+tion sont régies par l’ancien droit.
+2 Pendant une période de deux ans dès l’entrée en vigueur de la présente modifica-
+
+tion les rentes d’invalidité seront fondées sur le droit en vigueur selon l’art. 24 dans
+sa version du 25 juin 1982236.
+3 Si le degré d’invalidité diminue lors de la révision d’une rente en cours, celle-ci est
+
+prise en considération selon l’ancien droit.
+4 Les trois quarts de rente d’invalidité seront introduits seulement après l’entrée en
+
+vigueur de la 4e révision du 21 mars 2003 de la LAI237.
 5 Les rentes nées après un délai de deux ans dès l’entrée en vigueur de cette modifi-
 
 cation et qui sont encore des rentes entières sur la base de l’al. 4 seront transformées
 en trois quarts de rente lors de l’entrée en vigueur de la 4e révision de la LAI, s’il y a
 aussi transformation en trois quarts de rente dans l’assurance-invalidité.
+
+236
+237
+
+RO 1983 797
+RS 831.20
 
 59
 
@@ -3936,11 +3947,11 @@ Prévoyance professionnelle vieillesse, survivants et invalidité
 Annexe
 
 Modification du droit fédéral
-1. Code civil suisse236
+1. Code civil suisse238
 Art. 89bis, al. 4 et 6
 ...
 
-2. Code des obligations237
+2. Code des obligations239
 Art. 331, al. 3
 ...
 Art. 331a, al. 3bis
@@ -3954,12 +3965,12 @@ Art. 339d, al. 1
 Art. 342, al. 1, let. a
 ...
 
-3. Loi fédérale du 2 avril 1908 sur le contrat d’assurance238
+3. Loi fédérale du 2 avril 1908 sur le contrat d’assurance240
 Art. 46, al. 1
 ...
-236
-237
 238
+239
+240
 
 60
 
@@ -3972,13 +3983,13 @@ Loi fédérale
 831.40
 
 4. Loi fédérale du 11 avril 1889 sur la poursuite pour dettes et
-la faillite239
+la faillite241
 Art. 92, ch. 13
 ...
 
 5. Loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et
-survivants240
-Art. 43quinquies 241
+survivants242
+Art. 43quinquies 243
 Abrogé
 Art. 49
 Les termes «institutions d’assurance reconnues» sont supprimés.
@@ -3989,14 +4000,14 @@ Abrogés
 Art. 109, al. 1
 Le terme «reconnues» est supprimé.
 
-6. Loi fédérale du 19 juin 1959 sur l’assurance-invalidité242
+6. Loi fédérale du 19 juin 1959 sur l’assurance-invalidité244
 Art. 68
 Abrogé
 
-239
-240
 241
 242
+243
+244
 
 RS 281.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 831.10. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
@@ -4010,16 +4021,16 @@ RS 831.20
 Prévoyance professionnelle vieillesse, survivants et invalidité
 
 7. Loi fédérale du 19 mars 1965 sur les prestations complémentaires
-à l’assurance-vieillesse, survivants et invalidité243
+à l’assurance-vieillesse, survivants et invalidité245
 Art. 3, al. 4, let. d
 ...
 
-8. Loi fédérale du 20 mars 1981 sur l’assurance-accidents244
+8. Loi fédérale du 20 mars 1981 sur l’assurance-accidents246
 Art. 40
 ...
 
-243
-244
+245
+246
 
 62
 
