@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "741.22"
 title: "Verordnung über das Strassenunterhaltspersonal"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/18099/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/18100/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4235"
 format: "pdf"
 ---
@@ -51,10 +51,15 @@ Strassenunterhaltspersonal – V
 3. KAPITEL
 Arbeitszeit
 Art. 3
+
 Wöchentliche Arbeitszeit
+
 1 Die wöchentliche Arbeitszeit kann saisonal variieren. Im Jahresschnitt
+
 entspricht sie 42 Stunden pro Woche.
+
 2 Zu Beginn der Wintersaison wird ein Arbeitsplan mit den Arbeitszeiten
+
 und
 den
 besonderen
@@ -67,8 +72,11 @@ Einsatzpersonal mitgeteilt wird.
 3 Der Arbeitsplan mit den Arbeitszeiten und den Sonderdiensten wird vom
 Sektionschef auf Antrag der zuständigen Verantwortlichen genehmigt.
 Art. 4
+
 Überstunden
+
 1 Als Überstunden unter ausserordentlichen Umständen (Art. 140 StPR)
+
 gelten:
 a) die infolge eines Rückrufs an den Arbeitsplatz über die ordentliche
 Arbeitszeit geleisteten Stunden;
@@ -82,7 +90,7 @@ nicht ausgeglichen werden, so geben sie Anrecht auf eine Vergütung zu
 150 % des Stundenansatzes.
 Art. 5
 Zeitpunkt der Ferien und des Überstundenausgleichs
-1 Der Zeitpunkt der Ferien und des Überstundenausgleichs wird nach
+Der Zeitpunkt der Ferien und des Überstundenausgleichs wird nach
 Stellungnahme der Leiter der Werkhöfe oder der Strassenkontrolleure
 bestimmt, wobei den Wünschen des Personals Rechnung getragen wird.
 Unter Berücksichtigung der Bedürfnisse der Arbeitsorganisation können
@@ -90,6 +98,8 @@ der Chef des Sektors Unterhalt der Nationalstrassen, die Leiter der
 Werkhöfe oder die Strassenkontrolleure den Zeitpunkt vorschreiben.
 2 Zur Einhaltung der Ruhezeiten kompensieren die Fahrer ihre
 Überstunden fortlaufend.
+1
+
 2
 
 Strassenunterhaltspersonal – V
@@ -124,10 +134,15 @@ freien Dienstag und Mittwoch.
 1
 
 Art. 9
+
 d) Winterüberwachungsdienst
+
 1 Das Unterhaltspersonal der KS kann verpflichtet werden, anstelle seiner
+
 ordentlichen Arbeitszeit einen Winterüberwachungsdienst zu leisten.
+
 2 Während dieses Dienstes kontrolliert es den Zustand der ihm zugeteilten
+
 Strassenabschnitte.
 3 Nötigenfalls veranlasst es den Einsatz der angemessenen Mittel.
 4 Der am Samstag, am Sonntag oder an einem dienstfreien Tag geleistete
@@ -171,10 +186,15 @@ des Sektors Unterhalt der Nationalstrassen bezeichnete Personal ist
 grundsätzlich verpflichtet, das Mittagessen in einem der Werkhöfe
 einzunehmen.
 Art. 14
+
 Dienstfahrzeug
+
 1 Die Dienstfahrzeugführer haben sich strikte an die Verkehrsvorschriften
+
 und die Dienstanweisungen zu halten.
+
 2 Die Führer und Benützer von Maschinen und Geräten (z.B. Schneepflug,
+
 Salzstreuer) haben die Weisungen und Benützungsnormen strikte
 einzuhalten.
 
@@ -292,28 +312,24 @@ Strassenunterhaltspersonal – V
 
 Fahrten auf Anordnung (Art. 18
 der Verordnung und Art. 126 StPR)
-
-0.65/km (degressiv)
-
 3. Pikettdienst zu Hause:
 – pro Tag oder pro Nacht
-
-13.–
-
 4. Winterüberwachungsdienst:
 – pro Nacht
-– pro Nacht vom Samstag auf den Sonntag
+– pro Nacht von Samstag auf Sonntag
 – pro Tag
 
-34.90
-47.90
-13.–
+0.65/km (degressiv)
+15.–
+38.60
+52.90
+15.–
 
 5. Unannehmlichkeitsentschädigung für Überstunden
 während der Nacht, an Sonntagen oder dienstfreien
 Tagen, ausser während dem Winterüberwachungsdienst
 
-6.60
+7.30
 
 ANHANG 2
 Entschädigungen für das Unterhaltspersonal der Nationalstrassen
@@ -334,19 +350,17 @@ Total
 4. Entschädigung für Pikettdienst zu Hause (Tag oder
 Nacht)
 
-Fr.
-
-51.80
+57.20
 11.50
-63.30
-19.50
+68.70
+21.50
 15.80
-35.30
+37.30
 
-71.30
+78.70
 11.50
-82.80
-13.–
+90.20
+15.–
 
 7
 
@@ -355,9 +369,9 @@ Fr.
 Strassenunterhaltspersonal – V
 
 5. Unannehmlichkeitsentschädigung für Überstunden
-während der Nacht zwischen 20.00 Uhr und 6.00 Uhr
-(einschliesslich Samstag ab 20.00 Uhr bis Montag 6.00
-Uhr sowie an dienstfreien Tagen), ausgenommen
+während der Nacht zwischen 20 Uhr und 6 Uhr
+(einschliesslich Samstag ab 20 Uhr bis Montag 6 Uhr
+sowie an dienstfreien Tagen), ausgenommen
 Bereitschaftsdienst
 6. Obligatorische Verpflegung im Werkhof:
 – ausschliesslich Mittagessen (nicht auf Arbeitszeit)
@@ -369,7 +383,7 @@ beginnt und das im Werkhof frühstückt
 des Werkhofs auf Anordnung (im Restaurant)
 8. Fahrten auf Anordnung
 
-6.60
+7.30
 15.80
 
 7.90
