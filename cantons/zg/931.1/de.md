@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "931.1"
 title: "Einführungsgesetz zum Bundesgesetz über den Wald"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/105799/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/105806/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20178"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ BGS 111.1
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 10. 4. 2008 – 4
 
 931.1
 3
@@ -120,7 +120,7 @@ Im Übrigen gelten die Vorschriften des Planungs- und Baugesetzes1).
 BGS 721.11
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 10. 4. 2008 – 4
 
 931.1
 3. Abschnitt
@@ -130,6 +130,20 @@ Planung von Schutzmassnahmen
 Das Kantonsforstamt erarbeitet die Planungsgrundlagen für den Schutz
 vor Naturereignissen, soweit Wald betroffen ist oder vom Wald Schutzwirkungen ausgehen können. Die kantonalen Planungs- und Baubehörden erarbeiten die Planungsgrundlagen in den übrigen Fällen. Sie sorgen für die
 Koordination mit der Planung des Kantonsforstamtes.
+§ 7bis 1)
+Erlass des Schutzwaldperimeters
+1
+Sollen Perimeter über Wälder mit erhöhter oder besonderer Schutzfunktion gegen Naturgefahren erlassen, geändert oder aufgehoben werden, holt
+das Kantonsforstamt die erforderlichen Mitberichte ein. Danach legt es den
+bereinigten Entwurf in der betreffenden Gemeinde während 30 Tagen öffentlich auf. Die Betroffenen sind soweit möglich direkt zu benachrichtigen. Für
+die Gewährleistung des rechtlichen Gehörs ist die Amtsblattpublikation
+massgebend.
+2
+Wer vom Erlass des Perimeters berührt ist und ein schutzwürdiges Interesse nachweist, kann beim Kantonsforstamt während der Auflagefrist Einsprache erheben.
+3
+In einfachen Fällen kann auf Vorprüfung und Publikation im Amtsblatt
+verzichtet werden, doch sind die Betroffenen direkt zu benachrichtigen. Ihr
+Einspracherecht ist zu gewährleisten.
 §8
 Durchführung der Schutzmassnahmen
 1
@@ -139,7 +153,13 @@ kantonalen Planungs- und Baubehörden. Bei gebietsübergreifenden Massnahmen ode
 2
 Eigentums- oder Dienstbarkeitsberechtigte an Grundstücken, Bauten
 oder Anlagen, welche erheblichen Nutzen aus Schutzmassnahmen nach dieser Bestimmung ziehen, können angemessen an den Kosten beteiligt werden.
+1)
 
+4
+
+Fassung gemäss Änderung vom 27. Sept. 2007 (GS 29, 635); in Kraft am 1. Jan. 2008.
+
+931.1
 4. Abschnitt
 Betreten, Befahren und anderweitige Beanspruchung von Wald
 §9
@@ -155,9 +175,6 @@ Wo es die Walderhaltung oder andere öffentliche Interessen erfordern,
 können störende Tätigkeiten im Wald eingeschränkt oder verboten werden,
 namentlich das Reiten, Radfahren oder Skifahren abseits von Strassen und
 befestigten Wegen.
-4
-
-931.1
 § 10
 Befahren von Waldstrassen mit Motorfahrzeugen
 1
@@ -169,7 +186,6 @@ Entsorgungseinrichtungen sowie von Gewässern;
 d) zwecks Zufahrt zu einem bebauten Grundstück nach Massgabe einer entsprechenden privaten Berechtigung, wenn keine andere Strassenerschliessung besteht.
 2
 Im Einzelfall können weitere Ausnahmen bewilligt werden, wenn überwiegende Interessen dies rechtfertigen.
-
 § 11
 Veranstaltungen im Wald
 1
@@ -179,6 +195,10 @@ die Teilnehmer- beziehungsweise Zuschauerzahl die Grenze von 250 Personen, bedar
 Keine Melde- und Bewilligungspflicht besteht für Wanderungen auf Waldstrassen und Waldwegen.
 2
 Bewilligungspflichtig sind ebenso alle Veranstaltungen, deren Auswirkungen geeignet sind, den Wald als naturnahe Lebensgemeinschaft ernsthaft
+5
+2. A. – 10. 4. 2008 – 4
+
+931.1
 zu gefährden. Darunter fallen insbesondere Rad-, Ski- oder Reitsportveranstaltungen sowie Veranstaltungen, an denen akustische Verstärkeranlagen,
 Lichtorgeln oder andere technische Hilfsmittel verwendet werden.
 3
@@ -188,12 +208,8 @@ das Amt für Fischerei und Jagd sowie allfällige weitere betroffene Amtsstellen
 4
 Die Zustimmung der Waldeigentumsberechtigten bleibt für alle Veranstaltungen vorbehalten.
 
-5
-2. A. – 1. 1. 2007 – 0
-
-931.1
 5. Abschnitt
-Pflege und Nutzung des Waldes
+Planung, Pflege und Nutzung des Waldes1)
 § 12
 Waldplanung
 1
@@ -201,49 +217,68 @@ Die Waldplanung umschreibt die Rahmenbedingungen und bezeichnet
 die Zielsetzungen und Massnahmen für die Pflege und Nutzung des Waldes.
 Sie ist auf eine naturnahe, nachhaltige und zugleich wirtschaftliche Waldpflege und -nutzung auszurichten.
 2
-Die Waldplanung umfasst den Waldrichtplan und die Waldwirtschaftspläne. Das Kantonsforstamt erhebt die Planungsgrundlagen, erarbeitet die
-Pläne und sorgt für die Erfüllung der Planinhalte. Die Waldeigentumsberechtigten liefern die notwendigen betrieblichen Angaben.
+Sie umfasst das Kapitel Wald im kantonalen Richtplan, den Waldentwicklungsplan und die Waldwirtschaftspläne.1)
 3
-Die Pläne werden bei Bedarf an geänderte Planungsgrundlagen angepasst. Sie werden spätestens nach 20 Jahren umfassend überprüft und nötigenfalls überarbeitet. Grundlage hierzu bildet eine zweckmässige Ausführungs- und Erfolgskontrolle.
-§ 13
-Waldrichtplan
-1
-Der Waldrichtplan umschreibt in allgemeiner Weise die Standortverhältnisse, die Waldfunktionen und deren Gewichtung sowie die Zielsetzungen für
-die Pflege und Nutzung des Waldes. Der Waldrichtplan dient der Bereinigung
-von Interessenkonflikten. Er enthält insbesondere Angaben über:
-a) Wald mit Schutzwirkung gegen Rutschungen, Erosion, Steinschlag,
-Hochwasser und Murgänge;
-b) Quell- und Grundwasserschutzzonen im Wald;
-c) Wald mit besonderen Bewirtschaftungsformen;
-d) Wald als empfindliches Landschaftselement oder als Teil von Landschaftsschutzgebieten;
-e) Wald als Lebensraum für gefährdete Pflanzen und wildlebende Tiere sowie über Waldreservate und Naturschutzgebiete im Wald;
-f) Wald mit besonderer Erholungsfunktion;
-g) gefährdete oder zerstörte Waldflächen und die zu treffenden Schutz- oder
-Wiederherstellungsmassnahmen;
-h) bestehende Walderschliessungen und neu mit Strassen zu erschliessende
-Waldgebiete;
-i) Waldflächen, auf welchen mit Zweckentfremdungen durch nichtforstliche
-Vorhaben zu rechnen ist, unter Hinweis auf mögliche Ersatzaufforstungsflächen.
+…2)
+§ 12bis 1)
+Kantonaler Richtplan
+Das Kapitel Wald des kantonalen Richtplanes beinhaltet:
+a) die allgemeinen Grundsätze zur Waldplanung;
+b) die Festlegung der Planungsgrundsätze und der Gebietsabgrenzungen,
+namentlich zu den:
+– Wäldern mit erhöhter oder besonderer Schutzfunktion gegen Naturgefahren;
+– Waldnaturschutzgebieten;
+– Wäldern mit besonderer Erholungsfunktion;
+– Walderschliessungen.
+1)
+2)
+
 6
 
-931.1
-2
-Die Waldrichtplanung erfolgt flächendeckend sowie revier-, betriebsund eigentumsübergreifend. Sie wird mit den übrigen Massnahmen der
-Raumplanung koordiniert. Der Planentwurf wird während 60 Tagen öffentlich zur Mitwirkung aufgelegt.
-3
-Der Waldrichtplan ist für die Behörden verbindlich.
+Fassung gemäss Änderung vom 27. Sept. 2007 (GS 29, 635); in Kraft am 1. Jan. 2008.
+Aufgehoben durch Änderung vom 27. Sept. 2007.
 
-§ 14
+931.1
+§ 131)
+Waldentwicklungsplan
+Der Waldentwicklungsplan ist das behördenverbindliche Führungs- und
+Koordinationsinstrument im Wald und gibt die langfristigen Handlungsgrundsätze vor. Er bildet die planerische Grundlage für eine nachhaltige Entwicklung des Zuger Waldes und erfüllt namentlich folgende Aufgaben:
+a) setzt das Kapitel Wald des kantonalen Richtplans um;
+b) hält die Voraussetzungen für eine nachhaltige Waldentwicklung fest;
+c) äussert sich zur Holzproduktion, zu den Naturgefahren, zum Waldnaturschutz und zur Erholung.
+§ 13bis 1)
+Erlass des Waldentwicklungsplanes
+1
+Die Direktion des Innern lässt den Waldentwicklungsplan vor der
+Beschlussfassung durch den Regierungsrat vom Kantonsforstamt während
+60 Tagen öffentlich auflegen.
+2
+Wer beim Verfahren zum Erlass des Waldentwicklungsplanes mitwirken
+will, kann dem Kantonsforstamt während der Auflagefrist schriftlich Eingaben unterbreiten.
+3
+Die Direktion des Innern fasst die Eingaben in einem Bericht zusammen
+und nimmt gesamthaft Stellung. Sie unterbreitet ihren Bericht dem Regierungsrat, der den Waldentwicklungsplan beschliesst, und orientiert die
+Absender der Eingaben.
+§ 141)
 Waldwirtschaftspläne
 1
-Die Waldwirtschaftspläne legen die Pflege und Nutzung des Waldes auf
-Revier- und Betriebsstufe fest. Sie konkretisieren die im Waldrichtplan enthaltenen Zielsetzungen und koordinieren die Pflege- und Nutzungsmassnahmen der einzelnen Waldeigentumsberechtigten.
+Die Waldwirtschaftspläne legen die Pflege und Nutzung des Waldes
+eigentümerverbindlich auf Revier- und Betriebsstufe fest. Sie konkretisieren
+die im Kapitel Wald des kantonalen Richtplanes und die im Waldentwicklungsplan enthaltenen Zielsetzungen und koordinieren die Pflege- und Nutzungsmassnahmen der einzelnen Waldeigentumsberechtigten.
 2
-Die Waldeigentumsberechtigten wirken bei der Planung mit. Die Planung hat den betrieblichen Strukturen angemessen Rechnung zu tragen. Bei
-kleinflächigen Eigentumsverhältnissen kann eine vereinfachte Waldwirtschaftsplanung erfolgen.
+Für jeden Waldwirtschaftsplan wird die für den gesamten Perimeter
+zulässige maximale Holznutzungsmenge für einen bestimmten Zeitraum
+periodisch so festgesetzt, dass der Wald seine Funktionen dauernd, uneingeschränkt und somit nachhaltig erfüllen kann.
 3
-Die Waldwirtschaftspläne sind für die Waldeigentumsberechtigten und
-für die Behörden verbindlich.
+Die Erstellung der Waldwirtschaftspläne erfolgt in der Form von Vereinbarungen unter Vorbehalt von § 7bis und § 14 Abs. 2 EG Waldgesetz.
+1)
+
+Fassung gemäss Änderung vom 27. Sept. 2007 (GS 29, 635); in Kraft am 1. Jan. 2008.
+
+7
+2. A. – 10. 4. 2008 – 4
+
+931.1
 § 15
 Waldarbeiten
 1
@@ -267,14 +302,9 @@ sie in ihren Waldungen feststellen, unverzüglich den Forstbehörden.
 2
 Die Forstbehörden ordnen die notwendigen forstlichen Schadenverhütungs- oder -behebungsmassnahmen an und überwachen die Durchführung.
 Sie können die Massnahmen auch selber durchführen.
-7
-2. A. – 1. 1. 2007 – 0
-
-931.1
 3
 Die Verhütung von Waldschäden, die durch Wild verursacht werden,
 richtet sich nach dem Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel1).
-
 § 17
 Erwerb, Veräusserung und Teilung von Wald
 1
@@ -285,6 +315,17 @@ Gesuche um Veräusserung von gemeindlichem Wald und solche um Teilung von Wald w
 Veräusserung oder die Teilung zugleich einer Bewilligung nach dem Bundesgesetz über das bäuerliche Bodenrecht2), entscheidet die Volkswirtschaftsdirektion im Verfahren nach dem Einführungsgesetz zum Bundesgesetz über
 das bäuerliche Bodenrecht3). Die Bewilligung bedarf der Zustimmung der
 Direktion des Innern.
+
+BGS 932.1
+SR 211.412.11
+3)
+BGS 215.13
+1)
+2)
+
+8
+
+931.1
 § 18
 Waldreservate
 1
@@ -294,31 +335,17 @@ Mit der Ausscheidung als Waldreservat werden die Rechte und Pflichten
 der betroffenen Waldeigentumsberechtigten festgelegt. Dabei sind die Nutzungsbeschränkungen und besonderen Pflegemassnahmen zu bezeichnen
 und allfällige dafür zu leistende Entschädigungen und Abgeltungen zu bestimmen.
 3
-Das Verfahren richtet sich sinngemäss nach dem Gesetz über den Naturund Landschaftsschutz4). Für Grundstücke, die nicht im Eigentum von Kanton oder Gemeinden stehen, ist die Eigentumsbeschränkung «Waldreservat»
+Das Verfahren richtet sich sinngemäss nach dem Gesetz über den Naturund Landschaftsschutz1). Für Grundstücke, die nicht im Eigentum von Kanton oder Gemeinden stehen, ist die Eigentumsbeschränkung «Waldreservat»
 im Grundbuch anzumerken.
 § 19
 Naturschutzgebiete im Wald
 1
 Für Naturschutzgebiete im Wald gilt das Gesetz über den Natur- und
-Landschaftsschutz4).
-
-BGS 932.1
-SR 211.412.11
-3)
-BGS 215.13
-4)
-BGS 432.1
-1)
-2)
-
-8
-
-931.1
+Landschaftsschutz1).
 2
 Finanzielle Leistungen für forstliche Massnahmen richten sich nach der
 Waldgesetzgebung, soweit entsprechende Aufwendungen nicht bereits gestützt auf das Gesetz über den Natur- und Landschaftsschutz1) abgegolten
 werden.
-
 6. Abschnitt
 Förderungsmassnahmen
 § 20
@@ -332,6 +359,14 @@ Waldarbeiterinnen in Fragen der Arbeitssicherheit.
 3
 Das Kantonsforstamt kann Aus- und Weiterbildungskurse für das Forstpersonal obligatorisch erklären. In diesem Fall tragen die Betriebe die Lohnkosten während des Kursbesuchs und der Kanton die nicht vom Bund gedeckten Kurskosten und Kursnebenkosten. In den übrigen Fällen kann sich
 der Kanton angemessen an den Kosten beteiligen.
+1)
+
+BGS 432.1
+
+9
+2. A. – 10. 4. 2008 – 4
+
+931.1
 § 21
 Beratung und andere Dienstleistungen
 1
@@ -343,23 +378,15 @@ Forstbetriebe unentgeltlich.
 3
 Für die Mitwirkung beim Vollzug der Waldgesetzgebung leistet der Kanton für Revierforstleute, die nicht in einem Arbeitsverhältnis mit dem Kanton
 stehen, eine Abgeltung von maximal 30 % der Beförsterungskosten, bestehend aus Lohn-, Lohnneben- und Arbeitsplatzkosten.
+
 § 22
 Verbesserung der Bewirtschaftungsbedingungen
 1
 Im Interesse einer naturnahen und nachhaltigen Bewirtschaftung fördert
 der Kanton eine angemessene Walderschliessung und unterstützt Strukturverbesserungsmassnahmen sowie Massnahmen zur Selbsthilfe.
-1)
-
-BGS 432.1
-
-9
-2. A. – 1. 1. 2007 – 0
-
-931.1
 2
 Für die Bildung von Gemeinschaftsunternehmen, die Einräumung von
 Rechten und die Übernahme von Pflichten gilt – vorbehältlich § 23 – sinngemäss das Gesetz über die Unterstützung von Bodenverbesserungen und landwirtschaftlichen Bauten1).
-
 § 23
 Walderschliessung
 1
@@ -370,6 +397,13 @@ Für ortsfeste Walderschliessungsanlagen, die unter Inanspruchnahme
 einzutragen.
 3
 Soweit der Kanton Walderschliessungsanlagen auf eigene Kosten erstellt, beschafft oder unterhält, können von den nutzniessenden Eigentumsberechtigten Kostenbeiträge erhoben werden. Kommt über die Höhe dieser Beiträge keine Einigung zustande, entscheidet die Direktion des Innern im Rahmen eines Perimeterverfahrens.
+1)
+
+BGS 923.1
+
+10
+
+931.1
 § 24
 Kantonsbeiträge für Massnahmen
 von besonderem öffentlichem Interesse
@@ -380,20 +414,13 @@ b) zur minimalen Pflege von Wäldern mit Schutzfunktion;
 c) zur Anlage und Wiederherstellung von Wäldern mit Schutzfunktion;
 d) zur Gewährleistung der Verkehrssicherheit entlang öffentlicher Strassen;
 e) zur Verhütung und Behebung von Waldschäden;
-f) zur Verwirklichung des Natur- und Landschaftsschutzes.
+f) zur Verwirklichung des Natur- und Landschaftsschutzes;
+g) zur Gewährleistung der Erholungsfunktion.1)
 2
-Sind keine Bundesbeiträge erhältlich oder sind die Kosten einer Massnahme nach Abs.1 aus anderen Gründen nicht voll gedeckt, kann der Kantonsbeitrag auf über 70 Prozent der beitragsberechtigten Kosten angehoben
-werden.
+Sind keine Bundesbeiträge erhältlich oder sind die Kosten einer Massnahme nach Abs.1 aus anderen Gründen nicht voll gedeckt, kann der Kantonsbeitrag auf über 70 Prozent der beitragsberechtigten Kosten angehoben werden.
 3
 Erhebliche Mindererträge oder Mehraufwendungen, die Folge einer mit
 Abs. 1 verbundenen Nutzungsbeschränkung sind, werden vom Kanton abgegolten. Liegt die Massnahme vorwiegend im Interesse der Einwohnergemeinde, leistet diese die Abgeltung.
-1)
-
-BGS 923.1
-
-10
-
-931.1
 § 25
 Kantonsbeiträge für anderweitige Massnahmen
 1
@@ -409,6 +436,14 @@ Aus wichtigen Gründen kann der Kantonsbeitrag auf über 50 Prozent
 der beitragsberechtigten Kosten angehoben werden.
 3
 Das Kantonsforstamt erstellt eine Prioritätenordnung für die Verwendung der gemäss Staatsvoranschlag zur Verfügung stehenden Mittel.
+1)
+
+Fassung gemäss Änderung vom 27. Sept. 2007 (GS 29, 635); in Kraft am 1. Jan. 2008.
+
+11
+2. A. – 10. 4. 2008 – 4
+
+931.1
 § 26
 Bemessungsgrundsätze und Ausrichtung der Beiträge
 1
@@ -426,46 +461,44 @@ Die Direktion des Innern erlässt Bewertungsrichtlinien und kann Pauschalansätz
 Die Vorschriften der Bundesgesetzgebung über die Beitragsbemessung,
 die Ausrichtung der Beiträge sowie die Folgen von Nichterfüllung, mangelhafter Erfüllung und Zweckentfremdung sind im Übrigen sinngemäss anwendbar.
 
-11
-2. A. – 1. 1. 2007 – 0
-
-931.1
 7. Abschnitt
 Vollzug
 § 27
 Forstorganisation
 1
 Der Kanton Zug bildet einen Forstkreis. Die Einteilung in Forstreviere
-erfolgt im Rahmen der forstlichen Planung unter Berücksichtigung der Eigentumsverhältnisse insbesondere der Korporationsgemeinden und der Verteilung der Waldfläche auf die Einwohnergemeinden.
+erfolgt im Rahmen der forstlichen Planung unter Berücksichtigung der
+Eigentumsverhältnisse insbesondere der Korporationsgemeinden und der
+Verteilung der Waldfläche auf die Einwohnergemeinden.
 2
-Kantonale Forstbehörden sind der Regierungsrat, die Direktion des Innern und das Kantonsforstamt.
+Kantonale Forstbehörden sind der Regierungsrat, die Direktion des
+Innern und das Kantonsforstamt.
 3
 Die Forstreviere werden von den Revierforstleuten des Kantons sowie
 denjenigen der Waldeigentumsberechtigten geleitet. In dieser Stellung sind
 die Revierforstleute ebenfalls Teil der kantonalen Behördenorganisation und
 üben hoheitliche Befugnisse aus.
-§ 28
-Zuständigkeiten des Regierungsrates
-Der Regierungsrat
-a) erlässt und ändert den Waldrichtplan;
-b) scheidet Waldreservate aus;
-c) vergibt die Investitionskredite nach Art. 40 des Bundesgesetzes;
-d) sichert Kantonsbeiträge an bauliche Massnahmen zum Schutz von Menschen oder erheblichen Sachwerten vor Naturereignissen zu; sofern der
-Kantonsbeitrag den Betrag von Fr. 200 000.– nicht übersteigt, sichert die
-Direktion des Innern diesen zu;1)
-e) sichert Kantonsbeiträge an den Neubau oder den wesentlichen Ausbau von Waldstrassen zu; sofern der Kantonsbeitrag den Betrag von
-Fr. 200000.– nicht übersteigt, sichert die Direktion des Innern diesen zu;1)
-f) sichert Kantonsbeiträge an Massnahmen zur Verbesserung der Bewirtschaftungsstrukturen und an Selbsthilfemassnahmen der Wald- und
-der Holzwirtschaft zu; sofern der Kantonsbeitrag den Betrag von
-Fr. 200 000.– nicht übersteigt, sichert die Direktion des Innern diesen zu;1)
-
-1)
-
-Fassung gemäss § 4 Bst. f Änderung der DelV vom 3. Okt. 2000 (GS 26, 731); in Kraft am 14. Okt. 2000.
-
 12
 
 931.1
+§ 28
+Zuständigkeiten des Regierungsrates
+Der Regierungsrat
+a) beschliesst den Waldentwicklungsplan;1)
+b) beschliesst die Perimeter der Wälder mit erhöhter oder besonderer
+Schutzfunktion gegen Naturgefahren;1)
+c) scheidet Waldreservate aus;
+d) vergibt die Investitionskredite nach Art. 40 des Bundesgesetzes;
+e) sichert Kantonsbeiträge an bauliche Massnahmen zum Schutz von Menschen oder erheblichen Sachwerten vor Naturereignissen zu; sofern der
+Kantonsbeitrag den Betrag von Fr. 200 000.– nicht übersteigt, sichert die
+Direktion des Innern diesen zu;2)
+f) sichert Kantonsbeiträge an den Neubau oder den wesentlichen Ausbau von Waldstrassen zu; sofern der Kantonsbeitrag den Betrag von
+Fr. 200000.– nicht übersteigt, sichert die Direktion des Innern diesen zu;2)
+g) sichert Kantonsbeiträge an Massnahmen zur Verbesserung der Bewirtschaftungsstrukturen und an Selbsthilfemassnahmen der Wald- und
+der Holzwirtschaft zu; sofern der Kantonsbeitrag den Betrag von
+Fr. 200 000.– nicht übersteigt, sichert die Direktion des Innern diesen zu;2)
+h) ist zuständig für den Abschluss von Programmvereinbarungen im Sinne
+des Waldgesetzes vom 4. Oktober 19913).4)
 § 29
 Zuständigkeiten der Direktion des Innern
 Die Direktion des Innern
@@ -476,9 +509,22 @@ c) entscheidet über Bewilligungsgesuche für forstliche Bauten und Anlagen
 im Wald;
 d) entscheidet über die Zustimmung für nichtforstliche Kleinbauten und -anlagen im Wald;
 e) ordnet forstliche Massnahmen zum Schutz vor Naturereignissen an;
+Fassung gemäss Änderung vom 27. Sept. 2007 (GS 29, 635); in Kraft am 1. Jan. 2008.
+Fassung gemäss § 4 Bst. f Änderung der DelV vom 3. Okt. 2000 (GS 26, 731); in Kraft am 14. Okt. 2000.
+3)
+SR 921
+4)
+Fassung gemäss Änderung vom 5. Juli 2007 (GS 29, 336); in Kraft am 1. Jan. 2008
+1)
+2)
+
+13
+2. A. – 10. 4. 2008 – 4
+
+931.1
 f) beschränkt dauerhaft den Zugang zum Wald und die Ausübung störender
 Tätigkeiten im Wald;
-g) erlässt und ändert die Waldwirtschaftspläne;
+g) erlässt die maximalen Holznutzungsmengen;1)
 h) entscheidet über Gesuche um Veräusserung oder Teilung von Wald, sofern
 nicht die Volkswirtschaftsdirektion dafür zuständig ist;
 i) vergibt Forschungsaufträge und sichert Kantonsbeiträge an Forschungsarbeiten zu.
@@ -494,6 +540,13 @@ Vermehrungsgut», «forstlicher Pflanzenschutz» und «Verwendung umweltgefährd
 Das Kantonsforstamt erstellt ein Pflichtenheft für den Forstdienst. Es
 kann forsttechnische Weisungen erlassen.
 4
+Das Kantonsforstamt erhebt die Planungsgrundlagen, erarbeitet die
+waldspezifischen Planinhalte und sorgt für die Erfüllung der Planinhalte. Die
+Waldeigentumsberechtigten liefern die notwendigen betrieblichen Angaben.1)
+5
+Das Kantonsforstamt vereinbart mit den Waldeigentumsberechtigten die
+Inhalte der Waldwirtschaftspläne.1)
+6
 Das Kantonsforstamt betreut die kantonseigenen Waldungen. Es kann
 die betriebliche Infrastruktur auf privatrechtlicher Grundlage Dritten zur Verfügung stellen.
 § 31
@@ -501,13 +554,16 @@ Aufgaben der Revierforstleute
 1
 Die Revierforstleute vollziehen die Waldgesetzgebung unmittelbar vor
 Ort. Insbesondere
-13
-2. A. – 1. 1. 2007 – 0
-
-931.1
 a) beraten sie die Waldeigentumsberechtigten bei der Waldpflege, der Waldnutzung, der Organisation und der Durchführung von Waldarbeiten, beim
 Holzverkauf sowie bei der Durchführung von Natur- und Landschaftsschutzmassnahmen;
 b) zeichnen sie die Holzschläge in Zusammenarbeit mit dem Kantonsforstamt an;
+1)
+
+Fassung gemäss Änderung vom 27. Sept. 2007 (GS 29, 635); in Kraft am 1. Jan. 2008.
+
+14
+
+931.1
 c) melden sie forstlich relevante Feststellungen an die Waldeigentumsberechtigten sowie an das Kantonsforstamt und wirken mit bei der Behebung widerrechtlicher Zustände;
 d) arbeiten sie mit bei der Waldplanung und bei wildkundlichen Erhebungen.
 2
@@ -537,13 +593,15 @@ oder Verbote übertritt oder gegen die Melde- oder Bewilligungspflicht nach
 Busse bestraft2). Vorbehalten bleibt die ausschliessliche Anwendbarkeit bundesrechtlicher Strafbestimmungen.
 2
 Die fahrlässige Tatbegehung ist strafbar.
+
 1)
 2)
 
 BGS 721.11
 BGS 311.1; Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. Jan. 2007.
 
-14
+15
+2. A. – 10. 4. 2008 – 4
 
 931.1
 8. Abschnitt
@@ -555,15 +613,13 @@ a) § 137 Bst. b des Gesetzes betreffend die Einführung des schweizerischen
 Zivilgesetzbuches für den Kanton Zug vom 17.August 19111);
 b) das Forstgesetz für den Kanton Zug vom 16. Januar 19082).
 § 35
-Änderung bisherigen Rechts
-Das Gesetz über die Jagd und den Schutz wildlebender Säugetiere und
-Vögel vom 25. Oktober 19903) wird wie folgt geändert:
+Änderung bisherigen Rechts3)
 § 36
 Inkrafttreten
 Dieses Gesetz tritt unter Vorbehalt des Referendums gemäss § 34 der Kantonsverfassung und der Genehmigung durch den Bund am 1. April 1999 in
 Kraft.
 
-Vom Bund genehmigt am 8. März 1999
+Vom Bund genehmigt am 8. März 1999 und 21. Dezember 2007.
 
 BGS 211.1
 GS 9, 294 (a.BGS III, 611)
@@ -572,5 +628,4 @@ Die Änderung ist im entsprechenden Erlass publiziert und wird hier nicht abgedr
 1)
 2)
 
-15
-2. A. – 1. 1. 2007 – 0
+16
