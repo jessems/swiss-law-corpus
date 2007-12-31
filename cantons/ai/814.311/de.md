@@ -3,25 +3,27 @@ jurisdiction: "AI"
 number: "814.311"
 title: "Standeskommissionsbeschluss über Abwasserbehandlung und Gebührenbezug"
 lang: "de"
-version: "2004-08-16"
-source: "https://www.lexfind.ch/tolv/187751/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/2492/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/831"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 1
 
-723
+814.311
 
 Standeskommissionsbeschluss
 über Abwasserbehandlung und Gebührenbezug
 (StKB Abwasser)
-vom 7. Januar 19971
+vom 7. Januar 1997 1
+
 Die Standeskommission des Kantons Appenzell I. Rh.,
 gestützt auf Art. 18 Abs. 1 des Einführungsgesetzes zum Bundesgesetz über den
-Schutz der Gewässer vom 25. April 1993 (EG GSchG),2
+Schutz der Gewässer vom 25. April 1993 (EG GSchG), 2
 beschliesst:
+
 l. Zuständigkeiten
 Art. 1
 Als zuständiges Departement gemäss Art. 1 EG GSchG wird das Bau- und Umweltdepartement bezeichnet.
@@ -30,12 +32,13 @@ Zuständiges Departement
 
 Art. 2
 Um die Verbindung zu den Bezirken sicherzustellen, ernennen die Bezirke einen
-Umweltschutzdelegierten, welcher dem Departement beratend zur Verfügung steht.
+Umweltschutzdelegierten * , welcher dem Departement beratend zur Verfügung
+steht.
 
 Mitwirkung der
 Bezirke
 
-Art. 33
+Art. 3 3
 1
 
 Es darf kein Abwasser in die Abwasseranlagen eingeleitet werden, das diese schädigt oder deren Reinigungsleistung, Betrieb und Unterhalt beeinträchtigt. Das Abwasser hat insbesondere den jeweils gültigen eidgenössischen Vorschriften über
@@ -47,30 +50,40 @@ Kanalisationen zuzuleiten:
 a) Gase und Dämpfe;
 b) giftige, infektiöse, feuer- und explosionsgefährliche sowie radioaktive Stoffe;
 c) Jauche, Abflüsse von Miststöcken, Komposthaufen und Grünfuttersilos, Spritzmittelbrühe;
-d) Stoffe, die in der Kanalisation zu Verstopfungen führen können, wie Sand,
-Schutt, Kehricht, Asche, Schlacke, Küchenabfälle, Metzgereiabfälle, Papierwin-
 
-1 Mit Revisionen vom 5. Februar 2002, 20. Januar 2004 und 16. August 2004.
+1 Mit Revisionen vom 5. Februar 2002, 20. Januar 2004, 16. August 2004 und 28. August 2007.
 2 Titel und Ingress abgeändert durch StKB vom 16. August 2004.
-3 Abgeändert (Einleitung von Abs. 2) durch StKB vom 16. August 2004.
+* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+3 Abgeändert (Abs. 2) durch StKB vom 16. August 2004.
 
 Schädliches Abwasser
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
-723
+814.311
+
+d)
+
+e)
+f)
+g)
+h)
+i)
+j)
 
 2
 
-deln, Lumpen, Katzenstreu, Ablagerungen aus Schlammsammlern, Klärgruben,
+Stoffe, die in der Kanalisation zu Verstopfungen führen können, wie Sand,
+Schutt, Kehricht, Asche, Schlacke, Küchenabfälle, Metzgereiabfälle, Papierwindeln, Lumpen, Katzenstreu, Ablagerungen aus Schlammsammlern, Klärgruben,
 Fett-, Benzin- und Ölabscheidern;
-e) dickflüssige und breiige Stoffe, wie Bitumen und Teer, Kalk-, Stein- und Karbidschlamm usw.;
-f) Öle und Fette, Teeremulsionen, Farben, Benzin, Benzol, Petrol, Lösungsmittel
+dickflüssige und breiige Stoffe, wie Bitumen und Teer, Kalk-, Stein- und Karbidschlamm usw.;
+Öle und Fette, Teeremulsionen, Farben, Benzin, Benzol, Petrol, Lösungsmittel
 und andere schwer abbaubare Stoffe;
-g) grössere Mengen von Flüssigkeiten mit einer Temperatur von über 40° C;
-h) saure und alkalische Flüssigkeiten in schädlichen Konzentrationen;
-i) feste Stoffe und Kadaver;
-j) Zement- und Kalkwasser von Baustellen.
+grössere Mengen von Flüssigkeiten mit einer Temperatur von über 40° C;
+saure und alkalische Flüssigkeiten in schädlichen Konzentrationen;
+feste Stoffe und Kadaver;
+Zement- und Kalkwasser von Baustellen.
+
 3
 
 Küchenabfallzerkleinerer dürfen nicht an die Abwasseranlagen angeschlossen
@@ -95,9 +108,9 @@ Vorbehandlungsanlagen sind bewilligungspflichtig.
 
 4
 
-Eine erteilte Bewilligung für den Anschluss industrieller oder gewerblicher Abwasser
-kann entschädigungslos aufgehoben oder mit strengeren Auflagen verbunden werden, wenn sich die Vorbehandlung als zu wenig wirksam erweist.
-Art. 51
+Eine erteilte Bewilligung für den Anschluss industrieller oder gewerblicher Abwasser kann entschädigungslos aufgehoben oder mit strengeren Auflagen verbunden
+werden, wenn sich die Vorbehandlung als zu wenig wirksam erweist.
+Art. 5 1
 Betriebskontrolle
 
 1
@@ -105,18 +118,17 @@ Betriebskontrolle
 Dem Departement und dessen Beauftragten steht das Recht zu, die privaten Abwasseranlagen jederzeit zu kontrollieren.
 2
 
-Die Kontrollaufwendungen, einschliesslich der Kosten für die Erstellung von Analysen und den eventuellen Beizug von Fachleuten, gehen zu Lasten des Eigentümers,
-sofern er hiezu Anlass gibt.
+Die Kontrollaufwendungen, einschliesslich der Kosten für die Erstellung von Analysen und den eventuellen Beizug von Fachleuten, gehen zu Lasten des Eigentümers, sofern er hiezu Anlass gibt.
 3
 
 Das Departement hat dafür zu sorgen, dass Anlagen, die nicht mehr den Vorschriften entsprechen, von den Eigentümern ersetzt oder angepasst werden.
 
 1 Abgeändert (Abs. 1) durch StKB vom 16. August 2004.
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 3
 
-723
+814.311
 
 II. Anschluss der Liegenschaften
 Art. 6
@@ -125,10 +137,11 @@ eidgenössischen und kantonalen Gewässerschutzgesetzgebung.
 
 Anschlusspflicht
 
-Art. 71
+Art. 7 1
 1
 
-Die Bewilligungspflicht und das -verfahren richten sich nach Art. 8 EG GSchG sowie den Art. 12 und 13 VEG GSchG.
+Die Bewilligungspflicht und das -verfahren richten sich nach Art. 8 EG GSchG sowie den Art. 12 und 13 Verordnung zum Einführungsgesetz zum Bundesgesetz über
+den Schutz der Gewässer vom 25. Oktober 1993 (VEG GSchG).
 
 Bewilligungspflicht
 
@@ -136,7 +149,7 @@ Bewilligungspflicht
 
 Wird der Anschluss vom Departement verfügt, entfällt das Bewilligungsverfahren
 nach Art. 8 EG GSchG. Andere Bewilligungsverfahren bleiben vorbehalten.
-Art. 82
+Art. 8 2
 1
 
 Im Bereich von öffentlichen oder privaten Kanalisationen sind die Hausanschlussleitungen zu erstellen oder anzupassen:
@@ -144,8 +157,7 @@ a) Sofern die technischen Voraussetzungen der Sammelleitungen für den Direktans
 Regel drei Monate und kann in begründeten Fällen vom Departement erstreckt
 werden.
 b) Werden die für das Einzugsgebiet bestimmten Sammelleitungen neu verlegt
-oder abgeändert, hat der Anschluss gleichzeitig mit den Arbeiten an den Sammelleitungen zu erfolgen. Das Departement hat die Grundeigentümer rechtzeitig
-über den Baubeginn zu informieren und den Anschluss zu verfügen.
+oder abgeändert, hat der Anschluss gleichzeitig mit den Arbeiten an den Sammelleitungen zu erfolgen. Das Departement hat die Grundeigentümer rechtzeitig über den Baubeginn zu informieren und den Anschluss zu verfügen.
 
 Sanierung der
 Hausanschlüsse
@@ -153,14 +165,14 @@ Hausanschlüsse
 2
 
 Mit dem Anschluss und beim Vorhandensein der technischen Voraussetzungen der
-Sammelleitungen für den Direktanschluss an die Abwasserreinigungsanlage sind die
-Einzelkläranlagen ausser Betrieb zu setzen.
+Sammelleitungen für den Direktanschluss an die Abwasserreinigungsanlage sind
+die Einzelkläranlagen ausser Betrieb zu setzen.
 3
 
 Wird der Anschluss durch das Departement gemäss Abs. 1 dieses Artikels verfügt,
 erstellt es zu Lasten der Kanalbaurechnung die für den Hausanschluss erforderlichen Projektpläne und stellt diese zusammen mit der Anschlussverfügung dem
-Grundeigentümer zu. Die Ausführung der Bauarbeiten hat durch Fachleute nach den
-genannten Plänen zu erfolgen. Die Wahl des Unternehmers steht dem Grundeigentümer frei.
+Grundeigentümer zu. Die Ausführung der Bauarbeiten hat durch Fachleute nach
+den genannten Plänen zu erfolgen. Die Wahl des Unternehmers steht dem Grundeigentümer frei.
 Art. 9
 1
 
@@ -172,9 +184,9 @@ durch StKB vom 16. August 2004.
 Baukontrolle und
 Abnahme
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
-723
+814.311
 
 4
 
@@ -192,9 +204,10 @@ die Ausführung der Arbeit.
 Art. 10
 Private Anschlussbedingungen
 
-Kann sich der Grundeigentümer mit den Anschlussbedingungen an eine private Abwasseranlage nicht einverstanden erklären, entscheidet darüber das Departement.
+Kann sich der Grundeigentümer mit den Anschlussbedingungen an eine private
+Abwasseranlage nicht einverstanden erklären, entscheidet darüber das Departement.
 III. Finanzierung, Gebühren
-Art. 111
+Art. 11 1
 
 Mittelbeschaffung
 
@@ -202,18 +215,17 @@ Die Kosten für Erstellung, Betrieb, Unterhalt, Verzinsung und Abschreibung der 
 a) Erschliessungsbeiträge und Anschlussgebühren;
 b) Benützungsgebühren;
 c) allfällige Beiträge Dritter.
-Art. 122
+Art. 12 2
 
 Erschliessungsbeiträge und Anschlussgebühren
 
 1
 
-Erschliessungsbeiträge und Anschlussgebühren werden gemäss den Bestimmungen in der Verordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz
+Erschliessungsbeiträge und Anschlussgebühren werden gemäss den Bestimmungen der Verordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz
 der Gewässer eingezogen.
 2
 
-Sie dienen zur Deckung der nach Abzug allfälliger Bundes-, Kantons- und Bezirksbeiträge verbleibenden Baukosten der öffentlichen Abwasseranlagen. Allfällige
-Überschüsse sind zweckgebunden zurückzustellen.
+Sie dienen zur Deckung der nach Abzug allfälliger Bundes-, Kantons- und Bezirksbeiträge verbleibenden Baukosten der öffentlichen Abwasseranlagen. Allfällige Überschüsse sind zweckgebunden zurückzustellen.
 Art. 13
 Benützungsgebühren
 Grundsätze
@@ -231,25 +243,27 @@ sowie einen im Budget festzulegenden Verwaltungskostenanteil.
 2002).
 2 Abgeändert (Abs. 1) durch StKB vom 16. August 2004.
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 5
 
-723
+814.311
 
 3
 
 Die Benützungsgebühren werden jährlich aufgrund der budgetierten Ausgaben
 durch die Standeskommission festgelegt. Ein allfälliger Überschuss ist zweckgebunden zu fondieren.
-Art. 141
+Art. 14 1
 1
 
 Die Grundgebühr beträgt Fr. 100.— je überbaute Liegenschaft.
 
-Bemessung
-
 2
 
-Der Mengenpreis beträgt Fr. 2. — je m3 Wasserverbrauch des Vorjahres.
+Bemessung
+
+3
+
+Der Mengenpreis beträgt Fr. 2.20 je m Wasserverbrauch des Vorjahres.
 
 3
 
@@ -275,22 +289,22 @@ versiegelt ist und das Meteorwasser nicht versickert wird.
 7
 
 Die Benützungsgebühren für Hartbelagsflächen von Strassen und dergleichen wird
-auf Fr. 0.10 je m2 und Jahr festgelegt. Die Minimalgebühren pro Parzelle beträgt
+2
+auf Fr. 0.10 je m und Jahr festgelegt. Die Minimalgebühren pro Parzelle beträgt
 Fr. 100.—.
-Art. 152
+Art. 15 2
 Die Benützungsgebühren werden in der Regel in der ersten Jahreshälfte in Rechnung gestellt.
 
 Rechnungsstellung
 
-Art. 163
+Art. 16 3
 1
 
 Die Benützungsgebühren werden innert 30 Tagen nach Zustellung der Rechnung
-zur Zahlung fällig. Diese Zahlungsfrist gilt auch dann, wenn ein Rechtsmittel erhoben
-worden ist.
+zur Zahlung fällig. Diese Zahlungsfrist gilt auch dann, wenn ein Rechtsmittel erhoben worden ist.
 1 Neue Fassung durch StKB vom 5. Februar 2002 (Inkrafttreten: 1. Januar 2002). Abgeändert (Abs. 1,
 2 und 7) durch StKB vom 20. Januar 2004 (Inkrafttreten: 1. Januar 2004). Abgeändert (Abs. 2 und 7)
-durch StKB vom 16. August 2004.
+durch StKB vom 16. August 2004. Abgeändert (Abs. 2) durch StKB vom 28. August 2007 (Inkrafttreten: 1. Januar 2008).
 2 Aufgehoben (Abs. 2) durch StKB vom 5. Februar 2002 (Inkrafttreten: 1. Januar 2002).
 3 Abgeändert (Abs. 1) und ergänzt (Abs. 2) durch StKB vom 5. Februar 2002 (Inkrafttreten: 1. Januar
 2002). Abgeändert (Abs. 1) durch StKB vom 16. August 2004.
@@ -298,9 +312,9 @@ durch StKB vom 16. August 2004.
 Fälligkeit
 Haftung
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
-723
+814.311
 
 6
 
@@ -314,11 +328,11 @@ Art. 17
 Klärgrubenentleerung
 
 Die Kosten der Klärgrubenentleerung von Liegenschaften, deren Eigentümer gebührenpflichtig sind, werden vom Kanton zu Lasten der Betriebsrechnung übernommen.
-Art. 181
+Art. 18 1
 
 Inkrafttreten
 
-Dieser Beschluss tritt nach Annahme durch die Standeskommission rückwirkend
-auf den 1. Januar 1997 in Kraft.
+Dieser Beschluss tritt nach Annahme durch die Standeskommission rückwirkend auf
+den 1. Januar 1997 in Kraft.
 
 1 Abgeändert durch StKB vom 16. August 2004.
