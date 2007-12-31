@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "842.1.13"
 title: "Verordnung über die Versicherten mit Anspruch auf Verbilligung der Krankenkassenprämien"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/23890/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/23892/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5390"
 format: "pdf"
 ---
 
 842.1.13
 Verordnung
-vom 9. Januar 2007
+vom 15. Januar 2008
 
 über die Versicherten mit Anspruch auf Verbilligung der
 Krankenkassenprämien
@@ -26,8 +26,8 @@ Ergänzungsleistungen
 zur
 Alters-,
 Hinterlassenenund
-Invalidenversicherung (ELG) in seiner Fassung vom 20. Juni 1997, und
-auf die Verordnung vom 15. Januar 1971 zu diesem Bundesgesetz (ELV);
+Invalidenversicherung (ELG) in seiner Fassung vom 20. Juni 1997 und auf
+die Verordnung vom 15. Januar 1971 zu diesem Bundesgesetz (ELV);
 auf Antrag der Direktion für Gesundheit und Soziales,
 
 beschliesst:
@@ -40,8 +40,8 @@ und die pensionierten Steuerpflichtigen um:
 – die Versicherungsprämien und -beiträge (Code 4.11–4.14)
 – die privaten Schuldzinsen, soweit sie 30 000 Franken übersteigen
 (Code 4.21)
-– die Liegenschaftsunterhaltskosten, soweit sie 15 000 Franken
-übersteigen (Code 4.31)
+– die Unterhaltskosten für private Liegenschaften, soweit sie 15 000
+Franken übersteigen (Code 4.31)
 – ein Zwanzigstel (5 %) des steuerbaren Vermögens (Code 7.91);
 b) für die steuerpflichtigen Personen mit selbständiger Tätigkeit um:
 – die Prämien an die Kranken- und Unfallversicherung (Code 4.11)
@@ -59,28 +59,31 @@ den Einkauf von Beitragsjahren (2. Säule, Pensionskasse), soweit
 er 15 000 Franken übersteigt (Code 4.14)
 – die privaten Schuldzinsen, soweit sie 30 000 Franken übersteigen
 (Code 4.21)
-– die Liegenschaftsunterhaltskosten, soweit sie 30 000 Franken
-übersteigen (Code 4.31)
+– die Unterhaltskosten für private Liegenschaften, soweit sie 15 000
+Franken übersteigen (Code 4.31)
 – ein Zwanzigstel (5 %) des steuerbaren Vermögens (Code 7.91).
 2 Bei quellensteuerpflichtigen Personen entspricht das anrechenbare
 Einkommen 80 % des steuerbaren Bruttoeinkommens zuzüglich eines
 Zwanzigstels des steuerbaren Vermögens.
 Art. 2
-1 Anspruch auf Prämienverbilligung haben Versicherte und Familien,
+Anspruch auf Prämienverbilligung haben Versicherte und Familien,
 deren anrechenbares Einkommen folgende Grenzen nicht erreicht:
-– 37 400 Franken für alleinstehende Personen;
+– 38 000 Franken für alleinstehende Personen;
 – 45 900 Franken für alleinstehende Personen mit unterhaltsberechtigten
 Kindern;
 – 55 400 Franken für Ehepaare.
 2
-Diese Einkommensgrenzen werden um 10 300 Franken je
+Diese Einkommensgrenzen werden um 10 800 Franken je
 unterhaltsberechtigtes Kind erhöht.
+1
+
 Art. 3
 Versicherte und Familien, deren Bruttoeinkommen 150 000 Franken oder
 deren Bruttovermögenswerte 1 Million Franken übersteigen (Code 3.91),
 haben keinen Anspruch auf Prämienverbilligung.
 Art. 4
-1 Die Ansätze der Prämienverbilligung für das Jahr 2007 werden wie folgt
+1 Die Ansätze der Prämienverbilligung für das Jahr 2008 werden wie folgt
+
 festgesetzt:
 – 23 % der regionalen Durchschnittsprämie bei Versicherten und
 Familien, deren anrechenbares Einkommen weniger als 15 % unter der
@@ -110,7 +113,7 @@ beträgt der Ansatz der Verbilligung mindestens 50 % der regionalen
 Durchschnittsprämie.
 3 Der massgebende Betrag der Durchschnittsprämie entspricht demjenigen,
 der vom Eidgenössischen Departement des Innern in der Verordnung vom
-24. Oktober 2006 für die Berechnung der Ergänzungsleistungen zur AHV
+24. Oktober 2007 für die Berechnung der Ergänzungsleistungen zur AHV
 und IV festgelegt wurde.
 4 Die Prämienverbilligung darf nicht höher sein als die volle Nettoprämie
 für die obligatorische Krankenpflegeversicherung des Versicherten.
@@ -128,17 +131,11 @@ dieser Durchschnittsprämie.
 1
 
 Art. 6
-Die Verordnung vom 10. Januar 2006 über die Versicherten mit Anspruch
+Die Verordnung vom 9. Januar 2007 über die Versicherten mit Anspruch
 auf Verbilligung der Krankenkassenprämien (SGF 842.1.13) wird
 aufgehoben.
 Art. 7
-Diese Verordnung wird rückwirkend auf den 1. Januar 2007 in Kraft
+Diese Verordnung wird rückwirkend auf den 1. Januar 2008 in Kraft
 gesetzt.
 
 3
-
-Krankenversicherung, Prämienverbilligung – V
-
-842.1.13
-
-4
