@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "750.1"
 title: "Gesetz über die öffentlichen Sachen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/23437/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/23439/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5327"
 format: "pdf"
 ---
@@ -109,15 +109,21 @@ IV. Oberaufsicht
 Die Bestimmungen der Bundesverfassung und der Bundesgesetze über die
 Oberaufsicht des Bundes bleiben vorbehalten.
 Art. 7
+
 V. Unveräusserlichkeit der öffentlichen Sachen
+
 1 Die öffentlichen Sachen sind unveräusserlich. Sie können nicht durch
+
 Ersitzung erworben werden.
 2 Der Eigentümer der öffentlichen Sachen kann die Sache, sofern dies mit
 ihrer Zweckbestimmung und dem Gemeingebrauch vereinbar ist, mit
 beschränkten dinglichen Rechten wie Baurechten belasten.
 Art. 8
+
 VI. Vorbehalt der wohlerworbenen Rechte
+
 1 Die wohlerworbenen Rechte an den öffentlichen Sachen, namentlich die
+
 ehehaften Wasserrechte, die bei Inkrafttreten dieses Gesetzes vorhanden
 sind, bleiben bestehen.
 2 Der Beweis ihres Bestehens obliegt demjenigen, der sie geltend macht.
@@ -145,17 +151,23 @@ eingetragen.
 2 Der Staatsrat erlässt die Bestimmungen über die Führung dieses
 Katasters.
 Art. 12
+
 III. Ufer der Flüsse und Seen
+
 1 Die Ufer und Gestade der Seen und Flüsse gehören zu den öffentlichen
+
 Sachen des Kantons.
+
 2 Die Grenze der öffentlichen Sachen entspricht dem mittleren Stand der
+
 Hochwasser.
+
 Art. 13
 IV. Verzeichnis und Karte der Grundwasservorkommen
-1
 Der Staatsrat erstellt ein Verzeichnis und eine Karte
 Grundwasservorkommen der kantonalen öffentlichen Sachen.
 2 Er erlässt die Ausführungsvorschriften.
+1
 
 der
 
@@ -169,8 +181,11 @@ Mit Ausnahme derjenigen, die naturgemäss oder aufgrund tatsächlicher
 Verhältnisse dem Gemeingebrauch zugehören, kann eine Sache nur durch
 Verwaltungsakt den öffentlichen Sachen gewidmet werden.
 Art. 15
+
 2. Verfügungsgewalt
+
 1 Das Gemeinwesen muss als Eigentümer oder Dienstbarkeitsberechtigter
+
 die Verfügungsgewalt über eine Sache haben, welche es dem
 Gemeingebrauch widmen will.
 2 Vorbehalten bleiben die Bestimmungen des Strassengesetzes betreffend
@@ -207,9 +222,11 @@ sie muss ein Mindestmass von Gemeingebrauch dulden.
 2 In der Regel ist er Gegenstand einer Bewilligung.
 Art. 20
 3. Sondernutzung
-1 Unter Sondernutzung versteht man die ausschliessliche und dauernde
+Unter Sondernutzung versteht man die ausschliessliche und dauernde
 Benützung einer Sache.
 2 Sie unterliegt der Konzession.
+1
+
 Art. 21
 
 II. Zuständigkeit und Verfahren
@@ -297,14 +314,19 @@ Bedingungen entsprechen.
 2 Der Berechtigte ist verpflichtet, sie in gutem Zustand zu erhalten.
 Art. 29
 b) Massnahmen zum Schutz der Allgemeinheit
-1 Der Berechtigte hat sein Recht unter Rücksichtnahme auf die
+Der Berechtigte hat sein Recht unter Rücksichtnahme auf die
 Allgemeinheit auszuüben.
 2 Er kann namentlich dazu angehalten werden, die zum Schutze der
 Volksgesundheit, der Tier- und Pflanzenwelt notwendigen Bauten und
 Einrichtungen zu erstellen und zu unterhalten.
+1
+
 Art. 30
+
 c) Bei Erlöschen der Berechtigung
+
 1 Der Erteilungsakt legt fest, was beim Erlöschen der Konzession mit den
+
 Liegenschaften, den Bauten und Einrichtungen, die Eigentum des
 Berechtigten sind und zur Ausübung der Konzession gedient haben, zu
 geschehen hat.
@@ -312,8 +334,10 @@ geschehen hat.
 die öffentlichen Sachen.
 Art. 31
 d) Gebühren und Abgaben
-1 Der Konzessionsakt legt die vom Konzessionsnehmer geschuldete
+Der Konzessionsakt legt die vom Konzessionsnehmer geschuldete
 Abgabe fest.
+
+1
 
 7
 
@@ -325,7 +349,6 @@ Abgabe fest.
 
 Der Bewilligungsberechtigte schuldet eine Benützungsgebühr gemäss
 Tarif. Diese Gebühr kann periodisch sein.
-
 Art. 32
 II. Beitragsleistung an öffentliche Arbeiten
 Das Gemeinwesen kann den Berechtigten anhalten, sich an den Arbeiten,
@@ -341,8 +364,11 @@ unter sich und gegenüber Dritten ist durch Bundesrecht geregelt.
 2 Der Berechtigte kann zu jeder Zeit angehalten werden, Sicherheiten zu
 leisten.
 Art. 34
+
 IV. Übertragung
+
 1 Für die Übertragung der Konzession ist die Zustimmung der zuständigen
+
 Behörde erforderlich; diese Zustimmung kann nicht verweigert werden,
 wenn der Konzessionsnehmer allen Erfordernissen der Konzession gerecht
 wird und sofern die Übertragung dem öffentlichen Interesse nicht
@@ -360,9 +386,10 @@ werden.
 festgelegt werden.
 Art. 36
 2. Erneuerung
-1 Die Erneuerung einer Konzession erfolgt in gleicher Weise wie die
+Die Erneuerung einer Konzession erfolgt in gleicher Weise wie die
 Erteilung einer neuen Konzession.
 2 Die Bewilligung kann bei ihrem Erlöschen erneuert werden.
+1
 
 8
 
@@ -448,8 +475,11 @@ a) Eigentumsvermutung
 Es besteht die Vermutung, dass der Kanal, der zur Leitung von Wasser
 errichtet wurde, demjenigen gehört, der das Wasser benützt.
 Art. 47
+
 b) Obliegenheiten des Berechtigten
+
 1 Der Berechtigte hat den Kanal zu reinigen und in gutem Zustande zu
+
 erhalten; bestehen mehrere Berechtigte, so obliegt ihnen diese Pflicht
 solidarisch.
 2 Der Berechtigte hat auf den Grundstücken der beiden Ufer ein
@@ -524,11 +554,13 @@ Art. 54
 Die Direktion kann jederzeit Inspektionen und Kontrollen vornehmen.
 Art. 55
 IV. Ausnützung der Wasserkraft
-1 Das Recht der Nutzung der Wasserkraft zur Erzeugung von Energie
+Recht der Nutzung der Wasserkraft zur Erzeugung von Energie
 unterliegt der Konzessionspflicht.
 2 Die Freiburgischen Elektrizitätswerke verfügen gegen Bezahlung einer
 Abgabe über eine vertraglich geregelte Konzession für die Nutzung der
 Wasserkraft des Kantons zur Erzeugung von Energie.
+1 Das
+
 Art. 56
 ...
 Art. 57
@@ -559,7 +591,7 @@ Art. 59
 unterstehen der Zuständigkeit der ordentlichen Zivilgerichte.
 2
 Streitigkeiten zwischen der Konzessionsbehörde und dem
-Konzessionsnehmer sind vor das Verwaltungsgericht zu bringen.
+Konzessionsnehmer sind vor das Kantonsgericht zu bringen.
 Art. 60
 
 II. Strafbestimmungen
