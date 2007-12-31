@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "177.100"
 title: "Legge sull’organizzazione giudiziaria"
 lang: "it"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/182011/it"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/182012/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32191"
 format: "pdf"
 ---
@@ -108,9 +108,9 @@ Assessori-giurati
 Autorità competente e numero
 1
 Art. 8
-Gli assessori-giurati sono eletti dal Gran Consiglio per un periodo di sei anni fra i cittadini
-domiciliati nel rispettivo distretto, in ragione di uno ogni 600 persone in base ai risultati dell’ultimo
-censimento; una frazione di 300 e più si calcola come un quoziente intero.
+Gli assessori-giurati sono eletti dal Gran Consiglio fra i cittadini domiciliati nel rispettivo distretto,
+in ragione di uno ogni 600 persone in base ai risultati degli ultimi rilevamenti uﬃciali; una frazione di 300 e
+più si calcola come un quoziente intero.3)
 2
 Ogni distretto deve avere almeno 12 assessori-giurati.
 Eleggibilità
@@ -208,7 +208,7 @@ Art. 18
 Non possono far parte dello stesso tribunale o uﬃcio giudiziario l’ascendente e il discendente, il
 marito e la moglie, i partner registrati, i conviventi, i fratelli, lo zio ed i nipoti consanguinei, il suocero e il
 genero, i cugini germani ed il marito, il partner registrato, il fratello di una stessa donna. Le stesse
-incompatibilità valgono pure per gli equivalenti gradi di parentela per le donne.3)
+incompatibilità valgono pure per gli equivalenti gradi di parentela per le donne.4)
 2
 Per cugini germani si intendono i figli di due fratelli, di due sorelle o di un fratello e una sorella.
 3
@@ -243,7 +243,7 @@ I giudici del Tribunale di appello, i pretori, il presidente della Pretura penal
 assumono il loro ufficio il 1° di giugno.
 2
 I giudici dell’istruzione e dell’arresto, il giudice dell’applicazione della pena e il suo supplente, i procuratori
-pubblici, i sostituti procuratori pubblici e gli assessori-giurati assumono il loro ufficio il 1° di gennaio.4)
+pubblici, i sostituti procuratori pubblici e gli assessori-giurati assumono il loro ufficio il 1° di gennaio.5)
 Scadenza del mandato e limiti d’età
 Art. 21
 Il mandato conferito a tutti i magistrati e agli assessori-giurati cessa al 31 dicembre dell’anno in
@@ -256,7 +256,7 @@ I giudici del Tribunale di appello, i pretori e il presidente della Pretura pena
 dell’istruzione e dell’arresto, il giudice dell’applicazione della pena e il suo supplente, i procuratori pubblici e
 i sostituti procuratori pubblici assumono la carica con il rilascio della dichiarazione di fedeltà alla
 Costituzione e alle leggi, ﬁrmando il relativo attestato che viene loro consegnato dal presidente del Gran
-Consiglio.5)
+Consiglio.6)
 2
 I supplenti ordinari e straordinari assumono la carica con il rilascio della dichiarazione di fedeltà alla
 Costituzione e alle leggi, firmando il relativo attestato che viene loro consegnato dal rispettivo ufficio.
@@ -451,7 +451,7 @@ Art. 41
 La Pretura penale giudica:
 a) le contravvenzioni;
 b) i delitti e i crimini per i quali il procuratore pubblico abbia proposto la pena detentiva ﬁno a tre mesi, la
-pena pecuniaria fino a novanta aliquote giornaliere o il lavoro di pubblica utilità fino a 360 ore.6)
+pena pecuniaria fino a novanta aliquote giornaliere o il lavoro di pubblica utilità fino a 360 ore.7)
 2
 Entro questi limiti, la competenza della Pretura penale si estende ai reati previsti:
 a) dal Codice penale svizzero;
@@ -482,7 +482,7 @@ I membri di una Sezione non possono essere membri di un’altra Sezione, riserva
 supplenze.
 3
 Il Tribunale di appello comprende inoltre la Camera dei ricorsi penali, la Corte di cassazione e di revisione
-penale e la Camera per l’avvocatura e per il notariato.
+penale, la Camera per l’avvocatura e per il notariato e il Consiglio di moderazione. 8)
 4
 Il Tribunale di appello designa nel proprio seno un presidente e un vicepresidente, che assumono le
 funzioni a contare dal 1° di giugno, stanno in carica due anni e non sono immediatamente rieleggibili.
@@ -522,6 +522,10 @@ Sezione.
 3
 In mancanza di tutti i giudici di una Sezione, la Camera giudicante è costituita ad opera del presidente
 dell’altra Sezione.
+4
+In mancanza di uno o più membri, la Camera per l’avvocatura e per il notariato e il Consiglio di
+moderazione si completano a cura del presidente rispettivamente del vicepresidente con altri membri del
+Tribunale di appello.9)
 b) straordinaria
 1
 Art. 46
@@ -540,9 +544,9 @@ Le Camere deliberano a numero completo e a maggioranza dei voti.
 Sono ammesse le deliberazioni in via di circolazione, riservate contrarie disposizioni di legge.
 4
 La legge può assegnare determinate competenze ai presidenti.
+
 Sezione 2
 Sezione di diritto civile
-
 Composizione e competenze
 Art. 48
 La Sezione di diritto civile del Tribunale di appello è composta di 8 giudici e comprende:
@@ -604,13 +608,13 @@ proposte a norma della Legge federale sulla esecuzione e sul fallimento, in quan
 ragione di valore.
 Sezione 3
 Sezione di diritto pubblico
+
 Composizione e competenze
 1
 Art. 49
 La Sezione di diritto pubblico è composta di 9 giudici e comprende:
 a)
 il Tribunale cantonale delle assicurazioni, composto di 3 membri, che giudica come istanza unica le
-
 contestazioni in materia di assicurazioni sociali, come pure le altre contestazioni che gli sono attribuite
 dalla legge;
 b)
@@ -629,7 +633,7 @@ Sezione 4
 Tribunale penale cantonale
 Composizione e competenze
 1
-Art. 507)
+Art. 5010)
 Il Tribunale penale cantonale, che comprende le Assise criminali e le Assise correzionali, è
 composto di 4 giudici che non fanno parte di nessun’altra Sezione o Camera del Tribunale di appello.
 2
@@ -683,11 +687,11 @@ a) Giurisdizione
 1
 Art. 55
 Per le Assise correzionali funzionano gli assessori-giurati del distretto. Qualora la lista di un
+
 distretto si trovasse ridotta al di sotto di 11, la completazione delle liste avviene in ogni singolo caso con
 assessori della lista del distretto viciniore. La prossimità fra i diversi distretti è così stabilita:
 a) Mendrisio con Lugano e viceversa;
 b) Locarno con Vallemaggia e viceversa;
-
 c) Bellinzona con Riviera e viceversa;
 d) Blenio con Leventina e viceversa.
 2
@@ -766,9 +770,9 @@ In caso di reati contro l’integrità sessuale, il presidente ﬁssa alla vitti
 per comunicare se esige che del Tribunale giudicante faccia parte almeno una persona del suo sesso.
 2
 Se la vittima lo esige, e adempiute le formalità di sorteggio e di ricusa non risulta far parte del Tribunale
+
 giudicante nessuna persona del sesso della vittima, il presidente esclude per sorteggio uno degli assessorigiurati e completa la lista con l’estrazione a sorte di tre giurati dello stesso sesso della vittima, dei quali uno
 può essere ricusato dal procuratore pubblico e uno dall’accusato.
-
 e) Esclusione degli assessori-giurati
 Art. 61
 L’intervento degli assessori-giurati non è richiesto nei processi contumaciali o quando, nei
@@ -786,9 +790,9 @@ Essa decide i ricorsi contro le operazioni delle autorità di istruzione e di ac
 compiti che le sono devoluti dalla legge di procedura penale.
 3
 Essa statuisce inoltre sui ricorsi contro le decisioni in materia di esecuzione delle pene e delle misure nei
-casi previsti dalla legge.8)
+casi previsti dalla legge.11)
 4
-La fase istruttoria è diretta dal presidente della Camera o da un giudice delegato. 9)10)
+La fase istruttoria è diretta dal presidente della Camera o da un giudice delegato. 12)13)
 Sezione 6
 Corte di cassazione e di revisione penale
 Composizione e competenze
@@ -811,6 +815,15 @@ appello, che la presiede, e di due giudici, e ha le competenze che le sono attri
 Essa esercita la vigilanza, segnatamente per mezzo di uno o più ispettori designati tra i membri del
 Tribunale di appello, sull’attività dei notai e sugli archivi notarili, emana le norme regolamentari e dà le
 direttive ai fini dell’applicazione della legge.
+Sezione 8
+Consiglio di moderazione14)
+1
+
+Art. 64a15) Il Consiglio di moderazione è composto di tre giudici che non siano membri della Camera per
+l’avvocatura e per il notariato.
+2
+Esso esercita le competenze attribuitegli dalla legge del 3 giugno 2002 sul patrocinio d’uﬃcio e
+sull’assistenza giudiziaria.
 Capitolo V
 Ministero pubblico
 Organizzazione
@@ -827,24 +840,24 @@ competenze, anche ai sostituti procuratori pubblici.
 4
 I sostituti procuratori pubblici coadiuvano i procuratori pubblici ed esercitano l’azione penale:
 a) nelle contravvenzioni e nei delitti;
-b) nei crimini, quando risulta adeguata la pena detentiva non superiore a tre mesi, la pena pecuniaria ﬁno
-a novanta aliquote giornaliere o il lavoro di pubblica utilità fino a 360 ore.11)
+
+b)
+
+nei crimini, quando risulta adeguata la pena detentiva non superiore a tre mesi, la pena pecuniaria ﬁno
+a novanta aliquote giornaliere o il lavoro di pubblica utilità fino a 360 ore.16)
 5
 Se emerge nel corso delle indagini che un crimine aﬃdato per competenza a un sostituto procuratore
 pubblico riveste una gravità tale da far apparire adeguata una pena detentiva superiore a tre mesi, una
 pena pecuniaria superiore a novanta aliquote giornaliere o un lavoro di pubblica utilità superiore a 360 ore,
 il procedimento è continuato da un procuratore pubblico; gli atti compiuti dal sostituto conservano
-nondimeno la loro validità.12)
+nondimeno la loro validità.17)
 6
 Il procuratore pubblico generale e i tre aggiunti possono modiﬁcare, anche in corso di procedura,
 l’attribuzione degli incarti ai sostituti.
 Supplenza
-Art. 66
-
 1
-
+Art. 66
 I componenti del Ministero pubblico si sostituiscono a vicenda in caso di esclusione o di ricusa,
-
 riservate le competenze della Camera dei ricorsi penali.
 2
 In caso di impedimento, il procuratore generale è supplito da uno dei suoi aggiunti.
@@ -908,6 +921,9 @@ Art. 71
 I giudici dell’istruzione e dell’arresto esercitano il controllo sull’operato dei procuratori pubblici
 secondo le competenze attribuite loro dalla legge.
 2
+
+2
+
 I giudici dell’istruzione e dell’arresto decidono collegialmente i criteri di ripartizione interna dei
 procedimenti.
 3
@@ -922,12 +938,11 @@ c) vigila sull’applicazione dei criteri di ripartizione dei procedimenti;
 d) dirime i conflitti di competenza;
 e) decide le sostituzioni ai sensi dell’art. 70 cpv. 3;
 f) rappresenta l’Ufficio del giudice dell’istruzione e dell’arresto.
-
 Capitolo VII
-Giudice dell’applicazione della pena 13)14)
+Giudice dell’applicazione della pena 18)19)
 Organizzazione e competenze
 1
-Art. 7315)
+Art. 7320)
 Vi sono un giudice dell’applicazione della pena e un supplente, con giurisdizione sull’intero
 territorio del Cantone, i quali costituiscono un Ufficio che ha sede nel distretto di Lugano.
 2
@@ -982,6 +997,7 @@ Art. 78
 I membri e i supplenti del Consiglio della magistratura assumono la carica con il rilascio della
 dichiarazione di fedeltà alla Costituzione e alle leggi, ﬁrmando il relativo attestato che viene loro consegnato
 dal presidente del Gran Consiglio.
+
 Competenze
 1
 Art. 79
@@ -996,17 +1012,15 @@ b) la segnalazione al Dipartimento delle istituzioni di eventuali problemi di na
 c) l’adozione di sanzioni disciplinari nei confronti dei magistrati;
 d) l’esonero dei magistrati quando per malattia ﬁsica o psichica o per altre cause non possono adempiere
 convenientemente ai doveri della carica.
-e) lo svincolo del magistrato dal segreto d’ufficio; 16)
-
+e) lo svincolo del magistrato dal segreto d’ufficio; 21)
 f)
-
 il preavviso sulle candidature di coloro che sono già in carica in una funzione sottoposta alla sua
-vigilanza.17)
+vigilanza.22)
 3
 In caso di esonero per malattia ﬁsica o psichica o per altre cause, si applicano al magistrato le norme
 relative alla disdetta del rapporto d’impiego previste dall’art. 60 cpv. 1, 2, 3 lett. b, c e cpv. 5 e dall’art. 61
 della legge sull’ordinamento degli impiegati dello Stato e dei docenti.
-4 18)
+4 23)
 …
 Sanzioni disciplinari
 1
@@ -1062,6 +1076,7 @@ Al Consiglio della magistratura non può essere opposto il segreto d’ufficio.
 I procuratori pubblici comunicano d’uﬃcio al Consiglio l’apertura di un procedimento penale contro un
 magistrato. Le autorità giudiziarie e amministrative informano il Consiglio sulle decisioni di condanna per
 infrazioni di carattere penale o amministrativo pronunciate a carico di un magistrato in Svizzera o all’estero
+
 nella misura in cui ne vengano a conoscenza.
 Sentenza
 1
@@ -1070,7 +1085,7 @@ Il Consiglio della magistratura, riservato l’art. 83 cpv. 1, delibera a numero
 maggioranza dei voti.
 2
 La sentenza del Consiglio deve essere motivata.
-3 19)
+3 24)
 …
 4
 La sentenza è intimata al magistrato, al Consiglio di Stato e al Gran Consiglio, per il tramite del suo
@@ -1079,10 +1094,9 @@ intimata al denunciante, se del caso, per estratto.
 5
 Il Consiglio della magistratura ha la facoltà di ordinare la pubblicazione della sentenza se circostanze
 particolari lo giustificano.
-
 Commissione di ricorso
 1
-Art. 85a20) Contro la sentenza del Consiglio della magistratura è dato ricorso a una commissione di
+Art. 85a25) Contro la sentenza del Consiglio della magistratura è dato ricorso a una commissione di
 ricorso sulla magistratura entro il termine di 15 giorni; la decisione della commissione di ricorso è
 inappellabile e immediatamente esecutiva.
 2
@@ -1093,7 +1107,7 @@ applicabili per analogia le norme sul Consiglio della magistratura.
 È applicabile l’art. 85 cpv. 4 e 5.
 Prescrizione
 1
-Art. 8621)
+Art. 8626)
 Il diritto di punire disciplinarmente si prescrive in un anno dal giorno in cui l’autorità di
 sorveglianza è venuta a conoscenza dei fatti contestati.
 2
@@ -1138,7 +1152,7 @@ modificazioni.
 Entrata in vigore
 Art. 92
 Decorsi i termini per l’esercizio del diritto di referendum, la presente legge con il relativo allegato
-è pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in vigore.22)23)
+è pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in vigore.27)28)
 
 Pubblicata nel BU 2006, 216 e 279.
 
@@ -1153,11 +1167,11 @@ Lett. modficata dalla L 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 603.
 
 3)
 
-Cpv. modificato dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 577.
+Cpv. modificato dalla L 17.9.2007; in vigore dal 9.11.2007 - BU 2007, 661.
 
 4)
 
-Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 5.
+Cpv. modificato dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 577.
 
 5)
 
@@ -1165,75 +1179,95 @@ Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 5.
 
 6)
 
-Lett. modificata dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 5.
+Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 5.
 
 7)
 
-Art. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 5.
+Lett. modificata dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 5.
 
 8)
 
-Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 5.
+Cpv. modificato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 753.
 
 9)
 
-Cpv. introdotto dalla L 20.6.2006; in vigore dal 18.8.2006 - BU 2006, 297.
+Cpv. introdotto dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 753.
 
 10)
-Norma transitoria (20 giugno 2006 - BU 2006, 297).
-La presente modificazione è applicabile a tutte le domande di indennità presentate dopo l’entrata in vigore.
+
+Art. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 5.
+
 11)
 
 Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 5.
 
 12)
 
-Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 5.
+Cpv. introdotto dalla L 20.6.2006; in vigore dal 18.8.2006 - BU 2006, 297.
 
 13)
+Norma transitoria (20 giugno 2006 - BU 2006, 297).
+La presente modificazione è applicabile a tutte le domande di indennità presentate dopo l’entrata in vigore.
+14)
+
+Capitolo introdotto dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 753.
+
+15)
+
+Art. introdotto dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 753.
+
+16)
+
+Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 5.
+
+17)
+
+Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 5.
+
+18)
 
 Titolo modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 5.
 
-14)
+19)
 Norma transitoria: BU 2007, 21. (27 novembre 2006)
 - Il Consiglio di Stato designa il giudice dell’applicazione della pena straordinario e il suo supplente. Essi
 stanno in carica ﬁno all’entrata in funzione del giudice dell’applicazione della pena ordinario e del suo
 supplente.
 - Il primo periodo di nomina del giudice dell’applicazione della pena e del suo supplente scade il 31
 dicembre 2008.
-15)
+20)
 
 Art. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 5.
 
-16)
-
-Lett. introdotta dalla L 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 603.
-
-17)
-
-Lett. introdotta dalla L 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 603.
-
-18)
-
-Cpv. abrogato dalla L 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 603.
-
-19)
-
-Cpv. abrogato dalla L 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 603.
-
-20)
-
-Art. introdotto dalla L 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 603 e 608.
-
 21)
 
-Art. modificato dalla L 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 603.
+Lett. introdotta dalla L 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 603.
 
 22)
 
-Entrata in vigore: 14 luglio 2006 - BU 2006, 232.
+Lett. introdotta dalla L 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 603.
 
 23)
+
+Cpv. abrogato dalla L 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 603.
+
+24)
+
+Cpv. abrogato dalla L 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 603.
+
+25)
+
+Art. introdotto dalla L 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 603 e 608.
+
+26)
+
+Art. modificato dalla L 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 603.
+
+27)
+
+Entrata in vigore: 14 luglio 2006 - BU 2006, 232.
+
+28)
 Norma transitoria - BU 2006, 234.
 Con l’entrata in vigore della legge sull’organizzazione giudiziaria, i ricorsi pendenti davanti al Tribunale della
 pianiﬁcazione del territorio sono demandati al Tribunale cantonale amministrativo, indipendentemente dallo
