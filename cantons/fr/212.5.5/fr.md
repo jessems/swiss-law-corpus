@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "212.5.5"
 title: "Gesetz über die fürsorgerische Freiheitsentziehung"
 lang: "fr"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/23792/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/23796/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5379"
 format: "pdf"
 ---
@@ -69,11 +69,14 @@ profession d’avocat.
 3 Au besoin, l’autorité de placement ou son président, si celle-ci est
 collégiale, désigne un avocat d’office à la personne en cause.
 Art. 4
+
 Assistance judiciaire
+
 1 Si la personne en cause est dans le besoin, l’avocat choisi ou l’avocat
+
 d’office est indemnisé par l’Etat.
-2 L’assistance gratuite est octroyée, d’office ou sur requête, par l’autorité
-de placement ou par son président si celle-ci est collégiale.
+2 L’assistance gratuite est octroyée, d’office ou sur requête, par l’autorité de
+placement ou par son président si celle-ci est collégiale.
 3 Le refus de l’assistance gratuite peut faire l’objet d’un recours à la
 Chambre des tutelles du Tribunal cantonal dans les dix jours à compter de
 la communication de la décision. La Chambre peut statuer sans débats.
@@ -88,8 +91,11 @@ avance de frais ne peut toutefois être demandée.
 ou en partie par l’Etat.
 3 Le Conseil d’Etat édicte les dispositions d’exécution nécessaires.
 Art. 6
+
 b) de placement
+
 1 Les frais de placement et d’autres mesures sont à la charge de la personne
+
 en cause.
 2 Pour les personnes dans le besoin, ces frais sont pris en charge
 conformément à la loi sur l’aide sociale.
@@ -114,16 +120,20 @@ médecin autorisé à pratiquer en Suisse, avec le concours d’un autre
 médecin ; l’un de ces médecins doit être psychiatre. Un médecin exerçant
 dans l’établissement où le placement a lieu peut concourir à la décision.
 Art. 8
+
 b) En cas de péril en la demeure
+
 Outre les autorités prévues à l’article 7, les autorités suivantes sont
 compétentes pour ordonner le placement en cas de péril en la demeure :
 a) le préfet du domicile de la personne en cause ou du lieu où se trouve
 celle-ci ;
-b) en cas de maladie psychique, un médecin autorisé à pratiquer en
-Suisse. Ce médecin ne doit pas exercer dans l’établissement où le
-placement a lieu.
+b) en cas de maladie psychique, un médecin autorisé à pratiquer en Suisse.
+Ce médecin ne doit pas exercer dans l’établissement où le placement a
+lieu.
 Art. 9
+
 Compétences réservées
+
 Sont réservées les compétences :
 a) de la Commission de surveillance en matière de privation de liberté à
 des fins d’assistance (ci-après : la Commission de surveillance), dans le
@@ -131,7 +141,9 @@ cas où elle agit d’office ;
 b) du juge du divorce, dans le cas prévu à l’article 315a CC ;
 c) du tuteur, dans les cas prévus aux articles 405a al. 1 et 406 al. 2 CC.
 Art. 10
+
 Autorités compétentes pour libérer
+
 Si le placement ou le maintien dans un établissement a été ordonné par la
 justice de paix ou par la Commission de surveillance, celles-ci sont
 compétentes pour en prononcer la mainlevée. Dans les autres cas, la
@@ -155,44 +167,53 @@ décision. Lorsque la justice de paix est saisie, l’instruction est menée par
 juge de paix.
 2 Dans le cas visé à l’article 7 al. 2, l’instruction est effectuée, sauf accord
 contraire des médecins concernés, par le médecin traitant.
-3 L’organe d’instruction peut notamment déjà entendre la personne en
-cause et ordonner une expertise médicale ; il peut décider, sur le préavis
-d’un médecin, de placer cette personne dans un établissement pour les
-besoins de l’expertise.
+3 L’organe d’instruction peut notamment déjà entendre la personne en cause
+et ordonner une expertise médicale ; il peut décider, sur le préavis d’un
+médecin, de placer cette personne dans un établissement pour les besoins de
+l’expertise.
 Art. 12
+
 b) Décision
+
 1 Avant de prendre sa décision, l’autorité compétente entend oralement la
+
 personne en cause, pour autant que l’état de santé de celle-ci le permette. A
 défaut, la personne qui assiste ou représente l’intéressé est entendue.
 2 Elle vérifie les faits et rend sa décision séance tenante ou
 exceptionnellement dans un délai de cinq jours.
-3 La décision, motivée et indiquant le droit d’en appeler au juge, est
-notifiée par écrit, dans les dix jours, à la personne en cause. La décision
-prise par des médecins dans le cas visé à l’article 7 al. 2 est notifiée par le
-médecin qui a instruit l’affaire. Au besoin, l’autorité explique oralement
-les motifs de sa décision et communique celle-ci à une personne proche de
-l’intéressé.
+3 La décision, motivée et indiquant le droit d’en appeler au juge, est notifiée
+par écrit, dans les dix jours, à la personne en cause. La décision prise par
+des médecins dans le cas visé à l’article 7 al. 2 est notifiée par le médecin
+qui a instruit l’affaire. Au besoin, l’autorité explique oralement les motifs
+de sa décision et communique celle-ci à une personne proche de l’intéressé.
 4 Les décisions de placement ou de maintien dans un établissement ainsi
 que les décisions prononçant la libération ou rejetant une demande de
 libération sont communiquées sans délai à la Commission de surveillance.
 Art. 13
+
 c) Aide de la force publique
-1 Lorsque le recours à la contrainte physique est indispensable, l’autorité
-de placement ou son président, si celle-ci est collégiale, peut requérir
+
+1 Lorsque le recours à la contrainte physique est indispensable, l’autorité de
+
+placement ou son président, si celle-ci est collégiale, peut requérir
 l’intervention de la police pour faire exécuter une décision de privation de
 liberté. Le juge de paix, le tuteur et le médecin requièrent cette aide par
 l’intermédiaire du préfet.
 2 L’autorité qui a requis l’intervention de la police doit, sauf circonstances
 exceptionnelles, être présente lors de l’intervention.
+
 4
 
 Privation de liberté à des fins d'assistance – L
 
+Art. 14
+
 212.5.5
 
-Art. 14
 En cas de péril en la demeure
+
 1 S’il y a péril en la demeure, l’autorité compétente applique par analogie
+
 les articles 11 à 13. Toutefois, elle notifie immédiatement sa décision par
 écrit, en indiquant le droit d’en appeler au juge. Si les circonstances
 l’exigent, elle peut notifier verbalement sa décision ; celle-ci est alors
@@ -206,7 +227,9 @@ déposée.
 3 Les décisions prises en cas de péril en la demeure sont communiquées
 sans délai à la justice de paix ainsi qu’à la Commission de surveillance.
 Art. 15
+
 Autres mesures
+
 Les mesures prévues aux articles 2 al. 2, 24 al. 4 et 26 ainsi que la décision
 de procéder à une expertise médicale et la décision de placement dans un
 établissement pour les besoins de cette expertise sont prises selon la même
@@ -214,11 +237,8 @@ procédure que celle qui est applicable à la décision de privation de liberté
 CHAPITRE 4
 Surveillance et contrôle judiciaire
 Art. 16
-
 Principes
-
 1 La surveillance et le contrôle judiciaire de première instance sont exercés
-
 par la Commission de surveillance. L’article 85bis de la loi du 22 novembre
 1911 d’application du code civil suisse pour le canton de Fribourg est
 réservé.
@@ -232,6 +252,7 @@ un assistant social, un médecin ayant l’expérience du traitement de
 personnes alcooliques ou toxicomanes ainsi qu’un représentant d’une
 association de défense des patients. Les membres de la Commission ont
 chacun un suppléant, le président en a deux.
+
 5
 
 Privation de liberté à des fins d'assistance – L
@@ -242,10 +263,8 @@ Privation de liberté à des fins d'assistance – L
 
 président décide de la composition de la Commission en fonction des
 circonstances du cas à traiter.
-3 Les membres de la Commission de surveillance sont nommés
-individuellement pour cinq ans par le Collège électoral. Ils doivent être
-choisis de manière à permettre à la Commission de traiter les affaires dans
-les deux langues officielles.
+3 Les membres de la Commission doivent être choisis de manière à
+permettre le traitement des affaires dans les deux langues officielles.
 4 La Commission de surveillance a son siège à Fribourg ; elle dispose des
 services du greffe du Tribunal de l’arrondissement de la Sarine.
 Art. 18
@@ -282,15 +301,15 @@ surveillance.
 décision de procéder à une expertise médicale et la décision de placement
 dans un établissement pour les besoins de cette expertise peuvent
 également faire l’objet d’un tel contrôle.
+3 Lorsque la Commission de surveillance a prescrit, dans un cas d’espèce, à
+une autorité de prendre une décision déterminée ou lui a donné des
+
 6
 
 Privation de liberté à des fins d'assistance – L
 
 212.5.5
 
-3 Lorsque la Commission de surveillance a prescrit, dans un cas d’espèce, à
-
-une autorité de prendre une décision déterminée ou lui a donné des
 instructions sur le contenu d’une décision, la demande de contrôle
 judiciaire doit être présentée directement à la Chambre des tutelles du
 Tribunal cantonal. L’attention des parties doit être attirée sur ce point par
@@ -299,12 +318,11 @@ Art. 20
 
 b) Procédure
 1. Effet dévolutif et suspensif
-1 Dès le dépôt de la demande de décision judiciaire, le dossier est transmis
-à la Commission de surveillance.
+1 Dès le dépôt de la demande de décision judiciaire, le dossier est transmis à
+la Commission de surveillance.
 2 L’autorité de placement ou son président, si celle-là est collégiale, ainsi
 que le président de l’autorité de contrôle judiciaire sont compétents pour
 accorder un effet suspensif à la demande de décision judiciaire.
-
 Art. 21
 2. Procédure probatoire
 1 La Commission de surveillance entend oralement la personne en cause et
@@ -312,23 +330,34 @@ procède à l’administration des preuves qu’elle juge nécessaires.
 2 La Commission de surveillance ou son président peut ordonner une
 expertise médicale et placer la personne en cause dans un établissement
 pour les besoins de l’expertise. Ces décisions peuvent faire séparément
-l’objet d’un recours à la Chambre des tutelles du Tribunal cantonal dans
-les dix jours à compter de la notification de la décision.
+l’objet d’un recours à la Chambre des tutelles du Tribunal cantonal dans les
+dix jours à compter de la notification de la décision.
 3 La personne en cause et l’auteur de la demande de décision judiciaire
 peuvent exposer oralement leurs moyens.
 Art. 22
+
 3. Décision
-1 La Commission de surveillance rend sa décision séance tenante ou
+
+1
+
+La Commission de surveillance rend sa décision séance tenante ou
 exceptionnellement dans un délai de cinq jours. Les alinéas 3, 1re phr., et 4
 de l’article 12 s’appliquent par analogie.
 2 La décision de la Commission de surveillance est exécutée par l’autorité
 qui a pris la décision attaquée.
 Art. 23
+
 c) Recours
+
 1 Les décisions de la Commission de surveillance peuvent faire l’objet d’un
+
 recours à la Chambre des tutelles du Tribunal cantonal.
 2 Le recours est déposé auprès de la Chambre des tutelles du Tribunal
 cantonal dans les dix jours à compter de la notification de la décision. La
+procédure de recours est régie au surplus par les dispositions de la loi
+d’organisation tutélaire.
+3 La décision de la Chambre des tutelles du Tribunal cantonal est exécutée
+par l’autorité de première instance.
 
 7
 
@@ -336,16 +365,11 @@ Privation de liberté à des fins d'assistance – L
 
 212.5.5
 
-procédure de recours est régie au surplus par les dispositions de la loi
-d’organisation tutélaire.
-3 La décision de la Chambre des tutelles du Tribunal cantonal est exécutée
-par l’autorité de première instance.
 CHAPITRE 5
 Mainlevée du placement ou de la mesure ordonnée
 Art. 24
-
 Principes
-de placement et la direction de l’établissement examinent
+1 L’autorité de placement et la direction de l’établissement examinent
 périodiquement si le placement ou la mesure ordonnée demeurent
 nécessaires eu égard à l’état de la personne. La libération d’office prévue à
 l’article 14 al. 2, 2e phr., est réservée.
@@ -357,25 +381,25 @@ personne en cause ou par une personne qui lui est proche.
 4 L’autorité compétente pour libérer peut prononcer une libération
 conditionnelle, en imposant des mesures médicales, des règles de conduite
 ou un contrôle posthospitalier.
-1 L’autorité
-
 Art. 25
-
 Rapports
-
 1 La direction de l’établissement fait périodiquement rapport à l’autorité de
-
 placement ; celle-ci détermine la fréquence des rapports.
 2 La direction de l’établissement informe sans délai l’autorité de placement
-
-en cas de notable modification de la situation médicale, en cas
-d’événement particulier, de même que lorsqu’elle procède à la libération
-de l’intéressé.
+en cas de notable modification de la situation médicale, en cas d’événement
+particulier, de même que lorsqu’elle procède à la libération de l’intéressé.
 Art. 26
+
 Congés
+
 Si l’état de la personne privée de liberté le permet, la direction de
 l’établissement peut lui accorder des congés, dont elle fixe la durée et les
 modalités en collaboration avec les proches de l’intéressé.
+Art. 27
+Traitement médical
+Le traitement médical de la personne privée de liberté à des fins
+d’assistance est régi par les dispositions de la législation cantonale y
+relative.
 
 8
 
@@ -383,11 +407,6 @@ Privation de liberté à des fins d'assistance – L
 
 212.5.5
 
-Art. 27
-Traitement médical
-Le traitement médical de la personne privée de liberté à des fins
-d’assistance est régi par les dispositions de la législation cantonale y
-relative.
 CHAPITRE 6
 Dispositions finales
 Art. 28
@@ -420,25 +439,29 @@ d) Hôpitaux
 La loi du 23 février 1984 sur les hôpitaux (RSF 822.0.1) est modifiée
 comme il suit :
 ...
-
-9
-
-Privation de liberté à des fins d'assistance – L
-
-212.5.5
-
 Art. 33
 e) Hôpital cantonal
 La loi organique du 16 mai 1929 concernant l’Hôpital cantonal (RSF
 822.1.1) est modifiée comme il suit :
 ...
+
+9
+
+Privation de liberté à des fins d'assistance – L
+
 Art. 34
+
+212.5.5
+
 f) Hôpital psychiatrique de Marsens
+
 La loi organique du 6 mai 1965 de l’Hôpital psychiatrique de Marsens
 (RSF 822.2.1) est modifiée comme il suit :
 ...
 Art. 35
+
 Exécution et entrée en vigueur
+
 Le Conseil d’Etat est chargé de l’exécution de la présente loi dont il fixe la
 date d’entrée en vigueur. 1)
 1) Date d’entrée en vigueur : 1er janvier 2000 (ACE 23.3.1999).
