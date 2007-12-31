@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "222.3.1"
 title: "Ausführungsgesetz über den Mietvertrag und den nichtlandwirtschaftlichen Pachtvertrag"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/24835/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/24838/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5535"
 format: "pdf"
 ---
@@ -28,10 +28,10 @@ CHAPITRE PREMIER
 Disposition générale
 Art. 1
 Objet et champ d’application
-1 La présente loi d’application des dispositions du code des obligations
-relatives au bail à loyer et au bail à ferme non agricole ainsi que
-l’application des dispositions de l’ordonnance fédérale sur le bail à loyer et
-le bail à ferme d’habitations et de locaux commerciaux (OBLF).
+1 La présente loi règle l’application des dispositions du code des
+obligations relatives au bail à loyer et au bail à ferme non agricole ainsi
+que l’application des dispositions de l’ordonnance fédérale sur le bail à
+loyer et le bail à ferme d’habitations et de locaux commerciaux (OBLF).
 2 Elle s’applique en particulier aux causes portées devant les autorités de
 conciliation.
 
@@ -58,27 +58,26 @@ Composition
 1 Les commissions sont composées d’un président, d’un président
 suppléant et, paritairement, de représentants des bailleurs et de
 représentants des locataires.
-2 Les membres des commissions sont nommés pour quatre ans par le
-Conseil d’Etat, après consultation des milieux intéressés.
+2 Les membres des commissions sont élus conformément à la législation
+spéciale. Les milieux intéressés sont consultés au préalable.
 3 Les secrétaires sont nommés par le Conseil d’Etat, après consultation des
 commissions.
 Art. 4
 Fonctionnement
-Les commissions siègent à trois membres. Le président désigne à tout de
+Les commissions siègent à trois membres. Le président désigne à tour de
 rôle ses deux assesseurs, chacun représentant l’un des milieux précités.
 Art. 5
-Serment
-Les membres de commissions et les secrétaires prêtent serment devant le
-préfet du lieu où elles siègent habituellement.
-Art. 6
+…
 
+Serment
+
+Art. 6
 Récusation
-articles 53 à 56 de la loi du 22 novembre 1949 d’organisation
+1 Les articles 53 à 56 de la loi du 22 novembre 1949 d’organisation
 judiciaire sont applicables par analogie à la récusation des membres des
 commissions.
 2 En cas de contestation, les commissions statuent elles-mêmes sur la
 récusation. L’assesseur visé par la requête est remplacé par un autre.
-1 Les
 
 2
 
@@ -99,18 +98,15 @@ Les commissions assument toutes les tâches énoncées par le droit fédéral.
 SECTION 3
 Procédure
 Art. 8
-
 Saisine obligatoire
-
 1 La commission compétente au sens de l’article 274b al. 1 let. a CO doit
-
 être saisie de tous les litiges portant sur un bail d’habitations ou de locaux
 commerciaux, quelle que soit la nature des prétentions en cause.
 2 Demeure réservée la procédure en cas d’expulsion, de mesures
 provisionnelles, de preuve à futur et de demande reconventionnelle.
 Art. 9
 Requêtes
-La commission est saisie par requête écrite comprenant un exposé
+1 La commission est saisie par requête écrite comprenant un exposé
 sommaire des faits et des moyens.
 2 Les requêtes en conciliation sont adressées au Service du logement (ciaprès : le Service) qui en tient le registre et qui les transmet au président de
 la commission compétente.
@@ -122,7 +118,6 @@ incompétente, elle est transmise d’office à l’autorité compétente, et le
 est réputé observé.
 5 Les règles du droit fédéral fixant un délai pour le dépôt de la requête de
 conciliation sont réservées.
-1
 
 3
 
@@ -138,8 +133,11 @@ Fixation de l’audience
 Le président fixe l’audience qui doit avoir lieu, en principe, dans les
 quarante jours dès le dépôt de la requête.
 Art. 11
+
 Convocation
+
 1 Les parties sont convoquées au moins dix jours à l’avance, par lettre
+
 recommandée énonçant l’objet de l’audience.
 2 Lorsque la chose louée sert de logement à la famille ou au couple et que
 le litige porte sur la validité du congé ou la prolongation du bail, le
@@ -156,11 +154,8 @@ ou de locataires, ou le gérant de la chose louée, à assister ou représenter 
 parties, sur présentation d’une procuration écrite mentionnant, le cas
 échéant, le pouvoir de transiger.
 Art. 13
-
 Défaut
-
 1 Lorsque le demandeur fait défaut ou n’est pas représenté, la requête est
-
 réputée retirée. L’article 186 al. 2 du code du 28 avril 1953 de procédure
 civile est applicable par analogie.
 2 Lorsque le défendeur fait défaut ou n’est pas représenté, la conciliation
@@ -201,8 +196,11 @@ sur les conclusions prises par les parties.
 mentionnés à l’article 15, un résumé des déclarations des parties et des
 témoins.
 Art. 17
+
 Notification
+
 1 Le procès-verbal est notifié aux parties soit séance tenante, soit à bref
+
 délai par pli recommandé.
 2 Lorsqu’une décision est rendue, seule cette dernière est notifiée, par pli
 recommandé.
@@ -283,12 +281,9 @@ f) la date de la consignation.
 3 Elle est conservée par l’office de consignation, qui en délivre une copie
 au locataire et au bailleur.
 Art. 24
-
 Frais et intérêts
-
 1 La consignation s’opère sans frais.
 2 Elle ne porte intérêt que si elle se prolonge de plus de trois mois et si le
-
 montant consigné atteint au moins 5000 francs. Le Conseil d’Etat fixe le
 taux d’intérêt.
 Art. 25
@@ -324,8 +319,8 @@ de la formule officielle prévue par l’article 270 al. 2 CO.
 loyer et l’état des charges dus par le précédent locataire, le montant du
 nouveau loyer et le nouvel état des charges, les motifs précis d’une
 nouvelle augmentation, le droit de contestation du locataire au sens de
-l’article 270 al. 1 CO, le délai de contestation et l’adresse de la commission
-compétente.
+l’article 270 al. 1 CO, le délai de contestation et l’adresse de la
+commission compétente.
 3 La formule doit être notifiée au plus tard le jour de la remise de la chose
 louée au locataire.
 4 Le Conseil d’Etat précise par voie d’arrêté la notion de pénurie et fixe les
