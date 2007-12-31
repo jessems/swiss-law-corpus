@@ -1,378 +1,582 @@
 ---
 jurisdiction: "GE"
 number: "L 6 05.01"
-title: "Règlement sur la passation des marchés publics en matière de construction"
+title: "Règlement sur la passation des marchés publics"
 lang: "fr"
-version: "2006-02-28"
-source: "https://www.lexfind.ch/tolv/173381/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/173382/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31235"
 format: "pdf"
 ---
 
 Règlement sur la passation des marchés publics
-en matière de construction
+(RMP)
 
 L 6 05.01
 
 Tableau historique
-du 19 novembre 1997
-(Entrée en vigueur : 9 décembre 1997)
+du 17 décembre 2007
+(Entrée en vigueur : 1 er janvier 2008)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
-vu l'accord GATT/OMC sur les marchés publics, du 15 avril 1994;
-vu l'accord intercantonal sur les marchés publics, du 25 novembre 1994;
-vu la loi autorisant le Conseil d'Etat à adhérer à l'accord intercantonal sur les marchés publics, du 12 juin 1997,
+Le CONSEIL D'ETAT de la République et canton de Genève
 arrête :
 
-Titre I Champ d'application
-Art. 1 Types de marchés
-Le présent règlement s'applique à la passation des marchés publics de construction (annexe 1), des marchés de services et de fournitures qui s'y rapportent, ainsi que des marchés
-d'entretien, de réparation et d'inspection des constructions.
-Art. 2 Exceptions
-Le présent règlement n'est pas applicable dans les cas énoncés à l'article 10 de l'accord intercantonal sur les marchés publics (ci après : l'accord intercantonal).
-Art. 3 Autorités adjudicatrices
-1 Un marché public est celui qui est adjugé par une des autorités mentionnées à l'annexe 2 ou dont le coût total est subventionné à plus de 50% par l'une d'entre elles ou par la
-Confédération.
-2 Lorsque les caisses de pensions publiques exercent une activité commerciale ou industrielle en concurrence directe avec des entités privées, elles ne sont pas assujetties. (2)
-3 Pour la passation des marchés dont la valeur présumée est inférieure aux seuils de l'article 7 de l'accord intercantonal, les fondations et les établissements de droit public, ainsi que
-les communes, peuvent élaborer leur propre réglementation. A défaut de réglementation spécifique, le présent règlement s'applique.(2)
-Art. 4 Seuils
-1 Les articles 44 à 47 du présent règlement s'appliquent à la passation des marchés dont la valeur présumée dépasse les seuils de l'article 7 de l'accord intercantonal.
-2 Les articles 48 à 50 s'appliquent à la passation des marchés dont la valeur présumée est inférieure aux seuils de l'article 7 de l'accord intercantonal.
-3 Le Conseil d'Etat entérine les variations de seuils décidées par l'autorité intercantonale en application de l'article 4, alinéa 2, lettre c de l'accord intercantonal. Les valeurs-seuils font
-l'objet de l'annexe 3 du présent règlement.
-4 La valeur des marchés est estimée hors taxe.
-5 Dans le cas des marchés de construction, les prestations de services qui s'y rapportent sont également incluses.
-Art. 5 Méthodes de calcul particulières pour les marchés de fournitures et de services
-1 Si plusieurs marchés de fournitures ou de prestations de services identiques sont passés ou si un marché de fournitures ou de prestations de services est subdivisé en plusieurs
-marchés séparés de nature identique (lots), la valeur du marché est calculée :
+Titre I Dispositions générales et champ d'application
+Art. 1 But
+Le présent règlement régit la passation des marchés publics en application de l'accord intercantonal sur les marchés publics, du 25 novembre 1994, modifié le 15 mars 2001 (ci-après :
+l'accord), et des autres législations de rang supérieur régissant ce domaine.
+Art. 2 Définitions
+Au sens du présent règlement, on entend par :
+a) marché public (ci-après : marché) : l'objet d'un contrat entre une autorité adjudicatrice désignée à l'article 7 et une entreprise privée ou une personne indépendante, qui vise
+l'acquisition d'un ouvrage, d'une prestation ou d'un bien mobilier, moyennant le paiement d'un prix;
+b) seuil : la valeur limite qui détermine si le marché est soumis ou non aux traités internationaux et quelle procédure lui appliquer;
+c) entreprise publique : tout organisme ou entreprise, quelle que soit sa forme juridique, sur laquelle les autorités publiques peuvent exercer directement ou indirectement une
+influence dominante du fait de la propriété, de la participation financière ou des règles qui la régissent;
+d) ouvrage : le résultat de l'ensemble des travaux de construction, selon l'annexe 3, nécessaires à la réalisation d'un projet clairement défini dans l'espace et/ou dans le temps;
+e) concours : une procédure par laquelle des candidats proposent à l'autorité adjudicatrice des solutions en vue de la conception ou de la réalisation d'un projet de construction;
+f) mandat d'études parallèle : la procédure par laquelle un même mandat est confié à plusieurs prestataires en vue de proposer des solutions relatives à un projet de construction;
+g) gros œuvre : la structure principale ou porteuse d'un ouvrage, le terme second œuvre désignant les autres éléments de la construction, tels que les installations techniques ou
+les revêtements;
+h) prestataire : toute entreprise ou personne indépendante susceptible d'exécuter le marché;
+i) candidat : tout prestataire participant à une procédure de passation d'un marché public;
+j) soumissionnaire : le candidat est désigné ci-après soumissionnaire lorsqu'il a déposé une offre;
+k) adjudicataire : le candidat est désigné ci-après adjudicataire lorsqu'il a obtenu le marché;
+l) entreprise générale : toute entreprise adjudicataire chargée d'exécuter l'ensemble des prestations nécessaires à la réalisation d'un ouvrage; l'autorité adjudicatrice n'adjuge
+qu'un seul marché pour l'ensemble des prestations.
+Art. 3 Champ d'application
+1 Le présent règlement régit la passation de tous les marchés soumis ou non soumis aux traités internationaux. Le titre IV institue des dispositions complémentaires applicables aux
+seuls marchés soumis aux traités internationaux.
+2 Sont soumis aux traités internationaux, les marchés :
+a) dont les types sont énumérés à l'article 6, alinéa 2; et
+b) qui sont passés par une autorité adjudicatrice assujettie en vertu de l'article 7; et
+c) dont la valeur remplit la condition prévue par l'article 8.
+Art. 4 Concours et mandat d'études parallèle
+1 Lorsque l'autorité adjudicatrice organise un concours ou si elle souhaite attribuer un mandat d'études parallèle, elle doit respecter les dispositions du présent règlement.
+2 Elle peut également se référer aux règles appliquées par les organisations professionnelles en la matière, si ces règles ne sont pas contraires aux dispositions du règlement.
+Art. 5 Exceptions
+Le présent règlement n'est pas applicable dans les cas énoncés à l'article 10 de l'accord.
+Art. 6 Types de marché
+1 Le régime des marchés non soumis aux traités internationaux s'applique à tous les marchés publics, quel que soit leur type.
+2 Le régime des marchés soumis aux traités internationaux s'applique :
+a) aux marchés de construction, selon l'annexe 3;
+b) aux marchés de services, selon l'annexe 4;
+c) aux marchés de fournitures, soit l'acquisition de biens mobiliers, notamment sous forme d'achat, de crédit-bail, de leasing, de bail à loyer, de bail à ferme ou de location-vente.
+Art. 7 Autorités adjudicatrices
+1 Sont assujettis au présent règlement :
+a) l'Etat, les communes et leurs établissements ou fondations de droit public, dans la mesure où ils n'ont pas un caractère purement commercial ou industriel;
+b) les entreprises publiques ayant pour but l'accomplissement de tâches cantonales ou communales;
+c) les privés pour les projets et prestations subventionnés à plus de 50% du coût total par des fonds publics;
+d) les organismes et entreprises privés ou publics opérant au moyen d'une concession ou d'un monopole de droit dans les domaines de l'approvisionnement en eau, en énergie et
+dans ceux des transports et des télécommunications, pour les seuls marchés en relation avec l'exécution à Genève de leurs tâches dans les domaines précités;
+e) les autres autorités adjudicatrices, selon les traités internationaux en vigueur;
+f) les organisations communes, quelle que soit leur forme juridique, composées d'autorités adjudicatrices assujetties.
+2 Ne sont pas assujetties au présent règlement, les autorités adjudicatrices au bénéfice d'une décision d'exemption prise en application de l'article 3, paragraphe 5, de l'accord bilatéral
+entre la Communauté européenne et la Confédération suisse sur certains aspects relatifs aux marchés publics.
+3 De même, lorsque les caisses de pension publiques exercent une activité commerciale ou industrielle en concurrence directe avec des entités privées, elles ne sont pas assujetties.
+
+Titre II Choix de la procédure
+Chapitre I Estimation de la valeur du marché
+Art. 8 Seuils
+1 Un marché est soumis aux traités internationaux si sa valeur estimée dépasse les seuils de l'annexe 1, lettres a et b. En deçà, le marché n'est pas soumis aux traités internationaux.
+2 L'estimation de la valeur du marché sert également à déterminer quelle est la procédure d'adjudication applicable, et cela conformément à l'annexe 2.
+Art. 9 Méthodes de calcul
+1 Pour déterminer si un marché de construction dépasse les seuils de l'annexe 1, lettres a et b, on tient compte du coût total de l'ouvrage en additionnant la valeur de tous les marchés,
+hormis les prestations de services liées à la réalisation de l'ouvrage et les équipements mobiles.
+2 Pour déterminer si un marché de construction dépasse les seuils de l'annexe 2, on tient compte de la valeur estimée du marché à adjuger.
+3 Si plusieurs marchés de fournitures ou de services identiques sont passés ou si un marché de fournitures ou de services est subdivisé en plusieurs marchés séparés de nature
+identique, la valeur du marché est calculée :
 a) soit selon la valeur totale effective des marchés répétitifs passés au cours des douze derniers mois;
 b) soit selon la valeur estimée des marchés répétitifs au cours de l'exercice ou dans les douze mois qui suivent le premier marché.
-2 Si un marché contient des options sur des marchés ultérieurs, la valeur globale est déterminante.
-3 Pour les marchés de fournitures et de prestations de services sous la forme de leasing, location ou location-vente, de même que pour les marchés qui ne prévoient pas expressément
-un prix global, la valeur du marché est calculée comme suit :
-a) pour les contrats de durée déterminée la valeur globale estimée pour la durée du contrat, dans la mesure où celle-ci s'élève jusqu'à douze mois, ou la valeur globale y compris
-la valeur résiduelle estimée lorsque la durée s'élève à plus de douze mois;
-b) dans le cas de contrats de durée indéterminée, le taux mensuel multiplié par 48.
-Art. 6 Clause de minimis pour les marchés de construction
-Les articles 48 à 50 s'appliquent à l'adjudication des lots qui ne dépassent pas séparément la valeur de 2 millions de francs et, calculés ensemble, ne dépassent pas 20% de la valeur
-totale de l'ouvrage.
+4 Si un marché de construction, de fournitures ou de services contient des options sur des marchés ultérieurs, la valeur globale est déterminante.
+5 Pour les marchés de fournitures et de services sous la forme de leasing, location ou location-vente, de même que pour tous les autres marchés ne prévoyant pas expressément un
+prix global, la valeur du marché représente :
+a) pour les contrats de durée déterminée, la valeur globale estimée pour la durée du contrat, dans la mesure où celle-ci s'élève jusqu'à douze mois, ou la valeur globale, y
+compris la valeur résiduelle estimée, lorsque la durée s'élève à plus de douze mois;
+b) pour les contrats de durée indéterminée, le taux mensuel multiplié par 48.
+6 La valeur d'un concours se compose :
+a) dans le cas du concours d'idées, de la somme totale des prix;
+b) dans le cas du concours de projets ou du concours portant sur les études et la réalisation, de la somme totale des prix et de la valeur estimée du marché à adjuger.
+7 La valeur du mandat d'études parallèle se compose de la rémunération du mandat d'études lui-même et de la valeur estimée du marché à adjuger.
+8 La valeur des marchés est estimée hors taxe.
 
-Titre II Dispositions applicables à tous les marchés publics
-Chapitre I Principes généraux
-Art. 7 Egalité de traitement et non-discrimination
-1 Le principe de l'égalité de traitement doit être garanti à tous les soumissionnaires et dans toutes les phases de la procédure.
-2 Toute discrimination des prestataires, en particulier par la fixation de spécifications techniques inéquitables et l'imposition abusive de produits à utiliser, doit être évitée.
-Art. 8 Concurrence efficace
-Les biens, de même que les prestations de construction et de services, doivent fondamentalement être obtenus dans une libre concurrence. L'autorité adjudicatrice veille, par des
-mesures adéquates notamment celles prévues aux articles 35 à 38 et 43, à ce que des négociations et des discussions entre les prestataires ne faussent pas une concurrence efficace.
-Art. 9 Renonciation à des rounds de négociation
-L'adjudication est toujours faite au prix de la soumission, sous réserve d'un redressement des erreurs de calcul qui peuvent apparaître lors de la vérification.
-Art. 10 Incompatibilité
-1 Les membres de l'autorité adjudicatrice qui participent à la préparation et à l'élaboration des documents d'adjudication ou aux procédures de passation des marchés publics ne
-peuvent présenter d'offre.
-2 Les autres cas d'incompatibilité prévus par les autorités adjudicatrices sont réservés.
-Art. 11 Respect des conditions de travail locales
-Lors de la passation de marchés réalisés dans le canton, seules doivent être prises en considération les offres des soumissionnaires qui respectent les dispositions de protection du
-travail, de même que les conditions des conventions collectives de travail, les contrats-types de travail, ou, en leur absence, les prescriptions usuelles dans la branche, applicables au
-lieu où est réalisée la prestation.
-Art. 12 Egalité de traitement hommes et femmes
-Les soumissionnaires doivent respecter l'égalité de traitement entre hommes et femmes, en particulier le principe de l'égalité de salaire.
-Art. 13 Confidentialité et droit d'auteur
-1 Les informations mises à disposition par les soumissionnaires, en particulier les secrets d'affaires et de fabrication, sont traitées de façon confidentielle.
-2 L'autorité adjudicatrice ne peut faire usage ou transmettre à des tiers les offres non prises en considération que sur la base d'un accord particulier.
-3 Les soumissionnaires conservent leur droit d'auteur sur tous les documents, pièces ou supports qu'ils transmettent à l'autorité adjudicatrice.
-4 Les documents élaborés par l'adjudicataire deviennent propriété de l'autorité adjudicatrice, qui peut les utiliser pour le marché considéré.
+9 L'autorité adjudicatrice ne peut diviser le marché pour contourner les valeurs-seuils.
+Art. 10 Clause de minimis pour les marchés de construction
+1 Pour un ouvrage soumis aux traités internationaux, les marchés qui n'atteignent pas séparément la valeur de deux millions de francs et, calculés ensemble, ne dépassent pas 20% de
+la valeur totale de l'ouvrage, peuvent être passés selon les dispositions applicables aux marchés publics non soumis aux traités internationaux.
+2 La clause de minimis ne s'applique pas aux marchés de services et de fournitures.
 
-Chapitre II Modes de soumission
-Art. 14 Types de procédure
-1 L'autorité adjudicatrice peut choisir la procédure ouverte ou la procédure sélective. Dans des cas particuliers, elle peut passer le marché de gré à gré, conformément à l'article 17.
-2 L'autorité adjudicatrice peut également recourir à la procédure de concours, conformément à l'article 18.
-Art. 15 Procédure ouverte
-L'autorité adjudicatrice lance un appel d'offres public selon les articles 19 et suivants. Les prestataires admis à soumissionner selon le présent règlement peuvent présenter une offre.
-
-Art. 16 Procédure sélective
-1 L'autorité adjudicatrice lance un appel d'offres public selon les articles 19 et suivants.
-2 Après avoir reçu les demandes de participation, l'autorité adjudicatrice invite à soumissionner les participants qui répondent aux critères de l'appel d'offre et :
-a) sont inscrits sur une liste permanente au sens de l'article 27, ou
-b) lorsqu'aucune liste n'est tenue, répondent aux conditions pour être admis à soumissionner au sens des articles 25 à 29.
-3 Les soumissionnaires qui ne sont pas inscrits sur une liste permanente peuvent adresser une demande de participation, sous réserve qu'une procédure de qualification, selon l'article
-27, puisse être réalisée à temps.
-4 Le nombre des soumissionnaires invités à adresser une offre peut être limité. Dans ce cas, les critères de choix, tels que qualifications particulières, organisation, expérience, garantie
-et entretien, doivent être indiqués dans l'appel d'offres. Une concurrence réelle doit cependant être garantie.
-Art. 17 Procédure de gré à gré
-1 Lorsque la valeur présumée d'un marché ne dépasse pas :
-– 300 000 F pour les marchés de construction (gros oeuvre et génie civil),
-– 100 000 F pour les autres marchés,
-celui-ci peut être adjugé de gré à gré.
-2 Au dessus de ces seuils, un marché ne peut être passé de gré-à-gré que dans les cas suivants :
-a) aucune offre n'est présentée dans le cadre d'un appel d'offres ou aucun soumissionnaire ne remplit les critères de qualification;
+Chapitre II Types de procédure
+Art. 11 Procédure applicable
+1 Pour les marchés soumis aux traités internationaux, l'autorité adjudicatrice choisit entre la procédure ouverte et la procédure sélective. Si les conditions de l'article 15, alinéa 3, sont
+réalisées, elle peut passer le marché de gré à gré.
+2 Pour les marchés non soumis aux traités internationaux, le choix de la procédure se fait conformément à l'annexe 2.
+3 Dans tous les cas, l'autorité adjudicatrice peut choisir une procédure ouvrant davantage l'accès au marché à adjuger que celle imposée par le présent règlement.
+Art. 12 Procédure ouverte
+1 La procédure ouverte est une procédure publique à laquelle peuvent participer tous les intéressés.
+2 Les offres sont évaluées en fonction des critères d'aptitude, au sens de l'article 33, et des critères d'adjudication, au sens de l'article 43.
+Art. 13 Procédure sélective
+La procédure sélective est une procédure publique en deux tours :
+a) à l'issue du premier tour, l'autorité adjudicatrice détermine, en fonction de critères d'aptitude, les candidats admis à présenter une offre. Elle rend une décision de sélection,
+sommairement motivée, notifiée soit par publication, soit par courrier aux candidats, avec mention des voies de recours;
+b) au deuxième tour, les offres sont évaluées en fonction des critères d'adjudication.
+Art. 14 Procédure sur invitation
+La procédure sur invitation consiste à inviter directement et sans publication les candidats à présenter une offre. L'autorité adjudicatrice doit demander, dans la mesure du possible, au
+moins trois offres.
+Art. 15 Procédure de gré à gré
+1 La procédure de gré à gré consiste à adjuger directement le marché à un prestataire.
+2 Le recours à la procédure de gré à gré est possible, pour les marchés non soumis aux traités internationaux, si la valeur du marché ne dépasse pas les seuils indiqués dans l'annexe
+2.
+3 Au-dessus de ces seuils, ou si le marché est soumis aux traités internationaux, l'autorité adjudicatrice ne peut recourir à la procédure de gré à gré que dans les cas suivants :
+a) dans le cadre d'un appel d'offres, aucune offre n'est présentée ou aucun soumissionnaire ne remplit les conditions de participation et/ou les critères d'aptitude;
 b) les offres ont été concertées ou ne satisfont pas aux exigences essentielles de l'appel d'offres;
-c) un seul soumissionnaire entre en considération en raison des particularités techniques ou artistiques du marché ou pour des motifs relevant du droit de la propriété
-intellectuelle;
+c) un seul prestataire entre en considération en raison des particularités techniques ou artistiques du marché ou pour des motifs relevant du droit de la propriété intellectuelle;
 d) en raison d'événements imprévisibles, l'urgence du marché est telle qu'il est impossible de suivre une autre procédure;
-e) des événements imprévisibles font que des prestations supplémentaires sont nécessaires pour exécuter ou compléter un marché de construction adjugé sous le régime de la
-libre concurrence, le fait de séparer ces prestations du marché initial causerait des difficultés importantes à l'autorité adjudicatrice pour des raisons techniques ou économiques.
-La valeur des prestations supplémentaires ne doit pas dépasser la moitié de la valeur du marché initial;
-f) les prestations destinées à remplacer, à compléter ou à accroître des prestations déjà fournies doivent être acquises auprès du soumissionnaire initial étant donné que
-l'interchangeabilité avec du matériel ou des services existants ne peut être garantie que de cette façon;
-g) l'autorité adjudicatrice achète des biens nouveaux (prototypes) ou des services d'un nouveau genre qui ont été produits ou mis ou point à sa demande dans le cadre d'un
+e) en raison d'événements imprévisibles, des prestations supplémentaires sont nécessaires pour exécuter ou compléter un marché adjugé sous le régime de la libre concurrence
+et elles ne peuvent être séparées du marché initial sans causer des difficultés importantes à l'autorité adjudicatrice pour des raisons techniques ou économiques. La valeur des
+prestations supplémentaires ne doit pas dépasser la moitié de la valeur du marché initial;
+f) les prestations destinées à remplacer, à compléter ou à accroître des prestations déjà fournies doivent être acquises auprès de l'adjudicataire initial, étant donné que la
+compatibilité avec du matériel ou des services existants ne peut être garantie que de cette façon;
+g) l'autorité adjudicatrice achète des biens nouveaux (prototypes) ou des services d'un nouveau genre qui ont été produits ou mis au point à sa demande dans le cadre d'un
 marché de recherche, d'expérimentation, d'étude ou de développement original;
-h) l'autorité adjudicatrice adjuge un nouveau marché de construction lié à un marché de base similaire. Elle mentionne dans l'appel d'offres relatif au projet de base qu'il est
-possible de recourir à la procédure de gré à gré pour de tels marchés;
+h) l'autorité adjudicatrice adjuge un nouveau marché lié à un marché de base similaire, à condition que les documents d'appel d'offres relatifs au projet de base prévoient la
+possibilité de recourir par la suite à la procédure de gré à gré pour de tels marchés;
 i) l'autorité adjudicatrice achète des biens sur un marché de produits de base;
-j) l'autorité adjudicatrice peut acheter des biens à un prix nettement inférieur aux prix usuels à la faveur d'une offre publique avantageuse limitée dans le temps (notamment dans
-le cas de liquidations).
-3 Pour les marchés soumis à l'accord intercantonal, l'autorité adjudicatrice dresse un procès-verbal de chaque marché adjugé de gré à gré. Le procès-verbal doit mentionner le nom de
-l'adjudicataire, son origine, la valeur et la nature de l'objet du marché, et motiver son choix en se référant à une disposition de l'alinéa 2.
-Art. 18 Concours
-1 Des concours peuvent être organisés dans le dessein d'obtenir des propositions de solutions :
-a) pour des tâches décrites et délimitées de manière générale (concours d'idées);
-b) pour des tâches clairement définies et l'identification de partenaires qualifiés qui concrétiseront en partie ou totalement ces propositions de solutions (concours de projets).
-2 La procédure de mise en concours est régie par des directives élaborées en collaboration avec les associations professionnelles concernées. L'organisateur du concours peut
-également se référer aux règles appliquées par les organisations professionnelles en la matière, si ces règles ne sont pas contraires aux dispositions du présent règlement.
-3 En règle générale, l'organisateur indemnise les participants au concours, dont les projets respectent les dispositions du programme. Les modalités de cette indemnisation sont fixées
-dans le règlement du concours.
-4 Le lauréat d'un concours d'idées n'a aucun droit de se voir adjuger un marché d'étude supplémentaire. En revanche, l'auteur d'un projet que l'autorité publique décide de réaliser a le
-droit de se voir adjuger le marché d'étude supplémentaire ou d'exécution.
+j) l'autorité adjudicatrice peut acheter des biens à un prix nettement inférieur aux prix usuels, à la faveur d'une offre publique avantageuse limitée dans le temps, notamment dans
+le cas de liquidations;
+k) le marché est adjugé au lauréat d'un concours ou d'un mandat d'études parallèle, à condition que la procédure suivie respecte les dispositions du présent règlement et que les
+documents de procédure l'indiquent expressément.
 
-Chapitre III Appel d'offres
-Art. 19 Publication
-L'appel d'offres est publié dans la Feuille d'avis officielle sous la forme d'un avis de soumission publique.
-Art. 20 Indications
-1 L'avis de soumission publique rappelle les conditions générales auxquelles les prestataires peuvent être admis à soumissionner.
-2 Il indique en outre :
-a) le nom et l'adresse de l'autorité adjudicatrice;
-b) l'objet et le type du marché;
-c) l'importance du marché;
-d) la date et le délai probables d'exécution du marché;
-e) le type de procédure;
-f) les critères d'aptitude particuliers;
-g) les critères d'adjudication particuliers;
-h) le service auprès duquel il convient de s'inscrire;
-i) le montant de l'émolument d'inscription;
-j) la date limite de l'inscription;
-k) le cas échéant, si le marché est soumis à l'accord intercantonal sur les marchés publics ou à d'autres accords intercantonaux.
-Art. 21 Documents d'appel d'offres
-1 Les documents mis gratuitement à disposition des soumissionnaires doivent contenir tous les renseignements nécessaires au calcul de l'offre, notamment :
-a) l'objet et l'importance du marché avec un descriptif détaillé des prestations et des spécifications techniques;
-b) la durée de validité de l'offre. A défaut d'indication les soumissionnaires sont liés par leur offre pendant un délai de 30 jours à compter de l'ouverture de l'offre;
-c) les conditions particulières relatives aux variantes, aux offres partielles et à la formation de lots;
+Titre III Dispositions applicables à tous les marchés publics
+Chapitre I Principes généraux
+Art. 16 Non discrimination - Egalité de traitement
+1 Toute discrimination des candidats ou des soumissionnaires est interdite, en particulier par la fixation de délais ou de spécifications techniques non conformes à l'article 28, par
+l'imposition abusive de produits à utiliser ou le choix de critères étrangers à la soumission.
+2 Le principe de l'égalité de traitement doit être garanti à tous les candidats et soumissionnaires et dans toutes les phases de la procédure.
+Art. 17 Concurrence efficace
+1 La libre concurrence doit être garantie pour l'obtention des fournitures et des prestations de construction et de services.
+2 L'autorité adjudicatrice veille, par des mesures adéquates, notamment celles prévues aux articles 42, 47 et 48, à ce que des discussions entre les candidats ne faussent pas une
+concurrence efficace.
+Art. 18 Renonciation à des rounds de négociation
+Les rounds de négociation entre l'autorité adjudicatrice et les soumissionnaires sur les prix, les remises de prix et les modifications des prestations comprises dans l'offre sont interdits,
+sauf dans la procédure de gré à gré.
+Art. 19 Récusation
+Les personnes appelées à préparer ou à rendre une décision en matière de marchés publics doivent se récuser aux conditions de l'article 15 de la loi sur la procédure administrative, du
+12 septembre 1985.
+Art. 20 Respect des conditions de travail locales
+Pour le personnel appelé à travailler sur le territoire genevois, les soumissionnaires doivent respecter les dispositions relatives à la protection sociale des travailleurs et aux conditions
+de travail applicables au lieu d'exécution de la prestation.
+Art. 21 Egalité entre femmes et hommes
+Les soumissionnaires doivent respecter le principe de l'égalité entre femmes et hommes.
+Art. 22 Confidentialité et droits d'auteur
+1 Les informations mises à disposition par les soumissionnaires, en particulier les secrets d'affaires et de fabrication, sont traitées de façon confidentielle.
+2 L'autorité adjudicatrice ne peut faire usage ou transmettre à des tiers les offres écartées ou non retenues qu'avec l'accord des intéressés.
+3 Les travaux et délibérations concernant l'évaluation des offres sont confidentiels.
+4 Les soumissionnaires conservent leurs droits d'auteur sur tous les documents, pièces ou supports qu'ils transmettent à l'autorité adjudicatrice.
+5 Dès l'adjudication, les documents élaborés par l'adjudicataire deviennent propriété de l'autorité adjudicatrice, qui peut les utiliser pour le marché considéré.
+Art. 23 Conservation des documents
+Les documents concernant les procédures de passation des marchés publics sont conservés au minimum 3 ans, à partir de la date de l'adjudication.
+Art. 24 Choix des critères
+L'autorité adjudicatrice choisit des critères objectifs, vérifiables et pertinents par rapport au marché. Elle doit les énoncer clairement et par ordre d'importance au moment de l'appel
+d'offres.
+
+Chapitre II Appel d'offres
+Art. 25 Publication
+L'avis d'appel d'offres est publié dans la Feuille d'avis officielle pour les procédures ouvertes et sélectives. L'article 51 s'applique au surplus pour la publication de l'avis d'appel d'offres
+
+des marchés soumis aux traités internationaux.
+Art. 26 Contenu de l'avis d'appel d'offres
+L'avis d'appel d'offres indique, notamment :
+a) le nom de l'autorité adjudicatrice;
+b) le type de procédure;
+c) l'objet et l'importance du marché;
+d) la date, le délai probable d'exécution ou la durée éventuelle du marché;
+e) les conditions de participation;
+f) les critères d'aptitude et/ou les critères d'adjudication énoncés par ordre d'importance;
+g) la langue de l'offre;
+h) l'adresse pour l'obtention des documents et renseignements supplémentaires;
+i) le lieu et l'échéance du délai pour la remise de l'offre;
+j) le cas échéant, le montant de l'émolument;
+k) si le marché est soumis aux traités internationaux.
+Art. 27 Contenu des documents d'appel d'offres
+Les documents mis à disposition des candidats doivent contenir tous les renseignements nécessaires à l'établissement de l'offre, notamment :
+a) l'objet et l'importance du marché avec un descriptif détaillé des prestations attendues et/ou des spécifications techniques (cahier des charges);
+b) la durée de validité de l'offre;
+c) les conditions particulières relatives aux variantes, aux offres partielles, au partage du marché, aux offres communes et à la sous-traitance;
 d) le service où les renseignements supplémentaires peuvent être demandés;
-e) le lieu et la date de la remise de l'offre;
-f) la langue de l'offre;
-g) le lieu et la date de l'ouverture des offres;
-h) les clauses contractuelles qui feront foi en cas d'adjudication. Les contrats d'entreprise seront soumis aux conditions générales adoptées par l'autorité adjudicatrice.
-2 Le cahier de soumission est remis en double exemplaire
-Art. 22 Spécifications techniques
-1 Les spécifications techniques prescrites dans le document d'appel d'offres seront s'il y a lieu :
-a) définies en fonction des propriétés d'emploi du produit plutôt que de sa conception ou de ses caractéristiques descriptives;
-b) fondées sur des normes internationales et à défaut, sur des normes suisses.
-2 Il ne devra pas être mentionné de marques de fabrique ou de commerce, de brevets, de modèles ou de types particuliers, ni d'origine ou de producteurs de produits ou de services
-déterminés, sauf si :
-– aucun autre moyen de description suffisamment précis ou intelligible n'existe, et
-– les termes tels que « ou équivalent » figurent dans la documentation relative à l'appel d'offre.
-3 Si un soumissionnaire s'écarte de ces normes, il doit démontrer l'équivalence des spécifications techniques.
-Art. 23 Renseignements
-1 Les autorités adjudicatrices répondent dans les plus brefs délais aux questions ayant trait aux documents concernant l'appel d'offre.
-2 Les renseignements importants transmis à un soumissionnaire doivent simultanément être communiqués aux autres.
-Art. 24 Délais
-1 Tout délai est uniforme et défini de manière à ce que personne ne soit discriminé. Lors de la fixation des délais, on tient notamment compte de la complexité du marché, de
-l'importance des marchés de sous-traitance ainsi que du temps nécessaire pour transmettre les demandes ou les offres.
-2 Dans le cadre d'une procédure sélective, un délai d'au moins 25 jours est octroyé au prestataire pour déposer sa demande de participation.
-3 Les délais de remise des offres ne peuvent être inférieurs à 40 jours depuis l'invitation à retirer les documents de soumission.
-4 Les délais des alinéas 2 et 3 peuvent être réduits pour de justes motifs, notamment lorsque le marché n'est pas soumis à l'accord intercantonal, mais en aucun cas à moins de 10
-jours.
+e) la liste des pièces et documents à joindre à l'offre;
+f) les critères d'aptitude et/ou les critères d'adjudication, énoncés par ordre d'importance;
+g) le lieu et l'échéance du délai pour la remise de l'offre;
+h) la langue dans laquelle l'offre doit être rendue;
+i) le caractère public ou non de l'ouverture des offres;
+j) le cas échéant, le lieu, la date et l'heure de l'ouverture des offres;
+k) les principales clauses contractuelles qui feront foi en cas d'adjudication.
+Art. 28 Spécifications techniques
+1 Les spécifications techniques prescrites dans les documents d'appel d'offres sont :
+a) définies en fonction des propriétés d'emploi du produit, plutôt que de sa conception ou de ses caractéristiques descriptives;
+b) fondées sur des normes internationales et, à défaut, sur des normes suisses.
+2 Il ne doit pas être mentionné de marques de fabrique ou de commerce, de brevets, de modèles ou de types particuliers, ni d'origine ou de fabricants de produits ou de prestataires de
+services déterminés, à l'exception des cas où :
+a) aucun autre moyen de description suffisamment précis ou intelligible n'existe; et,
+b) des termes tels que « ou équivalent » figurent dans les documents d'appel d'offres.
+Art. 29 Renseignements
+1 L'autorité adjudicatrice répond dans les plus brefs délais aux questions ayant trait aux documents d'appel d'offres.
+2 Les renseignements importants pour l'élaboration des offres, transmis à un soumissionnaire, sont simultanément communiqués aux autres soumissionnaires.
+3 Les soumissionnaires ont l'obligation d'informer immédiatement l'autorité adjudicatrice de toute erreur manifeste dans les documents d'appel d'offres.
+Art. 30 Délais
+1 Tout délai est uniforme et défini de manière à ce que personne ne soit discriminé. Il est fixé notamment en fonction de la complexité du marché, de la nécessité de solliciter des offres
+auprès de sous-traitants, ainsi que du temps nécessaire pour transmettre les demandes ou les offres.
+2 Les délais courent, soit à partir de la date de publication de l'avis d'appel d'offres dans la Feuille d'avis officielle, soit à partir de la date à laquelle les documents d'appel d'offres sont
+disponibles.
+3 Le délai pour la remise des offres est fixé au minimum à 25 jours. Pour les marchés publics soumis aux traités internationaux, l'article 49 est réservé.
+4 Ce délai peut être réduit pour de justes motifs, mais en aucun cas être inférieur à 10 jours, quelle que soit la procédure.
 
-Chapitre IV Conditions pour être admis à soumissionner
-Art. 25(1) Principes
-Le prestataire doit apporter la preuve qu'il remplit les conditions pour être admis à soumissionner en ce qui concerne :
-a) son aptitude à réaliser le travail;
-b) le respect de la législation sociale en vigueur à son lieu d'origine;
-c) à l'égard du personnel travaillant sur territoire genevois, le respect des conditions de travail en vigueur à Genève.
-Art. 26 Critères d'aptitude
-1 Pour être admis à soumissionner, le prestataire doit répondre aux critères d'aptitude suivants :
-a) le prestataire doit justifier que, pendant trois ans au moins, il a exercé en qualité d'entreprise inscrite, à son siège social, au Registre du commerce ou dans un registre
-professionnel, une activité en rapport, quant à sa nature et à son importance, avec celle dont relève la soumission; il peut être dérogé à cette disposition lorsque les conditions
-d'une saine concurrence ne sont pas réunies;
-b) le prestataire doit justifier qu'il répond aux critères d'aptitude minimum établis par l'autorité adjudicatrice. Les critères d'aptitude concernent en particulier les capacités
-financières, économiques, techniques et organisationnelles.
-2 Le prestataire inscrit sur une liste permanente au sens de l'article 27 est réputé offrir des critères d'aptitude suffisants.
-Art. 27 Listes permanentes de prestataires qualifiés
-1 Le Conseil d'Etat établit et tient à jour, en collaboration avec les autorités adjudicatrices et les associations professionnelles concernées, les listes permanentes des prestataires
-qualifiés pour être admis à soumissionner.
-2 Le prestataire dont le siège n'est pas à Genève et qui prouve être inscrit sur une liste prévoyant des critères d'aptitude équivalents, tenue par un canton partie à l'accord
-intercantonal, est agréé.
-3 Un prestataire qui s'estime qualifié et qui désire être inscrit sur une liste dépose sa demande au service compétent, qui statue dans les 30 jours.
-4 Le Conseil d'Etat publie, chaque année au minimum, un avis dans la Feuille d'avis officielle comportant l'énumération des listes tenues et les conditions d'admission.
-5 En cas de justes motifs et notamment dans les cas énoncés à l'article 35, le prestataire inscrit peut être radié pour une durée déterminée ou indéterminée. Cette radiation est publiée
-dans la Feuille d'avis officielle.
-Art. 28 Respect des conditions de travail
-1 Ne sont prises en considération que les offres accompagnées des attestations : (1)
-1° indiquant l'effectif de la main-d'oeuvre;
-2° justifiant que la couverture du personnel en matière d'assurances sociales est assurée conformément à la législation en vigueur au siège du soumissionnaire et qu'il est à jour
-avec le paiement de ses cotisations;
-3° certifiant, pour le personnel travaillant sur territoire genevois :
-a) soit que le prestataire est lié par la convention collective de travail de sa branche, applicable à Genève,
-b) soit qu'il a signé, auprès de l'office cantonal de l'inspection et des relations du travail (ci-après : l'office cantonal), un engagement de respecter les usages de sa profession
-en vigueur à Genève, notamment en ce qui concerne la couverture du personnel en matière de retraite, de perte de gain en cas de maladie, d'assurance accident et
+Chapitre III Conditions pour être admis à soumissionner
+Art. 31 Incompatibilité
+1 Ne peuvent présenter d'offre :
+a) les membres de l'autorité adjudicatrice qui participent à la préparation et à l'élaboration des documents d'appel d'offres ou aux procédures de passation des marchés publics;
+b) les mandataires qui assistent l'autorité adjudicatrice dans l'organisation de la procédure d'appel d'offres ou l'établissement des documents d'appel d'offres.
+2 L'autorité adjudicatrice indique, dans les documents d'appel d'offres, si le prestataire ayant effectué une prestation préalable en lien avec le marché à adjuger peut présenter
+une offre et pour quels motifs.
+Art. 32 Conditions de participation
+1 Ne sont prises en considération que les offres accompagnées, pour le soumissionnaire et ses sous-traitants, des documents suivants :
+a) attestations justifiant que la couverture du personnel en matière d'assurances sociales est assurée conformément à la législation en vigueur au siège du soumissionnaire et
+que ce dernier est à jour avec le paiement de ses cotisations;
+b) attestation certifiant pour le personnel appelé à travailler sur territoire genevois :
+1° soit que le soumissionnaire est lié par la convention collective de travail de sa branche, applicable à Genève,
+2° soit qu'il a signé, auprès de l'office cantonal de l'inspection et des relations du travail (ci-après : l'office cantonal), un engagement à respecter les usages de sa profession
+en vigueur à Genève, notamment en ce qui concerne la couverture du personnel en matière de retraite, de perte de gain en cas de maladie, d'assurance-accident et
 d'allocations familiales;
-4° de l'autorité fiscale compétente justifiant que le prestataire s'est acquitté de ses obligations en matière d'impôts à la source retenus sur les salaires de son personnel étranger.
-2 Pour obtenir l'attestation prévue à l'alinéa 1, chiffre 3, lettre b, il doit :
+c) attestation de l'autorité fiscale compétente justifiant que le soumissionnaire s'est acquitté de ses obligations en matière d'impôt à la source retenu sur les salaires de son
+personnel ou qu'il n'a pas de personnel soumis à cet impôt;
+d) déclaration du soumissionnaire s'engageant à respecter le principe de l'égalité entre femmes et hommes.
+2 Pour obtenir l'attestation prévue à l'alinéa 1, lettre b, chiffre 2, le soumissionnaire doit :
 a) prendre connaissance auprès de l'office cantonal des usages locaux de sa profession;
-b) signer à l'office cantonal un engagement officiel de respecter ces usages, à l'égard de son personnel travaillant sur territoire genevois;
-c) remettre à l'office cantonal lors de la signature dudit engagement les attestations de l'alinéa 1, chiffres 1 et 2.
-3 Pour être valables, les attestations visées à l'alinéa 1 ne doivent pas être antérieures de plus de 15 jours calendrier à la date fixée pour le dépôt de l'offre. Si le prestataire prouve que
-l'attestation prévue à l'alinéa 1, chiffre 2 ou 4, n'existe pas à son siège, des moyens de preuve équivalents peuvent être acceptés.(1)
-4 L'office cantonal contrôle ou délègue le contrôle du respect des usages.
-5 L'office cantonal perçoit un émolument de 20 F par attestation délivrée.
-Art. 29 Réciprocité
-Ne sont admis à soumissionner que les prestataires domiciliés dans un canton ou un pays accordant la pleine réciprocité aux prestataires genevois exerçant la même activité.
+b) signer un engagement officiel à respecter ces usages à l'égard de son personnel appelé à travailler sur territoire genevois;
+c) remettre à l'office cantonal lors de la signature dudit engagement les attestations de l'alinéa 1, lettre a.
+3 Pour être valables, les attestations visées à l'alinéa 1 ne doivent pas être antérieures de plus de 3 mois à la date fixée pour leur production, sauf dans les cas où elles ont, par leur
+contenu, une durée de validité supérieure.
+4 Si le soumissionnaire prouve que les documents exigés par l'autorité adjudicatrice n'existent pas à son siège, des moyens de preuve équivalents peuvent être acceptés.
+5 Si le soumissionnaire n'emploie pas de personnel, il doit prouver son statut d'indépendant. Dans ce cas, il est délivré de l'obligation de fournir les attestations concernant le personnel.
+Art. 33 Critères d'aptitude
+L'autorité adjudicatrice définit des critères d'aptitude conformément à l'article 24. Elle peut exiger des soumissionnaires des justificatifs attestant leur capacité sur les plans financier,
+économique, technique, organisationnel et du respect des composantes du développement durable, tels que :
+a) preuve que le candidat exerce une activité en rapport avec celle dont relève la soumission, par exemple sous forme d'un extrait du registre du commerce ou d'un registre
+professionnel;
+b) déclaration indiquant l'effectif de la main-d'œuvre permanente et le nombre d'apprentis;
+c) extrait du registre des poursuites et faillites;
+d) pièces comptables;
+e) certificat de qualité.
 
-Chapitre V Offres
-Art. 30 Consortium
-1 Plusieurs soumissionnaires peuvent adresser une offre commune, à moins que l'autorité adjudicatrice ne l'ait exclu dans les conditions de soumission.
-2 Chaque associé d'un consortium doit satisfaire à l'ensemble des dispositions du présent règlement.
-Art. 31 Sous-traitance
-1 Les soumissionnaires doivent indiquer, lors du dépôt de leur soumission, le type et la part des prestations qui seront sous-traitées, ainsi que le nom et le domicile ou le siège de leurs
-sous-traitants. Ils doivent également indiquer le nom et le domicile ou le siège des fournisseurs importants.
-2 L'autorité adjudicatrice peut exiger au surplus des soumissionnaires qu'ils fournissent, pièces justificatives à l'appui, toutes indications utiles quant aux conditions auxquelles ils
-envisagent de faire appel à des sous-traitants ou fournisseurs.
-3 Le soumissionnaire doit joindre à sa soumission les preuves attestant que les sous-traitants et fournisseurs auxquels il entend faire appel remplissent les conditions pour être admis à
-soumissionner conformément aux articles 25 à 29, notamment les attestations de l'article 28. Dans la mesure où la part revenant à un sous-traitant ou à un fournisseur est inférieure
-aux 30% du montant de la soumission, les preuves susmentionnées peuvent n'être exigées qu'une fois connue la décision d'adjudication.
-4 Un soumissionnaire peut être exclu s'il subsiste à l'encontre de l'un de ses sous-traitants ou fournisseurs importants un motif d'exclusion au sens de l'article 35. Il en va de même de la
-révocation de l'adjudication au sens de l'article 43.
-Art. 32 Emolument
-Dans le cadre d'une procédure ouverte ou sélective, seules seront prises en considération les inscriptions pour lesquelles l'émolument fixé dans l'appel d'offre aura été versé dans le
-délai d'inscription.
-Art. 33 Remise des offres
-1 Les offres doivent être rendues selon la forme voulue par l'autorité adjudicatrice et parvenir sous pli fermé à l'adresse et pour la date et l'heure indiquées dans l'avis de soumission.
-2 Elles doivent contenir les attestations mentionnées à l'article 28. L'offre et les attestations sont présentées sous plis séparés pour permettre la vérification des attestations avant
-l'ouverture des offres. (1)
-3 Au cas où les soumissionnaires formulent des réserves sur certains points ou proposent des variantes, ils doivent les présenter séparément, mais en même temps que la soumission
-et dans l'ordre des divers articles de la soumission originale.
-4 Sauf exception prévue dans l'appel d'offre, les soumissionnaires n'ont droit à aucune indemnité pour l'élaboration de leur offre. Demeurent réservées les dispositions applicables aux
-concours.
-Art. 34 Ouverture des offres
-1 Dans le cadre d'une procédure ouverte ou sélective, seules les offres parvenues dans les délais sont ouvertes, ceci au moment défini dans les documents d'appel d'offres et au lieu
-indiqué. Les intéressés ont la possibilité d'assister à l'ouverture.
-2 Un procès-verbal est établi à l'ouverture des offres. Il contient notamment le nom des personnes présentes, le nom des soumissionnaires, les dates de réception et les prix globaux
-des offres. Les offres qui ne sont pas accompagnées des attestations de l'article 33, alinéa 2 seront écartées, sans mention de prix.
-3 Les intéressés ont le droit, sur demande, de consulter ce procès-verbal.
-Art. 35 Offres écartées
-L'offre d'un soumissionnaire doit en principe être écartée lorsque :
-a) il ne répond pas ou plus aux conditions pour être admis à soumissionner;
-b) il a fourni de faux renseignements;
-c) il n'est pas à jour avec le paiement de ses impôts ou ses cotisations sociales, légales et conventionnelles;
-d) il ne respecte pas les prescriptions concernant la santé et la sécurité au travail et les mesures de protection de l'environnement;
-e) il ne remplit pas les garanties de bienfacture, de solvabilité et de correction en affaires.
-Art. 36 Examen des offres
-1 Les offres sont examinées du point de vue technique et comptable selon des critères uniformes.
+Chapitre IV Offres
+Art. 34 Offre commune
+1 Plusieurs soumissionnaires peuvent adresser une offre commune, à moins que l'autorité adjudicatrice ne l'ait exclu dans l'avis d'appel d'offres et/ou dans les documents d'appel
+d'offres.
+2 Ne sont prises en considération que les offres communes pour lesquelles chaque membre du groupe satisfait à l'ensemble des dispositions du présent règlement, notamment aux
+articles 31 à 33; à défaut, l'offre commune est écartée.
+Art. 35 Sous-traitance
 
+1 Les soumissionnaires doivent indiquer, lors de la remise de leur offre, le type et la part des prestations qui seront sous-traitées, ainsi que le nom et le domicile ou le siège de leurs
+sous-traitants.
+2 Tout sous-traitant doit satisfaire à l'ensemble des dispositions du présent règlement, notamment aux articles 31 à 33.
+3 L'autorité adjudicatrice peut exiger au surplus des soumissionnaires qu'ils fournissent, pièces justificatives à l'appui, toutes indications utiles quant aux conditions auxquelles ils
+envisagent de faire appel à des sous-traitants.
+4 Un soumissionnaire peut être exclu s'il subsiste à l'encontre de l'un de ses sous-traitants un motif d'exclusion au sens de l'article 42. Il en va de même de la révocation de
+l'adjudication au sens de l'article 48.
+Art. 36 Entreprise générale
+Dans le cadre des marchés de construction adjugés à une entreprise générale, l'entrepreneur général se conforme aux exigences de l'article 35 et s'engage par écrit à exiger de ses
+prestataires qu'ils remplissent les conditions des articles 31 à 33.
+Art. 37 Remise des offres
+1 Les offres sont rendues selon la forme requise par l'autorité adjudicatrice et parviennent, sous pli fermé, à l'adresse et pour la date et l'heure indiquées dans les documents d'appel
+d'offres. Elles sont datées et signées par le soumissionnaire ou, en cas d'offre commune, par chacun des membres du groupe.
+2 Sauf exception prévue dans les documents d'appel d'offres, notamment en cas de concours ou de mandats d'études parallèles, les soumissionnaires n'ont droit à aucune indemnité
+pour l'élaboration de leur offre.
+Art. 38 Ouverture des offres
+1 Seules les offres parvenues dans les délais fixés dans les documents d'appel d'offres sont ouvertes.
+2 Dans le cadre d'une procédure ouverte ou sélective, un procès-verbal est établi à l'ouverture des offres. Il contient notamment le nom des personnes présentes, le nom des
+soumissionnaires, les dates de réception et les prix des offres.
+3 Les soumissionnaires ont le droit, sur demande, de consulter ce procès-verbal.
+Art. 39 Examen des offres
+1 L'autorité adjudicatrice examine la conformité des offres au cahier des charges et contrôle leur chiffrage.
 2 Les erreurs évidentes, telles que les erreurs de calcul et d'écriture, sont corrigées. Lorsqu'un soumissionnaire omet un poste, c'est le plus haut prix fixé par les concurrents qui est
 appliqué.
-3 Un tableau comparatif objectif des offres est ensuite établi. Les intéressés ont le droit, sur demande, de consulter ce tableau.
-Art. 37 Explications
-L'autorité adjudicatrice peut demander aux soumissionnaires des explications relatives à leur aptitude et à leur offre. Cette procédure doit être écrite.
-Art. 38 Offres anormalement basses
-Si l'autorité adjudicatrice reçoit une offre paraissant anormalement basse, elle doit demander par écrit des renseignements au soumissionnaire pour s'assurer que celui-ci satisfait aux
-critères d'adjudication. Le soumissionnaire doit justifier ses prix par des circonstances spéciales indépendantes des salaires payés ou des conditions de travail imposées aux
-travailleurs. Est réservée l'intervention des associations professionnelles, au sens de l'article 53, alinéa 2.
+Art. 40 Explications
+1 L'autorité adjudicatrice peut demander aux soumissionnaires des explications relatives à leur aptitude et à leur offre.
+2 Les explications sont en principe fournies par écrit; si elles sont recueillies au cours d'une audition, un procès-verbal sera établi et signé par les personnes présentes.
+Art. 41 Offre anormalement basse
+En présence d'une offre paraissant anormalement basse, l'autorité adjudicatrice doit demander au soumissionnaire de justifier ses prix, selon la forme prévue à l'article 40, alinéa 2.
+Art. 42 Exclusion de la procédure
+1 L'offre est écartée d'office lorsque le soumissionnaire :
+a) a rendu une offre tardive, incomplète ou non-conforme aux exigences ou au cahier des charges;
+b) ne répond pas ou plus aux conditions pour être admis à soumissionner;
+c) a fourni de faux renseignements;
+d) a conclu un accord qui porte atteinte à une concurrence efficace;
+e) n'a pas justifié les prix d'une offre anormalement basse, conformément à l'article 41.
+2 L'autorité adjudicatrice peut également écarter l'offre d'un soumissionnaire qui :
+a) n'est pas à jour dans le paiement de ses impôts;
+b) ne respecte pas les prescriptions concernant la santé et la sécurité au travail;
+c) ne remplit pas les garanties de bienfacture, de solvabilité et de correction en affaires;
+d) ne respecte pas les obligations légales en matière de protection de l'environnement;
+e) a commis des infractions graves dans le cadre de son activité professionnelle.
+3 Les offres écartées ne sont pas évaluées. L'autorité adjudicatrice rend une décision d'exclusion motivée, notifiée par courrier à l'intéressé, avec mention des voies de recours.
 
-Chapitre VI Adjudications
-Art. 39 Critères d'adjudication
-1 Le marché est adjugé au soumissionnaire ayant présenté l'offre économiquement la plus avantageuse. Dans l'évaluation, le rapport prestation/prix doit être observé. Dans ce cadre,
-en dehors du prix, les avantages directs et indirects pour l'autorité adjudicatrice peuvent être pris en considération, comme la qualité, les délais, les coûts d'exploitation, le service après
-vente, la protection de l'environnement, la santé et la sécurité au travail, la formation et le perfectionnement professionnels, la valeur technique, l'esthétique, l'assurance qualité, la
-créativité et l'infrastructure.
-2 L'adjudication de biens largement standardisés peut intervenir selon le critère du prix le plus bas.
-3 Lorsque la durée et l'importance du marché le justifient, l'autorité adjudicatrice peut subordonner l'adjudication à la condition que le prestataire et ses éventuels sous-traitants, établis
-en dehors du canton, y constituent un établissement stable.
-Art. 40 Partage du marché
-L'autorité adjudicatrice peut adjuger l'ensemble du marché en un seul ou plusieurs lots. Si cette dernière possibilité n'a pas été prévue dans l'appel d'offres, le soumissionnaire peut
-refuser l'adjudication.
-Art. 41 Adjudication par voie de décision
-L'autorité adjudicatrice rend une décision d'adjudication sommairement motivée, notifiée soit par publication conformément à l'article 46, soit par communication directe aux
-soumissionnaires, avec mention des voies de recours. A défaut de recours, cette décision devient définitive dix jours après sa notification.
-Art. 42 Révocation de l'adjudication
-L'adjudication peut être révoquée sans indemnisation aux conditions de l'article 35.
+Chapitre V Adjudication
+Art. 43 Critères d'adjudication
+1 L'évaluation est faite selon les critères prédéfinis conformément à l'article 24 et énumérés dans l'avis d'appel d'offres et/ou les documents d'appel d'offres.
+2 Le résultat de l'évaluation des offres fait l'objet d'un tableau comparatif.
+3 Le marché est adjugé au soumissionnaire ayant déposé l'offre économiquement la plus avantageuse, c'est-à-dire celle qui présente le meilleur rapport qualité/prix. Outre le prix, les
+critères suivants peuvent notamment être pris en considération : la qualité, les délais, l'adéquation aux besoins, le service après-vente, l'esthétique, l'organisation, le respect de
+l'environnement.
+4 L'adjudication de biens largement standardisés peut intervenir selon le critère du prix le plus bas.
+Art. 44 Partage du marché
+L'autorité adjudicatrice peut partager le marché entre plusieurs soumissionnaires. Si cette dernière possibilité n'a pas été prévue dans les documents d'appel d'offres, le
+soumissionnaire peut refuser l'adjudication de sa part du marché.
+Art. 45 Décision d'adjudication
+L'autorité adjudicatrice rend une décision d'adjudication sommairement motivée, notifiée soit par publication, soit par courrier aux soumissionnaires, avec mention des voies de recours.
+L'article 52 s'applique au surplus pour la publication de la décision d'adjudication des marchés soumis aux traités internationaux.
+Art. 46 Conclusion du contrat
+Le contrat ne peut être conclu avec l'adjudicataire qu'au terme du délai de recours et, en cas de recours, que si le Tribunal administratif n'a pas accordé au recours l'effet suspensif.
 
-Chapitre VII Interruption, répétition et renouvellement de la procédure
-Art. 43 Motifs
-1 L'autorité adjudicatrice peut interrompre la procédure pour justes motifs ou raisons importantes.
-2 La procédure peut être répétée ou renouvelée notamment lorsque :
-a) aucune offre satisfaisant les exigences techniques et les critères définis dans les documents d'appel d'offres n'a été adressée;
-b) en raison de modifications des conditions cadres ou marginales, des offres plus avantageuses sont attendues du fait de la disparition des distorsions de concurrence;
-c) une modification importante du projet a été nécessaire.
-3 L'interruption, la répétition ou le renouvellement de la procédure sont immédiatement communiqués par écrit ou par publication aux soumissionnaires.
+Chapitre VI Interruption de la procédure et révocation de l'adjudication
+Art. 47 Interruption de la procédure
+1 La procédure peut être interrompue pour de justes motifs ou raisons importantes, notamment lorsque :
+a) l'autorité adjudicatrice a reçu un nombre insuffisant d'offres pour adjuger le marché dans une situation de concurrence efficace;
+b) les offres ont été concertées;
+c) un abandon ou une modification importante du projet est nécessaire;
+d) toutes les offres dépassent le montant du budget prévu ou octroyé pour le marché.
+2 L'autorité adjudicatrice rend une décision d'interruption sommairement motivée, notifiée soit par publication, soit par courrier aux intéressés, avec mention des voies de recours. Cette
+décision indique, le cas échéant, s'il est prévu de renouveler la procédure.
+Art. 48 Révocation de l'adjudication
+L'adjudication peut être révoquée, sans indemnisation, pour l'un des motifs énoncés à l'article 42. L'autorité adjudicatrice rend une décision de révocation motivée, notifiée par courrier à
+l'intéressé, avec mention des voies de recours.
 
-Titre III Dispositions applicables aux marchés soumis à l'accord intercantonal
-Art. 44 Prestataires admis à soumissionner
-Sont admis à soumissionner les prestataires qui remplissent les conditions des articles 25 à 29 et qui ont leur domicile ou leur siège :
+Titre IV Dispositions spécifiques aux marchés soumis aux traités internationaux
+Art. 49 Délais
+1 Dans le cadre d'une procédure sélective, le délai de remise des dossiers de candidature est fixé au minimum à 25 jours.
+2 Dans le cadre d'une procédure sélective ou ouverte, le délai de remise des offres est fixé au minimum à 40 jours.
+3 Les délais des alinéas 1 et 2 peuvent être réduits pour de justes motifs, mais en aucun cas être inférieurs à 10 jours.
+Art. 50 Prestataires admis à soumissionner
+Sont admis à soumissionner les prestataires qui remplissent les conditions des articles 31 à 33 et qui ont leur domicile ou leur siège :
 a) sur le territoire suisse;
-b) dans un Etat signataire de l'Accord GATT sur les marchés publics, sous réserve de réciprocité;
-c) dans un autre Etat pour autant que des accords contractuels ad hoc aient été conclus.
-Art. 45 Voies de recours
-Le Tribunal administratif connaît des recours contre les décisions d'adjudication et les décisions concernant l'inscription d'un soumissionnaire sur une liste de prestataires qualifiés ou la
-radiation de son inscription, interjetés dans un délai de 10 jours dès la notification de la décision.
-Art. 46 Publication de l'adjudication du marché
-Chaque autorité adjudicatrice publie au plus tard dans les 72 jours après l'adjudication du marché, un communiqué qui paraît dans la Feuille d'avis officielle. Cette publication contient
-les indications suivantes :
-a) type de procédure utilisée;
-b) objet et importance du marché;
-c) nom et adresse de l'autorité adjudicatrice;
-d) date de l'adjudication;
-e) nom et adresse de l'adjudicataire;
-f) valeur de l'offre retenue ou valeur de l'offre la plus élevée et la plus basse dont il a été tenu compte dans la procédure d'adjudication.
-Art. 47 Dommages-intérêts
-Les actions en dommages-intérêts dirigées contre l'autorité adjudicatrice sont régies par l'article 3, alinéa 3 de la loi autorisant le Conseil d'Etat à adhérer à l'accord intercantonal sur les
-marchés publics, du 12 juin 1997.
+b) dans un Etat signataire d'un traité international sur les marchés publics et accordant la pleine réciprocité aux prestataires genevois exerçant la même activité.
 
-Titre IV Dispositions applicables aux marchés non soumis à l'accord intercantonal
-Art. 48 Prestataires admis à soumissionner
-1 Sont admis à soumissionner les prestataires qui remplissent les conditions des articles 25 à 29 et qui ont leur domicile ou leur siège en Suisse.
-2 L'autorité adjudicatrice peut également admettre à soumissionner les prestataires qui remplissent les conditions des articles 25 à 29 et qui ont leur domicile ou leur siège :
-a) dans un Etat signataire de l'accord GATT sur les marchés publics, sous réserve de réciprocité;
-b) dans un autre Etat pour autant que les accords contractuels ad hoc aient été conclus. (1)
-Art. 49 Procédure d'invitation
-1 L'autorité adjudicatrice a le choix, pour tous les marchés dont la valeur présumée est inférieure aux seuils de l'article 7 de l'accord intercantonal, soit de recourir à la procédure sur
-invitation, soit d'appliquer la procédure ouverte ou sélective. Si les conditions en sont réunies, elle peut adjuger de gré à gré.
-2 Dans le cadre d'une procédure d'invitation, l'autorité adjudicatrice désigne quels prestataires elle souhaite inviter directement sans appel d'offres public. Dans la mesure du possible,
-on demande au minimum trois offres.
-Art. 50 Décisions
-Les décisions rendues dans le cadre de l'adjudication d'un marché non soumis à l'accord intercantonal ne sont pas sujettes à recours.
+Art. 51 Publication de l'avis d'appel d'offres
+Pour les marchés soumis aux traités internationaux, l'avis d'appel d'offres est également publié dans la Feuille officielle suisse du commerce ou sur une plate-forme électronique
+commune à la Suisse. Cette publication contient au minimum les indications suivantes :
+a) le nom de l'autorité adjudicatrice;
+b) le type de procédure;
+c) l'objet et l'importance du marché;
+d) l'adresse pour l'obtention des documents et renseignements supplémentaires;
+e) le lieu et l'échéance du délai pour la remise des offres;
+f) la date de la publication dans la Feuille d'avis officielle.
+Art. 52 Publication des décisions
+1 Si les décisions de l'autorité adjudicatrice sont notifiées par publication, la parution a lieu dans la Feuille d'avis officielle, ainsi que dans la Feuille officielle suisse du commerce ou sur
+une plate-forme électronique commune à la Suisse.
+2 Si la décision d'adjudication a été notifiée par courrier, l'autorité adjudicatrice fait paraître, dans la Feuille d'avis officielle, 72 jours au plus tard après la notification de l'adjudication, un
+avis d'adjudication indiquant :
+a) le nom et l'adresse de l'autorité adjudicatrice;
+b) le type de procédure;
+c) l'objet et l'importance du marché;
+d) le nom et l'adresse de l'adjudicataire;
+e) le montant de l'adjudication ou le montant de l'offre la plus élevée et la plus basse dont il a été tenu compte dans la procédure d'adjudication;
+f) la date de l'adjudication.
+3 Un tel avis est également publié pour les adjudications rendues de gré à gré sur la base de l'article 15, alinéa 3; l'autorité adjudicatrice indique alors le motif ayant justifié le choix de
+cette procédure et les voies de recours.
+Art. 53 Statistiques
+Chaque autorité adjudicatrice établit les statistiques des marchés soumis aux traités internationaux qu'elle a adjugés. Ces statistiques indiquent :
+a) l'objet et la nature du marché;
+b) le type de procédure, avec justification du choix de la procédure;
+c) le nom et l'adresse de l'adjudicataire;
+d) le montant de l'adjudication, pour autant que le volume du marché soit connu.
 
-Titre V Dispositions finales
-Art. 51 Exécution
-1 Le département des constructions et des technologies de l'information (3) est compétent pour la tenue des listes permanentes au sens de l'article 27 et pour l'organisation des
-commissions consultatives au sens de l'article 52. Il est chargé de l'exécution du présent règlement pour les marchés dont il est l'autorité adjudicatrice.
-2 Les autorités adjudicatrices, mentionnées à l'annexe 2, adaptent leur procédure de passation des marchés publics, en collaboration avec le département des constructions et des
-technologies de l'information,(3) afin d'assurer le respect du présent règlement.
-Art. 52 Commissions consultatives
-1 Les questions de principe que pose l'application du présent règlement sont soumises à des commissions consultatives ad hoc composées de représentants des autorités
+Titre V Sanctions et voies de recours
+Art. 54 Sanctions
+1 L'autorité adjudicatrice est compétente pour prononcer, à l'encontre des candidats et des soumissionnaires, les sanctions prévues à l'article 2 de la loi autorisant le Conseil d'Etat à
+adhérer à l'accord intercantonal sur les marchés publics, du 12 juin 1997.
+2 L'autorité adjudicatrice rend une décision motivée, notifiée par courrier à l'intéressé, avec mention des voies de recours.
+Art. 55 Décisions sujettes à recours
+Sont réputées décisions sujettes à recours :
+a) l'appel d'offres;
+b) la décision de sélection;
+c) l'exclusion de la procédure;
+d) l'interruption de la procédure;
+e) l'adjudication;
+f) la révocation de l'adjudication;
+g) la sanction.
+Art. 56 Délais de recours
+1 Le recours est adressé au Tribunal administratif dans les 10 jours dès la notification de la décision.
+2 Pour les décisions prononçant une sanction prévue à l'article 2, alinéa 1, lettres c et d, de la loi autorisant le Conseil d'Etat à adhérer à l'accord intercantonal sur les marchés publics,
+du 12 juin 1997, le délai de recours au Tribunal administratif est de 30 jours.
+Art. 57 Motifs de recours
+1 Le recours peut être formé :
+a) pour violation du droit, y compris l'excès ou l'abus de pouvoir d'appréciation;
+b) pour constatation inexacte ou incomplète de faits pertinents.
+2 Le grief d'inopportunité ne peut pas être invoqué.
+Art. 58 Effet suspensif
+1 Le recours n'a pas d'effet suspensif, sauf le recours contre une sanction prévue à l'article 2, alinéa 1, lettres c et d, de la loi autorisant le Conseil d'Etat à adhérer à l'accord
+intercantonal sur les marchés publics, du 12 juin 1997.
+2 L'effet suspensif peut être accordé par le Tribunal administratif pour autant que le recours paraisse suffisamment fondé et qu'aucun intérêt public ou privé prépondérant ne s'y oppose.
+
+Titre VI Dispositions finales et transitoires
+Art. 59 Commissions consultatives
+1 Les questions de principe que pose l'application du présent règlement sont soumises à des commissions consultatives composées notamment de représentants des autorités
 adjudicatrices et des associations professionnelles reconnues.
-2 Pour les marchés de construction, la commission consultative est présidée par le chef du département des constructions et des technologies de l'information (3) et composée de
-représentants des associations d'entrepreneurs et des syndicats de travailleurs. Lorsqu'un cas les concerne, les autorités adjudicatrices mentionnées à l'annexe 2 sont représentées au
+2 Pour les marchés et les mandats liés à la construction, la commission consultative est présidée par le chef du département des constructions et des technologies de l'information ou
+par un haut fonctionnaire désigné par lui et comprend des représentants des associations d'entrepreneurs et de mandataires de la construction et des syndicats de travailleurs.
+3 Pour les fournitures et services non liés à la construction, la commission consultative est présidée par le chef du département des finances ou par un haut fonctionnaire désigné par
+lui.
+4 Les commissions fixent elles-mêmes leurs règles de fonctionnement.
+Art. 60 Clause abrogatoire
+Sont abrogés :
+a) le règlement sur la passation des marchés publics en matière de construction, du 19 novembre 1997;
+b) le règlement sur la passation des marchés publics en matière de fournitures et de services, du 23 août 1999.
+Art. 61 Entrée en vigueur
+Le présent règlement entre en vigueur le 1 er janvier 2008.
+Art. 62 Dispositions transitoires
+Le présent règlement ne s'applique pas aux procédures en cours au moment de son entrée en vigueur. Les procédures sont en cours dès la publication de l'avis d'appel d'offres ou dès
+l'envoi de l'invitation à soumissionner.
 
-sein de cette commission.
-3 Les commissions fixent elles-mêmes leurs règles d'organisation et de fonctionnement.
-Art. 53 Associations professionnelles
-1 Les associations professionnelles concernées participent à l'élaboration des directives pour la mise en oeuvre du présent règlement, notamment pour l'organisation des concours au
-sens de l'article 18, et à l'établissement et à la tenue des listes permanentes de prestataires qualifiés au sens de l'article 27 du règlement.
-2 Elles sont également consultées et peuvent intervenir dans le cadre du contrôle du respect par les prestataires des dispositions du présent règlement, tant durant la procédure de
-passation qu'après l'adjudication.
-Art. 54 Clause abrogatoire
-Le règlement concernant la mise en soumission et l'adjudication des travaux publics, des travaux en bâtiment et des fournitures qui s'y rapportent par l'Etat de Genève et les
-corporations et établissements publics cantonaux, du 9 janvier 1985, est abrogé.
-Art. 55 Entrée en vigueur
-Le présent règlement entre en vigueur dès la publication dans le recueil officiel des lois fédérales de l'adhésion du canton de Genève à l'accord intercantonal sur les marchés publics.
+ANNEXE 1a
+Seuils en CHF (DTS) selon les dispositions de l'Accord OMC sur les marchés publics (AMP)
 
-Annexe 1 Marchés de construction
-Classification
-centrale des produits
-No de référence
-1. Préparation du terrain et installations de chantier
+Autorités adjudicatrices
+
+Marchés de Marchés de
+fournitures services
+
+Marchés de
+construction
+(valeur totale de l'ouvrage)
+
+Cantons
+
+383 000
+(200 000)
+
+383 000
+(200 000)
+
+9 575 000
+(5 000 000)
+
+Autorités/entreprises publiques dans les secteurs de l'eau, de l'énergie, des transports et des télécommunications
+
+766 000
+(400 000)
+
+766 000
+(400 000)
+
+9 575 000
+(5 000 000)
+
+ANNEXE 1b
+Seuils en CHF (Euro) selon les dispositions de l'Accord bilatéral entre la Communauté européenne et la Confédération sur certains aspects relatifs aux marchés publics
+
+Marchés Marchés
+de
+de
+fournitures services
+
+Marchés de
+construction
+(valeur totale de
+l'ouvrage)
+
+Communes
+
+383 000 383 000
+(240 000) (240 000)
+
+9 575 000
+(6 000 000)
+
+Entreprises privées ayant des droits spéciaux ou exclusifs dans les secteurs de l'eau, de l'énergie et du transport (y compris les
+téléphériques et les remonte-pentes)
+
+766 000 766 000
+(480 000) (480 000)
+
+9 575 000
+(6 000 000)
+
+Entreprises publiques ou privées ayant des droits spéciaux ou exclusifs dans le secteur du transport ferroviaire et dans le secteur
+énergétique (approvisionnement en gaz et en chaleur)
+
+640 000 640 000
+(400 000) (400 000)
+
+8 000 000
+(5 000 000)
+
+Entreprises publiques ou privées ayant des droits spéciaux ou exclusifs dans le secteur des télécommunications
+
+960 000 960 000
+(600 000) (600 000)
+
+8 000 000
+(5 000 000)
+
+Autorités adjudicatrices
+
+ANNEXE 2
+Seuils en CHF pour des procédures applicables aux marchés non soumis aux traités internationaux
+Marchés de construction
+Types de
+procédure
+
+Marchés de Marchés de
+Gros œuvre
+Second œuvre
+fournitures services
+et génie civil
+
+Procédure de gré à gré
+
+jusqu'à
+100 000
+
+jusqu'à
+150 000
+
+jusqu'à
+150 000
+
+jusqu'à
+300 000
+
+Procédure sur invitation
+
+jusqu'à
+250 000
+
+jusqu'à
+250 000
+
+jusqu'à
+250 000
+
+jusqu'à
+500 000
+
+Procédure ouverteProcédure sélective
+
+dès
+250 000
+
+dès
+250 000
+
+dès
+250 000
+
+dès
+500 000
+
+ANNEXE 3
+Liste des marchés de construction soumis aux traités internationaux
+Classification centrale des produits (CPC)
+n° de référence
+1. Préparation des sites et des chantiers de construction
 
 511
 
@@ -388,11 +592,11 @@ No de référence
 
 514
 
-5. Prestations d'entreprises de construction spécialisées
+5. Travaux d'entreprises de construction spécialisées
 
 515
 
-6. Pose d'installations
+6. Poses d'installations
 
 516
 
@@ -400,52 +604,89 @@ No de référence
 
 517
 
-8. Location ou crédit-bail d'équipements de construction ou de démolition, personnel compris
+8. Location et crédit-bail portant sur des équipements de construction ou de démolition, travaux du personnel compris
+
 518
 
-Annexe 2 Autorités adjudicatrices
-Les services de l'administration cantonale.
-Les fondations et établissements de droit public cantonal, notamment :
-Les Transports publics genevois
-Les Services industriels de Genève
-L'Aéroport international de Genève
-L'Hospice général
-Les Hôpitaux universitaires de Genève
-Les Rentes genevoises
-La Caisse de prévoyance du personnel enseignant de l'instruction publique et des fonctionnaires de l'administration du canton de Genève
-La Caisse de prévoyance des fonctionnaires de police et de la prison
-La Caisse de prévoyance du personnel des établissements hospitaliers du canton de Genève
-La Caisse d'assurance du personnel de la Ville de Genève et des Services industriels de Genève
-La Fondation de droit public pour la construction et l'exploitation des parcs de stationnement
-La Fondation du centre international de Genève
-La Fondation du Palais des expositions
-La Fondation pour les terrains industriels de Genève
-La Fondation des logements économiques de Genève
-La Fondation des immeubles Familia
-La Fondation Vernier Aviation
-La Fondation Beau-Séjour Hôpital
-La Fondation Bourg-de-Versoix
-La Fondation Chêne-Bourg/Thônex
-La Fondation Cité-Jardin Nouvel-Aïre
-La Fondation genevoise de constructions immobilières
-La Fondation d'habitations à bon marché
-La Fondation René et Kate Block
-La Maison de retraite du Petit-Saconnex
-La Fondation pour l'exploitation de pensions pour personnes âgées « La Vespérale »
-La Fondation de l'école de soins infirmiers et de sages-femmes « Le Bon Secours »
-La Fondation de l'institut d'études sociales
-La Fondation officielle de la jeunesse
-Les communes genevoises et les fondations et établissements de droit public qui leur sont rattachés.
+ANNEXE 4
+Liste des marchés de services soumis aux traités internationaux
+Classification centrale
+des produits (CPC)
+n° de référence
+1.
+2.
+3.
+4.
 
-Annexe 3 Valeurs-seuils (art. 7 AIMP)
-Marchés de constructions
-Marchés de fournitures et de services
+Entretien au sens large (entretien, inspection, réparations)
+Transports terrestres, y compris les transports d'argent et les services de courrier, à l'exclusion du trafic postal et du transport ferroviaire
+Transport aérien : transport de voyageurs et de marchandises, à l'exclusion des transports de courrier
+Transport de courrier par voie terrestre ou par avion (à l'exclusion du transport ferroviaire)
 
-9 575 000 F
-383 000 F
+6112, 6122, 633, 886
+712 (sauf 71235), 7512,
+87304
+73 (sauf 7321)
+71235, 7321
 
-Marchés de fournitures et de services dans les secteurs de l'eau, de l'énergie, des transports ou des télécommunications
-766 000 F
+5. Télécommunications (à l'exclusion des services de téléphonie vocale, de télex, de radiotéléphonie, de radiomessagerie et de télécommunication par
+satellite)
+
+752 (sauf 7524, 7525,
+7526)
+
+6. Services en matière d'assurance et services bancaires, à l'exclusion des services financiers relatifs à l'émission, à la vente, à l'achat ou au transfert de
+titres ou d'autres instruments financiers, ainsi que des services fournis par des banques centrales
+
+811, 812, 814
+
+7.
+8.
+9.
+10.
+11.
+
+Services informatiques et services connexes
+Services comptables, d'audit et de tenue de livres
+Etudes de marché et sondages
+Conseil en gestion et services connexes
+Architecture, aménagement urbain et architecture paysagère
+
+12. Conseils et études techniques, services techniques intégrés, conseils afférents à caractère scientifique et technique, essais techniques et analyses
+concernant des projets de construction
+13.
+
+Travaux d'étude (adjudication de marchés identiques à plusieurs soumissionnaires en vue d'obtenir différentes propositions de solutions)
+
+84
+862
+864
+865, 866*
+867
+867
+867
+
+14. Conseils et études techniques, services techniques intégrés, conseils afférents à caractère scientifique et technique, essais et analyses techniques pour
+autant qu'ils ne concernent pas des projets de construction
+867
+
+15.
+
+Publicité, information et relations publiques
+
+16. Nettoyage de bâtiments et gestion de propriétés
+17.
+18.
+
+Edition et impression
+Services d'enlèvement des ordures et d'élimination des eaux usées; services d'assainissement et services analogues
+*à l'exclusion des services d'arbitrage et de conciliation
+
+871
+874, 82201
+à 82206
+88442
+94
 
 RSG
 
@@ -453,28 +694,12 @@ Intitulé
 
 L 6 05.01
 
-R sur la passation des marchés publics en matière de construction
+R sur la passation des marchés publics
+
+Modification : néant
 
 Date d'adoption
+17.12.2007
 
 Entrée en vigueur
-
-19.11.1997
-
-09.12.1997
-
-15.03.2000
-12.05.2004
-
-23.03.2000
-20.05.2004
-
-28.02.2006
-
-28.02.2006
-
-Modifications :
-1. n.t. : 25, 28/1 phr. 1, 28/3, 33/2, 48/2
-2. n. : (d. : 3/2
-3/3) 3/2
-3. n.t. : rectification selon 7C/1, B 2 05 (51, 52)
+01.01.2008
