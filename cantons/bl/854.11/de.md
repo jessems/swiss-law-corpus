@@ -3,23 +3,23 @@ jurisdiction: "BL"
 number: "854.11"
 title: "Verordnung zum Gesetz über die Betreuung und Pflege im Alter"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/14161/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/14162/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3411"
 format: "pdf"
 ---
 
-854.11
-
 1
+
+854.11
 
 Verordnung
 zum Gesetz über die Betreuung und Pflege im Alter
-
-854.11
+Vom 5. Dezember 2006
 
 2
-insbesondere bei der Erstellung von Pflegewohnungen.
+
+854.11
 
 §4
 Verzinsung der Investitionsbeiträge
@@ -30,12 +30,14 @@ Die Alters- und Pflegeeinrichtungen reichen der Direktion jährlich jeweils bis
 Ende Februar eine Abrechnung ein.
 1
 
-Vom 5. Dezember 2006
+II.
+
+Verfahren
 
 GS 35.1064
-II.
+
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
-Verfassung des Kantons Basel-Landschaft vom 17. Mai 19841 und das Gesetz
+Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984 1 und das Gesetz
 vom 20. Oktober 2005 2 über die Betreuung und Pflege im Alter, beschliesst:
 A.
 
@@ -68,11 +70,16 @@ Normen und Richtlinien sind im Einzelnen im Anhang IV aufgeführt.
 2
 Die Direktion kann Abweichungen bewilligen, wenn die Einhaltung der Normen
 und Richtlinien einen unverhältnismässigen Aufwand verursachen würden,
+insbesondere bei der Erstellung von Pflegewohnungen.
 1
 2
 3
 
-Verfahren
+GS 29276, SGS 100
+GS 35.828, SGS 854
+GS 35.828, SGS 854
+
+80 - 1.1.2008
 
 §5
 Projektanmeldung, Vorabklärung und Vorentscheid
@@ -102,25 +109,22 @@ Beitragsgesuch rechtskräftig entschieden worden ist.
 2
 Die Direktion kann den vorzeitigen Baubeginn bewilligen.
 3
-Wird ohne eine solche Bewilligung vorzeitig begonnen, kann der Investitionsbeitrag gekürzt oder verweigert werden.
+W ird ohne eine solche Bewilligung vorzeitig begonnen, kann der Investitionsbeitrag gekürzt oder verweigert werden.
 1
-
-GS 29276, SGS 100
-GS 35.828, SGS 854
-GS 35.828, SGS 854
-
-78 - 1.1.2007
-
-78 - 1.1.2007
-
-854.11
-
-3
 
 §9
 Definitive Beitragsverfügung und Auszahlung
 1
 Nach Fertigstellung der Arbeiten reicht die Gesuchstellerin oder der Gesuchsteller der Direktion eine Abrechnung mit den Angaben und Unterlagen gemäss
+
+80 - 1.1.2008
+
+3
+
+854.11
+
+4
+
 Anhang III ein.
 2
 Die Direktion legt den definitiven Investitionsbeitrag aufgrund der Abrechnung
@@ -129,64 +133,55 @@ in der definitiven Beitragsverfügung fest.
 Der Investitionsbeitrag wird nach Rechtskraft der definitiven Beitragsverfügung
 ausbezahlt. Auf Gesuch hin können während der Bauarbeiten Abschlagszahlungen entsprechend dem nachgewiesenen Baufortschritt ausgerichtet werden.
 
+3
+
+854.11
+
+Die von den Begünstigten im Zeitraum, in welchem Gemeindebeiträge ausgerichtet wurden, freiwillig geleisteten Beiträge zur Unterstützung der Empfängerin
+oder des Empfängers der Gemeindebeiträge werden angerechnet.
+§ 13
+Subsidiarität gegenüber den Ergänzungsleistungen
+Die Gemeindebeiträge sind gegenüber den Ergänzungsleistungen subsidiär.
+§ 141
+
 C.
 
 Beiträge der Gemeinden an die Pensions- und Betreuungskosten
 
-§ 10
-Zuständigkeit
+§ 101
+Anspruch auf Gemeindebeiträge
 1
-Solange die Zuständigkeit nicht im Sinne von § 42 Absatz 1 des Gesetzes auf
-die Gemeinden übertragen worden ist, bleibt die Direktion für Verfügungen über
-Gemeindebeiträge zuständig. Vorbehalten bleibt Absatz 2.
+Anspruch auf Gemeindebeiträge nach § 38 des Gesetzes haben Personen im
+AHV-Alter mit W ohnsitz im Kanton, welche dauernd oder längere Zeit in einem
+Heim oder einem Spital leben, welches auf der Pflegeheimliste eines Kantons
+aufgeführt ist.
 2
-Die Gemeinden sind zuständig für den Entscheid über:
-a. die Ausrichtung von Gemeindebeiträgen in Härtefällen nach § 16;
-b. die Verkürzung der Karenzfrist nach § 31 Absatz 3 des Gesetzes;
-c. die Aufnahme in eine andere Alters- und Pflegeeinrichtung nach § 32 Absatz
-2 des Gesetzes;
-d. die Ausrichtung von Gemeindebeiträgen an kürzere Aufenthalte in
-Entlastungs- und Notfallbetten nach § 33 Absatz 2 des Gesetzes;
-e. Forderungen gegenüber Beschenkten nach § 38 Absatz 2 des Gesetzes.
-§ 11
-Massgebender Wohnsitz
-1
-Für die Erfüllung der zeitlichen Voraussetzungen gemäss § 31 des Gesetzes
-und die Bestimmung der beitragspflichtigen Gemeinde gemäss § 35 des Gesetzes ist der zivilrechtliche Wohnsitz massgebend. Vorbehalten bleibt Absatz 2.
-2
-Hat sich die beitragsberechtigte Person unmittelbar vor dem Eintritt in eine
-Alters- und Pflegeeinrichtung in einem Spital, einem Heim oder einer Anstalt im
-Sinne des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger1 aufgehalten, fällt ein allfälliger zivilrechtlicher Wohnsitz am Standort des
-Spitals, des Heimes oder der Anstalt für die Bestimmung der beitragspflichtigen
-Gemeinde ausser Betracht.
-§ 12
-1
-
-Beitragsgesuch
-
-SR 851.1
-
-78 - 1.1.2007
-
-854.11
-
-4
-
-Das Gesuch auf Ausrichtung eines Gemeindebeitrags ist der Direktion innert 30
-Tagen nach Erhalt der Verfügung über die Ausrichtung von Ergänzungsleistungen mit den erforderlichen Unterlagen einzureichen.
-§ 13
-Subsidiarität gegenüber den Ergänzungsleistungen
-Die Gemeindebeiträge sind gegenüber den Ergänzungsleistungen subsidiär.
-§ 14
-Anrechenbare Taxen
-1
-Die Einstufung der obligatorischen Krankenpflegeversicherung ist für die Bestimmung der Gemeindebeiträge verbindlich.
-2
-Bei einer Reduktion der Taxen infolge von Abwesenheit, Spitalaufenthalt oder
-Heimaustritt werden keine Gemeindebeiträge ausgerichtet.
+Beginn und Ende des Anspruchs richten sich sinngemäss nach der Gesetzgebung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung.
 3
-Komfortzuschläge werden bei der Berechnung der Gemeindebeiträge nicht
-berücksichtigt.
+W ird das Gesuch um Ausrichtung von Gemeindebeiträgen innert 30 Tagen
+nach Rechtskraft der Verfügung über die Ergänzungsleistungen eingereicht, so
+besteht der Anspruch auf Gemeindebeiträge ab Beginn des Anspruchs auf
+Ergänzungsleistungen.
+4
+Der Anspruch auf Gemeindebeiträge endet mit dem Austritt aus dem Heim oder
+Spital.
+§ 112
+Höhe der Gemeindebeiträge
+1
+Die Berechnung der Gemeindebeiträge richtet sich sinngemäss nach der
+Gesetzgebung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und
+Invalidenversicherung.
+2
+Bei Personen, welche aufgrund eines Einkünfte- und Vermögensverzichts eine
+reduzierte Ergänzungsleistung erhalten, entspricht der Gemeindebeitrag demjenigen Betrag, um den die Ergänzungsleistung reduziert wurde.
+§ 123
+Rückforderung bei den Begünstigten
+Die Höhe der Rückforderung gegenüber den Begünstigten nach § 38 Absatz 2
+des Gesetzes entspricht dem Betrag der aufgrund des Einkünfte- und Vermögensverzichts geleisteten Gemeindebeiträge.
+2
+Bei mehreren Begünstigten wird die Rückforderung nach Massgabe ihrer
+Begünstigung aufgeteilt.
+
 § 15
 Geringfügige Beiträge
 Gemeindebeiträge unter 360 Fr. pro Jahr werden nicht ausbezahlt.
@@ -202,50 +197,61 @@ Schlussbestimmungen
 
 § 17
 Investitionsbeiträge nach altem Recht
-Für Gesuche um Investitionsbeiträge nach §§ 3 - 5 des Alters- und Pflegeheimdekrets vom 19. Februar 1990 1 während der Übergangsfrist von § 42 Absatz 2
+Für Gesuche um Investitionsbeiträge nach §§ 3 - 5 des Alters- und Pflegeheimdekrets vom 19. Februar 1990 2 während der Übergangsfrist von § 42 Absatz 2
 des Gesetzes muss bis zum 31. Dezember 2010 eine vollständige Projektanmeldung erfolgen und bis zum 31. Dezember 2011 ein definitives Beitragsgesuch
 gestellt werden.
 2
 Für solche Gesuche ist anstelle der §§ 5 - 9 dieser Verordnung die Verordnung
 über die Beiträge an die Investitionen von Alters- und Pflegeheimen vom 3.
-Dezember 1991 2 anwendbar.
+Dezember 1991 3 anwendbar.
 3
 Bei der Einreichung des Bauvorhabens zur Vorabklärung gibt die Gesuchstellerin oder der Gesuchsteller an, ob Investitionsbeiträge nach altem oder neuem
-Recht beansprucht werden. Diese Angabe ist für das gesamte Verfahren ver1
+Recht beansprucht werden. Diese Angabe ist für das gesamte Verfahren verbindlich und kann nachträglich nicht geändert werden.
+1
+
+1
 
 1
 2
+3
 
+Fassung vom 18. Dezember 2007 (GS 36.454), in Kraft seit 1. Januar 2008.
+Fassung vom 18. Dezember 2007 (GS 36.454), in Kraft seit 1. Januar 2008.
+Fassung vom 18. Dezember 2007 (GS 36.454), in Kraft seit 1. Januar 2008.
+
+80 - 1.1.2008
+
+§ 18
+Aufhebung bisherigen Rechts
+Es werden aufgehoben:
+
+1
+2
+3
+
+Aufgehoben am 18. Dezember 2007 (GS 36.454), mit Wirkung ab 1. Januar 2008.
 GS 30.250, SGS 854.1
 GS 30.726, SGS 854.11
 
-78 - 1.1.2007
+80 - 1.1.2008
+
+5
 
 854.11
 
-5
+a. die Verordnung vom 3. Dezember 1991 4 über Beiträge an die Investitionen
+von Alters- und Pflegeheimen;
+b. die Verordnung vom 10. Januar 2000 2 über Gemeindebeiträge an die Bewohner und Bewohnerinnen von Alters- und Pflegeheimen.
+§ 19
+Inkrafttreten
+Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
 6
 
 854.11
 
-bindlich und kann nachträglich nicht geändert werden.
-
 Anhang I: Projektanmeldung
-
-§ 18
-Aufhebung bisherigen Rechts
-Es werden aufgehoben:
-a. die Verordnung vom 3. Dezember 1991 1 über Beiträge an die Investitionen
-von Alters- und Pflegeheimen;
-b. die Verordnung vom 10. Januar 2000 2 über Gemeindebeiträge an die Bewohner und Bewohnerinnen von Alters- und Pflegeheimen.
-
 Das Projekt muss schriftlich gemäss folgendem Schema angemeldet werden:
-
-§ 19
-Inkrafttreten
-Diese Verordnung tritt am 1. Januar 2007 in Kraft.
-
 1.
 Trägerschaft
 a. Angaben über die Trägerschaft (Stiftung, Verein, öffentliche Institution usw.)
@@ -283,9 +289,9 @@ und den Grundstückgrenzen.
 GS 30.726, SGS 854.11
 GS 33.1046, SGS 854.12
 
-78 - 1.1.2007
+80 - 1.1.2008
 
-78 - 1.1.2007
+80 - 1.1.2008
 
 7
 
@@ -319,4 +325,4 @@ a. "Grundangebot und Basisqualität", Verband gemeinnütziger Baselbieter
 Alters- und Pflegeheime, Verband Basellandschaftlicher Gemeinden u.a.
 b. Norm SN 521 500 "Behindertengerechtes Bauen"
 
-78 - 1.1.2007
+80 - 1.1.2008
