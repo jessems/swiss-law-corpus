@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "612.113"
 title: "Verordnung über das Rechnungswesen und die übrige Führungsunterstützung"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/2297/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/2300/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/800"
 format: "pdf"
 ---
@@ -123,9 +123,9 @@ Kostenträger
 § 8
 1
 Das Büro des Grossen Rats, das Leitungsorgan der Gerichte, die Finanz- Umlagen
-kontrolle, die Departemente und die Staatskanzlei legen bezüglich der von
-ihnen gesteuerten Produktegruppen die für die Umlage der Kosten von der
-Kostenstelle auf die Kostenträger massgebenden Bezugsgrössen fest.
+kontrolle, die Departemente, die Staatskanzlei sowie die beauftragte Person für Öffentlichkeit und Datenschutz legen bezüglich der von ihnen
+gesteuerten Produktegruppen die für die Umlage der Kosten von der
+Kostenstelle auf die Kostenträger massgebenden Bezugsgrössen fest. 1)
 2
 Als Bezugsgrössen kommen ein Umlageschlüssel oder die für den Kostenträger geleisteten Stunden zu einem festgelegten Stundenansatz zur
 Anwendung.
@@ -143,11 +143,9 @@ e) Kostenstufe 5: Sämtliche kalkulatorischen Kosten.
 Die Kosten des Regierungsrats sowie des Grossen Rats sind nicht in die
 Kostenstufen einzubeziehen.
 
-C. Die Organisation des Rechnungswesens
-§ 10
-1
-Das Rechnungswesen wird dezentral im Grossen Rat, den Gerichten, der Grundsätze
-Finanzkontrolle, den Departementen und der Staatskanzlei geführt. Diese
+1) Fassung gemäss Verordnung vom 14. November 2007, in Kraft seit 1. Januar
+
+2008 (AGS 2007 S. 528).
 
 3
 
@@ -155,57 +153,84 @@ Finanzkontrolle, den Departementen und der Staatskanzlei geführt. Diese
 
 V Rechnungswesen und Führungsunterstützung (VRF)
 
-bestimmen Ansprechpersonen für das Departement Finanzen und Ressourcen.
-2
-Das Büro des Grossen Rats und die Finanzkontrolle können ihre Aufgaben im Zusammenhang mit dem Rechnungswesen einem Departement
-oder der Staatskanzlei übertragen.
-3
-Das Departement Finanzen und Ressourcen ist verantwortlich für die
-Aufsicht über die fachliche und zeitgemässe Führung sowie die Weiterentwicklung des kantonalen Rechnungswesens, inklusive der
-dazugehörigen zentralen Informatik-Systeme.
+C. Die Organisation des Rechnungswesens
+
+Grundsätze
 
 Departement
 Finanzen und
 Ressourcen;
 Aufgaben
 
-Departement
-Finanzen und
-Ressourcen;
-Verfügung über
-Post- und
-Bankkonten
-
-4
-
+§ 10
+1
+Das Rechnungswesen wird dezentral im Grossen Rat, in den Gerichten,
+in der Finanzkontrolle, in den Departementen, in der Staatskanzlei sowie
+bei der beauftragten Person für Öffentlichkeit und Datenschutz geführt.
+Diese bestimmen Ansprechpersonen für das Departement Finanzen und
+Ressourcen. 1)
+2
+Das Büro des Grossen Rats, die Finanzkontrolle und die beauftragte
+Person für Öffentlichkeit und Datenschutz können ihre Aufgaben im
+Zusammenhang mit dem Rechnungswesen einem Departement oder der
+Staatskanzlei übertragen. 2)
+3
+Das Departement Finanzen und Ressourcen ist verantwortlich für die
+Aufsicht über die fachliche und zeitgemässe Führung sowie die Weiterentwicklung des kantonalen Rechnungswesens, inklusive der
+dazugehörigen zentralen Informatik-Systeme.
 § 11
 Das Departement Finanzen und Ressourcen erfüllt im Zusammenhang mit
 dem Rechnungswesen folgende Aufgaben:
 a) es koordiniert die dezentrale Führung der Bestandes- und
 Verwaltungsrechnung und konsolidiert diese;
-b) es unterstützt und berät das Büro des Grossen Rats, das Leitungsorgan der Gerichte, die Finanzkontrolle, die Departemente und die
-Staatskanzlei bei der Erfüllung ihrer im Zusammenhang mit dem
+b) 3) es unterstützt und berät das Büro des Grossen Rats, das Leitungsorgan der Gerichte, die Finanzkontrolle, die Departemente, die
+Staatskanzlei sowie die beauftragte Person für Öffentlichkeit und
+Datenschutz bei der Erfüllung ihrer im Zusammenhang mit dem
 Rechnungswesen stehenden Aufgaben;
-c) es berät das Büro des Grossen Rats, das Leitungsorgan der Gerichte,
-die Finanzkontrolle, die Departemente und die Staatskanzlei in
-finanz- und betriebswirtschaftlichen Fragen;
+c) 4) es berät das Büro des Grossen Rats, das Leitungsorgan der Gerichte,
+die Finanzkontrolle, die Departemente, die Staatskanzlei sowie die
+beauftragte Person für Öffentlichkeit und Datenschutz in finanz- und
+betriebswirtschaftlichen Fragen;
 d) es erstellt Handbücher zum Rechnungswesen und Finanzcontrolling;
 e) es erstattet dem Regierungsrat periodisch Bericht über den Stand des
 Finanzhaushaltes;
-f) es sorgt für die Pflege des Kontenplans und der Kontenstruktur;
-g) es sorgt für die Überwachung des Zahlungsverkehrs.
-§ 12
-Das Departement Finanzen und Ressourcen verfügt über die Post- und
-Bankkonten der Bestandesrechnung. Die Eröffnung eines solchen Kontos
-erfolgt ausschliesslich durch das Departement Finanzen und Ressourcen.
-2
-Die Führung von Postcheck- oder Bankkonten ausserhalb der Bestandesrechnung bedarf der Zustimmung des Departements Finanzen und Ressourcen. Sie wird nur in zwingenden Fällen und bei klarer Regelung des
-Zwecks, der Verfügungsberechtigung und der Verantwortung gestattet.
-1
+1) Fassung gemäss Verordnung vom 14. November 2007, in Kraft seit 1. Januar
+
+2008 (AGS 2007 S. 528).
+2) Fassung gemäss Verordnung vom 14. November 2007, in Kraft seit 1. Januar
+
+2008 (AGS 2007 S. 528).
+3) Fassung gemäss Verordnung vom 14. November 2007, in Kraft seit 1. Januar
+
+2008 (AGS 2007 S. 528).
+4) Fassung gemäss Verordnung vom 14. November 2007, in Kraft seit 1. Januar
+
+2008 (AGS 2007 S. 528).
+
+4
 
 V Rechnungswesen und Führungsunterstützung (VRF)
 
+f)
+g)
+
 612.113
+
+es sorgt für die Pflege des Kontenplans und der Kontenstruktur;
+es sorgt für die Überwachung des Zahlungsverkehrs.
+
+§ 12
+1
+Das Departement Finanzen und Ressourcen verfügt über die Post- und Departement
+und
+Bankkonten der Bestandesrechnung. Die Eröffnung eines solchen Kontos Finanzen
+Ressourcen;
+erfolgt ausschliesslich durch das Departement Finanzen und Ressourcen. Verfügung über
+Post- und
+2
+Die Führung von Postcheck- oder Bankkonten ausserhalb der Bestandes- Bankkonten
+rechnung bedarf der Zustimmung des Departements Finanzen und Ressourcen. Sie wird nur in zwingenden Fällen und bei klarer Regelung des
+Zwecks, der Verfügungsberechtigung und der Verantwortung gestattet.
 
 Dritter Abschnitt
 
@@ -232,12 +257,23 @@ Jahresbericht. Massgebend für den Aufgaben- und Finanzplan (inklusive und Jahre
 Budget) sind dabei die jährlich vom Regierungsrat erlassenen
 Planungsvorgaben zu den Aufgaben und Finanzen.
 2
-In den Aufgabenbereichen «Grosser Rat», «Rechtsprechung» und
-«Finanzaufsicht» beschränkt sich die Zusammenarbeit mit dem Departement Finanzen und Ressourcen und der Staatskanzlei im Wesentlichen
-auf die formelle sowie zeitliche Koordination der Vorlagen.
+In den Aufgabenbereichen «Grosser Rat», «Rechtsprechung», «Finanzaufsicht» sowie «Öffentlichkeitsprinzip und Datenschutz» beschränkt sich
+5
+
+612.113
+
+V Rechnungswesen und Führungsunterstützung (VRF)
+
+die Zusammenarbeit mit dem Departement Finanzen und Ressourcen und
+der Staatskanzlei im Wesentlichen auf die formelle sowie zeitliche
+Koordination der Vorlagen. 1)
+
+Mitberichtsverfahren
+
 § 16
 1
-Die Departemente und die Staatskanzlei führen bei Geschäften mit Mitberichtsfinanziellen, personellen oder sonstigen Auswirkungen auf den verfahren
+Die Departemente und die Staatskanzlei führen bei Geschäften mit
+finanziellen, personellen oder sonstigen Auswirkungen auf den
 Staatshaushalt vor der Beschlussfassung durch den Regierungsrat mit dem
 Departement Finanzen und Ressourcen das Mitberichtsverfahren durch;
 ausgenommen sind Geschäfte, die Gegenstand der Beschlussfassung
@@ -245,13 +281,7 @@ gemäss § 15 dieser Verordnung waren oder deren Kosten einmalig Fr.
 50'000.– beziehungsweise jährlich wiederkehrend Fr. 20'000.–
 unterschreiten. Besondere Bestimmungen für die Verwendung von
 Fondsmitteln bleiben vorbehalten.
-
-5
-
-612.113
-
-V Rechnungswesen und Führungsunterstützung (VRF)
-
+2
 Bei Geschäften von strategischer Bedeutung ist das Mitberichtsverfahren
 auch mit der Staatskanzlei durchzuführen; diese überprüft die
 Übereinstimmung
@@ -263,22 +293,11 @@ verabschiedeten
 Planungsgrundlagen (Entwicklungsleitbild, Aufgaben- und Finanzplan
 sowie Planungsberichte).
 
-2
-
 Vierter Abschnitt
 
 Management-Informations-System (MIS)
 Sicht- und
 Mutationsrechte
-
-Zuständigkeit für
-die Zuweisung
-von Rechten
-
-Besondere
-Benutzungrechte
-
-6
 
 § 17
 1
@@ -294,11 +313,24 @@ Zusätzlich kann das Mutationsrecht folgende Einschränkungen erfahren:
 a) auf die Erfassung neuer Daten;
 b) auf das Ändern bestehender Daten;
 c) auf das Löschen bestehender Daten;
-c) nach dem jeweiligen Bearbeitungsmodus.
+d) nach dem jeweiligen Bearbeitungsmodus.
+
+1) Fassung gemäss Verordnung vom 14. November 2007, in Kraft seit 1. Januar
+
+2008 (AGS 2007 S. 528).
+
+6
+
+V Rechnungswesen und Führungsunterstützung (VRF)
+
+612.113
+
 § 18
 1
+Zuständigkeit für
 Zuständig für die Zuweisung sind:
-a) in den der Staatskanzlei beziehungsweise den Departementen zum
+die Zuweisung
+a) in den der Staatskanzlei beziehungsweise den Departementen zum von Rechten
 Vollzug zugewiesenen Aufgabenbereichen jeweils die Generalsekretärin oder der Generalsekretär;
 b) im Aufgabenbereich «Grosser Rat» der Leiter oder die Leiterin des
 Parlamentsdiensts;
@@ -306,21 +338,16 @@ c) im Aufgabenbereich «Rechtsprechung» der Leiter oder die Leiterin
 Justizverwaltung;
 d) im Aufgabenbereich «Finanzaufsicht» der Leiter oder die Leiterin der
 Finanzkontrolle.
+e) 1) im Aufgabenbereich «Öffentlichkeitsprinzip und Datenschutz» die
+beauftragte Person für Öffentlichkeit und Datenschutz.
 2
 Die zuständigen Stellen melden Veränderungen bei den zugewiesenen
 Rechten der zentralen Systemadministration gemäss § 2 dieser Verordnung.
 § 19
-Ein uneingeschränktes Sichtrecht auf alle verbindlich gesetzten Sachund Finanzdaten sämtlicher Steuerungsbereiche von Amtes wegen haben:
-
 1
-
-V Rechnungswesen und Führungsunterstützung (VRF)
-
-612.113
-
-a)
-
-die Mitglieder des Regierungsrats, der Staatsschreiber beziehungsweise die Staatsschreiberin und die Generalsekretäre beziehungsweise die Generalsekretärinnen;
+Ein uneingeschränktes Sichtrecht auf alle verbindlich gesetzten Sach- Besondere
+und Finanzdaten sämtlicher Steuerungsbereiche von Amtes wegen haben: Benutzungrechte
+a) die Mitglieder des Regierungsrats, der Staatsschreiber beziehungsweise die Staatsschreiberin und die Generalsekretäre beziehungsweise die Generalsekretärinnen;
 b) die bezeichneten Mitarbeitenden der Abteilung Strategie und Aussenbeziehungen der Staatskanzlei, der Finanzverwaltung des Departements Finanzen und Ressourcen und der Finanzkontrolle.
 2
 Ein auf alle verbindlich gesetzten Sach- und Finanzdaten der Stufe Aufgabenbereiche beschränktes Sichtrecht haben die bezeichneten Mitarbeitenden des Parlamentsdiensts.
@@ -332,99 +359,62 @@ Verbindlich sind die auf Papier verwendeten Sach- und Finanzdaten. Die Verbindli
 mit einem Mutationsrecht ausgestatteten Personen sorgen für die Überein- der Daten
 stimmung der elektronischen Sach- und Finanzdaten.
 
+1) Eingefügt durch Verordnung vom 14. November 2007, in Kraft seit 1. Januar
+
+2008 (AGS 2007 S. 528).
+
+7
+
+612.113
+
+V Rechnungswesen und Führungsunterstützung (VRF)
+
 Fünfter Abschnitt
 
 Teuerungsanpassung der Globalkredite
+Arten der
+Teuerungsanpassung
+
 § 21
 1
-Bei Globalkrediten für Hoch- und Tiefbauten wird die Teuerung nach Arten der
-der Staffelmethode berechnet. Der massgebende Index wird im Kreditbe- Teuerungsanpassung
-schluss festgelegt.
+Bei Globalkrediten für Hoch- und Tiefbauten wird die Teuerung nach
+der Staffelmethode berechnet. Der massgebende Index wird im Kreditbeschluss festgelegt.
 2
 Bei allen anderen Vorhaben kann nach Rücksprache mit dem Departement Finanzen und Ressourcen bei der Kreditbewilligung ein Index festgelegt werden.
 
 Sechster Abschnitt
 
 Schluss- und Übergangsbestimmungen
-§ 22
 Aufhebung
-Es werden aufgehoben:
 bisherigen Rechts
+
+§ 22
+Es werden aufgehoben:
 a) die Verordnung über den Finanzhaushalt des Kantons Aargau
-1)
-(Finanzhaushaltsverordnung, FHV) vom 7. Juli 1993 ;
+(Finanzhaushaltsverordnung, FHV) vom 7. Juli 1993 1);
+b) § 8 Abs. 1 der Verordnung über die Organisation der kantonalen
+Steuerrekurskommission und das Rekursverfahren vom 25. Juli
+1968 2);
+c) der Regierungsbeschluss über die Verwendung der Einnahmen aus
+dem Viehandel vom 26. November 1943 3);
+d) § 1 Abs. 3 der Vollziehungsverordnung zum Ausführungsgesetz zum
+Bundesgesetz über Schuldbetreibung und Konkurs vom 1. Oktober
+1965 4);
+e) § 2 Abs. 3 der Vollziehungsverordnung zum Bundesgesetz über die
+Jagd und den Schutz wildlebender Säugetiere und Vögel sowie zum
+kantonalen Gesetz über Wildschutz, Vogelschutz und Jagd (Jagdverordnung) vom 28. August 1969 5);
 
 1) AGS Bd. 14 S. 423; 1995 S. 193; 1997 S. 236, 395; 1998 S. 314; 2000 S. 23;
 
 2001 S. 41; 2003 S. 244; (SAR 611.111)
-
-7
-
-612.113
-
-V Rechnungswesen und Führungsunterstützung (VRF)
-
-b)
-
-c)
-d)
-
-e)
-
-Änderung
-bisherigen Rechts
-
-§ 8 Abs. 1 der Verordnung über die Organisation der kantonalen
-Steuerrekurskommission und das Rekursverfahren vom 25. Juli
-1968 1);
-der Regierungsbeschluss über die Verwendung der Einnahmen aus
-dem Viehandel vom 26. November 1943 2);
-§ 1 Abs. 3 der Vollziehungsverordnung zum Ausführungsgesetz zum
-Bundesgesetz über Schuldbetreibung und Konkurs vom 1. Oktober
-1965 3);
-§ 2 Abs. 3 der Vollziehungsverordnung zum Bundesgesetz über die
-Jagd und den Schutz wildlebender Säugetiere und Vögel sowie zum
-kantonalen Gesetz über Wildschutz, Vogelschutz und Jagd (Jagdverordnung) vom 28. August 1969 4);
-
-§ 23
-1
-Die Verordnung über die Organisation der Strafanstalt Lenzburg vom
-21. Januar 2004 5) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
-Die Verordnung über die Organisation des Jugendheims Aarburg vom
-21. Januar 2004 6) wird wie folgt geändert:
-2
-
-Text im betreffenden Erlass eingefügt.
-Die Verordnung über «Jugend und Sport» (J+S) und den freiwilligen
-Schulsport vom 4. September 2002 7) wird wie folgt geändert:
-3
-
-Text im betreffenden Erlass eingefügt.
-Die Stipendienverordnung (StipV) vom 3. April 1969 8) wird wie folgt
-geändert:
-4
-
-Text im betreffenden Erlass eingefügt.
-Die Verordnung über die Organisation der Kantonalen Behindertendienste vom 18. November 1998 9) wird wie folgt geändert:
-
-5
-
-1) AGS Bd. 7 S. 109, 351; Bd. 8 S. 380; Bd. 9 S. 655; Bd. 13 S. 159 (SAR
+2) AGS Bd. 7 S. 109, 351; Bd. 8 S. 380; Bd. 9 S. 655; Bd. 13 S. 159 (SAR
 
 271.161)
-2) AGS Bd. 3 S. 282; Bd. 7 S. 444 (SAR 396.151)
-3) AGS Bd. 6 S. 278; Bd. 11 S. 125; 2001 S. 21 (SAR 231.111)
-4) AGS Bd. 7 S. 326; Bd. 8 S. 718; Bd. 10 S. 421, 451, 516; Bd. 11 S. 533; Bd. 12
+3) AGS Bd. 3 S. 282; Bd. 7 S. 444 (SAR 396.151)
+4) AGS Bd. 6 S. 278; Bd. 11 S. 125; 2001 S. 21 (SAR 231.111)
+5) AGS Bd. 7 S. 326; Bd. 8 S. 718; Bd. 10 S. 421, 451, 516; Bd. 11 S. 533; Bd. 12
 
 S. 219, 641; 2001 S. 22; 2004 S. 46 (SAR 933.111)
-5) AGS 2004 S. 1 (SAR 253.331)
-6) AGS 2004 S. 8 (SAR 253.371)
-7) AGS 2002 S. 297 (SAR 461.113)
-8) AGS Bd. 7 S. 256, 544; Bd. 12 S. 21; Bd. 13 S. 55; 1999 S. 210; 2002 S. 323;
-
-2003 S. 79 (SAR 471.111)
-9) AGS 1998 S. 305; 2002 S. 248 (SAR 877.311)
 
 8
 
@@ -432,48 +422,89 @@ V Rechnungswesen und Führungsunterstützung (VRF)
 
 612.113
 
+§ 23
+1
+Die Verordnung über die Organisation der Strafanstalt Lenzburg vom Änderung
+bisherigen Rechts
+21. Januar 2004 1) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
-Die Spitalverordnung (SpiV) vom 26. Mai 2004 1) wird wie folgt geändert:
+Die Verordnung über die Organisation des Jugendheims Aarburg vom
+21. Januar 2004 2) wird wie folgt geändert:
+2
+
+Text im betreffenden Erlass eingefügt.
+3
+Die Verordnung über «Jugend und Sport» (J+S) und den freiwilligen
+Schulsport vom 4. September 2002 3) wird wie folgt geändert:
+
+Text im betreffenden Erlass eingefügt.
+4
+Die Stipendienverordnung (StipV) vom 3. April 1969 4) wird wie folgt
+geändert:
+
+Text im betreffenden Erlass eingefügt.
+Die Verordnung über die Organisation der Kantonalen Behindertendienste vom 18. November 1998 5) wird wie folgt geändert:
+5
+
+Text im betreffenden Erlass eingefügt.
+Die Spitalverordnung (SpiV) vom 26. Mai 2004 6) wird wie folgt geändert:
 
 6
 
 Text im betreffenden Erlass eingefügt.
 Die Verordnung über die Beitragsleistungen des Kantons im Bereich der
-spitalexternen Krankenpflege (Spitexverordnung) vom 10. Juli 1996 2)
+spitalexternen Krankenpflege (Spitexverordnung) vom 10. Juli 1996 7)
 wird wie folgt geändert:
 7
 
 Text im betreffenden Erlass eingefügt.
-Die Personal- und Lohnverordnung (PLV) vom 25. September 2000 3)
+Die Personal- und Lohnverordnung (PLV) vom 25. September 2000 8)
 wird wie folgt geändert:
 
 8
 
 Text im betreffenden Erlass eingefügt.
-§ 24
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt Publikation,
-Inkrafttreten
-am 1. September 2005 in Kraft.
-2
-Die Anhänge 1–3 werden durch Verweisung (§ 9 des Publikationsgesetzes) publiziert. Sie können bei der Staatskanzlei oder beim
-Departement Finanzen und Ressourcen eingesehen beziehungsweise
-bezogen werden.
-1
 
-§ 25
-Bis zur Einführung des definitiven Systems (SAP-BW) ist für die System- Übergangsrecht
-betreffend MIS
-administration die Staatskanzlei zuständig.
+1) AGS 2004 S. 1 (SAR 253.331)
+2) AGS 2004 S. 8 (SAR 253.371)
+3) AGS 2002 S. 297 (SAR 461.113)
+4) AGS Bd. 7 S. 256, 544; Bd. 12 S. 21; Bd. 13 S. 55; 1999 S. 210; 2002 S. 323;
 
-1) AGS 2004 S. 57 (SAR 331.211)
-2) AGS 1996 S. 136; 2004 S. 322 (SAR 301.311)
-3) AGS 2000 S. 256; 2001 S. 37; 2002 S. 82, 434; 2003 S. 377 (SAR 165.111)
+2003 S. 79 (SAR 471.111)
+5) AGS 1998 S. 305; 2002 S. 248 (SAR 877.311)
+6) AGS 2004 S. 57 (SAR 331.211)
+7) AGS 1996 S. 136; 2004 S. 322 (SAR 301.311)
+8) AGS 2000 S. 256; 2001 S. 37; 2002 S. 82, 434; 2003 S. 377 (SAR 165.111)
 
 9
 
 612.113
 
 V Rechnungswesen und Führungsunterstützung (VRF)
+
+Publikation,
+Inkrafttreten
+
+1
+
+Übergangsrecht
+betreffend MIS
+
+10
+
+§ 24
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt
+am 1. September 2005 in Kraft.
+2
+Die Anhänge 1–3 werden durch Verweisung (§ 9 des Publikationsgesetzes) publiziert. Sie können bei der Staatskanzlei oder beim
+Departement Finanzen und Ressourcen eingesehen beziehungsweise
+bezogen werden.
+§ 25
+Bis zur Einführung des definitiven Systems (SAP-BW) ist für die Systemadministration die Staatskanzlei zuständig.
+
+V Rechnungswesen und Führungsunterstützung (VRF)
+
+612.113
 
 Anhang 1 1)
 Kontenrahmen für Bestandes- und Verwaltungsrechnung
@@ -494,11 +525,11 @@ Verweisung publiziert. Sie kann beim Departement Finanzen und
 Ressourcen oder der Staatskanzlei eingesehen beziehungsweise bezogen
 werden.
 
-1) Fassung gemäss Verordnung vom 16. November 2005, in Kraft seit 1. Januar
+1) Fassung gemäss Verordnung vom 14. November 2007, in Kraft seit 1. Januar
 
-2006 (AGS 2005 S. 707).
-2) Fassung gemäss Verordnung vom 16. November 2005, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 528).
+2) Fassung gemäss Verordnung vom 14. November 2007, in Kraft seit 1. Januar
 
-2006 (AGS 2005 S. 707).
+2008 (AGS 2007 S. 528).
 
-10
+11
