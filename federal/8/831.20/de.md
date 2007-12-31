@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/827_857_845"
 title: "Bundesgesetz vom 19. Juni 1959 über die Invalidenversicherung (IVG)"
 short: "IVG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/827_857_845/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1959-827_857_845-20070101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/827_857_845/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1959-827_857_845-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 831.20
 
 (IVG)1
-vom 19. Juni 1959 (Stand am 13. Juni 2006)
+vom 19. Juni 1959 (Stand am 1. Januar 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 34quater der Bundesverfassung2,3
@@ -125,8 +125,8 @@ SR 831.10
 
 IVG
 
-Hinterlassenenversicherung. Dabei wird das Verhältnis gewahrt zwischen dem
-vorstehend erwähnten Prozentsatz und dem unverminderten Beitragssatz nach Artikel 8 Absatz 1 AHVG. Dessen Artikel 9bis gilt sinngemäss.15
+Hinterlassenenversicherung. Dabei wird das Verhältnis gewahrt zwischen dem vorstehend erwähnten Prozentsatz und dem unverminderten Beitragssatz nach Artikel 8
+Absatz 1 AHVG. Dessen Artikel 9bis gilt sinngemäss.15
 1bis Die Nichterwerbstätigen entrichten je nach ihren sozialen Verhältnissen einen
 Beitrag von 5416–1400 Franken pro Jahr, wenn sie obligatorisch versichert sind, und
 von 10817–1400 Franken pro Jahr, wenn sie freiwillig nach Artikel 2 AHVG versichert sind.18
@@ -135,28 +135,28 @@ von 10817–1400 Franken pro Jahr, wenn sie freiwillig nach Artikel 2 AHVG versi
 nenversicherung erhoben. Die Artikel 11 und 14–16 AHVG19 sind sinngemäss
 anwendbar mit ihren jeweiligen Abweichungen vom ATSG20.21
 
-Dritter Abschnitt: Die Leistungen
-A. Die allgemeinen Voraussetzungen
-Art. 4
+Zweiter Abschnitt a:22 Die Früherfassung
+Art. 3a
 
-Invalidität
+Grundsatz
 
-1 Die Invalidität (Art. 8 ATSG22) kann Folge von Geburtsgebrechen, Krankheit oder
+1 Durch die frühzeitige Erfassung von arbeitsunfähigen (Art. 6 ATSG23) Versicher-
 
-Unfall sein.23
+ten soll bei diesen Personen der Eintritt einer Invalidität (Art. 8 ATSG) verhindert
+werden.
 2 Die
 
-Invalidität gilt als eingetreten, sobald sie die für die Begründung des
-Anspruchs auf die jeweilige Leistung erforderliche Art und Schwere erreicht hat.24
+IV-Stelle führt die frühzeitige Erfassung in Zusammenarbeit mit anderen
+Versicherungsträgern und mit privaten Versicherungseinrichtungen, die dem Versicherungsaufsichtsgesetz vom 17. Dezember 200424 unterstehen, durch.
+Art. 3b
 
-Art. 525
+Meldung
 
-Sonderfälle
+1 Zur Früherfassung einer versicherten Person werden der zuständigen IV-Stelle die
 
-1 Bei Versicherten mit vollendetem 20. Altersjahr, die vor der Beeinträchtigung ihrer
-
-körperlichen, geistigen oder psychischen Gesundheit nicht erwerbstätig waren und
-denen eine Erwerbstätigkeit nicht zugemutet werden kann, bestimmt sich die Invalidität nach Artikel 8 Absatz 3 ATSG26.27
+Personalien und Angaben der versicherten Person und der meldenden Person oder
+Stelle schriftlich gemeldet. Der Meldung kann ein ärztliches Arbeitsunfähigkeitszeugnis beigelegt werden.
+2 Zur Meldung berechtigt sind:
 
 15
 16
@@ -168,9 +168,14 @@ denen eine Erwerbstätigkeit nicht zugemutet werden kann, bestimmt sich die Inva
 22
 23
 24
-25
-26
-27
+
+a.
+
+die versicherte Person sowie deren gesetzliche Vertretung;
+
+b.
+
+die im gemeinsamen Haushalt lebenden Familienangehörigen der versicherten Person;
 
 Fassung gemäss Anhang Ziff. 1 des BG vom 23 Juni 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2677 2681; BBl 1999 4983).
@@ -182,6 +187,154 @@ SR 831.10
 SR 830.1
 Fassung gemäss Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
 Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+SR 830.1
+SR 961.01
+
+3
+
+831.20
+
+Invalidenversicherung
+
+c.
+
+der Arbeitgeber der versicherten Person;
+
+d.
+
+die behandelnden Ärzte und Chiropraktoren der versicherten Person;
+
+e.
+
+der Krankentaggeldversicherer nach Artikel 12 des Bundesgesetzes vom
+18. März 199425 über die Krankenversicherung (KVG);
+
+f.
+
+private Versicherungseinrichtungen, die dem Versicherungsaufsichtsgesetz
+vom 17. Dezember 200426 unterstehen und eine Krankentaggeld- oder eine
+Rentenversicherung anbieten;
+
+g.
+
+der Unfallversicherer nach Artikel 58 des Bundesgesetzes vom 20. März
+198127 über die Unfallversicherung;
+
+h.
+
+die Einrichtungen der beruflichen Vorsorge, die dem Freizügigkeitsgesetz
+vom 17. Dezember 199328 unterstehen;
+
+i.
+
+die Durchführungsorgane der Arbeitslosenversicherung;
+
+j.
+
+die Durchführungsorgane der kantonalen Sozialhilfegesetze;
+
+k.
+
+die Militärversicherung.
+
+3 Die Personen oder Stellen nach Absatz 2 Buchstaben b–k haben die versicherte
+
+Person vor der Meldung darüber zu informieren.
+4 Der Bundesrat kann eine Mindestdauer der Arbeitsunfähigkeit als Voraussetzung
+
+für die Meldung festlegen und weitere Vorschriften über die Meldung erlassen.
+Art. 3c
+
+Verfahren
+
+1 Die IV-Stelle informiert die versicherte Person über Zweck und Umfang der beab-
+
+sichtigten Datenbearbeitung.
+2 Sie
+
+klärt die persönliche Situation der versicherten Person, insbesondere die
+Arbeitsunfähigkeit und deren Ursachen und Auswirkungen ab und beurteilt, ob
+Massnahmen zur Frühintervention nach Artikel 7d angezeigt sind. Sie kann die
+versicherte Person und bei Bedarf ihren Arbeitgeber zu einem Beratungsgespräch
+einladen.
+
+3 Sie fordert die versicherte Person auf, den Arbeitgeber, Leistungserbringer nach
+
+den Artikeln 36–40 KVG29, Versicherungen sowie Amtsstellen generell zu ermächtigen, alle Auskünfte zu erteilen und alle Unterlagen zur Verfügung zu stellen, die
+für die Abklärung im Rahmen der Früherfassung erforderlich sind.
+4 Gibt die versicherte Person diese Ermächtigung nicht, so kann ein Arzt des regio-
+
+nalen ärztlichen Dienstes (Art. 59 Abs. 2) die erforderlichen Auskünfte bei den
+behandelnden Ärzten der versicherten Person einholen. Diese sind von ihrer
+Schweigepflicht entbunden. Der Arzt beurteilt, ob Massnahmen zur Frühintervention
+
+25
+26
+27
+28
+29
+
+4
+
+SR 832.10
+SR 961.01
+SR 832.20
+SR 831.42
+SR 832.10
+
+831.20
+
+IVG
+
+nach Artikel 7d angezeigt sind, und informiert die IV-Stelle, ohne die medizinischen
+Auskünfte und die Unterlagen weiterzuleiten.
+5 Die IV-Stelle informiert die versicherte Person oder deren gesetzliche Vertretung,
+
+den Krankentaggeldversicherer, die private Versicherungseinrichtung nach Artikel 3b Absatz 2 Buchstabe f oder den Unfallversicherer sowie den Arbeitgeber,
+sofern dieser die versicherte Person zur Früherfassung gemeldet hat, ob Massnahmen zur Frühintervention nach Artikel 7d angezeigt sind; sie leitet die medizinischen Auskünfte und Unterlagen nicht weiter.
+6 Bei Bedarf fordert sie die versicherte Person zu einer Anmeldung bei der Invali-
+
+denversicherung (Art. 29 ATSG30) auf. Sie macht die versicherte Person darauf
+aufmerksam, dass die Leistungen gekürzt oder verweigert werden können, wenn die
+Anmeldung nicht unverzüglich erfolgt.
+
+Dritter Abschnitt: Die Leistungen
+A. Die allgemeinen Voraussetzungen
+Art. 4
+
+Invalidität
+
+1 Die Invalidität (Art. 8 ATSG31) kann Folge von Geburtsgebrechen, Krankheit oder
+
+Unfall sein.32
+2 Die
+
+Invalidität gilt als eingetreten, sobald sie die für die Begründung des
+Anspruchs auf die jeweilige Leistung erforderliche Art und Schwere erreicht hat.33
+
+Art. 534
+
+Sonderfälle
+
+1 Bei Versicherten mit vollendetem 20. Altersjahr, die vor der Beeinträchtigung ihrer
+
+körperlichen, geistigen oder psychischen Gesundheit nicht erwerbstätig waren und
+denen eine Erwerbstätigkeit nicht zugemutet werden kann, bestimmt sich die Invalidität nach Artikel 8 Absatz 3 ATSG35.36
+2 Bei nicht erwerbstätigen Personen vor dem vollendeten 20. Altersjahr bestimmt
+
+sich die Invalidität nach Artikel 8 Absatz 2 ATSG.
+
+30
+31
+32
+33
+34
+35
+36
+
+SR 830.1
 SR 830.1
 Fassung gemäss Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
 Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
@@ -193,16 +346,12 @@ SR 830.1
 Fassung gemäss Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
 1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
 
-3
+5
 
 831.20
+Art. 637
 
 Invalidenversicherung
-
-2 Bei nicht erwerbstätigen Personen vor dem vollendeten 20. Altersjahr bestimmt
-
-sich die Invalidität nach Artikel 8 Absatz 2 ATSG.
-Art. 628
 
 Versicherungsmässige Voraussetzungen
 
@@ -210,46 +359,51 @@ Versicherungsmässige Voraussetzungen
 
 und ausländische Staatsangehörige sowie Staatenlose haben
 Anspruch auf Leistungen gemäss den nachstehenden Bestimmungen. Artikel 39
-bleibt vorbehalten.29
+bleibt vorbehalten.38
 
 1bis Sieht ein von der Schweiz abgeschlossenes Sozialversicherungsabkommen die
 Leistungspflicht nur des einen Vertragsstaates vor, so besteht kein Anspruch auf eine
 Invalidenrente, wenn die von Schweizerinnen und Schweizern oder Angehörigen des
 Vertragsstaates in beiden Ländern zurückgelegten Versicherungszeiten nach der
-Zusammenrechnung einen Rentenanspruch nach dem Recht des andern Vertragsstaates begründen.30
+Zusammenrechnung einen Rentenanspruch nach dem Recht des andern Vertragsstaates begründen.39
 2 Ausländische
 
 Staatsangehörige sind, vorbehältlich Artikel 9 Absatz 3, nur
 anspruchsberechtigt, solange sie ihren Wohnsitz und gewöhnlichen Aufenthalt
-(Art. 13 ATSG31) in der Schweiz haben und sofern sie bei Eintritt der Invalidität
+(Art. 13 ATSG40) in der Schweiz haben und sofern sie bei Eintritt der Invalidität
 während mindestens eines vollen Jahres Beiträge geleistet oder sich ununterbrochen
 während zehn Jahren in der Schweiz aufgehalten haben. Für im Ausland wohnhafte
-Angehörige dieser Personen werden keine Leistungen gewährt.32
-Art. 733
+Angehörige dieser Personen werden keine Leistungen gewährt.41
+Art. 6a42
 
-Kürzung und Verweigerung von Leistungen
+Ermächtigung zur Erteilung von Auskünften
 
-1 Die anspruchsberechtigte Person ist verpflichtet, die Durchführung aller Mass-
+1 In Abweichung von Artikel 28 Absatz 3 ATSG43 ermächtigt die versicherte Person
 
-nahmen, die zu ihrer Eingliederung ins Erwerbsleben oder in einen dem Erwerbsleben gleichgestellten Aufgabenbereich (Aufgabenbereich) getroffen werden, zu
-erleichtern. Kommt die anspruchsberechtigte Person ihrer Mitwirkungspflicht nicht
-nach, so können ihr die Leistungen, auch wenn es sich um eine Eingliederung in den
-Aufgabenbereich handelt, nach Artikel 21 Absatz 4 ATSG34 gekürzt oder verweigert
-werden.
-2 In Abweichung von Artikel 21 Absatz 1 ATSG werden Taggelder und Hilflosen-
+mit der Geltendmachung des Leistungsanspruchs die in der Anmeldung erwähnten
+Personen und Stellen, den Organen der Invalidenversicherung alle Auskünfte zu
+erteilen und alle Unterlagen zur Verfügung zu stellen, die für die Abklärung von
+Leistungs- und Regressansprüchen erforderlich sind. Diese Personen und Stellen
+sind zur Auskunft verpflichtet.
+2 Die in der Anmeldung nicht namentlich erwähnten Arbeitgeber, Leistungserbringer
 
-entschädigungen weder verweigert noch gekürzt.
+nach den Artikeln 36–40 KVG44, Versicherungen und Amtsstellen sind ermächtigt,
+den Organen der Invalidenversicherung auf Anfrage alle Auskünfte zu erteilen und
+alle Unterlagen zur Verfügung zu stellen, die für die Abklärung von Leistungs- und
+Regressansprüchen erforderlich sind. Die versicherte Person ist über den Kontakt zu
+diesen Personen und Stellen in Kenntnis zu setzen.
 
-28
-29
-30
+37
+38
+39
 
-31
-32
-33
-34
+40
+41
+42
+43
+44
 
-4
+6
 
 Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Jan. 1968
 (AS 1968 29 42; BBl 1967 I 653).
@@ -262,102 +416,327 @@ SchlB vom 7. Okt. 1994 am Ende dieses Textes.
 SR 830.1
 Fassung gemäss Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
 Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
-Fassung gemäss Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
-1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
+Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+SR 830.1
+SR 832.10
+
+831.20
+
+IVG
+
+Art. 745
+
+Pflichten der versicherten Person
+
+1 Die versicherte Person muss alles ihr Zumutbare unternehmen, um die Dauer und
+
+das Ausmass der Arbeitsunfähigkeit (Art. 6 ATSG46) zu verringern und den Eintritt
+einer Invalidität (Art. 8 ATSG) zu verhindern.
+2 Die versicherte Person muss an allen zumutbaren Massnahmen, die zur Erhaltung
+
+des bestehenden Arbeitsplatzes oder zu ihrer Eingliederung ins Erwerbsleben oder in
+einen dem Erwerbsleben gleichgestellten Aufgabenbereich (Aufgabenbereich)
+dienen, aktiv teilnehmen. Dies sind insbesondere:
+a.
+
+Massnahmen der Frühintervention (Art. 7d);
+
+b.
+
+Integrationsmassnahmen zur Vorbereitung auf die berufliche Eingliederung
+(Art. 14a);
+
+c.
+
+Massnahmen beruflicher Art (Art. 15–18 und 18b);
+
+d.
+
+medizinische Behandlungen nach Artikel 25 KVG47.
+
+Art. 7a48
+
+Zumutbare Massnahmen
+
+Als zumutbar gilt jede Massnahme, die der Eingliederung der versicherten Person
+dient; ausgenommen sind Massnahmen, die ihrem Gesundheitszustand nicht angemessen sind.
+Art. 7b49
+
+Sanktionen
+
+1 Die Leistungen können nach Artikel 21 Absatz 4 ATSG50 gekürzt oder verweigert
+
+werden, wenn die versicherte Person den Pflichten nach Artikel 7 dieses Gesetzes
+oder nach Artikel 43 Absatz 2 ATSG nicht nachgekommen ist.
+2 Die
+
+Leistungen können in Abweichung von Artikel 21 Absatz 4 ATSG ohne
+Mahn- und Bedenkzeitverfahren gekürzt oder verweigert werden, wenn die versicherte Person:
+
+45
+46
+47
+48
+49
+50
+
+a.
+
+trotz Aufforderung der IV-Stelle nach Artikel 3c Absatz 6 nicht unverzüglich eine Anmeldung vorgenommen hat und sich dies nachteilig auf die
+Dauer oder das Ausmass der Arbeitsunfähigkeit oder der Invalidität auswirkt;
+
+b.
+
+der Meldepflicht nach Artikel 31 Absatz 1 ATSG nicht nachgekommen ist;
+
+c.
+
+Leistungen der Invalidenversicherung zu Unrecht erwirkt oder zu erwirken
+versucht hat;
+Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+SR 830.1
+SR 832.10
+Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+SR 830.1
+
+7
+
+831.20
+d.
+
+Invalidenversicherung
+
+der IV-Stelle die Auskünfte nicht erteilt, welche diese zur Erfüllung ihrer
+gesetzlichen Aufgabe benötigt.
+
+3 Beim Entscheid über die Kürzung oder Verweigerung von Leistungen sind alle
+
+Umstände des einzelnen Falles, insbesondere das Ausmass des Verschuldens und die
+wirtschaftliche Lage der versicherten Person, zu berücksichtigen.
+4 In Abweichung von Artikel 21 Absatz 1 ATSG werden Taggelder und Hilflosen-
+
+entschädigungen weder verweigert noch gekürzt.
+Art. 7c51
+
+Mitwirkung des Arbeitgebers
+
+Der Arbeitgeber arbeitet aktiv mit der IV-Stelle zusammen. Er wirkt bei der Herbeiführung einer angemessenen Lösung im Rahmen des Zumutbaren mit.
+
+B.52 Massnahmen der Frühintervention
+Art. 7d
+1 Mit Hilfe der Massnahmen der Frühintervention soll der bisherige Arbeitsplatz von
+
+arbeitsunfähigen (Art. 6 ATSG53) Versicherten erhalten bleiben oder sollen die
+Versicherten an einem neuen Arbeitsplatz innerhalb oder ausserhalb des bisherigen
+Betriebes eingegliedert werden.
+2 Die IV-Stellen können folgende Massnahmen anordnen:
+
+a.
+
+Anpassungen des Arbeitsplatzes;
+
+b.
+
+Ausbildungskurse;
+
+c.
+
+Arbeitsvermittlung;
+
+d.
+
+Berufsberatung;
+
+e.
+
+sozialberufliche Rehabilitation;
+
+f.
+
+Beschäftigungsmassnahmen.
+
+3 Auf Massnahmen der Frühintervention besteht kein Rechtsanspruch.
+4 Der Bundesrat kann den Massnahmenkatalog erweitern. Er regelt die Dauer der
+
+Frühinterventionsphase und bestimmt die Höchstgrenze des Betrages, der pro versicherte Person für Frühinterventionsmassnahmen eingesetzt werden darf.
+
+51
+52
+53
+
+8
+
+Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
 SR 830.1
 
 831.20
 
 IVG
 
-B. Die Eingliederung
-I. Der Anspruch35
-Art. 836
+C.54 Eingliederungsmassnahmen und Taggelder
+I. Der Anspruch
+Art. 855
 
 Grundsatz
 
-1 Invalide oder von einer Invalidität (Art. 8 ATSG37) unmittelbar bedrohte Ver-
+1 Invalide oder von einer Invalidität (Art. 8 ATSG56) bedrohte Versicherte haben
 
-sicherte haben Anspruch auf Eingliederungsmassnahmen, soweit diese notwendig
-und geeignet sind, die Erwerbsfähigkeit oder die Fähigkeit, sich im Aufgabenbereich
-zu betätigen, wieder herzustellen, zu erhalten oder zu verbessern; der Anspruch auf
-Eingliederungsmassnahmen besteht unabhängig von der Ausübung einer Erwerbstätigkeit vor Eintritt der Invalidität. Dabei ist die gesamte noch zu erwartende
-Arbeitsdauer zu berücksichtigen.38
-2 Nach Massgabe der Artikel 13, 19 und 21 besteht der Anspruch auf Leistungen
+Anspruch auf Eingliederungsmassnahmen, soweit:
+a.
 
-unabhängig von der Möglichkeit einer Eingliederung ins Erwerbsleben oder in den
-Aufgabenbereich.39
+diese notwendig und geeignet sind, die Erwerbsfähigkeit oder die Fähigkeit,
+sich im Aufgabenbereich zu betätigen, wieder herzustellen, zu erhalten oder
+zu verbessern; und
+
+b.
+
+die Voraussetzungen für den Anspruch auf die einzelnen Massnahmen
+erfüllt sind.57
+
+1bis Der Anspruch auf Eingliederungsmassnahmen besteht unabhängig von der
+Ausübung einer Erwerbstätigkeit vor Eintritt der Invalidität. Bei der Festlegung der
+Massnahmen ist die gesamte noch zu erwartende Dauer des Erwerbslebens zu
+berücksichtigen.58
+2 Nach Massgabe der Artikel 13 und 21 besteht der Anspruch auf Leistungen unab-
+
+hängig von der Möglichkeit einer Eingliederung ins Erwerbsleben oder in den Aufgabenbereich.59
 2bis Nach Massgabe von Artikel 16 Absatz 2 Buchstabe c besteht der Anspruch auf
 Leistungen unabhängig davon, ob die Eingliederungsmassnahmen notwendig sind
 oder nicht, um die Erwerbsfähigkeit oder die Fähigkeit, sich im Aufgabenbereich zu
-betätigen, zu erhalten oder zu verbessern.40
+betätigen, zu erhalten oder zu verbessern.60
 3 Die Eingliederungsmassnahmen bestehen in:
 
 a.
 
 medizinischen Massnahmen;
 
-b.
+abis.61Integrationsmassnahmen zur Vorbereitung auf die berufliche Eingliederung;
+b.62 Massnahmen beruflicher Art (Berufsberatung, erstmalige berufliche Ausbildung, Umschulung, Arbeitsvermittlung, Kapitalhilfe);
+54
+55
+56
+57
+58
+59
 
-Massnahmen beruflicher Art (Berufsberatung, erstmalige berufliche Ausbildung, Umschulung, Arbeitsvermittlung);
+60
+61
+62
 
-c.41 Massnahmen für die besondere Schulung;
+Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Jan. 1968
+(AS 1968 29 42; BBl 1967 I 653).
+SR 830.1
+Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+Fassung gemäss Ziff. II 25 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+Eingefügt durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
+1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
+Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+
+9
+
+831.20
+
+Invalidenversicherung
+
+c.
+
+…63
+
 d.
 
 der Abgabe von Hilfsmitteln;
 
 e.
 
-der Ausrichtung von Taggeldern.
+...64
 
-4 Die Eingliederungsmassnahmen nach Absatz 3 Buchstaben a–d sind Sachleistun-
+4 ...65
 
-gen im Sinne von Artikel 14 ATSG.42
+Art. 966
 
-35
-36
-37
-38
-39
-40
-41
-42
-
-Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Jan. 1968
-(AS 1968 29 42; BBl 1967 I 653).
-Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Jan. 1968
-(AS 1968 29 42; BBl 1967 I 653).
-SR 830.1
-Fassung gemäss Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
-1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
-Fassung gemäss Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
-1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
-Eingefügt durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
-1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
-Fassung gemäss Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
-1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
-Eingefügt durch Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
-Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
-
-5
-
-831.20
-
-Invalidenversicherung
-
-Art. 943
-
-Besondere Voraussetzungen
+Versicherungsmässige Voraussetzungen67
 
 1 Die Eingliederungsmassnahmen werden in der Schweiz, ausnahmsweise auch im
 
 Ausland, gewährt.
-2 ...44
+1bis Der Anspruch auf Eingliederungsmassnahmen entsteht frühestens mit der Unter-
+
+stellung unter die obligatorische oder die freiwillige Versicherung und endet spätestens mit dem Ende der Versicherung.68
+2 Personen, die der Versicherung nicht oder nicht mehr unterstellt sind, haben höchs-
+
+tens bis zum 20. Altersjahr Anspruch auf Eingliederungsmassnahmen, sofern mindestens ein Elternteil:
+a.
+
+freiwillig versichert ist; oder
+
+b.
+
+während einer Erwerbstätigkeit im Ausland obligatorisch versichert ist:
+1. nach Artikel 1a Absatz 1 Buchstabe c AHVG69,
+2. nach Artikel 1a Absatz 3 Buchstabe a AHVG, oder
+3. auf Grund einer zwischenstaatlichen Vereinbarung.70
+
 3 Ausländische
 
 Staatsangehörige mit Wohnsitz und gewöhnlichem Aufenthalt
-(Art. 13 ATSG45) in der Schweiz, die das 20. Altersjahr noch nicht vollendet haben,
+(Art. 13 ATSG71) in der Schweiz, die das 20. Altersjahr noch nicht vollendet haben,
 haben Anspruch auf Eingliederungsmassnahmen, wenn sie selbst die Voraussetzungen nach Artikel 6 Absatz 2 erfüllen oder wenn:
+
+63
+
+64
+65
+
+66
+67
+68
+69
+70
+
+71
+
+10
+
+Aufgehoben durch Ziff. II 25 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), mit Wirkung
+seit 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+Aufgehoben durch Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), mit Wirkung seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+Eingefügt durch Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts (SR 830.1). Aufgehoben durch Ziff. I des BG vom 6. Okt. 2006
+(5. IV-Revision), mit Wirkung seit 1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Jan. 1968
+(AS 1968 29 42; BBl 1967 I 653).
+Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+SR 831.10
+Aufgehoben durch Anhang Ziff. 1 des BG vom 23. Juni 2000 (AS 2000 2677;
+BBl 1999 4983). Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision),
+in Kraft seit 1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+SR 830.1
+
+IVG
+
+831.20
+
 a.
 
 ihr Vater oder ihre Mutter, falls sie ausländische Staatsangehörige sind, bei
@@ -370,50 +749,27 @@ sie selbst in der Schweiz invalid geboren sind oder sich bei Eintritt der Invali
 Schweiz aufgehalten haben. Den in der Schweiz invalid geborenen Kindern
 gleichgestellt sind Kinder mit Wohnsitz und gewöhnlichem Aufenthalt in
 der Schweiz, die im Ausland invalid geboren sind und deren Mutter sich dort
-unmittelbar vor der Geburt während höchstens zwei Monaten aufgehalten hat.
-Der Bundesrat regelt, in welchem Umfang die Invalidenversicherung die Kosten zu übernehmen hat, die sich im Ausland wegen der Invalidität ergeben.46
+unmittelbar vor der Geburt während höchstens zwei Monaten aufgehalten
+hat. Der Bundesrat regelt, in welchem Umfang die Invalidenversicherung die
+Kosten zu übernehmen hat, die sich im Ausland wegen der Invalidität ergeben.72
 
-Art. 10
+Art. 1073
 
-Entstehen und Erlöschen des Anspruchs47
+Beginn und Ende des Anspruchs
 
-1 Der Anspruch auf Eingliederungsmassnahmen entsteht, sobald solche im Hinblick
+1 Der Anspruch auf Integrationsmassnahmen zur Vorbereitung auf die berufliche
 
-auf Alter und Gesundheitszustand des Versicherten angezeigt sind. Er erlischt spätestens am Ende des Monats, in welchem eine versicherte Person vom Rentenvorbezug gemäss Artikel 40 Absatz 1 AHVG48 Gebrauch gemacht hat oder in welchem
-sie das Rentenalter erreicht.49
-2 ...50
+Eingliederung sowie auf Massnahmen beruflicher Art entsteht frühestens im Zeitpunkt der Geltendmachung des Leistungsanspruchs nach Artikel 29 Absatz 1
+ATSG74.
+2 Der Anspruch auf die übrigen Eingliederungsmassnahmen entsteht, sobald solche
 
-43
-44
-45
-46
-47
-48
-49
-50
+im Hinblick auf Alter und Gesundheitszustand der versicherten Person angezeigt
+sind.
+3 Der Anspruch erlischt spätestens am Ende des Monats, in welchem die versicherte
 
-6
-
-Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Jan. 1968
-(AS 1968 29 42; BBl 1967 I 653).
-Aufgehoben durch Anhang Ziff. 1 des BG vom 23 Juni 2000 (AS 2000 2677;
-BBl 1999 4983).
-SR 830.1
-Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3453 3471; BBl 2002 803).
-Fassung gemäss Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
-1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
-SR 831.10
-Fassung gemäss Anhang Ziff. 3 des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft
-seit 1. Jan. 1997 (AS 1996 2466 2488; BBl 1990 II 1).
-Aufgehoben durch Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts (SR 830.1).
-
-831.20
-
-IVG
-
-Art. 1151
+Person vom Rentenvorbezug nach Artikel 40 Absatz 1 AHVG75 Gebrauch macht
+oder in welchem sie das Rentenalter erreicht.
+Art. 1176
 
 Eingliederungsrisiko
 
@@ -421,74 +777,121 @@ Der Versicherte hat Anspruch auf Vergütung der Behandlungskosten, wenn er im
 Verlaufe von Eingliederungsmassnahmen krank wird oder einen Unfall erleidet. Der
 Bundesrat regelt die Voraussetzungen und den Umfang des Anspruchs.
 
+72
+73
+74
+75
+76
+
+Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3453 3471; BBl 2002 803).
+Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+SR 830.1
+SR 831.10
+Fassung gemäss Ziff. II 1 des BG vom 24. Juni 1977 (9. AHV-Revision), in Kraft seit
+1. Jan. 1979 (AS 1978 391 419; BBl 1976 III 1). Siehe auch Bst. e der SchlB Änd. vom
+24. Juni 1977 am Schluss dieses BG.
+
+11
+
+831.20
+
+Invalidenversicherung
+
+Art. 11a77
+
+Entschädigung für Betreuungskosten
+
+1 Nicht erwerbstätige Versicherte, die an Eingliederungsmassnahmen teilnehmen und
+
+die mit Kindern unter 16 Jahren oder mit Familienangehörigen im gemeinsamen
+Haushalt leben, haben Anspruch auf eine Entschädigung für Betreuungskosten, wenn:
+a.
+
+sie nachweisen, dass die Eingliederungsmassnahmen zusätzliche Kosten für
+die Betreuung verursachen; und
+
+b.
+
+die Eingliederungsmassnahmen mindestens zwei aufeinander folgende Tage
+dauern.
+
+2 Der Anspruch auf eine Entschädigung gilt für die Betreuung:
+
+a.
+
+der eigenen Kinder;
+
+b.
+
+der Pflegekinder, die sie unentgeltlich zu dauernder Pflege und Erziehung zu
+sich genommen haben;
+
+c.
+
+der Familienangehörigen, für die ihnen ein Anspruch auf Anrechnung einer
+Betreuungsgutschrift nach Artikel 29septies AHVG78 zusteht.
+
+3 Der Bundesrat setzt den Höchstbetrag der Entschädigung fest.
+
 II. Die medizinischen Massnahmen
 Art. 12
 
 Anspruch im Allgemeinen
 
-1 Versicherte
+1 Versicherte haben bis zum vollendeten 20. Altersjahr Anspruch auf medizinische
 
-haben Anspruch auf medizinische Massnahmen, die nicht auf die
-Behandlung des Leidens an sich, sondern unmittelbar auf die Eingliederung ins
-Erwerbsleben oder in den Aufgabenbereich gerichtet und geeignet sind, die
-Erwerbsfähigkeit oder die Fähigkeit, sich im Aufgabenbereich zu betätigen, dauernd
-und wesentlich zu verbessern oder vor wesentlicher Beeinträchtigung zu bewahren.52
-
+Massnahmen, die nicht auf die Behandlung des Leidens an sich, sondern unmittelbar
+auf die Eingliederung ins Erwerbsleben oder in den Aufgabenbereich gerichtet und
+geeignet sind, die Erwerbsfähigkeit oder die Fähigkeit, sich im Aufgabenbereich zu
+betätigen, dauernd und wesentlich zu verbessern oder vor wesentlicher Beeinträchtigung zu bewahren.79
 2 Der Bundesrat ist befugt, die Massnahmen gemäss Absatz 1 von jenen, die auf die
 
 Behandlung des Leidens an sich gerichtet sind, abzugrenzen. Er kann zu diesem
 Zweck insbesondere die von der Versicherung zu gewährenden Massnahmen nach
-Art und Umfang näher umschreiben und Beginn und Dauer des Anspruchs regeln.53
-Art. 1354
+Art und Umfang näher umschreiben und Beginn und Dauer des Anspruchs regeln.80
+
+77
+78
+79
+80
+
+12
+
+Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+SR 831.10
+Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Jan. 1968
+(AS 1968 29 42; BBl 1967 I 653).
+
+831.20
+
+IVG
+
+Art. 1381
 
 Anspruch bei Geburtsgebrechen
 
 1 Versicherte
 
 haben bis zum vollendeten 20. Altersjahr Anspruch auf die zur
-Behandlung von Geburtsgebrechen (Art. 3 Abs. 2 ATSG55) notwendigen medizinischen Massnahmen.56
+Behandlung von Geburtsgebrechen (Art. 3 Abs. 2 ATSG82) notwendigen medizinischen Massnahmen.83
 
 2 Der Bundesrat bezeichnet die Gebrechen, für welche diese Massnahmen gewährt
 
 werden. Er kann die Leistung ausschliessen, wenn das Gebrechen von geringfügiger
 Bedeutung ist.
-
-51
-
-52
-53
-54
-55
-56
-
-Fassung gemäss Ziff. II 1 des BG vom 24. Juni 1977 (9. AHV-Revision), in Kraft seit
-1. Jan. 1979 (AS 1978 391 419; BBl 1976 III 1). Siehe auch Bst. e der SchlB Änd. vom
-24. Juni 1977 am Schluss dieses BG.
-Fassung gemäss Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
-1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
-Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Jan. 1968
-(AS 1968 29 42; BBl 1967 I 653).
-Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Jan. 1968
-(AS 1968 29 42; BBl 1967 I 653).
-SR 830.1
-Fassung gemäss Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
-Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
-
-7
-
-831.20
 Art. 14
-
-Invalidenversicherung
 
 Umfang der Massnahmen
 
 1 Die medizinischen Massnahmen umfassen:
 
-a.
-
-die Behandlung, die vom Arzt selbst oder auf seine Anordnung durch medizinische Hilfspersonen in Anstalts- oder Hauspflege vorgenommen wird;
-
+a.84 die Behandlung, die vom Arzt selbst oder auf seine Anordnung durch medizinische Hilfspersonen in Anstalts- oder Hauspflege vorgenommen wird, mit
+Ausnahme von logopädischen und psychomotorischen Therapien;
 b.
 
 die Abgabe der vom Arzt verordneten Arzneien.
@@ -497,12 +900,73 @@ die Abgabe der vom Arzt verordneten Arzneien.
 
 sicherte überdies Anspruch auf Unterkunft und Verpflegung in der allgemeinen
 Abteilung. Begibt sich der Versicherte in eine andere Abteilung, obwohl die Massnahme in der allgemeinen Abteilung durchgeführt werden könnte, so hat er
-Anspruch auf Ersatz der Kosten, die der Versicherung bei Behandlung in der allgemeinen Abteilung entstanden wären.57
+Anspruch auf Ersatz der Kosten, die der Versicherung bei Behandlung in der allgemeinen Abteilung entstanden wären.85
 3 Beim Entscheid über die Gewährung von ärztlicher Behandlung in Anstalts- oder
 
 Hauspflege ist auf den Vorschlag des behandelnden Arztes oder der behandelnden
 Ärztin und auf die persönlichen Verhältnisse der Versicherten in angemessener
-Weise Rücksicht zu nehmen.58
+Weise Rücksicht zu nehmen.86
+
+81
+82
+83
+84
+
+85
+86
+
+Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Jan. 1968
+(AS 1968 29 42; BBl 1967 I 653).
+SR 830.1
+Fassung gemäss Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+Fassung gemäss Ziff. II 25 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Jan. 1968
+(AS 1968 29 42; BBl 1967 I 653).
+Fassung gemäss Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
+1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
+
+13
+
+831.20
+
+Invalidenversicherung
+
+IIbis.87 Die Integrationsmassnahmen zur Vorbereitung
+auf die berufliche Eingliederung
+Art. 14a
+1 Versicherte, die seit mindestens sechs Monaten zu mindestens 50 Prozent arbeits-
+
+unfähig (Art. 6 ATSG88) sind, haben Anspruch auf Integrationsmassnahmen zur
+Vorbereitung auf die berufliche Eingliederung (Integrationsmassnahmen), sofern
+dadurch die Voraussetzungen für die Durchführung von Massnahmen beruflicher
+Art geschaffen werden können.
+2 Als
+
+Integrationsmassnahmen gelten gezielte, auf die berufliche Eingliederung
+gerichtete:
+a.
+
+Massnahmen zur sozialberuflichen Rehabilitation;
+
+b.
+
+Beschäftigungsmassnahmen.
+
+3 Integrationsmassnahmen
+
+können mehrmals zugesprochen werden, dürfen aber
+gesamthaft die Dauer von einem Jahr nicht übersteigen. Sie können in Ausnahmefällen um höchstens ein Jahr verlängert werden.
+
+4 Die IV-Stelle begleitet die Versicherten während der Dauer der Integrationsmass-
+
+nahmen und überwacht den Erfolg der Massnahmen.
+5 Die Massnahmen, welche im Betrieb erfolgen, werden in enger Zusammenarbeit mit
+
+dem Arbeitgeber getroffen und umgesetzt. Bleibt der oder die Angestellte weiterhin
+im Betrieb beschäftigt, so kann die Versicherung dem Arbeitgeber einen Beitrag
+leisten. Der Bundesrat legt Betrag, Befristung und Auszahlungsbedingungen fest.
 
 III. Die Massnahmen beruflicher Art
 Art. 15
@@ -521,67 +985,81 @@ Kosten entstehen, haben Anspruch auf Ersatz dieser Kosten, sofern die Ausbildung
 den Fähigkeiten des Versicherten entspricht.
 2 Der erstmaligen beruflichen Ausbildung sind gleichgestellt:
 
-57
-58
-
-8
-
 a.
+
+87
+88
+
+14
 
 die Vorbereitung auf eine Hilfsarbeit oder auf eine Tätigkeit in einer
 geschützten Werkstätte;
+Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+SR 830.1
+
+IVG
+
+831.20
 
 b.
 
 die berufliche Neuausbildung invalider Versicherter, die nach dem Eintritt
 der Invalidität eine ungeeignete und auf die Dauer unzumutbare Erwerbstätigkeit aufgenommen haben;
 
-Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Jan. 1968
-(AS 1968 29 42; BBl 1967 I 653).
-Fassung gemäss Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
-1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
-
-831.20
-
-IVG
-
-c.59 die berufliche Weiterausbildung im bisherigen oder in einem anderen
+c.89 die berufliche Weiterausbildung im bisherigen oder in einem anderen
 Berufsfeld, sofern sie geeignet und angemessen ist und dadurch die Erwerbsfähigkeit voraussichtlich erhalten oder verbessert werden kann. Ausgenommen sind Weiterausbildungen, die von Institutionen oder Organisationen
-nach den Artikeln 73 und 74 angeboten werden. In begründeten, vom Bundesamt für Sozialversicherungen60 (Bundesamt) umschriebenen Fällen kann
-von dieser Ausnahme abgewichen werden.61
+nach den Artikeln 73 und 74 angeboten werden. In begründeten, vom Bundesamt für Sozialversicherungen90 (Bundesamt) umschriebenen Fällen kann
+von dieser Ausnahme abgewichen werden.91
 Art. 17
 
 Umschulung
 
 1 Der Versicherte hat Anspruch auf Umschulung auf eine neue Erwerbstätigkeit,
 
-wenn die Umschulung infolge Invalidität notwendig ist und dadurch die Erwerbsfähigkeit voraussichtlich erhalten oder verbessert werden kann.62
+wenn die Umschulung infolge Invalidität notwendig ist und dadurch die Erwerbsfähigkeit voraussichtlich erhalten oder verbessert werden kann.92
 2 Der Umschulung auf eine neue Erwerbstätigkeit ist die Wiedereinschulung in den
 
 bisherigen Beruf gleichgestellt.
-Art. 1863
+Art. 1893
 
-Arbeitsvermittlung; Kapitalhilfe
+Arbeitsvermittlung
 
-1 Eingliederungsfähige invalide Versicherte haben Anspruch auf aktive Unterstüt-
+1 Arbeitsunfähige
 
-zung bei der Suche eines geeigneten Arbeitsplatzes sowie auf begleitende Beratung
-im Hinblick auf die Aufrechterhaltung eines bestehenden Arbeitsplatzes.64 An die
-mit der Aufnahme einer unselbständigen Erwerbstätigkeit verbundenen Kosten für
-Berufskleider und persönliche Werkzeuge sowie an die durch die Invalidität bedingten Umzugskosten können Beiträge gewährt werden.
-2 Einem eingliederungsfähigen invaliden Versicherten kann eine Kapitalhilfe zur
+(Art. 6 ATSG94) Versicherte, welche eingliederungsfähig sind,
+haben Anspruch auf:
+a.
 
-Aufnahme oder zum Ausbau einer Tätigkeit als Selbständigerwerbender sowie zur
-Finanzierung von invaliditätsbedingten betrieblichen Umstellungen gewährt werden.
-Der Bundesrat setzt die weiteren Bedingungen fest und umschreibt die Formen der
-Kapitalhilfe.
+aktive Unterstützung bei der Suche eines geeigneten Arbeitsplatzes;
 
-59
-60
-61
-62
-63
-64
+b.
+
+begleitende Beratung im Hinblick auf die Aufrechterhaltung ihres Arbeitsplatzes.
+
+2 Die IV-Stelle veranlasst diese Massnahmen unverzüglich, sobald eine summari-
+
+sche Prüfung ergibt, dass die Voraussetzungen dafür erfüllt sind.
+3 Die Versicherung kann eine Entschädigung für Beitragserhöhungen der obligatori-
+
+schen beruflichen Vorsorge und der Krankentaggeldversicherung ausrichten, wenn:
+
+89
+90
+91
+92
+93
+94
+
+a.
+
+die versicherte Person nach erfolgter Arbeitsvermittlung innert zwei Jahren
+wegen der vorbestehenden Erkrankung erneut arbeitsunfähig wird;
+
+b.
+
+das Arbeitsverhältnis im Zeitpunkt der erneuten Arbeitsunfähigkeit länger
+als drei Monate gedauert hat; und
 
 Fassung gemäss Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
 1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
@@ -591,87 +1069,75 @@ Eingefügt durch Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Jan. 1968
 (AS 1968 29 42; BBl 1967 I 653).
 Fassung gemäss Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
 1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
-Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Jan. 1968
-(AS 1968 29 42; BBl 1967 I 653).
-Fassung gemäss Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
-1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
+Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+SR 830.1
 
-9
+15
 
 831.20
+c.
 
 Invalidenversicherung
 
-IV. Die Massnahmen für besondere Schulung65
-Art. 19
+die Arbeitsunfähigkeit die Beitragserhöhungen verursacht.
 
-...66
+4 Der Bundesrat legt die Höhe der Entschädigung fest und kann weitere Vorausset-
 
-1 An die Sonderschulung bildungsfähiger Versicherter, die das 20. Altersjahr noch
+zungen für deren Ausrichtung bezeichnen.
+Art. 18a95
 
-nicht vollendet haben und denen infolge Invalidität der Besuch der Volksschule
-nicht möglich oder nicht zumutbar ist, werden Beiträge gewährt.67 Zur Sonderschulung gehört die eigentliche Schulausbildung sowie, falls ein Unterricht in den Elementarfächern nicht oder nur beschränkt möglich ist, die Förderung in manuellen
-Belangen, in den Verrichtungen des täglichen Lebens und der Fähigkeit des Kontaktes mit der Umwelt.68
-2 Die Beiträge umfassen:
+Einarbeitungszuschuss
 
-a.69 ein Schulgeld, bei dessen Festsetzung eine Beteiligung der Kantone und
-Gemeinden entsprechend ihren Aufwendungen für die Schulung eines nicht
-invaliden Versicherten vor dem vollendeten 20. Altersjahr zu berücksichtigen ist;
-b.70 ein Kostgeld, wenn der Versicherte wegen der Sonderschulung nicht zu
-Hause verpflegt werden kann oder auswärts untergebracht werden muss,
-wobei einer angemessenen Kostenbeteiligung der Eltern Rechnung zu tragen
-ist;
-c.
+1 Versicherten, die im Rahmen der Arbeitsvermittlung einen Arbeitsplatz gefunden
 
-besondere Entschädigungen für zusätzlich zum Sonderschulunterricht notwendige Massnahmen pädagogisch-therapeutischer Art, wie Sprachheilbehandlung für schwer Sprachgebrechliche, Hörtraining und Ableseunterricht für Gehörgeschädigte sowie Sondergymnastik zur Förderung gestörter
-Motorik für Sinnesbehinderte und hochgradig geistig Behinderte;
+haben, kann während der erforderlichen Anlern- oder Einarbeitungszeit, längstens
+jedoch während 180 Tagen, ein Einarbeitungszuschuss entrichtet werden.
+2 Der Zuschuss entspricht höchstens der maximalen Höhe der Taggelder. Für seine
 
-d.
+Berechnung gelten die Bestimmungen über die Taggelder.
+3 Auf dem Einarbeitungszuschuss werden Beiträge an die Alters- und Hinterlasse-
 
-besondere Entschädigungen für die mit der Überwindung des Schulweges im
-Zusammenhang stehenden invaliditätsbedingten Kosten.71
+nenversicherung, die Invalidenversicherung, den Erwerbsersatz für Dienstleistende
+und bei Mutterschaft sowie an die Arbeitslosenversicherung erhoben. Die Beiträge
+sind je zur Hälfte von den Versicherten und von der Invalidenversicherung zu tragen. Die Prämien für die obligatorische Versicherung der Berufsunfälle und der
+Berufskrankheiten trägt die Invalidenversicherung. Die Prämien für die obligatorische Versicherung der Nichtberufsunfälle gehen zu Lasten des Versicherten.
+Art. 18b96
 
-3 Der Bundesrat bezeichnet im Einzelnen die gemäss Absatz 1 erforderlichen Vor-
+Kapitalhilfe
 
-aussetzungen für die Gewährung von Beiträgen und setzt deren Höhe fest. Er erlässt
-Vorschriften über die Gewährung entsprechender Beiträge an Massnahmen für
-invalide Kinder im vorschulpflichtigen Alter, insbesondere zur Vorbereitung auf die
+Eingliederungsfähigen invaliden Versicherten kann eine Kapitalhilfe zur Aufnahme
+oder zum Ausbau einer Tätigkeit als Selbständigerwerbende und zur Finanzierung
+von invaliditätsbedingten betrieblichen Umstellungen gewährt werden. Der Bundesrat setzt die weiteren Bedingungen fest und umschreibt die Formen der Kapitalhilfe.
 
-65
-66
-67
-68
-69
-70
-71
+IV. …97
+Art. 1998
 
-10
+95
+96
+97
 
-Fassung gemäss Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
-1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
-Aufgehoben durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision), mit Wirkung seit
-1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
-Fassung gemäss Ziff. II 4 des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996
-(AS 1995 1126 1131; BBl 1993 I 1169).
-Fassung gemäss Ziff. I des BG vom 9. Okt. 1970, in Kraft seit 1. Jan. 1971
-(AS 1971 54 55; BBl 1970 I 170).
-Fassung gemäss Ziff. II 4 des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996
-(AS 1995 1126 1131; BBl 1993 I 1169).
-Fassung gemäss Ziff. II 4 des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996
-(AS 1995 1126 1131; BBl 1993 I 1169).
-Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Jan. 1968
-(AS 1968 29 42; BBl 1967 I 653).
+98
+
+16
+
+Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+Aufgehoben durch Ziff. II 25 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), mit Wirkung
+seit 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+Aufgehoben durch Ziff. II 25 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), mit Wirkung
+seit 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
 
 831.20
 
 IVG
 
-Sonderschulung sowie an Massnahmen für invalide Kinder, die die Volksschule
-besuchen.72
-Art. 2073
+Art. 2099
 
 V. Die Hilfsmittel
-Art. 2174
+Art. 21100
 
 Anspruch
 
@@ -680,10 +1146,9 @@ Anspruch
 Versicherte hat im Rahmen einer vom Bundesrat aufzustellenden Liste
 Anspruch auf jene Hilfsmittel, deren er für die Ausübung der Erwerbstätigkeit oder
 der Tätigkeit im Aufgabenbereich, zur Erhaltung oder Verbesserung der Erwerbsfähigkeit, für die Schulung, die Aus- und Weiterbildung oder zum Zwecke der
-funktionellen Angewöhnung bedarf.75 Kosten für Zahnprothesen, Brillen und
+funktionellen Angewöhnung bedarf.101 Kosten für Zahnprothesen, Brillen und
 Schuheinlagen werden nur übernommen, wenn diese Hilfsmittel eine wesentliche
 Ergänzung medizinischer Eingliederungsmassnahmen bilden.
-
 2 Der Versicherte, der infolge seiner Invalidität für die Fortbewegung, für die Her-
 
 stellung des Kontaktes mit der Umwelt oder für die Selbstsorge kostspieliger Geräte
@@ -691,95 +1156,99 @@ bedarf, hat im Rahmen einer vom Bundesrat aufzustellenden Liste ohne Rücksicht
 auf die Erwerbsfähigkeit Anspruch auf solche Hilfsmittel.
 3 Die Hilfsmittel werden zu Eigentum oder leihweise in einfacher und zweckmässi-
 
-ger Ausführung abgegeben. Durch eine andere Ausführung verursachte zusätzliche
-Kosten hat der Versicherte selbst zu tragen. Ersetzt ein Hilfsmittel Gegenstände, die
-auch ohne Invalidität angeschafft werden müssen, so kann dem Versicherten eine
-Kostenbeteiligung auferlegt werden.
-4 Der Bundesrat kann nähere Vorschriften erlassen, insbesondere über die Weiter-
+ger Ausführung abgegeben oder pauschal vergütet.102 Durch eine andere Ausführung verursachte zusätzliche Kosten hat der Versicherte selbst zu tragen. Ersetzt ein
+Hilfsmittel Gegenstände, die auch ohne Invalidität angeschafft werden müssen, so
+kann dem Versicherten eine Kostenbeteiligung auferlegt werden.
+4 Der Bundesrat kann nähere Vorschriften erlassen, insbesondere über die pauschale
 
-verwendung leihweise abgegebener Hilfsmittel nach Wegfall der Anspruchsvoraussetzungen.76
-Art. 21bis 77
+Vergütung und über die Weiterverwendung leihweise abgegebener Hilfsmittel nach
+Wegfall der Anspruchsvoraussetzungen.103
+Art. 21bis 104
 
 Ersatzleistungen
 
 1 Hat der Versicherte ein Hilfsmittel, auf das er Anspruch besitzt, auf eigene Kosten
 
 angeschafft, so kann ihm die Versicherung Amortisationsbeiträge gewähren.
+2 An die Kosten von Dienstleistungen Dritter, die an Stelle eines Hilfsmittels benö-
 
-72
-73
-74
-75
-76
-77
+tigt werden, kann die Versicherung Beiträge gewähren.
 
-Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Jan. 1968
-(AS 1968 29 42; BBl 1967 I 653).
+99
+100
+101
+102
+103
+
+104
+
 Aufgehoben durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision), mit Wirkung seit
 1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
 Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Jan. 1968
 (AS 1968 29 42; BBl 1967 I 653).
 Fassung gemäss Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
 1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
-Eingefügt durch Ziff. II des BG vom 30. Juni 1972, in Kraft seit 1. Jan. 1973
-(AS 1972 2483; BBl 1971 II 1057).
+Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+Eingefügt durch Ziff. II des BG vom 30. Juni 1972 (AS 1972 2483; BBl 1971 II 1057).
+Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
 Eingefügt durch Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Jan. 1968
 (AS 1968 29 42; BBl 1967 I 653).
 
-11
+17
 
 831.20
 
 Invalidenversicherung
 
-2 An die Kosten von Dienstleistungen Dritter, die an Stelle eines Hilfsmittels benö-
-
-tigt werden, kann die Versicherung Beiträge gewähren.
-2bis Haben
-
-Versicherte für die Erwerbstätigkeit in einem Landwirtschafts- oder
+2bis Haben Versicherte für die Erwerbstätigkeit in einem Landwirtschafts- oder
 Gewerbebetrieb Anspruch auf ein kostspieliges Hilfsmittel, das von der Versicherung nicht zurückgenommen oder nur schwer wieder abgegeben werden kann, so
 kann die Versicherung an Stelle des Hilfsmittels ein selbstamortisierendes Darlehen
-ausrichten.78
+ausrichten.105
 3 Der Bundesrat setzt die Höhe der Beiträge nach den Absätzen 1 und 2 sowie der
 
-Darlehenssumme nach Absatz 2bis fest.79
+Darlehenssumme nach Absatz 2bis fest.106
 
 VI. Die Taggelder
-Art. 2280
+Art. 22107
 
 Anspruch
 
-1 Versicherte haben während der Eingliederung Anspruch auf ein Taggeld, wenn sie
+1 Versicherte
 
-an wenigstens drei aufeinander folgenden Tagen wegen der Eingliederung verhindert sind, einer Arbeit nachzugehen, oder in ihrer gewohnten Tätigkeit zu mindestens 50 Prozent arbeitsunfähig (Art. 6 ATSG81) sind. Versicherten in der erstmaligen
-beruflichen Ausbildung sowie Versicherten, die das 20. Altersjahr noch nicht vollendet haben und noch nicht erwerbstätig gewesen sind, wird ein Taggeld ausgerichtet, wenn sie eine invaliditätsbedingte Erwerbseinbusse erleiden.
+haben während der Durchführung von Eingliederungsmassnahmen
+nach Artikel 8 Absatz 3 Anspruch auf ein Taggeld, wenn sie an wenigstens drei
+aufeinander folgenden Tagen wegen der Massnahmen verhindert sind, einer Arbeit
+nachzugehen, oder in ihrer gewohnten Tätigkeit zu mindestens 50 Prozent arbeitsunfähig (Art. 6 ATSG108) sind.109
+
+1bis Versicherte in der erstmaligen beruflichen Ausbildung und Versicherte, die das
+20. Altersjahr noch nicht vollendet haben und noch nicht erwerbstätig gewesen sind,
+haben Anspruch auf ein Taggeld, wenn sie ihre Erwerbsfähigkeit ganz oder teilweise
+einbüssen.110
 2 Das
 
 Taggeld besteht aus einer Grundentschädigung, auf die alle Versicherten
 Anspruch haben, und einem Kindergeld für Versicherte mit Kindern.
 
-3 Anspruch auf ein Kindergeld besteht für jedes eigene Kind, welches das 18. Alters-
+3 Anspruch
 
-jahr noch nicht vollendet hat. Für Kinder, die noch in Ausbildung sind, dauert der
-Anspruch bis zu deren Abschluss, längstens aber bis zum vollendeten 25. Altersjahr.
-Den eigenen Kindern gleichgestellt sind die Pflegekinder, welche unentgeltlich zu
-dauernder Pflege und Erziehung aufgenommen wurden.
-4 Das Taggeld wird frühestens ab dem ersten Tag des Monats gewährt, welcher der
-Vollendung des 18. Altersjahres folgt. Der Anspruch erlischt spätestens am Ende des
-Monats, in welchem vom Rentenvorbezug nach Artikel 40 Absatz 1 AHVG82
-Gebrauch gemacht oder in welchem das Rentenalter erreicht wird.
-5 Für Massnahmen nach Artikel 16 Absatz 2 Buchstabe c besteht kein Anspruch auf
+auf ein Kindergeld besteht für jedes eigene Kind, welches das
+18. Altersjahr noch nicht vollendet hat. Für Kinder, die noch in Ausbildung sind,
+dauert der Anspruch bis zum Abschluss der Ausbildung, längstens aber bis zum
+vollendeten 25. Altersjahr. Pflegekinder, die unentgeltlich zu dauernder Pflege und
+Erziehung aufgenommen wurden, sind den eigenen Kindern gleichgestellt. Der
+Anspruch auf ein Kindergeld besteht nicht für Kinder, für die gleichzeitig gesetzliche Kinder- und Ausbildungszulagen ausgerichtet werden.111
 
-ein Taggeld.
+105
+106
+107
+108
+109
+110
+111
 
-78
-79
-80
-81
-82
-
-12
+18
 
 Eingefügt durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
 1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
@@ -788,98 +1257,154 @@ Fassung gemäss Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft sei
 Fassung gemäss Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
 1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
 SR 830.1
-SR 831.10
+Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
 
 831.20
 
 IVG
 
+4 Das Taggeld wird frühestens ab dem ersten Tag des Monats gewährt, welcher der
+Vollendung des 18. Altersjahres folgt. Der Anspruch erlischt spätestens am Ende des
+Monats, in welchem vom Rentenvorbezug nach Artikel 40 Absatz 1 AHVG112
+Gebrauch gemacht oder in welchem das Rentenalter erreicht wird.
+5 Für Massnahmen nach Artikel 16 Absatz 2 Buchstabe c besteht kein Anspruch auf
+
+ein Taggeld.
+5bis Bezieht eine versicherte Person eine Rente der Invalidenversicherung, so wird
+
+ihr diese während der Durchführung von Integrationsmassnahmen nach Artikel 14a
+anstelle eines Taggeldes weiter ausgerichtet.113
 6 Der
 
 Bundesrat bestimmt, unter welchen Voraussetzungen Taggelder für nicht
-zusammenhängende Tage, für Untersuchungs-, Warte- und Anlernzeiten sowie für
-Unterbrüche von Eingliederungsmassnahmen infolge Krankheit, Unfall und Mutterschaft ausgerichtet werden.
-Art. 2383
+aufeinander folgende Tage, für Abklärungs- und Wartezeiten sowie für Unterbrüche
+von Eingliederungsmassnahmen infolge Krankheit, Unfall oder Mutterschaft ausgerichtet werden.114
+
+Art. 23115
 
 Grundentschädigung
 
-1 Die Grundentschädigung beträgt 80 Prozent des Erwerbseinkommens, das durch
+1 Die
 
-die zuletzt ohne gesundheitliche Einschränkung ausgeübte Tätigkeit erzielt wurde.
-Sie beträgt jedoch nicht weniger als 30 Prozent und nicht mehr als 80 Prozent des
-Höchstbetrages des Taggeldes nach Artikel 24 Absatz 1.
-2 Die Grundentschädigung für Versicherte, die vor der Eingliederung nicht erwerbstätig waren, beträgt 30 Prozent des Höchstbetrages des Taggeldes nach Artikel 24
-Absatz 1.
+Grundentschädigung beträgt 80 Prozent des letzten ohne gesundheitliche
+Einschränkung erzielten Erwerbseinkommens, jedoch nicht mehr als 80 Prozent des
+Höchstbetrages des Taggeldes nach Artikel 24 Absatz 1.116
+
+2 Sie beträgt 30 Prozent des Höchstbetrages des Taggeldes nach Artikel 24 Absatz 1
+
+für Versicherte, die das 20. Altersjahr vollendet haben und ohne Invalidität nach
+abgeschlossener Ausbildung eine Erwerbstätigkeit aufgenommen hätten.117
+2bis Sie beträgt höchstens 30 Prozent des Höchstbetrages des Taggeldes nach Artikel 24 Absatz 1 für Versicherte in der erstmaligen beruflichen Ausbildung und für
+Versicherte, die das 20. Altersjahr noch nicht vollendet haben und noch nicht
+erwerbstätig gewesen sind. Der Bundesrat setzt die Höhe der Grundentschädigung
+fest.118
 3 Grundlage für die Ermittlung des Erwerbseinkommens nach Absatz 1 bildet das
 
-durchschnittliche Einkommen, von dem Beiträge nach dem AHVG84 erhoben werden (massgebendes Erwerbseinkommen).
-Art. 23bis 85
+durchschnittliche Einkommen, von dem Beiträge nach dem AHVG119 erhoben
+werden (massgebendes Erwerbseinkommen).
+
+112
+113
+114
+115
+116
+117
+118
+119
+
+SR 831.10
+Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+Fassung gemäss Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
+1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
+Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+SR 831.10
+
+19
+
+831.20
+Art. 23bis 120
+
+Invalidenversicherung
 
 Kindergeld
 
-Das Kindergeld beträgt für jedes Kind 6 Prozent des Höchstbetrages des Taggeldes
+Das Kindergeld beträgt für jedes Kind 2 Prozent des Höchstbetrages des Taggeldes
 nach Artikel 24 Absatz 1.
-Art. 23ter─23sexies 86
-Art. 2487
+Art. 23ter─23sexies 121
+Art. 24122
 
 Höhe des Taggeldes
 
 1 Der Höchstbetrag des Taggeldes entspricht dem Höchstbetrag des versicherten
 
-Tagesverdienstes nach dem Bundesgesetz vom 20. März 198188 über die Unfallversicherung.
-2 Das Taggeld wird gekürzt, soweit es das massgebende Erwerbseinkommen über-
+Tagesverdienstes nach dem Bundesgesetz vom 20. März 1981123 über die Unfallversicherung.
+2 Das Taggeld wird gekürzt, soweit es das massgebende Erwerbseinkommen ein-
 
-steigt, jedoch nur bis auf 35 Prozent des Höchstbetrages nach Absatz 1.
-
-83
-84
-85
-
-86
-
-87
-88
-
-Fassung gemäss Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
-1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
-SR 831.10
-Eingefügt durch Ziff. II des BG vom 18. Dez. 1998 (AS 1999 1571; BBl 1998 3418).
-Fassung gemäss Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
-1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
-Eingefügt durch Ziff. II des BG vom 18. Dez. 1998 (AS 1999 1571; BBl 1998 3418).
-Aufgehoben durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision), mit Wirkung seit
-1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
-Fassung gemäss Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
-1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
-SR 832.20
-
-13
-
-831.20
-
-Invalidenversicherung
-
-3 Versicherte in der erstmaligen beruflichen Ausbildung sowie Versicherte, die das
-
-20. Altersjahr noch nicht vollendet haben und noch nicht erwerbstätig gewesen sind,
-erhalten höchstens 30 Prozent des Höchstbetrages nach Absatz 1. Der Bundesrat
-setzt die Höhe des Taggeldes fest.
+schliesslich der gesetzlichen Kinder- und Ausbildungszulagen übersteigt.124
+3 ...125
 4 Bestand bis zur Eingliederung Anspruch auf ein Taggeld nach dem Bundesgesetz
 
 vom 20. März 1981 über die Unfallversicherung, so entspricht das Taggeld mindestens dem bisher bezogenen Taggeld der Unfallversicherung.
 5 Der Bundesrat regelt die Anrechnung eines allfälligen Erwerbseinkommens und
 
 kann für bestimmte Verhältnisse Kürzungen vorsehen. Das Bundesamt stellt verbindliche Tabellen für die Ermittlung der Taggelder mit aufgerundeten Beträgen auf.
-Art. 24bis89
+Art. 24bis 126
 
 Abzug bei Unterkunft und Verpflegung auf Kosten
 der Invalidenversicherung
 
 Kommt die Invalidenversicherung vollständig für die Kosten von Unterkunft und
 Verpflegung auf, so wird vom Taggeld ein Abzug gemacht. Der Bundesrat setzt die
-Höhe des Abzuges fest.
-Art. 24ter─24quinquies 90
-Art. 2591
+Höhe des Abzuges fest. Hierbei unterscheidet er, ob die versicherte Person unterstützungspflichtig ist oder nicht.
+
+120
+
+121
+
+122
+123
+124
+125
+126
+
+20
+
+Eingefügt durch Ziff. II des BG vom 18. Dez. 1998 (AS 1999 1571; BBl 1998 3418).
+Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+Eingefügt durch Ziff. II des BG vom 18. Dez. 1998 (AS 1999 1571; BBl 1998 3418).
+Aufgehoben durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision), mit Wirkung seit
+1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
+Fassung gemäss Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
+1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
+SR 832.20
+Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+Aufgehoben durch Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), mit Wirkung seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+Eingefügt durch Ziff. II Abs. 3 des BG vom 3. Okt. 1975 (AS 1976 57; BBl 1975 I 1193).
+Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+
+831.20
+
+IVG
+
+Art. 24ter–24quinquies 127
+Art. 25128
 
 Beiträge an Sozialversicherungen
 
@@ -906,40 +1431,44 @@ gegebenenfalls an die Arbeitslosenversicherung.
 
 cherung zu tragen. Die Versicherung vergütet überdies den Arbeitgeberbeitrag für
 landwirtschaftliche Arbeitnehmerinnen und -nehmer nach Artikel 18 Absatz 1 des
-Bundesgesetzes vom 20. Juni 195292 über die Familienzulagen in der Landwirtschaft.
+Bundesgesetzes vom 20. Juni 1952129 über die Familienzulagen in der Landwirtschaft.
 3 Der Bundesrat kann bestimmte Personengruppen von der Beitragspflicht ausneh-
 
 men und vorsehen, dass auf Taggeldern, für welche nur kurze Zeit ein Anspruch
 besteht, keine Beiträge bezahlt werden müssen.
-89
+Art. 25bis 130
+Art. 25ter 131
 
-90
+127
 
-91
-92
+128
+129
+130
 
-14
+131
 
-Eingefügt durch Ziff. II Abs. 3 des BG vom 3. Okt. 1975 (AS 1976 57; BBl 1975 I 1193).
-Fassung gemäss Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
-1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
 Eingefügt durch Ziff. II des BG vom 18. Dez. 1998 (AS 1999 1571; BBl 1998 3418).
 Aufgehoben durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision), mit Wirkung seit
 1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
 Fassung gemäss Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
 1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
 SR 836.1
+Eingefügt durch Anhang Ziff. 4 des Unfallversicherungsgesetzes vom 20. März 1981
+(SR 832.20). Aufgehoben durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision),
+mit Wirkung seit 1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
+Eingefügt durch Ziff. I des BG vom 9. Okt. 1986 (AS 1987 447; BBl 1985 I 17).
+Aufgehoben durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision), mit Wirkung seit
+1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
+
+21
 
 831.20
 
-IVG
-
-Art. 25bis 93
-Art. 25ter 94
+Invalidenversicherung
 
 VII. Wahlrecht der Versicherten, Zusammenarbeit und Tarife,
-Schiedsgerichte95
-Art. 2696
+Schiedsgerichte132
+Art. 26133
 
 Wahl unter Ärzten, Zahnärzten und Apothekern
 
@@ -958,9 +1487,9 @@ in Absatz 1 bezeichneten Apothekern gleichgestellt.
 den Absätzen 1–3 genannten Personen die Befugnis zur ärztlichen Behandlung oder
 zur Abgabe von Arzneien nicht aus wichtigen Gründen entzogen worden ist. Einen
 solchen Entzug darf nur ein kantonales Schiedsgericht nach Artikel 27bis für eine
-von ihm festzusetzende Dauer aussprechen.97
+von ihm festzusetzende Dauer aussprechen.134
 
-Art. 26bis 98
+Art. 26bis 135
 
 Wahl unter medizinischen Hilfspersonen, Anstalten und
 Abgabestellen für Hilfsmittel
@@ -970,22 +1499,28 @@ Abgabestellen für Hilfsmittel
 Anstalten und Werkstätten, die Eingliederungsmassnahmen durchführen, sowie den
 Abgabestellen für Hilfsmittel frei, wenn sie den kantonalen Vorschriften und den
 Anforderungen der Versicherung genügen.
+2 Der Bundesrat kann nach Anhören der Kantone und der zuständigen Organisatio-
 
-93
+nen Vorschriften für die Zulassung der in Absatz 1 genannten Personen und Stellen
+erlassen.
+Art. 27
 
-94
+Zusammenarbeit und Tarife136
 
-95
-96
-97
-98
+1 Der Bundesrat ist befugt, mit der Ärzteschaft, den Berufsverbänden der Medizinal-
 
-Eingefügt durch Anhang Ziff. 4 des Unfallversicherungsgesetzes vom 20. März 1981
-(SR 832.20). Aufgehoben durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision),
-mit Wirkung seit 1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
-Eingefügt durch Ziff. I des BG vom 9. Okt. 1986 (AS 1987 447; BBl 1985 I 17).
-Aufgehoben durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision), mit Wirkung seit
-1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
+personen und der medizinischen Hilfspersonen, den Anstalten und Werkstätten, die
+Eingliederungsmassnahmen durchführen, sowie den Abgabestellen für Hilfsmittel
+Verträge zu schliessen, um die Zusammenarbeit mit den Organen der Versicherung
+zu regeln und die Tarife festzulegen.
+132
+133
+134
+135
+136
+
+22
+
 Fassung gemäss Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
 1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
 Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Jan. 1968
@@ -994,32 +1529,18 @@ Fassung gemäss Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft sei
 1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
 Eingefügt durch Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Jan. 1968
 (AS 1968 29 42; BBl 1967 I 653).
-
-15
+Fassung gemäss Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
+1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
 
 831.20
 
-Invalidenversicherung
+IVG
 
-2 Der Bundesrat kann nach Anhören der Kantone und der zuständigen Organisatio-
-
-nen Vorschriften für die Zulassung der in Absatz 1 genannten Personen und Stellen
-erlassen.
-Art. 27
-
-Zusammenarbeit und Tarife99
-
-1 Der Bundesrat ist befugt, mit der Ärzteschaft, den Berufsverbänden der Medizinal-
-
-personen und der medizinischen Hilfspersonen, den Anstalten und Werkstätten, die
-Eingliederungsmassnahmen durchführen, sowie den Abgabestellen für Hilfsmittel
-Verträge zu schliessen, um die Zusammenarbeit mit den Organen der Versicherung
-zu regeln und die Tarife festzulegen.
-2 ...100
+2 ...137
 3 Soweit kein Vertrag besteht, kann der Bundesrat die Höchstbeträge festsetzen, bis
 
 zu denen den Versicherten die Kosten der Eingliederungsmassnahmen vergütet werden.
-Art. 27bis 101
+Art. 27bis 138
 
 Kantonales Schiedsgericht
 
@@ -1046,34 +1567,48 @@ Vermittlungsinstanz unterbreitet worden ist.
 schriftlich eröffnet.
 7 Die Kantone regeln das übrige Verfahren.
 
-99
+D.139 Die Renten
+I. Der Anspruch
+Art. 28140
 
-Fassung gemäss Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
-1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
-100 Aufgehoben durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision), mit Wirkung seit
-1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
-101 Eingefügt durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
-1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
+Grundsatz
 
-16
+1 Anspruch auf eine Rente haben Versicherte, die:
+
+a.
+
+ihre Erwerbsfähigkeit oder die Fähigkeit, sich im Aufgabenbereich zu betätigen, nicht durch zumutbare Eingliederungsmassnahmen wieder herstellen,
+erhalten oder verbessern können;
+
+137
+
+Aufgehoben durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision), mit Wirkung seit
+1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
+138 Eingefügt durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
+1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
+139 Ursprünglich Bst. C.
+140 Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+
+23
 
 831.20
 
-IVG
+Invalidenversicherung
 
-C. Die Renten
-I. Der Anspruch
-Art. 28
+b.
 
-Massgebende Invalidität
+während eines Jahres ohne wesentlichen Unterbruch durchschnittlich mindestens 40 Prozent arbeitsunfähig (Art. 6 ATSG141) gewesen sind; und
 
-1 Ist ein Versicherter zu mindestens 40 Prozent invalid, so hat er Anspruch auf eine
+c.
 
-Rente. Diese wird wie folgt nach dem Grad der Invalidität abgestuft:
+nach Ablauf dieses Jahres zu mindestens 40 Prozent invalid (Art. 8 ATSG)
+sind.
+
+2 Die Rente wird nach dem Grad der Invalidität wie folgt abgestuft:
 Invaliditätsgrad
 
-Rentenanspruch in Bruchteilen
-einer ganzen Rente
+Rentenanspruch in Bruchteilen einer ganzen Rente
 
 mindestens 40 Prozent
 mindestens 50 Prozent
@@ -1083,125 +1618,85 @@ mindestens 70 Prozent
 ein Viertel
 ein Zweitel
 drei Viertel
-ganze Rente.102
+ganze Rente
 
-1bis ...103
-1ter Renten, die einem Invaliditätsgrad von weniger als 50 Prozent entsprechen, wer-
+Art. 28a142
 
-den nur an Versicherte ausgerichtet, die ihren Wohnsitz und ihren gewöhnlichen
-Aufenthalt (Art. 13 ATSG104) in der Schweiz haben.105 Diese Voraussetzung ist
-auch von Angehörigen zu erfüllen, für die eine Leistung beansprucht wird.106
-2 Für die Bemessung der Invalidität von erwerbstätigen Versicherten ist Artikel 16
+Bemessung der Invalidität
 
-ATSG anwendbar. Der Bundesrat umschreibt das zur Bemessung der Invalidität
-massgebende Erwerbseinkommen.107
-2bis Bei nicht erwerbstätigen Versicherten, welche im Aufgabenbereich tätig sind und
+1 Für die Bemessung der Invalidität von erwerbstätigen Versicherten ist Artikel 16
+
+ATSG143 anwendbar. Der Bundesrat umschreibt das zur Bemessung der Invalidität
+massgebende Erwerbseinkommen.
+2 Bei
+
+nicht erwerbstätigen Versicherten, die im Aufgabenbereich tätig sind und
 denen die Aufnahme einer Erwerbstätigkeit nicht zugemutet werden kann, wird für
-die Bemessung der Invalidität in Abweichung von Artikel 16 ATSG darauf abgestellt, in welchem Masse sie behindert sind, sich im Aufgabenbereich zu betätigen.108
-2ter Bei Versicherten, die nur zum Teil erwerbstätig sind oder die unentgeltlich im
+die Bemessung der Invalidität in Abweichung von Artikel 16 ATSG darauf abgestellt, in welchem Masse sie unfähig sind, sich im Aufgabenbereich zu betätigen.
 
-Betrieb des Ehegatten oder der Ehegattin mitarbeiten, wird für diesen Teil die Invalidität nach Artikel 16 ATSG festgelegt. Waren sie daneben auch im Aufgaben102
-103
+3 Bei Versicherten, die nur zum Teil erwerbstätig sind oder die unentgeltlich im
 
-104
-105
-106
+Betrieb des Ehegatten oder der Ehegattin mitarbeiten, wird für diesen Teil die Invalidität nach Artikel 16 ATSG festgelegt. Waren sie daneben auch im Aufgabenbereich tätig, so wird die Invalidität für diese Tätigkeit nach Absatz 2 festgelegt. In
+diesem Fall sind der Anteil der Erwerbstätigkeit oder der unentgeltlichen Mitarbeit
+im Betrieb des Ehegatten oder der Ehegattin und der Anteil der Tätigkeit im Aufgabenbereich festzulegen und der Invaliditätsgrad in beiden Bereichen zu bemessen.
+Art. 29144
 
-107
+Beginn des Anspruchs und Auszahlung der Rente
 
-108
+1 Der Rentenanspruch entsteht frühestens nach Ablauf von sechs Monaten nach
 
-Fassung gemäss Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
-1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
-Eingefügt durch Ziff. I des BG vom 9. Okt. 1986 (AS 1987 447; BBl 1985 I 17).
-Aufgehoben durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision), mit Wirkung seit
-1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
-SR 830.1
-Fassung gemäss Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
-Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
-Eingefügt durch Ziff. I des BG vom 9. Okt. 1986, in Kraft seit 1. Jan. 1988
-(AS 1987 447 455; BBl 1985 I 17). Siehe auch die SchlB dieser Änderung am Schluss
-des vorliegenden BG.
-Aufgehoben durch Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts (SR 830.1). Fassung gemäss Ziff. I des BG vom
-21. März 2003 (4. IV-Revision), in Kraft seit 1. Jan. 2004 (AS 2003 3837 3853;
-BBl 2001 3205).
-Eingefügt durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
-1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
+Geltendmachung des Leistungsanspruchs nach Artikel 29 Absatz 1 ATSG145, jedoch
+frühestens im Monat, der auf die Vollendung des 18. Altersjahres folgt.
+2 Der Anspruch entsteht nicht, solange die versicherte Person ein Taggeld nach
 
-17
-
-831.20
-
-Invalidenversicherung
-
-bereich tätig, so wird die Invalidität für diese Tätigkeit nach Absatz 2bis festgelegt.
-In diesem Falle sind der Anteil der Erwerbstätigkeit beziehungsweise der unentgeltlichen Mitarbeit im Betrieb des Ehegatten oder der Ehegattin und der Anteil der
-Tätigkeit im Aufgabenbereich festzulegen und der Invaliditätsgrad entsprechend der
-Behinderung in beiden Bereichen zu bemessen.109
-3 ...110
-
-Art. 29111
-
-Beginn des Anspruchs
-
-1 Der Rentenanspruch nach Artikel 28 entsteht frühestens in dem Zeitpunkt, in dem
-
-der Versicherte:
-a.
-
-mindestens zu 40 Prozent bleibend erwerbsunfähig (Art. 7 ATSG112) geworden ist oder
-
-b.
-
-während eines Jahres ohne wesentlichen Unterbruch durchschnittlich mindestens zu 40 Prozent arbeitsunfähig (Art. 6 ATSG) gewesen war.113
-
-2 Die Rente wird vom Beginn des Monats an ausgerichtet, in dem der Anspruch ent-
-
-steht, jedoch frühestens von jenem Monat an, der auf die Vollendung des 18. Altersjahres folgt. Der Anspruch entsteht nicht, solange der Versicherte ein Taggeld nach
 Artikel 22 beanspruchen kann.
-Art. 30114
 
-Erlöschen des Anspruchs
+141
+142
 
-Der Rentenanspruch erlischt mit der Entstehung des Anspruchs auf eine Altersrente
-der Alters- und Hinterlassenenversicherung oder mit dem Tod des Berechtigten.
-Art. 31115
-Art. 32–33116
-
-109
-110
-111
-112
-113
-114
-115
-116
-
-18
-
-Eingefügt durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
-1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
-Aufgehoben durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision), mit Wirkung seit
-1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
-Fassung gemäss Ziff. I des BG vom 9. Okt. 1986, in Kraft seit 1. Jan. 1988
-(AS 1987 447 455; BBl 1985 I 17).
 SR 830.1
-Fassung gemäss Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
-Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
-Fassung gemäss Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
-Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
-Aufgehoben durch Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts (SR 830.1).
-Aufgehoben durch Anhang Ziff. 3 des BG vom 7. Okt. 1994 (10. AHV-Revision)
-(AS 1996 2466; BBl 1990 II 1).
+Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+143 SR 830.1
+144 Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+145 SR 830.1
+
+24
 
 831.20
 
 IVG
 
-Art. 34117
-Art. 35118
+3 Die Rente wird vom Beginn des Monats an ausbezahlt, in dem der Rentenanspruch
+
+entsteht.
+4 Beträgt der Invaliditätsgrad weniger als 50 Prozent, so werden die entsprechenden
+
+Renten nur an Versicherte ausbezahlt, die ihren Wohnsitz und ihren gewöhnlichen
+Aufenthalt (Art. 13 ATSG) in der Schweiz haben. Diese Voraussetzung ist auch von
+Angehörigen zu erfüllen, für die eine Leistung beansprucht wird.
+Art. 30146
+
+Erlöschen des Anspruchs
+
+Der Rentenanspruch erlischt mit der Entstehung des Anspruchs auf eine Altersrente
+der Alters- und Hinterlassenenversicherung oder mit dem Tod des Berechtigten.
+Art. 31147
+
+Herabsetzung oder Aufhebung der Rente
+
+1 Kann eine rentenberechtigte Person neu ein Erwerbseinkommen erzielen oder ein
+
+bestehendes Erwerbseinkommen erhöhen, so wird die Rente nur dann im Sinne von
+Artikel 17 Absatz 1 ATSG148 revidiert, wenn die Einkommensverbesserung jährlich
+mehr als 1500 Franken beträgt.
+2 Für die Revision der Rente werden vom Betrag, der 1500 Franken übersteigt, nur
+
+zwei Drittel berücksichtigt.
+Art. 32–33149
+Art. 34150
+Art. 35151
 
 Kinderrente
 
@@ -1209,67 +1704,60 @@ Kinderrente
 
 im Falle ihres Todes eine Waisenrente der Alters- und Hinterlassenenversicherung
 beanspruchen könnte, Anspruch auf eine Kinderrente.
-2 ...119
-3 Für Pflegekinder, die erst nach Eintritt der Invalidität in Pflege genommen werden,
+2 ...152
 
-besteht kein Anspruch auf Kinderrente, es sei denn, es handle sich um Kinder des
-andern Ehegatten.120
-4 Die Kinderrente wird wie die Rente ausbezahlt, zu der sie gehört. Vorbehalten
+146
+147
 
-bleiben die Bestimmungen über die zweckgemässe Verwendung (Art. 20 ATSG121)
-und abweichende zivilrichterliche Anordnungen. Der Bundesrat kann die Auszahlung für Sonderfälle in Abweichung von Artikel 20 ATSG regeln, namentlich für
-Kinder aus getrennter oder geschiedener Ehe.122
+148
+149
+150
+151
+152
 
-II. Die ordentlichen Renten
-Art. 36
-
-Bezügerkreis und Berechnung
-
-1 Anspruch auf ordentliche Rente haben die rentenberechtigten Versicherten, die bei
-
-Eintritt der Invalidität während mindestens eines vollen Jahres Beiträge geleistet
-haben.
-2 Für die Berechnung der ordentlichen Renten sind vorbehältlich Absatz 3 die Be-
-
-stimmungen des AHVG123 sinngemäss anwendbar. Der Bundesrat kann ergänzende
-Vorschriften erlassen.124
-3 Hat der Versicherte bei Eintritt der Invalidität das 45. Altersjahr noch nicht vollen-
-
-det, so wird das durchschnittliche Erwerbseinkommen um einen prozentualen
-Zuschlag erhöht. Der Bundesrat setzt den Zuschlag fest und stuft ihn ab nach dem
-
-117
-118
-119
-120
-121
-122
-123
-124
-
+Fassung gemäss Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+Aufgehoben durch Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
+des Sozialversicherungsrechts (SR 830.1). Fassung gemäss Ziff. I des BG vom 6. Okt.
+2006 (5. IV-Revision), in Kraft seit 1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+SR 830.1
+Aufgehoben durch Anhang Ziff. 3 des BG vom 7. Okt. 1994 (10. AHV-Revision)
+(AS 1996 2466; BBl 1990 II 1).
 Aufgehoben durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision), mit Wirkung seit
 1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
 Fassung gemäss Ziff. II des BG vom 30. Juni 1972, in Kraft seit 1. Jan. 1973
 (AS 1972 2483; BBl 1971 II 1057).
 Aufgehoben durch Anhang Ziff. 3 des BG vom 7. Okt. 1994 (10. AHV-Revision)
 (AS 1996 2466; BBl 1990 II 1).
-Fassung gemäss Anhang Ziff. 3 des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft
-seit 1. Jan. 1997 (AS 1996 2466 2488; BBl 1990 II 1).
-SR 830.1
-Fassung gemäss Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
-Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
-SR 831.10
-Fassung gemäss Anhang Ziff. 3 des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft
-seit 1. Jan. 1997 (AS 1996 2466 2488; BBl 1990 II 1).
 
-19
+25
 
 831.20
 
 Invalidenversicherung
 
-Alter des Versicherten bei Eintritt der Invalidität. Er kann für Versicherte mit
-unvollständiger Beitragsdauer eine besondere Regelung treffen.125
+3 Für Pflegekinder, die erst nach Eintritt der Invalidität in Pflege genommen werden,
+
+besteht kein Anspruch auf Kinderrente, es sei denn, es handle sich um Kinder des
+andern Ehegatten.153
+4 Die Kinderrente wird wie die Rente ausbezahlt, zu der sie gehört. Vorbehalten
+
+bleiben die Bestimmungen über die zweckgemässe Verwendung (Art. 20 ATSG154)
+und abweichende zivilrichterliche Anordnungen. Der Bundesrat kann die Auszahlung für Sonderfälle in Abweichung von Artikel 20 ATSG regeln, namentlich für
+Kinder aus getrennter oder geschiedener Ehe.155
+
+II. Die ordentlichen Renten
+Art. 36
+
+Bezügerkreis und Berechnung
+
+1 Anspruch auf eine ordentliche Rente haben Versicherte, die bei Eintritt der Invali-
+
+dität während mindestens drei Jahren Beiträge geleistet haben.156
+2 Für die Berechnung der ordentlichen Renten sind die Bestimmungen des AHVG157
+
+sinngemäss anwendbar. Der Bundesrat kann ergänzende Vorschriften erlassen.158
+3 ...159
 4 Beiträge, die vor dem Inkrafttreten dieses Gesetzes an die Alters- und Hinterlasse-
 
 nenversicherung geleistet wurden, werden angerechnet.
@@ -1279,48 +1767,88 @@ Höhe der Invalidenrenten
 
 1 Die Invalidenrenten entsprechen den Altersrenten der Alters- und Hinterlassenen-
 
-versicherung.126
+versicherung.160
 1bis Sind beide Ehegatten rentenberechtigt, so gilt für die Kürzung der beiden Renten
+Artikel 35 AHVG161 sinngemäss.162
 
-Artikel 35 AHVG127 sinngemäss.128
-2 Hat ein Versicherter mit vollständiger Beitragsdauer bei Eintritt der Invalidität das
+153
+154
+155
+156
+157
+158
+159
+160
+161
+162
 
-25. Altersjahr noch nicht zurückgelegt, so betragen seine Invalidenrente und allfällige Zusatzrenten mindestens 1331/3 Prozent der Mindestansätze der zutreffenden
-Vollrenten.129
-Art. 38130
-
-Höhe der Kinderrenten131
-
-1 Die
-
-Kinderrente beträgt 40 Prozent der dem massgebenden durchschnittlichen
-Jahreseinkommen entsprechenden Invalidenrente.132 Haben beide Elternteile einen
-Anspruch auf Kinderrente, so sind die beiden Kinderrenten zu kürzen, soweit ihre
-Summe 60 Prozent der maximalen Invalidenrente übersteigt. Für die Durchführung
-der Kürzung ist Artikel 35 AHVG133 sinngemäss anwendbar.134
-2 Es gelten die gleichen Berechnungsregeln wie für die jeweilige Invalidenrente.
-
-125
-126
-127
-128
-129
-
-130
-131
-132
-133
-134
-
-20
+26
 
 Fassung gemäss Anhang Ziff. 3 des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft
 seit 1. Jan. 1997 (AS 1996 2466 2488; BBl 1990 II 1).
+SR 830.1
+Fassung gemäss Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+SR 831.10
+Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+Aufgehoben durch Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), mit Wirkung seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
 Fassung gemäss Anhang Ziff. 3 des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft
 seit 1. Jan. 1997 (AS 1996 2466 2488; BBl 1990 II 1).
 SR 831.10
 Eingefügt durch Anhang Ziff. 3 des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft
 seit 1. Jan. 1997 (AS 1996 2466 2488; BBl 1990 II 1).
+
+831.20
+
+IVG
+
+2 Hat ein Versicherter mit vollständiger Beitragsdauer bei Eintritt der Invalidität das
+
+25. Altersjahr noch nicht zurückgelegt, so betragen seine Invalidenrente und allfällige Zusatzrenten mindestens 1331/3 Prozent der Mindestansätze der zutreffenden
+Vollrenten.163
+Art. 38164
+
+Höhe der Kinderrenten165
+
+1 Die
+
+Kinderrente beträgt 40 Prozent der dem massgebenden durchschnittlichen
+Jahreseinkommen entsprechenden Invalidenrente.166 Haben beide Elternteile einen
+Anspruch auf Kinderrente, so sind die beiden Kinderrenten zu kürzen, soweit ihre
+Summe 60 Prozent der maximalen Invalidenrente übersteigt. Für die Durchführung
+der Kürzung ist Artikel 35 AHVG167 sinngemäss anwendbar.168
+2 Es gelten die gleichen Berechnungsregeln wie für die jeweilige Invalidenrente.
+
+Art. 38bis 169
+
+Kürzung wegen Überversicherung
+
+1 In Abweichung von Artikel 69 Absätze 2 und 3 ATSG170 werden Kinderrenten
+
+gekürzt, soweit sie zusammen mit der Rente des Vaters oder derjenigen der Mutter
+90 Prozent des für diese Rente jeweils massgebenden durchschnittlichen Jahreseinkommens übersteigen.171
+2 Der Bundesrat setzt jedoch einen Mindestbetrag fest.172
+3 Der Bundesrat regelt die Einzelheiten, insbesondere die Kürzung von Teilrenten
+
+sowie von Dreiviertelsrenten, halben und Viertelsrenten.173
+
+163
+
+164
+165
+166
+167
+168
+169
+170
+171
+172
+173
+
 Eingefügt durch Ziff. II des BG vom 30. Juni 1972 (AS 1972 2483; BBl 1971 II 1057).
 Fassung gemäss Ziff. II 1 des BG vom 24. Juni 1977 (9. AHV-Revision), in Kraft seit
 1. Jan. 1980 (AS 1978 391, 1979 1365 Art. 1; BBl 1976 III 1).
@@ -1333,23 +1861,21 @@ Fassung gemäss Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft sei
 SR 831.10
 Fassung gemäss Anhang Ziff. 3 des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft
 seit 1. Jan. 1997 (AS 1996 2466 2488; BBl 1990 II 1).
+Eingefügt durch Ziff. II des BG vom 30. Juni 1972, in Kraft seit 1. Jan. 1973
+(AS 1972 2483; BBl 1971 II 1057).
+SR 830.1
+Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+Fassung gemäss Ziff. II des BG vom 24. Juni 1977 (9. AHV-Revision), in Kraft seit
+1. Jan. 1980 (AS 1978 391, 1979 1365 Art. 1; BBl 1976 III 1).
+Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+
+27
 
 831.20
 
-IVG
-
-Art. 38bis 135
-
-Kürzung wegen Überversicherung
-
-1 In Abweichung von Artikel 69 Absätze 2 und 3 ATSG136 werden Kinderrenten
-
-gekürzt, soweit sie zusammen mit der Rente des Vaters oder derjenigen der Mutter
-das für diese Rente jeweils massgebende durchschnittliche Jahreseinkommen wesentlich übersteigen.137
-2 Der Bundesrat setzt jedoch einen Mindestbetrag fest.138
-3 Der Bundesrat regelt die Einzelheiten, insbesondere die Kürzung von Teilrenten
-
-sowie von halben und Viertelsrenten.139
+Invalidenversicherung
 
 III. Die ausserordentlichen Renten
 Art. 39
@@ -1358,40 +1884,45 @@ Bezügerkreis
 
 1 Der Anspruch von Schweizer Bürgern auf ausserordentliche Renten richtet sich
 
-nach den Bestimmungen des AHVG140.141
-2 ...142
+nach den Bestimmungen des AHVG174.175
+2 ...176
 3 Anspruch auf eine ausserordentliche Rente haben auch invalide Ausländer und
 
 Staatenlose, die als Kinder die Voraussetzungen von Artikel 9 Absatz 3 erfüllt
-haben.143
-Art. 40144
+haben.177
+Art. 40178
 
 Höhe der Renten
 
 1 Die ausserordentlichen Renten entsprechen, vorbehältlich der Absätze 2 und 3,
 
 dem Mindestbetrag der zutreffenden ordentlichen Vollrente.
+2 Die ausserordentlichen Kinderrenten werden in Abweichung von Artikel 69 Absät-
 
-135
-136
-137
-138
-139
-140
-141
-142
-143
-144
+ze 2 und 3 ATSG179 unter den gleichen Voraussetzungen und im gleichen Umfang
+gekürzt wie in der Alters- und Hinterlassenenversicherung.180
+3 Die ausserordentlichen Renten für Personen, die vor dem 1. Dezember des der
 
-Eingefügt durch Ziff. II des BG vom 30. Juni 1972, in Kraft seit 1. Jan. 1973
-(AS 1972 2483; BBl 1971 II 1057).
-SR 830.1
-Fassung gemäss Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
-Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
-Fassung gemäss Ziff. II des BG vom 24. Juni 1977 (9. AHV-Revision), in Kraft seit
-1. Jan. 1980 (AS 1978 391, 1979 1365 Art. 1; BBl 1976 III 1).
-Fassung gemäss Ziff. I des BG vom 9. Okt. 1986, in Kraft seit 1. Jan. 1988
-(AS 1987 447 455; BBl 1985 I 17).
+Vollendung des 20. Altersjahres folgenden Jahres invalid geworden sind, entsprechen 1331/3 Prozent des Mindestbetrages der zutreffenden ordentlichen Vollrente.181
+
+IV. ...
+Art. 41
+1 ...182
+2 ...183
+
+174
+175
+176
+177
+178
+179
+180
+181
+182
+183
+
+28
+
 SR 831.10
 Fassung gemäss Anhang Ziff. 3 des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft
 seit 1. Jan. 1997 (AS 1996 2466 2488; BBl 1990 II 1).
@@ -1401,32 +1932,25 @@ Eingefügt durch Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Jan. 1968
 (AS 1968 29 42; BBl 1967 I 653).
 Fassung gemäss Ziff. II des BG vom 30. Juni 1972, in Kraft seit 1. Jan. 1973
 (AS 1972 2483; BBl 1971 II 1057).
-
-21
+SR 830.1
+Fassung gemäss Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+Fassung gemäss Anhang Ziff. 3 des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft
+seit 1. Jan. 1997 (AS 1996 2466 2488; BBl 1990 II 1).
+Aufgehoben durch Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
+des Sozialversicherungsrechts (SR 830.1).
+Aufgehoben durch Ziff. I des BG vom 5. Okt. 1967 (AS 1968 29; BBl 1967 I 653).
 
 831.20
 
-Invalidenversicherung
+IVG
 
-2 Die ausserordentlichen Kinderrenten werden in Abweichung von Artikel 69 Absät-
-
-ze 2 und 3 ATSG145 unter den gleichen Voraussetzungen und im gleichen Umfang
-gekürzt wie in der Alters- und Hinterlassenenversicherung.146
-3 Die ausserordentlichen Renten für Personen, die vor dem 1. Dezember des der
-
-Vollendung des 20. Altersjahres folgenden Jahres invalid geworden sind, entsprechen 1331/3 Prozent des Mindestbetrages der zutreffenden ordentlichen Vollrente.147
-
-IV. ...
-Art. 41
-1 ...148
-2 ...149
-
-D. Die Hilflosenentschädigung
-Art. 42150
+E.184 Die Hilflosenentschädigung
+Art. 42185
 
 Anspruch
 
-1 Versicherte mit Wohnsitz und gewöhnlichem Aufenthalt (Art. 13 ATSG151) in der
+1 Versicherte mit Wohnsitz und gewöhnlichem Aufenthalt (Art. 13 ATSG186) in der
 
 Schweiz, die hilflos (Art. 9 ATSG) sind, haben Anspruch auf eine Hilflosenentschädigung. Vorbehalten bleibt Artikel 42bis.
 2 Es ist zu unterscheiden zwischen schwerer, mittelschwerer und leichter Hilflosig-
@@ -1442,37 +1966,9 @@ immer eine leichte Hilflosigkeit vor. Vorbehalten bleibt Artikel 42bis Absatz 5.
 4 Die Hilflosenentschädigung wird frühestens ab der Geburt und spätestens bis Ende
 
 des Monats gewährt, in welchem vom Rentenvorbezug gemäss Artikel 40 Absatz 1
-AHVG152 Gebrauch gemacht oder in welchem das Rentenalter erreicht wird. Der
-145
-146
-147
-148
-149
-150
-151
-152
-
-22
-
-SR 830.1
-Fassung gemäss Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
-Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
-Fassung gemäss Anhang Ziff. 3 des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft
-seit 1. Jan. 1997 (AS 1996 2466 2488; BBl 1990 II 1).
-Aufgehoben durch Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts (SR 830.1).
-Aufgehoben durch Ziff. I des BG vom 5. Okt. 1967 (AS 1968 29; BBl 1967 I 653).
-Fassung gemäss Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
-1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
-SR 830.1
-SR 831.10
-
-831.20
-
-IVG
-
+AHVG187 Gebrauch gemacht oder in welchem das Rentenalter erreicht wird. Der
 Anspruchsbeginn richtet sich nach Vollendung des ersten Lebensjahres nach Artikel
-29 Absatz 1.
+29 Absatz 1188.
 5 Der Anspruch auf eine Hilflosenentschädigung entfällt bei einem Aufenthalt in
 
 einer Institution zur Durchführung von Eingliederungsmassnahmen nach Artikel 8
@@ -1484,14 +1980,38 @@ Dritter gesellschaftliche Kontakte pflegen kann.
 6 Der Bundesrat regelt die Übernahme einer anteilmässigen Leistung an die Hilflosenentschädigung der Unfallversicherung, falls die Hilflosigkeit nur zum Teil auf
 einen Unfall zurückzuführen ist.
 
-Art. 42bis 153
+Art. 42bis 189
 
 Besondere Voraussetzungen für Minderjährige
 
 1 Minderjährige Schweizer Bürgerinnen und Bürger ohne Wohnsitz (Art. 13 Abs. 1
 
-ATSG154) in der Schweiz sind hinsichtlich der Hilflosenentschädigung den Versicherten gleichgestellt, sofern sie ihren gewöhnlichen Aufenthalt (Art. 13 Abs. 2
+ATSG190) in der Schweiz sind hinsichtlich der Hilflosenentschädigung den Versicherten gleichgestellt, sofern sie ihren gewöhnlichen Aufenthalt (Art. 13 Abs. 2
 ATSG) in der Schweiz haben.
+184
+185
+186
+187
+188
+189
+190
+
+Ursprünglich Bst. D.
+Fassung gemäss Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
+1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
+SR 830.1
+SR 831.10
+Heute gemäss Art. 28 Abs. 1 Bst. b.
+Eingefügt durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
+1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
+SR 830.1
+
+29
+
+831.20
+
+Invalidenversicherung
+
 2 Anspruch auf eine Hilflosenentschädigung haben auch minderjährige Ausländerin-
 
 nen und Ausländer, sofern sie die Voraussetzungen von Artikel 9 Absatz 3 erfüllen.
@@ -1500,38 +2020,24 @@ nen und Ausländer, sofern sie die Voraussetzungen von Artikel 9 Absatz 3 erfül
 der Anspruch, sobald voraussichtlich während mehr als zwölf Monaten eine Hilflosigkeit besteht.
 4 Minderjährige haben nur an den Tagen Anspruch auf eine Hilflosenentschädigung,
 
-an welchen sie sich nicht in einer Institution zur Durchführung von Eingliederungsmassnahmen nach Artikel 8 Absatz 3 oder in einer Heilanstalt zu Lasten der Sozialversicherung (Art. 67 Abs. 2 ATSG) aufhalten.
+an welchen sie sich nicht in einer Institution zur Durchführung von Eingliederungsmassnahmen nach Artikel 8 Absatz 3 dieses Gesetzes oder, in Abweichung von
+Artikel 67 Absatz 2 ATSG, in einer Heilanstalt zu Lasten der Sozialversicherung
+aufhalten.191
 5 Minderjährige haben keinen Anspruch auf eine Hilflosenentschädigung, wenn sie
 
 lediglich auf lebenspraktische Begleitung angewiesen sind.
-Art. 42ter 155
+Art. 42ter 192
 
 Höhe
 
 1 Massgebend für die Höhe der Hilflosenentschädigung ist das Ausmass der persön-
 
 lichen Hilflosigkeit. Die Hilflosenentschädigung wird personenbezogen ausgerichtet
-und soll die Wahlfreiheit in den zentralen Lebensbereichen erleichtern. Die monatliche Entschädigung beträgt bei schwerer Hilflosigkeit 80 Prozent, bei mittelschwerer Hilflosigkeit 50 Prozent und bei leichter Hilflosigkeit 20 Prozent des Höchst-
-
-153
-
-Eingefügt durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
-1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
-154 SR 830.1
-155 Eingefügt durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
-1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
-
-23
-
-831.20
-
-Invalidenversicherung
-
-betrages der Altersrente nach Artikel 34 Absätze 3 und 5 AHVG156. Die Entschädigung für minderjährige Versicherte berechnet sich pro Tag.
+und soll die Wahlfreiheit in den zentralen Lebensbereichen erleichtern. Die monatliche Entschädigung beträgt bei schwerer Hilflosigkeit 80 Prozent, bei mittelschwerer Hilflosigkeit 50 Prozent und bei leichter Hilflosigkeit 20 Prozent des Höchstbetrages der Altersrente nach Artikel 34 Absätze 3 und 5 AHVG193. Die Entschädigung für minderjährige Versicherte berechnet sich pro Tag.
 2 Die Hilflosenentschädigung für Versicherte, die sich in einem Heim aufhalten,
 
 beträgt die Hälfte der Ansätze nach Absatz 1. Bei Minderjährigen wird die Entschädigung um einen Kostgeldbeitrag erhöht; der Bundesrat setzt dessen Höhe fest.
-Vorbehalten bleiben die Artikel 42 Absatz 4157 und 42bis Absatz 4.
+Vorbehalten bleiben die Artikel 42 Absatz 4194 und 42bis Absatz 4.
 3 Die
 
 Hilflosenentschädigung für Minderjährige, die zusätzlich eine intensive
@@ -1543,64 +2049,92 @@ Tag 20 Prozent des Höchstbetrages der Altersrente nach Artikel 34 Absätze 3 un
 AHVG. Der Zuschlag berechnet sich pro Tag. Der Bundesrat regelt im Übrigen die
 Einzelheiten.
 
-E. Das Zusammenfallen von Leistungen
-Art. 43158
+191
+
+Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+192 Eingefügt durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
+1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
+193 SR 831.10
+194 Es muss heissen: «Art. 42 Abs. 5».
+
+30
+
+831.20
+
+IVG
+
+F.195 Das Zusammenfallen von Leistungen
+Art. 43196
 
 Leistungen der Alters-, Hinterlassenen- und
-Invalidenversicherung159
+Invalidenversicherung197
 
 1 Witwen, Witwer und Waisen, welche sowohl die Anspruchsvoraussetzungen für
 eine Hinterlassenenrente der Alters- und Hinterlassenenversicherung als auch für
-eine Rente der Invalidenversicherung erfüllen, haben Anspruch auf eine ganze Invalidenrente. Es wird aber nur die höhere der beiden Renten ausgerichtet.160
+eine Rente der Invalidenversicherung erfüllen, haben Anspruch auf eine ganze Invalidenrente. Es wird aber nur die höhere der beiden Renten ausgerichtet.198
 2 Sind
 
 die Anspruchsvoraussetzungen für ein Taggeld der Invalidenversicherung
 erfüllt oder übernimmt die Invalidenversicherung bei Eingliederungsmassnahmen
 die Kosten für Unterkunft und Verpflegung überwiegend oder vollständig, so besteht
 kein Anspruch auf eine Rente der Invalidenversicherung. Der Bundesrat kann Ausnahmen vorsehen und Bestimmungen über die Ablösung des Taggeldes durch eine
-Rente erlassen.161
-
-156
-157
-158
-
-SR 831.10
-Es muss heissen: «Art. 42 Abs. 5».
-Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Jan. 1968
-(AS 1968 29 42; BBl 1967 I 653).
-159 Fassung gemäss Ziff. II 1 des BG vom 24. Juni 1977 (9. AHV-Revision), in Kraft seit
-1. Jan. 1979 (AS 1978 391 419; BBl 1976 III 1).
-160 Fassung gemäss Anhang Ziff. 3 des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft
-seit 1. Jan. 1997 (AS 1996 2466 2488; BBl 1990 II 1).
-161 Eingefügt durch Ziff. II 1 des BG vom 24. Juni 1977 (9. AHV-Revision), in Kraft seit
-1. Jan. 1979 (AS 1978 391 419; BBl 1976 III 1).
-
-24
-
-831.20
-
-IVG
+Rente erlassen.199
 
 3 Der Bundesrat erlässt Vorschriften zur Verhinderung von Überentschädigungen
 
 beim Zusammenfallen von mehreren Leistungen der Invalidenversicherung und von
-Leistungen dieser Versicherung mit solchen der Alters- und Hinterlassenenversicherung.162
-Art. 44163
+Leistungen dieser Versicherung mit solchen der Alters- und Hinterlassenenversicherung.200
+Art. 44201
 
 Verhältnis zur Unfall- und Militärversicherung
 
 Der Bundesrat bestimmt, ob und in welcher Höhe Versicherten, die Anspruch auf
 eine Rente der Unfallversicherung, das Taggeld oder eine Rente der Militärversicherung haben, ein Taggeld der Invalidenversicherung zusteht.
-Art. 45164
-Art. 45bis 165
+Art. 45202
+Art. 45bis 203
 
-F. Verschiedene Bestimmungen
-Art. 46166
-Art. 47167
+195
+196
+197
+198
+199
+200
+201
+202
+203
+
+Ursprünglich Bst. E
+Fassung gemäss Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Jan. 1968
+(AS 1968 29 42; BBl 1967 I 653).
+Fassung gemäss Ziff. II 1 des BG vom 24. Juni 1977 (9. AHV-Revision), in Kraft seit
+1. Jan. 1979 (AS 1978 391 419; BBl 1976 III 1).
+Fassung gemäss Anhang Ziff. 3 des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft
+seit 1. Jan. 1997 (AS 1996 2466 2488; BBl 1990 II 1).
+Eingefügt durch Ziff. II 1 des BG vom 24. Juni 1977 (9. AHV-Revision), in Kraft seit
+1. Jan. 1979 (AS 1978 391 419; BBl 1976 III 1).
+Eingefügt durch Ziff. II 1 des BG vom 24. Juni 1977 (9. AHV-Revision), in Kraft seit
+1. Jan. 1979 (AS 1978 391 419; BBl 1976 III 1).
+Fassung gemäss Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
+1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
+Aufgehoben durch Anhang Ziff. 4 des Unfallversicherungsgesetzes (SR 832.20).
+Eingefügt durch Ziff. I des BG vom 5. Okt. 1967 (AS 1968 29; BBl 1967 I 653).
+Aufgehoben durch Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
+des Sozialversicherungsrechts (SR 830.1).
+
+31
+
+831.20
+
+Invalidenversicherung
+
+G.204 Verschiedene Bestimmungen
+Art. 46205
+Art. 47206
 
 Auszahlung der Taggelder und Renten
 
-1 In Abweichung von Artikel 19 Absatz 3 ATSG168 können Renten während der
+1 In Abweichung von Artikel 19 Absatz 3 ATSG207 können Renten während der
 
 Abklärungs- oder Eingliederungsmassnahmen weiter gewährt werden, und zwar
 längstens bis zum Ende des dritten vollen Kalendermonats, der dem Beginn der
@@ -1612,60 +2146,62 @@ gekürzt.
 ATSG die Rente auch für den Monat, in dem der Taggeldanspruch endet, ungekürzt
 ausgerichtet. Hingegen wird das Taggeld in diesem Monat um einen Dreissigstel des
 Rentenbetrags gekürzt.
+3 Teilrenten, deren Betrag 10 Prozent der minimalen Vollrente nicht übersteigen,
 
-162
-163
-164
-165
+werden in Abweichung von Artikel 19 Absätze 1 und 3 ATSG einmal jährlich nachschüssig im Dezember ausbezahlt. Der Berechtigte kann die monatliche Auszahlung
+verlangen.
+Art. 47a208
 
-166
-167
-168
+Auszahlung der Hilflosenentschädigung für Minderjährige
 
-Eingefügt durch Ziff. II 1 des BG vom 24. Juni 1977 (9. AHV-Revision), in Kraft seit
-1. Jan. 1979 (AS 1978 391 419; BBl 1976 III 1).
-Fassung gemäss Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
-1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
-Aufgehoben durch Anhang Ziff. 4 des Unfallversicherungsgesetzes (SR 832.20).
-Eingefügt durch Ziff. I des BG vom 5. Okt. 1967 (AS 1968 29; BBl 1967 I 653).
-Aufgehoben durch Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts (SR 830.1).
+In Abweichung von Artikel 19 Absatz 3 ATSG209 wird die Hilflosenentschädigung
+für Minderjährige nachschüssig gegen Rechnungsstellung ausbezahlt.
+Art. 48210
+Art. 49211
+
+Durchführung von Eingliederungsmassnahmen
+
+Der Entscheid über die Durchführung von Eingliederungsmassnahmen (Art. 28
+Abs. 1 Bst. a) hat spätestens zwölf Monate nach Geltendmachung des Leistungsanspruchs nach Artikel 29 Absatz 1 ATSG212 zu erfolgen.
+204
+205
+206
+207
+208
+209
+210
+211
+
+212
+
+32
+
+Ursprünglich Bst. F.
 Aufgehoben durch Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
 des Sozialversicherungsrechts (SR 830.1).
 Fassung gemäss Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
 Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 SR 830.1
-
-25
+Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+SR 830.1
+Aufgehoben durch Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), mit Wirkung seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+Aufgehoben durch Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
+des Sozialversicherungsrechts (SR 830.1). Fassung gemäss Ziff. I des BG vom 6. Okt.
+2006 (5. IV-Revision), in Kraft seit 1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+SR 830.1
 
 831.20
 
-Invalidenversicherung
+IVG
 
-3 Teilrenten, deren Betrag 10 Prozent der minimalen Vollrente nicht übersteigen,
-
-werden in Abweichung von Artikel 19 Absätze 1 und 3 ATSG einmal jährlich nachschüssig im Dezember ausbezahlt. Der Berechtigte kann die monatliche Auszahlung
-verlangen.
-Art. 48169
-
-Nachzahlung von Leistungen
-
-1 Der Anspruch auf Nachzahlung richtet sich nach Artikel 24 Absatz 1 ATSG170.
-2 Meldet sich ein Versicherter mehr als zwölf Monate nach Entstehen des Anspruchs
-
-an, so werden die Leistungen in Abweichung von Artikel 24 Absatz 1 ATSG lediglich für die zwölf der Anmeldung vorangehenden Monate ausgerichtet. Weitergehende Nachzahlungen werden erbracht, wenn der Versicherte den anspruchsbegründenden Sachverhalt nicht kennen konnte und die Anmeldung innert zwölf
-Monaten nach Kenntnisnahme vornimmt.
-3 Der Bundesrat kann den Anspruch auf Nachzahlung für bestimmte Eingliederungs-
-
-massnahmen, die vor dem Entscheid durchgeführt wurden, in Abweichung von
-Artikel 24 Absatz 1 ATSG einschränken.
-Art. 49171
-Art. 50172
+Art. 50213
 
 Zwangsvollstreckung und Verrechnung
 
 1 Der Rentenanspruch ist der Zwangsvollstreckung entzogen.
-2 Für die Verrechnung findet Artikel 20 Absatz 2 AHVG173 sinngemäss Anwen-
+2 Für die Verrechnung findet Artikel 20 Absatz 2 AHVG214 sinngemäss Anwen-
 
 dung.
 Art. 51
@@ -1674,108 +2210,106 @@ Reisekosten
 
 1 Die für die Durchführung von Eingliederungsmassnahmen notwendigen Reisekos-
 
-ten im Inland werden dem Versicherten vergütet.174
+ten im Inland werden dem Versicherten vergütet.215
 2 Ausnahmsweise können Beiträge an die Reisekosten im Ausland gewährt werden.
 
 Der Bundesrat ordnet die näheren Bedingungen.
+Art. 52216
 
-169
-170
-171
-172
-173
-174
+Vierter Abschnitt: Organisation217
+Art. 53218
 
-26
+Grundsatz
 
-Fassung gemäss Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
-Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
-SR 830.1
-Aufgehoben durch Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts (SR 830.1).
+1 Die Versicherung wird durch die IV-Stellen in Zusammenarbeit mit den Organen
+
+der Alters- und Hinterlassenenversicherung und unter der Aufsicht des Bundes
+(Art. 76 ATSG219) durchgeführt.
+2 Der Bundesrat kann dem Bundesamt Aufgaben der Durchführung übertragen in
+
+den Bereichen:
+
+213
+214
+215
+216
+217
+218
+219
+
+a.
+
+Zusammenarbeit und Tarife nach Artikel 27;
+
+b.
+
+wissenschaftliche Auswertungen nach Artikel 68;
+
+c.
+
+gesamtschweizerische Information über die Versicherungsleistungen nach
+Artikel 68ter;
+
+d.
+
+Pilotversuche nach Artikel 68quater; und
+
+e.
+
+Förderung der Invalidenhilfe nach den Artikeln 73–75.
+
 Fassung gemäss Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
 Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 SR 831.10
 Fassung gemäss Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
 Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+Aufgehoben durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision), mit Wirkung seit
+1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
+Fassung gemäss Ziff. I des BG vom 22. März 1991 (3. IV-Revision), in Kraft seit
+1. Jan. 1992 (AS 1991 2377 2381; BBl 1988 II 1333).
+Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+SR 830.1
+
+33
 
 831.20
 
-IVG
+Invalidenversicherung
 
-Art. 52175
-
-Vierter Abschnitt: Organisation176
-Art. 53177
-
-Grundsatz
-
-Die IV-Stellen führen die Versicherung unter Aufsicht des Bundes (Art. 76
-ATSG178) und in Zusammenarbeit mit den Organen der Alters- und Hinterlassenenversicherung durch.
-
-A.179 Die IV-Stellen
-Art. 54
+A.220 Die IV-Stellen
+Art. 54221
 
 Kantonale IV-Stellen
 
-1 Jeder Kanton errichtet durch besonderen Erlass eine unabhängige IV-Stelle. Meh-
+1 Der Bund sorgt für die Errichtung kantonaler IV-Stellen. Hierzu schliesst er mit
 
-rere Kantone können durch Vereinbarung eine gemeinsame IV-Stelle errichten oder
-einzelne Aufgaben nach Artikel 57 dieses Gesetzes einer anderen IV-Stelle übertragen.
-2 Der kantonale Erlass oder die Vereinbarung regeln namentlich:
+den Kantonen Vereinbarungen ab.
+2 Die Kantone errichten die IV-Stellen in der Form kantonaler öffentlich-rechtlicher
 
-a.
+Anstalten mit eigener Rechtspersönlichkeit. Mehrere Kantone können durch Vereinbarung eine gemeinsame IV-Stelle errichten oder einzelne Aufgaben nach Artikel 57
+einer anderen IV-Stelle übertragen. Die kantonalen Erlasse oder die interkantonalen
+Vereinbarungen regeln namentlich die interne Organisation der IV-Stellen.
+3 Kommt in einem Kanton keine Vereinbarung über die Errichtung der IV-Stelle
 
-den Sitz der IV-Stelle;
+zustande, so kann der Bundesrat die kantonale IV-Stelle als öffentlich-rechtliche
+Anstalt des Bundes mit eigener Rechtspersönlichkeit errichten.
+4 Die
 
-b.
-
-ihre interne Organisation;
-
-c.
-
-die rechtliche Stellung ihres Leiters und seiner Mitarbeiter.
-
+Übertragung von Aufgaben nach kantonalem Recht auf eine kantonale
+IV-Stelle bedarf der Genehmigung des Eidgenössischen Departements des Innern.
+Die Genehmigung kann an Bedingungen geknüpft und mit Auflagen verbunden
+werden.
 Art. 55
 
 Zuständigkeit
 
 1 Zuständig ist in der Regel die IV-Stelle, in deren Kantonsgebiet der Versicherte im
 
-Zeitpunkt der Anmeldung seinen Wohnsitz hat.180 Der Bundesrat ordnet die Zuständigkeit in Sonderfällen.
+Zeitpunkt der Anmeldung seinen Wohnsitz hat.222 Der Bundesrat ordnet die Zuständigkeit in Sonderfällen.
 2 Der Bundesrat kann Vorschriften über die Erledigung von Streitigkeiten bezüglich
 
-der örtlichen Zuständigkeit erlassen und dabei von Artikel 35 ATSG181 abweichen.182
-175
-176
-177
-178
-179
-180
-181
-182
-
-Aufgehoben durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision), mit Wirkung seit
-1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
-Fassung gemäss Ziff. I des BG vom 22. März 1991 (3. IV-Revision), in Kraft seit
-1. Jan. 1992 (AS 1991 2377 2381; BBl 1988 II 1333).
-Fassung gemäss Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
-Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
-SR 830.1
-Fassung gemäss Ziff. I des BG vom 22. März 1991 (3. IV-Revision), in Kraft seit
-1. Jan. 1992 (AS 1991 2377 2381; BBl 1988 II 1333).
-Fassung gemäss Anhang Ziff. 3 des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft
-seit 1. Jan. 1997 (AS 1996 2466 2488; BBl 1990 II 1).
-SR 830.1
-Eingefügt durch Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
-Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
-
-27
-
-831.20
-
-Invalidenversicherung
-
+der örtlichen Zuständigkeit erlassen und dabei von Artikel 35 ATSG223 abweichen.224
 Art. 56
 
 IV-Stelle des Bundes
@@ -1785,208 +2319,305 @@ Art. 57
 
 Aufgaben
 
-1 Den IV-Stellen obliegen insbesondere:
+1 Die IV-Stellen haben insbesondere folgende Aufgaben:
+
+220
+221
+222
+223
+224
+
+34
 
 a.
 
-die Abklärung der versicherungsmässigen Voraussetzungen;
+die Früherfassung;
 
 b.
 
-die Abklärung der Eingliederungsfähigkeit des Versicherten, die Berufsberatung und die Arbeitsvermittlung;
+die Bestimmung und Überwachung sowie die Durchführung der Massnahmen der Frühintervention;
+
+Fassung gemäss Ziff. I des BG vom 22. März 1991 (3. IV-Revision), in Kraft seit
+1. Jan. 1992 (AS 1991 2377 2381; BBl 1988 II 1333).
+Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+Fassung gemäss Anhang Ziff. 3 des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft
+seit 1. Jan. 1997 (AS 1996 2466 2488; BBl 1990 II 1).
+SR 830.1
+Eingefügt durch Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+
+831.20
+
+IVG
 
 c.
 
-die Bestimmung und Überwachung der Eingliederungsmassnahmen;
+die Abklärung der versicherungsmässigen Voraussetzungen;
 
 d.
 
-die Bemessung der Invalidität und der Hilflosigkeit;
+die Abklärung der Eingliederungsfähigkeit der versicherten Person, die
+Berufsberatung und die Arbeitsvermittlung;
 
 e.
 
-die Verfügungen über die Leistungen der Invalidenversicherung;
+die Bestimmung und Überwachung der Eingliederungsmassnahmen sowie
+die notwendige Begleitung der versicherten Person während der Massnahmen;
 
 f.
 
-die Öffentlichkeitsarbeit.
+die Bemessung der Invalidität und der Hilflosigkeit;
+
+g.
+
+den Erlass der Verfügungen über die Leistungen der Invalidenversicherung;
+
+h.
+
+die Öffentlichkeitsarbeit.225
 
 2 Der Bundesrat kann ihnen weitere Aufgaben zuweisen.
+3 Bis zum Erlass einer Verfügung entscheiden die IV-Stellen, welche Abklärungen
 
-Art. 57a183
+massgebend und notwendig sind.226
+Art. 57a227
 
 Vorbescheid
 
 1 Die IV-Stelle teilt der versicherten Person den vorgesehenen Endentscheid über ein
 
 Leistungsbegehren oder den Entzug oder die Herabsetzung einer bisher gewährten
-Leistung mittels Vorbescheid mit. Die versicherte Person hat Anspruch auf rechtliches Gehör im Sinne von Artikel 42 ATSG184.
+Leistung mittels Vorbescheid mit. Die versicherte Person hat Anspruch auf rechtliches Gehör im Sinne von Artikel 42 ATSG228.
 2 Berührt der vorgesehene Entscheid die Leistungspflicht eines anderen Versiche-
 
 rungsträgers, so hört die IV-Stelle diesen vor Erlass der Verfügung an.
-Art. 58185
+Art. 58229
 
 Leistungszusprache ohne Verfügung
 
 Der Bundesrat kann anordnen, dass in Abweichung von Artikel 49 Absatz 1
-ATSG186 auch für bestimmte erhebliche Leistungen das formlose Verfahren nach
+ATSG230 auch für bestimmte erhebliche Leistungen das formlose Verfahren nach
 Artikel 51 ATSG zur Anwendung kommt.
 Art. 59
 
-Verfügbare Dienste
+Organisation und Verfahren, regionale ärztliche Dienste231
 
-1 Die IV-Stellen müssen über die notwendigen Dienste verfügen, damit sie ihre Auf-
+1 Die IV-Stellen haben sich so zu organisieren, dass sie ihre Aufgaben nach Arti-
 
-gabe gemäss Artikel 57 fachgerecht und beförderlich durchführen können.
-2 Zur Beurteilung der medizinischen Anspruchsvoraussetzungen stehen den IV-Stel-
+kel 57 unter Einhaltung der gesetzlichen Vorschriften und der Weisungen des Bundes fachgerecht und effizient durchführen können.232
 
-len interdisziplinär zusammengesetzte regionale ärztliche Dienste zur Verfügung.
-Diese unterstehen der direkten fachlichen Aufsicht des Bundesamtes, sind aber in
-ihrem medizinischen Sachentscheid im Einzelfall unabhängig. Die IV-Stellen rich183
+225
+226
+227
+228
+229
+230
+231
 
+Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
 Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Juli 2006
 (AS 2006 2003 2006; BBl 2005 3079).
-184 SR 830.1
-185 Fassung gemäss Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+SR 830.1
+Fassung gemäss Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
 Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
-186 SR 830.1
+SR 830.1
+Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
 
-28
+35
+
+831.20
+
+Invalidenversicherung
+
+2 Sie richten interdisziplinär zusammengesetzte regionale ärztliche Dienste ein. Der
+
+Bundesrat legt die Regionen nach Anhörung der Kantone fest.233
+2bis Die regionalen ärztlichen Dienste stehen den IV-Stellen zur Beurteilung der
+
+medizinischen Voraussetzungen des Leistungsanspruchs zur Verfügung. Sie setzen
+die für die Invalidenversicherung nach Artikel 6 ATSG234 massgebende funktionelle
+Leistungsfähigkeit der Versicherten fest, eine zumutbare Erwerbstätigkeit oder
+Tätigkeit im Aufgabenbereich auszuüben. Sie sind in ihrem medizinischen Sachentscheid im Einzelfall unabhängig.235
+3 Die IV-Stellen können Spezialisten der privaten Invalidenhilfe, Experten, medizi-
+
+nische und berufliche Abklärungsstellen sowie Dienste anderer Sozialversicherungsträger beiziehen.236
+4 Die IV-Stellen können mit anderen Versicherungsträgern und den Organen der
+öffentlichen Sozialhilfe Vereinbarungen über den Beizug der regionalen ärztlichen
+Dienste abschliessen.237
+5 Zur Bekämpfung des ungerechtfertigten Leistungsbezugs können die IV-Stellen
+
+Spezialisten beiziehen.238
+Art. 59a239
+
+Haftung
+
+Ersatzforderungen nach Artikel 78 ATSG240 sind bei der IV-Stelle geltend zu machen; diese entscheidet darüber durch Verfügung.
+Art. 59b241
+
+Rechnungsrevisionen
+
+Die Rechnungsführung der IV-Stellen wird im Rahmen der Revision der für die IVStellen zuständigen Ausgleichskassen nach Artikel 68 Absatz 1 AHVG242 durch
+externe, unabhängige, spezialisierte und vom Bundesamt zugelassene Revisionsstellen geprüft. Das Bundesamt ist befugt, notwendige ergänzende Revisionen selbst
+vorzunehmen oder durch die Zentrale Ausgleichsstelle oder eine externe Revisionsstelle durchführen zu lassen.
+232
+233
+234
+235
+236
+237
+238
+239
+240
+241
+242
+
+36
+
+Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+SR 830.1
+Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+Eingefügt durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
+1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
+Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+Eingefügt durch Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+SR 830.1
+Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+SR 831.10
 
 831.20
 
 IVG
 
-ten die regionalen ärztlichen Dienste ein. Der Bundesrat legt die Regionen nach
-Anhören der Kantone fest.187
-3 Die IV-Stellen können Spezialisten der privaten Invalidenhilfe, Experten, medizi-
-
-nische und berufliche Abklärungsstellen sowie Dienste anderer Sozialversicherungsträger beiziehen.188
-Art. 59a189
-
-Haftung
-
-Ersatzforderungen nach Artikel 78 ATSG190 sind bei der IV-Stelle geltend zu machen; diese entscheidet darüber durch Verfügung.
-
-B.191 Die Ausgleichskassen
+B.243 Die Ausgleichskassen
 Art. 60
 
 Aufgaben
 
-1 Den Ausgleichskassen der Alters- und Hinterlassenenversicherung obliegen ins-
+1 Die Ausgleichskassen der Alters- und Hinterlassenenversicherung haben insbeson-
 
-besondere:
+dere folgende Aufgaben:244
 a.
 
 die Mitwirkung bei der Abklärung der versicherungsmässigen Voraussetzungen;
 
-b.
-
-die Berechnung der Renten und Taggelder;
-
-c.
-
-die Auszahlung der Renten, Taggelder und Hilflosenentschädigungen.
-
+b.245 die Berechnung der Renten, Taggelder, Einarbeitungszuschüsse und Entschädigungen für Betreuungskosten;
+c.246 die Auszahlung der Renten, Taggelder, Einarbeitungszuschüsse, Entschädigungen für Betreuungskosten sowie, für Volljährige, die Auszahlung der
+Hilflosenentschädigungen.
 2 Im Übrigen ist Artikel 63 AHVG sinngemäss anwendbar.
 3 Der Bundesrat kann Vorschriften über die Erledigung von Streitigkeiten bezüglich
 
-der örtlichen Zuständigkeit erlassen und dabei von Artikel 35 ATSG192 abweichen.193
+der örtlichen Zuständigkeit erlassen und dabei von Artikel 35 ATSG247 abweichen.248
 Art. 61
 
 Zusammenarbeit
 
 Der Bundesrat regelt die Zusammenarbeit zwischen den IV-Stellen und den Organen
 der Alters- und Hinterlassenenversicherung.
+Art. 62–63249
 
-187
-188
-189
-190
-191
-192
-193
+243
+244
+245
+246
+247
+248
+249
 
-Fassung gemäss Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
-1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
-Eingefügt durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
-1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
-Eingefügt durch Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
-Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
-SR 830.1
 Fassung gemäss Ziff. I des BG vom 22. März 1991 (3. IV-Revision), in Kraft seit
 1. Jan. 1992 (AS 1991 2377 2381; BBl 1988 II 1333).
+Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
 SR 830.1
 Eingefügt durch Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
 Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+Aufgehoben durch Ziff. I des BG vom 22. März 1991 (3. IV-Revision) (AS 1991 2377;
+BBl 1988 II 1333). Dies gilt auch für den ursprünglichen Bst. C.
 
-29
+37
 
 831.20
 
 Invalidenversicherung
 
-Art. 62–63194
+C.250 Die Aufsicht des Bundes
+Art. 64251
 
-C.195 Die Aufsicht des Bundes
-Art. 64196
+Grundsatz
 
-Aufsicht
+1 Der Bund überwacht den Vollzug dieses Gesetzes durch die IV-Stellen und sorgt
 
-1 Die IV-Stellen vollziehen dieses Gesetz unter der Aufsicht des Bundes (Art. 76
+für dessen einheitliche Anwendung. Artikel 72 AHVG252 ist sinngemäss anwendbar.
+2 Für die Aufsicht über die Organe der AHV beim Vollzug dieses Gesetzes finden
 
-ATSG197). Artikel 72 AHVG198 ist sinngemäss anwendbar.199
-2 Die Erfüllung der in Artikel 57 erwähnten Aufgaben durch die IV-Stellen ist vom
+die Vorschriften des AHVG sinngemäss Anwendung.
+Art. 64a253
 
-Bundesamt jährlich zu überprüfen. Es sorgt für eine einheitliche Anwendung des
-Gesetzes.200
-3 Die Führung der Rechnungen der IV-Stellen wird im Rahmen der Revision der für
+Aufsicht durch das Bundesamt
 
-die IV-Stellen zuständigen Ausgleichskassen nach Artikel 68 Absatz 1 AHVG durch
-unabhängige, externe, spezialisierte und vom Bundesamt zugelassene Revisionsstellen geprüft. Das Bundesamt ist befugt, nötigenfalls ergänzende Revisionen selbst
-vorzunehmen oder durch die Zentrale Ausgleichsstelle oder eine externe Revisionsstelle durchführen zu lassen.201
-4 Die externen Revisionsstellen nach Absatz 3 dürfen an der administrativen Füh-
+1 Das Bundesamt übt die fachliche Aufsicht über die IV-Stellen und über die regio-
 
-rung der IV-Stelle oder der Ausgleichskasse nicht beteiligt sein; sie müssen in jeder
-Beziehung für eine einwandfreie und sachgemässe Durchführung der Revisionen
-und Kontrollen Gewähr bieten.202
-Art. 65203
+nalen ärztlichen Dienste aus. Insbesondere erfüllt es folgende Aufgaben:
+a.
+
+Es überprüft jährlich die Erfüllung der Aufgaben nach Artikel 57 durch die
+IV-Stellen und der Aufgaben nach Artikel 59 Absatz 2bis durch die regionalen ärztlichen Dienste.
+
+b.
+
+Es erteilt den IV-Stellen allgemeine Weisungen sowie Weisungen im Einzelfall.
+
+c.
+
+Es erteilt den regionalen ärztlichen Diensten im medizinischen Fachbereich
+allgemeine Weisungen.
+
+2 Das Bundesamt übt die administrative Aufsicht über die IV-Stellen einschliesslich
+der regionalen ärztlichen Dienste aus. Es gibt insbesondere Kriterien vor, um die
+Wirksamkeit, Qualität und Einheitlichkeit der Erfüllung der Aufgaben nach den
+Artikeln 57 und 59 Absatz 2bis zu gewährleisten, und überprüft die Einhaltung dieser
+Kriterien.
+
+Art. 65254
 
 Eidgenössische AHV/IV-Kommission
 
-Die Eidgenössische Kommission für die Alters-, Hinterlassenen- und Invalidenversicherung ist im Rahmen von Artikel 73 AHVG204 auch für Grundsatzfragen der
+Die Eidgenössische Kommission für die Alters-, Hinterlassenen- und Invalidenversicherung ist im Rahmen von Artikel 73 AHVG255 auch für Grundsatzfragen der
 Invalidenversicherung zuständig. Sie umfasst auch Vertreter der Behinderten und
 der Invalidenhilfe.
 
-194
-195
-196
-197
-198
-199
-200
-201
-202
-203
-204
+250
+251
+252
+253
+254
+255
 
-30
+38
 
-Aufgehoben durch Ziff. I des BG vom 22. März 1991 (3. IV-Revision) (AS 1991 2377;
-BBl 1988 II 1333). Dies gilt auch für den ursprünglichen Bst. C.
 Ursprünglich Bst. D.
-Fassung gemäss Ziff. I des BG vom 22. März 1991 (3. IV-Revision), in Kraft seit
-1. Jan. 1992 (AS 1991 2377 2381; BBl 1988 II 1333).
-SR 830.1
+Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
 SR 831.10
-Fassung gemäss Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
-Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
-Fassung gemäss Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
-1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
-Eingefügt durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
-1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
-Eingefügt durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
-1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
+Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
 Fassung gemäss Ziff. I des BG vom 9. Okt. 1986, in Kraft seit 1. Jan. 1988
 (AS 1987 447 455; BBl 1985 I 17).
 SR 831.10
@@ -1995,19 +2626,19 @@ SR 831.10
 
 IVG
 
-D.205 Verschiedene Bestimmungen
-Art. 66206
+D.256 Verschiedene Bestimmungen
+Art. 66257
 
 Anwendbare Bestimmungen des AHVG
 
 Soweit dieses Gesetz nichts Abweichendes bestimmt, finden die Vorschriften des
-AHVG207 sinngemäss Anwendung auf das Bearbeiten von Personendaten, die
+AHVG258 sinngemäss Anwendung auf das Bearbeiten von Personendaten, die
 Arbeitgeber, die Ausgleichskassen, den Abrechnungs- und Zahlungsverkehr, die
 Buchführung, die Kassenrevisionen und Arbeitgeberkontrollen, die Deckung der
 Verwaltungskosten, die Kostenübernahme und Posttaxen, die Zentrale Ausgleichsstelle, die Versichertennummer und die aufschiebende Wirkung. Die Haftung für
-Schäden richtet sich nach Artikel 78 ATSG208 und sinngemäss nach den Artikeln 52,
+Schäden richtet sich nach Artikel 78 ATSG259 und sinngemäss nach den Artikeln 52,
 70 und 71a AHVG.
-Art. 66a209
+Art. 66a260
 
 Datenbekanntgabe
 
@@ -2015,7 +2646,7 @@ Datenbekanntgabe
 
 der Durchführung sowie der Kontrolle oder der Beaufsichtigung der Durchführung
 dieses Gesetzes betraut sind, Daten in Abweichung von der Schweigepflicht nach
-Artikel 33 ATSG210 bekannt geben:
+Artikel 33 ATSG261 bekannt geben:
 a.
 
 Steuerbehörden, wenn die Daten sich auf die Ausrichtung von IV-Renten
@@ -2023,32 +2654,32 @@ beziehen und für die Anwendung der Steuergesetze erforderlich sind;
 
 b.
 
-den mit der Durchführung des Bundesgesetzes vom 12. Juni 1959211 über
+den mit der Durchführung des Bundesgesetzes vom 12. Juni 1959262 über
 den Wehrpflichtersatz betrauten Behörden, nach Artikel 24 des genannten
 Gesetzes.
 
-2 Im Übrigen ist Artikel 50a AHVG212 mit seinen Abweichungen vom ATSG sinngemäss anwendbar.
+2 Im Übrigen ist Artikel 50a AHVG263 mit seinen Abweichungen vom ATSG sinngemäss anwendbar.
 
-Art. 66b213
+Art. 66b264
 
 Abrufverfahren
 
-1 Die Zentrale Ausgleichsstelle (Art. 71 AHVG214) führt ein Register der Bezüger
+1 Die Zentrale Ausgleichsstelle (Art. 71 AHVG265) führt ein Register der Bezüger
 
 und Bezügerinnen von Sachleistungen sowie ein Verzeichnis der diese Leistungen
 betreffenden Rechnungen. Das Register und das Verzeichnis dienen dazu, die Kosten dieser Leistungen zu vergüten.
 
-205
-206
-207
-208
-209
+256
+257
+258
+259
+260
 
-210
-211
-212
-213
-214
+261
+262
+263
+264
+265
 
 Ursprünglich Bst. E.
 Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
@@ -2065,7 +2696,7 @@ Eingefügt durch Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2685; BBl 1999 4983).
 SR 831.10
 
-31
+39
 
 831.20
 
@@ -2079,13 +2710,26 @@ zugänglich, die für die Erfüllung der ihnen durch dieses Gesetz und das AHVG
 3 Der Bundesrat regelt die Verantwortung für den Datenschutz, die zu erfassenden
 
 Daten und deren Aufbewahrungsfristen, den Zugriff auf die Daten, die Zusammenarbeit zwischen den Benützern und Benützerinnen sowie die Datensicherheit.
-Art. 67215
+Art. 67266
 
 Kostenvergütung
 
-Die aus der Durchführung dieses Gesetzes im Rahmen einer rationell geführten Verwaltung entstehenden Kosten der IV-Stellen werden von der Versicherung vergütet.
-Der Bundesrat bestimmt die anrechenbaren Kosten.
-Art. 68216
+1 Die Versicherung vergütet folgende Kosten:
+
+a.
+
+die Betriebskosten, die den IV-Stellen einschliesslich der regionalen ärztlichen Dienste aus dem Vollzug dieses Gesetzes im Rahmen einer rationellen Betriebsführung entstehen; die Vergütung der Kosten kann von den
+erbrachten Leistungen und den erzielten Resultaten abhängig gemacht werden;
+
+b.
+
+die Kosten, die dem Bundesamt aus den ihm vom Bundesrat nach Artikel 53
+zugewiesenen Durchführungsaufgaben und aus der Wahrnehmung der Aufsicht entstehen.
+
+2 Das Eidgenössische Departement des Innern bestimmt die anrechenbaren Kosten
+
+des Bundesamtes.
+Art. 68267
 
 Wissenschaftliche Auswertungen
 
@@ -2112,58 +2756,113 @@ Gesetzesanpassungen vorzuschlagen.
 2 Die Versicherung vergütet dem Bund die Kosten, die sich aus der Erfüllung der
 
 Aufgaben nach Absatz 1 ergeben.
-Art. 68bis 217
 
-Zusammenarbeit zwischen IV-Stellen, Durchführungsorganen
-der Arbeitslosenversicherung und kantonalen Durchführungsstellen,
-die für die Förderung der beruflichen Eingliederung zuständig sind
+266
 
-1 Die IV-Stellen arbeiten mit den Durchführungsorganen der Arbeitslosenversiche-
-
-rung und mit den kantonalen Durchführungsstellen, die für die Förderung der beruflichen Eingliederung zuständig sind, zusammen, um Personen, die sich bei der IVStelle zum Leistungsbezug angemeldet haben und deren Erwerbsfähigkeit untersucht
-wird, den Zugang zu den geeigneten beruflichen Eingliederungsmassnahmen der
-Invalidenversicherung, der Arbeitslosenversicherung oder der Kantone zu erleichtern.
-
-215
-
-Fassung gemäss Ziff. I des BG vom 22. März 1991 (3. IV-Revision), in Kraft seit
-1. Jan. 1992 (AS 1991 2377 2381; BBl 1988 II 1333).
-216 Aufgehoben durch Ziff. 6 des Anhangs zum BG vom 25. Juni 1982 über die berufliche
+Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+267 Aufgehoben durch Ziff. 6 des Anhangs zum BG vom 25. Juni 1982 über die berufliche
 Alters-, Hinterlassenen- und Invalidenvorsorge (SR 831.40). Fassung gemäss Ziff. I des
 BG vom 21. März 2003 (4. IV-Revision), in Kraft seit 1. Jan. 2004 (AS 2003 3837 3853;
 BBl 2001 3205).
-217 Eingefügt durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
-1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
 
-32
+40
 
 831.20
 
 IVG
 
-2 Die IV-Stellen und die Durchführungsorgane der Arbeitslosenversicherung sind
+Art. 68bis 268
 
-gegenseitig von der Schweigepflicht (Art. 33 ATSG218) entbunden, sofern:
+Interinstitutionelle Zusammenarbeit
+
+1 Um Versicherten, die zur Früherfassung gemeldet sind oder sich bei der IV-Stelle
+
+zum Leistungsbezug angemeldet haben und deren Erwerbsfähigkeit untersucht wird,
+den Zugang zu den geeigneten Eingliederungsmassnahmen der Invalidenversicherung, der Arbeitslosenversicherung oder der Kantone zu erleichtern, arbeiten die IVStellen eng zusammen mit:
 a.
 
-kein überwiegendes Privatinteresse entgegensteht; und
+Versicherungsträgern und Durchführungsorganen der Sozialversicherungen;
 
 b.
 
-die Auskünfte und Unterlagen dazu dienen, in Fällen, in denen die zuständige Kostenträgerin noch nicht klar bestimmbar ist:
+privaten Versicherungseinrichtungen, die dem Versicherungsaufsichtsgesetz
+vom 17. Dezember 2004269 unterstehen;
+
+c.
+
+Einrichtungen der beruflichen Vorsorge, die dem Freizügigkeitsgesetz vom
+17. Dezember 1993270 unterstehen;
+
+d.
+
+kantonalen Durchführungsstellen, die für die Förderung der beruflichen Eingliederung zuständig sind;
+
+e.
+
+Durchführungsorganen der kantonalen Sozialhilfegesetze;
+
+f.
+
+anderen öffentlichen und privaten Institutionen, die für die Eingliederung der
+Versicherten wichtig sind.
+
+2 Die IV-Stellen, die Versicherungsträger und die Durchführungsorgane der Sozial-
+
+versicherungen sind gegenseitig von der Schweigepflicht (Art. 33 ATSG271) entbunden, sofern:
+a.
+
+die betroffenen Versicherungsträger und Durchführungsorgane der Sozialversicherungen jeweils über eine entsprechende formellgesetzliche Grundlage verfügen;
+
+b.
+
+kein überwiegendes Privatinteresse entgegensteht; und
+
+c.
+
+die Auskünfte und Unterlagen dazu dienen:
 1. die für die betroffene Person geeigneten Eingliederungsmassnahmen zu
 ermitteln, oder
-2. die Ansprüche der betroffenen Person gegenüber der Invalidenversicherung und der Arbeitslosenversicherung zu klären.
+2. die Ansprüche der betroffenen Person gegenüber den Sozialversicherungen zu klären.
 
-3 Die Schweigepflicht entfällt unter den Voraussetzungen von Absatz 2 auch gegen-
+3 Die
 
-über kantonalen Durchführungsstellen, die für die Förderung der beruflichen Eingliederung zuständig sind, jedoch nur, soweit diese den IV-Stellen und den Durchführungsorganen der Arbeitslosenversicherung Gegenrecht gewähren.
-4 In Abweichung von Artikel 32 ATSG und Artikel 50a Absatz 1 Buchstabe a
-AHVG219 darf der Datenaustausch nach den Absätzen 2 und 3 im Einzelfall auch
-mündlich erfolgen. Die betroffene Person ist anschliessend über den erfolgten
-Datenaustausch und dessen Inhalt zu informieren.
+Schweigepflicht der IV-Stellen entfällt unter den Voraussetzungen von
+Absatz 2 Buchstaben b und c auch gegenüber Einrichtungen, kantonalen Durchführungsstellen und Institutionen nach Absatz 1 Buchstaben b–f, sofern diese jeweils
+über eine formellgesetzliche Grundlage verfügen und den IV-Stellen Gegenrecht
+gewähren.
 
-Art. 68ter 220
+4 Der Datenaustausch nach den Absätzen 2 und 3 darf in Abweichung von Artikel 32
+
+ATSG und Artikel 50a Absatz 1 AHVG272 im Einzelfall auch mündlich erfolgen.
+268
+
+269
+270
+271
+272
+
+Eingefügt durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision)
+(AS 2003 3837 3853; BBl 2001 3205). Fassung gemäss Ziff. I des BG vom 6. Okt. 2006
+(5. IV-Revision), in Kraft seit 1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+SR 961.01
+SR 831.42
+SR 830.1
+SR 831.10
+
+41
+
+831.20
+
+Invalidenversicherung
+
+Die betroffene Person ist anschliessend über den erfolgten Datenaustausch und
+dessen Inhalt zu informieren.
+5 Erlässt eine IV-Stelle eine Verfügung, welche den Leistungsbereich einer Einrich-
+
+tung oder kantonalen Durchführungsstelle nach Absatz 1 Buchstaben b–f berührt, so
+hat sie diesen eine Kopie der Verfügung zuzustellen.
+Art. 68ter 273
 
 Gesamtschweizerische Information über die
 Versicherungsleistungen
@@ -2175,78 +2874,85 @@ Leistungen der Versicherung. Der Bundesrat erlässt die notwendigen Bestimmungen
 2 Die Versicherung vergütet dem Bund die Kosten, die sich aus der Erfüllung der
 
 Aufgaben nach Absatz 1 ergeben.
-Art. 68quater221 Pilotversuche zur Anstellung invalider Versicherter
-1 Der
+Art. 68quater274 Pilotversuche
+1 Das Bundesamt kann zum Zweck der Eingliederung befristete Pilotversuche bewil-
 
-Bundesrat kann für einzelne Gruppen von invaliden Versicherten zeitlich
-befristete, vom Gesetz abweichende Pilotversuche zulassen. Sie müssen dazu dienen, Erfahrungen mit Massnahmen zu sammeln, die bei Arbeitgebenden einen
-Anreiz zur vermehrten Anstellung von eingliederungsfähigen invaliden Versicherten
-schaffen.
+ligen, die von den Bestimmungen dieses Gesetzes abweichen können275. Es hört
+vorgängig die Eidgenössische Kommission für die Alters-, Hinterlassenen- und
+Invalidenversicherung an.
+2 Es kann die Bewilligung für Pilotversuche, die sich bewährt haben, um höchstens
 
-2 Die Pilotversuche dürfen die gesetzlichen Ansprüche der Leistungsempfänger nicht
-
-beeinträchtigen.
-
-218
-219
-220
-
-SR 830.1
-SR 831.10
-Eingefügt durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
-1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
-221 Eingefügt durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
-1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
-
-33
-
-831.20
-
-Invalidenversicherung
-
-3 Der Bundesrat kann Pilotversuche, die sich bewährt haben, während höchstens vier
-
-Jahren weiterführen.
-4 Für die Finanzierung können Mittel der Versicherung herangezogen werden.
+vier Jahre verlängern.
+3 Für die Finanzierung können Mittel der Versicherung herangezogen werden.
 
 Fünfter Abschnitt: Die Rechtspflege- und Strafbestimmungen
-Art. 69222
+Art. 69276
 
 Besonderheiten der Rechtspflege
 
-1 In Abweichung von den Artikeln 52 und 58 ATSG223 sind die nachstehenden
+1 In Abweichung von den Artikeln 52 und 58 ATSG277 sind die nachstehenden
 
 Verfügungen wie folgt anfechtbar:
 a.
 
+273
+274
+
+275
+276
+277
+
+42
+
 Verfügungen der kantonalen IV-Stellen: direkt vor dem Versicherungsgericht am Ort der IV-Stelle;
 
-b.224 Verfügungen der IV-Stelle für Versicherte im Ausland: direkt beim Bundesverwaltungsgericht.225
+Eingefügt durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
+1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
+Eingefügt durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision)
+(AS 2003 3837 3853; BBl 2001 3205). Fassung gemäss Ziff. I des BG vom 6. Okt. 2006
+(5. IV-Revision), in Kraft seit 1. Juli 2007 (AS 2007 5129 5147; BBl 2005 4459).
+Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10).
+Fassung gemäss Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+SR 830.1
+
+831.20
+
+IVG
+
+b.278 Verfügungen der IV-Stelle für Versicherte im Ausland: direkt beim Bundesverwaltungsgericht.279
 1bis Abweichend von Artikel 61 Buchstabe a ATSG ist das Beschwerdeverfahren bei
 Streitigkeiten um die Bewilligung oder die Verweigerung von IV-Leistungen vor
 dem kantonalen Versicherungsgericht kostenpflichtig. Die Kosten werden nach dem
 Verfahrensaufwand und unabhängig vom Streitwert im Rahmen von 200–1000
-Franken festgelegt.226
-2 Über
+Franken festgelegt.280
+2 Absatz 1bis
 
-Beschwerden von Personen im Ausland entscheidet in Abweichung von
-Artikel 58 Absatz 2 ATSG das Bundesverwaltungsgericht. Der Bundesrat kann
-vorsehen, dass diese Zuständigkeit dem Versicherungsgericht des Kantons zugewiesen wird, in welchem der Arbeitgeber des Versicherten seinen Wohnsitz oder Sitz
-hat. Artikel 85bis Absätze 2 und 3 AHVG227 gilt sinngemäss.228
+sowie Artikel 85bis Absatz 3 AHVG281 gelten sinngemäss für das
+Verfahren vor dem Bundesverwaltungsgericht.282
 
-222
-223
-224
-225
-226
-227
-228
+3 Gegen Entscheide der kantonalen Schiedsgerichte nach Artikel 27bis kann nach
+dem Bundesrechtspflegegesetz vom 16. Dezember 1943283 Verwaltungsgerichtsbeschwerde beim Eidgenössischen Versicherungsgericht284 erhoben werden.285
 
-34
+Art. 70
 
-Fassung gemäss Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
-Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
-SR 830.1
+Strafbestimmungen
+
+Die Artikel 87–91 AHVG286 finden Anwendung auf Personen, die in einer in diesen
+Bestimmungen umschriebenen Weise die Vorschriften der Invalidenversicherung
+verletzen.
+
+278
+279
+280
+281
+282
+283
+
+284
+285
+286
+
 Fassung gemäss Ziff. IV 2 des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2007
 (AS 2006 2003; BBl 2005 3079).
 Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Juli 2006
@@ -2254,45 +2960,8 @@ Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Juli 2006
 Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Juli 2006
 (AS 2006 2003 2006; BBl 2005 3079).
 SR 831.10
-Fassung gemäss Anhang Ziff. 108 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
-
-831.20
-
-IVG
-
-3 Gegen Entscheide der kantonalen Schiedsgerichte nach Artikel 27bis kann nach
-dem Bundesrechtspflegegesetz vom 16. Dezember 1943229 Verwaltungsgerichtsbeschwerde beim Eidgenössischen Versicherungsgericht erhoben werden.230
-Art. 70
-
-Strafbestimmungen
-
-Die Artikel 87–91 AHVG231 finden Anwendung auf Personen, die in einer in diesen
-Bestimmungen umschriebenen Weise die Vorschriften der Invalidenversicherung
-verletzen.
-
-Zweiter Teil: Die Förderung der Invalidenhilfe
-I. ...
-Art. 71232
-
-II. Die Beiträge an Institutionen
-Art. 72233
-Art. 73
-
-Anstalten, Werkstätten und Wohnheime
-
-1 Die Versicherung gewährt Beiträge an die Errichtung, den Ausbau und die Erneue-
-
-rung von öffentlichen und gemeinnützigen privaten Anstalten und Werkstätten, die
-in wesentlichem Umfang Eingliederungsmassnahmen durchführen. Ausgeschlossen
-
-229
-
-230
-231
-232
-233
-
+Fassung gemäss Ziff. IV 2 des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2007
+(AS 2006 2003; BBl 2005 3079).
 [BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
 767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450,
 1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang
@@ -2308,67 +2977,31 @@ Art. 11 Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang 
 2004 1985 Anhang Ziff. II 1 4719 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7.
 AS 2006 1205 Art. 131 Abs. 1]. Siehe heute das Bundesgerichtsgesetz vom 17. Juni 2005
 (SR 173.110).
+Heute: Beschwerde in öffentlich-rechtlichen Angelegenheiten beim Bundesgericht.
 Eingefügt durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
 1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
 SR 831.10
-Aufgehoben gemäss Ziff. I des BG vom 22. März 1991 (3. IV-Revision)
-(AS 1991 2377; BBl 1988 II 1333).
-Aufgehoben durch Ziff. I des BG vom 9. Okt. 1986 (AS 1987 447; BBl 1985 I 17).
 
-35
+43
 
 831.20
 
 Invalidenversicherung
 
-sind Anstalten und Werkstätten, die der stationären Durchführung von medizinischen Massnahmen dienen.234
-2 Die Versicherung kann Beiträge gewähren:
+Zweiter Teil: Die Förderung der Invalidenhilfe
+I. ...
+Art. 71287
 
-a.
-
-an den Betrieb von Einrichtungen gemäss Absatz 1;
-
-b.235 an die Errichtung, den Ausbau und die Erneuerung von öffentlichen und
-gemeinnützigen privaten Werkstätten für Dauerbeschäftigung von Invaliden
-und an die durch die Beschäftigung von Invaliden entstehenden zusätzlichen
-Betriebskosten. Als Dauerbeschäftigung gilt auch eine Tätigkeit, die keinen
-wirtschaftlichen Nutzen bringt;
-c.236 an die Errichtung, den Ausbau und die Erneuerung von Wohnheimen zur
-dauernden oder vorübergehenden Unterbringung von Invaliden und an die
-dadurch entstehenden zusätzlichen Betriebskosten; andere kollektive Wohnformen, welche durch solche Wohnheime geführt werden, sind diesen
-gleichgestellt.
-3 Die Beiträge nach den Absätzen 1 und 2 werden weiterhin ausgerichtet, wenn die
-
-in den genannten Einrichtungen untergebrachten Personen das Rentenalter der AHV
-erreichen.237
-4 Beiträge
-
-nach Absatz 2 Buchstaben b und c werden unter der Voraussetzung
-gewährt, dass eine kantonale oder interkantonale Planung den spezifischen Bedarf
-nachweist. Das Bundesamt genehmigt die Bedarfsplanung der Kantone mittels einer
-Verfügung, die mit Vorbehalten und Auflagen verbunden werden kann. Es regelt das
-Verfahren für die Einreichung der Bedarfsplanung der Kantone und legt die Genehmigungskriterien fest.238
-
+II. Die Beiträge an Institutionen
+Art. 72288
+Art. 73289
 Art. 74
 
-Organisationen der privaten Invalidenhilfe und Ausbildungsstätten
-für Fachpersonal
+Organisationen der privaten Invalidenhilfe290
 
 1 Die Versicherung gewährt den sprachregional oder national tätigen Dachorganisa-
 
-tionen der privaten Invalidenfachhilfe oder Invalidenselbsthilfe sowie den Ausbildungsstätten für Fachpersonal der beruflichen Eingliederung Beiträge, insbesondere
-an die Kosten der Durchführung folgender Aufgaben:239
-
-234
-235
-236
-237
-
-238
-239
-
-36
-
+tionen der privaten Invalidenfachhilfe oder Invalidenselbsthilfe Beiträge, insbesondere an die Kosten der Durchführung folgender Aufgaben:291
 a.
 
 Beratung und Betreuung Invalider;
@@ -2377,51 +3010,68 @@ b.
 
 Beratung der Angehörigen Invalider;
 
-Fassung gemäss Ziff. I des BG vom 9. Okt. 1986, in Kraft seit 1. Juli 1987
-(AS 1987 447 455; BBl 1985 I 17).
-Fassung gemäss Ziff. II des BG vom 30. Juni 1972, in Kraft seit 1. Jan. 1973
-(AS 1972 2483; BBl 1971 II 1057).
-Fassung gemäss Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
-1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
-Eingefügt durch Ziff. 1 des BG vom 9. Okt. 1986, in Kraft seit 1. Juli 1987
-(AS 1987 447 455; BBl 1985 I 17). Siehe auch Abs. 2 der SchlB Änd. der IVV vom
-21. Jan. 1987 (SR 831.201).
-Eingefügt durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
-1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
-Fassung gemäss Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
-1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
-
-831.20
-
-IVG
-
 c.
 
 Kurse zur Ertüchtigung Invalider;
 
 d.
 
-Aus- und Weiterbildung von Lehr- und Fachpersonal zur Betreuung, Ausbildung und beruflichen Eingliederung Invalider.
+…292
 
 2 Die Beiträge werden weiterhin ausgerichtet, wenn die betroffenen Invaliden das
 
-Rentenalter der AHV erreichen.240
+Rentenalter der AHV erreichen.293
+
+287
+288
+289
+
+290
+
+291
+
+292
+
+293
+
+44
+
+Aufgehoben gemäss Ziff. I des BG vom 22. März 1991 (3. IV-Revision)
+(AS 1991 2377; BBl 1988 II 1333).
+Aufgehoben durch Ziff. I des BG vom 9. Okt. 1986 (AS 1987 447; BBl 1985 I 17).
+Aufgehoben durch Ziff. II 25 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), mit Wirkung
+seit 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029). Siehe auch die UeB dieser Änd.
+am Ende dieses Textes.
+Fassung gemäss Ziff. II 25 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+Fassung gemäss Ziff. II 25 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+Aufgehoben durch Ziff. II 25 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), mit Wirkung
+seit 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+Eingefügt durch Ziff. 1 des BG vom 9. Okt. 1986, in Kraft seit 1. Juli 1987
+(AS 1987 447 455; BBl 1985 I 17). Siehe auch Abs. 2 der SchlB Änd. der IVV vom
+21. Jan. 1987 (SR 831.201).
+
+831.20
+
+IVG
+
 Art. 75
 
 Gemeinsame Bestimmungen
 
-1 Der Bundesrat setzt die Höchstgrenzen der Beiträge nach den Artikeln 73 und 74
+1 Der Bundesrat setzt die Höchstgrenzen der Beiträge nach Artikel 74 fest.294 Er
 
-fest. Er kann deren Ausrichtung von weiteren Voraussetzungen abhängig machen
-oder mit Auflagen verbinden. Das Bundesamt regelt die Berechnung der Beiträge
-und die Einzelheiten der Anspruchsvoraussetzungen.241
-2 Soweit auf Grund anderer Bundesgesetze Beiträge an Aufwendungen im Sinne der
+kann deren Ausrichtung von weiteren Voraussetzungen abhängig machen oder mit
+Auflagen verbinden. Das Bundesamt regelt die Berechnung der Beiträge und die
+Einzelheiten der Anspruchsvoraussetzungen.295
+2 Soweit auf Grund anderer Bundesgesetze Beiträge an Aufwendungen im Sinne von
 
-Artikel 72–74 gewährt werden, entfällt ein Anspruch auf Beiträge der Versicherung.242
-Art. 75bis243
+Artikel 74 gewährt werden, entfällt ein Anspruch auf Beiträge der Versicherung.296
+Art. 75bis297
 
 III. ...
-Art. 76244
+Art. 76298
 
 Dritter Teil: Die Finanzierung
 Art. 77
@@ -2432,125 +3082,103 @@ Aufbringung der Mittel
 auf Grund dieses Gesetzes zu erbringenden Leistungen werden finanziert
 
 durch:
-
-240
-
-241
-242
-243
-
-244
-
 a.
 
 die Beiträge der Versicherten und der Arbeitgeber gemäss den Artikeln 2
 und 3;
 
-b.
+b.299 die Beiträge des Bundes;
+bbis.300 Einnahmen, die sich aus der für die Versicherung bestimmten Anhebung
+der Mehrwertsteuersätze ergeben;
 
-die Beiträge der öffentlichen Hand;
+294
 
-Eingefügt durch Ziff. 1 des BG vom 9. Okt. 1986, in Kraft seit 1. Juli 1987
-(AS 1987 447 455; BBl 1985 I 17). Siehe auch Abs. 2 der SchlB Änd. der IVV vom
-21. Jan. 1987 (SR 831.201).
+295
+296
+
+297
+
+298
+299
+
+300
+
+Fassung gemäss Ziff. II 25 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1.
+Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
 Fassung gemäss Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
 1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
-Siehe jedoch die Art. 4 Abs. 2 Bst. b sowie 7 Abs. 3 des BG vom 5. Okt. 1984 über die
-Leistungen des Bundes für den Straf- und Massnahmenvollzug (SR 341).
+Fassung gemäss Ziff. II 25 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
 Eingefügt durch Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
 Sozialversicherungsrechts (SR 830.1). Aufgehoben durch Anhang Ziff. 108 des
 Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007
 (SR 173.32).
 Aufgehoben durch Anhang Ziff. 1 des BG vom 23 Juni 2000 (AS 2000 2677;
 BBl 1999 4983).
+Fassung gemäss Ziff. II 25 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+Eingefügt durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
+1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
 
-37
+45
 
 831.20
 
 Invalidenversicherung
 
-bbis.245 Einnahmen, die sich aus der für die Versicherung bestimmten Anhebung
-der Mehrwertsteuersätze ergeben;
-c.246 die Zinsen des Ausgleichsfonds;
-d.247 die Einnahmen aus dem Rückgriff auf haftpflichtige Dritte.
-2 Die Hilflosenentschädigung wird ausschliesslich durch die öffentliche Hand finan-
+c.301 die Zinsen des Ausgleichsfonds;
+d.302 die Einnahmen aus dem Rückgriff auf haftpflichtige Dritte.
+2 Die Hilflosenentschädigung wird ausschliesslich durch den Bund finanziert.303
 
-ziert.248
-Art. 78249
+Art. 78304
 
-Beiträge der öffentlichen Hand
+Bundesbeitrag305
 
-1 An der Finanzierung der jährlichen Ausgaben der Versicherung beteiligen sich:
+1 Der
 
-a.
+Bundesbeitrag beläuft sich auf 37,7 Prozent der jährlichen Ausgaben der
+Versicherung; davon wird der Beitrag an die Hilflosenentschädigung nach Artikel 77
+Absatz 2 abgezogen.306
 
-der Bund mit 37,5 Prozent der Gesamtausgaben der Versicherung; davon
-abgezogen wird der Beitrag an die Hilflosenentschädigung nach Absatz 2
-Buchstabe a;
+2 Artikel 104 AHVG307 ist sinngemäss anwendbar.
 
-b.
+Art. 78bis 308
 
-die Kantone mit 12,5 Prozent der Gesamtausgaben der Versicherung; davon
-abgezogen wird der Beitrag an die Hilflosenentschädigung nach Absatz 2
-Buchstabe b.
+301
+302
+303
 
-2 Die Hilflosenentschädigung wird finanziert:
+304
 
-a.
+305
 
-durch den Bund zu 87,5 Prozent;
+306
 
-b.
+307
+308
 
-durch die Kantone zu 12,5 Prozent.
+46
 
-3 Die Artikel 104 und 107 Absatz 2 AHVG250 sind sinngemäss anwendbar.
-
-Art. 78bis 251
-
-Berechnung der Kantonsbeiträge
-
-Der Bundesrat ordnet die Berechnung der Kantonsbeiträge nach Anhörung der Kantonsregierungen. Dabei sind massgebend:
-
-245
-246
-247
-248
-
-249
-
-250
-251
-
-38
-
-a.
-
-die den Versicherten in jedem Kanton zugesprochenen individuellen Geldund Sachleistungen;
-
-b.
-
-die Finanzkraft der Kantone.
-
-Eingefügt durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
-1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
 Eingefügt durch Ziff. II 1 des BG vom 24. Juni 1977 (9. AHV-Revision), in Kraft seit
 1. Jan. 1979 (AS 1978 391 419; BBl 1976 III 1).
 Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1986
 (AS 1985 2002 2004; BBl 1981 III 737).
 Aufgehoben durch Ziff. I des BG vom 9. Okt. 1986 (AS 1987 447; BBl 1985 I 17).
-Fassung gemäss Ziff. I 5 des BG vom 8. Okt. 1999 zum Abk. zwischen der
-Schweizerischen Eidgenossenschaft einerseits und der EG sowie ihren Mitgliedstaaten
-andererseits über die Freizügigkeit, in Kraft seit 1. Juni 2002 (AS 2002 701 722;
-BBl 1999 6128).
-Fassung gemäss Ziff. I 5 des BG vom 8. Okt. 1999 zum Abk. zwischen der
-Schweizerischen Eidgenossenschaft einerseits und der EG sowie ihren Mitgliedstaaten
-andererseits über die Freizügigkeit, in Kraft seit 1. Juni 2002 (AS 2002 701 722;
-BBl 1999 6128).
+Fassung gemäss Ziff. II 25 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+Fassung gemäss Ziff. II 25 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029). Siehe auch die UeB dieser Änd. am
+Ende dieses Textes.
+Fassung gemäss Ziff. I 5 des BG vom 22. Juni 2007 über die Änd. von Erlassen im
+Rahmen des Übergangs zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5953 5955;
+BBl 2007 645).
+Fassung gemäss Ziff. I 5 des BG vom 22. Juni 2007 über die Änd. von Erlassen im
+Rahmen des Übergangs zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5953 5955;
+BBl 2007 645). Siehe auch die UeB Änd. 6.10.2006 am Ende dises Textes.
 SR 831.10
-Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1986
-(AS 1985 2002 2004; BBl 1981 III 737).
+Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984 (AS 1985 2002; BBl 1981 III 737).
+Aufgehoben durch Ziff. II 25 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), mit Wirkung
+seit 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
 
 831.20
 
@@ -2562,49 +3190,44 @@ Rechnungsführung
 
 1 Dem
 
-Ausgleichsfonds gemäss Artikel 107 AHVG252 werden alle Einnahmen
+Ausgleichsfonds gemäss Artikel 107 AHVG309 werden alle Einnahmen
 gemäss Artikel 77 gutgeschrieben und alle Ausgaben gemäss den Artikeln 4–51, 66–
-68 und 73–76 sowie die Ausgaben auf Grund des Regresses nach den Artikeln 72–
-75 ATSG253 belastet.254
-
+68 und 74–76 sowie die Ausgaben auf Grund des Regresses nach den Artikeln 72–
+75 ATSG310 belastet.311
 2 Über Einnahmen und Ausgaben der Invalidenversicherung ist gesondert Rechnung
 
-zu führen.
-Art. 80255
+zu führen.312
+Art. 80313
 
 Überwachung des finanziellen Gleichgewichts
 
-Die Bestimmungen des AHVG256 betreffend die Überwachung des finanziellen
+Die Bestimmungen des AHVG314 betreffend die Überwachung des finanziellen
 Gleichgewichts sind sinngemäss anwendbar.
 
-Vierter Teil:257 Verhältnis zum europäischen Recht
-Art. 80a258
-1 Für die in Artikel 2 der Verordnung Nr. 1408/71259 bezeichneten Personen und in
+Vierter Teil:315 Verhältnis zum europäischen Recht
+Art. 80a316
+1 Für die in Artikel 2 der Verordnung Nr. 1408/71317 bezeichneten Personen und in
 Bezug auf die in Artikel 4 dieser Verordnung vorgesehenen Leistungen, soweit sie
 im Anwendungsbereich dieses Gesetzes liegen, gelten auch:
 
-a.
+309
+310
+311
 
-252
-253
-254
-255
-256
-257
+312
+313
+314
+315
 
-258
+316
 
-259
+317
 
-260
-261
-
-das Abkommen vom 21. Juni 1999260 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren
-Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) in der Fassung des Protokolls vom 26. Oktober 2004261 über die Ausdehnung des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten,
 SR 831.10
 SR 830.1
-Fassung gemäss Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
-1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
+Fassung gemäss Ziff. II 25 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+Siehe auch die UeB Änd. 6.10.2006 am Ende dises Textes.
 Fassung gemäss Ziff. I des BG vom 9. Okt. 1986, in Kraft seit 1. Jan. 1988
 (AS 1987 447 455; BBl 1985 I 17).
 SR 831.10
@@ -2623,18 +3246,21 @@ Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren
 Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils
 gültigen Fassung des Freizügigkeitsabkommens (SR 0.831.109.268.1) bzw. des
 revidierten EFTA-Übereinkommens.
-SR 0.142.112.681
-AS 2006 995
 
-39
+47
 
 831.20
 
 Invalidenversicherung
 
-sein Anhang II und die Verordnungen Nr. 1408/71 und Nr. 574/72262 in ihrer
+das Abkommen vom 21. Juni 1999318 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren
+Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) in der Fassung des Protokolls vom 26. Oktober 2004319 über die Ausdehnung des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten,
+sein Anhang II und die Verordnungen Nr. 1408/71 und Nr. 574/72320 in ihrer
 angepassten Fassung;
-b.263 das Übereinkommen vom 4. Januar 1960264 zur Errichtung der Europäischen
+
+a.
+
+b.321 das Übereinkommen vom 4. Januar 1960322 zur Errichtung der Europäischen
 Freihandelsassoziation in der Fassung des Abkommens vom 21. Juni 2001
 zur Änderung des Übereinkommens, sein Anhang K und Anlage 2 zu
 Anhang K sowie die Verordnungen Nr. 1408/71 und Nr. 574/72 in ihrer
@@ -2644,36 +3270,34 @@ angepassten Fassung.
 päischen Gemeinschaft» verwenden, sind darunter die Staaten zu verstehen, für die
 das in Absatz 1 Buchstabe a genannte Abkommen gilt.
 
-Fünfter Teil:265 Schluss- und Übergangsbestimmungen
-Art. 81266
+Fünfter Teil:323 Schluss- und Übergangsbestimmungen
+Art. 81324
 Art. 82
 
 Änderung des AHVG
 
-Das AHVG267 wird wie folgt geändert:
-Art. 9 Abs. 2 Bst. d Satz 2268
+Das AHVG325 wird wie folgt geändert:
+Art. 9 Abs. 2 Bst. d Satz 2326
 ...
-Art. 18 Abs. 1 Satz 2269
-...
-Art. 20 Abs. 3270
-...
-Art. 21 Abs. 3271
+Art. 18 Abs. 1 Satz 2327
 ...
 
-262
+318
+319
+320
 
-263
-264
-265
-266
-267
-268
-269
-270
-271
+321
+322
+323
+324
+325
+326
+327
 
-40
+48
 
+SR 0.142.112.681
+AS 2006 995
 Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der
 Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf
 Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der
@@ -2686,53 +3310,48 @@ des Sozialversicherungsrechts (SR 830.1).
 SR 831.10. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 Diese Bestimmung hat heute eine neue Fassung.
 Dieser Satz ist heute aufgehoben.
-Diese Bestimmung heute eine neue Fassung.
-Diese Bestimmung hat heute eine neue Fassung.
 
 831.20
 
 IVG
 
-Art. 22 Abs. 1 und 3 Satz 2272
+Art. 20 Abs. 3328
 ...
-Art. 24bis 273
+Art. 21 Abs. 3329
 ...
-Art. 25 Abs. 2 Satz 3274
+Art. 22 Abs. 1 und 3 Satz 2330
 ...
-Art. 26 Abs. 2 Satz 3275
+Art. 24bis 331
 ...
-Art. 28bis 276
+Art. 25 Abs. 2 Satz 3332
+...
+Art. 26 Abs. 2 Satz 3333
+...
+Art. 28bis 334
 ...
 Art. 33bis
 ...
-Art. 85 Abs. 1 Satz 3 und Abs. 2277
+Art. 85 Abs. 1 Satz 3 und Abs. 2335
 ...
 Art. 83
 
 Änderung anderer Bundesgesetze
 
-1 ...278
-2 ...279
+1 ...336
+2 ...337
 
-Art. 84280
-Art. 85
+328
+329
+330
+331
+332
+333
+334
+335
+336
 
-Übergangsbestimmung
-
-1 Vor
-
-dem Inkrafttreten dieses Gesetzes invalid gewordene Personen sind nach
-Massgabe der gesetzlichen Bestimmungen anspruchsberechtigt. Dabei wird angenommen, die Invalidität sei im Zeitpunkt des Inkrafttretens dieses Gesetzes eingetreten.
-2–3 ...281
-
-272
-273
-274
-275
-276
-277
-278
-
+Diese Bestimmung heute eine neue Fassung.
+Diese Bestimmung hat heute eine neue Fassung.
 Dieser Art. ist heute aufgehoben.
 Diese Bestimmung ist heute aufgehoben.
 Dieser Art. hat heute eine neue Fassung.
@@ -2741,17 +3360,26 @@ Dieser Art. hat heute eine neue Fassung.
 Dieser Art. ist heute aufgehoben.
 Aufgehoben durch Anhang Ziff. 14 des BG vom 16. Dez. 1994 (AS 1995 1227;
 BBl 1991 III 1).
-279 Aufgehoben durch Ziff. I des BG vom 9. Okt. 1986 (AS 1987 447; BBl 1985 I 17).
-280 Aufgehoben durch Ziff. II 410 des BG vom 15. Dez. 1989 über die Genehmigung
-kantonaler Erlasse durch den Bund (AS 1991 362; BBl 1988 II 1333).
-281 Aufgehoben durch Ziff. I des BG vom 9. Okt. 1986 (AS 1987 447; BBl 1985 I 17).
+337 Aufgehoben durch Ziff. I des BG vom 9. Okt. 1986 (AS 1987 447; BBl 1985 I 17).
 
-41
+49
 
 831.20
-Art. 86
 
 Invalidenversicherung
+
+Art. 84338
+Art. 85
+
+Übergangsbestimmung
+
+1 Vor
+
+dem Inkrafttreten dieses Gesetzes invalid gewordene Personen sind nach
+Massgabe der gesetzlichen Bestimmungen anspruchsberechtigt. Dabei wird angenommen, die Invalidität sei im Zeitpunkt des Inkrafttretens dieses Gesetzes eingetreten.
+2–3 ...339
+
+Art. 86
 
 Inkrafttreten und Vollzug
 
@@ -2760,12 +3388,12 @@ Inkrafttreten und Vollzug
 rechtzeitige Einführung der Versicherung zu treffen.
 2 Der Bundesrat ist mit dem Vollzug beauftragt und erlässt die hiezu erforderlichen
 Verordnungen. Er kann die Kompetenz zum Erlass solcher Bestimmungen an das
-Bundesamt weiterdelegieren.282
+Bundesamt weiterdelegieren.340
 
-Datum des Inkrafttretens: 1. Jan. 1960283
-Art. 27 Abs. 1 und 2, 53–59, 60 Abs. 2, 62, 64, 66, 67 Abs. 1, 81, 84: 15. Oktober 1959284
+Datum des Inkrafttretens: 1. Jan. 1960341
+Art. 27 Abs. 1 und 2, 53–59, 60 Abs. 2, 62, 64, 66, 67 Abs. 1, 81, 84: 15. Oktober 1959342
 
-Schlussbestimmungen der Änderung vom 24. Juni 1977285
+Schlussbestimmungen der Änderung vom 24. Juni 1977343
 (9. AHV-Revision)
 a. ...
 b. Anpassung des Zuschlages zum durchschnittlichen Jahreseinkommen
@@ -2776,41 +3404,41 @@ d. Besitzstandwahrung bei den laufenden ausserordentlichen Zusatzrenten
 und einfachen Invalidenrenten ohne Einkommensgrenzen für Ehefrauen und
 geschiedene Frauen
 1 ...
-2 Laufende ausserordentliche einfache Invalidenrenten ohne Einkommensgrenze für
 
-Ehefrauen und geschiedene Frauen werden auch nach dem Inkrafttreten der neunten
-AHV-Revision zu den bisher geltenden Voraussetzungen weitergewährt.
-e.286 Haftung der Versicherung und Anwendung des Rückgriffs auf
-haftpflichtige Dritte
-Artikel 11 IVG und die Artikel 72–75 ATSG287 gelten für Fälle, in denen das ersatzbegründende Ereignis nach dem Inkrafttreten dieser Bestimmungen eingetreten ist.
+338
+339
+340
+341
+342
+343
 
-282
-283
-284
-285
-286
-287
+50
 
-42
-
+Aufgehoben durch Ziff. II 410 des BG vom 15. Dez. 1989 über die Genehmigung
+kantonaler Erlasse durch den Bund (AS 1991 362; BBl 1988 II 1333).
+Aufgehoben durch Ziff. I des BG vom 9. Okt. 1986 (AS 1987 447; BBl 1985 I 17).
 Zweiter Satz eingefügt durch Ziff. I des BG vom 21. März 2003 (4. IV-Revision), in Kraft
 seit 1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
 BRB vom 28. Sept. 1959 (AS 1959 853).
 BRB vom 28. Sept. 1959 (AS 1959 853).
 AS 1978 391 III 2; BBl 1976 III 1
-Fassung gemäss Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
-Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
-SR 830.1
 
 831.20
 
 IVG
 
+2 Laufende ausserordentliche einfache Invalidenrenten ohne Einkommensgrenze für
+
+Ehefrauen und geschiedene Frauen werden auch nach dem Inkrafttreten der neunten
+AHV-Revision zu den bisher geltenden Voraussetzungen weitergewährt.
+e.344 Haftung der Versicherung und Anwendung des Rückgriffs auf
+haftpflichtige Dritte
+Artikel 11 IVG und die Artikel 72–75 ATSG345 gelten für Fälle, in denen das ersatzbegründende Ereignis nach dem Inkrafttreten dieser Bestimmungen eingetreten ist.
 f. Aufhebung früherer Übergangsbestimmungen
 Die Übergangsbestimmungen zur Invalidenversicherung im Bundesgesetz vom
-30. Juni 1972288 über die achte AHV-Revision (Abschn. VIII/2) werden aufgehoben.
+30. Juni 1972346 über die achte AHV-Revision (Abschn. VIII/2) werden aufgehoben.
 
-Schlussbestimmungen der Änderung vom 9. Oktober 1986289
+Schlussbestimmungen der Änderung vom 9. Oktober 1986347
 (2. IV-Revision)
 1 Die neue Fassung von Artikel 28 gilt mit folgenden Einschränkungen von ihrem
 
@@ -2822,7 +3450,7 @@ innert eines Jahres seit dem Inkrafttreten dieses Gesetzes in Revision zu ziehen
 Voraussetzungen des Härtefalls erfüllt sind.
 3 Der Bundesrat regelt den Übergang zum neuen Recht für Versicherte im Ausland.
 
-Schlussbestimmungen der Änderung vom 22. März 1991290
+Schlussbestimmungen der Änderung vom 22. März 1991348
 (3. IV-Revision)
 1 Die Kantone verwirklichen die neue Organisation innert drei Jahren nach Inkraft-
 
@@ -2831,11 +3459,30 @@ treten dieses Gesetzes.
 
 Bund spätestens zwei Jahre nach Inkrafttreten dieses Gesetzes zur Genehmigung.
 
-Schlussbestimmungen der Änderungen vom 7. Oktober 1994291
+344
+345
+346
+347
+348
+
+Fassung gemäss Anhang Ziff. 8 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+SR 830.1
+AS 1972 2483
+AS 1987 447 III; BBl 1985 I 17
+AS 1991 2377 III; BBl 1988 II 1333
+
+51
+
+831.20
+
+Invalidenversicherung
+
+Schlussbestimmungen der Änderung vom 7. Oktober 1994349
 (10. AHV-Revision)
 1 Die Buchstaben c Absätze 1–9, f Absatz 2 und g Absatz 1 der Übergangsbestim-
 
-mungen zum AHVG292 gelten sinngemäss.
+mungen zum AHVG350 gelten sinngemäss.
 2 ...
 3 Artikel 9 Absatz 3 gilt auch für Versicherungsfälle, die vor dem Inkrafttreten die-
 
@@ -2846,25 +3493,7 @@ entsteht aber frühestens im Zeitpunkt des Inkrafttretens.
 Übergangsbestimmungen zu Artikel 18 Absatz 2 AHVG sind sinngemäss
 anwendbar.
 
-288
-289
-290
-291
-292
-
-AS 1972 2483
-AS 1987 447 III; BBl 1985 I 17
-AS 1991 2377 III; BBl 1988 II 1333
-AS 1996 2466 Ziff. II 2; BBl 1990 II 1
-SR 831.10
-
-43
-
-831.20
-
-Invalidenversicherung
-
-Schlussbestimmungen der Änderung vom 23. Juni 2000293
+Schlussbestimmungen der Änderung vom 23. Juni 2000351
 1 Schweizer
 
 Bürger, die in einem Mitgliedstaat der Europäischen Gemeinschaft
@@ -2873,11 +3502,11 @@ können ihr während höchstens sechs aufeinander folgenden Jahren ab dem Zeitpu
 des Inkrafttretens dieses Gesetzes weiterhin angeschlossen bleiben. Diejenigen
 Personen, die das 50. Altersjahr bei Inkrafttreten dieses Gesetzes bereits vollendet
 haben, können die Versicherung bis zum Eintritt des ordentlichen Rentenalters
-weiterführen.294
+weiterführen.352
 
 2 Schweizer Bürger, die in einem Staat ausserhalb der Europäischen Gemeinschaft
 
-leben und zum Zeitpunkt des Inkrafttretens dieses Gesetzes der freiwilligen Versicherung angehören, können so lange versichert bleiben, als sie die Versicherungsbedingungen erfüllen.295
+leben und zum Zeitpunkt des Inkrafttretens dieses Gesetzes der freiwilligen Versicherung angehören, können so lange versichert bleiben, als sie die Versicherungsbedingungen erfüllen.353
 3 Personen, welche im Zeitpunkt der Entstehung des Rentenanspruchs der freiwilli-
 
 gen Versicherung angehören, haben auch dann einen Anspruch auf eine Invalidenrente, wenn ihnen auf Grund von Artikel 6 Absatz 1bis keine Rente zustünde.
@@ -2892,39 +3521,38 @@ Fürsorgeleistungen für invalide schweizerische Staatsangehörige im
 Ausland werden auch nach dem Inkrafttreten des vorliegenden Gesetzes in der Höhe
 des bisherigen Betrages ausgerichtet, solange sie die einkommensmässigen Voraussetzungen dafür erfüllen.
 
-Schlussbestimmungen der Änderung vom 14. Dezember 2001296
-1 Personen, die in Island, Liechtenstein oder Norwegen leben und bei Inkrafttreten
+349
+350
+351
+352
+353
 
-des Bundesgesetzes betreffend die Bestimmungen über die Personenfreizügigkeit im
-Abkommen vom 21. Juni 2001297 zur Änderung des Übereinkommens zur Errichtung der Europäischen Freihandelsassoziation der freiwilligen Versicherung angehören, können ihr während höchstens sechs aufeinander folgenden Jahren ab dem
-Zeitpunkt des Inkrafttretens der Änderung vom 14. Dezember 2001 weiterhin angeschlossen bleiben. Personen, die das 50. Altersjahr bei Inkrafttreten dieser Änderung
-bereits vollendet haben, können die Versicherung bis zu ihrem Eintritt in das ordentliche Rentenalter weiterführen.
+52
 
-293
-294
-295
-296
-297
-
-44
-
+AS 1996 2466 Ziff. II 2; BBl 1990 II 1
+SR 831.10
 AS 2000 2677 2684 Anhang Ziff. 1; BBl 1999 4983
 In Kraft seit 1. April 2001.
 In Kraft seit 1. April 2001.
-AS 2002 685; BBl 2001 4963
-SR 0.632.31
 
 831.20
 
 IVG
 
+Schlussbestimmungen der Änderung vom 14. Dezember 2001354
+1 Personen, die in Island, Liechtenstein oder Norwegen leben und bei Inkrafttreten
+
+des Bundesgesetzes betreffend die Bestimmungen über die Personenfreizügigkeit im
+Abkommen vom 21. Juni 2001355 zur Änderung des Übereinkommens zur Errichtung der Europäischen Freihandelsassoziation der freiwilligen Versicherung angehören, können ihr während höchstens sechs aufeinander folgenden Jahren ab dem
+Zeitpunkt des Inkrafttretens der Änderung vom 14. Dezember 2001 weiterhin angeschlossen bleiben. Personen, die das 50. Altersjahr bei Inkrafttreten dieser Änderung
+bereits vollendet haben, können die Versicherung bis zu ihrem Eintritt in das ordentliche Rentenalter weiterführen.
 2 Laufende Fürsorgeleistungen an schweizerische Staatsangehörige in Island, Liech-
 
 tenstein oder Norwegen werden auch nach dem Inkrafttreten der Änderung vom
 14. Dezember 2001 im bisherigen Betrag ausgerichtet, solange die einkommensmässigen Voraussetzungen dafür erfüllt sind.
 
 Schlussbestimmungen der Änderung vom 21. März 2003
-(4. IV-Revision)298
+(4. IV-Revision)356
 a. Erhöhung der Hilflosenentschädigungen; Überführung der Pflegebeiträge
 für hilflose Minderjährige und der Beiträge an die Kosten der Hauspflege in die
 Hilflosenentschädigung
@@ -2947,6 +3575,21 @@ der Hauspflege zustand, ist eine Vergleichsrechnung vorzunehmen. Ist die neurech
 früheren Leistungen erst ab dem ersten Tag des zweiten Monats, welcher der Zustellung der Verfügung folgt, durch die neurechtliche Hilflosenentschädigung ersetzt. Ist
 die neurechtliche Hilflosenentschädigung höher als die früheren Leistungen, so sind
 die Absätze 2 oder 3 anwendbar.
+
+354
+355
+356
+
+AS 2002 685; BBl 2001 4963
+SR 0.632.31
+AS 2003 3837 Ziff. II; BBl 2001 3205
+
+53
+
+831.20
+
+Invalidenversicherung
+
 5 Massgebend für die Vergleichsrechnung nach Absatz 4 sind:
 
 a.
@@ -2961,17 +3604,6 @@ bei den Beiträgen an die Kosten der Hauspflege: der durchschnittlich monatlich 
 
 für die Hauspflege im Ausland werden auch nach Inkrafttreten dieser Gesetzesänderung im bisherigen Betrag ausgerichtet, solange die Anspruchsvoraussetzungen
 dafür erfüllt sind.
-
-298
-
-AS 2003 3837 Ziff. II; BBl 2001 3205
-
-45
-
-831.20
-
-Invalidenversicherung
-
 b. Pilotversuche zur Stärkung der eigenverantwortlichen und selbstbestimmten
 Lebensführung von Versicherten mit einem Bedarf an Pflege und Betreuung
 Der Bundesrat veranlasst unverzüglich nach Inkrafttreten dieser Gesetzesänderung
@@ -2993,15 +3625,26 @@ bisherigem Recht zugesprochene Invalidenrenten. Vorbehalten bleiben die Absätze
 änderung keinen Anspruch auf eine jährliche Ergänzungsleistung, dann wird die
 halbe Rente der Invalidenversicherung weiterhin ausgerichtet, solange die folgenden
 Voraussetzungen erfüllt sind:
+
+357
+
+54
+
 a.
 
-Der Wohnsitz und der gewöhnliche Aufenthalt (Art. 13 ATSG299) befinden
+Der Wohnsitz und der gewöhnliche Aufenthalt (Art. 13 ATSG357) befinden
 sich in der Schweiz. Diese Voraussetzung ist auch von Angehörigen zu
 erfüllen, für die eine Leistung beansprucht wird.
 
 b.
 
 Der Invaliditätsgrad beträgt mindestens 40, aber weniger als 50 Prozent.
+
+SR 830.1
+
+IVG
+
+831.20
 
 c.
 
@@ -3017,25 +3660,13 @@ Die Viertelsrente und die jährliche Ergänzungsleistung sind zusammen niedriger
 innert eines Jahres seit dem Inkrafttreten der neuen Fassung von Artikel 28 in Revision zu ziehen (Art. 17 Abs. 1 ATSG). Ergibt die Revision einen Invaliditätsgrad
 von mindestens 331/3 Prozent und erfuhr der Betrag der Rente gestützt auf Absatz 2
 der Schlussbestimmungen der Änderung vom 9. Oktober 1986 (2. IV-Revision)
-keine Änderung, so wird der Betrag der bisherigen Rente bei Wohnsitz und gewöhnlichem Aufenthalt in der Schweiz von der Invalidenversicherung solange ausgerich299
-
-46
-
-SR 830.1
-
-831.20
-
-IVG
-
-tet, als der Invaliditätsgrad mindestens 331/3, aber weniger als 50 Prozent beträgt,
+keine Änderung, so wird der Betrag der bisherigen Rente bei Wohnsitz und gewöhnlichem Aufenthalt in der Schweiz von der Invalidenversicherung solange ausgerichtet, als der Invaliditätsgrad mindestens 331/3, aber weniger als 50 Prozent beträgt,
 und die wirtschaftliche Voraussetzung des Härtefalles nach bisherigem Recht erfüllt
 ist.
 4 Zuständig für die Prüfung des Härtefalles und die Auszahlung der Renten nach den
 
 Absätzen 2 und 3 ist die Ausgleichskasse des Wohnsitzkantons der rentenberechtigten Person. Der Bundesrat regelt die weiteren Einzelheiten des Verfahrens.
-e. Besitzstandswahrung bei laufenden Zusatzrenten
-Nach bisherigem Recht zugesprochene Zusatzrenten werden auch nach Inkrafttreten
-dieser Gesetzesänderung unter den bisherigen Voraussetzungen weitergewährt.
+e. ...358
 f. Besitzstandswahrung bei laufenden ganzen Renten
 Laufende ganze Renten bei einem Invaliditätsgrad von mindestens 662/3 Prozent
 werden nach dem Inkrafttreten dieser Gesetzesänderung für alle jene Rentenbezügerinnen und Rentenbezüger weitergeführt, welche zu diesem Zeitpunkt das
@@ -3043,12 +3674,9 @@ werden nach dem Inkrafttreten dieser Gesetzesänderung für alle jene Rentenbez�
 dieser Gesetzesänderung einer Revision unterzogen.
 
 Schlussbestimmungen zur Änderung vom 16. Dezember 2005
-(Massnahmen zur Verfahrensstraffung)300
+(Massnahmen zur Verfahrensstraffung)359
 Bisheriges Recht gilt für die im Zeitpunkt des Inkrafttretens der Änderung vom
 16. Dezember 2005:
-
-300
-
 a.
 
 von der IV-Stelle erlassenen, aber noch nicht rechtskräftigen Verfügungen;
@@ -3063,12 +3691,332 @@ beim kantonalen oder Eidgenössischen Versicherungsgericht oder bei der
 Eidgenössischen Rekurskommission für AHV- und IV-Angelegenheiten
 hängigen Beschwerden.
 
-AS 2006 2003 Ziff. II; BBl 2005 3079
+358
 
-47
+Aufgehoben durch Ziff. I des BG vom 6. Okt. 2006 (5. IV-Revision), mit Wirkung seit
+1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+359 AS 2006 2003 Ziff. II; BBl 2005 3079
+
+55
 
 831.20
 
-48
+Invalidenversicherung
+
+Schlussbestimmungen zur Änderung vom 6. Oktober 2006
+(5. IV-Revision)360
+Besitzstandswahrung bei Taggeldern für laufende Eingliederungsmassnahmen
+Das nach bisherigem Recht entrichtete Taggeld wird bis zum Abschluss der Eingliederungsmassnahmen, die nach bisherigem Recht gewährt wurden, weiter entrichtet.
+Werden unmittelbar im Anschluss an eine nach bisherigem Recht gewährte Eingliederungsmassnahme weitere Eingliederungsmassnahmen verfügt, so wird das nach
+bisherigem Recht entrichtete Taggeld bis zum Abschluss dieser zusätzlichen Massnahmen weiter entrichtet.
+
+Schlussbestimmung zur Änderung vom 6. Oktober 2006361
+1 Werden Bauten vor Ablauf von 25 Jahren seit der letzten Zahlung von Beiträgen
+
+nach dem bisherigen Artikel 73 zweckentfremdet oder auf eine nicht gemeinnützige
+Rechtsträgerschaft übertragen, so sind die Beiträge dem Ausgleichsfonds gemäss
+Artikel 107 AHVG362 zu Gunsten der Rechnung der Invalidenversicherung zurückzuerstatten.
+2 Der zurückzuerstattende Betrag vermindert sich pro Jahr bestimmungsgemässer
+
+Verwendung um vier Prozent.
+3 Die Rückforderung ist vom Bundesamt binnen einer Frist von fünf Jahren seit der
+
+Zweckentfremdung geltend zu machen.
+4 Die Zahlungen, die nach Inkrafttreten der Neugestaltung des Finanzausgleichs und
+
+der Aufgabenteilung zwischen Bund und Kantonen (NFA) aufgrund bisherigen
+Rechts zulasten der Sonderrechnung nach Artikel 79 Absatz 2 nachschüssig zu
+erbringen sind, werden im ersten Jahr nach Inkrafttreten dieser Änderung wie folgt
+abgegolten:
+
+360
+361
+362
+363
+
+56
+
+a.
+
+vom Bund durch einen A-fonds-perdu-Beitrag zugunsten der Sonderrechnung im Betrag von 981 Millionen Franken;
+
+b.
+
+von den Kantonen durch A-fonds-perdu-Beiträge zugunsten der Sonderrechnung im Gesamtbetrag von 490 Millionen Franken.363
+
+AS 2007 5129 5147; BBl 2005 4459
+AS 2007 5779; BBl 2005 6029
+SR 831.10
+Fassung gemäss Ziff. I 5 des BG vom 22. Juni 2007 über die Änd. von Erlassen im
+Rahmen des Übergangs zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5953 5955;
+BBl 2007 645).
+
+IVG
+
+831.20
+
+5 Die nach Absatz 4 Buchstabe a abgegoltenen Leistungen sind vom Beitrag des
+
+Bundes nach Artikel 78 Absatz 1 ausgeschlossen. Die Gesamtbeträge nach Absatz 4
+Buchstabe b werden im Anhang auf die einzelnen Kantone aufgeschlüsselt.364
+
+364
+
+Eingefügt durch Ziff. I 5 des BG vom 22. Juni 2007 über die Änd. von Erlassen im
+Rahmen des Übergangs zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5953 5955;
+BBl 2007 645).
+
+57
+
+831.20
 
 Invalidenversicherung
+
+Anhang365
+(Ziff. II)
+
+Aufteilung der Leistungen der Kantone
+Leistungen 2005 gemäss definitiver Abrechnung der Beträge der Kantone an die IV
+für 2005 in Millionen Franken
+Finanzkraft gemäss Verordnung vom 9. November 2005366 über die Festsetzung der
+Finanzkraft der Kantone für die Jahre 2006 und 2007
+Berechnung des Verteilschlüssels
+Finanzkraft
+2006/2007
+
+Index
+Min. = 40
+
+Masszahl
+
+(1)
+
+(2)
+
+(3)
+
+(4) = (1)*(3)
+
+ZH
+BE
+LU
+UR
+SZ
+OW
+NW
+GL
+ZG
+FR
+SO
+BS
+BL
+SH
+AR
+AI
+SG
+GR
+AG
+TG
+TI
+VD
+VS
+NE
+GE
+JU
+
+1 120
+738
+320
+27
+96
+26
+26
+38
+72
+272
+256
+267
+285
+72
+48
+11
+484
+159
+539
+218
+346
+619
+269
+191
+416
+88
+
+147
+68
+64
+40
+110
+30
+128
+77
+224
+47
+76
+173
+109
+94
+61
+61
+79
+58
+108
+86
+88
+99
+32
+63
+152
+38
+
+140
+73
+69
+49
+109
+40
+124
+80
+206
+55
+79
+163
+108
+95
+67
+67
+82
+64
+107
+88
+90
+99
+42
+68
+145
+47
+
+157 064
+53 587
+22 140
+1 311
+10 445
+1 052
+3 274
+3 011
+14 914
+14 843
+20 358
+43 472
+30 720
+6 868
+3 182
+719
+39 655
+10 202
+57 553
+19 149
+31 005
+61 409
+11 213
+13 056
+60 142
+4 137
+
+22.62
+7.72
+3.19
+0.19
+1.50
+0.15
+0.47
+0.43
+2.15
+2.14
+2.93
+6.26
+4.42
+0.99
+0.46
+0.10
+5.71
+1.47
+8.29
+2.76
+4.46
+8.84
+1.61
+1.88
+8.66
+0.60
+
+110 818 636
+37 808 881
+15 620 866
+925 297
+7 369 314
+742 253
+2 309 735
+2 124 252
+10 523 105
+10 472 990
+14 363 551
+30 671 999
+21 675 009
+4 845 572
+2 245 186
+507 280
+27 979 285
+7 197 883
+40 607 511
+13 510 705
+21 876 196
+43 328 045
+7 911 349
+9 212 006
+42 433 833
+2 919 261
+
+Total
+
+7 004
+
+100
+
+100
+
+694 480
+
+100.00
+
+490 000 000
+
+365
+
+Verteilung
+in %
+
+Leistungen
+der Kantone
+
+Leistungen
+IV 2005
+(in Mio. Fr.)
+
+(in Franken)
+
+Eingefügt durch Ziff. II des BG vom 22. Juni 2007 über die Änd. von Erlassen im Rahmen des Übergangs zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung
+zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5953 5955;
+BBl 2007 645).
+366 SR 613.11
+
+58
