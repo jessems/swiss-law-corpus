@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "221.313"
 title: "LOI d'application de la loi fédérale du 4 octobre 1985 sur le bail à ferme agricole"
 lang: "fr"
-version: "2007-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/b03d1f70-da81-4b4d-96e5-88edef39a376/html"
+version: "2008-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/88951520-4ebf-4c78-822d-f2277a6711b9/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22796"
 format: "portal-html"
 ---
@@ -110,20 +110,22 @@ décrète
 
 ###### Art. 14 b) Composition[^5]
 
-<sup>1</sup> La Commission d'affermage se compose de cinq membres, dont un représentant des bailleurs et un représentant des fermiers au moins, ainsi que de deux membres suppléants, nommés pour quatre ans par le Conseil d'Etat ; elle s'adjoint un secrétaire pour la rédaction de ses décisions.
+<sup>1</sup> La Commission d'affermage se compose de cinq à sept membres nommés par le Conseil d'Etat pour la durée d'une législature, dont au moins un représentant des bailleurs et un représentant des fermiers. La commission s'adjoint un secrétaire-juriste pour la rédaction de ses décisions.
 
 <sup>2</sup> La Commission d'affermage délibère valablement dès que trois de ses membres sont présents.
 
-###### Art. 15 Département de l'agriculture, de l'industrie et du commerce[^6]
+###### Art. 15 Département en charge de l'agriculture[^6]
 
-<sup>1</sup> Le Département de l'agriculture, de l'industrie et du commerce est l'autorité compétente pour :
+<sup>1</sup> Le Département en charge de l'agriculture[^1] est l'autorité compétente pour :
 
-- a. former opposition contre l'affermage complémentaire (art. 33, al. 4, LBFA)
-- b. donner un préavis à la Commission d'affermage quant à l'approbation du fermage d'une entreprise (art. 42 et 44 LBFA)
-- c. former opposition contre le fermage d'un immeuble (art. 43 LBFA)
+- a. former opposition contre l'affermage complémentaire (art. 33, al. 4 LBFA[^1] ) ;
+- b. donner un préavis à la Commission d'affermage quant à l'approbation du fermage d'une entreprise (art. 42 et 44 LBFA) ;
+- c. former opposition contre le fermage d'un immeuble (art. 43 LBFA) ;
 - d. exercer un contrôle général de l'application des chapitres 3 et 4 LBFA.
 
 <sup>2</sup> Il a en outre un droit de recours contre toutes les décisions prises par la Commission d'affermage.
+
+<sup>3</sup> Le Département en charge de l'agriculture peut déléguer à une organisation professionnelle agricole, par convention, les tâches administratives liées à l'activité de la Commission d'affermage.
 
 ###### Art. 16 …[^7]
 
@@ -153,7 +155,7 @@ décrète
 
 <sup>1</sup> La Commission d'affermage ordonne les mesures d'instruction qu'elle juge utiles, faisant notamment procéder d'office aux expertises nécessaires.
 
-<sup>2</sup> Pour les requêtes concernant le fermage d'une entreprise, elle demande un préavis au Département de l'agriculture, de l'industrie et du commerce.
+<sup>2</sup> Pour les requêtes concernant le fermage d'une entreprise, elle demande un préavis au Département en charge de l'agriculture .
 
 ###### Art. 23[^11]
 
@@ -175,7 +177,7 @@ décrète
 
 ###### Art. 30 Devant la commission préfectorale de conciliation[^18]
 
-<sup>1</sup> Les requêtes visant à prolonger le bail et relatives à l'exercice du droit de préaffermage doivent être adressées au préfet dans les délais prescrits (art. 26 LBFA et art. 7 de la présente loi).
+<sup>1</sup> Les requêtes visant à prolonger le bail et relatives à l'exercice du droit de préaffermage doivent être adressées au préfet du district du lieu de situation de l'immeuble ou du domicile ou du siège du défendeur dans les délais prescrits (art. 26 LBFA et 7 de la présente loi).
 
 <sup>2</sup> Le dépôt de la requête en prolongation de bail suspend les effets de la résiliation.
 
@@ -190,6 +192,8 @@ décrète
 <sup>4</sup> La procédure est gratuite.
 
 <sup>5</sup> Si la conciliation échoue, le préfet transmet d'office la cause au président du tribunal d'arrondissement à bref délai.
+
+<sup>6</sup> Les articles 5, alinéa 1bis et 9 à 21a de la loi du 12 mai 1982 fixant la procédure dans les contestations relatives aux baux à loyer immobiliers et aux baux à ferme non agricoles sont applicables par analogie à la procédure devant la commission de conciliation en tant qu'ils ne dérogent pas aux règles de la présente loi.
 
 ###### Art. 32 Procédure judiciaire[^20] – a) Prolongation du bail
 
@@ -223,6 +227,12 @@ décrète
 
 <sup>1</sup> Les témoins cités sont indemnisés conformément au tarif des frais judiciaires civils[^23] .
 
+###### Art. 36a Dispositions transitoires[^24]
+
+<sup>1</sup> Le découpage territorial prévu aux articles 1 à 11 de la loi du 30 mai 2006 sur le découpage territorial[^25] est applicable dès le 1er janvier 2008.
+
+<sup>2</sup> Les causes pendantes à cette date sont transmises à la commission de conciliation compétente selon le nouveau découpage territorial
+
 # Chapitre VII Dispositions finales
 
 ###### Art. 37
@@ -233,12 +243,12 @@ décrète
 [^2]: Historique: Modif. 3 du 17.09.2002 (Modification Al. 1; entrée en vigueur au 29.11.2002; Introduction Al. 2; entrée en vigueur au 29.11.2002)
 [^3]: Ordonnance du 14.11.2007 sur les contributions d'estivage (RS 910.133)
 [^4]: Historique: Modif. 4 du 19.12.2006 (Modification Art. 8; entrée en vigueur au 01.01.2007)
-[^5]: Historique: Modif. 5 du 12.12.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008; Introduction Art. 15, Al. 3; entrée en vigueur au 01.01.2008; Introduction Art. 31, Al. 6; entrée en vigueur au 01.01.2008; Introduction Art. 36a; entrée en vigueur au 01.01.2008)
-[^6]: Historique: Modif. 5 du 12.12.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008; Introduction Al. 3; entrée en vigueur au 01.01.2008; Introduction Art. 31, Al. 6; entrée en vigueur au 01.01.2008; Introduction Art. 36a; entrée en vigueur au 01.01.2008)
+[^5]: Historique: Modif. 5 du 12.12.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008)
+[^6]: Historique: Modif. 5 du 12.12.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008; Introduction Al. 3; entrée en vigueur au 01.01.2008)
 [^7]: Historique: Modif. 1 du 18.12.1989 (Abrogation Art. 16; entrée en vigueur au 01.07.1991)
 [^8]: Historique: Modif. 1 du 18.12.1989 (Abrogation Art. 17; entrée en vigueur au 01.07.1991)
 [^9]: Mise à jour par loi du 17.05.1999 sur l'adaptation de la législation vaudoise ensuite de la réforme de l'organisation judiciaire (R 1999 159)
-[^10]: Historique: Modif. 5 du 12.12.2007 (Introduction Art. 15, Al. 3; entrée en vigueur au 01.01.2008; Modification Al. 2; entrée en vigueur au 01.01.2008; Introduction Art. 31, Al. 6; entrée en vigueur au 01.01.2008; Introduction Art. 36a; entrée en vigueur au 01.01.2008)
+[^10]: Historique: Modif. 5 du 12.12.2007 (Modification Al. 2; entrée en vigueur au 01.01.2008)
 [^11]: Historique: Modif. 1 du 18.12.1989 (Abrogation Art. 23; entrée en vigueur au 01.07.1991) / Modif. 2 du 27.02.1991 (Modification Art. 23; entrée en vigueur au 01.07.1991)
 [^12]: Historique: Modif. 1 du 18.12.1989 (Abrogation Art. 24; entrée en vigueur au 01.07.1991)
 [^13]: Historique: Modif. 1 du 18.12.1989 (Abrogation Art. 25; entrée en vigueur au 01.07.1991)
@@ -246,12 +256,13 @@ décrète
 [^15]: Historique: Modif. 1 du 18.12.1989 (Abrogation Art. 27; entrée en vigueur au 01.07.1991)
 [^16]: Historique: Modif. 1 du 18.12.1989 (Abrogation Art. 28; entrée en vigueur au 01.07.1991)
 [^17]: Historique: Modif. 1 du 18.12.1989 (Abrogation Art. 29; entrée en vigueur au 01.07.1991)
-[^18]: Historique: Modif. 5 du 12.12.2007 (Introduction Art. 15, Al. 3; entrée en vigueur au 01.01.2008; Modification Al. 1; entrée en vigueur au 01.01.2008; Introduction Art. 31, Al. 6; entrée en vigueur au 01.01.2008; Introduction Art. 36a; entrée en vigueur au 01.01.2008) / Modif. 6 du 16.12.2009 (Introduction Art. 12a; entrée en vigueur au 01.01.2011; Modification Al. 1; entrée en vigueur au 01.01.2011; Abrogation Al. 2; entrée en vigueur au 01.01.2011)
-[^19]: Historique: Modif. 5 du 12.12.2007 (Introduction Art. 15, Al. 3; entrée en vigueur au 01.01.2008; Introduction Al. 6; entrée en vigueur au 01.01.2008; Introduction Art. 36a; entrée en vigueur au 01.01.2008) / Modif. 6 du 16.12.2009 (Introduction Art. 12a; entrée en vigueur au 01.01.2011; Abrogation Art. 31; entrée en vigueur au 01.01.2011)
+[^18]: Historique: Modif. 5 du 12.12.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 6 du 16.12.2009 (Introduction Art. 12a; entrée en vigueur au 01.01.2011; Modification Al. 1; entrée en vigueur au 01.01.2011; Abrogation Al. 2; entrée en vigueur au 01.01.2011)
+[^19]: Historique: Modif. 5 du 12.12.2007 (Introduction Al. 6; entrée en vigueur au 01.01.2008) / Modif. 6 du 16.12.2009 (Introduction Art. 12a; entrée en vigueur au 01.01.2011; Abrogation Art. 31; entrée en vigueur au 01.01.2011)
 [^20]: Historique: Modif. 6 du 16.12.2009 (Introduction Art. 12a; entrée en vigueur au 01.01.2011; Abrogation Art. 32; entrée en vigueur au 01.01.2011)
 [^21]: Historique: Modif. 6 du 16.12.2009 (Introduction Art. 12a; entrée en vigueur au 01.01.2011; Modification Art. 33; entrée en vigueur au 01.01.2011)
 [^22]: Historique: Modif. 2 du 27.02.1991 (Abrogation Al. 2; entrée en vigueur au 01.07.1991)
 [^23]: Tarif du 28.09.2010 des frais judiciaires civils (BLV 270.11.5)
-[^24]: Voir l'organigramme de l'Etat de Vaud
-[^25]: Code civil suisse du 10 décembre 1907, RS 210
-[^26]: Loi du 30.05.2006 sur le découpage territorial (BLV 132.15)
+[^24]: Historique: Modif. 5 du 12.12.2007 (Introduction Art. 36a; entrée en vigueur au 01.01.2008)
+[^25]: Loi du 30.05.2006 sur le découpage territorial (BLV 132.15)
+[^26]: Voir l'organigramme de l'Etat de Vaud
+[^27]: Code civil suisse du 10 décembre 1907, RS 210
