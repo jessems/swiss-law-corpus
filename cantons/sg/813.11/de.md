@@ -3,553 +3,549 @@ jurisdiction: "SG"
 number: "813.11"
 title: "Vollzugsverordnung zum Finanzausgleichsgesetz"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/71697/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/71698/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14189"
 format: "pdf"
 ---
 
 813.11
 
-Vollzugsverordnung
-zum Finanzausgleichsgesetz
-vom 8. Oktober 1985 1
-Landammann und Regierung2 des Kantons St.Gallen
-erlassen
-in Ausführung des Finanzausgleichsgesetzes vom 9. Juni 1985 3
+Vollzugsverordnung zum Finanzausgleichsgesetz
+vom 30. Oktober 2007 1
+Die Regierung des Kantons St.Gallen
+erlässt
+in Ausführung des Finanzausgleichsgesetzes vom 23. September 2007 2
 als Verordnung:
 
-I. Gemeindeinterner Steuerausgleich
-Ermittlung des Anteils an Stimmberechtigten
+I. Allgemeine Bestimmungen
+Zuständigkeit
 Art. 1.
-1 Für die Ermittlung des Anteils an Stimmberechtigten nach Art. 8 Abs. 2 lit.
-b und c des Finanzausgleichsgesetzes4 ist die Zahl der Stimmberechtigten im
-Zeitpunkt der letzten Gesamterneuerungswahlen des Schulrates massgebend.
-Art. 2.5
 1
-
-Aufteilung der Mittel
-a) Verfahren
-Art. 3.6
-1
-
-b) Teilzahlungen
+Das Departement des Innern ist für den Vollzug des
+Finanzausgleichsgesetzes vom 23. September 20073 zuständig.
+Begriffe
+Art. 2.
+1 Bemessungsjahr ist das Jahr, aus dem die Datengrundlagen stammen.
+2 Ausgleichsjahr ist das Jahr, für das die Finanzausgleichsbeiträge geleistet
+werden.
+Mitwirkungspflicht
+Art. 3.
+1 Die politischen Gemeinden und die Schulgemeinden erteilen der
+zuständigen Stelle des Kantons die erforderlichen Auskünfte und stellen ihr
+auf Verlangen die erforderlichen Unterlagen zur Verfügung.
+Ausrichtung von Beiträgen
 Art. 4.
-1 Die politische Gemeinde leistet an den Steuerbedarf der Schulgemeinden
-Teilzahlungen.
+1 Beiträge aus dem Finanzausgleich werden den Gemeinden während des
+Ausgleichsjahres in vier Teilzahlungen ausgerichtet.
 
-II. Staatlicher Finanzausgleich
-A. Indirekter Finanzausgleich für die Schulgemeinden
-Ermittlung des anrechenbaren Gesamtfinanzbedarfs
-Art. 4bis. 7
-1 Zur Ermittlung des anrechenbaren Gesamtfinanzbedarfs werden Art. 14 bis
-16 dieser Verordnung sachgemäss angewendet.
-2 Sparsame Haushaltführung umfasst die Ausschöpfung der Einnahmequellen.
-Art. 21 und 21bis dieser Verordnung werden sachgemäss angewendet.8
-Staatsbeiträge an Besoldungsaufwendungen für fördernde Massnahmen
-Art. 4ter. 9
-1 Anrechenbar sind Besoldungsaufwendungen nach dem Gesetz über die
-Besoldung der Volksschullehrer10 für:
-a) Deutschunterricht für Schüler mit Migrationshintergrund;
-b) Logopädie;
-c) Legasthenie- und Diskalkulietherapie;
-d) Psychomotorik und Rhythmik;
-e) Nachhilfeunterricht;
-f) schulische Heilpädagogik als integrierte Schülerförderung.
-2 Das Erziehungsdepartement:
-1. erlässt Einstufungsrichtlinien. Es ist nicht an die Anrechnung von
-Dienstjahren gebunden;
-2. kann in Ausnahmefällen Besoldungsaufwendungen für weitere fördernde
-Massnahmen anrechnen.
-Staatsbeiträge an die Besoldung des Musiklehrers
-Art. 4quater.11
-1 Staatsbeiträge werden an 60 Prozent der anrechenbaren Besoldung des
-Musiklehrers ausgerichtet.
-2
-Anrechenbar ist die ausgerichtete Besoldung, höchstens aber:
-a) die Besoldung des Schulischen Heilpädagogen ohne Lehrdiplom für
-Regelklassen oder Kindergarten ohne Sozialzulagen, wenn der
-
-Musiklehrer das Diplom eines Konservatoriums oder einer
-Musikakademie oder einen gleichwertigen Ausweis besitzt;
-b) die Besoldung des Primarlehrers ohne Sozialzulagen, wenn der
-Musiklehrer das Primarlehrerdiplom oder einen gleichwertigen Ausweis
-besitzt;
-c) 90 Prozent der Besoldung des Primarlehrers ohne Sozialzulagen in den
-übrigen Fällen.
-
-Staatsbeiträge an Ausgabenüberschüsse von Zweckverbänden und an
-Schulgelder
-Art. 4quinquies. 12
-1 Staatsbeiträge an Anteilen an Ausgabenüberschüssen und an Schulgeldern
-nach Art. 13bis des Finanzausgleichsgesetzes13 werden nach dem
-durchschnittlichen Besoldungsaufwand je Schüler und Stufe ausgerichtet.
-2 Das Amt für Schulgemeinden ermittelt jährlich den Besoldungsaufwand. 14
-3
-Besuchen nur einzelne Schüler den Unterricht in einer fremden
-Schulgemeinde, so kann das Erziehungsdepartement den tatsächlichen
-Besoldungsaufwand anrechnen.
-Staatsbeitrag an den Besuch des Untergymnasiums der Kantonsschule
-St.Gallen
-Art. 4sexies. 15
-1
-Das Erziehungsdepartement bestimmt jährlich die Anrechenbarkeit des
-Aufwandes für den Besuch des Untergymnasiums der Kantonsschule
-St.Gallen.
-Staatsbeiträge an ein freiwilliges zehntes Schuljahr
-Art. 4septies. 16
-1 Das Erziehungsdepartement bestimmt jährlich die Anrechenbarkeit des
-Aufwandes für ein freiwilliges zehntes Schuljahr.
-Staatsbeiträge an Amortisationslasten
-a) Voraussetzungen
+II. Ressourcenausgleich
+Bemessungsjahr und -zeitpunkt
 Art. 5.
-1
-Voraussetzung für die Ausrichtung von Staatsbeiträgen an
-Amortisationslasten ist die Zustimmung des Erziehungsdepartementes zum
-Investitionsprojekt vor dessen Ausführung.
-2
-Entsteht der Anspruch auf Staatsbeiträge an Amortisationslasten erst nach
-Ausführung der Investition, so kann das Erziehungsdepartement die
-Zustimmung zum Projekt nachträglich erteilen.
-3 ...17
-b) Verfahren
+1 Bemessungsjahr für die Bestimmungsfaktoren ist das vorletzte Jahr vor dem
+Ausgleichsjahr.
+2 Massgebliche Einwohnerzahl ist die Zahl gemäss eidgenössischer Statistik
+des jährlichen Bevölkerungsstandes am Ende des Bemessungsjahres.
+Standardisierter Ertrag der Gemeindesteuern
 Art. 6.
-1 Das Erziehungsdepartement setzt mit der Zustimmung zum Projekt die für
-Staatsbeiträge an Amortisationslasten anrechenbaren
-Investitionsaufwendungen fest.
-2
-Übersteigen die anrechenbaren Investitionsaufwendungen den Betrag von
-Fr. 1 000 000.-, so ist die Zustimmung der Regierung18 einzuholen.
-c) anrechenbare Investitionsaufwendungen
-Art. 7.
 1
-Anrechenbar sind die sachlich, finanziell und zeitlich angemessenen
-Investitionsaufwendungen für:
-a) Neu-, Erweiterungs- und Umbauten sowie wertvermehrende Renovationen
-von Schulhäusern und Turnhallen sowie Neuanlagen und Erweiterungen
-von Turn-, Spiel- und Pausenplätzen; eingeschlossen sind Aufwendungen
-für Landerwerb, Erschliessung und Baunebenkosten;
-b) Erstausstattung von Schulanlagen.
-2
-Nicht anrechenbar sind Aufwendungen für:
-1. den ordentlichen Unterhalt von Gebäuden und Anlagen;
-2. Lehrmittel;
-3. Kosten, die offensichtlich auf unsorgfältige Projektierung oder
-Bauausführung zurückzuführen sind;
-4. das Finanzvermögen der Schulgemeinde;
-5. Investitionen von weniger als Fr. 20 000.-.
-d) Abzüge
-Art. 8.
-1 Von den anrechenbaren Investitionsaufwendungen werden abgezogen:
-a) Verkaufserlöse;
-
-b) der Verkehrswert von Grundstücken, die infolge eines Baues entbehrlich
-geworden sind;
-c) Bundesbeiträge;
-d) Staatsbeiträge aufgrund anderer Gesetze;
-e) Beiträge von Gemeinden und anderen Körperschaften;
-f) Vorfinanzierungen für Investitionen.
-2
-Schenkungen werden nicht abgezogen.
-
-e) Abschreibungsquoten
-Art. 9.
-1
-Das Amt für Schulgemeinden 19 ermittelt aufgrund der anrechenbaren
-Investitionsaufwendungen und des Abschreibungsplanes der Schulgemeinde
-die für die Staatsbeiträge an Amortisationslasten anrechenbaren
-Abschreibungsquoten.
-2 Die Abschreibungssätze richten sich nach Art. 15 Abs. 2 und 3 dieser
-Verordnung.
-f) anrechenbare Amortisationslasten
-Art. 10.
-1 Als anrechenbare Amortisationslasten gelten:
-a) die durch das Amt für Schulgemeinden 20 ermittelten
-Abschreibungsquoten;
-b) die anteilmässigen Schuldzinsen für die anrechenbaren
-Investitionsaufwendungen.
-Beitragssatz für den katholischen Konfessionsteil
-Art. 11.
-1
-Der Beitragssatz für den katholischen Konfessionsteil beträgt 43 Prozent.
-Gemeindebeiträge an Privatschulen
-Art. 12.
-1
-Als Gemeindebeiträge werden höchstens die anrechenbaren Besoldungen je
-Schüler der jeweiligen Sekundarschulgemeinde berücksichtigt.
-2 Voraussetzung ist der Abschluss eines Vertrags zwischen der
-Schulgemeinde und der Privatschule über die Leistung von
-Gemeindebeiträgen.
+Der standardisierte Ertrag der Einkommens- und Vermögenssteuer
+entspricht der einfachen Steuer.
+2 Der standardisierte Ertrag der Grundsteuer entspricht:
+a) für Grundstücke von natürlichen und juristischen Personen dem
+Steuerertrag, dividiert durch den Steuersatz der Gemeinde und
+multipliziert mit zwei Dritteln des gewogenen durchschnittlichen
+Steuersatzes aller Gemeinden;
+b) für Grundstücke juristischer Personen, die von der Steuerpflicht befreit
+sind und deren Grundstücke unmittelbar öffentlichen oder gemeinnützigen
+Zwecken dienen, zwei Dritteln des Steuerertrags.
 3
-Der Vertrag bedarf der Genehmigung des Erziehungsdepartementes.
+Der standardisierte Ertrag der Handänderungssteuer entspricht zwei Dritteln
+des Steuerertrags.
+Standardisierter Ertrag der Gemeindeanteile an kantonalen Steuern
+Art. 7.
+1 Der standardisierte Ertrag der Gewinn- und Kapitalsteuer sowie der
+Grundstückgewinnsteuer entspricht zwei Dritteln des Gemeindeanteils.
+2
+Der standardisierte Ertrag der Quellensteuer entspricht zwei Dritteln des um
+den Anteil für die Feuerwehrabgabe verringerten Gemeindeanteils.
+Steuerverluste und -erlasse
+Art. 8.
 
-B. Direkter Finanzausgleich für die politischen Gemeinden
-Geltungsbereich
-Art. 13.
+1 Endgültige Steuerverluste und -erlasse werden vom standardisierten Ertrag
+
+im Verhältnis zwischen standardisiertem und tatsächlichem Steuerertrag der
+betreffenden Steuerart abgezogen.
+2
+Die zuständige Stelle des Kantons kann die Steuerverluste und -erlasse
+prüfen.
+
+III. Allgemeiner Sonderlastenausgleich
+1. Sonderlastenausgleich Weite
+Bemessungsjahr und -zeitpunkt
+Art. 9.
+1 Bemessungsjahr für die Bestimmungsfaktoren ist das vorletzte Jahr vor dem
+Ausgleichsjahr.
+2 Massgebliche Einwohnerzahl ist die Zahl gemäss eidgenössischer Statistik
+des jährlichen Bevölkerungsstandes am Ende des Bemessungsjahres.
+3 Massgebliche gewichtete Strassenlänge ist die Länge am Ende des
+Bemessungsjahres.
+Gewichtete Strassenlänge
+Art. 10.
 1
-Erhält die politische Gemeinde direkte Finanzausgleichsbeiträge, so gelten
-die Bestimmungen dieses Abschnittes sachgemäss auch für die auf ihrem
-Gebiet bestehenden Schulgemeinden.
-Anrechenbare Ausgaben
-a) Grundsatz
+Zur Berechnung der gewichteten Strassenlänge werden die massgeblichen
+Strassenkategorien mit folgenden Faktoren gewichtet:
+a)
+b)
+c)
+d)
+e)
+f)
+
+Gemeindestrassen erster Klasse
+Gemeindestrassen zweiter Klasse
+Gemeindestrassen dritter Klasse
+Wege erster Klasse
+Gehwege
+Kantonsstrassen zweiter Klasse innerhalb der Bauzonen
+
+40
+26
+6
+6
+11
+11
+
+2
+
+Für Anteile, die oberhalb von 600 Meter über Meer liegen, werden die in
+Abs. 1 Bst. a bis e dieser Bestimmung genannten Faktoren um 20 Prozent
+erhöht.
+
+Anpassung des pauschalen Ausgleichsbeitrags
+Art. 11.
+1 Der pauschale Ausgleichsbeitrag wird jährlich dem Indexstand vom Juni
+des dem Ausgleichsjahr vorangehenden Jahres angepasst, erstmals für das
+Ausgleichsjahr 2009.
+
+2. Sonderlastenausgleich Schule
+Bemessungsjahr und -zeitpunkt
+Art. 12.
+1 Bemessungsjahr für die Bestimmungsfaktoren ist das vorletzte Jahr vor dem
+Ausgleichsjahr.
+2
+Massgebliche Einwohnerzahl ist die Zahl gemäss eidgenössischer Statistik
+des jährlichen Bevölkerungsstandes am Ende des Bemessungsjahres.
+3
+Massgebliche Zahl der Schülerinnen und Schüler ist die Zahl am Ende des
+Bemessungsjahres.
+Zahl der Schülerinnen und Schüler
+a) Zuordnung
+Art. 13.
+1 Massgebend ist die Zahl der Schülerinnen und Schüler:
+a) die sich schulrechtlich in der politischen Gemeinde aufhalten und eine
+öffentliche oder eine durch die Trägerin der öffentlichen Volksschule mit
+Beiträgen unterstützte private Volksschule besuchen;
+b) deren Eltern in der politischen Gemeinde wohnen und für welche die
+Trägerin der öffentlichen Volksschule eine Sonderschulung in einer
+anderen Gemeinde angeordnet oder den Besuch einer Schule für
+Hochbegabte in einer anderen Gemeinde gestattet hat.
+b) Erhebung
 Art. 14.
 1
-Als notwendig gelten Aufwendungen für eine Aufgabe, die:
-a) der Gemeinde durch die Gesetzgebung vorgeschrieben ist;
+Die politische Gemeinde meldet der zuständigen Stelle des Kantons die Zahl
+der Schülerinnen und Schüler bis Ende Mai des dem Ausgleichsjahr
+vorangehenden Jahres.
+2 Die Schulgemeinde wirkt bei der Erhebung der Zahl der Schülerinnen und
+Schüler mit. Die Mitwirkungspflicht ist erfüllt, wenn sie eine Schülerstatistik
+nach den Vorgaben der zuständigen Stelle des Kantons führen.
+
+Ermittlung des pauschalen Ausgleichsbeitrags
+Art. 15.
+1 Für die Berechnung des kantonalen Durchschnitts der Kosten je Schülerin
+und Schüler wird der Finanzbedarf aller Schulgemeinden sowie der
+Nettoaufwand für die öffentliche Volksschule aller politischen Gemeinden,
+die zugleich Trägerinnen der Volksschule sind, addiert und durch die Zahl der
+Schülerinnen und Schüler der Volksschule im Kanton dividiert.
+
+3. Sonderlastenausgleich Stadt St.Gallen
+Zentralörtliche Leistungen
+a) Anpassung des Ausgleichsbeitrags
+Art. 16.
+1
+Der Ausgleichsbeitrag wird jährlich dem Indexstand vom Juni des dem
+Ausgleichsjahr vorangehenden Jahres angepasst, erstmals für das
+Ausgleichsjahr 2009.
+b) Meldepflicht
+Art. 17.
+1
+Erhält die politische Gemeinde St.Gallen neue Zahlungen oder verändern
+sich bestehende Zahlungen zur Abgeltung zentralörtlicher Leistungen, meldet
+sie dies der zuständigen Stelle des Kantons.
+Zentrumslasten
+a) Bemessungsjahre
+Art. 18.
+1 Bemessungsjahre für die Berechnung des Dreijahresmittels des
+Nettoaufwands für die finanzielle Sozialhilfe sind das vorletzte Jahr vor dem
+Ausgleichsjahr und die beiden Jahre davor.
+b) Datengrundlage
+Art. 19.
+1
+Der Nettoaufwand für die finanzielle Sozialhilfe wird aufgrund der
+Jahresrechnung der politischen Gemeinden ermittelt.
+2
+Die zuständige Stelle des Kantons kann die Höhe des Nettoaufwands der
+politischen Gemeinde St.Gallen für die finanzielle Sozialhilfe auf seine
+Angemessenheit überprüfen.
+
+IV. Zusätzlicher Ausgleich für politische Gemeinden mit hohem
+Steuerfuss
+1. Gemeinsame Bestimmungen
+Beitragsberechtigung
+Art. 20.
+1 Die Regierung legt vor Beginn des Ausgleichsjahres die Ausgleichsgrenze
+provisorisch fest.
+2
+Ergibt sich im Ausgleichsjahr nach Art. 32 des Finanzausgleichsgesetzes
+vom 23. September 20074 eine tiefere als die provisorisch festgelegte
+Ausgleichsgrenze, begründet dies keine neue Anspruchsberechtigung.
+Antrag
+Art. 21.
+1
+Die beitragsberechtigte politische Gemeinde teilt der zuständigen Stelle des
+Kantons bis 31. August des dem Ausgleichsjahr vorangehenden Jahres mit,
+wenn sie einen Beitrag aus dem individuellen Sonderlastenausgleich
+beanspruchen will.
+2
+Hat eine Gemeinde einen Beitrag aus dem individuellen
+Sonderlastenausgleich beantragt, kann sie nach dem Entscheid der Regierung
+nach Art. 43 des Finanzausgleichsgesetzes vom 23. September 20075 wieder
+darauf verzichten. Diesfalls hat sie der zuständigen Stelle des Kantons innert
+30 Tagen mitzuteilen, ob sie stattdessen einen Beitrag aus dem partiellen
+Steuerfussausgleich beanspruchen will.
+
+2. Partieller Steuerfussausgleich
+Bemessungsjahr und -zeitpunkt
+Art. 22.
+1
+Bemessungsjahr für die Bestimmungsfaktoren ist das Ausgleichsjahr.
+2
+Massgebliche Einwohnerzahl ist jene gemäss eidgenössischer Statistik des
+jährlichen Bevölkerungsstandes am Ende des Bemessungsjahres.
+3
+Zur Ermittlung des Anteils der Stimmberechtigten nach Art. 38 Abs. 3 des
+
+Finanzausgleichsgesetzes vom 23. September 20076 ist die Zahl der
+Stimmberechtigten im Zeitpunkt der letzten Gesamterneuerungswahlen des
+Schulrates massgebend.
+
+Provisorischer Beitrag und nachträgliche Abrechnung
+Art. 23.
+1
+Die zuständige Stelle des Kantons ermittelt vor der ersten Teilzahlung nach
+Art. 4 dieses Erlasses den provisorischen Beitrag jeder Gemeinde aufgrund
+der Angaben gemäss Voranschlag und unter Berücksichtigung der
+provisorischen Ausgleichsgrenze.
+2
+Sie legt den definitiven Beitrag nach Ablauf des Ausgleichsjahres fest.
+Massgebend sind die Jahresrechnung der politischen Gemeinde sowie die
+Ausgleichsgrenze nach Art. 32 des Finanzausgleichsgesetzes vom
+23. September 20077. Beitragsrückzahlungen und -nachzahlungen erfolgen
+innert sechs Wochen nach Bekanntgabe des definitiven Beitrags.
+Steuerfuss vor Steuerfussausgleich
+Art. 24.
+1 Der Steuerfuss vor Steuerfussausgleich entspricht dem Nettoaufwand in
+Steuerprozenten, abzüglich der Beiträge aus dem Ressourcenausgleich und
+dem allgemeinen Sonderlastenausgleich sowie abzüglich des allfälligen
+Aufwandüberschusses.
+2
+Aufwand- oder Ertragsüberschüsse der Schulgemeinden sind beim
+Nettoaufwand der politischen Gemeinde zu berücksichtigen. Art. 179ter des
+Gemeindegesetzes vom 23. August 19798 wird sachgemäss angewendet.
+Aufwandüberschuss
+Art. 25.
+1
+Ein Aufwandüberschuss, der nicht durch Eigenkapital gedeckt werden kann,
+wird auf den nächsten Voranschlag vorgetragen.
+Voraussetzungen
+a) Eigenkapital
+Art. 26.
+1
+Bei der Ermittlung des einzubringenden Eigenkapitals ist der Bestand bei
+Rechnungsabschluss des dem Ausgleichsjahr vorangehenden Jahres
+massgebend.
+2
+Das einzubringende Eigenkapital nach Art. 38 Abs. 2 des
+Finanzausgleichsgesetzes vom 23. September 20079 wird vom Beitrag aus
+dem partiellen Steuerfussausgleich abgezogen.
+b) Einnahmequellen
+Art. 27.
+1
+Die Voraussetzung einer angemessenen Ausschöpfung der Einnahmequellen
+ist erfüllt, wenn die Gemeinde:
+a) die Grundsteuer nach Art. 240 Abs. 1 Bst. a des Steuergesetzes vom
+9. April 199810 zum Höchstsatz erhebt;
+b) keine Mittel aus dem Gemeindehaushalt wie für Aufgaben nach der
+Feuerschutzgesetzgebung und der Umweltschutzgesetzgebung
+beansprucht. Vorbehalten bleiben Vorschriften der Spezialgesetzgebung
+und die Erhebung eines Höchstansatzes von 20 Prozent der einfachen
+Steuer;
+c) weitere Einnahmequellen angemessen ausschöpft, insbesondere
+Verwaltungsgebühren, Benützungsgebühren, Beiträge, Ablieferungen des
+Reingewinns der unselbstständigen öffentlich-rechtlichen Unternehmen
+und Buchgewinne auf Liegenschaften des Finanzvermögens. Der Betrieb
+von Betagten- und Pflegeheimen ist in der Regel kostendeckend zu führen.
+c) Abschreibungen auf dem Verwaltungsvermögen
+Art. 28.
+1 Die Voraussetzung ist erfüllt, wenn Abschreibungen von höchstens 15
+Prozent des Buchwerts des Verwaltungsvermögens vorgenommen werden.
+Massgebend ist der Bestand bei Rechnungsabschluss des dem Ausgleichsjahr
+vorangehenden Jahres.
+2
+Höhere Abschreibungen sind vorzunehmen:
+a) soweit Vorschriften des Gemeindegesetzes einzuhalten sind;
+b) wenn Vorfinanzierungen aufgehoben werden.
+d) Abschreibungen auf dem Finanzvermögen
+Art. 29.
+1
+Die Voraussetzung ist erfüllt, wenn Abschreibungen höchstens im Umfang
+
+vorgenommen werden, in dem dauernde Wertverminderungen und Verluste
+eingetreten sind.
+
+e) Zuweisungen an Sondervermögen
+Art. 30.
+1 Die Voraussetzung ist erfüllt, wenn keine Zuweisungen an Sondervermögen
+aus Mitteln des allgemeinen Haushalts vorgenommen werden.
+
+3. Individueller Sonderlastenausgleich
+Höhe
+Art. 31.
+1
+Der Beitrag ist auf die Höhe der Differenz zwischen dem Steuerfuss der
+Gemeinde vor Steuerfussausgleich und der provisorischen Ausgleichsgrenze
+begrenzt.
+Einzureichende Unterlagen
+Art. 32.
+1
+Die politische Gemeinde reicht der zuständigen Stelle des Kantons
+insbesondere detaillierte Begründungen der beantragten individuellen
+Sonderlasten und eine Liste wesentlicher Minderlasten ein.
+Geltendmachung ausserordentlicher Sonderlasten
+Art. 33.
+1
+Tritt während des Ausgleichsjahres ein einmaliges Ereignis von grosser
+finanzieller Tragweite ein, kann die Gemeinde bis spätestens 15. Januar des
+dem Ausgleichsjahr folgenden Jahres einen Beitrag aus dem individuellen
+Sonderlastenausgleich beantragen.
+2
+Zusammen mit dem Antrag nach Abs. 1 dieser Bestimmung können weitere
+Sonderlasten für dasselbe Ausgleichsjahr geltend gemacht werden.
+3
+Stimmt die Regierung dem Antrag zu, entfällt der Anspruch auf einen
+Beitrag aus dem partiellen Steuerfussausgleich im entsprechenden
+Ausgleichsjahr. Vorbehalten bleibt Art. 21 Abs. 2 dieses Erlasses.
+Revision
+Art. 34.
+1
+Stellt sich nachträglich heraus, dass die ursprünglichen
+Beurteilungsgrundlagen in wesentlichen Teilen nicht den Tatsachen
+entsprechen, kann die Regierung ihren Entscheid ändern.
+
+V. Schlussbestimmungen
+Übergangsausgleich
+a) Schulgemeinden
+Art. 35.
+1
+Die Bestimmungen über den Übergangsausgleich werden sachgemäss auf
+die auf dem Gebiet der politischen Gemeinde bestehenden Schulgemeinden
+angewendet.
+b) ordentliche Aufgaben
+Art. 36.
+1
+Als ordentliche Aufgaben gelten Aufgaben, die:
+a) der Gemeinde durch die Gesetzgebung vorgeschrieben sind;
 b) die Gemeinde im unmittelbaren öffentlichen Interesse selbst wählt, wie
-Kulturförderung, Wanderwege, Sport, Tourismus, Entwicklungsförderung.
-Vorbehalten bleibt die vorgängige Zustimmung des Departementes für
-Inneres und Militär21.
-2 Die Aufgaben sind nach wirtschaftlichen Grundsätzen und nach ihrer
+Kulturförderung, Wanderwege, Sport, Tourismus, Entwicklungsförderung
+sowie freiwillige Aufgaben im Rahmen des allgemeinen Schulzwecks.
+Vorbehalten bleibt die vorgängige Zustimmung des zuständigen
+Departementes.
+2
+Die Aufgaben sind nach wirtschaftlichen Grundsätzen und nach ihrer
 Dringlichkeit zu erfüllen.
 3
 Für die Beurteilung der finanziellen Tragbarkeit und der zeitlichen
-Angemessenheit einer Ausgabe ist die Finanzplanung der Gemeinde
-beizuziehen.
-b) Abschreibungen auf dem Verwaltungsvermögen
-Art. 15.
+Angemessenheit einer Ausgabe wird die Finanzplanung der Gemeinde
+beigezogen.
+c) Abschreibungen auf dem Verwaltungsvermögen
+Art. 37.
 1
-Die ordentlichen Abschreibungen auf dem Verwaltungsvermögen sind bei
-der Ermittlung des Gesamtsteuerbedarfs anrechenbar.
+Die Abschreibungen auf dem Buchwert betragen höchstens:
+a) auf Mobilien, Maschinen, Fahrzeugen und Planungsausgaben 35 Prozent;
+b) auf Gemeindestrassen 15 Prozent;
+c) auf dem übrigen Verwaltungsvermögen 10 Prozent.
 2
-Bei Abschreibung auf dem Buchwert betragen die ordentlichen
-Abschreibungssätze höchstens:
-Prozent
-
-a) auf Mobilien, Maschinen, Fahrzeugen und Planungsausgaben
-b) auf Gemeindestrassen
-
-35
-15
-
-c) auf dem übrigen Verwaltungsvermögen
-
-10
-
-3
-
 Bei Abschreibungen auf dem Anschaffungs- oder dem Erstellungswert
-werden die ordentlichen Abschreibungssätze nach Abs. 2 um die Hälfte
-vermindert.
+werden die ordentlichen Abschreibungssätze nach Abs. 1 dieser Bestimmung
 
-c) Abschreibungen auf dem Finanzvermögen
-Art. 16.
-1 Die Abschreibungen auf dem Finanzvermögen können bei der Ermittlung
-des Gesamtsteuerbedarfs angerechnet werden, soweit dauernde
-Wertverminderungen oder Verluste eingetreten sind.
-d) Investitionsausgaben
-Art. 17.
-1
-Das Departement für Inneres und Militär 22 setzt die im direkten
-Finanzausgleich anrechenbaren Investitionsausgaben fest.
-2
-Übersteigen die anrechenbaren Investitionsausgaben den Betrag von Fr.
-1 000 000.-, so ist die Zustimmung der Regierung23 einzuholen.
-3 ...24
-e) Reserve zur Entwicklung der Infrastruktur
-Art. 18.
-1
-Einlagen in eine Reserve zur Entwicklung der Infrastruktur sind bei der
-Ermittlung des Gesamtsteuerbedarfs anrechenbar, soweit sie die
-Zinsvergünstigungen des Bundes gemäss Bundesgesetz über die
-Investitionshilfe für Berggebiete25 nicht übersteigen. Der Bestand der Reserve
-ist auf die fünffache Jahreszinsvergünstigung des Bundes begrenzt.
-2 Die Reserve ist für nicht anrechenbare Aufwendungen der politischen
-Gemeinde und der Schulgemeinden zu verwenden. Sie wird durch die
-politische Gemeinde verwaltet.
-Globalkredit
-Art. 18bis.26
-1
-Der Globalkredit gilt als Voranschlagskredit. Er entspricht dem Saldo aus
-Kosten und Erlösen einer Dienststelle oder einer Produktegruppe.
-2
-Er ist mit einem Leistungsauftrag verknüpft.
-Globalkreditabweichungen
-a) Grundsatz
-Art. 18ter.27
-1
-Der Rat regelt in der Leistungsvereinbarung die Behandlung von
-Abweichungen zum Globalkredit.
-2
-Vorbehalten bleiben Art. 18quater und 18quinquies dieses Erlasses.
-b) positive Abweichungen
-Art. 18quater.28
-1
-Positive Abweichungen werden bis höchstens 20 Prozent zugunsten der
-Dienststelle reserviert, wenn sie den Leistungsauftrag erfüllt hat und die
-Abweichungen auf von ihr beeinflussbare Sachverhalte zurückzuführen sind.
-2 Die reservierten Mittel werden ausschliesslich für Zwecke, die der Erfüllung
-des Leistungsauftrages der Dienststelle dienen, verwendet, soweit nicht
-aktivierte Globalkreditabweichungen abzutragen sind.
-c) negative Abweichungen
-Art. 18quinquies. 29
-1
-Negative Abweichungen, die auf von der Dienststelle beeinflussbare
-Sachverhalte zurückzuführen sind, werden bis höchstens 20 Prozent aktiviert
-und sind von ihr abzutragen.
-Gemeindeeigene Einnahmequellen
-a) Pflicht zur Ausschöpfung
-Art. 19.
-1
-Schöpft die Gemeinde die gemeindeeigenen Einnahmequellen nicht aus, so
-wird der Ausgleichsbeitrag um die entgangene Einnahme gekürzt.
-2 Ausgenommen ist die Vergnügungssteuer. 30
-b) Grundsteuer
-Art. 20.
-1 Die politische Gemeinde, die Beiträge aus dem direkten Finanzausgleich
-beansprucht, hat die Grundsteuer gemäss Art. 180 Abs. 1 lit. a des
+halbiert.
 
-Steuergesetzes31 zum Höchstsatz zu erheben.
-
-c) Verursacherfinanzierung
-1. Grundsatz32
-Art. 21.
+d) Abschreibungen auf dem Finanzvermögen
+Art. 38.
 1
-Leistungen der Gemeinde sind vom Verursacher zu finanzieren, soweit ihm
-dies wirtschaftlich zumutbar ist.
-2. Minimalgebühren
-Art. 21bis.33
+Die Abschreibungen auf dem Finanzvermögen sind im Rahmen der
+Wertverminderungen oder Verluste vorzunehmen, soweit sie dauernd sind.
+e) Investitionsausgaben
+Art. 39.
 1
-Der Betrieb von Betagten- und Pflegeheimen ist kostendeckend zu führen.
-Angemessene Rücklagen für grössere Unterhaltsarbeiten sind im Aufwand zu
-berücksichtigen.
+Das zuständige Departement setzt die Investitionsausgaben fest.
 2
-Die Benützungsgebühren für öffentliche Abwasseranlagen und die
-Abfallbeseitigung, einschliesslich Grünabfuhr, sind so anzusetzen, dass sie
-wenigstens die Betriebs- und Unterhaltsaufwendungen decken.
-Festsetzung des Ausgleichsbeitrags
-Art. 22.
+Übersteigen die anrechenbaren Investitionsausgaben den Betrag von
+Fr. 1 000 000.-, ist die Zustimmung der Regierung erforderlich.
+f) Reserve zur Entwicklung der Infrastruktur
+Art. 40.
 1
-Der Ausgleichsbeitrag wird aufgrund der Jahresrechnung festgesetzt. Er
-wird für den Voranschlag provisorisch ermittelt.
-2
-Unterschiede zwischen Voranschlag und Rechnung sind im Voranschlag
-des übernächsten Rechnungsjahres auszugleichen. Vorbehalten bleibt Art. 28
-des Finanzausgleichsgesetzes34.
-Kontrolle
-a) Grundsatz
-Art. 23.
+Einlagen in eine Reserve zur Entwicklung der Infrastruktur sind zulässig,
+soweit sie die Zinsvergünstigungen des Bundes nach dem Bundesgesetz über
+die Investitionshilfe für Berggebiete vom 21. März 199711 nicht übersteigen.
+2 Der Bestand der Reserve ist auf die fünffache Jahreszinsvergünstigung des
+Bundes begrenzt.
+3
+Die Reserve ist für Aufwendungen der politischen Gemeinde und der
+Schulgemeinden ausserhalb des Übergangsausgleichs zu verwenden. Sie wird
+durch die politische Gemeinde verwaltet.
+g) Globalkredit
+Art. 41.
 1
-Der Kontrolle nach Art. 23 Abs. 2 des Finanzausgleichsgesetzes 35
-unterliegen die politische Gemeinde und die auf deren Gebiet bestehenden
-Schulgemeinden.
-2
-Von der Kontrolle können Schulgemeinden ausgenommen werden, deren
-Steuerbedarf zu weniger als einem Zehntel von kontrollpflichtigen politischen
-Gemeinden aufgebracht wird.
-b) beschränkte Kontrolle
-Art. 24.
+Der Globalkredit gilt als Voranschlagskredit.
+2 Er entspricht dem Saldo aus Kosten und Erlösen einer Dienststelle oder
+einer Produktegruppe. Er ist mit einem Leistungsauftrag verknüpft.
+3
+Das zuständige Departement regelt das Verfahren bei
+Globalkreditabweichungen.
+h) Einnahmequellen
+Art. 42.
 1
-Betragen in einer kontrollpflichtigen politischen Gemeinde und in den auf
-ihrem Gebiet bestehenden Schulgemeinden die laufenden Ausgaben je
-Einwohner der politischen Gemeinde oder der Schulgemeinde weniger als
-vier Fünftel des kantonalen Mittels für die betreffende Gemeindeart, so kann
-auf die Kontrolle der Ausgaben der betreffenden Gemeinde verzichtet
-werden.
-c) Masszahlen
-Art. 25.
+Die Gemeinde, die einen Beitrag aus dem Übergangsausgleich beansprucht,
+hat die gemeindeeigenen Einnahmequellen angemessen auszuschöpfen.
+Art. 27 dieses Erlasses wird sachgemäss angewendet.
+i) Festsetzung des Ausgleichsbeitrags
+Art. 43.
+1 Der Ausgleichsbeitrag wird aufgrund der Jahresrechnung festgesetzt. Die
+zuständige Stelle des Kantons ermittelt ihn aufgrund des Voranschlags
+provisorisch.
+2 Sie teilt den definitiven Beitrag der politischen Gemeinde spätestens sechs
+Wochen nach der Prüfung der Jahresrechnung mit.
+3 Weicht der definitive vom provisorischen Beitrag ab, wird die Differenz mit
+Nachzahlungen oder Rückerstattungen ausgeglichen.
+j) Nachweis der zumutbaren Anstrengungen
+Art. 44.
 1
-Für die Berechnung der laufenden Ausgaben je Einwohner werden die in
-der laufenden Rechnung ausgewiesenen Ausgaben der politischen Gemeinde
-und der auf ihrem Gebiet bestehenden Schulgemeinden, soweit die laufenden
-Ausgaben aus allgemeinen Mitteln und Finanzausgleichsbeiträgen gedeckt
-werden müssen, durch die Einwohnerzahl dividiert.
-2
-Für die Berechnung der Finanzkraft wird der Ertrag der einfachen
-Einkommens- und Vermögenssteuer natürlicher Personen durch die
-Einwohnerzahl dividiert.
-3 Massgebend ist die Einwohnerzahl zu Beginn des Rechnungsjahres gemäss
-der eidgenössischen Statistik des jährlichen Bevölkerungsstandes.
-d) Kontrolle des Voranschlages
-Art. 26.
-1
-Die Kontrolle des Voranschlages erfolgt, wenn die aufgrund der vorletzten
-Jahresrechnungen ermittelten massgeblichen Durchschnittswerte überschritten
-werden. Grössere Veränderungen im Voranschlag können berücksichtigt
-werden.
-e) politische Gemeinde St.Gallen
-Art. 27.
-1
-Für die Berechnung des Wachstums der laufenden Ausgaben je Einwohner
-im mehrjährigen gleitenden Durchschnitt wird das arithmetische Mittel der
-laufenden Ausgaben je Einwohner aus dem letzten abgeschlossenen
-Rechnungsjahr und den beiden vorangehenden Rechnungsjahren
-(Bemessungsperiode) den laufenden Ausgaben je Einwohner des
-Rechnungsjahres 1985 (Vergleichsperiode) gegenübergestellt.
-
-2
-
-Ändert sich zwischen der Vergleichsperiode und der Bemessungsperiode
-die Aufgabenteilung zwischen dem Staat und der politischen Gemeinde
-St.Gallen, so werden die laufenden Ausgaben je Einwohner der
-Vergleichsperiode entsprechend angepasst.
-
-C. Kürzung von Gemeindeanteilen36
-Erbschafts- und Schenkungssteuer, Grundstückgewinnsteuer sowie
-Reinertrags- und Eigenkapitalsteuer
-Art. 27bis.37
-1
-Vom Anteil der politischen Gemeinde nach Art. 164 und 197 des
-Steuergesetzes38 werden dem Steuerausgleichskonto für die Gemeinden
-zugewiesen:
-a) 0 Prozent bei einem Gesamtsteuerfuss von mehr als 75 Prozent des
-Maximalsteuerfusses;
-b) 0 bis 60 Prozent, linear ansteigend, bei einem Gesamtsteuerfuss zwischen
-75 und 60 Prozent des Maximalsteuerfusses;
-c) 60 Prozent bei einem Gesamtsteuerfuss von weniger als 60 Prozent des
-Maximalsteuerfusses.
-
-III. Schlussbestimmungen
-Übergangsbestimmungen
-a) Verwendung des Eigenkapitals
-Art. 28.
-1 Der politischen Gemeinde, die im Jahr 1986 direkte Finanzausgleichsmittel
-bezieht, wird das am 1. Januar 1986 bestehende Eigenkapital bei der
-Berechnung des Steuerbedarfs im Voranschlag in dem Mass angerechnet, als
-dieses einen Zwölftel des Aufwandes des abgeschlossenen Rechnungsjahres
-übersteigt.
-b) Grundlage für den indirekten Finanzausgleich im Jahr 1986
-Art. 29.
-1
-Die Festsetzung der Beitragssätze 1986 nach Art. 16 Abs. 3 des
-Finanzausgleichsgesetzes39 erfolgt aufgrund des Ertrags der Einkommensund Vermögenssteuern 1984 zuzüglich der Steuerausgleichsbeiträge, der
-Staatsbeiträge an Lehrerbesoldungen sowie Aufwandüberschüsse des Jahres
-1984.
-Änderung bisherigen Rechts
+Die Gemeinde, die einen Beitrag aus dem Übergangsausgleich beansprucht,
+hat auf Verlangen der zuständigen Stelle des Kantons in einem Bericht
+darzulegen, welche zumutbaren eigenen Anstrengungen sie unternimmt, um
+die künftige Steuerbelastung zu senken.
+Übergangsbestimmung
+Art. 45.
+1 Für das erste Jahr des Vollzugs gelten für die Antragstellung nach Art. 21
+dieses Erlasses abweichende Fristen.
+Änderungen bisherigen Rechts
 a) Haushaltverordnung
-Art. 30.
-Die Haushaltverordnung vom 12. Oktober 1981 40 wird wie folgt geändert:
-Steuerplan
+Art. 46.
+Die Haushaltverordnung vom 12. Oktober 1981 12 wird wie folgt geändert:
+Angemessenheit der Ausgaben der Schulgemeinde
 
-Art. 5.
-1 In den Steuerplan ist der mutmassliche Ertrag der
-Einkommens- und Vermögenssteuern sowie der Grundsteuer
-einzustellen.
-Art. 14 Abs. 2.
+Art. 2bis.13
 1
-Investitionsausgaben können im Einzelfall bis zu folgenden
-Beträgen der laufenden Rechnung belastet werden:
-Fr.
+Der Schulrat hat die Beschlüsse über Anträge an die
+Bürgerschaft oder an das Parlament an den Gemeinderat
+zuzustellen, spätestens:
 
-a) in Gemeinden mit weniger als 2000 Einwohnern
-b) in Gemeinden mit 2000 bis 5000 Einwohnern
-c) in Gemeinden mit mehr als 5000 Einwohnern
+a)für den Voranschlag, bei Beschlussfassung nach Art. 44
+Abs. 1 des Gemeindegesetzes vom 23. August 197914 bis
+31. Dezember des Vorjahres oder bei Beschlussfassung vor
+Jahresbeginn fünf Tage nach dem Beschluss des Schulrates;
+b)für den Finanzplan jährlich bis 30. September;
+c)für besondere Beschlüsse fünf Tage nach dem Beschluss des
+Schulrates.
+2 Innert 21 Tagen nach Zustellung gibt der Gemeinderat dem
+Schulrat von seinem Beschluss Kenntnis, bestimmte Ausgaben
+auf die Angemessenheit nach Art. 179quater des
+Gemeindegesetzes vom 23. August 197915 überprüfen zu
+wollen. Der Schulrat informiert die Bürgerschaft oder das
+Parlament über den Beschluss des Gemeinderates.
+3 Das Gesuch kann erst nach dem Zeitpunkt des Beschlusses der
+Bürgerschaft oder des Parlamentes der Schulgemeinde
+eingereicht werden.
+Rückstellungen
 
-20 000.50 000.100 000.-
+Art. 20.16
+1 Rückstellungen sind feststehende, in ihrer Höhe aber noch
+nicht genau bekannte Verpflichtungen, die zur Feststellung des
+Aufwands am Ende einer Rechnungsperiode berücksichtigt
+werden müssen.
+b) Strassenverordnung
+Art. 47.
+Die Strassenverordnung vom 22. November 1988 17 wird wie folgt geändert:
+Berechnung der Pauschalbeiträge
 
-b) Kindergartenverordnung
-Art. 31.
-Die Kindergartenverordnung vom 3. Dezember 1974 41 wird wie folgt
-geändert:
+Art. 9.18
+1 Die Pauschalbeiträge werden je Kilometer mit folgenden
+Kostenansätzen berechnet für:
+a)die Unterhaltskosten des Betriebs der Beleuchtung an
+Kantonsstrassen zweiter Klasse innerhalb der Bauzonen
+Fr. 4960.-;
+b)Reinigung und Winterdienst der Geh- und Radwege entlang
+den Kantonsstrassen Fr. 4000.-;
+c)die Entsorgung des Meteorwassers von Kantonsstrassen
+zweiter Klasse innerhalb der Bauzonen Fr. 4300.-.
+2
+Die Differenz zum gesamten Kantonsbeitrag gemäss Beschluss
+des Kantonsrates im Rahmen des Strassenbauprogramms wird
+für die allgemeinen Auswirkungen des Strassenverkehrs
+innerhalb der Bauzonen19 anteilmässig je Kilometer an die
+politischen Gemeinden ausgerichtet.
+Art. 10 wird aufgehoben.
+Kontrolle
 
-Art. 23 bis 26 werden aufgehoben.
-c) V über die Ausrichtung von Staatsbeiträgen an Fürsorgezwecke
-Art. 32.
-
-Die Verordnung über die Ausrichtung von Staatsbeiträgen an Fürsorgezwecke
-vom 23. Juni 196442 wird wie folgt geändert:
-
-Art. 1 bis 6 werden aufgehoben.
-d) VV zum Steuergesetz
-Art. 33.
-Die Vollzugsverordnung zum Steuergesetz vom 10. November 1970 43 wird
-wie folgt geändert:
-
-Art. 58 wird aufgehoben.
-Art. 59 Randtitel. I. Kirchensteuern (Art. 166 StG) 1. Grundsatz
-2. Bei gemischter Ehe
-
-Art. 60.
-1
-Bei gemischter Ehe kann ein Ehegatte verlangen, dass die
-Kirchensteuern nach dem Verhältnis der Kirchenzugehörigkeit
-der Familienmitglieder erhoben werden.
-Art. 61 Abs. 1.
-1 Die Steuerausscheidung der Einkommens- und
-Vermögenssteuern zwischen den politischen Gemeinden und
-den Kirchgemeinden richtet sich, unter Vorbehalt von Absatz 2,
-nach den Grundsätzen der bundesgerichtlichen Rechtsprechung
-zum Doppelbesteuerungsverbot. Sie gilt sachgemäss für Nachund Strafsteuern.
+Art. 11.20
+1 Das Baudepartement überprüft:
+a)die Längen der Kantonsstrassen zweiter Klasse innerhalb der
+Bauzonen;
+b)die Längen der Geh- und Radwege entlang den
+Kantonsstrassen.
 Aufhebung bisherigen Rechts
-a) R über die Ausrichtung von Defizitbeiträgen an öffentliche
-Sekundarschulen
-Art. 34.
-1 Das Reglement über die Ausrichtung von Defizitbeiträgen an öffentliche
-Sekundarschulen vom 29. September 195344 wird aufgehoben.
-b) V über den Steuerausgleich
-Art. 35.
-1 Die Verordnung über den Steuerausgleich vom 11. Juli 1947 45 wird
-aufgehoben.
+Art. 48.
+1 Die Vollzugsverordnung zum Finanzausgleichsgesetz vom 8. Oktober
+198521 wird aufgehoben.
 Vollzugsbeginn
-Art. 36.
-1
-Diese Verordnung wird ab 1. Januar 1986 angewendet.
+Art. 49.
+1 Dieser Erlass wird ab 1. Januar 2008 angewendet.
+Die Präsidentin der Regierung:
+lic. phil. Kathrin Hilber
+Der Staatssekretär:
 
-Schlussbestimmungen des IV. Nachtrags vom 23. Februar 1999
-II.
-In der Vollzugsverordnung zum Finanzausgleichsgesetz wird unter
-Anpassung an den Text ersetzt:
-a) «Regierungsrat» durch «Regierung»;
-b) «Departement des Innern» durch «Departement für Inneres und Militär».
+lic. iur. Martin Gehrer
 
-1 nGS 20-83, nGS 29-28. In Vollzug ab 1. Januar1986. Geändert durch
-Abschnitt I des V. Nachtrags zur VV zum StG, nGS 25-94 (sGS 811.11);
-Nachtrag vom 15. Januar 1991, nGS 26-19; II. Nachtrag vom 16. März 1993,
-nGS 28-36; III. Nachtrag vom 23. November 1993, nGS 28-105; Abschnitt II
-des VII. Nachtrags zum TSG vom 19. September 1995, nGS 30-92 (sGS
-215.15); Abschnitt II Ziff. 41 des VII. Nachtrags zur EDBO-MS vom
-15. Januar 1996, nGS 31-31 (sGS 143.4); Art. 27 VVU vom 11. Juni 1996,
-nGS 31-73 (sGS 213.12); VöB vom 21. April 1998, nGS 33-50 (sGS 841.11);
-IV. Nachtrag vom 23. Februar 1999, nGS 34-38; Art. 44 VDL vom
-23. Februar 1999, nGS 34-45 (sGS 213.14); V. Nachtrag vom 23. April 2003,
-nGS 38-52; Abschnitt II des V. Nachtrags zur Haushaltverordnung vom
-2. Dezember 2003, nGS 39-5 (sGS 151.53); Abschnitt II des III. Nachtrags
-zur Verordnung über den Volksschuluntericht vom 23. Mai 2006, nGS 41-46
-(sGS 213.12).
-2 Fassung gemäss IV. Nachtrag.
-
-3 sGS 813.1.
+1 Im Amtsblatt veröffentlicht am 17. Dezember 2007, ABl 2007, 3640 ff.; in
+Vollzug ab 1. Januar2008.
+2 sGS 813.1.
+3 Abstimmungsvorlage siehe ABl 2007, 2430 ff.
 4 sGS 813.1.
-5 Aufgehoben durch II. Nachtrag.
-6 Aufgehoben durch II. Nachtrag.
-7 Eingefügt durch Nachtrag. Fassung gemäss II. Nachtrag.
-8 Zweiter Satz eingefügt durch IV. Nachtrag.
-9 Geändert durch III. Nachtrag zur V über den Volksschulunterricht.
-10 sGS 213.51.
-11 Als Art. 4bis eingefügt durch Nachtrag; zu Art. 4quater geworden durch
-II. Nachtrag; Fassung gemäss V. Nachtrag.
-12 Als Art. 4ter eingefügt durch Nachtrag; zu Art. 4quinquies geworden
-durch II. Nachtrag.
-13 sGS 813.1.
-14 Geändert durch VII. Nachtrag zur EDBO-MS.
-15 Eingefügt durch VII. Nachtrag zum TSG.
-16 Eingefügt durch VVU.
-17 Abs. 3 aufgehoben durch VöB.
-18 Fassung gemäss IV. Nachtrag.
-19 Geändert durch VII. Nachtrag zur EDBO-MS.
-20 Geändert durch VII. Nachtrag zur EDBO-MS.
-21 Fassung gemäss IV. Nachtrag.
-22 Fassung gemäss IV. Nachtrag.
-23 Fassung gemäss IV. Nachtrag.
-24 Aufgehoben durch VöB.
-25 BG über Investitionshilfe für Berggebiete vom 21. März 1997, SR 901.1.
-26 Eingefügt durch V. Nachtrag zur Haushaltverordnung, sGS 151.53.
-27 Eingefügt durch V. Nachtrag zur Haushaltverordnung, sGS 151.53.
-28 Eingefügt durch V. Nachtrag zur Haushaltverordnung, sGS 151.53.
-29 Eingefügt durch V. Nachtrag zur Haushaltverordnung, sGS 151.53.
-30 Eingefügt durch Abschnitt I des V. Nachtrags zur VV zum StG.
-31 sGS 811.1.
-32 Fassung gemäss IV. Nachtrag.
-33 Eingefügt durch IV. Nachtrag.
-34 sGS 813.1.
-35 sGS 813.1.
-36 Eingefügt durch II. Nachtrag.
-37 Eingefügt durch II. Nachtrag.
-38 sGS 811.1.
-39 sGS 813.1.
-40 sGS 151.53.
-41 sGS 212.1.
-42 nGS 32-74 (sGS 381.11).
-43 sGS 811.11.
-44 bGS 1, 461 (sGS 213.913).
-45 nGS 14-15; nGS 15-77; nGS 18-26 (sGS 813.1).
+5 sGS 813.1.
+6 Abstimmungsvorlage siehe ABl 2007, 2430 ff.
+7 Abstimmungsvorlage siehe ABl 2007, 2430 ff.
+8 sGS 151.2.
+9 Abstimmungsvorlage siehe ABl 2007, 2430 ff.
+10 sGS 811.1.
+11 SR 901.1.
+12 sGS 151.53.
+13 Eingefügt durch VV zum Finanzausgleichsgesetz.
+14 sGS 151.2.
+15 sGS 151.2.
+16 Geändert durch VV zum Finanzausgleichsgesetz.
+17 sGS 732.11.
+18 Geändert durch VV zum Finanzausgleichsgesetz.
+19 Art. 87 Abs. 1 Bst. d StrG, sGS 732.1.
+20 Geändert durch VV zum Finanzausgleichsgesetz.
+21 nGS 41-34 (sGS 813.11).
