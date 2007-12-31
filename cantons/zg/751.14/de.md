@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "751.14"
 title: "Gesetz über Strassen und Wege"
 lang: "de"
-version: "2004-05-29"
-source: "https://www.lexfind.ch/tolv/106116/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/106120/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20208"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ BGS 111.1
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 10. 4. 2008 – 4
 
 751.14
 c) Radstrecken, bestehend aus Radwegen mit separatem Trassee, aus Radstreifen oder aus Strassen für den gemischten Verkehr;
@@ -95,7 +95,6 @@ Verzeichnisse der öffentlichen Strassen und Wege
 Über die öffentlichen kantonalen Strassen, Radstrecken und Wanderwege
 geben das Verzeichnis im Anhang zu diesem Gesetz, über die öffentlichen gemeindlichen Strassen und Wege die Verzeichnisse der Einwohnergemeinden
 Auskunft.
-
 II. Zuständigkeiten
 §6
 Grundsatz
@@ -104,39 +103,51 @@ Planung, Bau und Unterhalt der kantonalen Strassen und Wege sind Sache des Kanto
 2
 Der Regierungsrat legt die Zuständigkeit fest, soweit sie nicht im Gesetz
 geregelt ist.
+3
+Der Regierungsrat ist zuständig für den Abschluss von Leistungsvereinbarungen über den betrieblichen und baulichen Unterhalt sowie die Erneuerung von Nationalstrassen im Sinne des Bundesgesetzes über die Nationalstrassen vom 8. März 19601). Er kann zu diesem Zwecke Vereinbarungen
+abschliessen, Trägerschaften bilden oder sich an solchen beteiligen.2)
+4
+Planung und Bau der Verkehrsanlagen sind mit der für den öffentlichen
+Verkehr zuständigen Direktion zu koordinieren.3)
 §7
 Kanton
 1
-Der Kanton verwaltet die Nationalstrassen sowie die Kantonsstrassen
-samt den damit verbundenen Radstrecken, Fuss- und Wanderwegen.
+Der Kanton verwaltet die Kantonsstrassen samt den damit verbundenen
+Radstrecken, Fuss- und Wanderwegen2) sowie die Eigentrassen für den öffentlichen Verkehr.3)
 2
 Zusätzlich plant und baut der Kanton
 a) kantonale Radstrecken und Wanderwege;
-b) Anpassungen von Strassen für regionale Buslinien.
+b) Anpassungen von Kantonsstrassen für den öffentlichen Verkehr und Bushaltestellen an Kantonsstrassen.3)
 3
 Der Kanton sorgt für den Bestand der Wanderwege. Er markiert und
 signalisiert die Wanderwege und die Radstrecken.
 4
 Fachstelle nach Art. 13 FWG ist das Amt für Raumplanung.
+SR 725.11
+Fassung gemäss Änderung vom 5. Juli 2007 (GS 29, 333); in Kraft am 1. Jan. 2008.
+3)
+Fassung gemäss § 9 G öff. Verkehr vom 22. Febr. 2007 (GS 29, 187); in Kraft am 9. Dez. 2007.
+1)
+2)
+
+3
+2. A. – 10. 4. 2008 – 4
+
+751.14
 §8
 Einwohnergemeinden
 1
 Die Einwohnergemeinden verwalten die Gemeindestrassen und die
-Fusswege.
+Fusswege. Sie verwalten auch die dem öffentlichen Verkehr dienenden Strassen und Anlagen, soweit dafür nicht der Kanton zuständig ist.1)
 2
 Zusätzlich sorgen sie
 a) für den baulichen und betrieblichen Unterhalt von Radstrecken und Wanderwegen abseits von Kantonsstrassen;
 b) für den Betrieb und den betrieblichen Unterhalt der Beleuchtung von Kantonsstrassen und Radstrecken gemäss den koordinierenden Massgaben
 des Kantons.
 3
-2. A. – 1. 1. 2007 – 0
-
-751.14
-3
 Die Einwohnergemeinden können den Bürger-, Kirch- und Korporationsgemeinden sowie Privaten bestimmte Aufgaben im Zusammenhang mit
 Strassen und Wegen durch Vereinbarung übertragen. Sie bleiben jedoch für
 die Erfüllung dieser Aufgaben verantwortlich.
-
 §9
 Änderung der Zuständigkeit von Kanton und Einwohnergemeinden
 1
@@ -154,13 +165,20 @@ Strassen und Wege sind umwelt-, ortsbild- und landschaftsschonend zu
 planen und zu bauen.
 2
 Die technischen und finanziellen Rahmenbedingungen sind zu berücksichtigen.
-§ 11
-Teilrichtplan Verkehr
+§ 111)
+Kantonaler Richtplan
 1
-Der kantonale Teilrichtplan über den Verkehr enthält:
+Der kantonale Richtplan enthält im Sachbereich des Verkehrs:
 a) die bestehenden und geplanten Verkehrsverbindungen von kantonalem
 Interesse;
-b) das Netz des regionalen öffentlichen Verkehrs;
+1)
+
+4
+
+Fassung gemäss Änderung durch G öff. Verkehr vom 22. Febr. 2007 (GS 29, 187); in Kraft am 9. Dez. 2007.
+
+751.14
+b) Angaben über das Netz des öffentlichen Verkehrs;
 c) die kantonalen Radstrecken;
 d) die kantonalen Wanderwege.
 2
@@ -171,13 +189,6 @@ Das Teilrichtplanverfahren richtet sich nach der Spezialgesetzgebung1).
 § 12
 Strassenbauprogramm des Kantons
 Der Regierungsrat erstellt das Strassenbauprogramm für Neu- und Umbauten sowie für die Erneuerung von Strassen und Wegen. Er nennt die mutmasslichen Planungs- und Baukosten aufgrund von generellen Studien.
-1)
-
-4
-
-Baugesetz für den Kanton Zug vom 18. Mai 1967 (BGS 721.11)
-
-751.14
 § 13
 Sicherung des Raums für den Neu- und Ausbau
 von Strassen und Wegen
@@ -205,6 +216,14 @@ für kantonale Strassen und Wege; der Gemeinderat jene für gemeindliche
 Strassen und Wege.
 3
 Baubewilligung und Kreditbeschluss sind Voraussetzungen für die Baufreigabe.
+1)
+
+BGS 721.11
+
+5
+2. A. – 10. 4. 2008 – 4
+
+751.14
 § 16
 Vorübergehende Beanspruchung von privatem Grundeigentum
 1
@@ -214,14 +233,6 @@ der ursprüngliche Zustand möglichst wiederherzustellen.
 Verbleibende Schäden und solche aus dem vorübergehenden Entzug privater Rechte sind nach den enteignungsrechtlichen Grundsätzen zu ersetzen.
 Im Streitfall kommt das Schätzungsverfahren nach der Spezialgesetzgebung1)
 zur Anwendung.
-1)
-
-Baugesetz für den Kanton Zug vom 18. Mai 1967 (BGS 721.11)
-
-5
-2. A. – 1. 1. 2007 – 0
-
-751.14
 IV. Strassenbaupolizeiliche Vorschriften
 § 17
 Strassenabstand von Gebäuden
@@ -248,15 +259,18 @@ Weitere Vorschriften
 Der Regierungsrat erlässt in der Verordnung weitere Vorschriften über
 a) Lichtraumprofile, Erker und Auskragungen von Gebäuden an Strassen
 und Wegen;
+1)
+
+6
+
+BGS 721.11
+
+751.14
 b) Pflanzungen, Einfriedungen und Mauern, Bauarbeiten und Grabungen,
 welche den Strassenraum berühren;
 c) Massnahmen für die Verkehrssicherheit, wie Beleuchtungsanlagen, Sichtzonen, Abstände bei Radstrecken;
 d) Entwässerungen;
 e) bauliche Massnahmen für Behinderte und Betagte.
-
-6
-
-751.14
 V. Benutzung der Strassen und Wege
 § 20
 Gemeingebrauch
@@ -292,15 +306,15 @@ Bedingungen versehen werden.
 Die Bewilligung kann entschädigungslos entzogen werden, wenn sich
 die Verhältnisse geändert haben oder wenn Vorschriften, Bedingungen oder
 Auflagen nicht erfüllt werden.
+7
+2. A. – 10. 4. 2008 – 4
+
+751.14
 § 23
 Sondernutzung
 1
 Sondernutzung ist eine intensive, auf Dauer angelegte Nutzung, insbesondere durch Bauten oder Anlagen auf, über oder in der Strasse oder dem
 Weg.
-7
-2. A. – 1. 1. 2007 – 0
-
-751.14
 2
 Die Sondernutzung bedarf einer Konzession, welche für eine bestimmte
 Zeit erteilt wird. Die Konzession wird erteilt, wenn keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen. Sie kann mit Auflagen
@@ -314,7 +328,6 @@ Berechtigte unterhalten die konzessionierten Bauten oder Anlagen auf
 eigene Kosten. Sie müssen sie verlegen oder anpassen, wenn dies wegen des
 Baus oder Unterhalts der Strasse oder des Weges erforderlich ist. Sie tragen
 alle Kosten, die wegen der Sondernutzung entstehen.
-
 § 24
 Werkleitungen im Strassenbereich
 1
@@ -332,17 +345,17 @@ Für gesteigerten Gemeingebrauch und Sondernutzung können Gebühren
 erhoben werden.
 2
 Der Kantonsrat erlässt für die Kantonsstrassen den Gebührentarif.
-
 VI. Unterhalt der Strassen und Wege
 § 26
 Umfang des Unterhalts
 1
 Der Unterhalt soll eine sichere Benutzung der Strassen und Wege gewährleisten.
-2
-Er erfolgt im Rahmen des zeitlich, technisch und wirtschaftlich Möglichen und kann nach der Verkehrsbedeutung der Anlage abgestuft werden.
 8
 
 751.14
+2
+Er erfolgt im Rahmen des zeitlich, technisch und wirtschaftlich Möglichen und kann nach der Verkehrsbedeutung der Anlage abgestuft werden.
+
 § 27
 Baulicher und betrieblicher Unterhalt
 1
@@ -364,7 +377,6 @@ den Zufahrtsstrassen die Reinigungsarbeiten sowie den Winterdienst unentgeltlich
 § 30
 Übernahme der Werkeigentümerhaftung
 Kanton und Einwohnergemeinden übernehmen für die von ihnen verwalteten Strassen und Wege die Werkeigentümerhaftung.
-
 VII. Träger der Kosten
 § 31
 Grundsatz
@@ -376,7 +388,7 @@ a) die Kosten für den Bau der kantonalen Radstrecken und Wanderwege;
 b) einen pauschalen Anteil der Kosten der Einwohnergemeinden für Betrieb
 und betrieblichen Unterhalt der Beleuchtung von Kantonsstrassen, ferner
 9
-2. A. – 1. 1. 2007 – 0
+2. A. – 10. 4. 2008 – 4
 
 751.14
 die vollen Kosten für den Betrieb und den betrieblichen Unterhalt der Beleuchtung von Kantonsstrassen, welche im Nationalstrassen-Unterhaltsperimeter liegen.
@@ -384,8 +396,7 @@ die vollen Kosten für den Betrieb und den betrieblichen Unterhalt der Beleuchtu
 Kostenbeteiligung anderer Gemeinwesen
 Das zuständige Gemeinwesen kann mit einem benachbarten, über- oder
 untergeordneten Gemeinwesen eine Kostenbeteiligung vereinbaren, wenn
-eine Strasse oder ein Weg im besonderen Interesse dieses Gemeinwesens
-liegt.
+eine Strasse oder ein Weg im besonderen Interesse dieses Gemeinwesens liegt.
 § 33
 Kostenbeteiligung von Betrieben mit grossem Verkehrsaufkommen
 Betriebe mit grossem Verkehrsaufkommen haben sich an den Bau- und
@@ -402,35 +413,40 @@ für die damit verbundenen Anpassungen bei der übergeordneten Strasse.
 2
 Das für die über- oder untergeordnete Strasse zuständige Gemeinwesen
 kann sich an den Kosten für Anlagen gemäss Abs.1 beteiligen, wenn verkehrstechnische Verbesserungen im öffentlichen Interesse liegen.
-
 VIII. Finanzierung
 § 35
-Baukosten für die National- und Kantonsstrassen
+Baukosten für die Kantonsstrassen1)
 1
-Der Kanton deckt die Baukosten für die National- und Kantonsstrassen
-aus Mitteln der Spezialfinanzierung. Der Spezialfinanzierung dienen:
+Der Kanton deckt die Baukosten für die Kantonsstrassen aus Mitteln der
+Spezialfinanzierung. Der Spezialfinanzierung dienen:1)
 a) Nettoertrag aus Steuern und Gebühren des Motorfahrzeug- und Mofaverkehrs;
 b) Kantonsanteil aus den Treibstoffzöllen und -zollzuschlägen, der für den
 Strassenbau bestimmt ist;
 c) andere Anteile zweckgebundener Abgaben sowie Beiträge Dritter, wie
-solche für die Erstellung von Zufahrten und Einmündungen, für gestei10
+solche für die Erstellung von Zufahrten und Einmündungen, für gesteigerten Gemeingebrauch, Sondernutzung und andere Sondervorteile an
+Kantonsstrassen.
+1)
+
+Fassung gemäss Änderung vom 5. Juli 2007 (GS 29, 333); in Kraft am 1. Jan. 2008.
+
+10
 
 751.14
-gerten Gemeingebrauch, Sondernutzung und andere Sondervorteile an
-National- und Kantonsstrassen.
 2
 Bei ausserordentlichen Bauinvestitionen können überdies Beiträge aus
 der Verwaltungsrechnung zugewiesen werden.
 3
 Investitionen für die regionalen Buslinien gehen zu Lasten der Verwaltungsrechnung, soweit sie nicht anteilmässig dem Privatverkehr dienen und
 aus der Spezialfinanzierung gedeckt werden.
-§ 36
-Unterhaltskosten für National- und Kantonsstrassen
-Die Unterhaltskosten für National- und Kantonsstrassen werden zum Teil
-zu Lasten der Sonderrechnung gemäss § 37 finanziert, zum Teil durch Voranschlagskredit zu Lasten der Verwaltungsrechnung.
-§ 37
+
+§ 361)
+Unterhaltskosten für Kantonsstrassen
+Die Unterhaltskosten für Kantonsstrassen werden zum Teil zu Lasten der
+Sonderrechnung gemäss § 37 finanziert, zum Teil durch Voranschlagskredit
+zu Lasten der Verwaltungsrechnung.
+§ 371)
 Sonderrechnung des Kantons
-Der Kanton führt zur Spezialfinanzierung der National- und der Kantonsstrassen eine Sonderrechnung.
+Der Kanton führt zur Spezialfinanzierung der Kantonsstrassen eine Sonderrechnung.
 § 38
 Kosten für den Bau und Ausbau von Radstrecken
 und von Wanderwegen des Kantons
@@ -443,7 +459,6 @@ Die Einwohnergemeinden erlassen Vorschriften über die Finanzierung
 der Strassen und Wege in ihrer Zuständigkeit.
 2
 Sie erheben für Erschliessungs- und andere Sondervorteile Beiträge, namentlich Perimeterbeiträge.
-
 IX. Vollzugs-, Übergangs- und Schlussbestimmungen
 § 40
 Vollzugsbestimmungen
@@ -452,8 +467,12 @@ Der Vollzug dieses Gesetzes nimmt Rücksicht auf die Umwelt, auf die
 Ortsbilder und die Landschaft.
 2
 Der Regierungsrat erlässt die Vollzugsbestimmungen.
+1)
+
+Fassung gemäss Änderung vom 5. Juli 2007 (GS 29, 333); in Kraft am 1. Jan. 2008.
+
 11
-2. A. – 1. 1. 2007 – 0
+2. A. – 10. 4. 2008 – 4
 
 751.14
 § 41
@@ -528,7 +547,7 @@ Inkrafttreten am 1. Januar 1997
 2)
 
 13
-2. A. – 1. 1. 2007 – 0
+2. A. – 10. 4. 2008 – 4
 
 751.14
 Anhang I
@@ -574,6 +593,7 @@ Grenze ZG/SZ (bei St. Adrian)
 368a Zollweid (Strasse 25a) – Hünenberg – Holzhäusern (Strasse 4d)
 368b Holzhäusern (Strasse 4d) – Buonas – Risch – Oberrisch –
 Grenze ZG/SZ (bei Fänn)
+
 14
 
 751.14
@@ -644,7 +664,7 @@ Alte Reussbrücke (Holzbrücke)
 Fassung gemäss Änderung vom 24. Mai 2004 (GS 28, 91); in Kraft am 29. Mai 2004.
 
 15
-2. A. – 1. 1. 2007 – 0
+2. A. – 10. 4. 2008 – 4
 
 751.14
 Anhang II
