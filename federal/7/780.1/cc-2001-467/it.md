@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/467"
 title: "Legge federale del 6 ottobre 2000 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (LSCPT)"
 short: "LSCPT"
 lang: "it"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/467/20070401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-467-20070401-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/467/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-467-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e del traffico delle telecomunicazioni
 780.1
 
 (LSCPT)
-del 6 ottobre 2000 (Stato 1° aprile 2007)
+del 6 ottobre 2000 (Stato 1° gennaio 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 92 e 123 della Costituzione federale1;
@@ -66,7 +66,7 @@ FF 1998 3319
 3
 RS 351.1
 4
-Introdotta dal n. 3 dell'all. alla LF del 24 mar. 2006, in vigore dal 1° apr. 2007
+Introdotta dal n. 3 dell’all. alla LF del 24 mar. 2006, in vigore dal 1° apr. 2007
 (RU 2007 921 939; FF 2003 6883).
 5
 RS 783.0
@@ -161,8 +161,10 @@ sulla protezione dell’ambiente;
 f.
 
 articolo 179septies del Codice penale, qualora mediante l’identificazione del
-collegamento non sia possibile individuare le persone che chiamano.
+collegamento non sia possibile individuare le persone che chiamano;
 
+g.13 articoli 116 capoverso 3 e 118 capoverso 3 della legge federale del
+16 dicembre 200514 sugli stranieri.
 3 Se vi è forte sospetto di reato qualificato, la sorveglianza può inoltre essere ordi-
 
 nata per reprimere i reati di cui alle disposizioni seguenti:
@@ -180,7 +182,7 @@ articolo 33 capoverso 2 della legge del 13 dicembre 1996 sul materiale bellico;
 
 d.
 
-articolo 14 capoverso 2 della legge del 13 dicembre 199613 sul controllo dei
+articolo 14 capoverso 2 della legge del 13 dicembre 199615 sul controllo dei
 beni a duplice impiego;
 
 e.
@@ -190,8 +192,8 @@ articoli 34 capoverso 1 secondo comma e 34a capoverso 2 della legge del
 
 f.
 
-articolo 19 numeri 114 secondo comma e 215 e articolo 20 numero 116
-secondo comma della legge del 3 ottobre 195117 sugli stupefacenti.
+articolo 19 numeri 116 secondo comma e 217 e articolo 20 numero 118
+secondo comma della legge del 3 ottobre 195119 sugli stupefacenti.
 
 4 L’autorità d’approvazione può autorizzare collegamenti diretti se non v’è da attendersi che siano lesi interessi privati preponderanti di terzi e se la sicurezza dei dati è
 garantita. È vietato raccordarsi direttamente a collegamenti di persone vincolate dal
@@ -207,6 +209,8 @@ segreto professionale (art. 4 cpv. 3).
 15
 16
 17
+18
+19
 
 RS 321.0
 RS 514.51
@@ -214,6 +218,9 @@ RS 514.51
 2002 3673 art. 17 n. 3, 2004 3503 all. n. 4. RU 2004 4719 all. n. I 1]. Vedi ora la L del
 21 mar. 2003 sull’energia nucleare (RS 732.1)
 RS 814.01
+Introdotta dal n. II 7 dell'all. alla LF del 16 dic. 2005 sugli stranieri, in vigore
+dal 1° gen. 2008 (RS 142.20).
+RS 142.20
 RS 946.202
 Rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
 Rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
@@ -226,7 +233,7 @@ RS 812.121
 
 Misure di sorveglianza
 
-Art. 3a18
+Art. 3a20
 
 Sorveglianza al di fuori di un procedimento penale
 
@@ -279,11 +286,11 @@ a conoscenza di registrazioni estranee all’oggetto delle indagini.
 un’autorità giudiziaria che non si occupa delle indagini. In tale ambito va garantito
 che le autorità incaricate delle indagini non vengano a conoscenza di segreti professionali, salvo nei casi di cui all’articolo 8 capoverso 4.
 
-18
+20
 
 4
 
-Introdotto dal n. 3 dell'all. alla LF del 24 mar. 2006, in vigore dal 1° apr. 2007
+Introdotto dal n. 3 dell’all. alla LF del 24 mar. 2006, in vigore dal 1° apr. 2007
 (RU 2007 921 939; FF 2003 6883).
 
 Corrispondenza postale e traffico delle telecomunicazioni – LF
@@ -325,14 +332,14 @@ quando si tratta di reprimere un reato:
 
 b.
 
-nei casi d’estradizione: dal direttore dell’Ufficio federale di giustizia19;
+nei casi d’estradizione: dal direttore dell’Ufficio federale di giustizia21;
 
 c.
 
 in altri casi di assistenza giudiziaria: dall’autorità federale o cantonale che
 esegue la domanda;
 
-d.20 nei casi di cui all’articolo 3a: dalle autorità competenti secondo il diritto
+d.22 nei casi di cui all’articolo 3a: dalle autorità competenti secondo il diritto
 cantonale.
 Art. 7
 
@@ -340,12 +347,12 @@ Procedura d’approvazione
 
 1 L’ordine di sorveglianza va sottoposto per approvazione alle autorità seguenti:
 
-a.21 da parte delle autorità civili della Confederazione: al presidente della Corte
+a.23 da parte delle autorità civili della Confederazione: al presidente della Corte
 dei reclami penali del Tribunale penale federale;
 
-19
-20
 21
+22
+23
 
 b.
 
@@ -358,7 +365,7 @@ da parte delle autorità cantonali: all’autorità giudiziaria designata dal Ca
 
 La designazione dell’unità amministrativa è stata adattata in applicazione
 dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
-Introdotta dal n. 3 dell'all. alla LF del 24 mar. 2006, in vigore dal 1° apr. 2007
+Introdotta dal n. 3 dell’all. alla LF del 24 mar. 2006, in vigore dal 1° apr. 2007
 (RU 2007 921 939; FF 2003 6883).
 Nuovo testo giusta il n. 18 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
 in vigore dal 1° apr. 2004 (RS 173.71).
@@ -424,7 +431,7 @@ Corrispondenza postale e traffico delle telecomunicazioni – LF
 
 780.1
 
-devono essere distrutte. In particolare, esse non possono essere utilizzate per il perseguimento di reati.22
+devono essere distrutte. In particolare, esse non possono essere utilizzate per il perseguimento di reati.24
 Art. 9
 
 Scoperte casuali
@@ -444,7 +451,7 @@ adempiono le condizioni cui la presente legge subordina la sorveglianza.
 
 1bis Se nel corso di una sorveglianza ai sensi dell’articolo 3a vengono scoperti reati,
 
-le informazioni possono essere utilizzate alle condizioni di cui al capoverso 2.23
+le informazioni possono essere utilizzate alle condizioni di cui al capoverso 2.25
 2 Qualora le informazioni concernano reati di una persona non indiziata di reato
 
 nell’ordine di sorveglianza, prima di avviare ulteriori indagini deve essere richiesto
@@ -480,8 +487,8 @@ stato sorvegliato, eccettuati i telefoni pubblici.
 
 zione o prescindervi se le informazioni non sono utilizzate a scopi probatori e se:
 
-22
-23
+24
+25
 
 a.
 
@@ -492,9 +499,9 @@ b.
 
 la comunicazione esporrebbe terzi a seri rischi; oppure
 
-Introdotto dal n. 3 dell'all. alla LF del 24 mar. 2006, in vigore dal 1° apr. 2007
+Introdotto dal n. 3 dell’all. alla LF del 24 mar. 2006, in vigore dal 1° apr. 2007
 (RU 2007 921 939; FF 2003 6883).
-Introdotto dal n. 3 dell'all. alla LF del 24 mar. 2006, in vigore dal 1° apr. 2007
+Introdotto dal n. 3 dell’all. alla LF del 24 mar. 2006, in vigore dal 1° apr. 2007
 (RU 2007 921 939; FF 2003 6883).
 
 7
@@ -513,7 +520,7 @@ sa da quella che ha ordinato la sorveglianza, la comunicazione è effettuata dal
 
 persona contro la quale è stata rivolta la sorveglianza può ricorrere entro
 30 giorni dalla comunicazione per carenti legalità e proporzionalità della sorveglianza:
-a.24 contro ordini di sorveglianza delle autorità civili della Confederazione: alla
+a.26 contro ordini di sorveglianza delle autorità civili della Confederazione: alla
 Corte dei reclami penali del Tribunale penale federale;
 b.
 
@@ -541,7 +548,7 @@ Compiti del servizio
 
 compiti seguenti:
 
-24
+26
 
 8
 
@@ -603,7 +610,7 @@ zione degli utenti nonché i dati relativi al traffico e alla fatturazione.
 3 Il fatto stesso della sorveglianza e tutte le informazioni che la concernono soggiac-
 
 ciono, nei confronti di terzi, al segreto postale e delle telecomunicazioni (art. 321ter
-CP25).
+CP27).
 
 Sezione 4: Sorveglianza del traffico delle telecomunicazioni
 Art. 13
@@ -615,7 +622,7 @@ Compiti del servizio
 della sorveglianza del traffico delle telecomunicazioni, il servizio
 svolge i compiti seguenti:
 
-25
+27
 
 a.
 
@@ -716,7 +723,7 @@ nome, indirizzo e, se disponibile, professione dell’utente;
 b.
 
 elementi d’indirizzo di cui all’articolo 3 lettera f della legge del 30 aprile
-199726 sulle telecomunicazioni;
+199728 sulle telecomunicazioni;
 
 c.
 
@@ -726,7 +733,7 @@ genere di collegamento.
 
 in merito ai dati di cui al capoverso 1:
 
-26
+28
 
 10
 
@@ -781,20 +788,20 @@ codificazioni da loro introdotte.
 
 dati possono essere resi accessibili al servizio anche mediante procedura di richiamo.
 5bis Durante almeno due anni dopo l’inizio della relazione commerciale con il cliente, gli offerenti devono altresì poter fornire le informazioni di cui all’articolo 14
-anche relativamente a persone che si sono allacciate alla telefonia mobile senza sottoscrivere un abbonamento.27
+anche relativamente a persone che si sono allacciate alla telefonia mobile senza sottoscrivere un abbonamento.29
 6 Il Consiglio federale disciplina i dettagli. Se necessario, può prevedere che la
 
 comunicazione sia gratuita e abbia luogo 24 ore su 24.
 7 Il fatto stesso della sorveglianza e tutte le informazioni che la concernono soggiac-
 
 ciono, nei confronti di terzi, al segreto postale e delle telecomunicazioni (art. 321ter
-CP28).
+CP30).
 8 I proprietari di reti interne alle aziende e i centralini privati debbono garantire l’ac-
 
 cesso alle persone incaricate dal servizio e rilasciare loro le necessarie informazioni.
 
-27
-28
+29
+30
 
 Introdotto dal n. I 2 della LF del 21 mar. 2003 (Finanziamento del terrorismo), in vigore
 dal 1° ago. 2004 (RU 2003 3043, 2004 3693; FF 2002 4815).
@@ -834,8 +841,8 @@ legge.
 2 I Cantoni designano le autorità competenti ai sensi dell’articolo 6 lettera d al più
 
 tardi un anno dopo l’entrata in vigore della modifica della presente legge del
-24 marzo 200629. Fintanto che tali autorità non sono designate, la sorveglianza può
-essere ordinata da un’autorità ai sensi dell’articolo 6 lettera a numero 4.30
+24 marzo 200631. Fintanto che tali autorità non sono designate, la sorveglianza può
+essere ordinata da un’autorità ai sensi dell’articolo 6 lettera a numero 4.32
 Art. 19
 
 Referendum ed entrata in vigore
@@ -843,16 +850,16 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 200231
+Data dell’entrata in vigore: 1° gennaio 200233
 
-29
-30
 31
+32
+33
 
 12
 
 RU 2007 941. Entra in vigore il 1° apr. 2007.
-Introdotto dal n. 3 dell'all. alla LF del 24 mar. 2006, in vigore dal 1° apr. 2007
+Introdotto dal n. 3 dell’all. alla LF del 24 mar. 2006, in vigore dal 1° apr. 2007
 (RU 2007 921 939; FF 2003 6883).
 DCF del 31 ott. 2001 (RU 2001 3106).
 
@@ -864,7 +871,7 @@ Allegato
 Modifica del diritto vigente
 Gli atti legislativi seguenti sono modificati come segue:
 
-1. Codice penale svizzero32
+1. Codice penale svizzero34
 Ingresso
 ...
 Art. 179octies
@@ -872,7 +879,7 @@ Art. 179octies
 Art. 400bis
 Abrogato
 
-2. Legge federale del 15 giugno 193433 sulla procedura penale
+2. Legge federale del 15 giugno 193435 sulla procedura penale
 Ingresso
 ...
 Art. 66
@@ -882,11 +889,11 @@ Abrogati
 Art. 72
 Abrogato
 
-32
-33
+34
+35
 
-RS 311.0. Le modifiche qui appresso sono state inserite nel testo menzionato.
-RS 312.0. Le modifiche qui appresso sono state inserite nel testo menzionato.
+RS 311.0. Le modifiche qui appresso sono inserite nel Codice menzionato.
+RS 312.0. Le modifiche qui appresso sono inserite nella LF menzionata.
 
 13
 
@@ -894,7 +901,7 @@ RS 312.0. Le modifiche qui appresso sono state inserite nel testo menzionato.
 
 Misure di sorveglianza
 
-3. Procedura penale militare del 23 marzo 197934
+3. Procedura penale militare del 23 marzo 197936
 Ingresso
 ...
 Art. 70
@@ -902,24 +909,24 @@ Art. 70
 Art. 71–73
 Abrogati
 
-4. Legge del 20 marzo 198135 sull’assistenza in materia penale
+4. Legge del 20 marzo 198137 sull’assistenza in materia penale
 Ingresso
 ...
 Art. 18a
 ...
 
-5. Legge del 30 aprile 199736 sulle telecomunicazioni
+5. Legge del 30 aprile 199738 sulle telecomunicazioni
 Ingresso
 ...
 Art. 44
 ...
 
-34
-35
 36
+37
+38
 
 14
 
-RS 322.1. Le modifiche qui appresso sono state inserite nel testo menzionato.
-RS 351.1. Le modifiche qui appresso sono state inserite nel testo menzionato.
-RS 784.10. Le modifiche qui appresso sono state inserite nel testo menzionato.
+RS 322.1. Le modifiche qui appresso sono inserite nella L menzionata.
+RS 351.1. Le modifiche qui appresso sono inserite nella L menzionata.
+RS 784.10. Le modifiche qui appresso sono inserite nella L menzionata.
