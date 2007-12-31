@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "131.100"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/3459/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/3460/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1043"
 format: "pdf"
 ---
@@ -322,11 +322,10 @@ Missbräuchen erforderlichen Bedingungen erfüllt sind. Die näheren Einzelheite
 1) Eingefügt durch Gesetz vom 7. März 2000, in Kraft seit 1. Juli 2000 (AGS 2000
 
 S. 84).
-2) Fassung
+2) Fassung gemäss Ziff. I. / 1. des Gesetzes über die Anpassungen der kantonalen
 
-gemäss Ziffer 1 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 106).
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 317).
 3) Eingefügt durch Gesetz vom 7. März 2000, in Kraft seit 1. Juli 2000 (AGS 2000
 S. 84).
 
