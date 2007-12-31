@@ -4,8 +4,8 @@ sr: "235.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/294"
 title: "Loi fédérale du 24 mars 2000 sur le traitement des données personnelles au Département fédéral des affaires étrangères"
 lang: "fr"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/294/20050701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-294-20050701-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/294/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-294-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ au Département fédéral des affaires étrangères
 
 235.2
 
-du 24 mars 2000 (Etat le 12 juillet 2005)
+du 24 mars 2000 (Etat le 1er janvier 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 164, al. 1, let. e et g, de la Constitution fédérale1,
@@ -61,7 +61,7 @@ RS 101
 FF 1999 8381
 3
 Nouvelle expression selon le ch. II al. 1 let. a de la LF du 18 mars 2005 sur le transfert à
-la CNA de la gestion de l'assurance militaire, en vigueur depuis le 1er juillet 2005
+la CNA de la gestion de l’assurance militaire, en vigueur depuis le 1er juillet 2005
 (RO 2005 2881 2883; FF 2004 2659).
 
 1
@@ -104,6 +104,9 @@ b.
 
 sur les personnes et leurs proches pour lesquels la Suisse assume des fonctions de protection ou pour lesquels elle assure la protection d’intérêts étrangers.
 
+2bis Les données sur les personnes visées à l’al. 2, let. a, comprennent le numéro
+d’assuré au sens de l’art. 50c de la loi fédérale du 20 décembre 1946 sur l’assurancevieillesse et survivants4 pour permettre l’échange électronique de données entre les
+registres officiels de personnes.5
 3 Les données collectées peuvent comprendre:
 
 a.
@@ -120,7 +123,21 @@ ou sanctions pénales et administratives.
 
 échanger sous forme électronique les données visées à l’al. 3 lorsque les besoins du
 service l’exigent.
+
+4
+5
+
+2
+
+RS 831.10
+Introduit par le ch. 3 de l'annexe à la loi du 23 juin 2006 sur l'harmonisation de registres,
+en vigueur depuis le 1er janv. 2008 (RS 431.02).
+
+Traitement des données personnelles au DFAE
+
 Art. 5
+
+235.2
 
 Obligations de droit public international de la Suisse
 
@@ -130,13 +147,7 @@ internationales à Genève gèrent, pour l’accomplissement des obligations de 
 international public de la Suisse, des fichiers électroniques concernant:
 a.
 
-2
-
 les membres des représentations diplomatiques et consulaires en Suisse;
-
-Traitement des données personnelles au DFAE
-
-235.2
 
 b.
 
@@ -196,6 +207,17 @@ tives et judiciaires de la Confédération et des cantons lorsqu’elles sont n�
 l’accomplissement de leurs tâches ou lorsqu’elles peuvent contribuer au règlement
 de litiges dans lesquels sont impliquées les personnes ou les organes mentionnés à
 l’al. 1.
+
+3
+
+235.2
+
+Protection des données
+
+6 Le numéro d’assuré au sens de l’art. 50c de la loi fédérale du 20 décembre 1946
+
+sur l’assurance-vieillesse et survivants6 sert à l’échange électronique de données
+entre les registres officiels de personnes.7
 Art. 6
 
 Dispositions d’exécution
@@ -224,26 +246,27 @@ e.
 f.
 
 à l’archivage et à la destruction des données.
-3
 
-235.2
 Art. 7
-
-Protection des données
 
 Référendum et entrée en vigueur
 
 1 La présente loi est sujette au référendum facultatif.
 2 Elle entre en vigueur en même temps que la loi fédérale du 24 mars 2000 sur la
 
-création et l’adaptation de bases légales concernant le traitement de données personnelles4.
-Date de l’entrée en vigueur: 1er septembre 20005
+création et l’adaptation de bases légales concernant le traitement de données personnelles8.
+Date de l’entrée en vigueur: 1er septembre 20009
+
+6
+7
+8
+9
 
 4
-5
 
-4
-
+RS 831.10
+Introduit par le ch. 3 de l'annexe à la loi du 23 juin 2006 sur l'harmonisation de registres,
+en vigueur depuis le 1er janv. 2008 (RS 431.02).
 RO 2000 1891
 ACF du 13 juillet 2000 (RO 2000 1918).
 
@@ -255,29 +278,29 @@ Annexe
 
 Modification du droit en vigueur
 1. Loi fédérale du 19 mars 1976 sur la coopération au développement et l’aide
-humanitaire internationales6
+humanitaire internationales10
 Préambule
 Art. 13a
 ...
-2. Loi fédérale du 21 mars 1973 sur l’assistance des Suisses de l’étranger 7
+2. Loi fédérale du 21 mars 1973 sur l’assistance des Suisses de l’étranger 11
 Préambule
 ...
 Art. 17a
 ...
 3. Arrêté fédéral du 24 mars 1995 concernant la coopération avec les Etats
-d’Europe de l’Est 8
+d’Europe de l’Est 12
 Préambule
 ...
 Art. 15a
 ...
 
-6
-7
-8
+10
+11
+12
 
 RS 974.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 RS 852.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-RS 974.1. Les modifications mentionnées ci-dessous sont insérées dans ledit arrêté.
+[RO 1998 868, 2000 1915 annexe ch. 3. RO 2007 2387 art. 20]
 
 5
 
