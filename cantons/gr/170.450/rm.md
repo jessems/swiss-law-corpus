@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.450"
 title: "Gesetz über die Kantonale Pensionskasse Graubünden"
 lang: "rm"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/49720/rm"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/49729/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9395"
 format: "pdf"
 ---
@@ -16,62 +16,50 @@ sa basond sin l'art. 31 da la constituziun chantunala 2 ,
 suenter avair gì invista da la missiva da la regenza dal 1. da mars 2005 3 ,
 concluda:
 I.
-Art.
 
 En general
+
+Art.
+1
+
 1
 
 Num, furma giuridica, intent
 
-1 La cassa da pensiun chantunala dal Grischun è in institut dependent da dretg public dal chantun Grischun.
+4 La cassa da pensiun chantunala dal Grischun è in institut autonom da dretg public dal chantun Grischun cun sedia a
+
+Cuira. Ella vegn inscritta en il register da commerzi dal chantun Grischun.
 2 Ella protegia sias persunas assicuradas sco er lur surviventas e lur survivents cunter las consequenzas economicas da
 
 la vegliadetgna, da l'invaliditad e da la mort.
 Art.
 
-2
+2 5
 
 Garanzia chantunala
 
-Il chantun garantescha las prestaziuns assicuradas fin che la finanziaziun restanta è succedida cumplettamain. A partir
-da quest termin conceda el a la cassa durant maximalmain 10 onns ina garanzia da maximalmain 15 pertschient dal
+Il chantun conceda a la cassa il pli ditg fin ils 31 da december 2015 ina garanzia da maximalmain 15 pertschient dal
 chapital da garanzia per crear reservas en cas da midadas da la valur. Sche las atgnas reservas da la cassa
 cuntanschan 15 pertschient dal chapital da garanzia, scada la garanzia chantunala definitivamain.
 II.
-Art.
 
 Commembranza
+
+Art.
+1
+
 3
 
 Gruppa da las persunas assicuradas
 
-1 En la cassa ston vegnir assicuradas ed assicurads obligatoricamain:
+6 Las collavuraturas ed ils collavuraturs dal chantun Grischun e da ses instituts autonoms èn assicurads
 
-a)
+obligatoricamain tar la cassa.
+2
 
-las collavuraturas ed ils collavuraturs dal chantun Grischun e da ses instituts dependents;
+7 Las collavuraturas ed ils collavuraturs da la banca chantunala grischuna, da las vischnancas, da las corporaziuns da
 
-b)
-
-las collavuraturas ed ils collavuraturs dals instituts autonoms da dretg chantunal public;
-
-c)
-
-las collavuraturas ed ils collavuraturs da la banca chantunala grischuna, fin a la finanziaziun restanta;
-
-d)
-
-las persunas d'instrucziun che instrueschan en scolas popularas publicas en il chantun Grischun, fin a la
-finanziaziun restanta;
-
-e)
-
-las selviculturas ed ils selviculturs da revier che lavuran per vischnancas grischunas u per autras corporaziuns da
-dretg public, fin a la finanziaziun restanta.
-
-2 Dretgiras districtualas sco er instituziuns ch'èn responsablas per la scolina e ch'èn renconuschidas dal chantun pon
-
-assicurar facultativamain lur collavuraturas e lur collavuraturs tar la cassa.
+vischnancas, dals circuls e da las dretgiras districtualas valan sco persunas ch'èn assicuradas facultativamain.
 3 Autras collavuraturas ed auters collavuraturs da corporaziuns da dretg public sco er collavuraturas e collavuraturs
 
 d'instituziuns da dretg privat che adempleschan oravant tut incumbensas publicas po la cumissiun administrativa recepir
@@ -118,6 +106,7 @@ socials, supplements variabels u supplements temporars na vegnan betg assicurads
 3 Il salari maximal assicurabel correspunda a 75 pertschient dal salari annual maximal tenor la scala chantunala da
 
 salarisaziun.
+
 4 Midadas da salari durant l'onn chalendar vegnan resguardadas mo, sche quellas importan passa 20 pertschient dal
 
 salari pussaivel en cas d'ina occupaziun cumplaina.
@@ -214,7 +203,6 @@ Prestaziuns d'invaliditad
 
 federala d'invaliditad (AI) e che eran assicuradas tar la cassa il mument che l'incapacitad da lavurar, la quala ha
 chaschunà l'invaliditad, ha cumenzà.
-
 2 La renta d'invaliditad annuala importa – temporarmain fin a la cumplenida dal 65avel onn da vegliadetgna – 60
 
 pertschient dal salari assicurà. Suenter vegn ella remplazzada da la renta da vegliadetgna. Durant la durada da
@@ -263,7 +251,7 @@ c)
 d'ina indemnisaziun unica en l'autezza dal traidubel import annual da la renta per conjugals.
 3
 
-4 Las disposiziuns davart la renta per conjugals valan er per partenadis registrads.
+8 Las disposiziuns davart la renta per conjugals valan er per partenadis registrads.
 
 Art.
 
@@ -309,12 +297,12 @@ Renta per la partenaria da vita u per il partenari da vita
 conjugal vaiv, sche las suandantas premissas èn ademplidas en moda cumulativa:
 a)
 
-omadus partenaris n'èn betg maridads ed i n'exista naginas relaziuns da parentella tranter els;
+omadus partenaris n'èn betg maridads ed i n'existan naginas relaziuns da parentella tranter els;
 
 b)
 
 la communitad da vita en la chasada communabla sto avair existì cumprovadamain senza interrupziun durant ils
-tschintg ultims onns avant la mort;
+ultims tschintg onns avant la mort;
 
 c)
 
@@ -412,7 +400,6 @@ d'accidents.
 5 Prestaziuns da satisfacziun, indemnisaziuns a persunas dependentas d'agid ed indemnisaziuns d'integritad na vegnan
 
 betg messas a quint.
-
 Art.
 
 19
@@ -423,6 +410,7 @@ Perdita dal dretg da prestaziuns da l'assicuranza
 
 retira u refusescha ina prestaziun, perquai che la persuna cun dretg d'ina prestaziun ha chaschunà la mort u l'invaliditad
 tras greva culpa u sch'ella s'oppona ad ina mesira d'integraziun.
+
 2 Ella na cumpensescha betg refusas u reducziuns da prestaziuns da la AA u da la AMil, sche l'invaliditad u sche la
 
 mort è vegnida chaschunada culpaivlamain.
@@ -461,18 +449,21 @@ medem mument da la cassa.
 4 Suenter che la finanziaziun restanta è succedida, sa drizzan ils dretgs proporziunals da meds libers, da retenziuns e da
 
 reservas da fluctuaziun sco er l'imputaziun da deficits tecnics d'assicuranza tenor ils princips dals artitgels 27g e 27h
-OPP 2 5 .
+OPP 2 9 .
 5 La cumissiun administrativa relascha in reglament per far ina liquidaziun parziala.
 
 V.
 Art.
+1
 
 Organisaziun
 22
 
 Regenza e cussegl grond
 
-1 La regenza surveglia la cassa. Ella approvescha il quint annual ed elegia la cumissiun administrativa.
+10 La regenza surveglia la cassa. Ella approvescha il quint annual ed elegia la cumissiun administrativa sco er la
+
+direcziun.
 2 Al cussegl grond sto vegnir rapportà annualmain davart la gestiun e davart il quint da la cassa.
 
 Art.
@@ -480,8 +471,7 @@ Art.
 23
 
 Cumissiun administrativa
-1. cumposiziun
-e constituziun
+1. cumposiziun e constituziun
 
 1 La cumissiun administrativa consista da la scheffa u dal schef dal departament da finanzas e da nov ulteriuras
 
@@ -532,6 +522,7 @@ commembers èn preschents. Ella prenda ses conclus cun maioritad simpla da las v
 6 Sche las collavuraturas ed ils collavuraturs da la banca chantunala grischuna extreschan, scadan ils dretgs da la banca
 
 da far part da la cumissiun.
+
 Art.
 
 24
@@ -541,7 +532,7 @@ Art.
 Ultra da las incumbensas menziunadas en la lescha è la cumissiun administrativa cumpetenta per:
 a)
 
-la gestiun strategica da la cassa;
+11 la gestiun strategica e l'organisaziun da la cassa;
 
 b)
 
@@ -573,7 +564,11 @@ deliberar il quint annual per mauns da la regenza;
 
 i)
 
-far propostas per reveder la lescha per mauns da la regenza.
+far propostas per reveder la lescha per mauns da la regenza;
+
+k)
+
+12 reglar il dretg da suttascriver da l'administraziun.
 
 Art.
 
@@ -591,9 +586,10 @@ Art.
 Meds legals
 
 1 Cunter decisiuns da l'administraziun po vegnir far protesta tar la cumissiun administrativa.
-2 Cunter decisiuns da la cumissiun administrativa po vegnir fatg recurs cunter il chantun Grischun tar la dretgira
+2
 
-administrativa.
+13 Cunter decisiuns da la cumissiun administrativa po vegnir fatg recurs tar la dretgira administrativa.
+
 VI.
 Art.
 
@@ -602,9 +598,9 @@ Disposiziuns spezialas
 
 Mesiras da sanaziun
 
-1 La cumissiun administrativa concluda mesiras da sanaziun. Tut las mesiras previsas en la LPP 6 pon vegnir exauridas.
+1 La cumissiun administrativa concluda mesiras da sanaziun. Tut las mesiras previsas en la LPP 14 pon vegnir
 
-Spezialmain pon vegnir concludidas las suandantas mesiras:
+exauridas. Spezialmain pon vegnir concludidas las suandantas mesiras:
 a)
 
 sutpassar il tschains minimal da la LPP per tschainsir ils dabuns da spargn;
@@ -632,7 +628,7 @@ Possess actual
 1 Las rentas fundamentalas ch'èn resultadas tenor il dretg vertent na vegnan betg midadas.
 2 Cun las bunificaziuns supplementaras per mantegnair il possess actual, las qualas eran vegnidas introducidas il 1. da
 
-schaner 2001 7 a chaschun da la revisiun totala da l'ordinaziun davart la cassa da pensiun, vegn cuntinuà.
+schaner 2001 a chaschun da la revisiun totala da l'ordinaziun davart la cassa da pensiun, vegni cuntinuà.
 Art.
 
 29
@@ -643,8 +639,51 @@ La cumissiun administrativa adatta las tariffas da conversiun menziunadas en l'a
 pass per pass a la basa tecnica, e quai mintgamai per il cumenzament da l'onn.
 Art.
 
-30 8
+30 15
 
+Art.
+
+30a 16
+
+Cuntinuaziun da las activas e da las passivas
+
+1 Cur che questa lescha entra en vigur, surpiglia l'institut autonom da dretg public las activas e las passivas da l'institut
+
+dependent vertent.
+
+2 Il transferiment dals bains immobigliars pertutgads e dals dretgs reals limitads respectivs sin la cassa da pensiun
+
+chantunala dal Grischun vegn inscrit en il register funsil. L'inscripziun ha lieu gratuitamain suenter l'annunzia
+correspundenta.
+3 La regenza designescha ils bains immobigliars ed ils dretgs che vegnan transferids sin la cassa da pensiun chantunala
+
+dal Grischun.
+Art.
+
+30b 17
+
+Taglias sin midada da maun
+
+La constituziun da l'institut autonom n'è betg in causal ch'è suttamess a la taglia sin midada da maun.
+Art.
+
+30c 18
+
+Dretg da submissiun public
+
+La cassa n'è betg suttamessa al dretg da submissiun public.
+Art.
+
+30d 19
+
+Midada dal dretg vertent
+
+Cur che questa lescha entra en vigur, vegn midada la lescha davart las finanzas dal chantun Grischun dals 18 da
+zercladur 2004 (DG 710.100) sco suonda:
+Titel avant l'art. 36
+abolì
+Art. 36–41
+abolids
 Art.
 
 31
@@ -652,7 +691,7 @@ Art.
 Referendum ed entrada en vigur
 
 1 Questa lescha è suttamessa al referendum facultativ.
-2 La regenza fixescha il termin da l'entrada en vigur 9 da questa lescha e da la revisiun parziala da l'ordinaziun dal
+2 La regenza fixescha il termin da l'entrada en vigur 20 da questa lescha e da la revisiun parziala da l'ordinaziun dal
 
 persunal.
 annotaziun finala
@@ -670,26 +709,81 @@ pagina 197
 
 4
 
-integraziun tenor l'art. 1 cifra 3 da la lescha davart l'adattaziun da leschas a la lescha federala davart il partenadi
-registrà da pèrs da la medema schlattaina, CUL 2006, FUC 4889; entrà en vigur il 1. d'avrigl 2007
+versiun tenor CCG dals 12 da zercladur 2007; M dals 12 da favrer 2007, 2239; PCG 2006/2007, 1211; mess en vigur cun
+CR dals 2 d'october 2007 per il 1. da schaner 2008
 
 5
 
-CS 831.441.1
+versiun tenor CCG dals 12 da zercladur 2007; M dals 12 da favrer 2007, 2239; PCG 2006/2007, 1211; mess en vigur cun
+CR dals 2 d'october 2007 per il 1. da schaner 2008
 
 6
 
-CS 831.40
+versiun tenor CCG dals 12 da zercladur 2007; M dals 12 da favrer 2007, 2239; PCG 2006/2007, 1211; mess en vigur cun
+CR dals 2 d'october 2007 per il 1. da schaner 2008
 
 7
 
-cf. midada da l'ordinaziun executiva davart la prevenziun professiunala dal 1. da december 1993, art. 45, en la
-collecziun uffiziala da leschas, FUC 2001, 413
+versiun tenor CCG dals 12 da zercladur 2007; M dals 12 da favrer 2007, 2239; PCG 2006/2007, 1211; mess en vigur cun
+CR dals 2 d'october 2007 per il 1. da schaner 2008
 
 8
 
-abolì tenor l'art. 71 cifra 4 da la lescha dal persunal, DG 170.400; entrà en vigur il 1. da schaner 2007
+integraziun tenor l'art. 1 cifra 3 da la lescha davart l'adattaziun da leschas a la lescha federala davart il partenadi
+registrà da pèrs da la medema schlattaina, CUL 2006, FUC 4889; entrà en vigur il 1. d'avrigl 2007
 
 9
+
+CS 831.441.1
+
+10
+
+versiun tenor CCG dals 12 da zercladur 2007; M dals 12 da favrer 2007, 2239; PCG 2006/2007, 1211; mess en vigur cun
+CR dals 2 d'october 2007 per il 1. da schaner 2008
+
+11
+
+versiun tenor CCG dals 12 da zercladur 2007; M dals 12 da favrer 2007, 2239; PCG 2006/2007, 1211; mess en vigur cun
+CR dals 2 d'october 2007 per il 1. da schaner 2008
+
+12
+
+integraziun tenor CCG dals 12 da zercladur 2007; M dals 12 da favrer 2007, 2239; PCG 2006/2007, 1211; mess en vigur
+cun CR dals 2 d'october 2007 per il 1. da schaner 2008
+
+13
+
+versiun tenor CCG dals 12 da zercladur 2007; M dals 12 da favrer 2007, 2239; PCG 2006/2007, 1211; mess en vigur cun
+CR dals 2 d'october 2007 per il 1. da schaner 2008
+
+14
+
+CS 831.40
+
+15
+
+abolì tenor l'art. 71 cifra 4 da la lescha dal persunal, DG 170.400; entrà en vigur il 1. da schaner 2007
+
+16
+
+integraziun tenor CCG dals 12 da zercladur 2007; M dals 12 da favrer 2007, 2239; PCG 2006/2007, 1211; mess en vigur
+
+cun CR dals 2 d'october 2007 per il 1. da schaner 2008
+17
+
+integraziun tenor CCG dals 12 da zercladur 2007; M dals 12 da favrer 2007, 2239; PCG 2006/2007, 1211; mess en vigur
+cun CR dals 2 d'october 2007 per il 1. da schaner 2008
+
+18
+
+integraziun tenor CCG dals 12 da zercladur 2007; M dals 12 da favrer 2007, 2239; PCG 2006/2007, 1211; mess en vigur
+cun CR dals 2 d'october 2007 per il 1. da schaner 2008
+
+19
+
+integraziun tenor CCG dals 12 da zercladur 2007; M dals 12 da favrer 2007, 2239; PCG 2006/2007, 1211; mess en vigur
+cun CR dals 2 d'october 2007 per il 1. da schaner 2008
+
+20
 
 messa en vigur cun CR dals 27 da settember 2005 per il 1. da schaner 2006
