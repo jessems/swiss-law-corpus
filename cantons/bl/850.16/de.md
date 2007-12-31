@@ -3,52 +3,35 @@ jurisdiction: "BL"
 number: "850.16"
 title: "Verordnung über die Behindertenhilfe"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/14241/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/14242/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3427"
 format: "pdf"
 ---
 
 850.16
 
-2
-
-850.16
+1
 
 Verordnung
 über die Behindertenhilfe
-
-b.
-
-die das 18. Altersjahr vollendet und im Zeitpunkt des Heimeintritts das Rentenalter der AHV noch nicht erreicht haben.
-
 Vom 25. September 2001
 
-1
+850.16
 
-1
+2
+3
+
+Ist das Vorliegen einer Invalidität gemäss Absatz 2 fraglich, ist der Kantonsarzt
+für die Feststellung der Invalidität zuständig.
+§ 2a 1
+Behinderte Minderjährige
+Minderjährige, die höchstens vier Monate vor Vollendung des 18. Altersjahres in
+ein Wohnheim, eine Tagesstätte oder eine Werkstätte eintreten und gemäss dem
+ATSG als invalid gelten, gelten als behinderte Erwachsene im Sinne von § 2
+Absatz 1 dieser Verordnung.
 
 GS 34.0295
-
-§4
-Gesuch, Verfügung und Anfechtung
-Gesuche um Beiträge sind der Sozialversicherungsanstalt Basel-Landschaft,
-Ausgleichskasse (kurz: Sozialversicherungsanstalt) einzureichen.1
-2
-Die Sozialversicherungsanstalt verfügt die Beiträge.2
-
-§5
-Beginn der Beiträge
-Die Beiträge werden auf den Zeitpunkt des Heimeintritts hin gewährt, sofern das
-Gesuch innert sechs Monaten seit dem Heimeintritt eingereicht wird.
-2
-Tritt die Beitragsberechtigung erst während des Heimaufenthaltes ein, werden
-die Beiträge auf den Zeitpunkt des Eintritts der Beitragsberechtigung hin gewährt,
-sofern das Gesuch innert 2 Monaten seit Bekanntwerden der Beitragsberechtigung eingereicht wird.
-3
-Werden die Gesuche später eingereicht, werden die Beiträge ab dem Zeitpunkt
-der Gesuchseinreichung gewährt.
-1
 
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
 Kantonsverfassung 1 , beschliesst:
@@ -61,287 +44,205 @@ Regelungsbereich
 1
 Diese Verordnung regelt den Vollzug des Sozialhilfegesetzes vom 21. Juni
 20012 (SHG) im Bereich der Hilfe an behinderte Erwachsene.
-2
-Sie regelt die Beiträge an die Aufenthalts- und Betreuungskosten von behinderten Erwachsenen in Heimen, die Bau- und Betriebsbeiträge an Behindertenheime
-und -einrichtungen sowie deren Anerkennung.
-
-B.
-
-Beiträge an die Aufenthalts- und Betreuungskosten in Heimen
-
-§2
-Beiträge (§ 29 Abs. 1 SHG)
-Der Kanton gewährt behinderten Erwachsenen Beiträge an die Aufenthalts- und
-Betreuungskosten in anerkannten Heimen, sofern ihre finanzielle Leistungskraft
-nicht ausreicht.
-2
-Er kann die Beiträge gemäss Absatz 1 ausnahmsweise auch behinderten
-Minderjährigen gewähren, die höchstens vier Monate vor Vollendung des 18.
-Altersjahres in ein Heim eintreten.
-
-1
-
-§3
+2 3
+Sie regelt insbesondere:
+a. die Beiträge an die Aufenthalts- und Betreuungskosten in anerkannten Heimen (Wohnheimen und Tagesstätten) von behinderten Erwachsenen, sofern
+diese keine oder reduzierte Ergänzungsleistungen erhalten;
+b. die Planungs-, Bau- und Betriebsbeiträge an anerkannte Werkstätten, Wohnheime und Tagesstätten für behinderte Erwachsene und andere anerkannte
+Behinderteneinrichtungen;
+c. die Anerkennung von Werkstätten, Wohnheimen und Tagesstätten für behinderte Erwachsene sowie anderen Behinderteneinrichtungen.
+§24
 Behinderte Erwachsene
-Behinderte Erwachsene sind Personen,
-a. deren Behinderung einer leistungsberechtigten Behinderung gemäss der
-Invalidenversicherungsgesetzgebung entspricht, und
+Behinderte Erwachsene sind volljährige Personen, welche gemäss dem Bundesgesetz vom 6. Oktober 2000 5 über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) als invalid gelten und eine Rente der Invalidenversicherung
+beziehen.
+2
+Personen, welche im Sinne des ATSG als invalid gelten, aber aufgrund der
+fehlenden Beitragszeiten keine Rente der Invalidenversicherung beziehen können, gelten als behinderte Erwachsene im Sinne von Absatz 1.
+
+1
+
 1
 2
+3
+4
+5
 
 GS 29.276, SGS 100
 GS 34.143, SGS 850
+Fassung vom 20. November 2007 (GS 36.385), in Kraft seit 1. Januar 2008.
+Fassung vom 20. November 2007 (GS 36.385), in Kraft seit 1. Januar 2008.
+SR 830.1
 
-78 - 1.1.2007
+80 - 1.1.2008
 
-§6
+B. 2 Beiträge
+§33
 
-Finanzielle Leistungskraft bei Daueraufenthalten von
-Erwachsenen
+Beiträge an die Aufenthalts- und Betreuungskosten (§ 29
+Absatz 1 SHG)
 1
-Für die Bestimmung der finanziellen Leistungskraft bei Daueraufenthalten von
-behinderten Erwachsenen in Wohnheimen werden deren Einkünfte und Vermögen wie folgt angerechnet:
-a. Einkommen und Vermögensverzehr analog der Berechnung für die Ergänzungsleistung,
-b. die Ergänzungsleistungen.
+Über Gesuche für Beiträge gemäss § 29 Absatz 1 SHG entscheidet die Fachstelle für Sonderschulung, Jugend-, und Behindertenhilfe (kurz: Fachstelle).
 2
-
-Vom anrechenbaren Einkommen und Vermögensverzehr gemäss Absatz 1
-werden in Abzug gebracht:
-a. die Ausgaben, die Heimbewohnerinnen und Heimbewohnern bei der Ergänzungsleistung angerechnet werden inklusive des Betrages für persönliche
-Auslagen von Heimbewohnerinnen und Heimbewohnern gemäss der eidgenössischen Verordnung 3 über die Ergänzungsleistungen der Alters-, Hinterlassenen- und Invalidenversicherung abzüglich der Ausgaben für die Heimkosten,
-b. 30% der Hilflosenentschädigung.
+Berechnung und Anpassung der Beiträge sowie das weitere Beitragsverfahren
+richten sich sinngemäss nach dem Ergänzungsleistungsgesetz vom 15. Februar
+19734 zur AHV und IV.
 3
+Beginn und Ende der Beiträge richten sich sinngemäss nach Art. 21 der Verordnung vom 15. Januar 1971 5 über die Ergänzungsleistungen zur Alters-,
+Hinterlassenen- und Invalidenversicherung (ELV).
+§46
 
+Planungs-, Bau- und Betriebsbeiträge an anerkannte
+Behinderteneinrichtungen: Zweck und Voraussetzung (§ 29
+Absatz 2 SHG)
 1
+Planungs-, Bau- und Betriebsbeiträge sichern den Zugang von Menschen mit
+Behinderung zu den Leistungen der anerkannten Behinderteneinrichtungen
+gemäss § 1 Absatz 2 Buchstabe b dieser Verordnung.
 2
+Planungs- und Baubeiträge können ausgerichtet werden, wenn das Projektvorhaben vom Kanton genehmigt und nicht über die Betriebskosten und Eigenmittel der Institution finanzierbar ist.
 3
+Betriebsbeiträge sind Beiträge an die zu erbringenden Leistungen der anerkannten Behinderteneinrichtungen und können ausgerichtet werden, wenn die Leistung an die behinderte Person nicht anderweitig sichergestellt werden kann.
 
-Ausreichende finanzielle Leistungskraft ist gegeben, wenn
-
-Fassung vom 15. Oktober 2002 (GS 34.669), in Kraft seit 1. Januar 2003.
-Fassung vom 15. Oktober 2002 (GS 34.669), in Kraft seit 1. Januar 2003.
-SR 831.301
-
-3
-
-850.16
-
-4
-
-a.
-
-die ausgerichteten Ergänzungsleistungen unter dem gesetzlichen Höchstbetrag liegen,
-wegen der Einkommens- und Vermögenslage kein Anspruch auf Ergänzungsleistungen besteht.1
-
-3
-
-b.
-
-§7
-
-Finanzielle Leistungskraft bei Daueraufenthalten von
-Minderjährigen
-1
-Für die Bestimmung der finanziellen Leistungskraft bei Daueraufenthalten von
-behinderten Minderjährigen in Wohnheimen werden deren Einkünfte und Vermögen wie folgt ange-rechnet:
-a. Vermögensverzehr und Vermögenszins analog der Berechnung für die
-Ergänzungsleistung,
-b. Unterhaltsbeiträge,
-c. 2 Hilflosenentschädigung
-d. Kostgeldbeiträge der Invalidenversicherung
-e. Kinder- und Waisenrenten,
-f. Ergänzungsleistungen.
-2
-
-Vom anrechenbaren Einkommen und Vermögensverzehr gemäss Absatz 1
-werden in Abzug gebracht:
-a.3 30% der Hilflosenentschädigung.
-b. 360 Fr. pro Monat.
-§ 84
-Finanzielle Leistungskraft bei Tagesaufenthalten
-1
-Für die Bestimmung der finanziellen Leistungskraft bei Tagesaufenthalten in
-Wohnheimen werden die Einkünfte wie folgt angerechnet:
-a. Tages-Maximalbetrag für die Kosten für Hilfe, Pflege und Betreuung von
-Behinderten in Tagesstrukturen gemäss der eidgenössischen Verordnung5
-über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen, soweit er der behinderten Person als Ergänzungsleistung
-ausgerichtet wird;
-b. Fahrtkosten, soweit sie der behinderten Person als Ergänzungsleistung
-ausgerichtet werden.
-2
-
-Keine Beiträge werden gewährt
-a. an die Kosten für eingenommene Mahlzeiten,
-b. an behinderte Personen, die wegen ihrer Einkommens- und Vermögenslage
-keinen Anspruch auf Ergänzungsleistungen haben.
 1
 2
 3
 4
 5
-
-Fassung vom 15. Oktober 2002 (GS 34.669), in Kraft seit 1. Januar 2003.
-Fassung vom 25. April 2006 (GS 35.926), in Kraft seit 1. Mai 2006.
-Fassung vom 25. April 2006 (GS 35.926), in Kraft seit 1. Mai 2006.
-Fassung vom 15. Oktober 2002 (GS 34.669), in Kraft seit 1. Januar 2003.
-SR 831.301.1
-
-78 - 1.1.2007
-
-850.16
-
-Auf Personen, die sich nachtsüber in einem anderen Wohnheim aufhalten, ist
-Absatz 1 nicht anwendbar; für sie gilt ausschliesslich § 6.
-§9
-Anpassung der Beiträge
-1
-Die Beiträge werden analog zu den Ergänzungsleistungen angepasst. Artikel 27
-der eidgenössischen Verordnung 1 über die Ergänzungsleistungen der Alters-,
-Hinterlassenen- und Invalidenversicherung findet sinngemässe Anwendung.
-§ 10
-Ausrichtung
-Die Beiträge werden an das Heim ausgerichtet.
-2
-Das Heim stellt der Sozialversicherungsanstalt monatlich Rechnung. Diese
-weist die Aufenthalts- und Betreuungskosten sowie die verfügte Beitragshöhe
-aus.2
-3
-Besteht keine Tarifregelung zwischen dem Heim und dem Kanton, richtet sich
-die Abrechnung nach den Bestimmungen der Interkantonalen Vereinbarung vom
-13. Dezember 2002 3 für soziale Einrichtungen.4
-1
-
-§ 11
-Persönliche Aufwendungen (§§ 6 und 31 SHG)
-1
-Persönliche Aufwendungen während eines Heimaufenthaltes sind von den
-behinderten Erwachsenen zu tragen.
-2
-Sind diese bedürftig, erhalten sie nach Massgabe der Sozialhilfegesetzgebung
-Unterstützungen an die persönlichen Aufwendungen.
-3
-Die Gemeinde des Unterstützungswohnsitzes trägt die Kosten dieser Unterstützungen.
-§ 125
-Meldung veränderter Verhältnisse
-Beitragsempfängerinnen und Beitragsempfänger oder ihre Vertreterinnen oder
-Vertreter sind verpflichtet, jede Änderung in den persönlichen und wirtschaftlichen Verhältnissen, die die Beitragsgewährung beeinflussen, der Sozialversicherungsanstalt zu melden.
-
-C.
-
-Bau- und Betriebsbeiträge an Behindertenheime und
--einrichtungen
-
-§ 13
-1
-2
-3
-4
-5
-
-Beiträge (§ 29 Abs. 2 SHG)
-
-SR 831.301
-Fassung vom 15. Oktober 2002 (GS 34.669), in Kraft seit 1. Januar 2003.
-GS 35.726, SGS 855.2
-Fassung vom 15. November 2005 (GS 35.741), in Kraft seit 1. Januar 2006.
-Fassung vom 15. Oktober 2002 (GS 34.669), in Kraft seit 1. Januar 2003.
-
-850.16
-
 6
 
+Ergänzung vom 20. November 2007 (GS 36.385), in Kraft seit 1. Januar 2008.
+Fassung vom 20. November 2007 (GS 36.385), in Kraft seit 1. Januar 2008.
+Fassung vom 20. November 2007 (GS 36.385), in Kraft seit 1. Januar 2008.
+GS 25.130, SGS 833
+AS 1971 37, SR 831.301
+Fassung vom 20. November 2007 (GS 36.385), in Kraft seit 1. Januar 2008.
+
 850.16
 
-Der Kanton kann anerkannten, inner- und ausserkantonalen Behindertenheimen
-und -einrichtungen Bau- und Betriebsbeiträge ausrichten.
-2
-Die Beitragshöhe richtet sich nach dem Anteil der kantonalen Benutzerinnen
-und Benutzer.
+4
 
-e.
-
-ihr Platzangebot und ihr Konzept einem ausgewiesenen qualitativen und
-quantitativen Bedarf des Kantons oder einer Region entsprechen.
-
-5
+Planungs-, Bau- und Betriebsbeiträge an anerkannte
+Behinderteneinrichtungen: Ausrichtung (§ 29 Absatz 2 SHG)
 1
+Die Fachstelle entscheidet über Gesuche für Betriebsbeiträge gemäss § 29
+Absatz 2 SHG.
+2
+Die Fachstelle führt das Verfahren über Gesuche für Planungs- und Baubeiträge
+gemäss § 29 Absatz 2 SHG. Zur Bewilligung der Beiträge ist das im kantonalen
+Finanzhaushaltsgesetz bezeichnete Organ im Rahmen seiner Kompetenzen
+zuständig.
+3
+Die Höhe der Planungs- und Baubeiträge richtet sich nach dem Bedarf für die
+Realisierung. Kantonale Baubeiträge betragen höchstens ein Drittel der vereinbarten Baukosten.
+4
+Die Höhe der Betriebsbeiträge richtet sich nach dem ungedeckten Teil der
+Kosten von behinderungsbedingt notwendigen Leistungen einer anerkannten
+Behinderteneinrichtung an eine behinderte Person gemäss § 4 Absatz 3 dieser
+Verordnung.
+5
+Die Höhe der Betriebsbeiträge richtet sich nach dem Anteil der kantonalen
+Benutzerinnen und Benutzer.
 
-§ 14
-Gesuch
-Gesuche um Beiträge sind der Fachstelle einzureichen.
+3
 
-D.
+3
+§ 4a 1
 
-Anerkennung von Behindertenheimen und -einrichtungen
+§§ 5 - 142
 
+C. 3 Anerkennung von Werkstätten, Wohnheimen, Tagesstätten und
+anderen Behinderteneinrichtungen
 I.
 
 Innerkantonal
 
-§ 15
-Anerkennung von Behindertenheimen
-Behindertenheime im Kanton können anerkannt werden, wenn
-a. sie behinderte Erwachsene tags- oder nachtsüber sowie dauernd oder
-vorübergehend zur Betreuung aufnehmen,
-b. sie überwiegend behinderte Erwachsene aufnehmen, die zu Beiträgen an die
-Aufenthalts- und Betreuungskosten berechtigt sind,
-c. sie ihre Betriebsrechnungen offenlegen, eine Kostenrechnung führen und
-einen wirtschaftlichen Betrieb gewährleisten können,
-d. sie Betriebsbeiträge der eidgenössischen Invalidenversicherung erhalten,
-und
-e. ihr Platzangebot und ihr Konzept einem ausgewiesenen qualitativen und
+§ 15 4
+Anerkennung von Werkstätten, Wohnheimen und Tagesstätten
+1
+Werkstätten, Wohnheime und Tagesstätten im Kanton werden anerkannt,
+sofern:
+a. diese die Bedingungen für eine Anerkennung gemäss Bundesgesetz 5 über
+die Institutionen zur Förderung der Eingliederung von invaliden Personen
+(IFEG) erfüllen;
+b. ihr Platzangebot und ihr Konzept einem ausgewiesenen qualitativen und
 quantitativen Bedarf des Kantons oder einer Region entsprechen.
-
-1
-
 2
 
-...
-
+Die Anerkennung kann befristet, an Bedingungen geknüpft oder mit Auflagen
+verbunden werden. Sie wird entzogen, wenn die Anerkennungsvoraussetzungen
+nicht mehr gegeben sind.
 1
-
-§ 16
-Anerkennung von Behinderteneinrichtungen
-Behinderteneinrichtungen im Kanton können anerkannt werden, wenn
-a. sie geschützte Arbeitsplätze, spezifische Beratung und Begleitung oder
-andere spezifische Dienstleistungen anbieten,
-b. sie überwiegend Personen mit Berechtigung auf Leistungen der eidgenössischen Invalidenversicherung aufnehmen,
-c. sie ihre Betriebsrechnungen offenlegen, eine Kostenrechnung führen und
-einen wirtschaftlichen Betrieb gewährleisten können,
-d. sie Betriebsbeiträge der eidgenössischen Invalidenversicherung erhalten,
-und
-
-1
-
-1
-
-Aufgehoben am 5. September 2006 (GS 35.982), mit Wirkung ab 1. Januar 2007.
-
-78 - 1.1.2007
-
 2
-
-In Ausnahmefällen kann von der Erfüllung der Voraussetzungen gemäss
-Absatz 1 Buchstaben b und d abgewichen werden.
 3
-...1
-§ 17
+4
+5
+
+Ergänzung vom 20. November 2007 (GS 36.385), in Kraft seit 1. Januar 2008.
+Aufgehoben am 20. November 2007 (GS 36.385), mit Wirkung ab 1. Januar 2008.
+Fassung vom 20. November 2007 (GS 36.385), in Kraft seit 1. Januar 2008.
+Fassung vom 20. November 2007 (GS 36.385), in Kraft seit 1. Januar 2008.
+Bbl 2005 6029
+
+80 - 1.1.2008
+
+850.16
+
+Für Werkstätten, Wohnheime und Tagesstätten mit Standort ausserhalb des
+Kantons, für die der Kanton mit dem Standortkanton eine Vereinbarung getroffen
+hat, wonach der Kanton Basel-Landschaft die Zuständigkeit übernimmt gemäss
+IFEG und der Interkantonalen Vereinbarung vom 13. Dezember 2002 1 für soziale
+Einrichtungen (IVSE), gelten die Bestimmungen über innerkantonale Einrichtungen.
+
+§ 16 2
+Anerkennung von anderen Behinderteneinrichtungen
+1
+Andere Behinderteneinrichtungen im Kanton können anerkannt werden, wenn
+sie:
+a. spezifische Beratung, Begleitung oder andere spezifische Dienstleistungen
+anbieten;
+b. ihre Dienstleistungen gemäss Absatz 1 Buchstabe a überwiegend an Personen gemäss § 2 dieser Verordnung erbringen;
+c. ihre Betriebsrechnungen offen legen, eine Kostenrechnung führen und einen
+wirtschaftlichen Betrieb gewährleisten;
+d. ihr Angebot und ihr Konzept einem ausgewiesenen qualitativen und quantitativen Bedarf des Kantons oder einer Region entsprechen.
+2
+
+In Ausnahmefällen kann von der Erfüllung der Voraussetzungen gemäss Absatz
+1 Buchstabe b abgewichen werden.
+3
+Die Anerkennung kann befristet, an Bedingungen geknüpft oder mit Auflagen
+verbunden werden. Sie wird entzogen, wenn die Anerkennungsvoraussetzungen
+nicht mehr gegeben sind.
+§ 17 3
 Entscheid
 1
-Die Fachstelle entscheidet über die Anerkennungsgesuche.2
+Die Fachstelle entscheidet über die Anerkennungsgesuche.
 2
-Vor einem Anerkennungsentscheid ist zu § 15 Absatz 1 Buchstabe e bzw. zu
-§ 16 Absatz 1 Buchstabe e die Stellungnahme der Kommission "Gemeinsame
-Planung Jugend- und Behindertenhilfe der Kantone Basel-Stadt und Basel-Landschaft" einzuholen.
+Vor einem Anerkennungsentscheid ist die Stellungnahme der Kommission
+"Gemeinsame Planung Jugend- und Behindertenhilfe der Kantone Basel-Stadt
+und Basel-Landschaft" einzuholen.
 3
-Die Fachstelle unterstellt anerkannte Behindertenheime und -einrichtungen der
-Interkantonalen Vereinbarung für soziale Einrichtungen, sofern diese deren
-Bedingungen erfüllen.3
+Die Fachstelle unterstellt die anerkannten Werkstätten, Wohnheime und Tagesstätten der IVSE, sofern diese deren Bedingungen erfüllen.
+4
+Sie überprüft das Einhalten der Anerkennungsvoraussetzungen alle drei Jahre.
 § 18
 Leistungsvereinbarung
+Der Kanton und die anerkannten Werkstätten, Wohnheime und Tagesstätten
+sowie die anderen anerkannten Behinderteneinrichtungen regeln die gegenseitigen Leistungen, die Kosten der Leistungen und deren Abgeltung in einer Lei-
+
 1
-Der Kanton und die anerkannten Behindertenheime und -einrichtungen regeln
-die gegenseitigen Leistungen in einer Leistungsvereinbarung.
+
+1
+2
+3
+
+GS 35.726, SGS 855.2
+Fassung vom 20. November 2007 (GS 36.385), in Kraft seit 1. Januar 2008.
+Fassung vom 20. November 2007 (GS 36.385), in Kraft seit 1. Januar 2008.
+
+850.16
+
+5
+stungsvereinbarung.1
 2
 Die Fachstelle ist zum Abschluss zuständig.
 
@@ -349,21 +250,61 @@ II.
 
 Ausserkantonal
 
-§ 194
+850.16
+
+6
+1
+
+Der Kanton und die anerkannten anderen Behinderteneinrichtungen regeln die
+gegenseitigen Leistungen, die Kosten der Leistungen und deren Abgeltung in
+einer Leistungsvereinbarung.1
+2
+Die Fachstelle ist zum Abschluss zuständig.
+§§ 22 bis und 22 ter 2
+
+§ 192
 
 Anerkennung aufgrund der Interkantonalen Vereinbarung für
 soziale Einrichtungen
 1
-Der Kanton anerkennt in der Regel ausserkantonale Behindertenheime und
-einrichtungen, wenn sie der Trägerkanton der Interkantonalen Vereinbarung für
-soziale Einrichtungen unterstellt hat.
+Der Kanton anerkennt in der Regel ausserkantonale Werkstätten, Wohnheime
+und Tagesstätten, wenn sie der Trägerkanton der IVSE unterstellt hat.3
 2
 In Ausnahmefällen kann er die Anerkennung verweigern oder widerrufen.
+
+III.3 Einzelfallanerkennung für inner- und ausserkantonale Werkstätten,
+Wohnheime und Tagesstätten
+§ 22a 4
+
+4
+
 § 20
-Weitere Anerkennung
-Der Kanton kann ausserkantonale Behindertenheime und -einrichtungen, die
-nicht der Interkantonale Vereinbarung für soziale Einrichtungen5 unterstellt sind,
-anerkennen, wenn6
+Anerkennung von anderen Behinderteneinrichtungen
+Der Kanton kann andere ausserkantonale Behinderteneinrichtungen anerkennen, wenn:
+a. ihr Leistungsangebot und Konzept einem ausgewiesenen, qualitativen und
+quantitativen Bedarf des Kantons entsprechen;
+b. sie ihre Betriebsrechnungen offenlegen, eine Kostenrechnung führen und
+einen wirtschaftlichen Betrieb gewährleisten;
+c. sie, sofern erforderlich, im Besitze einer Betriebsbewilligung des Standortkantons sind.
+
+1
+
+2
+
+Die Anerkennung kann befristet, an Bedingungen geknüpft oder mit Auflagen
+verbunden werden. Sie wird entzogen, wenn die Anerkennungsvoraussetzungen
+nicht mehr gegeben sind.
+§ 21 5
+Entscheid
+Die Fachstelle entscheidet über die Anerkennungsgesuche.
+§ 21a 6
+
+Regelung auf Grundlage der Interkantonalen Vereinbarung für
+soziale Einrichtungen
+Der Kanton und die anerkannten Werkstätten, Wohnheime und Tagesstätten,
+welche der IVSE unterstellt sind, regeln die gegenseitigen Leistungen nach den
+Bedingungen der IVSE.
+§ 22
 1
 2
 3
@@ -371,58 +312,107 @@ anerkennen, wenn6
 5
 6
 
-Aufgehoben am 5. September 2006 (GS 35.982), mit Wirkung ab 1. Januar 2007.
-Fassung vom 19. August 2003 (GS 34.1153), rückwirkend in Kraft seit 1. Juli 2003.
-Fassung vom 15. November 2005 (GS 35.741), in Kraft seit 1. Januar 2006.
-Fassung vom 15. November 2005 (GS 35.741), in Kraft seit 1. Januar 2006.
-GS 35.726, SGS 855.2
-Fassung vom 15. November 2005 (GS 35.741), in Kraft seit 1. Januar 2006.
-
-7
-
-850.16
-
-a.
-
-ihr Leistungsangebot und Konzept einem ausgewiesenen, qualitativen und
-quantitativen Bedarf des Kantons entsprechen,
-sie im Besitze einer Betriebsbewilligung des Standortkantons sind,
-sie Betriebsbeiträge der eidgenössischen Invalidenversicherung erhalten,
-und
-sie ihre Betriebsrechnungen offenlegen, eine Kostenrechnung führen und
-einen wirtschaftlichen Betrieb gewährleisten können.
-
-b.
-c.
-d.
-
-§ 21 1
+Anerkennung von Werkstätten, Wohnheimen und Tagesstätten
+im Einzelfall
+1
+Werkstätten, Wohnheime und Tagesstätten, welche nicht gemäss § 15 Absatz
+1 und § 19 Absatz 1 dieser Verordnung anerkannt sind, können für die Dauer des
+Aufenthaltes einer behinderten Person anerkannt werden, wenn sie die Bedingungen für eine Anerkennung gemäss IFEG erfüllen.
+2
+Die Anerkennung von Wohnheimen und Tagesstätten im Einzelfall wird nur
+ausgesprochen, wenn keine geeignete Wohn- und Betreuungsmöglichkeit in
+einem anerkannten Wohnheim oder einer anerkannten Tagesstätte besteht.
+§ 22b 5
 Entscheid
-Die Fachstelle entscheidet über die Anerkennung.
-§ 22
+Die Fachstelle entscheidet über die Anerkennungsgesuche.
+§ 22c 6
+Beginn der Anerkennung im Einzelfall
+Liegt der Eintritt einer behinderten Person vor dem Datum der Antragsstellung auf
+Anerkennung, so kann die Anerkennung frühestens ab dem Zeitpunkt der Antragsstellung erfolgen.
+§ 22d 7
 Leistungsvereinbarung
 1
-Der Kanton und die anerkannten, ausserkantonalen Behindertenheime und
--einrichtungen regeln die gegenseitigen Leistungen in einer Leistungsvereinbarung.
+Der Kanton und die anerkannten Werkstätten, Wohnheime und Tagesstätten im
+Einzelfall regeln die gegenseitigen Leistungen, die Kosten der Leistungen und
+deren Abgeltung in einer Leistungsvereinbarung.
 2
 Die Fachstelle ist zum Abschluss zuständig.
 
-III. Individuell2
+Leistungsvereinbarung
+
+Fassung vom 20. November 2007 (GS 36.385), in Kraft seit 1. Januar 2008.
+Fassung vom 15. November 2005 (GS 35.741), in Kraft seit 1. Januar 2006.
+Fassung vom 20. November 2007 (GS 36.385), in Kraft seit 1. Januar 2008.
+Fassung vom 20. November 2007 (GS 36.385), in Kraft seit 1. Januar 2008.
+Fassung vom 20. November 2007 (GS 36.385), in Kraft seit 1. Januar 2008.
+Ergänzung vom 20. November 2007 (GS 36.385), in Kraft seit 1. Januar 2008.
+
+80 - 1.1.2008
+
+1
+2
+3
+4
+5
+6
+7
+
+Fassung vom 20. November 2007 (GS 36.385), in Kraft seit 1. Januar 2008.
+Aufgehoben am 20. November 2007 (GS 36.385), mit Wirkung ab 1. Januar 2008.
+Fassung vom 20. November 2007 (GS 36.385), in Kraft seit 1. Januar 2008.
+Ergänzung vom 20. November 2007 (GS 36.385), in Kraft seit 1. Januar 2008.
+Ergänzung vom 20. November 2007 (GS 36.385), in Kraft seit 1. Januar 2008.
+Ergänzung vom 20. November 2007 (GS 36.385), in Kraft seit 1. Januar 2008.
+Ergänzung vom 20. November 2007 (GS 36.385), in Kraft seit 1. Januar 2008.
+
+850.16
+
+7
+IV.1 Bedarfsplanung
 
 850.16
 
 8
 
-E.
+Februar 1973 1 zur AHV und IV zuständig.
+Wird ein Gesuch um Anerkennung im Einzelfall gemäss § 22a dieser Verordnung nach Inkrafttreten dieser Verordnung und vor dem 1. Juni 2008 gestellt,
+so kann die Anerkennung ab Inkrafttreten dieser Verordnung, frühestens aber ab
+Eintritt der behinderten Person erfolgen.
+5
+Die Höhe der Betriebsbeiträge für anerkannte Wohnheime, Werkstätten und
+Tagesstätten gemäss § 4a Absatz 4, für welche der Kanton Basel-Landschaft
+nach Massgabe der IVSE der Standortkanton ist, bemisst sich für die Jahre 2008
+bis 2010 an der Berechnung des Betriebsbeitrages der Invalidenversicherung für
+das Jahr 2007.
+4
 
-Schlussbestimmungen
-
-§ 23
-Übergangsregelung
-Beiträge an behinderte Erwachsene, die vor dem Inkrafttreten dieser Verordnung verfügt worden sind, bleiben der Höhe nach bis zum Ablauf der Verfügung bestehen.
-2
-Beiträge an Aufenthalte in anerkannten Heimen im Einzelfall werden nur gewährt, sofern der Eintritt nach dem 31. Dezember 2005 erfolgt ist.1
+§ 22e 2
+Begriff
 1
+Die Bedarfsplanung bezeichnet den Bedarf an Leistungen der anerkannten
+Behinderteneinrichtungen für Menschen mit Behinderung in den Bereichen
+Arbeit, Wohnen und Tagesgestaltung.
+2
+Die Bedarfsplanung nennt die anerkannten Leistungserbringerinnen und erbringer sowie die Ziele der Entwicklung, die geplante Umsetzung und die
+notwendigen Finanzmittel. Sie umfasst jeweils den Bedarf für drei Jahre.
+§ 22f 3
+Durchführung
+Die Bedarfsplanung wird gemeinsam mit dem Kanton Basel-Stadt erstellt.
+2
+Die Bedarfsplanung wird seitens des Kantons Basel-Landschaft durch die
+Fachstelle erarbeitet und durch den Regierungsrat genehmigt. Die Behindertenorganisationen werden angehört.
+3
+Das Statistische Amt erhebt die zur Bedarfsplanung notwendigen Daten und
+übermittelt diese in anonymisierter Form der Fachstelle.
+
+1
+
+§ 22g 4
+Mitwirkung
+Die anerkannten Behinderteneinrichtungen wirken bei der Datenerhebung und
+bei der Entwicklung der Leistungen im Rahmen der Bedarfsplanung mit.
+
+D. 5
 
 § 24
 Aufhebung bisherigen Rechts
@@ -433,42 +423,41 @@ aufgehoben.
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
-§ 22 bis 3 Anerkennung von Heimen im Einzelfall
-Heime, welche die Kriterien von Artikel 15 Absatz 1 Buchstaben b und d dieser
-Verordnung nicht erfüllen, können für die Dauer des Aufenthaltes einer bestimmten behinderten Person anerkannt werden, wenn
-a. das Heim behinderte Erwachsene tags- oder nachtsüber dauernd zur Betreuung aufnimmt,
-b. das Heim mit einem Betreuungskonzept die notwendige Pflege, Förderung
-und Tagesgestaltung im Einzelfall nachweist,
-c. die behinderte Person eine Rente der eidgenössischen Invalidenversicherung
-bezieht.
+Schlussbestimmungen
 
+§ 23 6
+Übergangsbestimmungen
 1
-
+Als behinderte Erwachsene gemäss § 2 dieser Verordnung gelten bis 31.
+Dezember 2010 auch Personen, welche die Altersgrenze der AHV erreicht
+haben, aber vor Erreichen der Altersgrenze der AHV in die Werkstätte, das
+Wohnheim oder die Tagesstätte eingetreten sind.
 2
-
-Die Fachstelle entscheidet über die Anerkennung.
-
-§ 22ter 4
-Leistungsvereinbarung
-1
-Der Kanton und die anerkannten Heime im Einzelfall regeln die gegenseitigen
-Leistungen in einer Leistungsvereinbarung.
-2
-Die Fachstelle ist zum Abschluss zuständig.
+Personen, welche keine Rente der IV beziehen und an deren Aufenthalt das
+Bundesamt für Sozialversicherung im Jahr 2007 Betriebsbeiträge ausrichtete,
+gelten für die Dauer ihres Aufenthaltes als behinderte Erwachsene, längstens
+aber bis zum 31. Dezember 2010.
+3
+Die Fachstelle ist zum Abschluss von Tarifvereinbarungen für die übrigen
+Heime gemäss § 1a Buchstabe b des Ergänzungsleistungsgesetzes vom 15.
 1
 2
 3
 4
+5
+6
 
-Fassung vom 19. August 2003 (GS 34.1153), rückwirkend in Kraft seit 1. Juli 2003.
-Ergänzung vom 25. April 2006 (GS 35.926), in Kraft seit 1. Mai 2006.
-Ergänzung vom 25. April 2006 (GS 35.926), in Kraft seit 1. Mai 2006.
-Ergänzung vom 25. April 2006 (GS 35.926), in Kraft seit 1. Mai 2006.
+Ergänzung vom 20. November 2007 (GS 36.385), in Kraft seit 1. Januar 2008.
+Ergänzung vom 20. November 2007 (GS 36.385), in Kraft seit 1. Januar 2008.
+Ergänzung vom 20. November 2007 (GS 36.385), in Kraft seit 1. Januar 2008.
+Ergänzung vom 20. November 2007 (GS 36.385), in Kraft seit 1. Januar 2008.
+Fassung vom 20. November 2007 (GS 36.385), in Kraft seit 1. Januar 2008.
+Fassung vom 20. November 2007 (GS 36.385), in Kraft seit 1. Januar 2008.
 
-78 - 1.1.2007
+80 - 1.1.2008
 
 1
 2
 
-Ergänzung vom 25. April 2006 (GS 35.926), in Kraft seit 1. Mai 2006.
+GS 25.130, SGS 833
 GS 32.748, SGS 855.91
