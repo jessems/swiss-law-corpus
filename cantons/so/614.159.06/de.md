@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.159.06"
 title: "Steuerverordnung Nr. 6 - Meldewesen und Amtshilfe im Steuerverfahren"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/74966/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/74967/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14897"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Steuerverordnung Nr. 6
 
 Meldewesen und Amtshilfe im
 Steuerverfahren
-RRB vom 23. September 1986
+RRB vom 23. September 1986 (Stand 1. Januar 2008)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf §§ 118 Absatz 2, 130 und 264 Absatz 2 des Gesetzes über die
@@ -51,36 +51,41 @@ der Staatssteuerregisterführerin insbesondere die zu- und wegziehenden
 Personen, die Geburten und Todesfälle sowie Adressänderungen und
 3
 Änderungen der Konfession. )
-§ 4.
+4
 
-2. Einwohner-, Bürger- und Kirchgemeinden sowie
-Gemeindeverbände
+§ 4.
+2. Gemeinden )
 1
-Die Einwohner-, Bürger- und Kirchgemeinden sowie die Gemeindeverbände melden der zuständigen Veranlagungsbehörde auf Ersuchen jeweils
-bis Ende Februar die für das vergangene Jahr ausbezahlten Entschädigungen für nebenberufliche Tätigkeiten.
+5
+... )
+2
+Die Einwohnergemeinden melden dem Kantonalen Steueramt die Entschädigungen, die sie im Zusammenhang mit Planungsmassnahmen nach
 ________________
 1
 
 )
 )
 )
-
+4
+)
+5
+)
 2
 3
 
 BGS 614.11.
 § 3 Absatz 1 Fassung vom 22. August 2000.
 § 3 Absatz 2 Fassung vom 22. August 2000.
+§ 4 Sachüberschrift Fassung vom 29. Oktober 2007.
+§ 4 Absatz 1 aufgehoben am 29. Oktober 2007.
 
 1
 
 614.159.06
-2
-
-Die Einwohnergemeinden melden dem Kantonalen Steueramt die Entschädigungen, die sie im Zusammenhang mit Planungsmassnahmen nach §
 1
-77 des Baugesetzes ) (materielle Enteignung, Schutzzonen usw.) ausgerich2
-tet haben. )
+
+§ 77 des Baugesetzes ) (materielle Enteignung, Schutzzonen usw.) ausge2
+richtet haben. )
 3
 
 § 5. ) 3. Gebäudeversicherung
@@ -123,4 +128,5 @@ BGS 711.1.
 BGS 618.111.
 GS 85,753.
 Inkrafttreten der Änderungen vom
-- 22. August 2000 am 1. Januar 2001.
+- 22. August 2000 am 1. Januar 2001;
+- 29. Oktober 2007 am 1. Januar 2008.
