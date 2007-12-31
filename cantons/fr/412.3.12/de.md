@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.3.12"
 title: "Reglement über die kaufmännische Berufsmaturität"
 lang: "de"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/26618/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/26620/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5801"
 format: "pdf"
 ---
@@ -75,8 +75,11 @@ Berufspraktika drei bis dreieinhalb Jahre.
 1
 
 Art. 4
+
 Ausbildungsplan
+
 1 Der Ausbildungsplan umfasst drei Bereiche:
+
 a) die allgemeinbildenden Fächer;
 b) die praktischen Arbeiten in der Schule;
 c) die Betriebspraktika.
@@ -116,10 +119,11 @@ erreicht werden:
 – im Durchschnitt der Kernfächer und im Fach Mathematik.
 Art. 6
 Fächer
-1
 Kernfächer sind: Sprache 1, Sprache 2, Rechnungswesen,
 Betriebswirtschaft.
 2 Die übrigen Fächer schreibt der Ausbildungsplan vor.
+1
+
 2. PRÜFUNGEN
 A. Zusammensetzung der Prüfungskommissionen
 Art. 7
@@ -175,7 +179,6 @@ a) Name und Vorname, Geburtsdatum und Heimatort;
 b) Adresse;
 c) Angabe der Zeit, während der die Schule regelmässig besucht wurde,
 mit genauem Eintrittsdatum;
-
 4
 
 Kaufmännische Berufsmaturität – R
@@ -192,7 +195,7 @@ werden sollen (Art. 27 Abs. 3);
 h) den Betrag der Anmeldegebühr.
 Art. 13
 Gebühr
-1 Vor Beginn der Prüfungssession zahlen die Kandidatinnen und
+Vor Beginn der Prüfungssession zahlen die Kandidatinnen und
 Kandidaten beim Sekretariat ihrer Schule eine Anmeldegebühr.
 2 Mit schriftlicher Erklärung an die Präsidentin oder den Präsidenten der
 Prüfungskommission können die Kandidatinnen und Kandidaten ihre
@@ -207,12 +210,16 @@ oder dem Präsidenten der Prüfungskommission die Durchführung einer
 ausserordentlichen Prüfungssession beantragen. Mit der Erteilung der
 Bewilligung wird auch geregelt, ob die Eltern oder der Staat die Kosten für
 die ausserordentliche Session zu übernehmen haben.
+1
+
 Art. 14
 Art der Prüfungen und Prüfungsstoff
-1 Die Abschlussprüfungen bestehen aus schriftlichen, mündlichen und
+Die Abschlussprüfungen bestehen aus schriftlichen, mündlichen und
 praktischen Prüfungen.
 2 Geprüft wird im Wesentlichen der Stoff der zwei letzten Schuljahre der
 KBM-Abteilung der betreffenden Schule.
+1
+
 Art. 15
 Anerkennung von Noten anderer Schulen
 Die Noten, die in anderen Schulen als denjenigen nach Artikel 1 erlangt
@@ -315,22 +322,23 @@ prüft sie und holt nötigenfalls die Meinung von Drittpersonen ein.
 vier Stunden.
 Art. 18
 Ablauf der schriftlichen und praktischen Prüfungen
-Die Präsidentin oder der Präsident der Prüfungskommission trifft im
+1 Die Präsidentin oder der Präsident der Prüfungskommission trifft im
 Einvernehmen mit der Direktion der Schule die notwendigen
 organisatorischen Massnahmen, um den geregelten Ablauf der
 Abschlussprüfungen zu gewährleisten und jeglichen Betrug zu verhindern.
 2 Bei Betrug in einer schriftlichen Prüfung verfügt die Präsidentin oder der
 Präsident den Ausschluss von der Prüfungssession.
-1
 
 Art. 19
 Bewertung
-1 Jede Arbeit wird von zwei Mitgliedern der Prüfungskommission, der
+Jede Arbeit wird von zwei Mitgliedern der Prüfungskommission, der
 Examinatorin oder dem Examinator und der Expertin oder dem Experten,
 korrigiert; sie legen gemeinsam die Note fest.
 2 Die Arbeiten müssen sauber, ohne Rechtschreibfehler und in einem Stil,
 der dem Prüfungsniveau entspricht, verfasst und abgegeben werden. Bei
 der Bewertung der Arbeit ist diese Bestimmung zu berücksichtigen.
+1
+
 D. Mündliche Prüfungen
 Art. 20
 
@@ -339,6 +347,7 @@ Mündliche Prüfungen
 1 Die mündlichen Prüfungen erstrecken sich über die Fächer nach Artikel
 
 16.
+
 2 Bei Betrug in einer mündlichen Prüfung verfügt die Präsidentin oder der
 
 Präsident der Prüfungskommission
@@ -354,13 +363,15 @@ der
 
 Art. 21
 Zusatzprüfungen
-1 Bei der Anmeldung können die Kandidatinnen und Kandidaten
+Bei der Anmeldung können die Kandidatinnen und Kandidaten
 beantragen, während der Prüfungssession eine oder mehrere mündliche
 Zusatzprüfungen in Fächern abzulegen, die unterrichtet werden, aber nicht
 Prüfungsfächer sind.
 2 Die im Zeugnis eingetragene Note berechnet sich je zur Hälfte aus dem
 Ergebnis der mündlichen Zusatzprüfung und der Jahresnote im
 betreffenden Fach.
+1
+
 7
 
 Kaufmännische Berufsmaturität – R
@@ -370,13 +381,17 @@ Kaufmännische Berufsmaturität – R
 3 Das Gesuch um eine mündliche Zusatzprüfung kann bis drei Wochen vor
 
 Beginn der mündlichen Prüfungen zurückgezogen werden.
+
 4 Die in einem für das Zeugnis nicht vorgeschriebenen Fach erzielte Note
 
 kann eingetragen werden, zählt jedoch nicht für die Berechnung des
 Durchschnitts, der für die Erlangung des Zeugnisses ausschlaggebend ist.
 Art. 22
+
 Fragen
+
 1 Die Fragen werden von der für die Prüfung zuständigen Examinatorin
+
 oder vom für die Prüfung zuständigen Examinator ausgearbeitet und
 vorher auf Zettel geschrieben. Die Kandidatin oder der Kandidat zieht
 dann aus diesen Zetteln einen heraus.
@@ -395,12 +410,18 @@ Beide bewahren das Prüfungsprotokoll ein Jahr lang auf; das Protokoll hält
 Beginn und Ende der Prüfung, die Fragen und eine allgemeine Bewertung
 der Antworten der Kandidatin oder des Kandidaten fest.
 Art. 25
+
 Vorverlegte mündliche Prüfungen
+
 1 Die mündlichen Prüfungen können vorverlegt werden, wenn stichhaltige
+
 Gründe dies rechtfertigen.
-2 Die Kandidatin oder der Kandidat richtet so früh wie möglich ein
+Die Kandidatin oder der Kandidat richtet so früh wie möglich ein
 schriftliches Gesuch an die Präsidentin oder den Präsidenten der
 Prüfungskommission.
+
+2
+
 3. ZEUGNIS
 Art. 26
 Verleihung des Zeugnisses
@@ -443,14 +464,16 @@ b) Name, Vorname, Geburtsdatum und Heimatort der Kandidatin oder des
 Kandidaten und den Namen der Schule;
 c) die Unterschrift der Vorsteherin oder des Vorstehers der Direktion.
 Art. 29
+
 Vermerk
+
 1 Das Zeugnis trägt den Vermerk:
+
 a) «sehr gut»
 bei einer Durchschnittsnote von 5 bis 6;
 b) «gut»
 bei einer Durchschnittsnote von 4,5 bis 4,99;
 c) «befriedigend» bei einer Durchschnittsnote von 4 bis 4,49.
-
 9
 
 Kaufmännische Berufsmaturität – R
@@ -461,10 +484,12 @@ Kaufmännische Berufsmaturität – R
 
 Im Zeugnis werden die Einzelnoten der Abschlussprüfungen nicht
 aufgeführt. Sie sind auf einem Beiblatt festgehalten.
-
 Art. 30
+
 Notenskala
+
 1 Die Arbeiten werden mit Noten von 1 bis 6 bewertet. Es werden nur
+
 ganze und halbe Notenwerte verwendet. Noten von 4 und mehr
 entsprechen genügenden Leistungen, Noten unter 4 ungenügenden
 Leistungen.
@@ -528,7 +553,6 @@ Gewichtung der Noten
 Leistungen, den Ergebnissen der Praktika und der Abschlussprüfung ab.
 2 Bei der Berechnung der Zeugnisnote in den Prüfungsfächern zählen die
 Jahresnote und die Prüfungsnote gleich. Die Prüfungsnote ist der
-
 10
 
 Kaufmännische Berufsmaturität – R
@@ -558,8 +582,11 @@ d) in der Gesamtheit aller Noten, die für den Durchschnitt zählen:
 – die ungenügenden Noten dürfen insgesamt nicht mehr als 2 Punkte
 von der Note 4 abweichen.
 Art. 34
+
 Mitteilung der Ergebnisse
+
 1 Nach Abschluss der Prüfungen erstellt und unterzeichnet die Präsidentin
+
 oder der Präsident der Prüfungskommission für alle Kandidatinnen und
 Kandidaten eine Zusammenstellung ihrer Noten. Die Übergabe dieses
 Protokolls an die Kandidatinnen und Kandidaten gilt als Mitteilung der
@@ -568,10 +595,11 @@ Ergebnisse.
 keine Prüfungsnoten bekannt gegeben werden.
 Art. 35
 Wiederholung der Prüfungen
-1 Wer die Abschlussprüfungen gemäss Artikel 33 nicht bestanden hat,
+Wer die Abschlussprüfungen gemäss Artikel 33 nicht bestanden hat,
 kann nur nach einer Wiederholung aller Fächer des letzten Schuljahres ein
 zweites Mal zur Prüfung zugelassen werden.
 2 Die Prüfung kann nur einmal wiederholt werden.
+1
 
 11
 
@@ -584,6 +612,7 @@ Kaufmännische Berufsmaturität – R
 und bei einem Ausschluss wegen Betrugs gilt die Prüfung als nicht
 bestanden.
 4. RECHTSMITTEL
+
 Art. 36
 Einsprache
 1 Gegen die Verweigerung des Zeugnisses oder den Ausschluss von den
@@ -603,7 +632,7 @@ Beschwerde
 zehn Tagen ab Mitteilung bei der Direktion Beschwerde eingereicht
 werden.
 2 Gegen den Entscheid der Direktion kann innert dreissig Tagen ab
-Mitteilung mit Beschwerde beim Verwaltungsgericht Beschwerde erhoben
+Mitteilung mit Beschwerde beim Kantonsgericht Beschwerde erhoben
 werden.
 5. SCHLUSSBESTIMMUNGEN
 Art. 38
