@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/468"
 title: "Verordnung vom 20. September 2002 über die Ausweise für Schweizer Staatsangehörige (Ausweisverordnung, VAwG)"
 short: "VAwG"
 lang: "de"
-version: "2006-09-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20060904/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-468-20060904-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-468-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 143.11
 
 (Ausweisverordnung, VAwG)
-vom 20. September 2002 (Stand am 4. Juli 2006)
+vom 20. September 2002 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 1 Absatz 3, 3, 4 Absatz 3, 5 Absatz 2, 9 und 15
@@ -846,9 +846,11 @@ Art. 35
 
 Berichtigung und Zusammenführung von Daten
 
-1 Die ausstellende Behörde berichtigt die zusätzlichen Daten nach Artikel 11 Absatz
+1 Die
 
-1 AwG.
+ausstellende Behörde berichtigt die zusätzlichen Daten nach Artikel 11
+Absatz 1 AwG.
+
 2 Werden im ISA von einer Person auf Grund von Namensänderungen verschiedene
 
 Datensätze geführt, so sind diese von der ausstellenden Behörde so zusammenzuführen, dass ersichtlich ist, dass sie zusammengehören.
@@ -1168,7 +1170,8 @@ nur ihren Gebührenanteil; die restlichen Gebühren erhebt die ausstellende Beh�
 genden Behörde zu entrichten.
 4 Im Ausland sind die Gebühren und Auslagen in der entsprechenden Landeswäh-
 
-rung zu bezahlen. Das EDA kann abweichende Bestimmungen erlassen. Den Umrechnungskurs bestimmen die Vertretungen nach Weisung des EDA.
+rung zu bezahlen. Das EDA kann abweichende Bestimmungen erlassen. Den
+Umrechnungskurs bestimmen die Vertretungen nach Weisung des EDA.
 Art. 51
 
 Kostenrückerstattung bei abgelehnten Ausweisen
@@ -1241,7 +1244,7 @@ Gebührenabrechnung und -aufteilung
 Art. 54
 1 Gegen Verfügungen der zuständigen kantonalen Behörde kann gestützt auf das
 
-kantonale Recht Beschwerde geführt werden. Letztinstanzliche kantonale Entscheide unterliegen der Verwaltungsgerichtsbeschwerde an das Bundesgericht.
+kantonale Recht Beschwerde geführt werden. Letztinstanzliche kantonale Entscheide unterliegen der Beschwerde an das Bundesgericht.37
 2 Für Ausweise, die im Ausland beantragt worden sind, ist das Bundesamt die verfü-
 
 gende Behörde.
@@ -1255,6 +1258,8 @@ Art. 55
 Berechtigte Personen
 
 1 Diplomaten- und Dienstpässe können ausgestellt werden:
+
+37
 
 18
 
@@ -1278,23 +1283,26 @@ d.
 für bestimmte höhere Mitarbeitende schweizerischer Nationalität, die bei
 internationalen Organisationen tätig sind;
 
+Fassung gemäss Ziff. IV 1 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, in Kraft seit 1. Jan. 2008 (AS 2007 4477).
+
+Ausweisverordnung
+
+143.11
+
 e.
 
 für Mitglieder des Bundesrates, inklusive Bundeskanzlerin oder Bundeskanzler, im Amt oder im Ruhestand, sowie für deren Familienmitglieder
 beziehungsweise Begleitpersonen;
 
-Ausweisverordnung
-
 f.
-
-143.11
 
 für die Präsidentinnen oder Präsidenten des Nationalrates und des Ständerates und für Funktionsträgerinnen und Funktionsträger der eidgenössischen
 Räte, die im Rahmen einer parlamentarischen Kommission ins Ausland reisen.
 
 2 Sie
 
-können der anspruchsberechtigten Person zeitlich beschränkt oder unbeschränkt überlassen werden.37
+können der anspruchsberechtigten Person zeitlich beschränkt oder unbeschränkt überlassen werden.38
 
 3 Die biometrischen Diplomaten- und Dienstpässe werden ausgestellt:
 
@@ -1306,11 +1314,11 @@ b.
 
 mit einer Gültigkeitsdauer von höchstens drei Jahren für Personen, die im
 Zeitpunkt des Antrages das dritte Altersjahr noch nicht zurückgelegt
-haben.38
+haben.39
 
-4 Das EDA regelt die Einzelheiten.39
+4 Das EDA regelt die Einzelheiten.40
 
-Art. 5640
+Art. 5641
 
 Besonderheiten
 
@@ -1327,17 +1335,6 @@ Entscheide
 Entscheide und dienstliche Anordnungen des EDA bezüglich der Ausstellung und
 Abgabe sowie des Entzugs von Diplomaten- und Dienstpässen stellen keine Verfügungen dar, welche dem ordentlichen Beschwerdeverfahren zugänglich sind.
 
-7. Kapitel: Schlussbestimmungen
-Art. 5841
-
-Vollzug
-
-1 Das Departement vollzieht diese Verordnung.
-2 Es erlässt die zur Durchführung dieser Verordnung erforderlichen Weisungen über
-
-Ausweise.
-
-37
 38
 39
 40
@@ -1351,8 +1348,6 @@ Eingefügt durch Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
 (AS 2006 2611).
 Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
 (AS 2006 2611).
-Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
-(AS 2006 2611).
 
 19
 
@@ -1360,6 +1355,15 @@ Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
+7. Kapitel: Schlussbestimmungen
+Art. 5842
+
+Vollzug
+
+1 Das Departement vollzieht diese Verordnung.
+2 Es erlässt die zur Durchführung dieser Verordnung erforderlichen Weisungen über
+
+Ausweise.
 3 Nach Anhörung der Kantone bestimmt es im Rahmen des Pilotprojekts (Art. 58a)
 
 die Zahl der Biometrieerfassungszentren und Biometriekontrollstellen und die Orte,
@@ -1371,7 +1375,7 @@ im Ausland.
 
 stellen auf ihrem Gebiet. Der Bund betreibt die Biometrieerfassungszentren und die
 Biometriekontrollstellen im Ausland sowie das Erfassungszentrum und gegebenenfalls die Kontrollstelle nach Artikel 56.
-Art. 58a42
+Art. 58a43
 
 Pilotprojekt und Auswertungsbericht
 
@@ -1395,53 +1399,52 @@ das Zentrum gemäss Artikel 56 Absatz 2.
 
 Handen des Bundesrates einen Bericht. Der Bericht wertet die während des Pilotprojekts gemachten Erfahrungen aus und dient als Grundlage für allfällige Anpassungen
 der gesetzlichen Grundlagen für biometrische Pässe.
+
+42
+43
+
+20
+
+Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
+(AS 2006 2611).
+Eingefügt durch Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
+(AS 2006 2611).
+
+Ausweisverordnung
+
 Art. 59
+
+143.11
 
 Aufhebung bisherigen Rechts
 
 Folgende Verordnungen werden aufgehoben:
-
-42
-43
-44
-
-20
-
 1.
 
-Verordnung vom 17. Juli 195943 über den Schweizerpass;
+Verordnung vom 17. Juli 195944 über den Schweizerpass;
 
 2.
 
-Verordnung vom 18. Mai 199444 über die schweizerische Identitätskarte.
-
-Eingefügt durch Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
-(AS 2006 2611).
-[AS 1959 581, 1969 77 Ziff. II Bst. C Ziff. 1]
-[AS 1994 1412]
-
-Ausweisverordnung
+Verordnung vom 18. Mai 199445 über die schweizerische Identitätskarte.
 
 Art. 60
-
-143.11
 
 Änderung bisherigen Rechts
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
-1. Verordnung vom 27. Oktober 199945 über die Gebühren im Zivilstandswesen
+1. Verordnung vom 27. Oktober 199946 über die Gebühren im Zivilstandswesen
 Anhang 1, Ziff. 2.1
 ...
 Anhang 4, Ziff. 3.1–3.1.2
 Aufgehoben
-2. Organisationsverordnung vom 17. November 199946 für das Eidgenössische
+2. Organisationsverordnung vom 17. November 199947 für das Eidgenössische
 Justiz- und Polizeidepartement
 Art. 11 Abs. 4
 ...
-3. RIPOL-Verordnung vom 19. Juni 199547
+3. RIPOL-Verordnung vom 19. Juni 199548
 Art. 3 Abs. 3 Bst. i
 ...
-4. Verordnung vom 30. Januar 198548 über die Gebühren der diplomatischen und
+4. Verordnung vom 30. Januar 198549 über die Gebühren der diplomatischen und
 konsularischen Vertretungen der Schweiz
 Art. 14
 Aufgehoben
@@ -1455,14 +1458,15 @@ können nicht ins ISA eingetragen werden.
 2 Zur Verhinderung von unberechtigten Mehrfachausstellungen haben die ausstel-
 
 lenden Behörden die Datenbank des Bundes über die Identitätskarte 95 und ihre
-kantonalen Register so lange zu konsultieren, als darin Einträge von gültigen Ausweisen bestehen. Zu diesem Zweck können sie die Daten aus dem ISA mit ihrem
-bestehenden Register vergleichen.
-
+kantonalen Register so lange zu konsultieren, als darin Einträge von gültigen Aus44
 45
 46
 47
 48
+49
 
+[AS 1959 581, 1969 77 Ziff. II Bst. C Ziff. 1]
+[AS 1994 1412]
 SR 172.042.110. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 SR 172.213.1. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 SR 172.213.61. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
@@ -1472,9 +1476,12 @@ SR 172.213.61. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V
 21
 
 143.11
-Art. 61bis 49
 
 Bürgerrecht. Niederlassung. Aufenthalt
+
+weisen bestehen. Zu diesem Zweck können sie die Daten aus dem ISA mit ihrem
+bestehenden Register vergleichen.
+Art. 61bis 50
 
 Neuer Ausweis mit Allianznamen
 
@@ -1491,7 +1498,7 @@ Inkrafttreten
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Oktober 2002 in Kraft.
 2 Die Artikel 59 und 60 treten am 1. Januar 2003 in Kraft.
 
-49
+50
 
 22
 
@@ -1501,7 +1508,7 @@ Eingefügt durch Ziff. I der V vom 2. Juli 2003 (AS 2003 2195).
 
 Ausweisverordnung
 
-Anhang 150
+Anhang 151
 (Art. 30 Abs. 1)
 
 Berechtigung zur Bearbeitung oder Abfrage
@@ -1825,7 +1832,7 @@ Datenfeldname
 Datensatz Ausweis + Datenbank
 I. Ausweisdaten
 
-50
+51
 
 E
 
@@ -2493,7 +2500,7 @@ Ausfertigungsstelle für ordentliche Ausweise
 
 Ausweisverordnung
 
-Anhang 251
+Anhang 252
 (Art. 47)
 
 Gebühren für Ausweise (Art. 45)
@@ -2574,7 +2581,7 @@ c.
 
 fakultative Zuschläge (gem. Abs. 2)
 
-51
+52
 
 a.
 
@@ -2617,7 +2624,7 @@ Fassung gemäss Ziff. II der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
-Anhang 352
+Anhang 353
 (Art. 53 Abs. 2)
 
 Gebührenaufteilung zwischen Bund und Kantonen
@@ -2699,7 +2706,7 @@ Erwachsene
 34.40
 75.—
 
-52
+53
 
 28
 
