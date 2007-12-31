@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "312.11"
 title: "LOI sur les contraventions"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/129202/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/129231/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23004"
 format: "pdf"
 ---
 
-Adopté le 18.11.1969, entrée en vigueur le 01.04.1970 - Etat au 01.01.2007 (en vigueur)
+Adopté le 18.11.1969, entrée en vigueur le 01.04.1970 - Etat au 01.01.2008 (en vigueur)
 
 LOI
 sur les contraventions
@@ -46,9 +46,10 @@ fédérale.
 2
 
 La présente loi ne s'applique pas:
-a. aux contraventions dont la répression est de la compétence des autorités municipales ou des autorités fiscales (autorité
-de taxation ou Département des finances);
+a. aux contraventions dont la répression est de la compétence des autorités municipales ou des autorités fiscales
+(autorité de taxation ou Département des finances);
 b. aux contraventions prévues par les lois de procédure, à moins que ces lois ne contiennent un renvoi exprès.
+
 3
 
 La présente loi s'applique à la répression des délits lorsqu'elle est placée dans la compétence des préfets.
@@ -161,19 +162,20 @@ Art. 14
 Compétence préfectorale 7, 10
 1
 Le préfet connaît :
-a. des contraventions;
-b. des certains délits, conformément à la loi sur les préfets A. La procédure prévue dans la présente loi est applicable par
-analogie.
+a.
+b.
+
+des contraventions ;
+des certains délits, conformément à la loi sur les préfets A. La procédure prévue dans la présente loi est
+applicable par analogie.
 2
-
 L'article 66 est réservé.
-
 Compétence judiciaire 10
 a) Tribunal d'arrondissement
 1
 Le tribunal de police connaît, sous réserve de l'article 16 :
-a. des contraventions qui sont placées par une disposition expresse de la loi dans la compétence exclusive des autorités
-judiciaires;
+a. des contraventions qui sont placées par une disposition expresse de la loi dans la compétence exclusive des
+autorités judiciaires;
 b. des contraventions et des délits qui ont fait l'objet d'un appel contre le prononcé préfectoral;
 c. ...
 Art. 15
@@ -346,6 +348,10 @@ Transmission au préfet 7, 10
 Si le juge instructeur estime d'emblée ou au cours d'une enquête relative à un délit entrant dans les compétences
 préfectorales qu'une peine pécuniaire de 90 jours-amende est suffisante, il peut transmettre le dossier au préfet. Celui-ci a
 l'obligation de statuer.
+2
+
+…
+
 Art. 28
 For
 1
@@ -373,6 +379,10 @@ Art. 30
 Partie civile 10
 1
 Celui qui est lésé par une contravention peut se porter partie civile en se conformant au Code de procédure pénale A.
+2
+
+…
+
 Art. 31
 Autorité dénonciatrice 7
 1
@@ -430,6 +440,10 @@ Aussitôt saisi, le préfet ouvre une enquête.
 
 S'il l'estime nécessaire selon le genre de la contravention ou du délit, il verse au dossier l'extrait du casier judiciaire et
 administratif du dénoncé.
+3
+
+…
+
 Art. 36
 Secret de l'enquête; consultation du dossier 9, 10
 1
@@ -531,11 +545,12 @@ A moins qu'il ne procède conformément à l'article 70, le préfet cite le dén
 La citation contient:
 a. les nom, prénom, profession et domicile de la personne citée;
 b. le jour, l'heure et le lieu de la comparution;
-c. le motif de la citation (résumé des faits, autorité ou corps de police dont émane le rapport, dispositions légales ou
-réglementaires applicables);
+c. le motif de la citation (résumé des faits, autorité ou corps de police dont émane le rapport, dispositions légales
+ou réglementaires applicables);
 d. l'avis que le préfet statuera même en l'absence de la personne citée;
-e. la mention que le dénoncé peut amener à l'audience des témoins, ou demander de les faire assigner conformément à
-l'article 46.
+e. la mention que le dénoncé peut amener à l'audience des témoins, ou demander de les faire assigner
+conformément à l'article 46.
+
 b) notification 10
 Art. 43
 1
@@ -700,11 +715,12 @@ d. la décision de libération ou la peine prononcée;
 e. le cas échéant, l'indication des objets séquestrés et des mesures spéciales ordonnées;
 f. la décision sur les frais, avec indication de leur montant;
 g. la date de l'audience, avec l'indication que le prononcé a été rendu en présence du dénoncé ou par défaut;
-h. la date à laquelle le prononcé est communiqué au dénoncé, ainsi que la forme en laquelle cette communication est faite;
+h. la date à laquelle le prononcé est communiqué au dénoncé, ainsi que la forme en laquelle cette communication
+est faite;
 i. les communications aux autres intéressés;
 j. les formes et délai de l'appel;
-k. lorsque le prononcé a été communiqué verbalement, l'indication que le condamné a été informé des formes et délai de
-l'appel.
+k. lorsque le prononcé a été communiqué verbalement, l'indication que le condamné a été informé des formes et
+délai de l'appel.
 Rédaction et communication 10
 a) prononcé rendu immédiatement
 1
@@ -713,21 +729,20 @@ présentes à l'audience, avec l'indication des formes et délai de l'appel.
 Art. 57
 
 2
+3
 
 Il doit être rédigé et signé par le préfet, dans les quarante-huit heures.
-
-3
 
 Il est notifié dans les cinq jours au plus tard au dénoncé qui a fait défaut, aux personnes condamnées à tout ou partie des
 frais ainsi que, le cas échéant, au dénonciateur ou à l'autorité dénonciatrice qui n'étaient pas présents ou représentés lors de
 l'audience.
-4
-
-Le dénoncé présent à l'audience et qui en fait la demande reçoit à bref délai un exemplaire du prononcé.
 
 312.11
+4
 
 L. contraventions
+
+Le dénoncé présent à l'audience et qui en fait la demande reçoit à bref délai un exemplaire du prononcé.
 
 b) prononcé rendu après l'audience
 Art. 58
@@ -801,6 +816,10 @@ Lorsqu'il s'agit d'une personne mineure, le préfet prononce une réprimande, un
 renonce à prononcer une peine si les conditions de l'article 21 DPMin Asont remplies.
 Art. 66
 
+2
+
+…
+
 3
 
 L'application des alinéas 2 et 3 de l'article 21 de la présente loi est réservée.
@@ -811,21 +830,21 @@ Art. 67
 Peuvent être condamnés à tout ou partie des frais, en cas de condamnation ou d'acquittement:
 a. le mineur, s'il est l'auteur du fait incriminé et dans la mesure où cette charge ne risque pas de compromettre son
 entretien ou son éducation;
-b. les père et mère du mineur, son représentant légal ou la personne sous l'autorité domestique de laquelle il se trouve, si
-les faits qui ont motivé l'instruction sont dus, en tout ou partie, à une faute de leur part ou s'ils ont, par leur faute,
-compliqué ou prolongé l'instruction ou sciemment induit le préfet en erreur.
+b. les père et mère du mineur, son représentant légal ou la personne sous l'autorité domestique de laquelle il se
+trouve, si les faits qui ont motivé l'instruction sont dus, en tout ou partie, à une faute de leur part ou s'ils ont, par
+leur faute, compliqué ou prolongé l'instruction ou sciemment induit le préfet en erreur.
 c) communication 11
 Art. 68
 1
 Les prononcés concernant des personnes mineures sont communiqués au mineur ainsi qu'au représentant légal ou au
 détenteur de l'autorité domestique conformément aux articles 57 et 58.
-2
-
-Ils sont communiqués en outre au président du Tribunal des mineurs.
 
 312.11
 
 Contraventions
+2
+
+Ils sont communiqués en outre au président du Tribunal des mineurs.
 
 Art. 69
 Prononcés fiscaux
@@ -1064,7 +1083,7 @@ TITRE III
 
 DISPOSITIONS TRANSITOIRES ET FINALES
 
-Art. 84
+Art. 84 12
 1
 
 La loi du 4 février 1941 sur la répression des contraventions, modifiée par les lois du 17 décembre 1946, du 23 mai 1950
@@ -1073,135 +1092,120 @@ sur la formation professionnelle et du 18 mai 1953, est abrogée.
 
 Le chapitre III du titre premier de la loi du 4 février 1941 sur la répression des contraventions demeure applicable aux
 contraventions de droit cantonal commises avant l'entrée en vigueur de la présente loi.
+3
+
+Le découpage territorial prévu aux articles 1 à 11 de la loi du 30 mai 2006 sur le découpage territorial est applicable dès
+le 1er janvier 2008.
+4
+
+Les causes pendantes à cette date sont transmises au Préfet du district du lieu de commission de l'infraction selon le
+nouveau découpage territorial.
 Art. 85
 1
 
 La loi pénale vaudoise du 19 novembre 1940 Aest modifiée comme il suit:
-– Art. 22.- Celui qui, par inconduite ou par fainéantise, sans logement fixe et sans ressources, parcourt le pays ou rôde
-dans une région ou dans une localité, est puni des arrêts.
-– Art. 23.- Celui qui, habituellement, se livre à la mendicité ou envoie mendier des personnes de moins de vingt ans
-placées sous son autorité, est puni des arrêts.
-– Art. 23 bis.- Dans les cas prévus aux articles 22 et 23, le tribunal correctionnel peut, en dérogation à l'article 5 de la loi
-sur les contraventions:
+– Art. 22.- Celui qui, par inconduite ou par fainéantise, sans logement fixe et sans ressources, parcourt le pays ou
+rôde dans une région ou dans une localité, est puni des arrêts.
+– Art. 23.- Celui qui, habituellement, se livre à la mendicité ou envoie mendier des personnes de moins de vingt
+ans placées sous son autorité, est puni des arrêts.
+– Art. 23 bis.- Dans les cas prévus aux articles 22 et 23, le tribunal correctionnel peut, en dérogation à l'article 5
+de la loi sur les contraventions:
 a. ..... (sans changement)
 b. .....
+
 Art. 86
 1
 
 La loi d'application du Code pénal suisse du 19 novembre 1940 Aest modifiée comme il suit:
-– Art. 3, al. 3.- S'il s'agit de contraventions, le tribunal, le juge instructeur et le préfet agissent conformément à la loi sur
-les contraventions.
+– Art. 3, al. 3.- S'il s'agit de contraventions, le tribunal, le juge instructeur et le préfet agissent conformément à la
+loi sur les contraventions.
+
 Art. 87
 1
 
 Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi.
 
-Entrée en vigueur: 01.04.1970.
+Entrée en vigueur : 01.04.1970.
 
-Historique des modifications (LContr)
+Tableau des modifications ( LContr )
 
 312.11
 
 en vigueur
-Etat au 01.01.2007
-
-lien vers arborescence systématique
-actes liés
+Etat au 01.01.2008
 
 Loi sur les contraventions (LContr)
-lien vers acte en vigueur
-
 du 18.11.1969
 
 (RA/FAO 1969 254)
 
-(RA/FAO 1969 254)
-
-Entrée en vigueur le 01.04.1970
+ev le 01.04.1970
 
 EMPL :
-
-1er débat :
-
-2ème débat :
-
-3ème débat :
-
 10.11.1969 pm 46
 
+1er débat :
 10.11.1969 pm 96, 104
 
+2ème débat :
 17.11.1969 pm 255, 263
 
+3ème débat :
 18.11.1969 am 270, 275
 
 312.11-01
 
-(RA/FAO 1973 366)
+modif. en
 
-modif. en bloc le 26.11.1973
+(RA/FAO 1973 366)
 
 ev le 01.01.1974
 
-(RA/FAO 1973 366)
-
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 20.11.1973 am 334, 341
 
+1er débat :
 20.11.1973 am 346
 
+(RA/FAO 1969 254)
+
+(RA/FAO 1973 366)
+
+bloc le 26.11.1973
+2ème débat :
 26.11.1973 pm 473
 
 Modifié par la loi du 26.11.1973 d'application du Code pénal suisse
-
 Art.
+Alinéa(s)
+En vigueur le
+Etat
+Modification
 5
+4
+Modification
 21
+Abrogation
 32
+2
+Abrogation
 54
+Modification
 66
 
-Alinéa(s)
-4
-2
+(RA/FAO 1983 53)
 
 312.11-02
 
-historique article
-historique article
-historique article
-historique article
-historique article
-
-Modification
-Modification
-Abrogation
-Abrogation
-Modification
-
-(RA/FAO 1983 53)
-
-modif. en bloc le 23.02.1983
-
-ev le 26.04.1983
-
-(RA/FAO 1983 53)
+modif. en
 
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 14.02.1983 pm 1417
 
+1er débat :
 14.02.1983 pm 1428, 1430
 
+2ème débat :
 23.02.1983 am 1800
 
 Art.
@@ -1209,172 +1213,184 @@ Art.
 70
 72
 
-312.11-03
+En vigueur le
+
+Etat
+Modification
+Modification
+Modification
+
+historique article
+historique article
+historique article
+historique article
+historique article
+
+ev le 26.04.1983
+
+(RA/FAO 1983 53)
+
+bloc le 23.02.1983
 
 Alinéa(s)
-historique article
-historique article
-historique article
-
-Modification
-Modification
-Modification
-
 2
 2
 
-modif. en bloc le 31.05.1983
+312.11-03
+
+modif. en
 
 (RA/FAO 1983 177)
+
+historique article
+historique article
+historique article
 
 ev le 01.01.1984
 
 (RA/FAO 1983 177)
 
+bloc le 31.05.1983
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 17.05.1983 pm 735, 801
 
+1er débat :
 18.05.1983 pm 927
 
+2ème débat :
 31.05.1983 pm 1268
 
 Art.
 2
 
-312.11-04
+En vigueur le
+
+Etat
+Modification
 
 Alinéa(s)
 2b
 
-historique article
+312.11-04
 
-Modification
-
-modif. en bloc le 01.03.1989
+modif. en
 
 (RA/FAO 1989 82)
+
+historique article
 
 ev le 01.06.1989
 
 (RA/FAO 1989 82)
 
+bloc le 01.03.1989
 EMPL :
+22.02.1989 am 1713, 1718,
+1737
 
 1er débat :
-
-2ème débat :
-
-22.02.1989 am 1713, 1718, 1737
-
 22.02.1989 am 1768
 
+2ème débat :
 01.03.1989 pm 2104
 
 Art.
 70
 70a
 
-Alinéa(s)
-3
+En vigueur le
 
+Etat
 Modification
 Introduction
 
-historique article
-historique article
+Alinéa(s)
+3
+
+(RA/FAO 1991 546)
 
 312.11-05
 
-modif. en bloc le 17.09.1991
-
-(RA/FAO 1991 546)
-
-ev le 01.01.1992
-
-(RA/FAO 1991 546)
+modif. en
 
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 11.09.1991 am 1836
 
+1er débat :
 11.09.1991 am 1840
 
+2ème débat :
 17.09.1991 pm 1986
 
 Art.
 2
 
+En vigueur le
+
+Etat
 Modification
+
+historique article
+historique article
+
+ev le 01.01.1992
+
+(RA/FAO 1991 546)
+
+bloc le 17.09.1991
+
+312.11-06
 
 Alinéa(s)
 2b
 
-312.11-06
-
-modif. en bloc le 21.06.1993
-
-historique article
+modif. en
+bloc le 21.06.1993
 
 (RA/FAO 1993 230)
+
+historique article
 
 ev le 01.09.1993
 
 (RA/FAO 1993 230)
 
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 14.06.1993 pm 664, 717
 
+1er débat :
 14.06.1993 pm 753
 
-21.06.1993 pm 1063, 1066, 1067
-
-Introduction
-Introduction
-
-historique article
-historique article
+2ème débat :
+21.06.1993 pm 1063, 1066,
+1067
 
 Art.
 5
 5a
 
+En vigueur le
+
+Etat
+Introduction
+Introduction
+
 Alinéa(s)
 1 ch.109
 
+(RA/FAO 1999 98)
+
 312.11-07
 
-modif. en bloc le 09.03.1999
-
-(RA/FAO 1999 98)
-
-ev le 01.10.1999
-
-(RA/FAO 1999 98)
+modif. en
 
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 03.03.1999 am 6176
 
+1er débat :
 03.03.1999 pm 6471, 6474
 
+2ème débat :
 09.03.1999 am 6638
 
 Art.
@@ -1407,6 +1423,47 @@ Art.
 80
 80a
 
+En vigueur le
+
+Etat
+Introduction
+Introduction
+Modification
+Abrogation
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Introduction
+
+historique article
+historique article
+
+ev le 01.10.1999
+
+(RA/FAO 1999 98)
+
+bloc le 09.03.1999
+
 Alinéa(s)
 3
 2c
@@ -1426,85 +1483,52 @@ Alinéa(s)
 1,2
 
 312.11-08
-lien vers version 8
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-Introduction
-Introduction
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Introduction
-
-modif. en bloc le 05.12.2001
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+modif. en
 
 (RA/FAO 2001 775)
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
 
 ev le 01.10.2004
 
 (RA/FAO 2004 630)
 
+bloc le 05.12.2001
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 06.11.2001 pm 4300, 4495
 
+1er débat :
 13.11.2001 am 4821
 
+2ème débat :
 05.12.2001 pm 6386, 6387
 
 Art.
@@ -1516,30 +1540,24 @@ Art.
 79b
 80a
 
+En vigueur le
+
+Etat
+Abrogation
+Modification
+Abrogation
+Modification
+Introduction
+Introduction
+Modification
+
 Alinéa(s)
 1-3
 3
 
 312.11-09
-lien vers version 9
 
-Abrogation
-Modification
-Abrogation
-Modification
-Introduction
-Introduction
-Modification
-
-modif. en bloc le 18.01.2005
-
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
+modif. en
 
 (RA/FAO 01.03.2005)
 
@@ -1555,31 +1573,54 @@ ev le 01.05.2005
 
 (RA/FAO 26.04.2005)
 
+bloc le 18.01.2005
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 08.12.2004 pm 5995
 
+1er débat :
 11.01.2005 pm 6907
 
+2ème débat :
 18.01.2005 am 6974
 
 Art.
 26
 34
-36
 
 Alinéa(s)
 1
 1
+
+En vigueur le
+
+Etat
+Modification
+Modification
+
+historique article
+historique article
+
+36
+
 1
 
-312.11-10
-lien vers version 10
+Modification
 
+historique article
+
+312.11-10
+
+(RA/FAO 25.07.2006)
+
+modif. en
+
+ev le 01.01.2007
+
+(RA/FAO 10.10.2006)
+
+bloc le 04.07.2006
+EMPL :
+20.06.2006 am 1349
 Art.
 1
 3
@@ -1611,11 +1652,51 @@ Art.
 64
 65
 74
+82
 
 Alinéa(s)
 1
 1
 1
+
+1er débat :
+2ème débat :
+20.06.2006 am 1349, 1629, 27.06.2006 pm 1922 04.07.2006 pm 2278
+En vigueur le
+
+Etat
+Modification
+Modification
+Modification
+Abrogation
+Modification
+Abrogation
+Abrogation
+Modification
+Abrogation
+Abrogation
+Modification
+Modification
+Abrogation
+Abrogation
+Modification
+Abrogation
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+
 4
 
 1
@@ -1640,127 +1721,53 @@ Alinéa(s)
 3
 1
 2
+1
 
-Modification
-Modification
-Modification
+312.11-11
 
-lien vers article
-lien vers article
-lien vers article
+(RA/FAO 17.11.2006)
 
-modif. en bloc le 04.07.2006
+modif. en
 
-(RA/FAO 25.07.2006)
-
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Abrogation
-Abrogation
-Modification
-Abrogation
-Abrogation
-Modification
-Modification
-Abrogation
-Abrogation
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
 historique article
 historique article
 historique article
 
 ev le 01.01.2007
 
-(RA/FAO 10.10.2006)
+(RA/FAO 16.01.2007)
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-82
-
-1
-
-312.11-11
-lien vers version 11
-
+bloc le 24.10.2006
+EMPL :
+12.09.2006 3010
 Art.
 21
 22
@@ -1771,40 +1778,24 @@ Art.
 66
 68
 
-Modification
-
-lien vers article
-
-modif. en bloc le 24.10.2006
-
-(RA/FAO 17.11.2006)
-
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Abrogation
-Modification
-
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-
-historique article
-
-ev le 01.01.2007
-
-(RA/FAO 16.01.2007)
-lien vers texte FAO
-
 Alinéa(s)
+
+1er débat :
+2ème débat :
+12.09.2006 am 3186, 19.09.2006 pm 3313 03.10.2006 am 4445,
+24.10.2006 pm 4527
+En vigueur le
+
+Etat
+Modification
+Modification
+Abrogation
+Modification
+Modification
+Modification
+Abrogation
+Modification
+
 t,2
 3
 
@@ -1812,7 +1803,10 @@ t,1
 2
 
 312.11-12
-lien vers version 12
+
+(RA/FAO 21.12.2007)
+
+modif. en
 
 historique article
 historique article
@@ -1823,25 +1817,39 @@ historique article
 historique article
 historique article
 
-(RA/FAO )
+ev le 01.01.2008
 
-le 12.12.2007
+(RA/FAO 12.02.2008)
 
-(RA/FAO )
-
-Tant que la date d'entrée en vigueur n'est pas fixée, la version future est la version actuelle.
-
+bloc le 12.12.2007
 Art.
 84
+
+312.11-13
 
 Alinéa(s)
 3, 4
 
+En vigueur le
+
+Etat
 Introduction
 
-lien vers article
-
 historique article
+
+(RA/FAO 30.12.2008)
+
+modif. en
+bloc le 17.12.2008
+
+Actes liés
+Art.
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
 
 312.11
 
@@ -1855,214 +1863,122 @@ Art. 3
 
 lien vers article
 
-Comm. A :
+Comm. A : Code pénal suisse du 21.12.1937 (RS 311.0)
 
 Art. 4
 
 lien vers article
 
-Comm. A :
+Comm. A : Code pénal suisse du 21.12.1937 (RS 311.0)
 
 Art. 5
 
 lien vers article
 
-Comm. A :
+Comm. A : Code pénal suisse du 21.12.1937 (RS 311.0)
 
 Art. 7
 
 lien vers article
 
+Comm. A : Actuellement Département de la sécurité et de l'environnement
+
+Art. 14 lien vers article
+Comm. A : Loi du 27.03.2007 sur les préfets et les préfectures (RSV 172.165)
+
+Art. 15 lien vers article
 Comm. A :
 
-Art. 14
+Art. 16 lien vers article
+Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
 
-lien vers article
+Art. 18 lien vers article
+Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
 
-Comm. A :
+Art. 19 lien vers article
+Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
 
-Art. 15
+Art. 21 lien vers article
+Comm. A : Loi fédérale du 20.06.2003 régissant la condition pénale des mineurs (RS 311.1)
 
-lien vers article
-
-Comm. A :
-
-Art. 16
-
-lien vers article
-
-Comm. A :
-
-Art. 18
-
-lien vers article
-
-Comm. A :
-
-Art. 19
-
-lien vers article
-
-Comm. A :
-
-Art. 21
-
-lien vers article
-
-Comm. A :
-
-Art. 22
-
-lien vers article
-
-Comm. A :
-Comm. B :
-
-Art. 28
-
-lien vers article
-
-Comm. A :
+Art. 22 lien vers article
+Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
+Comm. B : Loi du 31.10.2006 sur la juridiction pénale des mineurs ( RSV 312.05)
 
 en vigueur
 
-Art. 29
+Art. 28 lien vers article
+Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
 
-lien vers article
+Art. 29 lien vers article
+Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
 
+Art. 30 lien vers article
+Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
+
+Art. 33 lien vers article
+Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
+
+Art. 34 lien vers article
+Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
+Comm. B : Actuellement Département des institutions et des relations extérieures
+
+Art. 36 lien vers article
 Comm. A :
 
-Art. 30
+Art. 37 lien vers article
+Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
 
-lien vers article
+Art. 38 lien vers article
+Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
 
-Comm. A :
+Art. 40 lien vers article
+Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
+Comm. B : Code pénal suisse du 21.12.1937 (RS 311.0)
 
-Art. 33
+Art. 41 lien vers article
+Comm. A : Code pénal suisse du 21.12.1937 (RS 311.0)
 
-lien vers article
+Art. 43 lien vers article
+Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
+Comm. B : Actuellement Département des institutions et des relations extérieures
 
-Comm. A :
+Art. 48 lien vers article
+Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
 
-Art. 34
+Art. 49 lien vers article
+Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
 
-lien vers article
+Art. 50 lien vers article
+Comm. A : Tarif du 07.10.2003 des frais judiciaires pénaux ( RSV 312.03.1)
 
-Comm. A :
-Comm. B :
+Art. 54 lien vers article
+Comm. A : Actuellement Tribunal des mineurs
 
-Art. 36
+Art. 66 lien vers article
+Comm. A : Loi fédérale du 20.06.2003 régissant la condition pénale des mineurs (RS 311.1)
 
-lien vers article
+Art. 74 lien vers article
+Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
 
-Comm. A :
+Art. 75 lien vers article
+Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
 
-Art. 37
+Art. 79 lien vers article
+Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
 
-lien vers article
+Art. 79b lien vers article
+Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
 
-Comm. A :
+Art. 82 lien vers article
+Comm. A : Voir règlement du 05.03.1993 sur le casier judiciaire et le contrôle cantonal ( RSV 330.11.1)
 
-Art. 38
+Art. 83 lien vers article
+Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
 
-lien vers article
+Art. 85 lien vers article
+Comm. A : Loi pénale vaudoise du 19.11.1940 ( RSV 311.15)
 
-Comm. A :
-
-Art. 40
-
-lien vers article
-
-Comm. A :
-Comm. B :
-
-Art. 41
-
-lien vers article
-
-Comm. A :
-
-Art. 43
-
-lien vers article
-
-Comm. A :
-Comm. B :
-
-Art. 48
-
-lien vers article
-
-Comm. A :
-
-Art. 49
-
-lien vers article
-
-Comm. A :
-
-Art. 50
-
-lien vers article
-
-Comm. A :
-
-Art. 54
-
-lien vers article
-
-Comm. A :
-
-Art. 66
-
-lien vers article
-
-Comm. A :
-
-Art. 74
-
-lien vers article
-
-Comm. A :
-
-Art. 75
-
-lien vers article
-
-Comm. A :
-
-Art. 79
-
-lien vers article
-
-Comm. A :
-
-Art. 79b
-
-lien vers article
-
-Comm. A :
-
-Art. 82
-
-lien vers article
-
-Comm. A :
-
-Art. 83
-
-lien vers article
-
-Comm. A :
-
-Art. 85
-
-lien vers article
-
-Comm. A :
-
-Art. 86
-
-lien vers article
-
-Comm. A :
+Art. 86 lien vers article
+Comm. A : Cette loi a été abrogée par décret du 25.07.2006 (FAO 25.07.2006), entré en vigueur le
+01.01.2007 (FAO 10.10.2006)
