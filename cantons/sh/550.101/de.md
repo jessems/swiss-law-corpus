@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "550.101"
 title: "Verordnung über den Brandschutz und die Feuerwehr"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/73753/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/73756/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14599"
 format: "pdf"
 ---
@@ -23,8 +23,6 @@ A.
 Allgemeine Bestimmungen
 
 § 1
-1/2007
-
 Zuständigkeit der Kantonalen Feuerpolizei
 1 Die Kantonale Feuerpolizei sorgt für einen ausreichenden und wirksamen baulichen, technischen und betrieblichen Brandschutz sowie für eine
 
@@ -76,8 +74,8 @@ Brandschutzmassnahmen
 
 insbesondere nach folgenden Kriterien bestimmen:
 a) Nutzung und Bauart des Gebäudes oder Anlage, die Lage und die Nachbarschaftsgefährdung;
-
 b) Grösse, Grundfläche und Höhe des Gebäudes oder der Anlage;
+
 c) Personenbelegung; erforderliche Flucht- und Rettungswege;
 d) Brandbelastung, Brennbarkeit der Materialien, toxische und korrosive Eigenschaften von Brandgasen sowie der Verqualmungsgefahr;
 e) Aktivierungsgefahren;
@@ -104,8 +102,6 @@ II.
 Brandschutzkontrollen
 
 § 6
-1/2007
-
 Registerführung
 1 Die Brandschutzbehörden führen ein Register über die kontrollpflichtigen Gebäude, Anlagen und Einrichtungen sowie die von ihnen ab In-
 
@@ -154,8 +150,8 @@ Kontrollen
 1 Die Kantonale Feuerpolizei ist Abnahme- und Prüfstelle für Blitzschutzanlagen. Die Abnahmen werden durch Blitzschutzexperten
 
 durchgeführt. Diese werden von der Kantonalen Feuerpolizei bestimmt.
-
 2 Die Kantonale Feuerpolizei organisiert die periodischen Kontrollen der Blitzschutzanlagen innerhalb der vorgeschriebenen Intervalle.
+
 3 Das Verfahren zur Mängelbehebung erfolgt nach § 9 dieser Verordnung.
 
 § 11
@@ -186,8 +182,6 @@ Feuerwehrtechnik, Löschwasserversorgung, Konzeption und Einsatz.
 
 Partnerorganisationen des Bevölkerungsschutzes. Zu den Partnerorganisationen des Bevölkerungsschutzes zählen insbesondere die Polizei, das
 sanitätsdienstliche Rettungswesen, die technischen Betriebe und der Zivilschutz.
-1/2007
-
 4 Das Feuerwehrinspektorat unterstützt die Aktivitäten des kantonalen Feuerwehrverbandes.
 
 § 13
@@ -208,7 +202,7 @@ der zuständigen Gemeinde oder des Verbandes leistet deren Einsatzformation den 
 § 14
 Stützpunktfeuerwehren
 1 Kantonaler Stützpunkt ist die Stadt Schaffhausen.
-2 Regionale Stützpunkte sind die Gemeinden Beringen, Neuhausen am Rheinfall, Schaffhausen, Stein am Rhein und Thayngen. 7)
+2 Regionale Stützpunkte sind die Gemeinden Neuhausen am Rheinfall, Schaffhausen, Stein am Rhein und Thayngen. 7)
 
 § 15
 Aufgaben und Organisation der Stützpunkte
@@ -230,11 +224,11 @@ von Personen und Tieren, Brandbekämpfung, technische Hilfeleistung, Strassenret
 
 Stützpunkt leistet nach Bedarf auch ausserhalb seines Einsatzgebietes Hilfe.
 § 16
-
 Betriebsfeuerwehren
 1 Die Betriebsfeuerwehren
 
 werden auf Grund von Personenbelegung, Umweltrisiken, Brandbelastung, Aktivierungsgefahr und
+
 Gebäudeversicherungswert nach den Weisungen der Kantonalen Feuerpolizei organisiert.
 2 Der Minimalbestand einer Betriebsfeuerwehr beträgt 20 Angehörige.
 3 Die Betriebsfeuerwehr wird aus den zum Feuerwehrdienst geeigneten Betriebsangehörigen rekrutiert. In erster Linie sind diejenigen Personen
@@ -242,7 +236,6 @@ Gebäudeversicherungswert nach den Weisungen der Kantonalen Feuerpolizei organis
 einzuteilen, die in der näheren Umgebung des Betriebes Wohnsitz haben. In Ausnahmefällen können auch Betriebsangehörige aus umliegenden
 Gemeinden eingeteilt werden. Deren Einteilung erfolgt im Einvernehmen mit den zuständigen Feuerwehrbehörden ihrer Wohngemeinde.
 4 Während der Normalarbeitszeit leistet die Betriebsfeuerwehr in ihrem Zuständigkeitsbereich den Ersteinsatz.
-1/2007
 
 § 17
 Alarmierung
@@ -337,9 +330,9 @@ Oberstleutnant
 Feuerwehrinspektors
 Kantonaler Feuerwehrinspektor
 
-II.
-
 Oberst
+
+II.
 
 Einsatz und Leistungsaufträge
 
@@ -355,8 +348,6 @@ Ausdehnung des Schadens und sorgt für die Gefahrenbeseitigung, soweit dies für
 
 Untersuchungsbehörden.
 § 21
-1/2007
-
 Leistungsauftrag der Orts- und Verbandsfeuerwehr
 1 Die Orts- und Verbandsfeuerwehren gewährleisten, dass im Schadenfall innerhalb der Bauzonen ein Ersteinsatzelement von zehn Angehörigen
 
@@ -414,6 +405,7 @@ Grossereignissen durch die örtliche Einsatzleitung der Feuerwehr aufgeboten wer
 
 Grossereignissen“ absolviert haben oder eine gleichwertige Stabsausbildung in der Armee oder im Bevölkerungsschutz vorweisen können. Sie
 werden von der Kantonalen Feuerpolizei für die Erfüllung ihrer Aufgabe ausgerüstet.
+
 § 26
 Aufräumung, Sicherheit und Entsorgung
 1 Jede Veränderung des Schadenplatzes, insbesondere das Nieder- oder Einreissen von Bauteilen, ist ohne ausdrückliche Bewilligung der
@@ -425,7 +417,6 @@ die Beseitigung der Gefahren erforderlich ist.
 3 Die Feuerwehr kann im Auftrag des Gebäudeeigentümers und im Einvernehmen mit den zuständigen Amtsstellen und der
 
 Gebäudeversicherung gegen Entschädigung weitere Aufräumungs- und Sicherungsarbeiten übernehmen.
-1/2007
 
 III.
 
@@ -481,7 +472,6 @@ Persönliche Ausrüstung
 
 Alle Angehörigen der Feuerwehr sind mit einer ihrer Aufgabe angemessenen und dem Stand der Technik entsprechenden persönlichen
 Schutzausrüstung auszurüsten.
-
 § 33
 Ausrüstung der Einsatzformationen
 1 Jede Feuerwehr hat entsprechend ihrer Grösse die erforderliche Grundausrüstung zu beschaffen. Diese umfasst Rettungs- und
@@ -528,8 +518,6 @@ Lagerung, Unterhalt und Benützung
 
 unverzüglich wieder in Stand zu stellen. Fahrzeuge, Geräte und Ausrüstungen sind in geschlossenen, leicht zugänglichen und zweckmässigen
 Räumen unterzubringen.
-1/2007
-
 2 Die Benützung von Geräten, Ausrüstungen und Fahrzeugen und deren Entnahme aus dem Magazin ausserhalb von Übungen und Einsätzen ist
 
 ohne ausdrückliche Bewilligung des zuständigen Kommandos untersagt.
@@ -591,6 +579,7 @@ Löschwasserversorgung innerhalb des Versorgungsgebietes
 Im Versorgungsgebiet der öffentlichen Wasserversorgung ist der Löschschutz mit leistungsfähigen Leitungsnetzen und Hydranten
 sicherzustellen. Die Löschreserven, Leitungsdimensionen, Betriebsdrücke, die Leistung und die Anzahl der Hydranten richten sich nach den
 Brandrisiken in den einzelnen Siedlungsgebieten.
+
 § 41
 Löschwasserversorgung ausserhalb des Versorgungsgebietes
 
@@ -598,8 +587,6 @@ Grundsätzlich ist die Löschwasserversorgung für Objekte ausserhalb des Siedlu
 Löschwasserversorgung sicherzustellen. Ist dies nicht möglich, sind leistungsfähige und betriebssichere netzunabhängige
 Löschwassereinrichtungen zu erstellen und zu betreiben. Die Leistungen der netzunabhängigen Löschwassereinrichtungen richten sich nach dem
 Brandrisiko der einzelnen Objekte.
-1/2007
-
 § 42
 Planungspflicht der Gemeinden
 1 Die Gemeinden oder die von ihnen betrauten Körperschaften erstellen generelle Wasserversorgungsprojekte über ihr Versorgungsgebiet. Diese
@@ -654,15 +641,12 @@ Beiträge an Massnahmen des vorbeugenden Brandschutzes
 
 § 47
 Berechtigung
-
 1 Der Kanton leistet Beiträge an die detailliert nachgewiesenen Kosten für die Erstellung und Beschaffung von Anlagen, Einrichtungen und
 
 Geräten zur Verbesserung des Brandschutzes von Gebäuden.
 2 Bei Ersatzbeschaffungen vor Ablauf der Amortisationszeit werden die Beiträge anteilsmässig gekürzt. Ersatzbeschaffungen nach Ablauf der
 
 Amortisationszeit werden subventioniert, wenn sie einem Bedürfnis entsprechen.
-1/2007
-
 § 48
 Bemessung
 1 Der Kanton leistet an die nachfolgenden Brandschutz- und Sicherheitsmassnahmen einen Beitrag von 25 % der Erstellungskosten (inkl. der
@@ -707,7 +691,10 @@ c) bauliche Massnahmen
 
 nachträglich erstellte oder sanierte Brandmauern mit einem Feuerwiderstand von 90 Minuten;
 
+-
+
 nachträglich erstellte Aussenflucht-Einrichtungen wie Nottreppen, Rettungseinrichtungen und dergleichen.
+
 2 Das zuständige Departement kann auf Antrag der Kantonalen Feuerpolizei für besondere vorbeugende Brandschutzmassnahmen zeitlich
 
 begrenzt erhöhte Beiträge festlegen.
@@ -756,7 +743,6 @@ zugesicherte Betrag wird nach Abnahme des Fahrzeugs oder Gerätes durch das Feue
 3 Anschaffungen unter 250'000 Franken sind nach erfolgter Beschaffung spätestens bis Ende November gesamthaft unter Beilage der
 
 Lieferantenfakturen an die Kantonale Feuerpolizei einzureichen. Gleichzeitig sind der neue Übungsplan und alle am Jahresende geforderten
-
 Unterlagen beizulegen. Die Auszahlung erfolgt, wenn alle Unterlagen vollständig vorliegen.
 § 52
 Unterhalt und Ersatz
@@ -765,7 +751,6 @@ Unterhalt und Ersatz
 Amortisationszeit werden subventioniert, wenn sie einem Bedürfnis entsprechen. Erlöse aus ersetzten Fahrzeugen, Geräten oder Ausrüstungen
 werden bei der Festlegung der beitragsberechtigten Kosten der Ersatzbeschaffung angerechnet.
 2 Unterhalts- und Reparaturkosten sowie Abonnements- und Servicekosten sind nicht beitragsberechtigt.
-1/2007
 
 IV.
 
@@ -844,7 +829,6 @@ Terminplan;
 
 b) einen Übersichtsplan der gesamten Anlage;
 c) den Kostenvoranschlag;
-
 d) die Projektpläne sowie
 e) den Kreditbeschluss mit Angabe der Kostenträger.
 4 Die Kantonale Feuerpolizei prüft die Gesuche in Zusammenarbeit mit dem Kantonalen Tiefbauamt und dem Kantonalen Amt für
@@ -857,8 +841,6 @@ gegeben und die Ausführungsfrist festgesetzt. 5)
 5 Wird das Projekt, für das Beiträge zugesichert worden sind, technisch geändert oder werden die Baukosten gegenüber dem Kostenvoranschlag
 
 überschritten, muss die Kantonale Feuerpolizei innert fünf Werktagen schriftlich informiert werden.
-1/2007
-
 § 55
 Abnahme, Abrechnung und Auszahlung
 1 Termine für Druckproben oder die Abnahme einer Anlage sind mit der Kantonalen Feuerpolizei abzusprechen.
@@ -905,7 +887,7 @@ hoch
 
 sehr hoch
 
-4 Die Brandschutzabgabe wird jährlich erhoben und beträgt pro tausend Franken Versicherungswert für ein ganzes Kalenderjahr: 4)
+4 Die Brandschutzabgabe wird jährlich erhoben und beträgt pro tausend Franken Versicherungswert für ein ganzes Kalenderjahr: 9)
 
 Bauklasse
 
@@ -920,23 +902,23 @@ Betriebsklasse
 
 1
 
-Fr. 0.17
+Fr. 0.19
 
-Fr. 0.34
+Fr. 0.36
 
-Fr. 0.57
+Fr. 0.59
 
-Fr. 0.97
+Fr. 0.99
 
 2
 
-Fr. 0.26
+Fr. 0.28
 
-Fr. 0.47
+Fr. 0.49
 
-Fr. 0.70
+Fr. 0.72
 
-Fr. 1.10
+Fr. 1.12
 
 5 Die Mindesthöhe der Brandschutzabgabe beträgt 5 Franken.
 
@@ -986,6 +968,7 @@ Verrechnung von Feuerwehreinsatzkosten
 
 unterstützenden Feuerwehr ganz oder teilweise übernehmen, wenn sie den Einsatz nach Absprache mit der Einsatzleitung angeordnet oder
 genehmigt hat. Ausserordentliche Unterstützungseinsätze sind insbesondere dann gegeben, wenn die zuständige Orts-, Betriebs- oder
+
 Verbandsfeuerwehr das Ereignis auch mit ihren gesamten personellen und materiellen Mitteln nicht zu bewältigen vermag. Über die
 Kostenübernahme entscheidet die Kantonale Feuerpolizei 7) .
 
@@ -998,8 +981,6 @@ G.
 
 Die in dieser Verordnung definierten technischen und organisatorischen Anforderungen an die Feuerwehren und Wasserversorgungen sind bis
 31. Dezember 2006 umzusetzen.
-1/2007
-
 § 61
 Änderung bisherigen Rechts
 1 Mit dem In-Kraft-Treten dieser Verordnung werden aufgehoben:
@@ -1045,16 +1026,11 @@ In-Kraft-Treten
 1 Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 2 Sie ist im Amtsblatt zu veröffentlichen 3) und in die kantonale Gesetzessammlung aufzunehmen.
 
-1/2007
-
 Fussnoten:
 Amtsblatt 2004, S. 1919
 1) SHR 700.100.
 2) SHR 550.100.
-
 3) Amtsblatt 2004, S. 1919.
-4) Fassung gemäss RRB vom 18. Oktober 2005, in Kraft getreten am 1. Januar
-2006 (Amtsblatt 2005, S. 1380).
 5) Fassung gemäss RRB vom 30. Mai 2006, in Kraft getreten am 1. Juli 2006
 (Amtsblatt 2006, S. 723).
 6) Eingefügt durch RRB vom 30. Mai 2006, in Kraft getreten am 1. Juli 2006
@@ -1063,6 +1039,8 @@ Amtsblatt 2004, S. 1919
 2007, (Amtsblatt 2006, S. 1735).
 8) Eingefügt durch RRB vom 12. Dezember 2006, in Kraft getreten am 1. Januar
 2007 (Amtsblatt 2006, 1735).
+9) Fassung gemäss RRB vom 4. Dezember 2007, in Kraft getreten am 1. Januar
+2008 (Amtsblatt 2007, S. 1840).
 
 Anhang
 Gestützt auf Art. 7 BSG sowie auf den Beschluss des Interkantonalen Organes Technische Handelshemmnisse vom 10. Juni 2004 erklärt der
@@ -1110,12 +1088,9 @@ g) Leitsätze des Schweizerischen Elektrotechnischen Vereins (Electrosuisse) üb
 Blitzschutzanlagen, 7. Ausgabe 4022:2004
 h) Dokumentationen des Schweizerischen Ingenieur- und Architekten-Vereins SIA über:
 1. SIA Dokumentation 81 Brandrisikobewertung / Berechnungsverfahren, Ausgabe 1999
-
 2. SIA Dokumentation 82 Feuerwiderstand von Bauteilen aus Stahl, Ausgabe 1985
 3. SIA Dokumentation 83 Brandschutz im Holzbau, Ausgabe 1997
 Bezugsquellen:
-1/2007
-
 a) - c) Kantonale Feuerpolizei, Ringkengässchen 18, 8200 Schaffhausen
 d)
 
@@ -1192,5 +1167,3 @@ W/VN300 Wegleitung für die Planung und Realisierung der Trinkwasserversorgung i
 Bezugsquellen:
 a) Schweizerischer Feuerwehrverband (SFV), Morgenstrasse 1 Postfach, 3073 Gümligen, www.swissfire.ch
 b) Schweizerischer Verein des Gas- und Wasserfaches (SVGW), Postfach 658, 8027 Zürich, www.svgw.ch
-
-1/2007
