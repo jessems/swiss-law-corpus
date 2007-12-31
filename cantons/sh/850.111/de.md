@@ -3,546 +3,816 @@ jurisdiction: "SH"
 number: "850.111"
 title: "Sozialhilfeverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/71603/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/71605/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14169"
 format: "pdf"
 ---
 
+850.111
+
 Sozialhilfeverordnung
-vom 30. Juni 1998
+vom 27. November 2007
 
 Der Regierungsrat des Kantons Schaffhausen,
-gestützt auf Art. 12 des Sozialhilfegesetzes vom 21. November 1994,
+gestützt auf Art. 12 des Sozialhilfegesetzes vom 21. November
+1)
+1994 ,
 verordnet:
 
-I. Materielle Hilfe
-§ 1
+I.
+
+Sozialhilfe
+
+1.
+
+Materielle Hilfe
+
+§1
+1
 Arten
-1 Die materielle Hilfe wird in der Regel in Bargeld ausgerichtet.
-2 Bietet eine hilfesuchende Person keine Gewähr für die zweckentsprechende Verwendung von Bargeld, können Zahlungen direkt an Dritte
+Die materielle Hilfe wird in der Regel in Bargeld ausgerichtet.
+2
+Bietet eine hilfesuchende Person keine Gewähr für die zweckentsprechende Verwendung von Bargeld, können Zahlungen direkt an
+Dritte geleistet oder Gutscheine und Naturalien abgegeben werden.
+3
+Bei der Wahl der Art der materiellen Hilfe sind die Verhältnisse im
+Einzelfall massgebend.
+§2
+1
+Mit der Kostengutsprache verpflichtet sich die zuständige Behör- Zweck der
+de, die Kosten notwendiger Leistungen zu übernehmen, soweit da- Kostengutsprache
+für keine Kostendeckung besteht.
+2
+Subsidiäre Kostengutsprache wird erteilt, wenn zu erwarten ist,
+dass die Kosten anderweitig gedeckt werden können. Die Gesuchstellerin oder der Gesuchsteller ist in diesem Fall weiterhin verpflichtet, sich um eine Kostendeckung zu bemühen.
 
-geleistet oder Gutscheine und Naturalien abgegeben werden.
-3 Bei der Wahl der Art der materiellen Hilfe sind die Verhältnisse im Einzelfall massgebend.
+Amtsblatt 2007, S. 1781
+Schaffhauser Rechtsbuch 1997
 
-§ 2
-Kostengut-sprache:
-a) Zweck
-1 Mit der Kostengutsprache verpflichtet sich die zuständige Behörde, die Kosten notwendiger Leistungen zu übernehmen, soweit dafür keine
+1/2008
 
-Kostendeckung besteht.
-2 Subsidiäre Kostengutsprache wird erteilt, wenn zu erwarten ist, dass die Kosten anderweitig gedeckt werden können. Die Gesuchstellerin oder
+1
 
-der Gesuchsteller ist in diesem Fall weiterhin verpflichtet, sich um eine Kostendeckung zu bemühen.
-§ 3
-b)Gesuch im allgemeinen
-1 Die Gesuche um Kostengutsprache sind im voraus an die Sozialhilfebehörde am Unterstützungswohnsitz oder am Aufenthaltsort zu richten.
-2 Sie bezeichnen allfällige Garanten und enthalten Angaben über Notwendigkeit, Art, Umfang und Dauer der Leistungen.
+850.111
 
-§ 4
-c) Gesuch für die Übernahme von Krankheitskosten
+Gesuch im
+Allgemeinen
 
-1 Die Frist zur Einreichung der Gesuche um Kostenübernahme bei ambulanter oder stationärer medizinischer Behandlung beträgt 20 Tage,
+Gesuch für die
+Übernahme von
+Krankheitskosten
 
-nachdem feststeht, dass für die Hilfeleistung keine andere Kostendeckung erwartet werden kann. Inkassobemühungen sind nachzuweisen.
-2 Gesuche für Notfallbehandlungen an Personen ohne Wohnsitz im Kanton sind an das kantonale Sozialamt zu richten, sobald das Fehlen einer
-
-anderen Kostendeckung wahrscheinlich ist.
-§ 5
 Eigene Mittel
-1 Zu den eigenen Mitteln gehören alle Einkünfte und das Vermögen der hilfesuchenden Personen sowie ihres nicht von ihr getrennt lebenden
-Ehegatten respektive der eingetragenen Partnerin oder des eingetragenen Partners. 3)
-2 Für Leistungen, die die hilfesuchende Person Kindern mit eigenem Erwerbs- oder Erwerbsersatzeinkommen oder anderen im gleichen
 
-Haushalt lebenden erwachsenen Personen erbringt, ist ein angemessenes Entgelt anzurechnen.
-§ 6
-Zeitliche Begrenzung und Überprüfung
+Zeitliche
+Begrenzung
+und
+Überprüfung
 
-Die von der Sozialhilfebehörde festgelegte materielle Hilfe ist zeitlich zu begrenzen. Die wirtschaftlichen und persönlichen Verhältnisse der
-unterstützten Person sind periodisch, mindestens aber einmal jährlich, zu überprüfen.
-§ 7
 Orientierung
-1 Die hilfsbedürftige Person hat vor der Ausrichtung materieller Hilfe unterschriftlich zu bestätigen:
 
-a) darüber informiert worden zu sein, dass nach dem Schweizerischen Zivilgesetzbuch mögliche unterstützungspflichtige Verwandte wegen
-allfällig zu leistender Unterstützung angefragt werden;
+2
+
+Sozialhilfeverordnung
+
+§3
+1
+Die Gesuche um Kostengutsprache sind im Voraus an die Sozialhilfebehörde am Unterstützungswohnsitz oder am Aufenthaltsort zu
+richten.
+2
+Sie bezeichnen allfällige Garanten und enthalten Angaben über
+Notwendigkeit, Art, Umfang und Dauer der Leistungen.
+§4
+1
+Die Frist zur Einreichung der Gesuche um Kostenübernahme bei
+ambulanter oder stationärer medizinischer Behandlung beträgt 20
+Tage, nachdem feststeht, dass für die Hilfeleistung keine andere
+Kostendeckung erwartet werden kann. Inkassobemühungen sind
+nachzuweisen.
+2
+Gesuche für Notfallbehandlungen an Personen ohne Wohnsitz im
+Kanton sind an das kantonale Sozialamt zu richten, sobald das
+Fehlen einer anderen Kostendeckung wahrscheinlich ist.
+§5
+1
+Zu den eigenen Mitteln gehören alle Einkünfte und das Vermögen
+der hilfesuchenden Personen und des nicht von ihr getrennt lebenden Ehegatten respektive der eingetragenen Partnerin oder des
+eingetragenen Partners.
+2
+Für Leistungen, die die hilfesuchende Person Kindern mit eigenem Erwerbs- oder Erwerbsersatzeinkommen oder anderen im
+gleichen Haushalt lebenden erwachsenen Personen erbringt, ist
+ein angemessenes Entgelt anzurechnen.
+§6
+Die von der Sozialhilfebehörde festgelegte materielle Hilfe ist zeitlich zu begrenzen. Die wirtschaftlichen und persönlichen Verhältnisse der unterstützten Person sind periodisch, mindestens aber
+einmal jährlich, zu überprüfen.
+§7
+1
+Die hilfsbedürftige Person hat vor der Ausrichtung materieller Hilfe
+unterschriftlich zu bestätigen,
+a) darüber informiert worden zu sein, dass nach dem Schweizeri2)
+schen Zivilgesetzbuch mögliche unterstützungspflichtige Verwandte wegen allfällig zu leistender Unterstützung angefragt
+werden;
+
+Schaffhauser Rechtsbuch 1997
+
+850.111
+
+Sozialhilfeverordnung
+
 b) von der Rückerstattungspflicht und den Fristen Kenntnis genommen zu haben.
-2 Ein Doppel dieser Bestätigung ist der hilfsbedürftigen Person zu übergeben.
+2
+Ein Doppel dieser Bestätigung ist der hilfsbedürftigen Person zu
+übergeben.
 
-II. Verfahren
-§ 8
-Abklärung der Verhältnisse
-1 Die Sozialhilfebehörde trifft alle zur Leistung materieller Hilfe nötigen Abklärungen.
-2 Diese erfolgen in erster Linie durch Befragung der hilfesuchenden Person und Prüfung ihrer Unterlagen.
-3 Die Sozialhilfebehörde ist berechtigt, nötigenfalls bei Dritten Auskünfte über die hilfesuchende Person einzuholen. Die hilfesuchende Person
+2.
 
-ist in der Regel vorher zu orientieren.
-§ 9
-Bedarfsrechnung
+Verfahren
 
-Die Sozialhilfebehörde erstellt eine Bedarfsrechnung, in der das soziale Existenzminimum ermittelt und die anrechenbaren eigenen Mittel der
-hilfesuchenden Person festgestellt werden.
+§8
+1
+Die Sozialhilfebehörde ist so organisiert, dass die Erreichbarkeit Organisation
+für hilfesuchende Personen gewährleistet ist und ein diskreter Wartebereich zur Verfügung steht, der von den übrigen Besucherinnen
+und Besuchern nicht einsehbar ist.
+2
+Die zuständigen Personen der Sozialhilfebehörde verfügen über
+die notwendigen Kenntnisse für eine ergebnisorientierte Beratung
+und Unterstützung. Sie bilden sich laufend weiter und halten Kontakt zu anderen Beratungsstellen.
+§9
+1
+Die Sozialhilfebehörde trifft alle nötigen Abklärungen zur Beratung Abklärung der
+der hilfesuchenden Person und Berechnung der notwendigen fi- Verhältnisse
+nanziellen Unterstützung.
+2
+Die Abklärungen erfolgen in erster Linie durch Befragung der hilfesuchenden Person und Prüfung ihrer Unterlagen.
+3
+Die Sozialhilfebehörde ist berechtigt, nötigenfalls bei Dritten Auskünfte über die hilfesuchende Person einzuholen. Die hilfesuchende Person ist in der Regel vorher zu orientieren.
 § 10
-Unterstützungs-anzeigen
-1 Für jeden Sozialhilfefall, bei dem sich eine Kostenfolge abzeichnet und der nach Sozialhilfegesetz abgewickelt wird, ist von der zuständigen
-
-Sozialhilfebehörde dem kantonalen Sozialamt innert 20 Tagen seit Beschluss eine Grundmeldung einzureichen.
-2 Sind im Laufe der Fallführung andere Hilfen notwendig, welche pro Quartal zusätzliche Aufwendungen von mindestens Fr. 500.-- zur Folge
-
-haben, ist eine Nachtragsmeldung an das kantonale Sozialamt notwendig.
-3 Muss die Ausrichtung materieller Hilfe nach einem Unterbruch von mindestens einem Jahr wieder aufgenommen werden, ist eine neue
-
-Anzeige erforderlich.
-4 Bei Notfallunterstützungen hat die Anzeige an das kantonale Sozialamt innert 10 Tagen seit Beschluss zu erfolgen.
-5 Schäden aus verspäteter Anzeige hat die säumige Gemeinde selber zu tragen.
-
+Die Sozialhilfebehörde erstellt eine Bedarfsrechnung, in der das Bedarfssoziale Existenzminimum ermittelt und die anrechenbaren eigenen rechnung
+Mittel der hilfesuchenden Person festgestellt werden.
 § 11
-Übermittlung:
-a) Anzeigen der Schaffhauser Gemeinden
+Die Sozialhilfebehörde berät die hilfesuchenden Personen und er- Beratung und
+arbeitet bei Bedarf mit ihnen zusammen einen Hilfeplan mit über- Hilfeplan
+prüfbaren, klaren Zielsetzungen, die der Vermeidung von länger
+dauernder Beanspruchung der Sozialhilfe dienen. Dabei werden
+alle möglichen der Sozialhilfe vorgehenden Leistungen einbezogen. Die Zielsetzungen werden regelmässig überprüft und gegebenenfalls im Hilfeplan entsprechend angepasst.
 
-1 Das kantonale Sozialamt übermittelt Unterstützungsanzeigen der Gemeinden an andere Kantone, an den Bund und an ausländische Staaten.
-2 Ist nach Art. 39 Abs. 2 lit. a und b und Abs. 5 des Sozialhilfegesetzes eine andere Schaffhauser Gemeinde zur Rückerstattung der
+Schaffhauser Rechtsbuch 1997
 
-Sozialhilfeleistungen verpflichtet, ist die Unterstützungsanzeige von der fallführenden Sozialhilfebehörde innert 20 Tagen direkt der
+1/2008
+
+3
+
+850.111
+
+Sozialhilfeverordnung
+
+Kantonales
+Sozialamt
+
+§ 12
+Das kantonale Sozialamt berät und unterstützt die Sozialhilfebehörde in fachlicher Hinsicht wie auch bei der Weiterbildung der Angestellten und der Organisation der Abläufe.
+
+Unterstützungsanzeigen
+
+Übermittlung
+a) Anzeigen der
+Schaffhauser
+Gemeinden
+
+b) Andere
+Anzeigen
+
+4
+
+§ 13
+1
+Für jeden Sozialhilfefall, bei dem sich eine Kostenfolge abzeichnet und der nach Sozialhilfegesetz abgewickelt wird, ist von der zuständigen Sozialhilfebehörde dem kantonalen Sozialamt innert 20
+Tagen seit Beschluss eine Grundmeldung einzureichen.
+2
+Sind im Laufe der Fallführung andere Hilfen notwendig, welche
+pro Quartal zusätzliche Aufwendungen von mindestens Fr. 1'000.-zur Folge haben, ist eine Nachtragsmeldung an das kantonale Sozialamt notwendig.
+3
+Muss die Ausrichtung materieller Hilfe nach einem Unterbruch
+von mindestens einem Jahr wieder aufgenommen werden, ist eine
+neue Meldung erforderlich.
+4
+Bei Notfallunterstützungen hat die Meldung an das kantonale Sozialamt innert 10 Tagen seit Beschluss zu erfolgen.
+5
+Schäden aus verspäteter Meldung hat die säumige Gemeinde
+selber zu tragen.
+§ 14
+1
+Das kantonale Sozialamt übermittelt Unterstützungsanzeigen der
+Gemeinden an andere Kantone, an den Bund und an ausländische
+Staaten.
+2
+Ist nach Art. 39 Abs. 3 lit. a und b und Abs. 6 des Sozialhilfegesetzes eine andere Schaffhauser Gemeinde zur Rückerstattung der
+Sozialhilfeleistungen verpflichtet, ist die Unterstützungsanzeige von
+der fallführenden Sozialhilfebehörde innert 20 Tagen direkt der
 rückerstattungspflichtigen Gemeinde und dem kantonalen Sozialamt zuzustellen.
-§
+3
+Bei rückerstattungspflichtigen Massnahmen entscheidet die fallführende Gemeinde.
+4
+Im Konfliktfall kann das kantonale Sozialamt um Vermittlung angerufen werden.
+§ 15
+1
+Das kantonale Sozialamt nimmt Unterstützungsanzeigen anderer
+Kantone, anderer Staaten sowie von Drittstellen entgegen und leitet diese nach Kontrolle den zuständigen Sozialhilfebehörden weiter.
+2
+Die Gemeinden überprüfen:
 
-12
+Schaffhauser Rechtsbuch 1997
 
-b) Andere Anzeigen
+850.111
 
-1 Das kantonale Sozialamt nimmt Unterstützungsanzeigen anderer Kantone, anderer Staaten sowie von Drittstellen entgegen und leitet diese
+Sozialhilfeverordnung
 
-nach Kontrolle den zuständigen Sozialhilfebehörden weiter.
-2 Die Gemeinden überprüfen:
+a) die Heimatzugehörigkeit von Schaffhauser Bürgerinnen und
+Bürgern;
+b) den Wohnsitz in der Gemeinde von Kantonseinwohnerinnen
+und -einwohnern;
+3
+Gibt die Überprüfung Anlass zur Einsprache nach Art. 33 des
+Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger (ZUG) 3), stellen die Gemeinden dem kantonalen Sozialamt innerhalb von 15 Tagen eine schriftlich begründete Einsprache
+zur Weiterleitung zu.
+§ 16
+Aktenführung
+Die Sozialhilfebehörde führt ein Verzeichnis der Sozialhilfefälle.
+2
+Für jeden einzelnen Fall ist ein übersichtliches Aktendossier zu
+führen mit Kopien aller relevanten Dokumente, einem Verlaufsprotokoll des Falls, Hilfeplänen, Notizen über wichtige Gespräche und
+den Verlauf von Interventionen.
+3
+Das kantonale Sozialamt kann ergänzende Weisungen erlassen.
+1
 
-a) die Heimatzugehörigkeit von Schaffhauser Bürgerinnen und Bürgern;
-b) den Wohnsitz in der Gemeinde von Kantonseinwohnerinnen und -einwohnern;
-3 Gibt die Überprüfung Anlass zur Einsprache nach Art. 33 des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger, stellen
-die Gemeinden dem kantonalen Sozialamt innerhalb von 15 Tagen eine schriftlich begründete Einsprache zur Weiterleitung zu.
-§
+§ 17
+1
+Es dürfen nur Daten aufgenommen werden, die für die Bearbei- Datenschutz
+tung des Falls notwendig sind.
+2
+Die Sozialhilfebehörde ist dafür verantwortlich, dass die persönlichen Daten und Unterlagen der Hilfesuchenden vor Einblicken von
+unberechtigten Personen geschützt sind.
+3
+Auf Begehren hin hat die betroffene Person das Recht, die eigenen Akten bei der Behörde einzusehen und davon Kopien zu machen.
+§ 18
+1
+Die Mitarbeiterinnen und Mitarbeiter des kantonalen Sozialamtes Aufsicht
+können jederzeit Einblick in die Sozialhilfeakten und Buchhaltungsunterlagen der Sozialhilfebehörden nehmen.
+2
+Für Mitarbeitende von Spezialdiensten nach Art. 15, von privaten
+und kirchlichen Organisationen nach Art. 16 und anderen Einrichtungen der Soziahilfe nach Art. 31 des Sozialhilfegesetzes gelten
+diese Bestimmungen sinngemäss.
+§ 19
+Die Sozialhilfebehörden haben auf Aufforderung des Bundes oder Statistik
+des kantonalen Sozialamtes hin statistische Angaben über die von
+ihnen geführten Sozialhilfefälle einzureichen.
 
-13
+Schaffhauser Rechtsbuch 1997
 
-Registratur
-1 Die Sozialhilfebehörde führt ein Verzeichnis der Sozialhilfefälle.
-2 Für jeden einzelnen Fall sind ergänzende Akten wie Unterlagen über Erhebungen und Abklärungen über die ausgerichtete materielle Hilfe und
+1/2008
 
-weitere sachdienliche Details festzuhalten.
-3 Das kantonale Sozialamt kann ergänzende Weisungen erlassen.
+5
 
-§
+850.111
 
-14
+Sozialhilfeverordnung
 
-Aufsicht
-1 Die Mitarbeiterinnen
+3.
+Sozialhilfekosten
 
-und Mitarbeiter des kantonalen Sozialamtes können jederzeit Einblick in die Sozialhilfeakten und
-Buchhaltungsunterlagen der Sozialhilfebehörden nehmen.
-2 Für Institutionen, Organisationen und weitere Stellen nach Art. 15, 17, 31 sowie 32 des Sozialhilfegesetzes gelten diese Bestimmungen
-
-sinngemäss.
-3 Die nach Art. 30 des Sozialhilfegesetzes bewilligungspflichtigen Heime und Einrichtungen werden periodisch kontrolliert.
-
-§
-
-15
-
-Statistik
-
-Die Sozialhilfebehörden haben auf Aufforderung des kantonalen Sozialamtes hin statistische Angaben über die von ihnen geführten
-Sozialhilfefälle einzureichen.
-
-III. Finanzierung
-§
-
-16
-
-Abrechnung der materiellen Hilfe
-1 Die Gemeinden rechnen ihre Aufwände und Erträge aus materieller Hilfe quartalsweise mit dem kantonalen Sozialamt ab. Sie reichen diesem
-
-ihre Abrechnungen innert 30 Tagen nach Ablauf des Quartals ein.
-2 Für Asylbewerberinnen und -bewerber, vorläufig aufgenommene Personen sowie weitere vom Bundesrecht speziell bezeichnete
-
-Personengruppen bleiben Abweichungen vorbehalten. Das kantonale Sozialamt erlässt die nötigen Weisungen.
-3 Werden die Abrechnungen verspätet oder trotz Mahnung unvollständig eingereicht, verlieren die Gemeinden ihren Anspruch auf
-
-Kostenrückerstattung oder Anrechnung als Selbstbehalte nach Art. 37 des Sozialhilfegesetzes.
-§
-
-17
+Abrechnung der
+materiellen Hilfe
 
 Rechnungswesen
-1 Das kantonale Sozialamt überprüft die von den Gemeinden, anderen Kantonen und den Bundesstellen sowie anderen Staaten eingereichten
 
-Abrechnungen. Es vollzieht den Zahlungsverkehr, führt die dazu notwendigen Buchhaltungen und übermittelt den Gemeinden die notwendigen
-Informationen und Abrechnungen.
-2 Es ermittelt jährlich die Selbstbehalte der Gemeinden und erstellt die Lastenverteilungsrechnung nach Art. 40 des Sozialhilfegesetzes sowie §
+Bewilligungspflicht
 
-2 lit. a des Dekrets über die Verteilung der Sozialhilfekosten zwischen Kanton und Gemeinden.
-§
+6
 
-18
+Finanzierung
 
-Lastenvertei-lungsverfahren:
-a) Nach § 2 lit. a des Dekrets über die Ver-teilung der Sozialhilfe-kosten
+§ 20
+1
+Die anrechenbaren Kosten der Sozialhilfe richten sich nach den
+Schaffhauser Richtlinien für die Bemessung der Sozialhilfe und den
+weiteren kantonalen Weisungen.
+2
+Die anrechenbaren Kosten für Arbeits- und Beschäftigungsprogramme müssen vorgängig vom kantonalen Sozialamt bewilligt
+werden.
+§ 21
+1
+Die Gemeinden rechnen ihre Aufwände und Erträge aus materieller Hilfe quartalsweise mit dem kantonalen Sozialamt ab. Sie reichen diesem ihre Abrechnungen innert 30 Tagen nach Ablauf des
+Quartals ein.
+2
+Für Asylsuchende, vorläufig aufgenommene Personen sowie weitere vom Bundesrecht speziell bezeichnete Personengruppen bleiben Abweichungen vorbehalten. Das kantonale Sozialamt erlässt
+die nötigen Weisungen.
+3
+Werden die Abrechnungen verspätet oder trotz Mahnung unvollständig eingereicht, verlieren die Gemeinden ihren Anspruch auf
+den Anteil gemäss Art. 40 Sozialhilfegesetz an ihren Sozialhilfekosten.
+§ 22
+Das kantonale Sozialamt überprüft die von den Gemeinden, anderen Kantonen und den Bundesstellen sowie anderen Staaten eingereichten Abrechnungen. Es vollzieht den Zahlungsverkehr, führt
+die dazu notwendigen Buchhaltungen und übermittelt den Gemeinden die notwendigen Informationen und Abrechnungen.
 
-1 Während des Jahres werden gegenseitige Guthaben des Kantons und der Gemeinden nur buchmässig erfasst.
-2 Das kantonale Sozialamt berechnet provisorisch die Lastenanteile des laufenden Rechnungsjahres per Ende September. Diese werden mit den
+II.
 
-Guthaben bzw. Schulden aus dem definitiven Abschluss des Lastenverteilungsverfahrens des Vorjahres verrechnet und eingefordert oder
-ausbezahlt.
-§
+Heime und andere Einrichtungen
 
-19
+1.
 
-b) Nach § 2 lit. b des Dekrets über die Ver-teilung der Sozialhilfe-kosten
+Bewilligung
 
-1 Das Lastenverteilungsverfahren gemäss § 2 lit. b des Dekrets wird losgelöst vom Lastenverteilungsverfahren nach § 2 lit. a des Dekrets
+§ 23
+1
+Als Heime oder andere Einrichtungen im Sinne von Art. 30 SHG
+gelten Institutionen, die mehr als vier Personen gegen Entgelt Unterkunft, Verpflegung, Arbeit, Beschäftigung und Betreuung gewähren.
+2
+Nicht unter diese Bewilligungspflicht fallen medizinische Anstalten, Heime und Einrichtungen, die vorwiegend der stationären
+Schaffhauser Rechtsbuch 1997
 
-geführt.
-2 Die Beiträge des Kantons und der Gemeinden an den Pool werden jeweils unmittelbar nach Auszahlung der im Rahmen der
+850.111
 
-Staatsvoranschläge bewilligten Investitionshilfen berechnet und in Rechnung gestellt.
-§
+Sozialhilfeverordnung
 
-20
+Betreuung von Betagten und Langzeitpatientinnen und -patienten
+dienen, sowie Kinder- und Jugendheime.
+§ 24
+1
+Das Departement des Innern erteilt die Bewilligung für Einrichtun- Erteilung der
+gen nach Art. 30a des Sozialhilfegesetzes, wenn aufgrund des Be- Bewilligung
+triebskonzeptes
+a) die Leiterin oder der Leiter der Einrichtung beruflich und fachlich geeignet ist,
+b) genügend geeignetes Personal vorhanden ist,
+c) die Unterbringung und Betreuung den Bedürfnissen der betreuten Personen entspricht und
+d) die baulichen und betrieblichen Einrichtungen der Zweckbestimmung der Einrichtung genügen sowie insbesondere
+vorschriftsgemässe Brandschutzmassnahmen getroffen worden
+sind.
+2
+Diese Einrichtungen müssen zusätzlich alle Voraussetzungen von
+Art. 5 des Bundesgesetzes über die Institutionen zur Förderung der
+Eingliederung von invaliden Personen (IFEG) 4) erfüllen.
+3
+Für Einrichtungen gemäss Art. 31 des Sozialhilfegesetzes gelten
+die Voraussetzungen von Absatz 1.
+4
+Das Departement des Innern kann die Bewilligung befristen, an
+Bedingungen knüpfen und mit Auflagen verbinden.
+§ 25
+Fallen Voraussetzungen, die der Erteilung der Bewilligung zugrun- Entzug der
+de liegen, dahin oder werden Auflagen nach erfolgter Mahnung Bewilligung
+nicht erfüllt, kann das Departement des Innern die Bewilligung entziehen.
+§ 26
+Bewilligungsgesuche sind mit allen für die Beurteilung nötigen An- Gesuche
+gaben beim kantonalen Sozialamt einzureichen.
 
-c) Steuerkraft
+Schaffhauser Rechtsbuch 1997
 
-Für die Ermittlung der Steuerkraft einer Gemeinde sind die Werte für den Finanzausgleich des Rechnungsjahres der abzurechnenden
-Sozialhilfeaufwendungen massgebend.
+1/2008
 
-IV. Heime und andere Einrichtungen
-§
+7
 
-21
+850.111
 
-Bewilligungs-pflicht
-1 Eine Bewilligung nach Art. 30 des Sozialhilfegesetzes benötigt, wer im Jahresdurchschnitt mindestens fünf Personen gegen Entgelt
+Sozialhilfeverordnung
 
-Unterkunft, Verpflegung und Betreuung gewährt.
-2 Nicht unter die Bewilligungspflicht fallen medizinische Anstalten, Heime und Einrichtungen, die vorwiegend der stationären Betreuung von
+2.
+Aufsicht
 
-Betagten und Langzeitpatientinnen und -patienten dienen, sowie Kinder- und Jugendheime.
-§
+Einsichtsrecht
 
-22
+Aufsicht
 
-Erteilung der Bewilligung
-1 Das zuständige Departement erteilt die Bewilligung, wenn:
+§ 27
+1
+Das Einhalten der Bewilligungsvoraussetzungen wird vom kantonalen Sozialamt regelmässig überprüft.
+2
+Sind die Bewilligungsvoraussetzungen noch gegeben, werden
+Trägerschaft und Leitung der jeweiligen Einrichtung mittels Ergebnisbericht informiert.
+3
+Sind Mängel festgestellt worden, werden Trägerschaft und Leitung der Einrichtung dazu angehört. Anschliessend wird die Mängelbehebung angeordnet. Die Verfügung wird der Trägerschaft und
+der Leitung der Einrichtung eröffnet.
+§ 28
+Die Einrichtungen haben Mitarbeiterinnen und Mitarbeitern des
+kantonalen Sozialamtes oder von diesen beauftragten Fachleuten
+jederzeit Zugang zu den Räumlichkeiten und Einblick in Personalakten, Dossiers der betreuten Personen sowie finanzielle Unterlagen zu gewähren.
 
-a) die Leiterin oder der Leiter des Heimes oder der Einrichtung beruflich und fachlich geeignet ist;
-b) genügend geeignetes Personal vorhanden ist;
-c) die Unterbringung und Betreuung den Bedürfnissen der Bewohnerinnen und Bewohner entspricht;
-d) die baulichen und betrieblichen Einrichtungen der Zweckbestimmung des Heimes oder der Einrichtung genügen und insbesondere
-vorschriftsgemässe Brandschutzmassnahmen getroffen worden sind;
+§ 29
+Periodische
+Die bewilligten Einrichtungen erstatten dem kantonalen Sozialamt
+Berichtjährlich Bericht darüber,
+erstattung durch
+die
+a) wie das Konzept der internen Aufsicht umgesetzt und sichergeEinrichtungen
+stellt wird,
+b) wie das Betriebskonzept umgesetzt wird, insbesondere in Bezug auf den Schutz der betreuten Menschen, die Leistungserbringung und die Qualitätssicherung,
+c) wie viele Mitarbeitende von der Institution angestellt sind, ihre
+fachliche Qualifikation und bereichsspezifische Zuordnung,
+d) ob Bauten und Ausstattung dem Mindeststandard und den aktuellen Betreuungsbedürfnissen der betreuten Menschen entsprechen sowie
+e) ob die Finanzierung des Betriebs sichergestellt ist (Jahresbericht mit Bilanz, Erfolgsrechnung, Revisionsbericht und kurzem
+Tätigkeitsbericht über die wichtigsten Ereignisse).
 
-e) eine ausreichende Haftpflichtversicherung besteht.
-2 Es kann die Bewilligung befristen sowie an Bedingungen knüpfen und mit Auflagen verbinden.
-§
+Meldepflichten
 
-23
+8
 
-Entzug der Bewilligung
+§ 30
+Veränderungen, welche die Grundlagen der Bewilligungserteilung
+betreffen, und ausserordentliche Vorkommnisse sind dem kantonalen Sozialamt sofort zu melden.
 
-Fallen Voraussetzungen, die der Erteilung der Bewilligung zugrunde liegen, dahin oder werden Auflagen nach erfolgter Mahnung nicht erfüllt,
-kann das zuständige Departement die Bewilligung entziehen.
-§
+Schaffhauser Rechtsbuch 1997
 
-24
+850.111
 
-Gesuche
+Sozialhilfeverordnung
 
-Bewilligungsgesuche sind mit allen für die Beurteilung nötigen Angaben beim kantonalen Sozialamt einzureichen.
-§
+3.
 
-25
+Betriebsbeiträge
 
-Beiträge
-1 Der Kanton gewährt Beiträge nach Art. 31 und 32 des Sozialhilfegesetzes für die Erbringung vertraglich zugesicherter Leistungen.
-2 Die Ausrichtung von Staatsbeiträgen erfolgt nur, wenn:
+§ 31
+1
+Der Kanton gewährt Beiträge nach Art. 30a, 30b, 31 und 32 des Grundsatz
+Sozialhilfegesetzes aufgrund von Leistungsverträgen.
+2
+Die Ausrichtung von Beiträgen erfolgt nur, wenn
+a) eine Einrichtung nach Art. 30a und 30b des Sozialhilfegesetzes
+im Besitz einer Betriebsbewilligung nach Art. 30 des Sozialhilfegesetzes bzw. der zuständigen ausserkantonalen Aufsichtsbehörde ist oder eine Bewilligung aufgrund des Betriebskonzeptes voraussichtlich erteilt werden kann und die Einrichtung
+mit bezeichnetem Betriebsumfang in den Bedarfsnachweis des
+Kantons aufgenommen worden ist und die kantonalen Richtlinien erfüllt;
+b) eine Einrichtung nach Art. 31 und 32 des Sozialhilfegesetzes im
+Besitz einer Betriebsbewilligung nach Art. 30 des Sozialhilfegesetzes bzw. der zuständigen ausserkantonalen Aufsichtsbehörde ist oder eine Bewilligung aufgrund des Betriebskonzeptes
+voraussichtlich erteilt werden kann und das Departement des
+Innern unter Berücksichtigung der Bedürfnisse und der Leistungsangebote der Gemeinden eine Einrichtung für den Vollzug
+des Sozialhilfegesetzes als notwendig bezeichnet.
+3
+Die konkreten Beiträge werden mittels Verfügung zugesprochen.
 
 a)
 
-ein Heim oder eine Einrichtung im Besitz einer Betriebsbewilligung nach Art. 30 des Sozialhilfegesetzes bzw. der zuständigen
-ausserkantonalen Aufsichtsbehörde ist oder eine Bewilligung aufgrund des Betriebskonzeptes voraussichtlich erteilt werden kann;
-b) das zuständige Departement unter Berücksichtigung der Bedürfnisse und der Leistungsangebote der Gemeinden ein Heim oder eine
-Einrichtung als für den Vollzug des Sozialhilfegesetzes notwendig bezeichnet;
-c) bei Heimen und Einrichtungen nach Art. 73 und 74 des Bundesgesetzes über die Invalidenversicherung (IVG) die Institution mit
-bezeichnetem Betriebsumfang in den Bedarfsnachweis des Kantons zuhanden des Bundes aufgenommen worden ist und die Vorschriften
-des Bundesamtes für Sozialversicherung (BSV) erfüllt.
-§
+Einrichtungen zur Förderung der Eingliederung
+von invaliden Personen gemäss Art. 30a des
+Sozialhilfegesetzes
 
-26
+§ 32
+1
+Der leistungsbezogene Betriebsbeitrag errechnet sich anhand der LeistungsAnzahl der anrechenbaren Aufenthaltstage oder Arbeitsstunden bezogener
+Betriebsbeitrag
+multipliziert mit dem Betriebsbeitrag pro anrechenbaren Aufenthaltstag beziehungsweise anrechenbaren Arbeitsstunden.
+2
+Der Betriebsbeitrag pro anrechenbarem Aufenthaltstag oder anrechenbarer Arbeitsstunde errechnet sich aus dem maximalen Betriebsbeitrag dividiert durch die Anzahl Plätze im Beitragsjahr und
+die Auslastung pro Platz im Jahr 2000.
+3
+Der maximale Betriebsbeitrag pro anrechenbarem Aufenthaltstag
+oder anrechenbarer Arbeitsstunde beträgt grundsätzlich:
+a) 125 Franken für Tagesstätten;
+b) 155 Franken für Wohnheime ohne Beschäftigung;
+c) 280 Franken für Wohnheime mit Beschäftigung;
+Schaffhauser Rechtsbuch 1997
 
-Investitionsbei-träge:
-a) Gegenstand
+1/2008
 
-1 Der Kanton leistet Beiträge an den Erwerb, den Bau, den Umbau, den Ausbau, die Erneuerung und die Ausstattung von Heimen und
+9
 
-Einrichtungen.
-2 Die Kosten sind anrechenbar, soweit sie vom Kanton reservierte Plätze betreffen und die Investition zweckmässig und nötig ist.
-3 Bauland wird grundsätzlich höchstens im Ausmass der doppelten Grundfläche des Heimes oder der Einrichtung berücksichtigt.
-4 Als Erwerbspreis von Bauland wird der Marktwert oder der effektiv bezahlte Preis eines Grundstückes angenommen. Weichen die beiden
+850.111
 
-Werte voneinander ab, gilt der tiefere. Zur Ermittlung des Marktwertes kann das Amt für Grundstückschätzungen beigezogen werden.
-§
+Sozialhilfeverordnung
 
-27
+d) 17 Franken pro anrechenbare Arbeitsstunde für Werkstätten.
+4
+Übersteigt der leistungsbezogene Betriebsbeitrag den maximalen
+Betriebsbeitrag, wird der Betriebsbeitrag auf den maximalen Betriebsbeitrag beschränkt.
+5
+Der Kanton übernimmt höchstens den anrechenbaren Aufwandüberschuss.
 
-b)Herabsetzung des Beitrags
-1 Der Beitrag wird herabgesetzt, soweit zusammen mit anderen Mitteln mehr als die tatsächlichen Kosten des Projekts gedeckt sind.
-2 Als andere Mittel werden namentlich berücksichtigt:
+Maximaler
+Betriebsbeitrag
 
--
+Vorschusszahlungen
 
-eigene Mittel der Trägerschaft, soweit es sich um Vermögensteile handelt, welche nicht für den Betrieb des Heimes oder der Einrichtung
-benötigt werden;
--
+10
 
-Bundesbeiträge und Beiträge aufgrund anderer kantonaler Erlasse, welche die Trägerschaft des Heimes oder der Einrichtung geltend machen
-kann;
--
+§ 33
+1
+Der maximale jährliche Betriebsbeitrag des Kantons errechnet
+sich wie folgt:
+a) Der maximale Beitrag des Bundes für das Betriebsjahr 2007,
+b) zuzüglich des von der Regierung festgelegten Teuerungszuschlages,
+c) zuzüglich einer Pauschale, die dem Durchschnitt der kantonalen Beiträge der Jahre 2005 – 2007 entspricht,
+d) zuzüglich der Platzzuschläge für ab dem Jahr 2008 gegenüber
+dem Vorjahr neu geschaffene und vom Departement des Innern
+anerkannte zusätzliche Plätze,
+e) zuzüglich der Betreuungszuschläge für behinderte Personen
+mit einem vom kantonalen Sozialamt bestätigten ab dem Jahr
+2008 gegenüber dem Vorjahr erheblich intensiveren Betreuungsbedarf,
+f) zuzüglich des Betreuungszuschlages für ab dem Jahr 2008 gegenüber dem Vorjahr neu aufgenommene behinderte Personen
+mit einem vom kantonalen Sozialamt bestätigten intensiven
+Betreuungsbedarf,
+g) abzüglich der im Betriebsjahr gewährten Platzzuschläge bei einer Reduktion der Plätze und
+h) abzüglich der ab dem Jahr 2008 gewährten Betreuungszuschläge beim Wegfall des Betreuungsbedarfs.
+2
+Das Gesuch um Betriebsbeiträge muss mit allen notwendigen Unterlagen spätestens per 31. Oktober für das Folgejahr beim kantonalen Sozialamt eingereicht werden.
+3
+Bei verspäteter Gesuchseingabe können die Beiträge bis zu 50 %
+gekürzt werden.
+§ 34
+1
+Der Kanton kann im Rahmen der verfügbaren Mittel Vorschusszahlungen von höchstens 80 % des voraussichtlichen Betriebsbeitrages leisten.
 
-allfällige Spenden und Zuwendungen, soweit sie keiner Zweckbindung zugunsten der Bewohnerinnen oder Bewohner unterliegen und
-mindestens 2% der bereinigten und vom kantonalen Sozialamt genehmigten Projektkosten erreichen.
-§
+Schaffhauser Rechtsbuch 1997
 
-28
+850.111
 
-c) Verweigerung bei unnötigen oder unzweckmässigen Investitionen
+Sozialhilfeverordnung
 
-Lösen unnötige oder unzweckmässige Investitionen höhere Betriebskosten aus, welche von der Trägerschaft unter Umständen nicht selbst
-finanziert werden könnten, können Investitionsbeiträge für das gesamte Projekt verweigert werden.
-§
+2
+Die Vorschusszahlungen erfolgen jeweils per 31. März und 30.
+September.
 
-29
-
-d) Subventions-sätze
-
-Die Beiträge an die anrechenbaren Kosten betragen für:
-a) Heime und Einrichtungen, ohne die der Vollzug des Sozialhilfegesetzes nicht möglich wäre 50 - 80%
-Hierzu zählen insbesondere Heime und Einrichtungen, die ausschliesslich oder überwiegend der dauernden Unterbringung und
-intensiven Betreuung von körperlich oder geistig Schwerstbehinderten und von in hohem Grad Hilflosen dienen.
-b) Heime und Einrichtungen, ohne deren Betreuungsangebot der Vollzug des Sozialhilfegesetzes sehr erschwert und nur mit
-wesentlich kostenintensiveren Alternativlösungen gewährleistet werden könnte
-30 - 50%
-c) Heime und Einrichtungen, für die ein ausgewiesener Bedarf im Sinne des Sozialhilfegesetzes besteht
-10 - 30%
-§
-
-30
-
-e) Gesuche
-1 Für die Zusicherung eines Investitionsbeitrages ist beim kantonalen Sozialamt ein Gesuch einzureichen.
-2 Die Vorschriften des BSV über die von Heimen und Einrichtungen im Sinne des IVG (IV-Einrichtungen) einzureichenden Gesuchsunterlagen
-
-gelten sinngemäss.
-3 Das kantonale Sozialamt kann zusätzliche Angaben zum Projekt verlangen.
-
-§
-
-31
-
-f) Realisierung des Projekts
-1 Das Projekt darf erst nach Zusicherung des Investitionsbeitrages realisiert werden.
-2 Insbesondere ausgeschlossen ist ein vorzeitiger Beginn der Bauarbeiten sowie der Abschluss von Kaufverträgen über Immobilien oder
-
-Mobilien.
-3 Das zuständige Departement kann Ausnahmen bewilligen.
-4 Eine Ausnahmebewilligung bindet das zuständige Organ bei seinem Entscheid über die Beitragszusicherung nicht.
-5 Die Vorschriften des BSV für IV-Einrichtungen gelten sinngemäss.
-
-§
-
-32
-
-g) Projektänder-ungen
-1 Projektänderungen können lediglich anerkannt und subventioniert werden, wenn rechtzeitig vor einer geplanten Ausführung ein überarbeitetes
-
-Projekt zur Beurteilung eingereicht und vom zuständigen Departement genehmigt wurde. Wird wegen einer Projektänderung ein höherer
-Staatsbeitrag anbegehrt, richtet sich die Zuständigkeit für die Genehmigung nach Art. 31 Abs. 3 des Sozialhilfegesetzes.
-2 Werden durch eine Projektänderung Tatsachen geschaffen, welche die Betriebsabläufe erschweren oder für die Zukunft höhere Betriebskosten
-
-auslösen, die die Trägerschaft unter Umständen nicht selbst finanzieren kann, können bereits zugesicherte Subventionen widerrufen werden.
-§
-
-33
-
-h) Abrechnung und Ausrichtung
-1 Nach Ausführung des Projekts ist dem kantonalen Sozialamt eine Abrechnung mit allen Rechnungs- und Zahlungsbelegen einzureichen.
-2 Die Vorschriften des BSV für IV-Einrichtungen gelten sinngemäss.
-3 Das kantonale Sozialamt prüft zusammen mit dem kantonalen Hochbauamt die eingereichten Unterlagen und berechnet die
-
-subventionsberechtigte Projektsumme und den sich daraus ergebenden Investitionsbeitrag.
-4 Bei IV-Einrichtungen ist die Prüfung der Abrechnung durch das BSV massgebend.
-5 Grössere Zahlungen können auf mehrere Jahre verteilt werden.
-6 Sofern es die Umstände rechtfertigen, können Akontozahlungen geleistet werden.
-7 Beiträge werden ausgerichtet, sofern sie mindestens Fr. 5'000.-- betragen.
-
-§
-
-34
-
-Betriebsbeiträge:
-a) Gegenstand
-1 An den stationären Aufenthalt erwachsener Behinderter mit Wohnsitz im Kanton Schaffhausen werden Betriebsbeiträge in Form von
-
-Tagespauschalen ausgerichtet.
-2 Für die Beitragsbemessung sind die Aufenthaltstage einer behinderten Person in einer Institution, die von der Invalidenversicherung anerkannt
-
-ist, massgebend.
-§
-
-35
-
-b)Maximalwerte
-1 Die Tagespauschale beträgt höchstens:
-
--
-
-80% der maximalen Hilflosenentschädigung nach IVG für Behinderte, die einen grossen Betreuungsaufwand verursachen;
-50% der Hilflosenentschädigung für mittlere Hilflosigkeit nach IVG;
-- 20% der Hilflosenentschädigung für leichte Hilflosigkeit nach IVG.
-2 Ein grosser Betreuungsaufwand liegt vor:
--
-
-a) wenn die Invalidenversicherung eine Hilflosenentschädigung für schwere Hilflosigkeit ausrichtet, oder
-b) wenn eine dauernde Überwachung oder intensive Betreuung aus medizinischen bzw. behinderungsbedingten Gründen nachweislich
-erforderlich ist, oder 2)
-c) wenn die Kriterien für den Anspruch auf Hilflosenentschädigung für schwere Hilflosigkeit erfüllt sind, der Entscheid aber noch aussteht.
-3 Die Erfüllung der Voraussetzungen nach Abs. 2 lit. b und c muss von einem vom kantonalen Sozialamt bestimmten Vertrauensarzt bestätigt
-werden. Die Anerkennung gilt in der Regel unverändert für zwei Jahre ab dem Zeitpunkt der Bestätigung.
-§
-
-36
-
-c) Tagestaxe
-1 Die Trägerschaft stellt den Heimbewohnerinnen und -bewohnern kostendeckende Tagestaxen in Rechnung.
-2 Heimbewohnerinnen und -bewohnern aus dem Kanton Schaffhausen sind die Tagestaxen auf Gesuch hin oder bei Kenntnis der Einkommens-
-
-und Vermögensverhältnisse auf einen Ansatz zu reduzieren, welcher ihre Finanzierungsmöglichkeiten aus eigenem Einkommen und Vermögen
-nicht übersteigt.
-3 Als Mindesttaxe ist jedoch die vom zuständigen Departement festgelegte Referenztaxe in Rechnung zu stellen.
-4 Verrechnet die Trägerschaft gegenüber einzelnen Schaffhauser Bewohnerinnen oder Bewohnern höhere Tagestaxen, als diese selbst
-
-finanzieren können, oder Tagestaxen, die die Referenztaxe übersteigen, werden die Betriebsbeiträge um die Differenz gekürzt.
-§
-
-37
-
-d) Zusätzliche Betriebsbei-träge
-1 Für Heime und Einrichtungen, die in Zusammenarbeit mit dem Bund und dem Kanton und nach deren Vorschriften neu errichtet werden oder
-
-ihren Betrieb substantiell ändern, können für die ersten zwei Betriebsjahre seit Betriebsaufnahme oder geänderter Betriebsführung zusätzliche
-Betriebsbeiträge beantragt werden.
-2 Die Höhe der zusätzlichen Betriebsbeiträge beträgt maximal das Doppelte der ordentlichen Betriebsbeiträge.
-
-§
-
-38
-
-e) Herabsetzung des Beitrages
-1 Subventionszahlungen werden höchstens im Ausmass des Betriebsdefizites gewährt.
-2 Das Betriebsdefizit wird um den Anteil an Aufenthaltstagen ausserkantonaler Heimbewohnerinnen und -bewohner gekürzt.
-3 In der Betriebsrechnung enthaltene Äufnungen von Reserven, Rückstellungen und Abschreibungen, welche die Vorgabewerte des BSV
-
-überschreiten, werden vom ausgewiesenen Betriebsdefizit abgezogen.
-4 Vom ausgewiesenen Betriebsdefizit überdies in Abzug gebracht werden betriebsfremde und unnötige Aufwendungen.
-5 Abgezogen werden zudem Aufwendungen aufgrund unnötiger oder unzweckmässiger Investitionen; in besonders schwerwiegenden Fällen
-
+§ 35
+Für Einrichtungen, die in Zusammenarbeit mit dem Kanton und Zusätzliche
+nach dessen Vorschriften neu errichtet werden oder ihren Betrieb Betriebsbeiträge
+substantiell ändern, können für die ersten zwei Betriebsjahre seit
+Betriebsaufnahme oder geänderter Betriebsführung zusätzliche Betriebsbeiträge beantragt werden.
+§ 36
+1
+Subventionszahlungen werden höchstens im Ausmass des nach Herabsetzung
+des Beitrages
+§§ 32 ff. errechneten Betriebsbeitrags gewährt.
+2
+Dieser Betriebsbeitrag wird um den Anteil an Aufenthaltstagen
+von ausserkantonalen behinderten Personen gekürzt.
+3
+In der Betriebsrechnung enthaltene Äufnungen von Reserven,
+Rückstellungen und Abschreibungen, welche die Vorgabewerte der
+kantonalen Richtlinien überschreiten, werden vom errechneten Betriebsbeitrag abgezogen.
+4
+Vom errechneten Betriebsbeitrag überdies in Abzug gebracht
+werden betriebsfremde und unnötige Aufwendungen.
+5
+Abgezogen werden zudem Aufwendungen aufgrund unnötiger
+oder unzweckmässiger Investitionen; in schwerwiegenden Fällen
 können Betriebsbeiträge ganz verweigert werden.
-6 Abgezogen werden ferner Bundesbeiträge und Beiträge aufgrund anderer kantonaler Erlasse, welche die Trägerschaft des Heimes oder der
+6
+Abgezogen werden ferner Bundesbeiträge und Beiträge aufgrund
+anderer kantonaler Erlasse, welche die Trägerschaft der Einrichtung geltend machen kann.
+§ 37
+1
+Der Kanton legt jährlich für das Betriebsjahr die Höhe der Platz- Platz- und
+und Betreuungszuschläge fest und teilt sie den jeweiligen Einrich- Betreuungszuschläge
+tungen zu.
+2
+Die Platz- und Betreuungszuschläge werden in den jährlichen Betriebsbeitrag integriert.
 
-Einrichtung geltend machen kann.
-§
+Schaffhauser Rechtsbuch 1997
 
-39
+1/2008
 
-f) Gesuche
-1 Gesuche um Betriebsbeiträge sind innert sechs Monaten nach Ablauf des Rechnungsjahres beim kantonalen Sozialamt einzureichen. Dem
+11
 
-Gesuch sind beizulegen:
--
+850.111
 
-die revidierte Betriebsrechnung, unter Einschluss allfälliger Sonderrechnungen für Fonds usw.;
--
+Sozialhilfeverordnung
 
-eine Zusammenstellung über die effektiven Aufenthaltstage der Bewohnerinnen und Bewohner mit Wohnsitz im Kanton Schaffhausen mit
-Detailangaben über den Schweregrad der Behinderung.
-2 Das kantonale Sozialamt kann weitere Unterlagen verlangen.
+b)
 
-§
+Betriebsbeitrag
 
-40
+§ 38
+Für Einrichtungen gemäss Art. 31 des Sozialhilfegesetzes, für die
+ein Bedürfnis im Kanton nachgewiesen ist, kann ein Subventionssatz bis zu 40 % der anrechenbaren Kosten gesprochen werden.
 
-g) Ausrichtung
-1 Die Betriebsbeiträge werden aufgrund der abgeschlossenen Rechnung in der Regel je für ein Betriebsjahr im folgenden Jahr ausgerichtet.
-2 Beiträge werden ausgerichtet, sofern sie mindestens Fr. 2'000.-- betragen.
+4.
+Gegenstand
 
-§
+Herabsetzung
+des Beitrags
 
-41
+Verweigerung
+bei unnötigen
+oder unzweckmässigen
+Investitionen
 
-Aufsicht
-1 Die subventionierten Heime und Einrichtungen haben Mitarbeiterinnen und Mitarbeitern des kantonalen Sozialamtes oder von diesen
+12
 
-beauftragten Fachleuten jederzeit Einblick in die Buchhaltung zu gewähren.
-2 Sie haben dem kantonalen Sozialamt jährlich oder auf besondere Anordnung hin statistische Angaben einzureichen.
-3 Mitarbeiterinnen oder Mitarbeiter des kantonalen Sozialamtes besuchen die Heime und Einrichtungen im Kanton Schaffhausen in der Regel
+Andere Einrichtungen der Sozialhilfe gemäss
+Art. 31 des Sozialhilfegesetzes
 
-einmal jährlich.
-§
+Investitionsbeiträge
 
-42
+§ 39
+1
+Der Kanton leistet Investitionsbeiträge gemäss Art. 30a und 31
+Abs. 2 des Sozialhilfegesetzes an den Erwerb, den Bau, den Umbau, den Ausbau, die Erneuerung und die Ausstattung von Einrichtungen.
+2
+Die Kosten sind anrechenbar, soweit sie vom Kanton reservierte
+Plätze betreffen und die Investition zweckmässig und nötig ist.
+§ 40
+1
+Der Beitrag wird herabgesetzt, soweit zusammen mit anderen Mitteln mehr als die tatsächlichen Kosten des Projekts gedeckt sind.
+2
+Als andere Mittel werden namentlich berücksichtigt:
+a) Eigene Mittel der Trägerschaft, soweit es sich um Vermögensteile handelt, welche nicht für den Betrieb der Einrichtung benötigt werden;
+b) Bundesbeiträge und Beiträge aufgrund anderer kantonaler Erlasse, welche die Trägerschaft der Einrichtung geltend machen
+kann;
+c) Allfällige Spenden und Zuwendungen, soweit sie keiner Zweckbindung zugunsten der Bewohnerinnen oder Bewohner unterliegen und mindestens 2 % der bereinigten und vom kantonalen
+Sozialamt genehmigten Projektkosten erreichen.
+§ 41
+Lösen unnötige oder unzweckmässige Investitionen höhere Betriebskosten aus, welche von der Trägerschaft unter Umständen
+nicht selbst finanziert werden können, können Investitionsbeiträge
+für das gesamte Projekt verweigert werden.
 
-Nicht-IV-Einrichtungen
+Schaffhauser Rechtsbuch 1997
 
-Für Heime und Einrichtungen, die von der IV nicht anerkannt sind, für die aber ein Bedürfnis im Kanton nachgewiesen werden kann, gelten die
-obigen Bestimmungen sinngemäss.
-§
+850.111
 
-43
+Sozialhilfeverordnung
 
-Ausserkantonale Plazierung
-1 Ist eine ausserkantonale Plazierung erforderlich, weil im Kanton nachweislich kein geeigneter Platz in einem Heim oder einer Einrichtung zur
+§ 42
+SubventionsDie Beiträge an die anrechenbaren Kosten betragen:
+sätze
+a) 50 – 80 % für Einrichtungen, ohne die der Vollzug des Sozialhilfegesetzes nicht möglich wäre. Hierzu zählen insbesondere
+Einrichtungen, die ausschliesslich oder überwiegend der dauernden Unterbringung und intensiven Betreuung von körperlich
+und geistig Schwerstbehinderten und von in hohem Grad Hilflosen dienen;
+b) 30 – 50 % für Einrichtungen, ohne deren Betreuungsangebot
+der Vollzug des Sozialhilfegesetzes sehr erschwert und nur mit
+wesentlich kostenintensiveren Alternativlösungen gewährleistet
+werden könnte;
+c) 10 – 30 % für Einrichtungen, für die ein ausgewiesener Bedarf
+im Sinne des Sozialhilfegesetzes besteht.
+§ 43
+Für die Zusicherung eines Investitionsbeitrages ist beim kantona- Gesuche
+len Sozialamt ein Gesuch einzureichen.
+2
+Das kantonale Sozialamt kann zusätzliche Angaben zum Projekt
+verlangen.
+1
 
-Verfügung steht, ist vorgängig eine Kostengutsprache bei der Sozialhilfebehörde der Wohngemeinde einzuholen.
-2 Der Nachweis ist von der betroffenen Person oder ihrem gesetzlichen Vertreter zu erbringen. Die betroffene Person kann dazu auch die Pro
+§ 44
+1
+Das Projekt darf erst nach Zusicherung des Investitionsbeitrages Realisierung
+des Projekts
+durch das Departement des Innern realisiert werden.
+2
+Insbesondere ausgeschlossen ist ein vorzeitiger Beginn der Bauarbeiten sowie der Abschluss von Kaufverträgen über Immobilien
+oder Mobilien.
+3
+Das Departement des Innern kann Ausnahmen bewilligen.
+4
+Eine Ausnahmebewilligung bindet das zuständige Organ bei seinem Entscheid über die Beitragszusicherung nicht.
+§ 45
+1
+Projektänderungen können lediglich anerkannt und subventioniert Projektwerden, wenn rechtzeitig vor einer geplanten Ausführung ein über- änderungen
+arbeitetes Projekt zur Beurteilung eingereicht und vom Departement des Innern genehmigt wurde.
+2
+Werden durch eine Projektänderung Betriebsabläufe erschwert
+oder für die Zukunft höhere Betriebskosten ausgelöst, die die Trägerschaft unter Umständen nicht selbst finanzieren kann, können
+bereits zugesicherte Subventionen widerrufen werden.
 
-Infirmis Schaffhausen beauftragen.
-3 Die Sozialhilfebehörde der Wohngemeinde ist verpflichtet, die ausserkantonale Plazierung auf deren Notwendigkeit und Zweckmässigkeit hin
+Schaffhauser Rechtsbuch 1997
 
-zu prüfen. Sie leitet das Gesuch innert 20 Tagen seit Eingang mit ihrem Antrag an das kantonale Sozialamt weiter. Das kantonale Sozialamt
+1/2008
 
-entscheidet über die Finanzierung.
-4 § 34 ff. gelten für die Übernahme von ausserkantonalen Defizitdeckungsbeiträgen sinngemäss.
-5 Bei Bedarf können zusätzlich Investitionskostenanteile übernommen werden. Das zuständige Departement erlässt die nötigen Weisungen.
+13
 
-V. Schluss- und Übergangsbestimmungen
-§
+850.111
 
-44
+Abrechnung
+und Ausrichtung
 
-Aufbewahrung von Akten
+Pauschalbeiträge für
+Investitionen
 
-Die gemäss § 23 der Vollziehungsverordnung zum Fürsorgegesetz vom 11. Januar 1935 geführten Verzeichnisse sind bis zur jeweiligen
-Verjährung gemäss Art. 29 des Sozialhilfegesetzes aufzubewahren.
-§
+Sozialhilfeverordnung
 
-45
+§ 46
+1
+Nach Ausführung des Projekts ist dem kantonalen Sozialamt eine
+Abrechnung mit allen Rechnungs- und Zahlungsbelegen einzureichen.
+2
+Das kantonale Sozialamt prüft zusammen mit dem kantonalen
+Hochbauamt die eingereichten Unterlagen und berechnet die subventionsberechtigte Projektsumme und den sich daraus ergebenden Investitionsbeitrag.
+3
+Grössere Zahlungen können auf mehrere Jahre verteilt werden.
+4
+Sofern es die Umstände rechtfertigen, können Akontozahlungen
+geleistet werden.
+5
+Beiträge werden ausgerichtet, sofern sie mindestens Fr. 5'000.-betragen.
+§ 47
+Sofern es die Umstände rechtfertigen, können Investitionsbeiträge
+für Werkstätten als Pauschalen pro Jahr ausgerichtet werden. Das
+kantonale Sozialamt kann jederzeit Auskünfte und Abrechnungen
+über die Verwendung der Pauschalbeiträge verlangen. Die Verwendung der Gelder muss im Detail aus der jährlichen Berichterstattung gemäss § 29 hervorgehen.
 
+5.
+Grundsatz
+
+14
+
+Tagestaxen
+
+§ 48
+1
+Für behinderte Personen aus dem Kanton Schaffhausen sind die
+Tagestaxen so anzusetzen, dass der Rechnungsbetrag die Finanzierungsmöglichkeiten der betroffenen Person aus eigenem Einkommen und Vermögen nicht übersteigt. Die Höhe des Vermögensfreibetrages wird in der Regel nach Massgabe des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und
+Invalidenversicherung (ELG) 5) errechnet.
+2
+Das kantonale Sozialamt legt eine Referenztaxe fest, die in der
+Regel nicht unterschritten werden darf.
+3
+In allen anderen Fällen stellt die Einrichtung kostendeckende Tagestaxen in Rechnung.
+4
+Bevor Personen mit ausserkantonalem Wohnsitz aufgenommen
+werden, muss die Trägerschaft eine Garantie des Wohnsitzkantons
+für die Übernahme der anteilsmässigen Betriebskosten einschliesslich Kapitalzinsen und Abschreibungen während des Aufenthalts im
+Kanton gemäss Interkantonaler Vereinbarung für soziale Einrich6)
+tungen (IVSE) einholen. Auf Grund fehlender KostenübernahmeSchaffhauser Rechtsbuch 1997
+
+850.111
+
+Sozialhilfeverordnung
+
+garantie entgangene Erträge werden bei der Ermittlung des Betriebsbeitrages in Abzug gebracht.
+§ 49
+1
+Ist eine ausserkantonale Platzierung erforderlich, weil im Kanton Aussernachweislich kein geeigneter Platz in einer Einrichtung zur Verfü- kantonale
+Platzierung
+gung steht, ist vorgängig eine Kostengutsprache beim kantonalen
+Sozialamt als Verbindungsstelle gemäss IVSE einzuholen.
+2
+Der Nachweis ist von der betroffenen Person oder ihrer gesetzlichen Vertretung zu erbringen. Die Kostenübernahme von ausserkantonalen Platzierungen richtet sich nach der IVSE.
+3
+Die Kostenübernahme bei Einrichtungen, die nicht von der IVSE
+erfasst werden, erfolgt sinngemäss.
+4
+Bei Bedarf können zusätzlich Investitionskostenanteile einer ausserkantonalen Einrichtung übernommen werden.
+
+6.
+
+Anerkennung und Abrechnung
+gemäss IVSE
+
+§ 50
+1
+Das Departement des Innern spricht die Anerkennung gemäss Anerkennung
+IVSE für die Bereiche B und C aus und veranlasst die Aufnahme
+auf die Liste der Einrichtungen gemäss Art. 31 IVSE.
+2
+Die Anerkennung kann widerrufen werden, wenn die Voraussetzungen für die Anerkennung nicht mehr gegeben sind.
+§ 51
+Dem kantonalen Sozialamt sind bis zum 31. Oktober des Vorjahres Unterlagen
+das Budget, der Stellenplan, die Übersicht über die Besoldungsansätze und die Berechnung der Leistungsabgeltung einzureichen.
+§ 52
+1
+Die aufnehmende Einrichtung reicht der Verbindungsstelle in der KostenRegel vor der Unterbringung das Gesuch um Kostenübernahmega- übernahmegarantie
+rantie ein.
+2
+Die Verbindungsstelle prüft Vollständigkeit und Richtigkeit des
+Gesuchs.
+3
+Die Einrichtung meldet der Verbindungsstelle Wohnsitzwechsel
+und Austritte der betreuten Personen.
+4
+Die Verbindungsstelle kann die Kostenübernahmegarantie verweigern, wenn:
+Schaffhauser Rechtsbuch 1997
+
+1/2008
+
+15
+
+850.111
+
+Sozialhilfeverordnung
+
+a) zwischen Leistung und Gegenleistung ein offensichtliches Missverhältnis besteht;
+b) die Taxordnung nicht den tatsächlichen Betriebskosten angepasst ist.
+
+III.
+Aufhebung
+bisherigen
+Rechts
 Inkrafttreten
-1 Diese Verordnung tritt am 1. Juli 1998 in Kraft.
-2 Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
-3 Sie ersetzt die gleichnamige Verordnung vom 12. Dezember 1995.
+
+Schlussbestimmungen
+
+§ 53
+Die Sozialhilfeverordnung vom 30. Juni 1998 wird aufgehoben.
+§ 54
+1
+Diese Verordnung tritt am 1. Januar 2008 in Kraft.
+2
+Sie ist im Amtsblatt zu veröffentlichen 7) und in die kantonale Gesetzessammlung aufzunehmen.
 
 Fussnoten:
-Amtsblatt 1998, S. 907
-1) Amtsblatt 1998, S. 907.
-2) Fassung gemäss RRB vom 11. Februar 2003, in Kraft getreten am 1. März
-2003 (Amtsblatt 2003, S. 218, S. 264).
-3) Fassung gemäss RRB vom 5. Dezember 2006, in Kraft getreten am 1. Januar
-2007 (Amtsblatt 2006, S. 1693).
+1) SHR 850.100.
+2) SR 210.
+3) SR 851.1.
+4) SR 831.26.
+5) SR 831.30
+6) SHR 850.130
+7) Amtsblatt 2007, S. 1781.
+
+16
+
+Schaffhauser Rechtsbuch 1997
