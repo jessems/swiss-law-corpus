@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "311.1"
 title: "Polizeistrafgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/101434/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/101440/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19768"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ SR 311.0
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2009 – 6
 
 311.1
 §3
@@ -117,14 +117,13 @@ wird mit Busse bestraft.
 2
 Der Versuch ist strafbar.
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2009 – 6
 
 311.1
 § 14
 Natur- und Heimatschutz
 Wer den Vorschriften zum Schutze der einheimischen Tier- und Pflanzenwelt, des Landschafts- oder Ortsbildes und der wissenschaftlichen Funde zuwiderhandelt,
 wird mit Busse bestraft.
-
 § 15
 Verbrecherwerkzeug
 1
@@ -135,17 +134,7 @@ anderen überlässt,
 wird mit Busse bestraft.
 2
 Der Versuch ist strafbar.
-
-§ 16
-Waffen und Munition
-Wer den Vorschriften über den Waffen- und Munitionshandel oder über
-das Tragen von Waffen zuwiderhandelt,
-wer Waffen und Munition Personen überlässt, die über keine entsprechende Bewilligung verfügen,
-wer Waffen und Munition, zu deren Besitz er berechtigt ist, nicht gehörig
-verwahrt und insbesondere nicht genügend vor Diebstahl und unbefugter
-Wegnahme sichert,
-wird mit Busse bestraft.
-
+§ 161)
 § 17
 Ordnungswidrigkeit
 1
@@ -155,9 +144,6 @@ Sittlichkeit und Gesundheit zuwiderhandelt,
 wird mit Busse bestraft.
 2
 Der Versuch ist strafbar.
-4
-
-311.1
 § 18
 Amtliche Anschläge
 1
@@ -165,36 +151,35 @@ Wer amtliche Anschläge verfälscht, unkenntlich macht oder beseitigt,
 wird mit Busse bestraft.
 2
 Der Versuch ist strafbar.
-
 § 19
 Verweigerung der Namesangabe
 Wer einer Behörde oder einem Beamten auf berechtigte Aufforderung hin
 seine Personalien nicht nennt oder darüber unrichtige Angaben macht,
 wird mit Busse bestraft.
+1)
 
+4
+
+Aufgehoben durch § 47 PolG vom 30. Nov. 2006 (GS 29, 11); in Kraft am 1. Jan. 2008.
+
+311.1
 § 20
 Störung des Polizeidienstes
 Wer Polizeibeamte oder andere Beauftragte, die polizeiliche Aufgaben erfüllen, bei der Ausübung ihres Dienstes behindert oder stört,
 wer sich unbefugt in ihre dienstlichen Verrichtungen einmischt,
 wer den Anordnungen nicht nachkommt, die sie im Rahmen ihrer Befugnisse erlassen,
 wird mit Busse bestraft.
-
 § 21
 Ruhestörung und Unfug
 Wer durch Lärm oder Unfug die Ruhe stört oder jemanden belästigt,
-wer öffentliche Sitte und Anstand grob verletzt,
+wer öffentlich Sitte und Anstand grob verletzt,
 wird mit Busse bestraft.
-
 § 22
 Versammlungen
 Wer an öffentlichen Versammlungen, Veranstaltungen, Demonstrationen
 oder sonstigen Menschenansammlungen Waffen oder andere Gegenstände,
 die zur Gewaltanwendung bestimmt sind, mit sich führt oder behändigt,
 wird mit Busse bestraft.
-5
-2. A. – 1. 1. 2007 – 0
-
-311.1
 § 23
 Falscher Alarm
 1
@@ -209,6 +194,10 @@ Versuch und Gehilfenschaft sind strafbar.
 Bettel
 Wer aus Arbeitsscheu oder Gewinnsucht bettelt oder für sich betteln lässt,
 wird mit Busse bestraft.
+5
+2. A. – 1. 1. 2009 – 6
+
+311.1
 § 25
 Wirtschaftspolizei
 1
@@ -223,7 +212,6 @@ Wer den Vorschriften über die öffentlichen Ruhetage und die Öffnungszeiten de
 wird mit Busse bestraft.
 2
 Auch die fahrlässige Tat ist strafbar.
-
 § 27
 Feuerpolizei
 1
@@ -232,9 +220,6 @@ wird mit Busse bestraft, sofern nicht ein Tatbestand des Schweizerischen
 Strafgesetzbuches erfüllt ist.
 2
 Auch die fahrlässige Tat ist strafbar.
-6
-
-311.1
 § 28
 Niederlassung und Aufenthalt
 1
@@ -250,6 +235,9 @@ wird mit Busse bestraft.
 Unbefugte Berufsausübung und Titelanmassung
 Wer ohne die erforderliche Bewilligung einen Beruf ausübt, ein Gewerbe
 oder ein Handelsgeschäft betreibt oder die in der Bewilligung enthaltenen Befugnisse überschreitet,
+6
+
+311.1
 wer unbefugt einen Titel oder eine Berufsbezeichnung, namentlich einen
 akademischen Titel oder ein Diplom führt, um den Anschein besonderer Auszeichnungen oder Fähigkeiten zu erwecken,
 wird mit Busse bestraft.
@@ -264,15 +252,6 @@ wird mit Busse bestraft, sofern nicht ein Tatbestand des Schweizerischen
 Strafgesetzbuches1) erfüllt ist.
 2
 Der Versuch ist strafbar.
-
-1)
-
-SR 311.0
-
-7
-2. A. – 1. 1. 2007 – 0
-
-311.1
 § 32
 Schunderzeugnisse
 1
@@ -285,12 +264,19 @@ wird, falls nicht die Tatbstände der Art. 204 oder 212 StGB erfüllt sind,
 mit Busse bestraft.
 2
 Der Versuch ist strafbar.
-
 § 33
 Öffentliche Aufforderung zu Ungehorsam
 Wer öffentlich zu Ungehorsam gegen Erlasse oder Anordnungen der Behörden auffordert,
 wird mit Busse bestraft.
 
+1)
+
+SR 311.0
+
+7
+2. A. – 1. 1. 2009 – 6
+
+311.1
 § 34
 Tierhaltung
 1
@@ -300,54 +286,40 @@ Lärm oder auf andere Weise belästigen,
 wird mit Busse bestraft.
 2
 Auch die fahrlässige Tat ist strafbar.
-
 § 35
 Unerlaubte Selbsthilfe
 Wer unter Umgehung des Rechtsweges eigenmächtig handelt, um ein
 wirkliches oder vermeintliches Recht durchzusetzen,
 wird mit Busse bestraft.
-8
 
-311.1
 3. Abschnitt
 Polizeilicher Gewahrsam
-§ 36
-Voraussetzungen
-Die Polizei kann Personen,
-die Menschen oder Sachen unmittelbar gefährden,
-die in angetrunkenem oder berauschtem Zustand öffentliches Ärgernis
-erregen,
-die ihres Zustandes wegen nicht sich selbst überlassen werden können,
-in polizeilichen Gewahrsam nehmen.
-§ 37
-Entlassung
-Die Festgenommenen sind zu entlassen, sobald die Voraussetzungen der
-Festnahme dahingefallen sind, spätestens aber nach 24 Stunden.
+§ 36 – 371)
+
 4. Abschnitt
 Schluss- und Übergangsbestimmungen
 § 38
 Generalklausel
 1
-Hinweise in den geltenden Gesetzen auf Bestimmungen des Polizeistrafgesetzes für den Kanton Zug vom 7. November 19401) gelten als Hinweise auf
+Hinweise in den geltenden Gesetzen auf Bestimmungen des Polizeistrafgesetzes für den Kanton Zug vom 7. November 19402) gelten als Hinweise auf
 die entsprechenden Bestimmungen dieses Gesetzes.
 2
 Wo Strafbestimmungen in Erlassen, die vor dem Inkrafttreten dieses Gesetzes ergangen sind, die Strafbarkeit der fahrlässigen Begehung nicht ausdrücklich ausschliessen, bleibt die fahrlässige Tat strafbar.
-§ 39…2)
-§ 40
-Aufgehobene Erlasse
-Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes sind alle mit ihm in
-Widerspruch stehenden Bestimmungen aufgehoben, insbesondere das Polizeistrafgesetz für den Kanton Zug vom 7. November 19401) mit den seitherigen Änderungen3).
+§ 39…3)
+Aufgehoben durch § 47 PolG vom 30. Nov. 2006 (GS 29, 11); in Kraft am 1. Jan. 2008.
 GS 14, 337
-Aufgehoben durch Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. Jan. 2007.
 3)
-GS 17, 447 und 20, 531
+Aufgehoben durch Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. Jan. 2007.
 1)
 2)
 
-9
-2. A. – 1. 1. 2007 – 0
+8
 
 311.1
+§ 40
+Aufgehobene Erlasse
+Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes sind alle mit ihm in
+Widerspruch stehenden Bestimmungen aufgehoben, insbesondere das Polizeistrafgesetz für den Kanton Zug vom 7. November 19401) mit den seitherigen Änderungen2).
 § 41
 Anhängige Verfahren
 Wurde eine Polizeiübertretung vor Inkrafttreten dieses Gesetzes begangen, wird sie aber erst nachher durch die zuständige Behörde beurteilt, findet
@@ -355,10 +327,14 @@ dieses Gesetz Anwendung, sofern es sich als das mildere Recht erweist.
 § 42
 Inkrafttreten
 Dieses Gesetz tritt unter Vorbehalt des Referendums gemäss § 34 der Kantonsverfassung auf den vom Regierungsrat zu bestimmenden Zeitpunkt in
-Kraft.1)
+Kraft.3)
 
-1)
-
+GS 14, 337
+GS 17, 447 und 20, 531
+3)
 In Kraft seit 1. Juli 1981 (GS 22, 39)
+1)
+2)
 
-10
+9
+2. A. – 1. 1. 2009 – 6
