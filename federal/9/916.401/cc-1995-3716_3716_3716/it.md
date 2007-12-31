@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3716_3716_3716"
 title: "Ordinanza del 27 giugno 1995 sulle epizoozie (OFE)"
 short: "OFE"
 lang: "it"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3716_3716_3716/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3716_3716_3716-20070701-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3716_3716_3716/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3716_3716_3716-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle epizoozie
 916.401
 
 (OFE)
-del 27 giugno 1995 (Stato 1° luglio 2007)
+del 27 giugno 1995 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 53 capoverso 1 della legge sulle epizoozie del 1° luglio 19661
@@ -71,9 +71,9 @@ h.
 
 la febbre della valle del Rift;
 
-i.2
+i.
 
-la febbre catarrale ovina (Blue tongue o «malattia della lingua blu»);
+la febbre catarrale ovina (Blue tongue);
 
 k.
 
@@ -83,34 +83,26 @@ l.
 
 la peste equina;
 
+m. la peste suina africana;
+
 RU 1995 3716
 1
 RS 916.40
-2
-Nuovo testo giusta il n. I dell’O del 16 mag. 2007, in viore dal 1° lug. 2007
-(RU 2007 2711).
 
 1
 
 916.401
+n.
 
 Agricoltura
 
-m. la peste suina africana;
-n.
-
 la peste suina classica;
 
-o.3
-
-la peste aviaria (influenza aviaria);
-
+o.2 la peste aviaria (influenza aviaria);
 p.
-
-la malattia di Newcastle.
-
 Art. 3
 
+la malattia di Newcastle.
 Epizoozie da eradicare
 
 Sono considerate epizoozie da eradicare le seguenti malattie:
@@ -142,6 +134,7 @@ g.
 
 la rinotracheite infettiva dei bovini/vulvovaginite pustolosa infettiva (IBRIPV);
 
+gbis.3la diarrea virale bovina;
 h.
 
 l’encefalopatia spongiforme bovina e la scrapie;
@@ -185,21 +178,25 @@ Art. 4
 Epizoozie da combattere
 
 Sono considerate epizoozie da combattere le seguenti malattie:
-a.
+
+2
 3
 4
 5
 
 2
 
-la leptospirosi;
-
 Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5217).
+Introdotta dal n. I dell’O del 12 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4659).
 Introdotta dal n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5217).
 Introdotta dal n. I dell’O del 28 mar. 2001 (RU 2001 1337).
 
 Ordinanza sulle epizoozie
+
+a.
+
+la leptospirosi;
 
 b.
 
@@ -297,11 +294,12 @@ g.
 
 la febbre catarrale maligna;
 
-gbis.7 Pleuropolmonite contagiosa delle capre e delle pecore;
-h.
+gbis.7Pleuropolmonite contagiosa delle capre e delle pecore;
 
 6
 7
+
+h.
 
 il Maedi-Visna;
 
@@ -313,10 +311,6 @@ k.
 
 l’adenomatosi polmonare;
 
-l.
-
-l’aborto enzootico degli ovicaprini (clamidie);
-
 Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5217).
 Introdotta dal n. I dell’O dell’8 giu. 1998 (RU 1998 1575).
@@ -324,8 +318,11 @@ Introdotta dal n. I dell’O dell’8 giu. 1998 (RU 1998 1575).
 3
 
 916.401
+l.
 
 Agricoltura
+
+l’aborto enzootico degli ovicaprini (clamidie);
 
 m. la malattia emorragica dei cervi;
 n.
@@ -356,42 +353,27 @@ t.
 
 la malattia emorragica del coniglio;
 
-u.9
-
-le acariosi delle api (Varroa jacobsoni, Acarapis woodi e Tropilaelaps spp.);
-
+u.9 le acariosi delle api (Varroa jacobsoni, Acarapis woodi e Tropilaelaps spp.);
 ubis.10 l’infestazione da Aethina tumida, il piccolo scarabeo degli alveari;
 v.11 neosporosi;
 w.
 
 la viremia primaverile della carpa;
 
-x.12
+x.
 
-MD (Mucosal disease);
+... 12
 
-y.13 criptosporidiosi;
+y.13
+
+criptosporidiosi;
+
 z.14 malattia renale proliferativa dei pesci.
 Art. 6
 
 Definizioni e abbreviature
 
 I termini qui appresso sono definiti come segue:15
-
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-
-4
-
 a.
 
 Dipartimento: Dipartimento federale dell’economia16;
@@ -408,21 +390,29 @@ d.
 
 Sezione apiaria: Sezione apiaria della Stazione federale di ricerche lattiere;
 
-e.17
+e.17 OESPA: ordinanza del 23 giugno 200418 concernente l’eliminazione dei sottoprodotti di origine animale;
 
-OESPA: ordinanza del 23 giugno 200418 concernente l’eliminazione dei sottoprodotti di origine animale;
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
 
-f.
-
-autorità cantonale competente: un’autorità o un ufficio designati dal
-Cantone;
+4
 
 Abrogata dal n. I dell’O del 15 nov. 2006, con effetto dal 1° gen. 2007 (RU 2006 5217).
 Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5217).
 Introdotta dal n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5217).
 Nuovo testo giusta il n. I dell’O del 28 mar. 2001 (RU 2001 1337).
-Introdotta dal n. I dell’O del 28 mar. 2001 (RU 2001 1337).
+Introdotta dal n. I dell’O del 28 mar. 2001 (RU 2001 1337). Abrogata dal n. I dell’O del
+12 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 4659).
 Introdotta dal n. I dell’O del 28 mar. 2001 (RU 2001 1337).
 Introdotta dal n. I dell’O del 28 mar. 2001 (RU 2001 1337).
 Nuovo testo giusta il n. I dell’O del 15 mar. 1999, in vigore dal 1° lug. 1999
@@ -434,6 +424,11 @@ RS 916.441.22
 Ordinanza sulle epizoozie
 
 916.401
+
+f.
+
+autorità cantonale competente: un’autorità o un ufficio designati dal
+Cantone;
 
 g.
 
@@ -474,6 +469,7 @@ del 7 dicembre 199823 sulla terminologia agricola,
 4. mercati di bestiame, aste di bestiame, esposizioni di bestiame e manifestazioni analoghe,
 5. animali tenuti a scopo non commerciale;
 p.24 effettivo (mandria): animali di un’azienda detentrice di animali che costituiscono un’unità epidemiologica; un’azienda detentrice di animali può comprendere uno o più effettivi;
+q.
 
 19
 
@@ -483,15 +479,8 @@ p.24 effettivo (mandria): animali di un’azienda detentrice di animali che cost
 23
 24
 
-q.
-
 animale sospetto di contaminazione: animale che è stato in contatto diretto o
 indiretto con animali infetti, ma che non manifesta alcun sintomo dell’epizoozia;
-
-r.
-
-animale sospetto: animale che manifesta sintomi analoghi a quelli di un’epizoozia e per il quale non è stata né confermata né smentita la presenza di
-un’epizoozia in base a metodi diagnostici riconosciuti;
 
 Abrogata dal n. 5 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione, il
 perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
@@ -507,9 +496,15 @@ Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 200
 5
 
 916.401
-s.
 
 Agricoltura
+
+r.
+
+animale sospetto: animale che manifesta sintomi analoghi a quelli di un’epizoozia e per il quale non è stata né confermata né smentita la presenza di
+un’epizoozia in base a metodi diagnostici riconosciuti;
+
+s.
 
 animale infetto: animale che manifesta i caratteristici sintomi di una epizoozia o per il quale la presenza di un’epizoozia o l’avvenuto contagio sono stati
 confermati in base a metodi diagnostici riconosciuti;
@@ -550,13 +545,11 @@ a.
 30
 31
 32
-33
 
 6
 
 per le aziende detentrici di animali giusta l’articolo 6 lettera o numero 1:
-nome, indirizzo e numero di identificazione cantonale del detentore di animali giusta l’articolo 11 capoverso 4 dell’ordinanza del 7 dicembre 199833
-sulla terminologia agricola;
+nome, indirizzo e numero di identificazione cantonale del detentore di ani-
 
 Nuovo testo giusta il n. I dell’O del 28 mar. 2001 (RU 2001 1337).
 Introdotta dal n. I dell’O del 28 mar. 2001 (RU 2001 1337).
@@ -570,12 +563,13 @@ Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° gen. 200
 (RU 2004 3065).
 Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2007
 (RU 2005 5647).
-RS 910.91
 
 Ordinanza sulle epizoozie
 
 916.401
 
+mali giusta l’articolo 11 capoverso 4 dell’ordinanza del 7 dicembre 199833
+sulla terminologia agricola;
 b.
 
 per le aziende detentrici di animali giusta l’articolo 6 lettera o numeri 2–5:
@@ -627,11 +621,13 @@ Identificazione e riconoscimento degli animali ad unghia fessa
 permanente e permettere di riconoscere singolarmente l’animale. L’Ufficio federale
 emana disposizioni di carattere tecnico sul modo d’identificazione e sulla sua esecuzione.
 
+33
 34
 35
 36
 37
 
+RS 910.91
 RS 510.625
 Nuovo testo giusta il n. I dell’O del 28 mar. 2001 (RU 2001 1337).
 Nuovo termine giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
@@ -736,8 +732,7 @@ la data in cui l’animale è portato via dall’azienda detentrice di animali;
 g.49 l’indirizzo dell’azienda detentrice di animali nella quale l’animale è trasferito;
 h.
 
-una conferma firmata dal detentore di animali secondo cui la sua azienda
-detentrice di animali non è soggetta a provvedimenti di sequestro di polizia
+una conferma firmata dal detentore di animali secondo cui la sua azienda detentrice di animali non è soggetta a provvedimenti di sequestro di polizia
 epizootica.
 
 3 Se la conferma di cui al capoverso 2 lettera h non può essere data, il certificato
@@ -869,7 +864,7 @@ Ordinanza sulle epizoozie
 3 Gli animali a unghia fessa di cui ai capoversi 1 e 2 possono essere abbattuti se si
 
 trovano in macelli che non dispongono di sufficienti possibilità di isolamento. La
-loro carne dev’essere sequestrata dal veterinatio ufficiale56 fintanto che essi non
+loro carne dev’essere sequestrata dal veterinario ufficiale56 fintanto che essi non
 siano stati identificati.
 
 Sezione 2:57 Identificazione e registrazione di altri animali
@@ -1625,6 +1620,11 @@ Competenze
 
 1 L’Ufficio federale ha i seguenti compiti:
 
+100
+101
+
+22
+
 a.
 
 disciplina la formazione dei tecnici di inseminazione e dei detentori di animali che praticano l’inseminazione nella propria azienda detentrice di animali o nell’azienda del loro datore di lavoro;
@@ -1639,30 +1639,24 @@ rilascia l’attestato di capacità ai tecnici di inseminazione;
 
 d.
 
-...102
+approva i piani per la costruzione o la trasformazione di aziende detentrici di
+animali nelle quali sono custoditi animali per la raccolta del seme (stazioni
+di inseminazione);
 
-e.103 emana prescrizioni tecniche sui requisiti di polizia epizootica concernenti le
-aziende detentrici di animali nelle quali sono custoditi animali per la raccolta
-del seme (stazioni di inseminazione) e gli animali detenuti per la raccolta del
+e.
 
-100
-101
-102
-103
-
-22
+emana prescrizioni tecniche sui requisiti di polizia epizootica concernenti le
+stazioni di inseminazione e gli animali detenuti per la raccolta del seme,
+nonché sul controllo della raccolta, della conservazione e del trasferimento
+del seme.
 
 RS 814.912
 Nuovo testo giusta il n. I dell’O del 28 mar. 2001 (RU 2001 1337).
-Abrogata dal n. I dell’O del 16 mag. 2007, con effetto dal 1° lug. 2007 (RU 2007 2711).
-Nuovo testo giusta il n. I dell’O del 16 mag. 2007, in vigore dal 1° lug. 2007
-(RU 2007 2711).
 
 Ordinanza sulle epizoozie
 
 916.401
 
-seme, nonché sul controllo della raccolta, della conservazione e del trasferimento del seme.
 2 Il Cantone rilascia l’autorizzazione di effettuare l’inseminazione artificiale a:
 
 a.
@@ -1683,10 +1677,15 @@ designa per ogni stazione di inseminazione un veterinario ufficiale, responsabil
 
 b.
 
-...104
+sottopone all’Ufficio federale i piani per la costruzione o la trasformazione
+di stazioni di inseminazione, corredati di rapporto e di una proposta di
+approvazione;
 
-c.105 rilascia l’autorizzazione di esercizio se la stazione di inseminazione soddisfa
-i requisiti di cui all’articolo 54.
+c.
+
+rilascia l’autorizzazione di esercizio nei casi in cui la stazione di inseminazione corrisponde ai piani approvati e i requisiti di cui all’articolo 54 sono
+soddisfatti.
+
 Art. 52
 
 Raccolta e preparazione del seme
@@ -1718,20 +1717,7 @@ Esecuzione dell’inseminazione artificiale
 
 Possono effettuare inseminazioni artificiali i veterinari e le persone in possesso di
 un’autorizzazione di cui all’articolo 51 capoverso 2.
-
-104
-105
-
-Abrogata dal n. I dell’O del 16 mag. 2007, con effetto dal 1° lug. 2007 (RU 2007 2711).
-Nuovo testo giusta il n. I dell’O del 16 mag. 2007, in vigore dal 1° lug. 2007
-(RU 2007 2711).
-
-23
-
-916.401
 Art. 54
-
-Agricoltura
 
 Requisiti delle stazioni di inseminazione
 
@@ -1739,13 +1725,20 @@ Requisiti delle stazioni di inseminazione
 
 tie trasmissibili non possano propagarsi all’interno della stazione di inseminazione
 né, mediante l’utilizzazione del seme, in altri effettivi. Esse sono poste sotto la direzione tecnica di un veterinario.
-2 Chi dirige una stazione di inseminazione prende in particolare i seguenti provvedimenti:106
+23
 
-a.107 costruisce la stazione di inseminazione e le eventuali stazioni di allevamento, di attesa e di quarantena in un luogo sicuro dal profilo della polizia
+916.401
+
+Agricoltura
+
+2 Chi dirige una stazione di inseminazione prende in particolare i seguenti provvedimenti:102
+
+a.103 costruisce la stazione di inseminazione e le eventuali stazioni di allevamento, di attesa e di quarantena in un luogo sicuro dal profilo della polizia
 epizootica e separato da altre aziende detentrici di animali.
 b.
 
-...108
+prima dell’inizio dei lavori edili, sottopone al veterinario cantonale i piani
+per la costruzione o la trasformazione di stazioni di inseminazione;
 
 c.
 
@@ -1787,20 +1780,19 @@ i detentori di animali in possesso di un’autorizzazione ai sensi dell’artico
 
 c.
 
-i centri adibiti alla conservazione temporanea di seme suino.109
+i centri adibiti alla conservazione temporanea di seme suino.104
 
 2 I documenti sono conservati per 3 anni e, su richiesta, sono esibiti agli organi della
 
 polizia epizootica.
 
-106
+102
 
 Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5647).
-107 Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
+103 Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5647).
-108 Abrogata dal n. I dell’O del 16 mag. 2007, con effetto dal 1° lug. 2007 (RU 2007 2711).
-109 Introdotto dal n. I dell’O del 9 apr. 2003 (RU 2003 956).
+104 Introdotto dal n. I dell’O del 9 apr. 2003 (RU 2003 956).
 
 24
 
@@ -1889,7 +1881,7 @@ provvedimenti necessari per mantenerli sani.
 vedimenti nei propri effettivi, come la sorveglianza e l’analisi degli animali, la
 registrazione, l’identificazione, la vaccinazione, l’uccisione e il carico, e mettere a
 disposizione il materiale necessario, ove disponibile. Per la loro collaborazione non
-hanno diritto ad alcuna indennità.110
+hanno diritto ad alcuna indennità.105
 
 Sezione 2: Obbligo di notifica e primi provvedimenti
 Art. 60
@@ -1906,22 +1898,22 @@ Obbligo di notifica
 veterinario la comparsa di un’epizoozia e ogni sintomo sospetto che ne fa temere la
 comparsa.
 1bis Anche gli animali ad unghia fessa morti devono essere notificati al Servizio
-designato dal Cantone.111
+designato dal Cantone.106
 2 L’obbligo di notifica incombe anche agli ispettori del bestiame, agli assistenti
 
 specializzati ufficiali, ai collaboratori dei servizi sanitari del bestiame e a quelli che
 garantiscono il controllo della produzione primaria, ai tecnici d’inseminazione, agli
-affossatori, al personale dei macelli, come pure ai funzionari di polizia e di dogana.112
+affossatori, al personale dei macelli, come pure ai funzionari di polizia e di dogana.107
 3 In caso di epizoozie delle api o di loro sospetto, la notifica deve essere rivolta
 
 all’ispettore degli apiari.
 
-110
+105
 
 Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5647).
-111 Introdotto dal n. I dell’O dell’8 giu. 1998 (RU 1998 1575).
-112 Nuovo testo giusta il n. 5 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
+106 Introdotto dal n. I dell’O dell’8 giu. 1998 (RU 1998 1575).
+107 Nuovo testo giusta il n. 5 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
 il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
 pubblico, in vigore dal 1° apr. 2007 (RS 916.402).
 
@@ -1954,7 +1946,7 @@ Primi provvedimenti degli organi della polizia epizootica
 
 Il veterinario ufficiale, l’assistente specializzato ufficiale, l’ispettore degli apiari o
 gli organi di vigilanza sulla pesca a cui sono stati notificati la comparsa o il sospetto
-di un’epizoozia:113
+di un’epizoozia:108
 a.
 
 effettuano immediatamente un’analisi clinica e prelevano campioni per
@@ -1987,7 +1979,7 @@ senza indugio sulla situazione, svolge un’analisi epidemiologica e conferma, m
 2 Egli notifica telefonicamente all’Ufficio federale la diagnosi e i casi sospetti di epi-
 
 zoozie altamente contagiose, come pure i casi di epizoozia che minacciano di assumere ampie proporzioni.
-113
+108
 
 Nuovo testo giusta il n. 5 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
 il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
@@ -2013,13 +2005,13 @@ di epizoozia diagnosticati sul territorio del Cantone, sui risultati degli accer
 relativi a casi sospetti e sul numero degli effettivi sotto sequestro, come pure su episodi particolari riguardanti la sanità del bestiame.
 2 Inserisce i risultati delle analisi e dei controlli ordinati nel sistema d’informazione
 
-centrale (art. 65a) e, su richiesta, presenta all’Ufficio federale un rapporto sui provvedimenti ordinati.114
+centrale (art. 65a) e, su richiesta, presenta all’Ufficio federale un rapporto sui provvedimenti ordinati.109
 3 L’Ufficio federale pubblica le notifiche di epizoozie da parte dei Cantoni sul suo
 organo ufficiale d’informazione. Quest’ultimo è inviato gratuitamente alle autorità
 cantonali e distrettuali competenti per la lotta contro le epizoozie, agli organi cantonali competenti per la caccia e la pesca, agli ispettori del bestiame, agli ispettori
-degli apiari, ai veterinari ufficiali e, su richiesta, agli altri veterinari. Gli altri interessati possono abbonarvisi.115
+degli apiari, ai veterinari ufficiali e, su richiesta, agli altri veterinari. Gli altri interessati possono abbonarvisi.110
 
-Art. 65a116
+Art. 65a111
 
 Registrazione elettronica dei rapporti sulle epizoozie
 
@@ -2030,7 +2022,7 @@ sistema d’informazione centrale.
 2 L’Ufficio federale emana prescrizioni tecniche sull’inserimento dei dati nel sistema
 d’informazione centrale e sulla loro valutazione.
 
-Art. 65b117
+Art. 65b112
 
 Allestimento del sistema d’informazione centrale
 
@@ -2038,7 +2030,7 @@ Allestimento del sistema d’informazione centrale
 
 i Cantoni. Dirige il progetto ed è competente in particolare per i seguenti compiti:
 
-114
+109
 
 a.
 
@@ -2048,26 +2040,26 @@ b.
 
 dirige lo sviluppo della banca dati;
 
-Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5217).
-115 Nuovo testo giusta il n. 5 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
-il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
-pubblico, in vigore dal 1° apr. 2007 (RS 916.402).
-116 Introdotto dal n. I dell’O del 15 nov. 2006 (RU 2006 5217). Non ancora in vigore.
-117 Introdotto dal n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5217).
-
-28
-
-Ordinanza sulle epizoozie
-
-916.401
-
 c.
 
 dirige l’utilizzo della banca dati durante la fase pilota, in collaborazione con
 i Cantoni;
 
+Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5217).
+110 Nuovo testo giusta il n. 5 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
+il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
+pubblico, in vigore dal 1° apr. 2007 (RS 916.402).
+111 Introdotto dal n. I dell’O del 15 nov. 2006 (RU 2006 5217). Non ancora in vigore.
+112 Introdotto dal n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5217).
+
+28
+
+Ordinanza sulle epizoozie
+
 d.
+
+916.401
 
 dirige l’introduzione alla banca dati.
 
@@ -2125,18 +2117,20 @@ messi a contatto con gli altri animali dell’effettivo o con gli animali di alt
 3 Soltanto gli organi della polizia epizootica e le persone incaricate della custodia
 hanno accesso agli animali isolati.
 
-29
-
-916.401
 Art. 68
-
-Agricoltura
 
 Quarantena
 
 1 La quarantena ha lo scopo di accertare se gli animali provenienti da luoghi infetti o
 
 sospetti oppure passati per essi sono sani.
+
+29
+
+916.401
+
+Agricoltura
+
 2 Agli animali in quarantena è assegnato uno spazio che non possono abbandonare
 
 senza il permesso speciale del veterinario ufficiale. Occorre vigilare affinché essi
@@ -2146,6 +2140,16 @@ hanno accesso agli animali in quarantena.
 4 La durata della quarantena è stabilita, di regola, secondo il periodo d’incubazione
 
 della presunta epizoozia.
+Art. 68a113
+
+Divieto di trasferimento
+
+1 È disposto il divieto di trasferimento di singoli animali se, per evitare la propaga-
+
+zione dell’epizoozia, è necessario impedire il loro trasferimento in un’altra azienda
+detentrice di animali.
+2 È consentita la cessione di animali per la macellazione diretta.
+
 Art. 69
 
 Sequestro semplice di 1° grado
@@ -2159,7 +2163,7 @@ animali per evitare la propagazione dell’epizoozia.
 3 Gli effettivi sotto sequestro non possono essere modificati nel loro numero, né
 
 cedendo animali ad altri effettivi né introducendovi animali di altri effettivi.
-4 La cessione di animali per la macellazione diretta è permessa. ...118
+4 La cessione di animali per la macellazione diretta è permessa. ...114
 
 Art. 70
 
@@ -2178,34 +2182,35 @@ gli animali sotto sequestro sono rinchiusi nello spazio loro assegnato. È vieta
 b.
 
 la cessione di animali per la macellazione diretta richiede il permesso del
-veterinario cantonale. Quest’ultimo designa il macello. ...119
+veterinario cantonale. Quest’ultimo designa il macello. ...115
 
 3 Lo spostamento delle persone è limitato nel seguente modo:
 
-118
-119
+a.
+
+113
+114
+115
 
 30
 
-a.
-
 l’accesso agli animali sotto sequestro è permesso solo agli organi della polizia epizootica e alle persone incaricate della custodia;
 
-b.
-
-gli abitanti dell’azienda sotto sequestro evitano il contatto con gli animali
-ricettivi. Non possono né accedere alle altre stalle né frequentare mercati del
-bestiame o manifestazioni simili.
-
+Introdotto dal n. I dell’O del 12 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4659).
 Per. abrogato dal n. I dell’O del 15 mar. 1999 (RU 1999 1523).
 Per. abrogato dal n. I dell’O del 15 mar. 1999 (RU 1999 1523).
 
 Ordinanza sulle epizoozie
 
+b.
+
 Art. 71
 
 916.401
 
+gli abitanti dell’azienda sotto sequestro evitano il contatto con gli animali
+ricettivi. Non possono né accedere alle altre stalle né frequentare mercati del
+bestiame o manifestazioni simili.
 Sequestro rinforzato
 
 1 Il sequestro rinforzato è ordinato in caso di epizoozie altamente contagiose se per
@@ -2225,7 +2230,7 @@ gli animali di una specie non ricettiva possono, con il permesso del veterinario
 
 c.
 
-è vietato introdurre animali nell’effettivo120 sotto sequestro.
+è vietato introdurre animali nell’effettivo116 sotto sequestro.
 
 3 Lo spostamento delle persone è limitato nel seguente modo:
 
@@ -2261,7 +2266,18 @@ essere disinfettati sotto la sua sorveglianza.
 5 Per vigilare sull’osservanza dei provvedimenti ordinati dall’autorità può essere
 
 designato personale di sorveglianza (come funzionari di polizia e militari).
+
+116
+
+Nuovo termine giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
+(RU 2005 5647). Di detta modifica è stato tenuto conto in tutto il presente testo.
+
+31
+
+916.401
 Art. 72
+
+Agricoltura
 
 Modificazione e revoca dei provvedimenti di sequestro
 
@@ -2271,17 +2287,6 @@ zione o revoca da parte del veterinario cantonale.
 2 I provvedimenti sono, di principio, revocati dopo un’analisi finale ordinata dal
 
 veterinario cantonale ed eseguita dal veterinario ufficiale.
-
-120
-
-Nuovo termine giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5647). Di detta modifica è stato tenuto conto in tutto il presente testo.
-
-31
-
-916.401
-
-Agricoltura
 
 Sezione 4: Pulizia, disinfezione e disinfestazione
 Art. 73
@@ -2308,7 +2313,7 @@ Competenze
 1 Per le disinfezioni ordinate dalle autorità ufficiali possono essere impiegati soltanto
 
 mezzi che possono essere immessi in commercio conformemente all’ordinanza del
-18 maggio 2005121 sui biocidi.122
+18 maggio 2005117 sui biocidi.118
 2 L’Ufficio federale emana prescrizioni tecniche sulla pulizia, la disinfezione e la
 disinfestazione, come pure sui mezzi da impiegare per la disinfezione nelle singole
 epizoozie.
@@ -2319,19 +2324,16 @@ dalle autorità ufficiali.
 
 devono provvedere alla pulizia e alla disinfezione e mettere a disposizione il proprio
 personale e materiale. Se il personale disponibile non è sufficiente, l’ente pubblico
-competente procura il personale ausiliario necessario.123
-5 In caso di epizoozie altamente contagiose, i Cantoni possono affidare la pulizia e la
+competente procura il personale ausiliario necessario.119
 
-disinfezione a imprese specializzate e far partecipare i detentori alle spese.
-
-121
-122
+117
+118
 
 RS 813.12
 Nuovo testo giusta il n. II 20 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
 ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
 dal 1° ago. 2005 (RU 2005 2695).
-123 Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
+119 Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5647).
 
 32
@@ -2339,6 +2341,10 @@ dal 1° ago. 2005 (RU 2005 2695).
 916.401
 
 Ordinanza sulle epizoozie
+
+5 In caso di epizoozie altamente contagiose, i Cantoni possono affidare la pulizia e la
+
+disinfezione a imprese specializzate e far partecipare i detentori alle spese.
 
 Sezione 5: Indennità per perdite di animali
 Art. 75
@@ -2358,43 +2364,42 @@ a.
 
 cavalli
 
-8000.—
-
-b.124 animali domestici della specie bovina, bufali e bisonti
-
 6000.—
 
-c.125 pecore
+c.121 pecore
 
 1600.–
 
-d.126 capre
+d.122 capre
 
 1200.–
 
-e.127 suini
+e.123 suini
 
 1600.–
 
-ebis.128 selvaggina dell’ordine degli artiodattili tenuta in par-
+ebis.124selvaggina dell’ordine degli artiodattili tenuta in parchi
 
 1500.–
 
-chi
-eter.129 camelidi del nuovo mondo
+eter.125 camelidi del nuovo mondo
+
+8000.–
+
 f.
 
+120
+121
+122
+123
 124
 125
 126
 127
-128
-129
-130
-131
-132
 
-8000.–
+8000.—
+
+b.120 animali domestici della specie bovina, bufali e bisonti
 
 volatili (esclusi i tacchini)
 
@@ -2412,18 +2417,13 @@ conigli
 
 30.—
 
-i.130 colonie di api
+i.126 colonie di api
 
 170.–
 
-k.131 pesci da consumo
+k.127 pesci da consumo
 
 5.–
-per kg
-
-l.132 pesci da ripopolamento
-
-20.–
 per kg
 
 Nuovo testo giusta il n. I dell’O del 28 mar. 2001 (RU 2001 1337).
@@ -2440,13 +2440,19 @@ Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 200
 (RU 2006 5217).
 Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5217).
-Introdotta dal n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5217).
 
 33
 
 916.401
 
 Agricoltura
+
+Fr.
+
+l.128 pesci da ripopolamento
+
+20.–
+per kg
 
 4 Il Dipartimento può aumentare o ridurre le aliquote massime del 20 per cento
 
@@ -2504,15 +2510,20 @@ Diagnostica
 1 Per la diagnostica di epizoozie altamente contagiose è competente l’IVI in qualità
 
 di laboratorio nazionale di riferimento e d’analisi.
-2 Esso è autorizzato a fare eseguire analisi in altri laboratori.
+
+128
 
 34
 
+Introdotta dal n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5217).
+
 Ordinanza sulle epizoozie
 
-Art. 81
-
 916.401
+
+2 Esso è autorizzato a fare eseguire analisi in altri laboratori.
+
+Art. 81
 
 Vaccinazioni
 
@@ -2551,7 +2562,7 @@ sospetti di contaminazione e i casi in cui il sospetto è stato confermato dagli
 
 a.
 
-il sequestro semplice di 2° grado dell’effettivo133;
+il sequestro semplice di 2° grado dell’effettivo129;
 
 b.
 
@@ -2572,7 +2583,7 @@ caso di epizoozia, il veterinario cantonale ordina il sequestro semplice di
 
 2 Egli ordina inoltre i seguenti provvedimenti:
 
-133
+129
 
 a.
 
@@ -2582,10 +2593,6 @@ b.
 
 l’uccisione immediata sul posto di tutti gli animali ricettivi dell’effettivo sotto sorveglianza del veterinario ufficiale;
 
-c.
-
-l’eliminazione di tutti gli animali uccisi o morti sotto sorveglianza del veterinario ufficiale;
-
 Nuovo termine giusta il n. 1 dell’O del 15 mar. 1999, in vigore dal 1° lug. 1999
 (RU 1999 1523). Di detta modificazione è stato tenuto conto in tutto il testo.
 
@@ -2594,6 +2601,10 @@ Nuovo termine giusta il n. 1 dell’O del 15 mar. 1999, in vigore dal 1° lug. 1
 916.401
 
 Agricoltura
+
+c.
+
+l’eliminazione di tutti gli animali uccisi o morti sotto sorveglianza del veterinario ufficiale;
 
 d.
 
@@ -2647,20 +2658,14 @@ della malattia e delle regole di comportamento e con un estratto delle relative
 prescrizioni.
 
 Art. 88
+1 Se
 
 Zone di protezione e di sorveglianza
-
-1 Se
 
 è diagnosticata un’epizoozia altamente contagiosa, il veterinario cantonale
 ordina zone di protezione e di sorveglianza. L’Ufficio federale ne fissa l’estensione
 dopo aver sentito il veterinario cantonale e lo stato maggiore di crisi. In queste zone
 il movimento di animali, merci e persone è limitato allo scopo di impedire la propagazione dell’epizoozia.
-
-2 La zona di protezione comprende di regola un territorio del raggio di 3 km intorno
-
-all’effettivo infetto, la zona di sorveglianza un territorio del raggio di 10 km. Nella
-delimitazione delle zone occorre considerare i confini naturali, le possibilità di con-
 
 36
 
@@ -2668,14 +2673,17 @@ Ordinanza sulle epizoozie
 
 916.401
 
-trollo, le strade principali, i macelli disponibili e le possibili vie di trasmissione
+2 La zona di protezione comprende di regola un territorio del raggio di 3 km intorno
+
+all’effettivo infetto, la zona di sorveglianza un territorio del raggio di 10 km. Nella
+delimitazione delle zone occorre considerare i confini naturali, le possibilità di controllo, le strade principali, i macelli disponibili e le possibili vie di trasmissione
 dell’epizoozia.
 3 L’Ufficio
 
 federale decide se, in caso di comparsa di un’epizoozia su animali
 importati che si trovano in quarantena, su animali tenuti a scopo non agricolo oppure
 su animali selvatici, è possibile rinunciare alla delimitazione di zone di protezione e
-di sorveglianza.134
+di sorveglianza.130
 
 Art. 89
 
@@ -2731,10 +2739,7 @@ nella zona di protezione deve essere autorizzato dal veterinario ufficiale.
 5 Il detentore di animali notifica al veterinario ufficiale se sono morti o sono stati
 
 uccisi animali nel suo effettivo. Il veterinario ufficiale decide se le carcasse devono
-essere analizzate. Nel caso in cui essi debbano essere eliminati o analizzati fuori
-dalla zona di protezione, ordina i provvedimenti di sicurezza.
-
-134
+130
 
 Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5647).
@@ -2742,9 +2747,12 @@ Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 200
 37
 
 916.401
-Art. 91
 
 Agricoltura
+
+essere analizzate. Nel caso in cui essi debbano essere eliminati o analizzati fuori
+dalla zona di protezione, ordina i provvedimenti di sicurezza.
+Art. 91
 
 Movimento di persone nella zona di protezione
 
@@ -2753,7 +2761,7 @@ Movimento di persone nella zona di protezione
 solo agli organi della polizia epizootica e ai veterinari per le attività terapeutiche,
 come pure al personale incaricato della custodia. È in particolare vietato l’accesso a
 persone estranee per effettuare l’inseminazione artificiale, la cura degli unghioni e il
-commercio di bestiame.135
+commercio di bestiame.131
 2 Se la zona di protezione è mantenuta per più di 21 giorni, il veterinario cantonale
 
 può concedere agevolazioni per la pratica dell’inseminazione artificiale.
@@ -2787,7 +2795,7 @@ rinario ufficiale ha analizzato tutti gli animali delle specie ricettive dell’
 
 specie ricettive, come pure la transumanza di mandre sono vietati. L’Ufficio federale
 può estendere il divieto a regioni più grandi o a tutto il territorio nazionale.
-5 e 6 ...136
+5 e 6 ...132
 
 Art. 93
 
@@ -2796,23 +2804,24 @@ Macellazione
 1 Per la macellazione di animali provenienti dalla zona di protezione e di sorve-
 
 glianza valgono le seguenti disposizioni:
-a.
 
-135
-
-il veterinario ufficiale informa il veterinario ufficiale del macello dell’imminente fornitura di animali provenienti dalla zona di protezione;
+131
 
 Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5217).
-136 Abrogati dal n. I dell’O del 15 mar. 1999 (RU 1999 1523).
+132 Abrogati dal n. I dell’O del 15 mar. 1999 (RU 1999 1523).
 
 38
 
 Ordinanza sulle epizoozie
 
-b.
-
 916.401
+
+a.
+
+il veterinario ufficiale informa il controllore delle carni del macello dell’imminente fornitura di animali provenienti dalla zona di protezione;
+
+b.
 
 il veterinario ufficiale esamina con particolare attenzione l’eventuale presenza di sintomi dell’epizoozia al momento della visita degli animali prima della macellazione e dell’ispezione delle carni.
 
@@ -2850,7 +2859,7 @@ Disciplinamento di casi particolari
 Su proposta del veterinario cantonale e nella misura in cui la situazione epizoologica
 lo consenta, l’Ufficio federale può autorizzare:
 
-137
+133
 
 a.
 
@@ -2864,7 +2873,7 @@ l’estivazione e lo svernamento nelle zone di protezione e di sorveglianza
 
 c.
 
-...137
+...133
 
 d.
 
@@ -2914,7 +2923,7 @@ Il verbale di stima è trasmesso entro 10 giorni all’Ufficio federale con tutt
 giustificative.
 3 L’Ufficio federale decide in merito alla stima e fissa l’importo dell’indennità. La
 
-decisione è comunicata direttamente al proprietario degli animali e può essere impugnata presso la commissione di ricorso DFE138.
+decisione è comunicata direttamente al proprietario degli animali ...134.
 4 L’Ufficio federale chiede la restituzione delle indennità indebitamente versate. Se
 
 in tal modo dovessero verificarsi casi di rigore eccessivo, esso può rinunciare completamente o in parte alla restituzione.
@@ -2935,11 +2944,12 @@ Provvedimenti di sequestro
 
 degli effettivi sospetti, sospetti di contaminazione o infetti.
 
-138
+134
 
 40
 
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
+Abrogato dal n. IV 74 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
 Ordinanza sulle epizoozie
 
@@ -2972,7 +2982,7 @@ a.
 
 b.
 
-è trasportato direttamente al centro di raccolta dove è pastorizzato, conformemente all’articolo 40 dell’ordinanza del 1° marzo 1995139 sulle derrate
+è trasportato direttamente al centro di raccolta dove è pastorizzato, conformemente all’articolo 40 dell’ordinanza del 1° marzo 1995135 sulle derrate
 alimentari, prima di essere trasformato o consegnato.
 
 2 Il veterinario cantonale provvede affinché:
@@ -2987,7 +2997,7 @@ b.
 
 i latticini prodotti con latte presumibilmente infetto vengano eliminati come
 sottoprodotti di origine animale della categoria 2 ai sensi dell’articolo 5
-OESPA140 141 o siano utilizzati in modo tale da impedire una propagazione
+OESPA136 137 o siano utilizzati in modo tale da impedire una propagazione
 dell’epizoozia;
 
 c.
@@ -2996,14 +3006,14 @@ la carne prodotta da animali ad unghia fessa di un effettivo infetto, macellata
 tra il momento della presunta propagazione dell’epizoozia nell’effettivo e il
 momento in cui sono stati ordinati i provvedimenti di sequestro, sia nel limite del possibile individuata ed eliminata come sottoprodotto di origine animale della categoria 2 ai sensi dell’articolo 5 OESPA.
 
-139
+135
 
 [RU 1995 1491, 1996 1211, 1997 292 1145 1198 art. 24, 1998 108, 1999 303 n. I 8 1848,
 2002 573, 2003 4793 n. I 4 4915 n. II, 2004 457 3035 3065 n. II 1 3533, 2005 1057 1063
 2695 n. II 15. RU 2005 5451 all. 2 n. I 1]. Vedi ora l’O del 23 nov. 2005 sulle derrate
 alimentari e gli oggetti d’uso (RS 817.02).
-140 RS 916.441.22
-141 Nuova espressione giusta il n. I dell’O del 23 giu. 2004 (RU 2004 3065). Di detta
+136 RS 916.441.22
+137 Nuova espressione giusta il n. I dell’O del 23 giu. 2004 (RU 2004 3065). Di detta
 modificazione è stato tenuto conto in tutto il presente testo.
 
 41
@@ -3058,13 +3068,13 @@ Provvedimenti concernenti la carne
 
 infetti, macellati tra il momento della presunta propagazione dell’epizoozia nell’effettivo e il momento in cui sono stati ordinati i provvedimenti di sequestro, sia nella
 misura del possibile individuata ed eliminata come sottoprodotto di origine animale
-della categoria 2 ai sensi dell’articolo 5 OESPA142.
+della categoria 2 ai sensi dell’articolo 5 OESPA138.
 2 La carne di suini può essere trasferita fuori dalle zone di protezione e di sorve-
 
 glianza solo con l’autorizzazione del veterinario cantonale; l’Ufficio federale emana
 prescrizioni tecniche sull’identificazione e il trattamento di questa carne.
 
-142
+138
 
 42
 
@@ -3116,7 +3126,7 @@ Caso di epizoozia
 la macellazione immediata degli animali della specie bovina clinicamente sani.
 2 La testa e i visceri degli animali macellati devono essere eliminati come sottopro-
 
-dotti di origine animale della categoria 2 ai sensi dell’articolo 5 OESPA143.
+dotti di origine animale della categoria 2 ai sensi dell’articolo 5 OESPA139.
 Art. 110
 
 Revoca dei provvedimenti di sequestro
@@ -3131,7 +3141,7 @@ superiore ai dodici mesi abbia dato un risultato negativo. L’effettivo deve es
 sottoposto a un esame complementare dopo tre mesi. L’animale sospetto di contaminazione deve essere isolato fino a quando l’esame complementare ha dato un
 risultato negativo (art. 67).
 
-143
+139
 
 RS 916.441.22
 
@@ -3151,181 +3161,6 @@ Accertamenti epidemiologici
 In caso di diagnosi di pleuropolmonite contagiosa dei bovini, l’Ufficio federale
 ordina il prelievo e l’analisi di un numero rappresentativo di campioni per valutare la
 situazione epizoologica a livello svizzero.
-
-Sezione 4a:144
-Febbre catarrale ovina (Blue tongue o «malattia della lingua blu»)
-Art. 111a
-
-In generale
-
-1 Sono considerati ricettivi alla febbre catarrale ovina tutti i ruminanti tenuti in
-
-cattività.
-2 È diagnosticata la febbre catarrale ovina quando:
-
-a.
-
-l’analisi sierologica in un effettivo di ruminanti ha dato esito positivo in più
-di un animale; oppure
-
-b.
-
-è stato messo in evidenza il virus della Blue tongue.
-
-3 Il periodo di incubazione è di 21 giorni.
-
-Art. 111b
-
-Sorveglianza
-
-1 Dopo aver consultato i Cantoni, l’Ufficio federale stabilisce un programma per la
-
-sorveglianza degli effettivi di bovini, ovini e caprini.
-2 Esso effettua un programma di sorveglianza delle specie di zanzare vettrici del
-
-virus della Blue tongue.
-Art. 111c
-
-Caso di sospetto
-
-1 In deroga all’articolo 84 capoverso 2 lettera a il veterinario cantonale ordina il
-
-sequestro semplice di 1° grado dell’effettivo sospetto.
-2 Egli ordina inoltre:
-
-144
-
-44
-
-a.
-
-la stabulazione al riparo dalle zanzare di tutti i ruminanti dell’effettivo o
-provvedimenti di lotta contro tali insetti sugli animali;
-
-b.
-
-provvedimenti atti a ridurre la popolazione di zanzare nelle immediate vicinanze degli animali.
-
-Introdotta dal n. I dell’O del 16 mag. 2007, in vigore dal 1° lug. 2007 (RU 2007 2711).
-
-Ordinanza sulle epizoozie
-
-916.401
-
-3 Il sequestro è revocato non appena il sospetto è confutato. Il sospetto è considerato
-
-confutato quando l’analisi sierologia di tutti i ruminanti dell’effettivo o la messa in
-evidenza del virus negli animali sieropositivi hanno dato esito negativo.
-4 L’Ufficio federale emana prescrizioni tecniche sulla lotta contro le zanzare e sulla
-
-riduzione della loro popolazione.
-Art. 111d
-
-Caso di epizoozia
-
-1 In deroga all’articolo 85 capoversi 1 e 2 lettera b, il veterinario cantonale ordina il
-
-sequestro semplice di 1° grado dell’effettivo infetto.
-2 Egli ordina inoltre:
-
-a.
-
-l’eliminazione degli animali infetti;
-
-b.
-
-la stabulazione al riparo dalle zanzare di tutti i ruminanti dell’effettivo o
-provvedimenti di lotta contro tali insetti sugli animali;
-
-c.
-
-provvedimenti atti a ridurre la popolazione di zanzare nelle immediate vicinanze degli animali.
-
-3 In alcuni territori è possibile rinunciare, d’intesa con l’Ufficio federale, all’eli-
-
-minazione degli animali infetti.
-Art. 111e
-
-Zone di protezione e di sorveglianza
-
-1 La zona di protezione comprende di regola un territorio del raggio di 20 km intorno
-
-all’effettivo infetto, la zona di sorveglianza un territorio del raggio di 100 km.
-2 I territori in cui non sono state rilevate le specie di zanzare vettrici del virus della
-
-Blue tongue non devono essere inclusi nelle zone di protezione o di sorveglianza.
-Art. 111f
-
-Provvedimenti nelle zone di protezione e di sorveglianza
-
-1 Nelle zone di protezione e di sorveglianza, d’intesa con l’Ufficio federale, il vete-
-
-rinario cantonale dispone:
-a.
-
-l’esame, commisurato al rischio, di un campione degli effettivi in cui si
-trovano ruminanti;
-
-b.
-
-la sorveglianza delle specie di zanzare vettrici del virus della Blue tongue;
-
-c.
-
-l’adozione di provvedimenti atti a ridurre la popolazione di zanzare nelle
-immediate vicinanze degli animali.
-
-2 Nella zona di protezione i ruminanti devono essere stabulati al riparo dalle
-
-zanzare
-nelle ore del giorno in cui le zanzare vettrici del virus sono attive oppure vanno
-adottati provvedimenti di lotta contro tali insetti sugli animali.
-
-3 Possono essere trasferiti fuori dalla zona di protezione o di sorveglianza solo con
-
-l’autorizzazione del veterinario cantonale:
-a.
-
-i ruminanti, se viene dimostrato che al momento del trasferimento non sono
-infetti;
-
-45
-
-916.401
-b.
-
-Agricoltura
-
-il seme, gli ovuli e gli embrioni, se viene dimostrato che al momento del prelievo gli animali non erano infetti.
-
-4 Gli articoli 89 capoverso 1 lettera c, 90 capoversi 2 e 4, 91 e 92 non sono applica-
-
-bili.
-5 L’Ufficio federale emana prescrizioni tecniche sul controllo del movimento di
-
-animali vivi, seme, ovuli ed embrioni.
-Art. 111g
-
-Revoca dei provvedimenti di sequestro
-
-1 In un effettivo infetto viene revocato il sequestro se:
-
-a.
-
-gli animali infetti sono stati eliminati e l’analisi sierologica di tutti i ruminanti al termine del periodo di incubazione ha dato esito negativo; oppure
-
-b.
-
-l’analisi di tutti i ruminanti sieronegativi effettuata dopo 60 giorni non ha
-rilevato una sieroconversione.
-
-2 I provvedimenti presi nella zona di protezione sono revocati quando nella zona non
-
-vi sono più effettivi sotto sequestro.
-3 La
-
-zona di sorveglianza è mantenuta in vigore almeno sino al 1° dicembre
-dell’anno in corso.
 
 Sezione 5: Peste equina
 Art. 112
@@ -3350,8 +3185,6 @@ Caso di sospetto
 1° grado dell’effettivo sospetto.
 2 Egli ordina inoltre:
 
-46
-
 a.
 
 visite di controllo regolari degli effettivi sospetti da parte del veterinario
@@ -3362,11 +3195,7 @@ b.
 provvedimenti di lotta contro le zanzare nelle stalle e nelle loro immediate
 vicinanze.
 
-Ordinanza sulle epizoozie
-
 Art. 114
-
-916.401
 
 Caso di epizoozia
 
@@ -3390,6 +3219,11 @@ Zona di sorveglianza
 
 La zona di sorveglianza è mantenuta in vigore almeno sino al 1° dicembre dell’anno
 in corso.
+44
+
+Ordinanza sulle epizoozie
+
+916.401
 
 Sezione 6: Peste suina africana e classica
 Art. 116
@@ -3401,7 +3235,7 @@ In generale
 specie suina, compresi i cinghiali.
 2 Il periodo d’incubazione è di 40 giorni per la peste suina africana e di 21 giorni per
 
-la peste suina classica.145
+la peste suina classica.140
 3 Gli articoli 117 a 120 non si applicano ai cinghiali in libertà.
 
 Art. 117
@@ -3421,20 +3255,7 @@ presto il giorno successivo a quello in cui sono state effettuate la pulizia e l
 
 infetti, macellati tra il momento della presunta propagazione dell’epizoozia nell’effettivo e il momento in cui sono stati ordinati i provvedimenti di sequestro, sia nella
 misura del possibile individuata ed eliminata come sottoprodotto di origine animale
-della categoria 2 ai sensi dell’articolo 5 OESPA146.
-
-145
-
-Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5217).
-146 RS 916.441.22
-
-47
-
-916.401
-
-Agricoltura
-
+della categoria 2 ai sensi dell’articolo 5 OESPA141.
 5 La carne dei suini può essere portata fuori dalle zone di sorveglianza e di prote-
 
 zione solo con l’autorizzazione del veterinario cantonale; l’Ufficio federale emana
@@ -3454,6 +3275,19 @@ abbia dato un risultato negativo.
 3 In deroga all’articolo 92 capoverso 3, i suini possono essere trasferiti in un altro
 
 effettivo o al macello solo sette giorni dopo che è stata ordinata la zona di sorveglianza.
+
+140
+
+Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5217).
+141 RS 916.441.22
+
+45
+
+916.401
+
+Agricoltura
+
 4 Prima di abbandonare l’effettivo, i suini devono essere contrassegnati in modo
 
 chiaro.
@@ -3497,13 +3331,6 @@ Peste suina dei cinghiali in libertà
 1 In caso di sospetto di peste suina di cinghiali in libertà, il veterinario cantonale
 
 prende i seguenti provvedimenti:
-
-48
-
-Ordinanza sulle epizoozie
-
-916.401
-
 a.
 
 informazione immediata del servizio cantonale della caccia e degli ambienti
@@ -3521,22 +3348,28 @@ informazione dei detentori di suini sui provvedimenti precauzionali da prendere 
 
 a.
 
+46
+
 l’Ufficio federale ordina le analisi necessarie per determinare la diffusione
 dell’epizoozia;
 
-b.147 l’Ufficio federale elabora, in collaborazione con l’Ufficio federale
-dell’ambiente148, il veterinario cantonale, le autorità cantonali in materia di
+Ordinanza sulle epizoozie
+
+916.401
+
+b.142 l’Ufficio federale elabora, in collaborazione con l’Ufficio federale
+dell’ambiente143, il veterinario cantonale, le autorità cantonali in materia di
 caccia e altri specialisti, provvedimenti per eradicare l’epizoozia;
-c.149 il veterinario cantonale ordina provvedimenti atti a evitare contatti tra suini
+c.144 il veterinario cantonale ordina provvedimenti atti a evitare contatti tra suini
 domestici e cinghiali; e
-d.150 il veterinario cantonale può, dopo aver consultato le autorità cantonali in
+d.145 il veterinario cantonale può, dopo aver consultato le autorità cantonali in
 materia di caccia, limitare o vietare la caccia alla selvaggina di qualsiasi specie.
 3 D’intesa con l’Ufficio federale dell’ambiente, l’Ufficio federale emana direttive
 
 tecniche sui provvedimenti da adottare per lottare contro la peste suina dei cinghiali
-in libertà.151
+in libertà.146
 
-Sezione 7:152 Malattie virali dei volatili
+Sezione 7:147 Malattie virali dei volatili
 A. Peste aviaria (influenza aviaria)
 Art. 122
 
@@ -3546,13 +3379,6 @@ In generale
 
 Sono considerati ricettivi tutti i volatili, in particolare i volatili da cortile.
 2 È considerata ad alta patogenicità se è causata da:
-
-147
-148
-149
-150
-151
-152
 
 a.
 
@@ -3565,6 +3391,21 @@ b.
 altri virus influenzali A con un indice di patogenicità intravenosa superiore a
 1,2 nei pulcini di sei settimane.
 
+3 È considerata a bassa patogenicità se è causata da virus influenzali A di sottotipo
+
+H5 o H7 che non rientrano nella definizione di cui al capoverso 2 lettera a.
+4 Il periodo di incubazione è di 21 giorni.
+5 L’Ufficio federale emana direttive tecniche concernenti le misure contro la peste
+
+aviaria ad alta patogenicità.
+
+142
+143
+144
+145
+146
+147
+
 Nuovo testo giusta il n. I dell’O del 9 apr. 2003 (RU 2003 956).
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta mod. è
 stato tenuto conto in tutto il presente testo.Nuovo testo giusta il n. I dell’O del 9 apr. 2003 (RU 2003 956).
@@ -3573,20 +3414,12 @@ Introdotto dal n. I dell’O del 9 apr. 2003 (RU 2003 956).
 Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5217).
 
-49
+47
 
 916.401
+Art. 122a
 
 Agricoltura
-
-3 È considerata a bassa patogenicità se è causata da virus influenzali A di sottotipo
-
-H5 o H7 che non rientrano nella definizione di cui al capoverso 2 lettera a.
-4 Il periodo di incubazione è di 21 giorni.
-5 L’Ufficio federale emana direttive tecniche concernenti le misure contro la peste
-
-aviaria ad alta patogenicità.
-Art. 122a
 
 Peste aviaria ad alta patogenicità nei volatili da cortile e in altri
 volatili in cattività: provvedimenti nell’effettivo
@@ -3648,18 +3481,18 @@ le uova da cova siano sottoposte a disinfezione.
 4 Ordina la quarantena, conformemente all’articolo 68, per le aziende detentrici di
 
 animali in cui sono stati introdotti uova da cova o animali secondo il capoverso 2.
-
-50
-
-Ordinanza sulle epizoozie
-
-916.401
-
 5 Altri volatili in cattività tenuti nell’economia domestica per compagnia e che non
 
 hanno contatti con i volatili di altri effettivi (uccelli da compagnia) possono essere
 trasferiti in un altro luogo dal detentore, purché non si tratti di oltre cinque esemplari.
+
+48
+
+Ordinanza sulle epizoozie
+
 Art. 122c
+
+916.401
 
 Peste aviaria ad alta patogenicità nei volatili da cortile e in altri
 volatili in cattività: movimento di merci nelle zone di protezione
@@ -3686,7 +3519,7 @@ volatili in cattività: ulteriori provvedimenti
 a.
 
 i prodotti provenienti da effettivi infetti, come la carne di volatili, le uova da
-consumo, le uova da cova e i pulcini, ottenuti nel periodo tra la presunta propagazione dell’epizoozia e il momento in cui sono stati ordinati i provvedimenti di sequestro, siano individuati ed eliminati come sottoprodotti di origine animale della categoria 2 di cui all’articolo 5 OESA153 e le aziende di
+consumo, le uova da cova e i pulcini, ottenuti nel periodo tra la presunta propagazione dell’epizoozia e il momento in cui sono stati ordinati i provvedimenti di sequestro, siano individuati ed eliminati come sottoprodotti di origine animale della categoria 2 di cui all’articolo 5 OESA148 e le aziende di
 destinazione siano pulite e disinfettate;
 
 b.
@@ -3706,17 +3539,7 @@ le persone esposte al contagio siano protette da tale rischio.
 una regione a rischio elevato confinante con una zona di sorveglianza (zona di
 restrizione) ed estendere a essa le misure previste per le zone di protezione e di
 sorveglianza. L’estensione della zona di restrizione viene fissata dall’Ufficio federale dopo aver sentito il veterinario cantonale.
-
-153
-
-RS 916.441.22
-
-51
-
-916.401
 Art. 122e
-
-Agricoltura
 
 Peste aviaria a bassa patogenicità nei volatili da cortile e in altri
 volatili in cattività
@@ -3724,6 +3547,17 @@ volatili in cattività
 1 Il veterinario cantonale ordina il sequestro semplice di 2° grado dell’effettivo
 
 infetto.
+
+148
+
+RS 916.441.22
+
+49
+
+916.401
+
+Agricoltura
+
 2 Le
 
 uova provenienti da effettivi infetti devono essere eliminate. Il veterinario
@@ -3782,19 +3616,20 @@ Campo d’applicazione e diagnosi
 e le loro uova da cova.
 2 Il periodo di incubazione è di 21 giorni.
 
-52
-
-Ordinanza sulle epizoozie
-
 Art. 123a
-
-916.401
 
 Provvedimenti in caso di sospetto e in caso di epizoozia
 
 1 Il veterinario cantonale vieta la fornitura di uova e lo spandimento del letame
 
 proveniente da effettivi sospetti o infetti.
+
+50
+
+Ordinanza sulle epizoozie
+
+916.401
+
 2 Il letame non può essere trasportato fuori dalla zona di protezione o di sorveglian-
 
 za. Per lo spandimento del letame nella zona di protezione è necessaria un’autorizzazione del veterinario ufficiale.
@@ -3803,7 +3638,7 @@ za. Per lo spandimento del letame nella zona di protezione è necessaria un’au
 infetti, come la carne di volatili, le uova da consumo, le uova da cova e i pulcini,
 ottenuti nel periodo tra la presunta propagazione dell’epizoozia e il momento in cui
 sono stati ordinati i provvedimenti di sequestro, siano individuati ed eliminati come
-sottoprodotti di origine animale della categoria 2 di cui all’articolo 5 OESA154.
+sottoprodotti di origine animale della categoria 2 di cui all’articolo 5 OESA149.
 Art. 123b
 
 Movimento di animali nelle zone di protezione e di sorveglianza
@@ -3852,11 +3687,12 @@ piccioni; esso può renderla obbligatoria per la partecipazione a esposizioni, c
 e manifestazioni analoghe.
 Art. 124 e 125
 Abrogati
-154
+
+149
 
 RS 916.441.22
 
-53
+51
 
 916.401
 
@@ -3890,7 +3726,7 @@ la febbre della Valle del Rift;
 
 f.
 
-...155
+la febbre catarrale ovina (Bluetongue);
 
 g.
 
@@ -3915,20 +3751,19 @@ Art. 129
 
 Accertamento delle cause d’aborto
 
-1 Il detentore notifica al veterinario ufficiale156 ogni aborto di animali della specie
+1 Il detentore notifica al veterinario ufficiale150 ogni aborto di animali della specie
 
 bovina, che sono stati gravidi per tre o più mesi, come pure ogni aborto di animali
 della specie ovina, caprina e suina.
 2 Il veterinario ufficiale deve procedere a un’analisi qualora l’aborto sia avvenuto in
 
 una stalla di commercianti o durante l’estivazione e qualora in un effettivo di animali a unghia fessa abbia abortito più di un animale nell’arco di quattro mesi.
+3 L’analisi comprende:
 
-155
-156
+150
 
-54
+52
 
-Abrogata dal n. I dell’O del 16 mag. 2007, con effetto dal 1° lug. 2007 (RU 2007 2711).
 Nuova espr. giusta il n. 5 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
 il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
 pubblico, in vigore dal 1° apr. 2007 (RS 916.402). Di detta modifica é stato tenuto conto
@@ -3936,17 +3771,15 @@ in tutto il presente testo.
 
 Ordinanza sulle epizoozie
 
-916.401
-
-3 L’analisi comprende:
-
 a.
+
+916.401
 
 per i bovini: Brucella abortus, Coxiella burnetii e IBR-IPV (analisi sierologica);
 
-b.157 per gli ovini e i caprini: Brucella melitensis, Coxiella burnetii nonché
+b.151 per gli ovini e i caprini: Brucella melitensis, Coxiella burnetii nonché
 Chlamydophila;
-c.158 per i suini: Brucella suis e la sindrome riproduttiva e respiratoria dei suini.
+c.152 per i suini: Brucella suis e la sindrome riproduttiva e respiratoria dei suini.
 4 Il veterinario ufficiale predispone l’analisi delle placente e dei feti abortiti. Se si
 
 tratta di bovini, occorre trasmettere al laboratorio anche i campioni di sangue.
@@ -3965,17 +3798,17 @@ a.
 
 a quali intervalli di tempo debbano essere effettuate le campionature;
 
-b.159 la necessaria dimensione dei campioni;
+b.153 la necessaria dimensione dei campioni;
 c.
 
 i metodi di analisi e il materiale da prelevare per la campionatura;
 
-d.160 i laboratori nei quali sono esaminati i campioni.
+d.154 i laboratori nei quali sono esaminati i campioni.
 4 L’Ufficio federale ordina, previa consultazione dei veterinari cantonali, ulteriori
 
 analisi qualora la campionatura abbia rivelato la presenza di uno o più effettivi
 infetti.
-Art. 131161
+Art. 131155
 
 Indennità
 
@@ -3987,17 +3820,17 @@ nizzate per tutte le epizoozie elencate nel presente capitolo.
 non provengono da effettivi liberi da tale epizoozia vengono tuttavia indennizzati
 soltanto secondo l’articolo 32 capoverso 1 lettera d della legge.
 
-157
-158
+151
+152
 
 Nuovo testo giusta il n. I dell’O del 23 giu. 2004 (RU 2004 3065).
 Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5217).
-159 Nuovo testo giusta il n. I dell’O del 23 giu. 2004 (RU 2004 3065).
-160 Nuovo testo giusta il n. I dell’O del 23 giu. 2004 (RU 2004 3065).
-161 Nuovo testo giusta il n. I dell’O del 28 mar. 2001 (RU 2001 1337).
+153 Nuovo testo giusta il n. I dell’O del 23 giu. 2004 (RU 2004 3065).
+154 Nuovo testo giusta il n. I dell’O del 23 giu. 2004 (RU 2004 3065).
+155 Nuovo testo giusta il n. I dell’O del 28 mar. 2001 (RU 2001 1337).
 
-55
+53
 
 916.401
 
@@ -4033,7 +3866,7 @@ b.
 
 l’uccisione, senza spargimento di sangue, degli animali ammalati;
 
-c.162 l’eliminazione degli animali uccisi o periti;
+c.156 l’eliminazione degli animali uccisi o periti;
 d.
 
 la misurazione, due volte al giorno, della temperatura degli animali minacciati;
@@ -4059,9 +3892,9 @@ di Aujeszky dei suini.
 
 cantonale ordina un’indagine epidemiologica negli effettivi di suini minacciati.
 
-162
+156
 
-56
+54
 
 Nuovo testo giusta il n. I dell’O del 28 mar. 2001 (RU 2001 1337).
 
@@ -4139,7 +3972,7 @@ b.
 l’analisi sierologica di tutti gli animali da allevamento e di un numero rappresentativo di animali da ingrasso, effettuata due volte a 21 giorni di distanza, è risultata negativa; il primo campione può essere prelevato al più presto
 21 giorni dopo l’eliminazione dell’ultimo animale infetto.
 
-57
+55
 
 916.401
 Art. 141
@@ -4159,7 +3992,7 @@ Diagnosi
 1 L’Ufficio federale designa un centro nazionale per la diagnosi della rabbia.
 2 Il periodo d’incubazione è di 100 giorni.
 
-Art. 142a163
+Art. 142a157
 
 Riconoscimento ufficiale
 
@@ -4191,9 +4024,9 @@ Caso di sospetto
 animali che presentano sintomi di rabbia.
 2 Il veterinario cantonale stabilisce se:
 
-163
+157
 
-58
+56
 
 a.
 
@@ -4285,7 +4118,7 @@ c.
 chi trova volpi o tassi morti, deve annunciarlo al più vicino posto di polizia
 oppure alla polizia della caccia;
 
-59
+57
 
 916.401
 
@@ -4306,7 +4139,7 @@ del cane;
 f.
 
 gli animali uccisi, la selvaggina morta e le teste recise devono essere eliminati come sottoprodotti di origine animale della categoria 2 ai sensi
-dell’articolo 5 OESPA164, qualora non risulti necessario un esame delle teste
+dell’articolo 5 OESPA158, qualora non risulti necessario un esame delle teste
 o delle carcasse;
 
 g.
@@ -4346,9 +4179,9 @@ in materia.
 
 competenze previste dalla legislazione sulla caccia.
 
-164
+158
 
-60
+58
 
 RS 916.441.22
 
@@ -4364,7 +4197,7 @@ Vaccinazioni
 
 certificato di vaccinazione. Con riferimento ai cani, il numero del microchip o del
 tatuaggio deve essere registrato nel certificato di vaccinazione. L’Ufficio federale
-emana prescrizioni tecniche concernenti lo svolgimento delle vaccinazioni.165
+emana prescrizioni tecniche concernenti lo svolgimento delle vaccinazioni.159
 2 Per gli animali selvatici sono applicabili le seguenti disposizioni:
 
 a.
@@ -4420,11 +4253,11 @@ b.
 
 2 Il periodo d’incubazione è di 180 giorni.
 
-165
+159
 
 Nuovo testo giusta il n. I dell’O del 23 giu. 2004 (RU 2004 3065).
 
-61
+59
 
 916.401
 Art. 152
@@ -4475,9 +4308,9 @@ Caso di epizoozia
 
 semplice di 1° grado dell’effettivo infetto. Ordina inoltre che:
 
-166
+160
 
-62
+60
 
 a.
 
@@ -4492,7 +4325,7 @@ delle acque;
 c.
 
 tutti i feti abortiti e le placente siano eliminati come sottoprodotti di origine
-animale della categoria 2 ai sensi dell’articolo 5 OESPA166;
+animale della categoria 2 ai sensi dell’articolo 5 OESPA160;
 
 d.
 
@@ -4578,7 +4411,7 @@ In caso di sospetto o di infezione, all’effettivo interessato è tolto il rico
 ufficiale fino alla revoca del sequestro.
 2 Il veterinario cantonale può estendere la sorveglianza a effettivi con cervi.
 
-63
+61
 
 916.401
 Art. 161
@@ -4618,12 +4451,12 @@ Caso di epizoozia
 1 In caso di diagnosi di tubercolosi il veterinario cantonale ordina il sequestro sem-
 
 plice di 1° grado dell’effettivo interessato. Ordina inoltre che:
-a. 167gli animali infetti o sospetti siano isolati immediatamente;
-abis.168entro dieci giorni siano macellati gli animali sospetti e uccisi gli animali
+a. 161gli animali infetti o sospetti siano isolati immediatamente;
+abis.162entro dieci giorni siano macellati gli animali sospetti e uccisi gli animali
 infetti;
 b.
 
-il latte degli animali infetti o sospetti sia eliminato come sottoprodotto di origine animale della categoria 2 ai sensi dell’articolo 5 OESPA169 oppure bollito ed impiegato come alimento per animali nell’effettivo interessato;
+il latte degli animali infetti o sospetti sia eliminato come sottoprodotto di origine animale della categoria 2 ai sensi dell’articolo 5 OESPA163 oppure bollito ed impiegato come alimento per animali nell’effettivo interessato;
 
 c.
 
@@ -4641,14 +4474,14 @@ Macellazione
 1 La macellazione degli animali infetti o sospetti dev’essere effettuata sotto sorve-
 
 glianza veterinaria.
-167
+161
 
 Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5217).
-168 Introdotta dal n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5217).
-169 RS 916.441.22
+162 Introdotta dal n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5217).
+163 RS 916.441.22
 
-64
+62
 
 Ordinanza sulle epizoozie
 
@@ -4683,7 +4516,7 @@ Riconoscimento ufficiale e sorveglianza
 
 di sospetto o di infezione, all’effettivo interessato è tolto il riconoscimento fino alla
 revoca del sequestro.
-2 ...170
+2 ...164
 
 Art. 168
 
@@ -4700,7 +4533,7 @@ possibile un’analisi istologica.
 sospetto, fino all’invalidazione del sospetto.
 3 Il sospetto è invalidato quando:
 
-170
+164
 
 a.
 
@@ -4717,7 +4550,7 @@ dell’effettivo di provenienza di età superiore ai 24 mesi risulta negativa.
 
 Abrogato dal n. I dell’O del 28 mar. 2001 (RU 2001 1337).
 
-65
+63
 
 916.401
 
@@ -4767,7 +4600,7 @@ sono stati allontanati; e
 b.
 
 due analisi sierologiche di tutti gli altri animali, effettuate a distanza di
-almeno 90 giorni, risultano negative.171
+almeno 90 giorni, risultano negative.165
 
 3 Il
 
@@ -4794,9 +4627,9 @@ tipo I.
 
 2 Il periodo d’incubazione è di 30 giorni.
 
-171
+165
 
-66
+64
 
 Nuovo testo giusta il n. I dell’O del 28 mar. 2001 (RU 2001 1337).
 
@@ -4814,7 +4647,7 @@ caso di sospetto o di infezione, all’effettivo interessato è tolto il riconos
 2I
 
 tori da allevamento d’età superiore ai 24 mesi sono controllati mediante
-un’analisi sierologica annuale del sangue.172
+un’analisi sierologica annuale del sangue.166
 
 Art. 172
 
@@ -4867,17 +4700,254 @@ per l’inseminazione artificiale. L’Ufficio federale può autorizzare, con l�
 veterinari cantonali, l’impiego del seme prelevato prima del presunto momento del
 contagio.
 
-172
+166
 
 Nuovo testo giusta il n. I dell’O del 28 mar. 2001 (RU 2001 1337).
 
+65
+
+916.401
+
+Agricoltura
+
+Sezione 8a:167 Diarrea virale bovina (BVD)
+Art. 174a
+
+Campo d’applicazione e diagnosi
+
+1 Le disposizioni della presente sezione si applicano nella lotta contro il virus BVD
+
+nei bovini (Bovinae). Gli articoli 174f–174h si applicano alle aziende detentrici di
+bovini che hanno attuato interamente il programma di eradicazione.
+2 È diagnosticata la BVD quando è messo in evidenza il virus BVD mediante una
+
+procedura autorizzata dall’Ufficio federale.
+3 L’Ufficio
+
+federale emana disposizioni tecniche sui requisiti dei laboratori, sul
+prelievo di campioni e sui metodi di analisi.
+Art. 174b
+
+Estivazione 2008
+
+1 Le bovine che non hanno mai partorito possono essere introdotte in aziende pasto-
+
+rizie e d’estivazione (art. 7 e 9 dell’O del 7 dic. 1998168 sulla terminologia agricola,
+OTerm) dove sono detenuti bovini di altre aziende detentrici di animali soltanto se
+sono risultate negative al test della BVD e se sono state identificate con uno speciale
+marchio auricolare.
+2 Se dalle analisi risulta che un animale è infetto, il veterinario cantonale ne ordina la
+
+macellazione.
+3 Il veterinario cantonale può estendere i provvedimenti di cui ai capoversi 1 e 2
+
+anche alle aziende con pascoli comunitari (art. 8 OTerm) e ad animali di altre fasce
+d’età. Può inoltre prescrivere che i vitelli nati in aziende pastorizie, in aziende
+d’estivazione o in aziende con pascoli comunitari siano sottoposti al test della BVD.
+4 Le perdite di animali causate dalla BVD non danno diritto a indennità ai sensi
+
+dell’articolo 32 della legge.
+Art. 174c
+
+Programma di eradicazione
+
+1 Tutte le aziende detentrici di bovini devono essere sottoposte a un programma per
+
+eradicare la BVD. Il programma di eradicazione comprende una prima e una seconda fase.
+2 Sono escluse dai provvedimenti del programma di eradicazione le aziende detentri-
+
+ci di animali dalle quali i bovini sono ceduti soltanto per consegna diretta al macello
+e nelle quali non sono nati vitelli (aziende che praticano esclusivamente l’ingrasso).
+Il veterinario cantonale garantisce che le aziende colpite cedano i loro bovini soltanto per macellazione diretta nei tre anni successivi all’avvio della prima fase.
+3 Nelle aziende detentrici di animali in cui è stato avviato il programma di eradica-
+
+zione non possono essere introdotti bovini provenienti da aziende non ancora sottoposte al programma.
+
+167
+168
+
+66
+
+Introdotta dal n. I dell’O del 12 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4659).
+RS 910.91
+
+Ordinanza sulle epizoozie
+
+916.401
+
+4 Durante il programma di eradicazione, nei mercati e nelle esposizioni di bestiame
+
+soggetti all’obbligo di autorizzazione possono essere presentati soltanto i bovini
+risultati negativi al test della BVD.
+5 L’Ufficio federale emana disposizioni tecniche sullo svolgimento del programma
+
+di eradicazione.
+6 Nell’ambito del programma di eradicazione non vengono versate indennità per
+
+perdite di animali ai sensi dell’articolo 32 della legge.
+Art. 174d
+
+Prima fase
+
+1 La prima fase va dal 1° ottobre 2008 fino, al massimo, al 31 dicembre 2008. In
+
+questo periodo il veterinario cantonale ordina i seguenti provvedimenti:
+a.
+
+l’analisi virologica di tutti gli animali della specie bovina per la rilevazione
+del virus BVD da effettuare contemporaneamente su tutti gli animali dell’azienda;
+
+b.
+
+il sequestro semplice di 1° grado di tutti gli effettivi dell’azienda detentrice
+di animali, dal prelievo dei campioni fino all’eliminazione degli animali
+infetti in base ai risultati di laboratorio;
+
+c.
+
+la macellazione di tutti gli animali infetti.
+
+2 Sono esclusi dalle analisi i bovini sottoposti al test della BVD dopo il 1° luglio
+
+2007 in un laboratorio riconosciuto a tal fine dall’Ufficio federale e identificati con
+un marchio auricolare speciale.
+3 Se nella prima fase si riscontra un animale infetto, il veterinario cantonale dispone
+il divieto di trasferimento per tutte le bovine dell’azienda per le quali non può essere
+esclusa una gravidanza fino alla confutazione del sospetto di gravidanza o al termine
+della stessa.
+
+Art. 174e
+
+Seconda fase
+
+1 La seconda fase segue immediatamente la prima. Nella seconda fase il veterinario
+
+cantonale ordina che, fino al 1° ottobre 2009:
+a.
+
+tutti i vitelli neonati siano sottoposti ad analisi virologica per la rilevazione
+della BVD entro cinque giorni dalla nascita e al divieto di trasferimento finché l’analisi non sia risultata negativa;
+
+b.
+
+tutti gli animali nati morti siano sottoposti ad analisi virologica per la rilevazione della BVD entro cinque giorni dalla nascita;
+
+c.
+
+tutti gli animali infetti siano macellati.
+
+2 Il veterinario cantonale può inoltre ordinare che l’accertamento delle cause di
+
+aborto di cui all’articolo 129 capoverso 3 lettera a sia integrato da analisi virologiche
+o immunoistochimiche per la rilevazione della BVD.
+3 Se l’analisi virologica di cui al capoverso 1 viene effettuata sulla base della cartila-
+
+gine auricolare, il prelievo di campioni può avvenire in concomitanza con
+l’identificazione dei vitelli da parte del detentore di animali.
 67
 
 916.401
 
 Agricoltura
 
-Sezione 9:173 Encefalopatie spongiformi trasmissibili
+4 Se nella seconda fase si riscontra un vitello infetto, il veterinario cantonale dispone
+
+il divieto di trasferimento per tutte le bovine dell’azienda per le quali non può essere
+esclusa una gravidanza fino alla confutazione del sospetto di gravidanza o al termine
+della stessa. I provvedimenti di cui al capoverso 1 continuano a essere adottati finché
+non sono stati esaminati tutti i vitelli dei bovini soggetti al divieto di trasferimento.
+Art. 174f
+
+Riconoscimento ufficiale e sorveglianza
+
+1 Tutte le aziende detentrici di animali che sono state sottoposte al programma di
+
+eradicazione sono riconosciute indenni da BVD. In caso di sospetto o di epizoozia,
+alle aziende colpite è tolto il riconoscimento ufficiale fino alla revoca del sequestro.
+2 Per sorvegliare la BVD, il veterinario cantonale ordina che fino al 31 dicembre
+
+2010 tutti i vitelli e gli animali nati morti siano sottoposti ad analisi virologica per la
+rilevazione della BVD entro cinque giorni dalla nascita.
+3 Egli può inoltre ordinare che l’accertamento delle cause di aborto di cui all’artico-
+
+lo 129 capoverso 3 lettera a sia integrato da analisi virologiche o immunoistochimiche per la rilevazione della BVD.
+Art. 174g
+
+Caso di sospetto
+
+1 In caso di sospetto il veterinario cantonale ordina per tutti gli effettivi dell’azienda
+
+detentrice di bovini in questione:
+a.
+
+il sequestro semplice di 1° grado fino alla confutazione del sospetto;
+
+b.
+
+l’esame di tutti gli animali sospetti.
+
+2 Il sospetto è confutato quando l’analisi virologica di tutti gli animali esaminati è
+
+risultata negativa.
+Art. 174h
+
+Caso di epizoozia
+
+1 In caso di diagnosi di BVD il veterinario cantonale ordina il sequestro semplice
+
+di 1° grado di tutti gli effettivi dell’azienda detentrice di bovini infetta. Egli ordina
+inoltre:
+
+68
+
+a.
+
+la macellazione dell’animale infetto e dei discendenti diretti delle femmine
+infette;
+
+b.
+
+le analisi necessarie per la rilevazione di altri vettori virali nell’azienda
+detentrice di animali;
+
+c.
+
+l’individuazione e l’analisi virologica della madre dell’animale infetto;
+
+d.
+
+l’individuazione dei bovini che sono entrati in contatto con l’animale infetto
+e per i quali non può essere esclusa una gravidanza;
+
+e.
+
+l’analisi virologica dei vitelli degli animali di cui alla lettera d entro cinque
+giorni dalla nascita;
+
+f.
+
+il divieto di trasferimento degli animali di cui alla lettera d fino alla confutazione del sospetto di gravidanza o al termine della stessa;
+
+Ordinanza sulle epizoozie
+
+g.
+
+916.401
+
+il divieto di trasferimento degli animali di cui alla lettera e finché l’analisi
+virologica non sia risultata negativa.
+
+2 Egli revoca il sequestro semplice di 1° grado non appena tutti gli animali infetti
+
+dell’effettivo sono stati eliminati e le stalle sono state pulite e disinfettate.
+Art. 174i
+
+Vaccinazioni
+
+Le vaccinazioni contro la BVD sono vietate a partire dall’avvio del programma di
+eradicazione.
+
+Sezione 9:169 Encefalopatie spongiformi trasmissibili
 A. Disposizioni comuni
 Art. 175
 
@@ -4911,9 +4981,9 @@ campioni possono essere analizzati unicamente nei laboratori riconosciuti
 dall’Ufficio federale che soddisfano le condizioni di cui all’articolo 312 capoverso 2
 lettere a e c. I processi d’analisi devono essere approvati dall’Ufficio federale.
 
-4 L’Ufficio federale emana prescrizioni tecniche sul prelievo di campioni, sul tratta-
+4 L’Ufficio federale emana direttive tecniche sul prelievo di campioni, sul tratta-
 
-mento delle carcasse degli animali e su ulteriori analisi.174
+mento della carcassa e sugli esami supplementari.
 Art. 177
 
 Sorveglianza
@@ -4924,26 +4994,23 @@ veglianza degli effettivi di bovini, ovini e caprini.
 2 Dopo aver sentito i Cantoni, esso stabilisce un piano d’emergenza per il caso in cui
 
 l’encefalite spongiforme bovina si manifesti negli ovini o nei caprini.
+
+169
+
+Nuovo testo giusta il n. I dell’O del 23 giu. 2004 (RU 2004 3065).
+
+69
+
+916.401
 Art. 178
+
+Agricoltura
 
 Ricerca
 
 L’Ufficio federale sostiene la ricerca sulle correlazioni epidemiologiche nei casi di
 alterazioni neuropatologiche sospette di encefalopatie spongiformi, negli animali e
 nell’uomo.
-
-173
-174
-
-68
-
-Nuovo testo giusta il n. I dell’O del 23 giu. 2004 (RU 2004 3065).
-Nuovo testo giusta il n. I dell’O del 16 mag. 2007, in vigore dal 1° lug. 2007
-(RU 2007 2711).
-
-Ordinanza sulle epizoozie
-
-916.401
 
 B. Encefalopatia spongiforme bovina (BSE)
 Art. 179
@@ -4995,9 +5062,8 @@ veterinario.
 
 a.
 
-che l’animale sospetto sia ucciso in modo incruento e la carcassa
-dell’animale sia immediatamente incenerita oppure conservata in attesa del
-risultato del laboratorio di riferimento;
+che l’animale sospetto sia ucciso in modo incruento e la carcassa dell’animale sia immediatamente incenerita oppure conservata in attesa del risultato
+del laboratorio di riferimento;
 
 b.
 
@@ -5013,17 +5079,19 @@ l’animale infetto è nato ed è stato allevato.
 4 Se, durante il trasporto al macello o nel macello stesso, vengono constatati in un
 
 animale sintomi di BSE, ciò deve essere notificato senza indugio al controllo delle
+
+70
+
+Ordinanza sulle epizoozie
+
+916.401
+
 carni. L’animale può essere macellato unicamente con il permesso del veterinario
 cantonale.
 5 Se la proteina-prione modificata viene messa in evidenza mediante analisi di laboratorio, il campione deve essere inviato immediatamente al laboratorio di riferimento
 per la conferma del risultato.
 
-69
-
-916.401
 Art. 179c
-
-Agricoltura
 
 Caso di epizoozia
 
@@ -5083,27 +5151,21 @@ nei bovini di età superiore ai 12 mesi: il cranio esclusa la mandibola inferior
 c.
 
 negli animali della specie bovina a cui sono già spuntati quattro incisivi
-permanenti: la colonna vertebrale inclusi i gangli spinali ma escluse le vertebre caudali, le apofisi spinali e traverse delle vertebre cervicali, toraciche e
-lombari, la cresta sacrale mediana e le ali del sacro.175
+permanenti: la colonna vertebrale inclusi i gangli spinali ma escluse le verte-
 
-2 Il materiale a rischio specificato deve essere eliminato subito dopo la macellazione
-
-come sottoprodotto di origine animale della categoria 1 (art. 13 OESA176). Si può
-aspettare anche fino al momento del taglio della carne per separare e in seguito
-eliminare le parti seguenti:
-
-175
-
-Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5217).
-176 RS 916.441.22
-
-70
-
-Ordinanza sulle epizoozie
+71
 
 916.401
 
+Agricoltura
+
+bre caudali, le apofisi spinali e traverse delle vertebre cervicali, toraciche e
+lombari, la cresta sacrale mediana e le ali del sacro.170
+2 Il materiale a rischio specificato deve essere eliminato subito dopo la macellazione
+
+come sottoprodotto di origine animale della categoria 1 (art. 13 OESA171). Si può
+aspettare anche fino al momento del taglio della carne per separare e in seguito
+eliminare le parti seguenti:
 a.
 
 le tonsille di animali della specie bovina fino a un peso di macellazione di
@@ -5112,7 +5174,7 @@ le tonsille di animali della specie bovina fino a un peso di macellazione di
 b.
 
 la colonna vertebrale, incluso l’osso sacro, di animali della specie bovina a
-cui sono già spuntati quattro incisivi permanenti.177
+cui sono già spuntati quattro incisivi permanenti.172
 
 3 Dopo lo stordimento la base del cervello non può essere distrutta.
 4 L’Ufficio federale può consentire eccezioni ai capoversi 1–3 nella misura in cui le
@@ -5148,9 +5210,22 @@ veterinario.
 3 Se vi è sospetto di scrapie, il veterinario cantonale ordina il sequestro semplice di
 
 1° grado dell’effettivo.
-4 Se i sintomi della malattia perdurano, il veterinario cantonale ordina:
 
-177
+170
+
+Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5217).
+171 RS 916.441.22
+172 Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5217).
+
+72
+
+Ordinanza sulle epizoozie
+
+916.401
+
+4 Se i sintomi della malattia perdurano, il veterinario cantonale ordina:
 
 a.
 
@@ -5166,15 +5241,6 @@ c.
 
 che tutti gli animali dell’effettivo vengano registrati.
 
-Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5217).
-
-71
-
-916.401
-
-Agricoltura
-
 5 Se, durante il trasporto al macello o nel macello stesso, vengono constatati in un
 
 animale da macello sintomi di scrapie, ciò deve essere notificato senza indugio al
@@ -5183,7 +5249,7 @@ veterinario cantonale.
 6 Se la proteina-prione modificata viene messa in evidenza mediante analisi di laboratorio, il campione deve essere inviato immediatamente al laboratorio di riferimento
 per la conferma del risultato.
 
-Art. 180b178
+Art. 180b173
 
 Caso di epizoozia
 
@@ -5229,29 +5295,28 @@ disinfezione delle stalle.
 zione, quelli che presentano almeno un allele ARR e nessun allele VRQ non vengono uccisi o macellati. Il sequestro semplice di 1° grado è revocato non appena
 nell’effettivo sono presenti solo animali con almeno un allele ARR e nessun allele
 VRQ.
+
+173
+
+Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5217).
+
+73
+
+916.401
+
+Agricoltura
+
 4 Se vengono macellati animali di età inferiore ai due mesi (cpv. 1 lett. f), la testa e
 
 gli organi della cavità addominale vengono eliminati conformemente all’articolo 13
-capoverso 1 OESA179.
+capoverso 1 OESA174.
 5 Per alcune razze rare il veterinario cantonale può, in via eccezionale e dopo aver
 
 consultato l’Ufficio federale, rinunciare all’uccisione dell’effettivo (cpv. 1 lett. f). In
 questo caso per tutta la durata del sequestro l’effettivo deve essere visitato due volte
 all’anno dal veterinario ufficiale. Il sequestro è revocato se dopo due anni non è più
 comparso alcun caso di scrapie. Se durante il sequestro alcuni animali vengono
-
-178
-
-Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5217).
-179 RS 916.441.22
-
-72
-
-Ordinanza sulle epizoozie
-
-916.401
-
 ceduti per essere uccisi, le loro teste comprese le tonsille devono essere analizzate in
 un laboratorio di riferimento.
 Art. 180c
@@ -5275,7 +5340,7 @@ negli ovini e nei caprini di qualsiasi età: milza e ileo (ileum).
 
 dopo la macellazione, il materiale a rischio specificato deve
 essere eliminato come sottoprodotto di origine animale della categoria 1 (art. 13
-OESPA180). Il midollo spinale può essere eliminato anche solo dopo il taglio, se proviene da carcasse indivise la cui colonna vertebrale non aperta, comprendente il
+OESPA175). Il midollo spinale può essere eliminato anche solo dopo il taglio, se proviene da carcasse indivise la cui colonna vertebrale non aperta, comprendente il
 midollo spinale, viene eliminata come materiale a rischio specificato.
 3 Dopo lo stordimento la base del cervello non può essere distrutta.
 4 L’Ufficio federale può consentire eccezioni ai capoversi 1–3 nella misura in cui le
@@ -5295,6 +5360,18 @@ Art. 181
 sono constatate encefalopatie spongiformi in altre specie animali, occorre
 informarne immediatamente il veterinario cantonale.
 
+174
+175
+
+74
+
+RS 916.441.22
+RS 916.441.22
+
+Ordinanza sulle epizoozie
+
+916.401
+
 2 Il veterinario cantonale ordina l’incenerimento di eventuali parti della carcassa
 
 dell’animale ancora disponibili.
@@ -5302,17 +5379,7 @@ dell’animale ancora disponibili.
 
 giforme in altri animali.
 
-180
-
-RS 916.441.22
-
-73
-
-916.401
-
-Agricoltura
-
-Sezione 9a:181 Sindrome riproduttiva e respiratoria dei suini
+Sezione 9a:176 Sindrome riproduttiva e respiratoria dei suini
 Art. 182
 
 Diagnosi
@@ -5375,14 +5442,20 @@ Provvedimenti in caso di sospetto
 rio cantonale ordina il sequestro semplice di 1° grado dell’effettivo.
 2 Ordina inoltre i seguenti provvedimenti:
 
-181
-
-74
-
 a.
+
+176
 
 l’analisi sierologica delle scrofe madri se sono emersi disturbi al sistema
 riproduttivo;
+
+Introdotta dal n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5217).
+
+75
+
+916.401
+
+Agricoltura
 
 b.
 
@@ -5394,16 +5467,10 @@ c.
 
 l’analisi sierologica di un campione rappresentativo di animali di tutte le unità produttive quando nell’effettivo non è emerso alcun problema;
 
-Introdotta dal n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5217).
-
-Ordinanza sulle epizoozie
-
-916.401
-
 d.
 
-la messa in evidenza del virus quando il campione rappresentativo (lett. b
-e c) si compone di animali morti;
+la messa in evidenza del virus quando il campione rappresentativo (lett. b e
+c) si compone di animali morti;
 
 e.
 
@@ -5458,19 +5525,20 @@ Sorveglianza
 
 I tori impiegati per l’inseminazione artificiale devono essere oggetto di un esame
 conformemente alle prescrizioni dell’Ufficio federale (art. 51 cpv. 1 lett. e).
+
+76
+
+Ordinanza sulle epizoozie
+
 Art. 188
+
+916.401
 
 Caso di sospetto
 
 Il veterinario cantonale ordina l’isolamento degli animali sospetti di infezione o
 sospetti di contaminazione.
-
-75
-
-916.401
 Art. 189
-
-Agricoltura
 
 Caso di epizoozia
 
@@ -5537,7 +5605,12 @@ cellosi. Nei casi di sospetto o di infezione, all’effettivo interessato è tol
 2 Il veterinario cantonale ordina un esame degli effettivi di pecore e capre sospetti di
 aver trasmesso la brucellosi all’uomo.
 
+77
+
+916.401
 Art. 192
+
+Agricoltura
 
 Obbligo di notifica
 
@@ -5547,14 +5620,7 @@ positivi riguardanti ogni specie animale.
 2 Il veterinario cantonale notifica ogni caso di brucellosi ovicaprina al medico can-
 
 tonale e, qualora si tratti di effettivi produttrici di latte, al chimico cantonale.
-
-76
-
-Ordinanza sulle epizoozie
-
 Art. 193
-
-916.401
 
 Caso di sospetto
 
@@ -5597,7 +5663,7 @@ l’eliminazione di tutte le secondine e dei feti abortiti;
 d.
 
 l’eliminazione del latte proveniente da animali infetti o sospetti come sottoprodotto di origine animale della categoria 2 ai sensi dell’articolo 5
-OESPA182 o la bollitura dello stesso e la sua utilizzazione come alimento per
+OESPA177 o la bollitura dello stesso e la sua utilizzazione come alimento per
 animali;
 
 e.
@@ -5605,6 +5671,10 @@ e.
 la pulizia e la disinfezione delle stalle.
 
 2 Egli revoca il sequestro dopo che:
+
+177
+
+78
 
 a.
 
@@ -5618,7 +5688,13 @@ superiore ai sei mesi hanno dato esito negativo; la prima analisi deve essere
 effettuata al più presto dopo l’eliminazione dell’ultimo animale sospetto o
 infetto e la seconda al più presto 120 giorni dopo la prima analisi.
 
+RS 916.441.22
+
+Ordinanza sulle epizoozie
+
 Art. 195
+
+916.401
 
 Macellazione
 
@@ -5632,16 +5708,6 @@ tuata sotto sorveglianza veterinaria.
 3 Il veterinario ufficiale redige un rapporto di autopsia all’attenzione del veterinario
 
 cantonale.
-
-182
-
-RS 916.441.22
-
-77
-
-916.401
-
-Agricoltura
 
 Sezione 12: Agalassia contagiosa
 Art. 196
@@ -5692,24 +5758,23 @@ la pulizia e la disinfezione delle stalle.
 
 2 Egli revoca il sequestro dopo che:
 
-78
-
 a.
 
 tutti gli animali dell’effettivo sono stati macellati e le stalle sono state pulite
 e disinfettate; o
 
+79
+
+916.401
 b.
+
+Agricoltura
 
 gli animali infetti o sospetti sono stati macellati e due analisi sierologiche di
 tutti gli altri animali hanno dato un risultato negativo; la prima analisi può
 essere effettuata al più presto dopo l’eliminazione dell’ultimo animale infetto o sospetto e la seconda al più presto due mesi dopo la prima analisi.
 
-Ordinanza sulle epizoozie
-
-916.401
-
-Sezione 13:183 Artrite/encefalite caprina
+Sezione 13:178 Artrite/encefalite caprina
 Art. 200
 
 Diagnosi
@@ -5719,7 +5784,7 @@ Diagnosi
 dato un risultato positivo o sia stato messo in evidenza l’agente infettivo.
 2 Il periodo di incubazione è di due anni.
 
-Art. 201184
+Art. 201179
 
 Riconoscimento ufficiale e sorveglianza
 
@@ -5750,34 +5815,35 @@ Caso di sospetto
 1 Vi è sospetto di AEC quando sintomi clinici lo indicano o quando il risultato
 
 dell’analisi sierologica non è stato né chiaramente positivo né chiaramente negativo.
-2 Se vi è sospetto di epizoozia o di contagio, il veterinario cantonale ordina il seque-
+2 Se vi è sospetto di epizoozia o di contagio, il veterinario cantonale ordina il sequestro
 
-stro semplice di 1° grado sull’effettivo colpito fino alla confutazione del sospetto.
+semplice di 1° grado sull’effettivo colpito fino alla confutazione del sospetto.
 3 Il sospetto è considerato confutato se:
 
 a.
 
+178
+
 tre analisi successive dell’animale sospetto, effettuate a intervalli di due
 mesi, hanno fornito un risultato negativo; o
 
+Nuovo testo giusta il n. I dell’O del 15 mar. 1999, in vigore dal 1° lug. 1999
+(RU 1999 1523).
+179 Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5217).
+
+80
+
+Ordinanza sulle epizoozie
+
 b.
+
+916.401
 
 l’animale sospetto è stato immediatamente eliminato e un’analisi di tutti gli
 animali, effettuata sei mesi più tardi, ha fornito un risultato negativo.
 
-183
-
-Nuovo testo giusta il n. I dell’O del 15 mar. 1999, in vigore dal 1° lug. 1999
-(RU 1999 1523).
-184 Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5217).
-
-79
-
-916.401
-Art. 202185
-
-Agricoltura
+Art. 202180
 
 Caso di epizoozia
 
@@ -5826,7 +5892,7 @@ c.
 
 l’analisi successiva dell’effettivo eseguita dopo sei mesi ha fornito un risultato negativo in tutti gli animali.
 
-Art. 203186
+Art. 203181
 
 Sequestro di 1° grado
 
@@ -5839,18 +5905,18 @@ di allevamento di piccoli ruminanti
 I Cantoni possono chiamare il Servizio consultivo e sanitario in materia di allevamento di piccoli ruminanti a collaborare all’esecuzione di misure di risanamento e
 alla sorveglianza degli effettivi.
 
-185
+180
 
 Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5217).
-186 Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
+181 Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5217).
 
-80
-
-Ordinanza sulle epizoozie
+81
 
 916.401
+
+Agricoltura
 
 Sezione 14:
 Epizoozie equine: durina, encefalomielite, anemia infettiva, morva
@@ -5927,11 +5993,11 @@ provenienti da effettivi sotto sequestro.
 
 indenni da agenti dell’epizoozia.
 
-81
+82
+
+Ordinanza sulle epizoozie
 
 916.401
-
-Agricoltura
 
 Sezione 15: Brucellosi dei suini
 Art. 207
@@ -5985,9 +6051,6 @@ Caso di epizoozia
 1 In caso di diagnosi di brucellosi dei suini, il veterinario cantonale ordina il seque-
 
 stro semplice di 1° grado dell’effettivo infetto. Egli ordina inoltre:
-
-82
-
 a.
 
 l’uccisione e l’eliminazione immediata degli animali infetti o sospetti;
@@ -6005,9 +6068,11 @@ d.
 
 la pulizia e la disinfezione delle stalle.
 
-Ordinanza sulle epizoozie
+83
 
 916.401
+
+Agricoltura
 
 2 Egli revoca il sequestro dopo che:
 
@@ -6069,12 +6134,13 @@ a dipendenza dei casi, vaccinazioni o cure.
 
 informato in merito al pericolo di contagio per l’uomo.
 
-83
+84
 
-916.401
+Ordinanza sulle epizoozie
+
 Art. 216
 
-Agricoltura
+916.401
 
 Indennità
 
@@ -6135,8 +6201,6 @@ ha causato la febbre Q nell’uomo, il veterinario cantonale ordina provvediment
 arginare la diffusione dell’epizoozia.
 2 Egli può in particolare ordinare:
 
-84
-
 a.
 
 l’isolamento di animali che hanno abortito e di quelli in stato avanzato di
@@ -6153,12 +6217,12 @@ la pulizia e la disinfezione dei luoghi e degli utensili;
 d.
 
 l’eliminazione degli animali infetti o sospetti.
-
-Ordinanza sulle epizoozie
-
-Art. 221
+85
 
 916.401
+Art. 221
+
+Agricoltura
 
 Indennità
 
@@ -6214,23 +6278,23 @@ se utilizzato come alimento per animali.
 
 sani. A tal fine necessita dell’autorizzazione del veterinario ufficiale. Questi appone
 sul certificato d’accompagnamento la menzione «Salmonellosi, per macellazione
-diretta a …».187
+diretta a …».182
 3 Se altri animali, diversi da quelli ad unghia fessa, contraggono la salmonellosi,
 
 vanno adottati i provvedimenti di cui ai capoversi 1 e 2, nella misura in cui siano
 idonei ad evitare una messa in pericolo dell’uomo oppure un’ulteriore diffusione
 dell’epizoozia.
 
-187
+182
+
+86
 
 Nuovo testo del per. giusta il n. I dell’O del 15 mar. 1999, in vigore dal 1° lug. 1999
 (RU 1999 1523).
 
-85
+Ordinanza sulle epizoozie
 
 916.401
-
-Agricoltura
 
 4 Il veterinario cantonale revoca i provvedimenti di sequestro se gli animali portatori
 
@@ -6298,11 +6362,11 @@ Caso di epizoozia
 
 cui il grado di malattia non faccia apparire inutile la cura.
 
-86
-
-Ordinanza sulle epizoozie
+87
 
 916.401
+
+Agricoltura
 
 2 Il veterinario cantonale ordina:
 
@@ -6357,12 +6421,13 @@ Obbligo di notifica e primi provvedimenti
 logiche o batteriologiche.
 2 Le altre prescrizioni degli articoli 61–64 non sono applicabili.
 
-87
+88
 
-916.401
+Ordinanza sulle epizoozie
+
 Art. 235
 
-Agricoltura
+916.401
 
 Lotta
 
@@ -6427,11 +6492,11 @@ Campo d’applicazione e diagnosi
 1 Le prescrizioni della presente sezione sono applicabili nella lotta contro la metrite
 
 contagiosa equina dei cavalli e degli asini in seguito a infezione da Taylorella equigenitalis.
-88
-
-Ordinanza sulle epizoozie
+89
 
 916.401
+
+Agricoltura
 
 2 È diagnosticata la metrite contagiosa equina (CEM), qualora nel materiale d’analisi
 
@@ -6495,6 +6560,8 @@ detentori di animali o di presentarli a mercati ed esposizioni.
 
 2 Le precedenti restrizioni sono applicabili a:
 
+90
+
 a.
 
 gli animali sospetti sino a quando un’analisi batteriologica non dia un risultato negativo riguardo alla presenza di un agente infettivo;
@@ -6508,11 +6575,9 @@ c.
 le giumente infette sino a quando tre analisi batteriologiche, eseguite a
 distanza di una settimana, non diano un risultato negativo riguardo alla presenza dell’agente infettivo.
 
-89
+Ordinanza sulle epizoozie
 
 916.401
-
-Agricoltura
 
 3 Per gli animali risultati infetti, l’avvenuta guarigione deve essere confermata tra-
 
@@ -6528,13 +6593,13 @@ Le perdite di animali causate dalla CEM non sono indennizzate.
 
 Sezione 10:
 Polmoniti dei suini: polmonite enzootica e pleuropolmonite
-Art. 245188
+Art. 245183
 
 Campo d’applicazione
 
 Le prescrizioni della presente sezione sono applicabili nella lotta contro le polmoniti
 dei suini causate da Mycoplasma hyopneumoniae (polmonite enzootica) e da Actinobacillus pleuropneumoniae (actinobacillosi).
-Art. 245a189
+Art. 245a184
 
 Diagnosi
 
@@ -6548,7 +6613,7 @@ dell’esame macroscopico dei polmoni indicano una PE; oppure
 b.
 
 tre dei quattro criteri seguenti indicano una PE: i sintomi clinici, l’esame
-macroscopico dei polmoni, le analisi sierologiche o gli accertamenti epidemiologici.190
+macroscopico dei polmoni, le analisi sierologiche o gli accertamenti epidemiologici.185
 
 2 È diagnosticata l’actionbacillosi (APP) quando:
 
@@ -6560,29 +6625,28 @@ b.
 
 in effettivi identificati come all’origine dell’infezione, a causa dei casi clinici
 di cui alla lettera a, l’analisi sierologica ha dato un risultato positivo o
-l’agente patogeno è stato messo in evidenza.191
+l’agente patogeno è stato messo in evidenza.186
 
 3 L’interpretazione dei risultati è disciplinata dalle prescrizioni tecniche dell’Ufficio
 federale sul prelievo di campioni e sulla loro analisi.
 
-188
-189
-190
+183
+184
+185
 
 Nuovo testo giusta il n. I dell’O del 9 apr. 2003 (RU 2003 956).
 Introdotto dal n. I dell’O del 9 apr. 2003 (RU 2003 956).
 Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5217).
-191 Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
+186 Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5217).
 
-90
-
-Ordinanza sulle epizoozie
-
-Art. 245b192
+91
 
 916.401
+Art. 245b187
+
+Agricoltura
 
 Riconoscimento ufficiale
 
@@ -6598,7 +6662,7 @@ b.
 i provvedimenti ordinati in caso di sospetto o in caso di epizoozia sono stati
 attuati con successo.
 
-Art. 245c193
+Art. 245c188
 
 Obbligo di notifica e sorveglianza
 
@@ -6607,13 +6671,13 @@ Obbligo di notifica e sorveglianza
 cantonale competente.
 2 I servizi consultivi e sanitari attivi nel settore dell’allevamento suino notificano al
 
-veterinario cantonale competente qualsiasi sospetto di PE e APP.194
+veterinario cantonale competente qualsiasi sospetto di PE e APP.189
 3 Gli effettivi di suini sono sorvegliati durante il controllo delle carni mediante un
 esame per accertare la presenza di lesioni polmonari sospette. Dagli organi sospetti
 occorre prelevare un campione per confermare la diagnosi.
-4 ...195
+4 ...190
 
-Art. 245d196
+Art. 245d191
 
 Caso di sospetta PE
 
@@ -6628,7 +6692,7 @@ b.
 lesioni polmonari sospette sono constatate durante il controllo delle carni o
 durante l’autopsia;
 
-c.197 l’agente patogeno indica una PE;
+c.192 l’agente patogeno indica una PE;
 d.
 
 l’analisi sierologica è positiva; o
@@ -6643,29 +6707,29 @@ accertamenti epidemiologici indicano la presenza di un’infezione.
 appartiene a un’organizzazione che procede regolarmente a scambi di animali tra gli
 effettivi, tutti gli effettivi dell’organizzazione sono messi sotto sequestro.
 
-192
-193
-194
+187
+188
+189
 
 Introdotto dal n. I dell’O del 9 apr. 2003 (RU 2003 956).
 Introdotto dal n. I dell’O del 9 apr. 2003 (RU 2003 956).
 Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5217).
-195 Abrogato dal n. I dell’O del 15 nov. 2006, con effetto dal 1° gen. 2007 (RU 2006 5217).
-196 Introdotto dal n. I dell’O del 9 apr. 2003 (RU 2003 956).
-197 Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
+190 Abrogato dal n. I dell’O del 15 nov. 2006, con effetto dal 1° gen. 2007 (RU 2006 5217).
+191 Introdotto dal n. I dell’O del 9 apr. 2003 (RU 2003 956).
+192 Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5217).
 
-91
+92
+
+Ordinanza sulle epizoozie
 
 916.401
 
-Agricoltura
-
 3 Il sospetto di PE è considerato confutato se negli accertamenti successivi i criteri di
-cui all’articolo 245a capoverso 1 non sono soddisfatti.198
+cui all’articolo 245a capoverso 1 non sono soddisfatti.193
 
-Art. 245e199
+Art. 245e194
 
 Caso di sospetta APP
 
@@ -6680,7 +6744,7 @@ b.
 lesioni polmonari sospette sono constatate durante il controllo delle carni o
 durante l’autopsia; o
 
-c.200 gli accertamenti epidemiologici indicano la presenza di un’infezione;
+c.195 gli accertamenti epidemiologici indicano la presenza di un’infezione;
 2 In caso di sospetta APP, il veterinario cantonale ordina il sequestro semplice di
 
 1o grado dell’effettivo in questione fino all’invalidazione del sospetto. Se l’effettivo
@@ -6709,31 +6773,31 @@ che tali animali vengano curati,
 b.
 
 che nelle aziende detentrici di animali da ingrasso le stalle dell’effettivo
-infetto siano pulite e disinfettate non appena gli animali ne sono stati allontanati.201
+infetto siano pulite e disinfettate non appena gli animali ne sono stati allontanati.196
 
 2 Può inoltre ordinare che gli animali provenienti dalle aziende detentrici di animali
 
 da ingrasso, dalle aziende detentrici di animali da reddito e dalle aziende detentrici
 di animali da reddito e da ingrasso a circuito chiuso siano condotti in stalle
 
-198
+193
 
 Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5217).
-199 Introdotto dal n. I dell’O del 9 apr. 2003 (RU 2003 956).
-200 Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
+194 Introdotto dal n. I dell’O del 9 apr. 2003 (RU 2003 956).
+195 Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5217).
-201 Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
+196 Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5647).
 
-92
-
-Ordinanza sulle epizoozie
+93
 
 916.401
 
+Agricoltura
+
 d’isolamento riconosciute dal veterinario cantonale del Cantone ove esse sono
-situate.202
+situate.197
 3 In caso di minaccia grave degli effettivi vicini, il veterinario cantonale può ordi-
 
 nare la macellazione immediata di tutti gli animali dell’effettivo infetto nonché la
@@ -6741,7 +6805,7 @@ pulizia e la disinfezione delle stalle. La macellazione immediata o i provvedime
 cui ai capoversi 1 e 2 possono venire estesi a tutti gli effettivi che rischiano il contagio.
 4 Dopo la revoca dei provvedimenti di sequestro, l’effettivo è sorvegliato conformemente all’articolo 245c capoverso 3.
 
-Art. 245g203
+Art. 245g198
 
 Caso di epizoozia di APP
 
@@ -6763,28 +6827,30 @@ c.
 
 nelle aziende detentrici di animali da ingrasso vengano attuati provvedimenti
 preventivi per impedire la propagazione dell’infezione durante il periodo di
-ingrasso e che le stalle siano pulite e disinfettate.204
+ingrasso e che le stalle siano pulite e disinfettate.199
 
-2 Dopo la revoca dei provvedimenti di sequestro, l’effettivo è sorvegliato conformemente all’articolo 245c capoverso 3.205
+2 Dopo la revoca dei provvedimenti di sequestro, l’effettivo è sorvegliato conformemente all’articolo 245c capoverso 3.200
 
-Art. 245h206
+Art. 245h201
 
 Traffico di animali
 
 In effettivi riconosciuti indenni da PE/APP possono essere introdotti soltanto suini
 che pure provengono da effettivi riconosciuti indenni da PE/APP.
-Art. 245i207
+Art. 245i202
 
 Vaccinazioni
 
 Le vaccinazioni contro la PE e l’APP sono vietate.
 
+197
+198
+199
+200
+201
 202
-203
-204
-205
-206
-207
+
+94
 
 Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5647).
@@ -6796,21 +6862,19 @@ Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 200
 Introdotto dal n. I dell’O del 9 apr. 2003 (RU 2003 956).
 Introdotto dal n. I dell’O del 9 apr. 2003 (RU 2003 956).
 
-93
+Ordinanza sulle epizoozie
 
 916.401
 
-Agricoltura
-
-Art. 246 e 247208
-Art. 248209
+Art. 246 e 247203
+Art. 248204
 
 Collaborazione dei servizi consultivi e sanitari
 
 I Cantoni possono chiedere la collaborazione dei servizi consultivi e sanitari attivi
 nel settore dell’allevamento suino per l’attuazione dei provvedimenti di risanamento
 e di sorveglianza degli effettivi indenni da PE/APP.
-Art. 249210
+Art. 249205
 
 Indennità
 
@@ -6824,7 +6888,7 @@ Art. 250
 Campo d’applicazione
 
 Le prescrizioni della presente sezione sono applicabili nella lotta contro la clamidiosi degli uccelli (ornitosi-psittacosi).
-Art. 251211
+Art. 251206
 
 Sorveglianza
 
@@ -6844,12 +6908,10 @@ Caso di epizoozia
 
 infetto:
 
-208
-209
-210
-211
-
-94
+203
+204
+205
+206
 
 a.
 
@@ -6865,9 +6927,11 @@ Nuovo testo giusta il n. I dell’O del 9 apr. 2003 (RU 2003 956).
 Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5647).
 
-Ordinanza sulle epizoozie
+95
 
 916.401
+
+Agricoltura
 
 c.
 
@@ -6900,7 +6964,7 @@ Indennità
 Le perdite di animali secondo l’articolo 32 capoverso 1 lettere a e b della legge non
 sono indennizzate.
 
-Sezione 12:212 Infezione dei polli e dei suini da Salmonella
+Sezione 12:207 Infezione dei polli e dei suini da Salmonella
 Art. 255
 
 Campo d’applicazione e diagnosi
@@ -6917,9 +6981,9 @@ b.
 
 galline ovaiole per la produzione di uova da consumo (ovaiole);
 
-c.213 animali da ingrasso per la produzione di carne di pollo o di tacchino (animali
+c.208 animali da ingrasso per la produzione di carne di pollo o di tacchino (animali
 da ingrasso);
-d.214 suini d’allevamento e da ingrasso.
+d.209 suini d’allevamento e da ingrasso.
 2 È diagnosticata un’infezione da Salmonella qualora sia stato messo in evidenza
 l’agente patogeno nel pollame, nelle uova o nelle carcasse di pollame o di suini.
 3 D’intesa con l’Ufficio federale della sanità pubblica, l’Ufficio federale definisce i
@@ -6927,19 +6991,20 @@ l’agente patogeno nel pollame, nelle uova o nelle carcasse di pollame o di sui
 sierotipi di Salmonella da combattere per motivi di salute pubblica e i requisiti per i
 metodi di analisi.
 
-212
+207
 
 Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5217).
-213 Entrata in vigore: 1° gen. 2008.
-214 Non ancora in vigore.
+208 In vigore dal 1° gen. 2008.
+209 Non ancora in vigore.
 
-95
+96
 
-916.401
+Ordinanza sulle epizoozie
+
 Art. 256
 
-Agricoltura
+916.401
 
 Obbligo di notifica
 
@@ -6972,7 +7037,7 @@ b.
 di ovaiole ad intervalli di 15 settimane durante il periodo di deposizione, la
 prima volta nella ventiquattresima settimana di vita;
 
-c.215 di animali da ingrasso a partire da tre settimane prima della macellazione.
+c.210 di animali da ingrasso a partire da tre settimane prima della macellazione.
 3 Il veterinario ufficiale preleva campioni:
 
 a.
@@ -6996,21 +7061,20 @@ di galline ovaiole:
 e sottoporli ad analisi.
 5 I suini d’allevamento e da ingrasso vengono esaminati per campionatura per la
 
-ricerca di infezioni da Salmonella al momento della macellazione.216
+ricerca di infezioni da Salmonella al momento della macellazione.211
 
-215
-216
+210
+211
 
-96
-
-Entrata in vigore: 1° gen. 2008.
+In vigore dal 1° gen. 2008.
 Non ancora in vigore.
 
-Ordinanza sulle epizoozie
-
-Art. 258
+97
 
 916.401
+Art. 258
+
+Agricoltura
 
 Prelievo di campioni ed analisi
 
@@ -7059,7 +7123,9 @@ Caso di epizoozia
 salute pubblica, il veterinario cantonale ordina il sequestro semplice di 1° grado
 dell’effettivo avicolo infetto. Ordina inoltre che:
 
-217
+212
+
+98
 
 a.
 
@@ -7069,7 +7135,7 @@ b.
 
 le uova non vengano più utilizzate per la cova e che vengano eliminate come
 sottoprodotti di origine animale della categoria 2 di cui all’articolo 5
-OESA217 oppure che siano sottoposte a un trattamento per l’eliminazione
+OESA212 oppure che siano sottoposte a un trattamento per l’eliminazione
 delle salmonelle prima di essere messe in commercio a scopi alimentari;
 
 c.
@@ -7084,11 +7150,9 @@ commercio.
 
 RS 916.441.22
 
-97
+Ordinanza sulle epizoozie
 
 916.401
-
-Agricoltura
 
 2 Il veterinario cantonale revoca il sequestro se tutti gli animali dell’effettivo infetto
 
@@ -7157,11 +7221,11 @@ Indennità
 
 Le perdite di animali causate dalla LTI non sono indennizzate.
 
-98
-
-Ordinanza sulle epizoozie
+99
 
 916.401
+
+Agricoltura
 
 Sezione 14: Mixomatosi
 Art. 266
@@ -7231,12 +7295,13 @@ Caso di sospetto
 Se vi è sospetto di peste americana delle api, l’ispettore degli apiari deve inviare a un
 laboratorio il materiale d’analisi per l’analisi del Bacillus larvae.
 
-99
+100
 
-916.401
+Ordinanza sulle epizoozie
+
 Art. 271
 
-Agricoltura
+916.401
 
 Caso di epizoozia
 
@@ -7310,11 +7375,11 @@ Indennità
 Le perdite di animali secondo l’articolo 32 capoverso 1 lettera a della legge non sono
 indennizzate.
 
-100
-
-Ordinanza sulle epizoozie
+101
 
 916.401
+
+Agricoltura
 
 Sezione 16: Peste europea delle api
 Art. 273
@@ -7380,11 +7445,11 @@ acque pubbliche o private, deve notificarlo al competente servizio cantonale di 
 
 pesci vivi, uova o seme di pesce, deve tenere un registro dell’effettivo che indichi:
 
-101
+102
+
+Ordinanza sulle epizoozie
 
 916.401
-
-Agricoltura
 
 a.
 
@@ -7399,10 +7464,10 @@ la mortalità constatata.
 3 Tale registro deve essere presentato su richiesta agli organi della polizia epizootica
 
 e di sorveglianza sulla pesca. Le annotazioni devono essere conservate per tre anni
-dopo l’ultima iscrizione.218
+dopo l’ultima iscrizione.213
 4 Se pesci vivi, uova o seme di pesci vengono trasportati in un’altra azienda, il
 
-detentore degli animali deve rilasciare un certificato d’accompagnamento e conservarne copia. Le disposizioni degli articoli 12 e 13 si applicano per analogia.219
+detentore degli animali deve rilasciare un certificato d’accompagnamento e conservarne copia. Le disposizioni degli articoli 12 e 13 si applicano per analogia.214
 Art. 277
 
 Laboratorio di diagnosi delle malattie dei pesci
@@ -7444,17 +7509,17 @@ b.
 
 per la VHS: tutti i salmonidi, temoli, coregoni, lucci.
 
-218
+213
 
 Per. introdotto dal n. I dell’O del 15 mar. 1999, in vigore dal 1° lug. 1999
 (RU 1999 1523).
-219 Introdotto dal n. I dell’O del 23 giu. 2004 (RU 2004 3065).
+214 Introdotto dal n. I dell’O del 23 giu. 2004 (RU 2004 3065).
 
-102
-
-Ordinanza sulle epizoozie
+103
 
 916.401
+
+Agricoltura
 
 3 La diagnosi della IHN e della VHS si basa sull’isolamento degli agenti infettivi nel
 
@@ -7470,7 +7535,7 @@ pesci e il loro smercio come derrate alimentari. Ordina inoltre:
 a.
 
 l’eliminazione dei pesci morti e degli scarti dei pesci macellati in quanto sottoprodotti di origine animale della categoria 2 ai sensi dell’articolo 5
-OESPA220;
+OESPA215;
 
 b.
 
@@ -7498,8 +7563,7 @@ piscicoltura, nella misura in cui le condizioni lo permettano;
 c.
 
 l’eliminazione dei pesci morti o uccisi nonché degli scarti dei pesci macellati
-in quanto sottoprodotti di origine animale della categoria 2 ai sensi
-dell’articolo 5 OESPA221;
+in quanto sottoprodotti di origine animale della categoria 2 ai sensi dell’articolo 5 OESPA216;
 
 d.
 
@@ -7520,18 +7584,19 @@ Vaccinazioni
 
 Le vaccinazioni contro la IHN e la VHS sono vietate.
 
-220
-221
+215
+216
+
+104
 
 RS 916.441.22
 RS 916.441.22
 
-103
+Ordinanza sulle epizoozie
 
-916.401
 Art. 284
 
-Agricoltura
+916.401
 
 Indennità
 
@@ -7588,20 +7653,19 @@ zona di sequestro che comprende il bacino idrografico interessato.
 
 a.
 
-104
-
 è vietato introdurre gamberi vivi nella zona di sequestro o trasportarli fuori
 dalla stessa;
 
-Ordinanza sulle epizoozie
-
-b.
+105
 
 916.401
+b.
+
+Agricoltura
 
 i gamberi morti e uccisi, che non sono utilizzati come derrate alimentari,
 devono essere eliminati come sottoprodotti di origine animale della categoria
-2 ai sensi dell’articolo 5 OESPA222.
+2 ai sensi dell’articolo 5 OESPA217.
 
 3 Per il resto, il Cantone ordina i provvedimenti di polizia della pesca per evitare una
 
@@ -7625,18 +7689,14 @@ siano accertati.
 3 L’Ufficio federale può ordinare, d’intesa con il veterinario cantonale, la lotta con-
 
 tro un’epizoozia non elencata negli articoli 2–4 e diagnosticata per la prima volta in
-Svizzera o il suo debellamento, se sussiste al riguardo un bisogno sanitario o economico.223
+Svizzera o il suo debellamento, se sussiste al riguardo un bisogno sanitario o economico.218
 
-Capitolo 7:224 Disposizioni speciali concernenti le zoonosi
+Capitolo 7:219 Disposizioni speciali concernenti le zoonosi
 Art. 291a
 
 Sorveglianza delle zoonosi
 
 1 Sono considerate da sorvegliare le seguenti zoonosi e i loro agenti zoonotici:
-
-222
-223
-224
 
 a.
 
@@ -7662,15 +7722,17 @@ f.
 
 la trichinellosi;
 
+217
+218
+219
+
+106
+
 RS 916.441.22
 Introdotto dal n. I dell’O del 28 mar. 2001 (RU 2001 1337).
 Introdotto dal n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5217).
 
-105
-
-916.401
-
-Agricoltura
+Ordinanza sulle epizoozie
 
 g.
 
@@ -7679,6 +7741,8 @@ la tubercolosi causata dal Mycobacterium bovis;
 h.
 
 Escherichia coli produttori di verotossine.
+
+916.401
 
 2 L’Ufficio federale sorveglia altre zoonosi o altri agenti zoonotici qualora la situa-
 
@@ -7752,13 +7816,12 @@ degli agenti zoonotici di cui all’articolo 291c.
 
 l’Ufficio federale emana disposizioni tecniche sulla sorveglianza dell’antibioticoresistenza degli agenti zoonotici e di altri agenti patogeni.
 
-106
-
-Ordinanza sulle epizoozie
-
-Art. 291e
+107
 
 916.401
+Art. 291e
+
+Agricoltura
 
 Rapporto sulle zoonosi
 
@@ -7778,22 +7841,61 @@ Esso vigila sui provvedimenti adottati dai Cantoni ed è autorizzato a modificar
 revocare i provvedimenti insufficienti o inadeguati.
 2 L’Ufficio federale può svolgere l’attività di vigilanza secondo programmi concor-
 
-dati con il veterinario cantonale.225
+dati con il veterinario cantonale.220
 3 Le
 
 autorità cantonali competenti possono coadiuvare gli organi di vigilanza
-dell’Ufficio federale.226
+dell’Ufficio federale.221
 
-4 L’Ufficio federale comunica l’esito della vigilanza al veterinario cantonale.227
+4 L’Ufficio federale comunica l’esito della vigilanza al veterinario cantonale.222
+
+Art. 292a223
+
+Controllo veterinario ufficiale delle aziende con detenzione
+di animali da reddito
+
+1 La frequenza dei controlli veterinari ufficiali è stabilita in base all’ordinanza del
+
+14 novembre 2007224 sul coordinamento dei controlli.
+2 Per i controlli i Cantoni possono avvalersi di organi di controllo accreditati secon-
+
+do la norma europea ISO/IEC 17020225 «Criteri generali per il funzionamento dei
+vari tipi di organismi che effettuano attività di ispezione» e secondo l’ordinanza del
+17 giugno 1996226 sull’accreditamento e sulla designazione.
+3 L’Ufficio federale emana prescrizioni tecniche concernenti i controlli veterinari
+
+ufficiali delle aziende con detenzione di animali da reddito.
+
+220
+221
+222
+223
+
+Introdotto dal n. I dell’O del 23 giu. 2004 (RU 2004 3065).
+Introdotto dal n. I dell’O del 23 giu. 2004 (RU 2004 3065).
+Introdotto dal n. I dell’O del 23 giu. 2004 (RU 2004 3065).
+Introdotto dal n. 1 dell'all. all'O del 14 nov. 2007 sul coordinamento dei controlli, in
+vigore dal 1° gen. 2008 (RS 910.15).
+224 RS 910.15; RU 2007 6167
+225 Il testo di questa norma può essere chiesto all’Associazione svizzera di normazione
+(SNV), Bürglistrasse 29, 8400 Winterthur (www.snv.ch), telefono: 052 224 54 82,
+fax: 052 224 54 74, indirizzo di posta elettronica: verkauf@snv.ch.
+226 RS 946.512
+
+108
+
+Ordinanza sulle epizoozie
 
 Art. 293
 
-Collaborazione nella sorveglianza e nella lotta contro le zoonosi228
+916.401
+
+Collaborazione nella sorveglianza e nella lotta contro le zoonosi227
 
 1 La Confederazione e i Cantoni assicurano la collaborazione fra gli organi della
 
 polizia epizootica, della polizia sanitaria e del controllo delle derrate alimentari nel
-quadro della sorveglianza e della lotta contro le zoonosi.229
+quadro della sorveglianza e della lotta contro le zoonosi.228
 2 Collaborano strettamente nella raccolta di dati e informazioni per la tutela della
 
 salute di uomini e animali.
@@ -7808,26 +7910,6 @@ ufficiale.
 
 veicoli, oggetti e animali, nella misura in cui sia necessario per l’esecuzione della
 legge e delle prescrizioni e decisioni emanate in virtù di essa.
-
-225
-226
-227
-228
-
-Introdotto dal n. I dell’O del 23 giu. 2004 (RU 2004 3065).
-Introdotto dal n. I dell’O del 23 giu. 2004 (RU 2004 3065).
-Introdotto dal n. I dell’O del 23 giu. 2004 (RU 2004 3065).
-Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5217).
-229 Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5217).
-
-107
-
-916.401
-
-Agricoltura
-
 3 Se qualcuno ostacola o nega loro l’accesso, essi possono chiedere l’aiuto degli
 
 organi di polizia.
@@ -7861,6 +7943,19 @@ vigilanza e all’applicazione di convenzioni internazionali nel settore veterin
 
 un’esecuzione conforme alla legislazione sulle epizoozie.
 
+227
+
+Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5217).
+228 Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5217).
+
+109
+
+916.401
+
+Agricoltura
+
 Capitolo 2: Confederazione
 Art. 297
 
@@ -7868,35 +7963,22 @@ Esecuzione all’interno del Paese
 
 1 L’Ufficio federale adempie i seguenti compiti:
 
-a.230 riconosce le aziende detentrici di animali, le stazioni d’inseminazione, le
-aziende di eliminazione, i mercati di bestiame e istituzioni simili, nella misura in cui un riconoscimento sia necessario per l’esportazione di animali e
-prodotti animali;
-b.231 designa i laboratori nazionali di riferimento per la sorveglianza della diagnostica delle epizoozie e della resistenza agli antibiotici, e riconosce i laboratori che effettuano analisi nel quadro della lotta contro le epizoozie e della
+a.
+
+... 229
+
+b.230 designa i laboratori nazionali di riferimento per la sorveglianza della diagnostica delle epizoozie e della resistenza agli antibiotici, e riconosce i laboratori che effettuano analisi nel quadro della lotta contro le epizoozie e della
 sorveglianza del grado di resistenza;
-
-230
-
-Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5647).
-231 Nuovo tersto giusta il n. I dell’O del 23 giu. 2004 (RU 2004 3065).
-
-108
-
-Ordinanza sulle epizoozie
-
 c.
-
-916.401
 
 emana prescrizioni tecniche per il prelievo di campioni e per le analisi necessarie alla diagnosi delle epizoozie;
 
-cbis.232 stila modelli di documenti e istruzioni all’attenzione dei Cantoni per il
-controllo del traffico di animali.
+cbis.231stila modelli di documenti e istruzioni all’attenzione dei Cantoni per il controllo del traffico di animali.
 d.
 
 provvede, in collaborazione con i Cantoni, alla formazione e al perfezionamento dei veterinari cantonali e dei veterinari ufficiali;
 
-e.233 approva i programmi di lotta elaborati delle organizzazioni professionali se
+e.232 approva i programmi di lotta elaborati delle organizzazioni professionali se
 corrispondono agli obiettivi della lotta contro le epizoozie. L’approvazione
 comporta per le organizzazioni l’obbligo di comunicare regolarmente i risultati dei loro programmi.
 2 L’Ufficio federale è inoltre competente per:
@@ -7929,34 +8011,31 @@ dell’esportazione
 1 L’Ufficio federale provvede alla lotta contro le epizoozie al confine doganale e ter-
 
 ritoriale.
-2 Controlla gli animali e le merci conformemente all’ordinanza del 20 aprile 1988234
 
+229
+230
+231
+232
+
+110
+
+Abrogata dal n. I dell’O del 12 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 4659).
+Nuovo tersto giusta il n. I dell’O del 23 giu. 2004 (RU 2004 3065).
+Introdotta dal n. I dell’O del 15 mar. 1999, in vigore dal 1° lug. 1999 (RU 1999 1523).
+Introdotta dal n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5217).
+
+Ordinanza sulle epizoozie
+
+916.401
+
+2 Controlla gli animali e le merci conformemente all’ordinanza del 20 aprile 1988233
 concernente l’importazione, il transito e l’esportazione di animali e prodotti animali.
 3 Se vi è il pericolo che epizoozie si propaghino da regioni confinanti alla Svizzera,
 
 l’Ufficio federale può ordinare che le autorità dei Cantoni di confine, a spese della
 Confederazione, predispongano posti di disinfezione e di sorveglianza, provvedano a
 vaccinazioni preventive e adottino altri provvedimenti.
-
-232
-233
-234
-
-Introdotta dal n. I dell’O del 15 mar. 1999, in vigore dal 1° lug. 1999 (RU 1999 1523).
-Introdotta dal n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5217).
-[RU 1988 800, 1990 1357, 1993 920 art. 29 n. 5 3384 all. 4 n. 6, 1995 2050 n. III 3716
-art. 314 n. 2, 1997 1121 n. III 2, 1998 1575 all. n. 3, 1999 303 n. I 19, 2001 1337 all. n. 5
-3294 n. II 16, 2002 1411 4065 n. III 2, 2003 1598, 2004 3113, 2005 5493 n. II 4, 2006
-3951 n. III 4705 n. II 104, 2007 1469 all. 4 n. 60. RU 2007 1847 art. 50]. Vedi ora l'O del
-18 apr. 2004 concernente l’importazione, il transito e l’esportazione di animali e prodotti
-animali (RS 916.443.10)
-
-109
-
-916.401
 Art. 299
-
-Agricoltura
 
 Esecuzione nell’esercito
 
@@ -7966,7 +8045,7 @@ ressati la comparsa di un’epizoozia negli animali dell’esercito.
 2 Gli
 
 altri provvedimenti di polizia epizootica nell’esercito e negli stabilimenti
-dell’amministrazione militare sono retti dall’ordinanza del 25 ottobre 1955235 concernente le misure da prendere da parte dell’esercito contro le epidemie e le epizoozie.
+dell’amministrazione militare sono retti dall’ordinanza del 25 ottobre 1955234 concernente le misure da prendere da parte dell’esercito contro le epidemie e le epizoozie.
 
 Capitolo 3: Cantone
 Art. 300
@@ -7976,7 +8055,7 @@ Veterinario cantonale
 1 Il Cantone nomina un veterinario cantonale quale capo del servizio veterinario
 
 cantonale e disciplina la sua supplenza.
-2 ...236
+2 ...235
 
 Art. 301
 
@@ -7996,6 +8075,25 @@ forma gli organi di polizia epizootica e dirige corsi d’istruzione per commerc
 c.
 
 sorveglia il movimento di animali, prodotti animali, seme e embrioni;
+
+233
+
+[RU 1988 800, 1990 1357, 1993 920 art. 29 n. 5 3384 all. 4 n. 6, 1995 2050 n. III 3716
+art. 314 n. 2, 1997 1121 n. III 2, 1998 1575 all. n. 3, 1999 303 n. I 19, 2001 1337 all. n. 5
+3294 n. II 16, 2002 1411 4065 n. III 2, 2003 1598, 2004 3113, 2005 5493 n. II 4, 2006
+3951 n. III 4705 n. II 104, 2007 1469 all. 4 n. 60. RU 2007 1847 art. 50]. Vedi ora l’O del
+18 apr. 2007 concernente l’importazione, il transito e l’esportazione di animali e prodotti
+animali (RS 916.443.10).
+234 RS 510.35
+235 Abrogato dal n. 5 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione, il
+perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
+pubblico, con effetto dal 1° apr. 2007 (RS 916.402).
+
+111
+
+916.401
+
+Agricoltura
 
 d.
 
@@ -8017,27 +8115,16 @@ ordina le restrizioni di polizia epizootica nel commercio delle derrate alimenta
 
 h.
 
-provvede all’infrastruttura tecnica per la lotta contro le epizoozie.
+provvede all’infrastruttura tecnica per la lotta contro le epizoozie;
 
+i.236 riconosce le aziende detentrici di animali, le stazioni d’inseminazione, gli
+impianti di eliminazione dei sottoprodotti di origine animale, i mercati di
+bestiame e le altre strutture o manifestazioni analoghe qualora sia richiesto
+un riconoscimento per esportare animali e prodotti animali. L’Ufficio federale può stabilire i criteri e la procedura di riconoscimento in disposizioni tecniche.
 2 I Cantoni possono affidare al veterinario cantonale altri compiti che rientrano nel
 
 suo campo d’attività.
-
-235
-236
-
-110
-
-RS 510.35
-Abrogato dal n. 5 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
-il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
-pubblico, con effetto dal 1° apr. 2007 (RS 916.402).
-
-Ordinanza sulle epizoozie
-
 Art. 302
-
-916.401
 
 Veterinario ufficiale
 
@@ -8065,7 +8152,19 @@ esegue i compiti affidatigli dal veterinario cantonale.
 coordinamento. Si tratta segnatamente di compiti:
 a.
 
+236
+237
+
+112
+
 nel campo della protezione degli animali;
+
+Introdotta dal n. I dell’O del 12 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4659).
+Introdotto dal n. I dell’O del 28 mar. 2001 (RU 2001 1337).
+
+Ordinanza sulle epizoozie
+
+916.401
 
 b.
 
@@ -8092,30 +8191,6 @@ b.
 
 le misure da prendere in seguito al risultato dell’analisi.
 
-237
-238
-239
-
-Introdotto dal n. I dell’O del 28 mar. 2001 (RU 2001 1337).
-RS 817.0
-Abrogata dal n. 3 dell’all. 3 all’O del 18 ago. 2004 sui medicamenti veterinari
-(RS 812.212.27)
-240 Nuovo testo giusta il n. I dell’O del 28 mar. 2001 (RU 2001 1337).
-241 Abrogato dal n. 5 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
-il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
-pubblico, con effetto dal 1° apr. 2007 (RS 916.402).
-242 Abrogato dal n. 5 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
-il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
-pubblico (RS 916.402). Nuovo testo giusta il n. 4 dell’all. 3 all’O del 18 apr. 2007
-concernente l’importazione, il transito e l’esportazione di animali e prodotti animali, in
-vigore dal 1° lug. 2007 (RS 916.443.10).
-
-111
-
-916.401
-
-Agricoltura
-
 Art. 304243
 Art. 305
 
@@ -8135,6 +8210,41 @@ macellaio non può essere nominato ispettore del bestiame né supplente.
 
 4 Gli ispettori del bestiame e i loro supplenti non possono esercitare funzioni ufficiali
 nei loro casi personali.
+
+238
+239
+240
+241
+
+242
+
+243
+
+244
+
+RS 817.0
+Abrogata dal n. 3 dell’all. 3 all’O del 18 ago. 2004 sui medicamenti veterinari
+(RS 812.212.27)
+Nuovo testo giusta il n. I dell’O del 28 mar. 2001 (RU 2001 1337).
+Abrogato dal n. 5 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
+il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
+pubblico, con effetto dal 1° apr. 2007 (RS 916.402).
+Abrogato dal n. 5 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
+il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
+pubblico (RS 916.402). Nuovo testo giusta il n. 4 dell’all. 3 all’O del 18 apr. 2007
+concernente l’importazione, il transito e l’esportazione di animali e prodotti animali, in
+vigore dal 1° lug. 2007 (RS 916.443.10).
+Abrogati dal n. 5 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
+il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
+pubblico, con effetto dal 1° apr. 2007 (RS 916.402).
+Nuovo testo giusta il n. I dell’O del 15 mar. 1999, in vigore dal 1° lug. 1999
+(RU 1999 1523).
+
+113
+
+916.401
+
+Agricoltura
 
 Art. 306 e 307245
 Art. 308
@@ -8163,30 +8273,6 @@ e complementari per la formazione degli ispettori degli apiari e i loro supplent
 2 Alla fine dei corsi d’istruzione, un attestato cantonale di capacità è rilasciato agli
 
 ispettori degli apiari e ai loro supplenti che in un esame abbiano dimostrato sufficienti conoscenze nelle materie seguenti:
-
-243
-
-244
-245
-246
-247
-
-112
-
-Abrogato dal n. 5 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
-il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
-pubblico, con effetto dal 1° apr. 2007 (RS 916.402).
-Nuovo testo giusta il n. I dell’O del 15 mar. 1999, in vigore dal 1° lug. 1999
-(RU 1999 1523).
-Abrogati dal n. I dell’O del 15 mar. 1999 (RU 1999 1523).
-Nuovo testo giusta il n. I dell’O del 15 mar. 1999, in vigore dal 1° lug. 1999
-(RU 1999 1523).
-Abrogato dal n. I dell’O del 28 mar. 2001 (RU 2001 1337).
-
-Ordinanza sulle epizoozie
-
-916.401
-
 a.
 
 disposizioni pertinenti della legislazione federale e cantonale sulle epizoozie;
@@ -8213,6 +8299,23 @@ Gli affossatori si occupano dei centri di raccolta per sottoprodotti di origine 
 Provvedono affinché tali sottoprodotti siano adeguatamente raccolti, depositati,
 trasportati e se del caso sotterrati.
 
+245
+246
+
+Abrogati dal n. I dell’O del 15 mar. 1999 (RU 1999 1523).
+Nuovo testo giusta il n. I dell’O del 15 mar. 1999, in vigore dal 1° lug. 1999
+(RU 1999 1523).
+247 Abrogato dal n. I dell’O del 28 mar. 2001 (RU 2001 1337).
+248 Nuovo testo giusta il n. I dell’O del 15 mar. 1999, in vigore dal 1° lug. 1999
+(RU 1999 1523).
+249 Nuovo testo giusta il n. I dell’O del 23 giu. 2004 (RU 2004 3065).
+
+114
+
+Ordinanza sulle epizoozie
+
+916.401
+
 Capitolo 4: Laboratori di diagnostica
 Art. 312
 1 Per effettuare le analisi ordinate dagli organi di polizia epizootica, i laboratori,
@@ -8236,32 +8339,7 @@ partecipano agli esperimenti in comune effettuati dai laboratori di riferimento.
 quali devono essere inviati i campioni per determinate analisi.
 4 I laboratori riconosciuti provvedono a collegarsi alla banca dati di laboratorio
 
-gestita dall’Ufficio federale al quale inviano regolarmente le indicazioni sulla prove-
-
-248
-249
-250
-251
-252
-253
-254
-
-Nuovo testo giusta il n. I dell’O del 15 mar. 1999, in vigore dal 1° lug. 1999
-(RU 1999 1523).
-Nuovo testo giusta il n. I dell’O del 23 giu. 2004 (RU 2004 3065).
-Nuovo testo giusta il n. I dell’O del 28 mar. 2001 (RU 2001 1337).
-RS 814.912
-Nuovo testo giusta il n. I dell’O del 20 dic. 2000 (RU 2001 259).
-Nuovo testo giusta il n. I dell’O del 28 mar. 2001 (RU 2001 1337).
-RS 946.512
-
-113
-
-916.401
-
-Agricoltura
-
-nienza e i risultati di tutti i campioni analizzati per accertare la presenza di epizoozie
+gestita dall’Ufficio federale al quale inviano regolarmente le indicazioni sulla provenienza e i risultati di tutti i campioni analizzati per accertare la presenza di epizoozie
 soggette all’obbligo di notifica.255
 4bis L’Ufficio federale può richiedere informazioni in merito a risultati di analisi
 inaspettatamente frequenti concernenti un nuovo tipo di epizoozie, non soggette
@@ -8272,6 +8350,31 @@ quali il laboratorio è riconosciuto e il momento del suo riconoscimento.257
 
 zoozie e sulle informazioni che i laboratori riconosciuti devono fornire all’Ufficio
 federale.258
+
+250
+251
+252
+253
+254
+255
+
+Nuovo testo giusta il n. I dell’O del 28 mar. 2001 (RU 2001 1337).
+RS 814.912
+Nuovo testo giusta il n. I dell’O del 20 dic. 2000 (RU 2001 259).
+Nuovo testo giusta il n. I dell’O del 28 mar. 2001 (RU 2001 1337).
+RS 946.512
+Nuovo testo giusta il n. I dell’O del 28 mar. 2001 (RU 2001 1337). Vedi anche l’art. 315d
+qui appresso.
+256 Introdotto dal n. I dell’O del 23 giu. 2004 (RU 2004 3065).
+257 Nuovo testo giusta il n. I dell’O del 20 dic. 2000 (RU 2001 259).
+258 Introdotto dal n. I dell’O del 20 dic. 2000 (RU 2001 259). Nuovo testo giusta il n. I dell’O
+del 28 mar. 2001 (RU 2001 1337).
+
+115
+
+916.401
+
+Agricoltura
 
 Capitolo 5: Tasse
 Art. 313
@@ -8284,32 +8387,6 @@ Art. 314
 Abrogazione e modificazione del diritto vigente
 
 1. L’ordinanza d’esecuzione del 15 dicembre 1967260 sulle epizoozie è abrogata.
-
-255
-256
-257
-258
-259
-260
-
-114
-
-Nuovo testo giusta il n. I dell’O del 28 mar. 2001 (RU 2001 1337). Vedi anche l’art. 315d
-qui appresso.
-Introdotto dal n. I dell’O del 23 giu. 2004 (RU 2004 3065).
-Nuovo testo giusta il n. I dell’O del 20 dic. 2000 (RU 2001 259).
-Introdotto dal n. I dell’O del 20 dic. 2000 (RU 2001 259). Nuovo testo giusta il n. I dell’O
-del 28 mar. 2001 (RU 2001 1337).
-RS 916.472
-[RU 1967 2100, 1971 371, 1974 840 1130, 1976 1136, 1977 1194 art. 84 cpv. 1,
-1978 325, 1980 1064, 1981 572 art. 72 n. 4, 1982 1300, 1984 1039, 1985 1346,
-1988 206 800 art. 89 n. 4, 1990 375, 1991 370 all. n. 22 1333, 1993 920 art. 29
-n. 4 3373].
-
-Ordinanza sulle epizoozie
-
-916.401
-
 2. L’ordinanza del 20 aprile 1988261 concernente l’importazione, il transito e
 l’esportazione di animali e prodotti animali è modificata come segue:
 Art. 1 n. 1 lett. gbis
@@ -8331,6 +8408,27 @@ e ai suini solo a partire dal 1° luglio 1999.262
 
 1998 per l’esecuzione degli articoli 61 capoversi 1 e 2 (Obbligo di notifica), 62–64
 (Primi provvedimenti), 202 (Lotta) e 203 (Movimento di animali).
+
+259
+260
+
+RS 916.472
+[RU 1967 2100, 1971 371, 1974 840 1130, 1976 1136, 1977 1194 art. 84 cpv. 1,
+1978 325, 1980 1064, 1981 572 art. 72 n. 4, 1982 1300, 1984 1039, 1985 1346,
+1988 206 800 art. 89 n. 4, 1990 375, 1991 370 all. n. 22 1333, 1993 920 art. 29
+n. 4 3373].
+261 [RU 1988 800, 1990 1357, 1993 920 art. 29 n. 5 3384 all. 4 n. 6, 1995 2050, 1997 1121,
+1998 1575 all. n. 3, 1999 303 n. I 19, 2001 1337 all. n. 5 3294 n. II 16, 2002 1411 4065 n.
+III 2, 2003 1598, 2004 3113, 2005 5493 n. II 4, 2006 3951 4705 n. II 104, 2007 1469 all.
+4 n. 60. RU 2007 1847 art. 50].
+262 Nuovo testo giusta il n. I dell’O del 25 giu. 1997 (RU 1997 1568).
+
+116
+
+Ordinanza sulle epizoozie
+
+916.401
+
 3 I laboratori riconosciuti ufficialmente secondo il diritto previgente per la diagnosi
 
 ufficiale delle epizoozie devono essere accreditati conformemente all’articolo 312
@@ -8355,22 +8453,7 @@ a.
 
 agli animali neonati della specie bovina, dal 1° ottobre 1999;
 
-261
-
-[RU 1988 800, 1990 1357, 1993 920 art. 29 n. 5 3384 all. 4 n. 6, 1995 2050, 1997 1121,
-1998 1575 all. n. 3, 1999 303 n. I 19, 2001 1337 all. n. 5 3294 n. II 16, 2002 1411 4065 n.
-III 2, 2003 1598, 2004 3113, 2005 5493 n. II 4, 2006 3951 4705 n. II 104, 2007 1469 all.
-4 n. 60. RU 2007 1847 art. 50].
-262 Nuovo testo giusta il n. I dell’O del 25 giu. 1997 (RU 1997 1568).
-263 Introdotto dal n. I dell’O del 16 set. 1996 (RU 1996 2559).
-264 Introdotto dal n. I dell’O del 15 mar. 1999, in vigore dal 1° lug. 1999 (RU 1999 1523).
-
-115
-
-916.401
 b.
-
-Agricoltura
 
 agli animali neonati delle specie ovina, caprina e suina nonché alla selvaggina dell’ordine degli artiodattili detenuta in recinti, esclusi gli animali di
 giardini zoologici, dal 1° aprile 2000 (art. 10).
@@ -8395,7 +8478,29 @@ registro degli animali alla banca dati sul traffico di animali (art. 14 cpv. 2 l
 2 Per i vitelli neonati, l’obbligo di annunciare è applicabile a partire dal 1° ottobre
 
 1999.
+263
+264
+265
+266
+
+Introdotto dal n. I dell’O del 16 set. 1996 (RU 1996 2559).
+Introdotto dal n. I dell’O del 15 mar. 1999, in vigore dal 1° lug. 1999 (RU 1999 1523).
+Introdotta dal n. I dell’O del 28 mar. 2001 (RU 2001 1337).
+Nuovo testo giusta l’art. 16 dell’O del 18 ago. 1999 concernente la banca dati sul traffico
+di animali, in vigore dal 1° ott. 1999 [RU 1999 2622].
+267 Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
+(RU 2005 5647).
+268 Introdotto dall’art. 16 dell’O del 18 ago. 1999 concernente la banca dati sul traffico di
+animali, in vigore dal 1° ott. 1999 [RU 1999 2622].
+269 Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
+(RU 2005 5647).
+
+117
+
+916.401
 Art. 315c270
+
+Agricoltura
 
 Disposizioni transitorie della modifica del 20 dicembre 2000
 
@@ -8414,32 +8519,7 @@ zati per il foraggiamento di animali non ruminanti fino al 28 febbraio 2001.
 
 ruminanti possono essere utilizzati per il foraggiamento degli effettivi di cui
 all’articolo 183 capoverso 4 fino al 28 febbraio 2001.
-
-265
-266
-267
-268
-269
-270
-
-116
-
-Introdotta dal n. I dell’O del 28 mar. 2001 (RU 2001 1337).
-Nuovo testo giusta l’art. 16 dell’O del 18 ago. 1999 concernente la banca dati sul traffico
-di animali, in vigore dal 1° ott. 1999 [RU 1999 2622].
-Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5647).
-Introdotto dall’art. 16 dell’O del 18 ago. 1999 concernente la banca dati sul traffico di
-animali, in vigore dal 1° ott. 1999 [RU 1999 2622].
-Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5647).
-Introdotto dal n. I dell’O del 20 dic. 2000 (RU 2001 259).
-
-Ordinanza sulle epizoozie
-
 Art. 315d271
-
-916.401
 
 Disposizione transitoria della modifica del 28 marzo 2001
 
@@ -8474,8 +8554,24 @@ c.
 
 le stalle siano pulite e disinfettate.
 
-3 Per le aziende detentrici di animali da ingrasso il veterinario cantonale ordina una
+270
+271
+272
+273
 
+118
+
+Introdotto dal n. I dell’O del 20 dic. 2000 (RU 2001 259).
+Introdotto dal n. I dell’O del 28 mar. 2001 (RU 2001 1337).
+Introdotto dal n. I dell’O del 9 apr. 2003 (RU 2003 956).
+Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
+(RU 2005 5647).
+
+Ordinanza sulle epizoozie
+
+916.401
+
+3 Per le aziende detentrici di animali da ingrasso il veterinario cantonale ordina una
 sospensione di 14 giorni dell’ingrasso nonché la pulizia e la disinfezione delle stalle.274
 4 Gli effettivi di suini sono da sorvegliare:
 
@@ -8494,25 +8590,6 @@ su ordine del veterinario cantonale (ingrassi misti).
 5 Il detentore di animali che consegna gli animali come pure il trasportatore e il
 
 commerciante di bestiame attestano con la loro firma che gli animali da loro forniti
-271
-272
-273
-
-Introdotto dal n. I dell’O del 28 mar. 2001 (RU 2001 1337).
-Introdotto dal n. I dell’O del 9 apr. 2003 (RU 2003 956).
-Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5647).
-274 Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5647).
-275 Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5647).
-
-117
-
-916.401
-
-Agricoltura
-
 agli effettivi riconosciuti indenni da PE/APP provengono parimenti da siffatti effettivi. Anche durante il trasporto, questi animali non devono avere alcun contatto con
 suini che non provengono da effettivi riconosciuti indenni da PE/APP.
 Art. 315f276
@@ -8541,8 +8618,18 @@ Entrata in vigore
 colo 8.
 2 L’entrata in vigore dell’articolo 8 è determinata più tardi.
 
-276
+274
 
-118
+Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
+(RU 2005 5647).
+275 Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
+(RU 2005 5647).
+276 Introdotto dal n. I dell’O del 23 giu. 2004 (RU 2004 3065).
 
-Introdotto dal n. I dell’O del 23 giu. 2004 (RU 2004 3065).
+119
+
+916.401
+
+120
+
+Agricoltura
