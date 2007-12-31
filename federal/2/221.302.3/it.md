@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/534"
 title: "Ordinanza del 22 agosto 2007 sull'abilitazione e la sorveglianza dei revisori (Ordinanza sui revisori, OSRev)"
 short: "OSRev"
 lang: "it"
-version: "2007-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20070901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-534-20070901-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-534-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’abilitazione e la sorveglianza dei revisori
 221.302.3
 
 (Ordinanza sui revisori, OSRev)1
-del 22 agosto 2007 (Stato 1° settembre 2007)
+del 22 agosto 2007 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10 capoverso 2, 15 capoverso 2, 21 capoverso 3, 33 capoverso 2,
@@ -107,8 +107,8 @@ gli atti di carenza beni esistenti.
 
 Art. 5
 
-Conclusione di una formazione universitaria o di una formazione in
-una scuola universitaria professionale
+Conclusione di una formazione universitaria o di una formazione
+in una scuola universitaria professionale
 
 Una formazione universitaria o una formazione in una scuola universitaria professionale è considerata conclusa con l’ottenimento di un bachelor, di un master, della
 patente di avvocato o di una licenza.
@@ -1031,95 +1031,60 @@ Art. 5f
 7. Ordinanza del 18 aprile 198417 sulla previdenza professionale
 per la vecchiaia, i superstiti e l’invalidità
 Art. 33
+...
+Art. 36 cpv. 3
+...
 
-Condizioni
-
-1 Possono esercitare la funzione di ufficio di controllo di istituti di previdenza pro-
-
-fessionale, fatto salvo il capoverso 3, le persone fisiche e le imprese di revisione che
-sono state abilitate dall’Autorità federale di sorveglianza dei revisori in quanto periti
-revisori ai sensi della legge del 16 dicembre 200518 sui revisori.
-2 Alla condizione prevista dal capoverso 1, il Controllo federale delle finanze e i
-
-controlli cantonali delle finanze possono pure esercitare la funzione di ufficio di
-controllo.
 14
 15
 16
 17
-18
 
 16
 
 RS 312.3. Le modifiche qui appresso sono inserite nell’O menzionata.
 RS 442.13. La modifica qui appresso è inserita nella O menzionata.
 RS 747.301. La modifica qui appresso è inserita nella O menzionata.
-RS 831.441.1
-RS 221.302
+RS 831.441.1. Le modifiche qui appresso sono inserite nell’O menzionata.
 
 Ordinanza sui revisori
 
 221.302.3
 
-3 Possono esercitare la funzione di ufficio di controllo di fondazioni di investimento
-
-soltanto le imprese di revisione che sono state abilitate dall’Autorità federale di
-sorveglianza dei revisori in quanto imprese di revisione sotto sorveglianza statale ai
-sensi della legge del 16 dicembre 2005 sui revisori.
-Art. 36 cpv. 3
-3 L’ufficio di controllo è tenuto ad informare senza indugio l’autorità di vigilanza se la
-
-situazione dell’istituto di previdenza richiede un intervento rapido, se il suo mandato
-scade o se l’Autorità federale di sorveglianza dei revisori gli revoca l’abilitazione ai
-sensi della legge del 16 dicembre 200519 sui revisori.
-
-8. Ordinanza del 27 giugno 199520 sull’assicurazione malattie
+8. Ordinanza del 27 giugno 199518 sull’assicurazione malattie
 Art. 86
-
-Organo di revisione
-
-1 Ogni assicuratore designa un organo di revisione esterno.
-2 Nella misura in cui non vi siano disposizioni speciali applicabili agli assicuratori, si
-
-applicano per analogia le disposizioni del Codice delle obbligazioni21 sull’ufficio di
-revisione della società anonima.
-3 Possono fungere da organo di revisione:
-
-a.
-
-persone fisiche e imprese di revisione abilitate in quanto periti revisori ai sensi
-della legge del 16 dicembre 200522 sui revisori;
-
-b.
-
-per le casse malati di diritto pubblico: i controlli delle finanze dell’amministrazione pubblica, se sono abilitati secondo la lettera a.
-
-4 La responsabilità dell’organo di revisione soggiace alle disposizioni applicabili al
-
-diritto della società anonima (art. 755 segg. del Codice delle obbligazioni).
-5 Se, malgrado intimazione, l’assicuratore non ha designato alcun organo di revisione,
-
-quest’ultimo è scelto dall’UFSP.
-6 Se un organo di revisione non adempie più le esigenze di cui ai capoversi 1–3 oppure
-
-se assolve il proprio compito soltanto in parte o non lo assolve affatto, l’assicuratore
-deve designarne un altro.
-7 L’UFSP può impartire agli assicuratori istruzioni circa il mandato da conferire
-
-all’organo di revisione.
+...
 Art. 87 cpv. 1
-1 L’organo di revisione effettua ogni anno una revisione ordinaria secondo le dispo-
+...
+Art. 88 cpv. 1 e 2
+...
+Disposizione transitoria relativa alla modifica del 22 agosto 2007
+...
 
-sizioni del Codice delle obbligazioni23 e della presente ordinanza. Esamina inoltre se
+9. Ordinanza del 24 settembre 200419
+sul gioco d’azzardo e le case da gioco
+Art. 75 cpv. 1, 1bis e 1ter
+....
+
+10. Ordinanza del 22 novembre 200620
+sugli investimenti collettivi di capitale
+Art. 136
+...
+
+11. Ordinanza del 9 novembre 200521
+sulla sorveglianza delle imprese di assicurazione private
+Art. 14 cpv. 2
+...
+
+18
 19
 20
 21
-22
 
-RS 221.302
-RS 832.102
-RS 220
-RS 221.302
+RS 832.102. Le modifiche qui appresso sono inserite nell’O menzionata.
+RS 935.521. Le modifiche qui appresso sono inserite nell’O menzionata.
+RS 951.311. La modifica qui appresso è inserita nella O menzionata.
+RS 961.011. Le modifiche qui appresso sono inserite nell’O menzionata.
 
 17
 
@@ -1127,72 +1092,6 @@ RS 221.302
 
 Disposizioni di complemento e d’applicazione del Codice delle obbligazioni
 
-l’amministrazione offre tutte le garanzie d’una gestione corretta e regolare, segnatamente se la sua organizzazione è adeguata e se si attiene alle disposizioni legali e
-interne. In singoli casi, l’UFSP può stabilire altri punti da verificare.
-Art. 88 cpv. 1 e 2
-1 L’organo di revisione stende su ogni revisione annua un rapporto conforme alle
-
-disposizioni del Codice delle obbligazioni24.
-2 Due esemplari originali completi e identici di ogni rapporto devono essere trasmessi
-
-sia al competente organo dell’assicuratore sia all’UFSP. I rapporti sulla revisione
-annua devono essere trasmessi all’UFSP entro il 31 maggio dell’anno seguente e i
-rapporti sulle revisioni intermedie entro tre mesi dalle corrispettive effettuazioni.
-Disposizione transitoria relativa alla modifica del 22 agosto 2007
-Le disposizioni della presente ordinanza relative all’ufficio di revisione valgono a
-partire dal primo esercizio annuale che inizia con l’entrata in vigore della presente
-modifica o in seguito.
-
-9. Ordinanza del 24 settembre 200425
-sul gioco d’azzardo e le case da gioco
-Art. 75 cpv. 1, 1bis e 1ter
-1 Le case da gioco sottopongono ogni anno i loro conti annuali a un ufficio di revi-
-
-sione indipendente dal profilo economico e giuridico, nell’ambito di una revisione
-ordinaria. Possono esercitare la funzione di ufficio di revisione le imprese di revisione
-che dispongono di un’abilitazione di perito revisore ai sensi della legge del
-16 dicembre 200526 sui revisori.
-1bis Gli onorari annui derivanti da servizi di revisione e da altri servizi prestati a
-singole case da gioco e a società a esse collegate tramite direzione unica (gruppo) non
-devono superare il 10 per cento del totale degli onorari delle imprese di revisione.
-1ter Sono abilitate in quanto capi revisori le persone fisiche:
-
-23
-24
-25
-26
-
-18
-
-a.
-
-abilitate in quanto periti revisori secondo la legge del 16 dicembre 2005 sui
-revisori;
-
-b.
-
-che dispongono di conoscenze approfondite in ambito di case da gioco e di
-esperienza in materia di revisione di case da gioco o di imprese attinenti a un
-altro ambito regolamentato.
-
-RS 220
-RS 220
-RS 935.521
-RS 221.302
-
-Ordinanza sui revisori
-
-221.302.3
-
-10. Ordinanza del 22 novembre 200627
-sugli investimenti collettivi di capitale
-Art. 136
-...
-
-11. Ordinanza del 9 novembre 200528
-sulla sorveglianza delle imprese di assicurazione private
-Art. 14 cpv. 2
-...
 Art. 113
 ...
 Art. 114 cpv. 1, frase introduttiva e lett. b
@@ -1204,16 +1103,4 @@ Art. 116
 Art. 216a
 ...
 
-27
-28
-
-RS 951.311. La modifica qui appresso è inserita nella O menzionata.
-RS 961.011. Le modifiche qui appresso sono inserite nell’O menzionata.
-
-19
-
-221.302.3
-
-20
-
-Disposizioni di complemento e d’applicazione del Codice delle obbligazioni
+18
