@@ -1,272 +1,802 @@
 ---
 jurisdiction: "TG"
 number: "411.11"
-title: "Gesetz über die Volksschule und den Kindergarten"
+title: "Gesetz über die Volksschule"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/86050/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/86051/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17505"
 format: "pdf"
 ---
 
 411.11
 
-Gesetz über die Volksschule und den Kindergarten
-vom 23. Mai 1995 1)
+Gesetz über die Volksschule
+vom 29. August 2007 1)
 
 I. Allgemeine Bestimmungen
 § 1
-Kindergarten und Volksschule fördern die individuellen geistigen, musischen und körperlichen Fähigkeiten der Kinder und erziehen sie zu selbständigem und verantwortungsvollem Handeln in der Gemeinschaft.
-§ 1a 2)
-Der Kanton legt für die Volksschule und den Kindergarten Qualitätsanforderungen fest, überprüft deren Erfüllung und kann zur Behebung von
-Mängeln Weisungen erteilen.
-§ 2
-Der Kindergarten unterstützt die Eltern in der Erziehung der Kinder. Er
-fördert die soziale, psychische und körperliche Entwicklung der noch
-nicht schulpflichtigen und noch nicht schulfähigen Kinder. Er ist dem
-Entwicklungsstand der Kinder entsprechend zu führen.
+1
+Die Volksschule besteht aus Kindergarten, Primarschule und Sekundarschule. Sie ist obligatorisch.
 2
-In den Kindergarten sind Kinder des letzten noch nicht schulpflichtigen
-Jahrganges sowie die von der Volksschule zurückgestellten Kinder aufzunehmen. Den Schulgemeinden ist es freigestellt, auch Kinder des zweitletzten noch nicht schulpflichtigen Jahrganges aufzunehmen.
-3
-Der Besuch ist freiwillig und unentgeltlich. Fremdsprachige Kinder im
-Vorschulalter sowie von der Volksschule zurückgestellte Kinder können
-zum Besuch des Kindergartens verpflichtet werden.
-4
-Der Eintritt erfolgt in der Regel auf Beginn des Schuljahres. Die in den
-Kindergarten eingetretenen Kinder sind bezüglich ihrer Rechte und
-Pflichten den Volksschülern gleichgestellt.
+Der Besuch öffentlicher Schulen ist für Kinder, die im Kanton wohnhaft
+sind, unentgeltlich.
+§ 2
+Die Volksschule fördert die geistigen, seelischen und körperlichen
+Fähigkeiten der Kinder. In Ergänzung zum Erziehungsauftrag der Eltern
+erzieht sie die Kinder nach christlichen Grundsätzen und demokratischen
+Werten zu selbständigen, lebenstüchtigen Persönlichkeiten und zu Verantwortungsbewusstsein gegenüber den Mitmenschen und der Umwelt.
+§ 3
+Der Kanton legt unter Anhörung der Schulgemeinden für die Volksschule
+Qualitätsanforderungen fest, überprüft deren Erfüllung und kann zur Behebung von Mängeln Weisungen erteilen.
+§ 4
+In der Volksschule wird Chancengleichheit angestrebt und den besonderen
+Bedürfnissen der Kinder Rechnung getragen.
+§ 5
+Der Kanton betreibt Bildungsplanung und fördert die Bildungsforschung
+sowie die Schulentwicklung.
+2
+Er arbeitet mit anderen Kantonen sowie dem Bund zusammen und kann
+sich an Projekten der Erziehungsdirektorenkonferenz beteiligen.
 1
 
-Ziel
+Volksschule
+
+Ziele
 
 Qualität
 
-Kindergarten
+Chancengleichheit und
+besondere
+Bedürfnisse
 
-1) In Kraft gesetzt auf den 1. Januar 1996.
-2) Fassung gemäss G vom 31. August 2005, in Kraft gesetzt auf den 1. Januar
+Planung,
+Forschung und
+Entwicklung
 
-2006.
+1) In Kraft gesetzt auf den 1. Januar 2008.
 
-1/2006
+1/2008
 
 1
 
 411.11
 
-Volksschule
+Volksschule - G
 
-Organisation der
-Sekundarschule
+3
 
-Zusammenarbeit
+Aufsicht
 
-Volksschule und Kindergarten - G
+Beratung
 
-§ 3
-1)1 Die Volksschule besteht aus der Primarschule und der Sekundarschule.
+Weiterbildung
+
+Schulversuche
+
+Grenzgebiete
+
+Der Regierungsrat kann entsprechende Vereinbarungen abschliessen.
+
+§ 6
+Der Regierungsrat regelt die Aufsicht.
+§ 7
+Der Kanton sorgt für eine angemessene Beratung von Lehrpersonen,
+Schulleitungen, Schulbehörden und Erziehungsberechtigten in schulischen Belangen. Leistungen, die über ein Grundangebot hinausreichen,
+sind in der Regel kostenpflichtig.
+§ 8
+Kanton und Schulgemeinden fördern die Weiterbildung der Lehrpersonen,
+Schulleitungen und Schulbehörden.
+§ 9
+1
+Zur Beschaffung von Entscheidungsgrundlagen können vom Departement Schulversuche angeordnet oder bewilligt werden, soweit die Erreichung der Ziele des Bildungswesens gewährleistet bleibt.
 2
-Die Primarschule dauert sechs Jahre. Sie legt die Grundlagen für die
-schulische Bildung. Sie vermittelt elementare Kenntnisse, Fertigkeiten
-und Haltungen.
-1)3 Die Sekundarschule dauert drei Jahre. Sie festigt und erweitert das in
-der Primarschule Gelernte und rundet die Bildung an der Volksschule ab.
-Sie trägt den Unterschieden in der Leistungsfähigkeit, im Lerntempo und
-in den Bildungsbedürfnissen Rechnung. Sie führt auf Berufslehren und
-weiterführende Schulen hin.
-§ 3a 1)
+Schulversuche, die von der Schulgesetzgebung abweichen, werden nach
+Rücksprache mit den Schulgemeinden durch den Regierungsrat geregelt.
+3
+Schulversuche sind zeitlich und im Umfang zu begrenzen. Sie sind zu
+überwachen und auszuwerten.
+§ 10
+Bei besonderen Verhältnissen in Grenzgebieten kann der Regierungsrat
+für den Schulbesuch Regelungen treffen, die von der Schulgesetzgebung
+abweichen. Er kann mit anderen Kantonen Vereinbarungen treffen.
+
+II. Schulorganisation
+Kindergarten
+
+2
+
+§ 11
+Der Kindergarten umfasst zwei Jahre. Er bereitet auf die Primarschule
+vor.
+
+1/2008
+
+Volksschule - G
+
+§ 12
+Die Primarschule umfasst sechs Jahre. Sie legt die Grundlagen der schulischen Bildung. Sie vermittelt elementare Kenntnisse, Fertigkeiten und
+Haltungen.
+§ 13
+Die Sekundarschule umfasst drei Jahre. Sie festigt und erweitert das in der
+Primarschule Gelernte und rundet die Bildung der Volksschule ab. Sie
+bereitet auf berufliche Ausbildung und weiterführende Schulen vor.
+§ 14
 1
 Die Sekundarschule gliedert sich in zwei Typen, einen mit grundlegenden und einen mit erweiterten Anforderungen.
 2
 Mindestens in Mathematik und einer Fremdsprache wird der Unterricht
 in Niveaus geführt.
 3
-Soweit anderweitig ein hoher Grad an Individualisierung gewährleistet
-ist, kann der Regierungsrat einen Verzicht auf Typengliederung oder
-Niveauführung vorsehen.
+Soweit anderweitig ein hoher Grad an binnendifferenziertem Unterricht
+gewährleistet ist, kann der Regierungsrat einen Verzicht auf Typengliederung oder Niveauführung vorsehen.
 4
-Die Durchlässigkeit ist gewährleistet.
-§ 4
-Die Stufen und Typen der Volksschule arbeiten untereinander sowie mit
-dem Kindergarten und den weiterführenden Schulen zusammen. Der
-Regierungsrat kann für besondere Formen der Zusammenarbeit Beiträge
-gewähren und besondere Formen der Unterrichtsorganisation bewilligen
-oder anordnen.
-
-II. Schulpflicht
-Schuleintritt
-
-§ 5
+Die Durchlässigkeit ist zu gewährleisten.
+§ 15
 1
-Kinder, die bis zum 30. April das sechste Altersjahr vollendet haben,
-werden auf Beginn des neuen Schuljahres schulpflichtig.
-
-1) Fassung gemäss G vom 23. Februar 2005, in Kraft gesetzt auf den 1. Januar
-
-2006.
-
+Der Regierungsrat regelt den Übertritt in die Sekundarschule sowie den
+Typen- und Niveauwechsel auf dieser Stufe.
 2
+Beim Übertritt beantragt die abgebende Klassenlehrperson der für die
+Sekundarschule verantwortlichen Gemeinde die Zuweisung eines Kindes
+zu Typ und Niveau. Bei fehlendem Einverständnis mit dem Antrag kann
+eine Prüfung abgelegt werden.
+§ 16
+Der Regierungsrat kann Bildungsaufgaben für Kinder mit besonderen
+Bedürfnissen, namentlich für behinderte oder für besonders begabte
+Kinder, kantonal selbst erfüllen oder einzelnen Gemeinden oder privaten
+Institutionen übertragen.
+§ 17
+Bei Bedarf können Schulen mit besonderer Unterrichtszeit, mit Betreuung
+und gemeinschaftlicher Verpflegung eingerichtet werden.
 
-1/2006
-
-Volksschule und Kindergarten - G
+1/2008
 
 411.11
 
-1)2 Aus wichtigen Gründen kann der Schuleintritt um ein Jahr vorgezogen
-oder hinausgeschoben werden. Für den Entscheid kann ein psychologisches Gutachten des zuständigen kantonalen Dienstes eingeholt werden.
+Primarschule
 
-§ 6
-Die Schulpflicht ist in der Schulgemeinde zu erfüllen, in der ein Kind mit
-Zustimmung des Inhabers der elterlichen Gewalt wohnt.
+Sekundarschule
 
-Schulort
+Organisation der
+Sekundarschule
 
-§ 7 1)
-Aus wichtigen Gründen kann die Schulaufsicht ein Kind einer anderen
-Abteilung oder einem anderen Schulort zuteilen. Erwachsen der aufnehmenden Schulgemeinde Mehrkosten, kann sie diese der Schulgemeinde in
-Rechnung stellen, in der das Kind wohnt.
+Übertritt und
+Wechsel
 
-Wechsel der
-Abteilung oder
-des Schulortes
+Schulen für
+besondere
+Bildungsaufgaben
 
-§ 8
-Besucht ein schulpflichtiges Kind keine öffentliche Schule, ist der Schulbehörde 1) ein anderweitiger der Volksschule entsprechender Unterricht
-nachzuweisen.
-§ 9
-2)1 An der Primarschule und an der Sekundarschule darf je einmal
-repetiert werden.
-1)2 Ist ein Kind in der Regelklasse dauernd überfordert, ist es in eine Sonderklasse oder Sonderschule einzuweisen, sofern seine Schulschwierigkeiten nicht mit anderen Massnahmen behoben werden können.
-§ 10 1)
-Kinder mit besonderen Begabungen können eine Klasse überspringen.
-Der Entscheid ist aufgrund eines psychologischen Gutachtens des zuständigen kantonalen Dienstes und unter Beizug der Schulaufsicht zu treffen.
+Tagesschulstrukturen
+
+3
+
+411.11
+
+Übertrittsausweise und
+Weitergabe von
+Schülerdaten
+
+Zusammenarbeit
+in der Schule
+
+Zusammenarbeit
+mit privaten oder
+ausserkantonalen
+Bildungsstätten
+
+Zusammenwirken
+mit Erziehungsberechtigten
+
+4
+
+Volksschule - G
+
+§ 18
+Beim Übertritt in eine andere Schule oder beim Wechsel des Schulortes
+ist dem Schüler oder der Schülerin ein Ausweis über den bisherigen
+Schulbesuch auszustellen.
+2
+Dieser Ausweis ist zusammen mit Personalblättern und allfälligen
+Untersuchungsbefunden sowie weiteren Schülerdaten der neuen Behörde
+zuzustellen.
+3
+Lehrbetriebe dürfen im Falle einer Bewerbung über beruflich
+bedeutsame Kompetenzen informiert werden, sofern auch die betroffene
+Person in gleicher Weise informiert wird.
+1
+
+§ 19
+1
+Die Stufen und Typen der Volksschule arbeiten untereinander sowie mit
+den Trägern der weiterführenden Bildungsgänge zusammen. Der Regierungsrat sorgt für die Koordination.
+2
+Der Regierungsrat kann für besondere Formen der Zusammenarbeit
+Beiträge gewähren und besondere Formen der Unterrichtsorganisation
+bewilligen oder anordnen.
+§ 20
+1
+Der Regierungsrat regelt die Zusammenarbeit mit privaten oder ausserkantonalen Bildungsstätten.
+2
+Er beschliesst über die Beteiligung an solchen Stätten und kann Leistungsvereinbarungen abschliessen.
+§ 21
+1
+Die Volksschule arbeitet mit den Erziehungsberechtigten zusammen. Sie
+sorgt für eine angemessene Information und einen regelmässigen Kontakt.
+Die Schulbehörde regelt Besprechungen und Schulbesuche und kann
+diese obligatorisch erklären.
+2
+Der Kanton und die Schulgemeinden fördern die Mitwirkung der Erziehungsberechtigten und die Elternbildung.
+3
+Erziehungsberechtigte haben das Recht zu Unterrichtsbesuchen. Diese
+müssen mit der Lehrperson abgesprochen werden.
+4
+Die Erziehungsberechtigten stehen für Kontakte bereit und unterstützen
+die Volksschule, namentlich bei der Umsetzung schulischer Massnahmen.
+Sie nehmen obligatorisch erklärte Schulbesuche wahr und informieren
+über Kind und Familie, soweit dies der schulische Erziehungs- und
+Bildungsauftrag erfordert.
+
+1/2008
+
+Volksschule - G
+
+411.11
+
+Die Erziehungsberechtigten halten die Kinder zum Schulbesuch, zu
+respektvollem Verhalten und zur Befolgung angeordneter Massnahmen
+an. Sie sorgen dafür, dass die Kinder ausgeruht, verpflegt und pünktlich in
+der Schule erscheinen.
+
+5
+
+§ 22
+Werden in der Schule Anzeichen dafür festgestellt, dass Erziehungsberechtigte ihre Aufgabe vernachlässigen oder damit überfordert sind,
+informiert die Schulbehörde die Vormundschaftsbehörde.
+
+Erziehungsprobleme
+
+§ 23
+Erziehungsberechtigte, welche Pflichten verletzen, die sich aus der Schulgesetzgebung ergeben, werden auf Antrag der Schulbehörde mit Busse
+bestraft.
+
+Pflichtverletzungen
+
+§ 24
+Schulhausplätze sollen zum Spielen geeignet sein und für diesen Zweck
+grundsätzlich auch ausserhalb der Schulzeit benützt werden dürfen.
+2
+In Schulgebäuden gilt ein generelles Rauchverbot.
+
+Schulhausplätze
+und Schulgebäude
+
+1
+
+§ 25
+1
+Für die Aufsicht über den Schulweg sind grundsätzlich die Erziehungsberechtigten verantwortlich.
+2
+Bei unzumutbaren Schulwegen sorgen die Schulbehörden für Abhilfe.
+Sie sind bestrebt, Verkehrsgefahren so weit als möglich herabzusetzen.
+3
+Fussmarsch und Fahrradbenutzung gehen dem Schülertransport vor.
+§ 26
+Besucht ein volksschulpflichtiges Kind keinen öffentlichen Kindergarten
+oder keine öffentliche Schule, ist ein gleichwertiger Unterricht nachzuweisen.
+2
+Der Regierungsrat kann die Gleichwertigkeit regeln.
+3
+Die Kosten für das Schliessen allfälliger Lücken bei Übertritten in die
+öffentliche Schule können den Erziehungsberechtigten auferlegt werden.
+
+Schulweg
+
+1
 
 Private Schulung
 
-Kinder mit Schulschwierigkeiten
+§ 27
+Private Schulen und Kindergärten bedürfen einer Bewilligung des
+Regierungsrates. Sie unterstehen der staatlichen Aufsicht.
+
+Private Schulen
+
+1
+
+1/2008
+
+5
+
+411.11
+
+Volksschule - G
+
+Der Regierungsrat regelt die Bewilligungsvoraussetzungen. Bewilligungen können mit Auflagen oder Bedingungen verbunden werden.
+2
+
+Bibliotheken
+
+Beiträge an
+Jugendmusikschulen
+
+§ 28
+Die Schulgemeinden unterhalten an Primar- und Sekundarschulen Bibliotheken oder gewährleisten den Zugang zu geeigneten Bibliotheken.
+Die freiwillige Lektüre ist zu fördern.
+§ 29
+Der Kanton leistet anerkannten Jugendmusikschulen Beiträge von vierzig
+Prozent an den anrechenbaren Betriebsaufwand.
+
+III. Unterricht und Schulpflicht
+Unterricht
+
+Lehrpläne und
+Stundentafeln
+
+Abteilungsgrössen
+
+Lehrmittel und
+Verbrauchsmaterial
+
+6
+
+§ 30
+1
+Der Unterricht hat sich den jeweiligen Zeit- und Lebensanforderungen
+anzupassen.
+2
+Er ist nach Anlage und Neigung der Kinder teils gemeinschaftlich und
+teils individuell zu gestalten.
+3
+Er ist auf Montag bis Freitag zu verteilen. An einem dieser Tage, in
+Kindergarten und Primarschule am Mittwoch, muss der Nachmittag
+unterrichtsfrei sein.
+§ 31
+1
+Lehrpläne enthalten die Ziele für Unterrichtsfächer und Fachgruppen,
+Stundentafeln die entsprechende Aufteilung der Unterrichtszeit.
+2
+Der Regierungsrat erlässt die Lehrpläne und Stundentafeln.
+3
+Die Lehrpläne sind aufeinander abzustimmen und nach Möglichkeit
+interkantonal zu koordinieren.
+§ 32
+Der Regierungsrat regelt die Minimal- und Maximalgrössen für eine Abteilung.
+§ 33
+1
+Die Schulgemeinden stellen die Lehrmittel und in der Regel auch das
+Verbrauchsmaterial unentgeltlich zur Verfügung
+
+1/2008
+
+Volksschule - G
+
+411.11
+
+Das Departement kann Lehrmittel als obligatorisch erklären und Weisungen zur Abgabe von Verbrauchsmaterial erlassen.
+2
+
+§ 34
+Kinder und Jugendliche der Primar- und Sekundarschule haben Anspruch auf eine periodische Beurteilung in Form eines Zeugnisses. Das
+Departement erlässt die erforderlichen Bestimmungen.
+2
+Auf Verlangen ist am Ende der Schulzeit ausserdem ein Ausweis auszustellen, in dem ausschliesslich die Art und Dauer des Schulbesuches
+festgehalten ist.
+1
+
+§ 35
+1
+Das Schuljahr umfasst 40, ausnahmsweise 41 Unterrichtswochen.
+2
+Der Regierungsrat legt den Beginn des Schuljahres für alle Schulen
+einheitlich fest.
+3
+Er regelt die Ferientermine.
+§ 36
+1
+Die öffentliche Schule ist in der Schulgemeinde zu besuchen, in der ein
+Kind wohnt oder sich tatsächlich aufhält.
+2
+Aus wichtigen Gründen kann die Schulaufsicht ein Kind einer anderen
+Abteilung oder einem anderen Ort zuteilen. Das Departement kann bei
+Gemeindewechseln eine finanzielle Abgeltung festlegen.
+3
+Der Unterricht kann zeitweise ausserhalb der Schulgemeinde durchgeführt werden, namentlich in Form von Klassenverlegungen, Exkursionen oder Lagern.
+§ 37
+1
+Bei Vollendung des vierten Altersjahres bis zum 31. Juli ist ab dem
+neuen Schuljahr der Kindergarten zu besuchen, bei Vollendung des
+sechsten Altersjahres die Primarschule.
+2
+Aus wichtigen Gründen kann der Eintritt in Kindergarten oder Primarschule um ein Jahr vorgezogen oder hinausgeschoben werden.
+§ 38
+Die Schulpflicht an der Primar- und Sekundarschule dauert neun Jahre.
+2
+Wenn triftige Gründe vorliegen, kann das Departement die vorzeitige
+Entlassung aus der Schulpflicht bewilligen.
+1
+
+1/2008
+
+Beurteilung
+
+Schuljahr und
+Ferien
+
+Schulort
+
+Eintritt in
+Kindergarten und
+Primarschule
+
+Schulpflicht an
+Primar- und
+Sekundarschule
+
+7
+
+411.11
+
+Volksschule - G
+
+Finanzielle
+Beiträge
+
+§ 39
+Für obligatorische Klassenverlegungen, Exkursionen und Lager sowie
+andere Pflichtveranstaltungen können im Umfang der zu Hause anfallenden durchschnittlichen Einsparungen Beiträge erhoben werden.
+
+IV. Schüler und Schülerinnen
+
+Persönliche
+Verhältnisse
+
+Kinder mit
+Auffälligkeiten
+und Schulschwierigkeiten
+
+Abklärung
+
+Besondere
+Schulung von
+Kindern mit
+Behinderungen
+
+8
+
+§ 40
+Lehrpersonen sowie Schulleitungen und Schulbehörden haben die persönlichen Verhältnisse der Kinder im Auge zu behalten.
+§ 41
+1
+Zeigt ein Kind in der Schule erhebliche Leistungs- oder Verhaltensprobleme, sind besondere pädagogische Massnahmen zu ergreifen.
+2
+Der Regierungsrat regelt die Massnahmen. Er legt fest, in welchem Umfang sie anzubieten und wie weit sie kostenlos sind.
+3
+An der Primar- und an der Sekundarschule kann höchstens je einmal
+repetiert werden.
+§ 42
+1
+Der Kanton stellt die unentgeltliche pädagogische und psychologische
+Abklärung von Kindern mit besonderen Bedürfnissen sicher.
+2
+Soweit fachliche oder ärztliche Untersuchungen für die Beurteilung notwendig und zumutbar sind, hat sich die betroffene Person diesen zu
+unterziehen.
+3
+Sind solche Untersuchungen bereits durchgeführt worden, erteilen die
+Untersuchungsorgane der verantwortlichen Stelle auf Anfrage Auskunft.
+§ 43
+1
+Kinder mit Behinderungen können besonders unterrichtet werden.
+2
+Die besondere Schulung obliegt dem Kanton, soweit nicht mit Sonderklassen und anderen schulischen Massnahmen eine angemessene Förderung erreicht werden kann.
+3
+Der Kanton fördert die besondere Schulung von Kindern mit Behinderungen durch Beiträge im Rahmen einer regierungsrätlichen Verordnung.
+
+1/2008
+
+Volksschule - G
+
+411.11
+
+Das Departement kann Kinder mit Behinderungen von der Schulpflicht
+befreien.
+
+4
+
+§ 44
+Kinder mit besonderen Begabungen können eine Klasse überspringen.
+Für den Entscheid ist ein Gutachten des zuständigen kantonalen Dienstes
+einzuholen.
+2
+Der Regierungsrat kann weitere Massnahmen für besonders begabte
+Kinder vorsehen.
+1
+
+§ 45
+1
+Die Schulbehörde kann Schüler und Schülerinnen, deren Verhalten den
+ordentlichen Schulbetrieb erheblich beeinträchtigt, vorübergehend einer
+speziellen Klasse zuweisen.
+2
+Bei fehlender schulischer Leistungsbereitschaft kann sie für längstens
+einen Monat einen Arbeitseinsatz anordnen. Dieser ist von der Schule zu
+begleiten.
+3
+Die Schule bereitet die Wiedereingliederung in die angestammte Klasse
+vor.
+§ 46
+1
+Schulabsenzen gelten nur als entschuldigt, wenn sie aus wichtigen
+Gründen erfolgen. Wichtig sind insbesondere persönliche Gründe wie
+Krankheiten, Unfälle oder die Teilnahme an familiären Fest- oder
+Traueranlässen.
+2
+Entschuldigte und unentschuldigte Absenzen werden im Zeugnis aufgeführt.
+3
+Zur weiteren Regelung des Absenzenwesens erlassen die Schulgemeinden ein Reglement.
 
 Kinder mit
 besonderen
 Begabungen
 
-1) Fassung gemäss G vom 31. August 2005, in Kraft gesetzt auf den 1. Januar
-
-2006.
-
-2) Fassung gemäss G vom 23. Februar 2005, in Kraft gesetzt auf den 1. Januar
-
-2006.
-
-1/2006
-
-3
-
-411.11
-
-Übertritt und
-Wechsel
-
-Unterrichtszeit
+Vorübergehende
+Herausnahme aus
+der Klasse
 
 Schulabsenzen
 
-Volksschule und Kindergarten - G
+§ 47
+Schülern und Schülerinnen ist der Konsum von Tabak und Alkohol in
+Schulgebäuden, auf Schularealen und bei schulischen Anlässen oder
+Unternehmungen untersagt.
 
-§ 11 1)
-Der Regierungsrat regelt den Übertritt in die Sekundarschule sowie den
-Typen- und Niveauwechsel auf dieser Stufe.
-2
-Beim Übertritt beantragt die Klassenlehrkraft der Schulbehörde 2) der
-aufnehmenden Gemeinde, welchem Typ und Niveau ein Kind zugewiesen
-wird. Bei fehlendem Einverständnis mit dem Antrag kann eine Prüfung
-abgelegt werden.
+Tabak- und
+Alkoholverbot
+
+§ 48
+Die Lehrperson kann:
+1. verbotene, gefährliche oder den Unterricht störende Gegenstände zu
+Handen der Erziehungsberechtigten einziehen;
+
+Einziehung und
+Disziplinarmassnahmen
+
 1
 
-§ 12 3)
-1
-Der wöchentliche Unterricht ist auf neun halbe Tage zu verteilen. Die
-Schulbehörde 2) kann Ausnahmen bewilligen.
-2
-Der Regierungsrat erlässt die näheren Bestimmungen.
-§ 13 2)
-1
-Schulabsenzen gelten nur als entschuldigt, wenn sie aus wichtigen Gründen erfolgen. Wichtig sind namentlich persönliche Gründe wie Krankheiten, Unfälle oder die Teilnahme an familiären Fest- oder Traueranlässen.
-2
-Zur weiteren Regelung des Absenzenwesens erlassen die Schulgemeinden ein Reglement.
+1/2008
 
-III. Schulgemeinde
-Aufgaben
-
-§ 14
-1)1 Die Primarschulgemeinde ist für den Kindergarten und die Primarschule zuständig, die Sekundarschulgemeinde für die Sekundarschule sowie
-für das allfällige Führen eines freiwilligen zehnten Schuljahres.
-1)2 Die Volksschulgemeinde erfüllt die Aufgaben der Primar- und der
-Sekundarschulgemeinde.
-3
-Die Schulgemeinden können weitere Aufgaben übernehmen, die der
-Zielsetzung der Schule entsprechen.
-
-1) Fassung gemäss G vom 23. Februar 2005, in Kraft gesetzt auf den 1. Januar
-
-2006.
-
-2) Fassung gemäss G vom 31. August 2005, in Kraft gesetzt auf den 1. Januar
-
-2006.
-
-3) Fassung gemäss G vom 3. Dezember 1997, in Kraft gesetzt auf den 1. August
-
-1998.
-
-4
-
-1/2006
-
-Volksschule und Kindergarten - G
-
-§ 14a 1)
-Zur Leitung der Schulen und Kindergärten werden in der Regel Schulleitungen eingesetzt.
-§ 15
-Das Gesetz über die Organisation der Gemeinden 2) und das Gesetz über
-das Stimm- und Wahlrecht 3) finden für Schulgemeinden Anwendung,
-soweit die Unterrichtsgesetzgebung nichts anderes bestimmt.
-§ 16 4)
-1
-Schulgemeinden können ihre Gebietseinteilung ändern, wenn es die
-Schulzwecke erfordern, insbesondere wenn schulisch bessere oder auf
-lange Sicht wirtschaftlichere Lösungen ermöglicht werden. Die Änderung
-bedarf der Bewilligung des Regierungsrates. Dieser kann Bedingungen
-festlegen.
-2
-Unter den gleichen Voraussetzungen kann der Regierungsrat solche
-Änderungen anordnen und die Bedingungen dazu festlegen. Die beteiligten Schulträger sind anzuhören.
-§ 16a 4)
-Der Kanton fördert insbesondere den Zusammenschluss von Primarschulgemeinden und die Bildung von Volksschulgemeinden, welche den Zielen
-von § 16 Absatz 1 entsprechen.
-§ 16b 4)
-Deckt sich das Gebiet einer Schulgemeinde mit jenem einer Politischen
-Gemeinde, können die Aufgaben der Schulgemeinde der Politischen
-Gemeinde übertragen werden, sofern beide Gemeinden zustimmen.
-2
-Die Übertragung der Aufgaben an die Politische Gemeinde bedarf der
-Bewilligung des Regierungsrates. Dieser kann die Bewilligung mit Bedingungen und Auflagen verbinden.
-1
+9
 
 411.11
+
+Volksschule - G
+
+2.
+
+Schüler und Schülerinnen disziplinarisch bestrafen, insbesondere bei
+Verstössen gegen die Rechtsordnung oder bei ungebührlichem
+Verhalten.
+2
+Bei schwerwiegenden Disziplinarverstössen von Schülern und
+Schülerinnen kann die Schulbehörde oder bei einer Kompetenzübertragung die Schulleitung Arbeiten von einem bis zu sechs Halbtagen
+zuweisen oder die vorübergehende Wegweisung von der Volksschule
+anordnen.
+
+V. Lehrpersonen, Therapeuten und Therapeutinnen
+Lehrerschaft
+
+Bildungssemester
+
+Unterrichtsbefugnis und
+Lehrberechtigung
+
+10
+
+§ 49
+1
+Die Lehrerschaft hat das Recht, sich zu grundlegenden Neuerungen,
+insbesondere bei Gesetzesentwürfen, die das Volksschulwesen betreffen,
+bei der Ausarbeitung von Lehrplänen sowie bei der Einführung von
+Lehrmitteln, vernehmen zu lassen und Anträge an das Departement zu
+stellen. Dies kann über Organisationen der Lehrerschaft erfolgen.
+2
+Der Regierungsrat bezeichnet die Organisationen der Lehrerschaft. Er
+kann mit ihnen Leistungsverträge abschliessen und einzelne Leistungen
+abgelten.
+3
+Die Lehrpersonen können zur Teilnahme an Veranstaltungen verpflichtet
+werden. Weiteres schulisches Personal kann zur Teilnahme berechtigt erklärt werden.
+§ 50
+Im Einverständnis mit der Schulbehörde kann das Departement einer
+Lehrperson nach mindestens zehnjähriger Tätigkeit im thurgauischen
+Schuldienst einmalig eine besoldete Weiterbildung von höchstens einem
+Semester gewähren. In begründeten Fällen kann eine Aufteilung erlaubt
+werden.
+§ 51
+1
+Das Departement kann Lehrpersonen aus wichtigen Gründen die Unterrichtsbefugnis für den Kanton Thurgau absprechen und ein thurgauisches
+Patent entziehen.
+2
+Als wichtige Gründe gelten Umstände, die mit der Ausübung des Lehrberufs nicht vereinbar sind, insbesondere Übergriffe auf Schüler oder
+Schülerinnen oder eine Verurteilung wegen Sexualdelikten.
+
+1/2008
+
+Volksschule - G
+
+411.11
+
+Das Departement informiert Anstellungsorgane oder Stellen, die für eine
+sichere Information dieser Organe bürgen, über einen Entzug von
+Befugnis oder Patent.
+
+3
+
+§ 52
+Der Regierungsrat regelt die Arbeits- und Anstellungsbedingungen sowie
+die Besoldung der pädagogischen Therapeuten und Therapeutinnen.
+
+Pädagogische
+Therapeuten und
+Therapeutinnen
+
+VI. Schulleitung
+§ 53
+Zur Leitung der Schulen und Kindergärten werden in der Regel Schulleitungen eingesetzt.
+§ 54
+1
+Schulleiter und Schulleiterinnen sind Verwaltungsangestellte.
+2
+Der Regierungsrat regelt die Anstellungsvoraussetzungen, die Grundsätze der Besoldung und die Pflichten hinsichtlich allfälliger Unterrichtsanteile.
+§ 55
+1
+Die Schulleitung leitet die unterstellte betriebliche Schuleinheit, fördert
+die Schulqualität und setzt die übergeordneten Vorgaben um.
+2
+Die Schulleitung ist in ihrer Schuleinheit zuständig für die pädagogische
+Führung, für die personelle Führung der Lehrpersonen sowie weiteren
+schulischen Personals und für die administrativ-organisatorische Führung.
+Der Regierungsrat kann die Aufgaben näher regeln.
+§ 56
+Im Rahmen des den Schulgemeinden zustehenden Gestaltungsspielraums und unter Vorbehalt von abschliessend vorgenommenen
+Zuweisungen im kantonalen Recht können der Schulleitung weitere Kompetenzen und Aufgaben übertragen werden.
+2
+Nicht übertragbar sind:
+1. Festlegung des Stellenplanes;
+2. Festlegung der Grundsätze der Personalführung, der Schulorganisation und des pädagogischen Profils;
+3. Anordnung eines Schulausschlusses;
+1
+
+1/2008
 
 Einsetzung von
 Schulleitungen
 
-Organisation,
+Anstellung
+
+Aufgaben
+
+Übertragung von
+Kompetenzen
+
+11
+
+411.11
+
+Volksschule - G
+
+4.
+5.
+
+Teilnahme an
+Behördensitzungen
+
+Anstellung und Entlassung von Schulleitungen und Lehrpersonen;
+finanzielle Führung der Schulgemeinde.
+
+§ 57
+Die Schulleitung nimmt an den Sitzungen der Schulbehörde mit
+beratender Stimme teil. Bei mehreren Schulleitungen legt die Schulbehörde die Grösse der Vertretung fest.
+2
+Der Regierungsrat regelt das Nähere, namentlich Ausstands- und
+Ausschlussgründe. Er kann die Vertretung der Lehrerschaft in Gemeinden
+ohne eingesetzte Schulleitungen regeln.
+1
+
+VII. Schulgemeinden
+Aufgaben
+
+Gesundheit
+
+§ 58
+1
+Die Primarschulgemeinde ist für den Kindergarten und die Primarschule
+zuständig, die Sekundarschulgemeinde für die Sekundarstufe I.
+2
+Die Volksschulgemeinde erfüllt die Aufgaben der Primar- und der
+Sekundarschulgemeinde.
+3
+Die Schulgemeinden können weitere Aufgaben übernehmen, welche der
+Zielsetzung der Volksschule entsprechen, oder mit Bewilligung des
+Regierungsrates weitere Schultypen führen.
+§ 59
+1
+Die Schulgemeinde gewährleistet die schulärztliche und schulzahnärztliche Betreuung. Besonderes Gewicht ist auf Früherkennung und
+Vorbeugung zu legen.
+2
+Die Schule unterstützt im Rahmen ihrer Möglichkeiten die Gesundheitsförderung und zieht bei Bedarf Fachdienste bei.
+§ 60
+
+Organisation und
 Verfahren
+
+Das Gesetz über die Gemeinden 1) und das Gesetz über das Stimm- und
+Wahlrecht 2) finden für Schulgemeinden Anwendung, soweit dieses Gesetz
+nichts anderes bestimmt.
+
+1) 131.1
+2) 161.1
+
+12
+
+1/2008
+
+Volksschule - G
+
+§ 61
+Schulgemeinden können ihre Gebietseinteilung ändern, wenn es die
+Schulzwecke erfordern, insbesondere wenn schulisch bessere oder auf
+lange Sicht wirtschaftlichere Lösungen ermöglicht werden. Die Änderung
+bedarf der Bewilligung des Regierungsrates. Dieser kann Auflagen oder
+Bedingungen festlegen.
+2
+Unter den gleichen Voraussetzungen kann der Regierungsrat solche Änderungen anordnen und die Auflagen oder Bedingungen dazu festlegen.
+Die beteiligten Schulgemeinden sind anzuhören.
+3
+Der Kanton fördert insbesondere den Zusammenschluss von Primarschulgemeinden und die Bildung von Volksschulgemeinden, welche den
+Zielen von Absatz 1 entsprechen.
+1
+
+§ 62
+1
+Deckt sich das Gebiet einer Schulgemeinde mit jenem einer Politischen
+Gemeinde, können die Aufgaben der Schulgemeinde der Politischen
+Gemeinde übertragen werden, sofern beide Gemeinden zustimmen.
+2
+Die Übertragung bedarf der Bewilligung des Regierungsrates. Dieser
+kann Auflagen oder Bedingungen festlegen.
+3
+Die Betreuung der schulischen Angelegenheiten wird durch eine
+Schulkommission besorgt, die über mindestens fünf Mitglieder verfügen
+muss. Der Präsident oder die Präsidentin wird vom Volk gewählt, die
+Wahl der übrigen Mitglieder richtet sich nach der Gemeindeordnung.
+4
+Der Regierungsrat erlässt ergänzende Bestimmungen.
+§ 63
+1
+Die Schulbehörde ist das ausführende Organ der Schulgemeinde. Sie
+trifft die Entscheide gemäss Schulgesetzgebung, soweit dafür nicht ausdrücklich ein anderes Organ zuständig ist.
+2
+Sie kann einzelne Befugnisse ihrem Präsidenten oder ihrer Präsidentin,
+der mit Rechnungsführung und Schulverwaltung betrauten Person, einem
+Ausschuss oder einer Kommission übertragen.
+3
+Sie wird in pädagogischen Belangen durch die Schulaufsicht unterstützt.
+4
+Sie beschliesst über die Errichtung oder Aufhebung von Lehrstellen.
+§ 64
+Die Schulbehörde besteht aus mindestens fünf Mitgliedern.
+
+1
+
+1/2008
+
+411.11
 
 Änderung der
 Gebietseinteilung
-
-Förderung der
-Zusammenschlüsse
+und Zusammenschlüsse
 
 Übertragung der
 Aufgaben der
@@ -274,259 +804,109 @@ Schulgemeinde
 an die Politische
 Gemeinde
 
-1) Fassung gemäss G vom 31. August 2005, in Kraft gesetzt auf den 1. Januar
+Schulbehörde
 
-2006.
+Zusammensetzung
 
-2) Jetzt G über die Gemeinden vom 5. Mai 1999; 131.1.
-3) 161.1
-4) Fassung gemäss G vom 20. Dezember 2000, in Kraft gesetzt auf den 1. Januar
-
-2002.
-
-1/2006
-
-5
+13
 
 411.11
 
-Volksschule und Kindergarten - G
+Volksschule - G
 
-3
-Die Betreuung der schulischen Angelegenheiten ist einer Schulkommission zu übertragen.
-4
-Der Regierungsrat erlässt ergänzende Verordnungsbestimmungen.
-
-Schulkommission
-
-§ 16c 1)
-1
-Die Schulkommission besteht aus mindestens fünf Mitgliedern.
-2
-Der Präsident oder die Präsidentin wird vom Volk gewählt.
-3
-Die Gemeindeordnung regelt die Wahl der übrigen Mitglieder.
-
-IV. Schulbehörde, Schulpflege und Schulleitung 2)
-Zusammensetzung der
-Schulbehörde
-
-Aufgaben der
-Schulbehörde
-
-Schulpfleger,
-Schulpflegerin
-
-§ 17 2)
-1
-Die Schulbehörde besteht aus mindestens fünf Mitgliedern.
 2
 Die Schulbehörde der Sekundarschulgemeinde setzt sich aus mindestens
 drei frei gewählten Mitgliedern und je einem Mitglied der Schulbehörden
 der beteiligten Primarschulgemeinden zusammen.
-§ 18 2)
-1
-Die Schulbehörde ist das ausführende Organ der Schulgemeinde. Sie
-trifft die Entscheide gemäss Unterrichtsgesetzgebung, soweit dafür nicht
-ausdrücklich ein anderes Organ zuständig ist.
-2
-Sie kann einzelne Befugnisse ihrem Präsidenten oder ihrer Präsidentin,
-einem Ausschuss, einer Kommission, dem Schulpfleger oder der Schulpflegerin übertragen.
 3
-Sie wird in pädagogischen Belangen durch die Schulaufsicht unterstützt.
-§ 19
-1
-Der Schulpfleger oder die Schulpflegerin führt die Rechnung und
-verwaltet das Schulgut. Die Wahl erfolgt durch die Schulbehörde 2).
-2
-Schulpfleger und Schulpflegerinnen, die der Schulbehörde 2) nicht angehören, haben beratende Stimme.
+Personen mit einem Anstellungsgrad bei der Schulgemeinde von über
+15 Prozent sind in die betreffende Schulbehörde nicht wählbar.
 
-1) Fassung gemäss G vom 20. Dezember 2000, in Kraft gesetzt auf den 1. Januar
-
-2002.
-
-2) Fassung gemäss G vom 31. August 2005, in Kraft gesetzt auf den 1. Januar
-
-2006.
-
-6
-
-1/2006
-
-Volksschule und Kindergarten - G
-
-§ 19a 1)
-1
-Die Schulleitung leitet die betriebliche Einheit Schule, fördert die Schulqualität und setzt die übergeordneten Vorgaben um.
-2
-Die Schulleitung ist in ihrer Schuleinheit zuständig für
-1. die pädagogische Führung;
-2. die personelle Führung der Lehrkräfte sowie weiteren schulischen
-Personals;
-3. die administrativ-organisatorische Führung.
-3
-Der Schulleitung können im Rahmen des den Gemeinden zustehenden
-Gestaltungsspielraums und unter Vorbehalt von abschliessend vorgenommenen Zuweisungen im kantonalen Recht weitere Kompetenzen und Aufgaben übertragen werden.
-4
-Nicht übertragbar sind:
-1. Festlegung des Stellenplanes;
-2. Festlegung der Grundsätze der Personalführung, der Schulorganisation und des pädagogischen Profils;
-3. Anordnung eines Schulausschlusses;
-4. Anstellung und Entlassung von Schulleitungen und Lehrkräften;
-5. finanzielle Führung der Schulgemeinde.
-5
-Der Regierungsrat kann die Aufgaben gemäss Absatz 2 näher regeln.
-§ 19b 1)
-Die Schulleitung nimmt an den Sitzungen der Schulbehörde mit beratender Stimme teil. Bei mehreren Schulleitungen legt die Schulbehörde die
-Grösse der Vertretung fest.
-§ 19c 1)
-1
-Schulleiter und Schulleiterinnen sind Verwaltungsangestellte.
-2
-Der Regierungsrat regelt die Anstellungsvoraussetzungen sowie die
-Grundsätze der Besoldung.
-3
-Er regelt die Pflichten hinsichtlich allfälliger Unterrichtsanteile.
-
-411.11
-
-Aufgaben der
-Schulleitung
-
-Teilnahme an Behördensitzungen
-
-Anstellung der
-Schulleitung
-
-1) Fassung gemäss G vom 31. August 2005, in Kraft gesetzt auf den 1. Januar
-
-2006.
-
-1/2006
-
-7
-
-411.11
-
-Volksschule und Kindergarten - G
-
-V. Disziplinar- und Strafrecht
-Pflichtverletzungen
-der Erziehungsverantwortlichen
-
-Einziehung und
-Disziplinarmassnahmen
-
-§ 20
-Erziehungsverantwortliche, die ihr Kind nicht zur Erfüllung der gesetzlichen Schulpflicht anhalten oder andere Pflichten verletzen, die sich aus
-der Unterrichtsgesetzgebung ergeben, werden auf Antrag der Schulbehörde 1) mit Busse bestraft.
-§ 21 1)
-1
-Die Lehrkraft kann
-1. verbotene, gefährliche oder den Unterricht störende Gegenstände zuhanden der Eltern einziehen;
-2. Schüler und Schülerinnen disziplinarisch bestrafen, insbesondere bei
-Verstössen gegen die Schulordnung, bei unbotmässigem Verhalten
-gegen Mensch und Tier sowie bei Sachbeschädigungen.
-2
-Bei schwerwiegenden Disziplinarverstössen von Schülern und Schülerinnen kann die Schulbehörde oder bei einer Kompetenzübertragung die
-Schulleitung gemeinnützige Arbeit oder Schularrest von einem bis zu
-sechs Halbtagen oder die vorübergehende Wegweisung von der Schule
-anordnen.
-
-VI. Rechtsmittel, Schlussbestimmungen
+VIII. Schlussbestimmungen
 Rekurs
 
-§ 22 1)
+Übergangsbestimmung
+
+§ 65
 1
-Entscheide der Schulleitung können mit Rekurs bei der Schulbehörde
+Entscheide der Schulleitungen können mit Rekurs bei der Schulbehörde
 angefochten werden.
 2
 Unter Vorbehalt der Zuständigkeit der Personalrekurskommission nach
-§ 42 des Gesetzes über die Verwaltungsrechtspflege 2) kann gegen Entscheide der Schulaufsicht, der Schulbehörde und deren Präsidenten oder
+§ 42 des Gesetzes über die Verwaltungsrechtspflege 1) kann gegen Entscheide der Schulaufsicht, der Schulbehörde und deren Präsidenten oder
 Präsidentin beim Departement Rekurs erhoben werden.
-
-1) Fassung gemäss G vom 31. August 2005, in Kraft gesetzt auf den 1. Januar
-
-2006.
-
-2) 170.1
-
-8
-
-1/2006
-
-Volksschule und Kindergarten - G
-
-411.11
-
+3
 Die Rekursfrist beträgt 20 Tage. In folgenden Fällen beträgt sie fünf
 Tage:
-1. Entscheide über Aufnahme, Beförderung, Repetitionen, Entlassung
-von Schülern und Schülerinnen, Disziplinarstrafen, Versetzung in
-andere Schultypen, Leistungszüge, Sonderschulen, Einschulungsoder Sonderklassen;
-2. Entscheide der Schulaufsicht.
+1. Entscheide über Aufnahmen, Beförderungen, Repetitionen,
+Arbeitseinsätze und Versetzungen in andere Schultypen, Leistungszüge, Sonderschulen sowie Einschulungs- oder Sonderklassen;
+2. Entscheide über Disziplinarstrafen und Entlassungen von Schülern
+und Schülerinnen;
+3. Entscheide der Schulaufsicht.
 4
-Entscheide des Departementes nach Absatz 3 Ziffern 1 und 2, ausser
-solche über Entlassungen und Disziplinarstrafen, sind endgültig.
-3
-
-§ 23 1)
+Rekursentscheide des Departementes nach Absatz 3, ausser solche nach
+Ziffer 2, sind endgültig.
+§ 66
 1
-Die Umstellung zur durchlässigen Sekundarschule erfolgt auf den Beginn eines Schuljahres, spätestens bis zum 1. August 2009. In Ausnahmefällen kann der Regierungsrat diese Frist verlängern. Mit Bezug auf die
-Neuerungen gemäss § 3a erfolgt die Umstellung entweder für alle Schulen
-einer Sekundarschulgemeinde vollständig oder gleichzeitig gestaffelt, beginnend mit den eintretenden ersten Klassen.
+Der Stichtag für den Eintritt in den Kindergarten oder in die Schule im
+Jahr 2008 ist der 31. Mai, im Jahr 2009 der 30. Juni. Die Schulbehörde
+kann den Stichtag 31. Juli festlegen.
+2
+Der Regierungsrat kann weitere Regelungen zum Übergang erlassen.
+
+1) 170.1
+
+14
+
+1/2008
+
+Volksschule - G
+
+§ 67
+Die Umstellung zur durchlässigen Sekundarschule erfolgt auf den
+Beginn eines Schuljahres, spätestens bis zum 1. August 2009. In
+Ausnahmefällen kann der Regierungsrat diese Frist verlängern. Mit Bezug
+auf die Neuerungen gemäss § 14 erfolgt die Umstellung entweder für alle
+Schulen einer Sekundarschulgemeinde vollständig oder gleichzeitig
+gestaffelt, beginnend mit den eintretenden ersten Klassen.
 2
 Bis zum Wechsel gilt altes Recht, ab dem Wechsel oder dem Beginn der
 gestaffelten Umstellung neues Recht. Für Klassen ohne Umstellung bleibt
-die bisherige Schulstruktur, namentlich unter Einschluss der Typengliederung, der Möglichkeit der Repetition und der Schulanschlüsse, bestehen.
+die bisherige Schulstruktur, namentlich unter Einschluss der Typengliederung, der Möglichkeit der Repetition und der Schulanschlüsse,
+bestehen.
 3
 Das Departement kann zur Detailregelung Richtlinien erlassen und darin
 insbesondere Meldefristen für die Umstellung festlegen.
-§ 23a 2)
+1
+
+§ 68
 1
 Die Schulgemeinden richten bis zum Beginn des Schuljahres 2009/2010
-die Leitungsstrukturen ein, die zur Erfüllung der Anforderungen nach § 1a
-nötig sind.
+die zur Erfüllung der Anforderungen nach § 3 erforderlichen Leitungsstrukturen ein.
 2
 Der Regierungsrat kann weitere Regelungen zum Übergang erlassen.
+§ 69
+Das Gesetz über die Volksschule und den Kindergarten vom 23. Mai 1995
+wird aufgehoben.
+§ 70
+Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden
+Zeitpunkt in Kraft.
+
+1/2008
+
+411.11
 
 Übergangsbestimmung
 durchlässige
 Sekundarschule
 
-Übergangsbestimmung Geleitete Schule
+Übergangsbestimmung
+geleitete Schule
 
-1) Änderung bisherigen Rechtes, ABl. 1995, Seite 1056 f.; § wieder eingefügt
-
-durch G vom 23. Februar 2005, in Kraft gesetzt auf den 1. Januar 2006.
-
-2) Fassung gemäss G vom 31. August 2005, in Kraft gesetzt auf den 1. Januar
-
-2006.
-
-1/2006
-
-9
-
-411.11
-
-Volksschule und Kindergarten - G
-
-§ 24 1)
-§ 24a 2)
+Aufhebung
+bisherigen
+Rechtes
 
 Inkrafttreten
 
-§ 25
-Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden
-Zeitpunkt in Kraft.
-
-1) Aufhebung
-
-und Änderung bisherigen Rechtes, ABl. 1995, Seite 1058,
-ABl. 2005, Seite 469 ff.
-2) Änderung bisherigen Rechtes, ABl. 2005, Seite 1933 ff.
-
-10
-
-1/2006
+15
