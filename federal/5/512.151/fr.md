@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/679"
 title: "Ordonnance du DDPS du 28 novembre 2003 concernant l'instruction prémilitaire (OInstr prém DDPS)"
 short: "OInstr prém DDPS"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/679/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-679-20040101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/679/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-679-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernant l’instruction prémilitaire
 512.151
 
 (OInstr prém DDPS)
-du 28 novembre 2003 (Etat le 22 décembre 2003)
+du 28 novembre 2003 (Etat le 1er janvier 2008)
 
 Le Département fédéral de la défense, de la protection de la population et
 des sports,
@@ -35,9 +35,9 @@ Champ d’application
 1 La présente ordonnance est valable pour les cours d’instruction prémilitaire visés à
 
 l’art. 2.
-2 Les prescriptions sur le tir hors du service sont applicables aux cours de jeunes ti-
+2 Les prescriptions sur le tir hors du service sont applicables aux cours de jeunes
 
-reurs et aux cours de moniteurs des jeunes tireurs, les prescriptions de la législation
+tireurs et aux cours de moniteurs des jeunes tireurs, les prescriptions de la législation
 sur la navigation aérienne sont applicables à l’instruction aéronautique préparatoire
 (cours pour pilotes militaires et cours pour explorateurs parachutistes).
 Art. 2
@@ -112,7 +112,8 @@ d.
 
 Ccours pour jeunes automobilistes
 
-Formation d’application de la logistique
+Formation d’application de la
+logistique
 
 e.
 
@@ -215,30 +216,17 @@ Office de révision
 
 L’instruction des Forces terrestres est l’office de révision pour l’instruction prémilitaire.
 
-Section 4
-
-Dispositions finales
-
-Art. 12
-
-Voies de droit
-
-1 Les décisions des Forces terrestres de nature non pécuniaire qui reposent sur la
-
-présente ordonnance peuvent faire l’objet d’un recours dans les 30 jours auprès du
-chef de l’armée. La décision peut être déférée au DDPS. Par ailleurs, les dispositions
-
 3
 
 512.151
 
+Section 4
+
 Instruction
 
-de la loi fédérale du 20 décembre 1968 sur la procédure administrative2 sont applicables.
-2 Les décisions des Forces terrestres de nature pécuniaire qui reposent sur la présente
+Dispositions finales
 
-ordonnance peuvent faire l’objet d’un recours dans les 30 jours auprès de la commission de recours du DDPS. La décision sur recours peut être déférée au Tribunal
-fédéral par la voie du recours administratif.
+Art. 122
 Art. 13
 
 Directives techniques
@@ -272,7 +260,8 @@ La présente ordonnance entre en vigueur le 1er janvier 2004.
 
 4
 
-RS 172.021
+Abrogé par le ch. V 4 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 Non publiée dans le RO.
 
 512.151
