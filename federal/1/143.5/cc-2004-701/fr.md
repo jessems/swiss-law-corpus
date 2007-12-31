@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/701"
 title: "Ordonnance du 27 octobre 2004 sur l'établissement de documents de voyage pour étrangers (ODV)"
 short: "ODV"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/701/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-701-20070101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/701/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-701-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,18 +20,17 @@ pour étrangers
 du 27 octobre 2004 (Etat le 12 décembre 2006)
 
 Le Conseil fédéral suisse,
-vu l’art. 25, al. 1, let. a, de la loi fédérale du 26 mars 1931 sur le séjour et
-l’établissement des étrangers1,
+vu l’art. 59, al. 1 et 111, al. 6, de la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)1,
 vu l’art. 119 de la loi du 26 juin 1998 sur l’asile2,
 vu l’art. 28 de la Convention du 28 juillet 1951 relative au statut des réfugiés3,
-vu l’art. 28 de la Convention du 28 septembre 1954 relative au statut
-des apatrides4,
+vu l’art. 28 de la Convention du 28 septembre 1954 relative au statut des
+apatrides4,5
 arrête:
 Art. 1
 
 Compétence
 
-1 L’Office fédéral des migrations (ODM)5 est compétent pour établir des documents
+1 L’Office fédéral des migrations (ODM)6 est compétent pour établir des documents
 
 de voyage et des visas de retour pour étrangers.
 Art. 2
@@ -55,16 +54,9 @@ d.
 
 documents de voyage supplétifs pour l’exécution du renvoi ou de l’expulsion d’étrangers.
 
-Art. 3
-
-Titre de voyage pour réfugiés
-
-A droit à un titre de voyage pour réfugiés selon la Convention du 28 juillet 1951
-relative au statut des réfugiés:
-
 RO 2004 4577
 1
-RS 142.20
+RS 142.20; RO 2007 5437
 2
 RS 142.31
 3
@@ -72,6 +64,9 @@ RS 0.142.30
 4
 RS 0.142.40
 5
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5619)
+6
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
 de cette modification dans tout le présent texte.
@@ -79,9 +74,14 @@ de cette modification dans tout le présent texte.
 1
 
 143.5
+Art. 3
 
 Droit de cité. Etablissement. Séjour
 
+Titre de voyage pour réfugiés
+
+A droit à un titre de voyage pour réfugiés selon la Convention du 28 juillet 1951
+relative au statut des réfugiés:
 a.
 
 tout étranger reconnu comme réfugié par la Suisse;
@@ -91,7 +91,7 @@ b.
 tout étranger reconnu comme réfugié par un autre Etat selon la Convention
 du 28 juillet 1951 relative au statut des réfugiés, pour autant que le transfert
 de responsabilité au sens de l’art. 2 de l’Accord européen du 16 octobre
-1980 sur le transfert de la responsabilité à l’égard des réfugiés6 ait eu lieu.
+1980 sur le transfert de la responsabilité à l’égard des réfugiés7 ait eu lieu.
 
 Art. 4
 
@@ -140,30 +140,27 @@ pour les excursions scolaires transfrontalières.
 
 les frères et sœurs, les époux et leurs enfants. Les partenaires enregistrés et les
 personnes vivant en concubinage de manière durable jouissent du même statut que
-les époux.7
-4 Un visa de retour est établi pour une personne admise à titre provisoire pour les
+les époux.8
+4 Un visa de retour est délivré à une personne admise à titre provisoire pour les
 
 raisons évoquées à l’al. 2 si elle possède un document de voyage émis par son Etat
-d’origine ou de provenance. L’art. 13 de l’ordonnance du 14 janvier 1998 concernant l’entrée et la déclaration d’arrivée des étrangers8 n’est pas applicable.
-
-6
 7
-
 8
 
 2
 
 RS 0.142.305
-Nouvelle teneur selon le ch. I 5 de l'O du 15 nov. 2006 sur les modifications dans le
+Nouvelle teneur selon le ch. I 5 de l’O du 15 nov. 2006 sur les modifications dans le
 domaine des migrations en relation avec la loi sur le partenariat, en vigueur depuis le
 1er janv. 2007 (RO 2006 4869).
-RS 142.211
 
 Etablissement de documents de voyage pour étrangers
 
-Art. 6
-
 143.5
+
+d’origine ou de provenance. L’art. 15 de l’ordonnance du 24 octobre 2007 sur la
+procédure d’entrée et de visas9 n’est pas applicable.10
+Art. 6
 
 Document de voyage supplétif
 
@@ -219,9 +216,13 @@ autorisé à revenir en Suisse pendant la durée de validité du document.
 3 Le titre de voyage pour réfugiés n’habilite pas son titulaire à se rendre dans son
 
 Etat d’origine ou de provenance.
-4 Le certificat d’identité pour personnes à protéger, personnes admises à titre provi-
 
-soire ou requérants d’asile ne permet à son titulaire de revenir en Suisse que s’il possède un visa de retour valable.
+9
+10
+
+RS 142.204; RO 2007 5537
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5619)
 
 3
 
@@ -229,6 +230,9 @@ soire ou requérants d’asile ne permet à son titulaire de revenir en Suisse q
 
 Droit de cité. Etablissement. Séjour
 
+4 Le certificat d’identité pour personnes à protéger, personnes admises à titre provi-
+
+soire ou requérants d’asile ne permet à son titulaire de revenir en Suisse que s’il possède un visa de retour valable.
 Art. 10
 
 Durée de validité
@@ -292,19 +296,20 @@ Archivage et destruction des documents
 
 peuvent pas être remis à l’étranger concerné ou qui n’ont pas été retirés, ainsi que
 ceux qui ont été restitués, sont proposés aux Archives fédérales pour archivage. Sous
+
+4
+
+Etablissement de documents de voyage pour étrangers
+
+143.5
+
 réserve de l’al. 2, l’ODM détruit les documents déclarés sans valeur archivistique
 par les Archives fédérales.
 2 Le titulaire du document ou les parents d’une personne décédée peuvent, sur
 
 demande, conserver les documents de voyage restitués, après qu’ils ont été mis hors
 d’usage.
-4
-
-Etablissement de documents de voyage pour étrangers
-
 Art. 13
-
-143.5
 
 Refus
 
@@ -360,6 +365,13 @@ la déclaration de perte à l’ODM.
 
 qu’il entre à nouveau en sa possession.
 4 Les documents de voyage déclarés perdus cessent d’être valables.
+
+5
+
+143.5
+
+Droit de cité. Etablissement. Séjour
+
 5 La perte d’un document de voyage fait l’objet d’une mention dans le système
 
 RIPOL; la mention est effectuée par:
@@ -371,12 +383,6 @@ b.
 
 l’Office fédéral de la police (fedpol) à la suite de la déclaration de perte
 transmise par l’ODM, si la perte survient à l’étranger.
-
-5
-
-143.5
-
-Droit de cité. Etablissement. Séjour
 
 Art. 15
 
@@ -433,15 +439,23 @@ Emoluments
 
 émoluments. S’il vise à préparer un départ ou une émigration définitive dans un Etat
 tiers, l’établissement d’un document de voyage est exempt d’émoluments.
+
+6
+
+143.5
+
+Etablissement de documents de voyage pour étrangers
+
 2 Les émoluments s’élèvent à:
 
 a.
 
-b.
-
 pour l’établissement d’un document de voyage
 1. par adulte
 2. par enfant
+
+b.
+
 pour l’apposition d’un visa de retour
 1. par adulte
 2. par enfant
@@ -456,34 +470,27 @@ francs
 3 L’ODM perçoit un émolument forfaitaire de 100 francs par document en cas de
 
 perte ou si le document de voyage est devenu inutilisable.
-
-6
-
-Etablissement de documents de voyage pour étrangers
-
-143.5
-
 4 S’il doit mener des investigations approfondies à l’étranger, l’ODM facture les
 
 frais effectifs correspondants. Le tarif de ces émoluments est régi par l’ordonnance
-du 28 janvier 2004 sur les émoluments à percevoir par les représentations diplomatiques et consulaires suisses9.
+du 28 janvier 2004 sur les émoluments à percevoir par les représentations diplomatiques et consulaires suisses11.
 5 Les autorités cantonales de police des étrangers peuvent percevoir un émolument
 
 de 20 francs au maximum pour couvrir leurs dépenses.
-6 ...10
+6 ...12
 
-Art. 1811
+Art. 1813
 Art. 19
 
 Encaissement des émoluments et des débours
 
 Les émoluments sont perçus en même temps que les débours, dès que la demande
 est approuvée.
-Art. 19a12
+Art. 19a14
 
 Applicabilité de l’ordonnance générale sur les émoluments
 
-Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments13 s’appliquent dans la mesure où la présente ordonnance ne prévoit pas de
+Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments15 s’appliquent dans la mesure où la présente ordonnance ne prévoit pas de
 réglementation particulière.
 Art. 20
 
@@ -491,35 +498,14 @@ Production des documents de voyage
 
 L’ODM peut déléguer, partiellement ou intégralement, la production des documents
 de voyage à l’Office fédéral des constructions et de la logistique (OFCL).
-Art. 21
 
-Documents de voyage: système d’information
-
-1 L’ODM exploite un système d’information en vue de l’établissement des docu-
-
-ments de voyage suisses et des visas de retour pour étrangers (ISR) visés aux
-art. 2 à 6.
-2 L’ISR contient les données suivantes:
-
-9
-10
 11
 12
 13
+14
+15
 
-a.
-
-les données personnelles de l’étranger, telles que nom, prénom, sexe, date et
-lieu de naissance, nationalité, adresse, taille, photographie, nom et prénom
-des parents, nom avant mariage des parents, signature, numéro de dossier et
-numéro de personne;
-
-b.
-
-les données relatives à la demande, telles que la date de dépôt et la décision
-correspondante;
-
-[RO 2004 815. RO 2006 5321 art. 13]. Voir actuellement l'O du 29 nov. 2006
+[RO 2004 815. RO 2006 5321 art. 13]. Voir actuellement l’O du 29 nov. 2006
 (RS 191.11).
 Abrogé par le ch. I de l’O du 5 juillet 2006, avec effet au 1er janv. 2007 (RO 2006 3369).
 Abrogé par le ch. I de l’O du 5 juillet 2006, avec effet au 1er janv. 2007 (RO 2006 3369).
@@ -530,59 +516,19 @@ RS 172.041.1
 7
 
 143.5
+Art. 2116
 
 Droit de cité. Etablissement. Séjour
 
-c.
+Système d’information sur les documents de voyage
 
-les données relatives au document de voyage, telles que la date d’établissement et la durée de validité;
+1 Les autorisations de consulter ou de traiter les données enregistrées dans le sys-
 
-d.
+tème d’information en vue de l’établissement des documents de voyage suisses et
+des visas de retour pour étrangers (ISR) visé à l’art. 111 LEtr sont réglées en annexe.
+2 Les données de l’ISR qui ne sont plus utilisées en permanence sont remises aux
 
-la signature et le nom du représentant légal, lorsque la demande concerne un
-étranger mineur ou interdit;
-
-e.
-
-les noms d’alliance, les noms reçus dans les ordres religieux ou les noms
-d’artiste, ainsi que les signes particuliers tels que des handicaps, des prothèses ou des implants, si la personne demande que ces informations figurent
-sur le document de voyage;
-
-f.
-
-les données relatives aux documents perdus au sens de l’art. 14.
-
-3 Pour vérifier si l’étranger fait l’objet d’un mandat de détention selon l’art. 13, al. 1,
-
-let. e, une recherche est automatiquement lancée dans le système RIPOL.
-4 Les collaborateurs de l’ODM chargés de l’établissement des documents de voyage
-
-suisses et des visas de retour traitent les données saisies par l’ODM conformément à
-l’al. 2. L’autorisation de consulter ou de traiter les données est réglée dans l’annexe.
-5 L’ODM
-
-peut permettre aux autorités ci-après d’accéder, par une procédure
-d’appel, aux données selon l’annexe qu’il a saisies conformément à l’al. 2, pour
-autant qu’elles en aient besoin pour l’accomplissement de leurs tâches légales:
-a.
-
-l’OFCL pour la production des documents de voyage;
-
-b.
-
-les postes frontière des polices cantonales et le Corps des gardes-frontière,
-exclusivement aux fins de procéder au contrôle des personnes;
-
-c.
-
-les services de police désignés par les cantons, exclusivement aux fins de
-procéder à des vérifications d’identité et à l’enregistrement des déclarations
-de perte de documents de voyage.
-
-6 Les
-
-données qui ne sont plus nécessaires en permanence sont proposées aux
-Archives fédérales pour archivage. L’ODM détruit les données déclarées sans valeur
+Archives fédérales pour archivage. L’ODM radie les données déclarées sans valeur
 archivistique par les Archives fédérales.
 Art. 22
 
@@ -596,21 +542,11 @@ traitées dans le système d’information ISR.
 les données sur l’étranger qui sont enregistrées dans le système d’information.
 3 Le refus, la restriction et le report de la communication des renseignements sont
 
-régis par l’art. 9 de la loi du 19 juin 1992 sur la protection des données (LPD)14.
+régis par l’art. 9 de la loi du 19 juin 1992 sur la protection des données (LPD)17.
 4 Toute personne peut demander la rectification des données inexactes la concernant.
 5 Les autres droits des intéressés sont régis par l’art. 25 LPD.
 
-14
-
-8
-
-RS 235.1
-
-Etablissement de documents de voyage pour étrangers
-
 Art. 23
-
-143.5
 
 Documents de secours
 
@@ -635,8 +571,23 @@ Art. 24
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 11 août 1999 sur la remise de documents de voyage à des étrangers15 est abrogée.
+L’ordonnance du 11 août 1999 sur la remise de documents de voyage à des étrangers18 est abrogée.
+16
+17
+18
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5619)
+RS 235.1
+[RO 1999 2368]
+
+Etablissement de documents de voyage pour étrangers
+
 Art. 25
+
+143.5
 
 Dispositions transitoires
 
@@ -648,25 +599,21 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er décembre 2004.
 
-15
-
-[RO 1999 2368]
-
 9
 
 143.5
 
 Droit de cité. Etablissement. Séjour
 
-Annexe
-(art. 21, al. 4 et 5)
+Annexe19
+(Art. 21, al. 1)
 
 Autorisation de consulter ou de traiter des données enregistrées
 dans le système d’information ISR
-Les données reportées dans le tableau ci-après sont réparties en deux catégories: d’une
-part, les données visibles sur les documents de voyage (I. Données figurant sur les
-documents de voyage), d’autre part, les données enregistrées uniquement dans la
-banque de données (II. Données supplémentaires dans la banque de données).
+Les données reportées dans le tableau ci-après sont réparties en deux catégories:
+d’une part, les données visibles sur les documents de voyage (I. Données figurant
+sur les documents de voyage), d’autre part, les données enregistrées uniquement
+dans la banque de données (II. Données supplémentaires dans la banque de données).
 C = consultation; T = traitement et consultation
 
 ODM Lecteur
@@ -677,7 +624,7 @@ Cgfr
 
 Postes de police cant.
 
-Canton
+Ct
 
 ODM Utilisateur
 
@@ -701,7 +648,7 @@ C
 
 C
 
-Nom (art. 21, al. 2, let. a, ODV)
+Nom (art. 111, al. 2, let. a, LEtr)
 
 T
 
@@ -715,7 +662,7 @@ C
 
 C
 
-Prénom(s) (art. 21, al. 2, let. a, ODV)
+Prénom(s) (art. 111, al. 2, let. a, LEtr)
 
 T
 
@@ -729,7 +676,7 @@ C
 
 C
 
-Sexe (art. 21, al. 2, let. a, ODV)
+Sexe (art. 111, al. 2, let. a, LEtr)
 
 T
 
@@ -743,7 +690,7 @@ C
 
 C
 
-Date de naissance (art. 21, al. 2, let. a, ODV)
+Date de naissance (art. 111, al. 2, let. a, LEtr)
 
 T
 
@@ -757,7 +704,7 @@ C
 
 C
 
-Lieu de naissance (art. 21, al. 2, let. a, ODV)
+Lieu de naissance (art. 111, al. 2, let. a, LEtr)
 
 T
 
@@ -771,7 +718,7 @@ C
 
 C
 
-Taille (art. 21, al. 2, let. a, ODV)
+Taille (art. 111, al. 2, let. a, LEtr)
 
 T
 
@@ -785,7 +732,7 @@ C
 
 C
 
-Photographie (art. 21, al. 2, let. a, ODV)
+Photographie (art. 111, al. 2, let. a, LEtr)
 
 T
 
@@ -799,7 +746,7 @@ C
 
 C
 
-Numéro de personne (art. 21, al. 2, let. a, ODV)
+Numéro de personne (art. 111, al. 2, let. a, LEtr)
 
 T
 
@@ -813,7 +760,7 @@ C
 
 C
 
-Date d’établissement (art. 21, al. 2, let. c, ODV)
+Date d’établissement (art. 111, al. 2, let. c, LEtr)
 
 T
 
@@ -827,7 +774,7 @@ C
 
 C
 
-Durée de validité (art. 21, al. 2, let. c, ODV)
+Durée de validité (art. 111, al. 2, let. c, LEtr)
 
 T
 
@@ -841,7 +788,7 @@ C
 
 C
 
-Code du pays (art. 21, al. 2, let. c, ODV)
+Code du pays (art. 111, al. 2, let. c, LEtr)
 
 T
 
@@ -855,11 +802,16 @@ C
 
 C
 
-Enregistrement documents de voyage + banque
-de données
+Enregistrement documents de voyage + banque de
+données
 I. Données figurant sur les documents de voyage
 
+19
+
 10
+
+Nouvelle teneur selon le ch. II de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5619).
 
 143.5
 
@@ -873,7 +825,7 @@ Cgfr
 
 Postes de police cant.
 
-Canton
+Ct
 
 ODM Utilisateur
 
@@ -883,7 +835,7 @@ ODM Admin
 
 Nom du champ de données
 
-Numéro du document de voyage (art. 21, al. 2, let. c, ODV)
+Numéro du document de voyage (art. 111, al. 2, let. c, LEtr)
 
 T
 
@@ -897,7 +849,7 @@ C
 
 C
 
-Autorité d’établissement (art. 21, al. 2, let. c, ODV)
+Autorité d’établissement (art. 111, al. 2, let. c, LEtr)
 
 T
 
@@ -912,7 +864,7 @@ C
 C
 
 Représentant légal de l’étranger mineur ou interdit
-(art. 21, al. 2, let. d, ODV)
+(art. 111, al. 2, let. d, LEtr)
 
 T
 
@@ -927,7 +879,7 @@ C
 C
 
 Informations inscrites à la demande de la personne
-(art. 21, al. 2, let. e, ODV)
+(art. 111, al. 2, let. e, LEtr)
 
 T
 
@@ -942,7 +894,7 @@ C
 C
 
 Indications concernant la perte d’un document de voyage
-(art. 14, al. 1, et art. 21, al. 2, let. f, ODV)
+(art. 14, al. 1, ODV et 111, al. 2, let. f, LEtr)
 
 T
 
@@ -956,9 +908,9 @@ C
 
 C
 
-Indications concernant la mention ou la suppression
-de la mention d’un document de voyage dans
-RIPOL (art. 14, al. 5, et art. 21, al. 2, let. f, ODV)
+Indications concernant la mention ou la suppression de la
+mention d’un document de voyage dans RIPOL
+(art. 14, al. 5, ODV et 111, al. 2, let. f, LEtr)
 
 T
 
@@ -986,7 +938,7 @@ C
 
 C
 
-Nationalité (art. 21, al. 2, let. a, ODV)
+Nationalité (art. 111, al. 2, let. a, LEtr)
 
 T
 
@@ -1000,7 +952,7 @@ C
 
 C
 
-Adresse (art. 21, al. 2, let. a, ODV)
+Adresse (art. 111, al. 2, let. a, LEtr)
 
 T
 
@@ -1014,7 +966,7 @@ C
 
 C
 
-Nom et prénom des parents (art. 21, al. 2, let. a, ODV)
+Nom et prénom des parents (art. 111, al. 2, let. a)
 
 T
 
@@ -1028,7 +980,7 @@ C
 
 C
 
-Nom avant mariage des parents (art. 21, al. 2, let. a, ODV)
+Nom avant mariage des parents (art. 111, al. 2, let. a, LEtr)
 
 T
 
@@ -1042,7 +994,7 @@ C
 
 C
 
-Signature (art. 21, al. 2, let. a, ODV)
+Signature (art. 111, al. 2, let. a, LEtr)
 
 T
 
@@ -1056,7 +1008,7 @@ C
 
 C
 
-Numéro de dossier (art. 21, al. 2, let. a, ODV)
+Numéro de dossier (art. 111, al. 2, let. a, LEtr)
 
 T
 
@@ -1070,7 +1022,7 @@ C
 
 C
 
-Date de dépôt de la demande (art. 21, al. 2, let. b, ODV)
+Date de dépôt de la demande (art. 111, al. 2, let. b, LEtr)
 
 T
 
@@ -1084,7 +1036,7 @@ C
 
 C
 
-Décision concernant la demande (art. 21, al. 2, let. b, ODV)
+Décision concernant la demande (art. 111, al. 2, let. b, LEtr)
 
 T
 
@@ -1099,7 +1051,7 @@ C
 C
 
 Autres indications concernant l’état de la demande
-(art. 21, al. 2, let. b, ODV)
+(art. 111, al. 2, let. b, LEtr)
 
 T
 
@@ -1113,8 +1065,8 @@ C
 
 C
 
-Autres indications concernant le l’état d’un document
-de voyage (art. 21, al. 2, let. c, ODV)
+Autres indications concernant le l’état d’un document de
+voyage (art. 111, al. 2, let. c, LEtr)
 
 T
 
@@ -1128,8 +1080,8 @@ C
 
 C
 
-Signature du représentant légal de l’étranger mineur
-ou interdit (art. 21, al. 2, let. d, ODV)
+Signature du représentant légal de l’étranger mineur ou
+interdit (art. 111, al. 2, let. d, LEtr)
 
 T
 
@@ -1151,30 +1103,26 @@ II. Données supplémentaires dans la banque de données
 
 Droit de cité. Etablissement. Séjour
 
-Abréviations
+Abréviations:
 ODM Admin
 
 Office fédéral des migrations, direction de la Section Suisse
-alémanique 2 de la Division Séjour et retour
-(section compétente de l’Office fédéral des migrations en vertu de
-l’art. 1 ODV)
+alémanique 2 de la Division Séjour et retour (art. 1 ODV)
 ODM Utilisateur Office fédéral des migrations, collaborateurs de la Section Suisse
-alémanique 2 de la Division Séjour et retour
-(section compétente de l’Office fédéral des migrations en vertu
-des art. 1 et 21, al. 4, ODV)
+alémanique 2 de la Division Séjour et retour (art. 1 ODV et
+art. 111, al. 4, LEtr)
 ODM Lecteur
 Office fédéral des migrations, collaborateurs de la Division
-Séjour et retour (section compétente de l’Office fédéral des
-migrations en vertu de l’art. 1 ODV)
+Séjour et retour (art. 1 ODV)
 OFCL
 Office fédéral des constructions et de la logistique, chargé de
-produire les documents (cf. art. 21, al. 5, let. a, ODV)
+produire les documents (art. 111, al. 5, let. a, LEtr)
 Cgfr
 Corps des gardes-frontière et postes frontière relevant de la police
-cantonale (cf. art. 21, al. 5, let. b, ODV)
+cantonale (art. 111, al. 5, let. b, LEtr)
 Postes de police Postes de police désignés par les cantons afin d’enregistrer les
 cant.
-déclarations de perte (cf. art. 14, al. 5, let. a, et art. 21, al. 5,
-let. c, ODV)
+déclarations de perte (art. 14, al. 5, let. a, ODV et art. 111, al. 5,
+let. c, LEtr)
 
 12
