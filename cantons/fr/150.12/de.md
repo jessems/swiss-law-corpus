@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "150.12"
 title: "Tarif der Verfahrenskosten und Entschädigungen in der Verwaltungsjustiz"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/29419/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/29421/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6190"
 format: "pdf"
 ---
@@ -78,10 +78,10 @@ d) Reiseentschädigungen
 1
 Die Reiseentschädigungen werden nach den einschlägigen
 Bestimmungen für die Mitglieder der betreffenden Behörde berechnet.
-2 Die Reiseentschädigungen der Mitglieder des Verwaltungsgerichts
-werden zu 65 Rappen pro Kilometer der kürzesten Strecke berechnet,
-wenn der Berechtigte sein Privatauto benützt, oder nach den tatsächlichen
-Kosten, wenn er ein anderes Verkehrsmittel benützt.
+2 Die Reiseentschädigungen der Mitglieder des Kantonsgerichts werden zu
+65 Rappen pro Kilometer der kürzesten Strecke berechnet, wenn der
+Berechtigte sein Privatauto benützt, oder nach den tatsächlichen Kosten,
+wenn er ein anderes Verkehrsmittel benützt.
 Art. 7
 Kanzleigebühren
 1 Die Gebühr für Fotokopien beträgt 1 Franken pro Kopie (A4-Format).
@@ -97,7 +97,6 @@ Vertretungs- und Verbeiständungskosten
 a) Honorar
 1 Das Honorar für die Vertretung oder die Verbeiständung einer Partei
 wird zwischen 200 und 5000 Franken festgesetzt. Bei besonders
-
 2
 
 Verwaltungsjustiz, Verfahrenskosten und Entschädigungen – T
@@ -110,10 +109,15 @@ Höchstbetrag bei 20 000 Franken.
 der als Parteikosten in Zivilsachen geschuldeten Anwaltshonorare und
 -auslagen vom 28. Juni 1988 festgesetzt.
 Art. 9
+
 b) Barauslagen
+
 1 Die zur Führung der Angelegenheit notwendigen Barauslagen werden
+
 unter Vorbehalt der Absätze 2 und 3 zu den Selbstkosten zurückerstattet.
+
 2 Für die vom Vertreter oder Beistand angefertigten Fotokopien wird pro
+
 Einzelkopie (A4-Format) 30 Rappen berechnet; konnten zahlreiche
 Fotokopien zusammen hergestellt werden, so kann die Behörde den pro
 Kopie berechneten Betrag herabsetzen.
@@ -126,9 +130,10 @@ Art. 10
 Die Entschädigung für die übrigen Auslagen der Partei wird von der
 Behörde angemessen festgesetzt. Sie umfasst insbesondere die Reisekosten
 und den Ersatz eines allfälligen Erwerbsausfalls.
+
 Art. 11
 Festsetzung
-1 Wer eine Parteientschädigung verlangt, muss der Behörde eine
+Wer eine Parteientschädigung verlangt, muss der Behörde eine
 Zusammenstellung der ausgeführten Verrichtungen und wenn nötig die
 Belege für die Barauslagen zukommen lassen. Erhält die Behörde diese
 Zusammenstellung nicht, bevor der Entscheid getroffen wird, so setzt sie
@@ -137,9 +142,12 @@ die Entschädigung von Amtes wegen und nach freiem Ermessen fest.
 Arbeitsaufwand, der Wichtigkeit der Angelegenheit und bei
 vermögensrechtlichen Sachen nach dem betreffenden Streitwert
 festgesetzt.
+1
+
 III. Entschädigung des zugewiesenen Rechtsbeistands
 Art. 12
 1 Der zugewiesene Rechtsbeistand hat Anspruch auf eine Entschädigung,
+
 die 75 % des Betrages entspricht, der in Anwendung von Artikel 8 als
 3
 
@@ -174,17 +182,16 @@ Anwaltshonorare und -auslagen vom 28. Juni 1988 wird wie folgt
 geändert:
 …
 Art. 16
+…
+
 Übergangsrecht
-Die Kosten und Entschädigungen in Streitsachen, die nach den Artikeln
-107, 108 und 111 des Gesetzes vom 25. September 1991 zur Anpassung
-der kantonalen Gesetzgebung an das Gesetz über die Organisation des
-Verwaltungsgerichts (VGOG) und an das Gesetz über die
-Verwaltungsrechtspflege (VRG) von der nach bisherigem Recht
-zuständigen Behörde beurteilt werden, werden gemäss den Regeln des
-bisherigen Rechts festgesetzt.
+
 Art. 17
+
 Inkrafttreten
+
 1 Dieser Tarif tritt gleichzeitig mit dem Gesetz vom 23. Mai 1991 über die
+
 Verwaltungsrechtspflege (VRG) in Kraft. 1)
 2
 Er ist im Amtsblatt zu veröffentlichen, in die Amtliche
@@ -192,9 +199,3 @@ Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
 1) Datum des Inkrafttretens des Gesetzes: 1. Januar 1992.
 
 4
-
-Verwaltungsjustiz, Verfahrenskosten und Entschädigungen – T
-
-150.12
-
-5
