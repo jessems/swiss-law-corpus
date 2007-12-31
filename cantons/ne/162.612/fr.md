@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "162.612"
 title: "Loi concernant les mesures de prévoyance en faveur des magistrats de l'ordre judiciaire"
 lang: "fr"
-version: "1991-01-01"
-source: "https://www.lexfind.ch/tolv/61103/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/61104/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11557"
 format: "pdf"
 ---
@@ -18,23 +18,26 @@ Loi
 concernant les mesures de prévoyance
 en faveur des magistrats de l'ordre judiciaire
 
+Etat au
+er
+1 janvier 2008
+
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 5 février 1990,
 décrète:
 
 But
 
-Article premier La présente loi a pour but de fixer les conditions de retraite
-des membres du Tribunal cantonal, du procureur général et de son substitut,
-des juges d'instruction et des présidents des tribunaux de district (dénommés
-ci-après: les magistrats), ainsi que leur situation en cas de non-réélection.
+Article premier1) La présente loi a pour but de fixer les conditions de retraite
+des magistrats de l'ordre judiciaire (ci-après: les magistrats), ainsi que leur
+situation en cas de non-réélection.
 
 Retraite
 a) d'office
 
 Art. 2 Les magistrats sont mis d'office à la retraite à la fin de l'année de
 fonction au cours de laquelle ils ont atteint l'âge fixé par la loi fédérale sur
-l'assurance-vieillesse et survivants (LAVS), du 20 décembre 19461), pour
+l'assurance-vieillesse et survivants (LAVS), du 20 décembre 19462), pour
 l'ouverture du droit à une rente vieillesse simple.
 
 b) dès l'âge de 60
@@ -80,6 +83,8 @@ Si la non-réélection intervient plus tôt, la pension est réduite de 0,25% pa
 mois d'anticipation.
 RLN XV 220
 1)
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
+2)
 RS 831.10
 
 1
@@ -108,7 +113,7 @@ traitement versé pour la fonction qu'ils occupaient auparavant.
 Renvoi
 
 Art. 8 Les dispositions de la loi concernant la Caisse de pensions de l'Etat de
-Neuchâtel, du 19 mars 19902), sont applicables pour le surplus.
+Neuchâtel, du 19 mars 19903), sont applicables pour le surplus.
 
 Intervention de
 l'Etat
@@ -120,10 +125,10 @@ pour elle.
 Modification du
 droit antérieur
 
-Art. 10 La loi d'organisation judiciaire neuchâteloise (OJN), du 27 juin 19793),
+Art. 10 La loi d'organisation judiciaire neuchâteloise (OJN), du 27 juin 19794),
 est modifiée comme il suit:
-Art. 25, al. 44)
-Art. 44c, al. 35)
+Art. 25, al. 45)
+Art. 44c, al. 36)
 
 Promulgation
 
@@ -144,10 +149,10 @@ Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécuti
 Loi promulguée par le Conseil d'Etat le 17 octobre 1990. L'entrée en vigueur
 est fixée avec effet au 1er janvier 1991.
 
-2)
 3)
 4)
 5)
+6)
 
 2
 
