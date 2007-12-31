@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "131.0"
 title: "Loi sur le droit de cité neuchâtelois"
 lang: "fr"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/59182/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/59184/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11202"
 format: "pdf"
 ---
@@ -17,8 +17,9 @@ novembre
 Loi
 sur le droit de cité neuchâtelois
 
-Etat en
-janvier 2002
+Etat au
+er
+1 janvier 2008
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat et d'une commission spéciale,
@@ -641,9 +642,9 @@ droit de cité
 
 1
 
-Le département et, sur recours déposé dans les vingt jours, le
-Tribunal administratif sont compétents pour statuer sur l'existence ou
-l'inexistence d'un droit de cité neuchâtelois, d'office ou sur demande.
+Le département et, sur recours, le Tribunal administratif sont
+compétents pour statuer sur l'existence ou l'inexistence d'un droit de cité
+neuchâtelois, d'office ou sur demande.
 
 2
 
@@ -673,8 +674,8 @@ avec effet au 1er janvier 2002
 44)
 Teneur selon L du 1er octobre 1991 (RLN XVI 147)
 45)
-Teneur selon L du 1er octobre 1991 (RLN XVI 147) et L du 19 juin 2001 (FO 2001 N° 47)
-avec effet au 1er janvier 2002
+Teneur selon L du 1er octobre 1991 (RLN XVI 147), L du 19 juin 2001 (FO 2001 N° 47) avec
+effet au 1er janvier 2002 et L du 7 novembre 2007 (FO 2007 N° 86)
 46)
 Teneur selon L du 1er octobre 1991 (RLN XVI 147) et L du 19 juin 2001 (FO 2001 N° 47)
 avec effet au 1er janvier 2002
