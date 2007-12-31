@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "726.01"
 title: "LOI sur les marchés publics"
 lang: "fr"
-version: "2004-09-01"
-source: "https://www.lexfind.ch/tolv/118506/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/118537/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21509"
 format: "pdf"
 ---
 
-Adopté le 24.06.1996, entrée en vigueur le 01.12.1997 - Etat au 01.09.2004 (en vigueur)
+Adopté le 24.06.1996, entrée en vigueur le 01.12.1997 - Etat au 01.11.2008 (en vigueur)
 
 LOI
 sur les marchés publics
@@ -34,8 +34,8 @@ But
 1
 La présente loi régit les marchés publics :
 a. du canton, des communes et des associations intercommunales;
-b. des autres collectivités, notamment les caisses de pension, assumant des tâches cantonales ou communales dans la
-mesure où elles n'ont pas de caractère commercial ou industriel;
+b. des autres collectivités, notamment les caisses de pension, assumant des tâches cantonales ou communales dans
+la mesure où elles n'ont pas de caractère commercial ou industriel;
 c. subventionnés à plus de 50 % du coût total par des fonds des entités définies sous lettres a et b.
 2
 
@@ -76,8 +76,8 @@ Types de marchés 1
 1
 La loi régit les marchés suivants :
 a. marchés de construction (réalisation de travaux de construction de bâtiments ou de génie civil);
-b. marchés de fournitures (acquisition de biens mobiliers, notamment sous forme d'achat, de crédit-bail ou leasing, de bail
-à loyer, de bail à ferme ou de location-vente);
+b. marchés de fournitures (acquisition de biens mobiliers, notamment sous forme d'achat, de crédit-bail ou
+leasing, de bail à loyer, de bail à ferme ou de location-vente);
 c. marchés de service.
 Art. 5
 Seuils 1
@@ -146,6 +146,10 @@ L'adjudicateur doit demander au moins trois offres. Un soumissionnaire
 au moins doit être extérieur à la commune du lieu d'exécution;
 c. la procédure de gré à gré: l'adjudicateur adjuge le marché directement à
 un soumissionnaire, sans procéder à un appel d'offres.
+2
+
+…
+
 3
 
 Pour les concours d'études ou les concours portant sur les études et la réalisation, le règlement peut se référer à des règles
@@ -179,8 +183,8 @@ d. la procédure d'examen des aptitudes des soumissionnaires;
 e. les critères d'inscription sur des listes permanentes des soumissionnaires qualifiés;
 f. les critères d'attribution propres à adjuger le marché à l'offre économiquement la plus avantageuse;
 g. la forme et la motivation sommaire des décisions d'adjudication;
-h. la possibilité d'interrompre, ou le cas échéant de répéter ou renouveler, la procédure de passation en cas de justes motifs
-uniquement;
+h. la possibilité d'interrompre, ou le cas échéant de répéter ou renouveler, la procédure de passation en cas de
+justes motifs uniquement;
 i. l'archivage;
 j. la surveillance et l'information des adjudicateurs soumis à la présente loi.
 
@@ -203,10 +207,10 @@ TITRE III
 PROTECTION JURIDIQUE
 
 Art. 10
-Droit et délai de recours 1
+Droit et délai de recours 1, 3
 1
-Le recours, motivé, contre les décisions suivantes doit être déposé auprès du Tribunal administratif {A}dans les dix jours
-dès la notification de la décision ou sa publication :
+Le recours, motivé, contre les décisions suivantes doit être déposé auprès de la Cour de droit administratif et public Adans
+les dix jours dès la notification de la décision ou sa publication :
 a. l'appel d'offres ;
 b. la décision concernant le choix des participants à la procédure sélective ;
 c. l'exclusion de la procédure ;
@@ -215,9 +219,7 @@ e. la révocation ;
 f. les sanctions ;
 g. le refus ou la radiation de l'inscription sur une liste permanente de soumissionnaires qualifiés.
 2
-
 Les féries judiciaires ne s'appliquent pas.
-
 Art. 11
 Motif du recours 1
 1
@@ -227,6 +229,10 @@ b. pour constatation inexacte ou incomplète de faits pertinents.
 2
 
 Le grief d'inopportunité ne peut pas être invoqué.
+
+3
+
+…
 
 Art. 12
 Effet suspensif 1
@@ -268,7 +274,7 @@ Les autorités déléguées dans l'accord intercantonal Aassurent la surveillanc
 Le Département des infrastructures est l'autorité cantonale de surveillance pour l'application de la présente loi.
 
 Art. 14a
-Sanctions 1
+Sanctions 1, 4
 1
 Les violations, intentionnelles ou par négligence, des règles régissant les marchés publics par un soumissionnaire pendant
 la procédure d'adjudication ou l'exécution du contrat peuvent selon leur gravité être sanctionnées par l'adjudicateur par
@@ -277,7 +283,9 @@ l'avertissement ou la révocation de l'adjudication.
 
 Le Département des infrastructures, sur dénonciation, peut prononcer une amende allant jusqu'à 10% du prix final de
 l'offre et/ou l'exclusion de tout nouveau marché pour une durée maximale de cinq ans et l'exclusion de la liste permanente
-des soumissionnaires qualifiés.
+des soumissionnaires qualifiés. Il est également l'autorité compétente pour prononcer l'exclusion des futurs marchés publics
+au sens de l'article 13 de la loi fédérale du 17 juin 2005 concernant des mesures en matière de lutte contre le travail au noir
+(LTN) A.
 3
 
 Les sanctions n'excluent pas d'autres poursuites judiciaires à l'encontre du soumissionnaire fautif.
@@ -302,67 +310,57 @@ Exécution
 1
 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2,
 de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
-Entrée en vigueur: 01.12.1997
+Entrée en vigueur : 01.12.1997
 
-Historique des modifications (LMP-VD)
+Tableau des modifications ( LMP-VD )
 
 726.01
 
 en vigueur
-Etat au 01.09.2004
-
-lien vers arborescence systématique
-actes liés
+Etat au 01.11.2008
 
 Loi sur les marchés publics (LMP-VD)
-lien vers acte en vigueur
-(RA/FAO 1996 178)
-
 du 24.06.1996
 
-(RA/FAO inconnu)
+(RA/FAO 1996 178)
 
-Entrée en vigueur le 01.12.1997
+ev le 01.12.1997
 
 EMPL :
-
-1er débat :
-
-2ème débat :
-
-3ème débat :
-
 18.06.1996 am 1623
 
-18.06.1996 am 1661, pm 1670, 1679
+1er débat :
+18.06.1996 am 1661, pm
+1670, 1679
 
+2ème débat :
 24.06.1996 pm 1910, 1914
 
+3ème débat :
 24.06.1996 pm 1915, 1916
 
 726.01-01
 
-modif. en bloc le 10.02.2004
-
-lien vers version 1
+modif. en
 
 (RA/FAO 2004 129)
 
 ev le 01.09.2004
 
+(RA/FAO inconnu)
+
 (RA/FAO 2004 129)
 
+bloc le 10.02.2004
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 27.01.2004 pm 7120
 
+1er débat :
 27.01.2004 pm 7193, 7204
 
-10.02.2004 am 7426, 7428, 7431
+2ème débat :
+10.02.2004 am 7426, 7428,
+7431
 
 Art.
 1
@@ -386,6 +384,30 @@ Art.
 15
 16
 
+En vigueur le
+
+Etat
+Modification
+Abrogation
+Introduction
+Abrogation
+Modification
+Introduction
+Abrogation
+Modification
+Introduction
+Introduction
+Abrogation
+Modification
+Introduction
+Modification
+Abrogation
+Modification
+Introduction
+Modification
+Abrogation
+Modification
+
 Alinéa(s)
 
 1c
@@ -398,51 +420,8 @@ Alinéa(s)
 3
 
 726.01-02
-lien vers version 2
 
-Modification
-Abrogation
-Introduction
-Abrogation
-Modification
-Introduction
-Abrogation
-Modification
-Introduction
-Introduction
-Abrogation
-Modification
-Introduction
-Modification
-Abrogation
-Modification
-Introduction
-Modification
-Abrogation
-Modification
-
-le 01.11.2005
-
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
+modif. en
 
 historique article
 historique article
@@ -467,58 +446,80 @@ historique article
 
 (RA/FAO 22.11.2005)
 
+bloc le 01.11.2005
 EMPL :
-
-2ème débat :
-
 25.10.2005 pm 4407
 
+2ème débat :
 01.11.2005 am 4751
 
+Modification en suspend
 Art.
-8
-
 Alinéa(s)
 1,a
+8
+
+En vigueur le
 
 726.01-03
-lien vers version 3
 
-Art.
+modif. en
 
-Alinéa(s)
-
+Etat
 Modification
 
-modif. en bloc le 12.06.2007
-
-lien vers article
-
 (RA/FAO 29.06.2007)
-lien vers texte FAO
-
-(RA/FAO )
 
 historique article
 
 ev le 01.01.2008
 
 (RA/FAO 21.08.2007)
-lien vers texte FAO
 
+bloc le 12.06.2007
+Art.
 10
 
+Alinéa(s)
 1
 
+726.01-04
+
+En vigueur le
+
+modif. en
+
+Etat
 Modification
 
-lien vers article
+(RA/FAO 15.07.2008)
+
+historique article
+
+ev le 01.11.2008
+
+(RA/FAO 31.10.2008)
+
+bloc le 01.07.2008
+Actes liés
+Art.
+14a
+
+Alinéa(s)
+2
+
+En vigueur le
+
+Etat
+Modification
 
 historique article
 
 726.01
 
 Tableau des commentaires (LMP-VD)
+
+en vigueur
 
 lien vers acte en vigueur
 
@@ -528,12 +529,9 @@ Art. 5
 
 lien vers article
 
-Comm. A :
+Comm. A : Voir Régime tarifaire GATT/OMC (RS 632.2)
 
-Art. 7a
-
-lien vers article
-
+Art. 7a lien vers article
 Comm. A :
 Comm. B :
 
@@ -541,12 +539,15 @@ Art. 8
 
 lien vers article
 
+Comm. A : Voir art. 11 ss règlement du 07.07.2004 d'application de la loi du 24.06.1996 sur les marchés
+publics ( RSV 726.01.1)
+
+Art. 10 lien vers article
+Comm. A : Loi du 18.12.1989 sur la juridiction et la procédure administratives ( RSV 173.36)
+
+Art. 14 lien vers article
 Comm. A :
 
-Art. 14
-
-lien vers article
-
-Comm. A :
-
-en vigueur
+Art. 14a lien vers article
+Comm. A : Loi fédérale du 17.06.2005 concernant des mesures en matière de lutte contre le travail au
+noir (RS 822.41)
