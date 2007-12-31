@@ -4,8 +4,8 @@ sr: "742.141.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/565_565_565"
 title: "Loi fédérale du 5 octobre 1990 sur les voies de raccordement ferroviaires"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/565_565_565/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-565_565_565-20070101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/565_565_565/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-565_565_565-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur les voies de raccordement ferroviaires
 
 742.141.5
 
-du 5 octobre 1990 (Etat le 13 juin 2006)
+du 5 octobre 1990 (Etat le 1er janvier 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 22ter, 26 et 64 de la constitution fédérale1;2
@@ -261,10 +261,10 @@ de l’adaptation et de l’aménagement d’installations du chemin de fer qui 
 exigés par la construction, l’aménagement et l’exploitation de la voie de raccordement; le chemin de fer participe à la couverture de ces frais pour autant
 qu’il tire avantage de ces travaux.
 
-2 La Confédération peut participer à la couverture des frais de construction con-
+2 La Confédération peut participer à la couverture des frais de construction confor-
 
-formément aux art. 18 et 19 de la loi fédérale du 22 mars 19855 concernant
-l’utilisation du produit des droits d’entrée sur les carburants.
+mément à l’art. 18 de la loi fédérale du 22 mars 1985 concernant l’utilisation de
+l’impôt sur les huiles minérales à affectation obligatoire5.6
 
 Section 3
 
@@ -279,7 +279,7 @@ Droit applicable
 prévues dans la législation ferroviaire et dans celle sur les installations électriques
 s’appliquent également à la construction, à l’exploitation et à la maintenance des
 voies de raccordement.
-2 La loi fédérale du 28 mars 19056 sur la responsabilité civile des entreprises de
+2 La loi fédérale du 28 mars 19057 sur la responsabilité civile des entreprises de
 chemins de fer et de bateaux à vapeur et des postes s’applique également aux voies
 de raccordement.
 3 Les prescriptions fédérales et internationales sur le transport par le rail ainsi que les
@@ -289,9 +289,14 @@ prescriptions sur le trafic ferroviaire s’appliquent également entre le point
 5
 6
 
+7
+
 4
 
-RS 725.116.2
+RS 725.116.2; RO 2007 5801
+Nouvelle teneur selon le ch. II 20 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
+vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
 RS 221.112.742. Actuellement «LF sur la responsabilité des entreprises de chemins de fer
 et de bateaux à vapeur et de la Poste Suisse»
 
@@ -357,10 +362,10 @@ Expropriation
 
 Art. 16
 1 L’exercice du droit d’expropriation (art. 1er de la LF du du 20 juin 1930 sur
-l’expropriation7) pour les voies de raccordement découle de l’approbation du plan
+l’expropriation8) pour les voies de raccordement découle de l’approbation du plan
 d’affectation (art. 5).
 
-7
+8
 
 RS 711
 
@@ -394,7 +399,7 @@ de raccordement à leur réseau. Pour toutes les autres voies de raccordement, l
 l’Office fédéral des transports tranche.
 3 L’autorité de surveillance peut exiger, en tout temps, que des modifications ou des
 
-adaptations soient apportées au contrat, aux plans ou aux prescriptions de service.8
+adaptations soient apportées au contrat, aux plans ou aux prescriptions de service.9
 Elle peut contrôler, en tout temps, la construction, l’exploitation et la maintenance de
 la voie de raccordement et ordonner les mesures nécessaires.
 4 Le chemin de fer et le raccordé doivent mettre gratuitement à la disposition de
@@ -407,11 +412,11 @@ Approbation des plans et des prescriptions de service
 
 1 L’établissement de plans d’affectation pour les voies de raccordement (art. 5) doit
 
-satisfaire aux exigences de la loi fédérale du 20 décembre 19579 sur les chemins de
+satisfaire aux exigences de la loi fédérale du 20 décembre 195710 sur les chemins de
 fer et avoir obtenu l’approbation de l’autorité de surveillance.
 2 Les prescriptions de service relatives aux voies de raccordement sont soumises à
 
-l’autorité de surveillance.10
+l’autorité de surveillance.11
 Art. 19
 
 Rapport avec la procédure cantonale d’autorisation de construire
@@ -420,10 +425,10 @@ Rapport avec la procédure cantonale d’autorisation de construire
 
 de raccordement dès que le plan d’affectation visé à l’art. 5 est passé en force.
 
-8
-
 9
+
 10
+11
 
 6
 
@@ -440,7 +445,7 @@ Voies de raccordement ferroviaires – LF
 742.141.5
 
 2 La procédure d’autorisation de construire prévue à l’art. 18a de la loi fédérale du
-20 décembre 195711 sur les chemins de fer est réservée.
+20 décembre 195712 sur les chemins de fer est réservée.
 
 Art. 20
 
@@ -465,7 +470,7 @@ raccordé;
 
 c.
 
-l’application de la loi fédérale du 20 décembre 195712 sur les chemins de fer,
+l’application de la loi fédérale du 20 décembre 195713 sur les chemins de fer,
 notamment à la construction et à l’exploitation des voies de raccordement, à
 leurs croisements avec des routes et d’autres installations ainsi qu’aux véhicules;
 
@@ -481,10 +486,10 @@ l’adaptation et l’enlèvement de la voie de raccordement.
 2 La procédure est régie par les dispositions générales de la procédure fédérale.
 3 Sauf dispositions contraires de la présente loi, la procédure d’expropriation est
 
-régie par les dispositions de la loi fédérale du 20 juin 1930 sur l’expropriation13. ...14
+régie par les dispositions de la loi fédérale du 20 juin 1930 sur l’expropriation14. ...15
 4 Le juge civil tranche les litiges entre le chemin de fer, les raccordés et les co-
 
-utilisateurs.15
+utilisateurs.16
 
 Section 6
 
@@ -496,11 +501,11 @@ Exécution
 
 Le Conseil fédéral est chargé de l’exécution.
 
-11
 12
 13
 14
 15
+16
 
 RS 742.101
 RS 742.101
@@ -519,7 +524,7 @@ Chemins de fer
 
 Abrogation du droit en vigueur
 
-La loi fédérale du 19 décembre 187416 concernant les questions de droit relatives aux
+La loi fédérale du 19 décembre 187417 concernant les questions de droit relatives aux
 voies de raccordement entre le réseau des chemins de fer suisses et des établissements industriels est abrogée.
 Art. 24
 
@@ -535,10 +540,10 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 15 mars 199217
+Date de l’entrée en vigueur: 15 mars 199218
 
-16
 17
+18
 
 8
 
