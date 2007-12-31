@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1985/1778_1778_1778"
 title: "Verordnung vom 13. November 1985 über die steuerliche Abzugsberechtigung für Beiträge an anerkannte Vorsorgeformen (BVV 3)"
 short: "BVV 3"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1778_1778_1778/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1778_1778_1778-20070101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1778_1778_1778/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1778_1778_1778-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ für Beiträge an anerkannte Vorsorgeformen
 831.461.3
 
 (BVV 3)
-vom 13. November 1985 (Stand am 17. Oktober 2006)
+vom 13. November 1985 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 82 Absatz 2 des Bundesgesetzes vom 25. Juni 19821
@@ -110,13 +110,14 @@ Art. 3
 
 Ausrichtung der Leistungen
 
-1 Altersleistungen dürfen frühestens fünf Jahre vor Erreichen des ordentlichen Ren-
+1 Die Altersleistungen dürfen frühestens fünf Jahre vor dem ordentlichen Rentenalter
 
-tenalters der AHV (Art. 21 Abs. 1 des BG vom 20. Dezember 19468 über die Altersund Hinterlassenenversicherung; AHVG) ausgerichtet werden. Sie werden spätestens bei Erreichen des ordentlichen Rentenalters der AHV fällig.9
+der AHV (Art. 21 Abs. 1 des BG vom 20. Dez. 19468 über die Alters- Hinterlassenen- und Invalidenversicherung; AHVG) ausgerichtet werden. Sie werden bei Erreichen des ordentlichen Rentenalters der AHV fällig. Weist der Vorsorgenehmer nach,
+dass er weiterhin erwerbstätig ist, kann der Bezug bis höchstens fünf Jahre nach
+Erreichen des ordentlichen Rentenalters der AHV aufgeschoben werden.9
 2 Eine vorzeitige Ausrichtung der Altersleistungen ist zulässig bei Auflösung des
 
 Vorsorgeverhältnisses aus einem der folgenden Gründe:
-a.
 
 4
 5
@@ -128,9 +129,6 @@ a.
 
 2
 
-wenn der Vorsorgenehmer eine ganze Invalidenrente der eidgenössischen
-Invalidenversicherung bezieht und das Invaliditätsrisiko nicht versichert ist;
-
 Fassung gemäss Anhang Ziff. 4 der V vom 27. Okt. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4643).
 Fassung gemäss Ziff. I 4 der V vom 29. Sept. 2006 über die Umsetzung des
@@ -141,12 +139,17 @@ Fassung gemäss Anhang Ziff. 2 der V vom 10. Juni 2005, in Kraft seit 1. Jan. 20
 Eingefügt durch Anhang Ziff. 2 der V vom 10. Juni 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 4279).
 SR 831.10
-Fassung gemäss Ziff. I der V vom 21. Febr. 2001, in Kraft seit 1. Jan. 2001
-(AS 2001 1068). Siehe dazu die SchlB am Ende dieses Erlasses.
+Fassung gemäss Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5177).
 
 831.461.3
 
 BVV 3
+
+a.
+
+wenn der Vorsorgenehmer eine ganze Invalidenrente der eidgenössischen
+Invalidenversicherung bezieht und das Invaliditätsrisiko nicht versichert ist;
 
 b.
 
@@ -179,9 +182,10 @@ Rückzahlung von Hypothekardarlehen.12
 Artikeln 2–4 der Verordnung vom 3. Oktober 199414 über die Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge.15
 6 Ist die versicherte Person verheiratet oder lebt sie in eingetragener Partnerschaft, so
 
-ist die vorzeitige Ausrichtung der Altersleistungen nach den Absätzen 2 Buchstaben c und d sowie 3 nur zulässig, wenn der Ehegatte, die eingetragene Partnerin oder
-der eingetragene Partner schriftlich zustimmt. Kann die Zustimmung nicht eingeholt
-werden oder wird sie verweigert, so kann die versicherte Person das Gericht anrufen.16
+ist die vorzeitige Ausrichtung der Altersleistungen nach den Absätzen 2 Buchstaben c und d sowie 3 nur zulässig, wenn der Ehegatte, die eingetragene Partnerin
+oder der eingetragene Partner schriftlich zustimmt. Kann die Zustimmung nicht
+eingeholt werden oder wird sie verweigert, so kann die versicherte Person das
+Gericht anrufen.16
 Art. 4
 
 Abtretung, Verpfändung und Verrechnung
@@ -237,7 +241,7 @@ Güterstand anders als durch Tod aufgelöst wird. Die Einrichtung des Vorsorgene
 vorbehalten bleibt Artikel 3.21
 4 Absatz
 
-3 gilt sinngemäss bei der gerichtlicher Auflösung einer eingetragenen
+3 gilt sinngemäss bei der gerichtlichen Auflösung einer eingetragenen
 Partnerschaft, wenn die beiden Partnerinnen oder Partner vereinbart haben, dass das
 Vermögen gemäss den Bestimmungen über die Errungenschaftsbeteiligung geteilt
 wird (Art. 25 Abs. 1 zweiter Satz des Partnerschaftsgesetzes vom 18. Juni 200422).23
@@ -315,12 +319,15 @@ sie keiner Vorsorgeeinrichtung nach Artikel 80 BVG angehören.
 
 tätig und leisten sie Beiträge an eine anerkannte Vorsorgeform, so können beide
 diese Abzüge für sich beanspruchen.26
-3 Beiträge an anerkannte Vorsorgeformen können längstens bis zum Erreichen des
+3 Beiträge
 
-ordentlichen Rentenalters der AHV (Art. 21 Abs. 1 AHVG27) geleistet werden.28
-4 Im Jahr, in dem das ordentliche Rentenalter erreicht wird, kann der volle Beitrag
+an anerkannte Vorsorgeformen können längstens bis fünf Jahre nach
+Erreichen des ordentlichen Rentenalters der AHV (Art. 21 Abs. 1 AHVG27) geleistet
+werden.28
 
-geleistet werden.29
+4 Im Jahr, in dem die Erwerbstätigkeit beendet wird, kann der volle Beitrag geleistet
+
+werden.29
 Art. 8
 
 Bescheinigungspflichten
@@ -328,10 +335,6 @@ Bescheinigungspflichten
 Versicherungseinrichtungen und Bankstiftungen müssen den Vorsorgenehmern die
 erbrachten Beiträge und Leistungen bescheinigen.
 
-3. Abschnitt: Inkrafttreten
-Art. 9
-1 Diese Verordnung tritt mit Ausnahme von Artikel 6 am 1. Januar 1987 in Kraft.
-2 Artikel 6 tritt rückwirkend auf den 1. Januar 1985 in Kraft.
 26
 
 27
@@ -342,16 +345,21 @@ Fassung gemäss Ziff. I 4 der V vom 29. Sept. 2006 über die Umsetzung des
 Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und
 Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
 SR 831.10
-Eingefügt durch Ziff. I der V vom 21. Febr. 2001, in Kraft seit 1. Jan. 2001
-(AS 2001 1068).
-Eingefügt durch Ziff. I der V vom 21. Febr. 2001, in Kraft seit 1. Jan. 2001
-(AS 2001 1068).
+Eingefügt durch Ziff. I der V vom 21. Febr. 2001 (AS 2001 1068). Fassung gemäss Ziff. I
+der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5177).
+Eingefügt durch Ziff. I der V vom 21. Febr. 2001 (AS 2001 1068). Fassung gemäss Ziff. I
+der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5177).
 
 5
 
 831.461.3
 
 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+
+3. Abschnitt: Inkrafttreten
+Art. 9
+1 Diese Verordnung tritt mit Ausnahme von Artikel 6 am 1. Januar 1987 in Kraft.
+2 Artikel 6 tritt rückwirkend auf den 1. Januar 1985 in Kraft.
 
 Schlussbestimmung der Änd. vom 21. Febr. 200130
 Den Vorsorgenehmerinnen der Jahrgänge 1944, 1945 und 1946 dürfen Altersleistungen frühestens sechs Jahre vor Erreichen des ordentlichen Rentenalters der AHV

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1985/1778_1778_1778"
 title: "Ordinanza del 13 novembre 1985 sulla legittimazione alle deduzioni fiscali per i contributi a forme di previdenza riconosciute (OPP 3)"
 short: "OPP 3"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1778_1778_1778/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1778_1778_1778-20070101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1778_1778_1778/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1778_1778_1778-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per i contributi a forme di previdenza riconosciute
 831.461.3
 
 (OPP 3)
-del 13 novembre 1985 (Stato 17 ottobre 2006)
+del 13 novembre 1985 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 82 capoverso 2 della legge federale del 25 giugno 19821
@@ -110,13 +110,15 @@ Pagamento delle prestazioni
 
 1 Le prestazioni di vecchiaia possono essere versate al più presto cinque anni prima
 
-del raggiungimento dell’età ordinaria della rendita AVS (art. 21 cpv. 1 della LF del
-20 dic. 1946 8 sull’assicurazione per la vecchiaia e per i superstiti; LAVS). Esse
-diventano esigibili al più tardi al raggiungimento dell’età ordinaria della rendita
-AVS.9
+dell’età ordinaria della rendita AVS (art. 21 cpv. 1 della LF del 20 dic. 1946 8
+sull’assicurazione per la vecchiaia e per i superstiti; LAVS). Esse diventano esigibili
+al raggiungimento dell’età ordinaria della rendita AVS. Se l’intestatario della previdenza dimostra che continua a esercitare un’attività lucrativa, la riscossione delle
+prestazioni può essere rinviata al massimo di cinque anni a partire dal raggiungimento
+dell’età ordinaria della rendita AVS.9
 2 Un versamento anticipato delle prestazioni di vecchiaia è ammissibile se il rapporto
 
 di previdenza è sciolto per uno dei motivi seguenti:
+a.
 
 4
 5
@@ -128,16 +130,8 @@ di previdenza è sciolto per uno dei motivi seguenti:
 
 2
 
-a.
-
 l’intestatario beneficia d’una rendita intera d’invalidità dell’assicurazione
 federale per l’invalidità e il rischio d’invalidità non è assicurato;
-
-b.
-
-l’intestatario utilizza il capitale di previdenza per il riscatto di quote in una
-istituzione di previdenza esente da imposte o l’impiega per un’altra forma
-riconosciuta di previdenza;
 
 Nuovo testo giusta il n. 4 dell’all. all’O del 27 ott. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4643).
@@ -149,12 +143,18 @@ Nuovo testo giusta il n. 2 dell’all. all’O del 10 giu. 2005, in vigore dal 1
 Introdotto dal n. 2 dell’all. all’O del 10 giu. 2005, in vigore dal 1° gen. 2006
 (RU 2005 4279).
 RS 831.10
-Nuovo testo giusta il n. I dell’O del 21 feb. 2001, in vigore dal 1° gen. 2001
-(RU 2001 1068).Vedi le disp. fin. di detta modificazione alla fine del presente testo.
+Nuovo testo giusta il n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5177).
 
 OPP 3
 
 831.461.3
+
+b.
+
+l’intestatario utilizza il capitale di previdenza per il riscatto di quote in una
+istituzione di previdenza esente da imposte o l’impiega per un’altra forma
+riconosciuta di previdenza;
 
 c.
 
@@ -195,10 +195,6 @@ Cessione, costituzione in pegno, compensazione
 1 Per la cessione, la costituzione in pegno e la compensazione di diritti alle prestazioni
 
 si applica per analogia l’articolo 39 LPP.17
-2 Per la costituzione in pegno del capitale o delle prestazioni di previdenza per la
-
-proprietà d’abitazione dell’assicurato è applicabile per analogia l’articolo 30b LPP18 o
-l’articolo 331d del Codice delle obbligazioni19 e gli articoli 8–10 dell’ordinanza del
 
 10
 11
@@ -210,9 +206,6 @@ l’articolo 331d del Codice delle obbligazioni19 e gli articoli 8–10 dell’o
 16
 
 17
-
-18
-19
 
 Nuovo testo giusta l’art. 22 n. 2 dell’O del 3 ott. 1994 sul libero passaggio, in vigore
 dal 1° gen. 1995 (RS 831.425).
@@ -231,8 +224,6 @@ la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 20
 Nuovo testo giusta l’art. 20 dell’O del 3 ott. 1994 sulla promozione della proprietà
 d’abitazioni mediante i fondi della previdenza professionale, in vigore dal 1° gen. 1995
 (RS 831.411).
-RS 831.40
-RS 220
 
 3
 
@@ -240,6 +231,10 @@ RS 220
 
 Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
+2 Per la costituzione in pegno del capitale o delle prestazioni di previdenza per la
+
+proprietà d’abitazione dell’assicurato è applicabile per analogia l’articolo 30b LPP18 o
+l’articolo 331d del Codice delle obbligazioni19 e gli articoli 8–10 dell’ordinanza del
 3 ottobre 199420 sulla promozione della proprietà d’abitazioni mediante i fondi della
 previdenza professionale.21
 3 In caso di scioglimento del regime matrimoniale per cause diverse dal decesso, tutti
@@ -272,15 +267,8 @@ legge sulle banche e le casse di risparmio.
 non si applicano tuttavia alla concessione o alla ripresa di prestiti ipotecari destinati a
 finanziare la proprietà d’una abitazione che serve al fabbisogno dell’intestatario.
 
-Sezione 2: Trattamento fiscale
-Art. 6
-
-Fondazioni bancarie
-
-Le fondazioni bancarie i cui redditi e la sostanza sono destinati esclusivamente alla
-previdenza ai sensi della presente ordinanza sono assimilati, per quanto concerne
-l’assoggettamento all’imposta, agli istituti di previdenza secondo l’articolo 80 LPP.
-
+18
+19
 20
 21
 22
@@ -292,6 +280,8 @@ l’assoggettamento all’imposta, agli istituti di previdenza secondo l’artic
 
 4
 
+RS 831.40
+RS 220
 RS 831.411
 Introdotto dall’art. 20 dell’O del 3 ott. 1994 sulla promozione della proprietà d’abitazioni
 mediante i fondi della previdenza professionale, in vigore dal 1° gen. 1995 (RS 831.411).
@@ -307,6 +297,14 @@ RS 831.441.1
 
 OPP 3
 
+Sezione 2: Trattamento fiscale
+Art. 6
+
+Fondazioni bancarie
+
+Le fondazioni bancarie i cui redditi e la sostanza sono destinati esclusivamente alla
+previdenza ai sensi della presente ordinanza sono assimilati, per quanto concerne
+l’assoggettamento all’imposta, agli istituti di previdenza secondo l’articolo 80 LPP.
 Art. 7
 
 Deduzione dei contributi
@@ -333,21 +331,16 @@ conto proprio, se ambedue esercitano un’attività lucrativa e pagano i contrib
 forma riconosciuta di previdenza.27
 3 I contributi a forme riconosciute di previdenza possono essere versati al più tardi
 
-fino al raggiungimento dell’età ordinaria della rendita AVS (art. 21 cpv. 1 LAVS28).29
-4 Nell’anno in cui è raggiunta l’età ordinaria della rendita, può essere versato l’intero
+fino a cinque anni dopo il raggiungimento dell’età ordinaria della rendita AVS (art. 21
+cpv. 1 LAVS28).29
+4 Nell’anno in cui termina l’attività lucrativa può essere versato l’intero contributo.30
 
-contributo.30
 Art. 8
 
 Obbligo d’attestazione
 
 Gli istituti d’assicurazione e le fondazioni bancarie devono rilasciare agli intestatari
 attestazioni riguardanti i contributi e le prestazioni versati.
-
-Sezione 3: Entrata in vigore
-Art. 9
-1 La presente ordinanza, eccettuato l’articolo 6, entra in vigore il 1° gennaio 1987.
-2 L’articolo 6 entra retroattivamente in vigore il 1° gennaio 1985.
 
 27
 
@@ -359,14 +352,21 @@ Nuovo testo giusta il n. I 4 dell’O del 29 set. 2006 concernente l’attuazion
 18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per
 la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
 RS 831.10
-Introdotto dal n. I dell’O del 21 feb. 2001, in vigore dal 1° gen. 2001 (RU 2001 1068).
-Introdotto dal n. I dell’O del 21 feb. 2001, in vigore dal 1° gen. 2001 (RU 2001 1068).
+Introdotto dal n. I dell’O del 21 feb. 2001 (RU 2001 1068). Nuovo testo giusta il n. I dell’O
+del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5177).
+Introdotto dal n. I dell’O del 21 feb. 2001 (RU 2001 1068). Nuovo testo giusta il n. I dell’O
+del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5177).
 
 5
 
 831.461.3
 
 Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
+
+Sezione 3: Entrata in vigore
+Art. 9
+1 La presente ordinanza, eccettuato l’articolo 6, entra in vigore il 1° gennaio 1987.
+2 L’articolo 6 entra retroattivamente in vigore il 1° gennaio 1985.
 
 Disposizione finale della modificazione del 21 febbraio 200131
 Alle beneficiarie delle classi d’età 1944, 1945 e 1946 possono essere versate prestazioni di vecchiaia al più presto sei anni prima del raggiungimento dell’età ordinaria
