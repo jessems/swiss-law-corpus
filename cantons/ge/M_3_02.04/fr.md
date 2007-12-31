@@ -3,13 +3,14 @@ jurisdiction: "GE"
 number: "M 3 02.04"
 title: "Règlement relatif au commerce du bétail"
 lang: "fr"
-version: "2006-02-28"
-source: "https://www.lexfind.ch/tolv/169644/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/169648/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30872"
 format: "pdf"
 ---
 
 Règlement relatif au commerce du bétail
+(RCB)
 
 M 3 02.04
 
@@ -17,92 +18,69 @@ Tableau historique
 du 3 décembre 1943
 (Entrée en vigueur : 1 er janvier 1944)
 
-Le CONSEIL D'ETAT de la République et canton de Genève, (1)
-vu la loi fédérale, du 1 er juillet 1966, sur les mesures à prendre pour combattre les épizooties et son ordonnance d'exécution, du 15 décembre 1967; (5)
-vu l'ordonnance fédérale, du 12 octobre 1943, réglant la prophylaxie des épizooties dans le commerce du bétail;
-vu le règlement d'application, du 30 mai 1969, de la loi fédérale sur les mesures à prendre pour combattre les épizooties; (5)
-vu la convention intercantonale sur le commerce du bétail, du 13 septembre 1943,
+Le CONSEIL D’ETAT de la République et canton de Genève, (1)
+vu la loi fédérale du 1 er juillet 1966 sur les épizooties et son ordonnance d'exécution, du 27 juin 1995; (11)
+vu le règlement d'application, du 30 mai 1969, de la loi fédérale sur les épizooties; (11)
+vu la convention intercantonale sur le commerce du bétail, du 13 septembre 1943, (11)
 arrête :
-Art. 1
+Art. 1 Adhésion à la convention (11)
 Le canton de Genève adhère à la convention intercantonale sur le commerce du bétail, du 13 septembre 1943.
-Art. 2
+Art. 2 Vente « à la cheville » (11)
 Est assimilée au commerce du bétail la vente dite « à la cheville ».
-Art. 3
-Toute personne désirant exercer le commerce de bétail doit en faire la demande sur formule officielle à l'office vétérinaire cantonal en y joignant les pièces suivantes :
-a) un certificat de bonne vie et moeurs émanant des autorités du lieu de son domicile;
-b) un extrait officiel du casier judiciaire cantonal et fédéral;
+Art. 3 (11) Demande de patente
+Toute personne désirant exercer le commerce de bétail doit en faire la demande sur formule officielle au vétérinaire cantonal en y joignant les pièces suivantes :
+a) un certificat de bonne vie et mœurs émanant des autorités du lieu de son domicile;
+b) un extrait officiel du casier judiciaire fédéral;
 c) deux exemplaires de sa photographie (format passeport).
-Art. 4
+Art. 4 (11) Conditions pour les titulaires
 Les titulaires de la patente principale, à l'exception des marchands qui livrent directement leurs animaux à l'abattoir, doivent être propriétaires ou locataires d'une étable ou d'une écurie
-approuvée par l'office vétérinaire cantonal.
-Art. 5
-1 Les taxes suivantes sont perçues annuellement pour l'octroi d'une patente (principale ou accessoire) :
+approuvée par le service de la consommation et des affaires vétérinaires (ci-après : service).
+Art. 5 Taxes (11)
+1 Les taxes suivantes sont perçues annuellement pour l’octroi d’une patente (principale ou accessoire) :
 a) une taxe fixe :
-1°
-
-pour le commerce des chevaux, des mulets, des ânes et du gros bétail (bétail bovin âgé de plus de 3 mois)
-
-2°
-
-pour le commerce du petit bétail (veaux jusqu'à l'âge de 3 mois, moutons, chèvres et porcs)
+1° pour le commerce des chevaux, des mulets, des ânes et du gros bétail (bétail bovin âgé de plus de 3 mois)
+2° pour le commerce du petit bétail (veaux jusqu’à l’âge de 3 mois, moutons, chèvres et porcs)
 
 200 F
 100 F (3)
 
-b) une taxe proportionnelle, dite de transaction, pour tout animal ayant fait l'objet d'une transaction :
-1°
-
-par cheval, mulet, âne, âgé de plus d'un an
-
-2°
-
-par poulain, jusqu'à l'âge d'un an
-
-3°
-
-par tête de bétail bovin âgé de plus de 3 mois
-
-4°
-
-par tête de petit bétail (veaux jusqu'à l'âge de
-3 mois, moutons, chèvres, porcs d'élevage et d'engrais)
-
-1F
-
-5°
-
-par porcelet
-
-0,50 F(3)
-
-c)
-
-une taxe cantonale de chancellerie de
+b) une taxe proportionnelle, dite de transaction, pour tout animal ayant fait l’objet d’une transaction :
+1° par cheval, mulet, âne, âgé de plus d’un an
 
 20 F
+
+2° par poulain, jusqu’à l’âge d’un an
+
 10 F
 
-2,50 F
+3° par tête de bétail bovin âgé de plus de 3 mois
+4° par tête de petit bétail (veaux jusqu’à l’âge de
+3 mois, moutons, chèvres, porcs d’élevage et d’engrais)
+5° par porcelet
+c) une taxe cantonale de chancellerie de
 
+2,50 F
+1F
+0,50 F(3)
 20 F(3)
 
-d) une taxe représentant le montant, en vigueur, de l'abonnement au « Bulletin de l'office vétérinaire fédéral ». (7)
-2 La patente n'est délivrée qu'après paiement des taxes précitées à l'office vétérinaire cantonal.
-Art. 6
-Le registre de contrôle prescrit à l'article 19 de la convention intercantonale est délivré par l'office vétérinaire cantonal au prix de 1 F. Il doit être tenu constamment à jour et peut être
-vérifié en tout temps par ledit office. Ce registre doit être clôturé, daté, signé et déposé à l'office vétérinaire cantonal chaque année, pour le 30 décembre.
-Art. 7
-Le nom des détenteurs de patentes est publié chaque année dans la Feuille d'avis officielle.
-Art. 8
-L'office vétérinaire cantonal et les inspecteurs de bétail sont chargés de la surveillance du commerce de bétail.
-Art. 9 (6)
-En cas de refus d'octroi de la patente ou de retrait, l'intéressé a droit de recours au Tribunal administratif.
-Art. 10
+d) une taxe représentant le montant, en vigueur, de l’abonnement au « Bulletin de l’office vétérinaire fédéral ». (7)
+2 La patente n'est délivrée qu'après paiement des taxes au service. (11)
+Art. 6 (11) Registre de contrôle
+Le registre de contrôle prescrit à l'article 19 de la convention intercantonale est délivré par le service au prix de 1 F. Il doit être tenu constamment à jour et peut être vérifié en tout temps
+par ledit service. Ce registre doit être clôturé, daté, signé et déposé au service chaque année, pour le 30 septembre.
+Art. 7 Publication(11)
+Le nom des détenteurs de patentes est publié chaque année dans la Feuille d’avis officielle.
+Art. 8 (11) Surveillance
+Le vétérinaire cantonal est chargé de la surveillance du commerce du bétail.
+Art. 9 (6) Droit de recours (11)
+En cas de refus d’octroi de la patente ou de retrait, l’intéressé a droit de recours au Tribunal administratif.
+Art. 10 Dispositions pénales (11)
 Les contrevenants sont passibles des dispositions pénales des articles 26, 27 et 28 de la convention intercantonale sur le commerce du bétail, du 13 septembre 1943.
-Art. 11
-Sont abrogées toutes dispositions contraires au présent règlement, notamment l'arrêté du Conseil d'Etat du 26 février 1930.
-Art. 12
-Les départements du territoire (10) et des institutions(10) sont chargés de l'application du présent règlement qui entre en vigueur dès le 1 er janvier 1944.
+Art. 11 Clause abrogatoire (11)
+Sont abrogées toutes dispositions contraires au présent règlement, notamment l’arrêté du Conseil d’Etat du 26 février 1930.
+Art. 12(11) Dispositions d’application et entrée en vigueur
+Le département de l'économie et de la santé et le département des institutions sont chargés de l'application du présent règlement, qui entre en vigueur le 1 er janvier 1944.
 
 RSG
 
@@ -133,6 +111,7 @@ Entrée en vigueur
 20.12.1989
 22.12.1993
 28.02.2006
+10.12.2007
 
 10.05.1963
 29.08.1967
@@ -143,6 +122,7 @@ Entrée en vigueur
 30.12.1989
 01.01.1994
 28.02.2006
+01.01.2008
 
 Modifications :
 1. n.t. : 3°cons., 5/1d; a. : 5°cons.
@@ -156,5 +136,5 @@ Création du RSG
 8. n.t. : dénomination du département (12)
 9. n.t. : dénomination du département (12)
 10. n.t. : rectification selon 7C/1, B 2 05 (12)
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+11. n. : 1 (note), 2 (note), 3 (note), 4 (note), 5 (note), 6 (note), 7 (note), 8 (note), 9 (note), 10 (note), 11 (note), 12 (note);
+n.t. : cons., 3, 4, 5/2, 6, 8, 12
