@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "641.111"
 title: "Verordnung über die direkten Steuern"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/72073/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/72075/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14267"
 format: "pdf"
 ---
@@ -18,27 +18,20 @@ gestützt auf Art. 215 des Gesetzes über die direkten Steuern vom 20. März 200
 verordnet:
 
 Erster Teil: Kantonssteuern
-1. Abschnitt:
+1.
 
-Allgemeine Bestimmungen
+Abschnitt: Allgemeine Bestimmungen
 
 § 1
 Art. 1 StG
 
 Das Bundesrecht umfasst neben den Bundeserlassen und den Staatsverträgen auch die bundesgerichtliche Rechtsprechung zum Verbot der
 interkantonalen Doppelbesteuerung.
-§ 1a 2)
-Art. 3a
+§ 1a 7)
 
-Der Regierungsrat informiert den Kantonsrat im Rahmen des Berichts und Antrages zur Staatsrechnung über:
-a) die Summe der anrechenbaren Steuererträge per Ende des Vorjahres gemäss Art. 3a StG;
-b) die Höhe des Betrages, der einem Prozent des Gesamtsteuerertrages der Kantonssteuer der natürlichen Personen per Ende des Vorjahres
-entspricht;
-c) die gegebenenfalls bereits für eine Steuerfusssenkung oder Steuertarifanpassung verwendeten Steuererträge.
+2.
 
-2. Abschnitt:
-
-Besteuerung der natürlichen Personen
+Abschnitt: Besteuerung der natürlichen Personen
 
 § 2
 Art. 7 Abs. 5 StG
@@ -73,6 +66,7 @@ Art. 14 Abs. 1 und 1a StG 4)
 1 Die Gesamtsteuer ist der Steuerbetrag, der für die Zeit geschuldet ist, während der die Steuerfaktoren der Ehegatten zusammengerechnet
 
 werden.
+
 2 Nach erfolgter Scheidung, gerichtlicher oder tatsächlicher Trennung haftet jeder Ehegatte für den auf ihn entfallenden Anteil an der
 
 Gesamtsteuer.
@@ -144,6 +138,7 @@ Sorge stehenden Kinder erhalten, gelten in dem Steuerjahr als zugeflossen, in we
 2 Als Einkommen steuerbar sind auch die Leistungen aus Alimentenbevorschussung gemäss Art. 42a des Einführungsgesetzes zum ZGB, sofern
 
 sie an die Stelle von geschuldeten Alimenten treten.
+
 § 17
 Art. 26 lit. d StG 4)
 
@@ -201,7 +196,6 @@ b) die in Leasingraten enthaltene Zinsquote.
 2 Für die Wertschriftenverwaltung können pauschal 2,5 %o vom Steuerwert der durch Dritte verwalteten Wertschriften, maximal 3'000 Fr. in
 
 Abzug gebracht werden. Für höhere Abzüge sind die tatsächlich bezahlten Kosten nachzuweisen.
-
 § 24 6)
 
 § 25
@@ -209,6 +203,7 @@ Art. 35 Abs. 1 lit. e StG
 1 Beiträge an anerkannte Formen der gebundenen Selbstvorsorge müssen die Voraussetzungen erfüllen, wie sie in der Verordnung des
 
 Bundesrates über die steuerliche Abzugsberechtigung für Beiträge an anerkannte Vorsorgeformen vom 13. November 1985 (BVV 3)
+
 umschrieben sind. Die gebundene Selbstvorsorge im Sinne von Art. 82 BVG kann den Berechtigten nur anwartschaftliche Ansprüche vermitteln,
 über die sie vor Eintritt des Vorsorgefalles grundsätzlich nicht verfügen können. Das Vertragsmodell muss von der Eidgenössischen
 Steuerverwaltung genehmigt worden sein und von der Vorsorgeeinrichtung oder Bankstiftung als "gebundene Vorsorgepolice" bzw. "gebundene
@@ -236,8 +231,11 @@ Versicherungsbeiträge nur gemäss Art. 35 Abs. 1 lit. g ohne Erhöhung geltend 
 § 27 6)
 
 § 28
-Art. 35 Abs. 1 lit. k StG
-1 Die einzelnen Zuwendungen und Parteibeiträge müssen zusammen mindestens 200 Fr. im Jahr ausmachen und nachweisbar sein.
+1 Die einzelnen Zuwendungen und Parteibeiträge müssen zusammen mindestens 200 Fr. im Jahr ausmachen und nachweisbar Art. 35 Abs. 1
+lit. l StG 8)
+
+sein.
+
 2 Nicht als Zuwendungen gelten Mitgliederbeiträge und mitgliederbeitragsähnliche Leistungen an steuerbefreite Körperschaften.
 
 § 29
@@ -280,6 +278,7 @@ aufgeschoben, so ist auch die Besitzesdauer der Rechtsvorgänger in die Erfassun
 Nutzungs- oder Handänderungen der Kantonalen Steuerverwaltung.
 § 34
 Art. 50 StG
+
 1 Die Personalsteuer ist auch zu entrichten, wenn kein Einkommen oder Vermögen vorhanden ist.
 2 Werden die Ehegatten getrennt veranlagt, sind beide personalsteuerpflichtig.
 
@@ -325,9 +324,9 @@ Privatvermögen, ausländische Betriebe oder Betriebsstätten überführt, genü
 
 bisher unversteuert gebliebenen stillen Reserven zusammen mit dem Reingewinn des betreffenden Geschäftsjahres zu versteuern.
 
-3. Abschnitt:
+3.
 
-Besteuerung der juristischen Personen
+Abschnitt: Besteuerung der juristischen Personen
 
 § 38
 Art. 55 StG
@@ -340,7 +339,6 @@ Als Zeitpunkt der Gründung einer juristischen Person gilt:
 a) das Datum des Eintrages ins Handelsregister bei Kapitalgesellschaften und Genossenschaften;
 b) das Datum der Errichtung der Stiftungsurkunde bei Stiftungen;
 c) das Datum der Errichtung der Statuten bei Vereinen und den übrigen juristischen Personen.
-
 § 40 3)
 § 41
 Art. 62 Abs. 1 lit. d StG
@@ -350,12 +348,13 @@ Begünstigten statutarisch oder reglementarisch nach den Grundsätzen der Planm�
 Sondervereinbarungen mit einzelnen Arbeitnehmenden dürfen nicht getroffen werden. Sieht die Vorsorgeeinrichtung vor, dass ihre Organe
 Unterstützungsleistungen an in Not geratene Arbeitnehmende nach Ermessen erbringen können, dürfen diese Leistungen gegenüber der
 eigentlichen beruflichen Vorsorge nur von untergeordneter Bedeutung sein. Personen, die massgeblich an der Stifterfirma beteiligt sind, dürfen
+
 keine Leistungen nach Ermessen zukommen.
-§ 42
+§ 42 8)
 Art. 62 Abs. 1 lit. f StG
 
 Ausländische juristische Personen, die lediglich einen formellen Sitz ohne eigentliche Tätigkeit in der Schweiz begründen, um ihre Gönner in
-den Genuss des Steuerabzuges nach Art. 35 Abs. 1 lit. k und 66 Abs. 1 lit. c zu bringen, erfüllen die Voraussetzungen von Art. 62 Abs. 1 lit. f
+den Genuss des Steuerabzuges nach Art. 35 Abs. 1 lit. l und 66 Abs. 1 lit. c zu bringen, erfüllen die Voraussetzungen von Art. 62 Abs. 1 lit. f
 StG nicht.
 § 43
 Art. 73 StG
@@ -383,9 +382,9 @@ Art. 90 StG
 
 entsprechenden Dauer.
 
-4. Abschnitt:
+4.
 
-Quellensteuer für natürliche und juristische Personen
+Abschnitt: Quellensteuer für natürliche und juristische Personen
 
 § 47
 Art. 91 StG
@@ -406,7 +405,6 @@ Arbeitnehmerin ausbezahlt werden.
 106 StG.
 § 49
 Art. 94 StG
-
 1 Es besteht ein Steuertarif mit und einer ohne Kirchensteuer.
 2 Änderungen des Zivilstandes (Heirat, Verwitwung, Scheidung, Trennung), der Kinderzahl oder der Kirchenzugehörigkeit sind erstmals in der
 
@@ -417,6 +415,7 @@ folgenden Lohnperiode zu berücksichtigen. Werden keine Kinder- oder Ausbildungs
 Quellensteuerveranlagung entsprechend Anwendung.
 § 50
 Art. 95 StG
+
 1 Die Kantonale Steuerverwaltung unterstellt jene Einkommensbestandteile der in Art. 95 Abs. 1 StG genannten Einkünfte der Quellensteuer,
 
 deren Erfassung im ordentlichen Verfahren dem Zweckgedanken der Quellensteuer widersprechen würde.
@@ -486,6 +485,7 @@ Anspruch auf die Bezugsprovision entfällt.
 abrechnen, sind berechtigt, die in ihrem Kanton gesetzlich festgelegte Bezugsprovision geltend zu machen.
 § 58
 Art. 107 StG
+
 1 Ist die steuerpflichtige Person nicht feuerwehrersatzabgabepflichtig, so hat ihr die Steuerbezugsstelle der Wohngemeinde auf Gesuch hin die
 
 Feuerwehrpflichtersatzabgabe zurückzuerstatten.
@@ -503,9 +503,9 @@ Kantonssteuerfusses zum gewogenen Mittel der Gemeindesteuerfüsse .
 3 Die Kantonale Steuerverwaltung erstellt jährlich eine Abrechnung für Bund, Kanton und Gemeinden.
 4 Den Gemeinden werden quartalsweise Teilzahlungen zu Lasten ihres Steueranteils vergütet.
 
-5. Abschnitt:
+5.
 
-Grundstückgewinnsteuer
+Abschnitt: Grundstückgewinnsteuer
 
 § 60
 Art. 112 lit. c StG
@@ -548,7 +548,6 @@ Art. 115 StG
 einzige Person oder Unternehmung, so bildet der Gesamtgewinn die Grundlage für die Steuerberechnung. Ungeachtet der vertraglichen
 Vereinbarung kann vom formalen Rechtsgeschäft abgewichen werden, wenn feststeht, dass aus Gründen der Steuereinsparung mehrere Verträge
 mit der gleichen Person abgeschlossen worden sind.
-
 2 Zum Grundstückgewinn nach Art. 115 sind die in Art. 113 Abs. 3 festgestellten aufgeschobenen Gewinne hinzuzählen.
 
 § 66
@@ -557,9 +556,9 @@ Art. 118 Abs. 4 StG
 Aufwendungen Dritter, für welche die veräussernde Person nicht ersatz- oder rückerstattungspflichtig ist, sind nicht als Anlagekosten
 anrechenbar.
 
-6. Abschnitt:
+6.
 
-Verfahrensrecht
+Abschnitt: Verfahrensrecht
 
 § 67
 Art. 122 StG
@@ -613,7 +612,6 @@ verbundenen Arbeiten und Auslagen beträgt 7.50 Fr. pro steuerpflichtige Person 
 1 Die Mindestbesoldung der Leitung der Gemeindesteuerverwaltung beträgt für das Kantonssteuerwesen der natürlichen Personen pro
 
 steuerpflichtige Person und Jahr:
-
 a) für die Veranlagung
 -
 
@@ -673,7 +671,9 @@ erfolgen.
 § 79
 Die Stiftungsaufsicht meldet sämtliche Reglements- und Statutenänderungen von Einrichtungen der beruflichen Vorsorge der Kantonalen
 Steuerverwaltung.
-§ 80 6)
+§ 80 8)
+Das Planungs- und Naturschutzamt meldet der Kantonalen Steuerverwaltung jährlich, wem und in welcher Höhe Zusatzverbilligungsbeiträge
+gemäss der Bundesgesetzgebung über die Wohnbauförderung ausgerichtet wurden.
 § 81
 Art. 138 Abs. 3 StG
 
@@ -692,7 +692,6 @@ Art. 143 Abs. 1 lit. a StG
 
 § 84
 Art. 143 Abs. 2 StG
-
 1 Eine vereinfachte Deklaration können Personen einreichen, die Landwirtschaftsbetriebe bis zu 8 ha landwirtschaftlicher Nutzfläche
 
 bewirtschaften und deren Spezialbetriebszweig sich beschränkt auf:
@@ -756,12 +755,12 @@ Art. 171 StG
 1 Den Einzug der Nachsteuern der natürlichen Personen besorgt die Steuerbezugsstelle der Gemeinde, den Einzug der Nachsteuern der
 
 juristischen Personen die Kantonale Steuerverwaltung.
-
 2 Wer eine nachsteuerpflichtige Person beerbt, haftet solidarisch für die Bezahlung der Nachsteuern bis zur Höhe seines Erbteiles ohne
 
 Rücksicht darauf, ob ihn an der ungenügenden Versteuerung ein Verschulden trifft.
 § 96
 Art. 172 Abs. 2 StG
+
 1 Die Kantonale Steuerverwaltung ist Steuerbezugsstelle für alle Steuern, welche von den Gemeindesteuerverwaltungen nicht bezogen werden.
 2 Der Gemeinderat bezeichnet die Amtsstelle, die den Bezug der Kantons- und Gemeindesteuern der natürlichen Personen besorgt.
 3 Die Steuerbezugsstelle der Gemeindesteuerverwaltung erhebt die Kantonssteuern nach Massgabe der der Gemeinde zustehenden einfachen
@@ -825,7 +824,6 @@ von 20 Tagen zu entrichten.
 
 Betreibung eingeleitet. Von der Betreibung wird abgesehen, wenn sie nach den wirtschaftlichen Verhältnissen der steuerpflichtigen Person
 offensichtlich ergebnislos verlaufen würde.
-
 § 104
 Art. 181 StG
 1 Begehren um Stundung sind spätestens bis zur Fälligkeit des Steuerbetrages bei der Steuerbezugsstelle einzureichen.
@@ -889,14 +887,12 @@ Art. 198 StG
 Der Gemeindesteuerfuss oder die Gemeindesteuerfüsse finden, mit Ausnahme der Steuern gemäss Art. 50 Abs. 1 und Art. 98 bis 102 StG, für
 alle nach diesem Gesetz erhobenen Gemeindesteuern Anwendung.
 
-Dritter Teil:
-
-Steuerstrafrecht
-
+Dritter Teil: Steuerstrafrecht
 § 113
 Art. 199 StG
 
 Die Gemeindesteuerverwaltungen sind befugt, Bussen gemäss Art. 199 bis 500 Fr. auszufällen und einzuziehen. Diese fallen der Gemeinde zu.
+
 § 114
 Die nach Art. 199, 202 und 206 durch die Kantonale Steuerverwaltung ausgefällten Bussen verfallen dem Kanton und sind durch die Staatskasse
 einzuziehen.
@@ -913,10 +909,7 @@ Art. 208 StG
 gleichzeitig.
 2 Wird die Hinterziehung bestritten, ist vorweg das Strafverfahren und nach dessen Abschluss das Nachsteuerverfahren durchzuführen.
 
-Vierter Teil:
-
-Schluss- und Übergangsbestimmungen
-
+Vierter Teil: Schluss- und Übergangsbestimmungen
 § 117
 Art. 223 StG
 
@@ -934,8 +927,6 @@ werden.
 Fussnoten:
 Amtsblatt 2001, S. 21
 1) Amtsblatt 2001, S. 211.
-2) Eingefügt durch RRB vom 16. Dezember 2003, in Kraft getreten am 1. Januar
-2004 (Amtsblatt 2003, S. 1831).
 3) Aufgehoben durch RRB vom 16. Dezember 2003, in Kraft getreten am 1.
 Januar 2004 (Amtsblatt 2003, S. 1831).
 4) Fassung gemäss RRB vom 16. Dezember 2003, in Kraft getreten am 1. Januar
@@ -944,3 +935,7 @@ Januar 2004 (Amtsblatt 2003, S. 1831).
 2006 (Amtsblatt 2005, S. 1711).
 6) Aufgehoben durch RRB vom 13. Dezember 2005, in Kraft getreten am 1.
 Januar 2006 (Amtsblatt 2005, S. 1711).
+7) Aufgehoben durch RRB vom 8. Januar 2008, in Kraft getreten am 1. Januar
+2008 (Amtsblatt 2008, S. 35).
+8) Fassung gemäss RRB vom 8. Januar 2008, in Kraft getreten am 1. Januar
+2008 (Amtsblatt 2008, S. 35).
