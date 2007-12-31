@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.1"
 title: "Bauverordnung"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/108191/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/108213/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20417"
 format: "pdf"
 ---
@@ -322,7 +322,7 @@ Skipisten, das Offenlassen von Steinbrüchen und Gruben, dürfen nur bewilligt w
 Landschaft nicht dauernd beeinträchtigen.
 2 Die Baubewilligungsbehörde holt gegebenenfalls vor ihrem Entscheid die Mitberichte der interessierten
 
-kantonalen Amtsstellen und Planungsregionen [Fassung vom 25. 5. 2005] ein.
+kantonalen Amtsstellen und Planungsregionen bzw. Regionalkonferenzen [Fassung vom 24. 10. 2007] ein.
 Art. 16
 6. Bauvorhaben in und an Gewässern [Fassung vom 25. 10. 2000]
 1 Standortgebundene Bauvorhaben im öffentlichen Interesse im Sinne von Artikel 11 Absatz 1 des
@@ -534,8 +534,9 @@ Art. 25
 6.2.1 Schutz des Siedlungskonzepts
 1 Einkaufszentren haben dem in den Richtplänen und Nutzungsplänen der Sitzgemeinde und der
 
-Planungsregion [Fassung vom 25. 5. 2005] sowie der benachbarten Gemeinden und Planungsregionen
-[Fassung vom 25. 5. 2005] festgelegten Siedlungskonzept zu entsprechen.
+Planungsregion bzw. Regionalkonferenz [Fassung vom 24. 10. 2007] sowie der benachbarten Gemeinden
+und Planungsregionen bzw. Regionalkonferenzen [Fassung vom 24. 10. 2007] festgelegten
+Siedlungskonzept zu entsprechen.
 2 Die Eröffnung oder die Erweiterung eines Einkaufszentrums ist namentlich unzulässig, wenn sie
 
 voraussichtlich
@@ -639,11 +640,11 @@ Art. 29a [Eingefügt am 20. 9. 2000]
 1 Die technische Beschneiung einer Fläche von mehr als 5 000 m2 und die dazu notwendigen
 
 Geländeeingriffe und Nebenanlagen bedürfen einer Grundlage in einem Nutzungsplan.
-2 Die Planungsregionen [Fassung vom 25. 5. 2005] zeigen in Konzepten, Sach- oder Richtplänen auf, wie
+2 Die Planungsregionen bzw. Regionalkonferenzen [Fassung vom 24. 10. 2007] zeigen in Konzepten,
 
-die Planungsgrundsätze, die Anforderungen der Umweltschutzgesetzgebung und die nach anderen
-Gesetzen zu prüfenden Vorschriften für die Beschneiung in den einzelnen räumlich zusammenhängenden
-Skigebieten eingehalten sind.
+Sach- oder Richtplänen auf, wie die Planungsgrundsätze, die Anforderungen der
+Umweltschutzgesetzgebung und die nach anderen Gesetzen zu prüfenden Vorschriften für die
+Beschneiung in den einzelnen räumlich zusammenhängenden Skigebieten eingehalten sind.
 Art. 29b [Eingefügt am 20. 9. 2000]
 2. Landschaft
 1 Geländeeingriffe für den Bau einer Anlage sind innert weniger Jahre standortgerecht zu rekultivieren.
@@ -2184,10 +2185,12 @@ des Kantons ein. Diese teilen ihre Vorgaben innert Monatsfrist dem Amt für Geme
 mit, welches sie koordiniert an die planende Behörde weiterleitet.
 Art. 110
 1.3 Inkrafttreten; Offenlegung
-1 Vorschriften und Pläne der Gemeinden und Planungsregionen [Fassung vom 25. 5. 2005] treten
+1 Vorschriften und Pläne der Gemeinden und Planungsregionen bzw. Regionalkonferenzen [Fassung vom
 
-frühestens mit ihrer Genehmigung in Kraft. Die Genehmigung ist öffentlich bekanntzumachen.
-2 Die Vorschriften und Pläne sind an folgenden Stellen jedermann zur Einsichtnahme offen zu halten:
+24. 10. 2007] treten frühestens mit ihrer Genehmigung in Kraft. Die Genehmigung ist öffentlich
+
+bekanntzumachen.
+2 Die Vorschriften und Pläne sind an folgenden Stellen jedermann zur Einsichtnahme offenzuhalten:
 
 a
 
@@ -2196,14 +2199,15 @@ Regierungsstatthalteramt und beim Amt für Gemeinden und Raumordnung;
 
 b
 
-regionale Vorschriften und Pläne beim Sekretariat der Planungsregion [Fassung vom 25. 5. 2005] ,
-bei den Regionsgemeinden und beim Amt für Gemeinden und Raumordnung;
+regionale Vorschriften und Pläne beim Sekretariat der Planungsregion bzw. bei der
+Geschäftsstelle der Regionalkonferenz, bei den Regionsgemeinden und beim Amt für
+Gemeinden und Raumordnung; [Fassung vom 24. 10. 2007]
 
 c
 
 kantonale Vorschriften und Pläne sowie der Richtplan nach Raumplanungsgesetz [SR 700] beim
 Amt für Gemeinden und Raumordnung sowie bei den betroffenen Gemeinden und
-Planungsregionen [Fassung vom 25. 5. 2005] .
+Planungsregionen bzw. Regionalkonferenzen [Fassung vom 24. 10. 2007] .
 
 d
 
@@ -2214,7 +2218,6 @@ d
 721.0] gilt Artikel 13b dieser Verordnung. [Eingefügt am 26. 10. 1994]
 
 Art. 111
-
 2. Richtpläne
 2.1 Richtpläne der Gemeinden
 2.1.1 Gegenstände; technische Gestaltung
@@ -2261,23 +2264,25 @@ mit technischem Bericht in je sechs Ausfertigungen dem Amt für Gemeinden und Ra
 Genehmigung ein.
 Art. 113
 2.2 Regionale Richtpläne
-1 Die Richtplanentwürfe der Planungsregion sind mit den technischen Berichten sowie dem Bericht über
+1 Die Richtplanentwürfe der Planungsregion bzw. Regionalkonferenz [Fassung vom 24. 10. 2007] sind mit
 
-die Information und Mitwirkung der Bevölkerung dem Amt für Gemeinden und Raumordnung zur
-Vorprüfung vorzulegen. [Fassung vom 25. 5. 2005]
-2 Nach Beschlussfassung durch das zuständige Organ der Planungsregion [Fassung vom 25. 5. 2005]
+den technischen Berichten sowie dem Bericht über die Information und Mitwirkung der Bevölkerung dem
+Amt für Gemeinden und Raumordnung zur Vorprüfung vorzulegen. [Fassung vom 25. 5. 2005]
+2 Nach der Beschlussfassung durch das zuständige Organ der Planungsregion bzw. der
 
-reicht der Vorstand der Planungsregion [Fassung vom 25. 5. 2005] den Richtplan mit dem technischen
-Bericht in 15 Ausfertigungen dem Amt für Gemeinden und Raumordnung zur Genehmigung ein.
+Regionalkonferenz reicht der Vorstand der Planungsregion bzw. die Geschäftsleitung der
+Regionalkonferenz den Richtplan mit dem technischen Bericht in 15 Ausfertigungen dem Amt für
+Gemeinden und Raumordnung zur Genehmigung ein. [Fassung vom 24. 10. 2007]
 Art. 114
 ... [Aufgehoben am 25. 5. 2005]
 Art. 115
-2.4 Abweichung von Richtplänen
-1 Von den Richtplänen der Gemeinden und der Planungsregionen [Fassung vom 25. 5. 2005] kann
+2.3 Abweichung von Richtplänen [Fassung vom 24. 10. 2007]
+1 Von den Richtplänen der Gemeinden und der Planungsregionen bzw. Regionalkonferenzen [Fassung
 
-abgewichen werden, wenn es veränderte Verhältnisse oder begründete Einsprachen gegen die aufgrund
-der Richtpläne ausgearbeiteten Gemeindebauvorschriften oder kantonalen Überbauungsordnungen
-erfordern.
+vom 24. 10. 2007] kann abgewichen werden, wenn es veränderte Verhältnisse oder begründete
+
+Einsprachen gegen die aufgrund der Richtpläne ausgearbeiteten Gemeindebauvorschriften oder kantonale
+oder regionale Überbauungsordnungen [Fassung vom 24. 10. 2007] erfordern.
 2 Die Richtpläne sind beschlossenen Abweichungen im Verfahren nach Artikel 112 beziehungsweise 113
 
 anzupassen.
@@ -2285,9 +2290,9 @@ anzupassen.
 
 Art. 116
 ... [Aufgehoben am 25. 5. 2005]
+
 Art. 117
 3. Richtplan nach Raumplanungsgesetz, Nachführung und Anpassung [Fassung vom 25. 5. 2005]
-
 1 Führt das Abstimmen der raumwirksamen Tätigkeiten zu neuen Ergebnissen, trägt die Justiz-,
 
 Gemeinde- und Kirchendirektion den Stand der Koordination im Richtplan nach und gibt die Nachführung
@@ -2358,11 +2363,11 @@ Art. 120
 
 Regierungsstatthalter in der im Vorprüfungsbericht verlangten Anzahl zuhanden des Amtes für Gemeinden
 und Raumordnung einzureichen. [Fassung vom 26. 10. 1994]
+
 2 Der Präsident und der Sekretär des Organs, das für den Beschluss zuständig ist, bezeugen dessen
 
 Annahme unterschriftlich, der Sekretär überdies die ordnungsgemässe Durchführung des
 Auflageverfahrens und die Zahl der erledigten und der unerledigten Einsprachen.
-
 3 Beizulegen sind:
 
 a
@@ -2402,8 +2407,28 @@ setzt sie sich mit den unerledigten Einsprachen auseinander. [Fassung vom 25. 5.
 
 Überbauungsordnung zu erlassen sind, bleiben dafür die nach der Spezialgesetzgebung massgebenden
 Direktionen oder Dienststellen zuständig. [Entspricht dem bisherigen Absatz 5]
+Art. 121a [Eingefügt am 24. 10. 2007]
+4.3 Regionale Überbauungsordnungen
+1 Die Regionalversammlung der Regionalkonferenz beschliesst die Durchführung des Verfahrens auf
+
+Erlass einer regionalen Überbauungsordnung gemäss Artikel 98b BauG.
+2 Die Geschäftsleitung der Regionalkonferenz führt das Mitwirkungsverfahren nach Artikel 58 BauG durch.
+
+Sie legt die Entwürfe in den Gemeinden des berührten Gebietes öffentlich auf.
+3 Während der Auflagefrist kann bei der Geschäftsleitung der Regionalkonferenz schriftlich und begründet
+
+Einsprache erhoben werden. Zur Einsprache befugt sind die in Artikel 35 BauG aufgeführten
+Körperschaften, Personen und Organisationen. Die Geschäftsleitung führt vor dem Beschluss der
+Regionalversammlung nach Absatz 4 die Einspracheverhandlungen durch.
+4 Die Regionalversammlung beschliesst unter dem Vorbehalt der fakultativen Volksabstimmung die
+
+regionalen Überbauungsordnungen. In ihrem Beschluss nimmt sie zu den unerledigten Einsprachen
+Stellung.
+5 Das Amt für Gemeinden und Raumordnung genehmigt die regionalen Überbauungsordnungen und
+
+entscheidet über unerledigte Einsprachen. Die Artikel 61 f. BauG gelten sinngemäss.
 Art. 122
-4.3 Geringfügige Änderung von Nutzungsplänen
+4.4 Geringfügige Änderung von Nutzungsplänen [Fassung vom 24. 10. 2007]
 1 Der Gemeinderat kann die geringfügige Änderung von Vorschriften und Plänen ohne Vorprüfung und
 
 ohne öffentliche Auflage beschliessen.
@@ -2414,16 +2439,21 @@ Einreichung einer Einsprache anzusetzen.
 3 Die abgeänderten Vorschriften und Pläne sind dem Amt für Gemeinden und Raumordnung in der mit
 
 ihm abgesprochenen Anzahl Exemplaren zur Genehmigung und zum Entscheid über die unerledigten
+
 Einsprachen zuzustellen. [Fassung vom 26. 10. 1994]
 4 Für die geringfügige Änderung von kantonalen Überbauungsordnungen gelten die vorstehenden
 
 Bestimmungen sinngemäss. Für die Zuständigkeit und den Rechtsmittelweg gilt Artikel 102 des
 Baugesetzes [BSG 721.0]. [Fassung vom 25. 5. 2005]
-5 Ist zweifelhaft, ob eine vorgesehene Änderung noch als geringfügig gelten kann, so ist für sie das
+5 Die geringfügige Änderung von regionalen Überbauungsordnungen beschliesst die zuständige
+
+Regionalversammlung abschliessend. Im Übrigen gelten die Absätze 1 bis 4 sinngemäss. [Fassung vom
+24. 10. 2007]
+6 Ist zweifelhaft, ob eine vorgesehene Änderung noch als geringfügig gelten kann, so ist für sie das
 
 öffentliche Einspracheverfahren nach Artikel 60 des Baugesetzes durchzuführen mit dem Hinweis, dass
 beabsichtigt ist, die Änderung im Verfahren der geringfügigen Änderung von Nutzungsplänen
-vorzunehmen.
+vorzunehmen. [Entspricht dem bisherigen Absatz 5]
 Art. 122a [Fassung vom 10. 6. 1998]
 5. Verzicht auf Überbauungsordnung nach Projektwettbewerb (Art. 93 Abs. 1 Bst. b BauG)
 1 Im Wettbewerbsprogramm ist auf die Absicht, auf den Erlass der Überbauungsordnung zu verzichten,
@@ -2517,7 +2547,6 @@ mit Gemeindebeschwerde angefochten werden.
 offen zu halten.
 XVII. Schluss- und Übergangsbestimmungen
 Art. 123
-
 1. Inkrafttreten; Aufhebung von Vorschriften
 1 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens [1. 1. 1986] dieser Verordnung.
 2 Mit dem Inkrafttreten sind aufgehoben:
@@ -2567,6 +2596,7 @@ Im Namen des Regierungsrats
 Der Präsident: Krähenbühl
 Der Staatsschreiber: Josi
 Anhang
+
 6.3.1985 V
 GS 1985/106, in Kraft am 1. 1. 1986
 Änderungen
@@ -2588,7 +2618,6 @@ BAG 94–127, in Kraft am 1. 1. 1995
 Inventare von besonders schutzwürdigen Objekten, die vor dem 1. Januar 1995 erarbeitet worden sind,
 können nach ihrer Vorprüfung durch das kantonale Fachamt und ihrer Veröffentlichung mit dem Hinweis
 auf die Einsprachebefugnis im Sinne von Artikel 13a Absatz 2 dieser Verordnung vom Fachamt durch
-
 Genehmigung als solche gemäss Artikel 10 Absatz 2 des Baugesetzes anerkannt werden. Für das
 Genehmigungs- und Beschwerdeverfahren gelten die Absätze 3 bis 5 von Artikel 13a dieser Verordnung.
 2. Erschliessungsprogramm für bestehende Bauzonen
@@ -2619,6 +2648,7 @@ Absatz 2.
 25.10.2000 V
 über die Denkmalpflege, BAG 00–113 (Art. 43), in Kraft am 1. 1. 2001
 Übergangsbestimmungen
+
 1. Anerkennung bestehender Bauinventare
 Inventare von Baudenkmälern, die vor dem 1. Januar 1995 erarbeitet worden sind, können nach
 ihrer Vorprüfung durch das kantonale Fachamt von diesem durch Verfügung als solche gemäss
@@ -2644,6 +2674,7 @@ Organisationsverordnung BVE, BAG 05–11 (II.), in Kraft am 1. 4. 2005
 25.5.2005 V
 BAG 05–59, in Kraft am 1. 8. 2005
 26.10.2005 V
-
 über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion, BAG 05–129 (II.), in
 Kraft am 1. 1. 2006
+24.10.2007 V
+über die Regionalkonferenzen, BAG 07–119 (Art. 12), in Kraft am 1. 1. 2008
