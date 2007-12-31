@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "121.2"
 title: "Geschäftsreglement des Kantonsrates von Solothurn"
 lang: "de"
-version: "2007-03-02"
-source: "https://www.lexfind.ch/tolv/78318/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/78324/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15713"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 121.2
 Geschäftsreglement des Kantonsrates
 von Solothurn
-KRB vom 10. September 1991 (Stand 2. März 2007)
+KRB vom 10. September 1991 (Stand 1. Januar 2008)
 
 Der Kantonsrat von Solothurn
 1
@@ -560,7 +560,20 @@ Für Vorlagen von besonderer Bedeutung, deren Vorberatung voraussicht1
 lich mehr als drei Sitzungen erfordert, kann die Ratsleitung ) Spezialkommissionen einsetzen.
 
 IV. Entschädigungen
-1. Sitzungsgeld; Präsidialentschädigung
+2
+
+1. Grundentschädigung, Sitzungsgeld, Präsidialentschädigung )
+bis 3
+
+§ 34 . ) Grundentschädigung
+1
+Mit der Grundentschädigung werden die Aufwendungen für Aktenstudium und private Infrastruktur etc. abgegolten.
+2
+Die Grundentschädigung beträgt für jedes Ratsmitglied 3000 Franken pro
+Jahr.
+3
+Ratsmitglieder, die im Verlaufe des Jahres aus dem Rat ausscheiden oder
+neu eintreten, erhalten die Grundentschädigung pro rata ausbezahlt.
 § 35. Sitzungsgelder
 1
 Die Ratsmitglieder erhalten ein Sitzungsgeld von 130 Franken für die
@@ -568,7 +581,7 @@ Teilnahme an:
 a) Ratssitzungen;
 b) Kommissionssitzungen;
 c) jährlich höchstens zwei ausserordentlichen Fraktionssitzungen mehr als
-2
+4
 Sessionen des Plenums stattfinden. )
 2
 Das Sitzungsgeld beträgt 200 Franken für:
@@ -579,22 +592,11 @@ c) einmal pro Session für die Teilnahme an Rats- und Fraktionssitzungen
 am selben Tag.
 3
 Für die Leitung von Rats-, Kommissions- und Fraktionssitzungen wird das
-3
+5
 doppelte Sitzungsgeld ausgerichtet. )
 4
 Die Fraktionssitzungen, für die ein Sitzungsgeld beansprucht wird, sind
 vom Fraktionspräsidenten zu bezeichnen. Das Sitzungsgeld wird nur für
-Fraktionsmitglieder ausbezahlt, die sich auf eine Präsenzliste eingetragen
-haben.
-5
-Über Streitigkeiten in Entschädigungsfragen entscheidet die Ratslei4
-tung. )
-5
-
-§ 36. ) Präsidialentschädigung
-1
-Der Ratspräsident erhält eine jährliche Zusatzentschädigung von 5'000
-Franken.
 ________________
 1
 
@@ -609,16 +611,28 @@ ________________
 3
 
 Bezeichnung gemäss Beschluss vom 19. Juni 2002 Parlamentsreform.
+Titel Fassung vom 4. Dezember 2007.
+bis
+§ 34 eingefügt am 4. Dezember 2007.
 § 35 Absatz 1 Buchstabe c Fassung vom 19. Juni 2002 Parlamentsreform.
 § 35 Absatz 3 Fassung vom 19. Juni 2002 Parlamentsreform.
-§ 35 Absatz 5 Fassung vom 19. Juni 2002 Parlamentsreform.
-§ 36 Fassung vom 19. Juni 2002 Parlamentsreform.
 
 9
 
 121.2
+Fraktionsmitglieder ausbezahlt, die sich auf eine Präsenzliste eingetragen
+haben.
+5
+Über Streitigkeiten in Entschädigungsfragen entscheidet die Ratslei1
+tung. )
 2
 
+§ 36. ) Präsidialentschädigung
+1
+Der Ratspräsident erhält eine jährliche Zusatzentschädigung von 10'000
+3
+Franken. )
+2
 Erleidet der Ratspräsident wegen der Teilnahme an Anlässen nachweisbar
 einen Erwerbsausfall, erhält er zusätzlich pro Halbtag eine Entschädigung
 von 100 Franken.
@@ -629,18 +643,18 @@ von 100 Franken.
 § 37.
 Für die Teilnahme an Rats-, Kommissions- und Fraktionssitzungen,
 für die ein Sitzungsgeld ausgerichtet wird, erhalten die Ratsmitglieder
-eine Reiseentschädigung. Diese bemisst sich nach den für das Staatsperso1
+eine Reiseentschädigung. Diese bemisst sich nach den für das Staatsperso4
 nal geltenden Bestimmungen. )
 2
 Für Sitzungen, die am gleichen Tag und am gleichen Ort stattfinden, wird
 die Reiseentschädigung nur einmal ausgerichtet.
 3
-Pro Sitzungstag des Kantonsrates und der Kommissionen wird eine Verpflegungsentschädigung ausgerichtet. Diese bemisst sich nach den für das
-2
-Staatspersonal geltenden Ansätzen. )
+Pro Sitzungstag des Kantonsrates und seiner Gremien wird eine Verpflegungsentschädigung für eine Hauptmahlzeit ausgerichtet. Diese bemisst
+5
+sich nach den für das Staatspersonal geltenden Ansätzen. )
 
 3. Erwerbsausfall- und Auslagenersatz
-3
+6
 
 1
 
@@ -653,6 +667,31 @@ Gesuch glaubhaft begründen.
 Ratsmitgliedern, die für die Betreuung von bis zu 12jährigen Kindern
 oder pflegebedürftigen Angehörigen verantwortlich sind und dafür regelmässige Auslagen haben, wird auf begründetes Gesuch hin eine Entschädigung von 100 Franken pro Sitzungshalbtag ausgerichtet.
 
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+6
+)
+2
+3
+
+10
+
+§ 35 Absatz 5 Fassung vom 19. Juni 2002 Parlamentsreform.
+§ 36 Fassung vom 19. Juni 2002 Parlamentsreform.
+§ 36 Absatz 1 Fassung vom 4. Dezember 2007.
+§ 37 Absatz 1 Fassung vom 19. Juni 2002 Parlamentsreform.
+§ 37 Absatz 3 Fassung vom 4. Dezember 2007.
+§ 38 Fassung vom 19. Juni 2002 Parlamentsreform.
+
+121.2
 V. Verhandlungsordnung
 1. Rahmen der Beratung
 § 39. Eröffnung und Dauer der Sitzungen
@@ -661,24 +700,6 @@ Die Sitzungen dauern in der Regel von 8.30 Uhr bis 12.30 Uhr. Der Rat
 kann ganztägige Sitzungen oder Abendsitzungen durchführen.
 2
 Der Präsident kann die Sitzung für eine halbstündige Pause unterbrechen.
-
-________________
-1
-
-)
-)
-)
-
-2
-3
-
-10
-
-§ 37 Absatz 1 Fassung vom 19. Juni 2002 Parlamentsreform.
-§ 37 Absatz 3 angefügt am 19. Juni 2002 Parlamentsreform.
-§ 38 Fassung vom 19. Juni 2002 Parlamentsreform.
-
-121.2
 § 40. Präsenz
 1
 Die Stimmenzähler stellen die Namen der anwesenden und der entschuldigt und unentschuldigt abwesenden Mitglieder fest.
@@ -718,18 +739,6 @@ Nach dem Eintretensbeschluss kann der Rat ein Geschäft zur Überarbeitung an ei
 1
 Ist Eintreten beschlossen und das Geschäft nicht zurückgewiesen worden,
 wird die Vorlage im einzelnen durchberaten.
-2
-In der Detailberatung können auch einzelne Teile der Vorlage zur Überarbeitung zurückgewiesen werden.
-3
-Die Ratsmitglieder konzentrieren sich in der Detailberatung auf den
-jeweiligen Beratungsgegenstand. Der Präsident kann sie dazu ermahnen.
-§ 45. Rückkommen
-1
-Nach Abschluss der Detailberatung kann jedes Ratsmitglied beantragen,
-auf bestimmte Teile einer Vorlage zurückzukommen. Der Rückkommensantrag ist kurz zu begründen. Der Rat entscheidet ohne weitere
-Diskussion.
-2
-Wird der Antrag angenommen, findet über den betreffenden Gegenstand nochmals eine Detailberatung statt.
 ________________
 1
 
@@ -742,6 +751,19 @@ bis
 11
 
 121.2
+2
+
+In der Detailberatung können auch einzelne Teile der Vorlage zur Überarbeitung zurückgewiesen werden.
+3
+Die Ratsmitglieder konzentrieren sich in der Detailberatung auf den
+jeweiligen Beratungsgegenstand. Der Präsident kann sie dazu ermahnen.
+§ 45. Rückkommen
+1
+Nach Abschluss der Detailberatung kann jedes Ratsmitglied beantragen,
+auf bestimmte Teile einer Vorlage zurückzukommen. Der Rückkommensantrag ist kurz zu begründen. Der Rat entscheidet ohne weitere
+Diskussion.
+2
+Wird der Antrag angenommen, findet über den betreffenden Gegenstand nochmals eine Detailberatung statt.
 § 46. Volksabstimmung über Einzelpunkte
 1
 Nach Abschluss der Detailberatung und der Behandlung allfälliger Rückkommensanträge entscheidet der Rat über Anträge, welche verlangen,
@@ -779,6 +801,9 @@ a) geheime Beratung (§ 10);
 b) Feststellung der Präsenz (§ 40);
 c) Befolgung der Ausstandspflicht;
 d) Rückweisung (§§ 43f.);
+12
+
+121.2
 e) zweite Lesung;
 f) Schluss der Diskussion zu einem bestimmten Gegenstand (§ 55 Abs.2);
 g) Unterbrechung der Verhandlung;
@@ -792,12 +817,7 @@ c) Voten
 Erteilung des Wortes
 1
 Wer zu einem Gegenstand sprechen oder einen Antrag stellen will, meldet sich beim Präsidenten. Will sich der Präsident an den Beratungen beteiligen, überlässt er den Vorsitz dem Vizepräsidenten.
-
-12
-
-121.2
 2
-
 Niemand darf mehr als zweimal zum gleichen Gegenstand sprechen.
 Davon ausgenommen sind die Sprecher der Kommissionen, des Regierungsrates und der Fraktionen.
 3
@@ -834,12 +854,6 @@ Ein Ratsmitglied, das gegen dieses Reglement verstösst oder den parlamentarisch
 Jedes Mitglied kann den Antrag auf Ordnungsruf oder Wortentzug stellen. Über einen solchen Antrag entscheidet der Präsident.
 3
 Wird der Entscheid des Präsidenten vom Antragsteller oder vom Betroffenen bestritten, wird ohne weitere Diskussion darüber abgestimmt.
-§ 55. Schluss der Beratung
-1
-Der Präsident schliesst die Beratung, wenn die Diskussion erschöpft ist.
-2
-Über einen Ordnungsantrag auf Schluss der Diskussion wird sofort abgestimmt. Der Antrag bedarf der Zustimmung von 2/3 der anwesenden Mitglieder. Mitglieder, die sich vorher zu Wort gemeldet haben, erhalten
-noch das Wort.
 
 ________________
 1
@@ -851,6 +865,13 @@ Bezeichnung gemäss Beschluss vom 19. Juni 2002 Parlamentsreform.
 13
 
 121.2
+§ 55. Schluss der Beratung
+1
+Der Präsident schliesst die Beratung, wenn die Diskussion erschöpft ist.
+2
+Über einen Ordnungsantrag auf Schluss der Diskussion wird sofort abgestimmt. Der Antrag bedarf der Zustimmung von 2/3 der anwesenden Mitglieder. Mitglieder, die sich vorher zu Wort gemeldet haben, erhalten
+noch das Wort.
+
 3. Abstimmungen
 § 56. Einleitung des Verfahrens
 1
@@ -891,14 +912,14 @@ a) Es werden nie mehr als zwei Anträge einander gegenübergestellt; der
 obsiegende Antrag wird den weiteren gegenübergestellt.
 b) Die Anträge kommen in folgender Reihenfolge zur Abstimmung: Anträge der Ratsmitglieder, Anträge des Regierungsrates, Anträge der
 Kommissionsminderheit, Anträge der Kommissionsmehrheit.
-c) Ist kein Streichungsantrag eingereicht worden, kann jedes Ratsmitglied
-verlangen, dass über den letzten verbleibenden Antrag eine Hauptabstimmung durchgeführt wird.
-§ 60. Teilbare Anträge
-Ist ein Abstimmungsgegenstand teilbar, kann jedes Ratsmitglied verlangen, dass getrennt abgestimmt wird.
 
 14
 
 121.2
+c) Ist kein Streichungsantrag eingereicht worden, kann jedes Ratsmitglied
+verlangen, dass über den letzten verbleibenden Antrag eine Hauptabstimmung durchgeführt wird.
+§ 60. Teilbare Anträge
+Ist ein Abstimmungsgegenstand teilbar, kann jedes Ratsmitglied verlangen, dass getrennt abgestimmt wird.
 § 61. Stimmabgabe
 1
 Grundsätzlich wird offen abgestimmt. Der Präsident kann mitstimmen.
@@ -1510,7 +1531,7 @@ Wird der Regierungsrat von einer Bundesbehörde zur Vernehmlassung
 eingeladen, teilt er dies der Ratsleitung ) mit.
 2
 2
-Wenn es die Ratsleitung ) an seiner nächsten Sitzung verlangt, wird die
+Wenn es die Ratsleitung ) an ihrer nächsten Sitzung verlangt, wird die
 Vernehmlassung dem Kantonsrat zur Stellungnahme unterbreitet. Die
 3
 Ratsleitung ) stellt Antrag.
@@ -1650,7 +1671,8 @@ bis
 - 3. September 2003 am 1. Januar 2005 (§§ 30 und 31 am 1. Juli 2004);
 - 19. Juni 2002 am 3. Mai 2005;
 - 5. November 2003 am 1. August 2005;
-- 7. November 2006 am 2. März 2007.
+- 7. November 2006 am 2. März 2007;
+- 4. Dezember 2007 am 1. Januar 2008.
 GS 81, 333.
 § 98 eingefügt am 3. September 2003 WoV.
 
