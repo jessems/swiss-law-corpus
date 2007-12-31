@@ -1,16 +1,18 @@
 ---
 jurisdiction: "GE"
 number: "D 3 13.04"
-title: "Règlement d'application de l'article 16 de la loi sur l'imposition des personnes physiques (LIPP- III) – Impôt sur la fortune"
+title: "Règlement d’application de l’article 16 de la loi sur l’imposition des personnes physiques – Impôt sur la fortune"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/177142/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/177145/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31575"
 format: "pdf"
 ---
 
-Règlement d'application de l'article 16 de la loi
-sur l'imposition des personnes physiques (LIPPIII) – Impôt sur la fortune
+Règlement d’application de l’article 16 de la loi
+sur l’imposition des personnes physiques –
+Impôt sur la fortune
+(RIPP-III-16)
 
 D 3 13.04
 
@@ -18,32 +20,32 @@ Tableau historique
 du 29 août 2001
 (Entrée en vigueur : 1 er janvier 2001)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
-vu l'article 16 de la loi sur l'imposition des personnes physiques (LIPP-III) (Impôt sur la fortune), du 22 septembre 2000 (ci-après : loi);
-vu la loi sur l'imposition des personnes physiques (LIPP-V) (Détermination du revenu net – Calcul de l'impôt et rabais d'impôt – Compensation des effets de la progression à froid), du
+Le CONSEIL D’ETAT de la République et canton de Genève,
+vu l’article 16 de la loi sur l’imposition des personnes physiques – Impôt sur la fortune (LIPP-III), du 22 septembre 2000 (ci-après : loi);
+vu la loi sur l’imposition des personnes physiques – Détermination du revenu net – Calcul de l’impôt et rabais d’impôt – Compensation des effets de la progression à froid (LIPP-V), du
 22 septembre 2000 (ci-après : loi LIPP-V),
 arrête :
 
 Chapitre I Adaptation au renchérissement
 Art. 1 Indice de renchérissement
-L'indice de renchérissement pour l'année t, It, applicable pour l'indexation des barèmes de l'impôt sur la fortune, ainsi que l'indice de renchérissement pour l'année de référence,
-sont déterminés conformément à l'annexe C (art. 19) de la loi LIPP-V.
+L’indice de renchérissement pour l’année t, It, applicable pour l’indexation des barèmes de l’impôt sur la fortune, ainsi que l’indice de renchérissement pour l’année de référence, I0,
+sont déterminés conformément à l’annexe C (art. 19) de la loi LIPP-V.
 Art. 2 Indexation des barèmes
-1 Le coefficient d'indexation équivaut au quotient de l'indice It par l'indice I0.
-2 L'indexation porte sur les limites supérieures des tranches des barèmes figurant à l'article 16 de la loi. Les tranches indexées sont arrondies au franc.
+1 Le coefficient d’indexation équivaut au quotient de l’indice It par l’indice I0.
+2 L’indexation porte sur les limites supérieures des tranches des barèmes figurant à l’article 16 de la loi. Les tranches indexées sont arrondies au franc.
 
 Chapitre II Adaptation périodique des barèmes
-Art. 3 Calcul de l'impôt pour l'année 2007 (6)
-1 L'indice de renchérissement It selon l'article 1, est, pour l'année 2007, de 114,6. (6)
+Art. 3 Calcul de l'impôt pour l'année 2008 (7)
+1 L'indice de renchérissement It selon l'article 1 est, pour l'année 2008, de 114,9. (7)
 2 Les barèmes figurant à l'article 16 de la loi sont adaptés comme suit :
-Impôt sur la fortune pour l'année 2007 (indice 114,6) (6)
+Impôt sur la fortune pour l'année 2008 (indice 114,9) (7)
 Tranches
 F
 
 Taux de la tranche Impôt maximum de la tranche Impôt total
 F
 
-%o
+‰
 
 F
 
@@ -51,93 +53,93 @@ F
 
 1 à
 
-108 318
+108 601
 
 1,75
 
-189,55
+190,05
 
-189,55
+190,05
 
-108 319 à
+108 602 à
 
-216 635
+217 202
 
 2,25
 
-243,70
+244,35
 
-433,25
+434,40
 
-216 636 à
+217 203 à
 
-324 953
+325 803
 
 2,75
 
-297,85
+298,65
 
-731,10
+733,05
 
-324 954 à
+325 804 à
 
-433 270
+434 405
 
 3,--
 
-324,95
+325,80
 
-1 056,05
+1 058,85
 
-433 271 à
+434 406 à
 
-649 905
+651 607
 
 3,25
 
-704,05
+705,90
 
-1 760,10
+1 764,75
 
-649 906 à
+651 608 à
 
-866 541
+868 809
 
 3,50
 
-758,25
+760,20
 
-2 518,35
+2 524,95
 
-866 542 à 1 083 176
+868 810 à 1 086 011
 
 3,75
 
-812,40
+814,50
 
-3 330,75
+3 339,45
 
-1 083 177 à 1 299 811
+1 086 012 à 1 303 214
 
 4,--
 
-866,55
+868,80
 
-4 197,30
+4 208,25
 
-1 299 812 à 1 624 764
+1 303 215 à 1 629 017
 
 4,25
 
-1 381,05
+1 384,65
 
-5 578,35
+5 592,90
 
-plus de 1 624 764
+plus de 1 629 017
 
 4,50
 
-Impôt supplémentaire sur la fortune pour l'année 2007 (indice 114,6) (6)
+Impôt supplémentaire sur la fortune pour l'année 2008 (indice 114,9) (7)
 Tranches
 F
 
@@ -148,15 +150,13 @@ F
 
 F
 
-%o
+‰
 
-%o
+‰
 
 1 à
 
-108 318
-
-0, ---
+108 601
 
 0,----
 
@@ -164,9 +164,11 @@ F
 
 0,----
 
-108 319 à
+0,----
 
-216 635
+108 602 à
+
+217 202
 
 12,20
 
@@ -174,126 +176,125 @@ F
 
 0,1125
 
-0,0563
+0,0562
 
-216 636 à
+217 203 à
 
-324 953
+325 803
 
-14,90
+14,95
 
-27,10
+27,15
 
 0,1375
 
-0,0834
+0,0833
 
-324 954 à
+325 804 à
 
-433 270
+434 405
 
-32,50
+32,60
 
-59,60
+59,75
 
 0,3000
 
-0,1376
+0,1375
 
-433 271 à
+434 406 à
 
-649 905
+651 607
 
-70,40
+70,60
 
-130,--
+130,35
 
 0,3250
 
 0,2000
 
-649 906 à
+651 608 à
 
-866 541
+868 809
 
-113,75
+114,05
 
-243,75
+244,40
 
 0,5250
 
 0,2813
 
-866 542 à 1 083 176
+868 810 à 1 086 011
 
-121,85
+122,20
 
-365,60
+366,60
 
 0,5625
 
-0,3375
+0,3376
 
-1 083 177 à 1 299 811
+1 086 012 à 1 303 214
 
-173,30
+173,75
 
-538,90
+540,35
 
 0,8000
 
 0,4146
 
-1 299 812 à 1 624 764
+1 303 215 à 1 629 017
 
-276,20
+276,95
 
-815,10
+817,30
 
 0,8500
 
 0,5017
 
-1 624 765 à 3 249 527
+1 629 018 à 3 258 034
 
-1 827,85
+1 832,65
 
-2 642,95
+2 649,95
 
 1,1250
 
-0,8133
+0,8134
 
 1,3500
 
 tendant vers 1,3500
 
-plus de 3 249 527
+plus de 3 258 034
 
-3 L'impôt sur la fortune déterminé conformément au premier barème illustré à l'alinéa 2 sert de base au calcul des centimes additionnels cantonaux et communaux.
+3 L’impôt sur la fortune déterminé conformément au premier barème illustré à l’alinéa 2 sert de base au calcul des centimes additionnels cantonaux et communaux.
 
-Chapitre III Disposition finale
+Chapitre III Dispositions finales et transitoires
 Art. 4 Entrée en vigueur
-Le présent règlement entre en vigueur le 1 er janvier 2001.
 
-I0,
+Le présent règlement entre en vigueur le 1 er janvier 2001.
 
 RSG
 
 Intitulé
 
-Date d'adoption
-
 D 3 13.04
 
-R d'application de l'article 16 de la loi sur l'imposition des personnes physiques (LIPP-III) - Impôts
-sur la fortune
+R d'application de l'article 16 de la loi sur l'imposition des personnes physiques – Impôts sur la
+fortune
+
+Date d'adoption
+
+Entrée en vigueur
 
 29.08.2001
 
 01.01.2001
-
-Entrée en vigueur
 
 05.12.2001
 11.12.2002
@@ -301,6 +302,7 @@ Entrée en vigueur
 05.01.2005
 28.11.2005
 22.11.2006
+07.11.2007
 
 01.01.2002
 01.01.2003
@@ -308,6 +310,7 @@ Entrée en vigueur
 01.01.2005
 01.01.2006
 01.01.2007
+01.01.2008
 
 Modifications :
 1. n.t. : 3 (note), 3/1-2
@@ -316,5 +319,4 @@ Modifications :
 4. n.t. : 3/1-2
 5. n.t. : 3/1-2
 6. n.t. : 3/1-2
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+7. n.t. : 3 (note), 3/1-2
