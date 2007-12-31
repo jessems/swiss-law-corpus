@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.423.10"
 title: "Règlement d'exécution de la loi sur la Caisse cantonale de remplacement du personnel des établissements d'enseignement public"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/60394/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/60395/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11429"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ de la loi sur la Caisse cantonale de remplacement du
 personnel des établissements d'enseignement public
 
 Etat au
-24 mai 2006
+er
+1 janvier 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la Caisse cantonale de remplacement du personnel des
@@ -103,35 +104,47 @@ a) En cas de
 maladie ou
 d'accident
 
-Art. 53)
-
-1
-
-En cas de maladie ou d'accident, les indemnités sont servies
-
-par la caisse dès le premier jour de remplacement.
+Art. 53) 1En cas de maladie ou d'accident, les indemnités sont servies par la
+caisse dès le premier jour de remplacement.
 2
 
-Le versement des indemnités a lieu pendant 12 mois par période de 720 jours
-(jours fériés et vacances inclus).
+En cas d’absence liée à la maladie et/ou aux suites d’accidents, les assurés
+bénéficient de tout ou partie de leur traitement pendant 720 jours dès leur
+affiliation au sens de l’article premier du présent règlement.
 3
 
-La période de 720 jours est calculée rétroactivement à partir de chaque jour
-d'absence pour cause de maladie ou d'accident. En cas d'incapacité partielle
-de travail, elle est prolongée en conséquence.
+Aussi longtemps que 180 jours d’absence totale ou partielle par période de
+900 jours ne sont pas totalisés, le traitement est servi sans réduction. Dès le
+181e jour d’absence totale ou partielle, le traitement correspondant aux
+absences de l’assuré est servi à 80%.
 4
 
-Lors de maladies successives, la caisse peut prolonger la durée d'indemnité
-de manière à permettre à l'assuré d'avoir droit à une pension d'invalidité.
+Lorsque la maladie ou l’accident sont d’origine professionnelle au sens de la
+loi fédérale sur l’assurance-accidents (LAA), du 20 mars 19814), le traitement
+est servi à 100% durant 720 jours par période de 900 jours.
 5
+
+Le droit naît avec le début de l’affiliation à la caisse. La période d’observation
+mobile de 900 jours se calcule rétroactivement à partir de chaque jour
+d’absence pour cause de maladie ou d’accident.
+6
+
+Lors de maladies successives, la caisse peut prolonger la durée d’indemnité
+notamment de manière à permettre à l’assuré de mener à terme les
+démarches nécessaires auprès des assurances sociales compétentes.
+7
 
 Pour le personnel auxiliaire, la durée d'indemnisation ne peut être supérieure
 au temps qui s'est écoulé entre l'entrée en fonction et le début du
 remplacement; cette durée sera cependant de 12 jours au moins.
+8
+
+Le droit au traitement en cas d’absence cesse de produire ses effets dès la fin
+des rapports de service.
 b) En cas de
 maternité
 
-Art. 64) 1En cas de maternité, les indemnités servies par la caisse sont
+Art. 65) 1En cas de maternité, les indemnités servies par la caisse sont
 versées pendant quatre mois, soit 122 jours au maximum. Lorsque l'incapacité
 de travail coïncide avec une période de vacances, la durée d'indemnité est
 réduite d'autant.
@@ -147,7 +160,21 @@ L'allaitement de l'enfant ne donne pas lieu à un congé supplémentaire.
 
 Les cas de grossesse présentant des complications d'ordre médical sont
 traités conformément à l'article 5 du présent règlement.
-Art. 75)
+Art. 76)
+
+3)
+4)
+5)
+6)
+
+2
+
+Teneur selon A du 8 mai 1991 (RLN XV 414) et A du 21 novembre 2007 (FO 2007 N° 89)
+RS 832.20
+Teneur selon R du 21 décembre 2005 (FO 2005 N° 100)
+Abrogé par A du 8 mai 1991 (RLN XV 414)
+
+410.423.10
 Attestation
 médicale
 
@@ -160,18 +187,6 @@ présentée chaque mois.
 
 Pour l'examen de cas particuliers, la caisse peut faire appel à un médecinconseil désigné par le Conseil d'Etat. Le droit aux prestations peut être
 suspendu sur la base d'un rapport médical.
-
-3)
-4)
-5)
-
-2
-
-Teneur selon A du 8 mai 1991 (RLN XV 414)
-Teneur selon R du 21 décembre 2005 (FO 2005 N° 100)
-Abrogé par A du 8 mai 1991 (RLN XV 414)
-
-410.423.10
 Art. 9 Les indemnités sont versées au remplaçant à l'issue du remplacement;
 toutefois, si celui-ci est de longue durée, le paiement des indemnités intervient
 alors mensuellement.
@@ -181,7 +196,7 @@ Désignation des
 membres du
 comité
 
-Art. 106) Au début de chaque période administrative, le Département de
+Art. 107) Au début de chaque période administrative, le Département de
 l'éducation, de la culture et des sports invite les associations professionnelles
 à désigner leurs représentants au comité, selon la répartition suivante:
 – Syndicat autonome d'enseignants – Société pédagogique neuchâteloise
@@ -212,7 +227,7 @@ délégué.
 Organisation du
 comité
 
-Art. 117) 1Le comité est présidé par le chef du Département de l'éducation, de
+Art. 118) 1Le comité est présidé par le chef du Département de l'éducation, de
 la culture et des sports.
 2
 
@@ -220,20 +235,32 @@ Le secrétariat est assuré par l'administration de la caisse.
 
 Administration
 
-Art. 128) Le Conseil d'Etat désigne, au sein du Département de l'éducation,
+Art. 129) Le Conseil d'Etat désigne, au sein du Département de l'éducation,
 de la culture et des sports, deux fonctionnaires chargés de l'administration de
 la caisse, le premier en qualité d'administrateur, le second en tant que
 suppléant de l'administrateur.
 
 Représentation
 
-Art. 139) La caisse est valablement engagée:
+Art. 1310) La caisse est valablement engagée:
 a) par la signature individuelle du chef du Département de la justice, de la
 sécurité et des finances, du directeur du service financier ou de son adjoint,
 lorsqu'il s'agit de la gestion des capitaux de la caisse;
 b) par la signature collective à deux du président du comité et de
 l'administrateur de la caisse ou de son remplaçant dans les autres cas.
+7)
 
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+9)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+10)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+8)
+
+3
+
+410.423.10
 V. Fonds de secours
 Fortune du fonds
 
@@ -246,19 +273,6 @@ Art. 15 La commission du fonds, chargée de statuer sur l'octroi de subsides
 ou de prêts, comprend trois membres. Elle est nommée au début de chaque
 période administrative.
 
-6)
-7)
-8)
-9)
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-
-3
-
-410.423.10
 VI. Dispositions diverses
 Obligation de
 renseigner
@@ -288,7 +302,7 @@ Est réservé le délai de prescription plus long des lois pénales.
 Prestations de
 tiers
 
-Art. 1810) 1En cas d'accidents, les indemnités journalières versées par la
+Art. 1811) 1En cas d'accidents, les indemnités journalières versées par la
 compagnie d'assurance de l'employeur du titulaire reviennent dans tous les
 cas à la Caisse de remplacement qui couvre elle-même les frais de
 remplacement du titulaire en vertu de l'article 5 du présent règlement.
@@ -303,22 +317,22 @@ VII. Dispositions finales
 Entrée en vigueur
 
 Art. 19 Le présent règlement entre en vigueur avec effet au 1er avril 1987. Il
-abroge le règlement du 14 juillet 198211).
+abroge le règlement du 14 juillet 198212).
 
 Exécution et
 publication
 
-Art. 2012) Le Départements de l'éducation, de la culture et des sports et le
+Art. 2013) Le Départements de l'éducation, de la culture et des sports et le
 Département de la justice, de la sécurité et des finances sont chargés de
 l'application du présent règlement qui sera publié dans la Feuille officielle et
 inséré au Recueil de la législation neuchâteloise.
 
-10)
+11)
 
 Teneur selon A du 11 octobre 2005 (FO 2005 N° 79) avec effet rétroactif au 1er juillet 2005
 RLN VIII 402
-12)
+13)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-11)
+12)
 
 4
