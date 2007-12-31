@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "831.0.1"
 title: "Sozialhilfegesetz"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/180633/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/180636/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32081"
 format: "pdf"
 ---
@@ -76,8 +76,11 @@ normes relevant de l’article 22a al. 1.
 3 Dans le contrat d’insertion sociale est définie la mesure d’insertion
 sociale reconnue comme contre-prestation.
 Art. 4b
+
 b) Durée
+
 1 Le contrat d’insertion sociale est limité dans le temps. Sa durée est de six
+
 à douze mois.
 2 Un bilan est établi périodiquement avec la personne dans le besoin, dans
 le but d’évaluer l’adéquation de la mesure.
@@ -216,9 +219,13 @@ Art. 17
 b) Associations de communes
 
 Art. 18
+
 Service social
+
 1 Les communes créent un service social doté de personnel qualifié.
-1bis Un service social doit englober une population d’au moins 3000
+1bis
+
+Un service social doit englober une population d’au moins 3000
 habitants et du personnel qualifié représentant au moins un emploi à mitemps. Le Conseil d’Etat peut, sur demande motivée, accorder des
 dérogations.
 2 Le service social accomplit les tâches suivantes :
@@ -302,11 +309,8 @@ sociaux.
 6 Il veille à ce que les communes, les services sociaux et les commissions
 sociales assument leurs tâches en matière d’aide sociale.
 Art. 22
-
 Direction
-
 1 La Direction en charge de l’aide sociale 1) émet les concepts des mesures
-
 d’insertion sociale qui sont examinées sous l’angle de leur pertinence, de
 leur adéquation et de leur non-concurrence avec le marché de l’emploi.
 Pour ce faire, elle consulte les organes d’exécution et les milieux
@@ -430,7 +434,6 @@ ans à compter du dernier versement de l’aide accordée. Toutefois, si le
 droit d’exiger le remboursement résulte d’un acte punissable pour lequel la
 loi pénale prévoit un délai de prescription plus long, ce délai est alors
 déterminant.
-
 CHAPITRE IV
 Financement
 Art. 32
@@ -494,7 +497,7 @@ du réclamant.
 Art. 36
 Recours
 Les décisions rendues sur réclamation sont sujettes à recours auprès du
-Tribunal administratif.
+Tribunal cantonal.
 Art. 37
 Qualité pour agir
 Ont qualité pour agir :
