@@ -1,253 +1,232 @@
 ---
 jurisdiction: "OW"
 number: "113.21"
-title: "Vollziehungsverordnung zum Bundesgesetz über Aufenthalt und Niederlassung von ausländischen Personen"
+title: "Vollziehungsverordnung zum Bundesgesetz über die Ausländerinnen und Ausländer sowie zum Asylgesetz"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/66128/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/66131/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12827"
 format: "pdf"
 ---
 
 113.21
 Vollziehungsverordnung
-zum Bundesgesetz über Aufenthalt und
-Niederlassung von ausländischen Personen
-vom 22. November 19961
+zum Bundesgesetz über die Ausländerinnen
+und Ausländer sowie zum Asylgesetz
+(Verordnung zum Ausländerrecht)
+vom 30. November 20071
 
 Der Kantonsrat des Kantons Obwalden,
-in Ausführung des Bundesgesetzes über Aufenthalt und Niederlassung der
-Ausländer (ANAG) vom 26. März 19312 und der Verordnung über die
-Begrenzung der Zahl der Ausländer (BVO) vom 6. Oktober 19863,
-gestützt auf Artikel 17 Absatz 2 und Artikel 72 Ziffer 2 und 3 der
+in Ausführung des Bundesgesetzes über die Ausländerinnen und Ausländer
+(AuG) vom 16. Dezember 20052 und des Asylgesetzes (AsylG) vom 26. Juni
+19983,
+gestützt auf Artikel 17 Absatz 2, Artikel 44 und Artikel 72 Ziffer 2 und 3 der
 Kantonsverfassung vom 19. Mai 19684,
 beschliesst:
 
-I. Zuständigkeiten
+I. Regelung der Anwesenheit
 Art. 1
-
-Abteilung Migration 5
-
-1
-
-Die Abteilung Migration vollzieht die Aufgaben auf dem Gebiet der
-Bundesgesetzgebung über Aufenthalt und Niederlassung von ausländischen
-Personen, soweit keine andere Behörde zuständig ist.
-2
-
-Die Abteilung Migration erteilt die auf die Person lautende Bewilligung zur
-Erwerbstätigkeit gestützt auf den Vorentscheid bzw. die Stellungnahme des
-Amts für Arbeit6 im Sinne der Verordnung über die Begrenzung der Zahl der
-Ausländer7.
-Art. 2
-
-Amt für Arbeit
-
-1
-Das Amt für Arbeit ist die kantonale Arbeitsmarktbehörde im Sinne von
-Art. 49 BVO.
-2
-
-Es erlässt Verfügungen über die Grundzuteilung von Saisonbewilligungen
-an die einzelnen Betriebe.
-3
-
-Das Amt für Arbeit kann der Abteilung Migration die Zustimmung für
-bestimmte Bewilligungsformen pauschal erteilen.
-Art. 3
-
-Einwohnergemeinden
-
-1
-
-Die Einwohnergemeinden melden der Abteilung Migration Zivilstandsänderungen sowie Geburt und Tod ausländischer Personen.
-2
-
-Sie unterstützen die Abteilung Migration, soweit möglich, durch nötige
-Abklärungen und zeigen ihr Zuwiderhandlungen gegen die Vorschriften des
-Aufenthalts- und Niederlassungsrechts an.
-3
-
-Die Einwohnerkontrollstellen führen auf Verlangen des zuständigen
-Departementes eine Kontrolle über die Ausländerinnen und Ausländer, die
-sich in ihrer Gemeinde aufhalten.
-Art. 4
-1
-
-Kantonspolizei
-
-Die Kantonspolizei führt im Auftrag der Abteilung Migration oder des
-Verhöramtes Abklärungen sowie Durchsuchungen im Sinne von Art. 14
-Abs. 3 und 4 ANAG durch. Sie vollzieht die von der Abteilung Migration
-verfügten Verhaftungen und Ausschaffungen.
-
-Vollziehungsverordnung zum Bundesgesetz über Aufenthalt
-und Niederlassung von ausländischen Personen
-
-113.21
-
-2
-
-Die Kantonspolizei kann bei Haftverfahren von der Abteilung Migration zu
-Sicherheitszwecken und zur Unterstützung beigezogen werden.
-Art. 5
-
-Kantonsgerichtspräsidium
-
-Kantonale richterliche Behörde ist das Kantonsgerichtspräsidium.
-Art. 6
-
-Strafbehörden
-
-Die kantonalen Strafbehörden orientieren die Abteilung Migration umgehend
-über rechtskräftige Strafbefehle und Strafurteile wegen Vergehen und
-Verbrechen von im Kanton wohnhaften ausländischen Personen.
-
-II. Regelung der Anwesenheit
-Art. 7
 
 An- und Abmeldung
 
+Ausländische Personen haben sich nach den
+Einwohnerkontrollverordnung5 an- und abzumelden.
+Art. 2
+
+Vorschriften
+
+der
+
+Stellungnahmen
+a. Familiennachzug, Einladungsbegehren
+
+Die Abteilung Migration holt bei Gesuchen um Familiennachzug, für den kein
+gesetzlicher
+Anspruch
+besteht,
+und
+Einladungsbegehren
+eine
+Stellungnahme der zuständigen Einwohnergemeinde ein, sofern die
+Voraussetzungen für den Aufenthalt nicht eindeutig gegeben sind.
+Art. 3
+
+b. Härtefallgesuche im Asylbereich
+
+Die Abteilung Migration holt bei Härtefallgesuchen im Asylbereich beim
+kantonalen Sozialamt eine Stellungnahme zur finanziellen Unabhängigkeit
+und zum Stand der Integration der Gesuchstellenden ein.
+
+II. Sozialhilfe und Nothilfe
+Art. 4
+
+Anspruch
+
 1
-Ausländische Personen haben sich nach den bundesrechtlichen
-Meldevorschriften bei der Abteilung Migration an- und abzumelden.
+
+Sozialhilfe- oder Nothilfeleistungen werden gemäss Art. 86 AuG und Art. 80
+ff. AsylG gewährt.
 2
 
-Die Abteilung Migration
-erforderlichen Meldungen.
-Art. 8
+Der Regierungsrat erlässt Ausführungsbestimmungen über die
+wirtschaftliche Sozialhilfe für Personen, die in Art. 22 Abs. 1 Bst. a dieser
+Verordnung aufgeführt sind. Diese können von den Richtlinien der
+Schweizerischen Konferenz für Sozialhilfe (SKOS) abweichen.
+Art. 5
 
-erstattet
-
-den
-
-Einwohnerkontrollstellen
-
-die
-
-Ausweispapiere
-
-Zur Regelung der Anmeldung sind die erforderlichen Ausweispapiere
-abzugeben. Die Abteilung Migration kann die Hinterlegung der
-Ausweispapiere verlangen, soweit nicht bundesrechtlich Ausnahmen
-festgelegt sind.
-Art. 9
-
-Gesuch um Anwesenheits- oder Arbeitsbewilligung
+Kostentragung
 
 1
 
-Gesuche für eine Anwesenheitsbewilligung sind der Abteilung Migration
-einzureichen.
+Die vom Bund nicht übernommenen Sozialhilfekosten für Personen, die in
+Art. 22 Abs. 1 Bst. a dieser Verordnung aufgeführt sind, werden vom Kanton
+getragen.
 2
+Die vom Bund nicht übernommenen Sozialhilfekosten für Personen, die in
+Art. 22 Abs. 1 Bst. b dieser Verordnung aufgeführt sind, werden je zur Hälfte
 
-Gesuche um Bewilligung zur Erwerbstätigkeit sind direkt dem Amt für
-Arbeit einzureichen.
-Art. 10
-
-Entscheidungsgrundlagen
-
-Beim Entscheid über die Gesuche berücksichtigt die Arbeitsmarktbehörde
-die gesamten volkswirtschaftlichen Interessen wie auch die wirtschaftlichen
-Besonderheiten und Bedürfnisse einzelner Erwerbszweige.
-Art. 11
-
-Stellungnahme der Einwohnergemeinde
-
-Die Abteilung Migration holt bei Gesuchen um Familiennachzug und
-Einladungsbegehren eine Stellungnahme der zuständigen Einwohnergemeinde ein, sofern ein Entscheidungsspielraum besteht.
-
-III. Zwangsmassnahmen
-Art. 12
-1
-
-Verfügungen
-
-Die Abteilung Migration erlässt die Verfügungen über die Ein- und
-Ausgrenzung sowie die Vorbereitungs- und Ausschaffungshaft.
-
-Vollziehungsverordnung zum Bundesgesetz über Aufenthalt
-und Niederlassung von ausländischen Personen
+Verordnung zum Ausländerrecht
 
 113.21
 
+vom Kanton und den Einwohnergemeinden getragen. Die Aufteilung der
+Kosten des Rechnungsjahres unter den Einwohnergemeinden erfolgt nach
+Massgabe der Wohnbevölkerung gemäss Stand der Einwohnerkontrolle am
+31. Dezember des Vorjahres.
+3
+
+Die Einwohnergemeinden tragen die Sozialhilfekosten für Flüchtlinge mit
+Niederlassungsbewilligung und für vorläufig aufgenommene Personen
+ausserhalb der Bundeszuständigkeit. Sie tragen die Nothilfekosten für
+Personen mit Nichteintretensentscheiden und für rechtskräftig abgewiesene
+Asylsuchende gemäss Art. 5 ff. des Sozialhilfegesetzes6.
+4
+
+Für die angemessene Beteiligung an den Integrationskosten gemäss
+Art. 91 Abs. 4 AsylG ist für Personen, die in Art. 22 Abs. 1 dieser
+Verordnung aufgeführt sind, der Kanton zuständig. Für Kosten für vorläufig
+aufgenommene Personen, die nicht mehr in die Bundeszuständigkeit fallen,
+sowie
+für
+Flüchtlinge
+mit
+Niederlassungsbewilligung
+sind
+die
+Einwohnergemeinden zuständig.
+Art. 6
+
+Ergänzendes Recht
+
+Sofern Bundes- und kantonales Recht oder diese Verordnung nicht etwas
+anderes bestimmen, gelten für Asylsuchende, vorläufig Aufgenommene und
+Flüchtlinge im Bereich der Sozialhilfe die Bestimmungen des Sozialhilfegesetzes7.
+
+III. Zwangsmassnahmen
+Art. 7
+
+Verfügungen
+
+1
+
+Die Abteilung Migration erlässt die Verfügung über die kurzfristige
+Festhaltung, die Ein- und Ausgrenzung, die Vorbereitungs- und
+Ausschaffungshaft sowie die Durchsetzungshaft (Art. 72 ff. AuG).
 2
 
 Sie ordnet diese Massnahme erst an, wenn mildere Vorkehren nicht
-ausreichen; ihre Dauer ist auf das notwendige Mindestmass zu
+ausreichen. Ihre Dauer ist auf das notwendige Mindestmass zu
 beschränken.
-Art. 13
+3
+Der Haftbefehl enthält den Haftgrund und Hinweise auf die Rechte der
+inhaftierten Person. Er wird der inhaftierten Person in einer für sie
+verständlichen Sprache mündlich und auf Deutsch schriftlich eröffnet.
+
+Art. 8
 
 Hafteröffnung
 
 1
-
 Die Abteilung Migration hat die inhaftierte Person, nötigenfalls unter Beizug
 eines Dolmetschers oder einer Dolmetscherin:
-a. über den Haftgrund zu orientieren,
-b. zum Haftgrund anzuhören,
-c. über die ihr zustehenden Rechte aufzuklären, insbesondere über die
-Befugnis, einen Rechtsbeistand beizuziehen,
-d. über die richterliche Haftüberprüfung zu informieren,
+a. über den Haftgrund zu orientieren;
+b. zum Haftgrund anzuhören;
+c. über die ihr zustehenden Rechte aufzuklären, insbesondere über das
+Recht auf Akteneinsicht und die Befugnis, einen Rechtsbeistand
+beizuziehen;
+d. über die richterliche Haftüberprüfung zu informieren;
 e. anzufragen, ob eine Person oder Organisation in der Schweiz über die
-Inhaftierung benachrichtigt werden soll,
-f. über die persönlichen und familiären Verhältnisse zu befragen,
+Inhaftierung benachrichtigt werden soll;
+f. über die persönlichen und familiären Verhältnisse zu befragen;
 g. über die Umstände des Haftvollzugs zu orientieren.
 2
 
 Die Abteilung Migration führt über die Orientierung und Befragung
 Protokoll.
-Art. 14
+
+Verordnung zum Ausländerrecht
+
+Art. 9
+
+113.21
 
 Benachrichtigung
 
 1
 
 Die Abteilung Migration meldet den zuständigen Bundesbehörden
-unverzüglich die angeordnete Vorbereitungs- und Ausschaffungshaft sowie
-die Ein- oder Ausgrenzung8.
+unverzüglich die angeordnete Zwangsmassnahme8.
 2
-Die Abteilung Migration
-Kantonsgerichtspräsidium.
 
-überweist
-
-die
-
-Haftakten
-
-sofort
-
+Die Abteilung Migration überweist die Haftakten sofort dem
+Kantonsgerichtspräsidium und meldet der Gefängnisverwaltung die
+Einweisung in das Gefängnis Sarnen.
 3
-Sie benachrichtigt die gemäss Art. 13 Abs. 1 Bst. e
-Vollziehungsverordnung bezeichnete Person oder Organisation.
 
-Art. 15
-
-dem
-dieser
+Sie benachrichtigt die gemäss Art. 8 Abs. 1 Bst. e dieser Verordnung
+bezeichnete Person oder Organisation.
+Art. 10
 
 Vorbereitung der mündlichen Verhandlung
 
 1
 Das Kantonsgerichtspräsidium bestimmt den Termin für die mündliche
-Verhandlung, erlässt die Vorladung und bietet, soweit erforderlich, einen
-Dolmetscher oder eine Dolmetscherin auf.
+Verhandlung, sorgt für die Vorladung und lässt einen Dolmetscher oder eine
+Dolmetscherin aufbieten.
 2
 
 Die Abteilung Migration ist zur mündlichen Verhandlung vorzuladen.
 
 3
+
 Das Kantonsgerichtspräsidium gewährt auf Verlangen Akteneinsicht,
 worauf in der Vorladung hinzuweisen ist.
+Art. 11
 
-Art. 16
+Mündliche Verhandlung
+
+1
+Soweit das Bundesrecht es vorschreibt, ist eine mündliche Verhandlung
+durchzuführen.
+2
+
+Die inhaftierte Person und eine Vertretung der Abteilung Migration haben
+an der Verhandlung teilzunehmen.
+3
+
+Ein allfälliger Rechtsbeistand kann an der Verhandlung teilnehmen.
+
+4
+Über die Verhandlung ist vom Kantonsgerichtspräsidium Protokoll zu
+führen.
+
+Art. 12
 
 Entscheidungsgrundlagen
 
 Das Kantonsgerichtspräsidium entscheidet aufgrund der Akten und der
 Vorbringen. Es kann ergänzende Beweismassnahmen anordnen.
-Art. 17
+Art. 13
 
 Entscheid und Eröffnung
 
@@ -256,114 +235,138 @@ Entscheid und Eröffnung
 Das Kantonsgerichtspräsidium entscheidet in der Regel unmittelbar nach
 der mündlichen Verhandlung.
 2
-Der Entscheid wird nach Möglichkeit mündlich eröffnet und nachträglich
-schriftlich und begründet zugestellt.
+Der Entscheid wird der inhaftierten Person nach Möglichkeit mündlich
+eröffnet und nachträglich schriftlich und begründet zugestellt. Die
+Gefängnisverwaltung wird mit dem Entscheiddispositiv und den Angaben
+allfälliger besonderer Haftbedingungen bedient.
 3
-Im Entscheid ist auf das Recht, ein Haftentlassungsgesuch zu stellen,
-aufmerksam zu machen.
 
-Vollziehungsverordnung zum Bundesgesetz über Aufenthalt
-und Niederlassung von ausländischen Personen
-Art. 18
+Wird die Haft bestätigt, so ist im Entscheid auf das Recht, ein
+Haftentlassungsgesuch zu stellen, aufmerksam zu machen.
+Art. 14
 
-113.21
-
-Verlängerung der Ausschaffungshaft
+Verlängerung der ausländerrechtlichen Haft
 
 1
 
-Beabsichtigt die Abteilung Migration eine Haftverlängerung nach Art. 13b
-Abs. 2 ANAG, so hört sie dazu die inhaftierte Person an und erstellt darüber
-ein Protokoll. Der Antrag auf Zustimmung ist samt Anhörungsprotokoll
-spätestens vier Arbeitstage vor Ablauf der bereits bewilligten Haft beim
-Kantonsgerichtspräsidium einzureichen.
+Beabsichtigt die Abteilung Migration eine Verlängerung einer
+ausländerrechtlichen Haft, so hört sie dazu die inhaftierte Person an und
+erstellt darüber ein Protokoll. Der Antrag auf Zustimmung zur
+Haftverlängerung ist samt Anhörungsprotokoll spätestens vier Arbeitstage
+vor Ablauf der bereits bewilligten Haft beim Kantonsgerichtspräsidium
+einzureichen.
 2
 
-Die Vorschriften der Art. 15 ff. dieser Vollziehungsverordnung finden
-sinngemäss Anwendung.
-Art. 19
+Die Vorschriften von Art. 10 ff. dieser Verordnung finden sinngemäss
+Anwendung.
+
+Verordnung zum Ausländerrecht
+
+Art. 15
+
+113.21
 
 Haftvollzug
 
 1
 
-Die Haft wird nach Art. 13d ANAG und sinngemäss nach den Vorschriften
-der kantonalen Gefängnisordnung9 vollzogen.
+Die Haft ist in geeigneten Räumlichkeiten und in Anwendung der für den
+Haftvollzug geltenden Gefängnisordnung zu vollziehen. Die Zusammenlegung mit Personen in Untersuchungshaft oder im Strafvollzug ist zu
+vermeiden (Art. 81 Abs. 2 AuG).
 2
 
-Über die Haftmodalitäten, wie Besuche, ärztliche Betreuung usw.,
-entscheidet die Abteilung Migration.
+Die ausländerrechtliche Haft darf im Gefängnis Sarnen nur während kurzer
+Zeit vollzogen werden (Ausbau und Vollzugsregime Stand 2006). Dauert die
+Haft länger als zehn Tage, darf sie in der Regel nur noch in Räumlichkeiten
+vollzogen werden, die ausschliesslich dem Vollzug der ausländerrechtlichen
+Haft dienen. Andernfalls ist die Haftentlassung anzuordnen.
 3
 
-Die Vorbereitungs- und Ausschaffungshaft im kantonalen Gefängnis in
-Sarnen soll grundsätzlich die Dauer von zwei Monaten nicht übersteigen.
-Eine längerdauernde Haft hat in der Regel in geeigneteren Räumlichkeiten
-zu erfolgen.
+Ausnahmsweise kann das Kantonsgerichtspräsidium die Aufenthaltsdauer
+um höchstens eine Woche verlängern, insbesondere wenn:
+a. die Ausschaffung innert Wochenfrist vollzogen wird;
+b. die Ein- oder Ausgrenzung vorbereitet wird;
+c. die inhaftierte Person nicht transportfähig ist;
+d. die inhaftierte Person innert Wochenfrist eine freiheitsentziehende Strafe
+oder Massnahme antritt;
+e. die inhaftierte Person innert Wochenfrist in Untersuchungs- oder
+Sicherheitshaft versetzt wird;
+f. die inhaftierte Person einer Disziplinarstrafe unterzogen wird.
 4
+Mit schriftlicher Zustimmung der inhaftierten Person gegenüber dem
+Kantonsgerichtspräsidium sind länger dauernde Ausnahmen möglich.
+5
 
-Nach einer Haftdauer von 14 Tagen hat die Abteilung Migration auf Antrag
-der inhaftierten Person, soweit möglich, eine Beschäftigung anzubieten. Die
-inhaftierte Person hat Anrecht auf entsprechende Entlöhnung.
-Art. 20
+Die Persönlichkeitsrechte der inhaftierten Person dürfen nur soweit
+beschränkt werden, als es der Zweck der Haft und die Aufrechterhaltung des
+Betriebs der Haftanstalt rechtfertigen. Die Inhaftierten können mit dem
+Rechtsbeistand unbeschränkt mündlich und schriftlich verkehren, im
+Rahmen der Gefängnisordnung Besuche empfangen und mit Angehörigen
+und Bezugspersonen korrespondieren.
+6
+
+Den Bedürfnissen von inhaftierten Jugendlichen ist besonders Rechnung
+zu tragen.
+7
+
+Über die Haftmodalitäten, wie Unterbringung, Besuche, ärztliche
+Betreuung, Beschäftigung usw., entscheidet im Rahmen der Gefängnisordnung die Abteilung Migration.
+Art. 16
 
 Haftentlassungsgesuch
 
 1
 
 Sofern die Abteilung Migration auf ein Haftentlassungsgesuch hin die
-inhaftierte Person nicht entlässt, überweist sie das Gesuch unverzüglich
-dem Kantonsgerichtspräsidium.
+inhaftierte Person nicht entlässt, überweist sie das Gesuch zum weiteren
+Verfahren gemäss Art. 10 ff. dieser Verordnung unverzüglich dem
+Kantonsgerichtspräsidium.
 2
-
 Die Abteilung Migration kann an der mündlichen Verhandlung vor dem
 Kantonsgerichtspräsidium teilnehmen und Anträge stellen.
 3
 
-Im übrigen finden die Art. 15 ff. dieser Vollziehungsverordnung sinngemäss
-Anwendung.
-4
-
 Bei einem negativen Entscheid ist die inhaftierte Person auf die Möglichkeit
-eines weitern Haftentlassungsgesuchs gemäss Art. 13c Abs. 4 ANAG
+eines weiteren Haftentlassungsgesuchs gemäss Art. 80 Abs. 5 AuG
 aufmerksam zu machen.
-5
+4
 
 Bei weiteren Haftentlassungsgesuchen ist das Verfahren sinngemäss
 anzuwenden.
-Art. 21
+Art. 17
 
 Durchsuchung von Personen und Sachen
 
 Die Abteilung Migration ordnet die Durchsuchung von Personen und Sachen
-nach Art. 14 Abs. 3 ANAG an.
-Art. 22
+nach Art. 70 Abs. 1 AuG an.
 
-Durchsuchung von Wohnungen und andern Räumen
+Verordnung zum Ausländerrecht
+
+Art. 18
+
+113.21
+
+Durchsuchung von Wohnungen und anderen Räumen
 
 1
-Das Kantonsgerichtspräsidium ordnet auf begründetes Begehren der
-Abteilung Migration die Durchsuchung von Wohnungen und andern Räumen
-nach Art. 14 Abs. 4 ANAG an.
-2
 
+Das Kantonsgerichtspräsidium ordnet auf begründetes Begehren der
+Abteilung Migration die Durchsuchung von Wohnungen und anderen
+Räumen nach Art. 70 Abs. 2 AuG an.
+2
 Die Kantonspolizei führt die Durchsuchung durch. Die Art. 80 ff. der
-Strafprozessordnung10 finden sinngemäss Anwendung.
-Art. 23
+Strafprozessordnung9 finden sinngemäss Anwendung.
+
+Art. 19
 
 Beschwerdeverfahren
 
 1
 Gegen Verfügungen der Abteilung Migration über die Ein- und
 Ausgrenzung sowie des Kantonsgerichtspräsidiums betreffend die
-
-Vollziehungsverordnung zum Bundesgesetz über Aufenthalt
-und Niederlassung von ausländischen Personen
-
-113.21
-
-Vorbereitungs- und Ausschaffungshaft kann innert zehn Tagen schriftlich
-und begründet bei der Obergerichtskommission Beschwerde erhoben
-werden.
+Vorbereitungs-, Ausschaffungs- oder Durchsetzungshaft kann innert zehn
+Tagen schriftlich und begründet bei der Obergerichtskommission
+Beschwerde erhoben werden.
 2
 
 Der Beschwerde kommt keine aufschiebende Wirkung zu.
@@ -376,83 +379,216 @@ eine mündliche Verhandlung anordnen.
 
 Der Entscheid ist schriftlich zu erlassen.
 
-Art. 24
-
-Amtlicher Rechtsbeistand
-
-1
-Personen, die sich in Vorbereitungs- oder Ausschaffungshaft befinden,
-haben nach Ablauf von drei Wochen Anrecht auf einen amtlichen
-Rechtsbeistand.
-2
-
-Das Kantonsgerichtspräsidium kann jederzeit
-einen
-Rechtsbeistand bewilligen, sofern es dies für erforderlich hält.
-Art. 25
-
-amtlichen
-
-Aufschiebende Wirkung und sofortiger Vollzug
-
+Art. 20
 1
 
-Das Gesuch um Wiederherstellung der aufschiebenden Wirkung bei
-sofortigem Vollzug der Wegweisung im Asylverfahren gemäss Art. 47 Abs. 1
-des Asylgesetzes11 ist innert 24 Stunden seit der Eröffnung des Entscheids
-an die Asylrekurskommission zu richten.
+Rechtsbeistand
+
+Die inhaftierte Person kann einen Rechtsbeistand beiziehen.
+
 2
 
-Die Asylrekurskommission erlässt innert 48 Stunden einen Entscheid.
-
-Art. 26
+Über die Gewährung eines unentgeltlichen Rechtsbeistandes entscheidet
+das zuständige Gerichtspräsidium.
+Art. 21
 
 Anwendbares Recht
 
-Soweit keine besondern Vorschriften bestehen, gelten sinngemäss die
-Vorschriften der Strafprozessordnung12.
+Sofern Bundes- oder kantonales Recht oder diese Verordnung nicht etwas
+anderes bestimmen, gelten für Zwangsmassnahmen sinngemäss die
+Vorschriften der Strafprozessordnung10.
 
-IV. Schluss- und Übergangsbestimmungen
-Art. 27
+IV. Zuständigkeiten
+Art. 22
 
-Gebühren
+Regierungsrat
 
 1
-Die Gebührenerhebung durch die Abteilung Migration richtet sich nach der
-Verordnung über die Gebühren zum Bundesgesetz über Aufenthalt und
-Niederlassung der Ausländer13 und nach der Allgemeinen Gebührengesetzgebung14 und der Verwaltungsverfahrensverordnung15. 16
+
+Der Regierungsrat sorgt für die notwendigen Strukturen zur Unterbringung
+und Betreuung von zugewiesenen:
+a. Asylsuchenden, Schutzbedürftigen ohne Aufenthaltsbewilligung und
+vorläufig aufgenommenen Personen in Bundeszuständigkeit;
+b. anerkannten Flüchtlingen in Bundeszuständigkeit (Ausweis B und F)
+sowie von Schutzbedürftigen mit Aufenthaltsbewilligung.
 2
 
-Die Abteilung Migration weicht ausnahmsweise von den Höchstansätzen
-ab, wenn es die finanziellen Verhältnisse der Betroffenen rechtfertigen.
-3
+Der Regierungsrat:
+a. kann den Vollzug von Integrationsaufgaben in Ausführungsbestimmungen regeln;
+b. erlässt einen Tarif für die arbeitsmarktlichen Gebühren;
+c. erlässt Ausführungsbestimmungen über die wirtschaftliche Sozialhilfe
+gemäss Art. 4 Abs. 2 dieser Verordnung;
+d. kann zur Unterbringung und Betreuung der in Abs. 1 genannten
+Personen Verträge mit Dritten abschliessen.
+
+Verordnung zum Ausländerrecht
+
+Art. 23
+
+113.21
+
+Sicherheits- und Justizdepartement 11
+
+1
+
+Das Sicherheits- und Justizdepartement ist zuständig für die Sozialhilfe an
+Asylsuchende und vorläufig aufgenommene Personen gemäss Art. 22
+Abs. 1 Bst. a und b dieser Verordnung.
+2
+Das Sicherheits- und Justizdepartement sorgt für die Bereitstellung bzw.
+Beschaffung der notwendigen Einrichtungen zum Vollzug der
+Zwangsmassnahmen nach Art. 15 ff. dieser Verordnung (Art. 81 Abs. 2
+AuG).
+
+Art. 24
+
+Sozialamt
+
+1
+
+Das Sozialamt ist bei den in Art. 22 Abs. 1 dieser Verordnung genannten
+Personen zuständig für die Koordination der Zuweisung an die
+Einwohnergemeinden, die Betreuung, die Unterstützung und die Integration.
+2
+
+Das Sozialamt:
+a. ist Koordinationsstelle zu beauftragten Dritten und kann diesen
+Weisungen erteilen;
+b. besorgt in seinem Zuständigkeitsbereich den Verkehr mit den
+Bundesstellen;
+c. sorgt bei unbegleiteten minderjährigen Asylsuchenden für die Zuweisung
+einer Vertrauensperson (Art. 17 AsylG).
+Art. 25
+
+Kantonspolizei
+
+1
+
+Die Kantonspolizei führt im Auftrag der Abteilung Migration oder des
+Verhöramts Abklärungen sowie Durchsuchungen im Sinne von Art. 70
+Abs. 1 und 2 AuG sowie Art. 9 Abs. 1 und 2 AsylG durch.
+2
+
+Die Kantonspolizei:
+a. vollzieht die von der Abteilung Migration verfügten Verhaftungen,
+Vorführungen und Ausschaffungen;
+b. kann bei Haftverfahren von der Abteilung Migration zu Sicherheitszwecken und zur Unterstützung beigezogen werden.
+Art. 26
+
+Verhöramt
+
+Das Verhöramt meldet gestützt auf Art. 97 AuG der Abteilung Migration die
+Anhebung von Strafuntersuchungen, Verhaftungen sowie Personen, die sich
+rechtswidrig in der Schweiz aufhalten.
+Art. 27
+
+Abteilung Migration
+a. Vollzugsauftrag
+
+1
+
+Die Abteilung Migration vollzieht das Bundesgesetz über Ausländerinnen
+und Ausländer sowie das Asylgesetz, soweit keine andere Behörde
+zuständig ist.
+2
+Sie ist die kantonale Ansprechstelle für Integrationsfragen (Art. 57 Abs. 3
+AuG).
+
+Art. 28
+
+b. Gebührenherabsetzung
+
+1
+
+Die Abteilung Migration kann ausnahmsweise die Gebühren herabsetzen
+oder ganz auf eine Gebühr verzichten, wenn es die finanziellen Verhältnisse
+der Betroffenen rechtfertigen.
+2
 
 Rechtmässig geforderte und bezahlte Gebühren werden nicht
-zurückerstattet, auch wenn von der Bewilligung nicht Gebrauch gemacht
-wird, die Aufenthaltsdauer abgekürzt und die Bewilligung widerrufen oder
+zurückerstattet, auch wenn von der Bewilligung kein Gebrauch gemacht
+
+Verordnung zum Ausländerrecht
+
+113.21
+
+wird, die Aufenthaltsdauer abgekürzt oder die Bewilligung widerrufen oder
 entzogen worden ist.
+Art. 29
+
+c. Amtshilfe und Datenbekanntgabe
+
+Die Abteilung Migration kann im Einzelfall Dritten auf Verlangen jene
+Personendaten bekanntgeben, welche sie zur Erfüllung von gesetzlichen
+Aufgaben benötigen.
+Art. 30
+
+Kantonsgerichtspräsidium
+
+Das Kantonsgerichtspräsidium ist die richterliche Behörde gemäss Art. 80
+Abs. 2 ff. AuG.
+Art. 31
+
+Strafbehörden
+
+Die kantonalen Strafbehörden orientieren gestützt auf Art. 97 AuG die
+Abteilung Migration umgehend über rechtskräftige Strafbefehle und
+Strafurteile wegen Vergehen und Verbrechen von im Kanton wohnhaften
+ausländischen Personen.
+Art. 32
+
+Einwohnergemeinden
+
+1
+
+Die Einwohnergemeinden führen ein Register über die Ausländerinnen und
+Ausländer, die sich in ihrer Gemeinde aufhalten. Sie melden der Abteilung
+Migration Zivilstandsänderungen sowie Geburt und Tod ausländischer
+Personen.
+2
+Sie unterstützen gemäss Art. 97 AuG die Abteilung Migration bei
+Abklärungen und zeigen ihr Zuwiderhandlungen gegen die Vorschriften der
+Ausländer- und Asylgesetzgebung an.
+3
+
+Sie leisten gemäss Art. 53 ff. AuG zusammen mit dem Bund, dem Kanton
+und/oder Dritten ihren Beitrag zur Förderung der Integration von
+ausländischen Personen.
 4
 
-Die Gebühren des Amts für Arbeit betragen Fr. 30.– bis 500.–. Der
-Regierungsrat erlässt einen Gebührentarif.
-Art. 28
+Sie sind im Rahmen der Nothilfe Ansprechstelle für rechtskräftig
+abgewiesene Asylsuchende sowie im Rahmen der Sozialhilfe für jene
+vorläufig aufgenommenen Personen und Flüchtlinge, die nicht mehr in die
+Bundeszuständigkeit fallen.
+
+V. Übergangs- und Schlussbestimmungen
+Art. 33
+
+Übergangsrecht
+
+Behörden und Amtsstellen, die nach neuem Recht nicht mehr zuständig
+sind, erledigen die bei ihnen hängigen Verfahren. Die Rechtsmittel richten
+sich nach neuem Recht.
+Art. 34
 
 Strafbestimmungen
 
 1
 
-Wer vorsätzlich oder fahrlässig gegen diese Verordnung oder
-Ausführungsbestimmungen oder darauf gestützte Verfügungen verstösst,
-wird mit Busse bestraft.17
+Mit Busse oder Freiheitsstrafe bis zu drei Jahren wird bestraft, wer
+vorsätzlich oder fahrlässig gegen diese Verordnung oder darauf gestützte
+Verfügungen verstösst, insbesondere:
+a. die Meldepflicht verletzt;
+b. die erforderlichen Ausweise oder Bescheinigungen nicht beibringt;
+c. unrichtige Angaben macht.
 2
 
-Insbesondere wird bestraft, wer gegen die Meldepflicht verstösst, die
-erforderlichen Ausweise oder Bescheinigungen nicht beibringt oder
-unrichtige Angaben macht.
+Im Übrigen gelten die Bestimmungen des Gesetzes über das kantonale
+Strafrecht12.
 
-Vollziehungsverordnung zum Bundesgesetz über Aufenthalt
-und Niederlassung von ausländischen Personen
-Art. 29
+Verordnung zum Ausländerrecht
+
+Art. 35
 
 113.21
 
@@ -460,35 +596,36 @@ Rechtsmittel
 
 1
 
-Gegen Verfügungen und Entscheide der Abteilung Migration und des Amts
-für Arbeit kann innert 20 Tagen beim Regierungsrat Beschwerde erhoben
-werden, soweit nicht die Beschwerde an die Obergerichtskommission
-gemäss Art. 23 Abs. 1 dieser Vollziehungsverordnung zulässig ist. Die
-Beschwerde hat schriftlich zu erfolgen und muss einen Antrag und eine
-Begründung enthalten.
+Gegen Verfügungen und Entscheide der Abteilung Migration kann innert
+20 Tagen beim Regierungsrat Beschwerde erhoben werden, soweit nicht die
+Beschwerde an die Obergerichtskommission gemäss Art. 19 Abs. 1 dieser
+Verordnung zulässig ist. Die Beschwerde hat schriftlich zu erfolgen und
+muss einen Antrag und eine Begründung enthalten.
 2
 
-Den Beschwerden kommt nur aufschiebende Wirkung zu, wenn es der
-Regierungsrat bzw. das antragstellende Departement verfügt.
-Art. 30
+Beschwerden gegen Anordnungen vertraglich beauftragter Dritter sind
+innert 20 Tagen seit Eröffnung schriftlich und begründet an das Sicherheitsund Justizdepartement zu richten, Beschwerden gegen Anordnungen des
+Sozialamtes innert 20 Tagen schriftlich und begründet an den
+Regierungsrat.
+3
+
+Beschwerden kommt keine aufschiebende Wirkung zu. Die Beschwerdeinstanz kann eine gegenteilige Verfügung treffen.
+Art. 36
 
 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
-a. Art. 14 bis 17, Art. 18 Abs. 2, Art. 19 sowie Art. 20 Abs. 2 und 3 der
-Verordnung über Einwohnerkontrolle, Niederlassung und Aufenthalt vom
-19. Dezember 197418;
-b. die Ausführungsbestimmungen zur Verordnung über die Begrenzung der
-Zahl der Ausländer vom 30. Juni 198719.
-Art. 31
+Es werden aufgehoben:
+a. die Vollziehungsverordnung zum Bundesgesetz über Aufenthalt und
+Niederlassung ausländischer Personen vom 22. November 199613,
+b. die Vollziehungsverordnung zum eidgenössischen Asylgesetz vom
+29. Januar 198814.
+Art. 37
 
 Inkrafttreten
 
-Diese Vollziehungsverordnung tritt auf den 1. Februar 1997 in Kraft. Sie
-unterliegt dem fakultativen Referendum.
+Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.15
 
 1
-
 2
 3
 4
@@ -499,37 +636,26 @@ unterliegt dem fakultativen Referendum.
 9
 10
 11
+
 12
 13
 14
 15
-16
-17
-18
-19
 
-LB XXIV, 128; geändert durch das Einführungsgesetz zur Änderung des
-Strafgesetzbuches und des Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom
-14. Oktober 2005, in Kraft seit 1. Januar 2007 (ABl 2005, 1249), und das Gesetz über
-die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom
-15. März 2007, in Kraft seit 1. August 2007 (ABl 2007, 420)
+ABl 2007, 2010
 SR 142.20
-SR 823.21
-GDB 101
-Neuer Ausdruck gemäss Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 2.,
-Abs. 1); diese Änderung ist im ganzen Erlass berücksichtigt
-Neuer Ausdruck gemäss Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 2.,
-Abs. 2); diese Änderung ist im ganzen Erlass berücksichtigt
-SR 823.21
-Art. 13a, 13b und 13c ANAG
-GDB 330.21
-GDB 320.11
 SR 142.31
+GDB 101
+GDB 113.11
+GDB 870.1
+GDB 870.1
+Art. 73, 74, 75, 76, 77, 78 AuG
 GDB 320.11
-SR 142.241
-GDB 643
-GDB 133.21
-Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 2.)
-Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 2.)
-LB XV, 120, und XX, 236
-LB XX, 46, und XXII, 104
+GDB 320.11
+Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des
+Publikationsgesetzes (GDB 131.1) auf 1. Juli 2008 angepasst. Die Anpassung wurde
+im ganzen Erlass vorgenommen
+GDB 310.1
+LB XXIV, 128, ABl 2005, 1249, ABl 2006, 1896
+LB XX, 141
+Vom Regierungsrat auf 1. Januar 2008 in Kraft gesetzt
