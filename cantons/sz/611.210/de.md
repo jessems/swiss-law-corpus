@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "611.210"
 title: "Verordnung über die Volksschule"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/82822/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/82825/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16781"
 format: "pdf-layout"
 ---
@@ -273,11 +273,11 @@ Die Bezirke und Gemeinden sorgen für ein sonderpädagogisches Angebot. Dieses d
 
 <sup>2</sup> Das zuständige Amt legt im Einzelfall die Art der Sonderschulung und den Durchführungsort unter Einbezug des Schulträgers und der Erziehungsberechtigten fest. Stehen für die Sonderschulung gleichwertige Institutionen zur Verfügung, ist der kostengünstigeren Lösung der Vorzug zu geben.
 
-###### § 32 Verfahren und Kostentragung
+###### § 32[^3] Verfahren und Kostentragung
 
 <sup>1</sup> Der Regierungsrat regelt nach Anhören des Erziehungsrates das Verfahren und die Zuweisung in der Sonderschulung durch Verordnung.
 
-<sup>2</sup> Die Wohnsitzgemeinde übernimmt die Hälfte der Kosten, die die Sonderschulung von Kindern aus der Gemeinde verursacht, pro Kind und Schuljahr höchstens jedoch das Doppelte des gewichteten Durchschnittswerts der Kosten pro Primarschulkind nach Gemeindefinanzstatistik. Diese Kostenbeteiligung gilt nicht bei der heilpädagogischen Früherziehung und bei einer integrierten Sonderschulung im Rahmen der Volksschule.
+<sup>2</sup> Die Wohnsitzgemeinde leistet an die Sonderschulung von Kindern aus der Gemeinde einen Beitrag. Der Beitrag entspricht pro Kind und Schuljahr der Hälfte des Durchschnittswerts der kantonalen Aufwendungen pro Sonderschulkind, höchstens jedoch dem Doppelten des Durchschnittswerts des Aufwandes pro Schulkind der Gemeinden nach Gemeindefinanzstatistik. Diese Kostenbeteiligung gilt nicht bei der heilpädagogischen Früherziehung und bei einer integrierten Sonderschulung im Rahmen der Volksschule.
 
 <sup>3</sup> Die Erziehungsberechtigten leisten Beiträge an die Kosten von Verpflegung und Unterkunft. Diese werden vom Regierungsrat festgelegt.
 
@@ -418,7 +418,7 @@ Vom Schulrat verwarnt oder mit Ordnungsbusse von Fr. 200.-- bis Fr. 5 000.-- bes
 
 ###### § 48 Anstellung
 
-Das Anstellungsverhältnis der Lehrpersonen an der öffentlichen Volksschule wird in der Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule[^3] geregelt.
+Das Anstellungsverhältnis der Lehrpersonen an der öffentlichen Volksschule wird in der Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule[^4] geregelt.
 
 ###### § 49 Ausbildungsabschluss
 
@@ -516,7 +516,7 @@ Der Bezirksrat wählt für den Bezirk und der Gemeinderat wählt für die Gemein
 
 ###### § 62 b) Vertretungen
 
-# [^1] Die Lehrerschaft ist im Schulrat mit Sitz und Stimme vertreten.
+<sup>1</sup> Die Lehrerschaft ist im Schulrat mit Sitz und Stimme vertreten.
 
 <sup>2</sup> Die Schulleitung hat mit beratender Stimme Einsitz im Schulrat. Sie hat das Recht, dem Schulrat in allen das Schulwesen betreffenden Angelegenheiten Antrag zu stellen.
 
@@ -613,7 +613,7 @@ Schülerinnen und Schüler, die eine private Volksschule besuchen oder privat un
 
 ###### § 73 1. Verfahren und Rechtsschutz
 
-<sup>1</sup> Der Regierungsrat ist Beschwerdeinstanz gegen Verfügungen und Entscheide des Erziehungsrates, der in § 45 Abs. 1 Bst. b und c der Verordnung über die Verwaltungsrechtspflege[^4] bezeichneten Instanzen sowie der Schulräte.
+<sup>1</sup> Der Regierungsrat ist Beschwerdeinstanz gegen Verfügungen und Entscheide des Erziehungsrates, der in § 45 Abs. 1 Bst. b und c der Verordnung über die Verwaltungsrechtspflege[^5] bezeichneten Instanzen sowie der Schulräte.
 
 <sup>2</sup> Der Schulrat ist Beschwerdeinstanz gegen Entscheide der Schulleitung.
 
@@ -643,21 +643,19 @@ Die Bezirke führen die Berufsvorbereitungsschule, die als Schulart der Volkssch
 
 ###### § 78 3. Aufhebung und Änderung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die Volksschulen vom 25. Januar 1973[^5] aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die Volksschulen vom 25. Januar 1973[^6] aufgehoben.
 
 <sup>2</sup> Die nachstehenden Erlasse werden wie folgt geändert:
 
-- a) Verordnung über die Bibliotheken vom 20. Oktober 1983[^6]
+- a) Verordnung über die Bibliotheken vom 20. Oktober 1983[^7]
 
-§ 7
+§ 7 wird aufgehoben.
 
-wird aufgehoben.
+- b) Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule vom 27. Juni 2002[^8]
 
-### b) Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule vom 27. Juni 2002[^7]
-
-###### § 26 Weiterbildung – a) Grundsatz
-
-###### § 26a b) Begriffe
+| § 26 | Weiterbildung a) Grundsatz |
+|---|---|
+| § 26a | b) Begriffe |
 
 <sup>1</sup> Die Weiterbildung dient der Erweiterung der Kenntnisse und Fähigkeiten der Schulleitungen, Lehrpersonen und Schuleinheiten. Sie trägt zur Optimierung der Unterrichts- und Schulqualität bei.
 
@@ -665,7 +663,8 @@ wird aufgehoben.
 
 <sup>3</sup> Der Schulträger kann Lehrkräften unter besonderen Voraussetzungen eine Intensivweiterbildung gewähren.
 
-###### § 26b c) Finanzierung
+| § 26b | c) Finanzierung |
+|---|---|
 
 <sup>1</sup> An die Kurskosten der Lehrerweiterbildung und der Intensivweiterbildung leistet der Kanton Beiträge.
 
@@ -673,7 +672,8 @@ wird aufgehoben.
 
 <sup>3</sup> Der Regierungsrat regelt die Einzelheiten durch Verordnung.
 
-###### § 26c d) Auftragsurlaub
+| § 26c | d) Auftragsurlaub |
+|---|---|
 
 <sup>1</sup> Die Anstellungsbehörden können Lehrkräfte zur Ausführung bestimmter Aufträge vom Unterricht beurlauben.
 
@@ -686,9 +686,7 @@ Die Beitragsleistung nach der Verordnung über die Volksschule setzt voraus, das
 
 Abs. 2 wird aufgehoben.
 
-§ 48
-
-wird aufgehoben.
+§ 48 wird aufgehoben.
 
 ###### § 79 5. Referendum, Vollzug, Inkrafttreten
 
@@ -696,13 +694,14 @@ wird aufgehoben.
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^8]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^9]
 
-[^1]: GS 21-38.
+[^1]: GS 21-38 mit Änderung vom 28. März 2007 (Umsetzung NFA, GS 21-115g).
 [^2]: SRSZ 100.000.
-[^3]: SRSZ 612.110.
-[^4]: SRSZ 234.110.
-[^5]: GS 16-221.
-[^6]: SRSZ 672.110 (GS 17-743).
-[^7]: SRSZ 612.110 (GS 20-306).
-[^8]: 1. August 2006 (Abl 2006 1058).
+[^3]: Abs. 2 in der Fassung vom 28. März 2007.
+[^4]: SRSZ 612.110.
+[^5]: SRSZ 234.110.
+[^6]: GS 16-221.
+[^7]: SRSZ 672.110 (GS 17-743).
+[^8]: SRSZ 612.110 (GS 20-306).
+[^9]: 1. August 2006 (Abl 2006 1058). Änderung vom 28. März 2007 ist am 1. Januar 2008 (Abl 2007 2398) in Kraft getreten.
