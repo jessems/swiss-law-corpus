@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/485"
 title: "Ordonnance du DFF du 6 décembre 2001 concernant l'ordonnance sur le personnel de la Confédération (O-OPers)"
 short: "O-OPers"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-485-20060101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-485-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de la Confédération
 172.220.111.31
 
 (O-OPers)
-du 6 décembre 2001 (Etat le 17 janvier 2006)
+du 6 décembre 2001 (Etat le 1er janvier 2008)
 
 Le Département fédéral des finances,
 vu l’art. 116, al. 1, de l’ordonnance du 3 juillet 2001 sur le personnel
@@ -811,8 +811,7 @@ a.
 
 12
 
-participation active ou collaboration à des manifestations culturelles ou
-sportives importantes: le temps nécessaire, mais 8 jours de travail par an au
+participation active ou collaboration à des manifestations culturelles ou sportives importantes: le temps nécessaire, mais 8 jours de travail par an au
 maximum;
 
 Personnel de la Confédération - O du DFF
@@ -854,9 +853,11 @@ a.
 
 son mariage (y compris le mariage civil): 6 jours de travail;
 
-b.
+b.10
 
-naissance de son enfant (père): 2 jours de travail;
+naissance de son enfant (congé paternité): 5 jours de travail à prendre, en
+bloc ou séparément, durant les 6 mois après la naissance d’un ou plusieurs
+enfants;
 
 c.
 
@@ -891,6 +892,10 @@ temps nécessaire.
 
 congés prévus par les al. 2 et 3 sont pris en compte dans la durée de
 l’engagement.
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du DFF du 4 déc. 2007 (RO 2007 6629).
 
 13
 
@@ -1019,7 +1024,7 @@ pour tous les employés;
 c.
 
 si la situation l’exige, une classe plus élevée peut être autorisée par l’autorité
-compétente.10
+compétente.11
 
 2 Les employés peuvent, avec l’autorisation de leur secrétariat général, choisir pour
 
@@ -1030,11 +1035,10 @@ voyages de la Confédération à condition qu’il n’entraîne pas de coûts s
 séjour d’un ou plusieurs jours au lieu de destination (arrangement spécial) et si ces
 jours ne sont pas considérés comme un temps de travail, l’employé peut se faire
 rembourser ses frais d’hôtel pour la première journée de congé passée sur place.
-L’ensemble des frais de vol et d’hébergement ne doivent toutefois pas dépasser le
 
-10
+11
 
-Nouvelle teneur selon le ch. I de l'O du DFF du 8 déc. 2005 (RO 2006 17).
+Nouvelle teneur selon le ch. I de l’O du DFF du 8 déc. 2005 (RO 2006 17).
 
 15
 
@@ -1042,6 +1046,7 @@ Nouvelle teneur selon le ch. I de l'O du DFF du 8 déc. 2005 (RO 2006 17).
 
 Personnel fédéral
 
+L’ensemble des frais de vol et d’hébergement ne doivent toutefois pas dépasser le
 coût de l’arrangement pour le vol proposé par la Centrale des voyages de la Confédération.
 4 La Centrale des voyages de la Confédération peut, pour des raisons de sécurité ou
 
@@ -1061,7 +1066,7 @@ sonnables qui sont en usage.
 
 rectives du Conseil fédéral du 24 novembre 1999 concernant l’envoi de délégations
 à des conférences internationales, ainsi que les travaux de préparation et de suivi de
-ces conférences11.
+ces conférences12.
 Art. 49
 
 Remboursement de frais de déménagement
@@ -1100,7 +1105,7 @@ obligations de représentation et de la présence du conjoint ou du partenaire.
 versement de forfaits à d’autres employés travaillant dans le domaine relevant de
 leur compétence, dans la mesure où ces derniers sont chargés de devoirs de représentation périodiques.
 
-11
+12
 
 16
 
@@ -1287,7 +1292,7 @@ ajoutées aux revenus qu’une personne tire de son activité lucrative après a
 l’administration fédérale, mais avant sa 65e année dépassent le salaire, les indemnités de résidence et les suppléments assurés d’un employé comparable, les prestations
 de la Caisse fédérale de pensions (CFP) sont réduites.
 2 Les revenus de l’activité lucrative visés à l’al. 1 sont réduits du montant des déductions admises par l’ordonnance du DFF du 10 février 1993 sur la déduction des
-frais professionnels des personnes exerçant une activité lucrative dépendante en matière d’impôt fédéral direct12. Un forfait est possible, notamment en cas d’activité
+frais professionnels des personnes exerçant une activité lucrative dépendante en matière d’impôt fédéral direct13. Un forfait est possible, notamment en cas d’activité
 professionnelle indépendante.
 3 Il est possible de ne pas opérer cette réduction, en tout ou en partie, s’il s’agit d’un
 
@@ -1303,7 +1308,7 @@ logement et de son prix au mètre carré. Il tient compte du niveau des loyers p
 2 Le DFF édicte des directives sur le dédommagement et les charges à payer pour
 l’utilisation d’un logement de service.
 
-12
+13
 
 RS 642.118.1
 
@@ -1406,42 +1411,42 @@ Abrogation du droit en vigueur
 
 Sont abrogés:
 
-13
 14
 15
 16
 17
 18
+19
 
 1.
 
 l’ordonnance du DFF du 5 décembre 1986 réglant la mise en compte de la
-durée des déplacements13;
+durée des déplacements14;
 
 2.
 
 l’ordonnance du DFF du 18 décembre 1987 régissant les jours de repos du
-personnel de l’administration générale de la Confédération14;
+personnel de l’administration générale de la Confédération15;
 
 3.
 
 l’ordonnance du DFF du 30 juin 1987 concernant le revenu déterminant tiré
-d’activités accessoires et l’obligation de verser ledit revenu15;
+d’activités accessoires et l’obligation de verser ledit revenu16;
 
 4.
 
-l’ordonnance du DFF du 21 décembre 1972 concernant l’indemnité de résidence prévue par la loi sur le statut des fonctionnaires16;
+l’ordonnance du DFF du 21 décembre 1972 concernant l’indemnité de résidence prévue par la loi sur le statut des fonctionnaires17;
 
 5.
 
 l’ordonnance du DFF du 5 mai 1989 concernant la Commission d’experts
 chargée d’estimer les exigences attachées aux fonctions dans
-l’administration générale de la Confédération17;
+l’administration générale de la Confédération18;
 
 6.
 
 l’ordonnance du DFF du 1er septembre 1989 concernant la Commission
-d’experts chargée d’estimer les exigences attachées aux fonctions supérieures18;
+d’experts chargée d’estimer les exigences attachées aux fonctions supérieures19;
 
 [RO 1987 25, 1995 5128]
 [RO 1988 387, 1995 5129]
@@ -1459,34 +1464,33 @@ Personnel fédéral
 7.
 
 l’ordonnance du DFF du 18 décembre 1987 réglant l’octroi de l’indemnité
-pour service du dimanche pendant les jours fériés19;
+pour service du dimanche pendant les jours fériés20;
 
 8.
 
-l’ordonnance du DFF du 4 novembre 1991 concernant le service de permanence dans l’administration générale de la Confédération20;
+l’ordonnance du DFF du 4 novembre 1991 concernant le service de permanence dans l’administration générale de la Confédération21;
 
 9.
 
-l’ordonnance du DFF du 30 juin 1987 concernant la gratification pour ancienneté de service21;
+l’ordonnance du DFF du 30 juin 1987 concernant la gratification pour ancienneté de service22;
 
-10. l’ordonnance du DFF du 18 décembre 1987 régissant les vacances du personnel de l’administration générale de la Confédération22;
-11. le règlement du DFF du 3 février 1997 de l’instance de recours paritaire prévue dans le StF23;
+10. l’ordonnance du DFF du 18 décembre 1987 régissant les vacances du personnel de l’administration générale de la Confédération23;
+11. le règlement du DFF du 3 février 1997 de l’instance de recours paritaire prévue dans le StF24;
 12. l’ordonnance du DFF du 13 septembre 1993 sur l’engagement temporaire
-d’anciens apprentis inscrits comme chômeurs24;
+d’anciens apprentis inscrits comme chômeurs25;
 13. l’ordonnance du DFF du 17 février 1960 concernant le Service médical de
-l’administration générale de la Confédération25;
+l’administration générale de la Confédération26;
 14. l’ordonnance du DFF du 14 novembre 1989 concernant le travail à l’écran
-de visualisation26;
+de visualisation27;
 15. l’ordonnance du DFF du 5 juin 1991 sur l’augmentation du salaire réel du
-personnel de la Confédération en 199127;
+personnel de la Confédération en 199128;
 16. l’ordonnance du DFF du 20 décembre 1995 réglementant l’horaire à la carte
-dans l’administration générale de la Confédération (OHC)28;
+dans l’administration générale de la Confédération (OHC)29;
 17. l’ordonnance du DFF du 18 avril 1991 régissant l’indemnité pour frais de
-déplacement 29;
+déplacement 30;
 18. l’ordonnance du DFF du 26 août 1968 concernant le gain pris en considération pour calculer les prestations d’assistance de la Confédération en cas
-d’accident de service 30.
+d’accident de service 31.
 
-19
 20
 21
 22
@@ -1498,6 +1502,7 @@ d’accident de service 30.
 28
 29
 30
+31
 
 22
 
@@ -1530,7 +1535,7 @@ Art. 66
 
 Disposition transitoire pour le paiement de prestations d’assistance
 en vertu de l’art. 62 du règlement des fonctionnaires (1)
-du 10 novembre 195931 et de prestations de l’employeur
+du 10 novembre 195932 et de prestations de l’employeur
 en vertu de l’art. 63 OPers
 
 1 Jusqu’au passage des employés dans la Caisse fédérale de pensions PUBLICA, les
@@ -1562,7 +1567,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2002.
 
-31
+32
 
 [RO 1959 1141, 1962 1271, 1973 133, 1984 394, 1987 941, 1989 8, 1993 2812, 1995
 5067, 1997 299, 1998 726. RO 2001 2197 annexe ch. I 2]
