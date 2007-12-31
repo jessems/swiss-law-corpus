@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "131.3"
 title: "Verzeichnis der solothurnischen Gemeinden"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/76492/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/76494/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15308"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 131.3
 Verzeichnis der solothurnischen
 Gemeinden
-KRB vom 28. Oktober 1997 (Stand 1. Januar 2007)
+KRB vom 28. Oktober 1997 (Stand 1. Januar 2008)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 47, 49, 51, 54 und 55 der Kantonsverfassung vom
@@ -118,6 +118,8 @@ g) Bezirk Wasseramt
 1. Heinrichswil-Winistorf (ohne Bürgergemeinde Winistorf) )
 15
 2. Steinhof )
+16
+3. Hersiwil )
 
 ________________
 1
@@ -149,6 +151,8 @@ ________________
 )
 15
 )
+16
+)
 2
 3
 
@@ -169,8 +173,16 @@ ________________
 § 1 Buchstabe f Ziffer 5 eingefügt am 11. Mai 2005.
 § 1 Buchstabe g und Ziffer 1 eingefügt am 5. November 2003.
 § 1 Buchstabe g Ziffer 2 eingefügt am 15. Mai 2007.
+§ 1 Buchstabe g Ziffer 3 eingefügt am 11. März 2008.
 
 131.3
+1
+
+h) Bezirk Gäu )
+2
+
+1. Oberbuchsiten )
+
 2. Einwohnergemeinden
 § 2.
 
@@ -189,12 +201,12 @@ b) Bezirk Lebern
 
 Bellach
 Bettlach
-1
+3
 ... )
 Flumenthal
 Grenchen
 Günsberg
-2
+4
 ... )
 
 8. Langendorf
@@ -217,7 +229,7 @@ c) Bezirk Bucheggberg
 9. Hessigkofen
 10. Küttigkofen
 
-3
+5
 
 11. .. .
 12. Lüsslingen
@@ -225,7 +237,7 @@ c) Bezirk Bucheggberg
 14. Lüterswil-Gächliwil
 15. Messen
 16. Nennigkofen
-4
+6
 17. ... )
 18. Schnottwil
 19. Tscheppach
@@ -239,9 +251,15 @@ ________________
 )
 4
 )
+5
+)
+6
+)
 2
 3
 
+§ 1 Buchstabe h eingefügt am 11. März 2008.
+§ 1 Buchstabe h Ziffer 1 eingefügt am 11. März 2008.
 § 2 Buchstabe b Ziffer 3 aufgehoben am 8. Mai 2001.
 § 2 Buchstabe b Ziffer 7 aufgehoben am 29. Januar 2003.
 § 2 Buchstabe c Ziffer 11 aufgehoben am 24. Januar 2006.
@@ -261,7 +279,8 @@ d) Bezirk Wasseramt
 8. Halten
 2
 9. ... )
-10. Hersiwil
+3
+10. ... )
 11. Horriwil
 
 12. Hüniken
@@ -282,13 +301,13 @@ e) Bezirk Thal
 3.
 4.
 
-3
+4
 
 ... )
 Balsthal
-5
-... )
 6
+... )
+7
 ... )
 
 5.
@@ -297,7 +316,7 @@ Balsthal
 8.
 
 Laupersdorf
-4
+5
 ... )
 Mümliswil-Ramiswil
 Welschenrohr
@@ -308,7 +327,8 @@ Welschenrohr
 8.
 
 Niederbuchsiten
-Oberbuchsiten
+8
+... )
 Oensingen
 Wolfwil
 
@@ -362,6 +382,10 @@ ________________
 )
 6
 )
+7
+)
+8
+)
 2
 3
 
@@ -369,10 +393,12 @@ ________________
 
 § 2 Buchstabe d Ziffer 19 aufgehoben am 15. Mai 2007.
 § 2 Buchstabe d Ziffer 9 aufgehoben am 5. November 2003.
+§ 2 Buchstabe d Ziffer 10 aufgehoben am 11. März 2008.
 § 2 Buchstabe e Ziffer 1 aufgehoben am 17. März 2004.
 § 2 Buchstabe e Ziffer 6 aufgehoben am 11. November 1998.
 § 2 Buchstabe e Ziffer 3 aufgehoben am 6. Mai 2003.
 § 2 Buchstabe e Ziffer 4 aufgehoben am 24. September 2002.
+§ 2 Buchstabe f Ziffer 6 aufgehoben am 11. März 2008.
 
 131.3
 h) Bezirk Gösgen
@@ -579,7 +605,8 @@ d) Bezirk Wasseramt
 9. Halten
 2
 10. ... )
-11. Hersiwil
+3
+11. ... )
 12. Horriwil
 
 13. Hüniken
@@ -601,13 +628,13 @@ e) Bezirk Thal
 3.
 4.
 
-3
+4
 
 ... )
 Balsthal
-5
-... )
 6
+... )
+7
 ... )
 
 5.
@@ -616,7 +643,7 @@ Balsthal
 8.
 
 Laupersdorf
-4
+5
 ... )
 Mümliswil-Ramiswil
 Welschenrohr
@@ -627,7 +654,8 @@ Welschenrohr
 8.
 
 Niederbuchsiten
-Oberbuchsiten
+8
+... )
 Oensingen
 Wolfwil
 
@@ -681,15 +709,21 @@ ________________
 )
 6
 )
+7
+)
+8
+)
 2
 3
 
 § 3 Buchstabe d Ziffer 20 aufgehoben am 15. Mai 2007.
 § 3 Buchstabe d Ziffer 10 aufgehoben am 5. November 2003.
+§ 3 Buchstabe d Ziffer 1 aufgehoben am 11. März 2008.
 § 3 Buchstabe e Ziffer 1 aufgehoben am 17. März 2004.
 § 3 Buchstabe e Ziffer 6 aufgehoben am 11. November 1998.
 § 3 Buchstabe e Ziffer aufgehoben am 6. Mai 2003.
 § 3 Buchstabe e Ziffer 4 aufgehoben am 24. September 2002.
+§ 3 Buchstabe f Ziffer 6 aufgehoben am 11. März 2008.
 
 7
 
@@ -923,13 +957,13 @@ Oensingen
 8. Wolfwil
 Wolfwil
 
+10
+
+131.3
 e) Bezirk Olten
 1. Dulliken
 Dulliken
 
-10
-
-131.3
 2. Fulenbach
 Fulenbach
 
@@ -1129,17 +1163,36 @@ Bernische Gemeinde Oberwil; solothurnische Gemeinden Bibern, Biezwil, Gossliwil,
 c) Bezirk Wasseramt
 1. Biberist-Gerlafingen
 Biberist, Ammannsegg, Lohn, Gerlafingen, Obergerlafingen
+1
 
-2. Derendingen
+2. Wasseramt )
 Derendingen, Aeschi, Bolken, Deitingen, Etziken, Halten, Heinrichswil-Winistorf, Hersiwil, Horriwil, Hüniken, Kriegstetten, Luterbach, Oekingen, Recherswil, Steinhof, Subingen, Zuchwil
 
 d) Bezirk Thal
 1. Thal
-Aedermannsdorf, Balsthal, Herbetswil, Holderbank, Laupersdorf, Matzendorf, Mümliswil1
+Aedermannsdorf, Balsthal, Herbetswil, Holderbank, Laupersdorf, Matzendorf, Mümliswil2
 Ramiswil, Welschenrohr, Gänsbrunnen )
-2
+3
 
 2. ... )
+
+________________
+1
+
+)
+)
+)
+
+2
+3
+
+14
+
+§ 6 Buchstabe c Ziffer 2 Fassung vom 11. März 2008.
+§ 6 Buchstabe d Ziffer 1 Fassung vom 24. Januar 2006.
+§ 6 Buchstabe d Ziffer 2 aufgehoben am 24. Januar 2006.
+
+131.3
 e) Bezirk Gäu, Olten und Gösgen
 1. Erlinsbach
 Obererlinsbach, Niedererlinsbach
@@ -1147,20 +1200,6 @@ Obererlinsbach, Niedererlinsbach
 2. Fulenbach
 Fulenbach
 
-________________
-1
-
-)
-)
-
-2
-
-14
-
-§ 6 Buchstabe d Ziffer 1 Fassung vom 24. Januar 2006.
-§ 6 Buchstabe d Ziffer 2 aufgehoben am 24. Januar 2006.
-
-131.3
 3. Gäu
 Egerkingen, Härkingen, Neuendorf, Niederbuchsiten, Oberbuchsiten, Gunzgen, Wolfwil
 
@@ -1243,4 +1282,5 @@ Inkrafttreten der Änderungen vom:
 - 25. Januar 2005 am 1. Januar 2005;
 - 11. Mai 2005 am 1. Januar 2005;
 - 24. Januar 2006 am 1. Januar 2006;
-- 15. Mai 2007 am 1. Januar 2007.
+- 15. Mai 2007 am 1. Januar 2007;
+- 11. März 2008 am 1. Januar 2008.
